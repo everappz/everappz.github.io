@@ -193,7 +193,7 @@ Du kan også aktivere **Last.fm-scrobbling** her. Afspilningsstatistikker gemmes
 
 Både **Evermusic** og **Flacbox** lader dig tilføje musik til dit bibliotek og organisere det efter **metadata-tags** som kunstnere, albums, genrer og komponister.
 
-For at starte, åbn sektionen **Musikbibliotek**. Rul ned til **Værktøjer og præferencer** og tryk på **Tilføj musik**.
+For at starte, åbn sektionen **Bibliotek**. Tryk på knappen **Flere handlinger** i øverste højre hjørne, og vælg **Tilføj filer**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic-musikbibliotek" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -227,13 +227,13 @@ Appen scanner dine valgte filer og organiserer dem ved hjælp af metadata i sekt
 
 Du kan også oprette dine egne afspilningslister.
 
-Først skal du åbne fanen **Afspilningslister**.
+Først skal du åbne fanen **Playlister**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Fanen Afspilningslister i Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
+{{< ls-card title="" subtitle="Fanen Playlister i Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Tryk på **plus (+)**-knappen og vælg **Ny afspilningsliste**.
+Tryk på **plus (+)**-knappen og vælg **Ny playliste**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Opret en ny afspilningsliste" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
@@ -263,7 +263,7 @@ Dine valgte numre vises nu i den oprettede afspilningsliste.
 {{< ls-card title="" subtitle="Oprettet afspilningsliste vist i listen" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/36_evermusic_created_playlist.webp" >}}
 {{< /cards >}}
 
-Som standard er sange tilgængelige for streaming. For at lytte offline, aktiver **Offline-tilstand** — appen downloader alle afspilningslistens numre.
+Som standard er sange tilgængelige for streaming. For at lytte offline, aktiver **Offlinetilstand** — appen downloader alle afspilningslistens numre.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Offline-tilstand aktiveret for afspilningsliste" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
@@ -288,7 +288,7 @@ Med **Evermusic** og **Flacbox** er det nemt at forvandle din iPhone, iPad eller
 - Stream MP3 eller hi-res FLAC direkte fra din **Kodi DLNA-server**  
 - Opbyg et personligt musikbibliotek grupperet efter metadata (albums, genrer, komponister)  
 - Opret og administrer **brugerdefinerede afspilningslister**  
-- Aktiver **offline-tilstand** til lytning på farten  
+- Aktiver **Offlinetilstand** til lytning på farten  
 - Forbind til **flere cloud-tjenester** og **lokale netværksenheder**  
 - Spor dine lyttevaner med **Last.fm-integration**
 

@@ -44,7 +44,7 @@ Ak sú vaše audioknihy uložené v cloudovej službe ako iCloud Drive, Google D
 
 Keď máte Evermusic spustený, je čas začať počúvať audioknihy:
 
-1. Ťuknite na záložku "Hudobná knižnica" alebo "Lokálne súbory" v Evermusic.
+1. Ťuknite na záložku "Knižnica" alebo "Miestne súbory" v Evermusic.
 2. Prejdite do priečinka alebo umiestnenia, kde sú vaše audioknihy uložené.
 3. Prezrite si súbory audiokníh a vyberte tú, ktorú chcete začať počúvať.
 
@@ -58,7 +58,7 @@ Evermusic ponúka intuitívne ovládanie prehrávania pre vaše audioknihy:
 
 **Preskočiť dopredu/dozadu:** Pomocou tlačidiel preskočenia sa presuniete dopredu alebo dozadu v audioknihe.
 
-**Tlačidlá preskočenia času:** Tlačidlá preskočenia času môžete aktivovať aj v Nastavenia > Audio prehrávač > Personalizácia > Tlačidlá na hlavnej obrazovke > Preskočenie času. Interval preskočenia času nastavíte v Nastavenia > Audio prehrávač > Personalizácia > Tlačidlá preskočenia času > Časový interval. Ak chcete povoliť tlačidlo preskočenia času na zamknutej obrazovke, prejdite na Nastavenia > Audio prehrávač > Personalizácia > Tlačidlá na zamknutej obrazovke > Preskočenie času.
+**Tlačidlá preskočenia času:** Tlačidlá preskočenia času môžete aktivovať aj v Nastavenia > Audio prehrávač > Personalizácia > Akcie na hlavnej obrazovke > Preskočiť čas späť / Preskočiť čas dopredu. Interval preskočenia času nastavíte v Nastavenia > Audio prehrávač > Personalizácia > Preskočiť čas späť / Preskočiť čas dopredu > Časový interval. Ak chcete povoliť tlačidlo preskočenia času na zamknutej obrazovke, prejdite na Nastavenia > Audio prehrávač > Personalizácia > Ovládanie prehrávania na uzamknutej obrazovke > Preskočiť čas späť / Preskočiť čas dopredu.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="obrazovka rýchlosti prehrávania" caption="Úprava rýchlosti prehrávania v Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic vám umožňuje ovládať rýchlosť prehrávania, aby ste mohli poč�
 
 ## Krok 6: Úprava ovládania prehrávania
 
-Evermusic vám umožňuje prispôsobiť ovládanie prehrávania v nastaveniach aplikácie. Nastavenia > Audio prehrávač > Personalizácia > Tlačidlá na hlavnej obrazovke a Nastavenia > Audio prehrávač > Personalizácia > Tlačidlá na zamknutej obrazovke
+Evermusic vám umožňuje prispôsobiť ovládanie prehrávania v nastaveniach aplikácie. Nastavenia > Audio prehrávač > Personalizácia > Akcie na hlavnej obrazovke a Nastavenia > Audio prehrávač > Personalizácia > Ovládanie prehrávania na uzamknutej obrazovke
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="obrazovka personalizácie audio prehrávača" caption="Prispôsobenie tlačidiel ovládania prehrávania" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic tiež ponúka pohodlnú funkciu "Pokračovať v prehrávaní", ktorá 
 Tu je postup:
 
 1. Otvorte Evermusic a prejdite do nastavení tak, že prejdete na "Audio prehrávač" > "Všeobecné".
-2. Hľadajte možnosti s označením "Uložiť pozíciu prehrávania" a "Uložiť stav audio prehrávača".
+2. Hľadajte možnosti s označením "Uložiť pozíciu prehrávania" a "Uložiť front prehrávania".
 
 **Uložiť pozíciu prehrávania:** Táto možnosť ukladá postup prehrávania pre jednotlivé súbory a zobrazuje tento postup na hlavnej obrazovke.
 
-**Uložiť stav audio prehrávača:** Táto možnosť ukladá a obnovuje stav prehrávača pre priečinky, playlisty, albumy, interpretov, žánre a skladateľov.
+**Uložiť front prehrávania:** Táto možnosť uloží váš front prehrávania pred zatvorením aplikácie, takže posledný uložený front môžete neskôr obnoviť ťuknutím na tlačidlo prehrávania.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="obrazovka nastavení audio prehrávača" caption="Nastavenia pre pokračovanie prehrávania" width="400" >}}
 
@@ -120,8 +120,8 @@ Pre obnovenie pokroku prehrávania audioknihy jednoducho ťuknite na tlačidlo "
 
 Pre väčšie pohodlie a organizáciu zvážte vytvorenie playlistov v Evermusic pre vaše audioknihy. Audioknihy môžete zoskupiť podľa žánru, autora alebo série. Tu je postup:
 
-1. Ťuknite na záložku "Prehrávače" v Evermusic.
-2. Vyberte "Vytvoriť playlist" a pomenujte ho (napr. "Detektívne audioknihy").
+1. Ťuknite na záložku "Zoznamy skladieb" v Evermusic.
+2. Ťuknite na tlačidlo plus (+), vyberte "Nový zoznam skladieb" a pomenujte ho (napr. "Detektívne audioknihy").
 3. Pridajte požadované súbory audiokníh do playlistu.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="obrazovka detailu playlistu" caption="Playlisty audiokníh pre jednoduchú organizáciu" width="400" >}}
@@ -164,7 +164,7 @@ Evermusic podporuje MP3, M4A, M4B, FLAC, WAV, AIFF, OGG a ďalšie bežné audio
 {{% /ls-details %}}
 
 {{% ls-details title="Pamätá si Evermusic, kde som prestal počúvať?" closed="true" %}}
-Áno. Povoľte "Uložiť pozíciu prehrávania" a "Uložiť stav audio prehrávača" v Nastavenia > Audio prehrávač > Všeobecné. Aplikácia ukladá a obnovuje vašu presnú pozíciu medzi reláciami.
+Áno. Povoľte "Uložiť pozíciu prehrávania" a "Uložiť front prehrávania" v Nastavenia > Audio prehrávač > Všeobecné. Aplikácia ukladá a obnovuje vašu presnú pozíciu medzi reláciami.
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem upraviť rýchlosť prehrávania audiokníh?" closed="true" %}}

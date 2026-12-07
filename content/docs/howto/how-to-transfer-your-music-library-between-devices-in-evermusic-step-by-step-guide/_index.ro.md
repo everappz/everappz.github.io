@@ -23,7 +23,7 @@ readingTime: 3
 
 3. Pe ecranul **Backup și Restaurare**, alegeți elementele de inclus în fișierul de backup:
    - **Baza de date** (include biblioteca muzicală și listele de redare)
-   - **Coperte album**
+   - **Coperți de album**
    - **Setări**
 
 Aceste opțiuni sunt activate implicit.
@@ -38,7 +38,7 @@ Aceste opțiuni sunt activate implicit.
 
 ![Backup Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_cc751d3e710941479102d286d0504a80~mv2.png)
 
-Atingeți **Afișare fișier** pentru a dezvălui fișierul de backup în directorul **Documente**. Fișierele de backup sunt de obicei salvate în folderul **Backup**.
+Atingeți **Afișați fișierul** pentru a dezvălui fișierul de backup în directorul **Documente**. Fișierele de backup sunt de obicei salvate în folderul **Backup**.
 
 ![Show Backup File](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_d857f23f0ad94ae8851f93baed15aeb1~mv2.png)
 
@@ -73,7 +73,7 @@ Atingeți **Afișare fișier** pentru a dezvălui fișierul de backup în direct
 
 ## Pasul 4: Pregătiți transferul fișierelor
 
-1. Pe al doilea dispozitiv, mergeți la **Setări > Manager fișiere** și activați **Salvare fișiere descărcate în - Întreabă de fiecare dată**.
+1. Pe al doilea dispozitiv, mergeți la **Setări > Gestionare fișiere** și activați **Salvare fișiere descărcate în - Întreabă de fiecare dată**.
 
 - Aceasta vă asigură că puteți selecta folderul de destinație pentru fiecare descărcare.
 
@@ -89,7 +89,7 @@ Atingeți **Afișare fișier** pentru a dezvălui fișierul de backup în direct
 
 2. Atingeți butonul **Mai multe acțiuni** (trei puncte) lângă fișierul de backup și selectați **Descărcați**.
 
-3. Creați un folder **Backup** pe al doilea dispozitiv pentru a stoca fișierele descărcate. Confirmați selecția atingând **Finalizat**.
+3. Creați un folder **Backup** pe al doilea dispozitiv pentru a stoca fișierele descărcate. Confirmați selecția atingând **OK**.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -108,7 +108,7 @@ Scopul este de a transfera toate fișierele de pe primul dispozitiv pe dispoziti
 
 1. Pe al doilea dispozitiv, mergeți la secțiunea **Fișiere locale** (sau fila **Descărcări** pe iPad/Mac).
 
-2. Atingeți butonul **Activitate transfer** din colțul din stânga sus pentru a monitoriza coada de transfer.
+2. Atingeți butonul **Transferuri de fișiere** din colțul din stânga sus pentru a monitoriza coada de transfer.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Scopul este de a transfera toate fișierele de pe primul dispozitiv pe dispoziti
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Verificați secțiunile **Liste de redare** sau **Bibliotecă muzicală** pentru a confirma restaurarea.
+Verificați secțiunile **Liste de redare** sau **Bibliotecă** pentru a confirma restaurarea.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Verificați secțiunile **Liste de redare** sau **Bibliotecă muzicală** pentru
 
 1. Pentru cele mai bune rezultate, reindexați biblioteca pentru a vă asigura că toate fișierele sunt detectate cu succes.
 
-2. Mergeți la **Setări > Bibliotecă muzicală > Sincronizare muzică offline** și selectați **Pornire scanare foldere locale**.
+2. Mergeți la **Setări > Bibliotecă > Scanare a stocării locale** și selectați **Pornire scanare**.
 
 Urmând acești pași, veți transfera cu succes biblioteca muzicală, listele de redare și setările pe alt dispozitiv. Dacă întâmpinați probleme, nu ezitați să contactați suportul.
 

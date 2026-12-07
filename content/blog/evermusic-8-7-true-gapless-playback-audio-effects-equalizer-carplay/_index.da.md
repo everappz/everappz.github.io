@@ -1,9 +1,9 @@
 ---
-title: "Evermusic 8.7: ægte gapless-afspilning, lydeffekter, volumennormalisering, redesignet equalizer"
+title: "Evermusic 8.7: ægte gapless-afspilning, lydeffekter, lydstyrkenormalisering, redesignet equalizer"
 date: 2026-07-05
-description: "Evermusic 8.7 til iPhone, iPad og Mac tilføjer ægte gapless-afspilning, fem studielydeffekter (rumklang, delay, forvrængning, kompressor, crossfeed), EBU R128-volumennormalisering, en redesignet 10-bånds equalizer med import/eksport af forudindstillinger, en genopbygget AVAudioEngine-streamingmotor med FLAC- og Ogg Vorbis-understøttelse og hurtigere, mere præcis CarPlay og Spiller nu."
-keywords: ["Evermusic 8.7", "Evermusic-opdatering", "ægte gapless-afspilning iPhone", "gapless musikafspiller iOS", "gapless-afspilning CarPlay", "lydeffekter musikafspiller iPhone", "rumklang delay forvrængning kompressor crossfeed iOS", "crossfeed hovedtelefoner iOS", "volumennormalisering iPhone", "loudness-normalisering musikafspiller", "EBU R128-normalisering iOS", "replay gain-alternativ iPhone", "10-bånds equalizer iPhone", "grafisk equalizer iOS-app", "import eksport af equalizer-forudindstillinger", "FLAC-afspiller iPhone", "Ogg Vorbis-afspiller iOS", "tabsfri musikafspiller iPhone 2026", "AVAudioEngine musikafspiller", "CarPlay musikafspiller iPhone", "Spiller nu låseskærm præcision", "sky-musikafspiller iOS 2026"]
-tags: ["Evermusic", "Evermusic 8.7", "Gapless-afspilning", "Lydeffekter", "Rumklang", "Delay", "Forvrængning", "Kompressor", "Crossfeed", "Volumennormalisering", "EBU R128", "Equalizer", "FLAC", "Ogg Vorbis", "CarPlay", "Spiller nu", "Liquid Glass", "Nyheder"]
+description: "Evermusic 8.7 til iPhone, iPad og Mac tilføjer ægte gapless-afspilning, fem studielydeffekter (Reverb, Delay, Distortion, Compressor, Crossfeed), EBU R128-lydstyrkenormalisering, en redesignet 10-bånds equalizer med import/eksport af forudindstillinger, en genopbygget AVAudioEngine-streamingmotor med FLAC- og Ogg Vorbis-understøttelse og hurtigere, mere præcis CarPlay og Spiller nu."
+keywords: ["Evermusic 8.7", "Evermusic-opdatering", "ægte gapless-afspilning iPhone", "gapless musikafspiller iOS", "gapless-afspilning CarPlay", "lydeffekter musikafspiller iPhone", "rumklang delay forvrængning kompressor crossfeed iOS", "crossfeed hovedtelefoner iOS", "lydstyrkenormalisering iPhone", "loudness-normalisering musikafspiller", "EBU R128-normalisering iOS", "replay gain-alternativ iPhone", "10-bånds equalizer iPhone", "grafisk equalizer iOS-app", "import eksport af equalizer-forudindstillinger", "FLAC-afspiller iPhone", "Ogg Vorbis-afspiller iOS", "tabsfri musikafspiller iPhone 2026", "AVAudioEngine musikafspiller", "CarPlay musikafspiller iPhone", "Spiller nu låseskærm præcision", "sky-musikafspiller iOS 2026"]
+tags: ["Evermusic", "Evermusic 8.7", "Gapless-afspilning", "Lydeffekter", "Reverb", "Delay", "Distortion", "Compressor", "Crossfeed", "Lydstyrkenormalisering", "EBU R128", "Equalizer", "FLAC", "Ogg Vorbis", "CarPlay", "Spiller nu", "Liquid Glass", "Nyheder"]
 cascade:
   type: docs
 authors:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Kort fortalt:** [Evermusic 8.7](/products/evermusic) er en udgivelse med fokus på lydkvalitet til iPhone, iPad og Mac. Den leverer **ægte gapless-afspilning** (ingen pauser, klik eller tik mellem numre), et fuldt sæt **studielydeffekter** – rumklang, delay, forvrængning, kompressor og crossfeed – og **EBU R128-volumennormalisering**, der holder loudness ensartet fra sang til sang uden ReplayGain-tags. **10-bånds equalizeren** er redesignet med nye skydere, hurtigere skift af forudindstillinger, brugerdefinerede forudindstillinger, du kan importere og eksportere, og et bedre layout i liggende format og på iPad. Under motorhjelmen forbedrer en **genopbygget AVAudioEngine-streamingmotor** pålideligheden og formatunderstøttelsen, herunder **FLAC** og **Ogg Vorbis**. **CarPlay** og **Spiller nu** er hurtigere og mere præcise på låseskærmen, i bilen og fra hovedtelefonfjernbetjeninger.
+**Kort fortalt:** [Evermusic 8.7](/products/evermusic) er en udgivelse med fokus på lydkvalitet til iPhone, iPad og Mac. Den leverer **ægte gapless-afspilning** (ingen pauser, klik eller tik mellem numre), et fuldt sæt **studielydeffekter** – Reverb, Delay, Distortion, Compressor og Crossfeed – og **EBU R128-lydstyrkenormalisering**, der holder loudness ensartet fra sang til sang uden ReplayGain-tags. **10-bånds equalizeren** er redesignet med nye skydere, hurtigere skift af forudindstillinger, brugerdefinerede forudindstillinger, du kan importere og eksportere, og et bedre layout i liggende format og på iPad. Under motorhjelmen forbedrer en **genopbygget AVAudioEngine-streamingmotor** pålideligheden og formatunderstøttelsen, herunder **FLAC** og **Ogg Vorbis**. **CarPlay** og **Spiller nu** er hurtigere og mere præcise på låseskærmen, i bilen og fra hovedtelefonfjernbetjeninger.
 
 ---
 
@@ -38,38 +38,38 @@ Evermusic 8.7 tilføjer fem lydeffekter i realtid, som du kan stable oven på di
 
 Hver effekt leveres med et **kurateret bibliotek af forudindstillinger**, så du får en fremragende lyd med ét tryk, og Evermusic **husker dine præcise indstillinger** mellem sessioner. Juster en hvilken som helst kontrol, og effekten skifter til en **Manuel** tilstand, så du altid ved, hvornår du har bevæget dig væk fra en forudindstilling.
 
-### Rumklang
+### Reverb
 
-Tilføjer en fornemmelse af rum, fra et stramt lokale til en katedral. Bygget på Apples `AVAudioUnitReverb` tilbyder den **13 rumforudindstillinger** (Lille lokale, Mellemstor sal, Plade, Katedral og flere) plus en **wet/dry-mix**-kontrol fra 0 til 100 %, så du bestemmer, hvor meget rum du vil tilføje.
+Tilføjer en fornemmelse af rum, fra et stramt lokale til en katedral. Bygget på Apples `AVAudioUnitReverb` tilbyder den **13 rumforudindstillinger** (Small Room, Medium Hall, Plate, Cathedral og flere) plus en **wet/dry-mix**-kontrol fra 0 til 100 %, så du bestemmer, hvor meget rum du vil tilføje.
 
 ### Delay (ekko)
 
-Et klassisk ekko med **10 forudindstillinger** – Slapback, Båndekko, Dub, Atmosfærisk og andre. Du kan indstille **delay-tid** (op til 2 sekunder), **feedback** (hvor mange gentagelser), et **lavpasfilter** til at varme gentagelserne op og **wet/dry-mixet**.
+Et klassisk ekko med **10 forudindstillinger** – Slapback, Tape Echo, Dub, Ambient og andre. Du kan indstille **delay time** (op til 2 sekunder), **feedback** (hvor mange gentagelser), et **lavpasfilter** til at varme gentagelserne op og **wet/dry-mixet**.
 
-### Forvrængning
+### Distortion
 
 Fra subtil grovhed til fuld lo-fi-destruktion, drevet af `AVAudioUnitDistortion` med **22 karakterforudindstillinger** (Bit Brush, Cellphone Concert, Radio Tower og flere), en **pre-gain**-drivkontrol og et wet/dry-mix, så du kan blande effekten tilbage i det rene signal.
 
-### Kompressor
+### Compressor
 
-En dynamikprocessor (Apples `AUDynamicsProcessor`), der udjævner høje og lave passager. Den giver adgang til det fulde professionelle kontrolsæt – **tærskel, ratio/headroom, attack, release, ekspansion og makeup-gain** – med **10 forudindstillinger** afstemt til virkelige situationer: blandt andet Stemme / Podcast, Sen aften, Filmdialog, Streaming-match og Maksimal loudness.
+En dynamikprocessor (Apples `AUDynamicsProcessor`), der udjævner høje og lave passager. Den giver adgang til det fulde professionelle kontrolsæt – **tærskel, ratio/headroom, attack, release, ekspansion og makeup-gain** – med **10 forudindstillinger** afstemt til virkelige situationer: blandt andet Voice / Podcast, Late Night, Movie Dialog, Streaming Match og Maximum Loudness.
 
 ### Crossfeed
 
 Crossfeed får lytning i hovedtelefoner til at lyde mere naturlig ved at blande lidt af den venstre kanal ind i den højre og omvendt, sådan som dine ører hører rigtige højttalere. Den er bygget på den velkendte **Bauer stereophonic-to-binaural (bs2b)**-algoritme, med kontrol over **crossfeed-niveau** og **cutoff-frekvens** og **6 forudindstillinger**, herunder de audiofil-favoritte *Chu Moy*- og *Jan Meier*-indstillinger. Den er især god på ældre, hårdt panorerede stereomix fra 1960'erne og 1970'erne.
 
-## Volumennormalisering
+## Lydstyrkenormalisering
 
-Har du nogensinde lavet en playliste, hvor ét nummer buldrer, og det næste er en hvisken? Volumennormalisering løser det. Evermusic 8.7 bruger **EBU R128-loudness-måling** (samme ITU-R BS.1770-standard, som bruges i broadcast og af streamingtjenester) til at måle hvert nummers reelle oplevede loudness og blidt styre det mod et ensartet mål.
+Har du nogensinde lavet en playliste, hvor ét nummer buldrer, og det næste er en hvisken? Lydstyrkenormalisering løser det. Evermusic 8.7 bruger **EBU R128-loudness-måling** (samme ITU-R BS.1770-standard, som bruges i broadcast og af streamingtjenester) til at måle hvert nummers reelle oplevede loudness og blidt styre det mod et ensartet mål.
 
 I modsætning til ReplayGain kræver den **ingen** tags i dine filer, og den ændrer **ikke** din lyd. Den fungerer i realtid på alt, du afspiller, inklusive skystreams og live radio, og nulstilles rent, når du spoler eller skifter numre.
 
 Fire forudindstillinger dækker de almindelige tilfælde:
 
-- **Let** – blid nivellering (mål −20 LUFS).
+- **Light** – blid nivellering (mål −20 LUFS).
 - **Standard** – standardvalget, streaming-agtig loudness (mål −16 LUFS, op til +12 dB løft for stille numre).
-- **Kraftig** – aggressiv matchning til meget blandede biblioteker (mål −14 LUFS).
-- **Nat** – mere stille og ensartet til aftenlytning ved lav lydstyrke (mål −23 LUFS).
+- **Strong** – aggressiv matchning til meget blandede biblioteker (mål −14 LUFS).
+- **Night** – mere stille og ensartet til aftenlytning ved lav lydstyrke (mål −23 LUFS).
 
 Du behøver ikke længere række ud efter lydstyrken mellem sange.
 
@@ -118,7 +118,7 @@ De skærme, du faktisk kigger på, mens du lytter – **låseskærmen**, **CarPl
 Evermusic 8.7 er bygget omkring én idé: **din musik skal lyde bedst muligt, fra enhver kilde.**
 
 1. **Hele album, som tænkt.** Ægte gapless-afspilning betyder, at livesæt, DJ-mix og konceptalbum endelig afspilles, som kunstneren masterede dem.
-2. **Et studie i lommen.** Rumklang, delay, forvrængning, kompressor, crossfeed, en redesignet equalizer og loudness-normalisering giver dig reel kontrol over din lyd, ikke bare en til/fra-kontakt.
+2. **Et studie i lommen.** Reverb, Delay, Distortion, Compressor, Crossfeed, en redesignet equalizer og loudness-normalisering giver dig reel kontrol over din lyd, ikke bare en til/fra-kontakt.
 3. **Den samme oplevelse overalt.** Lokale filer, skydrev, medieservere og internetradio kører alle gennem den samme genopbyggede motor, med præcis Spiller nu og en hurtigere CarPlay ovenpå.
 
 ## Få Evermusic 8.7
@@ -130,7 +130,7 @@ Hvis du nyder appen, så efterlad gerne en bedømmelse i App Store – det hjæl
 ## Ofte stillede spørgsmål
 
 {{% ls-details title="Hvad er nyt i Evermusic 8.7?" closed="true" %}}
-Evermusic 8.7 tilføjer ægte gapless-afspilning, fem studielydeffekter (rumklang, delay, forvrængning, kompressor og crossfeed), EBU R128-volumennormalisering, en redesignet 10-bånds equalizer med brugerdefinerede forudindstillinger og import/eksport, en genopbygget AVAudioEngine-streamingmotor med forbedret formatunderstøttelse (herunder FLAC og Ogg Vorbis), hurtigere og mere præcis CarPlay og Spiller nu, Liquid Glass-designopdateringer, opfriskede hjemmeskærms-widgets samt fejl- og lokaliseringsrettelser.
+Evermusic 8.7 tilføjer ægte gapless-afspilning, fem studielydeffekter (Reverb, Delay, Distortion, Compressor og Crossfeed), EBU R128-lydstyrkenormalisering, en redesignet 10-bånds equalizer med brugerdefinerede forudindstillinger og import/eksport, en genopbygget AVAudioEngine-streamingmotor med forbedret formatunderstøttelse (herunder FLAC og Ogg Vorbis), hurtigere og mere præcis CarPlay og Spiller nu, Liquid Glass-designopdateringer, opfriskede hjemmeskærms-widgets samt fejl- og lokaliseringsrettelser.
 {{% /ls-details %}}
 
 {{% ls-details title="Har Evermusic ægte gapless-afspilning?" closed="true" %}}
@@ -138,18 +138,18 @@ Ja. Fra og med Evermusic 8.7 er afspilning ægte gapless: der er ingen pause, kl
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydeffekter indeholder Evermusic 8.7?" closed="true" %}}
-Fem effekter i realtid: **rumklang** (13 rumforudindstillinger, wet/dry-mix), **delay/ekko** (10 forudindstillinger med delay-tid, feedback, lavpas og mix), **forvrængning** (22 karakterforudindstillinger med pre-gain og mix), **kompressor** (en fuld dynamikprocessor med tærskel, ratio, attack, release, ekspansion og makeup-gain plus 10 forudindstillinger) og **crossfeed** (Bauer bs2b-hovedtelefon-crossfeed med niveau- og cutoff-kontroller og 6 forudindstillinger). Hver effekt leveres med kuraterede forudindstillinger, og dine brugerdefinerede indstillinger huskes mellem sessioner.
+Fem effekter i realtid: **Reverb** (13 rumforudindstillinger, wet/dry-mix), **Delay/Echo** (10 forudindstillinger med delay-tid, feedback, lavpas og mix), **Distortion** (22 karakterforudindstillinger med pre-gain og mix), **Compressor** (en fuld dynamikprocessor med tærskel, ratio, attack, release, ekspansion og makeup-gain plus 10 forudindstillinger) og **Crossfeed** (Bauer bs2b-hovedtelefon-crossfeed med niveau- og cutoff-kontroller og 6 forudindstillinger). Hver effekt leveres med kuraterede forudindstillinger, og dine brugerdefinerede indstillinger huskes mellem sessioner.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er crossfeed, og hvorfor skulle jeg bruge det?" closed="true" %}}
 Crossfeed blander en lille, filtreret mængde af hver stereokanal ind i den anden, sådan som dine ører naturligt hører rigtige højttalere i et rum. I hovedtelefoner reducerer dette den overdrevne "inde i hovedet"-adskillelse af hårdt panorerede optagelser og gør lang lytning mere behagelig. Evermusic bruger den velkendte Bauer stereophonic-to-binaural (bs2b)-algoritme og indeholder forudindstillinger som Chu Moy og Jan Meier. Den er især effektiv på ældre stereomix fra 1960'erne og 1970'erne.
 {{% /ls-details %}}
 
-{{% ls-details title="Hvordan fungerer volumennormalisering i Evermusic?" closed="true" %}}
-Evermusic 8.7 måler hvert nummers oplevede loudness med EBU R128-standarden (ITU-R BS.1770) i realtid og justerer blidt niveauet mod et ensartet mål, så numre ikke springer i lydstyrke. Det kræver ingen ReplayGain-tags og ændrer ikke dine filer. Fire forudindstillinger er tilgængelige – Let (−20 LUFS), Standard (−16 LUFS), Kraftig (−14 LUFS) og Nat (−23 LUFS) – og normaliseringen nulstilles rent, når du spoler eller skifter numre.
+{{% ls-details title="Hvordan fungerer lydstyrkenormalisering i Evermusic?" closed="true" %}}
+Evermusic 8.7 måler hvert nummers oplevede loudness med EBU R128-standarden (ITU-R BS.1770) i realtid og justerer blidt niveauet mod et ensartet mål, så numre ikke springer i lydstyrke. Det kræver ingen ReplayGain-tags og ændrer ikke dine filer. Fire forudindstillinger er tilgængelige – Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) og Night (−23 LUFS) – og normaliseringen nulstilles rent, når du spoler eller skifter numre.
 {{% /ls-details %}}
 
-{{% ls-details title="Er Evermusics volumennormalisering det samme som ReplayGain?" closed="true" %}}
+{{% ls-details title="Er Evermusics lydstyrkenormalisering det samme som ReplayGain?" closed="true" %}}
 Den opnår samme mål – ensartet loudness mellem numre – men fungerer anderledes. ReplayGain er afhængig af loudness-tags gemt inde i dine filer. Evermusics normalisering måler loudness live med EBU R128, så den fungerer på enhver kilde, inklusive skystreams og internetradio, selv når filerne slet ingen tags har.
 {{% /ls-details %}}
 
@@ -170,7 +170,7 @@ CarPlay-albumcover indlæses flere gange hurtigere i lange lister og vises nu i 
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer lydeffekterne og equalizeren med skystreaming og CarPlay?" closed="true" %}}
-Ja. Effekterne, equalizeren og volumennormaliseringen kører native inde i afspilningsmotoren, så de anvendes på alt, Evermusic afspiller – lokale filer, skydrev, medieservere og internetradio – og de bliver ved med at fungere under CarPlay-afspilning og, hvor det understøttes, over AirPlay og Chromecast.
+Ja. Effekterne, equalizeren og lydstyrkenormaliseringen kører native inde i afspilningsmotoren, så de anvendes på alt, Evermusic afspiller – lokale filer, skydrev, medieservere og internetradio – og de bliver ved med at fungere under CarPlay-afspilning og, hvor det understøttes, over AirPlay og Chromecast.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Evermusic 8.7 gratis at opdatere, og hvilke enheder understøtter den?" closed="true" %}}

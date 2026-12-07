@@ -15,7 +15,7 @@ readingTime: 16
 ---
 
 
-Obrazovka Nastavení je řídicím centrem Evermusic. Odtud můžete upgradovat na Premium, konfigurovat přehrávač zvuku, spravovat hudební knihovnu, nastavit správce souborů, přizpůsobit rozhraní, aktivovat widgety a CarPlay, zálohovat data a přistupovat k nápovědě a právním informacím. Sekce jsou seskupeny pod záhlavími: **Nákupy a aktualizace**, předvolby aplikace, **Nápověda** a **Právní a soukromí**.
+Obrazovka Nastavení je řídicím centrem Evermusic. Odtud můžete upgradovat na Premium, konfigurovat přehrávač zvuku, spravovat hudební knihovnu, nastavit správce souborů, přizpůsobit rozhraní, aktivovat widgety a CarPlay, zálohovat data a přistupovat k nápovědě a právním informacím. Sekce jsou seskupeny pod záhlavími: **Nákupy a aktualizace**, předvolby aplikace, **Nápověda** a **Právní informace a soukromí**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obrazovka nastavení Evermusic" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
@@ -50,10 +50,6 @@ Můžete také klepnout na **Obnovit nákupy** v nastavení aplikace. Poté nain
 
 Pro obnovení nákupu na novém zařízení použijte **Nákupy → Obnovit nákupy**. Zobrazí se seznam vašich nákupů. Pokud něco chybí, ověřte, že zařízení je připojeno ke stejnému účtu iTunes, který byl použit k nákupům, a že je iCloud aktivován.
 
-### Vyzkoušet Premium zdarma
-
-Pomocí tohoto menu můžete po omezenou dobu upgradovat na verzi Premium zdarma. Prohlédněte si krátkou reklamu nebo sdílejte aplikaci s přáteli pro dočasné odemčení Premium.
-
 ### Nákupy
 
 Obnovte předchozí nákupy z tohoto menu. Pokud narazíte na chyby aktivace, zkuste aktivovat možnost **Obnovit nákupy při spuštění aplikace**.
@@ -78,28 +74,28 @@ Tato podsekce obsahuje obecná nastavení fronty přehrávání, zvukového výs
 
 Určuje chování přehrávače zvuku po dokončení přehrávání stopy:
 
-- **Opakovat vše** – opakuje smyčku všech stop ve frontě přehrávače.
-- **Opakovat jednu** – opakuje pouze aktuální stopu.
-- **Zastavit po skončení** – pozastaví přehrávání po dokončení aktuální stopy.
-- **Bez opakování** – nechá frontu přehrát bez opakování.
+- **Opakovat: Všechny** – opakuje smyčku všech stop ve frontě přehrávače.
+- **Opakovat: Jedna** – opakuje pouze aktuální stopu.
+- **Opakovat: Zastavit** – pozastaví přehrávání po dokončení aktuální stopy.
+- **Opakovat: Deaktivováno** – nechá frontu přehrát bez opakování.
 
 #### Režim náhodného přehrávání
 
-Přehrává stopy v náhodném pořadí. To skutečně zamíchá frontu a přehrává stopy jednu po druhé v novém pořadí. Dostupné hodnoty: **Náhodné přehrávání vypnuto** a **Náhodné přehrávání zapnuto**.
+Přehrává stopy v náhodném pořadí. To skutečně zamíchá frontu a přehrává stopy jednu po druhé v novém pořadí. Dostupné hodnoty: **Náhodně: Deaktivováno** a **Náhodně: Aktivováno**.
 
-#### Zvukový procesor
+#### Přehrávací modul
 
-Možné hodnoty: **AVFoundation** a **CoreAudio**. Ve výchozím nastavení se používá AVFoundation. Kvůli známému problému s AVFoundation na iOS 17.0–17.6 nelze crossfade přehrávání a zvukový ekvalizér používat současně. Pro použití crossfade i ekvalizéru v těchto verzích iOS přepněte na zvukový procesor CoreAudio.
+Možné hodnoty: **Standardní** (AVFoundation) a **Zvukové efekty** (CoreAudio). Ve výchozím nastavení se používá modul Standardní. Plynulé prolínání skladeb, prostorový zvuk a algoritmus změny výšky tónu fungují pouze s modulem Standardní. Přehrávání bez mezer, zvukové efekty, korekce výšky tónu a vzorkovací frekvence a počet kanálů audio výstupu fungují pouze s modulem Zvukové efekty. Když zapnete plynulé prolínání skladeb nebo přehrávání bez mezer, aplikace přepne na modul, který danou funkci podporuje. Zvukový ekvalizér funguje s oběma moduly, ale na iPhonu a iPadu s iOS 17.0–17.6 jej kvůli známé chybě iOS nelze používat současně s plynulým prolínáním: zapnutím jednoho se druhé vypne.
 
-Pokud máte problémy s gapless přehráváním pomocí AVFoundation, zkuste také CoreAudio. Jedinými omezeními CoreAudio jsou internetové streamování některých radiostanic a určité zvukové formáty, protože nepodporuje každý systémový zvukový formát (jako M4A a několik dalších).
+Jedinými omezeními modulu Zvukové efekty jsou internetové streamování některých radiostanic a určité zvukové formáty, protože nepodporuje každý systémový zvukový formát (jako M4A a několik dalších).
 
 #### Vzorkovací frekvence zvukového výstupu
 
-Nastavte vzorkovací frekvenci zvukového výstupu od 8 KHz do 384 KHz. Tato možnost je dostupná pouze při výběru procesoru CoreAudio.
+Nastavte vzorkovací frekvenci zvukového výstupu od 8 KHz do 384 KHz. Tato možnost je dostupná pouze při výběru přehrávacího modulu Zvukové efekty.
 
 #### Počet kanálů zvukového výstupu
 
-Nastavte počet kanálů zvukového výstupu — **MONO** nebo **STEREO**. Tato možnost je dostupná pouze při výběru procesoru CoreAudio.
+Nastavte počet kanálů zvukového výstupu — **MONO** nebo **STEREO**. Tato možnost je dostupná pouze při výběru přehrávacího modulu Zvukové efekty.
 
 #### Algoritmus výšky tónu
 
@@ -107,7 +103,7 @@ Vyberte algoritmus používaný pro korekci výšky tónu. Dostupné hodnoty jso
 
 #### Prostorový zvuk
 
-Prostorový zvuk využívá psychoakustické metody pro vytvoření pohlcujícího zvukového zážitku na podporovaných sluchátkách a uspořádáních reproduktorů. Možné hodnoty: **Deaktivováno**, **Mono a Stereo**, **Vícekanálový**, **Mono Stereo Vícekanálový**.
+Prostorový zvuk využívá psychoakustické metody pro vytvoření pohlcujícího zvukového zážitku na podporovaných sluchátkách a uspořádáních reproduktorů. Možné hodnoty: **Deaktivováno**, **Mono a Stereo**, **Vícekanálový**, **Mono, stereo a vícekanálový**.
 
 #### Režim zvukového výstupu
 
@@ -117,9 +113,9 @@ Dostupné pouze na iOS. Umožňuje aktivovat smíšený režim, aby se zvuk z t�
 
 Zajišťuje, že aplikace ukládá a obnovuje pozici přehrávání pro skladby v hudební knihovně.
 
-#### Uložit stav přehrávače zvuku
+#### Uložit frontu přehrávání
 
-Ukládá stav přehrávače zvuku před zavřením aplikace, čímž usnadňuje pokračování od místa, kde jste skončili.
+Ukládá frontu přehrávání před zavřením aplikace, čímž usnadňuje pokračování od místa, kde jste skončili.
 
 Po aktivaci obou těchto funkcí otevřete jakoukoli složku, album, interpreta nebo žánr. Zobrazí se akce **Pokračovat v přehrávání** v horní části obrazovky spolu s poslední uloženou skladbou a pozicí přehrávání. Klepněte na **Pokračovat v přehrávání** pro obnovení. Pro pokračování přehrávání pro jednotlivý soubor jednoduše klepněte na daný soubor.
 
@@ -139,13 +135,13 @@ Vyberte styl posouvání pro obaly alb na obrazovce přehrávače zvuku.
 
 Aktivujte extra prvky na obrazovce přehrávače zvuku. **Informace o zvukovém formátu** zobrazuje technické informace aktuálně přehrávané stopy nad uměleckým dílem; **Posuvník hlasitosti zvuku** zobrazuje posuvník zvukového výstupu pod ovládacími prvky přehrávání.
 
-#### Akce hlavní obrazovky
+#### Akce na hlavní obrazovce
 
-Konfigurujte, která tlačítka jsou viditelná na hlavní obrazovce přehrávače zvuku. Dostupné možnosti zahrnují Režim opakování a náhodného přehrávání, Další a předchozí skladba, Čas přeskočení, Časovač spánku, Google Chromecast, AirPlay a Bluetooth, Zvukový ekvalizér, Hledání, Záložky, Rychlost, Přidat záložku, Přidat do oblíbených, Komentáře a další.
+Konfigurujte, která tlačítka jsou viditelná na hlavní obrazovce přehrávače zvuku. Dostupné možnosti zahrnují Režim opakování a náhodného přehrávání, Další skladba a Předchozí skladba, Čas přeskočení, Časovač spánku, Google Chromecast, AirPlay a Bluetooth, Zvukový ekvalizér, Hledání, Záložky, Rychlost, Přidat záložku, Přidat k oblíbeným, Texty písní a další.
 
 #### Ovládací prvky přehrávání na zamykací obrazovce
 
-Vyberte, které extra ovládací prvky jsou aktivovány na zamykací obrazovce. Možné hodnoty: **Čas přeskočení**, **Přidat záložku** a **Přidat do oblíbených**.
+Vyberte, které extra ovládací prvky jsou aktivovány na zamykací obrazovce. Možné hodnoty: **Čas přeskočení**, **Přidat záložku** a **Přidat k oblíbeným**.
 
 #### Intervaly času přeskočení
 
@@ -165,7 +161,7 @@ Při aktivaci se pro načtení skladby použije přímá URL, pokud to server po
 
 #### Optimalizovat načítání souborů
 
-Při aktivaci systém optimalizuje načítání skladeb pro zvukový procesor AVFoundation, což může zlepšit stabilitu přehrávání. Aplikace využívá technologii popsanou [zde](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Při aktivaci systém optimalizuje načítání skladeb pro přehrávací modul Standardní, což může zlepšit stabilitu přehrávání. Aplikace využívá technologii popsanou [zde](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Zvukový ekvalizér
 
@@ -181,11 +177,11 @@ Upravte rychlost přehrávání přehrávače zvuku. Pro přesnější ovládán
 
 ### Crossfade přehrávání
 
-Crossfade umožňuje plynulý přechod skladeb v nepřetržitém mixu — další skladba začne hrát několik sekund před koncem aktuální. Crossfade není dostupný pro AirPlay a Google Chromecast. Na této obrazovce vyberte, jak dlouho aktuální a další skladba hrají současně. Pokud máte problémy s crossfade a zvukovým ekvalizérem současně, přepněte zvukový procesor, jak je popsáno výše.
+Crossfade umožňuje plynulý přechod skladeb v nepřetržitém mixu — další skladba začne hrát několik sekund před koncem aktuální. Crossfade není dostupný pro AirPlay a Google Chromecast. Na této obrazovce vyberte, jak dlouho aktuální a další skladba hrají současně. Crossfade funguje pouze s přehrávacím modulem Standardní a na iOS 17.0–17.6 jej nelze používat současně se zvukovým ekvalizérem (viz **Přehrávací modul** výše).
 
-### Gapless přehrávání
+### Přehrávání bez mezer
 
-Gapless přehrávání zajišťuje, že skladby hrají bez přerušení nebo ticha mezi nimi. Je perfektní pro klasickou hudbu, živé nahrávky a konceptuální alba. Pokud máte problémy s gapless přehráváním, přepněte zvukový procesor, jak je popsáno výše.
+Gapless přehrávání zajišťuje, že skladby hrají bez přerušení nebo ticha mezi nimi. Je perfektní pro klasickou hudbu, živé nahrávky a konceptuální alba. Přehrávání bez mezer funguje pouze s přehrávacím modulem Zvukové efekty. Jeho zapnutím se modul přepne na Zvukové efekty a crossfade se vypne.
 
 ### Mezipaměť přehrávání
 
@@ -199,66 +195,62 @@ Aktivujte časovač pro zastavení přehrávání po zadaném časovém limitu. 
 
 Nastavení hudební knihovny — automatická synchronizace, čtení metadat, načítání obalů alb, playlisty, nedávné a oblíbené — se nachází zde.
 
-### Čtení metadat
+### Skenování metadat
 
 Při přidávání stop do knihovny čtečka metadat je zpracovává na pozadí a organizuje je podle Interpreta, Alba, Žánru a Skladatele. Můžete upravit rychlost čtení metadat pro rychlejší načítání dat (za cenu více baterie). Čtečku metadat můžete také zcela deaktivovat a místo informací o tazích zobrazovat názvy souborů.
 
 Čtečka metadat pouze aktualizuje databázi hudební knihovny; nemění soubory uložené v cloudovém účtu nebo lokálním úložišti. Pokud potřebujete upravit metadata zvukových souborů, použijte vestavěný editor tagů prostřednictvím příslušné akce v nabídce možností.
 
-Když je zapnuto **Čtení metadat na pozadí**, čtečka pokračuje v práci v režimu na pozadí. Pokud aplikace při přehrávání spotřebovává příliš mnoho energie, iOS ji může pozastavit.
+Když je zapnuto **Skenování na pozadí**, čtečka pokračuje v práci v režimu na pozadí. Pokud aplikace při přehrávání spotřebovává příliš mnoho energie, iOS ji může pozastavit.
 
-Pokud máte velkou hudební sbírku, je vhodné provést synchronizaci metadat na desktopové verzi aplikace. Poté můžete synchronizovanou hudební knihovnu přenést do iOS pomocí funkce **Záloha a obnovení**.
+Pokud máte velkou hudební sbírku, je vhodné provést synchronizaci metadat na desktopové verzi aplikace. Poté můžete synchronizovanou hudební knihovnu přenést do iOS pomocí funkce **Zálohovat a obnovit**.
 
 Když je aktivováno **Normalizovat kódování metadat**, aplikace automaticky normalizuje kódování metadat pro všechny skladby. Opravuje to problémy, kde je kódování zvukových tagů poškozeno (např. po úpravě souborů na Windows PC) a zabraňuje zobrazování nesprávných znaků v informacích o stopách.
 
-**Načíst metadata** označí každý soubor ve vaší hudební knihovně jako chybějící metadata, čímž způsobí, že čtečka metadat obnoví každý záznam.
+**Znovu načíst metadata** označí každý soubor ve vaší hudební knihovně jako chybějící metadata, čímž způsobí, že čtečka metadat obnoví každý záznam.
 
-**Spustit čtení metadat** spustí čtečku metadat ručně. Průběh se zobrazí pod akcí.
+**Spustit skenování metadat** spustí čtečku metadat ručně. Průběh se zobrazí pod akcí.
 
-### Online synchronizace
+### Skenování cloudového úložiště
 
-Automatická online synchronizace hudby přidává stopy z připojených cloudových služeb do hudební knihovny automaticky. Pro její aktivaci otevřete nastavení hudební knihovny a vyberte složky synchronizace.
+Automatická online synchronizace hudby přidává stopy z připojených cloudových služeb do hudební knihovny automaticky. Pro její aktivaci otevřete v nastavení knihovny **Skenování cloudového úložiště** a vyberte **Cloudové složky**.
 
-S aktivovanou touto možností aplikace prohledá vybrané složky, identifikuje podporované zvukové soubory a přidá je do vaší knihovny. Synchronizaci spusťte nebo zastavte příslušnou akcí nabídky.
+S aktivovanou touto možností aplikace prohledá vybrané složky, identifikuje podporované zvukové soubory a přidá je do vaší knihovny. Synchronizaci spusťte nebo zastavte akcí **Spustit skenování** / **Zastavit skenování**.
 
-Online synchronizace běží pouze tehdy, kdy je aplikace v popředí, takže synchronizace velké knihovny může chvíli trvat. Pro urychlení nechte aplikaci otevřenou, připojte ji ke zdroji napájení a aktivujte **Obrazovka → Vždy aktivní** v nastavení.
+Online synchronizace běží pouze tehdy, kdy je aplikace v popředí, takže synchronizace velké knihovny může chvíli trvat. Pro urychlení nechte aplikaci otevřenou, připojte ji ke zdroji napájení a aktivujte **Okno → Zabránit uzamčení obrazovky** v nastavení.
 
-Alternativně proveďte online synchronizaci na desktopové verzi aplikace a přeneste hudební knihovnu do iOS pomocí **Záloha a obnovení**.
+Alternativně proveďte online synchronizaci na desktopové verzi aplikace a přeneste hudební knihovnu do iOS pomocí **Zálohovat a obnovit**.
 
-Můžete také zvolit, jak často se online synchronizace spouští. Nastavením intervalu na **Okamžitě** se synchronizace spustí pokaždé, kdy otevřete aplikaci.
+Pomocí volby **Interval skenování** můžete také zvolit, jak často se online synchronizace spouští. Nastavením intervalu na **Okamžitě** se synchronizace spustí pokaždé, kdy otevřete aplikaci.
 
-### Offline synchronizace
+### Skenování místního úložiště
 
-Konfigurujte synchronizaci offline hudby.
+Skenujte místní úložiště, včetně souborů v této aplikaci a souborů v tomto zařízení, a přidejte multimediální soubory do své knihovny.
 
-#### Synchronizované offline složky
+#### Skenování místních složek
 
-Když označíte online složku na cloudovém serveru jako dostupnou offline (pomocí nabídky Další akce), zobrazí se zde. Obsah složky se stáhne do **Lokální soubory → Offline složky**. Když se online složka změní (přidané, odebrané nebo aktualizované soubory), aplikace zkontroluje změny a aktualizuje lokální kopii na zařízení.
+Klepnutím na **Spustit skenování** prohledáte všechny lokální složky v adresáři Dokumenty aplikace pro podporované zvukové soubory. Nalezené soubory jsou automaticky přidány do hudební knihovny. Pomocí volby **Interval skenování místních složek** zvolte, jak často se to děje; **Při každém otevření aplikace** skenuje při každém spuštění. Soubory umístěné na zařízení, ale mimo adresář Dokumenty aplikace, nelze skenovat, dokud nepřipojíte jejich složku (viz níže), kvůli bezpečnostním omezením iOS/macOS.
 
-Na této obrazovce můžete ručně spustit synchronizaci offline složky, odhalit offline složku v nadřazené složce a deaktivovat offline režim pro složku. Deaktivace offline režimu odebere všechny lokální kopie souborů ze zařízení.
+#### Skenování externích složek
 
-#### Časový interval
+Skenuje složky ve vašem zařízení, které jste připojili k aplikaci. V části **Externí složky** zvolte, které připojené složky se skenují, a v části **Interval skenování externích složek**, jak často.
 
-Zvolte, jak často aplikace kontroluje offline složky pro úpravy.
-
-#### Spustit skenování lokálních složek
-
-Prohledá všechny lokální složky v adresáři Dokumenty aplikace pro podporované zvukové soubory. Nalezené soubory jsou automaticky přidány do hudební knihovny. Soubory umístěné na zařízení, ale mimo adresář Dokumenty aplikace, musí být přidány do hudební knihovny ručně, protože aplikace k nim nemá přístup kvůli bezpečnostním omezením iOS/macOS.
+Offline složky (cloudové složky, které jste zpřístupnili offline) nejsou součástí této obrazovky. Spravujte je v **Správce souborů → Synchronizované offline složky** a frekvenci jejich kontroly nastavte v **Správce souborů → Interval synchronizace offline složek**.
 
 **Důležité:** Je vhodné pravidelně zahajovat synchronizaci offline hudby, aby byla hudební knihovna aktuální s lokálními soubory.
 
 ### Personalizace
 
-Konfigurujte styl obrazovky hudební knihovny. Jsou dostupné tři možnosti: **Prostý seznam**, **Seskupený seznam** a **Záložkový seznam**. Můžete také aktivovat nebo deaktivovat obaly alb na obrazovce detailu alba.
+Konfigurujte styl obrazovky knihovny. Jsou dostupné dvě možnosti: **Jednoduchá nabídka** a **Záložkové menu**. Můžete také aktivovat nebo deaktivovat obaly alb na obrazovce detailu alba.
 
 ### Obaly alb
 
 Zvolte, jak aplikace načítá a ukládá obaly alb.
 
 - **Typ sítě** — vyberte **Wi-Fi** nebo **Wi-Fi a mobilní data** pro stahování obalů.
-- **Načítat obaly alb pro online soubory** — při aktivaci se načítají vložené obaly alb pro soubory uložené v cloudovém úložišti. To může využívat dodatečná síťová data.
+- **Načíst obaly alb pro online soubory** — při aktivaci se načítají vložené obaly alb pro soubory uložené v cloudovém úložišti. To může využívat dodatečná síťová data.
 - **Hledat ve složce** — při aktivaci, pokud stopa nemá vložený obal, aplikace hledá JPEG nebo PNG obrázky ve stejné složce a používá je jako obal alba.
-- **Kvalita obalu** — vyberte kvalitu obalů alb uložených na zařízení.
+- **Kvalita** — vyberte kvalitu obalů alb uložených na zařízení.
 - **Zobrazit ve složce** — otevře složku, kde jsou obaly alb uloženy v mezipaměti, abyste je mohli spravovat nebo zálohovat.
 - **Smazat vše** — smaže uložené obaly alb pro uvolnění úložného prostoru a nuticení aplikace je znovu načíst na vyžádání.
 
@@ -271,18 +263,18 @@ Aktivujte možnost přidat stejnou skladbu do playlistu dvakrát. Ve výchozím 
 Spravujte seznam naposledy přehrávaných skladeb.
 
 - **Smazat seznam** — smazat celý seznam naposledy přehrávaných skladeb.
-- **Změnit velikost seznamu** — nastavte počet položek zobrazených v seznamu.
-- **Exportovat seznam skladeb** — exportujte seznam naposledy přehrávaných skladeb jako M3U, CSV nebo TXT. Podrobné instrukce jsou dostupné [zde](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Počet položek v seznamu** — nastavte počet položek zobrazených v seznamu.
+- **Exportovat seznam** — exportujte seznam naposledy přehrávaných skladeb jako M3U, CSV nebo TXT. Podrobné instrukce jsou dostupné [zde](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Oblíbené
 
 Spravujte seznam oblíbených skladeb.
 
-- **Simultánní úpravy** — při aktivaci přidání skladby do oblíbených ji přidá jak do hudební knihovny, tak do sekce souborů současně.
+- **Současné úpravy** — při aktivaci přidání skladby do oblíbených ji přidá jak do hudební knihovny, tak do sekce souborů současně.
 - **Smazat seznam** — smazat celý seznam oblíbených skladeb.
-- **Exportovat seznam skladeb** — jako Nedávné, exportujte oblíbené jako M3U, CSV nebo TXT.
+- **Exportovat seznam** — jako Nedávné, exportujte oblíbené jako M3U, CSV nebo TXT.
 
-### Smazat hudební knihovnu
+### Smazat knihovnu
 
 Vymaže databázi hudební knihovny. Hudební soubory v úložišti zůstanou nedotčeny.
 
@@ -294,11 +286,11 @@ Aktivuje obrazovku ochrany heslem, pokud chcete chránit data aplikace.
 
 Sekce Správce souborů kontroluje způsob přenosu, ukládání a náhledu souborů.
 
-### Přenosy souborů
+### Typ sítě pro přenosy souborů
 
 Zvolte síťovou preferenci pro stahování souborů do zařízení.
 
-### Maximální počet paralelních úloh
+### Limit paralelního přenosu souborů
 
 Nastavte počet paralelních vláken stahování. Vyšší číslo urychluje stahování, ale vyžaduje více baterie.
 
@@ -316,13 +308,13 @@ Vyberte výchozí adresář stahování nebo nechte aplikaci, aby se ptala poka�
 
 ### Synchronizované offline složky
 
-Spravujte offline synchronizaci pro vybrané složky. Pro aktivaci offline synchronizace klepněte na tlačítko tří teček vedle složky a vyberte **Dostupný offline režim**. Nové soubory přidané do cloudové složky se automaticky stahují do zařízení. Více o offline režimech [zde](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Spravujte offline synchronizaci pro vybrané složky. Pro aktivaci offline synchronizace klepněte na tlačítko tří teček vedle složky a vyberte **Povolit offline režim**. Obsah složky se stáhne do **Místní soubory → Offline složky** a nové soubory přidané do cloudové složky se automaticky stahují do zařízení. Na této obrazovce můžete ručně spustit synchronizaci offline složky, odhalit offline složku v nadřazené složce a deaktivovat offline režim pro složku. Deaktivace offline režimu odebere všechny lokální kopie souborů ze zařízení. Více o offline režimech [zde](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Časový interval
+### Interval synchronizace offline složek
 
 Zvolte, jak často se synchronizují offline složky. **Okamžitě** spustí synchronizaci pokaždé, kdy otevřete aplikaci.
 
-### Zobrazit úplné názvy souborů
+### Zobrazit všechny přípony názvů souborů
 
 Zobrazit úplné názvy souborů včetně přípon ve správci souborů.
 
@@ -330,17 +322,17 @@ Zobrazit úplné názvy souborů včetně přípon ve správci souborů.
 
 Deaktivujte úpravu online souborů pro přepnutí do režimu pouze pro čtení pro připojené cloudové služby a zabránění náhodným mazáním. Tato akce odstraní operace úpravy souborů z uživatelského rozhraní.
 
-### Kopírovat soubory při otevírání
+### Při otevření externích souborů v této aplikaci
 
 Určete, jak aplikace zpracovává importované soubory z jiných aplikací.
 
-### Náhledy souborů
+### Úložiště miniatur
 
 Spravujte a mazejte generované náhledy souborů pro uvolnění úložného prostoru.
 
-### Smazat dočasné soubory
+### Dočasné soubory
 
-Vyčistěte složku mezipaměti aplikace pro uvolnění úložného prostoru.
+Klepnutím na **Smazat vše** vyčistíte složku mezipaměti aplikace pro uvolnění úložného prostoru.
 
 ## Editor audio tagů
 
@@ -354,11 +346,11 @@ Vyberte metodu škálování používanou při uložení obalu alba do audio tag
 
 Při aktivaci aplikace automaticky aktualizuje metadata souboru na cloudovém serveru po dokončení jeho úpravy.
 
-### Smazat soubor po úpravě online
+### Upravit online soubory
 
 Zvolte, zda má aplikace smazat staženou kopii po dokončení úpravy online souboru na cloudovém serveru.
 
-### Tlačítka hlavní obrazovky
+### Tlačítka na hlavní obrazovce
 
 Vyberte, která tlačítka jsou viditelná na hlavní obrazovce editoru audio tagů.
 
@@ -376,11 +368,11 @@ Zde změňte nastavení CarPlay. Toto menu je také dostupné uvnitř rozhraní 
 
 Konfigurujte možnosti řazení pro všechny obrazovky CarPlay.
 
-### Limit načítání obsahu
+### Počet položek na stránku
 
 Zvolte, zda aplikace používá stránkování na obrazovce CarPlay. Stránkování udržuje menu responzivní na zařízeních s omezenou pamětí a velkými knihovnami.
 
-### Barva přechodu ikon menu
+### Barevné schéma
 
 Vyberte barevné schéma pro domovskou obrazovku CarPlay.
 
@@ -388,9 +380,9 @@ Vyberte barevné schéma pro domovskou obrazovku CarPlay.
 
 Deaktivujte obrázky na obrazovce CarPlay pro optimalizaci rychlosti načítání a snížení využití paměti u velkých knihoven.
 
-### Pozastavit přehrávání při připojení
+### Pokračovat při připojení zařízení
 
-Aktivujte toto nastavení pro zabránění náhlému hlasitému zvuku při připojení zařízení k CarPlay.
+Tato možnost se nyní nachází v **Audio přehrávač → Obecné**. Ve výchozím nastavení je vypnutá: pokud bylo přehrávání pozastaveno, protože se odpojil CarPlay, sluchátka nebo jiné zvukové zařízení, po připojení zařízení se automaticky znovu nespustí, čímž se zabrání náhlému hlasitému zvuku. Zapněte ji, pokud chcete, aby přehrávání automaticky pokračovalo.
 
 ## Wi-Fi disk
 
@@ -416,21 +408,21 @@ Upravte styl pozadí aplikace. Aktuálně je jedinou možností **Rozmazaný oba
 
 Nastavte způsob zobrazení položek v seznamech. Užitečné na malých obrazovkách — aplikaci můžete nechat automaticky upravit výšku řádků na základě obsahu nebo zobrazit menší ikony v buňkách seznamu pro více prostoru pro text.
 
-### Limit načítání obsahu
+### Počet položek na stránku
 
 Ve výchozím nastavení aplikace používá stránkování pro urychlení načítání obsahu. Stránkování můžete deaktivovat pro načtení všeho najednou.
 
 ### Styl obrazovky lokálních souborů
 
-Změňte styl prezentace sekce **Lokální soubory**.
+Změňte styl prezentace sekce **Místní soubory**.
 
-### Styl obrazovky hudební knihovny
+### Styl obrazovky knihovny
 
-Přizpůsobte vzhled obrazovky **Hudební knihovny**.
+Přizpůsobte vzhled obrazovky **Knihovna** v **Knihovna → Personalizace**.
 
 ### Styl obrazovky přehrávače zvuku
 
-Konfigurujte vzhled obrazovky **Přehrávače zvuku**.
+Konfigurujte vzhled obrazovky **Audio přehrávač** v **Audio přehrávač → Personalizace**.
 
 ### Styl kontextového menu
 
@@ -438,11 +430,11 @@ Vyberte styl kontextového menu zobrazovaného při klepnutí na tlačítko Dal�
 
 ## Okno
 
-Dostupné na Mac a Catalyst. Konfigurujte předvolby relacionované s okny, jako výchozí velikost a chování při spuštění.
+Konfigurujte předvolby související s okny. Na iPadu a Macu otevře **Nové okno** další okno aplikace, takže můžete pracovat ve více zobrazeních vedle sebe. Na iPhonu a iPadu tato obrazovka obsahuje také **Zabránit uzamčení obrazovky** (viz níže).
 
-## Obrazovka
+## Zabránit uzamčení obrazovky
 
-Zvolte, zda má obrazovka zůstat aktivní při používání aplikace. Užitečné při skenování velkých knihoven nebo provádění prolongovaných prací s editací tagů.
+Nachází se v části **Okno** na iPhonu a iPadu. Zvolte, zda má obrazovka zůstat aktivní při používání aplikace. Užitečné při skenování velkých knihoven nebo provádění prolongovaných prací s editací tagů.
 
 ## Přístupnost
 
@@ -452,7 +444,7 @@ Aktivujte **Textový režim** pro skrytí všech obrázků v uživatelském rozh
 
 Změňte jazyk aplikace a přepište výchozí jazyk systému. Aplikace aktuálně podporuje následující lokalizace: afrikánštinu, akan, albánštinu, amharštinu, arabštinu, arménštinu, ásámštinu, ajmarštinu, ázerbájdžánštinu, bambaru, bengálštinu, baskičtinu, běloruštinu, bosenštinu, bulharštinu, barmštinu, katalánštinu, cebuánštinu, zjednodušenou čínštinu, tradiční čínštinu, korsičtinu, chorvatštinu, češtinu, dánštinu, divehi, dogri, holandštinu, angličtinu, esperanto, estonštinu, ewe, filipínštinu, finštinu, francouzštinu, galicijštinu, ganda, gruzínštinu, němčinu, řečtinu, guaraní, gudžarátštinu, haitskou kreolštinu, hausu, havajštinu, hebrejštinu, hindštinu, hmong, maďarštinu, islandštinu, igbo, iloko, indonéštinu, irštinu, italštinu, japonštinu, javánštinu, kannadu, kazašštinu, khmerštinu, kinyarwandu, korejštinu, krio, kurdštinu, soranský kurdský dialekt, kyrgyzštinu, laoštinu, latinu, lotyštinu, lingalu, litevštinu, lucemburštinu, makedonštinu, maithili, malgaštinu, malajštinu, malajálamštinu, maltštinu, maorštinu, marátštinu, mizo, mongolštinu, nepálštinu, severní sotho, norský bokmål, nyanku, odia, oromo, paštštinu, perštinu, polštinu, portugalštinu, pandžábštinu, rumunštinu, ruštinu, samojštinu, sanskrit, skotskou gaelštinu, srbštinu, shona, sindhi, sinhálštinu, slovenštinu, slovinštinu, somálštinu, jižní sotho, španělštinu, sundánštinu, svahilštinu, švédštinu, tádžičtinu, tamilštinu, tatarštinu, telugu, thajštinu, tsonga, turečtinu, turkmenštinu, ukrajijiš, urdštinu, ujgurštinu, uzbečtinu, vietnamštinu, velštinu, xhosa, jidiš, joruba, zulu.
 
-## Záloha a obnovení
+## Zálohovat a obnovit
 
 Zazálohujte všechna data aplikace nebo je migrujte na jiné zařízení. Můžete zvolit, co zahrnout:
 
@@ -466,7 +458,7 @@ Pro obnovení dat aplikace na novém zařízení přesuňte záložní soubor na
 
 Máme podrobný průvodce krok za krokem zde: [Jak přenést hudební knihovnu mezi zařízeními v Evermusic: Průvodce krok za krokem](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Nápověda
+## Uživatelská příručka
 
 Otevřete průvodce aplikací pro pomoc a pokyny k efektivnímu používání aplikace.
 
@@ -482,7 +474,7 @@ Máte zpětnou vazbu nebo potřebujete pomoc? Odešlete zpětnou vazbu našemu t
 
 Sdílejte aplikaci s přáteli, aby jste pomohli šířit povědomí.
 
-## Objevit více aplikací
+## Získat více aplikací
 
 Prozkoumejte další aplikace Everappz.
 

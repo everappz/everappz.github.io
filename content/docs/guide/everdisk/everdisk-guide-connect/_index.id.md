@@ -8,7 +8,7 @@ readingTime: 11
 ---
 
 
-Setelah Anda mengetuk **Mulai** di layar [Berbagi](/docs/guide/everdisk/everdisk-guide-sharing), perangkat lain bisa terhubung ke file Anda dengan lima cara berbeda. Pilih metode yang sesuai dengan perangkat yang ingin Anda gunakan. Dalam setiap kasus, **alamat** persis yang Anda butuhkan ditampilkan di bagian **Cara Terhubung** pada layar Berbagi.
+Setelah Anda mengetuk **Mulai** di layar [Berbagi](/docs/guide/everdisk/everdisk-guide-sharing), perangkat lain bisa terhubung ke file Anda dengan lima cara berbeda. Pilih metode yang sesuai dengan perangkat yang ingin Anda gunakan. Dalam setiap kasus, **alamat** persis yang Anda butuhkan ditampilkan di bagian **Cara Menghubungkan** pada layar Berbagi.
 
 > Kedua perangkat harus berada di **jaringan Wi-Fi yang sama** - atau, untuk Mac, terhubung dengan **kabel USB** (lihat bagian terakhir).
 
@@ -16,7 +16,7 @@ Setelah Anda mengetuk **Mulai** di layar [Berbagi](/docs/guide/everdisk/everdisk
 
 Gunakan ini untuk menampilkan foto, video, dan musik di smart TV atau media player.
 
-1. Di **Pengaturan → Berbagi → Koneksi**, pastikan **TV & Pusat Media** aktif (aktif secara default).
+1. Di **Pengaturan → Berbagi → Koneksi**, pastikan **TV & Media Center** aktif (aktif secara default).
 2. Di layar Berbagi, ketuk **Mulai**.
 3. Di TV Anda, buka media player bawaannya atau aplikasi media server (mungkin bernama Media Player, SmartShare, AllShare, atau semacamnya).
 4. Perangkat Anda muncul dalam daftar media server dengan namanya (misalnya "Speedy-Hare"). Pilih perangkat itu.
@@ -44,7 +44,7 @@ Di peramban, orang lain bisa:
 - Membuka foto ke **galeri** layar penuh dengan geser, cubit untuk memperbesar, dan slideshow.
 - Memutar musik di **pemutar** bawaan dengan antrean, acak, dan ulang.
 - **Mengunduh** file mana pun, atau mengunduh seluruh folder (atau beberapa item terpilih) sebagai satu **Archive.zip**.
-- **Mengunggah** file kembali ke perangkat Anda - hanya jika Anda mengaktifkan **Pengeditan File** (lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access)).
+- **Mengunggah** file kembali ke perangkat Anda - hanya jika Anda mengaktifkan **Pengeditan Berkas** (lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Menggunakannya sebagai network drive (WebDAV)
 
@@ -70,7 +70,7 @@ Gunakan ini agar perangkat Anda muncul sebagai disk biasa di Mac, PC Windows, at
 1. Buka pengelola file Anda lalu pilih **Connect to Server** (atau gunakan `davs://` / `dav://`).
 2. Masukkan alamat WebDAV yang ditampilkan di Everdisk.
 
-Apakah koneksinya hanya-baca atau dua arah tergantung pada pengaturan **Pengeditan File**. Jika diaktifkan, Anda bisa menyalin file ke perangkat Anda serta mengganti nama atau menghapusnya; jika dimatikan, drive bersifat hanya-baca.
+Apakah koneksinya hanya-baca atau dua arah tergantung pada pengaturan **Pengeditan Berkas**. Jika diaktifkan, Anda bisa menyalin file ke perangkat Anda serta mengganti nama atau menghapusnya; jika dimatikan, drive bersifat hanya-baca.
 
 ## Terhubung lewat SMB (network drive terenkripsi)
 
@@ -83,7 +83,7 @@ SMB adalah network drive untuk Mac, Windows, dan Linux, dibangun di atas berbagi
    - **Windows:** buka **File Explorer**, klik kanan **This PC** lalu pilih **Map network drive**, lalu masukkan `\\<address>\Share` menggunakan host dan nama share dari layar Berbagi (atau ketik alamat `smb://` di bilah alamat).
    - **Linux:** di pengelola file Anda pilih **Connect to Server** dan masukkan alamatnya.
 4. Masukkan login dan kata sandi jika Anda mengaturnya, atau terhubung sebagai tamu.
-5. Share tersebut bernama **Share**. Dengan **Pengeditan File** aktif, Anda bisa menyalin file ke dua arah; jika dimatikan, drive bersifat hanya-baca.
+5. Share tersebut bernama **Share**. Dengan **Pengeditan Berkas** aktif, Anda bisa menyalin file ke dua arah; jika dimatikan, drive bersifat hanya-baca.
 
 **Aktifkan enkripsi (disarankan di Wi-Fi yang tidak tepercaya)**
 
@@ -91,7 +91,7 @@ SMB adalah satu-satunya koneksi Everdisk yang bisa dienkripsi. Untuk melindungi 
 
 1. Di **Pengaturan → Berbagi → Akses**, atur **Info Masuk** dan **Kata Sandi** - koneksi terenkripsi tidak bisa anonim.
 2. Di **Pengaturan → Berbagi**, aktifkan **Wajibkan enkripsi SMB**.
-3. **Hentikan lalu Mulai** berbagi lagi agar perubahannya berlaku.
+3. **Berhenti lalu Mulai** berbagi lagi agar perubahannya berlaku.
 
 Klien Anda harus mendukung SMB3 - Finder di Mac modern, atau **Windows 10 dan yang lebih baru**. Enkripsi SMB adalah fitur Premium.
 
@@ -99,7 +99,7 @@ Klien Anda harus mendukung SMB3 - Finder di Mac modern, atau **Windows 10 dan ya
 
 Gunakan ini untuk aplikasi pengelola file dan transfer yang memakai FTP (misalnya FileZilla atau Cyberduck di komputer).
 
-1. Di **Pengaturan → Berbagi → Koneksi**, pastikan **Aplikasi & Perangkat Lain** aktif.
+1. Di **Pengaturan → Berbagi → Koneksi**, pastikan **Aplikasi dan perangkat lain** aktif.
 2. Ketuk **Mulai** dan catat alamat **FTP**.
 3. Di aplikasi FTP Anda, tambahkan koneksi baru menggunakan alamat tersebut.
 4. Masukkan login dan kata sandi jika Anda mengaturnya, atau biarkan kosong untuk akses anonim.

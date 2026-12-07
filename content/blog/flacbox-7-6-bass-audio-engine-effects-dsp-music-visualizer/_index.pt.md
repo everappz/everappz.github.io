@@ -14,15 +14,15 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Resumo:** O [Flacbox 7.6](/products/flacbox) é a nossa maior atualização de sempre para o leitor de áudio hi-res para iPhone, iPad e Mac, e está construído em torno de um novíssimo **motor de áudio BASS™** para escuta sem perdas e em alta resolução. Pode selecionar o motor BASS™ como núcleo de reprodução alternativo para desbloquear uma cadeia completa de **efeitos de áudio em tempo real**, um **processador DSP com 14 filtros**, um **visualizador de música ao vivo em ecrã inteiro** e a reprodução da clássica **música tracker e MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). A atualização adiciona também **nivelamento automático de volume baseado no loudness**, um **conjunto de estúdio com onze efeitos** (reverb, delay, eco multitap, chorus, flanger, phaser, auto-wah, distorção, compressor, rotação estéreo e crossfeed), um **design renovado dos efeitos e do equalizador** com deslizadores modernos em estilo vidro, e **melhorias no CarPlay**, incluindo definições de DSP no carro e controlos mais precisos no ecrã de bloqueio, no relógio e no carro. Nos bastidores: uma base de streaming mais fiável, melhor gestão de tipos de ficheiro, localização mais abrangente e muitas correções de estabilidade e desempenho.
+**Resumo:** O [Flacbox 7.6](/products/flacbox) é a nossa maior atualização de sempre para o leitor de áudio hi-res para iPhone, iPad e Mac, e está construído em torno de um novíssimo **motor de áudio BASS™** para escuta sem perdas e em alta resolução. Pode selecionar o motor BASS™ como núcleo de reprodução alternativo para desbloquear uma cadeia completa de **efeitos de áudio em tempo real**, um **processador DSP com 14 filtros**, um **visualizador de música ao vivo em ecrã inteiro** e a reprodução da clássica **música tracker e MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). A atualização adiciona também **nivelamento automático de volume baseado no loudness**, um **conjunto de estúdio com onze efeitos** (reverb, delay, eco multitap, chorus, flanger, phaser, auto-wah, distorção, compressor, rotação estéreo e crossfeed), um **design renovado dos efeitos e do equalizador** com deslizadores modernos em estilo vidro, e **melhorias no CarPlay**, incluindo definições de DSP no carro e controlos mais precisos no ecrã bloqueado, no relógio e no carro. Nos bastidores: uma base de streaming mais fiável, melhor gestão de tipos de ficheiro, localização mais abrangente e muitas correções de estabilidade e desempenho.
 
 ---
 
 ## Olá a todos!
 
-O Flacbox 7.6 já está disponível para descarregar e esta é a nossa maior atualização de sempre. Está construída em torno de um novíssimo **motor de áudio BASS™** para escuta sem perdas e em alta resolução — um núcleo de reprodução profissional que pode escolher como alternativa ao motor existente. Ao selecioná-lo, desbloqueia uma cadeia completa de efeitos de áudio em tempo real, processamento DSP e visualização ao vivo, e até adiciona a reprodução da clássica música tracker e MOD. A sua música agora soa muito bem *e* fica muito bem.
+O Flacbox 7.6 já está disponível para transferir e esta é a nossa maior atualização de sempre. Está construída em torno de um novíssimo **motor de áudio BASS™** para escuta sem perdas e em alta resolução — um núcleo de reprodução profissional que pode escolher como alternativa ao motor existente. Ao selecioná-lo, desbloqueia uma cadeia completa de efeitos de áudio em tempo real, processamento DSP e visualização ao vivo, e até adiciona a reprodução da clássica música tracker e MOD. A sua música agora soa muito bem *e* fica muito bem.
 
-[Descarregue o Flacbox 7.6 na App Store](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) ou atualize a partir da sua versão atual. Os utilizadores de Mac podem obter a [versão para desktop aqui](https://apps.apple.com/app/apple-store/id1594027432?pt=95781850&ct=everappzcom&mt=8). O Flacbox é gratuito para descarregar, com atualizações opcionais dentro da app para funcionalidades avançadas.
+[Transfira o Flacbox 7.6 na App Store](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) ou atualize a partir da sua versão atual. Os utilizadores de Mac podem obter a [versão para desktop aqui](https://apps.apple.com/app/apple-store/id1594027432?pt=95781850&ct=everappzcom&mt=8). O Flacbox é gratuito para transferir, com atualizações opcionais dentro da app para funcionalidades avançadas.
 
 ## Novo Motor de Áudio BASS™
 
@@ -47,10 +47,10 @@ Para os seus **ficheiros locais, o Flacbox pré-analisa a sua biblioteca** de mo
 
 Quatro predefinições cobrem os casos mais comuns:
 
-- **Ligeiro** — nivelamento suave (alvo −20 LUFS, até +6 dB de ganho).
-- **Padrão** — a predefinição, com loudness ao estilo do streaming (alvo −16 LUFS, até +12 dB de ganho para faixas silenciosas).
-- **Forte** — equalização agressiva para bibliotecas muito mistas (alvo −14 LUFS, até +18 dB).
-- **Noite** — mais silencioso e consistente para escuta noturna a baixo volume (alvo −23 LUFS).
+- **Light** — nivelamento suave (alvo −20 LUFS, até +6 dB de ganho).
+- **Standard** — a predefinição, com loudness ao estilo do streaming (alvo −16 LUFS, até +12 dB de ganho para faixas silenciosas).
+- **Strong** — equalização agressiva para bibliotecas muito mistas (alvo −14 LUFS, até +18 dB).
+- **Night** — mais silencioso e consistente para escuta noturna a baixo volume (alvo −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Novo Conjunto de Efeitos de Áudio
 
@@ -63,7 +63,7 @@ O Flacbox 7.6 adiciona um conjunto de **onze efeitos de áudio em tempo real** q
 - **Flanger** — o «whoosh» varrido e a lembrar um jato, criado por um delay curto modulado.
 - **Phaser** — um movimento suave e rodopiante ao longo do espectro de frequências.
 - **Auto-wah** — um varrimento de filtro guiado pela envolvente que reage à dinâmica da música.
-- **Distorção** — desde um calor e uma aspereza subtis até um carácter lo-fi completo.
+- **Distortion** — desde um calor e uma aspereza subtis até um carácter lo-fi completo.
 - **Compressor** — nivela as passagens altas e baixas para um som mais controlado e à frente.
 - **Rotação estéreo** — move o som pelo campo estéreo para uma imagem ampla e em movimento.
 - **Crossfeed** — mistura um pouco de cada canal no outro, para que as gravações com panorâmica extrema soem **mais naturais nos auscultadores**, mais próximas de como ouve colunas reais numa sala.
@@ -76,7 +76,7 @@ Para os ouvintes que querem ir mais fundo, o Flacbox 7.6 introduz um **processad
 
 Os 14 filtros DSP em tempo real são:
 
-1. **Ganho** — ajuste de nível para a cadeia.
+1. **Gain** — ajuste de nível para a cadeia.
 2. **Filtro passa-baixo** — corta os agudos acima de uma frequência escolhida.
 3. **Filtro passa-alto** — corta os graves abaixo de uma frequência escolhida.
 4. **Filtro passa-banda** — mantém uma banda e remove o resto.
@@ -88,8 +88,8 @@ Os 14 filtros DSP em tempo real são:
 10. **Bit crusher** — carácter digital retro e lo-fi deliberado.
 11. **Tremolo** — modulação rítmica do volume.
 12. **Delay** — um eco ao nível do DSP que pode colocar em qualquer ponto da cadeia.
-13. **Modulador em anel** — texturas metálicas, sineiras e experimentais.
-14. **Largura estéreo** — estreite ou alargue a imagem estéreo.
+13. **Ring modulator** — texturas metálicas, sineiras e experimentais.
+14. **Stereo width** — estreite ou alargue a imagem estéreo.
 
 Juntamente com o [equalizador de 10 bandas](#refreshed-design) e o [conjunto de efeitos](#new-audio-effects-suite), o processador DSP transforma o Flacbox numa verdadeira **estação de trabalho de áudio móvel** para a sua biblioteca sem perdas.
 
@@ -113,7 +113,7 @@ Ouvir na estrada fica melhor no 7.6:
 
 - **Definições de DSP no CarPlay** — aceda à sua configuração de DSP em segurança a partir do ecrã do carro.
 - **Imagem de álbum e A reproduzir corrigidas** — a capa do álbum e o ecrã A reproduzir são apresentados corretamente.
-- **Controlos mais precisos no ecrã de bloqueio, no relógio e no carro** — o título, a imagem e o estado de reprodução mantêm-se sincronizados no Ecrã de bloqueio, no Apple Watch e nos controlos do carro.
+- **Controlos mais precisos no ecrã bloqueado, no relógio e no carro** — o título, a imagem e o estado de reprodução mantêm-se sincronizados no Ecrã bloqueado, no Apple Watch e nos controlos do carro.
 
 ## Outras Melhorias
 
@@ -133,7 +133,7 @@ O Flacbox 7.6 está construído em torno de uma ideia: **a sua biblioteca sem pe
 
 ## Obtenha o Flacbox 7.6
 
-[**Descarregue o Flacbox na App Store**](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) ou atualize dentro da App Store. Os utilizadores de Mac podem obter a [versão para desktop aqui](https://apps.apple.com/app/apple-store/id1594027432?pt=95781850&ct=everappzcom&mt=8). O Flacbox é gratuito para descarregar, com atualizações opcionais dentro da app para funcionalidades avançadas.
+[**Transfira o Flacbox na App Store**](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) ou atualize dentro da App Store. Os utilizadores de Mac podem obter a [versão para desktop aqui](https://apps.apple.com/app/apple-store/id1594027432?pt=95781850&ct=everappzcom&mt=8). O Flacbox é gratuito para transferir, com atualizações opcionais dentro da app para funcionalidades avançadas.
 
 Obrigado por usar o Flacbox. A sua música agora soa muito bem e fica muito bem, com um motor de nível profissional, um conjunto completo de efeitos e filtros DSP, e um visualizador ao vivo a condizer. Se gostar da app, deixe uma avaliação na App Store — ajuda mesmo. Tem sugestões ou deparou-se com um problema? Envie-nos um e-mail para **support@everappz.com**. Lemos todas as mensagens.
 
@@ -152,7 +152,7 @@ O Flacbox continua a ser um leitor hi-res e sem perdas, suportando **FLAC, DSD, 
 {{% /ls-details %}}
 
 {{% ls-details title="Como funciona o nivelamento automático de volume no Flacbox?" closed="true" %}}
-O Flacbox 7.6 usa a **medição de loudness EBU R128** (a norma ITU-R BS.1770) para manter faixas de álbuns diferentes a um volume percecionado consistente, para que não tenha de ajustar o volume entre músicas. Para os **ficheiros locais, a sua biblioteca é pré-analisada** de modo que a reprodução começa já nivelada — não há atraso enquanto a app mede o loudness depois de a faixa começar. Estão disponíveis quatro predefinições — **Ligeiro** (−20 LUFS), **Padrão** (−16 LUFS), **Forte** (−14 LUFS) e **Noite** (−23 LUFS) — e funciona em bibliotecas mistas, coletâneas e sessões aleatórias.
+O Flacbox 7.6 usa a **medição de loudness EBU R128** (a norma ITU-R BS.1770) para manter faixas de álbuns diferentes a um volume percecionado consistente, para que não tenha de ajustar o volume entre músicas. Para os **ficheiros locais, a sua biblioteca é pré-analisada** de modo que a reprodução começa já nivelada — não há atraso enquanto a app mede o loudness depois de a faixa começar. Estão disponíveis quatro predefinições — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) e **Night** (−23 LUFS) — e funciona em bibliotecas mistas, coletâneas e sessões aleatórias.
 {{% /ls-details %}}
 
 {{% ls-details title="Que efeitos de áudio existem no Flacbox 7.6?" closed="true" %}}
@@ -176,7 +176,7 @@ Sim. Quando usa o novo motor BASS™, o Flacbox 7.6 oferece **controlo preciso e
 {{% /ls-details %}}
 
 {{% ls-details title="O que melhorou no CarPlay no Flacbox 7.6?" closed="true" %}}
-O CarPlay agora inclui **definições de DSP** para que possa aceder à sua configuração a partir do carro, **apresentação corrigida da imagem de álbum e do A reproduzir**, e **controlos mais precisos no ecrã de bloqueio, no Apple Watch e no carro** que se mantêm sincronizados com a reprodução. Combinado com a base de streaming mais fiável, ouvir a sua biblioteca sem perdas na estrada é mais suave.
+O CarPlay agora inclui **definições de DSP** para que possa aceder à sua configuração a partir do carro, **apresentação corrigida da imagem de álbum e do A reproduzir**, e **controlos mais precisos no ecrã bloqueado, no Apple Watch e no carro** que se mantêm sincronizados com a reprodução. Combinado com a base de streaming mais fiável, ouvir a sua biblioteca sem perdas na estrada é mais suave.
 {{% /ls-details %}}
 
 {{% ls-details title="Os efeitos, o DSP e o equalizador funcionam com streaming na nuvem?" closed="true" %}}

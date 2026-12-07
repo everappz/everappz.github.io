@@ -24,7 +24,7 @@ Bluesound VAULT có ổ cứng bên trong và hoạt động như một thiết 
 
    ![Ứng dụng Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Mở màn hình "Kết nối" và chọn mục menu "Kết nối dịch vụ đám mây".
+4. Mở màn hình "Kết nối" và chọn mục menu "Kết nối một dịch vụ lưu trữ đám mây".
 
    ![Màn hình Kết nối Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

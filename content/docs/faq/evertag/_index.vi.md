@@ -40,7 +40,7 @@ Bố cục thích ứng với thiết bị: thanh tab dưới cùng trên iPhone
 {{% ls-details title="Evertag có miễn phí không?" closed="true" %}}
 Có, Evertag **miễn phí tải xuống** với các giao dịch mua trong ứng dụng tùy chọn để xóa giới hạn. Ứng dụng cung cấp giao dịch mua **trọn đời một lần** và hai tùy chọn đăng ký (hàng tháng và hàng năm) để bạn có thể chọn gói phù hợp nhất với mình. Giá có thể thay đổi theo quốc gia hoặc vùng lãnh thổ, và **Family Sharing được bật** cho mọi gói — chia sẻ Premium với tối đa năm thành viên gia đình.<br><br>
 
-Giao dịch mua trọn đời và đăng ký được chia sẻ giữa iOS và Mac qua iCloud. Nếu bạn đã trả tiền trên iOS, hãy cài đặt phiên bản ứng dụng mới nhất, đảm bảo iCloud được bật và đợi khoảng một phút để giao dịch mua của bạn được tải lên — sau đó khởi động ứng dụng trên Mac (cùng Apple ID + iCloud) và Premium sẽ kích hoạt tự động. Bạn cũng có thể nhấn **Cài đặt → Giao dịch mua → Khôi phục giao dịch mua** bất cứ lúc nào.<br><br>
+Giao dịch mua trọn đời và đăng ký được chia sẻ giữa iOS và Mac qua iCloud. Nếu bạn đã trả tiền trên iOS, hãy cài đặt phiên bản ứng dụng mới nhất, đảm bảo iCloud được bật và đợi khoảng một phút để giao dịch mua của bạn được tải lên — sau đó khởi động ứng dụng trên Mac (cùng Apple ID + iCloud) và Premium sẽ kích hoạt tự động. Bạn cũng có thể nhấn **Cài đặt → Giao dịch mua → Khôi phục giao dịch mua hàng** bất cứ lúc nào.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Sự khác biệt giữa Evertag Free và Evertag Premium là gì?" closed="true" %}}
@@ -58,7 +58,7 @@ Tất cả tùy chọn Premium đều mở khóa cùng một bộ tính năng. M
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để khôi phục giao dịch mua Premium trên iPhone, iPad hoặc Mac mới?" closed="true" %}}
-Đăng nhập vào **cùng Apple ID** bạn đã sử dụng cho giao dịch mua ban đầu và nhấn **Cài đặt → Giao dịch mua → Khôi phục giao dịch mua** trong Evertag.<br><br>
+Đăng nhập vào **cùng Apple ID** bạn đã sử dụng cho giao dịch mua ban đầu và nhấn **Cài đặt → Giao dịch mua → Khôi phục giao dịch mua hàng** trong Evertag.<br><br>
 
 Nếu việc khôi phục không trả lại trạng thái Premium của bạn:<br>
 • Đảm bảo iCloud được bật trên thiết bị mới — Evertag đồng bộ dữ liệu mua hàng qua iCloud.<br>
@@ -88,7 +88,7 @@ Evertag sử dụng bộ dịch vụ tối thiểu để phân tích và báo c�
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể bảo vệ Evertag bằng mật khẩu hoặc Face ID không?" closed="true" %}}
-Có. Mở **Cài đặt → Mật khẩu** và đặt mã 4 hoặc 6 chữ số. Sau khi được bật, Evertag sẽ yêu cầu mật khẩu (hoặc Face ID / Touch ID, nếu bạn chọn tham gia) mỗi khi ứng dụng được đưa lên nền trước.<br><br>
+Có. Mở **Cài đặt → Mã truy cập** và đặt mã 4 hoặc 6 chữ số. Sau khi được bật, Evertag sẽ yêu cầu mật khẩu (hoặc Face ID / Touch ID, nếu bạn chọn tham gia) mỗi khi ứng dụng được đưa lên nền trước.<br><br>
 
 Mật khẩu được lưu trữ cục bộ trong iOS Keychain — không có khôi phục trực tuyến. Tắt nó từ cùng một màn hình Cài đặt nếu bạn không còn cần bảo vệ nữa.<br><br>
 {{% /ls-details %}}
@@ -117,7 +117,7 @@ Có. Mở **Cài đặt → Trình chỉnh sửa thẻ âm thanh → Tùy chọn
 • **ID3v2.4 bật** (mặc định) — tiêu chuẩn hiện đại với hỗ trợ UTF-8 đầy đủ, khung đa giá trị và siêu dữ liệu phong phú hơn. Lý tưởng cho các trình phát nhạc trên máy tính để bàn hiện tại, trình quản lý âm nhạc và hầu hết các hệ thống âm thanh xe hơi hiện đại.<br>
 • **ID3v2.4 tắt** — lưu thẻ theo định dạng **ID3v2.3** được hỗ trợ rộng rãi hơn. Sử dụng tùy chọn này nếu thiết bị cũ hơn, đầu máy xe hơi hoặc phần mềm DJ hiển thị thẻ trống sau khi chỉnh sửa.<br><br>
 
-Cùng trang cài đặt hiển thị tùy chọn **Thẻ trùng lặp**, ghi siêu dữ liệu thông thường vào cả hai phần ID3 của tệp để có khả năng tương thích tối đa với các trình phát cũ.<br><br>
+Cùng trang cài đặt hiển thị tùy chọn **Nhân bản thẻ**, ghi siêu dữ liệu thông thường vào cả hai phần ID3 của tệp để có khả năng tương thích tối đa với các trình phát cũ.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag có thể sửa các ký tự bị lỗi hoặc hỏng trong thẻ âm thanh (tiếng Cyrillic, Trung Quốc, Nhật Bản, v.v.) không?" closed="true" %}}
@@ -140,7 +140,7 @@ Bạn cũng có thể kết nối bất kỳ NAS cá nhân, Apple Time Capsule h
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để thêm tài khoản đám mây mới?" closed="true" %}}
-Mở tab **Kết nối** → nhấn **Kết nối với bộ nhớ đám mây** → chọn nhà cung cấp từ danh sách (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru hoặc Baidu Pan) → đăng nhập trên trang chính thức của nhà cung cấp → nhấn **Hoàn tất**.<br><br>
+Mở tab **Tệp** → nhấn **Kết nối một dịch vụ lưu trữ đám mây** →  chọn nhà cung cấp từ danh sách (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru hoặc Baidu Pan) → đăng nhập trên trang chính thức của nhà cung cấp → nhấn **Xong**.<br><br>
 
 Nếu kết nối thất bại, kiểm tra lại kết nối internet và thông tin đăng nhập, và đảm bảo xác thực hai yếu tố được thiết lập đúng cho dịch vụ đó. Trong phiên bản **Premium** bạn có thể thêm số lượng tài khoản không giới hạn và ghim các thư mục lồng sâu vào danh sách **Truy cập Nhanh** ở đầu màn hình Kết nối để duyệt một lần nhấn.<br><br>
 {{% /ls-details %}}
@@ -160,11 +160,11 @@ Bạn có thể kiểm soát cách lưu hoạt động trong **Cài đặt → T
 {{% ls-details title="Tôi có thể sử dụng Evertag với NAS như Synology, QNAP, Asustor hoặc Apple Time Capsule không?" closed="true" %}}
 Có. Kết nối bất kỳ NAS nào bằng **SMB** hoặc **WebDAV** — đây là hai giao thức mà mọi nhà cung cấp NAS lớn (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) hỗ trợ sẵn.<br><br>
 
-• **SMB** — nhấn **Kết nối với bộ nhớ đám mây → SMB**, nhập `smb://nas-ip-address/shared-folder-name`, chọn phiên bản giao thức (Auto / SMB1 / SMB2), nhập tên đăng nhập + mật khẩu, nhấn **Hoàn tất**. Hướng dẫn đầy đủ: [Phát nhạc từ Mac hoặc PC qua SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → SMB**, nhập `smb://nas-ip-address/shared-folder-name`, chọn phiên bản giao thức (Phiên bản tự động / SMB1 / SMB2), nhập tên đăng nhập + mật khẩu, nhấn **Xong**. Hướng dẫn đầy đủ: [Phát nhạc từ Mac hoặc PC qua SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — quy trình tương tự, nhưng nhập `http://server-name` hoặc `https://server-name` cho SSL. Hướng dẫn đầy đủ: [Kết nối bộ nhớ NAS qua WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — được hỗ trợ như tích hợp hạng nhất (tách biệt với WebDAV chung). Hướng dẫn đầy đủ: [Kết nối Synology NAS và nghe nhạc trên iPhone hoặc Mac của bạn](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Các thiết bị phát trên mạng nội bộ cũng tự động xuất hiện trong phần **Thiết bị có sẵn** của màn hình Kết nối.<br><br>
+Các thiết bị phát trên mạng nội bộ cũng tự động xuất hiện trong **Thiết bị có sẵn** ở phần **Mạng cục bộ** của tab Tệp.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tự động cập nhật siêu dữ liệu tệp trên dịch vụ đám mây sau khi chỉnh sửa?" closed="true" %}}
@@ -182,7 +182,7 @@ Kết hợp điều này với **Cài đặt → Trình chỉnh sửa thẻ âm 
 
 Những điều khác cần xác minh:<br>
 • Bạn có **quyền ghi** cho thư mục đám mây. Một số điểm mount WebDAV / SMB chỉ đọc / chia sẻ sẽ chấp nhận tải lên im lặng nhưng hủy bỏ nó.<br>
-• Nhà cung cấp đám mây chưa đăng xuất bạn ra khỏi tài khoản — mở tài khoản và xác thực lại từ **Kết nối → … → Cài đặt**.<br>
+• Nhà cung cấp đám mây chưa đăng xuất bạn ra khỏi tài khoản — mở tài khoản và xác thực lại từ **Tệp → … → Cài đặt**.<br>
 • Ứng dụng máy tính để bàn hoặc web của dịch vụ đám mây có thể vẫn đang đồng bộ phiên bản cũ. Đợi một phút và làm mới.<br>
 • Nếu bạn đang sử dụng **iCloud Drive**, tệp có thể vẫn đang tải lên từ thiết bị khác. Mở tệp trong ứng dụng iOS Files và xác nhận chỉ báo đồng bộ không còn quay nữa.<br><br>
 
@@ -190,7 +190,7 @@ Vẫn bị kẹt? Sử dụng **Cài đặt → Gửi Phản hồi** với đị
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tải xuống tệp từ bộ nhớ đám mây?" closed="true" %}}
-Bạn cần ít nhất một tài khoản đám mây được kết nối trước — mở màn hình **Kết nối** và thêm nhà cung cấp.<br><br>
+Bạn cần ít nhất một tài khoản đám mây được kết nối trước — mở tab **Tệp** và thêm nhà cung cấp.<br><br>
 
 Để tải xuống tệp hoặc thư mục:<br>
 1. Mở dịch vụ lưu trữ đám mây được kết nối.<br>
@@ -198,7 +198,7 @@ Bạn cần ít nhất một tài khoản đám mây được kết nối trư�
 3. Nhấn nút **Thêm hành động** (`…`) ở góc trên bên phải và chọn **Chọn**.<br>
 4. Đánh dấu các tệp hoặc thư mục bạn cần, sau đó nhấn **Tải xuống**.<br><br>
 
-Các tệp tải xuống sẽ vào thư mục **Tệp cục bộ → Tải xuống** và xuất hiện trong **hàng đợi truyền** — mở nó từ biểu tượng mũi tên quay trong góc trên bên trái của màn hình Tệp cục bộ. Bạn có thể thay đổi đích đến mặc định từ **Cài đặt → Trình quản lý tệp → Lưu tệp đã tải xuống vào** và bật chuyển trong nền từ cùng màn hình đó.<br><br>
+Các tệp tải xuống sẽ vào thư mục **Tệp → Tải xuống** và xuất hiện trong **hàng đợi truyền** — mở nó từ **Cài đặt → Trình quản lý tệp → Tác vụ chuyển tệp**, hoặc từ nút **Chuyển tệp** xuất hiện trên thanh điều hướng khi đang truyền tệp. Bạn có thể thay đổi đích đến mặc định từ **Cài đặt → Trình quản lý tệp → Lưu tệp đã tải xuống vào** và bật chuyển trong nền từ cùng màn hình đó.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để quản lý tệp trong bộ nhớ mạng?" closed="true" %}}
@@ -206,7 +206,7 @@ Mở thư mục đám mây, nhấn nút **…** ở góc trên bên phải và c
 
 Các hành động có sẵn khi chọn:<br>
 • **Chỉnh sửa thẻ âm thanh** — mở một hoặc nhiều tệp trong [trình chỉnh sửa thẻ](/docs/guide/evertag/evertag-guide-tag-editor/) (chế độ hàng loạt cho nhiều lựa chọn).<br>
-• **Tải xuống** — sao chép tệp hoặc thư mục vào phần **Tệp cục bộ**.<br>
+• **Tải xuống** — sao chép tệp hoặc thư mục vào phần **Tệp trong ứng dụng này**.<br>
 • **Di chuyển** — chuyển mục đến thư mục khác trong cùng tài khoản đám mây.<br>
 • **Đổi tên** — đổi tên tệp hoặc thư mục trên máy chủ từ xa.<br>
 • **Xóa** — xóa vĩnh viễn tệp hoặc thư mục khỏi đám mây (không thể hoàn tác).<br>
@@ -217,14 +217,14 @@ Nếu không có đủ chỗ cho mọi hành động, thanh công cụ hiển th
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để chỉnh sửa siêu dữ liệu cho các tệp nhạc được lưu trữ cục bộ trên iPhone hoặc iPad?" closed="true" %}}
-Mở **Tệp cục bộ** và cuộn đến phần **Tệp trên iPhone này** (hoặc iPad / Mac).<br><br>
+Mở tab **Tệp** và cuộn đến phần **Tệp trên iPhone này** (hoặc iPad / Mac).<br><br>
 
 • Chọn **Mở tệp…** để chọn một hoặc nhiều tệp âm thanh ở bất kỳ đâu trên thiết bị, hoặc **Mở thư mục…** để chọn toàn bộ thư mục.<br>
 • Xác nhận bằng **Mở** — các tệp được thêm vào trình chỉnh sửa ngay lập tức, **chỉnh sửa tại chỗ** và không bao giờ được sao chép vào Evertag.<br><br>
 
 **Truy cập nhanh vào thư mục thiết bị.** Bỏ qua bộ chọn mỗi lần bằng cách thêm thư mục vào phần:<br>
-1. Mở **Tệp cục bộ**.<br>
-2. Cuộn đến **Tệp trên thiết bị này** và nhấn **Kết nối thư mục**.<br>
+1. Mở tab **Tệp**.<br>
+2. Cuộn đến **Tệp trên thiết bị này** và nhấn **Kết nối một thư mục**.<br>
 3. Chọn thư mục nhạc và nhấn **Mở**.<br><br>
 
 Thư mục xuất hiện trong danh sách **Tệp trên iPhone này** với quyền đọc/ghi — lý tưởng cho các thư viện nhạc được lưu trong ứng dụng Files hệ thống hoặc trong thư mục được hiển thị của ứng dụng khác. Để ngắt kết nối sau này, nhấn **…** bên cạnh thư mục và chọn **Ngắt kết nối**. Hướng dẫn chi tiết: [Phát nhạc cục bộ được lưu trữ trên iPhone hoặc Mac của bạn](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
@@ -233,11 +233,11 @@ Thư mục xuất hiện trong danh sách **Tệp trên iPhone này** với quy�
 {{% ls-details title="Làm thế nào để chuyển nhạc đến Evertag từ máy tính của tôi?" closed="true" %}}
 Bạn có thể kết nối máy tính hoặc NAS bằng **SMB**, **WebDAV**, **Wi-Fi Drive** hoặc **Finder File Sharing** (iTunes File Sharing trên macOS cũ hơn).<br><br>
 
-**SMB** — nhấn **Kết nối với bộ nhớ đám mây → SMB**, nhập `smb://computer-ip-address/shared-folder-name`, đặt thông tin xác thực, nhấn **Hoàn tất**. Hướng dẫn đầy đủ: [Chuyển tệp từ máy tính sang iPhone bằng SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → SMB**, nhập `smb://computer-ip-address/shared-folder-name`, đặt thông tin xác thực, nhấn **Xong**. Hướng dẫn đầy đủ: [Chuyển tệp từ máy tính sang iPhone bằng SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — quy trình tương tự với `http://server-name` (hoặc `https://` cho SSL). Hướng dẫn đầy đủ: [Kết nối bộ nhớ NAS qua WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — hoàn toàn không dây. Mở **Kết nối → Máy tính → Kết nối qua Wi-Fi** và khởi động máy chủ, sau đó mở URL được hiển thị trong trình duyệt của máy tính và **kéo và thả** tệp vào trang. Cả hai thiết bị cần chia sẻ cùng mạng Wi-Fi. Hướng dẫn đầy đủ: [Chuyển tệp không dây bằng Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — hoàn toàn không dây. Mở **Tệp → Máy tính → Kết nối bằng Wi-Fi** và khởi động máy chủ, sau đó mở URL được hiển thị trong trình duyệt của máy tính và **kéo và thả** tệp vào trang. Cả hai thiết bị cần chia sẻ cùng mạng Wi-Fi. Hướng dẫn đầy đủ: [Chuyển tệp không dây bằng Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (hoặc iTunes File Sharing trên macOS / Windows cũ hơn) — cắm iPhone/iPad vào máy tính bằng cáp, mở **Finder → thiết bị của bạn → Tệp → Evertag** và kéo tệp vào thư mục chia sẻ. Hướng dẫn đầy đủ: [Phát tệp iTunes cục bộ trên iPhone của tôi](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -260,7 +260,7 @@ Sử dụng **chế độ hàng loạt** để áp dụng cùng một thay đổ
 **Từ trình chỉnh sửa thẻ**<br>
 1. Mở bất kỳ tệp nào từ thư mục.<br>
 2. Cuộn xuống cuối trình chỉnh sửa thẻ.<br>
-3. Nhấn **Chỉnh sửa tệp đồng thời** — tất cả các tệp âm thanh trong cùng thư mục được tải cùng nhau.<br><br>
+3. Nhấn **Chỉnh sửa tệp cùng lúc** — tất cả các tệp âm thanh trong cùng thư mục được tải cùng nhau.<br><br>
 
 Thực hiện thay đổi một lần và nhấn **Lưu** — các giá trị mới được ghi vào mỗi tệp được chọn. Lý tưởng để sửa tên album, nghệ sĩ album, thể loại, năm hoặc tổng số bản nhạc trên toàn bộ album.<br><br>
 {{% /ls-details %}}
@@ -273,22 +273,22 @@ Bạn có thể lấy ảnh bìa mới từ:<br>
 • **Tệp cục bộ / Tải xuống** — bất kỳ hình ảnh nào đã có trên thiết bị của bạn.<br>
 • **Tài khoản đám mây được kết nối** — trỏ Evertag đến JPG/PNG trong đám mây của bạn.<br><br>
 
-Kiểm soát chất lượng hình ảnh được lưu từ **Cài đặt → Trình chỉnh sửa thẻ âm thanh → Thay đổi tỷ lệ ảnh bìa album** — Nhỏ / Vừa / Lớn / Rất lớn, hoặc "Đã hủy kích hoạt" (Premium) để giữ kích thước gốc.<br><br>
+Kiểm soát chất lượng hình ảnh được lưu từ **Cài đặt → Trình chỉnh sửa thẻ âm thanh → Thay đổi tỷ lệ ảnh bìa album** — Nhỏ / Vừa / Lớn / Rất lớn, hoặc "Đã vô hiệu hóa" (Premium) để giữ kích thước gốc.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tự động tìm kiếm ảnh bìa album còn thiếu?" closed="true" %}}
-Nhấn nút **Tìm kiếm ảnh bìa album** bên dưới ảnh bìa trong trình chỉnh sửa thẻ. Evertag sử dụng thông tin nghệ sĩ và album hiện tại của bản nhạc để tìm kiếm ảnh bìa phù hợp trực tuyến.<br><br>
+Nhấn nút **Tìm kiếm hình ảnh bìa album** bên dưới ảnh bìa trong trình chỉnh sửa thẻ. Evertag sử dụng thông tin nghệ sĩ và album hiện tại của bản nhạc để tìm kiếm ảnh bìa phù hợp trực tuyến.<br><br>
 
 Khi kết quả tìm kiếm xuất hiện, nhấn và giữ hình ảnh bạn thích và chọn **Lưu vào Ảnh** trong menu hệ thống. Quay lại Evertag, nhấn **biểu tượng máy ảnh** trên ảnh bìa, chọn **Thư viện Ảnh** và chọn hình ảnh đã lưu — ảnh bìa được áp dụng cho tệp. Nút Lưu ảnh bìa album (trong cùng menu) cũng cho phép bạn sao lưu ảnh bìa hiện tại vào thư mục Tài liệu để sử dụng lại sau này.<br><br>
 
-Nếu nút Tìm kiếm ảnh bìa album không hiển thị, hãy bật nó trong **Cài đặt → Trình chỉnh sửa thẻ âm thanh → Nút trên màn hình chính**.<br><br>
+Nếu nút Tìm kiếm hình ảnh bìa album không hiển thị, hãy bật nó trong **Cài đặt → Trình chỉnh sửa thẻ âm thanh → Nút trên màn hình chính**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag có sử dụng MusicBrainz không?" closed="true" %}}
 Có. Tính năng tìm kiếm thẻ tự động và thủ công của Evertag được hỗ trợ bởi cơ sở dữ liệu **MusicBrainz** — một trong những dự án siêu dữ liệu âm nhạc mở lớn nhất với hơn 50 triệu bản nhạc.<br><br>
 
 Hai luồng có sẵn từ thanh công cụ dưới cùng của trình chỉnh sửa thẻ:<br>
-• **Tự động tìm kiếm thẻ âm thanh** — tra cứu kết quả khớp tốt nhất bằng siêu dữ liệu nghệ sĩ / album / tiêu đề hiện có.<br>
+• **Tự động tìm thẻ âm thanh** —  tra cứu kết quả khớp tốt nhất bằng siêu dữ liệu nghệ sĩ / album / tiêu đề hiện có.<br>
 • **Tìm kiếm thẻ âm thanh thủ công** — chọn album, bài hát và bộ trường chính xác để áp dụng.<br><br>
 
 Bạn cũng có thể lưu trực tiếp các mã định danh MusicBrainz: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID và nhiều hơn nữa (xem tài liệu tham khảo [Ánh xạ Trường Thẻ](/docs/guide/evertag/evertag-tag-field-mappings/)). Các ID này cho phép các ứng dụng hỗ trợ MusicBrainz khác (Picard, MusicBrainz Browser, Roon, Plex) tham chiếu chéo các bản nhạc của bạn một cách đáng tin cậy.<br><br>
@@ -302,7 +302,7 @@ Lời bài hát nằm trong **trình chỉnh sửa thẻ mở rộng**. Đây l�
 3. Cuộn đến phần **Lyrics unsynced** và nhấn vào trường.<br>
 4. Nhấn **Thêm trang mới** — mỗi trang lời bài hát có **Ngôn ngữ** và **Mô tả** riêng, vì vậy một bản nhạc có thể chứa nhiều bản dịch.<br>
 5. Trong trường **Văn bản**, dán lời bài hát thông thường hoặc **lời bài hát định dạng LRC (có dấu thời gian)** — trình giữ chỗ hiển thị ví dụ.<br>
-6. Nhấn **Hoàn tất** trên mỗi màn hình, sau đó **Lưu** để ghi lời bài hát vào tệp âm thanh.<br><br>
+6. Nhấn **Xong** trên mỗi màn hình, sau đó **Lưu** để ghi lời bài hát vào tệp âm thanh.<br><br>
 
 **Không muốn gõ chúng?** Trình chỉnh sửa lời bài hát có **phím tắt tìm kiếm** một lần nhấn đến các cơ sở dữ liệu lời bài hát phổ biến nhất — được điền sẵn nghệ sĩ và tiêu đề bản nhạc hiện tại:<br>
 • **Lrclib** — nguồn chính cho **lời bài hát đồng bộ (LRC)**.<br>
@@ -325,10 +325,10 @@ Mở **Cài đặt → Gửi Phản hồi** để gửi email cho nhóm hỗ tr�
 Xóa ứng dụng khỏi iOS, iPadOS hoặc macOS sẽ xóa **tất cả** các tệp mà Evertag đã tạo, bao gồm các bài hát đã tải xuống, hình thu nhỏ đã lưu trong bộ nhớ đệm, ảnh bìa album, cài đặt, mật khẩu và auth-token cho các tài khoản đám mây được kết nối.<br><br>
 
 Nếu bạn muốn giữ ứng dụng nhưng giải phóng dung lượng mà không gỡ cài đặt:<br>
-• **Cài đặt → Trình quản lý tệp → Hình thu nhỏ cho tệp → Xóa tất cả** — xóa hình thu nhỏ đã lưu trong bộ nhớ đệm.<br>
-• **Cài đặt → Trình quản lý tệp → Xóa tệp tạm thời** — xóa thư mục bộ nhớ đệm.<br>
-• Mở **Tệp cục bộ → Tải xuống** và xóa các tệp hoặc thư mục riêng lẻ bạn không còn cần.<br>
-• Ngắt kết nối tài khoản đám mây từ màn hình **Kết nối** để xóa auth-token của chúng.<br><br>
+• **Cài đặt → Trình quản lý tệp → Lưu trữ hình thu nhỏ → Xóa tất cả** — xóa hình thu nhỏ đã lưu trong bộ nhớ đệm.<br>
+• **Cài đặt → Trình quản lý tệp → Tệp tạm thời → Xóa tất cả** — xóa thư mục bộ nhớ đệm.<br>
+• Mở **Tệp → Tải xuống** và xóa các tệp hoặc thư mục riêng lẻ bạn không còn cần.<br>
+• Ngắt kết nối tài khoản đám mây từ tab **Tệp** để xóa auth-token của chúng.<br><br>
 
 Các tệp phía đám mây không bao giờ bị xóa khi gỡ cài đặt Evertag — chúng vẫn còn trên máy chủ của nhà cung cấp đám mây và có thể truy cập từ bất kỳ ứng dụng web nào.<br><br>
 {{% /ls-details %}}

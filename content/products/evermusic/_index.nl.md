@@ -390,8 +390,8 @@ Momenteel ondersteunt de applicatie de populairste cloudservices: iCloud Drive, 
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe gebruik ik de equalizer?" closed="true" %}}
-- Open het Audio Player-scherm.<br>
-- Tik op het "Equalizer"-pictogram onderaan het scherm.<br>
+- Open het Audiospeler-scherm.<br>
+- Tik op het "Audio-equalizer"-pictogram onderaan het scherm.<br>
 - Zet de schakelaar rechtsboven op het equalizerscherm aan om de equalizer te activeren.<br>
 - Selecteer een van de beschikbare presets (rock, pop, dance, disco..) of wijzig de equalizerschuifregelaars om je eigen preset te maken.<br><br>
 
@@ -402,21 +402,21 @@ Volledige handleiding beschikbaar hier:<br>
 {{% ls-details title="Hoe schakel ik de offline modus in Evermusic in?" closed="true" %}}
 - Verbind een cloudservice:<br>
  • Ga naar het tabblad "Verbindingen".<br>
- • Selecteer "Verbind een cloudopslag" en volg de aanwijzingen om de gewenste service te verbinden.<br><br>
+ • Selecteer "Cloudopslag verbinden" en volg de aanwijzingen om de gewenste service te verbinden.<br><br>
 
 - Navigeer naar de muziekmap:<br>
  • Open de verbonden cloudopslag en zoek je muziekmap.<br><br>
 
 - Schakel offline modus in:<br>
  • Tik op de knop "Meer acties" naast de mapnaam.<br>
- • Kies "Offline modus inschakelen."<br><br>
+ • Kies "Offline-modus inschakelen."<br><br>
  • De geselecteerde map en al zijn inhoud worden gedownload naar "Lokale bestanden" > "Offline mappen."<br><br>
 
 - Automatische updates:<br>
  • De app scant voortdurend op wijzigingen. Nieuwe bestanden die aan de online map worden toegevoegd, worden automatisch gedownload.<br><br>
 
 - Configureer scaninterval:<br>
- • Ga naar "Instellingen" > "Bestandsbeheer" > "Offline mappen" > "Tijdsinterval" om de scanfrequentie in te stellen.<br><br>
+ • Ga naar "Instellingen" > "Bestandsbeheerder" > "Synchronisatie-interval voor offline mappen" om de scanfrequentie in te stellen.<br><br>
 
 - Handmatige synchronisatie:<br>
  • Om handmatig te synchroniseren, ga naar "Instellingen" > "Bestandsbeheer" > "Offline mappen" > "Gesynchroniseerde offline mappen."<br>
@@ -427,7 +427,7 @@ Volledige handleiding beschikbaar hier:<br>
 
 {{% ls-details title="Hoe speel ik lokaal gedownloade muziek af op iPhone?" closed="true" %}}
 Nadat je de applicatie hebt geïnstalleerd, open je het scherm "Lokale bestanden" en scroll je naar het gedeelte "Bestanden op deze iPhone".<br>
-Kies daar "Open bestanden..." als je meerdere audiobestanden wilt selecteren of "Open map..." als je een muziekmap wilt kiezen.<br>
+Kies daar "Bestanden openen..." als je meerdere audiobestanden wilt selecteren of "Een map openen..." als je een muziekmap wilt kiezen.<br>
 De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd.<br>
 Navigeer naar je muziekmap, tik op "Open" om je selectie te bevestigen, en de bestanden worden toegevoegd aan de spelerwachtrij.<br>
 Deze bestanden worden direct afgespeeld vanaf de geselecteerde locatie zonder te worden gekopieerd naar de applicatiebundel.<br><br>
@@ -441,15 +441,15 @@ Navigeer naar de gewenste map en tik op "Open" om te bevestigen.<br>
 Je map wordt toegevoegd aan "Favoriete bestanden", waardoor je snel toegang hebt tot je muziek.<br><br>
 
 **Lokale bestanden importeren in de muziekbibliotheek**<br>
-Als je je lokale bestanden liever in je muziekbibliotheek organiseert, open je het scherm "Muziekbibliotheek", tik je op de drie stippen-knop rechtsboven en selecteer je "+" (Muziek toevoegen).<br>
-Kies het menu-item "Lokale bestanden", scroll naar het gedeelte "Bestanden op deze iPhone" en tik op "Open bestanden...".<br>
+Als je je lokale bestanden liever in je muziekbibliotheek organiseert, open je het scherm "Bibliotheek", tik je op de drie stippen-knop rechtsboven en selecteer je "+" (Muziek toevoegen).<br>
+Kies het menu-item "Lokale bestanden", scroll naar het gedeelte "Bestanden op deze iPhone" en tik op "Bestanden openen...".<br>
 Selecteer de bestanden die je wilt toevoegen en tik op "Open" om te bevestigen.<br>
 De app scant de geselecteerde bestanden en voegt ze toe aan je muziekbibliotheek, georganiseerd op metadata zoals artiest, album en genre.<br><br>
 
 **Lokale bestanden toevoegen aan een afspeellijst**<br>
 Om lokale bestanden aan een afspeellijst toe te voegen, open je het scherm "Afspeellijsten" en tik je op de meer-knop rechtsboven.<br>
 Selecteer "+" (Nieuwe afspeellijst), voer een naam in voor je nieuwe afspeellijst en selecteer op het volgende scherm de optie "Lokale bestanden".<br>
-Scroll naar het gedeelte "Bestanden op deze iPhone" en tik op "Open bestanden...".<br>
+Scroll naar het gedeelte "Bestanden op deze iPhone" en tik op "Bestanden openen...".<br>
 Selecteer de audiobestanden die je wilt toevoegen en tik op "Open" om te bevestigen.<br>
 De bestanden worden toegevoegd aan je afspeellijst, waar je de volgorde van nummers kunt wijzigen en andere acties kunt uitvoeren met de meer-knop.<br><br>
 
@@ -459,9 +459,9 @@ Met deze eenvoudige stappen kun je het volledige potentieel van je iPhone en Mac
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe kan ik een afspeellijst hervatten waar ik gebleven was?" closed="true" %}}
-Zorg er eerst voor dat "Audio Player Status opslaan" is ingeschakeld in Instellingen > Audio Player > Algemeen.<br>
-Wanneer je naar een andere afspeellijst schakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder het albumhoeswerk: "Zoeken", "Afspelen hervatten", "Alles afspelen" en "Alles shufflen".<br>
-Tik op "Afspelen hervatten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.<br>
+Zorg er eerst voor dat "Afspeelwachtrij opslaan" en "Afspeelpositie opslaan" zijn ingeschakeld in Instellingen > Audiospeler > Algemeen.<br>
+Wanneer je naar een andere afspeellijst schakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder het albumhoeswerk: "Zoeken", "Afspelen voortzetten", "Alles afspelen" en "Alles shufflen".<br>
+Tik op "Afspelen voortzetten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bekijk ik songteksten in Evermusic?" closed="true" %}}
@@ -469,7 +469,7 @@ Je kunt ingebedde songteksten voor nummers bekijken in de Evermusic-app door dez
 1. Begin met het afspelen van een audiobestand door erop te tikken.<br>
 2. Open de audio player op volledig scherm.<br>
 3. Tik op de knop "Meer acties" rechtsboven om het menu meer acties te zien.<br>
-4. Selecteer het menu-item "Opmerkingen bekijken".<br>
+4. Selecteer het menu-item "Songteksten".<br>
 5. Op het scherm met trackopmerkingen heb je drie modi die je kunt wijzigen door naar rechts te scrollen: "Opmerkingen", "Ingebedde songteksten" en "LRC-bestand".<br><br>
 
 **Modi**:<br>
@@ -483,10 +483,10 @@ Je kunt ingebedde songteksten voor nummers bekijken in de Evermusic-app door dez
 {{% ls-details title="Hoe zet ik muziek over naar Evermusic vanaf mijn computer?" closed="true" %}}
 Je kunt je computer of persoonlijke NAS verbinden met SMB-, WebDAV- of DLNA-protocollen. Als alternatief kun je iTunes-bestandsdeling gebruiken om muziek over te zetten.<br><br>
 
-Om een computer te verbinden met het **SMB**-protocol, tik je op "Verbind een cloudservice" → SMB.<br>
+Om een computer te verbinden met het **SMB**-protocol, tik je op "Cloudopslag verbinden" → SMB.<br>
 Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-map-naam,<br>
-voer inloggegevens en wachtwoord in en tik op "Klaar".<br>
-Als de verbinding succesvol is, zie je de verbonden opslag in het gedeelte "Cloudservices".<br><br>
+voer inloggegevens en wachtwoord in en tik op "Gereed".<br>
+Als de verbinding succesvol is, zie je de verbonden opslag in het gedeelte "Cloudopslag".<br><br>
 
 Volledige handleiding beschikbaar hier:<br>
 [Bestanden overzetten van computer naar iPhone met SMB-protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Volledige handleiding beschikbaar hier:<br>
 
 **Wi-Fi Drive** is een populaire technologie waarmee je draadloos bestanden kunt overzetten van je computer naar een iOS-apparaat via een desktopbrowser.<br>
 Om deze functie te gebruiken moeten je apparaat en computer verbonden zijn met hetzelfde Wi-Fi-netwerk.<br>
-Open "Verbindingen" → "Computer" → "Verbind via Wi-Fi" en schakel de server in.<br>
+Open "Verbindingen" → "Computer" → "Verbinden via Wi-Fi" en schakel de server in.<br>
 Open daarna een desktopbrowser en voer de URL uit de applicatie in.<br>
 Je kunt bestanden van je computer naar de geopende webpagina slepen en ze verschijnen op het apparaat.<br><br>
 
@@ -532,8 +532,8 @@ Zodra je een netwerkaccount hebt toegevoegd, kun je je muziek downloaden vanuit 
 
 **Om offline modus in te schakelen voor Artiest/Afspeellijst/Album/Genre**<br>
 – Open het scherm Artiesten/Albums/Afspeellijsten/Genre<br>
-– Tik op het selectievakje "Offline modus"<br>
-– De offline Artiest/Album/Afspeellijst/Genre verschijnt in het gedeelte "Offline muziek" van de muziekbibliotheek<br><br>
+– Tik op het selectievakje "Offline-modus"<br>
+– De offline Artiest/Album/Afspeellijst/Genre verschijnt in het gedeelte "Lokale bestanden" van de bibliotheek<br><br>
 
 Meer gedetailleerde instructie over offline modus beschikbaar hier:<br>
 [Offline muziek afspelen in Evermusic & Flacbox: downloaden en synchroniseren van cloud naar lokale bestanden](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -601,7 +601,7 @@ Met dit brede scala aan ondersteunde formaten en bestandsextensies kun je geniet
 
   {{< ls-feature-card icon="folder" title="Lokale bestanden" subtitle="Krijg toegang tot en beheer offline muziek via het gedeelte Lokale bestanden." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 
-  {{< ls-feature-card icon="play" title="Audio Player" subtitle="Bedien afspelen, wachtrij en audio-instellingen zoals equalizer en slaaptimer." link="/docs/guide/evermusic/evermusic-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Audiospeler" subtitle="Bedien afspelen, wachtrij en audio-instellingen zoals equalizer en slaaptimer." link="/docs/guide/evermusic/evermusic-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Instellingen" subtitle="Pas het uiterlijk, de functies en de prestatie-instellingen van Evermusic aan." link="/docs/guide/evermusic/evermusic-guide-settings" >}}
 

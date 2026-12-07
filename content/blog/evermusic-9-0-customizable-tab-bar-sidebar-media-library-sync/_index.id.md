@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ringkasan:** [Evermusic 9.0](/products/evermusic) adalah rilis tata letak besar untuk iPhone, iPad, dan Mac. Anda kini dapat menata ulang dan mengedit bilah tab serta bilah samping, memilih item mana yang muncul, menambahkan item tambahan, dan menciutkan atau memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan. Opsi baru meminimalkan bilah tab saat Anda menggulir untuk tampilan yang lebih bersih, dan Cloud Files kini memiliki pencarian. Media Library Anda dapat menyinkronkan folder eksternal, dan sinkronisasi metadata dibangun ulang dengan total langsung dan penghitung yang diproses sehingga Anda selalu melihat kemajuannya. Desainnya diperbarui untuk iPhone dan iPad terbaru, termasuk perangkat lipat, dengan latar belakang kaca yang disetel, bilah atas dan bawah, serta warna yang cocok dengan tampilan terang dan gelap sistem. Pengaturan ditata ulang, tab Tandai Halaman dan Komentar berfungsi di iPhone, Anda dapat mengecualikan aplikasi dari cadangan iTunes dan iCloud, serta tersedia scrobbling artis album Last.fm, perbaikan karya seni Google Cast, dan terjemahan baru.
+**Ringkasan:** [Evermusic 9.0](/products/evermusic) adalah rilis tata letak besar untuk iPhone, iPad, dan Mac. Anda kini dapat menata ulang dan mengedit bilah tab serta bilah samping, memilih item mana yang muncul, menambahkan item tambahan, dan menciutkan atau memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan. Opsi baru meminimalkan bilah tab saat Anda menggulir untuk tampilan yang lebih bersih, dan Cloud Files kini memiliki pencarian. Media Library Anda dapat menyinkronkan folder eksternal, dan sinkronisasi metadata dibangun ulang dengan total langsung dan penghitung yang diproses sehingga Anda selalu melihat kemajuannya. Desainnya diperbarui untuk iPhone dan iPad terbaru, termasuk perangkat lipat, dengan latar belakang kaca yang disetel, bilah atas dan bawah, serta warna yang cocok dengan tampilan terang dan gelap sistem. Pengaturan ditata ulang, tab Penanda dan Komentar berfungsi di iPhone, Anda dapat mengecualikan aplikasi dari cadangan iTunes dan iCloud, serta tersedia scrobbling artis album Last.fm, perbaikan karya seni Google Cast, dan terjemahan baru.
 
 ---
 
@@ -59,7 +59,7 @@ Evermusic 9.0 dibangun untuk perangkat keras terbaru dan tampilan sistem terbaru
 Pengaturan tumbuh selama bertahun-tahun, jadi kami merapikannya. Opsinya memiliki kekuatan yang sama seperti yang Anda harapkan, hanya lebih mudah dijangkau.
 
 - **Struktur yang lebih jelas.** Pengaturan dikelompokkan ke dalam Antarmuka Pengguna, Personalisasi, Media Library, File Manager, dan CarPlay, sehingga opsi terkait berada bersama dan Anda menghabiskan lebih sedikit waktu untuk mencari.
-- **Tandai Halaman dan Komentar di iPhone.** Tab Tandai Halaman dan Komentar, yang membantu Anda menandai titik di trek yang panjang dan menyimpan catatan, kini tersedia di iPhone, bukan hanya di layar yang lebih besar.
+- **Penanda dan Komentar di iPhone.** Tab Penanda dan Komentar, yang membantu Anda menandai titik di trek yang panjang dan menyimpan catatan, kini tersedia di iPhone, bukan hanya di layar yang lebih besar.
 
 ## Cadangan
 
@@ -89,11 +89,11 @@ Terima kasih telah menggunakan Evermusic. Kami membaca masukan Anda dan terus me
 ## Pertanyaan yang Sering Diajukan
 
 {{% ls-details title="Apa yang baru di Evermusic 9.0?" closed="true" %}}
-Evermusic 9.0 menambahkan bilah tab dan bilah samping yang dapat disesuaikan yang dapat Anda tata ulang dan edit, opsi untuk menciutkan dan memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan, pengaturan untuk meminimalkan bilah tab saat menggulir, dan pencarian di dalam Cloud Files. Media Library kini dapat menyinkronkan folder eksternal, dan sinkronisasi metadata dibangun ulang dengan total langsung dan penghitung yang diproses. Desainnya diperbarui untuk iPhone dan iPad terbaru serta perangkat lipat, Pengaturan ditata ulang, tab Tandai Halaman dan Komentar berfungsi di iPhone, dan Anda dapat mengecualikan aplikasi dari cadangan iTunes dan iCloud. Pembaruan ini juga menambahkan scrobbling artis album Last.fm, perbaikan karya seni Google Cast, terjemahan baru, dan banyak perbaikan kecil.
+Evermusic 9.0 menambahkan bilah tab dan bilah samping yang dapat disesuaikan yang dapat Anda tata ulang dan edit, opsi untuk menciutkan dan memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan, pengaturan untuk meminimalkan bilah tab saat menggulir, dan pencarian di dalam Cloud Files. Media Library kini dapat menyinkronkan folder eksternal, dan sinkronisasi metadata dibangun ulang dengan total langsung dan penghitung yang diproses. Desainnya diperbarui untuk iPhone dan iPad terbaru serta perangkat lipat, Pengaturan ditata ulang, tab Penanda dan Komentar berfungsi di iPhone, dan Anda dapat mengecualikan aplikasi dari cadangan iTunes dan iCloud. Pembaruan ini juga menambahkan scrobbling artis album Last.fm, perbaikan karya seni Google Cast, terjemahan baru, dan banyak perbaikan kecil.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menyesuaikan bilah tab dan bilah samping di Evermusic?" closed="true" %}}
-Buka pengaturan antarmuka pengguna, lalu pilih item mana yang muncul di bilah tab dan bilah samping serta seret ke urutan yang Anda inginkan. Anda dapat menambahkan item tambahan agar layar favorit Anda satu ketukan saja jauhnya, dan Anda dapat menciutkan atau memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan. Pemutar dan layar inti selalu tetap tersedia, sehingga Anda dapat menyusun ulang dengan bebas tanpa kehilangan akses ke apa pun.
+Buka Pengaturan → Personalisasi, lalu pilih item mana yang muncul di bilah tab dan bilah samping serta seret ke urutan yang Anda inginkan. Anda dapat menambahkan item tambahan agar layar favorit Anda satu ketukan saja jauhnya, dan Anda dapat menciutkan atau memperluas bagian Koneksi, File Lokal, Media Library, dan Pengaturan. Pemutar dan layar inti selalu tetap tersedia, sehingga Anda dapat menyusun ulang dengan bebas tanpa kehilangan akses ke apa pun.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa fungsi meminimalkan bilah tab saat menggulir?" closed="true" %}}

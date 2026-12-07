@@ -24,22 +24,22 @@ authors:
 
 No cal actualitzar manualment la biblioteca. El nou motor de sincronització escaneja automàticament les carpetes del núvol seleccionades i actualitza la biblioteca musical en temps real.
 
-- Activa-ho via: **Settings → Music Library → Automatic Sync**
-- Selecciona carpetes via **Sync Folder → Change Settings**
-- Tria el mode de sincronització: només Wi-Fi o Wi-Fi + dades mòbils
-- Activa **Background Sync** per a actualitzacions automàtiques mentre el reproductor està actiu (augmenta l'ús de bateria)
+- Activeu-ho via: **Configuració → Biblioteca → Escaneig de l’emmagatzematge al núvol**
+- Seleccioneu carpetes via **Carpetes al núvol → Seleccionar...**
+- Trieu el tipus de xarxa: Wi-Fi o Wi-Fi i dades mòbils
+- Activeu **Escaneig en segon pla** per a actualitzacions automàtiques mentre el reproductor està actiu (augmenta l'ús de bateria)
 
-La teva col·lecció musical al núvol es manté actualitzada sense intervenció manual.
+La vostra col·lecció musical al núvol es manté actualitzada sense intervenció manual.
 
 ### Equalitzador de 10 bandes per a so personalitzat
 
-Modela el teu àudio amb l'**equalitzador de 10 bandes** integrat, accessible des de la pantalla del reproductor o la configuració.
+Modeleu el vostre àudio amb l'**equalitzador de 10 bandes** integrat, accessible des de la pantalla del reproductor o la configuració.
 
-- Ajusta freqüències entre **-12 dB** i **+12 dB**
-- Utilitza preajustos integrats o crea els teus propis
-- Ajusta la potència del preamplificador (precaució per protegir l'oïda)
+- Ajusteu freqüències entre **-12 dB** i **+12 dB**
+- Utilitzeu preajustos integrats o creeu els vostres propis
+- Ajusteu la potència del preamplificador (precaució per protegir l'oïda)
 
-Això et dona un control d'àudio a nivell d'estudi al teu iPhone o iPad.
+Això us dona un control d'àudio a nivell d'estudi al vostre iPhone o iPad.
 
 ### Suport del format OPUS
 
@@ -47,24 +47,24 @@ Flacbox ara reprodueix arxius **OPUS** juntament amb FLAC, ALAC, MP3 i altres fo
 
 ### Reproducció de música des de targetes SD externes
 
-Reprodueix música directament des d'una targeta SD o microSD connectada al teu iPhone o iPad:
+Reproduïu música directament des d'una targeta SD o microSD connectada al vostre iPhone o iPad:
 
-- Utilitza un **Lightning to SD Card Camera Reader Adapter**
-- Insereix la targeta i connecta-la al teu dispositiu
-- Obre Flacbox -- reconeix la targeta automàticament
-- Navega i reprodueix arxius via la secció **Services → PowerDrive**
+- Utilitzeu un **Lightning to SD Card Camera Reader Adapter**
+- Inseriu la targeta i connecteu-la al vostre dispositiu
+- Obriu Flacbox -- reconeix la targeta automàticament
+- Navegueu i reproduïu arxius via la secció **Serveis → PowerDrive**
 
-Això és ideal per ampliar la teva biblioteca musical sense utilitzar l'emmagatzematge del dispositiu.
+Això és ideal per ampliar la vostra biblioteca musical sense utilitzar l'emmagatzematge del dispositiu.
 
 ### Correcció d'error de reproducció FLAC
 
 S'ha resolt completament un **salt de 2 segons al final dels arxius FLAC**. Les pistes es reprodueixen ara de manera fluida de principi a fi.
 
-## Descarrega Flacbox
+## Descarregueu Flacbox
 
-Flacbox 1.6 està disponible ara a l'App Store. [Descarrega Flacbox](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) i prova aquestes funcions avui.
+Flacbox 1.6 està disponible ara a l'App Store. [Descarregueu Flacbox](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) i proveu aquestes funcions avui.
 
-Tens comentaris o sol·licituds de funcions? Contacta'ns -- construïm Flacbox basant-nos en el que necessiten els nostres usuaris.
+Teniu comentaris o sol·licituds de funcions? Contacteu-nos -- construïm Flacbox basant-nos en el que necessiten els nostres usuaris.
 
 ## Preguntes freqüents
 
@@ -73,13 +73,13 @@ Flacbox suporta FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD i altres formats
 {{% /ls-details %}}
 
 {{% ls-details title="Puc reproduir música des d'una targeta SD al meu iPhone?" closed="true" %}}
-Sí. Connecta una targeta SD o microSD amb un Lightning to SD Card Camera Reader Adapter. Flacbox detecta la targeta automàticament i et permet navegar i reproduir arxius directament des de l'emmagatzematge extern.
+Sí. Connecteu una targeta SD o microSD amb un Lightning to SD Card Camera Reader Adapter. Flacbox detecta la targeta automàticament i us permet navegar i reproduir arxius directament des de l'emmagatzematge extern.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox sincronitza amb l'emmagatzematge al núvol automàticament?" closed="true" %}}
-Sí. A partir de la versió 1.6, Flacbox pot sincronitzar automàticament la teva biblioteca musical des de carpetes al núvol. Activa la sincronització automàtica a la configuració i selecciona les carpetes que vols monitoritzar.
+Sí. A partir de la versió 1.6, Flacbox pot sincronitzar automàticament la vostra biblioteca musical des de carpetes al núvol. Activeu l'Escaneig de l’emmagatzematge al núvol a Configuració → Biblioteca i seleccioneu les carpetes que voleu monitoritzar.
 {{% /ls-details %}}
 
 {{% ls-details title="L'equalitzador de Flacbox és personalitzable?" closed="true" %}}
-Sí. L'equalitzador de 10 bandes et permet ajustar els nivells de freqüència individuals entre -12 dB i +12 dB. Pots utilitzar preajustos integrats o desar les teves pròpies configuracions personalitzades.
+Sí. L'equalitzador de 10 bandes us permet ajustar els nivells de freqüència individuals entre -12 dB i +12 dB. Podeu utilitzar preajustos integrats o desar les vostres pròpies configuracions personalitzades.
 {{% /ls-details %}}

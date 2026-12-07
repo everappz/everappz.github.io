@@ -10,7 +10,7 @@ keywords: ["lihat lirik tertanam iPhone", "Evermusic tampilkan lirik", "file LRC
 {{< ls-author-byline >}}
 
 
-**Ringkasan:** Evermusic untuk iPhone dan Mac menampilkan lirik tertanam, tag komentar, dan file .lrc eksternal untuk trek audio apa pun. Buka pemutar, ketuk **Lebih banyak tindakan**, lalu pilih **Komentar** untuk melihat lirik dalam tiga mode: Komentar, Lirik Tertanam, dan File LRC.
+**Ringkasan:** Evermusic untuk iPhone dan Mac menampilkan lirik tertanam, tag komentar, dan file .lrc eksternal untuk trek audio apa pun. Buka pemutar, ketuk **Tindakan lainnya**, lalu pilih **Lirik** untuk melihat lirik dalam tiga mode: Komentar, Lirik Tertanam, dan File LRC.
 
 Temukan cara mudah melihat lirik tertanam untuk musik Anda di iPhone atau Mac menggunakan aplikasi **Evermusic**. Baik itu teks, lirik, komentar, atau file LRC, panduan ini akan menunjukkan langkah demi langkah cara mengakses dan menikmati lirik lagu Anda dengan lancar.
 
@@ -22,13 +22,13 @@ Temukan cara mudah melihat lirik tertanam untuk musik Anda di iPhone atau Mac me
 2. Buka pemutar audio layar penuh.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_8d67c59984f2433d869fe9b8bb56c7be~mv2.png" width="400" >}}
 
-3. Ketuk tombol **Lebih banyak tindakan** di pojok kanan atas.  
+3. Ketuk tombol **Tindakan lainnya** di pojok kanan atas.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Pilih item menu **Komentar**.  
+4. Pilih item menu **Lirik**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Di layar **Komentar Trek**, geser untuk beralih antara tiga mode tampilan:
+5. Di layar **Lirik**, geser untuk beralih antara tiga mode tampilan:
    - **Komentar**
    - **Lirik Tertanam**
    - **File LRC**
@@ -48,17 +48,17 @@ Temukan cara mudah melihat lirik tertanam untuk musik Anda di iPhone atau Mac me
 
 ## Aktifkan Akses Cepat Komentar dari Pemutar Audio
 
-Anda dapat beralih antara tampilan **Artwork**, **Antrean**, dan **Komentar** menggunakan tombol pengalih tampilan di layar pemutar audio.
+Anda dapat beralih antara tampilan **Artwork**, **Antrean**, dan **Lirik** menggunakan tombol pengalih tampilan di layar pemutar audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Buka **Pengaturan > Pemutar Audio > Personalisasi**
-2. Gulir ke **Tombol di Layar Utama**
-3. Aktifkan item menu **Komentar**
+2. Gulir ke **Tindakan pada layar utama**
+3. Aktifkan item menu **Lirik**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Kembali ke pemutar utama dan ketuk **tombol antrean audio** beberapa kali untuk berpindah tampilan dan mencapai layar **Komentar**.
+Kembali ke pemutar utama dan ketuk **tombol antrean audio** beberapa kali untuk berpindah tampilan dan mencapai layar **Lirik**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Melihat lirik tertanam, komentar, atau file `.lrc` yang disinkronkan di **Evermu
 ## FAQ
 
 {{% ls-details title="Bagaimana cara melihat lirik tertanam di iPhone saya?" closed="true" %}}
-Buka Evermusic, putar lagu, ketuk Lebih banyak tindakan di pemutar layar penuh, dan pilih Komentar. Geser ke tab Lirik Tertanam untuk melihat lirik yang tersimpan di tag file audio.
+Buka Evermusic, putar lagu, ketuk Tindakan lainnya di pemutar layar penuh, dan pilih Lirik. Geser ke tab Lirik Tertanam untuk melihat lirik yang tersimpan di tag file audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa itu file LRC dan bagaimana cara kerjanya?" closed="true" %}}

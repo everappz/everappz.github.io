@@ -43,7 +43,7 @@ Organiser dit bibliotek med **M3U** og **CUE** playlister. CUE-understøttelse e
 Finjuster din lytteoplevelse:
 
 - 10 justerbare frekvensbånd
-- Genrespecifikke forudindstillinger (Rock, Jazz, Klassisk og mere)
+- Genrespecifikke forudindstillinger (Rock, Jazz, Classical og mere)
 - Manuel kontrol til præcis lydformning
 
 ### Offline afspilning

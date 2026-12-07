@@ -43,7 +43,7 @@ Organisez votre bibliothèque avec les playlists **M3U** et **CUE**. La prise en
 Affinez votre expérience d'écoute :
 
 - 10 bandes de fréquences ajustables
-- Préréglages spécifiques par genre (Rock, Jazz, Classique, et plus)
+- Préréglages spécifiques par genre (Rock, Jazz, Classical, et plus)
 - Contrôle manuel pour un façonnage précis du son
 
 ### Lecture hors ligne

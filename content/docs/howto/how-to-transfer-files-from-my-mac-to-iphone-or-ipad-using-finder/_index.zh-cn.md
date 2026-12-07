@@ -22,7 +22,7 @@ readingTime: 3
 
 **摘要：** 使用 USB 数据线将 iPhone 或 iPad 连接到 Mac（或 PC）。在 macOS Catalina 及更高版本上，使用 Finder。在较旧的 macOS 或 Windows 上，使用 iTunes。将文件拖入 Evermusic、Flacbox 或 Evertag 等应用即可立即传输。
 
-iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上的 iOS 应用之间传输文件的便捷方式。无论您在 Mac 或 PC 上拥有喜爱的专辑、艺术家或曲目的收藏，都可以轻松地将这些内容复制到 Evermusic、Flacbox 或 Evertag 等应用中。
+iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上的 iOS 应用之间传输文件的便捷方式。无论你在 Mac 或 PC 上拥有喜爱的专辑、艺术家或曲目的收藏，都可以轻松地将这些内容复制到 Evermusic、Flacbox 或 Evertag 等应用中。
 
 以下是使用 iTunes 文件共享的分步指南。
 
@@ -36,19 +36,19 @@ iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上�
 ### 步骤  
 1. 在 Mac 上打开 Finder 窗口。
 2. 使用 USB 数据线将 iOS 设备连接到电脑。
-3. 在 Finder 中选择您的设备。
-4. 点击"文件"选项卡查看支持文件共享的应用列表。如果您没有看到"文件"部分，则表示您的设备没有支持文件共享的应用。
+3. 在 Finder 中选择你的设备。
+4. 点击"文件"选项卡查看支持文件共享的应用列表。如果你没有看到"文件"部分，则表示你的设备没有支持文件共享的应用。
 5. 点击应用旁边的三角形以查看可以共享的文件。
 
 ![MacOS Finder Window](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_ff2f6bb6f8674f598e0697e64594f707~mv2.png)
 
 ### 从 Mac 复制文件到 iOS 设备  
 1. 选择要复制的文件，确保它们与应用兼容（有关支持的格式，请参阅应用的用户指南）。
-2. 将选定的文件拖放到 Finder 中 iOS 设备上的应用图标上。Finder 将把文件复制到您的设备上。
+2. 将选定的文件拖放到 Finder 中 iOS 设备上的应用图标上。Finder 将把文件复制到你的设备上。
 
 ### 从 iOS 设备复制文件到 Mac  
 1. 选择要从 iOS 设备复制的文件。
-2. 将选定的文件拖放到电脑上的文件夹或窗口中。Finder 将把文件复制到您的电脑上。
+2. 将选定的文件拖放到电脑上的文件夹或窗口中。Finder 将把文件复制到你的电脑上。
 
 ## 适用于 Catalina 之前的 macOS 版本
 
@@ -60,7 +60,7 @@ iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上�
 ### 步骤
 1. 在 Mac 或 PC 上打开 iTunes。
 2. 使用 USB Lightning 数据线将 iPhone 或 iPad 连接到电脑。
-3. 在 iTunes 中选择您的 iOS 设备。
+3. 在 iTunes 中选择你的 iOS 设备。
 
 ![iTunes Window](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_deca296b9fe34c50bec8717646da7b34~mv2.png)
 
@@ -82,12 +82,12 @@ iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上�
 ### 从 iOS 应用复制文件到电脑  
 1. 在 iTunes 中，从"文件共享"部分的列表中选择应用。
 2. 要将文件复制到电脑，请将它们从"文档"列表拖放到电脑上的文件夹或窗口中。
-3. 您也可以从"文档"列表中选择要复制到电脑的音频文件，然后点击"存储到"。找到电脑上要复制文件的文件夹，然后点击"存储到"。
+3. 你也可以从"文档"列表中选择要复制到电脑的音频文件，然后点击"存储到"。找到电脑上要复制文件的文件夹，然后点击"存储到"。
 
 ![iTunes File Sharing Copy Files To Computer](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
 
 ## 打开共享文件  
-要播放从电脑复制到 iOS 设备的文件，请打开指定用于文件共享的应用（例如 Evermusic 或 Flacbox），点击"本地文件"选项卡，然后选择"文档"文件夹。您将看到可以播放的可用文件列表。
+要播放从电脑复制到 iOS 设备的文件，请打开指定用于文件共享的应用（例如 Evermusic 或 Flacbox），点击"本地文件"选项卡，然后选择"文档"文件夹。你将看到可以播放的可用文件列表。
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="Evermusic Files Section" width="400" >}}
 
@@ -96,7 +96,7 @@ iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上�
 ### 使用 iTunes  
 1. 在 Mac/PC 上打开 iTunes。
 2. 通过 USB 将 iOS 设备连接到电脑。
-3. 在 iTunes 中选择您的设备。
+3. 在 iTunes 中选择你的设备。
 4. 在左侧边栏中点击"应用"，滚动到"文件共享"部分。
 5. 选择包含要删除文件的应用。
 6. 在"文档"列表中选择文件，然后按键盘上的 Delete 键。
@@ -113,7 +113,7 @@ iTunes 文件共享提供了一种在电脑和 iPhone、iPad 或 iPod touch 上�
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}
 
-通过 iTunes 文件共享，您可以轻松管理电脑和 iOS 应用之间的文件，提升您的音乐和文件共享体验。
+通过 iTunes 文件共享，你可以轻松管理电脑和 iOS 应用之间的文件，提升你的音乐和文件共享体验。
 
 ## 常见问题
 

@@ -108,7 +108,7 @@ Setelah anda melancarkan aplikasi Evermusic atau Flacbox dalam mod CarPlay, anda
 
 ## Pustaka
 
-Tab **Pustaka** dalam Evermusic ialah hab pusat di mana semua muzik anda disusun. Setelah anda menambah trek ke pustaka anda—sama ada daripada storan awan, fail tempatan, atau iTunes—aplikasi secara automatik membaca metadata mereka dan mengumpulkannya dengan kemas ke dalam kategori seperti **Album**, **Artis**, **Genre**, dan lain-lain.
+Tab **Perpustakaan** dalam Evermusic ialah hab pusat di mana semua muzik anda disusun. Setelah anda menambah trek ke pustaka anda—sama ada daripada storan awan, fail tempatan, atau iTunes—aplikasi secara automatik membaca metadata mereka dan mengumpulkannya dengan kemas ke dalam kategori seperti **Album**, **Artis**, **Genre**, dan lain-lain.
 
 Skrin ini memberi anda akses pantas ke kegemaran, terkini, senarai main, penanda buku dan semua trek yang ditambah. Anda juga boleh meneruskan main balik daripada sesi terakhir anda, melihat lagu yang belum dimainkan, dan meneroka muzik mengikut tag atau jenis sumber.
 
@@ -116,24 +116,26 @@ Skrin ini memberi anda akses pantas ke kegemaran, terkini, senarai main, penanda
 {{< ls-card title="" subtitle="Pustaka" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Bahagian **Pustaka** mengandungi kategori berikut:
+Bahagian **Perpustakaan** disusun seperti berikut:
 
-- **Teruskan Main Balik** – Sambung semula senarai main atau baris giliran lagu terakhir anda  
-- **Kegemaran** – Trek yang anda tandakan dengan bintang  
-- **Terkini** – Lagu yang baru dimainkan  
-- **Lagu Belum Dimainkan** – Trek yang telah ditambah tetapi belum dimainkan  
-- **Penanda Buku** – Kedudukan yang disimpan dalam fail audio panjang  
-- **Senarai Main** – Koleksi tersuai dan dijana automatik anda  
-- **Lagu** – Semua lagu dikumpulkan mengikut tajuk  
-- **Album** – Dikumpulkan mengikut nama album  
-- **Artis Album** – Dikumpulkan mengikut metadata artis album  
-- **Artis** – Dikumpulkan mengikut tag artis  
-- **Genre** – Berdasarkan maklumat genre terbenam  
-- **Komposer** – Disusun mengikut metadata komposer  
-- **Fail dalam Aplikasi Ini** – Fail luar talian yang disimpan dalam aplikasi  
-- **Fail di iPhone Ini** – Trek yang diimport secara manual daripada aplikasi Fail  
-- **Muzik iTunes** – Muzik daripada pustaka iPod anda (tidak termasuk Apple Music)  
-- **Fail Dalam Talian** – Muzik yang distrim terus daripada perkhidmatan awan
+- **Teruskan main balik** – Dipaparkan di bahagian atas apabila **Simpan baris gilir main balik** diaktifkan. Sambung semula senarai main atau baris giliran lagu terakhir anda
+- **Akses cepat**:
+  - **Kegemaran** – Trek yang anda tandakan dengan bintang
+  - **Terkini** – Lagu yang baru dimainkan
+  - **Lagu yang belum dimainkan** – Trek yang telah ditambah tetapi belum dimainkan
+  - **Penanda buku** – Kedudukan yang disimpan dalam fail audio panjang
+- **Kategori**:
+  - **Senarai main** – Koleksi tersuai dan dijana automatik anda
+  - **Lagu** – Semua lagu dikumpulkan mengikut tajuk
+  - **Album** – Dikumpulkan mengikut nama album
+  - **Artis Album** – Dikumpulkan mengikut metadata artis album
+  - **Artis** – Dikumpulkan mengikut tag artis
+  - **Genre** – Berdasarkan maklumat genre terbenam
+  - **Komposer** – Disusun mengikut metadata komposer
+- **Lokasi**:
+  - **Fail tempatan** – Fail luar talian yang disimpan dalam aplikasi dan trek yang diimport daripada aplikasi Fail, dikumpulkan mengikut lagu, album, artis dan lain-lain. Untuk melayarinya sebagai folder, gunakan tab **Fail Tempatan** (bahagian **Fail dalam Aplikasi Ini** dan **Fail di iPhone Ini**)
+  - **Fail dalam talian** – Muzik yang distrim terus daripada perkhidmatan awan
+- **Muzik iTunes** – Dipaparkan selepas Lokasi: muzik daripada pustaka iPod anda (tidak termasuk Apple Music), dikumpulkan mengikut lagu, album, artis dan lain-lain
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Paparan Album" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Dari sini, anda boleh menyambung ke platform awan popular seperti Dropbox, Googl
 
 Skrin **Sambungan** merangkumi bahagian berikut:
 
-- **Fail Kegemaran** – Akses pantas ke folder atau fail yang anda tandakan sebagai kegemaran untuk navigasi pantas, terutamanya berguna dalam CarPlay.
-- **Fail yang Baru Dibuka** – Lihat fail terkini yang anda akses daripada perkhidmatan yang disambungkan.
-- **Storan Awan** – Urus semua perkhidmatan awan dan pemacu rangkaian tempatan yang disambungkan.
+- **Kegemaran** (dalam **Akses cepat**) – Akses pantas ke folder atau fail yang anda tandakan sebagai kegemaran untuk navigasi pantas, terutamanya berguna dalam CarPlay.
+- **Terkini** (dalam **Akses cepat**) – Lihat fail terkini yang anda akses daripada perkhidmatan yang disambungkan.
+- **Storan awan** – Urus semua perkhidmatan awan dan pemacu rangkaian tempatan yang disambungkan.
 
-Anda boleh menyambungkan perkhidmatan awan baharu menggunakan pilihan **"Sambung ke Storan Awan"** di skrin Sambungan utama. Setelah disambungkan, anda boleh menavigasi ke dalam folder, melayari pustaka muzik, dan juga menstrim atau memuat turun trek semasa dalam perjalanan. Jika folder terletak terlalu dalam, anda boleh **menandakannya sebagai Kegemaran** untuk akses mudah kemudian — terutamanya membantu untuk pengguna CarPlay yang mahukan navigasi pantas.
+Anda boleh menyambungkan perkhidmatan awan baharu menggunakan pilihan **"Sambungkan storan awan"** di skrin Sambungan utama. Setelah disambungkan, anda boleh menavigasi ke dalam folder, melayari pustaka muzik, dan juga menstrim atau memuat turun trek semasa dalam perjalanan. Jika folder terletak terlalu dalam, anda boleh **menandakannya sebagai Kegemaran** untuk akses mudah kemudian — terutamanya membantu untuk pengguna CarPlay yang mahukan navigasi pantas.
 
 Anda juga boleh menggunakan **Wi-Fi Drive** atau **Perkongsian Fail iTunes** untuk mengimport muzik daripada komputer anda secara wayarles atau melalui USB. Sokongan untuk menyambung ke peranti NAS, pemacu luaran, dan rangkaian tempatan memberi anda kawalan penuh ke atas cara anda menyimpan dan mengakses muzik anda.
 
@@ -174,13 +176,13 @@ Bahagian **Fail Tempatan** ialah hab pusat anda untuk mengurus fail audio yang d
 
 Skrin **Fail Tempatan** disusun ke dalam bahagian utama berikut:
 
-- **Fail Kegemaran** – Pintasan ke folder atau fail yang anda tandakan sebagai kegemaran. Terutamanya berguna untuk CarPlay atau akses pantas.
-- **Fail yang Baru Dibuka** – Trek dan folder yang anda buka baru-baru ini daripada storan tempatan.
+- **Kegemaran** (dalam **Akses cepat**) – Pintasan ke folder atau fail yang anda tandakan sebagai kegemaran. Terutamanya berguna untuk CarPlay atau akses pantas.
+- **Terkini** (dalam **Akses cepat**) – Trek dan folder yang anda buka baru-baru ini daripada storan tempatan.
 - **Dokumen** – Memaparkan semua fail dan folder yang terletak di dalam direktori Dokumen dalaman aplikasi. Ini termasuk item yang ditambah melalui muat turun awan, Wi-Fi Drive, Perkongsian Fail iTunes, atau pemindahan USB.
 - **Folder Luar Talian** – Menunjukkan semua folder yang anda tandakan untuk kegunaan luar talian (cth., folder awan, album, senarai main, atau koleksi artis yang dimuat turun untuk main balik luar talian).
 - **iCloud** – Memaparkan kandungan yang disegerakkan melalui iCloud Drive, memastikan akses merentas semua peranti.
 - **Folder Peranti** – Folder yang terletak di luar aplikasi pada iPhone/iPad anda. Ini ditambah secara manual melalui pemilih fail sistem atau sambungan folder.
-- **Pemain Audio** – Folder cache yang digunakan untuk pengoptimuman crossfade dan prestasi. Boleh dilumpuhkan atau dikosongkan dalam tetapan.
+- **Cache main balik** – Folder cache yang digunakan untuk pengoptimuman crossfade dan prestasi. Boleh dilumpuhkan atau dikosongkan dalam tetapan.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Folder Peranti dalam Fail Tempatan" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -197,16 +199,16 @@ Anda boleh mengetahui lebih lanjut dalam [Panduan Fail Tempatan](/docs/guide/eve
 Apabila anda membuka folder, anda akan menemui satu set tindakan berguna di bahagian atas:
 
 - **Main Semua** – Menambah semua fail audio dalam folder semasa (dan subfolder) ke baris giliran pemain.
-- **Kocok Semua** – Menambah fail yang sama dalam susunan rawak.
+- **Main semua secara rawak** – Menambah fail yang sama dalam susunan rawak.
 - **Teruskan Main Balik** – Sambung semula main balik dari kedudukan terakhir yang disimpan jika diaktifkan dalam tetapan aplikasi.
 
-## Had Kedalaman Kandungan
+## Had navigasi
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Had Kedalaman Kandungan" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Had navigasi" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Apabila menggunakan CarPlay, anda mungkin menemui ralat **"Had Kedalaman Kandungan"** — terutamanya jika pustaka muzik anda mempunyai banyak folder bersarang yang dalam.  
+Apabila menggunakan CarPlay, anda mungkin menemui amaran **"Had navigasi"** — terutamanya jika pustaka muzik anda mempunyai banyak folder bersarang yang dalam.  
 Ini berlaku kerana batasan dalam sistem CarPlay, yang menyekat berapa banyak tahap folder yang boleh dipaparkan.
 
 **Cara Mengatasinya**
@@ -247,12 +249,12 @@ Skrin ini membolehkan anda kekal mengawal pengalaman mendengar anda semasa meman
 Bahagian **Tetapan** dalam antara muka CarPlay membolehkan anda menyesuaikan cara aplikasi berfungsi semasa anda memandu. Tetapan ini membantu meningkatkan prestasi, mengurangkan gangguan, dan memberikan pengalaman mendengar yang lebih lancar.
 
 - **Muat Semula Skrin** – Muat semula UI CarPlay secara manual dan kemas kini semua elemen kandungan.
-- **Umum** – Konfigurasikan tetapan main balik audio penting:
+- **Main balik** – Konfigurasikan tetapan main balik penting:
   - Mod Ulang
   - Mod Kocok
-  - Mod Output Audio
-  - Simpan Kedudukan Main Balik
-  - Simpan Keadaan Pemain Audio
+  - Simpan kedudukan main balik
+  - Simpan baris gilir main balik
+- **Bunyi** – Tetapan audio seperti Mod output audio, bersama Penyama Audio, Main balik silang pudar dan Main balik tanpa sela yang diterangkan di bawah.
 
 - **Isih** – Laraskan cara kandungan diisih dalam menu CarPlay seperti fail, pustaka muzik, dan sambungan.
 
@@ -260,10 +262,10 @@ Bahagian **Tetapan** dalam antara muka CarPlay membolehkan anda menyesuaikan car
 {{< ls-card title="" subtitle="Menu Pilihan Isih" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Had Pemuatan Kandungan** – Tetapkan berapa banyak item yang perlu muncul setiap skrin. Had yang lebih rendah meningkatkan kelajuan pemuatan dan mengurangkan usaha menatal.
+- **Item setiap halaman** – Tetapkan berapa banyak item yang perlu muncul setiap skrin. Had yang lebih rendah meningkatkan kelajuan pemuatan dan mengurangkan usaha menatal.
 - **Tunjukkan Imej** – Togol karya seni album dan ikon. Melumpuhkan imej mungkin meningkatkan prestasi CarPlay.
-- **Jeda Main Balik Apabila Disambungkan** – Secara automatik menjeda audio apabila CarPlay disambungkan untuk mengelakkan main balik kuat secara tiba-tiba.
-- **Pemuatan Fail** – Tentukan jenis rangkaian mana (Wi-Fi sahaja atau Wi-Fi + Selular) yang perlu digunakan apabila memuatkan fail awan.
+- **Sambung semula apabila peranti bersambung** – Pilihan ini terdapat dalam aplikasi di bawah **Tetapan → Pemain audio → Umum**, bukan pada skrin CarPlay. Matikannya jika anda tidak mahu main balik bermula secara automatik apabila CarPlay disambungkan, untuk mengelakkan main balik kuat secara tiba-tiba.
+- **Memuatkan fail** – Tentukan jenis rangkaian mana (Wi-Fi sahaja atau Wi-Fi + Selular) yang perlu digunakan apabila memuatkan fail awan.
 
 - **Penyama Audio**
 
@@ -271,13 +273,13 @@ Bahagian **Tetapan** dalam antara muka CarPlay membolehkan anda menyesuaikan car
 {{< ls-card title="" subtitle="Panel Konfigurasi Penyama" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Aktifkan penyama audio terbina dalam, laraskan jalur frekuensi, dan pilih daripada praset yang dikonfigurasikan untuk pengalaman bunyi yang diperibadikan.
+Aktifkan penyama audio terbina dalam, laraskan jalur frekuensi, dan pilih daripada pratetap yang dikonfigurasikan untuk pengalaman bunyi yang diperibadikan.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Senarai Praset Penyama" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Senarai Pratetap Penyama" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Main Balik Crossfade**
+- **Main balik silang pudar**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Main Balik Crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Aktifkan penyama audio terbina dalam, laraskan jalur frekuensi, dan pilih daripa
 
 Cipta peralihan yang lancar antara lagu dengan bertindih pengakhiran satu trek dengan permulaan trek seterusnya. Tempoh crossfade boleh disesuaikan.
 
-- **Main Balik Tanpa Jeda**
+- **Main balik tanpa sela**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Main Balik Tanpa Jeda" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ya. Kedua-dua Evermusic dan Flacbox membolehkan anda menyambung ke perkhidmatan 
 Tidak. Anda boleh memuat turun muzik daripada storan awan untuk main balik luar talian. Setelah fail disimpan secara tempatan pada iPhone anda, ia boleh dimainkan melalui CarPlay tanpa sebarang sambungan internet.
 {{% /ls-details %}}
 
-{{% ls-details title="Mengapa saya melihat ralat Had Kedalaman Kandungan di CarPlay?" closed="true" %}}
+{{% ls-details title="Mengapa saya melihat amaran Had navigasi di CarPlay?" closed="true" %}}
 CarPlay menyekat berapa banyak tahap folder yang boleh dipaparkan. Jika muzik anda berada dalam folder bersarang yang dalam, tambah folder tersebut ke Kegemaran supaya anda boleh mengaksesnya terus daripada menu Kegemaran dalam CarPlay.
 {{% /ls-details %}}
 

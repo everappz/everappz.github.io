@@ -25,10 +25,10 @@ EvermusicとFlacboxは、Everappzが提供するiPhone、iPad、Mac向けの2つ
 | **クロスフェード再生** | 対応、1〜30秒で調整可能 | 非対応 |
 | **空間オーディオ** | 対応 | 非対応 |
 | **ピッチ＆テンポ** | タイムピッチアルゴリズム（時間領域、スペクトル、バリスピード） | BASSエンジンによる独立したピッチとテンポ |
-| **リアルタイムオーディオエフェクト** | リバーブ、ディレイ、ディストーション、コンプレッサー、クロスフィード、音量正規化 | リバーブ（Freeverb）、マルチタップエコー、コーラス、フランジャー、フェイザー、オートワウ、ディストーション、コンプレッサー、ステレオローテーション、クロスフィード、音量正規化 |
-| **DSPチェーン** | なし | 並べ替え可能な14種類のフィルター：ゲイン、ローパス、ハイパス、バンドパス、ノッチ、ピーキング、ローシェルフ、ハイシェルフ、ソフトクリップサチュレーション、ビットクラッシャー、トレモロ、ディレイ、リングモジュレーター、ステレオワイズ |
+| **リアルタイムオーディオエフェクト** | Reverb、Delay、Distortion、Compressor、Crossfeed、音量の正規化 | Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed、音量の正規化 |
+| **DSPチェーン** | なし | 並べ替え可能な14種類のフィルター：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator、Stereo width |
 | **ミュージックビジュアライザー** | 対応 | 対応 |
-| **音量正規化（EBU R128）** | 対応 | 対応 |
+| **音量の正規化（EBU R128）** | 対応 | 対応 |
 | **10バンドイコライザー＋プリセットのインポート/エクスポート** | 対応 | 対応 |
 | **出力サンプルレート、チャンネル、ミックスモード** | 対応 | 対応、さらに希望するIO buffer持続時間の設定 |
 | **再生速度コントロール** | 対応 | 対応 |
@@ -67,13 +67,13 @@ EvermusicとFlacboxは、Everappzが提供するiPhone、iPad、Mac向けの2つ
 
 両方のアプリは、クラウドストリームやインターネットラジオを含む再生中のあらゆる音源に対して、再エンコードなしでリアルタイムにエフェクトを処理します。
 
-**Evermusic**は、Core Audioを基盤とした6つのエフェクトを搭載しています：リバーブ、ディレイ、ディストーション、コンプレッサー、クロスフィード、音量正規化。
+**Evermusic**は、Core Audioを基盤とした6つのエフェクトを搭載しています：Reverb、Delay、Distortion、Compressor、Crossfeed、音量の正規化。
 
-**Flacbox**は11のエフェクトを搭載しており、そのほとんどがBASS™エンジン上で動作し、エフェクトごとに深いパラメーターコントロールが可能です：リバーブ（Freeverb）、マルチタップエコー、コーラス、フランジャー、フェイザー、オートワウ、ディストーション、コンプレッサー、ステレオローテーション、クロスフィード、音量正規化。サウンドを緻密に作り込むのが好きなら、Flacboxはより大規模で高機能なエフェクトラックを備えています。
+**Flacbox**は11のエフェクトを搭載しており、そのほとんどがBASS™エンジン上で動作し、エフェクトごとに深いパラメーターコントロールが可能です：Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed、音量の正規化。サウンドを緻密に作り込むのが好きなら、Flacboxはより大規模で高機能なエフェクトラックを備えています。
 
 ## DSPチェーン
 
-**Flacbox**には、追加、削除、並べ替えが可能な14種類のリアルタイムフィルターからなる、自分だけのDSPチェーンを構築できる機能が含まれています：ゲイン、ローパス、ハイパス、バンドパス、ノッチ、ピーキング、ローシェルフ、ハイシェルフ、ソフトクリップサチュレーション、ビットクラッシャー、トレモロ、ディレイ、リングモジュレーター、ステレオワイズ。部屋の音響補正、耳障りな録音の調整、あるいは完全にカスタムなトーンの設計に活用できます。
+**Flacbox**には、追加、削除、並べ替えが可能な14種類のリアルタイムフィルターからなる、自分だけのDSPチェーンを構築できる機能が含まれています：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator、Stereo width。部屋の音響補正、耳障りな録音の調整、あるいは完全にカスタムなトーンの設計に活用できます。
 
 **Evermusic**にはDSPチェーンは含まれていません。これはFlacboxだけの、オーディオファイルに特化した機能です。
 
@@ -81,9 +81,9 @@ EvermusicとFlacboxは、Everappzが提供するiPhone、iPad、Mac向けの2つ
 
 両方のアプリには、オーディオにライブで反応するリアルタイムのフルスクリーンミュージックビジュアライザーが含まれており、選択したり自動で切り替えたりできる豊富なプリセットライブラリを備えています。iPhone、iPad、Macで動作します。
 
-## 音量正規化
+## 音量の正規化
 
-**Evermusic**と**Flacbox**の両方に、EBU R128（ITU-R BS.1770）規格を使用したラウドネスベースの音量正規化が含まれています。ReplayGainとは異なり、タグを必要とせず、ファイルを変更しないため、クラウドストリームやインターネットラジオでもトラックの音量を一定に保ちます。
+**Evermusic**と**Flacbox**の両方に、EBU R128（ITU-R BS.1770）規格を使用したラウドネスベースの音量の正規化が含まれています。ReplayGainとは異なり、タグを必要とせず、ファイルを変更しないため、クラウドストリームやインターネットラジオでもトラックの音量を一定に保ちます。
 
 ## ピッチ、テンポ、空間オーディオ
 
@@ -150,7 +150,7 @@ Flacboxです。両方のアプリでFLACを再生できますが、Flacboxは�
 {{% /ls-details %}}
 
 {{% ls-details title="どちらのアプリがより多くのオーディオエフェクトとDSPチェーンを備えていますか？" closed="true" %}}
-Flacboxです。Evermusicには6つのエフェクト（リバーブ、ディレイ、ディストーション、コンプレッサー、クロスフィード、音量正規化）があります。Flacboxには11のエフェクト（コーラス、フランジャー、フェイザー、オートワウ、ステレオローテーション、マルチタップエコーを追加）に加えて、自分だけの14フィルターDSPチェーンを構築できる機能があります。DSPチェーンはFlacbox専用です。
+Flacboxです。Evermusicには6つのエフェクト（Reverb、Delay、Distortion、Compressor、Crossfeed、音量の正規化）があります。Flacboxには11のエフェクト（Chorus、Flanger、Phaser、Auto-Wah、Stereo rotation、Multi-tap echoを追加）に加えて、自分だけの14フィルターDSPチェーンを構築できる機能があります。DSPチェーンはFlacbox専用です。
 {{% /ls-details %}}
 
 {{% ls-details title="両方のアプリは同じクラウドサービス、メディアサーバー、CarPlayに対応していますか？" closed="true" %}}

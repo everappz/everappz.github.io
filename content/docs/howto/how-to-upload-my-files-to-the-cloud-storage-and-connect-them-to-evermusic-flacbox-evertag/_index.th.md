@@ -40,7 +40,7 @@ keywords: ["เชื่อมต่อบริการคลาวด์ก�
 
 ### ขั้นตอนที่ 4.1: เปิดการเชื่อมต่อ
 
-เปิดแท็บ **การเชื่อมต่อ** แล้วแตะ **เชื่อมต่อบริการคลาวด์**
+เปิดแท็บ **การเชื่อมต่อ** แล้วแตะ **เชื่อมต่อกับที่เก็บข้อมูลบนคลาวด์**
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

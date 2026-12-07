@@ -25,7 +25,7 @@ Evermusic este un player puternic de muzică din cloud și manager de bibliotec�
 
 Disponibil în două ediții: Evermusic (gratuit, cu reclame) și Evermusic Pro (plătit, fără reclame, set complet de funcții). Planurile Premium (pe viață, lunar și anual) din ediția gratuită deblochează același set de funcții; ambele ediții partajează achizițiile între iOS și Mac prin iCloud și Family Sharing.
 
-### Muzica ta oriunde
+### Muzica dumneavoastră oriunde
 
 Evermusic vă permite să construiți propriul sistem de streaming de muzică din cloud — la fel ca Spotify, dar fără nicio limită. Conectați orice combinație de surse și redați în flux sau descărcați melodii la cerere:
 
@@ -64,7 +64,7 @@ Dacă ascultați audiobook-uri, podcast-uri sau prelegeri înregistrate, Evermus
 
 ### Funcționează oriunde
 
-Nu ești limitat la telefon sau tabletă. Evermusic funcționează, de asemenea, cu Apple CarPlay (numai iOS, optimizat pentru interfața auto), AirPlay 2 (streaming pe mai multe difuzoare simultan), Google Cast / Chromecast, widget-uri pe ecranul de blocare, controale Now Playing, scrobbling Last.fm (trimitere automată a istoricului de redare la contul dvs. Last.fm pentru statistici și recomandări) și comenzi rapide de la tastatură Mac. Fie că ești acasă, în mașină sau în călătorie, muzica ta este mereu cu tine.
+Nu sunteți limitat la telefon sau tabletă. Evermusic funcționează, de asemenea, cu Apple CarPlay (numai iOS, optimizat pentru interfața auto), AirPlay 2 (streaming pe mai multe difuzoare simultan), Google Cast / Chromecast, widget-uri pe ecranul de blocare, controale Now Playing, scrobbling Last.fm (trimitere automată a istoricului de redare la contul dvs. Last.fm pentru statistici și recomandări) și comenzi rapide de la tastatură Mac. Fie că sunteți acasă, în mașină sau în călătorie, muzica dumneavoastră este mereu cu dumneavoastră.
 
 ### Primii pași cu Evermusic
 

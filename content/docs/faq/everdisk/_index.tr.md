@@ -79,7 +79,7 @@ Eski bir TV bir videoyu oynatmazsa, **Ayarlar → Paylaşım → Videolar**'da k
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk içinde nasıl film izlerim?" closed="true" %}}
-Herhangi bir videoya dokunun - Belgeler'inizde, bağlı bir klasörde veya Cihazlar sekmesindeki bir sunucuda - ve yerleşik sistem oynatıcısını kullanarak, **AirPlay**, **Picture in Picture** ve **oynatma hızı** dahil standart denetimlerle **tam ekran** oynasın. Ses, uygulamanın altında kalan, kuyruk, karıştırma ve tekrar özellikli bir **mini oynatıcıda** çalar.
+Herhangi bir videoya dokunun - Belgeler'inizde, bağlı bir klasörde veya Cihazlar sekmesindeki bir sunucuda - ve yerleşik sistem oynatıcısını kullanarak, **AirPlay**, **Resim İçinde Resim** ve **oynatma hızı** dahil standart denetimlerle **tam ekran** oynasın. Ses, uygulamanın altında kalan, kuyruk, karıştırma ve tekrar özellikli bir **mini oynatıcıda** çalar.
 {{% /ls-details %}}
 
 {{% ls-details title="Dosyalarımı bir web tarayıcısında nasıl açarım?" closed="true" %}}
@@ -160,7 +160,7 @@ Bunların herhangi birini **Ayarlar → Paylaşım → Bağlantılar**'da açıp
 {{% /ls-details %}}
 
 {{% ls-details title="Dosyalarımı parolayla nasıl korurum?" closed="true" %}}
-**Ayarlar → Paylaşım → Erişim**'e gidin ve bir **Giriş** ile **Parola** ayarlayın. Tarayıcı, Bilgisayar, Bilgisayar (Gelişmiş) ve Diğer Uygulamalar bağlantıları ardından bu bilgileri isteyecektir. Açık erişim için ikisini de boş bırakın.<br><br>
+**Ayarlar → Paylaşım → Erişim**'e gidin ve bir **Kullanıcı Adı** ile **Parola** ayarlayın. Tarayıcı, Bilgisayar, Bilgisayar (Gelişmiş) ve Diğer Uygulamalar bağlantıları ardından bu bilgileri isteyecektir. Açık erişim için ikisini de boş bırakın.<br><br>
 
 Not: **DLNA** (TV) bağlantısı parolayla korunamaz; bu yüzden açıkken aynı Wi-Fi'deki herkese açıktır. Yalnızca korumalı bağlantılar istiyorsanız onu kapatın.
 {{% /ls-details %}}
@@ -170,11 +170,11 @@ Evet. **Ayarlar → Paylaşım → Erişim**'deki **Dosya Düzenleme** anahtarı
 {{% /ls-details %}}
 
 {{% ls-details title="Tanımadığım bir cihazı nasıl engellerim?" closed="true" %}}
-**Paylaşım** ekranında, **Bağlı Olanlar** altında cihazı bulun, daha fazla eylem düğmesine dokunun ve **Bu cihazı engelle**'yi seçin. Engellenen cihazları **Ayarlar → Paylaşım → Erişim → Engellenen Cihazlar**'da yönetin; burada birinin engelini kaldırabilir veya **Tümünün Engelini Kaldır**'ı seçebilirsiniz.
+**Paylaşım** ekranında, **Bağlı Olanlar** altında cihazı bulun, daha fazla eylem düğmesine dokunun ve **Bu cihazı engelle**'yi seçin. Engellenen cihazları **Ayarlar → Paylaşım → Erişim → Engellenen Cihazlar**'da yönetin; burada birinin engelini kaldırabilir veya **Tüm Cihazların Engelini Kaldır**'ı seçebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Biri paylaşılan bir dosyayı silerse, o dosya sonsuza kadar gider mi?" closed="true" %}}
-Varsayılan olarak hayır. Silinen dosyalar kurtarılabilir bir çöp kutusuna gider; böylece onları geri alabilirsiniz. Kurtarma olmadan anında silmeyi tercih ederseniz, **Ayarlar → Dosya Yöneticisi → Dosyaları Silme**'de **Dosyaları Kalıcı Olarak Sil**'i açın.
+Varsayılan olarak hayır. Silinen dosyalar kurtarılabilir bir çöp kutusuna gider; böylece onları geri alabilirsiniz. Kurtarma olmadan anında silmeyi tercih ederseniz, **Ayarlar → Dosya Yöneticisi → Dosyalar Siliniyor**'da **Dosyaları Kalıcı Olarak Sil**'i açın.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk özel ve güvenli mi?" closed="true" %}}
@@ -190,7 +190,7 @@ Everdisk, iCloud Drive, Google Drive, Dropbox veya OneDrive gibi bulut hesaplar�
 {{% /ls-details %}}
 
 {{% ls-details title="Cihazlar sekmesi ne işe yarar?" closed="true" %}}
-Bu, Everdisk'in istemci tarafıdır: **Bağlantılar** kaydettiğiniz sunucuları, **Mevcut Cihazlar** ise ağınızda otomatik olarak bulunan sunucuları listeler. Dosyalarına göz atmak, yayınlamak veya indirmek için birine dokunun ya da elle bir DLNA, WebDAV, FTP, SFTP veya SMB sunucusu eklemek için **Yeni Bağlantı**'ya dokunun.
+Bu, Everdisk'in istemci tarafıdır: **Bağlantılar** kaydettiğiniz sunucuları, **Kullanılabilir Cihazlar** ise ağınızda otomatik olarak bulunan sunucuları listeler. Dosyalarına göz atmak, yayınlamak veya indirmek için birine dokunun ya da elle bir DLNA, WebDAV, FTP, SFTP veya SMB sunucusu eklemek için **Yeni Bağlantı**'ya dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Bir sunucudan cihazıma dosyaları nasıl indiririm?" closed="true" %}}
@@ -210,7 +210,7 @@ Evet. **Belgeler** sekmesi eksiksiz bir dosya yöneticisidir. Liste veya ızgara
 {{% /ls-details %}}
 
 {{% ls-details title="Bir belgeyi PDF'e nasıl tararım?" closed="true" %}}
-**Belgeler** sekmesinde, daha fazla eylem (•••) menüsünü açın ve **Belge Tara**'yı seçin. Kamerayı her sayfaya doğrultun - Everdisk kenarları bulur ve sayfayı otomatik olarak düzeltir - ve tüm sayfalar geçerli klasörde tek bir **çok sayfalı PDF** olarak birlikte kaydedilir. Kameralı bir cihaza ihtiyacınız vardır.
+**Belgeler** sekmesinde, daha fazla eylem (•••) menüsünü açın ve **Belgeleri Tara**'yı seçin. Kamerayı her sayfaya doğrultun - Everdisk kenarları bulur ve sayfayı otomatik olarak düzeltir - ve tüm sayfalar geçerli klasörde tek bir **çok sayfalı PDF** olarak birlikte kaydedilir. Kameralı bir cihaza ihtiyacınız vardır.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk hangi PDF araçlarını içerir?" closed="true" %}}
@@ -225,8 +225,8 @@ Everdisk'in yerleşik bir **PDF Araçları** paketi vardır. **Belgeler** sekmes
 - **Parola** - PDF'i açmak için gereken parolayı ayarlayın, değiştirin veya kaldırın.<br>
 - **İzinler** - PDF'in nelere izin verdiğini inceleyin (kopyalama, yazdırma, yorumlama ve daha fazlası).<br><br>
 
-**Üst Veriler**<br>
-- **Üst Verileri Düzenle** - başlığı, yazarı, konuyu, anahtar sözcükleri ve diğer belge bilgilerini değiştirin veya temizleyin.<br><br>
+**Meta Veriler**<br>
+- **Meta Verileri Düzenle** - başlığı, yazarı, konuyu, anahtar sözcükleri ve diğer belge bilgilerini değiştirin veya temizleyin.<br><br>
 
 PDF Araçları ücretsiz olarak dahildir. Bir PDF parolayla korunuyorsa, araçları kullanabilmeniz için Everdisk parolasını ister.
 {{% /ls-details %}}
@@ -257,7 +257,7 @@ O işaretleri daha sonra düzenlenemeyecek şekilde kalıcı yapmak istiyorsanı
 {{% /ls-details %}}
 
 {{% ls-details title="Cihazımda başka bir yerdeki bir klasörü bağlayabilir miyim?" closed="true" %}}
-Evet. **Belgeler** sekmesinde, ••• menüsünü açın ve **Klasör Bağla**'yı seçin, ardından cihazınızdaki herhangi bir klasörü seçin. En üstte **Bağlı** etiketiyle görünür ve diğer herhangi bir klasör gibi ağ üzerinden paylaşılabilir. Bağlantısını kaldırmak için Bilgi ekranından **Bağlantıyı Kes**'i kullanın - klasör ve dosyalar cihazınızda kalır.
+Evet. **Belgeler** sekmesinde, ••• menüsünü açın ve **Klasör Bağla**'yı seçin, ardından cihazınızdaki herhangi bir klasörü seçin. En üstte **Bağlandı** etiketiyle görünür ve diğer herhangi bir klasör gibi ağ üzerinden paylaşılabilir. Bağlantısını kaldırmak için daha fazla eylem (•••) menüsünden **Klasör Bağlantısını Kes**'i kullanın - klasör ve dosyalar cihazınızda kalır.
 {{% /ls-details %}}
 
 {{% ls-details title="İnsanlar cihazıma dosya geri yükleyebilir mi?" closed="true" %}}
@@ -288,7 +288,7 @@ Varsayılanlar **HTTP 80**, **WebDAV 8080**, **SMB 4455** ve **FTP 2121**'dir (D
 {{% ls-details title="Everdisk ücretsiz mi ve Premium neler ekler?" closed="true" %}}
 Everdisk **ücretsiz** bir indirmedir. Beş sunucunun tümünü çalıştırabilir, erişimi bir parolayla koruyabilir, tüm Fotoğraflar ve Müzik kitaplığınızı paylaşabilir, dosya yöneticisini kullanabilir, PDF'e tarayabilir ve diğer sunuculara bağlanabilirsiniz. Ücretsiz sürüm en fazla **5 klasör** paylaşır ve en fazla **10 sunucu bağlantısı** kaydeder.<br><br>
 
-Tek seferlik bir **Premium Ömür Boyu** satın alma (abonelik değil) şunları ekler: **Sınırsız Klasör**, **Sınırsız Bağlantı**, **Fotoğraf ve Video Dönüştürme** (Orijinal dışındaki kalite), **SMB şifrelemesi** (SMB3/AES), **Özel Bağlantı Noktaları**, **Otomatik Başlatmalı Paylaşım** ve **Cihaz Özelleştirme**.
+Tek seferlik bir **Premium Ömür Boyu** satın alma (abonelik değil) şunları ekler: **Sınırsız Klasör**, **Sınırsız Bağlantı**, **Fotoğraf ve Video Dönüştürme** (Orijinal dışındaki kalite), **Gelişmiş sunucu yapılandırması** (özel bağlantı noktaları ve SMB3/AES şifrelemesi), **Paylaşımı Otomatik Başlat** ve **Cihaz Özelleştirme**.
 {{% /ls-details %}}
 
 {{% ls-details title="Premium bir abonelik mi? Diğer cihazlarımda çalışır mı?" closed="true" %}}

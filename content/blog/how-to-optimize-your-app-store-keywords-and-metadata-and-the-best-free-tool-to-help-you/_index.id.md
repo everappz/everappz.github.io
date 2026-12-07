@@ -18,60 +18,90 @@ authors:
 
 ## Mengapa Kata Kunci App Store Menentukan Jumlah Unduhan Anda
 
-**Ringkasan:** Setiap karakter dalam judul, subjudul, dan field kata kunci App Store Anda memengaruhi peringkat pencarian. Panduan ini membahas aturan untuk mengoptimasi setiap field dan memperkenalkan [AppKeywords.pro](https://appkeywords.pro) -- alat gratis, privat, berbasis browser yang memvalidasi metadata, mendeteksi duplikat, dan mengekspor JSON untuk alur kerja Fastlane.
+**Ringkasan:** Setiap karakter dalam judul, subjudul, dan kolom kata kunci App Store Anda memengaruhi peringkat pencarian. Panduan ini membahas aturan untuk mengoptimasi setiap kolom dan memperkenalkan [AppKeywords.pro](https://appkeywords.pro), alat gratis, privat, dan berbasis browser yang memvalidasi metadata, mendeteksi duplikat, dan mengekspor JSON untuk alur kerja Fastlane.
+
+Metadata yang dioptimasi menghasilkan:
+
+- Visibilitas pencarian yang lebih tinggi
+- Lebih banyak unduhan organik
+- Jangkauan yang lebih luas di berbagai lokal
+- Peringkat yang lebih baik tanpa iklan berbayar
+
+Mengelola semua ini secara manual dalam banyak bahasa itu membosankan dan rawan kesalahan. [Alat Optimasi Kata Kunci App Store](https://appkeywords.pro) mengatasi masalah tersebut.
 
 ## Apa Itu AppKeywords.pro?
 
-[AppKeywords.pro](https://appkeywords.pro) adalah alat ASO gratis dan ringan yang berjalan sepenuhnya di browser Anda. Tanpa pendaftaran, tanpa pelacakan, tanpa pemrosesan server.
+[AppKeywords.pro](https://appkeywords.pro) adalah alat ASO gratis dan ringan yang berjalan sepenuhnya di browser Anda. Tanpa pendaftaran, tanpa pelacakan, tanpa pemrosesan di sisi server.
 
 ### Fitur Utama
 
-- **100% lokal** -- tanpa login, tanpa pengumpulan data
-- **Penghitung karakter real-time** untuk judul (30), subjudul (30), dan kata kunci (100)
-- **Optimasi satu klik** -- normalisasi koma, trim spasi, hapus duplikat
-- **Gelembung kata kunci visual** -- biru untuk unik, merah untuk duplikat
-- **Penyimpanan otomatis** melalui localStorage
-- **Impor/ekspor JSON** untuk integrasi Fastlane CI/CD
+- **100% lokal** -- tanpa login, tanpa pengumpulan data, semuanya tetap di browser Anda
+- **Penghitung karakter real-time** untuk judul (30 karakter), subjudul (30 karakter), dan kata kunci (100 karakter)
+- **Optimasi satu klik** -- menormalkan koma, memangkas spasi, menghapus duplikat
+- **Gelembung kata kunci visual** -- biru untuk kata kunci unik, merah untuk duplikat
+- **Penyimpanan otomatis** melalui localStorage -- tutup tab dan lanjutkan nanti
+- **Impor/ekspor JSON** untuk integrasi CI/CD Fastlane
 
 ![](/blog/how-to-optimize-your-app-store-keywords-and-metadata-and-the-best-free-tool-to-help-you/21260c_d61d1cc8c0a341e08f1b3e8f4c0a3f38~mv2.png)
 
-## Cara Mengoptimasi Metadata App Store Anda
+## Cara Mengoptimasi Metadata App Store Anda (Langkah demi Langkah)
 
-### 1. Masukkan judul, subjudul, dan kata kunci
+### 1. Masukkan Judul, Subjudul, dan Kata Kunci Anda
 
-- **Judul** -- maks 30 karakter
-- **Subjudul** -- maks 30 karakter
-- **Kata Kunci** -- maks 100 karakter
+Setiap lokal memiliki tiga kolom dengan batas karakter Apple yang diterapkan secara real-time:
 
-### 2. Jalankan pengoptimal
+- **Judul** -- maks. 30 karakter
+- **Subjudul** -- maks. 30 karakter
+- **Kata kunci** -- maks. 100 karakter
 
-Klik **Optimize** untuk otomatis mengganti spasi dengan koma, mendeteksi duplikat, dan menampilkan gelembung kata kunci.
+### 2. Jalankan Pengoptimal
 
-### 3. Impor dan ekspor JSON
+Klik **Optimize** untuk secara otomatis:
 
-### 4. Integrasikan dengan Fastlane
+- Mengganti spasi dengan koma
+- Menormalkan karakter koma internasional
+- Memangkas koma dan spasi yang berlebihan
+- Mendeteksi kata kunci yang sudah ada di judul atau subjudul Anda
+- Menampilkan gelembung kata kunci (klik gelembung mana pun untuk menghapusnya)
+
+### 3. Andalkan Penyimpanan Otomatis
+
+Semua perubahan tersimpan di localStorage browser Anda. Tidak perlu akun, tidak ada data yang dikirim ke server mana pun. Tutup dan buka kembali tab, dan pekerjaan Anda masih ada.
+
+### 4. Impor dan Ekspor JSON
+
+- **Impor** file `.json` yang tersimpan sebelumnya untuk melanjutkan pengeditan
+- **Ekspor** metadata Anda untuk cadangan atau pipeline CI/CD
+
+### 5. Integrasikan dengan Fastlane
+
+Repo GitHub alat ini menyertakan dua skrip Bash:
 
 ```bash
 meta_to_json_dict.sh       # Converts Fastlane metadata into JSON
 json_dict_to_meta.sh       # Converts JSON back into Fastlane folders
 ```
 
-## Praktik Terbaik ASO
+Skrip ini memungkinkan Anda memindahkan metadata bolak-balik antara struktur folder Fastlane dan alat optimasi selama penerapan aplikasi.
 
-- **Gunakan kata kunci berbasis niat**
-- **Jangan pernah duplikasi kata kunci** antara judul, subjudul, dan field kata kunci
-- **Isi semua 100 karakter**
-- **Lokalisasi metadata** untuk setiap pasar utama
-- **Segarkan kata kunci setiap kuartal**
-- **Pisahkan kata kunci dengan koma, tanpa spasi**
+## Praktik Terbaik ASO untuk Peringkat yang Lebih Tinggi
 
-## Mulai
+- **Gunakan kata kunci berbasis niat** -- hindari kata umum seperti "app" atau "mobile"
+- **Jangan pernah menduplikasi kata kunci** di judul, subjudul, dan kolom kata kunci (Apple mengabaikan duplikat)
+- **Isi semua 100 karakter** di kolom kata kunci
+- **Lokalisasikan metadata** untuk setiap pasar utama yang Anda targetkan
+- **Perbarui kata kunci setiap kuartal** berdasarkan analitik pencarian dan tren musiman
+- **Pisahkan kata kunci dengan koma, tanpa spasi** untuk memaksimalkan penggunaan karakter
 
-Dengan [AppKeywords.pro](https://appkeywords.pro), Anda dapat meningkatkan visibilitas aplikasi dalam hitungan menit.
+## Mulai Sekarang
 
-## Kontribusi ke Proyek
+Optimasi App Store tidak memerlukan alat yang mahal. Dengan perencanaan yang cerdas dan [AppKeywords.pro](https://appkeywords.pro), Anda dapat meningkatkan visibilitas dan unduhan organik aplikasi Anda dalam hitungan menit.
 
-Alat ini open source.
+Coba sekarang: pengguna Anda berikutnya hanya berjarak satu pencarian.
+
+## Berkontribusi pada Proyek
+
+Alat ini bersifat open source. Laporan bug, saran fitur, dan pull request sangat kami harapkan.
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://github.com/everappz/app-store-keyword-optimizer/tree/main" title="appkeywords.pro di GitHub" icon="github" tag= "open source" >}}
@@ -82,21 +112,21 @@ Alat ini open source.
 ## Pertanyaan yang Sering Diajukan
 
 {{% ls-details title="Apakah AppKeywords.pro benar-benar gratis?" closed="true" %}}
-Ya. Ini adalah alat open-source sepenuhnya, berbasis browser tanpa pendaftaran, iklan, dan pengumpulan data.
+Ya. Ini adalah alat open source sepenuhnya yang berbasis browser, tanpa pendaftaran, tanpa iklan, dan tanpa pengumpulan data. Metadata Anda tidak pernah meninggalkan perangkat Anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah alat ini berfungsi untuk beberapa lokalisasi App Store?" closed="true" %}}
-Ya. Anda dapat menambahkan metadata untuk setiap lokal secara independen, dan ekspor menyertakan semua bahasa dalam satu file JSON yang kompatibel dengan Fastlane.
+Ya. Anda dapat menambahkan metadata untuk setiap lokal secara terpisah, dan hasil ekspor menyertakan semua bahasa dalam satu file JSON yang kompatibel dengan Fastlane.
 {{% /ls-details %}}
 
-{{% ls-details title="Haruskah saya mengulangi kata kunci judul di field kata kunci?" closed="true" %}}
-Tidak. Apple sudah mengindeks kata dari judul dan subjudul Anda. Mengulanginya membuang-buang karakter.
+{{% ls-details title="Apakah saya perlu mengulangi kata kunci judul di kolom kata kunci?" closed="true" %}}
+Tidak. Apple sudah mengindeks kata-kata dari judul dan subjudul Anda. Mengulanginya di kolom kata kunci hanya membuang karakter.
 {{% /ls-details %}}
 
 {{% ls-details title="Seberapa sering saya harus memperbarui kata kunci App Store?" closed="true" %}}
-Tinjau dan segarkan kata kunci setidaknya sekali per kuartal.
+Tinjau dan perbarui kata kunci Anda setidaknya sekali per kuartal. Sesuaikan lebih cepat jika Anda melihat penurunan peringkat atau perubahan musiman dalam perilaku pencarian.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menggunakan alat ini dengan Fastlane?" closed="true" %}}
-Ya. Repo GitHub menyertakan skrip shell untuk mengonversi antara struktur folder metadata Fastlane dan format JSON AppKeywords.pro.
+Ya. Repo GitHub menyertakan skrip shell untuk mengonversi antara struktur folder metadata Fastlane dan format JSON yang digunakan oleh AppKeywords.pro.
 {{% /ls-details %}}

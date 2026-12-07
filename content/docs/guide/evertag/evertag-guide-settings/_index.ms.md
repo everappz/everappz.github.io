@@ -15,8 +15,8 @@ readingTime: 14
 Pada skrin ini, anda boleh mengakses tetapan aplikasi dan menaik tarafnya ke versi Premium. Akar Tetapan dikumpulkan ke dalam bahagian berikut:
 
 - **Pembelian & kemas kini** — naik taraf ke Premium, pulihkan pembelian, lihat kemas kini perisian / "Apa yang baharu"
-- **Keutamaan aplikasi** — kod laluan, pengurus fail, penyunting tag audio, Wi-Fi Drive, personalisasi, tetapan tetingkap (iPad/Mac), bahasa
-- **Maklum balas & lain-lain** — nilai aplikasi, hantar maklum balas, beritahu rakan, langgan, terokai lebih banyak aplikasi
+- **Keutamaan aplikasi** — editor tag audio, pengurus fail, Wi-Fi Drive, kod laluan, personalisasi, tetingkap (iPad/Mac), bahasa
+- **Maklum balas & lain-lain** — nilai aplikasi, hantar maklum balas, kongsi aplikasi ini, berita & kemas kini, dapatkan lebih banyak aplikasi
 - **Bantuan** — Pusat Bantuan, Panduan Pengguna, Cara, Soalan Lazim
 - **Undang-undang & privasi** — Terma, Dasar Privasi, Notis Undang-undang, Analitik & pengumpulan data
 
@@ -42,10 +42,6 @@ Anda juga boleh cuba menekan butang "Pulihkan Pembelian" dalam tetapan aplikasi.
 
 Untuk memulihkan pembelian anda pada peranti baru, hanya gunakan menu **Pembelian -> Pulihkan pembelian**. Anda akan melihat senarai pembelian anda. Jika anda tidak melihat semua pembelian anda, sila semak sama ada peranti disambungkan ke akaun iTunes yang sama yang digunakan untuk membuat pembelian, dan pastikan iCloud diaktifkan.
 
-## Cuba Premium Secara Percuma 
-
-Anda boleh menaik taraf ke versi Premium secara percuma tetapi untuk tempoh terhad sahaja menggunakan menu ini. Hanya tonton iklan atau beritahu rakan-rakan anda tentang aplikasi ini untuk mendapatkan versi Premium secara percuma.
-
 ## Pembelian 
 
 Anda boleh memulihkan pembelian sebelumnya dari menu ini. Jika anda menghadapi ralat pengaktifan, cuba aktifkan pilihan "Pulihkan Pembelian semasa Lancar Aplikasi".
@@ -66,7 +62,7 @@ Pengurus fail menyokong akses ke akaun storan awan yang disambungkan dan menawar
   {{< ls-card title="" subtitle="Skrin Pengurus Fail Tetapan Evertag" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Pemindahan fail
+### Jenis rangkaian untuk pemindahan fail
 
 Pilih keutamaan rangkaian anda ketika memuat turun fail ke peranti anda — Wi-Fi sahaja atau Wi-Fi & Data Selular.
 
@@ -86,17 +82,25 @@ Anda boleh mengaktifkan muat turun walaupun apabila aplikasi berjalan di latar b
 
 Tentukan direktori muat turun lalai anda atau pilih untuk diminta setiap kali memilih tempat menyimpan fail.
 
-### Tunjukkan nama fail penuh
+### Tunjukkan semua sambungan nama fail
 
 Aktifkan pilihan ini jika anda perlu melihat nama fail lengkap, termasuk sambungan, dalam pengurus fail.
 
-### Lakaran kecil untuk fail
+### Jenis rangkaian untuk lakaran kecil fail
 
-Pilih sama ada lakaran kecil untuk fail dalam storan awan dimuatkan (dan sama ada data selular dibenarkan), buka folder cache, atau padam lakaran kecil yang dicache untuk mengosongkan ruang storan.
+Pilih sama ada lakaran kecil untuk fail dalam storan awan dimuatkan melalui Wi-Fi sahaja atau juga melalui data selular.
 
-### Padam fail sementara
+### Cache lakaran kecil
 
-Kosongkan folder cache aplikasi untuk mendapatkan kembali ruang storan.
+Ketik **Tunjuk dalam folder** untuk membuka folder tempat lakaran kecil yang dicache disimpan.
+
+### Storan lakaran kecil
+
+Ketik **Padam semua** untuk memadam lakaran kecil yang dicache dan mengosongkan ruang storan.
+
+### Fail sementara
+
+Ketik **Padam semua** untuk mengosongkan folder cache aplikasi dan mendapatkan kembali ruang storan.
 
 ## Penyunting tag audio
 
@@ -113,7 +117,7 @@ Pilih kaedah penskalaan (Kecil / Sederhana / Besar / Amat Besar) untuk kulit alb
 ### Pilihan penyimpanan tag
 
 - **ID3v2.4** — Simpan tag dalam format ID3v2.4 apabila mungkin. Nyahaktifkan jika pemain lama tidak membaca tag dengan betul dan aplikasi akan kembali kepada ID3v2.3.
-- **Tag duplikat** — Duplikasikan medan metadata biasa ke dalam kedua-dua bahagian tag fail untuk keserasian dengan pemain lama.
+- **Duplikasikan tag** — Duplikasikan medan metadata biasa ke dalam kedua-dua bahagian tag fail untuk keserasian dengan pemain lama.
 
 ### Kemas kini fail dalam talian
 
@@ -123,13 +127,13 @@ Kawal cara aplikasi mengemas kini metadata untuk fail audio yang disimpan pada p
 
 Tentukan sama ada salinan yang dimuat turun secara tempatan bagi fail awan dipadamkan secara automatik selepas anda selesai menyunting, atau disimpan pada peranti anda untuk akses luar talian.
 
-### Butang skrin utama
+### Butang pada skrin utama
 
-Pilih tindakan yang muncul pada skrin utama penyunting tag audio — Carian automatik tag audio, Carian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalkan pengekodan, Padam tag audio — dan sama ada **Tunjukkan tag lanjutan** dan **Sunting fail secara serentak** sentiasa dihidupkan secara lalai.
+Pilih tindakan yang muncul pada skrin utama penyunting tag audio — Carian automatik tag audio, Carian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalkan pengekodan, Padam tag audio — dan sama ada **Tunjukkan tag lanjutan** dan **Edit fail secara serentak** sentiasa dihidupkan secara lalai.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-Dalam bahagian ini, anda boleh mengaktifkan ciri WiFi Drive, yang membolehkan anda memindahkan fail dari komputer ke peranti ini menggunakan pelayar web desktop. Kami mempunyai arahan terperinci tentang cara menggunakan WiFi Drive [di sini](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Dalam bahagian ini, anda boleh mengaktifkan ciri Wi-Fi Drive, yang membolehkan anda memindahkan fail dari komputer ke peranti ini menggunakan pelayar web desktop. Kami mempunyai arahan terperinci tentang cara menggunakan Wi-Fi Drive [di sini](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalisasi
 
@@ -139,10 +143,6 @@ Dalam bahagian ini, anda boleh menyesuaikan tetapan antara muka pengguna mengiku
   {{< ls-card title="" subtitle="Skrin Personalisasi Tetapan Evertag" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Ikon aplikasi
-
-Pilih ikon Skrin Utama/Dok alternatif untuk aplikasi, atau kekalkan lalai. Beberapa ikon alternatif adalah sebahagian daripada ciri personalisasi Premium.
-
 ### Skema warna
 
 Sesuaikan tema antara muka pengguna dan aktifkan mod gelap di sini. Apabila pilihan lalai dipilih, aplikasi akan menyesuaikan skema warnanya berdasarkan tetapan penampilan peranti anda.
@@ -151,23 +151,11 @@ Sesuaikan tema antara muka pengguna dan aktifkan mod gelap di sini. Apabila pili
 
 Sesuaikan cara item dalam senarai dipaparkan, yang amat berguna untuk peranti dengan skrin yang lebih kecil. Anda boleh memilih sama ada aplikasi perlu menyesuaikan ketinggian secara automatik berdasarkan kandungan atau menunjukkan ikon yang lebih kecil dalam sel senarai untuk menyediakan lebih banyak ruang untuk teks.
 
-### Had pemuatan kandungan
-
-Tetapkan bilangan maksimum item yang dimuat oleh aplikasi setiap halaman dalam folder (100, 500, 1000, 5000, atau tiada had). Penomboran halaman memastikan pemuatan folder tetap pantas; nyahaktifkan had jika anda lebih suka memuatkan semuanya sekaligus.
-
-### Gaya menu utama (iPad dan Mac)
-
-Pada iPad dan Mac, pilih antara menu utama biasa atau menu berkumpulan yang boleh dikembangkan dalam bar sisi.
-
-### Gaya skrin fail tempatan
-
-Pilih susun atur biasa atau berkumpulan untuk skrin Fail Tempatan.
-
 ### Gaya menu konteks
 
 Pilih gaya untuk menu konteks yang muncul apabila anda mengetik butang 'Lebih Banyak Tindakan' — menu sistem atau helaian bawah tersuai aplikasi.
 
-## Tetapan tetingkap (iPad dan Mac)
+## Tetingkap (iPad dan Mac)
 
 Pada iPad dan Mac, tentukan sama ada skrin perlu kekal aktif semasa anda menggunakan aplikasi, dan konfigurasikan pilihan peringkat tetingkap yang lain.
 
@@ -191,7 +179,7 @@ Ada maklum balas atau memerlukan bantuan? Hantar maklum balas anda kepada pasuka
 
 Kongsi aplikasi ini dengan rakan-rakan anda dan sebarkan berita.
 
-## Terokai Lebih Banyak Aplikasi
+## Dapatkan lebih banyak aplikasi
 
 Terokai aplikasi kami yang lain dan temui lebih banyak dari koleksi kami.
 

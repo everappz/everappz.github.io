@@ -24,7 +24,7 @@ Evertag je editor hudebních metadat pro **iPhone, iPad a Mac**, který vám umo
 {{% ls-details title="Co je Evertag?" closed="true" %}}
 Evertag je editor hudebních metadat a správce obalů alb pro **iOS a macOS**, který vám umožňuje opravovat tagy, přidávat obálky a organizovat audio soubory uložené na vašem zařízení nebo v cloudu.<br><br>
 
-Aplikace podporuje širokou škálu populárních audio formátů — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE a mnoho dalších — a umožňuje upravovat běžné tagy jako **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, a také rozšířená pole jako **BPM**, **DISC NUMBER**, **LYRICS**, identifikátory **MUSICBRAINZ**, hodnoty **REPLAY-GAIN** a hodnocení **PARENTAL ADVISORY**. Můžete pracovat s jedním souborem nebo přepnout do **hromadného režimu** a upravovat více stop současně — ideální pro organizaci celých alb nebo playlistů.<br><br>
+Aplikace podporuje širokou škálu populárních audio formátů — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE a mnoho dalších — a umožňuje upravovat běžné tagy jako **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, a také rozšířená pole jako **BPM**, **DISC NUMBER**, **LYRICS**, identifikátory **MUSICBRAINZ**, hodnoty **REPLAY-GAIN** a hodnocení **PARENTAL ADVISORY**. Můžete pracovat s jedním souborem nebo přepnout do **režimu dávkového zpracování** a upravovat více stop současně — ideální pro organizaci celých alb nebo playlistů.<br><br>
 
 Jednou z výjimečných funkcí Evertagu je schopnost načítat chybějící obálky alb z internetu (přes MusicBrainz) nebo vám umožnit přidat vlastní z knihovny Fotek. Vestavěný editor textů podporuje jak prosté, tak **synchronizované (LRC)** texty a obsahuje zkratky jedním klepnutím na Lrclib, Genius, Lyricsify a vyhledávání Google. Aplikace podporuje úpravy **open-in-place**, takže můžete upravovat audio tagy bez kopírování souborů.<br><br>
 
@@ -117,7 +117,7 @@ Ano. Otevřete **Nastavení → Editor audio tagů → Možnosti ukládání tag
 • **ID3v2.4 zapnuto** (výchozí) — moderní standard s plnou podporou UTF-8, rámci s více hodnotami a bohatšími metadaty. Ideální pro aktuální desktopové přehrávače, hudební manažery a většinu moderních autorádií.<br>
 • **ID3v2.4 vypnuto** — ukládá tagy v šířeji podporovaném formátu **ID3v2.3**. Použijte toto, pokud starší zařízení, autorádiová jednotka nebo DJ software zobrazuje po úpravě prázdné tagy.<br><br>
 
-Stejná stránka nastavení zobrazuje možnost **Duplicitní tagy**, která zapisuje běžná metadata do obou sekcí ID3 souboru pro maximální kompatibilitu se staršími přehrávači.<br><br>
+Stejná stránka nastavení zobrazuje možnost **Duplikovat tagy**, která zapisuje běžná metadata do obou sekcí ID3 souboru pro maximální kompatibilitu se staršími přehrávači.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Může Evertag opravit poškozené nebo nesprávně zakódované znaky v audio tazích (cyrilice, čínština, japonština atd.)?" closed="true" %}}
@@ -140,7 +140,7 @@ Můžete také připojit jakýkoli osobní NAS, Apple Time Capsule nebo počíta
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přidám nový cloudový účet?" closed="true" %}}
-Otevřete kartu **Připojení** → klepněte na **Připojit ke cloudovému úložišti** → vyberte poskytovatele ze seznamu (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru nebo Baidu Pan) → přihlaste se na oficiální stránce poskytovatele → klepněte na **Hotovo**.<br><br>
+Otevřete kartu **Soubory** → klepněte na **Připojit cloudové úložiště** → vyberte poskytovatele ze seznamu (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru nebo Baidu Pan) → přihlaste se na oficiální stránce poskytovatele → klepněte na **Hotovo**.<br><br>
 
 Pokud připojení selže, zkontrolujte internetové připojení a přihlašovací údaje a ujistěte se, že dvoufaktorové ověřování je pro danou službu správně nastaveno. V **Premium** verzi můžete přidat neomezený počet účtů a připnout hluboce vnořené složky do seznamu **Rychlý přístup** v horní části obrazovky Připojení pro procházení jedním klepnutím.<br><br>
 {{% /ls-details %}}
@@ -152,37 +152,37 @@ Když klepnete na vzdálený soubor:<br>
 1. Evertag ho stáhne do dočasné složky.<br>
 2. Upravujete tagy jako obvykle.<br>
 3. Po **Uložit** je aktualizovaný soubor znovu nahrán na stejné místo v cloudu.<br>
-4. Dočasná kopie je odstraněna (nebo ponechána, v závislosti na **Nastavení → Editor audio tagů → Upravit soubory online**).<br><br>
+4. Dočasná kopie je odstraněna (nebo ponechána, v závislosti na **Nastavení → Editor audio tagů → Upravit online soubory**).<br><br>
 
-Chování při ukládání můžete ovládat v **Nastavení → Editor audio tagů → Aktualizovat soubory online**: ptát se před každým uložením, vždy nahrávat automaticky nebo zcela přeskočit nahrávání (pouze lokální úpravy).<br><br>
+Chování při ukládání můžete ovládat v **Nastavení → Editor audio tagů → Aktualizovat online soubory**: ptát se před každým uložením, vždy nahrávat automaticky nebo zcela přeskočit nahrávání (pouze lokální úpravy).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu používat Evertag s NAS jako Synology, QNAP, Asustor nebo Apple Time Capsule?" closed="true" %}}
 Ano. Připojte jakýkoli NAS pomocí **SMB** nebo **WebDAV** — to jsou dva protokoly, které každý velký výrobce NAS (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) podporuje ve výchozím nastavení.<br><br>
 
-• **SMB** — klepněte na **Připojit ke cloudovému úložišti → SMB**, zadejte `smb://nas-ip-address/shared-folder-name`, vyberte verzi protokolu (Auto / SMB1 / SMB2), zadejte přihlásit + heslo, klepněte na **Hotovo**. Kompletní tutoriál: [Streamujte hudbu z Mac nebo PC přes SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — klepněte na **Připojit cloudové úložiště → SMB**, zadejte `smb://nas-ip-address/shared-folder-name`, vyberte verzi protokolu (Automatická verze / SMB1 / SMB2), zadejte přihlásit + heslo, klepněte na **Hotovo**. Kompletní tutoriál: [Streamujte hudbu z Mac nebo PC přes SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — stejný postup, ale zadejte `http://server-name` nebo `https://server-name` pro SSL. Kompletní tutoriál: [Připojte úložiště NAS přes WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — podporováno jako prvotřídní integrace (oddělená od obecného WebDAV). Kompletní tutoriál: [Připojte Synology NAS a poslouchejte hudbu na iPhone nebo Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Zařízení vysílající v místní síti se také automaticky zobrazují v sekci **Dostupná zařízení** na obrazovce Připojení.<br><br>
+Zařízení vysílající v místní síti se také automaticky zobrazují pod **Dostupná zařízení** v sekci **Místní síť** na kartě Soubory.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak automaticky aktualizuji metadata souboru v cloudové službě po úpravě?" closed="true" %}}
-Chování při ukládání pro cloudové soubory se ovládá v **Nastavení → Editor audio tagů → Aktualizovat soubory online** se třemi možnostmi:<br><br>
+Chování při ukládání pro cloudové soubory se ovládá v **Nastavení → Editor audio tagů → Aktualizovat online soubory** se třemi možnostmi:<br><br>
 
 • **Zobrazit potvrzovací zprávu** *(výchozí)* — aplikace vás vyzve před opětovným nahráním upraveného souboru do cloudu.<br>
 • **Automaticky aktualizovat metadata souboru** — aplikace tiše znovu nahraje soubor ihned po klepnutí na **Uložit** v editoru tagů.<br>
 • **Neaktualizovat metadata souboru** — aplikace přeskočí nahrávání úplně; vaše změny zůstanou lokální a cloudová kopie není dotčena.<br><br>
 
-Kombinujte to s **Nastavení → Editor audio tagů → Upravit soubory online** a rozhodněte, zda se lokálně stažená kopie odstraní (šetří místo) nebo ponechá (rychlejší znovuotevření) po každé úpravě.<br><br>
+Kombinujte to s **Nastavení → Editor audio tagů → Upravit online soubory** a rozhodněte, zda se lokálně stažená kopie odstraní (šetří místo) nebo ponechá (rychlejší znovuotevření) po každé úpravě.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Proč se moje změny neobjevují po úpravě cloudového souboru?" closed="true" %}}
-Nejprve zkontrolujte, zda váš předvolba **Aktualizovat soubory online** není nastavena na **Neaktualizovat metadata souboru** — tento režim uchovává změny lokálně a nikdy je znovu nenahraje do cloudu. Otevřete **Nastavení → Editor audio tagů → Aktualizovat soubory online** a místo toho zvolte **Zobrazit potvrzovací zprávu** nebo **Automaticky aktualizovat metadata souboru**.<br><br>
+Nejprve zkontrolujte, zda váš předvolba **Aktualizovat online soubory** není nastavena na **Neaktualizovat metadata souboru** — tento režim uchovává změny lokálně a nikdy je znovu nenahraje do cloudu. Otevřete **Nastavení → Editor audio tagů → Aktualizovat online soubory** a místo toho zvolte **Zobrazit potvrzovací zprávu** nebo **Automaticky aktualizovat metadata souboru**.<br><br>
 
 Další věci k ověření:<br>
 • Máte **oprávnění k zápisu** pro cloudovou složku. Některá sdílená / jen pro čtení úložiště WebDAV / SMB přijmou nahrávání tiše, ale zahodí ho.<br>
-• Cloudový poskytovatel vás potichu neodhlásil — otevřete účet a znovu se ověřte z **Připojení → … → Nastavení**.<br>
+• Cloudový poskytovatel vás potichu neodhlásil — otevřete účet a znovu se ověřte z **Soubory → … → Nastavení**.<br>
 • Desktopový nebo webový klient cloudové služby může stále synchronizovat starou verzi. Počkejte minutu a obnovte.<br>
 • Pokud používáte **iCloud Drive**, soubor se může stále nahrávat z jiného zařízení. Otevřete soubor v aplikaci iOS Files a ověřte, zda se indikátor synchronizace přestal točit.<br><br>
 
@@ -190,7 +190,7 @@ Stále máte problém? Použijte **Nastavení → Odeslat zpětnou vazbu** s for
 {{% /ls-details %}}
 
 {{% ls-details title="Jak stáhnu soubory z cloudového úložiště?" closed="true" %}}
-Nejprve potřebujete alespoň jeden připojený cloudový účet — otevřete obrazovku **Připojení** a přidejte poskytovatele.<br><br>
+Nejprve potřebujete alespoň jeden připojený cloudový účet — otevřete kartu **Soubory** a přidejte poskytovatele.<br><br>
 
 Stažení souborů nebo složek:<br>
 1. Otevřete připojenou cloudovou úložní službu.<br>
@@ -198,7 +198,7 @@ Stažení souborů nebo složek:<br>
 3. Klepněte na tlačítko **Další akce** (`…`) v pravém horním rohu a zvolte **Vybrat**.<br>
 4. Zaškrtněte soubory nebo složky, které potřebujete, a klepněte na **Stáhnout**.<br><br>
 
-Stažení se uloží do složky **Lokální soubory → Stáhnout** a zobrazí se ve **frontě přenosu** — otevřete ji z ikony s točícími se šipkami vlevo nahoře na obrazovce Lokální soubory. Výchozí cíl můžete změnit v **Nastavení → Správce souborů → Ukládat stažené soubory do** a přepínat přenosy na pozadí ze stejné obrazovky.<br><br>
+Stažení se uloží do složky **Soubory → Stažené soubory** a zobrazí se ve **frontě přenosu** — otevřete ji z **Nastavení → Správce souborů → Úlohy přenosu souborů** nebo tlačítkem **Přenos souborů**, které se během přenosů zobrazí v navigační liště. Výchozí cíl můžete změnit v **Nastavení → Správce souborů → Ukládat stažené soubory do** a přepínat přenosy na pozadí ze stejné obrazovky.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak spravuji soubory v síťovém úložišti?" closed="true" %}}
@@ -206,7 +206,7 @@ Otevřete cloudovou složku, klepněte na tlačítko **…** v pravém horním r
 
 Dostupné akce na výběr:<br>
 • **Upravit audio tagy** — otevřít jeden nebo více souborů v [editoru tagů](/docs/guide/evertag/evertag-guide-tag-editor/) (hromadný režim pro vícenásobný výběr).<br>
-• **Stáhnout** — zkopírovat soubor/soubory nebo složku do sekce **Lokální soubory**.<br>
+• **Stáhnout** — zkopírovat soubor/soubory nebo složku do sekce **Soubory v této aplikaci**.<br>
 • **Přesunout** — přemístit položku do jiné složky ve stejném cloudovém účtu.<br>
 • **Přejmenovat** — přejmenovat soubor nebo složku na vzdáleném serveru.<br>
 • **Smazat** — trvale odstranit soubor nebo složku z cloudu (nevratné).<br>
@@ -217,14 +217,14 @@ Pokud není místo pro všechny akce, zobrazí panel nástrojů přetečení tla
 {{% /ls-details %}}
 
 {{% ls-details title="Jak upravuji metadata hudebních souborů uložených lokálně na iPhone nebo iPad?" closed="true" %}}
-Otevřete **Lokální soubory** a přejděte na sekci **Soubory na tomto iPhone** (nebo iPad / Mac).<br><br>
+Otevřete kartu **Soubory** a přejděte na sekci **Soubory na tomto iPhone** (nebo iPad / Mac).<br><br>
 
 • Vyberte **Otevřít soubory…** a vyberte jeden nebo více audio souborů kdekoliv na zařízení, nebo **Otevřít složku…** pro výběr celé složky.<br>
 • Potvrďte pomocí **Otevřít** — soubory jsou okamžitě přidány do editoru, **upraveny na místě** a nikdy se nekopírují do Evertagu.<br><br>
 
 **Rychlý přístup ke složce zařízení.** Přeskočte výběrový dialog vždy přidáním složky do sekce:<br>
-1. Otevřete **Lokální soubory**.<br>
-2. Přejděte na **Soubory na tomto zařízení** a klepněte na **Připojit složku**.<br>
+1. Otevřete kartu **Soubory**.<br>
+2. Přejděte na **Soubory v tomto zařízení** a klepněte na **Připojit složku**.<br>
 3. Vyberte hudební složku a klepněte na **Otevřít**.<br><br>
 
 Složka se zobrazí v seznamu **Soubory na tomto iPhone** s přístupem ke čtení/zápisu — ideální pro hudební knihovny uložené v systémové aplikaci Files nebo ve složce zpřístupněné jinou aplikací. Pro odpojení později klepněte na **…** vedle složky a zvolte **Odpojit**. Podrobný tutoriál: [Přehrávat lokální hudbu uloženou na iPhone nebo Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
@@ -233,11 +233,11 @@ Složka se zobrazí v seznamu **Soubory na tomto iPhone** s přístupem ke čten
 {{% ls-details title="Jak přenesu hudbu do Evertagu z počítače?" closed="true" %}}
 Počítač nebo NAS můžete připojit pomocí **SMB**, **WebDAV**, **Wi-Fi Drive** nebo **Finder File Sharing** (iTunes File Sharing na starším macOS).<br><br>
 
-**SMB** — klepněte na **Připojit ke cloudovému úložišti → SMB**, zadejte `smb://computer-ip-address/shared-folder-name`, nastavte přihlašovací údaje, klepněte na **Hotovo**. Kompletní tutoriál: [Přenoste soubory z počítače na iPhone pomocí SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — klepněte na **Připojit cloudové úložiště → SMB**, zadejte `smb://computer-ip-address/shared-folder-name`, nastavte přihlašovací údaje, klepněte na **Hotovo**. Kompletní tutoriál: [Přenoste soubory z počítače na iPhone pomocí SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — stejný postup s `http://server-name` (nebo `https://` pro SSL). Kompletní tutoriál: [Připojte úložiště NAS přes WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — plně bezdrátové. Otevřete **Připojení → Počítač → Připojit přes Wi-Fi** a spusťte server, poté otevřete zobrazenou URL v prohlížeči počítače a **přetáhněte** soubory na stránku. Obě zařízení musí sdílet stejnou síť Wi-Fi. Kompletní tutoriál: [Přenášejte soubory bezdrátově pomocí Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — plně bezdrátové. Otevřete **Soubory → Počítač → Připojit pomocí Wi-Fi** a spusťte server, poté otevřete zobrazenou URL v prohlížeči počítače a **přetáhněte** soubory na stránku. Obě zařízení musí sdílet stejnou síť Wi-Fi. Kompletní tutoriál: [Přenášejte soubory bezdrátově pomocí Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (nebo iTunes File Sharing na starším macOS / Windows) — připojte iPhone/iPad k počítači kabelem, otevřete **Finder → vaše zařízení → Soubory → Evertag** a přetáhněte soubory do sdílené složky. Kompletní tutoriál: [Přehrát lokální soubory iTunes na iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -249,7 +249,7 @@ Funkce, které internet potřebují, jsou jasně označeny: automatické vyhled�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak upravuji více souborů najednou (hromadný režim)?" closed="true" %}}
-Použijte **hromadný režim** pro aplikování stejné změny metadat na mnoho stop najednou. Jsou dva způsoby, jak ho spustit:<br><br>
+Použijte **režim dávkového zpracování** pro aplikování stejné změny metadat na mnoho stop najednou. Jsou dva způsoby, jak ho spustit:<br><br>
 
 **Ze správce souborů**<br>
 1. Otevřete složku obsahující soubory.<br>
@@ -266,29 +266,29 @@ Proveďte změny jednou a klepněte na **Uložit** — nové hodnoty se zapíš�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak změním obálku alba na více písních najednou?" closed="true" %}}
-Aktivujte **hromadný režim** (viz výše), klepněte na **ikonu fotoaparátu** na karuselu obalů a vyberte nový obrázek — stejná obálka se zapíše do každého vybraného souboru při jediném uložení.<br><br>
+Aktivujte **režim dávkového zpracování** (viz výše), klepněte na **ikonu fotoaparátu** na karuselu obalů a vyberte nový obrázek — stejná obálka se zapíše do každého vybraného souboru při jediném uložení.<br><br>
 
 Novou obálku můžete získat z:<br>
-• **Knihovny Fotek** — užitečné pro obálku, kterou jste již uložili nebo naskenovali.<br>
-• **Lokální soubory / Stáhnout** — jakýkoli obrázek, který již máte na zařízení.<br>
+• **Knihovna Fotek** — užitečné pro obálku, kterou jste již uložili nebo naskenovali.<br>
+• **Lokální soubory / Stažené soubory** — jakýkoli obrázek, který již máte na zařízení.<br>
 • **Připojeného cloudového účtu** — namiřte Evertag na JPG/PNG ve vašem cloudu.<br><br>
 
 Kvalitu uloženého obrázku ovládejte z **Nastavení → Editor audio tagů → Změna velikosti obálky alba** — Malá / Střední / Velká / Extra velká nebo "Deaktivováno" (Premium) pro zachování původní velikosti.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak automaticky najdu chybějící obálky alba?" closed="true" %}}
-Klepněte na tlačítko **Hledat obálku alba** pod obálkou v editoru tagů. Evertag používá aktuální metadata interpreta a alba stopy k vyhledání odpovídající obálky online.<br><br>
+Klepněte na tlačítko **Hledat obal alba** pod obálkou v editoru tagů. Evertag používá aktuální metadata interpreta a alba stopy k vyhledání odpovídající obálky online.<br><br>
 
 Když se zobrazí výsledky vyhledávání, podržte obrázek, který se vám líbí, a zvolte **Uložit do Fotek** v systémovém menu. Vraťte se do Evertagu, klepněte na **ikonu fotoaparátu** na obálce, vyberte **Knihovnu Fotek** a vyberte uložený obrázek — obálka se použije na soubor. Tlačítko Uložit obálku alba (pod stejným menu) také umožňuje zálohovat aktuální obálku do složky Documents pro pozdější opakované použití.<br><br>
 
-Pokud tlačítko Hledat obálku alba není viditelné, aktivujte ho v **Nastavení → Editor audio tagů → Tlačítka na hlavní obrazovce**.<br><br>
+Pokud tlačítko Hledat obal alba není viditelné, aktivujte ho v **Nastavení → Editor audio tagů → Tlačítka na hlavní obrazovce**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Používá Evertag MusicBrainz?" closed="true" %}}
 Ano. Automatické a ruční vyhledávání tagů v Evertagu je poháněno databází **MusicBrainz** — jedním z největších otevřených projektů hudebních metadat s více než 50 miliony stop.<br><br>
 
 Z dolního panelu nástrojů editoru tagů jsou dostupné dva toky:<br>
-• **Automatické vyhledávání audio tagů** — vyhledávání nejlepší shody pomocí existujících metadat interpreta / alba / názvu.<br>
+• **Automaticky vyhledávat audio tagy** — vyhledávání nejlepší shody pomocí existujících metadat interpreta / alba / názvu.<br>
 • **Ruční vyhledávání audio tagů** — vyberte album, píseň a přesnou sadu polí k aplikování.<br><br>
 
 Identifikátory MusicBrainz můžete také ukládat přímo: ID alba, ID interpreta alba, ID interpreta, ID disku, ID skupiny vydání, ID stopy vydání, ID stopy, ID díla a další (viz reference [Mapování polí tagů](/docs/guide/evertag/evertag-tag-field-mappings/)). Tato ID umožňují jiným aplikacím kompatibilním s MusicBrainz (Picard, MusicBrainz Browser, Roon, Plex) spolehlivě křížově odkazovat na vaše stopy.<br><br>
@@ -325,10 +325,10 @@ Pro odpovědi svépomocí zkontrolujte [Uživatelskou příručku](/docs/guide/e
 Smazáním aplikace z iOS, iPadOS nebo macOS se odstraní **všechny** soubory vytvořené Evertagem, včetně stažených písní, mezipaměti miniatur, obalů alb, nastavení, přístupového kódu a autentizačních tokenů pro připojené cloudové účty.<br><br>
 
 Pokud chcete raději ponechat aplikaci, ale uvolnit místo bez odinstalace:<br>
-• **Nastavení → Správce souborů → Miniatury pro soubory → Smazat vše** — odstraní miniatury v mezipaměti.<br>
-• **Nastavení → Správce souborů → Smazat dočasné soubory** — vymaže složku mezipaměti.<br>
-• Otevřete **Lokální soubory → Stáhnout** a smažte jednotlivé soubory nebo složky, které již nepotřebujete.<br>
-• Odpojte cloudové účty z obrazovky **Připojení** pro odstranění jejich autentizačních tokenů.<br><br>
+• **Nastavení → Správce souborů → Úložiště miniatur → Smazat vše** — odstraní miniatury v mezipaměti.<br>
+• **Nastavení → Správce souborů → Dočasné soubory → Smazat vše** — vymaže složku mezipaměti.<br>
+• Otevřete **Soubory → Stažené soubory** a smažte jednotlivé soubory nebo složky, které již nepotřebujete.<br>
+• Odpojte cloudové účty z karty **Soubory** pro odstranění jejich autentizačních tokenů.<br><br>
 
 Soubory na straně cloudu nejsou nikdy odstraněny odinstalováním Evertagu — zůstávají na serverech cloudového poskytovatele a lze k nim přistupovat z libovolného webového klienta.<br><br>
 {{% /ls-details %}}

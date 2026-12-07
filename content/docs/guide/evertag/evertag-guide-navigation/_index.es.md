@@ -21,21 +21,19 @@ Evertag ofrece una interfaz de usuario intuitiva. Lo que lo distingue de muchas 
 
 ## Secciones
 
-Ya sea que estés usando un iPhone, iPad o modo compacto en un Mac, todas las funciones de la app son fácilmente accesibles a través de la barra de pestañas en la parte inferior de la pantalla. Para usuarios de iPad y Mac, el mismo menú se puede encontrar en el lado izquierdo de la pantalla. Esta organización reflexiva categoriza todas las funciones de la app en secciones fácilmente accesibles, garantizando una experiencia fácil de usar y eficiente.
+En iPhone (y en modo compacto en un Mac), todas las funciones de la app son fácilmente accesibles a través de la barra de pestañas en la parte inferior de la pantalla: **Recientes**, **Favoritos**, **Editor**, **Archivos** y **Ajustes**. En iPad y Mac, las mismas funciones están en la barra lateral, en el lado izquierdo de la pantalla, agrupadas en **Acceso rápido**, **Conexiones**, **Archivos en esta aplicación** y **Archivos en este iPad/Mac**, y los Ajustes se abren desde el botón Ajustes de la barra lateral. Esta organización reflexiva categoriza todas las funciones de la app en secciones fácilmente accesibles, garantizando una experiencia fácil de usar y eficiente.
 
-**Recientes:** Pestaña predeterminada que se abre cuando la app inicia. Lista tus archivos de audio recientemente abiertos para que puedas reanudar la edición donde lo dejaste.
+**Recientes:** Lista tus archivos de audio recientemente abiertos para que puedas reanudar la edición donde lo dejaste. En iPad y Mac, es la pantalla que se abre cuando la app inicia.
 
 **Favoritos:** Salta rápidamente a archivos y carpetas que has marcado como favoritos, incluyendo carpetas de nube profundamente anidadas.
 
-**Conexiones:** Puedes conectar sin esfuerzo servicios de almacenamiento en la nube como iCloud Drive, Google Drive, MEGA, OneDrive y Dropbox, así como tu computadora y NAS personal desde esta pantalla. La parte superior de la pantalla también muestra una lista de **Acceso rápido** con las carpetas en la nube que has añadido a favoritos para acceso con un toque.
+**Archivos:** Una sola pestaña para tus archivos en la nube y locales. Puedes conectar sin esfuerzo servicios de almacenamiento en la nube como iCloud Drive, Google Drive, MEGA, OneDrive y Dropbox, así como tu ordenador y NAS personal desde esta pantalla (secciones **Almacenamiento en la nube** y **Red local**). La parte superior de la pantalla también muestra una lista de **Acceso rápido** con las carpetas que has añadido a favoritos para acceso con un toque. Aquí también puedes localizar y supervisar tus archivos descargados y editarlos usando una variedad de acciones de gestión de archivos. Para acceder a la cola de transferencia, ve a **Ajustes → Gestor de archivos → Tareas de transferencia de archivos**; mientras haya transferencias en curso, también aparece un botón **Transferencias de archivos** en la barra de navegación.
 
-**Archivos Locales:** Localiza y supervisa sin esfuerzo tus archivos descargados, con control sobre la cola de transferencia. Puedes editar estos archivos locales usando una variedad de acciones de gestión de archivos. Para acceder a la cola de transferencia, toca el icono de flechas giratorias que se encuentra en la esquina superior izquierda de la pantalla «Archivos Locales».
+Los archivos locales se dividen en dos categorías: **Archivos en esta aplicación**, que muestra los archivos locales dentro del directorio Documents de la aplicación, y **Archivos en este iPad/iPhone/Mac**, que muestra los archivos locales ubicados en el dispositivo pero fuera del directorio Documents de la aplicación.
 
-La sección Archivos Locales se divide en dos categorías: **Archivos en esta aplicación**, que muestra los archivos locales dentro del directorio Documents de la aplicación, y **Archivos en este iPad/iPhone/Mac**, que muestra los archivos locales ubicados en el dispositivo pero fuera del directorio Documents de la aplicación.
+**Ajustes:** Modifica la configuración de la aplicación, incluyendo el editor de etiquetas de audio (escala de portada de álbum, ID3v2.4 / etiquetas duplicadas, botones en la pantalla principal), gestor de archivos, Wi-Fi Drive, código de acceso, personalización (tema, elementos de la barra de pestañas, densidad de lista, estilo de menú contextual), configuración de ventana (iPad/Mac) e idioma.
 
-**Ajustes:** Modifica la configuración de la aplicación, incluyendo el gestor de archivos, preferencias del editor de etiquetas (escala de portada de álbum, ID3v2.4 / etiquetas duplicadas, botones de pantalla principal), Wi-Fi Drive, personalización (icono de app, tema, densidad de lista, estilo de menú contextual), idioma, código de acceso, accesibilidad y configuración de ventana (iPad/Mac).
-
-**Editor de Etiquetas:** El editor de etiquetas se abre cuando tocas un archivo o eliges la opción «Editar etiquetas de audio» del menú. En iPad y Mac el editor de etiquetas se presenta como el lado de detalle de la vista dividida principal, por lo que permanece a la derecha mientras navegas por los archivos a la izquierda.
+**Editor:** La pestaña del editor de etiquetas. En iPhone es la pestaña que se abre cuando la app inicia, y el editor de etiquetas también se abre cuando tocas un archivo o eliges la opción «Editar etiquetas de audio» del menú. En iPad y Mac el editor de etiquetas se presenta como el lado de detalle de la vista dividida principal, por lo que permanece a la derecha mientras navegas por los archivos a la izquierda.
 
 ## Más Acciones
 

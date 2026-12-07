@@ -12,7 +12,7 @@ keywords: ["Evermusic widget", "Flacbox widget", "Sada se reproducira widget iOS
 
 **Ukratko:** Evermusic i Flacbox nude interaktivne widgete Sada se reproducira na iOS 17+ i macOS 14 Sonoma+. Možete upravljati reprodukcijom, preskakati pjesme, dodavati omiljene i stvarati audio zabilješke izravno s početnog zaslona iPhonea ili radne površine Maca — bez potrebe za otvaranjem aplikacije.
 
-U najnovijem ažuriranju za **Evermusic** i **Flacbox**, s uzbuđenjem predstavljamo **Dinamičke widgete Sada se reproducira** za iOS i Mac. Ovi widgeti vam omogućuju upravljanje reprodukcijom izravno s početnog zaslona ili radne površine, pružajući brz pristup naredbama poput Reproduciraj, Pauziraj, Zaustavi, Sljedeća pjesma, Prethodna pjesma, Preskoči naprijed, Preskoči unatrag, Dodaj u Omiljeni i čak Stvori audio zabilješke za određene pjesme.
+U najnovijem ažuriranju za **Evermusic** i **Flacbox**, s uzbuđenjem predstavljamo **Dinamičke widgete Sada se reproducira** za iOS i Mac. Ovi widgeti vam omogućuju upravljanje reprodukcijom izravno s početnog zaslona ili radne površine, pružajući brz pristup naredbama poput Reproduciraj, Pauziraj, Zaustavi, Sljedeća pjesma, Prethodna pjesma, Preskoči naprijed, Preskoči unatrag, Dodaj u Favoriti i čak Stvori audio zabilješke za određene pjesme.
 
 ## Zahtjevi za dinamičke widgete
 
@@ -51,7 +51,7 @@ Nakon dodavanja, widget će se prikazati na vašem početnom zaslonu, omogućuju
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_8544d74b82984c87af127deb6197c5b8~mv2.png" width="400" >}}
 
-Dodirnite gumb **Omiljeni** za dodavanje pjesama u omiljene, ili koristite gumb **Zabilješke** (dostupan na velikom widgetu) za stvaranje audio zabilješki.
+Dodirnite gumb **Favoriti** za dodavanje pjesama u omiljene, ili koristite gumb **Oznake** (dostupan na velikom widgetu) za stvaranje audio zabilješki.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_0ecaa9a53a494ed7aff75d8efc7a7627~mv2.png" width="400" >}}
 
@@ -61,7 +61,7 @@ Svaki put kad dodirnete gumb **Audio zabilješka**, nova zabilješka se stvara z
 
 Za omogućavanje besprijekornog nastavka reprodukcije:
 
-1. U aplikaciji idite na **Postavke > Audio player > Općenito** i omogućite **Spremi stanje audio playera**.  
+1. U aplikaciji idite na **Postavke > Audio reproduktor > Općenito** i omogućite **Spremiti red za reprodukciju**. Kako biste svaku datoteku nastavili točno od mjesta gdje ste stali, omogućite i **Spremiti poziciju reprodukcije**.  
 2. S ovom omogućenom postavkom, ako je aplikacija zatvorena ili uklonjena, widget će prikazati aktivni gumb za reprodukciju. Dodirom na njega ponovno će se otvoriti aplikacija u pozadini i nastaviti reprodukciju od zadnje spremljene pozicije.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Odaberite Mali za osnovno reproduciranje/pauziranje i omiljene. Odaberite Srednj
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li koristiti widget za nastavak audioknjige?" closed="true" %}}
-Da. Omogućite "Spremi stanje audio playera" u Postavke, i widget će nastaviti reprodukciju od vaše zadnje pozicije čak i nakon zatvaranja aplikacije.
+Da. Omogućite "Spremiti red za reprodukciju" i "Spremiti poziciju reprodukcije" u Postavke > Audio reproduktor > Općenito, i widget će nastaviti reprodukciju od vaše zadnje pozicije čak i nakon zatvaranja aplikacije.
 {{% /ls-details %}}
 
 {{% ls-details title="Jesu li widgeti dostupni na iPadu?" closed="true" %}}

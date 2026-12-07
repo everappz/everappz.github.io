@@ -72,7 +72,7 @@ Synology QuickConnect ID on yksilöllinen tunniste, jonka avulla voit käyttää
 
 ![Yhteydet](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Valitse **Yhdistä pilvipalvelu** ja valitse **Synology Drive**.
+2. Valitse **Yhdistä pilvitallennus** ja valitse **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Tämä varmistaa, että vaikka käyttäisit NAS:iasi epäluotettavasta verkosta,
 
 ## Vaihe 6: Selaa ja toista musiikkia
 
-1. Yhdistämisen jälkeen laite näkyy **Yhdistetyt laitteet** -luettelossa.
+1. Yhdistämisen jälkeen palvelin näkyy **Pilvitallennus**-osiossa.
 
 ![Yhdistetyt laitteet](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ Tämä varmistaa, että vaikka käyttäisit NAS:iasi epäluotettavasta verkosta,
 
 ## Vaihe 7: Yhdistetyn pilvikansion lisääminen musiikkikirjastoon
 
-1. Avaa sovelluksen **Musiikkikirjasto**-osio.
-2. Valitse **Lisää musiikkia** ja valitse **Yhteydet**.
+1. Avaa sovelluksen **Kirjasto**-osio.
+2. Napauta **Lisää toimintoja** -painiketta, valitse **Lisää tiedostoja** ja valitse **Yhteydet**.
 3. Valitse yhdistetty NAS-palvelin ja valitse **Musiikki**-kansio. Napauta **Valmis**.
 4. Sovellus skannaa musiikkikansion ja lisää tuetut äänitiedostot musiikkikirjastoon. Metatiedot ladataan ja kappaleet ryhmitellään albumin, esittäjän ja genren mukaan.
 

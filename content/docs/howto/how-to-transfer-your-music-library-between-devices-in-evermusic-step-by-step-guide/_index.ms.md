@@ -87,7 +87,7 @@ Ketik **Tunjukkan Fail** untuk mendedahkan fail sandaran dalam direktori **Dokum
 
 ![Backup Folder](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Ketik butang **Lebih banyak tindakan** (tiga titik) berhampiran fail sandaran dan pilih **Muat Turun**.
+2. Ketik butang **Lebih banyak tindakan** (tiga titik) berhampiran fail sandaran dan pilih **Muat turun**.
 
 3. Buat folder **Backup** pada peranti kedua untuk menyimpan fail yang dimuat turun. Sahkan pilihan anda dengan mengetik **Selesai**.
 
@@ -98,7 +98,7 @@ Ketik **Tunjukkan Fail** untuk mendedahkan fail sandaran dalam direktori **Dokum
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Gunakan pilihan **Pilih** untuk memilih fail, kemudian ketik **Lebih banyak tindakan > Muat Turun**. Simpan dalam folder yang sepadan pada peranti kedua untuk mengekalkan struktur direktori yang sama.
+- Gunakan pilihan **Pilih** untuk memilih fail, kemudian ketik **Lebih banyak tindakan > Muat turun**. Simpan dalam folder yang sepadan pada peranti kedua untuk mengekalkan struktur direktori yang sama.
 
 Matlamatnya adalah memindahkan semua fail dari peranti pertama anda ke peranti semasa anda, memastikan struktur folder kekal sama. Dengan cara ini, pautan dalam pustaka muzik dan senarai main anda kekal utuh. Perhatikan bahawa fail tempatan yang disimpan di luar direktori Dokumen aplikasi pada peranti pertama anda mesti dipindahkan secara berasingan. Oleh kerana aplikasi tidak dapat mengakses fail ini dalam mod Wi-Fi Drive, anda perlu menggunakan aplikasi Fail Sistem untuk pemindahannya.
 
@@ -106,9 +106,9 @@ Matlamatnya adalah memindahkan semua fail dari peranti pertama anda ke peranti s
 
 ## Langkah 6: Pantau Kemajuan Pemindahan
 
-1. Pada peranti kedua, pergi ke bahagian **Fail Tempatan** (atau tab **Muat Turun** pada iPad/Mac).
+1. Pada peranti kedua, pergi ke bahagian **Fail Tempatan** (atau tab **Muat turun** pada iPad/Mac).
 
-2. Ketik butang **Aktiviti Pemindahan** di sudut kiri atas untuk memantau barisan pemindahan.
+2. Ketik butang **Pemindahan fail** di sudut kiri atas untuk memantau barisan pemindahan.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Matlamatnya adalah memindahkan semua fail dari peranti pertama anda ke peranti s
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Semak bahagian **Senarai Main** atau **Pustaka Muzik** untuk mengesahkan pemulihan.
+Semak bahagian **Senarai main** atau **Perpustakaan** untuk mengesahkan pemulihan.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Semak bahagian **Senarai Main** atau **Pustaka Muzik** untuk mengesahkan pemulih
 
 1. Untuk hasil terbaik, indeks semula pustaka anda untuk memastikan semua fail berjaya dikesan.
 
-2. Pergi ke **Tetapan > Pustaka Muzik > Penyegerakan Muzik Luar Talian** dan pilih **Mulakan Pengimbasan Folder Tempatan**.
+2. Pergi ke **Tetapan > Perpustakaan > Imbasan storan setempat** dan pilih **Mulakan imbasan**.
 
 Dengan mengikuti langkah-langkah ini, anda akan berjaya memindahkan pustaka muzik, senarai main dan tetapan anda ke peranti lain. Jika anda menghadapi sebarang masalah, jangan teragak-agak untuk menghubungi sokongan.
 

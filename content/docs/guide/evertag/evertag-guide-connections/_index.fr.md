@@ -20,12 +20,12 @@ Sur cet écran, vous pouvez connecter diverses sources contenant vos fichiers au
 
 ## Accès rapide
 
-En haut de l'écran Connexions, vous trouverez une liste d'**Accès rapide**. Tout dossier cloud que vous ajoutez aux favoris — même enfoui plusieurs niveaux dans l'arborescence — apparaît ici afin que vous puissiez y accéder directement sans naviguer à travers les dossiers parents à chaque fois.
+En haut de l'onglet Fichiers, vous trouverez une liste d'**Accès rapide**. Tout dossier cloud que vous ajoutez aux favoris — même enfoui plusieurs niveaux dans l'arborescence — apparaît ici afin que vous puissiez y accéder directement sans naviguer à travers les dossiers parents à chaque fois.
 
 ## Se connecter au stockage cloud
 
-- Ouvrez l'onglet **Connexions**
-- Sélectionnez «Connexion au stockage cloud» dans le menu
+- Ouvrez l'onglet **Fichiers** (sur iPad et Mac, utilisez la section Connexions de la barre latérale)
+- Sélectionnez «Connecter un stockage cloud» dans le menu
 - Choisissez un service de stockage cloud dans la liste
 - Entrez vos identifiants et appuyez sur «Terminer».
 
@@ -58,7 +58,7 @@ Vous pouvez également déconnecter les comptes cloud connectés dans l'applicat
 - Appuyez sur le bouton «...» : À côté du titre du service, vous verrez un bouton «...». Appuyez dessus pour accéder aux options supplémentaires.
   - **Renommer** : Si vous souhaitez modifier le nom du service cloud tel qu'il apparaît dans votre liste, sélectionnez «Renommer».
   - **Paramètres** : Pour modifier la configuration ou les données d'authentification du service cloud, choisissez «Paramètres». Vous devrez parfois réautoriser le service cloud connecté si le token d'autorisation a expiré.
-  - **Se déconnecter** : Si vous souhaitez rompre complètement la connexion entre l'application et le service cloud, sélectionnez «Se déconnecter». Sachez que cette option supprimera tous les morceaux associés à ce service cloud de la bibliothèque musicale de votre application, mais ils resteront sur le serveur.
+  - **Déconnecter** : Si vous souhaitez rompre complètement la connexion entre l'application et le service cloud, sélectionnez «Déconnecter». Sachez que cette option supprimera tous les morceaux associés à ce service cloud de la bibliothèque musicale de votre application, mais ils resteront sur le serveur.
 
 ## Se connecter à un ordinateur ou un NAS
 
@@ -66,9 +66,9 @@ Vous pouvez également connecter votre ordinateur, votre NAS personnel ou d'autr
 
 ## Connexion à un ordinateur via SMB
 
-- Appuyez sur «Connexion au stockage cloud» → SMB.
+- Appuyez sur «Connecter un stockage cloud» → SMB.
 - Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL en utilisant le format smb://adresse-ip-ordinateur/nom-dossier-partagé
-- Choisissez la version du protocole : Auto, SMB1, SMB2
+- Choisissez la version du protocole : Version automatique, SMB1, SMB2
 - Entrez votre identifiant et mot de passe (si nécessaire)
 - Appuyez sur «Terminer».
 
@@ -86,7 +86,7 @@ Un tutoriel complet sur la façon de connecter un NAS via le protocole WebDAV es
 Cette section affiche tous les appareils de votre réseau local auxquels vous pouvez vous connecter via l'application.
 Pour établir une connexion avec un appareil, suivez ces étapes :
 
-- Ouvrez l'application et accédez à la section «Appareils disponibles».
+- Ouvrez l'application, accédez à l'onglet «Fichiers» et appuyez sur «Appareils disponibles» dans la section «Réseau local».
 - Appuyez sur l'appareil auquel vous souhaitez vous connecter dans la liste.
 - Si nécessaire, entrez vos informations de connexion pour compléter la connexion.
 
@@ -98,8 +98,8 @@ Voici un guide étape par étape sur la façon d'utiliser Wi-Fi Drive.
 
 ## Activer Wi-Fi Drive
 
-- Ouvrez l'application et accédez à l'onglet **Connexions**.
-- Sélectionnez «Connexion via Wi-Fi» pour accéder à l'écran principal de Wi-Fi Drive.
+- Ouvrez l'application et accédez à l'onglet **Fichiers**.
+- Sélectionnez «Se connecter en utilisant le Wi-Fi» dans la section «Ordinateur» (ou appuyez sur le bouton Wi-Fi dans le coin supérieur gauche) pour accéder à l'écran principal de Wi-Fi Drive.
 - Appuyez sur «Démarrer Wi-Fi Drive» pour activer Wi-Fi Drive.
 
 ## Accéder à Wi-Fi Drive sur votre ordinateur
@@ -126,11 +126,11 @@ Des instructions détaillées sur l'utilisation d'iTunes File Sharing sont dispo
 
 ## Connecter une clé USB
 
-Si vous avez une carte SD ou une clé USB, vous pouvez la connecter à l'aide d'un lecteur de carte Lightning ou USB-C sur iPhone/iPad, ou la brancher directement sur un Mac. L'application prend actuellement en charge les lecteurs de carte certifiés Apple. Nous avons des instructions détaillées sur la façon de connecter une clé USB à votre iPhone ou iPad et de gérer les fichiers qui s'y trouvent, disponibles [ici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Les lecteurs connectés apparaissent dans la section **Accessoires externes** de l'écran Connexions.
+Si vous avez une carte SD ou une clé USB, vous pouvez la connecter à l'aide d'un lecteur de carte Lightning ou USB-C sur iPhone/iPad, ou la brancher directement sur un Mac. L'application prend actuellement en charge les lecteurs de carte certifiés Apple. Nous avons des instructions détaillées sur la façon de connecter une clé USB à votre iPhone ou iPad et de gérer les fichiers qui s'y trouvent, disponibles [ici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Pour ouvrir le contenu du lecteur, utilisez «Ouvrir les fichiers...», «Ouvrir les dossiers...» ou «Connecter un dossier» dans la section **Fichiers sur cet iPhone/iPad/Mac** de l'onglet Fichiers.
 
 ## Gestionnaire de fichiers
 
-Une fois que vous avez connecté un service de stockage cloud, appuyez sur son icône pour afficher tous les fichiers et dossiers disponibles. Vous pouvez utiliser le gestionnaire de fichiers intégré pour travailler avec ces fichiers — télécharger, renommer, déplacer et plus encore. Lorsque vous démarrez un téléchargement, le fichier apparaît dans la file de transfert. Pour afficher la file de transfert, accédez à l'onglet «Fichiers locaux» et appuyez sur les flèches tournantes dans le coin supérieur gauche. Tous les fichiers et dossiers téléchargés sont disponibles dans la section «Fichiers locaux».
+Une fois que vous avez connecté un service de stockage cloud, appuyez sur son icône pour afficher tous les fichiers et dossiers disponibles. Vous pouvez utiliser le gestionnaire de fichiers intégré pour travailler avec ces fichiers — télécharger, renommer, déplacer et plus encore. Lorsque vous démarrez un téléchargement, le fichier apparaît dans la file de transfert. Pour afficher la file de transfert, accédez à «Paramètres» → «Gestionnaire de fichiers» → «Tâches de transfert de fichiers», ou appuyez sur le bouton «Transferts de fichiers» qui apparaît dans la barre de navigation pendant les transferts. Tous les fichiers et dossiers téléchargés sont disponibles dans la section «Fichiers dans cette application» de l'onglet «Fichiers».
 
 ## Barre d'outils supérieure
 

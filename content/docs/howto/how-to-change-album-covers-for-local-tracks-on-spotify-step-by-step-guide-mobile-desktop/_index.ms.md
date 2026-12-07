@@ -137,7 +137,7 @@ Anda boleh mengedit metadata terus dari folder tanpa mengimport fail.
 #### iOS
 
 - Pergi ke **Fail Tempatan > Fail pada Peranti Ini**
-- Ketik **Sambungkan Folder**
+- Ketik **Sambung folder**
 - Dalam pemilih fail, pilih **folder Spotify** dan ketik **Buka**
 - Selepas ditambah, ketik folder untuk melihat kandungannya
 
@@ -150,7 +150,7 @@ Anda boleh mengedit metadata terus dari folder tanpa mengimport fail.
 {{< /cards >}}
 
 - Ketik **Semua Folder Peranti**
-- Ketik **Sambungkan Folder**
+- Ketik **Sambung folder**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Sambungkan folder menggunakan pemilih fail" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -186,7 +186,7 @@ Evertag menyokong dua mod pengeditan:
 
 - **Mod Kelompok**
   - Pilih dan edit berbilang fail sekaligus
-  - Ketik **Edit beberapa fail secara serentak** di bahagian bawah skrin
+  - Ketik **Edit fail secara serentak** di bahagian bawah skrin
 
 ## Mod Fail Tunggal: Tag Lanjutan
 
@@ -282,7 +282,7 @@ Paksa tutup aplikasi Spotify dan buka semula. Spotify menyimpan cache metadata d
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya mengedit tag untuk berbilang fail sekaligus?" closed="true" %}}
-Ya. Evertag menyokong pengeditan kelompok. Pilih berbilang fail dan ketik «Edit beberapa fail secara serentak» untuk mengemas kini tag dan karya seni untuk semua trek yang dipilih sekaligus.
+Ya. Evertag menyokong pengeditan kelompok. Pilih berbilang fail dan ketik «Edit fail secara serentak» untuk mengemas kini tag dan karya seni untuk semua trek yang dipilih sekaligus.
 {{% /ls-details %}}
 
 {{% ls-details title="Perlukah saya menyalin fail ke folder Spotify?" closed="true" %}}

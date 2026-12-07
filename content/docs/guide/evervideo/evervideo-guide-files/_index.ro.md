@@ -25,10 +25,10 @@ Tab-ul Fișiere este managerul de fișiere all-in-one al Evervideo. Spre deosebi
 Tab-ul Fișiere este împărțit în secțiuni clare care apar în această ordine pe ecran:
 
 - **Acces Rapid** — recente și favorite pentru fișierele și folderele deschise cel mai recent.
-- **Fișiere în Această Aplicație** — ce se află în folderul Documente în sandbox al Evervideo.
+- **Fișiere din această aplicație** — ce se află în folderul Documente în sandbox al Evervideo.
 - **Fișiere pe Acest iPhone / iPad / Mac** — videoclipuri din alte locații de pe dispozitiv, accesate prin selectorul de fișiere al sistemului.
-- **Stocare Cloud** — fiecare cont cloud, NAS și server media conectat.
-- **Dispozitive disponibile** — servere și unități descoperite automat prin Bonjour / mDNS în rețeaua locală.
+- **Stocare în cloud** — fiecare cont cloud, NAS și server media conectat.
+- **Rețea locală** — **Dispozitive disponibile** listează servere și unități descoperite automat prin Bonjour / mDNS în rețeaua locală.
 
 În colțul din dreapta sus al ecranului Fișiere se află un buton Transferuri (o pictogramă cu săgeți rotitoare). Atingeți-l pentru a deschide Coada de Transferuri unde monitorizați fiecare descărcare și încărcare din toate sursele.
 
@@ -45,10 +45,10 @@ Secțiunea Stocare Cloud a tab-ului Fișiere este locul unde trăiesc toate cont
 {{< /cards >}}
 
 - Deschideți tab-ul **Fișiere**.
-- Derulați la secțiunea **Stocare Cloud**.
-- Atingeți **Conectare la stocare cloud** din meniu.
+- Derulați la secțiunea **Stocare în cloud**.
+- Atingeți **Conectare la un serviciu de stocare în cloud** din meniu.
 - Alegeți un serviciu de stocare cloud din listă.
-- Introduceți datele de autentificare pe pagina de autorizare oficială furnizată de furnizorul cloud, apoi atingeți **Finalizat**.
+- Introduceți datele de autentificare pe pagina de autorizare oficială furnizată de furnizorul cloud, apoi atingeți **OK**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Conectare la un Serviciu de Stocare Cloud" image="/docs/guide/evervideo/img/evervideo-connect-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Dacă întâmpinați probleme, verificați conexiunea la internet și login-ul /
 
 ## Servicii de Stocare Cloud, Servere Media și Protocoale Suportate
 
-Evervideo suportă o gamă excepțional de largă de surse pentru videoclipurile dvs. Tot ce urmează funcționează dintr-un singur flux de Conectare la stocare cloud.
+Evervideo suportă o gamă excepțional de largă de surse pentru videoclipurile dvs. Tot ce urmează funcționează dintr-un singur flux de Conectare la un serviciu de stocare în cloud.
 
 **Stocare personală în cloud:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo suportă o gamă excepțional de largă de surse pentru videoclipurile
 
 **Stocare de obiecte compatibilă S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt endpoint API S3.
 
-**Biblioteci de pe dispozitiv:** biblioteca Fotografii (toate videoclipurile, înregistrări ecran, albume foto) și biblioteca aplicației Muzică (Albume, Genuri, Liste de redare) — ambele disponibile în interiorul Bibliotecii Media fără a copia nimic.
+**Biblioteci de pe dispozitiv:** biblioteca Fotografii (toate videoclipurile, înregistrări ecran, albume foto) și biblioteca iTunes (Albume, Genuri, Liste de redare) — ambele disponibile în interiorul Bibliotecii fără a copia nimic.
 
-**Descoperire rețea locală:** secțiunea Dispozitive disponibile listează automat fiecare serviciu Bonjour / mDNS din rețeaua Wi-Fi — servere Plex, Jellyfin, Emby, Synology, QNAP, routere AirPort cu unități atașate, Apple Time Capsule — astfel puteți atinge pentru a vă conecta fără a tasta o adresă IP.
+**Descoperire rețea locală:** Dispozitive disponibile din secțiunea Rețea locală listează automat fiecare serviciu Bonjour / mDNS din rețeaua Wi-Fi — servere Plex, Jellyfin, Emby, Synology, QNAP, routere AirPort cu unități atașate, Apple Time Capsule — astfel puteți atinge pentru a vă conecta fără a tasta o adresă IP.
 
 Fiecare conexiune folosește SDK-ul oficial sau protocolul deschis al serviciului, cu autorizare bazată pe OAuth unde este suportat. Puteți conecta mai multe conturi ale aceluiași serviciu (de exemplu, două conturi Google Drive sau atât un server Plex cât și unul Jellyfin) și le puteți naviga unul lângă altul în secțiunea Stocare Cloud.
 
@@ -94,7 +94,7 @@ De asemenea, puteți deconecta contul cloud în interiorul aplicației — când
 
 ## Deconectare Stocare Cloud sau Modificare Configurație
 
-- **Accesați opțiunile de stocare cloud** — localizați serviciul conectat în secțiunea **Stocare Cloud** a tab-ului Fișiere.
+- **Accesați opțiunile de stocare cloud** — localizați serviciul conectat în secțiunea **Stocare în cloud** a tab-ului Fișiere.
 - **Atingeți butonul "..."** de lângă titlul serviciului pentru a deschide opțiuni suplimentare:
   - **Redenumire** — schimbați numele serviciului cloud cum apare în lista dvs.
   - **Setări** — modificați configurația sau datele de autentificare. Uneori poate fi necesar să re-autorizați serviciul cloud conectat dacă token-ul de autorizare a expirat.
@@ -106,11 +106,11 @@ Puteți conecta calculatorul, NAS-ul personal sau alt dispozitiv de rețea folos
 
 ### Conectare la un Computer Folosind SMB
 
-- Atingeți **Conectare la stocare cloud → SMB**.
+- Atingeți **Conectare la un serviciu de stocare în cloud → SMB**.
 - Introduceți adresa IP a computerului și numele folderului partajat folosind formatul `smb://adresa-ip-computer/nume-folder-partajat`.
 - Alegeți versiunea protocolului: **Auto**, **SMB1** sau **SMB2**.
 - Introduceți login-ul și parola (dacă este necesar).
-- Atingeți **Finalizat**.
+- Atingeți **OK**.
 
 Dacă conexiunea este reușită, partajarea apare în secțiunea Stocare Cloud. Un tutorial complet despre cum să conectați Mac-ul sau PC-ul folosind SMB este disponibil [aici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -126,37 +126,37 @@ Partajați o bibliotecă media aflată pe PC-ul Windows sau NAS-ul dvs. folosind
 
 ### Conectare Folosind FTP, FTPS sau SFTP
 
-Evervideo suportă și protocoalele clasice de transfer de fișiere. Pentru a conecta un server prin FTP sau FTPS, atingeți Conectare la stocare cloud → FTP, introduceți URL-ul gazdei în formatul `ftp://nume-server` (sau `ftps://nume-server` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți Finalizat. Pentru SFTP (SSH File Transfer Protocol), alegeți SFTP și furnizați fie o parolă, fie o pereche de chei SSH.
+Evervideo suportă și protocoalele clasice de transfer de fișiere. Pentru a conecta un server prin FTP sau FTPS, atingeți Conectare la un serviciu de stocare în cloud → FTP, introduceți URL-ul gazdei în formatul `ftp://nume-server` (sau `ftps://nume-server` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți OK. Pentru SFTP (SSH File Transfer Protocol), alegeți SFTP și furnizați fie o parolă, fie o pereche de chei SSH.
 
 ### Conectare la o Partajare NFS
 
-Evervideo include suport NFS (Network File System) — util pentru gazde Linux, servere BSD și dispozitive NAS care preferă să expună bibliotecile video prin NFS în loc de SMB. Alegeți NFS în meniul Conectare la stocare cloud, introduceți adresa serverului și calea exportată, și atingeți Finalizat.
+Evervideo include suport NFS (Network File System) — util pentru gazde Linux, servere BSD și dispozitive NAS care preferă să expună bibliotecile video prin NFS în loc de SMB. Alegeți NFS în meniul Conectare la un serviciu de stocare în cloud, introduceți adresa serverului și calea exportată, și atingeți OK.
 
 ## Conectare la un Plex Media Server
 
-Evervideo se poate conecta direct la un Plex Media Server și naviga în bibliotecile de Filme, Seriale TV și Videoclipuri de Acasă. Atingeți Conectare la stocare cloud → Plex, conectați-vă cu contul Plex, alegeți un server și biblioteca apare alături de serviciile cloud. Serverele Plex din aceeași rețea locală sunt de asemenea descoperite automat în secțiunea Dispozitive disponibile.
+Evervideo se poate conecta direct la un Plex Media Server și naviga în bibliotecile de Filme, Seriale TV și Videoclipuri de Acasă. Atingeți Conectare la un serviciu de stocare în cloud → Plex, conectați-vă cu contul Plex, alegeți un server și biblioteca apare alături de serviciile cloud. Serverele Plex din aceeași rețea locală sunt de asemenea descoperite automat în Rețea locală → Dispozitive disponibile.
 
 ## Conectare la un Server Jellyfin sau Emby
 
-Atât Jellyfin (open-source) cât și Emby (comercial) funcționează nativ în Evervideo. Atingeți Conectare la stocare cloud → Jellyfin sau Emby, introduceți URL-ul serverului (de obicei ceva de genul `http://ip-server:8096`) și credențialele, și biblioteca dvs. este gata de streaming.
+Atât Jellyfin (open-source) cât și Emby (comercial) funcționează nativ în Evervideo. Atingeți Conectare la un serviciu de stocare în cloud → Jellyfin sau Emby, introduceți URL-ul serverului (de obicei ceva de genul `http://ip-server:8096`) și credențialele, și biblioteca dvs. este gata de streaming.
 
 ## Conectare la un Server Subsonic sau Navidrome
 
-Evervideo vorbește API-ul Subsonic, ceea ce înseamnă că funcționează cu Subsonic însuși, Navidrome și orice alt server compatibil Subsonic — inclusiv Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) și Ampache. Atingeți Conectare la stocare cloud → Subsonic, introduceți URL-ul serverului și credențialele, și biblioteca apare în secțiunea Stocare Cloud.
+Evervideo vorbește API-ul Subsonic, ceea ce înseamnă că funcționează cu Subsonic însuși, Navidrome și orice alt server compatibil Subsonic — inclusiv Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) și Ampache. Atingeți Conectare la un serviciu de stocare în cloud → Subsonic, introduceți URL-ul serverului și credențialele, și biblioteca apare în secțiunea Stocare Cloud.
 
 ## Conectare la un Flux RTSP (Camere IP, Live TV, IPTV)
 
-Evervideo are suport RTSP nativ, astfel puteți îndrepta aplicația spre orice sursă RTSP — camere de securitate, camere sonerie, furnizori IPTV, monitoare pentru bebeluși, fluxuri de difuzare — și Evervideo va prelua și decodifica fluxul live. Atingeți Linkuri Online → Adăugare link, lipiți URL-ul complet (`rtsp://ip-camera:port/cale-flux`), furnizați login și parolă dacă este necesar, și atingeți Finalizat.
+Evervideo are suport RTSP nativ, astfel puteți îndrepta aplicația spre orice sursă RTSP — camere de securitate, camere sonerie, furnizori IPTV, monitoare pentru bebeluși, fluxuri de difuzare — și Evervideo va prelua și decodifica fluxul live. Atingeți Linkuri Online → Adăugare link, lipiți URL-ul complet (`rtsp://ip-camera:port/cale-flux`), furnizați login și parolă dacă este necesar, și atingeți OK.
 
 ## Conectare la Stocare de Obiecte Compatibilă S3
 
-Pentru utilizatorii cu auto-găzduire și utilizatorii avansați care folosesc stocarea de obiecte în cloud, Evervideo include un conector compatibil S3. Atingeți Conectare la stocare cloud → Stocare S3, apoi introduceți URL-ul endpoint-ului, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Funcționează cu AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt endpoint API S3.
+Pentru utilizatorii cu auto-găzduire și utilizatorii avansați care folosesc stocarea de obiecte în cloud, Evervideo include un conector compatibil S3. Atingeți Conectare la un serviciu de stocare în cloud → Stocare S3, apoi introduceți URL-ul endpoint-ului, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Funcționează cu AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt endpoint API S3.
 
 ## Dispozitive Disponibile
 
 Această secțiune afișează fiecare dispozitiv din rețeaua locală la care vă puteți conecta din Evervideo prin descoperire Bonjour / mDNS — servere Plex, Jellyfin, Emby, Synology, QNAP, routere AirPort cu unități atașate, Apple Time Capsule și altele. Pentru a stabili o conexiune:
 
-- Derulați la secțiunea Dispozitive disponibile în tab-ul Fișiere.
+- Derulați la secțiunea Rețea locală în tab-ul Fișiere și atingeți Dispozitive disponibile.
 - Atingeți dispozitivul la care doriți să vă conectați.
 - Dacă este necesar, introduceți datele de autentificare pentru a finaliza conexiunea.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive vă permite să transferați fișiere wireless de pe computer pe dis
 
 ### Activare Wi-Fi Drive
 
-- În tab-ul Fișiere, derulați la Stocare Cloud → Conectare prin Wi-Fi pentru a deschide ecranul principal Wi-Fi Drive.
+- În tab-ul Fișiere, derulați la Calculator → Conectare prin Wi-Fi pentru a deschide ecranul principal Wi-Fi Drive.
 - (Opțional) Setați un nume de utilizator și o parolă pentru serverul web incorporat.
 - Atingeți Pornire Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes File Sharing (acum Finder File Sharing pe macOS Catalina și versiunile u
 
 ## Conectare Unitate USB Flash sau Card SD
 
-Conectați o unitate USB sau un card SD la iPhone, iPad sau Mac prin adaptorul Lightning-la-USB / USB-C sau cititorul de carduri. Deschideți Fișiere → Fișiere pe Acest iPhone → Deschidere Folder, navigați la unitate și alegeți un fișier video sau folder. Evervideo redă fișierele direct de pe unitate fără a le copia în stocarea internă — util pentru biblioteci 4K foarte mari.
+Conectați o unitate USB sau un card SD la iPhone, iPad sau Mac prin adaptorul Lightning-la-USB / USB-C sau cititorul de carduri. Deschideți Fișiere → Fișiere pe Acest iPhone → Deschideți folderele..., navigați la unitate și alegeți un fișier video sau folder. Evervideo redă fișierele direct de pe unitate fără a le copia în stocarea internă — util pentru biblioteci 4K foarte mari.
 
 ## Navigare Foldere în Stocări Conectate
 
@@ -206,7 +206,7 @@ Atingeți orice serviciu cloud conectat pentru a deschide browserul de fișiere.
 
 ## Acces Rapid
 
-Secțiunea Acces Rapid se află în partea de sus a tab-ului Fișiere. Oferă acces rapid la fișierele și folderele preferate și deschise recent — atât din serviciile cloud cât și din stocarea de pe dispozitiv. De fiecare dată când deschideți un fișier sau folder din cloud, acesta este adăugat la lista Deschis Recent. Puteți marca folderele profund imbricate ca Preferințe pentru a le accesa rapid fără a parcurge structura de directoare.
+Secțiunea Acces Rapid se află în partea de sus a tab-ului Fișiere. Oferă acces rapid la fișierele și folderele preferate și deschise recent — atât din serviciile cloud cât și din stocarea de pe dispozitiv. De fiecare dată când deschideți un fișier sau folder din cloud, acesta este adăugat la lista Deschis Recent. Puteți marca folderele profund imbricate ca Favorite pentru a le accesa rapid fără a parcurge structura de directoare.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Linkuri Online și Acces Rapid" image="/docs/guide/evervideo/img/evervideo-connections-online-links.webp" >}}
@@ -232,8 +232,8 @@ Folderul Documente este rădăcina a tot ceea ce se află în Fișiere în Aceas
 
 Această secțiune afișează videoclipuri situate pe dispozitiv dar în aplicații diferite. Le puteți importa în Evervideo folosind selectorul de fișiere al sistemului:
 
-- Atingeți Deschidere Fișiere… pentru a selecta fișiere specifice.
-- Atingeți Deschidere Folder… pentru a selecta un folder întreg.
+- Atingeți Deschideți fișierele... pentru a selecta fișiere specifice.
+- Atingeți Deschideți folderele... pentru a selecta un folder întreg.
 
 Puteți folosi și Conectare Folder pentru a crea un link la un folder de pe dispozitiv cu acces de citire / scriere — perfect pentru a lucra cu un folder pe iCloud Drive sau o unitate USB atașată fără a copia nimic.
 
@@ -245,7 +245,7 @@ Puteți folosi și Conectare Folder pentru a crea un link la un folder de pe dis
 
 În tab-ul Fișiere veți vedea mai multe foldere speciale pe care Evervideo le creează și le utilizează automat:
 
-- **Descărcări** — fiecare fișier descărcat din cloud apare aici implicit. Personalizați în Setări → Manager Fișiere → Salvare Fișiere Descărcate În.
+- **Descărcări** — fiecare fișier descărcat din cloud apare aici implicit. Personalizați în Setări → Gestionare fișiere → Salvare Fișiere Descărcate În.
 - **Cache Player** — cache-ul playerului media. Implicit, playerul descarcă videoclipurile viitoare pentru o redare fluidă. Puteți dezactiva cache-ul în setările aplicației sau pur și simplu ștergeți acest folder.
 - **iCloud** — fișierele din acest folder se sincronizează pe toate dispozitivele conectate la același cont iCloud.
 - **Foldere offline** — când marcați un folder, o listă de redare, un album sau un gen ca disponibil offline, fișierele sunt descărcate în acest folder.
@@ -255,9 +255,9 @@ Puteți folosi și Conectare Folder pentru a crea un link la un folder de pe dis
 Bara de instrumente superioară, localizată sub bara de navigare, oferă mai multe acțiuni pe care le puteți afișa sau ascunde cu un gest de glisare în jos:
 
 - **Căutare** — efectuați o căutare în folderul sau secțiunea curentă.
-- **Continuare Redare** — dacă este activat în setări, restaurați coada playerului și ultima poziție video pentru folderul curent.
+- **Continuați redarea** — dacă este activat în setări, restaurați coada playerului și ultima poziție video pentru folderul curent.
 - **Redare Toate** — scanați folderul curent și subfolderele sale și adăugați fișierele în coada playerului.
-- **Amestecare Toate** — ca Redare Toate, dar amestecă înainte de adăugare.
+- **Amestecați tot** — ca Redare Toate, dar amestecă înainte de adăugare.
 
 ## Opțiuni Folder
 
@@ -273,45 +273,44 @@ Când deschideți un folder, atingeți butonul **"..."** din colțul din dreapta
 
 ## Mod Selecție
 
-Atingeți **"..."** în colțul din dreapta sus și alegeți **Selectați** pentru a intra în modul de selecție. Apar casete de selecție lângă fiecare fișier și folder. Atingeți pentru a selecta unul sau mai multe elemente, apoi efectuați acțiuni în lot: Redare Ulterioară, Redare Mai Târziu, Adăugare la Biblioteca Media, Adăugare la o Listă de Redare, Copiere, Încărcare, Mutare, Redenumire sau Ștergere.
+Atingeți **"..."** în colțul din dreapta sus și alegeți **Selectați** pentru a intra în modul de selecție. Apar casete de selecție lângă fiecare fișier și folder. Atingeți pentru a selecta unul sau mai multe elemente, apoi efectuați acțiuni în lot: Redare în continuare, Redare Mai Târziu, Adăugați în bibliotecă, Adăugați la lista de redare, Copiere, Încărcare, Mutare, Redenumire sau Ștergere.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Mod Selecție în Managerul de Fișiere" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Dacă preferați să tratați stocarea cloud conectată ca numai citire (pentru a preveni ștergerile accidentale), activați Setări → Manager Fișiere → Editare Fișiere Online → Oprit pentru a ascunde toate operațiunile distructive din interfață.
+Dacă preferați să tratați stocarea cloud conectată ca numai citire (pentru a preveni ștergerile accidentale), activați Setări → Gestionare fișiere → Editare Fișiere Online → Oprit pentru a ascunde toate operațiunile distructive din interfață.
 
 ## Acțiuni Fișier
 
 Atingeți pictograma **"..."** de lângă titlul unui fișier pentru a dezvălui meniul de acțiuni:
 
-- **Redare Ulterioară** — inserați fișierul în partea de sus a cozii playerului.
+- **Redare în continuare** — inserați fișierul în partea de sus a cozii playerului.
 - **Redare Mai Târziu** — adăugați fișierul la sfârșitul cozii playerului.
-- **Adăugare la Biblioteca Media** — incorporați fișierul în biblioteca media, organizată după Album și Gen.
-- **Adăugare la o Listă de Redare** — adăugați fișierul la o listă de redare existentă sau creați una nouă.
-- **Editare Etichete** — deschideți editorul de etichete incorporat pentru a modifica metadatele. Pentru fișierele online, fișierul este temporar descărcat, editat și apoi re-încărcat după confirmare.
-- **Adăugare la Preferințe** — adăugați fișierul la lista de preferințe pentru acces rapid.
+- **Adăugați în bibliotecă** — incorporați fișierul în biblioteca media, organizată după Album și Gen.
+- **Adăugați la lista de redare** — adăugați fișierul la o listă de redare existentă sau creați una nouă.
+- **Adăugați la favorite** — adăugați fișierul la lista de preferințe pentru acces rapid.
 - **Descărcați** — descărcați fișierul sau folderul pe dispozitiv pentru utilizare offline.
 - **Redenumire** — redenumiți fișierul direct pe stocarea la distanță.
 - **Mutare** — mutați fișierul într-un folder diferit din stocarea cloud.
-- **Adăugare la Arhivă** — grupați fișierul într-un singur fișier ZIP (funcție Premium).
-- **Deschidere În** — exportați fișierul într-o altă aplicație compatibilă prin foaia de partajare a sistemului.
-- **Șterge** — eliminați permanent fișierul. **Această acțiune nu poate fi anulată.**
+- **Adăugați la arhivă** — grupați fișierul într-un singur fișier ZIP (funcție Premium).
+- **Deschideți în** — exportați fișierul într-o altă aplicație compatibilă prin foaia de partajare a sistemului.
+- **Ștergeți** — eliminați permanent fișierul. **Această acțiune nu poate fi anulată.**
 
 ## Acțiuni Folder
 
 Pentru fiecare folder din stocarea cloud, aveți multe acțiuni disponibile atingând pictograma **"..."** de lângă titlul folderului.
 
 - **Redare Toate** — înlocuiți coada curentă a playerului cu fiecare videoclip din folder.
-- **Redare Ulterioară / Redare Mai Târziu** — adăugați folderul întreg în coadă.
-- **Adăugare la Biblioteca Media** — incorporați conținutul folderului în biblioteca media.
-- **Adăugare la Listă de Redare** — adăugați folderul întreg la o listă de redare.
-- **Adăugare la Preferințe** — adăugați folderul la preferințele dvs.
+- **Redare în continuare / Redare Mai Târziu** — adăugați folderul întreg în coadă.
+- **Adăugați în bibliotecă** — incorporați conținutul folderului în biblioteca media.
+- **Adăugați la lista de redare** — adăugați folderul întreg la o listă de redare.
+- **Adăugați la favorite** — adăugați folderul la preferințele dvs.
 - **Activare Mod Offline** — dincolo de o simplă descărcare, monitorizează continuu folderul pentru fișiere noi și le descarcă automat pe măsură ce apar online.
 - **Descărcați** — descărcați tot conținutul folderului pe dispozitiv pentru acces offline.
 - **Redenumire / Mutare** — redenumiți sau mutați folderul în stocarea la distanță.
-- **Adăugare la Arhivă** — grupați conținutul folderului într-un fișier ZIP (funcție Premium).
-- **Șterge** — eliminați permanent folderul și conținutul său. **Această acțiune nu poate fi anulată.**
+- **Adăugați la arhivă** — grupați conținutul folderului într-un fișier ZIP (funcție Premium).
+- **Ștergeți** — eliminați permanent folderul și conținutul său. **Această acțiune nu poate fi anulată.**
 
 ## Coada de Transferuri
 
@@ -321,7 +320,7 @@ Pentru fiecare folder din stocarea cloud, aveți multe acțiuni disponibile atin
   {{< ls-card title="" subtitle="Evervideo Coadă de Transferuri Fișiere" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Puteți întrerupe, relua, reîncerca transferurile eșuate, rearanja elementele pentru a prioritiza descărcări specifice sau le puteți anula individual. Puteți ajusta și viteza cozii de transferuri (numărul maxim de sarcini paralele), tipul de rețea (numai Wi-Fi sau Wi-Fi + Celular) și transferurile în fundal în Setări → Manager Fișiere.
+Puteți întrerupe, relua, reîncerca transferurile eșuate, rearanja elementele pentru a prioritiza descărcări specifice sau le puteți anula individual. Puteți ajusta și viteza cozii de transferuri (numărul maxim de sarcini paralele), tipul de rețea (numai Wi-Fi sau Wi-Fi și date mobile) și transferurile în fundal în Setări → Gestionare fișiere.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Acțiuni în Coada de Transferuri Fișiere" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Modul offline este o funcție utilă care vă permite să vizionați videoclipur
 
 Când adăugați fișiere noi pe serverul la distanță, acestea sunt de asemenea descărcate automat — astfel colecția offline rămâne actualizată fără să faceți nimic. Pentru a resincroniza manual, atingeți cele trei puncte din colțul din dreapta sus al unui folder offline și selectați Sincronizați.
 
-Puteți ajusta timeout-ul de sincronizare în Setări → Manager Fișiere → Foldere offline sincronizate → Interval de Timp.
+Puteți ajusta timeout-ul de sincronizare în Setări → Gestionare fișiere → Interval de sincronizare pentru folderele offline.
 
 Instrucțiuni detaliate sunt disponibile [aici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalizare
-
-În Setări → Personalizare puteți configura modul în care tab-ul Fișiere este prezentat:
-
-- **Stilul Ecranului Fișiere** — Meniu Simplu (afișează direct lista de foldere) sau Meniu Grupat (grupează conținutul pe categorii — Acces Rapid, Foldere Speciale, Stocare Cloud, etc.).

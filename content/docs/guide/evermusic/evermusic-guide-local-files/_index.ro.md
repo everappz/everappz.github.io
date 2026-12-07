@@ -71,22 +71,22 @@ Această secțiune afișează toate fișierele sau folderele deschise recent.
   {{< ls-card title="" subtitle="Fișiere și Foldere Deschise Recent" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-recents.webp" >}}
 {{< /cards >}}
 
-## Preferințe
+## Favorite
 
-Puteți marca fișierele sau folderele ca preferate și le puteți accesa în această secțiune. Mai mult, puteți adăuga un folder aflat pe dispozitivul dvs. la preferințele dvs. Pentru a face acest lucru, deschideți secțiunea preferințe, atingeți cele trei puncte din colțul din dreapta sus și alegeți elementul de meniu "Adăugare folder". Urmați instrucțiunile pentru a adăuga un folder de pe dispozitivul dvs. la preferințele dvs. pentru acces rapid.
+Puteți marca fișierele sau folderele ca preferate și le puteți accesa în această secțiune. Mai mult, puteți adăuga un folder aflat pe dispozitivul dvs. la preferințele dvs. Pentru a face acest lucru, deschideți secțiunea Favorite, atingeți cele trei puncte din colțul din dreapta sus și alegeți elementul de meniu "Adăugați folder". Urmați instrucțiunile pentru a adăuga un folder de pe dispozitivul dvs. la preferințele dvs. pentru acces rapid.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Preferințe — Adăugați un Folder de pe Dispozitivul Dvs." image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
+  {{< ls-card title="" subtitle="Favorite — Adăugați un Folder de pe Dispozitivul Dvs." image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
 {{< /cards >}}
 
 ## Bara de Instrumente Superioară
 
 Bara de instrumente superioară, situată sub bara de navigare, oferă mai multe acțiuni:
 
-- **Căutare:** Efectuați o căutare în folderul curent.
-- **Continuare Redare:** Dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent, permițându-vă să reluați de unde ați rămas la ultima redare.
+- **Căutați:** Efectuați o căutare în folderul curent.
+- **Continuați redarea:** Dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent, permițându-vă să reluați de unde ați rămas la ultima redare.
 - **Redare toate:** Scanați folderul curent și subfolderele sale și adăugați fișierele la coada playerului cu ordinea de sortare curentă.
-- **Amestecare Toate:** Similar cu "Redare toate", dar amestecă fișierele înainte de a le adăuga la coada playerului audio.
+- **Amestecați tot:** Similar cu "Redare toate", dar amestecă fișierele înainte de a le adăuga la coada playerului audio.
 
 Puteți afișa sau ascunde bara de instrumente superioară folosind un gest de glisare în jos.
 
@@ -125,7 +125,7 @@ Afișează fișierele și folderele stocate în directorul Documente al aplicaț
 
 ## Fișiere pe acest iPhone/iPad/Mac
 
-Afișează fișierele aflate pe dispozitivul dvs., dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți "Deschide fișiere..." pentru a selecta fișiere sau "Deschide foldere..." pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). De asemenea, puteți conecta un folder aflat pe dispozitivul dvs. și să aveți acces rapid la conținutul folderului. Utilizați elementul de meniu "Conectare folder" și alegeți un folder de pe dispozitivul dvs. Atingeți "Finalizat" și aplicația va crea o legătură la acel folder cu acces citire/scriere și puteți gestiona fișierele direct din această aplicație. Pentru a deconecta un folder aflat pe dispozitivul dvs., atingeți butonul "Mai Multe Acțiuni" și alegeți "Deconectare".
+Afișează fișierele aflate pe dispozitivul dvs., dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți "Deschideți fișierele..." pentru a selecta fișiere sau "Deschideți folderele..." pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). De asemenea, puteți conecta un folder aflat pe dispozitivul dvs. și să aveți acces rapid la conținutul folderului. Utilizați elementul de meniu "Conectare folder" și alegeți un folder de pe dispozitivul dvs. Atingeți "OK" și aplicația va crea o legătură la acel folder cu acces citire/scriere și puteți gestiona fișierele direct din această aplicație. Pentru a deconecta un folder aflat pe dispozitivul dvs., atingeți butonul "Mai Multe Acțiuni" și alegeți "Deconectare".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Fișiere pe Acest iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -142,7 +142,7 @@ Meniul de mai multe acțiuni pentru folderul deschis în prezent, aflat în col�
 - **Selectați:** Comutați la modul de selectare pentru fișiere și foldere.
 - **Folder Nou:** Creați un folder nou în folderul curent.
 - **Căutare:** Activați funcția de căutare pentru a găsi un anumit fișier sau folder.
-- **Sortare:** Organizați fișierele după nume, dimensiune, dată sau folosind informații de metadate.
+- **Sortați:** Organizați fișierele după nume, dimensiune, dată sau folosind informații de metadate.
 - **Listă/Grilă:** Schimbați prezentarea conținutului din tabel în vizualizare grilă.
 - **Ajutor:** Accesați instrucțiunile de ajutor.
 
@@ -154,34 +154,34 @@ Dacă trebuie să editați mai multe fișiere, activați modul de selectare atin
   {{< ls-card title="" subtitle="Acțiunile Modului de Selectare pentru Fișierele Locale" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Redare următoare:** Adăugați fișierele sau folderele selectate în partea de sus a cozii playerului cu ordinea de sortare curentă.
+- **Redare în continuare:** Adăugați fișierele sau folderele selectate în partea de sus a cozii playerului cu ordinea de sortare curentă.
 - **Redare mai târziu:** Adăugați fișierele sau folderele selectate în partea de jos a cozii playerului cu ordinea de sortare curentă.
-- **Adăugare la Biblioteca de Muzică:** Includeți fișierele sau folderele selectate în biblioteca de muzică.
-- **Adăugare la o Listă de Redare:** Adăugați fișierele sau folderele selectate la o listă de redare.
+- **Adăugați în bibliotecă:** Includeți fișierele sau folderele selectate în biblioteca de muzică.
+- **Adăugați la lista de redare:** Adăugați fișierele sau folderele selectate la o listă de redare.
 - **Copiere:** Creați o copie a fișierului sau folderului selectat.
 - **Încărcare:** Încărcați fișierul sau folderul selectat în stocarea de la distanță.
 - **Mutare:** Relocați fișierul sau folderul selectat într-o altă locație pe dispozitiv.
 - **Redenumire:** Schimbați numele fișierului sau folderului selectat.
-- **Șterge:** Eliminați fișierul sau folderul selectat de pe dispozitiv. Rețineți că această acțiune este ireversibilă.
+- **Ștergeți:** Eliminați fișierul sau folderul selectat de pe dispozitiv. Rețineți că această acțiune este ireversibilă.
 
 ## Meniu Opțiuni
 
 Pentru fiecare fișier sau folder din aplicație, sunt disponibile mai multe acțiuni, accesibile atingând butonul de mai multe "...". Dacă nu vedeți toate acțiunile, defilați în jos pentru a le vizualiza:
 
 - **Redare toate:** Înlocuiți coada playerului cu elementele din folderul selectat.
-- **Redare următoare:** Adăugați fișierul sau folderul în partea de sus a cozii playerului.
+- **Redare în continuare:** Adăugați fișierul sau folderul în partea de sus a cozii playerului.
 - **Redare mai târziu:** Adăugați fișierul sau folderul în partea de jos a cozii playerului.
-- **Adăugare la Biblioteca de Muzică:** Includeți fișierele sau folderele selectate în biblioteca de muzică.
-- **Adăugare la o Listă de Redare:** Adăugați fișierul sau folderul la o listă de redare. Dacă creați o listă de redare dintr-un folder, un nume de listă de redare va fi atribuit automat.
-- **Adăugare la Preferințe:** Marcați fișierele sau folderele selectate ca preferate.
+- **Adăugați în bibliotecă:** Includeți fișierele sau folderele selectate în biblioteca de muzică.
+- **Adăugați la lista de redare:** Adăugați fișierul sau folderul la o listă de redare. Dacă creați o listă de redare dintr-un folder, un nume de listă de redare va fi atribuit automat.
+- **Adăugați la favorite:** Marcați fișierele sau folderele selectate ca preferate.
 - **Editați etichetele audio:** Deschideți editorul de etichete integrat pentru a schimba etichetele audio ale fișierului selectat.
 - **Redenumire:** Modificați numele fișierului sau folderului selectat.
 - **Mutare:** Relocați fișierul sau folderul selectat într-o altă locație pe dispozitiv.
 - **Copiere:** Creați o copie a fișierului sau folderului selectat.
 - **Încărcare:** Încărcați fișierul sau folderul selectat în stocarea de la distanță.
 - **Afișare în Finder:** Pentru fișierele importate de pe Mac, această acțiune relevă directorul din Finder care conține fișierul.
-- **Deschide în:** Exportați fișierul în altă aplicație.
-- **Șterge:** Ștergeți fișierul sau folderul de pe dispozitiv. Rețineți că această acțiune este ireversibilă și nu puteți restaura fișierele șterse.
+- **Deschideți în:** Exportați fișierul în altă aplicație.
+- **Ștergeți:** Ștergeți fișierul sau folderul de pe dispozitiv. Rețineți că această acțiune este ireversibilă și nu puteți restaura fișierele șterse.
 
 ## Foldere offline
 
@@ -201,7 +201,7 @@ Instrucțiuni detaliate despre Cum să Redați Muzică Offline în Evermusic și
 
 ## Setările Managerului de Fișiere
 
-Aproape fiecare comportament al ecranului Fișiere Locale — de la lățimea de bandă a rețelei la locul unde ajung descărcările și cum sunt memorate în cache miniaturile — este configurabil în **Setări → Manager de fișiere**. Deschideți-l ori de câte ori doriți să ajustați viteza de transfer, să economisiți spațiu de stocare sau să restricționați aplicația doar la Wi-Fi.
+Aproape fiecare comportament al ecranului Fișiere Locale — de la lățimea de bandă a rețelei la locul unde ajung descărcările și cum sunt memorate în cache miniaturile — este configurabil în **Setări → Gestionare fișiere**. Deschideți-l ori de câte ori doriți să ajustați viteza de transfer, să economisiți spațiu de stocare sau să restricționați aplicația doar la Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ecranul Setărilor Managerului de Fișiere" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,12 +209,12 @@ Aproape fiecare comportament al ecranului Fișiere Locale — de la lățimea de
 
 Ecranul expune fiecare opțiune grupată în secțiuni clar etichetate:
 
-### Transferuri de fișiere (tipul rețelei)
+### Tip de rețea pentru transferurile de fișiere
 
 Alegeți cum pot descărcările și încărcările să utilizeze rețeaua:
 
 - **Wi-Fi:** Transferurile funcționează numai când sunteți conectat la o rețea Wi-Fi. Utilizați aceasta dacă aveți un plan celular cu limite sau doriți o utilizare previzibilă a datelor mobile.
-- **Wi-Fi și Date Celulare:** Transferurile funcționează prin Wi-Fi când este disponibil și revin la conexiunea celulară în caz contrar. Poate utiliza planul dvs. de date mobile.
+- **Wi-Fi și date mobile:** Transferurile funcționează prin Wi-Fi când este disponibil și revin la conexiunea celulară în caz contrar. Poate utiliza planul dvs. de date mobile.
 
 ### Limita transferului paralel de fișiere
 
@@ -233,22 +233,23 @@ Când este activat, descărcările continuă chiar și după ce puneți Evermusi
 Definiți destinația implicită pentru descărcările din cloud:
 
 - **Descărcări:** *(implicit)* Toate descărcările ajung în folderul **Fișiere Locale → Descărcări**.
-- **Întrebați întotdeauna:** Evermusic vă solicită să alegeți folderul de destinație pentru fiecare descărcare. Util dacă vă organizați biblioteca pe foldere de artiști sau genuri pe dispozitiv.
+- **Întreabă de fiecare dată:** Evermusic vă solicită să alegeți folderul de destinație pentru fiecare descărcare. Util dacă vă organizați biblioteca pe foldere de artiști sau genuri pe dispozitiv.
 - **Folder personalizat:** Alegeți un anumit folder o singură dată și toate descărcările ajung acolo până când modificați setarea.
 
 ### Foldere offline sincronizate
 
-Afișează fiecare folder pe care l-ați marcat ca "Disponibil offline" și vă permite să le gestionați. Atingeți un folder pentru a declanșa manual o sincronizare, a-i arăta locația sau **Dezactivare modul offline** pentru a opri monitorizarea și a elimina copia locală. Citiți mai multe despre modurile offline [aici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Afișează fiecare folder pe care l-ați marcat cu "Activare modul offline" și vă permite să le gestionați. Atingeți un folder pentru a declanșa manual o sincronizare, a-i arăta locația sau **Dezactivare mod offline** pentru a opri monitorizarea și a elimina copia locală. Citiți mai multe despre modurile offline [aici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interval de timp (sincronizare offline)
+### Interval de sincronizare pentru folderele offline
 
-Selectează cât de des verifică aplicația folderele offline pentru modificări:
+Selectați cât de des verifică aplicația folderele offline pentru modificări:
 
 - **Imediat:** Folderele offline sunt sincronizate de fiecare dată când deschideți aplicația.
-- **15 / 30 / 60 minute:** Verificări periodice cât timp aplicația este activă.
-- **Manual:** Sincronizați doar când atingeți acțiunea **Sincronizați** pe un folder.
+- **De la 15 minute la 1 an:** Verificări periodice cât timp aplicația este activă.
 
-### Afișați numele complete ale fișierelor
+Pentru a sincroniza un folder în orice alt moment, atingeți acțiunea **Sincronizați** pe acesta.
+
+### Afișați toate extensiile numelor de fișiere
 
 Când este activat, managerul de fișiere afișează numele complete ale fișierelor incluzând extensiile (ex. `Titlu Melodie - Artist.flac`). Dezactivați pentru a ascunde extensiile și a afișa nume mai scurte și mai curate. Util când lucrați cu formate audio mixte sau fișiere non-audio.
 
@@ -256,24 +257,23 @@ Când este activat, managerul de fișiere afișează numele complete ale fișier
 
 Comută întreaga aplicație între modul citire-scriere și modul doar citire pentru conturile cloud conectate. Când **modul doar citire** este activat, fiecare acțiune distructivă (redenumire, mutare, ștergere, încărcare, editare etichete audio) este ascunsă din interfața utilizatorului pentru fișierele online — o rețea de siguranță excelentă dacă vă faceți griji cu privire la pierderea accidentală a datelor într-o bibliotecă familială partajată sau o unitate cloud de serviciu. Fișierele locale rămân pe deplin editabile indiferent de această setare.
 
-### Copiați fișierele la deschidere
+### La deschiderea fișierelor externe în această aplicație
 
 Controlează ce se întâmplă când deschideți fișiere audio din altă aplicație (ex. prin aplicația Fișiere, atașamente de e-mail, AirDrop sau extensii de Partajare):
 
-- **Întrebați întotdeauna:** Evermusic vă întreabă de fiecare dată dacă să copieze fișierul în folderul Documente al aplicației sau să îl deschidă la fața locului.
-- **Copiați întotdeauna:** Fișierele sunt importate în secțiunea Fișiere Locale → Descărcări, devenind copii locale permanente.
-- **Deschideți la fața locului:** Fișierele rămân în locația originală și Evermusic le accesează prin referință. Link-ul dispare dacă sursa este eliminată.
+- **Copiați întotdeauna fișierele la deschidere:** Fișierele sunt importate în secțiunea Fișiere Locale → Descărcări, devenind copii locale permanente.
+- **Nu copiați fișierele la deschidere:** Fișierele rămân în locația originală și Evermusic le accesează prin referință. Link-ul dispare dacă sursa este eliminată.
 
 ### Miniaturi pentru fișiere
 
 Gestionează miniaturile memorate în cache (coperte de album, forme de undă audio, previzualizări imagini) afișate lângă fișiere:
 
 - **Încărcați miniaturi pentru fișierele online:** Comutați dacă miniaturile sunt preluate pentru fișierele din cloud. Dezactivați pentru a reduce utilizarea datelor pe conexiunile lente.
-- **Tipul rețelei (miniaturi):** Restricționați încărcarea miniaturilor la Wi-Fi sau permiteți datele celulare.
+- **Tip de rețea pentru miniaturile fișierelor:** Restricționați încărcarea miniaturilor la Wi-Fi sau permiteți datele celulare.
 - **Afișați în folder:** Dezvăluiți folderul de cache al miniaturilor pentru a inspecta ce este stocat.
-- **Ștergeți toate:** Ștergeți toate miniaturile memorate în cache pentru a recupera spațiul de stocare. Aplicația va regenera miniaturile pe măsură ce redeschideți folderele.
+- **Ștergeți tot:** Ștergeți toate miniaturile memorate în cache pentru a recupera spațiul de stocare. Aplicația va regenera miniaturile pe măsură ce redeschideți folderele.
 
-### Ștergeți fișierele temporare
+### Fișiere temporare
 
 Golește folderul de cache al aplicației (buffere audio, descărcări incomplete, previzualizări imagini, coperte decodate). Butonul arată dimensiunea curentă a cache-ului, astfel încât să știți cât veți recupera. Sigur de rulat oricând — Evermusic regenerează ce are nevoie la următoarea redare.
 

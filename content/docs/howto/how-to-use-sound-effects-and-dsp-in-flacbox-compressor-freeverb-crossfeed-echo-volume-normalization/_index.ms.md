@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Jawapan ringkas:** Dalam Flacbox anda memilih satu **Enjin main balik** dalam **Tetapan > Pemain audio**: **Standard** (enjin sistem Apple), **Universal** (enjin FFmpeg), atau **Sound FX** (**enjin BASS™**). Enjin yang anda pilih menentukan format fail yang dimainkan, jadi pilihan itu penting. Enjin **Sound FX** memainkan format tambahan yang kebanyakan aplikasi iPhone langkau (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan muzik **MOD dan tracker** lama seperti MOD, XM, IT, dan S3M), dan ia adalah satu-satunya enjin yang menggerakkan alat bunyi: **penyama 10 jalur**, **Penormalan Kelantangan**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, dan **rantaian DSP** yang boleh anda bina sendiri. Jadi untuk menggunakan kesan dalam panduan ini, tetapkan Enjin main balik anda kepada **Sound FX** dahulu. Setiap alat mempunyai **pratetap** siap sedia. Buka ia dalam **Tetapan > Pemain audio** (Kesan audio, Penyama audio, Pemprosesan isyarat), atau ketik butang **⋯ (Lebih banyak tindakan)** pada pemain dan pilih **Kesan audio**. Tiada apa yang anda lakukan di sini akan mengubah fail anda.
+**Jawapan ringkas:** Dalam Flacbox anda memilih satu **Enjin main balik** dalam **Tetapan > Pemain audio > Umum**: **Piawai** (enjin sistem Apple), **Universal** (enjin FFmpeg), atau **Kesan Bunyi** (**enjin BASS™**). Enjin yang anda pilih menentukan format fail yang dimainkan, jadi pilihan itu penting. Enjin **Kesan Bunyi** memainkan format tambahan yang kebanyakan aplikasi iPhone langkau (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan muzik **MOD dan tracker** lama seperti MOD, XM, IT, dan S3M), dan ia adalah satu-satunya enjin yang menggerakkan kesan audio dan rantaian DSP: **Penormalan Kelantangan**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, dan **rantaian DSP** yang boleh anda bina sendiri. Jadi untuk menggunakan kesan dalam panduan ini, tetapkan Enjin main balik anda kepada **Kesan Bunyi** dahulu. **Penyama 10 jalur** berfungsi dengan setiap enjin. Setiap alat mempunyai **pratetap** siap sedia. Buka ia dalam **Tetapan > Pemain audio** (Kesan audio, Penyama audio, Pemprosesan isyarat), atau ketik butang **⋯ (Lebih banyak tindakan)** pada pemain dan pilih **Kesan audio**. Tiada apa yang anda lakukan di sini akan mengubah fail anda.
 
 > Penjelasan gelangsar dan pratetap di bawah adalah huraian ringkas yang sama seperti yang ditunjukkan Flacbox di dalam aplikasi, digabungkan dengan sedikit latar belakang tambahan supaya anda mendapat gambaran penuh sebelum anda mengetik.
 
@@ -25,21 +25,21 @@ Setiap alat berfungsi dengan cara yang sama:
 
 Tiada apa yang disimpan ke dalam fail anda. Ini adalah kesan langsung. Matikan kesan dan bunyi asal anda kembali serta-merta.
 
-## Pilih Enjin Main Balik Anda (Sound FX Mempunyai Kesan)
+## Pilih Enjin Main Balik Anda (Enjin Kesan Bunyi Mempunyai Kesan)
 
-Flacbox tidak menggabungkan enjin bersama-sama. Anda memilih **satu** dalam **Tetapan > Pemain audio > Enjin main balik**, dan enjin yang anda pilih menentukan format fail yang boleh anda mainkan dan sama ada kesan tersedia. Terdapat tiga pilihan, ditunjukkan dalam aplikasi di bawah nama tepat ini:
+Flacbox tidak menggabungkan enjin bersama-sama. Anda memilih **satu** dalam **Tetapan > Pemain audio > Umum > Enjin main balik**, dan enjin yang anda pilih menentukan format fail yang boleh anda mainkan dan sama ada kesan tersedia. Terdapat tiga pilihan, ditunjukkan dalam aplikasi di bawah nama tepat ini:
 
-1. **Standard.** Enjin sistem terbina dalam Apple. Menggunakan penyahkodan perkakasan untuk penggunaan bateri yang lebih rendah.
+1. **Piawai.** Enjin sistem terbina dalam Apple. Menggunakan penyahkodan perkakasan untuk penggunaan bateri yang lebih rendah.
 2. **Universal.** Enjin FFmpeg, yang membuka pelbagai format yang sangat luas.
-3. **Sound FX.** **Enjin BASS™**. Ia memainkan fail lossless dan resolusi tinggi dengan ketepatan penuh, menambah muzik modul (tracker), dan menggerakkan setiap kesan, penyama 10 jalur, dan rantaian DSP dalam panduan ini.
+3. **Kesan Bunyi.** **Enjin BASS™**. Ia memainkan fail lossless dan resolusi tinggi dengan ketepatan penuh, menambah muzik modul (tracker), dan menggerakkan setiap kesan dan rantaian DSP dalam panduan ini.
 
-Kerana setiap enjin menyokong set formatnya sendiri, fail yang boleh anda mainkan berubah dengan enjin yang anda pilih. Lebih penting lagi, kesan, penyama, dan rantaian DSP berfungsi **hanya** dengan enjin **Sound FX**, jadi pilih ia dahulu jika anda mahu menggunakannya.
+Kerana setiap enjin menyokong set formatnya sendiri, fail yang boleh anda mainkan berubah dengan enjin yang anda pilih. Lebih penting lagi, kesan dan rantaian DSP berfungsi **hanya** dengan enjin **Kesan Bunyi**, jadi pilih ia dahulu jika anda mahu menggunakannya. Penyama berfungsi dengan ketiga-tiga enjin.
 
-Sound FX dibina di atas **BASS™**, pustaka audio profesional daripada Un4seen Developments. Anda boleh membaca lebih lanjut mengenainya di laman utamanya di [un4seen.com](https://www.un4seen.com/).
+Kesan Bunyi dibina di atas **BASS™**, pustaka audio profesional daripada Un4seen Developments. Anda boleh membaca lebih lanjut mengenainya di laman utamanya di [un4seen.com](https://www.un4seen.com/).
 
-## Format Muzik: Apa yang Ditambah oleh Enjin Sound FX (BASS™) (Termasuk Muzik MOD dan Tracker)
+## Format Muzik: Apa yang Ditambah oleh Enjin Kesan Bunyi (BASS™) (Termasuk Muzik MOD dan Tracker)
 
-Dengan enjin **Sound FX (BASS™)** dipilih, Flacbox memainkan format khusus di bawah, tambahan lagi format harian. Yang paling istimewa ialah **muzik modul**, juga dipanggil **muzik tracker**. Fail modul bukanlah rakaman biasa. Ia mengandungi bunyi instrumen kecil serta "skor" yang menyatakan cara memainkannya, dan Flacbox membina semula lagu itu secara langsung daripada skor tersebut, mengikut cara fail ini sepatutnya dimainkan. Pemain biasa tidak boleh melakukan ini.
+Dengan enjin **Kesan Bunyi (BASS™)** dipilih, Flacbox memainkan format khusus di bawah, tambahan lagi format harian. Yang paling istimewa ialah **muzik modul**, juga dipanggil **muzik tracker**. Fail modul bukanlah rakaman biasa. Ia mengandungi bunyi instrumen kecil serta "skor" yang menyatakan cara memainkannya, dan Flacbox membina semula lagu itu secara langsung daripada skor tersebut, mengikut cara fail ini sepatutnya dimainkan. Pemain biasa tidak boleh melakukan ini.
 
 | Jenis muzik | Format | Baik untuk diketahui |
 |---|---|---|
@@ -49,25 +49,25 @@ Dengan enjin **Sound FX (BASS™)** dipilih, Flacbox memainkan format khusus di 
 | **DSD resolusi tinggi** | DSF, DFF | Dimainkan pada perkakasan biasa menggunakan DSD over PCM. |
 | **Lossy moden** | Opus, Ogg Vorbis, MP3 | Jenis penstriman dan muat turun yang biasa. |
 
-Enjin Sound FX juga memainkan format Apple arus perdana (AAC, ALAC, M4A, WAV, AIFF) dan strim langsung, jadi kesan dan penyama berfungsi pada format tersebut juga.
+Enjin Kesan Bunyi juga memainkan format Apple arus perdana (AAC, ALAC, M4A, WAV, AIFF) dan strim langsung, jadi kesan dan penyama berfungsi pada format tersebut juga.
 
 **Kenapa ini membantu anda:** jika anda mempunyai campuran album FLAC, fail DSD resolusi tinggi, dan folder lagu tracker MOD atau XM lama, Flacbox memainkan kesemuanya, dan penyama serta kesan berfungsi pada setiap satu daripadanya.
 
 ## Tiga Menu yang Akan Anda Gunakan
 
-Flacbox menyimpan alat bunyinya di tiga tempat, semuanya di dalam tetapan pemain audio. Mula-mula pastikan **Enjin main balik** anda ditetapkan kepada **Sound FX** (Tetapan > Pemain audio > Enjin main balik), kerana kesan, penyama, dan rantaian DSP hanya tersedia dengan enjin tersebut.
+Flacbox menyimpan alat bunyinya di tiga tempat, semuanya di dalam tetapan pemain audio. Mula-mula pastikan **Enjin main balik** anda ditetapkan kepada **Kesan Bunyi** (Tetapan > Pemain audio > Umum > Enjin main balik), kerana kesan dan rantaian DSP hanya tersedia dengan enjin tersebut (penyama berfungsi dengan mana-mana enjin).
 
 - **Kesan audio** (rak kesan): buka pemain, ketik **⋯ (Lebih banyak tindakan)**, ketik **Kesan audio**. Atau pergi ke **Tetapan > Pemain audio > Kesan audio**.
 - **Penyama audio** (10 jalur dan pratetap): **Tetapan > Pemain audio > Penyama audio**.
 - **Pemprosesan isyarat** (rantaian DSP anda sendiri): **Tetapan > Pemain audio > Pemprosesan isyarat**.
 
-Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz penimbal** di bawah **Tetapan > Pemain audio**.
+Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz penimbal** di bawah **Tetapan > Pemain audio > Umum**.
 
 ## Penyama 10 Jalur
 
 **Apa yang dilakukannya:** Mengubah nada muzik, dari bass yang dalam ke trebel yang cerah. Ini adalah alat terbaik untuk **peningkatan bass** yang bersih atau bahagian atas yang lebih cerah dan jelas. Anggap ia sebagai sepuluh tombol kelantangan, setiap satu untuk kepingan bunyi yang berbeza. Naikkan jalur untuk membawa bahagian itu ke hadapan, turunkan untuk menariknya ke belakang. Perubahan kecil beberapa dB biasanya berbunyi paling baik, dan ia berfungsi pada semua yang anda mainkan.
 
-**Cara ia berfungsi:** Sepuluh gelangsar pada **32, 64, 125, 250, 500 Hz dan 1, 2, 4, 8, 16 kHz**. Setiap satu berjulat dari **-12 dB (potong)** hingga **+12 dB (naik)**. Terdapat juga **Praamplifier** dari **-24 hingga +24 dB** untuk aras keseluruhan. Anda boleh menyimpan pratetap anda sendiri dan **eksport atau import** ia antara peranti.
+**Cara ia berfungsi:** Sepuluh gelangsar pada **32, 64, 125, 250, 500 Hz dan 1, 2, 4, 8, 16 kHz**. Setiap satu berjulat dari **-12 dB (potong)** hingga **+12 dB (naik)**. Terdapat juga **Prapenguat** dari **-24 hingga +24 dB** untuk aras keseluruhan. Anda boleh menyimpan pratetap anda sendiri dan **eksport atau import** ia antara peranti.
 
 **Apa yang dilakukan oleh setiap pratetap terbina dalam (22 pratetap):**
 
@@ -96,20 +96,20 @@ Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz peni
 | **Spoken Word** | Menaikkan julat suara dan memotong bass dalam. Menjadikan pertuturan jelas. |
 | **Vocal Booster** | Menolak bahagian tengah tempat suara berada, memotong di sekelilingnya. Vokal menonjol. |
 
-**Tip untuk bass:** Mula dengan **Bass Booster**, kemudian, jika ia berbunyi berlumpur, turunkan Praamplifier 1 hingga 2 dB supaya tiada apa yang herot.
+**Tip untuk bass:** Mula dengan **Bass Booster**, kemudian, jika ia berbunyi berlumpur, turunkan Prapenguat 1 hingga 2 dB supaya tiada apa yang herot.
 
 ## Penormalan Kelantangan (Kekuatan Bunyi Sekata)
 
 **Apa yang dilakukannya:** Sesetengah lagu dimainkan lebih kuat daripada yang lain, jadi anda sentiasa menukar kelantangan. Ini menjadikan setiap lagu dimainkan pada kelantangan yang lebih kurang sama dengan sendirinya, jadi anda tidak perlu. Ia sesuai untuk senarai main rawak yang mencampurkan rakaman lama dan baru, album berbeza, atau sumber berbeza, di mana satu trek boleh jauh lebih kuat daripada yang seterusnya.
 
-**Cara ia berfungsi:** Ia mendengar kekuatan bunyi sebenar setiap trek menggunakan standard **EBU R128** (diukur dalam **LUFS**, idea yang sama digunakan perkhidmatan penstriman), kemudian melaras setiap trek ke arah sasaran anda. Ia tidak memerlukan tag dalam fail anda dan tidak pernah mengubah audio. EBU R128 mengukur kekuatan bunyi yang telinga anda benar-benar rasa sepanjang keseluruhan lagu, bukan hanya puncak tertinggi, sebab itulah ia sepadan dengan betapa kuatnya trek benar-benar kelihatan kepada anda. Flacbox mengira ini secara langsung semasa muzik dimainkan (dan memeriksa kekuatan bunyi terlebih dahulu apabila boleh), kemudian menggunakan satu perubahan kelantangan yang tetap dan mantap pada trek. Had **Naik maks** menghalang rakaman yang sangat perlahan daripada ditolak terlalu kuat sehingga herot. Kerana ia membaca bunyi itu sendiri, ia berfungsi pada mana-mana sumber, termasuk fail awan, strim langsung, dan muzik modul, walaupun apabila fail tidak mempunyai tag kekuatan bunyi langsung.
+**Cara ia berfungsi:** Ia mendengar kekuatan bunyi sebenar setiap trek menggunakan standard **EBU R128** (diukur dalam **LUFS**, idea yang sama digunakan perkhidmatan penstriman), kemudian melaras setiap trek ke arah sasaran anda. Ia tidak memerlukan tag dalam fail anda dan tidak pernah mengubah audio. EBU R128 mengukur kekuatan bunyi yang telinga anda benar-benar rasa sepanjang keseluruhan lagu, bukan hanya puncak tertinggi, sebab itulah ia sepadan dengan betapa kuatnya trek benar-benar kelihatan kepada anda. Flacbox mengira ini secara langsung semasa muzik dimainkan (dan memeriksa kekuatan bunyi terlebih dahulu apabila boleh), kemudian menggunakan satu perubahan kelantangan yang tetap dan mantap pada trek. Had **Max boost** menghalang rakaman yang sangat perlahan daripada ditolak terlalu kuat sehingga herot. Kerana ia membaca bunyi itu sendiri, ia berfungsi pada mana-mana sumber, termasuk fail awan, strim langsung, dan muzik modul, walaupun apabila fail tidak mempunyai tag kekuatan bunyi langsung.
 
 **Gelangsar:**
 
 | Kawalan | Apa yang dilakukannya | Julat (lalai) |
 |---|---|---|
 | **Kekuatan bunyi sasaran** | Menetapkan kekuatan bunyi yang setiap trek dilaraskan ke arahnya. Nilai lebih tinggi menjadikan segalanya dimainkan lebih kuat secara keseluruhan. | -30 hingga -6 LUFS (-16) |
-| **Naik maks** | Mengehadkan berapa banyak trek perlahan boleh diperkuat. Nilai lebih tinggi membawa rakaman lembut lebih dekat kepada sasaran. | 0 hingga 24 dB (12) |
+| **Max boost** | Mengehadkan berapa banyak trek perlahan boleh diperkuat. Nilai lebih tinggi membawa rakaman lembut lebih dekat kepada sasaran. | 0 hingga 24 dB (12) |
 
 **Pratetap:**
 
@@ -192,8 +192,8 @@ Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz peni
 
 | Pratetap | Apa yang dilakukannya |
 |---|---|
-| **Classic** | Sapuan wah klasik yang seimbang. Titik permulaan yang baik untuk funk dan rock. |
-| **Slow** | Sapuan perlahan dan luas yang hanyut lembut naik dan turun. Hebat untuk pad dan not panjang. |
+| **Classic Wah** | Sapuan wah klasik yang seimbang. Titik permulaan yang baik untuk funk dan rock. |
+| **Slow Sweep** | Sapuan perlahan dan luas yang hanyut lembut naik dan turun. Hebat untuk pad dan not panjang. |
 | **Funky** | Sapuan pantas dan berpukulan dengan banyak pergerakan. Menambah gigitan berirama pada gitar dan synth. |
 | **Deep** | Sapuan dalam dan luas bermula dari frekuensi rendah. Besar dan dramatik. |
 | **Subtle** | Pergerakan lembut dan sederhana. Menambah watak tanpa mendominasi bunyi. |
@@ -267,7 +267,7 @@ Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz peni
 | **Room** | Echo pendek dan semula jadi, seperti bilik kecil. Menambah ruang tanpa mengaburkan bunyi. |
 | **Tape** | Ulangan hangat dan sederhana yang pudar secara beransur-ansur, seperti tape delay lama. |
 | **Dub** | Ulangan panjang dan berat dengan maklum balas kuat. Besar, dubby dan lapang. |
-| **Ping Pong** | Gema melantun antara pembesar suara kiri dan kanan untuk kesan stereo yang luas. |
+| **Ping-Pong** | Gema melantun antara pembesar suara kiri dan kanan untuk kesan stereo yang luas. |
 | **Long** | Ulangan perlahan dan berjarak luas yang berlarutan jauh di belakang bunyi. |
 
 ## Chorus (Bunyi Lebih Tebal, Lebih Luas)
@@ -292,7 +292,7 @@ Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz peni
 | **Ensemble** | Kilauan penuh dan berlapis yang menjadikan satu instrumen berbunyi seperti beberapa. |
 | **Vibrato** | Sepenuhnya basah dengan kadar pantas, untuk vibrato bergoyang dan bukan chorus halus. |
 | **Wide** | Kilauan perlahan dan luas yang membuka imej stereo. Lapang dan seperti mimpi. |
-| **Twelve-String** | Kilauan cerah dan resonan yang mengingatkan gitar dua belas tali. |
+| **12-String** | Kilauan cerah dan resonan yang mengingatkan gitar dua belas tali. |
 
 ## Distortion (Kekasaran dan Tepi)
 
@@ -318,7 +318,7 @@ Anda juga boleh menetapkan **kadar sampel output**, **saluran**, dan **saiz peni
 | **Fuzz** | Fuzz tebal dan tepu. Berat dan penuh harmonik. |
 | **Metal** | Nada gain tinggi yang ketat dan tertumpu pada mid untuk bunyi agresif dan berat. |
 | **Screamer** | Overdrive dinaikkan mid yang menembusi, seperti tube screamer. |
-| **LoFi** | Distortion jalur sempit yang dihancurkan untuk watak lo-fi yang kasar. |
+| **Lo-Fi** | Distortion jalur sempit yang dihancurkan untuk watak lo-fi yang kasar. |
 
 ## Rotate (Stereo Berputar)
 
@@ -373,7 +373,7 @@ Selain kesan siap sedia, Flacbox membolehkan anda membina rantaian anda sendiri 
 
 **Susunan penting**: penapis sebelum distortion berbunyi berbeza daripada penapis yang sama selepasnya. Anda juga boleh menghalakan keseluruhan rantaian ke **Semua saluran**, **Saluran kiri**, atau **Saluran kanan**.
 
-Di bawah ialah setiap blok, dengan teks aplikasi sendiri untuk setiap gelangsar dan setiap pratetap.
+Di bawah ialah blok yang paling kerap digunakan, dengan teks aplikasi sendiri untuk setiap gelangsar dan setiap pratetap. Aplikasi mempunyai beberapa blok lagi daripada yang diliputi oleh panduan ini.
 
 ### Gain (Pemangkasan Aras)
 
@@ -447,14 +447,14 @@ Menaikkan atau menurunkan aras pada satu titik dalam rantaian.
 
 | Pratetap | Apa yang dilakukannya |
 |---|---|
-| **Mains Hum 60** | Membuang dengung elektrik 60 Hz (kuasa utama Amerika Utara). Titik permulaan neutral. |
-| **Mains Hum 50** | Membuang dengung elektrik 50 Hz (kuasa utama Eropah dan lain-lain). |
+| **Hum 60 Hz** | Membuang dengung elektrik 60 Hz (kuasa utama Amerika Utara). Titik permulaan neutral. |
+| **Hum 50 Hz** | Membuang dengung elektrik 50 Hz (kuasa utama Eropah dan lain-lain). |
 | **Rumble** | Memotong gemuruh atau resonans frekuensi rendah tanpa menipiskan keseluruhan bahagian bawah. |
 | **Mud** | Menceduk lumpur low-mid untuk bunyi yang lebih bersih dan jelas. |
 | **Boxy** | Membuang bunyi mid berkotak. |
 | **Harsh** | Menjinakkan puncak keras yang menusuk dalam upper-mid. |
 
-### Peaking (Jalur EQ Parametrik)
+### Parametric EQ (Jalur Peaking)
 
 | Kawalan | Apa yang dilakukannya | Julat (lalai) |
 |---|---|---|
@@ -528,12 +528,12 @@ Menaikkan atau menurunkan aras pada satu titik dalam rantaian.
 | Kawalan | Apa yang dilakukannya | Julat (lalai) |
 |---|---|---|
 | **Bit depth** | Menetapkan berapa banyak bit menerangkan setiap sampel. Kurang bit bermakna langkah lebih kasar dan lebih banyak bunyi kuantisasi, untuk bunyi digital yang rangup dan kasar. | 1 hingga 16 bit (16) |
-| **Sample rate** | Mengurangkan sampel audio. Pada seratus peratus kadar tidak disentuh; turunkannya untuk menahan setiap sampel lebih lama, menumpulkan bahagian tinggi dan menambah tepi keras yang beralias. | 1% hingga 100% (100%) |
+| **Kadar sampel** | Mengurangkan sampel audio. Pada seratus peratus kadar tidak disentuh; turunkannya untuk menahan setiap sampel lebih lama, menumpulkan bahagian tinggi dan menambah tepi keras yang beralias. | 1% hingga 100% (100%) |
 
 | Pratetap | Apa yang dilakukannya |
 |---|---|
 | **Vintage** | Penurunan halus dalam kualiti, seperti pensampel digital awal. |
-| **LoFi** | Lo-fi 8-bit klasik, separuh kadar. Berbutir dan retro. |
+| **Lo-Fi** | Lo-fi 8-bit klasik, separuh kadar. Berbutir dan retro. |
 | **Crunch** | Penghancuran lebih berat dengan tepi rangup yang boleh didengar. |
 | **Gritty** | Kasar dan berkasar. Langkah antara aras adalah jelas. |
 | **Destroy** | Pengurangan melampau. Keras, pecah, hampir tidak dapat dikenali. |
@@ -572,7 +572,7 @@ Menaikkan atau menurunkan aras pada satu titik dalam rantaian.
 
 | Kawalan | Apa yang dilakukannya | Julat (lalai) |
 |---|---|---|
-| **Time** | Menetapkan jeda sebelum setiap echo. Masa pendek memberikan slapback ketat; masa lebih panjang menjarakkan ulangan lebih jauh. | 0.01 hingga 2 s (0.25) |
+| **Masa** | Menetapkan jeda sebelum setiap echo. Masa pendek memberikan slapback ketat; masa lebih panjang menjarakkan ulangan lebih jauh. | 0.01 hingga 2 s (0.25) |
 | **Feedback** | Menetapkan berapa banyak setiap echo disalurkan semula. Nilai rendah memberikan satu ulangan; nilai lebih tinggi membina siri echo yang panjang dan berlarutan. | 0 hingga 0.95 (0.4) |
 | **Mix** | Mengadun echo dengan yang asal. Pada sifar peratus anda mendengar hanya isyarat kering; pada seratus peratus hanya echo. | 0% hingga 100% (0%) |
 
@@ -602,7 +602,7 @@ Menaikkan atau menurunkan aras pada satu titik dalam rantaian.
 
 ## Bagaimana Semuanya Berfungsi di Sebalik Tabir (Versi Ringkas)
 
-- **Enjin:** anda memilih satu dalam Tetapan > Pemain audio > Enjin main balik: **Standard** (sistem), **Universal** (FFmpeg), atau **Sound FX** (**enjin BASS™** daripada [Un4seen Developments](https://www.un4seen.com/)). Enjin yang anda pilih menentukan format yang dimainkan, dan kesan, penyama, dan rantaian DSP hanya berjalan dalam enjin Sound FX.
+- **Enjin:** anda memilih satu dalam Tetapan > Pemain audio > Umum > Enjin main balik: **Piawai** (sistem), **Universal** (FFmpeg), atau **Kesan Bunyi** (**enjin BASS™** daripada [Un4seen Developments](https://www.un4seen.com/)). Enjin yang anda pilih menentukan format yang dimainkan, dan kesan serta rantaian DSP hanya berjalan dalam enjin Kesan Bunyi. Penyama berfungsi dalam setiap enjin.
 - **Format:** enjin BASS™ menambah FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan muzik modul (tracker) di atas format sistem dan FFmpeg.
 - **Kesan:** penyama, compressor, dan kebanyakan kesan menggunakan tambahan kesan BASS™. Freeverb ialah reverb Freeverb. Chorus, Flanger, dan Distortion menggunakan kesan gaya DirectX klasik dengan kawalan mereka sendiri.
 - **Penormalan Kelantangan:** peleveling kekuatan bunyi **EBU R128** langsung (standard kekuatan bunyi yang digunakan dalam penyiaran dan penstriman).
@@ -621,10 +621,10 @@ Kerana semua ini berjalan secara langsung semasa muzik dimainkan, kesan:
 
 **Mendengar harian**
 
-- **Lebih banyak bass, dengan bersih:** Penyama > Bass Booster, kemudian turunkan Praamplifier 1 hingga 2 dB. Atau tambah DSP Low Shelf pada Bass Boost.
+- **Lebih banyak bass, dengan bersih:** Penyama > Bass Booster, kemudian turunkan Prapenguat 1 hingga 2 dB. Atau tambah DSP Low Shelf pada Bass Boost.
 - **Kelantangan sekata merentasi senarai main bercampur:** Penormalan Kelantangan > Standard, tambah Compressor > Soft.
 - **Kilauan keseluruhan yang lembut:** Compressor > Transparent, tambah Penormalan Kelantangan > Light.
-- **Vokal lebih jelas:** Penyama > Vocal Booster, atau blok DSP Peaking pada Vocal Boost.
+- **Vokal lebih jelas:** Penyama > Vocal Booster, atau blok DSP Parametric EQ pada Vocal Boost.
 - **Bunyi lebih penuh pada pembesar suara telefon kecil:** Penyama > Small Speakers.
 
 **Fon kepala**
@@ -642,23 +642,23 @@ Kerana semua ini berjalan secara langsung semasa muzik dimainkan, kesan:
 
 **Menyelesaikan masalah**
 
-- **Jinakkan rakaman yang keras dan cerah:** Penyama > Treble Reducer, atau blok DSP Peaking pada Tame Harsh.
-- **Buang dengung elektrik:** Rantaian DSP > Notch > Mains Hum 60 (atau Mains Hum 50 di Eropah).
+- **Jinakkan rakaman yang keras dan cerah:** Penyama > Treble Reducer, atau blok DSP Parametric EQ pada Tame Harsh.
+- **Buang dengung elektrik:** Rantaian DSP > Notch > Hum 60 Hz (atau Hum 50 Hz di Eropah).
 - **Bass lebih ketat dan bersih:** DSP High Pass > Tighten, untuk memotong bahagian rendah yang bergema.
-- **Kurang gema dalam campuran yang berat dengan bass:** DSP Low Shelf > Trim Bass, atau Peaking > De-Boom.
+- **Kurang gema dalam campuran yang berat dengan bass:** DSP Low Shelf > Trim Bass, atau Parametric EQ > De-Boom.
 
 **Kreatif dan menyeronokkan**
 
 - **Rasa hangat dan lapang:** Freeverb > Hall, dikekalkan rendah.
 - **Gitar yang seperti mimpi dan lapang:** Chorus > Wide, tambah Echo > Long.
-- **Lo-fi retro:** Rantaian DSP > Bit Crusher (LoFi) ke Soft Clip (Warm).
+- **Lo-fi retro:** Rantaian DSP > Bit Crusher (Lo-Fi) ke Soft Clip (Warm).
 - **Pergerakan funky pada trek elektronik:** Auto Wah > Funky, atau Phaser > Fast.
 - **Sapuan pesawat jet klasik:** Flanger > Jet.
 
 ## Soalan Lazim
 
 {{% ls-details title="Enjin bunyi apa yang digunakan Flacbox?" closed="true" %}}
-Anda memilih satu Enjin main balik dalam Tetapan > Pemain audio: Standard (enjin sistem Apple), Universal (enjin FFmpeg), atau Sound FX (enjin BASS™ daripada Un4seen Developments, un4seen.com). Enjin yang anda pilih menentukan format fail yang dimainkan. Sound FX ialah yang memainkan format tambahan seperti FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan muzik MOD atau tracker, dan ia adalah satu-satunya enjin yang menyediakan kesan langsung, penyama 10 jalur, dan rantaian DSP. Untuk menggunakan kesan, tetapkan Enjin main balik kepada Sound FX.
+Anda memilih satu Enjin main balik dalam Tetapan > Pemain audio > Umum: Piawai (enjin sistem Apple), Universal (enjin FFmpeg), atau Kesan Bunyi (enjin BASS™ daripada Un4seen Developments, un4seen.com). Enjin yang anda pilih menentukan format fail yang dimainkan. Kesan Bunyi ialah yang memainkan format tambahan seperti FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan muzik MOD atau tracker, dan ia adalah satu-satunya enjin yang menyediakan kesan langsung dan rantaian DSP. Penyama 10 jalur berfungsi dengan setiap enjin. Untuk menggunakan kesan, tetapkan Enjin main balik kepada Kesan Bunyi.
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah Flacbox memainkan MOD, XM, IT, dan muzik tracker atau modul lain?" closed="true" %}}
@@ -682,11 +682,11 @@ Buka pemain Now Playing, ketik butang ⋯ (Lebih banyak tindakan), dan pilih Kes
 {{% /ls-details %}}
 
 {{% ls-details title="Di mana penyama, dan apakah tetapan terbaik?" closed="true" %}}
-Pergi ke Tetapan > Pemain audio > Penyama audio. Ia mempunyai 10 jalur dari 32 Hz hingga 16 kHz, setiap satu dari -12 hingga +12 dB, tambahan lagi Praamplifier -24 hingga +24 dB dan 22 pratetap. Untuk lebih banyak bass, gunakan Bass Booster. Untuk suara lebih jelas, gunakan Vocal Booster atau Pop. Untuk bunyi lebih cerah, gunakan Treble Booster. Kemudian laraskan jalur tunggal mengikut selera.
+Pergi ke Tetapan > Pemain audio > Penyama audio. Ia mempunyai 10 jalur dari 32 Hz hingga 16 kHz, setiap satu dari -12 hingga +12 dB, tambahan lagi Prapenguat -24 hingga +24 dB dan 22 pratetap. Untuk lebih banyak bass, gunakan Bass Booster. Untuk suara lebih jelas, gunakan Vocal Booster atau Pop. Untuk bunyi lebih cerah, gunakan Treble Booster. Kemudian laraskan jalur tunggal mengikut selera.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya meningkatkan bass dalam Flacbox?" closed="true" %}}
-Dua cara mudah. Dalam Penyama audio, pilih Bass Booster (atau naikkan jalur 32 Hz dan 64 Hz beberapa dB). Atau, dalam Pemprosesan isyarat, tambah blok Low Shelf ditetapkan kepada Bass Boost. Dalam kedua-dua kes, turunkan Praamplifier atau tambah blok Gain 1 hingga 2 dB supaya bass kekal bersih dan tidak herot.
+Dua cara mudah. Dalam Penyama audio, pilih Bass Booster (atau naikkan jalur 32 Hz dan 64 Hz beberapa dB). Atau, dalam Pemprosesan isyarat, tambah blok Low Shelf ditetapkan kepada Bass Boost. Dalam kedua-dua kes, turunkan Prapenguat atau tambah blok Gain 1 hingga 2 dB supaya bass kekal bersih dan tidak herot.
 {{% /ls-details %}}
 
 {{% ls-details title="Pratetap penyama mana yang terbaik untuk muzik saya?" closed="true" %}}
@@ -738,7 +738,7 @@ Ya. Kesan berjalan di dalam enjin BASS™, jadi ia dikenakan pada fail tempatan,
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menukar kualiti output audio?" closed="true" %}}
-Ya. Dalam Tetapan > Pemain audio anda boleh menetapkan kadar sampel output, bilangan saluran, dan saiz penimbal untuk sepadan dengan fon kepala, pembesar suara, atau DAC anda.
+Ya. Dalam Tetapan > Pemain audio > Umum anda boleh menetapkan kadar sampel output, bilangan saluran, dan saiz penimbal untuk sepadan dengan fon kepala, pembesar suara, atau DAC anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah persediaan permulaan yang baik untuk fon kepala?" closed="true" %}}

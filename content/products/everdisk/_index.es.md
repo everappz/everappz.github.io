@@ -400,7 +400,7 @@ El audio se reproduce desde tus archivos locales, carpetas conectadas, tu biblio
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo ver vídeos en la app?" closed="true" %}}
-Sí. Toca un vídeo para reproducirlo a pantalla completa. Everdisk usa el reproductor de vídeo integrado del sistema, así que tienes los controles familiares, incluidos AirPlay, Picture in Picture y velocidad de reproducción.<br><br>
+Sí. Toca un vídeo para reproducirlo a pantalla completa. Everdisk usa el reproductor de vídeo integrado del sistema, así que tienes los controles familiares, incluidos AirPlay, Imagen dentro de imagen y velocidad de reproducción.<br><br>
 
 Los vídeos se reproducen desde tus archivos locales y carpetas conectadas, o se transmiten directamente desde un dispositivo al que te conectes en la pestaña Dispositivos, así no tienes que descargar el archivo completo primero.
 {{% /ls-details %}}

@@ -40,7 +40,7 @@ Hvis musikkbiblioteket ditt befinner seg i skyen, koble Evertag sømløst til al
 
 ## Filbehandling
 
-Evertag inkluderer en innebygd filbehandler som støtter alle grunnleggende filoperasjoner. Du kan også redigere lydfiler direkte på enheten din ved hjelp av den praktiske åpne-på-stedet-funksjonen, noe som eliminerer behovet for å kopiere filer fra eksterne applikasjoner. Hurtigtilgang, Nylig åpnet og Favoritter hjelper deg å hoppe tilbake til filene du jobber mest med.
+Evertag inkluderer en innebygd filbehandler som støtter alle grunnleggende filoperasjoner. Du kan også redigere lydfiler direkte på enheten din ved hjelp av den praktiske åpne-på-stedet-funksjonen, noe som eliminerer behovet for å kopiere filer fra eksterne applikasjoner. Rask tilgang, Nylig åpnet og Favoritter hjelper deg å hoppe tilbake til filene du jobber mest med.
 
 ## Wi-Fi-overføring
 

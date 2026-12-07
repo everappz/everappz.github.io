@@ -1,7 +1,7 @@
 ---
-title: "Com reproduir la teva música des de Mac / PC / Linux / NAS a l'iPhone utilitzant el servidor Kodi DLNA"
+title: "Com reproduir la vostra música des de Mac / PC / Linux / NAS a l'iPhone utilitzant el servidor Kodi DLNA"
 date: 2025-07-25
-description: "Transmet música des del teu ordinador o NAS al teu iPhone per Wi-Fi utilitzant Kodi DLNA i l'aplicació Evermusic."
+description: "Transmeteu música des del vostre ordinador o NAS al vostre iPhone per Wi-Fi utilitzant Kodi DLNA i l'aplicació Evermusic."
 keywords: ["servidor kodi dlna", "transmetre música a iphone", "reproduir música des de nas", "evermusic dlna", "música de mac a iphone", "música de windows a iphone", "kodi dlna iphone", "transmissió d'àudio dlna"]
 tags: ["dlna", "kodi", "evermusic", "iphone", "transmissió de música", "mac", "nas", "linux", "xarxa local"]
 readingTime: 5
@@ -10,24 +10,24 @@ readingTime: 5
 {{< ls-author-byline >}}
 
 
-**Resum:** Instal·la Kodi al teu Mac, PC, Linux o NAS, activa el seu servidor DLNA/UPnP i transmet tota la teva biblioteca musical a l'iPhone o iPad utilitzant l'aplicació gratuïta Evermusic o Flacbox per Wi-Fi. Sense subscripcions.
+**Resum:** Instal·leu Kodi al vostre Mac, PC, Linux o NAS, activeu el seu servidor DLNA/UPnP i transmeteu tota la vostra biblioteca musical a l'iPhone o iPad utilitzant l'aplicació gratuïta Evermusic o Flacbox per Wi-Fi. Sense subscripcions.
 
 ## Introducció
 
-Si tens un **Mac, PC amb Windows, màquina Linux o dispositiu NAS**, pots transformar-lo fàcilment en un **servidor de música personal** a casa utilitzant [Kodi](https://kodi.tv/), una plataforma multimèdia gratuïta i de codi obert. Amb el servidor **DLNA/UPnP** integrat de Kodi, pots transmetre tota la teva biblioteca musical a qualsevol client compatible amb DLNA — incloent el teu iPhone o iPad.
+Si teniu un **Mac, PC amb Windows, màquina Linux o dispositiu NAS**, podeu transformar-lo fàcilment en un **servidor de música personal** a casa utilitzant [Kodi](https://kodi.tv/), una plataforma multimèdia gratuïta i de codi obert. Amb el servidor **DLNA/UPnP** integrat de Kodi, podeu transmetre tota la vostra biblioteca musical a qualsevol client compatible amb DLNA — incloent el vostre iPhone o iPad.
 
-En aquesta guia, et mostrarem pas a pas com:
+En aquesta guia, us mostrarem pas a pas com:
 
-- Instal·lar Kodi al teu Mac o PC  
+- Instal·lar Kodi al vostre Mac o PC  
 - Configurar les carpetes de música per compartir  
 - Activar el servidor de música DLNA  
 - Accedir a aquesta música utilitzant l'aplicació **Evermusic** o **Flacbox** per a iOS
 
-Aquesta configuració és 100% gratuïta — sense subscripcions, només la teva pròpia música transmesa per la teva xarxa Wi-Fi. Tant si intentes organitzar la teva gran col·lecció de MP3, escoltar FLAC per Wi-Fi, o simplement gaudir de la teva música local sense sincronitzar via iTunes, aquesta configuració és perfecta per a tu.
+Aquesta configuració és 100% gratuïta — sense subscripcions, només la vostra pròpia música transmesa per la vostra xarxa Wi-Fi. Tant si intenteu organitzar la vostra gran col·lecció de MP3, escoltar FLAC per Wi-Fi, o simplement gaudir de la vostra música local sense sincronitzar via iTunes, aquesta configuració és perfecta per a vosaltres.
 
-## Descarregar i instal·lar Kodi al teu Mac / PC / Linux / NAS
+## Descarregar i instal·lar Kodi al vostre Mac / PC / Linux / NAS
 
-Primer, visita el lloc web oficial de Kodi:
+Primer, visiteu el lloc web oficial de Kodi:
 
 🔗 https://kodi.tv/
 
@@ -35,39 +35,39 @@ Primer, visita el lloc web oficial de Kodi:
 {{< ls-card subtitle="Pàgina principal de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/1_kodi_main_page.webp" >}}
 {{< /cards >}}
 
-Fes clic a **Descàrregues** i desplaça't per trobar la versió per al teu ordinador.
-Tria el teu sistema operatiu. En aquest exemple, utilitzarem **macOS**.
+Feu clic a **Descàrregues** i desplaceu-vos per trobar la versió per al vostre ordinador.
+Trieu el vostre sistema operatiu. En aquest exemple, utilitzarem **macOS**.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Pàgina de descàrregues de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/2_kodi_downloads_page.webp" >}}
 {{< /cards >}}
 
-Fes clic a **Intel (x86/64)** si tens un Mac amb Intel o **Apple Silicon** per a M1, M2, M3 Mac per iniciar la descàrrega.
+Feu clic a **Intel (x86/64)** si teniu un Mac amb Intel o **Apple Silicon** per a M1, M2, M3 Mac per iniciar la descàrrega.
 
 {{< cards cols="1">}}
-{{< ls-card subtitle="Tria l'instal·lador de macOS" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/3_kodi_macos_downloads.webp" >}}
+{{< ls-card subtitle="Trieu l'instal·lador de macOS" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/3_kodi_macos_downloads.webp" >}}
 {{< /cards >}}
 
-Espera un moment mentre es descarrega l'instal·lador.
+Espereu un moment mentre es descarrega l'instal·lador.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Kodi descarregat" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/4_kodi_downloaded.webp" >}}
 {{< /cards >}}
 
-Un cop descarregat, localitza el fitxer `.dmg` a la teva carpeta de **Descàrregues**.
+Un cop descarregat, localitzeu el fitxer `.dmg` a la vostra carpeta de **Descàrregues**.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Instal·lar Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/5_kodi_installer_in_downloads_folder.webp" >}}
 {{< /cards >}}
 
-Fes doble clic al fitxer descarregat per llançar l'instal·lador.
-Arrossega Kodi a la teva carpeta d'**Aplicacions** per instal·lar-lo.
+Feu doble clic al fitxer descarregat per llançar l'instal·lador.
+Arrossegueu Kodi a la vostra carpeta d'**Aplicacions** per instal·lar-lo.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Instal·la Kodi arrossegant-lo a Aplicacions" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/6_install_kodi_mac.webp" >}}
+{{< ls-card title="" subtitle="Instal·leu Kodi arrossegant-lo a Aplicacions" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/6_install_kodi_mac.webp" >}}
 {{< /cards >}}
 
-Obre Kodi. Potser necessitaràs permetre'l a **Preferències del Sistema → Seguretat i Privacitat → Obrir de totes maneres**.
+Obriu Kodi. Potser necessitareu permetre'l a **Preferències del Sistema → Seguretat i Privacitat → Obrir de totes maneres**.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Pantalla principal de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/7_kodi_main_screen.webp" >}}
@@ -75,43 +75,43 @@ Obre Kodi. Potser necessitaràs permetre'l a **Preferències del Sistema → Seg
 
 ## Afegir música a la biblioteca de Kodi
 
-Fes clic a la **icona d'engranatge** (Configuració) des de la pantalla d'inici.
+Feu clic a la **icona d'engranatge** (Configuració) des de la pantalla d'inici.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Configuració de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/8_kodi_settings.webp" >}}
 {{< /cards >}}
 
-Navega a **Configuració de Mitjans → Biblioteca**. Activa **Actualitzar biblioteca a l'inici** per a la biblioteca de vídeo i música per a la indexació automàtica.
+Navegueu a **Configuració de Mitjans → Biblioteca**. Activeu **Actualitzar biblioteca a l'inici** per a la biblioteca de vídeo i música per a la indexació automàtica.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Configuració de la biblioteca" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/9_kodi_library_settings.webp" >}}
 {{< /cards >}}
 
-Després ves a la secció **Música** i fes clic a **Afegir música**.
+Després aneu a la secció **Música** i feu clic a **Afegir música**.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Afegir carpeta de música" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/12_kodi_add_music_folder.webp" >}}
 {{< /cards >}}
 
-Navega i selecciona la carpeta on s'emmagatzema la teva música.
+Navegueu i seleccioneu la carpeta on s'emmagatzema la vostra música.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Triar font de música" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/13_kodi_add_music_source.webp" >}}
 {{< /cards >}}
 
-Afegeix la font de música a Kodi.
+Afegiu la font de música a Kodi.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Afegir font de música" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/14_kodi_music_source_added.webp" >}}
 {{< /cards >}}
 
-Confirma i deixa que Kodi escanegi la teva biblioteca musical.
+Confirmeu i deixeu que Kodi escanegi la vostra biblioteca musical.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Confirmar fonts de música" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/15_kodi_add_media_to_library_confirmation.webp" >}}
 {{< /cards >}}
 
-Espera un moment mentre la biblioteca s'escaneja i es construeix completament.
+Espereu un moment mentre la biblioteca s'escaneja i es construeix completament.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Escanejant la biblioteca musical" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/16_kodi_scanning_library.webp" >}}
@@ -119,11 +119,11 @@ Espera un moment mentre la biblioteca s'escaneja i es construeix completament.
 
 ## Activar el servidor DLNA de Kodi
 
-Ves a **Configuració → Serveis → UPnP/DLNA**.
+Aneu a **Configuració → Serveis → UPnP/DLNA**.
 
-Activa l'opció: **Compartir les meves biblioteques**.
+Activeu l'opció: **Compartir les meves biblioteques**.
 
-Kodi ara actua com a servidor DLNA a la teva xarxa Wi-Fi local.
+Kodi ara actua com a servidor DLNA a la vostra xarxa Wi-Fi local.
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Activar DLNA a Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/21_kodi_enable_dlna_server.webp" >}}
@@ -131,18 +131,18 @@ Kodi ara actua com a servidor DLNA a la teva xarxa Wi-Fi local.
 
 ## Obrir la biblioteca de Kodi
 
-Fes clic dret per tancar la finestra de configuració i obrir la biblioteca principal de Kodi.
+Feu clic dret per tancar la finestra de configuració i obrir la biblioteca principal de Kodi.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Fes clic dret per accedir a la biblioteca de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/17_right_mouse_click_move_to_settings_and_main_library_showing_music.webp" >}}
+{{< ls-card title="" subtitle="Feu clic dret per accedir a la biblioteca de Kodi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/17_right_mouse_click_move_to_settings_and_main_library_showing_music.webp" >}}
 {{< /cards >}}
 
 ## Descarregar l'aplicació de transmissió de música per a iOS
 
-Obtén una aplicació client DLNA gratuïta per a iOS que et permet transmetre música des d'una àmplia gamma de serveis d'emmagatzematge al núvol i servidors DLNA.
+Obteniu una aplicació client DLNA gratuïta per a iOS que us permet transmetre música des d'una àmplia gamma de serveis d'emmagatzematge al núvol i servidors DLNA.
 
-- Utilitza **Evermusic** si la teva col·lecció és principalment MP3 i altres formats d'àudio estàndard.
-- Tria **Flacbox** si tens una biblioteca de música d'alta resolució en formats com FLAC, ALAC o DSD.
+- Utilitzeu **Evermusic** si la vostra col·lecció és principalment MP3 i altres formats d'àudio estàndard.
+- Trieu **Flacbox** si teniu una biblioteca de música d'alta resolució en formats com FLAC, ALAC o DSD.
 
 Ambdues aplicacions estan disponibles per a **iOS** i **macOS**, i són gratuïtes.
 
@@ -150,14 +150,14 @@ Ambdues aplicacions estan disponibles per a **iOS** i **macOS**, i són gratuït
 
 ## Afegir font DLNA
 
-Un cop descarregada l'aplicació iOS, obre la secció **Totes les Connexions**.
+Un cop descarregada l'aplicació iOS, obriu la secció **Totes les Connexions**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Barra lateral principal de l'aplicació Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
 {{< /cards >}}
 
-Desplaça't cap avall i toca **Xarxa local - Dispositius disponibles** per descobrir servidors DLNA.
-En aquesta secció, veuràs tots els dispositius disponibles a la teva xarxa local. El teu **servidor Kodi DLNA** hauria d'aparèixer aquí. Toca el servidor Kodi per connectar-te.
+Desplaceu-vos cap avall i toqueu **Xarxa local - Dispositius disponibles** per descobrir servidors DLNA.
+En aquesta secció, veureu tots els dispositius disponibles a la vostra xarxa local. El vostre **servidor Kodi DLNA** hauria d'aparèixer aquí. Toqueu el servidor Kodi per connectar-vos.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dispositius DLNA disponibles a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/19_evermusic_app_available_devices.webp" >}}
@@ -169,21 +169,21 @@ Evermusic mostrarà les carpetes de la biblioteca compartides a través de Kodi.
 {{< ls-card title="" subtitle="Biblioteca musical de Kodi a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/22_evermusic_app_kodi_dlna_music_library.webp" >}}
 {{< /cards >}}
 
-Navega a la carpeta **Cançons** per veure tots els fitxers d'àudio disponibles al teu servidor DLNA.
+Navegueu a la carpeta **Cançons** per veure tots els fitxers d'àudio disponibles al vostre servidor DLNA.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Cançons llistades des de la carpeta remota" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/23_evermusic_app_songs_on_remote_folder.webp" >}}
 {{< /cards >}}
 
-Toca qualsevol fitxer d'àudio per començar a transmetre instantàniament.
+Toqueu qualsevol fitxer d'àudio per començar a transmetre instantàniament.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Fitxer MP3 reproduint-se a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-Torna a la secció **Connexions**. El servidor DLNA afegit apareixerà aquí. Toca la seva icona per reconnectar en qualsevol moment. També pots connectar altres serveis al núvol des d'aquesta pantalla seguint els mateixos passos.
+Torneu a la secció **Connexions**. El servidor DLNA afegit apareixerà aquí. Toqueu la seva icona per reconnectar en qualsevol moment. També podeu connectar altres serveis al núvol des d'aquesta pantalla seguint els mateixos passos.
 
-També pots activar el **seguiment de Last.fm** aquí. Les estadístiques de reproducció es desaran al teu compte de Last.fm, proporcionant recomanacions musicals personalitzades més endavant.
+També podeu activar el **seguiment de Last.fm** aquí. Les estadístiques de reproducció es desaran al vostre compte de Last.fm, proporcionant recomanacions musicals personalitzades més endavant.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connexions a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
@@ -191,27 +191,27 @@ També pots activar el **seguiment de Last.fm** aquí. Les estadístiques de rep
 
 ## Construir la biblioteca musical
 
-Tant **Evermusic** com **Flacbox** et permeten afegir música a la teva biblioteca i organitzar-la per **etiquetes de metadades** com artistes, àlbums, gèneres i compositors.
+Tant **Evermusic** com **Flacbox** us permeten afegir música a la vostra biblioteca i organitzar-la per **etiquetes de metadades** com artistes, àlbums, gèneres i compositors.
 
-Per començar, obre la secció **Biblioteca Musical**. Desplaça't cap avall fins a **Eines i preferències** i toca **Afegir música**.
+Per començar, obriu la secció **Biblioteca**. Toqueu el botó **Més accions** a la cantonada superior dreta i trieu **Afegir fitxers**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Biblioteca musical d'Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
 {{< /cards >}}
 
-Selecciona la font de música — en aquest cas, tria **Connexions**.
+Seleccioneu la font de música — en aquest cas, trieu **Connexions**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Afegir música nova a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
 {{< /cards >}}
 
-Troba el **servidor Kodi DLNA** a les Connexions i toca per veure carpetes i fitxers.
+Trobeu el **servidor Kodi DLNA** a les Connexions i toqueu per veure carpetes i fitxers.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Triar servidor DLNA per importar música" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Tria les carpetes o fitxers que vols afegir i toca **Fet**.
+Trieu les carpetes o fitxers que voleu afegir i toqueu **Fet**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Seleccionar carpeta de música per afegir" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -225,33 +225,33 @@ L'aplicació escanejarà els fitxers seleccionats i els organitzarà utilitzant 
 
 ## Crear llistes de reproducció
 
-També pots crear les teves pròpies llistes de reproducció.
+També podeu crear les vostres pròpies llistes de reproducció.
 
-Primer, obre la pestanya **Llistes de reproducció**.
+Primer, obriu la pestanya **Llistes de reproducció**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pestanya de llistes de reproducció a Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Toca el botó **més (+)** i tria **Nova llista de reproducció**.
+Toqueu el botó **més (+)** i trieu **Nova llista de reproducció**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crear una nova llista de reproducció" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
 {{< /cards >}}
 
-Introdueix un nom per a la teva llista de reproducció i toca **Desar**.
+Introduïu un nom per a la vostra llista de reproducció i toqueu **Desar**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Introduir nom de la llista de reproducció" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}
 {{< /cards >}}
 
-A continuació, tria una font per afegir cançons — aquí, seleccionem la **Biblioteca**.
+A continuació, trieu una font per afegir cançons — aquí, seleccionem la **Biblioteca**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Afegir cançons a la nova llista de reproducció" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Selecciona les cançons que vols i toca **Fet** per afegir-les.
+Seleccioneu les cançons que voleu i toqueu **Fet** per afegir-les.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Afegir música de la biblioteca a la llista de reproducció" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}
@@ -263,13 +263,13 @@ Les pistes seleccionades apareixeran ara a la llista de reproducció creada.
 {{< ls-card title="" subtitle="Llista de reproducció creada mostrada a la llista" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/36_evermusic_created_playlist.webp" >}}
 {{< /cards >}}
 
-Per defecte, les cançons estan disponibles per a la transmissió. Per escoltar fora de línia, activa el **Mode fora de línia** — l'aplicació descarregarà totes les pistes de la llista de reproducció.
+Per defecte, les cançons estan disponibles per a la transmissió. Per escoltar fora de línia, activeu el **Mode sense connexió** — l'aplicació descarregarà totes les pistes de la llista de reproducció.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Mode fora de línia activat per a la llista de reproducció" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-Toca el botó **Més accions** per explorar opcions addicionals. Pots:
+Toqueu el botó **Més accions** per explorar opcions addicionals. Podeu:
 
 - Arxivar la llista de reproducció  
 - Canviar la portada de l'àlbum  
@@ -283,20 +283,20 @@ Toca el botó **Més accions** per explorar opcions addicionals. Pots:
 
 ## Conclusió
 
-Amb **Evermusic** i **Flacbox**, convertir el teu iPhone, iPad o Mac en un potent reproductor de música DLNA és fàcil. Tant si emmagatzemes la teva música al núvol, en un NAS o en un servidor multimèdia domèstic com **Kodi**, aquestes aplicacions et permeten transmetre, organitzar i gaudir de la teva col·lecció sense límits.
+Amb **Evermusic** i **Flacbox**, convertir el vostre iPhone, iPad o Mac en un potent reproductor de música DLNA és fàcil. Tant si emmagatzemeu la vostra música al núvol, en un NAS o en un servidor multimèdia domèstic com **Kodi**, aquestes aplicacions us permeten transmetre, organitzar i gaudir de la vostra col·lecció sense límits.
 
-- Transmet MP3 o FLAC d'alta resolució directament des del teu **servidor Kodi DLNA**  
-- Construeix una biblioteca musical personal agrupada per metadades (àlbums, gèneres, compositors)  
-- Crea i gestiona **llistes de reproducció personalitzades**  
-- Activa el **mode fora de línia** per escoltar en moviment  
-- Connecta't a **múltiples serveis al núvol** i **dispositius de xarxa local**  
-- Segueix els teus hàbits d'escolta amb la **integració de Last.fm**
+- Transmeteu MP3 o FLAC d'alta resolució directament des del vostre **servidor Kodi DLNA**  
+- Construïu una biblioteca musical personal agrupada per metadades (àlbums, gèneres, compositors)  
+- Creeu i gestioneu **llistes de reproducció personalitzades**  
+- Activeu el **mode sense connexió** per escoltar en moviment  
+- Connecteu-vos a **múltiples serveis al núvol** i **dispositius de xarxa local**  
+- Seguiu els vostres hàbits d'escolta amb la **integració de Last.fm**
 
-Tant si ets un audiòfil com un oient casual, Evermusic i Flacbox ofereixen tot el que necessites per a una transmissió i organització musical sense interrupcions.
+Tant si sou un audiòfil com un oient casual, Evermusic i Flacbox ofereixen tot el que necessiteu per a una transmissió i organització musical sense interrupcions.
 
 {{< ls-app-details ids="885367198, 1097564256" notes="false" >}}
 
-Comença a construir la teva experiència musical personal avui.
+Comenceu a construir la vostra experiència musical personal avui.
 
 ## Preguntes freqüents
 
@@ -309,15 +309,15 @@ Sí. Flacbox està optimitzat per a formats d'alta resolució com FLAC, ALAC i D
 {{% /ls-details %}}
 
 {{% ls-details title="Puc escoltar fora de línia després de transmetre des de Kodi?" closed="true" %}}
-Sí. Activa el Mode fora de línia en qualsevol llista de reproducció, i l'aplicació descarregarà totes les pistes al teu dispositiu per escoltar sense connexió de xarxa.
+Sí. Activeu el Mode fora de línia en qualsevol llista de reproducció, i l'aplicació descarregarà totes les pistes al vostre dispositiu per escoltar sense connexió de xarxa.
 {{% /ls-details %}}
 
 {{% ls-details title="Necessito una subscripció premium per utilitzar DLNA?" closed="true" %}}
-La versió gratuïta suporta fins a 3 connexions al núvol o de xarxa. La versió Premium elimina aquest límit i et permet connectar serveis i servidors DLNA il·limitats.
+La versió gratuïta suporta fins a 3 connexions al núvol o de xarxa. La versió Premium elimina aquest límit i us permet connectar serveis i servidors DLNA il·limitats.
 {{% /ls-details %}}
 
 {{% ls-details title="El meu iPhone ha d'estar a la mateixa xarxa Wi-Fi que Kodi?" closed="true" %}}
-Sí. La transmissió DLNA funciona a través de la teva xarxa local. Tant el servidor Kodi com el teu dispositiu iOS han d'estar connectats a la mateixa xarxa Wi-Fi.
+Sí. La transmissió DLNA funciona a través de la vostra xarxa local. Tant el servidor Kodi com el vostre dispositiu iOS han d'estar connectats a la mateixa xarxa Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc utilitzar aquesta configuració amb un NAS en lloc d'un Mac o PC?" closed="true" %}}

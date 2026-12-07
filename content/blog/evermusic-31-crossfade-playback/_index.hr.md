@@ -30,7 +30,7 @@ Crossfade eliminira tišinu između pjesama miješanjem kraja jedne pjesme s po�
 
 Možete postaviti trajanje crossfadea od **3 do 15 sekundi** ili ga potpuno isključiti.
 
-`Settings → Audio Player → Crossfade Playback`
+`Postavke → Audio reproduktor → Reprodukcija s pretapanjem`
 
 ### Redizajnirana glazbena biblioteka
 
@@ -41,7 +41,7 @@ Sučelje glazbene biblioteke je obnovljeno za brzinu i jasnoću:
 - Sortirajte po imenu, veličini, broju pjesme, albumu ili izvođaču
 - Prilagodite **brzinu čitanja metapodataka** za uravnoteženje performansi i trajanja baterije
 
-`Settings → Music Library → Metadata Reading`
+`Postavke → Biblioteka → Skeniranje metapodataka`
 
 ### Sigurnosno kopiranje i vraćanje glazbene biblioteke
 
@@ -51,14 +51,14 @@ Zaštitite svoje glazbene podatke jednim dodirom:
 - Sprema jednu arhivsku datoteku u vašu povezanu pohranu u oblaku
 - Vratite sve jednim dodirom na bilo kojem uređaju
 
-`Settings → Backup & Restore`
+`Postavke → Sigurnosna kopija i obnova`
 
 ### Poboljšani red čekanja audio playera
 
 Nove kontrole reda čekanja pružaju veću fleksibilnost:
 
-- **Reproduciraj sljedeće** — umetnite pjesmu odmah nakon trenutne
-- **Reproduciraj kasnije** — dodajte pjesme na kraj reda čekanja
+- **Reproducirati sljedeće** — umetnite pjesmu odmah nakon trenutne
+- **Reproducirati kasnije** — dodajte pjesme na kraj reda čekanja
 - Preuredite ili uklonite pjesme jednostavnim pokretima
 
 ### Integracija iPod biblioteke
@@ -80,7 +80,7 @@ Uredite podatke za prijavu za bilo koju povezanu uslugu u oblaku bez uklanjanja 
 
 **Uređivač audio oznaka** sada pouzdanije obrađuje ispravke metapodataka:
 
-- Koristite akciju **Identificiraj** za skeniranje naziva datoteka i automatsko ažuriranje ID3 oznaka
+- Koristite akciju **Automatski pretražiti audio oznake** za skeniranje naziva datoteka i automatsko ažuriranje ID3 oznaka
 - Ispravite neispravne metapodatke ili dodajte nedostajuće informacije o albumu skupno
 
 [Preuzmite Evermusic iz App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) i isprobajte ove značajke već danas.
@@ -90,7 +90,7 @@ Uredite podatke za prijavu za bilo koju povezanu uslugu u oblaku bez uklanjanja 
 ## Često postavljana pitanja
 
 {{% ls-details title="Što je crossfade reprodukcija u Evermusic?" closed="true" %}}
-Crossfade reprodukcija miješa kraj jedne pjesme s početkom sljedeće, stvarajući besprijekorne prijelaze. Trajanje možete postaviti između 3 i 15 sekundi u Settings → Audio Player → Crossfade Playback.
+Crossfade reprodukcija miješa kraj jedne pjesme s početkom sljedeće, stvarajući besprijekorne prijelaze. Trajanje možete postaviti između 3 i 15 sekundi u Postavke → Audio reproduktor → Reprodukcija s pretapanjem.
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li sigurnosno kopirati svoje Evermusic popise za reprodukciju u pohranu u oblaku?" closed="true" %}}
@@ -102,7 +102,7 @@ Da. Možete pregledavati svoju iPod biblioteku po popisima za reprodukciju, albu
 {{% /ls-details %}}
 
 {{% ls-details title="Kako ispraviti netočne oznake pjesama u Evermusic?" closed="true" %}}
-Koristite ugrađeni uređivač oznaka i dodirnite akciju Identificiraj. Evermusic skenira vaše nazive datoteka i automatski ažurira ID3 oznake s ispravljenim metapodacima.
+Koristite ugrađeni uređivač oznaka i dodirnite akciju Automatski pretražiti audio oznake. Evermusic skenira vaše nazive datoteka i automatski ažurira ID3 oznake s ispravljenim metapodacima.
 {{% /ls-details %}}
 
 {{% ls-details title="Koje usluge u oblaku Evermusic podržava?" closed="true" %}}

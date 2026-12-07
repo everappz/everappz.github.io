@@ -44,7 +44,7 @@ Jeśli Twoje audiobooki są przechowywane w usłudze chmurowej, takiej jak iClou
 
 Gdy Evermusic jest uruchomiony, czas zacząć słuchać audiobooków:
 
-1. Dotknij zakładki "Biblioteka muzyki" lub "Pliki lokalne" w Evermusic.
+1. Dotknij zakładki "Biblioteka" lub "Pliki lokalne" w Evermusic.
 2. Przejdź do folderu lub lokalizacji, w której przechowywane są Twoje audiobooki.
 3. Przeglądaj pliki audiobooków i wybierz ten, którego chcesz zacząć słuchać.
 
@@ -58,7 +58,7 @@ Evermusic oferuje intuicyjne sterowanie odtwarzaniem dla Twoich audiobooków:
 
 **Przeskocz do przodu/do tyłu:** Użyj przycisków przeskakiwania, aby poruszać się do przodu lub do tyłu w audiobooku.
 
-**Przyciski przeskakiwania:** Możesz również aktywować przyciski przeskakiwania, przechodząc do Ustawienia > Odtwarzacz audio > Personalizacja > Przyciski na ekranie głównym > Czas przeskakiwania. Skonfiguruj interwał przeskakiwania w Ustawienia > Odtwarzacz audio > Personalizacja > Przyciski czasu przeskakiwania > Interwał czasowy. Aby włączyć przycisk przeskakiwania na ekranie blokady, przejdź do Ustawienia > Odtwarzacz audio > Personalizacja > Przyciski na ekranie blokady > Czas przeskakiwania.
+**Przyciski przeskakiwania:** Możesz również aktywować przyciski przeskakiwania, przechodząc do Ustawienia > Odtwarzacz audio > Personalizacja > Akcje na głównym ekranie > Przewiń czas wstecz / Przewiń czas do przodu. Skonfiguruj interwał przeskakiwania w Ustawienia > Odtwarzacz audio > Personalizacja > Przewiń czas wstecz / Przewiń czas do przodu > Interwał czasowy. Aby włączyć przycisk przeskakiwania na ekranie blokady, przejdź do Ustawienia > Odtwarzacz audio > Personalizacja > Kontrolki odtwarzania na ekranie blokady > Przewiń czas wstecz / Przewiń czas do przodu.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="ekran prędkości odtwarzania" caption="Dostosuj prędkość odtwarzania w Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic pozwala kontrolować prędkość odtwarzania, umożliwiając słuchani
 
 ## Krok 6: Dostosuj sterowanie odtwarzaniem
 
-Evermusic pozwala dostosować sterowanie odtwarzaniem w ustawieniach aplikacji. Ustawienia > Odtwarzacz audio > Personalizacja > Przyciski na ekranie głównym oraz Ustawienia > Odtwarzacz audio > Personalizacja > Przyciski na ekranie blokady
+Evermusic pozwala dostosować sterowanie odtwarzaniem w ustawieniach aplikacji. Ustawienia > Odtwarzacz audio > Personalizacja > Akcje na głównym ekranie oraz Ustawienia > Odtwarzacz audio > Personalizacja > Kontrolki odtwarzania na ekranie blokady
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="ekran personalizacji odtwarzacza audio" caption="Dostosuj przyciski sterowania odtwarzaniem" width="400" >}}
 
@@ -87,11 +87,11 @@ Oto jak tworzyć zakładki audio w Evermusic:
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="ekran zakładek audio" caption="Zarządzaj i przeglądaj zakładki audio" width="400" >}}
 
-4. Na następnym ekranie możesz przypisać tytuł do zakładki i wybrać konkretny czas w ścieżce audio, w którym chcesz umieścić zakładkę. Po wypełnieniu szczegółów dotknij "Zrobione", aby zapisać zakładkę.
+4. Na następnym ekranie możesz przypisać tytuł do zakładki i wybrać konkretny czas w ścieżce audio, w którym chcesz umieścić zakładkę. Po wypełnieniu szczegółów dotknij "Gotowe", aby zapisać zakładkę.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="ekran edycji zakładki" caption="Ustaw tytuł i pozycję zakładki" width="400" >}}
 
-5. Jeśli kiedykolwiek będziesz potrzebować edytować lub zarządzać utworzonymi zakładkami, dotknij przycisku "Edytuj" w prawym górnym rogu. Stąd możesz usuwać lub zmieniać kolejność zakładek w razie potrzeby. Po wprowadzeniu zmian dotknij "Zrobione", aby je zastosować.
+5. Jeśli kiedykolwiek będziesz potrzebować edytować lub zarządzać utworzonymi zakładkami, dotknij przycisku "Edytuj" w prawym górnym rogu. Stąd możesz usuwać lub zmieniać kolejność zakładek w razie potrzeby. Po wprowadzeniu zmian dotknij "Gotowe", aby je zastosować.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="ekran przenoszenia zakładek" caption="Edytuj i zmień kolejność zakładek" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic oferuje również wygodną funkcję "Kontynuuj odtwarzanie", która za
 Oto jak to zrobić:
 
 1. Otwórz Evermusic i przejdź do ustawień, wybierając "Odtwarzacz audio" > "Ogólne."
-2. Poszukaj opcji oznaczonych "Zapisz pozycję odtwarzania" i "Zapisz stan odtwarzacza audio."
+2. Poszukaj opcji oznaczonych "Zapisz pozycję odtwarzania" i "Zapisz kolejkę odtwarzania."
 
 **Zapisz pozycję odtwarzania:** Ta opcja zapisuje postęp odtwarzania dla poszczególnych plików i wyświetla ten postęp na ekranie głównym.
 
-**Zapisz stan odtwarzacza audio:** Ta opcja zapisuje i przywraca stan odtwarzacza dla folderów, list odtwarzania, albumów, artystów, gatunków i kompozytorów.
+**Zapisz kolejkę odtwarzania:** Ta opcja zapisuje kolejkę odtwarzania przed zamknięciem aplikacji, dzięki czemu możesz później przywrócić ostatnio zapisaną kolejkę, dotykając przycisku odtwarzania.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="ekran ustawień odtwarzacza audio" caption="Ustawienia kontynuacji odtwarzania" width="400" >}}
 
@@ -120,8 +120,8 @@ Aby przywrócić postęp odtwarzania audiobooka, po prostu dotknij przycisku "Ko
 
 Dla dodatkowej wygody i organizacji rozważ tworzenie list odtwarzania w Evermusic dla swoich audiobooków. Możesz grupować audiobooki według gatunku, autora lub serii. Oto jak to zrobić:
 
-1. Dotknij zakładki "Listy odtwarzania" w Evermusic.
-2. Wybierz "Utwórz listę odtwarzania" i nadaj jej nazwę (np. "Audiobooki kryminalne").
+1. Dotknij zakładki "Playlisty" w Evermusic.
+2. Dotknij przycisku plus (+), wybierz "Nowa playlista" i nadaj jej nazwę (np. "Audiobooki kryminalne").
 3. Dodaj wybrane pliki audiobooków do listy odtwarzania.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="ekran szczegółów listy odtwarzania" caption="Listy odtwarzania audiobooków dla łatwej organizacji" width="400" >}}
@@ -164,7 +164,7 @@ Tak. Evermusic zapisuje zakładki audio w metadanych pliku, więc są automatycz
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evermusic pamięta, gdzie przestałem słuchać?" closed="true" %}}
-Tak. Włącz "Zapisz pozycję odtwarzania" i "Zapisz stan odtwarzacza audio" w Ustawienia > Odtwarzacz audio > Ogólne. Aplikacja zapisuje i przywraca dokładną pozycję między sesjami.
+Tak. Włącz "Zapisz pozycję odtwarzania" i "Zapisz kolejkę odtwarzania" w Ustawienia > Odtwarzacz audio > Ogólne. Aplikacja zapisuje i przywraca dokładną pozycję między sesjami.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę dostosować prędkość odtwarzania audiobooków?" closed="true" %}}

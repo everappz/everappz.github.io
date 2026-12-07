@@ -24,10 +24,10 @@ authors:
 
 Non è più necessario aggiornare manualmente la libreria. Il nuovo motore di sincronizzazione scansiona automaticamente le cartelle cloud selezionate e aggiorna la libreria musicale in tempo reale.
 
-- Attivare tramite: **Settings → Music Library → Automatic Sync**
-- Selezionare le cartelle tramite **Sync Folder → Change Settings**
-- Scegliere la modalità di sincronizzazione: solo Wi-Fi o Wi-Fi + Cellulare
-- Attivare **Background Sync** per aggiornamenti automatici mentre il lettore è attivo (aumenta il consumo della batteria)
+- Attivare tramite: **Impostazioni → Libreria → Scansione dell'archiviazione cloud**
+- Selezionare le cartelle tramite **Cartelle cloud → Selezionare...**
+- Scegliere il tipo di rete: Wi-Fi o Wi-Fi e dati cellulari
+- Attivare **Scansione in background** per aggiornamenti automatici mentre il lettore è attivo (aumenta il consumo della batteria)
 
 La tua collezione musicale cloud resta aggiornata senza intervento manuale.
 
@@ -52,7 +52,7 @@ Riproduci musica direttamente da una scheda SD o microSD collegata al tuo iPhone
 - Usa un **adattatore Lightning per lettore di schede SD**
 - Inserisci la scheda e collegala al dispositivo
 - Apri Flacbox -- riconosce automaticamente la scheda
-- Sfoglia e riproduci i file tramite la sezione **Services → PowerDrive**
+- Sfoglia e riproduci i file tramite la sezione **Servizi → PowerDrive**
 
 Ideale per espandere la libreria musicale senza utilizzare lo spazio del dispositivo.
 
@@ -77,7 +77,7 @@ Sì. Collega una scheda SD o microSD usando un adattatore Lightning per lettore 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox si sincronizza automaticamente con l'archiviazione cloud?" closed="true" %}}
-Sì. A partire dalla versione 1.6, Flacbox può sincronizzare automaticamente la tua libreria musicale dalle cartelle cloud. Attiva la sincronizzazione automatica nelle impostazioni e seleziona le cartelle da monitorare.
+Sì. A partire dalla versione 1.6, Flacbox può sincronizzare automaticamente la tua libreria musicale dalle cartelle cloud. Attiva la Scansione dell'archiviazione cloud in Impostazioni → Libreria e seleziona le cartelle da monitorare.
 {{% /ls-details %}}
 
 {{% ls-details title="L'equalizzatore di Flacbox è personalizzabile?" closed="true" %}}

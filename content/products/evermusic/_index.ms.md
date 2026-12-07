@@ -105,7 +105,7 @@ Evermusic ialah pemain muzik luar talian percuma untuk iPhone dan Mac yang diban
 
   {{< ls-glass-feature-card
     title="Enjin Audio Pro"
-    subtitle="Nikmati main balik tanpa jeda yang sebenar dan crossfade lancar antara trek. Bentuk bunyi anda dengan penyama 10-jalur, pratetap tersuai dan gandaan praamp, kelajuan main balik dan pic boleh laras, serta rangkaian penuh kesan studio seperti gema, echo, chorus, flanger, bass boost, crossfeed, dan penormalan kelantangan."
+    subtitle="Nikmati main balik tanpa jeda yang sebenar dan crossfade lancar antara trek. Bentuk bunyi anda dengan penyama 10-jalur, pratetap tersuai dan gandaan prapenguat, kelajuan main balik dan pic boleh laras, serta rangkaian penuh kesan studio seperti gema, echo, chorus, flanger, bass boost, crossfeed, dan penormalan kelantangan."
     icon="adjustments"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(192,38,211,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -139,7 +139,7 @@ Evermusic ialah pemain muzik luar talian percuma untuk iPhone dan Mac yang diban
     title="Penyama Audio" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Laraskan bunyi anda dengan penyama audio gaya iPod, pratetap boleh suai, dan gandaan praamp untuk pengalaman mendengar terbaik." 
+    subtitle="Laraskan bunyi anda dengan penyama audio gaya iPod, pratetap boleh suai, dan gandaan prapenguat untuk pengalaman mendengar terbaik." 
   >}}
 
   {{< ls-design-feature-card 
@@ -375,7 +375,7 @@ Anda juga boleh memutuskan sambungan akaun awan yang disambungkan dalam aplikasi
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara membuat senarai main di Evermusic?" closed="true" %}}
-- Buka bahagian Senarai Main.<br>
+- Buka bahagian Senarai main.<br>
 - Ketik butang "+" atau butang "..." di sudut kanan atas dan pilih "Senarai Main Baharu."<br>
 - Masukkan nama untuk senarai main dan ketik "Simpan." Dialog "Tambah Lagu" akan muncul.<br>
 - Pilih lagu yang ingin ditambahkan ke senarai main.<br><br>
@@ -391,7 +391,7 @@ Pada masa ini, aplikasi menyokong perkhidmatan awan paling popular: iCloud Drive
 
 {{% ls-details title="Bagaimana cara menggunakan penyama?" closed="true" %}}
 - Buka Skrin Pemain Audio.<br>
-- Ketik ikon "Penyama" di bahagian bawah skrin.<br>
+- Ketik ikon "Penyama audio" di bahagian bawah skrin.<br>
 - Hidupkan suis togol di sudut kanan atas skrin penyama untuk mengaktifkan penyama.<br>
 - Pilih salah satu pratetap yang tersedia (rock, pop, dance, disco..) atau ubah gelangsar penyama untuk membina pratetap anda sendiri.<br><br>
 
@@ -402,25 +402,25 @@ Tutorial penuh tersedia di sini:<br>
 {{% ls-details title="Bagaimana cara mendayakan mod luar talian di Evermusic?" closed="true" %}}
 - Sambungkan Perkhidmatan Awan:<br>
  • Pergi ke tab "Sambungan".<br>
- • Pilih "Sambung storan awan" dan ikuti arahan untuk menyambung perkhidmatan yang dikehendaki.<br><br>
+ • Pilih "Sambungkan storan awan" dan ikuti arahan untuk menyambung perkhidmatan yang dikehendaki.<br><br>
 
 - Navigasi ke Folder Muzik:<br>
  • Buka storan awan yang disambungkan dan cari folder muzik anda.<br><br>
 
 - Dayakan Mod Luar Talian:<br>
- • Ketik butang "Tindakan lanjut" di sebelah nama folder.<br>
- • Pilih "Dayakan mod luar talian."<br><br>
+ • Ketik butang "Lebih banyak tindakan" di sebelah nama folder.<br>
+ • Pilih "Aktifkan mod luar talian."<br><br>
  • Folder yang dipilih dan semua kandungannya akan dimuat turun ke "Fail tempatan" > "Folder luar talian."<br><br>
 
 - Kemas Kini Automatik:<br>
  • Aplikasi akan terus mengimbas perubahan. Fail baharu yang ditambahkan ke folder dalam talian akan dimuat turun secara automatik.<br><br>
 
 - Konfigurasi Selang Pengimbasan:<br>
- • Pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Selang masa" untuk menetapkan kekerapan pengimbasan.<br><br>
+ • Pergi ke "Tetapan" > "Pengurus Fail" > "Selang penyegerakan folder luar talian" untuk menetapkan kekerapan pengimbasan.<br><br>
 
 - Penyegerakan Manual:<br>
- • Untuk menyegerakkan secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang disegerakkan."<br>
- • Ketik "Tindakan lanjut" dan pilih "Mulakan penyegerakan."<br><br>
+ • Untuk menyegerakkan secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang diselaraskan."<br>
+ • Ketik "Lebih banyak tindakan" dan pilih "Mulakan penyegerakan."<br><br>
 
 [Baca lagi](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -435,19 +435,19 @@ Fail ini akan dimainkan terus dari lokasi yang dipilih tanpa disalin ke berkas a
 **Menambah Folder ke Kegemaran untuk Akses Pantas**<br>
 Permudahkan proses dengan menambah folder yang terletak pada peranti anda ke kegemaran.<br>
 Dengan cara ini, anda tidak perlu mengulangi langkah setiap kali ingin memainkan muzik.<br>
-Buka skrin "Fail Tempatan", tatal ke bahagian "Akses Pantas", dan ketik "Kegemaran" untuk mengakses skrin "Fail Kegemaran".<br>
+Buka skrin "Fail Tempatan", tatal ke bahagian "Akses cepat", dan ketik "Kegemaran" untuk mengakses skrin "Fail Kegemaran".<br>
 Ketik butang tindakan lanjut (tiga titik) di sudut kanan atas dan pilih "Tambah Folder."<br>
 Navigasi ke folder yang dikehendaki dan ketik "Buka" untuk mengesahkan.<br>
 Folder anda akan ditambahkan ke "Fail Kegemaran", memberikan akses pantas ke muzik anda.<br><br>
 
 **Mengimport Fail Tempatan ke Perpustakaan Muzik**<br>
-Jika anda lebih suka menyusun fail tempatan dalam perpustakaan muzik, buka skrin "Perpustakaan Muzik", ketik butang tiga titik di sudut kanan atas, dan pilih "+" (Tambah Muzik).<br>
+Jika anda lebih suka menyusun fail tempatan dalam perpustakaan muzik, buka skrin "Perpustakaan", ketik butang tiga titik di sudut kanan atas, dan pilih "+" (Tambah Muzik).<br>
 Pilih item menu "Fail Tempatan", tatal ke bawah ke bahagian "Fail pada iPhone ini", dan ketik "Buka Fail...".<br>
 Pilih fail yang ingin ditambah dan ketik "Buka" untuk mengesahkan.<br>
 Aplikasi akan mengimbas fail yang dipilih dan menambahkannya ke perpustakaan muzik, menyusunnya mengikut metadata seperti artis, album, dan genre.<br><br>
 
 **Menambah Fail Tempatan ke Senarai Main**<br>
-Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai Main" dan ketik butang lagi di sudut kanan atas.<br>
+Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai main" dan ketik butang lagi di sudut kanan atas.<br>
 Pilih "+" (Senarai Main Baharu), masukkan nama untuk senarai main baharu anda, dan pada skrin seterusnya, pilih pilihan "Fail Tempatan".<br>
 Tatal ke bawah ke bahagian "Fail pada iPhone ini" dan ketik "Buka Fail...".<br>
 Pilih fail audio yang ingin ditambah dan ketik "Buka" untuk mengesahkan.<br>
@@ -459,18 +459,18 @@ Dengan langkah mudah ini, anda boleh membuka potensi penuh iPhone dan Mac anda s
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menyambung senarai main dari tempat terakhir?" closed="true" %}}
-Pertama, pastikan "Simpan Keadaan Pemain Audio" didayakan dalam Tetapan > Pemain Audio > Am.<br>
-Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah karya seni album: "Cari", "Sambung Main Balik", "Main Semua", dan "Kocok Semua".<br>
-Ketik "Sambung Main Balik" untuk menyambung senarai main dari keadaan dan kedudukan media terakhir yang disimpan.<br>
+Pertama, pastikan "Simpan baris gilir main balik" dan "Simpan kedudukan main balik" didayakan dalam Tetapan > Pemain Audio > Am.<br>
+Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah karya seni album: "Cari", "Teruskan main balik", "Main Semua", dan "Main semua secara rawak".<br>
+Ketik "Teruskan main balik" untuk menyambung senarai main dari keadaan dan kedudukan media terakhir yang disimpan.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara melihat lirik lagu di Evermusic?" closed="true" %}}
 Anda boleh melihat lirik terbenam untuk lagu dalam aplikasi Evermusic dengan mengikuti langkah berikut:<br>
 1. Mulakan memainkan fail audio dengan mengetiknya.<br>
 2. Buka pemain audio skrin penuh.<br>
-3. Ketik butang "Tindakan Lanjut" di sudut kanan atas untuk melihat menu tindakan lanjut.<br>
-4. Pilih item menu "Lihat Ulasan".<br>
-5. Pada skrin ulasan lagu, anda mempunyai tiga mod yang boleh ditukar dengan menatal ke kanan: "Ulasan", "Lirik Terbenam", dan "Fail LRC".<br><br>
+3. Ketik butang "Lebih banyak tindakan" di sudut kanan atas untuk melihat menu tindakan lanjut.<br>
+4. Pilih item menu "Lirik".<br>
+5. Pada skrin ulasan lagu, anda mempunyai tiga mod yang boleh ditukar dengan menatal ke kanan: "Komen", "Lirik Terbenam", dan "Fail LRC".<br><br>
 
 **Mod**:<br>
 1. "Mod Ulasan": Memaparkan kandungan daripada medan COMMENT fail audio anda.<br>
@@ -483,10 +483,10 @@ Anda boleh melihat lirik terbenam untuk lagu dalam aplikasi Evermusic dengan men
 {{% ls-details title="Bagaimana cara memindahkan muzik ke Evermusic dari komputer saya?" closed="true" %}}
 Anda boleh menyambungkan komputer atau NAS peribadi menggunakan protokol SMB, WebDAV, atau DLNA. Sebagai alternatif, gunakan iTunes File Sharing untuk memindahkan muzik.<br><br>
 
-Untuk menyambungkan komputer menggunakan protokol **SMB** ketik "Sambung perkhidmatan awan" → SMB.<br>
+Untuk menyambungkan komputer menggunakan protokol **SMB** ketik "Sambungkan storan awan" → SMB.<br>
 Masukkan alamat IP komputer dan nama folder dikongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-dikongsi,<br>
 masukkan log masuk dan kata laluan dan ketik "Selesai".<br>
-Jika sambungan berjaya anda akan melihat storan yang disambungkan dalam bahagian "Perkhidmatan awan".<br><br>
+Jika sambungan berjaya anda akan melihat storan yang disambungkan dalam bahagian "Storan awan".<br><br>
 
 Tutorial penuh tersedia di sini:<br>
 [Pindahkan fail anda dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -528,12 +528,12 @@ Setelah menambah akaun rangkaian anda boleh memuat turun muzik dari awan.<br><br
 – Buka perkhidmatan awan yang disambungkan.<br>
 – Navigasi ke dalam folder yang ingin dimuat turun.<br>
 – Ketik butang tindakan lanjut "..." di sudut kanan atas dan pilih item menu "Pilih".<br>
-– Pilih fail yang ingin dimuat turun dan ketik butang "Muat Turun".<br><br>
+– Pilih fail yang ingin dimuat turun dan ketik butang "Muat turun".<br><br>
 
 **Untuk mendayakan mod luar talian untuk Artis/Senarai Main/Album/Genre**<br>
-– Buka Skrin Artis/Album/Senarai Main/Genre<br>
+– Buka Skrin Artis/Album/Senarai main/Genre<br>
 – Ketik kotak semak "Mod luar talian"<br>
-– Artis/Album/Senarai Main/Genre luar talian akan muncul dalam bahagian "Muzik luar talian" perpustakaan muzik<br><br>
+– Artis/Album/Senarai Main/Genre luar talian akan muncul dalam bahagian "Fail tempatan" perpustakaan<br><br>
 
 Arahan lebih terperinci tentang mod luar talian tersedia di sini:<br>
 [Main Muzik Luar Talian dalam Evermusic & Flacbox: Muat Turun & Segerak dari Awan ke Fail Tempatan](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -597,7 +597,7 @@ Dengan pelbagai format dan sambungan fail yang disokong ini, anda boleh menikmat
 
   {{< ls-feature-card icon="library" title="Perpustakaan Muzik" subtitle="Susun dan terokai lagu, album, dan artis anda dalam Perpustakaan Muzik." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Senarai Main" subtitle="Cipta dan susun senarai main mengikut mood atau majlis anda." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Senarai main" subtitle="Cipta dan susun senarai main mengikut mood atau majlis anda." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-feature-card icon="folder" title="Fail Tempatan" subtitle="Akses dan urus muzik luar talian melalui bahagian Fail Tempatan." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

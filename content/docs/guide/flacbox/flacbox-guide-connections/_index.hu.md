@@ -25,7 +25,7 @@ Ezen a képernyőn csatlakoztathatja az összes zenéjét tároló forrást. Int
 ## Csatlakozás felhőtárhelyhez
 
 - Nyissa meg a **Kapcsolatok** lapot.
-- Válassza a **Csatlakozás felhőtárhelyhez** lehetőséget a menüből.
+- Válassza a **Felhőtárhely csatlakoztatása** lehetőséget a menüből.
 - Válasszon felhőtárhely-szolgáltatást a listából.
 - Adja meg a hitelesítő adatait a felhőszolgáltató által biztosított hivatalos engedélyezési oldalon, majd koppintson a **Kész** gombra.
 
@@ -37,7 +37,7 @@ Ha problémákba ütközik, ellenőrizze az internetkapcsolatát és a bejelentk
 
 ## Támogatott felhőtárhely-szolgáltatások, médiaszerverek és protokollok
 
-A Flacbox kivételesen széles körű forrásokat támogat a zenéjéhez. Az alábbiak mindegyike egyetlen **Csatlakozás felhőtárhelyhez** képernyőről működik.
+A Flacbox kivételesen széles körű forrásokat támogat a zenéjéhez. Az alábbiak mindegyike egyetlen **Felhőtárhely csatlakoztatása** képernyőről működik.
 
 **Személyes felhőtárhely:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -73,7 +73,7 @@ A felhőfiókot magán az alkalmazáson belül is lecsatlakoztathatja — amikor
 - **Koppintson a "..." gombra** a szolgáltatás neve mellett a további lehetőségek megnyitásához:
   - **Átnevezés** — módosítsa a felhőszolgáltatás nevét, ahogy a listában megjelenik.
   - **Beállítások** — módosítsa a konfigurációt vagy a hitelesítési adatokat. Néha szükség lehet a csatlakoztatott felhőszolgáltatás ismételt engedélyezésére, ha az engedélyezési token lejárt.
-  - **Kibővítés megszüntetése** — teljesen szakítsa meg a kapcsolatot az alkalmazás és a felhőszolgáltatás között. Ez eltávolítja az adott szolgáltatáshoz társított összes dalt az alkalmazás zenetárából, de a szerveren érintetlenül hagyja azokat.
+  - **Leválasztás** — teljesen szakítsa meg a kapcsolatot az alkalmazás és a felhőszolgáltatás között. Ez eltávolítja az adott szolgáltatáshoz társított összes dalt az alkalmazás zenetárából, de a szerveren érintetlenül hagyja azokat.
 
 ## Csatlakozás számítógéphez vagy NAS-hoz
 
@@ -81,9 +81,9 @@ Csatlakoztathatja számítógépét, személyes NAS-át vagy más hálózati esz
 
 ## Csatlakozás számítógéphez SMB-vel
 
-- Koppintson a **Csatlakozás felhőtárhelyhez → SMB** lehetőségre.
+- Koppintson a **Felhőtárhely csatlakoztatása → SMB** lehetőségre.
 - Adja meg a számítógép IP-címét és megosztott mappa nevét az URL-mezőben a következő formátumban: `smb://computer-ip-address/shared-folder-name`.
-- Válassza ki a protokoll verzióját: **Auto**, **SMB1** vagy **SMB2**.
+- Válassza ki a protokoll verzióját: **Automatikus**, **SMB1** vagy **SMB2**.
 - Adja meg a bejelentkezési nevet és jelszót (ha szükséges).
 - Koppintson a **Kész** gombra.
 
@@ -101,27 +101,27 @@ Megoszthatja a Windows PC-n vagy személyes NAS-on tárolt zenegyűjteményt DLN
 
 ## Csatlakozás NAS-hoz vagy szerverhez FTP, FTPS vagy SFTP protokollon
 
-A Flacbox a klasszikus fájlátviteli protokollokat is támogatja. FTP vagy FTPS szerveren való csatlakozáshoz koppintson a **Csatlakozás felhőtárhelyhez → FTP** lehetőségre, adja meg a gazdagép URL-jét `ftp://server-name` formátumban (vagy `ftps://server-name` titkosított kapcsolathoz), adja meg a bejelentkezési adatait és jelszavát, majd koppintson a **Kész** gombra. **SFTP** (SSH fájlátviteli protokoll) esetén válassza az **SFTP** lehetőséget, és adjon meg jelszót vagy SSH kulcspárt. Mindkettő működik NAS-eszközökkel, Linux gazdagépekkel és bármilyen FTP / FTPS / SSH démonnal rendelkező szerverrel.
+A Flacbox a klasszikus fájlátviteli protokollokat is támogatja. FTP vagy FTPS szerveren való csatlakozáshoz koppintson a **Felhőtárhely csatlakoztatása → FTP** lehetőségre, adja meg a gazdagép URL-jét `ftp://server-name` formátumban (vagy `ftps://server-name` titkosított kapcsolathoz), adja meg a bejelentkezési adatait és jelszavát, majd koppintson a **Kész** gombra. **SFTP** (SSH fájlátviteli protokoll) esetén válassza az **SFTP** lehetőséget, és adjon meg jelszót vagy SSH kulcspárt. Mindkettő működik NAS-eszközökkel, Linux gazdagépekkel és bármilyen FTP / FTPS / SSH démonnal rendelkező szerverrel.
 
 ## Csatlakozás NFS-megosztáshoz
 
-A Flacbox tartalmaz **NFS** (hálózati fájlrendszer) támogatást — hasznos Linux gazdagépek, BSD szerverek és NAS-eszközök számára, amelyek inkább NFS-en keresztül teszik elérhetővé a zenegyűjteményeket. Válassza az **NFS** lehetőséget a **Csatlakozás felhőtárhelyhez** menüben, adja meg a szerver címét és az exportált elérési utat, majd koppintson a **Kész** gombra.
+A Flacbox tartalmaz **NFS** (hálózati fájlrendszer) támogatást — hasznos Linux gazdagépek, BSD szerverek és NAS-eszközök számára, amelyek inkább NFS-en keresztül teszik elérhetővé a zenegyűjteményeket. Válassza az **NFS** lehetőséget a **Felhőtárhely csatlakoztatása** menüben, adja meg a szerver címét és az exportált elérési utat, majd koppintson a **Kész** gombra.
 
 ## Plex Media Server csatlakoztatása
 
-A Flacbox közvetlenül csatlakozhat egy Plex Media Serverhez, és Előadók, Albumok, Műfajok és Lejátszási listák szerint böngészheti zenegyűjteményét. Koppintson a **Csatlakozás felhőtárhelyhez → Plex** lehetőségre, jelentkezzen be Plex-fiókjával, válasszon egy szervert, és a könyvtár megjelenik a felhőszolgáltatások mellett. Az azonos helyi hálózaton lévő Plex szerverek az **Elérhető eszközök** szakaszban is automatikusan felfedezhetők.
+A Flacbox közvetlenül csatlakozhat egy Plex Media Serverhez, és Előadók, Albumok, Műfajok és Lejátszási listák szerint böngészheti zenegyűjteményét. Koppintson a **Felhőtárhely csatlakoztatása → Plex** lehetőségre, jelentkezzen be Plex-fiókjával, válasszon egy szervert, és a könyvtár megjelenik a felhőszolgáltatások mellett. Az azonos helyi hálózaton lévő Plex szerverek az **Elérhető eszközök** szakaszban is automatikusan felfedezhetők.
 
 ## Jellyfin vagy Emby szerver csatlakoztatása
 
-Mind a **Jellyfin** (nyílt forráskódú), mind az **Emby** (kereskedelmi) médiaszerverek natívan működnek a Flacboxban. Koppintson a **Csatlakozás felhőtárhelyhez → Jellyfin** vagy **Emby** lehetőségre, adja meg a szerver URL-jét (valami ilyesmi: `http://server-ip:8096`) és a hitelesítő adatait, és zenegyűjteménye készen áll a streamelésre. A Plexhez hasonlóan a helyi hálózaton lévő könyvtárak automatikusan megjelennek az **Elérhető eszközök** listában.
+Mind a **Jellyfin** (nyílt forráskódú), mind az **Emby** (kereskedelmi) médiaszerverek natívan működnek a Flacboxban. Koppintson a **Felhőtárhely csatlakoztatása → Jellyfin** vagy **Emby** lehetőségre, adja meg a szerver URL-jét (valami ilyesmi: `http://server-ip:8096`) és a hitelesítő adatait, és zenegyűjteménye készen áll a streamelésre. A Plexhez hasonlóan a helyi hálózaton lévő könyvtárak automatikusan megjelennek az **Elérhető eszközök** listában.
 
 ## Subsonic vagy Navidrome szerver csatlakoztatása
 
-A Flacbox a Subsonic API-t használja, ami azt jelenti, hogy működik magával a **Subsonic**-cal, a **Navidrome**-mal és minden más Subsonic-kompatibilis szerverrel — beleértve az Airsonic-ot, Funkwhale-t, Gonic-ot, Logitech Media Servert (LMS) és Ampache-t. Koppintson a **Csatlakozás felhőtárhelyhez → Subsonic** lehetőségre, adja meg a szerver URL-jét és hitelesítő adatait, és a könyvtár megjelenik a Kapcsolatok képernyőn.
+A Flacbox a Subsonic API-t használja, ami azt jelenti, hogy működik magával a **Subsonic**-cal, a **Navidrome**-mal és minden más Subsonic-kompatibilis szerverrel — beleértve az Airsonic-ot, Funkwhale-t, Gonic-ot, Logitech Media Servert (LMS) és Ampache-t. Koppintson a **Felhőtárhely csatlakoztatása → Subsonic** lehetőségre, adja meg a szerver URL-jét és hitelesítő adatait, és a könyvtár megjelenik a Kapcsolatok képernyőn.
 
 ## Csatlakozás S3-kompatibilis objektumtárhelyhez
 
-A Flacbox tartalmaz S3-kompatibilis csatlakozót. Koppintson a **Csatlakozás felhőtárhelyhez → S3 tárhely** lehetőségre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. Ez működik AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces és bármilyen más S3 API-végpontot elérhetővé tevő szolgáltatással.
+A Flacbox tartalmaz S3-kompatibilis csatlakozót. Koppintson a **Felhőtárhely csatlakoztatása → S3 tárhely** lehetőségre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. Ez működik AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces és bármilyen más S3 API-végpontot elérhetővé tevő szolgáltatással.
 
 ## Elérhető eszközök
 
@@ -213,7 +213,7 @@ Ha több fájlt kell kezelnie a felhőtárhelyen, használja a **Kiválasztás m
 
 - **Kiválasztás mód aktiválása** — koppintson a **"..."** gombra a jobb felső sarokban, és válassza a **Kiválasztás** lehetőséget.
 - **Fájlok kiválasztása** — jelölőnégyzetek jelennek meg minden fájl és mappa mellett. Koppintson egy vagy több elem kiválasztásához.
-- **Műveletek végrehajtása** — a fájlok vagy mappák kiválasztása után hozzáférhet a Következőként lejátszik, Később lejátszik, Hozzáadás a zenetárhoz, Hozzáadás lejátszási listához, Másolás, Feltöltés, Áthelyezés, Átnevezés és Törlés lehetőségekhez.
+- **Műveletek végrehajtása** — a fájlok vagy mappák kiválasztása után hozzáférhet a Következő lejátszása, Lejátszás később, Hozzáadás a könyvtárhoz, Hozzáadás a lejátszási listához, Másolás, Feltöltés, Áthelyezés, Átnevezés és Törlés lehetőségekhez.
 
 Ha inkább csak olvashatóként szeretné kezelni a csatlakoztatott felhőtárhelyet (a véletlen törlések megelőzése érdekében), engedélyezze a Beállítások → Fájlkezelő → Online fájlok szerkesztése → Ki lehetőséget az összes romboló művelet elrejtéséhez a felhasználói felületről.
 
@@ -221,16 +221,16 @@ Ha inkább csak olvashatóként szeretné kezelni a csatlakoztatott felhőtárhe
 
 Koppintson a fájl neve melletti **"..."** ikonra a műveletek menüjének megjelenítéséhez:
 
-- **Következőként lejátszik** — a fájlt a lejátszósor tetejére illeszti.
-- **Később lejátszik** — a fájlt a lejátszósor aljára fűzi.
-- **Hozzáadás a zenetárhoz** — a fájlt beépíti a zenetárba, előadó, album, műfaj vagy szerző szerint rendezve.
-- **Hozzáadás lejátszási listához** — a fájlt hozzáadja egy meglévő lejátszási listához vagy újat hoz létre.
-- **Audio címkék szerkesztése** — megnyitja a beépített tagszerkesztőt a metaadatok módosításához.
+- **Következő lejátszása** — a fájlt a lejátszósor tetejére illeszti.
+- **Lejátszás később** — a fájlt a lejátszósor aljára fűzi.
+- **Hozzáadás a könyvtárhoz** — a fájlt beépíti a zenetárba, előadó, album, műfaj vagy szerző szerint rendezve.
+- **Hozzáadás a lejátszási listához** — a fájlt hozzáadja egy meglévő lejátszási listához vagy újat hoz létre.
+- **Audiocímkék szerkesztése** — megnyitja a beépített tagszerkesztőt a metaadatok módosításához.
 - **Hozzáadás a kedvencekhez** — a fájlt hozzáadja a kedvencek listájához a gyors hozzáférés érdekében.
 - **Letöltés** — letölti a fájlt vagy mappát az eszközére offline használatra.
 - **Átnevezés** — a fájl átnevezése közvetlenül a távoli tárhelyen.
 - **Áthelyezés** — a fájl áthelyezése a felhőtárhelyen belül más mappába.
-- **Megnyitás más alkalmazásban** — a fájl exportálása egy másik kompatibilis alkalmazásba.
+- **Megnyitás itt:** — a fájl exportálása egy másik kompatibilis alkalmazásba.
 - **Törlés** — a fájl végleges eltávolítása a felhőtárhelyéről. **Ez a művelet nem vonható vissza.**
 
 {{< cards cols="1">}}
@@ -244,16 +244,16 @@ Ha a műveletek listája meghaladja a rendelkezésre álló képernyőterületet
 A felhőtárhelyen lévő minden mappához számos művelet érhető el a mappa neve melletti **"..."** ikonra koppintva.
 
 - **Összes lejátszása** — a kiválasztott mappa összes elemével helyettesíti az aktuális lejátszósorát.
-- **Következőként lejátszik** — hozzáadja az egész mappát a lejátszósor tetejéhez.
-- **Később lejátszik** — a mappa tartalmát hozzáfűzi a lejátszósor aljához.
-- **Hozzáadás a zenetárhoz** — beépíti a mappa tartalmát a zenetárba.
-- **Hozzáadás lejátszási listához** — hozzáadja az egész mappát egy lejátszási listához.
+- **Következő lejátszása** — hozzáadja az egész mappát a lejátszósor tetejéhez.
+- **Lejátszás később** — a mappa tartalmát hozzáfűzi a lejátszósor aljához.
+- **Hozzáadás a könyvtárhoz** — beépíti a mappa tartalmát a zenetárba.
+- **Hozzáadás a lejátszási listához** — hozzáadja az egész mappát egy lejátszási listához.
 - **Hozzáadás a kedvencekhez** — a mappát hozzáadja a kedvencekhez a gyors hozzáférés érdekében.
 - **Offline mód engedélyezése** — az egyszerű letöltésen túl folyamatosan figyeli a mappát új fájlok megjelenése esetén és automatikusan letölti azokat.
 - **Letöltés** — letölti a mappa összes tartalmát az eszközére offline hozzáféréshez.
 - **Átnevezés** — a mappa átnevezése közvetlenül a távoli tárhelyen.
 - **Áthelyezés** — a mappa áthelyezése a felhőtárhelyen belül más helyre.
-- **Archívum (ZIP)** — a mappa tartalmát egyetlen ZIP fájlba csomagolja (Prémium funkció).
+- **Hozzáadás az archívumhoz** — a mappa tartalmát egyetlen ZIP fájlba csomagolja (Prémium funkció).
 - **Törlés** — a mappa és tartalmának végleges eltávolítása a felhőtárhelyéről. **Ez a művelet nem vonható vissza.**
 
 ## Gyors hozzáférés

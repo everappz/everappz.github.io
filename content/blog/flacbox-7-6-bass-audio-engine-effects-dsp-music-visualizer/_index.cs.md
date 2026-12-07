@@ -47,10 +47,10 @@ U vašich **místních souborů Flacbox předem prohledá vaši knihovnu**, tak�
 
 Čtyři předvolby pokrývají běžné situace:
 
-- **Slabé** — jemné vyrovnávání (cíl −20 LUFS, až +6 dB zesílení).
-- **Standardní** — výchozí, hlasitost ve stylu streamování (cíl −16 LUFS, až +12 dB zesílení tichých skladeb).
-- **Silné** — agresivní vyrovnávání pro velmi smíšené knihovny (cíl −14 LUFS, až +18 dB).
-- **Noční** — tišší a konzistentní pro večerní poslech při nízké hlasitosti (cíl −23 LUFS).
+- **Light** — jemné vyrovnávání (cíl −20 LUFS, až +6 dB zesílení).
+- **Standard** — výchozí, hlasitost ve stylu streamování (cíl −16 LUFS, až +12 dB zesílení tichých skladeb).
+- **Strong** — agresivní vyrovnávání pro velmi smíšené knihovny (cíl −14 LUFS, až +18 dB).
+- **Night** — tišší a konzistentní pro večerní poslech při nízké hlasitosti (cíl −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Nová sada zvukových efektů
 
@@ -63,9 +63,9 @@ Flacbox 7.6 přidává sadu **jedenácti zvukových efektů v reálném čase**,
 - **Flanger** — houpavé „whoosh“ jako proudové letadlo, vytvořené modulovaným krátkým zpožděním.
 - **Phaser** — plynulý, vířivý pohyb napříč frekvenčním spektrem.
 - **Auto-wah** — filtrové přejíždění řízené obálkou, které reaguje na dynamiku hudby.
-- **Zkreslení** — od jemného tepla a drsnosti až po plný lo-fi charakter.
-- **Kompresor** — vyrovnává hlasité a tiché pasáže pro kontrolovanější, výraznější zvuk.
-- **Stereo rotace** — pohybuje zvukem po stereo poli pro prostorný, pohyblivý obraz.
+- **Distortion** (zkreslení) — od jemného tepla a drsnosti až po plný lo-fi charakter.
+- **Compressor** (kompresor) — vyrovnává hlasité a tiché pasáže pro kontrolovanější, výraznější zvuk.
+- **Stereo rotation** (stereo rotace) — pohybuje zvukem po stereo poli pro prostorný, pohyblivý obraz.
 - **Crossfeed** — přimíchává trochu každého kanálu do druhého, takže tvrdě vypanované nahrávky zní **na sluchátkách přirozeněji**, blíže tomu, jak slyšíte skutečné reproduktory v místnosti.
 
 Upravte jakýkoli ovladač a Flacbox si vaše nastavení zapamatuje, takže se váš zvuk vrátí přesně tak, jak jste jej opustili.
@@ -77,19 +77,19 @@ Pro posluchače, kteří chtějí jít hlouběji, Flacbox 7.6 představuje **DSP
 Těch 14 DSP filtrů v reálném čase je:
 
 1. **Gain** — úprava úrovně pro řetězec.
-2. **Dolní propust** — ořezává výšky nad zvolenou frekvencí.
-3. **Horní propust** — ořezává basy pod zvolenou frekvencí.
-4. **Pásmová propust** — ponechá pásmo a odstraní zbytek.
-5. **Pásmová zádrž** — chirurgicky odstraní úzkou problematickou frekvenci.
+2. **Low-pass filter** (dolní propust) — ořezává výšky nad zvolenou frekvencí.
+3. **High-pass filter** (horní propust) — ořezává basy pod zvolenou frekvencí.
+4. **Band-pass filter** (pásmová propust) — ponechá pásmo a odstraní zbytek.
+5. **Notch filter** (pásmová zádrž) — chirurgicky odstraní úzkou problematickou frekvenci.
 6. **Peaking EQ** — zesílí nebo utlumí zvonovité pásmo.
 7. **Low-shelf EQ** — tvaruje vše pod frekvencí (ovládání basů).
 8. **High-shelf EQ** — tvaruje vše nad frekvencí (ovládání výšek).
-9. **Soft-clip saturace** — jemné, muzikální teplo a hlasitost.
+9. **Soft-clip saturation** (saturace) — jemné, muzikální teplo a hlasitost.
 10. **Bit crusher** — záměrný lo-fi, retro digitální charakter.
 11. **Tremolo** — rytmická modulace hlasitosti.
 12. **Delay** — echo na úrovni DSP, které umístíte kamkoli v řetězci.
-13. **Ring modulátor** — kovové, zvonovité, experimentální textury.
-14. **Stereo šířka** — zúží nebo rozšíří stereo obraz.
+13. **Ring modulator** — kovové, zvonovité, experimentální textury.
+14. **Stereo width** (stereo šířka) — zúží nebo rozšíří stereo obraz.
 
 Spolu s [10pásmovým ekvalizérem](#refreshed-design) a [sadou efektů](#new-audio-effects-suite) mění DSP procesor Flacbox ve skutečnou **mobilní zvukovou pracovní stanici** pro vaši bezztrátovou knihovnu.
 
@@ -152,7 +152,7 @@ Flacbox zůstává hi-res a bezztrátovým přehrávačem, který zvládá **FLA
 {{% /ls-details %}}
 
 {{% ls-details title="Jak funguje automatické vyrovnávání hlasitosti ve Flacboxu?" closed="true" %}}
-Flacbox 7.6 používá **měření hlasitosti EBU R128** (standard ITU-R BS.1770) k udržení skladeb z různých alb na konzistentní vnímané hlasitosti, takže nemusíte mezi skladbami upravovat hlasitost. U **místních souborů se vaše knihovna předem prohledá**, takže se přehrávání spustí již vyrovnané — nedochází k prodlevě, kdy aplikace měří hlasitost po spuštění skladby. K dispozici jsou čtyři předvolby — **Slabé** (−20 LUFS), **Standardní** (−16 LUFS), **Silné** (−14 LUFS) a **Noční** (−23 LUFS) — a funguje napříč smíšenými knihovnami, kompilacemi a náhodnými výběry.
+Flacbox 7.6 používá **měření hlasitosti EBU R128** (standard ITU-R BS.1770) k udržení skladeb z různých alb na konzistentní vnímané hlasitosti, takže nemusíte mezi skladbami upravovat hlasitost. U **místních souborů se vaše knihovna předem prohledá**, takže se přehrávání spustí již vyrovnané — nedochází k prodlevě, kdy aplikace měří hlasitost po spuštění skladby. K dispozici jsou čtyři předvolby — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) a **Night** (−23 LUFS) — a funguje napříč smíšenými knihovnami, kompilacemi a náhodnými výběry.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaké zvukové efekty jsou ve Flacboxu 7.6?" closed="true" %}}

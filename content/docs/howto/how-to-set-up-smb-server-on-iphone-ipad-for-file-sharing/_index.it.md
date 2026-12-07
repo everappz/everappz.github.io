@@ -35,7 +35,7 @@ Vai su **Impostazioni**, poi **Condivisione**, poi **Connessioni**, e attiva **C
 
 ### Passo 3: avvia la condivisione e annota l'indirizzo
 
-Torna alla scheda **Condivisione** e tocca **Avvia**. La sezione **Come collegarsi** mostra ora l'indirizzo SMB. Ha questo aspetto:
+Torna alla scheda **Condivisione** e tocca **START**. La sezione **Come connettersi** mostra ora l'indirizzo SMB. Ha questo aspetto:
 
 ```
 smb://192.168.1.20:4455/Share

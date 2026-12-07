@@ -37,7 +37,7 @@ Idite na **Postavke**, zatim **Dijeljenje**, pa **Veze**. Provjerite je li **TV 
 
 ### Korak 3: Pokrenite dijeljenje
 
-Natrag na kartici **Dijeljenje** dodirnite veliki gumb **Start**. Vaš je uređaj sada medijski poslužitelj na vašoj Wi-Fi mreži. Drugim se uređajima prikazuje pod svojim prijaznim imenom, onim koje je u aplikaciji prikazano kao naziv vašeg uređaja (nešto poput „Speedy-Hare” dok ga ne promijenite).
+Natrag na kartici **Dijeljenje** dodirnite veliki gumb **Pokreni**. Vaš je uređaj sada medijski poslužitelj na vašoj Wi-Fi mreži. Drugim se uređajima prikazuje pod svojim prijaznim imenom, onim koje je u aplikaciji prikazano kao naziv vašeg uređaja (nešto poput „Speedy-Hare” dok ga ne promijenite).
 
 DLNA strujanje uvijek je otvoreno, pa na TV-u nema lozinke za unijeti. Dok gledate, držite Everdisk otvorenim na zaslonu jer iOS pauzira aplikacije koje se u potpunosti gurnu u pozadinu.
 
@@ -122,7 +122,7 @@ DLNA predaje datoteku TV-u kakva jest, a TV je mora moći dekodirati. Ako se isj
 
 - Dok strujite, držite Everdisk otvorenim. Ako zaključate telefon na duže vrijeme, iOS može pauzirati aplikaciju i reprodukcija se zaustavlja.
 - Priključite telefon na napajanje za duge filmske sesije.
-- Za najbrže strujanje držite **Format** i **Kvaliteta** na **Original** u Postavkama i smanjite ih samo ako se određeni TV muči s datotekom.
+- Za najbrže strujanje držite **Format** i **Kvaliteta** na **Izvorno** u Postavkama i smanjite ih samo ako se određeni TV muči s datotekom.
 - DLNA služi samo za strujanje. Nitko na strani TV-a ne može mijenjati ni brisati vaše datoteke. Za dvosmjerni prijenos datoteka umjesto toga koristite poslužitelj [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) ili [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/).
 
 ## Često postavljana pitanja

@@ -44,7 +44,7 @@ Om dina ljudböcker lagras i en molntjänst som iCloud Drive, Google Drive eller
 
 Med Evermusic igång är det dags att börja lyssna på dina ljudböcker:
 
-1. Tryck på fliken "Musikbibliotek" eller "Lokala filer" i Evermusic.
+1. Tryck på fliken "Bibliotek" eller "Lokala filer" i Evermusic.
 2. Navigera till mappen eller platsen där dina ljudböcker lagras.
 3. Bläddra genom dina ljudboksfiler och välj den du vill börja lyssna på.
 
@@ -58,7 +58,7 @@ Evermusic erbjuder intuitiva uppspelningskontroller för dina ljudböcker:
 
 **Hoppa framåt/bakåt:** Använd hoppknapparna för att flytta framåt eller bakåt i ljudboken.
 
-**Hoppa-tid-knappar:** Du kan också aktivera hoppa-tid-knappar genom att gå till Inställningar > Ljudspelare > Personalisering > Knappar på huvudskärmen > Hoppa tid. Konfigurera hoppa-tid-intervallet i Inställningar > Ljudspelare > Personalisering > Hoppa-tid-knappar > Tidsintervall. För att aktivera hoppa-tid-knappen på låsskärmen, gå till Inställningar > Ljudspelare > Personalisering > Knappar på låsskärmen > Hoppa tid.
+**Hoppa-tid-knappar:** Du kan också aktivera hoppa-tid-knappar genom att gå till Inställningar > Ljudspelare > Personalisering > Åtgärder på huvudskärmen > Hoppa bakåt / Hoppa framåt. Konfigurera hoppa-tid-intervallet i Inställningar > Ljudspelare > Personalisering > Hoppa bakåt / Hoppa framåt > Tidsintervall. För att aktivera hoppa-tid-knappen på låsskärmen, gå till Inställningar > Ljudspelare > Personalisering > Uppspelningskontroller på låsskärmen > Hoppa bakåt / Hoppa framåt.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="skärm för uppspelningshastighet" caption="Justera uppspelningshastighet i Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic låter dig styra uppspelningshastigheten så att du kan lyssna i din f
 
 ## Steg 6: Anpassa uppspelningskontroller
 
-Evermusic låter dig anpassa uppspelningskontroller i applikationsinställningarna. Inställningar > Ljudspelare > Personalisering > Knappar på huvudskärmen och Inställningar > Ljudspelare > Personalisering > Knappar på låsskärmen
+Evermusic låter dig anpassa uppspelningskontroller i applikationsinställningarna. Inställningar > Ljudspelare > Personalisering > Åtgärder på huvudskärmen och Inställningar > Ljudspelare > Personalisering > Uppspelningskontroller på låsskärmen
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="skärm för personalisering av ljudspelare" caption="Anpassa knappar för uppspelningskontroll" width="400" >}}
 
@@ -87,32 +87,32 @@ Så här skapar du ljudbokmärken i Evermusic:
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="skärm för ljudbokmärken" caption="Hantera och visa ljudbokmärken" width="400" >}}
 
-4. På följande skärm kan du tilldela en titel till ditt bokmärke och välja den specifika tiden i ljudspåret där du vill placera bokmärket. När du har fyllt i detaljerna, tryck på "Färdig" för att spara ditt bokmärke.
+4. På följande skärm kan du tilldela en titel till ditt bokmärke och välja den specifika tiden i ljudspåret där du vill placera bokmärket. När du har fyllt i detaljerna, tryck på "Klar" för att spara ditt bokmärke.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="skärm för redigering av bokmärke" caption="Ange bokmärkets titel och position" width="400" >}}
 
-5. Om du någonsin behöver redigera eller hantera dina skapade bokmärken, tryck på knappen "Redigera" i övre högra hörnet. Härifrån kan du ta bort eller ordna om dina bokmärken efter behov. När du har gjort dina ändringar, tryck på "Färdig" för att tillämpa dem.
+5. Om du någonsin behöver redigera eller hantera dina skapade bokmärken, tryck på knappen "Redigera" i övre högra hörnet. Härifrån kan du ta bort eller ordna om dina bokmärken efter behov. När du har gjort dina ändringar, tryck på "Klar" för att tillämpa dem.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="skärm för att flytta bokmärken" caption="Redigera och ordna om bokmärken" width="400" >}}
 
 ## Steg 8: Fortsätt uppspelning
 
-Evermusic erbjuder också en bekväm funktion "Fortsätt uppspelning" som sparar dina lyssningsframsteg mellan applikationsstarter. Denna funktion låter dig enkelt fortsätta där du slutade med bara ett tryck. Innan du använder denna funktion, se till att den är aktiverad i applikationsinställningarna.
+Evermusic erbjuder också en bekväm funktion "Fortsätt uppspelningen" som sparar dina lyssningsframsteg mellan applikationsstarter. Denna funktion låter dig enkelt fortsätta där du slutade med bara ett tryck. Innan du använder denna funktion, se till att den är aktiverad i applikationsinställningarna.
 
 Så här gör du:
 
 1. Öppna Evermusic och navigera till inställningarna genom att gå till "Ljudspelare" > "Allmänt".
-2. Leta efter alternativen "Spara uppspelningsposition" och "Spara ljudspelarens tillstånd".
+2. Leta efter alternativen "Spara uppspelningsposition" och "Spara uppspelningskö".
 
 **Spara uppspelningsposition:** Detta alternativ sparar uppspelningsframstegen för enskilda filer och visar dessa framsteg på huvudskärmen.
 
-**Spara ljudspelarens tillstånd:** Detta alternativ sparar och återställer spelarens tillstånd för mappar, spellistor, album, artister, genrer och kompositörer.
+**Spara uppspelningskö:** Detta alternativ sparar din uppspelningskö innan du stänger applikationen, så att du senare kan återställa den senast sparade kön genom att trycka på uppspelningsknappen.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="skärm för ljudspelarinställningar" caption="Inställningar för fortsätt uppspelning" width="400" >}}
 
-När du har aktiverat båda dessa funktioner, öppna valfri mapp i Evermusic. Du kommer att märka en "Fortsätt uppspelning"-knapp högst upp på skärmen, tillsammans med den senast sparade uppspelningspositionen för låten.
+När du har aktiverat båda dessa funktioner, öppna valfri mapp i Evermusic. Du kommer att märka knappen "Fortsätt uppspelningen" högst upp på skärmen, tillsammans med den senast sparade uppspelningspositionen för låten.
 
-För att återställa ljudbokens uppspelningsframsteg, tryck helt enkelt på knappen "Fortsätt uppspelning". Om du vill återställa uppspelning för en enskild fil, tryck på den specifika filen.
+För att återställa ljudbokens uppspelningsframsteg, tryck helt enkelt på knappen "Fortsätt uppspelningen". Om du vill återställa uppspelning för en enskild fil, tryck på den specifika filen.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="skärm för uppspelningsframsteg" caption="Fortsätt uppspelning från senaste position" width="400" >}}
 
@@ -121,7 +121,7 @@ För att återställa ljudbokens uppspelningsframsteg, tryck helt enkelt på kna
 För extra bekvämlighet och organisation, överväg att skapa spellistor i Evermusic för dina ljudböcker. Du kan gruppera dina ljudböcker efter genre, författare eller serie. Så här gör du:
 
 1. Tryck på fliken "Spellistor" i Evermusic.
-2. Välj "Skapa spellista" och ge den ett namn (t.ex. "Mysterieljudböcker").
+2. Tryck på plusknappen (+), välj "Ny spellista" och ge den ett namn (t.ex. "Mysterieljudböcker").
 3. Lägg till dina önskade ljudboksfiler i spellistan.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="skärm för spellistdetaljer" caption="Ljudboksspellistor för enkel organisation" width="400" >}}
@@ -164,7 +164,7 @@ Ja. Evermusic sparar ljudbokmärken i filens metadata, så de överförs automat
 {{% /ls-details %}}
 
 {{% ls-details title="Kommer Evermusic ihåg var jag slutade lyssna?" closed="true" %}}
-Ja. Aktivera "Spara uppspelningsposition" och "Spara ljudspelarens tillstånd" i Inställningar > Ljudspelare > Allmänt. Appen sparar och återställer din exakta position mellan sessioner.
+Ja. Aktivera "Spara uppspelningsposition" och "Spara uppspelningskö" i Inställningar > Ljudspelare > Allmänt. Appen sparar och återställer din exakta position mellan sessioner.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag justera uppspelningshastigheten för ljudböcker?" closed="true" %}}

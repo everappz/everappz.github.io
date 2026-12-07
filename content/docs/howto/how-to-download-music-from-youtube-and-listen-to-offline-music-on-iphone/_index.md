@@ -117,7 +117,7 @@ Evermusic also has a playlist manager so you can group your songs according to y
 
 ### Step 6: Import Using “Local Files” in Evermusic
 
-Another case is much simpler. Just open the "Local files" tab navigate to the "Files on this iPhone" section and choose "Open files..." to open the files import dialog. You can select the downloaded file in that dialog and import it to the app. If you have several files, downloaded to your iPhone just select "Open folder..." and select "Downloads" folder. In that case, all files from the "Downloads" folder will be imported to the app.
+Another case is much simpler. Just open the "Local files" tab navigate to the "Files on this iPhone" section and choose "Open the files..." to open the files import dialog. You can select the downloaded file in that dialog and import it to the app. If you have several files, downloaded to your iPhone just select "Open a folder..." and select "Downloads" folder. In that case, all files from the "Downloads" folder will be imported to the app.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

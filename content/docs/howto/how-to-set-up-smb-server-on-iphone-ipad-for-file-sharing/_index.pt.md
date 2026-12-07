@@ -43,7 +43,7 @@ smb://192.168.1.20:4455/Share
 
 Três coisas a saber sobre esse endereço:
 
-- O número a seguir aos dois pontos é a **porta**. O Everdisk usa **4455** por predefinição.
+- O número a seguir aos dois pontos é a **porta**. O Everdisk utiliza **4455** por predefinição.
 - A partilha chama-se **Share**.
 - A primeira parte é o endereço do seu iPhone na rede Wi-Fi, por isso será diferente na sua rede.
 
@@ -61,7 +61,7 @@ Para ligar manualmente:
 2. Escreva o endereço SMB mostrado no Everdisk, por exemplo `smb://192.168.1.20:4455/Share`.
 3. Clique em **Ligar**, depois escolha **Convidado** ou introduza o seu **Login** e **Palavra-passe**.
 
-O seu iPhone abre-se numa janela do Finder. Copie ficheiros para dentro ou para fora arrastando, tal como em qualquer outra unidade (se a Edição de ficheiros estiver ativada).
+O seu iPhone abre-se numa janela do Finder. Arraste ficheiros para dentro ou para fora, tal como em qualquer outra unidade (se a Edição de ficheiros estiver ativada).
 
 ## Ligar a partir de outro iPhone ou iPad
 
@@ -75,7 +75,7 @@ No segundo dispositivo:
 4. Escolha **Convidado**, ou **Utilizador registado** e introduza o seu início de sessão.
 5. A partilha aparece em Localizações na app Ficheiros. Navegue e copie em qualquer direção.
 
-Também pode usar o próprio separador **Dispositivos** do Everdisk no segundo dispositivo, que inclui um cliente SMB. Abra o Everdisk, vá a **Dispositivos**, toque em **Nova ligação**, escolha **SMB** e introduza o endereço.
+Também pode utilizar o próprio separador **Dispositivos** do Everdisk no segundo dispositivo, que inclui um cliente SMB. Abra o Everdisk, vá a **Dispositivos**, toque em **Nova ligação**, escolha **SMB** e introduza o endereço.
 
 ## Ligar a partir do Linux
 
@@ -88,7 +88,7 @@ A partir de um terminal também pode executar `smbclient //192.168.1.20/Share -p
 
 ## Ligar a partir do Android
 
-O Android não tem um navegador SMB de sistema, por isso use um gestor de ficheiros que suporte SMB:
+O Android não tem um navegador SMB de sistema, por isso utilize um gestor de ficheiros que suporte SMB:
 
 1. Instale uma app como o **CX File Explorer**, o **Solid Explorer** ou o **X-plore File Manager**.
 2. Adicione uma nova ligação **SMB** ou **LAN**.
@@ -97,12 +97,12 @@ O Android não tem um navegador SMB de sistema, por isso use um gestor de fichei
 
 ## Ligar a partir do Windows
 
-O Windows consegue ler partilhas SMB, com uma ressalva que vale a pena conhecer à partida. O Explorador de Ficheiros integrado só comunica com SMB na porta padrão e não permite escrever uma porta personalizada no caminho, e o Everdisk usa a porta 4455. Por isso, a via simples **Mapear unidade de rede** muitas vezes não a alcança.
+O Windows consegue ler partilhas SMB, com uma ressalva que vale a pena conhecer à partida. O Explorador de Ficheiros integrado só comunica com SMB na porta padrão e não permite escrever uma porta personalizada no caminho, e o Everdisk utiliza a porta 4455. Por isso, a via simples **Mapear unidade de rede** muitas vezes não a alcança.
 
 Tem duas boas opções no Windows:
 
-- Use um gestor de ficheiros ou cliente SMB que permita definir uma porta personalizada, e aponte-o para o endereço do seu iPhone com a porta **4455** e o nome da partilha **Share**.
-- Ou ligue-se a partir do Windows usando antes um dos outros servidores do Everdisk. A [configuração de WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) e a [configuração de FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/) funcionam ambas bem a partir do Explorador de Ficheiros do Windows, e a ligação de navegador funciona em qualquer navegador.
+- Utilize um gestor de ficheiros ou cliente SMB que permita definir uma porta personalizada, e aponte-o para o endereço do seu iPhone com a porta **4455** e o nome da partilha **Share**.
+- Ou ligue-se a partir do Windows utilizando antes um dos outros servidores do Everdisk. A [configuração de WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) e a [configuração de FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/) funcionam ambas bem a partir do Explorador de Ficheiros do Windows, e a ligação de navegador funciona em qualquer navegador.
 
 Se mesmo assim quiser tentar o Mapear unidade de rede: abra o **Explorador de Ficheiros**, clique com o botão direito em **Este PC**, escolha **Mapear unidade de rede** e introduza o anfitrião e o nome da partilha mostrados no Everdisk. Se não conseguir ligar, é a limitação de porta acima, por isso mude para WebDAV ou FTP.
 
@@ -120,39 +120,39 @@ Cada transferência SMB fica então protegida com **encriptação SMB3 (AES)**. 
 
 O interruptor **Edição de ficheiros** em Definições, Partilha, Acesso controla isto para cada servidor, incluindo o SMB. Ative-o e os dispositivos ligados podem enviar, mudar o nome e eliminar. Desative-o e só podem navegar e copiar ficheiros para fora do seu telemóvel. Escolha só de leitura quando estiver a entregar ficheiros a alguém a quem não quer que altere nada.
 
-## Formas reais de as pessoas usarem isto
+## Formas reais de as pessoas utilizarem isto
 
-- **Mover uma pasta grande para o seu iPhone a partir de um Mac** arrastando-a para a janela do Finder, mais rápido do que um envio pela web.
+- **Mover uma pasta grande para o seu iPhone a partir de um Mac**: basta arrastá-la para a janela do Finder, mais rápido do que um envio pela web.
 - **Retirar um dia de fotografias e vídeos do seu telemóvel** para um portátil sem iTunes nem cabo.
 - **Enviar ficheiros entre dois iPhones** através da app Ficheiros, sem uma terceira app em nenhum dos lados.
-- **Trabalhar num ficheiro no lugar**, abrindo um documento diretamente do telemóvel numa app no seu Mac e voltando a guardá-lo.
+- **Trabalhar num ficheiro no lugar**: abra um documento diretamente do telemóvel numa app no seu Mac e volte a guardá-lo.
 
 ## Algumas dicas
 
 - Mantenha o Everdisk aberto enquanto um dispositivo estiver ligado. Bloquear o telemóvel durante muito tempo pode suspender a app e cortar a ligação.
 - Se um Mac não conseguir ver o telemóvel na barra lateral do Finder, ligue manualmente com Ligar ao servidor e o endereço smb completo.
-- Para a melhor velocidade em transferências grandes, mantenha a qualidade de fotos e vídeos em Original nas Definições.
+- Para a melhor velocidade em transferências grandes, mantenha a qualidade de fotografias e vídeos em Original nas Definições.
 - Numa rede não fiável, ative Exigir encriptação SMB e desative os outros servidores enquanto trabalha.
 
 ## Perguntas frequentes
 
 {{% ls-details title="Qual é o endereço e a porta SMB do meu iPhone?" closed="true" %}}
-Depois de iniciar a partilha, o Everdisk mostra o endereço no ecrã de Partilha. Tem o aspeto smb://192.168.1.20:4455/Share. O 4455 é a porta que o Everdisk usa para SMB, e Share é o nome da pasta partilhada. A primeira parte é o endereço do seu iPhone na rede Wi-Fi, por isso o seu será diferente.
+Depois de iniciar a partilha, o Everdisk mostra o endereço no ecrã de Partilha. Tem o aspeto smb://192.168.1.20:4455/Share. O 4455 é a porta que o Everdisk utiliza para SMB, e Share é o nome da pasta partilhada. A primeira parte é o endereço do seu iPhone na rede Wi-Fi, por isso o seu será diferente.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso ligar-me à partilha SMB do meu iPhone a partir do Windows?" closed="true" %}}
-O Explorador de Ficheiros do Windows só se liga a SMB na porta padrão e não aceita uma porta personalizada no caminho, enquanto o Everdisk usa a porta 4455. Por isso, a via simples Mapear unidade de rede muitas vezes não a alcança. Use um gestor de ficheiros que permita definir uma porta personalizada, ou ligue-se a partir do Windows com WebDAV, FTP ou a ligação de navegador. Todos esses funcionam a partir do Windows sem problemas de porta.
+O Explorador de Ficheiros do Windows só se liga a SMB na porta padrão e não aceita uma porta personalizada no caminho, enquanto o Everdisk utiliza a porta 4455. Por isso, a via simples Mapear unidade de rede muitas vezes não a alcança. Utilize um gestor de ficheiros que permita definir uma porta personalizada, ou ligue-se a partir do Windows com WebDAV, FTP ou a ligação de navegador. Todos esses funcionam a partir do Windows sem problemas de porta.
 {{% /ls-details %}}
 
 {{% ls-details title="Como partilho ficheiros entre dois iPhones com SMB?" closed="true" %}}
-Inicie o servidor SMB no primeiro iPhone no Everdisk. No segundo iPhone, abra a app Ficheiros, toque no botão mais, escolha Ligar ao servidor e introduza o endereço smb mostrado no Everdisk (por exemplo smb://192.168.1.20:4455/Share). Ligue-se como Convidado ou com o seu início de sessão, e a partilha aparece na app Ficheiros. Também pode usar o próprio separador Dispositivos do Everdisk no segundo telemóvel.
+Inicie o servidor SMB no primeiro iPhone no Everdisk. No segundo iPhone, abra a app Ficheiros, toque no botão mais, escolha Ligar ao servidor e introduza o endereço smb mostrado no Everdisk (por exemplo smb://192.168.1.20:4455/Share). Ligue-se como Convidado ou com o seu início de sessão, e a partilha aparece na app Ficheiros. Também pode utilizar o próprio separador Dispositivos do Everdisk no segundo telemóvel.
 {{% /ls-details %}}
 
 {{% ls-details title="O meu iPhone aparece automaticamente na barra lateral do Finder do Mac?" closed="true" %}}
 Normalmente sim. O Everdisk anuncia a partilha SMB na sua rede Wi-Fi, por isso o seu iPhone aparece muitas vezes em Localizações ou Rede na barra lateral do Finder. Clique nele e escolha Ligar como, depois Convidado ou o seu início de sessão. Se não aparecer, ligue manualmente com Ir, Ligar ao servidor e o endereço smb completo.
 {{% /ls-details %}}
 
-{{% ls-details title="Preciso de uma palavra-passe para usar SMB?" closed="true" %}}
+{{% ls-details title="Preciso de uma palavra-passe para utilizar SMB?" closed="true" %}}
 Não, o início de sessão é opcional. Deixe o Login e a Palavra-passe vazios em Definições, Partilha, Acesso para permitir acesso de convidado. Defina-os se quiser que as ligações iniciem sessão. Um login e uma palavra-passe só são obrigatórios se ativar Exigir encriptação SMB, porque as ligações encriptadas não podem ser anónimas.
 {{% /ls-details %}}
 
@@ -168,8 +168,8 @@ Só se o permitir. O interruptor Edição de ficheiros em Definições, Partilha
 O seu iPhone é o servidor, e o iOS suspende as apps que ficam demasiado tempo em segundo plano. Mantenha o Everdisk aberto no ecrã enquanto um dispositivo estiver ligado, e ligue o telemóvel à corrente durante transferências longas. Certifique-se também de que ambos os dispositivos se mantiveram na mesma rede Wi-Fi.
 {{% /ls-details %}}
 
-{{% ls-details title="SMB, WebDAV ou FTP, qual devo usar?" closed="true" %}}
-Use SMB quando quiser que o telemóvel se comporte como uma verdadeira unidade de rede num Mac, noutro iPhone, no Linux ou num NAS, e quando quiser encriptação. Use WebDAV quando quiser uma unidade de rede que também funcione bem a partir do Windows. Use FTP para a maior compatibilidade com dispositivos e apps mais antigos. O Everdisk pode executá-los todos ao mesmo tempo, por isso não fica preso a um só.
+{{% ls-details title="SMB, WebDAV ou FTP, qual devo utilizar?" closed="true" %}}
+Utilize SMB quando quiser que o telemóvel se comporte como uma verdadeira unidade de rede num Mac, noutro iPhone, no Linux ou num NAS, e quando quiser encriptação. Utilize WebDAV quando quiser uma unidade de rede que também funcione bem a partir do Windows. Utilize FTP para a maior compatibilidade com dispositivos e apps mais antigos. O Everdisk pode executá-los todos ao mesmo tempo, por isso não fica preso a um só.
 {{% /ls-details %}}
 
 {{% ls-details title="O Everdisk é gratuito?" closed="true" %}}

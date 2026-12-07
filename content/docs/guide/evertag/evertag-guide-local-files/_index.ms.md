@@ -39,7 +39,7 @@ Pindahkan fail secara tanpa wayar seperti yang diterangkan [di sini](/docs/howto
 
 ## Baris Gilir Pemindahan
 
-Di sudut kiri atas bar navigasi, anda akan menemui butang 'Pemindahan'. Ketik untuk mengakses baris gilir pemindahan, di mana anda boleh memantau dan mengurus semua muat turun dan muat naik anda. Selain itu, anda mempunyai fleksibiliti untuk menyesuaikan kelajuan baris gilir pemindahan dan jenis rangkaian dalam tetapan aplikasi.
+Semasa pemindahan sedang berjalan, anda akan menemui butang 'Pemindahan fail' dalam bar navigasi (anda juga boleh pergi ke **Tetapan → Pengurus Fail → Tugas pemindahan fail**). Ketik untuk mengakses baris gilir pemindahan, di mana anda boleh memantau dan mengurus semua muat turun dan muat naik anda. Selain itu, anda mempunyai fleksibiliti untuk menyesuaikan kelajuan baris gilir pemindahan dan jenis rangkaian dalam tetapan aplikasi.
 
 ## Bar Alat Atas
 
@@ -51,9 +51,9 @@ Anda boleh menunjukkan atau menyembunyikan bar alat atas menggunakan gerak isyar
 
 ## Folder Khas
 
-Dalam skrin "Fail Tempatan", anda akan menemui beberapa folder khas.
+Dalam tab "Fail", anda akan menemui beberapa folder khas.
 
-## Muat Turun
+## Muat turun
 
 Semua fail yang dimuat turun dari perkhidmatan storan awan akan muncul di sini secara lalai. Anda boleh menyesuaikan tingkah laku ini dalam tetapan aplikasi.
 
@@ -63,7 +63,7 @@ Letakkan fail dalam folder ini, dan ia akan disegerakkan di semua peranti anda y
 
 ## Dua Bahagian Yang Berbeza
 
-Skrin "Fail Tempatan" disusun menjadi dua bahagian yang berbeza.
+Fail tempatan dalam tab "Fail" disusun menjadi dua bahagian yang berbeza.
 
 ## Fail dalam Aplikasi Ini
 
@@ -71,7 +71,7 @@ Menunjukkan fail dan folder yang disimpan dalam direktori Dokumen aplikasi dan i
 
 ## Fail pada iPhone/iPad/Mac Ini
 
-Menunjukkan fail yang terletak pada peranti anda tetapi dalam aplikasi yang berbeza. Anda boleh mengimportnya ke dalam aplikasi ini menggunakan pemilih fail sistem. Untuk mengaktifkan pemilih, pilih "Buka fail..." untuk memilih fail atau "Buka folder..." untuk memilih folder. Arahan terperinci tentang cara mengimport muzik tempatan yang disimpan di iPhone atau Mac anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga boleh menyambungkan folder yang terletak pada peranti anda dan mempunyai akses pantas ke kandungan folder. Gunakan item menu "Sambungkan folder" dan pilih folder yang terletak pada peranti anda. Ketik "Selesai," dan aplikasi akan mencipta pautan ke folder tersebut dengan akses baca/tulis, membolehkan anda mengurus fail terus dari aplikasi ini. Untuk memutuskan sambungan folder yang terletak pada peranti anda, ketik butang "Lebih banyak tindakan" dan pilih "Putuskan Sambungan."
+Menunjukkan fail yang terletak pada peranti anda tetapi dalam aplikasi yang berbeza. Anda boleh mengimportnya ke dalam aplikasi ini menggunakan pemilih fail sistem. Untuk mengaktifkan pemilih, pilih "Buka fail..." untuk memilih fail atau "Buka folder..." untuk memilih folder. Arahan terperinci tentang cara mengimport muzik tempatan yang disimpan di iPhone atau Mac anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga boleh menyambungkan folder yang terletak pada peranti anda dan mempunyai akses pantas ke kandungan folder. Gunakan item menu "Sambung folder" dan pilih folder yang terletak pada peranti anda. Ketik "Selesai," dan aplikasi akan mencipta pautan ke folder tersebut dengan akses baca/tulis, membolehkan anda mengurus fail terus dari aplikasi ini. Untuk memutuskan sambungan folder yang terletak pada peranti anda, ketik butang "Lebih banyak tindakan" dan pilih "Putuskan sambungan folder."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Fail Dari Peranti Saya" image="/docs/guide/evertag/img/open-files.webp" >}}

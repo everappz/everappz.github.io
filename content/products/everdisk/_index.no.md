@@ -151,7 +151,7 @@ Gjør iPhone eller iPad om til en trådløs disk som deler filer med <strong>hvi
   {{< ls-design-feature-card 
     icon="folder"
     image="/products/everdisk/screenshots/file_manager.png"  
-    title="Filbehandler" 
+    title="Filbehandling" 
     method="Fill"
     options="1030x400 q82 webp Center"
     subtitle="Styr alt på enheten din: bla i liste eller rutenett, opprett mapper, gi nytt navn, flytt, kopier, zip og pakk ut, og slett." 
@@ -400,7 +400,7 @@ Lyd spilles av fra dine lokale filer, tilkoblede mapper, musikkbiblioteket ditt 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg se videoer i appen?" closed="true" %}}
-Ja. Trykk på en video for å spille den av i fullskjerm. Everdisk bruker den innebygde systemvideospilleren, så du får de kjente kontrollene, inkludert AirPlay, Picture in Picture og avspillingshastighet.<br><br>
+Ja. Trykk på en video for å spille den av i fullskjerm. Everdisk bruker den innebygde systemvideospilleren, så du får de kjente kontrollene, inkludert AirPlay, Bilde-i-bilde og avspillingshastighet.<br><br>
 
 Videoer spilles av fra dine lokale filer og tilkoblede mapper, eller streames rett fra en enhet du kobler til i Enheter-fanen, så du slipper å laste ned hele filen først.
 {{% /ls-details %}}

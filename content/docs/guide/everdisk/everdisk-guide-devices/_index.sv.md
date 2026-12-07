@@ -27,7 +27,7 @@ Tryck på **Ny anslutning** och välj den typ av server du vill nå:
 - **WebDAV** - anslut till filservrar, nätverkslagringsenheter och molndiskar som stöder WebDAV. Läs och skriv när servern tillåter det.
 - **FTP** - vanligt på routrar, nätverkslagringsenheter och webbhotell. Standardporten är 21 (990 för säker FTPS); du kan ange en anpassad port i adressen, till exempel `ftp://host:2121`. Lämna inloggning och lösenord tomma för anonym åtkomst.
 - **SFTP** - anslut säkert via SSH. Standardporten är 22; använd en anpassad port i adressen vid behov, till exempel `sftp://host:2222`.
-- **SMB** - anslut till Mac-datorer, Windows-PC, Linux-servrar och nätverkslagring (NAS) som delar mappar via **SMB / CIFS**. Ange en adress som `smb://server-address/share-name/` (exempel: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB lägger till två valfria fält: ett **Arbetsgrupp**-namn och en **Protokollversion** som du kan lämna på **Automatisk** eller tvinga till **SMB1** eller **SMB2**. Om filer eller mappar med specialtecken inte går att öppna, prova att byta version till **SMB1**.
+- **SMB** - anslut till Mac-datorer, Windows-PC, Linux-servrar och nätverkslagring (NAS) som delar mappar via **SMB / CIFS**. Ange en adress som `smb://server-address/share-name/` (exempel: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB lägger till två valfria fält: ett **Arbetsgrupp**-namn och en **Protokollversion** som du kan lämna på **Automatisk version** eller tvinga till **SMB1** eller **SMB2**. Om filer eller mappar med specialtecken inte går att öppna, prova att byta version till **SMB1**.
 
 > Everdisk ansluter endast till dessa protokoll för lokala nätverk och direkt adresserade anslutningar. Appen loggar inte in på molnkonton som Google Drive eller Dropbox. En molndisk går bara att nå om den tjänsten erbjuder en **WebDAV**-adress du kan skriva in.
 
@@ -58,7 +58,7 @@ På servrar som tillåter skrivning - **WebDAV, FTP, SFTP och SMB** - kan du äv
 
 - **Ny mapp**
 - **Ladda upp filer** från din enhet
-- **Byt namn**, **Flytta** och **Ta bort** (ett objekt eller flera samtidigt)
+- **Byt namn**, **Flytta** och **Radera** (ett objekt eller flera samtidigt)
 
 **DLNA**-servrar är skrivskyddade, så dessa åtgärder är inte tillgängliga där.
 

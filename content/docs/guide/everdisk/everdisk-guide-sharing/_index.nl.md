@@ -14,7 +14,7 @@ Het tabblad **Delen** is het hart van Everdisk. Hier maak je van je iPhone of iP
 
 Midden op het Delen-scherm staat een grote ronde knop.
 
-- Tik op **Start** om al je ingeschakelde servers in één keer online te brengen. De knop toont **Starten...** en daarna **Stop** zodra het delen actief is.
+- Tik op **Start** om al je ingeschakelde servers in één keer online te brengen. De knop toont **Starten…** en daarna **Stop** zodra het delen actief is.
 - Tik op **Stop** om alles weer offline te halen. Verbonden apparaten worden losgekoppeld.
 
 Zolang delen actief is, zijn de door jou gekozen bestanden, foto's en muziek beschikbaar voor elk apparaat op hetzelfde netwerk dat verbinding maakt via een van de vijf onderstaande methoden.
@@ -23,13 +23,13 @@ Zolang delen actief is, zijn de door jou gekozen bestanden, foto's en muziek bes
 
 ## Kies wat je deelt
 
-Tik voordat je begint op de kop **Wat je deelt** om drie groepen te openen. Je kunt elke combinatie ervan delen, en je moet minstens één ding kiezen voordat delen kan starten.
+Tik voordat je begint op de kop **Wat te delen** om drie groepen te openen. Je kunt elke combinatie ervan delen, en je moet minstens één ding kiezen voordat delen kan starten.
 
 **Bestanden en mappen**
 
 - De eigen map **Documenten** van je app wordt standaard gedeeld. Je kunt het delen ervan stoppen als je dat liever hebt.
 - Tik op **Map toevoegen** om een map ergens vanaf je apparaat te delen, of op **Bestand toevoegen** om losse bestanden te delen.
-- Elk gedeeld item heeft een knop **Info** en een knop **Delen stoppen**.
+- Elk gedeeld item heeft een knop **Info** en een knop **Stop delen**.
 
 **Foto's en video's**
 
@@ -58,7 +58,7 @@ Voor stapsgewijze verbindingsinstructies per type, zie [Je apparaten verbinden](
 
 ## Hoe verbinden en verbindingsadressen
 
-Nadat je op Start hebt getikt, toont het onderdeel **Hoe verbinden** een kaart voor elke actieve server met het exacte **adres** dat je op het andere apparaat intikt. Elk adres is eenvoudig te kopiëren - tik erop om te kopiëren, gebruik de knop **Delen** om het te versturen, of tik op de knop **info (ⓘ)** voor gedetailleerde instructies per protocol.
+Nadat je op Start hebt getikt, toont het onderdeel **Hoe verbinden** een kaart voor elke actieve server met het exacte **adres** dat je op het andere apparaat intikt. Elk adres is eenvoudig te kopiëren - tik erop om te kopiëren, gebruik de knop **Deel** om het te versturen, of tik op de knop **info (ⓘ)** voor gedetailleerde instructies per protocol.
 
 - De DLNA-kaart toont een apparaatbeschrijvingsadres dat eindigt op `/device-desc.xml` voor spelers die daarom vragen.
 - Wanneer je apparaat met een kabel op een Mac is aangesloten, verschijnt er een extra adres met een badge **Kabelverbinding** dat de `.local`-naam van je apparaat gebruikt.
@@ -67,7 +67,7 @@ Je kunt het adres ook als **QR-code** openen, zodat de camera van een ander appa
 
 ## Wie is verbonden
 
-Het onderdeel **Wie is verbonden** toont in realtime de apparaten die op dat moment met je verbonden zijn. Tik op de knop Meer acties naast een apparaat om **Dit apparaat blokkeren** als je het niet herkent. Geblokkeerde apparaten beheer je in [Toegang en privacy](/docs/guide/everdisk/everdisk-guide-access).
+Het onderdeel **Wie is verbonden** toont in realtime de apparaten die op dat moment met je verbonden zijn. Tik op de knop Meer acties naast een apparaat om **Blokkeer dit apparaat** als je het niet herkent. Geblokkeerde apparaten beheer je in [Toegang en privacy](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Je apparaatnaam en avatar
 
@@ -92,7 +92,7 @@ Voor grote overdrachten:
 - Sluit je apparaat aan op de stroom.
 - Zet **Automatisch slot** op **Nooit** in de iOS-app Instellingen terwijl je overdraagt.
 
-Je kunt **Waarschuwen voor loskoppelen** aanzetten (in Instellingen → Delen), zodat Everdisk je eraan herinnert de app opnieuw te openen voordat het systeem hem onderbreekt. Tik op de infoknop op de banner **Houd de app open** voor meer details.
+Je kunt **Melden voor het verbreken** aanzetten (in Instellingen → Delen), zodat Everdisk je eraan herinnert de app opnieuw te openen voordat het systeem hem onderbreekt. Tik op de infoknop op de banner **Houd de app open** voor meer details.
 
 ## Volgende stappen
 

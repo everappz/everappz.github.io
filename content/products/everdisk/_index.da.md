@@ -400,7 +400,7 @@ Lyd afspilles fra dine lokale filer, tilknyttede mapper, dit Musik-bibliotek og 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg se videoer i appen?" closed="true" %}}
-Ja. Tryk på en video for at afspille den i fuld skærm. Everdisk bruger den indbyggede systemvideoafspiller, så du får de velkendte knapper, herunder AirPlay, Picture in Picture og afspilningshastighed.<br><br>
+Ja. Tryk på en video for at afspille den i fuld skærm. Everdisk bruger den indbyggede systemvideoafspiller, så du får de velkendte knapper, herunder AirPlay, Billede-i-billede og afspilningshastighed.<br><br>
 
 Videoer afspilles fra dine lokale filer og tilknyttede mapper eller streames direkte fra en enhed, du forbinder til på fanen Enheder, så du ikke behøver at downloade hele filen først.
 {{% /ls-details %}}

@@ -28,18 +28,18 @@ Format audio yang paling popular disokong: mpeg, aifc, 3gp, avi, aif, latm, 3gpp
 
 ## Kawalan Main Balik
 
-Di bahagian bawah skrin pemain, anda akan menemui kawalan main balik. Ini termasuk butang seperti "Main," "Jeda," "Trek Seterusnya," dan "Trek Sebelumnya." Ada juga beberapa kawalan yang disembunyikan secara lalai seperti "30 saat Seterusnya" dan "30 saat Sebelumnya," yang boleh diaktifkan dalam tetapan apl. Untuk memajukan pantas atau memutar balik, gunakan isyarat ketuk dan tahan dengan butang Trek Seterusnya/Sebelumnya. Apabila anda ingin melompat ke bahagian tertentu trek, gunakan gelangsar main balik.
+Di bahagian bawah skrin pemain, anda akan menemui kawalan main balik. Ini termasuk butang seperti "Main," "Jeda," "Trek Seterusnya," dan "Trek Sebelumnya." Ada juga beberapa kawalan yang disembunyikan secara lalai seperti "Langkau masa ke hadapan" dan "Langkau masa ke belakang," yang boleh diaktifkan dalam tetapan apl. Untuk memajukan pantas atau memutar balik, gunakan isyarat ketuk dan tahan dengan butang Trek Seterusnya/Sebelumnya. Apabila anda ingin melompat ke bahagian tertentu trek, gunakan gelangsar main balik.
 
 ## Ulang dan Kocok
 
 Apabila anda ingin menukar mod ulang, ketukan mudah pada butang ulang akan melakukannya. Anda mempunyai beberapa pilihan:
 
-- "Ulang Semua" – untuk menggelung semua trek dalam baris gilir pemain anda.
-- "Ulang Satu" – untuk mengulang hanya trek semasa.
-- "Hentikan Ulang" – untuk menjeda main balik apabila trek semasa tamat.
-- "Tiada Ulang" – untuk membiarkan baris gilir anda bermain tanpa mengulang.
+- "Ulang: Semua" – untuk menggelung semua trek dalam baris gilir pemain anda.
+- "Ulang: Satu" – untuk mengulang hanya trek semasa.
+- "Ulang: Henti" – untuk menjeda main balik apabila trek semasa tamat.
+- "Ulang: Dinyahaktifkan" – untuk membiarkan baris gilir anda bermain tanpa mengulang.
 
-Jika anda berasa ingin sesuatu yang rawak, pilihan "Kocok" adalah pilihan anda. Ia mengocok susunan trek anda dalam baris gilir, memberikan anda pengalaman mendengar yang segar setiap kali. Anda boleh bertukar dengan mudah antara "Kocok mati" dan "Kocok hidup."
+Jika anda berasa ingin sesuatu yang rawak, pilihan "Kocok" adalah pilihan anda. Ia mengocok susunan trek anda dalam baris gilir, memberikan anda pengalaman mendengar yang segar setiap kali. Anda boleh bertukar dengan mudah antara "Rawak: Dinyahaktifkan" dan "Rawak: Diaktifkan."
 
 ## Kawalan Volum
 
@@ -66,7 +66,7 @@ Sebaliknya, jika anda lebih suka AirPlay, cari butang AirPlay di bahagian bawah 
   {{< ls-card title="" subtitle="Penyama Audio 10-Jalur" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic dilengkapi dengan penyama 10-jalur, lengkap dengan praset gaya iPod, pramplifier, dan tetapan penyama manual. Untuk mengaktifkan penyama, hanya ketuk butang "Penyama" pada bar alat bawah dan togol kawalan suis di penjuru kanan atas. Anda boleh memilih dari pelbagai praset penyama yang ditakrifkan seperti "Acoustic", "Bass Booster", "Classical", dan banyak lagi. Jika anda peminat bunyi, anda akan menghargai kemampuan untuk melaraskan setiap jalur frekuensi menggunakan gelangsar. Jangan ragu untuk membuat dan menyimpan praset penyama audio anda sendiri. Jika trek tidak cukup kuat, anda juga boleh melaraskan gandaan pramplifier. Kami mempunyai arahan lebih terperinci tentang cara menggunakan penyama [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic dilengkapi dengan penyama 10-jalur, lengkap dengan pratetap gaya iPod, prapenguat, dan tetapan penyama manual. Untuk mengaktifkan penyama, hanya ketuk butang "Penyama audio" pada bar alat bawah dan togol kawalan suis di penjuru kanan atas. Anda boleh memilih dari pelbagai pratetap penyama yang ditakrifkan seperti "Acoustic", "Bass Booster", "Classical", dan banyak lagi. Jika anda peminat bunyi, anda akan menghargai kemampuan untuk melaraskan setiap jalur frekuensi menggunakan gelangsar. Jangan ragu untuk membuat dan menyimpan pratetap penyama audio anda sendiri. Jika trek tidak cukup kuat, anda juga boleh melaraskan gandaan prapenguat. Kami mempunyai arahan lebih terperinci tentang cara menggunakan penyama [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Bar Alat Mod Pemain
 
@@ -77,7 +77,7 @@ Evermusic dilengkapi dengan penyama 10-jalur, lengkap dengan praset gaya iPod, p
 Untuk beberapa gaya skrin pemain, anda akan menemui bar alat mod pemain di bahagian atas skrin pemain, tepat di bawah bar navigasi. Bar alat yang berguna ini menempatkan tiga butang.
 
 - "Cari" – Sesuai untuk mencari trek tertentu dengan cepat dalam baris gilir pemain anda.
-- "Kawalan kelajuan main balik" – Laraskan kelajuan main balik anda dari mana-mana sahaja 0.02x hingga 3.00x. Sempurna bagi mereka yang gemar buku audio dan kuliah. Untuk kembali ke tetapan kelajuan lalai, hanya ketuk kelajuan "Normal".
+- "Kawalan kelajuan main balik" – Laraskan kelajuan main balik anda dari mana-mana sahaja 0.02x hingga 3.00x. Sempurna bagi mereka yang gemar buku audio dan kuliah. Untuk kembali ke tetapan kelajuan lalai, hanya ketuk "Kelajuan normal".
 
 ## Penanda Buku Audio
 
@@ -106,8 +106,8 @@ Untuk melihat komen trek dan lirik tertanam, serta fail LRC, ikuti langkah-langk
 1. Buka Tetapan.
 2. Pergi ke Pemain Audio.
 3. Pilih Personalisasi.
-4. Ketuk Butang pada skrin utama.
-5. Aktifkan Komen.
+4. Ketuk Tindakan pada skrin utama.
+5. Aktifkan Lirik.
 
 Kami mempunyai arahan penuh tentang cara melihat lirik [di sini](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -122,15 +122,15 @@ Setiap lagu dalam baris gilir pemain audio anda mempunyai menu dengan lebih bany
 - **Main seterusnya**: Menambah lagu ke bahagian atas baris gilir pemain.
 - **Tambah ke senarai main**: Menambah lagu ke senarai main, dengan pilihan untuk membuat senarai main baru.
 - **Tambah ke kegemaran**: Menanda lagu sebagai kegemaran untuk akses pantas.
-- **Muat Turun**: Menyimpan lagu ke fail tempatan, muncul dalam tab 'Fail Tempatan' dan bahagian 'Muzik Luar Talian'.
+- **Muat turun**: Menyimpan lagu ke fail tempatan, muncul dalam tab 'Fail Tempatan' dan bahagian 'Fail tempatan' dalam perpustakaan.
 - **Edit tag audio**: Membuka editor tag audio terbina dalam untuk membetulkan metadata yang hilang, mengubah suai lagu pada storan anda.
 - **Tunjuk dalam folder**: Mendedahkan folder di mana fail audio disimpan.
 - **Tunjuk dalam Finder**: Untuk fail yang diimport dari Mac anda, tindakan ini mendedahkan folder di mana fail audio terletak pada Mac anda.
 - **Buka dalam**: Mengeksport fail audio ke apl lain.
 - **Padam dari baris gilir**: Mengalih keluar lagu yang dipilih dari baris gilir pemain audio.
-- **Padam dari perkhidmatan awan**: Memadam lagu dari perpustakaan muzik dan storan awan (sila ambil perhatian bahawa tindakan ini tidak boleh dipulihkan).
+- **Padam dari storan awan**: Memadam lagu dari perpustakaan muzik dan storan awan (sila ambil perhatian bahawa tindakan ini tidak boleh dipulihkan).
 - **Padam dari fail tempatan**: Memadam lagu dari perpustakaan muzik dan storan tempatan (sila ambil perhatian bahawa tindakan ini tidak boleh dipulihkan).
-- **Padam dari perpustakaan muzik**: Memadam lagu dari perpustakaan muzik anda, sambil mengekalkan fail dalam storan.
+- **Padam dari perpustakaan**: Memadam lagu dari perpustakaan muzik anda, sambil mengekalkan fail dalam storan.
 
 ## Tindakan Pemain Tambahan
 
@@ -138,8 +138,8 @@ Ketuk butang lebih banyak tindakan "..." di sebelah kiri tajuk lagu yang sedang 
 
 - **Teruskan Main Balik**: Sambung semula dari tempat anda berhenti, termasuk baris gilir dan kedudukan media. Ini amat berguna untuk buku audio dan boleh diaktifkan dalam tetapan apl.
 - **Cari**: Cari trek tertentu dengan cepat dalam baris gilir pemain audio anda.
-- **Penanda Buku**: Lihat senarai penanda buku audio yang dibuat.
-- **Komen**: Lihat komen trek dan lirik tertanam, serta fail LRC.
+- **Penanda buku**: Lihat senarai penanda buku audio yang dibuat.
+- **Lirik**: Lihat komen trek dan lirik tertanam, serta fail LRC.
 - **Kelajuan**: Laraskan kelajuan main balik mengikut keinginan anda.
 - **Terkini**: Akses senarai lagu yang baru-baru ini dimainkan.
 - **Kegemaran**: Lihat koleksi lagu yang digemari anda.
@@ -189,28 +189,28 @@ Menempatkan tetapan pemain audio umum untuk baris gilir main balik, output audio
 **Pilihan yang tersedia:**
 
 - **Mod ulang**: tukar mod ulang untuk menentukan gelagat pemain audio apabila trek selesai main balik. Anda mempunyai beberapa pilihan:  
-  - "Ulang Semua" – untuk menggelung semua trek dalam baris gilir pemain anda.  
-  - "Ulang Satu" – untuk mengulang hanya trek semasa.  
-  - "Hentikan Ulang" – untuk menjeda main balik apabila trek semasa tamat.  
-  - "Tiada Ulang" – untuk membiarkan baris gilir anda bermain tanpa mengulang.
+  - "Ulang: Semua" – untuk menggelung semua trek dalam baris gilir pemain anda.  
+  - "Ulang: Satu" – untuk mengulang hanya trek semasa.  
+  - "Ulang: Henti" – untuk menjeda main balik apabila trek semasa tamat.  
+  - "Ulang: Dinyahaktifkan" – untuk membiarkan baris gilir anda bermain tanpa mengulang.
 
-- **Mod kocok**: tukar susunan trek secara rawak. Tindakan ini menukar susunan trek dalam baris gilir dan trek dimainkan satu persatu dengan susunan baru. Nilai yang tersedia: "Kocok mati", "Kocok hidup".
+- **Mod kocok**: tukar susunan trek secara rawak. Tindakan ini menukar susunan trek dalam baris gilir dan trek dimainkan satu persatu dengan susunan baru. Nilai yang tersedia: "Rawak: Dinyahaktifkan", "Rawak: Diaktifkan".
 
-- **Pemproses audio**: Nilai yang mungkin: AVFoundation dan CoreAudio. Secara lalai, pemproses audio AVFoundation digunakan. Walau bagaimanapun, disebabkan masalah yang diketahui dengan pemproses audio AVFoundation dalam versi iOS 17.0 hingga 17.6, ciri main balik crossfade dan penyama audio tidak boleh digunakan secara serentak. Untuk menikmati kedua-dua main balik crossfade dan penyama audio pada iOS 17.0-17.6, beralih ke pemproses audio CoreAudio.
+- **Enjin main balik**: Nilai yang mungkin: Piawai (AVFoundation) dan Kesan Bunyi (CoreAudio). Secara lalai, enjin main balik Piawai digunakan. Main balik silang pudar, audio spatial dan algoritma pic audio hanya berfungsi dengan Piawai; main balik tanpa sela, kesan audio, pembetulan pic serta kadar sampel dan bilangan saluran output audio hanya berfungsi dengan Kesan Bunyi. Apabila anda menghidupkan crossfade atau main balik tanpa sela, aplikasi bertukar ke enjin yang menyokongnya. Penyama audio berfungsi dengan kedua-dua enjin, tetapi pada iPhone dan iPad dengan iOS 17.0-17.6 ia tidak boleh digunakan bersama crossfade kerana masalah iOS yang diketahui.
 
-- **Kadar sampel output audio**: Ini membolehkan anda menetapkan kadar sampel output audio dari 8KHz ke 384KHz. Ciri ini tersedia jika pemproses audio CoreAudio dipilih.
+- **Kadar sampel output audio**: Ini membolehkan anda menetapkan kadar sampel output audio dari 8KHz ke 384KHz. Ciri ini tersedia jika enjin main balik Kesan Bunyi dipilih.
 
-- **Bilangan saluran output audio**: Ini membolehkan anda menetapkan bilangan saluran output audio. Nilai yang mungkin adalah MONO dan STEREO. Ciri ini tersedia jika pemproses audio CoreAudio dipilih.
+- **Bilangan saluran output audio**: Ini membolehkan anda menetapkan bilangan saluran output audio. Nilai yang mungkin adalah MONO dan STEREO. Ciri ini tersedia jika enjin main balik Kesan Bunyi dipilih.
 
-- **Algoritma nada audio**: Ini membolehkan anda menetapkan algoritma nada audio yang akan digunakan untuk pembetulan nada. Nilai yang tersedia adalah 'Domain Masa,' 'Spektral,' dan 'Varispeed.' Berguna jika anda perlu meningkatkan kelajuan main balik.
+- **Algoritma pic audio**: Ini membolehkan anda menetapkan algoritma nada audio yang akan digunakan untuk pembetulan nada. Nilai yang tersedia adalah 'Domain Masa,' 'Spektral,' dan 'Varispeed.' Berguna jika anda perlu meningkatkan kelajuan main balik.
 
-- **Audio spatial**: Audio spatial menggunakan kaedah psikioakustik untuk mencipta pengalaman audio yang lebih imersif. Nilai yang mungkin adalah: Dinyahaktifkan, Mono dan Stereo, Berbilang saluran, Mono Stereo Berbilang saluran.
+- **Audio spatial**: Audio spatial menggunakan kaedah psikioakustik untuk mencipta pengalaman audio yang lebih imersif. Nilai yang mungkin adalah: Dinyahaktifkan, Mono dan Stereo, Berbilang saluran, Mono, stereo dan multisaluran.
 
 - **Mod output audio**: (tersedia pada iOS sahaja) membolehkan anda menetapkan mod campuran output audio supaya audio dari aplikasi ini akan bercampur dengan aplikasi lain. [Arahan tersedia di sini].
 
 - **Simpan kedudukan main balik**: memastikan aplikasi menyimpan dan memulihkan kedudukan main balik untuk lagu dalam perpustakaan muzik anda.
 
-- **Simpan keadaan pemain audio**: menyimpan keadaan pemain audio anda sebelum menutup aplikasi.
+- **Simpan baris gilir main balik**: menyimpan baris gilir main balik anda sebelum menutup aplikasi.
 
 Setelah anda mengaktifkan kedua-dua ciri ini, buka mana-mana folder, album, artis, atau genre dalam Evermusic. Anda akan melihat butang 'Teruskan Main Balik' di bahagian atas skrin. Ketuk untuk menyambung semula.
 
@@ -221,20 +221,20 @@ Membolehkan anda menyesuaikan penampilan skrin pemain audio dan mengkonfigurasi 
 - **Gaya Skrin Pemain Audio**: Pilih kedudukan komponen pada skrin utama pemain audio.
 - **Gaya Menatal Kulit Album**: Pilih gaya menatal kulit album yang digemari.
 - **Elemen Tambahan**: Aktifkan 'Maklumat Format Audio' dan 'Gelangsar Volum Audio' untuk memaparkannya pada skrin pemain audio.
-- **Tindakan Skrin Utama**: Pilih butang yang kelihatan seperti Ulang, Kocok, Pemasa Tidur, Chromecast, AirPlay, Penanda Buku, Kelajuan, Lirik dsb.
+- **Tindakan pada skrin utama**: Pilih butang yang kelihatan seperti Ulang, Kocok, Pemasa Tidur, Chromecast, AirPlay, Penanda buku, Kelajuan, Lirik dsb.
 - **Kawalan Main Balik pada Skrin Kunci**: Aktifkan Langkau Masa, Tambah Penanda Buku, Tambah ke Kegemaran dan kawalan lain pada skrin kunci.
 - **Butang Masa Melangkau**: Pilih selang masa untuk butang melangkau.
 
 ### Pemuatan Fail
 
 - **Jenis rangkaian**: Pilih antara Wi-Fi atau Wi-Fi dan Data Selular.
-- **Masa pramuat**: Tetapkan selang penimbal.
+- **Masa pemuatan awal**: Tetapkan selang penimbal.
 - **Gunakan URL langsung**: Aktifkan penstriman terus jika disokong.
-- **Optimumkan pemuatan lagu**: Tingkatkan kestabilan untuk pemproses audio AVFoundation.
+- **Optimumkan pemuatan fail**: Tingkatkan kestabilan untuk enjin main balik Piawai.
 
 ### Penyama Audio
 
-Tukar konfigurasi dan praset untuk penyama audio. Anda boleh membaca lebih lanjut [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Tukar konfigurasi dan pratetap untuk penyama audio. Anda boleh membaca lebih lanjut [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Kelajuan Main Balik
 
@@ -242,11 +242,11 @@ Ini membolehkan anda melaraskan kelajuan main balik pemain audio. Jika anda meme
 
 ### Main balik crossfade
 
-Crossfade membolehkan lagu mengalir dengan lancar dalam campuran yang berterusan. Lagu seterusnya mula dimainkan beberapa saat sebelum yang semasa selesai. Sila perhatikan bahawa crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Pada skrin ini, anda boleh memilih tempoh apabila lagu semasa dan lagu seterusnya dimainkan secara serentak. Jika anda mengalami masalah dengan main balik crossfade dan penyama audio secara serentak, pertimbangkan untuk menukar pemproses audio seperti yang diterangkan di atas.
+Crossfade membolehkan lagu mengalir dengan lancar dalam campuran yang berterusan. Lagu seterusnya mula dimainkan beberapa saat sebelum yang semasa selesai. Sila perhatikan bahawa crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Pada skrin ini, anda boleh memilih tempoh apabila lagu semasa dan lagu seterusnya dimainkan secara serentak. Crossfade hanya berfungsi dengan enjin main balik Piawai, dan pada iOS 17.0-17.6 ia tidak boleh digunakan bersama penyama audio.
 
 ### Main balik gapless
 
- Main balik gapless memastikan lagu dimainkan tanpa sebarang gangguan atau kesunyian di antara. Ia sempurna untuk genre seperti muzik klasik, rakaman langsung, dan album konsep. Jika anda mempunyai masalah dengan main balik gapless, pertimbangkan untuk menukar pemproses audio seperti yang diterangkan di atas.
+ Main balik gapless memastikan lagu dimainkan tanpa sebarang gangguan atau kesunyian di antara. Ia sempurna untuk genre seperti muzik klasik, rakaman langsung, dan album konsep. Main balik tanpa sela hanya berfungsi dengan enjin main balik Kesan Bunyi; menghidupkannya akan menukar enjin kepada Kesan Bunyi dan mematikan crossfade.
 
 ### Cache Main Balik
 

@@ -35,8 +35,8 @@ Ako imate podržani uređaj:
 ## Povežite iXpand Flash Drive
 Priključite iXpand Flash Drive u lightning priključak vašeg iPhonea ili iPada. Zatim otvorite aplikaciju Evermusic.
 
-## Idite na karticu Povezivanja
-U Evermusic, idite na karticu **Povezivanja**. Primijetit ćete povezani flash pogon na vrhu zaslona u odjeljku **Povezani dodaci**.
+## Idite na karticu Veze
+U Evermusic, idite na karticu **Veze**. Primijetit ćete povezani flash pogon na vrhu zaslona u odjeljku **Povezani dodaci**.
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_d5d1bfc04a0f427eb84a85659d48cfd3~mv2.jpg" alt="Evermusic with iXpand Drive: Connect Screen" width="400" >}}
 

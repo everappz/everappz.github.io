@@ -24,10 +24,10 @@ authors:
 
 Tiada lagi penyegaran perpustakaan secara manual. Enjin penyegerakan baharu mengimbas folder awan yang dipilih secara automatik dan mengemas kini perpustakaan muzik anda dalam masa nyata.
 
-- Aktifkan melalui: **Settings → Music Library → Automatic Sync**
-- Pilih folder melalui **Sync Folder → Change Settings**
-- Pilih mod penyegerakan: Wi-Fi sahaja atau Wi-Fi + Selular
-- Aktifkan **Background Sync** untuk kemas kini automatik semasa pemain aktif (meningkatkan penggunaan bateri)
+- Aktifkan melalui: **Tetapan → Perpustakaan → Imbasan storan awan**
+- Pilih folder melalui **Folder awan → Pilih...**
+- Pilih jenis rangkaian: Wi-Fi atau Wi-Fi & Data Selular
+- Aktifkan **Imbasan latar belakang** untuk kemas kini automatik semasa pemain aktif (meningkatkan penggunaan bateri)
 
 Koleksi muzik awan anda sentiasa terkini tanpa campur tangan manual.
 
@@ -37,7 +37,7 @@ Bentuk audio anda dengan **penyama 10 jalur** terbina dalam, boleh diakses dari 
 
 - Laraskan frekuensi antara **-12 dB** dan **+12 dB**
 - Gunakan pratetap terbina dalam atau cipta sendiri
-- Perhalusi kuasa praamplifier (berhati-hati untuk melindungi pendengaran)
+- Perhalusi kuasa prapenguat (berhati-hati untuk melindungi pendengaran)
 
 Ini memberi anda kawalan audio tahap studio di iPhone atau iPad anda.
 
@@ -52,7 +52,7 @@ Main muzik terus dari kad SD atau microSD yang disambungkan ke iPhone atau iPad 
 - Gunakan **Lightning to SD Card Camera Reader Adapter**
 - Masukkan kad dan sambung ke peranti anda
 - Buka Flacbox -- ia mengenali kad secara automatik
-- Layari dan main fail melalui bahagian **Services → PowerDrive**
+- Layari dan main fail melalui bahagian **Perkhidmatan → PowerDrive**
 
 Ini ideal untuk mengembangkan perpustakaan muzik tanpa menggunakan storan peranti.
 
@@ -77,7 +77,7 @@ Ya. Sambungkan kad SD atau microSD menggunakan Lightning to SD Card Camera Reade
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Flacbox menyegerak dengan storan awan secara automatik?" closed="true" %}}
-Ya. Bermula dengan versi 1.6, Flacbox boleh menyegerakkan perpustakaan muzik anda dari folder awan secara automatik. Aktifkan Automatic Sync dalam Tetapan dan pilih folder yang ingin dipantau.
+Ya. Bermula dengan versi 1.6, Flacbox boleh menyegerakkan perpustakaan muzik anda dari folder awan secara automatik. Aktifkan Imbasan storan awan dalam Tetapan → Perpustakaan dan pilih folder yang ingin dipantau.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah penyama Flacbox boleh disesuaikan?" closed="true" %}}

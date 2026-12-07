@@ -22,12 +22,12 @@ On this screen, you can connect various sources containing your audio files. You
 
 ## Quick access
 
-At the top of the Connections screen you'll find a **Quick access** list. Any cloud folder you add to favorites — even one buried several levels deep — appears here so you can jump to it without navigating through parent folders every time.
+At the top of the Files tab you'll find a **Quick access** list. Any cloud folder you add to favorites — even one buried several levels deep — appears here so you can jump to it without navigating through parent folders every time.
 
 ## Connect to cloud storage
 
-- Open the 'Connections' tab  
-- Select 'Connect to cloud storage' from the menu  
+- Open the 'Files' tab (on iPad and Mac, use the Connections section of the sidebar)  
+- Select 'Connect a cloud storage' from the menu  
 - Choose a cloud storage service from the list  
 - Enter your credentials, and tap 'Done.'
 
@@ -68,9 +68,9 @@ You can also connect your computer, personal NAS, or other network devices using
 
 ## Connect to computer using SMB
 
-- Tap "Connect to cloud storage" → SMB.  
+- Tap "Connect a cloud storage" → SMB.  
 - Enter the computer IP address and shared folder name in the URL field using the format smb://computer-ip-address/shared-folder-name  
-- Choose protocol version: Auto, SMB1, SMB2  
+- Choose protocol version: Automatic version, SMB1, SMB2  
 - Enter login and password (if required)  
 - Tap "Done."
 
@@ -88,7 +88,7 @@ A full tutorial on how to connect NAS using the WebDAV protocol is available [he
 This section displays all devices within your local network that you can connect to through the application.  
 To establish a connection with a device, follow these steps:
 
-- Open the app and go to the "Available Devices" section.  
+- Open the app, go to the "Files" tab, and tap "Available devices" in the "Local network" section.  
 - Tap the device you want to connect to from the list.  
 - If needed, enter your login details to complete the connection.
 
@@ -100,8 +100,8 @@ Here's a step-by-step guide on how to use Wi-Fi Drive.
 
 ## Enable Wi-Fi Drive
 
-- Open the application and go to the "Connections" tab.  
-- Select "Connect via Wi-Fi" to access the Wi-Fi Drive main screen.  
+- Open the application and go to the "Files" tab.  
+- Select "Connect using Wi-Fi" in the "Computer" section (or tap the Wi-Fi button in the top left corner) to access the Wi-Fi Drive main screen.  
 - Tap "Start Wi-Fi Drive" to enable Wi-Fi Drive.
 
 ## Access Wi-Fi Drive on Your Computer
@@ -128,11 +128,11 @@ Detailed instructions on how to use iTunes File Sharing are available [here](/do
 
 ## Connect a USB flashcard
 
-If you have an SD card or USB stick, you can connect it using a Lightning or USB-C card reader on iPhone/iPad, or plug it directly into a Mac. The app currently supports Apple Certified card readers. We have detailed instructions on how to connect a USB flashcard to your iPhone or iPad and manage files located on it, available [here](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Connected drives appear in the **External accessories** section of the Connections screen.
+If you have an SD card or USB stick, you can connect it using a Lightning or USB-C card reader on iPhone/iPad, or plug it directly into a Mac. The app currently supports Apple Certified card readers. We have detailed instructions on how to connect a USB flashcard to your iPhone or iPad and manage files located on it, available [here](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). To open the drive's contents, use "Open the files...", "Open the folders..." or "Connect a folder" in the **Files on this iPhone/iPad/Mac** section of the Files tab.
 
 ## File Manager
 
-Once you’ve connected a cloud storage service, tap its icon to view all available files and folders. You can use the built-in file manager to work with these files — download, rename, move, and more. When you start a download, the file will appear in the transfer queue. To view the transfer queue, go to the "Local Files" tab and tap the spinning arrows in the top left corner. All downloaded files and folders are available in the "Local Files" section.
+Once you’ve connected a cloud storage service, tap its icon to view all available files and folders. You can use the built-in file manager to work with these files — download, rename, move, and more. When you start a download, the file will appear in the transfer queue. To view the transfer queue, go to "Settings" → "File manager" → "File transfer tasks", or tap the "File transfers" button that appears in the navigation bar while transfers are running. All downloaded files and folders are available in the "Files in this application" section of the "Files" tab.
 
 ## Top Toolbar
 

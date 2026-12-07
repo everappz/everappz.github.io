@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Etiket Düzenleyicisi**, ses dosyası meta verilerini görüntüleyip düzenleyebileceğiniz Evertag uygulamasının ana ekranıdır. Bu ekranı **Yerel Dosyalar** bölümünden veya herhangi bir bağlı **bulut depolama** hesabından bir dosyaya dokunarak açın.
+**Etiket Düzenleyicisi**, ses dosyası meta verilerini görüntüleyip düzenleyebileceğiniz Evertag uygulamasının ana ekranıdır. iPhone'da bu, **Düzenleyici** sekmesidir. Bu ekranı **Dosyalar** sekmesinden veya herhangi bir bağlı **bulut depolama** hesabından bir dosyaya dokunarak açın.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Etiket Düzenleyicisi Ekranı" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag iki düzenleme modu sunar:
 
 - **Toplu mod**
   - Birden fazla dosyayı aynı anda düzenleyin ve paylaşılan meta verileri uygulayın.
-  - Etkinleştirmek için alta kaydırın ve **Dosyaları eş zamanlı düzenle**'ye dokunun.
+  - Etkinleştirmek için alta kaydırın ve **Dosyaları aynı anda düzenle**'ye dokunun.
 
 ## Tekli Dosya Modu
 
@@ -47,10 +47,10 @@ Toplu düzenlemeye iki şekilde girebilirsiniz:
 
 1. **Dosya Yöneticisinden**
    - Sağ üst köşedeki **Daha fazla eylem** (•••) düğmesine dokunun.
-   - **Seçmek** düğmesine dokunun, birden fazla dosya seçin ve ardından **Ses etiketlerini düzenlemek** düğmesine dokunun.
+   - **Seç** düğmesine dokunun, birden fazla dosya seçin ve ardından **Ses etiketlerini düzenle** düğmesine dokunun.
 
 2. **Etiket Düzenleyicisinden**
-   - Herhangi bir dosyayı açın, alta kaydırın ve aynı klasördeki tüm dosyaları yüklemek için **Dosyaları eş zamanlı düzenle**'ye dokunun.
+   - Herhangi bir dosyayı açın, alta kaydırın ve aynı klasördeki tüm dosyaları yüklemek için **Dosyaları aynı anda düzenle**'ye dokunun.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Toplu Düzenleme Modu" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -58,7 +58,7 @@ Toplu düzenlemeye iki şekilde girebilirsiniz:
 
 Düzenledikten sonra değişiklikleri uygulamak için **Kaydet**'e dokunun.
 
-## Şarkı Sözlerini Düzenle
+## Şarkı Sözlerini Düzenleyin
 
 Genişletilmiş düzenleyici **Şarkı Sözleri** alanını ortaya çıkarır. Şarkı sözleri listesini açmak için dokunun — her şarkı sözleri girdisinin kendi dili ve açıklaması vardır, böylece tek bir parça birkaç çeviri saklayabilir.
 
@@ -87,13 +87,13 @@ Ardından şarkı sözleri metnini yapıştırın veya yazın. Evertag hem düz 
   {{< ls-card title="" subtitle="Şarkı Sözleri Metin Düzenleyicisi" image="/docs/guide/evertag/img/tag-editor-lyrics-text.webp" >}}
 {{< /cards >}}
 
-## Puan ve Danışmanlık Derecelendirmesi Ayarla
+## Puan ve Danışmanlık Derecelendirmesi Ayarlayın
 
-Genişletilmiş düzenleyici, **Danışmanlık Derecelendirmesi** segmentli kontrolünün yanında bir yıldız **Puan** kontrolü sunar.
+Genişletilmiş düzenleyici, **Danışmanlık Derecelendirmesi** segmentli kontrolünün yanında bir yıldız **Değerlendirme** kontrolü sunar.
 
 ### Yıldız Puanı
 
-Bir parçaya bir ila beş yıldız arasında kişisel bir puan vermek için **Puan** alanını kullanın. Değer, dosyanın standart puan etiketine yazılır (ID3 için POPM, MP4 için `rate`, Vorbis/APE için `RATING` vb.), böylece bu etiketi okuyan diğer uygulamalar — Music uygulaması, Plex, Roon ve çoğu masaüstü etiketi düzenleyicisi dahil — puanlarınızı hemen alır.
+Bir parçaya bir ila beş yıldız arasında kişisel bir puan vermek için **Değerlendirme** alanını kullanın. Değer, dosyanın standart puan etiketine yazılır (ID3 için POPM, MP4 için `rate`, Vorbis/APE için `RATING` vb.), böylece bu etiketi okuyan diğer uygulamalar — Music uygulaması, Plex, Roon ve çoğu masaüstü etiketi düzenleyicisi dahil — puanlarınızı hemen alır.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Puan" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -120,7 +120,7 @@ Değer, dosya formatı için standart danışmanlık derecelendirmesi alanında 
   {{< ls-card title="" subtitle="Şarkı Sözleri Danışmanlık Derecelendirmesi" image="/docs/guide/evertag/img/lyrics-advisory-rating.webp" >}}
 {{< /cards >}}
 
-## Albüm Kapağını Düzenle
+## Albüm Kapağını Düzenleyin
 
 Albüm kapağını değiştirmek için:
 
@@ -145,7 +145,7 @@ Ekstra düzenleme seçenekleri, artwork görünümünün altındaki araç çubu�
 Bu eylem, mevcut bilgilere dayanarak ses dosyanız için eksiksiz meta verileri bulan ve dolduran akıllı etiket arama motorunu etkinleştirir.  
 Uygulama, **50 milyondan** fazla parça içeren en kapsamlı etiket veritabanlarından biri olan MusicBrainz veritabanını kullanır.
 
-### Albüm Kapağı Ara
+### Albüm Kapaklarını Ara
 
 Doğru albüm kapağını web'de aramak için meta verileri kullanın.
 
@@ -159,19 +159,19 @@ Bulunduktan sonra sistem bağlam menüsünü kullanarak resmi **Fotoğraflar**'a
   {{< ls-card title="" subtitle="Fotoğraflara Resim Ekle" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Bundan sonra etiket düzenleyicisine geri dönün, Kamera simgesine dokunun, **Fotoğraf Kütüphanesi**'ne gidin ve kaydedilen resmi seçin. Uygulama, onu ses dosyanızın kapağı olarak ayarlayacaktır.
+Bundan sonra etiket düzenleyicisine geri dönün, Kamera simgesine dokunun, **Fotoğraflar Kütüphanesi**'ne gidin ve kaydedilen resmi seçin. Uygulama, onu ses dosyanızın kapağı olarak ayarlayacaktır.
 
 Kapak resimlerinin nasıl ölçeklendirileceğini uygulama ayarlarından düzenleyebilirsiniz.
 
 ### Albüm Kapağını Kaydet
 
-Bu eylem, mevcut albüm kapağını **Belgeler** klasörüne kaydeder, böylece daha sonra yeniden kullanabilirsiniz.
+Bu eylem, mevcut albüm kapağını seçtiğiniz bir klasöre görüntü dosyası olarak kaydeder, böylece daha sonra yeniden kullanabilirsiniz.
 
 ### Kodlamayı Normalleştir
 
 Bu eylem, ses dosyasının meta verilerindeki tüm etiketlerin metin kodlamasını normalleştirir. Dosyaların Mac'te okunaksız veya bozuk karakterler olarak görünen farklı kodlamalar kullanabileceği bir Windows PC'den geçiş yapıyorsanız özellikle kullanışlıdır.
 
-### Manuel Etiket Araması
+### Ses Etiketlerini Manuel Ara
 
 MusicBrainz veritabanını kullanarak albüm meta verilerini manuel olarak arayın.
 
@@ -193,7 +193,7 @@ MusicBrainz veritabanını kullanarak albüm meta verilerini manuel olarak aray�
   {{< ls-card title="" subtitle="Ses Etiketleri Seç" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Seçilen meta verileri parçanıza uygulamak için **Tamamlandı**'ya dokunun.
+Seçilen meta verileri parçanıza uygulamak için **Bitti**'ye dokunun.
 
 ### Ses Etiketlerini Sil
 
@@ -212,18 +212,18 @@ Ses dosyalarına kaydedilirken albüm kapaklarının nasıl ölçeklendirileceğ
 - **ID3v2.4** — Etkinleştirildiğinde uygulama, mümkün olduğunda etiketleri ID3v2.4 formatında kaydeder. Ses etiketleriniz eski oynatıcılarda veya cihazlarda doğru görüntülenmiyorsa daha geniş desteklenen ID3v2.3'e geri dönmek için devre dışı bırakın.
 - **Yinelenen etiketler** — Etkinleştirildiğinde, yaygın meta veri alanları dosyanın her iki etiket bölümüne de kopyalanır. Bu, eski ses oynatıcılarıyla uyumluluğu artırır, ancak çoğu durumda gerekli değildir.
 
-### Bulut Dosyası Meta Veri Güncelleme Seçenekleri
+### Çevrimiçi Dosyaları Güncelle
 
 Uygulamanın bulut hizmetlerinde depolanan ses dosyaları için meta verileri nasıl güncelleyeceğini kontrol edebilirsiniz:
 
-- **Onay mesajı göster**  
-  Meta veri değişikliklerini bulut dosyalarına uygulamadan önce sor.
+- **Onay mesajını göster**  
+  Meta veri değişikliklerini bulut dosyalarına uygulamadan önce onay ister.
 
-- **Dosyanın meta verilerini otomatik olarak güncelle**  
-  Düzenlemeden sonra meta veri değişikliklerini bulut dosyasına otomatik olarak kaydet.
+- **Dosya meta verilerini otomatik olarak güncelle**  
+  Düzenlemeden sonra meta veri değişikliklerini bulut dosyasına otomatik olarak kaydeder.
 
 - **Dosyanın meta verilerini güncelleme**  
-  Bulut dosyalarını güncellemeyi atla — değişiklikler yalnızca yerel olarak uygulanır.
+  Bulut dosyaları güncellenmez — değişiklikler yalnızca yerel olarak uygulanır.
 
 ### Çevrimiçi dosyaları düzenle
 
@@ -235,6 +235,6 @@ Düzenledikten sonra bulut dosyalarının yerel olarak indirilen kopyalarına ne
 - **İndirilen dosyayı silme**  
   Düzenledikten sonra indirilen dosyayı cihazınızda saklayın.
 
-### Ana Ekran Düğmeleri
+### Ana Ekrandaki Düğmeler
 
-Etiket düzenleyicisinin ana ekranında hangi eylemlerin görüneceğini özelleştirin (Ses etiketlerini otomatik ara, Ses etiketlerini manuel ara, Albüm kapağı ara, Albüm kapağı kaydet, Kodlamayı normalleştir, Ses etiketlerini sil). Ayrıca düzenleyicinin her zaman tercih ettiğiniz modda açılması için **Genişletilmiş etiketleri göster** ve **Dosyaları eş zamanlı düzenle** seçeneklerini de değiştirebilirsiniz.
+Etiket düzenleyicisinin ana ekranında hangi eylemlerin görüneceğini özelleştirin (Ses etiketlerini otomatik ara, Ses etiketlerini manuel ara, Albüm kapaklarını ara, Albüm kapağı kaydet, Kodlamayı normalleştir, Ses etiketlerini sil). Ayrıca düzenleyicinin her zaman tercih ettiğiniz modda açılması için **Genişletilmiş etiketleri göster** ve **Dosyaları aynı anda düzenle** seçeneklerini de değiştirebilirsiniz.

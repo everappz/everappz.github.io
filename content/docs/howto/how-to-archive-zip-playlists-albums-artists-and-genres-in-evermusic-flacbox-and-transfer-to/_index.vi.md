@@ -79,7 +79,7 @@ Bằng cách nhấn vào tệp M3U được tạo, bạn có thể xem tất c�
 2. Mở ứng dụng trên thiết bị mới và tìm tệp lưu trữ trong thư mục cục bộ.
 3. Nhấn vào tệp lưu trữ để giải nén nội dung.
 4. Điều hướng đến phần **Danh sách phát**:
-   - Nhấn **Thêm hành động** và chọn **Nhập danh sách phát từ tệp**.
+   - Nhấn **Thêm hành động** và chọn **Nhập danh sách phát**.
 
 ![Hình ảnh](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

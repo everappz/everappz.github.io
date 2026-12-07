@@ -53,7 +53,7 @@ Biến iPhone hoặc iPad thành ổ đĩa không dây chia sẻ tập tin với
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Chạm Bắt đầu và chia sẻ năm cách cùng lúc: DLNA, HTTP, WebDAV, SMB và FTP  
+• Chạm BẬT và chia sẻ năm cách cùng lúc: DLNA, HTTP, WebDAV, SMB và FTP  
 • Phát ảnh, video và nhạc thẳng lên smart TV qua DLNA  
 • Gắn thiết bị như ổ đĩa mạng trong Finder, Windows hoặc Linux - với mã hóa SMB tùy chọn  
 • Không có Wi-Fi? Di chuyển tập tin qua cáp USB, nhanh hơn không dây  
@@ -74,7 +74,7 @@ Biến iPhone hoặc iPad thành ổ đĩa không dây chia sẻ tập tin với
 
   {{< ls-glass-feature-card
     title="Thiết bị của bạn trở thành ổ đĩa"
-    subtitle="Chạm Bắt đầu và iPhone hoặc iPad của bạn biến thành ổ đĩa không dây. Everdisk chạy năm máy chủ cùng lúc - DLNA, HTTP, WebDAV, SMB và FTP - để smart TV, máy tính, trình duyệt web và ứng dụng quản lý tập tin đều kết nối theo cách chúng thích. Không tài khoản, không đám mây và chẳng phải cài gì thêm ở phía bên kia."
+    subtitle="Chạm BẬT và iPhone hoặc iPad của bạn biến thành ổ đĩa không dây. Everdisk chạy năm máy chủ cùng lúc - DLNA, HTTP, WebDAV, SMB và FTP - để smart TV, máy tính, trình duyệt web và ứng dụng quản lý tập tin đều kết nối theo cách chúng thích. Không tài khoản, không đám mây và chẳng phải cài gì thêm ở phía bên kia."
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ Biến iPhone hoặc iPad thành ổ đĩa không dây chia sẻ tập tin với
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Năm máy chủ cùng lúc" subtitle="Chạm Bắt đầu và chia sẻ tập tin năm cách cùng lúc: DLNA cho TV và trình phát media, HTTP cho mọi trình duyệt web, WebDAV cho Finder, Windows và Linux, SMB cho một ổ đĩa mạng trên Mac, Windows và Linux, cùng FTP cho ứng dụng quản lý tập tin và người dùng chuyên sâu." icon="wifi" >}}
+  {{< ls-feature-card title="Năm máy chủ cùng lúc" subtitle="Chạm BẬT và chia sẻ tập tin năm cách cùng lúc: DLNA cho TV và trình phát media, HTTP cho mọi trình duyệt web, WebDAV cho Finder, Windows và Linux, SMB cho một ổ đĩa mạng trên Mac, Windows và Linux, cùng FTP cho ứng dụng quản lý tập tin và người dùng chuyên sâu." icon="wifi" >}}
 
   {{< ls-feature-card title="Phát lên smart TV" subtitle="Gửi ảnh, video và nhạc thẳng lên smart TV cùng trình phát media qua DLNA. Thư viện của bạn tự hiện lên TV kèm hình thu nhỏ xem trước, sẵn sàng cho màn hình lớn." icon="desktop-computer" >}}
 
@@ -302,13 +302,13 @@ Biến iPhone hoặc iPad thành ổ đĩa không dây chia sẻ tập tin với
 {{% ls-details title="Everdisk là gì?" closed="true" %}}
 Everdisk biến iPhone hoặc iPad của bạn thành một ổ đĩa không dây và một trung tâm kết nối tới cả các thiết bị khác của bạn nữa.<br>
 Bạn có thể chia sẻ tập tin, ảnh, video và nhạc với mọi thứ trong mạng, duyệt và phát từ các máy chủ khác, cùng quản lý mọi thứ ngay trên thiết bị.<br>
-Không tài khoản, không đám mây và không phải cài thêm ứng dụng nào ở phía bên kia - bạn chỉ cần chạm Bắt đầu là đã sẵn sàng.<br><br>
+Không tài khoản, không đám mây và không phải cài thêm ứng dụng nào ở phía bên kia - bạn chỉ cần chạm BẬT là đã sẵn sàng.<br><br>
 
 Ứng dụng chạy năm máy chủ cùng một lúc, để thiết bị nào cũng kết nối theo cách nó thích: smart TV qua DLNA, máy tính và trình duyệt web qua HTTP, Finder, Windows và Linux qua WebDAV, một ổ đĩa mạng qua SMB (với mã hóa tùy chọn), cùng ứng dụng quản lý tập tin qua FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk hoạt động như thế nào?" closed="true" %}}
-Khi bạn chạm Bắt đầu, Everdisk khởi động việc chia sẻ nội dung bạn đã chọn và chạy năm máy chủ cùng lúc để các thiết bị khác nhau kết nối theo cách chúng thích.<br><br>
+Khi bạn chạm BẬT, Everdisk khởi động việc chia sẻ nội dung bạn đã chọn và chạy năm máy chủ cùng lúc để các thiết bị khác nhau kết nối theo cách chúng thích.<br><br>
 
 - <strong>DLNA</strong> cho phép smart TV và trình phát media tự tìm thấy ảnh, video và nhạc của bạn rồi hiển thị kèm hình thu nhỏ xem trước.<br>
 - <strong>HTTP</strong> mang lại cho bất kỳ ai một liên kết đơn giản có thể mở trong trình duyệt web để duyệt, xem trước và tải tập tin của bạn, không cần cài gì cả.<br>
@@ -342,13 +342,13 @@ SMB cũng là kết nối duy nhất bạn có thể <strong>mã hóa</strong>. 
 {{% /ls-details %}}
 
 {{% ls-details title="Làm sao để phát lên TV của tôi?" closed="true" %}}
-Hãy chắc chắn TV hoặc trình phát media của bạn và thiết bị của bạn cùng chung một mạng Wi-Fi, rồi chạm Bắt đầu trong Everdisk với ảnh, video hoặc nhạc đã được chia sẻ.<br><br>
+Hãy chắc chắn TV hoặc trình phát media của bạn và thiết bị của bạn cùng chung một mạng Wi-Fi, rồi chạm BẬT trong Everdisk với ảnh, video hoặc nhạc đã được chia sẻ.<br><br>
 
 Thiết bị của bạn sẽ tự hiện ra trong danh sách máy chủ media trên TV, đầy đủ hình thu nhỏ xem trước. Mở nó trên TV và thưởng thức thư viện của bạn trên màn hình lớn - không cần cáp và không cần ứng dụng nào khác.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm sao để mở tập tin của tôi trong trình duyệt web?" closed="true" %}}
-Chạm Bắt đầu và Everdisk mang lại cho bạn một địa chỉ web đơn giản cho máy chủ HTTP.<br><br>
+Chạm BẬT và Everdisk mang lại cho bạn một địa chỉ web đơn giản cho máy chủ HTTP.<br><br>
 
 Chia sẻ liên kết đó với bất kỳ ai trong cùng mạng. Họ mở nó trong bất kỳ trình duyệt web nào để duyệt tập tin của bạn theo dạng lưới hoặc danh sách gọn gàng, xem ảnh trong thư viện toàn màn hình, nghe nhạc trên trình phát tích hợp và tải bất cứ thứ gì. Không phải cài gì ở phía họ, nên đây là cách nhanh nhất để trao tập tin cho một chiếc điện thoại hay máy tính khác.
 {{% /ls-details %}}
@@ -400,7 +400,7 @@ Trình phát mini có hàng đợi đầy đủ cùng xáo trộn và lặp lạ
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể xem video trong ứng dụng không?" closed="true" %}}
-Có. Chạm vào một video để phát toàn màn hình. Everdisk dùng trình phát video tích hợp của hệ thống, nên bạn có các nút điều khiển quen thuộc, bao gồm AirPlay, Picture in Picture và tốc độ phát.<br><br>
+Có. Chạm vào một video để phát toàn màn hình. Everdisk dùng trình phát video tích hợp của hệ thống, nên bạn có các nút điều khiển quen thuộc, bao gồm AirPlay, Hình trong hình và tốc độ phát.<br><br>
 
 Video phát từ tập tin cục bộ và thư mục đã kết nối của bạn, hoặc truyền thẳng từ một thiết bị bạn kết nối trên thẻ Thiết bị, nên bạn không phải tải toàn bộ tập tin trước.
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Mở thẻ Tài liệu và chuyển sang chế độ Ảnh để duyệt ảnh v
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="Chia sẻ" subtitle="Chạm Bắt đầu, chọn thứ cần chia sẻ và chạy cả năm máy chủ cùng lúc." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="Chia sẻ" subtitle="Chạm BẬT, chọn thứ cần chia sẻ và chạy cả năm máy chủ cùng lúc." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="Kết nối thiết bị của bạn" subtitle="Cách một chiếc TV, Mac hay PC, trình duyệt, điện thoại khác hoặc cáp USB kết nối tới tập tin của bạn." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

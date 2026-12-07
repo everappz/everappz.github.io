@@ -72,7 +72,7 @@ Spravujte celú svoju audio zbierku priamo v aplikácii:
 
 - Premenovanie, presun, mazanie, nahrávanie a sťahovanie súborov
 - Organizácia priečinkov v akomkoľvek pripojenom cloudovom úložisku
-- Zdieľanie súborov s inými aplikáciami pomocou **Open In**
+- Zdieľanie súborov s inými aplikáciami pomocou **Otvoriť v**
 
 ### Editor ID3 tagov
 

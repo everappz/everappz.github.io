@@ -32,7 +32,7 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
 
 3. **Download musik:**
    - Tryk på de tre prikker ved siden af mappenavnet for at åbne menuen med flere handlinger.
-   - Vælg muligheden **Downloade** for at begynde at downloade mappen til offline afspilning.
+   - Vælg muligheden **Download** for at begynde at downloade mappen til offline afspilning.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
@@ -41,7 +41,7 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Du kan finde alle downloadede filer i mappen **Dokumenter** - **Hente** eller din brugerdefinerede downloadmappe, hvis den er konfigureret i appens indstillinger.
+   - Du kan finde alle downloadede filer i mappen **Dokumenter** - **Downloads** eller din brugerdefinerede downloadmappe, hvis den er konfigureret i appens indstillinger.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -57,7 +57,7 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Manuel synkronisering:**
-   - Synkroniser manuelt din offline-mappe ved at vælge handlingen **Synkronisere** fra menuen med flere handlinger, tilgængelig via knappen med tre prikker.
+   - Synkroniser manuelt din offline-mappe ved at vælge handlingen **Synkroniser** fra menuen med flere handlinger, tilgængelig via knappen med tre prikker.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -66,7 +66,7 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - Appen vil scanne alle numre i afspilningslisten og downloade dem til mappen Lokale filer - Offline mapper - Afspilningslister - [Afspilningslistenavn].
+   - Appen vil scanne alle numre i afspilningslisten og downloade dem til mappen Lokale filer - Offlinemapper - Playlister - [Afspilningslistenavn].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -75,14 +75,14 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3bc96980d2bc4b788fb3f8175793916a~mv2.png)
 
-   - Administrer offline-mapper via **Indstillinger** - Filhåndtering - **Synkroniserede offline mapper**.
+   - Administrer offline-mapper via **Indstillinger** - Filhåndtering - **Synkroniserede offlinemapper**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_832a86aa14604bebb8dba67691ee2e5c~mv2.png)
 
 ## Håndtering af synkroniserede offline mapper
 
 1. **Mappehåndtering:**
-   - I sektionen **Synkroniserede offline mapper** kan du starte og stoppe synkronisering, vise en mappe i dens overordnede mappe eller deaktivere offline-tilstand (hvilket fjerner lokale kopier af filer fra din enhed).
+   - I sektionen **Synkroniserede offlinemapper** kan du starte og stoppe synkronisering, vise en mappe i dens overordnede mappe eller deaktivere offline-tilstand (hvilket fjerner lokale kopier af filer fra din enhed).
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0d9a712bc5ae448aa7f307926e8efdf5~mv2.png)
 
@@ -92,23 +92,23 @@ Vores musikapps tilbyder to primære metoder til at gøre musik tilgængelig off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integration med musikbibliotek:**
-   - Alle downloadede filer tilføjes til musikbiblioteket. Administrer musikbibliotekets indstillinger ved at trykke på menuen med flere handlinger i øverste højre hjørne af musikbibliotekssektionen og vælge **Indstillinger**.
+   - Alle downloadede filer tilføjes til musikbiblioteket. Administrer musikbibliotekets indstillinger ved at trykke på menuen med flere handlinger i øverste højre hjørne af sektionen Bibliotek og vælge **Indstillinger**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Brug af lydafspillerens cache
 
-Den sidste mulighed for at downloade skyfiler er at bruge lydafspillerens cache. Sådan fungerer det: aktiver lydafspillerens cache i appens indstillinger (Lydafspiller > Lydafspillerens cache).
+Den sidste mulighed for at downloade skyfiler er at bruge lydafspillerens cache. Sådan fungerer det: aktiver lydafspillerens cache i appens indstillinger (Lydafspiller > Afspilningscache).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Indstil cachestørrelsen, så gamle filer automatisk fjernes, og nye filer downloades til mappen Lokale filer > Lydafspiller. Når du begynder at afspille musik fra skyen, vil appen automatisk foruddownloade det næste nummer i køen, hvilket sikrer glatte overgange mellem numre.
+- Indstil cachestørrelsen, så gamle filer automatisk fjernes, og nye filer downloades til mappen Lokale filer > Afspilningscache. Når du begynder at afspille musik fra skyen, vil appen automatisk foruddownloade det næste nummer i køen, hvilket sikrer glatte overgange mellem numre.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Aktiver lydafspillerens cache:**
-   - Gå til **Indstillinger** - Lydafspiller - Lydafspillerens cache for at aktivere cachen.
-   - Indstil cachestørrelsen, så gamle filer automatisk fjernes, og nye filer downloades til mappen Lokale filer - Lydafspiller.
+   - Gå til **Indstillinger** - Lydafspiller - Afspilningscache for at aktivere cachen.
+   - Indstil cachestørrelsen, så gamle filer automatisk fjernes, og nye filer downloades til mappen Lokale filer - Afspilningscache.
    - Når du afspiller musik fra skyen, vil appen foruddownloade det næste nummer for at sikre glatte overgange.
 
 2. **Kontroller cacheplacering:**
@@ -161,5 +161,5 @@ Ja. Downloadede filer gemmes lokalt på din enhed og afspilles via appens lydafs
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan frigør jeg plads brugt af offline musik?" closed="true" %}}
-Deaktiver Offline-tilstand for specifikke mapper i **Indstillinger** > Filhåndtering > **Synkroniserede offline mapper**. Dette fjerner lokale kopier fra din enhed. Du kan også rydde lydafspillerens cache eller manuelt slette downloadede filer.
+Deaktiver Offline-tilstand for specifikke mapper i **Indstillinger** > Filhåndtering > **Synkroniserede offlinemapper**. Dette fjerner lokale kopier fra din enhed. Du kan også rydde lydafspillerens cache eller manuelt slette downloadede filer.
 {{% /ls-details %}}

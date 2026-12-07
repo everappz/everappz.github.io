@@ -60,7 +60,7 @@ Nâng nhận xét của bạn lên tầm cao mới bằng cách chèn đánh d�
 Sau khi bạn đã soạn nhận xét và thêm đánh dấu thời gian, chỉ cần nhấn «Lưu» để áp dụng các thay đổi một cách mượt mà. Nhận xét của bạn giờ đã được tích hợp vào siêu dữ liệu của bản nhạc, sẵn sàng nâng cao trải nghiệm nghe của bạn.
 
 ## Cách xem nhận xét
-Evermusic và Flacbox giúp việc truy cập và thưởng thức nhận xét của bạn khi nghe nhạc trở nên dễ dàng. Trên màn hình trình phát, nhấn vào nút ba chấm ở góc trên bên phải (trong kiểu Modern) và chọn «Nhận xét» từ menu. Màn hình «Nhận xét» toàn màn hình xuất hiện, trình bày nhận xét của bạn theo cách hấp dẫn về mặt hình ảnh và có tổ chức.
+Evermusic và Flacbox giúp việc truy cập và thưởng thức nhận xét của bạn khi nghe nhạc trở nên dễ dàng. Trên màn hình trình phát, nhấn vào nút ba chấm ở góc trên bên phải (trong kiểu Modern) và chọn «Lời bài hát» từ menu. Màn hình «Nhận xét» toàn màn hình xuất hiện, trình bày nhận xét của bạn theo cách hấp dẫn về mặt hình ảnh và có tổ chức.
 
 ![Hình ảnh](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Nếu bạn đã thêm nhận xét có thời gian, hãy xem ứng dụng tô s�
 
 ![Hình ảnh](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Kích hoạt nút «Nhận xét»
-Đối với những người thường xuyên sử dụng tính năng này, Evermusic và Flacbox cung cấp cách thuận tiện hơn để kích hoạt. Trên màn hình trình phát, nhấn vào nút ba chấm ở góc trên bên phải và chọn «Cài đặt». Trên màn hình «Cài đặt trình phát âm thanh» chọn «Cá nhân hóa».
+## Kích hoạt nút «Lời bài hát»
+Đối với những người thường xuyên sử dụng tính năng này, Evermusic và Flacbox cung cấp cách thuận tiện hơn để kích hoạt. Trên màn hình trình phát, nhấn vào nút ba chấm ở góc trên bên phải và chọn «Cài đặt». Trên màn hình «Cài đặt» chọn «Cá nhân hóa».
 
 ![Hình ảnh](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Cuộn xuống phần «Các nút trên màn hình chính». Đánh dấu ô bên cạnh «Nhận xét» để tích hợp tính năng này vào màn hình chính của bạn một cách mượt mà.
+Cuộn xuống phần «Hành động trên màn hình chính». Đánh dấu ô bên cạnh «Lời bài hát» để tích hợp tính năng này vào màn hình chính của bạn một cách mượt mà.
 
 ![Hình ảnh](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Chuyển đổi giữa các chế độ
-Bây giờ, trên màn hình trình phát, nhấn nút «Chế độ xem» ở cuối màn hình bên cạnh biểu tượng «Bộ cân bằng» để chuyển đổi giữa các chế độ «Hàng đợi trình phát âm thanh», «Nhận xét» và «Ảnh bìa». Tùy chỉnh này thêm một lớp cá nhân hóa bổ sung cho việc khám phá âm nhạc của bạn.
+Bây giờ, trên màn hình trình phát, nhấn nút «Chế độ xem» ở cuối màn hình bên cạnh biểu tượng «Bộ cân bằng» để chuyển đổi giữa các chế độ «Hàng đợi trình phát âm thanh», «Lời bài hát» và «Ảnh bìa». Tùy chỉnh này thêm một lớp cá nhân hóa bổ sung cho việc khám phá âm nhạc của bạn.
 
 ![Hình ảnh](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

@@ -21,7 +21,7 @@ aliases:
 ---
 
 
-The Settings screen is the control center of Flacbox. From here you can upgrade to Premium, configure the audio engine (system codecs or FFmpeg), manage your music library, set up the file manager, customize the audio tags editor, enable Home Screen widgets and Apple CarPlay, back up your data, and access help and legal information. Sections are grouped under headers: Purchases & Updates, App Preferences, Help, and Legal & Privacy.
+The Settings screen is the control center of Flacbox. From here you can upgrade to Premium, choose the playback engine (Standard, Universal, or Sound FX), manage your music library, set up the file manager, customize the audio tags editor, enable Home Screen widgets and Apple CarPlay, back up your data, and access help and legal information. Sections are grouped under headers: Purchases & Updates, App Preferences, Help, Feedback & More, and Legal & Privacy.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Settings Main Screen" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -53,10 +53,6 @@ You can also try tapping the Restore Purchases button in the app settings. After
 
 To restore your purchase on a new device, use the Purchases → Restore Purchases menu. You’ll see the list of your purchases. If you don’t see all of them, confirm the device is connected to the same Apple ID that was used to make the purchases, and make sure iCloud is enabled.
 
-## Try Premium for Free
-
-You can upgrade to the Premium version for free, for a limited time, using this menu. Just watch an advertisement or tell your friends about the app to get Premium for free.
-
 ## Purchases
 
 You can restore previous purchases from this menu. If you encounter activation errors, try enabling the Restore Purchases at App Launch option.
@@ -71,29 +67,30 @@ This menu is available after a new version is released. It shows a summary of th
 
 ## Audio Player
 
-This section configures the audio player and the underlying audio engine, including the FFmpeg / system codec choice and Hi-Res audio output options.
+This section configures the audio player and the underlying audio engine, including the playback engine choice and Hi-Res audio output options.
 
 ### General
 
-These settings cover the fundamental aspects of the audio player — playback queue, audio output, and saving the player’s state.
+These settings cover the fundamental aspects of the audio player — playback queue, audio output, and saving the playback queue and playback position.
 
-- **Repeat Mode** — choose how the audio player behaves when a track finishes:
-  - **Repeat All** — replays all the tracks in your queue.
-  - **Repeat One** — repeats only the current track.
-  - **Repeat Stop** — pauses playback when the current track ends.
-  - **Repeat None** — allows your queue to play through without repeating.
-- **Shuffle Mode** — randomize the order of tracks in your queue. You can turn it **Shuffle Off** or **Shuffle On**.
-- **Audio Codec** — choose the audio engine used for playback:
-  - **System Codec + FFmpeg** — prioritizes the system’s audio codec where possible, enhancing compatibility and stability. Pitch correction and audio output sample rate may be limited.
-  - **FFmpeg** — forces the FFmpeg codec for all audio files, unlocking pitch correction and the audio output sample rate.
-- **Audio Output Sample Rate** — adjust the audio output sample rate to optimize sound quality, especially useful with an external DAC. Available values: **44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz,** and **96 kHz**.
+- **Repeat** — choose how the audio player behaves when a track finishes:
+  - **All** — replays all the tracks in your queue.
+  - **One** — repeats only the current track.
+  - **Stop** — pauses playback when the current track ends.
+  - **Deactivated** — allows your queue to play through without repeating.
+- **Shuffle** — randomize the order of tracks in your queue. You can set it to **Deactivated** or **Activated**.
+- **Playback Engine** — choose the audio engine used for playback:
+  - **Standard** — uses the built-in system decoder (AVPlayer) with hardware acceleration and lower battery usage. Pitch correction and audio output sample rate are not available.
+  - **Universal** — uses FFmpeg for all audio files, with support for a wide range of formats, pitch correction, and the audio output sample rate.
+  - **Sound FX** — uses the BASS™ engine, adding audio effects and digital signal processing on top of pitch correction and the audio output sample rate.
+- **Audio Output Sample Rate** — adjust the audio output sample rate to optimize sound quality, especially useful with an external DAC. Available values: **8 kHz, 11.025 kHz, 16 kHz, 22.05 kHz, 44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz, 96 kHz, 176.4 kHz, 192 kHz, 312 kHz, 352.8 kHz,** and **384 kHz**.
 - **Audio Output Number of Channels** — for multichannel audio systems with an external DAC, specify the number of channels: Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround, and SDDS.
 - **Audio Output Preferred IO Buffer Duration** — configure the input / output buffer duration. A typical value for minimizing latency while playing high-resolution audio is around **5 milliseconds (0.005 seconds)**. Test different durations on your target device to find the best balance between low latency and glitch-free playback.
 - **Audio Output Mode (iOS only)** — configure mixed audio output so audio from Flacbox blends with other applications. Detailed instructions are [here](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Save Playback Position** — saves and restores the playback position for songs in your music library.
-- **Save Audio Player State** — preserves the audio player’s state before you close the app, making it easy to resume from where you left off.
+- **Save Playback Queue** — saves the playback queue before you close the app. Tap the play button to restore your last saved playback queue and resume from where you left off.
 
-Once you’ve enabled both **Save Playback Position** and **Save Audio Player State**, open any folder, album, artist, or genre and you’ll see a **Continue Playback** button at the top of the screen.
+Once you’ve enabled both **Save Playback Position** and **Save Playback Queue**, open any folder, album, artist, or genre and you’ll see a **Continue Playback** button at the top of the screen.
 
 ### Personalization
 
@@ -102,9 +99,9 @@ Personalization allows you to customize the look of the audio player screen, cha
 - **Audio Player Screen Style** — configure the positioning of elements on the audio player screen.
 - **Album Covers Scrolling Style** — configure the preferred scrolling style for album covers.
 - **Additional Elements** — enable extra elements on the audio player screen. Audio Format Info shows the now-playing track’s audio info above the artwork; Audio Volume Slider shows the audio output slider below the playback controls.
-- **Main Screen Actions** — configure which buttons should be visible on the main audio player screen by default: Repeat and Shuffle Mode, Next and Previous Song, Skip Time, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Speed, Add Bookmark, Add to Favorites, Comments, and more.
-- **Playback Controls on the Lock Screen** — choose which controls appear on the lock screen. Possible values: Skip Time, Add Bookmark, Add to Favorites.
-- **Skip Time Buttons** — pick the time interval for the Skip Time buttons.
+- **Actions on the Main Screen** — configure which buttons should be visible on the main audio player screen by default: Repeat and Shuffle Mode, Next Track, Previous Track, Skip Time Backward, Skip Time Forward, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Lyrics, Speed, Add Bookmark, Add to Favorites, and more.
+- **Playback Controls on the Lock Screen** — choose which controls appear on the lock screen. Possible values: Skip Time Backward, Skip Time Forward, Add Bookmark, Add to Favorites.
+- **Skip Time Forward** and **Skip Time Backward** — pick the time interval for each skip time button.
 
 ### File Loading
 
@@ -123,7 +120,7 @@ Adjust the playback speed of the audio player from **0.02× to 3.00×**. Tap the
 
 ### Pitch Correction
 
-Change pitch correction settings using the predefined values, or switch to **precise mode** by tapping the button in the top-right corner. Pitch correction is available in the FFmpeg codec path, with a range from **-1000 to +1000**.
+Change pitch correction settings using the predefined values, or switch to **precise mode** by tapping the button in the top-right corner. Pitch correction is available with the Universal and Sound FX playback engines, with a range from **-1000 to +1000**.
 
 ### Playback Cache
 
@@ -137,57 +134,57 @@ Activate a timer to automatically stop playback after a specified period. Tap th
 
 Your music library settings — automatic sync, metadata reading, album cover loading, playlists, recents, and favorites — live here.
 
-### Metadata Reading
+### Metadata Scan
 
 When you add tracks to the library, the **metadata reader** gets to work. This background process reads all metadata from your tracks and organizes them by Artist, Album, Genre, and Composer. You can adjust the speed of metadata reading to load data faster (at the cost of more battery). You can also disable the metadata reader and display file names instead of tag information.
 
 The metadata reader **only updates metadata in your music library** and does not alter the files stored in your cloud account or local storage. To edit metadata in the audio files themselves, use the built-in **tag editor** via the corresponding action in the options menu.
 
-When **Metadata Reading in the Background** is on, the reader continues working in background mode. If the app uses too much energy during audio playback, iOS may suspend it.
+When **Background Scan** is on, the reader continues working in background mode. If the app uses too much energy during audio playback, iOS may suspend it.
 
 If you have a large music collection, perform metadata synchronization on the desktop version of the application and transfer the synchronized music library to iOS using **Backup & Restore**.
 
-When **Normalize Metadata Encoding** is enabled, the app automatically normalizes the encoding of metadata for all songs. This fixes broken tag encodings (for example after editing files on a Windows PC) and prevents incorrect characters from appearing in track information.
+When **Normalize Encoding of Metadata** is enabled, the app automatically normalizes the encoding of metadata for all songs. This fixes broken tag encodings (for example after editing files on a Windows PC) and prevents incorrect characters from appearing in track information.
 
 **Reload Metadata** flags every file in your music library as having missing metadata, which causes the metadata reader to refresh every record.
 
-**Start Metadata Reading** triggers the metadata reader manually. Progress is shown below the action.
+**Start Metadata Scan** triggers the metadata reader manually. Progress is shown below the action.
 
-### Online Synchronization
+### Cloud Storage Scan
 
-Automatic online music sync adds tracks from connected cloud services to the music library automatically. To enable it, open the music library settings and select sync folders.
+Automatic online music sync adds tracks from connected cloud services to the music library automatically. To enable it, open **Settings → Library → Cloud Storage Scan** and select **Cloud Folders**.
 
-With this option enabled, the application scans the selected folders, identifies supported audio files, and adds them to your library. Start or stop synchronization with the corresponding menu action.
+With this option enabled, the application scans the selected folders, identifies supported audio files, and adds them to your library. Start or stop the scan with the **Start Scan** / **Stop Scan** action.
 
-Online sync runs only when the app is in the foreground, so syncing a large library can take a while. To speed things up, keep Flacbox open, plug your device into power, and enable **Settings → Screen → Always Active**.
+Online sync runs only when the app is in the foreground, so syncing a large library can take a while. To speed things up, keep Flacbox open, plug your device into power, and enable **Settings → Window → Prevent Screen Lock**.
 
 Alternatively, perform online sync on the desktop version of the app and transfer the result to iOS using **Backup & Restore**.
 
-You can also choose how often online sync runs. Setting the interval to **Immediately** triggers a sync every time you open the application.
+You can also choose how often the scan runs with **Scan Interval**. Setting the interval to **Immediately** triggers a sync every time you open the application.
 
-### Offline Synchronization
+### Local Storage Scan
 
-Configure offline music synchronization.
+Configure local storage scanning and offline music synchronization.
 
 #### Synchronized Offline Folders
 
-When you mark an online folder on your cloud server as available offline (using the **More Actions** menu), it appears here. The folder content is downloaded to **Local Files → Offline Folders**. When the online folder changes (files added, removed, or updated), the app checks for changes and updates the local copy on your device.
+When you mark an online folder on your cloud server as available offline (using **Enable Offline Mode** in the **More Actions** menu), it appears here. The folder content is downloaded to **Local Files → Offline Folders**. When the online folder changes (files added, removed, or updated), the app checks for changes and updates the local copy on your device. The list of offline folders is located in **Settings → File Manager → Synchronized Offline Folders**.
 
 On this screen you can manually start offline folder synchronization, reveal the offline folder in its enclosing folder, and disable offline mode for the folder. Disabling offline mode removes all local copies of files from your device.
 
 #### Time Interval
 
-Choose how often the app checks offline folders for modifications.
+Choose how often the app checks offline folders for modifications. This option is located in **Settings → File Manager → Offline Folders Synchronization Interval**.
 
-#### Start Local Folders Scanning
+#### Local Folders Scan
 
-Scan all local folders in the application **Documents** directory for supported audio files. Found files are added to the music library automatically. Files located on your device but outside of the application Documents directory must be added to the music library manually, as the app cannot access them due to iOS / macOS security restrictions.
+Tap **Start Scan** to scan all local folders in the application **Documents** directory for supported audio files. Found files are added to the music library automatically. Files located on your device but outside of the application Documents directory must be added to the music library manually, as the app cannot access them due to iOS / macOS security restrictions.
 
 **Important:** It is advisable to periodically initiate offline music synchronization to keep your music library updated with your local files.
 
 ### Personalization
 
-Configure the music library screen style. Three options are available: **Plain Menu, Grouped Menu, Tabbed Menu**. You can also enable or disable album covers in the album details screen.
+Configure the music library screen style. Two options are available: **Plain Menu** and **Tabbed Menu**. You can also enable or disable album covers in the album details screen.
 
 ### Album Covers
 
@@ -196,7 +193,7 @@ Configure how the application loads and stores album artwork.
 - **Network Type** — pick **Wi-Fi** or **Wi-Fi & Cellular Data** for cover downloads.
 - **Load Album Covers for Online Files** — when enabled, embedded album covers are loaded for files stored in cloud storage. This may use additional network data.
 - **Search in the Folder** — when enabled, if a track has no embedded cover, the app looks for JPEG or PNG images in the same folder and uses them as the album artwork.
-- **Cover Quality** — select the quality of album covers stored on your device.
+- **Quality** — select the quality of album covers stored on your device.
 - **Show in Folder** — open the folder where album covers are cached.
 - **Delete All** — delete cached album covers to free up storage and force the app to reload them on demand.
 
@@ -209,8 +206,8 @@ Enable the option to add the same song to a playlist twice. By default, this opt
 Manage your recently played songs list.
 
 - **Delete List** — delete the entire list of recently played songs.
-- **Change List Size** — set the number of items that appear in the list.
-- **Export Songs List** — export your recently played songs list as M3U, CSV, or TXT. Detailed instructions are available [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Number of Items in the List** — set the number of items that appear in the list.
+- **Export List** — export your recently played songs list as M3U, CSV, or TXT. Detailed instructions are available [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorites
 
@@ -218,9 +215,9 @@ Manage the list of your favorite songs.
 
 - **Simultaneous Editing** — when enabled, adding a song to favorites adds it both in the music library and the files section simultaneously.
 - **Delete List** — delete the entire list of favorite songs.
-- **Export Songs List** — like Recents, export favorites as M3U, CSV, or TXT.
+- **Export List** — like Recents, export favorites as M3U, CSV, or TXT.
 
-### Delete Music Library
+### Delete Library
 
 Erase the music library database. Your music files on storage are left untouched.
 
@@ -232,11 +229,11 @@ Activate the passcode screen to protect your application data with a 4-digit num
 
 The File Manager section controls how files are transferred, stored, and previewed.
 
-### File Transfers
+### Network Type for File Transfers
 
 Choose your network preference for downloading files to your device.
 
-### Maximum Number of Parallel Tasks
+### Parallel File Transfer Limit
 
 Set the number of parallel download threads. A higher number speeds up downloads but uses more battery.
 
@@ -254,13 +251,13 @@ Choose the default downloads directory, or have the app prompt you every time.
 
 ### Synchronized Offline Folders
 
-Manage offline sync for selected folders. To enable offline sync, tap the three-dots button next to a folder and select **Available Offline Mode**. New files added to the cloud folder are downloaded to your device automatically. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Manage offline sync for selected folders. To enable offline sync, tap the three-dots button next to a folder and select **Enable Offline Mode**. New files added to the cloud folder are downloaded to your device automatically. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Time Interval
+### Offline Folders Synchronization Interval
 
 Choose how often offline folders are synchronized. **Immediately** triggers a sync every time you open the app.
 
-### Show Full Filenames
+### Show All Filename Extensions
 
 Show complete filenames, including extensions, in the file manager.
 
@@ -268,15 +265,15 @@ Show complete filenames, including extensions, in the file manager.
 
 Disable online file editing to switch to read-only mode for connected cloud services and prevent accidental deletions. This action removes file editing operations from the user interface.
 
-### Copy Files When Opening
+### When You Open External Files in This App
 
 Specify how the app handles imported files from other applications.
 
-### Thumbnails for Files
+### Thumbnail Storage
 
 Manage and delete generated file thumbnails to free up storage space.
 
-### Delete Temporary Files
+### Temporary Files
 
 Clear the application’s cache folder to reclaim storage space.
 
@@ -292,11 +289,11 @@ Choose the scaling method used when an album cover is saved into audio tags.
 
 When enabled, the application automatically updates a file’s metadata on the cloud server after you finish editing it.
 
-### Delete File After Editing Online
+### Edit Online Files
 
-Choose whether the application should delete the downloaded copy after finishing the edit of an online file on a cloud server.
+Choose whether the application should delete the downloaded copy after finishing the edit of an online file on a cloud server: **Always Delete Downloaded File** or **Do Not Delete Downloaded File**.
 
-### Main Screen Buttons
+### Buttons on the Main Screen
 
 Choose which buttons are visible on the main screen of the audio tags editor.
 
@@ -316,21 +313,17 @@ Change CarPlay settings here. This menu is also available inside the CarPlay int
 
 Configure sort options for all CarPlay screens.
 
-### Content Loading Limit
+### Items per Page
 
 Choose whether the app uses pagination on the CarPlay screen. Pagination keeps menus responsive on large libraries.
 
-### Menu Icons Gradient Color
+### Color Scheme
 
 Select the color scheme for the CarPlay home screen.
 
 ### Show Images
 
 Disable images on the CarPlay screen to optimize loading speed and reduce memory usage on large libraries.
-
-### Pause Playback When Connected
-
-Enable this to avoid sudden loud audio when you connect your device to CarPlay.
 
 ## Wi-Fi Drive
 
@@ -340,13 +333,9 @@ Activate **Wi-Fi Drive** to transfer files from a computer to your device using 
 
 Customize the user interface to suit your preferences.
 
-### Application Icon
-
-Choose an alternate application icon for your Home Screen (Premium).
-
 ### Color Scheme
 
-Pick the user interface theme and enable dark mode. When **Default** is selected, the application follows the device-wide appearance settings.
+Pick the user interface theme and enable dark mode. When **Automatic** is selected, the application follows the device-wide appearance settings.
 
 ### Background Style
 
@@ -356,7 +345,7 @@ Modify the background style of the application. Currently the only option is **B
 
 Tune how items are displayed in lists. Useful on small screens — you can let the app adjust row height automatically based on content, or show smaller icons in list cells to give text more space.
 
-### Content Loading Limit
+### Items per Page
 
 By default the application uses pagination to speed up content loading. You can disable pagination to load everything at once.
 
@@ -364,13 +353,13 @@ By default the application uses pagination to speed up content loading. You can 
 
 Change the presentation style of the **Local Files** section.
 
-### Music Library Screen Style
+### Library Screen Style
 
-Customize the look of the **Music Library** screen.
+Customize the look of the **Library** screen. This option is located in **Settings → Library → Personalization**.
 
 ### Audio Player Screen Style
 
-Configure the look of the **Audio Player** screen.
+Configure the look of the **Audio Player** screen. This option is located in **Settings → Audio Player → Personalization**.
 
 ### Context Menu Style
 
@@ -378,9 +367,13 @@ Choose the style of the context menu shown when you tap the **More Actions** but
 
 ## Window
 
-Available on Mac and Catalyst. Configure window-related preferences such as default size and behavior on launch.
+Configure window-related preferences.
 
-## Screen
+### New Window
+
+Open an additional application window to work in multiple views side by side (available on devices that support multiple windows).
+
+### Prevent Screen Lock
 
 Choose whether the screen should stay active while you are using the application. Useful when scanning large libraries or doing prolonged tag-editing work.
 
@@ -392,7 +385,7 @@ Activate **Text Mode** to hide all images in the user interface. Text Mode is en
 
 Change the application language and override the system default. The change applies after you fully quit and reopen Flacbox. Currently supported localizations include: Afrikaans, Akan, Albanian, Amharic, Arabic, Armenian, Assamese, Aymara, Azerbaijani, Bambara, Bangla, Basque, Belarusian, Bosnian, Bulgarian, Burmese, Catalan, Cebuano, Chinese (Simplified), Chinese (Traditional), Corsican, Croatian, Czech, Danish, Dhivehi, Dogri, Dutch, English, Esperanto, Estonian, Ewe, Filipino, Finnish, French, Galician, Ganda, Georgian, German, Greek, Guarani, Gujarati, Haitian Creole, Hausa, Hawaiian, Hebrew, Hindi, Hmong, Hungarian, Icelandic, Igbo, Iloko, Indonesian, Irish, Italian, Japanese, Javanese, Kannada, Kazakh, Khmer, Kinyarwanda, Korean, Krio, Kurdish, Kurdish Sorani, Kyrgyz, Lao, Latin, Latvian, Lingala, Lithuanian, Luxembourgish, Macedonian, Maithili, Malagasy, Malay, Malayalam, Maltese, Māori, Marathi, Mizo, Mongolian, Nepali, Northern Sotho, Norwegian Bokmål, Nyanja, Odia, Oromo, Pashto, Persian, Polish, Portuguese, Punjabi, Romanian, Russian, Samoan, Sanskrit, Scottish Gaelic, Serbian, Shona, Sindhi, Sinhala, Slovak, Slovenian, Somali, Southern Sotho, Spanish, Sundanese, Swahili, Swedish, Tajik, Tamil, Tatar, Telugu, Thai, Tsonga, Turkish, Turkmen, Ukrainian, Urdu, Uyghur, Uzbek, Vietnamese, Welsh, Xhosa, Yiddish, Yoruba, Zulu.
 
-## Backup & Restore
+## Backup and Restore
 
 Use this feature to back up all of your application data or migrate it to another device. You can choose what to include:
 
@@ -406,7 +399,7 @@ To restore application data on a new device, move the backup file to the new dev
 
 Detailed step-by-step instructions: [How to Transfer Your Music Library Between Devices: Step-by-Step Guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Help
+## User Guide
 
 Access the application guide for assistance and guidance on using the app effectively.
 
@@ -422,7 +415,7 @@ Have feedback or need assistance? Send your feedback to our support team directl
 
 Share the application with your friends to spread the word.
 
-## Discover More Apps
+## Get More Apps
 
 Explore other apps from Everappz.
 

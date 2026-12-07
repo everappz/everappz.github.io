@@ -47,10 +47,10 @@ Menghidupkannya akan menunjukkan amaran ringkas kerana ia membenarkan orang lain
 
 Jika anda melihat peranti yang tidak anda kenali:
 
-1. Pada skrin Perkongsian, cari ia di bawah **Siapa yang Bersambung**.
+1. Pada skrin Perkongsian, cari ia di bawah **Siapa Bersambung**.
 2. Ketik butang lebih tindakannya dan pilih **Sekat peranti ini**.
 
-Peranti yang disekat disenaraikan dalam **Tetapan -> Perkongsian -> Akses -> Peranti Disekat**, tempat anda boleh **nyahsekat** satu atau **Nyahsekat Semua**. Penyekatan akan mengikuti peranti walaupun alamat rangkaiannya berubah (untuk sambungan Pelayar, Komputer dan TV).
+Peranti yang disekat disenaraikan dalam **Tetapan -> Perkongsian -> Akses -> Peranti Disekat**, tempat anda boleh **nyahsekat** satu atau **Nyahsekat Semua Peranti**. Penyekatan akan mengikuti peranti walaupun alamat rangkaiannya berubah (untuk sambungan Pelayar, Komputer dan TV).
 
 ## Tong sampah lawan padam kekal
 

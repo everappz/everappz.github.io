@@ -27,7 +27,7 @@ Pridajte hudbu pomocou [WiFi Drive](/docs/howto/how-to-transfer-music-from-compu
 
 ## Zmeňte režim zvukového výstupu
 
-Otvorte "Nastavenia" aplikácie - "Zvukový prehrávač" - "Všeobecné" - "Režim zvukového výstupu" a zmeňte ho na "Zmiešaný režim".
+Otvorte "Nastavenia" aplikácie - "Audio prehrávač" - "Všeobecné" - "Režim audio výstupu" a zmeňte ho na "Zmiešaný režim".
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="Režim zvukového výstupu - Zmiešaný" width="400" >}}
 

@@ -1,10 +1,10 @@
 ---
 title: "Ses Oynatıcı"
 date: 2020-01-01
-description: "Evermusic'te oynatmayı kontrol etmeyi, oynatıcı kuyruğunu yönetmeyi, ekolayzer, AirPlay, Google Cast, ses yer imleri ve daha fazlasını kullanmayı öğrenin."
+description: "Evermusic'te oynatmayı kontrol etmeyi, oynatıcı kuyruğunu yönetmeyi, ekolayzır, AirPlay, Google Cast, ses yer imleri ve daha fazlasını kullanmayı öğrenin."
 keywords: [
   "Evermusic", "oynatıcı", "ses oynatıcı", "kuyruk kontrolü",
-  "ekolayzer", "uyku zamanlayıcı", "Google Cast", "AirPlay",
+  "ekolayzır", "uyku zamanlayıcı", "Google Cast", "AirPlay",
   "ses yer imleri", "müzik oynatıcı özellikleri", "LRC sözler"
 ]
 tags: ["evermusic", "guide", "player"]
@@ -12,7 +12,7 @@ readingTime: 11
 ---
 
 
-Oynatıcı, oynatıcı kuyruğunu ve ekolayzer, uyku zamanlayıcısı, ses yer imleri ve daha fazlası gibi oynatma özelliklerini kontrol edebileceğiniz ana uygulama ekranıdır. Bu fonksiyonlarda nasıl gezineceğinize ve bunları nasıl kullanacağınıza daha yakından bakalım.
+Oynatıcı, oynatıcı kuyruğunu ve ekolayzır, uyku zamanlayıcısı, ses yer imleri ve daha fazlası gibi oynatma özelliklerini kontrol edebileceğiniz ana uygulama ekranıdır. Bu fonksiyonlarda nasıl gezineceğinize ve bunları nasıl kullanacağınıza daha yakından bakalım.
 
 ## Oynatıcıya Erişim
 
@@ -28,18 +28,18 @@ En popüler ses formatları desteklenmektedir: mpeg, aifc, 3gp, avi, aif, latm, 
 
 ## Oynatma Kontrolleri
 
-Oynatıcı ekranının alt kısmında oynatma kontrollerini bulacaksınız. Bunlar "Oynat", "Duraklat", "Sonraki Parça" ve "Önceki Parça" gibi düğmeleri içerir. Uygulama ayarlarında etkinleştirilebilen "Sonraki 30 sn" ve "Önceki 30 sn" gibi varsayılan olarak gizlenmiş bazı kontroller de bulunur. İleri veya geri sarmak için Sonraki/Önceki Parça düğmeleriyle dokunup tutma hareketi kullanın. Parçanın belirli bir bölümüne atlamak istediğinizde oynatma kaydırıcısını kullanın.
+Oynatıcı ekranının alt kısmında oynatma kontrollerini bulacaksınız. Bunlar "Oynat", "Duraklat", "Sonraki Parça" ve "Önceki Parça" gibi düğmeleri içerir. Uygulama ayarlarında etkinleştirilebilen "İleri atla" ve "Geri atla" gibi varsayılan olarak gizlenmiş bazı kontroller de bulunur. İleri veya geri sarmak için Sonraki/Önceki Parça düğmeleriyle dokunup tutma hareketi kullanın. Parçanın belirli bir bölümüne atlamak istediğinizde oynatma kaydırıcısını kullanın.
 
 ## Tekrar ve Karıştır
 
 Tekrar modunu değiştirmek istediğinizde, tekrar düğmesine basit bir dokunuş işe yarar. Birkaç seçeneğiniz var:
 
-- "Tümünü Tekrarla" – oynatıcı kuyruğunuzdaki tüm parçaları döngüye almak için.
-- "Birini Tekrarla" – yalnızca mevcut parçayı tekrarlamak için.
-- "Tekrarı Durdur" – mevcut parça bittiğinde oynatmayı duraklatmak için.
-- "Tekrar Yok" – kuyruğunuzun tekrar etmeden çalmasına izin vermek için.
+- "Tekrarla: Tümü" – oynatıcı kuyruğunuzdaki tüm parçaları döngüye almak için.
+- "Tekrarla: Bir" – yalnızca mevcut parçayı tekrarlamak için.
+- "Tekrarla: Durdur" – mevcut parça bittiğinde oynatmayı duraklatmak için.
+- "Tekrarla: Devre Dışı Bırakıldı" – kuyruğunuzun tekrar etmeden çalmasına izin vermek için.
 
-Biraz rastgelelik istiyorsanız "Karıştır" seçeneği tercihinidir. Kuyruğunuzdaki parçaların sırasını karıştırır ve her seferinde taze bir dinleme deneyimi sunar. "Karıştırma kapalı" ve "Karıştırma açık" arasında kolayca geçiş yapabilirsiniz.
+Biraz rastgelelik istiyorsanız "Karıştır" seçeneği tercihinidir. Kuyruğunuzdaki parçaların sırasını karıştırır ve her seferinde taze bir dinleme deneyimi sunar. "Karıştır: Devre Dışı Bırakıldı" ve "Karıştır: Etkinleştirildi" arasında kolayca geçiş yapabilirsiniz.
 
 ## Ses Seviyesi Kontrolü
 
@@ -60,13 +60,13 @@ Google Cast kullananlar için, ses oynatıcı ekranının alt kısmında veya Se
 
 Öte yandan, AirPlay'i tercih ediyorsanız ses oynatıcı ekranının alt kısmında veya ekranın alt kısmındaki ses düğmesine dokunarak erişebileceğiniz Ses Ayarları ekranında AirPlay düğmesini arayın. Üzerine hızlı bir dokunuş, ses içeriğinizi akışa almak istediğiniz mevcut cihazı seçmenizi sağlar. Uygulama AirPlay2 teknolojisini de destekler ve ses içeriğini aynı anda birden fazla AirPlay cihazında paylaşmanızı sağlar.
 
-## Ses Ekolayzer
+## Ses Ekolayzırı
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="10 Bantlı Ses Ekolayzer" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="10 Bantlı Ses Ekolayzır" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic, iPod tarzı ön ayarlar, ön yükselticisi ve manuel ekolayzer ayarları ile birlikte gelen 10 bantlı bir ekolayzer ile donatılmıştır. Ekolayzerı etkinleştirmek için alt araç çubuğundaki "Ekolayzer" düğmesine dokunun ve sağ üst köşedeki anahtar kontrolünü açın. "Akustik", "Bas Güçlendirici", "Klasik" ve daha fazlası gibi çeşitli önceden tanımlanmış ekolayzer ön ayarlarından seçim yapabilirsiniz. Ses meraklısıysanız, kaydırıcılar kullanarak her frekans bandını ince ayarlama özelliğini takdir edeceksiniz. Kendi ses ekolayzer ön ayarlarınızı oluşturup kaydedebilirsiniz. Bir parça yeterince yüksek değilse ön yükselticinin kazancını da ayarlayabilirsiniz. Ekolayzerın nasıl kullanılacağı hakkında daha ayrıntılı talimatlarımız [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) mevcuttur.
+Evermusic, iPod tarzı ön ayarlar, ön amplifikatör ve manuel ekolayzır ayarları ile birlikte gelen 10 bantlı bir ekolayzır ile donatılmıştır. Ekolayzırı etkinleştirmek için alt araç çubuğundaki "Ses ekolayzırı" düğmesine dokunun ve sağ üst köşedeki anahtar kontrolünü açın. "Acoustic", "Bass Booster", "Classical" ve daha fazlası gibi çeşitli önceden tanımlanmış ekolayzır ön ayarlarından seçim yapabilirsiniz. Ses meraklısıysanız, kaydırıcılar kullanarak her frekans bandını ince ayarlama özelliğini takdir edeceksiniz. Kendi ses ekolayzır ön ayarlarınızı oluşturup kaydedebilirsiniz. Bir parça yeterince yüksek değilse ön amplifikatör kazancını da ayarlayabilirsiniz. Ekolayzırın nasıl kullanılacağı hakkında daha ayrıntılı talimatlarımız [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) mevcuttur.
 
 ## Oynatıcı Modu Araç Çubuğu
 
@@ -77,7 +77,7 @@ Evermusic, iPod tarzı ön ayarlar, ön yükselticisi ve manuel ekolayzer ayarla
 Birkaç oynatıcı ekranı stili için navigasyon çubuğunun hemen altında, oynatıcı ekranının en üstünde bir oynatıcı modu araç çubuğu bulacaksınız. Bu kullanışlı araç çubuğu üç düğme barındırır.
 
 - "Ara" – Oynatıcı kuyruğunuzdaki belirli bir parçayı hızlıca bulmak için ideal.
-- "Oynatma hızı kontrolü" – Oynatma hızınızı 0,02x'ten 3,00x'e kadar herhangi bir yerde ayarlayın. Sesli kitapları ve dersleri beğenenler için mükemmel. Varsayılan hız ayarlarına dönmek için "Normal" hıza dokunmanız yeterlidir.
+- "Oynatma hızı kontrolü" – Oynatma hızınızı 0,02x'ten 3,00x'e kadar herhangi bir yerde ayarlayın. Sesli kitapları ve dersleri beğenenler için mükemmel. Varsayılan hız ayarlarına dönmek için "Normal hız" seçeneğine dokunmanız yeterlidir.
 
 ## Ses Yer İmleri
 
@@ -106,8 +106,8 @@ Parça yorumlarını ve gömülü sözleri ve LRC dosyalarını görüntülemek 
 1. Ayarlar'ı açın.
 2. Ses Oynatıcı'ya gidin.
 3. Kişiselleştirme'yi seçin.
-4. Ana ekrandaki Düğmeler'e dokunun.
-5. Yorumlar'ı etkinleştirin.
+4. Ana ekrandaki işlemler'e dokunun.
+5. Şarkı Sözleri'ni etkinleştirin.
 
 Sözlerin nasıl görüntüleneceğine dair tam talimatlarımız [burada](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac) mevcuttur.
 
@@ -119,18 +119,18 @@ Sözlerin nasıl görüntüleneceğine dair tam talimatlarımız [burada](/docs/
 
 Ses oynatıcı kuyruğunuzdaki her şarkının, parça başlığının yakınındaki üç nokta düğmesine dokunarak erişebileceğiniz daha fazla eylem içeren bir menüsü vardır. Mevcut eylemler şunlardır:
 
-- **Sonra oynat**: Şarkıyı oynatıcı kuyruğunun en üstüne ekler.
+- **Sıradaki olarak oynat**: Şarkıyı oynatıcı kuyruğunun en üstüne ekler.
 - **Çalma listesine ekle**: Şarkıyı yeni bir çalma listesi oluşturma seçeneğiyle bir çalma listesine ekler.
 - **Favorilere ekle**: Hızlı erişim için şarkıyı favori olarak işaretler.
-- **İndir**: Şarkıyı yerel dosyalara kaydeder ve 'Yerel Dosyalar' sekmesinde ve 'Çevrimdışı Müzik' bölümünde görünür.
+- **İndir**: Şarkıyı yerel dosyalara kaydeder ve 'Yerel Dosyalar' sekmesinde ve kütüphanenin 'Yerel dosyalar' bölümünde görünür.
 - **Ses etiketlerini düzenle**: Eksik meta verileri düzeltmek için yerleşik ses etiketi düzenleyicisini açar ve şarkıyı depolama alanınızda değiştirir.
 - **Klasörde göster**: Ses dosyasının depolandığı klasörü gösterir.
 - **Finder'da göster**: Mac'inizden aktarılan dosyalar için bu eylem, ses dosyasının Mac'inizde bulunduğu klasörü gösterir.
 - **Şurada aç**: Ses dosyasını başka bir uygulamaya aktarır.
 - **Kuyruktan sil**: Seçilen şarkıyı ses oynatıcı kuyruğundan kaldırır.
-- **Bulut hizmetinden sil**: Şarkıyı hem müzik kütüphanesinden hem de bulut depolama alanından siler (bu işlemin geri alınamaz olduğunu lütfen unutmayın).
+- **Bulut depolamadan sil**: Şarkıyı hem müzik kütüphanesinden hem de bulut depolama alanından siler (bu işlemin geri alınamaz olduğunu lütfen unutmayın).
 - **Yerel dosyalardan sil**: Şarkıyı hem müzik kütüphanesinden hem de yerel depolama alanından siler (bu işlemin geri alınamaz olduğunu lütfen unutmayın).
-- **Müzik kütüphanesinden sil**: Şarkıyı müzik kütüphanenizden siler ve dosyayı depolama alanında tutar.
+- **Kütüphaneden sil**: Şarkıyı müzik kütüphanenizden siler ve dosyayı depolama alanında tutar.
 
 ## Ek Oynatıcı Eylemleri
 
@@ -139,11 +139,11 @@ Ek eylemleri görmek için şu anda çalınan parça başlığının sol tarafı
 - **Oynatmaya Devam Et**: Kuyruk ve medya pozisyonu dahil kaldığınız yerden devam edin. Bu özellikle sesli kitaplar için kullanışlıdır ve uygulama ayarlarından etkinleştirilebilir.
 - **Ara**: Ses oynatıcı kuyruğunuzda belirli bir parçayı hızlıca bulun.
 - **Yer İmleri**: Oluşturulan ses yer imlerinin listesini görüntüleyin.
-- **Yorumlar**: Parça yorumlarını ve gömülü sözleri ve LRC dosyalarını görüntüleyin.
+- **Şarkı Sözleri**: Parça yorumlarını ve gömülü sözleri ve LRC dosyalarını görüntüleyin.
 - **Hız**: Oynatma hızını tercihlerinize göre ayarlayın.
-- **Son Çalınanlar**: Son çalınan şarkıların listesine erişin.
+- **Son Kullanılanlar**: Son çalınan şarkıların listesine erişin.
 - **Favoriler**: Favori şarkılar koleksiyonunuzu görüntüleyin.
-- **Ses Ekolayzer**: Ses ekolayzerını etkinleştirin.
+- **Ses Ekolayzırı**: Ses ekolayzırını etkinleştirin.
 - **Uyku Zamanlayıcısı**: Belirli bir aralıktan sonra oynatmayı durdurmak için bir zamanlayıcı ayarlayın. Müziğinizle uyumak istediğiniz anlar için idealdir.
 - **Kuyruğu Çalma Listesine Kaydet**: Mevcut ses oynatıcı kuyruğunu bir çalma listesine kaydetmenizi sağlar.
 - **Kuyruğu Sil**: Oynatıcı kuyruğunuzu temizleyin ve oynatmayı durdurun.
@@ -189,28 +189,28 @@ Oynatma kuyruğu, ses çıkışı ve durum kaydetme için genel ses oynatıcı a
 **Mevcut seçenekler:**
 
 - **Tekrar modu**: Parça oynatmayı bitirdiğinde ses oynatıcı davranışını belirtmek için tekrar modunu değiştirin. Birkaç seçeneğiniz var:  
-  - "Tümünü Tekrarla" – oynatıcı kuyruğunuzdaki tüm parçaları döngüye almak için.  
-  - "Birini Tekrarla" – yalnızca mevcut parçayı tekrarlamak için.  
-  - "Tekrarı Durdur" – mevcut parça bittiğinde oynatmayı duraklatmak için.  
-  - "Tekrar Yok" – kuyruğunuzun tekrar etmeden çalmasına izin vermek için.
+  - "Tekrarla: Tümü" – oynatıcı kuyruğunuzdaki tüm parçaları döngüye almak için.  
+  - "Tekrarla: Bir" – yalnızca mevcut parçayı tekrarlamak için.  
+  - "Tekrarla: Durdur" – mevcut parça bittiğinde oynatmayı duraklatmak için.  
+  - "Tekrarla: Devre Dışı Bırakıldı" – kuyruğunuzun tekrar etmeden çalmasına izin vermek için.
 
-- **Karıştırma modu**: Parçaların sırasını rastgele değiştirin. Bu eylem kuyruktaki parçaların sırasını değiştirir ve parçalar yeni sırayla birer birer çalınır. Mevcut değerler: "Karıştırma kapalı", "Karıştırma açık".
+- **Karıştırma modu**: Parçaların sırasını rastgele değiştirin. Bu eylem kuyruktaki parçaların sırasını değiştirir ve parçalar yeni sırayla birer birer çalınır. Mevcut değerler: "Karıştır: Devre Dışı Bırakıldı", "Karıştır: Etkinleştirildi".
 
-- **Ses işlemcisi**: Olası değerler: AVFoundation ve CoreAudio. Varsayılan olarak AVFoundation ses işlemcisi kullanılır. Ancak iOS 17.0-17.6 sürümlerinde AVFoundation ses işlemcisindeki bilinen bir sorun nedeniyle çapraz geçiş oynatma özelliği ve ses ekolayzer aynı anda kullanılamaz. iOS 17.0-17.6'da hem çapraz geçiş oynatma hem de ses ekolayzerını kullanmak için CoreAudio ses işlemcisine geçin.
+- **Oynatma altyapısı**: Olası değerler: Standart (AVFoundation) ve Ses Efektleri (CoreAudio). Varsayılan olarak Standart oynatma altyapısı kullanılır. Çapraz geçişli çalma, uzamsal ses ve ses tonu algoritması yalnızca Standart ile çalışır; boşluksuz çalma, ses efektleri, perde düzeltme ile ses çıkışı örnekleme hızı ve kanal sayısı yalnızca Ses Efektleri ile çalışır. Çapraz geçişi veya boşluksuz çalmayı açtığınızda uygulama, bunu destekleyen altyapıya geçer. Ses ekolayzırı her iki altyapıyla da çalışır; ancak iOS 17.0-17.6 yüklü iPhone ve iPad'de, bilinen bir iOS sorunu nedeniyle çapraz geçişle birlikte kullanılamaz.
 
-- **Ses çıkışı örnekleme hızı**: Ses çıkışı örnekleme hızını 8KHz'den 384KHz'e ayarlamanıza olanak tanır. Bu özellik, CoreAudio ses işlemcisi seçilmişse mevcuttur.
+- **Ses çıkışı örnekleme hızı**: Ses çıkışı örnekleme hızını 8KHz'den 384KHz'e ayarlamanıza olanak tanır. Bu özellik, Ses Efektleri oynatma altyapısı seçilmişse mevcuttur.
 
-- **Ses çıkışı kanal sayısı**: Ses çıkışı kanal sayısını ayarlamanıza olanak tanır. Olası değerler MONO ve STEREO'dur. Bu özellik, CoreAudio ses işlemcisi seçilmişse mevcuttur.
+- **Ses çıkışı kanal sayısı**: Ses çıkışı kanal sayısını ayarlamanıza olanak tanır. Olası değerler MONO ve STEREO'dur. Bu özellik, Ses Efektleri oynatma altyapısı seçilmişse mevcuttur.
 
-- **Ses perdesi algoritması**: Perde düzeltme için uygulanacak ses perdesi algoritmasını ayarlamanıza olanak tanır. Mevcut değerler 'Zaman Alanı', 'Spektral' ve 'Varispeed'dir. Oynatma hızını artırmanız gerekiyorsa kullanışlıdır.
+- **Ses tonu algoritması**: Perde düzeltme için uygulanacak ses perdesi algoritmasını ayarlamanıza olanak tanır. Mevcut değerler 'Zaman Alanı', 'Spektral' ve 'Varispeed'dir. Oynatma hızını artırmanız gerekiyorsa kullanışlıdır.
 
-- **Mekansal ses**: Mekansal ses, daha sürükleyici bir ses deneyimi oluşturmak için psiko-akustik yöntemler kullanır. Olası değerler: Devre dışı, Mono ve Stereo, Çok kanallı, Mono Stereo Çok kanallı.
+- **Uzamsal ses**: Uzamsal ses, daha sürükleyici bir ses deneyimi oluşturmak için psiko-akustik yöntemler kullanır. Olası değerler: Devre Dışı Bırakıldı, Mono ve Stereo, Çok kanallı, Mono, stereo ve çok kanallı.
 
-- **Ses çıkışı modu**: (yalnızca iOS'ta mevcuttur) Bu uygulamadan gelen sesin diğer uygulamalarla karışmasını sağlamak için karışık ses çıkışı modunu ayarlamanıza olanak tanır. [Talimatlar burada mevcuttur].
+- **Ses çıkış modu**: (yalnızca iOS'ta mevcuttur) Bu uygulamadan gelen sesin diğer uygulamalarla karışmasını sağlamak için karışık ses çıkışı modunu ayarlamanıza olanak tanır. [Talimatlar burada mevcuttur].
 
 - **Oynatma konumunu kaydet**: Uygulamanın müzik kütüphanenizdeki şarkılar için oynatma konumunu kaydedip geri yüklemesini sağlar.
 
-- **Ses oynatıcı durumunu kaydet**: Uygulamayı kapatmadan önce ses oynatıcı durumunuzu kaydeder.
+- **Oynatma kuyruğunu kaydet**: Uygulamayı kapatmadan önce oynatma kuyruğunuzu kaydeder.
 
 Bu özelliklerin ikisini de etkinleştirdikten sonra Evermusic'te herhangi bir klasör, albüm, sanatçı veya tür açın. Ekranın üst kısmında 'Oynatmaya Devam Et' düğmesini göreceksiniz. Devam etmek için dokunun.
 
@@ -218,10 +218,10 @@ Bu özelliklerin ikisini de etkinleştirdikten sonra Evermusic'te herhangi bir k
 
 Ses oynatıcı ekranının görünümünü özelleştirmenizi ve atlama süresi kontrollerini yapılandırmanızı sağlar.
 
-- **Ses Oynatıcı Ekranı Stili**: Ses oynatıcının ana ekranındaki bileşenlerin konumunu seçin.
+- **Ses Oynatıcı Ekran Stili**: Ses oynatıcının ana ekranındaki bileşenlerin konumunu seçin.
 - **Albüm Kapağı Kaydırma Stili**: Tercih edilen albüm kapağı kaydırma stilini seçin.
 - **Ek Öğeler**: Ses oynatıcı ekranında görüntülemek için 'Ses Formatı Bilgisi' ve 'Ses Seviyesi Kaydırıcısı'nı etkinleştirin.
-- **Ana Ekran Eylemleri**: Tekrar, Karıştır, Uyku Zamanlayıcısı, Chromecast, AirPlay, Yer İmleri, Hız, Sözler gibi görünür düğmeleri seçin.
+- **Ana ekrandaki işlemler**: Tekrar, Karıştır, Uyku Zamanlayıcısı, Chromecast, AirPlay, Yer İmleri, Hız, Şarkı Sözleri gibi görünür düğmeleri seçin.
 - **Kilit Ekranındaki Oynatma Kontrolleri**: Kilit ekranında Zamanı Atla, Yer İmi Ekle, Favorilere Ekle ve diğer kontrolleri etkinleştirin.
 - **Zaman Atla Düğmeleri**: Atlama düğmeleri için zaman aralığını seçin.
 
@@ -230,23 +230,23 @@ Ses oynatıcı ekranının görünümünü özelleştirmenizi ve atlama süresi 
 - **Ağ türü**: Wi-Fi veya Wi-Fi ve Mobil Veri arasında seçin.
 - **Ön yükleme süresi**: Arabellek aralığını ayarlayın.
 - **Doğrudan URL kullan**: Destekleniyorsa doğrudan akışı etkinleştirin.
-- **Şarkı yüklemeyi optimize et**: AVFoundation ses işlemcisi için kararlılığı iyileştirin.
+- **Dosya yüklemeyi optimize et**: Standart oynatma altyapısı için kararlılığı iyileştirin.
 
-### Ses Ekolayzer
+### Ses Ekolayzırı
 
-Ses ekolayzer için yapılandırma ve ön ayarları değiştirin. Daha fazlasını [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) okuyabilirsiniz.
+Ses ekolayzırı için yapılandırma ve ön ayarları değiştirin. Daha fazlasını [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) okuyabilirsiniz.
 
 ### Oynatma Hızı
 
 Ses oynatıcı oynatma hızını ayarlamanıza olanak tanır. Daha hassas ayarlamalar için sağ üst köşedeki yapılandırma simgesine dokunarak hassas kaydırıcıyı etkinleştirin.
 
-### Çapraz Geçiş Oynatma
+### Çapraz Geçişli Çalma
 
-Çapraz geçiş, şarkıların sürekli bir karışımda akmasını sağlar. Sonraki şarkı mevcut şarkı bitmeden birkaç saniye önce çalmaya başlar. Çapraz geçişin AirPlay ve Google Chromecast için mevcut olmadığını lütfen unutmayın. Bu ekranda mevcut şarkı ve sonraki şarkının eşzamanlı çaldığı süreyi seçebilirsiniz. Çapraz geçiş oynatma ve ses ekolayzerıyla aynı anda sorun yaşarsanız yukarıda açıklandığı gibi ses işlemcisini değiştirmeyi düşünün.
+Çapraz geçiş, şarkıların sürekli bir karışımda akmasını sağlar. Sonraki şarkı mevcut şarkı bitmeden birkaç saniye önce çalmaya başlar. Çapraz geçişin AirPlay ve Google Chromecast için mevcut olmadığını lütfen unutmayın. Bu ekranda mevcut şarkı ve sonraki şarkının eşzamanlı çaldığı süreyi seçebilirsiniz. Çapraz geçiş yalnızca Standart oynatma altyapısıyla çalışır ve iOS 17.0-17.6'da ses ekolayzırıyla birlikte kullanılamaz.
 
-### Kesintisiz Oynatma
+### Boşluksuz Çalma
 
-Kesintisiz oynatma, şarkıların arasında kesinti veya sessizlik olmadan çalmasını sağlar. Klasik müzik, canlı kayıtlar ve konsept albümler gibi türler için mükemmeldir. Kesintisiz oynatmayla sorun yaşarsanız yukarıda açıklandığı gibi ses işlemcisini değiştirmeyi düşünün.
+Boşluksuz çalma, şarkıların arasında kesinti veya sessizlik olmadan çalmasını sağlar. Klasik müzik, canlı kayıtlar ve konsept albümler gibi türler için mükemmeldir. Boşluksuz çalma yalnızca Ses Efektleri oynatma altyapısıyla çalışır; açıldığında altyapı Ses Efektleri'ne geçer ve çapraz geçiş kapanır.
 
 ### Oynatma Önbelleği
 

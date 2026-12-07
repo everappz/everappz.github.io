@@ -24,10 +24,10 @@ authors:
 
 Už žádné ruční obnovování knihovny. Nový synchronizační engine automaticky skenuje vybrané cloudové složky a aktualizuje vaši hudební knihovnu v reálném čase.
 
-- Povolte přes: **Settings → Music Library → Automatic Sync**
-- Vyberte složky přes **Sync Folder → Change Settings**
-- Zvolte režim synchronizace: pouze Wi-Fi nebo Wi-Fi + mobilní data
-- Povolte **Background Sync** pro automatické aktualizace při aktivním přehrávači (zvyšuje spotřebu baterie)
+- Povolte přes: **Nastavení → Knihovna → Skenování cloudového úložiště**
+- Vyberte složky přes **Cloudové složky → Vybrat...**
+- Zvolte typ sítě: Wi-Fi nebo Wi-Fi a mobilní data
+- Povolte **Skenování na pozadí** pro automatické aktualizace při aktivním přehrávači (zvyšuje spotřebu baterie)
 
 Vaše cloudová hudební sbírka zůstává aktuální bez manuálního zásahu.
 
@@ -52,7 +52,7 @@ Přehrávejte hudbu přímo z SD nebo microSD karty připojené k vašemu iPhone
 - Použijte **Lightning to SD Card Camera Reader Adapter**
 - Vložte kartu a připojte ji k zařízení
 - Otevřete Flacbox -- rozpozná kartu automaticky
-- Procházejte a přehrávejte soubory přes sekci **Services → PowerDrive**
+- Procházejte a přehrávejte soubory přes sekci **Služby → PowerDrive**
 
 To je ideální pro rozšíření vaší hudební knihovny bez využití úložiště zařízení.
 
@@ -77,7 +77,7 @@ Ano. Připojte SD nebo microSD kartu pomocí Lightning to SD Card Camera Reader 
 {{% /ls-details %}}
 
 {{% ls-details title="Synchronizuje Flacbox s cloudovým úložištěm automaticky?" closed="true" %}}
-Ano. Od verze 1.6 může Flacbox automaticky synchronizovat vaši hudební knihovnu z cloudových složek. Povolte automatickou synchronizaci v nastavení a vyberte složky, které chcete sledovat.
+Ano. Od verze 1.6 může Flacbox automaticky synchronizovat vaši hudební knihovnu z cloudových složek. Povolte Skenování cloudového úložiště v Nastavení → Knihovna a vyberte složky, které chcete sledovat.
 {{% /ls-details %}}
 
 {{% ls-details title="Je ekvalizér Flacboxu přizpůsobitelný?" closed="true" %}}

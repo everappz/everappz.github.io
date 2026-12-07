@@ -14,9 +14,9 @@ readingTime: 14
 
 Trên màn hình này, bạn có thể truy cập cài đặt ứng dụng và nâng cấp lên phiên bản Premium. Trang cài đặt gốc được nhóm thành các phần sau:
 
-- **Mua hàng & cập nhật** — nâng cấp lên Premium, khôi phục mua hàng, xem cập nhật phần mềm / «Có gì mới»
-- **Tùy chọn ứng dụng** — mã PIN, trình quản lý tệp, trình chỉnh sửa thẻ âm thanh, Wi-Fi Drive, cá nhân hóa, cài đặt cửa sổ (iPad/Mac), ngôn ngữ
-- **Phản hồi & khác** — đánh giá ứng dụng, gửi phản hồi, giới thiệu bạn bè, đăng ký, khám phá thêm ứng dụng
+- **Giao dịch mua & cập nhật** —  nâng cấp lên Premium, khôi phục mua hàng, xem cập nhật phần mềm / «Có gì mới»
+- **Tùy chọn ứng dụng** — trình chỉnh sửa thẻ âm thanh, trình quản lý tệp, Wi-Fi Drive, mã truy cập, cá nhân hóa, cửa sổ (iPad/Mac), ngôn ngữ
+- **Phản hồi & khác** — đánh giá ứng dụng, gửi phản hồi, chia sẻ ứng dụng này, tin tức & cập nhật, tải thêm ứng dụng
 - **Trợ giúp** — Trung tâm trợ giúp, Hướng dẫn sử dụng, Cách thực hiện, Câu hỏi thường gặp
 - **Pháp lý & quyền riêng tư** — Điều khoản, Chính sách quyền riêng tư, Thông báo pháp lý, Phân tích & thu thập dữ liệu
 
@@ -36,15 +36,11 @@ Bạn có thể đọc thêm về mua hàng và phiên bản Premium tại đây
 
 Hãy lưu ý rằng các giao dịch mua trọn đời và đăng ký được chia sẻ giữa iOS và Mac, sử dụng iCloud để đồng bộ thông tin này. Nếu bạn có phiên bản premium trên thiết bị iOS, hãy đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud đã được bật. Khởi động ứng dụng trên iOS và đợi một phút để thông tin mua hàng của bạn tải lên iCloud.
 
-Bạn cũng có thể thử nhấn nút «Khôi phục mua hàng» trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Đợi một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản premium sẽ tự động kích hoạt trên Mac.
+Bạn cũng có thể thử nhấn nút «Khôi phục giao dịch mua hàng» trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Đợi một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản premium sẽ tự động kích hoạt trên Mac.
 
 ## Khôi phục mua hàng trên thiết bị mới
 
-Để khôi phục giao dịch mua trên thiết bị mới, hãy sử dụng menu **Mua hàng -> Khôi phục mua hàng**. Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả giao dịch mua, hãy kiểm tra xem thiết bị có kết nối với cùng tài khoản iTunes đã được dùng để mua hàng không, và đảm bảo iCloud đã được bật.
-
-## Dùng thử Premium miễn phí
-
-Bạn có thể nâng cấp lên phiên bản Premium miễn phí nhưng chỉ trong thời gian giới hạn bằng cách sử dụng menu này. Chỉ cần xem quảng cáo hoặc giới thiệu bạn bè về ứng dụng này để nhận phiên bản Premium miễn phí.
+Để khôi phục giao dịch mua trên thiết bị mới, hãy sử dụng menu **Giao dịch mua -> Khôi phục giao dịch mua hàng**. Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả giao dịch mua, hãy kiểm tra xem thiết bị có kết nối với cùng tài khoản iTunes đã được dùng để mua hàng không, và đảm bảo iCloud đã được bật.
 
 ## Mua hàng
 
@@ -54,7 +50,7 @@ Bạn có thể khôi phục các giao dịch mua trước đó từ menu này. 
 
 Menu này có sẵn sau khi phiên bản mới được phát hành. Bạn có thể xem những gì mới trong ứng dụng đã cập nhật.
 
-## Mã PIN
+## Mã truy cập
 
 Kích hoạt màn hình bảo vệ mật khẩu nếu bạn muốn bảo vệ dữ liệu ứng dụng của mình.
 
@@ -66,15 +62,15 @@ Trình quản lý tệp hỗ trợ truy cập vào các tài khoản lưu trữ 
   {{< ls-card title="" subtitle="Evertag Settings File Manager Screen" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Truyền tệp
+### Loại mạng cho việc chuyển tệp
 
 Chọn tùy chọn mạng khi tải tệp xuống thiết bị — chỉ Wi-Fi hoặc Wi-Fi & Dữ liệu di động.
 
-### Giới hạn truyền tệp song song
+### Giới hạn chuyển tệp song song
 
 Đặt số lượng tệp tối đa được truyền đồng thời. Số lượng cao hơn có thể tăng tốc độ truyền nhưng có thể sử dụng nhiều tài nguyên hệ thống và pin hơn.
 
-### Tác vụ truyền tệp
+### Tác vụ chuyển tệp
 
 Mở hàng đợi truyền để xem và quản lý các tác vụ tải lên/tải xuống đang diễn ra và đã hoàn thành.
 
@@ -86,17 +82,25 @@ Bạn có thể bật tải xuống ngay cả khi ứng dụng đang chạy nề
 
 Xác định thư mục tải xuống mặc định hoặc chọn hiển thị lời nhắc mỗi lần để chọn nơi lưu tệp.
 
-### Hiển thị tên tệp đầy đủ
+### Hiển thị tất cả phần mở rộng tên tệp
 
 Kích hoạt tùy chọn này nếu bạn cần xem tên tệp đầy đủ, bao gồm phần mở rộng, trong trình quản lý tệp.
 
-### Hình thu nhỏ cho tệp
+### Loại mạng cho hình thu nhỏ của tệp
 
-Chọn xem hình thu nhỏ cho các tệp trong bộ nhớ đám mây có được tải (và liệu có cho phép dữ liệu di động không), mở thư mục bộ nhớ đệm hoặc xóa hình thu nhỏ đã lưu trong bộ nhớ đệm để giải phóng dung lượng lưu trữ.
+Chọn xem hình thu nhỏ cho các tệp trong bộ nhớ đám mây chỉ được tải qua Wi-Fi hay cả qua dữ liệu di động.
 
-### Xóa tệp tạm thời
+### Bộ nhớ đệm hình thu nhỏ
 
-Xóa thư mục bộ nhớ đệm của ứng dụng để lấy lại dung lượng lưu trữ.
+Nhấn **Hiển thị trong thư mục** để mở thư mục lưu trữ các hình thu nhỏ đã lưu trong bộ nhớ đệm.
+
+### Lưu trữ hình thu nhỏ
+
+Nhấn **Xóa tất cả** để xóa các hình thu nhỏ đã lưu trong bộ nhớ đệm và giải phóng dung lượng lưu trữ.
+
+### Tệp tạm thời
+
+Nhấn **Xóa tất cả** để xóa thư mục bộ nhớ đệm của ứng dụng và lấy lại dung lượng lưu trữ.
 
 ## Trình chỉnh sửa thẻ âm thanh
 
@@ -113,7 +117,7 @@ Chọn phương pháp thu phóng (Nhỏ / Vừa / Lớn / Rất lớn) cho ảnh
 ### Tùy chọn lưu thẻ
 
 - **ID3v2.4** — Lưu thẻ ở định dạng ID3v2.4 khi có thể. Tắt nếu trình phát cũ không đọc thẻ đúng cách và ứng dụng sẽ quay lại ID3v2.3.
-- **Thẻ trùng lặp** — Sao chép các trường siêu dữ liệu thông thường vào cả hai phần thẻ của tệp để tương thích với các trình phát cũ.
+- **Nhân bản thẻ** —  Sao chép các trường siêu dữ liệu thông thường vào cả hai phần thẻ của tệp để tương thích với các trình phát cũ.
 
 ### Cập nhật tệp trực tuyến
 
@@ -123,13 +127,13 @@ Kiểm soát cách ứng dụng cập nhật siêu dữ liệu cho các tệp â
 
 Quyết định liệu bản sao đã tải xuống cục bộ của tệp đám mây có bị xóa tự động sau khi bạn hoàn thành chỉnh sửa hay không, hoặc được giữ lại trên thiết bị để truy cập ngoại tuyến.
 
-### Nút màn hình chính
+### Nút trên màn hình chính
 
-Chọn những hành động nào xuất hiện trên màn hình chính của trình chỉnh sửa thẻ âm thanh — Tự động tìm thẻ âm thanh, Tìm thẻ âm thanh thủ công, Tìm kiếm ảnh bìa album, Lưu ảnh bìa album, Chuẩn hóa mã hóa, Xóa thẻ âm thanh — và liệu **Hiển thị thẻ mở rộng** và **Chỉnh sửa tệp đồng thời** có luôn bật theo mặc định không.
+Chọn những hành động nào xuất hiện trên màn hình chính của trình chỉnh sửa thẻ âm thanh — Tự động tìm thẻ âm thanh, Tìm kiếm thẻ âm thanh thủ công, Tìm kiếm hình ảnh bìa album, Lưu ảnh bìa album, Chuẩn hóa mã hóa, Xóa thẻ âm thanh — và liệu **Hiển thị thẻ mở rộng** và **Chỉnh sửa tệp cùng lúc** có luôn bật theo mặc định không.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-Trong phần này, bạn có thể kích hoạt tính năng WiFi Drive cho phép truyền tệp từ máy tính đến thiết bị này bằng trình duyệt web trên máy tính. Chúng tôi có hướng dẫn chi tiết về cách sử dụng WiFi Drive [tại đây](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Trong phần này, bạn có thể kích hoạt tính năng Wi-Fi Drive cho phép truyền tệp từ máy tính đến thiết bị này bằng trình duyệt web trên máy tính. Chúng tôi có hướng dẫn chi tiết về cách sử dụng Wi-Fi Drive [tại đây](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Cá nhân hóa
 
@@ -139,10 +143,6 @@ Trong phần này, bạn có thể tùy chỉnh cài đặt giao diện người
   {{< ls-card title="" subtitle="Evertag Settings Personalization Screen" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Biểu tượng ứng dụng
-
-Chọn biểu tượng màn hình chính / Dock thay thế cho ứng dụng, hoặc giữ biểu tượng mặc định. Một số biểu tượng thay thế là một phần của các tính năng cá nhân hóa Premium.
-
 ### Bảng màu
 
 Tùy chỉnh chủ đề giao diện người dùng và bật chế độ tối tại đây. Khi chọn tùy chọn mặc định, ứng dụng sẽ điều chỉnh bảng màu dựa trên cài đặt giao diện của thiết bị.
@@ -151,23 +151,11 @@ Tùy chỉnh chủ đề giao diện người dùng và bật chế độ tối 
 
 Tùy chỉnh cách hiển thị các mục trong danh sách, đặc biệt hữu ích cho các thiết bị có màn hình nhỏ hơn. Bạn có thể chọn ứng dụng có nên tự động điều chỉnh chiều cao dựa trên nội dung hay hiển thị biểu tượng nhỏ hơn trong các ô danh sách để cung cấp nhiều không gian hơn cho văn bản.
 
-### Giới hạn tải nội dung
-
-Đặt số lượng mục tối đa mà ứng dụng tải mỗi trang trong thư mục (100, 500, 1000, 5000 hoặc không giới hạn). Phân trang giúp tải thư mục nhanh; tắt giới hạn nếu bạn muốn tải mọi thứ cùng một lúc.
-
-### Kiểu menu chính (iPad và Mac)
-
-Trên iPad và Mac, chọn giữa menu chính đơn giản hoặc menu có thể mở rộng, được nhóm trong thanh bên.
-
-### Kiểu màn hình tệp cục bộ
-
-Chọn bố cục đơn giản hoặc được nhóm cho màn hình Tệp cục bộ.
-
 ### Kiểu menu ngữ cảnh
 
 Chọn kiểu cho menu ngữ cảnh xuất hiện khi bạn nhấn nút «Thêm hành động» — menu hệ thống hoặc bảng dưới tùy chỉnh của ứng dụng.
 
-## Cài đặt cửa sổ (iPad và Mac)
+## Cửa sổ (iPad và Mac)
 
 Trên iPad và Mac, quyết định xem màn hình có nên luôn hoạt động trong khi bạn đang sử dụng ứng dụng không, và cấu hình các tùy chọn cấp cửa sổ khác.
 
@@ -191,7 +179,7 @@ Có phản hồi hoặc cần hỗ trợ? Gửi phản hồi của bạn cho đ�
 
 Chia sẻ ứng dụng này với bạn bè của bạn.
 
-## Khám phá thêm ứng dụng
+## Tải thêm ứng dụng
 
 Khám phá các ứng dụng khác của chúng tôi và tìm hiểu thêm từ bộ sưu tập của chúng tôi.
 

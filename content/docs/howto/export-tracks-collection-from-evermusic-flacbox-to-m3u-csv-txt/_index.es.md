@@ -17,11 +17,11 @@ Exportar tus recientes, favoritos, álbumes y listas de reproducción de la app 
 
 ## Elegir formato
 
-Para exportar tus recientes, abre la sección 'Biblioteca de música' y selecciona el elemento del menú 'Recientes'.
+Para exportar tus recientes, abre la sección 'Biblioteca' y selecciona el elemento del menú 'Recientes'.
 
 ![biblioteca de música](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-En la siguiente pantalla, toca el botón 'Más acciones' en la esquina superior derecha y elige 'Exportar lista de canciones'.
+En la siguiente pantalla, toca el botón 'Más acciones' en la esquina superior derecha y elige 'Exportar lista'.
 
 ![exportar recientes](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Por ejemplo:
 
 ## Formato M3U
 
-A continuación, te guiaremos a través de la exportación de tu lista de reproducción a formato M3U, que es el estándar de facto para archivos de listas de reproducción. La condición principal para una exportación exitosa de la lista de reproducción es que todos los archivos en la lista deben estar ubicados en el mismo almacenamiento, ya sea en un servicio en la nube como Google Drive, archivos locales o archivos en tu dispositivo. Para comenzar el proceso de exportación, abre cualquier lista de reproducción y toca el botón 'Más acciones' en la esquina superior derecha, luego elige el elemento del menú 'Exportar lista de canciones'.
+A continuación, te guiaremos a través de la exportación de tu lista de reproducción a formato M3U, que es el estándar de facto para archivos de listas de reproducción. La condición principal para una exportación exitosa de la lista de reproducción es que todos los archivos en la lista deben estar ubicados en el mismo almacenamiento, ya sea en un servicio en la nube como Google Drive, archivos locales o archivos en tu dispositivo. Para comenzar el proceso de exportación, abre cualquier lista de reproducción y toca el botón 'Más acciones' en la esquina superior derecha, luego elige el elemento del menú 'Exportar lista'.
 
 ![pantalla de lista de reproducción](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-En la siguiente pantalla, selecciona el formato de archivo 'M3U', donde encontrarás dos opciones para 'Tipo de ubicación del archivo multimedia':
+En la siguiente pantalla, selecciona el formato de archivo 'M3U', donde encontrarás dos opciones para 'Formato de ruta de archivo multimedia':
 
 ![pantalla de selección de formato de archivo de exportación](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ La URL del archivo multimedia de salida será algo como:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Una vez que hayas seleccionado el 'Tipo de ubicación del archivo multimedia', toca 'Exportar'. La app te pedirá que elijas una carpeta de destino para exportar el archivo M3U. Toca 'Hecho' para confirmar tu selección.
+Una vez que hayas seleccionado el 'Formato de ruta de archivo multimedia', toca 'Exportar'. La app te pedirá que elijas una carpeta de destino para exportar el archivo M3U. Toca 'Hecho' para confirmar tu selección.
 
 ![seleccionar una carpeta](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Tocar esto revelará el archivo exportado en la app.
 
 ![archivo m3u exportado en la lista de archivos](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Si seleccionaste 'Ruta relativa' como 'Tipo de ubicación del archivo multimedia' en el paso anterior, el archivo de salida estará en el siguiente formato:
+Si seleccionaste 'Ruta relativa' como 'Formato de ruta de archivo multimedia' en el paso anterior, el archivo de salida estará en el siguiente formato:
 
 ```
 #EXTM3U

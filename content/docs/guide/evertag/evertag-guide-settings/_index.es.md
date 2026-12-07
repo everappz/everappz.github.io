@@ -15,8 +15,8 @@ readingTime: 14
 En esta pantalla, puedes acceder a la configuración de la aplicación y actualizarla a la versión Premium. El nivel raíz de Ajustes está agrupado en las siguientes secciones:
 
 - **Compras y actualizaciones** — actualizar a Premium, restaurar compras, ver actualización de software / «Novedades»
-- **Preferencias de la app** — código de acceso, gestor de archivos, editor de etiquetas de audio, Wi-Fi Drive, personalización, configuración de ventana (iPad/Mac), idioma
-- **Comentarios y más** — valorar la app, enviar comentarios, recomendar a un amigo, suscribirse, descubrir más apps
+- **Preferencias de la aplicación** — editor de etiquetas de audio, gestor de archivos, Wi-Fi Drive, código de acceso, personalización, ventana (iPad/Mac), idioma
+- **Comentarios y más** — valorar la app, enviar comentarios, compartir esta aplicación, noticias y actualizaciones, obtener más aplicaciones
 - **Ayuda** — Centro de Ayuda, Guía de Usuario, Cómo hacer, Preguntas Frecuentes
 - **Legal y privacidad** — Términos, Política de Privacidad, Avisos Legales, Analítica y recopilación de datos
 
@@ -42,10 +42,6 @@ También puedes intentar presionar el botón «Restaurar Compras» en la configu
 
 Para restaurar tu compra en el nuevo dispositivo, simplemente usa el menú **Compras → Restaurar compras**. Verás la lista de tus compras. Si no ves todas tus compras, verifica si el dispositivo está conectado a la misma cuenta de iTunes que se usó para hacer las compras y asegúrate de que iCloud esté habilitado.
 
-## Probar Premium Gratis
-
-Puedes actualizar a la versión Premium de forma gratuita pero solo por tiempo limitado usando este menú. Simplemente mira un anuncio o cuéntales a tus amigos sobre esta app para obtener la versión Premium de forma gratuita.
-
 ## Compras
 
 Puedes restaurar compras anteriores desde este menú. Si encuentras errores de activación, intenta habilitar la opción «Restaurar Compras al Iniciar la App».
@@ -66,7 +62,7 @@ El gestor de archivos admite acceso a cuentas de almacenamiento en la nube conec
   {{< ls-card title="" subtitle="Evertag Settings File Manager Screen" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Transferencias de archivos
+### Tipo de red para transferencias de archivos
 
 Elige tu preferencia de red al descargar archivos a tu dispositivo: solo Wi-Fi o Wi-Fi y datos móviles.
 
@@ -86,17 +82,25 @@ Puedes habilitar descargas incluso cuando la app se ejecuta en segundo plano. Te
 
 Define tu directorio de descargas predeterminado u opta por que te pregunten cada vez dónde guardar los archivos.
 
-### Mostrar nombres de archivo completos
+### Mostrar todas las extensiones de nombre de archivo
 
 Activa esta opción si necesitas ver nombres de archivo completos, incluidas las extensiones, en el gestor de archivos.
 
-### Miniaturas para archivos
+### Tipo de red para miniaturas de archivos
 
-Elige si se cargan las miniaturas para los archivos en el almacenamiento en la nube (y si se permiten datos móviles), abre la carpeta de caché o elimina las miniaturas en caché para liberar espacio de almacenamiento.
+Elige si las miniaturas de los archivos en el almacenamiento en la nube se cargan solo por Wi-Fi o también por datos móviles.
 
-### Eliminar archivos temporales
+### Caché de miniaturas
 
-Borra la carpeta de caché de la aplicación para recuperar espacio de almacenamiento.
+Toca **Mostrar en carpeta** para abrir la carpeta donde se almacenan las miniaturas en caché.
+
+### Almacenamiento de miniaturas
+
+Toca **Eliminar todo** para eliminar las miniaturas en caché y liberar espacio de almacenamiento.
+
+### Archivos temporales
+
+Toca **Eliminar todo** para borrar la carpeta de caché de la aplicación y recuperar espacio de almacenamiento.
 
 ## Editor de etiquetas de audio
 
@@ -123,13 +127,13 @@ Controla cómo la app actualiza los metadatos de los archivos de audio almacenad
 
 Decide qué pasa con las copias descargadas localmente de archivos en la nube después de editarlos: eliminar automáticamente o mantener en tu dispositivo para acceso sin conexión.
 
-### Botones de pantalla principal
+### Botones en la pantalla principal
 
 Elige qué acciones aparecen en la pantalla principal del editor de etiquetas de audio (Búsqueda automática de etiquetas, Búsqueda manual de etiquetas, Buscar portada de álbum, Guardar portada de álbum, Normalizar codificación, Eliminar etiquetas de audio) y si **Mostrar etiquetas extendidas** y **Editar archivos simultáneamente** están siempre activados de forma predeterminada.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-En esta sección, puedes activar la función WiFi Drive, que te permite transferir archivos desde tu computadora a este dispositivo usando un navegador web de escritorio. Tenemos instrucciones detalladas sobre cómo usar WiFi Drive [aquí](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+En esta sección, puedes activar la función Wi-Fi Drive, que te permite transferir archivos desde tu ordenador a este dispositivo usando un navegador web de escritorio. Tenemos instrucciones detalladas sobre cómo usar Wi-Fi Drive [aquí](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalización
 
@@ -139,10 +143,6 @@ En esta sección, puedes personalizar los ajustes de la interfaz de usuario seg�
   {{< ls-card title="" subtitle="Evertag Settings Personalization Screen" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Icono de aplicación
-
-Elige un icono alternativo para la Pantalla de Inicio/Dock de la app, o mantén el predeterminado. Algunos iconos alternativos son parte de las funciones de personalización Premium.
-
 ### Esquema de color
 
 Personaliza aquí el tema de la interfaz de usuario y activa el modo oscuro. Cuando se selecciona la opción predeterminada, la aplicación adaptará su esquema de color según la configuración de apariencia de tu dispositivo.
@@ -151,23 +151,11 @@ Personaliza aquí el tema de la interfaz de usuario y activa el modo oscuro. Cua
 
 Personaliza cómo se muestran los elementos en la lista, lo cual es especialmente útil para dispositivos con pantallas más pequeñas. Puedes elegir si la app debe ajustar automáticamente la altura según el contenido o mostrar iconos más pequeños en las celdas de lista para proporcionar más espacio para el texto.
 
-### Límite de carga de contenido
-
-Establece el número máximo de elementos que la app carga por página en una carpeta (100, 500, 1000, 5000 o sin límite). La paginación mantiene rápida la carga de carpetas; desactiva el límite si prefieres cargar todo a la vez.
-
-### Estilo del menú principal (iPad y Mac)
-
-En iPad y Mac, elige entre un menú principal simple o un menú expandible y agrupado en la barra lateral.
-
-### Estilo de la pantalla de archivos locales
-
-Elige un diseño simple o agrupado para la pantalla Archivos Locales.
-
 ### Estilo del menú contextual
 
 Selecciona un estilo para el menú contextual que aparece cuando tocas el botón «Más Acciones» — menú del sistema o la hoja inferior personalizada de la app.
 
-## Configuración de ventana (iPad y Mac)
+## Ventana (iPad y Mac)
 
 En iPad y Mac, decide si la pantalla debe permanecer activa mientras usas la aplicación y configura otras opciones a nivel de ventana.
 
@@ -191,7 +179,7 @@ Encuentra respuestas a preguntas comunes en la sección de Preguntas Frecuentes.
 
 Comparte esta aplicación con tus amigos y corre la voz.
 
-## Descubrir Más Apps
+## Obtener más aplicaciones
 
 Explora nuestras otras apps y descubre más de nuestra colección.
 
@@ -201,7 +189,7 @@ Esta sección describe los términos y condiciones de uso de la aplicación. Por
 
 ## Política de Privacidad
 
-Visita la página de política de privacidad para entender nuestras prácticas de manejo de datos. Por favor, léela antes de usar la aplicación.
+Visita la página de política de privacidad para entender nuestras prácticas de tratamiento de datos. Por favor, léela antes de usar la aplicación.
 
 ## Analítica y Recopilación de Datos
 

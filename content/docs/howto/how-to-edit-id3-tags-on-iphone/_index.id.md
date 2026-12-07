@@ -60,7 +60,7 @@ Tunggu saat file diunduh ke cache, dan layar edit muncul.
 
 ## Edit Tag  
 
-Di layar 'Editor Tag', ubah bidang metadata seperti Judul, Artis, Album, Tahun, Komentar, Nomor Trek, Genre.   
+Di layar 'Editor tag audio', ubah bidang metadata seperti Judul, Artis, Album, Tahun, Komentar, Nomor Trek, Genre.   
 
 Setelah selesai mengedit, ketuk tombol 'Simpan' untuk menyimpan perubahan Anda.
 
@@ -151,7 +151,7 @@ Bersihkan semua bidang metadata untuk file. Berguna saat memulai dari awal. Ketu
 
 ## Pengaturan Editor Tag
 
-Navigasi ke **Pengaturan → Editor Tag** untuk menyesuaikan perilaku.
+Navigasi ke **Pengaturan → Editor tag audio** untuk menyesuaikan perilaku.
 
 ### Penskalaan Sampul Album
 

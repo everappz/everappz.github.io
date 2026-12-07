@@ -16,9 +16,9 @@ authors:
 
 ## Waarom Blogberichten Exporteren vanuit Wix?
 
-**Samenvatting:** Deze gids laat zien hoe u Wix blogberichten exporteert naar Markdown met drie Python-scripts: een setup-runner, een op Selenium gebaseerde scraper en een OpenAI-aangedreven HTML-naar-Markdown converter. Het resultaat zijn schone, draagbare Markdown-bestanden klaar voor Hugo, Jekyll of elke andere statische sitegenerator.
+**Samenvatting:** Deze gids laat zien hoe je Wix blogberichten exporteert naar Markdown met drie Python-scripts: een setup-runner, een op Selenium gebaseerde scraper en een OpenAI-aangedreven HTML-naar-Markdown converter. Het resultaat zijn schone, draagbare Markdown-bestanden klaar voor Hugo, Jekyll of elke andere statische sitegenerator.
 
-Wix biedt geen native blogexport naar Markdown. Als u migreert naar een statische sitegenerator zoals Hugo of Jekyll, moet u de gerenderde pagina's scrapen, de inhoud extraheren en converteren. Deze tutorial automatiseert het hele proces met **Python, Selenium, BeautifulSoup** en **OpenAI's GPT API**.
+Wix biedt geen native blogexport naar Markdown. Als je migreert naar een statische sitegenerator zoals Hugo of Jekyll, moet je de gerenderde pagina's scrapen, de inhoud extraheren en converteren. Deze tutorial automatiseert het hele proces met **Python, Selenium, BeautifulSoup** en **OpenAI's GPT API**.
 
 De pipeline gebruikt drie scripts:
 
@@ -313,7 +313,7 @@ downloads/
 
 ## OpenAI API-sleutel Instellen
 
-Sla uw API-sleutel op in een bestand genaamd `OPENAI_API_KEY.TXT` in de scriptmap:
+Sla je API-sleutel op in een bestand genaamd `OPENAI_API_KEY.TXT` in de scriptmap:
 
 ```text
 sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -344,11 +344,11 @@ Wix rendert inhoud dynamisch met JavaScript. Een standaard HTTP-aanvraag geeft e
 {{% /ls-details %}}
 
 {{% ls-details title="Werkt dit met elke Wix blog?" closed="true" %}}
-Ja. De scraper leest de blog sitemap XML en verwerkt elke URL. U hoeft alleen de `SITEMAP_URL`-variabele in `parse_blog_sitemap.py` bij te werken om naar de sitemap van uw site te verwijzen.
+Ja. De scraper leest de blog sitemap XML en verwerkt elke URL. Je hoeft alleen de `SITEMAP_URL`-variabele in `parse_blog_sitemap.py` bij te werken om naar de sitemap van je site te verwijzen.
 {{% /ls-details %}}
 
 {{% ls-details title="Welk OpenAI-model gebruikt dit?" closed="true" %}}
-Het script gebruikt standaard GPT-4o. U kunt de `API_MODEL`-variabele in `generate_md.py` wijzigen om een ander model te gebruiken.
+Het script gebruikt standaard GPT-4o. Je kunt de `API_MODEL`-variabele in `generate_md.py` wijzigen om een ander model te gebruiken.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik dit gebruiken om van Wix naar Hugo te migreren?" closed="true" %}}
@@ -356,7 +356,7 @@ Ja. De uitvoer is standaard Markdown met lokale afbeeldingspaden, wat direct wer
 {{% /ls-details %}}
 
 {{% ls-details title="Hoeveel kost de OpenAI API hiervoor?" closed="true" %}}
-De kosten hangen af van het aantal en de lengte van uw blogberichten. Een typische blog met 50 berichten van gemiddelde lengte kost een paar dollar aan API-gebruik met GPT-4o.
+De kosten hangen af van het aantal en de lengte van je blogberichten. Een typische blog met 50 berichten van gemiddelde lengte kost een paar dollar aan API-gebruik met GPT-4o.
 {{% /ls-details %}}
 
 {{% ls-details title="Is deze tool open source?" closed="true" %}}

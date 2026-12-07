@@ -13,16 +13,16 @@ readingTime: 5
 
 ## 簡介
 
-如果您有 **Mac、Windows PC、Linux 電腦或 NAS 裝置**，您可以使用 [Kodi](https://kodi.tv/)（一個免費的開源媒體平台）輕鬆將其轉變為家中的**個人音樂伺服器**。藉助 Kodi 內建的 **DLNA/UPnP 伺服器**，您可以將整個音樂庫串流到任何相容 DLNA 的用戶端——包括您的 iPhone 或 iPad。
+如果你有 **Mac、Windows PC、Linux 電腦或 NAS 裝置**，你可以使用 [Kodi](https://kodi.tv/)（一個免費的開源媒體平台）輕鬆將其轉變為家中的**個人音樂伺服器**。藉助 Kodi 內建的 **DLNA/UPnP 伺服器**，你可以將整個音樂庫串流到任何相容 DLNA 的用戶端——包括你的 iPhone 或 iPad。
 
-在本指南中，我們將逐步向您展示如何：
+在本指南中，我們將逐步向你展示如何：
 
 - 在 Mac 或 PC 上安裝 Kodi
 - 設定音樂資料夾以進行共享
 - 啟用 DLNA 音樂伺服器
 - 使用 **Evermusic** 或 **Flacbox** iOS 應用程式存取音樂
 
-此設定 100% 免費——無需訂閱，只需透過 Wi-Fi 網路串流您自己的音樂。
+此設定 100% 免費——無需訂閱，只需透過 Wi-Fi 網路串流你自己的音樂。
 
 ## 在 Mac / PC / Linux / NAS 上下載並安裝 Kodi
 
@@ -34,14 +34,14 @@ readingTime: 5
 {{< ls-card subtitle="Kodi 首頁" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/1_kodi_main_page.webp" >}}
 {{< /cards >}}
 
-點選**下載**並向下捲動找到適合您電腦的版本。
-選擇您的作業系統。在此範例中，我們將使用 **macOS**。
+點選**下載**並向下捲動找到適合你電腦的版本。
+選擇你的作業系統。在此範例中，我們將使用 **macOS**。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Kodi 下載頁面" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/2_kodi_downloads_page.webp" >}}
 {{< /cards >}}
 
-如果您有 Intel Mac，請點選 **Intel (x86/64)**，或為 M1、M2、M3 Mac 點選 **Apple Silicon** 開始下載。
+如果你有 Intel Mac，請點選 **Intel (x86/64)**，或為 M1、M2、M3 Mac 點選 **Apple Silicon** 開始下載。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="選擇 macOS 安裝程式" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/3_kodi_macos_downloads.webp" >}}
@@ -66,7 +66,7 @@ readingTime: 5
 {{< ls-card title="" subtitle="將 Kodi 拖到應用程式中安裝" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/6_install_kodi_mac.webp" >}}
 {{< /cards >}}
 
-啟動 Kodi。您可能需要在**系統偏好設定 → 安全性與隱私權 → 仍然開啟**中允許它。
+啟動 Kodi。你可能需要在**系統偏好設定 → 安全性與隱私權 → 仍然開啟**中允許它。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Kodi 主畫面" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/7_kodi_main_screen.webp" >}}
@@ -104,7 +104,7 @@ readingTime: 5
 {{< ls-card subtitle="新增音樂來源" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/14_kodi_music_source_added.webp" >}}
 {{< /cards >}}
 
-確認並讓 Kodi 掃描您的音樂庫。
+確認並讓 Kodi 掃描你的音樂庫。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="確認音樂來源" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/15_kodi_add_media_to_library_confirmation.webp" >}}
@@ -122,7 +122,7 @@ readingTime: 5
 
 啟用選項：**共享我的媒體庫**。
 
-Kodi 現在作為 DLNA 伺服器在您的本地 Wi-Fi 網路上運行。
+Kodi 現在作為 DLNA 伺服器在你的本地 Wi-Fi 網路上運行。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="在 Kodi 中啟用 DLNA" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/21_kodi_enable_dlna_server.webp" >}}
@@ -138,10 +138,10 @@ Kodi 現在作為 DLNA 伺服器在您的本地 Wi-Fi 網路上運行。
 
 ## 下載 iOS 音樂串流應用程式
 
-取得一個免費的 iOS DLNA 用戶端應用程式，讓您從各種雲端儲存服務和 DLNA 伺服器串流音樂。
+取得一個免費的 iOS DLNA 用戶端應用程式，讓你從各種雲端儲存服務和 DLNA 伺服器串流音樂。
 
-- 如果您的收藏主要是 MP3 和其他標準音訊格式，請使用 **Evermusic**。
-- 如果您有 FLAC、ALAC 或 DSD 等格式的高解析度音樂庫，請選擇 **Flacbox**。
+- 如果你的收藏主要是 MP3 和其他標準音訊格式，請使用 **Evermusic**。
+- 如果你有 FLAC、ALAC 或 DSD 等格式的高解析度音樂庫，請選擇 **Flacbox**。
 
 兩個應用程式都可在 **iOS** 和 **macOS** 上使用，且免費。
 
@@ -149,14 +149,14 @@ Kodi 現在作為 DLNA 伺服器在您的本地 Wi-Fi 網路上運行。
 
 ## 新增 DLNA 來源
 
-下載 iOS 應用程式後，開啟**所有連接**部分。
+下載 iOS 應用程式後，開啟**所有連線**部分。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 應用程式主側邊欄" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
 {{< /cards >}}
 
-向下捲動並點選**本地網路 - 可用設備**以發現 DLNA 伺服器。
-在此部分中，您將看到本地網路上所有可用的裝置。您的 **Kodi DLNA 伺服器**應該出現在這裡。點選 Kodi 伺服器進行連線。
+向下捲動並點選**本地網路 - 可用裝置**以發現 DLNA 伺服器。
+在此部分中，你將看到本地網路上所有可用的裝置。你的 **Kodi DLNA 伺服器**應該出現在這裡。點選 Kodi 伺服器進行連線。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 中的可用 DLNA 裝置" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/19_evermusic_app_available_devices.webp" >}}
@@ -180,31 +180,31 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 {{< ls-card title="" subtitle="在 Evermusic 中播放 MP3 檔案" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-返回**連接**部分。新增的 DLNA 伺服器現在將顯示在這裡。隨時點選其圖示重新連線。
+返回**連線**部分。新增的 DLNA 伺服器現在將顯示在這裡。隨時點選其圖示重新連線。
 
-您還可以在這裡啟用 **Last.fm 記錄**。播放統計資料將儲存到您的 Last.fm 帳戶中。
+你還可以在這裡啟用 **Last.fm 記錄**。播放統計資料將儲存到你的 Last.fm 帳戶中。
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Evermusic 中的連接" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
+{{< ls-card title="" subtitle="Evermusic 中的連線" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
 {{< /cards >}}
 
 ## 建立音樂庫
 
-**Evermusic** 和 **Flacbox** 都允許您將音樂加入媒體庫，並按**中繼資料標籤**（如藝人、專輯、類型和作曲家）進行組織。
+**Evermusic** 和 **Flacbox** 都允許你將音樂加入媒體庫，並按**中繼資料標籤**（如藝人、專輯、類型和作曲家）進行組織。
 
-首先，開啟**音樂庫**部分。向下捲動到**工具和偏好設定**，然後點選**新增音樂**。
+首先，開啟**資料庫**部分。點選右上角的**更多操作**按鈕，然後選擇**新增檔案**。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 音樂庫" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
 {{< /cards >}}
 
-選擇音樂來源——在此選擇**連接**。
+選擇音樂來源——在此選擇**連線**。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="在 Evermusic 中新增新音樂" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
 {{< /cards >}}
 
-在連接中找到 **Kodi DLNA 伺服器**並點選檢視資料夾和檔案。
+在連線中找到 **Kodi DLNA 伺服器**並點選檢視資料夾和檔案。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="選擇 DLNA 伺服器匯入音樂" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
@@ -216,7 +216,7 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 {{< ls-card title="" subtitle="選擇要新增的音樂資料夾" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
 {{< /cards >}}
 
-應用程式將掃描您選擇的檔案，並使用中繼資料將其組織到藝人、專輯、類型和作曲家等部分。
+應用程式將掃描你選擇的檔案，並使用中繼資料將其組織到藝人、專輯、類型和作曲家等部分。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="帶分類的音樂庫" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/30_evermusic_library_with_categories.webp" >}}
@@ -224,7 +224,7 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 
 ## 建立播放列表
 
-您還可以建立自己的播放列表。
+你還可以建立自己的播放列表。
 
 首先，開啟**播放列表**標籤頁。
 
@@ -268,7 +268,7 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 {{< ls-card title="" subtitle="播放列表已啟用離線模式" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-點選**更多操作**按鈕探索其他選項。您可以：
+點選**更多操作**按鈕探索其他選項。你可以：
 
 - 封存播放列表
 - 變更專輯封面
@@ -282,20 +282,20 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 
 ## 總結
 
-使用 **Evermusic** 和 **Flacbox**，將您的 iPhone、iPad 或 Mac 變成強大的 DLNA 音樂播放器非常簡單。
+使用 **Evermusic** 和 **Flacbox**，將你的 iPhone、iPad 或 Mac 變成強大的 DLNA 音樂播放器非常簡單。
 
-- 直接從您的 **Kodi DLNA 伺服器**串流 MP3 或高解析度 FLAC
+- 直接從你的 **Kodi DLNA 伺服器**串流 MP3 或高解析度 FLAC
 - 建立按中繼資料分組的個人音樂庫（專輯、類型、作曲家）
 - 建立和管理**自訂播放列表**
 - 啟用**離線模式**以便隨時隨地收聽
 - 連線到**多個雲端服務**和**本地網路裝置**
-- 使用 **Last.fm 整合**追蹤您的收聽習慣
+- 使用 **Last.fm 整合**追蹤你的收聽習慣
 
-無論您是發燒友還是普通聽眾，Evermusic 和 Flacbox 都能為您提供無縫音樂串流和組織所需的一切。
+無論你是發燒友還是普通聽眾，Evermusic 和 Flacbox 都能為你提供無縫音樂串流和組織所需的一切。
 
 {{< ls-app-details ids="885367198, 1097564256" notes="false" >}}
 
-立即開始建立您的個人音樂體驗。
+立即開始建立你的個人音樂體驗。
 
 ## 常見問題
 
@@ -308,7 +308,7 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 {{% /ls-details %}}
 
 {{% ls-details title="從 Kodi 串流後可以離線收聽嗎？" closed="true" %}}
-可以。在任何播放列表上啟用離線模式，應用程式將把所有曲目下載到您的裝置上。
+可以。在任何播放列表上啟用離線模式，應用程式將把所有曲目下載到你的裝置上。
 {{% /ls-details %}}
 
 {{% ls-details title="使用 DLNA 需要進階訂閱嗎？" closed="true" %}}
@@ -316,7 +316,7 @@ Evermusic 將顯示透過 Kodi 共享的媒體庫資料夾。
 {{% /ls-details %}}
 
 {{% ls-details title="我的 iPhone 需要與 Kodi 在同一個 Wi-Fi 網路上嗎？" closed="true" %}}
-是的。DLNA 串流透過您的本地網路運作。Kodi 伺服器和 iOS 裝置都必須連線到同一個 Wi-Fi 網路。
+是的。DLNA 串流透過你的本地網路運作。Kodi 伺服器和 iOS 裝置都必須連線到同一個 Wi-Fi 網路。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用 NAS 代替 Mac 或 PC 使用此設定嗎？" closed="true" %}}

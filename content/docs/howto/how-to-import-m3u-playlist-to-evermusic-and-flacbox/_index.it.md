@@ -80,7 +80,7 @@ Tuttavia, se vuoi importare una playlist situata sul tuo dispositivo utilizzando
 
 A causa delle politiche di sicurezza, l'applicazione può accedere solo al file che selezioni tramite il selettore file di sistema. Tuttavia, il file playlist potrebbe includere collegamenti ad altri file multimediali sul tuo dispositivo. Per importare una playlist dal tuo dispositivo, devi selezionare una cartella contenente sia il file playlist che tutti i file multimediali collegati ad esso. In questo caso, l'app scansionerà la cartella selezionata, troverà il file playlist, costruirà l'elenco dei brani e lo importerà nella libreria musicale.
 
-Inoltre, puoi importare più playlist contemporaneamente toccando il pulsante "Altre azioni" e selezionando "Importa playlist da una cartella". L'app scansionerà quindi il contenuto della cartella, troverà i file playlist supportati e li importerà nella libreria.
+Inoltre, puoi importare più playlist contemporaneamente toccando il pulsante "Altre azioni", selezionando "Importare playlist" e scegliendo più file playlist. L'app importerà quindi tutte le playlist selezionate nella libreria.
 
 ## Domande frequenti
 
@@ -97,7 +97,7 @@ Il file playlist deve contenere percorsi corretti verso i tuoi file multimediali
 {{% /ls-details %}}
 
 {{% ls-details title="Posso importare più playlist contemporaneamente?" closed="true" %}}
-Sì. Usa il pulsante Altre azioni e seleziona "Importa playlist da una cartella". L'app scansiona la cartella per tutti i file playlist supportati e li importa in un unico passaggio.
+Sì. Usa il pulsante Altre azioni, seleziona "Importare playlist" e scegli più file playlist. L'app li importa tutti in un unico passaggio.
 {{% /ls-details %}}
 
 {{% ls-details title="Devo creare le playlist manualmente?" closed="true" %}}

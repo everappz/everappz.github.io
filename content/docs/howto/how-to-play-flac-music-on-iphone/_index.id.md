@@ -54,7 +54,7 @@ Lagu-lagu Anda muncul di pustaka dengan tag dan gambar sampul yang dibaca dari f
 
 Flacbox dibuat untuk orang yang peduli dengan kualitas suara, bukan hanya pemutaran biasa:
 
-- **Sample rate** — memutar dari 8 kHz hingga 384 kHz, dengan output multi-channel dari 1 hingga 7 kanal (hingga 5.1 dan ITU BS.775-1).
+- **Laju sampel** — memutar dari 8 kHz hingga 384 kHz, dengan output multi-channel dari 1 hingga 7 kanal (hingga 5.1 dan ITU BS.775-1).
 - **Dukungan USB DAC** — apa pun di atas 48 kHz diputar pada resolusi aslinya melalui USB DAC. Melalui output bawaan iPhone, iOS melakukan resampling audio seperti yang dilakukannya untuk setiap aplikasi, jadi DAC adalah cara untuk mendapatkan hi-res bit-perfect.
 - **Output yang dapat disesuaikan** — atur sample rate, jumlah kanal, dan durasi buffer IO (sekitar 5 ms untuk hi-res latensi rendah) di Pengaturan, lalu Pemutar Audio.
 - **Pitch dan kecepatan** — koreksi pitch halus, ditambah kecepatan pemutaran dari 0.02× hingga 3.00×.
@@ -71,11 +71,11 @@ Itu totalnya lebih dari 120 format, yang mencakup hampir semua hal dalam koleksi
 
 ## Tiga Mesin Audio, Termasuk Mesin BASS
 
-Anda dapat memilih mesin pemutaran di Pengaturan, lalu Pemutar Audio, lalu Codec Audio:
+Anda dapat memilih mesin pemutaran di Pengaturan, lalu Pemutar Audio, lalu Umum, lalu Mesin pemutaran:
 
-- **System Codec + FFmpeg** — kompatibilitas dan stabilitas maksimal.
-- **FFmpeg** — memaksa jalur FFmpeg, yang membuka koreksi pitch dan sample rate output kustom.
-- **Mesin BASS™** — inti pemutaran profesional yang ditambahkan di [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Ia membuka efek audio real-time, prosesor DSP, visualizer musik, pemutaran tracker dan MOD, dan resampling berkualitas tinggi. Ia juga menambahkan kontrol pitch independen (±60 semitone) dan kontrol tempo (0.1× hingga 4×).
+- **Standar** — kompatibilitas dan stabilitas maksimal.
+- **Universal** — memaksa jalur FFmpeg, yang membuka koreksi pitch dan sample rate output kustom.
+- **Efek Suara** — inti pemutaran profesional BASS™ yang ditambahkan di [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Ia membuka efek audio real-time, prosesor DSP, visualizer musik, pemutaran tracker dan MOD, dan resampling berkualitas tinggi. Ia juga menambahkan kontrol pitch independen (±60 semitone) dan kontrol tempo (0.1× hingga 4×).
 
 ## Equalizer 10 Band, Bass Boost, dan Preamp
 
@@ -92,7 +92,7 @@ Ketika mesin BASS aktif, Anda mendapatkan sebelas efek real-time yang dapat Anda
 - **Reverb** — dari ruangan kecil hingga katedral.
 - **Delay dan echo multi-tap** — dari slapback yang rapat hingga ekor ambient yang panjang.
 - **Crossfeed** — memadukan kanal stereo sehingga headphone terdengar lebih seperti speaker sungguhan pada mix yang di-panning ekstrem.
-- **Kompresor** — meratakan bagian keras dan pelan, yang bagus untuk mobil atau gym.
+- **Compressor** — meratakan bagian keras dan pelan, yang bagus untuk mobil atau gym.
 - **Chorus, Flanger, Phaser, Auto-Wah, Distortion, dan Stereo Rotation** — efek modulasi kreatif dan karakter.
 
 Flacbox juga memiliki penyeimbangan volume otomatis berdasarkan standar kenyaringan EBU R128 kelas broadcast. Album dan daftar putar acak diputar pada tingkat yang stabil, jadi Anda tidak selalu meraih volume. Ia hadir dengan preset Light, Standard, Strong, dan Night.

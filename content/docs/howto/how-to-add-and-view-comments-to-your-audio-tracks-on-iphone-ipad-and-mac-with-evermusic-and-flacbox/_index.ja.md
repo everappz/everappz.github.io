@@ -60,7 +60,7 @@ readingTime: 4
 コメントを作成しタイムマーカーを追加した後、「保存する」をタップするだけで変更がシームレスに適用されます。コメントはトラックのメタデータに統合され、リスニング体験を向上させる準備が整います。
 
 ## コメントの表示方法
-EvermusciとFlacboxは、音楽を聴きながらコメントにアクセスして楽しむことを簡単にします。プレーヤー画面で、右上隅の三点ボタン（Modernスタイル）をタップし、メニューから「コメント」を選択します。フルスクリーンの「コメント」画面が表示され、コメントが視覚的に魅力的で整理された方法で表示されます。
+EvermusciとFlacboxは、音楽を聴きながらコメントにアクセスして楽しむことを簡単にします。プレーヤー画面で、右上隅の三点ボタン（Modernスタイル）をタップし、メニューから「歌詞」を選択します。フルスクリーンの「歌詞」画面が表示され、コメントが視覚的に魅力的で整理された方法で表示されます。
 
 ![画像](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ EvermusciとFlacboxは、音楽を聴きながらコメントにアクセスし�
 
 ![画像](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## 「コメント」ボタンの有効化
-この機能を頻繁に使用する方のために、EvermusciとFlacboxはより便利な有効化方法を提供しています。プレーヤー画面で、右上の三点ボタンをタップして「設定」を選択します。「オーディオプレーヤー設定」画面で「パーソナライズ」を選択します。
+## 「歌詞」ボタンの有効化
+この機能を頻繁に使用する方のために、EvermusciとFlacboxはより便利な有効化方法を提供しています。プレーヤー画面で、右上の三点ボタンをタップして「設定」を選択します。「設定」画面で「パーソナライズ」を選択します。
 
 ![画像](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-「メイン画面のボタン」セクションまで下にスクロールします。「コメント」の横にチェックボックスを入れて、この機能をメイン画面にシームレスに統合します。
+「メイン画面のアクション」セクションまで下にスクロールします。「歌詞」の横にチェックボックスを入れて、この機能をメイン画面にシームレスに統合します。
 
 ![画像](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## モードの切り替え
-プレーヤー画面の下部にある「イコライザー」アイコンの横の「表示モード」ボタンをタップして、「オーディオプレーヤーキュー」「コメント」「アートワーク」モードを切り替えます。このカスタマイズにより、音楽探索にさらなるパーソナライゼーションのレイヤーが追加されます。
+プレーヤー画面の下部にある「イコライザー」アイコンの横の「表示モード」ボタンをタップして、「オーディオプレーヤーキュー」「歌詞」「アートワーク」モードを切り替えます。このカスタマイズにより、音楽探索にさらなるパーソナライゼーションのレイヤーが追加されます。
 
 ![画像](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

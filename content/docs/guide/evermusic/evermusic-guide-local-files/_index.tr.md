@@ -63,7 +63,7 @@ Gezinme çubuğunun sol üst köşesinde bir 'Aktarımlar' düğmesi bulacaksın
 
 Ekranın en üstünde, bir hızlı erişim bölümü son ve favori dosya ve klasörlerinize uygun bağlantılar sağlar.
 
-## Sonlar
+## Son Kullanılanlar
 
 Bu bölüm son açılan tüm dosya veya klasörleri gösterir.
 
@@ -84,7 +84,7 @@ Dosyaları veya klasörleri favorilere ekleyebilir ve bu bölümde onlara erişe
 Gezinme çubuğunun altında bulunan üst araç çubuğu birkaç eylem sunar:
 
 - **Ara:** Mevcut klasörde arama yapın.
-- **Çalmayı Sürdür:** Uygulama ayarlarında etkinleştirilmişse, bu özellik mevcut klasör için ses oynatıcı kuyruğunu ve son medya konumunu geri yükler, son oynatmanızda kaldığınız yerden devam etmenizi sağlar.
+- **Oynatmaya devam et:** Uygulama ayarlarında etkinleştirilmişse, bu özellik mevcut klasör için ses oynatıcı kuyruğunu ve son medya konumunu geri yükler, son oynatmanızda kaldığınız yerden devam etmenizi sağlar.
 - **Tümünü Oynat:** Mevcut klasörü ve alt klasörlerini tarayın ve dosyaları mevcut sıralama düzeniyle oynatıcı kuyruğuna ekleyin.
 - **Tümünü Karıştır:** "Tümünü Oynat"a benzer, ancak dosyaları ses oynatıcı kuyruğuna eklemeden önce karıştırır.
 
@@ -125,7 +125,7 @@ Uygulamanın Documents dizininde ve iCloud Drive'da depolanan dosya ve klasörle
 
 ## Bu iPhone/iPad/Mac'teki Dosyalar
 
-Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Sistem dosya seçiciyi kullanarak bunları bu uygulamaya aktarabilirsiniz. Seçiciyi etkinleştirmek için dosyaları seçmek üzere "Dosyaları aç..." veya klasörleri seçmek için "Klasörleri aç..." seçeneğini belirleyin. iPhone veya Mac'inizde depolanan yerel müziği nasıl içe aktaracağınıza dair ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur. Ayrıca cihazınızda bulunan bir klasörü bağlayabilir ve klasörün içeriğine hızlı erişim sağlayabilirsiniz. "Klasör bağla" menü öğesini kullanın ve cihazınızda bulunan bir klasör seçin. "Tamamlandı"ya dokunun ve uygulama okuma/yazma erişimiyle o klasöre bir bağlantı oluşturur; dosyaları doğrudan bu uygulamadan yönetebilirsiniz. Cihazınızda bulunan klasörün bağlantısını kesmek için "Daha fazla eylem" düğmesine dokunun ve "Bağlantıyı Kes"i seçin.
+Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Sistem dosya seçiciyi kullanarak bunları bu uygulamaya aktarabilirsiniz. Seçiciyi etkinleştirmek için dosyaları seçmek üzere "Dosyaları aç..." veya klasörleri seçmek için "Klasörleri aç..." seçeneğini belirleyin. iPhone veya Mac'inizde depolanan yerel müziği nasıl içe aktaracağınıza dair ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur. Ayrıca cihazınızda bulunan bir klasörü bağlayabilir ve klasörün içeriğine hızlı erişim sağlayabilirsiniz. "Bir klasör bağla" menü öğesini kullanın ve cihazınızda bulunan bir klasör seçin. "Bitti"ye dokunun ve uygulama okuma/yazma erişimiyle o klasöre bir bağlantı oluşturur; dosyaları doğrudan bu uygulamadan yönetebilirsiniz. Cihazınızda bulunan klasörün bağlantısını kesmek için "Daha fazla eylem" düğmesine dokunun ve "Bağlantıyı Kes"i seçin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Files on This iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -139,7 +139,7 @@ iPhone'a USB flash kart bağlama ve müzik dinleme veya üzerindeki dosyaları y
 
 Sağ üst köşede bulunan şu anda açık olan klasör için daha fazla eylem menüsü çeşitli eylemlere erişim sağlar.
 
-- **Seçmek:** Dosya ve klasörler için seçim moduna geçin.
+- **Seç:** Dosya ve klasörler için seçim moduna geçin.
 - **Yeni Klasör:** Mevcut klasör içinde yeni bir klasör oluşturun.
 - **Ara:** Belirli bir dosya veya klasörü bulmak için arama işlevini etkinleştirin.
 - **Sırala:** Dosyaları ad, boyut, tarih veya meta veri bilgilerini kullanarak organize edin.
@@ -148,16 +148,16 @@ Sağ üst köşede bulunan şu anda açık olan klasör için daha fazla eylem m
 
 ## Seçim Modu
 
-Birkaç dosyayı düzenlemeniz gerekiyorsa, gezinme çubuğunun sağ üst köşesindeki "..." daha fazla eylem düğmesine dokunarak ve ardından "Seçmek" menü öğesini seçerek seçim modunu etkinleştirin. Bu, her dosyanın yanında onay kutuları görüntüler. İstenen dosyaları onay kutularına dokunarak seçin. Seçili dosyalar üzerinde aşağıdaki işlemleri gerçekleştirebilirsiniz.
+Birkaç dosyayı düzenlemeniz gerekiyorsa, gezinme çubuğunun sağ üst köşesindeki "..." daha fazla eylem düğmesine dokunarak ve ardından "Seç" menü öğesini seçerek seçim modunu etkinleştirin. Bu, her dosyanın yanında onay kutuları görüntüler. İstenen dosyaları onay kutularına dokunarak seçin. Seçili dosyalar üzerinde aşağıdaki işlemleri gerçekleştirebilirsiniz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Selection Mode Actions for Local Files" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Sıradaki Çal:** Seçili dosya veya klasörleri mevcut sıralama düzeniyle oynatıcı kuyruğunun en üstüne ekleyin.
-- **Sonra Çal:** Seçili dosya veya klasörleri mevcut sıralama düzeniyle oynatıcı kuyruğunun en altına ekleyin.
-- **Müzik Kitaplığına Ekle:** Seçili dosya veya klasörleri müzik kitaplığına dahil edin.
-- **Oynatma Listesine Ekle:** Seçili dosya veya klasörleri bir oynatma listesine ekleyin.
+- **Sıradaki olarak oynat:** Seçili dosya veya klasörleri mevcut sıralama düzeniyle oynatıcı kuyruğunun en üstüne ekleyin.
+- **Sonra oynat:** Seçili dosya veya klasörleri mevcut sıralama düzeniyle oynatıcı kuyruğunun en altına ekleyin.
+- **Kütüphaneye Ekle:** Seçili dosya veya klasörleri müzik kitaplığına dahil edin.
+- **Çalma Listesine Ekle:** Seçili dosya veya klasörleri bir oynatma listesine ekleyin.
 - **Kopyala:** Seçili dosya veya klasörün bir kopyasını oluşturun.
 - **Yükle:** Seçili dosya veya klasörü uzak depolamaya yükleyin.
 - **Taşı:** Seçili dosya veya klasörü cihazdaki farklı bir konuma taşıyın.
@@ -169,12 +169,12 @@ Birkaç dosyayı düzenlemeniz gerekiyorsa, gezinme çubuğunun sağ üst köşe
 Uygulamadaki her dosya veya klasör için "..." düğmesine dokunarak birkaç eylem mevcuttur. Tüm eylemleri göremiyorsanız bunları görüntülemek için aşağı kaydırın:
 
 - **Tümünü Oynat:** Oynatıcı kuyruğunu seçili klasördeki öğelerle değiştirin.
-- **Sıradaki Çal:** Dosyayı veya klasörü oynatıcı kuyruğunun en üstüne ekleyin.
-- **Sonra Çal:** Dosyayı veya klasörü oynatıcı kuyruğunun en altına ekleyin.
-- **Müzik Kitaplığına Ekle:** Seçili dosya veya klasörleri müzik kitaplığına dahil edin.
-- **Oynatma Listesine Ekle:** Dosyayı veya klasörü bir oynatma listesine ekleyin. Klasörden oynatma listesi oluşturursanız otomatik olarak bir oynatma listesi adı atanır.
+- **Sıradaki olarak oynat:** Dosyayı veya klasörü oynatıcı kuyruğunun en üstüne ekleyin.
+- **Sonra oynat:** Dosyayı veya klasörü oynatıcı kuyruğunun en altına ekleyin.
+- **Kütüphaneye Ekle:** Seçili dosya veya klasörleri müzik kitaplığına dahil edin.
+- **Çalma Listesine Ekle:** Dosyayı veya klasörü bir oynatma listesine ekleyin. Klasörden oynatma listesi oluşturursanız otomatik olarak bir oynatma listesi adı atanır.
 - **Favorilere Ekle:** Seçili dosya veya klasörleri favorilere ekleyin.
-- **Ses etiketlerini düzenlemek:** Seçili dosya için ses etiketlerini değiştirmek üzere yerleşik etiket düzenleyiciyi açın.
+- **Ses etiketlerini düzenle:** Seçili dosya için ses etiketlerini değiştirmek üzere yerleşik etiket düzenleyiciyi açın.
 - **Yeniden Adlandır:** Seçili dosya veya klasörün adını değiştirin.
 - **Taşı:** Seçili dosya veya klasörü cihazdaki farklı bir konuma taşıyın.
 - **Kopyala:** Seçili dosya veya klasörün bir kopyasını oluşturun.
@@ -193,7 +193,7 @@ Uygulamadaki her dosya veya klasör için "..." düğmesine dokunarak birkaç ey
 
 Daha da kullanışlı olan şey, çevrimdışı kullanım için işaretlediğiniz klasöre uzak sunucuya yeni dosyalar eklediğinizde, bu yeni eklemelerin de otomatik olarak cihazınıza indirileceğidir. Bu, çevrimdışı keyif için en son müziğin hazır olmasını sağlar.
 
-Bulut hizmetinizden bir çevrimdışı klasörü manuel olarak senkronize etmeniz gerekirse, bunu şöyle yapabilirsiniz: Uygulamanın sağ üst köşesinde bulunan üç noktaya dokunun ve "Senkranize Etmek" seçeneğini belirleyin. Bu, çevrimdışı koleksiyonunuzu bulut hizmetinden en son parçalarla istediğiniz zaman güncellemenize olanak tanır.
+Bulut hizmetinizden bir çevrimdışı klasörü manuel olarak senkronize etmeniz gerekirse, bunu şöyle yapabilirsiniz: Uygulamanın sağ üst köşesinde bulunan üç noktaya dokunun ve "Senkronize Et" seçeneğini belirleyin. Bu, çevrimdışı koleksiyonunuzu bulut hizmetinden en son parçalarla istediğiniz zaman güncellemenize olanak tanır.
 
 Deneyimlerini daha da özelleştirmek isteyenler için, tercihlerinize göre uygulama ayarlarında senkronizasyon zaman aşımı ayarlarını düzenleyebilirsiniz. Bu şekilde, çevrimdışı koleksiyonunuzun ne zaman ve nasıl güncelleneceği üzerinde tam kontrole sahipsiniz ve internet bağlantısı olmadan bile favori parçalarınızın her zaman hazır olmasını sağlıyorsunuz.
 
@@ -209,7 +209,7 @@ Yerel Dosyalar ekranının neredeyse her davranışı — ağ bant genişliğind
 
 Ekran, açıkça etiketlenmiş bölümlere göre gruplandırılmış her seçeneği ortaya çıkarır:
 
-### Dosya aktarımları (ağ türü)
+### Dosya aktarımları için ağ türü
 
 İndirme ve yüklemelerin ağı nasıl kullanmasına izin verileceğini seçin:
 
@@ -233,22 +233,23 @@ Etkinleştirildiğinde, Evermusic'i arka plana aldıktan veya cihazınızı kili
 Bulut indirmeleri için varsayılan hedefinizi tanımlayın:
 
 - **İndirilenler:** *(varsayılan)* Tüm indirmeler **Yerel Dosyalar → İndirilenler** klasörüne gider.
-- **Her Zaman Sor:** Evermusic her indirme için hedef klasörü seçmenizi ister. Cihazda kitaplığınızı sanatçı veya tür klasörlerine göre düzenliyorsanız kullanışlıdır.
+- **Her zaman sor:** Evermusic her indirme için hedef klasörü seçmenizi ister. Cihazda kitaplığınızı sanatçı veya tür klasörlerine göre düzenliyorsanız kullanışlıdır.
 - **Özel Klasör:** Belirli bir klasörü bir kez seçin ve ayarı değiştirene kadar her indirme oraya gitsin.
 
-### Senkrone edilmiş çevrimdışı klasörler
+### Senkronize edilen çevrimdışı klasörler
 
-"Çevrimdışı kullanılabilir" olarak işaretlediğiniz her klasörü gösterir ve yönetmenizi sağlar. Bir senkronizasyonu manuel olarak tetiklemek, konumunu göstermek veya klasörü izlemeyi durdurmak ve yerel kopyayı kaldırmak için **Çevrimdışı modu devre dışı bırak**'a dokunun. Çevrimdışı modlar hakkında daha fazla bilgi edinin [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+"Çevrimdışı modu etkinleştir" ile işaretlediğiniz her klasörü gösterir ve yönetmenizi sağlar. Bir senkronizasyonu manuel olarak tetiklemek, konumunu göstermek veya klasörü izlemeyi durdurmak ve yerel kopyayı kaldırmak için **Çevrimdışı modu kapat**'a dokunun. Çevrimdışı modlar hakkında daha fazla bilgi edinin [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Zaman aralığı (çevrimdışı senkronizasyon)
+### Çevrimdışı klasörler için senkronizasyon aralığı
 
 Uygulamanın çevrimdışı klasörleri değişiklikler için ne sıklıkla kontrol edeceğini seçer:
 
 - **Hemen:** Çevrimdışı klasörler uygulamayı her açtığınızda senkronize edilir.
-- **15 / 30 / 60 dakika:** Uygulama etkinken periyodik kontroller.
-- **Manuel:** Yalnızca bir klasörde **Senkranize Etmek** eylemine dokunduğunuzda senkronize edin.
+- **15 dakikadan 1 yıla kadar:** Uygulama etkinken periyodik kontroller.
 
-### Tam dosya adlarını göster
+Bir klasörü başka herhangi bir zamanda senkronize etmek için üzerindeki **Senkronize Et** eylemine dokunun.
+
+### Tüm dosya adı uzantılarını göster
 
 Etkinleştirildiğinde, dosya yöneticisi uzantılar dahil tam dosya adlarını görüntüler (ör. `Song Title - Artist.flac`). Uzantıları gizlemek ve daha kısa, daha temiz adlar göstermek için devre dışı bırakın. Karışık ses formatları veya ses olmayan dosyalarla çalışırken kullanışlıdır.
 
@@ -256,24 +257,23 @@ Etkinleştirildiğinde, dosya yöneticisi uzantılar dahil tam dosya adlarını 
 
 Tüm uygulamayı bağlı bulut hesapları için okuma-yazma ve salt okunur mod arasında geçirir. **Salt okunur mod** etkinleştirildiğinde, her yıkıcı eylem (yeniden adlandırma, taşıma, silme, yükleme, ses etiketlerini düzenleme) çevrimiçi dosyalar için kullanıcı arayüzünden gizlenir — paylaşılan bir aile kitaplığında veya iş bulutunda yanlışlıkla veri kaybından endişeleniyorsanız harika bir güvenlik ağı. Yerel dosyalar bu ayardan bağımsız olarak tamamen düzenlenebilir kalır.
 
-### Açıkta dosyaları kopyala
+### Bu uygulamada harici dosyaları açtığınızda
 
 Başka bir uygulamadan ses dosyaları açtığınızda ne olacağını denetler (ör. Dosyalar uygulaması, e-posta ekleri, AirDrop veya Paylaşım uzantıları aracılığıyla):
 
-- **Her Zaman Sor:** Evermusic her seferinde dosyayı uygulamanın Documents klasörüne kopyalamak mı yoksa yerinde açmak mı istediğinizi sorar.
-- **Her Zaman Kopyala:** Dosyalar Yerel Dosyalar → İndirilenler bölümüne aktarılır ve kalıcı yerel kopyalar haline gelir.
-- **Yerinde Aç:** Dosyalar orijinal konumlarında kalır ve Evermusic onlara başvuru ile erişir. Kaynak kaldırılırsa bağlantı kaybolur.
+- **Açarken dosyaları her zaman kopyala:** Dosyalar Yerel Dosyalar → İndirilenler bölümüne aktarılır ve kalıcı yerel kopyalar haline gelir.
+- **Açarken dosyaları kopyalama:** Dosyalar orijinal konumlarında kalır ve Evermusic onlara başvuru ile erişir. Kaynak kaldırılırsa bağlantı kaybolur.
 
 ### Dosyalar için küçük resimler
 
 Dosyaların yanında gösterilen önbelleğe alınmış küçük resimleri (albüm kapakları, ses dalga biçimleri, görüntü önizlemeleri) yönetir:
 
 - **Çevrimiçi dosyalar için küçük resimleri yükle:** Buluttaki dosyalar için küçük resimlerin alınıp alınmayacağını değiştirin. Yavaş bağlantılarda veri kullanımını azaltmak için devre dışı bırakın.
-- **Ağ türü (küçük resimler):** Küçük resim yüklemeyi Wi-Fi ile sınırlayın veya hücresel veriye izin verin.
+- **Dosya küçük resimleri için ağ türü:** Küçük resim yüklemeyi Wi-Fi ile sınırlayın veya hücresel veriye izin verin.
 - **Klasörde göster:** Depolanan şeyleri inceleyebilmek için küçük resim önbellek klasörünü açın.
 - **Tümünü Sil:** Depolama alanı kazanmak için önbelleğe alınmış her küçük resmi silin. Uygulama, klasörleri yeniden açtıkça küçük resimleri yeniden oluşturur.
 
-### Geçici dosyaları sil
+### Geçici dosyalar
 
 Uygulamanın önbellek klasörünü boşaltır (ses arabelleği, yarım kalan indirmeler, görüntü önizlemeleri, kodu çözülmüş kapaklar). Düğme, ne kadar kazanacağınızı bilmeniz için mevcut önbellek boyutunu gösterir. Her zaman çalıştırmak güvenlidir — Evermusic bir sonraki oynatmada ihtiyaç duyduğu şeyleri yeniden oluşturur.
 

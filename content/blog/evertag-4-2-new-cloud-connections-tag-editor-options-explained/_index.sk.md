@@ -76,19 +76,19 @@ Toto je časť, ktorú väčšina používateľov nikdy neprečíta — a časť
 
 Keď ukladáte obal albumu do audio súboru, Evertag môže obrázok pred vložením zmenšiť. Dostupné možnosti:
 
-- **Malý** — najmenší vplyv na veľkosť súboru, nižšia kvalita obrázka.
-- **Stredný** — vyvážená voľba pre väčšinu používateľov.
-- **Veľký** — vysoká kvalita, vhodná pre prehrávače s veľkými obrazovkami a CarPlay.
-- **Veľmi veľký** — veľmi vysoká kvalita, viditeľný nárast veľkosti súboru.
-- **Originálny (Vypnuté)** — vloží obal v pôvodnom rozlíšení. **Žiadne škálovanie.**
+- **Malá** — najmenší vplyv na veľkosť súboru, nižšia kvalita obrázka.
+- **Stredná** — vyvážená voľba pre väčšinu používateľov.
+- **Veľká** — vysoká kvalita, vhodná pre prehrávače s veľkými obrazovkami a CarPlay.
+- **Extra veľká** — veľmi vysoká kvalita, viditeľný nárast veľkosti súboru.
+- **Pôvodné (Vypnuté)** — vloží obal v pôvodnom rozlíšení. **Žiadne škálovanie.**
 
 **Prečo na tom záleží:**
 
 - **Vyššia kvalita = väčší súbor.** Obal 3 000 × 3 000 pixelov môže pridať niekoľko MB na každú skladbu. Pri celom albume sa záťaž disku rýchlo nahromadí.
 - **Niektoré prehrávače si nedokážu poradiť s veľmi veľkými vloženými obrázkami.** Staršie zariadenia, niektoré autorádiá a niektoré staršie desktop prehrávače sa môžu zaseknúť na obaloch nad ~1 500 px alebo ich odmietnuť zobraziť.
-- **Pre väčšinu cloudových a streamovacích pracovných postupov** je **Stredný** alebo **Veľký** ideálnym bodom. Použite **Originálny** len vtedy, keď konkrétne potrebujete archívnu kvalitu alebo pripravujete súbory pre prehrávač, ktorému dôverujete.
+- **Pre väčšinu cloudových a streamovacích pracovných postupov** je **Stredná** alebo **Veľká** ideálnym bodom. Použite **Pôvodné** len vtedy, keď konkrétne potrebujete archívnu kvalitu alebo pripravujete súbory pre prehrávač, ktorému dôverujete.
 
-> Možnosť veľkosti **Originálny** je súčasťou prémiovej personalizačnej aktualizácie Evertag. Štandardné veľkosti (Malý/Stredný/Veľký/Veľmi veľký) sú zadarmo.
+> Možnosť veľkosti **Pôvodné** je súčasťou prémiovej personalizačnej aktualizácie Evertag. Štandardné veľkosti (Malý/Stredný/Veľký/Veľmi veľký) sú zadarmo.
 
 ### Možnosti ukladania značiek: ID3v2.4 vs ID3v2.3
 
@@ -119,9 +119,9 @@ Toto je najdôležitejšie jednotlivé nastavenie pre kompatibilitu. ID3v2 je fo
 
 > **Praktické pravidlo:** ak sa vaše značky zobrazujú správne všade s v2.4, nechajte ho zapnutý. Ak čo i len jeden dôležitý prehrávač zobrazuje nesprávne znaky, prázdne alebo nečíta značky, vypnite v2.4 a uložte znova.
 
-#### Duplikovanie značiek
+#### Duplikovať značky
 
-Keď zapnete **Duplikovanie značiek**, Evertag zapisuje spoločné polia metadát (názov, interpret, album atď.) do **oboch sekcií ID3v1 a ID3v2** súboru. To zlepšuje kompatibilitu s veľmi starými prehrávačmi, ktoré čítajú iba ID3v1 (pôvodná značka 128 bajtov na konci súboru).
+Keď zapnete **Duplikovať značky**, Evertag zapisuje spoločné polia metadát (názov, interpret, album atď.) do **oboch sekcií ID3v1 a ID3v2** súboru. To zlepšuje kompatibilitu s veľmi starými prehrávačmi, ktoré čítajú iba ID3v1 (pôvodná značka 128 bajtov na konci súboru).
 
 - **Väčšina používateľov to nepotrebuje.** Moderné prehrávače čítajú najprv ID3v2.
 - **Aktivujte to len ak** pracujete s vintage hardvérom alebo špecifickým softvérom, ktorý ignoruje ID3v2.
@@ -130,7 +130,7 @@ Keď zapnete **Duplikovanie značiek**, Evertag zapisuje spoločné polia metad�
 
 Keď upravujete značky v súbore uloženom v pripojenom cloude (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP atď.), Evertag musí upravený súbor nahrať späť. Vy kontrolujete ako:
 
-- **Zobraziť potvrdzovaciu správu** *(predvolené, odporúčané)* — Evertag sa pýta pred nahrávaním. Najlepšie pre opatrných používateľov a zdieľané knižnice.
+- **Zobraziť potvrdzujúcu správu** *(predvolené, odporúčané)* — Evertag sa pýta pred nahrávaním. Najlepšie pre opatrných používateľov a zdieľané knižnice.
 - **Automaticky aktualizovať metadáta súboru** — nahráva potichu po každej úprave. Najlepšie pre používateľov s rýchlymi, spoľahlivými pripojeniami, ktorí veľa editujú.
 - **Neaktualizovať metadáta súboru** — Evertag upravuje len lokálnu kópiu. Užitočné pre náhľad zmien bez ich poslania do cloudu.
 
@@ -139,24 +139,24 @@ Keď upravujete značky v súbore uloženom v pripojenom cloude (Google Drive, D
 Na úpravu vzdialeného súboru ho Evertag najprv stiahne do vášho zariadenia. Po úprave si vyberiete, čo sa stane s tou lokálnou kópiou:
 
 - **Vždy odstrániť stiahnutý súbor** — Evertag po úprave odstráni dočasný súbor. **Odporúčané**, ak máte málo úložiska alebo pracujete na cudzích súboroch.
-- **Neodstrániť stiahnutý súbor** — ponecháva upravený súbor na vašom zariadení. Užitočné, keď chcete mať aj offline kópiu, aj aktualizovanú cloudovú kópiu.
+- **Neodstraňovať stiahnutý súbor** — ponecháva upravený súbor na vašom zariadení. Užitočné, keď chcete mať aj offline kópiu, aj aktualizovanú cloudovú kópiu.
 
 ### Tlačidlá na hlavnej obrazovke
 
 Hlavná obrazovka editora značiek Evertag môže zobraziť alebo skryť tlačidlá pre jednotlivé operácie. Aktivujte len tie, ktoré skutočne používate, aby rozhranie zostalo zamerané:
 
-- **Automaticky vyhľadať audio značky** — nájde chýbajúce metadáta online na základe audio odtlačku súboru.
-- **Manuálne vyhľadať audio značky** — vyhľadávajte podľa názvu/interpreta, keď automatické vyhľadávanie zlyhá.
+- **Automaticky vyhľadávať audio značky** — nájde chýbajúce metadáta online na základe audio odtlačku súboru.
+- **Manuálne vyhľadávanie audio značiek** — vyhľadávajte podľa názvu/interpreta, keď automatické vyhľadávanie zlyhá.
 - **Vyhľadať obal albumu** — nájde a vloží obaly vysokej kvality.
 - **Uložiť obal albumu** — exportuje vložený obal do vašej knižnice fotografií alebo súborov.
 - **Normalizovať kódovanie** — opravuje rozhádzaný nelatinkový text spôsobený starými kódovaniami (veľmi užitočné pre cyrilické, čínske a japonské skladby ripnuté so starším softvérom).
-- **Vymazať audio značky** — odstráni všetky značky zo súboru. Užitočné pred čistým novým označovaním.
+- **Odstrániť audio značky** — odstráni všetky značky zo súboru. Užitočné pred čistým novým označovaním.
 
 ### Zobraziť rozšírené značky
 
 Aktivujte to na zobrazenie celej sady polí metadát mimo základného názov/interpret/album/rok — vrátane BPM, dirigenta, pôvodného interpreta, nálady, copyrightu, kódera, komentárov, textov a ďalšie. Funkcia pre pokročilých používateľov; väčšina bežných používateľov ju nepotrebuje.
 
-### Upravovať súbory súčasne
+### Upraviť súbory súčasne
 
 Keď je zapnuté, Evertag vám umožňuje upravovať metadáta na **viacerých vybraných súboroch naraz** — nastavte rovnakého album artist, rok alebo žáner pre celý album v jednej operácii. Toto je najrýchlejší spôsob, ako vyčistiť veľkú neorganizovanú knižnicu.
 
@@ -171,7 +171,7 @@ Krátka odpoveď: **streamovacie služby vždy nerešpektujú vaše lokálne zna
 - **ID3v2.4: ON** — Apple Music spracováva UTF-8 správne.
 - **Obal albumu: Veľký** — aplikácie Apple zobrazujú veľké obaly dobre; Originálny je prehnaný.
 - **Duplikovanie značiek: OFF** — nepotrebné.
-- Uistite sa, že **Album Artist** je správne vyplnený — Apple Music ho používa na zoskupovanie.
+- Uistite sa, že **Umelec albumu** je správne vyplnený — Apple Music ho používa na zoskupovanie.
 
 ### Príprava súborov pre Spotify Local Files
 
@@ -179,7 +179,7 @@ Spotify Local Files zobrazuje len súbory, ktoré sú dobre označené. Značky,
 
 - **ID3v2.4: ON** vo väčšine prípadov. Ak sa skladba po úprave v Spotify nezobrazuje správne, **skúste uložiť s ID3v2.4: OFF** (t. j. ako ID3v2.3) — parser Spotify bol historicky konzervatívny voči v2.4.
 - **Obal albumu: Stredný alebo Veľký** — Spotify ho aj tak zmenší.
-- Vyplňte aspoň **Názov**, **Interpret**, **Album** a **Číslo skladby**.
+- Vyplňte aspoň **Názov**, **Umelec**, **Album** a **Číslo skladby**.
 
 ### Príprava súborov pre nahrávanie distribútorom (DistroKid, TuneCore, CD Baby atď.)
 
@@ -195,7 +195,7 @@ Tieto vlastné mediálne servery sú veľmi tolerantné. Čítajú aj v2.3, aj v
 
 - **ID3v2.4: ON** je v poriadku.
 - **Obal albumu: Veľký** alebo **Veľmi veľký** — tieto servery podávajú obaly mobilným klientom a obrazovkám CarPlay, takže kvalita je dôležitá.
-- **Album Artist** veľmi odporúčame — to používajú Plex/Jellyfin na správne zoskupenie albumov podľa interpreta.
+- **Umelec albumu** veľmi odporúčame — to používajú Plex/Jellyfin na správne zoskupenie albumov podľa interpreta.
 
 ### Príprava súborov pre autorádiá a starší hardvér
 
@@ -242,7 +242,7 @@ Spotify zobrazuje prevažne metadáta zo svojho katalógu — vaše lokálne zna
 {{% /ls-details %}}
 
 {{% ls-details title="Akú veľkosť obalu albumu mám vybrať v Evertagu?" closed="true" %}}
-Pre väčšinu používateľov: **Veľký**. Vyzerá skvele na telefónoch, iPadoch, Macoch a moderných auto displejoch bez prílišného nafukovania súborov. Použite **Stredný**, ak máte obrovskú knižnicu a chcete ušetriť disk. Použite **Originálny** (bez škálovania) len pre archívne mastre alebo keď skutočne potrebujete maximálnu kvalitu — ale uvedomte si, že niektoré staršie prehrávače majú problémy s veľmi veľkými vloženými obalmi. **Originálny** je súčasťou prémiovej personalizačnej aktualizácie Evertag.
+Pre väčšinu používateľov: **Veľká**. Vyzerá skvele na telefónoch, iPadoch, Macoch a moderných auto displejoch bez prílišného nafukovania súborov. Použite **Stredná**, ak máte obrovskú knižnicu a chcete ušetriť disk. Použite **Pôvodné** (bez škálovania) len pre archívne mastre alebo keď skutočne potrebujete maximálnu kvalitu — ale uvedomte si, že niektoré staršie prehrávače majú problémy s veľmi veľkými vloženými obalmi. **Pôvodné** je súčasťou prémiovej personalizačnej aktualizácie Evertag.
 {{% /ls-details %}}
 
 {{% ls-details title="Zväčšia väčšie obaly albumov moje súbory?" closed="true" %}}
@@ -254,7 +254,7 @@ Duplikovanie značiek zapisuje základné metadáta do oboch sekcií ID3v1 (lega
 {{% /ls-details %}}
 
 {{% ls-details title="Upravuje Evertag značky priamo v cloudových súboroch?" closed="true" %}}
-Áno. Pripojte sa k svojmu cloudu (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 atď.) alebo cez FTP/SFTP/NFS, otvorte súbor a upravujte značky, akoby bol lokálny. Evertag stiahne súbor, aplikuje vaše úpravy a nahrá aktualizovanú verziu späť. V nastaveniach môžete vybrať medzi režimami «Vždy sa pýtať», «Auto-nahrať» alebo «Nenahrávať».
+Áno. Pripojte sa k svojmu cloudu (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 atď.) alebo cez FTP/SFTP/NFS, otvorte súbor a upravujte značky, akoby bol lokálny. Evertag stiahne súbor, aplikuje vaše úpravy a nahrá aktualizovanú verziu späť. V nastaveniach môžete vybrať medzi režimami «Zobraziť potvrdzujúcu správu», «Automaticky aktualizovať metadáta súboru» alebo «Neaktualizovať metadáta súboru».
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem upravovať FLAC značky na iPhone s Evertagom?" closed="true" %}}
@@ -266,7 +266,7 @@ Otvorte Evertag, prejdite na Pripojenia, vyberte SFTP a zadajte hostname alebo I
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem upravovať značky vo viacerých súboroch naraz?" closed="true" %}}
-Áno. V nastaveniach aktivujte **Upravovať súbory súčasne**. Vyberte viacero súborov, otvorte editor značiek, a akékoľvek pole, ktoré zmeníte, sa aplikuje na všetky vybrané súbory. Toto je najrýchlejší spôsob, ako nastaviť rovnakého album artist, rok alebo žáner v celom albume.
+Áno. V nastaveniach aktivujte **Upraviť súbory súčasne**. Vyberte viacero súborov, otvorte editor značiek, a akékoľvek pole, ktoré zmeníte, sa aplikuje na všetky vybrané súbory. Toto je najrýchlejší spôsob, ako nastaviť rovnakého album artist, rok alebo žáner v celom albume.
 {{% /ls-details %}}
 
 {{% ls-details title="Je aktualizácia na Evertag 4.2 zadarmo?" closed="true" %}}

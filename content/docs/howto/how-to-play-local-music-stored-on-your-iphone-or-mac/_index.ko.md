@@ -28,7 +28,7 @@ iPhone과 Mac에서 로컬 음악의 세계로 여행을 시작하려면, Evermu
 
 ## 2단계: 기기에 있는 로컬 파일 재생하기
 
-앱을 설치한 후 "Local Files" 화면을 열고 "Files on this iPhone" 섹션까지 스크롤합니다. 여러 오디오 파일을 선택해야 하는 경우 "Open files..."를, 음악 폴더를 선택하려면 "Open folder..."를 선택하세요. 앱이 폴더 내용을 스캔하고 발견된 모든 오디오 파일이 선택됩니다.
+앱을 설치한 후 "로컬 파일" 화면을 열고 "이 iPhone의 파일" 섹션까지 스크롤합니다. 여러 오디오 파일을 선택해야 하는 경우 "파일 열기..."를, 음악 폴더를 선택하려면 "폴더 열기..."를 선택하세요. 앱이 폴더 내용을 스캔하고 발견된 모든 오디오 파일이 선택됩니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -36,37 +36,37 @@ iPhone과 Mac에서 로컬 음악의 세계로 여행을 시작하려면, Evermu
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_67b3f80c255b4be59588bfab8d978588~mv2.png" alt="system files picker" width="400" >}}
 
-음악 폴더로 이동한 후 "Open"을 탭하여 현재 폴더 선택을 확인합니다.
+음악 폴더로 이동한 후 "열기"를 탭하여 현재 폴더 선택을 확인합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-또는 처음에 "Open files..."를 선택한 경우, 열려는 파일을 선택하고 "Open"을 탭하여 선택을 확인합니다.
+또는 처음에 "파일 열기..."를 선택한 경우, 열려는 파일을 선택하고 "열기"를 탭하여 선택을 확인합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-"Open"을 탭하면 전체 화면 오디오 플레이어가 나타나고 파일이 플레이어 대기열에 추가됩니다. 이 파일들은 앱 번들에 복사되지 않고 선택한 위치에서 직접 재생됩니다. 파일을 열 때마다 앱에 복사하려면 **설정** - "File manager" - "Copy files during opening"으로 이동하여 "Always copy files during opening"을 선택하세요.
+"열기"를 탭하면 전체 화면 오디오 플레이어가 나타나고 파일이 플레이어 대기열에 추가됩니다. 이 파일들은 앱 번들에 복사되지 않고 선택한 위치에서 직접 재생됩니다. 파일을 열 때마다 앱에 복사하려면 **설정** - "파일 관리자" - "이 앱에서 외부 파일을 열 때"로 이동하여 "파일을 열 때 항상 복사"를 선택하세요.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## 3단계: 기기에 있는 폴더를 즐겨찾기에 추가하여 빠르게 접근하기
 
-기기에 있는 폴더를 **즐겨찾기**에 추가하여 프로세스를 간소화할 수 있습니다. 이렇게 하면 음악을 재생할 때마다 위의 단계를 반복할 필요가 없습니다. 이를 위해 "Local Files" 화면을 열고 "Quick access" 섹션으로 스크롤합니다. **즐겨찾기**를 탭하여 "Favorite files" 화면에 접근합니다.
+기기에 있는 폴더를 **즐겨찾기**에 추가하여 프로세스를 간소화할 수 있습니다. 이렇게 하면 음악을 재생할 때마다 위의 단계를 반복할 필요가 없습니다. 이를 위해 "로컬 파일" 화면을 열고 "빠른 접근" 섹션으로 스크롤합니다. **즐겨찾기**를 탭하여 "즐겨찾는 파일" 화면에 접근합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-오른쪽 상단의 **추가 작업** 버튼(점 세 개로 표시)을 탭하고 "Add folder" 메뉴 항목을 선택합니다.
+오른쪽 상단의 **추가 작업** 버튼(점 세 개로 표시)을 탭하고 "폴더 추가" 메뉴 항목을 선택합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-"Files on this iPhone"를 탭하여 시스템 파일 선택기를 엽니다.
+"이 iPhone의 파일"을 탭하여 시스템 파일 선택기를 엽니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
-오디오 파일이 포함된 폴더로 이동하고 "Open"을 탭하여 선택을 확인합니다.
+오디오 파일이 포함된 폴더로 이동하고 "열기"를 탭하여 선택을 확인합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-폴더가 "Favorite files"에 추가되어 음악에 빠르게 접근할 수 있습니다.
+폴더가 "즐겨찾는 파일"에 추가되어 음악에 빠르게 접근할 수 있습니다.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
@@ -74,23 +74,23 @@ iPhone과 Mac에서 로컬 음악의 세계로 여행을 시작하려면, Evermu
 
 iPhone 또는 iPad에 있는 오디오 파일을 단순히 재생하는 것 이상으로 음악 라이브러리 내에서 정리하고 싶다면, 다음 단계를 따르세요:
 
-1. "Music library" 화면을 엽니다.
+1. "라이브러리" 화면을 엽니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. 오른쪽 상단의 점 세 개 버튼을 탭하고 "+ Add music"을 선택합니다.
+2. 오른쪽 상단의 점 세 개 버튼을 탭하고 "+ 파일 추가"를 선택합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. 다음 화면에서 "Local files" 메뉴 항목을 선택합니다.
+3. 다음 화면에서 "로컬 파일" 메뉴 항목을 선택합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. "Files on this iPhone" 섹션까지 스크롤하고 "Open files..."를 탭합니다.
+4. "이 iPhone의 파일" 섹션까지 스크롤하고 "파일 열기..."를 탭합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
-5. 기기에 있는 파일을 선택하고 "Open"을 탭하여 선택을 확인합니다.
+5. 기기에 있는 파일을 선택하고 "열기"를 탭하여 선택을 확인합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5799a1e4b52e49b1946a77970daf40c5~mv2.png" alt="selected audio files" width="400" >}}
 
@@ -100,7 +100,7 @@ iPhone 또는 iPad에 있는 오디오 파일을 단순히 재생하는 것 이�
 
 1. **재생 목록** 화면을 엽니다.
 2. 오른쪽 상단의 더보기 버튼을 탭합니다.
-3. 메뉴에서 "+ New playlist"를 선택합니다.
+3. 메뉴에서 "+ 새 재생 목록"을 선택합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
@@ -108,15 +108,15 @@ iPhone 또는 iPad에 있는 오디오 파일을 단순히 재생하는 것 이�
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. 다음 화면에서 "Local files" 옵션을 선택합니다.
+5. 다음 화면에서 "로컬 파일" 옵션을 선택합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. "Files on this iPhone" 섹션까지 스크롤하고 "Open files..."를 탭합니다.
+6. "이 iPhone의 파일" 섹션까지 스크롤하고 "파일 열기..."를 탭합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
-7. 추가하려는 오디오 파일을 선택하고 "Open"을 탭하여 선택을 확인합니다.
+7. 추가하려는 오디오 파일을 선택하고 "열기"를 탭하여 선택을 확인합니다.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40bfea8b45b542d0a3f92f59203d461d~mv2.png" alt="selected audio files" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic은 MP3, WAV, AAC, M4A 및 기타 표준 형식을 재생합니다. Fla
 {{% /ls-details %}}
 
 {{% ls-details title="이 앱들은 파일을 앱 저장소에 복사하나요?" closed="true" %}}
-기본적으로 파일은 복사되지 않고 원래 위치에서 재생됩니다. 이 동작을 변경하려면 **설정** > File manager에서 "Always copy files during opening"을 활성화하세요.
+기본적으로 파일은 복사되지 않고 원래 위치에서 재생됩니다. 이 동작을 변경하려면 **설정** > 파일 관리자에서 "파일을 열 때 항상 복사"를 활성화하세요.
 {{% /ls-details %}}
 
 {{% ls-details title="로컬 음악을 아티스트와 앨범별로 정리할 수 있나요?" closed="true" %}}

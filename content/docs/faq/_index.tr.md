@@ -44,9 +44,9 @@ Geçici çözüm olarak pCloud tarafından desteklenen ve tüm iOS sürümlerind
 - **ABD Sunucuları:** `https://webdav.pcloud.com`  
 - **Avrupa Sunucuları:** `https://ewebdav.pcloud.com`  
 - **Kullanıcı Adı:** pCloud e-posta adresiniz  
-- **Şifre:** pCloud hesap şifreniz  
+- **Parola:** pCloud hesap şifreniz  
 
-Uygulamayı Açın → Bağlantılar → Bulut Depolamaya Bağlan → **WebDAV** seçin → Kimlik bilgilerinizi ve sunucu URL'sini girin.
+Uygulamayı Açın → Bağlantılar → Bulut Depolama Hizmeti Bağla → **WebDAV** seçin → Kimlik bilgilerinizi ve sunucu URL'sini girin.
 
 Bu yöntem, eski cihazlarda sorunsuz biçimde pCloud depolama alanınıza bağlanmanızı ve dosyalarınıza erişmenizi sağlar.
 {{% /ls-details %}}
@@ -82,7 +82,7 @@ Premium özellikleriniz Mac'te otomatik olarak etkinleştirilmelidir.
 Şu anda çalma listeleri için **otomatik senkronizasyon yoktur**.<br><br>
 
 Aşağıdaki seçeneklerden birini kullanabilirsiniz:<br>
-- Uygulama Ayarlarından **Yedekle ve Geri Yükle** [Evermusic'te Müzik Kütüphanenizi Cihazlar Arasında Nasıl Aktarırsınız: Adım Adım Kılavuz](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+- Uygulama Ayarlarından **Yedekleme ve Geri Yükleme** [Evermusic'te Müzik Kütüphanenizi Cihazlar Arasında Nasıl Aktarırsınız: Adım Adım Kılavuz](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
 - **Çalma listesini M3U'ya aktarın**, ardından başka bir cihaza içe aktarın:<br>
   - [Çalma Listeleri Nasıl Dışa Aktarılır](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [Çalma Listeleri Nasıl İçe Aktarılır](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
@@ -96,7 +96,7 @@ Evet, gizliliğiniz en önemli önceliğimizdir.<br><br>
 - Tüm veriler — müzik dosyaları, ayarlar, bulut girişleri — cihazınızda kalır<br>
 - Giriş kimlik bilgileri güvenli bir şekilde **iOS Keychain**'de saklanır<br>
 - Yalnızca anonim çökme ve kullanım raporları topluyoruz<br>
-- **Uygulama Ayarları → Analitik**'ten vazgeçebilirsiniz<br><br>
+- **Uygulama Ayarları → Analitik ve Veri Toplama**'dan vazgeçebilirsiniz<br><br>
 
 Daha fazla bilgi:<br>
 - [Gizlilik Politikası](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Uygulama içi satın alımları paylaşmak için:<br>
 {{% ls-details title="Meta veri ve bulut senkronizasyonu nasıl hızlandırılır?" closed="true" %}}
 Senkronizasyon hızını artırmak için arka plan görevlerini etkinleştirin:<br><br>
 
-- **Ayarlar → Müzik Kütüphanesi → Meta Veri Okuma → Arka Planda Meta Veri Okuma**<br>
-- **Ayarlar → Müzik Kütüphanesi → Çevrimiçi Müzik Senkronizasyonu → Arka Plan Senkronizasyonu**<br><br>
+- **Ayarlar → Kütüphane → Meta Veri Taraması → Arka Planda Tarama**<br>
+- **Ayarlar → Kütüphane → Bulut Depolama Taraması → Arka Planda Tarama**<br><br>
 
-Ayrıca macOS'ta **Ayarlar → Müzik Kütüphanesi** üzerinden meta veri okuma hızını artırın.<br>
+Ayrıca macOS'ta **Ayarlar → Kütüphane → Meta Veri Taraması → Meta Veri Okuma Hızı** üzerinden meta veri okuma hızını artırın.<br>
 Çalar aktifse (ses çalınıyorsa), iOS uygulamayı askıya almaz ve sürekli senkronizasyon sağlanır.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Aboneliğinizi Apple'ın resmi talimatlarını kullanarak iptal edebilirsiniz:<b
 
 {{% ls-details title="WD MyCloud EX2 Ultra'dan ses nasıl bağlanır ve akış yapılır?" closed="true" %}}
 
-Uygulamada **Bağlantılar > Bulut Depolamaya Bağlan > My Cloud Home** üzerinden bir bağlantı eklediğinizde, bu resmi olarak **WD MyCloud Home** cihazlarını desteklemek için tasarlanmıştır.<br>
+Uygulamada **Bağlantılar > Bulut Depolama Hizmeti Bağla > My Cloud Home** üzerinden bir bağlantı eklediğinizde, bu resmi olarak **WD MyCloud Home** cihazlarını desteklemek için tasarlanmıştır.<br>
 WD MyCloud EX2 Ultra, uygulamalar için kısıtlı erişim kullanır.<br><br>
 
 Ancak bir **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** veya başka bir **WD MyCloud** depolama modeline başarıyla bağlandıysanız, aşağıdaki geçici çözümle kullanmaya devam edebilirsiniz:<br><br>
 
-1. **Bağlantılar → Bulut Depolamaya Bağlan → My Cloud Home**'u açın<br>
+1. **Bağlantılar → Bulut Depolama Hizmeti Bağla → My Cloud Home**'u açın<br>
 2. Yerleşik dosya yöneticisini kullanarak bir klasör oluşturun<br>
 3. Müzik dosyalarını bu klasöre yükleyin<br>
 4. Bunlar yalnızca uygulama tarafından erişilebilen bir "kum havuzunda" saklanacaktır<br>
@@ -176,28 +176,28 @@ Desteklenen şemalar şunlardır:<br><br>
 
 {{% ls-details title="Uygulama arka plandayken müzik duruyor — nasıl düzeltilir?" closed="true" %}}
 Uygulama arka planda çöküyor veya duraklatılıyorsa:<br>
-- **Ayarlar > Müzik Kütüphanesi > Çevrimiçi Müzik Senkronizasyonu > Arka Plan Senkronizasyonu → Devre Dışı Bırak**'a gidin<br>
-- **Ayarlar > Müzik Kütüphanesi > Meta Veri Okuma > Arka Planda Meta Veri Okuma → Devre Dışı Bırak**<br>
+- **Ayarlar > Kütüphane > Bulut Depolama Taraması > Arka Planda Tarama → Devre Dışı Bırak**'a gidin<br>
+- **Ayarlar > Kütüphane > Meta Veri Taraması > Arka Planda Tarama → Devre Dışı Bırak**<br>
 - **Ayarlar > Dosya Yöneticisi > Arka Plan Aktarımları → Devre Dışı Bırak**
 {{% /ls-details %}}
 
 {{% ls-details title="Kesintisiz oynatma çalışmıyor — nasıl düzeltilir?" closed="true" %}}
 Kesintisiz oynatma, iOS sürümüne ve ses motoruna bağlıdır.<br>
 Ses motorunu değiştirmeyi deneyin:<br>
-- **Ayarlar → Ses Çalar → Genel → Ses İşlemcisi**'ne gidin<br>
-- Daha iyi kesintisiz destek için **Core Audio**'yu seçin
+- **Ayarlar → Ses Oynatıcı → Genel → Oynatma Altyapısı**'na gidin<br>
+- **Ses Efektleri**'ni seçin — boşluksuz çalma yalnızca bu altyapıyla çalışır
 {{% /ls-details %}}
 
 {{% ls-details title="Uygulama neden listede yalnızca 100 öğe gösteriyor?" closed="true" %}}
 Uygulama performans için sayfalandırma kullanır.<br>
 Devre dışı bırakmak için:<br>
-- **Ayarlar → Kişiselleştirme → İçerik Yükleme Sınırı → Devre Dışı**'na gidin<br>
+- **Ayarlar → Kişiselleştirme → Sayfa Başına Öğe Sayısı → Tüm Öğeler**'e gidin<br>
 Artık tüm öğeler aynı anda yüklenecektir.
 {{% /ls-details %}}
 
 {{% ls-details title="Meta verilerde neden garip karakterler var?" closed="true" %}}
 Meta veri normalleştirmeyi etkinleştirmeyi deneyin:<br>
-- **Ayarlar → Müzik Kütüphanesi → Meta Veri Okuma → Meta Veri Kodlamasını Normalleştir**
+- **Ayarlar → Kütüphane → Meta Veri Taraması → Meta Verilerin Kodlamasını Normalleştir**
 {{% /ls-details %}}
 
 {{% ls-details title="Uygulama neden özel karakterli klasör adlarını okuyamıyor?" closed="true" %}}
@@ -206,7 +206,7 @@ Bu, **SMB2 protokolü** ile bilinen bir sorundur.<br><br>
 Aşağıdaki çözümleri deneyin:<br>
 - Sunucunuzda ve uygulama ayarlarında **SMB1**'i etkinleştirin<br>
 - **Sistem dosya seçiciyi** kullanın:<br>
-  - **Yerel Dosyalar > Bu Cihazındaki Dosyalar > Dosya Aç...**'a gidin<br>
+  - **Yerel Dosyalar > Bu iPhone/iPad/Mac üzerindeki dosyalar > Dosyaları aç...**'a gidin<br>
   - Apple'ın yerel menüsünü kullanarak klasör/dosya seçin<br><br>
 
 Alternatif olarak NAS'ınız destekliyorsa **WebDAV** veya **DLNA** kullanarak bağlanın.
@@ -219,7 +219,7 @@ Tarayıcınızda [https://www.icloud.com](https://www.icloud.com) adresine gidin
 – **iCloud depolamayı nasıl yönetirim?**  <br>
 İki seçeneğiniz var:  <br>
 1. Dosyaları düzenlemek, yüklemek veya silmek için tarayıcınızda [https://www.icloud.com](https://www.icloud.com) kullanın.<br>  
-2. Uygulamada, **Bağlantılar → Bulut Depolamaya Bağlan → iCloud Drive** üzerinden iCloud'a bağlandıktan sonra, cihazınıza kaydetmeden iCloud depolama alanınızdaki dosyaları doğrudan yüklemek, indirmek, klasörleri yeniden adlandırmak veya silmek için yerleşik dosya yöneticisini kullanın.<br>
+2. Uygulamada, **Bağlantılar → Bulut Depolama Hizmeti Bağla → iCloud Drive** üzerinden iCloud'a bağlandıktan sonra, cihazınıza kaydetmeden iCloud depolama alanınızdaki dosyaları doğrudan yüklemek, indirmek, klasörleri yeniden adlandırmak veya silmek için yerleşik dosya yöneticisini kullanın.<br>
 
 ⚠️ Dosyaları silerken dikkatli olun. Uygulama bunları kalıcı olarak siler (çöp kutusuna gitmez ve kurtarılamaz).<br>
 
@@ -237,7 +237,7 @@ Müzik kütüphanenizi Windows 11 PC'nizden iPhone'a taşıyıp uygulamada çevr
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Wi-Fi Drive üzerinden kablosuz**  <br>
-   Uygulama içindeki **WiFi Drive** özelliğini etkinleştirin ve müziğinizi bilgisayarınızdaki bir tarayıcı aracılığıyla yükleyin.  
+   Uygulama içindeki **Wi-Fi Drive** özelliğini etkinleştirin ve müziğinizi bilgisayarınızdaki bir tarayıcı aracılığıyla yükleyin.  
    Adım adım talimatlar burada:  
    [WiFi-Drive Kullanarak iTunes Olmadan Bilgisayardan iPhone'a Müzik Dosyası Aktarma](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

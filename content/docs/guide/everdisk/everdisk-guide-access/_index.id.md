@@ -8,7 +8,7 @@ readingTime: 8
 ---
 
 
-Everdisk menyimpan file Anda di jaringan Anda sendiri dan memberi Anda kontrol sederhana atas siapa yang bisa mengaksesnya dan apa yang bisa mereka lakukan. Anda menemukan kontrol ini di **Pengaturan → Berbagi → Akses**, ditambah beberapa pengaturan terkait di Pengelola File.
+Everdisk menyimpan file Anda di jaringan Anda sendiri dan memberi Anda kontrol sederhana atas siapa yang bisa mengaksesnya dan apa yang bisa mereka lakukan. Anda menemukan kontrol ini di **Pengaturan → Berbagi → Akses**, ditambah beberapa pengaturan terkait di Pengelola Berkas.
 
 ## Melindungi akses dengan login dan kata sandi
 
@@ -20,7 +20,7 @@ Secara default, siapa pun di jaringan yang sama yang memiliki alamat Anda bisa m
 
 Biarkan kedua kolom kosong untuk akses terbuka. Kata sandi Anda disimpan dengan aman di Keychain perangkat.
 
-> **DLNA selalu terbuka.** Koneksi TV & Pusat Media (DLNA) tidak bisa dilindungi kata sandi, jadi begitu aktif, perangkat mana pun di Wi-Fi yang sama bisa menelusuri media yang Anda bagikan. Matikan jika Anda hanya menginginkan koneksi yang terlindungi, dan hanya berbagi di jaringan yang Anda percayai.
+> **DLNA selalu terbuka.** Koneksi TV & Media Center (DLNA) tidak bisa dilindungi kata sandi, jadi begitu aktif, perangkat mana pun di Wi-Fi yang sama bisa menelusuri media yang Anda bagikan. Matikan jika Anda hanya menginginkan koneksi yang terlindungi, dan hanya berbagi di jaringan yang Anda percayai.
 
 ## Mengenkripsi koneksi SMB (SMB3 / AES)
 
@@ -30,13 +30,13 @@ Untuk mengaktifkannya:
 
 1. Atur **Info Masuk** dan **Kata Sandi** seperti di atas - koneksi terenkripsi tidak bisa anonim.
 2. Buka **Pengaturan → Berbagi** dan aktifkan **Wajibkan enkripsi SMB**.
-3. **Hentikan lalu Mulai** berbagi lagi agar perubahannya berlaku.
+3. **Berhenti lalu Mulai** berbagi lagi agar perubahannya berlaku.
 
 Setiap transfer SMB kemudian dilindungi dengan **enkripsi SMB3 (AES)**. Perangkat yang terhubung harus mendukung SMB3 - Finder di Mac modern, atau **Windows 10 dan yang lebih baru**. Ini pilihan yang bagus di Wi-Fi yang tidak sepenuhnya Anda percayai. Enkripsi SMB adalah fitur Premium.
 
-## Mengizinkan atau memblokir pengeditan (Pengeditan File)
+## Mengizinkan atau memblokir pengeditan (Pengeditan Berkas)
 
-Sakelar **Pengeditan File** mengatur apakah perangkat yang terhubung hanya bisa melihat file Anda, atau juga mengubahnya.
+Sakelar **Pengeditan Berkas** mengatur apakah perangkat yang terhubung hanya bisa melihat file Anda, atau juga mengubahnya.
 
 - **Aktif** (default): perangkat yang terhubung bisa **mengunggah, mengganti nama, dan menghapus** file yang Anda bagikan - jadi perangkat Anda bekerja seperti network drive dua arah sungguhan.
 - **Nonaktif**: file yang Anda bagikan bersifat **hanya-baca**. Orang lain bisa melihat dan mengunduh, tetapi tidak bisa menambah atau mengubah apa pun.
@@ -50,13 +50,13 @@ Jika Anda melihat perangkat yang tidak Anda kenali:
 1. Di layar Berbagi, temukan perangkat itu di bawah **Siapa yang Terhubung**.
 2. Ketuk tombol tindakan lainnya lalu pilih **Blokir perangkat ini**.
 
-Perangkat yang diblokir tercantum di **Pengaturan → Berbagi → Akses → Perangkat yang Diblokir**, tempat Anda bisa **membuka blokir** satu perangkat atau **Buka Blokir Semua**. Pemblokiran mengikuti perangkat bahkan jika alamat jaringannya berubah (untuk koneksi Peramban, Komputer, dan TV).
+Perangkat yang diblokir tercantum di **Pengaturan → Berbagi → Akses → Perangkat Diblokir**, tempat Anda bisa **membuka blokir** satu perangkat atau **Buka Blokir Semua Perangkat**. Pemblokiran mengikuti perangkat bahkan jika alamat jaringannya berubah (untuk koneksi Peramban, Komputer, dan TV).
 
 ## Tempat sampah vs. hapus permanen
 
 Saat sebuah file dihapus - oleh Anda di pengelola file, atau oleh perangkat yang terhubung - file itu biasanya masuk ke **tempat sampah** yang bisa dipulihkan sehingga Anda bisa mengambilnya kembali.
 
-Jika Anda lebih suka file langsung dibuang tanpa pemulihan, aktifkan **Hapus File Secara Permanen** di **Pengaturan → Pengelola File → Menghapus File**. Ini nonaktif secara default. **Pengaturan ini memengaruhi pengelola file di perangkat** dan **penghapusan yang dilakukan lewat jaringan**; pengaturan ini tidak mengubah cara pustaka Foto sistem atau pustaka Musik menangani penghapusan.
+Jika Anda lebih suka file langsung dibuang tanpa pemulihan, aktifkan **Hapus File Secara Permanen** di **Pengaturan → Pengelola Berkas → Menghapus Berkas**. Ini nonaktif secara default. **Pengaturan ini memengaruhi pengelola file di perangkat** dan **penghapusan yang dilakukan lewat jaringan**; pengaturan ini tidak mengubah cara pustaka Foto sistem atau pustaka Musik menangani penghapusan.
 
 ## Semuanya tetap lokal
 
@@ -69,4 +69,4 @@ Everdisk hanya berbagi lewat **jaringan lokal** Anda - tidak ada yang diunggah k
 ## Langkah selanjutnya
 
 - [Berbagi](/docs/guide/everdisk/everdisk-guide-sharing) - pilih apa yang dibagikan dan mulai berbagi.
-- [Pengaturan](/docs/guide/everdisk/everdisk-guide-settings) - semua pengaturan Akses dan Pengelola File di satu tempat.
+- [Pengaturan](/docs/guide/everdisk/everdisk-guide-settings) - semua pengaturan Akses dan Pengelola Berkas di satu tempat.

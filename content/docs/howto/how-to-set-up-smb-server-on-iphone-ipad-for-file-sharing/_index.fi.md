@@ -35,7 +35,7 @@ Siirry kohtaan **Asetukset**, sitten **Jakaminen** ja sitten **Yhteydet**, ja ot
 
 ### Vaihe 3: Aloita jakaminen ja merkitse osoite muistiin
 
-Palaa **Jakaminen**-välilehdelle ja napauta **Aloita**. **Miten yhdistät** -osio näyttää nyt SMB-osoitteen. Se näyttää tältä:
+Palaa **Jakaminen**-välilehdelle ja napauta **KÄYNNISTÄ**. **Miten yhdistät** -osio näyttää nyt SMB-osoitteen. Se näyttää tältä:
 
 ```
 smb://192.168.1.20:4455/Share

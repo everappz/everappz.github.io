@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo je bezplatný HD video přehrávač pro iPhone a Mac vyvinutý společností Everappz, španělskou softwarovou firmou. Evervideo přehrává prakticky každý video formát včetně MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS a 3GP bez nutnosti konverze formátů. Aplikace nabízí přehrávání 360stupňového a VR videa, režim Picture-in-Picture, video a audio ekvalizér s více než 50 předvolbami, podporu titulků ve formátech SRT, SSA a ASS a ovládání rychlosti přehrávání. Evervideo se připojuje ke službám cloudového úložiště včetně iCloud Drive, Google Drive, Dropbox, OneDrive a MEGA, což uživatelům umožňuje streamovat videa přímo z cloudu nebo je stahovat pro offline sledování. Aplikace také podporuje streamování v místní síti prostřednictvím protokolů SMB, WebDAV a DLNA, přehrávání z USB flash disků přes adaptéry Lightning nebo USB-C a přenos souborů přes Wi-Fi z počítače. Další funkce zahrnují mediální knihovnu s playlisty, AirPlay a Chromecast casting a vestavěný správce souborů. Evervideo je k dispozici ke stažení zdarma na App Store s volitelnými nákupy v aplikaci zahrnujícími měsíční předplatné za $2.99, roční předplatné za $14.99 nebo jednorázový doživotní nákup za $29.99.
+Evervideo je bezplatný HD video přehrávač pro iPhone a Mac vyvinutý společností Everappz, španělskou softwarovou firmou. Evervideo přehrává prakticky každý video formát včetně MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS a 3GP bez nutnosti konverze formátů. Aplikace nabízí přehrávání 360stupňového a VR videa, režim Obraz v obraze, video a audio ekvalizér s více než 50 předvolbami, podporu titulků ve formátech SRT, SSA a ASS a ovládání rychlosti přehrávání. Evervideo se připojuje ke službám cloudového úložiště včetně iCloud Drive, Google Drive, Dropbox, OneDrive a MEGA, což uživatelům umožňuje streamovat videa přímo z cloudu nebo je stahovat pro offline sledování. Aplikace také podporuje streamování v místní síti prostřednictvím protokolů SMB, WebDAV a DLNA, přehrávání z USB flash disků přes adaptéry Lightning nebo USB-C a přenos souborů přes Wi-Fi z počítače. Další funkce zahrnují mediální knihovnu s playlisty, AirPlay a Chromecast casting a vestavěný správce souborů. Evervideo je k dispozici ke stažení zdarma na App Store s volitelnými nákupy v aplikaci zahrnujícími měsíční předplatné za $2.99, roční předplatné za $14.99 nebo jednorázový doživotní nákup za $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,14 +316,14 @@ Spusťte Evervideo klepnutím na jeho ikonu na domovské obrazovce zařízení.<
 
 **Připojte svou cloudovou službu**<br>
 • Otevřete záložku **Soubory**.<br>
-• Vyberte **Připojit ke cloudovému úložišti** z nabídky.<br>
+• Vyberte **Připojit cloudové úložiště** z nabídky.<br>
 • Zvolte požadovanou službu cloudového úložiště ze seznamu.<br>
 • Zadejte své přihlašovací údaje a klepněte na **Hotovo**.<br><br>
 
 **Importujte soubory umístěné na vašem zařízení**<br>
 Můžete importovat soubory ze svého zařízení, externího USB flash disku, osobního počítače nebo NAS.<br>
 • Otevřete záložku **Soubory**.<br>
-• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory na tomto zařízení**.<br>
+• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory v tomto zařízení**.<br>
 • Vyberte soubory nebo složky umístěné na vašem zařízení.<br>
 • Klepněte na **Otevřít** pro import souborů do aplikace.<br><br>
 
@@ -339,21 +339,21 @@ Máte dvě možnosti přidání videa do Evervideo: ruční přidání nebo auto
 
 **Automatická synchronizace**<br>
 • Přejděte do **Nastavení** -> **Knihovna**.<br>
-• Vyberte **Online synchronizace** -> **Wi-Fi** -> **Synchronizované online složky** pro aktivaci automatické synchronizace.<br>
+• Vyberte **Skenování cloudového úložiště** -> **Vybrané složky** pro aktivaci automatické synchronizace.<br>
 • Aplikace prohledá vybrané složky, identifikuje mediální soubory a integruje je do vaší knihovny.<br><br>
 
 **Prozkoumejte svou video knihovnu**<br>
 • Organizovaná podle typů zdrojů a metadatových značek.<br>
 • Filtry: online soubory, offline soubory atd.<br>
 • Kategorie: Všechna videa, Alba, Umělci, Žánry atd.<br>
-• Použijte **Vyhledávání** k rychlému nalezení mediálních stop.<br><br>
+• Použijte **Vyhledat** k rychlému nalezení mediálních stop.<br><br>
 
 **Přizpůsobte si nastavení**<br>
 • Klepněte na tlačítko se třemi tečkami pro přístup k **Další akce** a **Nastavení**.<br>
 • Upravte synchronizaci metadat, personalizaci, playlisty, nedávné a oblíbené.<br><br>
 
 **Užívejte si své video**<br>
-Jakmile je vaše video organizované, použijte horní panel nástrojů pro rychlé akce jako **Vyhledávání**, **Přehrát vše**, **Náhodně** a **Pokračovat v přehrávání**.<br><br>
+Jakmile je vaše video organizované, použijte horní panel nástrojů pro rychlé akce jako **Vyhledat**, **Přehrát vše**, **Vše náhodně** a **Pokračovat v přehrávání**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Jakmile je vaše video organizované, použijte horní panel nástrojů pro rych
 Evervideo používá pouze oficiální SDK a zabezpečená připojení pro interakci s připojenými cloudovými službami. Vaše přihlašovací jméno a heslo nejsou pro aplikaci dostupné. Všechny požadavky z aplikace na cloudovou službu jsou šifrované.<br>
 Když zadáte přihlašovací jméno a heslo, aplikace vám zobrazí oficiální autorizační stránku poskytovanou poskytovatelem cloudové služby a celý autorizační proces probíhá mimo aplikaci. Poskytovatel cloudové služby odešle autorizační token do aplikace po úspěšné autorizaci a tento token se používá k provádění API volání.<br><br>
 
-Autorizační token je digitální klíč, který umožňuje aplikacím třetích stran interagovat s cloudovým úložištěm. Autorizační token je uložen na vašem zařízení v zabezpečeném systémovém úložišti zvaném Keychain. Můžete stáhnout své soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři «Documents» aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
+Autorizační token je digitální klíč, který umožňuje aplikacím třetích stran interagovat s cloudovým úložištěm. Autorizační token je uložen na vašem zařízení v zabezpečeném systémovém úložišti zvaném Keychain. Můžete stáhnout své soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři «Dokumenty» aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
 Aplikace nesdílí žádné informace z připojeného cloudového účtu. Přístup ke svému cloudovému účtu můžete kdykoli odvolat otevřením stránky nastavení účtu ve webovém prohlížeči.<br><br>
 
 Pro odmítnutí autorizačního tokenu se přihlaste ke svému účtu ve webovém prohlížeči a přejděte na stránku nastavení. Tam najdete všechny aplikace třetích stran připojené k vašemu cloudovému účtu a můžete je odstranit, pokud je již nechcete používat.<br><br>
@@ -373,7 +373,7 @@ Připojené cloudové účty můžete také odpojit v aplikaci a autorizační t
 {{% ls-details title="Jak vytvořím playlist v Evervideo?" closed="true" %}}
 - Otevřete sekci Playlisty.<br>
 - Klepněte na tlačítko «+» nebo tlačítko «...» v pravém horním rohu a vyberte «Nový playlist».<br>
-- Zadejte název playlistu a klepněte na «Uložit». Zobrazí se dialog «Přidat mediální soubory».<br>
+- Zadejte název playlistu a klepněte na «Uložit». Zobrazí se dialog «Přidat soubory».<br>
 - Vyberte stopy, které chcete přidat do playlistu.<br><br>
 
 {{% /ls-details %}}
@@ -384,9 +384,9 @@ V současné době aplikace podporuje nejpopulárnější cloudové služby: iCl
 {{% /ls-details %}}
 
 {{% ls-details title="Jak povolím offline režim v Evervideo?" closed="true" %}}
-- Připojit ke cloudovému úložišti:<br>
+- Připojit cloudové úložiště:<br>
  • Přejděte na záložku «Soubory».<br>
- • Vyberte «Připojit ke cloudovému úložišti» a postupujte podle pokynů pro připojení požadované služby.<br><br>
+ • Vyberte «Připojit cloudové úložiště» a postupujte podle pokynů pro připojení požadované služby.<br><br>
 
 - Přejít do složky s mediálními soubory:<br>
  • Otevřete připojenou službu cloudového úložiště a najděte svou mediální složku.<br><br>
@@ -402,43 +402,43 @@ V současné době aplikace podporuje nejpopulárnější cloudové služby: iCl
  • Aplikace bude průběžně kontrolovat změny. Nové soubory přidané do online složky budou automaticky staženy.<br><br>
 
 - Nastavit časový interval skenování:<br>
- • Přejděte do «Nastavení» > «Správce souborů» > «Offline složky» > «Časový interval» pro nastavení frekvence skenování.<br><br>
+ • Přejděte do «Nastavení» > «Správce souborů» > «Interval synchronizace offline složek» pro nastavení frekvence skenování.<br><br>
 
 - Ruční synchronizace:<br>
  • Pro ruční synchronizaci přejděte do «Nastavení» > «Správce souborů» > «Offline složky» > «Synchronizované offline složky».<br>
- • Klepněte na «Další akce» a vyberte «Spustit synchronizaci».<br><br>
+ • Klepněte na «Další akce» a vyberte «Zahájit synchronizaci».<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přehrávat lokálně stažená videa na iPhone?" closed="true" %}}
-Po instalaci aplikace otevřete obrazovku «Soubory» a přejděte dolů do sekce «Soubory na tomto iPhone». Odtud zvolte «Otevřít soubory...» pokud potřebujete vybrat několik souborů, nebo «Otevřít složku...» pokud chcete vybrat mediální složku. Aplikace prohledá obsah složky a všechny nalezené mediální soubory budou vybrány. Přejděte do své mediální složky, klepněte na «Otevřít» pro potvrzení výběru a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace.<br><br>
+Po instalaci aplikace otevřete obrazovku «Soubory» a přejděte dolů do sekce «Soubory na tomto iPhone». Odtud zvolte «Otevřít soubory...» pokud potřebujete vybrat několik souborů, nebo «Otevřít složky...» pokud chcete vybrat mediální složku. Aplikace prohledá obsah složky a všechny nalezené mediální soubory budou vybrány. Přejděte do své mediální složky, klepněte na «Otevřít» pro potvrzení výběru a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace.<br><br>
 
 **Přidání složky do oblíbených pro rychlý přístup**<br>
 Zjednodušte proces přidáním složky umístěné na vašem zařízení do oblíbených. Tímto způsobem nebudete muset kroky opakovat pokaždé, když chcete přehrávat hudbu. Otevřete obrazovku «Soubory», přejděte do sekce «Rychlý přístup» a klepněte na «Oblíbené» pro přístup k obrazovce «Oblíbené soubory». Klepněte na tlačítko dalších akcí (tři tečky) v pravém horním rohu a vyberte «Přidat složku». Přejděte do požadované složky a klepněte na «Otevřít» pro potvrzení. Vaše složka bude přidána do «Oblíbených souborů», což poskytne rychlý přístup k vašim mediálním souborům.<br><br>
 
 **Import lokálních souborů do knihovny**<br>
-Pokud dáváte přednost organizaci lokálních souborů v knihovně, otevřete obrazovku «Knihovna», klepněte na tlačítko se třemi tečkami v pravém horním rohu a vyberte «+ Přidat mediální soubory». Vyberte položku nabídky «Soubory na tomto zařízení» a klepněte na «Otevřít soubory...». Vyberte soubory, které chcete přidat, a klepněte na «Otevřít» pro potvrzení. Aplikace prohledá vybrané soubory a přidá je do vaší knihovny organizované podle metadat.<br><br>
+Pokud dáváte přednost organizaci lokálních souborů v knihovně, otevřete obrazovku «Knihovna», klepněte na tlačítko se třemi tečkami v pravém horním rohu a vyberte «+ Přidat multimediální soubory». Vyberte položku nabídky «Soubory v tomto zařízení» a klepněte na «Otevřít soubory...». Vyberte soubory, které chcete přidat, a klepněte na «Otevřít» pro potvrzení. Aplikace prohledá vybrané soubory a přidá je do vaší knihovny organizované podle metadat.<br><br>
 
 **Přidání lokálních souborů do playlistu**<br>
-Pro přidání lokálních souborů do playlistu otevřete obrazovku «Playlisty» a klepněte na tlačítko více v pravém horním rohu. Vyberte «+ Nový playlist», zadejte název nového playlistu a na další obrazovce vyberte možnost «Soubory na tomto zařízení» a klepněte na «Otevřít soubory...». Vyberte mediální soubory, které chcete přidat, a klepněte na «Otevřít» pro potvrzení. Soubory budou přidány do vašeho playlistu, kde můžete měnit pořadí stop a provádět další akce pomocí tlačítka více.<br><br>
+Pro přidání lokálních souborů do playlistu otevřete obrazovku «Playlisty» a klepněte na tlačítko více v pravém horním rohu. Vyberte «+ Nový playlist», zadejte název nového playlistu a na další obrazovce vyberte možnost «Soubory v tomto zařízení» a klepněte na «Otevřít soubory...». Vyberte mediální soubory, které chcete přidat, a klepněte na «Otevřít» pro potvrzení. Soubory budou přidány do vašeho playlistu, kde můžete měnit pořadí stop a provádět další akce pomocí tlačítka více.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mohu obnovit playlist od místa, kde jsem skončil?" closed="true" %}}
-Nejprve se ujistěte, že je v Nastavení > Přehrávač médií > Obecné povoleno «Uložit stav přehrávače médií». Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: «Vyhledávání», «Pokračovat v přehrávání», «Přehrát vše» a «Náhodně». Klepněte na «Pokračovat v přehrávání» pro obnovení playlistu z posledního uloženého stavu a pozice média.
+Nejprve se ujistěte, že je v Nastavení > Multimediální přehrávač > Obecné povoleno «Uložit frontu přehrávání». Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: «Vyhledat», «Pokračovat v přehrávání», «Přehrát vše» a «Vše náhodně». Klepněte na «Pokračovat v přehrávání» pro obnovení playlistu z posledního uloženého stavu a pozice média.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přenesu video do Evervideo z počítače?" closed="true" %}}
 Můžete připojit svůj počítač nebo osobní NAS pomocí protokolů SMB, WebDAV nebo DLNA. Alternativně použijte iTunes File Sharing pro přenos mediálních souborů.<br><br>
 
-Pro připojení počítače pomocí protokolu SMB klepněte na «Soubory» «Připojit ke cloudovému úložišti» → SMB. Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky, zadejte přihlašovací jméno a heslo a klepněte na «Hotovo». Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci «Cloudové úložiště».<br><br>
+Pro připojení počítače pomocí protokolu SMB klepněte na «Soubory» «Připojit cloudové úložiště» → SMB. Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky, zadejte přihlašovací jméno a heslo a klepněte na «Hotovo». Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci «Cloudové úložiště».<br><br>
 
 Úplný návod k dispozici zde:<br>
 [Přeneste své soubory z počítače do iPhone pomocí protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Pro protokol WebDAV jsou všechny kroky stejné kromě pole URL. URL by mělo být ve formátu http://název-serveru nebo https://název-serveru, pokud server podporuje SSL.<br><br>
 
-Wi-Fi Drive je populární technologie, která vám umožňuje přenášet soubory z počítače do iOS zařízení bezdrátově pomocí desktopového prohlížeče. Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti. Otevřete «Soubory» → «Počítač» → «Připojit přes Wi-Fi» a povolte server. Poté otevřete desktopový prohlížeč a zadejte URL z aplikace. Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a objeví se na zařízení.<br>
+Wi-Fi Drive je populární technologie, která vám umožňuje přenášet soubory z počítače do iOS zařízení bezdrátově pomocí desktopového prohlížeče. Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti. Otevřete «Soubory» → «Počítač» → «Připojit pomocí Wi-Fi» a povolte server. Poté otevřete desktopový prohlížeč a zadejte URL z aplikace. Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a objeví se na zařízení.<br>
 Podrobnější návod k dispozici zde:<br>
 [Jak bezdrátově přenést soubory z počítače do iPhone pomocí WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -462,7 +462,7 @@ Jakmile ho přidáte, můžete stáhnout video z cloudu.<br><br>
 
 **Pro povolení offline režimu pro Umělce/Playlist/Album**<br>
 – Otevřete obrazovku Umělci/Alba/Playlisty<br>
-– Klepněte na zaškrtávací políčko «Offline režim»<br>
+– Klepněte na zaškrtávací políčko «Režim offline»<br>
 – Offline Umělec/Album/Playlist se objeví v sekci «Soubory» -> «Offline složky».<br><br>
 
 {{% /ls-details %}}
@@ -477,7 +477,7 @@ Tato aplikace podporuje výchozí **systémové audio kodeky** a dodatečné **f
 Ano, Evervideo podporuje NAS připojení pomocí protokolů **SMB**, **WebDAV** a **DLNA**.<br><br>
 
 **Pro připojení NAS pomocí protokolu SMB:**<br>
-• Klepněte na **Soubory** -> **«Připojit ke cloudovému úložišti» → SMB**.<br>
+• Klepněte na **Soubory** -> **«Připojit cloudové úložiště» → SMB**.<br>
 • Zadejte IP adresu NAS serveru a název sdílené složky v tomto formátu: `smb://vaše-ip/sdílená-složka`<br>
 • Zvolte verzi protokolu: **Auto**, **SMB1** nebo **SMB2**.<br>
 • Zadejte přihlašovací jméno a heslo (pokud je vyžadováno).<br>
@@ -502,7 +502,7 @@ Pokud je připojení úspěšné, uvidíte svůj NAS v sekci **Cloudové úloži
 
 **Bezdrátový přenos pomocí desktopového prohlížeče**<br>
 1. Spusťte aplikaci: Otevřete Evervideo.<br>
-2. Připojte se přes Wi-Fi: Přejděte do Soubory → «Počítač» → «Připojit přes Wi-Fi».<br>
+2. Připojte se přes Wi-Fi: Přejděte do Soubory → «Počítač» → «Připojit pomocí Wi-Fi».<br>
 3. (Volitelné) Přidejte zabezpečení: Zadejte uživatelské jméno a heslo, pokud je to potřeba.<br>
 4. Spusťte Wi-Fi Drive: Klepněte na «Spustit Wi-Fi Drive» a zkopírujte poskytnutou URL.<br>
 5. Otevřete prohlížeč (Safari, Chrome, Opera, Firefox atd.) a zadejte URL.<br>
@@ -553,7 +553,7 @@ Poznámka: Ujistěte se, že je JavaScript povolen a používáte nejnovější 
 
   {{< ls-feature-card icon="collection" title="Seznamy stop" subtitle="Vytvářejte a uspořádejte seznamy stop pro videa, hudbu, seriály nebo kurzy a importujte soubory M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Mediální přehrávač" subtitle="Ovládejte přehrávání, frontu, režim Obraz v obraze, audio a video stopy, primární a sekundární titulky a ekvalizéry zvuku i obrazu." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Mediální přehrávač" subtitle="Ovládejte přehrávání, frontu, režim Obraz v obraze, audio a video stopy, vložené a externí titulky a ekvalizéry zvuku i obrazu." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Nastavení" subtitle="Přizpůsobte si vzhled, dekodér, ekvalizéry, titulky, widgety, jazyk, přístupový kód, zálohu a výkonnostní nastavení aplikace Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

@@ -23,7 +23,7 @@ Layar dibagi menjadi bagian-bagian yang diberi label jelas sehingga dapat diskal
 ## Hubungkan ke penyimpanan cloud
 
 - Buka tab Koneksi.
-- Pilih Hubungkan ke penyimpanan cloud dari menu.
+- Pilih Hubungkan penyimpanan cloud dari menu.
 - Pilih layanan penyimpanan cloud dari daftar.
 - Masuk di halaman otorisasi resmi penyedia (Evermusic tidak pernah melihat kata sandi Anda).
 - Ketuk Selesai.
@@ -43,7 +43,7 @@ Evermusic mendukung seluruh rangkaian layanan cloud dan self-hosted yang populer
 - **Server self-hosted dan perpustakaan media:** Plex · Jellyfin · Emby · Subsonic (dan setiap server kompatibel Subsonic — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud (dan Owncloud, melalui API bersama) · Synology Drive · QNAP.
 - **NAS dan protokol berbagi file:** SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (autentikasi kata sandi atau kunci publik), NFS, dan DLNA (hanya baca — pemutaran dan pengunduhan).
 - **Penyimpanan objek kompatibel S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, Linode Object Storage, IBM Cloud Object Storage, atau endpoint S3-API apapun.
-- **Penemuan jaringan lokal:** bagian Perangkat yang Tersedia secara otomatis mencantumkan perangkat apapun di Wi-Fi Anda yang mengiklankan dirinya melalui Bonjour / mDNS — server Plex, Jellyfin, Emby, Synology, QNAP, WD My Cloud Home, Apple Time Capsule, router AirPort dengan drive terpasang, dan sebagainya.
+- **Penemuan jaringan lokal:** bagian Perangkat yang tersedia secara otomatis mencantumkan perangkat apapun di Wi-Fi Anda yang mengiklankan dirinya melalui Bonjour / mDNS — server Plex, Jellyfin, Emby, Synology, QNAP, WD My Cloud Home, Apple Time Capsule, router AirPort dengan drive terpasang, dan sebagainya.
 
 ## Keamanan dan privasi
 
@@ -79,7 +79,7 @@ Anda juga dapat menghubungkan komputer, NAS pribadi, atau perangkat jaringan lai
 
 ## Hubungkan ke komputer menggunakan SMB
 
-- Ketuk "Hubungkan ke penyimpanan cloud" → SMB.
+- Ketuk "Hubungkan penyimpanan cloud" → SMB.
 - Masukkan alamat IP komputer dan nama folder bersama di kolom URL menggunakan format smb://computer-ip-address/shared-folder-name
 - Pilih versi protokol: Auto, SMB1, SMB2
 - Masukkan login dan kata sandi (jika diperlukan)
@@ -110,17 +110,17 @@ Anda juga dapat berbagi perpustakaan musik yang terletak di PC Windows atau NAS 
   {{< ls-card title="" subtitle="Pengaturan Koneksi DLNA" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-dlna-settings.webp" >}}
 {{< /cards >}}
 
-## Perangkat yang Tersedia
+## Perangkat yang tersedia
 
 Bagian ini menampilkan semua perangkat dalam jaringan lokal Anda yang dapat Anda hubungkan melalui aplikasi.  
 Untuk membuat koneksi dengan perangkat, ikuti langkah-langkah berikut:
 
-- Buka aplikasi dan buka bagian "Perangkat yang Tersedia".
+- Buka aplikasi dan buka bagian "Perangkat yang tersedia".
 - Ketuk perangkat yang ingin Anda hubungkan dari daftar.
 - Jika diperlukan, masukkan detail login Anda untuk menyelesaikan koneksi.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Perangkat yang Tersedia di Jaringan Lokal" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-available-devices.webp" >}}
+  {{< ls-card title="" subtitle="Perangkat yang tersedia di Jaringan Lokal" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-available-devices.webp" >}}
 {{< /cards >}}
 
 ## Wi-Fi Drive
@@ -132,7 +132,7 @@ Berikut panduan langkah demi langkah tentang cara menggunakan Wi-Fi Drive.
 ## Aktifkan Wi-Fi Drive
 
 - Buka aplikasi dan buka tab "Koneksi".
-- Pilih "Hubungkan melalui Wi-Fi" untuk mengakses layar utama Wi-Fi Drive.
+- Pilih "Hubungkan menggunakan Wi-Fi" untuk mengakses layar utama Wi-Fi Drive.
 - Ketuk "Mulai Wi-Fi Drive" untuk mengaktifkan Wi-Fi Drive.
 
 ## Akses Wi-Fi Drive di Komputer Anda
@@ -167,7 +167,7 @@ Instruksi terperinci tentang cara menggunakan iTunes file sharing tersedia [di s
 
 ## Hubungkan flash drive USB
 
-Jika Anda memiliki kartu SD, Anda dapat menghubungkannya menggunakan pembaca kartu lightning. Aplikasi saat ini mendukung pembaca kartu Apple Certified dan iXpand Flash Drive. Jika Anda memiliki iXpand Flash Drive - masukkan ke port lightning dan buka aplikasi. Anda akan melihat pesan 'Perangkat eksternal terhubung' dan informasi perangkat. Cukup ketuk ikon flash drive untuk mengakses folder musik dan ketuk file audio manapun untuk mulai memutar. Kami memiliki instruksi terperinci tentang cara menghubungkan flash drive USB ke iPhone dan mendengarkan musik atau mengelola file yang ada di dalamnya, yang tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Jika Anda memiliki kartu SD, Anda dapat menghubungkannya menggunakan pembaca kartu lightning. Aplikasi saat ini mendukung pembaca kartu Apple Certified dan iXpand Flash Drive. Jika Anda memiliki iXpand Flash Drive - masukkan ke port lightning dan buka aplikasi. Anda akan melihat pesan 'Perangkat terhubung' dan informasi perangkat. Cukup ketuk ikon flash drive untuk mengakses folder musik dan ketuk file audio manapun untuk mulai memutar. Kami memiliki instruksi terperinci tentang cara menghubungkan flash drive USB ke iPhone dan mendengarkan musik atau mengelola file yang ada di dalamnya, yang tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Manajer File
 
@@ -224,7 +224,7 @@ Ketuk untuk memperlihatkan daftar tindakan yang tersedia:
 - **Putar Nanti**: memilih opsi ini menambahkan file ke bagian bawah antrean pemutar Anda, memastikannya diputar setelah antrean yang ada.
 - **Tambahkan ke Perpustakaan Musik**: tindakan ini memungkinkan Anda memasukkan file ke perpustakaan musik Anda, sehingga mudah diakses dan terorganisir rapi berdasarkan artis, album, genre, atau komposer.
 - **Tambahkan ke Daftar Putar**: gunakan tindakan ini untuk menambahkan file ke daftar putar yang sudah ada atau membuat yang baru.
-- **Mengedit tag audio**: dengan memilih opsi ini, Anda dapat mengakses editor tag bawaan Evermusic, yang memungkinkan Anda mengubah tag audio untuk file yang dipilih. File akan diunduh sementara ke direktori sementara lalu diunggah ke penyimpanan setelah Anda mengonfirmasi perubahan.
+- **Edit tag audio**: dengan memilih opsi ini, Anda dapat mengakses editor tag bawaan Evermusic, yang memungkinkan Anda mengubah tag audio untuk file yang dipilih. File akan diunduh sementara ke direktori sementara lalu diunggah ke penyimpanan setelah Anda mengonfirmasi perubahan.
 - **Tambahkan ke Favorit**: tindakan ini menambahkan file ke daftar file favorit Anda untuk akses cepat dan mudah.
 - **Unduh**: pilih tindakan ini untuk mengunduh file atau folder ke perangkat Anda, sehingga dapat diakses untuk digunakan offline.
 - **Ganti Nama**: opsi ini memungkinkan Anda mengganti nama file langsung di penyimpanan jarak jauh, memungkinkan penamaan file yang disesuaikan.
@@ -258,7 +258,7 @@ Untuk setiap folder dalam penyimpanan cloud Anda, berbagai tindakan tersedia. Un
 ## Akses Cepat
 
 Bagian Akses Cepat terletak di bagian atas layar. Ini memberi Anda akses cepat ke file favorit dan yang baru dibuka dari layanan cloud yang terhubung.
-Setiap kali Anda membuka file atau folder dari cloud, file tersebut ditambahkan ke daftar "Baru Dibuka". Untuk menghapus daftar ini, buka "Terbaru," ketuk tombol "Lebih banyak tindakan", dan pilih "Hapus Daftar." Anda juga dapat menandai folder yang tersarang jauh sebagai Favorit untuk mengaksesnya dengan cepat tanpa harus menggali melalui struktur direktori.
+Setiap kali Anda membuka file atau folder dari cloud, file tersebut ditambahkan ke daftar "Terbaru". Untuk menghapus daftar ini, buka "Terbaru," ketuk tombol "Tindakan lainnya", dan pilih "Hapus Daftar." Anda juga dapat menandai folder yang tersarang jauh sebagai Favorit untuk mengaksesnya dengan cepat tanpa harus menggali melalui struktur direktori.
 
 ## Layanan Lain
 

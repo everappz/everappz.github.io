@@ -41,7 +41,7 @@ Transfer files wirelessly as described [here](/docs/howto/how-to-transfer-files-
 
 ## Transfers Queue
 
-In the top left corner of the navigation bar, you'll find a 'Transfers' button. Tap it to access the transfers queue, where you can monitor and manage all your downloads and uploads. Additionally, you have the flexibility to adjust the transfer queue speed and network type in the app settings.
+While transfers are running, you'll find a 'File transfers' button in the navigation bar (you can also go to **Settings → File manager → File transfer tasks**). Tap it to access the transfers queue, where you can monitor and manage all your downloads and uploads. Additionally, you have the flexibility to adjust the transfer queue speed and network type in the app settings.
 
 ## Top Toolbar
 
@@ -53,7 +53,7 @@ You can show or hide the top toolbar using a swipe-down gesture.
 
 ## Special Folders
 
-Within the "Local Files" screen, you'll encounter several special folders.
+Within the "Files" tab, you'll encounter several special folders.
 
 ## Downloads
 
@@ -65,7 +65,7 @@ Place files in this folder, and they will sync across all your devices connected
 
 ## Two Distinct Sections
 
-The "Local Files" screen is organized into two distinct sections.
+The local files in the "Files" tab are organized into two distinct sections.
 
 ## Files in this Application
 
@@ -73,7 +73,7 @@ Shows files and folders stored in the app’s Documents directory and iCloud Dri
 
 ## Files on this iPhone/iPad/Mac
 
-Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose "Open files..." to select files or "Open folders..." to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). You can also connect a folder located on your device and have quick access to the folder's content. Use the "Connect a folder" menu item and choose a folder located on your device. Tap "Done," and the app will create a link to that folder with read/write access, allowing you to manage files directly from this app. To disconnect a folder located on your device, tap the "More Actions" button and choose "Disconnect."
+Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose "Open the files..." to select files or "Open the folders..." to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). You can also connect a folder located on your device and have quick access to the folder's content. Use the "Connect a folder" menu item and choose a folder located on your device. Tap "Done," and the app will create a link to that folder with read/write access, allowing you to manage files directly from this app. To disconnect a folder located on your device, tap the "More Actions" button and choose "Disconnect folder."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}

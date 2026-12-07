@@ -54,11 +54,11 @@ Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thiết lập 
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Tab Kết nối trong Evermusic" width="600" >}}
 
-2. Để kết nối tự động, tìm Synology NAS trong phần **Thiết bị có sẵn** và chạm để kết nối.
+2. Để kết nối tự động, chạm **Thiết bị có sẵn** trong phần **Mạng cục bộ**, tìm Synology NAS và chạm để kết nối.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Danh sách thiết bị có sẵn" width="600" >}}
 
-3. Để kết nối thủ công, chọn **Kết nối dịch vụ đám mây** và chọn **WebDAV**. Nhập địa chỉ máy chủ theo định dạng: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (ví dụ: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Để kết nối thủ công, chọn **Kết nối một dịch vụ lưu trữ đám mây** và chọn **WebDAV**. Nhập địa chỉ máy chủ theo định dạng: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (ví dụ: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Cấu hình WebDAV thủ công" width="600" >}}
 
@@ -66,7 +66,7 @@ Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thiết lập 
 
 ## Bước 6: Duyệt và phát nhạc
 
-1. Sau khi kết nối, thiết bị sẽ xuất hiện trong danh sách **Phụ kiện kết nối**.
+1. Sau khi kết nối, máy chủ sẽ xuất hiện trong phần **Lưu trữ đám mây**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Thiết bị đã kết nối trong Evermusic" width="600" >}}
 
@@ -76,9 +76,9 @@ Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thiết lập 
 
 ## Bước 7: Thêm thư mục đám mây đã kết nối vào thư viện nhạc
 
-1. Mở phần **Thư viện nhạc** trong ứng dụng.
-2. Chọn **Thêm nhạc** và chọn **Kết nối**.
-3. Chọn máy chủ NAS đã kết nối và chọn thư mục **Nhạc**. Chạm **Hoàn tất**.
+1. Mở phần **Thư viện** trong ứng dụng.
+2. Chạm nút **Thêm hành động**, chọn **Thêm tệp** và chọn **Kết nối**.
+3. Chọn máy chủ NAS đã kết nối và chọn thư mục **Nhạc**. Chạm **Xong**.
 4. Ứng dụng sẽ quét thư mục nhạc và thêm các tệp âm thanh được hỗ trợ vào thư viện nhạc. Siêu dữ liệu sẽ được tải và các bài hát sẽ được nhóm theo album, nghệ sĩ và thể loại.
 
 ## Kết luận

@@ -148,7 +148,7 @@ Mindkét alkalmazás elérhető **iOS**-re és **macOS**-re, és ingyenesen hasz
 
 ## DLNA forrás hozzáadása
 
-Az iOS alkalmazás letöltése után nyissa meg az **Összes Kapcsolatok** szekciót.
+Az iOS alkalmazás letöltése után nyissa meg a **Minden kapcsolat** szekciót.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic alkalmazás fő oldalsáv" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
@@ -190,7 +190,7 @@ Itt engedélyezheti a **Last.fm scrobbling**-ot is. A lejátszási statisztikák
 
 Az **Evermusic** és a **Flacbox** egyaránt lehetővé teszi a zene hozzáadását a könyvtárához és rendezését **metaadat-címkék** szerint, mint előadók, albumok, műfajok és zeneszerzők.
 
-Kezdéshez nyissa meg a **Zenekönyvtár** szekciót. Görgessen le az **Eszközök és beállítások** részhez és érintse meg a **Zene hozzáadása** gombot.
+Kezdéshez nyissa meg a **Könyvtár** szekciót. Érintse meg a jobb felső sarokban lévő **További műveletek** gombot, és válassza a **Fájlok hozzáadása** lehetőséget.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic zenekönyvtár" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

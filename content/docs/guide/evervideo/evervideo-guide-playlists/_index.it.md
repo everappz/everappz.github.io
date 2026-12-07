@@ -24,9 +24,9 @@ Le playlist in Evervideo possono contenere un mix di video cloud online, file sc
 
 ## Creare una Playlist
 
-Creare una nuova playlist è semplice. Hai due opzioni: tocca il pulsante **+**, oppure tocca il pulsante **"..."** nell'angolo in alto a destra della barra di navigazione e scegli **Nuova Playlist**. Dai alla tua playlist un nome significativo, poi tocca **Salva**.
+Creare una nuova playlist è semplice. Hai due opzioni: tocca il pulsante **+**, oppure tocca il pulsante **"..."** nell'angolo in alto a destra della barra di navigazione e scegli **Nuova Playlist**. Dai alla tua playlist un nome significativo, poi tocca **Salvare**.
 
-Questo attiva la finestra di dialogo **Aggiungi File**, dove puoi scegliere manualmente i video da includere. I video sono convenientemente categorizzati per tipo di sorgente:
+Questo attiva la finestra di dialogo **Aggiungere file**, dove puoi scegliere manualmente i video da includere. I video sono convenientemente categorizzati per tipo di sorgente:
 
 - **Libreria** — file già nella tua libreria media.
 - **File in Questa Applicazione** — video nella cartella Documenti dell'app.
@@ -51,78 +51,77 @@ Seleziona la posizione, apri la cartella contenente il file playlist, poi scegli
 
 ## Schermata Dettaglio Playlist
 
-Quando apri una playlist, appare la schermata Dettaglio Playlist. Troverai un pulsante **"..."** nell'angolo in alto a destra con le opzioni della playlist, e tre pulsanti sotto l'immagine di copertina: **Cerca**, **Continua Riproduzione**, **Riproduci Tutto** e **Riproduci in Ordine Casuale**. C'è anche una casella di controllo **Modalità Offline** per attivare la sincronizzazione offline dell'intera playlist.
+Quando apri una playlist, appare la schermata Dettaglio Playlist. Troverai un pulsante **"..."** nell'angolo in alto a destra con le opzioni della playlist, e tre pulsanti sotto l'immagine di copertina: **Cercare**, **Continuare la riproduzione**, **Riprodurre tutto** e **Riprodurre tutto in ordine casuale**. C'è anche una casella di controllo **Modalità Offline** per attivare la sincronizzazione offline dell'intera playlist.
 
-- **Continua Riproduzione** — ripristina l'ultima posizione di riproduzione salvata per questa playlist.
-- **Cerca** — esegui una ricerca all'interno della playlist corrente.
-- **Riproduci Tutto** — aggiungi tutti i video dalla playlist corrente alla coda del lettore.
-- **Riproduci in Ordine Casuale** — come **Riproduci Tutto**, ma mescola i video prima di aggiungerli alla coda del lettore.
+- **Continuare la riproduzione** — ripristina l'ultima posizione di riproduzione salvata per questa playlist.
+- **Cercare** — esegui una ricerca all'interno della playlist corrente.
+- **Riprodurre tutto** — aggiungi tutti i video dalla playlist corrente alla coda del lettore.
+- **Riprodurre tutto in ordine casuale** — come **Riprodurre tutto**, ma mescola i video prima di aggiungerli alla coda del lettore.
 - **Modalità Offline** — scarica tutti i video da questa playlist in file locali. I nuovi elementi aggiunti alla playlist vengono scaricati automaticamente.
 
 ## Altre azioni per una Playlist nella Schermata Playlist
 
 Puoi accedere alle azioni per una playlist toccando il pulsante **"..."** vicino al titolo della playlist. Azioni disponibili:
 
-- **Riproduci Tutto** — aggiunge i video della playlist a una nuova coda del lettore.
-- **Riproduci Dopo** — aggiunge i video della playlist in cima alla coda del lettore esistente.
-- **Riproduci Più Tardi** — aggiunge i video della playlist in fondo alla coda del lettore esistente.
-- **Modifica Immagine** — cambia l'artwork di copertina della playlist.
-- **Abilita Modalità Offline** — attiva la modalità offline per la playlist. I video esistenti e nuovi vengono scaricati automaticamente.
-- **Esporta Lista Brani** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
-- **Aggiungi all'Archivio** — archivia questa playlist (incluso file m3u, immagine di copertina e tutti i video) in un singolo ZIP (Premium).
-- **Aggiungi Video** — aggiungi altri video alla playlist corrente.
-- **Rinomina** — rinomina la playlist.
-- **Elimina Playlist** — elimina la playlist dalla libreria media. **Questa azione non può essere annullata.**
+- **Riprodurre tutto** — aggiunge i video della playlist a una nuova coda del lettore.
+- **Riprodurre dopo** — aggiunge i video della playlist in cima alla coda del lettore esistente.
+- **Riprodurre più tardi** — aggiunge i video della playlist in fondo alla coda del lettore esistente.
+- **Modificare immagine** — cambia l'artwork di copertina della playlist.
+- **Abilitare la modalità offline** — attiva la modalità offline per la playlist. I video esistenti e nuovi vengono scaricati automaticamente.
+- **Esportare elenco** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
+- **Aggiungere all'archivio** — archivia questa playlist (incluso file m3u, immagine di copertina e tutti i video) in un singolo ZIP (Premium).
+- **Aggiungere file** — aggiungi altri video alla playlist corrente.
+- **Rinominare** — rinomina la playlist.
+- **Eliminare playlist** — elimina la playlist dalla libreria media. **Questa azione non può essere annullata.**
 
 ## Altre azioni per una Playlist nella Schermata Dettaglio Playlist
 
 Puoi accedere alle azioni toccando il pulsante **"..."** nell'angolo in alto a destra della schermata Dettaglio Playlist. Azioni disponibili:
 
-- **Seleziona** — attiva la modalità di selezione video, utile per eliminare più video o cambiarne l'ordine.
-- **Riproduci Dopo / Riproduci Più Tardi** — aggiungi i video della playlist alla coda.
-- **Aggiungi Video** — aggiungi nuovi video alla playlist.
-- **Riordina Video** — cambia manualmente l'ordine dei video usando il drag-and-drop.
-- **Rinomina** — rinomina la playlist corrente.
-- **Modifica Immagine** — cambia l'artwork di copertina.
-- **Esporta Lista Brani** — esporta la playlist in M3U / CSV / TXT.
-- **Aggiungi all'Archivio** — ZIP la playlist corrente inclusi tutti i video e il file m3u (Premium).
-- **Ordina** — cambia l'ordine dei video nella playlist. Le opzioni di ordinamento includono **Titolo, Album, Genere, Valutazione, Anno, Durata, Nome File, Data di Modifica del File, Data di Creazione del File** e **Manuale**.
-- **Cerca** — cerca un video specifico all'interno della playlist corrente.
+- **Selezionare** — attiva la modalità di selezione video, utile per eliminare più video o cambiarne l'ordine.
+- **Riprodurre dopo / Riprodurre più tardi** — aggiungi i video della playlist alla coda.
+- **Aggiungere file** — aggiungi nuovi video alla playlist.
+- **Modificare l'ordine dei file** — cambia manualmente l'ordine dei video usando il drag-and-drop.
+- **Rinominare** — rinomina la playlist corrente.
+- **Modificare immagine** — cambia l'artwork di copertina.
+- **Esportare elenco** — esporta la playlist in M3U / CSV / TXT.
+- **Aggiungere all'archivio** — ZIP la playlist corrente inclusi tutti i video e il file m3u (Premium).
+- **Ordinare** — cambia l'ordine dei video nella playlist. Le opzioni di ordinamento includono **Titolo, Album, Genere, Valutazione, Anno, Durata, Nome File, Data di Modifica del File, Data di Creazione del File** e **Manuale**.
+- **Cercare** — cerca un video specifico all'interno della playlist corrente.
 - **Griglia / Lista** — cambia la presentazione del layout dello schermo.
-- **Elimina Playlist** — elimina la playlist dalla libreria media. Questa azione non elimina i video dall'archiviazione, ma **non può essere annullata**.
+- **Eliminare playlist** — elimina la playlist dalla libreria media. Questa azione non elimina i video dall'archiviazione, ma **non può essere annullata**.
 
 ## Cambiare l'Ordine dei File in una Playlist
 
-Per cambiare l'ordine dei video in una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Seleziona** per entrare in modalità selezione. Usa il controllo di riordino e i gesti drag-and-drop vicino a ogni video per spostarli su o giù. Toccare il controllo di riordino sposta il video in cima alla lista. Per uscire dalla modalità selezione e applicare le modifiche, tocca **Fatto**.
+Per cambiare l'ordine dei video in una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Selezionare** per entrare in modalità selezione. Usa il controllo di riordino e i gesti drag-and-drop vicino a ogni video per spostarli su o giù. Toccare il controllo di riordino sposta il video in cima alla lista. Per uscire dalla modalità selezione e applicare le modifiche, tocca **Fatto**.
 
 ## Cambiare l'Immagine di Copertina della Playlist
 
-Per cambiare l'immagine di copertina di una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Modifica Immagine**. Scegli un'immagine dalle sorgenti disponibili (Foto, File, archiviazione cloud o un'opera generata da un video nella playlist), poi conferma toccando **Fatto**.
+Per cambiare l'immagine di copertina di una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Modificare immagine**. Scegli un'immagine dalle sorgenti disponibili (Foto, File, archiviazione cloud o un'opera generata da un video nella playlist), poi conferma toccando **Fatto**.
 
 ## Aggiungere Video a una Playlist
 
-Apri la playlist e tocca il pulsante **"..."** nell'angolo in alto a destra, poi seleziona **Aggiungi Video** per aprire una finestra di dialogo. Scegli i video da aggiungere e conferma toccando **Fatto**.
+Apri la playlist e tocca il pulsante **"..."** nell'angolo in alto a destra, poi seleziona **Aggiungere file** per aprire una finestra di dialogo. Scegli i video da aggiungere e conferma toccando **Fatto**.
 
 ## Eliminare Più Video da una Playlist
 
-Apri la playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Seleziona** per entrare in modalità selezione. Scegli i video da eliminare e tocca **Elimina dalla Playlist** in fondo alla schermata. Conferma toccando **Fatto**.
+Apri la playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Selezionare** per entrare in modalità selezione. Scegli i video da eliminare e tocca **Eliminare dalla playlist** in fondo alla schermata. Conferma toccando **Fatto**.
 
 ## Opzioni Video
 
 Ogni video in una playlist ha un elenco di azioni, accessibili toccando il pulsante **"..."**. Se non riesci a vedere tutte le azioni, scorri verso il basso per visualizzarle. Puoi eliminare il video dalla playlist, scaricarlo, modificare i metadati e altro ancora.
 
-- **Riproduci Dopo** — aggiunge il video in cima alla coda del lettore.
-- **Riproduci Più Tardi** — aggiunge il video in fondo alla coda del lettore.
-- **Aggiungi a una Playlist** — aggiunge il video a un'altra playlist.
-- **Aggiungi ai Preferiti** — contrassegna il video come preferito.
-- **Scarica** — rende il video disponibile offline.
-- **Modifica Tag** — apre l'editor di tag integrato per modificare i metadati.
-- **Apri in** — esporta il video e lo apre in un'altra app.
-- **Mostra in Cartella** — mostra la cartella dove si trova il file.
+- **Riprodurre dopo** — aggiunge il video in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge il video in fondo alla coda del lettore.
+- **Aggiungere alla playlist** — aggiunge il video a un'altra playlist.
+- **Aggiungere ai preferiti** — contrassegna il video come preferito.
+- **Scaricare** — rende il video disponibile offline.
+- **Aprire in** — esporta il video e lo apre in un'altra app.
+- **Mostrare nella cartella** — mostra la cartella dove si trova il file.
 - **Mostra in Finder** — per i file importati dal Mac, mostra la cartella sul Mac.
-- **Elimina dalla Playlist** — rimuove il video dalla playlist.
-- **Elimina dal Servizio Cloud** — elimina il video dalla playlist e dal servizio cloud. **Irreversibile.**
-- **Elimina dalla Libreria Media** — elimina il video dalla libreria, lasciando il file nell'archiviazione intatto.
+- **Eliminare dalla playlist** — rimuove il video dalla playlist.
+- **Eliminare dallo spazio di archiviazione cloud** — elimina il video dalla playlist e dal servizio cloud. **Irreversibile.**
+- **Eliminare dalla libreria** — elimina il video dalla libreria, lasciando il file nell'archiviazione intatto.
 
 ## Accessibilità
 
@@ -131,7 +130,7 @@ Evervideo è completamente accessibile con **VoiceOver**. Ogni componente ha un'
 ### Regolazione della Posizione Video in una Playlist con VoiceOver
 
 1. Apri una playlist e tocca il pulsante **Altro**.
-2. Seleziona **Riordina Video**. La vista passa in modalità di modifica.
+2. Seleziona **Modificare l'ordine dei file**. La vista passa in modalità di modifica.
 3. Tocca l'icona dell'indicatore di riordino vicino al titolo del video per dargli il focus.
 4. **Tocca due volte** rapidamente l'icona dell'indicatore di riordino. Al secondo tocco, non rilasciare il dito — tienilo premuto finché non senti un suono che indica che la cella è pronta per essere spostata.
 5. Sposta la cella nella sua nuova posizione.

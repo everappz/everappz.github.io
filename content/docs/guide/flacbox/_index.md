@@ -43,7 +43,7 @@ Flacbox features smart buffering for smooth streaming and a built-in download ma
 
 ### Automatically Organized Music Library
 
-When you import audio tracks, Flacbox scans their metadata and organizes them into a clean Music Library — grouped by Songs, Unplayed Songs, Albums, Album Artists, Artists, Genres, and Composers. Use the built-in search to find anything in seconds, filter by source (online cloud / offline / device), and choose between Plain / Grouped / Tabbed library layouts. For libraries with mixed “various artists” compilations, Flacbox provides dedicated All Albums / Exclusive Albums / Solo Albums views to surface the right results without noise.
+When you import audio tracks, Flacbox scans their metadata and organizes them into a clean Music Library — grouped by Songs, Unplayed Songs, Albums, Album Artists, Artists, Genres, and Composers. Use the built-in search to find anything in seconds, filter by source (online cloud / offline / device), and choose between Plain / Tabbed library layouts. For libraries with mixed “various artists” compilations, Flacbox provides dedicated All Albums / Exclusive Albums / Solo Albums views to surface the right results without noise.
 
 ### Fix Metadata and Tag Your Music
 

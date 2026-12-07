@@ -40,7 +40,7 @@ Une fois le téléchargement terminé, ouvrez Evermusic, Flacbox ou Evertag sur 
 
 ### Étape 4.1 : Ouvrez les Connexions
 
-Ouvrez l'onglet **Connexions** et appuyez sur **Connecter un service cloud**.
+Ouvrez l'onglet **Connexions** et appuyez sur **Connecter un stockage cloud**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -105,7 +105,7 @@ L'application ne partage aucune information de votre compte cloud. Vous pouvez r
 Localisez le stockage cloud dans l'onglet **Connexions** de l'application et appuyez sur le bouton **...** à côté. Vous verrez ces options :<br>
 - **Renommer** -- changer le nom d'affichage du service cloud<br>
 - **Paramètres** -- modifier la configuration ou re-autoriser si le jeton a expiré<br>
-- **Se déconnecter** -- supprimer entièrement la connexion. Cela supprime toutes les chansons de ce service cloud de la bibliothèque musicale de l'application, mais les fichiers restent sur le serveur
+- **Déconnecter** -- supprimer entièrement la connexion. Cela supprime toutes les chansons de ce service cloud de la bibliothèque musicale de l'application, mais les fichiers restent sur le serveur
 {{% /ls-details %}}
 
 {{% ls-details title="Comment révoquer l'accès de l'application à mon compte cloud ?" closed="true" %}}

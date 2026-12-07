@@ -4,7 +4,7 @@ title: 'Produkte'
 # toc: false
 seo:
   title: 'Produkte | iOS- & Mac-Apps für Musik und Video – Everappz'
-description: "Entdecken Sie Everappz-Apps für iPhone und Mac: Spielen Sie FLAC, DSD, APE und ALAC ab, streamen Sie von Cloud-Speicher oder NAS, laden Sie Musik und Videos herunter, bearbeiten Sie Tags und passen Sie die Wiedergabe mit Equalizer und Playlist-Tools an."
+description: "Entdecke Everappz-Apps für iPhone und Mac: Spiele FLAC, DSD, APE und ALAC ab, streame von Cloud-Speicher oder NAS, lade Musik und Videos herunter, bearbeite Tags und passe die Wiedergabe mit Equalizer und Playlist-Tools an."
 keywords: [
   "FLAC-Player iPhone", "DSD-Audio-Player iOS", "ALAC-Player Mac", "Offline-Musikplayer iPhone", 
   "Hi-Res Audio-App iOS", "verlustfreier Musikplayer", "Musik von NAS streamen", "Cloud-Musikplayer", 
@@ -26,7 +26,7 @@ tags: [
 
 <div class="hx:mb-6 hx:text-center">
 {{< ls-hero-paragraph >}}
-Entdecken Sie die gesamte Palette von Everappz-Anwendungen, die Ihr Medienerlebnis verbessern.  
+Entdecke die gesamte Palette von Everappz-Anwendungen, die dein Medienerlebnis verbessern.  
 Jedes Produkt bietet leistungsstarke Funktionen und nahtlose Integration mit iOS und macOS.  
 {{< /ls-hero-paragraph >}}
 </div>

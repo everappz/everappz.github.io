@@ -59,7 +59,7 @@ Müzik kütüphaneniz iPhone, iPad ve Mac arasında senkronize kalır. Dropbox'a
 
 - **ID3 Etiket Düzenleyici** -- şarkı adlarını, sanatçıları, albümleri ve kapakları doğrudan uygulamada düzenleyin
 - **Favoriler** -- hızlı erişim için parçaları yıldızlayın
-- **Son Çalınanlar** -- son çalınan şarkılara geri dönün
+- **Son Kullanılanlar** -- son çalınan şarkılara geri dönün
 - **Oynatmayı Devam Ettir** -- kaldığınız yerden devam edin, sesli kitaplar ve podcast'ler için ideal
 
 ## Evermusic Kimin İçin?

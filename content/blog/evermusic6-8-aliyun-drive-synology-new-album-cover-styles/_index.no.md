@@ -21,7 +21,7 @@ authors:
 En ny **fullskjerm albumomslagstil** gir en ren, distraksjonsfri avspillingsskjerm. Bare viktige kontroller er synlige, slik at kunstverket er i sentrum.
 
 > Aktiver under:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Innstillinger > Lydavspiller > Personalisering > Stil for lydavspillerskjermen`
 
 ## Aliyun Drive (阿里云盘) Støtte
 
@@ -43,14 +43,14 @@ Bla gjennom biblioteket ditt med nye visuelle stiler for albumomslag:
 - CoverFlow
 
 > Juster under:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Innstillinger > Lydavspiller > Personalisering > Rullestil for albumomslag`
 
 ## Kompakte Listeceller for Små Skjermer
 
 Kontroller oppsettet av listeceller med **kompakt modus**, redusert avstand og **mindre ikoner**. Dette hjelper med å maksimere synlig innhold på mindre enheter.
 
 > Tilpass under:  
-> `Settings > Personalization > List Cells Style`
+> `Innstillinger > Personalisering > Utseende av elementer i listen`
 
 ## Dra-og-slipp Filhåndtering
 
@@ -65,7 +65,7 @@ Albumkunstverk lastes nå mer effektivt på tvers av:
 - Skylagrede filer med innebygd kunstverk
 
 > Aktiver støtte for innebygde omslag for skyfiler under:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Innstillinger > Bibliotek > Albumomslag > Last inn albumomslag for nettfiler`
 
 ## iTunes-bibliotek Omslagsfiksing
 
@@ -86,7 +86,7 @@ Ja. Hvis du har en Aliyun Drive-konto, kan du koble den til Evermusic uten ekstr
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg tilpasse rullelstilen for albumomslag?" closed="true" %}}
-Ja. Gå til Settings > Audio Player > Personalization > Album Covers Scrolling Style og velg mellom seks alternativer: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder eller CoverFlow.
+Ja. Gå til Innstillinger > Lydavspiller > Personalisering > Rullestil for albumomslag og velg en stil som Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder eller Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer den minimale spillerskjermen med alle enheter?" closed="true" %}}

@@ -101,11 +101,21 @@ When the post references app menu items (e.g., **Settings**, **Connections**, **
 
 **Localization files location:** `/Users/artem/Documents/Projects/myproject/MyApp/Localization/all/{lang}.lproj/Localizable.strings`
 
-**Pre-extracted reference:** `scripts/ui_translations.json` — contains key UI term translations for all 32 languages in JSON format. Use this file first for quick lookup and update it if needed.
+**Pre-extracted reference:** `scripts/ui_translations.json` — the app's exact labels (about 370 UI terms: screens, tabs, buttons, settings, settings paths and compound labels such as "Delete from library" or "Save playback queue") for all 32 languages, copied from the app's `Localizable.strings`. Use this file first. Never invent or "improve" a label: if a term is missing, take it from the app's localization file and add it here with the app's exact value.
+
+**Everdisk is a separate app:** its labels are not in this table. For Everdisk posts (`everdisk` paths and the `how-to-set-up-*-server-on-iphone-ipad-*` howtos), take labels from Everdisk's `AirDrive/AirDrive/Localizable.xcstrings` (website `pt` = `pt-PT` there, `no` = `nb`, `zh-cn` = `zh-Hans`, `zh-tw` = `zh-Hant`).
+
+**Names the app never translates:** audio effect names, effect slider/parameter names and all preset names (equalizer, volume normalization Light/Standard/Strong/Night, effect and DSP presets) are plain English strings in the app, e.g. Compressor, Reverb, Threshold, Wet mix, Delay time, Classic Wah. When a post names one of them as a control or preset, keep the English name (a short gloss in parentheses is fine). Labels the app does translate stay translated: "Audio effects", "Volume normalization", "Equalizer", "Preamplifier", "Manual", "Auto", "Sample rate", "Time", "Speed" and the playback engine names Standard/Universal/Sound FX. Picture-in-Picture uses the app's label for the language.
+
+**Address style (same as the apps, which follow Apple per locale):** informal in `de` (du), `es` (tú), `it` (tu), `nl` (je), `sv`/`da`/`no` (du), `fi` (sinä), `pl` (ty), `zh-cn`/`zh-tw` (你); formal or polite everywhere else: `fr` vous, `pt` European formal third person, `ca` vós, `cs`/`sk` vy, `hr` vi, `hu` Ön, `ro` dumneavoastră, `ru`/`uk` вы/ви, `el` εσείς, `tr` siz, `id`/`ms` Anda, `hi` आप, `ar` polite MSA, `he` gender-neutral plural, `ja` です/ます, `ko` polite 해요/합니다, `th` คุณ with polite requests, `vi` bạn with polite requests. Use the same form on every page of a language and never mix the two forms in one page.
+
+**Complete translations:** a translation must cover the whole English post: every section, step, list item, table, FAQ entry and image card. Don't shorten or summarize.
+
+**Regional standard:** write each language as used in its main country, like the app: `es` = Spain (not Latin America), `fr` = France (not Canada), `pt` = Portugal (European Portuguese: ficheiro, ecrã, utilizador, definições, transferir, partilhar, "a reproduzir"; never Brazilian arquivo, tela, usuário, configurações, baixar, compartilhar or gerunds), `zh-tw` = Taiwan, `zh-cn` = mainland China.
 
 **Language folder mapping:**
 - Most languages use their code directly: `es.lproj`, `fr.lproj`, `de.lproj`, etc.
-- Exceptions: `no` → `nb.lproj`, `pt` → `pt-PT.lproj`, `zh-cn` → `zh-Hans.lproj`, `zh-tw` → `zh-Hant.lproj`
+- Exceptions: `no` → `nb.lproj`, `zh-cn` → `zh-Hans.lproj`, `zh-tw` → `zh-Hant.lproj` (`pt` → `pt.lproj`, which is European Portuguese)
 
 **How to use:** When you encounter a UI term like **Settings > Audio Player > General** in the English post, look up "Settings", "Audio Player", and "General" in the localization reference and replace with their translated equivalents. If a term is not found in the localization files, translate it naturally.
 

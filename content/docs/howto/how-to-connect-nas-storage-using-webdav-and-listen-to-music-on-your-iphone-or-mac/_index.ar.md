@@ -54,11 +54,11 @@ readingTime: 2
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="علامة تبويب الاتصالات في Evermusic" width="600" >}}
 
-2. للاتصال التلقائي، ابحث عن Synology NAS في قسم **الأجهزة المتاحة** واضغط عليه للاتصال.
+2. للاتصال التلقائي، اضغط على **الأجهزة المتاحة** في قسم **الشبكة المحلية**، وابحث عن Synology NAS واضغط عليه للاتصال.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="قائمة الأجهزة المتاحة" width="600" >}}
 
-3. للاتصال اليدوي، اختر **الاتصال بخدمة سحابية** وحدد **WebDAV**. أدخل عنوان الخادم بالصيغة: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (مثال: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. للاتصال اليدوي، اختر **الاتصال بتخزين سحابي** وحدد **WebDAV**. أدخل عنوان الخادم بالصيغة: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (مثال: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="تكوين WebDAV يدوياً" width="600" >}}
 
@@ -66,7 +66,7 @@ readingTime: 2
 
 ## الخطوة 6: التنقل وتشغيل الموسيقى
 
-1. بمجرد الاتصال، سيظهر الجهاز في قائمة **الإكسسوارات المتصلة**.
+1. بمجرد الاتصال، سيظهر الخادم في قسم **تخزين سحابي**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="الأجهزة المتصلة في Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ readingTime: 2
 
 ## الخطوة 7: إضافة مجلد السحابة المتصل إلى مكتبة الموسيقى
 
-1. افتح قسم **مكتبة الموسيقى** في التطبيق.
-2. اختر **إضافة موسيقى** وحدد **الاتصالات**.
+1. افتح قسم **مكتبة** في التطبيق.
+2. اضغط على زر **المزيد من الإجراءات**، واختر **إضافة ملفات** وحدد **الاتصالات**.
 3. اختر خادم NAS المتصل وحدد مجلد **الموسيقى**. اضغط على **تم**.
 4. سيقوم التطبيق بمسح مجلد الموسيقى وإضافة ملفات الصوت المدعومة إلى مكتبة الموسيقى. سيتم تحميل البيانات الوصفية، وسيتم تجميع مساراتك حسب الألبوم والفنان والنوع.
 

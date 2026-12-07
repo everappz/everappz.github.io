@@ -25,10 +25,10 @@ Phiên bản miễn phí của ứng dụng cung cấp mua hàng vĩnh viễn m�
 ## Chia sẻ mua hàng giữa iOS và Mac
 Mua hàng vĩnh viễn và đăng ký được chia sẻ giữa iOS và Mac, sử dụng iCloud để đồng bộ thông tin này. Nếu bạn có phiên bản Premium trên thiết bị iOS, hãy đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud được bật. Khởi động ứng dụng trên iOS và chờ một phút để thông tin mua hàng của bạn tải lên iCloud.
 
-Bạn cũng có thể thử nhấn nút 'Khôi phục mua hàng' trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Chờ một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên Mac của bạn.
+Bạn cũng có thể thử nhấn nút 'Khôi phục giao dịch mua hàng' trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Chờ một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên Mac của bạn.
 
 ## Khôi phục trên thiết bị iOS mới
-Để khôi phục mua hàng trên thiết bị mới, chỉ cần sử dụng menu 'Khôi phục mua hàng'. Bạn sẽ thấy danh sách mua hàng của mình. Nếu bạn không thấy tất cả mua hàng, hãy kiểm tra xem thiết bị có được kết nối với cùng tài khoản iTunes được sử dụng để mua hàng không, và đảm bảo iCloud được bật.
+Để khôi phục mua hàng trên thiết bị mới, chỉ cần sử dụng menu 'Khôi phục giao dịch mua hàng'. Bạn sẽ thấy danh sách mua hàng của mình. Nếu bạn không thấy tất cả mua hàng, hãy kiểm tra xem thiết bị có được kết nối với cùng tài khoản iTunes được sử dụng để mua hàng không, và đảm bảo iCloud được bật.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình mua hàng đã khôi phục" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Sau khi nâng cấp ứng dụng, bạn sẽ thấy màn hình trạng thái Pre
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình bạn đang dùng Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Dùng thử Premium miễn phí
-
-Ngoài ra, có cơ hội có giới hạn thời gian để '**Dùng thử Premium miễn phí**'. Bạn có thể truy cập tính năng này qua menu 'Dùng thử Premium miễn phí'. Chỉ cần xem một quảng cáo hoặc giới thiệu ứng dụng với bạn bè, bạn có thể mở khóa phiên bản Premium miễn phí trong giai đoạn khuyến mãi này. Điều này cung cấp cho bạn cơ hội trải nghiệm các tính năng Premium mà không có cam kết tài chính.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Màn hình dùng thử Premium miễn phí" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Miễn phí

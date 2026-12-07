@@ -8,17 +8,17 @@ readingTime: 12
 ---
 
 
-**Ayarlar** sekmesi her şeyi üç ana alanda toplar - **Paylaşım**, **Ağ** ve **Dosya Yöneticisi** - ayrıca Premium, geri bildirim ve yasal bağlantılar. Bu sayfa her ayarı ve varsayılanını açıklar.
+**Ayarlar** sekmesi her şeyi beş alanda toplar - **Paylaşım**, **Ağ**, **Dosya Yöneticisi**, **Görüntüleyiciler** ve **Görünüm** - ayrıca Premium, bildirimler, yardım, geri bildirim ve yasal bağlantılar. Bu sayfa Paylaşım, Ağ ve Dosya Yöneticisi ayarlarını ayrıntılı olarak açıklar; **Görüntüleyiciler** PDF, Word, elektronik tablo, sunum ve OpenDocument dosyalarını hangi görüntüleyicinin açacağını seçer, **Görünüm** ise açık/koyu modu ve vurgu rengini ayarlar. Bu sayfa her ayarı ve varsayılanını açıklar.
 
 ## Premium
 
-Ayarlar'ın en üstünde Premium durumunuzu ya da bir **Tüm özelliklerin kilidini aç** düğmesini görürsünüz. Everdisk birkaç sınırla ücretsiz kullanılır; tek seferlik bir **Premium Lifetime** satın alımı bunları kaldırır. Bu sayfanın sonundaki [Premium](#premium-lifetime) bölümüne bakın.
+Ayarlar'ın en üstünde Premium durumunuzu ya da bir **Premium'a Yükselt** düğmesini görürsünüz. Everdisk birkaç sınırla ücretsiz kullanılır; tek seferlik bir **Premium Lifetime** satın alımı bunları kaldırır. Bu sayfanın sonundaki [Premium](#premium-lifetime) bölümüne bakın.
 
 ## Paylaşım ayarları
 
 ### Genel
 
-- **Cihaz paylaşımını otomatik olarak başlat** - uygulamayı açar açmaz paylaşmaya başlayın. *(Premium.)*
+- **Cihaz paylaşımını otomatik başlat** - uygulamayı açar açmaz paylaşmaya başlayın. *(Premium.)*
 - **Belgeler Klasörünü Paylaş** - uygulamanın kendi Belgeler klasörünü paylaşın. Varsayılan olarak açık.
 - **Bağlantı kesilmeden önce bildir** - sistem uygulamayı arka planda askıya almadan önce size uygulamayı yeniden açmanızı hatırlatın. Varsayılan olarak kapalı; ilk seferinde bildirim izni ister.
 
@@ -26,11 +26,11 @@ Ayarlar'ın en üstünde Premium durumunuzu ya da bir **Tüm özelliklerin kilid
 
 - **Cihaz Adı** - diğer cihazların ağda sizin için gördüğü ad. Düzenlemek için dokunun. *(Premium.)*
 - **Cihaz Avatarı** - cihazınız için simge ve arka plan rengi. Bir simge, bir arka plan geçişi seçebilir ya da **Fotoğraflardan bir avatar seçebilirsiniz**. *(Premium.)*
-- **Adı ve Avatarı Yeniden Oluştur** ve **Avatarı Yeniden Oluştur** - yeni bir rastgele ad ve/veya avatar alın. *(Ücretsiz.)*
+- **Ad ve Avatarı Yeniden Oluştur** ve **Avatarı Yeniden Oluştur** - yeni bir rastgele ad ve/veya avatar alın. *(Ücretsiz.)*
 
 ### Erişim
 
-- **Giriş** ve **Parola** - Tarayıcı, Bilgisayar ve Diğer Uygulamalar bağlantıları için oturum açmayı zorunlu kılın.
+- **Kullanıcı Adı** ve **Parola** - Tarayıcı, Bilgisayar ve Diğer Uygulamalar bağlantıları için oturum açmayı zorunlu kılın.
 - **Dosya Düzenleme** - bağlı cihazların yüklemesine, yeniden adlandırmasına ve silmesine izin verin. Varsayılan olarak açık.
 - **Engellenen Cihazlar** - engellediğiniz cihazları yönetin.
 
@@ -43,8 +43,8 @@ Her sunucuyu açın ya da kapatın. Beşi de varsayılan olarak açıktır ve he
 - **TV ve Medya Merkezi** (DLNA)
 - **Tarayıcı** (HTTP)
 - **Bilgisayar** (WebDAV)
-- **Bilgisayar (Gelişmiş)** (SMB) - Mac, Windows ve Linux için bir ağ sürücüsü; bir Mac'te Finder kenar çubuğunda kendiliğinden görünür. Şifrelenebilen tek bağlantı.
 - **Diğer Uygulamalar ve Cihazlar** (FTP)
+- **Bilgisayar (Gelişmiş)** (SMB) - Mac, Windows ve Linux için bir ağ sürücüsü; bir Mac'te Finder kenar çubuğunda kendiliğinden görünür. Şifrelenebilen tek bağlantı.
 
 ### Fotoğraflar
 
@@ -62,7 +62,7 @@ Fotoğraflarla aynı fikir: en hızlısı Orijinaldir ve dönüştürme Premium'
 
 ### Gelişmiş
 
-- **HTTP Portu** (varsayılan 80), **WebDAV Portu** (varsayılan 8080), **SMB Portu** (varsayılan 4455), **FTP Portu** (varsayılan 2121). DLNA portunu otomatik olarak seçer. *(Portları değiştirmek Premium'dur; ücretsiz kullanıcılar değerleri görebilir.)*
+- **HTTP Bağlantı Noktası** (varsayılan 80), **WebDAV Bağlantı Noktası** (varsayılan 8080), **SMB bağlantı noktası** (varsayılan 4455), **FTP Bağlantı Noktası** (varsayılan 2121). DLNA portunu otomatik olarak seçer. *(Portları değiştirmek Premium'dur; ücretsiz kullanıcılar değerleri görebilir.)*
 
 ### SMB Şifrelemesi
 
@@ -71,7 +71,7 @@ Fotoğraflarla aynı fikir: en hızlısı Orijinaldir ve dönüştürme Premium'
 ### DLNA Küçük Resimleri
 
 - **Küçük Resimleri Göster** - TV'ler için önizleme görüntüleri yayınlayın. Varsayılan olarak açık (ücretsiz).
-- Hangi boyutların yayınlanacağını seçin: **Küçük (160px)**, **Orta (640px)**, **Büyük (1024px)**, **Çok Büyük (4096px)**.
+- Hangi boyutların yayınlanacağını seçin: **Küçük (160 px)**, **Orta (640 px)**, **Büyük (1024 px)**, **Çok Büyük (4096 px)**.
 
 ## Ağ ayarları
 
@@ -83,8 +83,11 @@ Fotoğraflarla aynı fikir: en hızlısı Orijinaldir ve dönüştürme Premium'
 ## Dosya Yöneticisi ayarları
 
 - **Dosyaları Kalıcı Olarak Sil** - çöp kutusu olmadan anında silin. Varsayılan olarak kapalı. Bkz. [Erişim ve Gizlilik](/docs/guide/everdisk/everdisk-guide-access).
-- **Tüm Bildirim Mesajlarını Sıfırla** - kapattığınız ipucu başlıklarını geri getirin.
 - **Küçük Resim Önbelleği** - önbelleğe alınan küçük resimlerin ne kadar yer kapladığını görün ve **Küçük Resim Önbelleğini Temizle**yin.
+
+## Bildirimler
+
+- **Tüm Bildirim Mesajlarını Sıfırla** - kapattığınız ipucu başlıklarını geri getirin. Bunu ana Ayarlar ekranında, **Bildirimler** altında bulabilirsiniz.
 
 ## Geri bildirim ve yasal
 
@@ -97,12 +100,11 @@ Everdisk ücretsiz kullanılır. Tek bir **Premium Lifetime** satın alımı - b
 - **Sınırsız Klasör** - 5'ten fazla klasör paylaşın.
 - **Sınırsız Bağlantı** - Cihazlar sekmesinde 10'dan fazla sunucu kaydedin.
 - **Fotoğraf ve Video Dönüştürme** - Orijinal dışında herhangi bir kalitede paylaşın.
-- **SMB Şifrelemesi** - SMB aktarımlarını SMB3 şifrelemesiyle (AES) koruyun.
-- **Özel Portlar** - kendi HTTP, WebDAV, SMB ve FTP portlarınızı belirleyin.
-- **Otomatik Paylaşımı Başlatma** - uygulamayı açtığınızda paylaşımı otomatik olarak başlatın.
+- **Gelişmiş sunucu yapılandırması** - kendi HTTP, WebDAV, SMB ve FTP portlarınızı belirleyin ve SMB aktarımları için SMB3 şifrelemesini (AES) zorunlu kılın.
+- **Paylaşımı Otomatik Başlat** - uygulamayı açtığınızda paylaşımı otomatik olarak başlatın.
 - **Cihaz Özelleştirme** - özel bir cihaz adı, avatar simgesi, arka plan geçişi ya da fotoğraf avatarı.
 
-Premium, Apple ID'nize bağlıdır. Aynı Apple ID ile oturum açtığınız diğer cihazlarınızda kilidini açmak için **Satın Alımları Geri Yükle**yi kullanın.
+Premium, Apple ID'nize bağlıdır. Aynı Apple ID ile oturum açtığınız diğer cihazlarınızda kilidini açmak için **Satın Almaları Geri Yükle**'yi kullanın.
 
 ## Sonraki adımlar
 

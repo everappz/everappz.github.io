@@ -56,7 +56,7 @@ Flacbox is gebouwd voor mensen die om geluidskwaliteit geven, niet alleen om ter
 
 - **Samplefrequentie** — speelt van 8 kHz tot 384 kHz af, met meerkanaalsuitvoer van 1 tot 7 kanalen (tot 5.1 en ITU BS.775-1).
 - **USB DAC-ondersteuning** — alles boven 48 kHz speelt op zijn echte resolutie af via een USB DAC. Via de eigen uitvoer van de iPhone hersamplet iOS de audio zoals het dat voor elke app doet, dus een DAC is de manier om bit-perfecte hi-res te krijgen.
-- **Instelbare uitvoer** — stel de samplefrequentie, het aantal kanalen en de IO-bufferduur (rond 5 ms voor hi-res met lage latentie) in bij Instellingen, dan Audio Player.
+- **Instelbare uitvoer** — stel de samplefrequentie, het aantal kanalen en de IO-bufferduur (rond 5 ms voor hi-res met lage latentie) in bij Instellingen, dan Audiospeler.
 - **Toonhoogte en snelheid** — fijne toonhoogtecorrectie, plus afspeelsnelheid van 0.02× tot 3.00×.
 
 ## Speelt meer dan 120 formaten af, niet alleen FLAC
@@ -71,18 +71,18 @@ Dat zijn in totaal meer dan 120 formaten, wat zowat alles in een moderne muziekc
 
 ## Drie audio-engines, waaronder de BASS-engine
 
-Je kunt de afspeel-engine kiezen bij Instellingen, dan Audio Player, dan Audio Codec:
+Je kunt de afspeel-engine kiezen bij Instellingen, dan Audiospeler, dan Algemeen, dan Afspeelengine:
 
-- **System Codec + FFmpeg** — maximale compatibiliteit en stabiliteit.
-- **FFmpeg** — forceert het FFmpeg-pad, wat toonhoogtecorrectie en een aangepaste uitvoersamplefrequentie ontgrendelt.
-- **BASS™-engine** — de professionele afspeelkern die is toegevoegd in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Het ontgrendelt de realtime audio-effecten, de DSP-processor, de muziekvisualizer, tracker- en MOD-weergave en hoogwaardige hersampling. Het voegt ook onafhankelijke toonhoogteregeling (±60 semitones) en tempo-regeling (0.1× tot 4×) toe.
+- **Standaard** — maximale compatibiliteit en stabiliteit.
+- **Universeel** — forceert het FFmpeg-pad, wat toonhoogtecorrectie en een aangepaste uitvoersamplefrequentie ontgrendelt.
+- **Geluidseffecten** — de professionele BASS™-afspeelkern die is toegevoegd in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Het ontgrendelt de realtime audio-effecten, de DSP-processor, de muziekvisualizer, tracker- en MOD-weergave en hoogwaardige hersampling. Het voegt ook onafhankelijke toonhoogteregeling (±60 semitones) en tempo-regeling (0.1× tot 4×) toe.
 
 ## 10-bands equalizer, bass boost en voorversterker
 
 Flacbox bevat een 10-bands grafische equalizer met iPod-achtige presets zoals Acoustic, Bass Booster, Rock, Pop, Jazz, Classical en Dance. Er is een voorversterker om stille tracks op te tillen zonder clipping, en je kunt je eigen presets opslaan. Stem hem af op in-ear monitors, een HomePod of een autoradio. Voor een volledige uitleg zie de [equalizer-gids](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Flacbox Audio Player-equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Flacbox Audiospeler-equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Realtime audio-effecten

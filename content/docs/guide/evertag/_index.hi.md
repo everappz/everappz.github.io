@@ -57,7 +57,7 @@ Wi-Fi Drive फीचर के साथ अपने कंप्यूटर 
 {{< cards >}}
   {{< ls-card icon="location-marker" title="नेविगेशन" subtitle="Tab Bar (iPhone उपयोगकर्ताओं के लिए) या Left Menu (iPad और Mac उपयोगकर्ताओं के लिए) का उपयोग करके हमारे ऐप में आसानी से नेविगेट करना सीखें और ऐप की सभी सुविधाओं तक पहुँचें।" link="/docs/guide/evertag/evertag-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="संपर्क" subtitle="अपने सभी उपलब्ध क्लाउड अकाउंट को अपनी कीमती ऑडियो फ़ाइलों से आसानी से लिंक करें। आप हमारे एकीकृत फ़ाइल मैनेजर का उपयोग करके अपनी ऑनलाइन फ़ाइलें भी आसानी से संपादित कर सकते हैं।" link="/docs/guide/evertag/evertag-guide-connections" >}}
+  {{< ls-card icon="cloud" title="कनेक्शन" subtitle="अपने सभी उपलब्ध क्लाउड अकाउंट को अपनी कीमती ऑडियो फ़ाइलों से आसानी से लिंक करें। आप हमारे एकीकृत फ़ाइल मैनेजर का उपयोग करके अपनी ऑनलाइन फ़ाइलें भी आसानी से संपादित कर सकते हैं।" link="/docs/guide/evertag/evertag-guide-connections" >}}
 
   {{< ls-card icon="folder" title="स्थानीय फ़ाइलें" subtitle="ऐप के Documents फ़ोल्डर या अपने डिवाइस में संग्रहीत फ़ाइलें देखें और व्यवस्थित करें। अपनी ऑडियो फ़ाइलों को आसानी से संपादित और प्रबंधित करने के लिए बिल्ट-इन फ़ाइल मैनेजर का उपयोग करें।" link="/docs/guide/evertag/evertag-guide-local-files" >}}
 

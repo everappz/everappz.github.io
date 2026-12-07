@@ -16,7 +16,7 @@ readingTime: 8
 ---
 
 
-**Mediálna knižnica** je srdcom aplikácie Evervideo. Spája všetky videá a hudobné súbory, ku ktorým máte prístup — z pripojených cloudových služieb, zdieľaných úložísk NAS, stiahnutých súborov, vašej knižnice **Photos** a knižnice **Music** — do jedného prehľadávateľného centra. Môžete prechádzať podľa albumov, žánrov, playlistov, nedávnych, obľúbených, všetkých videí a neprehratých videí a Evervideo automaticky sleduje **pokrok pri sledovaní**, aby ste mohli pokračovať pri akomkoľvek titule presne od miesta, kde ste skončili.
+**Knižnica** je srdcom aplikácie Evervideo. Spája všetky videá a hudobné súbory, ku ktorým máte prístup — z pripojených cloudových služieb, zdieľaných úložísk NAS, stiahnutých súborov, vašej knižnice **Photos** a knižnice **Music** — do jedného prehľadávateľného centra. Môžete prechádzať podľa albumov, žánrov, playlistov, nedávnych, obľúbených, všetkých videí a neprehratých videí a Evervideo automaticky sleduje **pokrok pri sledovaní**, aby ste mohli pokračovať pri akomkoľvek titule presne od miesta, kde ste skončili.
 
 Máte dva spôsoby, ako pridávať médiá do knižnice: **manuálne pridanie** (sami vyberiete, čo sa pridá) alebo **automatická synchronizácia** (Evervideo skenuje určené cloudové priečinky a automaticky pridáva nové súbory, keď sa objavia).
 
@@ -26,27 +26,27 @@ Máte dva spôsoby, ako pridávať médiá do knižnice: **manuálne pridanie** 
 
 ## Manuálne pridanie
 
-Ak chcete manuálne pridať videá a hudbu, klepnite na ikonu **Pridať médiá** v ľavom hornom rohu a vyberte priečinky alebo súbory z pripojenej cloudovej úložnej služby, zdieľaného úložiska NAS, mediálneho servera alebo súborov na vašom zariadení. Keď pridáte súbory do knižnice, vytvárajú sa len **odkazy** na ne — skutočný obsah zostáva na pôvodnom mieste, aby sa ušetril cenný diskový priestor. Ak chcete sprístupniť médiá offline, použite akciu **Stiahnuť** z ponuky možností alebo povoľte **Offline režim** pre priečinky, albumy, žánre alebo playlisty.
+Ak chcete manuálne pridať videá a hudbu, klepnite na ikonu **Pridať multimediálne súbory** v ľavom hornom rohu a vyberte priečinky alebo súbory z pripojenej cloudovej úložnej služby, zdieľaného úložiska NAS, mediálneho servera alebo súborov na vašom zariadení. Keď pridáte súbory do knižnice, vytvárajú sa len **odkazy** na ne — skutočný obsah zostáva na pôvodnom mieste, aby sa ušetril cenný diskový priestor. Ak chcete sprístupniť médiá offline, použite akciu **Stiahnuť** z ponuky možností alebo povoľte **Offline režim** pre priečinky, albumy, žánre alebo playlisty.
 
 Na Macu môžete tiež pretiahnuť súbory do okna knižnice.
 
 ## Pokračovať v prehrávaní
 
-Obnovte stav prehrávača z poslednej uloženej pozície, ak je v Nastavenia → Prehrávač → Všeobecné povolená možnosť **Uložiť stav prehrávača**. Po povolení sa v hornej časti každého priečinka, albumu, žánru a obrazovky playlistu zobrazí tlačidlo **Pokračovať v prehrávaní** — klepnutím naň sa priamo vrátite k presnému videu a pozícii, kde ste naposledy skončili.
+Obnovte front prehrávania z poslednej uloženej pozície, ak je v Nastavenia → Multimediálny prehrávač → Všeobecné povolená možnosť **Uložiť front prehrávania**. Po povolení sa v hornej časti každého priečinka, albumu, žánru a obrazovky playlistu zobrazí tlačidlo **Pokračovať v prehrávaní** — klepnutím naň sa priamo vrátite k presnému videu a pozícii, kde ste naposledy skončili.
 
 Evervideo tiež sleduje pokrok prehrávania každého súboru, takže aj keď ste nepoužili Pokračovať v prehrávaní, každé video v zozname zobrazuje malý indikátor pokroku, ktorý ukazuje, koľko ste už sledovali. Vďaka tomu je správa dlhých televíznych relácií, sérii prednášok a výučbových kolekcií obzvlášť jednoduchá.
 
 ## Umiestnenia
 
-Všetky videá vo vašej knižnici sú premyslene zoskupené podľa typu zdroja. Videá môžete filtrovať podľa umiestnenia pomocou tlačidla **Ďalšie akcie** v pravom hornom rohu a výberom **Filtrovať**.
+Všetky videá vo vašej knižnici sú premyslene zoskupené podľa typu zdroja. Videá môžete filtrovať podľa umiestnenia pomocou tlačidla **Viac akcií** v pravom hornom rohu a výberom **Filtrovať**.
 
-### Online videá
+### Online súbory
 
 Táto sekcia zobrazuje videá z vašich pripojených cloudových úložných služieb, zdieľaných úložísk NAS a mediálnych serverov (Plex / Jellyfin / Emby / Subsonic / Navidrome). Videá sú streamované na požiadanie; nič nezaberá miestne úložisko, kým ich výslovne nestiahnete alebo nepovolíte offline režim pre obsahujúci priečinok.
 
 ### Súbory v tejto aplikácii
 
-Tu nájdete videá dostupné pre offline prehrávanie z vašich lokálnych súborov. To zahŕňa súbory v adresári **Documents** aplikácie — čokoľvek ste stiahli, preniesli cez Wi-Fi Drive alebo importovali cez Zdieľanie súborov vo Finderi.
+Tu nájdete videá dostupné pre offline prehrávanie z vašich lokálnych súborov. To zahŕňa súbory v adresári **Dokumenty** aplikácie — čokoľvek ste stiahli, preniesli cez Wi-Fi Drive alebo importovali cez Zdieľanie súborov vo Finderi.
 
 ### Súbory na tomto iPhone / iPad / Mac
 
@@ -58,16 +58,16 @@ Evervideo môže prehliadať a prehrávať každé video uložené vo vašej kni
 
 - **Všetky videá** — každé video vo Photos, bez ohľadu na dĺžku.
 - **Krátke videá** — klipy kratšie ako 60 sekúnd (skvelé pre memy a rýchle záznamy).
-- **Stredné videá** — od 1 minúty do 5 minút.
+- **Stredne dlhé videá** — od 1 minúty do 5 minút.
 - **Dlhé videá** — 5 minút a viac.
 - **Záznamy obrazovky** — iba záznamy obrazovky iOS.
 - **Albumy** — videá zoskupené podľa vašich Fotoalbumov (vrátane zdieľaných cez iCloud a inteligentných albumov).
 
 To znamená, že nemusíte nič kopírovať z Photos, aby ste to sledovali v Evervideo s titulkami, obrazom v obraze, ekvalizérom alebo Chromecastom.
 
-### Knižnica iOS Music
+### Knižnica iTunes
 
-Evervideo tiež číta videá z knižnice aplikácie Music (čokoľvek ste zakúpili z iTunes, zripovali z vlastných DVD alebo pridali prostredníctvom offline stiahnutí Apple Music, kde je to aplikovateľné). Môžete prechádzať podľa albumov, žánrov a playlistov — bez kopírovania alebo prekonvertovania.
+Evervideo tiež číta videá z knižnice aplikácie Music (čokoľvek ste zakúpili z iTunes, zripovali z vlastných DVD alebo pridali prostredníctvom offline stiahnutí Apple Music, kde je to aplikovateľné). Môžete prechádzať podľa kategórií Všetky zvukové súbory, Všetky videá, Krátke / Stredne dlhé / Dlhé videá, Filmy, Televízne relácie, Video podcasty, Hudobné videá, Vzdelávacie videá, Domáce videá, Albumy, Žánre a Zoznamy skladieb — bez kopírovania alebo prekonvertovania.
 
 ## Kategórie
 
@@ -81,15 +81,15 @@ Tieto kategórie vám pomáhajú organizovať videá podľa metadát. Keď prid�
 - **Neprehrané videá** — videá, ktoré neboli nikdy prehrané až do konca.
 - **Albumy** — videá zoskupené podľa tagu ALBUM_NAME (užitočné pre seriály a kolekcie).
 - **Žánre** — videá zoskupené podľa tagu GENRE.
-- **Playlisty** — vaše vlastné playlisty v poradí, v akom ste ich vytvorili.
+- **Zoznamy skladieb** — vaše vlastné playlisty v poradí, v akom ste ich vytvorili.
 - **Nedávne** — videá, ktoré ste nedávno prehrali.
 - **Obľúbené** — videá, ktoré ste označili ako obľúbené.
 
-Ak nevidíte všetky vaše tituly, uistite sa, že aplikácia naskenovala každý súbor. Pokrok skenovania môžete skontrolovať v Nastavenia → Mediálna knižnica → Čítanie metadát → Počet spracovaných súborov.
+Ak nevidíte všetky vaše tituly, uistite sa, že aplikácia naskenovala každý súbor. Pokrok skenovania môžete skontrolovať v Nastavenia → Knižnica → Skenovanie metadát → Súbory spracované v knižnici.
 
 ## Nedávne
 
-Táto sekcia zobrazuje všetky nedávno prehrané videá s ich poslednou pozíciou prehrávania, aby ste mohli pokračovať v ktoromkoľvek z nich jedným klepnutím. Môžete zmeniť, koľko záznamov zoznam uchováva v Nastavenia → Mediálna knižnica → Nedávne → Zmeniť veľkosť zoznamu, a exportovať zoznam do M3U / CSV / TXT pre zálohovanie histórie sledovania.
+Táto sekcia zobrazuje všetky nedávno prehrané videá s ich poslednou pozíciou prehrávania, aby ste mohli pokračovať v ktoromkoľvek z nich jedným klepnutím. Môžete zmeniť, koľko záznamov zoznam uchováva v Nastavenia → Knižnica → Nedávne → Počet položiek v zozname, a exportovať zoznam do M3U / CSV / TXT pre zálohovanie histórie sledovania.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Nedávne — Nedávno sledované videá" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -125,38 +125,37 @@ Každé video vo vašej knižnici má ponuku ďalších akcií, dostupných klep
 
 ### Pre jednotlivé videá
 
-- **Prehrať ďalej** — pridá video na začiatok frontu prehrávača.
+- **Prehrať ako ďalšie** — pridá video na začiatok frontu prehrávača.
 - **Prehrať neskôr** — pridá video na koniec frontu prehrávača.
-- **Pridať do playlistu** — pridá video do playlistu.
-- **Pridať k obľúbeným** — označí video ako obľúbené.
+- **Pridať do zoznamu skladieb** — pridá video do zoznamu skladieb.
+- **Pridať medzi obľúbené** — označí video ako obľúbené.
 - **Stiahnuť** — uloží video do lokálnych súborov pre offline prehrávanie.
-- **Upraviť tagy** — otvorí vstavaný editor tagov na opravu chýbajúcich metadát.
 - **Zobraziť v priečinku** — odhalí priečinok, kde je uložený video súbor.
 - **Zobraziť vo Finderi** — pre súbory importované z vášho Macu odhalí priečinok v macOS Finderi.
 - **Otvoriť v** — exportuje video súbor do inej aplikácie.
-- **Vymazať z cloudovej služby** — odstráni súbor z mediálnej knižnice aj z cloudového úložiska. **Táto akcia je nenávratná.**
-- **Vymazať z mediálnej knižnice** — vymaže video z vašej knižnice, ale súbor zostane v úložisku. Ak je povolená automatická synchronizácia a súbor existuje na vzdialenom úložisku, po synchronizácii sa znova objaví.
+- **Odstrániť z cloudového úložiska** — odstráni súbor z knižnice aj z cloudového úložiska. **Táto akcia je nenávratná.**
+- **Odstrániť z knižnice** — vymaže video z vašej knižnice, ale súbor zostane v úložisku. Ak je povolená automatická synchronizácia a súbor existuje na vzdialenom úložisku, po synchronizácii sa znova objaví.
 
 ### Pre kolekcie (albumy, žánre, playlisty)
 
 - **Prehrať všetko** — nahradí front prehrávača videami z vybranej kolekcie.
-- **Prehrať ďalej** — pridá videá na začiatok frontu prehrávača.
+- **Prehrať ako ďalšie** — pridá videá na začiatok frontu prehrávača.
 - **Prehrať neskôr** — pridá ich na koniec frontu.
-- **Pridať do playlistu** — pridá ich do playlistu s možnosťou vytvorenia nového.
+- **Pridať do zoznamu skladieb** — pridá ich do zoznamu skladieb s možnosťou vytvorenia nového.
 - **Povoliť offline režim** — stiahne videá z kolekcie do lokálnych súborov. Nové položky pridané na serveri sa automaticky stiahnu.
 - **Upraviť obrázok** — zmení obrázok obalu pre kolekciu.
 - **Pridať do archívu** — zabalí celú kolekciu do jedného ZIP (Premium).
-- **Exportovať zoznam skladieb** — exportuje kolekciu do M3U, CSV alebo TXT.
-- **Vymazať z mediálnej knižnice** — odstráni kolekciu z knižnice, ale nevymaže zdrojové súbory.
+- **Exportovať zoznam** — exportuje kolekciu do M3U, CSV alebo TXT.
+- **Odstrániť z knižnice** — odstráni kolekciu z knižnice, ale nevymaže zdrojové súbory.
 
 ## Režim výberu
 
-Režim výberu môžete aktivovať pomocou tlačidla **Ďalšie akcie** v pravom hornom rohu. V tomto režime môžete vybrať viacero videí naraz a vykonávať hromadné akcie — pridať do playlistu, označiť ako obľúbené, vymazať z knižnice, stiahnuť a ďalšie.
+Režim výberu môžete aktivovať pomocou tlačidla **Viac akcií** v pravom hornom rohu. V tomto režime môžete vybrať viacero videí naraz a vykonávať hromadné akcie — pridať do playlistu, označiť ako obľúbené, vymazať z knižnice, stiahnuť a ďalšie.
 
 ## Nastavenia
 
-Klepnite na Ďalšie akcie → Nastavenia a nakonfigurujte predvoľby mediálnej knižnice — vrátane rýchlosti čítania metadát, online a offline synchronizačných priečinkov, štýlu prezentácie knižnice, kvality a vyhľadávania obalov albumov, správania pri duplikátoch v playlistoch, veľkosti zoznamu nedávnych a súčasnej úpravy obľúbených. Úplný prehľad nájdete v [sprievodcovi nastaveniami](/docs/guide/evervideo/evervideo-guide-settings/).
+Klepnite na Viac akcií → Nastavenia a nakonfigurujte predvoľby mediálnej knižnice — vrátane rýchlosti čítania metadát, online a offline synchronizačných priečinkov, štýlu prezentácie knižnice, kvality a vyhľadávania obalov albumov, správania pri duplikátoch v playlistoch, veľkosti zoznamu nedávnych a súčasnej úpravy obľúbených. Úplný prehľad nájdete v [sprievodcovi nastaveniami](/docs/guide/evervideo/evervideo-guide-settings/).
 
-## Vymazať mediálnu knižnicu
+## Odstrániť knižnicu
 
-V Nastavenia → Mediálna knižnica → Vymazať knižnicu môžete vymazať databázu mediálnej knižnice. Vaše video súbory v úložisku zostanú nedotknuté.
+V Nastavenia → Knižnica → Odstrániť knižnicu môžete vymazať databázu knižnice. Vaše video súbory v úložisku zostanú nedotknuté.

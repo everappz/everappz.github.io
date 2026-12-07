@@ -20,12 +20,12 @@ På denne skærm kan du forbinde forskellige kilder, der indeholder dine lydfile
 
 ## Hurtig adgang
 
-Øverst på Forbindelsesskærmen finder du en liste med **Hurtig adgang**. Enhver cloudmappe, du tilføjer til favoritter — selv en der er begravet flere niveauer dybt — vises her, så du kan hoppe til den uden at navigere gennem overordnede mapper hver gang.
+Øverst på fanen Filer finder du en liste med **Hurtig adgang**. Enhver cloudmappe, du tilføjer til favoritter — selv en der er begravet flere niveauer dybt — vises her, så du kan hoppe til den uden at navigere gennem overordnede mapper hver gang.
 
 ## Forbind til cloudlager
 
-- Åbn fanen 'Forbindelser'  
-- Vælg 'Forbind til cloudlager' fra menuen  
+- Åbn fanen 'Filer' (på iPad og Mac skal du bruge sektionen Forbindelser i sidebjælken)  
+- Vælg 'Opret forbindelse til en cloud-lagring' fra menuen  
 - Vælg en cloudlagringstjeneste fra listen  
 - Indtast dine legitimationsoplysninger, og tryk på 'Færdig.'
 
@@ -66,13 +66,13 @@ Du kan også forbinde din computer, personlige NAS eller andre netværksenheder 
 
 ## Forbind til computer ved hjælp af SMB
 
-- Tryk på "Forbind til cloudlager" → SMB.  
+- Tryk på "Opret forbindelse til en cloud-lagring" → SMB.  
 - Indtast computerens IP-adresse og delt mappenavn i URL-feltet ved hjælp af formatet smb://computer-ip-adresse/delt-mappenavn  
-- Vælg protokolversion: Auto, SMB1, SMB2  
+- Vælg protokolversion: Automatisk version, SMB1, SMB2  
 - Indtast login og adgangskode (hvis påkrævet)  
 - Tryk på "Færdig."
 
-Hvis din forbindelse lykkes, vil du se det tilsluttede lager i sektionen "Cloudlager".  
+Hvis din forbindelse lykkes, vil du se det tilsluttede lager i sektionen "Cloud-lagring".  
 En komplet vejledning til, hvordan du forbinder din Mac eller PC ved hjælp af SMB, er tilgængelig [her](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Forbind til NAS ved hjælp af WebDAV
@@ -86,7 +86,7 @@ En komplet vejledning til, hvordan du forbinder NAS ved hjælp af WebDAV-protoko
 Denne sektion viser alle enheder i dit lokale netværk, som du kan forbinde til via programmet.  
 For at etablere en forbindelse til en enhed skal du følge disse trin:
 
-- Åbn appen, og gå til sektionen "Tilgængelige enheder".  
+- Åbn appen, gå til fanen "Filer", og tryk på "Tilgængelige enheder" i sektionen "Lokalt netværk".  
 - Tryk på den enhed, du vil forbinde til, fra listen.  
 - Hvis nødvendigt, indtast dine loginoplysninger for at fuldføre forbindelsen.
 
@@ -98,8 +98,8 @@ Her er en trinvis vejledning til, hvordan du bruger Wi-Fi Drive.
 
 ## Aktivér Wi-Fi Drive
 
-- Åbn programmet, og gå til fanen "Forbindelser".  
-- Vælg "Forbind via Wi-Fi" for at få adgang til Wi-Fi Drive-hovedskærmen.  
+- Åbn programmet, og gå til fanen "Filer".  
+- Vælg "Opret forbindelse via Wi-Fi" i sektionen "Computer" (eller tryk på Wi-Fi-knappen øverst til venstre) for at få adgang til Wi-Fi Drive-hovedskærmen.  
 - Tryk på "Start Wi-Fi Drive" for at aktivere Wi-Fi Drive.
 
 ## Få adgang til Wi-Fi Drive på din computer
@@ -126,11 +126,11 @@ Detaljerede instruktioner til, hvordan du bruger iTunes File Sharing, er tilgæn
 
 ## Forbind et USB-flashkort
 
-Hvis du har et SD-kort eller USB-stik, kan du forbinde det ved hjælp af en Lightning- eller USB-C-kortlæser på iPhone/iPad, eller tilslutte det direkte til en Mac. Appen understøtter i øjeblikket Apple Certified kortlæsere. Vi har detaljerede instruktioner til, hvordan du forbinder et USB-flashkort til din iPhone eller iPad og administrerer filer på det, tilgængelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Tilsluttede drev vises i sektionen **Eksterne tilbehør** på Forbindelsesskærmen.
+Hvis du har et SD-kort eller USB-stik, kan du forbinde det ved hjælp af en Lightning- eller USB-C-kortlæser på iPhone/iPad, eller tilslutte det direkte til en Mac. Appen understøtter i øjeblikket Apple Certified kortlæsere. Vi har detaljerede instruktioner til, hvordan du forbinder et USB-flashkort til din iPhone eller iPad og administrerer filer på det, tilgængelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). For at åbne drevets indhold skal du bruge "Åbn filerne...", "Åbn mapperne..." eller "Forbind en mappe" i sektionen **Filer på denne iPhone/iPad/Mac** på fanen Filer.
 
 ## Filhåndtering
 
-Når du har forbundet en cloudlagringstjeneste, skal du trykke på dens ikon for at se alle tilgængelige filer og mapper. Du kan bruge den indbyggede filhåndtering til at arbejde med disse filer — download, omdøb, flyt og mere. Når du starter et download, vises filen i overførselskøen. For at se overførselskøen skal du gå til fanen "Lokale filer" og trykke på de roterende pile øverst til venstre. Alle downloadede filer og mapper er tilgængelige i sektionen "Lokale filer".
+Når du har forbundet en cloudlagringstjeneste, skal du trykke på dens ikon for at se alle tilgængelige filer og mapper. Du kan bruge den indbyggede filhåndtering til at arbejde med disse filer — download, omdøb, flyt og mere. Når du starter et download, vises filen i overførselskøen. For at se overførselskøen skal du gå til "Indstillinger" → "Filhåndtering" → "Filoverførselsopgaver" eller trykke på knappen "Filoverførsler", der vises i navigationsbjælken, mens overførsler kører. Alle downloadede filer og mapper er tilgængelige i sektionen "Filer i denne app" på fanen "Filer".
 
 ## Øverste værktøjslinje
 

@@ -64,7 +64,7 @@ Laraskan output audio anda dengan tepat:
 
 - EQ 10-jalur dengan kawalan visual
 - Profil tersuai dan pratetap
-- Kawalan gandaan praamplifier (0 hingga 2.0)
+- Kawalan gandaan prapenguat (0 hingga 2.0)
 
 ### Pengurus Fail Terbina Dalam
 
@@ -72,7 +72,7 @@ Urus seluruh koleksi audio anda terus dalam aplikasi:
 
 - Namakan semula, alih, padam, muat naik dan muat turun fail
 - Susun folder dalam mana-mana storan awan yang disambungkan
-- Kongsi fail dengan aplikasi lain menggunakan **Open In**
+- Kongsi fail dengan aplikasi lain menggunakan **Buka dalam**
 
 ### Editor Tag ID3
 

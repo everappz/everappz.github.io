@@ -114,7 +114,7 @@ Evermusic dispose également d'un gestionnaire de playlists pour que vous puissi
 
 ### Étape 6 : Importer via "Fichiers locaux" dans Evermusic
 
-Un autre cas est beaucoup plus simple. Ouvrez simplement l'onglet "Fichiers locaux", naviguez vers la section "Fichiers sur cet iPhone" et choisissez "Ouvrir des fichiers..." pour ouvrir la boîte de dialogue d'importation de fichiers. Vous pouvez sélectionner le fichier téléchargé dans cette boîte de dialogue et l'importer dans l'application. Si vous avez plusieurs fichiers téléchargés sur votre iPhone, sélectionnez simplement "Ouvrir un dossier..." et sélectionnez le dossier "Téléchargements". Dans ce cas, tous les fichiers du dossier "Téléchargements" seront importés dans l'application.
+Un autre cas est beaucoup plus simple. Ouvrez simplement l'onglet "Fichiers locaux", naviguez vers la section "Fichiers sur cet iPhone" et choisissez "Ouvrir les fichiers..." pour ouvrir la boîte de dialogue d'importation de fichiers. Vous pouvez sélectionner le fichier téléchargé dans cette boîte de dialogue et l'importer dans l'application. Si vous avez plusieurs fichiers téléchargés sur votre iPhone, sélectionnez simplement "Ouvrir un dossier..." et sélectionnez le dossier "Téléchargements". Dans ce cas, tous les fichiers du dossier "Téléchargements" seront importés dans l'application.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

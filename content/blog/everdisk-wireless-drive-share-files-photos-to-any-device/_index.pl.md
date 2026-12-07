@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**W skrócie:** [Everdisk](/products/everdisk) to nasza nowa aplikacja, która zamienia **iPhone'a lub iPada w dysk bezprzewodowy** oraz centrum łączące się także z pozostałymi urządzeniami. Dotknij **Start**, a Everdisk uruchamia **cztery serwery naraz**: **DLNA** dla telewizorów smart i odtwarzaczy multimedialnych, **HTTP** dla dowolnej przeglądarki internetowej, **WebDAV** dla Findera, Windowsa i Linuksa oraz **FTP** dla aplikacji do plików. Każde urządzenie łączy się tak, jak lubi. Udostępniaj swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, strumieniuj na telewizor bez kabli, podłączaj urządzenie jako dysk sieciowy albo przenoś pliki przez **kabel USB**, gdy nie ma Wi-Fi. Everdisk łączy się także z serwerami **DLNA, WebDAV, FTP i SFTP**, ma wbudowany **menedżer plików** z pakowaniem i rozpakowywaniem, a także potrafi **skanować dokumenty do PDF**, **oznaczać i podpisywać pliki PDF** oraz oferuje pełny **zestaw narzędzi PDF**. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wszystko zostaje w Twojej sieci lokalnej. Darmowe pobieranie, z opcjonalnym jednorazowym zakupem Premium Lifetime.
+**W skrócie:** [Everdisk](/products/everdisk) to nasza nowa aplikacja, która zamienia **iPhone'a lub iPada w dysk bezprzewodowy** oraz centrum łączące się także z pozostałymi urządzeniami. Dotknij **Uruchom**, a Everdisk uruchamia **cztery serwery naraz**: **DLNA** dla telewizorów smart i odtwarzaczy multimedialnych, **HTTP** dla dowolnej przeglądarki internetowej, **WebDAV** dla Findera, Windowsa i Linuksa oraz **FTP** dla aplikacji do plików. Każde urządzenie łączy się tak, jak lubi. Udostępniaj swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, strumieniuj na telewizor bez kabli, podłączaj urządzenie jako dysk sieciowy albo przenoś pliki przez **kabel USB**, gdy nie ma Wi-Fi. Everdisk łączy się także z serwerami **DLNA, WebDAV, FTP i SFTP**, ma wbudowany **menedżer plików** z pakowaniem i rozpakowywaniem, a także potrafi **skanować dokumenty do PDF**, **oznaczać i podpisywać pliki PDF** oraz oferuje pełny **zestaw narzędzi PDF**. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wszystko zostaje w Twojej sieci lokalnej. Darmowe pobieranie, z opcjonalnym jednorazowym zakupem Premium Lifetime.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 Z radością wprowadzamy nową aplikację: **[Everdisk](/products/everdisk)**.
 
-Everdisk zamienia **iPhone'a lub iPada w dysk bezprzewodowy** oraz centrum łączące się także z pozostałymi urządzeniami. Udostępniaj swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, przeglądaj i strumieniuj z innych serwerów oraz zarządzaj wszystkim prosto na swoim urządzeniu. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wystarczy dotknąć Start i gotowe.
+Everdisk zamienia **iPhone'a lub iPada w dysk bezprzewodowy** oraz centrum łączące się także z pozostałymi urządzeniami. Udostępniaj swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, przeglądaj i strumieniuj z innych serwerów oraz zarządzaj wszystkim prosto na swoim urządzeniu. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wystarczy dotknąć Uruchom i gotowe.
 
 Pomysł jest prosty. Telefon w Twojej kieszeni już przechowuje Twoje zdjęcia, filmy, muzykę i dokumenty. Dlaczego więc przeniesienie ich na telewizor, laptop albo inny telefon miałoby wymagać konta w chmurze, synchronizacji z iTunes albo kabla, którego nigdy nie możesz znaleźć? Everdisk rezygnuje z tego wszystkiego. Udostępnia to, co już jest na Twoim urządzeniu, przez sieć, w której już się znajdujesz.
 
@@ -37,13 +37,13 @@ Sercem Everdisk jest to, że uruchamia **cztery serwery jednocześnie**, więc k
 - **WebDAV** sprawia, że Twoje urządzenie pojawia się jako zwykły dysk sieciowy w Finderze na Macu, w Windowsie albo Linuksie, dzięki czemu możesz przeciągać pliki w obie strony.
 - **FTP** działa z aplikacjami do plików i zaawansowanymi użytkownikami, którzy lubią klasycznego klienta.
 
-Dotknij **Start** raz, a wszystkie cztery są aktywne. Telewizor smart, MacBook, Android znajomego w przeglądarce i aplikacja do plików mogą łączyć się z tym samym urządzeniem w tym samym czasie.
+Dotknij **Uruchom** raz, a wszystkie cztery są aktywne. Telewizor smart, MacBook, Android znajomego w przeglądarce i aplikacja do plików mogą łączyć się z tym samym urządzeniem w tym samym czasie.
 
 ## Oglądaj na telewizorze
 
 Strumieniuj zdjęcia, filmy i muzykę prosto na **telewizory smart i odtwarzacze multimedialne przez DLNA**. Twoja biblioteka pojawia się na telewizorze sama, z **miniaturami podglądu**, więc możesz cieszyć się nią na dużym ekranie bez kabli i bez dodatkowych aplikacji.
 
-Podłącz urządzenie i telewizor do tej samej sieci Wi-Fi, dotknij Start, a Twój telefon pojawi się na liście serwerów multimedialnych telewizora. Otwórz go, a Twoje zdjęcia i filmy będą prosto na dużym ekranie. Bezkablowy sposób na pokazanie albumu z wakacji albo odtworzenie filmu w salonie.
+Podłącz urządzenie i telewizor do tej samej sieci Wi-Fi, dotknij Uruchom, a Twój telefon pojawi się na liście serwerów multimedialnych telewizora. Otwórz go, a Twoje zdjęcia i filmy będą prosto na dużym ekranie. Bezkablowy sposób na pokazanie albumu z wakacji albo odtworzenie filmu w salonie.
 
 ## Otwórz w dowolnej przeglądarce
 
@@ -83,11 +83,11 @@ Otwórz plik PDF lub zdjęcie i oznacz je w kilku dotknięciach. **Dodawaj notat
 
 Oprócz tego Everdisk ma pełny zestaw **narzędzi PDF**:
 
-- **Kompresja** zmniejsza plik PDF, pokazując szacowany rozmiar przed zapisaniem.
+- **Kompresuj** zmniejsza plik PDF, pokazując szacowany rozmiar przed zapisaniem.
 - **Rozpoznawanie tekstu (OCR)** zamienia skan w przeszukiwalny PDF albo eksportuje tekst do pliku `.txt`.
 - **Hasło** ustawia, zmienia lub usuwa hasło potrzebne do otwarcia pliku PDF.
 - **Uprawnienia** pokazują, na co pozwala plik PDF (drukowanie, kopiowanie i inne).
-- **Edycja metadanych** zmienia lub czyści tytuł, autora, słowa kluczowe i inne informacje o dokumencie.
+- **Edytuj metadane** zmienia lub czyści tytuł, autora, słowa kluczowe i inne informacje o dokumencie.
 - **Spłaszczanie** wtapia adnotacje i wpisy formularza w stronę, tak że nie można ich już zmienić.
 
 ## Odtwarzaj w aplikacji
@@ -134,7 +134,7 @@ Jeśli aplikacja Ci się spodoba, zostaw ocenę w App Store. To naprawdę pomaga
 ## Najczęściej zadawane pytania
 
 {{% ls-details title="Czym jest Everdisk?" closed="true" %}}
-Everdisk to nowa aplikacja, która zamienia iPhone'a lub iPada w dysk bezprzewodowy oraz centrum łączące się także z pozostałymi urządzeniami. Możesz udostępniać swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, przeglądać i strumieniować z innych serwerów oraz zarządzać wszystkim prosto na swoim urządzeniu. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wystarczy dotknąć Start i gotowe. Aplikacja uruchamia cztery serwery jednocześnie: DLNA dla telewizorów smart i odtwarzaczy multimedialnych, HTTP dla dowolnej przeglądarki internetowej, WebDAV dla Findera, Windowsa i Linuksa oraz FTP dla aplikacji do plików i zaawansowanych użytkowników.
+Everdisk to nowa aplikacja, która zamienia iPhone'a lub iPada w dysk bezprzewodowy oraz centrum łączące się także z pozostałymi urządzeniami. Możesz udostępniać swoje pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci, przeglądać i strumieniować z innych serwerów oraz zarządzać wszystkim prosto na swoim urządzeniu. Bez kont, bez chmury i bez dodatkowej aplikacji po drugiej stronie. Wystarczy dotknąć Uruchom i gotowe. Aplikacja uruchamia cztery serwery jednocześnie: DLNA dla telewizorów smart i odtwarzaczy multimedialnych, HTTP dla dowolnej przeglądarki internetowej, WebDAV dla Findera, Windowsa i Linuksa oraz FTP dla aplikacji do plików i zaawansowanych użytkowników.
 {{% /ls-details %}}
 
 {{% ls-details title="Ile kosztuje Everdisk?" closed="true" %}}
@@ -146,7 +146,7 @@ Nie. O to właśnie chodzi. Drugie urządzenie łączy się za pomocą narzędzi
 {{% /ls-details %}}
 
 {{% ls-details title="Jak strumieniować zdjęcia i filmy na telewizor?" closed="true" %}}
-Podłącz telewizor lub odtwarzacz multimedialny i swoje urządzenie do tej samej sieci Wi-Fi, a następnie dotknij Start w Everdisk z udostępnionymi zdjęciami, filmami lub muzyką. Twoje urządzenie pojawi się samo na liście serwerów multimedialnych telewizora, z miniaturami podglądu. Otwórz je na telewizorze i ciesz się swoją biblioteką na dużym ekranie. Bez kabli i bez dodatkowych aplikacji.
+Podłącz telewizor lub odtwarzacz multimedialny i swoje urządzenie do tej samej sieci Wi-Fi, a następnie dotknij Uruchom w Everdisk z udostępnionymi zdjęciami, filmami lub muzyką. Twoje urządzenie pojawi się samo na liście serwerów multimedialnych telewizora, z miniaturami podglądu. Otwórz je na telewizorze i ciesz się swoją biblioteką na dużym ekranie. Bez kabli i bez dodatkowych aplikacji.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak połączyć Everdisk z Maca lub PC?" closed="true" %}}

@@ -12,7 +12,7 @@ Everdisk spelar upp dina media på enheten och delar hela ditt foto- och musikbi
 
 ## Dela hela ditt foto- och musikbibliotek
 
-På [Delning](/docs/guide/everdisk/everdisk-guide-sharing)-skärmen, under **Vad du vill dela**, kan du slå på **Tillåt åtkomst till hela fotobiblioteket** och **Tillåt åtkomst till hela musikbiblioteket**. När delningen väl startar blir varje album och spår tillgängligt över alla fem servrar - på en TV, i en webbläsare, på en nätverksdisk (WebDAV eller SMB) eller i en filapp. Du kan även handplocka bara vissa foton, videor eller spår med **Lägg till foton** och **Lägg till spår**.
+På [Delning](/docs/guide/everdisk/everdisk-guide-sharing)-skärmen, under **Vad du vill dela**, kan du slå på **Tillåt åtkomst till hela fotobiblioteket** och **Tillåt åtkomst till hela musikbiblioteket**. När delningen väl startar blir varje album och spår tillgängligt över alla fem servrar - på en TV, i en webbläsare, på en nätverksdisk (WebDAV eller SMB) eller i en filapp. Du kan även handplocka bara vissa foton, videor eller spår med **Lägg till foton** och **Lägg till låtar**.
 
 Skyddade (DRM) låtar och spår som lagras endast i molnet kan inte delas.
 
@@ -22,14 +22,14 @@ När du trycker på en ljudfil - från dina Dokument, en ansluten mapp, ditt mus
 
 - Raden visar omslag, titel och underrubrik samt kontrollerna **spela upp/pausa** och **nästa**.
 - Tryck eller svep uppåt på raden för att expandera till **helskärmsspelaren**; svep nedåt för att förminska den igen medan ljudet fortsätter spelas.
-- **Tryck och håll** på raden för att öppna **kön**, där du kan se alla spår, slå på **Blandning**, ställa in **Upprepning** (av, alla eller en) eller **Stoppa**.
+- **Tryck och håll** på raden och välj **Visa kö** för att se alla spår, slå på **Blanda** och ställa in **Upprepa** (av, alla eller en), eller välj **Stoppa kö** för att stoppa uppspelningen.
 - Uppspelningen visas även på **låsskärmen** och med mediaknapparna, och visar den verkliga titeln, artisten och albumet.
 
 Att trycka på en ljudfil i en mapp spelar upp hela mappens ljud som en kö.
 
 ## Titta på video i helskärm
 
-Tryck på en video för att spela upp den i **helskärm**. Everdisk använder systemets inbyggda videospelare, så du får standardkontrollerna, inklusive **AirPlay**, **Picture in Picture** och **uppspelningshastighet**. Video spelas upp från lokala filer, anslutna mappar och servrar du streamar från. Att starta en video stoppar allt ljud i minispelaren så att de två inte överlappar varandra.
+Tryck på en video för att spela upp den i **helskärm**. Everdisk använder systemets inbyggda videospelare, så du får standardkontrollerna, inklusive **AirPlay**, **Bild-i-bild** och **uppspelningshastighet**. Video spelas upp från lokala filer, anslutna mappar och servrar du streamar från. Att starta en video stoppar allt ljud i minispelaren så att de två inte överlappar varandra.
 
 ## Visa foton
 

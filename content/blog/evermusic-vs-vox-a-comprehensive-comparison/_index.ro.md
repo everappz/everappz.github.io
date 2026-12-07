@@ -1,7 +1,7 @@
 ---
 title: "Evermusic vs VOX: Care Player de Muzică Este Mai Bun?"
 date: 2020-03-04
-description: "Evermusic vs VOX comparate în 8 categorii: stocare cloud, cărți audio, editare etichete, transfer Wi-Fi și altele. Vezi care player de muzică iOS câștigă."
+description: "Evermusic vs VOX comparate în 8 categorii: stocare cloud, cărți audio, editare etichete, transfer Wi-Fi și altele. Vedeți care player de muzică iOS câștigă."
 keywords: ["Evermusic vs VOX", "alternativă VOX iOS", "cel mai bun player muzică iPhone", "comparație player muzică cloud", "player cărți audio iOS", "editor etichete ID3 iPhone", "aplicație muzică Wi-Fi drive", "player FLAC iPhone", "player muzică pentru stocare cloud", "alternativă VOX Cloud"]
 tags: ["comparație", "evermusic", "vox", "cloud", "cărți audio", "etichete", "streaming", "aplicații", "player muzică", "ios"]
 sidebar:
@@ -34,8 +34,8 @@ authors:
 | Accesibilitate (VoiceOver) | Da | Da | Egalitate |
 
 {{< cards >}}
-  {{< ls-card link="https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198" title="Descarcă Evermusic" icon="download" tag="Gratuit" >}}
-  {{< ls-card link="https://apps.apple.com/us/app/vox-mp3-flac-music-player/id916215494" title="Descarcă VOX" icon="download" tag="Gratuit" >}}
+  {{< ls-card link="https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198" title="Descărcați Evermusic" icon="download" tag="Gratuit" >}}
+  {{< ls-card link="https://apps.apple.com/us/app/vox-mp3-flac-music-player/id916215494" title="Descărcați VOX" icon="download" tag="Gratuit" >}}
 {{< /cards >}}
 
 ## Suport pentru Stocare Cloud

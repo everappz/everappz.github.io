@@ -25,8 +25,8 @@ Evermusic ja Flacbox ovat kaksi Everappzin edistynyttä musiikkisoitinta iPhonel
 | **Ristihäivytystoisto** | Kyllä, säädettävissä 1–30 sekuntia | Ei |
 | **Tilaääni** | Kyllä | Ei |
 | **Sävelkorkeus ja tempo** | Time-pitch-algoritmit (aikatason, spektraalinen, varispeed) | Riippumaton sävelkorkeus ja tempo BASS-moottorin kautta |
-| **Reaaliaikaiset ääniefektit** | Kaiku, Viive, Säröytys, Kompressori, Crossfeed, Äänenvoimakkuuden normalisointi | Kaiku (Freeverb), Multi-tap-viive, Chorus, Flanger, Phaser, Auto-Wah, Säröytys, Kompressori, Stereorotaatio, Crossfeed, Äänenvoimakkuuden normalisointi |
-| **DSP-ketju** | Ei mitään | 14 uudelleenjärjesteltävää suodatinta: Vahvistus, Alipäästö, Ylipäästö, Kaistanpäästö, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-saturaatio, Bit crusher, Tremolo, Viive, Rengasmodulaattori, Stereoleveys |
+| **Reaaliaikaiset ääniefektit** | Reverb, Delay, Distortion, Compressor, Crossfeed, Äänenvoimakkuuden normalisointi | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Äänenvoimakkuuden normalisointi |
+| **DSP-ketju** | Ei mitään | 14 uudelleenjärjesteltävää suodatinta: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Musiikkivisualisointi** | Kyllä | Kyllä |
 | **Äänenvoimakkuuden normalisointi (EBU R128)** | Kyllä | Kyllä |
 | **10-kaistainen taajuuskorjain + esiasetusten tuonti/vienti** | Kyllä | Kyllä |
@@ -67,13 +67,13 @@ Evermusic ja Flacbox ovat kaksi Everappzin edistynyttä musiikkisoitinta iPhonel
 
 Molemmat sovellukset käsittelevät efektejä reaaliajassa kaikessa mitä toistat, mukaan lukien pilvivirrat ja internetradio, ilman uudelleenkoodausta.
 
-**Evermusic** sisältää 6 efektiä, jotka on rakennettu Core Audion päälle: Kaiku, Viive, Säröytys, Kompressori, Crossfeed ja Äänenvoimakkuuden normalisointi.
+**Evermusic** sisältää 6 efektiä, jotka on rakennettu Core Audion päälle: Reverb, Delay, Distortion, Compressor, Crossfeed ja äänenvoimakkuuden normalisointi.
 
-**Flacbox** sisältää 11 efektiä, joista useimmat pyörivät sen BASS™-moottorilla syvällisellä efektikohtaisella parametrihallinnalla: Kaiku (Freeverb), Multi-tap-viive, Chorus, Flanger, Phaser, Auto-Wah, Säröytys, Kompressori, Stereorotaatio, Crossfeed ja Äänenvoimakkuuden normalisointi. Jos pidät äänesi muotoilusta, Flacboxissa on suurempi ja tehokkaampi efektiteline.
+**Flacbox** sisältää 11 efektiä, joista useimmat pyörivät sen BASS™-moottorilla syvällisellä efektikohtaisella parametrihallinnalla: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed ja äänenvoimakkuuden normalisointi. Jos pidät äänesi muotoilusta, Flacboxissa on suurempi ja tehokkaampi efektiteline.
 
 ## DSP-ketju
 
-**Flacbox** sisältää itse rakennettavan DSP-ketjun, jossa on 14 reaaliaikaista suodatinta, joita voit lisätä, poistaa ja järjestää uudelleen: Vahvistus, Alipäästö, Ylipäästö, Kaistanpäästö, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-saturaatio, Bit crusher, Tremolo, Viive, Rengasmodulaattori ja Stereoleveys. Käytä sitä huoneen korjaamiseen, karkean nauhoituksen taltuttamiseen tai täysin mukautetun sävyn suunnitteluun.
+**Flacbox** sisältää itse rakennettavan DSP-ketjun, jossa on 14 reaaliaikaista suodatinta, joita voit lisätä, poistaa ja järjestää uudelleen: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator ja Stereo width. Käytä sitä huoneen korjaamiseen, karkean nauhoituksen taltuttamiseen tai täysin mukautetun sävyn suunnitteluun.
 
 **Evermusic** ei sisällä DSP-ketjua. Tämä on vain Flacboxin, audiofiileihin keskittyvä ominaisuus.
 
@@ -150,7 +150,7 @@ Flacbox. Molemmat sovellukset toistavat FLACia, mutta Flacbox on korkearesoluuti
 {{% /ls-details %}}
 
 {{% ls-details title="Kummassa sovelluksessa on enemmän ääniefektejä ja DSP-ketju?" closed="true" %}}
-Flacbox. Evermusicissa on 6 efektiä (Kaiku, Viive, Säröytys, Kompressori, Crossfeed ja Äänenvoimakkuuden normalisointi). Flacboxissa on 11 efektiä (lisäten Chorus, Flanger, Phaser, Auto-Wah, Stereorotaatio ja Multi-tap-viive) sekä itse rakennettava 14 suodattimen DSP-ketju. DSP-ketju on yksinomaan Flacboxissa.
+Flacbox. Evermusicissa on 6 efektiä (Reverb, Delay, Distortion, Compressor, Crossfeed ja äänenvoimakkuuden normalisointi). Flacboxissa on 11 efektiä (lisäten Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation ja Multi-tap echo) sekä itse rakennettava 14 suodattimen DSP-ketju. DSP-ketju on yksinomaan Flacboxissa.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukevatko molemmat sovellukset samoja pilvipalveluja, mediapalvelimia ja CarPlayta?" closed="true" %}}

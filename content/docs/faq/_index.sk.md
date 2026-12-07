@@ -46,7 +46,7 @@ Ako riešenie môžete použiť protokol **WebDAV**, ktorý pCloud podporuje a s
 - **Používateľské meno:** Vaša e-mailová adresa pCloud  
 - **Heslo:** Heslo vášho účtu pCloud  
 
-Otvorte aplikáciu → Pripojenia → Pripojiť sa k cloudovému úložisku → Vyberte **WebDAV** → Zadajte svoje prihlasovacie údaje a URL servera.
+Otvorte aplikáciu → Pripojenia → Pripojiť cloudové úložisko → Vyberte **WebDAV** → Zadajte svoje prihlasovacie údaje a URL servera.
 
 Táto metóda vám umožní pripojiť sa k vášmu úložisku pCloud a pristupovať k súborom bez problémov na starších zariadeniach.
 {{% /ls-details %}}
@@ -82,7 +82,7 @@ Funkcie Premium by sa potom mali automaticky aktivovať na Mac.
 V súčasnosti neexistuje **automatická synchronizácia** zoznamov skladieb.<br><br>
 
 Môžete použiť jednu z nasledujúcich možností:<br>
-- **Zálohovanie a obnovenie** z nastavení aplikácie [Ako preniesť hudobnú knižnicu medzi zariadeniami v Evermusic: podrobný sprievodca](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+- **Zálohovať a obnoviť** z nastavení aplikácie [Ako preniesť hudobnú knižnicu medzi zariadeniami v Evermusic: podrobný sprievodca](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
 - **Export zoznamu skladieb do M3U**, potom import na iné zariadenie:<br>
   - [Ako exportovať zoznamy skladieb](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [Ako importovať zoznamy skladieb](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
@@ -96,7 +96,7 @@ Môžete použiť jednu z nasledujúcich možností:<br>
 - Všetky dáta — hudobné súbory, nastavenia, cloudové prihlásenia — zostávajú na vašom zariadení<br>
 - Prihlasovacie údaje sú bezpečne uložené v **iOS Keychain**<br>
 - Zbierame iba anonymné správy o zlyhaní a používaní<br>
-- Môžete sa odhlásiť v **Nastaveniach aplikácie → Analytika**<br><br>
+- Môžete sa odhlásiť v **Nastaveniach aplikácie → Analytika a zber údajov**<br><br>
 
 Ďalšie informácie:<br>
 - [Zásady ochrany osobných údajov](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Zdieľanie nákupov v aplikácii:<br>
 {{% ls-details title="Ako urýchliť metadáta a cloudovú synchronizáciu?" closed="true" %}}
 Na zlepšenie rýchlosti synchronizácie aktivujte úlohy na pozadí:<br><br>
 
-- **Nastavenia → Hudobná knižnica → Čítanie metadát → Čítanie metadát na pozadí**<br>
-- **Nastavenia → Hudobná knižnica → Synchronizácia online hudby → Synchronizácia na pozadí**<br><br>
+- **Nastavenia → Knižnica → Skenovanie metadát → Skenovanie na pozadí**<br>
+- **Nastavenia → Knižnica → Skenovanie cloudového úložiska → Skenovanie na pozadí**<br><br>
 
-Tiež na macOS zvýšte rýchlosť čítania metadát cez **Nastavenia → Hudobná knižnica**.<br>
+Tiež na macOS zvýšte rýchlosť čítania metadát cez **Nastavenia → Knižnica → Skenovanie metadát → Rýchlosť čítania metadát**.<br>
 Ak je prehrávač aktívny (prehráva sa zvuk), iOS nebude aplikáciu pozastavovať, čo umožní nepretržitú synchronizáciu.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Predplatné môžete zrušiť podľa oficiálnych pokynov Apple:<br>
 
 {{% ls-details title="Ako sa pripojiť a streamovať zvuk z WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Keď pridáte pripojenie v aplikácii cez **Pripojenia > Pripojiť sa k cloudovému úložisku > My Cloud Home**, je oficiálne navrhnuté na podporu zariadení **WD MyCloud Home**.<br>
+Keď pridáte pripojenie v aplikácii cez **Pripojenia > Pripojiť cloudové úložisko > My Cloud Home**, je oficiálne navrhnuté na podporu zariadení **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra používa obmedzený prístup pre aplikácie.<br><br>
 
 Ak ste sa však úspešne pripojili k **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** alebo inému modelu úložiska **WD MyCloud**, môžete ho stále používať s nasledujúcim riešením:<br><br>
 
-1. Otvorte **Pripojenia → Pripojiť sa k cloudovému úložisku → My Cloud Home**<br>
+1. Otvorte **Pripojenia → Pripojiť cloudové úložisko → My Cloud Home**<br>
 2. Vytvorte priečinok pomocou vstavaného správcu súborov<br>
 3. Nahrajte hudobné súbory do tohto priečinka<br>
 4. Tieto sa uložia do „sandboxu" dostupného iba pre aplikáciu<br>
@@ -176,28 +176,28 @@ Tu sú podporované schémy:<br><br>
 
 {{% ls-details title="Hudba prestane hrať, keď je aplikácia na pozadí — ako to opraviť?" closed="true" %}}
 Ak aplikácia zlyhá alebo sa zastaví na pozadí:<br>
-- Prejdite na **Nastavenia > Hudobná knižnica > Synchronizácia online hudby > Synchronizácia na pozadí → Zakázať**<br>
-- **Nastavenia > Hudobná knižnica > Čítanie metadát > Čítanie metadát na pozadí → Zakázať**<br>
+- Prejdite na **Nastavenia > Knižnica > Skenovanie cloudového úložiska > Skenovanie na pozadí → Zakázať**<br>
+- **Nastavenia > Knižnica > Skenovanie metadát > Skenovanie na pozadí → Zakázať**<br>
 - **Nastavenia > Správca súborov > Prenosy na pozadí → Zakázať**
 {{% /ls-details %}}
 
 {{% ls-details title="Bezšvíkové prehrávanie nefunguje — ako to opraviť?" closed="true" %}}
 Bezšvíkové prehrávanie závisí od verzie iOS a zvukového enginu.<br>
 Skúste prepnúť zvukový engine:<br>
-- Prejdite na **Nastavenia → Audio prehrávač → Všeobecné → Audio procesor**<br>
-- Vyberte **Core Audio** pre lepšiu podporu bezšvíkového prehrávania
+- Prejdite na **Nastavenia → Audio prehrávač → Všeobecné → Prehrávací modul**<br>
+- Vyberte **Zvukové efekty** — prehrávanie bez medzier funguje iba s týmto modulom
 {{% /ls-details %}}
 
 {{% ls-details title="Prečo aplikácia zobrazuje v zozname iba 100 položiek?" closed="true" %}}
 Aplikácia používa stránkovanie pre výkon.<br>
 Zakázanie stránkovania:<br>
-- Prejdite na **Nastavenia → Personalizácia → Limit načítania obsahu → Deaktivovaný**<br>
+- Prejdite na **Nastavenia → Personalizácia → Položiek na stránku → Všetky položky**<br>
 Teraz sa načítajú všetky položky naraz.
 {{% /ls-details %}}
 
 {{% ls-details title="Prečo sú v metadátach podivné znaky?" closed="true" %}}
 Skúste zapnúť normalizáciu metadát:<br>
-- **Nastavenia → Hudobná knižnica → Čítanie metadát → Normalizovať kódovanie metadát**
+- **Nastavenia → Knižnica → Skenovanie metadát → Normalizovať kódovanie metadát**
 {{% /ls-details %}}
 
 {{% ls-details title="Prečo aplikácia nemôže čítať názvy priečinkov so špeciálnymi znakmi?" closed="true" %}}
@@ -206,7 +206,7 @@ Ide o známy problém s **protokolom SMB2**.<br><br>
 Vyskúšajte nasledujúce riešenia:<br>
 - Aktivujte **SMB1** na serveri a v nastaveniach aplikácie<br>
 - Použite **systémový výber súborov**:<br>
-  - Prejdite na **Lokálne súbory > Súbory na tomto zariadení > Otvoriť súbory...**<br>
+  - Prejdite na **Miestne súbory > Súbory na tomto iPhone/iPade/Macu > Otvoriť súbory...**<br>
   - Vyberte priečinky/súbory pomocou natívneho menu Apple<br><br>
 
 Alternatívne sa pripojte pomocou **WebDAV** alebo **DLNA**, ak ich váš NAS podporuje.
@@ -219,7 +219,7 @@ Prejdite na [https://www.icloud.com](https://www.icloud.com) vo svojom prehliada
 – **Ako spravujem úložisko iCloud?**  <br>
 Máte dve možnosti:  <br>
 1. Použite [https://www.icloud.com](https://www.icloud.com) vo svojom prehliadači na organizovanie, nahrávanie alebo mazanie súborov.<br>  
-2. V aplikácii, po pripojení k iCloud cez **Pripojenia → Pripojiť sa k cloudovému úložisku → iCloud Drive**, použite vstavaný správcu súborov na nahrávanie, sťahovanie, premenovanie priečinkov alebo mazanie súborov priamo vo vašom úložisku iCloud — bez uloženia na zariadenie.<br>
+2. V aplikácii, po pripojení k iCloud cez **Pripojenia → Pripojiť cloudové úložisko → iCloud Drive**, použite vstavaný správcu súborov na nahrávanie, sťahovanie, premenovanie priečinkov alebo mazanie súborov priamo vo vašom úložisku iCloud — bez uloženia na zariadenie.<br>
 
 ⚠️ Pri mazaní súborov buďte opatrní. Aplikácia ich maže natrvalo (nepôjdu do koša a nedajú sa obnoviť).<br>
 
@@ -237,7 +237,7 @@ Máte niekoľko spoľahlivých možností na presunutie hudobnej knižnice z PC 
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Bezdrôtovo cez Wi-Fi Drive**  <br>
-   Aktivujte funkciu **WiFi Drive** v aplikácii a nahrajte hudbu prostredníctvom prehliadača v počítači.  
+   Aktivujte funkciu **Wi-Fi Drive** v aplikácii a nahrajte hudbu prostredníctvom prehliadača v počítači.  
    Podrobné pokyny tu:  
    [Ako preniesť hudobné súbory z počítača do iPhone bez iTunes pomocou WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

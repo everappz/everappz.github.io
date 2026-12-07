@@ -44,7 +44,7 @@ Slijedite ove korake za povezivanje vašeg WD My Cloud Home s Evermusic:
    Prelazite prstom kroz stranice uvoda/vodiča dok ne dođete do završnog zaslona postavljanja.
 
 4. **Povežite se s pohranom u oblaku**  
-   Otvorite **Povezivanja**, dodirnite **Poveži se s pohranom u oblaku**, dodirnite **WD My Cloud Home** s popisa dostupnih usluga pohrane u oblaku.
+   Otvorite **Veze**, dodirnite **Povezati pohranu u oblaku**, dodirnite **WD My Cloud Home** s popisa dostupnih usluga pohrane u oblaku.
 
 5. **Unesite svoje vjerodajnice**  
    Prijavite se koristeći vjerodajnice koje ste kreirali prilikom registracije vašeg WD My Cloud Home uređaja na [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Imat ćete punu kontrolu nad svojim datotekama, mogućnost uređivanja oznaka, p
 
 ## Kako reproducirati glazbu na iPhoneu s WD MyCloud EX2 Ultra, WD MyCloud Mirror ili bilo koje druge WD MyCloud pohrane
 
-Kada dodajete vezu u aplikaciji putem **Povezivanja > Poveži uslugu u oblaku > My Cloud Home**, dizajnirana je za službenu podršku WD MyCloud Home uređaja.
+Kada dodajete vezu u aplikaciji putem **Veze > Povezati pohranu u oblaku > My Cloud Home**, dizajnirana je za službenu podršku WD MyCloud Home uređaja.
 
 Međutim, ako ste uspjeli povezati svoj WD MyCloud EX2 Ultra, WD MyCloud Mirror ili bilo koju drugu WD MyCloud pohranu, evo zaobilaznog rješenja koje vam može pomoći u korištenju.
 
@@ -73,7 +73,7 @@ Molimo koristite upravitelj datoteka Evermusic za prijenos vaših pjesama u ovu 
 
 **Koraci:**
 
-1. **Povežite se s WD MyCloud pohranom:** Idite na *Povezivanja > Poveži uslugu u oblaku > My Cloud Home*.
+1. **Povežite se s WD MyCloud pohranom:** Idite na *Veze > Povezati pohranu u oblaku > My Cloud Home*.
 2. **Kreirajte mapu:** Na povezanoj usluzi u oblaku (vidljivo samo u aplikaciji).
 3. **Prenesite glazbene datoteke:** Prenesite lokalne audio datoteke s vašeg uređaja u ovu mapu.
 4. **Izbrišite lokalne datoteke:** Nakon prijenosa, izbrišite originale s vašeg uređaja ako je potrebno.

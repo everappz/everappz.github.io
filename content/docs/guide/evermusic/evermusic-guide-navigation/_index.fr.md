@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic offre une interface utilisateur intuitive qui ressemble étroitement à l'application Music native. Ce qui la distingue de nombreuses applications musicales populaires, c'est son gestionnaire de fichiers intégré, qui donne aux utilisateurs le pouvoir de modifier des fichiers audio et de les transférer vers et depuis le stockage cloud.
 
-La fonctionnalité d'Evermusic est judicieusement divisée en deux composants distincts : la Bibliothèque musicale, accessoirement accessible via les onglets « Bibliothèque musicale » et « Listes de lecture », et la section Fichiers, trouvée sous les onglets « Connexions » et « Fichiers locaux ».
+La fonctionnalité d'Evermusic est judicieusement divisée en deux composants distincts : la Bibliothèque musicale, accessoirement accessible via les onglets « Bibliothèque » et « Playlists », et la section Fichiers, trouvée sous les onglets « Connexions » et « Fichiers locaux ».
 
 ## Sections
 
@@ -30,7 +30,7 @@ Que vous utilisiez un iPhone, un iPad ou le mode compact sur un Mac, toutes les 
 
 **Connexions :** vous pouvez connecter sans effort des services de stockage cloud tels que Google Drive, MEGA, OneDrive et Dropbox, ainsi que votre ordinateur et votre NAS personnel sur cet écran.
 
-**Listes de lecture :** gérez toutes vos playlists ici, où vous pouvez créer, modifier, supprimer, changer l'ordre des chansons, activer le mode hors ligne et ajouter des chansons à la file d'attente du lecteur.
+**Playlists :** gérez toutes vos playlists ici, où vous pouvez créer, modifier, supprimer, changer l'ordre des chansons, activer le mode hors ligne et ajouter des chansons à la file d'attente du lecteur.
 
 **Bibliothèque :** cette section affiche nettement toutes les pistes disponibles, regroupées par Artiste, Genre et Album. Vous pouvez manuellement ou automatiquement ajouter des chansons à votre bibliothèque musicale, et elle inclut les pistes iPod et la musique téléchargée.
 
@@ -40,7 +40,7 @@ La section des fichiers locaux est divisée en deux catégories : Fichiers dans 
 
 **Paramètres :** modifiez les paramètres de l'application, y compris les options populaires comme la lecture crossfade, la synchronisation de la bibliothèque musicale, le cache du lecteur, le cache des pochettes d'album, l'interface utilisateur et la localisation.
 
-**Accès rapide :** accédez sans problème à vos pistes et fichiers favoris et récemment lus. Pour les utilisateurs Mac et iPad, une section dédiée est disponible, tandis que les utilisateurs iPhone peuvent les trouver commodément dans les sections « Fichiers locaux », « Connexions » et « Bibliothèque musicale » situées en haut de l'écran.
+**Accès rapide :** accédez sans problème à vos pistes et fichiers favoris et récemment lus. Pour les utilisateurs Mac et iPad, une section dédiée est disponible, tandis que les utilisateurs iPhone peuvent les trouver commodément dans les sections « Fichiers locaux », « Connexions » et « Bibliothèque » situées en haut de l'écran.
 
 ## Mini lecteur sur iPhone
 
@@ -73,8 +73,8 @@ Vous pouvez facilement révéler ou masquer cette barre d'outils avec un simple 
 
 - **Rechercher :** commencez une recherche dans le contexte actuel.
 - **Continuer la lecture :** Evermusic offre une fonctionnalité transparente de « Continuer la lecture », conçue pour restaurer sans effort l'état du lecteur audio pour le répertoire, album, artiste ou playlist actuel depuis la dernière position sauvegardée. Cette fonctionnalité est disponible si elle est activée dans les paramètres de l'application.
-- **Tout lire :** ajoutez facilement toutes les pistes de la page actuelle à la file d'attente du lecteur audio, en maintenant l'ordre de tri actuel.
-- **Lecture aléatoire :** ajoutez toutes les pistes de la page actuelle à la file d'attente du lecteur audio, en les mélangeant avant l'ajout pour une expérience d'écoute agréable.
+- **Lire tout :** ajoutez facilement toutes les pistes de la page actuelle à la file d'attente du lecteur audio, en maintenant l'ordre de tri actuel.
+- **Tout lire en aléatoire :** ajoutez toutes les pistes de la page actuelle à la file d'attente du lecteur audio, en les mélangeant avant l'ajout pour une expérience d'écoute agréable.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barre d'outils supérieure avec Rechercher, Tout lire et Lecture aléatoire" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ Notre application est entièrement accessible avec la technologie VoiceOver, gar
 ### Pour ajuster la position de la piste dans une playlist avec VoiceOver
 
 1. Ouvrez une playlist et appuyez sur le bouton « Plus ».
-2. Sélectionnez « Changer l'ordre des chansons ». La vue passera en mode d'édition.
+2. Sélectionnez « Modifier l'ordre des chansons ». La vue passera en mode d'édition.
 3. Appuyez sur l'icône de l'indicateur de réorganisation près du titre de la piste pour lui donner le focus.
 4. Double-appuyez rapidement sur l'icône de l'indicateur de réorganisation. Au deuxième tap, ne relâchez pas votre doigt — maintenez-le jusqu'à ce que vous entendiez un son indiquant que la cellule est prête à être déplacée.
 5. Maintenant, vous pouvez déplacer la cellule vers une nouvelle position.
@@ -183,11 +183,11 @@ Evermusic inclut une interface **Apple CarPlay** complète (iOS uniquement) opti
 L'interface CarPlay reflète les parties les plus utilisées de votre bibliothèque dans une mise en page qu'Apple a ajustée pour la voiture. Depuis le menu principal, vous pouvez parcourir :
 
 - **Bibliothèque** — Chansons, Albums, Artistes d'album, Artistes, Genres, Compositeurs, Récemment lus, Favoris.
-- **Listes de lecture** — chaque playlist que vous avez créée ou importée (y compris les playlists synchronisées hors ligne).
+- **Playlists** — chaque playlist que vous avez créée ou importée (y compris les playlists synchronisées hors ligne).
 - **Fichiers locaux** — dossiers dans le répertoire Documents de l'application et vos Dossiers hors ligne.
 - **Connexions** — vos comptes cloud connectés pour que vous puissiez choisir une chanson directement depuis Google Drive, Dropbox, iCloud Drive, MEGA, Synology ou toute autre source en stationnement.
 
-Chaque piste est lue via le moteur audio complet d'Evermusic — y compris l'**égaliseur 10 bandes**, le **crossfade**, la **lecture sans coupure**, l'**audio spatial** et le **contrôle de la vitesse de lecture** — pour que la musique que vous entendez dans la voiture soit la même que sur votre téléphone, sans configuration supplémentaire.
+Chaque piste est lue via le moteur audio complet d'Evermusic — y compris l'**égaliseur 10 bandes**, le **crossfade**, la **lecture sans blanc**, l'**audio spatial** et le **contrôle de la vitesse de lecture** — pour que la musique que vous entendez dans la voiture soit la même que sur votre téléphone, sans configuration supplémentaire.
 
 ### Modèle En lecture
 
@@ -198,10 +198,10 @@ Le modèle standard **En lecture** de CarPlay vous donne les commandes adaptées
 CarPlay est conçu pour maintenir votre attention sur la route — et Evermusic suit les mêmes principes. Utilisez ces habitudes pour rester en sécurité :
 
 - **Préparez des playlists à la maison.** Parcourir des dizaines d'albums sur la route est distrayant. Faites quelques playlists de « conduite » à l'avance et activez le **mode hors ligne** sur chacune pour qu'elles jouent même sans signal cellulaire dans les tunnels et les zones rurales.
-- **Activez « Mettre en pause lors de la connexion »** dans **Paramètres → CarPlay → Mettre en pause lors de la connexion**. Cela arrête Evermusic dès que CarPlay se connecte pour éviter une explosion de volume soudaine venant des niveaux des écouteurs.
+- **Laissez « Reprendre lors de la connexion d’un appareil » désactivé** dans **Paramètres → Lecteur audio → Général** (il est désactivé par défaut). Evermusic ne reprend alors pas automatiquement la lecture dès que CarPlay se connecte, ce qui vous évite une explosion de volume soudaine venant des niveaux des écouteurs.
 - **Utilisez la commande vocale.** Appuyez sur le bouton **commande vocale** de votre volant ou dites *« Hey Siri, lance ma playlist Conduite dans Evermusic »* — la prise en charge des intentions Siri signifie que vous pouvez démarrer la lecture, passer des pistes et ajuster le volume sans toucher l'écran.
 - **Épinglez un widget En lecture au tableau de bord CarPlay** (voir la section ci-dessus) pour ne pas avoir à ouvrir l'application complète pour mettre en pause ou passer — la plupart des actions sont à un tap depuis le tableau de bord.
-- **Réduisez la vitesse du lecteur de métadonnées**. Si vous êtes sur des données cellulaires avec une grande bibliothèque, définissez **Paramètres → Bibliothèque musicale → Lecture des métadonnées** sur **Chanson actuelle** pour que l'application ne fasse pas des milliers de requêtes cloud en arrière-plan pendant que vous conduisez.
+- **Réduisez la vitesse du lecteur de métadonnées**. Si vous êtes sur des données cellulaires avec une grande bibliothèque, définissez **Paramètres → Bibliothèque → Analyse des métadonnées → Mode de lecture** sur **Chanson actuelle** pour que l'application ne fasse pas des milliers de requêtes cloud en arrière-plan pendant que vous conduisez.
 - **Désactivez les images dans CarPlay** lorsque votre bibliothèque est énorme. **Paramètres → CarPlay → Afficher les images → Désactivé** garde les listes réactives sur les autoradios plus lents et réduit l'encombrement visuel.
 - **Ne lisez pas le widget Paroles pendant la conduite.** C'est sans danger à un feu rouge ou avec un passager, mais sinon gardez votre attention sur la route et écoutez plutôt.
 

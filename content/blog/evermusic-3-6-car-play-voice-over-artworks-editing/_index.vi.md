@@ -35,7 +35,7 @@ Evermusic giờ đây hoạt động với Apple CarPlay. Truy cập danh sách 
 Evermusic 3.6 bao gồm hỗ trợ VoiceOver hoàn chỉnh cho người dùng khiếm thị:
 
 - Tất cả các phần tử giao diện đều có nhãn mô tả và gợi ý tiếp cận
-- Chế độ **Simple User Interface** trong **Settings > Accessibility** loại bỏ sự lộn xộn trực quan
+- **Chế độ văn bản** trong **Cài đặt > Trợ năng** loại bỏ sự lộn xộn trực quan
 - Điều hướng mượt mà trong toàn bộ ứng dụng
 
 Điều này khiến Evermusic trở thành một trong số ít trình phát nhạc bên thứ ba có hỗ trợ VoiceOver kỹ lưỡng trên iOS.
@@ -44,7 +44,7 @@ Evermusic 3.6 bao gồm hỗ trợ VoiceOver hoàn chỉnh cho người dùng kh
 
 Phát âm thanh Evermusic đồng thời với các ứng dụng khác.
 
-- Bật trong **Settings > Audio Player > General > Audio Output Mode**
+- Bật trong **Cài đặt > Trình phát âm thanh > Chung > Chế độ đầu ra âm thanh**
 - Hữu ích khi trộn nhạc với âm thanh trò chơi, điều hướng hoặc ứng dụng DJ
 
 ## Tự động tiếp tục phát
@@ -54,7 +54,7 @@ Evermusic tự động lưu vị trí nghe của bạn. Khi bạn mở lại ứ
 - **Hàng đợi**, **bài hát hiện tại** và **vị trí phát** của bạn được khôi phục
 - Lý tưởng cho sách nói và podcast
 
-Bật tại: **Settings > Audio Player > General > Save Audio Player State**
+Bật tại: **Cài đặt > Trình phát âm thanh > Chung > Lưu hàng đợi phát lại** để khôi phục hàng đợi và bài hát hiện tại, và **Lưu vị trí phát lại** để ghi nhớ vị trí phát trong từng tệp
 
 ## Chỉnh sửa ảnh bìa và thẻ
 
@@ -91,5 +91,5 @@ Có. Evermusic bao gồm trình chỉnh sửa thẻ tích hợp hoạt động v
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic có nhớ nơi tôi dừng nghe không?" closed="true" %}}
-Có. Khi bật "Save Audio Player State", Evermusic khôi phục hàng đợi, bài hát hiện tại và vị trí phát chính xác khi bạn mở lại ứng dụng.
+Có. Khi bật "Lưu hàng đợi phát lại", Evermusic khôi phục hàng đợi và bài hát hiện tại khi bạn mở lại ứng dụng. Hãy bật thêm "Lưu vị trí phát lại" để tiếp tục mỗi tệp từ đúng vị trí bạn đã dừng.
 {{% /ls-details %}}

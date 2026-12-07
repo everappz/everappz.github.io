@@ -182,7 +182,7 @@ Evertag je editor hudebních tagů pro iPhone a Mac vyvinutý společností Ever
 {{% ls-details title="Co je Evertag?" closed="true" %}}
 Evertag je výkonný editor hudebních metadat a správce obalů alb navržený pro iOS a macOS. Poskytuje vám nástroje k organizaci vaší hudební sbírky jako profesionál, ať už jsou vaše soubory uloženy lokálně nebo v cloudu. S čistým rozhraním a pokročilými funkcemi úprav Evertag usnadňuje opravu chybějících tagů, přidání vysoce kvalitních obalů a zajištění toho, aby vaše hudební knihovna vypadala skvěle a zůstala konzistentní.<br><br>
 
-Aplikace podporuje širokou škálu populárních audio formátů, včetně MP3, FLAC, WAV, M4A, WMA, OGG a mnoha dalších. Umožňuje upravovat běžné tagy jako název, interpret, album, žánr, rok, číslo stopy, a také rozšířená pole jako BPM, číslo disku, texty, MusicBrainz ID a další. Můžete pracovat s jedním souborem najednou nebo přepnout do hromadného režimu pro úpravu více stop současně — ideální pro organizaci celých alb nebo playlistů.<br><br>
+Aplikace podporuje širokou škálu populárních audio formátů, včetně MP3, FLAC, WAV, M4A, WMA, OGG a mnoha dalších. Umožňuje upravovat běžné tagy jako název, umělec, album, žánr, rok, číslo stopy, a také rozšířená pole jako BPM, číslo disku, texty písní, MusicBrainz ID a další. Můžete pracovat s jedním souborem najednou nebo přepnout do režimu dávkového zpracování pro úpravu více stop současně — ideální pro organizaci celých alb nebo playlistů.<br><br>
 
 Jednou z výjimečných funkcí Evertag je schopnost načíst chybějící obaly alb přímo z internetu nebo vám umožnit přidat vlastní ručně. Můžete také použít editor textů k přidání nesynchronizovaných textů k vašim skladbám, čímž vylepšíte přehrávání v kompatibilních přehrávačích. Aplikace podporuje úpravy na místě, takže můžete upravovat audio tagy bez nutnosti kopírovat nebo přesouvat soubory.<br><br>
 
@@ -204,7 +204,7 @@ Tato verze je skvělá pro uživatele, kteří chtějí vyzkoušet základní fu
 **Evertag Premium (měsíčně, ročně nebo doživotně)**  <br>
 Upgrade na Premium odstraní reklamy a odemkne plný potenciál Evertag. Získáte neomezený přístup ke všem funkcím: úprava 120+ tagů, hromadná úprava více souborů, oprava kódování a správa neomezených oblíbených. Můžete připojit neomezené cloudové úložiště, provádět neomezené automatické vyhledávání tagů a vyhledávat neomezené obaly alb.<br><br>
 
-Uživatelé Premium také získají přístup k plnému nastavení personalizace, včetně možnosti změnit ikonu aplikace a téma. Tento plán je ideální pro sběratele hudby, DJ nebo kohokoli, kdo spravuje velké hudební knihovny napříč různými zařízeními a cloudovými platformami.<br><br>
+Uživatelé Premium také získají přístup k plnému nastavení personalizace, včetně možnosti změnit téma. Tento plán je ideální pro sběratele hudby, DJ nebo kohokoli, kdo spravuje velké hudební knihovny napříč různými zařízeními a cloudovými platformami.<br><br>
 
 **Cenové možnosti**  <br>
 • Premium měsíčně — $1.99/měsíc  <br>
@@ -219,7 +219,7 @@ Každá prémiová možnost zahrnuje stejnou sadu funkcí, takže si můžete vy
 Evertag používá pouze oficiální SDK a zabezpečená připojení pro interakci s připojenými cloudovými službami. Vaše přihlašovací jméno a heslo nejsou dostupné pro aplikaci. Všechny požadavky z aplikace na cloudovou službu jsou šifrovány.<br>
 Když zadáte přihlašovací jméno a heslo, aplikace vám zobrazí oficiální autorizační stránku poskytovanou poskytovatelem cloudové služby a celý autorizační proces probíhá mimo aplikaci. Poskytovatel cloudové služby odešle auth-token do aplikace po úspěšné autorizaci a tento token se používá k provádění API volání.<br><br>
 
-Auth-token je digitální klíč, který umožňuje aplikacím třetích stran interagovat s cloudovým úložištěm. Auth-token je uložen na vašem zařízení v zabezpečeném systémovém úložišti nazývaném Keychain. Můžete stáhnout své soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři „Documents" aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
+Auth-token je digitální klíč, který umožňuje aplikacím třetích stran interagovat s cloudovým úložištěm. Auth-token je uložen na vašem zařízení v zabezpečeném systémovém úložišti nazývaném Keychain. Můžete stáhnout své soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři „Dokumenty" aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
 Aplikace nesdílí žádné informace z připojeného cloudového účtu. Přístup ke svému cloudovému účtu můžete kdykoli odvolat otevřením stránky nastavení účtu ve webovém prohlížeči.<br><br>
 
 Pro odmítnutí auth-tokenu se přihlaste ke svému účtu ve webovém prohlížeči a přejděte na stránku nastavení. Tam najdete všechny aplikace třetích stran připojené k vašemu cloudovému účtu a můžete odebrat kteroukoli z nich, pokud ji již nechcete používat.<br><br>
@@ -229,7 +229,7 @@ Můžete také odpojit připojené cloudové účty v aplikaci a auth-token bude
 {{% /ls-details %}}
 
 {{% ls-details title="Jak upravit metadata souborů v lokálně stažené hudbě na iPhone?" closed="true" %}}
-Po instalaci aplikace otevřete obrazovku „Místní soubory" a přejděte dolů do sekce „Soubory na tomto iPhone".<br>
+Po instalaci aplikace otevřete kartu „Soubory" a přejděte dolů do sekce „Soubory na tomto iPhone".<br>
 Odtud vyberte „Otevřít soubory..." pokud potřebujete vybrat několik audio souborů, nebo „Otevřít složku..." pokud chcete vybrat hudební složku.<br>
 Aplikace prohledá obsah složky a všechny nalezené audio soubory budou vybrány.<br>
 Přejděte do své hudební složky, klepněte na „Otevřít" pro potvrzení výběru a soubory budou přidány do editoru tagů.<br>
@@ -263,7 +263,7 @@ Podrobnější návod je k dispozici zde:<br>
 {{% ls-details title="Jak přenesu hudbu do Evertag z počítače?" closed="true" %}}
 Můžete připojit svůj počítač nebo osobní NAS pomocí SMB, WebDAV. Alternativně použijte sdílení souborů iTunes pro přenos hudby.<br><br>
 
-Pro připojení počítače pomocí protokolu **SMB** klepněte na „Připojit ke cloudovému úložišti" → SMB.<br>
+Pro připojení počítače pomocí protokolu **SMB** klepněte na „Připojit cloudové úložiště" → SMB.<br>
 Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky,<br>
 zadejte přihlašovací jméno a heslo a klepněte na „Hotovo".<br>
 Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci „Cloudové úložiště".<br><br>
@@ -279,7 +279,7 @@ URL by měla být ve formátu http://název-serveru nebo https://název-serveru,
 
 **Wi-Fi Drive** je populární technologie, která vám umožňuje bezdrátově přenášet soubory z počítače do iOS zařízení pomocí desktopového prohlížeče.<br>
 Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti.<br>
-Otevřete „Připojení" → „Počítač" → „Připojit přes Wi-Fi" a povolte server.<br>
+Otevřete „Soubory" → „Počítač" → „Připojit pomocí Wi-Fi" a povolte server.<br>
 Poté otevřete desktopový prohlížeč a zadejte URL z aplikace.<br>
 Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a objeví se na zařízení.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Jak stáhnout soubory?" closed="true" %}}
 Než budete moci stahovat audio soubory a upravovat audio tagy, musíte připojit cloudovou úložnou službu.<br>
-Otevřete obrazovku „Připojení" a přidejte svého poskytovatele cloudového úložiště.<br>
+Otevřete kartu „Soubory" a přidejte svého poskytovatele cloudového úložiště.<br>
 Po přidání můžete začít stahovat soubory do aplikace.<br><br>
 
 Pro stažení souborů z cloudu:<br>
@@ -348,7 +348,7 @@ Tyto možnosti najdete a upravíte v nastavení Evertag v sekci předvoleb aktua
 
 
 {{% ls-details title="Jak přidat nový účet?" closed="true" %}}
-Pro připojení cloudové služby otevřete kartu „Připojení" → vyberte položku nabídky „Připojit ke cloudovému úložišti" → vyberte cloudovou úložnou službu ze seznamu → zadejte své přihlašovací údaje a klepněte na „Hotovo".<br><br>
+Pro připojení cloudové služby otevřete kartu „Soubory" → vyberte položku nabídky „Připojit cloudové úložiště" → vyberte cloudovou úložnou službu ze seznamu → zadejte své přihlašovací údaje a klepněte na „Hotovo".<br><br>
 
 Pokud narazíte na problémy, ujistěte se, že vaše internetové připojení je aktivní a zkontrolujte své přihlašovací jméno a heslo.<br><br>
 
@@ -363,7 +363,7 @@ Pokud potřebujete upravit několik souborů umístěných ve vašem cloudovém 
 Po aktivaci se u každého souboru zobrazí zaškrtávací políčka. Poté můžete provádět akce s jednotlivými soubory nebo vybrat více souborů pro hromadné akce.<br><br>
 
 Dostupné akce pro vybrané soubory:<br>
-• <strong>Stáhnout</strong> – Stáhněte soubor nebo složku z cloudového úložiště do sekce „Místní soubory".<br>
+• <strong>Stáhnout</strong> – Stáhněte soubor nebo složku z cloudového úložiště do sekce „Soubory v této aplikaci".<br>
 • <strong>Přesunout</strong> – Přesuňte soubor nebo složku do jiné složky v cloudovém úložišti.<br>
 • <strong>Přejmenovat</strong> – Přejmenujte soubor nebo složku ve vzdáleném úložišti.<br>
 • <strong>Smazat</strong> – Trvale smažte soubor nebo složku z cloudového úložiště.<br>
@@ -375,11 +375,11 @@ Pokud není dostatek místa pro zobrazení všech možností, zobrazí se tlač�
 
 
 {{% ls-details title="Jak upravit několik souborů jako jeden soubor?" closed="true" %}}
-S „hromadným režimem" můžete upravit více souborů najednou a rychle a efektivně aplikovat sdílené změny metadat.<br><br>
+S „režimem dávkového zpracování" můžete upravit více souborů najednou a rychle a efektivně aplikovat sdílené změny metadat.<br><br>
 
-Pro aktivaci hromadného režimu:<br>
+Pro aktivaci režimu dávkového zpracování:<br>
 • Přejděte na konec obrazovky.<br>
-• Klepněte na tlačítko „Upravit několik souborů současně".<br><br>
+• Klepněte na tlačítko „Upravit soubory současně".<br><br>
 
 Tento režim je zvláště užitečný, když potřebujete aplikovat stejný název alba, interpreta, žánr nebo jiná pole metadat na více audio souborů.
 {{% /ls-details %}}

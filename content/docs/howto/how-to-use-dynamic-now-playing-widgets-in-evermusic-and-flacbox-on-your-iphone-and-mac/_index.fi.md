@@ -61,7 +61,7 @@ Joka kerta kun napautat **Äänikirjanmerkki**-painiketta, nykyiselle kappaleell
 
 Saumattoman toiston jatkamisen ottaminen käyttöön:
 
-1. Siirry sovelluksessa kohtaan **Asetukset > Äänisoitin > Yleinen** ja ota käyttöön **Tallenna äänisoittimen tila**.  
+1. Siirry sovelluksessa kohtaan **Asetukset > Äänisoitin > Yleinen** ja ota käyttöön **Tallenna toistojono**. Jos haluat myös jatkaa jokaista tiedostoa täsmälleen siitä kohdasta, johon jäit, ota käyttöön **Tallenna toistopaikka**.  
 2. Kun tämä asetus on käytössä ja sovellus suljetaan tai poistetaan muistista, widget näyttää aktiivisen toistopainikkeen. Sen napauttaminen avaa sovelluksen uudelleen taustalla ja jatkaa toistoa viimeksi tallennetusta kohdasta.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Valitse Pieni perustoistolle/tauolle ja suosikeille. Valitse Keskikokoinen, jos 
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää widgetiä äänikirjan jatkamiseen?" closed="true" %}}
-Kyllä. Ota käyttöön "Tallenna äänisoittimen tila" Asetuksissa, ja widget jatkaa toistoa viimeisestä kohdastasi, vaikka sovellus olisi suljettu.
+Kyllä. Ota käyttöön "Tallenna toistojono" ja "Tallenna toistopaikka" kohdassa Asetukset > Äänisoitin > Yleinen, ja widget jatkaa toistoa viimeisestä kohdastasi, vaikka sovellus olisi suljettu.
 {{% /ls-details %}}
 
 {{% ls-details title="Ovatko widgetit saatavilla iPadilla?" closed="true" %}}

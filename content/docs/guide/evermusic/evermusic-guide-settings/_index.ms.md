@@ -50,10 +50,6 @@ Anda juga boleh mengetik **Pulihkan Pembelian** dalam tetapan aplikasi. Selepas 
 
 Untuk memulihkan pembelian anda pada peranti baru, gunakan **Pembelian → Pulihkan Pembelian**. Anda akan melihat senarai pembelian anda. Jika ada yang hilang, sahkan bahawa peranti disambungkan ke akaun iTunes yang sama yang digunakan untuk membuat pembelian dan iCloud diaktifkan.
 
-### Cuba Premium Secara Percuma
-
-Anda boleh menaik taraf ke versi Premium secara percuma untuk masa terhad menggunakan menu ini. Tonton iklan pendek atau kongsi aplikasi dengan rakan-rakan untuk membuka kunci Premium sementara.
-
 ### Pembelian
 
 Pulihkan pembelian terdahulu dari menu ini. Jika anda menghadapi ralat pengaktifan, cuba aktifkan pilihan **Pulihkan Pembelian semasa Melancarkan Aplikasi**.
@@ -78,28 +74,28 @@ Sub-bahagian ini mengandungi tetapan barisan main balik umum, output audio, dan 
 
 Menentukan tingkah laku pemain audio apabila trek selesai main balik:
 
-- **Ulang Semua** – mengulang semua trek dalam barisan pemain anda.
-- **Ulang Satu** – mengulangi hanya trek semasa.
-- **Ulang Berhenti** – menjeda main balik apabila trek semasa berakhir.
-- **Tiada Ulang** – membiarkan barisan anda dimainkan tanpa berulang.
+- **Ulang: Semua** – mengulang semua trek dalam barisan pemain anda.
+- **Ulang: Satu** – mengulangi hanya trek semasa.
+- **Ulang: Henti** – menjeda main balik apabila trek semasa berakhir.
+- **Ulang: Dinyahaktifkan** – membiarkan barisan anda dimainkan tanpa berulang.
 
 #### Mod Kocok
 
-Memainkan trek dalam urutan rawak. Ini sebenarnya mengocok barisan dan memainkan trek satu demi satu dalam urutan baru. Nilai yang tersedia: **Kocok dimatikan** dan **Kocok dihidupkan**.
+Memainkan trek dalam urutan rawak. Ini sebenarnya mengocok barisan dan memainkan trek satu demi satu dalam urutan baru. Nilai yang tersedia: **Rawak: Dinyahaktifkan** dan **Rawak: Diaktifkan**.
 
-#### Pemproses Audio
+#### Enjin main balik
 
-Nilai yang mungkin: **AVFoundation** dan **CoreAudio**. Secara lalai, AVFoundation digunakan. Disebabkan masalah yang diketahui dengan AVFoundation pada iOS 17.0–17.6, main balik crossfade dan penyama audio tidak boleh digunakan pada masa yang sama. Untuk menikmati kedua-dua crossfade dan penyama pada versi iOS tersebut, tukar ke pemproses audio CoreAudio.
+Nilai yang mungkin: **Piawai** (AVFoundation) dan **Kesan Bunyi** (CoreAudio). Secara lalai, enjin Piawai digunakan. Main balik silang pudar, audio spatial dan algoritma pic audio hanya berfungsi dengan Piawai. Main balik tanpa sela, kesan audio, pembetulan pic serta kadar sampel dan bilangan saluran output audio hanya berfungsi dengan Kesan Bunyi. Apabila anda menghidupkan crossfade atau main balik tanpa sela, aplikasi bertukar ke enjin yang menyokongnya. Penyama audio berfungsi dengan kedua-dua enjin, tetapi pada iPhone dan iPad dengan iOS 17.0–17.6 ia tidak boleh digunakan bersama crossfade kerana masalah iOS yang diketahui: menghidupkan satu akan mematikan yang lain.
 
-Jika anda mengalami masalah dengan main balik tanpa jurang menggunakan AVFoundation, cuba CoreAudio juga. Satu-satunya batasan CoreAudio adalah penstriman internet beberapa stesen radio dan format audio tertentu, kerana ia tidak menyokong setiap format audio sistem (seperti M4A dan beberapa lainnya).
+Satu-satunya batasan Kesan Bunyi adalah penstriman internet beberapa stesen radio dan format audio tertentu, kerana ia tidak menyokong setiap format audio sistem (seperti M4A dan beberapa lainnya).
 
 #### Kadar Sampel Output Audio
 
-Tetapkan kadar sampel output audio dari 8 KHz hingga 384 KHz. Pilihan ini hanya tersedia apabila pemproses CoreAudio dipilih.
+Tetapkan kadar sampel output audio dari 8 KHz hingga 384 KHz. Pilihan ini hanya tersedia apabila enjin main balik Kesan Bunyi dipilih.
 
 #### Bilangan Saluran Output Audio
 
-Tetapkan bilangan saluran output audio — **MONO** atau **STEREO**. Pilihan ini hanya tersedia apabila pemproses CoreAudio dipilih.
+Tetapkan bilangan saluran output audio — **MONO** atau **STEREO**. Pilihan ini hanya tersedia apabila enjin main balik Kesan Bunyi dipilih.
 
 #### Algoritma Pic Audio
 
@@ -107,7 +103,7 @@ Pilih algoritma yang digunakan untuk pembetulan pic. Nilai yang tersedia adalah 
 
 #### Audio Spatial
 
-Audio spatial menggunakan kaedah psikoacoustik untuk mencipta pengalaman audio yang lebih imersif pada fon kepala yang disokong dan susunan pembesar suara. Nilai yang mungkin: **Dimatikan**, **Mono dan Stereo**, **Berbilang saluran**, **Mono Stereo Berbilang saluran**.
+Audio spatial menggunakan kaedah psikoacoustik untuk mencipta pengalaman audio yang lebih imersif pada fon kepala yang disokong dan susunan pembesar suara. Nilai yang mungkin: **Dinyahaktifkan**, **Mono dan Stereo**, **Berbilang saluran**, **Mono, stereo dan multisaluran**.
 
 #### Mod Output Audio
 
@@ -117,9 +113,9 @@ Tersedia pada iOS sahaja. Membolehkan anda mengaktifkan mod campuran supaya audi
 
 Memastikan aplikasi menyimpan dan memulihkan kedudukan main balik untuk lagu dalam pustaka muzik anda.
 
-#### Simpan Keadaan Pemain Audio
+#### Simpan baris gilir main balik
 
-Menyimpan keadaan pemain audio sebelum menutup aplikasi, memudahkan untuk meneruskan dari tempat anda berhenti.
+Menyimpan baris gilir main balik sebelum menutup aplikasi, memudahkan untuk meneruskan dari tempat anda berhenti.
 
 Setelah kedua-dua ciri ini diaktifkan, buka sebarang folder, album, artis, atau genre. Anda akan melihat tindakan **Teruskan Main Balik** di bahagian atas skrin, bersama dengan lagu terakhir yang disimpan dan kedudukan main balik. Ketik **Teruskan Main Balik** untuk memulihkan. Untuk meneruskan main balik untuk fail individu, cukup ketik fail tersebut.
 
@@ -139,9 +135,9 @@ Pilih gaya tatal untuk kulit album pada skrin pemain audio.
 
 Aktifkan elemen tambahan pada skrin pemain audio. **Maklumat Format Audio** memaparkan maklumat teknikal trek yang sedang dimainkan di atas karya seni; **Gelongsor Kelantangan Audio** menunjukkan gelongsor output audio di bawah kawalan main balik.
 
-#### Tindakan Skrin Utama
+#### Tindakan pada skrin utama
 
-Konfigurasikan butang mana yang kelihatan pada skrin pemain audio utama. Pilihan yang tersedia termasuk Mod Ulang dan Kocok, Lagu Seterusnya dan Sebelumnya, Masa Langkau, Pemasa Tidur, Google Chromecast, AirPlay dan Bluetooth, Penyama Audio, Cari, Penanda Buku, Kelajuan, Tambah Penanda Buku, Tambah ke Kegemaran, Komen, dan banyak lagi.
+Konfigurasikan butang mana yang kelihatan pada skrin pemain audio utama. Pilihan yang tersedia termasuk Mod Ulang dan Kocok, Lagu seterusnya dan Lagu sebelumnya, Masa Langkau, Pemasa Tidur, Google Chromecast, AirPlay dan Bluetooth, Penyama Audio, Cari, Penanda buku, Kelajuan, Tambah Penanda Buku, Tambah ke Kegemaran, Lirik, dan banyak lagi.
 
 #### Kawalan Main Balik pada Skrin Kunci
 
@@ -165,7 +161,7 @@ Apabila diaktifkan, URL terus digunakan untuk memuatkan lagu jika pelayan menyok
 
 #### Optimumkan Pemuatan Fail
 
-Apabila diaktifkan, sistem mengoptimumkan pemuatan lagu untuk pemproses audio AVFoundation, yang boleh meningkatkan kestabilan main balik. Aplikasi menggunakan teknologi yang diterangkan [di sini](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Apabila diaktifkan, sistem mengoptimumkan pemuatan lagu untuk enjin main balik Piawai, yang boleh meningkatkan kestabilan main balik. Aplikasi menggunakan teknologi yang diterangkan [di sini](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Penyama Audio
 
@@ -181,11 +177,11 @@ Laraskan kelajuan main balik pemain audio. Untuk kawalan yang lebih tepat, aktif
 
 ### Main Balik Crossfade
 
-Crossfade membolehkan lagu mengalir dengan lancar dalam campuran berterusan — lagu seterusnya mula dimainkan beberapa saat sebelum lagu semasa selesai. Crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Pada skrin ini, pilih berapa lama lagu semasa dan lagu seterusnya dimainkan serentak. Jika anda mengalami masalah dengan crossfade dan penyama audio pada masa yang sama, tukar pemproses audio seperti yang diterangkan di atas.
+Crossfade membolehkan lagu mengalir dengan lancar dalam campuran berterusan — lagu seterusnya mula dimainkan beberapa saat sebelum lagu semasa selesai. Crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Pada skrin ini, pilih berapa lama lagu semasa dan lagu seterusnya dimainkan serentak. Crossfade hanya berfungsi dengan enjin main balik Piawai, dan pada iOS 17.0–17.6 ia tidak boleh digunakan bersama penyama audio (lihat **Enjin main balik** di atas).
 
 ### Main Balik Tanpa Jurang
 
-Main balik tanpa jurang memastikan lagu dimainkan tanpa sebarang gangguan atau kesunyian di antara. Ia sempurna untuk muzik klasik, rakaman langsung, dan album konsep. Jika anda mempunyai masalah dengan main balik tanpa jurang, tukar pemproses audio seperti yang diterangkan di atas.
+Main balik tanpa jurang memastikan lagu dimainkan tanpa sebarang gangguan atau kesunyian di antara. Ia sempurna untuk muzik klasik, rakaman langsung, dan album konsep. Main balik tanpa sela hanya berfungsi dengan enjin main balik Kesan Bunyi. Menghidupkannya akan menukar enjin kepada Kesan Bunyi dan mematikan crossfade.
 
 ### Cache Main Balik
 
@@ -199,57 +195,53 @@ Aktifkan pemasa untuk menghentikan main balik selepas tamat masa yang ditentukan
 
 Tetapan pustaka muzik — penyegerakan automatik, pembacaan metadata, pemuatan kulit album, senarai main, terkini, dan kegemaran — berada di sini.
 
-### Pembacaan Metadata
+### Imbasan metadata
 
 Apabila anda menambahkan trek ke pustaka, pembaca metadata memprosesnya di latar belakang dan mengaturnya mengikut Artis, Album, Genre, dan Komposer. Anda boleh menyesuaikan kelajuan pembacaan metadata untuk memuatkan data lebih cepat (dengan kos lebih banyak bateri). Anda juga boleh mematikan pembaca metadata sepenuhnya dan menunjukkan nama fail sebagai ganti maklumat tag.
 
 Pembaca metadata hanya mengemas kini pangkalan data pustaka muzik; ia tidak mengubah fail yang disimpan dalam akaun awan atau storan tempatan anda. Jika anda perlu mengedit metadata fail audio, gunakan editor tag terbina dalam melalui tindakan yang sepadan dalam menu pilihan.
 
-Apabila **Pembacaan Metadata di Latar Belakang** dihidupkan, pembaca terus bekerja dalam mod latar belakang. Jika aplikasi menggunakan terlalu banyak tenaga semasa main balik, iOS mungkin menggantungnya.
+Apabila **Imbasan latar belakang** dihidupkan, pembaca terus bekerja dalam mod latar belakang. Jika aplikasi menggunakan terlalu banyak tenaga semasa main balik, iOS mungkin menggantungnya.
 
-Jika anda mempunyai koleksi muzik yang besar, adalah dinasihatkan untuk melakukan penyegerakan metadata pada versi desktop aplikasi. Anda kemudian boleh memindahkan pustaka muzik yang disegerakkan ke iOS menggunakan ciri **Sandaran & Pulih**.
+Jika anda mempunyai koleksi muzik yang besar, adalah dinasihatkan untuk melakukan penyegerakan metadata pada versi desktop aplikasi. Anda kemudian boleh memindahkan pustaka muzik yang disegerakkan ke iOS menggunakan ciri **Sandaran dan pemulihan**.
 
-Apabila **Normalkan Pengekodan Metadata** diaktifkan, aplikasi secara automatik menormalkan pengekodan metadata untuk semua lagu. Ini membetulkan masalah di mana pengekodan tag audio rosak (contohnya selepas mengedit fail pada PC Windows) dan mencegah aksara yang salah daripada muncul dalam maklumat trek.
+Apabila **Normalkan pengekodan metadata** diaktifkan, aplikasi secara automatik menormalkan pengekodan metadata untuk semua lagu. Ini membetulkan masalah di mana pengekodan tag audio rosak (contohnya selepas mengedit fail pada PC Windows) dan mencegah aksara yang salah daripada muncul dalam maklumat trek.
 
 **Muat semula metadata** menandakan setiap fail dalam pustaka muzik anda sebagai mempunyai metadata yang hilang, yang menyebabkan pembaca metadata menyegar semula setiap rekod.
 
-**Mulakan Pembacaan Metadata** mencetuskan pembaca metadata secara manual. Kemajuan ditunjukkan di bawah tindakan.
+**Mulakan imbasan metadata** mencetuskan pembaca metadata secara manual. Kemajuan ditunjukkan di bawah tindakan.
 
-### Penyegerakan Dalam Talian
+### Imbasan storan awan
 
-Penyegerakan muzik dalam talian automatik menambahkan trek dari perkhidmatan awan yang disambungkan ke pustaka muzik secara automatik. Untuk mengaktifkannya, buka tetapan pustaka muzik dan pilih folder penyegerakan.
+Penyegerakan muzik dalam talian automatik menambahkan trek dari perkhidmatan awan yang disambungkan ke pustaka muzik secara automatik. Untuk mengaktifkannya, buka **Imbasan storan awan** dalam tetapan pustaka dan pilih **Folder awan**.
 
-Dengan pilihan ini diaktifkan, aplikasi mengimbas folder yang dipilih, mengenal pasti fail audio yang disokong, dan menambahkannya ke pustaka anda. Mulakan atau hentikan penyegerakan dengan tindakan menu yang sepadan.
+Dengan pilihan ini diaktifkan, aplikasi mengimbas folder yang dipilih, mengenal pasti fail audio yang disokong, dan menambahkannya ke pustaka anda. Mulakan atau hentikan penyegerakan dengan tindakan **Mulakan imbasan** / **Hentikan imbasan**.
 
-Penyegerakan dalam talian hanya berjalan apabila aplikasi berada di latar depan, jadi menyegerakkan pustaka yang besar boleh mengambil masa. Untuk mempercepatkan, pastikan aplikasi terbuka, sambungkan ke sumber kuasa, dan aktifkan **Skrin → Sentiasa Aktif** dalam tetapan.
+Penyegerakan dalam talian hanya berjalan apabila aplikasi berada di latar depan, jadi menyegerakkan pustaka yang besar boleh mengambil masa. Untuk mempercepatkan, pastikan aplikasi terbuka, sambungkan ke sumber kuasa, dan aktifkan **Tetingkap → Halang kunci skrin** dalam tetapan.
 
-Sebagai alternatif, lakukan penyegerakan dalam talian pada versi desktop aplikasi dan pindahkan pustaka muzik ke iOS menggunakan **Sandaran & Pulih**.
+Sebagai alternatif, lakukan penyegerakan dalam talian pada versi desktop aplikasi dan pindahkan pustaka muzik ke iOS menggunakan **Sandaran dan pemulihan**.
 
-Anda juga boleh memilih seberapa kerap penyegerakan dalam talian dijalankan. Menetapkan selang ke **Serta-merta** mencetuskan penyegerakan setiap kali anda membuka aplikasi.
+Anda juga boleh memilih seberapa kerap penyegerakan dalam talian dijalankan dengan **Selang imbasan**. Menetapkan selang ke **Segera** mencetuskan penyegerakan setiap kali anda membuka aplikasi.
 
-### Penyegerakan Luar Talian
+### Imbasan storan setempat
 
-Konfigurasikan penyegerakan muzik luar talian.
+Imbas storan setempat, termasuk fail dalam aplikasi ini dan fail pada peranti ini, untuk menambah fail media ke pustaka anda.
 
-#### Folder Luar Talian yang Diselaraskan
+#### Pengimbasan folder setempat
 
-Apabila anda menandakan folder dalam talian pada pelayan awan anda sebagai tersedia luar talian (menggunakan menu Lebih Banyak Tindakan), ia muncul di sini. Kandungan folder dimuat turun ke **Fail Tempatan → Folder Luar Talian**. Apabila folder dalam talian berubah (fail ditambah, dibuang, atau dikemas kini), aplikasi memeriksa perubahan dan mengemas kini salinan tempatan pada peranti anda.
+Ketik **Mulakan imbasan** untuk mengimbas semua folder tempatan dalam direktori Dokumen aplikasi untuk fail audio yang disokong. Fail yang ditemui ditambahkan ke pustaka muzik secara automatik. Gunakan **Selang imbasan folder setempat** untuk memilih seberapa kerap ini berlaku; **Setiap kali aplikasi dibuka** mengimbas pada setiap pelancaran. Fail yang terletak pada peranti anda tetapi di luar direktori Dokumen aplikasi tidak boleh diimbas melainkan anda menyambungkan foldernya (lihat di bawah), disebabkan sekatan keselamatan iOS/macOS.
 
-Pada skrin ini anda boleh memulakan penyegerakan folder luar talian secara manual, mendedahkan folder luar talian dalam folder yang memuatnya, dan mematikan mod luar talian untuk folder. Mematikan mod luar talian mengeluarkan semua salinan tempatan fail dari peranti anda.
+#### Imbasan folder luaran
 
-#### Selang Masa
+Mengimbas folder pada peranti anda yang telah anda sambungkan ke aplikasi. Pilih folder yang disambungkan untuk diimbas di bawah **Folder luaran**, dan seberapa kerap di bawah **Selang imbasan folder luaran**.
 
-Pilih seberapa kerap aplikasi memeriksa folder luar talian untuk pengubahsuaian.
-
-#### Mulakan Pengimbasan Folder Tempatan
-
-Imbas semua folder tempatan dalam direktori Dokumen aplikasi untuk fail audio yang disokong. Fail yang ditemui ditambahkan ke pustaka muzik secara automatik. Fail yang terletak pada peranti anda tetapi di luar direktori Dokumen aplikasi mesti ditambahkan ke pustaka muzik secara manual, kerana aplikasi tidak boleh mengaksesnya disebabkan sekatan keselamatan iOS/macOS.
+Folder luar talian (folder awan yang telah anda jadikan tersedia luar talian) bukan sebahagian daripada skrin ini. Uruskannya dalam **Pengurus Fail → Folder luar talian yang diselaraskan**, dan tetapkan seberapa kerap ia disemak dalam **Pengurus Fail → Selang penyegerakan folder luar talian**.
 
 **Penting:** Adalah dinasihatkan untuk memulakan penyegerakan muzik luar talian secara berkala untuk memastikan pustaka muzik anda dikemas kini dengan fail tempatan anda.
 
 ### Personalisasi
 
-Konfigurasikan gaya skrin pustaka muzik. Tiga pilihan tersedia: **Menu biasa**, **Menu berkumpul**, dan **Menu bertab**. Anda juga boleh mengaktifkan atau mematikan kulit album dalam skrin butiran album.
+Konfigurasikan gaya skrin pustaka muzik. Dua pilihan tersedia: **Menu biasa** dan **Menu tab**. Anda juga boleh mengaktifkan atau mematikan kulit album dalam skrin butiran album.
 
 ### Kulit Album
 
@@ -258,11 +250,11 @@ Pilih cara aplikasi memuatkan dan menyimpan karya seni album.
 - **Jenis rangkaian** — pilih **Wi-Fi** atau **Wi-Fi & Data Selular** untuk muat turun kulit.
 - **Muatkan Kulit Album untuk Fail Dalam Talian** — apabila diaktifkan, kulit album terbenam dimuatkan untuk fail yang disimpan dalam storan awan. Ini mungkin menggunakan data rangkaian tambahan.
 - **Cari dalam Folder** — apabila diaktifkan, jika trek tidak mempunyai kulit terbenam, aplikasi mencari imej JPEG atau PNG dalam folder yang sama dan menggunakannya sebagai karya seni album.
-- **Kualiti Kulit** — pilih kualiti kulit album yang disimpan pada peranti anda.
-- **Tunjukkan dalam Folder** — buka folder di mana kulit album dicache supaya anda boleh mengurus atau menyandarkannya.
+- **Kualiti** — pilih kualiti kulit album yang disimpan pada peranti anda.
+- **Tunjuk dalam folder** — buka folder di mana kulit album dicache supaya anda boleh mengurus atau menyandarkannya.
 - **Padam Semua** — padamkan kulit album yang dicache untuk membebaskan ruang storan dan memaksa aplikasi memuatkan semula mengikut permintaan.
 
-### Senarai Main
+### Senarai main
 
 Aktifkan pilihan untuk menambahkan lagu yang sama ke senarai main dua kali. Secara lalai, pilihan ini dimatikan.
 
@@ -271,18 +263,18 @@ Aktifkan pilihan untuk menambahkan lagu yang sama ke senarai main dua kali. Seca
 Urus senarai lagu yang baru-baru ini dimainkan.
 
 - **Padam Senarai** — padamkan keseluruhan senarai lagu yang baru-baru ini dimainkan.
-- **Tukar Saiz Senarai** — tetapkan bilangan item yang muncul dalam senarai.
-- **Eksport Senarai Lagu** — eksport senarai lagu yang baru-baru ini dimainkan sebagai M3U, CSV, atau TXT. Arahan terperinci tersedia [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Bilangan item dalam senarai** — tetapkan bilangan item yang muncul dalam senarai.
+- **Eksport senarai** — eksport senarai lagu yang baru-baru ini dimainkan sebagai M3U, CSV, atau TXT. Arahan terperinci tersedia [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Kegemaran
 
 Urus senarai lagu kegemaran anda.
 
-- **Pengeditan Serentak** — apabila diaktifkan, menambahkan lagu ke kegemaran menambahkannya dalam pustaka muzik dan bahagian fail secara serentak.
+- **Penyuntingan serentak** — apabila diaktifkan, menambahkan lagu ke kegemaran menambahkannya dalam pustaka muzik dan bahagian fail secara serentak.
 - **Padam Senarai** — padamkan keseluruhan senarai lagu kegemaran.
-- **Eksport Senarai Lagu** — seperti Terkini, eksport kegemaran sebagai M3U, CSV, atau TXT.
+- **Eksport senarai** — seperti Terkini, eksport kegemaran sebagai M3U, CSV, atau TXT.
 
-### Padam Pustaka Muzik
+### Padam perpustakaan
 
 Hapuskan pangkalan data pustaka muzik. Fail muzik anda pada storan tidak tersentuh.
 
@@ -294,11 +286,11 @@ Mengaktifkan skrin perlindungan kata laluan jika anda ingin melindungi data apli
 
 Bahagian Pengurus Fail mengawal cara fail dipindahkan, disimpan, dan dipratat.
 
-### Pemindahan Fail
+### Jenis rangkaian untuk pemindahan fail
 
 Pilih keutamaan rangkaian anda untuk memuat turun fail ke peranti anda.
 
-### Bilangan Maksimum Tugasan Selari
+### Had pemindahan fail selari
 
 Tetapkan bilangan benang muat turun selari. Bilangan yang lebih tinggi mempercepatkan muat turun tetapi memerlukan lebih banyak bateri.
 
@@ -316,13 +308,13 @@ Pilih direktori muat turun lalai, atau biarkan aplikasi menggesa anda setiap kal
 
 ### Folder Luar Talian yang Diselaraskan
 
-Urus penyegerakan luar talian untuk folder yang dipilih. Untuk mengaktifkan penyegerakan luar talian, ketik butang tiga titik di sebelah folder dan pilih **Mod Tersedia Luar Talian**. Fail baru yang ditambahkan ke folder awan dimuat turun ke peranti anda secara automatik. Baca lebih lanjut tentang mod luar talian [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Urus penyegerakan luar talian untuk folder yang dipilih. Untuk mengaktifkan penyegerakan luar talian, ketik butang tiga titik di sebelah folder dan pilih **Aktifkan mod luar talian**. Kandungan folder dimuat turun ke **Fail Tempatan → Folder Luar Talian**, dan fail baru yang ditambahkan ke folder awan dimuat turun ke peranti anda secara automatik. Pada skrin ini anda boleh memulakan penyegerakan folder luar talian secara manual, mendedahkan folder luar talian dalam folder yang memuatnya, dan mematikan mod luar talian untuk folder. Mematikan mod luar talian mengeluarkan semua salinan tempatan fail dari peranti anda. Baca lebih lanjut tentang mod luar talian [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Selang Masa
+### Selang penyegerakan folder luar talian
 
-Pilih seberapa kerap folder luar talian disegerakkan. **Serta-merta** mencetuskan penyegerakan setiap kali anda membuka aplikasi.
+Pilih seberapa kerap folder luar talian disegerakkan. **Segera** mencetuskan penyegerakan setiap kali anda membuka aplikasi.
 
-### Tunjukkan Nama Fail Penuh
+### Tunjukkan semua sambungan nama fail
 
 Tunjukkan nama fail lengkap, termasuk sambungan, dalam pengurus fail.
 
@@ -330,17 +322,17 @@ Tunjukkan nama fail lengkap, termasuk sambungan, dalam pengurus fail.
 
 Matikan pengeditan fail dalam talian untuk beralih ke mod baca sahaja untuk perkhidmatan awan yang disambungkan dan mencegah pemadaman yang tidak sengaja. Tindakan ini mengeluarkan operasi pengeditan fail dari antara muka pengguna.
 
-### Salin Fail Semasa Membuka
+### Apabila membuka fail luaran dalam aplikasi ini
 
 Tentukan cara aplikasi mengendalikan fail yang diimport dari aplikasi lain.
 
-### Lakaran Kecil untuk Fail
+### Storan lakaran kecil
 
 Urus dan padamkan lakaran kecil fail yang dijana untuk membebaskan ruang storan.
 
-### Padam Fail Sementara
+### Fail sementara
 
-Kosongkan folder cache aplikasi untuk mendapatkan semula ruang storan.
+Ketik **Padam semua** untuk mengosongkan folder cache aplikasi untuk mendapatkan semula ruang storan.
 
 ## Editor Tag Audio
 
@@ -354,11 +346,11 @@ Pilih kaedah penskalaan yang digunakan apabila kulit album disimpan ke dalam tag
 
 Apabila diaktifkan, aplikasi secara automatik mengemas kini metadata fail pada pelayan awan selepas anda selesai mengeditnya.
 
-### Padam Fail Selepas Mengedit Dalam Talian
+### Edit fail dalam talian
 
 Pilih sama ada aplikasi harus memadam salinan yang dimuat turun selepas menyelesaikan pengeditan fail dalam talian pada pelayan awan.
 
-### Butang Skrin Utama
+### Butang pada skrin utama
 
 Pilih butang mana yang kelihatan pada skrin utama editor tag audio.
 
@@ -376,11 +368,11 @@ Tukar tetapan CarPlay di sini. Menu ini juga tersedia dalam antara muka CarPlay 
 
 Konfigurasikan pilihan isih untuk semua skrin CarPlay.
 
-### Had Pemuatan Kandungan
+### Item setiap halaman
 
 Pilih sama ada aplikasi menggunakan penomboran halaman pada skrin CarPlay. Penomboran halaman memastikan menu responsif pada peranti dengan memori terhad dan pustaka yang besar.
 
-### Warna Kecerunan Ikon Menu
+### Skema Warna
 
 Pilih skema warna untuk skrin utama CarPlay.
 
@@ -388,9 +380,9 @@ Pilih skema warna untuk skrin utama CarPlay.
 
 Matikan imej pada skrin CarPlay untuk mengoptimumkan kelajuan pemuatan dan mengurangkan penggunaan memori pada pustaka yang besar.
 
-### Jeda Main Balik Semasa Disambungkan
+### Sambung semula apabila peranti bersambung
 
-Aktifkan ini untuk mengelakkan audio yang tiba-tiba kuat apabila anda menyambungkan peranti anda ke CarPlay.
+Pilihan ini kini berada dalam **Pemain audio → Umum**. Ia dimatikan secara lalai: jika main balik dijeda kerana CarPlay, fon kepala atau peranti audio lain terputus, ia tidak bermula semula secara automatik apabila peranti bersambung, untuk mengelakkan audio yang tiba-tiba kuat. Hidupkannya jika anda mahu main balik disambung semula secara automatik.
 
 ## Wi-Fi Drive
 
@@ -416,7 +408,7 @@ Ubah suai gaya latar belakang aplikasi. Pada masa ini satu-satunya pilihan adala
 
 Laraskan cara item dipaparkan dalam senarai. Berguna pada skrin kecil — anda boleh membiarkan aplikasi menyesuaikan ketinggian baris secara automatik berdasarkan kandungan, atau menunjukkan ikon yang lebih kecil dalam sel senarai untuk memberikan teks lebih ruang.
 
-### Had Pemuatan Kandungan
+### Item setiap halaman
 
 Secara lalai aplikasi menggunakan penomboran halaman untuk mempercepatkan pemuatan kandungan. Anda boleh mematikan penomboran halaman untuk memuatkan semua sekaligus.
 
@@ -424,25 +416,25 @@ Secara lalai aplikasi menggunakan penomboran halaman untuk mempercepatkan pemuat
 
 Tukar gaya persembahan bahagian **Fail Tempatan**.
 
-### Gaya Skrin Pustaka Muzik
+### Gaya skrin perpustakaan
 
-Sesuaikan tampilan skrin **Pustaka Muzik**.
+Sesuaikan tampilan skrin **Perpustakaan** dalam **Perpustakaan → Personalisasi**.
 
 ### Gaya Skrin Pemain Audio
 
-Konfigurasikan tampilan skrin **Pemain Audio**.
+Konfigurasikan tampilan skrin **Pemain Audio** dalam **Pemain audio → Personalisasi**.
 
 ### Gaya Menu Konteks
 
 Pilih gaya menu konteks yang ditunjukkan apabila anda mengetik butang Lebih Banyak Tindakan.
 
-## Tingkap
+## Tetingkap
 
-Tersedia pada Mac dan Catalyst. Konfigurasikan keutamaan berkaitan tingkap seperti saiz lalai dan tingkah laku semasa pelancaran.
+Konfigurasikan keutamaan berkaitan tetingkap. Pada iPad dan Mac, **Tetingkap baharu** membuka tetingkap aplikasi tambahan supaya anda boleh bekerja dalam beberapa paparan bersebelahan. Pada iPhone dan iPad, skrin ini juga mengandungi **Halang kunci skrin** (lihat di bawah).
 
-## Skrin
+## Halang kunci skrin
 
-Pilih sama ada skrin harus kekal aktif semasa anda menggunakan aplikasi. Berguna apabila mengimbas pustaka yang besar atau melakukan kerja pengeditan tag yang berpanjangan.
+Terdapat di bawah **Tetingkap** pada iPhone dan iPad. Pilih sama ada skrin harus kekal aktif semasa anda menggunakan aplikasi. Berguna apabila mengimbas pustaka yang besar atau melakukan kerja pengeditan tag yang berpanjangan.
 
 ## Kebolehcapaian
 
@@ -452,7 +444,7 @@ Aktifkan **Mod Teks** untuk menyembunyikan semua imej dalam antara muka pengguna
 
 Tukar bahasa aplikasi dan gantikan lalai sistem. Pada masa ini aplikasi menyokong penyetempatan berikut: Afrikaans, Akan, Albania, Amharik, Arab, Armenia, Assam, Aymara, Azerbaijan, Bambara, Bengali, Basque, Belarus, Bosnia, Bulgaria, Burma, Catalan, Cebuano, Cina Mudah, Cina Tradisional, Korsika, Croatia, Czech, Denmark, Dhivehi, Dogri, Belanda, Inggeris, Esperanto, Estonia, Ewe, Filipina, Finland, Perancis, Galicia, Ganda, Georgia, Jerman, Greek, Guarani, Gujarati, Kreol Haiti, Hausa, Hawaii, Ibrani, Hindi, Hmong, Hungary, Iceland, Igbo, Iloko, Indonesia, Ireland, Itali, Jepun, Jawa, Kannada, Kazakh, Khmer, Kinyarwanda, Korea, Krio, Kurdi, Kurdi Sorani, Kyrgyz, Lao, Latin, Latvia, Lingala, Lithuania, Luxembourgish, Macedonia, Maithili, Malagasi, Melayu, Malayalam, Malta, Māori, Marathi, Mizo, Mongolia, Nepal, Northern Sotho, Bahasa Norway Bokmål, Nyanja, Odia, Oromo, Pashto, Parsi, Poland, Portugis, Punjabi, Romania, Rusia, Samoa, Sanskrit, Gaelic Scotland, Serbia, Shona, Sindhi, Sinhala, Slovak, Slovenia, Somalia, Southern Sotho, Sepanyol, Sunda, Swahili, Sweden, Tajik, Tamil, Tatar, Telugu, Thai, Tsonga, Turki, Turkmen, Ukraine, Urdu, Uyghur, Uzbek, Vietnam, Welsh, Xhosa, Yiddish, Yoruba, Zulu.
 
-## Sandaran & Pulih
+## Sandaran dan pemulihan
 
 Sandarkan semua data aplikasi anda atau migrasi ke peranti lain. Anda boleh memilih apa yang hendak disertakan:
 
@@ -466,7 +458,7 @@ Untuk memulihkan data aplikasi pada peranti baru, pindahkan fail sandaran ke per
 
 Kami mempunyai panduan langkah demi langkah yang terperinci di sini: [Cara Memindahkan Pustaka Muzik Anda Antara Peranti dalam Evermusic: Panduan Langkah demi Langkah](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Bantuan
+## Panduan pengguna
 
 Buka panduan aplikasi untuk bantuan dan bimbingan tentang cara menggunakan aplikasi dengan berkesan.
 
@@ -482,7 +474,7 @@ Ada maklum balas atau perlukan bantuan? Hantar maklum balas anda ke pasukan soko
 
 Kongsi aplikasi dengan rakan-rakan anda untuk membantu menyebarkan berita.
 
-## Terokai Lebih Banyak Aplikasi
+## Dapatkan lebih banyak aplikasi
 
 Terokai aplikasi lain dari Everappz.
 

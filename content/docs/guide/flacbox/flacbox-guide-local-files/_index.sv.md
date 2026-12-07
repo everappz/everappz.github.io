@@ -63,9 +63,9 @@ Du kan markera filer eller mappar som favoriter och komma åt dem i det här avs
 Det övre verktygsfältet, som finns under navigeringsfältet, erbjuder flera åtgärder:
 
 - **Sök** — utför en sökning i den aktuella mappen.
-- **Fortsätt uppspelning** — om det är aktiverat i appinställningarna återställer den här funktionen ljudspelarens kö och den senaste mediepositionen för den aktuella mappen, vilket låter dig fortsätta där du slutade.
-- **Spela alla** — skanna den aktuella mappen och dess undermappar och lägg sedan till filer i spelarkön med den aktuella sorteringsordningen.
-- **Blanda alla** — liknar Spela alla, men blandar filer innan de läggs till i ljudspelarens kö.
+- **Fortsätt uppspelningen** — om det är aktiverat i appinställningarna återställer den här funktionen ljudspelarens kö och den senaste mediepositionen för den aktuella mappen, vilket låter dig fortsätta där du slutade.
+- **Spela allt** — skanna den aktuella mappen och dess undermappar och lägg sedan till filer i spelarkön med den aktuella sorteringsordningen.
+- **Blanda allt** — liknar Spela allt, men blandar filer innan de läggs till i ljudspelarens kö.
 
 Du kan visa eller dölja det övre verktygsfältet med en svep-ned-gest.
 
@@ -73,13 +73,13 @@ Du kan visa eller dölja det övre verktygsfältet med en svep-ned-gest.
 
 På skärmen Lokala filer hittar du flera specialmappar som Flacbox använder för att organisera innehåll.
 
-## Ladda ner
+## Nedladdningar
 
 Alla filer som laddats ner från en molnlagringstjänst visas här som standard. Du kan anpassa det här beteendet i Inställningar → Filhanteraren → Spara nedladdade filer till.
 
-## Ljudspelaren
+## Uppspelningscache
 
-Det här är ljudspelarens cachemapp. Som standard laddar ljudspelaren ner kommande låtar i spelarkön för att tillämpa crossfade och optimera uppspelningen. Du kan inaktivera ljudspelarens cache i appinställningarna eller ta bort den här mappen från Lokala filer för att frigöra utrymme.
+Det här är ljudspelarens cachemapp. Som standard laddar ljudspelaren ner kommande låtar i spelarkön för att optimera uppspelningen. Du kan inaktivera ljudspelarens cache i appinställningarna eller ta bort den här mappen från Lokala filer för att frigöra utrymme.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Visar filer och mappar lagrade i appens Documents-katalog och iCloud Drive.
 
 ### Filer på den här iPhone / iPad / Mac
 
-Visar filer som finns på din enhet men i andra applikationer. Du kan importera dem till den här applikationen med systemfilväljaren. För att aktivera väljaren, välj **Öppna filer…** för att välja filer eller **Öppna mappar…** för att välja mappar. Detaljerade instruktioner om hur du importerar lokal musik lagrad på din iPhone eller Mac finns [här](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Visar filer som finns på din enhet men i andra applikationer. Du kan importera dem till den här applikationen med systemfilväljaren. För att aktivera väljaren, välj **Öppna filerna…** för att välja filer eller **Öppna mapparna…** för att välja mappar. Detaljerade instruktioner om hur du importerar lokal musik lagrad på din iPhone eller Mac finns [här](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox anslutna enhetsmappar" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Du kan också ansluta en mapp på din enhet och ha snabb åtkomst till dess innehåll. Använd menyalternativet **Anslut en mapp** och välj en mapp på din enhet. Tryck på **Färdig**, och appen skapar en länk till den mappen med läs / skriv-åtkomst, vilket låter dig hantera filer direkt från den här appen. För att koppla bort en mapp på din enhet, tryck på knappen **Fler åtgärder** och välj **Koppla bort**.
+Du kan också ansluta en mapp på din enhet och ha snabb åtkomst till dess innehåll. Använd menyalternativet **Anslut en mapp** och välj en mapp på din enhet. Tryck på **Klar**, och appen skapar en länk till den mappen med läs / skriv-åtkomst, vilket låter dig hantera filer direkt från den här appen. För att koppla bort en mapp på din enhet, tryck på knappen **Fler åtgärder** och välj **Koppla bort mapp**.
 
 ## Importera filer från anslutna USB-flashenheter
 
@@ -115,7 +115,7 @@ Detaljerade instruktioner om hur du ansluter en USB-flashenhet till din iPhone o
 
 Menyn Fler åtgärder för den aktuellt öppnade mappen finns i det övre högra hörnet och ger åtkomst till olika åtgärder.
 
-- **Välja** — växla till markeringsläge för filer och mappar.
+- **Välj** — växla till markeringsläge för filer och mappar.
 - **Ny mapp** — skapa en ny mapp i den aktuella mappen.
 - **Sök** — aktivera sökfunktionen för att hitta en specifik fil eller mapp.
 - **Sortera** — organisera filer efter namn, storlek, datum eller med hjälp av metadatainformation.
@@ -124,12 +124,12 @@ Menyn Fler åtgärder för den aktuellt öppnade mappen finns i det övre högra
 
 ## Markeringsläge
 
-Om du behöver redigera flera filer, aktivera markeringsläge genom att trycka på knappen **Fler åtgärder** **"..."** i navigeringsfältet i det övre högra hörnet och välja menyalternativet **Välja**. Detta visar kryssrutor nära varje fil. Välj önskade filer genom att trycka på deras kryssrutor. Du kan utföra följande åtgärder på de valda filerna:
+Om du behöver redigera flera filer, aktivera markeringsläge genom att trycka på knappen **Fler åtgärder** **"..."** i navigeringsfältet i det övre högra hörnet och välja menyalternativet **Välj**. Detta visar kryssrutor nära varje fil. Välj önskade filer genom att trycka på deras kryssrutor. Du kan utföra följande åtgärder på de valda filerna:
 
-- **Spela härnäst** — lägg till valda filer eller mappar överst i spelarkön med den aktuella sorteringsordningen.
+- **Spela nästa** — lägg till valda filer eller mappar överst i spelarkön med den aktuella sorteringsordningen.
 - **Spela senare** — lägg till valda filer eller mappar längst ned i spelarkön med den aktuella sorteringsordningen.
-- **Lägg till i musikbibliotek** — inkludera valda filer eller mappar i musikbiblioteket.
-- **Lägg till i en spellista** — lägg till valda filer eller mappar i en spellista.
+- **Lägg till i biblioteket** — inkludera valda filer eller mappar i musikbiblioteket.
+- **Lägg till i spellista** — lägg till valda filer eller mappar i en spellista.
 - **Kopiera** — skapa en kopia av den valda filen eller mappen.
 - **Ladda upp** — ladda upp den valda filen eller mappen till fjärrlagring.
 - **Flytta** — flytta den valda filen eller mappen till en annan plats på enheten.
@@ -144,11 +144,11 @@ Om du behöver redigera flera filer, aktivera markeringsläge genom att trycka p
 
 För varje fil eller mapp i appen finns flera åtgärder tillgängliga, nåbara genom att trycka på knappen **Fler** **"..."**. Om du inte ser alla åtgärder, rulla ned för att visa dem:
 
-- **Spela alla** — ersätt spelarkön med objekt från den valda mappen.
-- **Spela härnäst** — lägg till filen eller mappen överst i spelarkön.
+- **Spela allt** — ersätt spelarkön med objekt från den valda mappen.
+- **Spela nästa** — lägg till filen eller mappen överst i spelarkön.
 - **Spela senare** — lägg till filen eller mappen längst ned i spelarkön.
-- **Lägg till i musikbibliotek** — inkludera valda filer eller mappar i musikbiblioteket.
-- **Lägg till i en spellista** — lägg till filen eller mappen i en spellista. Om du skapar en spellista från en mapp tilldelas ett spellistenamn automatiskt.
+- **Lägg till i biblioteket** — inkludera valda filer eller mappar i musikbiblioteket.
+- **Lägg till i spellista** — lägg till filen eller mappen i en spellista. Om du skapar en spellista från en mapp tilldelas ett spellistenamn automatiskt.
 - **Lägg till i favoriter** — markera valda filer eller mappar som favoriter.
 - **Redigera ljudtaggar** — öppna den inbyggda taggredigeraren för att ändra ljudtaggar för den valda filen.
 - **Byt namn** — ändra namnet på den valda filen eller mappen.
@@ -166,7 +166,7 @@ För varje fil eller mapp i appen finns flera åtgärder tillgängliga, nåbara 
 
 ## Offlinemappar
 
-Offline-läge är en praktisk funktion som låter dig komma åt din favoritmusik även när du inte är ansluten till internet. När du aktiverar offline-läge för ett album, en artist, en spellista, en genre eller en fjärrmapp laddas alla filer i den samlingen automatiskt ner till din enhet för offline-uppspelning. Du kan enkelt komma åt dessa filer i avsnittet **Offlinemappar** i appen.
+Offline-läge är en praktisk funktion som låter dig komma åt din favoritmusik även när du inte är ansluten till internet. När du aktiverar offline-läge för ett album, en artist, en spellista, en genre eller en fjärrmapp laddas alla filer i den samlingen automatiskt ner till din enhet för offline-uppspelning. Du kan enkelt komma åt dessa filer i avsnittet **Offline-mappar** i appen.
 
 Ännu mer praktiskt är att när du lägger till nya filer på fjärrservern i mappen du har markerat för offline-användning laddas dessa nya tillägg också automatiskt ner till din enhet. Det säkerställer att du har den senaste musiken redo för offline-njutning — perfekt för resor, flyg eller rörelse mellan Wi-Fi-nätverk.
 
@@ -181,5 +181,5 @@ Detaljerade instruktioner om hur du spelar offlinemusik i Flacbox — inklusive 
 Genom att öppna appinställningarna och gå till Personalisering → Stilalternativ för skärmen Lokala filer kan du konfigurera presentationen av Lokala filer. 
 Tillgängliga alternativ är:
 
-- **Vanlig meny** — visar mappar som finns i appens Documents-katalog direkt.
+- **Enkel meny** — visar mappar som finns i appens Documents-katalog direkt.
 - **Grupperad meny** — visar skärminnehåll grupperat efter kategorier (Snabbåtkomst, Specialmappar, Filer i den här applikationen, Filer på den här enheten och så vidare) för en snyggare översikt.

@@ -10,9 +10,9 @@ readingTime: 1
 {{< ls-author-byline >}}
 
 
-**摘要：** 使用Evermusic、Flacbox或Evertag透過SMB連接到Bluesound VAULT的內部儲存。在BluOS應用程式中找到VAULT的IP位址，將其作為SMB連接輸入並使用訪客存取，然後開始播放或管理您的音樂檔案。
+**摘要：** 使用Evermusic、Flacbox或Evertag透過SMB連接到Bluesound VAULT的內部儲存。在BluOS應用程式中找到VAULT的IP位址，將其作為SMB連接輸入並使用訪客存取，然後開始播放或管理你的音樂檔案。
 
-Bluesound VAULT擁有內部硬碟，可作為網路附加儲存（NAS）使用。存取VAULT的內部硬碟可以讓您從我們的應用程式Evermusic、Flacbox、Evertag中新增/刪除檔案、編輯中繼資料標籤。
+Bluesound VAULT擁有內部硬碟，可作為網路附加儲存（NAS）使用。存取VAULT的內部硬碟可以讓你從我們的應用程式Evermusic、Flacbox、Evertag中新增/刪除檔案、編輯中繼資料標籤。
 
 **以下是存取VAULT內部硬碟的步驟：**
 
@@ -24,9 +24,9 @@ Bluesound VAULT擁有內部硬碟，可作為網路附加儲存（NAS）使用�
 
    ![Everappz應用程式](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. 開啟「連接」畫面，選擇「連接雲端服務」選單項目。
+4. 開啟「連線」畫面，選擇「連接雲端儲存空間」選單項目。
 
-   ![Evermusic連接畫面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
+   ![Evermusic連線畫面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
 5. 選擇「SMB」雲端服務。
 
@@ -50,11 +50,11 @@ Bluesound VAULT擁有內部硬碟，可作為網路附加儲存（NAS）使用�
 
    ![Evermusic已開啟的SMB伺服器畫面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_7995f7c14e0d457e9a41b0bebe9838ce~mv2.png)
 
-9. 您還可以使用內建檔案管理員編輯檔案。
+9. 你還可以使用內建檔案管理器編輯檔案。
 
-   ![Evermusic檔案管理員畫面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_d925743af9384755a17b699b304d70af~mv2.png)
+   ![Evermusic檔案管理器畫面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_d925743af9384755a17b699b304d70af~mv2.png)
 
-透過這些簡單的步驟，您可以輕鬆存取Bluesound VAULT的內部硬碟，並使用Evermusic、Flacbox或Evertag控制您的音樂庫。
+透過這些簡單的步驟，你可以輕鬆存取Bluesound VAULT的內部硬碟，並使用Evermusic、Flacbox或Evertag控制你的音樂庫。
 
 ## 常見問題
 
@@ -63,7 +63,7 @@ Bluesound VAULT擁有內部硬碟，可作為網路附加儲存（NAS）使用�
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在Bluesound VAULT上編輯音樂標籤嗎？" closed="true" %}}
-可以。使用Evertag，您可以編輯直接儲存在VAULT內部硬碟上的音訊檔案的中繼資料標籤（標題、藝術家、專輯等）。
+可以。使用Evertag，你可以編輯直接儲存在VAULT內部硬碟上的音訊檔案的中繼資料標籤（標題、藝術家、專輯等）。
 {{% /ls-details %}}
 
 {{% ls-details title="Bluesound VAULT支援哪些協定？" closed="true" %}}
@@ -71,5 +71,5 @@ Bluesound VAULT透過SMB（Server Message Block）公開其內部儲存。Evermu
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在不將檔案複製到iPhone的情況下從VAULT串流音樂嗎？" closed="true" %}}
-可以。透過SMB連接後，您可以直接從VAULT的內部磁碟機串流音訊檔案，無需將其複製到您的裝置。
+可以。透過SMB連接後，你可以直接從VAULT的內部磁碟機串流音訊檔案，無需將其複製到你的裝置。
 {{% /ls-details %}}

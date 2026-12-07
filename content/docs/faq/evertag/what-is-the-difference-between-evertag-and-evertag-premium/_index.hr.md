@@ -26,19 +26,19 @@ Besplatna verzija aplikacije nudi jednokratnu doživotnu kupnju unutar aplikacij
 
  Doživotne kupnje i pretplate dijele se između iOS i Mac, koristeći iCloud za sinkronizaciju ovih informacija. Ako imate Premium verziju na svom iOS uređaju, provjerite je li instalirana najnovija verzija i je li iCloud omogućen. Pokrenite aplikaciju na iOS i pričekajte minutu da se informacije o kupnji učitaju u iCloud.
 
-Možete i pokušati pritisnuti gumb "Obnovi kupnje" u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Store na vašem Mac i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li isti iCloud i App Store račun na svom Mac koji ste koristili na svom iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji iz iCloud. Premium verzija trebala bi se automatski aktivirati na vašem Mac.
+Možete i pokušati pritisnuti gumb "Vratiti kupnje" u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Store na vašem Mac i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li isti iCloud i App Store račun na svom Mac koji ste koristili na svom iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji iz iCloud. Premium verzija trebala bi se automatski aktivirati na vašem Mac.
 
 ## Obnovi kupnje
 
-Za obnavljanje kupnje na novom uređaju jednostavno koristite izbornik "Obnovi kupnje". Vidjet ćete popis svojih kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za kupnje i provjerite je li iCloud omogućen.
+Za obnavljanje kupnje na novom uređaju jednostavno koristite izbornik "Vratiti kupnje". Vidjet ćete popis svojih kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za kupnje i provjerite je li iCloud omogućen.
 
 Kada nadogradite aplikaciju, vidjet ćete zaslon s Premium statusom s detaljima vaših trenutnih kupnji.
 
 ## Evertag Free
 
 - Sadrži oglase
-- Uredi više od 120 audio oznaka
-- Uredi naslovnice albuma
+- Uređujte više od 120 audio oznaka
+- Uređujte naslovnice albuma
 - Grupno uređivanje više datoteka
 - Ispravite probleme s kodiranjem znakova
 - Povežite 1 uslugu pohrane u oblaku
@@ -58,7 +58,7 @@ Kada nadogradite aplikaciju, vidjet ćete zaslon s Premium statusom s detaljima 
 - Neograničeni omiljeni
 - Neograničena pretraživanja oznaka
 - Neograničena pretraživanja naslovnica albuma
-- Potpuna personalizacija UI, uključujući ikonu i temu
+- Potpuna personalizacija UI, uključujući teme
 
 | Opis značajke                                                            | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Kada nadogradite aplikaciju, vidjet ćete zaslon s Premium statusom s detaljima 
 | Datoteke koje možete označiti kao omiljene                                | 10           | Neograničeno    |
 | Dnevna automatska pretraživanja audio oznaka (MusicBrainz)                | 20           | Neograničeno    |
 | Dnevna automatska pretraživanja naslovnica albuma                         | 20           | Neograničeno    |
-| Potpuna personalizacija (prilagođena ikona aplikacije, teme, izgled)      | Ne           | Da              |
+| Potpuna personalizacija (teme, izgled)      | Ne           | Da              |
 
-
-## Isprobajte Premium besplatno
-
-Možete nadograditi na Premium verziju besplatno, ali samo na ograničeno vrijeme koristeći izbornik "Isprobajte Premium besplatno". Samo pogledajte oglas ili recite prijateljima o ovoj aplikaciji kako biste dobili Premium verziju besplatno.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Što odabrati?
 

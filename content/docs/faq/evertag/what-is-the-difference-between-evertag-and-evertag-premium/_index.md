@@ -60,7 +60,7 @@ Once you upgrade your app, you will see the Premium status screen with details o
 - Unlimited favorites
 - Unlimited tag searches
 - Unlimited album cover lookups
-- Full UI personalization, including icon and theme
+- Full UI personalization, including themes
 
 | Feature Description                                            | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------|--------------|-----------------|
@@ -73,16 +73,8 @@ Once you upgrade your app, you will see the Premium status screen with details o
 | Files you can mark as favorites                                | 10           | Unlimited       |
 | Daily automatic audio tag searches (MusicBrainz)               | 20           | Unlimited       |
 | Daily automatic album-cover artwork searches                   | 20           | Unlimited       |
-| Full personalization (custom app icon, themes, layout)         | No           | Yes             |
+| Full personalization (themes, layout)                          | No           | Yes             |
 
-
-## Try Premium for free
-
-You can upgrade to the Premium version for free but for a limited time only using the "Try premium for free" menu. Just watch an advertisement or tell your friends about this app to get the Premium version for free.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## What to Choose?
 

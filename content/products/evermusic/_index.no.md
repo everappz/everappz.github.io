@@ -391,7 +391,7 @@ For øyeblikket støtter applikasjonen de mest populære skytjenestene: iCloud D
 
 {{% ls-details title="Hvordan kan jeg bruke equalizeren?" closed="true" %}}
 - Åpne lydspillerskjermen.<br>
-- Trykk på «Equalizer»-ikonet nederst på skjermen.<br>
+- Trykk på «Lydequalizer»-ikonet nederst på skjermen.<br>
 - Slå på bryterkontrollen øverst til høyre på equalizerskjermen for å aktivere equalizeren.<br>
 - Velg en av de tilgjengelige forhåndsinnstillingene (rock, pop, dance, disco..) eller endre equalizerskyverne for å bygge din egen forhåndsinnstilling.<br><br>
 
@@ -409,17 +409,17 @@ Full veiledning tilgjengelig her:<br>
 
 - Aktiver frakoblet modus:<br>
  • Trykk på «Flere handlinger»-knappen ved siden av mappenavnet.<br>
- • Velg «Aktiver frakoblet modus».<br><br>
- • Den valgte mappen og alt innholdet lastes ned til «Lokale filer» > «Frakoblede mapper».<br><br>
+ • Velg «Aktiver offline-modus».<br><br>
+ • Den valgte mappen og alt innholdet lastes ned til «Lokale filer» > «Offline-mapper».<br><br>
 
 - Automatiske oppdateringer:<br>
  • Appen vil kontinuerlig skanne etter endringer. Nye filer lagt til i nettmappen lastes ned automatisk.<br><br>
 
 - Konfigurer skanneintervall:<br>
- • Gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Tidsintervall» for å angi skannefrekvensen.<br><br>
+ • Gå til «Innstillinger» > «Filbehandler» > «Synkroniseringsintervall for offline-mapper» for å angi skannefrekvensen.<br><br>
 
 - Manuell synkronisering:<br>
- • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Synkroniserte frakoblede mapper».<br>
+ • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Offline-mapper» > «Synkroniserte offline-mapper».<br>
  • Trykk på «Flere handlinger» og velg «Start synkronisering».<br><br>
 
 [Les mer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -427,7 +427,7 @@ Full veiledning tilgjengelig her:<br>
 
 {{% ls-details title="Hvordan spille lokalt nedlastet musikk på iPhone?" closed="true" %}}
 Når du har installert applikasjonen, åpne «Lokale filer»-skjermen og bla ned til «Filer på denne iPhone»-seksjonen.<br>
-Derfra velger du «Åpne filer...» hvis du trenger å velge flere lydfiler, eller «Åpne mappe...» hvis du vil velge en musikkmappe.<br>
+Derfra velger du «Åpne filene...» hvis du trenger å velge flere lydfiler, eller «Åpne en mappe...» hvis du vil velge en musikkmappe.<br>
 Appen vil skanne mappens innhold, og alle funne lydfiler vil bli valgt.<br>
 Naviger til musikkmappen din, trykk «Åpne» for å bekrefte valget ditt, og filene legges til i spillerkøen.<br>
 Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til applikasjonspakken.<br><br>
@@ -435,21 +435,21 @@ Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til
 **Legge til en mappe i Favoritter for rask tilgang**<br>
 Forenkle prosessen ved å legge til en mappe på enheten din i favorittene dine.<br>
 På denne måten trenger du ikke å gjenta trinnene hver gang du vil spille musikk.<br>
-Åpne «Lokale filer»-skjermen, bla til «Hurtigtilgang»-seksjonen og trykk «Favoritter» for å få tilgang til «Favorittfiler»-skjermen.<br>
+Åpne «Lokale filer»-skjermen, bla til «Rask tilgang»-seksjonen og trykk «Favoritter» for å få tilgang til «Favorittfiler»-skjermen.<br>
 Trykk på flere handlinger-knappen (tre prikker) øverst til høyre og velg «Legg til mappe».<br>
 Naviger til ønsket mappe og trykk «Åpne» for å bekrefte.<br>
 Mappen din legges til i «Favorittfiler», og gir rask tilgang til musikken din.<br><br>
 
 **Importere lokale filer til musikkbiblioteket**<br>
-Hvis du foretrekker å organisere dine lokale filer i musikkbiblioteket, åpne «Musikkbibliotek»-skjermen, trykk på tre prikker-knappen øverst til høyre og velg «+» (Legg til musikk).<br>
-Velg «Lokale filer»-menyelementet, bla ned til «Filer på denne iPhone»-seksjonen og trykk «Åpne filer...».<br>
+Hvis du foretrekker å organisere dine lokale filer i musikkbiblioteket, åpne «Bibliotek»-skjermen, trykk på tre prikker-knappen øverst til høyre og velg «+» (Legg til musikk).<br>
+Velg «Lokale filer»-menyelementet, bla ned til «Filer på denne iPhone»-seksjonen og trykk «Åpne filene...».<br>
 Velg filene du vil legge til og trykk «Åpne» for å bekrefte.<br>
 Appen vil skanne de valgte filene og legge dem til i musikkbiblioteket ditt, organisert etter metadata som artist, album og sjanger.<br><br>
 
 **Legge til lokale filer i en spilleliste**<br>
 For å legge til lokale filer i en spilleliste, åpne «Spillelister»-skjermen og trykk på mer-knappen øverst til høyre.<br>
 Velg «+» (Ny spilleliste), skriv inn et navn for den nye spillelisten, og på neste skjerm velger du «Lokale filer»-alternativet.<br>
-Bla ned til «Filer på denne iPhone»-seksjonen og trykk «Åpne filer...».<br>
+Bla ned til «Filer på denne iPhone»-seksjonen og trykk «Åpne filene...».<br>
 Velg lydfilene du vil legge til og trykk «Åpne» for å bekrefte.<br>
 Filene legges til i spillelisten din, der du kan endre sangrekkefølgen og utføre andre handlinger ved hjelp av mer-knappen.<br><br>
 
@@ -459,9 +459,9 @@ Med disse enkle trinnene kan du låse opp det fulle potensialet til iPhone og Ma
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg gjenoppta en spilleliste fra der jeg slapp?" closed="true" %}}
-Først, sørg for at «Lagre lydspillertilstand» er aktivert i Innstillinger > Lydspiller > Generelt.<br>
-Når du bytter til en annen spilleliste og kommer tilbake, vil du se fire handlinger på toppverktøylinjen under albumomslaget: «Søk», «Fortsett avspilling», «Spill alle» og «Bland alle».<br>
-Trykk «Fortsett avspilling» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.<br>
+Først, sørg for at «Lagre avspillingskø» og «Lagre avspillingsposisjon» er aktivert i Innstillinger > Lydavspiller > Generelt.<br>
+Når du bytter til en annen spilleliste og kommer tilbake, vil du se fire handlinger på toppverktøylinjen under albumomslaget: «Søk», «Fortsett avspillingen», «Spill av alt» og «Bland alle».<br>
+Trykk «Fortsett avspillingen» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan vise sangtekster i Evermusic?" closed="true" %}}
@@ -469,7 +469,7 @@ Du kan vise innebygde sangtekster for spor i Evermusic-appen ved å følge disse
 1. Start avspilling av en lydfil ved å trykke på den.<br>
 2. Åpne fullskjerms lydspiller.<br>
 3. Trykk på «Flere handlinger»-knappen øverst til høyre for å se menyen for flere handlinger.<br>
-4. Velg «Vis kommentarer»-menyelementet.<br>
+4. Velg «Tekst»-menyelementet.<br>
 5. På sporkommentarskjermen har du tre moduser som du kan bytte mellom ved å sveipe til høyre: «Kommentarer», «Innebygde sangtekster» og «LRC-fil».<br><br>
 
 **Moduser**:<br>
@@ -483,10 +483,10 @@ Du kan vise innebygde sangtekster for spor i Evermusic-appen ved å følge disse
 {{% ls-details title="Hvordan overfører jeg musikk til Evermusic fra datamaskinen min?" closed="true" %}}
 Du kan koble til datamaskinen eller personlig NAS ved hjelp av SMB-, WebDAV- eller DLNA-protokoller. Alternativt kan du bruke iTunes fildeling for å overføre musikk.<br><br>
 
-For å koble til en datamaskin ved hjelp av **SMB**-protokollen, trykk «Koble til en skytjeneste» → SMB.<br>
+For å koble til en datamaskin ved hjelp av **SMB**-protokollen, trykk «Koble til skylagring» → SMB.<br>
 Skriv inn datamaskinens IP-adresse og delt mappenavn i URL-feltet med formatet smb://datamaskin-ip-adresse/delt-mappenavn,<br>
 skriv inn brukernavn og passord og trykk «Ferdig».<br>
-Hvis tilkoblingen er vellykket, vil du se tilkoblet lagring i «Skytjenester»-seksjonen.<br><br>
+Hvis tilkoblingen er vellykket, vil du se tilkoblet lagring i «Skylagring»-seksjonen.<br><br>
 
 En full veiledning er tilgjengelig her:<br>
 [Overfør filene dine fra datamaskinen til iPhone ved hjelp av SMB-protokollen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -532,8 +532,8 @@ Når du har lagt til en nettverkskonto, kan du laste ned musikken din fra skyen.
 
 **For å aktivere frakoblet modus for artist/spilleliste/album/sjanger**<br>
 – Åpne artister/album/spillelister/sjanger-skjermen<br>
-– Trykk på «Frakoblet modus»-avmerkingsboksen<br>
-– Frakoblet artist/album/spilleliste/sjanger vises i «Frakoblet musikk»-seksjonen i musikkbiblioteket<br><br>
+– Trykk på «Offline-modus»-avmerkingsboksen<br>
+– Frakoblet artist/album/spilleliste/sjanger vises i «Lokale filer»-seksjonen i biblioteket<br><br>
 
 Mer detaljert instruksjon om frakoblet modus tilgjengelig her:<br>
 [Spill frakoblet musikk i Evermusic og Flacbox: Last ned og synkroniser fra sky til lokale filer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

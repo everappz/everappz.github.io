@@ -36,7 +36,7 @@ Cada transferência SMB fica então protegida com **encriptação SMB3 (AES)**. 
 
 ## Permitir ou bloquear a edição (Edição de Ficheiros)
 
-O interruptor **Edição de Ficheiros** controla se os dispositivos ligados podem apenas ver os seus ficheiros, ou também alterá-los.
+O interruptor **Edição de ficheiros** controla se os dispositivos ligados podem apenas ver os seus ficheiros, ou também alterá-los.
 
 - **Ativado** (a predefinição): os dispositivos ligados podem **carregar, mudar o nome e eliminar** os seus ficheiros partilhados - por isso o seu dispositivo funciona como uma verdadeira unidade de rede nos dois sentidos.
 - **Desativado**: os seus ficheiros partilhados ficam **só de leitura**. Os outros podem ver e transferir, mas não podem adicionar nem alterar nada.
@@ -47,22 +47,22 @@ Ativá-lo mostra um breve aviso, porque permite que outras pessoas modifiquem os
 
 Se vir um dispositivo que não reconhece:
 
-1. No ecrã de Partilha, encontre-o em **Quem está Ligado**.
+1. No ecrã de Partilha, encontre-o em **Quem está ligado**.
 2. Toque no respetivo botão de mais ações e escolha **Bloquear este dispositivo**.
 
-Os dispositivos bloqueados estão listados em **Definições → Partilha → Acesso → Dispositivos Bloqueados**, onde pode **desbloquear** um ou **Desbloquear Todos**. O bloqueio segue o dispositivo mesmo que o seu endereço de rede mude (para as ligações do Navegador, do Computador e da TV).
+Os dispositivos bloqueados estão listados em **Definições → Partilha → Acesso → Dispositivos Bloqueados**, onde pode **desbloquear** um ou **Desbloquear todos os dispositivos**. O bloqueio segue o dispositivo mesmo que o seu endereço de rede mude (para as ligações do Navegador, do Computador e da TV).
 
 ## Lixo vs. eliminação permanente
 
 Quando um ficheiro é eliminado - por si no gestor de ficheiros, ou por um dispositivo ligado - vai normalmente para um **lixo** recuperável, para que o possa recuperar.
 
-Se preferir que os ficheiros sejam removidos imediatamente, sem recuperação, ative **Eliminar Ficheiros Permanentemente** em **Definições → Gestor de Ficheiros → Eliminação de Ficheiros**. Está desativado por predefinição. **Afeta o gestor de ficheiros no dispositivo** e as **eliminações feitas pela rede**; não altera a forma como a biblioteca de Fotografias ou a biblioteca de Música do sistema tratam a eliminação.
+Se preferir que os ficheiros sejam removidos imediatamente, sem recuperação, ative **Eliminar ficheiros permanentemente** em **Definições → Gestor de Ficheiros → A eliminar ficheiros**. Está desativado por predefinição. **Afeta o gestor de ficheiros no dispositivo** e as **eliminações feitas pela rede**; não altera a forma como a biblioteca de Fotografias ou a biblioteca de Música do sistema tratam a eliminação.
 
 ## Tudo permanece local
 
 O Everdisk partilha apenas pela sua **rede local** - nada é carregado para a Internet e não existe qualquer conta na nuvem pelo meio. Vale a pena saber algumas coisas:
 
-- O Everdisk precisa da permissão **Rede Local** do iOS para que os dispositivos próximos o consigam encontrar. Se essa permissão estiver desativada, uma nota explica como a voltar a ativar na aplicação Definições do iOS.
+- O Everdisk precisa da permissão **Rede local** do iOS para que os dispositivos próximos o consigam encontrar. Se essa permissão estiver desativada, uma nota explica como a voltar a ativar na aplicação Definições do iOS.
 - Para maior privacidade, partilhe apenas quando estiver numa rede Wi-Fi **doméstica ou privada** de confiança, e tenha cuidado em redes Wi-Fi públicas. Um início de sessão e palavra-passe ajudam, mas não substituem uma rede de confiança.
 - A **opção mais privada de todas é um cabo USB para um Mac** - os dados vão diretamente pelo cabo e nunca passam pelo router nem pela Internet. Consulte [Ligar os Seus Dispositivos](/docs/guide/everdisk/everdisk-guide-connect).
 

@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ringkasan:** [Evertag 4.2](/products/evertag) ialah kemas kini besar untuk editor tag audio pada iPhone, iPad dan Mac. Kami menyelesaikan pepijat utama dalam penyuntingan tag dan menambah lebih daripada 6 sambungan awan dan pelayan baharu — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3**, serta protokol **FTP**, **SFTP** dan **NFS**. Wi-Fi Drive memperoleh antara muka segar, mod pemilihan berbilang, baris gilir muat naik yang lebih bijak dan pemindahan yang lebih pantas. Keseluruhan aplikasi telah diselaraskan untuk reka bentuk **Liquid Glass**. Catatan ini juga mendalami tetapan editor tag Evertag — menerangkan **ID3v2.4 vs ID3v2.3**, **penskalaan kulit album**, **penduaan tag**, **mod muat naik awan**, **memadam fail yang dimuat turun**, dan tepatnya pilihan mana yang patut anda pilih jika sedang menyediakan audio untuk **Spotify**, **Apple Music**, **Plex**, **Jellyfin** atau mana-mana perkhidmatan penstriman lain.
+**Ringkasan:** [Evertag 4.2](/products/evertag) ialah kemas kini besar untuk editor tag audio pada iPhone, iPad dan Mac. Kami menyelesaikan pepijat utama dalam penyuntingan tag dan menambah lebih daripada 6 sambungan awan dan pelayan baharu — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3**, serta protokol **FTP**, **SFTP** dan **NFS**. Wi-Fi Drive memperoleh antara muka segar, mod pemilihan berbilang, baris gilir muat naik yang lebih bijak dan pemindahan yang lebih pantas. Keseluruhan aplikasi telah diselaraskan untuk reka bentuk **Liquid Glass**. Catatan ini juga mendalami tetapan editor tag Evertag — menerangkan **ID3v2.4 vs ID3v2.3**, **penskalaan kulit album**, **Duplikasikan tag**, **mod muat naik awan**, **memadam fail yang dimuat turun**, dan tepatnya pilihan mana yang patut anda pilih jika sedang menyediakan audio untuk **Spotify**, **Apple Music**, **Plex**, **Jellyfin** atau mana-mana perkhidmatan penstriman lain.
 
 ---
 
@@ -119,9 +119,9 @@ Inilah tetapan tunggal yang paling penting untuk keserasian. ID3v2 ialah format 
 
 > **Peraturan praktikal:** jika tag anda dipaparkan dengan betul di mana-mana dengan v2.4, biarkan ia hidup. Jika walau satu pemain penting menunjukkan aksara salah, kosong atau gagal membaca tag, matikan v2.4 dan simpan semula.
 
-#### Penduaan tag
+#### Duplikasikan tag
 
-Apabila anda mengaktifkan **Penduaan tag**, Evertag menulis medan metadata umum (tajuk, artis, album, dsb.) ke dalam **kedua-dua bahagian ID3v1 dan ID3v2** fail. Ini meningkatkan keserasian dengan pemain yang sangat lama yang hanya membaca ID3v1 (tag asal 128-bait di hujung fail).
+Apabila anda mengaktifkan **Duplikasikan tag**, Evertag menulis medan metadata umum (tajuk, artis, album, dsb.) ke dalam **kedua-dua bahagian ID3v1 dan ID3v2** fail. Ini meningkatkan keserasian dengan pemain yang sangat lama yang hanya membaca ID3v1 (tag asal 128-bait di hujung fail).
 
 - **Kebanyakan pengguna tidak memerlukannya.** Pemain moden membaca ID3v2 dahulu.
 - **Aktifkan hanya jika** anda berurusan dengan perkakasan vintaj atau perisian khusus yang mengabaikan ID3v2.
@@ -156,7 +156,7 @@ Skrin utama editor tag Evertag boleh menunjukkan atau menyembunyikan butang untu
 
 Aktifkan ini untuk memaparkan keseluruhan medan metadata melebihi tajuk/artis/album/tahun asas — termasuk BPM, konduktor, artis asal, mood, hak cipta, pengekod, ulasan, lirik dan banyak lagi. Ciri pengguna mahir; kebanyakan pengguna santai tidak memerlukannya.
 
-### Sunting fail serentak
+### Edit fail secara serentak
 
 Apabila diaktifkan, Evertag membenarkan anda menyunting metadata pada **beberapa fail terpilih sekali gus** — tetapkan album artist, tahun atau genre yang sama untuk seluruh album dalam satu operasi. Ini cara terpantas untuk membersihkan perpustakaan besar yang tidak teratur.
 
@@ -170,7 +170,7 @@ Jawapan ringkas: **perkhidmatan penstriman tidak selalu menghormati tag tempatan
 
 - **ID3v2.4: ON** — Apple Music mengendalikan UTF-8 dengan betul.
 - **Kulit album: Besar** — aplikasi Apple memaparkan kulit besar dengan baik; Asli adalah berlebihan.
-- **Penduaan tag: OFF** — tidak diperlukan.
+- **Duplikasikan tag: OFF** — tidak diperlukan.
 - Pastikan **Album Artist** diisi dengan betul — Apple Music menggunakannya untuk pengelompokan.
 
 ### Menyediakan fail untuk Spotify Local Files
@@ -201,7 +201,7 @@ Pelayan media dihos sendiri ini sangat bertolak ansur. Mereka membaca v2.3 dan v
 
 - **ID3v2.4: OFF** (gunakan ID3v2.3) — unit kepala lebih lama selalunya tidak menyokong v2.4.
 - **Kulit album: Sederhana** — banyak paparan kereta tersangkut pada kulit terbenam yang besar.
-- **Penduaan tag: ON** — stereo kereta lama kadang-kadang hanya membaca sandaran ID3v1.
+- **Duplikasikan tag: ON** — stereo kereta lama kadang-kadang hanya membaca sandaran ID3v1.
 
 ## Penambahbaikan lain
 
@@ -249,8 +249,8 @@ Untuk kebanyakan pengguna: **Besar**. Kelihatan hebat pada telefon, iPad, Mac da
 Ya. Membenamkan kulit 3,000 × 3,000 piks boleh menambah beberapa megabait pada satu fail audio. Pada perpustakaan 1,000 trek, ia mencapai gigabait. Jika storan terhad, gunakan Sederhana atau Besar; jika anda menstrim daripada NAS yang saiznya tidak penting, Ekstra besar atau Asli boleh.
 {{% /ls-details %}}
 
-{{% ls-details title="Apakah Penduaan tag dan patutkah saya mengaktifkannya?" closed="true" %}}
-Penduaan tag menulis metadata teras pada bahagian ID3v1 (warisan 128-bait) dan ID3v2 (moden) fail. Aktifkan hanya jika anda menyasarkan pemain yang sangat lama atau perkakasan yang membaca ID3v1. Untuk semua yang moden (telefon pintar, komputer, stereo kereta terkini), biarkan dimatikan.
+{{% ls-details title="Apakah Duplikasikan tag dan patutkah saya mengaktifkannya?" closed="true" %}}
+Duplikasikan tag menulis metadata teras pada bahagian ID3v1 (warisan 128-bait) dan ID3v2 (moden) fail. Aktifkan hanya jika anda menyasarkan pemain yang sangat lama atau perkakasan yang membaca ID3v1. Untuk semua yang moden (telefon pintar, komputer, stereo kereta terkini), biarkan dimatikan.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Evertag menyunting tag terus pada fail awan?" closed="true" %}}
@@ -266,7 +266,7 @@ Buka Evertag, pergi ke Connections, pilih SFTP dan masukkan nama hos atau IP pel
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menyunting tag pada beberapa fail sekali gus?" closed="true" %}}
-Boleh. Aktifkan **Sunting fail serentak** dalam tetapan. Pilih beberapa fail, buka editor tag dan sebarang medan yang anda ubah akan dikenakan pada semua fail terpilih. Inilah cara terpantas menetapkan album artist, tahun atau genre yang sama merentasi seluruh album.
+Boleh. Aktifkan **Edit fail secara serentak** dalam tetapan. Pilih beberapa fail, buka editor tag dan sebarang medan yang anda ubah akan dikenakan pada semua fail terpilih. Inilah cara terpantas menetapkan album artist, tahun atau genre yang sama merentasi seluruh album.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah kemas kini ke Evertag 4.2 percuma?" closed="true" %}}

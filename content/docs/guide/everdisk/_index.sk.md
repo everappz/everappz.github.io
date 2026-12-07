@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk premení váš iPhone alebo iPad na **bezdrôtový disk** a zároveň na centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Zdieľate súbory, fotografie, videá a hudbu podľa vlastného výberu a čokoľvek vo vašej lokálnej sieti sa k nim dostane - smart TV, Mac alebo PC, webový prehliadač alebo iný telefón. Žiadne účty, žiadny cloud a na druhej strane netreba nič doinštalovať. Stačí ťuknúť na **Start** a všetko je pripravené.
+Everdisk premení váš iPhone alebo iPad na **bezdrôtový disk** a zároveň na centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Zdieľate súbory, fotografie, videá a hudbu podľa vlastného výberu a čokoľvek vo vašej lokálnej sieti sa k nim dostane - smart TV, Mac alebo PC, webový prehliadač alebo iný telefón. Žiadne účty, žiadny cloud a na druhej strane netreba nič doinštalovať. Stačí ťuknúť na **Spustiť** a všetko je pripravené.
 
 Aplikácia spúšťa **päť serverov naraz**, takže každé zariadenie sa pripojí presne tak, ako mu to vyhovuje:
 
@@ -28,7 +28,7 @@ Táto príručka vám krok za krokom vysvetlí každú časť aplikácie. Vybert
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Zdieľanie" subtitle="Ťuknite na Start, vyberte, čo chcete zdieľať, a spustite všetkých päť serverov naraz. Spoznajte obrazovku Zdieľanie od začiatku do konca." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Zdieľanie" subtitle="Ťuknite na Spustiť, vyberte, čo chcete zdieľať, a spustite všetkých päť serverov naraz. Spoznajte obrazovku Zdieľanie od začiatku do konca." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Pripojenie vašich zariadení" subtitle="Ako sa k vašim zdieľaným súborom pripojí TV, Mac alebo PC, webový prehliadač, iný telefón či USB kábel." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

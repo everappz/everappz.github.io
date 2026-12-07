@@ -10,7 +10,7 @@ keywords: ["zobrazit vložené texty písní iPhone", "Evermusic zobrazit texty"
 {{< ls-author-byline >}}
 
 
-**Shrnutí:** Evermusic pro iPhone a Mac zobrazuje vložené texty písní, značky komentářů a externí soubory .lrc pro jakoukoliv zvukovou stopu. Otevřete přehrávač, klepněte na Další akce a poté vyberte Komentáře pro zobrazení textů ve třech režimech: Komentáře, Vložené texty a Soubor LRC.
+**Shrnutí:** Evermusic pro iPhone a Mac zobrazuje vložené texty písní, značky komentářů a externí soubory .lrc pro jakoukoliv zvukovou stopu. Otevřete přehrávač, klepněte na Další akce a poté vyberte Texty písní pro zobrazení textů ve třech režimech: Komentáře, Vložené texty a Soubor LRC.
 
 Zjistěte, jak snadno zobrazit vložené texty písní pro vaši hudbu na iPhonu nebo Macu pomocí aplikace **Evermusic**. Ať už jde o text, texty písní, komentáře nebo soubory LRC, tento průvodce vám ukáže krok za krokem, jak přistupovat k textům vašich písní a užívat si je bez problémů.
 
@@ -25,10 +25,10 @@ Zjistěte, jak snadno zobrazit vložené texty písní pro vaši hudbu na iPhonu
 3. Klepněte na tlačítko **Další akce** v pravém horním rohu.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Vyberte položku nabídky **Komentáře**.  
+4. Vyberte položku nabídky **Texty písní**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Na obrazovce **Komentáře stopy** přejeďte prstem pro přepínání mezi třemi režimy zobrazení:
+5. Na obrazovce **Texty písní** přejeďte prstem pro přepínání mezi třemi režimy zobrazení:
    - **Komentáře**
    - **Vložené texty**
    - **Soubor LRC**
@@ -48,17 +48,17 @@ Zjistěte, jak snadno zobrazit vložené texty písní pro vaši hudbu na iPhonu
 
 ## Povolení rychlého přístupu ke komentářům z přehrávače
 
-Můžete přepínat mezi zobrazeními **Obrázek alba**, **Fronta** a **Komentáře** pomocí přepínače zobrazení na obrazovce přehrávače.
+Můžete přepínat mezi zobrazeními **Obrázek alba**, **Fronta** a **Texty písní** pomocí přepínače zobrazení na obrazovce přehrávače.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
-1. Přejděte na **Nastavení > Přehrávač zvuku > Personalizace**
-2. Přejděte k **Tlačítka na hlavní obrazovce**
-3. Povolte položku nabídky **Komentáře**
+1. Přejděte na **Nastavení > Audio přehrávač > Personalizace**
+2. Přejděte k **Akce na hlavní obrazovce**
+3. Povolte položku nabídky **Texty písní**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Vraťte se do hlavního přehrávače a klepněte na **tlačítko fronty zvuku** několikrát pro procházení zobrazení a dosažení obrazovky **Komentáře**.
+Vraťte se do hlavního přehrávače a klepněte na **tlačítko fronty zvuku** několikrát pro procházení zobrazení a dosažení obrazovky **Texty písní**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Zobrazení vložených textů, komentářů nebo synchronizovaných souborů `.l
 ## Často kladené otázky
 
 {{% ls-details title="Jak zobrazím vložené texty písní na iPhonu?" closed="true" %}}
-Otevřete Evermusic, přehrajte skladbu, klepněte na Další akce v celoobrazovkovém přehrávači a vyberte Komentáře. Přejeďte na záložku Vložené texty pro zobrazení textů uložených ve značkách zvukového souboru.
+Otevřete Evermusic, přehrajte skladbu, klepněte na Další akce v celoobrazovkovém přehrávači a vyberte Texty písní. Přejeďte na záložku Vložené texty pro zobrazení textů uložených ve značkách zvukového souboru.
 {{% /ls-details %}}
 
 {{% ls-details title="Co je soubor LRC a jak funguje?" closed="true" %}}

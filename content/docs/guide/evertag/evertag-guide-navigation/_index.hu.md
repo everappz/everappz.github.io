@@ -21,21 +21,19 @@ Az Evertag intuitív felhasználói felületet kínál. Ami megkülönbözteti a
 
 ## Szakaszok
 
-Akár iPhone-t, iPadet használ, akár Mac kompakt módját, az összes alkalmazásfunkció könnyen elérhető a képernyő alján lévő tab bar-on keresztül. iPad és Mac felhasználók számára ugyanez a menü a képernyő bal oldalán található. Ez az átgondolt szervezés az összes alkalmazásfunkciót könnyen elérhető szakaszokba sorolja, biztosítva a felhasználóbarát és hatékony élményt.
+iPhone-on (és Macen kompakt módban) az összes alkalmazásfunkció könnyen elérhető a képernyő alján lévő lapsávon keresztül: **Legutóbbiak**, **Kedvencek**, **Szerkesztő**, **Fájlok** és **Beállítások**. iPaden és Macen ugyanezek a funkciók a képernyő bal oldalán lévő oldalsávban találhatók, a **Gyors hozzáférés**, **Kapcsolatok**, **Fájlok ebben az alkalmazásban** és **Fájlok ezen az iPaden/Macen** csoportokba rendezve, a Beállítások pedig az oldalsáv Beállítások gombjával nyílik meg. Ez az átgondolt szervezés az összes alkalmazásfunkciót könnyen elérhető szakaszokba sorolja, biztosítva a felhasználóbarát és hatékony élményt.
 
-**Legutóbbiak:** Az alkalmazás indításakor megnyíló alapértelmezett lap. Felsorolja a legutóbb megnyitott audio fájlokat, hogy ott folytathassa a szerkesztést, ahol abbahagyta.
+**Legutóbbiak:** Felsorolja a legutóbb megnyitott audio fájlokat, hogy ott folytathassa a szerkesztést, ahol abbahagyta. iPaden és Macen ez a képernyő nyílik meg az alkalmazás indításakor.
 
 **Kedvencek:** Gyorsan ugorjon kedvencként megjelölt fájlokhoz és mappákhoz – beleértve a mélyen beágyazott felhőmappákat is.
 
-**Kapcsolatok:** Ezen a képernyőn könnyedén csatlakoztathat felhőtároló szolgáltatásokat, mint az iCloud Drive, Google Drive, MEGA, OneDrive és Dropbox, valamint számítógépét és személyes NAS-át. A képernyő tetején szintén látható egy **Gyorselérés** lista a kedvencekhez hozzáadott felhőmappákkal az egy koppintásos hozzáféréshez.
+**Fájlok:** Egyetlen lap a felhőbeli és helyi fájlokhoz. Ezen a képernyőn könnyedén csatlakoztathat felhőtároló szolgáltatásokat, mint az iCloud Drive, Google Drive, MEGA, OneDrive és Dropbox, valamint számítógépét és személyes NAS-át (**Felhőtárhely** és **Helyi hálózat** szakasz). A képernyő tetején egy **Gyors hozzáférés** lista is látható a kedvencekhez hozzáadott mappákkal az egy koppintásos hozzáféréshez. Itt keresheti meg és kezelheti a letöltött fájlokat is, és számos fájlkezelési művelettel szerkesztheti őket. Az átviteli sor eléréséhez lépjen a **Beállítások → Fájlkezelő → Fájlátviteli feladatok** menübe; amíg átvitelek futnak, a navigációs sávon egy **Fájlátvitelek** gomb is megjelenik.
 
-**Helyi fájlok:** Könnyedén megkeresheti és kezelheti a letöltött fájlokat, az átviteli sor feletti ellenőrzéssel együtt. Ezeket a helyi fájlokat számos fájlkezelési művelettel szerkesztheti. Az átviteli sor eléréséhez koppintson a "Helyi fájlok" képernyő bal felső sarkában lévő forgó nyíl ikonra.
+A helyi fájlok két kategóriára vannak osztva: **Fájlok ebben az alkalmazásban**, amely megjeleníti a helyi fájlokat az alkalmazás Dokumentumok könyvtárában, és **Fájlok ezen az iPad/iPhone/Mac eszközön**, amely az eszközön, de az alkalmazás Documents könyvtárán kívül elhelyezkedő helyi fájlokat mutatja.
 
-A Helyi fájlok szakasz két kategóriára van osztva: **Az alkalmazás fájljai**, amely megjeleníti a helyi fájlokat az alkalmazás Documents könyvtárában, és **Fájlok ezen az iPad/iPhone/Mac eszközön**, amely az eszközön, de az alkalmazás Documents könyvtárán kívül elhelyezkedő helyi fájlokat mutatja.
+**Beállítások:** Módosítsa az alkalmazás beállításait, beleértve az audiocímke-szerkesztőt (albumborító méretezés, ID3v2.4 / duplikált címkék, gombok a főképernyőn), a fájlkezelőt, a Wi-Fi Drive-ot, a jelszót, a személyre szabást (téma, lapsáv elemei, lista sűrűsége, helyi menü stílusa), az ablak beállításokat (iPad/Mac) és a nyelvet.
 
-**Beállítások:** Módosítsa az alkalmazás beállításait, beleértve a fájlkezelőt, a tag szerkesztő beállításait (albumborító méretezés, ID3v2.4 / duplikált tagek, főképernyő gombok), Wi-Fi Drive-ot, személyre szabást (alkalmazás ikon, téma, lista sűrűsége, helyi menü stílusa), nyelvet, jelszót, akadálymentesítést és ablak beállításokat (iPad/Mac).
-
-**Tag szerkesztő:** A tag szerkesztő akkor nyílik meg, amikor egy fájlra koppint, vagy kiválasztja az "Audio tagek szerkesztése" opciót a menüből. iPaden és Macen a tag szerkesztő a fő osztott nézet részletes oldalaként jelenik meg, így jobbra marad, miközben a bal oldalon navigál a fájlok között.
+**Szerkesztő:** A tag szerkesztő lapja. iPhone-on ez a lap nyílik meg az alkalmazás indításakor, és a tag szerkesztő akkor is megnyílik, amikor egy fájlra koppint, vagy kiválasztja az "Audiocímkék szerkesztése" opciót a menüből. iPaden és Macen a tag szerkesztő a fő osztott nézet részletes oldalaként jelenik meg, így jobbra marad, miközben a bal oldalon navigál a fájlok között.
 
 ## További műveletek
 
@@ -69,12 +67,12 @@ Ugyanez a gesztus működik a mappa saját cím sávján is a képernyő jobb fe
 
 A pontos lista az elemtől függ, de általában az alábbi műveleteket láthatja:
 
-- **Audio tagek szerkesztése** — a fájl megnyitása a beépített tag szerkesztőben.
+- **Audiocímkék szerkesztése** — a fájl megnyitása a beépített tag szerkesztőben.
 - **Hozzáadás a kedvencekhez** — a fájl vagy mappa rögzítése a Kedvencek lapra.
 - **Letöltés** — felhőfájl vagy mappa letöltése offline használathoz; a letöltések az átviteli sorban jelennek meg.
 - **Feltöltés** — helyi fájl vagy mappa feltöltése csatlakoztatott felhőszolgáltatásba.
 - **Átnevezés / Áthelyezés / Másolás** — a fájl kezelése az eredeti tárhelyen.
-- **Megnyitás más alkalmazásban** — a fájl exportálása egy másik alkalmazásba a rendszer megosztási lapon keresztül.
+- **Megnyitás itt:** — a fájl exportálása egy másik alkalmazásba a rendszer megosztási lapon keresztül.
 - **Megjelenítés Finderben** *(Mac és "Fájlok ezen a Macen")* — a fájl megjelenítése Finderben.
 - **Törlés** — a fájl eltávolítása az aktuális helyéről. Ez a művelet visszafordíthatatlan.
 

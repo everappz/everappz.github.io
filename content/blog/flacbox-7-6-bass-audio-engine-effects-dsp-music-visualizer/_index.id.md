@@ -47,10 +47,10 @@ Untuk **file lokal Anda, Flacbox memindai pustaka Anda terlebih dahulu** sehingg
 
 Empat prasetel mencakup kasus umum:
 
-- **Ringan** — penyeragaman lembut (target −20 LUFS, hingga +6 dB peningkatan).
-- **Standar** — pengaturan bawaan, loudness ala streaming (target −16 LUFS, hingga +12 dB peningkatan untuk trek yang pelan).
-- **Kuat** — pencocokan agresif untuk pustaka yang sangat campur aduk (target −14 LUFS, hingga +18 dB).
-- **Malam** — lebih pelan dan konsisten untuk mendengarkan malam hari bervolume rendah (target −23 LUFS).
+- **Light** — penyeragaman lembut (target −20 LUFS, hingga +6 dB peningkatan).
+- **Standard** — pengaturan bawaan, loudness ala streaming (target −16 LUFS, hingga +12 dB peningkatan untuk trek yang pelan).
+- **Strong** — pencocokan agresif untuk pustaka yang sangat campur aduk (target −14 LUFS, hingga +18 dB).
+- **Night** — lebih pelan dan konsisten untuk mendengarkan malam hari bervolume rendah (target −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Rangkaian Efek Audio Baru
 
@@ -63,8 +63,8 @@ Flacbox 7.6 menambahkan rangkaian **sebelas efek audio real-time** yang dapat An
 - **Flanger** — efek "whoosh" menyapu ala pesawat jet yang dihasilkan oleh delay pendek termodulasi.
 - **Phaser** — gerakan berputar yang halus di seluruh spektrum frekuensi.
 - **Auto-wah** — sapuan filter yang digerakkan envelope yang bereaksi terhadap dinamika musik.
-- **Distorsi** — dari kehangatan dan kekasaran halus hingga karakter lo-fi penuh.
-- **Kompresor** — meratakan bagian yang keras dan pelan untuk suara yang lebih terkendali dan menonjol.
+- **Distortion** — dari kehangatan dan kekasaran halus hingga karakter lo-fi penuh.
+- **Compressor** — meratakan bagian yang keras dan pelan untuk suara yang lebih terkendali dan menonjol.
 - **Rotasi stereo** — menggerakkan suara di sekitar bidang stereo untuk citra yang luas dan bergerak.
 - **Crossfeed** — mencampur sedikit dari masing-masing kanal ke kanal lainnya sehingga rekaman dengan panning ekstrem terdengar **lebih alami di headphone**, lebih dekat dengan cara Anda mendengar speaker sungguhan di sebuah ruangan.
 
@@ -89,7 +89,7 @@ Bagi pendengar yang ingin mendalami lebih jauh, Flacbox 7.6 memperkenalkan **pro
 11. **Tremolo** — modulasi volume yang berirama.
 12. **Delay** — echo tingkat DSP yang dapat Anda tempatkan di mana saja dalam rantai.
 13. **Ring modulator** — tekstur metalik, seperti lonceng, dan eksperimental.
-14. **Lebar stereo** — mempersempit atau memperlebar citra stereo.
+14. **Stereo width** — mempersempit atau memperlebar citra stereo.
 
 Bersama dengan [equalizer 10 pita](#refreshed-design) dan [rangkaian efek](#new-audio-effects-suite), prosesor DSP mengubah Flacbox menjadi **workstation audio seluler** sejati untuk pustaka lossless Anda.
 
@@ -152,7 +152,7 @@ Flacbox tetap menjadi pemutar hi-res dan lossless, menangani **FLAC, DSD, APE, A
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara kerja penyeragaman volume otomatis di Flacbox?" closed="true" %}}
-Flacbox 7.6 menggunakan **pengukuran loudness EBU R128** (standar ITU-R BS.1770) untuk menjaga trek dari album berbeda pada volume yang dirasakan konsisten, sehingga Anda tidak perlu menyesuaikan volume di antara lagu. Untuk **file lokal, pustaka Anda dipindai terlebih dahulu** sehingga pemutaran dimulai sudah dalam keadaan seragam — tidak ada jeda saat aplikasi mengukur loudness setelah trek dimulai. Empat prasetel tersedia — **Ringan** (−20 LUFS), **Standar** (−16 LUFS), **Kuat** (−14 LUFS), dan **Malam** (−23 LUFS) — dan berfungsi di seluruh pustaka campuran, kompilasi, dan sesi acak.
+Flacbox 7.6 menggunakan **pengukuran loudness EBU R128** (standar ITU-R BS.1770) untuk menjaga trek dari album berbeda pada volume yang dirasakan konsisten, sehingga Anda tidak perlu menyesuaikan volume di antara lagu. Untuk **file lokal, pustaka Anda dipindai terlebih dahulu** sehingga pemutaran dimulai sudah dalam keadaan seragam — tidak ada jeda saat aplikasi mengukur loudness setelah trek dimulai. Empat prasetel tersedia — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS), dan **Night** (−23 LUFS) — dan berfungsi di seluruh pustaka campuran, kompilasi, dan sesi acak.
 {{% /ls-details %}}
 
 {{% ls-details title="Efek audio apa saja yang ada di Flacbox 7.6?" closed="true" %}}

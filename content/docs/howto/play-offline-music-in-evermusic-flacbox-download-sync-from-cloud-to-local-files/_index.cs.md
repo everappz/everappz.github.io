@@ -37,11 +37,11 @@ Naše hudební aplikace nabízejí dva hlavní způsoby zpřístupnění hudby o
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
    - Složka bude stažena do adresáře **Dokumenty** aplikace.
-   - Pro kontrolu průběhu stahování přejděte na obrazovku **Přenosy souborů** klepnutím na ikonu rotujících šipek v levém horním rohu obrazovky lokálních souborů.
+   - Pro kontrolu průběhu stahování přejděte na obrazovku **Přenos souborů** klepnutím na ikonu rotujících šipek v levém horním rohu obrazovky lokálních souborů.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Všechny stažené soubory najdete ve složce **Dokumenty** - **Stáhnout** nebo ve vaší vlastní složce pro stahování, pokud je nakonfigurována v nastavení aplikace.
+   - Všechny stažené soubory najdete ve složce **Dokumenty** - **Stažené soubory** nebo ve vaší vlastní složce pro stahování, pokud je nakonfigurována v nastavení aplikace.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -66,7 +66,7 @@ Naše hudební aplikace nabízejí dva hlavní způsoby zpřístupnění hudby o
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - Aplikace prohledá všechny skladby v seznamu skladeb a stáhne je do složky Lokální soubory - Offline složky - Seznamy skladeb - [Název seznamu skladeb].
+   - Aplikace prohledá všechny skladby v seznamu skladeb a stáhne je do složky Lokální soubory - Offline složky - Playlisty - [Název seznamu skladeb].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -92,23 +92,23 @@ Naše hudební aplikace nabízejí dva hlavní způsoby zpřístupnění hudby o
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrace s hudební knihovnou:**
-   - Všechny stažené soubory jsou přidány do hudební knihovny. Spravujte nastavení hudební knihovny klepnutím na nabídku dalších akcí v pravém horním rohu sekce hudební knihovny a výběrem **Nastavení**.
+   - Všechny stažené soubory jsou přidány do hudební knihovny. Spravujte nastavení hudební knihovny klepnutím na nabídku dalších akcí v pravém horním rohu sekce Knihovna a výběrem **Nastavení**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Použití mezipaměti audio přehrávače
 
-Poslední možností pro stahování cloudových souborů je použití mezipaměti audio přehrávače. Takto to funguje: povolte mezipaměť audio přehrávače v nastavení aplikace (Audio přehrávač > Mezipaměť audio přehrávače).
+Poslední možností pro stahování cloudových souborů je použití mezipaměti audio přehrávače. Takto to funguje: povolte mezipaměť audio přehrávače v nastavení aplikace (Audio přehrávač > Mezipaměť přehrávání).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Nastavte velikost mezipaměti tak, aby se staré soubory automaticky odstraňovaly a nové soubory se stahovaly do složky Lokální soubory > Audio přehrávač. Když začnete přehrávat hudbu z cloudu, aplikace automaticky předem stáhne další skladbu ve frontě, čímž zajistí plynulé přechody mezi skladbami.
+- Nastavte velikost mezipaměti tak, aby se staré soubory automaticky odstraňovaly a nové soubory se stahovaly do složky Místní soubory > Mezipaměť přehrávání. Když začnete přehrávat hudbu z cloudu, aplikace automaticky předem stáhne další skladbu ve frontě, čímž zajistí plynulé přechody mezi skladbami.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Povolení mezipaměti audio přehrávače:**
-   - Přejděte na **Nastavení** - Audio přehrávač - Mezipaměť audio přehrávače pro povolení mezipaměti.
-   - Nastavte velikost mezipaměti tak, aby se staré soubory automaticky odstraňovaly a nové soubory se stahovaly do složky Lokální soubory - Audio přehrávač.
+   - Přejděte na **Nastavení** - Audio přehrávač - Mezipaměť přehrávání pro povolení mezipaměti.
+   - Nastavte velikost mezipaměti tak, aby se staré soubory automaticky odstraňovaly a nové soubory se stahovaly do složky Místní soubory - Mezipaměť přehrávání.
    - Při přehrávání hudby z cloudu aplikace předem stáhne další skladbu pro zajištění plynulých přechodů.
 
 2. **Kontrola umístění mezipaměti:**

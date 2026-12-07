@@ -15,7 +15,7 @@ readingTime: 8
 ---
 
 
-Bagian File Lokal berfungsi sebagai pusat untuk mengelola file yang terletak di folder "Documents" aplikasi, serta file yang ditambahkan dari perangkat Anda, yang tersedia untuk pemutaran offline.
+Bagian File Lokal berfungsi sebagai pusat untuk mengelola file yang terletak di folder "Dokumen" aplikasi, serta file yang ditambahkan dari perangkat Anda, yang tersedia untuk pemutaran offline.
 
 Manajer file bawaan ini memungkinkan Anda mengedit file dan menawarkan berbagai metode untuk mengimpor file audio ke dalam aplikasi.
 
@@ -98,7 +98,7 @@ Anda dapat menampilkan atau menyembunyikan toolbar atas menggunakan gerakan gese
 
 Di dalam layar "File lokal", Anda akan menemukan beberapa folder khusus.
 
-## Unduh
+## Unduhan
 
 Semua file yang diunduh dari layanan penyimpanan cloud akan muncul di sini secara default. Anda dapat menyesuaikan perilaku ini di pengaturan aplikasi.
 
@@ -113,7 +113,7 @@ Tempatkan file di folder ini, dan file tersebut akan disinkronkan di semua peran
 ## Folder offline
 
 Ketika Anda membuat playlist, album, artis, atau folder online tersedia untuk penggunaan offline, semua file tersebut akan diunduh ke folder ini.  
-Jika Anda perlu menonaktifkan mode offline untuk item tertentu, Anda dapat menggunakan menu lebih banyak tindakan atau menghapus folder yang sesuai yang terletak di "Folder offline."
+Jika Anda perlu menonaktifkan mode offline untuk item tertentu, Anda dapat menggunakan menu Tindakan lainnya atau menghapus folder yang sesuai yang terletak di "Folder offline."
 
 ## Dua Bagian yang Berbeda
 
@@ -125,7 +125,7 @@ Menampilkan file dan folder yang disimpan di direktori Documents aplikasi dan iC
 
 ## File di iPhone/iPad/Mac ini
 
-Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih "Buka file..." untuk memilih file atau "Buka folder..." untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke konten folder. Gunakan item menu "Hubungkan folder" dan pilih folder yang terletak di perangkat Anda. Ketuk "Selesai" dan aplikasi akan membuat tautan ke folder tersebut dengan akses baca/tulis dan Anda dapat mengelola file langsung dari aplikasi ini. Untuk memutuskan koneksi folder yang terletak di perangkat Anda, ketuk tombol "Lebih banyak tindakan" dan pilih "Putuskan Koneksi".
+Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih "Buka file..." untuk memilih file atau "Buka folder..." untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke konten folder. Gunakan item menu "Hubungkan folder" dan pilih folder yang terletak di perangkat Anda. Ketuk "Selesai" dan aplikasi akan membuat tautan ke folder tersebut dengan akses baca/tulis dan Anda dapat mengelola file langsung dari aplikasi ini. Untuk memutuskan koneksi folder yang terletak di perangkat Anda, ketuk tombol "Tindakan lainnya" dan pilih "Putuskan Koneksi".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="File di iPhone / iPad / Mac ini" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -135,7 +135,7 @@ Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda
 
 Instruksi terperinci tentang cara menghubungkan flash drive USB ke iPhone Anda dan mendengarkan musik atau mengelola file yang ada di dalamnya tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
-## Lebih Banyak Tindakan
+## Tindakan lainnya
 
 Menu lebih banyak tindakan untuk folder yang saat ini dibuka terletak di sudut kanan atas dan menyediakan akses ke berbagai tindakan.
 
@@ -148,7 +148,7 @@ Menu lebih banyak tindakan untuk folder yang saat ini dibuka terletak di sudut k
 
 ## Mode Pemilihan
 
-Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol lebih banyak tindakan "..." di bilah navigasi di sudut kanan atas lalu pilih item menu "Pilih". Ini akan menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centangnya. Anda dapat melakukan tindakan berikut pada file yang dipilih.
+Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol Tindakan lainnya "..." di bilah navigasi di sudut kanan atas lalu pilih item menu "Pilih". Ini akan menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centangnya. Anda dapat melakukan tindakan berikut pada file yang dipilih.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tindakan Mode Pemilihan untuk File Lokal" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
@@ -156,8 +156,8 @@ Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk 
 
 - **Putar berikutnya:** Tambahkan file atau folder yang dipilih ke bagian atas antrean pemutar dengan urutan pengurutan saat ini.
 - **Putar nanti:** Tambahkan file atau folder yang dipilih ke bagian bawah antrean pemutar dengan urutan pengurutan saat ini.
-- **Tambahkan ke Perpustakaan Musik:** Sertakan file atau folder yang dipilih di perpustakaan musik.
-- **Tambahkan ke Daftar Putar:** Tambahkan file atau folder yang dipilih ke daftar putar.
+- **Tambahkan ke perpustakaan:** Sertakan file atau folder yang dipilih di perpustakaan musik.
+- **Tambahkan ke daftar putar:** Tambahkan file atau folder yang dipilih ke daftar putar.
 - **Salin:** Buat salinan file atau folder yang dipilih.
 - **Unggah:** Unggah file atau folder yang dipilih ke penyimpanan jarak jauh.
 - **Pindah:** Pindahkan file atau folder yang dipilih ke lokasi lain di perangkat.
@@ -171,10 +171,10 @@ Untuk setiap file atau folder di aplikasi, beberapa tindakan tersedia, dapat dia
 - **Putar semua:** Ganti antrean pemutar dengan item dari folder yang dipilih.
 - **Putar berikutnya:** Tambahkan file atau folder ke bagian atas antrean pemutar.
 - **Putar nanti:** Tambahkan file atau folder ke bagian bawah antrean pemutar.
-- **Tambahkan ke Perpustakaan Musik:** Sertakan file atau folder yang dipilih di perpustakaan musik.
-- **Tambahkan ke Daftar Putar:** Tambahkan file atau folder ke daftar putar. Jika Anda membuat daftar putar dari folder, nama daftar putar akan ditetapkan secara otomatis.
+- **Tambahkan ke perpustakaan:** Sertakan file atau folder yang dipilih di perpustakaan musik.
+- **Tambahkan ke daftar putar:** Tambahkan file atau folder ke daftar putar. Jika Anda membuat daftar putar dari folder, nama daftar putar akan ditetapkan secara otomatis.
 - **Tambahkan ke Favorit:** Tandai file atau folder yang dipilih sebagai favorit.
-- **Mengedit tag audio:** Buka editor tag bawaan untuk mengubah tag audio untuk file yang dipilih.
+- **Edit tag audio:** Buka editor tag bawaan untuk mengubah tag audio untuk file yang dipilih.
 - **Ganti Nama:** Ubah nama file atau folder yang dipilih.
 - **Pindah:** Pindahkan file atau folder yang dipilih ke lokasi lain di perangkat.
 - **Salin:** Buat salinan file atau folder yang dipilih.
@@ -201,7 +201,7 @@ Instruksi terperinci tentang Cara Memutar Musik Offline di Evermusic & Flacbox: 
 
 ## Pengaturan Manajer File
 
-Hampir setiap perilaku layar File Lokal — dari bandwidth jaringan hingga tempat landing unduhan hingga cara thumbnail di-cache — dapat dikonfigurasi di **Pengaturan → Manajer file**. Buka kapan pun Anda ingin menyesuaikan kecepatan transfer, menghemat ruang penyimpanan, atau membatasi aplikasi hanya ke Wi-Fi.
+Hampir setiap perilaku layar File Lokal — dari bandwidth jaringan hingga tempat landing unduhan hingga cara thumbnail di-cache — dapat dikonfigurasi di **Pengaturan → Pengelola file**. Buka kapan pun Anda ingin menyesuaikan kecepatan transfer, menghemat ruang penyimpanan, atau membatasi aplikasi hanya ke Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Layar Pengaturan Manajer File" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,7 +209,7 @@ Hampir setiap perilaku layar File Lokal — dari bandwidth jaringan hingga tempa
 
 Layar ini mengekspos setiap opsi yang dikelompokkan ke dalam bagian yang diberi label jelas:
 
-### Transfer file (jenis jaringan)
+### Jenis jaringan untuk transfer file
 
 Pilih bagaimana unduhan dan unggahan diizinkan menggunakan jaringan:
 
@@ -232,23 +232,24 @@ Ketika diaktifkan, unduhan berlanjut bahkan setelah Anda meletakkan Evermusic di
 
 Tentukan tujuan default untuk unduhan cloud:
 
-- **Unduh:** *(default)* Semua unduhan mendarat di folder **File Lokal → Unduh**.
-- **Selalu tanya:** Evermusic meminta Anda memilih folder tujuan untuk setiap unduhan. Berguna jika Anda mengatur perpustakaan berdasarkan folder artis atau genre di perangkat.
+- **Unduhan:** *(default)* Semua unduhan mendarat di folder **File Lokal → Unduhan**.
+- **Tanya setiap kali:** Evermusic meminta Anda memilih folder tujuan untuk setiap unduhan. Berguna jika Anda mengatur perpustakaan berdasarkan folder artis atau genre di perangkat.
 - **Folder kustom:** Pilih folder tertentu sekali dan setiap unduhan akan mendarat di sana sampai Anda mengubah pengaturan.
 
 ### Folder offline yang disinkronkan
 
-Menampilkan setiap folder yang telah Anda tandai sebagai "Tersedia offline" dan memungkinkan Anda mengelolanya. Ketuk folder untuk memicu sinkronisasi secara manual, menampilkan lokasinya, atau **Nonaktifkan mode offline** untuk berhenti memantaunya dan menghapus salinan lokal. Baca lebih lanjut tentang mode offline [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Menampilkan setiap folder yang telah Anda tandai dengan "Aktifkan mode offline" dan memungkinkan Anda mengelolanya. Ketuk folder untuk memicu sinkronisasi secara manual, menampilkan lokasinya, atau **Nonaktifkan mode offline** untuk berhenti memantaunya dan menghapus salinan lokal. Baca lebih lanjut tentang mode offline [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interval waktu (sinkronisasi offline)
+### Interval sinkronisasi folder offline
 
 Memilih seberapa sering aplikasi memeriksa folder offline untuk perubahan:
 
 - **Segera:** Folder offline disinkronkan setiap kali Anda membuka aplikasi.
-- **15 / 30 / 60 menit:** Pemeriksaan berkala saat aplikasi aktif.
-- **Manual:** Sinkronisasi hanya saat Anda mengetuk tindakan **Sinkronkan** pada folder.
+- **15 menit hingga 1 tahun:** Pemeriksaan berkala saat aplikasi aktif.
 
-### Tampilkan nama file lengkap
+Untuk menyinkronkan folder kapan saja, ketuk tindakan **Sinkronkan** pada folder tersebut.
+
+### Tampilkan semua ekstensi nama file
 
 Ketika diaktifkan, manajer file menampilkan nama file lengkap termasuk ekstensi (mis. `Song Title - Artist.flac`). Nonaktifkan untuk menyembunyikan ekstensi dan menampilkan nama yang lebih pendek dan lebih bersih. Berguna saat bekerja dengan format audio campuran atau file non-audio.
 
@@ -256,24 +257,23 @@ Ketika diaktifkan, manajer file menampilkan nama file lengkap termasuk ekstensi 
 
 Mengalihkan seluruh aplikasi antara mode baca-tulis dan hanya baca untuk akun cloud yang terhubung. Ketika **mode hanya baca** diaktifkan, setiap tindakan destruktif (ganti nama, pindah, hapus, unggah, edit tag audio) disembunyikan dari antarmuka pengguna untuk file online — jaring pengaman yang bagus jika Anda khawatir tentang kehilangan data tidak sengaja di perpustakaan keluarga bersama atau cloud kerja. File lokal tetap dapat diedit sepenuhnya terlepas dari pengaturan ini.
 
-### Salin file saat membuka
+### Saat membuka file eksternal di aplikasi ini
 
 Mengontrol apa yang terjadi ketika Anda membuka file audio dari aplikasi lain (mis. melalui aplikasi Files, lampiran Mail, AirDrop, atau ekstensi Berbagi):
 
-- **Selalu tanya:** Evermusic meminta setiap kali apakah akan menyalin file ke folder Documents aplikasi atau membukanya di tempat.
-- **Selalu salin:** File diimpor ke bagian File Lokal → Unduh, menjadi salinan lokal permanen.
-- **Buka di tempat:** File tetap di lokasi aslinya dan Evermusic mengaksesnya melalui referensi. Tautan menghilang jika sumber dihapus.
+- **Selalu salin file saat membuka:** File diimpor ke bagian File Lokal → Unduhan, menjadi salinan lokal permanen.
+- **Jangan salin file saat membuka:** File tetap di lokasi aslinya dan Evermusic mengaksesnya melalui referensi. Tautan menghilang jika sumber dihapus.
 
 ### Thumbnail untuk file
 
 Mengelola thumbnail yang di-cache (artwork album, waveform audio, pratinjau gambar) yang ditampilkan di sebelah file:
 
 - **Muat thumbnail untuk file online:** Aktifkan apakah thumbnail diambil untuk file di cloud. Nonaktifkan untuk mengurangi penggunaan data pada koneksi lambat.
-- **Jenis jaringan (thumbnail):** Batasi pemuatan thumbnail ke Wi-Fi atau izinkan data seluler.
+- **Jenis jaringan untuk thumbnail file:** Batasi pemuatan thumbnail ke Wi-Fi atau izinkan data seluler.
 - **Tampilkan di folder:** Tampilkan folder cache thumbnail sehingga Anda dapat memeriksa apa yang tersimpan.
 - **Hapus semua:** Hapus setiap thumbnail yang di-cache untuk mengklaim kembali ruang penyimpanan. Aplikasi akan meregenerasi thumbnail saat Anda membuka kembali folder.
 
-### Hapus file sementara
+### File sementara
 
 Mengosongkan folder cache aplikasi (buffer audio, unduhan setengah selesai, pratinjau gambar, artwork yang didekode). Tombol menampilkan ukuran cache saat ini sehingga Anda tahu berapa banyak yang akan Anda dapatkan kembali. Aman untuk dijalankan kapan saja — Evermusic meregenerasi apa pun yang diperlukan pada pemutaran berikutnya.
 
@@ -282,5 +282,5 @@ Mengosongkan folder cache aplikasi (buffer audio, unduhan setengah selesai, prat
 Dengan membuka Pengaturan aplikasi dan masuk ke Personalisasi, Anda dapat mengkonfigurasi gaya layar File Lokal.  
 Opsi yang tersedia adalah
 
-- **Menu polos:** Menampilkan folder yang terletak di direktori Documents aplikasi.
-- **Menu berkelompok:** Menampilkan konten layar dikelompokkan berdasarkan kategori.
+- **Menu biasa:** Menampilkan folder yang terletak di direktori Documents aplikasi.
+- **Menu tergrup:** Menampilkan konten layar dikelompokkan berdasarkan kategori.

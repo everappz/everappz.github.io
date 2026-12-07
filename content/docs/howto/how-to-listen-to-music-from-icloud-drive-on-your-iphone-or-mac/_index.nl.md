@@ -85,7 +85,7 @@ Nu je de benodigde app hebt geïnstalleerd, volg je deze stappen om iCloud Drive
 **Voor iOS:**
 
 1. Open de app en navigeer naar het tabblad "Verbindingen".
-2. Tik op "Verbind een cloudservice."
+2. Tik op "Cloudopslag verbinden."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="verbind een cloudservice" width="400" >}}
 
@@ -101,7 +101,7 @@ Nu je de benodigde app hebt geïnstalleerd, volg je deze stappen om iCloud Drive
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="selecteer bestanden in iCloud Drive-map" width="400"  >}}
 
-6. Zodra je de map hebt geselecteerd, verschijnt deze in het gedeelte "Cloudservices".
+6. Zodra je de map hebt geselecteerd, verschijnt deze in het gedeelte "Cloudopslag".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="verbonden iCloud Drive-map in het verbindingenscherm" width="400"  >}}
 
@@ -116,7 +116,7 @@ Nu je de benodigde app hebt geïnstalleerd, volg je deze stappen om iCloud Drive
 **Voor MacOS:**
 
 1. Start de app en klik op "Alle Verbindingen" in de linker zijbalk.
-2. Selecteer "Verbind een cloudservice" om te beginnen met het toevoegen van een cloudservice.
+2. Selecteer "Cloudopslag verbinden" om te beginnen met het toevoegen van een cloudopslag.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="alle verbindingen menu-item op Mac-scherm" width="600"  >}}
 
@@ -136,7 +136,7 @@ Nu je de benodigde app hebt geïnstalleerd, volg je deze stappen om iCloud Drive
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="kies bestanden in iCloud Drive-map" width="600"  >}}
 
-7. De geselecteerde map verschijnt nu in het scherm "Alle Verbindingen" onder het gedeelte "Cloudservices".
+7. De geselecteerde map verschijnt nu in het scherm "Alle Verbindingen" onder het gedeelte "Cloudopslag".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="alle verbindingen-scherm met verbonden iCloud Drive-map" width="600"  >}}
 
@@ -152,11 +152,11 @@ Door deze stappen te volgen, kun je genieten van je muziek rechtstreeks vanuit i
 
 ## Nummers van iCloud Drive toevoegen aan de Muziekbibliotheek
 
-Je kunt ook nummers van je iCloud Drive toevoegen aan de "Muziekbibliotheek" en alle tracks worden gegroepeerd op Artiest, Album, Genre en Componist nadat de applicatie klaar is met het lezen van de trackmetadata.
+Je kunt ook nummers van je iCloud Drive toevoegen aan de "Bibliotheek" en alle tracks worden gegroepeerd op Artiest, Album, Genre en Componist nadat de applicatie klaar is met het lezen van de trackmetadata.
 
-1. Om muziek toe te voegen aan je "Muziekbibliotheek", selecteer je het menu-item "Alle Muziekbibliotheek" in de linker zijbalk.
-2. Tik op de drie puntjes in de rechterbovenhoek van het scherm "Muziekbibliotheek".
-3. Selecteer het menu-item "+ Muziek toevoegen" om de bestandskiezer te openen.
+1. Om muziek toe te voegen aan je "Bibliotheek", selecteer je het menu-item "Alle Bibliotheek" in de linker zijbalk.
+2. Tik op de drie puntjes in de rechterbovenhoek van het scherm "Bibliotheek".
+3. Selecteer het menu-item "+ Bestanden toevoegen" om de bestandskiezer te openen.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="muziek toevoegen aan bibliotheek" caption="Muziek toevoegen aan bibliotheek" width="600" >}}
 
@@ -179,7 +179,7 @@ Je kunt ook iCloud-bestanden aan een afspeellijst toevoegen en de nummervolgorde
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="nummers toevoegen aan een afspeellijst" caption="Nummers toevoegen aan een afspeellijst" width="600" >}}
 
-5. Selecteer op het volgende scherm de bestanden die je aan een afspeellijst wilt toevoegen en tik op de knop "Voltooid" om de selectie te bevestigen.
+5. Selecteer op het volgende scherm de bestanden die je aan een afspeellijst wilt toevoegen en tik op de knop "Gereed" om de selectie te bevestigen.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="selecteer nummers voor een afspeellijst" caption="Selecteer nummers voor een afspeellijst" width="600" >}}
 
@@ -187,15 +187,15 @@ Je kunt ook iCloud-bestanden aan een afspeellijst toevoegen en de nummervolgorde
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="afspeellijst met toegevoegde iCloud Drive-nummers" caption="Afspeellijst met toegevoegde iCloud Drive-nummers" width="600" >}}
 
-Als je de optie "Audiospelerstatus opslaan" hebt ingeschakeld in de Instellingen van de applicatie, wordt de afspeelpositie opgeslagen voor al je mappen/albums/afspeellijsten tussen app-lanceringen. Om de afspeelpositie te herstellen, open je een afspeellijst en tik je op de knop "Afspelen hervatten".
+Als je de optie "Afspeelwachtrij opslaan" hebt ingeschakeld in de Instellingen van de applicatie, wordt de afspeelpositie opgeslagen voor al je mappen/albums/afspeellijsten tussen app-lanceringen. Om de afspeelpositie te herstellen, open je een afspeellijst en tik je op de knop "Afspelen voortzetten".
 
 "Alles afspelen" - start een nieuwe audiospelerwachtrij en nummers worden één voor één afgespeeld vanaf het eerste nummer (als de shufflemodus is uitgeschakeld).
 
-"Alles shuffelen" - start een nieuwe audiospelerwachtrij en shuffle alle nummers uit deze afspeellijst voordat het afspelen begint.
+"Alles shufflen" - start een nieuwe audiospelerwachtrij en shuffle alle nummers uit deze afspeellijst voordat het afspelen begint.
 
 ## Streamingproblemen oplossen
 
-Soms kun je problemen ondervinden bij het streamen van muziek vanuit je iCloud-map. In dat geval raden we aan de audiospelercache in te schakelen. Deze functie downloadt het volgende nummer vooraf terwijl het huidige wordt afgespeeld, wat zorgt voor soepele overgangen zonder onderbrekingen. Om de audiospelercache in te schakelen, ga je naar Instellingen -> Audiospeler -> Audiospelercache -> Inschakelen. Je kunt ook de cachegrootte instellen zodat oude tracks worden verwijderd en de cache binnen de limiet op je apparaat blijft.
+Soms kun je problemen ondervinden bij het streamen van muziek vanuit je iCloud-map. In dat geval raden we aan de audiospelercache in te schakelen. Deze functie downloadt het volgende nummer vooraf terwijl het huidige wordt afgespeeld, wat zorgt voor soepele overgangen zonder onderbrekingen. Om de audiospelercache in te schakelen, ga je naar Instellingen -> Audiospeler -> Afspeelcache en schakel je Afspeelcache in. Je kunt ook de cachegrootte instellen zodat oude tracks worden verwijderd en de cache binnen de limiet op je apparaat blijft.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="audiospelercache inschakelen in instellingen" caption="Audiospelercache inschakelen in instellingen" width="600" >}}
 

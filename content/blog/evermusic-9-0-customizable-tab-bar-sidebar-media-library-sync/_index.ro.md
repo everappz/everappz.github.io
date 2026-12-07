@@ -20,11 +20,11 @@ authors:
 
 ## Salutare tuturor!
 
-Evermusic 9.0 este gata de descărcat. Această actualizare înseamnă să faceți aplicația a voastră. Voi decideți ce file vedeți, cum sunt ordonate și cât din ecran ocupă interfața. Am făcut și Biblioteca media mai inteligentă, am reîmprospătat tot aspectul pentru cele mai noi modele de iPhone și iPad și am ordonat Setările, astfel încât totul să fie mai ușor de găsit.
+Evermusic 9.0 este gata de descărcat. Această actualizare înseamnă să faceți aplicația a dumneavoastră. Dumneavoastră decideți ce file vedeți, cum sunt ordonate și cât din ecran ocupă interfața. Am făcut și Biblioteca media mai inteligentă, am reîmprospătat tot aspectul pentru cele mai noi modele de iPhone și iPad și am ordonat Setările, astfel încât totul să fie mai ușor de găsit.
 
 ## Bară de file și bară laterală personalizabile
 
-Cea mai mare schimbare din 9.0 este că aranjarea principală este acum a voastră, pentru a o modela. Bara de file din partea de jos a iPhone-ului și bara laterală de pe iPad nu mai sunt fixe. Voi alegeți ce și unde se află.
+Cea mai mare schimbare din 9.0 este că aranjarea principală este acum a dumneavoastră, pentru a o modela. Bara de file din partea de jos a iPhone-ului și bara laterală de pe iPad nu mai sunt fixe. Dumneavoastră alegeți ce și unde se află.
 
 - **Reordonați și editați filele.** Alegeți ce elemente apar în bara de file și în bara laterală, apoi aranjați-le în ordinea preferată. Trageți-le până când aplicația se potrivește cu felul în care ascultați cu adevărat.
 - **Adăugați elemente suplimentare.** Aduceți mai mult din aplicație la suprafață. Dacă deschideți același ecran în fiecare zi, puneți-l la o atingere distanță.
@@ -41,9 +41,9 @@ Găsirea unui fișier într-un cont cloud mare însemna, odinioară, multă deru
 
 Biblioteca media este locul în care Evermusic păstrează piesele, albumele, artiștii și listele de redare împreună, într-un singur loc organizat. Versiunea 9.0 o face mai capabilă și mai fiabilă.
 
-- **Folderele externe pot sincroniza în Biblioteca media.** Folderele pe care le păstrați în afara aplicației, cum ar fi un folder de pe o unitate externă sau o altă locație de pe dispozitiv, pot acum alimenta Biblioteca media. Piesele voastre apar alături de tot restul, cu aceeași navigare și căutare.
-- **Sincronizare a metadatelor reconstruită cu un contor în timp real.** Când Evermusic citește titluri, artiști, albume și coperți din fișierele voastre, vedeți acum un total și un contor de elemente procesate care se actualizează pe măsură ce lucrează. Știți mereu cât de departe a ajuns sincronizarea și cât a mai rămas, în loc să priviți un indicator rotativ.
-- **Multe remedieri de fiabilitate.** Am remediat o listă lungă de probleme atât la sincronizarea fișierelor locale, cât și a celor externe, astfel încât biblioteca voastră se construiește corect și rămâne corectă.
+- **Folderele externe pot sincroniza în Biblioteca media.** Folderele pe care le păstrați în afara aplicației, cum ar fi un folder de pe o unitate externă sau o altă locație de pe dispozitiv, pot acum alimenta Biblioteca media. Piesele dumneavoastră apar alături de tot restul, cu aceeași navigare și căutare.
+- **Sincronizare a metadatelor reconstruită cu un contor în timp real.** Când Evermusic citește titluri, artiști, albume și coperți din fișierele dumneavoastră, vedeți acum un total și un contor de elemente procesate care se actualizează pe măsură ce lucrează. Știți mereu cât de departe a ajuns sincronizarea și cât a mai rămas, în loc să priviți un indicator rotativ.
+- **Multe remedieri de fiabilitate.** Am remediat o listă lungă de probleme atât la sincronizarea fișierelor locale, cât și a celor externe, astfel încât biblioteca dumneavoastră se construiește corect și rămâne corectă.
 
 ## Design și aranjare
 
@@ -51,7 +51,7 @@ Evermusic 9.0 este conceput pentru cel mai nou hardware și cel mai recent aspec
 
 - **Suport complet pentru iPhone Duo.** Aplicația este complet pregătită pentru iPhone Duo pliabil. Aranjarea se adaptează la noile dimensiuni și forme, astfel încât totul se aliniază și nimic nu este tăiat. Bara de file, mini playerul, barele de sticlă superioară și inferioară și vizualizarea divizată se ajustează toate corect, atât pe ecranul interior, cât și pe cel exterior, așa că Evermusic se simte complet fie că îl folosiți pliat sau depliat.
 - **Fundaluri de sticlă și bare rafinate.** Suprafețele de sticlă translucidă și barele superioară și inferioară au fost ajustate, astfel încât textul să rămână lizibil, iar cadrul să pară ușor, nu greoi.
-- **Culori care se potrivesc cu sistemul.** Aspectul deschis și întunecat urmărește acum mai îndeaproape sistemul, așa că Evermusic se simte acasă lângă celelalte aplicații ale voastre, în ambele moduri.
+- **Culori care se potrivesc cu sistemul.** Aspectul deschis și întunecat urmărește acum mai îndeaproape sistemul, așa că Evermusic se simte acasă lângă celelalte aplicații ale dumneavoastră, în ambele moduri.
 - **Finisare a vizualizării divizate și a navigării.** Multe remedieri mai mici în vizualizarea divizată de pe iPad și în modul în care vă deplasați între ecrane, astfel încât tranzițiile sunt mai line, iar aranjările rămân stabile când rotiți sau redimensionați.
 
 ## Setări, reorganizate
@@ -67,24 +67,24 @@ Setările au crescut de-a lungul anilor, așa că le-am ordonat. Opțiunile au a
 
 ## Mai multe
 
-- **Scrobbling al artistului albumului în Last.fm.** O nouă opțiune trimite artistul albumului către Last.fm, ceea ce păstrează compilațiile și albumele cu mai mulți artiști ordonate în istoricul vostru de ascultare.
+- **Scrobbling al artistului albumului în Last.fm.** O nouă opțiune trimite artistul albumului către Last.fm, ceea ce păstrează compilațiile și albumele cu mai mulți artiști ordonate în istoricul dumneavoastră de ascultare.
 - **Remediere a coperților în Google Cast.** Coperta albumului se afișează acum corect când transmiteți către un dispozitiv Google Cast.
 - **Traduceri noi și actualizate.** Mai mult din aplicație se citește natural în mai multe limbi.
-- **Numeroase remedieri mai mici și îmbunătățiri de performanță** peste tot, pe baza e-mailurilor și a recenziilor voastre din App Store.
+- **Numeroase remedieri mai mici și îmbunătățiri de performanță** peste tot, pe baza e-mailurilor și a recenziilor dumneavoastră din App Store.
 
 ## De ce contează această actualizare
 
 Evermusic 9.0 este construit în jurul unei singure idei: aplicația ar trebui să se potrivească felului în care ascultați, nu invers.
 
-1. **O aranjare pe care o controlați.** Reordonați bara de file și bara laterală, adăugați elementele pe care le folosiți, restrângeți-le pe cele pe care nu le folosiți și minimizați bara de file pentru o vedere mai curată. Aplicația se îndoaie în sfârșit după obiceiurile voastre.
-2. **O bibliotecă mai inteligentă.** Folderele externe se sincronizează acum, sincronizarea metadatelor arată progres real, iar o listă lungă de remedieri de fiabilitate păstrează colecția voastră precisă.
+1. **O aranjare pe care o controlați.** Reordonați bara de file și bara laterală, adăugați elementele pe care le folosiți, restrângeți-le pe cele pe care nu le folosiți și minimizați bara de file pentru o vedere mai curată. Aplicația se îndoaie în sfârșit după obiceiurile dumneavoastră.
+2. **O bibliotecă mai inteligentă.** Folderele externe se sincronizează acum, sincronizarea metadatelor arată progres real, iar o listă lungă de remedieri de fiabilitate păstrează colecția dumneavoastră precisă.
 3. **Un aspect proaspăt, nativ.** Suportul complet pentru cele mai noi modele de iPhone și iPad și dispozitive pliabile, suprafețele de sticlă ajustate și culorile care se potrivesc cu sistemul fac Evermusic să pară potrivit pe hardware-ul de astăzi.
 
 ## Obțineți Evermusic 9.0
 
 {{< ls-app-details product="evermusic" notes="false" >}}
 
-Vă mulțumim că folosiți Evermusic. Citim feedbackul vostru și continuăm să îmbunătățim aplicația în fiecare actualizare. Dacă vă place aplicația, lăsați o evaluare în App Store, chiar ajută. Aveți feedback sau ați întâmpinat o problemă? Scrieți-ne la support@everappz.com. Citim fiecare mesaj.
+Vă mulțumim că folosiți Evermusic. Citim feedbackul dumneavoastră și continuăm să îmbunătățim aplicația în fiecare actualizare. Dacă vă place aplicația, lăsați o evaluare în App Store, chiar ajută. Aveți feedback sau ați întâmpinat o problemă? Scrieți-ne la support@everappz.com. Citim fiecare mesaj.
 
 ## Întrebări frecvente
 
@@ -93,7 +93,7 @@ Evermusic 9.0 adaugă o bară de file și o bară laterală personalizabile pe c
 {{% /ls-details %}}
 
 {{% ls-details title="Cum personalizez bara de file și bara laterală în Evermusic?" closed="true" %}}
-Deschideți setările interfeței utilizator, apoi alegeți ce elemente apar în bara de file și în bara laterală și trageți-le în ordinea dorită. Puteți adăuga elemente suplimentare, astfel încât ecranele preferate să fie la o atingere distanță, și puteți restrânge sau extinde secțiunile Conectare, Fișiere locale, Bibliotecă media și Setări. Playerul și ecranele principale rămân mereu disponibile, așa că puteți rearanja lucrurile liber fără a pierde accesul la ceva.
+Deschideți Setări → Personalizare, apoi alegeți ce elemente apar în bara de file și în bara laterală și trageți-le în ordinea dorită. Puteți adăuga elemente suplimentare, astfel încât ecranele preferate să fie la o atingere distanță, și puteți restrânge sau extinde secțiunile Conectare, Fișiere locale, Bibliotecă media și Setări. Playerul și ecranele principale rămân mereu disponibile, așa că puteți rearanja lucrurile liber fără a pierde accesul la ceva.
 {{% /ls-details %}}
 
 {{% ls-details title="Ce face minimizarea barei de file la derulare?" closed="true" %}}
@@ -101,11 +101,11 @@ Când activați această opțiune, bara de file din partea de jos a ecranului se
 {{% /ls-details %}}
 
 {{% ls-details title="Poate Evermusic să sincronizeze foldere externe în Biblioteca media?" closed="true" %}}
-Da. Începând cu 9.0, folderele pe care le păstrați în afara aplicației, cum ar fi un folder de pe o unitate externă sau o altă locație de pe dispozitiv, pot sincroniza în Biblioteca media. Piesele voastre apar apoi alături de tot restul, cu aceeași navigare, sortare și căutare. Versiunea 9.0 include de asemenea multe remedieri de fiabilitate atât pentru sincronizarea fișierelor locale, cât și a celor externe.
+Da. Începând cu 9.0, folderele pe care le păstrați în afara aplicației, cum ar fi un folder de pe o unitate externă sau o altă locație de pe dispozitiv, pot sincroniza în Biblioteca media. Piesele dumneavoastră apar apoi alături de tot restul, cu aceeași navigare, sortare și căutare. Versiunea 9.0 include de asemenea multe remedieri de fiabilitate atât pentru sincronizarea fișierelor locale, cât și a celor externe.
 {{% /ls-details %}}
 
 {{% ls-details title="Ce este contorul de sincronizare a metadatelor în Evermusic 9.0?" closed="true" %}}
-Sincronizarea metadatelor este momentul în care Evermusic citește titlul, artistul, albumul și coperta din fișierele voastre, astfel încât biblioteca să fie organizată corect. În 9.0 aceasta a fost reconstruită pentru a afișa un total și un contor de elemente procesate actualizate în timp real care se actualizează pe măsură ce lucrează, astfel încât să puteți vedea mereu cât de departe a ajuns sincronizarea și cât a mai rămas, în loc să priviți un simplu indicator rotativ.
+Sincronizarea metadatelor este momentul în care Evermusic citește titlul, artistul, albumul și coperta din fișierele dumneavoastră, astfel încât biblioteca să fie organizată corect. În 9.0 aceasta a fost reconstruită pentru a afișa un total și un contor de elemente procesate actualizate în timp real care se actualizează pe măsură ce lucrează, astfel încât să puteți vedea mereu cât de departe a ajuns sincronizarea și cât a mai rămas, în loc să priviți un simplu indicator rotativ.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum caut fișierele mele din cloud în Evermusic?" closed="true" %}}
@@ -113,7 +113,7 @@ Deschideți Fișierele din cloud și folosiți noul câmp de căutare din partea
 {{% /ls-details %}}
 
 {{% ls-details title="Cum împiedic Evermusic să îmi umple copia de rezervă iCloud sau iTunes?" closed="true" %}}
-Evermusic 9.0 adaugă o opțiune de a exclude aplicația din copia de rezervă iTunes și iCloud. Activați-o, iar biblioteca voastră de muzică offline este lăsată în afara copiilor de rezervă ale dispozitivului, ceea ce vă păstrează spațiul de stocare iCloud liber, iar copiile de rezervă ale computerului mici și rapide. O puteți dezactiva din nou oricând dacă doriți ca aplicația să fie inclusă.
+Evermusic 9.0 adaugă o opțiune de a exclude aplicația din copia de rezervă iTunes și iCloud. Activați-o, iar biblioteca dumneavoastră de muzică offline este lăsată în afara copiilor de rezervă ale dispozitivului, ceea ce vă păstrează spațiul de stocare iCloud liber, iar copiile de rezervă ale computerului mici și rapide. O puteți dezactiva din nou oricând dacă doriți ca aplicația să fie inclusă.
 {{% /ls-details %}}
 
 {{% ls-details title="Suportă Evermusic 9.0 iPhone-uri pliabile și cele mai noi iPad-uri?" closed="true" %}}

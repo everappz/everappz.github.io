@@ -81,7 +81,7 @@ By tapping on the generated M3U file, you can view all playlist tracks along wit
 2. Open the app on the new device and locate the archive in the local directory.
 3. Tap the archive to unarchive its contents.
 4. Navigate to the **Playlists** section:
-   - Tap **More Actions** and select **Import Playlist from File**.
+   - Tap **More Actions** and select **Import Playlist**.
 
 ![Image](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

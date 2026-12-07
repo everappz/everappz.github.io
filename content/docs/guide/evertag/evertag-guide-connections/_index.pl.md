@@ -20,14 +20,14 @@ Na tym ekranie możesz połączyć różne źródła zawierające Twoje pliki au
 
 ## Szybki dostęp
 
-Na górze ekranu Połączenia znajdziesz listę **Szybkiego dostępu**. Dowolny folder w chmurze dodany do ulubionych — nawet zagnieżdżony kilka poziomów głębiej — pojawia się tutaj, dzięki czemu możesz przejść do niego bez nawigowania przez nadrzędne foldery za każdym razem.
+Na górze zakładki Pliki znajdziesz listę **Szybki dostęp**. Dowolny folder w chmurze dodany do ulubionych — nawet zagnieżdżony kilka poziomów głębiej — pojawia się tutaj, dzięki czemu możesz przejść do niego bez nawigowania przez nadrzędne foldery za każdym razem.
 
 ## Połącz z chmurą
 
-- Otwórz zakładkę „Połączenia"  
-- Wybierz „Połącz z chmurą" z menu  
+- Otwórz zakładkę „Pliki" (na iPad i Mac użyj sekcji Połączenia na pasku bocznym)  
+- Wybierz „Połącz pamięć w chmurze" z menu  
 - Wybierz usługę chmurową z listy  
-- Wprowadź dane uwierzytelniające i naciśnij „Zrobione."
+- Wprowadź dane uwierzytelniające i naciśnij „Gotowe."
 
 Jeśli napotkasz problemy, sprawdź połączenie internetowe oraz login/hasło.  
 W wersji Premium aplikacji możesz dodać nieograniczoną liczbę usług.
@@ -66,13 +66,13 @@ Możesz również połączyć komputer, osobisty NAS lub inne urządzenia siecio
 
 ## Połącz z komputerem przez SMB
 
-- Naciśnij „Połącz z chmurą" → SMB.  
+- Naciśnij „Połącz pamięć w chmurze" → SMB.  
 - Wpisz adres IP komputera i nazwę udostępnionego folderu w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu  
-- Wybierz wersję protokołu: Auto, SMB1, SMB2  
+- Wybierz wersję protokołu: Wersja automatyczna, SMB1, SMB2  
 - Wpisz login i hasło (jeśli wymagane)  
-- Naciśnij „Zrobione."
+- Naciśnij „Gotowe."
 
-Jeśli połączenie zakończy się powodzeniem, zobaczysz podłączoną chmurę w sekcji „Chmura."  
+Jeśli połączenie zakończy się powodzeniem, zobaczysz podłączoną pamięć w sekcji „Pamięć w chmurze."  
 Pełny samouczek dotyczący łączenia Mac lub PC przez SMB jest dostępny [tutaj](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Połącz z NAS przez WebDAV
@@ -86,7 +86,7 @@ Pełny samouczek dotyczący łączenia NAS przez protokół WebDAV jest dostępn
 Ta sekcja wyświetla wszystkie urządzenia w sieci lokalnej, z którymi możesz się połączyć przez aplikację.  
 Aby nawiązać połączenie z urządzeniem, wykonaj następujące kroki:
 
-- Otwórz aplikację i przejdź do sekcji „Dostępne urządzenia."  
+- Otwórz aplikację, przejdź do zakładki „Pliki" i naciśnij „Dostępne urządzenia" w sekcji „Sieć lokalna."  
 - Naciśnij urządzenie, z którym chcesz się połączyć.  
 - Jeśli to konieczne, wpisz dane logowania, aby zakończyć połączenie.
 
@@ -98,8 +98,8 @@ Oto przewodnik krok po kroku dotyczący korzystania z Wi-Fi Drive.
 
 ## Włącz Wi-Fi Drive
 
-- Otwórz aplikację i przejdź do zakładki „Połączenia."  
-- Wybierz „Połącz przez Wi-Fi", aby wejść na główny ekran Wi-Fi Drive.  
+- Otwórz aplikację i przejdź do zakładki „Pliki."  
+- Wybierz „Połącz przez Wi-Fi" w sekcji „Komputer" (lub naciśnij przycisk Wi-Fi w lewym górnym rogu), aby wejść na główny ekran Wi-Fi Drive.  
 - Naciśnij „Uruchom Wi-Fi Drive", aby włączyć Wi-Fi Drive.
 
 ## Uzyskaj dostęp do Wi-Fi Drive na komputerze
@@ -126,11 +126,11 @@ Szczegółowe instrukcje dotyczące korzystania z iTunes File Sharing są dostę
 
 ## Podłącz pamięć USB
 
-Jeśli masz kartę SD lub pamięć USB, możesz ją podłączyć za pomocą czytnika kart Lightning lub USB-C na iPhone/iPad lub bezpośrednio do Mac. Aplikacja obsługuje certyfikowane przez Apple czytniki kart. Mamy szczegółowe instrukcje dotyczące podłączania pamięci USB do iPhone lub iPad i zarządzania znajdującymi się na niej plikami, dostępne [tutaj](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Podłączone dyski pojawiają się w sekcji **Podłączone akcesoria** ekranu Połączenia.
+Jeśli masz kartę SD lub pamięć USB, możesz ją podłączyć za pomocą czytnika kart Lightning lub USB-C na iPhone/iPad lub bezpośrednio do Mac. Aplikacja obsługuje certyfikowane przez Apple czytniki kart. Mamy szczegółowe instrukcje dotyczące podłączania pamięci USB do iPhone lub iPad i zarządzania znajdującymi się na niej plikami, dostępne [tutaj](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Aby otworzyć zawartość dysku, użyj „Otwórz pliki...", „Otwórz foldery..." lub „Połącz folder" w sekcji **Pliki na tym iPhone/iPad/Mac** zakładki Pliki.
 
 ## Menedżer plików
 
-Po połączeniu z usługą chmurową naciśnij jej ikonę, aby wyświetlić wszystkie dostępne pliki i foldery. Możesz używać wbudowanego menedżera plików do pracy z tymi plikami — pobierania, zmiany nazw, przenoszenia i nie tylko. Po rozpoczęciu pobierania plik pojawi się w kolejce transferów. Aby wyświetlić kolejkę transferów, przejdź do zakładki „Pliki lokalne" i naciśnij obracające się strzałki w lewym górnym rogu. Wszystkie pobrane pliki i foldery są dostępne w sekcji „Pliki lokalne."
+Po połączeniu z usługą chmurową naciśnij jej ikonę, aby wyświetlić wszystkie dostępne pliki i foldery. Możesz używać wbudowanego menedżera plików do pracy z tymi plikami — pobierania, zmiany nazw, przenoszenia i nie tylko. Po rozpoczęciu pobierania plik pojawi się w kolejce transferów. Aby wyświetlić kolejkę transferów, przejdź do „Ustawienia" → „Menedżer plików" → „Zadania transferu plików" lub naciśnij przycisk „Transfer plików", który pojawia się na pasku nawigacji podczas trwania transferów. Wszystkie pobrane pliki i foldery są dostępne w sekcji „Pliki w tej aplikacji" zakładki „Pliki."
 
 ## Górny pasek narzędzi
 
@@ -143,7 +143,7 @@ Górny pasek narzędzi, wygodnie umieszczony pod paskiem nawigacji, oferuje kilk
 Po otwarciu folderu w aplikacji znajdziesz zestaw akcji dostępnych po naciśnięciu przycisku „..." w prawym górnym rogu ekranu.  
 Oto zestawienie tych akcji:
 
-- **Wybrać**: włącz tryb wyboru plików. Ten tryb umożliwia wybranie jednego lub więcej plików w folderze, ułatwiając wykonywanie akcji na wybranych elementach.  
+- **Wybierz**: włącz tryb wyboru plików. Ten tryb umożliwia wybranie jednego lub więcej plików w folderze, ułatwiając wykonywanie akcji na wybranych elementach.  
 - **Nowy folder**: utwórz nowy folder w bieżącym folderze. Ta funkcja pozwala organizować pliki i utrzymywać bibliotekę w porządku.   
 - **Prześlij pliki**: prześlij pliki z urządzenia do folderu online. Ta akcja umożliwia transfer plików do chmury lub serwera, czyniąc je dostępnymi z dowolnego miejsca.  
 - **Wyszukaj**: wyszukaj konkretne pliki w bieżącym folderze. Jest to szczególnie przydatne do szybkiego wyszukiwania konkretnych elementów w dużej kolekcji.  
@@ -158,7 +158,7 @@ Oto zestawienie tych akcji:
 
 Gdy chcesz zarządzać wieloma plikami w chmurze w tej aplikacji, możesz użyć trybu wyboru, aby usprawnić działania. Wykonaj następujące kroki, aby efektywnie zarządzać plikami:
 
-- **Aktywuj tryb wyboru**: otwórz aplikację na urządzeniu i przejdź do sekcji zawierającej chmurę. Poszukaj prawego górnego rogu, gdzie znajdziesz przycisk „..." (wielokropek). Naciśnij go i wybierz element menu „Wybrać", aby aktywować tryb wyboru.  
+- **Aktywuj tryb wyboru**: otwórz aplikację na urządzeniu i przejdź do sekcji zawierającej chmurę. Poszukaj prawego górnego rogu, gdzie znajdziesz przycisk „..." (wielokropek). Naciśnij go i wybierz element menu „Wybierz", aby aktywować tryb wyboru.  
 - **Wybierz pliki**: zauważysz pola wyboru pojawiające się obok każdego pliku lub folderu. Wybierz jeden lub wiele plików lub folderów, po prostu naciskając pola wyboru obok nich.  
 - **Wykonaj różne akcje**: po wybraniu plików lub folderów, którymi chcesz zarządzać, będziesz mieć dostęp do kilku akcji dostosowanych do Twoich potrzeb:
 
@@ -171,7 +171,7 @@ Gdy chcesz zarządzać wieloma plikami w chmurze w tej aplikacji, możesz użyć
 Obok tytułu pliku zobaczysz symbol wielokropka „..." (trzy kropki) — służy on jako menu akcji.  
 Naciśnij go, aby wyświetlić listę dostępnych akcji:
 
-- **Edytować tagi audio**: wybierając tę opcję, uzyskasz dostęp do wbudowanego edytora tagów, który pozwala modyfikować tagi audio wybranego pliku. Plik zostanie tymczasowo pobrany do katalogu tymczasowego, a następnie przesłany z powrotem do pamięci po potwierdzeniu zmian.  
+- **Edytuj tagi audio**: wybierając tę opcję, uzyskasz dostęp do wbudowanego edytora tagów, który pozwala modyfikować tagi audio wybranego pliku. Plik zostanie tymczasowo pobrany do katalogu tymczasowego, a następnie przesłany z powrotem do pamięci po potwierdzeniu zmian.  
 - **Dodaj do ulubionych**: ta akcja dodaje plik do listy ulubionych plików dla szybkiego i wygodnego dostępu.  
 - **Pobierz**: wybierz tę akcję, aby pobrać plik lub folder na urządzenie, umożliwiając korzystanie z niego w trybie offline.  
 - **Zmień nazwę**: ta opcja pozwala zmienić nazwę pliku bezpośrednio w zdalnej pamięci, umożliwiając niestandardowe nazewnictwo plików.  

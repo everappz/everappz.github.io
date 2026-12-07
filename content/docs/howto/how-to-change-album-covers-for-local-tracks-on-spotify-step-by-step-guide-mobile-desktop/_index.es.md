@@ -186,7 +186,7 @@ Evertag soporta dos modos de edición:
 
 - **Modo por lotes**
   - Selecciona y edita múltiples archivos a la vez
-  - Toca **Editar varios archivos simultáneamente** en la parte inferior de la pantalla
+  - Toca **Editar archivos simultáneamente** en la parte inferior de la pantalla
 
 ## Modo de archivo individual: etiquetas extendidas
 
@@ -282,7 +282,7 @@ Cierra la app de Spotify forzosamente y vuelve a abrirla. Spotify almacena metad
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo editar etiquetas de múltiples archivos a la vez?" closed="true" %}}
-Sí. Evertag soporta edición por lotes. Selecciona múltiples archivos y toca «Editar varios archivos simultáneamente» para actualizar etiquetas y carátulas de todas las pistas seleccionadas a la vez.
+Sí. Evertag soporta edición por lotes. Selecciona múltiples archivos y toca «Editar archivos simultáneamente» para actualizar etiquetas y carátulas de todas las pistas seleccionadas a la vez.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Necesito copiar archivos a la carpeta de Spotify?" closed="true" %}}

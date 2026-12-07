@@ -28,7 +28,7 @@ La scheda File è divisa in sezioni chiare che appaiono in questo ordine sullo s
 - **File in Questa Applicazione** — ciò che si trova nella cartella Documenti in sandbox di Evervideo.
 - **File su Questo iPhone / iPad / Mac** — video altrove sul dispositivo, esposti attraverso il selettore di file di sistema.
 - **Archiviazione Cloud** — ogni account cloud, NAS e server multimediale che hai collegato.
-- **Dispositivi Disponibili** — server e drive scoperto automaticamente da Bonjour / mDNS sulla rete locale.
+- **Rete locale** — **Dispositivi disponibili** elenca i server e i drive scoperti automaticamente da Bonjour / mDNS sulla rete locale.
 
 Nell'angolo in alto a destra della schermata File c'è un pulsante Transfer (un'icona con frecce rotanti). Toccalo per aprire la Coda di Trasferimento dove puoi monitorare ogni download e caricamento da tutte le tue sorgenti.
 
@@ -46,7 +46,7 @@ La sezione Archiviazione Cloud della scheda File è dove vivono ogni account con
 
 - Apri la scheda **File**.
 - Scorri alla sezione **Archiviazione Cloud**.
-- Tocca **Connetti all'archiviazione cloud** dal menu.
+- Tocca **Connettere un'archiviazione cloud** dal menu.
 - Scegli un servizio di archiviazione cloud dall'elenco.
 - Inserisci le tue credenziali nella pagina di autorizzazione ufficiale fornita dal provider cloud, quindi tocca **Fatto**.
 
@@ -58,7 +58,7 @@ Se incontri problemi, controlla la connessione internet e login / password. Nell
 
 ## Servizi di Archiviazione Cloud, Server Multimediali e Protocolli Supportati
 
-Evervideo supporta una gamma eccezionalmente ampia di sorgenti per i tuoi video. Tutto qui sotto funziona da un unico flusso Connetti all'archiviazione cloud.
+Evervideo supporta una gamma eccezionalmente ampia di sorgenti per i tuoi video. Tutto qui sotto funziona da un unico flusso Connettere un'archiviazione cloud.
 
 **Archiviazione cloud personale:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo supporta una gamma eccezionalmente ampia di sorgenti per i tuoi video.
 
 **Archiviazione oggetti compatibile S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro endpoint S3-API.
 
-**Librerie sul dispositivo:** la libreria Foto (tutti i video, registrazioni schermo, album foto) e la libreria app Music (Album, Generi, Playlist) — entrambe appaiono nella Libreria Media così non devi copiare nulla.
+**Librerie sul dispositivo:** la libreria Foto (tutti i video, registrazioni schermo, album foto) e la Libreria iTunes (Album, Generi, Playlist) — entrambe appaiono nella Libreria così non devi copiare nulla.
 
-**Scoperta rete locale:** la sezione Dispositivi Disponibili elenca automaticamente ogni servizio Bonjour / mDNS sulla rete Wi-Fi — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort con drive collegati, Apple Time Capsule — così puoi toccare per connetterti senza digitare un indirizzo IP.
+**Scoperta rete locale:** Dispositivi disponibili nella sezione Rete locale elenca automaticamente ogni servizio Bonjour / mDNS sulla rete Wi-Fi — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort con drive collegati, Apple Time Capsule — così puoi toccare per connetterti senza digitare un indirizzo IP.
 
 Ogni connessione usa l'SDK ufficiale o il protocollo aperto del servizio, con autorizzazione basata su OAuth dove supportato. Puoi connettere più account dello stesso servizio (ad esempio, due account Google Drive, o sia un Plex che un server Jellyfin) e sfogliarli fianco a fianco nella sezione Archiviazione Cloud.
 
@@ -106,9 +106,9 @@ Puoi connettere il tuo computer, NAS personale o altro dispositivo di rete usand
 
 ### Connetti a un Computer Usando SMB
 
-- Tocca **Connetti all'archiviazione cloud → SMB**.
+- Tocca **Connettere un'archiviazione cloud → SMB**.
 - Inserisci l'indirizzo IP del computer e il nome della cartella condivisa usando il formato `smb://computer-ip-address/shared-folder-name`.
-- Scegli la versione del protocollo: **Auto**, **SMB1** o **SMB2**.
+- Scegli la versione del protocollo: **Automatico**, **SMB1** o **SMB2**.
 - Inserisci il login e la password (se richiesto).
 - Tocca **Fatto**.
 
@@ -126,23 +126,23 @@ Condividi una libreria media sul tuo Windows PC o NAS usando il protocollo DLNA 
 
 ### Connetti Usando FTP, FTPS o SFTP
 
-Evervideo supporta anche i protocolli classici di trasferimento file. Per connettere un server via FTP o FTPS, tocca Connetti all'archiviazione cloud → FTP, inserisci l'URL host nella forma `ftp://server-name` (o `ftps://server-name` per una connessione crittografata), fornisci il login e la password, poi tocca Fatto. Per SFTP (SSH File Transfer Protocol), scegli SFTP e fornisci una password o una coppia di chiavi SSH.
+Evervideo supporta anche i protocolli classici di trasferimento file. Per connettere un server via FTP o FTPS, tocca Connettere un'archiviazione cloud → FTP, inserisci l'URL host nella forma `ftp://server-name` (o `ftps://server-name` per una connessione crittografata), fornisci il login e la password, poi tocca Fatto. Per SFTP (SSH File Transfer Protocol), scegli SFTP e fornisci una password o una coppia di chiavi SSH.
 
 ### Connetti a una Condivisione NFS
 
-Evervideo include il supporto NFS (Network File System) — utile per host Linux, server BSD e dispositivi NAS che preferiscono esporre le librerie video via NFS invece di SMB. Scegli NFS nel menu Connetti all'archiviazione cloud, inserisci l'indirizzo del server e il percorso esportato, e tocca Fatto.
+Evervideo include il supporto NFS (Network File System) — utile per host Linux, server BSD e dispositivi NAS che preferiscono esporre le librerie video via NFS invece di SMB. Scegli NFS nel menu Connettere un'archiviazione cloud, inserisci l'indirizzo del server e il percorso esportato, e tocca Fatto.
 
 ## Connetti un Plex Media Server
 
-Evervideo può connettersi direttamente a un Plex Media Server e sfogliare le tue librerie di Film, Serie TV e Video Domestici. Tocca Connetti all'archiviazione cloud → Plex, accedi con il tuo account Plex, scegli un server, e la libreria appare accanto ai tuoi servizi cloud. I server Plex sulla stessa rete locale vengono scoperti automaticamente anche nella sezione Dispositivi Disponibili.
+Evervideo può connettersi direttamente a un Plex Media Server e sfogliare le tue librerie di Film, Serie TV e Video Domestici. Tocca Connettere un'archiviazione cloud → Plex, accedi con il tuo account Plex, scegli un server, e la libreria appare accanto ai tuoi servizi cloud. I server Plex sulla stessa rete locale vengono scoperti automaticamente anche in Rete locale → Dispositivi disponibili.
 
 ## Connetti un Server Jellyfin o Emby
 
-Sia Jellyfin (open-source) che Emby (commerciale) server multimediali funzionano nativamente in Evervideo. Tocca Connetti all'archiviazione cloud → Jellyfin o Emby, inserisci l'URL del server (tipicamente qualcosa come `http://server-ip:8096`) e le credenziali, e la tua libreria è pronta per lo streaming.
+Sia Jellyfin (open-source) che Emby (commerciale) server multimediali funzionano nativamente in Evervideo. Tocca Connettere un'archiviazione cloud → Jellyfin o Emby, inserisci l'URL del server (tipicamente qualcosa come `http://server-ip:8096`) e le credenziali, e la tua libreria è pronta per lo streaming.
 
 ## Connetti un Server Subsonic o Navidrome
 
-Evervideo parla l'API Subsonic, il che significa che funziona con Subsonic stesso, Navidrome e ogni altro server compatibile Subsonic — inclusi Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) e Ampache. Tocca Connetti all'archiviazione cloud → Subsonic, inserisci l'URL del server e le credenziali, e la libreria appare nella sezione Archiviazione Cloud.
+Evervideo parla l'API Subsonic, il che significa che funziona con Subsonic stesso, Navidrome e ogni altro server compatibile Subsonic — inclusi Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) e Ampache. Tocca Connettere un'archiviazione cloud → Subsonic, inserisci l'URL del server e le credenziali, e la libreria appare nella sezione Archiviazione Cloud.
 
 ## Connetti uno Stream RTSP (Telecamere IP, TV Live, IPTV)
 
@@ -150,13 +150,13 @@ Evervideo ha supporto RTSP nativo, così puoi puntarlo su qualsiasi sorgente RTS
 
 ## Connetti all'Archiviazione Oggetti Compatibile S3
 
-Per i self-hoster e gli utenti avanzati che usano l'archiviazione oggetti cloud, Evervideo include un connettore compatibile S3. Tocca Connetti all'archiviazione cloud → Archiviazione S3, poi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Funziona con AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro endpoint S3-API.
+Per i self-hoster e gli utenti avanzati che usano l'archiviazione oggetti cloud, Evervideo include un connettore compatibile S3. Tocca Connettere un'archiviazione cloud → Archiviazione S3, poi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Funziona con AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro endpoint S3-API.
 
 ## Dispositivi Disponibili
 
 Questa sezione mostra ogni dispositivo sulla rete locale a cui puoi connetterti da Evervideo tramite scoperta Bonjour / mDNS — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort con drive collegati, Apple Time Capsule e così via. Per stabilire una connessione:
 
-- Scorri alla sezione Dispositivi Disponibili nella scheda File.
+- Scorri alla sezione Rete locale nella scheda File e tocca Dispositivi disponibili.
 - Tocca il dispositivo a cui vuoi connetterti.
 - Se necessario, inserisci i tuoi dati di accesso per completare la connessione.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive ti consente di trasferire file in modalità wireless dal computer al
 
 ### Abilita Wi-Fi Drive
 
-- Nella scheda File, scorri a Archiviazione Cloud → Connetti tramite Wi-Fi per aprire la schermata principale di Wi-Fi Drive.
+- Nella scheda File, scorri a Computer → Connettere utilizzando Wi-Fi per aprire la schermata principale di Wi-Fi Drive.
 - (Facoltativo) Imposta un nome utente e una password per il server web integrato.
 - Tocca Avvia Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes File Sharing (ora Finder File Sharing su macOS Catalina e versioni succes
 
 ## Connetti un Flash Drive USB o Scheda SD
 
-Collega un drive USB o una scheda SD al tuo iPhone, iPad o Mac tramite l'adattatore da Lightning a USB / USB-C o un lettore di schede. Apri File → File su Questo iPhone → Apri Cartella, naviga fino al drive e seleziona un file video o una cartella. Evervideo riproduce i file direttamente dal drive senza copiarli nell'archiviazione interna — utile per librerie 4K molto grandi.
+Collega un drive USB o una scheda SD al tuo iPhone, iPad o Mac tramite l'adattatore da Lightning a USB / USB-C o un lettore di schede. Apri File → File su Questo iPhone → Aprire le cartelle…, naviga fino al drive e seleziona un file video o una cartella. Evervideo riproduce i file direttamente dal drive senza copiarli nell'archiviazione interna — utile per librerie 4K molto grandi.
 
 ## Navigazione delle Cartelle nei Depositi Connessi
 
@@ -232,8 +232,8 @@ La cartella Documenti è la radice di tutto all'interno di File in Questa Applic
 
 Questa sezione mostra i video che si trovano sul dispositivo ma in applicazioni diverse. Puoi importarli in Evervideo usando il selettore file di sistema:
 
-- Tocca Apri File… per selezionare file specifici.
-- Tocca Apri Cartella… per selezionare un'intera cartella.
+- Tocca Aprire i file… per selezionare file specifici.
+- Tocca Aprire le cartelle… per selezionare un'intera cartella.
 
 Puoi anche usare Connetti una Cartella per creare un collegamento a una cartella sul dispositivo con accesso in lettura / scrittura — perfetto per lavorare con una cartella su iCloud Drive o un drive USB collegato senza copiare nulla.
 
@@ -245,7 +245,7 @@ Puoi anche usare Connetti una Cartella per creare un collegamento a una cartella
 
 All'interno della scheda File vedrai diverse cartelle speciali che Evervideo crea e usa automaticamente:
 
-- **Download** — ogni file scaricato dal cloud appare qui per impostazione predefinita. Personalizza in Impostazioni → Gestore File → Salva i File Scaricati In.
+- **Download** — ogni file scaricato dal cloud appare qui per impostazione predefinita. Personalizza in Impostazioni → Gestore file → Salvare i file scaricati in.
 - **Cache Lettore** — la cache del lettore media. Per impostazione predefinita il lettore scarica i video successivi per una riproduzione fluida. Puoi disabilitare la cache nelle impostazioni dell'app o semplicemente eliminare questa cartella.
 - **iCloud** — i file in questa cartella si sincronizzano su tutti i tuoi dispositivi connessi allo stesso account iCloud.
 - **Cartelle Offline** — quando contrassegni una cartella, playlist, album o genere come disponibile offline, i file vengono scaricati in questa cartella.
@@ -254,10 +254,10 @@ All'interno della scheda File vedrai diverse cartelle speciali che Evervideo cre
 
 La barra degli strumenti superiore, situata sotto la barra di navigazione, offre diverse azioni che puoi mostrare o nascondere con un gesto di scorrimento verso il basso:
 
-- **Cerca** — esegui una ricerca nella cartella o nella sezione corrente.
-- **Continua Riproduzione** — se abilitato nelle impostazioni, ripristina la coda del lettore e l'ultima posizione video per la cartella corrente.
-- **Riproduci Tutto** — scansiona la cartella corrente e le sue sottocartelle e aggiunge file alla coda del lettore.
-- **Riproduci in Ordine Casuale** — come Riproduci Tutto, ma mescola prima di aggiungere.
+- **Cercare** — esegui una ricerca nella cartella o nella sezione corrente.
+- **Continuare la riproduzione** — se abilitato nelle impostazioni, ripristina la coda del lettore e l'ultima posizione video per la cartella corrente.
+- **Riprodurre tutto** — scansiona la cartella corrente e le sue sottocartelle e aggiunge file alla coda del lettore.
+- **Riprodurre tutto in ordine casuale** — come Riprodurre tutto, ma mescola prima di aggiungere.
 
 ## Opzioni Cartella
 
@@ -265,52 +265,51 @@ Quando apri una cartella, tocca il pulsante **"..."** nell'angolo in alto a dest
 
 - **Seleziona** — attiva la modalità di selezione file.
 - **Nuova Cartella** — crea una nuova cartella all'interno della cartella corrente.
-- **Abilita Modalità Offline** — attiva la sincronizzazione offline per la cartella corrente. I nuovi file aggiunti online vengono scaricati automaticamente.
+- **Abilitare la modalità offline** — attiva la sincronizzazione offline per la cartella corrente. I nuovi file aggiunti online vengono scaricati automaticamente.
 - **Carica File** — carica file dal dispositivo nella cartella online.
-- **Cerca** — cerca all'interno della cartella.
-- **Ordina** — ordina i file per nome, dimensione, data di modifica o metadati.
+- **Cercare** — cerca all'interno della cartella.
+- **Ordinare** — ordina i file per nome, dimensione, data di modifica o metadati.
 - **Vista Griglia / Lista** — passa tra la vista tabella e la vista miniatura. La vista miniatura mostra grandi anteprime dei poster video.
 
 ## Modalità Selezione
 
-Tocca **"..."** nell'angolo in alto a destra e scegli **Seleziona** per entrare in modalità selezione. Le caselle di controllo appaiono accanto a ogni file e cartella. Tocca per selezionare uno o più elementi, poi esegui azioni batch: Riproduci Dopo, Riproduci Più Tardi, Aggiungi alla Libreria Media, Aggiungi a una Playlist, Copia, Carica, Sposta, Rinomina o Elimina.
+Tocca **"..."** nell'angolo in alto a destra e scegli **Seleziona** per entrare in modalità selezione. Le caselle di controllo appaiono accanto a ogni file e cartella. Tocca per selezionare uno o più elementi, poi esegui azioni batch: Riprodurre dopo, Riprodurre più tardi, Aggiungere alla libreria, Aggiungere alla playlist, Copia, Carica, Sposta, Rinomina o Elimina.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Modalità Selezione Evervideo nel Gestore File" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Se preferisci trattare l'archiviazione cloud connessa come di sola lettura (per prevenire eliminazioni accidentali), abilita Impostazioni → Gestore File → Modifica File Online → Disattivato per nascondere tutte le operazioni distruttive dall'interfaccia.
+Se preferisci trattare l'archiviazione cloud connessa come di sola lettura (per prevenire eliminazioni accidentali), abilita Impostazioni → Gestore file → Modificare file online → Disattivato per nascondere tutte le operazioni distruttive dall'interfaccia.
 
 ## Azioni sui File
 
 Tocca l'icona **"..."** vicino al titolo di un file per rivelare il menu delle azioni:
 
-- **Riproduci Dopo** — inserisci il file in cima alla coda del lettore.
-- **Riproduci Più Tardi** — aggiungi il file in fondo alla coda del lettore.
-- **Aggiungi alla Libreria Media** — incorpora il file nella libreria media, organizzata per Album e Genere.
-- **Aggiungi a una Playlist** — aggiungi il file a una playlist esistente o creane una nuova.
-- **Modifica Tag** — apri l'editor di tag integrato per modificare i metadati. Per i file online, il file viene temporaneamente scaricato, modificato e poi ricaricato dopo la conferma.
-- **Aggiungi ai Preferiti** — aggiungi il file all'elenco dei preferiti per un accesso rapido.
+- **Riprodurre dopo** — inserisci il file in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiungi il file in fondo alla coda del lettore.
+- **Aggiungere alla libreria** — incorpora il file nella libreria media, organizzata per Album e Genere.
+- **Aggiungere alla playlist** — aggiungi il file a una playlist esistente o creane una nuova.
+- **Aggiungere ai preferiti** — aggiungi il file all'elenco dei preferiti per un accesso rapido.
 - **Scarica** — scarica il file o la cartella sul dispositivo per uso offline.
 - **Rinomina** — rinomina il file direttamente sull'archiviazione remota.
-- **Sposta** — sposta il file in una cartella diversa all'interno della tua archiviazione cloud.
-- **Aggiungi all'Archivio** — raggruppa il file in un singolo file ZIP (funzione Premium).
-- **Apri in** — esporta il file in un'altra app compatibile tramite il foglio di condivisione di sistema.
+- **Spostare** — sposta il file in una cartella diversa all'interno della tua archiviazione cloud.
+- **Aggiungere all'archivio** — raggruppa il file in un singolo file ZIP (funzione Premium).
+- **Aprire in** — esporta il file in un'altra app compatibile tramite il foglio di condivisione di sistema.
 - **Elimina** — rimuovi permanentemente il file. **Questa azione non può essere annullata.**
 
 ## Azioni sulle Cartelle
 
 Per ogni cartella nella tua archiviazione cloud, sono disponibili molte azioni toccando l'icona **"..."** accanto al titolo della cartella.
 
-- **Riproduci Tutto** — sostituisce la coda del lettore corrente con ogni video nella cartella.
+- **Riprodurre tutto** — sostituisce la coda del lettore corrente con ogni video nella cartella.
 - **Riproduci Dopo / Riproduci Più Tardi** — aggiungi l'intera cartella alla coda.
-- **Aggiungi alla Libreria Media** — incorpora il contenuto della cartella nella libreria media.
-- **Aggiungi alla Playlist** — aggiungi l'intera cartella a una playlist.
-- **Aggiungi ai Preferiti** — aggiungi la cartella ai tuoi preferiti.
-- **Abilita Modalità Offline** — oltre a un semplice download, questo monitora continuamente la cartella per nuovi file e li scarica automaticamente man mano che appaiono online.
+- **Aggiungere alla libreria** — incorpora il contenuto della cartella nella libreria media.
+- **Aggiungere alla playlist** — aggiungi l'intera cartella a una playlist.
+- **Aggiungere ai preferiti** — aggiungi la cartella ai tuoi preferiti.
+- **Abilitare la modalità offline** — oltre a un semplice download, questo monitora continuamente la cartella per nuovi file e li scarica automaticamente man mano che appaiono online.
 - **Scarica** — scarica tutto il contenuto della cartella sul dispositivo per l'accesso offline.
 - **Rinomina / Sposta** — rinomina o sposta la cartella sull'archiviazione remota.
-- **Aggiungi all'Archivio** — raggruppa il contenuto della cartella in un file ZIP (funzione Premium).
+- **Aggiungere all'archivio** — raggruppa il contenuto della cartella in un file ZIP (funzione Premium).
 - **Elimina** — rimuovi permanentemente la cartella e il suo contenuto. **Questa azione non può essere annullata.**
 
 ## Coda di Trasferimento
@@ -321,7 +320,7 @@ Nell'angolo in alto a destra della scheda File c'è un pulsante **Transfer** (un
   {{< ls-card title="" subtitle="Coda di Trasferimento File Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Puoi mettere in pausa, riprendere, riprovare i trasferimenti falliti, riorganizzare gli elementi per dare priorità a download specifici o cancellarli singolarmente. Puoi anche regolare la velocità della coda di trasferimento (numero massimo di attività parallele), il tipo di rete (solo Wi-Fi o Wi-Fi + Cellulare) e i trasferimenti in background in Impostazioni → Gestore File.
+Puoi mettere in pausa, riprendere, riprovare i trasferimenti falliti, riorganizzare gli elementi per dare priorità a download specifici o cancellarli singolarmente. Puoi anche regolare la velocità della coda di trasferimento (numero massimo di attività parallele), il tipo di rete (solo Wi-Fi o Wi-Fi e dati cellulari) e i trasferimenti in background in Impostazioni → Gestore file.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Azioni Evervideo sulla Coda di Trasferimento File" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ La modalità offline è una funzione utile che ti consente di guardare i tuoi vi
 
 Quando aggiungi nuovi file al server remoto, vengono scaricati automaticamente anche loro — così la tua raccolta offline rimane aggiornata senza che tu faccia nulla. Per sincronizzare manualmente, tocca i tre puntini nell'angolo in alto a destra di una cartella offline e seleziona Sincronizza.
 
-Puoi regolare il timeout di sincronizzazione in Impostazioni → Gestore File → Cartelle Offline Sincronizzate → Intervallo di Tempo.
+Puoi regolare il timeout di sincronizzazione in Impostazioni → Gestore file → Intervallo di sincronizzazione delle cartelle offline.
 
 Le istruzioni dettagliate sono disponibili [qui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalizzazione
-
-In Impostazioni → Personalizzazione puoi configurare come viene presentata la scheda File:
-
-- **Stile Schermata File** — Menu Semplice (mostra direttamente l'elenco delle cartelle) o Menu Raggruppato (raggruppa il contenuto per categoria — Accesso Rapido, Cartelle Speciali, Archiviazione Cloud, ecc.).

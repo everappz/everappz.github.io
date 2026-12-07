@@ -26,18 +26,18 @@ authors:
 
 {{< ls-youtubecard id="6mm3LVT4rtA" title="Evermusic Promo Video" >}}
 
-## 影片中您將看到
+## 影片中你將看到
 
 - 從 Dropbox、Google Drive、OneDrive 等進行**雲端音樂串流**
 - 無需網路連線即可收聽的**離線播放**
-- 塑造您聲音的**可自訂等化器**
+- 塑造你聲音的**可自訂等化器**
 - 跨裝置**播放清單管理**
 
 ## 立即試用 Evermusic
 
 Evermusic 適用於 iPhone、iPad 和 Mac。從 App Store [下載 Evermusic](https://apps.apple.com/app/evermusic-offline-music-player/id885367198)，親自體驗雲端音樂播放。
 
-如果您喜歡這部影片，請與朋友和音樂愛好者分享。
+如果你喜歡這部影片，請與朋友和音樂愛好者分享。
 
 ## FAQ
 

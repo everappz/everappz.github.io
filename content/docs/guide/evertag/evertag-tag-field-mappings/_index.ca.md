@@ -1,7 +1,7 @@
 ---
 title: "Assignació de camps d'etiquetes"
 date: 2020-02-01
-description: "Explora la llista completa de camps d'etiquetes d'àudio compatibles amb l'aplicació Evertag, incloent noms de camps interns i assignacions entre els principals formats de metadades."
+description: "Exploreu la llista completa de camps d'etiquetes d'àudio compatibles amb l'aplicació Evertag, incloent noms de camps interns i assignacions entre els principals formats de metadades."
 keywords: ["metadades d'àudio", "etiquetes d'àudio", "etiquetes ID3", "comentaris Vorbis", "etiquetes MP4", "metadades ASF", "compatibilitat d'etiquetes Evertag", "etiquetes de fitxers musicals", "formats d'etiquetes d'àudio"]
 tags: ["Evertag", "etiquetes d'àudio", "metadades", "ID3", "Vorbis", "MP4", "ASF"]
 cascade:
@@ -13,7 +13,7 @@ Evertag és compatible amb una àmplia gamma de camps d'etiquetes d'àudio utili
 
 Aquesta guia de referència descriu cada camp d'etiqueta, el seu nom intern a Evertag i com s'assigna als diferents estàndards de metadades.   
 
-Utilitza-la per entendre millor com Evertag organitza i edita les dades d'etiquetes de la teva biblioteca musical.
+Utilitzeu-la per entendre millor com Evertag organitza i edita les dades d'etiquetes de la vostra biblioteca musical.
 
 ## AcoustID: Empremta digital
 

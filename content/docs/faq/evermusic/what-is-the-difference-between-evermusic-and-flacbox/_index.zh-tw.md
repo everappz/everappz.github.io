@@ -25,10 +25,10 @@ Evermusic 與 Flacbox 是 Everappz 為 iPhone、iPad 與 Mac 推出的兩款進�
 | **淡入淡出播放** | 是，可在 1 到 30 秒之間調整 | 否 |
 | **空間音訊** | 是 | 否 |
 | **音高與速度** | 時間-音高演算法（時域、頻譜、變速） | 透過 BASS 引擎獨立調整音高與速度 |
-| **即時音訊效果** | 殘響、延遲、失真、壓縮、串音、音量標準化 | 殘響（Freeverb）、多重回音、合唱、鑲邊、相位、自動哇音、失真、壓縮、立體聲旋轉、串音、音量標準化 |
-| **DSP 鏈** | 無 | 14 個可重新排序的濾波器：增益、低通、高通、帶通、帶阻、峰值、低頻擱架、高頻擱架、軟削波飽和、位元破碎、震音、延遲、環形調變、立體聲寬度 |
+| **即時音訊效果** | Reverb、Delay、Distortion、Compressor、Crossfeed、音量正規化 | Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed、音量正規化 |
+| **DSP 鏈** | 無 | 14 個可重新排序的濾波器：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator、Stereo width |
 | **音樂視覺化** | 是 | 是 |
-| **音量標準化（EBU R128）** | 是 | 是 |
+| **音量正規化（EBU R128）** | 是 | 是 |
 | **10 段等化器 + 預設集匯入/匯出** | 是 | 是 |
 | **輸出取樣率、聲道、混合模式** | 是 | 是，並額外提供偏好的 IO buffer 時長設定 |
 | **播放速度控制** | 是 | 是 |
@@ -67,13 +67,13 @@ Evermusic 與 Flacbox 是 Everappz 為 iPhone、iPad 與 Mac 推出的兩款進�
 
 兩款應用程式都能對你播放的任何內容即時處理效果，包括雲端串流與網路電台，且無需重新編碼。
 
-**Evermusic** 內建 6 種效果，建立在 Core Audio 之上：殘響、延遲、失真、壓縮、串音與音量標準化。
+**Evermusic** 內建 6 種效果，建立在 Core Audio 之上：Reverb、Delay、Distortion、Compressor、Crossfeed 與音量正規化。
 
-**Flacbox** 內建 11 種效果，其中大多數運行於它的 BASS™ 引擎，並提供深度的逐項效果參數控制：殘響（Freeverb）、多重回音、合唱、鑲邊、相位、自動哇音、失真、壓縮、立體聲旋轉、串音與音量標準化。如果你喜歡雕琢自己的聲音，Flacbox 擁有更龐大、更強大的效果機架。
+**Flacbox** 內建 11 種效果，其中大多數運行於它的 BASS™ 引擎，並提供深度的逐項效果參數控制：Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed 與音量正規化。如果你喜歡雕琢自己的聲音，Flacbox 擁有更龐大、更強大的效果機架。
 
 ## DSP 鏈
 
-**Flacbox** 內含一套可自行建構的 DSP 鏈，包含 14 個可新增、移除與重新排序的即時濾波器：增益、低通、高通、帶通、帶阻、峰值、低頻擱架、高頻擱架、軟削波飽和、位元破碎、震音、延遲、環形調變與立體聲寬度。你可以用它來校正房間、馴服刺耳的錄音，或設計完全自訂的音色。
+**Flacbox** 內含一套可自行建構的 DSP 鏈，包含 14 個可新增、移除與重新排序的即時濾波器：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator 與 Stereo width。你可以用它來校正房間、馴服刺耳的錄音，或設計完全自訂的音色。
 
 **Evermusic** 不含 DSP 鏈。這是 Flacbox 獨有、專為發燒友設計的功能。
 
@@ -81,9 +81,9 @@ Evermusic 與 Flacbox 是 Everappz 為 iPhone、iPad 與 Mac 推出的兩款進�
 
 兩款應用程式都內含即時、全螢幕的音樂視覺化，會隨你的音訊即時反應，並提供大量預設集供你挑選或自動循環。它可在 iPhone、iPad 與 Mac 上運行。
 
-## 音量標準化
+## 音量正規化
 
-**Evermusic** 與 **Flacbox** 都內含以響度為基礎的音量標準化，採用 EBU R128（ITU-R BS.1770）標準。與 ReplayGain 不同，它不需要標籤，也不會修改你的檔案，因此即使在雲端串流與網路電台上，也能讓曲目維持一致的音量。
+**Evermusic** 與 **Flacbox** 都內含以響度為基礎的音量正規化，採用 EBU R128（ITU-R BS.1770）標準。與 ReplayGain 不同，它不需要標籤，也不會修改你的檔案，因此即使在雲端串流與網路電台上，也能讓曲目維持一致的音量。
 
 ## 音高、速度與空間音訊
 
@@ -93,7 +93,7 @@ Evermusic 與 Flacbox 是 Everappz 為 iPhone、iPad 與 Mac 推出的兩款進�
 
 ## 輸出控制
 
-兩款應用程式都可讓你選擇自訂輸出取樣率、設定輸出聲道，以及挑選預設或混合輸出模式。Flacbox 額外加入偏好的 IO buffer 時長設定，以進行更精細的低延遲控制，這與它的發燒定位一致。兩者都內含具備預設集、前級增益與預設集匯入匯出的 10 段圖形等化器。
+兩款應用程式都可讓你選擇自訂輸出取樣率、設定輸出聲道，以及挑選預設或混合輸出模式。Flacbox 額外加入偏好的 IO buffer 時長設定，以進行更精細的低延遲控制，這與它的發燒定位一致。兩者都內含具備預設集、前置放大器增益與預設集匯入匯出的 10 段圖形等化器。
 
 ## 連線（兩款應用程式相同）
 
@@ -150,7 +150,7 @@ Flacbox。兩款應用程式都能播放 FLAC，但 Flacbox 是高解析度與�
 {{% /ls-details %}}
 
 {{% ls-details title="哪一款應用程式擁有更多音訊效果與 DSP 鏈？" closed="true" %}}
-Flacbox。Evermusic 有 6 種效果（殘響、延遲、失真、壓縮、串音與音量標準化）。Flacbox 有 11 種效果（新增合唱、鑲邊、相位、自動哇音、立體聲旋轉與多重回音），並加上可自行建構的 14 段濾波器 DSP 鏈。DSP 鏈為 Flacbox 獨有。
+Flacbox。Evermusic 有 6 種效果（Reverb、Delay、Distortion、Compressor、Crossfeed 與音量正規化）。Flacbox 有 11 種效果（新增 Chorus、Flanger、Phaser、Auto-Wah、Stereo rotation 與 Multi-tap echo），並加上可自行建構的 14 段濾波器 DSP 鏈。DSP 鏈為 Flacbox 獨有。
 {{% /ls-details %}}
 
 {{% ls-details title="兩款應用程式是否支援相同的雲端服務、媒體伺服器與 CarPlay？" closed="true" %}}

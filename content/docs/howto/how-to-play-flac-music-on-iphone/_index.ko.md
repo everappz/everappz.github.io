@@ -40,9 +40,9 @@ Flacbox는 무료로 다운로드할 수 있으며 아이폰, 아이패드, 맥�
 
 가장 쉬운 방법을 골라보세요.
 
-- **Wi-Fi Drive** — 연결하기, Computer, Connect using Wi-Fi 순으로 열고 데스크톱 브라우저에서 파일을 끌어다 놓으세요. [Wi-Fi Drive 가이드](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)를 참고하세요.
+- **Wi-Fi Drive** — 연결, Computer, Connect using Wi-Fi 순으로 열고 데스크톱 브라우저에서 파일을 끌어다 놓으세요. [Wi-Fi Drive 가이드](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)를 참고하세요.
 - **클라우드 저장소** — iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive 등 20개 이상을 연결하고 클라우드에서 바로 스트리밍하세요.
-- **NAS 또는 컴퓨터** — SMB, WebDAV, DLNA, FTP, SFTP 또는 NFS로 연결하세요(Synology, QNAP, WD My Cloud, Time Capsule 또는 모든 Samba 공유). 전체 목록은 [연결하기 가이드](/docs/guide/flacbox/flacbox-guide-connections)에 있습니다.
+- **NAS 또는 컴퓨터** — SMB, WebDAV, DLNA, FTP, SFTP 또는 NFS로 연결하세요(Synology, QNAP, WD My Cloud, Time Capsule 또는 모든 Samba 공유). 전체 목록은 [연결 가이드](/docs/guide/flacbox/flacbox-guide-connections)에 있습니다.
 - **USB 플래시 드라이브** — SanDisk iXpand나 외장 리더를 연결하고 가져오기 없이 [드라이브에서 바로](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) 재생하세요.
 - **iTunes 또는 Finder 파일 공유** — Lightning 또는 USB-C 케이블로.
 
@@ -71,11 +71,11 @@ FLAC과 함께 Flacbox는 FFmpeg를 번들로 제공하여 iOS가 자체적으�
 
 ## BASS 엔진을 포함한 세 가지 오디오 엔진
 
-설정, Audio Player, Audio Codec에서 재생 엔진을 선택할 수 있습니다.
+설정, 오디오 플레이어, 일반, 재생 엔진에서 재생 엔진을 선택할 수 있습니다.
 
-- **System Codec + FFmpeg** — 최대의 호환성과 안정성.
-- **FFmpeg** — FFmpeg 경로를 강제하여 피치 보정과 사용자 지정 출력 샘플 레이트를 활성화합니다.
-- **BASS™ 엔진** — [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)에서 추가된 전문가급 재생 코어입니다. 실시간 오디오 이펙트, DSP 프로세서, 음악 시각화, 트래커 및 MOD 재생, 고품질 리샘플링을 활성화합니다. 또한 독립적인 피치 제어(±60 semitones)와 템포 제어(0.1×에서 4×)를 추가합니다.
+- **표준** — 최대의 호환성과 안정성.
+- **범용** — FFmpeg 경로를 강제하여 피치 보정과 사용자 지정 출력 샘플 레이트를 활성화합니다.
+- **사운드 효과** — [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)에서 추가된 BASS™ 전문가급 재생 코어입니다. 실시간 오디오 이펙트, DSP 프로세서, 음악 시각화, 트래커 및 MOD 재생, 고품질 리샘플링을 활성화합니다. 또한 독립적인 피치 제어(±60 semitones)와 템포 제어(0.1×에서 4×)를 추가합니다.
 
 ## 10밴드 이퀄라이저, 베이스 부스트, 프리앰프
 
@@ -89,11 +89,11 @@ Flacbox에는 Acoustic, Bass Booster, Rock, Pop, Jazz, Classical, Dance 같은 i
 
 BASS 엔진이 켜져 있으면 음악이 재생되는 동안 겹쳐서 조정할 수 있는 열한 가지 실시간 이펙트를 사용할 수 있습니다. 아무것도 재인코딩되지 않으며, 이펙트를 끄면 원래 사운드가 즉시 돌아옵니다.
 
-- **리버브** — 작은 방에서 대성당까지.
-- **딜레이와 멀티탭 에코** — 짧은 슬랩백에서 길고 은은한 잔향까지.
-- **크로스피드** — 스테레오 채널을 혼합하여 하드 패닝된 믹스에서 헤드폰이 실제 스피커처럼 들리게 합니다.
-- **컴프레서** — 크고 작은 부분을 고르게 만들어 차량이나 헬스장에 적합합니다.
-- **코러스, 플랜저, 페이저, 오토와, 디스토션, 스테레오 로테이션** — 창의적인 모듈레이션과 개성 있는 이펙트.
+- **Reverb** — 작은 방에서 대성당까지.
+- **Delay**와 멀티탭 **Echo** — 짧은 슬랩백에서 길고 은은한 잔향까지.
+- **Crossfeed** — 스테레오 채널을 혼합하여 하드 패닝된 믹스에서 헤드폰이 실제 스피커처럼 들리게 합니다.
+- **Compressor** — 크고 작은 부분을 고르게 만들어 차량이나 헬스장에 적합합니다.
+- **Chorus, Flanger, Phaser, Auto-Wah, Distortion, Stereo Rotation** — 창의적인 모듈레이션과 개성 있는 이펙트.
 
 Flacbox에는 방송급 EBU R128 라우드니스 표준을 기반으로 한 자동 볼륨 조절 기능도 있습니다. 앨범과 셔플된 재생 목록이 일정한 레벨로 재생되어 매번 볼륨을 조절할 필요가 없습니다. Light, Standard, Strong, Night 프리셋이 함께 제공됩니다.
 
@@ -103,7 +103,7 @@ Flacbox에는 방송급 EBU R128 라우드니스 표준을 기반으로 한 자�
 
 ## 전체 화면 음악 시각화
 
-Flacbox에는 음악에 맞춰 움직이는 다채로운 비주얼을 그려내는 내장 음악 시각화 기능이 있습니다. 잘 알려진 Milkdrop 엔진(projectM)을 500개 프리셋과 함께 사용하며, 아이폰, 아이패드, 맥에서 OpenGL로 그려집니다. 플레이어에서 추가 작업 버튼을 누른 다음 Visualization을 눌러 여세요. 프리셋을 고르거나, Auto 모드를 사용해 30초마다 부드러운 크로스페이드로 프리셋을 넘겨보세요. 단계별 도움말은 [음악 시각화를 켜는 방법](/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac) 가이드를 참고하세요.
+Flacbox에는 음악에 맞춰 움직이는 다채로운 비주얼을 그려내는 내장 음악 시각화 기능이 있습니다. 잘 알려진 Milkdrop 엔진(projectM)을 500개 프리셋과 함께 사용하며, 아이폰, 아이패드, 맥에서 OpenGL로 그려집니다. 플레이어에서 추가 작업 버튼을 누른 다음 시각화를 눌러 여세요. 프리셋을 고르거나, 자동 모드를 사용해 30초마다 부드러운 크로스페이드로 프리셋을 넘겨보세요. 단계별 도움말은 [음악 시각화를 켜는 방법](/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac) 가이드를 참고하세요.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox 음악 시각화 (Milkdrop and projectM)" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" >}}

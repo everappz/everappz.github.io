@@ -50,14 +50,14 @@ Bạn đang chìm trong biển nhạc trên MAC hoặc PC và muốn thưởng t
 ## Bước 2: Thêm máy tính tự động
 
 - Bây giờ, mở Evermusic và đi đến tab "Kết nối" ("Mạng" nếu bạn sử dụng phiên bản ứng dụng cũ).
-- Nếu bạn thấy máy tính trong phần "Thiết bị có sẵn" ("Chia sẻ có sẵn" nếu bạn sử dụng phiên bản ứng dụng cũ) và đã chọn "Everyone: Read Only" ở bước trước, chỉ cần nhấn vào máy tính và nó sẽ kết nối tự động.
+- Nếu bạn thấy máy tính sau khi nhấn "Thiết bị có sẵn" trong phần "Mạng cục bộ" ("Chia sẻ có sẵn" nếu bạn sử dụng phiên bản ứng dụng cũ) và đã chọn "Everyone: Read Only" ở bước trước, chỉ cần nhấn vào máy tính và nó sẽ kết nối tự động.
 - Nếu điều này không xảy ra, bạn có thể thêm máy tính thủ công.
 
 ![Evermusic - Hỗ trợ SMB - Màn hình kết nối tài khoản](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Bước 3: Thêm máy tính thủ công
 
-- Nhấn "Kết nối dịch vụ đám mây" ("Thêm tài khoản" nếu bạn sử dụng phiên bản ứng dụng cũ)
+- Nhấn "Kết nối một dịch vụ lưu trữ đám mây" ("Thêm tài khoản" nếu bạn sử dụng phiên bản ứng dụng cũ)
 - Chọn "SMB" từ danh sách máy chủ khả dụng trên màn hình tiếp theo.
 - Trên màn hình cài đặt "SMB":
   - Nhập URL máy chủ với đường dẫn thư mục chia sẻ. Bạn có thể nhập tên máy chủ hoặc IP máy chủ. Ví dụ:
@@ -73,7 +73,7 @@ Bạn đang chìm trong biển nhạc trên MAC hoặc PC và muốn thưởng t
 
 ![Evermusic - Hỗ trợ SMB - Màn hình nhập thông tin đăng nhập](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Sau khi kết nối tài khoản SMB, nó sẽ xuất hiện trong phần "Dịch vụ đám mây" ("Tài khoản"). Mở tài khoản đã kết nối bằng cách nhấn vào, điều hướng đến thư mục nhạc và nhấn vào bất kỳ tệp âm thanh nào để khởi động trình phát.
+Sau khi kết nối tài khoản SMB, nó sẽ xuất hiện trong phần "Lưu trữ đám mây" ("Tài khoản"). Mở tài khoản đã kết nối bằng cách nhấn vào, điều hướng đến thư mục nhạc và nhấn vào bất kỳ tệp âm thanh nào để khởi động trình phát.
 
 ![Evermusic - Hỗ trợ SMB - Màn hình mở thư mục đã kết nối](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Nếu bạn gặp sự cố khi duyệt thư mục hoặc phát tệp chứa ký
 Như một giải pháp tạm thời, hãy thử bật SMB 1 trên máy chủ và trong cài đặt ứng dụng. Ngoài ra, bạn có thể kết nối với máy chủ SMB bằng menu mở tệp hệ thống. Đây là cách:
 
 1. Điều hướng đến "Tệp cục bộ."
-2. Cuộn xuống phần "Tệp trên thiết bị này" và nhấn "Mở tệp..." hoặc "Mở thư mục..."
+2. Cuộn xuống phần "Tệp trên thiết bị này" và nhấn "Mở các tệp..." hoặc "Mở các thư mục..."
 3. Tìm máy chủ và chọn tệp hoặc thư mục bạn cần.
 4. Nhấn "Mở" để xác nhận lựa chọn.
 

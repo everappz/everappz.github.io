@@ -108,7 +108,7 @@ Når du har startet vores apps Evermusic eller Flacbox i CarPlay-tilstand, vil d
 
 ## Bibliotek
 
-Fanen **Bibliotek** i Evermusic er det centrale sted, hvor al din musik er organiseret. Når du har tilføjet numre til dit bibliotek — uanset om det er fra cloud-lagring, lokale filer eller iTunes — læser appen automatisk deres metadata og grupperer dem pænt i kategorier som **Albums**, **Kunstnere**, **Genrer** og mere.
+Fanen **Bibliotek** i Evermusic er det centrale sted, hvor al din musik er organiseret. Når du har tilføjet numre til dit bibliotek — uanset om det er fra cloud-lagring, lokale filer eller iTunes — læser appen automatisk deres metadata og grupperer dem pænt i kategorier som **Albummer**, **Kunstnere**, **Genrer** og mere.
 
 Denne skærm giver dig hurtig adgang til dine favoritter, seneste, afspilningslister, bogmærker og alle tilføjede numre. Du kan også fortsætte afspilning fra din sidste session, se uafspillede sange og udforske musik efter tags eller kildetype.
 
@@ -116,24 +116,26 @@ Denne skærm giver dig hurtig adgang til dine favoritter, seneste, afspilningsli
 {{< ls-card title="" subtitle="Bibliotek" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Sektionen **Bibliotek** indeholder følgende kategorier:
+Sektionen **Bibliotek** er organiseret således:
 
-- **Fortsæt afspilning** – Genoptag din sidste afspilningsliste eller sangkø  
-- **Favoritter** – Numre du har markeret med en stjerne  
-- **Seneste** – Dine senest afspillede sange  
-- **Uafspillede sange** – Numre du har tilføjet, men endnu ikke afspillet  
-- **Bogmærker** – Gemte positioner i lange lydfiler  
-- **Afspilningslister** – Dine brugerdefinerede og automatisk genererede samlinger  
-- **Sange** – Alle sange grupperet efter titel  
-- **Albums** – Grupperet efter albumnavn  
-- **Albumkunstnere** – Grupperet efter albumkunstner-metadata  
-- **Kunstnere** – Grupperet efter kunstner-tag  
-- **Genrer** – Baseret på indlejret genreinformation  
-- **Komponister** – Organiseret efter komponist-metadata  
-- **Filer i denne applikation** – Offline filer gemt i appen  
-- **Filer på denne iPhone** – Manuelt importerede numre fra Filer-appen  
-- **iTunes-musik** – Musik fra dit iPod-bibliotek (undtagen Apple Music)  
-- **Online filer** – Musik streamet direkte fra cloud-tjenester
+- **Fortsæt afspilning** – Vises øverst, når **Gem afspilningskø** er aktiveret. Genoptag din sidste afspilningsliste eller sangkø
+- **Hurtig adgang**:
+  - **Favoritter** – Numre du har markeret med en stjerne
+  - **Seneste** – Dine senest afspillede sange
+  - **Ikke-afspillede sange** – Numre du har tilføjet, men endnu ikke afspillet
+  - **Bogmærker** – Gemte positioner i lange lydfiler
+- **Kategorier**:
+  - **Playlister** – Dine brugerdefinerede og automatisk genererede samlinger
+  - **Sange** – Alle sange grupperet efter titel
+  - **Albummer** – Grupperet efter albumnavn
+  - **Albumkunstnere** – Grupperet efter albumkunstner-metadata
+  - **Kunstnere** – Grupperet efter kunstner-tag
+  - **Genrer** – Baseret på indlejret genreinformation
+  - **Komponister** – Organiseret efter komponist-metadata
+- **Steder**:
+  - **Lokale filer** – Offline filer gemt i appen og numre importeret fra Filer-appen, grupperet efter sange, albummer, kunstnere og mere. For at gennemse dem som mapper skal du bruge fanen **Lokale filer** (sektionerne **Filer i denne app** og **Filer på denne iPhone**)
+  - **Onlinefiler** – Musik streamet direkte fra cloud-tjenester
+- **iTunes-musik** – Vises efter Steder: musik fra dit iPod-bibliotek (undtagen Apple Music), grupperet efter sange, albummer, kunstnere og mere
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albumvisning" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Herfra kan du oprette forbindelse til populære cloud-platforme som Dropbox, Goo
 
 Skærmen **Forbindelser** indeholder følgende sektioner:
 
-- **Favoritfiler** – Hurtig adgang til mapper eller filer, du har markeret som favoritter for hurtig navigation, især nyttig i CarPlay.
-- **Senest åbnede filer** – Se de seneste filer, du har tilgået fra dine tilsluttede tjenester.
+- **Favoritter** (i **Hurtig adgang**) – Hurtig adgang til mapper eller filer, du har markeret som favoritter for hurtig navigation, især nyttig i CarPlay.
+- **Seneste** (i **Hurtig adgang**) – Se de seneste filer, du har tilgået fra dine tilsluttede tjenester.
 - **Cloud-lagring** – Administrer alle dine tilsluttede cloud-tjenester og lokale netværksdrev.
 
-Du kan tilslutte nye cloud-tjenester ved at bruge muligheden **"Opret forbindelse til cloud-lagring"** på hovedskærmen Forbindelser. Når du er forbundet, kan du navigere i mapper, gennemse musikbiblioteker og endda streame eller downloade numre på farten. Hvis en mappe er dybt indlejret, kan du **markere den som favorit** for nem adgang senere — særligt nyttigt for CarPlay-brugere, der ønsker hurtig navigation.
+Du kan tilslutte nye cloud-tjenester ved at bruge muligheden **"Opret forbindelse til en cloud-lagring"** på hovedskærmen Forbindelser. Når du er forbundet, kan du navigere i mapper, gennemse musikbiblioteker og endda streame eller downloade numre på farten. Hvis en mappe er dybt indlejret, kan du **markere den som favorit** for nem adgang senere — særligt nyttigt for CarPlay-brugere, der ønsker hurtig navigation.
 
 Du kan også bruge **Wi-Fi Drive** eller **iTunes fildeling** til at importere musik fra din computer trådløst eller via USB. Understøttelse af forbindelse til NAS-enheder, eksterne drev og lokale netværk giver dig fuld kontrol over, hvordan du opbevarer og tilgår din musik.
 
@@ -174,13 +176,13 @@ Sektionen **Lokale filer** er dit centrale sted for administration af lydfiler, 
 
 Skærmen **Lokale filer** er organiseret i følgende nøglesektioner:
 
-- **Favoritfiler** – Genveje til mapper eller filer, du har markeret som favoritter. Særligt nyttigt til CarPlay eller hurtig adgang.
-- **Senest åbnede filer** – Numre og mapper, du har åbnet for nylig fra lokal lagring.
+- **Favoritter** (i **Hurtig adgang**) – Genveje til mapper eller filer, du har markeret som favoritter. Særligt nyttigt til CarPlay eller hurtig adgang.
+- **Seneste** (i **Hurtig adgang**) – Numre og mapper, du har åbnet for nylig fra lokal lagring.
 - **Dokumenter** – Viser alle filer og mapper i appens interne Dokumenter-mappe. Dette inkluderer elementer tilføjet via cloud-downloads, Wi-Fi Drive, iTunes fildeling eller USB-overførsler.
-- **Offline mapper** – Viser alle mapper, du har markeret til offline brug (f.eks. cloud-mapper, albums, afspilningslister eller kunstnersamlinger downloadet til offline afspilning).
+- **Offlinemapper** – Viser alle mapper, du har markeret til offline brug (f.eks. cloud-mapper, albums, afspilningslister eller kunstnersamlinger downloadet til offline afspilning).
 - **iCloud** – Viser indhold synkroniseret via iCloud Drive, der sikrer adgang på tværs af alle enheder.
 - **Enhedsmapper** – Mapper placeret uden for appen på din iPhone/iPad. Disse tilføjes manuelt via systemets filvælger eller mappeforbindelse.
-- **Lydafspiller** – En cache-mappe brugt til crossfade og ydeevneoptimering. Kan deaktiveres eller ryddes i indstillinger.
+- **Afspilningscache** – En cache-mappe brugt til crossfade og ydeevneoptimering. Kan deaktiveres eller ryddes i indstillinger.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Enhedsmapper i Lokale filer" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ Når du åbner en mappe, finder du et sæt praktiske handlinger øverst:
 - **Bland alle** – Tilføjer de samme filer i tilfældig rækkefølge.
 - **Fortsæt afspilning** – Genoptag afspilning fra den sidst gemte position, hvis det er aktiveret i appindstillinger.
 
-## Indholdsdybdegrænse
+## Navigationsgrænse
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Indholdsdybdegrænse" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigationsgrænse" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Når du bruger CarPlay, kan du støde på fejlen **"Indholdsdybdegrænse"** — især hvis dit musikbibliotek har mange dybt indlejrede mapper.  
+Når du bruger CarPlay, kan du støde på advarslen **"Navigationsgrænse"** — især hvis dit musikbibliotek har mange dybt indlejrede mapper.  
 Dette sker på grund af begrænsninger i CarPlay-systemet, som begrænser, hvor mange mappeniveauer det kan vise.
 
 **Sådan løser du det**
@@ -247,12 +249,12 @@ Denne skærm lader dig holde styr på din lytteoplevelse under kørslen — sikk
 Sektionen **Indstillinger** i CarPlay-interfacet giver dig mulighed for at tilpasse, hvordan appen opfører sig, mens du kører. Disse indstillinger hjælper med at forbedre ydeevnen, reducere distraktioner og give en smidigere lytteoplevelse.
 
 - **Opdater skærm** – Genindlæs CarPlay-brugerfladen manuelt og opdater alle indholdselementer.
-- **Generelt** – Konfigurer vigtige lydafspilningsindstillinger:
+- **Afspilning** – Konfigurer vigtige afspilningsindstillinger:
   - Gentagelsestilstand
   - Blandingstilstand
-  - Lydudgangstilstand
   - Gem afspilningsposition
-  - Gem lydafspillerens tilstand
+  - Gem afspilningskø
+- **Lyd** – Lydindstillinger såsom Lydudgangstilstand samt Lydequalizer, Overblændet afspilning og Afspilning uden pauser, som er beskrevet nedenfor.
 
 - **Sortering** – Juster, hvordan indhold sorteres i CarPlay-menuer som filer, musikbibliotek og forbindelser.
 
@@ -260,9 +262,9 @@ Sektionen **Indstillinger** i CarPlay-interfacet giver dig mulighed for at tilpa
 {{< ls-card title="" subtitle="Menu for sorteringsmuligheder" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Grænse for indholdsindlæsning** – Indstil, hvor mange elementer der skal vises pr. skærm. Lavere grænser forbedrer indlæsningshastigheden og reducerer rulning.
+- **Elementer pr. side** – Indstil, hvor mange elementer der skal vises pr. skærm. Lavere grænser forbedrer indlæsningshastigheden og reducerer rulning.
 - **Vis billeder** – Slå albumcovers og ikoner til/fra. Deaktivering af billeder kan forbedre CarPlay-ydeevnen.
-- **Pause afspilning ved forbindelse** – Pauser automatisk lyd, når CarPlay forbindes, for at undgå pludselig høj afspilning.
+- **Genoptag, når en enhed tilsluttes** – Denne indstilling findes i appen under **Indstillinger → Lydafspiller → Generelt**, ikke på CarPlay-skærmen. Slå den fra, hvis du ikke vil have, at afspilningen starter automatisk, når CarPlay forbindes, for at undgå pludselig høj afspilning.
 - **Filindlæsning** – Angiv, hvilken netværkstype (kun Wi-Fi eller Wi-Fi + mobildata) der skal bruges ved indlæsning af cloud-filer.
 
 - **Lydequalizer**
@@ -277,7 +279,7 @@ Aktivér den indbyggede lydequalizer, juster frekvensbånd og vælg fra forudkon
 {{< ls-card title="" subtitle="Liste over equalizer-forudindstillinger" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade-afspilning**
+- **Overblændet afspilning**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade-afspilning" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Aktivér den indbyggede lydequalizer, juster frekvensbånd og vælg fra forudkon
 
 Skab glidende overgange mellem sange ved at overlappe slutningen af et nummer med begyndelsen af det næste. Crossfade-varigheden kan tilpasses.
 
-- **Gapless afspilning**
+- **Afspilning uden pauser**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Gapless afspilning" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ja. Både Evermusic og Flacbox lader dig oprette forbindelse til cloud-lagringst
 Nej. Du kan downloade musik fra cloud-lagring til offline afspilning. Når filerne er gemt lokalt på din iPhone, afspilles de via CarPlay uden nogen internetforbindelse.
 {{% /ls-details %}}
 
-{{% ls-details title="Hvorfor ser jeg fejlen Indholdsdybdegrænse på CarPlay?" closed="true" %}}
+{{% ls-details title="Hvorfor ser jeg advarslen Navigationsgrænse på CarPlay?" closed="true" %}}
 CarPlay begrænser, hvor mange mappeniveauer det kan vise. Hvis din musik er i dybt indlejrede mapper, skal du tilføje disse mapper til Favoritter, så du kan tilgå dem direkte fra Favoritter-menuen i CarPlay.
 {{% /ls-details %}}
 

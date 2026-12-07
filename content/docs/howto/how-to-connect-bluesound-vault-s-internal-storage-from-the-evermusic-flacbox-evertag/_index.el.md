@@ -24,7 +24,7 @@ readingTime: 1
 
    ![Εφαρμογές Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Ανοίξτε την οθόνη "Συνδέσεις" και επιλέξτε το στοιχείο μενού "Σύνδεση υπηρεσίας cloud".
+4. Ανοίξτε την οθόνη "Συνδέσεις" και επιλέξτε το στοιχείο μενού "Σύνδεση χώρου αποθήκευσης στο σύννεφο".
 
    ![Οθόνη Συνδέσεων Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

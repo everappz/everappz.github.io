@@ -79,7 +79,7 @@ Aktifkan **Izinkan akses ke seluruh Pustaka Musik** (atau tambahkan lagu) di baw
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menonton film di dalam Everdisk?" closed="true" %}}
-Ketuk video mana pun - di Dokumen Anda, folder yang terhubung, atau server di tab Perangkat - dan video diputar **layar penuh** menggunakan pemutar sistem bawaan, dengan kontrol standar termasuk **AirPlay**, **Picture in Picture**, dan **kecepatan pemutaran**. Audio diputar di **mini player** yang tetap berada di bagian bawah aplikasi dengan antrean, acak, dan ulang.
+Ketuk video mana pun - di Dokumen Anda, folder yang terhubung, atau server di tab Perangkat - dan video diputar **layar penuh** menggunakan pemutar sistem bawaan, dengan kontrol standar termasuk **AirPlay**, **Gambar dalam Gambar**, dan **kecepatan pemutaran**. Audio diputar di **pemutar mini** yang tetap berada di bagian bawah aplikasi dengan antrean, acak, dan ulang.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara membuka file saya di browser web?" closed="true" %}}
@@ -140,7 +140,7 @@ Tidak. Koneksi kabel hanya bekerja dengan **Mac**. PC Windows dan perangkat Andr
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa saya harus terus membuka aplikasi saat berbagi?" closed="true" %}}
-iPhone atau iPad Anda adalah servernya, dan iOS tidak mengizinkan aplikasi menjalankan server jaringan di latar belakang. Jadi berbagi hanya bekerja selama Everdisk **terbuka di layar**. Untuk transfer panjang, biarkan aplikasi di latar depan, colokkan ke daya, dan atur **Auto-Lock** ke **Never** di aplikasi Pengaturan iOS. Anda juga bisa mengaktifkan **Notify before disconnecting** agar Everdisk mengingatkan Anda sebelum sistem menjedanya.
+iPhone atau iPad Anda adalah servernya, dan iOS tidak mengizinkan aplikasi menjalankan server jaringan di latar belakang. Jadi berbagi hanya bekerja selama Everdisk **terbuka di layar**. Untuk transfer panjang, biarkan aplikasi di latar depan, colokkan ke daya, dan atur **Auto-Lock** ke **Never** di aplikasi Pengaturan iOS. Anda juga bisa mengaktifkan **Beri tahu sebelum terputus** agar Everdisk mengingatkan Anda sebelum sistem menjedanya.
 {{% /ls-details %}}
 
 {{% ls-details title="Mana yang lebih cepat - Wi-Fi atau kabel?" closed="true" %}}
@@ -170,7 +170,7 @@ Ya. Sakelar **Pengeditan Berkas** di **Pengaturan → Berbagi → Akses** yang m
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara memblokir perangkat yang tidak saya kenali?" closed="true" %}}
-Di layar **Berbagi**, temukan perangkat di bawah **Siapa yang Terhubung**, ketuk tombol lebih banyak tindakan-nya, lalu pilih **Blokir perangkat ini**. Kelola perangkat yang diblokir di **Pengaturan → Berbagi → Akses → Perangkat Diblokir**, tempat Anda bisa membuka blokir satu perangkat atau **Buka Blokir Semua**.
+Di layar **Berbagi**, temukan perangkat di bawah **Siapa yang Terhubung**, ketuk tombol lebih banyak tindakan-nya, lalu pilih **Blokir perangkat ini**. Kelola perangkat yang diblokir di **Pengaturan → Berbagi → Akses → Perangkat Diblokir**, tempat Anda bisa membuka blokir satu perangkat atau **Buka Blokir Semua Perangkat**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jika seseorang menghapus file yang dibagikan, apakah hilang selamanya?" closed="true" %}}
@@ -210,7 +210,7 @@ Ketuk file **.zip** atau **.rar** di tab **Dokumen** dan Everdisk mengekstraknya
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara scan dokumen ke PDF?" closed="true" %}}
-Di tab **Dokumen**, buka menu lebih banyak tindakan (•••) dan pilih **Pindai Dokumen**. Arahkan kamera ke setiap halaman - Everdisk menemukan tepinya dan meluruskan halaman secara otomatis - dan semua halaman disimpan bersama sebagai satu **PDF multi-halaman** di folder saat ini. Anda memerlukan perangkat dengan kamera.
+Di tab **Dokumen**, buka menu Tindakan lainnya (•••) dan pilih **Pindai Dokumen**. Arahkan kamera ke setiap halaman - Everdisk menemukan tepinya dan meluruskan halaman secara otomatis - dan semua halaman disimpan bersama sebagai satu **PDF multi-halaman** di folder saat ini. Anda memerlukan perangkat dengan kamera.
 {{% /ls-details %}}
 
 {{% ls-details title="Alat PDF apa saja yang disertakan Everdisk?" closed="true" %}}
@@ -234,8 +234,8 @@ Alat PDF disertakan gratis. Jika sebuah PDF dilindungi kata sandi, Everdisk memi
 {{% ls-details title="Bagaimana cara mengompres PDF?" closed="true" %}}
 Buka menu **•••** PDF → **Alat PDF** → **Kompres**. Everdisk menampilkan ukuran file saat ini dan perkiraan ukuran untuk setiap opsi:<br><br>
 
-- **Standard** mempertahankan teks tetap bisa dipilih dan hanya mengompres ulang gambarnya.<br>
-- **High**, **Medium**, **Small**, dan **Smallest** merender ulang halaman jadi gambar dengan resolusi lebih rendah - paling cocok untuk hasil scan dan foto, tapi teksnya tidak lagi bisa dipilih.<br><br>
+- **Standar** mempertahankan teks tetap bisa dipilih dan hanya mengompres ulang gambarnya.<br>
+- **Tinggi**, **Sedang**, **Kecil**, dan **Terkecil** merender ulang halaman jadi gambar dengan resolusi lebih rendah - paling cocok untuk hasil scan dan foto, tapi teksnya tidak lagi bisa dipilih.<br><br>
 
 Ketuk opsi yang Anda inginkan dan Everdisk menyimpan PDF yang lebih kecil.
 {{% /ls-details %}}
@@ -257,7 +257,7 @@ Jika Anda ingin membuat tanda itu permanen agar tidak bisa diedit nanti, buka **
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menyambungkan folder yang ada di tempat lain di perangkat saya?" closed="true" %}}
-Ya. Di tab **Dokumen**, buka menu ••• dan pilih **Hubungkan Folder**, lalu pilih folder mana pun di perangkat Anda. Folder itu muncul di bagian atas dengan label **Terhubung** dan bisa dibagikan lewat jaringan seperti folder lainnya. Gunakan **Putuskan** dari Info-nya untuk melepasnya - folder dan filenya tetap ada di perangkat Anda.
+Ya. Di tab **Dokumen**, buka menu ••• dan pilih **Hubungkan Folder**, lalu pilih folder mana pun di perangkat Anda. Folder itu muncul di bagian atas dengan label **Terhubung** dan bisa dibagikan lewat jaringan seperti folder lainnya. Gunakan **Putuskan Folder** dari menu lebih banyak tindakan (•••) untuk melepasnya - folder dan filenya tetap ada di perangkat Anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah orang mengunggah file kembali ke perangkat saya?" closed="true" %}}
@@ -288,7 +288,7 @@ Nilai defaultnya adalah **HTTP 80**, **WebDAV 8080**, **SMB 4455**, dan **FTP 21
 {{% ls-details title="Apakah Everdisk gratis, dan apa yang ditambahkan Premium?" closed="true" %}}
 Everdisk **gratis** diunduh. Anda bisa menjalankan kelima server, melindungi akses dengan kata sandi, membagikan seluruh koleksi Foto dan Musik Anda, memakai pengelola file, scan ke PDF, dan menyambung ke server lain. Versi gratis membagikan hingga **5 folder** dan menyimpan hingga **10 koneksi server**.<br><br>
 
-Pembelian sekali bayar **Premium Lifetime** (bukan langganan) menambahkan: **Folder Tak Terbatas**, **Koneksi Tanpa Batas**, **Konversi Foto & Video** (kualitas selain Asli), **Enkripsi SMB** (SMB3/AES), **Port Kustom**, **Mulai Berbagi Otomatis**, dan **Penyesuaian Perangkat**.
+Pembelian sekali bayar **Premium Lifetime** (bukan langganan) menambahkan: **Folder Tak Terbatas**, **Koneksi Tanpa Batas**, **Konversi Foto & Video** (kualitas selain Asli), **Konfigurasi server lanjutan** (port kustom dan enkripsi SMB3/AES), **Mulai Berbagi Otomatis**, dan **Penyesuaian Perangkat**.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Premium sebuah langganan? Apakah berfungsi di perangkat saya yang lain?" closed="true" %}}

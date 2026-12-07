@@ -73,7 +73,7 @@ Ceea ce diferă între albastru și roșu este **modul în care sunt împachetat
 
 - **Compatibilitate Mac.** Aplicația Mac albastră Evermusic Free este Universală și acceptă **atât Mac-uri Apple Silicon, cât și Intel**. Versiunea roșie Evermusic Pro este **doar pentru Apple Silicon (M1 și mai recente)** — nu poate fi instalată pe Mac-uri Intel. Dacă dvs. (sau oricine din grupul dvs. de Partajare în familie) încă folosiți un Mac Intel, alegeți versiunea albastră Evermusic Free + Premium pentru ca suportul Mac să fie acoperit.
 - **Preț.** Deoarece Evermusic Pro (roșu) omite build-ul pentru Mac Intel, prețul său în App Store este **puțin mai mic** decât achiziția în aplicație Premium echivalentă din aplicația albastră.
-- **Confidențialitate / analiză.** Evermusic Pro (roșu) **nu colectează deloc date de diagnostic sau analiză ale utilizatorilor** — analiza este complet dezactivată în build, fără opțiune de participare. Versiunea albastră Evermusic Free folosește setările implicite standard de analiză, pe care le puteți dezactiva oricând din **Settings → Analiză și colectare de date**.
+- **Confidențialitate / analiză.** Evermusic Pro (roșu) **nu colectează deloc date de diagnostic sau analiză ale utilizatorilor** — analiza este complet dezactivată în build, fără opțiune de participare. Versiunea albastră Evermusic Free folosește setările implicite standard de analiză, pe care le puteți dezactiva oricând din **Setări → Analiza și colectarea datelor**.
 - **Achiziție între aplicații.** ID-urile de pachet diferă între albastru și roșu, așadar o achiziție Premium activată în aplicația albastră **nu deblochează gratuit aplicația roșie** și invers. Sincronizarea achizițiilor funcționează **în cadrul aceleiași culori** — iOS albastru ↔ Mac albastru prin iCloud, sau roșu automat pe toate dispozitivele sale acceptate.
 
 ### Pe care ar trebui să o aleg?
@@ -87,7 +87,7 @@ Ceea ce diferă între albastru și roșu este **modul în care sunt împachetat
 - **Liste de redare limitate**: Puteți crea până la 10 liste de redare în versiunea gratuită.
 - **Servicii cloud restricționate**: Versiunea gratuită acceptă până la 3 servicii cloud.
 – **Arhivare limitată**: În versiunea gratuită, puteți arhiva (ZIP) până la 3 colecții media (listă de redare, album, artist sau gen).
-- **Preferințe limitate**: Puteți adăuga maximum 100 de melodii la preferințele dvs. în versiunea gratuită.
+- **Favorite limitate**: Puteți adăuga maximum 100 de melodii la preferințele dvs. în versiunea gratuită.
 - **Limite pentru lista de redare și coadă**: Versiunea gratuită are limite privind numărul de melodii pe care le puteți adăuga la o singură listă de redare (1.000) și numărul maxim de melodii din coada player-ului (750).
 - **Funcții offline limitate**: Versiunea gratuită are restricții privind accesul offline, incluzând doar 1 folder offline și posibilitatea de a descărca albume, artiști, genuri, liste de redare și compozitori offline.
 - **Fără export de colecții muzicale iTunes**: Nu puteți exporta colecții din muzica iTunes în Fișiere locale în versiunea gratuită.
@@ -101,7 +101,7 @@ Ceea ce diferă între albastru și roșu este **modul în care sunt împachetat
 - **Liste de redare nelimitate**: Puteți crea un număr nelimitat de liste de redare cu Evermusic Premium.
 - **Servicii cloud nelimitate**: Evermusic Premium vă permite să vă conectați la un număr nelimitat de servicii cloud, extinzându-vă accesul la biblioteca muzicală.
 - **Arhivare nelimitată**: Premium vă permite să arhivați (ZIP) colecții media nelimitate, incluzând liste de redare, albume, artiști și genuri.
-- **Preferințe nelimitate**: Puteți adăuga un număr nelimitat de melodii la preferințele dvs. în Evermusic Premium.
+- **Favorite nelimitate**: Puteți adăuga un număr nelimitat de melodii la preferințele dvs. în Evermusic Premium.
 - **Flexibilitate pentru liste de redare și coadă**: Evermusic Premium elimină limitările privind dimensiunea listei de redare și a cozii, oferindu-vă mai mult control asupra organizării muzicii dvs.
 - **Funcții offline extinse**: Evermusic Premium oferă capabilități offline avansate, incluzând posibilitatea de a descărca foldere, albume, artiști, genuri, liste de redare și compozitori offline.
 - **Export de colecții muzicale iTunes**: Puteți exporta colecții din muzica iTunes în Fișiere locale.

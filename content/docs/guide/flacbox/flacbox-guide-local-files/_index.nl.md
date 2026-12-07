@@ -50,7 +50,7 @@ In de linkerbovenhoek van de navigatiebalk vind je een Overdrachten-knop. Tik er
 
 Bovenaan het scherm biedt een sectie Snelle toegang handige koppelingen naar je recente en favoriete bestanden en mappen.
 
-## Recenties
+## Recent
 
 Deze sectie toont elk recent geopend bestand of map, zodat je met één tik terug kunt naar je laatste werkruimte.
 
@@ -63,7 +63,7 @@ Je kunt bestanden of mappen als favoriet markeren en ze in deze sectie openen. J
 De bovenste werkbalk, onder de navigatiebalk, biedt verschillende acties:
 
 - **Zoeken** — voer een zoekopdracht uit in de huidige map.
-- **Afspelen Hervatten** — als ingeschakeld in de applicatie-instellingen, herstelt deze functie de audiospelerwachtrij en de laatste mediapositie voor de huidige map, zodat je kunt hervatten waar je gebleven was.
+- **Afspelen voortzetten** — als ingeschakeld in de applicatie-instellingen, herstelt deze functie de audiospelerwachtrij en de laatste mediapositie voor de huidige map, zodat je kunt hervatten waar je gebleven was.
 - **Alles Afspelen** — scan de huidige map en submappen, voeg dan bestanden toe aan de spelerwachtrij in de huidige sorteervolgorde.
 - **Alles Shufflen** — vergelijkbaar met Alles afspelen, maar shufflet bestanden voordat ze aan de audiospelerwachtrij worden toegevoegd.
 
@@ -77,9 +77,9 @@ In het Lokale bestanden-scherm kom je verschillende speciale mappen tegen die Fl
 
 Alle bestanden die zijn gedownload van een cloudopslagservice verschijnen hier standaard. Je kunt dit gedrag aanpassen in Instellingen → Bestandsbeheerder → Gedownloade bestanden opslaan in.
 
-## Audiospeler
+## Afspeelcache
 
-Dit is de audiospeler-cachemap. Standaard downloadt de audiospeler aankomende nummers in de spelerwachtrij om crossfade toe te passen en het afspelen te optimaliseren. Je kunt de audiospelercache uitschakelen in de app-instellingen of gewoon deze map verwijderen uit Lokale bestanden om ruimte vrij te maken.
+Dit is de audiospeler-cachemap. Standaard downloadt de audiospeler aankomende nummers in de spelerwachtrij om het afspelen te optimaliseren. Je kunt de audiospelercache uitschakelen in de app-instellingen of gewoon deze map verwijderen uit Lokale bestanden om ruimte vrij te maken.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Toont bestanden en mappen die zijn opgeslagen in de Documents-map van de app en 
 
 ### Bestanden op Deze iPhone / iPad / Mac
 
-Toont bestanden op je apparaat maar in andere applicaties. Je kunt ze in deze applicatie importeren via de systeembestandselecteur. Om de selecteur te activeren, kies **Bestanden openen…** om bestanden te selecteren of **Mappen openen…** om mappen te selecteren. Gedetailleerde instructies over het importeren van lokale muziek op je iPhone of Mac zijn beschikbaar [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Toont bestanden op je apparaat maar in andere applicaties. Je kunt ze in deze applicatie importeren via de systeembestandselecteur. Om de selecteur te activeren, kies **Bestanden openen...** om bestanden te selecteren of **Mappen openen...** om mappen te selecteren. Gedetailleerde instructies over het importeren van lokale muziek op je iPhone of Mac zijn beschikbaar [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Verbonden Apparaatmappen" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Je kunt ook een map op je apparaat verbinden en snel toegang krijgen tot de inhoud. Gebruik het menu-item **Een map verbinden** en kies een map op je apparaat. Tik op **Voltooid** en de app maakt een koppeling naar die map met lees- / schrijftoegang, waardoor je bestanden direct vanuit deze app kunt beheren. Om een map op je apparaat te ontkoppelen, tik op de knop **Meer acties** en kies **Ontkoppelen**.
+Je kunt ook een map op je apparaat verbinden en snel toegang krijgen tot de inhoud. Gebruik het menu-item **Een map verbinden** en kies een map op je apparaat. Tik op **Gereed** en de app maakt een koppeling naar die map met lees- / schrijftoegang, waardoor je bestanden direct vanuit deze app kunt beheren. Om een map op je apparaat te ontkoppelen, tik op de knop **Meer acties** en kies **Map loskoppelen**.
 
 ## Bestanden Importeren van Verbonden USB-flashdrives
 
@@ -128,7 +128,7 @@ Als je meerdere bestanden wilt bewerken, activeer selectiemodus door op de knop 
 
 - **Volgende afspelen** — voeg geselecteerde bestanden of mappen toe aan de bovenkant van de spelerwachtrij in de huidige sorteervolgorde.
 - **Later afspelen** — voeg geselecteerde bestanden of mappen toe aan de onderkant van de spelerwachtrij in de huidige sorteervolgorde.
-- **Toevoegen aan muziekbibliotheek** — neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
+- **Toevoegen aan bibliotheek** — neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
 - **Toevoegen aan afspeellijst** — voeg geselecteerde bestanden of mappen toe aan een afspeellijst.
 - **Kopiëren** — maak een kopie van het geselecteerde bestand of map.
 - **Uploaden** — upload het geselecteerde bestand of map naar externe opslag.
@@ -147,10 +147,10 @@ Voor elk bestand of map in de app zijn er verschillende acties beschikbaar via d
 - **Alles afspelen** — vervang de spelerwachtrij door items uit de geselecteerde map.
 - **Volgende afspelen** — voeg het bestand of de map toe aan de bovenkant van de spelerwachtrij.
 - **Later afspelen** — voeg het bestand of de map toe aan de onderkant van de spelerwachtrij.
-- **Toevoegen aan muziekbibliotheek** — neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
+- **Toevoegen aan bibliotheek** — neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
 - **Toevoegen aan afspeellijst** — voeg het bestand of de map toe aan een afspeellijst.
 - **Toevoegen aan favorieten** — markeer geselecteerde bestanden of mappen als favorieten.
-- **Audio-tags bewerken** — open de ingebouwde tageditor om audiotags voor het geselecteerde bestand te wijzigen.
+- **Audiotags bewerken** — open de ingebouwde tageditor om audiotags voor het geselecteerde bestand te wijzigen.
 - **Hernoemen** — wijzig de naam van het geselecteerde bestand of map.
 - **Verplaatsen** — verplaats het geselecteerde bestand of map naar een andere locatie op het apparaat.
 - **Kopiëren** — maak een kopie van het geselecteerde bestand of map.

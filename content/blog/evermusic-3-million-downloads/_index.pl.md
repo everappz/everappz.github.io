@@ -72,7 +72,7 @@ Zarządzaj całą kolekcją audio bezpośrednio w aplikacji:
 
 - Zmieniaj nazwy, przenoś, usuwaj, przesyłaj i pobieraj pliki
 - Organizuj foldery w dowolnej podłączonej chmurze
-- Udostępniaj pliki innym aplikacjom za pomocą **Open In**
+- Udostępniaj pliki innym aplikacjom za pomocą **Otwórz w**
 
 ### Edytor tagów ID3
 

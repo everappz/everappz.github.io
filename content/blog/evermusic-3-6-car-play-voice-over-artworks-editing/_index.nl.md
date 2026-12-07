@@ -35,7 +35,7 @@ Evermusic werkt nu met Apple CarPlay. Krijg toegang tot je afspeellijsten en alb
 Evermusic 3.6 bevat volledige VoiceOver-ondersteuning voor gebruikers met een visuele beperking:
 
 - Alle UI-elementen hebben beschrijvende labels en toegankelijkheidshints
-- De modus **Simple User Interface** in **Settings > Accessibility** vermindert visuele rommel
+- **Tekstmodus** in **Instellingen > Toegankelijkheid** vermindert visuele rommel
 - Soepele navigatie door de hele app
 
 Dit maakt Evermusic een van de weinige muziekspelers van derden met grondige VoiceOver-ondersteuning op iOS.
@@ -44,7 +44,7 @@ Dit maakt Evermusic een van de weinige muziekspelers van derden met grondige Voi
 
 Speel Evermusic-audio tegelijkertijd af naast andere apps.
 
-- Activeer in **Settings > Audio Player > General > Audio Output Mode**
+- Activeer in **Instellingen > Audiospeler > Algemeen > Audio-uitvoermodus**
 - Handig voor het mixen van muziek met game-audio, navigatie of DJ-apps
 
 ## Automatisch hervatten van afspelen
@@ -54,7 +54,7 @@ Evermusic slaat je luisterpositie automatisch op. Wanneer je de app opnieuw open
 - Je **wachtrij**, **huidige nummer** en **afspeelpositie** worden hersteld
 - Ideaal voor audioboeken en podcasts
 
-Activeer op: **Settings > Audio Player > General > Save Audio Player State**
+Activeer op: **Instellingen > Audiospeler > Algemeen > Afspeelwachtrij opslaan** om je wachtrij en huidige nummer te herstellen, en **Afspeelpositie opslaan** om de afspeelpositie in elk bestand te onthouden
 
 ## Bewerking van albumhoezen en tags
 
@@ -91,5 +91,5 @@ Ja. Evermusic bevat een ingebouwde tag-editor die werkt met FLAC-, MP3- en AIFF-
 {{% /ls-details %}}
 
 {{% ls-details title="Onthoudt Evermusic waar ik gestopt ben met luisteren?" closed="true" %}}
-Ja. Wanneer "Save Audio Player State" is ingeschakeld, herstelt Evermusic je wachtrij, huidige nummer en exacte afspeelpositie wanneer je de app opnieuw opent.
+Ja. Wanneer "Afspeelwachtrij opslaan" is ingeschakeld, herstelt Evermusic je wachtrij en huidige nummer wanneer je de app opnieuw opent. Schakel ook "Afspeelpositie opslaan" in om elk bestand te hervatten op de exacte positie waar je stopte.
 {{% /ls-details %}}

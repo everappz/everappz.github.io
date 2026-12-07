@@ -121,7 +121,7 @@ Ovo je najvažnija pojedinačna postavka za kompatibilnost. ID3v2 je format meta
 
 #### Dupliciranje oznaka
 
-Kada uključite **Dupliciranje oznaka**, Evertag piše uobičajena polja metapodataka (naslov, izvođač, album itd.) u **oba odjeljka ID3v1 i ID3v2** datoteke. Ovo poboljšava kompatibilnost s vrlo starim uređajima koji čitaju samo ID3v1 (izvorna oznaka od 128 bajtova na kraju datoteke).
+Kada uključite **Duplicirati oznake**, Evertag piše uobičajena polja metapodataka (naslov, izvođač, album itd.) u **oba odjeljka ID3v1 i ID3v2** datoteke. Ovo poboljšava kompatibilnost s vrlo starim uređajima koji čitaju samo ID3v1 (izvorna oznaka od 128 bajtova na kraju datoteke).
 
 - **Većini korisnika ovo nije potrebno.** Moderni uređaji prvo čitaju ID3v2.
 - **Uključite samo ako** se bavite vintage hardverom ili specifičnim softverom koji ignorira ID3v2.
@@ -130,26 +130,26 @@ Kada uključite **Dupliciranje oznaka**, Evertag piše uobičajena polja metapod
 
 Kada uređujete oznake na datoteci pohranjenoj na povezanom oblaku (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP itd.), Evertag mora prenijeti izmijenjenu datoteku natrag. Vi kontrolirate kako:
 
-- **Prikaži poruku potvrde** *(zadano, preporučeno)* — Evertag pita prije prijenosa. Najbolje za oprezne korisnike i dijeljene biblioteke.
-- **Automatski ažuriraj metapodatke datoteke** — tiho prenosi nakon svakog uređivanja. Najbolje za samostalne korisnike s brzim, pouzdanim vezama koji puno uređuju.
-- **Ne ažuriraj metapodatke datoteke** — Evertag uređuje samo lokalnu kopiju. Korisno za pregled promjena bez slanja u oblak.
+- **Prikazati poruku o potvrdi** *(zadano, preporučeno)* — Evertag pita prije prijenosa. Najbolje za oprezne korisnike i dijeljene biblioteke.
+- **Automatski ažurirati metapodatke datoteke** — tiho prenosi nakon svakog uređivanja. Najbolje za samostalne korisnike s brzim, pouzdanim vezama koji puno uređuju.
+- **Ne ažurirati metapodatke datoteke** — Evertag uređuje samo lokalnu kopiju. Korisno za pregled promjena bez slanja u oblak.
 
 ### Uređivanje online datoteka: čišćenje lokalne datoteke
 
 Kako bi uređivao udaljenu datoteku, Evertag je prvo preuzima na vaš uređaj. Nakon uređivanja birate što će se dogoditi s tom lokalnom kopijom:
 
-- **Uvijek izbriši preuzetu datoteku** — Evertag uklanja privremenu datoteku nakon uređivanja. **Preporučeno** ako imate malo prostora ili radite na tuđim datotekama.
-- **Ne briši preuzetu datoteku** — zadržava uređenu datoteku na vašem uređaju. Korisno kad želite i offline kopiju i ažuriranu kopiju u oblaku.
+- **Uvijek izbrisati preuzetu datoteku** — Evertag uklanja privremenu datoteku nakon uređivanja. **Preporučeno** ako imate malo prostora ili radite na tuđim datotekama.
+- **Ne brisati preuzetu datoteku** — zadržava uređenu datoteku na vašem uređaju. Korisno kad želite i offline kopiju i ažuriranu kopiju u oblaku.
 
 ### Gumbi na glavnom zaslonu
 
 Glavni zaslon uređivača oznaka u Evertagu može prikazati ili sakriti gumbe za pojedinačne radnje. Aktivirajte samo one koje stvarno koristite kako biste sučelje držali fokusiranim:
 
-- **Automatski potraži audio oznake** — pronalazi metapodatke koji nedostaju online na temelju audio otiska datoteke.
-- **Ručno potraži audio oznake** — tražite po naslovu/izvođaču kada automatska pretraga promaši.
-- **Pretraži omot albuma** — pronalazi i ugrađuje omote visoke kvalitete.
+- **Automatski pretražiti audio oznake** — pronalazi metapodatke koji nedostaju online na temelju audio otiska datoteke.
+- **Ručno pretraživanje audio oznaka** — tražite po naslovu/izvođaču kada automatska pretraga promaši.
+- **Potražiti omot albuma** — pronalazi i ugrađuje omote visoke kvalitete.
 - **Spremi omot albuma** — izvozi ugrađeni omot u vašu foto biblioteku ili datoteke.
-- **Normaliziraj kodiranje** — ispravlja oštećeni nelatinični tekst uzrokovan starim kodiranjima (vrlo korisno za ćirilične, kineske i japanske pjesme ripane starim softverom).
+- **Normalizirati kodiranje** — ispravlja oštećeni nelatinični tekst uzrokovan starim kodiranjima (vrlo korisno za ćirilične, kineske i japanske pjesme ripane starim softverom).
 - **Izbriši audio oznake** — uklanja sve oznake iz datoteke. Korisno prije čistog ponovnog tagiranja.
 
 ### Prikaži proširene oznake
@@ -254,7 +254,7 @@ Duplicirane oznake pišu osnovne metapodatke u oba dijela ID3v1 (legacy 128 bajt
 {{% /ls-details %}}
 
 {{% ls-details title="Uređuje li Evertag oznake izravno na datotekama u oblaku?" closed="true" %}}
-Da. Povežite se sa svojim oblakom (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 itd.) ili putem FTP/SFTP/NFS, otvorite datoteku i uredite oznake kao da je lokalna. Evertag preuzima datoteku, primjenjuje vaše izmjene i prenosi ažuriranu verziju natrag. U postavkama možete odabrati između načina «Uvijek pitaj», «Auto-prijenos» ili «Ne prenosi».
+Da. Povežite se sa svojim oblakom (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 itd.) ili putem FTP/SFTP/NFS, otvorite datoteku i uredite oznake kao da je lokalna. Evertag preuzima datoteku, primjenjuje vaše izmjene i prenosi ažuriranu verziju natrag. U postavkama možete odabrati između načina «Prikazati poruku o potvrdi», «Automatski ažurirati metapodatke datoteke» ili «Ne ažurirati metapodatke datoteke».
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li uređivati FLAC oznake na iPhoneu s Evertagom?" closed="true" %}}
@@ -266,7 +266,7 @@ Otvorite Evertag, idite na Veze, odaberite SFTP i unesite naziv hosta ili IP pos
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li uređivati oznake na više datoteka istovremeno?" closed="true" %}}
-Da. Aktivirajte **Uređivanje datoteka istovremeno** u postavkama. Odaberite više datoteka, otvorite uređivač oznaka, i bilo koje polje koje promijenite primijenit će se na sve odabrane datoteke. Ovo je najbrži način postavljanja istog album artist, godine ili žanra za cijeli album.
+Da. Aktivirajte **Urediti datoteke istovremeno** u postavkama. Odaberite više datoteka, otvorite uređivač oznaka, i bilo koje polje koje promijenite primijenit će se na sve odabrane datoteke. Ovo je najbrži način postavljanja istog album artist, godine ili žanra za cijeli album.
 {{% /ls-details %}}
 
 {{% ls-details title="Je li ažuriranje na Evertag 4.2 besplatno?" closed="true" %}}

@@ -65,12 +65,12 @@ Sigue estos pasos para habilitar el acceso fluido entre tu ordenador y tu dispos
 
 *Si tu ordenador aparece en la sección "Dispositivos disponibles":*
 
-Si tu ordenador es visible en la sección "Dispositivos disponibles" y seleccionaste "Todos: Solo lectura" en el paso anterior, simplemente toca tu ordenador y se conectará automáticamente.
+Si tu ordenador es visible después de tocar "Dispositivos disponibles" en la sección "Red local" y seleccionaste "Todos: Solo lectura" en el paso anterior, simplemente toca tu ordenador y se conectará automáticamente.
 
 *Si tu ordenador no aparece automáticamente:*
 
-1. Toca "Conectar un servicio en la nube".
-2. Selecciona "SMB" en la pantalla "Conectar un servicio en la nube".
+1. Toca "Conectar un almacenamiento en la nube".
+2. Selecciona "SMB" en la pantalla "Conectar un almacenamiento en la nube".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Si tu ordenador es visible en la sección "Dispositivos disponibles" y seleccion
   width="400"
 >}}
 
-6. Una vez que hayas conectado tu ordenador usando el protocolo SMB, aparecerá en la sección "Servicios en la nube" de la pantalla "Conexiones".
+6. Una vez que hayas conectado tu ordenador usando el protocolo SMB, aparecerá en la sección "Almacenamiento en la nube" de la pantalla "Conexiones".
 7. Abre el servicio conectado y navega a la carpeta deseada.
 
   {{< figure
@@ -127,12 +127,12 @@ A veces puedes encontrar problemas con carpetas que contienen caracteres especia
 2. **Usar el menú de apertura de archivos del sistema:**  
    • Navega a "Archivos locales".  
    • Desplázate hacia abajo hasta la sección "Archivos en este dispositivo".  
-   • Toca "Abrir archivos..." o "Abrir carpetas...".  
+   • Toca "Abrir los archivos..." o "Abrir las carpetas...".  
    • Localiza tu servidor y selecciona los archivos o carpetas que necesitas.  
    • Toca "Abrir" para confirmar tu selección.
 
 3. **Protocolos alternativos:**  
-   • Si el problema persiste, considera conectarte a tu NAS usando los protocolos WebDAV o DLNA si tu NAS soporta estas opciones. Estos protocolos pueden manejar los caracteres especiales de manera más adecuada.
+   • Si el problema persiste, considera conectarte a tu NAS usando los protocolos WebDAV o DLNA si tu NAS soporta estas opciones. Estos protocolos pueden gestionar los caracteres especiales de manera más adecuada.
 
 Siguiendo estos pasos, puedes mitigar los problemas con caracteres especiales en los nombres de las carpetas al usar el protocolo SMB2.
 

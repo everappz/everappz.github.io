@@ -119,9 +119,9 @@ Det er den enkelteste vigtigste indstilling for kompatibilitet. ID3v2 er metadat
 
 > **Tommelfingerregel:** hvis dine tags vises korrekt overalt med v2.4, så lad den være tændt. Hvis bare én vigtig afspiller viser forkerte tegn, blanke felter eller ikke kan læse dine tags, deaktivér v2.4 og gem igen.
 
-#### Duplikere tags
+#### Duplikerede tags
 
-Når du aktiverer **Duplikere tags**, skriver Evertag fælles metadatafelter (titel, kunstner, album osv.) i **både ID3v1- og ID3v2-sektionerne** af filen. Det forbedrer kompatibiliteten med meget gamle afspillere, der kun læser ID3v1 (det oprindelige 128-byte tag i slutningen af filen).
+Når du aktiverer **Duplikerede tags**, skriver Evertag fælles metadatafelter (titel, kunstner, album osv.) i **både ID3v1- og ID3v2-sektionerne** af filen. Det forbedrer kompatibiliteten med meget gamle afspillere, der kun læser ID3v1 (det oprindelige 128-byte tag i slutningen af filen).
 
 - **De fleste brugere har ikke brug for det.** Moderne afspillere læser ID3v2 først.
 - **Aktivér det kun, hvis** du arbejder med vintage hardware eller specifik software, der ignorerer ID3v2.
@@ -139,15 +139,15 @@ Når du redigerer tags på en fil gemt i en tilsluttet sky (Google Drive, Dropbo
 For at redigere en fjernfil downloader Evertag den først til din enhed. Efter redigering vælger du, hvad der skal ske med den lokale kopi:
 
 - **Slet altid downloadet fil** — Evertag fjerner den midlertidige fil efter redigering. **Anbefalet**, hvis du har lidt lager eller arbejder med andres filer.
-- **Slet ikke downloadet fil** — beholder den redigerede fil på din enhed. Nyttigt, hvis du både vil have en offline-kopi og en opdateret sky-kopi.
+- **Slet ikke den downloadede fil** — beholder den redigerede fil på din enhed. Nyttigt, hvis du både vil have en offline-kopi og en opdateret sky-kopi.
 
 ### Knapper på hovedskærmen
 
 Hovedskærmen i Evertags tag-editor kan vise eller skjule knapper for individuelle handlinger. Aktivér kun dem, du faktisk bruger, for at holde brugerfladen fokuseret:
 
-- **Søg lyd-tags automatisk** — finder manglende metadata online baseret på filens lydfingeraftryk.
-- **Søg lyd-tags manuelt** — søg efter titel/kunstner, når den automatiske søgning fejler.
-- **Søg albumcover** — finder og indlejrer covers af høj kvalitet.
+- **Automatisk søgning af lydtags** — finder manglende metadata online baseret på filens lydfingeraftryk.
+- **Manuel søgning af lydtags** — søg efter titel/kunstner, når den automatiske søgning fejler.
+- **Søg efter albumcover** — finder og indlejrer covers af høj kvalitet.
 - **Gem albumcover** — eksporterer det indlejrede cover til dit fotobibliotek eller dine filer.
 - **Normaliser kodning** — retter forvansket ikke-latinsk tekst forårsaget af gamle kodninger (meget nyttigt for kyrilliske, kinesiske og japanske spor rippet med ældre software).
 - **Slet lyd-tags** — fjerner alle tags fra en fil. Nyttigt før en frisk om-tagning.
@@ -156,7 +156,7 @@ Hovedskærmen i Evertags tag-editor kan vise eller skjule knapper for individuel
 
 Slå dette til for at vise hele sættet af metadatafelter ud over titel/kunstner/album/år — herunder BPM, dirigent, oprindelig kunstner, stemning, copyright, encoder, kommentarer, tekster og mere. Power user-funktion; de fleste almindelige brugere har ikke brug for det.
 
-### Rediger filer samtidig
+### Rediger filer samtidigt
 
 Når aktiveret lader Evertag dig redigere metadata på **flere valgte filer på én gang** — sæt den samme album-kunstner, år eller genre for et helt album i én operation. Det er den hurtigste måde at rydde op i et stort, uorganiseret bibliotek på.
 
@@ -170,7 +170,7 @@ Det korte svar: **streamingtjenester respekterer ikke altid dine lokale tags.** 
 
 - **ID3v2.4: ON** — Apple Music håndterer UTF-8 korrekt.
 - **Albumcover: Stor** — Apples apps gengiver store covers godt; Original er overdrevet.
-- **Duplikere tags: OFF** — ikke nødvendigt.
+- **Duplikerede tags: OFF** — ikke nødvendigt.
 - Sørg for, at **Album Artist** er udfyldt korrekt — Apple Music bruger det til gruppering.
 
 ### Forberedelse af filer til Spotify Local Files
@@ -201,7 +201,7 @@ Disse selvhostede medieservere er meget tolerante. De læser både v2.3 og v2.4 
 
 - **ID3v2.4: OFF** (brug ID3v2.3) — ældre headunits understøtter ofte ikke v2.4.
 - **Albumcover: Mellem** — mange biludstillinger går i stå ved store indlejrede covers.
-- **Duplikere tags: ON** — ældre bilstereoanlæg læser nogle gange kun ID3v1-fallback'en.
+- **Duplikerede tags: ON** — ældre bilstereoanlæg læser nogle gange kun ID3v1-fallback'en.
 
 ## Andre forbedringer
 
@@ -250,11 +250,11 @@ Ja. At indlejre et 3.000 × 3.000 px cover kan tilføje flere megabytes til en e
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er Duplikere tags, og skal jeg aktivere det?" closed="true" %}}
-Duplikere tags skriver kerne-metadata til både ID3v1- (legacy 128-byte) og ID3v2-sektionerne (moderne) af filen. Aktivér det kun, hvis du sigter mod meget gamle afspillere eller hardware, der læser ID3v1. For alt moderne (smartphones, computere, nyere bilstereoanlæg) lad det være slukket.
+Duplikerede tags skriver kerne-metadata til både ID3v1- (legacy 128-byte) og ID3v2-sektionerne (moderne) af filen. Aktivér det kun, hvis du sigter mod meget gamle afspillere eller hardware, der læser ID3v1. For alt moderne (smartphones, computere, nyere bilstereoanlæg) lad det være slukket.
 {{% /ls-details %}}
 
 {{% ls-details title="Redigerer Evertag tags direkte på sky-filer?" closed="true" %}}
-Ja. Forbind til din sky (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, åbn en fil og rediger tags, som om den var lokal. Evertag downloader filen, anvender dine redigeringer og uploader den opdaterede version tilbage. Du kan vælge mellem tilstandene «Spørg altid», «Auto-upload» eller «Upload ikke» i indstillingerne.
+Ja. Forbind til din sky (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, åbn en fil og rediger tags, som om den var lokal. Evertag downloader filen, anvender dine redigeringer og uploader den opdaterede version tilbage. Du kan vælge mellem tilstandene «Vis bekræftelsesbesked», «Opdater filens metadata automatisk» eller «Opdater ikke filens metadata» i indstillingerne.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere FLAC-tags på iPhone med Evertag?" closed="true" %}}
@@ -266,7 +266,7 @@ Ja. Evertag understøtter FLAC, MP3, M4A/MP4, AIFF, WAV, OGG, APE og andre vigti
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere tags på flere filer på én gang?" closed="true" %}}
-Ja. Aktivér **Rediger filer samtidig** i indstillingerne. Vælg flere filer, åbn tag-editoren, og ethvert felt, du ændrer, vil blive anvendt på alle valgte filer. Det er den hurtigste måde at sætte den samme album-kunstner, år eller genre på tværs af et helt album.
+Ja. Aktivér **Rediger filer samtidigt** i indstillingerne. Vælg flere filer, åbn tag-editoren, og ethvert felt, du ændrer, vil blive anvendt på alle valgte filer. Det er den hurtigste måde at sætte den samme album-kunstner, år eller genre på tværs af et helt album.
 {{% /ls-details %}}
 
 {{% ls-details title="Er opdateringen til Evertag 4.2 gratis?" closed="true" %}}

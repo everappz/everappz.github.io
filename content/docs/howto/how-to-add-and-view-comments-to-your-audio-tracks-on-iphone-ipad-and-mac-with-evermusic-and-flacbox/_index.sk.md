@@ -20,7 +20,7 @@ Pre začatie pridávania komentárov jednoducho využite vstavaný editor audio 
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Z dostupných možností vyberte položku menu «Upraviť audio tagy».
+Z dostupných možností vyberte položku menu «Upraviť audio značky».
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Posuňte svoje komentáre na ďalšiu úroveň vložením časových značiek. P
 Po vytvorení komentárov a pridaní časových značiek jednoduché ťuknutie na «Uložiť» plynulo aplikuje zmeny. Vaše komentáre sú teraz integrované do metadát stopy a pripravené vylepšiť váš zážitok z počúvania.
 
 ## Ako zobraziť komentáre
-Evermusic a Flacbox umožňujú jednoducho pristupovať ku komentárom a užívať si ich počas počúvania hudby. Na obrazovke prehrávača ťuknite na tlačidlo s troma bodkami v pravom hornom rohu (v modernom štýle) a z ponuky vyberte «Komentáre». Zobrazí sa celoobrazovková obrazovka «Komentáre», ktorá prezentuje vaše komentáre vizuálne príťažlivým a organizovaným spôsobom.
+Evermusic a Flacbox umožňujú jednoducho pristupovať ku komentárom a užívať si ich počas počúvania hudby. Na obrazovke prehrávača ťuknite na tlačidlo s troma bodkami v pravom hornom rohu (v modernom štýle) a z ponuky vyberte «Text piesne». Zobrazí sa celoobrazovková obrazovka «Komentáre», ktorá prezentuje vaše komentáre vizuálne príťažlivým a organizovaným spôsobom.
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Ak ste pridali časované komentáre, sledujte, ako ich aplikácia inteligentne 
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktivácia tlačidla «Komentáre»
-Pre tých, ktorí túto funkciu často používajú, Evermusic a Flacbox ponúkajú pohodlnejší spôsob jej aktivácie. Na obrazovke prehrávača ťuknite na tlačidlo s troma bodkami vpravo hore a vyberte «Nastavenia». Na obrazovke «Nastavenia audio prehrávača» zvoľte «Personalizácia».
+## Aktivácia tlačidla «Text piesne»
+Pre tých, ktorí túto funkciu často používajú, Evermusic a Flacbox ponúkajú pohodlnejší spôsob jej aktivácie. Na obrazovke prehrávača ťuknite na tlačidlo s troma bodkami vpravo hore a vyberte «Nastavenia». Na obrazovke «Nastavenia» zvoľte «Personalizácia».
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Prejdite nadol k sekcii «Tlačidlá na hlavnej obrazovke». Zaškrtnite políčko vedľa «Komentáre» pre bezproblémovú integráciu tejto funkcie na vašu hlavnú obrazovku.
+Prejdite nadol k sekcii «Akcie na hlavnej obrazovke». Zaškrtnite políčko vedľa «Text piesne» pre bezproblémovú integráciu tejto funkcie na vašu hlavnú obrazovku.
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Prepínanie medzi režimami
-Teraz na obrazovke prehrávača ťuknite na tlačidlo «Režim zobrazenia» v spodnej časti obrazovky vedľa ikony «Ekvalizér» pre prepínanie medzi režimami «Fronta audio prehrávača», «Komentáre» a «Obal». Toto prispôsobenie pridáva ďalšiu vrstvu personalizácie k vášmu objavovaniu hudby.
+Teraz na obrazovke prehrávača ťuknite na tlačidlo «Režim zobrazenia» v spodnej časti obrazovky vedľa ikony «Ekvalizér» pre prepínanie medzi režimami «Fronta audio prehrávača», «Text piesne» a «Obal». Toto prispôsobenie pridáva ďalšiu vrstvu personalizácie k vášmu objavovaniu hudby.
 
 ![Obrázok](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

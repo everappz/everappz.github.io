@@ -28,11 +28,11 @@ Niezależnie od tego, czy korzystasz z iPhone, iPad czy trybu kompaktowego okna 
 
 - **Ostatnie** — Evervideo domyślnie otwiera się tutaj. Lista każdego ostatnio oglądanego wideo, z miniaturką i postępem oglądalności na plik, dzięki czemu możesz wznowić dowolny z nich jednym dotknięciem.
 - **Ulubione** — każde wideo i folder oznaczone jako ulubione, z szybkimi **Więcej akcji** przy każdym elemencie.
-- **Biblioteka multimediów** — Twoja biblioteka multimediów, zgrupowana według Albumów, Gatunków, List odtwarzania, Ostatnich i Ulubionych. Możesz też przeglądać filmy z biblioteki Zdjęć (Wszystkie filmy, Krótkie, Średnie, Długie, Nagrania ekranu i Albumy ze zdjęciami) oraz biblioteki Muzyka (Albumy, Gatunki, Listy odtwarzania).
-- **Listy odtwarzania** — zarządzaj wszystkimi listami odtwarzania wideo w jednym miejscu: twórz, zmieniaj nazwy, edytuj okładki, zmieniaj kolejność, włączaj tryb offline, importuj pliki M3U / M3U8 / CUE i eksportuj do M3U / CSV / TXT.
+- **Biblioteka** — Twoja biblioteka multimediów, zgrupowana według Albumów, Gatunków, List odtwarzania, Ostatnich i Ulubionych. Możesz też przeglądać filmy z biblioteki Zdjęć (Wszystkie filmy, Krótkie, Średnie, Długie, Nagrania ekranu i Albumy ze zdjęciami) oraz biblioteki Muzyka (Albumy, Gatunki, Listy odtwarzania).
+- **Playlisty** — zarządzaj wszystkimi listami odtwarzania wideo w jednym miejscu: twórz, zmieniaj nazwy, edytuj okładki, zmieniaj kolejność, włączaj tryb offline, importuj pliki M3U / M3U8 / CUE i eksportuj do M3U / CSV / TXT.
 - **Pliki** — menedżer plików all-in-one. Karta Pliki łączy to, co większość aplikacji dzieli na „Połączenia" i „Pliki lokalne": pamięć masowa w chmurze (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk i wiele więcej), udziały NAS przez SMB / WebDAV / FTP / SFTP / NFS / DLNA, własne serwery multimediów (Plex, Jellyfin, Emby, Subsonic, Navidrome), strumienie RTSP z kamerami IP, pamięć obiektowa zgodna z S3, folder Dokumenty, pliki na tym iPhone / iPad / Mac, kolejka transferów i sekcja Dostępne urządzenia. Ikona Transferów (obracające się strzałki) w lewym górnym rogu zapewnia natychmiastowy dostęp do aktywnych pobrań i przesyłań.
-- **Ustawienia** — zmiana ustawień aplikacji: odtwarzacz multimediów (Obraz w obrazie, sprzętowy dekoder, korektor wideo, skalowanie wideo, obrót), audio (korektor, częstotliwość próbkowania, kanały, bufor IO), napisy (ścieżka główna/drugorzędna, czcionka, plik zewnętrzny), biblioteka multimediów, menedżer plików, widżety ekranu głównego, personalizacja, język, kod dostępu i kopia zapasowa i przywracanie.
-- **Szybki dostęp** — znajduje się na górze ekranów Pliki i Biblioteka multimediów, zapewniając szybki dostęp do ostatnich i ulubionych w każdym kontekście.
+- **Ustawienia** — zmiana ustawień aplikacji: odtwarzacz multimedialny (korektor wideo, skalowanie wideo, obrót, tryb wyświetlania), audio (korektor, częstotliwość próbkowania, kanały, bufor IO), napisy (ścieżka napisów, plik napisów, rozmiar czcionki), biblioteka multimediów, menedżer plików, widżety ekranu głównego, personalizacja, język, kod dostępu i kopia zapasowa i przywracanie.
+- **Szybki dostęp** — znajduje się na górze ekranów Pliki i Biblioteka, zapewniając szybki dostęp do ostatnich i ulubionych w każdym kontekście.
 
 ## Kompaktowy odtwarzacz multimediów
 
@@ -50,7 +50,7 @@ PiP działa ze wszystkimi formatami wideo, które odtwarza Evervideo, w tym z pl
 
 ## Więcej akcji
 
-Praktycznie każdy element treści na ekranie ma przycisk **Więcej akcji** (ikona „⋯" z trzema kropkami). Dotknij, aby otworzyć menu kontekstowe z każdą dostępną akcją dla tego elementu — odtwórz następnie, odtwórz później, dodaj do listy odtwarzania, dodaj do ulubionych, edytuj tagi, pobierz, udostępnij, zmień nazwę, przenieś i tak dalej. Długie listy przewijają się pionowo, dzięki czemu możesz dotrzeć do rzadziej używanych akcji bez zatłoczenia głównego interfejsu.
+Praktycznie każdy element treści na ekranie ma przycisk **Więcej akcji** (ikona „⋯" z trzema kropkami). Dotknij, aby otworzyć menu kontekstowe z każdą dostępną akcją dla tego elementu — odtwórz następnie, odtwórz później, dodaj do listy odtwarzania, dodaj do ulubionych, pobierz, udostępnij, zmień nazwę, przenieś i tak dalej. Długie listy przewijają się pionowo, dzięki czemu możesz dotrzeć do rzadziej używanych akcji bez zatłoczenia głównego interfejsu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Więcej akcji Ulubionych w Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,9 +61,9 @@ Praktycznie każdy element treści na ekranie ma przycisk **Więcej akcji** (iko
 Górny pasek narzędzi, umieszczony tuż pod paskiem nawigacji, zapewnia szybki dostęp do najczęstszych akcji na danym ekranie. Możesz go pokazać lub ukryć prostym gestem przesunięcia w dół.
 
 - **Szukaj** — rozpocznij wyszukiwanie na bieżącym ekranie (folder, lista odtwarzania, album, gatunek, biblioteka lub kolejka).
-- **Kontynuuj odtwarzanie** — Evervideo może przywrócić stan odtwarzacza i ostatnią pozycję dla bieżącego katalogu, albumu, gatunku lub listy odtwarzania. Ta opcja pojawia się, gdy **Zapisz stan odtwarzacza audio / multimediów** jest włączony w ustawieniach.
-- **Odtwórz wszystkie** — dodaje każde wideo z bieżącej strony do kolejki odtwarzacza, zachowując bieżący porządek sortowania.
-- **Losuj wszystkie** — dodaje każde wideo z bieżącej strony do kolejki odtwarzacza, losowo. Świetne do odkrywania dawno zapomnianego albumu klipów.
+- **Kontynuuj odtwarzanie** — Evervideo może przywrócić stan odtwarzacza i ostatnią pozycję dla bieżącego katalogu, albumu, gatunku lub listy odtwarzania. Ta opcja pojawia się, gdy **Zapisz kolejkę odtwarzania** jest włączona w ustawieniach.
+- **Odtwórz wszystko** — dodaje każde wideo z bieżącej strony do kolejki odtwarzacza, zachowując bieżący porządek sortowania.
+- **Odtwarzaj wszystko losowo** — dodaje każde wideo z bieżącej strony do kolejki odtwarzacza, losowo. Świetne do odkrywania dawno zapomnianego albumu klipów.
 
 ## Menu kontekstowe
 
@@ -111,7 +111,7 @@ Evervideo jest w pełni dostępna z **VoiceOver**: każdy komponent ma opisową 
 ### Dostosowywanie pozycji ścieżki na liście odtwarzania za pomocą VoiceOver
 
 1. Otwórz listę odtwarzania i dotknij przycisku **Więcej**.
-2. Wybierz **Zmień kolejność piosenek**. Lista przełącza się w tryb edycji.
+2. Wybierz **Zmień kolejność plików**. Lista przełącza się w tryb edycji.
 3. Dotknij ikony wskaźnika zmiany kolejności obok tytułu ścieżki, aby nadać jej fokus.
 4. **Dwukrotnie dotknij** wskaźnika zmiany kolejności. Przy drugim dotknięciu nie zwalniaj palca — przytrzymaj go, aż usłyszysz dźwięk oznaczający, że komórka jest gotowa do przeniesienia.
 5. Teraz możesz przenieść komórkę na nową pozycję.

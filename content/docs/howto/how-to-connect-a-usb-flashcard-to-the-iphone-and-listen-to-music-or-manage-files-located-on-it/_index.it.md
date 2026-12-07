@@ -22,7 +22,7 @@ o collegare la tua chiavetta USB usando l'[Apple Lightning to USB 3 Camera Adapt
 
 ![Lettore di schede Apple Lightning 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-In questo caso, apri l'app Evermusic, Flacbox o Evertag e vai alla scheda "File locali". Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Apri file..." per attivare il "Selettore file esterni".
+In questo caso, apri l'app Evermusic, Flacbox o Evertag e vai alla scheda "File locali". Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Aprire i file..." per attivare il "Selettore file esterni".
 
 ![Evermusic: Sezione file su questo iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
@@ -54,7 +54,7 @@ Attualmente, l'app supporta le unità SanDisk Flash con protocolli iXpand V1, iX
 
 ![Schermata impostazioni unità iXpand flash](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-Una volta trovata l'unità iXpand Flash Drive supportata, ad esempio: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), inseriscila nella porta Lightning e apri l'applicazione. Vedrai il messaggio "Dispositivo collegato" e le informazioni del dispositivo.
+Una volta trovata l'unità iXpand Flash Drive supportata, ad esempio: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), inseriscila nella porta Lightning e apri l'applicazione. Vedrai il messaggio "Dispositivo connesso" e le informazioni del dispositivo.
 
 Basta aprire la schermata "Connessioni" e scorrere fino alla sezione "Accessori connessi".
 

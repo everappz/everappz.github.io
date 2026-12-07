@@ -186,7 +186,7 @@ Evertag ondersteunt twee bewerkingsmodi:
 
 - **Batchmodus**
   - Selecteer en bewerk meerdere bestanden tegelijk
-  - Tik op **Meerdere bestanden tegelijk bewerken** onderaan het scherm
+  - Tik op **Bestanden gelijktijdig bewerken** onderaan het scherm
 
 ## Enkelvoudig bestandsmodus: uitgebreide tags
 
@@ -203,11 +203,11 @@ Tags omvatten:
 
 Je kunt de batchmodus starten vanuit:
 
-1. **Bestandsbeheer**
+1. **Bestandsbeheerder**
    - Tik op **Meer acties (•••)** > **Bestanden selecteren** > **Audiotags bewerken**
 
 2. **Tag-editor**
-   - Tik op een bestand > scroll naar beneden > tik op **Bestanden tegelijk bewerken**
+   - Tik op een bestand > scroll naar beneden > tik op **Bestanden gelijktijdig bewerken**
 
 Wanneer je bewerkingen klaar zijn, tik op **Opslaan**.
 
@@ -282,7 +282,7 @@ Sluit de Spotify-app geforceerd af en open deze opnieuw. Spotify cacht metadata 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik tags voor meerdere bestanden tegelijk bewerken?" closed="true" %}}
-Ja. Evertag ondersteunt batchbewerking. Selecteer meerdere bestanden en tik op «Meerdere bestanden tegelijk bewerken» om tags en artwork voor alle geselecteerde nummers tegelijk bij te werken.
+Ja. Evertag ondersteunt batchbewerking. Selecteer meerdere bestanden en tik op «Bestanden gelijktijdig bewerken» om tags en artwork voor alle geselecteerde nummers tegelijk bij te werken.
 {{% /ls-details %}}
 
 {{% ls-details title="Moet ik bestanden naar de Spotify-map kopiëren?" closed="true" %}}

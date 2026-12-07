@@ -111,7 +111,7 @@ Ha a **piros ikonos Evermusic Pro** alkalmazásra is kíváncsi, tekintse meg a 
 **Főbb különbségek:**<br>
 - **Mac kompatibilitás.** A kék Mac alkalmazás Univerzális és **Apple Silicon és Intel Maceken is** működik. A piros alkalmazás **csak Apple Silicon (M1, M2, M3, M4, M5 és újabb)** — nincs Intel Mac támogatás.<br>
 - **Ár.** Mivel az Evermusic Pro (piros) kihagyja az Intel Mac buildet, App Store ára **valamivel alacsonyabb**, mint az egyenértékű Premium alkalmazáson belüli vásárlás a kék alkalmazásban.<br>
-- **Adatvédelem / analitika.** Az Evermusic Pro (piros) **egyáltalán nem gyűjt felhasználói diagnosztikát vagy analitikát** — az analitika teljesen le van tiltva a buildben, nincs opt-in lehetőség. A kék Evermusic Free alapértelmezett analitikát használ, amelyet bármikor kikapcsolhat a **Beállítások → Analitika és adatgyűjtés** menüben.<br>
+- **Adatvédelem / analitika.** Az Evermusic Pro (piros) **egyáltalán nem gyűjt felhasználói diagnosztikát vagy analitikát** — az analitika teljesen le van tiltva a buildben, nincs opt-in lehetőség. A kék Evermusic Free alapértelmezett analitikát használ, amelyet bármikor kikapcsolhat a **Beállítások → Elemzés és adatgyűjtés** menüben.<br>
 - **Keresztalkalmazás-vásárlás.** A bundle ID-k eltérnek a kék és a piros között, így a kék alkalmazásban aktivált Premium vásárlás **nem oldja fel ingyenesen a piros alkalmazást**, és fordítva. A vásárlás szinkronizálás **ugyanazon a színen belül** működik — kék iOS ↔ kék Mac iCloudon keresztül, vagy a piros automatikusan az összes támogatott eszközén.<br><br>
 
 **Melyiket válasszam?**<br>
@@ -128,7 +128,7 @@ Ha már a kék alkalmazást használja aktivált Premiummal, **nincs szükség a
 
 Amikor megadja a bejelentkezési nevét és jelszavát, az alkalmazás megmutatja Önnek a **felhőszolgáltatás által biztosított hivatalos engedélyezési oldalt**, és az egész engedélyezési folyamat az Evermusic-on kívül zajlik. A felhőszolgáltató ezután egy **auth-tokent** küld vissza az alkalmazásnak a sikeres engedélyezés után, és ezt a tokent használják az összes további API-híváshoz — az Evermusic soha nem látja a valódi hitelesítő adatokat.<br><br>
 
-Az auth-token egy digitális kulcs, amely lehetővé teszi a harmadik féltől származó alkalmazások számára, hogy az Ön nevében lépjenek kapcsolatba a felhőtárhellyel. A token az **Apple biztonságos rendszertárhelyén (Keychain)** tárolódik az eszközén, amely titkosítva van nyugalmi állapotban, és az eszköz jelszókódjával vagy biometrikus zárral védett. Fájlokat tölthet le bármely csatlakoztatott felhőszolgáltatásból az eszközére; ezek a fájlok az alkalmazás **Documents** könyvtárába kerülnek, ahol bármikor kezelheti vagy eltávolíthatja azokat a beépített fájlkezelővel.<br><br>
+Az auth-token egy digitális kulcs, amely lehetővé teszi a harmadik féltől származó alkalmazások számára, hogy az Ön nevében lépjenek kapcsolatba a felhőtárhellyel. A token az **Apple biztonságos rendszertárhelyén (Keychain)** tárolódik az eszközén, amely titkosítva van nyugalmi állapotban, és az eszköz jelszókódjával vagy biometrikus zárral védett. Fájlokat tölthet le bármely csatlakoztatott felhőszolgáltatásból az eszközére; ezek a fájlok az alkalmazás **Dokumentumok** könyvtárába kerülnek, ahol bármikor kezelheti vagy eltávolíthatja azokat a beépített fájlkezelővel.<br><br>
 
 Az alkalmazás **nem oszt meg semmilyen információt** a csatlakoztatott felhőfiókokból az Everappz-zal, hirdetőkkel vagy harmadik felekkel. A felhőfiókhoz való hozzáférést bármikor visszavonhatja a fiókbeállítások oldalának megnyitásával a böngészőjében. Az auth-token visszavonásához jelentkezzen be felhőfiókjába a weben, navigáljon a biztonsági vagy csatlakoztatott alkalmazások oldalra, és távolítsa el az Evermusic bejegyzést.<br><br>
 
@@ -150,7 +150,7 @@ Az alkalmazásból belül is leválaszthatja a felhőfiókot — amikor ezt megt
   - **Kapcsolatok** — csatlakoztatott felhőtárhelyeken tárolt online fájlok.<br>
 - Koppintson a **Kész** gombra a kiválasztás mentéséhez.<br><br>
 
-Alapértelmezés szerint minden dal csak egyszer adható hozzá lejátszási listához. Az ismétlődő dalok engedélyezéséhez aktiválja a **Beállítások → Könyvtár → Lejátszási listák → Ismétlődések lejátszási listában → Engedélyezés** lehetőséget. Később megváltoztathatja a dalok sorrendjét, átnevezi a lejátszási listát, szerkesztheti a borítóképét, és exportálhatja M3U, CSV vagy TXT formátumba.<br><br>
+Alapértelmezés szerint minden dal csak egyszer adható hozzá lejátszási listához. Az ismétlődő dalok engedélyezéséhez aktiválja a **Beállítások → Könyvtár → Lejátszási listák → Duplikátumok a lejátszási listában → Engedélyezés** lehetőséget. Később megváltoztathatja a dalok sorrendjét, átnevezi a lejátszási listát, szerkesztheti a borítóképét, és exportálhatja M3U, CSV vagy TXT formátumba.<br><br>
 
 [Olvassa el a teljes lejátszási lista útmutatót](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
@@ -164,7 +164,7 @@ Az alkalmazás elemzi a lejátszási lista fájlt, megkeresi az egyes hivatkozot
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan exportálhatok lejátszási listát M3U, CSV vagy TXT formátumba?" closed="true" %}}
-**Nyissa meg a lejátszási listát, koppintson a '...' menüre, és válassza a 'Dalok listájának exportálása' lehetőséget — az eredményt M3U, M3U8, CSV vagy TXT formátumban mentheti.**<br><br>
+**Nyissa meg a lejátszási listát, koppintson a '...' menüre, és válassza a 'Lista exportálása' lehetőséget — az eredményt M3U, M3U8, CSV vagy TXT formátumban mentheti.**<br><br>
 
 Ugyanez a művelet albumoknál, előadóknál, műfajoknál, a Legutóbbiak listánál és a Kedvencek listánál is elérhető. Használja az M3U-t más lejátszókba való újraimportáláshoz, a CSV-t táblázatokhoz, a TXT-t pedig egyszerű, ember által olvasható másolathoz.<br><br>
 
@@ -182,7 +182,7 @@ Minden kapcsolat a szolgáltatás **hivatalos SDK-ját vagy nyílt protokollját
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan csatlakoztathatom a NAS-omat az Evermusichoz SMB-n keresztül?" closed="true" %}}
-**NAS SMB-n keresztüli csatlakoztatásához koppintson a 'Felhőszolgáltatás csatlakoztatása' → SMB menüre, adja meg az `smb://<ip-cím>/<megosztott-mappa>` címet, bejelentkezési nevét és jelszavát, majd koppintson a Kész gombra.**<br><br>
+**NAS SMB-n keresztüli csatlakoztatásához koppintson a 'Felhőtárhely csatlakoztatása' → SMB menüre, adja meg az `smb://<ip-cím>/<megosztott-mappa>` címet, bejelentkezési nevét és jelszavát, majd koppintson a Kész gombra.**<br><br>
 
 Az iPhone / iPad / Mac eszközének és a NAS-nak ugyanazon a helyi hálózaton kell lenniük. Ugyanez a folyamat működik Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule és bármely más SMB megosztást biztosító eszközzel — beleértve a Windows és macOS fájlmegosztást is.<br><br>
 
@@ -190,7 +190,7 @@ Az iPhone / iPad / Mac eszközének és a NAS-nak ugyanazon a helyi hálózaton 
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan csatlakoztathatok WebDAV szervert az Evermusichoz?" closed="true" %}}
-**WebDAV szerver csatlakoztatásához koppintson a 'Felhőszolgáltatás csatlakoztatása' → WebDAV menüre, adja meg az URL-t `http://szerver` vagy `https://szerver` formában, bejelentkezési nevét és jelszavát, majd koppintson a Kész gombra.**<br><br>
+**WebDAV szerver csatlakoztatásához koppintson a 'Felhőtárhely csatlakoztatása' → WebDAV menüre, adja meg az URL-t `http://szerver` vagy `https://szerver` formában, bejelentkezési nevét és jelszavát, majd koppintson a Kész gombra.**<br><br>
 
 Ez működik Synology WebDAV szerverrel, QNAP-pal, Nextclouddal, ownClouddal és a legtöbb más WebDAV implementációval. Használjon HTTPS-t, ha a szervere érvényes tanúsítvánnyal rendelkezik a forgalom titkosításához.<br><br>
 
@@ -200,10 +200,10 @@ Ez működik Synology WebDAV szerverrel, QNAP-pal, Nextclouddal, ownClouddal és
 {{% ls-details title="Támogatja az Evermusic a Plex, Jellyfin, Emby, Subsonic és Navidrome rendszereket?" closed="true" %}}
 **Igen — az Evermusic natívan csatlakozik a Plex Media Serverhez, Jellyfinhez, Embyhez, Subsonichoz és Navidrome-hoz**, így közvetlenül streamelheti saját üzemeltetésű zenei könyvtárát bármelyikükből anélkül, hogy az alapul szolgáló fájlmegosztást ki kellene tennie.<br><br>
 
-- **Plex Media Server** — koppintson a **Felhőszolgáltatás csatlakoztatása → Plex** menüre, jelentkezzen be Plex fiókjával, és válasszon szervert. Az ugyanazon a helyi hálózaton lévő Plex szerverek az **Elérhető eszközök** részben is automatikusan felfedezhetők.<br>
-- **Jellyfin** (nyílt forráskódú) — koppintson a **Felhőszolgáltatás csatlakoztatása → Jellyfin** menüre, adja meg a szerver URL-jét (valami olyasmi, mint `http://szerver-ip:8096`) és a hitelesítő adatokat.<br>
-- **Emby** (kereskedelmi) — koppintson a **Felhőszolgáltatás csatlakoztatása → Emby** menüre, és adja meg a szerver URL-jét és bejelentkezési adatait.<br>
-- **Subsonic és Subsonic-kompatibilis szerverek** — koppintson a **Felhőszolgáltatás csatlakoztatása → Subsonic** menüre, adja meg a szerver URL-jét és a hitelesítő adatokat. Ugyanez az API útvonal működik **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** rendszerekkel is.<br><br>
+- **Plex Media Server** — koppintson a **Felhőtárhely csatlakoztatása → Plex** menüre, jelentkezzen be Plex fiókjával, és válasszon szervert. Az ugyanazon a helyi hálózaton lévő Plex szerverek az **Elérhető eszközök** részben is automatikusan felfedezhetők.<br>
+- **Jellyfin** (nyílt forráskódú) — koppintson a **Felhőtárhely csatlakoztatása → Jellyfin** menüre, adja meg a szerver URL-jét (valami olyasmi, mint `http://szerver-ip:8096`) és a hitelesítő adatokat.<br>
+- **Emby** (kereskedelmi) — koppintson a **Felhőtárhely csatlakoztatása → Emby** menüre, és adja meg a szerver URL-jét és bejelentkezési adatait.<br>
+- **Subsonic és Subsonic-kompatibilis szerverek** — koppintson a **Felhőtárhely csatlakoztatása → Subsonic** menüre, adja meg a szerver URL-jét és a hitelesítő adatokat. Ugyanez az API útvonal működik **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** rendszerekkel is.<br><br>
 
 A csatlakozás után minden szerver megjelenik a felhőfiókok mellett a Kapcsolatok képernyőn. Böngészhet előadók, albumok, műfajok és lejátszási listák szerint; letöltheti a számokat offline lejátszáshoz; hozzáadhatja őket a zenei lejátszóhoz; és beillesztheti azokat az Evermusic globális Zenei könyvtárába, hogy megjelenjenek az Előadók / Albumok / Műfajok / Zeneszerzők nézetekben — mind az alkalmazásból kilépés nélkül.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ A csatlakozás után minden szerver megjelenik a felhőfiókok mellett a Kapcsol
 {{% ls-details title="Hogyan vihetek zenét az Evermusicba a számítógépemről?" closed="true" %}}
 **Zenét vihet az Evermusicba SMB-n, WebDAV-on, FTP / SFTP-n, DLNA-n, Wi-Fi Drive-on keresztül vagy iTunes / Finder Fájlmegosztás útján — bármely módszer, amely elérhetővé teszi a fájlokat az eszközön, működik.**<br><br>
 
-Számítógép csatlakoztatásához **SMB** protokollon keresztül koppintson a **Felhőszolgáltatás csatlakoztatása → SMB** menüre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben `smb://számítógép-ip-cím/megosztott-mappa-neve` formátumban, adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra. Ha a kapcsolat sikeres, a megosztás megjelenik a Kapcsolatok képernyő **Felhőszolgáltatások** részében.<br><br>
+Számítógép csatlakoztatásához **SMB** protokollon keresztül koppintson a **Felhőtárhely csatlakoztatása → SMB** menüre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben `smb://számítógép-ip-cím/megosztott-mappa-neve` formátumban, adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra. Ha a kapcsolat sikeres, a megosztás megjelenik a Kapcsolatok képernyő **Felhőtárhely** részében.<br><br>
 
 [Teljes útmutató: fájlok átvitele számítógépről iPhone-ra SMB protokollon keresztül](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Számítógép csatlakoztatásához **SMB** protokollon keresztül koppintson a 
 
 [Teljes útmutató: NAS tárhely csatlakoztatása WebDAV-on keresztül és zene hallgatása iPhone-on vagy Macen](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-A **Wi-Fi Drive** egy népszerű technológia, amely lehetővé teszi fájlok átvitelét számítógépről iOS eszközre vezeték nélkül, bármely asztali böngészőn keresztül. Ennek a funkciónak a használatához az eszköznek és a számítógépnek ugyanazon a Wi-Fi hálózaton kell lenniük. Nyissa meg a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi segítségével** menüt, és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt, és adja meg az alkalmazás által mutatott URL-t. Húzhat és ejthet fájlokat a számítógépéről a nyitott weboldalra, és azok szinte azonnal megjelennek az eszközön.<br><br>
+A **Wi-Fi Drive** egy népszerű technológia, amely lehetővé teszi fájlok átvitelét számítógépről iOS eszközre vezeték nélkül, bármely asztali böngészőn keresztül. Ennek a funkciónak a használatához az eszköznek és a számítógépnek ugyanazon a Wi-Fi hálózaton kell lenniük. Nyissa meg a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi-n keresztül** menüt, és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt, és adja meg az alkalmazás által mutatott URL-t. Húzhat és ejthet fájlokat a számítógépéről a nyitott weboldalra, és azok szinte azonnal megjelennek az eszközön.<br><br>
 
 [Részletesebb útmutató: fájlok vezeték nélküli átvitele számítógépről iPhone-ra WiFi-Drive segítségével](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -256,13 +256,13 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 {{% ls-details title="Hogyan használjam az audio equalizert az Evermusicban?" closed="true" %}}
 **Nyissa meg az audio lejátszó képernyőt, koppintson az equalizer ikonra, kapcsolja be az equalizert, majd válasszon egy előbeállítást vagy mozgassa a csúszkákat saját beállítás létrehozásához.**<br><br>
 
-- Nyissa meg az **Audio lejátszó** képernyőt a most lejátszott sávra koppintva.<br>
-- Koppintson az **Equalizer** ikonra az alsó eszköztáron.<br>
+- Nyissa meg a **Hanglejátszó** képernyőt a most lejátszott sávra koppintva.<br>
+- Koppintson a **Hangszínszabályzó** ikonra az alsó eszköztáron.<br>
 - Kapcsolja be az equalizer képernyő jobb felső sarkában lévő kapcsolót az aktiváláshoz.<br>
 - Válasszon egyet az elérhető előbeállítások közül — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** és sok más — vagy húzza el a sáv csúszkáit saját előbeállítás létrehozásához.<br>
 - Koppintson a **Mentés** gombra az egyéni előbeállítás bármilyen választott neve alatt való mentéséhez.<br><br>
 
-Az Evermusic 10-sávos equalizert támogat, amelynek sávonként állítható erősítése és főhangerő-vezérlése van. Ha kompatibilitási problémákat tapasztal az equalizer és a crossfade együttes használatakor iOS 17.0–17.6 rendszeren, váltson az audio processzort **CoreAudio**-ra a **Beállítások → Audio lejátszó → Általános** menüben. Az equalizer **CarPlay**-en és **AirPlay / Chromecast** lejátszás közben is elérhető (az adott kimeneti útvonalak korlátaival).<br><br>
+Az Evermusic 10-sávos equalizert támogat, amelynek sávonként állítható erősítése és főhangerő-vezérlése van. iOS 17.0–17.6 rendszerű iPhone-on és iPaden egy ismert iOS-hiba miatt az equalizer és a crossfade nem használható egyszerre: az egyik bekapcsolása kikapcsolja a másikat. Maga az equalizer mindkét lejátszómotorral működik (**Beállítások → Hanglejátszó → Általános → Lejátszómotor**). Az equalizer **CarPlay**-en és **AirPlay / Chromecast** lejátszás közben is elérhető (az adott kimeneti útvonalak korlátaival).<br><br>
 
 [Teljes útmutató: az audio equalizer használata iPhone-on, iPaden, Macen az Evermusic és Flacbox segítségével](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,25 +270,25 @@ Az Evermusic 10-sávos equalizert támogat, amelynek sávonként állítható er
 {{% ls-details title="Támogatja az Evermusic a gapless lejátszást?" closed="true" %}}
 **Igen — az Evermusic támogatja a valódi gapless lejátszást**, amely ideális klasszikus zenéhez, élő felvételekhez, DJ mixekhez és koncepciós albumokhoz.<br><br>
 
-Aktiválja a **Beállítások → Audio lejátszó → Gapless lejátszás** menüben. Ha problémákat tapasztal, váltson az audio processzort **CoreAudio**-ra a **Beállítások → Audio lejátszó → Általános** menüben, mivel a gapless lejátszás eltérően viselkedik az AVFoundation és CoreAudio háttérrendszerek között. Megjegyzendő, hogy a gapless nem használható együtt a crossfade-del — válassza azt, amelyik illik a hallgatott albumhoz.
+Aktiválja a **Beállítások → Hanglejátszó → Gapless lejátszás** menüben. A szünetmentes lejátszás csak a **Hangeffektek** lejátszómotorral működik (**Beállítások → Hanglejátszó → Általános**); amikor bekapcsolja, az alkalmazás automatikusan a Hangeffektek motorra vált. Megjegyzendő, hogy a gapless nem használható együtt a crossfade-del — válassza azt, amelyik illik a hallgatott albumhoz.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evermusic a crossfade lejátszást?" closed="true" %}}
 **Igen — az Evermusic támogatja a crossfade lejátszást**, így a következő szám elkezd keveredni, mielőtt az aktuális ér véget.<br><br>
 
-Nyissa meg a **Beállítások → Audio lejátszó → Crossfade lejátszás** menüt, és válassza ki, hány másodperces átfedést szeretne. A crossfade nem elérhető AirPlay vagy Google Chromecast kimenethez. Ha a crossfade és az equalizer nem működnek együtt iOS 17.0–17.6 rendszeren, váltson az audio processzort **CoreAudio**-ra.
+Nyissa meg a **Beállítások → Hanglejátszó → Crossfade lejátszás** menüt, és válassza ki, hány másodperces átfedést szeretne. A crossfade nem elérhető AirPlay vagy Google Chromecast kimenethez. A crossfade csak a **Standard** lejátszómotorral működik, ezért bekapcsolása Standardra váltja a motort. iOS 17.0–17.6 rendszerű iPhone-on és iPaden a crossfade és az equalizer nem használható egyszerre.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan változtathatom meg a lejátszási sebességet az Evermusicban?" closed="true" %}}
 **Nyissa meg az audio lejátszót, koppintson a sebességvezérlőre, és húzza el a csúszkát — vagy használja a pontos csúszkát a finom beállításokhoz 0,05× lépésekig.**<br><br>
 
-Az alapértelmezett sebességet is megváltoztathatja a **Beállítások → Audio lejátszó → Lejátszási sebesség** menüben. Magasabb sebességekhez váltsa az **Audio hangmagasság-algoritmust** **Spektrálisra** vagy **Varispeed-re** a kívánt hangkarakter kiválasztásához.
+Az alapértelmezett sebességet is megváltoztathatja a **Beállítások → Hanglejátszó → Lejátszási sebesség** menüben. Magasabb sebességekhez váltsa az **Audio hangmagasság-algoritmust** **Spektrálisra** vagy **Varispeed-re** a kívánt hangkarakter kiválasztásához.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan állíthatok be elalvási időzítőt az Evermusicban?" closed="true" %}}
-**Nyissa meg a Beállítások → Audio lejátszó → Elalvási időzítő menüt, kapcsolja be, és válassza ki, mennyi ideig szeretné, hogy a zene szóljon leállás előtt.**<br><br>
+**Nyissa meg a Beállítások → Hanglejátszó → Alvásidőzítő menüt, kapcsolja be, és válassza ki, mennyi ideig szeretné, hogy a zene szóljon leállás előtt.**<br><br>
 
-Az **Elalvási időzítő** gombot közvetlenül az audio lejátszó képernyőn is engedélyezheti a **Beállítások → Audio lejátszó → Személyre szabás → Fő képernyő műveletek** menün keresztül hozzáadva. Koppintson az Elalvási időzítő képernyő jobb felső sarkában lévő konfigurációs ikonra a pontos percenkénti beállítások engedélyezéséhez.
+Az **Alvásidőzítő** gombot közvetlenül az audio lejátszó képernyőn is engedélyezheti a **Beállítások → Hanglejátszó → Személyre szabás → Műveletek a főképernyőn** menün keresztül hozzáadva. Koppintson az Alvásidőzítő képernyő jobb felső sarkában lévő konfigurációs ikonra a pontos percenkénti beállítások engedélyezéséhez.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezhetem az offline módot az Evermusicban?" closed="true" %}}
@@ -298,7 +298,7 @@ Az **Elalvási időzítő** gombot közvetlenül az audio lejátszó képernyőn
 - **Navigáljon** a zenei mappájához.<br>
 - Koppintson a mappa neve melletti **'...'** gombra, és válassza az **Offline mód engedélyezése** lehetőséget.<br>
 - A mappa megjelenik a **Helyi fájlok → Offline mappák** helyen.<br>
-- Konfigurálja a beolvasás gyakoriságát a **Beállítások → Fájlkezelő → Offline mappák → Időköz** menüben.<br>
+- Konfigurálja a beolvasás gyakoriságát a **Beállítások → Fájlkezelő → Offline mappák szinkronizálási időköze** menüben.<br>
 - A manuális szinkronizáláshoz nyissa meg a **Beállítások → Fájlkezelő → Offline mappák → Szinkronizált offline mappák** menüt, koppintson a **'...'** gombra, és válassza a **Szinkronizálás indítása** lehetőséget.<br><br>
 
 [Bővebben](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -342,7 +342,7 @@ Az alkalmazás átvizsgálja a kiválasztást, hozzáadja a fájlokat a lejátsz
 
 **Mappa hozzáadása a kedvencekhez a gyors eléréshez:** nyissa meg a **Helyi fájlok → Gyors hozzáférés → Kedvencek** menüt, koppintson a **'...' → Mappa hozzáadása** lehetőségre, majd válassza ki a mappát. Megjelenik a **Kedvenc fájlok** részben, így nem kell minden alkalommal megismételnie a kiválasztást.<br><br>
 
-**Helyi fájlok importálása a zenei könyvtárba:** nyissa meg a **Zenei könyvtárat**, koppintson a **'...' → +** (Zene hozzáadása) lehetőségre, válassza a **Helyi fájlok → Fájlok ezen az iPhone-on → Fájlok megnyitása...** lehetőséget, és erősítse meg. A metaadatolvasó előadó, album, műfaj és zeneszerző szerint rendezi őket.<br><br>
+**Helyi fájlok importálása a zenei könyvtárba:** nyissa meg a **Könyvtárat**, koppintson a **'...' → +** (Zene hozzáadása) lehetőségre, válassza a **Helyi fájlok → Fájlok ezen az iPhone-on → Fájlok megnyitása...** lehetőséget, és erősítse meg. A metaadatolvasó előadó, album, műfaj és zeneszerző szerint rendezi őket.<br><br>
 
 **Helyi fájlok hozzáadása lejátszási listához:** nyissa meg a **Lejátszási listákat**, koppintson a **'...' → +** (Új lejátszási lista) lehetőségre, nevezze el, majd a **Dalok hozzáadása** képernyőn válassza a **Helyi fájlok → Fájlok ezen az iPhone-on → Fájlok megnyitása...** lehetőséget.<br><br>
 
@@ -350,7 +350,7 @@ Az alkalmazás átvizsgálja a kiválasztást, hozzáadja a fájlokat a lejátsz
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan importálhatom a zenét az iTunes vagy Apple Music alkalmazásból az Evermusicba?" closed="true" %}}
-**Nyissa meg a Zenei könyvtár → iTunes zene menüt a helyi Apple Music / iTunes könyvtár böngészéséhez.**<br><br>
+**Nyissa meg a Könyvtár → iTunes zene menüt a helyi Apple Music / iTunes könyvtár böngészéséhez.**<br><br>
 
 A DRM-védett Apple Music streaming számok nem importálhatók az Apple korlátozásai miatt; csak az Ön tulajdonában lévő fájlok (az iTunes Store-ból vásárolt, CD-ről rippelt vagy saját gyűjteményéből hozzáadott) másolhatók. A teljes gyűjtemények helyi fájlokba exportálásához Premium szükséges.<br><br>
 
@@ -358,20 +358,20 @@ A DRM-védett Apple Music streaming számok nem importálhatók az Apple korlát
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan folytathatok egy lejátszási listát vagy albumot onnan, ahol abbahagytam?" closed="true" %}}
-**Engedélyezze az Audio lejátszó állapot mentése lehetőséget a Beállítások → Audio lejátszó → Általános menüben, majd koppintson a Lejátszás folytatása lehetőségre bármely lejátszási lista vagy album tetején az utolsó pozíciótól való folytatáshoz.**<br><br>
+**Engedélyezze a Lejátszási sor mentése lehetőséget a Beállítások → Hanglejátszó → Általános menüben, majd koppintson a Lejátszás folytatása lehetőségre bármely lejátszási lista vagy album tetején az utolsó pozíciótól való folytatáshoz.**<br><br>
 
-Először győződjön meg arról, hogy az **Audio lejátszó állapot mentése** engedélyezve van a **Beállítások → Audio lejátszó → Általános** menüben. Érdemes bekapcsolni a **Lejátszási pozíció mentése** lehetőséget is, hogy az egyes számokban lévő pozíció is megjegyződjön. Mindkét beállítás engedélyezésével, amikor másik lejátszási listára, albumra, előadóra, műfajra vagy mappára vált, majd visszatér, négy műveletet lát a felső eszköztáron az albumborítókép alatt: **Keresés**, **Lejátszás folytatása**, **Az összes lejátszása** és **Az összes véletlen sorrendben**.<br><br>
+Először győződjön meg arról, hogy a **Lejátszási sor mentése** engedélyezve van a **Beállítások → Hanglejátszó → Általános** menüben. Érdemes bekapcsolni a **Lejátszási pozíció mentése** lehetőséget is, hogy az egyes számokban lévő pozíció is megjegyződjön. Mindkét beállítás engedélyezésével, amikor másik lejátszási listára, albumra, előadóra, műfajra vagy mappára vált, majd visszatér, négy műveletet lát a felső eszköztáron az albumborítókép alatt: **Keresés**, **Lejátszás folytatása**, **Összes lejátszása** és **Összes keverése**.<br><br>
 
 Koppintson a **Lejátszás folytatása** gombra a lejátszási lista utolsó mentett állapotból és média pozícióból való folytatásához. Ha egy egyedi fájl lejátszását szeretné visszaállítani egy egész gyűjtemény helyett, koppintson arra a fájlra — pontosan azon a másodpercen indul el, ahol abbahagyta, beleértve a megfelelő lemez-, szám- és fejezet-pozíciót a többlemezes albumok és hangoskönyvek esetén.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan tekinthetek meg dalszövegeket az Evermusicban?" closed="true" %}}
-**Nyissa meg a teljes képernyős audio lejátszót, koppintson a '...' → Megjegyzések megtekintése lehetőségre, majd húzzon jobbra a Megjegyzések, Beágyazott dalszövegek és LRC fájl módok között váltáshoz.**<br><br>
+**Nyissa meg a teljes képernyős audio lejátszót, koppintson a '...' → Dalszövegek lehetőségre, majd húzzon jobbra a Megjegyzések, Beágyazott dalszövegek és LRC fájl módok között váltáshoz.**<br><br>
 
 1. Kezdjen el lejátszani egy számot.<br>
 2. Nyissa meg a teljes képernyős audio lejátszót.<br>
 3. Koppintson a jobb felső sarokbeli **'...'** gombra.<br>
-4. Válassza a **Megjegyzések megtekintése** lehetőséget.<br>
+4. Válassza a **Dalszövegek** lehetőséget.<br>
 5. Húzzon jobbra a **Megjegyzések**, **Beágyazott dalszövegek** és **LRC fájl** módok között váltáshoz.<br><br>
 
 **Módok:**<br>
@@ -385,11 +385,11 @@ Koppintson a **Lejátszás folytatása** gombra a lejátszási lista utolsó men
 {{% ls-details title="Támogatja az Evermusic az Apple CarPlay-t?" closed="true" %}}
 **Igen — az Evermusic teljes mértékben támogatja az Apple CarPlay-t.** Böngészhet a zenei könyvtárban, lejátszhat helyi vagy offline fájlokat, csatlakozhat felhőtárhelyhez, és közvetlenül az autó infotainment képernyőjéről vezérelheti a lejátszást.<br><br>
 
-A CarPlay felület dedikált lapokat tartalmaz a **Könyvtárhoz**, **Kapcsolatokhoz**, **Helyi fájlokhoz** és **Beállításokhoz**, teljes kontrollt adva a zenéje felett úton. A lejátszásvezérlők — lejátszás / szünet, következő / előző, **véletlen sorrend**, **ismétlés**, sorkezelés és az **audio equalizer** — mind elérhetők közvetlenül a CarPlay képernyőről, így soha nem kell megérintenie a telefont vezetés közben.<br><br>
+A CarPlay felület dedikált lapokat tartalmaz a **Könyvtárhoz**, **Kapcsolatokhoz**, **Helyi fájlokhoz** és **Beállításokhoz**, teljes kontrollt adva a zenéje felett úton. A lejátszásvezérlők — lejátszás / szünet, következő / előző, **Keverés**, **ismétlés**, sorkezelés és a **Hangszínszabályzó** — mind elérhetők közvetlenül a CarPlay képernyőről, így soha nem kell megérintenie a telefont vezetés közben.<br><br>
 
 A CarPlay használatához győződjön meg arról, hogy a Siri engedélyezve van az iPhone-on, majd csatlakoztassa az iPhone-t a járműhöz **USB-n vagy vezeték nélküli CarPlay-en** keresztül. Miután az autó megjeleníti a CarPlay főképernyőt, koppintson az Evermusic ikonra az alkalmazás elindításához.<br><br>
 
-Finomhangolhatja a CarPlay élményt a **Beállítások → CarPlay** menüben — állítsa be a rendezési beállításokat az összes CarPlay listához, válassza ki, hogy tördelést alkalmazzon-e a CarPlay képernyőn, változtassa meg a menüikonok gradiens színét, engedélyezze vagy tiltsa le a képeket a nagyobb könyvtárak gyorsabb betöltéséhez, és kapcsolja be a **Lejátszás szüneteltetése csatlakozáskor** lehetőséget, hogy elkerülje a hirtelen hangos hangot, amikor az iPhone csatlakozik az autóhoz.<br><br>
+Finomhangolhatja a CarPlay élményt a **Beállítások → CarPlay** menüben — állítsa be a rendezési beállításokat az összes CarPlay listához, válassza ki, hogy tördelést alkalmazzon-e a CarPlay képernyőn, változtassa meg a színsémát, engedélyezze vagy tiltsa le a képeket a nagyobb könyvtárak gyorsabb betöltéséhez. Hogy elkerülje a hirtelen hangos hangot abban a pillanatban, amikor az iPhone csatlakozik az autóhoz, hagyja kikapcsolva (ez az alapértelmezett) a **Beállítások → Hanglejátszó → Általános → Folytatás eszköz csatlakoztatásakor** lehetőséget, így a lejátszás nem folytatódik automatikusan.<br><br>
 
 [Olvassa el a teljes útmutatót](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,7 +397,7 @@ Finomhangolhatja a CarPlay élményt a **Beállítások → CarPlay** menüben �
 {{% ls-details title="Hogyan sugározhatom a zenét az Evermusicból Google Chromecastra vagy AirPlay-re?" closed="true" %}}
 **iPhone-on vagy iPaden nyissa meg az audio lejátszót, koppintson az AirPlay vagy Chromecast ikonra, és válassza ki a hangszórót vagy TV-t a listából.**<br><br>
 
-Mind az AirPlay, mind a Google Chromecast támogatott iOS-en. A gombok hozzáadhatók a fő lejátszó képernyőhöz a **Beállítások → Audio lejátszó → Személyre szabás → Fő képernyő műveletek** menün keresztül. A crossfade nem elérhető AirPlay-re vagy Chromecastra sugárzáskor. Az AirPlay macOS-en natívan is működik a rendszervezérlőkön keresztül.
+Mind az AirPlay, mind a Google Chromecast támogatott iOS-en. A gombok hozzáadhatók a fő lejátszó képernyőhöz a **Beállítások → Hanglejátszó → Személyre szabás → Műveletek a főképernyőn** menün keresztül. A crossfade nem elérhető AirPlay-re vagy Chromecastra sugárzáskor. Az AirPlay macOS-en natívan is működik a rendszervezérlőkön keresztül.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezhetem az Evermusic widgeteket az iPhone kezdőképernyőjén vagy zárolt képernyőjén?" closed="true" %}}
@@ -407,19 +407,19 @@ A widget megjeleníti az éppen lejátszott számot borítóképpel és alapvez�
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szerkeszthetem az MP3 tageket az Evermusicból?" closed="true" %}}
-**Koppintson a '...' gombra bármely számnál, és válassza az Audio címkék szerkesztése lehetőséget a beépített tag-szerkesztő megnyitásához — megváltoztathatja a címet, előadót, albumot, évet, műfajt, dalszövegeket, albumborítót és más adatokat.**<br><br>
+**Koppintson a '...' gombra bármely számnál, és válassza az Audiocímkék szerkesztése lehetőséget a beépített tag-szerkesztő megnyitásához — megváltoztathatja a címet, előadót, albumot, évet, műfajt, dalszövegeket, albumborítót és más adatokat.**<br><br>
 
-A szerkesztőt finomhangolhatja a **Beállítások → Hangtag-szerkesztő** menüben — beleértve az albumborítók méretezését, azt, hogy a változtatások visszaírásra kerüljenek-e a felhőfájlokba, és mely gombok jelenjenek meg a szerkesztő főképernyőjén. Egyszerre sok fájl kötegelt szerkesztéséhez telepítse a **Evertag** kísérő alkalmazást, amelyet kifejezetten tag-szerkesztésre és könyvtártisztításra terveztek. [Tudjon meg többet az Evertag-ről](/products/evertag/).
+A szerkesztőt finomhangolhatja a **Beállítások → Audiocímke-szerkesztő** menüben — beleértve az albumborítók méretezését, azt, hogy a változtatások visszaírásra kerüljenek-e a felhőfájlokba, és mely gombok jelenjenek meg a szerkesztő főképernyőjén. Egyszerre sok fájl kötegelt szerkesztéséhez telepítse a **Evertag** kísérő alkalmazást, amelyet kifejezetten tag-szerkesztésre és könyvtártisztításra terveztek. [Tudjon meg többet az Evertag-ről](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan javíthatok hiányzó albumborítókat az Evermusicban?" closed="true" %}}
 **Nyissa meg a Beállítások → Könyvtár → Albumborítók menüt, engedélyezze az 'Online fájlok albumborítóinak betöltése' és a 'Keresés a mappában' lehetőségeket, majd válasszon magasabb borítóminőséget ha szükséges — az alkalmazás kihúzza a beágyazott grafikát a felhőfájlokból, és JPEG / PNG képeket használ az audio fájlok mellé mentett mappában, ha nincs beágyazott borítókép.**<br><br>
 
-Az albumborító minőségét is kiválaszthatja, és az **Összes törlése** gombra koppintva törölheti a borító gyorsítótárát és kényszerítheti a frissítést. Egy adott borító manuális cseréjéhez koppintson az album, lejátszási lista vagy szám **'...' → Kép szerkesztése** elemére, és válasszon új képet a fotókönyvtárából, a Fájlok alkalmazásból vagy az egyik csatlakoztatott felhőszolgáltatásból. A hangfájlban tárolt grafika feletti mélyebb ellenőrzésért használja az **Audio címkék szerkesztése** lehetőséget vagy az **Evertag** kísérő alkalmazást.
+Az albumborító minőségét is kiválaszthatja, és az **Összes törlése** gombra koppintva törölheti a borító gyorsítótárát és kényszerítheti a frissítést. Egy adott borító manuális cseréjéhez koppintson az album, lejátszási lista vagy szám **'...' → Kép szerkesztése** elemére, és válasszon új képet a fotókönyvtárából, a Fájlok alkalmazásból vagy az egyik csatlakoztatott felhőszolgáltatásból. A hangfájlban tárolt grafika feletti mélyebb ellenőrzésért használja az **Audiocímkék szerkesztése** lehetőséget vagy az **Evertag** kísérő alkalmazást.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan értékelhetem a dalokat az Evermusicban?" closed="true" %}}
-**Nyissa meg az audio lejátszót vagy bármely szám '...' menüjét, válassza az Audio címkék szerkesztése lehetőséget, majd állítson be 1-5 csillagos értékelést — az értékelések a fájl metaadataiba mentődnek, és az eszközök között is követik azt.**<br><br>
+**Nyissa meg az audio lejátszót vagy bármely szám '...' menüjét, válassza az Audiocímkék szerkesztése lehetőséget, majd állítson be 1-5 csillagos értékelést — az értékelések a fájl metaadataiba mentődnek, és az eszközök között is követik azt.**<br><br>
 
 Albumokat, lejátszási listákat és a zenei könyvtárat értékelés szerint rendezheti, így a magasra értékelt számok kerülnek az elejére. Az értékelések más tag-szerkesztőkben és zenelejátszókban is olvashatóak maradnak, amelyek támogatják a szabványos értékelési taget.
 {{% /ls-details %}}
@@ -427,17 +427,17 @@ Albumokat, lejátszási listákat és a zenei könyvtárat értékelés szerint 
 {{% ls-details title="Hogyan adhatok hozzá egy dalt a kedvencekhez az Evermusicban?" closed="true" %}}
 **Koppintson a '...' gombra bármely számnál, és válassza a Hozzáadás a kedvencekhez lehetőséget — a kedvencek megjelennek a Zenei könyvtár → Kedvencek részben, és opcionálisan a Helyi fájlok → Kedvencek részben is.**<br><br>
 
-Engedélyezze az **Egyidejű szerkesztés** lehetőséget a **Beállítások → Könyvtár → Kedvencek** menüben, hogy tükrözze a kedvenceket a zenei könyvtár és a fájlok rész között. Az ingyenes verzió 100 kedvencre korlátozódik; a Premium eltávolítja a korlátot. A kedvencek listáját M3U, CSV vagy TXT formátumban is exportálhatja biztonsági mentés céljából.
+Engedélyezze a **Párhuzamos szerkesztés** lehetőséget a **Beállítások → Könyvtár → Kedvencek** menüben, hogy tükrözze a kedvenceket a zenei könyvtár és a fájlok rész között. Az ingyenes verzió 100 kedvencre korlátozódik; a Premium eltávolítja a korlátot. A kedvencek listáját M3U, CSV vagy TXT formátumban is exportálhatja biztonsági mentés céljából.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan tekinthetem meg a nemrég lejátszott dalokat?" closed="true" %}}
 **Nyissa meg a Zenei könyvtár → Legutóbbiak menüt, ahol láthatja az összes nemrég lejátszott szám listáját; törölheti a listát, vagy exportálhatja M3U, CSV vagy TXT formátumba.**<br><br>
 
-Módosítsa, hogy a lista hány bejegyzést tartson a **Beállítások → Könyvtár → Legutóbbiak → Lista méretének módosítása** menüben. Használja a **Lista törlése** lehetőséget a előzmények törléséhez, ha friss kezdést szeretne, vagy az **Dalok listájának exportálása** lehetőséget a hallgatási előzmények archiválásához.
+Módosítsa, hogy a lista hány bejegyzést tartson a **Beállítások → Könyvtár → Legutóbbiak → A lista elemeinek száma** menüben. Használja a **Lista törlése** lehetőséget a előzmények törléséhez, ha friss kezdést szeretne, vagy a **Lista exportálása** lehetőséget a hallgatási előzmények archiválásához.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan törölhetek egy dalt az Evermusicból anélkül, hogy a felhőtárhelyről is törölném?" closed="true" %}}
-**Bármely számnál koppintson a '...' → Törlés a zenei könyvtárból lehetőségre — ez eltávolítja a dalt a könyvtári adatbázisból, de a fájl érintetlenül marad a felhőtárhelyen és a Helyi fájlokban.**<br><br>
+**Bármely számnál koppintson a '...' → Törlés a könyvtárból lehetőségre — ez eltávolítja a dalt a könyvtári adatbázisból, de a fájl érintetlenül marad a felhőtárhelyen és a Helyi fájlokban.**<br><br>
 
 A fájl felhőből vagy helyi eszközről való eltávolításához válassza a **Törlés a felhőszolgáltatásból** vagy a **Fájl törlése** lehetőséget. Ezek a műveletek nem vonhatók vissza, ezért legyen óvatos, ha több fájl van kijelölve.
 {{% /ls-details %}}
@@ -463,7 +463,7 @@ Az életre szóló alkalmazáson belüli vásárlások nem előfizetések, és n
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan védhetem meg az Evermusic alkalmazást jelszóval?" closed="true" %}}
-**Nyissa meg a Beállítások → Jelszó menüt, koppintson az Engedélyezés gombra, és válasszon egy 4 jegyű kódot — minden alkalmazásindításkor meg kell adnia.**<br><br>
+**Nyissa meg a Beállítások → Jelkód menüt, koppintson a Jelkód bekapcsolása gombra, és válasszon egy 4 jegyű kódot — minden alkalmazásindításkor meg kell adnia.**<br><br>
 
 Az Evermusic rögzített 4 jegyű numerikus jelszót használ. A jelszó megakadályozza, hogy bárki, aki hozzáfér az eszközéhez, megnyissa az Evermusicot és böngéssze a csatlakoztatott felhőfiókokat, letöltött fájlokat és könyvtárat. Kombinálja az iOS Face ID / Touch ID-val az eszközön a fokozottabb védelem érdekében.
 {{% /ls-details %}}
@@ -475,15 +475,15 @@ Alternatív alkalmazásikonokat is választhat a **Beállítások → Személyre
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szabadíthatok fel az Evermusic által használt tárhelyet?" closed="true" %}}
-**Nyissa meg a Beállítások → Fájlkezelő → Ideiglenes fájlok törlése és a Beállítások → Könyvtár → Albumborítók → Összes törlése menüt a gyorsítótárak törléséhez; a Helyi fájlokat használva törölje a már nem szükséges letöltött zenét.**<br><br>
+**Nyissa meg a Beállítások → Fájlkezelő → Ideiglenes fájlok → Összes törlése és a Beállítások → Könyvtár → Albumborítók → Összes törlése menüt a gyorsítótárak törléséhez; a Helyi fájlokat használva törölje a már nem szükséges letöltött zenét.**<br><br>
 
 Az egyéni offline mappákat is eltávolíthatja a **Beállítások → Fájlkezelő → Szinkronizált offline mappák → '...' → Offline mód letiltása** menüben, amely törli a helyi másolatokat. A csak streaming tartalom egyáltalán nem foglal tárhelyet.
 {{% /ls-details %}}
 
 {{% ls-details title="Miért nem szinkronizálódik a felhős zene az Evermusicban?" closed="true" %}}
-**A legtöbb szinkronizálási problémát lejárt auth-token, alkalmazás háttérbe kerülése vagy aktív internetkapcsolat hiánya okozza — nyissa meg a Kapcsolatok menüt, engedélyezze újra a szolgáltatást, majd futtassa a szinkronizálást manuálisan a Beállítások → Könyvtár → Online szinkronizálás menüből.**<br><br>
+**A legtöbb szinkronizálási problémát lejárt auth-token, alkalmazás háttérbe kerülése vagy aktív internetkapcsolat hiánya okozza — nyissa meg a Kapcsolatok menüt, engedélyezze újra a szolgáltatást, majd futtassa a szinkronizálást manuálisan a Beállítások → Könyvtár → Felhőtárhely vizsgálata menüből.**<br><br>
 
-Az online szinkronizálás csak akkor fut, amikor az alkalmazás az előtérben van, így egy nagy könyvtár szinkronizálása eltarthat egy ideig. A gyorsításhoz tartsa nyitva az Evermusicot, csatlakoztassa az eszközt töltőre, és engedélyezze a **Beállítások → Képernyő → Mindig aktív** lehetőséget. Nagyon nagy könyvtárakhoz futtassa a szinkronizálást az alkalmazás asztali verziójában, és vigye át az eredményt iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
+Az online szinkronizálás csak akkor fut, amikor az alkalmazás az előtérben van, így egy nagy könyvtár szinkronizálása eltarthat egy ideig. A gyorsításhoz tartsa nyitva az Evermusicot, csatlakoztassa az eszközt töltőre, és engedélyezze a **Beállítások → Ablak → Képernyőzár megakadályozása** lehetőséget. Nagyon nagy könyvtárakhoz futtassa a szinkronizálást az alkalmazás asztali verziójában, és vigye át az eredményt iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan lépek kapcsolatba az Evermusic támogatással?" closed="true" %}}
@@ -501,23 +501,23 @@ A keresés helyi és teljes mértékben offline működik a könyvtáradatbázis
 {{% ls-details title="Lejátszhatok hangoskönyveket vagy podcastokat az Evermusic alkalmazással?" closed="true" %}}
 **Igen — az Evermusic lejátssza a tárhelyén lévő, támogatott formátumban (MP3, M4A, M4B, AAC, WAV, AIFF és mások) lévő hangoskönyv vagy podcast fájlokat, könyvjelzőkkel, változó lejátszási sebességgel és elalvási időzítővel az esti hallgatáshoz.**<br><br>
 
-Használja a **Könyvjelzőket** az érdekes pozíciók megjelöléséhez, engedélyezze a **Lejátszási pozíció mentése** lehetőséget a **Beállítások → Audio lejátszó → Általános** menüben, hogy az alkalmazás megjegyezze, hol állt meg, és adja hozzá a **Lejátszási sebességet** a lejátszó főképernyőjéhez a gyors 1,25× / 1,5× / 2× vezérléshez. A hosszú hangoskönyv fejezetek és `.m4b` fájlok fejezet-jelölőkkel teljes mértékben támogatottak.
+Használja a **Könyvjelzőket** az érdekes pozíciók megjelöléséhez, engedélyezze a **Lejátszási pozíció mentése** lehetőséget a **Beállítások → Hanglejátszó → Általános** menüben, hogy az alkalmazás megjegyezze, hol állt meg, és adja hozzá a **Sebesség** gombot a lejátszó főképernyőjéhez a gyors 1,25× / 1,5× / 2× vezérléshez. A hosszú hangoskönyv fejezetek és `.m4b` fájlok fejezet-jelölőkkel teljes mértékben támogatottak.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan jelölhetek meg egy adott pozíciót egy számban vagy hangoskönyvben?" closed="true" %}}
 **Nyissa meg az audio lejátszót, és koppintson a Könyvjelző hozzáadása gombra az aktuális lejátszási pozíció mentéséhez — a könyvjelzők megjelennek a szám '...' menüjében a Könyvjelzők alatt.**<br><br>
 
-Engedélyezze a **Könyvjelző hozzáadása** műveletet a **Beállítások → Audio lejátszó → Személyre szabás → Fő képernyő műveletek** menüben, hogy a gomb közvetlenül a lejátszón legyen. A könyvjelzők számonként tárolódnak, és megmaradnak a munkamenetek között, így ideálisak hangoskönyvekhez, előadásokhoz és hosszú DJ mixekhez.
+Engedélyezze a **Könyvjelző hozzáadása** műveletet a **Beállítások → Hanglejátszó → Személyre szabás → Műveletek a főképernyőn** menüben, hogy a gomb közvetlenül a lejátszón legyen. A könyvjelzők számonként tárolódnak, és megmaradnak a munkamenetek között, így ideálisak hangoskönyvekhez, előadásokhoz és hosszú DJ mixekhez.
 {{% /ls-details %}}
 
 {{% ls-details title="Működik az Evermusic Bluetooth fejhallgatókkal, AirPodsokkal és külső DAC-okkal?" closed="true" %}}
 **Igen — az Evermusic bármely hangkimeneten keresztül lejátszik, amelyet az iPhone, iPad vagy Mac használhat: beépített hangszórók, vezetékes fejhallgatók, Bluetooth eszközök (AirPods, Beats, Sony, Bose stb.) és USB / Lightning DAC-ok.**<br><br>
 
-Hi-Res kimenethez külső DAC-ra, váltson az audio processzort **CoreAudio**-ra a **Beállítások → Audio lejátszó → Általános** menüben, és válassza ki a megfelelő **Hangkimenet mintavételi frekvenciát** és csatornaszámot. Az AirPods szárvezérlői (lejátszás/szünet, következő/előző) a várt módon működnek, a zárolt képernyő vezérlői pedig a **Beállítások → Audio lejátszó → Személyre szabás → Lejátszásvezérlők a zárolt képernyőn** menüben testreszabhatók.
+Hi-Res kimenethez külső DAC-ra, váltsa a lejátszómotort **Hangeffektek** értékre a **Beállítások → Hanglejátszó → Általános** menüben, és válassza ki a megfelelő **Hangkimenet mintavételi frekvenciája** értéket és csatornaszámot. Az AirPods szárvezérlői (lejátszás/szünet, következő/előző) a várt módon működnek, a zárolt képernyő vezérlői pedig a **Beállítások → Hanglejátszó → Személyre szabás → Lejátszási vezérlők a lezárási képernyőn** menüben testreszabhatók.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan használhatok USB flash meghajtót vagy SD kártyát az Evermusic alkalmazással iPhone-on vagy iPaden?" closed="true" %}}
-**Csatlakoztassa a meghajtót az iPhone-hoz vagy iPadhez Lightning-USB vagy USB-C adapterrel, majd az Evermusicban nyissa meg a Helyi fájlok → Fájlok ezen az iPhone-on → Mappa megnyitása menüt, navigáljon a meghajtóhoz, és válassza ki a zenei mappát.**<br><br>
+**Csatlakoztassa a meghajtót az iPhone-hoz vagy iPadhez Lightning-USB vagy USB-C adapterrel, majd az Evermusicban nyissa meg a Helyi fájlok → Fájlok ezen az iPhone-on → Mappa megnyitása... menüt, navigáljon a meghajtóhoz, és válassza ki a zenei mappát.**<br><br>
 
 Az alkalmazás közvetlenül a meghajtóról játssza le a fájlokat anélkül, hogy a belső tárhelyre másolná azokat, ami nagyon nagy veszteségmentes könyvtárakhoz hasznos. Zenét importálhat a zenei könyvtárba, vagy hozzáadhatja őket lejátszási listákhoz ugyanolyan módon. A lépésről lépésre szóló utasításokat itt találja: [Hogyan csatlakoztasson USB flash meghajtót iPhone-hoz és hallgasson zenét](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

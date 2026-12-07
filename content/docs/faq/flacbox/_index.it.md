@@ -76,16 +76,16 @@ Puoi anche disconnettere l'account cloud all'interno dell'applicazione stessa �
 
 - Apri la sezione **Playlist**.<br>
 - Tocca il pulsante **+** o il pulsante **"..."** nell'angolo in alto a destra e seleziona **Nuova Playlist**.<br>
-- Inserisci un nome per la playlist e tocca **Salvare**. Appare la finestra di dialogo **Aggiungi Brani**.<br>
+- Inserisci un nome per la playlist e tocca **Salvare**. Appare la finestra di dialogo **Aggiungere canzoni**.<br>
 - Seleziona le tracce che vuoi aggiungere alla playlist, poi tocca **Fatto**.<br><br>
 
-Per impostazione predefinita, ogni brano può essere aggiunto a una playlist una sola volta. Per consentire brani duplicati, abilita **Impostazioni → Libreria Musicale → Playlist → Duplicati in una Playlist → Abilita**. Puoi in seguito cambiare l'ordine dei brani, rinominare la playlist, modificarne l'immagine di copertina, archiviarla come ZIP ed esportarla in M3U, CSV o TXT.<br><br>
+Per impostazione predefinita, ogni brano può essere aggiunto a una playlist una sola volta. Per consentire brani duplicati, abilita **Impostazioni → Libreria → Playlist → Duplicati in una Playlist**. Puoi in seguito cambiare l'ordine dei brani, rinominare la playlist, modificarne l'immagine di copertina, archiviarla come ZIP ed esportarla in M3U, CSV o TXT.<br><br>
 
 [Leggi di più](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Quali servizi cloud, server multimediali e protocolli supporta Flacbox?" closed="true" %}}
-**Flacbox supporta praticamente ogni popolare servizio di archiviazione cloud, server multimediale self-hosted, protocollo di condivisione file e archivio oggetti compatibile con S3 — tutto da un'unica schermata Connetti all'archiviazione cloud.**<br><br>
+**Flacbox supporta praticamente ogni popolare servizio di archiviazione cloud, server multimediale self-hosted, protocollo di condivisione file e archivio oggetti compatibile con S3 — tutto da un'unica schermata Connettere un'archiviazione cloud.**<br><br>
 
 **Archiviazione cloud personale:** iCloud Drive · Google Drive · Dropbox · OneDrive (Personale e Business) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -118,47 +118,47 @@ Flacbox utilizza un **equalizzatore a 10 bande**, e l'EQ è disponibile anche du
 {{% ls-details title="Come abilito la modalità offline in Flacbox?" closed="true" %}}
 **Collega un servizio cloud, trova una cartella musicale, tocca 'Altre azioni → Abilitare la modalità offline' — la cartella e i nuovi file aggiunti ad essa vengono scaricati automaticamente in File Locali → Cartelle offline.**<br><br>
 
-- **Connetti un Servizio Cloud:** apri la scheda **Connessioni**. Seleziona **Connetti un servizio cloud** e segui le istruzioni.<br>
+- **Connetti un Servizio Cloud:** apri la scheda **Connessioni**. Seleziona **Connettere un'archiviazione cloud** e segui le istruzioni.<br>
 - **Naviga alla Cartella Musicale:** apri il servizio cloud collegato e trova la tua cartella musicale.<br>
 - **Abilita la Modalità Offline:** tocca il pulsante **"..."** accanto al nome della cartella e scegli **Abilitare la modalità offline**.<br>
 - **Scarica il Contenuto:** la cartella selezionata e tutto il suo contenuto verrà scaricato in **File Locali → Cartelle offline**.<br>
 - **Aggiornamenti Automatici:** l'app scansiona continuamente i cambiamenti. I nuovi file aggiunti alla cartella online vengono scaricati automaticamente.<br>
-- **Configura il Timeout di Scansione:** vai a **Impostazioni → Gestione File → Cartelle offline → Intervallo di Tempo** per impostare la frequenza di scansione.<br>
-- **Sincronizzazione Manuale:** per sincronizzare manualmente, vai a **Impostazioni → Gestione File → Cartelle offline → Cartelle offline sincronizzate**. Tocca **"..."** e seleziona **Sincronizzare**.<br><br>
+- **Configura il Timeout di Scansione:** vai a **Impostazioni → Gestione File → Intervallo di sincronizzazione delle cartelle offline** per impostare la frequenza di scansione.<br>
+- **Sincronizzazione Manuale:** per sincronizzare manualmente, vai a **Impostazioni → Gestione File → Cartelle offline → Cartelle offline sincronizzate**. Tocca **"..."** e seleziona **Iniziare sincronizzazione**.<br><br>
 
 [Leggi di più](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Come riproduco la musica scaricata localmente su iPhone?" closed="true" %}}
-**Apri File Locali, scorri fino a 'File su questo iPhone', tocca 'Apri File...' o 'Apri Cartella...', e seleziona i file audio o la cartella che vuoi riprodurre.**<br><br>
+**Apri File Locali, scorri fino a 'File su questo iPhone', tocca 'Aprire i file...' o 'Aprire una cartella...', e seleziona i file audio o la cartella che vuoi riprodurre.**<br><br>
 
 L'app scansiona il contenuto della cartella, aggiunge i file audio trovati alla coda del lettore e li riproduce direttamente dalla loro posizione originale senza copiare nulla nel pacchetto applicativo.<br><br>
 
 **Aggiungere una Cartella ai Preferiti per Accesso Rapido**<br>
-Apri la schermata **File Locali**, scorri fino ad **Accesso Rapido** e tocca **Preferiti** per accedere alla schermata **File Preferiti**. Tocca il pulsante altre azioni **"..."** nell'angolo in alto a destra e seleziona **Aggiungi Cartella**. Vai alla cartella desiderata e tocca **Apri** per confermare. La tua cartella verrà aggiunta a **File Preferiti**, dandoti accesso rapido alla tua musica senza ripetere i passaggi.<br><br>
+Apri la schermata **File Locali**, scorri fino ad **Accesso Rapido** e tocca **Preferiti** per accedere alla schermata **File Preferiti**. Tocca il pulsante altre azioni **"..."** nell'angolo in alto a destra e seleziona **Aggiungere cartella**. Vai alla cartella desiderata e tocca **Apri** per confermare. La tua cartella verrà aggiunta a **File Preferiti**, dandoti accesso rapido alla tua musica senza ripetere i passaggi.<br><br>
 
 **Importare File Locali nella Libreria Musicale**<br>
-Se preferisci organizzare i tuoi file locali all'interno della tua libreria musicale, apri la schermata **Libreria Musicale**, tocca il pulsante a tre punti nell'angolo in alto a destra e seleziona **+ Aggiungi Musica**. Scegli la voce di menu **File Locali**, scorri fino alla sezione **File su questo iPhone** e tocca **Apri File...**. Seleziona i file che vuoi aggiungere e tocca **Apri** per confermare. L'app scansiona i file selezionati e li aggiunge alla tua libreria musicale, organizzandoli per metadati come artista, album e genere.<br><br>
+Se preferisci organizzare i tuoi file locali all'interno della tua libreria musicale, apri la schermata **Libreria**, tocca il pulsante a tre punti nell'angolo in alto a destra e seleziona **+ Aggiungi Musica**. Scegli la voce di menu **File Locali**, scorri fino alla sezione **File su questo iPhone** e tocca **Aprire i file...**. Seleziona i file che vuoi aggiungere e tocca **Apri** per confermare. L'app scansiona i file selezionati e li aggiunge alla tua libreria musicale, organizzandoli per metadati come artista, album e genere.<br><br>
 
 **Aggiungere File Locali a una Playlist**<br>
-Per aggiungere file locali a una playlist, apri la schermata **Playlist** e tocca il pulsante altro nell'angolo in alto a destra. Seleziona **+ Nuova Playlist**, inserisci un nome per la tua nuova playlist, e nella schermata successiva seleziona l'opzione **File Locali**. Scorri fino alla sezione **File su questo iPhone** e tocca **Apri File...**. Seleziona i file audio che vuoi aggiungere e tocca **Apri** per confermare. I file verranno aggiunti alla tua playlist, dove puoi cambiare l'ordine dei brani ed eseguire altre azioni usando il pulsante altro.<br><br>
+Per aggiungere file locali a una playlist, apri la schermata **Playlist** e tocca il pulsante altro nell'angolo in alto a destra. Seleziona **+ Nuova Playlist**, inserisci un nome per la tua nuova playlist, e nella schermata successiva seleziona l'opzione **File Locali**. Scorri fino alla sezione **File su questo iPhone** e tocca **Aprire i file...**. Seleziona i file audio che vuoi aggiungere e tocca **Apri** per confermare. I file verranno aggiunti alla tua playlist, dove puoi cambiare l'ordine dei brani ed eseguire altre azioni usando il pulsante altro.<br><br>
 
 [Leggi di più](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Come riprendo una playlist da dove mi ero fermato?" closed="true" %}}
-**Abilita Salva Stato Lettore Audio in Impostazioni → Lettore Audio → Generale, poi tocca Continua Riproduzione nella parte superiore di qualsiasi playlist, album, artista o cartella per riprendere dall'esatta ultima posizione.**<br><br>
+**Abilita Salvare la coda di riproduzione in Impostazioni → Lettore Audio → Generale, poi tocca Continua Riproduzione nella parte superiore di qualsiasi playlist, album, artista o cartella per riprendere dall'esatta ultima posizione.**<br><br>
 
-Quando passi a un'altra playlist e torni, vedrai quattro azioni nella barra degli strumenti superiore sotto l'artwork dell'album: **Cerca, Continua Riproduzione, Riproduci Tutto** e **Riproduzione Casuale**. Tocca **Continua Riproduzione** per riprendere la playlist dall'ultimo stato salvato e dalla posizione multimediale. Puoi anche abilitare **Salva Posizione di Riproduzione** per ricordare la posizione all'interno di ogni singola traccia — utile per audiolibri e mix lunghi.
+Quando passi a un'altra playlist e torni, vedrai quattro azioni nella barra degli strumenti superiore sotto l'artwork dell'album: **Cercare, Continuare la riproduzione, Riprodurre tutto** e **Riprodurre tutto in ordine casuale**. Tocca **Continuare la riproduzione** per riprendere la playlist dall'ultimo stato salvato e dalla posizione multimediale. Puoi anche abilitare **Salvare la posizione di riproduzione** per ricordare la posizione all'interno di ogni singola traccia — utile per audiolibri e mix lunghi.
 {{% /ls-details %}}
 
 {{% ls-details title="Come visualizzo i testi delle canzoni in Flacbox?" closed="true" %}}
-**Apri il lettore audio a schermo intero, tocca '...' → Visualizza Commenti, poi scorri per passare tra le modalità Commenti, Testi Incorporati e File LRC.**<br><br>
+**Apri il lettore audio a schermo intero, tocca '...' → Testi, poi scorri per passare tra le modalità Commenti, Testi Incorporati e File LRC.**<br><br>
 
 1. Inizia a riprodurre una traccia.<br>
 2. Apri il lettore audio a schermo intero.<br>
 3. Tocca il pulsante **Altre azioni** nell'angolo in alto a destra.<br>
-4. Scegli **Visualizza Commenti**.<br>
+4. Scegli **Testi**.<br>
 5. Scorri a destra per passare tra le modalità **Commenti**, **Testi Incorporati** e **File LRC**.<br><br>
 
 **Modalità:**<br>
@@ -172,7 +172,7 @@ Quando passi a un'altra playlist e torni, vedrai quattro azioni nella barra degl
 {{% ls-details title="Come trasferisco musica su Flacbox dal mio computer?" closed="true" %}}
 **Puoi trasferire musica su Flacbox tramite SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive o tramite Condivisione File iTunes / Finder — qualsiasi metodo che esponga i file al tuo dispositivo funziona.**<br><br>
 
-Per collegare un computer usando il protocollo **SMB**, tocca **Connetti un servizio cloud → SMB**. Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato `smb://indirizzo-ip-computer/nome-cartella-condivisa`, inserisci il tuo login e la password, poi tocca **Fatto**. Se la connessione ha successo, la condivisione apparirà nella sezione **Servizi Cloud** della schermata Connessioni.<br><br>
+Per collegare un computer usando il protocollo **SMB**, tocca **Connettere un'archiviazione cloud → SMB**. Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato `smb://indirizzo-ip-computer/nome-cartella-condivisa`, inserisci il tuo login e la password, poi tocca **Fatto**. Se la connessione ha successo, la condivisione apparirà nella sezione **Archiviazione cloud** della schermata Connessioni.<br><br>
 
 [Tutorial completo: trasferisci i tuoi file dal computer a iPhone usando il protocollo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -180,7 +180,7 @@ Per **WebDAV**, tutti i passaggi sono gli stessi tranne per il campo URL — usa
 
 [Tutorial completo: come collegare l'archiviazione NAS usando WebDAV e ascoltare musica su iPhone o Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-**Wi-Fi Drive** è una tecnologia popolare che ti permette di trasferire file dal tuo computer a un dispositivo iOS in modalità wireless usando qualsiasi browser web desktop. Per usare questa funzione, il tuo dispositivo e il computer devono essere sulla stessa rete Wi-Fi. Apri **Connessioni → Computer → Connetti usando Wi-Fi** e abilita il server. Poi apri un browser desktop e inserisci l'URL mostrato dall'app. Puoi trascinare e rilasciare file dal tuo computer sulla pagina web aperta e appariranno sul tuo dispositivo quasi immediatamente.<br><br>
+**Wi-Fi Drive** è una tecnologia popolare che ti permette di trasferire file dal tuo computer a un dispositivo iOS in modalità wireless usando qualsiasi browser web desktop. Per usare questa funzione, il tuo dispositivo e il computer devono essere sulla stessa rete Wi-Fi. Apri **Connessioni → Computer → Connettere utilizzando Wi-Fi** e abilita il server. Poi apri un browser desktop e inserisci l'URL mostrato dall'app. Puoi trascinare e rilasciare file dal tuo computer sulla pagina web aperta e appariranno sul tuo dispositivo quasi immediatamente.<br><br>
 
 [Tutorial più dettagliato: come trasferire file in modalità wireless da un computer a iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -202,7 +202,7 @@ Prima di poter scaricare musica e ascoltare offline, devi collegare almeno un ac
 - Naviga all'interno della cartella contenente la musica che vuoi scaricare.<br>
 - Tocca il pulsante **"..."** nell'angolo in alto a destra e scegli **Selezionare**.<br>
 - Seleziona i file che vuoi scaricare e tocca il pulsante **Scaricare** nella parte inferiore dello schermo.<br>
-- Traccia il progresso in **File Locali → Coda di Trasferimento**.<br><br>
+- Traccia il progresso in **File Locali → Trasferimenti di file**.<br><br>
 
 **Per abilitare la modalità offline per un artista, album, playlist o genere:**<br>
 - Apri la schermata **Artista / Album / Playlist / Genere**.<br>
@@ -228,9 +228,9 @@ Ecco l'elenco completo delle estensioni di file supportate:<br><br>
 - Per **file cloud**, connetti servizi come iCloud Drive, Google Drive, Dropbox e altri all'interno dell'app Flacbox per accedere ai tuoi audiolibri da remoto.<br><br>
 
 **Funzionalità di Riproduzione**<br>
-- Naviga ai tuoi audiolibri tramite **Libreria Musicale** o **File Locali**.<br>
+- Naviga ai tuoi audiolibri tramite **Libreria** o **File Locali**.<br>
 - Flacbox supporta **riproduzione, pausa, salto** e **velocità di riproduzione regolabile**.<br>
-- Abilita i pulsanti **Salta Tempo** nelle impostazioni per una navigazione rapida di 15, 30, 60 o qualsiasi altro intervallo.<br>
+- Abilita i pulsanti **Saltare in avanti nel tempo** e **Saltare indietro nel tempo** nelle impostazioni per una navigazione rapida di 15, 30, 60 o qualsiasi altro intervallo.<br>
 - Crea **Segnalibri Audio** per salvare il tuo posto — perfetto per capitoli o passaggi preferiti.<br>
 - Usa **Continua Riproduzione** per riprendere da dove ti sei fermato, anche dopo aver chiuso l'app.<br><br>
 
@@ -247,13 +247,13 @@ Flacbox fornisce una soluzione completa per gli amanti degli audiolibri su iPhon
 **Sì — Flacbox supporta le connessioni NAS usando i protocolli SMB, WebDAV, FTP / FTPS, SFTP, NFS e DLNA / UPnP, il che significa che funziona con Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule,** e qualsiasi altro NAS che espone uno di questi protocolli standard.<br><br>
 
 **Per collegare un NAS usando il protocollo SMB:**<br>
-- Tocca **Connetti un servizio cloud → SMB**.<br>
+- Tocca **Connettere un'archiviazione cloud → SMB**.<br>
 - Inserisci l'indirizzo IP del server NAS e il nome della cartella condivisa nel formato `smb://il-tuo-ip/cartella-condivisa`.<br>
-- Scegli la versione del protocollo: **Auto**, **SMB1** o **SMB2**.<br>
+- Scegli la versione del protocollo: **Automatico**, **SMB1** o **SMB2**.<br>
 - Inserisci il tuo login e la password (se richiesto).<br>
 - Tocca **Fatto**.<br><br>
 
-Se la connessione ha successo, vedrai il tuo NAS nella sezione **Servizi Cloud**.<br>
+Se la connessione ha successo, vedrai il tuo NAS nella sezione **Archiviazione cloud**.<br>
 [Leggi il tutorial completo](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Per connettersi tramite il protocollo WebDAV:**<br>
@@ -277,10 +277,10 @@ Se la connessione ha successo, vedrai il tuo NAS nella sezione **Servizi Cloud**
 {{% ls-details title="Flacbox supporta Plex, Jellyfin, Emby, Subsonic e Navidrome?" closed="true" %}}
 **Sì — Flacbox si connette nativamente a Plex Media Server, Jellyfin, Emby, Subsonic e Navidrome**, in modo da poter fare lo streaming della tua libreria musicale self-hosted senza mai esporre la condivisione di file sottostante.<br><br>
 
-- **Plex Media Server** — tocca **Connetti all'archiviazione cloud → Plex**, accedi con il tuo account Plex e scegli un server. I server Plex sulla stessa rete locale vengono anche rilevati automaticamente in **Dispositivi disponibili**.<br>
-- **Jellyfin** (open-source) — tocca **Connetti all'archiviazione cloud → Jellyfin**, inserisci l'URL del tuo server (qualcosa come `http://server-ip:8096`) e le credenziali.<br>
-- **Emby** — tocca **Connetti all'archiviazione cloud → Emby**, poi inserisci l'URL del server e il login.<br>
-- **Subsonic e server compatibili con Subsonic** — tocca **Connetti all'archiviazione cloud → Subsonic**, inserisci l'URL del server e le credenziali. Funziona con il server **Subsonic** originale così come **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** e **Ampache** — qualsiasi cosa che parli l'API Subsonic.<br><br>
+- **Plex Media Server** — tocca **Connettere un'archiviazione cloud → Plex**, accedi con il tuo account Plex e scegli un server. I server Plex sulla stessa rete locale vengono anche rilevati automaticamente in **Dispositivi disponibili**.<br>
+- **Jellyfin** (open-source) — tocca **Connettere un'archiviazione cloud → Jellyfin**, inserisci l'URL del tuo server (qualcosa come `http://server-ip:8096`) e le credenziali.<br>
+- **Emby** — tocca **Connettere un'archiviazione cloud → Emby**, poi inserisci l'URL del server e il login.<br>
+- **Subsonic e server compatibili con Subsonic** — tocca **Connettere un'archiviazione cloud → Subsonic**, inserisci l'URL del server e le credenziali. Funziona con il server **Subsonic** originale così come **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** e **Ampache** — qualsiasi cosa che parli l'API Subsonic.<br><br>
 
 Una volta collegato, il server appare accanto ai tuoi account cloud nella schermata Connessioni. Puoi sfogliare per Artisti, Album, Generi, Playlist e il layout delle cartelle del server stesso, scaricare tracce per la riproduzione offline, accodarle nel lettore audio e persino incorporarle nella libreria musicale di Flacbox in modo che appaiano nelle tue viste globali Artisti / Album / Generi / Compositori.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Una volta collegato, il server appare accanto ai tuoi account cloud nella scherm
 {{% ls-details title="Flacbox supporta FTP, FTPS, SFTP e NFS?" closed="true" %}}
 **Sì — Flacbox supporta i classici protocolli di trasferimento file Unix: FTP, FTPS, SFTP (SSH File Transfer Protocol) e NFS.**<br><br>
 
-- **FTP / FTPS** — tocca **Connetti all'archiviazione cloud → FTP**, inserisci l'URL host nella forma `ftp://nome-server` (o `ftps://nome-server` per una connessione crittografata), fornisci il tuo login e la password, poi tocca **Fatto**.<br>
-- **SFTP** — tocca **Connetti all'archiviazione cloud → SFTP**, inserisci l'indirizzo del server e autenticati con una password o una coppia di chiavi SSH. SFTP funziona con dispositivi NAS, host Linux e qualsiasi server che esegue `sshd`.<br>
-- **NFS (Network File System)** — tocca **Connetti all'archiviazione cloud → NFS** e inserisci l'indirizzo del server e il percorso esportato. Utile per host Linux, server BSD e dispositivi NAS che preferiscono NFS a SMB.<br><br>
+- **FTP / FTPS** — tocca **Connettere un'archiviazione cloud → FTP**, inserisci l'URL host nella forma `ftp://nome-server` (o `ftps://nome-server` per una connessione crittografata), fornisci il tuo login e la password, poi tocca **Fatto**.<br>
+- **SFTP** — tocca **Connettere un'archiviazione cloud → SFTP**, inserisci l'indirizzo del server e autenticati con una password o una coppia di chiavi SSH. SFTP funziona con dispositivi NAS, host Linux e qualsiasi server che esegue `sshd`.<br>
+- **NFS (Network File System)** — tocca **Connettere un'archiviazione cloud → NFS** e inserisci l'indirizzo del server e il percorso esportato. Utile per host Linux, server BSD e dispositivi NAS che preferiscono NFS a SMB.<br><br>
 
 Questo si aggiunge a **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** e **DLNA / UPnP**, che Flacbox supporta anche nativamente.
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ Questo si aggiunge a **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** e **DLNA 
 {{% ls-details title="Flacbox supporta l'archiviazione oggetti compatibile con S3 (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Sì — Flacbox include un connettore compatibile con S3 che funziona con AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro servizio che espone un endpoint S3-API.**<br><br>
 
-Tocca **Connetti all'archiviazione cloud → Archiviazione S3**, poi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Una volta collegato, il bucket appare accanto agli altri tuoi servizi cloud — puoi sfogliare, fare streaming, scaricare, sincronizzare e aggiungere tracce alla tua libreria musicale nello stesso identico modo.
+Tocca **Connettere un'archiviazione cloud → Archiviazione S3**, poi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Una volta collegato, il bucket appare accanto agli altri tuoi servizi cloud — puoi sfogliare, fare streaming, scaricare, sincronizzare e aggiungere tracce alla tua libreria musicale nello stesso identico modo.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox supporta Apple CarPlay?" closed="true" %}}
@@ -306,7 +306,7 @@ Tocca **Connetti all'archiviazione cloud → Archiviazione S3**, poi inserisci l
 
 Puoi fare streaming dall'archiviazione cloud, riprodurre tracce offline, controllare shuffle, ripetizione, gestione della coda e persino l'**equalizzatore audio** senza prendere in mano il telefono. Per usare CarPlay, assicurati che Siri sia abilitato sul tuo iPhone, poi connettilo al tuo veicolo tramite **USB o CarPlay wireless**.<br><br>
 
-Perfeziona l'esperienza CarPlay in **Impostazioni → CarPlay** — opzioni di ordinamento, limite di caricamento dei contenuti (paginazione), colore del gradiente delle icone di menu, se le immagini vengono mostrate per un caricamento più veloce su librerie grandi, e **Pausa Riproduzione Quando Connesso** per evitare audio improvvisamente forte.<br><br>
+Perfeziona l'esperienza CarPlay in **Impostazioni → CarPlay** — opzioni di ordinamento, elementi per pagina (paginazione), combinazione di colori e se le immagini vengono mostrate per un caricamento più veloce su librerie grandi.<br><br>
 
 [Leggi la guida completa](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -316,7 +316,7 @@ Perfeziona l'esperienza CarPlay in **Impostazioni → CarPlay** — opzioni di o
 
 **Trasferimento wireless usando un browser desktop**<br>
 1. Avvia l'app: apri Flacbox.<br>
-2. Connetti tramite Wi-Fi: vai a **Connessioni → Computer → Connetti usando Wi-Fi**.<br>
+2. Connetti tramite Wi-Fi: vai a **Connessioni → Computer → Connettere utilizzando Wi-Fi**.<br>
 3. (Facoltativo) Aggiungi sicurezza: inserisci un nome utente e una password se necessario.<br>
 4. Avvia Wi-Fi Drive: tocca **Avvia Wi-Fi Drive** e copia l'URL fornito.<br>
 5. Apri un browser (Safari, Chrome, Opera, Firefox, ecc.) e inserisci l'URL.<br>
@@ -341,23 +341,23 @@ Nota: assicurati che JavaScript sia abilitato e che tu stia usando la versione p
 {{% ls-details title="Flacbox riproduce FLAC su iPhone?" closed="true" %}}
 **Sì — Flacbox riproduce audio lossless FLAC nativamente su iPhone, iPad e Mac**, inclusi file ad altissima risoluzione, con pieno supporto per artwork incorporati, testi e metadati.<br><br>
 
-I file FLAC vengono trasmessi in streaming direttamente dall'archiviazione cloud collegata o riprodotti localmente senza conversione o transcodifica. Per i migliori risultati con file ad altissima risoluzione, lascia il **Codec Audio** impostato su **Codec di Sistema + FFmpeg** o scegli **FFmpeg** in **Impostazioni → Lettore Audio → Generale** in modo da poter anche ottimizzare il sample rate e la correzione dell'intonazione.
+I file FLAC vengono trasmessi in streaming direttamente dall'archiviazione cloud collegata o riprodotti localmente senza conversione o transcodifica. Per i migliori risultati con file ad altissima risoluzione, lascia il **Motore di riproduzione** impostato su **Standard** o scegli **Universale** (FFmpeg) in **Impostazioni → Lettore Audio → Generale** in modo da poter anche ottimizzare il sample rate e la correzione dell'intonazione.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox riproduce file DSD, DSF e DFF?" closed="true" %}}
 **Sì — Flacbox riproduce i formati della famiglia DSD (DSF, DFF) tramite il suo motore FFmpeg incluso.** La maggior parte dei DAC consumer non accetta DSD nativo tramite Lightning / USB-C, quindi il DSD viene decodificato in PCM in tempo reale prima dell'output.<br><br>
 
-Per i migliori risultati con DSD, passa il **Codec Audio** a **FFmpeg** in **Impostazioni → Lettore Audio → Generale** e scegli un **Sample Rate di Output Audio** di **88,2 kHz** o **96 kHz** che corrisponda al tuo DAC. Abbina Flacbox con un DAC USB o Lightning per una decodifica completamente trasparente.
+Per i migliori risultati con DSD, passa il **Motore di riproduzione** a **Universale** in **Impostazioni → Lettore Audio → Generale** e scegli una **Frequenza di campionamento dell'uscita audio** di **88,2 kHz** o **96 kHz** che corrisponda al tuo DAC. Abbina Flacbox con un DAC USB o Lightning per una decodifica completamente trasparente.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox supporta l'audio Hi-Res (24-bit / 96 kHz)?" closed="true" %}}
-**Sì — Flacbox supporta la riproduzione audio Hi-Res tramite il motore FFmpeg, con sample rate di output configurabili di 44,1, 48, 64, 88,2 e 96 kHz.**<br><br>
+**Sì — Flacbox supporta la riproduzione audio Hi-Res tramite il motore FFmpeg, con sample rate di output configurabili da 8 kHz a 384 kHz (inclusi 44,1, 48, 88,2, 96, 176,4, 192, 352,8 e 384 kHz).**<br><br>
 
-In **Impostazioni → Lettore Audio → Generale**, passa **Codec Audio** a **FFmpeg**, poi scegli il tuo **Sample Rate di Output Audio** preferito e il numero di canali. Abbina questo con un **DAC esterno compatibile o un'interfaccia audio USB / Lightning** per ottenere un output bit-perfect da iPhone, iPad o Mac.
+In **Impostazioni → Lettore Audio → Generale**, passa **Motore di riproduzione** a **Universale**, poi scegli la tua **Frequenza di campionamento dell'uscita audio** preferita e il numero di canali. Abbina questo con un **DAC esterno compatibile o un'interfaccia audio USB / Lightning** per ottenere un output bit-perfect da iPhone, iPad o Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Come uso un USB DAC esterno con Flacbox?" closed="true" %}}
-**Collega il tuo USB DAC a iPhone, iPad o Mac (tramite Lightning-to-USB, USB-C o direttamente), poi in Impostazioni → Lettore Audio → Generale passa al codec FFmpeg e scegli il sample rate e il conteggio dei canali che il tuo DAC si aspetta.**<br><br>
+**Collega il tuo USB DAC a iPhone, iPad o Mac (tramite Lightning-to-USB, USB-C o direttamente), poi in Impostazioni → Lettore Audio → Generale imposta il motore di riproduzione su Universale e scegli il sample rate e il conteggio dei canali che il tuo DAC si aspetta.**<br><br>
 
 Molti DAC audiofili preferiscono l'output **88,2 kHz** o **96 kHz** con **Stereo**. Abbassa la **Durata Preferita del Buffer IO di Output Audio** a circa **5 ms (0,005 s)** per bassa latenza, poi aumentala leggermente se senti rumori. Flacbox funziona con la maggior parte dei DAC USB e Lightning conformi alla classe, inclusi quelli di AudioQuest, iFi, Chord, FiiO, Topping e altri.
 {{% /ls-details %}}
@@ -369,7 +369,7 @@ Non è richiesta alcuna conversione: metti i file su iCloud Drive, Dropbox, Goog
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox supporta l'output multicanale o surround 5.1?" closed="true" %}}
-**Sì — Flacbox ti consente di scegliere Mono, Stereo, Centro/Sinistra/Destra, Centro/Sinistra/Destra/Surround, ITU BS.775-1, 5.1 Surround e SDDS** in **Impostazioni → Lettore Audio → Generale → Numero di Canali di Output Audio** (richiede il codec FFmpeg).<br><br>
+**Sì — Flacbox ti consente di scegliere Mono, Stereo, Centro/Sinistra/Destra, Centro/Sinistra/Destra/Surround, ITU BS.775-1, 5.1 Surround e SDDS** in **Impostazioni → Lettore Audio → Generale → Numero di canali di uscita audio** (richiede il motore di riproduzione Universale).<br><br>
 
 Questo è utile con DAC multicanale esterni e ricevitori AV. La maggior parte degli utenti dovrebbe rimanere su **Stereo** a meno che non abbiano hardware multicanale specifico collegato, poiché gli altoparlanti integrati di iPhone e la maggior parte delle cuffie sono solo stereo.
 {{% /ls-details %}}
@@ -377,7 +377,7 @@ Questo è utile con DAC multicanale esterni e ricevitori AV. La maggior parte de
 {{% ls-details title="Flacbox supporta la correzione dell'intonazione?" closed="true" %}}
 **Sì — Flacbox offre la correzione dell'intonazione in un ampio intervallo da -1000 a +1000 cent**, configurabile in **Impostazioni → Lettore Audio → Correzione Intonazione**.<br><br>
 
-Usa la **Modalità Precisa** (tocca l'icona di configurazione nell'angolo in alto a destra) per regolazioni più fini. La correzione dell'intonazione è disponibile nel percorso del codec **FFmpeg**, quindi assicurati di aver selezionato **FFmpeg** in **Impostazioni → Lettore Audio → Generale → Codec Audio** per accedervi.
+Usa la **Modalità Precisa** (tocca l'icona di configurazione nell'angolo in alto a destra) per regolazioni più fini. La correzione dell'intonazione è disponibile con i motori di riproduzione **Universale** ed **Effetti sonori**, quindi assicurati di averne selezionato uno in **Impostazioni → Lettore Audio → Generale → Motore di riproduzione** per accedervi.
 {{% /ls-details %}}
 
 {{% ls-details title="Come importo una playlist M3U, M3U8 o CUE in Flacbox?" closed="true" %}}
@@ -389,7 +389,7 @@ L'app analizza il file della playlist, individua ogni traccia referenziata nel t
 {{% /ls-details %}}
 
 {{% ls-details title="Come esporto una playlist da Flacbox in M3U, CSV o TXT?" closed="true" %}}
-**Apri la playlist, tocca il menu '...', e scegli 'Esporta Lista Canzoni' — puoi salvare il risultato come M3U, M3U8, CSV o TXT.**<br><br>
+**Apri la playlist, tocca il menu '...', e scegli 'Esportare elenco' — puoi salvare il risultato come M3U, M3U8, CSV o TXT.**<br><br>
 
 La stessa azione è disponibile anche per album, artisti, generi, l'elenco Recenti e l'elenco Preferiti. Usa M3U per reimportare in altri lettori, CSV per i fogli di calcolo e TXT per una copia semplice e leggibile dall'uomo.<br><br>
 
@@ -399,35 +399,35 @@ La stessa azione è disponibile anche per album, artisti, generi, l'elenco Recen
 {{% ls-details title="Come trasmetto musica da Flacbox a Google Chromecast o AirPlay?" closed="true" %}}
 **Apri il lettore audio, tocca l'icona AirPlay o Chromecast e seleziona il tuo altoparlante, TV o ricevitore AV dall'elenco.**<br><br>
 
-Sia **AirPlay 2** che **Google Chromecast** sono supportati su iOS — i pulsanti possono essere aggiunti alla schermata principale del lettore tramite **Impostazioni → Lettore Audio → Personalizzazione → Azioni della Schermata Principale**. Alcuni formati hi-res potrebbero dover essere transcodificati per la riproduzione Chromecast. AirPlay 2 ti consente anche di riprodurre su più HomePod o Apple TV contemporaneamente.
+Sia **AirPlay 2** che **Google Chromecast** sono supportati su iOS — i pulsanti possono essere aggiunti alla schermata principale del lettore tramite **Impostazioni → Lettore Audio → Personalizzazione → Azioni sulla schermata principale**. Alcuni formati hi-res potrebbero dover essere transcodificati per la riproduzione Chromecast. AirPlay 2 ti consente anche di riprodurre su più HomePod o Apple TV contemporaneamente.
 {{% /ls-details %}}
 
 {{% ls-details title="Come abilito i widget Flacbox sulla schermata Home o sulla schermata di blocco del mio iPhone?" closed="true" %}}
 **Abilita gli aggiornamenti dei widget in Impostazioni → Widget, poi tieni premuta la schermata Home o la schermata di blocco, tocca '+', cerca 'Flacbox' e scegli una dimensione del widget.**<br><br>
 
-Il widget mostra la traccia attualmente in riproduzione con artwork e informazioni di base. Poiché gli aggiornamenti dei widget usano una piccola quantità di energia, l'interruttore **Abilita Widget** è disattivato per impostazione predefinita — attivalo solo se usi attivamente i widget. I widget funzionano sulla schermata Home e sulla schermata di blocco di iPhone e iPad, e anche nel Centro Notifiche di macOS.
+Il widget mostra la traccia attualmente in riproduzione con artwork e informazioni di base. Poiché gli aggiornamenti dei widget usano una piccola quantità di energia, l'interruttore **Abilitare i widget** è disattivato per impostazione predefinita — attivalo solo se usi attivamente i widget. I widget funzionano sulla schermata Home e sulla schermata di blocco di iPhone e iPad, e anche nel Centro Notifiche di macOS.
 {{% /ls-details %}}
 
 {{% ls-details title="Come modifico i tag MP3 da Flacbox?" closed="true" %}}
 **Tocca '...' su qualsiasi traccia e scegli Modificare i tag audio per aprire l'editor di tag integrato — puoi cambiare titolo, artista, album, anno, genere, testi, copertina dell'album e altro.**<br><br>
 
-Per i file online, Flacbox scarica temporaneamente la traccia, ti consente di modificarla, poi la ricarica nel servizio cloud. Puoi configurare questo comportamento in **Impostazioni → Editor Tag Audio** — inclusa la scalatura della copertina dell'album, se le modifiche vengono riscritte automaticamente nei file cloud, e quali pulsanti appaiono nella schermata principale dell'editor. Per una modifica in batch più approfondita su molti file contemporaneamente, installa la nostra app companion **Evertag**. [Scopri di più su Evertag](/products/evertag/).
+Per i file online, Flacbox scarica temporaneamente la traccia, ti consente di modificarla, poi la ricarica nel servizio cloud. Puoi configurare questo comportamento in **Impostazioni → Editor dei tag audio** — inclusa la scalatura della copertina dell'album, se le modifiche vengono riscritte automaticamente nei file cloud, e quali pulsanti appaiono nella schermata principale dell'editor. Per una modifica in batch più approfondita su molti file contemporaneamente, installa la nostra app companion **Evertag**. [Scopri di più su Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Come risolvo le copertine degli album mancanti in Flacbox?" closed="true" %}}
-**Apri Impostazioni → Libreria → Copertine Album, abilita 'Carica Copertine Album per File Online' e 'Cerca nella Cartella', poi aumenta la Qualità della Copertina se necessario — l'app recupererà l'artwork incorporato dai tuoi file cloud e utilizzerà immagini JPEG / PNG archiviate accanto ai tuoi file audio quando non esiste una copertina incorporata.**<br><br>
+**Apri Impostazioni → Libreria → Copertine Album, abilita 'Carica Copertine Album per File Online' e 'Cerca nella Cartella', poi aumenta la Qualità se necessario — l'app recupererà l'artwork incorporato dai tuoi file cloud e utilizzerà immagini JPEG / PNG archiviate accanto ai tuoi file audio quando non esiste una copertina incorporata.**<br><br>
 
-Puoi anche toccare **Elimina Tutto** per cancellare la cache delle copertine e forzare un aggiornamento. Per sostituire manualmente una copertina specifica, tocca **"..." → Modifica Immagine** sull'album, playlist o traccia e scegli una nuova immagine dalla tua libreria foto, dall'app File o da uno dei tuoi servizi cloud collegati. Per un controllo più approfondito sull'artwork archiviato all'interno del file audio stesso, usa **Modificare i tag audio** o la nostra app companion **Evertag**.
+Puoi anche toccare **Eliminare tutto** per cancellare la cache delle copertine e forzare un aggiornamento. Per sostituire manualmente una copertina specifica, tocca **"..." → Modificare immagine** sull'album, playlist o traccia e scegli una nuova immagine dalla tua libreria foto, dall'app File o da uno dei tuoi servizi cloud collegati. Per un controllo più approfondito sull'artwork archiviato all'interno del file audio stesso, usa **Modificare i tag audio** o la nostra app companion **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Come elimino un brano da Flacbox senza eliminarlo dall'archiviazione cloud?" closed="true" %}}
-**Su qualsiasi traccia, tocca '...' → Elimina dalla Libreria Musicale — questo rimuove il brano dal database della tua libreria ma lascia il file intatto nell'archiviazione cloud e nei File Locali.**<br><br>
+**Su qualsiasi traccia, tocca '...' → Eliminare dalla libreria — questo rimuove il brano dal database della tua libreria ma lascia il file intatto nell'archiviazione cloud e nei File Locali.**<br><br>
 
-Per rimuovere anche il file dal cloud o dal dispositivo locale, scegli invece **Elimina dal Servizio Cloud** o **Elimina dai File Locali**. Queste azioni distruttive non possono essere annullate, quindi fai attenzione quando hai più file selezionati.
+Per rimuovere anche il file dal cloud o dal dispositivo locale, scegli invece **Eliminare dallo spazio di archiviazione cloud** o **Eliminare dai file locali**. Queste azioni distruttive non possono essere annullate, quindi fai attenzione quando hai più file selezionati.
 {{% /ls-details %}}
 
 {{% ls-details title="Come eseguo il backup e ripristino la mia libreria musicale Flacbox?" closed="true" %}}
-**Apri Impostazioni → Backup e Ripristino, seleziona cosa includere (Database, Copertine Album, Impostazioni), tocca 'Esegui Backup Dati Applicazione' e salva il file di backup — aprilo su un altro dispositivo per ripristinare.**<br><br>
+**Apri Impostazioni → Backup e ripristino, seleziona cosa includere (Database, Copertine Album, Impostazioni), tocca 'Esegui Backup Dati Applicazione' e salva il file di backup — aprilo su un altro dispositivo per ripristinare.**<br><br>
 
 Il backup contiene le voci della libreria musicale, playlist, valutazioni, preferiti, impostazioni e cache delle copertine degli album. Non include file audio scaricati offline, per mantenere gestibile la dimensione del file. Sposta il file di backup sul nuovo dispositivo tramite iCloud Drive, AirDrop o qualsiasi servizio cloud collegato, poi aprilo in Flacbox per applicarlo.<br><br>
 
@@ -447,15 +447,15 @@ Gli acquisti in-app a vita non sono abbonamenti e non devono essere annullati. P
 {{% /ls-details %}}
 
 {{% ls-details title="Come proteggo Flacbox con un codice di accesso?" closed="true" %}}
-**Apri Impostazioni → Codice di Accesso, tocca Abilita e scegli un codice a 4 cifre — ti verrà chiesto di inserirlo ogni volta che l'app si avvia.**<br><br>
+**Apri Impostazioni → Codice di accesso, tocca Attivare il codice di accesso e scegli un codice a 4 cifre — ti verrà chiesto di inserirlo ogni volta che l'app si avvia.**<br><br>
 
 Flacbox usa un codice di accesso numerico fisso a 4 cifre. Il codice di accesso impedisce a chiunque abbia accesso al tuo dispositivo di aprire Flacbox e sfogliare i tuoi account cloud collegati, file scaricati e libreria. Combinalo con iOS Face ID / Touch ID sul dispositivo per una protezione extra.
 {{% /ls-details %}}
 
 {{% ls-details title="Come abilito la modalità scura in Flacbox?" closed="true" %}}
-**Apri Impostazioni → Personalizzazione → Schema Colori, poi scegli Scuro, Chiaro o Predefinito (che segue l'aspetto del tuo sistema).**<br><br>
+**Apri Impostazioni → Personalizzazione → Schema Colori, poi scegli Scuro, Chiaro o Automatico (che segue l'aspetto del tuo sistema).**<br><br>
 
-Puoi anche scegliere icone alternative dell'app in **Impostazioni → Personalizzazione → Icona Applicazione** (Premium), e scegliere una copertina dell'album sfocata come sfondo dell'app in **Stile Sfondo**.
+Puoi anche scegliere una copertina dell'album sfocata come sfondo dell'app in **Impostazioni → Personalizzazione → Stile di sfondo**.
 {{% /ls-details %}}
 
 {{% ls-details title="Come cambio la velocità di riproduzione in Flacbox?" closed="true" %}}
@@ -467,7 +467,7 @@ Puoi anche cambiare la velocità predefinita in **Impostazioni → Lettore Audio
 {{% ls-details title="Come imposto un timer di sospensione in Flacbox?" closed="true" %}}
 **Apri Impostazioni → Lettore Audio → Timer di Sospensione, attivalo e scegli per quanto tempo vuoi che la musica venga riprodotta prima di fermarsi.**<br><br>
 
-Puoi anche abilitare il pulsante **Timer di Sospensione** direttamente sulla schermata del lettore audio aggiungendolo tramite **Impostazioni → Lettore Audio → Personalizzazione → Azioni della Schermata Principale**. Tocca l'icona di configurazione nell'angolo in alto a destra della schermata del Timer di Sospensione per abilitare regolazioni precise minuto per minuto.
+Puoi anche abilitare il pulsante **Timer di Sospensione** direttamente sulla schermata del lettore audio aggiungendolo tramite **Impostazioni → Lettore Audio → Personalizzazione → Azioni sulla schermata principale**. Tocca l'icona di configurazione nell'angolo in alto a destra della schermata del Timer di Sospensione per abilitare regolazioni precise minuto per minuto.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso usare Flacbox senza una connessione internet?" closed="true" %}}
@@ -479,7 +479,7 @@ Il contenuto offline si trova in **File Locali** e continua a funzionare in moda
 {{% ls-details title="Flacbox fa lo scrobbling su Last.fm?" closed="true" %}}
 **Sì — Flacbox supporta lo scrobbling Last.fm, quindi ogni traccia che riproduci viene automaticamente registrata nel tuo profilo Last.fm.**<br><br>
 
-Collega il tuo account Last.fm dalla sezione **Connessioni → Altri Servizi**. Una volta collegato, tutte le statistiche di riproduzione vengono inviate a Last.fm in background. Puoi poi visitare il tuo profilo Last.fm per vedere le tendenze di ascolto, i migliori artisti settimanali e le raccomandazioni personalizzate.<br><br>
+Collega il tuo account Last.fm in **Impostazioni → Last.fm**. Una volta collegato, tutte le statistiche di riproduzione vengono inviate a Last.fm in background. Puoi poi visitare il tuo profilo Last.fm per vedere le tendenze di ascolto, i migliori artisti settimanali e le raccomandazioni personalizzate.<br><br>
 
 [Leggi la guida di configurazione completa](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ L'app supporta localizzazioni tra cui inglese, francese, tedesco, spagnolo, ital
 {{% /ls-details %}}
 
 {{% ls-details title="Come cerco un brano, un album o un artista in Flacbox?" closed="true" %}}
-**Tocca l'icona della lente di ingrandimento in qualsiasi elenco — Libreria Musicale, Playlist, Album, Artisti, Generi o all'interno di una cartella — e digita un nome per filtrare i risultati istantaneamente.**<br><br>
+**Tocca l'icona della lente di ingrandimento in qualsiasi elenco — Libreria, Playlist, Album, Artisti, Generi o all'interno di una cartella — e digita un nome per filtrare i risultati istantaneamente.**<br><br>
 
 La ricerca è locale e funziona completamente offline rispetto al database della tua libreria, quindi i risultati appaiono mentre digiti anche su reti lente. Puoi anche cercare all'interno di una specifica playlist, album o cartella per trovare una singola traccia tra centinaia. Tracce, album, artisti, generi, compositori e cartelle sono tutti ricercabili.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ La ricerca è locale e funziona completamente offline rispetto al database della
 {{% ls-details title="Flacbox funziona con cuffie Bluetooth, AirPods e DAC esterni?" closed="true" %}}
 **Sì — Flacbox riproduce tramite qualsiasi output audio che il tuo iPhone, iPad o Mac può usare: altoparlanti integrati, cuffie cablate, dispositivi Bluetooth (AirPods, Beats, Sony, Bose, ecc.) e DAC USB / Lightning.**<br><br>
 
-Per l'output Hi-Res su un DAC esterno, passa il codec audio a **FFmpeg** in **Impostazioni → Lettore Audio → Generale** e scegli il **Sample Rate di Output Audio** e il numero di canali appropriati. I controlli sullo stelo degli AirPods (riproduci / pausa, successivo / precedente) funzionano come previsto, e i controlli della schermata di blocco possono essere personalizzati in **Impostazioni → Lettore Audio → Personalizzazione → Controlli di Riproduzione sulla Schermata di Blocco**.
+Per l'output Hi-Res su un DAC esterno, passa il motore di riproduzione a **Universale** in **Impostazioni → Lettore Audio → Generale** e scegli la **Frequenza di campionamento dell'uscita audio** e il numero di canali appropriati. I controlli sullo stelo degli AirPods (riproduci / pausa, successivo / precedente) funzionano come previsto, e i controlli della schermata di blocco possono essere personalizzati in **Impostazioni → Lettore Audio → Personalizzazione → Controlli di Riproduzione sulla Schermata di Blocco**.
 {{% /ls-details %}}
 
 {{% ls-details title="Come uso un'unità flash USB o una scheda SD con Flacbox su iPhone o iPad?" closed="true" %}}
-**Inserisci il drive nel tuo iPhone o iPad tramite l'adattatore Lightning-to-USB o USB-C, poi in Flacbox apri File Locali → File su questo iPhone → Apri Cartella, naviga all'unità e scegli la cartella musicale.**<br><br>
+**Inserisci il drive nel tuo iPhone o iPad tramite l'adattatore Lightning-to-USB o USB-C, poi in Flacbox apri File Locali → File su questo iPhone → Aprire una cartella, naviga all'unità e scegli la cartella musicale.**<br><br>
 
 Flacbox riproduce i file direttamente dall'unità senza copiarli nell'archiviazione interna, il che è utile per librerie lossless molto grandi. Puoi anche importare tracce nella libreria musicale o aggiungerle alle playlist nello stesso modo. L'app supporta **lettori di schede certificati Apple** e **iXpand Flash Drives** — per iXpand, inseriscilo nella porta Lightning e il drive appare automaticamente nella schermata Connessioni. Vedi le istruzioni complete passo dopo passo in [Come collegare un'unità flash USB a iPhone e ascoltare musica](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Perché la mia musica cloud non si sincronizza in Flacbox?" closed="true" %}}
-**La maggior parte dei problemi di sincronizzazione è causata da un token di autenticazione scaduto, dall'app in background o dall'assenza di una connessione internet attiva — apri Connessioni, riautorizza il servizio, poi esegui manualmente la sincronizzazione da Impostazioni → Libreria → Sincronizzazione Online.**<br><br>
+**La maggior parte dei problemi di sincronizzazione è causata da un token di autenticazione scaduto, dall'app in background o dall'assenza di una connessione internet attiva — apri Connessioni, riautorizza il servizio, poi esegui manualmente la sincronizzazione da Impostazioni → Libreria → Scansione dell'archiviazione cloud.**<br><br>
 
-La sincronizzazione online viene eseguita solo quando l'app è in primo piano, quindi la sincronizzazione di una libreria di grandi dimensioni può richiedere del tempo. Per accelerarla, tieni Flacbox aperto, collega il dispositivo all'alimentazione e abilita **Impostazioni → Schermo → Sempre Attivo**. Per librerie molto grandi, esegui la sincronizzazione sulla versione desktop dell'app e trasferisci il risultato a iOS usando **Backup e Ripristino**.
+La sincronizzazione online viene eseguita solo quando l'app è in primo piano, quindi la sincronizzazione di una libreria di grandi dimensioni può richiedere del tempo. Per accelerarla, tieni Flacbox aperto, collega il dispositivo all'alimentazione e abilita **Impostazioni → Finestra → Impedire il blocco dello schermo**. Per librerie molto grandi, esegui la sincronizzazione sulla versione desktop dell'app e trasferisci il risultato a iOS usando **Backup e ripristino**.
 {{% /ls-details %}}
 
 {{% ls-details title="Come contatto il supporto di Flacbox?" closed="true" %}}

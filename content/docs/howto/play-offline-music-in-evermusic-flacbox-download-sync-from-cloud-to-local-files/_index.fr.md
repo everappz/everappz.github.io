@@ -66,7 +66,7 @@ Nos applications musicales offrent deux méthodes principales pour rendre la mus
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - L'application analysera toutes les pistes de la liste de lecture et les téléchargera dans le dossier Fichiers locaux - Dossiers hors ligne - Listes de lecture - [Nom de la liste de lecture].
+   - L'application analysera toutes les pistes de la liste de lecture et les téléchargera dans le dossier Fichiers locaux - Dossiers hors ligne - Playlists - [Nom de la liste de lecture].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -92,23 +92,23 @@ Nos applications musicales offrent deux méthodes principales pour rendre la mus
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Intégration de la bibliothèque musicale :**
-   - Tous les fichiers téléchargés sont ajoutés à la bibliothèque musicale. Gérez les paramètres de la bibliothèque musicale en appuyant sur le menu d'actions supplémentaires dans le coin supérieur droit de la section de la bibliothèque musicale et en sélectionnant **Paramètres**.
+   - Tous les fichiers téléchargés sont ajoutés à la bibliothèque musicale. Gérez les paramètres de la bibliothèque musicale en appuyant sur le menu d'actions supplémentaires dans le coin supérieur droit de la section **Bibliothèque** et en sélectionnant **Paramètres**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Utiliser le cache du lecteur audio
 
-La dernière option pour télécharger des fichiers cloud est d'utiliser le cache du lecteur audio. Voici comment cela fonctionne : activez le cache du lecteur audio dans les paramètres de l'application (Lecteur audio > Cache du lecteur audio).
+La dernière option pour télécharger des fichiers cloud est d'utiliser le cache du lecteur audio. Voici comment cela fonctionne : activez le cache du lecteur audio dans les paramètres de l'application (Lecteur audio > Mise en cache de la lecture).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Définissez la taille du cache pour que les anciens fichiers soient automatiquement supprimés et que les nouveaux fichiers soient téléchargés dans le dossier Fichiers locaux > Lecteur audio. Lorsque vous commencez à écouter de la musique depuis le cloud, l'application pré-téléchargera automatiquement la piste suivante dans la file d'attente, assurant des transitions fluides entre les pistes.
+- Définissez la taille du cache pour que les anciens fichiers soient automatiquement supprimés et que les nouveaux fichiers soient téléchargés dans le dossier Fichiers locaux > Mise en cache de la lecture. Lorsque vous commencez à écouter de la musique depuis le cloud, l'application pré-téléchargera automatiquement la piste suivante dans la file d'attente, assurant des transitions fluides entre les pistes.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Activer le cache du lecteur audio :**
-   - Accédez à **Paramètres** - Lecteur audio - Cache du lecteur audio pour activer le cache.
-   - Définissez la taille du cache pour que les anciens fichiers soient automatiquement supprimés et que les nouveaux fichiers soient téléchargés dans le dossier Fichiers locaux - Lecteur audio.
+   - Accédez à **Paramètres** - Lecteur audio - Mise en cache de la lecture pour activer le cache.
+   - Définissez la taille du cache pour que les anciens fichiers soient automatiquement supprimés et que les nouveaux fichiers soient téléchargés dans le dossier Fichiers locaux - Mise en cache de la lecture.
    - Lors de la lecture de musique depuis le cloud, l'application pré-téléchargera la piste suivante pour assurer des transitions fluides.
 
 2. **Vérifier l'emplacement du cache :**

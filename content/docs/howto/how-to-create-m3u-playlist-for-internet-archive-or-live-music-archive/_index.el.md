@@ -134,7 +134,7 @@ readingTime: 3
 
 ### 2. Εισαγάγετε τη λίστα αναπαραγωγής
 
-Πατήστε **Add Playlist** και στη συνέχεια επιλέξτε **Import Playlist**.
+Πατήστε το κουμπί **συν (+)** και στη συνέχεια επιλέξτε **Εισαγωγή λίστας αναπαραγωγής**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Πατήστε Import Playlist για να προσθέσετε το ληφθέν M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ readingTime: 3
 
 Μόλις συνδεθεί ο φάκελος, βρείτε και επιλέξτε το αρχείο `.m3u` σας.
 
-Πατήστε **Done** για να επιβεβαιώσετε την επιλογή.
+Πατήστε **Τέλος** για να επιβεβαιώσετε την επιλογή.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Επιλέξτε το αρχείο λίστας αναπαραγωγής M3U από τον φάκελο" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

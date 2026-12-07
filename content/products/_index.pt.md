@@ -4,19 +4,19 @@ title: 'Produtos'
 # toc: false
 seo:
   title: 'Produtos | Apps iOS e Mac para música e vídeo – Everappz'
-description: "Explore os apps Everappz para iPhone e Mac: reproduza FLAC, DSD, APE e ALAC, transmita do armazenamento em nuvem ou NAS, baixe músicas e vídeos, edite tags e personalize a reprodução com ferramentas de equalizador e playlists."
+description: "Explore as apps Everappz para iPhone e Mac: reproduza FLAC, DSD, APE e ALAC, transmita a partir de armazenamento na nuvem ou NAS, transfira músicas e vídeos, edite etiquetas e personalize a reprodução com ferramentas de equalizador e listas de reprodução."
 keywords: [
-  "reprodutor FLAC iPhone", "reprodutor de áudio DSD iOS", "reprodutor ALAC Mac", "reprodutor de música offline iPhone", 
-  "app de áudio hi-res iOS", "reprodutor de música lossless", "transmitir música do NAS", "reprodutor de música na nuvem", 
-  "reprodutor de vídeo para iPhone", "reprodutor MP4 MKV Mac", "equalizador de áudio iOS", "editor de tags de metadados iPhone", 
-  "reprodutor de arquivos multi-nuvem", "app de compartilhamento de arquivos iTunes", "app de música CarPlay", 
-  "suporte AirPlay e Chromecast", "organizador de música Mac", "gerenciador de playlists iOS"
+  "leitor FLAC iPhone", "leitor de áudio DSD iOS", "leitor ALAC Mac", "leitor de música offline iPhone", 
+  "app de áudio hi-res iOS", "leitor de música lossless", "transmitir música a partir do NAS", "leitor de música na nuvem", 
+  "leitor de vídeo para iPhone", "leitor MP4 MKV Mac", "equalizador de áudio iOS", "editor de etiquetas de metadados iPhone", 
+  "leitor de ficheiros multinuvem", "app de partilha de ficheiros iTunes", "app de música CarPlay", 
+  "suporte AirPlay e Chromecast", "organizador de música Mac", "gestor de listas de reprodução iOS"
 ]
 tags: [
-  "reprodutor de áudio", "reprodutor de vídeo", "suporte FLAC", "reprodução offline", "streaming na nuvem", 
-  "áudio hi-res", "áudio DSD", "apps iPhone", "apps Mac", "editor de tags de áudio", 
-  "organizador de biblioteca de mídia", "equalizador", "gerenciador de arquivos", "streaming NAS", 
-  "Chromecast", "AirPlay", "CarPlay", "criação de playlists"
+  "leitor de áudio", "leitor de vídeo", "suporte FLAC", "reprodução offline", "streaming na nuvem", 
+  "áudio hi-res", "áudio DSD", "apps iPhone", "apps Mac", "editor de etiquetas de áudio", 
+  "organizador de biblioteca multimédia", "equalizador", "gestor de ficheiros", "streaming NAS", 
+  "Chromecast", "AirPlay", "CarPlay", "criação de listas de reprodução"
 ]
 ---
 
@@ -26,8 +26,8 @@ tags: [
 
 <div class="hx:mb-6 hx:text-center">
 {{< ls-hero-paragraph >}}
-Descubra a gama completa de aplicativos Everappz projetados para aprimorar sua experiência de mídia.  
-Cada produto oferece recursos poderosos e integração perfeita com iOS e macOS.  
+Descubra a gama completa de aplicações Everappz concebidas para melhorar a sua experiência multimédia.  
+Cada produto oferece funcionalidades poderosas e integração perfeita com iOS e macOS.  
 {{< /ls-hero-paragraph >}}
 </div>
 

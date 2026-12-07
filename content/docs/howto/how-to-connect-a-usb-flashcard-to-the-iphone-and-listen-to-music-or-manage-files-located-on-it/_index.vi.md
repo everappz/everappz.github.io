@@ -22,7 +22,7 @@ hoặc kết nối USB flash card của bạn bằng [Apple Lightning to USB 3 C
 
 ![Đầu đọc thẻ Apple Lightning 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-Trong trường hợp này, hãy mở ứng dụng Evermusic, Flacbox hoặc Evertag và điều hướng đến tab "Tệp cục bộ". Cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở tệp..." để kích hoạt "Trình chọn tệp bên ngoài".
+Trong trường hợp này, hãy mở ứng dụng Evermusic, Flacbox hoặc Evertag và điều hướng đến tab "Tệp cục bộ". Cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở các tệp..." để kích hoạt "Trình chọn tệp bên ngoài".
 
 ![Evermusic: Phần tệp trên iPhone này](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
@@ -56,9 +56,9 @@ Hiện tại, ứng dụng hỗ trợ các ổ SanDisk Flash với giao thức i
 
 Khi bạn tìm thấy iXpand Flash Drive được hỗ trợ, ví dụ: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), hãy cắm vào cổng Lightning và mở ứng dụng. Bạn sẽ thấy thông báo "Thiết bị đã kết nối" và thông tin thiết bị.
 
-Chỉ cần mở màn hình "Kết nối" và cuộn đến phần "Phụ kiện kết nối".
+Chỉ cần mở màn hình "Kết nối" và cuộn đến phần "Phụ kiện đã kết nối".
 
-![Evermusic: Phụ kiện kết nối](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
+![Evermusic: Phụ kiện đã kết nối](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
 
 Nhấn vào biểu tượng phụ kiện đã kết nối để mở và xem danh sách tệp và thư mục trên thiết bị USB. Trong một số trường hợp, các ứng dụng khác có thể đang sử dụng ổ của bạn và đặt trạng thái bận. Trong trường hợp này, bạn sẽ thấy thông báo cảnh báo. Không có gì nghiêm trọng - chỉ cần đóng tất cả các ứng dụng khác đang sử dụng ổ flash của bạn hoặc rút ra và cắm lại.
 

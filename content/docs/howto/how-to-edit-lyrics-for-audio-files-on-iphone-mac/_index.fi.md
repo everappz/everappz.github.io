@@ -32,7 +32,7 @@ Pilvipalvelun yhdistäminen:
 
 - Siirry kohtaan **Yhteydet**
 
-- Napauta **Yhdistä pilvitallennukseen**
+- Napauta **Yhdistä pilvitallennus**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Yhdistä pilvitallennukseen" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Voit muokata suoraan laitteellesi tallennettujen tiedostojen äänitageja tuomat
 
 ### iOS
 
-- **Siirry osioon "Paikalliset tiedostot"**, vieritä sitten alas kohtaan **"Tiedostot tällä laitteella"**
+- **Siirry osioon "Paikalliset tiedostot"**, vieritä sitten alas kohtaan **"Tämän laitteen tiedostot"**
 
 - Napauta **"Yhdistä kansio"**.
 
@@ -68,7 +68,7 @@ Voit muokata suoraan laitteellesi tallennettujen tiedostojen äänitageja tuomat
 
 ### macOS
 
-- Vieritä alas kohtaan **Tiedostot tällä laitteella** sivupalkkivalikossa
+- Vieritä alas kohtaan **Tämän laitteen tiedostot** sivupalkkivalikossa
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Laitteen kansiot" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -100,13 +100,13 @@ Evertag tarjoaa kaksi muokkaustilaa:
 
 - **Erätila**  
   - Muokkaa useita tiedostoja kerralla ja sovella jaettuja metatietoja.  
-  - Aktivoidaksesi vieritä alas ja napauta **Muokkaa useita tiedostoja samanaikaisesti**.
+  - Aktivoidaksesi vieritä alas ja napauta **Muokkaa tiedostoja samanaikaisesti**.
 
 ## Yksittäistiedostotila
 
 Oletuksena sovellus avaa tagieditorin yksittäistiedostotilassa vain päämuokkausvaihtoehtojen ollessa käytössä. Tässä tilassa voit muokata yleisimpiä metatietokenttiä, kuten: Kappaleen nimi, Alaotsikko, Albumin esittäjä, Albumi, Esittäjä, Säveltäjä, Esiintyjä, Tyylilaji, Kommentti, Iskut minuutissa, Podcast, Kokoelma, Levyn numero, Kappaleen numero, Kappaleiden kokonaismäärä, Arvio, Vuosi.
 
-Päästäksesi kaikkiin käytettävissä oleviin tageihin vieritä näytön alareunaan ja napauta vaihtoehtoa **Näytä laajennetut tagit**. Tämä vaihtaa editorin laajennettuun tilaan, jossa voit muokata yli **120 metatietokenttää**, mukaan lukien **MusicBrainz-tagit**, **sanoitukset**, **sisältöluokitukset** ja paljon muuta.
+Päästäksesi kaikkiin käytettävissä oleviin tageihin vieritä näytön alareunaan ja napauta vaihtoehtoa **Näytä laajennetut tunnisteet**. Tämä vaihtaa editorin laajennettuun tilaan, jossa voit muokata yli **120 metatietokenttää**, mukaan lukien **MusicBrainz-tagit**, **sanoitukset**, **sisältöluokitukset** ja paljon muuta.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Alempi toimintopaneeli" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -118,7 +118,7 @@ Voit siirtyä erämuokkaukseen kahdella tavalla:
 
 1. **Tiedostonhallinnasta**  
    - Napauta **Lisää toimintoja** (•••) oikeassa yläkulmassa.  
-   - Napauta **Valitse**, valitse useita tiedostoja ja napauta sitten **Muokkaa äänitageja**.
+   - Napauta **Valitse**, valitse useita tiedostoja ja napauta sitten **Muokkaa äänitunnisteita**.
 
 2. **Tagieditorista**  
    - Avaa mikä tahansa tiedosto, vieritä alas ja napauta **Muokkaa tiedostoja samanaikaisesti** ladataksesi kaikki tiedostot samasta kansiosta.
@@ -129,16 +129,16 @@ Muokkauksen jälkeen napauta **Tallenna** soveltaaksesi muutokset.
 
 Näin lisäät tai päivität äänitiedostoihisi upotetut **synkronoimattomat sanoitukset** Evertag-sovelluksella.
 
-### Napauta "Synkronoimattomat sanoitukset" -tekstikenttää
+### Napauta "Sanoitukset"-tekstikenttää
 
-**Laajennetut tagit** -tilassa vieritä alas ja napauta **Synkronoimattomat sanoitukset** -tekstikenttää.
+**Laajennetut tagit** -tilassa vieritä alas ja napauta **Sanoitukset**-tekstikenttää.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Synkronoimattomat sanoitukset -tekstikenttä" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Sanoitukset-tekstikenttä" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Äänitiedostot, jotka tukevat **ID3-tageja** (kuten `.mp3` tai `.wav`), mahdollistavat sanoitusten lisäämisen useilla kielillä. Jos muokkaat ID3-tagattua tiedostoa, Evertag mahdollistaa täyden monikielituen.  
-> Muille formaateille (esim. FLAC, M4A) tuetaan vain yksittäistä sanoitusmerkintää. **Synkronoimattomat sanoitukset** -kentän napauttamisen jälkeen voit lisätä tai muokata sanoitusten sisältöä.
+> Muille formaateille (esim. FLAC, M4A) tuetaan vain yksittäistä sanoitusmerkintää. **Sanoitukset**-kentän napauttamisen jälkeen voit lisätä tai muokata sanoitusten sisältöä.
 
 ### Lisää uusi sivu (vain ID3-tagit)
 

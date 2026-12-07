@@ -2,7 +2,7 @@
 title: "Medieafspiller"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Lær at bruge Evervideo medieafspilleren på iPhone, iPad og Mac. Picture-in-Picture, hardware-accelereret H.264 / HEVC-dekodning, lyd- og videoequalizers, primære og sekundære undertekster, lyd- og videosporvalg, videoskalering og rotation, afspilningshastighed, sovende timer, AirPlay 2, Google Chromecast, RTSP-streams og den kompakte altid-synlige afspiller."
+description: "Lær at bruge Evervideo medieafspilleren på iPhone, iPad og Mac. Billede-i-billede, hardware-accelereret H.264 / HEVC-dekodning, lyd- og videoequalizers, indlejrede og eksterne undertekster, lyd- og videosporvalg, videoskalering og rotation, afspilningshastighed, sovende timer, AirPlay 2, Google Chromecast, RTSP-streams og den kompakte altid-synlige afspiller."
 keywords: [
   "Evervideo afspiller guide", "videoafspiller indstillinger", "Evervideo equalizer",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -54,16 +54,16 @@ Nederst på afspillerskærmen ser du knapper til Afspil, Pause, Næste og Forrig
 
 Tryk på gentagelsesknappen for at skifte mellem gentagelsestilstande:
 
-- **Gentag alle** — looper alle videoer i din kø.
-- **Gentag én** — gentager kun den aktuelle video.
-- **Stop gentagelse** — sætter på pause, når den aktuelle video slutter.
-- **Ingen gentagelse** — afspiller køen én gang igennem uden at gentage.
+- **Gentag: Alle** — looper alle videoer i din kø.
+- **Gentag: En** — gentager kun den aktuelle video.
+- **Gentag: Stop** — afspilningen stopper, når køen er færdig.
+- **Gentag: Deaktiveret** — ingen videoer i køen gentages.
 
 Brug knappen **Bland** til at randomisere rækkefølgen af ​​videoer i køen.
 
-## Picture-in-Picture (PiP)
+## Billede-i-billede (PiP)
 
-På iPhone og iPad understøtter Evervideo fuldt ud Picture-in-Picture (PiP). Tryk på PiP-ikonet på afspillerskærmen, eller swipe blot Evervideo i baggrunden — videoen fortsætter med at spille i et flydende vindue over alle andre apps. Træk det flydende vindue til et vilkårligt hjørne; knib for at ændre størrelse; tryk én gang for at få grundlæggende afspil / pause / spring-kontroller frem; tryk på den lille udvid-knap for at vende tilbage til fuld Evervideo.
+På iPhone og iPad understøtter Evervideo fuldt ud Billede-i-billede (PiP). Tryk på PiP-ikonet på afspillerskærmen, eller swipe blot Evervideo i baggrunden — videoen fortsætter med at spille i et flydende vindue over alle andre apps. Træk det flydende vindue til et vilkårligt hjørne; knib for at ændre størrelse; tryk én gang for at få grundlæggende afspil / pause / spring-kontroller frem; tryk på den lille udvid-knap for at vende tilbage til fuld Evervideo.
 
 PiP fungerer med alle videoformater, Evervideo afspiller, herunder cloud-streamede filer og RTSP-streams. PiP fortsætter også med at køre, mens din telefon er låst (afhænger af din Auto-lås-indstilling).
 
@@ -85,30 +85,30 @@ For Google Cast-brugere vises Cast-ikonet på afspilleren. Tryk på det for at v
 
 ## RTSP live-streams
 
-Evervideo kan afspille RTSP-kilder direkte — IP-kameraer, dørklokke-kameraer, IPTV-streams, udsendelsesfeeds og enhver anden `rtsp://` URL. Tilføj streamen som en RTSP-forbindelse i Filer → Online links → Tilføj link, og tryk derefter på den for at begynde at se. RTSP-streams fungerer i Picture-in-Picture, den kompakte afspiller, og de castes over AirPlay 2 og Chromecast ligesom en almindelig video.
+Evervideo kan afspille RTSP-kilder direkte — IP-kameraer, dørklokke-kameraer, IPTV-streams, udsendelsesfeeds og enhver anden `rtsp://` URL. Tilføj streamen som en RTSP-forbindelse i Filer → Online links → Tilføj link, og tryk derefter på den for at begynde at se. RTSP-streams fungerer i Billede-i-billede, den kompakte afspiller, og de castes over AirPlay 2 og Chromecast ligesom en almindelig video.
 
 ## Valg af lydspor
 
-For videoer med flere lydspor (kommentar, alternative sprogsynkroniseringer, instruktørspor) skal du trykke på knappen Flere handlinger på afspilleren og vælge Lydspor — og derefter vælge det spor, du ønsker. Dette er afgørende for fremmedsprogfilm, BDMV / MKV-filer med flere synkroniseringer og instruktionsmateriale med kommentarspor.
+For videoer med flere lydspor (kommentar, alternative sprogsynkroniseringer, instruktørspor) skal du trykke på knappen Lyd- og videoindstillinger på afspilleren, åbne fanen Lyd og vælge Lydspor — og derefter vælge det spor, du ønsker. Dette er afgørende for fremmedsprogfilm, BDMV / MKV-filer med flere synkroniseringer og instruktionsmateriale med kommentarspor.
 
 ## Valg af videospor
 
-Nogle videofiler inkluderer flere videostreams (multi-vinkel Blu-rays, alternative klip). Vælg Videospor fra menuen Flere handlinger for at skifte mellem dem midt i afspilningen.
+Nogle videofiler inkluderer flere videostreams (multi-vinkel Blu-rays, alternative klip). Vælg Videospor i Lyd- og videoindstillinger → Video for at skifte mellem dem midt i afspilningen.
 
 ## Undertekster — interne og eksterne
 
 Evervideo giver dig finkornet kontrol over undertekster:
 
 - **Undertekstspor** — vælg fra sporene indlejret i filen.
-- **Eksterne undertekstfiler** — indlæs `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-filer fra din enhed, iCloud Drive eller enhver tilsluttet cloudtjeneste.
+- **Undertekstfil** — indlæs `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-filer fra din enhed, iCloud Drive eller enhver tilsluttet cloudtjeneste.
 - **Libass-gengivelse** — avanceret ASS / SSA-styling (skrifttyper, farver, positioner, karaoke-effekter) gengives korrekt takket være den medfølgende libass.
-- **Skrifttypevalg** — vælg en brugerdefineret skrifttype til primære undertekster og en separat skrifttype til sekundære undertekster. Medfølgende skrifttyper plus alle skrifttyper installeret på din enhed er tilgængelige.
+- **Skriftstørrelse for undertekster** — vælg den skriftstørrelse, der bruges til at vise undertekster.
 
-Du kan konfigurere alt dette i Indstillinger → Undertekster før afspilning, eller bruge Flere handlinger → Undertekster fra afspilleren for at skifte undervejs.
+Du kan konfigurere alt dette i Indstillinger → Multimedieafspiller → Undertekster før afspilning, eller bruge Lyd- og videoindstillinger → Undertekster fra afspilleren for at skifte undervejs.
 
 ## Lydequalizer
 
-Evervideo inkluderer en fuld lydequalizer til at tune videolydsporet til dine høretelefoner, højttalere eller hi-fi-opsætning. Tryk på equalizer-ikonet på lydstyrkevisningen (eller handlingen Lydequalizer i afspillerens menu Flere handlinger), slå equalizeren til med kontakten i øverste højre hjørne, og vælg enten en forudindstilling eller træk båndskyderene for at bygge din egen forudindstilling. Brugerdefinerede forudindstillinger kan eksporteres og importeres, så du kan dele dem på tværs af enheder eller sikkerhedskopiere dem.
+Evervideo inkluderer en fuld lydequalizer til at tune videolydsporet til dine høretelefoner, højttalere eller hi-fi-opsætning. Tryk på equalizer-ikonet på lydstyrkevisningen (eller Lyd- og videoindstillinger → Lyd → Lydequalizer), slå equalizeren til med kontakten i øverste højre hjørne, og vælg enten en forudindstilling eller træk båndskyderene for at bygge din egen forudindstilling. Brugerdefinerede forudindstillinger kan eksporteres og importeres, så du kan dele dem på tværs af enheder eller sikkerhedskopiere dem.
 
 ## Videoequalizer
 
@@ -122,22 +122,22 @@ Til justering af billedet leverer Evervideo en dedikeret videoequalizer — just
 
 Vælg, hvordan videoen fylder skærmen:
 
-- **Tilpas** — bevar det originale billedformat; sorte bjælker hvor nødvendigt.
-- **Udfyld** — udfyld hele skærmen, beskær videoen om nødvendigt.
-- **Stræk** — stræk videoen til at udfylde skærmen, forvreng om nødvendigt.
+- **Tilpas til skærm** — bevar det originale billedformat; sorte bjælker hvor nødvendigt.
+- **Udfyld skærm** — udfyld hele skærmen, beskær videoen om nødvendigt.
+- **Stræk for at udfylde** — stræk videoen til at udfylde skærmen, forvreng om nødvendigt.
 - **Original** — behold den native opløsning ved 1:1.
 
 ## Videorotation
 
-For videoer optaget med forkert orientering skal du vælge **Flere handlinger → Rotation** og vælge **0°**, **90°**, **180°** eller **270°** for at rotere billedet uden at forlade afspilleren.
+For videoer optaget med forkert orientering skal du vælge **Lyd- og videoindstillinger → Video → Videorotationsindstilling** og vælge **0°**, **90°**, **180°** eller **270°** for at rotere billedet uden at forlade afspilleren.
 
 ## Hardwaredekodning (H.264 og HEVC)
 
-I Indstillinger → Afspiller → Video kan du aktivere / deaktivere Hardware-dekod H.264 og Hardware-dekod H.265 (HEVC) uafhængigt. Hardwaredekodning er hurtigere, bruger mindre batteri og kører køligere — men i sjældne tilfælde (korrupte filer, eksotiske profiler) kan det være nødvendigt at deaktivere hardwaredekodning og falde tilbage til software FFmpeg-dekodning. Evervideo lader dig gøre det fil-for-fil fra afspillerens menu Flere handlinger.
+Evervideo dekoder H.264 og HEVC i hardware på understøttede enheder og bruger FFmpeg-softwaredekodning til alt andet. Hardwaredekodning er hurtigere, bruger mindre batteri og kører køligere. Der er ingen indstilling til at skifte det — Evervideo vælger automatisk dekoderen ud fra filen og enheden.
 
 ## VR 360°-visning
 
-Evervideo inkluderer en VR / 360°-visning til sfæriske videofiler. Når du afspiller en 360°-video, kan du trække for at se dig omkring, knibe for at zoome, og Evervideo vil forvrænge gengivelsen i realtid.
+For at se 360° sfæriske videoer skal du åbne **Lyd- og videoindstillinger → Video → Videovisningstilstand** på afspilleren og vælge **VR-tilstand** — når du drejer enheden, ændres synsvinklen. Vælg **VR Box-tilstand** for at dele skærmen til et VR-headset, eller **Standardtilstand** for at vende tilbage til den almindelige flade visning. Den samme mulighed findes i **Indstillinger → Multimedieafspiller → Video**.
 
 ## Afspilningshastighed
 
@@ -155,9 +155,9 @@ For at se din afspillerkø skal du trykke på køknappen på afspilleren. Hver v
   {{< ls-card title="" subtitle="Evervideo afspilningskø" image="/docs/guide/evervideo/img/evervideo-playback-queue.webp" >}}
 {{< /cards >}}
 
-## Sovende timer
+## Søvntimer
 
-Åbn Indstillinger → Afspiller → Sovende timer, slå den til, og vælg, hvor lang tid du vil have afspilning til at fortsætte, før den stopper automatisk. Du kan også tilføje knappen Sovende timer direkte til afspillerens hovedskærm via Indstillinger → Afspiller → Personalisering → Handlinger på hovedskærmen.
+Åbn Indstillinger → Multimedieafspiller → Søvntimer, slå den til, og vælg, hvor lang tid du vil have afspilning til at fortsætte, før den stopper automatisk. Du kan også tilføje knappen Søvntimer direkte til afspillerens hovedskærm via Indstillinger → Multimedieafspiller → Personalisering → Handlinger på hovedskærmen.
 
 ## Afspillerbogmærker
 
@@ -174,15 +174,10 @@ Tryk på knappen **Flere handlinger "..."** på afspilleren for at få adgang ti
 - **Seneste** — senest afspillede videoer.
 - **Favoritter** — foretrukne videoer.
 - **Lydequalizer** — aktiver lydequalizer.
-- **Videoequalizer** — aktiver videoequalizer.
-- **Lydspor** — vælg lydstreamen.
-- **Videospor** — vælg videostreamen.
-- **Undertekster** — primært / sekundært spor, ekstern fil, skrifttype.
-- **Rotation** — roter billedet 0° / 90° / 180° / 270°.
-- **Skaleringstilstand** — Tilpas / Udfyld / Stræk / Original.
-- **Picture-in-Picture** — gå ind i PiP-tilstand.
+- **Lyd- og videoindstillinger** — en knap på afspillerens hovedskærm som standard (den flyttes til Flere handlinger, hvis du fjerner den fra hovedskærmen). Dens faner **Video**, **Lyd**, **Undertekster**, **Enheder** og **Generelt** indeholder videoequalizeren, valg af lyd- / video- / undertekstspor, undertekstfil og skriftstørrelse, videorotationsindstilling og videoskaleringsmetode.
+- **Aktivér Billede-i-billede** — gå ind i PiP-tilstand.
 - **AirPlay** / **Chromecast** — send til en enhed.
-- **Sovende timer** — indstil en timer til at stoppe afspilning.
+- **Søvntimer** — indstil en timer til at stoppe afspilning.
 - **Gem kø som afspilningsliste** — gem den aktuelle kø som en ny afspilningsliste.
 - **Slet kø** — ryd køen og stop afspilning.
 - **Indstillinger** — hop direkte til afspillerindstillinger.
@@ -196,14 +191,14 @@ Tryk på knappen **Flere handlinger "..."** på afspilleren for at få adgang ti
 
 Det fulde afspillerindstillingstræ er dokumenteret i [Indstillingsguiden](/docs/guide/evervideo/evervideo-guide-settings/). De mest brugte sektioner:
 
-- **Generelt** — Gentagelsestilstand, Bland-tilstand, Gem afspillertilstand, Gem afspilningsposition, Spring-tidsintervaller.
-- **Video** — Hardware-dekod H.264 / HEVC, videoequalizer, skaleringstilstand, rotation, visningstilstand, foretrukne FPS, foretrukket pixelformat, VR-visning.
+- **Generelt** — Gentag, Bland, Filindlæsning, Gem afspilningsposition, Gem afspilningskø.
+- **Video** — Videospor, videoequalizer, videoskaleringsmetode, videorotationsindstilling, videovisningstilstand, foretrukne billeder pr. sekund.
 - **Lyd** — Lydequalizer, samplingsfrekvens, kanaler, IO-buffertid, blandet tilstand.
-- **Undertekster** — Primært / sekundært spor, valg af ekstern fil, skrifttype, sekundær skrifttype.
+- **Undertekster** — Undertekstspor, undertekstfil, skriftstørrelse for undertekster.
 - **Enheder** (iOS) — AirPlay / Chromecast.
-- **Personalisering** — Afspillerlayout-stil (Minimal / Bund / Antik / Klassisk), handlinger på hovedskærmen, låseskærmkontroller.
-- **Afspilnings-cache** — diskcache til jævnere streaming.
-- **Sovende timer** — automatisk stop.
+- **Personalisering** — Skærmstil for multimedieafspiller (Topjusteret / Centreret / Bundjusteret / Minimalistisk), handlinger på hovedskærmen, afspilningskontroller på låseskærmen, spring tid frem / tilbage.
+- **Afspilningscache** — diskcache til jævnere streaming.
+- **Søvntimer** — automatisk stop.
 
 ## Tilgængelighed
 

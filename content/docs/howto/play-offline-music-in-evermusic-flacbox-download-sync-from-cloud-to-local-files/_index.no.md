@@ -32,7 +32,7 @@ Musikkappene våre tilbyr to primære metoder for å gjøre musikk tilgjengelig 
 
 3. **Last ned musikk:**
    - Trykk på de tre prikkene ved siden av mappenavnet for å åpne menyen for flere handlinger.
-   - Velg alternativet **Laste ned** for å begynne å laste ned mappen for frakoblet avspilling.
+   - Velg alternativet **Last ned** for å begynne å laste ned mappen for frakoblet avspilling.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
@@ -57,7 +57,7 @@ Musikkappene våre tilbyr to primære metoder for å gjøre musikk tilgjengelig 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Manuell synkronisering:**
-   - Synkroniser den frakoblede mappen manuelt ved å velge handlingen **Synkronisere** fra menyen for flere handlinger, tilgjengelig via knappen med tre prikker.
+   - Synkroniser den frakoblede mappen manuelt ved å velge handlingen **Synkroniser** fra menyen for flere handlinger, tilgjengelig via knappen med tre prikker.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -92,23 +92,23 @@ Musikkappene våre tilbyr to primære metoder for å gjøre musikk tilgjengelig 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrering med musikkbibliotek:**
-   - Alle nedlastede filer legges til i musikkbiblioteket. Administrer musikkbibliotekinnstillingene ved å trykke på menyen for flere handlinger øverst til høyre i seksjonen Musikkbibliotek og velge **Innstillinger**.
+   - Alle nedlastede filer legges til i musikkbiblioteket. Administrer musikkbibliotekinnstillingene ved å trykke på menyen for flere handlinger øverst til høyre i seksjonen Bibliotek og velge **Innstillinger**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Bruke lydspiller-hurtigbuffer
 
-Det siste alternativet for å laste ned skyfiler er å bruke lydspiller-hurtigbufferen. Slik fungerer det: aktiver lydspiller-hurtigbufferen i appinnstillingene (Lydspiller > Lydspiller-hurtigbuffer).
+Det siste alternativet for å laste ned skyfiler er å bruke lydspiller-hurtigbufferen. Slik fungerer det: aktiver lydspiller-hurtigbufferen i appinnstillingene (Lydavspiller > Avspillingsbuffer).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Angi hurtigbufferstørrelsen slik at gamle filer automatisk fjernes, og nye filer lastes ned til mappen Lokale filer > Lydspiller. Når du begynner å spille musikk fra skyen, vil appen automatisk forhåndslaste ned neste spor i køen, noe som sikrer jevne overganger mellom spor.
+- Angi hurtigbufferstørrelsen slik at gamle filer automatisk fjernes, og nye filer lastes ned til mappen Lokale filer > Avspillingsbuffer. Når du begynner å spille musikk fra skyen, vil appen automatisk forhåndslaste ned neste spor i køen, noe som sikrer jevne overganger mellom spor.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Aktiver lydspiller-hurtigbuffer:**
-   - Gå til Innstillinger - Lydspiller - Lydspiller-hurtigbuffer for å aktivere hurtigbufferen.
-   - Angi hurtigbufferstørrelsen slik at gamle filer automatisk fjernes og nye filer lastes ned til mappen Lokale filer - Lydspiller.
+   - Gå til Innstillinger - Lydavspiller - Avspillingsbuffer for å aktivere hurtigbufferen.
+   - Angi hurtigbufferstørrelsen slik at gamle filer automatisk fjernes og nye filer lastes ned til mappen Lokale filer - Avspillingsbuffer.
    - Når du spiller musikk fra skyen, vil appen forhåndslaste ned neste spor for å sikre jevne overganger.
 
 2. **Sjekk hurtigbufferplassering:**

@@ -3,7 +3,7 @@ date: 2020-01-01
 title: 'Evertag'
 description: 'Aflați cum să utilizați Evertag – puternicul editor de etichete muzicale pentru iPhone, iPad și Mac. Editați etichete audio, actualizați coperte de albume, gestionați fișiere, conectați-vă la stocare în cloud și organizați-vă biblioteca muzicală cu ușurință.'
 keywords: [
-  "ghid utilizator Evertag", "cum să folosești Evertag", "editor etichete muzicale iPhone", "editor metadate audio Mac",
+  "ghid utilizator Evertag", "cum să folosiți Evertag", "editor etichete muzicale iPhone", "editor metadate audio Mac",
   "editare etichete FLAC", "editor etichete ID3", "schimbare copertă album", "editor etichete în lot",
   "editor fișiere muzicale cloud", "transfer muzică Wi-Fi"
 ]
@@ -40,7 +40,7 @@ Dacă biblioteca dvs. muzicală se află în cloud, conectați Evertag fără ef
 
 ## Gestionarea fișierelor
 
-Evertag include un manager de fișiere integrat care acceptă toate operațiunile fundamentale. Puteți, de asemenea, să editați fișiere audio direct pe dispozitiv folosind funcția convenabilă de deschidere în loc, eliminând necesitatea de a copia fișiere din aplicații externe. Accesul rapid, Deschis recent și Preferințe vă ajută să reveniți rapid la fișierele cu care lucrați cel mai mult.
+Evertag include un manager de fișiere integrat care acceptă toate operațiunile fundamentale. Puteți, de asemenea, să editați fișiere audio direct pe dispozitiv folosind funcția convenabilă de deschidere în loc, eliminând necesitatea de a copia fișiere din aplicații externe. Accesul rapid, Deschis recent și Favorite vă ajută să reveniți rapid la fișierele cu care lucrați cel mai mult.
 
 ## Transfer Wi-Fi
 

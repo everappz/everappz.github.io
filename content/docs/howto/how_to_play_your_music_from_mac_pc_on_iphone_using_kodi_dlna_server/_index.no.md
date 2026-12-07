@@ -192,7 +192,7 @@ Du kan også aktivere **Last.fm-scrobbling** her. Avspillingsstatistikk lagres i
 
 Både **Evermusic** og **Flacbox** lar deg legge til musikk i biblioteket og organisere det etter **metadata-tagger** som artister, album, sjangre og komponister.
 
-For å starte, åpne **Musikkbibliotek**-seksjonen. Bla ned til **Verktøy og innstillinger** og trykk **Legg til musikk**.
+For å starte, åpne **Bibliotek**-seksjonen. Trykk på **Flere handlinger**-knappen øverst til høyre og velg **Legg til filer**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic musikkbibliotek" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

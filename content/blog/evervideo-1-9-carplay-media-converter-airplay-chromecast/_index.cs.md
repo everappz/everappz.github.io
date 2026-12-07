@@ -23,7 +23,7 @@ authors:
 - **Převodník médií** - převádějte videa, extrahujte zvuk, vytvářejte GIFy a exportujte videa z Fotek a iTunes.
 - **Wi-Fi Drive** - video a hudební přehrávač přímo v prohlížeči na počítači, k tomu fotogalerie, zobrazení v mřížce a řazení.
 - **Náhledy snímků** - při posouvání ve videu vidíte příslušný snímek.
-- **Obnovit při připojení zařízení** - přehrávání pokračuje, jakmile se znovu připojí CarPlay nebo sluchátka.
+- **Pokračovat při připojení zařízení** - přehrávání pokračuje, jakmile se znovu připojí CarPlay nebo sluchátka.
 - **Přizpůsobitelný panel karet a postranní panel** - vyberte položky a jejich pořadí na iPhonu, iPadu i Macu.
 - **Žádné reklamy, žádné sledovače** - konec reklam a žádné analytické sledovače.
 
@@ -66,7 +66,7 @@ Video v CarPlay používá **nastavení překódování AirPlay**, takže jedno 
 
 ### Obnovit při připojení zařízení
 
-Stalo se vám, že jste nasedli do auta, připojili CarPlay a neslyšeli nic, dokud jste nestiskli Přehrát? Nová volba **Obnovit při připojení zařízení** to řeší. Když je zapnutá, přehrávání automaticky pokračuje, jakmile se CarPlay, sluchátka nebo jiné zvukové zařízení po odpojení znovu připojí. Zapnete ji v nastavení přehrávače.
+Stalo se vám, že jste nasedli do auta, připojili CarPlay a neslyšeli nic, dokud jste nestiskli Přehrát? Nová volba **Pokračovat při připojení zařízení** to řeší. Když je zapnutá, přehrávání automaticky pokračuje, jakmile se CarPlay, sluchátka nebo jiné zvukové zařízení po odpojení znovu připojí. Zapnete ji v nastavení přehrávače.
 
 ## AirPlay a Chromecast nyní přehrají téměř jakékoli video
 
@@ -230,7 +230,7 @@ Bezplatná verze je nyní mnohem štědřejší:
 
 | Funkce | Dříve | Nyní |
 | --- | --- | --- |
-| Seznamy skladeb | 10 | **50** |
+| Playlisty | 10 | **50** |
 | Účty cloudových úložišť | 3 | **5** |
 | Oblíbené | 100 | **1 000** |
 | Soubory ve frontě přehrávání | 750 | **2 000** |

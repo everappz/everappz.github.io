@@ -134,7 +134,7 @@ Za reprodukciju preuzetog `.m3u` datoteke na vašem Apple uređaju, koristite ap
 
 ### 2. Uvezite popis za reprodukciju
 
-Dodirnite **Add Playlist**, zatim odaberite **Import Playlist**.
+Dodirnite gumb **plus (+)**, zatim odaberite **Uvesti popis za reprodukciju**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Dodirnite Import Playlist za dodavanje preuzetog M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -164,7 +164,7 @@ U većini slučajeva, popis za reprodukciju je spremljen u vašoj mapi **Downloa
   {{< ls-card title="" subtitle="Odaberite mapu Preuzimanja" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/12.select-downloads-folder.webp" >}}
 {{< /cards >}}
 
-Dodirnite **Open** za potvrdu odabira.
+Dodirnite **Otvori** za potvrdu odabira.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vaša mapa Preuzimanja sada je povezana" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
@@ -174,7 +174,7 @@ Dodirnite **Open** za potvrdu odabira.
 
 Nakon što je mapa povezana, pronađite i odaberite svoju `.m3u` datoteku.
 
-Dodirnite **Done** za potvrdu odabira.
+Dodirnite **Gotovo** za potvrdu odabira.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Odaberite M3U datoteku popisa za reprodukciju iz mape" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

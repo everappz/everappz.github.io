@@ -39,7 +39,7 @@ Overfør filer trådløst som beskrevet [her](/docs/howto/how-to-transfer-files-
 
 ## Overføringskø
 
-I øvre venstre hjørne av navigasjonslinjen finner du en 'Overføringer'-knapp. Trykk på den for å få tilgang til overføringskøen, der du kan overvåke og administrere alle nedlastinger og opplastinger. I tillegg kan du justere hastigheten på overføringskøen og nettverkstypen i app-innstillingene.
+Mens overføringer pågår, finner du en 'Filoverføringer'-knapp i navigasjonslinjen (du kan også gå til **Innstillinger → Filbehandler → Filoverføringsoppgaver**). Trykk på den for å få tilgang til overføringskøen, der du kan overvåke og administrere alle nedlastinger og opplastinger. I tillegg kan du justere hastigheten på overføringskøen og nettverkstypen i app-innstillingene.
 
 ## Øverste verktøylinje
 
@@ -51,7 +51,7 @@ Du kan vise eller skjule den øverste verktøylinjen ved å bruke et sveipgestur
 
 ## Spesielle mapper
 
-I skjermbildet "Lokale filer" vil du støte på flere spesielle mapper.
+I "Filer"-fanen vil du støte på flere spesielle mapper.
 
 ## Nedlastinger
 
@@ -63,7 +63,7 @@ Plasser filer i denne mappen, og de vil synkroniseres på tvers av alle enhetene
 
 ## To Atskilte Seksjoner
 
-Skjermbildet "Lokale filer" er organisert i to atskilte seksjoner.
+De lokale filene i "Filer"-fanen er organisert i to atskilte seksjoner.
 
 ## Filer i denne applikasjonen
 
@@ -71,7 +71,7 @@ Viser filer og mapper som er lagret i appens Dokumenter-katalog og iCloud Drive.
 
 ## Filer på denne iPhone/iPad/Mac
 
-Viser filer som befinner seg på enheten din men i andre applikasjoner. Du kan importere dem til denne applikasjonen ved hjelp av systemets filvelger. For å aktivere velgeren, velg "Åpne filer..." for å velge filer eller "Åpne mapper..." for å velge mapper. Detaljerte instruksjoner om hvordan du importerer lokal musikk lagret på iPhone eller Mac er tilgjengelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også koble til en mappe på enheten din og ha rask tilgang til mappens innhold. Bruk "Koble til en mappe"-menyelementet og velg en mappe på enheten din. Trykk på "Ferdig," og appen vil opprette en lenke til den mappen med lese-/skrivetilgang, slik at du kan administrere filer direkte fra denne appen. For å koble fra en mappe på enheten din, trykk på "Flere handlinger"-knappen og velg "Koble fra."
+Viser filer som befinner seg på enheten din men i andre applikasjoner. Du kan importere dem til denne applikasjonen ved hjelp av systemets filvelger. For å aktivere velgeren, velg "Åpne filene..." for å velge filer eller "Åpne mappene..." for å velge mapper. Detaljerte instruksjoner om hvordan du importerer lokal musikk lagret på iPhone eller Mac er tilgjengelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også koble til en mappe på enheten din og ha rask tilgang til mappens innhold. Bruk "Koble til en mappe"-menyelementet og velg en mappe på enheten din. Trykk på "Ferdig," og appen vil opprette en lenke til den mappen med lese-/skrivetilgang, slik at du kan administrere filer direkte fra denne appen. For å koble fra en mappe på enheten din, trykk på "Flere handlinger"-knappen og velg "Koble fra mappe."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Importer filer fra enheten min" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -89,7 +89,7 @@ Menyen Flere handlinger for den gjeldende åpne mappen er plassert øverst i hø
   {{< ls-card title="" subtitle="Evertag Importer filer fra enheten min" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Velge:** Bytt til valgmodus for filer og mapper.  
+- **Velg:** Bytt til valgmodus for filer og mapper.  
 - **Ny mappe:** Opprett en ny mappe i den gjeldende mappen.  
 - **Søk:** Aktiver søkefunksjonen for å finne en bestemt fil eller mappe.  
 - **Sorter:** Organiser filer etter navn, størrelse, dato eller ved hjelp av metadatainformasjon.  
@@ -98,25 +98,25 @@ Menyen Flere handlinger for den gjeldende åpne mappen er plassert øverst i hø
 
 ## Valgmodus
 
-Hvis du trenger å redigere flere filer, aktiver valgmodus ved å trykke på Flere handlinger-knappen "..." i navigasjonslinjen øverst til høyre og deretter velge "Velge"-menyelementet. Dette vil vise avmerkingsbokser nær hver fil. Velg de ønskede filene ved å trykke på avmerkingsboksene deres. Du kan utføre følgende handlinger på de valgte filene:
+Hvis du trenger å redigere flere filer, aktiver valgmodus ved å trykke på Flere handlinger-knappen "..." i navigasjonslinjen øverst til høyre og deretter velge "Velg"-menyelementet. Dette vil vise avmerkingsbokser nær hver fil. Velg de ønskede filene ved å trykke på avmerkingsboksene deres. Du kan utføre følgende handlinger på de valgte filene:
 
-- **Redigere lydtagger:** Rediger lyd-tagger for alle valgte filer samtidig (batchredigering).  
+- **Rediger lydtagger:** Rediger lyd-tagger for alle valgte filer samtidig (batchredigering).  
 - **Kopier:** Opprett en kopi av den valgte filen eller mappen.  
 - **Last opp:** Last opp den valgte filen eller mappen til ekstern lagring.  
 - **Flytt:** Flytt den valgte filen eller mappen til en annen plassering på enheten.  
 - **Gi nytt navn:** Endre navnet på den valgte filen eller mappen.  
-- **Slette:** Fjern den valgte filen eller mappen fra enheten. Vær oppmerksom på at denne handlingen ikke kan angres.
+- **Slett:** Fjern den valgte filen eller mappen fra enheten. Vær oppmerksom på at denne handlingen ikke kan angres.
 
 ## Alternativer-menyen
 
 For hver fil eller mappe i appen er det tilgjengelige flere handlinger, tilgjengelig ved å trykke på Mer-knappen "..." Hvis du ikke ser alle handlingene, blar du ned for å se dem:
 
 - **Legg til i Favoritter:** Merk valgte filer eller mapper som favoritter.  
-- **Redigere lydtagger:** Åpne den innebygde tag-editoren for å endre lyd-tagger for den valgte filen.  
+- **Rediger lydtagger:** Åpne den innebygde tag-editoren for å endre lyd-tagger for den valgte filen.  
 - **Gi nytt navn:** Endre navnet på den valgte filen eller mappen.  
 - **Flytt:** Flytt den valgte filen eller mappen til en annen plassering på enheten.  
 - **Kopier:** Opprett en kopi av den valgte filen eller mappen.  
 - **Last opp:** Last opp den valgte filen eller mappen til ekstern lagring.  
 - **Vis i Finder:** For filer importert fra Mac-en din avslører denne handlingen katalogen i Finder som inneholder filen.  
 - **Åpne i:** Eksporter filen til en annen app.  
-- **Slette:** Slett filen eller mappen fra enheten. **Vær oppmerksom på at denne handlingen ikke kan angres** og du kan ikke gjenopprette slettede filer.
+- **Slett:** Slett filen eller mappen fra enheten. **Vær oppmerksom på at denne handlingen ikke kan angres** og du kan ikke gjenopprette slettede filer.

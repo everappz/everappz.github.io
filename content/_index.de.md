@@ -2,7 +2,7 @@
 date: '2025-06-12T17:00:00+00:00'
 title: 'Startseite'
 layout: hextra-home
-description: "Entdecken Sie Everappz-Apps für iPhone und Mac: Spielen Sie FLAC, DSD, APE und ALAC ab, streamen Sie aus Cloud-Speicher oder NAS, laden Sie Musik und Videos herunter, bearbeiten Sie Tags und passen Sie die Wiedergabe mit Equalizer- und Playlist-Tools an."
+description: "Entdecke Everappz-Apps für iPhone und Mac: Spiele FLAC, DSD, APE und ALAC ab, streame aus Cloud-Speicher oder NAS, lade Musik und Videos herunter, bearbeite Tags und passe die Wiedergabe mit Equalizer- und Playlist-Tools an."
 keywords: [
   "FLAC-Player iPhone", "DSD-Audio-Player iOS", "ALAC-Player Mac", "Offline-Musikplayer iPhone",
   "Hi-Res-Audio-App iOS", "verlustfreier Musikplayer", "Musik von NAS streamen", "Cloud-Musikplayer",
@@ -39,8 +39,8 @@ headless: false
 {{< hextra/feature-grid >}}
 
   {{< ls-glass-feature-card
-    title="Für Sie gebaut. Von Ihnen verbessert."
-    subtitle=`Wir lesen alle Bewertungen und nutzen Ihr Feedback, um jedes Update zu verbessern.`
+    title="Für dich gebaut. Von dir verbessert."
+    subtitle=`Wir lesen alle Bewertungen und nutzen dein Feedback, um jedes Update zu verbessern.`
     icon="code"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
@@ -54,7 +54,7 @@ headless: false
 
   {{< ls-glass-feature-card
     title="Datenschutz. Barrierefreiheit. Einfachheit."
-    subtitle=`Einfach zu bedienen, vollständig barrierefrei und mit Ihrem Datenschutz im Blick entwickelt.`
+    subtitle=`Einfach zu bedienen, vollständig barrierefrei und mit deinem Datenschutz im Blick entwickelt.`
     icon="shield-check"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}
@@ -116,9 +116,9 @@ Abonnieren
 <div class="hx:w-full hx:text-center">
 
 {{< ls-hero-paragraph >}}
-Schließen Sie sich den Menschen an, die die neuesten Nachrichten und exklusive Angebote vom Everappz-Team erhalten.  
-Vergessen Sie nicht, uns in den sozialen Medien zu folgen, um die neuesten Nachrichten und Updates zur App zu erhalten.  
-Mit Ihrer Anmeldung stimmen Sie unserer [Privacy Policy](/legal/privacy-policy) zu und akzeptieren die [Terms and Conditions](/legal/terms-and-conditions/).
+Schließ dich den Menschen an, die die neuesten Nachrichten und exklusive Angebote vom Everappz-Team erhalten.  
+Vergiss nicht, uns in den sozialen Medien zu folgen, um die neuesten Nachrichten und Updates zur App zu erhalten.  
+Mit deiner Anmeldung stimmst du unserer [Privacy Policy](/legal/privacy-policy) zu und akzeptieren die [Terms and Conditions](/legal/terms-and-conditions/).
 {{< /ls-hero-paragraph >}}
 
 </div>

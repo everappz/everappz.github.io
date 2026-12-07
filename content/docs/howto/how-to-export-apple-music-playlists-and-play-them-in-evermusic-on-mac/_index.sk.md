@@ -70,13 +70,13 @@ Stiahnite jednu z aplikácií z Mac App Store:
 
 {{< ls-app-details ids="1564384601, 1594027432" notes="false" >}}
 
-Otvorte **záložku Playlisty** v aplikácii.
+Otvorte **záložku Zoznamy skladieb** v aplikácii.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Otvorte Playlisty v Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
+  {{< ls-card title="" subtitle="Otvorte Zoznamy skladieb v Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Klepnite na tlačidlo **Pridať** a vyberte **Importovať playlist**.
+Klepnite na tlačidlo **Pridať** a vyberte **Importovať zoznam skladieb**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importujte playlist v Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,7 +134,7 @@ Evermusic a Flacbox ponúkajú pokročilé funkcie správy playlistov.
 Jednou z nich je možnosť archivovať playlist do **súboru ZIP**, ktorý zahŕňa súbor playlistu a všetky skladby.  
 Vďaka tomu je prenos playlistov na iné zariadenie rýchly a spoľahlivý.
 
-Jednoducho vyberte **Ďalšie akcie → Pridať do archívu** z ponuky playlistu.
+Jednoducho vyberte **Viac akcií → Pridať do archívu** z ponuky playlistu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Otvorte ďalšie akcie pre playlist" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
@@ -153,7 +153,7 @@ Aplikácia potom otvorí **priečinok exportu**, kde sú uložené všetky vytvo
   {{< ls-card title="" subtitle="Otvorte priečinok exportu" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-Nájdite svoj novo vytvorený archív, klepnite na tlačidlo **Ďalšie akcie** vedľa neho a vyberte **Zobraziť vo Finderi**.
+Nájdite svoj novo vytvorený archív, klepnite na tlačidlo **Viac akcií** vedľa neho a vyberte **Zobraziť vo Finderi**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Použite Ďalšie akcie na súbor ZIP" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}

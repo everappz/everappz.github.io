@@ -106,9 +106,9 @@ Untuk memutar file yang disalin dari komputer ke perangkat iOS Anda, buka aplika
 
 ### Dengan pengelola file bawaan  
 1. Buka bagian "File Lokal".
-2. Ketuk tombol "Lebih banyak tindakan" di pojok kanan atas dan pilih "Pilih" dari menu.
+2. Ketuk tombol "Tindakan lainnya" di pojok kanan atas dan pilih "Pilih" dari menu.
 3. Pilih file yang ingin Anda hapus.
-4. Ketuk tindakan "Hapus" (jika tidak terlihat, ketuk menu "Lebih banyak tindakan").
+4. Ketuk tindakan "Hapus" (jika tidak terlihat, ketuk menu "Tindakan lainnya").
 5. Konfirmasi penghapusan.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

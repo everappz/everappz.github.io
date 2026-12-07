@@ -22,24 +22,24 @@ A **Flacbox 1.6** jelentős új funkciókat hoz a FLAC zenelejátszóba iPhone-r
 
 ### Automatikus felhő zenei könyvtár szinkronizálás
 
-Nincs többé kézi könyvtár frissítés. Az új szinkronizálási motor automatikusan átvizsgálja a kiválasztott felhőmappákat és valós időben frissíti zenei könyvtáradat.
+Nincs többé kézi könyvtár frissítés. Az új szinkronizálási motor automatikusan átvizsgálja a kiválasztott felhőmappákat és valós időben frissíti zenei könyvtárát.
 
-- Aktiválás: **Settings → Music Library → Automatic Sync**
-- Mappák kiválasztása: **Sync Folder → Change Settings**
-- Szinkronizálási mód választása: csak Wi-Fi vagy Wi-Fi + mobilhálózat
-- **Background Sync** engedélyezése automatikus frissítésekhez, amíg a lejátszó aktív (növeli az akkumulátor-használatot)
+- Aktiválás: **Beállítások → Könyvtár → Felhőtárhely vizsgálata**
+- Mappák kiválasztása: **Felhőmappák → Kiválasztás...**
+- Hálózattípus választása: Wi-Fi vagy Wi-Fi és mobil adat
+- **Háttérvizsgálat** engedélyezése automatikus frissítésekhez, amíg a lejátszó aktív (növeli az akkumulátor-használatot)
 
-Felhő zenegyűjteményed naprakész marad kézi beavatkozás nélkül.
+Felhő zenegyűjteménye naprakész marad kézi beavatkozás nélkül.
 
 ### 10 sávos hangszínszabályzó egyéni hangzáshoz
 
-Formáld a hangzást a beépített **10 sávos hangszínszabályzóval**, amely a lejátszó képernyőről vagy a beállításokból érhető el.
+Formálja a hangzást a beépített **10 sávos hangszínszabályzóval**, amely a lejátszó képernyőről vagy a beállításokból érhető el.
 
 - Frekvenciák beállítása **-12 dB** és **+12 dB** között
 - Beépített előbeállítások használata vagy saját létrehozása
 - Előerősítő teljesítmény finomhangolása (óvatosan a hallásvédelem érdekében)
 
-Ez stúdió szintű hangvezérlést biztosít iPhone-odon vagy iPadeden.
+Ez stúdió szintű hangvezérlést biztosít iPhone-ján vagy iPadjén.
 
 ### OPUS fájlformátum támogatás
 
@@ -47,12 +47,12 @@ A Flacbox most már lejátssza az **OPUS** fájlokat a FLAC, ALAC, MP3 és más 
 
 ### Zenelejátszás külső SD kártyákról
 
-Játssz le zenét közvetlenül iPhone-odhoz vagy iPadedhez csatlakoztatott SD vagy microSD kártyáról:
+Játsszon le zenét közvetlenül az iPhone-jához vagy iPadjéhez csatlakoztatott SD vagy microSD kártyáról:
 
-- Használj **Lightning–SD kártya kameraolvasó adaptert**
-- Helyezd be a kártyát és csatlakoztasd az eszközhöz
-- Nyisd meg a Flacboxot -- automatikusan felismeri a kártyát
-- Böngészd és játszd le a fájlokat a **Services → PowerDrive** részben
+- Használjon **Lightning–SD kártya kameraolvasó adaptert**
+- Helyezze be a kártyát, és csatlakoztassa az eszközhöz
+- Nyissa meg a Flacboxot -- automatikusan felismeri a kártyát
+- Böngéssze és játssza le a fájlokat a **Szolgáltatások → PowerDrive** részben
 
 Ez ideális a zenei könyvtár bővítéséhez az eszköz tárhelyének felhasználása nélkül.
 
@@ -62,9 +62,9 @@ A **FLAC fájlok végén tapasztalható 2 másodperces ugrás** teljesen megold�
 
 ## Flacbox letöltése
 
-A Flacbox 1.6 most elérhető az App Store-ban. [Töltsd le a Flacboxot](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) és próbáld ki ezeket a funkciókat még ma.
+A Flacbox 1.6 most elérhető az App Store-ban. [Töltse le a Flacboxot](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8), és próbálja ki ezeket a funkciókat még ma.
 
-Van visszajelzésed vagy funkció kérésed? Keress minket -- a Flacboxot a felhasználóink igényei alapján építjük.
+Van visszajelzése vagy funkciókérése? Keressen minket -- a Flacboxot a felhasználóink igényei alapján építjük.
 
 ## Gyakran ismételt kérdések
 
@@ -73,13 +73,14 @@ A Flacbox támogatja a FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD és más 
 {{% /ls-details %}}
 
 {{% ls-details title="Lejátszhatok zenét SD kártyáról az iPhone-omon?" closed="true" %}}
-Igen. Csatlakoztass egy SD vagy microSD kártyát Lightning–SD kártya kameraolvasó adapter segítségével. A Flacbox automatikusan felismeri a kártyát és lehetővé teszi a fájlok böngészését és lejátszását közvetlenül a külső tárhelyről.
+Igen. Csatlakoztasson egy SD vagy microSD kártyát Lightning–SD kártya kameraolvasó adapter segítségével. A Flacbox automatikusan felismeri a kártyát és lehetővé teszi a fájlok böngészését és lejátszását közvetlenül a külső tárhelyről.
 {{% /ls-details %}}
 
 {{% ls-details title="Automatikusan szinkronizál a Flacbox a felhőtárhellyel?" closed="true" %}}
-Igen. Az 1.6-os verziótól kezdve a Flacbox automatikusan szinkronizálhatja zenei könyvtáradat felhőmappákból. Engedélyezd az automatikus szinkronizálást a beállításokban és válaszd ki a figyelni kívánt mappákat.
+Igen. Az 1.6-os verziótól kezdve a Flacbox automatikusan szinkronizálhatja zenei könyvtárát felhőmappákból. Engedélyezze a Felhőtárhely vizsgálata funkciót a Beállítások → Könyvtár menüben, és válassza ki a figyelni kívánt mappákat.
 {{% /ls-details %}}
 
 {{% ls-details title="Testreszabható a Flacbox hangszínszabályzója?" closed="true" %}}
-Igen. A 10 sávos hangszínszabályzó lehetővé teszi az egyes frekvenciaszintek beállítását -12 dB és +12 dB között. Használhatod a beépített előbeállításokat vagy mentheted saját egyéni beállításaidat.
+Igen. A 10 sávos hangszínszabályzó lehetővé teszi az egyes frekvenciaszintek beállítását -12 dB és +12 dB között. Használhatja a beépített előbeállításokat, vagy mentheti saját egyéni beállításait.
+
 {{% /ls-details %}}

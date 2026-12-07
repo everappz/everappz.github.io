@@ -61,7 +61,7 @@ Chaque fois que vous appuyez sur le bouton **Signet audio**, un nouveau signet e
 
 Pour activer la reprise de lecture fluide :
 
-1. Dans l'application, allez dans **Paramètres > Lecteur audio > Général** et activez **Sauvegarder l'état du lecteur audio**.  
+1. Dans l'application, allez dans **Paramètres > Lecteur audio > Général** et activez **Enregistrer la file d’attente de lecture**. Pour reprendre également chaque fichier à l'endroit exact où vous l'avez arrêté, activez **Enregistrer la position de lecture**.  
 2. Avec ce paramètre activé, si l'application est fermée ou déchargée, le widget affichera un bouton de lecture actif. En appuyant dessus, l'application se rouvrira en arrière-plan et reprendra la lecture à partir de la dernière position sauvegardée.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Choisissez Petit pour la lecture/pause de base et les favoris. Choisissez Moyen 
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je utiliser le widget pour reprendre un livre audio ?" closed="true" %}}
-Oui. Activez « Sauvegarder l'état du lecteur audio » dans les Paramètres, et le widget reprendra la lecture à partir de votre dernière position même après la fermeture de l'application.
+Oui. Activez « Enregistrer la file d’attente de lecture » et « Enregistrer la position de lecture » dans Paramètres > Lecteur audio > Général, et le widget reprendra la lecture à partir de votre dernière position même après la fermeture de l'application.
 {{% /ls-details %}}
 
 {{% ls-details title="Les widgets sont-ils disponibles sur iPad ?" closed="true" %}}

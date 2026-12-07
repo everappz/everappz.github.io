@@ -50,10 +50,6 @@ Anda juga dapat mengetuk **Pulihkan Pembelian** di pengaturan aplikasi. Setelah 
 
 Untuk memulihkan pembelian Anda di perangkat baru, gunakan **Pembelian → Pulihkan Pembelian**. Anda akan melihat daftar pembelian Anda. Jika ada yang hilang, verifikasi bahwa perangkat terhubung ke akun iTunes yang sama yang digunakan untuk melakukan pembelian dan iCloud diaktifkan.
 
-### Coba Premium Secara Gratis
-
-Anda dapat meningkatkan ke versi Premium secara gratis untuk waktu terbatas menggunakan menu ini. Tonton iklan singkat atau bagikan aplikasi dengan teman untuk membuka kunci Premium sementara.
-
 ### Pembelian
 
 Pulihkan pembelian sebelumnya dari menu ini. Jika Anda mengalami kesalahan aktivasi, coba aktifkan opsi **Pulihkan Pembelian saat Peluncuran Aplikasi**.
@@ -78,28 +74,28 @@ Sub-bagian ini berisi pengaturan antrean pemutaran, keluaran audio, dan penyimpa
 
 Menentukan perilaku pemutar audio ketika sebuah trek selesai diputar:
 
-- **Ulangi Semua** – memutar ulang semua trek dalam antrean pemutar Anda.
-- **Ulangi Satu** – mengulang hanya trek saat ini.
-- **Ulangi Berhenti** – menjeda pemutaran ketika trek saat ini selesai.
-- **Tanpa Pengulangan** – membiarkan antrean Anda diputar tanpa mengulang.
+- **Ulangi: Semua** – memutar ulang semua trek dalam antrean pemutar Anda.
+- **Ulangi: Satu** – mengulang hanya trek saat ini.
+- **Ulangi: Hentikan** – menjeda pemutaran ketika trek saat ini selesai.
+- **Ulangi: Dinonaktifkan** – membiarkan antrean Anda diputar tanpa mengulang.
 
 #### Mode Acak
 
-Memutar trek dalam urutan acak. Ini sebenarnya mengacak antrean dan memutar trek satu per satu dalam urutan baru. Nilai yang tersedia: **Acak nonaktif** dan **Acak aktif**.
+Memutar trek dalam urutan acak. Ini sebenarnya mengacak antrean dan memutar trek satu per satu dalam urutan baru. Nilai yang tersedia: **Acak: Dinonaktifkan** dan **Acak: Diaktifkan**.
 
-#### Prosesor Audio
+#### Mesin pemutaran
 
-Nilai yang mungkin: **AVFoundation** dan **CoreAudio**. Secara default, AVFoundation digunakan. Karena masalah yang diketahui dengan AVFoundation di iOS 17.0–17.6, pemutaran crossfade dan equalizer audio tidak dapat digunakan secara bersamaan. Untuk menikmati keduanya pada versi iOS tersebut, beralih ke prosesor audio CoreAudio.
+Nilai yang mungkin: **Standar** (AVFoundation) dan **Efek Suara** (CoreAudio). Secara default, mesin Standar digunakan. Pemutaran silang lembut, audio spasial, dan algoritma nada audio hanya berfungsi dengan Standar. Pemutaran tanpa jeda, efek audio, koreksi nada, serta laju sampel dan jumlah saluran keluaran audio hanya berfungsi dengan Efek Suara. Saat Anda mengaktifkan crossfade atau pemutaran tanpa jeda, aplikasi beralih ke mesin yang mendukungnya. Ekualiser audio berfungsi dengan kedua mesin, tetapi di iPhone dan iPad dengan iOS 17.0–17.6 ekualiser tidak dapat digunakan bersama crossfade karena masalah iOS yang diketahui: mengaktifkan salah satunya akan menonaktifkan yang lain.
 
-Jika Anda mengalami masalah dengan pemutaran gapless menggunakan AVFoundation, coba CoreAudio juga. Satu-satunya keterbatasan CoreAudio adalah streaming internet beberapa stasiun radio dan format audio tertentu, karena tidak mendukung setiap format audio sistem (seperti M4A dan beberapa lainnya).
+Satu-satunya keterbatasan Efek Suara adalah streaming internet beberapa stasiun radio dan format audio tertentu, karena tidak mendukung setiap format audio sistem (seperti M4A dan beberapa lainnya).
 
 #### Laju Sampel Keluaran Audio
 
-Atur laju sampel keluaran audio dari 8 KHz hingga 384 KHz. Opsi ini hanya tersedia saat prosesor CoreAudio dipilih.
+Atur laju sampel keluaran audio dari 8 KHz hingga 384 KHz. Opsi ini hanya tersedia saat mesin pemutaran Efek Suara dipilih.
 
 #### Jumlah Saluran Keluaran Audio
 
-Atur jumlah saluran keluaran audio — **MONO** atau **STEREO**. Opsi ini hanya tersedia saat prosesor CoreAudio dipilih.
+Atur jumlah saluran keluaran audio — **MONO** atau **STEREO**. Opsi ini hanya tersedia saat mesin pemutaran Efek Suara dipilih.
 
 #### Algoritma Nada Audio
 
@@ -107,7 +103,7 @@ Pilih algoritma yang digunakan untuk koreksi nada. Nilai yang tersedia adalah **
 
 #### Audio Spasial
 
-Audio spasial menggunakan metode psikoakustik untuk menciptakan pengalaman audio yang lebih imersif pada headphone dan susunan speaker yang didukung. Nilai yang mungkin: **Dinonaktifkan**, **Mono dan Stereo**, **Multisaluran**, **Mono Stereo Multisaluran**.
+Audio spasial menggunakan metode psikoakustik untuk menciptakan pengalaman audio yang lebih imersif pada headphone dan susunan speaker yang didukung. Nilai yang mungkin: **Dinonaktifkan**, **Mono dan Stereo**, **Multisaluran**, **Mono, stereo, dan multisaluran**.
 
 #### Mode Keluaran Audio
 
@@ -117,9 +113,9 @@ Hanya tersedia di iOS. Memungkinkan Anda mengaktifkan mode campuran sehingga aud
 
 Memastikan aplikasi menyimpan dan memulihkan posisi pemutaran untuk lagu di perpustakaan musik Anda.
 
-#### Simpan Status Pemutar Audio
+#### Simpan antrean pemutaran
 
-Menyimpan status pemutar audio sebelum menutup aplikasi, sehingga mudah untuk melanjutkan dari tempat Anda berhenti.
+Menyimpan antrean pemutaran sebelum menutup aplikasi, sehingga mudah untuk melanjutkan dari tempat Anda berhenti.
 
 Setelah kedua fitur ini diaktifkan, buka folder, album, artis, atau genre apa pun. Anda akan melihat tindakan **Lanjutkan Pemutaran** di bagian atas layar, bersama dengan lagu terakhir yang disimpan dan posisi pemutaran. Ketuk **Lanjutkan Pemutaran** untuk memulihkan. Untuk melanjutkan pemutaran untuk file individual, cukup ketuk file tersebut.
 
@@ -139,9 +135,9 @@ Pilih gaya pengguliran untuk sampul album di layar pemutar audio.
 
 Aktifkan elemen ekstra di layar pemutar audio. **Info Format Audio** menampilkan info teknis trek yang sedang diputar di atas artwork; **Slider Volume Audio** menampilkan slider keluaran audio di bawah kontrol pemutaran.
 
-#### Tindakan Layar Utama
+#### Tindakan pada layar utama
 
-Konfigurasikan tombol mana yang terlihat di layar pemutar audio utama. Opsi yang tersedia mencakup Mode Ulangi dan Acak, Lagu Berikutnya dan Sebelumnya, Lewati Waktu, Timer Tidur, Google Chromecast, AirPlay dan Bluetooth, Equalizer Audio, Cari, Tandai Halaman, Kecepatan, Tambahkan Penanda, Tambahkan ke Favorit, Komentar, dan lainnya.
+Konfigurasikan tombol mana yang terlihat di layar pemutar audio utama. Opsi yang tersedia mencakup Mode Ulangi dan Acak, Trek berikutnya dan Trek sebelumnya, Lewati Waktu, Timer Tidur, Google Chromecast, AirPlay dan Bluetooth, Equalizer Audio, Cari, Penanda, Kecepatan, Tambahkan Penanda, Tambahkan ke Favorit, Lirik, dan lainnya.
 
 #### Kontrol Pemutaran di Layar Kunci
 
@@ -165,9 +161,9 @@ Saat diaktifkan, URL langsung digunakan untuk memuat lagu jika server mendukungn
 
 #### Optimalkan Pemuatan File
 
-Saat diaktifkan, sistem mengoptimalkan pemuatan lagu untuk prosesor audio AVFoundation, yang dapat meningkatkan stabilitas pemutaran. Aplikasi menggunakan teknologi yang dijelaskan [di sini](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Saat diaktifkan, sistem mengoptimalkan pemuatan lagu untuk mesin pemutaran Standar, yang dapat meningkatkan stabilitas pemutaran. Aplikasi menggunakan teknologi yang dijelaskan [di sini](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
-### Equalizer Audio
+### Ekualiser Audio
 
 Konfigurasikan equalizer audio. Anda dapat membaca lebih lanjut tentang preset dan konfigurasi EQ [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -181,11 +177,11 @@ Sesuaikan kecepatan pemutaran pemutar audio. Untuk kontrol yang lebih presisi, a
 
 ### Pemutaran Crossfade
 
-Crossfade memungkinkan lagu mengalir mulus dalam campuran yang berkelanjutan — lagu berikutnya mulai diputar beberapa detik sebelum yang saat ini selesai. Crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Di layar ini, pilih berapa lama lagu saat ini dan lagu berikutnya diputar secara bersamaan. Jika Anda mengalami masalah dengan crossfade dan equalizer audio secara bersamaan, ganti prosesor audio seperti yang dijelaskan di atas.
+Crossfade memungkinkan lagu mengalir mulus dalam campuran yang berkelanjutan — lagu berikutnya mulai diputar beberapa detik sebelum yang saat ini selesai. Crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Di layar ini, pilih berapa lama lagu saat ini dan lagu berikutnya diputar secara bersamaan. Crossfade hanya berfungsi dengan mesin pemutaran Standar, dan di iOS 17.0–17.6 tidak dapat digunakan bersama ekualiser audio (lihat **Mesin pemutaran** di atas).
 
 ### Pemutaran Gapless
 
-Pemutaran gapless memastikan bahwa lagu diputar tanpa gangguan atau keheningan di antaranya. Sempurna untuk musik klasik, rekaman langsung, dan album konsep. Jika Anda mengalami masalah dengan pemutaran gapless, ganti prosesor audio seperti yang dijelaskan di atas.
+Pemutaran gapless memastikan bahwa lagu diputar tanpa gangguan atau keheningan di antaranya. Sempurna untuk musik klasik, rekaman langsung, dan album konsep. Pemutaran tanpa jeda hanya berfungsi dengan mesin pemutaran Efek Suara. Mengaktifkannya akan mengalihkan mesin ke Efek Suara dan menonaktifkan crossfade.
 
 ### Cache Pemutaran
 
@@ -199,57 +195,53 @@ Aktifkan timer untuk menghentikan pemutaran setelah batas waktu tertentu. Untuk 
 
 Pengaturan perpustakaan musik — sinkronisasi otomatis, pembacaan metadata, pemuatan sampul album, daftar putar, terbaru, dan favorit — ada di sini.
 
-### Pembacaan Metadata
+### Pemindaian metadata
 
 Saat Anda menambahkan trek ke perpustakaan, pembaca metadata memprosesnya di latar belakang dan mengorganisirnya berdasarkan Artis, Album, Genre, dan Komposer. Anda dapat menyesuaikan seberapa cepat metadata dibaca untuk memuat data lebih cepat (dengan biaya baterai lebih banyak). Anda juga dapat menonaktifkan pembaca metadata sepenuhnya dan menampilkan nama file sebagai ganti informasi tag.
 
 Pembaca metadata hanya memperbarui database perpustakaan musik; tidak mengubah file yang tersimpan di akun cloud atau penyimpanan lokal Anda. Jika Anda perlu mengedit metadata file audio, gunakan editor tag bawaan melalui tindakan yang sesuai di menu opsi.
 
-Saat **Pembacaan Metadata di Latar Belakang** aktif, pembaca terus bekerja dalam mode latar belakang. Jika aplikasi menggunakan terlalu banyak energi selama pemutaran, iOS mungkin menangguhkannya.
+Saat **Pemindaian latar belakang** aktif, pembaca terus bekerja dalam mode latar belakang. Jika aplikasi menggunakan terlalu banyak energi selama pemutaran, iOS mungkin menangguhkannya.
 
-Jika Anda memiliki koleksi musik yang besar, disarankan untuk melakukan sinkronisasi metadata pada versi desktop aplikasi. Anda kemudian dapat mentransfer perpustakaan musik yang disinkronkan ke iOS menggunakan fitur **Cadangan & Pulihkan**.
+Jika Anda memiliki koleksi musik yang besar, disarankan untuk melakukan sinkronisasi metadata pada versi desktop aplikasi. Anda kemudian dapat mentransfer perpustakaan musik yang disinkronkan ke iOS menggunakan fitur **Cadangkan dan pulihkan**.
 
-Saat **Normalisasi Pengodean Metadata** diaktifkan, aplikasi secara otomatis menormalkan pengodean metadata untuk semua lagu. Ini memperbaiki masalah di mana pengodean tag audio rusak (misalnya setelah mengedit file di PC Windows) dan mencegah karakter yang salah muncul dalam informasi trek.
+Saat **Normalisasi pengodean metadata** diaktifkan, aplikasi secara otomatis menormalkan pengodean metadata untuk semua lagu. Ini memperbaiki masalah di mana pengodean tag audio rusak (misalnya setelah mengedit file di PC Windows) dan mencegah karakter yang salah muncul dalam informasi trek.
 
 **Muat Ulang Metadata** menandai setiap file di perpustakaan musik Anda sebagai memiliki metadata yang hilang, yang menyebabkan pembaca metadata menyegarkan setiap rekaman.
 
-**Mulai Pembacaan Metadata** memicu pembaca metadata secara manual. Kemajuan ditampilkan di bawah tindakan.
+**Mulai pemindaian metadata** memicu pembaca metadata secara manual. Kemajuan ditampilkan di bawah tindakan.
 
-### Sinkronisasi Online
+### Pemindaian penyimpanan cloud
 
-Sinkronisasi musik online otomatis menambahkan trek dari layanan cloud yang terhubung ke perpustakaan musik secara otomatis. Untuk mengaktifkannya, buka pengaturan perpustakaan musik dan pilih folder sinkronisasi.
+Sinkronisasi musik online otomatis menambahkan trek dari layanan cloud yang terhubung ke perpustakaan musik secara otomatis. Untuk mengaktifkannya, buka **Pemindaian penyimpanan cloud** di pengaturan perpustakaan dan pilih **Folder cloud**.
 
-Dengan opsi ini diaktifkan, aplikasi memindai folder yang dipilih, mengidentifikasi file audio yang didukung, dan menambahkannya ke perpustakaan Anda. Mulai atau hentikan sinkronisasi dengan tindakan menu yang sesuai.
+Dengan opsi ini diaktifkan, aplikasi memindai folder yang dipilih, mengidentifikasi file audio yang didukung, dan menambahkannya ke perpustakaan Anda. Mulai atau hentikan sinkronisasi dengan tindakan **Mulai pemindaian** / **Hentikan pemindaian**.
 
-Sinkronisasi online hanya berjalan saat aplikasi ada di latar depan, sehingga menyinkronkan perpustakaan besar dapat memakan waktu. Untuk mempercepat, jaga aplikasi tetap terbuka, sambungkan ke sumber daya, dan aktifkan **Layar → Selalu Aktif** di pengaturan.
+Sinkronisasi online hanya berjalan saat aplikasi ada di latar depan, sehingga menyinkronkan perpustakaan besar dapat memakan waktu. Untuk mempercepat, jaga aplikasi tetap terbuka, sambungkan ke sumber daya, dan aktifkan **Jendela → Cegah kunci layar** di pengaturan.
 
-Sebagai alternatif, lakukan sinkronisasi online pada versi desktop aplikasi dan transfer perpustakaan musik ke iOS menggunakan **Cadangan & Pulihkan**.
+Sebagai alternatif, lakukan sinkronisasi online pada versi desktop aplikasi dan transfer perpustakaan musik ke iOS menggunakan **Cadangkan dan pulihkan**.
 
-Anda juga dapat memilih seberapa sering sinkronisasi online berjalan. Mengatur interval ke **Segera** memicu sinkronisasi setiap kali Anda membuka aplikasi.
+Anda juga dapat memilih seberapa sering sinkronisasi online berjalan dengan **Interval pemindaian**. Mengatur interval ke **Segera** memicu sinkronisasi setiap kali Anda membuka aplikasi.
 
-### Sinkronisasi Offline
+### Pemindaian penyimpanan lokal
 
-Konfigurasikan sinkronisasi musik offline.
+Pindai penyimpanan lokal, termasuk file di aplikasi ini dan file di perangkat ini, untuk menambahkan file media ke perpustakaan Anda.
 
-#### Folder Offline yang Disinkronkan
+#### Pemindaian folder lokal
 
-Saat Anda menandai folder online di server cloud Anda sebagai tersedia offline (menggunakan menu Lebih Banyak Tindakan), folder tersebut muncul di sini. Konten folder diunduh ke **File Lokal → Folder Offline**. Saat folder online berubah (file ditambahkan, dihapus, atau diperbarui), aplikasi memeriksa perubahan dan memperbarui salinan lokal di perangkat Anda.
+Ketuk **Mulai pemindaian** untuk memindai semua folder lokal dalam direktori Documents aplikasi untuk file audio yang didukung. File yang ditemukan ditambahkan ke perpustakaan musik secara otomatis. Gunakan **Interval pemindaian folder lokal** untuk memilih seberapa sering hal ini dilakukan; **Setiap kali aplikasi dibuka** memindai pada setiap peluncuran. File yang terletak di perangkat Anda tetapi di luar direktori Documents aplikasi tidak dapat dipindai kecuali Anda menghubungkan foldernya (lihat di bawah), karena pembatasan keamanan iOS/macOS.
 
-Di layar ini Anda dapat secara manual memulai sinkronisasi folder offline, menampilkan folder offline di folder induknya, dan menonaktifkan mode offline untuk folder. Menonaktifkan mode offline menghapus semua salinan lokal file dari perangkat Anda.
+#### Pemindaian folder eksternal
 
-#### Interval Waktu
+Memindai folder di perangkat Anda yang telah Anda hubungkan ke aplikasi. Pilih folder terhubung mana yang dipindai di **Folder eksternal**, dan seberapa sering di **Interval pemindaian folder eksternal**.
 
-Pilih seberapa sering aplikasi memeriksa folder offline untuk modifikasi.
-
-#### Mulai Pemindaian Folder Lokal
-
-Pindai semua folder lokal dalam direktori Documents aplikasi untuk file audio yang didukung. File yang ditemukan ditambahkan ke perpustakaan musik secara otomatis. File yang terletak di perangkat Anda tetapi di luar direktori Documents aplikasi harus ditambahkan ke perpustakaan musik secara manual, karena aplikasi tidak dapat mengaksesnya karena pembatasan keamanan iOS/macOS.
+Folder offline (folder cloud yang Anda jadikan tersedia offline) bukan bagian dari layar ini. Kelola folder tersebut di **Pengelola file → Folder offline yang disinkronkan**, dan atur seberapa sering folder tersebut diperiksa di **Pengelola file → Interval sinkronisasi folder offline**.
 
 **Penting:** Disarankan untuk secara berkala melakukan sinkronisasi musik offline untuk menjaga perpustakaan musik Anda tetap diperbarui dengan file lokal Anda.
 
 ### Personalisasi
 
-Konfigurasikan gaya layar perpustakaan musik. Tiga opsi tersedia: **Menu Sederhana**, **Menu Berkelompok**, dan **Menu Tab**. Anda juga dapat mengaktifkan atau menonaktifkan sampul album di layar detail album.
+Konfigurasikan gaya layar perpustakaan. Dua opsi tersedia: **Menu biasa** dan **Menu tab**. Anda juga dapat mengaktifkan atau menonaktifkan sampul album di layar detail album.
 
 ### Sampul Album
 
@@ -258,7 +250,7 @@ Pilih bagaimana aplikasi memuat dan menyimpan artwork album.
 - **Jenis jaringan** — pilih **Wi-Fi** atau **Wi-Fi & Data Seluler** untuk unduhan sampul.
 - **Muat Sampul Album untuk File Online** — saat diaktifkan, sampul album tertanam dimuat untuk file yang tersimpan di penyimpanan cloud. Ini mungkin menggunakan data jaringan tambahan.
 - **Cari di Folder** — saat diaktifkan, jika sebuah trek tidak memiliki sampul tertanam, aplikasi mencari gambar JPEG atau PNG di folder yang sama dan menggunakannya sebagai artwork album.
-- **Kualitas Sampul** — pilih kualitas sampul album yang tersimpan di perangkat Anda.
+- **Kualitas** — pilih kualitas sampul album yang tersimpan di perangkat Anda.
 - **Tampilkan di Folder** — buka folder tempat sampul album di-cache sehingga Anda dapat mengelola atau mencadangkannya.
 - **Hapus Semua** — hapus sampul album yang di-cache untuk membebaskan penyimpanan dan memaksa aplikasi memuatnya kembali sesuai permintaan.
 
@@ -271,18 +263,18 @@ Aktifkan opsi untuk menambahkan lagu yang sama ke daftar putar dua kali. Secara 
 Kelola daftar lagu yang baru diputar.
 
 - **Hapus Daftar** — hapus seluruh daftar lagu yang baru diputar.
-- **Ubah Ukuran Daftar** — atur jumlah item yang muncul dalam daftar.
-- **Ekspor Daftar Lagu** — ekspor daftar lagu yang baru diputar sebagai M3U, CSV, atau TXT. Instruksi terperinci tersedia [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Jumlah item dalam daftar** — atur jumlah item yang muncul dalam daftar.
+- **Ekspor daftar** — ekspor daftar lagu yang baru diputar sebagai M3U, CSV, atau TXT. Instruksi terperinci tersedia [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorit
 
 Kelola daftar lagu favorit Anda.
 
-- **Pengeditan Bersamaan** — saat diaktifkan, menambahkan lagu ke favorit menambahkannya di perpustakaan musik dan bagian file secara bersamaan.
+- **Pengeditan simultan** — saat diaktifkan, menambahkan lagu ke favorit menambahkannya di perpustakaan musik dan bagian file secara bersamaan.
 - **Hapus Daftar** — hapus seluruh daftar lagu favorit.
-- **Ekspor Daftar Lagu** — seperti Terbaru, ekspor favorit sebagai M3U, CSV, atau TXT.
+- **Ekspor daftar** — seperti Terbaru, ekspor favorit sebagai M3U, CSV, atau TXT.
 
-### Hapus Perpustakaan Musik
+### Hapus perpustakaan
 
 Hapus database perpustakaan musik. File musik Anda di penyimpanan tidak tersentuh.
 
@@ -294,11 +286,11 @@ Mengaktifkan layar perlindungan kata sandi jika Anda ingin melindungi data aplik
 
 Bagian Pengelola File mengontrol cara file ditransfer, disimpan, dan dipratinjau.
 
-### Transfer File
+### Jenis jaringan untuk transfer file
 
 Pilih preferensi jaringan Anda untuk mengunduh file ke perangkat Anda.
 
-### Jumlah Maksimum Tugas Paralel
+### Batas transfer file paralel
 
 Atur jumlah thread unduhan paralel. Angka yang lebih tinggi mempercepat unduhan tetapi memerlukan lebih banyak baterai.
 
@@ -316,13 +308,13 @@ Pilih direktori unduhan default, atau biarkan aplikasi meminta Anda setiap saat.
 
 ### Folder Offline yang Disinkronkan
 
-Kelola sinkronisasi offline untuk folder yang dipilih. Untuk mengaktifkan sinkronisasi offline, ketuk tombol tiga-titik di sebelah folder dan pilih **Mode Tersedia Offline**. File baru yang ditambahkan ke folder cloud diunduh ke perangkat Anda secara otomatis. Baca lebih lanjut tentang mode offline [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Kelola sinkronisasi offline untuk folder yang dipilih. Untuk mengaktifkan sinkronisasi offline, ketuk tombol tiga-titik di sebelah folder dan pilih **Aktifkan mode offline**. Konten folder diunduh ke **File lokal → Folder offline**, dan file baru yang ditambahkan ke folder cloud diunduh ke perangkat Anda secara otomatis. Di layar ini Anda dapat secara manual memulai sinkronisasi folder offline, menampilkan folder offline di folder induknya, dan menonaktifkan mode offline untuk folder. Menonaktifkan mode offline menghapus semua salinan lokal file dari perangkat Anda. Baca lebih lanjut tentang mode offline [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interval Waktu
+### Interval sinkronisasi folder offline
 
 Pilih seberapa sering folder offline disinkronkan. **Segera** memicu sinkronisasi setiap kali Anda membuka aplikasi.
 
-### Tampilkan Nama File Lengkap
+### Tampilkan semua ekstensi nama file
 
 Tampilkan nama file lengkap, termasuk ekstensi, di pengelola file.
 
@@ -330,17 +322,17 @@ Tampilkan nama file lengkap, termasuk ekstensi, di pengelola file.
 
 Nonaktifkan pengeditan file online untuk beralih ke mode baca-saja untuk layanan cloud yang terhubung dan mencegah penghapusan yang tidak disengaja. Tindakan ini menghapus operasi pengeditan file dari antarmuka pengguna.
 
-### Salin File Saat Membuka
+### Saat membuka file eksternal di aplikasi ini
 
 Tentukan cara aplikasi menangani file yang diimpor dari aplikasi lain.
 
-### Thumbnail untuk File
+### Penyimpanan thumbnail
 
 Kelola dan hapus thumbnail file yang dihasilkan untuk membebaskan ruang penyimpanan.
 
-### Hapus File Sementara
+### File sementara
 
-Bersihkan folder cache aplikasi untuk mendapatkan kembali ruang penyimpanan.
+Ketuk **Hapus semua** untuk membersihkan folder cache aplikasi dan mendapatkan kembali ruang penyimpanan.
 
 ## Editor Tag Audio
 
@@ -354,11 +346,11 @@ Pilih metode penskalaan yang digunakan saat sampul album disimpan ke dalam tag a
 
 Saat diaktifkan, aplikasi secara otomatis memperbarui metadata file di server cloud setelah Anda selesai mengeditnya.
 
-### Hapus File Setelah Mengedit Online
+### Edit file online
 
 Pilih apakah aplikasi harus menghapus salinan yang diunduh setelah menyelesaikan pengeditan file online di server cloud.
 
-### Tombol Layar Utama
+### Tombol di layar utama
 
 Pilih tombol mana yang terlihat di layar utama editor tag audio.
 
@@ -376,11 +368,11 @@ Ubah pengaturan CarPlay di sini. Menu ini juga tersedia di dalam antarmuka CarPl
 
 Konfigurasikan opsi sortir untuk semua layar CarPlay.
 
-### Batas Pemuatan Konten
+### Item per halaman
 
 Pilih apakah aplikasi menggunakan pagination di layar CarPlay. Pagination menjaga menu tetap responsif pada perangkat dengan memori terbatas dan perpustakaan besar.
 
-### Warna Gradien Ikon Menu
+### Skema Warna
 
 Pilih skema warna untuk layar utama CarPlay.
 
@@ -388,9 +380,9 @@ Pilih skema warna untuk layar utama CarPlay.
 
 Nonaktifkan gambar di layar CarPlay untuk mengoptimalkan kecepatan pemuatan dan mengurangi penggunaan memori pada perpustakaan besar.
 
-### Jeda Pemutaran Saat Terhubung
+### Lanjutkan saat perangkat terhubung
 
-Aktifkan ini untuk menghindari audio keras yang tiba-tiba saat Anda menghubungkan perangkat ke CarPlay.
+Opsi ini sekarang ada di **Pemutar audio → Umum**. Opsi ini nonaktif secara default: jika pemutaran dijeda karena CarPlay, headphone, atau perangkat audio lain terputus, pemutaran tidak dimulai lagi secara otomatis saat perangkat terhubung, sehingga menghindari audio keras yang tiba-tiba. Aktifkan opsi ini jika Anda ingin pemutaran dilanjutkan secara otomatis.
 
 ## Wi-Fi Drive
 
@@ -406,7 +398,7 @@ Pilih ikon aplikasi alternatif untuk Layar Utama Anda.
 
 ### Skema Warna
 
-Pilih tema antarmuka pengguna dan aktifkan mode gelap. Saat **Default** dipilih, aplikasi mengikuti pengaturan tampilan seluruh perangkat.
+Pilih tema antarmuka pengguna dan aktifkan mode gelap. Saat **Bawaan** dipilih, aplikasi mengikuti pengaturan tampilan seluruh perangkat.
 
 ### Gaya Latar Belakang
 
@@ -416,7 +408,7 @@ Modifikasi gaya latar belakang aplikasi. Saat ini satu-satunya opsi adalah **Sam
 
 Sesuaikan cara item ditampilkan dalam daftar. Berguna di layar kecil — Anda dapat membiarkan aplikasi menyesuaikan tinggi baris secara otomatis berdasarkan konten, atau menampilkan ikon yang lebih kecil di sel daftar untuk memberi lebih banyak ruang bagi teks.
 
-### Batas Pemuatan Konten
+### Item per halaman
 
 Secara default aplikasi menggunakan pagination untuk mempercepat pemuatan konten. Anda dapat menonaktifkan pagination untuk memuat semuanya sekaligus.
 
@@ -424,25 +416,25 @@ Secara default aplikasi menggunakan pagination untuk mempercepat pemuatan konten
 
 Ubah gaya presentasi bagian **File Lokal**.
 
-### Gaya Layar Perpustakaan Musik
+### Gaya layar perpustakaan
 
-Sesuaikan tampilan layar **Perpustakaan Musik**.
+Sesuaikan tampilan layar **Perpustakaan** di **Perpustakaan → Personalisasi**.
 
 ### Gaya Layar Pemutar Audio
 
-Konfigurasikan tampilan layar **Pemutar Audio**.
+Konfigurasikan tampilan layar **Pemutar audio** di **Pemutar audio → Personalisasi**.
 
 ### Gaya Menu Konteks
 
-Pilih gaya menu konteks yang ditampilkan saat Anda mengetuk tombol Lebih Banyak Tindakan.
+Pilih gaya menu konteks yang ditampilkan saat Anda mengetuk tombol Tindakan lainnya.
 
 ## Jendela
 
-Tersedia di Mac dan Catalyst. Konfigurasikan preferensi terkait jendela seperti ukuran default dan perilaku saat peluncuran.
+Konfigurasikan preferensi terkait jendela. Di iPad dan Mac, **Jendela baru** membuka jendela aplikasi tambahan sehingga Anda dapat bekerja dengan beberapa tampilan secara berdampingan. Di iPhone dan iPad, layar ini juga berisi **Cegah kunci layar** (lihat di bawah).
 
-## Layar
+## Cegah kunci layar
 
-Pilih apakah layar harus tetap aktif saat Anda menggunakan aplikasi. Berguna saat memindai perpustakaan besar atau melakukan pekerjaan pengeditan tag yang lama.
+Terdapat di bawah **Jendela** di iPhone dan iPad. Pilih apakah layar harus tetap aktif saat Anda menggunakan aplikasi. Berguna saat memindai perpustakaan besar atau melakukan pekerjaan pengeditan tag yang lama.
 
 ## Aksesibilitas
 
@@ -452,11 +444,11 @@ Aktifkan **Mode Teks** untuk menyembunyikan semua gambar di antarmuka pengguna. 
 
 Ubah bahasa aplikasi dan ganti pengaturan sistem default. Saat ini aplikasi mendukung lokalisasi berikut: Afrikaans, Akan, Albania, Amharik, Arab, Armenia, Assam, Aymara, Azerbaijan, Bambara, Bangla, Basque, Belarusia, Bosnia, Bulgaria, Burma, Katalan, Cebuano, Cina Sederhana, Cina Tradisional, Korsika, Kroasia, Ceko, Denmark, Divehi, Dogri, Belanda, Inggris, Esperanto, Estonia, Ewe, Filipina, Finlandia, Prancis, Galisia, Ganda, Georgia, Jerman, Yunani, Guaraní, Gujarati, Kreol Haiti, Hausa, Hawaii, Ibrani, Hindi, Hmong, Hungaria, Islandia, Igbo, Iloko, Indonesia, Irlandia, Italia, Jepang, Jawa, Kannada, Kazakh, Khmer, Kinyarwanda, Korea, Krio, Kurdi, Kurdi Sorani, Kirgiz, Laos, Latin, Latvia, Lingala, Lituania, Luksemburg, Makedonia, Maithili, Malagasi, Melayu, Malayalam, Malta, Maori, Marathi, Mizo, Mongolia, Nepali, Sotho Utara, Norwegia Bokmål, Nyanja, Odia, Oromo, Pashto, Persia, Polandia, Portugis, Punjabi, Rumania, Rusia, Samoa, Sansekerta, Gaelik Skotlandia, Serbia, Shona, Sindhi, Sinhala, Slovakia, Slovenia, Somalia, Sotho Selatan, Spanyol, Sunda, Swahili, Swedia, Tajik, Tamil, Tatar, Telugu, Thai, Tsonga, Turki, Turkmen, Ukraina, Urdu, Uyghur, Uzbek, Vietnam, Welsh, Xhosa, Yiddish, Yoruba, Zulu.
 
-## Cadangan & Pulihkan
+## Cadangkan dan pulihkan
 
 Cadangkan semua data aplikasi Anda atau migrasikan ke perangkat lain. Anda dapat memilih apa yang akan disertakan:
 
-- **Database** — semua trek dan daftar putar perpustakaan musik Anda. Trek offline tidak disertakan untuk menjaga ukuran cadangan tetap dapat dikelola.
+- **Basis Data** — semua trek dan daftar putar perpustakaan musik Anda. Trek offline tidak disertakan untuk menjaga ukuran cadangan tetap dapat dikelola.
 - **Sampul Album** — semua sampul album yang di-cache.
 - **Pengaturan** — semua pengaturan aplikasi Anda.
 
@@ -466,7 +458,7 @@ Untuk memulihkan data aplikasi di perangkat baru, pindahkan file cadangan ke per
 
 Kami memiliki panduan langkah demi langkah yang terperinci di sini: [Cara Mentransfer Perpustakaan Musik Anda Antar Perangkat di Evermusic: Panduan Langkah demi Langkah](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Bantuan
+## Panduan pengguna
 
 Buka panduan aplikasi untuk bantuan dan panduan dalam menggunakan aplikasi secara efektif.
 
@@ -482,7 +474,7 @@ Punya umpan balik atau butuh bantuan? Kirim umpan balik Anda ke tim dukungan kam
 
 Bagikan aplikasi dengan teman-teman Anda untuk membantu menyebarkan informasi.
 
-## Temukan Lebih Banyak Aplikasi
+## Dapatkan lebih banyak aplikasi
 
 Jelajahi aplikasi lain dari Everappz.
 

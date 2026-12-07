@@ -22,11 +22,11 @@ Evertag es un editor de metadatos musicales para **iPhone, iPad y Mac** que te p
 <div class="hx:w-full">
 
 {{% ls-details title="¿Qué es Evertag?" closed="true" %}}
-Evertag es un editor de metadatos musicales y gestor de portadas de álbumes para **iOS y macOS** que te permite corregir etiquetas, agregar arte de portada y organizar archivos de audio almacenados en tu dispositivo o en la nube.<br><br>
+Evertag es un editor de metadatos musicales y gestor de portadas de álbumes para **iOS y macOS** que te permite corregir etiquetas, añadir arte de portada y organizar archivos de audio almacenados en tu dispositivo o en la nube.<br><br>
 
 La aplicación admite una amplia variedad de formatos de audio populares — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE y muchos otros — y te permite editar etiquetas comunes como **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, además de campos extendidos como **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, valores de **REPLAY-GAIN** y clasificaciones de **PARENTAL ADVISORY**. Puedes trabajar con un archivo a la vez o cambiar al **modo por lotes** para editar múltiples pistas simultáneamente — perfecto para organizar álbumes completos o listas de reproducción.<br><br>
 
-Una de las características más destacadas de Evertag es su capacidad para obtener portadas de álbumes faltantes de internet (a través de MusicBrainz) o permitirte agregar las tuyas propias desde la biblioteca de Fotos. El editor de letras integrado admite tanto letras simples como letras **sincronizadas (LRC)** e incluye accesos directos con un toque a Lrclib, Genius, Lyricsify y búsqueda de Google. La aplicación admite edición **en el lugar**, para que puedas modificar etiquetas de audio sin copiar archivos.<br><br>
+Una de las características más destacadas de Evertag es su capacidad para obtener portadas de álbumes faltantes de internet (a través de MusicBrainz) o permitirte añadir las tuyas propias desde la biblioteca de Fotos. El editor de letras integrado admite tanto letras simples como letras **sincronizadas (LRC)** e incluye accesos directos con un toque a Lrclib, Genius, Lyricsify y búsqueda de Google. La aplicación admite edición **en el lugar**, para que puedas modificar etiquetas de audio sin copiar archivos.<br><br>
 
 Tanto si gestionas música en tu dispositivo como en la nube (iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology, pCloud y muchos más), Evertag ofrece acceso fluido a archivos y edición — ideal para músicos, DJs, podcasters y coleccionistas que desean una biblioteca limpia y bien organizada en iPhone, iPad o Mac sin usar un editor de etiquetas de escritorio. Consulta la [guía de usuario](/docs/guide/evertag/) completa para capturas de pantalla y tutoriales.<br><br>
 {{% /ls-details %}}
@@ -136,13 +136,13 @@ Evertag se conecta a la gama completa de servicios en la nube populares y te per
 
 **iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD (TeraCLOUD), HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, Baidu Pan (百度网盘)**.<br><br>
 
-También puedes conectar cualquier NAS personal, Apple Time Capsule o computadora que hable **SMB** o **WebDAV** — consulta la [guía de Conexiones](/docs/guide/evertag/evertag-guide-connections/) para la configuración paso a paso. En la versión gratuita puedes agregar una cuenta en la nube; **Premium** te permite conectar tantas cuentas como necesites.<br><br>
+También puedes conectar cualquier NAS personal, Apple Time Capsule o ordenador que hable **SMB** o **WebDAV** — consulta la [guía de Conexiones](/docs/guide/evertag/evertag-guide-connections/) para la configuración paso a paso. En la versión gratuita puedes añadir una cuenta en la nube; **Premium** te permite conectar tantas cuentas como necesites.<br><br>
 {{% /ls-details %}}
 
-{{% ls-details title="¿Cómo agrego una nueva cuenta en la nube?" closed="true" %}}
-Abre la pestaña **Conexiones** → toca **Conectar al almacenamiento en la nube** → elige un proveedor de la lista (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru o Baidu Pan) → inicia sesión en la página oficial del proveedor → toca **Hecho**.<br><br>
+{{% ls-details title="¿Cómo añado una nueva cuenta en la nube?" closed="true" %}}
+Abre la pestaña **Archivos** → toca **Conectar un almacenamiento en la nube** → elige un proveedor de la lista (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru o Baidu Pan) → inicia sesión en la página oficial del proveedor → toca **Hecho**.<br><br>
 
-Si la conexión falla, verifica tu conexión a internet y credenciales, y asegúrate de que la autenticación de dos factores esté configurada correctamente para ese servicio. En la versión **Premium** puedes agregar un número ilimitado de cuentas y anclar carpetas profundamente anidadas a la lista de **Acceso Rápido** en la parte superior de la pantalla de Conexiones para navegar con un toque.<br><br>
+Si la conexión falla, verifica tu conexión a internet y credenciales, y asegúrate de que la autenticación de dos factores esté configurada correctamente para ese servicio. En la versión **Premium** puedes añadir un número ilimitado de cuentas y anclar carpetas profundamente anidadas a la lista de **Acceso Rápido** en la parte superior de la pantalla de Conexiones para navegar con un toque.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo editar etiquetas de audio en Google Drive, Dropbox o iCloud Drive sin descargar toda la biblioteca?" closed="true" %}}
@@ -160,11 +160,11 @@ Puedes controlar cómo se comportan los guardados en **Ajustes → Editor de eti
 {{% ls-details title="¿Puedo usar Evertag con un NAS como Synology, QNAP, Asustor o Apple Time Capsule?" closed="true" %}}
 Sí. Conecta cualquier NAS usando **SMB** o **WebDAV** — son los dos protocolos que todos los principales fabricantes de NAS (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) admiten de forma predeterminada.<br><br>
 
-• **SMB** — toca **Conectar al almacenamiento en la nube → SMB**, ingresa `smb://nas-ip-address/shared-folder-name`, elige la versión del protocolo (Auto / SMB1 / SMB2), ingresa login + contraseña, toca **Hecho**. Tutorial completo: [Transmitir música desde Mac o PC mediante SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — toca **Conectar un almacenamiento en la nube → SMB**, ingresa `smb://nas-ip-address/shared-folder-name`, elige la versión del protocolo (Versión automática / SMB1 / SMB2), ingresa login + contraseña, toca **Hecho**. Tutorial completo: [Transmitir música desde Mac o PC mediante SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — mismo flujo, pero ingresa `http://server-name` o `https://server-name` para SSL. Tutorial completo: [Conectar almacenamiento NAS mediante WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — compatible como integración de primera clase (separado del WebDAV genérico). Tutorial completo: [Conectar Synology NAS y escuchar música en iPhone o Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Los dispositivos que transmiten en la red local también aparecen automáticamente en la sección **Dispositivos disponibles** de la pantalla de Conexiones.<br><br>
+Los dispositivos que transmiten en la red local también aparecen automáticamente en **Dispositivos disponibles**, en la sección **Red local** de la pestaña Archivos.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo actualizo automáticamente los metadatos de un archivo en un servicio en la nube después de editarlo?" closed="true" %}}
@@ -172,17 +172,17 @@ El comportamiento de guardado para archivos en la nube se controla en **Ajustes 
 
 • **Mostrar mensaje de confirmación** *(predeterminado)* — la aplicación te pregunta antes de subir el archivo editado de vuelta a la nube.<br>
 • **Actualizar automáticamente los metadatos del archivo** — la aplicación vuelve a subir el archivo silenciosamente inmediatamente después de que tocas **Guardar** en el editor de etiquetas.<br>
-• **No actualizar los metadatos del archivo** — la aplicación omite la subida por completo; tus cambios permanecen locales y la copia en la nube no se modifica.<br><br>
+• **No actualizar metadatos del archivo** — la aplicación omite la subida por completo; tus cambios permanecen locales y la copia en la nube no se modifica.<br><br>
 
 Combina esto con **Ajustes → Editor de etiquetas de audio → Editar archivos en línea** para decidir si la copia descargada localmente se elimina (ahorra espacio) o se conserva (reapertura más rápida) después de cada edición.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué no aparecen mis cambios después de editar un archivo en la nube?" closed="true" %}}
-Primero, verifica que tu preferencia **Actualizar archivos en línea** no esté configurada en **No actualizar los metadatos del archivo** — ese modo mantiene los cambios locales y nunca vuelve a subir a la nube. Abre **Ajustes → Editor de etiquetas de audio → Actualizar archivos en línea** y elige **Mostrar mensaje de confirmación** o **Actualizar automáticamente los metadatos del archivo** en su lugar.<br><br>
+Primero, verifica que tu preferencia **Actualizar archivos en línea** no esté configurada en **No actualizar metadatos del archivo** — ese modo mantiene los cambios locales y nunca vuelve a subir a la nube. Abre **Ajustes → Editor de etiquetas de audio → Actualizar archivos en línea** y elige **Mostrar mensaje de confirmación** o **Actualizar automáticamente los metadatos del archivo** en su lugar.<br><br>
 
 Otras cosas que verificar:<br>
 • Tienes **permiso de escritura** para la carpeta en la nube. Algunos montajes WebDAV / SMB compartidos / de solo lectura aceptarán la subida silenciosamente pero la descartarán.<br>
-• El proveedor de nube puede haberte desconectado silenciosamente — abre la cuenta y vuelve a autenticarte desde **Conexiones → … → Ajustes**.<br>
+• El proveedor de nube puede haberte desconectado silenciosamente — abre la cuenta y vuelve a autenticarte desde **Archivos → … → Ajustes**.<br>
 • El cliente de escritorio o web del servicio en la nube puede estar sincronizando todavía la versión antigua. Espera un minuto y actualiza.<br>
 • Si usas **iCloud Drive**, el archivo puede estar todavía subiendo desde otro dispositivo. Abre el archivo en la aplicación Archivos de iOS y confirma que el indicador de sincronización ya no gira.<br><br>
 
@@ -190,7 +190,7 @@ Otras cosas que verificar:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo descargo archivos del almacenamiento en la nube?" closed="true" %}}
-Primero necesitas al menos una cuenta en la nube conectada — abre la pantalla **Conexiones** y agrega un proveedor.<br><br>
+Primero necesitas al menos una cuenta en la nube conectada — abre la pestaña **Archivos** y añade un proveedor.<br><br>
 
 Para descargar archivos o carpetas:<br>
 1. Abre el servicio de almacenamiento en la nube conectado.<br>
@@ -198,7 +198,7 @@ Para descargar archivos o carpetas:<br>
 3. Toca el botón **Más acciones** (`…`) en la parte superior derecha y elige **Seleccionar**.<br>
 4. Marca los archivos o carpetas que necesitas y luego toca **Descargar**.<br><br>
 
-Las descargas llegan a la carpeta **Archivos locales → Descargas** y aparecen en la **cola de transferencia** — ábrela desde el icono de flechas giratorias en la parte superior izquierda de la pantalla Archivos locales. Puedes cambiar el destino predeterminado en **Ajustes → Gestor de archivos → Guardar archivos descargados en** y alternar transferencias en segundo plano desde la misma pantalla.<br><br>
+Las descargas llegan a la carpeta **Archivos → Descargas** y aparecen en la **cola de transferencia** — ábrela desde **Ajustes → Gestor de archivos → Tareas de transferencia de archivos**, o desde el botón **Transferencias de archivos** que aparece en la barra de navegación mientras hay transferencias en curso. Puedes cambiar el destino predeterminado en **Ajustes → Gestor de archivos → Guardar archivos descargados en** y alternar transferencias en segundo plano desde la misma pantalla.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo gestiono archivos en un almacenamiento de red?" closed="true" %}}
@@ -206,7 +206,7 @@ Abre una carpeta en la nube, toca el botón **…** en la parte superior derecha
 
 Acciones disponibles en la selección:<br>
 • **Editar etiquetas de audio** — abre uno o varios archivos en el [editor de etiquetas](/docs/guide/evertag/evertag-guide-tag-editor/) (modo por lotes para selección múltiple).<br>
-• **Descargar** — copia el/los archivo(s) o carpeta a la sección **Archivos locales**.<br>
+• **Descargar** — copia el/los archivo(s) o carpeta a la sección **Archivos en esta aplicación**.<br>
 • **Mover** — reubica el elemento en otra carpeta dentro de la misma cuenta en la nube.<br>
 • **Renombrar** — renombra el archivo o carpeta en el servidor remoto.<br>
 • **Eliminar** — elimina permanentemente el archivo o carpeta de la nube (irreversible).<br>
@@ -217,13 +217,13 @@ Si no hay espacio para cada acción, la barra de herramientas muestra un botón 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo edito metadatos de archivos de música almacenados localmente en iPhone o iPad?" closed="true" %}}
-Abre **Archivos locales** y desplázate a la sección **Archivos en este iPhone** (o iPad / Mac).<br><br>
+Abre la pestaña **Archivos** y desplázate a la sección **Archivos en este iPhone** (o iPad / Mac).<br><br>
 
 • Elige **Abrir archivos…** para seleccionar uno o más archivos de audio en cualquier lugar del dispositivo, o **Abrir carpeta…** para seleccionar una carpeta completa.<br>
-• Confirma con **Abrir** — los archivos se agregan inmediatamente al editor, **se editan en el lugar** y nunca se copian en Evertag.<br><br>
+• Confirma con **Abrir** — los archivos se añaden inmediatamente al editor, **se editan en el lugar** y nunca se copian en Evertag.<br><br>
 
-**Acceso rápido a una carpeta del dispositivo.** Omite el selector cada vez agregando una carpeta a la sección:<br>
-1. Abre **Archivos locales**.<br>
+**Acceso rápido a una carpeta del dispositivo.** Omite el selector cada vez añadiendo una carpeta a la sección:<br>
+1. Abre la pestaña **Archivos**.<br>
 2. Desplázate a **Archivos en este dispositivo** y toca **Conectar una carpeta**.<br>
 3. Elige la carpeta de música y toca **Abrir**.<br><br>
 
@@ -233,11 +233,11 @@ La carpeta aparece en la lista **Archivos en este iPhone** con acceso de lectura
 {{% ls-details title="¿Cómo transfiero música a Evertag desde mi ordenador?" closed="true" %}}
 Puedes conectar tu ordenador o NAS usando **SMB**, **WebDAV**, **Wi-Fi Drive** o **Compartir archivos de Finder** (iTunes File Sharing en macOS antiguo).<br><br>
 
-**SMB** — toca **Conectar al almacenamiento en la nube → SMB**, ingresa `smb://computer-ip-address/shared-folder-name`, establece credenciales, toca **Hecho**. Tutorial completo: [Transferir archivos desde un ordenador al iPhone usando SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — toca **Conectar un almacenamiento en la nube → SMB**, ingresa `smb://computer-ip-address/shared-folder-name`, establece credenciales, toca **Hecho**. Tutorial completo: [Transferir archivos desde un ordenador al iPhone usando SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — mismo flujo con `http://server-name` (o `https://` para SSL). Tutorial completo: [Conectar almacenamiento NAS mediante WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — completamente inalámbrico. Abre **Conexiones → Ordenador → Conectar por Wi-Fi** e inicia el servidor, luego abre la URL mostrada en el navegador de tu ordenador y **arrastra y suelta** archivos en la página. Ambos dispositivos deben compartir la misma red Wi-Fi. Tutorial completo: [Transferir archivos inalámbricamente usando Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — completamente inalámbrico. Abre **Archivos → Ordenador → Conectar usando Wi-Fi** e inicia el servidor, luego abre la URL mostrada en el navegador de tu ordenador y **arrastra y suelta** archivos en la página. Ambos dispositivos deben compartir la misma red Wi-Fi. Tutorial completo: [Transferir archivos inalámbricamente usando Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Compartir archivos de Finder** (o iTunes File Sharing en macOS / Windows antiguo) — conecta tu iPhone/iPad al ordenador con un cable, abre **Finder → tu dispositivo → Archivos → Evertag** y arrastra archivos a la carpeta compartida. Tutorial completo: [Reproducir archivos locales de iTunes en mi iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -288,19 +288,19 @@ Si el botón 'Buscar portada de álbum' no está visible, actívalo en **Ajustes
 Sí. La búsqueda automática y manual de etiquetas de Evertag está impulsada por la base de datos **MusicBrainz** — uno de los proyectos de metadatos musicales abiertos más grandes con más de 50 millones de pistas.<br><br>
 
 Hay dos flujos disponibles desde la barra de herramientas inferior del editor de etiquetas:<br>
-• **Búsqueda automática de etiquetas de audio** — búsqueda de mejor coincidencia usando metadatos existentes de artista / álbum / título.<br>
-• **Búsqueda manual de etiquetas de audio** — elige el álbum, la canción y el conjunto exacto de campos a aplicar.<br><br>
+• **Buscar automáticamente etiquetas de audio** — búsqueda de mejor coincidencia usando metadatos existentes de artista / álbum / título.<br>
+• **Buscar manualmente etiquetas de audio** — elige el álbum, la canción y el conjunto exacto de campos a aplicar.<br><br>
 
 También puedes almacenar identificadores de MusicBrainz directamente: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID y más (consulta la referencia de [Mapeo de Campos de Etiquetas](/docs/guide/evertag/evertag-tag-field-mappings/)). Estos IDs permiten que otras aplicaciones compatibles con MusicBrainz (Picard, MusicBrainz Browser, Roon, Plex) hagan referencias cruzadas de tus pistas de manera confiable.<br><br>
 {{% /ls-details %}}
 
-{{% ls-details title="¿Cómo agrego letras a las canciones en Evertag?" closed="true" %}}
+{{% ls-details title="¿Cómo añado letras a las canciones en Evertag?" closed="true" %}}
 Las letras se encuentran en el **editor de etiquetas extendido**. Aquí está el camino rápido:<br><br>
 
 1. Toca un archivo para abrir el editor de etiquetas.<br>
 2. Toca **Mostrar etiquetas extendidas** para habilitar el conjunto completo de campos.<br>
 3. Desplázate a la sección **Letras no sincronizadas** y toca el campo.<br>
-4. Toca **Agregar nueva página** — cada página de letras tiene su propio **Idioma** y **Descripción**, de modo que una pista única puede contener múltiples traducciones.<br>
+4. Toca **Añadir nueva página** — cada página de letras tiene su propio **Idioma** y **Descripción**, de modo que una pista única puede contener múltiples traducciones.<br>
 5. En el campo **Texto**, pega letras simples o **letras en formato LRC (con marcas de tiempo)** — el marcador de posición muestra un ejemplo.<br>
 6. Toca **Hecho** en cada pantalla, luego **Guardar** para escribir las letras en el archivo de audio.<br><br>
 
@@ -325,10 +325,10 @@ Para respuestas de autoayuda, consulta la [Guía de Usuario](/docs/guide/evertag
 Eliminar la aplicación de iOS, iPadOS o macOS elimina **todos** los archivos que Evertag creó, incluidas canciones descargadas, miniaturas en caché, portadas de álbumes, ajustes, el código de acceso y tokens de autenticación para cuentas en la nube conectadas.<br><br>
 
 Si prefieres conservar la aplicación pero liberar espacio sin desinstalarla:<br>
-• **Ajustes → Gestor de archivos → Miniaturas para archivos → Eliminar todo** — descarta miniaturas en caché.<br>
-• **Ajustes → Gestor de archivos → Eliminar archivos temporales** — borra la carpeta de caché.<br>
-• Abre **Archivos locales → Descargas** y elimina archivos o carpetas individuales que ya no necesites.<br>
-• Desconecta cuentas en la nube desde la pantalla **Conexiones** para eliminar sus tokens de autenticación.<br><br>
+• **Ajustes → Gestor de archivos → Almacenamiento de miniaturas → Eliminar todo** — descarta miniaturas en caché.<br>
+• **Ajustes → Gestor de archivos → Archivos temporales → Eliminar todo** — borra la carpeta de caché.<br>
+• Abre **Archivos → Descargas** y elimina archivos o carpetas individuales que ya no necesites.<br>
+• Desconecta cuentas en la nube desde la pestaña **Archivos** para eliminar sus tokens de autenticación.<br><br>
 
 Los archivos en el lado de la nube nunca se eliminan al desinstalar Evertag — permanecen en los servidores del proveedor de nube y se pueden acceder desde cualquier cliente web.<br><br>
 {{% /ls-details %}}

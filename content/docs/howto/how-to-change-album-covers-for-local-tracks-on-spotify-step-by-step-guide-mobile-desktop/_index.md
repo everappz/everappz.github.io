@@ -186,7 +186,7 @@ Evertag supports two modes of editing:
 
 - **Batch Mode**  
   - Select and edit multiple files at once  
-  - Tap **Edit several files simultaneously** at the bottom of the screen
+  - Tap **Edit files simultaneously** at the bottom of the screen
 
 ## Single-File Mode: Extended Tags
 
@@ -282,7 +282,7 @@ Force-close the Spotify app and reopen it. Spotify caches metadata and needs a r
 {{% /ls-details %}}
 
 {{% ls-details title="Can I edit tags for multiple files at once?" closed="true" %}}
-Yes. Evertag supports batch editing. Select multiple files and tap "Edit several files simultaneously" to update tags and artwork for all selected tracks at once.
+Yes. Evertag supports batch editing. Select multiple files and tap "Edit files simultaneously" to update tags and artwork for all selected tracks at once.
 {{% /ls-details %}}
 
 {{% ls-details title="Do I need to copy files to the Spotify folder?" closed="true" %}}

@@ -63,7 +63,7 @@ Each time you tap the **Audio Bookmark** button, a new bookmark is created for t
 
 To enable seamless playback continuation:
 
-1. In the app, go to **Settings > Audio Player > General** and enable **Save Audio Player State**.  
+1. In the app, go to **Settings > Audio Player > General** and enable **Save Playback Queue**. To also resume each file from the exact point where you stopped, enable **Save Playback Position**.  
 2. With this setting enabled, if the app is closed or unloaded, the widget will display an active play button. Tapping it will reopen the app in the background and resume playback from the last saved position.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -89,7 +89,7 @@ Choose Small for basic play/pause and favorites. Choose Medium if you want skip 
 {{% /ls-details %}}
 
 {{% ls-details title="Can I use the widget to resume an audiobook?" closed="true" %}}
-Yes. Enable "Save Audio Player State" in Settings, and the widget will resume playback from your last position even after the app has been closed.
+Yes. Enable "Save Playback Queue" and "Save Playback Position" in Settings > Audio Player > General, and the widget will resume playback from your last position even after the app has been closed.
 {{% /ls-details %}}
 
 {{% ls-details title="Are the widgets available on iPad?" closed="true" %}}

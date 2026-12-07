@@ -134,7 +134,7 @@ Toistaaksesi ladatun `.m3u`-tiedoston Apple-laitteellasi, käytä **Evermusic**-
 
 ### 2. Tuo soittolista
 
-Napauta **Add Playlist**, valitse sitten **Import Playlist**.
+Napauta **plus (+)** -painiketta, valitse sitten **Tuo soittolista**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Napauta Import Playlist lisätäksesi ladatun M3U:n" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}

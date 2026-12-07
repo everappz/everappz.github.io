@@ -3,7 +3,7 @@ title: "Flacbox 7.6: Ny BASS-lydmotor, effekter, DSP og en live musikvisualizer"
 date: 2026-07-23T00:00:00+02:00
 description: "Flacbox 7.6 til iPhone, iPad og Mac tilføjer en professionel BASS-lydmotor til tabsfri afspilning og hi-res-afspilning, automatisk lydstyrkeudjævning baseret på loudness, en effektsuite med elleve studieeffekter (rumklang, delay, multi-tap-ekko, chorus, flanger, phaser, auto-wah, forvrængning, kompressor, stereorotation, crossfeed), en DSP-processor med 14 filtre, en fuldskærms musikvisualizer i realtid, afspilning af tracker- og MOD-musik (MOD, XM, IT, S3M, MTM, UMX, MO3), et fornyet design til effekter og equalizer samt CarPlay-forbedringer."
 keywords: ["Flacbox 7.6", "Flacbox opdatering", "BASS lydmotor iPhone", "tabsfri musikafspiller iOS", "hi-res lydafspiller iPhone 2026", "FLAC afspiller iPhone", "DSD afspiller iOS", "ALAC afspiller iPhone", "APE afspiller iOS", "MOD afspiller iPhone", "tracker musikafspiller iOS", "afspil XM IT S3M på iPhone", "lydeffekter i realtid iOS", "rumklang delay chorus flanger phaser iPhone", "auto-wah forvrængning kompressor iOS", "crossfeed hovedtelefoner iOS", "stereorotation lydeffekt", "DSP processor musikafspiller iPhone", "parametriske EQ-filtre iOS", "bit crusher ring modulator iOS", "musikvisualizer iPhone", "lydvisualizer i realtid iOS", "lydstyrkenormalisering iPhone", "loudness-udjævning musikafspiller", "toneleje- og tempokontrol iOS", "CarPlay hi-res lydafspiller", "cloud musikafspiller iOS 2026"]
-tags: ["Flacbox", "Flacbox 7.6", "BASS-lydmotor", "Lydeffekter", "DSP", "Musikvisualizer", "Lydstyrkeudjævning", "Loudness-normalisering", "Rumklang", "Delay", "Chorus", "Flanger", "Phaser", "Auto-Wah", "Forvrængning", "Kompressor", "Crossfeed", "Tracker-musik", "MOD", "Equalizer", "FLAC", "DSD", "ALAC", "APE", "CarPlay", "Hi-Res-lyd", "Nyheder"]
+tags: ["Flacbox", "Flacbox 7.6", "BASS-lydmotor", "Lydeffekter", "DSP", "Musikvisualizer", "Lydstyrkeudjævning", "Loudness-normalisering", "Reverb", "Delay", "Chorus", "Flanger", "Phaser", "Auto-Wah", "Distortion", "Compressor", "Crossfeed", "Tracker-musik", "MOD", "Equalizer", "FLAC", "DSD", "ALAC", "APE", "CarPlay", "Hi-Res-lyd", "Nyheder"]
 cascade:
   type: docs
 authors:
@@ -47,25 +47,25 @@ For dine **lokale filer forhåndsscanner Flacbox dit bibliotek**, så afspilning
 
 Fire forudindstillinger dækker de almindelige tilfælde:
 
-- **Let** — mild udjævning (mål −20 LUFS, op til +6 dB løft).
+- **Light** — mild udjævning (mål −20 LUFS, op til +6 dB løft).
 - **Standard** — standardværdien, streaming-agtig loudness (mål −16 LUFS, op til +12 dB løft for stille spor).
-- **Kraftig** — aggressiv matchning for meget blandede biblioteker (mål −14 LUFS, op til +18 dB).
-- **Nat** — mere stille og ensartet til lytning med lav lydstyrke om aftenen (mål −23 LUFS).
+- **Strong** — aggressiv matchning for meget blandede biblioteker (mål −14 LUFS, op til +18 dB).
+- **Night** — mere stille og ensartet til lytning med lav lydstyrke om aftenen (mål −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Ny effektsuite til lyd
 
 Flacbox 7.6 tilføjer en suite med **elleve lydeffekter i realtid**, som du kan stable og justere, mens musikken spiller. Hver effekt kører live inde i BASS™-motoren, så den anvendes på alt, du lytter til, uden at dine filer skal genkodes. Hver effekt har **sin egen dedikerede skærm, et bibliotek af forudindstillinger og en øjeblikkelig til/fra-kontakt**, så du kan afprøve en lyd med ét tryk og slå den fra lige så hurtigt.
 
-- **Rumklang** — tilføjer en fornemmelse af rum, fra et snævert lokale til en stor sal.
+- **Reverb** — tilføjer en fornemmelse af rum, fra et snævert lokale til en stor sal.
 - **Delay** — et klassisk ekko med justerbar tid og feedback.
-- **Multi-tap-ekko** — lagdelte, rytmiske gentagelser for et rigere ekko end en enkelt delay-linje.
+- **Multi-tap echo** — lagdelte, rytmiske gentagelser for et rigere ekko end en enkelt delay-linje.
 - **Chorus** — gør en lyd fyldigere og bredere ved at blande let ustemte kopier.
 - **Flanger** — den fejende "whoosh" som fra et jetfly, skabt af et moduleret kort delay.
 - **Phaser** — en blød, hvirvlende bevægelse hen over frekvensspektret.
 - **Auto-wah** — et envelope-drevet filtersweep, der reagerer på musikkens dynamik.
-- **Forvrængning** — fra subtil varme og korn til fuld lo-fi-karakter.
-- **Kompressor** — udjævner høje og stille passager for en mere kontrolleret, fremtrædende lyd.
-- **Stereorotation** — flytter lyden rundt i stereofeltet for et rummeligt, bevægeligt billede.
+- **Distortion** — fra subtil varme og korn til fuld lo-fi-karakter.
+- **Compressor** — udjævner høje og stille passager for en mere kontrolleret, fremtrædende lyd.
+- **Stereo rotation** — flytter lyden rundt i stereofeltet for et rummeligt, bevægeligt billede.
 - **Crossfeed** — blander lidt af hver kanal ind i den anden, så hårdt panorerede optagelser lyder **mere naturligt i hovedtelefoner**, tættere på, hvordan du hører rigtige højttalere i et rum.
 
 Juster en hvilken som helst kontrol, og Flacbox husker dine indstillinger, så din lyd vender tilbage præcis, som du forlod den.
@@ -77,19 +77,19 @@ For lyttere, der vil gå i dybden, introducerer Flacbox 7.6 en **DSP-processor i
 De 14 DSP-filtre i realtid er:
 
 1. **Gain** — niveaujustering for kæden.
-2. **Lavpasfilter** — skærer diskanten over en valgt frekvens.
-3. **Højpasfilter** — skærer bassen under en valgt frekvens.
-4. **Båndpasfilter** — bevarer et bånd og fjerner resten.
-5. **Notch-filter** — fjerner kirurgisk en smal problemfrekvens.
-6. **Peaking-EQ** — hæv eller sænk et klokkeformet bånd.
-7. **Low-shelf-EQ** — form alt under en frekvens (baskontrol).
-8. **High-shelf-EQ** — form alt over en frekvens (diskantkontrol).
-9. **Soft-clip-mætning** — mild, musikalsk varme og loudness.
+2. **Low-pass filter** — skærer diskanten over en valgt frekvens.
+3. **High-pass filter** — skærer bassen under en valgt frekvens.
+4. **Band-pass filter** — bevarer et bånd og fjerner resten.
+5. **Notch filter** — fjerner kirurgisk en smal problemfrekvens.
+6. **Peaking EQ** — hæv eller sænk et klokkeformet bånd.
+7. **Low-shelf EQ** — form alt under en frekvens (baskontrol).
+8. **High-shelf EQ** — form alt over en frekvens (diskantkontrol).
+9. **Soft-clip saturation** — mild, musikalsk varme og loudness.
 10. **Bit crusher** — bevidst lo-fi, retro digital karakter.
 11. **Tremolo** — rytmisk lydstyrkemodulation.
 12. **Delay** — et ekko på DSP-niveau, som du kan placere hvor som helst i kæden.
 13. **Ring modulator** — metalliske, klokkeagtige, eksperimentelle teksturer.
-14. **Stereobredde** — indsnævr eller udvid stereobilledet.
+14. **Stereo width** — indsnævr eller udvid stereobilledet.
 
 Sammen med [10-bånds equalizeren](#refreshed-design) og [effektsuiten](#new-audio-effects-suite) forvandler DSP-processoren Flacbox til en ægte **mobil lydarbejdsstation** for dit tabsfri bibliotek.
 
@@ -156,7 +156,7 @@ Flacbox 7.6 bruger **EBU R128-loudnessmåling** (ITU-R BS.1770-standarden) til a
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydeffekter findes i Flacbox 7.6?" closed="true" %}}
-Elleve effekter i realtid, som du kan stable og justere, mens musikken spiller: **rumklang, delay, multi-tap-ekko, chorus, flanger, phaser, auto-wah, forvrængning, kompressor, stereorotation og crossfeed**. Hver effekt har **sin egen skærm, et bibliotek af forudindstillinger og en øjeblikkelig til/fra-kontakt**, og Flacbox husker dine indstillinger mellem sessionerne. Crossfeed får især hårdt panorerede optagelser til at lyde mere naturligt i hovedtelefoner.
+Elleve effekter i realtid, som du kan stable og justere, mens musikken spiller: **Reverb, Delay, Multi-tap echo, Chorus, Flanger, Phaser, Auto-wah, Distortion, Compressor, Stereo rotation og Crossfeed**. Hver effekt har **sin egen skærm, et bibliotek af forudindstillinger og en øjeblikkelig til/fra-kontakt**, og Flacbox husker dine indstillinger mellem sessionerne. Crossfeed får især hårdt panorerede optagelser til at lyde mere naturligt i hovedtelefoner.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er DSP-processoren, og hvilke filtre indeholder den?" closed="true" %}}

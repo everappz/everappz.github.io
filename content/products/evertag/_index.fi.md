@@ -180,84 +180,208 @@ Evertag on musiikin tunniste-editori iPhonelle ja Macille, jonka on kehittänyt 
 
 <div class="hx:w-full">
 {{% ls-details title="Mikä on Evertag?" closed="true" %}}
-Evertag on tehokas musiikin metatietojen muokkain ja albumin kansien hallintaohjelma, joka on suunniteltu iOS:lle ja macOS:lle. Se antaa sinulle työkalut musiikkikokoelmasi järjestämiseen ammattimaisesti. Sovellus tukee laajaa valikoimaa suosittuja äänimuotoja, mukaan lukien MP3, FLAC, WAV, M4A, WMA, OGG ja monet muut. Voit muokata yleisiä tunnisteita ja laajennettuja kenttiä, työskennellä yksittäisten tiedostojen tai useiden raitojen kanssa erämuokkaustilassa.<br><br>
+Evertag on tehokas musiikin metatietojen muokkain ja albumin kansien hallintaohjelma iOS:lle ja macOS:lle. Sen työkaluilla järjestät musiikkikokoelmasi kuin ammattilainen, olivatpa tiedostosi tallennettuina paikallisesti tai pilvessä. Selkeän käyttöliittymän ja edistyneiden muokkausominaisuuksien ansiosta Evertagilla on helppo korjata puuttuvat tunnisteet, lisätä laadukkaita kansikuvia ja varmistaa, että musiikkikirjastosi näyttää hyvältä ja pysyy yhtenäisenä.<br><br>
 
-Evertag voi hakea puuttuvat albumin kannet internetistä tai antaa sinun lisätä omasi manuaalisesti. Voit myös lisätä sanoituksia kappaleilesi. Sovellus tukee paikan päällä muokkausta, joten sinun ei tarvitse kopioida tiedostoja. Se on täydellinen ratkaisu muusikoille, DJ:ille ja keräilijöille, jotka haluavat pitää musiikkikirjastonsa järjestyksessä iPhonella ja iPadilla.<br><br>
+Sovellus tukee laajaa valikoimaa suosittuja äänimuotoja, kuten MP3, FLAC, WAV, M4A, WMA, OGG ja monia muita. Voit muokata yleisiä tunnisteita, kuten **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR** ja **TRACK NUMBER**, sekä laajennettuja kenttiä, kuten **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs** ja muita. Voit käsitellä yhtä tiedostoa kerrallaan tai siirtyä **erämuokkaustilaan** ja muokata useita raitoja samanaikaisesti, mikä sopii täydellisesti kokonaisten albumien tai soittolistojen järjestämiseen.<br><br>
+
+Yksi Evertagin erottuvimmista ominaisuuksista on kyky hakea puuttuvat albumin kannet suoraan internetistä tai antaa sinun lisätä omasi käsin. Voit myös lisätä kappaleisiisi synkronoimattomia sanoituksia sanoitusmuokkaimella, mikä parantaa toistoa yhteensopivissa soittimissa. Sovellus tukee tiedostojen muokkaamista niiden alkuperäisessä sijainnissa, joten voit muuttaa äänitunnisteita kopioimatta tai siirtämättä tiedostoja.<br><br>
+
+Hallitsetpa musiikkia laitteellasi tai pilvessä Dropboxin, OneDriven, MEGAn tai muiden palveluiden avulla, Evertag tarjoaa saumattoman pääsyn tiedostoihin ja niiden muokkaukseen. Se on täydellinen ratkaisu muusikoille, DJ:ille ja keräilijöille, jotka haluavat pitää musiikkikirjastonsa siistinä ja hyvin järjestettynä iPhonella ja iPadilla ilman pöytätietokonetta.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evertag ilmainen?" closed="true" %}}
-Evertag on ilmainen sovellus, jossa on joitakin rajoituksia, jotka voit poistaa päivittämällä Premium-versioon. Sovellus tarjoaa kertaluonteisen elinikäisen oston ja kaksi tilausvaihtoehtoa (1 kuukausi ja 1 vuosi). Perhejako on käytössä kaikille ostoille ja suunnitelmille.<br><br>
-Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloud-synkronoinnin avulla.<br><br>
+Evertag on ilmainen sovellus, jossa on joitakin rajoituksia, jotka voit poistaa päivittämällä Premium-versioon. Sovellus tarjoaa kertaluonteisen elinikäisen oston sekä kaksi tilausvaihtoehtoa (1 kuukausi ja 1 vuosi), joilla poistat kaikki rajoitukset, joten voit valita itsellesi parhaan ja edullisimman hinnan. Hinnat voivat vaihdella maan tai alueen mukaan. Huomaa myös, että Perhejako on käytössä kaikissa ostoissa ja tilauksissa, joten voit jakaa Premium-version perheenjäsentesi kanssa.<br><br>
+Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä, ja tieto synkronoidaan iCloudin avulla. Jos sinulla on Premium-versio iOS-laitteellasi, varmista, että sinulla on uusin versio asennettuna ja että iCloud on käytössä. Käynnistä sovellus iOS:llä ja odota minuutti, jotta ostotietosi ehtivät siirtyä iCloudiin.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä ero on Evertag Free- ja Evertag Premium -versioiden välillä?" closed="true" %}}
 
 **Evertag Free**  <br>
-Sisältää mainoksia. Perustunnisteiden, albumin kansien ja erämuokkauksen käyttö. 1 pilvitili, 10 suosikkia, 20 automaattista tunnistehakua ja 20 kansihakua päivässä.<br><br>
+Evertag Free antaa sinulle käyttöön tehokkaat musiikin metatietojen muokkausominaisuudet tietyin toiminnallisin rajoituksin. Se sisältää mainoksia ja mahdollistaa tunnisteiden muokkaimen, albumin kansien muokkaimen ja erämuokkauksen peruskäytön. Voit korjata koodausongelmia, yhdistää 1 pilvitallennustilin ja merkitä enintään 10 suosikkitiedostoa. Lisäksi voit tehdä 20 automaattista tunnistehakua ja 20 albumin kansihakua päivässä.<br><br>
+
+Tämä versio sopii hyvin käyttäjille, jotka haluavat kokeilla Evertagin perusominaisuuksia ilman tilausta. Voit muokata yli 120 äänitunnistetta, hallita tiedostojasi suoraan pilvestä ja järjestää musiikkikirjastoasi sisäänrakennetulla tiedostonhallinnalla.<br><br>
 
 **Evertag Premium (kuukausittain, vuosittain tai elinikäinen)**  <br>
-Ei mainoksia. Rajaton käyttö kaikkiin ominaisuuksiin. Rajattomat pilvitallennuspalvelut, tunnistehaut ja kansihaut. Personointiasetukset.<br><br>
+Premium-versioon päivittäminen poistaa mainokset ja avaa Evertagin koko potentiaalin. Saat rajattoman pääsyn kaikkiin ominaisuuksiin: muokkaa yli 120 tunnistetta, muokkaa useita tiedostoja eränä, korjaa koodausta ja hallitse rajatonta määrää suosikkeja. Voit yhdistää rajattomasti pilvitallennuspalveluita, tehdä rajattomasti automaattisia tunnistehakuja ja hakea rajattomasti albumin kansia.<br><br>
+
+Premium-käyttäjät saavat käyttöönsä myös kaikki personointiasetukset, mukaan lukien teeman vaihtamisen. Tämä tilaus sopii erinomaisesti musiikinkeräilijöille, DJ:ille ja kaikille, jotka hallitsevat suuria musiikkikirjastoja eri laitteilla ja pilvipalveluissa.<br><br>
 
 **Hinnoitteluvaihtoehdot**  <br>
 • Premium kuukausittain — $1.99/kuukausi  <br>
 • Premium vuosittain — $12.99/vuosi  <br>
 • Premium elinikäinen — $24.99 (kertaostos)  <br><br>
+
+Jokainen Premium-vaihtoehto sisältää samat ominaisuudet, joten voit valita tarpeisiisi ja budjettiisi sopivan tilauksen.<br><br>
+
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evertag turvallinen?" closed="true" %}}
-Evertag käyttää vain virallista SDK:ta ja suojattuja yhteyksiä pilvipalveluihin. Kirjautumistietosi eivät ole sovelluksen käytettävissä. Kaikki pyynnöt ovat salattuja. Auth-token tallennetaan Keychainiin. Voit peruuttaa pääsyn pilvitilillesi milloin tahansa.<br><br>
+Evertag käyttää vain virallisia SDK:ita ja suojattuja yhteyksiä kommunikoidessaan yhdistettyjen pilvipalveluiden kanssa. Käyttäjätunnuksesi ja salasanasi eivät ole sovelluksen käytettävissä. Kaikki sovelluksen pyynnöt pilvipalveluun ovat salattuja.<br>
+Kun syötät käyttäjätunnuksen ja salasanan, sovellus näyttää pilvipalveluntarjoajan virallisen kirjautumissivun, ja koko valtuutus tapahtuu sovelluksen ulkopuolella. Onnistuneen valtuutuksen jälkeen pilvipalveluntarjoaja lähettää sovellukselle auth-tokenin, jota käytetään API-kutsuihin.<br><br>
+
+Auth-token on digitaalinen avain, jonka avulla kolmannen osapuolen sovellukset voivat käyttää pilvitallennusta. Auth-token tallennetaan laitteellesi suojattuun järjestelmän tallennustilaan nimeltä Keychain. Voit ladata tiedostojasi yhdistetystä pilvipalvelusta laitteelle, ja tiedostot sijoitetaan sovelluksen «Documents»-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetulla tiedostonhallinnalla.<br>
+Sovellus ei jaa mitään tietoja yhdistetystä pilvitilistä. Voit peruuttaa pilvitilisi käyttöoikeuden milloin tahansa avaamalla tilin asetussivun verkkoselaimessa.<br><br>
+
+Peruuttaaksesi auth-tokenin kirjaudu tilillesi verkkoselaimessa ja siirry asetussivulle. Sieltä löydät kaikki pilvitiliisi yhdistetyt kolmannen osapuolen sovellukset ja voit poistaa minkä tahansa niistä, jos et enää halua käyttää sitä.<br><br>
+
+Voit myös katkaista yhdistettyjen pilvitilien yhteyden sovelluksessa, jolloin myös auth-token poistetaan laitteeltasi. Jos poistat sovelluksen laitteeltasi, myös kaikki ladatut tiedot ja käyttötunnukset poistetaan.<br><br>
+
 {{% /ls-details %}}
 
 {{% ls-details title="Miten muokkaan paikallisen musiikin metatietoja iPhonella?" closed="true" %}}
-Avaa «Paikalliset tiedostot» → «Tiedostot tässä iPhonessa». Valitse «Avaa tiedostot...» tai «Avaa kansio...». Sovellus skannaa kansion ja lisää tiedostot tunniste-editoriin. Tiedostoja muokataan suoraan alkuperäisestä sijainnista.<br><br>
+Kun olet asentanut sovelluksen, avaa «Tiedostot»-välilehti ja vieritä alas osioon «Tämän laitteen tiedostot».<br>
+Valitse sieltä «Avaa tiedostot...», jos haluat valita useita äänitiedostoja, tai «Avaa kansio...», jos haluat valita musiikkikansion.<br>
+Sovellus käy kansion sisällön läpi, ja kaikki löydetyt äänitiedostot valitaan.<br>
+Siirry musiikkikansioosi, vahvista valinta napauttamalla «Avaa», niin tiedostot lisätään tunnisteiden muokkaimeen.<br>
+Tiedostoja muokataan suoraan valitussa sijainnissa kopioimatta niitä sovelluksen pakettiin.<br><br>
 
-**Kansion lisääminen pikavalintaan**: Avaa «Paikalliset tiedostot» → «Yhdistä kansio» lisätäksesi kansion pikavalintaan.<br><br>
+**Laitteen kansion lisääminen pikakäyttöön**<br>
+Helpota työtä lisäämällä laitteellasi oleva kansio pikakäyttöosioon.<br>
+Näin sinun ei tarvitse toistaa vaiheita aina, kun haluat muokata musiikkikansion tiedostojen tunnisteita.<br>
+Avaa «Paikalliset tiedostot» -näkymä.<br>
+Vieritä alas osioon «Tämän laitteen tiedostot» ja napauta «Yhdistä kansio».<br>
+Valitse laitteellasi oleva kansio ja vahvista valinta napauttamalla «Avaa».<br>
+Kansiosi lisätään osioon «Tämän laitteen tiedostot», josta pääset nopeasti äänitiedostoihisi.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Miten lisään sanoituksia kappaleisiin Evertagissa?" closed="true" %}}
-Napauta äänitiedostoa → «Näytä laajennetut tunnisteet» → «Sanoitukset synkronoimattomat» → «Lisää uusi sivu» → valitse kieli → syötä sanoitukset → «Valmis» → «Tallenna».<br><br>
+Voit lisätä upotettuja sanoituksia kappaleisiisi Evertag-sovelluksessa seuraavasti:<br><br>
+* Aloita äänitiedoston muokkaus napauttamalla sitä.<br>
+* Napauta «Näytä laajennetut tunnisteet» vaihtaaksesi tunnisteiden muokkaimen laajennettuun tilaan.<br>
+* Vieritä alas osioon «Sanoitukset synkronoimattomat» ja napauta tekstikenttää.<br>
+* Napauta valikkokohtaa «Lisää uusi sivu».<br>
+* Valitse «Kieli»-osiossa sanoitusten kieli tai jätä se tyhjäksi, jolloin oletuksena käytetään englantia.<br>
+* Kirjoita «Teksti»-osioon sanoitukset tavallisena tekstinä tai LRC-muodossa aikakoodeineen. Esimerkki näkyy näytöllä. LRC-muotoisia sanoituksia löydät myös sivustolta [lyricsify.com](https://www.lyricsify.com/)<br>
+* Vahvista muutokset napauttamalla «Valmis» sekä nykyisessä näkymässä että sanoitusten muokkausnäkymässä.<br>
+* Sulje sanoitusten muokkausnäkymä ja tallenna muutokset nykyiseen tiedostoon napauttamalla «Tallenna».<br><br>
 
+Tarkempi opas löytyy täältä:<br>
 [Miten muokata sanoituksia äänitiedostoille iPhonella tai MACilla](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
+
 {{% /ls-details %}}
 
 {{% ls-details title="Miten siirrän musiikkia Evertagiin tietokoneelta?" closed="true" %}}
-Yhdistä SMB:n, WebDAV:n, Wi-Fi Driven tai iTunes-tiedostojen jakamisen kautta.<br><br>
+Voit yhdistää tietokoneesi tai oman NAS-laitteesi SMB- tai WebDAV-protokollalla. Vaihtoehtoisesti voit siirtää musiikkia iTunes File Sharingin avulla.<br><br>
 
-[SMB-siirto](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/) | [WebDAV-yhteys](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac) | [WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) | [iTunes-tiedostot](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
+Yhdistääksesi tietokoneen **SMB**-protokollalla napauta «Yhdistä pilvitallennus» → SMB.<br>
+Syötä URL-kenttään tietokoneen IP-osoite ja jaetun kansion nimi muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi,<br>
+syötä käyttäjätunnus ja salasana ja napauta «Valmis».<br>
+Jos yhteys onnistuu, näet yhdistetyn tallennustilan «Pilvitallennus»-osiossa.<br><br>
+
+Täydellinen opas löytyy täältä:<br>
+[Siirrä tiedostot tietokoneelta iPhoneen SMB-protokollalla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+
+**WebDAV**-protokollassa kaikki vaiheet ovat samat URL-kenttää lukuun ottamatta.<br>
+URL-osoitteen muodon tulee olla http://palvelimen-nimi tai https://palvelimen-nimi, jos palvelin tukee SSL:ää.<br><br>
+
+Täydellinen opas löytyy täältä:<br>
+[NAS-tallennustilan yhdistäminen WebDAV:lla ja musiikin kuuntelu iPhonella tai Macilla](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
+
+**Wi-Fi Drive** on suosittu tekniikka, jonka avulla voit siirtää tiedostoja tietokoneelta iOS-laitteeseen langattomasti tietokoneen selaimella.<br>
+Tämän ominaisuuden käyttämiseksi laitteen ja tietokoneen on oltava yhdistettyinä samaan Wi-Fi-verkkoon.<br>
+Avaa «Tiedostot» → «Tietokone» → «Yhdistä Wi-Fillä» ja ota palvelin käyttöön.<br>
+Avaa sen jälkeen tietokoneen selain ja kirjoita sovelluksessa näkyvä URL-osoite.<br>
+Voit vetää ja pudottaa tiedostoja tietokoneelta avatulle verkkosivulle, ja ne ilmestyvät laitteelle.<br><br>
+
+Tarkempi opas löytyy täältä:<br>
+[Tiedostojen siirtäminen langattomasti tietokoneelta iPhoneen WiFi-Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
+
+**iTunes File Sharing** on toinen tekniikka, jonka avulla voit siirtää tiedostoja tietokoneelta laitteeseen iTunesin ja Lightning-kaapelin avulla.<br>
+Yhdistä laite tietokoneeseen kaapelilla ja käynnistä iTunes.<br>
+Avaa iTunes → «Apit»-osio ja etsi Evertag.<br>
+Napauta sovelluksen kuvaketta nähdäksesi jaetun kansion.<br>
+Kopioi tiedostot tietokoneelta laitteen jaettuun kansioon.<br><br>
+
+Yksityiskohtaiset ohjeet löytyvät täältä:<br>
+[Paikallisten tiedostojen (iTunes-tiedostojen) toistaminen iPhonella](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
+
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä äänimuotoja Evertag tukee?" closed="true" %}}
+Tässä on täydellinen luettelo tuetuista äänimuodoista ja niiden tiedostopäätteistä:<br><br>
+
 MP3, OGG, OGA, FLAC, MPC, WV, SPX, OPUS, TTA, M4A, M4R, M4B, M4P, MP4, 3G2, M4V, WMA, ASF, AIF, AIFF, AFC, AIFC, WAV, APE, MOD, MODULE, NTS, WOW, S3M, IT, XM.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä äänitunnisteita Evertag tukee?" closed="true" %}}
+Tässä on täydellinen luettelo tuetuista äänitunnisteista:<br><br>
+
 ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Artist Sort Order, Album Cover, Album Sort Order, Arranger, Artist, Artist Sort Order, Artists, Barcode, Beats Per Minute, Catalog Number, Comment, Compilation, Composer, Composer Sort Order, Conductor, Content Group, Copyright, Description, Director, Disk Number, Disk Subtitle, Disk Total, Encoded By, Encoder Settings, Encoding Time, Engineer, File Owner, File Type, Genre, Grouping, ISRC, Initial Key, Involved People, Language, Length, License, Lyricist, Lyrics Advisory Rating, Lyrics Unsynced, Media Type, Mix DJ, Mixer, Mood, Movement Name, Movement Number, Movement Total, MusicBrainz: Album Artist ID, MusicBrainz: Album ID, MusicBrainz: Album Release Country, MusicBrainz: Album Status, MusicBrainz: Album Type, MusicBrainz: Artist ID, MusicBrainz: Disc ID, MusicBrainz: Original Album ID, MusicBrainz: Original Artist ID, MusicBrainz: Release Group ID, MusicBrainz: Release Track ID, MusicBrainz: TRM ID, MusicBrainz: Track ID, MusicBrainz: Work ID, MusicIP: Fingerprint, MusicIP: PUID, Musician Credits, Narrator, Net Radio Owner, Net Radio Station, Original Album, Original Artist, Original File Name, Original Lyricist, Original Release Date, Original Release Year, Performer, Podcast, Podcast Category, Podcast Description, Podcast ID, Podcast Keywords, Podcast URL, Producer, Publisher, Rating, Record Label, Release Country, Release Status, Release Type, Remixed By, Replay Gain: Album Gain, Replay Gain: Album Peak, Replay Gain: Album Range, Replay Gain: Reference Loudness, Replay Gain: Track Gain, Replay Gain: Track Peak, Replay Gain: Track Range, Script, Show Movement, Show Name, Show Name Sort Order, Subtitle, Track Number, Track Title, Track Title Sort Order, Track Total, WWW, WWW: Artist, WWW: Audio File, WWW: Audio Source, WWW: Commercial Info, WWW: Copyright, WWW: Payment, WWW: Publisher, WWW: Radio Page, Website, Work Title, Writer, Year<br><br>
 
 [Lue lisää](/docs/guide/evertag/evertag-tag-field-mappings/)
 {{% /ls-details %}}
 
 {{% ls-details title="Miten lataan tiedostoja?" closed="true" %}}
-Yhdistä pilvitallennuspalvelu kohdasta «Yhteydet». Avaa palvelu → siirry kansioon → «...» → «Valitse» → valitse tiedostot → «Lataa».<br>
+Ennen kuin voit ladata äänitiedostoja ja muokata niiden tunnisteita, sinun on yhdistettävä pilvitallennuspalvelu.<br>
+Avaa «Tiedostot»-välilehti ja lisää pilvitallennuspalvelusi.<br>
+Kun palvelu on lisätty, voit alkaa ladata tiedostoja sovellukseen.<br><br>
+
+Tiedostojen lataaminen pilvestä:<br>
+– Avaa yhdistetty pilvitallennuspalvelu.<br>
+– Siirry kansioon, jonka haluat ladata.<br>
+– Napauta oikean yläkulman «Lisää toimintoja» -painiketta («...») ja valitse valikkokohta «Valitse».<br>
+– Valitse ladattavat tiedostot tai kansiot ja napauta toimintoa «Lataa».<br>
 {{% /ls-details %}}
 
+
 {{% ls-details title="Mitä pilvipalveluja tuetaan?" closed="true" %}}
-Dropbox, OneDrive, Box, MEGA, Yandex.Disk, MediaFire, pCloud, HiDrive. Voit myös muokata paikallisia tiedostoja avaa-paikallaan-toiminnolla.<br><br>
+Jos musiikkikirjastosi on tallennettu pilveen, voit yhdistää suosituimmat pilvipalvelut suoraan sovelluksessa:<br>
+Dropbox, OneDrive, Box, MEGA, Yandex.Disk, MediaFire, pCloud, HiDrive.<br><br>
+
+Voit selata ja hallita tiedostojasi sisäänrakennetulla tiedostonhallinnalla. Sovellus tukee kaikkia perustoimintoja, kuten uudelleennimeämistä, poistamista, siirtämistä ja muita.<br><br>
+
+Voit myös muokata laitteellesi paikallisesti tallennettuja äänitiedostoja suoraan niiden sijainnissa. Niitä ei tarvitse kopioida muista sovelluksista, vaan voit avata ja muokata niitä suoraan.<br><br>
+
 {{% /ls-details %}}
 
 {{% ls-details title="Miten päivitän tiedoston metatiedot automaattisesti pilvipalvelussa?" closed="true" %}}
-Napauta «Tallenna». Pilven päivitysasetukset: **Näytä vahvistusviesti**, **Päivitä automaattisesti** tai **Älä päivitä**. Asetukset löytyvät Evertag-asetuksista.<br>
+Kun olet muokannut metatiedot, napauta oikean yläkulman «Tallenna»-painiketta, niin muutokset tallennetaan valittuihin tiedostoihin.<br><br>
+
+Jos muokkaat pilveen tallennettua tiedostoa, sovellus tarjoaa useita vaihtoehtoja tiedoston metatietojen päivittämiseen. Voit mukauttaa näitä toimintoja asetuksissa:<br><br>
+
+• **Näytä vahvistusviesti** – Kun tämä on käytössä, sovellus pyytää vahvistuksen ennen kuin se päivittää tiedoston pilvessä.<br>
+• **Päivitä tiedoston metatiedot automaattisesti** – Kun tämä on käytössä, sovellus päivittää muutokset pilvitiedostoon heti tallennuksen jälkeen.<br>
+• **Älä päivitä tiedoston metatietoja** – Kun tämä on käytössä, sovellus ei päivitä pilvitiedoston metatietoja muokkauksen jälkeen.<br><br>
+
+Löydät ja voit muuttaa näitä vaihtoehtoja Evertagin asetuksissa metatietojen päivitysasetusten osiossa.
 {{% /ls-details %}}
 
+
 {{% ls-details title="Miten lisään uuden tilin?" closed="true" %}}
-«Yhteydet» → «Yhdistä pilvitallennustilaan» → valitse palvelu → syötä tunnukset → «Valmis». Premium-versiossa rajaton määrä pilvitilejä.<br>
+Yhdistääksesi pilvipalvelun avaa «Tiedostot»-välilehti → valitse valikkokohta «Yhdistä pilvitallennus» → valitse pilvitallennuspalvelu luettelosta → syötä tunnuksesi ja napauta «Valmis».<br><br>
+
+Jos kohtaat ongelmia, varmista, että internetyhteytesi toimii, ja tarkista käyttäjätunnuksesi ja salasanasi.<br><br>
+
+Tällä hetkellä tuettuja palveluita ovat: Dropbox, OneDrive, Box, MEGA, Yandex.Disk, Media Fire, PCloud ja HiDrive.<br><br>
+
+Sovelluksen Premium-versiossa voit lisätä rajattoman määrän pilvitilejä.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten hallitsen tiedostojani verkkolevyllä?" closed="true" %}}
-Napauta «...» aktivoidaksesi valintatilan. Toiminnot: <strong>Lataa</strong>, <strong>Siirrä</strong>, <strong>Nimeä uudelleen</strong>, <strong>Poista</strong>, <strong>Lajittele</strong>, <strong>Ruudukko/Lista</strong>.<br>
+Jos haluat muokata useita pilvitallennustilassasi olevia tiedostoja, ota valintatila käyttöön napauttamalla oikean yläkulman «...»-painiketta.<br><br>
+
+Kun tila on käytössä, jokaisen tiedoston viereen ilmestyy valintaruutu. Voit sitten suorittaa toimintoja yksittäisille tiedostoille tai valita useita tiedostoja ja tehdä joukkotoimintoja.<br><br>
+
+Valittujen tiedostojen toiminnot:<br>
+• <strong>Lataa</strong> – Lataa tiedosto tai kansio pilvitallennuksesta osioon «Tämän sovelluksen tiedostot».<br>
+• <strong>Siirrä</strong> – Siirrä tiedosto tai kansio toiseen kansioon pilvitallennuksessa.<br>
+• <strong>Nimeä uudelleen</strong> – Nimeä tiedosto tai kansio uudelleen etätallennustilassa.<br>
+• <strong>Poista</strong> – Poista tiedosto tai kansio pysyvästi pilvitallennuksesta.<br>
+• <strong>Lajittele</strong> – Lajittele tiedostot nimen, koon tai muokkauspäivän mukaan.<br>
+• <strong>Ruudukko/Luettelo</strong> – Vaihda taulukkonäkymän ja pienoiskuvanäkymän välillä.<br><br>
+
+Jos kaikille vaihtoehdoille ei ole tarpeeksi tilaa, näkyviin tulee «Lisää toimintoja» -painike. Napauta sitä nähdäksesi kaikki käytettävissä olevat toiminnot.
 {{% /ls-details %}}
 
+
 {{% ls-details title="Miten muokkaan useita tiedostoja yhtenä?" closed="true" %}}
-Vieritä näytön alaosaan ja napauta «Muokkaa useita tiedostoja samanaikaisesti» erämuokkausta varten.<br>
+«Erämuokkaustilassa» voit muokata useita tiedostoja kerralla ja tehdä yhteisiä metatietomuutoksia nopeasti ja tehokkaasti.<br><br>
+
+Erämuokkaustilan käyttöönotto:<br>
+• Vieritä näytön alaosaan.<br>
+• Napauta «Muokkaa tiedostoja samanaikaisesti» -painiketta.<br><br>
+
+Tämä tila on erityisen hyödyllinen, kun haluat käyttää samaa albumin nimeä, esittäjää, genreä tai muita metatietokenttiä useissa äänitiedostoissa.
 {{% /ls-details %}}
 
 </div>

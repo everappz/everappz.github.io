@@ -35,7 +35,7 @@ Evermusic kini bekerja dengan Apple CarPlay. Akses daftar putar dan album Anda l
 Evermusic 3.6 menyertakan dukungan VoiceOver lengkap untuk pengguna dengan gangguan penglihatan:
 
 - Semua elemen UI memiliki label deskriptif dan petunjuk aksesibilitas
-- Mode **Simple User Interface** di **Settings > Accessibility** menghilangkan kekacauan visual
+- **Mode teks** di **Pengaturan > Aksesibilitas** menghilangkan kekacauan visual
 - Navigasi lancar di seluruh aplikasi
 
 Ini menjadikan Evermusic salah satu dari sedikit pemutar musik pihak ketiga dengan dukungan VoiceOver menyeluruh di iOS.
@@ -44,7 +44,7 @@ Ini menjadikan Evermusic salah satu dari sedikit pemutar musik pihak ketiga deng
 
 Putar audio Evermusic bersamaan dengan aplikasi lain secara bersamaan.
 
-- Aktifkan di **Settings → Audio Player → General → Audio Output Mode**
+- Aktifkan di **Pengaturan → Pemutar audio → Umum → Mode keluaran audio**
 - Berguna untuk mencampur musik dengan audio game, navigasi, atau aplikasi DJ
 
 ## Lanjutan Pemutaran Otomatis
@@ -54,7 +54,7 @@ Evermusic menyimpan posisi mendengarkan Anda secara otomatis. Saat Anda membuka 
 - **Antrean**, **trek saat ini**, dan **posisi pemutaran** Anda dipulihkan
 - Ideal untuk buku audio dan podcast
 
-Aktifkan di: **Settings → Audio Player → General → Save Audio Player State**
+Aktifkan di: **Pengaturan → Pemutar audio → Umum → Simpan antrean pemutaran** untuk memulihkan antrean dan trek saat ini, dan **Simpan posisi pemutaran** untuk mengingat posisi pemutaran di setiap file
 
 ## Pengeditan Artwork dan Tag
 
@@ -91,5 +91,5 @@ Ya. Evermusic menyertakan editor tag bawaan yang bekerja dengan file FLAC, MP3, 
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Evermusic mengingat di mana saya berhenti mendengarkan?" closed="true" %}}
-Ya. Saat "Save Audio Player State" diaktifkan, Evermusic memulihkan antrean, trek saat ini, dan posisi pemutaran yang tepat saat Anda membuka kembali aplikasi.
+Ya. Saat "Simpan antrean pemutaran" diaktifkan, Evermusic memulihkan antrean dan trek saat ini saat Anda membuka kembali aplikasi. Aktifkan juga "Simpan posisi pemutaran" untuk melanjutkan setiap file tepat di posisi tempat Anda berhenti.
 {{% /ls-details %}}

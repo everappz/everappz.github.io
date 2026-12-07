@@ -40,14 +40,6 @@ Miután frissítette az alkalmazást, megjelenik a Prémium állapotképernyő a
   {{< ls-card title="" subtitle="Prémiumot Használ Képernyő" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Prémium Ingyenes Kipróbálása
-
-Ezenkívül van egy korlátozott idejű lehetőség a "**Prémium Ingyenes Kipróbálása**" funkcióra. Ezt a funkciót a "Prémium Ingyenes Kipróbálása" menün keresztül érheti el. Hirdetés megtekintésével vagy az alkalmazás barátaival való megosztásával ingyenesen feloldhatja a Prémium verziót ebben a promóciós időszakban. Ez lehetőséget biztosít a prémium funkciók kipróbálására anyagi kötelezettség nélkül.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Prémium Ingyenes Kipróbálása Képernyő" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Ingyenes
 
 - Hirdetéseket jelenít meg, amelyek megszakíthatják a nézési élményt.

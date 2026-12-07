@@ -50,7 +50,7 @@ Ak uvidíte zariadenie, ktoré nepoznáte:
 1. Na obrazovke Zdieľanie ho nájdite v časti **Kto je pripojený**.
 2. Ťuknite na jeho tlačidlo ďalších akcií a zvoľte **Blokovať toto zariadenie**.
 
-Zablokované zariadenia sú uvedené v **Nastaveniach → Zdieľanie → Prístup → Blokované zariadenia**, kde môžete niektoré **odblokovať** alebo dať **Odblokovať všetky**. Blokovanie sleduje zariadenie aj vtedy, keď sa jeho sieťová adresa zmení (pre pripojenia Prehliadač, Počítač a TV).
+Zablokované zariadenia sú uvedené v **Nastaveniach → Zdieľanie → Prístup → Blokované zariadenia**, kde môžete niektoré **odblokovať** alebo dať **Odblokovať všetky zariadenia**. Blokovanie sleduje zariadenie aj vtedy, keď sa jeho sieťová adresa zmení (pre pripojenia Prehliadač, Počítač a TV).
 
 ## Kôš verzus trvalé mazanie
 
@@ -64,7 +64,7 @@ Everdisk zdieľa iba cez vašu **lokálnu sieť** - na internet sa nič nenahrá
 
 - Everdisk potrebuje povolenie iOS **Lokálna sieť**, aby ho blízke zariadenia mohli nájsť. Ak je toto povolenie vypnuté, poznámka vysvetlí, ako ho znova zapnúť v aplikácii Nastavenia iOS.
 - Pre čo najväčšie súkromie zdieľajte len vtedy, keď ste v **domácej alebo súkromnej sieti Wi-Fi**, ktorej dôverujete, a buďte opatrní na verejnej Wi-Fi. Prihlásenie a heslo pomáhajú, ale nenahrádzajú dôveryhodnú sieť.
-- **Vôbec najsúkromnejšou možnosťou je USB kábel k Macu** - dáta idú rovno cez kábel a nikdy sa nedotknú smerovača ani internetu. Pozri [Pripojenie vašich zariadení](/docs/guide/everdisk/everdisk-guide-connect).
+- **Vôbec najsúkromnejšou možnosťou je USB kábel k Macu** - dáta idú rovno cez kábel a nikdy sa nedotknú smerovača ani internetu. Pozrite [Pripojenie vašich zariadení](/docs/guide/everdisk/everdisk-guide-connect).
 
 ## Ďalšie kroky
 

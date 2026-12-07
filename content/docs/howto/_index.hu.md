@@ -10,8 +10,8 @@ excludeSearch: true
 
 Ez a rész praktikus és könnyen követhető útmutatókat kínál az Everappz alkalmazások használatához.
 
-Akár először állítod be, akár speciális funkciókhoz keresel tippeket, itt megtalálod a válaszokat.
+Akár először állítja be, akár speciális funkciókhoz keres tippeket, itt megtalálja a válaszokat.
 
-Böngészd át oktatóanyagainkat problémák megoldásához, új trükkök elsajátításához és az alkalmazásélmény maximalizálásához.
+Böngéssze át oktatóanyagainkat problémák megoldásához, új trükkök elsajátításához és az alkalmazásélmény maximalizálásához.
 
 {{< ls-posts-list path="/docs/howto" >}}

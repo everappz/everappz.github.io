@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tóm tắt:** [Evermusic 9.0](/products/evermusic) là một bản cập nhật bố cục lớn cho iPhone, iPad và Mac. Giờ đây bạn có thể sắp xếp lại và chỉnh sửa thanh tab cùng thanh bên, chọn những mục hiển thị, thêm mục bổ sung, và thu gọn hoặc mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt. Một tùy chọn mới thu nhỏ thanh tab khi bạn cuộn để có giao diện gọn gàng hơn, và tập tin đám mây giờ đã có tìm kiếm. Thư viện phương tiện của bạn có thể đồng bộ các thư mục bên ngoài, và đồng bộ siêu dữ liệu đã được xây dựng lại với bộ đếm tổng số và số đã xử lý trực tiếp để bạn luôn thấy tiến trình. Thiết kế được làm mới cho iPhone và iPad mới nhất, bao gồm các thiết bị gập, với nền kính, thanh trên và thanh dưới được tinh chỉnh cùng màu sắc khớp với giao diện sáng và tối của hệ thống. Cài đặt được tổ chức lại, các tab Đánh dấu trang và Nhận xét hoạt động trên iPhone, bạn có thể loại ứng dụng khỏi bản sao lưu iTunes và iCloud, và có scrobbling nghệ sĩ album trên Last.fm, sửa lỗi ảnh bìa trên Google Cast cùng các bản dịch mới.
+**Tóm tắt:** [Evermusic 9.0](/products/evermusic) là một bản cập nhật bố cục lớn cho iPhone, iPad và Mac. Giờ đây bạn có thể sắp xếp lại và chỉnh sửa thanh tab cùng thanh bên, chọn những mục hiển thị, thêm mục bổ sung, và thu gọn hoặc mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt. Một tùy chọn mới thu nhỏ thanh tab khi bạn cuộn để có giao diện gọn gàng hơn, và tập tin đám mây giờ đã có tìm kiếm. Thư viện phương tiện của bạn có thể đồng bộ các thư mục bên ngoài, và đồng bộ siêu dữ liệu đã được xây dựng lại với bộ đếm tổng số và số đã xử lý trực tiếp để bạn luôn thấy tiến trình. Thiết kế được làm mới cho iPhone và iPad mới nhất, bao gồm các thiết bị gập, với nền kính, thanh trên và thanh dưới được tinh chỉnh cùng màu sắc khớp với giao diện sáng và tối của hệ thống. Cài đặt được tổ chức lại, các tab Dấu trang và Nhận xét hoạt động trên iPhone, bạn có thể loại ứng dụng khỏi bản sao lưu iTunes và iCloud, và có scrobbling nghệ sĩ album trên Last.fm, sửa lỗi ảnh bìa trên Google Cast cùng các bản dịch mới.
 
 ---
 
@@ -59,7 +59,7 @@ Evermusic 9.0 được xây dựng cho phần cứng mới nhất và giao diệ
 Cài đặt đã phát triển qua nhiều năm, nên chúng tôi đã dọn dẹp nó. Các tùy chọn vẫn mạnh mẽ như bạn mong đợi, chỉ là dễ tiếp cận hơn.
 
 - **Cấu trúc rõ ràng hơn.** Cài đặt được nhóm theo Giao diện người dùng, Cá nhân hóa, Thư viện phương tiện, Trình quản lý tập tin và CarPlay, để các tùy chọn liên quan nằm cùng nhau và bạn dành ít thời gian tìm kiếm hơn.
-- **Đánh dấu trang và Nhận xét trên iPhone.** Các tab Đánh dấu trang và Nhận xét, giúp bạn đánh dấu các điểm trong những bản nhạc dài và ghi chú, giờ đây đã có trên iPhone, không chỉ trên các màn hình lớn hơn.
+- **Dấu trang và Nhận xét trên iPhone.** Các tab Dấu trang và Nhận xét, giúp bạn đánh dấu các điểm trong những bản nhạc dài và ghi chú, giờ đây đã có trên iPhone, không chỉ trên các màn hình lớn hơn.
 
 ## Sao lưu
 
@@ -89,11 +89,11 @@ Cảm ơn bạn đã sử dụng Evermusic. Chúng tôi đọc phản hồi củ
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Có gì mới trong Evermusic 9.0?" closed="true" %}}
-Evermusic 9.0 thêm thanh tab và thanh bên tùy chỉnh mà bạn có thể sắp xếp lại và chỉnh sửa, tùy chọn thu gọn và mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt, một cài đặt thu nhỏ thanh tab khi cuộn, và tìm kiếm trong tập tin đám mây. Thư viện phương tiện giờ đây có thể đồng bộ các thư mục bên ngoài, và đồng bộ siêu dữ liệu đã được xây dựng lại với bộ đếm tổng số và số đã xử lý trực tiếp. Thiết kế được làm mới cho iPhone và iPad mới nhất cùng các thiết bị gập, Cài đặt được tổ chức lại, các tab Đánh dấu trang và Nhận xét hoạt động trên iPhone, và bạn có thể loại ứng dụng khỏi bản sao lưu iTunes và iCloud. Nó cũng thêm scrobbling nghệ sĩ album trên Last.fm, sửa lỗi ảnh bìa trên Google Cast, các bản dịch mới và nhiều sửa lỗi nhỏ hơn.
+Evermusic 9.0 thêm thanh tab và thanh bên tùy chỉnh mà bạn có thể sắp xếp lại và chỉnh sửa, tùy chọn thu gọn và mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt, một cài đặt thu nhỏ thanh tab khi cuộn, và tìm kiếm trong tập tin đám mây. Thư viện phương tiện giờ đây có thể đồng bộ các thư mục bên ngoài, và đồng bộ siêu dữ liệu đã được xây dựng lại với bộ đếm tổng số và số đã xử lý trực tiếp. Thiết kế được làm mới cho iPhone và iPad mới nhất cùng các thiết bị gập, Cài đặt được tổ chức lại, các tab Dấu trang và Nhận xét hoạt động trên iPhone, và bạn có thể loại ứng dụng khỏi bản sao lưu iTunes và iCloud. Nó cũng thêm scrobbling nghệ sĩ album trên Last.fm, sửa lỗi ảnh bìa trên Google Cast, các bản dịch mới và nhiều sửa lỗi nhỏ hơn.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tùy chỉnh thanh tab và thanh bên trong Evermusic?" closed="true" %}}
-Mở cài đặt giao diện người dùng, sau đó chọn những mục xuất hiện trên thanh tab và thanh bên rồi kéo chúng vào thứ tự bạn muốn. Bạn có thể thêm mục bổ sung để các màn hình yêu thích của bạn chỉ cách một lần chạm, và bạn có thể thu gọn hoặc mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt. Trình phát và các màn hình cốt lõi luôn khả dụng, nên bạn có thể sắp xếp lại mọi thứ thoải mái mà không mất quyền truy cập vào bất cứ điều gì.
+Mở Cài đặt → Cá nhân hóa, sau đó chọn những mục xuất hiện trên thanh tab và thanh bên rồi kéo chúng vào thứ tự bạn muốn. Bạn có thể thêm mục bổ sung để các màn hình yêu thích của bạn chỉ cách một lần chạm, và bạn có thể thu gọn hoặc mở rộng các mục Kết nối, Tập tin cục bộ, Thư viện phương tiện và Cài đặt. Trình phát và các màn hình cốt lõi luôn khả dụng, nên bạn có thể sắp xếp lại mọi thứ thoải mái mà không mất quyền truy cập vào bất cứ điều gì.
 {{% /ls-details %}}
 
 {{% ls-details title="Thu nhỏ thanh tab khi cuộn làm gì?" closed="true" %}}

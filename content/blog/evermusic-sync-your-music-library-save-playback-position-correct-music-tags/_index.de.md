@@ -16,29 +16,29 @@ authors:
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_641f376e779e47d4927b43c210d3c87f~mv2.jpeg)
 
-## Was Evermusic 2.3 für Ihre Musikbibliothek bringt
+## Was Evermusic 2.3 für deine Musikbibliothek bringt
 
 **Zusammenfassung:** Evermusic 2.3 führt automatische Cloud-Ordner-Synchronisierung, Speichern der Wiedergabeposition (ideal für Hörbücher), Hintergrund-Metadatenlesung und automatische ID3-Tag-Korrektur ein. Funktioniert mit Dropbox, Google Drive, OneDrive, MEGA, WebDAV und SMB.
 
-Evermusic ist ein Cloud-Musikplayer für iOS und macOS, mit dem Sie Audio von Dropbox, Google Drive, OneDrive, MEGA, WebDAV und SMB-Servern streamen oder herunterladen können. Version 2.3 fügt vier Funktionen hinzu, die Benutzer angefragt haben. Wenn Sie Evermusic noch nicht ausprobiert haben, [laden Sie es aus dem App Store herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198).
+Evermusic ist ein Cloud-Musikplayer für iOS und macOS, mit dem du Audio von Dropbox, Google Drive, OneDrive, MEGA, WebDAV und SMB-Servern streamen oder herunterladen kannst. Version 2.3 fügt vier Funktionen hinzu, die Benutzer angefragt haben. Wenn du Evermusic noch nicht ausprobiert hast, [lade es aus dem App Store herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198).
 
 ## Automatische Musikbibliothek-Synchronisierung
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_7ae554f5982649758176de1c994b6b05~mv2.jpg)
 
-Kein manuelles Ordner-Scannen mehr. Evermusic 2.3 überwacht Ihre ausgewählten Cloud-Ordner und aktualisiert Ihre Musikbibliothek automatisch, wenn sich Dateien ändern. Richten Sie die Ordner ein, die Sie verfolgen möchten, und die App erledigt den Rest im Hintergrund.
+Kein manuelles Ordner-Scannen mehr. Evermusic 2.3 überwacht deine ausgewählten Cloud-Ordner und aktualisiert deine Musikbibliothek automatisch, wenn sich Dateien ändern. Richte die Ordner ein, die du verfolgen möchtest, und die App erledigt den Rest im Hintergrund.
 
 Das bedeutet:
 
-- Neue Uploads erscheinen in Ihrer Bibliothek ohne manuelles Aktualisieren
-- Gelöschte Dateien werden automatisch aus Ihrer Bibliothek entfernt
+- Neue Uploads erscheinen in deiner Bibliothek ohne manuelles Aktualisieren
+- Gelöschte Dateien werden automatisch aus deiner Bibliothek entfernt
 - Änderungen synchronisieren sich, ob die App im Vordergrund oder Hintergrund ist
 
 ## Wiedergabeposition für Hörbücher und Podcasts speichern
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_3baab435323443bcb788e5f6da0d39f3~mv2.jpg)
 
-Pausieren Sie ein Hörbuch oder eine Vorlesung und setzen Sie genau dort fort, wo Sie aufgehört haben. Wenn aktiviert, merkt sich Evermusic automatisch die Wiedergabeposition für jede Datei — keine manuellen Lesezeichen nötig.
+Pausiere ein Hörbuch oder eine Vorlesung und setze genau dort fort, wo du aufgehört hast. Wenn aktiviert, merkt sich Evermusic automatisch die Wiedergabeposition für jede Datei, ganz ohne manuelle Lesezeichen.
 
 Am besten geeignet für:
 
@@ -47,40 +47,40 @@ Am besten geeignet für:
 - Podcasts
 - Lange Aufnahmen
 
-Aktivieren Sie dies in den Audio-Einstellungen der App.
+Aktiviere dies in den Audio-Einstellungen der App.
 
 ## Hintergrund-Metadatenlesung
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_511ee81f8b094059a2c14f1cfc32a1cc~mv2.jpg)
 
-Für große Musiksammlungen läuft die Metadatenlesung jetzt im Hintergrund. Während Sie browsen oder hören, scannt Evermusic Ihre Audiodateien und organisiert sie nach Interpret, Album und Genre. Dies beschleunigt das Durchsuchen der Bibliothek erheblich bei Sammlungen mit Tausenden von Titeln.
+Für große Musiksammlungen läuft die Metadatenlesung jetzt im Hintergrund. Während du browst oder hörst, scannt Evermusic deine Audiodateien und organisiert sie nach Interpret, Album und Genre. Dies beschleunigt das Durchsuchen der Bibliothek erheblich bei Sammlungen mit Tausenden von Titeln.
 
 ## Automatische ID3-Tag-Korrektur
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_2374803418e74c8680fd3420fc1fc35a~mv2.jpg)
 
-Evermusic erkennt und korrigiert ungültige oder unvollständige ID3-Tags mithilfe von Online-Datenbanken. Dateien mit unordentlichen, fehlenden oder falschen Metadaten werden automatisch bereinigt, sodass Ihre Bibliothek ohne manuelle Bearbeitung organisiert bleibt.
+Evermusic erkennt und korrigiert ungültige oder unvollständige ID3-Tags mithilfe von Online-Datenbanken. Dateien mit unordentlichen, fehlenden oder falschen Metadaten werden automatisch bereinigt, sodass deine Bibliothek ohne manuelle Bearbeitung organisiert bleibt.
 
 ---
 
-[Laden Sie Evermusic herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) und probieren Sie diese Funktionen noch heute aus.
+[Lade Evermusic herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) und probiere diese Funktionen noch heute aus.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Funktioniert die automatische Synchronisierung von Evermusic mit allen Cloud-Diensten?" closed="true" %}}
-Ja. Die automatische Synchronisierung funktioniert mit Dropbox, Google Drive, OneDrive, MEGA, WebDAV und SMB. Wählen Sie die Ordner aus, die überwacht werden sollen, und Evermusic hält Ihre Bibliothek aktuell.
+Ja. Die automatische Synchronisierung funktioniert mit Dropbox, Google Drive, OneDrive, MEGA, WebDAV und SMB. Wähle die Ordner aus, die überwacht werden sollen, und Evermusic hält deine Bibliothek aktuell.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann Evermusic meine Hörbuchposition speichern?" closed="true" %}}
-Ja. Aktivieren Sie das Speichern der Wiedergabeposition in den Audio-Einstellungen. Evermusic merkt sich, wo Sie bei jeder Datei aufgehört haben, sodass Sie ohne manuelle Lesezeichen fortsetzen können.
+Ja. Aktiviere das Speichern der Wiedergabeposition in den Audio-Einstellungen. Evermusic merkt sich, wo du bei jeder Datei aufgehört hast, sodass du ohne manuelle Lesezeichen fortsetzen kannst.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie funktioniert die Hintergrund-Metadatenlesung?" closed="true" %}}
-Evermusic liest ID3-Tags und Dateimetadaten im Hintergrund, während Sie andere Funktionen nutzen. Es organisiert Ihre Bibliothek automatisch nach Interpret, Album und Genre.
+Evermusic liest ID3-Tags und Dateimetadaten im Hintergrund, während du andere Funktionen nutzt. Es organisiert deine Bibliothek automatisch nach Interpret, Album und Genre.
 {{% /ls-details %}}
 
 {{% ls-details title="Wird Evermusic meine beschädigten Musik-Tags reparieren?" closed="true" %}}
-Ja. Die automatische Tag-Korrekturfunktion überprüft Ihre Dateien anhand von Online-Datenbanken und behebt ungültige, unvollständige oder fehlende ID3-Metadaten.
+Ja. Die automatische Tag-Korrekturfunktion überprüft deine Dateien anhand von Online-Datenbanken und behebt ungültige, unvollständige oder fehlende ID3-Metadaten.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist Evermusic kostenlos zum Herunterladen?" closed="true" %}}

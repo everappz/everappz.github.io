@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: 'Evervideo UKK: HD- ja 4K-pilviviideonsoitin iPhonelle, iPadille ja Macille. Suoratoista ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Synologysta, QNAPista, NASista, WebDAVista, SMBstä, NFSstä, FTP / SFTPstä, DLNAsta ja S3:sta — sekä Plex, Jellyfin, Emby, Subsonic ja Navidrome. Vastauksia MKV-, HEVC-, AV1-, 360° / VR-videoihin Insta360:lta ja GoPro Maxilta, kuva kuvassa -tilaan, ensisijaisiin ja toissijaisiin tekstityksiin (SRT, VTT, ASS, libass), ääni- ja videotasaistimet esiasetuksilla, RTSP IP-kamera -streamit, AirPlay 2, Chromecast, laitteistokiihdytetty H.264 / HEVC -dekoodaus, Kuvat- ja Apple Music -kirjastointegraatio, offline-tila, varmuuskopiointi, Family Sharing ja Premium-tilaukset.'
+description: 'Evervideo UKK: HD- ja 4K-pilviviideonsoitin iPhonelle, iPadille ja Macille. Suoratoista ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Synologysta, QNAPista, NASista, WebDAVista, SMBstä, NFSstä, FTP / SFTPstä, DLNAsta ja S3:sta — sekä Plex, Jellyfin, Emby, Subsonic ja Navidrome. Vastauksia MKV-, HEVC-, AV1-, 360° / VR-videoihin Insta360:lta ja GoPro Maxilta, Kuva kuvassa -tilaan, upotettuihin ja ulkoisiin tekstityksiin (SRT, VTT, ASS, libass), ääni- ja videotasaistimet esiasetuksilla, RTSP IP-kamera -streamit, AirPlay 2, Chromecast, laitteistokiihdytetty H.264 / HEVC -dekoodaus, Kuvat- ja Apple Music -kirjastointegraatio, offline-tila, varmuuskopiointi, Family Sharing ja Premium-tilaukset.'
 keywords: [
   "Evervideo UKK", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "pilvivideosoitin", "HD-videosoitin iOS", "4K-videosoitin iPhone",
@@ -12,7 +12,7 @@ keywords: [
   "RTSP-soitin iPhone", "IP-kamerakatseluohjelma", "DLNA-videosoitin",
   "Plex-asiakas iPhone", "Jellyfin-asiakas iOS", "Emby-asiakas iPad",
   "Subsonic-video", "Navidrome-asiakas", "video-tekstitysten soitin",
-  "SRT VTT ASS tekstitykset", "toissijaiset tekstitykset iPhone", "kaksoiset tekstitykset",
+  "SRT VTT ASS tekstitykset",
   "videotasoitin iOS", "videotasoittimen esiasetukset",
   "videovirtaus Google Drivesta", "videovirtaus Dropboxista",
   "videovirtaus OneDrivesta", "videovirtaus iCloud Drivesta",
@@ -27,14 +27,14 @@ tags: ["evervideo", "ukk", "videovirtaus", "offline-soitin", "ios-videosovellus"
 
 <div class="hx:mt-6"></div>
 
-Evervideo on HD- ja 4K-**pilvivideosoitin** **iPhonelle, iPadille ja Macille**, joka suoratoistaa ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Yandex Diskistä, Synologysta, QNAPista ja mistä tahansa WebDAV-, SMB-, NFS-, FTP / SFTP-, DLNA- tai S3-lähteestä — sekä omistetuilta mediapalvelimilta kuten **Plex, Jellyfin, Emby, Subsonic** ja **Navidrome**, ja live-**RTSP**-streameja IP-kameroilta. Rakennettu mukautetulle **FFmpeg-pohjaiselle soitinmoottorille** **laitteistokiihdytetyllä H.264 / HEVC -dekoodauksella**, ensisijaisilla ja toissijaisilla tekstityskappaleilla (SRT / VTT / ASS / libass), videotasoittimella esiasetuksilla, äänitasoittimella, **kuva kuvassa -tilalla**, **360° / VR-toistolla** Insta360- ja GoPro Max -materiaalille, **AirPlay 2**- ja **Chromecast**-lähetyksellä sekä aina näkyvällä kompaktilla soittimella. Nämä usein kysytyt kysymykset vastaavat käyttäjien yleisimpiin kysymyksiin. Syvällisempiä ohjeita varten katso [Evervideo-käyttöopas](/docs/guide/evervideo/).
+Evervideo on HD- ja 4K-**pilvivideosoitin** **iPhonelle, iPadille ja Macille**, joka suoratoistaa ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Yandex Diskistä, Synologysta, QNAPista ja mistä tahansa WebDAV-, SMB-, NFS-, FTP / SFTP-, DLNA- tai S3-lähteestä — sekä omistetuilta mediapalvelimilta kuten **Plex, Jellyfin, Emby, Subsonic** ja **Navidrome**, ja live-**RTSP**-streameja IP-kameroilta. Rakennettu mukautetulle **FFmpeg-pohjaiselle soitinmoottorille** **laitteistokiihdytetyllä H.264 / HEVC -dekoodauksella**, upotetuilla ja ulkoisilla tekstityksillä (SRT / VTT / ASS / libass), videotasoittimella esiasetuksilla, äänitasoittimella, **Kuva kuvassa -tilalla**, **360° / VR-toistolla** Insta360- ja GoPro Max -materiaalille, **AirPlay 2**- ja **Chromecast**-lähetyksellä sekä aina näkyvällä kompaktilla soittimella. Nämä usein kysytyt kysymykset vastaavat käyttäjien yleisimpiin kysymyksiin. Syvällisempiä ohjeita varten katso [Evervideo-käyttöopas](/docs/guide/evervideo/).
 
 <div class="hx:w-full">
 
 {{% ls-details title="Mikä on Evervideo?" closed="true" %}}
 **Evervideo on täysipainoinen HD- ja 4K-pilvivideosoitin iPhonelle, iPadille ja Macille**, joka muuttaa minkä tahansa pilvisäilytystilin, NASin tai mediapalvelimen henkilökohtaiseksi videokirjastoksi, jossa sinulla on täysi hallinta tiedostoistasi.<br><br>
 
-Rakennettu mukautetulle FFmpeg-pohjaiselle soitinmoottorille, jossa on laitteistokiihdytetty H.264- ja HEVC-dekoodaus, Evervideo toistaa käytännössä minkä tahansa modernin kontin ja koodekkin (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ja FFmpegin pitkä lista formaateista), tukee ensisijaisia ja toissijaisia tekstityksiä, sisältää ääni- ja videotasoittimen, ja toimii kuva kuvassa -tilassa, jotta voit jatkaa katselua muita sovelluksia käyttäessäsi.
+Rakennettu mukautetulle FFmpeg-pohjaiselle soitinmoottorille, jossa on laitteistokiihdytetty H.264- ja HEVC-dekoodaus, Evervideo toistaa käytännössä minkä tahansa modernin kontin ja koodekkin (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ja FFmpegin pitkä lista formaateista), tukee upotettuja ja ulkoisia tekstityksiä, sisältää ääni- ja videotasoittimen, ja toimii Kuva kuvassa -tilassa, jotta voit jatkaa katselua muita sovelluksia käyttäessäsi.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evervideo ilmainen? Mikä on ero ilmaisen ja Premiumin välillä?" closed="true" %}}
@@ -83,17 +83,17 @@ Tämä on yksi pääsyistä, miksi ihmiset asentavat Evervide0n Applen oletussoi
 {{% ls-details title="Tukeeko Evervideo 4K- ja HDR-videota?" closed="true" %}}
 **Kyllä — Evervideo toistaa 4K (Ultra HD) -videota ja HDR-koodattua sisältöä** kaikilla laitteilla, joissa on tarvittava laitteisto sen dekoodaamiseen. Modernit iPhonit, iPadit ja Apple Silicon Macit dekoodaavat 4K H.264:n ja 4K HEVC:n laitteistossa, joten toisto on sujuvaa ja akkuystävällistä.<br><br>
 
-Parhaan tuloksen saavuttamiseksi pilvestä suoratoistetussa 4K:ssa kasvata **Esilatausaika** kohtaan **Asetukset → Soitin → Tiedoston lataus**, jotta puskuri pysyy mukana korkean bittinopeuden tiedostoissa, ja yhdistä Wi-Fi-verkkoon mobiiliverkon sijaan.
+Parhaan tuloksen saavuttamiseksi pilvestä suoratoistetussa 4K:ssa kasvata **Esilatausaika** kohtaan **Asetukset → Multimediasoitin → Yleinen → Tiedoston lataaminen**, jotta puskuri pysyy mukana korkean bittinopeuden tiedostoissa, ja yhdistä Wi-Fi-verkkoon mobiiliverkon sijaan.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Evervideo laitteistokiihdytettyä H.264- ja HEVC-dekoodausta?" closed="true" %}}
 **Kyllä — Evervideo käyttää oletusarvoisesti laitteisto-H.264 (AVC)- ja H.265 (HEVC) -dekoodereita** kaikilla iPhoneilla, iPadeilla ja Maceilla, jotka ne tukevat, mikä tarkoittaa sujuvampaa toistoa, pienempää akkukulutusta ja viileämpää laitteen lämpötilaa verrattuna puhtaaseen ohjelmistodekoodaukseen.<br><br>
 
-Voit vaihtaa laitteistodekoodauksen päälle/pois erikseen H.264:lle ja HEVC:lle kohdassa **Asetukset → Soitin → Video → Laitteistodekoodaus H.264 / H.265**. Jos tietyllä tiedostolla on yhteensopivuusongelmia (vioittuneet streamit, eksoottiseet profiilit), poista laitteistodekoodaus käytöstä kyseiseltä tiedostolta palataksesi FFmpeg-ohjelmistodekoodaukseen.
+Sen vaihtamiseen ei ole asetusta: Evervideo valitsee laitteisto- tai FFmpeg-ohjelmistodekoodauksen automaattisesti tiedoston ja laitteen perusteella, joten eksoottisia profiileja käyttävät tiedostot toistuvat silti FFmpegin kautta.
 {{% /ls-details %}}
 
-{{% ls-details title="Tukeeko Evervideo kuva kuvassa -tilaa (PiP)?" closed="true" %}}
-**Kyllä — Evervideo tukee täysin kuva kuvassa -tilaa iPhonella ja iPadilla.** Kun napautat PiP-kuvaketta soittimessa, video jatkaa toistoa kelluvassa ikkunassa kaikkien muiden sovellusten päällä.<br><br>
+{{% ls-details title="Tukeeko Evervideo Kuva kuvassa -tilaa (PiP)?" closed="true" %}}
+**Kyllä — Evervideo tukee täysin Kuva kuvassa -tilaa iPhonella ja iPadilla.** Kun napautat PiP-kuvaketta soittimessa, video jatkaa toistoa kelluvassa ikkunassa kaikkien muiden sovellusten päällä.<br><br>
 
 Vedä kelluva ikkuna mihin tahansa kulmaan, nipistä kokoa muuttaaksesi, napauta kerran tuodaksesi esiin perustoistoasetukset / tauko / ohita, ja napauta pientä laajennuspainiketta palataksesi Evervideon. PiP toimii **kaikilla videoformaateilla, joita Evervideo toistaa**, mukaan lukien pilvestä suoratoistettavat tiedostot ja RTSP IP-kamera -streamit, ja jatkuu puhelimesi lukittuessa.
 {{% /ls-details %}}
@@ -101,7 +101,7 @@ Vedä kelluva ikkuna mihin tahansa kulmaan, nipistä kokoa muuttaaksesi, napauta
 {{% ls-details title="Onko Evervideon soittimella YouTube-tyylinen käyttöliittymä paikallisille videoilleni?" closed="true" %}}
 **Kyllä — Evervideon oletusasettelu on rakennettu YouTube-tyylisen kokemuksen ympärille omille videoillesi: kompakti videosoitin, joka on pysyvästi näkyvissä näytön yläosassa, kun selaat kirjastoasi alla.**<br><br>
 
-**Kompakti soitin** pysyy näytöllä kaikilla välilehdillä — Äskettäin, Suosikit, Mediakirjasto, Soittolistat, Tiedostot ja Asetukset — joten voit selata, etsiä, järjestää ja laittaa seuraavan videon jonoon keskeyttämättä toistoa. Napauta kompaktia soitinta laajentaaksesi sen koko näytön näkymäksi; pyyhkäise alas kutistaksesi sen takaisin kompaktiksi pysäyttämättä videota. macOS:ssä kompakti soitin voi irrottautua erilliseksi **aina-päällä kelluvaksi ikkunaksi** todelliseen kuva kuvassa -tyyliseen moniajoon työpöydällä.<br><br>
+**Kompakti soitin** pysyy näytöllä kaikilla välilehdillä — Viimeisimmät, Suosikit, Kirjasto, Soittolistat, Tiedostot ja Asetukset — joten voit selata, etsiä, järjestää ja laittaa seuraavan videon jonoon keskeyttämättä toistoa. Napauta kompaktia soitinta laajentaaksesi sen koko näytön näkymäksi; pyyhkäise alas kutistaksesi sen takaisin kompaktiksi pysäyttämättä videota. macOS:ssä kompakti soitin voi irrottautua erilliseksi **aina-päällä kelluvaksi ikkunaksi** todelliseen Kuva kuvassa -tyyliseen moniajoon työpöydällä.<br><br>
 
 Toisin kuin YouTube, ei mainoksia, ei algoritmisia suosituksia, ei automaattisia toistoja, ei seurantaa — säilytät täyden hallinnan omaan videokirjastoosi iCloudista, Google Drivesta, Dropboxista, NASistasi, Plex / Jellyfin / Emby -palveluista tai muualta.
 {{% /ls-details %}}
@@ -109,64 +109,64 @@ Toisin kuin YouTube, ei mainoksia, ei algoritmisia suosituksia, ei automaattisia
 {{% ls-details title="Toistaako Evervideo 360°-videoita Insta360:lta ja muilta 360-kameroilta?" closed="true" %}}
 **Kyllä — Evervideo toistaa 360° / VR (sfäärisiä) videoita suoraan, ilman esikäsittelyä tai muuntamista**, mukaan lukien materiaalia Insta360:lta (One X, X3, X4, ONE RS, GO 3), GoPro Maxilta, Ricoh Thetalta, Samsung Gear 360:lta, Vuzelta ja mistä tahansa muusta ekvirektangulaalisesta 360°-lähteestä.<br><br>
 
-Pudota vain 360°-video iCloud Driveen, Google Driveen, Dropboxiin, NASiisi tai toista se iOS Kuvat -kirjastosta — Evervideo tunnistaa sfäärisen formaatin ja siirtyy automaattisesti VR-näkymän renderöintitilaan. Sieltä voit:<br>
+Pudota vain 360°-video iCloud Driveen, Google Driveen, Dropboxiin, NASiisi tai toista se iOS Kuvat -kirjastosta — Evervideo toistaa sen suoraan. Avaa soittimessa **Ääni- ja videoasetukset → Video → Videonäyttötila** ja valitse **VR-tila**. Sieltä voit:<br>
 
 - **Pyörittää laitetta** — kallistele ja käännä fyysisesti iPhonea tai iPadia ja videonäkymä pyörii reaaliajassa katsoaksesi ympärille kohtauksessa.<br>
 - **Vetää sormella** panoroimaan mihin tahansa suuntaan liikuttamatta laitetta.<br>
 - **Nipistää zoomaukseen** sfäärisessä näkymässä.<br>
-- Vaihtaa projektio- / katselutiloja soittimen Lisää toimintoja -valikossa, ja käyttää VR-kuulokkeiden koteloa täysin immersiivistä kokemusta varten.<br><br>
+- Valita samasta **Videonäyttötila**-asetuksesta **VR Box -tila** jakaaksesi näytön VR-lasikoteloa varten tai **Vakiotila** palataksesi tasonäkymään.<br><br>
 
 Tämä tarkoittaa, että Insta360-materiaalisi toimii iPhonella ja iPadilla heti — ei ylimääräisiä sovelluksia, ei transkoodausta, ei pilvitilausta tarvita.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka käytän videotasoitinta ja esiasetuksia?" closed="true" %}}
-**Avaa soitin, napauta Lisää toimintoja → Videotasoitin, vedä sitten liukusäätimiä kirkkautta, kontrastia, kylläisyyttä ja sävyä varten — tai valitse esiasetus.**<br><br>
+**Avaa soitin, napauta Ääni- ja videoasetukset → Video → Videotaajuuskorjain, vedä sitten liukusäätimiä kirkkautta, kontrastia, kylläisyyttä ja sävyä varten — tai valitse esiasetus.**<br><br>
 
-Evervideon **videotasoitin** on reaaliaikainen kuvanmuokkaustyökalu, joka toimii FFmpeg-renderöintipipelinessä:<br>
+Evervideon **videotaajuuskorjain** on reaaliaikainen kuvanmuokkaustyökalu, joka toimii FFmpeg-renderöintipipelinessä:<br>
 
 - **Kirkkaus** — paranna hämärässä kuvattua tummaa kohtausta tai pienennä ylialtistunutta kuvaa.<br>
 - **Kontrasti** — lisää iskua haalistuneeseen sisältöön tai pehmennetään liian kontrastirikasta lähdettä.<br>
 - **Kylläisyys** — lämpöile mietoihin värejä tai poista kylläisyys elokuvallisen ilmeen saavuttamiseksi.<br>
 - **Sävy** — siirrä väreitasapaino vihreän tai magentan sävyn korjaamiseksi.<br><br>
 
-Voit tallentaa suosikkiasetuksesi **mukautetuksi esiasetukseksi** ja soveltaa sitä yhdellä napautuksella mihin tahansa tulevaan videoon. Esiasetukset voidaan myös **viedä ja tuoda**, jotta voit jakaa ne iPhonen, iPadin ja Macin välillä tai varmuuskopioida ne. Yhdistä videotasoitin **äänitasoittimeen** (10-kaistaiseen EQ:hun omalla esiasetuskirjastollaan) täyden kuvan ja äänen hallinnan saavuttamiseksi.
+Voit tallentaa suosikkiasetuksesi **mukautetuksi esiasetukseksi** ja soveltaa sitä yhdellä napautuksella mihin tahansa tulevaan videoon. Esiasetukset voidaan myös **viedä ja tuoda**, jotta voit jakaa ne iPhonen, iPadin ja Macin välillä tai varmuuskopioida ne. Yhdistä videotaajuuskorjain **äänentaajuuskorjaimeen** (10-kaistaiseen EQ:hun omalla esiasetuskirjastollaan) täyden kuvan ja äänen hallinnan saavuttamiseksi.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka kierrän tai muutan videon skaalaustilaa?" closed="true" %}}
-**Napauta Lisää toimintoja soittimessa ja valitse Kierto (0° / 90° / 180° / 270°) tai Skaalaustila (Sovita / Täytä / Venytä / Alkuperäinen).**<br><br>
+**Napauta soittimessa Ääni- ja videoasetukset, avaa Video-välilehti ja valitse Videon kiertotila (0° / 90° / 180° / 270°) tai Videon skaalaustila (Sovita näyttöön / Täytä näyttö / Venytä täyttämään).**<br><br>
 
-**Kierto** on kätevä sivuttain tai ylösalaisin kuvatuille videoille — kierrä kuvaa poistumatta soittimesta. **Skaalaustila** ohjaa, kuinka kuva täyttää näytön:<br>
+**Videon kiertotila** on kätevä sivuttain tai ylösalaisin kuvatuille videoille — kierrä kuvaa poistumatta soittimesta. **Videon skaalaustila** ohjaa, kuinka kuva täyttää näytön:<br>
 
-- **Sovita** — säilytä alkuperäinen kuvasuhde mustilla palkeilla tarvittaessa.<br>
-- **Täytä** — täytä koko näyttö, leikkaamalla videota tarvittaessa.<br>
-- **Venytä** — venytä täyttämään näyttö, vääristäen kuvaa.<br>
+- **Sovita näyttöön** — säilytä alkuperäinen kuvasuhde mustilla palkeilla tarvittaessa.<br>
+- **Täytä näyttö** — täytä koko näyttö, leikkaamalla videota tarvittaessa.<br>
+- **Venytä täyttämään** — venytä täyttämään näyttö, vääristäen kuvaa.<br>
 - **Alkuperäinen** — säilytä alkuperäinen resoluutio 1:1-tilassa.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka valitsen eri ääniraidan (dubbaus, kommentaari) videossa?" closed="true" %}}
-**Napauta soittimessa Lisää toimintoja ('...') -painiketta ja valitse Ääniraita — valitse sitten haluamasi raita listasta.**<br><br>
+**Napauta soittimessa Ääni- ja videoasetukset -painiketta, avaa Ääni-välilehti ja valitse Ääniraita — valitse sitten haluamasi raita listasta.**<br><br>
 
 Useilla ääniraidoilla olevissa videoissa (vaihtoehtoiset kielidubbaukset, ohjaajan kommentaari, alkuperäiset / live-miksaukset) Evervideo näyttää jokaisen upotetun raidan kielen ja kodekin kanssa. Tämä toimii MKV-, MP4-, M2TS- ja muille konteille, jotka paljastavat useita audiostreämejä.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lisään tai muutan tekstityksiä Evervideon?" closed="true" %}}
-**Napauta soittimessa Lisää toimintoja ('...') -painiketta ja valitse Tekstitykset — valitse sitten upotettu tekstitysraita, lataa ulkoinen tekstitystiedosto tai vaihda fontti.**<br><br>
+**Napauta soittimessa Ääni- ja videoasetukset -painiketta ja avaa Tekstitykset-välilehti — valitse sitten upotettu tekstitysraita, lataa ulkoinen tekstitystiedosto tai vaihda fonttikokoa.**<br><br>
 
-Evervideo listaa automaattisesti kaikki videoon upotetut tekstitysraidat. Ulkoisen tekstitystiedoston lataamiseksi valitse **Ulkoinen tiedosto** ja valitse `.srt`-, `.vtt`-, `.ass`- tai `.ssa`-tiedosto laitteeltasi, iCloud Drivesta tai mistä tahansa yhdistetystä pilvipalvelusta. Voit myös määrittää oletustekstitystoiminnon kohdassa **Asetukset → Soitin → Tekstitykset**.
+Evervideo listaa automaattisesti kaikki videoon upotetut tekstitysraidat. Ulkoisen tekstitystiedoston lataamiseksi valitse **Tekstitystiedosto** ja valitse `.srt`-, `.vtt`-, `.ass`- tai `.ssa`-tiedosto laitteeltasi, iCloud Drivesta tai mistä tahansa yhdistetystä pilvipalvelusta. Voit myös määrittää oletustekstitystoiminnon kohdassa **Asetukset → Multimediasoitin → Tekstitykset**.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Evervideo ulkoisia SRT-, VTT- ja ASS-tekstitystiedostoja?" closed="true" %}}
 **Kyllä — Evervideo lataa ulkoisia tekstitystiedostoja SRT-, VTT (WebVTT)-, ASS- ja SSA-formaateissa** mistä tahansa laitteeltasi tai mistä tahansa yhdistetystä pilvipalvelusta.<br><br>
 
-ASS / SSA -tiedostot edistyneellä tyylittelyllä (mukautetut fontit, värit, paikat, karaoke-tehosteet) renderöidään oikein kiitos integroidun **libass**-kirjaston — täydellinen faniteksitysanime-, ammattimaisten tekstitystiedostojen ja esitysten osalta. Voit myös antaa tietylle fontille tekstitykset kohdassa **Asetukset → Soitin → Tekstitykset → Fontti**.
+ASS / SSA -tiedostot edistyneellä tyylittelyllä (mukautetut fontit, värit, paikat, karaoke-tehosteet) renderöidään oikein kiitos integroidun **libass**-kirjaston — täydellinen faniteksitysanime-, ammattimaisten tekstitystiedostojen ja esitysten osalta. Voit myös asettaa tekstityksen fonttikoon kohdassa **Asetukset → Multimediasoitin → Tekstitykset → Tekstityksen fonttikoko**.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka poistan videon Evervideoista poistamatta sitä pilvisäilytyksestäni?" closed="true" %}}
-**Missä tahansa videossa napauta '...' → Poista mediakirjastosta — tämä poistaa merkinnän kirjastotietokannastasi, mutta jättää alkuperäisen tiedoston koskemattomaksi pilvisäilytyksessä, NASissa tai iOS Kuvat -kirjastossa.**<br><br>
+**Missä tahansa videossa napauta '...' → Poista kirjastosta — tämä poistaa merkinnän kirjastotietokannastasi, mutta jättää alkuperäisen tiedoston koskemattomaksi pilvisäilytyksessä, NASissa tai iOS Kuvat -kirjastossa.**<br><br>
 
-Jos haluat myös poistaa tiedoston lähteestä, valitse **Poista pilvipalvelusta** tai **Poista paikallisista tiedostoista**. Nämä tuhoavat toiminnot eivät voi peruuttaa, joten ole varovainen, kun sinulla on useita videoita valittuna.<br><br>
+Jos haluat myös poistaa tiedoston lähteestä, valitse **Poista pilvitallennuksesta** tai **Poista paikallisista tiedostoista**. Nämä tuhoavat toiminnot eivät voi peruuttaa, joten ole varovainen, kun sinulla on useita videoita valittuna.<br><br>
 
-Ladatun kopion poistamiseksi koskematta mitään pilveen, avaa **Tiedostot**-välilehti, etsi video **Tiedostot tässä sovelluksessa** tai **Offline-kansiot** -kohdasta ja käytä **'...' → Poista**. Pilvioriginaali pysyy täsmälleen siellä missä se oli — Evervideo poistaa vain paikallisen kopion.
+Ladatun kopion poistamiseksi koskematta mitään pilveen, avaa **Tiedostot**-välilehti, etsi video **Tämän sovelluksen tiedostot** tai **Offline-kansiot** -kohdasta ja käytä **'...' → Poista**. Pilvioriginaali pysyy täsmälleen siellä missä se oli — Evervideo poistaa vain paikallisen kopion.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka muutan toiston nopeutta Evervideon?" closed="true" %}}
@@ -176,9 +176,9 @@ Voit hidastaa sisältöä kuva kuvalta -analyysiin (0,25× / 0,5×) tai nopeutta
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka asetan unitaajuutimen Evervideon?" closed="true" %}}
-**Avaa Asetukset → Soitin → Unitaajuutin, kytke se päälle ja valitse, kuinka kauan haluat toiston jatkuvan ennen automaattista pysäyttämistä.**<br><br>
+**Avaa Asetukset → Multimediasoitin → Uniajastin, kytke se päälle ja valitse, kuinka kauan haluat toiston jatkuvan ennen automaattista pysäyttämistä.**<br><br>
 
-Voit myös lisätä **Unitaajuutin**-painikkeen suoraan pääsoitinnäytölle kohdassa **Asetukset → Soitin → Personointi → Päänäytön toiminnot**. Napauta asetuskuvaketta tarkkuustilaan minuuttikohtaisella tarkkuudella — kätevä nukahtamiseen sarjan aikana.
+Voit myös lisätä **Uniajastin**-painikkeen suoraan pääsoitinnäytölle kohdassa **Asetukset → Multimediasoitin → Personointi → Toiminnot päänäytössä**. Napauta asetuskuvaketta tarkkuustilaan minuuttikohtaisella tarkkuudella — kätevä nukahtamiseen sarjan aikana.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka merkitsen tietyn kohdan videossa kirjanmerkiksi?" closed="true" %}}
@@ -188,7 +188,7 @@ Kirjanmerkit tallennetaan per video ja säilyvät istuntojen välillä, mikä te
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka voin jatkaa soittolistaa siitä, mihin jäin?" closed="true" %}}
-Varmista ensin, että 'Tallenna mediasoittimen tila' on käytössä kohdassa Asetukset > Mediasoitin > Yleinen. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa ylätyökalurivillä albumin kansikuvan alla: 'Haku', 'Jatka toistoa', 'Toista kaikki' ja 'Sekoita kaikki'. Napauta 'Jatka toistoa' jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja mediakohdasta.
+Varmista ensin, että 'Tallenna toistojono' on käytössä kohdassa Asetukset > Multimediasoitin > Yleinen. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa ylätyökalurivillä albumin kansikuvan alla: 'Haku', 'Jatka toistoa', 'Toista kaikki' ja 'Sekoita kaikki'. Napauta 'Jatka toistoa' jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja mediakohdasta.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lähätän videon Evervideoista Chromecastille tai AirPlayhin?" closed="true" %}}
@@ -204,7 +204,7 @@ Jos haluat pilviyhdistetyn sovelluksen, joka tukee CarPlayta, musiikkisovellukse
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä pilvipalveluja Evervideo tukee?" closed="true" %}}
-**Evervideo yhdistää käytännössä kaikkiin suosittuihin pilvisäilytyspalveluntarjoajiin, omistettuihin mediapalvelimiin ja tiedostonjako-protokolliin — kaikki yhdestä Yhdistä pilvisäilytykseen -näytöstä.**<br><br>
+**Evervideo yhdistää käytännössä kaikkiin suosittuihin pilvisäilytyspalveluntarjoajiin, omistettuihin mediapalvelimiin ja tiedostonjako-protokolliin — kaikki yhdestä Yhdistä pilvitallennus -näytöstä.**<br><br>
 
 **Henkilökohtainen pilvisäilytys:** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -222,36 +222,36 @@ Premium-käyttäjät voivat yhdistää rajattoman määrän palveluja. Ilmaisver
 {{% ls-details title="Tukeeko Evervideo Plexiä, Jellyfinniä, Embyä, Subsoniicia ja Naviroamea?" closed="true" %}}
 **Kyllä — Evervideo yhdistää natiivisti Plex Media Serveriin, Jellyfiniin, Embyyn, Subsoniciin ja Navidromeen**, jotta voit suoratoistaa omistettua videokirjastoasi suoraan paljastamatta taustalla olevaa tiedostonjakoa.<br><br>
 
-- **Plex Media Server** — napauta **Tiedostot → Yhdistä pilvisäilytykseen → Plex**, kirjaudu Plex-tililläsi ja valitse palvelin. Plex-palvelimet samassa paikallisverkossa löydetään myös automaattisesti **Saatavilla olevat laitteet** -osiossa.<br>
-- **Jellyfin** (avoimen lähdekoodin) — napauta **Tiedostot → Yhdistä pilvisäilytykseen → Jellyfin**, anna palvelimesi URL (esim. `http://server-ip:8096`) ja tunnistetiedot.<br>
-- **Emby** (kaupallinen) — napauta **Tiedostot → Yhdistä pilvisäilytykseen → Emby** ja anna palvelimen URL ja kirjautumistunnus.<br>
-- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Tiedostot → Yhdistä pilvisäilytykseen → Subsonic**, anna palvelimen URL ja tunnistetiedot. Sama API-polku toimii **Navidrome**-, **Airsonic**-, **Funkwhale**-, **Gonic**-, **Logitech Media Server (LMS)**- ja **Ampache**-palvelimille.<br><br>
+- **Plex Media Server** — napauta **Tiedostot → Yhdistä pilvitallennus → Plex**, kirjaudu Plex-tililläsi ja valitse palvelin. Plex-palvelimet samassa paikallisverkossa löydetään myös automaattisesti kohdassa **Paikallinen verkko → Saatavilla olevat laitteet**.<br>
+- **Jellyfin** (avoimen lähdekoodin) — napauta **Tiedostot → Yhdistä pilvitallennus → Jellyfin**, anna palvelimesi URL (esim. `http://server-ip:8096`) ja tunnistetiedot.<br>
+- **Emby** (kaupallinen) — napauta **Tiedostot → Yhdistä pilvitallennus → Emby** ja anna palvelimen URL ja kirjautumistunnus.<br>
+- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Tiedostot → Yhdistä pilvitallennus → Subsonic**, anna palvelimen URL ja tunnistetiedot. Sama API-polku toimii **Navidrome**-, **Airsonic**-, **Funkwhale**-, **Gonic**-, **Logitech Media Server (LMS)**- ja **Ampache**-palvelimille.<br><br>
 
-Yhdistämisen jälkeen jokainen palvelin näkyy pilvitiliesi rinnalla Tiedostot-välilehdellä. Voit selata elokuvia, TV-sarjoja, kotivideoita, musiikkia, soittolistoja ja kokoelmia. Ladata offline-toistoa varten. Lisätä kohteita soitinjonoon. Ja tuoda niitä globaaliin Mediakirjastoosi — kaikki poistumatta Evervideoista.
+Yhdistämisen jälkeen jokainen palvelin näkyy pilvitiliesi rinnalla Tiedostot-välilehdellä. Voit selata elokuvia, TV-sarjoja, kotivideoita, musiikkia, soittolistoja ja kokoelmia. Ladata offline-toistoa varten. Lisätä kohteita soitinjonoon. Ja tuoda niitä globaaliin Kirjastoosi — kaikki poistumatta Evervideoista.
 {{% /ls-details %}}
 
 {{% ls-details title="Yhdistääkö Evervideo SMB:n, WebDAVin, FTP / SFTPn, NFSn ja DLNAn kautta?" closed="true" %}}
 **Kyllä — Evervideo tukee kaikkia tärkeimpiä NAS- ja tiedostonjako-protokollia: SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (salasana- tai julkinen avain -todennus), NFS ja DLNA / UPnP.**<br><br>
 
-Tämä mahdollistaa yhteyden ottamisen lähes mihin tahansa NAS-laitteeseen (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), Linux / macOS / Windows -tiedostojakoon, omistettuun Nextcloud / ownCloud -palvelimeen tai mihin tahansa UPnP / DLNA -mediapalvelimeen, kaikki **Tiedostot → Yhdistä pilvisäilytykseen** -valikon kautta.
+Tämä mahdollistaa yhteyden ottamisen lähes mihin tahansa NAS-laitteeseen (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), Linux / macOS / Windows -tiedostojakoon, omistettuun Nextcloud / ownCloud -palvelimeen tai mihin tahansa UPnP / DLNA -mediapalvelimeen, kaikki **Tiedostot → Yhdistä pilvitallennus** -valikon kautta.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Evervideo S3-yhteensopivaa objektisäilytystä?" closed="true" %}}
 **Kyllä — Evervideo sisältää S3-yhteensopivan yhdistimen**, joka toimii **AWS S3:n, Backblaze B2:n, Wasabin, Cloudflare R2:n, MinIO:n, DigitalOcean Spacesin** ja minkä tahansa muun S3-API-päätepistettä tarjoavan palvelun kanssa.<br><br>
 
-Napauta **Tiedostot → Yhdistä pilvisäilytykseen → S3-tallennus**, anna sitten päätepiste-URL, alue, käyttöavain, salainen avain ja bucket-nimi. Yhdistämisen jälkeen bucket toimii kuten mikä tahansa muu pilvi — selaa, suoratoista, lataa, lisää jonoon ja lisää kirjastoon.
+Napauta **Tiedostot → Yhdistä pilvitallennus → S3-tallennus**, anna sitten päätepiste-URL, alue, käyttöavain, salainen avain ja bucket-nimi. Yhdistämisen jälkeen bucket toimii kuten mikä tahansa muu pilvi — selaa, suoratoista, lataa, lisää jonoon ja lisää kirjastoon.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko toistaa RTSP-virtoja (IP-kamerat, IPTV) Evervideon?" closed="true" %}}
 **Kyllä — Evervideon on natiivi RTSP-tuki**, joten voit osoittaa sen mihin tahansa `rtsp://`-URL-osoitteeseen — turvakamerat, ovikellokamerat, babymonitorit, IPTV-palveluntarjoajat, lähetysfeedit — ja Evervideo hakee ja dekoodaa livevirran.<br><br>
 
-Napauta **Tiedostot → Verkkolinkit → Lisää linkki**, liitä koko URL (`rtsp://camera-ip:port/stream-path`), anna kirjautumistunnus ja salasana tarvittaessa, ja napauta **Valmis**. RTSP-virrat toimivat kuva kuvassa -tilassa, kompaktissa soittimessa, ja ne lähetetään AirPlay 2:n ja Chromecasatin kautta kuten tavallinen video.
+Napauta **Tiedostot → Verkkolinkit → Lisää linkki**, liitä koko URL (`rtsp://camera-ip:port/stream-path`), anna kirjautumistunnus ja salasana tarvittaessa, ja napauta **Valmis**. RTSP-virrat toimivat Kuva kuvassa -tilassa, kompaktissa soittimessa, ja ne lähetetään AirPlay 2:n ja Chromecasatin kautta kuten tavallinen video.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka siirrän videon Evervideohin tietokoneeltani?" closed="true" %}}
 Voit yhdistää tietokoneesi tai henkilökohtaisen NASisi SMB-, WebDAV- tai DLNA-protokollien avulla. Vaihtoehtoisesti käytä iTunes File Sharingia mediatiedostojen siirtämiseen.<br><br>
 
-Tietokoneen yhdistämiseksi SMB-protokollalla napauta 'Tiedostot' 'Yhdistä pilvisäilytykseen' → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaettu-kansion-nimi, syötä kirjautumistunnus ja salasana ja napauta 'Valmis'. Jos yhteys onnistuu, näet yhdistetyn säilytystilan 'Pilvisäilytys'-osiossa.<br><br>
+Tietokoneen yhdistämiseksi SMB-protokollalla napauta 'Tiedostot' 'Yhdistä pilvitallennus' → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaettu-kansion-nimi, syötä kirjautumistunnus ja salasana ja napauta 'Valmis'. Jos yhteys onnistuu, näet yhdistetyn säilytystilan 'Pilvisäilytys'-osiossa.<br><br>
 
 Täydellinen opas saatavilla täällä:<br>
 [Siirrä tiedostosi tietokoneelta iPhoneen SMB-protokollan avulla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -261,7 +261,7 @@ WebDAV-protokollalle kaikki vaiheet ovat samat paitsi URL-kenttä. URL:n tulisi 
 Täydellinen opas saatavilla täällä:<br>
 [Kuinka yhdistää NAS-tallennus WebDAVin avulla ja kuunnella musiikkia iPhonella tai Macilla](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-Wi-Fi Drive on suosittu teknologia, jonka avulla voit siirtää tiedostoja tietokoneeltasi iOS-laitteelle langattomasti työpöytäselaimen avulla. Tämän ominaisuuden käyttämiseksi laitteesi ja tietokoneesi tulee olla yhteydessä samaan Wi-Fi-verkkoon. Avaa 'Tiedostot' → 'Tietokone' → 'Yhdistä Wi-Fin kautta' ja ota palvelin käyttöön. Tämän jälkeen avaa työpöytäselain ja anna sovelluksen URL. Voit raahata ja pudottaa tiedostoja tietokoneeltasi avatulle verkkosivulle, ja ne ilmestyvät laitteeseen.<br>
+Wi-Fi Drive on suosittu teknologia, jonka avulla voit siirtää tiedostoja tietokoneeltasi iOS-laitteelle langattomasti työpöytäselaimen avulla. Tämän ominaisuuden käyttämiseksi laitteesi ja tietokoneesi tulee olla yhteydessä samaan Wi-Fi-verkkoon. Avaa 'Tiedostot' → 'Tietokone' → 'Yhdistä Wi-Fillä' ja ota palvelin käyttöön. Tämän jälkeen avaa työpöytäselain ja anna sovelluksen URL. Voit raahata ja pudottaa tiedostoja tietokoneeltasi avatulle verkkosivulle, ja ne ilmestyvät laitteeseen.<br>
 Yksityiskohtaisempi opas saatavilla täällä:<br>
 [Kuinka siirtää tiedostoja langattomasti tietokoneelta iPhoneen Wi-Fi Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -276,7 +276,7 @@ Yksityiskohtainen ohje täällä:<br>
 
 **Langaton siirto työpöytäselainta käyttäen**<br>
 1. Käynnistä sovellus: Avaa Evervideo.<br>
-2. Yhdistä Wi-Fin kautta: Siirry Tiedostot → 'Tietokone' → 'Yhdistä Wi-Fin kautta'.<br>
+2. Yhdistä Wi-Fin kautta: Siirry Tiedostot → 'Tietokone' → 'Yhdistä Wi-Fillä'.<br>
 3. (Valinnainen) Lisää suojaus: Anna käyttäjänimi ja salasana tarvittaessa.<br>
 4. Käynnistä Wi-Fi Drive: Napauta 'Käynnistä Wi-Fi Drive' ja kopioi annettu URL.<br>
 5. Avaa selain (Safari, Chrome, Opera, Firefox jne.) ja anna URL.<br>
@@ -300,39 +300,39 @@ Huomio: Varmista, että JavaScript on käytössä ja käytät uusinta selaimen v
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka käytän USB-muistitikkua tai SD-korttia Evervideon kanssa iPhonella?" closed="true" %}}
-**Liitä asema iPhoneesi, iPadiin tai Maciin Lightning-USB-, USB-C- tai kortinlukijan kautta, avaa sitten Evervideoissa Tiedostot → Tiedostot tässä iPhonessa → Avaa kansio, siirry asemaan ja valitse video.**<br><br>
+**Liitä asema iPhoneesi, iPadiin tai Maciin Lightning-USB-, USB-C- tai kortinlukijan kautta, avaa sitten Evervideoissa Tiedostot → Tiedostot tässä iPhonessa → Avaa kansiot…, siirry asemaan ja valitse video.**<br><br>
 
 Evervideo toistaa tiedostoja suoraan asemalta kopioimatta niitä sisäiseen tallennustilaan — täydellinen hyvin suurille 4K- tai HDR-kirjastoille. Toimii Applen sertifioimien kortinlukijoiden kanssa.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka tuon videoita iOS Kuvat -kirjastosta?" closed="true" %}}
-**Avaa Mediakirjasto-välilehti → Kuvat-kirjasto selataksesi kaikkia iOS Kuvat -sovelluksesi videoita, järjestettynä Kaikki videot, Lyhyet, Keskipitkät, Pitkät, Näyttötallennat ja Valokuva-albumit -luokkiin.**<br><br>
+**Avaa Kirjasto-välilehti → Kuvat-kirjasto selataksesi kaikkia iOS Kuvat -sovelluksesi videoita, järjestettynä Kaikki videot, Lyhyet, Keskipitkät, Pitkät, Näyttötallennat ja Valokuva-albumit -luokkiin.**<br><br>
 
-Sinun ei tarvitse kopioida mitään Kuvat-sovelluksesta — Evervideo toistaa ne paikallaan, täydellä tekstitystuella, kuva kuvassa -tilalla, tasoittimella ja Chromecast / AirPlaylla. Kameraäänitteet, AirDropilla jaetut klipsit, iCloudin jaetut albumit ja älbumit ovat kaikki mukana.
+Sinun ei tarvitse kopioida mitään Kuvat-sovelluksesta — Evervideo toistaa ne paikallaan, täydellä tekstitystuella, Kuva kuvassa -tilalla, tasoittimella ja Chromecast / AirPlaylla. Kameraäänitteet, AirDropilla jaetut klipsit, iCloudin jaetut albumit ja älbumit ovat kaikki mukana.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka etsin videota, albumia tai genreä Evervideoista?" closed="true" %}}
-**Napauta suurennuslasikuvaketta missä tahansa listassa — Mediakirjasto, Soittolistat, Albumit, Genret, Äskettäin, Suosikit tai kansion sisällä — ja kirjoita nimi suodattaaksesi tuloksia välittömästi.**<br><br>
+**Napauta suurennuslasikuvaketta missä tahansa listassa — Kirjasto, Soittolistat, Albumit, Genret, Viimeisimmät, Suosikit tai kansion sisällä — ja kirjoita nimi suodattaaksesi tuloksia välittömästi.**<br><br>
 
 Haku on paikallinen ja suoritetaan videokirjastotietokantaa vasten, joten tulokset näkyvät kirjoittaessasi jopa hitaissa verkoissa. Voit myös etsiä tietyn soittolistan, albumin tai kansion sisällä löytääksesi yhden videon satojen joukosta. Otsikot, albumit, genret, kansiot ja soittolistat ovat kaikki haettavissa.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka näen äskettäin katsotut videot toiston edistymisellä?" closed="true" %}}
-**Avaa Äskettäin-välilehti (Evervideo avautuu tänne oletuksena) nähdäksesi kaikki videot, joita olet katsellut äskettäin, kukin pikkukuvalla ja tiedostokohtaisella katselun edistymispalkilla, jotta voit jatkaa niistä yhdellä napautuksella.**<br><br>
+**Avaa Viimeisimmät-välilehti (Evervideo avautuu tänne oletuksena) nähdäksesi kaikki videot, joita olet katsellut äskettäin, kukin pikkukuvalla ja tiedostokohtaisella katselun edistymispalkilla, jotta voit jatkaa niistä yhdellä napautuksella.**<br><br>
 
-Evervideo seuraa jokaisen katselemasi videon toistokohtaa, joten edes videoita, joita et nimenomaisesti kirjanmerkannut, voidaan jatkaa täsmälleen siitä mihin lopetit. Muuta Äskettäin-listan merkintöjen määrää kohdassa **Asetukset → Mediakirjasto → Äskettäin → Muuta listan kokoa**. Voit myös viedä listan M3U-, CSV- tai TXT-muotoon katseluhistoriasi varmuuskopioimiseksi, tai tyhjentää sen **Poista lista** -toiminnolla uuden alun saamiseksi.
+Evervideo seuraa jokaisen katselemasi videon toistokohtaa, joten edes videoita, joita et nimenomaisesti kirjanmerkannut, voidaan jatkaa täsmälleen siitä mihin lopetit. Muuta Viimeisimmät-listan merkintöjen määrää kohdassa **Asetukset → Kirjasto → Viimeisimmät → Listan kohteiden määrä**. Voit myös viedä listan M3U-, CSV- tai TXT-muotoon katseluhistoriasi varmuuskopioimiseksi, tai tyhjentää sen **Poista lista** -toiminnolla uuden alun saamiseksi.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lisään videon suosikkeihin Evervideoissa?" closed="true" %}}
-**Napauta '...' missä tahansa videossa ja valitse Lisää suosikkeihin — suosikit näkyvät Mediakirjasto → Suosikit -kohdassa ja valinnaisesti Tiedostot → Suosikit -kohdassa.**<br><br>
+**Napauta '...' missä tahansa videossa ja valitse Lisää suosikkeihin — suosikit näkyvät Kirjasto → Suosikit -kohdassa ja valinnaisesti Tiedostot → Suosikit -kohdassa.**<br><br>
 
-Ota käyttöön **Samanaikainen muokkaus** kohdassa **Asetukset → Mediakirjasto → Suosikit** peilataksesi suosikkeja mediakirjaston ja tiedosto-osion välillä. Voit myös viedä suosikilistan M3U-, CSV- tai TXT-muotoon varmuuskopiointia varten ja päästä suosikkeihin alaosan välilehtipalkissa olevasta omistetusta **Suosikit**-välilehdestä.
+Ota käyttöön **Samanaikainen muokkaus** kohdassa **Asetukset → Kirjasto → Suosikit** peilataksesi suosikkeja kirjaston ja tiedosto-osion välillä. Voit myös viedä suosikilistan M3U-, CSV- tai TXT-muotoon varmuuskopiointia varten ja päästä suosikkeihin alaosan välilehtipalkissa olevasta omistetusta **Suosikit**-välilehdestä.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka teen soittolistan Evervideoissa?" closed="true" %}}
 - Avaa Soittolistat-osio.<br>
 - Napauta '+'-painiketta tai '...'-painiketta oikeassa yläkulmassa ja valitse 'Uusi soittolista'.<br>
-- Anna soittolistan nimi ja napauta 'Tallentaa'. 'Lisää mediatiedostoja' -valintaikkuna ilmestyy.<br>
+- Anna soittolistan nimi ja napauta 'Tallenna'. 'Lisää tiedostoja' -valintaikkuna ilmestyy.<br>
 - Valitse kappaleet, jotka haluat lisätä soittolistaan.<br><br>
 
 {{% /ls-details %}}
@@ -344,23 +344,23 @@ Evervideo jäsentää soittolistatiedoston, paikallistaa jokaisen viitatun video
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka toistan paikallisesti ladattuja videoita iPhonella?" closed="true" %}}
-Kun olet asentanut sovelluksen, avaa 'Tiedostot'-näyttö ja vieritä alas 'Tiedostot tässä iPhonessa' -osioon. Sieltä valitse 'Avaa tiedostot...' jos sinun täytyy valita useita tiedostoja tai 'Avaa kansio...' jos haluat valita mediakansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt mediatiedostot valitaan. Siirry mediakansioon, napauta 'Avaa' vahvistaaksesi valintasi, ja tiedostot lisätään soitinjonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin.<br><br>
+Kun olet asentanut sovelluksen, avaa 'Tiedostot'-näyttö ja vieritä alas 'Tiedostot tässä iPhonessa' -osioon. Sieltä valitse 'Avaa tiedostot...' jos sinun täytyy valita useita tiedostoja tai 'Avaa kansiot...' jos haluat valita mediakansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt mediatiedostot valitaan. Siirry mediakansioon, napauta 'Avaa' vahvistaaksesi valintasi, ja tiedostot lisätään soitinjonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin.<br><br>
 
 **Kansion lisääminen suosikkeihin nopeaa käyttöä varten**<br>
-Yksinkertaista prosessia lisäämällä laitteellasi oleva kansio suosikkeihin. Tällä tavoin sinun ei tarvitse toistaa vaiheita joka kerta, kun haluat toistaa musiikkia. Avaa 'Tiedostot'-näyttö, vieritä 'Pikakäyttö'-osioon ja napauta 'Suosikit' päästäksesi 'Suosikkitiedostot'-näyttöön. Napauta lisätoimintopainiketta (kolme pistettä) oikeassa yläkulmassa ja valitse 'Lisää kansio'. Siirry haluamaasi kansioon ja napauta 'Avaa' vahvistaaksesi. Kansiosi lisätään 'Suosikkitiedostot'-kohtaan, tarjoten nopean pääsyn mediatiedostoihin.<br><br>
+Yksinkertaista prosessia lisäämällä laitteellasi oleva kansio suosikkeihin. Tällä tavoin sinun ei tarvitse toistaa vaiheita joka kerta, kun haluat toistaa musiikkia. Avaa 'Tiedostot'-näyttö, vieritä 'Nopea pääsy' -osioon ja napauta 'Suosikit' päästäksesi 'Suosikkitiedostot'-näyttöön. Napauta lisätoimintopainiketta (kolme pistettä) oikeassa yläkulmassa ja valitse 'Lisää kansio'. Siirry haluamaasi kansioon ja napauta 'Avaa' vahvistaaksesi. Kansiosi lisätään 'Suosikkitiedostot'-kohtaan, tarjoten nopean pääsyn mediatiedostoihin.<br><br>
 
 **Paikallisten tiedostojen tuominen kirjastoon**<br>
-Jos haluat järjestää paikalliset tiedostosi kirjastoon, avaa 'Kirjasto'-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse '+ Lisää mediatiedostoja'. Valitse valikkokohde 'Tiedostot tässä laitteessa' ja napauta 'Avaa tiedostot...'. Valitse tiedostot, jotka haluat lisätä ja napauta 'Avaa' vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne kirjastoosi järjestäen ne metadatan mukaan.<br><br>
+Jos haluat järjestää paikalliset tiedostosi kirjastoon, avaa 'Kirjasto'-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse '+ Lisää mediatiedostoja'. Valitse valikkokohde 'Tämän laitteen tiedostot' ja napauta 'Avaa tiedostot...'. Valitse tiedostot, jotka haluat lisätä ja napauta 'Avaa' vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne kirjastoosi järjestäen ne metadatan mukaan.<br><br>
 
 **Paikallisten tiedostojen lisääminen soittolistaan**<br>
-Paikallisten tiedostojen lisäämiseksi soittolistaan avaa 'Soittolistat'-näyttö ja napauta lisäpainiketta oikeassa yläkulmassa. Valitse '+ Uusi soittolista', anna uuden soittolistan nimi ja seuraavalla näytöllä valitse 'Tiedostot tässä laitteessa' -vaihtoehto ja napauta 'Avaa tiedostot...'. Valitse mediatiedostot, jotka haluat lisätä ja napauta 'Avaa' vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappaleiden järjestystä ja suorittaa muita toimintoja lisäpainikkeen avulla.<br><br>
+Paikallisten tiedostojen lisäämiseksi soittolistaan avaa 'Soittolistat'-näyttö ja napauta lisäpainiketta oikeassa yläkulmassa. Valitse '+ Uusi soittolista', anna uuden soittolistan nimi ja seuraavalla näytöllä valitse 'Tämän laitteen tiedostot' -vaihtoehto ja napauta 'Avaa tiedostot...'. Valitse mediatiedostot, jotka haluat lisätä ja napauta 'Avaa' vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappaleiden järjestystä ja suorittaa muita toimintoja lisäpainikkeen avulla.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka otan offline-tilan käyttöön Evervideoissa?" closed="true" %}}
-- Yhdistä pilvisäilytykseen:<br>
+- Yhdistä pilvitallennus:<br>
  • Siirry 'Tiedostot'-välilehdelle.<br>
- • Valitse 'Yhdistä pilvisäilytykseen' ja seuraa kehotteita yhdistääksesi haluamasi palvelun.<br><br>
+ • Valitse 'Yhdistä pilvitallennus' ja seuraa kehotteita yhdistääksesi haluamasi palvelun.<br><br>
 
 - Siirry mediatiedostojen kansioon:<br>
  • Avaa yhdistetty pilvisäilytyspalvelu ja etsi mediakansio.<br><br>
@@ -376,11 +376,11 @@ Paikallisten tiedostojen lisäämiseksi soittolistaan avaa 'Soittolistat'-näytt
  • Sovellus skannaa muutoksia jatkuvasti. Uudet online-kansioon lisätyt tiedostot ladataan automaattisesti.<br><br>
 
 - Määritä skannauksen aikaväli:<br>
- • Siirry 'Asetukset' > 'Tiedostonhallinta' > 'Offline-kansiot' > 'Aikaväli' asettaaksesi skannauksen tiheyden.<br><br>
+ • Siirry 'Asetukset' > 'Tiedostonhallinta' > 'Offline-kansioiden synkronointiväli' asettaaksesi skannauksen tiheyden.<br><br>
 
 - Manuaalinen synkronointi:<br>
  • Synkronoidaksesi manuaalisesti siirry 'Asetukset' > 'Tiedostonhallinta' > 'Offline-kansiot' > 'Synkronoidut offline-kansiot'.<br>
- • Napauta 'Lisää toimintoja' ja valitse 'Käynnistä synkronointi'.<br><br>
+ • Napauta 'Lisää toimintoja' ja valitse 'Aloita synkronointi'.<br><br>
 
 {{% /ls-details %}}
 
@@ -392,8 +392,8 @@ Kun olet lisännyt sen, voit ladata videosi pilvestä.<br><br>
 **Videon lataaminen pilvestä**<br>
 – Avaa yhdistetty pilvisäilytys.<br>
 – Siirry kansioon, jonka haluat ladata.<br>
-– Napauta lisätoimintopainiketta '...' oikeassa yläkulmassa ja valitse 'Valita'-valikkokohde.<br>
-– Valitse ladattavat tiedostot ja napauta 'Ladata'-painiketta.<br><br>
+– Napauta lisätoimintopainiketta '...' oikeassa yläkulmassa ja valitse 'Valitse'-valikkokohde.<br>
+– Valitse ladattavat tiedostot ja napauta 'Lataa'-painiketta.<br><br>
 
 **Offline-tilan käyttöönotto Artistille/Soittolistalle/Albumille**<br>
 – Avaa Artistit/Albumit/Soittolistat-näyttö<br>
@@ -408,13 +408,13 @@ Toinen vaihtoehto on ladata videoita YouTubesta ja tuoda ne Evervideohin, kuten 
 {{% ls-details title="Voinko käyttää Evervideoita ilman internet-yhteyttä?" closed="true" %}}
 **Kyllä — kun olet ladannut videoita tai ottanut offline-tilan käyttöön kansiossa, Evervideo toistaa kaiken täysin offline-tilassa.**<br><br>
 
-Offline-sisältö on kohdassa **Tiedostot → Tiedostot tässä sovelluksessa** ja toimii edelleen lentokonetilassa, lennoilla ja missä tahansa ilman Wi-Fiä tai mobiiliverkon tietoja. Vain pilvipalvelussa olevat videot (jotka et ole ladannut) näkyvät harmaina, kunnes saat yhteyden uudelleen. Matkoille varten ota **Offline-tila** käyttöön asianmukaisille kansioille tai lataa tietyt videot etukäteen.
+Offline-sisältö on kohdassa **Tiedostot → Tämän sovelluksen tiedostot** ja toimii edelleen lentokonetilassa, lennoilla ja missä tahansa ilman Wi-Fiä tai mobiiliverkon tietoja. Vain pilvipalvelussa olevat videot (jotka et ole ladannut) näkyvät harmaina, kunnes saat yhteyden uudelleen. Matkoille varten ota **Offline-tila** käyttöön asianmukaisille kansioille tai lataa tietyt videot etukäteen.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka otan tumman tilan käyttöön Evervideoissa?" closed="true" %}}
 **Avaa Asetukset → Personointi → Värikaava, valitse sitten Tumma, Vaalea tai Oletus (joka seuraa järjestelmän ulkoasua).**<br><br>
 
-Voit myös valita vaihtoehtoisia sovelluskuvakkeita kohdassa **Asetukset → Personointi → Sovelluskuvake** (Premium), ja valita sumutetun posterin sovelluksen taustaksi **Taustatyyli**-kohdassa.
+Voit myös valita vaihtoehtoisia sovelluskuvakkeita kohdassa **Asetukset → Personointi → Sovelluskuvake** (Premium).
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka vaihdan Evervideo-käyttöliittymän kielen?" closed="true" %}}
@@ -454,9 +454,9 @@ Varmuuskopio sisältää mediakirjastomerkintäsi, soittolistat, suosikit, katse
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka vapautat Evervideo-ohjelman käyttämää tallennustilaa?" closed="true" %}}
-**Avaa Asetukset → Tiedostonhallinta → Poista väliaikaiset tiedostot ja Asetukset → Mediakirjasto → Albumin kansikuvat → Poista kaikki välimuistien tyhjentämiseksi. Käytä Tiedostot-välilehteä ladattujen videoiden poistamiseen, joita et enää tarvitse.**<br><br>
+**Avaa Asetukset → Tiedostonhallinta → Väliaikaiset tiedostot → Poista kaikki ja Asetukset → Kirjasto → Albumikannet → Poista kaikki välimuistien tyhjentämiseksi. Käytä Tiedostot-välilehteä ladattujen videoiden poistamiseen, joita et enää tarvitse.**<br><br>
 
-Voit myös poistaa yksittäisiä offline-kansioita kohdassa **Asetukset → Tiedostonhallinta → Synkronoidut offline-kansiot → '...' → Poista offline-tila käytöstä**, mikä poistaa paikalliset kopiot. Pelkästään striimattavat videot eivät käytä laitteen tallennustilaa lainkaan. **Soittimen välimuisti** -kansion tyhjentäminen kohdasta **Tiedostot → Tiedostot tässä sovelluksessa** voi myös vapauttaa useita gigatavua intensiivisen korkean bittinopeuden 4K-sisällön toiston jälkeen.
+Voit myös poistaa yksittäisiä offline-kansioita kohdassa **Asetukset → Tiedostonhallinta → Synkronoidut offline-kansiot → '...' → Poista offline-tila käytöstä**, mikä poistaa paikalliset kopiot. Pelkästään striimattavat videot eivät käytä laitteen tallennustilaa lainkaan. **Soittimen välimuisti** -kansion tyhjentäminen kohdasta **Tiedostot → Tämän sovelluksen tiedostot** voi myös vapauttaa useita gigatavua intensiivisen korkean bittinopeuden 4K-sisällön toiston jälkeen.
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi pilvivideoni puskuroituu tai nykii?" closed="true" %}}
@@ -464,9 +464,8 @@ Voit myös poistaa yksittäisiä offline-kansioita kohdassa **Asetukset → Tied
 
 Muutama käytännön vinkki:<br>
 
-- **Kasvata puskuria** kohdassa **Asetukset → Soitin → Tiedoston lataus → Esilatausaika** korkean bittinopeuden 4K- tai HEVC-sisällölle.<br>
+- **Kasvata puskuria** kohdassa **Asetukset → Multimediasoitin → Yleinen → Tiedoston lataaminen → Esilatausaika** korkean bittinopeuden 4K- tai HEVC-sisällölle.<br>
 - **Vaihda Wi-Fiin** jos olet mobiiliverkossa, tai siirry lähemmäs reititintäsi.<br>
-- **Ota laitteistodekoodaus käyttöön** H.264:lle ja HEVC:lle kohdassa **Asetukset → Soitin → Video**, jotta suoritin ei ole pullonkaula.<br>
 - **Lataa tiedosto offline-toistoa varten** jos lähde on hitaampi kuin katselunopeutesi — suuret 4K-tiedostot voivat helposti ylittää mobiiliverkon kaistanleveyden.<br>
 - **Uudelleenvaltuuta pilvitilisi** Tiedostot-välilehdellä, jos yhteys on vanhentunut.
 {{% /ls-details %}}

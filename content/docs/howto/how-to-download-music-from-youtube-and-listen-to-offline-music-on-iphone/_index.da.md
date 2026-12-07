@@ -114,7 +114,7 @@ Evermusic har også en playlisthåndtering, så du kan gruppere dine sange efter
 
 ### Trin 6: Importer ved hjælp af "Lokale filer" i Evermusic
 
-Et andet tilfælde er meget enklere. Åbn bare fanen "Lokale filer", naviger til sektionen "Filer på denne iPhone" og vælg "Åbn filer..." for at åbne filimportdialogen. Du kan vælge den downloadede fil i den dialog og importere den til appen. Hvis du har flere filer downloadet til din iPhone, skal du bare vælge "Åbn mappe..." og vælge mappen "Downloads". I så fald importeres alle filer fra mappen "Downloads" til appen.
+Et andet tilfælde er meget enklere. Åbn bare fanen "Lokale filer", naviger til sektionen "Filer på denne iPhone" og vælg "Åbn filerne..." for at åbne filimportdialogen. Du kan vælge den downloadede fil i den dialog og importere den til appen. Hvis du har flere filer downloadet til din iPhone, skal du bare vælge "Åbn en mappe..." og vælge mappen "Downloads". I så fald importeres alle filer fra mappen "Downloads" til appen.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

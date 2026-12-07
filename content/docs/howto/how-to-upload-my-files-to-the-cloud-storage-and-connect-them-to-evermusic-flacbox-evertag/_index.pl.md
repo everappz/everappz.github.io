@@ -40,7 +40,7 @@ Po zakończeniu przesyłania otwórz Evermusic, Flacbox lub Evertag na iPhone, i
 
 ### Krok 4.1: Otwórz Połączenia
 
-Otwórz kartę **Połączenia** i stuknij **Połącz usługę chmurową**.
+Otwórz kartę **Połączenia** i stuknij **Połącz pamięć w chmurze**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -105,7 +105,7 @@ Aplikacja nie udostępnia żadnych informacji z Twojego konta chmurowego. Możes
 Znajdź chmurę w karcie Połączenia aplikacji i stuknij przycisk **...** obok niej. Zobaczysz następujące opcje:<br>
 - **Zmień nazwę** -- zmień nazwę wyświetlaną usługi chmurowej<br>
 - **Ustawienia** -- zmodyfikuj konfigurację lub ponownie autoryzuj, jeśli token wygasł<br>
-- **Rozłączyć** -- całkowicie usuń połączenie. Spowoduje to usunięcie wszystkich utworów z tej usługi chmurowej z biblioteki muzycznej aplikacji, ale pliki pozostaną na serwerze
+- **Rozłącz** -- całkowicie usuń połączenie. Spowoduje to usunięcie wszystkich utworów z tej usługi chmurowej z biblioteki muzycznej aplikacji, ale pliki pozostaną na serwerze
 {{% /ls-details %}}
 
 {{% ls-details title="Jak cofnąć dostęp aplikacji do mojego konta chmurowego?" closed="true" %}}

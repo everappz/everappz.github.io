@@ -2,7 +2,7 @@
 title: "Přehrávač médií"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Naučte se používat přehrávač médií Evervideo na iPhone, iPad a Mac. Picture-in-Picture, hardwarové dekódování H.264/HEVC, ekvalizéry zvuku a videa, primární a sekundární titulky, výběr zvukových a video stop, škálování a rotace videa, rychlost přehrávání, časovač spánku, AirPlay 2, Google Chromecast, RTSP streamy a kompaktní přehrávač vždy na obrazovce."
+description: "Naučte se používat přehrávač médií Evervideo na iPhone, iPad a Mac. Obraz v obraze, hardwarové dekódování H.264/HEVC, ekvalizéry zvuku a videa, vložené a externí titulky, výběr zvukových a video stop, škálování a rotace videa, rychlost přehrávání, časovač spánku, AirPlay 2, Google Chromecast, RTSP streamy a kompaktní přehrávač vždy na obrazovce."
 keywords: [
   "průvodce přehrávačem Evervideo", "nastavení přehrávače videí", "ekvalizér Evervideo",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -54,16 +54,16 @@ V dolní části obrazovky přehrávače uvidíte tlačítka Přehrát, Pauza, D
 
 Klepnutím na tlačítko opakování procházíte režimy opakování:
 
-- **Opakovat vše** — opakuje každé video ve frontě.
-- **Opakovat jedno** — opakuje pouze aktuální video.
-- **Zastavit při konci** — pozastaví, když aktuální video skončí.
-- **Bez opakování** — přehraje frontu jednou bez opakování.
+- **Opakovat: Všechny** — opakuje každé video ve frontě.
+- **Opakovat: Jedna** — opakuje pouze aktuální video.
+- **Opakovat: Zastavit** — přehrávání se zastaví po dokončení fronty.
+- **Opakovat: Deaktivováno** — žádná videa ve frontě se neopakují.
 
 Pomocí tlačítka **Náhodně** zamíchejte pořadí videí ve frontě.
 
-## Picture-in-Picture (PiP)
+## Obraz v obraze (PiP)
 
-Na iPhone a iPad Evervideo plně podporuje Picture-in-Picture (PiP). Klepněte na ikonu PiP na obrazovce přehrávače nebo jednoduše odešlete Evervideo do pozadí — video se nadále přehrává v plovoucím okně nad každou jinou aplikací. Plovoucí okno přetáhněte do libovolného rohu; přiblíženým gestem změňte velikost; jedním klepnutím zobrazte základní ovládání přehrávání/pauzy/přeskočení; klepnutím na malé tlačítko Rozbalit se vraťte do celého Evervideo.
+Na iPhone a iPad Evervideo plně podporuje režim Obraz v obraze (PiP). Klepněte na ikonu PiP na obrazovce přehrávače nebo jednoduše odešlete Evervideo do pozadí — video se nadále přehrává v plovoucím okně nad každou jinou aplikací. Plovoucí okno přetáhněte do libovolného rohu; přiblíženým gestem změňte velikost; jedním klepnutím zobrazte základní ovládání přehrávání/pauzy/přeskočení; klepnutím na malé tlačítko Rozbalit se vraťte do celého Evervideo.
 
 PiP funguje s každým formátem videa, který Evervideo přehrává, včetně souborů streamovaných z cloudu a RTSP streamů. PiP také pokračuje v běhu, zatímco je telefon zamčen (v závislosti na nastavení automatického uzamčení).
 
@@ -85,30 +85,30 @@ Pro uživatele Google Cast se na přehrávači zobrazí ikona Cast. Klepnutím v
 
 ## Živé RTSP streamy
 
-Evervideo může přehrávat RTSP zdroje přímo — IP kamery, kamerové zvonky, IPTV streamy, vysílací kanály a jakoukoli jinou URL `rtsp://`. Přidejte stream jako RTSP připojení v Soubory → Online odkazy → Přidat odkaz a klepnutím spusťte sledování. RTSP streamy fungují v Picture-in-Picture, kompaktním přehrávači a přenášejí se přes AirPlay 2 a Chromecast stejně jako běžné video.
+Evervideo může přehrávat RTSP zdroje přímo — IP kamery, kamerové zvonky, IPTV streamy, vysílací kanály a jakoukoli jinou URL `rtsp://`. Přidejte stream jako RTSP připojení v Soubory → Online odkazy → Přidat odkaz a klepnutím spusťte sledování. RTSP streamy fungují v režimu Obraz v obraze, kompaktním přehrávači a přenášejí se přes AirPlay 2 a Chromecast stejně jako běžné video.
 
 ## Výběr zvukové stopy
 
-U videí s více zvukovými stopami (komentář, alternativní jazykové dabingy, stopy režiséra) klepněte na tlačítko Další akce v přehrávači a zvolte Zvuková stopa — poté vyberte požadovanou stopu. Nezbytné pro cizojazyčné filmy, soubory BDMV/MKV s více dabingy a výukový obsah s komentářovými stopami.
+U videí s více zvukovými stopami (komentář, alternativní jazykové dabingy, stopy režiséra) klepněte v přehrávači na tlačítko Nastavení zvuku a videa, otevřete kartu Zvuk a zvolte Zvuková stopa — poté vyberte požadovanou stopu. Nezbytné pro cizojazyčné filmy, soubory BDMV/MKV s více dabingy a výukový obsah s komentářovými stopami.
 
 ## Výběr video stopy
 
-Některé video soubory obsahují více video streamů (Blu-ray s více úhly, alternativní střihy). Zvolte Video stopu z nabídky Další akce pro přepínání mezi nimi během přehrávání.
+Některé video soubory obsahují více video streamů (Blu-ray s více úhly, alternativní střihy). Zvolte Video stopa v Nastavení zvuku a videa → Video pro přepínání mezi nimi během přehrávání.
 
 ## Titulky — interní a externí
 
 Evervideo poskytuje přesnou kontrolu nad titulky:
 
 - **Titulková stopa** — vyberte z stop vložených do souboru.
-- **Externí soubory titulků** — načtěte soubory `.srt`, `.vtt`, `.ass` nebo `.ssa` ze zařízení, iCloud Drive nebo jakékoli připojené cloudové služby.
+- **Soubor titulků** — načtěte soubory `.srt`, `.vtt`, `.ass` nebo `.ssa` ze zařízení, iCloud Drive nebo jakékoli připojené cloudové služby.
 - **Vykreslování Libass** — pokročilé stylování ASS/SSA (písma, barvy, pozice, karaoke efekty) je správně vykresleno díky přiložené knihovně libass.
-- **Výběr písma** — vyberte vlastní písmo pro primární titulkovou stopu a samostatné písmo pro sekundární titulky. K dispozici jsou přiložená písma plus libovolné písmo nainstalované v zařízení.
+- **Velikost písma titulků** — zvolte velikost písma pro zobrazení titulků.
 
-Vše lze nakonfigurovat v Nastavení → Titulky před přehráváním nebo použít Další akce → Titulky z přehrávače pro přepínání za chodu.
+Vše lze nakonfigurovat v Nastavení → Multimediální přehrávač → Titulky před přehráváním nebo použít Nastavení zvuku a videa → Titulky z přehrávače pro přepínání za chodu.
 
 ## Zvukový ekvalizér
 
-Evervideo obsahuje plný zvukový ekvalizér pro ladění zvukových stop videa pro sluchátka, reproduktory nebo hi-fi sestavu. Klepněte na ikonu ekvalizéru v zobrazení hlasitosti (nebo na akci Zvukový ekvalizér v nabídce Další akce přehrávače), zapněte ekvalizér přepínačem v pravém horním rohu a buď vyberte předvolbu nebo přetáhněte posuvníky pásma pro vytvoření vlastní předvolby. Vlastní předvolby lze exportovat a importovat pro sdílení napříč zařízeními nebo zálohování.
+Evervideo obsahuje plný zvukový ekvalizér pro ladění zvukových stop videa pro sluchátka, reproduktory nebo hi-fi sestavu. Klepněte na ikonu ekvalizéru v zobrazení hlasitosti (nebo na Nastavení zvuku a videa → Zvuk → Zvukový ekvalizér), zapněte ekvalizér přepínačem v pravém horním rohu a buď vyberte předvolbu nebo přetáhněte posuvníky pásma pro vytvoření vlastní předvolby. Vlastní předvolby lze exportovat a importovat pro sdílení napříč zařízeními nebo zálohování.
 
 ## Video ekvalizér
 
@@ -122,22 +122,22 @@ Pro ladění obrazu Evervideo poskytuje vyhrazený video ekvalizér — upravte 
 
 Vyberte, jak video zaplní obrazovku:
 
-- **Přizpůsobit** — zachovejte původní poměr stran; černé pruhy tam, kde je potřeba.
-- **Vyplnit** — zaplňte celou obrazovku, v případě potřeby video ořízněte.
-- **Roztáhnout** — roztáhněte video pro zaplnění obrazovky, v případě potřeby s deformací.
+- **Přizpůsobit obrazovce** — zachovejte původní poměr stran; černé pruhy tam, kde je potřeba.
+- **Vyplnit obrazovku** — zaplňte celou obrazovku, v případě potřeby video ořízněte.
+- **Natáhnout na vyplnění** — roztáhněte video pro zaplnění obrazovky, v případě potřeby s deformací.
 - **Původní** — zachovejte nativní rozlišení v poměru 1:1.
 
 ## Rotace videa
 
-U videí zaznamenaných s nesprávnou orientací zvolte **Další akce → Rotace** a vyberte **0°**, **90°**, **180°** nebo **270°** pro otočení obrazu bez opuštění přehrávače.
+U videí zaznamenaných s nesprávnou orientací zvolte **Nastavení zvuku a videa → Video → Režim rotace videa** a vyberte **0°**, **90°**, **180°** nebo **270°** pro otočení obrazu bez opuštění přehrávače.
 
 ## Hardwarové dekódování (H.264 a HEVC)
 
-V Nastavení → Přehrávač → Video lze nezávisle aktivovat/deaktivovat Hardwarové dekódování H.264 a Hardwarové dekódování H.265 (HEVC). Hardwarové dekódování je rychlejší, spotřebovává méně baterie a běží chladněji — ale ve vzácných případech (poškozené soubory, exotické profily) může být nutné hardwarové dekódování zakázat a vrátit se k softwarovému dekódování FFmpeg. Evervideo to umožňuje soubor po souboru z nabídky Další akce přehrávače.
+Evervideo na podporovaných zařízeních dekóduje H.264 a HEVC hardwarově a pro vše ostatní používá softwarové dekódování FFmpeg. Hardwarové dekódování je rychlejší, spotřebovává méně baterie a běží chladněji. Pro jeho přepnutí neexistuje žádné nastavení — Evervideo vybírá dekodér automaticky podle souboru a zařízení.
 
 ## Výřez VR 360°
 
-Evervideo zahrnuje výřez VR/360° pro sférické video soubory. Při přehrávání 360° videa lze táhnout pro rozhlédnutí, přiblíženým gestem přiblížit a Evervideo bude deformovat vykreslování v reálném čase.
+Chcete-li sledovat sférická 360° videa, otevřete v přehrávači **Nastavení zvuku a videa → Video → Režim zobrazení videa** a zvolte **Režim VR** — otáčením zařízení měníte úhel pohledu. Zvolte **Režim VR Box** pro rozdělení obrazovky pro VR headset nebo **Standardní režim** pro návrat k běžnému plochému zobrazení. Stejná možnost je k dispozici v **Nastavení → Multimediální přehrávač → Video**.
 
 ## Rychlost přehrávání
 
@@ -157,7 +157,7 @@ Pro zobrazení fronty přehrávače klepněte na tlačítko fronty v přehráva�
 
 ## Časovač spánku
 
-Otevřete Nastavení → Přehrávač → Časovač spánku, zapněte ho a vyberte, jak dlouho chcete, aby přehrávání pokračovalo před automatickým zastavením. Tlačítko Časovač spánku lze také přidat přímo na hlavní obrazovku přehrávače přes Nastavení → Přehrávač → Personalizace → Akce hlavní obrazovky.
+Otevřete Nastavení → Multimediální přehrávač → Časovač spánku, zapněte ho a vyberte, jak dlouho chcete, aby přehrávání pokračovalo před automatickým zastavením. Tlačítko Časovač spánku lze také přidat přímo na hlavní obrazovku přehrávače přes Nastavení → Multimediální přehrávač → Personalizace → Akce na hlavní obrazovce.
 
 ## Záložky přehrávače
 
@@ -168,19 +168,14 @@ Uložte své místo v dlouhých videích — přednášky, audioknihy na videu, 
 Klepnutím na tlačítko **Další akce "..."** v přehrávači přistupte k dalším funkcím.
 
 - **Pokračovat v přehrávání** — pokračujte ve frontě od poslední pozice.
-- **Hledat** — najděte konkrétní video ve frontě.
+- **Vyhledat** — najděte konkrétní video ve frontě.
 - **Záložky** — zobrazit záložky a přejít na ně.
 - **Rychlost** — nastavte rychlost přehrávání.
 - **Nedávné** — nedávno přehrána videa.
 - **Oblíbené** — oblíbená videa.
 - **Zvukový ekvalizér** — aktivujte zvukový ekvalizér.
-- **Video ekvalizér** — aktivujte video ekvalizér.
-- **Zvuková stopa** — vyberte zvukový stream.
-- **Video stopa** — vyberte video stream.
-- **Titulky** — primární/sekundární stopa, externí soubor, písmo.
-- **Rotace** — otočte obraz 0°/90°/180°/270°.
-- **Režim škálování** — Přizpůsobit/Vyplnit/Roztáhnout/Původní.
-- **Picture-in-Picture** — vstupte do režimu PiP.
+- **Nastavení zvuku a videa** — ve výchozím nastavení tlačítko na hlavní obrazovce přehrávače (pokud ho z hlavní obrazovky odeberete, přesune se do Další akce). Jeho karty **Video**, **Zvuk**, **Titulky**, **Zařízení** a **Obecné** obsahují video ekvalizér, výběr zvukové / video / titulkové stopy, soubor titulků a velikost písma, režim rotace videa a režim škálování videa.
+- **Aktivovat režim Obraz v obraze** — vstupte do režimu PiP.
 - **AirPlay** / **Chromecast** — odeslat do zařízení.
 - **Časovač spánku** — nastavte časovač pro zastavení přehrávání.
 - **Uložit frontu jako playlist** — uložte aktuální frontu jako nový playlist.
@@ -196,12 +191,12 @@ Klepnutím na tlačítko **Další akce "..."** v přehrávači přistupte k dal
 
 Kompletní strom nastavení přehrávače je zdokumentován v [průvodci Nastavení](/docs/guide/evervideo/evervideo-guide-settings/). Nejpoužívanější sekce:
 
-- **Obecné** — režim opakování, režim náhodného přehrávání, uložení stavu přehrávače, uložení pozice přehrávání, intervaly přeskočení.
-- **Video** — hardwarové dekódování H.264/HEVC, video ekvalizér, režim škálování, rotace, režim zobrazení, preferované FPS, preferovaný formát pixelů, výřez VR.
+- **Obecné** — Opakovat, Náhodně, Načítání souboru, Uložit pozici přehrávání, Uložit frontu přehrávání.
+- **Video** — video stopa, video ekvalizér, režim škálování videa, režim rotace videa, režim zobrazení videa, preferované snímky za sekundu.
 - **Zvuk** — zvukový ekvalizér, vzorkovací frekvence, kanály, trvání IO bufferu, smíšený režim.
-- **Titulky** — primární/sekundární stopa, výběr externího souboru, písmo, sekundární písmo.
+- **Titulky** — titulková stopa, soubor titulků, velikost písma titulků.
 - **Zařízení** (iOS) — AirPlay/Chromecast.
-- **Personalizace** — styl rozvržení přehrávače (Minimální/Spodní/Starožitný/Klasický), akce hlavní obrazovky, ovládání zamčené obrazovky.
+- **Personalizace** — styl obrazovky multimediálního přehrávače (zarovnání nahoře / se středovým zarovnáním / zarovnání na spodní část / minimalistický), akce na hlavní obrazovce, ovládání přehrávání na uzamčené obrazovce, přeskočit čas vpřed / zpět.
 - **Mezipaměť přehrávání** — diskový mezipaměti pro plynulejší streamování.
 - **Časovač spánku** — automatické zastavení.
 

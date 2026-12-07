@@ -134,7 +134,7 @@ M3U 재생목록 생성기 웹사이트를 방문하여 시작하세요:
 
 ### 2. 재생목록 가져오기
 
-**Add Playlist**를 탭한 다음 **Import Playlist**를 선택합니다.
+**더하기(+)** 버튼을 탭한 다음 **재생 목록 가져오기**를 선택합니다.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="다운로드한 M3U를 추가하려면 Import Playlist를 탭" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Evermusic은 폴더 수준 접근을 허용해야만 파일에 접근할 수 있
 
 폴더가 연결되면 `.m3u` 파일을 찾아 선택합니다.
 
-**Done**을 탭하여 선택을 확인합니다.
+**완료**를 탭하여 선택을 확인합니다.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="폴더에서 M3U 재생목록 파일 선택" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

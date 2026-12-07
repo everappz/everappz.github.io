@@ -39,7 +39,7 @@ Les nostres aplicacions disposen d'un potent equalitzador de 10 bandes, que ofer
 1. Obriu la pantalla del **Reproductor d'àudio** a Evermusic o Flacbox.  
 2. Toqueu la **icona de l'equalitzador** a la part inferior de la pantalla.  
 3. Activeu l'interruptor a la part superior per activar l'equalitzador.  
-   (Alternativament, aneu a **Configuració > Reproductor d'àudio > Equalitzador d'àudio**)
+   (Alternativament, aneu a **Configuració > Reproductor d'àudio > Equalitzador d’àudio**)
 
 4. Trieu entre la varietat d'opcions de preajustos al menú emergent.
 
@@ -72,7 +72,7 @@ A la cantonada superior esquerra de la pantalla de l'equalitzador, toqueu el bot
 
 Evermusic i Flacbox inclouen 22 preajustos integrats. Les 10 bandes corresponen a les freqüències: 32 Hz, 64 Hz, 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 4 kHz, 8 kHz i 16 kHz. Tots els valors són en dB.
 
-| Preset | 32 | 64 | 125 | 250 | 500 | 1k | 2k | 4k | 8k | 16k |
+| Preajust | 32 | 64 | 125 | 250 | 500 | 1k | 2k | 4k | 8k | 16k |
 |--------|----|----|-----|-----|-----|----|----|----|----|----|
 | Acoustic | +5.0 | +4.9 | +4.0 | +1.1 | +2.2 | +1.8 | +3.5 | +4.1 | +3.6 | +2.2 |
 | Bass Booster | +5.5 | +4.3 | +3.5 | +2.5 | +1.3 | 0 | 0 | 0 | 0 | 0 |

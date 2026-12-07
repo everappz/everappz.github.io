@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Sammanfattning:** Öppna **Inställningar > Ljuduppspelare > Sömlös uppspelning** och slå på reglaget till **PÅ**. Från och med då spelas låtarna utan paus, klick eller knäpp mellan sig. Evermusic förbuffrar och avkodar nästa spår medan det aktuella fortfarande spelas, och lämnar sedan över mellan ljudsampel på en sammanhängande buffert, så att övergången blir helt sömlös. Det är äkta, samplingsexakt sömlös uppspelning, inte en övertoning.
+**Sammanfattning:** Öppna **Inställningar > Ljudspelare > Sömlös uppspelning** och slå på reglaget till **PÅ**. Från och med då spelas låtarna utan paus, klick eller knäpp mellan sig. Evermusic förbuffrar och avkodar nästa spår medan det aktuella fortfarande spelas, och lämnar sedan över mellan ljudsampel på en sammanhängande buffert, så att övergången blir helt sömlös. Det är äkta, samplingsexakt sömlös uppspelning, inte en övertoning.
 
 ## Vad är sömlös uppspelning?
 
@@ -30,7 +30,7 @@ Sömlös uppspelning är **avstängd som standard**, så du slår på den en gå
 
 1. Öppna **Evermusic**.
 2. Gå till fliken **Inställningar**.
-3. Tryck på **Ljuduppspelare**.
+3. Tryck på **Ljudspelare**.
 4. Tryck på **Sömlös uppspelning**.
 5. Slå på reglaget **Sömlös uppspelning** till **PÅ**.
 
@@ -74,7 +74,7 @@ Resultatet är att ett livealbum, ett beat-matchat DJ-set eller en konceptskiva 
 ## Vanliga frågor
 
 {{% ls-details title="Hur slår jag på sömlös uppspelning i Evermusic?" closed="true" %}}
-Öppna Evermusic, gå till Inställningar > Ljuduppspelare > Sömlös uppspelning och slå på reglaget till PÅ. Den är avstängd som standard. När den är aktiverad gäller den för allt du spelar och förblir på tills du stänger av den.
+Öppna Evermusic, gå till Inställningar > Ljudspelare > Sömlös uppspelning och slå på reglaget till PÅ. Den är avstängd som standard. När den är aktiverad gäller den för allt du spelar och förblir på tills du stänger av den.
 {{% /ls-details %}}
 
 {{% ls-details title="Är Evermusics sömlösa uppspelning äkta gapless eller bara övertoning?" closed="true" %}}
@@ -82,7 +82,7 @@ Det är äkta, samplingsexakt sömlös uppspelning. Evermusic avkodar och förbu
 {{% /ls-details %}}
 
 {{% ls-details title="Varför hör jag fortfarande ett glapp mellan vissa spår?" closed="true" %}}
-Se till att sömlös uppspelning är påslagen i Inställningar > Ljuduppspelare > Sömlös uppspelning. Om ett glapp kvarstår kan det vara inbakat i själva inspelningen (vissa filer innehåller några sekunder verklig tystnad i början eller slutet av ett spår). Sömlös uppspelning tar bort glappet som spelaren normalt skulle lägga till mellan spår; den kan inte ta bort tystnad som är en del av ljudfilen.
+Se till att sömlös uppspelning är påslagen i Inställningar > Ljudspelare > Sömlös uppspelning. Om ett glapp kvarstår kan det vara inbakat i själva inspelningen (vissa filer innehåller några sekunder verklig tystnad i början eller slutet av ett spår). Sömlös uppspelning tar bort glappet som spelaren normalt skulle lägga till mellan spår; den kan inte ta bort tystnad som är en del av ljudfilen.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerar sömlös uppspelning med FLAC och andra förlustfria filer?" closed="true" %}}

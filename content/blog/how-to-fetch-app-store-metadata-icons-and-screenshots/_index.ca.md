@@ -25,11 +25,11 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Obtén dades de l'App Store en segons
+## Obteniu dades de l'App Store en segons
 
-**Versió curta:** [AppLookup.pro](https://applookup.pro) és una eina gratuïta que extreu dades públiques de qualsevol app per a iOS, iPadOS, macOS o tvOS. Obtens el títol, la descripció, què hi ha de nou, la versió, el preu, les valoracions, la icona de l'app, les captures de pantalla, els dispositius compatibles i la resposta sense processar de l'API d'iTunes. Cada camp té un botó per copiar amb un sol toc. Obre el lloc, enganxa un enllaç de l'App Store o escriu el nom de l'app i ja tens les dades.
+**Versió curta:** [AppLookup.pro](https://applookup.pro) és una eina gratuïta que extreu dades públiques de qualsevol app per a iOS, iPadOS, macOS o tvOS. Obteniu el títol, la descripció, què hi ha de nou, la versió, el preu, les valoracions, la icona de l'app, les captures de pantalla, els dispositius compatibles i la resposta sense processar de l'API d'iTunes. Cada camp té un botó per copiar amb un sol toc. Obriu el lloc, enganxeu un enllaç de l'App Store o escriviu el nom de l'app i ja teniu les dades.
 
-Utilitza-la per a:
+Utilitzeu-la per a:
 
 - **Recerca ASO.** Veure com les apps més importants escriuen els seus títols, subtítols, descripcions i paraules clau.
 - **Seguiment de la competència.** Comprovar actualitzacions de versió, valoracions i preus a diferents mercats.
@@ -39,76 +39,76 @@ Utilitza-la per a:
 
 ## Què és AppLookup.pro?
 
-[AppLookup.pro](https://applookup.pro) és una eina gratuïta de cerca a l'App Store basada en el navegador. S'executa íntegrament al teu dispositiu. Cada resultat prové directament de l'[API oficial d'iTunes Search](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) d'Apple. Sense scraping. Sense registre. Sense seguiment.
+[AppLookup.pro](https://applookup.pro) és una eina gratuïta de cerca a l'App Store basada en el navegador. S'executa íntegrament al vostre dispositiu. Cada resultat prové directament de l'[API oficial d'iTunes Search](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) d'Apple. Sense scraping. Sense registre. Sense seguiment.
 
-### Què obtens
+### Què obteniu
 
-- **Cerca per nom de l'app o URL de l'App Store.** L'autocompletat mostra resultats en directe mentre escrius.
-- **Més de 40 botigues per país.** Canvia entre EUA, Regne Unit, Japó, Alemanya, França, Brasil i molts més.
+- **Cerca per nom de l'app o URL de l'App Store.** L'autocompletat mostra resultats en directe mentre escriviu.
+- **Més de 40 botigues per país.** Canvieu entre EUA, Regne Unit, Japó, Alemanya, França, Brasil i molts més.
 - **Metadades completes.** Títol, subtítol, desenvolupador, Bundle ID, versió, preu, mida del fitxer, valoracions, data de llançament, classificació de contingut, idiomes i dispositius compatibles.
 - **Recursos d'alta resolució.** Icones d'apps i captures de pantalla per a iPhone, iPad, macOS i Apple TV.
-- **Descàrrega massiva en ZIP.** Obtén totes les icones o totes les captures en un sol arxiu.
+- **Descàrrega massiva en ZIP.** Obteniu totes les icones o totes les captures en un sol arxiu.
 - **JSON sense processar de l'API d'iTunes.** La resposta exacta d'Apple, llesta per copiar.
 - **Botons de còpia a cada camp.** Un sol toc posa el valor al porta-retalls.
 
 ## Com utilitzar AppLookup.pro pas a pas
 
-### Pas 1. Introdueix el nom de l'app o enganxa un URL de l'App Store
+### Pas 1. Introduïu el nom de l'app o enganxeu un URL de l'App Store
 
-Obre [applookup.pro](https://applookup.pro) i comença a escriure el nom de l'app. L'autocompletat mostra resultats en directe de l'App Store mentre escrius.
+Obriu [applookup.pro](https://applookup.pro) i comenceu a escriure el nom de l'app. L'autocompletat mostra resultats en directe de l'App Store mentre escriviu.
 
-També pots enganxar un enllaç directe de l'App Store com ara `https://apps.apple.com/us/app/instagram/id389801252` o només l'ID de l'app. L'eina n'extreu l'ID per tu. També admet URL de redirecció de Google.
+També podeu enganxar un enllaç directe de l'App Store com ara `https://apps.apple.com/us/app/instagram/id389801252` o només l'ID de l'app. L'eina n'extreu l'ID per vosaltres. També admet URL de redirecció de Google.
 
-![Introdueix el nom d'una app o un URL de l'App Store a AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
+![Introduïu el nom d'una app o un URL de l'App Store a AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
 
-### Pas 2. Obtén la informació de l'app i descarrega la icona
+### Pas 2. Obteniu la informació de l'app i descarregueu la icona
 
-Fes clic a **Lookup** o prem Enter. L'eina crida l'API oficial d'iTunes Search i mostra la icona de l'app, el nom del desenvolupador, la valoració, la versió i el preu en menys d'un segon.
+Feu clic a **Lookup** o premeu Enter. L'eina crida l'API oficial d'iTunes Search i mostra la icona de l'app, el nom del desenvolupador, la valoració, la versió i el preu en menys d'un segon.
 
-Desplaça't fins a la secció **App Icon**. Cada mida d'icona que retorna Apple apareix com una targeta. Cada targeta té:
+Desplaceu-vos fins a la secció **App Icon**. Cada mida d'icona que retorna Apple apareix com una targeta. Cada targeta té:
 
 - **Direct Link.** Obre la imatge a mida completa en una pestanya nova.
 - **Download.** Desa el fitxer a l'ordinador.
 
-Fes servir **Download All Icons (ZIP)** per obtenir totes les mides d'icona en un sol arxiu. El mateix passa amb les captures de pantalla: cada secció de plataforma té el seu propi botó **Download All (ZIP)**.
+Feu servir **Download All Icons (ZIP)** per obtenir totes les mides d'icona en un sol arxiu. El mateix passa amb les captures de pantalla: cada secció de plataforma té el seu propi botó **Download All (ZIP)**.
 
-![Descarrega icones i captures d'apps des d'AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/2-app-store-lookup-view-app-details-icons.webp)
+![Descarregueu icones i captures d'apps des d'AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/2-app-store-lookup-view-app-details-icons.webp)
 
-### Pas 3. Llegeix els detalls de l'app i copia qualsevol camp
+### Pas 3. Llegiu els detalls de l'app i copieu qualsevol camp
 
-Desplaça't fins a **App Details**. Veuràs el Bundle ID, la versió, el preu, la mida del fitxer, l'SO mínim, la data de llançament, la data de l'última actualització, la classificació de contingut, els gèneres, els IDs de gènere, els idiomes, el venedor, l'ID d'artista i l'ID de track.
+Desplaceu-vos fins a **App Details**. Veureu el Bundle ID, la versió, el preu, la mida del fitxer, l'SO mínim, la data de llançament, la data de l'última actualització, la classificació de contingut, els gèneres, els IDs de gènere, els idiomes, el venedor, l'ID d'artista i l'ID de track.
 
-Toca el botó **Copy** de qualsevol targeta. El valor passa al porta-retalls i el botó mostra una marca verda 'Copied'.
+Toqueu el botó **Copy** de qualsevol targeta. El valor passa al porta-retalls i el botó mostra una marca verda 'Copied'.
 
-El mateix funciona per a **Description**, **What's New** i **Supported Devices**. Aquestes seccions es poden desplaçar, així que pots llegir tot el text sense perdre la posició, i el botó Copy posa tot el camp al porta-retalls.
+El mateix funciona per a **Description**, **What's New** i **Supported Devices**. Aquestes seccions es poden desplaçar, així que podeu llegir tot el text sense perdre la posició, i el botó Copy posa tot el camp al porta-retalls.
 
-![Visualitza tots els detalls de l'App Store i copia qualsevol camp amb un sol toc](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
+![Visualitzeu tots els detalls de l'App Store i copieu qualsevol camp amb un sol toc](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
 
-### Pas 4. Visualitza la resposta sense processar de l'App Store API
+### Pas 4. Visualitzeu la resposta sense processar de l'App Store API
 
-Necessites el JSON exacte que retorna Apple? Desplaça't fins a **Raw API Response**. La càrrega útil completa de l'API d'iTunes Search es mostra en un visor desplaçable amb un botó **Copy** a la part superior. Un sol toc copia tot l'objecte JSON.
+Necessiteu el JSON exacte que retorna Apple? Desplaceu-vos fins a **Raw API Response**. La càrrega útil completa de l'API d'iTunes Search es mostra en un visor desplaçable amb un botó **Copy** a la part superior. Un sol toc copia tot l'objecte JSON.
 
-L'**iTunes Lookup URL** es mostra just a sobre. Enganxa'l a Postman, curl o al teu navegador per repetir la mateixa sol·licitud.
+L'**iTunes Lookup URL** es mostra just a sobre. Enganxeu-lo a Postman, curl o al vostre navegador per repetir la mateixa sol·licitud.
 
-![Visualitza i copia la resposta JSON sense processar de l'API d'iTunes Search](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/4-app-store-lookup-view-app-raw-api-response.webp)
+![Visualitzeu i copieu la resposta JSON sense processar de l'API d'iTunes Search](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/4-app-store-lookup-view-app-raw-api-response.webp)
 
-### Pas 5. Canvia el país per veure la versió localitzada
+### Pas 5. Canvieu el país per veure la versió localitzada
 
 Les metadades de l'App Store canvien segons el país. La mateixa app sovint té un títol, subtítol, descripció, captures i preu diferents a cada mercat.
 
-Tria un país del menú desplegable de la part superior. L'URL del quadre d'entrada s'actualitza automàticament. Fes clic a **Lookup** una altra vegada per tornar a obtenir l'app en aquell mercat.
+Trieu un país del menú desplegable de la part superior. L'URL del quadre d'entrada s'actualitza automàticament. Feu clic a **Lookup** una altra vegada per tornar a obtenir l'app en aquell mercat.
 
 Aquesta és la manera més ràpida de comprovar com un competidor presenta la seva app al Japó, Alemanya, Brasil o qualsevol dels més de 40 països compatibles.
 
-![Canvia les botigues per país per veure metadades localitzades de l'App Store](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/5-app-store-lookup-change-app-country.webp)
+![Canvieu les botigues per país per veure metadades localitzades de l'App Store](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/5-app-store-lookup-change-app-country.webp)
 
-### Pas 6. Copia les metadades localitzades
+### Pas 6. Copieu les metadades localitzades
 
-Un cop carregat el resultat del país, cada camp funciona igual. Toca **Copy** a la descripció, què hi ha de nou, el nom de l'app, el desenvolupador, el Bundle ID o qualsevol targeta de detall per capturar el text localitzat.
+Un cop carregat el resultat del país, cada camp funciona igual. Toqueu **Copy** a la descripció, què hi ha de nou, el nom de l'app, el desenvolupador, el Bundle ID o qualsevol targeta de detall per capturar el text localitzat.
 
 Així és fàcil crear fulls de càlcul de comparació en paral·lel o alimentar les còpies localitzades a la revisió de traducció.
 
-![Copia la descripció i les metadades localitzades de l'App Store amb un sol toc](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/6-app-store-lookup-copy-localized-app-description.webp)
+![Copieu la descripció i les metadades localitzades de l'App Store amb un sol toc](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/6-app-store-lookup-copy-localized-app-description.webp)
 
 ## Qui utilitza AppLookup.pro
 
@@ -121,13 +121,13 @@ Així és fàcil crear fulls de càlcul de comparació en paral·lel o alimentar
 
 ## Privadesa i avís legal
 
-AppLookup.pro s'executa al teu navegador. No hi ha inici de sessió. No hi ha seguiment. No hi ha registre al servidor de les apps que cerques. Les sol·licituds es fan directament des del teu navegador a l'[API d'iTunes Search](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) d'Apple.
+AppLookup.pro s'executa al vostre navegador. No hi ha inici de sessió. No hi ha seguiment. No hi ha registre al servidor de les apps que cerqueu. Les sol·licituds es fan directament des del vostre navegador a l'[API d'iTunes Search](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) d'Apple.
 
-Aquesta eina és **només per a finalitats educatives i de recerca**. Totes les dades s'obtenen de l'API pública oficial d'Apple i continuen sent propietat d'Apple Inc. i dels editors de les apps indicades. L'ús de l'eina està subjecte als [Termes i Condicions dels Serveis Multimèdia d'Apple](https://www.apple.com/legal/internet-services/terms/site.html). Respecta els límits de velocitat d'Apple i no redistribueixis recursos amb drets d'autor.
+Aquesta eina és **només per a finalitats educatives i de recerca**. Totes les dades s'obtenen de l'API pública oficial d'Apple i continuen sent propietat d'Apple Inc. i dels editors de les apps indicades. L'ús de l'eina està subjecte als [Termes i Condicions dels Serveis Multimèdia d'Apple](https://www.apple.com/legal/internet-services/terms/site.html). Respecteu els límits de velocitat d'Apple i no redistribuïu recursos amb drets d'autor.
 
-## Prova-ho ara
+## Proveu-ho ara
 
-No necessites una clau d'API, un compte de desenvolupador ni un pla de pagament per inspeccionar dades de l'App Store. Obre [applookup.pro](https://applookup.pro), enganxa qualsevol URL de l'App Store i tindràs les metadades, les icones i el JSON sense processar en segons.
+No necessiteu una clau d'API, un compte de desenvolupador ni un pla de pagament per inspeccionar dades de l'App Store. Obriu [applookup.pro](https://applookup.pro), enganxeu qualsevol URL de l'App Store i tindreu les metadades, les icones i el JSON sense processar en segons.
 
 ## Codi obert
 
@@ -142,7 +142,7 @@ AppLookup.pro és de codi obert. Els informes d'errors, les addicions de països
 ## Preguntes freqüents
 
 {{% ls-details title="AppLookup.pro és realment gratuït?" closed="true" %}}
-Sí. AppLookup.pro és 100 per cent gratuït i de codi obert. S'executa al teu navegador. No hi ha registre, ni nivell de pagament, ni cap límit d'ús més enllà dels propis límits de l'API d'iTunes Search d'Apple.
+Sí. AppLookup.pro és 100 per cent gratuït i de codi obert. S'executa al vostre navegador. No hi ha registre, ni nivell de pagament, ni cap límit d'ús més enllà dels propis límits de l'API d'iTunes Search d'Apple.
 {{% /ls-details %}}
 
 {{% ls-details title="D'on provenen les dades?" closed="true" %}}
@@ -158,7 +158,7 @@ Sí. Cada secció de captures de pantalla (iPhone, iPad, macOS i Apple TV) té u
 {{% /ls-details %}}
 
 {{% ls-details title="Com puc veure com es veu una app en un altre país?" closed="true" %}}
-Tria un país al menú desplegable de la part superior de la pàgina. S'admeten més de 40 botigues. Fes clic a **Lookup** una altra vegada i l'eina torna a obtenir l'app per a aquell país, mostrant el títol, descripció, captures, què hi ha de nou i preu localitzats.
+Trieu un país al menú desplegable de la part superior de la pàgina. S'admeten més de 40 botigues. Feu clic a **Lookup** una altra vegada i l'eina torna a obtenir l'app per a aquell país, mostrant el títol, descripció, captures, què hi ha de nou i preu localitzats.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc copiar camps individuals com el Bundle ID o la data de llançament?" closed="true" %}}
@@ -174,13 +174,13 @@ Sí. Si l'app té captures de pantalla de macOS o Apple TV a la resposta de l'AP
 {{% /ls-details %}}
 
 {{% ls-details title="Puc utilitzar el JSON sense processar al meu propi codi?" closed="true" %}}
-Sí. La secció Raw API Response mostra el JSON exacte que retorna Apple. Copia'l a Postman, a un test unitari o a un pipeline de backend. Respecta els termes de l'API d'Apple i uns límits de velocitat raonables.
+Sí. La secció Raw API Response mostra el JSON exacte que retorna Apple. Copieu-lo a Postman, a un test unitari o a un pipeline de backend. Respecteu els termes de l'API d'Apple i uns límits de velocitat raonables.
 {{% /ls-details %}}
 
 {{% ls-details title="És segur enganxar URLs de l'App Store a l'eina?" closed="true" %}}
-Sí. L'URL es processa al teu navegador. L'única crida de xarxa sortint és la consulta a l'API d'iTunes Search d'Apple.
+Sí. L'URL es processa al vostre navegador. L'única crida de xarxa sortint és la consulta a l'API d'iTunes Search d'Apple.
 {{% /ls-details %}}
 
 {{% ls-details title="Quina és la diferència entre AppLookup.pro i AppKeywords.pro?" closed="true" %}}
-[AppLookup.pro](https://applookup.pro) serveix per llegir metadades de l'App Store de qualsevol app publicada: recerca de competència, descàrrega de recursos, comprovacions de localització. [AppKeywords.pro](https://appkeywords.pro) serveix per escriure metadades de l'App Store per a la teva pròpia app: optimització de títol, subtítol i paraules clau amb suport per a Fastlane. Les dues eines funcionen molt bé conjuntament.
+[AppLookup.pro](https://applookup.pro) serveix per llegir metadades de l'App Store de qualsevol app publicada: recerca de competència, descàrrega de recursos, comprovacions de localització. [AppKeywords.pro](https://appkeywords.pro) serveix per escriure metadades de l'App Store per a la vostra pròpia app: optimització de títol, subtítol i paraules clau amb suport per a Fastlane. Les dues eines funcionen molt bé conjuntament.
 {{% /ls-details %}}

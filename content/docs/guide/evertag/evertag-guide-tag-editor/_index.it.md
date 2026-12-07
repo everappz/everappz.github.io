@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**L'Editor tag** è la schermata principale dell'app Evertag dove puoi visualizzare e modificare i metadati dei file audio. Apri questa schermata toccando un file dalla sezione **File locali** o da qualsiasi account di **archiviazione cloud** connesso.
+**L'Editor tag** è la schermata principale dell'app Evertag dove puoi visualizzare e modificare i metadati dei file audio. Su iPhone è la scheda **Editor**. Apri questa schermata toccando un file dalla scheda **File** o da qualsiasi account di **archiviazione cloud** connesso.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Schermata Editor tag Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag fornisce due modalità di modifica:
 
 - **Modalità batch**  
   - Modifica più file contemporaneamente e applica metadati condivisi.  
-  - Per attivare, scorri in basso e tocca **Modifica file contemporaneamente**.
+  - Per attivare, scorri in basso e tocca **Modificare file simultaneamente**.
 
 ## Modalità file singolo
 
@@ -35,7 +35,7 @@ Per impostazione predefinita, l'app apre l'editor tag in modalità file singolo 
 
 **Titolo brano, Sottotitolo, Artista album, Album, Artista, Compositore, Esecutore, Genere, Commento, Battiti per minuto, Podcast, Compilation, Numero disco, Numero brano, Totale brano, Valutazione, Anno**
 
-Per accedere a tutti i tag disponibili, scorri fino in fondo alla schermata e tocca l'opzione **Mostra tag estesi**. Questo commuta l'editor in modalità estesa, permettendoti di modificare oltre **120 campi di metadati**, inclusi **Tag MusicBrainz**, **Testi**, **Classificazioni consultive**, valori replay-gain, ordini di ordinamento, metadati podcast e altro. Usa **Impostazioni → Editor tag audio → Pulsanti sulla schermata principale** per attivare in modo permanente Mostra tag estesi in modo che sia sempre attivo.
+Per accedere a tutti i tag disponibili, scorri fino in fondo alla schermata e tocca l'opzione **Mostrare tag estesi**. Questo commuta l'editor in modalità estesa, permettendoti di modificare oltre **120 campi di metadati**, inclusi **Tag MusicBrainz**, **Testi**, **Classificazioni consultive**, valori replay-gain, ordini di ordinamento, metadati podcast e altro. Usa **Impostazioni → Editor tag audio → Pulsanti sulla schermata principale** per attivare in modo permanente Mostra tag estesi in modo che sia sempre attivo.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pannello azioni in basso" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -50,7 +50,7 @@ Puoi accedere alla modifica batch in due modi:
    - Tocca **Selezionare**, scegli più file, poi tocca **Modificare i tag audio**.
 
 2. **Dall'Editor tag**  
-   - Apri qualsiasi file, scorri in basso e tocca **Modifica file contemporaneamente** per caricare tutti i file dalla stessa cartella.
+   - Apri qualsiasi file, scorri in basso e tocca **Modificare file simultaneamente** per caricare tutti i file dalla stessa cartella.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Modalità modifica batch" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -145,7 +145,7 @@ Ulteriori opzioni di modifica sono disponibili tramite la barra degli strumenti 
 Questa azione attiva il motore di ricerca tag intelligente, che trova e compila i metadati completi per il tuo file audio in base alle informazioni esistenti.  
 L'app usa il database MusicBrainz — uno dei database tag più completi — con oltre **50 milioni** di brani.
 
-### Cerca copertina album
+### Cercare copertina album
 
 Usa i metadati per cercare sul web la copertina dell'album corretta.  
 
@@ -165,13 +165,13 @@ Puoi regolare come le immagini di copertina vengono ridimensionate nelle imposta
 
 ### Salva copertina album
 
-Questa azione salva la copertina dell'album corrente nella cartella **Documents**, in modo da poterla riutilizzare in seguito.
+Questa azione salva la copertina dell'album corrente come file immagine in una cartella da te selezionata, in modo da poterla riutilizzare in seguito.
 
 ### Normalizza codifica
 
 Questa azione normalizzerà la codifica del testo di tutti i tag nei metadati del file audio. È particolarmente utile se stai passando da un PC Windows, dove i file potrebbero usare codifiche diverse che appaiono come caratteri illeggibili o confusi su un Mac.
 
-### Ricerca manuale tag
+### Ricerca manuale dei tag audio
 
 Cerca i metadati dell'album manualmente usando il database MusicBrainz.  
 
@@ -201,7 +201,7 @@ Cancella tutti i campi di metadati per un file. Utile quando si riparte da zero.
 
 ## Impostazioni editor tag
 
-Vai a **Impostazioni → Editor tag audio** per personalizzare il comportamento.
+Vai a **Impostazioni → Editor dei tag audio** per personalizzare il comportamento.
 
 ### Ridimensionamento copertina album
 
@@ -210,16 +210,16 @@ Seleziona come le copertine degli album devono essere ridimensionate quando salv
 ### Opzioni di salvataggio tag
 
 - **ID3v2.4** — Quando abilitato, l'app salva i tag nel formato ID3v2.4 quando possibile. Disabilita per tornare al ID3v2.3 più ampiamente supportato se i tuoi tag audio non vengono visualizzati correttamente su lettori o dispositivi più vecchi.
-- **Tag duplicati** — Quando abilitato, i campi di metadati comuni vengono duplicati in entrambe le sezioni tag del file. Questo migliora la compatibilità con i vecchi lettori audio, ma nella maggior parte dei casi non è necessario.
+- **Duplicare i tag** — Quando abilitato, i campi di metadati comuni vengono duplicati in entrambe le sezioni tag del file. Questo migliora la compatibilità con i vecchi lettori audio, ma nella maggior parte dei casi non è necessario.
 
-### Opzioni di aggiornamento dei metadati dei file cloud
+### Aggiornare i file online
 
 Puoi controllare come l'app aggiorna i metadati per i file audio memorizzati nei servizi cloud:
 
-- **Mostra messaggio di conferma**  
+- **Mostrare messaggio di conferma**  
   Chiedi prima di applicare le modifiche ai metadati ai file cloud.
 
-- **Aggiorna automaticamente i metadati del file**  
+- **Aggiornare automaticamente i metadati del file**  
   Salva le modifiche ai metadati nel file cloud automaticamente dopo la modifica.
 
 - **Non aggiornare i metadati del file**  
@@ -229,12 +229,12 @@ Puoi controllare come l'app aggiorna i metadati per i file audio memorizzati nei
 
 Scegli cosa accade alle copie scaricate localmente dei file cloud dopo la modifica:
 
-- **Elimina sempre il file scaricato**  
+- **Eliminare sempre il file scaricato**  
   Rimuovi la copia locale dopo aver salvato le modifiche.
 
 - **Non eliminare il file scaricato**  
   Mantieni il file scaricato sul dispositivo dopo la modifica.
 
-### Pulsanti schermata principale
+### Pulsanti sulla schermata principale
 
-Personalizza quali azioni appaiono nella schermata principale dell'editor tag (Ricerca automatica tag audio, Ricerca manuale tag audio, Cerca copertina album, Salva copertina album, Normalizza codifica, Elimina tag audio). Puoi anche attivare **Mostra tag estesi** e **Modifica file contemporaneamente** in modo che l'editor si apra sempre nella tua modalità preferita.
+Personalizza quali azioni appaiono nella schermata principale dell'editor tag (Ricerca automatica tag audio, Ricerca manuale tag audio, Cerca copertina album, Salva copertina album, Normalizza codifica, Elimina tag audio). Puoi anche attivare **Mostrare tag estesi** e **Modificare file simultaneamente** in modo che l'editor si apra sempre nella tua modalità preferita.

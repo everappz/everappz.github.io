@@ -8,7 +8,7 @@ keywords: ["player FLAC iPhone", "player muzică lossless", "player audio hi-res
 tags: ["player FLAC", "audio Hi-Res", "redare offline", "muzică cloud", "audio DSD", "aplicații Mac", "aplicații iPhone", "audio USB iOS", "manager fișiere muzicale", "egalizator audio", "editor metadate", "player MP3", "player SMB", "muzică Chromecast", "player muzică CarPlay", "suport multi-format", "streaming muzică", "manager bibliotecă audio"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Redare Hi-Res FLAC/DSD/APE/ALAC, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Egalizator audio cu presetări, Crossfade și redare fără pauze, Import/export playlist M3U, Vizualizator versuri, Marcaje audio, Apple CarPlay, AirPlay și Chromecast, Suport SMB/WebDAV/DLNA, Redare de pe unitate flash USB, Scrobbling Last.fm, Editor de taguri integrat"
+features: "Redare Hi-Res FLAC/DSD/APE/ALAC, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Egalizator audio cu presetări, Redare fără pauze, Import/export playlist M3U, Vizualizator versuri, Marcaje audio, Apple CarPlay, AirPlay și Chromecast, Suport SMB/WebDAV/DLNA, Redare de pe unitate flash USB, Scrobbling Last.fm, Editor de taguri integrat"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Funcții Complete
   {{< ls-feature-card title="Audio Lossless și Hi-Res" subtitle="Redați formate lossless și hi-res precum FLAC, ALAC, WAV, AIFF, APE, WV și DSF (DSD), plus MP3, AAC, OGG și OPUS, la rate de eșantionare de până la 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Muzică Tracker și MOD" subtitle="Redați nativ muzică clasică tracker și module, inclusiv formatele MOD, XM, IT și S3M din scena chiptune și demoscene, pe care majoritatea playerelor nu le pot deschide." icon="table" >}}
 
-  {{< ls-feature-card title="Motoare Audio" subtitle="Alegeți dintre trei motoare de redare: motorul standard de sistem, un motor FFmpeg versatil și motorul profesional BASS™ care deblochează efecte, DSP și vizualizări." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Motoare Audio" subtitle="Alegeți dintre trei motoare de redare: motorul standard de sistem, un motor FFmpeg versatil și motorul profesional BASS™ care deblochează efecte audio și DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Efecte Audio" subtitle="Modelați-vă sunetul în timp real cu reverb, delay, echo, chorus, flanger, phaser, auto-wah, distorsiune, un compresor și crossfeed natural pentru căști." icon="lightning-bolt" >}}
   {{< ls-feature-card title="Lanț DSP" subtitle="Construiți-vă propriul lanț de semnal în timp real din filtre profesionale și benzi de egalizare, saturație și un bit crusher, plus procesoare creative precum tremolo și lățime stereo." icon="chip" >}}
 
@@ -317,19 +317,19 @@ Puteți ajusta viteza de scanare pentru încărcare mai rapidă, deși poate cre
 Cititorul de metadate **nu modifică** fișierele audio originale din cloud sau stocarea locală. Dacă doriți să editați tagurile, folosiți editorul de taguri integrat din meniul de opțiuni al fișierului.<br><br>
 
 Dacă sincronizarea în fundal este activată, cititorul de metadate va continua să funcționeze chiar și când aplicația este în fundal, dar țineți cont că iOS o poate suspenda dacă consumă prea multă energie.<br>
-Pentru biblioteci mari, se recomandă sincronizarea metadatelor pe versiunea desktop și utilizarea funcției **backup și restaurare date** pentru a le transfera pe dispozitivul mobil.<br><br>
+Pentru biblioteci mari, se recomandă sincronizarea metadatelor pe versiunea desktop și utilizarea funcției **backup și restaurare** pentru a le transfera pe dispozitivul mobil.<br><br>
 
 Folosiți acțiunea **'Reîncărcare metadate'** pentru a forța o reîmprospătare completă a metadatelor în întreaga bibliotecă.<br><br>
 
-**Sincronizare Muzică Online**<br>
+**Scanare a stocării în cloud**<br>
 Sincronizarea online vă permite să adăugați muzică din stocarea cloud în bibliotecă automat.<br>
-Mergeți la **Setări Bibliotecă Muzicală → Foldere de sincronizare**, selectați folderele de scanat, iar aplicația va găsi și adăuga fișiere audio suportate.<br><br>
+Mergeți la **Setări → Bibliotecă → Scanare a stocării în cloud → Foldere cloud**, selectați folderele de scanat, iar aplicația va găsi și adăuga fișiere audio suportate.<br><br>
 
-Sincronizarea online funcționează **doar când aplicația este activă**, deci este mai bine să lăsați aplicația deschisă, conectată la alimentare, și să activați **"Ecran mereu activ"** în setări pentru sincronizare mai rapidă.<br>
+Sincronizarea online funcționează **doar când aplicația este activă**, deci este mai bine să lăsați aplicația deschisă, conectată la alimentare, și să activați **"Prevenire blocare ecran"** în setări pentru sincronizare mai rapidă.<br>
 Puteți face acest lucru și pe desktop și apoi transfera biblioteca pe mobil folosind backup și restaurare.<br>
 Frecvența de sincronizare poate fi configurată (de ex. "imediat" pornește sincronizarea de fiecare dată când aplicația este deschisă).
 
-**Sincronizare Muzică Offline**<br>  
+**Scanare a stocării locale**<br>  
 Aceasta scanează toate folderele din directorul **Documente** al aplicației și adaugă fișierele locale suportate în biblioteca muzicală.<br>
 Fișierele din afara sandbox-ului aplicației (din cauza securității iOS/macOS) trebuie adăugate manual.<br>
 Rulați sincronizarea offline periodic pentru a menține biblioteca la zi cu fișierele locale.<br><br>
@@ -358,14 +358,14 @@ Lansați Flacbox atingând pictograma de pe ecranul principal al dispozitivului.
 
 **Conectați Serviciul Cloud**<br>
 • Deschideți fila **Conexiuni**.<br>
-• Selectați **Conectare serviciu cloud** din meniu.<br>
+• Selectați **Conectare la un serviciu de stocare în cloud** din meniu.<br>
 • Alegeți serviciul cloud dorit din listă.<br>
 • Introduceți datele de autentificare și atingeți **Gata**.<br><br>
 
 **Importați Fișiere de pe Dispozitiv**<br>
 Puteți importa fișiere de pe dispozitiv, o unitate flash USB externă, un computer personal sau un NAS.<br>
 • Deschideți fila **Fișiere locale**.<br>
-• Atingeți **Deschide fișiere...** sau **Deschide foldere...** din meniul **Fișiere pe acest dispozitiv**.<br>
+• Atingeți **Deschideți fișierele...** sau **Deschideți folderele...** din meniul **Fișiere de pe acest dispozitiv**.<br>
 • Alegeți fișiere sau foldere de pe dispozitiv.<br>
 • Atingeți **Deschide** pentru a importa fișierele în aplicație.<br><br>
 
@@ -379,13 +379,13 @@ Aveți două opțiuni pentru a adăuga muzică în Flacbox: adăugare manuală s
 • Pentru a face piesele disponibile offline, folosiți managerul de descărcări integrat sau activați modul offline.<br><br>
 
 **Sincronizare Automată**<br>
-• Mergeți la **Setări Bibliotecă Muzicală**.<br>
-• Selectați **Foldere de sincronizare** pentru a activa sincronizarea automată.<br>
+• Mergeți la setările **Bibliotecă**.<br>
+• Selectați **Scanare a stocării în cloud** pentru a activa sincronizarea automată.<br>
 • Aplicația scanează folderele selectate, identifică fișierele audio și le integrează în bibliotecă.<br><br>
 
 **Explorați Biblioteca Muzicală**<br>
 • Organizată după tipuri de sursă și taguri muzicale.<br>
-• Secțiuni: Muzică online, Muzică offline, Fișiere locale etc.<br>
+• Secțiuni: Fișiere online, Muzică offline, Fișiere locale etc.<br>
 • Categorii: Piese, Albume, Artiști, Genuri, Compozitori.<br>
 • Folosiți **Căutare** pentru a găsi piese rapid.<br><br>
 
@@ -394,7 +394,7 @@ Aveți două opțiuni pentru a adăuga muzică în Flacbox: adăugare manuală s
 • Ajustați sincronizarea metadatelor, personalizarea, preferințele pentru coperta albumului, playlisturi, recente și favorite.<br><br>
 
 **Bucurați-vă de Muzică**<br>
-Odată ce muzica este organizată, folosiți bara de instrumente superioară pentru acțiuni rapide precum **Căutare**, **Redare tot**, **Aleatoriu** și **Continuare redare**.<br><br>
+Odată ce muzica este organizată, folosiți bara de instrumente superioară pentru acțiuni rapide precum **Căutare**, **Redare toate**, **Amestecați tot** și **Continuați redarea**.<br><br>
 
 **Aflați Mai Multe**<br>
 Explorați tutorialele din aplicație sau vizitați aceste ghiduri:<br><br>
@@ -428,7 +428,7 @@ De asemenea, puteți deconecta conturile cloud conectate din aplicație, iar tok
 {{% ls-details title="Cum creez un playlist în Flacbox?" closed="true" %}}
 - Deschideți secțiunea Playlisturi.<br>
 - Atingeți butonul "+" sau butonul "..." din colțul din dreapta sus și selectați "Playlist Nou."<br>
-- Introduceți un nume pentru playlist și atingeți "Salvare." Va apărea dialogul "Adaugă Piese".<br>
+- Introduceți un nume pentru playlist și atingeți "Salvare." Va apărea dialogul "Adăugați melodii".<br>
 - Selectați piesele pe care doriți să le adăugați în playlist.<br><br>
 
 [Citiți mai multe](/docs/guide/flacbox/flacbox-guide-playlists)
@@ -453,14 +453,14 @@ Tutorial complet disponibil aici:<br>
 {{% ls-details title="Cum activez modul offline în Flacbox?" closed="true" %}}
 - Conectați un Serviciu Cloud:<br>
  • Mergeți la fila "Conexiuni".<br>
- • Selectați "Conectare serviciu cloud" și urmați instrucțiunile pentru a conecta serviciul dorit.<br><br>
+ • Selectați "Conectare la un serviciu de stocare în cloud" și urmați instrucțiunile pentru a conecta serviciul dorit.<br><br>
 
 - Navigați la Folderul de Muzică:<br>
  • Deschideți serviciul cloud conectat și găsiți folderul de muzică.<br><br>
 
 - Activați Modul Offline:<br>
  • Atingeți butonul "Mai multe acțiuni" de lângă numele folderului.<br>
- • Alegeți "Activare mod offline."<br><br>
+ • Alegeți "Activare modul offline."<br><br>
 
 - Descărcați Conținutul:<br>
  • Folderul selectat și tot conținutul său vor fi descărcate în "Fișiere locale" > "Foldere offline."<br><br>
@@ -469,26 +469,26 @@ Tutorial complet disponibil aici:<br>
  • Aplicația va scana continuu pentru modificări. Fișierele noi adăugate în folderul online vor fi descărcate automat.<br><br>
 
 - Configurați Frecvența de Scanare:<br>
- • Mergeți la "Setări" > "Manager fișiere" > "Foldere offline" > "Interval de timp" pentru a seta frecvența de scanare.<br><br>
+ • Mergeți la "Setări" > "Gestionare fișiere" > "Interval de sincronizare pentru folderele offline" pentru a seta frecvența de scanare.<br><br>
 
 - Sincronizare Manuală:<br>
- • Pentru sincronizare manuală, mergeți la "Setări" > "Manager fișiere" > "Foldere offline" > "Foldere offline sincronizate."<br>
+ • Pentru sincronizare manuală, mergeți la "Setări" > "Gestionare fișiere" > "Foldere offline" > "Foldere offline sincronizate."<br>
  • Atingeți "Mai multe acțiuni" și selectați "Pornire sincronizare."<br><br>
 
 [Citiți mai multe](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Cum redau muzica descărcată local pe iPhone?" closed="true" %}}
-După ce ați instalat aplicația, deschideți ecranul "Fișiere Locale" și derulați în jos până la secțiunea "Fișiere pe acest iPhone". De acolo, alegeți "Deschide fișiere..." dacă trebuie să selectați mai multe fișiere audio sau "Deschide folder..." dacă doriți să alegeți un folder de muzică. Aplicația va scana conținutul folderului și toate fișierele audio găsite vor fi selectate. Navigați la folderul de muzică, atingeți "Deschide" pentru a confirma selecția, iar fișierele vor fi adăugate în coada playerului. Aceste fișiere vor fi redate direct din locația selectată fără a fi copiate în pachetul aplicației.<br><br>
+După ce ați instalat aplicația, deschideți ecranul "Fișiere Locale" și derulați în jos până la secțiunea "Fișiere pe acest iPhone". De acolo, alegeți "Deschideți fișierele..." dacă trebuie să selectați mai multe fișiere audio sau "Deschideți un folder..." dacă doriți să alegeți un folder de muzică. Aplicația va scana conținutul folderului și toate fișierele audio găsite vor fi selectate. Navigați la folderul de muzică, atingeți "Deschide" pentru a confirma selecția, iar fișierele vor fi adăugate în coada playerului. Aceste fișiere vor fi redate direct din locația selectată fără a fi copiate în pachetul aplicației.<br><br>
 
 **Adăugarea unui Folder la Favorite pentru Acces Rapid**<br>
-Simplificați procesul adăugând un folder de pe dispozitiv la favorite. Astfel, nu va trebui să repetați pașii de fiecare dată când doriți să redați muzică. Deschideți ecranul "Fișiere Locale", derulați la secțiunea "Acces Rapid" și atingeți "Favorite" pentru a accesa ecranul "Fișiere Favorite". Atingeți butonul mai multe acțiuni (trei puncte) din colțul din dreapta sus și selectați "Adaugă Folder." Navigați la folderul dorit și atingeți "Deschide" pentru a confirma. Folderul va fi adăugat la "Fișiere Favorite", oferind acces rapid la muzică.<br><br>
+Simplificați procesul adăugând un folder de pe dispozitiv la favorite. Astfel, nu va trebui să repetați pașii de fiecare dată când doriți să redați muzică. Deschideți ecranul "Fișiere Locale", derulați la secțiunea "Acces Rapid" și atingeți "Favorite" pentru a accesa ecranul "Fișiere Favorite". Atingeți butonul mai multe acțiuni (trei puncte) din colțul din dreapta sus și selectați "Adăugați folder." Navigați la folderul dorit și atingeți "Deschide" pentru a confirma. Folderul va fi adăugat la "Fișiere Favorite", oferind acces rapid la muzică.<br><br>
 
 **Importarea Fișierelor Locale în Biblioteca Muzicală**<br>
-Dacă preferați să organizați fișierele locale în biblioteca muzicală, deschideți ecranul "Bibliotecă Muzicală", atingeți butonul cu trei puncte din colțul din dreapta sus și selectați "+ Adaugă Muzică." Alegeți opțiunea de meniu "Fișiere Locale", derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschide Fișiere...". Selectați fișierele pe care doriți să le adăugați și atingeți "Deschide" pentru a confirma. Aplicația va scana fișierele selectate și le va adăuga în biblioteca muzicală, organizându-le după metadate precum artist, album și gen.<br><br>
+Dacă preferați să organizați fișierele locale în biblioteca muzicală, deschideți ecranul "Bibliotecă", atingeți butonul cu trei puncte din colțul din dreapta sus și selectați "+ Adaugă Muzică." Alegeți opțiunea de meniu "Fișiere Locale", derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschideți fișierele...". Selectați fișierele pe care doriți să le adăugați și atingeți "Deschide" pentru a confirma. Aplicația va scana fișierele selectate și le va adăuga în biblioteca muzicală, organizându-le după metadate precum artist, album și gen.<br><br>
 
 **Adăugarea Fișierelor Locale la un Playlist**<br>
-Pentru a adăuga fișiere locale la un playlist, deschideți ecranul "Playlisturi" și atingeți butonul mai multe din colțul din dreapta sus. Selectați "+ Playlist Nou", introduceți un nume pentru noul playlist, iar pe ecranul următor selectați opțiunea "Fișiere Locale". Derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschide Fișiere...". Selectați fișierele audio pe care doriți să le adăugați și atingeți "Deschide" pentru a confirma. Fișierele vor fi adăugate la playlist, unde puteți schimba ordinea pieselor și efectua alte acțiuni folosind butonul mai multe.<br><br>
+Pentru a adăuga fișiere locale la un playlist, deschideți ecranul "Liste de redare" și atingeți butonul mai multe din colțul din dreapta sus. Selectați "+ Playlist Nou", introduceți un nume pentru noul playlist, iar pe ecranul următor selectați opțiunea "Fișiere Locale". Derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschideți fișierele...". Selectați fișierele audio pe care doriți să le adăugați și atingeți "Deschide" pentru a confirma. Fișierele vor fi adăugate la playlist, unde puteți schimba ordinea pieselor și efectua alte acțiuni folosind butonul mai multe.<br><br>
 
 Cu acești pași simpli, puteți debloca întregul potențial al iPhone-ului și Mac-ului ca platforme ultime pentru a vă bucura de colecția de muzică locală.<br><br>
 
@@ -496,7 +496,7 @@ Cu acești pași simpli, puteți debloca întregul potențial al iPhone-ului și
 {{% /ls-details %}}
 
 {{% ls-details title="Cum pot relua un playlist de unde am rămas?" closed="true" %}}
-Mai întâi, asigurați-vă că "Salvare Stare Player Audio" este activat în Setări > Player Audio > General. Când treceți la alt playlist și reveniți, veți vedea patru acțiuni pe bara de instrumente superioară sub coperta albumului: "Căutare", "Continuare Redare", "Redare Tot" și "Aleatoriu Tot." Atingeți "Continuare Redare" pentru a relua playlistul de la ultima stare și poziție media salvate.
+Mai întâi, asigurați-vă că "Salvare coadă de redare" și "Salvați poziția de redare" sunt activate în Setări > Player Audio > General. Când treceți la alt playlist și reveniți, veți vedea patru acțiuni pe bara de instrumente superioară sub coperta albumului: "Căutare", "Continuați redarea", "Redare toate" și "Amestecați tot." Atingeți "Continuați redarea" pentru a relua playlistul de la ultima stare și poziție media salvate.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum vizualizez versurile pieselor în Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Puteți vizualiza versurile încorporate pentru piese în aplicație **urmând a
 1. Începeți redarea unui fișier audio atingându-l.<br>
 2. Deschideți playerul audio pe ecran complet.<br>
 3. Atingeți butonul "Mai Multe Acțiuni" din colțul din dreapta sus pentru a vedea meniul mai multe acțiuni.<br>
-4. Selectați opțiunea de meniu "Vizualizare Comentarii".<br>
+4. Selectați opțiunea de meniu "Versuri".<br>
 5. Pe ecranul comentariilor piesei, aveți trei moduri pe care le puteți schimba glisând la dreapta: Comentarii, Versuri Încorporate și Fișier LRC.<br><br>
 
 **Moduri**:<br>
@@ -518,14 +518,14 @@ Puteți vizualiza versurile încorporate pentru piese în aplicație **urmând a
 {{% ls-details title="Cum transfer muzică în Flacbox de pe computer?" closed="true" %}}
 Puteți conecta computerul sau NAS-ul personal folosind protocoale SMB, WebDAV sau DLNA. Alternativ, folosiți Partajarea Fișierelor iTunes pentru a transfera muzică.<br><br>
 
-Pentru a conecta un computer folosind protocolul SMB, atingeți "Conectare serviciu cloud" → SMB. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/numele-folderului-partajat, introduceți datele de autentificare și atingeți "Gata". Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea "Servicii cloud".<br><br>
+Pentru a conecta un computer folosind protocolul SMB, atingeți "Conectare la un serviciu de stocare în cloud" → SMB. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/numele-folderului-partajat, introduceți datele de autentificare și atingeți "Gata". Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea "Stocare în cloud".<br><br>
 
 Tutorial complet disponibil aici:<br>
 [Transferați fișierele de pe computer pe iPhone folosind protocolul SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Pentru protocolul WebDAV, toți pașii sunt aceiași cu excepția câmpului URL. URL-ul trebuie să fie în formatul http://numele-serverului sau https://numele-serverului dacă serverul suportă SSL.<br><br>
 
-Wi-Fi Drive este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind un browser desktop. Pentru a folosi această funcție, dispozitivul și computerul trebuie conectate la aceeași rețea Wi-Fi. Deschideți "Conexiuni" → "Computer" → "Conectare prin Wi-Fi" și activați serverul. Apoi deschideți un browser desktop și introduceți URL-ul din aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și vor apărea pe dispozitiv.<br>
+Wi-Fi Drive este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind un browser desktop. Pentru a folosi această funcție, dispozitivul și computerul trebuie conectate la aceeași rețea Wi-Fi. Deschideți "Conexiuni" → "Calculator" → "Conectare prin Wi-Fi" și activați serverul. Apoi deschideți un browser desktop și introduceți URL-ul din aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și vor apărea pe dispozitiv.<br>
 Tutorial mai detaliat disponibil aici:<br>
 [Cum să transferați fișiere wireless de pe computer pe iPhone folosind WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -576,11 +576,11 @@ Da, Flacbox poate fi folosit ca un player puternic de cărți audio.<br><br>
 • Pentru **fișiere cloud**, conectați servicii precum iCloud Drive, Google Drive, Dropbox și altele din aplicația Flacbox pentru a accesa cărțile audio de la distanță.<br><br>
 
 **Funcții de Redare**<br>
-• Navigați la cărțile audio prin **Bibliotecă Muzicală** sau **Fișiere Locale**.<br>
+• Navigați la cărțile audio prin **Bibliotecă** sau **Fișiere Locale**.<br>
 • Flacbox suportă **redare, pauză, salt** și **viteză de redare ajustabilă**.<br>
-• Puteți activa butoanele **Timp de Salt** în setări pentru navigare rapidă.<br>
+• Puteți activa butoanele **Salt înainte în timp** și **Salt înapoi în timp** în setări pentru navigare rapidă.<br>
 • Creați **Marcaje audio** pentru a vă salva locul.<br>
-• Folosiți **Continuare Redare** pentru a relua de unde ați rămas.<br><br>
+• Folosiți **Continuați redarea** pentru a relua de unde ați rămas.<br><br>
 
 **Organizare și Acces Offline**<br>
 • Organizați cărțile audio în playlisturi după **gen**, **autor** sau **serie**.<br>
@@ -599,13 +599,13 @@ Flacbox oferă o soluție completă pentru iubitorii de cărți audio pe iPhone,
 Da, Flacbox suportă conexiuni NAS folosind protocoale **SMB**, **WebDAV** și **DLNA**.<br><br>
 
 **Pentru a conecta un NAS folosind protocolul SMB:**<br>
-• Atingeți **"Conectare serviciu cloud" → SMB**.<br>
+• Atingeți **"Conectare la un serviciu de stocare în cloud" → SMB**.<br>
 • Introduceți adresa IP a serverului NAS și numele folderului partajat în acest format: `smb://ip-ul-dvs/folder-partajat`<br>
 • Alegeți versiunea protocolului: **Auto**, **SMB1** sau **SMB2**.<br>
 • Introduceți datele de autentificare (dacă este necesar).<br>
 • Atingeți **"Gata"**.<br><br>
 
-Dacă conexiunea este reușită, veți vedea NAS-ul în secțiunea **Servicii cloud**.<br>
+Dacă conexiunea este reușită, veți vedea NAS-ul în secțiunea **Stocare în cloud**.<br>
 [Citiți tutorialul complet](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Pentru a conecta prin protocolul WebDAV:**<br>
@@ -632,14 +632,14 @@ Dacă conexiunea este reușită, veți vedea NAS-ul în secțiunea **Servicii cl
 
 **Conectați Serviciul Cloud**<br>
 • Deschideți fila **Conexiuni**.<br>
-• Selectați **Conectare serviciu cloud** din meniu.<br>
+• Selectați **Conectare la un serviciu de stocare în cloud** din meniu.<br>
 • Alegeți serviciul cloud dorit din listă.<br>
 • Introduceți datele de autentificare și atingeți **Gata**.<br><br>
 
 **Importați Fișiere de pe Dispozitiv**<br>
 Puteți importa fișiere de pe dispozitiv, o unitate flash USB, un computer sau un NAS.<br>
 • Deschideți fila **Fișiere locale**.<br>
-• Atingeți **Deschide fișiere...** sau **Deschide foldere...** din meniul **Fișiere pe acest dispozitiv**.<br>
+• Atingeți **Deschideți fișierele...** sau **Deschideți folderele...** din meniul **Fișiere de pe acest dispozitiv**.<br>
 • Alegeți fișiere sau foldere de pe dispozitiv.<br>
 • Atingeți **Deschide** pentru a importa fișierele în aplicație.<br><br>
 
@@ -653,8 +653,8 @@ Puteți adăuga muzică manual sau automat folosind foldere de sincronizare.<br>
 • Pentru a face piesele disponibile offline, folosiți managerul de descărcări sau activați **Mod offline**.<br><br>
 
 **Sincronizare Automată**<br>
-• Deschideți **Setări Bibliotecă Muzicală**.<br>
-• Selectați **Foldere de sincronizare** pentru a activa sincronizarea automată.<br>
+• Deschideți setările **Bibliotecă**.<br>
+• Selectați **Scanare a stocării în cloud** pentru a activa sincronizarea automată.<br>
 • Aplicația scanează folderele selectate și adaugă fișierele audio suportate în bibliotecă.<br><br>
 
 **Explorați Biblioteca Muzicală**<br>
@@ -681,7 +681,7 @@ Explorați aceste tutoriale pentru mai multă ajutor:<br><br>
 
 **Transfer wireless folosind un browser desktop**<br>
 1. Lansați aplicația: Deschideți Flacbox.<br>
-2. Conectați prin Wi-Fi: Mergeți la "Conexiuni" → "Computer" → "Conectare prin Wi-Fi".<br>
+2. Conectați prin Wi-Fi: Mergeți la "Conexiuni" → "Calculator" → "Conectare prin Wi-Fi".<br>
 3. (Opțional) Adăugați securitate: Introduceți un nume de utilizator și parolă dacă este necesar.<br>
 4. Porniți Wi-Fi Drive: Atingeți "Pornire Wi-Fi Drive" și copiați URL-ul furnizat.<br>
 5. Deschideți un browser (Safari, Chrome, Opera, Firefox etc.) și introduceți URL-ul.<br>

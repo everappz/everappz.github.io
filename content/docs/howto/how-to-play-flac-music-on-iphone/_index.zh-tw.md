@@ -40,9 +40,9 @@ Flacbox可免費下載,並可在iPhone、iPad和Mac上執行。
 
 選擇對你來說最簡單的方式:
 
-- **Wi-Fi Drive** — 打開連接,然後電腦,再選擇透過Wi-Fi連接,並從任意桌面瀏覽器拖入檔案。請參閱[Wi-Fi Drive指南](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)。
+- **Wi-Fi Drive** — 打開連線,然後電腦,再選擇透過Wi-Fi連接,並從任意桌面瀏覽器拖入檔案。請參閱[Wi-Fi Drive指南](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)。
 - **雲端儲存** — 連接iCloud Drive、Google Drive、Dropbox、OneDrive、Box、MEGA、pCloud、Proton Drive以及另外20種服務,然後直接從雲端串流播放。
-- **NAS或電腦** — 透過SMB、WebDAV、DLNA、FTP、SFTP或NFS連接(Synology、QNAP、WD My Cloud、Time Capsule,或任意Samba共用)。完整列表見[連接指南](/docs/guide/flacbox/flacbox-guide-connections)。
+- **NAS或電腦** — 透過SMB、WebDAV、DLNA、FTP、SFTP或NFS連接(Synology、QNAP、WD My Cloud、Time Capsule,或任意Samba共用)。完整列表見[連線指南](/docs/guide/flacbox/flacbox-guide-connections)。
 - **USB隨身碟** — 插入SanDisk iXpand或任意外接讀卡機,並[直接從磁碟機播放](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it),無需匯入。
 - **iTunes或Finder檔案共享** — 透過Lightning或USB-C線纜。
 
@@ -71,15 +71,15 @@ Flacbox專為在意音質的人打造,而不僅僅是隨意播放:
 
 ## 三種音訊引擎,包括BASS引擎
 
-你可以在設定,然後音訊播放器,再到音訊編解碼器中選擇播放引擎:
+你可以在設定,然後音訊播放器,再到一般,然後播放引擎中選擇播放引擎:
 
-- **System Codec + FFmpeg** — 最大程度的相容性和穩定性。
-- **FFmpeg** — 強制使用FFmpeg路徑,可解鎖音調校正和自訂輸出取樣率。
-- **BASS™引擎** — 在[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)中加入的專業播放核心。它可解鎖即時音訊效果、DSP處理器、音樂視覺化工具、Tracker和MOD播放以及高品質重新取樣。它還增加了獨立的音調控制(±60 semitones)和速度控制(0.1× to 4×)。
+- **標準** — 最大程度的相容性和穩定性。
+- **通用** — 強制使用FFmpeg路徑,可解鎖音調校正和自訂輸出取樣率。
+- **音效** — 在[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)中加入的BASS™專業播放核心。它可解鎖即時音訊效果、DSP處理器、音樂視覺化工具、Tracker和MOD播放以及高品質重新取樣。它還增加了獨立的音調控制(±60 semitones)和速度控制(0.1× to 4×)。
 
-## 10段等化器、低音增強與前級放大
+## 10段等化器、低音增強與前置放大器
 
-Flacbox包含一個10段圖形等化器,帶有類似iPod的預設,如Acoustic、Bass Booster、Rock、Pop、Jazz、Classical和Dance。有一個前級放大器可在不削波的情況下提升安靜曲目的音量,你還可以儲存自己的預設。為入耳式監聽耳機、HomePod或車載音響進行調音。有關完整教學,請參閱[等化器指南](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)。
+Flacbox包含一個10段圖形等化器,帶有類似iPod的預設,如Acoustic、Bass Booster、Rock、Pop、Jazz、Classical和Dance。有一個前置放大器可在不削波的情況下提升安靜曲目的音量,你還可以儲存自己的預設。為入耳式監聽耳機、HomePod或車載音響進行調音。有關完整教學,請參閱[等化器指南](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox音訊播放器等化器" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -89,10 +89,10 @@ Flacbox包含一個10段圖形等化器,帶有類似iPod的預設,如Acoustic、
 
 當BASS引擎開啟時,你可以獲得十一種即時效果,可在音樂播放時疊加和調整。任何內容都不會被重新編碼,關閉某個效果會立即恢復原始聲音:
 
-- **殘響** — 從小房間到大教堂。
-- **延遲與多重回聲** — 從緊湊的slapback到悠長的氛圍餘韻。
-- **交叉饋送** — 混合立體聲聲道,使耳機在硬聲像混音上聽起來更像真實的揚聲器。
-- **壓縮器** — 均衡響亮和安靜的部分,非常適合車內或健身房。
+- **Reverb** — 從小房間到大教堂。
+- **Delay 與 multi-tap echo** — 從緊湊的slapback到悠長的氛圍餘韻。
+- **Crossfeed** — 混合立體聲聲道,使耳機在硬聲像混音上聽起來更像真實的揚聲器。
+- **Compressor** — 均衡響亮和安靜的部分,非常適合車內或健身房。
 - **Chorus、Flanger、Phaser、Auto-Wah、Distortion和Stereo Rotation** — 富有創意的調變與音色效果。
 
 Flacbox還具備基於廣播級EBU R128響度標準的自動音量平衡功能。專輯和隨機播放列表會以穩定的音量播放,因此你不必總是去調整音量。它自帶Light、Standard、Strong和Night預設。
@@ -162,7 +162,7 @@ Flacbox可免費下載。Premium會解除免費版對雲端帳戶、播放列表
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox有等化器、效果和視覺化工具嗎?" closed="true" %}}
-有。它有一個帶預設和前級放大器的10段等化器。它還有一個專業的BASS引擎,帶有十一種即時效果(殘響、延遲、多重回聲、交叉饋送、壓縮器、chorus、flanger、phaser、auto-wah、distortion和stereo rotation),外加EBU R128音量平衡、一個14濾波器DSP處理器,以及一個帶500個預設的全螢幕Milkdrop視覺化工具。
+有。它有一個帶預設和前置放大器的10段等化器。它還有一個專業的BASS引擎,帶有十一種即時效果(殘響、延遲、多重回聲、交叉饋送、壓縮器、chorus、flanger、phaser、auto-wah、distortion和stereo rotation),外加EBU R128音量平衡、一個14濾波器DSP處理器,以及一個帶500個預設的全螢幕Milkdrop視覺化工具。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以從我的NAS或雲端串流播放FLAC嗎?" closed="true" %}}

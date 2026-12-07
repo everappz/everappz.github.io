@@ -85,7 +85,7 @@ Teraz, gdy masz zainstalowaną odpowiednią aplikację, wykonaj poniższe kroki,
 **Dla iOS:**
 
 1. Otwórz aplikację i przejdź do zakładki "Połączenia".
-2. Dotknij "Połącz usługę chmurową."
+2. Dotknij "Połącz pamięć w chmurze."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="połącz usługę chmurową" width="400" >}}
 
@@ -101,7 +101,7 @@ Teraz, gdy masz zainstalowaną odpowiednią aplikację, wykonaj poniższe kroki,
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="wybierz pliki w folderze iCloud Drive" width="400"  >}}
 
-6. Po wybraniu folderu pojawi się on w sekcji "Usługi chmurowe".
+6. Po wybraniu folderu pojawi się on w sekcji "Pamięć w chmurze".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="połączony folder iCloud Drive na ekranie połączeń" width="400"  >}}
 
@@ -116,7 +116,7 @@ Teraz, gdy masz zainstalowaną odpowiednią aplikację, wykonaj poniższe kroki,
 **Dla MacOS:**
 
 1. Uruchom aplikację i kliknij "Wszystkie Połączenia" na lewym pasku bocznym.
-2. Wybierz "Połącz usługę chmurową", aby rozpocząć dodawanie usługi chmurowej.
+2. Wybierz "Połącz pamięć w chmurze", aby rozpocząć dodawanie pamięci w chmurze.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="element menu wszystkie połączenia na ekranie Maca" width="600"  >}}
 
@@ -136,7 +136,7 @@ Teraz, gdy masz zainstalowaną odpowiednią aplikację, wykonaj poniższe kroki,
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="wybierz pliki w folderze iCloud Drive" width="600"  >}}
 
-7. Wybrany folder pojawi się teraz na ekranie "Wszystkie Połączenia" w sekcji "Usługi chmurowe".
+7. Wybrany folder pojawi się teraz na ekranie "Wszystkie Połączenia" w sekcji "Pamięć w chmurze".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="ekran wszystkich połączeń z połączonym folderem iCloud Drive" width="600"  >}}
 
@@ -152,11 +152,11 @@ Wykonując te kroki, będziesz mógł cieszyć się muzyką bezpośrednio z iClo
 
 ## Dodawanie piosenek z iCloud Drive do Biblioteki muzycznej
 
-Możesz również dodać piosenki z iCloud Drive do "Biblioteki muzycznej", a wszystkie utwory zostaną pogrupowane według Artysty, Albumu, Gatunku i Kompozytora po zakończeniu odczytu metadanych utworów przez aplikację.
+Możesz również dodać piosenki z iCloud Drive do "Biblioteki", a wszystkie utwory zostaną pogrupowane według Artysty, Albumu, Gatunku i Kompozytora po zakończeniu odczytu metadanych utworów przez aplikację.
 
-1. Aby dodać muzykę do "Biblioteki muzycznej", wybierz element menu "Cała Biblioteka muzyczna" na lewym pasku bocznym.
-2. Dotknij trzech kropek w prawym górnym rogu ekranu "Biblioteka muzyczna".
-3. Wybierz element menu "+ Dodaj muzykę", aby otworzyć selektor plików.
+1. Aby dodać muzykę do "Biblioteki", wybierz element menu "Cała biblioteka" na lewym pasku bocznym.
+2. Dotknij trzech kropek w prawym górnym rogu ekranu "Biblioteka".
+3. Wybierz element menu "+ Dodaj pliki", aby otworzyć selektor plików.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="dodaj muzykę do biblioteki" caption="Dodaj muzykę do biblioteki" width="600" >}}
 
@@ -172,14 +172,14 @@ Możesz również dodać piosenki z iCloud Drive do "Biblioteki muzycznej", a ws
 
 Możesz również dodać pliki iCloud do listy odtwarzania i zmienić kolejność piosenek.
 
-1. Aby to zrobić, dotknij elementu menu "Wszystkie Listy odtwarzania" na lewym pasku bocznym.
-2. Na ekranie "Wszystkie Listy odtwarzania" dotknij przycisku trzech kropek w prawym górnym rogu, wybierz element menu "+ Nowa lista odtwarzania" i wprowadź nazwę nowej listy odtwarzania.
-3. Następnie zobaczysz okno dialogowe "Dodaj piosenki".
+1. Aby to zrobić, dotknij elementu menu "Wszystkie playlisty" na lewym pasku bocznym.
+2. Na ekranie "Wszystkie playlisty" dotknij przycisku trzech kropek w prawym górnym rogu, wybierz element menu "+ Nowa lista odtwarzania" i wprowadź nazwę nowej listy odtwarzania.
+3. Następnie zobaczysz okno dialogowe "Dodaj utwory".
 4. Dotknij elementu menu "Połączenia" i wybierz połączony folder iCloud Drive.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="dodaj piosenki do listy odtwarzania" caption="Dodaj piosenki do listy odtwarzania" width="600" >}}
 
-5. Na następnym ekranie wybierz pliki, które chcesz dodać do listy odtwarzania i dotknij przycisku "Zrobione", aby potwierdzić wybór.
+5. Na następnym ekranie wybierz pliki, które chcesz dodać do listy odtwarzania i dotknij przycisku "Gotowe", aby potwierdzić wybór.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="wybierz piosenki do listy odtwarzania" caption="Wybierz piosenki do listy odtwarzania" width="600" >}}
 
@@ -187,15 +187,15 @@ Możesz również dodać pliki iCloud do listy odtwarzania i zmienić kolejnoś�
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="lista odtwarzania z dodanymi piosenkami z iCloud Drive" caption="Lista odtwarzania z dodanymi piosenkami z iCloud Drive" width="600" >}}
 
-Jeśli włączyłeś opcję "Zapisz stan odtwarzacza audio" w Ustawieniach aplikacji - pozycja odtwarzania będzie zapisywana dla wszystkich Twoich folderów/albumów/list odtwarzania między uruchomieniami aplikacji. Aby przywrócić pozycję odtwarzania, otwórz listę odtwarzania i dotknij przycisku "Kontynuuj odtwarzanie".
+Jeśli włączyłeś opcję "Zapisz kolejkę odtwarzania" w Ustawieniach aplikacji - pozycja odtwarzania będzie zapisywana dla wszystkich Twoich folderów/albumów/list odtwarzania między uruchomieniami aplikacji. Aby przywrócić pozycję odtwarzania, otwórz listę odtwarzania i dotknij przycisku "Kontynuuj odtwarzanie".
 
 "Odtwórz wszystko" - rozpocznij nową kolejkę odtwarzacza audio, a piosenki będą odtwarzane jedna po drugiej od pierwszej piosenki (jeśli tryb losowy jest wyłączony).
 
-"Losuj wszystko" - rozpocznij nową kolejkę odtwarzacza audio i wymieszaj wszystkie piosenki z tej listy odtwarzania przed rozpoczęciem odtwarzania.
+"Odtwarzaj wszystko losowo" - rozpocznij nową kolejkę odtwarzacza audio i wymieszaj wszystkie piosenki z tej listy odtwarzania przed rozpoczęciem odtwarzania.
 
 ## Rozwiązywanie problemów ze streamowaniem
 
-Czasami możesz napotkać problemy podczas streamowania muzyki z folderu iCloud. W takim przypadku zalecamy włączenie pamięci podręcznej odtwarzacza audio. Ta funkcja wstępnie pobierze następną piosenkę, gdy bieżąca jest odtwarzana, zapewniając płynne przejścia bez przerw. Aby włączyć pamięć podręczną odtwarzacza audio, przejdź do Ustawienia -> Odtwarzacz audio -> Pamięć podręczna odtwarzacza audio -> Włącz. Możesz również ustawić rozmiar pamięci podręcznej, aby stare utwory były usuwane, utrzymując pamięć podręczną w limicie na urządzeniu.
+Czasami możesz napotkać problemy podczas streamowania muzyki z folderu iCloud. W takim przypadku zalecamy włączenie pamięci podręcznej odtwarzacza audio. Ta funkcja wstępnie pobierze następną piosenkę, gdy bieżąca jest odtwarzana, zapewniając płynne przejścia bez przerw. Aby włączyć pamięć podręczną odtwarzacza audio, przejdź do Ustawienia -> Odtwarzacz audio -> Pamięć podręczna odtwarzania i włącz Pamięć podręczna odtwarzania. Możesz również ustawić rozmiar pamięci podręcznej, aby stare utwory były usuwane, utrzymując pamięć podręczną w limicie na urządzeniu.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="włączanie pamięci podręcznej odtwarzacza audio w ustawieniach" caption="Włączanie pamięci podręcznej odtwarzacza audio w ustawieniach" width="600" >}}
 

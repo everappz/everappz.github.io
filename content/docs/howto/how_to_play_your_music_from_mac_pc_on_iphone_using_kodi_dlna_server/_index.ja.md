@@ -190,7 +190,7 @@ EvermusicはKodiを通じて共有されたライブラリフォルダを表示�
 
 **Evermusic**と**Flacbox**の両方で、音楽をライブラリに追加し、アーティスト、アルバム、ジャンル、作曲家などの**メタデータタグ**で整理できます。
 
-まず、**音楽ライブラリ**セクションを開きます。**ツールと設定**まで下にスクロールし、**音楽を追加**をタップします。
+まず、**ライブラリ**セクションを開きます。右上隅の**その他のアクション**ボタンをタップし、**ファイルを追加する**を選択します。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic音楽ライブラリ" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

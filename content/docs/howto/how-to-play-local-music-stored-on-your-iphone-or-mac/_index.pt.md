@@ -1,151 +1,151 @@
 ---
-title: "Como reproduzir musica local armazenada no seu iPhone ou Mac"
+title: "Como reproduzir música local armazenada no seu iPhone ou Mac"
 date: 2023-09-05
 readingTime: 3
-tags: ["musica local", "musica offline", "reprodutor de musica", "iPhone", "Mac", "Evermusic", "Flacbox", "app de musica iOS", "reproduzir arquivos locais", "musica do dispositivo", "reproducao de audio", "como fazer"]
-keywords: ["como reproduzir musica local no iPhone", "reproduzir musica do armazenamento do dispositivo", "reprodutor de musica offline iOS", "tutorial do app Evermusic", "reprodutor FLAC Flacbox", "reproducao de arquivos locais iOS", "biblioteca de musica Mac", "app de musica para arquivos locais", "iPhone reproduzir musicas baixadas", "como usar Evermusic com arquivos locais"]
+tags: ["música local", "música offline", "leitor de música", "iPhone", "Mac", "Evermusic", "Flacbox", "app de música iOS", "reproduzir ficheiros locais", "música do dispositivo", "reprodução de áudio", "como fazer"]
+keywords: ["como reproduzir música local no iPhone", "reproduzir música do armazenamento do dispositivo", "leitor de música offline iOS", "tutorial da app Evermusic", "leitor FLAC Flacbox", "reprodução de ficheiros locais iOS", "biblioteca de música Mac", "app de música para ficheiros locais", "iPhone reproduzir músicas transferidas", "como usar o Evermusic com ficheiros locais"]
 ---
 
 {{< ls-author-byline >}}
 
 
-**Resumo:** Instale o [Evermusic](/products/evermusic) (MP3/WAV) ou o [Flacbox](/products/flacbox) (FLAC/DSD), abra qualquer arquivo de audio ou pasta local e comece a reproduzir. Adicione pastas aos **Favoritos** para acesso rapido, importe faixas para sua Biblioteca de Musica ou crie **Listas de reproducao**.
+**Resumo:** Instale o [Evermusic](/products/evermusic) (MP3/WAV) ou o [Flacbox](/products/flacbox) (FLAC/DSD), abra qualquer ficheiro de áudio ou pasta local e comece a reproduzir. Adicione pastas aos **Favoritos** para acesso rápido, importe faixas para a sua Biblioteca de música ou crie **Listas de reprodução**.
 
-Na era digital, os servicos de streaming mudaram a forma como ouvimos musica, mas ha algo especial na musica que colecionamos ao longo dos anos em nossos Macs, PCs ou unidades externas.
+Na era digital, os serviços de streaming mudaram a forma como ouvimos música, mas há algo de especial na música que colecionámos ao longo dos anos nos nossos Macs, PCs ou unidades externas.
 
-Essas melodias locais queridas possuem significado pessoal e nostalgia. Felizmente, reproduzir essa musica no seu iPhone e Mac ainda e possivel e agradavel. Se voce quer reviver memorias ou curtir sua colecao unica offline, este guia vai mostrar como.
+Essas melodias locais tão queridas têm significado pessoal e nostalgia. Felizmente, reproduzir essa música no seu iPhone e Mac continua a ser possível e agradável. Quer pretenda reviver memórias ou desfrutar da sua coleção única offline, este guia vai mostrar-lhe como.
 
-Vamos explorar metodos e ferramentas para reproduzir sua musica local de forma integrada nos seus dispositivos Apple, transformando-os em salas de concerto pessoais para suas melodias favoritas. Se voce esta pronto para desbloquear o potencial do seu iPhone e Mac para sua musica local, vamos comecar esta jornada musical juntos!
+Vamos explorar métodos e ferramentas para reproduzir a sua música local de forma integrada nos seus dispositivos Apple, transformando-os em salas de concerto pessoais para as suas melodias favoritas. Se está pronto para desbloquear o potencial do seu iPhone e Mac para a sua música local, vamos começar esta jornada musical juntos!
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_fdc1e0845775498e844fbfafd92f9453~mv2.png" alt="evermusic on the app store" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_fdc1e0845775498e844fbfafd92f9453~mv2.png" alt="Evermusic na App Store" width="400" >}}
 
-## Passo 1: Comecando com o Evermusic (para formatos de audio padrao) ou Flacbox (para musica sem perdas)
+## Passo 1: Começar com o Evermusic (para formatos de áudio padrão) ou o Flacbox (para música sem perdas)
 
-Para comecar sua jornada no mundo da musica local no iPhone e Mac, comece instalando o Evermusic (para formatos de audio padrao como mp3 e wav) ou o Flacbox (para musica sem perdas em dsd e flac). Ambos os aplicativos estao disponiveis para iOS e MacOS, e voce pode baixa-los gratuitamente.
+Para começar a sua jornada no mundo da música local no iPhone e Mac, comece por instalar o Evermusic (para formatos de áudio padrão como mp3 e wav) ou o Flacbox (para música sem perdas em dsd e flac). Ambas as aplicações estão disponíveis para iOS e macOS, e pode transferi-las gratuitamente.
 
 {{< ls-app-details ids="885367198, 1097564256, 1564384601, 1594027432" notes="false" >}}
 
 
-## Passo 2: Reproduzindo arquivos locais no seu dispositivo
+## Passo 2: Reproduzir ficheiros locais no seu dispositivo
 
-Depois de instalar o aplicativo, abra a tela "Local Files" e role para baixo ate a secao "Files on this iPhone". A partir dai, escolha "Open files..." se precisar selecionar varios arquivos de audio ou "Open folder..." se quiser escolher uma pasta de musica. O app escaneia o conteudo da pasta e todos os arquivos de audio encontrados serao selecionados.
+Depois de instalar a aplicação, abra o ecrã "Ficheiros locais" e percorra para baixo até à secção "Ficheiros neste iPhone". A partir daí, escolha "Abrir os ficheiros..." se precisar de selecionar vários ficheiros de áudio ou "Abrir uma pasta..." se quiser escolher uma pasta de música. A aplicação analisa o conteúdo da pasta e todos os ficheiros de áudio encontrados serão selecionados.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="ecrã de ficheiros locais do Evermusic" width="400" >}}
 
-Na tela seguinte, toque no item "Browse" na barra de abas inferior e role ate a secao "Locations". Selecione o item de menu "On My iPhone".
+No ecrã seguinte, toque no item "Explorar" na barra de separadores inferior e percorra até à secção "Localizações". Selecione o item de menu "No iPhone".
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_67b3f80c255b4be59588bfab8d978588~mv2.png" alt="system files picker" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_67b3f80c255b4be59588bfab8d978588~mv2.png" alt="seletor de ficheiros do sistema" width="400" >}}
 
-Navegue ate sua pasta de musica e toque em "Open" para confirmar a selecao da pasta atual.
+Navegue até à sua pasta de música e toque em "Abrir" para confirmar a seleção da pasta atual.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="conteúdo da pasta de música" width="400" >}}
 
-Alternativamente, se voce escolheu "Open files..." inicialmente, selecione os arquivos que deseja abrir e toque em "Open" para confirmar sua selecao.
+Em alternativa, se escolheu inicialmente "Abrir os ficheiros...", selecione os ficheiros que pretende abrir e toque em "Abrir" para confirmar a sua seleção.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="ficheiros de áudio selecionados" width="400" >}}
 
-Apos tocar em "Open," um reprodutor de audio em tela cheia aparecera e os arquivos serao adicionados a fila do reprodutor. Esses arquivos serao reproduzidos diretamente do local selecionado sem serem copiados para o pacote do aplicativo. Se preferir copiar arquivos para o aplicativo toda vez que abri-los, navegue ate **Configuracoes** - "File manager" - "Copy files during opening" e selecione "Always copy files during opening."
+Depois de tocar em "Abrir", aparecerá um leitor de áudio em ecrã completo e os ficheiros serão adicionados à fila do leitor. Esses ficheiros serão reproduzidos diretamente a partir da localização selecionada, sem serem copiados para o pacote da aplicação. Se preferir copiar os ficheiros para a aplicação sempre que os abrir, aceda a **Definições** - "Gestor de ficheiros" - "Ao abrir ficheiros externos nesta aplicação" e selecione "Copiar sempre os ficheiros ao abrir".
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="leitor de áudio" width="400" >}}
 
-## Passo 3: Adicionando uma pasta do seu dispositivo aos Favoritos para acesso rapido
+## Passo 3: Adicionar uma pasta do seu dispositivo aos Favoritos para acesso rápido
 
-Voce pode simplificar o processo adicionando uma pasta do seu dispositivo aos **Favoritos**. Dessa forma, voce nao precisara repetir os passos acima toda vez que quiser reproduzir musica. Para fazer isso, abra a tela "Local Files" e role ate a secao "Quick access". Toque em **Favoritos** para acessar a tela "Favorite files".
+Pode simplificar o processo adicionando uma pasta do seu dispositivo aos **Favoritos**. Desta forma, não precisará de repetir os passos acima sempre que quiser reproduzir música. Para isso, abra o ecrã "Ficheiros locais" e percorra até à secção "Acesso rápido". Toque em **Favoritos** para aceder ao ecrã "Ficheiros favoritos".
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="secção de acesso rápido com favoritos e recentes" width="400" >}}
 
-Toque no botao **Mais acoes** (representado por tres pontos) no canto superior direito e selecione o item de menu "Add folder".
+Toque no botão **Mais ações** (representado por três pontos) no canto superior direito e selecione o item de menu "Adicionar pasta".
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="adicionar pasta favorita" width="400" >}}
 
-Toque em "Files on this iPhone" para abrir o seletor de arquivos do sistema.
+Toque em "Ficheiros neste iPhone" para abrir o seletor de ficheiros do sistema.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="selecionar pasta para os favoritos" width="400" >}}
 
-Navegue dentro da pasta que contem seus arquivos de audio e toque em "Open" para confirmar sua selecao.
+Navegue para dentro da pasta que contém os seus ficheiros de áudio e toque em "Abrir" para confirmar a sua seleção.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="seletor de ficheiros" width="400" >}}
 
-Sua pasta sera adicionada aos "Favorite files", fornecendo acesso rapido a sua musica.
+A sua pasta será adicionada aos "Ficheiros favoritos", proporcionando acesso rápido à sua música.
 
-{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="pasta adicionada aos favoritos" width="400" >}}
 
-## Passo 4: Importando arquivos locais do iPhone para a Biblioteca de Musica
+## Passo 4: Importar ficheiros locais do iPhone para a Biblioteca de música
 
-Se voce quer fazer mais do que apenas reproduzir arquivos de audio no seu iPhone ou iPad e prefere organiza-los na sua Biblioteca de musica, siga estes passos:
+Se pretende fazer mais do que apenas reproduzir ficheiros de áudio no seu iPhone ou iPad e prefere organizá-los na sua Biblioteca de música, siga estes passos:
 
-1. Abra a tela "Music library".
+1. Abra o ecrã "Biblioteca".
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="ecrã da biblioteca de música" width="400" >}}
 
-2. Toque no botao de tres pontos no canto superior direito e selecione "+ Add music."
+2. Toque no botão de três pontos no canto superior direito e selecione "+ Adicionar ficheiros".
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="menu de mais ações da biblioteca de música" width="400" >}}
 
-3. Na tela seguinte, selecione o item de menu "Local files".
+3. No ecrã seguinte, selecione o item de menu "Ficheiros locais".
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="seletor de ficheiros locais" width="400" >}}
 
-4. Role para baixo ate a secao "Files on this iPhone" e toque em "Open files..."
+4. Percorra para baixo até à secção "Ficheiros neste iPhone" e toque em "Abrir os ficheiros..."
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="secção para abrir ficheiros" width="400" >}}
 
-5. Selecione os arquivos no seu dispositivo e toque em "Open" para confirmar sua selecao.
+5. Selecione os ficheiros no seu dispositivo e toque em "Abrir" para confirmar a sua seleção.
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5799a1e4b52e49b1946a77970daf40c5~mv2.png" alt="selected audio files" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5799a1e4b52e49b1946a77970daf40c5~mv2.png" alt="ficheiros de áudio selecionados" width="400" >}}
 
-## Passo 5: Adicionando arquivos locais do iPhone a uma lista de reproducao
+## Passo 5: Adicionar ficheiros locais do iPhone a uma lista de reprodução
 
-Para adicionar arquivos locais do seu dispositivo a uma **Lista de reproducao**, siga estes passos:
+Para adicionar ficheiros locais do seu dispositivo a uma **Lista de reprodução**, siga estes passos:
 
-1. Abra a tela **Listas de reproducao**.
-2. Toque no botao mais no canto superior direito.
-3. Selecione "+ New playlist" no menu.
+1. Abra o ecrã **Listas de reprodução**.
+2. Toque no botão de mais ações no canto superior direito.
+3. Selecione "+ Nova lista de reprodução" no menu.
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="mais ações para a lista de reprodução" width="400" >}}
 
-4. Digite um nome para sua nova **Lista de reproducao**.
+4. Introduza um nome para a sua nova **Lista de reprodução**.
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="criar nova lista de reprodução - introduzir um nome" width="400" >}}
 
-5. Na tela seguinte, selecione a opcao "Local files".
+5. No ecrã seguinte, selecione a opção "Ficheiros locais".
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="adicionar músicas à lista de reprodução - selecionar origens" width="400" >}}
 
-6. Role para baixo ate a secao "Files on this iPhone" e toque em "Open files..."
+6. Percorra para baixo até à secção "Ficheiros neste iPhone" e toque em "Abrir os ficheiros..."
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="ecrã do seletor de ficheiros locais" width="400" >}}
 
-7. Selecione os arquivos de audio que deseja adicionar e toque em "Open" para confirmar sua selecao.
+7. Selecione os ficheiros de áudio que pretende adicionar e toque em "Abrir" para confirmar a sua seleção.
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40bfea8b45b542d0a3f92f59203d461d~mv2.png" alt="selected audio files" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40bfea8b45b542d0a3f92f59203d461d~mv2.png" alt="ficheiros de áudio selecionados" width="400" >}}
 
-8. Os arquivos serao adicionados a uma **Lista de reproducao**, e voce pode alterar a ordem das musicas e realizar outras acoes usando o botao mais no canto superior direito.
+8. Os ficheiros serão adicionados a uma **Lista de reprodução**, e pode alterar a ordem das músicas e realizar outras ações através do botão de mais ações no canto superior direito.
 
-   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_7a22420b2fcc43a59c745b93e7fb53e6~mv2.png" alt="playlist with local files screen" width="400" >}}
+   {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_7a22420b2fcc43a59c745b93e7fb53e6~mv2.png" alt="ecrã da lista de reprodução com ficheiros locais" width="400" >}}
 
-## Conclusao
+## Conclusão
 
-Com esses passos simples, voce pode desbloquear todo o potencial do seu iPhone e Mac como a plataforma definitiva para curtir sua querida colecao de musica local. Diga adeus as limitacoes dos servicos de streaming e redescubra a magia das suas **Listas de reproducao** e musicas pessoalmente curadas. Sua jornada musical esta a apenas alguns toques de distancia!
+Com estes passos simples, pode desbloquear todo o potencial do seu iPhone e Mac como a plataforma definitiva para desfrutar da sua querida coleção de música local. Diga adeus às limitações dos serviços de streaming e redescubra a magia das suas **Listas de reprodução** e músicas escolhidas a dedo. A sua jornada musical está a apenas alguns toques de distância!
 
 ## FAQ
 
-{{% ls-details title="Quais formatos de audio o Evermusic e o Flacbox podem reproduzir?" closed="true" %}}
-O Evermusic reproduz MP3, WAV, AAC, M4A e outros formatos padrao. O Flacbox adiciona suporte para FLAC, DSD, OGG, OPUS, APE, WMA e ALAC.
+{{% ls-details title="Que formatos de áudio o Evermusic e o Flacbox conseguem reproduzir?" closed="true" %}}
+O Evermusic reproduz MP3, WAV, AAC, M4A e outros formatos padrão. O Flacbox acrescenta suporte para FLAC, DSD, OGG, OPUS, APE, WMA e ALAC.
 {{% /ls-details %}}
 
-{{% ls-details title="Esses aplicativos copiam arquivos para o armazenamento do app?" closed="true" %}}
-Por padrao, os arquivos sao reproduzidos a partir de sua localizacao original sem serem copiados. Para alterar esse comportamento, ative "Always copy files during opening" em **Configuracoes** > File manager.
+{{% ls-details title="Estas aplicações copiam ficheiros para o armazenamento da app?" closed="true" %}}
+Por predefinição, os ficheiros são reproduzidos a partir da sua localização original sem serem copiados. Para alterar este comportamento, ative "Copiar sempre os ficheiros ao abrir" em **Definições** > Gestor de ficheiros.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso organizar musica local por artista e album?" closed="true" %}}
-Sim. Importe arquivos para a Biblioteca de Musica (Passo 4) e o app le os metadados para agrupar faixas por Artista, Album, Genero e Compositor.
+{{% ls-details title="Posso organizar música local por artista e álbum?" closed="true" %}}
+Sim. Importe ficheiros para a Biblioteca de música (Passo 4) e a aplicação lê os metadados para agrupar faixas por Artista, Álbum, Género e Compositor.
 {{% /ls-details %}}
 
-{{% ls-details title="Como transfiro musica do meu computador para o iPhone?" closed="true" %}}
-Use iTunes File Sharing (USB), WiFi Drive (sem fio) ou SMB (streaming). Veja nosso guia detalhado: [Transferir e reproduzir arquivos locais no iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/).
+{{% ls-details title="Como transfiro música do meu computador para o iPhone?" closed="true" %}}
+Utilize a Partilha de Ficheiros do iTunes (USB), o WiFi Drive (sem fios) ou SMB (streaming). Consulte o nosso guia detalhado: [Transferir e reproduzir ficheiros locais no iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/).
 {{% /ls-details %}}
 
-{{% ls-details title="O Evermusic e o Flacbox sao gratuitos?" closed="true" %}}
-Sim, ambos os aplicativos sao gratuitos para baixar com recursos principais incluindo reproducao, equalizador e streaming na nuvem. As versoes gratuitas tem algumas limitacoes (numero de **Listas de reproducao**, contas na nuvem, pastas offline). A atualizacao para Premium remove essas limitacoes.
+{{% ls-details title="O Evermusic e o Flacbox são gratuitos?" closed="true" %}}
+Sim, ambas as aplicações são gratuitas para transferir, com funcionalidades principais incluindo reprodução, equalizador e streaming a partir da nuvem. As versões gratuitas têm algumas limitações (número de **Listas de reprodução**, contas na nuvem, pastas offline). A atualização para Premium remove essas limitações.
 {{% /ls-details %}}

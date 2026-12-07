@@ -17,11 +17,11 @@ Việc xuất gần đây, yêu thích, album và danh sách phát từ ứng d�
 
 ## Chọn định dạng
 
-Để xuất gần đây, hãy mở phần 'Thư viện nhạc' và chọn mục menu 'Gần đây'.
+Để xuất gần đây, hãy mở phần 'Thư viện' và chọn mục menu 'Gần đây'.
 
 ![thư viện nhạc](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Trên màn hình tiếp theo, nhấn nút 'Thêm' ở góc trên bên phải và chọn 'Xuất danh sách bài hát'.
+Trên màn hình tiếp theo, nhấn nút 'Thêm' ở góc trên bên phải và chọn 'Xuất danh sách'.
 
 ![xuất gần đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Ví dụ:
 
 ## Định dạng M3U
 
-Tiếp theo, chúng tôi sẽ hướng dẫn bạn xuất danh sách phát sang định dạng M3U, đây là tiêu chuẩn thực tế cho các tệp danh sách phát. Điều kiện tiên quyết chính để xuất danh sách phát thành công là tất cả các tệp trong danh sách phát phải nằm trên cùng một bộ nhớ, dù đó là dịch vụ đám mây như Google Drive, tệp cục bộ hay tệp trên thiết bị của bạn. Để bắt đầu quá trình xuất, mở bất kỳ danh sách phát nào và nhấn nút 'Thêm' ở góc trên bên phải, sau đó chọn mục menu 'Xuất danh sách bài hát'.
+Tiếp theo, chúng tôi sẽ hướng dẫn bạn xuất danh sách phát sang định dạng M3U, đây là tiêu chuẩn thực tế cho các tệp danh sách phát. Điều kiện tiên quyết chính để xuất danh sách phát thành công là tất cả các tệp trong danh sách phát phải nằm trên cùng một bộ nhớ, dù đó là dịch vụ đám mây như Google Drive, tệp cục bộ hay tệp trên thiết bị của bạn. Để bắt đầu quá trình xuất, mở bất kỳ danh sách phát nào và nhấn nút 'Thêm' ở góc trên bên phải, sau đó chọn mục menu 'Xuất danh sách'.
 
 ![màn hình danh sách phát](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Trên màn hình tiếp theo, chọn định dạng tệp 'M3U', nơi bạn sẽ gặp hai tùy chọn cho 'Loại vị trí tệp phương tiện':
+Trên màn hình tiếp theo, chọn định dạng tệp 'M3U', nơi bạn sẽ gặp hai tùy chọn cho 'Định dạng đường dẫn tệp đa phương tiện':
 
 ![màn hình chọn định dạng tệp xuất](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ URL tệp phương tiện đầu ra sẽ có dạng như sau:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Sau khi chọn 'Loại vị trí tệp phương tiện', nhấn 'Xuất'. Ứng dụng sẽ yêu cầu bạn chọn thư mục đích để xuất tệp M3U. Nhấn 'Hoàn tất' để xác nhận lựa chọn.
+Sau khi chọn 'Định dạng đường dẫn tệp đa phương tiện', nhấn 'Xuất'. Ứng dụng sẽ yêu cầu bạn chọn thư mục đích để xuất tệp M3U. Nhấn 'Xong' để xác nhận lựa chọn.
 
 ![chọn thư mục](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Nhấn vào đây sẽ hiển thị tệp đã xuất trong ứng dụng.
 
 ![tệp m3u đã xuất trong danh sách tệp](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Nếu bạn chọn 'Đường dẫn tương đối' làm 'Loại vị trí tệp phương tiện' ở bước trước, tệp đầu ra sẽ có định dạng sau:
+Nếu bạn chọn 'Đường dẫn tương đối' làm 'Định dạng đường dẫn tệp đa phương tiện' ở bước trước, tệp đầu ra sẽ có định dạng sau:
 
 ```
 #EXTM3U

@@ -17,11 +17,11 @@ Mengeksport terkini, kegemaran, album dan senarai main anda dari aplikasi ke fai
 
 ## Pilih Format
 
-Untuk mengeksport terkini anda, buka bahagian 'Pustaka Muzik' dan pilih item menu 'Terkini'.
+Untuk mengeksport terkini anda, buka bahagian 'Perpustakaan' dan pilih item menu 'Terkini'.
 
 ![pustaka muzik](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Pada skrin seterusnya, ketik butang 'Lagi' di sudut kanan atas dan pilih 'Eksport senarai lagu'.
+Pada skrin seterusnya, ketik butang 'Lagi' di sudut kanan atas dan pilih 'Eksport senarai'.
 
 ![eksport terkini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Contoh:
 
 ## Format M3U
 
-Seterusnya, kami akan membimbing anda melalui pengeksportan senarai main anda ke format M3U, yang merupakan standard de facto untuk fail senarai main. Prasyarat utama untuk pengeksportan senarai main yang berjaya ialah semua fail dalam senarai main mesti berada pada storan yang sama, sama ada dalam perkhidmatan awan seperti Google Drive anda, fail tempatan, atau fail pada peranti anda. Untuk memulakan proses eksport, buka mana-mana senarai main dan ketik butang 'Lagi' di sudut kanan atas, kemudian pilih item menu 'Eksport senarai lagu'.
+Seterusnya, kami akan membimbing anda melalui pengeksportan senarai main anda ke format M3U, yang merupakan standard de facto untuk fail senarai main. Prasyarat utama untuk pengeksportan senarai main yang berjaya ialah semua fail dalam senarai main mesti berada pada storan yang sama, sama ada dalam perkhidmatan awan seperti Google Drive anda, fail tempatan, atau fail pada peranti anda. Untuk memulakan proses eksport, buka mana-mana senarai main dan ketik butang 'Lagi' di sudut kanan atas, kemudian pilih item menu 'Eksport senarai'.
 
 ![skrin senarai main](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Pada skrin seterusnya, pilih format fail 'M3U', di mana anda akan menemui dua pilihan untuk 'Jenis lokasi fail media':
+Pada skrin seterusnya, pilih format fail 'M3U', di mana anda akan menemui dua pilihan untuk 'Format laluan fail multimedia':
 
 ![skrin pilih format fail eksport](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ URL fail media output akan kelihatan seperti ini:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Setelah anda memilih 'Jenis lokasi fail media', ketik 'Eksport'. Aplikasi akan meminta anda memilih folder destinasi untuk mengeksport fail M3U. Ketik 'Selesai' untuk mengesahkan pilihan anda.
+Setelah anda memilih 'Format laluan fail multimedia', ketik 'Eksport'. Aplikasi akan meminta anda memilih folder destinasi untuk mengeksport fail M3U. Ketik 'Selesai' untuk mengesahkan pilihan anda.
 
 ![pilih folder](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Mengetiknya akan memaparkan fail yang dieksport dalam aplikasi.
 
 ![fail m3u yang dieksport dalam senarai fail](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Jika anda memilih 'Laluan relatif' sebagai 'Jenis lokasi fail media' dalam langkah sebelumnya, fail output akan dalam format berikut:
+Jika anda memilih 'Laluan relatif' sebagai 'Format laluan fail multimedia' dalam langkah sebelumnya, fail output akan dalam format berikut:
 
 ```
 #EXTM3U

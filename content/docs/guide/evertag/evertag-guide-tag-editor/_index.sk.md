@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Editor tagov** je hlavná obrazovka aplikácie Evertag, kde môžete prezerať a upravovať metadáta audio súborov. Otvorte túto obrazovku klepnutím na súbor v sekcii **Lokálne súbory** alebo z akéhokoľvek pripojeného účtu **cloudového úložiska**.
+**Editor tagov** je hlavná obrazovka aplikácie Evertag, kde môžete prezerať a upravovať metadáta audio súborov. Na iPhone je to karta **Editor**. Otvorte túto obrazovku klepnutím na súbor na karte **Súbory** alebo z akéhokoľvek pripojeného účtu **cloudového úložiska**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obrazovka Editora tagov Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag ponúka dva režimy úpravy:
 
 - **Hromadný režim**
   - Upravujte viacero súborov naraz a aplikujte zdieľané metadáta.
-  - Na aktiváciu posuňte sa na koniec a klepnite na **Upravovať súbory súčasne**.
+  - Na aktiváciu posuňte sa na koniec a klepnite na **Upraviť súbory súčasne**.
 
 ## Režim jedného súboru
 
@@ -35,7 +35,7 @@ Aplikácia štandardne otvára editor tagov v režime jedného súboru s povolen
 
 **Názov skladby, Podtitul, Interpret albumu, Album, Interpret, Skladateľ, Performer, Žáner, Komentár, Počet taktov za minútu, Podcast, Kompilácia, Číslo disku, Číslo skladby, Celkový počet skladieb, Hodnotenie, Rok**
 
-Pre prístup ku všetkým dostupným tagom posuňte sa na koniec obrazovky a klepnite na možnosť **Zobraziť rozšírené tagy**. Tým sa editor prepne do rozšíreného režimu, čo vám umožňuje upravovať viac ako **120 metadátových polí**, vrátane **MusicBrainz tagov**, **Textov piesní**, **Poradenských hodnotení**, hodnôt replay-gain, poradí zoradenia, metadát podcastov a ďalšie. Použite **Nastavenia → Editor audio tagov → Tlačidlá na hlavnej obrazovke** na trvalé prepnutie možnosti Zobraziť rozšírené tagy, aby bola vždy zapnutá.
+Pre prístup ku všetkým dostupným tagom posuňte sa na koniec obrazovky a klepnite na možnosť **Zobraziť rozšírené značky**. Tým sa editor prepne do rozšíreného režimu, čo vám umožňuje upravovať viac ako **120 metadátových polí**, vrátane **MusicBrainz tagov**, **Textov piesní**, **Poradenských hodnotení**, hodnôt replay-gain, poradí zoradenia, metadát podcastov a ďalšie. Použite **Nastavenia → Editor audio značiek → Tlačidlá na hlavnej obrazovke** na trvalé prepnutie možnosti Zobraziť rozšírené značky, aby bola vždy zapnutá.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spodný panel akcií" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,10 +47,10 @@ Do hromadnej úpravy môžete vstúpiť dvoma spôsobmi:
 
 1. **Zo správcu súborov**
    - Klepnite na **Viac akcií** (•••) v pravom hornom rohu.
-   - Klepnite na **Vybrať**, vyberte viacero súborov a potom klepnite na **Upraviť audio tagy**.
+   - Klepnite na **Vybrať**, vyberte viacero súborov a potom klepnite na **Upraviť audio značky**.
 
 2. **Z Editora tagov**
-   - Otvorte ľubovoľný súbor, posuňte sa na koniec a klepnite na **Upravovať súbory súčasne** na načítanie všetkých súborov z rovnakého priečinka.
+   - Otvorte ľubovoľný súbor, posuňte sa na koniec a klepnite na **Upraviť súbory súčasne** na načítanie všetkých súborov z rovnakého priečinka.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Režim hromadnej úpravy" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -145,7 +145,7 @@ Extra možnosti úpravy sú dostupné cez panel nástrojov pod zobrazením obrá
 Táto akcia aktivuje inteligentný vyhľadávač tagov, ktorý na základe existujúcich informácií nájde a vyplní kompletné metadáta pre váš audio súbor.  
 Aplikácia používa databázu MusicBrainz — jednu z najkomplexnejších databáz tagov — s viac ako **50 miliónmi** skladieb.
 
-### Vyhľadávanie obalu albumu
+### Hľadať obal albumu
 
 Pomocou metadát vyhľadajte na webe správny obal albumu.
 
@@ -165,13 +165,13 @@ Môžete upraviť, ako sa obrázky obalov škálujú v nastaveniach aplikácie.
 
 ### Uloženie obalu albumu
 
-Táto akcia uloží aktuálny obal albumu do priečinka **Dokumenty**, aby ste ho mohli neskôr znova použiť.
+Táto akcia uloží aktuálny obal albumu ako obrázkový súbor do priečinka, ktorý vyberiete, aby ste ho mohli neskôr znova použiť.
 
 ### Normalizácia kódovania
 
 Táto akcia normalizuje kódovanie textu všetkých tagov v metadátach audio súboru. Je obzvlášť užitočná, ak prechádzate z PC so systémom Windows, kde súbory môžu používať rôzne kódovania, ktoré sa na Mac zobrazujú ako nečitateľné alebo poškodené znaky.
 
-### Manuálne vyhľadávanie tagov
+### Manuálne vyhľadávanie audio značiek
 
 Manuálne vyhľadávajte metadáta albumov pomocou databázy MusicBrainz.
 
@@ -201,7 +201,7 @@ Vymažte všetky metadátové polia pre súbor. Užitočné, keď začínate odz
 
 ## Nastavenia Editora tagov
 
-Prejdite do **Nastavenia → Editor audio tagov** na prispôsobenie správania.
+Prejdite do **Nastavenia → Editor audio značiek** na prispôsobenie správania.
 
 ### Škálovanie obalu albumu
 
@@ -210,13 +210,13 @@ Vyberte, ako sa majú obaly albumov škálovať pri ukladaní do audio súborov.
 ### Možnosti ukladania tagov
 
 - **ID3v2.4** — Keď je povolené, aplikácia ukladá tagy vo formáte ID3v2.4 pokiaľ je to možné. Zakážte, ak vaše audio tagy nie sú správne zobrazené na starších prehrávačoch alebo zariadeniach, čím prejdete na širšie podporovaný ID3v2.3.
-- **Duplicitné tagy** — Keď je povolené, bežné metadátové polia sú duplikované do oboch sekcií tagov súboru. Toto zlepšuje kompatibilitu so staršími audio prehrávačmi, ale vo väčšine prípadov nie je potrebné.
+- **Duplikovať značky** — Keď je povolené, bežné metadátové polia sú duplikované do oboch sekcií tagov súboru. Toto zlepšuje kompatibilitu so staršími audio prehrávačmi, ale vo väčšine prípadov nie je potrebné.
 
-### Možnosti aktualizácie metadát cloudových súborov
+### Aktualizovať online súbory
 
 Môžete kontrolovať, ako aplikácia aktualizuje metadáta pre audio súbory uložené v cloudových službách:
 
-- **Zobraziť potvrdzovaciu správu**  
+- **Zobraziť potvrdzujúcu správu**  
   Pýtajte sa pred použitím zmien metadát na cloudové súbory.
 
 - **Automaticky aktualizovať metadáta súboru**  
@@ -229,12 +229,12 @@ Môžete kontrolovať, ako aplikácia aktualizuje metadáta pre audio súbory ul
 
 Vyberte, čo sa stane s lokálne stiahnutými kópiami cloudových súborov po úprave:
 
-- **Vždy vymazať stiahnutý súbor**  
+- **Vždy odstrániť stiahnutý súbor**  
   Odstráňte lokálnu kópiu po uložení zmien.
 
-- **Nevymazávať stiahnutý súbor**  
+- **Neodstraňovať stiahnutý súbor**  
   Ponechajte stiahnutý súbor na zariadení po úprave.
 
 ### Tlačidlá na hlavnej obrazovke
 
-Prispôsobte, ktoré akcie sa zobrazujú na hlavnej obrazovke editora tagov (Automaticky hľadať audio tagy, Manuálne hľadať audio tagy, Hľadať obálku albumu, Uložiť obálku albumu, Normalizovať kódovanie, Vymazať audio tagy). Môžete tiež prepnúť **Zobraziť rozšírené tagy** a **Upravovať súbory súčasne**, aby sa editor vždy otváralo v preferovanom režime.
+Prispôsobte, ktoré akcie sa zobrazujú na hlavnej obrazovke editora tagov (Automaticky hľadať audio tagy, Manuálne hľadať audio tagy, Hľadať obálku albumu, Uložiť obálku albumu, Normalizovať kódovanie, Odstrániť audio značky). Môžete tiež prepnúť **Zobraziť rozšírené značky** a **Upraviť súbory súčasne**, aby sa editor vždy otváralo v preferovanom režime.

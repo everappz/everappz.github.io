@@ -72,7 +72,7 @@ Beheer je hele audiocollectie rechtstreeks in de app:
 
 - Bestanden hernoemen, verplaatsen, verwijderen, uploaden en downloaden
 - Mappen organiseren in elke verbonden cloudopslag
-- Bestanden delen met andere apps via **Open In**
+- Bestanden delen met andere apps via **Openen in**
 
 ### ID3-tag-editor
 

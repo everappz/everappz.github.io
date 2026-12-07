@@ -65,12 +65,12 @@ Thực hiện các bước sau để kích hoạt truy cập liền mạch giữ
 
 *Nếu máy tính xuất hiện trong phần "Thiết bị có sẵn":*
 
-Nếu máy tính hiển thị trong phần "Thiết bị có sẵn" và bạn đã chọn "Mọi người: Chỉ đọc" ở bước trước, chỉ cần nhấn vào máy tính và nó sẽ kết nối tự động.
+Nếu máy tính hiển thị sau khi nhấn "Thiết bị có sẵn" trong phần "Mạng cục bộ" và bạn đã chọn "Mọi người: Chỉ đọc" ở bước trước, chỉ cần nhấn vào máy tính và nó sẽ kết nối tự động.
 
 *Nếu máy tính không xuất hiện tự động:*
 
-1. Nhấn "Kết nối dịch vụ đám mây".
-2. Chọn "SMB" trong màn hình "Kết nối dịch vụ đám mây".
+1. Nhấn "Kết nối một dịch vụ lưu trữ đám mây".
+2. Chọn "SMB" trong màn hình "Kết nối một dịch vụ lưu trữ đám mây".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Nếu máy tính hiển thị trong phần "Thiết bị có sẵn" và bạn đ
   width="400"
 >}}
 
-6. Sau khi kết nối máy tính bằng giao thức SMB, nó sẽ xuất hiện trong phần "Dịch vụ đám mây" của màn hình "Kết nối".
+6. Sau khi kết nối máy tính bằng giao thức SMB, nó sẽ xuất hiện trong phần "Lưu trữ đám mây" của màn hình "Kết nối".
 7. Mở dịch vụ đã kết nối và điều hướng đến thư mục mong muốn.
 
   {{< figure
@@ -127,7 +127,7 @@ Nếu máy tính hiển thị trong phần "Thiết bị có sẵn" và bạn đ
 2. **Sử dụng menu mở tệp hệ thống:**  
    • Điều hướng đến "Tệp cục bộ".  
    • Cuộn xuống phần "Tệp trên thiết bị này".  
-   • Nhấn "Mở tệp..." hoặc "Mở thư mục...".  
+   • Nhấn "Mở các tệp..." hoặc "Mở các thư mục...".  
    • Tìm máy chủ và chọn các tệp hoặc thư mục bạn cần.  
    • Nhấn "Mở" để xác nhận lựa chọn.
 

@@ -24,7 +24,7 @@ Můžete se podívat na video tutoriál od [**TECHGUYPH**](https://www.youtube.c
 
 1. Otevřete některou z našich aplikací, například [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo).
 
-2. Spusťte aplikaci > přejděte na "Připojení" > "Počítač" > "Připojit přes Wi-Fi".
+2. Spusťte aplikaci > přejděte na "Připojení" > "Počítač" > "Připojit pomocí Wi-Fi".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Obrazovka připojení Wi-Fi Drive" width="400" >}}
 

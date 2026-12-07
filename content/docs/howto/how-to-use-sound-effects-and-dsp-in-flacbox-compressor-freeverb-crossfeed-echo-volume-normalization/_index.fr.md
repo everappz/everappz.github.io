@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Réponse courte :** Dans Flacbox, vous choisissez un **Moteur de lecture** dans **Paramètres > Lecteur audio** : **Standard** (le moteur système d'Apple), **Universal** (le moteur FFmpeg) ou **Sound FX** (le **moteur BASS™**). Le moteur que vous choisissez décide quels formats de fichiers se lisent, donc ce choix compte. Le moteur **Sound FX** lit des formats supplémentaires que la plupart des applications iPhone ignorent (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, ainsi que l'ancienne **musique MOD et tracker** comme MOD, XM, IT et S3M), et c'est le seul moteur qui alimente les outils sonores : un **égaliseur 10 bandes**, la **Normalisation du volume**, le **Compressor**, le **Freeverb**, l'**Auto Wah**, le **Phaser**, le **Flanger**, l'**Echo**, le **Chorus**, la **Distortion**, le **Rotate**, le **Crossfeed** et une **chaîne DSP** que vous construisez vous-même. Donc, pour utiliser les effets de ce guide, réglez d'abord votre Moteur de lecture sur **Sound FX**. Chaque outil a des **préréglages** prêts à l'emploi. Ouvrez-les dans **Paramètres > Lecteur audio** (Effets audio, Égaliseur audio, Traitement du signal), ou touchez le bouton **⋯ (Plus)** sur le lecteur et choisissez **Effets audio**. Rien de ce que vous faites ici ne modifie jamais vos fichiers.
+**Réponse courte :** Dans Flacbox, vous choisissez un **Moteur de lecture** dans **Paramètres > Lecteur audio > Général** : **Standard** (le moteur système d'Apple), **Universel** (le moteur FFmpeg) ou **Effets sonores** (le **moteur BASS™**). Le moteur que vous choisissez décide quels formats de fichiers se lisent, donc ce choix compte. Le moteur **Effets sonores** lit des formats supplémentaires que la plupart des applications iPhone ignorent (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, ainsi que l'ancienne **musique MOD et tracker** comme MOD, XM, IT et S3M), et c'est le seul moteur qui alimente les effets audio et la chaîne DSP : la **Normalisation du volume**, le **Compressor**, le **Freeverb**, l'**Auto Wah**, le **Phaser**, le **Flanger**, l'**Echo**, le **Chorus**, la **Distortion**, le **Rotate**, le **Crossfeed** et une **chaîne DSP** que vous construisez vous-même. Donc, pour utiliser les effets de ce guide, réglez d'abord votre Moteur de lecture sur **Effets sonores**. L'**égaliseur 10 bandes** fonctionne avec tous les moteurs. Chaque outil a des **préréglages** prêts à l'emploi. Ouvrez-les dans **Paramètres > Lecteur audio** (Effets audio, Égaliseur audio, Traitement du signal), ou touchez le bouton **⋯ (Plus)** sur le lecteur et choisissez **Effets audio**. Rien de ce que vous faites ici ne modifie jamais vos fichiers.
 
 > Les explications des curseurs et des préréglages ci-dessous sont les mêmes descriptions courtes que Flacbox vous montre dans l'application, agrémentées d'un peu de contexte supplémentaire pour que vous ayez une vue d'ensemble avant de toucher.
 
@@ -25,21 +25,21 @@ Chaque outil fonctionne de la même manière :
 
 Rien n'est enregistré dans vos fichiers. Ce sont des effets en direct. Désactivez un effet et votre son d'origine revient aussitôt.
 
-## Choisissez votre moteur de lecture (Sound FX possède les effets)
+## Choisissez votre moteur de lecture (Effets sonores possède les effets)
 
-Flacbox ne mélange pas les moteurs entre eux. Vous en choisissez **un** dans **Paramètres > Lecteur audio > Moteur de lecture**, et le moteur que vous choisissez décide quels formats de fichiers vous pouvez lire et si les effets sont disponibles. Il y a trois choix, affichés dans l'application sous ces noms exacts :
+Flacbox ne mélange pas les moteurs entre eux. Vous en choisissez **un** dans **Paramètres > Lecteur audio > Général > Moteur de lecture**, et le moteur que vous choisissez décide quels formats de fichiers vous pouvez lire et si les effets sont disponibles. Il y a trois choix, affichés dans l'application sous ces noms exacts :
 
 1. **Standard.** Le moteur système intégré d'Apple. Utilise le décodage matériel pour une consommation de batterie réduite.
-2. **Universal.** Le moteur FFmpeg, qui ouvre une très large gamme de formats.
-3. **Sound FX.** Le **moteur BASS™**. Il lit les fichiers sans perte et haute résolution avec une précision totale, ajoute la musique de modules (tracker) et alimente chaque effet, l'égaliseur 10 bandes et la chaîne DSP de ce guide.
+2. **Universel.** Le moteur FFmpeg, qui ouvre une très large gamme de formats.
+3. **Effets sonores.** Le **moteur BASS™**. Il lit les fichiers sans perte et haute résolution avec une précision totale, ajoute la musique de modules (tracker) et alimente chaque effet et la chaîne DSP de ce guide.
 
-Comme chaque moteur prend en charge son propre ensemble de formats, les fichiers que vous pouvez lire changent selon le moteur que vous sélectionnez. Plus important encore, les effets, l'égaliseur et la chaîne DSP fonctionnent **uniquement** avec le moteur **Sound FX**, donc choisissez-le en premier si vous voulez les utiliser.
+Comme chaque moteur prend en charge son propre ensemble de formats, les fichiers que vous pouvez lire changent selon le moteur que vous sélectionnez. Plus important encore, les effets et la chaîne DSP fonctionnent **uniquement** avec le moteur **Effets sonores**, donc choisissez-le en premier si vous voulez les utiliser. L'égaliseur fonctionne avec les trois moteurs.
 
-Sound FX est bâti sur **BASS™**, une bibliothèque audio professionnelle d'Un4seen Developments. Vous pouvez en savoir plus sur sa page d'accueil sur [un4seen.com](https://www.un4seen.com/).
+Le moteur Effets sonores est bâti sur **BASS™**, une bibliothèque audio professionnelle d'Un4seen Developments. Vous pouvez en savoir plus sur sa page d'accueil sur [un4seen.com](https://www.un4seen.com/).
 
-## Formats de musique : ce que le moteur Sound FX (BASS™) ajoute (y compris la musique MOD et tracker)
+## Formats de musique : ce que le moteur Effets sonores (BASS™) ajoute (y compris la musique MOD et tracker)
 
-Avec le moteur **Sound FX (BASS™)** sélectionné, Flacbox lit les formats spécialisés ci-dessous, en plus des formats courants. Le plus spécial est la **musique de modules**, aussi appelée **musique tracker**. Un fichier de module n'est pas un enregistrement normal. Il contient de petits sons d'instruments plus une « partition » qui indique comment les jouer, et Flacbox reconstruit le morceau en direct à partir de cette partition, comme ces fichiers étaient censés être lus. Les lecteurs normaux ne peuvent pas faire cela.
+Avec le moteur **Effets sonores (BASS™)** sélectionné, Flacbox lit les formats spécialisés ci-dessous, en plus des formats courants. Le plus spécial est la **musique de modules**, aussi appelée **musique tracker**. Un fichier de module n'est pas un enregistrement normal. Il contient de petits sons d'instruments plus une « partition » qui indique comment les jouer, et Flacbox reconstruit le morceau en direct à partir de cette partition, comme ces fichiers étaient censés être lus. Les lecteurs normaux ne peuvent pas faire cela.
 
 | Type de musique | Formats | Bon à savoir |
 |---|---|---|
@@ -49,19 +49,19 @@ Avec le moteur **Sound FX (BASS™)** sélectionné, Flacbox lit les formats sp�
 | **DSD haute résolution** | DSF, DFF | Se lit sur du matériel normal en utilisant le DSD sur PCM. |
 | **Avec perte moderne** | Opus, Ogg Vorbis, MP3 | Les types de streaming et de téléchargement habituels. |
 
-Le moteur Sound FX lit aussi les formats grand public d'Apple (AAC, ALAC, M4A, WAV, AIFF) et les flux en direct, donc les effets et l'égaliseur fonctionnent aussi sur ceux-ci.
+Le moteur Effets sonores lit aussi les formats grand public d'Apple (AAC, ALAC, M4A, WAV, AIFF) et les flux en direct, donc les effets et l'égaliseur fonctionnent aussi sur ceux-ci.
 
 **Pourquoi cela vous aide :** si vous avez un mélange d'albums FLAC, de fichiers DSD haute résolution et un dossier d'anciens morceaux tracker MOD ou XM, Flacbox les lit tous, et l'égaliseur et les effets fonctionnent sur chacun d'eux.
 
 ## Les trois menus que vous utiliserez
 
-Flacbox garde ses outils sonores à trois endroits, tous dans les paramètres du lecteur audio. Assurez-vous d'abord que votre **Moteur de lecture** est réglé sur **Sound FX** (Paramètres > Lecteur audio > Moteur de lecture), car les effets, l'égaliseur et la chaîne DSP ne sont disponibles qu'avec ce moteur.
+Flacbox garde ses outils sonores à trois endroits, tous dans les paramètres du lecteur audio. Assurez-vous d'abord que votre **Moteur de lecture** est réglé sur **Effets sonores** (Paramètres > Lecteur audio > Général > Moteur de lecture), car les effets et la chaîne DSP ne sont disponibles qu'avec ce moteur (l'égaliseur fonctionne avec n'importe quel moteur).
 
 - **Effets audio** (le rack d'effets) : ouvrez le lecteur, touchez **⋯ (Plus)**, touchez **Effets audio**. Ou allez dans **Paramètres > Lecteur audio > Effets audio**.
 - **Égaliseur audio** (10 bandes et préréglages) : **Paramètres > Lecteur audio > Égaliseur audio**.
 - **Traitement du signal** (votre propre chaîne DSP) : **Paramètres > Lecteur audio > Traitement du signal**.
 
-Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **canaux** et la **taille du tampon** sous **Paramètres > Lecteur audio**.
+Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **canaux** et la **taille du tampon** sous **Paramètres > Lecteur audio > Général**.
 
 ## L'égaliseur 10 bandes
 
@@ -102,14 +102,14 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 **Ce qu'elle fait :** Certaines chansons se lisent plus fort que d'autres, donc vous changez constamment le volume. Ceci fait que chaque chanson se lit à peu près au même volume d'elle-même, donc vous n'avez pas à le faire. C'est parfait pour les listes de lecture en aléatoire qui mélangent d'anciens et de nouveaux enregistrements, différents albums ou différentes sources, où un morceau peut être beaucoup plus fort que le suivant.
 
-**Comment elle fonctionne :** Elle écoute le volume réel de chaque morceau à l'aide de la norme **EBU R128** (mesuré en **LUFS**, la même idée qu'utilisent les services de streaming), puis ajuste chaque morceau vers votre cible. Elle n'a besoin d'aucune balise dans vos fichiers et ne modifie jamais l'audio. EBU R128 mesure le volume que vos oreilles ressentent réellement sur toute la chanson, pas seulement le pic le plus élevé, ce qui explique pourquoi elle correspond au volume réellement perçu des morceaux. Flacbox calcule cela en direct pendant que la musique joue (et vérifie le volume à l'avance quand elle le peut), puis applique un seul changement de volume stable au morceau. La limite de **Gain max** empêche les enregistrements très faibles d'être poussés si fort qu'ils distordent. Comme elle lit le son lui-même, elle fonctionne sur n'importe quelle source, y compris les fichiers cloud, les flux en direct et la musique de modules, même quand les fichiers n'ont aucune balise de volume.
+**Comment elle fonctionne :** Elle écoute le volume réel de chaque morceau à l'aide de la norme **EBU R128** (mesuré en **LUFS**, la même idée qu'utilisent les services de streaming), puis ajuste chaque morceau vers votre cible. Elle n'a besoin d'aucune balise dans vos fichiers et ne modifie jamais l'audio. EBU R128 mesure le volume que vos oreilles ressentent réellement sur toute la chanson, pas seulement le pic le plus élevé, ce qui explique pourquoi elle correspond au volume réellement perçu des morceaux. Flacbox calcule cela en direct pendant que la musique joue (et vérifie le volume à l'avance quand elle le peut), puis applique un seul changement de volume stable au morceau. La limite **Max boost** empêche les enregistrements très faibles d'être poussés si fort qu'ils distordent. Comme elle lit le son lui-même, elle fonctionne sur n'importe quelle source, y compris les fichiers cloud, les flux en direct et la musique de modules, même quand les fichiers n'ont aucune balise de volume.
 
 **Curseurs :**
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Volume cible** | Définit le volume vers lequel chaque morceau est nivelé. Des valeurs plus élevées font tout jouer plus fort au global. | -30 à -6 LUFS (-16) |
-| **Gain max** | Limite l'amplification des morceaux faibles. Des valeurs plus élevées rapprochent les enregistrements doux de la cible. | 0 à 24 dB (12) |
+| **Target loudness** | Définit le volume vers lequel chaque morceau est nivelé. Des valeurs plus élevées font tout jouer plus fort au global. | -30 à -6 LUFS (-16) |
+| **Max boost** | Limite l'amplification des morceaux faibles. Des valeurs plus élevées rapprochent les enregistrements doux de la cible. | 0 à 24 dB (12) |
 
 **Préréglages :**
 
@@ -128,11 +128,11 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Seuil** | Le niveau où la compression commence. Des valeurs plus basses écrasent davantage le son, rapprochant les parties faibles et fortes. | -60 à 0 dB (-20) |
+| **Threshold** | Le niveau où la compression commence. Des valeurs plus basses écrasent davantage le son, rapprochant les parties faibles et fortes. | -60 à 0 dB (-20) |
 | **Ratio** | À quel point les parties fortes sont retenues une fois qu'elles dépassent le seuil. Des valeurs plus élevées compressent plus fort, gardant le son plus uniforme. | 1:1 à 30:1 (4:1) |
-| **Attaque** | À quelle vitesse l'effet réagit à un pic fort soudain. Des valeurs courtes attrapent les transitoires ; des valeurs plus longues les laissent passer. | 0,1 à 1000 ms (10 ms) |
-| **Relâchement** | À quelle vitesse l'effet lâche après le passage de la partie forte. Des valeurs courtes peuvent pomper ; des valeurs plus longues sonnent plus lisses. | 10 ms à 5 s (100 ms) |
-| **Gain master** | Amplification finale de sortie appliquée après traitement. Montez-le pour élever le volume global une fois la dynamique égalisée. | -30 à +30 dB (0) |
+| **Attack** | À quelle vitesse l'effet réagit à un pic fort soudain. Des valeurs courtes attrapent les transitoires ; des valeurs plus longues les laissent passer. | 0,1 à 1000 ms (10 ms) |
+| **Release** | À quelle vitesse l'effet lâche après le passage de la partie forte. Des valeurs courtes peuvent pomper ; des valeurs plus longues sonnent plus lisses. | 10 ms à 5 s (100 ms) |
+| **Master gain** | Amplification finale de sortie appliquée après traitement. Montez-le pour élever le volume global une fois la dynamique égalisée. | -30 à +30 dB (0) |
 
 **Préréglages :**
 
@@ -157,11 +157,11 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Mélange sec** | Quelle quantité du son original, intact, est conservée. Des valeurs plus élevées laissent plus de signal sec dans le mélange. | 0 à 1 (0.0) |
-| **Mélange humide** | Quelle quantité du son réverbéré est ajoutée. Des valeurs plus élevées rendent la réverbération plus forte et plus évidente. | 0 à 3 (1.0) |
-| **Taille de la pièce** | La taille de l'espace imaginé. Des valeurs plus élevées donnent une queue de réverbération plus longue et plus grande, d'une petite pièce jusqu'à une cathédrale. | 0 à 1 (0.5) |
-| **Amortissement** | À quelle vitesse les hautes fréquences s'estompent dans la queue. Des valeurs plus élevées rendent la réverbération plus sombre et plus chaude. | 0 à 1 (0.5) |
-| **Largeur** | L'étalement stéréo de la réverbération. Des valeurs plus élevées font ressentir l'espace plus large entre les canaux gauche et droit. | 0 à 1 (1.0) |
+| **Dry mix** | Quelle quantité du son original, intact, est conservée. Des valeurs plus élevées laissent plus de signal sec dans le mélange. | 0 à 1 (0.0) |
+| **Wet mix** | Quelle quantité du son réverbéré est ajoutée. Des valeurs plus élevées rendent la réverbération plus forte et plus évidente. | 0 à 3 (1.0) |
+| **Room size** | La taille de l'espace imaginé. Des valeurs plus élevées donnent une queue de réverbération plus longue et plus grande, d'une petite pièce jusqu'à une cathédrale. | 0 à 1 (0.5) |
+| **Damp** | À quelle vitesse les hautes fréquences s'estompent dans la queue. Des valeurs plus élevées rendent la réverbération plus sombre et plus chaude. | 0 à 1 (0.5) |
+| **Width** | L'étalement stéréo de la réverbération. Des valeurs plus élevées font ressentir l'espace plus large entre les canaux gauche et droit. | 0 à 1 (1.0) |
 
 **Préréglages :**
 
@@ -182,18 +182,18 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Mélange humide** | À quel point l'effet wah est fort dans le mélange. Des valeurs plus élevées rendent le filtre balayeur plus évident. | -2 à +2 (1.5) |
+| **Wet mix** | À quel point l'effet wah est fort dans le mélange. Des valeurs plus élevées rendent le filtre balayeur plus évident. | -2 à +2 (1.5) |
 | **Feedback** | Quelle quantité de la sortie est réinjectée dans l'effet. Des valeurs plus élevées rendent le wah plus résonnant et prononcé. | -1 à +1 (0.5) |
-| **Vitesse** | À quelle vitesse le filtre balaie de haut en bas. Des valeurs plus élevées donnent un wah plus rapide et plus rythmé. | 0,1 à 9 Hz (2.0) |
-| **Plage** | Jusqu'où le filtre balaie, en octaves. Des valeurs plus élevées donnent un balayage plus large et plus dramatique. | 0,1 à 9 octaves (4.3) |
-| **Fréquence** | La fréquence de base autour de laquelle le filtre balaie. Des valeurs plus basses sonnent plus profondes ; des valeurs plus élevées sonnent plus brillantes. | 1 à 1000 Hz (50) |
+| **Rate** | À quelle vitesse le filtre balaie de haut en bas. Des valeurs plus élevées donnent un wah plus rapide et plus rythmé. | 0,1 à 9 Hz (2.0) |
+| **Range** | Jusqu'où le filtre balaie, en octaves. Des valeurs plus élevées donnent un balayage plus large et plus dramatique. | 0,1 à 9 octaves (4.3) |
+| **Frequency** | La fréquence de base autour de laquelle le filtre balaie. Des valeurs plus basses sonnent plus profondes ; des valeurs plus élevées sonnent plus brillantes. | 1 à 1000 Hz (50) |
 
 **Préréglages :**
 
 | Préréglage | Ce qu'il fait |
 |---|---|
-| **Classic** | Un balayage wah équilibré et classique. Un bon point de départ pour le funk et le rock. |
-| **Slow** | Un balayage lent et large qui dérive doucement de haut en bas. Idéal pour les nappes et les notes longues. |
+| **Classic Wah** | Un balayage wah équilibré et classique. Un bon point de départ pour le funk et le rock. |
+| **Slow Sweep** | Un balayage lent et large qui dérive doucement de haut en bas. Idéal pour les nappes et les notes longues. |
 | **Funky** | Un balayage rapide et punchy avec beaucoup de mouvement. Ajoute du mordant rythmique aux guitares et aux synthés. |
 | **Deep** | Un balayage profond et large partant d'une basse fréquence. Grand et dramatique. |
 | **Subtle** | Un mouvement doux et discret. Ajoute du caractère sans dominer le son. |
@@ -208,9 +208,9 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
 | **Feedback** | Quelle quantité de la sortie est réinjectée dans l'effet. Des valeurs plus élevées rendent le phaser plus résonnant et prononcé. | -1 à +1 (0.0) |
-| **Vitesse** | À quelle vitesse le filtre balaie de haut en bas. Des valeurs plus élevées donnent un phasing plus rapide et plus rythmé. | 0,1 à 9 Hz (1.0) |
-| **Plage** | Jusqu'où le filtre balaie, en octaves. Des valeurs plus élevées donnent un balayage plus large et plus dramatique. | 0,1 à 9 octaves (4.0) |
-| **Fréquence** | La fréquence de base autour de laquelle le filtre balaie. Des valeurs plus basses sonnent plus profondes ; des valeurs plus élevées sonnent plus brillantes. | 1 à 1000 Hz (100) |
+| **Rate** | À quelle vitesse le filtre balaie de haut en bas. Des valeurs plus élevées donnent un phasing plus rapide et plus rythmé. | 0,1 à 9 Hz (1.0) |
+| **Range** | Jusqu'où le filtre balaie, en octaves. Des valeurs plus élevées donnent un balayage plus large et plus dramatique. | 0,1 à 9 octaves (4.0) |
+| **Frequency** | La fréquence de base autour de laquelle le filtre balaie. Des valeurs plus basses sonnent plus profondes ; des valeurs plus élevées sonnent plus brillantes. | 1 à 1000 Hz (100) |
 
 **Préréglages :**
 
@@ -231,10 +231,10 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Profondeur** | À quel point l'effet de balayage est fort. Des valeurs plus élevées rendent le flanging plus évident. | 0 à 100 % (25) |
+| **Depth** | À quel point l'effet de balayage est fort. Des valeurs plus élevées rendent le flanging plus évident. | 0 à 100 % (25) |
 | **Feedback** | Quelle quantité de la sortie est réinjectée dans l'effet. Des valeurs plus élevées rendent le flanger plus résonnant et métallique. | -99 à +99 % (-50) |
-| **Vitesse** | À quelle vitesse le balayage se déplace de haut en bas. Des valeurs plus élevées donnent un mouvement plus rapide et plus chatoyant. | 0 à 10 Hz (0.25) |
-| **Délai** | Le temps de délai de base sur lequel le balayage est construit. Des valeurs plus élevées donnent un caractère plus profond et plus creux. | 0 à 4 ms (2.0) |
+| **Rate** | À quelle vitesse le balayage se déplace de haut en bas. Des valeurs plus élevées donnent un mouvement plus rapide et plus chatoyant. | 0 à 10 Hz (0.25) |
+| **Delay** | Le temps de délai de base sur lequel le balayage est construit. Des valeurs plus élevées donnent un caractère plus profond et plus creux. | 0 à 4 ms (2.0) |
 
 **Préréglages :**
 
@@ -255,9 +255,9 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Mélange humide** | À quel point les échos sont forts par rapport au son original. Des valeurs plus élevées font davantage ressortir les répétitions. | -2 à +2 (0.6) |
+| **Wet mix** | À quel point les échos sont forts par rapport au son original. Des valeurs plus élevées font davantage ressortir les répétitions. | -2 à +2 (0.6) |
 | **Feedback** | Combien de fois l'écho se répète. Des valeurs plus élevées donnent plus de répétitions qui mettent plus de temps à s'estomper. | -1 à +1 (0.5) |
-| **Délai** | Le temps entre les échos. Des valeurs plus courtes donnent un slap-back serré ; des valeurs plus longues donnent des répétitions espacées. | 0,01 à 2 s (0.4) |
+| **Delay** | Le temps entre les échos. Des valeurs plus courtes donnent un slap-back serré ; des valeurs plus longues donnent des répétitions espacées. | 0,01 à 2 s (0.4) |
 
 **Préréglages :**
 
@@ -267,7 +267,7 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 | **Room** | Un écho court et naturel, comme une petite pièce. Ajoute de l'espace sans étaler le son. |
 | **Tape** | Des répétitions chaudes et moyennes qui s'estompent progressivement, comme un ancien delay à bande. |
 | **Dub** | Des répétitions longues et lourdes avec un feedback fort. Grand, dubby et spacieux. |
-| **Ping Pong** | Les échos rebondissent entre les haut-parleurs gauche et droit pour un large effet stéréo. |
+| **Ping-Pong** | Les échos rebondissent entre les haut-parleurs gauche et droit pour un large effet stéréo. |
 | **Long** | Des répétitions lentes et largement espacées qui traînent loin derrière le son. |
 
 ## Chorus (son plus épais et plus large)
@@ -278,9 +278,9 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Humide/Sec** | Quelle quantité du chorus vous entendez par rapport au son original. Des valeurs plus élevées rendent l'effet plus évident. | 0 à 100 % (50) |
-| **Profondeur** | Jusqu'où la hauteur oscille de haut en bas. Des valeurs plus élevées donnent un son plus épais et plus chatoyant. | 0 à 100 % (25) |
-| **Vitesse** | À quelle vitesse le chatoiement se déplace. Les vitesses plus lentes sonnent douces et luxuriantes ; les plus rapides sonnent plus comme un vibrato. | 0 à 10 Hz (1.1) |
+| **Wet/Dry** | Quelle quantité du chorus vous entendez par rapport au son original. Des valeurs plus élevées rendent l'effet plus évident. | 0 à 100 % (50) |
+| **Depth** | Jusqu'où la hauteur oscille de haut en bas. Des valeurs plus élevées donnent un son plus épais et plus chatoyant. | 0 à 100 % (25) |
+| **Rate** | À quelle vitesse le chatoiement se déplace. Les vitesses plus lentes sonnent douces et luxuriantes ; les plus rapides sonnent plus comme un vibrato. | 0 à 10 Hz (1.1) |
 | **Feedback** | Quelle quantité de l'effet est réinjectée en lui-même. Des valeurs plus élevées rendent le chorus plus résonnant et intense. | -99 à +99 % (25) |
 
 **Préréglages :**
@@ -292,7 +292,7 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 | **Ensemble** | Un chatoiement plein et en couches qui fait sonner un seul instrument comme plusieurs. |
 | **Vibrato** | Entièrement humide avec une vitesse rapide, pour un vibrato oscillant au lieu d'un chorus subtil. |
 | **Wide** | Un chatoiement lent et large qui ouvre l'image stéréo. Spacieux et rêveur. |
-| **Twelve-String** | Un chatoiement brillant et résonnant rappelant une guitare à douze cordes. |
+| **12-String** | Un chatoiement brillant et résonnant rappelant une guitare à douze cordes. |
 
 ## Distortion (grain et mordant)
 
@@ -303,10 +303,10 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
 | **Drive** | À quel point le son est distordu. Des valeurs plus élevées sont plus graveleuses et plus agressives. | 0 à 100 % (15) |
-| **Sortie** | Le niveau de sortie après la distortion. Baissez-le si un réglage lourd devient trop fort. | -60 à 0 dB (-18) |
-| **Tonalité** | Atténue les aigus avant la distortion. Des valeurs plus basses sonnent plus sombres et plus chaudes. | 100 à 8000 Hz (8000) |
-| **Centre** | Sur quelle fréquence la distortion est concentrée. Décale le caractère vers le plus brillant ou le plus sombre. | 100 à 8000 Hz (2400) |
-| **Largeur** | À quel point cette concentration est large. Étroit sonne net et nasillard ; large sonne plein et ouvert. | 100 à 8000 Hz (2400) |
+| **Output** | Le niveau de sortie après la distortion. Baissez-le si un réglage lourd devient trop fort. | -60 à 0 dB (-18) |
+| **Tone** | Atténue les aigus avant la distortion. Des valeurs plus basses sonnent plus sombres et plus chaudes. | 100 à 8000 Hz (8000) |
+| **Center** | Sur quelle fréquence la distortion est concentrée. Décale le caractère vers le plus brillant ou le plus sombre. | 100 à 8000 Hz (2400) |
+| **Width** | À quel point cette concentration est large. Étroit sonne net et nasillard ; large sonne plein et ouvert. | 100 à 8000 Hz (2400) |
 
 **Préréglages :**
 
@@ -318,7 +318,7 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 | **Fuzz** | Un fuzz épais et saturé. Lourd et plein d'harmoniques. |
 | **Metal** | Un son à fort gain, serré et centré sur les médiums pour des sons agressifs et lourds. |
 | **Screamer** | Un overdrive à médiums rehaussés qui perce, comme un tube screamer. |
-| **LoFi** | Une distortion écrasée à bande étroite pour un caractère lo-fi graveleux. |
+| **Lo-Fi** | Une distortion écrasée à bande étroite pour un caractère lo-fi graveleux. |
 
 ## Rotate (stéréo tournoyante)
 
@@ -328,7 +328,7 @@ Vous pouvez aussi régler la **fréquence d'échantillonnage de sortie**, les **
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Vitesse** | À quelle vitesse le son tourne autour du champ stéréo. Les valeurs négatives tournent dans l'autre sens ; zéro le maintient immobile. | -5 à +5 Hz (1.0) |
+| **Rate** | À quelle vitesse le son tourne autour du champ stéréo. Les valeurs négatives tournent dans l'autre sens ; zéro le maintient immobile. | -5 à +5 Hz (1.0) |
 
 **Préréglages :**
 
@@ -347,14 +347,14 @@ Sur des haut-parleurs, chacune de vos oreilles entend à la fois le haut-parleur
 
 Crossfeed corrige cela en mélangeant une petite quantité filtrée de chaque canal dans l'autre, avec un tout petit délai et une atténuation douce des hautes fréquences. Cela se rapproche de la façon dont le son de vrais haut-parleurs atteint vos deux oreilles, y compris la manière dont votre tête ombre légèrement l'oreille éloignée. Le résultat est une image plus naturelle, semblable à des haut-parleurs, qui se situe un peu devant vous au lieu d'être dans votre tête, et cela réduit la fatigue d'écoute lors de longues sessions. Flacbox utilise la célèbre méthode **bs2b (Bauer stereophonic-to-binaural)**, un crossfeed open-source respecté et utilisé par de nombreux lecteurs audiophiles. Vous pouvez en savoir plus sur l'algorithme sur la [page du projet bs2b](https://bs2b.sourceforge.net/).
 
-Le **Cutoff** contrôle à quel point le mélange sonne chaud, et le **Niveau de feed** contrôle à quel point il est fort. Les préréglages couvrent les niveaux bs2b classiques, d'une touche à peine présente jusqu'à un mélange ferme, semblable à des haut-parleurs. Crossfeed est un effet pour casque, donc laissez-le désactivé quand vous écoutez sur des haut-parleurs.
+Le **Cutoff** contrôle à quel point le mélange sonne chaud, et le **Feed level** contrôle à quel point il est fort. Les préréglages couvrent les niveaux bs2b classiques, d'une touche à peine présente jusqu'à un mélange ferme, semblable à des haut-parleurs. Crossfeed est un effet pour casque, donc laissez-le désactivé quand vous écoutez sur des haut-parleurs.
 
 **Curseurs :**
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
 | **Cutoff** | Définit où le mélange entre les canaux commence à s'atténuer. Des valeurs plus basses donnent un effet plus chaud et plus prononcé. | 300 à 2000 Hz (700) |
-| **Niveau de feed** | Contrôle quelle quantité d'un canal se mélange dans l'autre. Des valeurs plus élevées produisent un son plus semblable à des haut-parleurs. | 1 à 15 dB (4.5) |
+| **Feed level** | Contrôle quelle quantité d'un canal se mélange dans l'autre. Des valeurs plus élevées produisent un son plus semblable à des haut-parleurs. | 1 à 15 dB (4.5) |
 
 **Préréglages :**
 
@@ -373,7 +373,7 @@ Au-delà des effets prêts à l'emploi, Flacbox vous laisse construire votre pro
 
 L'**ordre compte** : un filtre avant une distortion sonne différemment du même filtre après elle. Vous pouvez aussi diriger toute la chaîne vers **Tous les canaux**, le **Canal gauche** ou le **Canal droit**.
 
-Ci-dessous se trouve chaque bloc, avec le propre texte de l'application pour chaque curseur et chaque préréglage.
+Ci-dessous se trouvent les blocs les plus utilisés, avec le propre texte de l'application pour chaque curseur et chaque préréglage. L'application propose quelques blocs de plus que ce guide n'en couvre.
 
 ### Gain (ajustement de niveau)
 
@@ -397,7 +397,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
 | **Cutoff** | Définit où le filtre commence à atténuer les aigus. Baissez-le pour assombrir et adoucir le son ; montez-le vers le haut pour ouvrir pleinement. | 20 Hz à 20 kHz (20 kHz) |
-| **Résonance** | Met en valeur les fréquences juste au niveau du cutoff. Gardez-la basse pour une atténuation propre ; montez-la pour un bord pointu et sifflant. | 0,1 à 10 (0.707) |
+| **Resonance** | Met en valeur les fréquences juste au niveau du cutoff. Gardez-la basse pour une atténuation propre ; montez-la pour un bord pointu et sifflant. | 0,1 à 10 (0.707) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -412,7 +412,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
 | **Cutoff** | Définit où le filtre commence à atténuer les graves. Montez-le pour amincir les graves et supprimer le grondement ; baissez-le vers le bas pour ouvrir pleinement. | 20 Hz à 20 kHz (20 Hz) |
-| **Résonance** | Met en valeur les fréquences juste au niveau du cutoff. Gardez-la basse pour une atténuation propre ; montez-la pour un bord pointu et sifflant. | 0,1 à 10 (0.707) |
+| **Resonance** | Met en valeur les fréquences juste au niveau du cutoff. Gardez-la basse pour une atténuation propre ; montez-la pour un bord pointu et sifflant. | 0,1 à 10 (0.707) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -426,8 +426,8 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Centre** | Définit la fréquence que le filtre laisse passer. Tout au-dessus et en dessous est atténué. Balayez-le pour isoler les graves, les médiums ou les aigus. | 20 Hz à 20 kHz (1 kHz) |
-| **Résonance** | Contrôle la largeur de la bande. Des valeurs basses laissent passer une large plage ; montez-la pour resserrer autour du centre pour un son net et résonnant. | 0,1 à 10 (0.707) |
+| **Center** | Définit la fréquence que le filtre laisse passer. Tout au-dessus et en dessous est atténué. Balayez-le pour isoler les graves, les médiums ou les aigus. | 20 Hz à 20 kHz (1 kHz) |
+| **Resonance** | Contrôle la largeur de la bande. Des valeurs basses laissent passer une large plage ; montez-la pour resserrer autour du centre pour un son net et résonnant. | 0,1 à 10 (0.707) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -442,25 +442,25 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Fréquence** | Définit la fréquence que le filtre supprime. Tout au-dessus et en dessous passe. Accordez-le sur un ronflement ou une résonance pour l'éliminer. | 20 Hz à 20 kHz (60 Hz) |
-| **Résonance** | Contrôle la largeur de la coupe. Des valeurs basses creusent une large plage ; montez-la pour ne supprimer qu'une bande ponctuelle et laisser le reste intact. | 0,1 à 10 (8.0) |
+| **Frequency** | Définit la fréquence que le filtre supprime. Tout au-dessus et en dessous passe. Accordez-le sur un ronflement ou une résonance pour l'éliminer. | 20 Hz à 20 kHz (60 Hz) |
+| **Resonance** | Contrôle la largeur de la coupe. Des valeurs basses creusent une large plage ; montez-la pour ne supprimer qu'une bande ponctuelle et laisser le reste intact. | 0,1 à 10 (8.0) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
-| **Mains Hum 60** | Supprime le ronflement électrique de 60 Hz (secteur nord-américain). Un point de départ neutre. |
-| **Mains Hum 50** | Supprime le ronflement électrique de 50 Hz (secteur européen et autres). |
+| **Hum 60 Hz** | Supprime le ronflement électrique de 60 Hz (secteur nord-américain). Un point de départ neutre. |
+| **Hum 50 Hz** | Supprime le ronflement électrique de 50 Hz (secteur européen et autres). |
 | **Rumble** | Coupe un grondement ou une résonance basse fréquence sans amincir tout le bas du spectre. |
 | **Mud** | Creuse la boue des bas-médiums pour un son plus propre et plus clair. |
 | **Boxy** | Supprime une résonance boxy des médiums. |
 | **Harsh** | Apprivoise un pic dur et perçant dans les hauts-médiums. |
 
-### Peaking (bande d'EQ paramétrique)
+### Parametric EQ (bande Peaking)
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Fréquence** | Le centre de la bande à amplifier ou couper. Balayez-le pour trouver la fréquence que vous voulez façonner. | 20 Hz à 20 kHz (1 kHz) |
+| **Frequency** | Le centre de la bande à amplifier ou couper. Balayez-le pour trouver la fréquence que vous voulez façonner. | 20 Hz à 20 kHz (1 kHz) |
 | **Gain** | Quelle quantité amplifier ou couper au centre. Positif élève la bande ; négatif la creuse. | -15 à +15 dB (0) |
-| **Facteur Q** | Définit la largeur de la bande. Des valeurs basses façonnent une large zone ; des valeurs élevées resserrent pour des changements chirurgicaux et ponctuels. | 0,1 à 10 (1.0) |
+| **Q factor** | Définit la largeur de la bande. Des valeurs basses façonnent une large zone ; des valeurs élevées resserrent pour des changements chirurgicaux et ponctuels. | 0,1 à 10 (1.0) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -481,7 +481,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Fréquence** | Définit le coin en dessous duquel le shelf prend effet. Tout en dessous est amplifié ou coupé ensemble. | 20 à 2000 Hz (200) |
+| **Frequency** | Définit le coin en dessous duquel le shelf prend effet. Tout en dessous est amplifié ou coupé ensemble. | 20 à 2000 Hz (200) |
 | **Gain** | Quelle quantité élever ou baisser les graves. Positif ajoute du poids et de la chaleur ; négatif les amincit. | -15 à +15 dB (0) |
 
 | Préréglage | Ce qu'il fait |
@@ -497,7 +497,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Fréquence** | Définit le coin au-dessus duquel le shelf prend effet. Tout au-dessus est amplifié ou coupé ensemble. | 1 à 20 kHz (8 kHz) |
+| **Frequency** | Définit le coin au-dessus duquel le shelf prend effet. Tout au-dessus est amplifié ou coupé ensemble. | 1 à 20 kHz (8 kHz) |
 | **Gain** | Quelle quantité élever ou baisser les aigus. Positif ajoute de la brillance et de l'air ; négatif lisse et assombrit. | -15 à +15 dB (0) |
 
 | Préréglage | Ce qu'il fait |
@@ -527,13 +527,13 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Profondeur de bits** | Définit combien de bits décrivent chaque échantillon. Moins de bits signifie des paliers plus grossiers et plus de bruit de quantification, pour un son numérique croustillant et graveleux. | 1 à 16 bits (16) |
-| **Fréquence d'échantillonnage** | Sous-échantillonne l'audio. À cent pour cent la fréquence est intacte ; baissez-la pour tenir chaque échantillon plus longtemps, ternissant les aigus et ajoutant un bord dur et aliasé. | 1 % à 100 % (100 %) |
+| **Bit depth** | Définit combien de bits décrivent chaque échantillon. Moins de bits signifie des paliers plus grossiers et plus de bruit de quantification, pour un son numérique croustillant et graveleux. | 1 à 16 bits (16) |
+| **Sample rate** | Sous-échantillonne l'audio. À cent pour cent la fréquence est intacte ; baissez-la pour tenir chaque échantillon plus longtemps, ternissant les aigus et ajoutant un bord dur et aliasé. | 1 % à 100 % (100 %) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
 | **Vintage** | Une légère baisse de qualité, comme un ancien échantillonneur numérique. |
-| **LoFi** | Le lo-fi 8 bits classique, à demi-fréquence. Grainé et rétro. |
+| **Lo-Fi** | Le lo-fi 8 bits classique, à demi-fréquence. Grainé et rétro. |
 | **Crunch** | Un écrasement plus lourd avec un bord croustillant audible. |
 | **Gritty** | Grossier et graveleux. Les paliers entre les niveaux sont évidents. |
 | **Destroy** | Réduction extrême. Dur, cassé, à peine reconnaissable. |
@@ -542,7 +542,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Porteuse** | Définit la fréquence du son par lequel le signal est multiplié. Quelques hertz donnent un tremolo oscillant ; des fréquences plus élevées ajoutent des harmoniques métalliques, cristallines et robotiques. | 1 à 4000 Hz (440) |
+| **Carrier** | Définit la fréquence du son par lequel le signal est multiplié. Quelques hertz donnent un tremolo oscillant ; des fréquences plus élevées ajoutent des harmoniques métalliques, cristallines et robotiques. | 1 à 4000 Hz (440) |
 | **Mix** | Mélange le son modulé avec l'original. À zéro pour cent vous n'entendez que le signal sec ; à cent pour cent seulement le son entièrement modulé. | 0 % à 100 % (0 %) |
 
 | Préréglage | Ce qu'il fait |
@@ -557,8 +557,8 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Vitesse** | Définit à quelle vitesse le volume pulse. Les vitesses plus lentes donnent un balancement doux ; les plus rapides donnent un staccato rapide. | 0,1 à 20 Hz (5) |
-| **Profondeur** | Définit de combien le volume baisse à chaque pulsation. À zéro pour cent le niveau est stable ; à cent pour cent il descend jusqu'au silence. | 0 % à 100 % (0 %) |
+| **Rate** | Définit à quelle vitesse le volume pulse. Les vitesses plus lentes donnent un balancement doux ; les plus rapides donnent un staccato rapide. | 0,1 à 20 Hz (5) |
+| **Depth** | Définit de combien le volume baisse à chaque pulsation. À zéro pour cent le niveau est stable ; à cent pour cent il descend jusqu'au silence. | 0 % à 100 % (0 %) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -572,7 +572,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Temps** | Définit l'intervalle avant chaque écho. Les temps courts donnent un slapback serré ; les temps plus longs espacent davantage les répétitions. | 0,01 à 2 s (0.25) |
+| **Time** | Définit l'intervalle avant chaque écho. Les temps courts donnent un slapback serré ; les temps plus longs espacent davantage les répétitions. | 0,01 à 2 s (0.25) |
 | **Feedback** | Définit quelle quantité de chaque écho est réinjectée. Des valeurs basses donnent une seule répétition ; des valeurs plus élevées construisent une longue série d'échos traînante. | 0 à 0,95 (0.4) |
 | **Mix** | Mélange les échos avec l'original. À zéro pour cent vous n'entendez que le signal sec ; à cent pour cent seulement les échos. | 0 % à 100 % (0 %) |
 
@@ -589,7 +589,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 | Réglage | Ce qu'il fait | Plage (par défaut) |
 |---|---|---|
-| **Largeur** | Rétrécit ou élargit l'image stéréo. Zéro pour cent replie en mono, cent pour cent la laisse intacte, et des valeurs plus élevées poussent les côtés plus larges. N'affecte que les pistes stéréo sur la cible Tous les canaux. | 0 % à 200 % (100 %) |
+| **Width** | Rétrécit ou élargit l'image stéréo. Zéro pour cent replie en mono, cent pour cent la laisse intacte, et des valeurs plus élevées poussent les côtés plus larges. N'affecte que les pistes stéréo sur la cible Tous les canaux. | 0 % à 200 % (100 %) |
 
 | Préréglage | Ce qu'il fait |
 |---|---|
@@ -602,7 +602,7 @@ Monte ou baisse le niveau à un point de la chaîne.
 
 ## Comment tout cela fonctionne sous le capot (version simple)
 
-- **Moteurs :** vous en choisissez un dans Paramètres > Lecteur audio > Moteur de lecture : **Standard** (système), **Universal** (FFmpeg) ou **Sound FX** (le **moteur BASS™** d'[Un4seen Developments](https://www.un4seen.com/)). Le moteur que vous choisissez décide quels formats se lisent, et les effets, l'égaliseur et la chaîne DSP ne tournent que dans le moteur Sound FX.
+- **Moteurs :** vous en choisissez un dans Paramètres > Lecteur audio > Général > Moteur de lecture : **Standard** (système), **Universel** (FFmpeg) ou **Effets sonores** (le **moteur BASS™** d'[Un4seen Developments](https://www.un4seen.com/)). Le moteur que vous choisissez décide quels formats se lisent, et les effets et la chaîne DSP ne tournent que dans le moteur Effets sonores. L'égaliseur fonctionne avec tous les moteurs.
 - **Formats :** le moteur BASS™ ajoute FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus et la musique de modules (tracker) en plus des formats système et FFmpeg.
 - **Effets :** l'égaliseur, le compresseur et la plupart des effets utilisent les modules d'effets BASS™. Freeverb est la réverbération Freeverb. Chorus, Flanger et Distortion utilisent des effets classiques de style DirectX avec leurs propres réglages.
 - **Normalisation du volume :** un niveleur de volume **EBU R128** en direct (la norme de volume utilisée en diffusion et en streaming).
@@ -624,7 +624,7 @@ Comme tout cela tourne en direct pendant que la musique joue, les effets :
 - **Plus de basses, proprement :** Égaliseur > Bass Booster, puis baissez le Préamplificateur de 1 à 2 dB. Ou ajoutez un Low Shelf DSP sur Bass Boost.
 - **Volume uniforme sur une liste de lecture mixte :** Normalisation du volume > Standard, plus Compressor > Soft.
 - **Polissage global doux :** Compressor > Transparent, plus Normalisation du volume > Light.
-- **Voix plus claires :** Égaliseur > Vocal Booster, ou un bloc Peaking DSP sur Vocal Boost.
+- **Voix plus claires :** Égaliseur > Vocal Booster, ou un bloc Parametric EQ DSP sur Vocal Boost.
 - **Son plus plein sur les petits haut-parleurs de téléphone :** Égaliseur > Small Speakers.
 
 **Casque**
@@ -642,23 +642,23 @@ Comme tout cela tourne en direct pendant que la musique joue, les effets :
 
 **Résoudre des problèmes**
 
-- **Apprivoiser un enregistrement dur et brillant :** Égaliseur > Treble Reducer, ou un bloc Peaking DSP sur Tame Harsh.
-- **Supprimer le ronflement électrique :** Chaîne DSP > Notch > Mains Hum 60 (ou Mains Hum 50 en Europe).
+- **Apprivoiser un enregistrement dur et brillant :** Égaliseur > Treble Reducer, ou un bloc Parametric EQ DSP sur Tame Harsh.
+- **Supprimer le ronflement électrique :** Chaîne DSP > Notch > Hum 60 Hz (ou Hum 50 Hz en Europe).
 - **Basses plus serrées et plus propres :** High Pass DSP > Tighten, pour couper les graves résonnants.
-- **Moins de résonance dans un mixage riche en basses :** Low Shelf DSP > Trim Bass, ou Peaking > De-Boom.
+- **Moins de résonance dans un mixage riche en basses :** Low Shelf DSP > Trim Bass, ou Parametric EQ > De-Boom.
 
 **Créatif et amusant**
 
 - **Sensation chaude et spacieuse :** Freeverb > Hall, gardé bas.
 - **Guitares rêveuses et spacieuses :** Chorus > Wide, plus Echo > Long.
-- **Rétro lo-fi :** Chaîne DSP > Bit Crusher (LoFi) vers Soft Clip (Warm).
+- **Rétro lo-fi :** Chaîne DSP > Bit Crusher (Lo-Fi) vers Soft Clip (Warm).
 - **Mouvement funky sur les morceaux électroniques :** Auto Wah > Funky, ou Phaser > Fast.
 - **Balayage classique d'avion à réaction :** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Quel moteur sonore Flacbox utilise-t-il ?" closed="true" %}}
-Vous choisissez un Moteur de lecture dans Paramètres > Lecteur audio : Standard (le moteur système d'Apple), Universal (le moteur FFmpeg) ou Sound FX (le moteur BASS™ d'Un4seen Developments, un4seen.com). Le moteur que vous choisissez décide quels formats de fichiers se lisent. Sound FX est celui qui lit des formats supplémentaires comme FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, et la musique MOD ou tracker, et c'est le seul moteur qui fournit les effets en direct, l'égaliseur 10 bandes et la chaîne DSP. Pour utiliser les effets, réglez le Moteur de lecture sur Sound FX.
+Vous choisissez un Moteur de lecture dans Paramètres > Lecteur audio > Général : Standard (le moteur système d'Apple), Universel (le moteur FFmpeg) ou Effets sonores (le moteur BASS™ d'Un4seen Developments, un4seen.com). Le moteur que vous choisissez décide quels formats de fichiers se lisent. Effets sonores est celui qui lit des formats supplémentaires comme FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, et la musique MOD ou tracker, et c'est le seul moteur qui fournit les effets en direct et la chaîne DSP. L'égaliseur 10 bandes fonctionne avec tous les moteurs. Pour utiliser les effets, réglez le Moteur de lecture sur Effets sonores.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox peut-il lire la musique MOD, XM, IT et autre musique tracker ou module ?" closed="true" %}}
@@ -738,7 +738,7 @@ Oui. Les effets tournent dans le moteur BASS™, donc ils s'appliquent aux fichi
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je changer la qualité de sortie audio ?" closed="true" %}}
-Oui. Dans Paramètres > Lecteur audio, vous pouvez régler la fréquence d'échantillonnage de sortie, le nombre de canaux et la taille du tampon pour correspondre à votre casque, vos haut-parleurs ou votre DAC.
+Oui. Dans Paramètres > Lecteur audio > Général, vous pouvez régler la fréquence d'échantillonnage de sortie, le nombre de canaux et la taille du tampon pour correspondre à votre casque, vos haut-parleurs ou votre DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="Quelle est une bonne configuration de départ pour le casque ?" closed="true" %}}

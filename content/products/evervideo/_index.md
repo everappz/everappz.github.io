@@ -316,7 +316,7 @@ Launch Evervideo by tapping its icon on your device’s home screen.<br><br>
 
 **Connect Your Cloud Service**<br>
 • Open the **Files** tab.<br>
-• Select **Connect to cloud storage** from the menu.<br>
+• Select **Connect a cloud storage** from the menu.<br>
 • Choose your desired cloud storage service from the list.<br>
 • Enter your credentials and tap **Done**.<br><br>
 
@@ -339,7 +339,7 @@ You have two options to add video to Evervideo: manual addition or automatic syn
 
 **Automatic Synchronization**<br>
 • Go to the **Settings** -> **Library**.<br>
-• Select **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** to enable automatic synchronization.<br>
+• Select **Cloud storage scan** -> **Selected folders** to enable automatic synchronization.<br>
 • The app scans selected folders, identifies media files, and integrates them into your library.<br><br>
 
 **Explore Your Video Library**<br>
@@ -353,7 +353,7 @@ You have two options to add video to Evervideo: manual addition or automatic syn
 • Adjust metadata sync, personalization, playlists, recents, and favorites.<br><br>
 
 **Enjoy Your Video**<br>
-Once your video is organized, use the top toolbar for quick actions like **Search**, **Play All**, **Shuffle**, and **Continue Playback**.<br><br>
+Once your video is organized, use the top toolbar for quick actions like **Search**, **Play All**, **Shuffle All**, and **Continue Playback**.<br><br>
 
 {{% /ls-details %}}
 
@@ -373,7 +373,7 @@ You can also disconnect the connected cloud accounts in the application and auth
 {{% ls-details title="How do I make a playlist on Evervideo?" closed="true" %}}
 - Open the Playlists section.<br>
 - Tap the "+" button or the "..." button in the top right corner and select "New Playlist."<br>
-- Enter a name for the playlist and tap "Save." The "Add Media Files" dialog will appear.<br>
+- Enter a name for the playlist and tap "Save." The "Add Files" dialog will appear.<br>
 - Select the tracks you want to add to the playlist.<br><br>
 
 {{% /ls-details %}}
@@ -386,7 +386,7 @@ Currently, the application supports the most popular cloud services: iCloud Driv
 {{% ls-details title="How do I enable offline mode in Evervideo?" closed="true" %}}
 - Connect to Cloud Storage:<br>
  • Go to the “Files” tab.<br>
- • Select “Connect to cloud storage” and follow the prompts to connect your desired service.<br><br>
+ • Select “Connect a cloud storage” and follow the prompts to connect your desired service.<br><br>
 
 - Navigate to Media Files Folder:<br>
  • Open the connected cloud storage service and find your media folder.<br><br>
@@ -402,7 +402,7 @@ Currently, the application supports the most popular cloud services: iCloud Driv
  • The app will continuously scan for changes. New files added to the online folder will be automatically downloaded.<br><br>
 
 - Configure Scanning Timeout:<br>
- • Go to “Settings” > “File manager” > “Offline folders” > “Time interval” to set the scanning frequency.<br><br>
+ • Go to “Settings” > “File manager” > “Offline folders synchronization interval” to set the scanning frequency.<br><br>
 
 - Manual Synchronization:<br>
  • To sync manually, go to “Settings” > “File manager” > “Offline folders” > “Synchronized offline folders.”<br>
@@ -411,27 +411,27 @@ Currently, the application supports the most popular cloud services: iCloud Driv
 {{% /ls-details %}}
 
 {{% ls-details title="How to play locally Downloaded videos on iPhone?" closed="true" %}}
-Once you've installed the application, open the "Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open files..." if you need to select several files or "Open folder..." if you want to pick a media folder. The app will scan the folder's content, and all found media files will be selected. Navigate to your media folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
+Once you've installed the application, open the "Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open the files..." if you need to select several files or "Open the folders..." if you want to pick a media folder. The app will scan the folder's content, and all found media files will be selected. Navigate to your media folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
 
 **Adding a Folder to Favorites for Quick Access**<br>
 Simplify the process by adding a folder located on your device to your favorites. This way, you won't need to repeat the steps every time you want to play music. Open the "Files" screen, scroll to the "Quick Access" section, and tap "Favorites" to access the "Favorite Files" screen. Tap the more actions button (three dots) in the top right corner and select "Add Folder." Navigate to your desired folder and tap "Open" to confirm. Your folder will be added to "Favorite Files," providing quick access to your media files.<br><br>
 
 **Importing Local Files to the Library**<br>
-If you prefer to organize your local files within your library, open the "Library" screen, tap the three dots button at the top right corner, and select "+ Add media files". Choose the "Files on this device" menu item, and tap "Open Files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your library, organizing them by metadata.<br><br>
+If you prefer to organize your local files within your library, open the "Library" screen, tap the three dots button at the top right corner, and select "+ Add multimedia files". Choose the "Files on this device" menu item, and tap "Open the files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your library, organizing them by metadata.<br><br>
 
 **Adding Local Files to a Playlist**<br>
-To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Files on this device" option and tap "Open Files...". Select the media files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the tracks order and perform other actions using the more button.<br><br>
+To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Files on this device" option and tap "Open the files...". Select the media files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the tracks order and perform other actions using the more button.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="How can I resume a playlist from where I left off?" closed="true" %}}
-First, ensure "Save Media Player State" is enabled in Settings > Media Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
+First, ensure "Save Playback Queue" is enabled in Settings > Multimedia Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I transfer video to Evervideo from my computer?" closed="true" %}}
 You can connect your computer or personal NAS using SMB, WebDAV, or DLNA protocols. Alternatively, use iTunes File Sharing to transfer media files.<br><br>
 
-To connect a computer using SMB protocol tap "Files" "Connect to cloud storage" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
+To connect a computer using SMB protocol tap "Files" "Connect a cloud storage" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
 
 A full tutorial available here:<br>
 [Transfer your files from the computer to iPhone using SMB protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -477,7 +477,7 @@ This app supports default **system audio codecs** and additional **ffmpeg softwa
 Yes, Evervideo supports NAS connections using **SMB**, **WebDAV**, and **DLNA** protocols.<br><br>
 
 **To connect a NAS using SMB protocol:**<br>
-• Tap **Files** -> **"Connect to cloud storage" → SMB**.<br>
+• Tap **Files** -> **"Connect a cloud storage" → SMB**.<br>
 • Enter the NAS server IP address and shared folder name in this format: `smb://your-ip/shared-folder`<br>
 • Choose protocol version: **Auto**, **SMB1**, or **SMB2**.<br>
 • Enter your login and password (if required).<br>
@@ -552,7 +552,7 @@ Note: Ensure JavaScript is enabled and you're using the latest browser version f
 
   {{< ls-feature-card icon="collection" title="Playlists" subtitle="Create and arrange playlists for videos, music, series, or courses and import M3U / M3U8 / CUE files." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Media Player" subtitle="Control playback, queue, Picture-in-Picture, audio and video tracks, primary and secondary subtitles, and the audio + video equalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Media Player" subtitle="Control playback, queue, Picture-in-Picture, audio and video tracks, embedded and external subtitles, and the audio + video equalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Settings" subtitle="Customize Evervideo’s look, decoder, equalizers, subtitles, widgets, language, passcode, backup, and performance settings." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

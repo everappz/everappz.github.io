@@ -23,7 +23,7 @@ Schließlich entschieden wir uns, unser Wissen und unsere Leidenschaft auf eigen
 - **Leistung und Qualität.** Uns liegen Geschwindigkeit, Stabilität und nützliche Funktionen sehr am Herzen.
 - **Zweckorientierte Funktionen.** Wir verwenden nur bewährte Technologien und Praktiken. Wir vermeiden trendige oder unnötige Funktionen, die nur zu Marketingzwecken existieren. Stattdessen implementieren wir nur das, was wirklich nützlich ist — basierend auf Kundenwünschen und realen Anwendungsfällen.
 - **Barrierefreiheit zählt.** Wir investieren erhebliche Zeit und Mühe, um unsere Apps vollständig barrierefrei zu gestalten, einschließlich voller Unterstützung für VoiceOver und Screenreader-Navigation.
-- **Datenschutz zuerst.** Wir respektieren Ihre Privatsphäre, indem wir Ihnen ermöglichen, alle Analysetools innerhalb unserer Apps zu deaktivieren. Wir befolgen auch hohe Sicherheitsstandards, um sicherzustellen, dass sensible Daten sicher auf Ihrem Gerät gespeichert werden — niemals auf unseren Servern.
+- **Datenschutz zuerst.** Wir respektieren deine Privatsphäre, indem wir dir ermöglichen, alle Analysetools innerhalb unserer Apps zu deaktivieren. Wir befolgen auch hohe Sicherheitsstandards, um sicherzustellen, dass sensible Daten sicher auf deinem Gerät gespeichert werden — niemals auf unseren Servern.
 
 ## Unsere Wirkung
 
@@ -79,12 +79,12 @@ Sie wechselte in die Technologiewelt, angetrieben von einer echten Leidenschaft 
 
 Anna schloss ihr Studium mit Auszeichnung (Matrícula de Honor) in Betriebswirtschaft und Finanzen am Colegio Internacional Lope de Vega ab. Sie besitzt außerdem Zertifikate in Konfliktlösung und Mediation sowie effektiver Geschäftskommunikation. Sie lebt in Alicante, Spanien.
 
-## Kontaktieren Sie uns
+## Kontaktiere uns
 
-Vielen Dank, dass Sie unsere Apps nutzen und unabhängige Entwicklung unterstützen. Wenn Sie Ideen oder Fragen haben, zögern Sie nicht, uns zu [kontaktieren](/contact).
+Vielen Dank, dass du unsere Apps nutzt und unabhängige Entwicklung unterstützt. Wenn du Ideen oder Fragen hast, zögere nicht, uns zu [kontaktieren](/contact).
 
-## Verbinden Sie sich mit uns
+## Vernetze dich mit uns
 
-Abonnieren Sie uns in sozialen Netzwerken, um die aktuellsten Nachrichten, App-Updates, Tipps und nützliche Informationen zu erhalten:
+Abonniere uns in sozialen Netzwerken, um die aktuellsten Nachrichten, App-Updates, Tipps und nützliche Informationen zu erhalten:
 
 {{< ls-social-cards >}}

@@ -38,9 +38,9 @@ keywords: ["Evermusic에 클라우드 서비스 연결", "Google Drive에 파일
 
 업로드가 완료되면 iPhone, iPad 또는 Mac에서 Evermusic, Flacbox 또는 Evertag을 여세요.
 
-### 4.1단계: 연결하기 열기
+### 4.1단계: 연결 열기
 
-**연결하기** 탭을 열고 **클라우드 서비스 연결**을 탭하세요.
+**연결** 탭을 열고 **클라우드 저장소 연결**을 탭하세요.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -89,7 +89,7 @@ Evermusic, Flacbox, Evertag은 Google Drive, Dropbox, OneDrive, Box, MediaFire, 
 {{% /ls-details %}}
 
 {{% ls-details title="여러 클라우드 계정을 동시에 연결할 수 있나요?" closed="true" %}}
-네. 여러 클라우드 서비스와 동일한 제공업체의 여러 계정을 동시에 연결할 수 있습니다. 연결된 모든 계정은 연결하기 탭에 표시되어 쉽게 전환할 수 있습니다.
+네. 여러 클라우드 서비스와 동일한 제공업체의 여러 계정을 동시에 연결할 수 있습니다. 연결된 모든 계정은 연결 탭에 표시되어 쉽게 전환할 수 있습니다.
 {{% /ls-details %}}
 
 {{% ls-details title="다른 앱으로 전환하면 파일을 다시 업로드해야 하나요?" closed="true" %}}
@@ -102,10 +102,10 @@ Evermusic, Flacbox, Evertag은 Google Drive, Dropbox, OneDrive, Box, MediaFire, 
 {{% /ls-details %}}
 
 {{% ls-details title="클라우드 서비스를 연결 해제하거나 설정을 변경하려면 어떻게 하나요?" closed="true" %}}
-앱의 연결하기 탭에서 클라우드 스토리지를 찾아 옆에 있는 **...** 버튼을 탭하세요. 다음 옵션이 표시됩니다:<br>
+앱의 연결 탭에서 클라우드 스토리지를 찾아 옆에 있는 **...** 버튼을 탭하세요. 다음 옵션이 표시됩니다:<br>
 - **이름 변경** -- 클라우드 서비스의 표시 이름 변경<br>
 - **설정** -- 설정 수정 또는 토큰이 만료된 경우 재인증<br>
-- **연결 끊기** -- 연결을 완전히 제거합니다. 이 클라우드 서비스의 모든 노래가 앱의 음악 라이브러리에서 제거되지만, 파일은 서버에 남아 있습니다
+- **연결 해제** -- 연결을 완전히 제거합니다. 이 클라우드 서비스의 모든 노래가 앱의 음악 라이브러리에서 제거되지만, 파일은 서버에 남아 있습니다
 {{% /ls-details %}}
 
 {{% ls-details title="앱의 클라우드 계정 접근 권한을 취소하려면 어떻게 하나요?" closed="true" %}}

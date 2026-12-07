@@ -32,7 +32,7 @@ Per connectar un servei d'emmagatzematge al núvol:
 
 - Aneu a **Connexions**
 
-- Toqueu **Connectar a l'emmagatzematge al núvol**
+- Toqueu **Connectar un emmagatzematge al núvol**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connectar a l'emmagatzematge al núvol" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -98,9 +98,9 @@ Evertag ofereix dos modes d'edició:
 - **Mode de fitxer únic**  
   - Navegueu entre fitxers lliscant cap a l'esquerra o la dreta al carrusel de cobertes.  
 
-- **Mode per lots**  
+- **Mode de lot**  
   - Editeu múltiples fitxers alhora i apliqueu metadades compartides.  
-  - Per activar-lo, desplaceu-vos cap avall i toqueu **Editar diversos fitxers simultàniament**.
+  - Per activar-lo, desplaceu-vos cap avall i toqueu **Editar fitxers simultàniament**.
 
 ## Mode de fitxer únic
 
@@ -129,20 +129,20 @@ Després d'editar, toqueu **Desar** per aplicar els canvis.
 
 Aquí teniu com afegir o actualitzar **lletres no sincronitzades** incrustades als vostres fitxers d'àudio amb l'aplicació Evertag.
 
-### Toqueu el camp de text "Lletres no sincronitzades"
+### Toqueu el camp de text "Lletres"
 
-En mode **Etiquetes esteses**, desplaceu-vos cap avall i toqueu el camp de text **Lletres no sincronitzades**.
+En mode **Etiquetes esteses**, desplaceu-vos cap avall i toqueu el camp de text **Lletres**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Camp de text de lletres no sincronitzades" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Camp de text de lletres" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Els fitxers d'àudio que admeten **etiquetes ID3** (com `.mp3` o `.wav`) us permeten afegir lletres en múltiples idiomes. Si esteu editant un fitxer amb etiquetes ID3, Evertag habilita el suport multiidioma complet.  
-> Per a altres formats (p. ex. FLAC, M4A), només s'admet una única entrada de lletres. Després de tocar el camp **Lletres no sincronitzades**, podreu afegir o editar el contingut de les lletres.
+> Per a altres formats (p. ex. FLAC, M4A), només s'admet una única entrada de lletres. Després de tocar el camp **Lletres**, podreu afegir o editar el contingut de les lletres.
 
 ### Afegir una nova pàgina (només etiquetes ID3)
 
-Si esteu editant etiquetes ID3, la pantalla següent mostrarà un botó **Afegir nova pàgina**. Toqueu-lo per començar a afegir una nova entrada de lletres.
+Si esteu editant etiquetes ID3, la pantalla següent mostrarà un botó **Afegir una nova pàgina**. Toqueu-lo per començar a afegir una nova entrada de lletres.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Afegir nova pàgina de lletres" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

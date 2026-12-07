@@ -24,10 +24,10 @@ authors:
 
 No más actualizaciones manuales de tu biblioteca. El nuevo motor de sincronización escanea automáticamente las carpetas en la nube seleccionadas y actualiza tu biblioteca musical en tiempo real.
 
-- Actívalo en: **Settings → Music Library → Automatic Sync**
-- Selecciona carpetas en **Sync Folder → Change Settings**
-- Elige el modo de sincronización: solo Wi-Fi o Wi-Fi + datos móviles
-- Activa **Background Sync** para actualizaciones automáticas mientras el reproductor está activo (aumenta el consumo de batería)
+- Actívalo en: **Ajustes → Biblioteca → Análisis del almacenamiento en la nube**
+- Selecciona carpetas en **Carpetas en la nube → Seleccionar...**
+- Elige el tipo de red: Wi-Fi o Wi-Fi y datos móviles
+- Activa **Escaneo en segundo plano** para actualizaciones automáticas mientras el reproductor está activo (aumenta el consumo de batería)
 
 Tu colección musical en la nube se mantiene actualizada sin intervención manual.
 
@@ -52,7 +52,7 @@ Reproduce música directamente desde una tarjeta SD o microSD conectada a tu iPh
 - Usa un **Lightning to SD Card Camera Reader Adapter**
 - Inserta la tarjeta y conéctala a tu dispositivo
 - Abre Flacbox -- reconoce la tarjeta automáticamente
-- Navega y reproduce archivos a través de la sección **Services → PowerDrive**
+- Navega y reproduce archivos a través de la sección **Servicios → PowerDrive**
 
 Ideal para ampliar tu biblioteca musical sin usar almacenamiento del dispositivo.
 
@@ -77,7 +77,7 @@ Sí. Conecta una tarjeta SD o microSD usando un Lightning to SD Card Camera Read
 {{% /ls-details %}}
 
 {{% ls-details title="¿Flacbox sincroniza con el almacenamiento en la nube automáticamente?" closed="true" %}}
-Sí. A partir de la versión 1.6, Flacbox puede sincronizar automáticamente tu biblioteca musical desde carpetas en la nube. Activa la sincronización automática en los ajustes y selecciona las carpetas que quieres monitorizar.
+Sí. A partir de la versión 1.6, Flacbox puede sincronizar automáticamente tu biblioteca musical desde carpetas en la nube. Activa Análisis del almacenamiento en la nube en Ajustes → Biblioteca y selecciona las carpetas que quieres monitorizar.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Es personalizable el ecualizador de Flacbox?" closed="true" %}}

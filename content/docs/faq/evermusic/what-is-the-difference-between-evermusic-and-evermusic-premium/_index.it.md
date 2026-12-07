@@ -32,7 +32,7 @@ La versione gratuita dell'applicazione offre un acquisto in-app una tantum a vit
 
  Gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac, utilizzando iCloud per sincronizzare queste informazioni. Se hai la versione Premium sul tuo dispositivo iOS, assicurati di avere installato l'ultima versione e che iCloud sia abilitato. Avvia l'app su iOS e attendi un minuto affinché le informazioni sul tuo acquisto vengano caricate su iCloud.
 
-Puoi anche provare a premere il pulsante "Ripristina acquisti" nelle Impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione a Internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto affinché l'app scarichi le informazioni sull'acquisto da iCloud. La versione Premium dovrebbe attivarsi automaticamente sul tuo Mac.
+Puoi anche provare a premere il pulsante "Ripristinare acquisti" nelle Impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione a Internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto affinché l'app scarichi le informazioni sull'acquisto da iCloud. La versione Premium dovrebbe attivarsi automaticamente sul tuo Mac.
 
 ## Ripristina acquisti
 

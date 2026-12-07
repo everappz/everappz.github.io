@@ -46,7 +46,7 @@ If your audiobooks are stored in a cloud service like iCloud Drive, Google Drive
 
 With Evermusic up and running, it's time to start listening to your audiobooks:
 
-1. Tap the "Music Library" or "Local Files" tab within Evermusic.
+1. Tap the "Library" or "Local Files" tab within Evermusic.
 2. Navigate to the folder or location where your audiobooks are stored.
 3. Browse through your audiobook files and select the one you want to start listening to.
 
@@ -60,7 +60,7 @@ Evermusic offers intuitive playback controls for your audiobooks:
 
 **Skip Forward/Backward:** Use the skip buttons to move forward or backward within the audiobook.
 
-**Skip time buttons:** You can also activate Skip Time buttons by going to Settings > Audio Player > Personalization > Buttons on the Main Screen > Skip Time. Configure the skip time interval in Settings > Audio Player > Personalization > Skip Time Buttons > Time Interval. To enable the Skip Time button on the lock screen, go to Settings > Audio Player > Personalization > Buttons on the Lock Screen > Skip Time.
+**Skip time buttons:** You can also activate Skip Time buttons by going to Settings > Audio Player > Personalization > Actions on the Main Screen > Skip Time Backward / Skip Time Forward. Configure the skip time interval in Settings > Audio Player > Personalization > Skip Time Backward / Skip Time Forward > Time Interval. To enable the Skip Time button on the lock screen, go to Settings > Audio Player > Personalization > Playback Controls on the Lock Screen > Skip Time Backward / Skip Time Forward.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="playback speed screen" caption="Adjust playback speed in Evermusic" width="400" >}}
 
@@ -70,7 +70,7 @@ Evermusic allows you to control the playback speed, letting you listen at your p
 
 ## Step 6: Adjust Playback Controls
 
-Evermusic allows you to customize playback controls in the application settings. Settings > Audio Player > Personalization > Buttons on the Main Screen and Settings > Audio Player > Personalization > Buttons on the Lock screen
+Evermusic allows you to customize playback controls in the application settings. Settings > Audio Player > Personalization > Actions on the Main Screen and Settings > Audio Player > Personalization > Playback Controls on the Lock Screen
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="audio player personalization screen" caption="Customize playback control buttons" width="400" >}}
 
@@ -104,11 +104,11 @@ Evermusic also offers a convenient "Continue Playback" feature, which saves your
 Here's how to do it:
 
 1. Open Evermusic and navigate to the settings by going to "Audio Player" > "General."
-2. Look for the options labeled "Save Playback Position" and "Save Audio Player State."
+2. Look for the options labeled "Save Playback Position" and "Save Playback Queue."
 
 **Save Playback Position:** This option saves the playback progress for individual files and displays this progress on the main screen.
 
-**Save Audio Player State:** This option saves and restores the player state for folders, playlists, albums, artists, genres, and composers.
+**Save Playback Queue:** This option saves your playback queue before you close the application, so you can restore the last saved queue later by tapping the play button.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="audio player settings screen" caption="Settings for continue playback" width="400" >}}
 
@@ -123,7 +123,7 @@ To restore the audiobook playback progress, simply tap on the "Continue Playback
 For added convenience and organization, consider creating playlists within Evermusic for your audiobooks. You can group your audiobooks by genre, author, or series. Here's how:
 
 1. Tap the "Playlists" tab within Evermusic.
-2. Select "Create Playlist" and give it a name (e.g., "Mystery Audiobooks").
+2. Tap the plus (+) button, select "New Playlist" and give it a name (e.g., "Mystery Audiobooks").
 3. Add your desired audiobook files to the playlist.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="playlist detail screen" caption="Audiobook playlists for easy organization" width="400" >}}
@@ -166,7 +166,7 @@ Yes. Evermusic saves audio bookmarks in the file's metadata, so they transfer au
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evermusic remember where I stopped listening?" closed="true" %}}
-Yes. Enable "Save Playback Position" and "Save Audio Player State" in Settings > Audio Player > General. The app saves and restores your exact position between sessions.
+Yes. Enable "Save Playback Position" and "Save Playback Queue" in Settings > Audio Player > General. The app saves and restores your exact position between sessions.
 {{% /ls-details %}}
 
 {{% ls-details title="Can I adjust audiobook playback speed?" closed="true" %}}

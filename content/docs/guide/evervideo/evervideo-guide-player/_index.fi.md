@@ -2,7 +2,7 @@
 title: "Mediasoitin"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Opi käyttämään Evervideo-mediasoitinta iPhonella, iPadilla ja Macilla. Picture-in-Picture, laitteistokiihdytetty H.264/HEVC-dekoodaus, ääni- ja videotaajuuskorjaimet, ensisijaiset ja toissijaiset tekstitykset, ääni- ja videoraitojen valinta, videon skaalaus ja pyöritys, toistonopeus, uniajastin, AirPlay 2, Google Chromecast, RTSP-virrat ja kompakti aina näytöllä oleva soitin."
+description: "Opi käyttämään Evervideo-mediasoitinta iPhonella, iPadilla ja Macilla. Kuva kuvassa, laitteistokiihdytetty H.264/HEVC-dekoodaus, ääni- ja videotaajuuskorjaimet, upotetut ja ulkoiset tekstitykset, ääni- ja videoraitojen valinta, videon skaalaus ja pyöritys, toistonopeus, uniajastin, AirPlay 2, Google Chromecast, RTSP-virrat ja kompakti aina näytöllä oleva soitin."
 keywords: [
   "Evervideo soitin-opas", "videosoittimen asetukset", "Evervideo taajuuskorjain",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -54,16 +54,16 @@ Soittimen näytön alareunassa näet Toista-, Tauko-, Seuraava- ja Edellinen-pai
 
 Napauta toistopainiketta siirtyäksesi toistotilojen välillä:
 
-- **Toista kaikki** — toistaa jokaisen videon jonossasi.
-- **Toista yksi** — toistaa vain nykyisen videon.
-- **Pysäytä lopussa** — keskeyttää nykyisen videon päättyessä.
-- **Ei toistoa** — toistaa jonon kerran ilman toistoa.
+- **Jatkuva toisto: Kaikki** — toistaa jokaisen videon jonossasi.
+- **Jatkuva toisto: Yksi** — toistaa vain nykyisen videon.
+- **Jatkuva toisto: Pysäytä** — toisto pysähtyy, kun jono päättyy.
+- **Jatkuva toisto: Poistettu käytöstä** — mitään jonon videota ei toisteta uudelleen.
 
-Käytä **Sekoitus**-painiketta jonon videoiden järjestyksen satunnaistamiseen.
+Käytä **Sekoita**-painiketta jonon videoiden järjestyksen satunnaistamiseen.
 
 ## Picture-in-Picture (PiP)
 
-iPhonella ja iPadilla Evervideo tukee täysin Picture-in-Picture (PiP) -toimintoa. Napauta PiP-kuvaketta soittimen näytöllä tai yksinkertaisesti pyyhkäise Evervideo taustalle — video jatkaa toistamista kelluvassa ikkunassa kaikkien muiden sovellusten yläpuolella. Vedä kelluva ikkuna mihin tahansa kulmaan; nipistä muuttaaksesi kokoa; napauta kerran esittääksesi toisto- / tauko- / ohituskontrollit; napauta pientä laajennuspainiketta palataksesi koko Evervideo-sovellukseen.
+iPhonella ja iPadilla Evervideo tukee täysin Kuva kuvassa (PiP) -toimintoa. Napauta PiP-kuvaketta soittimen näytöllä tai yksinkertaisesti pyyhkäise Evervideo taustalle — video jatkaa toistamista kelluvassa ikkunassa kaikkien muiden sovellusten yläpuolella. Vedä kelluva ikkuna mihin tahansa kulmaan; nipistä muuttaaksesi kokoa; napauta kerran esittääksesi toisto- / tauko- / ohituskontrollit; napauta pientä laajennuspainiketta palataksesi koko Evervideo-sovellukseen.
 
 PiP toimii kaikilla videoformaateilla, joita Evervideo toistaa, mukaan lukien pilvistä suoratoistettavat tiedostot ja RTSP-virrat. PiP jatkuu myös puhelimen ollessa lukittuna (Automaattinen lukitus -asetuksesta riippuen).
 
@@ -85,30 +85,30 @@ Google Cast -käyttäjille soittimessa näkyy Cast-kuvake. Napauta sitä valitak
 
 ## RTSP Live-Virrat
 
-Evervideo voi toistaa RTSP-lähteitä suoraan — IP-kamerat, oven kamerat, IPTV-virrat, lähetysvirrat ja mikä tahansa muu `rtsp://`-osoite. Lisää virta RTSP-yhteytenä kohdassa Tiedostot → Online-linkit → Lisää linkki, napauta sitä sitten aloittaaksesi katselun. RTSP-virrat toimivat Picture-in-Picturessa, kompaktissa soittimessa ja ne lähetetään AirPlay 2:lla ja Chromecastilla aivan kuin tavallinen video.
+Evervideo voi toistaa RTSP-lähteitä suoraan — IP-kamerat, oven kamerat, IPTV-virrat, lähetysvirrat ja mikä tahansa muu `rtsp://`-osoite. Lisää virta RTSP-yhteytenä kohdassa Tiedostot → Online-linkit → Lisää linkki, napauta sitä sitten aloittaaksesi katselun. RTSP-virrat toimivat Kuva kuvassa -tilassa, kompaktissa soittimessa ja ne lähetetään AirPlay 2:lla ja Chromecastilla aivan kuin tavallinen video.
 
 ## Ääniraitatun Valinta
 
-Videoille, joissa on useita ääniraitoja (kommentaari, vaihtoehtoiset dubbaukset, ohjaajan raita), napauta soittimen Lisää toimintoja -painiketta ja valitse Ääniraita — valitse sitten haluamasi raita. Tämä on välttämätöntä vieraskielisille elokuville, BDMV / MKV -tiedostoille useilla dubbauksiolla ja ohjeelliselle sisällölle kommentaariraidoilla.
+Videoille, joissa on useita ääniraitoja (kommentaari, vaihtoehtoiset dubbaukset, ohjaajan raita), napauta soittimen Ääni- ja videoasetukset -painiketta, avaa Ääni-välilehti ja valitse Ääniraita — valitse sitten haluamasi raita. Tämä on välttämätöntä vieraskielisille elokuville, BDMV / MKV -tiedostoille useilla dubbauksiolla ja ohjeelliselle sisällölle kommentaariraidoilla.
 
 ## Videoraitatun Valinta
 
-Jotkin videotiedostot sisältävät useita videoströömejä (monikulmaiset Blu-rayt, vaihtoehtoiset leikkaukset). Valitse Videoraita Lisää toimintoja -valikosta vaihtaaksesi niiden välillä toiston aikana.
+Jotkin videotiedostot sisältävät useita videoströömejä (monikulmaiset Blu-rayt, vaihtoehtoiset leikkaukset). Valitse Videoraita kohdassa Ääni- ja videoasetukset → Video vaihtaaksesi niiden välillä toiston aikana.
 
 ## Tekstitykset — Sisäiset ja Ulkoiset
 
 Evervideo antaa sinulle tarkkarajaisen hallinnan tekstityksistä:
 
 - **Tekstitysraita** — valitse tiedostoon upotettujen raitojen joukosta.
-- **Ulkoiset tekstitystiedostot** — lataa `.srt`, `.vtt`, `.ass` tai `.ssa` -tiedostoja laitteeltasi, iCloud Drivesta tai mistä tahansa yhdistetystä pilvipalvelusta.
+- **Tekstitystiedosto** — lataa `.srt`, `.vtt`, `.ass` tai `.ssa` -tiedostoja laitteeltasi, iCloud Drivesta tai mistä tahansa yhdistetystä pilvipalvelusta.
 - **Libass-renderöinti** — edistynyt ASS / SSA -tyyli (fontit, värit, sijainnit, karaoke-efektit) renderöidään oikein sisällytetyn libass-kirjaston ansiosta.
-- **Fontinvalinta** — valitse mukautettu fontti ensisijaisille tekstityksille ja erillinen fontti toisijaisille. Sisällytetyt fontit sekä kaikki laitteellesi asennetut fontit ovat käytettävissä.
+- **Tekstityksen fonttikoko** — valitse tekstitysten näyttämiseen käytettävä fonttikoko.
 
-Voit määrittää kaiken tämän kohdassa Asetukset → Tekstitykset ennen toistoa tai käyttää Lisää toimintoja → Tekstitykset soittimesta vaihtaaksesi lennosta.
+Voit määrittää kaiken tämän kohdassa Asetukset → Multimediasoitin → Tekstitykset ennen toistoa tai käyttää Ääni- ja videoasetukset → Tekstitykset soittimesta vaihtaaksesi lennosta.
 
 ## Äänentaajuuskorjain
 
-Evervideo sisältää täyden äänentaajuuskorjaimen videon ääniraitojen virittämiseen kuulokkeille, kaiuttimille tai hi-fi-järjestelmällesi. Napauta taajuuskorjaimen kuvaketta äänenvoimakkuusnäkymässä (tai Äänentaajuuskorjain-toimintoa soittimen Lisää toimintoja -valikossa), ota taajuuskorjain käyttöön oikeassa yläkulmassa olevalla kytkimellä ja valitse joko esiasetus tai vedä kaistaliukusäätimiä luodaksesi oman esiasemuksen. Mukautettuja esiasemuksia voidaan viedä ja tuoda jakamiseksi eri laitteiden välillä tai varmuuskopiointiin.
+Evervideo sisältää täyden äänentaajuuskorjaimen videon ääniraitojen virittämiseen kuulokkeille, kaiuttimille tai hi-fi-järjestelmällesi. Napauta taajuuskorjaimen kuvaketta äänenvoimakkuusnäkymässä (tai Ääni- ja videoasetukset → Ääni → Äänentaajuuskorjain), ota taajuuskorjain käyttöön oikeassa yläkulmassa olevalla kytkimellä ja valitse joko esiasetus tai vedä kaistaliukusäätimiä luodaksesi oman esiasemuksen. Mukautettuja esiasemuksia voidaan viedä ja tuoda jakamiseksi eri laitteiden välillä tai varmuuskopiointiin.
 
 ## Videotaajuuskorjain
 
@@ -122,22 +122,22 @@ Kuvan virittämistä varten Evervideo tarjoaa erillisen videotaajuuskorjaimen �
 
 Valitse kuinka video täyttää näytön:
 
-- **Sovita** — säilytä alkuperäinen kuvasuhde; mustat palkit tarvittaessa.
-- **Täytä** — täytä koko näyttö, leikata video tarvittaessa.
-- **Venytä** — venytä video täyttämään näyttö, vääristäen tarvittaessa.
+- **Sovita näyttöön** — säilytä alkuperäinen kuvasuhde; mustat palkit tarvittaessa.
+- **Täytä näyttö** — täytä koko näyttö, leikata video tarvittaessa.
+- **Venytä täyttämään** — venytä video täyttämään näyttö, vääristäen tarvittaessa.
 - **Alkuperäinen** — säilytä natiivi resoluutio 1:1.
 
 ## Videon Pyöritys
 
-Väärällä suunnistuksella tallennetuille videoille valitse **Lisää toimintoja → Pyöritys** ja valitse **0°**, **90°**, **180°** tai **270°** kuvan kiertämiseen poistumatta soittimesta.
+Väärällä suunnistuksella tallennetuille videoille valitse **Ääni- ja videoasetukset → Video → Videon kiertotila** ja valitse **0°**, **90°**, **180°** tai **270°** kuvan kiertämiseen poistumatta soittimesta.
 
 ## Laitteistodekoodaus (H.264 ja HEVC)
 
-Kohdassa Asetukset → Soitin → Video voit ottaa käyttöön / poistaa käytöstä Laitteistodekoodaus H.264 ja Laitteistodekoodaus H.265 (HEVC) itsenäisesti. Laitteistodekoodaus on nopeampaa, kuluttaa vähemmän akkua ja toimii viileämmin — mutta harvinaisissa tapauksissa (vioittuneet tiedostot, eksoottiset profiilit) saatat joutua poistamaan laitteistodekoodauksen käytöstä ja palaamaan ohjelmistopohjaisen FFmpeg-dekoodauksen käyttöön. Evervideo mahdollistaa sen tiedostokohtaisesti soittimen Lisää toimintoja -valikosta.
+Evervideo dekoodaa H.264:n ja HEVC:n laitteistolla tuetuilla laitteilla ja käyttää FFmpeg-ohjelmistodekoodausta kaikelle muulle. Laitteistodekoodaus on nopeampaa, kuluttaa vähemmän akkua ja toimii viileämmin. Sen vaihtamiseen ei ole asetusta — Evervideo valitsee dekooderin automaattisesti tiedoston ja laitteen perusteella.
 
 ## VR 360° -näkymä
 
-Evervideo sisältää VR / 360° -näkymän sfäärisiä videotiedostoja varten. Toistettaessa 360°-videota voit vetää katsoaksesi ympärillesi, nipistä zoomattaksesi, ja Evervideo vääristää renderöinnin reaaliajassa.
+Katsoaksesi 360° pallovideoita avaa soittimessa **Ääni- ja videoasetukset → Video → Videonäyttötila** ja valitse **VR-tila** — laitteen kääntäminen muuttaa katselukulmaa. Valitse **VR Box -tila** jakaaksesi näytön VR-laseja varten tai **Vakiotila** palataksesi tavalliseen tasonäkymään. Sama vaihtoehto on saatavilla kohdassa **Asetukset → Multimediasoitin → Video**.
 
 ## Toistonopeus
 
@@ -157,7 +157,7 @@ Nähdäksesi soittimen jonon, napauta jono-painiketta soittimessa. Jokaisella jo
 
 ## Uniajastin
 
-Avaa Asetukset → Soitin → Uniajastin, ota se käyttöön ja valitse kuinka kauan haluat toiston jatkuvan ennen automaattista pysähtymistä. Voit myös lisätä Uniajastin-painikkeen suoraan soittimen päänäyttöön kohdassa Asetukset → Soitin → Personointi → Päänäytön toiminnot.
+Avaa Asetukset → Multimediasoitin → Uniajastin, ota se käyttöön ja valitse kuinka kauan haluat toiston jatkuvan ennen automaattista pysähtymistä. Voit myös lisätä Uniajastin-painikkeen suoraan soittimen päänäyttöön kohdassa Asetukset → Multimediasoitin → Personointi → Toiminnot päänäytössä.
 
 ## Soittimen Kirjanmerkit
 
@@ -171,16 +171,11 @@ Napauta soittimen Lisää toimintoja "..." -painiketta päästäksesi lisätoimi
 - **Haku** — etsi tiettyä videota jonosta.
 - **Kirjanmerkit** — katso ja hyppää kirjanmerkkeihin.
 - **Nopeus** — säädä toistonopeutta.
-- **Äskettäin** — äskettäin toistetut videot.
+- **Viimeisimmät** — äskettäin toistetut videot.
 - **Suosikit** — suosikki-videot.
 - **Äänentaajuuskorjain** — aktivoi äänentaajuuskorjain.
-- **Videotaajuuskorjain** — aktivoi videotaajuuskorjain.
-- **Ääniraita** — valitse äänivirta.
-- **Videoraita** — valitse videovirta.
-- **Tekstitykset** — ensisijainen / toissijainen raita, ulkoinen tiedosto, fontti.
-- **Pyöritys** — pyöritä kuvaa 0° / 90° / 180° / 270°.
-- **Skaalausmoodi** — Sovita / Täytä / Venytä / Alkuperäinen.
-- **Picture-in-Picture** — siirry PiP-tilaan.
+- **Ääni- ja videoasetukset** — oletuksena painike soittimen päänäytöllä (se siirtyy Lisää toimintoja -valikkoon, jos poistat sen päänäytöltä). Sen välilehdillä **Video**, **Ääni**, **Tekstitykset**, **Laitteet** ja **Yleinen** ovat videotaajuuskorjain, ääni-, video- ja tekstitysraidan valinta, tekstitystiedosto ja fonttikoko, videon kiertotila ja videon skaalaustila.
+- **Ota Kuva kuvassa käyttöön** — siirry PiP-tilaan.
 - **AirPlay** / **Chromecast** — lähetä laitteelle.
 - **Uniajastin** — aseta ajastin toiston pysäyttämiseksi.
 - **Tallenna jono soittolistana** — tallenna nykyinen jono uutena soittolistana.
@@ -196,18 +191,18 @@ Napauta soittimen Lisää toimintoja "..." -painiketta päästäksesi lisätoimi
 
 Koko soittimen asetuspuu on dokumentoitu [Asetukset-oppaassa](/docs/guide/evervideo/evervideo-guide-settings/). Eniten käytetyt osiot:
 
-- **Yleinen** — Toistotila, sekoitustila, tallenna soittimen tila, tallenna toistosijainti, hypyn aikavälit.
-- **Video** — Laitteistodekoodaus H.264 / HEVC, videotaajuuskorjain, skaalausmoodi, pyöritys, näyttötila, suositellut FPS, suositeltu pikselimuoto, VR-näkymä.
+- **Yleinen** — Jatkuva toisto, Sekoita, Tiedoston lataaminen, Tallenna toistopaikka, Tallenna toistojono.
+- **Video** — Videoraita, videotaajuuskorjain, videon skaalaustila, videon kiertotila, videonäyttötila, ensisijainen kuvataajuus.
 - **Ääni** — Äänentaajuuskorjain, näytteenottotaajuus, kanavat, IO-puskurin kesto, sekamoodi.
-- **Tekstitykset** — Ensisijainen / toissijainen raita, ulkoisen tiedoston valinta, fontti, toissijainen fontti.
+- **Tekstitykset** — Tekstitysraita, tekstitystiedosto, tekstityksen fonttikoko.
 - **Laitteet** (iOS) — AirPlay / Chromecast.
-- **Personointi** — Soittimen asettelun tyyli (Minimal / Alareuna / Antique / Classical), päänäytön toiminnot, lukitusnäytön kontrollit.
-- **Toistovälimuisti** — levyvälimuisti sujuvampaa suoratoistoa varten.
+- **Personointi** — Multimedia-soittimen näyttötyyli (Ylhäältä kohdistettu / Keskitetty / Alareunaan kohdistettu / Minimalistinen tyyli), toiminnot päänäytössä, toiston säätimet lukitusnäytöllä, siirry eteenpäin / taaksepäin.
+- **Toiston välimuisti** — levyvälimuisti sujuvampaa suoratoistoa varten.
 - **Uniajastin** — automaattinen pysäytys.
 
 ## Esteettömyys
 
-Evervideo on täysin käytettävissä VoiceOverin kanssa. Jokaisella komponentilla on hyvin suunniteltu tunniste ja kuvaus. Kun VoiceOver on aktiivinen, sovellus vaihtaa Tekstitilaan, jotta vain merkitykselliset elementit näkyvät — parantaen navigointinopeutta ja selkeyttä. Voit myös ottaa Tekstitilan käyttöön kohdassa Asetukset → Esteettömyys → Tekstimoodi.
+Evervideo on täysin käytettävissä VoiceOverin kanssa. Jokaisella komponentilla on hyvin suunniteltu tunniste ja kuvaus. Kun VoiceOver on aktiivinen, sovellus vaihtaa Tekstimuoto-tilaan, jotta vain merkitykselliset elementit näkyvät — parantaen navigointinopeutta ja selkeyttä. Voit myös ottaa tekstimuodon käyttöön kohdassa Asetukset → Käyttöapu → Tekstimuoto.
 
 ### Liukusäätimien Säätäminen VoiceOverin Kanssa
 

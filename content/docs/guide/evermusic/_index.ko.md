@@ -33,7 +33,7 @@ Evermusic는 나만의 클라우드 음악 스트리밍 시스템을 구축할 �
 - **자체 호스팅 서버 및 미디어 라이브러리:** Plex · Jellyfin · Emby · Subsonic(모든 Subsonic 호환 서버 포함 — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud(공유 API를 통한 Owncloud 포함) · Synology Drive · QNAP.
 - **NAS 및 파일 공유 프로토콜:** SMB (SMB1, SMB2, Auto) · WebDAV (HTTP / HTTPS) · FTP / FTPS · SFTP (SSH 파일 전송 프로토콜, 비밀번호 또는 공개키 인증) · NFS · DLNA / UPnP (재생 및 다운로드). Apple Time Capsule, Synology, QNAP, WD My Cloud Home, Buffalo, 모든 Linux Samba / NFS / SSH 호스트, 또는 Mac이나 Windows PC의 공유 폴더와 함께 작동합니다.
 - **S3 호환 오브젝트 스토리지:** AWS S3 · Backblaze B2 · Wasabi · Cloudflare R2 · MinIO · DigitalOcean Spaces · Linode Object Storage · IBM Cloud Object Storage · 모든 S3 API 엔드포인트.
-- **로컬 네트워크 검색:** 사용 가능한 장치 섹션은 Wi-Fi의 모든 Bonjour / mDNS 장치를 자동으로 나열합니다 — Plex, Jellyfin, Emby 서버, Synology, QNAP, 드라이브가 연결된 AirPort 라우터, Time Capsule — IP를 입력하지 않고 탭하여 연결할 수 있습니다.
+- **로컬 네트워크 검색:** 사용 가능한 기기 섹션은 Wi-Fi의 모든 Bonjour / mDNS 장치를 자동으로 나열합니다 — Plex, Jellyfin, Emby 서버, Synology, QNAP, 드라이브가 연결된 AirPort 라우터, Time Capsule — IP를 입력하지 않고 탭하여 연결할 수 있습니다.
 - **장치 및 외부 소스:** iPod / Apple Music 라이브러리(비 DRM 트랙), 시스템 파일 앱의 파일(다른 앱, 외부 SSD, 마운트된 폴더), Apple 인증 카드 리더 및 iXpand Flash Drive를 통한 USB 플래시 드라이브, Wi-Fi Drive(데스크톱 브라우저에서 드래그 앤 드롭), USB 케이블을 통한 iTunes / Finder File Sharing.
 
 단 하나의 앱에 30개 이상의 소스 유형이 있습니다. 음악이 클라우드에 있으면, 모든 기기에서 동일한 라이브러리로 언제 어디서나 재생할 수 있습니다. 백업 및 복원을 통해 전체 라이브러리를 단일 파일로 스냅샷하고 몇 초 내에 다른 iPhone, iPad, 또는 Mac으로 가져올 수 있습니다.
@@ -60,7 +60,7 @@ Evermusic에는 iPod 스타일 프리셋(Acoustic, Bass Booster, Classical, Danc
 
 ### 오디오북에 최적
 
-오디오북, 팟캐스트, 또는 강의를 듣는다면 Evermusic이 완벽합니다. 트랙당 여러 북마크를 추가하고, 마지막 위치에서 자동으로 재개하고, 재생 속도를 0.02×에서 3×로 변경하고(정밀 슬라이더 모드 포함), 사용자 정의 간격으로 수면 타이머를 설정하고, 같은 화면에서 댓글, 내장된 가사, LRC 파일을 볼 수 있습니다.
+오디오북, 팟캐스트, 또는 강의를 듣는다면 Evermusic이 완벽합니다. 트랙당 여러 북마크를 추가하고, 마지막 위치에서 자동으로 재개하고, 재생 속도를 0.02×에서 3×로 변경하고(정밀 슬라이더 모드 포함), 사용자 정의 간격으로 수면 타이머를 설정하고, 같은 화면에서 코멘트, 내장된 가사, LRC 파일을 볼 수 있습니다.
 
 ### 어디서나 작동
 
@@ -74,7 +74,7 @@ Evermusic에는 iPod 스타일 프리셋(Acoustic, Bass Booster, Classical, Danc
 {{< cards >}}
   {{< ls-card icon="location-marker" title="탐색" subtitle="iPhone의 탭 바 또는 iPad와 Mac의 왼쪽 메뉴를 사용하여 Evermusic를 탐색하는 방법을 알아보세요." link="/docs/guide/evermusic/evermusic-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="연결하기" subtitle="클라우드 계정을 연결하고 내장 파일 관리자를 사용하여 온라인 파일을 관리하세요." link="/docs/guide/evermusic/evermusic-guide-connections" >}}
+  {{< ls-card icon="cloud" title="연결" subtitle="클라우드 계정을 연결하고 내장 파일 관리자를 사용하여 온라인 파일을 관리하세요." link="/docs/guide/evermusic/evermusic-guide-connections" >}}
 
   {{< ls-card icon="collection" title="음악 라이브러리" subtitle="음악 라이브러리에서 트랙, 앨범, 아티스트를 정리하고 탐색하세요." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 

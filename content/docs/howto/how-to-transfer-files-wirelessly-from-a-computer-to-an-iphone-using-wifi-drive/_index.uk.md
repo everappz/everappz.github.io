@@ -24,7 +24,7 @@ Wi-Fi Drive -- це найпростіший спосіб передачі фа�
 
 1. Відкрийте будь-який з наших додатків, наприклад [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo).
 
-2. Запустіть додаток > перейдіть до "З'єднання" > "Комп'ютер" > "Підключитися через Wi-Fi".
+2. Запустіть додаток > перейдіть до "З'єднання" > "Комп'ютер" > "Підключити за допомогою Wi-Fi".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Wi-Fi Drive Connect Screen" width="400" >}}
 

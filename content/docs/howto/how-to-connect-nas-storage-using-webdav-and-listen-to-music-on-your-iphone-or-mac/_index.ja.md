@@ -54,11 +54,11 @@ WebDAVを使用してNASストレージに接続し、音楽ライブラリをiP
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusicの接続タブ" width="600" >}}
 
-2. 自動接続の場合、**利用可能なデバイス**セクションでSynology NASを見つけ、タップして接続します。
+2. 自動接続の場合、**ローカルネットワーク**セクションの**利用可能なデバイス**をタップし、Synology NASを見つけてタップして接続します。
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="利用可能なデバイスリスト" width="600" >}}
 
-3. 手動接続の場合、**クラウドサービスに接続**を選択し、**WebDAV**を選びます。サーバーアドレスを次の形式で入力します：PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER（例：[https://192.168.18.137:5006](https://192.168.18.137:5006)）。
+3. 手動接続の場合、**クラウドストレージを接続する**を選択し、**WebDAV**を選びます。サーバーアドレスを次の形式で入力します：PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER（例：[https://192.168.18.137:5006](https://192.168.18.137:5006)）。
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="手動WebDAV設定" width="600" >}}
 
@@ -66,7 +66,7 @@ WebDAVを使用してNASストレージに接続し、音楽ライブラリをiP
 
 ## ステップ6：音楽をナビゲートして再生
 
-1. 接続すると、デバイスが**接続されたアクセサリー**リストに表示されます。
+1. 接続すると、サーバーが**クラウドストレージ**セクションに表示されます。
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Evermusicの接続済みデバイス" width="600" >}}
 
@@ -76,8 +76,8 @@ WebDAVを使用してNASストレージに接続し、音楽ライブラリをiP
 
 ## ステップ7：接続したクラウドフォルダを音楽ライブラリに追加
 
-1. アプリの**音楽ライブラリ**セクションを開きます。
-2. **音楽を追加**を選択し、**接続**を選びます。
+1. アプリの**ライブラリ**セクションを開きます。
+2. **その他のアクション**ボタンをタップし、**ファイルを追加する**を選択して**接続**を選びます。
 3. 接続したNASサーバーを選択し、**ミュージック**フォルダを選びます。**完了**をタップします。
 4. アプリが音楽フォルダをスキャンし、サポートされているオーディオファイルを音楽ライブラリに追加します。メタデータが読み込まれ、トラックがアルバム、アーティスト、ジャンルごとにグループ化されます。
 

@@ -14,7 +14,7 @@ readingTime: 2
 
 ## Introducción
 
-En este tutorial, aprenderemos cómo editar las etiquetas de audio en iPhone o Mac usando el editor de etiquetas integrado en la app Evermusic o Flacbox. Evermusic y Flacbox te permiten conectarte a tus servicios de almacenamiento en la nube como Dropbox, Google Drive, OneDrive, e incluso tu computadora de casa, TimeCapsule o NAS. Con la capacidad de descargar canciones, álbumes y artistas para reproducción sin conexión, tu música siempre está al alcance de tu mano.
+En este tutorial, aprenderemos cómo editar las etiquetas de audio en iPhone o Mac usando el editor de etiquetas integrado en la app Evermusic o Flacbox. Evermusic y Flacbox te permiten conectarte a tus servicios de almacenamiento en la nube como Dropbox, Google Drive, OneDrive, e incluso tu ordenador de casa, TimeCapsule o NAS. Con la capacidad de descargar canciones, álbumes y artistas para reproducción sin conexión, tu música siempre está al alcance de tu mano.
 
 Cuando importas canciones a tu biblioteca musical, se agrupan inteligentemente por artistas, álbumes y géneros. Esto hace vital mantener actualizados los metadatos de tus canciones. Con metadatos precisos, puedes localizar cualquier canción, álbum o artista en tu biblioteca musical.
 
@@ -60,7 +60,7 @@ Espera mientras el archivo se descarga a la caché y aparece la pantalla de edic
 
 ## Editar etiquetas  
 
-En la pantalla 'Editor de etiquetas', modifica los campos de metadatos como Título, Artista, Álbum, Año, Comentario, Número de pista, Género.   
+En la pantalla 'Editor de etiquetas de audio', modifica los campos de metadatos como Título, Artista, Álbum, Año, Comentario, Número de pista, Género.   
 
 Una vez que hayas terminado de editar, toca el botón 'Guardar' para guardar tus cambios.
 
@@ -70,7 +70,7 @@ Una vez que hayas terminado de editar, toca el botón 'Guardar' para guardar tus
 
 ## Autocompletado inteligente  
 
-También puedes utilizar la función de autocompletado inteligente tocando el botón 'Búsqueda automática de etiquetas de audio'. Esto ayuda a corregir errores ortográficos y agregar información faltante. Imagina que solo recuerdas el artista y el nombre de la pista pero no el nombre del álbum — simplemente completa los campos conocidos (se permiten errores) y toca el botón 'Búsqueda automática de etiquetas de audio'. La app usará una base de datos en línea para encontrar las etiquetas faltantes y llenar los vacíos.
+También puedes utilizar la función de autocompletado inteligente tocando el botón 'Búsqueda automática de etiquetas de audio'. Esto ayuda a corregir errores ortográficos y añadir información faltante. Imagina que solo recuerdas el artista y el nombre de la pista pero no el nombre del álbum — simplemente completa los campos conocidos (se permiten errores) y toca el botón 'Búsqueda automática de etiquetas de audio'. La app usará una base de datos en línea para encontrar las etiquetas faltantes y llenar los vacíos.
 
 ## Subida automática  
 
@@ -94,7 +94,7 @@ Puedes editar etiquetas de audio para archivos almacenados **directamente en tu 
 {{< ls-card title="" subtitle="Conectar carpeta externa" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connect_external_folder.webp" >}}
 {{< /cards >}}
 
-- Después de agregar la carpeta, tócala para ver los archivos dentro.
+- Después de añadir la carpeta, tócala para ver los archivos dentro.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Contenido de carpeta externa" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
@@ -116,7 +116,7 @@ Puedes editar etiquetas de audio para archivos almacenados **directamente en tu 
 
 Para cambiar la portada de un álbum:
 
-1. Toca el **ícono de cámara** en el carrusel de artwork.  
+1. Toca el **icono de cámara** en el carrusel de artwork.  
 2. Elige la ubicación de la imagen: Archivos locales, Nube, Descargas o Biblioteca de fotos.  
 3. Selecciona una imagen para aplicar como portada.
 
@@ -139,7 +139,7 @@ La app usa la base de datos MusicBrainz — una de las bases de datos de etiquet
 
 ### Buscar artwork del álbum
 
-Usa los metadatos para buscar en la web el artwork correcto del álbum. Una vez encontrado, guarda la imagen en tus **Fotos** usando el menú contextual del sistema. Luego, regresa al editor de etiquetas, toca el ícono de cámara, ve a **Biblioteca de fotos** y selecciona la imagen guardada. La app la establecerá como portada de tu archivo de audio. Puedes ajustar cómo se escalan las imágenes de portada en los ajustes de la app.
+Usa los metadatos para buscar en la web el artwork correcto del álbum. Una vez encontrado, guarda la imagen en tus **Fotos** usando el menú contextual del sistema. Luego, vuelve al editor de etiquetas, toca el icono de cámara, ve a **Biblioteca de fotos** y selecciona la imagen guardada. La app la establecerá como portada de tu archivo de audio. Puedes ajustar cómo se escalan las imágenes de portada en los ajustes de la app.
 
 ### Normalizar codificación
 
@@ -151,7 +151,7 @@ Borrar todos los campos de metadatos de un archivo. Útil cuando se empieza desd
 
 ## Ajustes del editor de etiquetas
 
-Navega a **Ajustes → Editor de etiquetas** para personalizar el comportamiento.
+Navega a **Ajustes → Editor de etiquetas de audio** para personalizar el comportamiento.
 
 ### Escalado de portada del álbum
 
@@ -167,17 +167,17 @@ Preguntar antes de aplicar cambios de metadatos a archivos en la nube.
 - **Actualizar automáticamente los metadatos del archivo**  
 Guardar cambios de metadatos en el archivo en la nube automáticamente después de editar.
 
-- **No actualizar los metadatos del archivo**  
+- **No actualizar metadatos del archivo**  
 Omitir la actualización de archivos en la nube — los cambios se aplicarán solo localmente.
 
 ### Editar archivos en línea
 
 Elige qué sucede con las copias locales descargadas de archivos en la nube después de editar:
 
-- **Siempre eliminar archivo descargado**  
+- **Eliminar siempre archivo descargado**  
   Eliminar la copia local después de guardar los cambios.
 
-- **No eliminar archivo descargado**  
+- **No eliminar el archivo descargado**  
   Mantener el archivo descargado en tu dispositivo después de editar.
 
 ### Botones de pantalla principal

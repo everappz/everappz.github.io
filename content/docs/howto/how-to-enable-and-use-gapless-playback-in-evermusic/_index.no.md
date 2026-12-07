@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Kort oppsummert:** Åpne **Innstillinger > Lydspiller > Sømløs avspilling** og slå bryteren **PÅ**. Fra da av spilles sanger av uten pause, klikk eller tikk mellom dem. Evermusic forhåndsbufrer og dekoder neste spor mens det nåværende fortsatt spilles, og overleverer så mellom lydsamplene på en kontinuerlig buffer, slik at overgangen er helt sømløs. Det er ekte sømløs avspilling med samplenøyaktighet, ikke en crossfade.
+**Kort oppsummert:** Åpne **Innstillinger > Lydavspiller > Sømløs avspilling** og slå bryteren **PÅ**. Fra da av spilles sanger av uten pause, klikk eller tikk mellom dem. Evermusic forhåndsbufrer og dekoder neste spor mens det nåværende fortsatt spilles, og overleverer så mellom lydsamplene på en kontinuerlig buffer, slik at overgangen er helt sømløs. Det er ekte sømløs avspilling med samplenøyaktighet, ikke en crossfade.
 
 ## Hva er sømløs avspilling?
 
@@ -30,7 +30,7 @@ Sømløs avspilling er **av som standard**, så du slår det på én gang og det
 
 1. Åpne **Evermusic**.
 2. Gå til fanen **Innstillinger**.
-3. Trykk på **Lydspiller**.
+3. Trykk på **Lydavspiller**.
 4. Trykk på **Sømløs avspilling**.
 5. Slå bryteren **Sømløs avspilling** **PÅ**.
 

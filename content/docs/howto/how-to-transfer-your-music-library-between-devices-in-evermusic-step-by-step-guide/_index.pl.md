@@ -89,7 +89,7 @@ Dotknij **Pokaż plik**, aby wyświetlić plik kopii zapasowej w katalogu **Doku
 
 2. Dotknij przycisku **Więcej akcji** (trzy kropki) obok pliku kopii zapasowej i wybierz **Pobierz**.
 
-3. Utwórz folder **Backup** na drugim urządzeniu, aby przechowywać pobrane pliki. Potwierdź wybór, dotykając **Zrobione**.
+3. Utwórz folder **Backup** na drugim urządzeniu, aby przechowywać pobrane pliki. Potwierdź wybór, dotykając **Gotowe**.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -98,7 +98,7 @@ Dotknij **Pokaż plik**, aby wyświetlić plik kopii zapasowej w katalogu **Doku
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Użyj opcji **Wybrać**, aby zaznaczyć pliki, a następnie dotknij **Więcej akcji > Pobierz**. Zapisz je w odpowiednim folderze na drugim urządzeniu, aby zachować tę samą strukturę katalogów.
+- Użyj opcji **Wybierz**, aby zaznaczyć pliki, a następnie dotknij **Więcej akcji > Pobierz**. Zapisz je w odpowiednim folderze na drugim urządzeniu, aby zachować tę samą strukturę katalogów.
 
 Celem jest przeniesienie wszystkich plików z pierwszego urządzenia na bieżące urządzenie, zapewniając identyczną strukturę folderów. W ten sposób linki w bibliotece muzycznej i listach odtwarzania pozostaną nienaruszone. Zauważ, że pliki lokalne przechowywane poza katalogiem Dokumenty aplikacji na pierwszym urządzeniu muszą zostać przeniesione osobno. Ponieważ aplikacja nie może uzyskać dostępu do tych plików w trybie Wi-Fi Drive, musisz użyć aplikacji Pliki systemowe do ich transferu.
 
@@ -108,7 +108,7 @@ Celem jest przeniesienie wszystkich plików z pierwszego urządzenia na bieżąc
 
 1. Na drugim urządzeniu przejdź do sekcji **Pliki lokalne** (lub karty **Pobrania** na iPadzie/Macu).
 
-2. Dotknij przycisku **Aktywność transferu** w lewym górnym rogu, aby monitorować kolejkę transferu.
+2. Dotknij przycisku **Transfer plików** w lewym górnym rogu, aby monitorować kolejkę transferu.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Celem jest przeniesienie wszystkich plików z pierwszego urządzenia na bieżąc
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Sprawdź sekcje **Listy odtwarzania** lub **Biblioteka muzyczna**, aby zweryfikować przywracanie.
+Sprawdź sekcje **Playlisty** lub **Biblioteka**, aby zweryfikować przywracanie.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Sprawdź sekcje **Listy odtwarzania** lub **Biblioteka muzyczna**, aby zweryfiko
 
 1. Aby uzyskać najlepsze rezultaty, ponownie zindeksuj bibliotekę, aby upewnić się, że wszystkie pliki zostały pomyślnie wykryte.
 
-2. Przejdź do **Ustawienia > Biblioteka muzyczna > Synchronizacja muzyki offline** i wybierz **Rozpocznij skanowanie folderów lokalnych**.
+2. Przejdź do **Ustawienia > Biblioteka > Skanowanie pamięci lokalnej** i wybierz **Rozpocznij skanowanie**.
 
 Wykonując te kroki, pomyślnie przeniesiesz bibliotekę muzyczną, listy odtwarzania i ustawienia na inne urządzenie. Jeśli napotkasz jakiekolwiek problemy, nie wahaj się skontaktować z pomocą techniczną.
 

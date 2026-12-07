@@ -32,7 +32,7 @@ Pe ecranul următor, alegeți locația fișierului. Opțiunile acceptate includ:
 
 ![selectare locație fișier](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Să selectăm stocarea cloud conectată și să deschidem folderul care conține fișierul listei de redare. Extensiile de fișier acceptate pentru liste de redare includ M3U, M3U8 și CUE. Selectați fișierul listei de redare și atingeți 'Finalizat' pentru a confirma selecția.
+Să selectăm stocarea cloud conectată și să deschidem folderul care conține fișierul listei de redare. Extensiile de fișier acceptate pentru liste de redare includ M3U, M3U8 și CUE. Selectați fișierul listei de redare și atingeți 'OK' pentru a confirma selecția.
 
 ![selectare fișier M3U](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Cu toate acestea, dacă doriți să importați o listă de redare situată pe di
 
 Din cauza politicilor de securitate, aplicația poate accesa doar fișierul pe care îl selectați folosind selectorul de fișiere al sistemului. Cu toate acestea, fișierul listei de redare poate include link-uri către alte fișiere media de pe dispozitivul dvs. Pentru a importa o listă de redare de pe dispozitiv, trebuie să selectați un folder care conține atât fișierul listei de redare, cât și toate fișierele media asociate. În acest caz, aplicația va scana folderul selectat, va găsi fișierul listei de redare, va construi lista de piese și o va importa în biblioteca muzicală.
 
-În plus, puteți importa mai multe liste de redare simultan atingând butonul "Mai multe acțiuni" și selectând "Importare liste de redare dintr-un folder". Aplicația va scana conținutul folderului, va găsi fișierele de liste de redare acceptate și le va importa în bibliotecă.
+În plus, puteți importa mai multe liste de redare simultan atingând butonul "Mai multe acțiuni" și selectând "Importați lista de redare" și selectând mai multe fișiere de liste de redare.
 
 ## Întrebări frecvente
 
@@ -97,7 +97,7 @@ Fișierul listei de redare trebuie să conțină căi corecte către fișierele 
 {{% /ls-details %}}
 
 {{% ls-details title="Pot importa mai multe liste de redare simultan?" closed="true" %}}
-Da. Folosiți butonul Mai multe acțiuni și selectați "Importare liste de redare dintr-un folder". Aplicația scanează folderul pentru toate fișierele de liste de redare acceptate și le importă într-un singur pas.
+Da. Folosiți butonul Mai multe acțiuni, selectați "Importați lista de redare" și selectați mai multe fișiere de liste de redare. Aplicația le importă pe toate într-un singur pas.
 {{% /ls-details %}}
 
 {{% ls-details title="Trebuie să creez listele de redare manual?" closed="true" %}}

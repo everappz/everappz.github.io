@@ -50,7 +50,7 @@ Ako vidite uređaj koji ne prepoznajete:
 1. Na zaslonu Dijeljenje pronađite ga pod **Tko je povezan**.
 2. Dodirnite njegov gumb za više radnji i odaberite **Blokiraj ovaj uređaj**.
 
-Blokirani uređaji navedeni su u **Postavke → Dijeljenje → Pristup → Blokirani uređaji**, gdje jedan možete **odblokirati** ili **Odblokirati sve**. Blokiranje prati uređaj čak i ako se njegova mrežna adresa promijeni (za veze Preglednik, Računalo i TV).
+Blokirani uređaji navedeni su u **Postavke → Dijeljenje → Pristup → Blokirani uređaji**, gdje jedan možete **odblokirati** ili **Odblokiraj sve uređaje**. Blokiranje prati uređaj čak i ako se njegova mrežna adresa promijeni (za veze Preglednik, Računalo i TV).
 
 ## Smeće u odnosu na trajno brisanje
 

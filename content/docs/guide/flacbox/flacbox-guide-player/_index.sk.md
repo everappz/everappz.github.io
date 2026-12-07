@@ -36,16 +36,16 @@ To pokrýva prakticky každý moderný stratový a bezstratový formát, ktorý 
 
 ## Ovládacie prvky prehrávania
 
-V dolnej časti obrazovky prehrávača uvidíte tlačidlá Prehrať, Pozastaviť, Ďalšia skladba a Predchádzajúca skladba. Sú tu tiež voliteľné tlačidlá Ďalších 30 sek a Predchádzajúcich 30 sek, ktoré môžete povoliť v nastaveniach aplikácie (praktické pre audioknihy). Rýchle pretočenie dopredu alebo dozadu dosiahnete podržaním tlačidiel Ďalší / Predchádzajúci. Ak chcete preskočiť na konkrétnu časť skladby, potiahnite posúvač prehrávania.
+V dolnej časti obrazovky prehrávača uvidíte tlačidlá Prehrať, Pozastaviť, Ďalšia skladba a Predchádzajúca skladba. Sú tu tiež voliteľné tlačidlá Preskočiť čas dopredu a Preskočiť čas späť, ktoré môžete povoliť v nastaveniach aplikácie (praktické pre audioknihy). Rýchle pretočenie dopredu alebo dozadu dosiahnete podržaním tlačidiel Ďalší / Predchádzajúci. Ak chcete preskočiť na konkrétnu časť skladby, potiahnite posúvač prehrávania.
 
 ## Opakovanie a zamiešanie
 
 Klepnutím na tlačidlo opakovania cyklicky prechádzajte režimmi opakovania:
 
-- **Opakovať všetko** — opakuje všetky skladby vo fronte.
-- **Opakovať jednu** — opakuje iba aktuálnu skladbu.
-- **Zastaviť opakovanie** — pozastaví sa, keď sa skončí aktuálna skladba.
-- **Neopakovať** — prehrá frontu jedenkrát bez opakovania.
+- **Opakovať: Všetko** — opakuje všetky skladby vo fronte.
+- **Opakovať: Jeden** — opakuje iba aktuálnu skladbu.
+- **Opakovať: Zastaviť** — pozastaví sa, keď sa skončí aktuálna skladba.
+- **Opakovať: Deaktivované** — prehrá frontu jedenkrát bez opakovania.
 
 Pomocou tlačidla **Zamiešať** náhodne upravte poradie skladieb vo fronte.
 
@@ -61,9 +61,9 @@ Pre používateľov Google Cast sa ikona **Cast** zobrazí v dolnej časti prehr
 
 Pre AirPlay hľadajte tlačidlo **AirPlay** v dolnej časti prehrávača. Klepnite naň a vyberte zariadenie na streamovanie. Flacbox podporuje **AirPlay 2**, takže môžete prehrávať na viacerých HomePod, Apple TV alebo reproduktoroch kompatibilných s AirPlay 2 súčasne.
 
-## Audio ekvalizér
+## Zvukový ekvalizér
 
-Flacbox obsahuje **10-pásmový ekvalizér** s predvoľbami v štýle iPod. Klepnite na Ekvalizér v zobrazení hlasitosti, potom ho zapnite v pravom hornom rohu. Môžete použiť predvoľby ako Acoustic a Bass Booster alebo nastaviť každé frekvenčné pásmo pomocou posúvačov. Vytvárajte vlastné predvoľby, ukladajte ich pod ľubovoľným názvom a zvyšujte celkovú hlasitosť preamplifik átorom. Máme podrobnejšie pokyny na používanie ekvalizéra [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox obsahuje **10-pásmový ekvalizér** s predvoľbami v štýle iPod. Klepnite na Zvukový ekvalizér v zobrazení hlasitosti, potom ho zapnite v pravom hornom rohu. Môžete použiť predvoľby ako Acoustic a Bass Booster alebo nastaviť každé frekvenčné pásmo pomocou posúvačov. Vytvárajte vlastné predvoľby, ukladajte ich pod ľubovoľným názvom a zvyšujte celkovú hlasitosť preamplifik átorom. Máme podrobnejšie pokyny na používanie ekvalizéra [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — ekvalizér audio prehrávača" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -74,8 +74,8 @@ Flacbox obsahuje **10-pásmový ekvalizér** s predvoľbami v štýle iPod. Klep
 Pre niektoré štýly prehrávača existuje vyhradená lišta nástrojov v hornej časti prehrávača na celú obrazovku. Táto lišta nástrojov obsahuje tri užitočné tlačidlá:
 
 - **Hľadať** — rýchle vyhľadanie konkrétnej skladby vo fronte prehrávača.
-- **Ovládanie rýchlosti prehrávania** — nastavte rýchlosť prehrávania od 0,02× do 3,00×. Ideálne pre audioknihy, podcasty a prednášky. Klepnutím na Normálne obnovíte predvolenú rýchlosť.
-- **Audio záložky** — vytvárajte viacero záložiek na skladbu. Máme úplné pokyny na používanie záložiek [tu](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Rýchlosť** — nastavte rýchlosť prehrávania od 0,02× do 3,00×. Ideálne pre audioknihy, podcasty a prednášky. Klepnutím na Normálne obnovíte predvolenú rýchlosť.
+- **Záložky** — vytvárajte viacero záložiek na skladbu. Máme úplné pokyny na používanie záložiek [tu](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Fronta prehrávača
 
@@ -92,8 +92,8 @@ Ak chcete zobraziť komentáre k skladbe a vložené texty, ako aj súbory LRC, 
 1. Otvorte **Nastavenia**.
 2. Prejdite na **Audio prehrávač**.
 3. Vyberte **Personalizácia**.
-4. Klepnite na **Tlačidlá na hlavnej obrazovke**.
-5. Povoľte **Komentáre**.
+4. Klepnite na **Akcie na hlavnej obrazovke**.
+5. Povoľte **Text piesne**.
 
 Potom klepnite niekoľkokrát na tlačidlo fronty prehrávača v dolnej časti obrazovky, aby ste prepínali z pohľadu na obal / frontu na pohľad komentárov. Na obrazovke Komentáre posuňte doprava, aby ste prepínali medzi **Komentármi**, **Vloženými textami** a **Súborom LRC**. Úplné pokyny sú dostupné [tu](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -105,18 +105,18 @@ Potom klepnite niekoľkokrát na tlačidlo fronty prehrávača v dolnej časti o
 
 Každá skladba vo fronte audio prehrávača má ponuku s ďalšími akciami, dostupnú klepnutím na tlačidlo s tromi bodkami pri názve skladby.
 
-- **Prehrať ďalej** — pridá skladbu na začiatok fronty prehrávača.
-- **Pridať do prehrávača** — zaradí skladbu do prehrávača, s možnosťou vytvorenia nového.
-- **Pridať k obľúbeným** — označí skladbu ako obľúbenú pre rýchly prístup.
-- **Stiahnuť** — uloží skladbu do lokálnych súborov, zobrazí sa na karte **Lokálne súbory** a v sekcii **Offline hudba**.
-- **Upraviť audio tagy** — otvorí zabudovaný editor audio tagov na opravu chýbajúcich metadát, pričom modifikuje skladbu v úložisku.
+- **Prehrať ako ďalšie** — pridá skladbu na začiatok fronty prehrávača.
+- **Pridať do zoznamu skladieb** — zaradí skladbu do zoznamu skladieb, s možnosťou vytvorenia nového.
+- **Pridať medzi obľúbené** — označí skladbu ako obľúbenú pre rýchly prístup.
+- **Stiahnuť** — uloží skladbu do lokálnych súborov, zobrazí sa na karte **Miestne súbory** a v sekcii **Súbory v tejto aplikácii**.
+- **Upraviť audio značky** — otvorí zabudovaný editor audio tagov na opravu chýbajúcich metadát, pričom modifikuje skladbu v úložisku.
 - **Zobraziť v priečinku** — odhalí priečinok, kde je uložený zvukový súbor.
 - **Zobraziť vo Finderi** — pre súbory importované z Mac odhalí priečinok, kde sa nachádza zvukový súbor na Mac.
 - **Otvoriť v** — exportuje zvukový súbor do inej aplikácie.
-- **Vymazať z fronty** — odstráni vybranú skladbu z fronty audio prehrávača.
-- **Vymazať z cloudovej služby** — vymaže skladbu z hudobnej knižnice aj cloudového úložiska. **Táto akcia je nezvratná.**
-- **Vymazať z lokálnych súborov** — vymaže skladbu z hudobnej knižnice aj lokálneho úložiska. **Táto akcia je nezvratná.**
-- **Vymazať z hudobnej knižnice** — vymaže skladbu z hudobnej knižnice, pričom súbor zostáva v úložisku.
+- **Odstrániť z frontu** — odstráni vybranú skladbu z fronty audio prehrávača.
+- **Odstrániť z cloudového úložiska** — vymaže skladbu z hudobnej knižnice aj cloudového úložiska. **Táto akcia je nezvratná.**
+- **Odstrániť z miestnych súborov** — vymaže skladbu z hudobnej knižnice aj lokálneho úložiska. **Táto akcia je nezvratná.**
+- **Odstrániť z knižnice** — vymaže skladbu z hudobnej knižnice, pričom súbor zostáva v úložisku.
 
 Rovnaké možnosti sú dostupné pre aktuálne prehrávanú položku vo fronte audio prehrávača, ku ktorej môžete pristupovať klepnutím na ikonu **Viac akcií** pri názve skladby.
 
@@ -131,14 +131,14 @@ Klepnutím na tlačidlo **Viac akcií** „..." na ľavej strane názvu aktuáln
 - **Pokračovať v prehrávaní** — obnoví prehrávanie tam, kde ste skončili, vrátane fronty a pozície média. Obzvlášť užitočné pre audioknihy. Aktivuje sa v nastaveniach aplikácie.
 - **Hľadať** — rýchle vyhľadanie konkrétnej skladby vo fronte audio prehrávača.
 - **Záložky** — zobrazte zoznam vytvorených audio záložiek.
-- **Komentáre** — zobrazte komentáre k skladbe a vložené texty, ako aj súbory LRC. Úplné pokyny [tu](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Text piesne** — zobrazte komentáre k skladbe a vložené texty, ako aj súbory LRC. Úplné pokyny [tu](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Rýchlosť** — nastavte rýchlosť prehrávania podľa svojich preferencií.
 - **Nedávne** — prístup k zoznamu nedávno prehraných skladieb.
 - **Obľúbené** — pozrite si zbierku obľúbených skladieb.
-- **Audio ekvalizér** — aktivujte audio ekvalizér.
+- **Zvukový ekvalizér** — aktivujte audio ekvalizér.
 - **Časovač spánku** — nastavte časovač na automatické zastavenie prehrávania po uplynutí určeného intervalu. Skvelé pre chvíle, keď chcete zaspať pri hudbe.
 - **Uložiť frontu do prehrávača** — uložte aktuálnu frontu audio prehrávača ako nový prehrávač.
-- **Vymazať frontu** — vyčistí frontu prehrávača a zastaví prehrávanie.
+- **Odstrániť frontu** — vyčistí frontu prehrávača a zastaví prehrávanie.
 - **Nastavenia** — prístup k nastaveniam audio prehrávača.
 - **Pomocník** — nájdite pomoc a návod.
 
@@ -170,7 +170,7 @@ Na obrazovke prehrávača klepnite na tri bodky pre prístup k Nedávnym a Obľ�
 
 ## Apple CarPlay (iPhone)
 
-Pripojte iPhone k autu cez USB alebo bezdrôtový Apple CarPlay a Flacbox sa zobrazí na domovskej obrazovke CarPlay, pripravený na bezpečné prehrávanie hudby počas jazdy. Rozhranie CarPlay obsahuje vyhradené karty pre Knižnicu, Pripojenia, Lokálne súbory a Nastavenia, s ovládacími prvkami prehrávania, zamiešaním, opakovaním, správou fronty a audio ekvalizérom — všetko bez zdvíhania telefónu. Zážitok CarPlay ďalej konfigurujte v Nastavenia → CarPlay — možnosti zoradenia, stránkovanie, farba gradientu ikon ponuky, či sa načítavajú obrázky, a možnosť automatického pozastavenia prehrávania pri pripojení CarPlay.
+Pripojte iPhone k autu cez USB alebo bezdrôtový Apple CarPlay a Flacbox sa zobrazí na domovskej obrazovke CarPlay, pripravený na bezpečné prehrávanie hudby počas jazdy. Rozhranie CarPlay obsahuje vyhradené karty pre Knižnicu, Pripojenia, Lokálne súbory a Nastavenia, s ovládacími prvkami prehrávania, zamiešaním, opakovaním, správou fronty a audio ekvalizérom — všetko bez zdvíhania telefónu. Zážitok CarPlay ďalej konfigurujte v Nastavenia → CarPlay — možnosti zoradenia, stránkovanie, farebná schéma, či sa načítavajú obrázky, a možnosť automatického pozastavenia prehrávania pri pripojení CarPlay.
 
 [Prečítajte si úplného sprievodcu CarPlay](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox podporuje widgety domovskej obrazovky a zamknutej obrazovky iOS, takže 
 
 ## Okno mini prehrávača (len Mac)
 
-Používatelia Mac môžu používať kompaktný mini prehrávač, ktorý zostáva vždy navrchu. Presuňte kurzor na pravý dolný okraj okna Flacbox, zmenšite ho na minimálnu veľkosť a klepnite na tlačidlo zbaliť. Udržujte ho nad každým iným oknom výberom Okno → Zobraziť okno vždy navrchu v paneli ponúk — ideálne na udržanie ovládacích prvkov hudby viditeľných počas práce v inej aplikácii.
+Používatelia Mac môžu používať kompaktný mini prehrávač, ktorý zostáva vždy navrchu. Presuňte kurzor na pravý dolný okraj okna Flacbox, zmenšite ho na minimálnu veľkosť a klepnite na tlačidlo zbaliť. Udržujte ho nad každým iným oknom výberom Okno → Zobrazovať okná vždy navrchu v paneli ponúk — ideálne na udržanie ovládacích prvkov hudby viditeľných počas práce v inej aplikácii.
 
 ## Klávesové skratky (len Mac)
 
@@ -198,43 +198,44 @@ Ak chcete získať prístup k nastaveniam, klepnite na tlačidlo Viac na obrazov
 
 Tieto nastavenia pokrývajú základné aspekty audio prehrávača vrátane fronty prehrávania, audio výstupu a uloženia stavu prehrávača.
 
-- **Režim opakovania** — vyberte, ako sa audio prehrávač správa, keď sa skončí skladba:
-  - **Opakovať všetko** — znova prehrá všetky skladby vo fronte.
-  - **Opakovať jednu** — opakuje iba aktuálnu skladbu.
-  - **Zastaviť opakovanie** — pozastaví prehrávanie, keď sa skončí aktuálna skladba.
-  - **Neopakovať** — umožňuje prehrávacej fronte prehrávať bez opakovania.
-- **Režim zamiešania** — náhodne upraví poradie skladieb vo fronte. Môžete ho **Vypnúť** alebo **Zapnúť**.
-- **Audio kodek** — vyberte audio engine použitý na prehrávanie:
-  - **Systémový kodek + FFmpeg** — uprednostňuje systémový audio kodek tam, kde je to možné, čím zvyšuje kompatibilitu a stabilitu. Korekcia výšky tónu a nastavenia vzorkovacej frekvencie audio výstupu môžu byť v tomto režime obmedzené.
-  - **FFmpeg** — vynúti kodek FFmpeg pre všetky zvukové súbory, čo vám umožní upravovať korekciu výšky tónu a vzorkovaciu frekvenciu audio výstupu.
-- **Vzorkovacia frekvencia audio výstupu** — nastavte vzorkovaciu frekvenciu audio výstupu na optimalizáciu kvality zvuku, obzvlášť užitočné s externým DAC. Dostupné hodnoty: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** a **96 kHz**.
+- **Opakovať** — vyberte, ako sa audio prehrávač správa, keď sa skončí skladba:
+  - **Všetko** — znova prehrá všetky skladby vo fronte.
+  - **Jeden** — opakuje iba aktuálnu skladbu.
+  - **Zastaviť** — pozastaví prehrávanie, keď sa skončí aktuálna skladba.
+  - **Deaktivované** — umožňuje prehrávacej fronte prehrávať bez opakovania.
+- **Zamiešať** — náhodne upraví poradie skladieb vo fronte. Prepínač zapnite (**Aktivované**) alebo vypnite (**Deaktivované**).
+- **Prehrávací modul** — vyberte audio engine použitý na prehrávanie:
+  - **Štandardný** — používa vstavaný systémový dekodér (AVPlayer) s hardvérovou akceleráciou a nižšou spotrebou batérie. Korekcia výšky tónu a nastavenia vzorkovacej frekvencie audio výstupu nie sú s týmto modulom k dispozícii.
+  - **Univerzálny** — používa FFmpeg na podporu širokej škály mediálnych formátov, čo vám umožní upravovať korekciu výšky tónu a vzorkovaciu frekvenciu audio výstupu.
+  - **Zvukové efekty** — používa engine BASS™, ktorý pridáva zvukové efekty, digitálne spracovanie signálu, korekciu výšky tónu a pokročilé nastavenia prehrávania.
+- **Vzorkovacia frekvencia audio výstupu** — nastavte vzorkovaciu frekvenciu audio výstupu na optimalizáciu kvality zvuku, obzvlášť užitočné s externým DAC. Dostupné hodnoty: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** a **384 kHz**.
 - **Počet kanálov audio výstupu** — pre viackanálové audio systémy s externým DAC zadajte počet kanálov: **Mono, Stereo, Stred / Ľavý / Pravý, Stred / Ľavý / Pravý / Surround, ITU BS.775-1, 5.1 Surround** a **SDDS**.
 - **Preferované trvanie IO bufferu audio výstupu** — nakonfigurujte trvanie vstupného / výstupného bufferu pre prehrávanie zvuku. Typická hodnota na minimalizáciu latencie pri prehrávaní vysoko rozlišovacieho zvuku je okolo **5 milisekúnd (0,005 sekúnd)**. Prijateľná veľkosť bufferu závisí od hardvérového a softvérového prostredia, preto otestujte rôzne hodnoty trvania na cieľovom zariadení a vyberte tú, ktorá najlepšie vyvažuje nízku latenciu a prehrávanie bez výpadkov.
 - **Režim audio výstupu (len iOS)** — nakonfigurujte režim zmiešaného audio výstupu, aby sa zvuk z Flacbox miešal s inými aplikáciami. Podrobné pokyny sú [tu](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Uložiť pozíciu prehrávania** — zabezpečí, že aplikácia ukladá a obnovuje pozíciu prehrávania pre skladby v hudobnej knižnici.
-- **Uložiť stav audio prehrávača** — uchová stav audio prehrávača pred zatvorením aplikácie. Ak chcete pokračovať v prehrávaní, klepnite na **Pokračovať v prehrávaní** v hornej časti ľubovoľného priečinka, albumu, interpreta alebo žánru, keď znovu otvoríte aplikáciu. Prehrávanie môžete tiež obnoviť pre jednotlivé súbory klepnutím na konkrétnu skladbu.
+- **Uložiť front prehrávania** — uloží frontu prehrávania pred zatvorením aplikácie. Ak chcete pokračovať v prehrávaní, klepnite na **Pokračovať v prehrávaní** v hornej časti ľubovoľného priečinka, albumu, interpreta alebo žánru, keď znovu otvoríte aplikáciu. Prehrávanie môžete tiež obnoviť pre jednotlivé súbory klepnutím na konkrétnu skladbu.
 
-Po povolení oboch nastavení **Uložiť pozíciu prehrávania** a **Uložiť stav audio prehrávača** otvorte ľubovoľný priečinok, album, interpreta alebo žáner a uvidíte tlačidlo **Pokračovať v prehrávaní** v hornej časti obrazovky spolu s naposledy uloženou skladbou a pozíciou. Klepnutím obnovíte prehrávanie presne tam, kde ste skončili.
+Po povolení oboch nastavení **Uložiť pozíciu prehrávania** a **Uložiť front prehrávania** otvorte ľubovoľný priečinok, album, interpreta alebo žáner a uvidíte tlačidlo **Pokračovať v prehrávaní** v hornej časti obrazovky spolu s naposledy uloženou skladbou a pozíciou. Klepnutím obnovíte prehrávanie presne tam, kde ste skončili.
 
 ### Personalizácia
 
 Personalizácia vám umožňuje prispôsobiť vzhľad obrazovky audio prehrávača, zmeniť dostupné ovládacie prvky na hlavnej obrazovke, zamknutej obrazovke a stavovom riadku a konfigurovať ovládacie prvky preskočenia.
 
-- **Štýl obrazovky audio prehrávača** — nakonfigurujte rozmiestnenie prvkov na obrazovke audio prehrávača.
+- **Štýl obrazovky prehrávača zvuku** — nakonfigurujte rozmiestnenie prvkov na obrazovke audio prehrávača.
 - **Štýl posúvania obalov albumov** — nakonfigurujte preferovaný štýl posúvania pre obaly albumov.
 - **Ďalšie prvky** — povoľte extra prvky na obrazovke audio prehrávača. **Informácie o audio formáte** zobrazujú audio informácie aktuálne prehrávanej skladby nad obalon; **Posúvač hlasitosti zvuku** zobrazuje posúvač audio výstupu pod ovládacími prvkami prehrávania.
-- **Akcie hlavnej obrazovky** — nakonfigurujte, ktoré tlačidlá by mali byť predvolene viditeľné na hlavnej obrazovke audio prehrávača: **Opakovanie a zamiešanie, Ďalšia a predchádzajúca skladba, Preskočiť čas, Časovač spánku, Google Chromecast, AirPlay a Bluetooth, Audio ekvalizér, Hľadať, Záložky, Rýchlosť, Pridať záložku, Pridať k obľúbeným, Komentáre** a ďalšie.
-- **Ovládacie prvky prehrávania na zamknutej obrazovke** — vyberte, ktoré ovládacie prvky sa zobrazujú na zamknutej obrazovke. Možné hodnoty: **Preskočiť čas, Pridať záložku, Pridať k obľúbeným**.
-- **Tlačidlá preskočenia** — vyberte časový interval pre tlačidlá **Preskočiť čas**.
+- **Akcie na hlavnej obrazovke** — nakonfigurujte, ktoré tlačidlá by mali byť predvolene viditeľné na hlavnej obrazovke audio prehrávača: **Opakovanie a zamiešanie, Ďalšia skladba, Predchádzajúca skladba, Preskočiť čas späť, Preskočiť čas dopredu, Časovač spánku, Google Chromecast, AirPlay a Bluetooth, Zvukový ekvalizér, Hľadať, Záložky, Text piesne, Rýchlosť, Pridať záložku, Pridať medzi obľúbené** a ďalšie.
+- **Ovládanie prehrávania na uzamknutej obrazovke** — vyberte, ktoré ovládacie prvky sa zobrazujú na zamknutej obrazovke. Možné hodnoty: **Preskočiť čas späť, Preskočiť čas dopredu, Pridať záložku, Pridať medzi obľúbené**.
+- **Preskočiť čas dopredu** / **Preskočiť čas späť** — vyberte časový interval pre každé tlačidlo preskočenia času.
 
 ### Načítanie súborov
 
 Počas procesu načítania súborov môžete zmeniť typ siete použitý na načítanie skladieb. Dostupné možnosti: **Wi-Fi**, **Wi-Fi a mobilné dáta**.
 
-- **Čas prednahrávania** — nastavte časový interval bufferingu. Zvýšte ho, ak máte slabé sieťové pripojenie.
+- **Čas prednačítania** — nastavte časový interval bufferingu. Zvýšte ho, ak máte slabé sieťové pripojenie.
 - **Použiť priamu URL** — ak je povolené, na načítanie skladby sa použije priama URL, ak to server podporuje. Môže to urýchliť načítanie skladby, ale môže to ovplyvniť stabilitu prehrávania.
 
-### Audio ekvalizér
+### Zvukový ekvalizér
 
 Prispôsobte nastavenia audio ekvalizéra. O konfigurácii audio ekvalizéra si môžete prečítať viac [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -248,7 +249,7 @@ Nastavte rýchlosť prehrávania audio prehrávača od **0,02× do 3,00×**. Kle
 
 ### Korekcia výšky tónu
 
-Zmeňte nastavenia korekcie výšky tónu pomocou preddefinovaných hodnôt. Medzi preddefinovanými hodnotami a presným režimom môžete tiež prepínať klepnutím na tlačidlo v pravom hornom rohu. Korekcia výšky tónu je k dispozícii v ceste kodeku FFmpeg s rozsahom od **-1000 do +1000**.
+Zmeňte nastavenia korekcie výšky tónu pomocou preddefinovaných hodnôt. Medzi preddefinovanými hodnotami a presným režimom môžete tiež prepínať klepnutím na tlačidlo v pravom hornom rohu. Korekcia výšky tónu je k dispozícii s prehrávacími modulmi **Univerzálny** a **Zvukové efekty** s rozsahom od **-1000 do +1000**.
 
 ### Pamäť cache prehrávania
 
@@ -260,7 +261,7 @@ Aktivujte časovač na automatické zastavenie prehrávania po uplynutí určen�
 
 ## Dostupnosť
 
-Flacbox je plne prístupný s **VoiceOver**. Každá komponenta má dobre navrhnutý štítok a popis. Keď je aktívny VoiceOver, aplikácia prepne do **Textového režimu**, takže sa zobrazujú iba zmysluplné prvky — čím sa zlepšuje rýchlosť navigácie a prehľadnosť. Textový režim môžete tiež aktivovať v **Nastavenia → Dostupnosť → Textový režim**.
+Flacbox je plne prístupný s **VoiceOver**. Každá komponenta má dobre navrhnutý štítok a popis. Keď je aktívny VoiceOver, aplikácia prepne do **Textového režimu**, takže sa zobrazujú iba zmysluplné prvky — čím sa zlepšuje rýchlosť navigácie a prehľadnosť. Textový režim môžete tiež aktivovať v **Nastavenia → Prístupnosť → Textový režim**.
 
 ### Nastavenie posúvačov pomocou VoiceOver
 

@@ -23,7 +23,7 @@ Dans ce guide, nous vous accompagnerons dans le transfert de toute votre bibliot
 
 3. Sur l'écran **Sauvegarde et restauration**, choisissez les éléments à inclure dans votre fichier de sauvegarde :
    - **Base de données** (comprend votre bibliothèque musicale et listes de lecture)
-   - **Pochettes d'albums**
+   - **Couvertures d'album**
    - **Paramètres**
 
 Ces options sont activées par défaut.
@@ -45,7 +45,7 @@ Appuyez sur **Afficher le fichier** pour révéler le fichier de sauvegarde dans
 ## Étape 2 : Démarrer le serveur Wi-Fi Drive
 
 1. Allez dans la section **Connexions** de l'application.
-2. Faites défiler vers le bas jusqu'à **Se connecter via Wi-Fi** et appuyez dessus.
+2. Faites défiler vers le bas jusqu'à **Se connecter en utilisant le Wi-Fi** et appuyez dessus.
 
 ![Se connecter via Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -89,7 +89,7 @@ Appuyez sur **Afficher le fichier** pour révéler le fichier de sauvegarde dans
 
 2. Appuyez sur le bouton **Plus d'actions** (trois points) à côté du fichier de sauvegarde et sélectionnez **Télécharger**.
 
-3. Créez un dossier **Backup** sur le deuxième appareil pour stocker les fichiers téléchargés. Confirmez votre sélection en appuyant sur **Fait**.
+3. Créez un dossier **Backup** sur le deuxième appareil pour stocker les fichiers téléchargés. Confirmez votre sélection en appuyant sur **OK**.
 
 ![Télécharger la sauvegarde](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -108,7 +108,7 @@ L'objectif est de transférer tous les fichiers de votre premier appareil vers v
 
 1. Sur le deuxième appareil, allez dans la section **Fichiers locaux** (ou l'onglet **Téléchargements** sur iPad/Mac).
 
-2. Appuyez sur le bouton **Activité de transfert** dans le coin supérieur gauche pour surveiller la file d'attente de transfert.
+2. Appuyez sur le bouton **Transferts de fichiers** dans le coin supérieur gauche pour surveiller la file d'attente de transfert.
 
 ![Surveiller le transfert](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ L'objectif est de transférer tous les fichiers de votre premier appareil vers v
 
 ![Restauration terminée](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Vérifiez les sections **Listes de lecture** ou **Bibliothèque musicale** pour confirmer la restauration.
+Vérifiez les sections **Playlists** ou **Bibliothèque** pour confirmer la restauration.
 
 ![Vérifier la restauration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Vérifiez les sections **Listes de lecture** ou **Bibliothèque musicale** pour 
 
 1. Pour de meilleurs résultats, réindexez votre bibliothèque pour vous assurer que tous les fichiers sont détectés avec succès.
 
-2. Allez dans **Paramètres > Bibliothèque musicale > Synchronisation de musique hors ligne** et sélectionnez **Démarrer l'analyse des dossiers locaux**.
+2. Allez dans **Paramètres > Bibliothèque > Analyser le stockage local** et sélectionnez **Démarrer l’analyse**.
 
 En suivant ces étapes, vous transférerez avec succès votre bibliothèque musicale, vos listes de lecture et vos paramètres vers un autre appareil. Si vous rencontrez des problèmes, n'hésitez pas à contacter le support.
 

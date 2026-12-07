@@ -136,7 +136,7 @@ Evermusic adalah pemutar musik offline gratis untuk iPhone dan Mac yang dikemban
   {{< ls-design-feature-card 
     icon="adjustments"
     image="/products/evermusic/screenshots/2048x2732/3.png" 
-    title="Equalizer Audio" 
+    title="Ekualiser Audio" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Sesuaikan suara Anda dengan equalizer audio bergaya iPod, preset yang dapat disesuaikan, dan gain preamp untuk pengalaman mendengarkan terbaik." 
@@ -213,7 +213,7 @@ Evermusic adalah pemutar musik offline gratis untuk iPhone dan Mac yang dikemban
 
   {{< ls-feature-card title="Musik Offline" subtitle="Unduh lagu, album, dan artis favorit Anda untuk dinikmati secara offline kapan saja. Aktifkan cache pemutar audio untuk menyimpan lagu yang baru diputar secara otomatis agar bisa didengarkan offline." icon="download" >}}
 
-  {{< ls-feature-card title="Equalizer Audio" subtitle="Bentuk suara Anda dengan equalizer bawaan, dilengkapi preset siap pakai untuk genre musik populer plus kontrol manual untuk menyempurnakan dan memperkuat setiap lagu persis seperti yang Anda inginkan." icon="adjustments" >}}
+  {{< ls-feature-card title="Ekualiser Audio" subtitle="Bentuk suara Anda dengan equalizer bawaan, dilengkapi preset siap pakai untuk genre musik populer plus kontrol manual untuk menyempurnakan dan memperkuat setiap lagu persis seperti yang Anda inginkan." icon="adjustments" >}}
 
   {{< ls-feature-card title="Pemutaran Tanpa Jeda" subtitle="Nikmati pemutaran yang mulus dan tanpa gangguan tanpa jeda antar lagu, sempurna untuk rekaman live, album konseptual, DJ mix, dan musik klasik dari awal hingga akhir." icon="volume-up" >}}
 
@@ -377,7 +377,7 @@ Anda juga dapat memutuskan akun cloud yang terhubung di aplikasi dan auth-token 
 {{% ls-details title="Bagaimana cara membuat playlist di Evermusic?" closed="true" %}}
 - Buka bagian Playlist.<br>
 - Ketuk tombol "+" atau tombol "..." di pojok kanan atas dan pilih "Playlist Baru."<br>
-- Masukkan nama untuk playlist dan ketuk "Simpan." Dialog "Tambah Lagu" akan muncul.<br>
+- Masukkan nama untuk playlist dan ketuk "Simpan." Dialog "Tambahkan lagu" akan muncul.<br>
 - Pilih lagu yang ingin ditambahkan ke playlist.<br><br>
 
 [Baca selengkapnya](/docs/guide/evermusic/evermusic-guide-playlists/)
@@ -391,7 +391,7 @@ Saat ini, aplikasi mendukung layanan cloud paling populer: iCloud Drive, Google 
 
 {{% ls-details title="Bagaimana cara menggunakan equalizer?" closed="true" %}}
 - Buka Layar Pemutar Audio.<br>
-- Ketuk ikon "Equalizer" di bagian bawah layar.<br>
+- Ketuk ikon "Ekualiser audio" di bagian bawah layar.<br>
 - Aktifkan sakelar di pojok kanan atas layar equalizer untuk mengaktifkan equalizer.<br>
 - Pilih salah satu preset yang tersedia (rock, pop, dance, disco..) atau ubah slider equalizer untuk membuat preset Anda sendiri.<br><br>
 
@@ -416,10 +416,10 @@ Tutorial lengkap tersedia di sini:<br>
  • Aplikasi akan terus memindai perubahan. File baru yang ditambahkan ke folder online akan diunduh secara otomatis.<br><br>
 
 - Konfigurasi Interval Pemindaian:<br>
- • Buka "Pengaturan" > "Manajer file" > "Folder offline" > "Interval waktu" untuk mengatur frekuensi pemindaian.<br><br>
+ • Buka "Pengaturan" > "Pengelola file" > "Interval sinkronisasi folder offline" untuk mengatur frekuensi pemindaian.<br><br>
 
 - Sinkronisasi Manual:<br>
- • Untuk sinkronisasi manual, buka "Pengaturan" > "Manajer file" > "Folder offline" > "Folder offline tersinkronisasi."<br>
+ • Untuk sinkronisasi manual, buka "Pengaturan" > "Pengelola file" > "Folder offline" > "Folder offline yang disinkronkan."<br>
  • Ketuk "Tindakan lainnya" dan pilih "Mulai sinkronisasi."<br><br>
 
 [Baca selengkapnya](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -436,20 +436,20 @@ File ini akan diputar langsung dari lokasi yang dipilih tanpa disalin ke bundel 
 Sederhanakan proses dengan menambahkan folder di perangkat ke favorit Anda.<br>
 Dengan cara ini, Anda tidak perlu mengulangi langkah-langkah setiap kali ingin memutar musik.<br>
 Buka layar "File Lokal", gulir ke bagian "Akses Cepat", dan ketuk "Favorit" untuk mengakses layar "File Favorit".<br>
-Ketuk tombol tindakan lainnya (tiga titik) di pojok kanan atas dan pilih "Tambah Folder."<br>
+Ketuk tombol tindakan lainnya (tiga titik) di pojok kanan atas dan pilih "Tambahkan folder."<br>
 Navigasikan ke folder yang diinginkan dan ketuk "Buka" untuk mengonfirmasi.<br>
 Folder Anda akan ditambahkan ke "File Favorit", memberikan akses cepat ke musik Anda.<br><br>
 
 **Mengimpor File Lokal ke Perpustakaan Musik**<br>
-Jika Anda lebih suka mengorganisir file lokal dalam perpustakaan musik, buka layar "Perpustakaan Musik", ketuk tombol tiga titik di pojok kanan atas, dan pilih "+" (Tambah Musik).<br>
-Pilih item menu "File Lokal", gulir ke bawah ke bagian "File di iPhone ini", dan ketuk "Buka File...".<br>
+Jika Anda lebih suka mengorganisir file lokal dalam perpustakaan musik, buka layar "Perpustakaan", ketuk tombol tiga titik di pojok kanan atas, dan pilih "+" (Tambah Musik).<br>
+Pilih item menu "File Lokal", gulir ke bawah ke bagian "File di iPhone ini", dan ketuk "Buka file...".<br>
 Pilih file yang ingin ditambahkan dan ketuk "Buka" untuk mengonfirmasi.<br>
 Aplikasi akan memindai file yang dipilih dan menambahkannya ke perpustakaan musik, mengorganisirnya berdasarkan metadata seperti artis, album, dan genre.<br><br>
 
 **Menambahkan File Lokal ke Playlist**<br>
-Untuk menambahkan file lokal ke playlist, buka layar "Playlist" dan ketuk tombol lainnya di pojok kanan atas.<br>
+Untuk menambahkan file lokal ke playlist, buka layar "Daftar Putar" dan ketuk tombol lainnya di pojok kanan atas.<br>
 Pilih "+" (Playlist Baru), masukkan nama untuk playlist baru Anda, dan di layar berikutnya, pilih opsi "File Lokal".<br>
-Gulir ke bawah ke bagian "File di iPhone ini" dan ketuk "Buka File...".<br>
+Gulir ke bawah ke bagian "File di iPhone ini" dan ketuk "Buka file...".<br>
 Pilih file audio yang ingin ditambahkan dan ketuk "Buka" untuk mengonfirmasi.<br>
 File akan ditambahkan ke playlist Anda, di mana Anda dapat mengubah urutan lagu dan melakukan tindakan lain menggunakan tombol lainnya.<br><br>
 
@@ -459,7 +459,7 @@ Dengan langkah-langkah sederhana ini, Anda dapat membuka potensi penuh iPhone da
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara melanjutkan playlist dari tempat terakhir?" closed="true" %}}
-Pertama, pastikan "Simpan Status Pemutar Audio" diaktifkan di Pengaturan > Pemutar Audio > Umum.<br>
+Pertama, pastikan "Simpan antrean pemutaran" dan "Simpan posisi pemutaran" diaktifkan di Pengaturan > Pemutar Audio > Umum.<br>
 Saat Anda beralih ke playlist lain dan kembali, Anda akan melihat empat tindakan di toolbar atas di bawah gambar album: "Cari", "Lanjutkan Pemutaran", "Putar Semua", dan "Acak Semua".<br>
 Ketuk "Lanjutkan Pemutaran" untuk melanjutkan playlist dari status dan posisi media terakhir yang disimpan.<br>
 {{% /ls-details %}}
@@ -469,7 +469,7 @@ Anda dapat melihat lirik tertanam untuk lagu di aplikasi Evermusic dengan mengik
 1. Mulai memutar file audio dengan mengetuknya.<br>
 2. Buka pemutar audio layar penuh.<br>
 3. Ketuk tombol "Tindakan Lainnya" di pojok kanan atas untuk melihat menu tindakan lainnya.<br>
-4. Pilih item menu "Lihat Komentar".<br>
+4. Pilih item menu "Lirik".<br>
 5. Di layar komentar lagu, Anda memiliki tiga mode yang dapat diubah dengan menggulir ke kanan: "Komentar", "Lirik Tertanam", dan "File LRC".<br><br>
 
 **Mode**:<br>
@@ -483,10 +483,10 @@ Anda dapat melihat lirik tertanam untuk lagu di aplikasi Evermusic dengan mengik
 {{% ls-details title="Bagaimana cara mentransfer musik ke Evermusic dari komputer?" closed="true" %}}
 Anda dapat menghubungkan komputer atau NAS pribadi menggunakan protokol SMB, WebDAV, atau DLNA. Atau, gunakan iTunes File Sharing untuk mentransfer musik.<br><br>
 
-Untuk menghubungkan komputer menggunakan protokol **SMB**, ketuk "Hubungkan layanan cloud" → SMB.<br>
+Untuk menghubungkan komputer menggunakan protokol **SMB**, ketuk "Hubungkan penyimpanan cloud" → SMB.<br>
 Masukkan alamat IP komputer dan nama folder bersama di kolom URL menggunakan format smb://alamat-ip-komputer/nama-folder-bersama,<br>
 masukkan login dan kata sandi, lalu ketuk "Selesai".<br>
-Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Layanan cloud".<br><br>
+Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Penyimpanan cloud".<br><br>
 
 Tutorial lengkap tersedia di sini:<br>
 [Transfer file dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -533,7 +533,7 @@ Setelah menambahkan akun jaringan, Anda dapat mengunduh musik dari cloud.<br><br
 **Untuk mengaktifkan mode offline untuk Artis/Playlist/Album/Genre**<br>
 – Buka Layar Artis/Album/Playlist/Genre<br>
 – Ketuk kotak centang "Mode offline"<br>
-– Artis/Album/Playlist/Genre offline akan muncul di bagian "Musik offline" perpustakaan musik<br><br>
+– Artis/Album/Playlist/Genre offline akan muncul di bagian "File lokal" perpustakaan<br><br>
 
 Instruksi lebih detail tentang mode offline tersedia di sini:<br>
 [Putar Musik Offline di Evermusic & Flacbox: Unduh & Sinkronkan dari Cloud ke File Lokal](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

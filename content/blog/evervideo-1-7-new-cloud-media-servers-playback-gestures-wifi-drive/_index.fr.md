@@ -55,7 +55,7 @@ C'est la grande nouveauté pour les fans de vidéo auto-hébergée. Evervideo 1.
 - **Jellyfin** — serveur multimédia **entièrement gratuit et open source** (un fork communautaire d'Emby). Gère films, séries TV, musique, livres et vidéos personnelles. Pas de comptes, pas de télémétrie, pas d'abonnements. Le choix de référence pour les utilisateurs qui veulent du streaming auto-hébergé sans contraintes commerciales.
 - **Emby** — serveur multimédia **freemium**. Le serveur principal est gratuit ; **Emby Premiere** est un achat unique ou annuel qui débloque les apps mobiles, la synchronisation hors ligne, le mode Cinéma et plus encore. Evervideo se connecte aux bibliothèques gratuites et Premiere.
 
-Quel que soit le serveur que vous utilisez, Evervideo diffuse toute votre bibliothèque — films, séries, vidéos personnelles et pistes de sous-titres intégrées — avec l'égaliseur vidéo, la prise en charge 360°, Picture-in-Picture, AirPlay et Chromecast.
+Quel que soit le serveur que vous utilisez, Evervideo diffuse toute votre bibliothèque — films, séries, vidéos personnelles et pistes de sous-titres intégrées — avec l'égaliseur vidéo, la prise en charge 360°, le mode Image dans l'image, AirPlay et Chromecast.
 
 ### Nouveaux protocoles réseau : FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Regarder des vidéos en plein écran doit être sans effort. Evervideo 1.7 intro
 
 ### Double tap — Avance ou recul
 
-Double-tapez la **partie droite** de l'écran pour **avancer** d'un nombre de secondes configurable. Double-tapez la **partie gauche** pour **reculer**. Vous pouvez modifier l'intervalle (par défaut : 10 secondes) dans **Paramètres → Lecture → Intervalle de saut par geste** — choisissez n'importe quoi entre 5 secondes (pour un calage fin) et 60 secondes (pour passer les génériques).
+Double-tapez la **partie droite** de l'écran pour **avancer** d'un nombre de secondes configurable. Double-tapez la **partie gauche** pour **reculer**. Vous pouvez modifier l'intervalle (par défaut : 10 secondes) dans **Paramètres → Lecteur multimédia → Personnalisation**, sous **Saut avant** et **Saut arrière** — choisissez n'importe quoi entre 5 secondes (pour un calage fin) et 60 secondes (pour passer les génériques).
 
 C'est le geste que les utilisateurs de YouTube et Netflix reconnaîtront immédiatement, et il est désormais natif dans Evervideo pour toute vidéo, sur toute source.
 
@@ -184,7 +184,7 @@ En lecture vidéo plein écran, **double-tapez sur le côté droit** pour avance
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je modifier l'intervalle de saut du double tap ?" closed="true" %}}
-Oui. Allez dans **Paramètres → Lecture → Intervalle de saut par geste** et choisissez une valeur entre 5 et 60 secondes. La plupart des utilisateurs le laissent à 10 ou 15 secondes.
+Oui. Allez dans **Paramètres → Lecteur multimédia → Personnalisation**, puis réglez **Saut avant** et **Saut arrière** sur une valeur entre 5 et 60 secondes. La plupart des utilisateurs le laissent à 10 ou 15 secondes.
 {{% /ls-details %}}
 
 {{% ls-details title="Qu'est-ce que Wi-Fi Drive dans Evervideo ?" closed="true" %}}

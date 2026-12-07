@@ -22,7 +22,7 @@ eller koble USB-flashkortet ditt med [Apple Lightning to USB 3 Camera Adapter](h
 
 ![Apple Lightning-kortleser 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-I dette tilfellet åpner du Evermusic, Flacbox eller Evertag-appen og navigerer til fanen "Lokale filer". Bla ned til seksjonen "Filer på denne iPhone" og trykk på "Åpne filer..." for å aktivere "Ekstern filvelger".
+I dette tilfellet åpner du Evermusic, Flacbox eller Evertag-appen og navigerer til fanen "Lokale filer". Bla ned til seksjonen "Filer på denne iPhone" og trykk på "Åpne filene..." for å aktivere "Ekstern filvelger".
 
 ![Evermusic: Seksjonen filer på denne iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 

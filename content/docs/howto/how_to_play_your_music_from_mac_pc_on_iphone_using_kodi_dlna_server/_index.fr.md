@@ -193,7 +193,7 @@ Vous pouvez également activer le **scrobbling Last.fm** ici. Les statistiques d
 
 **Evermusic** et **Flacbox** vous permettent d'ajouter de la musique à votre bibliothèque et de l'organiser par **balises de métadonnées** comme les artistes, albums, genres et compositeurs.
 
-Pour commencer, ouvrez la section **Bibliothèque musicale**. Faites défiler vers le bas jusqu'à **Outils et préférences** et appuyez sur **Ajouter de la musique**.
+Pour commencer, ouvrez la section **Bibliothèque**. Appuyez sur le bouton **Plus d'actions** dans le coin supérieur droit et choisissez **Ajouter des fichiers**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bibliothèque musicale Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -211,7 +211,7 @@ Trouvez le **serveur Kodi DLNA** dans les Connexions et appuyez pour voir les do
 {{< ls-card title="" subtitle="Choisir le serveur DLNA pour importer la musique" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Choisissez les dossiers ou fichiers que vous souhaitez ajouter et appuyez sur **Fait**.
+Choisissez les dossiers ou fichiers que vous souhaitez ajouter et appuyez sur **OK**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Sélectionner le dossier de musique à ajouter" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -227,13 +227,13 @@ L'application scannera vos fichiers sélectionnés et les organisera à l'aide d
 
 Vous pouvez également créer vos propres listes de lecture.
 
-D'abord, ouvrez l'onglet **Listes de lecture**.
+D'abord, ouvrez l'onglet **Playlists**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Onglet Listes de lecture dans Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
+{{< ls-card title="" subtitle="Onglet Playlists dans Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Appuyez sur le bouton **plus (+)** et choisissez **Nouvelle liste de lecture**.
+Appuyez sur le bouton **plus (+)** et choisissez **Nouvelle playlist**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Créer une nouvelle liste de lecture" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
@@ -251,7 +251,7 @@ Ensuite, choisissez une source pour ajouter des chansons — ici, nous sélectio
 {{< ls-card title="" subtitle="Ajouter des chansons à la nouvelle liste de lecture" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Sélectionnez les chansons souhaitées et appuyez sur **Fait** pour les ajouter.
+Sélectionnez les chansons souhaitées et appuyez sur **OK** pour les ajouter.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ajouter de la musique de la bibliothèque à la liste de lecture" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

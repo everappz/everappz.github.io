@@ -20,7 +20,7 @@ readingTime: 2
 {{< ls-author-byline >}}
 
 
-**요약:** Evermusic과 Flacbox 모두 Last.fm 스크로블 기능이 내장되어 있습니다. **연결하기** 섹션에서 계정을 연결하면 오프라인 상태에서도 재생하는 모든 트랙이 자동으로 기록됩니다. 설정은 1분도 걸리지 않습니다.
+**요약:** Evermusic과 Flacbox 모두 Last.fm 스크로블 기능이 내장되어 있습니다. **연결** 섹션에서 계정을 연결하면 오프라인 상태에서도 재생하는 모든 트랙이 자동으로 기록됩니다. 설정은 1분도 걸리지 않습니다.
 
 ![Evermusic 또는 Flacbox에서 Last.fm으로 음악 기록을 스크로블하는 방법](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_acb5cfbde21649a9841b86e236fd36de~mv2.png)
 
@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Evermusic 또는 Flacbox에서 Last.fm을 활성화하는 방법
 
-1. Evermusic 또는 Flacbox를 **실행**하고 **연결하기** 섹션(iPhone / iPad) 또는 Mac의 **All connections** 섹션을 엽니다.
-2. **Other Services** 섹션으로 **스크롤**하여 **Last.fm**을 탭합니다.
-3. **Last.fm** 사용자 이름과 비밀번호를 **입력**한 다음 **연결하다**를 탭합니다. 앱은 사용자 이름이나 비밀번호를 저장하지 않으며, 기기 키체인에 액세스 토큰을 안전하게 저장합니다. 이 토큰은 보안 연결을 통해 공식 Last.fm API로 청취 기록을 업데이트하는 데 사용됩니다.
+1. Evermusic 또는 Flacbox를 **실행**하고 **설정**을 엽니다.
+2. **앱 설정** 섹션으로 **스크롤**하여 **Last.fm**을 탭합니다.
+3. **Last.fm** 사용자 이름과 비밀번호를 **입력**한 다음 **연결**을 탭합니다. 앱은 사용자 이름이나 비밀번호를 저장하지 않으며, 기기 키체인에 액세스 토큰을 안전하게 저장합니다. 이 토큰은 보안 연결을 통해 공식 Last.fm API로 청취 기록을 업데이트하는 데 사용됩니다.
 
 ![Last.fm 활성화 방법](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## 연결 후 일어나는 일
 
-- 연결되면 앱이 Last.fm 프로필에서 **최근 스크로블된 10개의 트랙**을 표시합니다.
+- 연결되면 Last.fm 화면에 Last.fm 사용자 이름과 함께 **연결됨:**이 표시되고, 트랙이 스크로블되는 조건이 설명됩니다: 재생이 끝난 후, 길이가 30초 이상이고, 제목이 있으며, 아티스트 또는 앨범 정보가 있는 경우입니다. **연결 해제** 버튼도 표시됩니다.
 - 아무 노래나 재생하면 앱이 Last.fm에서 **자동으로 청취 기록을 업데이트**합니다.
 - **오프라인 스크로블**: 오프라인 상태인 경우 앱이 재생 기록을 로컬에 저장하고 온라인으로 돌아오면 Last.fm에 업로드합니다.
 
 ## Last.fm 연결 해제 방법
 
-언제든지 Last.fm 계정의 연결을 해제할 수 있습니다. 이렇게 하면 앱이 청취 기록을 업데이트하는 것이 중단되고 기기에서 액세스 토큰이 제거됩니다. **연결 끊기** 버튼을 탭하기만 하면 됩니다.
+언제든지 Last.fm 계정의 연결을 해제할 수 있습니다. 이렇게 하면 앱이 청취 기록을 업데이트하는 것이 중단되고 기기에서 액세스 토큰이 제거됩니다. **연결 해제** 버튼을 탭하기만 하면 됩니다.
 
 ![Last.fm 연결 해제 방법](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Evermusic 또는 Flacbox에서 [Last.fm](http://Last.fm)으로 음악 기록을 
 {{% /ls-details %}}
 
 {{% ls-details title="Last.fm 계정을 삭제하지 않고 스크로블을 중지하려면 어떻게 하나요?" closed="true" %}}
-Evermusic 또는 Flacbox에서 **연결하기** 섹션을 열고 Last.fm 옆의 **연결 끊기**를 탭합니다. 이렇게 하면 액세스 토큰이 제거되고 스크로블이 중지되며 Last.fm 계정과 기록은 그대로 유지됩니다.
+Evermusic 또는 Flacbox에서 **연결** 섹션을 열고 Last.fm 옆의 **연결 해제**를 탭합니다. 이렇게 하면 액세스 토큰이 제거되고 스크로블이 중지되며 Last.fm 계정과 기록은 그대로 유지됩니다.
 {{% /ls-details %}}

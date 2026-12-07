@@ -10,11 +10,11 @@ readingTime: 2
 {{< ls-author-byline >}}
 
 
-**摘要：**在 Synology NAS 上安裝並啟用 WebDAV，設定共用資料夾權限，然後使用 NAS IP 位址和 WebDAV 連接埠（預設 5005/5006）從 Evermusic 或 Flacbox 連接。您可以串流和管理整個音樂庫，無需將檔案複製到裝置。
+**摘要：**在 Synology NAS 上安裝並啟用 WebDAV，設定共用資料夾權限，然後使用 NAS IP 位址和 WebDAV 連接埠（預設 5005/5006）從 Evermusic 或 Flacbox 連接。你可以串流和管理整個音樂庫，無需將檔案複製到裝置。
 
-了解如何使用 WebDAV 連接您的 NAS 儲存，並輕鬆將音樂庫串流到 iPhone 或 Mac。WebDAV（Web-based Distributed Authoring and Versioning）是一種允許您透過網際網路管理和共用檔案的通訊協定。透過在 NAS 上設定 WebDAV，您可以存取和串流音樂收藏，確保您最喜愛的歌曲隨時觸手可及。
+了解如何使用 WebDAV 連接你的 NAS 儲存，並輕鬆將音樂庫串流到 iPhone 或 Mac。WebDAV（Web-based Distributed Authoring and Versioning）是一種允許你透過網際網路管理和共用檔案的通訊協定。透過在 NAS 上設定 WebDAV，你可以存取和串流音樂收藏，確保你最喜愛的歌曲隨時觸手可及。
 
-在本指南中，我們將向您展示如何在最受歡迎的 NAS 伺服器之一 Synology NAS 上設定 WebDAV 連接。按照我們簡單的步驟在 Synology NAS 上設定 WebDAV，您將能夠直接從 iPhone 或 Mac 瀏覽、串流和管理音樂庫。
+在本指南中，我們將向你展示如何在最受歡迎的 NAS 伺服器之一 Synology NAS 上設定 WebDAV 連接。按照我們簡單的步驟在 Synology NAS 上設定 WebDAV，你將能夠直接從 iPhone 或 Mac 瀏覽、串流和管理音樂庫。
 
 ## 步驟 1：在 Synology NAS 上安裝 WebDAV
 
@@ -50,15 +50,15 @@ readingTime: 2
 
 ## 步驟 5：使用 Evermusic/Flacbox 連接 Synology NAS
 
-1. 開啟 Evermusic 或 Flacbox 應用程式並前往**連接**標籤頁。
+1. 開啟 Evermusic 或 Flacbox 應用程式並前往**連線**標籤頁。
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic 中的連接標籤頁" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic 中的連線標籤頁" width="600" >}}
 
-2. 要自動連接，在**可用設備**區段找到 Synology NAS 並點擊連接。
+2. 要自動連接，在**區域網路**區段點擊**可用裝置**，找到 Synology NAS 並點擊連接。
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="可用設備列表" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="可用裝置列表" width="600" >}}
 
-3. 要手動連接，選擇**連接雲端服務**並選擇 **WebDAV**。按以下格式輸入伺服器位址：PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER（例如 [https://192.168.18.137:5006](https://192.168.18.137:5006)）。
+3. 要手動連接，選擇**連接雲端儲存空間**並選擇 **WebDAV**。按以下格式輸入伺服器位址：PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER（例如 [https://192.168.18.137:5006](https://192.168.18.137:5006)）。
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="手動設定 WebDAV" width="600" >}}
 
@@ -66,7 +66,7 @@ readingTime: 2
 
 ## 步驟 6：瀏覽和播放音樂
 
-1. 連接後，裝置將出現在**連接的配件**列表中。
+1. 連接後，伺服器將出現在**雲端儲存**區段中。
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Evermusic 中的已連接裝置" width="600" >}}
 
@@ -76,33 +76,33 @@ readingTime: 2
 
 ## 步驟 7：將已連接的雲端資料夾新增到音樂庫
 
-1. 在應用程式中開啟**音樂庫**區段。
-2. 選擇**新增音樂**並選擇**連接**。
+1. 在應用程式中開啟**資料庫**區段。
+2. 點擊**更多操作**按鈕，選擇**新增檔案**並選擇**連線**。
 3. 選擇已連接的 NAS 伺服器並選擇**音樂**資料夾。點擊**完成**。
-4. 應用程式將掃描音樂資料夾並將支援的音訊檔案新增到音樂庫。中繼資料將被載入，您的曲目將按專輯、藝人和類型分組。
+4. 應用程式將掃描音樂資料夾並將支援的音訊檔案新增到音樂庫。中繼資料將被載入，你的曲目將按專輯、藝人和類型分組。
 
 ## 總結
 
-按照這些步驟，您可以輕鬆地在 Synology NAS 上設定 WebDAV 連接，並使用 Evermusic 或 Flacbox 將音樂庫串流到 iPhone 或 Mac。隨時享受對您最喜愛曲目的無縫存取。
+按照這些步驟，你可以輕鬆地在 Synology NAS 上設定 WebDAV 連接，並使用 Evermusic 或 Flacbox 將音樂庫串流到 iPhone 或 Mac。隨時享受對你最喜愛曲目的無縫存取。
 
 ## 常見問題
 
 {{% ls-details title="哪些 NAS 裝置支援 WebDAV？" closed="true" %}}
-大多數熱門的 NAS 品牌都支援 WebDAV，包括 Synology、QNAP、TrueNAS 和 Western Digital。請查閱您的 NAS 製造商文件以取得 WebDAV 設定說明。
+大多數熱門的 NAS 品牌都支援 WebDAV，包括 Synology、QNAP、TrueNAS 和 Western Digital。請查閱你的 NAS 製造商文件以取得 WebDAV 設定說明。
 {{% /ls-details %}}
 
 {{% ls-details title="WebDAV 和 SMB 在 NAS 音樂串流方面有什麼區別？" closed="true" %}}
-WebDAV 透過 HTTP/HTTPS 運作，更適合透過網際網路進行遠端存取。SMB 在區域網路中通常更快。Evermusic 和 Flacbox 支援這兩種通訊協定，因此根據您需要本地還是遠端存取來選擇。
+WebDAV 透過 HTTP/HTTPS 運作，更適合透過網際網路進行遠端存取。SMB 在區域網路中通常更快。Evermusic 和 Flacbox 支援這兩種通訊協定，因此根據你需要本地還是遠端存取來選擇。
 {{% /ls-details %}}
 
 {{% ls-details title="在 Synology 上使用 WebDAV 需要使用者名稱和密碼嗎？" closed="true" %}}
-不需要，如果您啟用了匿名 WebDAV 存取並在共用資料夾上設定了訪客權限。為了更好的安全性，您可以使用 Synology 憑證。
+不需要，如果你啟用了匿名 WebDAV 存取並在共用資料夾上設定了訪客權限。為了更好的安全性，你可以使用 Synology 憑證。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以透過 WebDAV 從 NAS 串流 FLAC 和其他高解析度格式嗎？" closed="true" %}}
 可以。Evermusic 和 Flacbox 在透過 WebDAV 從 NAS 儲存串流時都支援 FLAC、ALAC、WAV、DSD 和其他高解析度格式。
 {{% /ls-details %}}
 
-{{% ls-details title="為什麼應用程式在可用設備中找不到我的 NAS？" closed="true" %}}
-確保您的 iPhone/Mac 和 NAS 在同一個 Wi-Fi 網路上。如果自動探索不起作用，請使用手動連接選項並直接輸入 NAS IP 位址和 WebDAV 連接埠。
+{{% ls-details title="為什麼應用程式在可用裝置中找不到我的 NAS？" closed="true" %}}
+確保你的 iPhone/Mac 和 NAS 在同一個 Wi-Fi 網路上。如果自動探索不起作用，請使用手動連接選項並直接輸入 NAS IP 位址和 WebDAV 連接埠。
 {{% /ls-details %}}

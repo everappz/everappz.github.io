@@ -37,7 +37,7 @@ Prejdite do **Nastavenia**, potom **Zdieľanie**, potom **Pripojenia**. Uistite 
 
 ### Krok 3: Spustite zdieľanie
 
-Späť na karte **Zdieľanie** ťuknite na veľké tlačidlo **Štart**. Vaše zariadenie je teraz mediálnym serverom vo vašej Wi-Fi. Iným zariadeniam sa zobrazí pod svojím priateľským názvom, tým, ktorý je uvedený ako názov vášho zariadenia v aplikácii (niečo ako „Speedy-Hare“, kým ho nezmeníte).
+Späť na karte **Zdieľanie** ťuknite na veľké tlačidlo **Spustiť**. Vaše zariadenie je teraz mediálnym serverom vo vašej Wi-Fi. Iným zariadeniam sa zobrazí pod svojím priateľským názvom, tým, ktorý je uvedený ako názov vášho zariadenia v aplikácii (niečo ako „Speedy-Hare“, kým ho nezmeníte).
 
 Streamovanie cez DLNA je vždy otvorené, takže na TV netreba zadávať žiadne heslo. Nechajte Everdisk počas sledovania otvorený na obrazovke, pretože iOS pozastavuje aplikácie, ktoré sú celkom odsunuté na pozadie.
 
@@ -122,7 +122,7 @@ DLNA odovzdá súbor televízoru tak, ako je, a televízor ho musí vedieť dek�
 
 - Nechajte Everdisk počas streamovania otvorený. Ak telefón nadlho zamknete, iOS môže aplikáciu pozastaviť a prehrávanie sa zastaví.
 - Pri dlhších filmových reláciách pripojte telefón k napájaniu.
-- Pre najrýchlejšie streamovanie ponechajte **Formát** a **Kvalita** na **Original** v Nastaveniach a znížte ich len vtedy, ak má konkrétna TV problém so súborom.
+- Pre najrýchlejšie streamovanie ponechajte **Formát** a **Kvalita** na **Originál** v Nastaveniach a znížte ich len vtedy, ak má konkrétna TV problém so súborom.
 - DLNA je len na streamovanie. Nikto na strane TV nemôže zmeniť ani vymazať vaše súbory. Na obojsmerný prenos súborov použite namiesto toho server [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) alebo [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/).
 
 ## Často kladené otázky

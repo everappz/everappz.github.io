@@ -13,16 +13,16 @@ readingTime: 5
 
 ## 简介
 
-如果您有 **Mac、Windows PC、Linux 电脑或 NAS 设备**，您可以使用 [Kodi](https://kodi.tv/)（一个免费的开源媒体平台）轻松将其转变为家中的**个人音乐服务器**。借助 Kodi 内置的 **DLNA/UPnP 服务器**，您可以将整个音乐库流式传输到任何兼容 DLNA 的客户端——包括您的 iPhone 或 iPad。
+如果你有 **Mac、Windows PC、Linux 电脑或 NAS 设备**，你可以使用 [Kodi](https://kodi.tv/)（一个免费的开源媒体平台）轻松将其转变为家中的**个人音乐服务器**。借助 Kodi 内置的 **DLNA/UPnP 服务器**，你可以将整个音乐库流式传输到任何兼容 DLNA 的客户端——包括你的 iPhone 或 iPad。
 
-在本指南中，我们将逐步向您展示如何：
+在本指南中，我们将逐步向你展示如何：
 
 - 在 Mac 或 PC 上安装 Kodi
 - 设置音乐文件夹以进行共享
 - 启用 DLNA 音乐服务器
 - 使用 **Evermusic** 或 **Flacbox** iOS 应用访问音乐
 
-此设置 100% 免费——无需订阅，只需通过 Wi-Fi 网络流式传输您自己的音乐。无论您是想整理大量 MP3 收藏、通过 Wi-Fi 收听 FLAC，还是只想在不通过 iTunes 同步的情况下享受本地音乐，此设置都非常适合您。
+此设置 100% 免费——无需订阅，只需通过 Wi-Fi 网络流式传输你自己的音乐。无论你是想整理大量 MP3 收藏、通过 Wi-Fi 收听 FLAC，还是只想在不通过 iTunes 同步的情况下享受本地音乐，此设置都非常适合你。
 
 ## 在 Mac / PC / Linux / NAS 上下载并安装 Kodi
 
@@ -34,14 +34,14 @@ readingTime: 5
 {{< ls-card subtitle="Kodi 主页" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/1_kodi_main_page.webp" >}}
 {{< /cards >}}
 
-点击**下载**并向下滚动找到适合您电脑的版本。
-选择您的操作系统。在此示例中，我们将使用 **macOS**。
+点击**下载**并向下滚动找到适合你电脑的版本。
+选择你的操作系统。在此示例中，我们将使用 **macOS**。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Kodi 下载页面" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/2_kodi_downloads_page.webp" >}}
 {{< /cards >}}
 
-如果您有 Intel Mac，请点击 **Intel (x86/64)**，或者为 M1、M2、M3 Mac 点击 **Apple Silicon** 开始下载。
+如果你有 Intel Mac，请点击 **Intel (x86/64)**，或者为 M1、M2、M3 Mac 点击 **Apple Silicon** 开始下载。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="选择 macOS 安装程序" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/3_kodi_macos_downloads.webp" >}}
@@ -66,7 +66,7 @@ readingTime: 5
 {{< ls-card title="" subtitle="将 Kodi 拖到应用程序中安装" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/6_install_kodi_mac.webp" >}}
 {{< /cards >}}
 
-启动 Kodi。您可能需要在**系统偏好设置 → 安全性与隐私 → 仍然打开**中允许它。
+启动 Kodi。你可能需要在**系统偏好设置 → 安全性与隐私 → 仍然打开**中允许它。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="Kodi 主屏幕" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/7_kodi_main_screen.webp" >}}
@@ -104,7 +104,7 @@ readingTime: 5
 {{< ls-card subtitle="添加音乐源" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/14_kodi_music_source_added.webp" >}}
 {{< /cards >}}
 
-确认并让 Kodi 扫描您的音乐库。
+确认并让 Kodi 扫描你的音乐库。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="确认音乐源" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/15_kodi_add_media_to_library_confirmation.webp" >}}
@@ -122,7 +122,7 @@ readingTime: 5
 
 启用选项：**共享我的媒体库**。
 
-Kodi 现在作为 DLNA 服务器在您的本地 Wi-Fi 网络上运行。
+Kodi 现在作为 DLNA 服务器在你的本地 Wi-Fi 网络上运行。
 
 {{< cards cols="1">}}
 {{< ls-card subtitle="在 Kodi 中启用 DLNA" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/21_kodi_enable_dlna_server.webp" >}}
@@ -138,10 +138,10 @@ Kodi 现在作为 DLNA 服务器在您的本地 Wi-Fi 网络上运行。
 
 ## 下载 iOS 音乐流媒体应用
 
-获取一个免费的 iOS DLNA 客户端应用，让您从各种云存储服务和 DLNA 服务器流式传输音乐。
+获取一个免费的 iOS DLNA 客户端应用，让你从各种云存储服务和 DLNA 服务器流式传输音乐。
 
-- 如果您的收藏主要是 MP3 和其他标准音频格式，请使用 **Evermusic**。
-- 如果您有 FLAC、ALAC 或 DSD 等格式的高分辨率音乐库，请选择 **Flacbox**。
+- 如果你的收藏主要是 MP3 和其他标准音频格式，请使用 **Evermusic**。
+- 如果你有 FLAC、ALAC 或 DSD 等格式的高分辨率音乐库，请选择 **Flacbox**。
 
 两个应用都可在 **iOS** 和 **macOS** 上使用，且免费。
 
@@ -156,7 +156,7 @@ Kodi 现在作为 DLNA 服务器在您的本地 Wi-Fi 网络上运行。
 {{< /cards >}}
 
 向下滚动并点击**本地网络 - 可用设备**以发现 DLNA 服务器。
-在此部分中，您将看到本地网络上所有可用的设备。您的 **Kodi DLNA 服务器**应该出现在这里。点击 Kodi 服务器进行连接。
+在此部分中，你将看到本地网络上所有可用的设备。你的 **Kodi DLNA 服务器**应该出现在这里。点击 Kodi 服务器进行连接。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 中的可用 DLNA 设备" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/19_evermusic_app_available_devices.webp" >}}
@@ -182,7 +182,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 
 返回**连接**部分。添加的 DLNA 服务器现在将显示在这里。随时点击其图标重新连接。
 
-您还可以在这里启用 **Last.fm 记录**。播放统计数据将保存到您的 Last.fm 账户中。
+你还可以在这里启用 **Last.fm 记录**。播放统计数据将保存到你的 Last.fm 账户中。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 中的连接" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
@@ -190,9 +190,9 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 
 ## 构建音乐库
 
-**Evermusic** 和 **Flacbox** 都允许您将音乐添加到媒体库，并按**元数据标签**（如艺术家、专辑、流派和作曲家）进行组织。
+**Evermusic** 和 **Flacbox** 都允许你将音乐添加到媒体库，并按**元数据标签**（如艺术家、专辑、流派和作曲家）进行组织。
 
-首先，打开**音乐库**部分。向下滚动到**工具和偏好设置**，然后点击**添加音乐**。
+首先，打开**资料库**部分。点击右上角的**更多操作**按钮，然后选择**添加文件**。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 音乐库" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -216,7 +216,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 {{< ls-card title="" subtitle="选择要添加的音乐文件夹" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
 {{< /cards >}}
 
-应用将扫描您选择的文件，并使用元数据将其组织到艺术家、专辑、流派和作曲家等部分。
+应用将扫描你选择的文件，并使用元数据将其组织到艺术家、专辑、流派和作曲家等部分。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="带分类的音乐库" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/30_evermusic_library_with_categories.webp" >}}
@@ -224,7 +224,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 
 ## 创建播放列表
 
-您还可以创建自己的播放列表。
+你还可以创建自己的播放列表。
 
 首先，打开**播放列表**标签页。
 
@@ -268,7 +268,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 {{< ls-card title="" subtitle="播放列表已启用离线模式" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-点击**更多操作**按钮探索其他选项。您可以：
+点击**更多操作**按钮探索其他选项。你可以：
 
 - 归档播放列表
 - 更改专辑封面
@@ -282,20 +282,20 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 
 ## 总结
 
-使用 **Evermusic** 和 **Flacbox**，将您的 iPhone、iPad 或 Mac 变成强大的 DLNA 音乐播放器非常简单。
+使用 **Evermusic** 和 **Flacbox**，将你的 iPhone、iPad 或 Mac 变成强大的 DLNA 音乐播放器非常简单。
 
-- 直接从您的 **Kodi DLNA 服务器**流式传输 MP3 或高分辨率 FLAC
+- 直接从你的 **Kodi DLNA 服务器**流式传输 MP3 或高分辨率 FLAC
 - 构建按元数据分组的个人音乐库（专辑、流派、作曲家）
 - 创建和管理**自定义播放列表**
 - 启用**离线模式**以便随时随地收听
 - 连接到**多个云服务**和**本地网络设备**
-- 使用 **Last.fm 集成**跟踪您的收听习惯
+- 使用 **Last.fm 集成**跟踪你的收听习惯
 
-无论您是发烧友还是普通听众，Evermusic 和 Flacbox 都能为您提供无缝音乐流媒体和组织所需的一切。
+无论你是发烧友还是普通听众，Evermusic 和 Flacbox 都能为你提供无缝音乐流媒体和组织所需的一切。
 
 {{< ls-app-details ids="885367198, 1097564256" notes="false" >}}
 
-立即开始构建您的个人音乐体验。
+立即开始构建你的个人音乐体验。
 
 ## 常见问题
 
@@ -308,7 +308,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 {{% /ls-details %}}
 
 {{% ls-details title="从 Kodi 流式传输后可以离线收听吗？" closed="true" %}}
-可以。在任何播放列表上启用离线模式，应用将把所有曲目下载到您的设备上。
+可以。在任何播放列表上启用离线模式，应用将把所有曲目下载到你的设备上。
 {{% /ls-details %}}
 
 {{% ls-details title="使用 DLNA 需要高级订阅吗？" closed="true" %}}
@@ -316,7 +316,7 @@ Evermusic 将显示通过 Kodi 共享的媒体库文件夹。
 {{% /ls-details %}}
 
 {{% ls-details title="我的 iPhone 需要与 Kodi 在同一个 Wi-Fi 网络上吗？" closed="true" %}}
-是的。DLNA 流式传输通过您的本地网络工作。Kodi 服务器和 iOS 设备都必须连接到同一个 Wi-Fi 网络。
+是的。DLNA 流式传输通过你的本地网络工作。Kodi 服务器和 iOS 设备都必须连接到同一个 Wi-Fi 网络。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用 NAS 代替 Mac 或 PC 使用此设置吗？" closed="true" %}}

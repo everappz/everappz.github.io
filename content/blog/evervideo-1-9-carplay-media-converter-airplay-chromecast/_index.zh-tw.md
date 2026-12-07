@@ -39,7 +39,7 @@ Evervideo 1.9 把你的影片和音訊收藏帶進車內。將 iPhone 連接到 
 
 - **媒體庫**：包含你的影片、專輯、播放列表、最近播放與最愛項目。
 - **檔案**：iPhone 上的檔案，縮圖產生後立即顯示，並沿用 App 中熟悉的彩色檔案圖示。
-- **連接**：直接在車上瀏覽雲端儲存空間、NAS 與媒體伺服器（Dropbox、Google Drive、OneDrive、iCloud Drive、Plex、Jellyfin、SMB、WebDAV 等）。
+- **連線**：直接在車上瀏覽雲端儲存空間、NAS 與媒體伺服器（Dropbox、Google Drive、OneDrive、iCloud Drive、Plex、Jellyfin、SMB、WebDAV 等）。
 - **照片與 iTunes 資料庫**：播放「照片」圖庫和 iTunes 資料庫中的影片與音樂。
 - **設定**：採用清晰的雙欄磚塊版面，讓你能在車用顯示器上安全地變更播放選項。
 

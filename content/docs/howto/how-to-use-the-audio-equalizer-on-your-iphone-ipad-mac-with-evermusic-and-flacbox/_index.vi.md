@@ -53,7 +53,7 @@ Việc kích hoạt và tùy chỉnh bộ cân bằng trong các ứng dụng c�
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Để tăng thêm âm lượng, sử dụng thanh trượt **tiền khuếch đại**.
+7. Để tăng thêm âm lượng, sử dụng thanh trượt **Bộ tiền khuếch đại**.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 

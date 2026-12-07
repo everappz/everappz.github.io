@@ -55,7 +55,7 @@ To gratka dla fanów samodzielnie hostowanego wideo. Evervideo 1.7 zamienia twoj
 - **Jellyfin** — **całkowicie darmowy i open-source** serwer multimedialny (społecznościowy fork Emby). Obsługuje filmy, seriale, muzykę, książki i nagrania domowe. Bez kont, bez telemetrii, bez subskrypcji. Wybór numer jeden dla użytkowników, którzy chcą samodzielnie hostowanego streamingu bez komercyjnych zobowiązań.
 - **Emby** — serwer multimedialny **freemium**. Główny serwer jest darmowy; **Emby Premiere** to jednorazowy lub roczny zakup, który odblokowuje aplikacje mobilne, synchronizację offline, Tryb kinowy i więcej. Evervideo łączy się zarówno z bibliotekami darmowymi, jak i Premiere.
 
-Niezależnie od tego, który serwer prowadzisz, Evervideo streamuje twoją pełną bibliotekę — filmy, seriale, nagrania domowe i osadzone ścieżki napisów — z korektorem wideo, obsługą 360°, Picture-in-Picture, AirPlay i Chromecast.
+Niezależnie od tego, który serwer prowadzisz, Evervideo streamuje twoją pełną bibliotekę — filmy, seriale, nagrania domowe i osadzone ścieżki napisów — z korektorem wideo, obsługą 360°, trybem Obraz w obrazie, AirPlay i Chromecast.
 
 ### Nowe protokoły sieciowe: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Oglądanie filmów w trybie pełnoekranowym powinno być bezwysiłkowe. Evervide
 
 ### Podwójne dotknięcie — przeskocz do przodu lub do tyłu
 
-Dotknij dwukrotnie **prawej strony** ekranu, by **przeskoczyć do przodu** o konfigurowalną liczbę sekund. Dotknij dwukrotnie **lewej strony**, by **wrócić**. Możesz zmienić interwał (domyślnie: 10 sekund) w **Ustawienia → Odtwarzanie → Interwał przeskoku gestem** — wybierz cokolwiek od 5 sekund (do precyzyjnego przewijania) do 60 sekund (do przeskakiwania intra).
+Dotknij dwukrotnie **prawej strony** ekranu, by **przeskoczyć do przodu** o konfigurowalną liczbę sekund. Dotknij dwukrotnie **lewej strony**, by **wrócić**. Możesz zmienić interwały (domyślnie: 10 sekund) w **Ustawienia → Odtwarzacz multimedialny → Personalizacja**, w opcjach **Przewiń czas do przodu** i **Przewiń czas wstecz** — wybierz cokolwiek od 5 sekund (do precyzyjnego przewijania) do 60 sekund (do przeskakiwania intra).
 
 To gest, który użytkownicy YouTube i Netflixa od razu rozpoznają, a teraz jest natywnie w Evervideo dla każdego wideo, z każdego źródła.
 
@@ -184,7 +184,7 @@ W pełnoekranowym odtwarzaniu wideo **dotknij dwukrotnie prawej strony**, by prz
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę zmienić interwał przeskoku przy podwójnym dotknięciu?" closed="true" %}}
-Tak. Przejdź do **Ustawienia → Odtwarzanie → Interwał przeskoku gestem** i wybierz wartość między 5 a 60 sekund. Większość użytkowników zostawia ją na 10 lub 15 sekundach.
+Tak. Przejdź do **Ustawienia → Odtwarzacz multimedialny → Personalizacja**, a następnie ustaw **Przewiń czas do przodu** i **Przewiń czas wstecz** na wartość między 5 a 60 sekund. Większość użytkowników zostawia ją na 10 lub 15 sekundach.
 {{% /ls-details %}}
 
 {{% ls-details title="Co to jest Wi-Fi Drive w Evervideo?" closed="true" %}}

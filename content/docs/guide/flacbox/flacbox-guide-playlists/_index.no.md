@@ -30,11 +30,11 @@ Spillelister i Flacbox kan inneholde en blanding av online skysanger, offline ne
 Dette utløser dialogen Legg til sanger, der du kan plukke ut sporene du ønsker å inkludere i den nye spillelisten. Spor er praktisk kategorisert etter kildetype:
 
 - **Bibliotek** — spor som allerede er i musikkbiblioteket ditt.
-- **Filer i denne appen** — lydfiler i appens Documents-mappe (lastet ned fra skylagring, importert via Wi-Fi Drive eller lagt til gjennom Finder-fildeling).
+- **Filer i denne applikasjonen** — lydfiler i appens Documents-mappe (lastet ned fra skylagring, importert via Wi-Fi Drive eller lagt til gjennom Finder-fildeling).
 - **Filer på denne enheten** — lydfiler som befinner seg andre steder på enheten din, ikke i denne appen.
 - **Tilkoblinger** — online filer i de tilkoblede skylagringstjenestene dine.
 
-Som standard kan du bare legge til ett spor én gang i en spilleliste. Hvis du vil tillate duplikater, aktiver denne funksjonen i Innstillinger → Musikkbibliotek → Spillelister → Duplikater i spilleliste → Aktiver.
+Som standard kan du bare legge til ett spor én gang i en spilleliste. Hvis du vil tillate duplikater, aktiver denne funksjonen i Innstillinger → Bibliotek → Spillelister → Duplikater i en spilleliste → Aktiver.
 
 ## Importer Spilleliste
 
@@ -56,11 +56,11 @@ Appen analyserer spillelistefilen, oppretter en liste over spor og finner disse 
 
 Når du åpner en spilleliste, vises Spilleliste Detaljskjermen. Du finner en **"..."**-knapp øverst til høyre med spillelistealternativer, og tre knapper under kunstverket: Søk, Fortsett avspilling, Spill alle og Stokk alle. Det er også en avkrysningsboks for Frakoblet modus for å slå på og av fullstendig frakoblet synkronisering av spillelisten.
 
-- **Fortsett avspilling** — gjenopprett den sist lagrede avspillingsposisjonen for denne spillelisten.
+- **Fortsett avspillingen** — gjenopprett den sist lagrede avspillingsposisjonen for denne spillelisten.
 - **Søk** — utfør et søk i gjeldende spilleliste.
-- **Spill alle** — legg til alle spor fra gjeldende spilleliste i spillerkøen.
-- **Stokk alle** — som **Spill alle**, men stokker sporene før de legges til i lydspillerkøen.
-- **Frakoblet modus** — last ned alle spor fra denne spillelisten til lokale filer. Nye elementer som legges til i spillelisten, lastes også automatisk ned.
+- **Spill av alt** — legg til alle spor fra gjeldende spilleliste i spillerkøen.
+- **Bland alle** — som **Spill av alt**, men stokker sporene før de legges til i lydspillerkøen.
+- **Offline-modus** — last ned alle spor fra denne spillelisten til lokale filer. Nye elementer som legges til i spillelisten, lastes også automatisk ned.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Spilleliste Detaljskjerm" image="/docs/guide/flacbox/img/playlist-details-screen.webp" >}}
@@ -70,12 +70,12 @@ Når du åpner en spilleliste, vises Spilleliste Detaljskjermen. Du finner en **
 
 Du kan åpne handlinger for en spilleliste ved å trykke på **"..."**-knappen ved siden av spillelistetittelen. Tilgjengelige handlinger:
 
-- **Spill alle** — legger spillelistespor til en ny spillerkø.
-- **Spill neste** — legger spillelistespor til toppen av den eksisterende spillerkøen.
-- **Spill senere** — legger spillelistespor til bunnen av den eksisterende spillerkøen.
+- **Spill av alt** — legger spillelistespor til en ny spillerkø.
+- **Spill av neste** — legger spillelistespor til toppen av den eksisterende spillerkøen.
+- **Spill av senere** — legger spillelistespor til bunnen av den eksisterende spillerkøen.
 - **Rediger bilde** — endre kunstverket for spillelisten.
-- **Aktiver frakoblet modus** — slå på frakoblet modus for spillelisten. Både eksisterende og nye spor lastes ned automatisk. Les mer om frakoblet modus [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Eksporter sangliste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT** som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Aktiver offline-modus** — slå på frakoblet modus for spillelisten. Både eksisterende og nye spor lastes ned automatisk. Les mer om frakoblet modus [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+- **Eksporter liste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT** som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Legg til i arkiv** — arkiver denne spillelisten (inkludert m3u-fil, albumomslag og alle spor) i en enkelt ZIP som beskrevet [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Premiumfunksjon.
 - **Legg til sanger** — legg til flere sanger i gjeldende spilleliste.
 - **Gi nytt navn** — gi nytt navn til spillelisten.
@@ -90,15 +90,15 @@ Du kan åpne handlinger for en spilleliste ved å trykke på **"..."**-knappen v
 Du kan åpne handlinger for en spilleliste ved å trykke på **"..."**-knappen øverst til høyre. Tilgjengelige handlinger:
 
 - **Velg** — aktiver sporvalg-modus, nyttig for å slette flere spor fra spillelisten eller endre rekkefølgen.
-- **Spill neste** — legg spillelistespor til toppen av den eksisterende spillerkøen.
-- **Spill senere** — legg spillelistespor til bunnen av den eksisterende spillerkøen.
+- **Spill av neste** — legg spillelistespor til toppen av den eksisterende spillerkøen.
+- **Spill av senere** — legg spillelistespor til bunnen av den eksisterende spillerkøen.
 - **Legg til sanger** — legg til nye sanger i spillelisten.
-- **Omorganiser sanger** — endre manuelt rekkefølgen på sanger i spillelisten ved hjelp av dra og slipp.
+- **Endre rekkefølgen på sangene** — endre manuelt rekkefølgen på sanger i spillelisten ved hjelp av dra og slipp.
 - **Gi nytt navn** — gi nytt navn til gjeldende spilleliste.
 - **Rediger bilde** — endre albumkunstverk for gjeldende spilleliste.
-- **Eksporter sangliste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT**. Les mer [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Eksporter liste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT**. Les mer [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Legg til i arkiv** — ZIP gjeldende spilleliste inkludert alle spor og m3u-fil. Les mer [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sorter** — endre rekkefølgen på spor i spillelisten. Sorteringsalternativer inkluderer **Sangtittel, Sangnummer, Album, Artist, Albumartist, Sjanger, Komponist, Vurdering, År, Slag per minutt, Varighet, Filnavn, Filmodifiseringsdato, Filopplastingsdato** og **Manuell**. Alternativet **Manuell** sortering tillater manuell omorganisering av sanger ved hjelp av dra og slipp.
+- **Sorter** — endre rekkefølgen på spor i spillelisten. Sorteringsalternativer inkluderer **Tittel på sporet, Nummer på sporet, Album, Artist, Albumartist, Sjanger, Komponist, Vurdering, År, Slag per minutt, Varighet, Filnavn, Filmodifiseringsdato, Filopplastingsdato** og **Manuell**. Alternativet **Manuell** sortering tillater manuell omorganisering av sanger ved hjelp av dra og slipp.
 - **Søk** — søk etter en bestemt sang i gjeldende spilleliste.
 - **Rutenett / Liste** — endre skjermoppsettspresentasjonen.
 - **Slett spilleliste** — slett spillelisten fra musikkbiblioteket. Denne handlingen sletter ikke spor fra lagringen din, men **kan ikke angres**.
@@ -107,7 +107,7 @@ Du kan åpne handlinger for en spilleliste ved å trykke på **"..."**-knappen �
 
 For å endre rekkefølgen på sanger i en spilleliste, trykk på **"..."**-knappen øverst til høyre og velg **Velg** for å gå inn i valg-modus. Bruk omorganiseringskontrollen og dra-og-slipp-bevegelsene ved siden av hvert spor for å flytte dem opp eller ned. Trykk på omorganiseringskontrollen for å flytte sporet til toppen av listen. For å gå ut av valg-modus og bruke endringene, trykk på **Ferdig**.
 
-For en enda enklere arbeidsflyt på lange spillelister, velg Flere handlinger → Omorganiser sanger for å gå inn i dedikert dra-og-slipp omorganiserings-modus.
+For en enda enklere arbeidsflyt på lange spillelister, velg Flere handlinger → Endre rekkefølgen på sangene for å gå inn i dedikert dra-og-slipp omorganiserings-modus.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Omorganiser Sanger i en Spilleliste" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -123,7 +123,7 @@ For å endre omslagsbildet for en spilleliste, trykk på **"..."**-knappen øver
 
 ## Slette Flere Sanger fra en Spilleliste
 
-Åpne spillelisten, trykk på **"..."**-knappen øverst til høyre og velg **Velg** for å gå inn i valg-modus. Velg sporene du vil slette og trykk på **Slett fra spilleliste** nederst på skjermen. Bekreft ved å trykke på **Ferdig**.
+Åpne spillelisten, trykk på **"..."**-knappen øverst til høyre og velg **Velg** for å gå inn i valg-modus. Velg sporene du vil slette og trykk på **Fjern fra spilleliste** nederst på skjermen. Bekreft ved å trykke på **Ferdig**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Valg-Modus i Spilleliste Detaljskjermen" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -133,18 +133,18 @@ For å endre omslagsbildet for en spilleliste, trykk på **"..."**-knappen øver
 
 Hvert spor i en spilleliste har en liste over handlinger, tilgjengelig ved å trykke på **"..."**-knappen. Hvis du ikke kan se alle handlinger, rull ned for å se dem. Du kan slette sporet fra spillelisten, laste det ned, redigere lydtagger og mer.
 
-- **Spill neste** — legger sporet til toppen av spillerkøen.
-- **Spill senere** — legger sporet til bunnen av spillerkøen.
-- **Legg til spilleliste** — legger sporet til en annen spilleliste.
-- **Legg til favoritter** — merker sporet som en favoritt for rask tilgang.
-- **Last ned** — gjør sporet tilgjengelig frakoblet. Det vises i overføringskøen og fanen **Lokale filer** i seksjonen **Nedlastet musikk** i musikkbiblioteket.
+- **Spill av neste** — legger sporet til toppen av spillerkøen.
+- **Spill av senere** — legger sporet til bunnen av spillerkøen.
+- **Legg til i spilleliste** — legger sporet til en annen spilleliste.
+- **Legg til i favoritter** — merker sporet som en favoritt for rask tilgang.
+- **Last ned** — gjør sporet tilgjengelig frakoblet. Det vises i overføringskøen og fanen **Lokale filer** i seksjonen **Filer i denne applikasjonen** i musikkbiblioteket.
 - **Rediger lydtagger** — åpner den innebygde taggeditoren for å endre spormetadata.
 - **Åpne i** — eksporterer sporet og åpner det i en annen app.
 - **Vis i mappe** — avslører mappen der lydfilen befinner seg.
 - **Vis i Finder** — for filer importert fra Mac-en din, avslører dette mappen der lydfilen befinner seg på Mac-en din.
-- **Slett fra spilleliste** — sletter sporet fra spillelisten.
-- **Slett fra skytjeneste** — sletter sporet fra spillelisten og den tilknyttede skytjenesten. **Denne handlingen kan ikke angres.**
-- **Slett fra musikkbibliotek** — sletter sporet fra musikkbiblioteket, og etterlater filen i lagringen urørt.
+- **Fjern fra spilleliste** — sletter sporet fra spillelisten.
+- **Slett fra skylagring** — sletter sporet fra spillelisten og den tilknyttede skytjenesten. **Denne handlingen kan ikke angres.**
+- **Slett fra biblioteket** — sletter sporet fra musikkbiblioteket, og etterlater filen i lagringen urørt.
 
 ## Tilgjengelighet
 
@@ -153,7 +153,7 @@ Flacbox er fullt tilgjengelig med **VoiceOver**-teknologi, som sikrer at hver ko
 ### Justere Sporposisjon i en Spilleliste med VoiceOver
 
 1. Åpne en spilleliste og trykk på **Mer**-knappen.
-2. Velg **Endre sangorden**. Visningen bytter til redigeringsmodus.
+2. Velg **Endre rekkefølgen på sangene**. Visningen bytter til redigeringsmodus.
 3. Trykk på omorganiserings-indikator-ikonet nær spornavnet for å gi det fokus.
 4. **Dobbelttrykk** raskt på omorganiserings-indikatorikonet. På det andre trykket, ikke slipp fingeren — hold den til du hører en lyd som indikerer at cellen er klar til å bli flyttet.
 5. Nå kan du flytte cellen til en ny posisjon.

@@ -28,18 +28,18 @@ Die beliebtesten Audioformate werden unterstützt: mpeg, aifc, 3gp, avi, aif, la
 
 ## Wiedergabesteuerungen
 
-Am unteren Rand des Player-Bildschirms findest du Wiedergabesteuerungen. Dazu gehören Schaltflächen wie "Wiedergabe", "Pause", "Nächster Titel" und "Vorheriger Titel". Es gibt sogar einige standardmäßig ausgeblendete Steuerungen wie "Nächste 30 Sek." und "Vorherige 30 Sek.", die in den App-Einstellungen aktiviert werden können. Für Vor- oder Rückspulen verwende eine Tippen-und-Halten-Geste mit den Schaltflächen "Nächster/Vorheriger Titel". Wenn du zu einem bestimmten Teil des Titels springen möchtest, verwende den Wiedergabe-Schieberegler.
+Am unteren Rand des Player-Bildschirms findest du Wiedergabesteuerungen. Dazu gehören Schaltflächen wie "Wiedergabe", "Pause", "Nächster Titel" und "Vorheriger Titel". Es gibt sogar einige standardmäßig ausgeblendete Steuerungen wie "Zeit vorspringen" und "Zeit zurückspringen", die in den App-Einstellungen aktiviert werden können. Für Vor- oder Rückspulen verwende eine Tippen-und-Halten-Geste mit den Schaltflächen "Nächster/Vorheriger Titel". Wenn du zu einem bestimmten Teil des Titels springen möchtest, verwende den Wiedergabe-Schieberegler.
 
 ## Wiederholen und Zufallswiedergabe
 
 Wenn du den Wiederholungsmodus ändern möchtest, reicht ein einfaches Tippen auf die Wiederholungsschaltfläche. Du hast mehrere Optionen:
 
-- "Alle wiederholen" – zum Schleifen aller Titel in deiner Wiedergabewarteschlange.
-- "Einen wiederholen" – zum Wiederholen nur des aktuellen Titels.
-- "Wiedergabe stoppen" – zum Pausieren der Wiedergabe, wenn der aktuelle Titel endet.
-- "Nicht wiederholen" – damit deine Warteschlange ohne Wiederholung durchgespielt wird.
+- "Wiederholen: Alle" – zum Schleifen aller Titel in deiner Wiedergabewarteschlange.
+- "Wiederholen: Eins" – zum Wiederholen nur des aktuellen Titels.
+- "Wiederholen: Stoppen" – zum Pausieren der Wiedergabe, wenn der aktuelle Titel endet.
+- "Wiederholen: Deaktiviert" – damit deine Warteschlange ohne Wiederholung durchgespielt wird.
 
-Wenn du Lust auf etwas Zufälliges hast, ist die Option "Zufallswiedergabe" deine erste Wahl. Sie mischt die Reihenfolge deiner Titel in der Warteschlange und gibt dir jedes Mal ein frisches Hörerlebnis. Du kannst einfach zwischen "Zufallswiedergabe aus" und "Zufallswiedergabe ein" wechseln.
+Wenn du Lust auf etwas Zufälliges hast, ist die Option "Zufallswiedergabe" deine erste Wahl. Sie mischt die Reihenfolge deiner Titel in der Warteschlange und gibt dir jedes Mal ein frisches Hörerlebnis. Du kannst einfach zwischen "Zufällig: Deaktiviert" und "Zufällig: Aktiviert" wechseln.
 
 ## Lautstärkeregelung
 
@@ -66,7 +66,7 @@ Wenn du AirPlay bevorzugst, suche nach der AirPlay-Schaltfläche am unteren Rand
   {{< ls-card title="" subtitle="10-Band-Audio-Equalizer" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic enthält einen 10-Band-Equalizer mit iPod-ähnlichen Presets, einem Vorverstärker und manuellen Equalizer-Einstellungen. Um den Equalizer zu aktivieren, tippe einfach auf die Schaltfläche "Equalizer" in der unteren Symbolleiste und schalte den Schalter in der oberen rechten Ecke um. Du kannst aus einer Reihe vordefinierter Equalizer-Presets wie "Akustik", "Bass-Booster", "Klassisch" und mehr auswählen. Wenn du ein Klangbegeisterter bist, wirst du die Möglichkeit schätzen, jedes Frequenzband mithilfe von Schiebereglern fein abzustimmen. Erstelle und speichere gerne deine eigenen Audio-Equalizer-Presets. Wenn ein Titel nicht laut genug ist, kannst du auch die Vorverstärker-Verstärkung anpassen. Wir haben detailliertere Anweisungen zur Verwendung des Equalizers [hier](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic enthält einen 10-Band-Equalizer mit iPod-ähnlichen Presets, einem Vorverstärker und manuellen Equalizer-Einstellungen. Um den Equalizer zu aktivieren, tippe einfach auf die Schaltfläche "Audio-Equalizer" in der unteren Symbolleiste und schalte den Schalter in der oberen rechten Ecke um. Du kannst aus einer Reihe vordefinierter Equalizer-Presets wie "Acoustic", "Bass Booster", "Classical" und mehr auswählen. Wenn du ein Klangbegeisterter bist, wirst du die Möglichkeit schätzen, jedes Frequenzband mithilfe von Schiebereglern fein abzustimmen. Erstelle und speichere gerne deine eigenen Audio-Equalizer-Presets. Wenn ein Titel nicht laut genug ist, kannst du auch die Vorverstärker-Verstärkung anpassen. Wir haben detailliertere Anweisungen zur Verwendung des Equalizers [hier](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Player-Modus-Symbolleiste
 
@@ -77,7 +77,7 @@ Evermusic enthält einen 10-Band-Equalizer mit iPod-ähnlichen Presets, einem Vo
 Für einige ausgewählte Player-Bildschirmstile findest du eine Player-Modus-Symbolleiste oben auf dem Player-Bildschirm, direkt unter der Navigationsleiste. Diese praktische Symbolleiste enthält drei Schaltflächen:
 
 - "Suchen" – Ideal, um schnell einen bestimmten Titel in deiner Wiedergabewarteschlange zu finden.
-- "Wiedergabegeschwindigkeitskontrolle" – Passe deine Wiedergabegeschwindigkeit von 0,02x bis 3,00x an. Perfekt für diejenigen, die Hörbücher und Vorlesungen genießen. Um zu den Standard-Geschwindigkeitseinstellungen zurückzukehren, tippe einfach auf "Normale" Geschwindigkeit.
+- "Wiedergabegeschwindigkeitskontrolle" – Passe deine Wiedergabegeschwindigkeit von 0,02x bis 3,00x an. Perfekt für diejenigen, die Hörbücher und Vorlesungen genießen. Um zu den Standard-Geschwindigkeitseinstellungen zurückzukehren, tippe einfach auf "Normale Geschwindigkeit".
 
 ## Audio-Lesezeichen
 
@@ -106,8 +106,8 @@ Um Titelkommentare und eingebettete Liedtexte sowie LRC-Dateien anzuzeigen, befo
 1. Öffne Einstellungen.
 2. Gehe zu Audioplayer.
 3. Wähle Personalisierung.
-4. Tippe auf Schaltflächen auf dem Hauptbildschirm.
-5. Aktiviere Kommentare.
+4. Tippe auf Aktionen auf dem Hauptbildschirm.
+5. Aktiviere Liedtexte.
 
 Eine vollständige Anleitung zum Anzeigen von Liedtexten findest du [hier](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -119,18 +119,18 @@ Eine vollständige Anleitung zum Anzeigen von Liedtexten findest du [hier](/docs
 
 Jeder Song in deiner Audioplayer-Warteschlange hat ein Menü mit weiteren Aktionen, auf das du durch Tippen auf die Drei-Punkte-Schaltfläche neben dem Songtitel zugreifen kannst. Die verfügbaren Aktionen sind:
 
-- **Als nächstes abspielen**: Fügt den Song an die oberste Stelle der Wiedergabewarteschlange hinzu.
-- **Zu Wiedergabeliste hinzufügen**: Fügt den Song zu einer Wiedergabeliste hinzu, mit der Option, eine neue Wiedergabeliste zu erstellen.
+- **Als Nächstes wiedergeben**: Fügt den Song an die oberste Stelle der Wiedergabewarteschlange hinzu.
+- **Zur Wiedergabeliste hinzufügen**: Fügt den Song zu einer Wiedergabeliste hinzu, mit der Option, eine neue Wiedergabeliste zu erstellen.
 - **Zu Favoriten hinzufügen**: Markiert den Song als Favorit für schnellen Zugriff.
-- **Herunterladen**: Speichert den Song in lokalen Dateien, erscheint in der Registerkarte "Lokale Dateien" und im Abschnitt "Offline-Musik".
+- **Herunterladen**: Speichert den Song in lokalen Dateien, erscheint in der Registerkarte "Lokale Dateien" und im Abschnitt "Lokale Dateien" der Bibliothek.
 - **Audio-Tags bearbeiten**: Öffnet den integrierten Audio-Tags-Editor, um fehlende Metadaten zu korrigieren und den Song in deinem Speicher zu ändern.
 - **Im Ordner anzeigen**: Zeigt den Ordner an, in dem die Audiodatei gespeichert ist.
 - **Im Finder anzeigen**: Für Dateien, die von deinem Mac importiert wurden, zeigt diese Aktion den Ordner an, in dem die Audiodatei auf deinem Mac gespeichert ist.
-- **Öffnen mit**: Exportiert die Audiodatei in eine andere App.
-- **Aus der Warteschlange löschen**: Entfernt den ausgewählten Song aus der Audioplayer-Warteschlange.
-- **Aus dem Cloud-Dienst löschen**: Löscht den Song sowohl aus der Musikbibliothek als auch aus dem Cloud-Speicher (bitte beachte, dass diese Aktion nicht rückgängig gemacht werden kann).
+- **Öffnen in**: Exportiert die Audiodatei in eine andere App.
+- **Aus Warteschlange entfernen**: Entfernt den ausgewählten Song aus der Audioplayer-Warteschlange.
+- **Aus Cloud-Speicher löschen**: Löscht den Song sowohl aus der Musikbibliothek als auch aus dem Cloud-Speicher (bitte beachte, dass diese Aktion nicht rückgängig gemacht werden kann).
 - **Aus lokalen Dateien löschen**: Löscht den Song sowohl aus der Musikbibliothek als auch aus dem lokalen Speicher (bitte beachte, dass diese Aktion nicht rückgängig gemacht werden kann).
-- **Aus der Musikbibliothek löschen**: Löscht den Song aus deiner Musikbibliothek, während die Datei im Speicher bleibt.
+- **Aus Bibliothek löschen**: Löscht den Song aus deiner Musikbibliothek, während die Datei im Speicher bleibt.
 
 ## Zusätzliche Player-Aktionen
 
@@ -139,9 +139,9 @@ Tippe auf die Schaltfläche für weitere Aktionen "..." auf der linken Seite des
 - **Wiedergabe fortsetzen**: Fahre fort, wo du aufgehört hast, einschließlich Warteschlange und Medienposition. Dies ist besonders nützlich für Hörbücher und kann in den App-Einstellungen aktiviert werden.
 - **Suchen**: Finde schnell einen bestimmten Titel in deiner Audioplayer-Warteschlange.
 - **Lesezeichen**: Zeige deine Liste der erstellten Audio-Lesezeichen an.
-- **Kommentare**: Zeige Titelkommentare und eingebettete Liedtexte sowie LRC-Dateien an.
+- **Liedtexte**: Zeige Titelkommentare und eingebettete Liedtexte sowie LRC-Dateien an.
 - **Geschwindigkeit**: Passe die Wiedergabegeschwindigkeit nach deinen Wünschen an.
-- **Aktuell**: Greife auf eine Liste der zuletzt gespielten Songs zu.
+- **Zuletzt verwendet**: Greife auf eine Liste der zuletzt gespielten Songs zu.
 - **Favoriten**: Sieh deine Sammlung der als Favoriten markierten Songs.
 - **Audio-Equalizer**: Aktiviere den Audio-Equalizer.
 - **Schlaf-Timer**: Stelle einen Timer ein, um die Wiedergabe nach einem bestimmten Intervall zu stoppen. Großartig für die Momente, wenn du beim Musik hören einschlafen möchtest.
@@ -150,13 +150,13 @@ Tippe auf die Schaltfläche für weitere Aktionen "..." auf der linken Seite des
 - **Einstellungen**: Greife auf Audio-Player-Einstellungen zu.
 - **Hilfe**: Finde Unterstützung und Anleitung.
 
-## Aktuell und Favoriten
+## Zuletzt verwendet und Favoriten
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zuletzt gespielte Songs im Player" image="/docs/guide/evermusic/evermusic-guide-player/img/player-recents.webp" >}}
 {{< /cards >}}
 
-Im Player-Bildschirm kannst du auf die Bereiche "Aktuell" und "Favoriten" zugreifen, indem du auf die Schaltfläche "Weitere Aktionen" '…' tippst und den entsprechenden Menüeintrag auswählst. In beiden Bereichen kannst du nach Songs suchen, alle Titel abspielen, alle Titel zufällig abspielen, die Liste exportieren und die Liste löschen. Wir haben detaillierte Anweisungen zum Exportieren von Songlisten [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Im Player-Bildschirm kannst du auf die Bereiche "Zuletzt verwendet" und "Favoriten" zugreifen, indem du auf die Schaltfläche "Weitere Aktionen" '…' tippst und den entsprechenden Menüeintrag auswählst. In beiden Bereichen kannst du nach Songs suchen, alle Titel abspielen, alle Titel zufällig abspielen, die Liste exportieren und die Liste löschen. Wir haben detaillierte Anweisungen zum Exportieren von Songlisten [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Mini-Player-Fenster (nur Mac)
 
@@ -189,28 +189,28 @@ Enthält allgemeine Audio-Player-Einstellungen für die Wiedergabewarteschlange,
 **Verfügbare Optionen:**
 
 - **Wiederholungsmodus**: Ändere den Wiederholungsmodus, um das Verhalten des Audioplayers festzulegen, wenn ein Titel die Wiedergabe beendet hat. Du hast mehrere Optionen:  
-  - "Alle wiederholen" – zum Schleifen aller Titel in deiner Wiedergabewarteschlange.  
-  - "Einen wiederholen" – zum Wiederholen nur des aktuellen Titels.  
-  - "Wiedergabe stoppen" – zum Pausieren der Wiedergabe, wenn der aktuelle Titel endet.  
-  - "Nicht wiederholen" – damit deine Warteschlange ohne Wiederholung durchgespielt wird.
+  - "Wiederholen: Alle" – zum Schleifen aller Titel in deiner Wiedergabewarteschlange.  
+  - "Wiederholen: Eins" – zum Wiederholen nur des aktuellen Titels.  
+  - "Wiederholen: Stoppen" – zum Pausieren der Wiedergabe, wenn der aktuelle Titel endet.  
+  - "Wiederholen: Deaktiviert" – damit deine Warteschlange ohne Wiederholung durchgespielt wird.
 
-- **Zufallsmodus**: Ändere die Titelreihenfolge zufällig. Diese Aktion ändert die Titelreihenfolge in der Warteschlange und Titel werden nacheinander in der neuen Reihenfolge gespielt. Verfügbare Werte: "Zufallswiedergabe aus", "Zufallswiedergabe ein".
+- **Zufallsmodus**: Ändere die Titelreihenfolge zufällig. Diese Aktion ändert die Titelreihenfolge in der Warteschlange und Titel werden nacheinander in der neuen Reihenfolge gespielt. Verfügbare Werte: "Zufällig: Deaktiviert", "Zufällig: Aktiviert".
 
-- **Audioprozessor**: Mögliche Werte: AVFoundation und CoreAudio. Standardmäßig wird der AVFoundation-Audioprozessor verwendet. Aufgrund eines bekannten Problems mit dem AVFoundation-Audioprozessor in iOS-Versionen 17.0 bis 17.6 können die Crossfade-Wiedergabefunktion und der Audio-Equalizer nicht gleichzeitig verwendet werden. Um sowohl Crossfade-Wiedergabe als auch den Audio-Equalizer auf iOS 17.0-17.6 zu nutzen, wechsle zum CoreAudio-Audioprozessor.
+- **Wiedergabe-Engine**: Mögliche Werte: Standard (AVFoundation) und Soundeffekte (CoreAudio). Standardmäßig wird die Wiedergabe-Engine Standard verwendet. Wiedergabe mit Überblendung, räumlicher Klang und der Audio-Pitch-Algorithmus funktionieren nur mit Standard; lückenlose Wiedergabe, Audioeffekte, Tonhöhenkorrektur sowie Abtastrate und Kanalanzahl der Audioausgabe funktionieren nur mit Soundeffekte. Wenn du die Überblendung oder die lückenlose Wiedergabe einschaltest, wechselt die App zu der Engine, die diese Funktion unterstützt. Der Audio-Equalizer funktioniert mit beiden Engines, kann aber auf iPhone und iPad mit iOS 17.0-17.6 wegen eines bekannten iOS-Problems nicht zusammen mit der Überblendung verwendet werden.
 
-- **Ausgabe-Abtastrate**: Damit kannst du die Audioausgabe-Abtastrate von 8 KHz auf 384 KHz einstellen. Diese Funktion ist verfügbar, wenn der CoreAudio-Audioprozessor ausgewählt ist.
+- **Abtastrate der Audioausgabe**: Damit kannst du die Audioausgabe-Abtastrate von 8 KHz auf 384 KHz einstellen. Diese Funktion ist verfügbar, wenn die Wiedergabe-Engine Soundeffekte ausgewählt ist.
 
-- **Ausgabe-Kanalanzahl**: Damit kannst du die Anzahl der Audioausgabe-Kanäle festlegen. Mögliche Werte sind MONO und STEREO. Diese Funktion ist verfügbar, wenn der CoreAudio-Audioprozessor ausgewählt ist.
+- **Anzahl der Audiokanäle für die Ausgabe**: Damit kannst du die Anzahl der Audioausgabe-Kanäle festlegen. Mögliche Werte sind MONO und STEREO. Diese Funktion ist verfügbar, wenn die Wiedergabe-Engine Soundeffekte ausgewählt ist.
 
-- **Audio-Tonhöhenalgorithmus**: Damit kannst du den Audio-Tonhöhenalgorithmus festlegen, der für die Tonhöhenkorrektur angewendet wird. Verfügbare Werte sind "Zeitbereich", "Spektral" und "Varispeed". Nützlich, wenn du die Wiedergabegeschwindigkeit erhöhen musst.
+- **Audio-Pitch-Algorithmus**: Damit kannst du den Audio-Pitch-Algorithmus festlegen, der für die Tonhöhenkorrektur angewendet wird. Verfügbare Werte sind "Zeitbereich", "Spektral" und "Varispeed". Nützlich, wenn du die Wiedergabegeschwindigkeit erhöhen musst.
 
-- **Räumliches Audio**: Räumliches Audio verwendet psychoakustische Methoden, um ein immersiveres Audioerlebnis zu schaffen. Mögliche Werte: Deaktiviert, Mono und Stereo, Mehrkanal, Mono Stereo Mehrkanal.
+- **Räumlicher Klang**: Räumlicher Klang verwendet psychoakustische Methoden, um ein immersiveres Audioerlebnis zu schaffen. Mögliche Werte: Deaktiviert, Mono und Stereo, Mehrkanal, Mono, Stereo und Mehrkanal.
 
 - **Audioausgabemodus**: (nur auf iOS verfügbar) Ermöglicht es dir, den gemischten Audioausgabemodus einzustellen, sodass Audio aus dieser Anwendung mit anderen Anwendungen vermischt wird. [Anweisungen verfügbar hier].
 
 - **Wiedergabeposition speichern**: Stellt sicher, dass die Anwendung die Wiedergabeposition für Songs in deiner Musikbibliothek speichert und wiederherstellt.
 
-- **Audioplayer-Zustand speichern**: Speichert deinen Audioplayer-Zustand vor dem Schließen der Anwendung.
+- **Warteschlange speichern**: Speichert deine Wiedergabewarteschlange vor dem Schließen der Anwendung.
 
 Wenn du beide Funktionen aktiviert hast, öffne einen beliebigen Ordner, ein Album, einen Künstler oder ein Genre in Evermusic. Du siehst eine Schaltfläche "Wiedergabe fortsetzen" oben auf dem Bildschirm. Tippe, um fortzufahren.
 
@@ -218,19 +218,19 @@ Wenn du beide Funktionen aktiviert hast, öffne einen beliebigen Ordner, ein Alb
 
 Ermöglicht es dir, das Aussehen des Audio-Player-Bildschirms anzupassen und Überspringen-Zeit-Steuerungen zu konfigurieren.
 
-- **Audio-Player-Bildschirmstil**: Wähle die Komponentenposition auf dem Hauptbildschirm des Audioplayers.
+- **Bildschirmstil des Audioplayers**: Wähle die Komponentenposition auf dem Hauptbildschirm des Audioplayers.
 - **Albumcover-Scroll-Stil**: Wähle den bevorzugten Albumcover-Scroll-Stil.
 - **Zusätzliche Elemente**: Aktiviere "Audioformat-Info" und "Audio-Lautstärkeschieberegler", um sie auf dem Audioplayer-Bildschirm anzuzeigen.
-- **Hauptbildschirmaktionen**: Wähle sichtbare Schaltflächen wie Wiederholen, Zufallswiedergabe, Schlaf-Timer, Chromecast, AirPlay, Lesezeichen, Geschwindigkeit, Liedtexte usw.
-- **Wiedergabesteuerungen auf dem Sperrbildschirm**: Aktiviere Überspringen-Zeit, Lesezeichen hinzufügen, Zu Favoriten hinzufügen und andere Steuerungen auf dem Sperrbildschirm.
+- **Aktionen auf dem Hauptbildschirm**: Wähle sichtbare Schaltflächen wie Wiederholen, Zufallswiedergabe, Schlaf-Timer, Chromecast, AirPlay, Lesezeichen, Geschwindigkeit, Liedtexte usw.
+- **Wiedergabesteuerung auf dem Sperrbildschirm**: Aktiviere Überspringen-Zeit, Lesezeichen hinzufügen, Zu Favoriten hinzufügen und andere Steuerungen auf dem Sperrbildschirm.
 - **Überspringen-Zeit-Schaltflächen**: Wähle das Zeitintervall für Überspringen-Schaltflächen.
 
 ### Dateiladen
 
 - **Netzwerktyp**: Wähle zwischen WLAN oder WLAN und mobilen Daten.
-- **Vorlade-Zeit**: Stelle das Pufferintervall ein.
+- **Vorladezeit**: Stelle das Pufferintervall ein.
 - **Direkte URL verwenden**: Aktiviere direktes Streaming, wenn unterstützt.
-- **Song-Laden optimieren**: Verbessere die Stabilität für den AVFoundation-Audioprozessor.
+- **Laden von Dateien optimieren**: Verbessere die Stabilität für die Wiedergabe-Engine Standard.
 
 ### Audio-Equalizer
 
@@ -240,13 +240,13 @@ Ermöglicht es dir, das Aussehen des Audio-Player-Bildschirms anzupassen und Üb
 
 Damit kannst du die Wiedergabegeschwindigkeit des Audioplayers anpassen. Aktiviere für genauere Anpassungen den Präzisionsschieberegler, indem du auf das Konfigurationssymbol in der oberen rechten Ecke tippst.
 
-### Crossfade-Wiedergabe
+### Wiedergabe mit Überblendung
 
-Crossfade ermöglicht es Songs, nahtlos in einem kontinuierlichen Mix zu fließen. Der nächste Song beginnt einige Sekunden zu spielen, bevor der aktuelle endet. Bitte beachte, dass Crossfade für AirPlay und Google Chromecast nicht verfügbar ist. Auf diesem Bildschirm kannst du auswählen, wie lange der aktuelle Song und der nächste Song gleichzeitig spielen. Wenn du Probleme mit der Crossfade-Wiedergabe und dem Audio-Equalizer gleichzeitig hast, wechsle den Audioprozessor wie oben beschrieben.
+Crossfade ermöglicht es Songs, nahtlos in einem kontinuierlichen Mix zu fließen. Der nächste Song beginnt einige Sekunden zu spielen, bevor der aktuelle endet. Bitte beachte, dass Crossfade für AirPlay und Google Chromecast nicht verfügbar ist. Auf diesem Bildschirm kannst du auswählen, wie lange der aktuelle Song und der nächste Song gleichzeitig spielen. Die Überblendung funktioniert nur mit der Wiedergabe-Engine Standard und kann unter iOS 17.0-17.6 nicht zusammen mit dem Audio-Equalizer verwendet werden.
 
 ### Lückenlose Wiedergabe
 
-Die lückenlose Wiedergabe stellt sicher, dass Songs ohne Unterbrechungen oder Stille dazwischen spielen. Sie ist perfekt für Genres wie klassische Musik, Live-Aufnahmen und Konzeptalben. Wenn du Probleme mit der lückenlosen Wiedergabe hast, wechsle den Audioprozessor wie oben beschrieben.
+Die lückenlose Wiedergabe stellt sicher, dass Songs ohne Unterbrechungen oder Stille dazwischen spielen. Sie ist perfekt für Genres wie klassische Musik, Live-Aufnahmen und Konzeptalben. Die lückenlose Wiedergabe funktioniert nur mit der Wiedergabe-Engine Soundeffekte; wenn du sie einschaltest, wechselt die Engine zu Soundeffekte und die Überblendung wird ausgeschaltet.
 
 ### Wiedergabe-Cache
 

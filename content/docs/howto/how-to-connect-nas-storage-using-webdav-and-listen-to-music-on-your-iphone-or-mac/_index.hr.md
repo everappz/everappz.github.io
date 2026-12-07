@@ -50,15 +50,15 @@ U ovom vodiču pokazat ćemo vam kako postaviti WebDAV vezu na jednom od najpopu
 
 ## Korak 5: Povezivanje na Synology NAS pomoću Evermusica/Flacboxa
 
-1. Otvorite aplikaciju Evermusic ili Flacbox i idite na karticu **Povezivanja**.
+1. Otvorite aplikaciju Evermusic ili Flacbox i idite na karticu **Veze**.
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Kartica Povezivanja u Evermusicu" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Kartica Veze u Evermusicu" width="600" >}}
 
-2. Za automatsko povezivanje pronađite Synology NAS u odjeljku **Dostupni uređaji** i dodirnite ga za povezivanje.
+2. Za automatsko povezivanje dodirnite **Dostupni uređaji** u odjeljku **Lokalna mreža**, pronađite Synology NAS i dodirnite ga za povezivanje.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Popis dostupnih uređaja" width="600" >}}
 
-3. Za ručno povezivanje odaberite **Poveži oblačnu uslugu** i odaberite **WebDAV**. Unesite adresu poslužitelja u formatu: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (npr. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Za ručno povezivanje odaberite **Povezati pohranu u oblaku** i odaberite **WebDAV**. Unesite adresu poslužitelja u formatu: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (npr. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Ručna konfiguracija WebDAV-a" width="600" >}}
 
@@ -66,7 +66,7 @@ U ovom vodiču pokazat ćemo vam kako postaviti WebDAV vezu na jednom od najpopu
 
 ## Korak 6: Navigacija i reprodukcija glazbe
 
-1. Nakon povezivanja, uređaj će se pojaviti na popisu **Povezani dodaci**.
+1. Nakon povezivanja, poslužitelj će se pojaviti u odjeljku **Pohrana u oblaku**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Povezani uređaji u Evermusicu" width="600" >}}
 
@@ -77,8 +77,8 @@ U ovom vodiču pokazat ćemo vam kako postaviti WebDAV vezu na jednom od najpopu
 ## Korak 7: Dodavanje povezane oblačne mape u glazbenu biblioteku
 
 1. Otvorite odjeljak **Glazbena biblioteka** u aplikaciji.
-2. Odaberite **Dodaj glazbu** i odaberite **Povezivanja**.
-3. Odaberite svoj povezani NAS poslužitelj i odaberite mapu **Glazba**. Dodirnite **Završeno**.
+2. Dodirnite gumb **Više radnji**, odaberite **Dodati datoteke** i odaberite **Veze**.
+3. Odaberite svoj povezani NAS poslužitelj i odaberite mapu **Glazba**. Dodirnite **Gotovo**.
 4. Aplikacija će skenirati glazbenu mapu i dodati podržane audio datoteke u glazbenu biblioteku. Metapodaci će se učitati, a vaše skladbe bit će grupirane po albumu, izvođaču i žanru.
 
 ## Zaključak

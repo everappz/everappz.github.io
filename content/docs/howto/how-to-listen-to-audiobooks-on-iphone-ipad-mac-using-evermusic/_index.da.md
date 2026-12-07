@@ -44,7 +44,7 @@ Hvis dine lydbøger er gemt i en cloud-tjeneste som iCloud Drive, Google Drive e
 
 Med Evermusic kørende er det tid til at begynde at lytte til dine lydbøger:
 
-1. Tryk på fanen "Musikbibliotek" eller "Lokale filer" i Evermusic.
+1. Tryk på fanen "Bibliotek" eller "Lokale filer" i Evermusic.
 2. Naviger til mappen eller placeringen, hvor dine lydbøger er gemt.
 3. Gennemse dine lydbogfiler og vælg den, du vil begynde at lytte til.
 
@@ -58,7 +58,7 @@ Evermusic tilbyder intuitive afspilningskontroller til dine lydbøger:
 
 **Spring fremad/tilbage:** Brug spring-knapperne til at bevæge dig fremad eller tilbage i lydbogen.
 
-**Spring-tid-knapper:** Du kan også aktivere spring-tid-knapper ved at gå til Indstillinger > Lydafspiller > Personalisering > Knapper på hovedskærmen > Spring tid. Konfigurer spring-tidsintervallet i Indstillinger > Lydafspiller > Personalisering > Spring-tid-knapper > Tidsinterval. For at aktivere spring-tid-knappen på låseskærmen, gå til Indstillinger > Lydafspiller > Personalisering > Knapper på låseskærmen > Spring tid.
+**Spring-tid-knapper:** Du kan også aktivere spring-tid-knapper ved at gå til Indstillinger > Lydafspiller > Personalisering > Handlinger på hovedskærmen > Spring tid tilbage / Spring tid frem. Konfigurer spring-tidsintervallet i Indstillinger > Lydafspiller > Personalisering > Spring tid tilbage / Spring tid frem > Tidsinterval. For at aktivere spring-tid-knappen på låseskærmen, gå til Indstillinger > Lydafspiller > Personalisering > Afspilningskontroller på låseskærmen > Spring tid tilbage / Spring tid frem.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="afspilningshastighedsskærm" caption="Juster afspilningshastigheden i Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic giver dig mulighed for at kontrollere afspilningshastigheden, så du k
 
 ## Trin 6: Juster afspilningskontroller
 
-Evermusic giver dig mulighed for at tilpasse afspilningskontroller i appens indstillinger. Indstillinger > Lydafspiller > Personalisering > Knapper på hovedskærmen og Indstillinger > Lydafspiller > Personalisering > Knapper på låseskærmen
+Evermusic giver dig mulighed for at tilpasse afspilningskontroller i appens indstillinger. Indstillinger > Lydafspiller > Personalisering > Handlinger på hovedskærmen og Indstillinger > Lydafspiller > Personalisering > Afspilningskontroller på låseskærmen
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="lydafspiller-personaliseringsskærm" caption="Tilpas afspilningskontrolknapper" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic tilbyder også en praktisk "Fortsæt afspilning"-funktion, der gemmer 
 Sådan gør du:
 
 1. Åbn Evermusic og naviger til indstillingerne ved at gå til "Lydafspiller" > "Generelt".
-2. Se efter indstillingerne mærket "Gem afspilningsposition" og "Gem lydafspillertilstand".
+2. Se efter indstillingerne mærket "Gem afspilningsposition" og "Gem afspilningskø".
 
 **Gem afspilningsposition:** Denne indstilling gemmer afspilningsfremdriften for individuelle filer og viser denne fremdrift på hovedskærmen.
 
-**Gem lydafspillertilstand:** Denne indstilling gemmer og gendanner afspillertilstanden for mapper, afspilningslister, album, kunstnere, genrer og komponister.
+**Gem afspilningskø:** Denne indstilling gemmer din afspilningskø, før du lukker applikationen, så du senere kan gendanne den senest gemte kø ved at trykke på afspilningsknappen.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="lydafspiller-indstillingsskærm" caption="Indstillinger for fortsæt afspilning" width="400" >}}
 
@@ -120,8 +120,8 @@ For at gendanne lydbogafspilningsfremdriften skal du blot trykke på knappen "Fo
 
 For ekstra bekvemmelighed og organisation kan du overveje at oprette afspilningslister i Evermusic til dine lydbøger. Du kan gruppere dine lydbøger efter genre, forfatter eller serie. Sådan gør du:
 
-1. Tryk på fanen "Afspilningslister" i Evermusic.
-2. Vælg "Opret afspilningsliste" og giv den et navn (f.eks. "Krimi-lydbøger").
+1. Tryk på fanen "Playlister" i Evermusic.
+2. Tryk på knappen plus (+), vælg "Ny playliste" og giv den et navn (f.eks. "Krimi-lydbøger").
 3. Tilføj dine ønskede lydbogfiler til afspilningslisten.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="afspilningslistedetaljer-skærm" caption="Lydbogafspilningslister for nem organisation" width="400" >}}
@@ -164,7 +164,7 @@ Ja. Evermusic gemmer lydbogmærker i filens metadata, så de overføres automati
 {{% /ls-details %}}
 
 {{% ls-details title="Husker Evermusic, hvor jeg stoppede med at lytte?" closed="true" %}}
-Ja. Aktiver "Gem afspilningsposition" og "Gem lydafspillertilstand" i Indstillinger > Lydafspiller > Generelt. Appen gemmer og gendanner din nøjagtige position mellem sessioner.
+Ja. Aktiver "Gem afspilningsposition" og "Gem afspilningskø" i Indstillinger > Lydafspiller > Generelt. Appen gemmer og gendanner din nøjagtige position mellem sessioner.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg justere afspilningshastigheden for lydbøger?" closed="true" %}}

@@ -25,9 +25,9 @@ Pe acest ecran, puteți conecta fiecare sursă care conține muzica dvs. Puteți
 ## Conectare la Stocare în Cloud
 
 - Deschideți fila **Conexiuni**.
-- Selectați **Conectare la stocare în cloud** din meniu.
+- Selectați **Conectare la un serviciu de stocare în cloud** din meniu.
 - Alegeți un serviciu de stocare în cloud din listă.
-- Introduceți credențialele pe pagina oficială de autorizare furnizată de furnizorul cloud, apoi atingeți **Finalizat**.
+- Introduceți credențialele pe pagina oficială de autorizare furnizată de furnizorul cloud, apoi atingeți **OK**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Adăugare Serviciu de Stocare în Cloud" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Dacă întâmpinați probleme, verificați conexiunea la internet și login-ul /
 
 ## Servicii de Stocare în Cloud, Servere Media și Protocoale Acceptate
 
-Flacbox acceptă o gamă excepțional de largă de surse pentru muzica dvs. Totul de mai jos funcționează dintr-un singur ecran **Conectare la stocare în cloud**.
+Flacbox acceptă o gamă excepțional de largă de surse pentru muzica dvs. Totul de mai jos funcționează dintr-un singur ecran **Conectare la un serviciu de stocare în cloud**.
 
 **Stocare personală în cloud:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,11 +81,11 @@ Puteți, de asemenea, să conectați calculatorul, NAS-ul personal sau alte disp
 
 ## Conectare la Calculator Folosind SMB
 
-- Atingeți **Conectare la stocare în cloud → SMB**.
+- Atingeți **Conectare la un serviciu de stocare în cloud → SMB**.
 - Introduceți adresa IP a calculatorului și numele folderului partajat în câmpul URL folosind formatul `smb://adresa-ip-calculator/nume-folder-partajat`.
 - Alegeți versiunea protocolului: **Auto**, **SMB1** sau **SMB2**.
 - Introduceți login-ul și parola (dacă este necesar).
-- Atingeți **Finalizat**.
+- Atingeți **OK**.
 
 Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea **Stocare în Cloud**. Un tutorial complet despre cum să conectați Mac-ul sau PC-ul folosind SMB este disponibil [aici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -101,27 +101,27 @@ Puteți, de asemenea, să partajați o bibliotecă muzicală situată pe PC-ul d
 
 ## Conectare la NAS sau Server Folosind FTP, FTPS sau SFTP
 
-Flacbox acceptă, de asemenea, protocoalele clasice de transfer de fișiere. Pentru a conecta un server prin FTP sau FTPS, atingeți **Conectare la stocare în cloud → FTP**, introduceți URL-ul gazdei în forma `ftp://nume-server` (sau `ftps://nume-server` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți **Finalizat**. Pentru **SFTP** (SSH File Transfer Protocol), alegeți **SFTP** în schimb și furnizați fie o parolă, fie o pereche de chei SSH. Ambele funcționează cu dispozitive NAS, gazde Linux și orice server care are un daemon FTP / FTPS / SSH.
+Flacbox acceptă, de asemenea, protocoalele clasice de transfer de fișiere. Pentru a conecta un server prin FTP sau FTPS, atingeți **Conectare la un serviciu de stocare în cloud → FTP**, introduceți URL-ul gazdei în forma `ftp://nume-server` (sau `ftps://nume-server` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți **OK**. Pentru **SFTP** (SSH File Transfer Protocol), alegeți **SFTP** în schimb și furnizați fie o parolă, fie o pereche de chei SSH. Ambele funcționează cu dispozitive NAS, gazde Linux și orice server care are un daemon FTP / FTPS / SSH.
 
 ## Conectare la un Share NFS
 
-Flacbox include suport **NFS** (Network File System) — util pentru gazde Linux, servere BSD și dispozitive NAS care preferă să expună bibliotecile muzicale prin NFS în loc de SMB. Alegeți **NFS** în meniul **Conectare la stocare în cloud**, introduceți adresa serverului și calea exportată, și atingeți **Finalizat**.
+Flacbox include suport **NFS** (Network File System) — util pentru gazde Linux, servere BSD și dispozitive NAS care preferă să expună bibliotecile muzicale prin NFS în loc de SMB. Alegeți **NFS** în meniul **Conectare la un serviciu de stocare în cloud**, introduceți adresa serverului și calea exportată, și atingeți **OK**.
 
 ## Conectare la un Server Plex Media Server
 
-Flacbox se poate conecta direct la un Plex Media Server și naviga biblioteca muzicală după Artiști, Albume, Genuri și Liste de redare. Atingeți **Conectare la stocare în cloud → Plex**, autentificați-vă cu contul Plex, alegeți un server, și biblioteca apare alături de serviciile dvs. cloud. Serverele Plex din aceeași rețea locală sunt, de asemenea, descoperite automat în secțiunea **Dispozitive disponibile**.
+Flacbox se poate conecta direct la un Plex Media Server și naviga biblioteca muzicală după Artiști, Albume, Genuri și Liste de redare. Atingeți **Conectare la un serviciu de stocare în cloud → Plex**, autentificați-vă cu contul Plex, alegeți un server, și biblioteca apare alături de serviciile dvs. cloud. Serverele Plex din aceeași rețea locală sunt, de asemenea, descoperite automat în secțiunea **Dispozitive disponibile**.
 
 ## Conectare la un Server Jellyfin sau Emby
 
-Atât **Jellyfin** (open-source) cât și **Emby** (comercial) funcționează nativ în Flacbox. Atingeți **Conectare la stocare în cloud → Jellyfin** sau **Emby**, introduceți URL-ul serverului (ceva de genul `http://ip-server:8096`) și credențialele, și biblioteca dvs. muzicală este gata de transmis. Ca și cu Plex, bibliotecile din rețeaua locală sunt listate automat în **Dispozitive disponibile**.
+Atât **Jellyfin** (open-source) cât și **Emby** (comercial) funcționează nativ în Flacbox. Atingeți **Conectare la un serviciu de stocare în cloud → Jellyfin** sau **Emby**, introduceți URL-ul serverului (ceva de genul `http://ip-server:8096`) și credențialele, și biblioteca dvs. muzicală este gata de transmis. Ca și cu Plex, bibliotecile din rețeaua locală sunt listate automat în **Dispozitive disponibile**.
 
 ## Conectare la un Server Subsonic sau Navidrome
 
-Flacbox vorbește API-ul Subsonic, ceea ce înseamnă că funcționează cu **Subsonic** în sine, **Navidrome** și orice alt server compatibil Subsonic — inclusiv Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Atingeți **Conectare la stocare în cloud → Subsonic**, introduceți URL-ul serverului și credențialele, și biblioteca apare în ecranul Conexiuni. Aceasta este cea mai ușoară modalitate de a da Flacbox acces la o colecție muzicală auto-găzduită fără a expune share-ul de fișiere subiacent.
+Flacbox vorbește API-ul Subsonic, ceea ce înseamnă că funcționează cu **Subsonic** în sine, **Navidrome** și orice alt server compatibil Subsonic — inclusiv Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Atingeți **Conectare la un serviciu de stocare în cloud → Subsonic**, introduceți URL-ul serverului și credențialele, și biblioteca apare în ecranul Conexiuni. Aceasta este cea mai ușoară modalitate de a da Flacbox acces la o colecție muzicală auto-găzduită fără a expune share-ul de fișiere subiacent.
 
 ## Conectare la Stocare de Obiecte Compatibilă S3
 
-Pentru cei care auto-găzduiesc și audiófilii care utilizează stocare de obiecte în cloud, Flacbox include un conector compatibil S3. Atingeți **Conectare la stocare în cloud → Stocare S3**, apoi introduceți URL-ul endpoint-ului, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Funcționează cu AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt serviciu care expune un endpoint S3-API.
+Pentru cei care auto-găzduiesc și audiófilii care utilizează stocare de obiecte în cloud, Flacbox include un conector compatibil S3. Atingeți **Conectare la un serviciu de stocare în cloud → Stocare S3**, apoi introduceți URL-ul endpoint-ului, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Funcționează cu AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt serviciu care expune un endpoint S3-API.
 
 ## Dispozitive Disponibile
 
@@ -191,9 +191,9 @@ Odată ce ați conectat un serviciu de stocare în cloud, atingeți pictograma a
 Bara de instrumente superioară, localizată convenabil sub bara de navigare, oferă câteva acțiuni utile pentru acces ușor. O puteți afișa sau ascunde cu un simplu gest de glisare în jos.
 
 - **Căutare** — efectuați o căutare rapidă în directorul curent, facilitând localizarea fișierelor sau folderelor specifice.
-- **Continuare Redare** — dacă este activat în setările aplicației, restaurează coada playerului audio și ultima poziție media pentru folderul curent. O modalitate practică de a relua de unde ați rămas.
+- **Continuați redarea** — dacă este activat în setările aplicației, restaurează coada playerului audio și ultima poziție media pentru folderul curent. O modalitate practică de a relua de unde ați rămas.
 - **Redare Toate** — scanează folderul curent și subfolderele sale, apoi adaugă toate fișierele audio găsite la o nouă coadă a playerului. Util când doriți să redați fiecare piesă dintr-un director.
-- **Amestecare Toate** — ca Redare Toate, dar amestecă fișierele înainte de a le adăuga la coada playerului audio. Excelent pentru redescoperirea unui folder vechi de muzică.
+- **Amestecați tot** — ca Redare Toate, dar amestecă fișierele înainte de a le adăuga la coada playerului audio. Excelent pentru redescoperirea unui folder vechi de muzică.
 
 ## Opțiuni Folder
 
@@ -213,25 +213,25 @@ Când trebuie să gestionați mai multe fișiere în stocarea dvs. cloud, utiliz
 
 - **Activare Mod Selecție** — atingeți butonul **„..."** din colțul din dreapta sus și alegeți **Selectați**.
 - **Alegere Fișiere** — apar casete de bifare lângă fiecare fișier și folder. Atingeți pentru a selecta unul sau mai multe elemente.
-- **Efectuare Acțiuni** — odată ce ați selectat fișierele sau folderele, veți avea acces la Redare Următoare, Redare Mai Târziu, Adăugare la Biblioteca Muzicală, Adăugare la o Listă de Redare, Copiere, Încărcare, Mutare, Redenumire și Ștergere.
+- **Efectuare Acțiuni** — odată ce ați selectat fișierele sau folderele, veți avea acces la Redare în continuare, Redare Mai Târziu, Adăugați în bibliotecă, Adăugați la lista de redare, Copiere, Încărcare, Mutare, Redenumire și Ștergere.
 
-Dacă preferați să tratați stocarea cloud conectată ca numai pentru citire (pentru a preveni ștergerile accidentale), activați Setări → Manager Fișiere → Editare Fișiere Online → Dezactivat pentru a ascunde toate operațiile distructive din interfață.
+Dacă preferați să tratați stocarea cloud conectată ca numai pentru citire (pentru a preveni ștergerile accidentale), activați Setări → Gestionare fișiere → Editare Fișiere Online → Dezactivat pentru a ascunde toate operațiile distructive din interfață.
 
 ## Acțiuni Fișier
 
 Atingeți pictograma **„..."** lângă titlul unui fișier pentru a-i dezvălui meniul de acțiuni:
 
-- **Redare Următoare** — inserați fișierul în vârful cozii playerului, astfel încât să redea imediat după piesa curentă.
+- **Redare în continuare** — inserați fișierul în vârful cozii playerului, astfel încât să redea imediat după piesa curentă.
 - **Redare Mai Târziu** — adăugați fișierul la sfârșitul cozii playerului.
-- **Adăugare la Biblioteca Muzicală** — încorporați fișierul în biblioteca dvs. muzicală, organizată după artist, album, gen sau compozitor.
-- **Adăugare la o Listă de Redare** — adăugați fișierul la o listă de redare existentă sau creați una nouă.
+- **Adăugați în bibliotecă** — încorporați fișierul în biblioteca dvs. muzicală, organizată după artist, album, gen sau compozitor.
+- **Adăugați la lista de redare** — adăugați fișierul la o listă de redare existentă sau creați una nouă.
 - **Editați etichetele audio** — deschideți editorul de etichete integrat pentru a modifica metadatele. Pentru fișierele online, piesa este temporar descărcată, editată și apoi reîncărcată după confirmare.
-- **Adăugare la Preferințe** — adăugați fișierul la lista dvs. de preferințe pentru acces rapid.
+- **Adăugați la favorite** — adăugați fișierul la lista dvs. de preferințe pentru acces rapid.
 - **Descărcați** — descărcați fișierul sau folderul pe dispozitivul dvs. pentru utilizare offline.
 - **Redenumire** — redenumiți fișierul direct pe stocarea la distanță.
 - **Mutare** — mutați fișierul într-un folder diferit din stocarea dvs. cloud.
-- **Deschidere În** — exportați fișierul în altă aplicație compatibilă. Fișierul este descărcat pe dispozitivul dvs., apoi apare foaia de distribuire a sistemului.
-- **Șterge** — eliminați permanent fișierul din stocarea dvs. cloud. **Această acțiune nu poate fi anulată.**
+- **Deschideți în** — exportați fișierul în altă aplicație compatibilă. Fișierul este descărcat pe dispozitivul dvs., apoi apare foaia de distribuire a sistemului.
+- **Ștergeți** — eliminați permanent fișierul din stocarea dvs. cloud. **Această acțiune nu poate fi anulată.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Mai Multe Acțiuni pentru un Fișier în Stocarea Cloud Conectată" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -244,21 +244,21 @@ Dacă lista de acțiuni depășește spațiul disponibil pe ecran, pur și simpl
 Pentru fiecare folder din stocarea dvs. cloud, aveți o varietate largă de acțiuni disponibile atingând pictograma **„..."** lângă titlul folderului. Dacă nu vedeți toate acțiunile, derulați în jos pentru a dezvălui mai multe.
 
 - **Redare Toate** — înlocuiți coada curentă a playerului cu fiecare element din folderul selectat.
-- **Redare Următoare** — adăugați întregul folder în vârful cozii playerului.
+- **Redare în continuare** — adăugați întregul folder în vârful cozii playerului.
 - **Redare Mai Târziu** — adăugați conținutul folderului la sfârșitul cozii playerului.
-- **Adăugare la Biblioteca Muzicală** — încorporați conținutul folderului în biblioteca dvs. muzicală.
-- **Adăugare la Listă de Redare** — adăugați întregul folder la o listă de redare. Aveți, de asemenea, opțiunea de a crea una nouă; numele acesteia este completat automat din numele folderului.
-- **Adăugare la Preferințe** — adăugați folderul la preferințele dvs. pentru acces rapid.
+- **Adăugați în bibliotecă** — încorporați conținutul folderului în biblioteca dvs. muzicală.
+- **Adăugați la lista de redare** — adăugați întregul folder la o listă de redare. Aveți, de asemenea, opțiunea de a crea una nouă; numele acesteia este completat automat din numele folderului.
+- **Adăugați la favorite** — adăugați folderul la preferințele dvs. pentru acces rapid.
 - **Activare modul offline** — dincolo de o simplă descărcare, aceasta monitorizează continuu folderul pentru fișiere noi și le descarcă automat pe măsură ce apar online.
 - **Descărcați** — descărcați toate conținuturile folderului pe dispozitivul dvs. pentru acces offline.
 - **Redenumire** — redenumiți folderul direct pe stocarea la distanță.
 - **Mutare** — mutați folderul într-o locație diferită din stocarea dvs. cloud.
-- **Arhivă (ZIP)** — grupați conținuturile folderului într-un singur fișier ZIP (funcționalitate Premium).
-- **Șterge** — eliminați permanent folderul și conținuturile sale din stocarea dvs. cloud. **Această acțiune nu poate fi anulată.**
+- **Adăugați la arhivă** — grupați conținuturile folderului într-un singur fișier ZIP (funcționalitate Premium).
+- **Ștergeți** — eliminați permanent folderul și conținuturile sale din stocarea dvs. cloud. **Această acțiune nu poate fi anulată.**
 
 ## Acces Rapid
 
-Secțiunea Acces Rapid este localizată în partea de sus a ecranului. Vă oferă acces rapid la fișierele dvs. preferate și recent deschise din serviciile cloud conectate. De fiecare dată când deschideți un fișier sau un folder din cloud, acesta este adăugat la lista Deschis Recent. Pentru a șterge această listă, deschideți Recente, atingeți butonul Mai Multe Acțiuni și alegeți Ștergere Listă. Puteți, de asemenea, marca folderele imbricate adânc ca Preferințe pentru a le accesa rapid fără a parcurge structura de directoare.
+Secțiunea Acces Rapid este localizată în partea de sus a ecranului. Vă oferă acces rapid la fișierele dvs. preferate și recent deschise din serviciile cloud conectate. De fiecare dată când deschideți un fișier sau un folder din cloud, acesta este adăugat la lista Deschis Recent. Pentru a șterge această listă, deschideți Recente, atingeți butonul Mai Multe Acțiuni și alegeți Ștergere Listă. Puteți, de asemenea, marca folderele imbricate adânc ca Favorite pentru a le accesa rapid fără a parcurge structura de directoare.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Linkuri Online și Acces Rapid" image="/docs/guide/flacbox/img/online-links.webp" >}}

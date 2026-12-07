@@ -30,7 +30,7 @@ Crossfade, bir şarkının sonunu bir sonrakinin başlangıcıyla harmanlayarak 
 
 Crossfade süresini **3 ile 15 saniye** arasında ayarlayabilir veya tamamen kapatabilirsiniz.
 
-`Settings → Audio Player → Crossfade Playback`
+`Ayarlar → Ses Oynatıcı → Çapraz Geçişli Çalma`
 
 ### Yeniden Tasarlanmış Müzik Kütüphanesi
 
@@ -41,7 +41,7 @@ Müzik kütüphanesi arayüzü hız ve netlik için yeniden inşa edildi:
 - Ad, Boyut, Parça Numarası, Albüm veya Sanatçıya göre sıralayın
 - Performans ve pil ömrünü dengelemek için **meta veri tarama hızını** ayarlayın
 
-`Settings → Music Library → Metadata Reading`
+`Ayarlar → Kütüphane → Meta Veri Taraması`
 
 ### Müzik Kütüphanesi Yedekleme ve Geri Yükleme
 
@@ -51,14 +51,14 @@ Tek dokunuşla müzik verilerinizi koruyun:
 - Bağlı bulut depolamanıza tek bir arşiv dosyası kaydeder
 - Herhangi bir cihazda tek dokunuşla her şeyi geri yükleyin
 
-`Settings → Backup & Restore`
+`Ayarlar → Yedekleme ve Geri Yükleme`
 
 ### Geliştirilmiş Ses Oynatıcı Kuyruğu
 
 Yeni kuyruk kontrolleri size daha fazla esneklik sağlar:
 
-- **Play Next** — mevcut parçadan hemen sonra bir şarkı ekleyin
-- **Play Later** — şarkıları kuyruğun sonuna ekleyin
+- **Sıradaki olarak oynat** — mevcut parçadan hemen sonra bir şarkı ekleyin
+- **Sonra oynat** — şarkıları kuyruğun sonuna ekleyin
 - Basit hareketlerle parçaları yeniden sıralayın veya kaldırın
 
 ### iPod Kütüphane Entegrasyonu
@@ -78,9 +78,9 @@ Hesabı kaldırıp yeniden eklemeden bağlı herhangi bir bulut hizmetinin oturu
 
 ### Geliştirilmiş Etiket Düzenleyici
 
-**Audio Tags Editor** artık meta veri düzeltmesini daha güvenilir şekilde ele alır:
+**Ses Etiketleri Düzenleyici** artık meta veri düzeltmesini daha güvenilir şekilde ele alır:
 
-- Dosya adlarını taramak ve ID3 etiketlerini otomatik güncellemek için **Identify** eylemini kullanın
+- Dosya adlarını taramak ve ID3 etiketlerini otomatik güncellemek için **Ses etiketlerini otomatik ara** eylemini kullanın
 - Bozuk meta verileri düzeltin veya toplu olarak eksik albüm bilgilerini ekleyin
 
 [Evermusic'i App Store'dan indirin](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) ve bu özellikleri bugün deneyin.
@@ -90,7 +90,7 @@ Hesabı kaldırıp yeniden eklemeden bağlı herhangi bir bulut hizmetinin oturu
 ## Sık Sorulan Sorular
 
 {{% ls-details title="Evermusic'te crossfade oynatma nedir?" closed="true" %}}
-Crossfade oynatma, bir parçanın sonunu bir sonrakinin başlangıcıyla harmanlayarak kesintisiz geçişler oluşturur. Settings → Audio Player → Crossfade Playback'te süreyi 3 ile 15 saniye arasında ayarlayabilirsiniz.
+Çapraz geçişli çalma, bir parçanın sonunu bir sonrakinin başlangıcıyla harmanlayarak kesintisiz geçişler oluşturur. Ayarlar → Ses Oynatıcı → Çapraz Geçişli Çalma'da süreyi 3 ile 15 saniye arasında ayarlayabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic çalma listelerimi bulut depolamaya yedekleyebilir miyim?" closed="true" %}}
@@ -102,7 +102,7 @@ Evet. iPod kütüphanenize çalma listeleri, albümler, sanatçılar ve türlere
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te yanlış şarkı etiketlerini nasıl düzeltirim?" closed="true" %}}
-Dahili Tags Editor'ı kullanın ve Identify eynemine dokunun. Evermusic dosya adlarınızı tarar ve düzeltilmiş meta verilerle ID3 etiketlerini otomatik olarak günceller.
+Dahili Ses Etiketleri Düzenleyici'yi kullanın ve Ses etiketlerini otomatik ara eylemine dokunun. Evermusic dosya adlarınızı tarar ve düzeltilmiş meta verilerle ID3 etiketlerini otomatik olarak günceller.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic hangi bulut hizmetlerini destekliyor?" closed="true" %}}

@@ -74,11 +74,11 @@ Ovaj vodič pomoći će vam da izvučete maksimum iz Evermusicana iPhoneu, iPadu
 {{< cards >}}
   {{< ls-card icon="location-marker" title="Navigacija" subtitle="Naučite kako navigirati Evermusic koristeći Traku kartica na iPhoneu ili Lijevi izbornik na iPadu i Macu." link="/docs/guide/evermusic/evermusic-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="Povezivanja" subtitle="Povežite oblak račune i upravljajte online datotekama koristeći ugrađeni upravitelj datoteka." link="/docs/guide/evermusic/evermusic-guide-connections" >}}
+  {{< ls-card icon="cloud" title="Veze" subtitle="Povežite oblak račune i upravljajte online datotekama koristeći ugrađeni upravitelj datoteka." link="/docs/guide/evermusic/evermusic-guide-connections" >}}
 
   {{< ls-card icon="collection" title="Glazbena biblioteka" subtitle="Organizirajte i istražujte pjesme, albume i izvođače u Glazbenoj biblioteci." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Popisi pjesama" subtitle="Kreirajte i aranžirajte popise pjesama prema svom raspoloženju ili prigodi." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Popisi za reprodukciju" subtitle="Kreirajte i aranžirajte popise pjesama prema svom raspoloženju ili prigodi." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Lokalne datoteke" subtitle="Pristupite i upravljajte offline glazbom putem odjeljka Lokalnih datoteka." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

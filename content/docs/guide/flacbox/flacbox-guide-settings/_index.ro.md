@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Ecranul Setări este centrul de control al Flacbox. De aici puteți face upgrade la Premium, configura motorul audio (codecuri de sistem sau FFmpeg), gestiona biblioteca muzicală, configura managerul de fișiere, personaliza editorul de etichete audio, activa widget-urile ecranului principal și Apple CarPlay, face backup datelor și accesa ajutor și informații juridice. Secțiunile sunt grupate sub anteturi: Achiziții și Actualizări, Preferințe Aplicație, Ajutor și Legal & Confidențialitate.
+Ecranul Setări este centrul de control al Flacbox. De aici puteți face upgrade la Premium, alege motorul de redare (Standard, Universal sau Efecte sonore), gestiona biblioteca muzicală, configura managerul de fișiere, personaliza editorul de etichete audio, activa widget-urile ecranului principal și Apple CarPlay, face backup datelor și accesa ajutor și informații juridice. Secțiunile sunt grupate sub anteturi: Achiziții și actualizări, Preferințe aplicație, Ajutor, Feedback și altele și Aspecte legale și confidențialitate.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Settings Main Screen" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Puteți, de asemenea, încerca să atingeți butonul Restaurare Achiziții din s
 
 Pentru a restaura achiziția pe un dispozitiv nou, utilizați meniul Achiziții → Restaurare Achiziții. Veți vedea lista achizițiilor dvs. Dacă nu le vedeți pe toate, confirmați că dispozitivul este conectat la același Apple ID care a fost folosit pentru achiziții și că iCloud este activat.
 
-## Încercați Premium Gratuit
-
-Puteți face upgrade la versiunea Premium gratuit, pentru o perioadă limitată, folosind acest meniu. Urmăriți o reclamă sau spuneți prietenilor despre aplicație pentru a obține Premium gratuit.
-
 ## Achiziții
 
 Puteți restaura achizițiile anterioare din acest meniu. Dacă întâmpinați erori de activare, încercați să activați opțiunea Restaurare Achiziții la Lansarea Aplicației.
@@ -68,29 +64,30 @@ Acest meniu este disponibil după lansarea unei noi versiuni. Afișează un rezu
 
 ## Player Audio
 
-Această secțiune configurează playerul audio și motorul audio de bază, inclusiv alegerea FFmpeg / codec sistem și opțiunile de ieșire audio Hi-Res.
+Această secțiune configurează playerul audio și motorul audio de bază, inclusiv alegerea motorului de redare și opțiunile de ieșire audio Hi-Res.
 
 ### General
 
-Aceste setări acoperă aspectele fundamentale ale playerului audio — coada de redare, ieșirea audio și salvarea stării playerului.
+Aceste setări acoperă aspectele fundamentale ale playerului audio — coada de redare, ieșirea audio și salvarea cozii de redare și a poziției de redare.
 
-- **Mod de Repetare** — alegeți cum se comportă playerul audio când o piesă se termină:
-  - **Repetare Toate** — redă din nou toate piesele din coada dvs.
-  - **Repetare Una** — repetă doar piesa curentă.
-  - **Oprire după Piesă** — face pauză la redare când piesa curentă se termină.
-  - **Fără Repetare** — permite cozii dvs. să fie redată fără repetare.
-- **Mod Aleatoriu** — randomizează ordinea pieselor din coada dvs. Îl puteți dezactiva sau activa.
-- **Codec Audio** — alegeți motorul audio utilizat pentru redare:
-  - **System Codec + FFmpeg** — prioritizează codecul audio al sistemului acolo unde este posibil, îmbunătățind compatibilitatea și stabilitatea. Corecția tonului și rata de eșantionare a ieșirii audio pot fi limitate.
-  - **FFmpeg** — forțează codecul FFmpeg pentru toate fișierele audio, deblocând corecția tonului și rata de eșantionare a ieșirii audio.
-- **Rata de Eșantionare a Ieșirii Audio** — ajustați rata de eșantionare a ieșirii audio. Valori disponibile: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** și **96 kHz**.
-- **Numărul de Canale ale Ieșirii Audio** — pentru sisteme multicanal cu un DAC extern: Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround și SDDS.
+- **Repetare** — alegeți cum se comportă playerul audio când o piesă se termină:
+  - **Toate** — redă din nou toate piesele din coada dvs.
+  - **Unu** — repetă doar piesa curentă.
+  - **Oprire** — face pauză la redare când piesa curentă se termină.
+  - **Dezactivat** — permite cozii dvs. să fie redată fără repetare.
+- **Amestecare** — randomizează ordinea pieselor din coada dvs. O puteți seta la **Dezactivat** sau **Activat**.
+- **Motor de redare** — alegeți motorul audio utilizat pentru redare:
+  - **Standard** — folosește decodorul integrat al sistemului (AVPlayer), cu accelerare hardware și consum redus de baterie. Corecția tonului și rata de eșantionare a ieșirii audio nu sunt disponibile.
+  - **Universal** — folosește FFmpeg pentru toate fișierele audio, cu suport pentru o gamă largă de formate, corecția tonului și rata de eșantionare a ieșirii audio.
+  - **Efecte sonore** — folosește motorul BASS™, adăugând efecte audio și procesare digitală a semnalului pe lângă corecția tonului și rata de eșantionare a ieșirii audio.
+- **Rata de eșantionare a ieșirii audio** — ajustați rata de eșantionare a ieșirii audio. Valori disponibile: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** și **384 kHz**.
+- **Numărul de canale de ieșire audio** — pentru sisteme multicanal cu un DAC extern: Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround și SDDS.
 - **Durata Preferată a Bufferului IO al Ieșirii Audio** — configurați durata bufferului. O valoare tipică pentru minimizarea latenței este de aproximativ **5 milisecunde (0,005 secunde)**. Testați diferite durate pe dispozitivul dvs. țintă.
 - **Mod de Ieșire Audio (doar iOS)** — configurați modul de ieșire audio mixat. Instrucțiuni detaliate [aici](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
-- **Salvare Poziție Redare** — salvează și restaurează poziția de redare pentru piesele din biblioteca muzicală.
-- **Salvare Stare Player Audio** — păstrează starea playerului audio înainte de a închide aplicația, facilitând reluarea de unde ați rămas.
+- **Salvați poziția de redare** — salvează și restaurează poziția de redare pentru piesele din biblioteca muzicală.
+- **Salvare coadă de redare** — salvează coada de redare înainte de a închide aplicația. Atingeți butonul de redare pentru a restaura ultima coadă de redare salvată și a relua de unde ați rămas.
 
-Odată ce ați activat atât **Salvare Poziție Redare** cât și **Salvare Stare Player Audio**, deschideți orice dosar, album, artist sau gen și veți vedea un buton **Continuare Redare** în fruntea ecranului.
+Odată ce ați activat atât **Salvați poziția de redare** cât și **Salvare coadă de redare**, deschideți orice dosar, album, artist sau gen și veți vedea un buton **Continuați redarea** în fruntea ecranului.
 
 ### Personalizare
 
@@ -99,13 +96,13 @@ Personalizarea vă permite să personalizați aspectul ecranului playerului audi
 - **Stil Ecran Player Audio** — configurați poziționarea elementelor pe ecranul playerului audio.
 - **Stil Defilare Coperte Albume** — configurați stilul preferat de defilare pentru coperțile albumelor.
 - **Elemente Suplimentare** — activați elemente suplimentare pe ecranul playerului audio. Informații Format Audio afișează informațiile audio ale piesei în curs de redare deasupra copertei; Cursor Volum Audio afișează cursorul de ieșire audio sub controalele de redare.
-- **Acțiuni Ecran Principal** — configurați ce butoane ar trebui să fie vizibile implicit: Mod Repetare și Aleatoriu, Piesa Următoare și Anterioară, Săritură Timp, Temporizator Somn, Google Chromecast, AirPlay și Bluetooth, Egalizator Audio, Căutare, Marcaje, Viteză, Adăugare Marcaj, Adăugare la Favorite, Comentarii și altele.
-- **Controale de Redare pe Ecranul de Blocare** — alegeți ce controale apar pe ecranul de blocare. Valori posibile: Săritură Timp, Adăugare Marcaj, Adăugare la Favorite.
-- **Butoane Săritură Timp** — alegeți intervalul de timp pentru butoanele de Săritură Timp.
+- **Acțiuni pe ecranul principal** — configurați ce butoane ar trebui să fie vizibile implicit: Mod Repetare și Aleatoriu, Pista următoare, Pista anterioară, Salt înapoi în timp, Salt înainte în timp, Temporizator Somn, Google Chromecast, AirPlay și Bluetooth, Egalizator Audio, Căutare, Marcaje, Versuri, Viteză, Adăugare Marcaj, Adăugați la favorite și altele.
+- **Controale de Redare pe Ecranul de Blocare** — alegeți ce controale apar pe ecranul de blocare. Valori posibile: Salt înapoi în timp, Salt înainte în timp, Adăugare Marcaj, Adăugați la favorite.
+- **Salt înainte în timp** și **Salt înapoi în timp** — alegeți intervalul de timp pentru fiecare buton de salt în timp.
 
 ### Încărcare Fișiere
 
-În timpul încărcării fișierelor, puteți schimba tipul de rețea. Opțiuni disponibile: **Wi-Fi**, **Wi-Fi și Date Celulare**.
+În timpul încărcării fișierelor, puteți schimba tipul de rețea. Opțiuni disponibile: **Wi-Fi**, **Wi-Fi și date mobile**.
 
 - **Timp de Preîncărcare** — setați intervalul de timp de buffering. Măriți dacă aveți o conexiune de rețea slabă.
 - **Utilizare URL Direct** — când este activat, se folosește un URL direct pentru a încărca piesa dacă serverul îl suportă. Poate accelera încărcarea, dar poate afecta stabilitatea.
@@ -120,7 +117,7 @@ Ajustați viteza de redare de la **0,02× la 3,00×**. Atingeți pictograma de c
 
 ### Corecție Ton
 
-Schimbați setările de corecție a tonului sau comutați la **modul precis** atingând butonul din colțul din dreapta sus. Disponibil în calea codecului FFmpeg, cu un interval de la **-1000 la +1000**.
+Schimbați setările de corecție a tonului sau comutați la **modul precis** atingând butonul din colțul din dreapta sus. Disponibil cu motoarele de redare Universal și Efecte sonore, cu un interval de la **-1000 la +1000**.
 
 ### Cache Redare
 
@@ -134,66 +131,66 @@ Activați un temporizator pentru a opri automat redarea după o perioadă specif
 
 Setările bibliotecii dvs. muzicale — sincronizare automată, citire metadate, încărcare coperte album, liste de redare, recente și favorite — se află aici.
 
-### Citire Metadate
+### Scanare metadate
 
 Când adăugați piese în bibliotecă, **cititorul de metadate** intră în acțiune. Acest proces de fundal citește toate metadatele din piesele dvs. și le organizează după Artist, Album, Gen și Compozitor. Puteți ajusta viteza de citire a metadatelor pentru a încărca datele mai rapid (pe cheltuiala bateriei). Puteți, de asemenea, dezactiva cititorul de metadate și afișa numele fișierelor în loc de informațiile din etichete.
 
 Cititorul de metadate **actualizează doar metadatele din biblioteca dvs. muzicală** și nu modifică fișierele stocate în contul dvs. cloud sau stocarea locală. Pentru a edita metadatele din fișierele audio propriu-zise, utilizați **editorul de etichete** integrat prin acțiunea corespunzătoare din meniul de opțiuni.
 
-Când **Citire Metadate în Fundal** este activat, cititorul continuă să lucreze în modul de fundal. Dacă aplicația folosește prea multă energie în timpul redării audio, iOS poate să o suspende.
+Când **Scanare în fundal** este activat, cititorul continuă să lucreze în modul de fundal. Dacă aplicația folosește prea multă energie în timpul redării audio, iOS poate să o suspende.
 
 Dacă aveți o colecție muzicală mare, efectuați sincronizarea metadatelor pe versiunea desktop a aplicației și transferați biblioteca muzicală sincronizată pe iOS folosind **Copie de Rezervă și Restaurare**.
 
-Când **Normalizare Codare Metadate** este activat, aplicația normalizează automat codarea metadatelor pentru toate piesele. Aceasta remediază codările de etichete corupte (de exemplu după editarea fișierelor pe un PC Windows) și previne apariția caracterelor incorecte în informațiile pieselor.
+Când **Normalizare codificare metadate** este activat, aplicația normalizează automat codarea metadatelor pentru toate piesele. Aceasta remediază codările de etichete corupte (de exemplu după editarea fișierelor pe un PC Windows) și previne apariția caracterelor incorecte în informațiile pieselor.
 
 **Reîncărcare Metadate** marchează fiecare fișier din biblioteca dvs. muzicală ca având metadate lipsă, ceea ce determină cititorul de metadate să reîmprospăteze fiecare înregistrare.
 
-**Pornire Citire Metadate** declanșează manual cititorul de metadate. Progresul este afișat sub acțiune.
+**Pornire scanare metadate** declanșează manual cititorul de metadate. Progresul este afișat sub acțiune.
 
-### Sincronizare Online
+### Scanare a stocării în cloud
 
-Sincronizarea automată a muzicii online adaugă piese din serviciile cloud conectate la biblioteca muzicală automat. Pentru a o activa, deschideți setările bibliotecii muzicale și selectați dosarele de sincronizare.
+Sincronizarea automată a muzicii online adaugă piese din serviciile cloud conectate la biblioteca muzicală automat. Pentru a o activa, deschideți **Setări → Bibliotecă → Scanare a stocării în cloud** și selectați **Foldere cloud**.
 
-Cu această opțiune activată, aplicația scanează dosarele selectate, identifică fișierele audio acceptate și le adaugă în bibliotecă. Porniți sau opriți sincronizarea cu acțiunea de meniu corespunzătoare.
+Cu această opțiune activată, aplicația scanează dosarele selectate, identifică fișierele audio acceptate și le adaugă în bibliotecă. Porniți sau opriți scanarea cu acțiunea **Pornire scanare** / **Oprire scanare**.
 
-Sincronizarea online rulează numai când aplicația este în prim-plan, deci sincronizarea unei biblioteci mari poate dura un timp. Pentru a accelera, mențineți Flacbox deschis, conectați dispozitivul la alimentare și activați **Setări → Ecran → Mereu Activ**.
+Sincronizarea online rulează numai când aplicația este în prim-plan, deci sincronizarea unei biblioteci mari poate dura un timp. Pentru a accelera, mențineți Flacbox deschis, conectați dispozitivul la alimentare și activați **Setări → Fereastră → Prevenire blocare ecran**.
 
-Puteți, de asemenea, alege cât de des rulează sincronizarea online. Setarea intervalului la **Imediat** declanșează o sincronizare de fiecare dată când deschideți aplicația.
+Puteți, de asemenea, alege cât de des rulează scanarea cu **Interval de scanare**. Setarea intervalului la **Imediat** declanșează o sincronizare de fiecare dată când deschideți aplicația.
 
-### Sincronizare Offline
+### Scanare a stocării locale
 
-Configurați sincronizarea muzicii offline.
+Configurați scanarea stocării locale și sincronizarea muzicii offline.
 
-#### Dosare Offline Sincronizate
+#### Foldere offline sincronizate
 
-Când marcați un dosar online de pe serverul dvs. cloud ca disponibil offline (folosind meniul **Mai Multe Acțiuni**), apare aici. Conținutul dosarului este descărcat în **Fișiere Locale → Dosare Offline**. Când dosarul online se modifică (fișiere adăugate, eliminate sau actualizate), aplicația verifică modificările și actualizează copia locală de pe dispozitivul dvs.
+Când marcați un dosar online de pe serverul dvs. cloud ca disponibil offline (folosind **Activare modul offline** din meniul **Mai Multe Acțiuni**), apare aici. Conținutul dosarului este descărcat în **Fișiere Locale → Foldere offline**. Când dosarul online se modifică (fișiere adăugate, eliminate sau actualizate), aplicația verifică modificările și actualizează copia locală de pe dispozitivul dvs. Lista folderelor offline se află în **Setări → Gestionare fișiere → Foldere offline sincronizate**.
 
 Pe acest ecran puteți porni manual sincronizarea dosarului offline, dezvălui dosarul offline în dosarul său de încadrare și dezactiva modul offline pentru dosar. Dezactivarea modului offline elimină toate copiile locale ale fișierelor de pe dispozitivul dvs.
 
 #### Interval de Timp
 
-Alegeți cât de des verifică aplicația dosarele offline pentru modificări.
+Alegeți cât de des verifică aplicația dosarele offline pentru modificări. Această opțiune se află în **Setări → Gestionare fișiere → Interval de sincronizare pentru folderele offline**.
 
-#### Pornire Scanare Dosare Locale
+#### Scanare foldere locale
 
-Scanați toate dosarele locale din directorul **Documente** al aplicației pentru fișiere audio acceptate. Fișierele găsite sunt adăugate automat la biblioteca muzicală. Fișierele situate pe dispozitivul dvs. dar în afara directorului Documente al aplicației trebuie adăugate manual la biblioteca muzicală, deoarece aplicația nu le poate accesa din cauza restricțiilor de securitate iOS / macOS.
+Atingeți **Pornire scanare** pentru a scana toate dosarele locale din directorul **Documente** al aplicației pentru fișiere audio acceptate. Fișierele găsite sunt adăugate automat la biblioteca muzicală. Fișierele situate pe dispozitivul dvs. dar în afara directorului Documente al aplicației trebuie adăugate manual la biblioteca muzicală, deoarece aplicația nu le poate accesa din cauza restricțiilor de securitate iOS / macOS.
 
 **Important:** Este recomandat să inițiați periodic sincronizarea muzicii offline pentru a menține biblioteca muzicală actualizată cu fișierele locale.
 
 ### Personalizare
 
-Configurați stilul ecranului bibliotecii muzicale. Trei opțiuni disponibile: **Meniu Simplu, Meniu Grupat, Meniu cu File**. Puteți, de asemenea, activa sau dezactiva coperțile albumelor pe ecranul cu detaliile albumului.
+Configurați stilul ecranului bibliotecii muzicale. Două opțiuni disponibile: **Meniu simplu** și **Meniu cu taburi**. Puteți, de asemenea, activa sau dezactiva coperțile albumelor pe ecranul cu detaliile albumului.
 
 ### Coperte Albume
 
 Configurați modul în care aplicația încarcă și stochează coperțile albumelor.
 
-- **Tip Rețea** — alegeți **Wi-Fi** sau **Wi-Fi și Date Celulare** pentru descărcarea coperților.
-- **Încărcare Coperte Albume pentru Fișiere Online** — când este activat, coperțile integrate sunt încărcate pentru fișierele stocate în stocarea cloud. Poate folosi date de rețea suplimentare.
+- **Tip de rețea** — alegeți **Wi-Fi** sau **Wi-Fi și date mobile** pentru descărcarea coperților.
+- **Încărcați coperțile albumelor pentru fișierele online** — când este activat, coperțile integrate sunt încărcate pentru fișierele stocate în stocarea cloud. Poate folosi date de rețea suplimentare.
 - **Căutare în Dosar** — când este activat, dacă o piesă nu are copertă integrată, aplicația caută imagini JPEG sau PNG în același dosar.
-- **Calitate Copertă** — selectați calitatea coperților de album stocate pe dispozitivul dvs.
-- **Afișare în Dosar** — deschideți dosarul unde sunt stocate în cache coperțile albumelor.
-- **Ștergere Toate** — ștergeți coperțile de album din cache pentru a elibera spațiu de stocare și a forța aplicația să le reîncarce la cerere.
+- **Calitate** — selectați calitatea coperților de album stocate pe dispozitivul dvs.
+- **Afișați în folder** — deschideți dosarul unde sunt stocate în cache coperțile albumelor.
+- **Ștergeți tot** — ștergeți coperțile de album din cache pentru a elibera spațiu de stocare și a forța aplicația să le reîncarce la cerere.
 
 ### Liste de Redare
 
@@ -204,8 +201,8 @@ Activați opțiunea de a adăuga același cântec la o listă de redare de două
 Gestionați lista de cântece redate recent.
 
 - **Ștergere Listă** — ștergeți întreaga listă de cântece redate recent.
-- **Schimbare Dimensiune Listă** — setați numărul de elemente care apar în listă.
-- **Exportare Listă Cântece** — exportați lista de cântece redate recent ca M3U, CSV sau TXT. Instrucțiuni detaliate disponibile [aici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Numărul de articole din listă** — setați numărul de elemente care apar în listă.
+- **Exportare listă** — exportați lista de cântece redate recent ca M3U, CSV sau TXT. Instrucțiuni detaliate disponibile [aici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorite
 
@@ -213,9 +210,9 @@ Gestionați lista cântecelor dvs. favorite.
 
 - **Editare Simultană** — când este activat, adăugarea unui cântec la favorite îl adaugă atât în biblioteca muzicală, cât și în secțiunea de fișiere simultan.
 - **Ștergere Listă** — ștergeți întreaga listă de cântece favorite.
-- **Exportare Listă Cântece** — ca și Recente, exportați favoritele ca M3U, CSV sau TXT.
+- **Exportare listă** — ca și Recente, exportați favoritele ca M3U, CSV sau TXT.
 
-### Ștergere Bibliotecă Muzicală
+### Ștergeți biblioteca
 
 Ștergeți baza de date a bibliotecii muzicale. Fișierele dvs. muzicale din stocare rămân neatinse.
 
@@ -227,11 +224,11 @@ Activați ecranul de cod de acces pentru a proteja datele aplicației cu un cod 
 
 Secțiunea Manager de Fișiere controlează modul în care fișierele sunt transferate, stocate și previzualizate.
 
-### Transferuri de Fișiere
+### Tip de rețea pentru transferurile de fișiere
 
 Alegeți preferința dvs. de rețea pentru descărcarea fișierelor pe dispozitivul dvs.
 
-### Numărul Maxim de Sarcini Paralele
+### Limită transferuri paralele de fișiere
 
 Setați numărul de fire de descărcare paralele. Un număr mai mare accelerează descărcările dar folosește mai multă baterie.
 
@@ -249,13 +246,13 @@ Alegeți directorul de descărcări implicit sau permiteți aplicației să vă 
 
 ### Dosare Offline Sincronizate
 
-Gestionați sincronizarea offline pentru dosarele selectate. Pentru a activa sincronizarea offline, atingeți butonul cu trei puncte lângă un dosar și selectați **Mod Disponibil Offline**. Fișierele noi adăugate în dosarul cloud sunt descărcate pe dispozitivul dvs. automat. Citiți mai mult despre modurile offline [aici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Gestionați sincronizarea offline pentru dosarele selectate. Pentru a activa sincronizarea offline, atingeți butonul cu trei puncte lângă un dosar și selectați **Activare modul offline**. Fișierele noi adăugate în dosarul cloud sunt descărcate pe dispozitivul dvs. automat. Citiți mai mult despre modurile offline [aici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interval de Timp
+### Interval de sincronizare pentru folderele offline
 
 Alegeți cât de des sunt sincronizate dosarele offline. **Imediat** declanșează o sincronizare de fiecare dată când deschideți aplicația.
 
-### Afișare Nume Fișiere Complete
+### Afișați toate extensiile numelor de fișiere
 
 Afișați numele complete ale fișierelor, inclusiv extensiile, în managerul de fișiere.
 
@@ -263,15 +260,15 @@ Afișați numele complete ale fișierelor, inclusiv extensiile, în managerul de
 
 Dezactivați editarea fișierelor online pentru a comuta la modul numai citire pentru serviciile cloud conectate și a preveni ștergerile accidentale. Această acțiune elimină operațiunile de editare a fișierelor din interfața utilizatorului.
 
-### Copiere Fișiere la Deschidere
+### La deschiderea fișierelor externe în această aplicație
 
 Specificați modul în care aplicația gestionează fișierele importate din alte aplicații.
 
-### Miniaturi pentru Fișiere
+### Stocare miniaturi
 
 Gestionați și ștergeți miniaturile generate ale fișierelor pentru a elibera spațiu de stocare.
 
-### Ștergere Fișiere Temporare
+### Fișiere temporare
 
 Goliți dosarul de cache al aplicației pentru a recupera spațiu de stocare.
 
@@ -287,11 +284,11 @@ Alegeți metoda de scalare utilizată când o copertă de album este salvată î
 
 Când este activat, aplicația actualizează automat metadatele unui fișier pe serverul cloud după ce terminați editarea.
 
-### Ștergere Fișier după Editare Online
+### Editare fișiere online
 
-Alegeți dacă aplicația ar trebui să șteargă copia descărcată după terminarea editării unui fișier online pe un server cloud.
+Alegeți dacă aplicația ar trebui să șteargă copia descărcată după terminarea editării unui fișier online pe un server cloud: **Ștergeți întotdeauna fișierul descărcat** sau **Nu ștergeți fișierul descărcat**.
 
-### Butoane Ecran Principal
+### Butoanele de pe ecranul principal
 
 Alegeți ce butoane sunt vizibile pe ecranul principal al editorului de etichete audio.
 
@@ -311,21 +308,17 @@ Schimbați setările CarPlay aici. Acest meniu este, de asemenea, disponibil în
 
 Configurați opțiunile de sortare pentru toate ecranele CarPlay.
 
-### Limită de Încărcare Conținut
+### Elemente pe pagină
 
 Alegeți dacă aplicația folosește paginare pe ecranul CarPlay. Paginarea menține meniurile responsive pe biblioteci mari.
 
-### Culoarea Gradientului Pictogramelor Meniului
+### Schemă de culori
 
 Selectați schema de culori pentru ecranul principal CarPlay.
 
 ### Afișare Imagini
 
 Dezactivați imaginile pe ecranul CarPlay pentru a optimiza viteza de încărcare și a reduce utilizarea memoriei pe biblioteci mari.
-
-### Pauză Redare la Conectare
-
-Activați aceasta pentru a evita audio tare brusc când vă conectați dispozitivul la CarPlay.
 
 ## Wi-Fi Drive
 
@@ -335,13 +328,9 @@ Activați **Wi-Fi Drive** pentru a transfera fișiere de la un calculator pe dis
 
 Personalizați interfața utilizatorului conform preferințelor dvs.
 
-### Pictogramă Aplicație
-
-Alegeți o pictogramă alternativă pentru aplicație pe Ecranul Principal (Premium).
-
 ### Schemă de Culori
 
-Alegeți tema interfeței utilizatorului și activați modul întunecat. Când este selectat **Implicit**, aplicația urmează setările de aspect ale dispozitivului.
+Alegeți tema interfeței utilizatorului și activați modul întunecat. Când este selectat **Automat**, aplicația urmează setările de aspect ale dispozitivului.
 
 ### Stil de Fundal
 
@@ -351,7 +340,7 @@ Modificați stilul de fundal al aplicației. În prezent singura opțiune este *
 
 Reglați modul în care elementele sunt afișate în liste. Util pe ecrane mici — puteți lăsa aplicația să ajusteze automat înălțimea rândului în funcție de conținut sau să afișeze pictograme mai mici în celulele listei.
 
-### Limită de Încărcare Conținut
+### Elemente pe pagină
 
 În mod implicit, aplicația folosește paginare pentru a accelera încărcarea conținutului. Puteți dezactiva paginarea pentru a încărca totul deodată.
 
@@ -359,13 +348,13 @@ Reglați modul în care elementele sunt afișate în liste. Util pe ecrane mici 
 
 Schimbați stilul de prezentare al secțiunii **Fișiere Locale**.
 
-### Stil Ecran Bibliotecă Muzicală
+### Stil ecran bibliotecă
 
-Personalizați aspectul ecranului **Bibliotecă Muzicală**.
+Personalizați aspectul ecranului **Bibliotecă**. Această opțiune se află în **Setări → Bibliotecă → Personalizare**.
 
-### Stil Ecran Player Audio
+### Stil ecran player audio
 
-Configurați aspectul ecranului **Player Audio**.
+Configurați aspectul ecranului **Player Audio**. Această opțiune se află în **Setări → Player audio → Personalizare**.
 
 ### Stil Meniu Contextual
 
@@ -373,26 +362,30 @@ Alegeți stilul meniului contextual afișat când atingeți butonul **Mai Multe 
 
 ## Fereastră
 
-Disponibil pe Mac și Catalyst. Configurați preferințele legate de fereastră, cum ar fi dimensiunea implicită și comportamentul la lansare.
+Configurați preferințele legate de fereastră.
 
-## Ecran
+### Fereastră nouă
+
+Deschideți o fereastră suplimentară a aplicației pentru a lucra în mai multe vizualizări una lângă alta (disponibil pe dispozitivele care acceptă mai multe ferestre).
+
+### Prevenire blocare ecran
 
 Alegeți dacă ecranul ar trebui să rămână activ în timp ce utilizați aplicația. Util la scanarea bibliotecilor mari sau la efectuarea de lucrări prelungite de editare a etichetelor.
 
 ## Accesibilitate
 
-Activați **Modul Text** pentru a ascunde toate imaginile din interfața utilizatorului. Modul Text este activat automat când VoiceOver este activ și este, de asemenea, util pentru configurații foarte mici sau numai text.
+Activați **Mod text** pentru a ascunde toate imaginile din interfața utilizatorului. Modul Text este activat automat când VoiceOver este activ și este, de asemenea, util pentru configurații foarte mici sau numai text.
 
 ## Limbă
 
 Schimbați limba aplicației și suprascrieți cea implicită a sistemului. Modificarea se aplică după ce închideți complet și redeschideți Flacbox. Localizările acceptate în prezent includ: Afrikaans, Akan, Albaneză, Amharică, Arabă, Armeană, Assameză, Aymara, Azerbaijaneză, Bambara, Bengaleză, Bască, Belarusă, Bosniană, Bulgară, Birmaneză, Catalană, Cebuano, Chineză (Simplificată), Chineză (Tradițională), Corsicană, Croată, Cehă, Daneză, Dhivehi, Dogri, Olandeză, Engleză, Esperanto, Estonă, Ewe, Filipineză, Finlandeză, Franceză, Galiciană, Ganda, Georgiană, Germană, Greacă, Guarani, Gujarati, Creolă Haitiană, Hausa, Hawaiiană, Ebraică, Hindi, Hmong, Maghiară, Islandeză, Igbo, Iloko, Indoneziană, Irlandeză, Italiană, Japoneză, Javaneză, Kannada, Kazahă, Khmeră, Kinyarwanda, Coreeană, Krio, Kurdă, Kurdă Sorani, Kârgâză, Laoțiană, Latină, Letonă, Lingala, Lituaniană, Luxemburgheză, Macedoneană, Maithili, Malgașă, Malaieziană, Malayalam, Malteză, Māori, Marathi, Mizo, Mongolă, Nepaleză, Sotho de Nord, Norvegiană Bokmål, Nyanja, Odia, Oromo, Pashto, Persană, Poloneză, Portugheză, Punjabi, Română, Rusă, Samoană, Sanscrită, Gaelică Scoțiană, Sârbă, Shona, Sindhi, Sinhaleză, Slovacă, Slovenă, Somaleză, Sotho de Sud, Spaniolă, Sundaneză, Swahili, Suedeză, Tadjică, Tamilă, Tătară, Telugu, Tailandeză, Tsonga, Turcă, Turkmenă, Ucraineană, Urdu, Uigură, Uzbekă, Vietnameză, Galeză, Xhosa, Idiș, Yoruba, Zulu.
 
-## Copie de Rezervă și Restaurare
+## Backup și restaurare
 
 Utilizați această funcție pentru a face backup tuturor datelor aplicației sau pentru a le migra pe alt dispozitiv. Puteți alege ce să includeți:
 
 - **Bază de Date** — toate piesele dvs. din biblioteca muzicală, inclusiv listele de redare. Piesele offline nu sunt incluse pentru a menține dimensiunea fișierului de backup gestionabilă.
-- **Coperte Albume** — toate coperțile de album din cache.
+- **Coperți de album** — toate coperțile de album din cache.
 - **Setări** — toate setările aplicației dvs.
 
 Atingeți **Copie de Rezervă Date Aplicație** pentru a porni backup-ul. Datele aplicației sunt scrise într-un singur fișier pe care îl puteți folosi mai târziu pentru a restaura starea aplicației pe un dispozitiv nou sau după reinstalarea aplicației.
@@ -401,7 +394,7 @@ Pentru a restaura datele aplicației pe un dispozitiv nou, mutați fișierul de 
 
 Instrucțiuni detaliate pas cu pas: [Cum să Transferați Biblioteca Muzicală între Dispozitive: Ghid Pas cu Pas](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Ajutor
+## Ghid de utilizare
 
 Accesați ghidul aplicației pentru asistență și îndrumare privind utilizarea eficientă a aplicației.
 
@@ -417,7 +410,7 @@ Aveți feedback sau aveți nevoie de asistență? Trimiteți feedback-ul dvs. di
 
 Distribuiți aplicația prietenilor dvs. pentru a răspândi vestea.
 
-## Descoperire Mai Multe Aplicații
+## Obțineți mai multe aplicații
 
 Explorați alte aplicații de la Everappz.
 

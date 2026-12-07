@@ -44,7 +44,7 @@ Jika buku audio anda disimpan dalam perkhidmatan awan seperti iCloud Drive, Goog
 
 Dengan Evermusic berjalan, sudah tiba masanya untuk mula mendengar buku audio anda:
 
-1. Ketik tab "Perpustakaan Muzik" atau "Fail Tempatan" dalam Evermusic.
+1. Ketik tab "Perpustakaan" atau "Fail Tempatan" dalam Evermusic.
 2. Navigasi ke folder atau lokasi tempat buku audio anda disimpan.
 3. Layari fail buku audio anda dan pilih yang ingin anda dengar.
 
@@ -58,7 +58,7 @@ Evermusic menawarkan kawalan main balik intuitif untuk buku audio anda:
 
 **Langkau Ke Hadapan/Ke Belakang:** Gunakan butang langkau untuk bergerak ke hadapan atau ke belakang dalam buku audio.
 
-**Butang langkau masa:** Anda juga boleh mengaktifkan butang Langkau Masa dengan pergi ke Tetapan > Pemain Audio > Personalisasi > Butang di Skrin Utama > Langkau Masa. Konfigurasikan selang masa langkau dalam Tetapan > Pemain Audio > Personalisasi > Butang Langkau Masa > Selang Masa. Untuk mengaktifkan butang Langkau Masa di skrin kunci, pergi ke Tetapan > Pemain Audio > Personalisasi > Butang di Skrin Kunci > Langkau Masa.
+**Butang langkau masa:** Anda juga boleh mengaktifkan butang Langkau Masa dengan pergi ke Tetapan > Pemain Audio > Personalisasi > Tindakan pada skrin utama > Langkau masa ke belakang / Langkau masa ke hadapan. Konfigurasikan selang masa langkau dalam Tetapan > Pemain Audio > Personalisasi > Langkau masa ke belakang / Langkau masa ke hadapan > Selang masa. Untuk mengaktifkan butang Langkau Masa di skrin kunci, pergi ke Tetapan > Pemain Audio > Personalisasi > Kawalan main balik pada skrin kunci > Langkau masa ke belakang / Langkau masa ke hadapan.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="skrin kelajuan main balik" caption="Laraskan kelajuan main balik dalam Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic membolehkan anda mengawal kelajuan main balik, membolehkan anda menden
 
 ## Langkah 6: Laraskan Kawalan Main Balik
 
-Evermusic membolehkan anda menyesuaikan kawalan main balik dalam tetapan aplikasi. Tetapan > Pemain Audio > Personalisasi > Butang di Skrin Utama dan Tetapan > Pemain Audio > Personalisasi > Butang di Skrin Kunci
+Evermusic membolehkan anda menyesuaikan kawalan main balik dalam tetapan aplikasi. Tetapan > Pemain Audio > Personalisasi > Tindakan pada skrin utama dan Tetapan > Pemain Audio > Personalisasi > Kawalan main balik pada skrin kunci
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="skrin personalisasi pemain audio" caption="Sesuaikan butang kawalan main balik" width="400" >}}
 
@@ -79,7 +79,7 @@ Evermusic menawarkan ciri berguna yang membolehkan anda mencipta penanda buku au
 Berikut cara mencipta penanda buku audio dalam Evermusic:
 
 1. Buka skrin pemain audio dalam Evermusic dengan memilih lagu yang ingin anda cipta penanda buku.
-2. Ketik butang "Lebih banyak tindakan", yang biasanya diwakili oleh tiga titik, kemudian pilih item menu "Penanda Buku".
+2. Ketik butang "Lebih banyak tindakan", yang biasanya diwakili oleh tiga titik, kemudian pilih item menu "Penanda buku".
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_093fee004f344a08bcd96a8264312420~mv2.jpeg" alt="skrin pilihan pemain audio" caption="Mengakses penanda buku dari Lebih banyak tindakan" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic juga menawarkan ciri "Teruskan Main Balik" yang mudah, yang menyimpan 
 Berikut caranya:
 
 1. Buka Evermusic dan navigasi ke tetapan dengan pergi ke "Pemain Audio" > "Umum."
-2. Cari pilihan berlabel "Simpan Kedudukan Main Balik" dan "Simpan Keadaan Pemain Audio."
+2. Cari pilihan berlabel "Simpan Kedudukan Main Balik" dan "Simpan baris gilir main balik."
 
 **Simpan Kedudukan Main Balik:** Pilihan ini menyimpan kemajuan main balik untuk fail individu dan memaparkan kemajuan ini di skrin utama.
 
-**Simpan Keadaan Pemain Audio:** Pilihan ini menyimpan dan memulihkan keadaan pemain untuk folder, senarai main, album, artis, genre, dan komposer.
+**Simpan baris gilir main balik:** Pilihan ini menyimpan baris gilir main balik anda sebelum anda menutup aplikasi, supaya anda boleh memulihkan baris gilir terakhir yang disimpan kemudian dengan mengetik butang main.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="skrin tetapan pemain audio" caption="Tetapan untuk teruskan main balik" width="400" >}}
 
@@ -120,8 +120,8 @@ Untuk memulihkan kemajuan main balik buku audio, cukup ketik butang "Teruskan Ma
 
 Untuk kemudahan dan penyusunan tambahan, pertimbangkan untuk mencipta senarai main dalam Evermusic untuk buku audio anda. Anda boleh mengumpulkan buku audio anda mengikut genre, pengarang, atau siri. Berikut caranya:
 
-1. Ketik tab "Senarai Main" dalam Evermusic.
-2. Pilih "Cipta Senarai Main" dan berikan nama (contoh: "Buku Audio Misteri").
+1. Ketik tab "Senarai main" dalam Evermusic.
+2. Ketik butang tambah (+), pilih "Senarai main baharu" dan berikan nama (contoh: "Buku Audio Misteri").
 3. Tambahkan fail buku audio yang dikehendaki ke senarai main.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="skrin butiran senarai main" caption="Senarai main buku audio untuk penyusunan mudah" width="400" >}}
@@ -164,7 +164,7 @@ Ya. Evermusic menyimpan penanda buku audio dalam metadata fail, jadi ia dipindah
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Evermusic mengingati di mana saya berhenti mendengar?" closed="true" %}}
-Ya. Aktifkan "Simpan Kedudukan Main Balik" dan "Simpan Keadaan Pemain Audio" dalam Tetapan > Pemain Audio > Umum. Aplikasi menyimpan dan memulihkan kedudukan tepat anda antara sesi.
+Ya. Aktifkan "Simpan Kedudukan Main Balik" dan "Simpan baris gilir main balik" dalam Tetapan > Pemain Audio > Umum. Aplikasi menyimpan dan memulihkan kedudukan tepat anda antara sesi.
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya melaraskan kelajuan main balik buku audio?" closed="true" %}}

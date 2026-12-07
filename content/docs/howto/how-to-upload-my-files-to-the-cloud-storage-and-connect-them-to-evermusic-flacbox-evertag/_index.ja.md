@@ -40,7 +40,7 @@ keywords: ["Evermusicにクラウドサービスを接続", "Google Driveにフ�
 
 ### ステップ4.1：接続を開く
 
-**接続**タブを開き、**クラウドサービスを接続**をタップします。
+**接続**タブを開き、**クラウドストレージを接続する**をタップします。
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -103,7 +103,7 @@ Evermusic、Flacbox、EvertagはGoogle Drive、Dropbox、OneDrive、Box、MediaF
 
 {{% ls-details title="クラウドサービスを切断したり、設定を変更するにはどうすればよいですか？" closed="true" %}}
 アプリの**接続**タブでクラウドストレージを見つけ、その横にある**...**ボタンをタップします。次のオプションが表示されます：<br>
-- **名前を変更** -- クラウドサービスの表示名を変更する<br>
+- **名前を変更する** -- クラウドサービスの表示名を変更する<br>
 - **設定** -- 設定を変更するか、トークンの有効期限が切れた場合は再認証する<br>
 - **切断する** -- 接続を完全に削除する。これにより、このクラウドサービスのすべての曲がアプリの音楽ライブラリから削除されますが、ファイルはサーバーに残ります
 {{% /ls-details %}}

@@ -41,13 +41,13 @@ Evermusic er helt gratis og tilgjengelig for både iPhone og iPad, kompatibel me
 
 ### Koble til Dropbox
 
-Når Evermusic er installert, åpne fanen **Tilkoblinger** → **Koble til en skytjeneste**, velg **Dropbox** fra listen over tilgjengelige skykontoer og legg til kontoen din. Du kan autorisere med den native appen eller et webskjema med brukernavn og passord. Denne tilkoblingen er sikker, og Evermusic får ikke tilgang til kontoen eller dataene dine.
+Når Evermusic er installert, åpne fanen **Tilkoblinger** → **Koble til skylagring**, velg **Dropbox** fra listen over tilgjengelige skykontoer og legg til kontoen din. Du kan autorisere med den native appen eller et webskjema med brukernavn og passord. Denne tilkoblingen er sikker, og Evermusic får ikke tilgang til kontoen eller dataene dine.
 
 ## Nyt musikken din
 
 ### Ubegrenset musikkbibliotek
 
-Koble til ubegrensede skykontoer. Evermusic skanner tilkoblede lagringsplasser etter lydfiler (MP3, WAV og mer), og alle funnet spor vises i fanen **Musikkbibliotek**. Bare trykk for å spille.
+Koble til ubegrensede skykontoer. Evermusic skanner tilkoblede lagringsplasser etter lydfiler (MP3, WAV og mer), og alle funnet spor vises i fanen **Bibliotek**. Bare trykk for å spille.
 
 ### Forbedre lytteopplevelsen
 
@@ -57,7 +57,7 @@ Evermusic har en innebygd 10-bånds equalizer med forhåndsinnstillinger, forfor
 
 ### Frakoblet tilgang
 
-Last ned favorittsporene dine for frakoblet avspilling ved å velge **Laste ned** i alternativmenyen. Evermusic inkluderer også en **spillerbuffer** — alle nylig spilte filer er tilgjengelige frakoblet fra **Filer**-seksjonen. Frakoblede spillelister er også tilgjengelige; bare aktiver **Tilgjengelig frakoblet** for hvilken som helst spilleliste.
+Last ned favorittsporene dine for frakoblet avspilling ved å velge **Last ned** i alternativmenyen. Evermusic inkluderer også en **spillerbuffer** — alle nylig spilte filer er tilgjengelige frakoblet fra **Filer**-seksjonen. Frakoblede spillelister er også tilgjengelige; bare velg **Aktiver offline-modus** for hvilken som helst spilleliste.
 
 ## Rediger lydfiler som en proff
 

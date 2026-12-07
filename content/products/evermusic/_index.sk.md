@@ -219,7 +219,7 @@ Evermusic je bezplatný offline hudobný prehrávač pre iPhone a Mac vyvinutý 
 
   {{< ls-feature-card title="Prehrávanie s crossfade" subtitle="Udržte hudbu v pohybe s prelínaním, kde každá nová pieseň jemne začne pred skončením aktuálnej pre plynulé, nepretržité prehrávanie bez tichých medzier." icon="switch-horizontal" >}}
 
-  {{< ls-feature-card title="Audio efekty" subtitle="Vytvarujte si zvuk pomocou vstavaných audio efektov. Zapnite normalizáciu hlasitosti, aby každá skladba mala rovnakú hlasitosť, a pridajte reverb, delay, distortion a priestorový zvuk podľa chuti." icon="chip" >}}
+  {{< ls-feature-card title="Audio efekty" subtitle="Vytvarujte si zvuk pomocou vstavaných audio efektov. Zapnite normalizáciu hlasitosti, aby každá skladba mala rovnakú hlasitosť, a pridajte reverb, delay, skreslenie a priestorový zvuk podľa chuti." icon="chip" >}}
 
   {{< ls-feature-card title="Hudobný vizualizér" subtitle="Sledujte celoobrazovkové animované vizuály, ktoré reagujú naživo na vašu hudbu v reálnom čase. Vyberte si z veľkej knižnice predvolieb alebo ich nechajte automaticky striedať počas počúvania." icon="sparkles" >}}
 
@@ -364,7 +364,7 @@ Doživotné nákupy a predplatné sú zdieľané medzi iOS a Mac pomocou iCloud 
 Evermusic používa len oficiálne SDK a bezpečné pripojenia na interakciu s pripojenými cloudovými službami. Vaše prihlasovacie meno a heslo nie sú pre aplikáciu dostupné. Všetky požiadavky z aplikácie na cloudovú službu sú šifrované.<br>
 Keď zadáte prihlasovacie meno a heslo, aplikácia vám zobrazí oficiálnu autorizačnú stránku poskytnutú poskytovateľom cloudovej služby a celý autorizačný proces prebieha mimo aplikácie. Poskytovateľ cloudovej služby odošle autorizačný token aplikácii po úspešnej autorizácii a tento token sa používa na vykonávanie API volaní.<br><br>
 
-Autorizačný token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán komunikovať s cloudovým úložiskom. Autorizačný token je uložený na vašom zariadení v bezpečnom systémovom úložisku nazývanom Keychain. Môžete sťahovať súbory z pripojenej cloudovej služby na zariadenie a tieto súbory budú umiestnené v adresári „Documents" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br>
+Autorizačný token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán komunikovať s cloudovým úložiskom. Autorizačný token je uložený na vašom zariadení v bezpečnom systémovom úložisku nazývanom Keychain. Môžete sťahovať súbory z pripojenej cloudovej služby na zariadenie a tieto súbory budú umiestnené v adresári „Dokumenty" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br>
 Aplikácia nezdieľa žiadne informácie z pripojeného cloudového účtu. Prístup k cloudovému účtu môžete kedykoľvek zrušiť otvorením stránky nastavení účtu vo webovom prehliadači.<br><br>
 
 Na zrušenie autorizačného tokenu sa prihláste do účtu vo webovom prehliadači a prejdite na stránku nastavení. Tam nájdete všetky aplikácie tretích strán pripojené k cloudovému účtu a môžete odstrániť ktorúkoľvek z nich, ak ju už nechcete používať.<br><br>
@@ -375,9 +375,9 @@ Pripojené cloudové účty môžete tiež odpojiť v aplikácii a autorizačný
 {{% /ls-details %}}
 
 {{% ls-details title="Ako vytvorím playlist v Evermusic?" closed="true" %}}
-- Otvorte sekciu Playlisty.<br>
+- Otvorte sekciu Zoznamy skladieb.<br>
 - Ťuknite na tlačidlo „+" alebo tlačidlo „..." v pravom hornom rohu a vyberte „Nový playlist".<br>
-- Zadajte názov playlistu a ťuknite na „Uložiť". Zobrazí sa dialóg „Pridať skladby".<br>
+- Zadajte názov playlistu a ťuknite na „Uložiť". Zobrazí sa dialóg „Pridať piesne".<br>
 - Vyberte skladby, ktoré chcete pridať do playlistu.<br><br>
 
 [Čítať viac](/docs/guide/evermusic/evermusic-guide-playlists/)
@@ -391,7 +391,7 @@ V súčasnosti aplikácia podporuje najpopulárnejšie cloudové služby: iCloud
 
 {{% ls-details title="Ako môžem používať ekvalizér?" closed="true" %}}
 - Otvorte obrazovku audio prehrávača.<br>
-- Ťuknite na ikonu „Ekvalizér" v spodnej časti obrazovky.<br>
+- Ťuknite na ikonu „Zvukový ekvalizér" v spodnej časti obrazovky.<br>
 - Zapnite prepínač v pravom hornom rohu obrazovky ekvalizéra na jeho aktiváciu.<br>
 - Vyberte jednu z dostupných predvolieb (rock, pop, dance, disco..) alebo zmeňte posuvníky ekvalizéra na vytvorenie vlastnej predvoľby.<br><br>
 
@@ -410,23 +410,23 @@ Kompletný návod dostupný tu:<br>
 - Povoľte offline režim:<br>
  • Ťuknite na tlačidlo „Viac akcií" vedľa názvu priečinka.<br>
  • Vyberte „Povoliť offline režim".<br><br>
- • Vybraný priečinok a celý jeho obsah sa stiahnu do „Lokálne súbory" > „Offline priečinky".<br><br>
+ • Vybraný priečinok a celý jeho obsah sa stiahnu do „Miestne súbory" > „Offline priečinky".<br><br>
 
 - Automatické aktualizácie:<br>
  • Aplikácia bude nepretržite skenovať zmeny. Nové súbory pridané do online priečinka sa automaticky stiahnu.<br><br>
 
 - Nastavenie intervalu skenovania:<br>
- • Prejdite do „Nastavenia" > „Správca súborov" > „Offline priečinky" > „Časový interval" na nastavenie frekvencie skenovania.<br><br>
+ • Prejdite do „Nastavenia" > „Správca súborov" > „Interval synchronizácie offline priečinkov" na nastavenie frekvencie skenovania.<br><br>
 
 - Manuálna synchronizácia:<br>
  • Pre manuálnu synchronizáciu prejdite do „Nastavenia" > „Správca súborov" > „Offline priečinky" > „Synchronizované offline priečinky".<br>
- • Ťuknite na „Viac akcií" a vyberte „Spustiť synchronizáciu".<br><br>
+ • Ťuknite na „Viac akcií" a vyberte „Začať synchronizáciu".<br><br>
 
 [Čítať viac](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Ako prehrávať lokálne stiahnutú hudbu na iPhone?" closed="true" %}}
-Po nainštalovaní aplikácie otvorte obrazovku „Lokálne súbory" a posuňte sa nadol do sekcie „Súbory na tomto iPhone".<br>
+Po nainštalovaní aplikácie otvorte obrazovku „Miestne súbory" a posuňte sa nadol do sekcie „Súbory na tomto iPhone".<br>
 Odtiaľ vyberte „Otvoriť súbory...", ak potrebujete vybrať niekoľko audio súborov, alebo „Otvoriť priečinok...", ak chcete vybrať priečinok s hudbou.<br>
 Aplikácia naskenuje obsah priečinka a všetky nájdené audio súbory sa označia.<br>
 Prejdite do priečinka s hudbou, ťuknite na „Otvoriť" na potvrdenie výberu a súbory sa pridajú do radu prehrávača.<br>
@@ -435,20 +435,20 @@ Tieto súbory sa budú prehrávať priamo z vybraného umiestnenia bez kopírova
 **Pridanie priečinka do obľúbených pre rýchly prístup**<br>
 Zjednodušte proces pridaním priečinka z vášho zariadenia do obľúbených.<br>
 Tak nebudete musieť opakovať kroky zakaždým, keď budete chcieť prehrávať hudbu.<br>
-Otvorte obrazovku „Lokálne súbory", posuňte sa do sekcie „Rýchly prístup" a ťuknite na „Obľúbené" pre prístup k obrazovke „Obľúbené súbory".<br>
+Otvorte obrazovku „Miestne súbory", posuňte sa do sekcie „Rýchly prístup" a ťuknite na „Obľúbené" pre prístup k obrazovke „Obľúbené súbory".<br>
 Ťuknite na tlačidlo viac akcií (tri bodky) v pravom hornom rohu a vyberte „Pridať priečinok".<br>
 Prejdite do požadovaného priečinka a ťuknite na „Otvoriť" na potvrdenie.<br>
 Priečinok sa pridá do „Obľúbených súborov", čím získate rýchly prístup k hudbe.<br><br>
 
 **Import lokálnych súborov do hudobnej knižnice**<br>
-Ak uprednostňujete organizáciu lokálnych súborov v hudobnej knižnici, otvorte obrazovku „Hudobná knižnica", ťuknite na tlačidlo s tromi bodkami v pravom hornom rohu a vyberte „+" (Pridať hudbu).<br>
-Vyberte položku menu „Lokálne súbory", posuňte sa do sekcie „Súbory na tomto iPhone" a ťuknite na „Otvoriť súbory...".<br>
+Ak uprednostňujete organizáciu lokálnych súborov v hudobnej knižnici, otvorte obrazovku „Knižnica", ťuknite na tlačidlo s tromi bodkami v pravom hornom rohu a vyberte „+" (Pridať hudbu).<br>
+Vyberte položku menu „Miestne súbory", posuňte sa do sekcie „Súbory na tomto iPhone" a ťuknite na „Otvoriť súbory...".<br>
 Vyberte súbory, ktoré chcete pridať, a ťuknite na „Otvoriť" na potvrdenie.<br>
 Aplikácia naskenuje vybrané súbory a pridá ich do hudobnej knižnice, organizujúc ich podľa metadát ako interpret, album a žáner.<br><br>
 
 **Pridanie lokálnych súborov do playlistu**<br>
-Pre pridanie lokálnych súborov do playlistu otvorte obrazovku „Playlisty" a ťuknite na tlačidlo viac v pravom hornom rohu.<br>
-Vyberte „+" (Nový playlist), zadajte názov nového playlistu a na ďalšej obrazovke vyberte možnosť „Lokálne súbory".<br>
+Pre pridanie lokálnych súborov do playlistu otvorte obrazovku „Zoznamy skladieb" a ťuknite na tlačidlo viac v pravom hornom rohu.<br>
+Vyberte „+" (Nový playlist), zadajte názov nového playlistu a na ďalšej obrazovke vyberte možnosť „Miestne súbory".<br>
 Posuňte sa do sekcie „Súbory na tomto iPhone" a ťuknite na „Otvoriť súbory...".<br>
 Vyberte audio súbory, ktoré chcete pridať, a ťuknite na „Otvoriť" na potvrdenie.<br>
 Súbory sa pridajú do playlistu, kde môžete meniť poradie skladieb a vykonávať ďalšie akcie pomocou tlačidla viac.<br><br>
@@ -459,8 +459,8 @@ Pomocou týchto jednoduchých krokov môžete odomknúť plný potenciál iPhone
 {{% /ls-details %}}
 
 {{% ls-details title="Ako môžem obnoviť playlist od miesta, kde som skončil?" closed="true" %}}
-Najprv sa uistite, že je povolená možnosť „Uložiť stav audio prehrávača" v Nastavenia > Audio prehrávač > Všeobecné.<br>
-Keď prepnete na iný playlist a vrátite sa, uvidíte štyri akcie na hornej lište nástrojov pod obalom albumu: „Hľadať", „Pokračovať v prehrávaní", „Prehrať všetko" a „Premiešať všetko".<br>
+Najprv sa uistite, že sú povolené možnosti „Uložiť front prehrávania" a „Uložiť pozíciu prehrávania" v Nastavenia > Audio prehrávač > Všeobecné.<br>
+Keď prepnete na iný playlist a vrátite sa, uvidíte štyri akcie na hornej lište nástrojov pod obalom albumu: „Hľadať", „Pokračovať v prehrávaní", „Prehrať všetko" a „Zamiešať všetko".<br>
 Ťuknite na „Pokračovať v prehrávaní" na obnovenie playlistu z posledného uloženého stavu a pozície média.<br>
 {{% /ls-details %}}
 
@@ -469,7 +469,7 @@ Vložené texty piesní v aplikácii Evermusic môžete zobraziť podľa týchto
 1. Začnite prehrávanie audio súboru ťuknutím naň.<br>
 2. Otvorte celoobrazovkový audio prehrávač.<br>
 3. Ťuknite na tlačidlo „Viac akcií" v pravom hornom rohu pre zobrazenie menu akcií.<br>
-4. Vyberte položku menu „Zobraziť komentáre".<br>
+4. Vyberte položku menu „Text piesne".<br>
 5. Na obrazovke komentárov skladby máte tri režimy, ktoré môžete meniť posúvaním doprava: „Komentáre", „Vložené texty" a „LRC súbor".<br><br>
 
 **Režimy**:<br>
@@ -483,10 +483,10 @@ Vložené texty piesní v aplikácii Evermusic môžete zobraziť podľa týchto
 {{% ls-details title="Ako prenesiem hudbu do Evermusic z počítača?" closed="true" %}}
 Môžete pripojiť počítač alebo osobný NAS pomocou protokolov SMB, WebDAV alebo DLNA. Alternatívne použite iTunes File Sharing na prenos hudby.<br><br>
 
-Na pripojenie počítača pomocou protokolu **SMB** ťuknite na „Pripojiť cloudovú službu" → SMB.<br>
+Na pripojenie počítača pomocou protokolu **SMB** ťuknite na „Pripojiť cloudové úložisko" → SMB.<br>
 Zadajte IP adresu počítača a názov zdieľaného priečinka do poľa URL vo formáte smb://ip-adresa-počítača/názov-zdieľaného-priečinka,<br>
 zadajte prihlasovacie meno a heslo a ťuknite na „Hotovo".<br>
-Ak je pripojenie úspešné, uvidíte pripojené úložisko v sekcii „Cloudové služby".<br><br>
+Ak je pripojenie úspešné, uvidíte pripojené úložisko v sekcii „Cloudové úložisko".<br><br>
 
 Kompletný návod dostupný tu:<br>
 [Prenos súborov z počítača na iPhone pomocou protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Kompletný návod dostupný tu:<br>
 
 **Wi-Fi Drive** je populárna technológia, ktorá umožňuje bezdrôtovo prenášať súbory z počítača na iOS zariadenie pomocou desktopového prehliadača.<br>
 Na použitie tejto funkcie musia byť zariadenie a počítač pripojené k rovnakej Wi-Fi sieti.<br>
-Otvorte „Pripojenia" → „Počítač" → „Pripojiť cez Wi-Fi" a zapnite server.<br>
+Otvorte „Pripojenia" → „Počítač" → „Pripojiť pomocou Wi-Fi" a zapnite server.<br>
 Potom otvorte desktopový prehliadač a zadajte URL z aplikácie.<br>
 Súbory môžete presunúť z počítača na otvorenú webovú stránku a objavia sa na zariadení.<br><br>
 
@@ -531,9 +531,9 @@ Po pridaní sieťového účtu môžete sťahovať hudbu z cloudu.<br><br>
 – Vyberte súbory, ktoré chcete stiahnuť, a ťuknite na tlačidlo „Stiahnuť".<br><br>
 
 **Na povolenie offline režimu pre Interpreta/Playlist/Album/Žáner**<br>
-– Otvorte obrazovku Interpreti/Albumy/Playlisty/Žánre<br>
+– Otvorte obrazovku Interpreti/Albumy/Zoznamy skladieb/Žánre<br>
 – Ťuknite na zaškrtávacie políčko „Offline režim"<br>
-– Offline Interpret/Album/Playlist/Žáner sa zobrazí v sekcii „Offline hudba" hudobnej knižnice<br><br>
+– Offline Interpret/Album/Playlist/Žáner sa zobrazí v sekcii „Miestne súbory" knižnice<br><br>
 
 Podrobnejší návod o offline režime dostupný tu:<br>
 [Prehrávanie offline hudby v Evermusic a Flacbox: Sťahovanie a synchronizácia z cloudu do lokálnych súborov](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -545,7 +545,7 @@ Podrobnejší návod o offline režime dostupný tu:<br>
 {{% ls-details title="Podporuje Evermusic Apple CarPlay?" closed="true" %}}
 Áno, **Evermusic plne podporuje Apple CarPlay**. Môžete prehliadať hudobnú knižnicu, prehrávať lokálne alebo offline súbory, pripájať sa ku cloudovému úložisku a ovládať prehrávanie priamo z obrazovky infotainmentu vášho auta.
 
-Rozhranie CarPlay obsahuje dedikované karty pre **Knižnicu**, **Pripojenia**, **Lokálne súbory** a **Nastavenia**, čo vám dáva plnú kontrolu nad hudbou na ceste. K dispozícii sú tiež ovládanie prehrávania, premiešanie, opakovanie a správa radu.
+Rozhranie CarPlay obsahuje dedikované karty pre **Knižnicu**, **Pripojenia**, **Miestne súbory** a **Nastavenia**, čo vám dáva plnú kontrolu nad hudbou na ceste. K dispozícii sú tiež ovládanie prehrávania, premiešanie, opakovanie a správa radu.
 
 Na použitie CarPlay sa uistite, že Siri je povolená a iPhone je pripojený cez USB alebo bezdrôtovo.
 
@@ -597,7 +597,7 @@ S touto širokou škálou podporovaných formátov a prípon si môžete vychutn
 
   {{< ls-feature-card icon="library" title="Hudobná knižnica" subtitle="Organizujte a objavujte skladby, albumy a interpretov v Hudobnej knižnici." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Playlisty" subtitle="Vytvárajte a usporiadajte playlisty podľa nálady alebo príležitosti." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Zoznamy skladieb" subtitle="Vytvárajte a usporiadajte playlisty podľa nálady alebo príležitosti." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-feature-card icon="folder" title="Lokálne súbory" subtitle="Pristupujte k offline hudbe a spravujte ju prostredníctvom sekcie Lokálne súbory." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

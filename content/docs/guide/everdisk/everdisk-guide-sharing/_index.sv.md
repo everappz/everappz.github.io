@@ -1,7 +1,7 @@
 ---
 title: "Delning"
 date: 2026-08-20
-description: "Lär dig hur delning fungerar i Everdisk: tryck på Start för att förvandla din iPhone eller iPad till en trådlös disk, välj vad du vill dela (filer, mappar, foton och musik), kör de fem servrarna (DLNA, HTTP, WebDAV, SMB, FTP), kryptera SMB-anslutningen med SMB3 (AES), läs anslutningsadresserna, se vem som är ansluten och håll delningen igång över Wi-Fi eller en USB-kabel."
+description: "Lär dig hur delning fungerar i Everdisk: tryck på Starta för att förvandla din iPhone eller iPad till en trådlös disk, välj vad du vill dela (filer, mappar, foton och musik), kör de fem servrarna (DLNA, HTTP, WebDAV, SMB, FTP), kryptera SMB-anslutningen med SMB3 (AES), läs anslutningsadresserna, se vem som är ansluten och håll delningen igång över Wi-Fi eller en USB-kabel."
 keywords: ["Everdisk delning", "trådlös disk iPhone", "starta delning", "dela filer iPhone", "dela foton över nätverk", "DLNA HTTP WebDAV FTP", "vad du kan dela", "så ansluter du", "håll appen öppen", "delning över Wi-Fi eller USB"]
 tags: ["everdisk", "guide", "sharing"]
 readingTime: 9
@@ -14,7 +14,7 @@ Fliken **Delning** är hjärtat i Everdisk. Det är här du förvandlar din iPho
 
 I mitten av delningsskärmen finns en stor rund knapp.
 
-- Tryck på **Start** för att ta alla dina aktiverade servrar online samtidigt. Knappen visar **Startar...** och sedan **Stopp** när delningen är igång.
+- Tryck på **Starta** för att ta alla dina aktiverade servrar online samtidigt. Knappen visar **Startar…** och sedan **Stopp** när delningen är igång.
 - Tryck på **Stopp** för att ta allt offline igen. Anslutna enheter kopplas bort.
 
 Medan delningen är igång är dina valda filer, foton och din musik tillgängliga för alla enheter i samma nätverk som ansluter med någon av de fem metoderna nedan.
@@ -39,7 +39,7 @@ Innan du startar, tryck på rubriken **Vad du vill dela** för att öppna tre gr
 **Musik**
 
 - Slå på **Tillåt åtkomst till hela musikbiblioteket** för att dela hela ditt musikbibliotek, eller
-- Tryck på **Lägg till spår** för att bara dela utvalda låtar.
+- Tryck på **Lägg till låtar** för att bara dela utvalda låtar.
 - Spår som är skyddade (DRM) eller lagrade endast i molnet kan inte delas.
 
 Om du försöker starta utan att ha valt något visar Everdisk meddelandet **Inget att dela**. Om du ändrar vad som delas medan delningen är igång, **stoppa och starta igen** för att verkställa ändringen.
@@ -58,16 +58,16 @@ För steg-för-steg-instruktioner om anslutning för varje typ, se [Anslut dina 
 
 ## Så ansluter du och anslutningsadresser
 
-När du har tryckt på Start visar sektionen **Så ansluter du** ett kort för varje aktiv server med den exakta **adressen** att skriva in på den andra enheten. Varje adress är enkel att kopiera - tryck på den för att kopiera, använd knappen **Dela** för att skicka den, eller tryck på **info-knappen (ⓘ)** för detaljerade instruktioner per protokoll.
+När du har tryckt på Starta visar sektionen **Så ansluter du** ett kort för varje aktiv server med den exakta **adressen** att skriva in på den andra enheten. Varje adress är enkel att kopiera - tryck på den för att kopiera, använd knappen **Dela** för att skicka den, eller tryck på **info-knappen (ⓘ)** för detaljerade instruktioner per protokoll.
 
 - DLNA-kortet visar en enhetsbeskrivningsadress som slutar på `/device-desc.xml` för spelare som frågar efter en sådan.
 - När din enhet är ansluten till en Mac med en kabel visas en extra adress med märkningen **Kabelanslutning** som använder din enhets `.local`-namn.
 
 Du kan också öppna adressen som en **QR-kod** så att en annan enhets kamera kan hoppa direkt till den.
 
-## Vem som är ansluten
+## Vem är ansluten
 
-Sektionen **Vem som är ansluten** listar de enheter som är anslutna till dig just nu, i realtid. Tryck på knappen Fler åtgärder bredvid en enhet för att **Blockera den här enheten** om du inte känner igen den. Blockerade enheter hanteras i [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access).
+Sektionen **Vem är ansluten** listar de enheter som är anslutna till dig just nu, i realtid. Tryck på knappen Fler åtgärder bredvid en enhet för att **Blockera den här enheten** om du inte känner igen den. Blockerade enheter hanteras i [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Ditt enhetsnamn och din avatar
 
@@ -80,7 +80,7 @@ Delning kan köras i två situationer:
 - **Över Wi-Fi** - din enhet och de andra enheterna är på samma Wi-Fi-nätverk.
 - **Över en USB-kabel** - din enhet är ansluten till en **Mac** med en kabel, även när det inte finns någon Wi-Fi alls. Detta är snabbare än Wi-Fi och fungerar fortfarande på ett flygplan, på ett hotell eller i ett låst nätverk.
 
-Om varken Wi-Fi eller en kabel är tillgänglig är knappen **Start** inaktiverad och meddelandet **Ingen Wi-Fi-anslutning** visas. Om anslutningen bryts under delning stoppar Everdisk delningen automatiskt och meddelar dig. Tryck på info-knappen på något av dessa meddelanden för en fullständig förklaring.
+Om varken Wi-Fi eller en kabel är tillgänglig är knappen **Starta** inaktiverad och meddelandet **Ingen Wi-Fi-anslutning** visas. Om anslutningen bryts under delning stoppar Everdisk delningen automatiskt och meddelar dig. Tryck på info-knappen på något av dessa meddelanden för en fullständig förklaring.
 
 ## Håll appen öppen
 

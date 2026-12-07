@@ -2,12 +2,12 @@
 title: "Pengaturan"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Jelajahi setiap pengaturan di Evervideo — Pemutar Media (Gambar dalam Gambar, decoding hardware H.264 / HEVC, ekualizer video, penskalaan, rotasi, viewport VR), Audio (ekualizer, sample rate, saluran, IO buffer, mode campuran), Subtitle (primer / sekunder, font, file eksternal, libass), Perpustakaan Media, Pengelola File, Wi-Fi Drive, Widget, Personalisasi, Bahasa, Kode Sandi, Pencadangan & Pemulihan — untuk iPhone, iPad, dan Mac."
+description: "Jelajahi setiap pengaturan di Evervideo — Pemutar Multimedia (ekualiser video, penskalaan, rotasi, mode tampilan, frame per detik), Audio (ekualiser, sample rate, saluran, IO buffer, mode campuran), Subtitle (trek subtitle, file subtitle, ukuran font, libass), Perpustakaan, Pengelola File, Wi-Fi Drive, Widget, Personalisasi, Bahasa, Kode Sandi, Pencadangan & Pemulihan — untuk iPhone, iPad, dan Mac."
 keywords: [
   "pengaturan Evervideo", "konfigurasi pemutar video", "upgrade premium Evervideo",
   "pengaturan Gambar dalam Gambar", "pengaturan ekualizer video",
   "mode penskalaan video", "rotasi video", "decoder hardware iPhone",
-  "pengaturan subtitle", "subtitle sekunder iOS", "pengaturan libass",
+  "pengaturan subtitle", "pengaturan libass",
   "file subtitle eksternal", "font subtitle",
   "pengaturan ekualizer audio", "sample rate output audio",
   "saluran output audio", "durasi IO buffer", "mode campuran audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Layar Pengaturan adalah pusat kendali Evervideo. Dari sini Anda dapat meningkatkan ke Premium, mengonfigurasi mesin video dan audio (codec sistem atau FFmpeg), mengelola Gambar dalam Gambar, menyiapkan subtitle (primer, sekunder, libass, file eksternal, font), mengatur perpustakaan media, menyiapkan pengelola file, mengaktifkan widget Layar Utama, mencadangkan data Anda, dan mengakses bantuan serta informasi hukum. Bagian dikelompokkan di bawah header: Pembelian & Pembaruan, Preferensi aplikasi, Bantuan, Hukum & Privasi.
+Layar Pengaturan adalah pusat kendali Evervideo. Dari sini Anda dapat meningkatkan ke Premium, mengonfigurasi mesin video dan audio (codec sistem atau FFmpeg), menyiapkan subtitle (trek subtitle, file subtitle, ukuran font, libass), mengatur perpustakaan media, menyiapkan pengelola file, mengaktifkan widget Layar Utama, mencadangkan data Anda, dan mengakses bantuan serta informasi hukum. Bagian dikelompokkan di bawah header: Pembelian & Pembaruan, Preferensi aplikasi, Bantuan, Umpan Balik & Lainnya, Hukum & Privasi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Layar Utama Pengaturan Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ Untuk memulihkan pembelian Anda di perangkat baru, gunakan menu **Pembelian → 
   {{< ls-card title="" subtitle="Menu Pembelian Evervideo di Pengaturan" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Coba Premium Gratis
-
-Anda dapat meningkatkan ke versi Premium secara gratis, untuk waktu terbatas, menggunakan menu ini. Cukup tonton iklan atau ceritakan kepada teman Anda tentang aplikasi ini.
-
 ## Pembaruan Perangkat Lunak
 
 Ketuk **Pembaruan Perangkat Lunak** untuk memeriksa apakah versi Evervideo yang lebih baru tersedia di App Store.
@@ -66,7 +62,7 @@ Ketuk **Pembaruan Perangkat Lunak** untuk memeriksa apakah versi Evervideo yang 
 
 Menu ini tersedia setelah versi baru dirilis. Ini menampilkan ringkasan perubahan dan fitur baru dalam pembaruan terbaru.
 
-## Pemutar
+## Pemutar Multimedia
 
 Semua yang terkait dengan pemutaran ada di sini — audio, video, subtitle, perangkat, personalisasi, cache, dan timer tidur.
 
@@ -74,48 +70,44 @@ Semua yang terkait dengan pemutaran ada di sini — audio, video, subtitle, pera
 
 Pengaturan ini mencakup aspek mendasar dari pemutar.
 
-- **Mode Ulang** — pilih bagaimana pemutar berperilaku saat video selesai:
-  - **Ulangi Semua** — memutar ulang setiap video dalam antrean Anda.
-  - **Ulangi Satu** — hanya mengulang video saat ini.
-  - **Berhenti Mengulang** — menjeda saat video saat ini berakhir.
-  - **Tidak Ada Pengulangan** — memutar antrean sekali tanpa pengulangan.
-- **Mode Acak** — mengacak urutan video dalam antrean Anda (**Aktif** atau **Nonaktif**).
-- **Simpan Posisi Pemutaran** — menyimpan dan memulihkan posisi pemutaran untuk video di perpustakaan Anda.
-- **Simpan Status Pemutar** — mempertahankan status pemutar sebelum Anda menutup aplikasi, sehingga Anda dapat melanjutkan dari tempat Anda berhenti.
+- **Ulangi** — pilih bagaimana pemutar berperilaku saat video selesai:
+  - **Semua** — memutar ulang setiap video dalam antrean Anda.
+  - **Satu** — hanya mengulang video saat ini.
+  - **Hentikan** — pemutaran berhenti saat antrean selesai.
+  - **Dinonaktifkan** — tidak ada video dalam antrean yang diulang.
+- **Acak** — mengacak urutan video dalam antrean Anda (**Diaktifkan** atau **Dinonaktifkan**).
+- **Simpan posisi pemutaran** — menyimpan dan memulihkan posisi pemutaran untuk video di perpustakaan Anda.
+- **Simpan antrean pemutaran** — menyimpan antrean pemutaran sebelum Anda menutup aplikasi; ketuk tombol putar untuk memulihkan antrean terakhir yang tersimpan.
 
 ### Video
 
 Konfigurasikan cara Evervideo mendekode dan merender video.
 
-- **Dekode Hardware H.264** — aktifkan / nonaktifkan dekoding AVC yang dipercepat hardware. Gunakan saat performa baterai dan termal penting; nonaktifkan untuk kompatibilitas dengan profil eksotis.
-- **Dekode Hardware H.265 (HEVC)** — sama untuk HEVC. iPhone, iPad, dan Mac modern mendekode HEVC secara efisien.
-- **Format Piksel Pilihan** — pilih format piksel yang disajikan pemutar ke renderer (default disetel untuk perangkat).
-- **FPS Pilihan** — tetapkan target FPS pemutaran. Berguna untuk mencocokkan refresh rate monitor tertentu.
-- **Mode Penskalaan Video** — Sesuaikan / Isi / Regangkan / Asli. Menentukan bagaimana gambar mengisi area tampilan.
-- **Mode Tampilan Video** (iOS / iPadOS) — bagaimana video disajikan dalam tampilan pemutar.
-- **Rotasi Video** — putar gambar secara manual 0° / 90° / 180° / 270° (berguna untuk video yang direkam dengan orientasi yang salah).
-- **Ekualizer Video** — sesuaikan kecerahan, kontras, saturasi, dan rona dengan pratinjau real-time. Preset kustom dapat **diekspor dan diimpor**.
-- **Viewport VR** (iOS / iPadOS) — untuk video sferis 360°. Seret untuk melihat sekeliling, cubit untuk memperbesar.
-- **Gambar dalam Gambar (PiP)** (iOS / iPadOS) — aktifkan dukungan PiP; aplikasi akan beralih ke jendela pemutar mengambang saat Anda memindahkan aplikasi ke latar belakang atau mengetuk tombol PiP.
+- **Trek video** — pilih aliran video saat file memiliki lebih dari satu.
+- **Frame per detik yang diinginkan** — tetapkan target FPS pemutaran. Berguna untuk mencocokkan refresh rate monitor tertentu.
+- **Mode skala video** — Sesuaikan dengan layar / Isi layar / Regangkan untuk mengisi. Menentukan bagaimana gambar mengisi area tampilan.
+- **Mode tampilan video** (iOS / iPadOS) — **Mode standar**, **Mode VR** untuk video 360° (memutar perangkat mengubah sudut pandang), atau **Mode VR Box** untuk headset VR (layar terbagi).
+- **Mode rotasi video** — putar gambar secara manual 0° / 90° / 180° / 270° atau balikkan (berguna untuk video yang direkam dengan orientasi yang salah).
+- **Ekualiser video** — sesuaikan kecerahan, kontras, saturasi, dan rona dengan pratinjau real-time. Preset kustom dapat **diekspor dan diimpor**.
 
 ### Audio
 
 Konfigurasikan pemutaran audio dan output.
 
 - **Trek Audio** — pilih aliran audio saat video memiliki beberapa (komentar, dubbing, dll.).
-- **Ekualizer Audio** — EQ 10 band dengan preset dan preamplifier. Preset kustom dapat diekspor / diimpor.
-- **Sample Rate Output Audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Berguna dengan DAC eksternal.
-- **Jumlah Saluran Output Audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS, dan lainnya.
+- **Ekualiser audio** — EQ 10 band dengan preset dan preamplifier. Preset kustom dapat diekspor / diimpor.
+- **Laju sampel keluaran audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Berguna dengan DAC eksternal.
+- **Jumlah saluran keluaran audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS, dan lainnya.
 - **Durasi IO Buffer Output Audio Pilihan** — nilai tipikal untuk pemutaran hi-res latensi rendah adalah sekitar 5 ms (0,005 s). Sesuaikan untuk hardware Anda.
-- **Mode Output Audio** (hanya iOS) — mode campuran memungkinkan audio Evervideo menyatu dengan aplikasi lain.
+- **Mode keluaran audio** (hanya iOS) — mode campuran memungkinkan audio Evervideo menyatu dengan aplikasi lain.
 
 ### Subtitle
 
 Evervideo menyertakan dukungan subtitle yang komprehensif.
 
 - **Trek Subtitle** — pilih dari trek subtitle yang tertanam dalam file.
-- **File Subtitle Eksternal** — muat file `.srt`, `.vtt`, `.ass`, atau `.ssa` eksternal dari perangkat Anda atau layanan cloud yang terhubung.
-- **Font** — pilih font untuk trek subtitle primer.
+- **File subtitle** — muat file `.srt`, `.vtt`, `.ass`, atau `.ssa` eksternal dari perangkat Anda atau layanan cloud yang terhubung.
+- **Ukuran font subtitle** — pilih ukuran font yang digunakan untuk menampilkan subtitle.
 
 ### Perangkat (Hanya iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Pilih perangkat **AirPlay** atau **Google Chromecast** untuk output video.
 
 ### Personalisasi
 
-- **Gaya Tata Letak Pemutar** — Minimal (default untuk Evervideo), Bawah, Antik, Klasik, dan lainnya.
-- **Tindakan Layar Utama** — pilih tombol mana yang muncul di layar pemutar utama.
-- **Kontrol Layar Kunci** — Waktu Lewati, Tambah Penanda, Tambah ke Favorit.
-- **Interval Waktu Lewati** — pilih interval waktu untuk tombol lewati (5 dtk, 10 dtk, 15 dtk, 30 dtk, dll.).
-- **Gaya Gulir Sampul Album** — gaya gulir pilihan untuk seni sampul.
-- **Elemen Tambahan** — Info Format Audio, Penggeser Volume.
+- **Gaya layar pemutar multimedia** — Gaya rata bawah (default untuk Evervideo), Gaya sejajar atas, Gaya rata tengah, dan Gaya minimalis.
+- **Tindakan pada layar utama** — pilih tombol mana yang muncul di layar pemutar utama.
+- **Kontrol pemutaran di layar kunci** — Lewati waktu ke depan / ke belakang, Tambah Penanda, Tambah ke Favorit, dan lainnya.
+- **Lewati waktu ke depan** / **Lewati waktu ke belakang** — pilih **Interval waktu** untuk tombol lewati (5 dtk, 10 dtk, 15 dtk, 30 dtk, dll.).
 
 ### Pemuatan File
 
-Konfigurasikan cara data video di-streaming dari jaringan.
+Konfigurasikan cara data video di-streaming dari jaringan. Bagian ini berada di bawah **Umum**.
 
 - **Jenis Jaringan** — hanya Wi-Fi, atau Wi-Fi + Seluler.
-- **Waktu Pra-muat** — panjang buffer untuk pemutaran yang lebih lancar di jaringan lambat.
+- **Waktu pemuatan awal** — panjang buffer untuk pemutaran yang lebih lancar di jaringan lambat.
 - **Gunakan URL Langsung** — saat didukung, gunakan URL langsung untuk pemuatan lebih cepat.
 
 ### Cache Pemutaran
@@ -146,15 +136,15 @@ Video dalam antrean pemutar diunduh secara otomatis untuk memastikan pemutaran y
 
 Aktifkan timer untuk menghentikan pemutaran secara otomatis setelah periode yang ditentukan. Ketuk ikon konfigurasi untuk **mode presisi** dengan granularitas menit per menit.
 
-## Perpustakaan Media
+## Perpustakaan
 
 Kelola sinkronisasi otomatis, metadata, sampul album, daftar putar, terbaru, dan favorit.
 
-### Pembacaan Metadata
+### Pemindaian Metadata
 
-Saat Anda menambahkan video ke perpustakaan, pembaca metadata memindainya di latar belakang dan mengaturnya berdasarkan Album dan Genre. Anda dapat menyesuaikan kecepatan pemindaian, menonaktifkan pembaca, atau memicu pemindaian ulang penuh dengan **Muat Ulang Metadata**. **Normalisasi Pengkodean Metadata** secara otomatis memperbaiki pengkodean karakter yang rusak (umum dengan file dari PC Windows).
+Saat Anda menambahkan video ke perpustakaan, pembaca metadata memindainya di latar belakang dan mengaturnya berdasarkan Album dan Genre. Anda dapat menyesuaikan kecepatan pemindaian, menonaktifkan pembaca, atau memicu pemindaian ulang penuh dengan **Muat Ulang Metadata**. **Normalisasi pengodean metadata** secara otomatis memperbaiki pengkodean karakter yang rusak (umum dengan file dari PC Windows).
 
-### Sinkronisasi Online
+### Pemindaian Penyimpanan Cloud
 
 Tambahkan video secara otomatis dari layanan cloud dan server media yang terhubung ke perpustakaan Anda. Pilih folder mana yang akan dipindai, konfigurasikan seberapa sering aplikasi harus disinkronkan, dan mulai / hentikan sinkronisasi secara manual. Sinkronisasi online hanya berjalan saat aplikasi aktif — untuk perpustakaan besar, gunakan versi desktop lalu transfer perpustakaan yang disinkronkan dengan **Cadangan & Pemulihan**.
 
@@ -164,15 +154,15 @@ Saat Anda menandai folder cloud sebagai tersedia offline, folder tersebut muncul
 
 ### Personalisasi
 
-- **Gaya Layar Perpustakaan Media** — Menu Polos, Menu Berkelompok, Menu Tab.
-- Alihkan apakah akan menampilkan sampul album besar di layar detail.
+- **Gaya layar perpustakaan** — Menu biasa atau Menu tab.
+- **Tampilkan sampul album** — alihkan apakah akan menampilkan sampul album besar di layar detail.
 
 ### Sampul Album
 
 - **Jenis Jaringan** — Wi-Fi atau Wi-Fi + Seluler.
 - **Muat Sampul Album untuk File Online** — ambil karya seni tertanam dari file cloud (menggunakan data ekstra).
 - **Cari di Folder** — gunakan gambar JPEG / PNG di folder yang sama saat video tidak memiliki sampul tertanam.
-- **Kualitas Sampul** — sesuaikan resolusi penyimpanan sampul dalam cache.
+- **Kualitas** — sesuaikan resolusi penyimpanan sampul dalam cache.
 - **Tampilkan di Folder** / **Hapus Semua** — kelola cache karya seni.
 
 ### Daftar Putar
@@ -185,13 +175,13 @@ Kelola daftar video yang baru saja diputar — ubah ukuran, hapus, atau ekspor s
 
 ### Favorit
 
-- **Pengeditan Bersamaan** — cerminkan favorit antara perpustakaan media dan bagian file.
+- **Pengeditan simultan** — cerminkan favorit antara perpustakaan dan bagian file.
 - **Hapus Daftar** — bersihkan daftar favorit.
-- **Ekspor Daftar Lagu** — ekspor favorit sebagai M3U / CSV / TXT.
+- **Ekspor daftar** — ekspor favorit sebagai M3U / CSV / TXT.
 
-### Hapus Perpustakaan Media
+### Hapus Perpustakaan
 
-Hapus database perpustakaan media. File video dan audio Anda di penyimpanan tidak tersentuh.
+Hapus database perpustakaan. File video dan audio Anda di penyimpanan tidak tersentuh.
 
 ## Kode Sandi
 
@@ -201,18 +191,18 @@ Lindungi Evervideo dengan **kode sandi numerik 4 digit**. Saat diaktifkan, Anda 
 
 Mengontrol cara file ditransfer, disimpan, dan dipratinjau.
 
-- **Transfer File** — preferensi jaringan (hanya Wi-Fi atau Wi-Fi + Seluler).
-- **Jumlah Maksimum Tugas Paralel** — atur jumlah thread unduhan paralel.
+- **Jenis jaringan untuk transfer file** — hanya Wi-Fi atau Wi-Fi & Data Seluler.
+- **Batas transfer file paralel** — atur jumlah thread unduhan paralel.
 - **Tugas Transfer File** — lihat unggahan dan unduhan yang sedang aktif.
 - **Transfer Latar Belakang** — izinkan unduhan saat aplikasi berada di latar belakang.
 - **Simpan File yang Diunduh Ke** — direktori unduhan default.
 - **Folder Offline yang Disinkronkan** — kelola folder mode offline.
-- **Interval Waktu** — seberapa sering folder offline diperiksa perubahannya.
-- **Tampilkan Nama File Lengkap** — tampilkan ekstensi di pengelola file.
+- **Interval sinkronisasi folder offline** — seberapa sering folder offline diperiksa perubahannya.
+- **Tampilkan semua ekstensi nama file** — tampilkan ekstensi di pengelola file.
 - **Edit File Online** — nonaktifkan untuk beralih ke mode baca-saja untuk layanan cloud yang terhubung.
-- **Salin File Saat Membuka** — cara menangani file yang diimpor dari aplikasi lain.
-- **Thumbnail untuk File** — kelola thumbnail file yang dihasilkan.
-- **Hapus File Sementara** — bersihkan folder cache aplikasi.
+- **Saat membuka file eksternal di aplikasi ini** — pilih **Selalu salin file saat membuka** atau **Jangan salin file saat membuka**.
+- **Penyimpanan thumbnail** — kelola thumbnail file yang dihasilkan.
+- **File sementara** — ketuk **Hapus semua** untuk membersihkan folder cache aplikasi.
 
 ## Wi-Fi Drive
 
@@ -230,21 +220,18 @@ Sesuaikan antarmuka pengguna sesuai preferensi Anda.
 
 - **Ikon Aplikasi** — ikon Layar Utama alternatif (Premium).
 - **Skema Warna** — Gelap, Terang, atau Default (mengikuti tampilan sistem Anda).
-- **Gaya Latar Belakang** — Sampul Album Buram atau warna solid.
-- **Tampilan Item dalam Daftar** — sesuaikan tinggi baris secara otomatis; tampilkan thumbnail yang lebih kecil.
-- **Batas Pemuatan Konten** — aktifkan / nonaktifkan paginasi.
-- **Gaya Layar File** — Menu Polos atau Menu Berkelompok.
-- **Gaya Layar Perpustakaan Media** — Menu Polos / Berkelompok / Tab.
-- **Gaya Layar Pemutar** — Minimal / Bawah / Antik / Klasik.
+- **Item per halaman** — aktifkan / nonaktifkan paginasi.
+- **Gaya layar perpustakaan** — dipindahkan ke **Perpustakaan → Personalisasi** (Menu biasa / Menu tab).
+- **Gaya layar pemutar multimedia** — dipindahkan ke **Pemutar multimedia → Personalisasi** (Gaya rata bawah / Gaya sejajar atas / Gaya rata tengah / Gaya minimalis).
 - **Gaya Menu Konteks** — menu sistem atau gaya panel bawah.
 
 ## Jendela
 
-Tersedia di Mac dan Catalyst. Konfigurasikan preferensi terkait jendela seperti ukuran default dan perilaku saat diluncurkan.
+Konfigurasikan preferensi terkait jendela: buka **Jendela baru** di perangkat yang mendukung banyak jendela, dan (di iPhone dan iPad) atur perilaku **Penguncian otomatis**.
 
-## Layar
+## Cegah Kunci Layar
 
-Pilih apakah layar harus tetap aktif saat Anda menggunakan aplikasi.
+Di **Jendela → Penguncian otomatis** (iPhone dan iPad), aktifkan **Cegah kunci layar** agar layar tetap aktif saat Anda menggunakan aplikasi.
 
 ## Aksesibilitas
 
@@ -258,7 +245,7 @@ Ubah bahasa aplikasi dan ganti default sistem. Perubahan berlaku setelah Anda se
 
 Cadangkan semua data aplikasi Anda atau migrasikan ke perangkat lain. Pilih apa yang akan disertakan:
 
-- **Database** — entri perpustakaan media, daftar putar, peringkat, favorit, riwayat tontonan. File offline tidak disertakan agar ukuran file tetap terkelola.
+- **Basis Data** — entri perpustakaan media, daftar putar, peringkat, favorit, riwayat tontonan. File offline tidak disertakan agar ukuran file tetap terkelola.
 - **Sampul Album** — karya seni yang di-cache.
 - **Pengaturan** — pengaturan aplikasi Anda.
 
@@ -280,7 +267,7 @@ Kirimkan umpan balik Anda ke tim dukungan kami langsung dari aplikasi, dengan in
 
 Bagikan Evervideo dengan teman-teman Anda untuk menyebarkan informasinya.
 
-## Temukan Lebih Banyak Aplikasi
+## Dapatkan Lebih Banyak Aplikasi
 
 Jelajahi aplikasi lain dari Everappz.
 
@@ -291,10 +278,6 @@ Baca syarat dan ketentuan sebelum menggunakan aplikasi.
 ## Kebijakan Privasi
 
 Baca kebijakan privasi untuk memahami praktik penanganan data kami.
-
-## Analitik dan Pengumpulan Data
-
-Periksa layanan mana yang diaktifkan untuk analitik dan pengumpulan data dan nonaktifkan yang tidak Anda inginkan.
 
 ## Pemberitahuan Hukum
 

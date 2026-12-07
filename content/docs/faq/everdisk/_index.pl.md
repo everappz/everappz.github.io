@@ -24,11 +24,11 @@ Everdisk zamienia Twój iPhone lub iPad w bezprzewodowy dysk, który udostępnia
 {{% ls-details title="Czym jest Everdisk?" closed="true" %}}
 Everdisk to aplikacja **bezprzewodowego dysku** dla iPhone i iPad. Zamienia Twoje urządzenie w centrum, które udostępnia wybrane pliki, zdjęcia, filmy i muzykę wszystkiemu w Twojej sieci lokalnej, a także łączy się z innymi serwerami, dzięki czemu możesz przeglądać i strumieniować ich pliki.<br><br>
 
-Uruchamia pięć serwerów naraz - **DLNA** dla telewizorów, **HTTP** dla przeglądarek, **WebDAV** dla Finder/Windows/Linux, **SMB** dla dysku sieciowego na Macu, Windows i Linux z opcjonalnym szyfrowaniem oraz **FTP** dla aplikacji plikowych - dzięki czemu każde urządzenie łączy się tak, jak lubi. Nie ma kont ani chmury: dotykasz **Start** i jesteś gotowy. Zawiera też menedżer plików, odtwarzacz multimediów, galerię zdjęć, skanowanie dokumentów do PDF oraz pakowanie i rozpakowywanie.
+Uruchamia pięć serwerów naraz - **DLNA** dla telewizorów, **HTTP** dla przeglądarek, **WebDAV** dla Finder/Windows/Linux, **SMB** dla dysku sieciowego na Macu, Windows i Linux z opcjonalnym szyfrowaniem oraz **FTP** dla aplikacji plikowych - dzięki czemu każde urządzenie łączy się tak, jak lubi. Nie ma kont ani chmury: dotykasz **Uruchom** i jesteś gotowy. Zawiera też menedżer plików, odtwarzacz multimediów, galerię zdjęć, skanowanie dokumentów do PDF oraz pakowanie i rozpakowywanie.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak działa Everdisk?" closed="true" %}}
-Gdy dotkniesz **Start**, Everdisk zamienia Twoje urządzenie w serwer w sieci lokalnej i udostępnia wybraną zawartość. Pięć różnych metod połączenia działa w tym samym czasie, aby różne urządzenia mogły łączyć się w sposób, jaki im odpowiada:<br><br>
+Gdy dotkniesz **Uruchom**, Everdisk zamienia Twoje urządzenie w serwer w sieci lokalnej i udostępnia wybraną zawartość. Pięć różnych metod połączenia działa w tym samym czasie, aby różne urządzenia mogły łączyć się w sposób, jaki im odpowiada:<br><br>
 
 - **DLNA** - smart TV i odtwarzacze multimediów automatycznie znajdują Twoje urządzenie i pokazują multimedia z miniaturami.<br>
 - **HTTP** - każdy otwiera link w przeglądarce, aby przeglądać i pobierać Twoje pliki.<br>
@@ -44,22 +44,22 @@ Nie. Everdisk nie potrzebuje konta ani połączenia z internetem. Działa w cał
 {{% /ls-details %}}
 
 {{% ls-details title="Jak rozpocząć udostępnianie?" closed="true" %}}
-Otwórz kartę **Udostępnianie**, dotknij **Co udostępnić** i wybierz pliki, zdjęcia i/lub muzykę, a następnie dotknij dużego przycisku **Start**. Sekcja **Jak się połączyć** pokaże wtedy dokładne adresy, których używają inne urządzenia, aby się połączyć. Dotknij **Stop**, aby ponownie wyłączyć wszystko.
+Otwórz kartę **Udostępnianie**, dotknij **Co udostępnić** i wybierz pliki, zdjęcia i/lub muzykę, a następnie dotknij dużego przycisku **Uruchom**. Sekcja **Jak się połączyć** pokaże wtedy dokładne adresy, których używają inne urządzenia, aby się połączyć. Dotknij **Zatrzymaj**, aby ponownie wyłączyć wszystko.
 {{% /ls-details %}}
 
 {{% ls-details title="Co mogę udostępnić?" closed="true" %}}
 Trzy rodzaje zawartości, w dowolnym połączeniu:<br><br>
 
 - **Pliki i foldery** - folder Dokumenty aplikacji (udostępniany domyślnie) oraz dowolne foldery lub pojedyncze pliki dodane przez **Dodaj folder** i **Dodaj plik**.<br>
-- **Zdjęcia i filmy** - cała biblioteka Zdjęć przez **Zezwól na dostęp do całej biblioteki Zdjęć** albo tylko wybrane elementy przez **Dodaj zdjęcia**.<br>
-- **Muzyka** - cała biblioteka Muzyki przez **Zezwól na dostęp do całej biblioteki Muzyki** albo wybrane utwory przez **Dodaj utwory**.<br><br>
+- **Zdjęcia i filmy** - cała biblioteka Zdjęć przez **Zezwól na dostęp do całej biblioteki zdjęć** albo tylko wybrane elementy przez **Dodaj zdjęcia**.<br>
+- **Muzyka** - cała biblioteka Muzyki przez **Zezwól na dostęp do całej biblioteki muzyki** albo wybrane utwory przez **Dodaj utwory**.<br><br>
 
 Zanim udostępnianie się rozpocznie, musisz wybrać co najmniej jedną rzecz. Chronionych (DRM) i dostępnych tylko w chmurze utworów nie można udostępniać.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak udostępnić zdjęcia komputerowi?" closed="true" %}}
-1. Na ekranie **Udostępnianie** otwórz **Co udostępnić → Zdjęcia i filmy** i włącz **Zezwól na dostęp do całej biblioteki Zdjęć** (albo dodaj konkretne zdjęcia).<br>
-2. Dotknij **Start**.<br>
+1. Na ekranie **Udostępnianie** otwórz **Co udostępnić → Zdjęcia i filmy** i włącz **Zezwól na dostęp do całej biblioteki zdjęć** (albo dodaj konkretne zdjęcia).<br>
+2. Dotknij **Uruchom**.<br>
 3. Na komputerze albo otwórz adres **Przeglądarka** w dowolnej przeglądarce i pobierz, albo połącz się z adresem **Komputer (WebDAV)** z Finder (Mac) lub Eksploratora plików (Windows) i przeciągnij zdjęcia.<br><br>
 
 Wskazówka: pozostaw **Format** Zdjęć na **Oryginał**, aby przesyłanie było najszybsze.
@@ -67,7 +67,7 @@ Wskazówka: pozostaw **Format** Zdjęć na **Oryginał**, aby przesyłanie było
 
 {{% ls-details title="Jak oglądać filmy lub zdjęcia na telewizorze?" closed="true" %}}
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **TV i Centrum multimediów (DLNA)** jest włączone.<br>
-2. Dotknij **Start**.<br>
+2. Dotknij **Uruchom**.<br>
 3. Na telewizorze otwórz jego wbudowany odtwarzacz multimediów lub aplikację serwera multimediów i wybierz swoje urządzenie po nazwie z listy serwerów multimediów.<br>
 4. Przeglądaj i odtwarzaj. Miniatury podglądu pojawiają się automatycznie.<br><br>
 
@@ -75,23 +75,23 @@ Jeśli starszy telewizor nie odtworzy filmu, obniż jakość w **Ustawienia → 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak słuchać mojej muzyki?" closed="true" %}}
-Włącz **Zezwól na dostęp do całej biblioteki Muzyki** (albo dodaj utwory) w **Co udostępnić**, a następnie **Start**. Możesz wtedy odtwarzać muzykę z przeglądarki innego urządzenia (jest wbudowany odtwarzacz z kolejką, odtwarzaniem losowym i powtarzaniem), z telewizora DLNA albo w samym Everdisk, korzystając z trybu **Dokumenty → Muzyka**. Muzyka jest zawsze udostępniana w oryginalnej jakości.
+Włącz **Zezwól na dostęp do całej biblioteki muzyki** (albo dodaj utwory) w **Co udostępnić**, a następnie **Uruchom**. Możesz wtedy odtwarzać muzykę z przeglądarki innego urządzenia (jest wbudowany odtwarzacz z kolejką, odtwarzaniem losowym i powtarzaniem), z telewizora DLNA albo w samym Everdisk, korzystając z trybu **Dokumenty → Muzyka**. Muzyka jest zawsze udostępniana w oryginalnej jakości.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak oglądać filmy w Everdisk?" closed="true" %}}
-Dotknij dowolnego filmu - w Dokumentach, podłączonym folderze albo serwerze na karcie Urządzenia - a odtworzy się on na **pełnym ekranie** we wbudowanym systemowym odtwarzaczu, ze standardowym sterowaniem, w tym **AirPlay**, **Picture in Picture** i **prędkością odtwarzania**. Dźwięk odtwarza się w **mini odtwarzaczu**, który pozostaje na dole aplikacji, z kolejką, odtwarzaniem losowym i powtarzaniem.
+Dotknij dowolnego filmu - w Dokumentach, podłączonym folderze albo serwerze na karcie Urządzenia - a odtworzy się on na **pełnym ekranie** we wbudowanym systemowym odtwarzaczu, ze standardowym sterowaniem, w tym **AirPlay**, **Obraz w obrazie** i **prędkością odtwarzania**. Dźwięk odtwarza się w **mini odtwarzaczu**, który pozostaje na dole aplikacji, z kolejką, odtwarzaniem losowym i powtarzaniem.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak otworzyć moje pliki w przeglądarce?" closed="true" %}}
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Przeglądarka (HTTP)** jest włączona.<br>
-2. Dotknij **Start** i skopiuj adres **Przeglądarka** (albo pokaż jego kod QR).<br>
+2. Dotknij **Uruchom** i skopiuj adres **Przeglądarka** (albo pokaż jego kod QR).<br>
 3. Na drugim urządzeniu otwórz dowolną przeglądarkę i wpisz ten adres.<br><br>
 
 Druga osoba może przeglądać w siatce lub liście, oglądać zdjęcia w galerii na pełnym ekranie, odtwarzać muzykę i pobierać pliki - w tym pobrać cały folder jako jedno **Archive.zip**. Jeśli włączysz **Edycję plików**, może też przesyłać pliki z powrotem do Ciebie. Nic nie trzeba instalować po jej stronie.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak używać urządzenia jako dysku sieciowego w Finder?" closed="true" %}}
-1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer (WebDAV)** jest włączony, a następnie **Start**.<br>
+1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer (WebDAV)** jest włączony, a następnie **Uruchom**.<br>
 2. Na Macu otwórz Finder i wybierz **Idź → Połącz z serwerem** (albo naciśnij **⌘K**).<br>
 3. Wpisz adres **Komputer (WebDAV)** pokazany w Everdisk i kliknij **Połącz**.<br>
 4. Wpisz swój login i hasło, jeśli je ustawiłeś; w przeciwnym razie połącz się jako gość.<br><br>
@@ -109,7 +109,7 @@ Wpisz login i hasło, jeśli je ustawiłeś.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak połączyć się przez SMB?" closed="true" %}}
-1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer (zaawansowane)** (połączenie SMB) jest włączone, a następnie **Start**.<br>
+1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer (zaawansowane)** (połączenie SMB) jest włączone, a następnie **Uruchom**.<br>
 2. Skopiuj adres **SMB** pokazany na ekranie Udostępnianie - wygląda jak `smb://192.168.1.20:4455/Share`.<br>
 3. Połącz się z komputera:<br>
 &nbsp;&nbsp;- **Mac:** Twoje urządzenie pojawia się samo na **pasku bocznym Findera** w sekcji **Lokalizacje** (Sieć) - wystarczy je kliknąć. Aby połączyć się ręcznie, wybierz **Idź → Połącz z serwerem** (**⌘K**) i wpisz adres.<br>
@@ -132,7 +132,7 @@ Szyfrowanie SMB jest częścią jednorazowego zakupu **Premium Lifetime**.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Everdisk działa bez Wi-Fi?" closed="true" %}}
-Tak, z **Makiem** i kablem. Podłącz iPhone lub iPad do Maca, dotknij **Zaufaj**, jeśli pojawi się pytanie, i dotknij **Start**. Na ekranie Udostępnianie pojawi się adres **Połączenie kablowe** zakończony na `.local`; połącz się z nim z Finder (**⌘K**). Działa to całkowicie bez Wi-Fi - świetne w samolocie, w hotelu lub w zablokowanej sieci - i jest szybsze oraz bardziej prywatne niż Wi-Fi.
+Tak, z **Makiem** i kablem. Podłącz iPhone lub iPad do Maca, dotknij **Zaufaj**, jeśli pojawi się pytanie, i dotknij **Uruchom**. Na ekranie Udostępnianie pojawi się adres **Połączenie kablowe** zakończony na `.local`; połącz się z nim z Finder (**⌘K**). Działa to całkowicie bez Wi-Fi - świetne w samolocie, w hotelu lub w zablokowanej sieci - i jest szybsze oraz bardziej prywatne niż Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę użyć kabla USB z komputerem Windows lub Androidem?" closed="true" %}}
@@ -140,7 +140,7 @@ Nie. Połączenie kablowe działa tylko z **Makiem**. Komputery Windows i urząd
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego muszę mieć aplikację otwartą podczas udostępniania?" closed="true" %}}
-Twój iPhone lub iPad jest serwerem, a iOS nie pozwala aplikacjom utrzymywać działającego serwera sieciowego w tle. Dlatego udostępnianie działa tylko wtedy, gdy Everdisk jest **otwarty na ekranie**. Przy długich transferach trzymaj aplikację na pierwszym planie, podłącz do zasilania i ustaw **Autoblokadę** na **Nigdy** w aplikacji Ustawienia iOS. Możesz też włączyć **Powiadamiaj przed rozłączeniem**, aby Everdisk przypominał Ci, zanim system go wstrzyma.
+Twój iPhone lub iPad jest serwerem, a iOS nie pozwala aplikacjom utrzymywać działającego serwera sieciowego w tle. Dlatego udostępnianie działa tylko wtedy, gdy Everdisk jest **otwarty na ekranie**. Przy długich transferach trzymaj aplikację na pierwszym planie, podłącz do zasilania i ustaw **Autoblokadę** na **Nigdy** w aplikacji Ustawienia iOS. Możesz też włączyć **Powiadom przed rozłączeniem**, aby Everdisk przypominał Ci, zanim system go wstrzyma.
 {{% /ls-details %}}
 
 {{% ls-details title="Co jest szybsze - Wi-Fi czy kabel?" closed="true" %}}
@@ -170,7 +170,7 @@ Tak. Steruje tym przełącznik **Edycja plików** w **Ustawienia → Udostępnia
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zablokować urządzenie, którego nie rozpoznaję?" closed="true" %}}
-Na ekranie **Udostępnianie** znajdź urządzenie w sekcji **Kto jest połączony**, dotknij jego przycisku więcej akcji i wybierz **Zablokuj to urządzenie**. Zarządzaj zablokowanymi urządzeniami w **Ustawienia → Udostępnianie → Dostęp → Zablokowane urządzenia**, gdzie możesz odblokować jedno albo **Odblokuj wszystkie**.
+Na ekranie **Udostępnianie** znajdź urządzenie w sekcji **Kto jest połączony**, dotknij jego przycisku więcej akcji i wybierz **Zablokuj to urządzenie**. Zarządzaj zablokowanymi urządzeniami w **Ustawienia → Udostępnianie → Dostęp → Zablokowane urządzenia**, gdzie możesz odblokować jedno albo **Odblokuj wszystkie urządzenia**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jeśli ktoś usunie udostępniony plik, czy przepada on na zawsze?" closed="true" %}}
@@ -202,7 +202,7 @@ Tak. Karta **Dokumenty** to pełny menedżer plików. Możesz przeglądać w li�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak spakować (zarchiwizować) pliki?" closed="true" %}}
-Na karcie **Dokumenty** zaznacz jeden lub więcej elementów i wybierz **Archiwizuj**. Pojedynczy element jest pakowany osobno; kilka elementów łączy się w jedno **Archive.zip**. W przeglądarce możesz też pobrać cały folder lub kilka wybranych elementów jako jeden plik zip.
+Na karcie **Dokumenty** zaznacz jeden lub więcej elementów i wybierz **Archiwum**. Pojedynczy element jest pakowany osobno; kilka elementów łączy się w jedno **Archive.zip**. W przeglądarce możesz też pobrać cały folder lub kilka wybranych elementów jako jeden plik zip.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak rozpakować archiwum?" closed="true" %}}
@@ -216,12 +216,12 @@ Na karcie **Dokumenty** otwórz menu więcej akcji (•••) i wybierz **Skanu
 {{% ls-details title="Jakie narzędzia PDF zawiera Everdisk?" closed="true" %}}
 Everdisk ma wbudowany zestaw **Narzędzia PDF**. Otwórz menu **•••** dowolnego pliku PDF (albo jego ekran Informacje) na karcie **Dokumenty** i dotknij **Narzędzia PDF**. Jest pogrupowany w trzy obszary:<br><br>
 
-**Optymalizacja**<br>
-- **Kompresja** - zmniejsz plik PDF. Widzisz obecny rozmiar i szacowany rozmiar wynikowy dla każdej opcji, zanim zapiszesz.<br>
+**Optymalizuj**<br>
+- **Kompresuj** - zmniejsz plik PDF. Widzisz obecny rozmiar i szacowany rozmiar wynikowy dla każdej opcji, zanim zapiszesz.<br>
 - **Rozpoznawanie tekstu (OCR)** - zamień zeskanowany plik PDF w **przeszukiwalny PDF** albo wyeksportuj sam tekst do pliku **.txt**.<br>
 - **Spłaszczanie** - wtop adnotacje i wpisy formularzy w stronę, aby nie można było ich już edytować.<br><br>
 
-**Bezpieczeństwo**<br>
+**Zabezpieczenia**<br>
 - **Hasło** - ustaw, zmień lub usuń hasło wymagane do otwarcia pliku PDF.<br>
 - **Uprawnienia** - sprawdź, na co pozwala plik PDF (kopiowanie, drukowanie, komentowanie i więcej).<br><br>
 
@@ -232,7 +232,7 @@ Narzędzia PDF są dostępne bezpłatnie. Jeśli plik PDF jest chroniony hasłem
 {{% /ls-details %}}
 
 {{% ls-details title="Jak skompresować plik PDF?" closed="true" %}}
-Otwórz menu **•••** pliku PDF → **Narzędzia PDF** → **Kompresja**. Everdisk pokazuje obecny rozmiar pliku i szacowany rozmiar dla każdej opcji:<br><br>
+Otwórz menu **•••** pliku PDF → **Narzędzia PDF** → **Kompresuj**. Everdisk pokazuje obecny rozmiar pliku i szacowany rozmiar dla każdej opcji:<br><br>
 
 - **Standardowa** zachowuje możliwość zaznaczania tekstu i ponownie kompresuje tylko obrazy.<br>
 - **Wysoka**, **Średnia**, **Mała** i **Najmniejsza** renderują strony ponownie jako obrazy w niższej rozdzielczości - najlepsze dla skanów i zdjęć, ale tekstu nie da się już zaznaczyć.<br><br>
@@ -257,7 +257,7 @@ Jeśli chcesz, aby te oznaczenia stały się trwałe i nie dało się ich późn
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę podłączyć folder, który jest gdzie indziej na moim urządzeniu?" closed="true" %}}
-Tak. Na karcie **Dokumenty** otwórz menu ••• i wybierz **Podłącz folder**, a następnie wskaż dowolny folder na urządzeniu. Pojawi się on na górze z etykietą **Podłączony** i można go udostępniać w sieci jak każdy inny folder. Użyj **Odłącz** z jego Informacji, aby go odłączyć - folder i pliki pozostają na Twoim urządzeniu.
+Tak. Na karcie **Dokumenty** otwórz menu ••• i wybierz **Połącz folder**, a następnie wskaż dowolny folder na urządzeniu. Pojawi się on na górze z etykietą **Połączono** i można go udostępniać w sieci jak każdy inny folder. Użyj **Rozłącz folder** z jego menu więcej akcji (•••), aby go odłączyć - folder i pliki pozostają na Twoim urządzeniu.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy ludzie mogą przesyłać pliki z powrotem na moje urządzenie?" closed="true" %}}
@@ -288,7 +288,7 @@ Domyślne to **HTTP 80**, **WebDAV 8080**, **SMB 4455** i **FTP 2121** (DLNA wyb
 {{% ls-details title="Czy Everdisk jest bezpłatny i co dodaje Premium?" closed="true" %}}
 Everdisk można pobrać **bezpłatnie**. Możesz uruchamiać wszystkie pięć serwerów, chronić dostęp hasłem, udostępniać całą bibliotekę Zdjęć i Muzyki, korzystać z menedżera plików, skanować do PDF oraz łączyć się z innymi serwerami. Wersja bezpłatna udostępnia do **5 folderów** i zapisuje do **10 połączeń z serwerami**.<br><br>
 
-Jednorazowy zakup **Premium Lifetime** (nie subskrypcja) dodaje: **Nieograniczoną liczbę folderów**, **Nieograniczoną liczbę połączeń**, **Konwersję zdjęć i wideo** (jakość inną niż Oryginał), **Szyfrowanie SMB** (SMB3/AES), **Własne porty**, **Automatyczne rozpoczęcie udostępniania** oraz **Personalizację urządzenia**.
+Jednorazowy zakup **Premium Lifetime** (nie subskrypcja) dodaje: **Nieograniczona liczba folderów**, **Nieograniczone połączenia**, **Konwersja zdjęć i filmów** (jakość inna niż Oryginał), **Zaawansowana konfiguracja serwera** (własne porty i szyfrowanie SMB3/AES), **Automatyczne uruchamianie udostępniania** oraz **Personalizacja urządzenia**.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Premium to subskrypcja? Czy działa na moich innych urządzeniach?" closed="true" %}}

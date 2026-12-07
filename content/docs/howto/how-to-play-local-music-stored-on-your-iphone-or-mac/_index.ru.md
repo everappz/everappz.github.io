@@ -28,7 +28,7 @@ keywords: ["как воспроизводить локальную музыку 
 
 ## Шаг 2: Воспроизведение локальных файлов на вашем устройстве
 
-После установки приложения откройте экран "Local Files" и прокрутите вниз до раздела "Files on this iPhone". Оттуда выберите "Open files...", если вам нужно выбрать несколько аудиофайлов, или "Open folder...", если вы хотите выбрать музыкальную папку. Приложение просканирует содержимое папки, и все найденные аудиофайлы будут выбраны.
+После установки приложения откройте экран "Локальные файлы" и прокрутите вниз до раздела "Файлы на этом iPhone". Оттуда выберите "Открыть файлы...", если вам нужно выбрать несколько аудиофайлов, или "Открыть папку...", если вы хотите выбрать музыкальную папку. Приложение просканирует содержимое папки, и все найденные аудиофайлы будут выбраны.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,25 +40,25 @@ keywords: ["как воспроизводить локальную музыку 
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Или, если вы изначально выбрали "Open files...", выберите файлы, которые хотите открыть, и нажмите "Open", чтобы подтвердить свой выбор.
+Или, если вы изначально выбрали "Открыть файлы...", выберите файлы, которые хотите открыть, и нажмите "Open", чтобы подтвердить свой выбор.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-После нажатия "Open" появится полноэкранный аудиоплеер, и файлы будут добавлены в очередь воспроизведения. Эти файлы будут воспроизводиться непосредственно из выбранного расположения без копирования в пакет приложения. Если вы предпочитаете копировать файлы в приложение каждый раз при их открытии, перейдите в **Настройки** - "File manager" - "Copy files during opening" и выберите "Always copy files during opening."
+После нажатия "Open" появится полноэкранный аудиоплеер, и файлы будут добавлены в очередь воспроизведения. Эти файлы будут воспроизводиться непосредственно из выбранного расположения без копирования в пакет приложения. Если вы предпочитаете копировать файлы в приложение каждый раз при их открытии, перейдите в **Настройки** - "Файловый менеджер" - "При открытии внешних файлов в этом приложении" и выберите "Всегда копировать файлы при открытии."
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## Шаг 3: Добавление папки с устройства в Избранное для быстрого доступа
 
-Вы можете упростить процесс, добавив папку с устройства в **Избранное**. Таким образом, вам не нужно будет повторять вышеописанные шаги каждый раз, когда вы хотите воспроизвести музыку. Для этого откройте экран "Local Files" и прокрутите до раздела "Quick access". Нажмите **Избранное**, чтобы перейти к экрану "Favorite files".
+Вы можете упростить процесс, добавив папку с устройства в **Избранное**. Таким образом, вам не нужно будет повторять вышеописанные шаги каждый раз, когда вы хотите воспроизвести музыку. Для этого откройте экран "Локальные файлы" и прокрутите до раздела "Быстрый доступ". Нажмите **Избранное**, чтобы перейти к экрану "Избранные файлы".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Нажмите кнопку **Другие действия** (обозначенную тремя точками) в правом верхнем углу и выберите пункт меню "Add folder".
+Нажмите кнопку **Другие действия** (обозначенную тремя точками) в правом верхнем углу и выберите пункт меню "Добавить папку".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-Нажмите "Files on this iPhone", чтобы открыть системный выбор файлов.
+Нажмите "Файлы на этом iPhone", чтобы открыть системный выбор файлов.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
@@ -66,7 +66,7 @@ keywords: ["как воспроизводить локальную музыку 
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-Ваша папка будет добавлена в "Favorite files", обеспечивая быстрый доступ к вашей музыке.
+Ваша папка будет добавлена в "Избранные файлы", обеспечивая быстрый доступ к вашей музыке.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
@@ -74,19 +74,19 @@ keywords: ["как воспроизводить локальную музыку 
 
 Если вы хотите не просто воспроизводить аудиофайлы на iPhone или iPad, а предпочитаете организовать их в Музыкальной библиотеке, выполните следующие шаги:
 
-1. Откройте экран "Music library".
+1. Откройте экран "Библиотека".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Нажмите кнопку с тремя точками в правом верхнем углу и выберите "+ Add music."
+2. Нажмите кнопку с тремя точками в правом верхнем углу и выберите "+ Добавить файлы."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. На следующем экране выберите пункт меню "Local files".
+3. На следующем экране выберите пункт меню "Локальные файлы".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Прокрутите вниз до раздела "Files on this iPhone" и нажмите "Open files..."
+4. Прокрутите вниз до раздела "Файлы на этом iPhone" и нажмите "Открыть файлы..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -100,7 +100,7 @@ keywords: ["как воспроизводить локальную музыку 
 
 1. Откройте экран **Плейлисты**.
 2. Нажмите кнопку "ещё" в правом верхнем углу.
-3. Выберите "+ New playlist" из меню.
+3. Выберите "+ Новый плейлист" из меню.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
@@ -108,11 +108,11 @@ keywords: ["как воспроизводить локальную музыку 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. На следующем экране выберите опцию "Local files".
+5. На следующем экране выберите опцию "Локальные файлы".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Прокрутите вниз до раздела "Files on this iPhone" и нажмите "Open files..."
+6. Прокрутите вниз до раздела "Файлы на этом iPhone" и нажмите "Открыть файлы..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic воспроизводит MP3, WAV, AAC, M4A и другие стан
 {{% /ls-details %}}
 
 {{% ls-details title="Копируют ли эти приложения файлы в хранилище приложения?" closed="true" %}}
-По умолчанию файлы воспроизводятся из исходного расположения без копирования. Чтобы изменить это поведение, включите "Always copy files during opening" в **Настройки** > File manager.
+По умолчанию файлы воспроизводятся из исходного расположения без копирования. Чтобы изменить это поведение, включите "Всегда копировать файлы при открытии" в **Настройки** > Файловый менеджер.
 {{% /ls-details %}}
 
 {{% ls-details title="Могу ли я организовать локальную музыку по исполнителю и альбому?" closed="true" %}}

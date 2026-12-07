@@ -41,13 +41,13 @@ Evermusic is volledig gratis en beschikbaar voor zowel iPhone als iPad, compatib
 
 ### Verbind je Dropbox
 
-Zodra Evermusic is geïnstalleerd, open je het tabblad **Verbindingen** → **Verbind een cloudservice**, selecteer **Dropbox** uit de lijst met beschikbare cloudaccounts en voeg je account toe. Je kunt autoriseren met de native app of een webformulier met login en wachtwoord. Deze verbinding is veilig en Evermusic heeft geen toegang tot je account of gegevens.
+Zodra Evermusic is geïnstalleerd, open je het tabblad **Verbindingen** → **Cloudopslag verbinden**, selecteer **Dropbox** uit de lijst met beschikbare cloudaccounts en voeg je account toe. Je kunt autoriseren met de native app of een webformulier met login en wachtwoord. Deze verbinding is veilig en Evermusic heeft geen toegang tot je account of gegevens.
 
 ## Geniet van je muziek
 
 ### Onbeperkte muziekbibliotheek
 
-Verbind onbeperkt cloudaccounts. Evermusic scant verbonden opslagruimtes op audiobestanden (MP3, WAV en meer) en alle gevonden nummers verschijnen in het tabblad **Muziekbibliotheek**. Tik gewoon om af te spelen.
+Verbind onbeperkt cloudaccounts. Evermusic scant verbonden opslagruimtes op audiobestanden (MP3, WAV en meer) en alle gevonden nummers verschijnen in het tabblad **Bibliotheek**. Tik gewoon om af te spelen.
 
 ### Verbeter je luisterervaring
 
@@ -57,7 +57,7 @@ Evermusic beschikt over een ingebouwde 10-bands equalizer met presets, voorverst
 
 ### Offline toegang
 
-Download je favoriete nummers voor offline afspelen door **Downloaden** te selecteren in het optiemenu. Evermusic bevat ook een **spelercache** — alle recent afgespeelde bestanden zijn offline toegankelijk vanuit de sectie **Bestanden**. Offline afspeellijsten zijn ook beschikbaar; schakel gewoon **Offline beschikbaar** in voor elke afspeellijst.
+Download je favoriete nummers voor offline afspelen door **Downloaden** te selecteren in het optiemenu. Evermusic bevat ook een **spelercache** — alle recent afgespeelde bestanden zijn offline toegankelijk vanuit de sectie **Bestanden**. Offline afspeellijsten zijn ook beschikbaar; kies gewoon **Offline-modus inschakelen** voor elke afspeellijst.
 
 ## Bewerk audiobestanden als een professional
 

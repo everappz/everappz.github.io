@@ -148,13 +148,13 @@ Kodi에 음악 소스를 추가합니다.
 
 ## DLNA 소스 추가
 
-iOS 앱을 다운로드한 후 **모든 연결하기** 섹션을 엽니다.
+iOS 앱을 다운로드한 후 **모든 연결** 섹션을 엽니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 앱 메인 사이드바" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
 {{< /cards >}}
 
-아래로 스크롤하여 **로컬 네트워크 - 사용 가능한 장치**를 탭하여 DLNA 서버를 검색합니다. 이 섹션에서 로컬 네트워크의 모든 사용 가능한 장치를 볼 수 있습니다. **Kodi DLNA 서버**가 여기에 표시되어야 합니다. Kodi 서버를 탭하여 연결합니다.
+아래로 스크롤하여 **로컬 네트워크 - 사용 가능한 기기**를 탭하여 DLNA 서버를 검색합니다. 이 섹션에서 로컬 네트워크의 모든 사용 가능한 장치를 볼 수 있습니다. **Kodi DLNA 서버**가 여기에 표시되어야 합니다. Kodi 서버를 탭하여 연결합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic에서 사용 가능한 DLNA 장치" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/19_evermusic_app_available_devices.webp" >}}
@@ -178,7 +178,7 @@ Evermusic이 Kodi를 통해 공유된 라이브러리 폴더를 표시합니다.
 {{< ls-card title="" subtitle="Evermusic에서 MP3 파일 재생" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-**연결하기** 섹션으로 돌아갑니다. 추가된 DLNA 서버가 이제 여기에 표시됩니다. 아이콘을 탭하여 언제든지 다시 연결할 수 있습니다. 같은 단계로 이 화면에서 다른 클라우드 서비스도 연결할 수 있습니다.
+**연결** 섹션으로 돌아갑니다. 추가된 DLNA 서버가 이제 여기에 표시됩니다. 아이콘을 탭하여 언제든지 다시 연결할 수 있습니다. 같은 단계로 이 화면에서 다른 클라우드 서비스도 연결할 수 있습니다.
 
 여기에서 **Last.fm 스크로블링**도 활성화할 수 있습니다. 재생 통계가 Last.fm 계정에 저장되어 나중에 개인화된 음악 추천을 제공합니다.
 
@@ -190,13 +190,13 @@ Evermusic이 Kodi를 통해 공유된 라이브러리 폴더를 표시합니다.
 
 **Evermusic**과 **Flacbox** 모두 라이브러리에 음악을 추가하고 아티스트, 앨범, 장르, 작곡가와 같은 **메타데이터 태그**로 정리할 수 있습니다.
 
-시작하려면 **음악 라이브러리** 섹션을 엽니다. **도구 및 환경설정**까지 아래로 스크롤하고 **음악 추가**를 탭합니다.
+시작하려면 **라이브러리** 섹션을 엽니다. 오른쪽 상단의 **추가 작업** 버튼을 탭하고 **파일 추가**를 선택합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic 음악 라이브러리" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
 {{< /cards >}}
 
-음악 소스를 선택합니다 — 이 경우 **연결하기**를 선택합니다.
+음악 소스를 선택합니다 — 이 경우 **연결**을 선택합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic에서 새 음악 추가" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
@@ -208,7 +208,7 @@ Evermusic이 Kodi를 통해 공유된 라이브러리 폴더를 표시합니다.
 {{< ls-card title="" subtitle="음악 가져오기를 위한 DLNA 서버 선택" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-추가할 폴더 또는 파일을 선택하고 **완료됨**을 탭합니다.
+추가할 폴더 또는 파일을 선택하고 **완료**를 탭합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="추가할 음악 폴더 선택" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -236,7 +236,7 @@ Evermusic이 Kodi를 통해 공유된 라이브러리 폴더를 표시합니다.
 {{< ls-card title="" subtitle="새 재생 목록 만들기" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
 {{< /cards >}}
 
-재생 목록 이름을 입력하고 **저장하다**를 탭합니다.
+재생 목록 이름을 입력하고 **저장**을 탭합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="재생 목록 이름 입력" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}
@@ -248,7 +248,7 @@ Evermusic이 Kodi를 통해 공유된 라이브러리 폴더를 표시합니다.
 {{< ls-card title="" subtitle="새 재생 목록에 곡 추가" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-원하는 곡을 선택하고 **완료됨**을 탭하여 추가합니다.
+원하는 곡을 선택하고 **완료**를 탭하여 추가합니다.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="라이브러리에서 재생 목록에 음악 추가" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

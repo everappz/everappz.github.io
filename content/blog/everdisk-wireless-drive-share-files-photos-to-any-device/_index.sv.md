@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Sammanfattning:** [Everdisk](/products/everdisk) är vår nya app som förvandlar din **iPhone eller iPad till en trådlös enhet** och ett nav som också ansluter till dina andra enheter. Tryck på **Start** så kör Everdisk **fyra servrar samtidigt**: **DLNA** för smarta TV-apparater och mediaspelare, **HTTP** för valfri webbläsare, **WebDAV** för Finder, Windows och Linux, och **FTP** för filappar. Varje enhet ansluter på det sätt den gillar. Dela dina filer, foton, videor och musik med allt i ditt nätverk, strömma till en TV utan kablar, montera din enhet som en nätverksenhet, eller flytta filer via en **USB-kabel** när det inte finns något Wi-Fi. Everdisk ansluter också ut till **DLNA-, WebDAV-, FTP- och SFTP**-servrar, har en inbyggd **filhanterare** med zippning och uppackning, och kan **skanna dokument till PDF**, **markera och signera PDF-filer** och köra en komplett **PDF-verktygslåda**. Inga konton, inget moln och ingen extra app att installera på andra sidan. Allt stannar i ditt lokala nätverk. Gratis att ladda ner, med ett valfritt engångsköp av Premium Lifetime.
+**Sammanfattning:** [Everdisk](/products/everdisk) är vår nya app som förvandlar din **iPhone eller iPad till en trådlös enhet** och ett nav som också ansluter till dina andra enheter. Tryck på **Starta** så kör Everdisk **fyra servrar samtidigt**: **DLNA** för smarta TV-apparater och mediaspelare, **HTTP** för valfri webbläsare, **WebDAV** för Finder, Windows och Linux, och **FTP** för filappar. Varje enhet ansluter på det sätt den gillar. Dela dina filer, foton, videor och musik med allt i ditt nätverk, strömma till en TV utan kablar, montera din enhet som en nätverksenhet, eller flytta filer via en **USB-kabel** när det inte finns något Wi-Fi. Everdisk ansluter också ut till **DLNA-, WebDAV-, FTP- och SFTP**-servrar, har en inbyggd **filhanterare** med zippning och uppackning, och kan **skanna dokument till PDF**, **markera och signera PDF-filer** och köra en komplett **PDF-verktygslåda**. Inga konton, inget moln och ingen extra app att installera på andra sidan. Allt stannar i ditt lokala nätverk. Gratis att ladda ner, med ett valfritt engångsköp av Premium Lifetime.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 Vi är glada att lansera en ny app: **[Everdisk](/products/everdisk)**.
 
-Everdisk förvandlar din **iPhone eller iPad till en trådlös enhet** och ett nav som också ansluter till dina andra enheter. Dela dina filer, foton, videor och musik med allt i ditt nätverk, bläddra och strömma från andra servrar och hantera allt direkt på din enhet. Inga konton, inget moln och ingen extra app att installera på andra sidan. Du trycker bara på Start så är du redo.
+Everdisk förvandlar din **iPhone eller iPad till en trådlös enhet** och ett nav som också ansluter till dina andra enheter. Dela dina filer, foton, videor och musik med allt i ditt nätverk, bläddra och strömma från andra servrar och hantera allt direkt på din enhet. Inga konton, inget moln och ingen extra app att installera på andra sidan. Du trycker bara på Starta så är du redo.
 
 Idén är enkel. Telefonen i din ficka innehåller redan dina foton, videor, musik och dokument. Så varför skulle det kräva ett molnkonto, en iTunes-synkronisering eller en kabel du aldrig hittar för att flytta dem till en TV, en laptop eller en annan telefon? Everdisk slopar allt det. Den delar det som redan finns på din enhet, över nätverket du redan är på.
 
@@ -37,13 +37,13 @@ Kärnan i Everdisk är att den kör **fyra servrar samtidigt**, så varje enhet 
 - **WebDAV** gör att din enhet visas som en vanlig nätverksenhet i Mac Finder, Windows eller Linux, så att du kan dra filer åt båda håll.
 - **FTP** fungerar med filappar och avancerade användare som gillar en klassisk klient.
 
-Tryck en gång på **Start** så är alla fyra igång. En smart-TV, en MacBook, en kompis Android-telefon i en webbläsare och en filapp kan alla ansluta till samma enhet samtidigt.
+Tryck en gång på **Starta** så är alla fyra igång. En smart-TV, en MacBook, en kompis Android-telefon i en webbläsare och en filapp kan alla ansluta till samma enhet samtidigt.
 
 ## Titta på din TV
 
 Strömma foton, videor och musik direkt till **smarta TV-apparater och mediaspelare via DLNA**. Ditt bibliotek visas på TV:n av sig självt, med **förhandsvisningar**, så att du kan njuta av det på storbildsskärmen utan kablar och utan extra appar.
 
-Sätt din enhet och din TV på samma Wi-Fi-nätverk, tryck på Start och din telefon dyker upp i TV:ns lista över mediaservrar. Öppna den så finns dina foton och videor där på storbildsskärmen. Ett kabelfritt sätt att visa ett semesteralbum eller spela upp en film i vardagsrummet.
+Sätt din enhet och din TV på samma Wi-Fi-nätverk, tryck på Starta och din telefon dyker upp i TV:ns lista över mediaservrar. Öppna den så finns dina foton och videor där på storbildsskärmen. Ett kabelfritt sätt att visa ett semesteralbum eller spela upp en film i vardagsrummet.
 
 ## Öppna i valfri webbläsare
 
@@ -134,7 +134,7 @@ Om du gillar appen, lämna gärna ett betyg i App Store. Det hjälper verkligen.
 ## Vanliga frågor
 
 {{% ls-details title="Vad är Everdisk?" closed="true" %}}
-Everdisk är en ny app som förvandlar din iPhone eller iPad till en trådlös enhet och ett nav som också ansluter till dina andra enheter. Du kan dela dina filer, foton, videor och musik med allt i ditt nätverk, bläddra och strömma från andra servrar och hantera allt direkt på din enhet. Inga konton, inget moln och ingen extra app att installera på andra sidan. Du trycker bara på Start så är du redo. Appen kör fyra servrar samtidigt: DLNA för smarta TV-apparater och mediaspelare, HTTP för valfri webbläsare, WebDAV för Finder, Windows och Linux, och FTP för filappar och avancerade användare.
+Everdisk är en ny app som förvandlar din iPhone eller iPad till en trådlös enhet och ett nav som också ansluter till dina andra enheter. Du kan dela dina filer, foton, videor och musik med allt i ditt nätverk, bläddra och strömma från andra servrar och hantera allt direkt på din enhet. Inga konton, inget moln och ingen extra app att installera på andra sidan. Du trycker bara på Starta så är du redo. Appen kör fyra servrar samtidigt: DLNA för smarta TV-apparater och mediaspelare, HTTP för valfri webbläsare, WebDAV för Finder, Windows och Linux, och FTP för filappar och avancerade användare.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur mycket kostar Everdisk?" closed="true" %}}
@@ -146,7 +146,7 @@ Nej. Det är hela poängen. Den andra enheten ansluter med verktyg den redan har
 {{% /ls-details %}}
 
 {{% ls-details title="Hur strömmar jag foton och videor till min TV?" closed="true" %}}
-Sätt din TV eller mediaspelare och din enhet på samma Wi-Fi-nätverk, tryck sedan på Start i Everdisk med dina foton, videor eller musik delade. Din enhet dyker upp av sig själv i TV:ns lista över mediaservrar, med förhandsvisningar. Öppna den på TV:n och njut av ditt bibliotek på storbildsskärmen. Inga kablar och inga extra appar.
+Sätt din TV eller mediaspelare och din enhet på samma Wi-Fi-nätverk, tryck sedan på Starta i Everdisk med dina foton, videor eller musik delade. Din enhet dyker upp av sig själv i TV:ns lista över mediaservrar, med förhandsvisningar. Öppna den på TV:n och njut av ditt bibliotek på storbildsskärmen. Inga kablar och inga extra appar.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur ansluter jag Everdisk från min Mac eller PC?" closed="true" %}}

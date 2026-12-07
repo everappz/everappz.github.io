@@ -15,7 +15,7 @@ Everdisk, dosyalarınızı kendi ağınızda tutar ve bunlara kimin erişebilece
 Varsayılan olarak, aynı ağda olup adresinize sahip olan herkes paylaşılan dosyalarınızı açabilir. Oturum açmayı zorunlu kılmak için:
 
 1. **Ayarlar → Paylaşım → Erişim**'e gidin.
-2. Bir **Giriş** ve bir **Parola** girin.
+2. Bir **Kullanıcı Adı** ve bir **Parola** girin.
 3. Artık **Tarayıcı (HTTP)**, **Bilgisayar (WebDAV)**, **Bilgisayar (Gelişmiş) (SMB)** ve **Diğer Uygulamalar ve Cihazlar (FTP)** bağlantılarının tümü, dosyalarınızı göstermeden önce bu bilgileri sorar.
 
 Açık erişim için her iki alanı da boş bırakın. Parolanız cihazın Keychain'inde güvenle saklanır.
@@ -28,7 +28,7 @@ Bir giriş ve parola **kimin** bağlanabileceğini denetler, ancak çoğu bağla
 
 Açmak için:
 
-1. Yukarıdaki gibi bir **Giriş** ve **Parola** ayarlayın - şifreli bağlantılar anonim olamaz.
+1. Yukarıdaki gibi bir **Kullanıcı Adı** ve **Parola** ayarlayın - şifreli bağlantılar anonim olamaz.
 2. **Ayarlar → Paylaşım**'a gidin ve **SMB şifrelemesi iste**'yi açın.
 3. Değişikliğin etkili olması için paylaşımı **Durdurup yeniden Başlatın**.
 
@@ -50,13 +50,13 @@ Tanımadığınız bir cihaz görürseniz:
 1. Paylaşım ekranında onu **Kim Bağlı** altında bulun.
 2. Daha fazla eylem düğmesine dokunun ve **Bu cihazı engelle**yi seçin.
 
-Engellenen cihazlar **Ayarlar → Paylaşım → Erişim → Engellenen Cihazlar**'da listelenir; burada birinin **engelini kaldırabilir** ya da **Tümünün Engelini Kaldır**abilirsiniz. Engelleme, ağ adresi değişse bile cihazı izler (Tarayıcı, Bilgisayar ve TV bağlantıları için).
+Engellenen cihazlar **Ayarlar → Paylaşım → Erişim → Engellenen Cihazlar**'da listelenir; burada birinin **engelini kaldırabilir** ya da **Tüm Cihazların Engelini Kaldır** seçeneğini kullanabilirsiniz. Engelleme, ağ adresi değişse bile cihazı izler (Tarayıcı, Bilgisayar ve TV bağlantıları için).
 
 ## Çöp kutusu ile kalıcı silme
 
 Bir dosya silindiğinde - dosya yöneticisinde sizin tarafınızdan ya da bağlı bir cihaz tarafından - normalde geri alabilmeniz için kurtarılabilir bir **çöp kutusu**na gider.
 
-Dosyaların kurtarma olmadan anında kaldırılmasını tercih ederseniz, **Ayarlar → Dosya Yöneticisi → Dosyaları Silme**'de **Dosyaları Kalıcı Olarak Sil**i açın. Bu varsayılan olarak kapalıdır. **Cihaz üzerindeki dosya yöneticisini** ve **ağ üzerinden yapılan silmeleri** etkiler; sistem Fotoğraflar kitaplığının ya da Müzik kitaplığının silmeyi nasıl ele aldığını değiştirmez.
+Dosyaların kurtarma olmadan anında kaldırılmasını tercih ederseniz, **Ayarlar → Dosya Yöneticisi → Dosyalar Siliniyor**'da **Dosyaları Kalıcı Olarak Sil**i açın. Bu varsayılan olarak kapalıdır. **Cihaz üzerindeki dosya yöneticisini** ve **ağ üzerinden yapılan silmeleri** etkiler; sistem Fotoğraflar kitaplığının ya da Müzik kitaplığının silmeyi nasıl ele aldığını değiştirmez.
 
 ## Her şey yerel kalır
 

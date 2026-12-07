@@ -40,14 +40,6 @@ Evervideoは特定の使用制限のある無料版と、アプリ内購入で�
   {{< ls-card title="" subtitle="Premiumを使用中画面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Premiumを無料でお試し
-
-さらに、「**Premiumを無料でお試し**」の限定的な機会があります。この機能には「Premiumを無料でお試し」メニューからアクセスできます。広告を見るか、アプリについて友達に広めるだけで、このプロモーション期間中にプレミアム版を無料でアンロックできます。これにより、財政的なコミットメントなしにプレミアム機能を体験する機会が提供されます。
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Premiumを無料でお試し画面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo 無料版
 
 - 視聴体験を中断する可能性のある広告を表示します。

@@ -114,7 +114,7 @@ Evermusic cũng có trình quản lý danh sách phát để bạn có thể nh�
 
 ### Bước 6: Nhập bằng "Tệp cục bộ" trong Evermusic
 
-Trường hợp khác đơn giản hơn nhiều. Chỉ cần mở tab "Tệp cục bộ", điều hướng đến phần "Tệp trên iPhone này" và chọn "Mở tệp..." để mở hộp thoại nhập tệp. Bạn có thể chọn tệp đã tải trong hộp thoại đó và nhập vào ứng dụng. Nếu bạn có nhiều tệp đã tải về iPhone, chỉ cần chọn "Mở thư mục..." và chọn thư mục "Tải xuống". Trong trường hợp đó, tất cả các tệp từ thư mục "Tải xuống" sẽ được nhập vào ứng dụng.
+Trường hợp khác đơn giản hơn nhiều. Chỉ cần mở tab "Tệp cục bộ", điều hướng đến phần "Tệp trên iPhone này" và chọn "Mở các tệp..." để mở hộp thoại nhập tệp. Bạn có thể chọn tệp đã tải trong hộp thoại đó và nhập vào ứng dụng. Nếu bạn có nhiều tệp đã tải về iPhone, chỉ cần chọn "Mở một thư mục..." và chọn thư mục "Tải xuống". Trong trường hợp đó, tất cả các tệp từ thư mục "Tải xuống" sẽ được nhập vào ứng dụng.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

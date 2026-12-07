@@ -8,30 +8,30 @@ readingTime: 12
 ---
 
 
-La scheda **Impostazioni** raggruppa tutto in tre aree principali - **Condivisione**, **Rete** e **Gestore file** - più Premium, feedback e link legali. Questa pagina spiega ogni impostazione e il suo valore predefinito.
+La scheda **Impostazioni** raggruppa tutto in cinque aree - **Condivisione**, **Rete**, **Gestione file**, **Visualizzatori** e **Aspetto** - più Premium, avvisi, aiuto, feedback e link legali. Questa pagina spiega nel dettaglio le impostazioni di Condivisione, Rete e Gestione file; **Visualizzatori** sceglie quale visualizzatore apre i file PDF, Word, fogli di calcolo, presentazioni e OpenDocument, e **Aspetto** imposta la modalità chiara/scura e il colore di tinta. Questa pagina spiega ogni impostazione e il suo valore predefinito.
 
 ## Premium
 
-In cima a Impostazioni vedi il tuo stato Premium, oppure un pulsante **Sblocca tutte le funzioni**. Everdisk è gratuito con alcuni limiti; un acquisto **Premium Lifetime** una tantum li rimuove. Vedi [Premium](#premium-lifetime) alla fine di questa pagina.
+In cima a Impostazioni vedi il tuo stato Premium, oppure un pulsante **Passa a Premium**. Everdisk è gratuito con alcuni limiti; un acquisto **Premium Lifetime** una tantum li rimuove. Vedi [Premium](#premium-lifetime) alla fine di questa pagina.
 
 ## Impostazioni di condivisione
 
 ### Generale
 
 - **Avvia automaticamente la condivisione del dispositivo**: avvia la condivisione non appena apri l'app. *(Premium.)*
-- **Condividi la cartella Documenti**: condividi la cartella Documenti dell'app. Attiva per impostazione predefinita.
+- **Condividi cartella Documenti**: condividi la cartella Documenti dell'app. Attiva per impostazione predefinita.
 - **Avvisa prima di disconnettere**: ti ricorda di riaprire l'app prima che il sistema la sospenda in background. Disattivata per impostazione predefinita; la prima volta chiede l'autorizzazione alle notifiche.
 
 ### Profilo del dispositivo
 
-- **Nome del dispositivo**: il nome che gli altri dispositivi vedono per te sulla rete. Tocca per modificarlo. *(Premium.)*
+- **Nome dispositivo**: il nome che gli altri dispositivi vedono per te sulla rete. Tocca per modificarlo. *(Premium.)*
 - **Avatar del dispositivo**: l'icona e il colore di sfondo per il tuo dispositivo. Puoi scegliere un'icona, un gradiente di sfondo oppure **scegliere un avatar da Foto**. *(Premium.)*
 - **Rigenera nome e avatar** e **Rigenera avatar**: ottieni un nuovo nome e/o avatar casuale. *(Gratis.)*
 
 ### Accesso
 
 - **Login** e **Password**: richiedi un accesso per le connessioni Browser, Computer e Altre app.
-- **Modifica file**: consenti ai dispositivi collegati di caricare, rinominare ed eliminare. Attiva per impostazione predefinita.
+- **Modifica dei file**: consenti ai dispositivi collegati di caricare, rinominare ed eliminare. Attiva per impostazione predefinita.
 - **Dispositivi bloccati**: gestisci i dispositivi che hai bloccato.
 
 Vedi [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access) per i dettagli.
@@ -40,11 +40,11 @@ Vedi [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access) per i detta
 
 Attiva o disattiva ogni server. Tutti e cinque sono attivi per impostazione predefinita e ognuno ha un pulsante info (ⓘ) con le istruzioni di connessione:
 
-- **TV e Media Center** (DLNA)
+- **TV e centro multimediale** (DLNA)
 - **Browser** (HTTP)
 - **Computer** (WebDAV)
-- **Computer (avanzate)** (SMB) - un'unità di rete per Mac, Windows e Linux; su un Mac compare da sola nella barra laterale del Finder. L'unica connessione che può essere cifrata.
 - **Altre app e dispositivi** (FTP)
+- **Computer (avanzate)** (SMB) - un'unità di rete per Mac, Windows e Linux; su un Mac compare da sola nella barra laterale del Finder. L'unica connessione che può essere cifrata.
 
 ### Foto
 
@@ -71,24 +71,27 @@ Stesso principio delle Foto: l'originale è il più veloce e la conversione è P
 ### Miniature DLNA
 
 - **Mostra miniature**: pubblica le immagini di anteprima per le TV. Attiva per impostazione predefinita (gratis).
-- Scegli quali dimensioni pubblicare: **Piccola (160px)**, **Media (640px)**, **Grande (1024px)**, **Extra grande (4096px)**.
+- Scegli quali dimensioni pubblicare: **Piccolo (160 px)**, **Medio (640 px)**, **Grande (1024 px)**, **Molto grande (4096 px)**.
 
 ## Impostazioni di rete
 
-- **Trasferimenti file**: usa solo **Wi-Fi**, oppure **Wi-Fi e dati cellulari**, per download e caricamenti. Predefinito Wi-Fi.
+- **Trasferimenti file**: usa solo **Wi-Fi**, oppure **Wi-Fi e dati cellulare**, per download e caricamenti. Predefinito Wi-Fi.
 - **Limite di trasferimenti paralleli**: quanti trasferimenti eseguire contemporaneamente. Predefinito 5.
 - **Trasferimenti in background**: mantieni attivi i trasferimenti mentre usi altre schermate. Attivi per impostazione predefinita.
-- **Miniature per i file**: se recuperare le miniature dei file su altri dispositivi solo tramite Wi-Fi o anche tramite dati cellulari. Predefinito Wi-Fi.
+- **Miniature dei file**: se recuperare le miniature dei file su altri dispositivi solo tramite Wi-Fi o anche tramite dati cellulari. Predefinito Wi-Fi.
 
 ## Impostazioni del gestore file
 
-- **Elimina i file permanentemente**: elimina immediatamente senza cestino. Disattivata per impostazione predefinita. Vedi [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access).
-- **Reimposta tutti i messaggi di avviso**: ripristina i banner di suggerimento che hai chiuso.
-- **Cache delle miniature**: vedi quanto spazio occupano le miniature memorizzate nella cache e **Svuota la cache delle miniature**.
+- **Elimina i file definitivamente**: elimina immediatamente senza cestino. Disattivata per impostazione predefinita. Vedi [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access).
+- **Cache delle miniature**: vedi quanto spazio occupano le miniature memorizzate nella cache e **Svuota cache delle miniature**.
+
+## Avvisi
+
+- **Reimposta tutti i messaggi di avviso**: ripristina i banner di suggerimento che hai chiuso. Si trova nella schermata principale di Impostazioni, sotto **Avvisi**.
 
 ## Feedback e note legali
 
-In fondo puoi **Valutare questa app**, **Inviare un feedback**, **Scoprire altre app** e aprire i **Termini e condizioni** e l'**Informativa sulla privacy**.
+In fondo puoi usare **Valuta questa app**, **Invia feedback**, **Scopri altre app** e aprire i **Termini e condizioni** e l'**Informativa sulla privacy**.
 
 ## Premium Lifetime
 
@@ -96,9 +99,8 @@ Everdisk è gratuito. Un unico acquisto **Premium Lifetime** - un pagamento una 
 
 - **Cartelle illimitate**: condividi più di 5 cartelle.
 - **Connessioni illimitate**: salva più di 10 server nella scheda Dispositivi.
-- **Conversione di foto e video**: condividi in qualsiasi qualità diversa da Originale.
-- **Cifratura SMB**: proteggi i trasferimenti SMB con la cifratura SMB3 (AES).
-- **Porte personalizzate**: imposta le tue porte HTTP, WebDAV, SMB e FTP.
+- **Conversione foto e video**: condividi in qualsiasi qualità diversa da Originale.
+- **Configurazione avanzata del server**: imposta le tue porte HTTP, WebDAV, SMB e FTP e richiedi la cifratura SMB3 (AES) per i trasferimenti SMB.
 - **Avvio automatico della condivisione**: avvia la condivisione automaticamente quando apri l'app.
 - **Personalizzazione del dispositivo**: un nome del dispositivo personalizzato, un'icona avatar, un gradiente di sfondo o un avatar con foto.
 

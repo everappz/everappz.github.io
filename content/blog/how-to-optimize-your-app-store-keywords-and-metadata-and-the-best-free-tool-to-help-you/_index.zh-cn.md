@@ -95,9 +95,9 @@ json_dict_to_meta.sh       # Converts JSON back into Fastlane folders
 
 ## 开始使用
 
-App Store 优化不需要昂贵的工具。通过智能规划和 [AppKeywords.pro](https://appkeywords.pro)，您可以在几分钟内提高应用的可见性和自然下载量。
+App Store 优化不需要昂贵的工具。通过智能规划和 [AppKeywords.pro](https://appkeywords.pro)，你可以在几分钟内提高应用的可见性和自然下载量。
 
-立即试用 — 您的下一个用户只差一次搜索。
+立即试用 — 你的下一个用户只差一次搜索。
 
 ## 为项目做贡献
 
@@ -112,11 +112,11 @@ App Store 优化不需要昂贵的工具。通过智能规划和 [AppKeywords.pr
 ## 常见问题
 
 {{% ls-details title="AppKeywords.pro 真的免费吗？" closed="true" %}}
-是的。这是一个完全开源的浏览器端工具，无需注册、无广告、无数据收集。您的元数据永远不会离开设备。
+是的。这是一个完全开源的浏览器端工具，无需注册、无广告、无数据收集。你的元数据永远不会离开设备。
 {{% /ls-details %}}
 
 {{% ls-details title="该工具支持多个 App Store 本地化吗？" closed="true" %}}
-支持。您可以为每个地区独立添加元数据，导出包含所有语言的单个 JSON 文件，兼容 Fastlane。
+支持。你可以为每个地区独立添加元数据，导出包含所有语言的单个 JSON 文件，兼容 Fastlane。
 {{% /ls-details %}}
 
 {{% ls-details title="应该在关键词字段中重复标题关键词吗？" closed="true" %}}

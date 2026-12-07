@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Cara Mengaktifkan Last.fm dalam Evermusic atau Flacbox
 
-1. **Lancarkan** Evermusic atau Flacbox, buka bahagian **Sambungan** (pada iPhone / iPad) atau bahagian **All connections** pada Mac.
-2. **Tatal** ke bahagian **Other Services** dan ketik pada **Last.fm**.
+1. **Lancarkan** Evermusic atau Flacbox dan buka **Tetapan**.
+2. **Tatal** ke bahagian **Keutamaan aplikasi** dan ketik pada **Last.fm**.
 3. **Masukkan** nama pengguna dan kata laluan **Last.fm** anda, kemudian ketik **Sambung**. Yakinlah, aplikasi tidak menyimpan nama pengguna atau kata laluan anda; ia menyimpan token akses secara selamat dalam rantai kunci peranti. Token ini digunakan untuk mengemas kini sejarah pendengaran anda melalui API rasmi Last.fm melalui sambungan selamat.
 
 ![Cara Mengaktifkan Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Apa yang Berlaku Selepas Sambungan
 
-- Setelah disambungkan, aplikasi akan memaparkan **10 trek terakhir yang discrobble** dari profil Last.fm anda.
+- Setelah disambungkan, skrin Last.fm menunjukkan **Disambungkan sebagai** bersama nama pengguna Last.fm anda dan menerangkan bila sesebuah trek discrobble: selepas ia selesai dimainkan, jika panjangnya sekurang-kurangnya 30 saat, mempunyai tajuk, dan mempunyai maklumat artis atau album. Ia juga menunjukkan butang **Putuskan Sambungan**.
 - Mula mainkan sebarang lagu, dan aplikasi akan **mengemas kini sejarah pendengaran anda secara automatik** pada Last.fm.
 - **Scrobbling Luar Talian**: Jika anda di luar talian, aplikasi menyimpan sejarah main balik anda secara tempatan dan memuat naiknya ke Last.fm apabila anda kembali dalam talian.
 

@@ -23,7 +23,7 @@ La pantalla está dividida en secciones claramente etiquetadas: Acceso rápido e
 ## Conectar al almacenamiento en la nube
 
 - Abre la pestaña Conexiones.
-- Selecciona 'Conectar al almacenamiento en la nube' del menú.
+- Selecciona 'Conectar un almacenamiento en la nube' del menú.
 - Elige un servicio de almacenamiento en la nube de la lista.
 - Inicia sesión en la página de autorización oficial del proveedor (Evermusic nunca ve tu contraseña).
 - Pulsa Hecho.
@@ -79,7 +79,7 @@ También puedes conectar tu ordenador, NAS personal u otros dispositivos de red 
 
 ## Conectar al ordenador usando SMB
 
-- Pulsa 'Conectar al almacenamiento en la nube' → SMB.
+- Pulsa 'Conectar un almacenamiento en la nube' → SMB.
 - Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL con el formato smb://dirección-ip-ordenador/nombre-carpeta-compartida
 - Elige la versión del protocolo: Auto, SMB1, SMB2
 - Introduce el usuario y la contraseña (si es necesario)
@@ -132,7 +132,7 @@ Aquí tienes una guía paso a paso sobre cómo usar Wi-Fi Drive.
 ## Activar Wi-Fi Drive
 
 - Abre la aplicación y ve a la pestaña 'Conexiones'.
-- Selecciona 'Conectar por Wi-Fi' para acceder a la pantalla principal de Wi-Fi Drive.
+- Selecciona 'Conectar usando Wi-Fi' para acceder a la pantalla principal de Wi-Fi Drive.
 - Pulsa 'Iniciar Wi-Fi Drive' para activar Wi-Fi Drive.
 
 ## Acceder a Wi-Fi Drive en tu Ordenador
@@ -167,7 +167,7 @@ Instrucciones detalladas sobre cómo usar el uso compartido de archivos de iTune
 
 ## Conectar una tarjeta flash USB
 
-Si tienes una tarjeta SD, puedes conectarla usando un lector de tarjetas lightning. La app actualmente es compatible con lectores de tarjetas certificados por Apple e iXpand Flash Drives. Si tienes un iXpand Flash Drive, insértalo en el puerto lightning y abre la aplicación. Verás un mensaje 'Dispositivo externo conectado' e información del dispositivo. Simplemente pulsa en el icono de la unidad flash para acceder a la carpeta de música y pulsa en cualquier archivo de audio para comenzar a reproducir. Instrucciones detalladas sobre cómo conectar una tarjeta flash USB al iPhone están disponibles [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Si tienes una tarjeta SD, puedes conectarla usando un lector de tarjetas lightning. La app actualmente es compatible con lectores de tarjetas certificados por Apple e iXpand Flash Drives. Si tienes un iXpand Flash Drive, insértalo en el puerto lightning y abre la aplicación. Verás un mensaje 'Dispositivo conectado' e información del dispositivo. Simplemente pulsa en el icono de la unidad flash para acceder a la carpeta de música y pulsa en cualquier archivo de audio para comenzar a reproducir. Instrucciones detalladas sobre cómo conectar una tarjeta flash USB al iPhone están disponibles [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Gestor de Archivos
 
@@ -180,7 +180,7 @@ La barra de herramientas superior, ubicada convenientemente bajo la barra de nav
 - **Buscar**: Esta opción te permite realizar una búsqueda rápida dentro del directorio actual para localizar archivos o carpetas específicos.
 - **Continuar reproducción**: Si está habilitada en la configuración de la aplicación, esta función restaura la cola del reproductor de audio y la última posición de medios para la carpeta actual.
 - **Reproducir todo**: Al seleccionar esta acción, la app escaneará la carpeta actual y sus subcarpetas, añadiendo todos los archivos de audio encontrados a una nueva cola del reproductor.
-- **Reproducción aleatoria**: Similar a 'Reproducir todo', esta acción escanea la carpeta actual y sus subcarpetas pero mezcla los archivos antes de añadirlos a la cola del reproductor de audio.
+- **Reproducir todo en orden aleatorio**: Similar a 'Reproducir todo', esta acción escanea la carpeta actual y sus subcarpetas pero mezcla los archivos antes de añadirlos a la cola del reproductor de audio.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barra de herramientas superior dentro de una carpeta en la nube" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -193,7 +193,7 @@ Aquí tienes un desglose de estas acciones:
 
 - **Seleccionar**: Activa el modo de selección de archivos. Este modo te permite elegir uno o más archivos dentro de la carpeta.
 - **Nueva Carpeta**: Crea una nueva carpeta dentro de la carpeta actual.
-- **Activar modo offline**: Activa el modo sin conexión para la carpeta actual. El modo sin conexión va más allá de la simple descarga; monitoriza activamente la carpeta para detectar cambios. Si añades nuevos archivos a la carpeta en línea, la app los descargará automáticamente a tu dispositivo.
+- **Activar modo sin conexión**: Activa el modo sin conexión para la carpeta actual. El modo sin conexión va más allá de la simple descarga; monitoriza activamente la carpeta para detectar cambios. Si añades nuevos archivos a la carpeta en línea, la app los descargará automáticamente a tu dispositivo.
 - **Subir Archivos**: Sube archivos desde tu dispositivo a la carpeta en línea.
 - **Buscar**: Busca archivos específicos dentro de la carpeta actual.
 - **Ordenar**: Ordena archivos dentro de la carpeta por criterios como nombre, tamaño o fecha de edición.
@@ -221,15 +221,15 @@ Junto al título del archivo, verás el símbolo de puntos suspensivos '...' (tr
 Púlsalo para revelar la lista de acciones disponibles:
 
 - **Reproducir a continuación**: Inserta el archivo elegido en la parte superior de tu cola del reproductor.
-- **Reproducir después**: Añade el archivo al final de tu cola del reproductor.
-- **Añadir a la Biblioteca de Música**: Esta acción te permite incorporar el archivo a tu biblioteca de música, organizado ordenadamente por artista, álbum, género o compositor.
-- **Añadir a una Lista de Reproducción**: Usa esta acción para añadir el archivo a una lista de reproducción existente o crear una nueva.
+- **Reproducir más tarde**: Añade el archivo al final de tu cola del reproductor.
+- **Añadir a la biblioteca**: Esta acción te permite incorporar el archivo a tu biblioteca de música, organizado ordenadamente por artista, álbum, género o compositor.
+- **Añadir a la lista de reproducción**: Usa esta acción para añadir el archivo a una lista de reproducción existente o crear una nueva.
 - **Editar etiquetas de audio**: Al seleccionar esta opción, puedes acceder al editor de etiquetas integrado de Evermusic. El archivo se descargará temporalmente y luego se subirá al almacenamiento después de confirmar los cambios.
 - **Añadir a Favoritos**: Esta acción añade el archivo a tu lista de archivos favoritos.
 - **Descargar**: Elige esta acción para descargar el archivo o carpeta a tu dispositivo.
 - **Renombrar**: Esta opción te permite renombrar el archivo directamente en el almacenamiento remoto.
 - **Mover**: Elige esta acción para reubicar el archivo en una carpeta diferente dentro de tu almacenamiento en la nube.
-- **Abrir con**: Usa esta acción para exportar el archivo a otra app compatible.
+- **Abrir en**: Usa esta acción para exportar el archivo a otra app compatible.
 - **Eliminar**: Ten cuidado con esta acción, ya que elimina permanentemente el archivo de tu almacenamiento en la nube. Esta eliminación no se puede deshacer.
 
 {{< cards cols="1">}}
@@ -244,11 +244,11 @@ Para cada carpeta en tu almacenamiento en la nube, tienes varias acciones dispon
 
 - **Reproducir todo**: Reemplaza la cola del reproductor actual con todos los elementos de la carpeta seleccionada.
 - **Reproducir a continuación**: Añade la carpeta completa a la parte superior de la cola del reproductor.
-- **Reproducir después**: Añade el contenido de la carpeta al final de la cola del reproductor.
-- **Añadir a la Biblioteca de Música**: Esta acción incorpora perfectamente el contenido de la carpeta a tu biblioteca de música.
-- **Añadir a Lista de Reproducción**: Puedes incluir la carpeta completa en una lista de reproducción, asignándose automáticamente el nombre de la carpeta.
+- **Reproducir más tarde**: Añade el contenido de la carpeta al final de la cola del reproductor.
+- **Añadir a la biblioteca**: Esta acción incorpora perfectamente el contenido de la carpeta a tu biblioteca de música.
+- **Añadir a la lista de reproducción**: Puedes incluir la carpeta completa en una lista de reproducción, asignándose automáticamente el nombre de la carpeta.
 - **Añadir a Favoritos**: Usa esta acción para añadir la carpeta a tu lista de archivos favoritos.
-- **Activar modo offline**: Al activar el modo sin conexión, la aplicación escanea continuamente para detectar cambios y los nuevos archivos se descargan automáticamente.
+- **Activar modo sin conexión**: Al activar el modo sin conexión, la aplicación escanea continuamente para detectar cambios y los nuevos archivos se descargan automáticamente.
 - **Descargar**: Descarga todo el contenido de la carpeta a tu dispositivo para acceso sin conexión.
 - **Renombrar**: Renombra la carpeta directamente en el almacenamiento remoto.
 - **Mover**: Reubica la carpeta en una ubicación diferente dentro de tu almacenamiento en la nube.
@@ -258,7 +258,7 @@ Para cada carpeta en tu almacenamiento en la nube, tienes varias acciones dispon
 ## Acceso Rápido
 
 La sección de Acceso Rápido está ubicada en la parte superior de la pantalla. Te da acceso rápido a tus carpetas favoritas y archivos abiertos recientemente de los servicios en la nube conectados.
-Siempre que abres un archivo o carpeta de la nube, se añade a la lista 'Abiertos recientemente'. Para borrar esta lista, abre 'Recientes', pulsa el botón 'Más acciones' y elige 'Eliminar lista'. También puedes marcar carpetas profundamente anidadas como Favoritas para acceder a ellas rápidamente sin navegar por la estructura de directorios.
+Siempre que abres un archivo o carpeta de la nube, se añade a la lista 'Recientes'. Para borrar esta lista, abre 'Recientes', pulsa el botón 'Más acciones' y elige 'Eliminar lista'. También puedes marcar carpetas profundamente anidadas como Favoritas para acceder a ellas rápidamente sin navegar por la estructura de directorios.
 
 ## Otros Servicios
 

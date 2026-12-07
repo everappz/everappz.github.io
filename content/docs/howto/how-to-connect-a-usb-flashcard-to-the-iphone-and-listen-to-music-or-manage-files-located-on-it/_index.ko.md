@@ -54,9 +54,9 @@ SanDisk는 여기에서 구매할 수 있습니다: [SanDisk iXpand Mini](https:
 
 ![iXpand flash 드라이브 설정 화면](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-지원되는 iXpand Flash Drive를 찾으면, 예를 들어: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), Lightning 포트에 삽입하고 앱을 엽니다. "장치 연결됨" 메시지와 장치 정보가 표시됩니다.
+지원되는 iXpand Flash Drive를 찾으면, 예를 들어: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), Lightning 포트에 삽입하고 앱을 엽니다. "기기 연결됨" 메시지와 장치 정보가 표시됩니다.
 
-"연결하기" 화면을 열고 "연결된 액세서리" 섹션으로 스크롤하면 됩니다.
+"연결" 화면을 열고 "연결된 액세서리" 섹션으로 스크롤하면 됩니다.
 
 ![Evermusic: 연결된 액세서리](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
 

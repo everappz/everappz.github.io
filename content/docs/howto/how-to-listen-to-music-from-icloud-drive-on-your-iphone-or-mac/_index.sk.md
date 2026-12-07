@@ -85,7 +85,7 @@ Teraz, keď máte nainštalovanú potrebnú aplikáciu, postupujte podľa týcht
 **Pre iOS:**
 
 1. Otvorte aplikáciu a prejdite na záložku „Pripojenia".
-2. Ťuknite na „Pripojiť cloudovú službu."
+2. Ťuknite na „Pripojiť cloudové úložisko".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="pripojiť cloudovú službu" width="400" >}}
 
@@ -101,7 +101,7 @@ Teraz, keď máte nainštalovanú potrebnú aplikáciu, postupujte podľa týcht
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="výber súborov v priečinku icloud drive" width="400"  >}}
 
-6. Po výbere priečinka sa zobrazí v sekcii „Cloudové služby".
+6. Po výbere priečinka sa zobrazí v sekcii „Cloudové úložisko".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="pripojený priečinok icloud drive na obrazovke pripojení" width="400"  >}}
 
@@ -116,7 +116,7 @@ Teraz, keď máte nainštalovanú potrebnú aplikáciu, postupujte podľa týcht
 **Pre MacOS:**
 
 1. Spustite aplikáciu a kliknite na „Všetky pripojenia" v ľavom bočnom paneli.
-2. Vyberte „Pripojiť cloudovú službu" pre začatie pridávania cloudovej služby.
+2. Vyberte „Pripojiť cloudové úložisko" pre začatie pridávania cloudového úložiska.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="položka ponuky všetky pripojenia na obrazovke mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Teraz, keď máte nainštalovanú potrebnú aplikáciu, postupujte podľa týcht
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="výber súborov v priečinku icloud drive" width="600"  >}}
 
-7. Vybraný priečinok sa teraz zobrazí na obrazovke „Všetky pripojenia" v sekcii „Cloudové služby".
+7. Vybraný priečinok sa teraz zobrazí na obrazovke „Všetky pripojenia" v sekcii „Cloudové úložisko".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="obrazovka všetkých pripojení s pripojeným priečinkom icloud drive" width="600"  >}}
 
@@ -152,11 +152,11 @@ Podľa týchto krokov si budete môcť vychutnávať hudbu priamo z iCloud Drive
 
 ## Pridanie skladieb z iCloud Drive do hudobnej knižnice
 
-Môžete tiež pridať skladby z iCloud Drive do „Hudobnej knižnice" a všetky stopy budú zoskupené podľa interpreta, albumu, žánru a skladateľa po tom, čo aplikácia dokončí čítanie metadát stôp.
+Môžete tiež pridať skladby z iCloud Drive do „Knižnice" a všetky stopy budú zoskupené podľa interpreta, albumu, žánru a skladateľa po tom, čo aplikácia dokončí čítanie metadát stôp.
 
-1. Pre pridanie hudby do „Hudobnej knižnice" vyberte položku „Celá hudobná knižnica" v ľavom bočnom paneli.
-2. Ťuknite na tri bodky v pravom hornom rohu obrazovky „Hudobná knižnica".
-3. Vyberte položku „+ Pridať hudbu" pre otvorenie výberu súborov.
+1. Pre pridanie hudby do „Knižnice" vyberte položku „Celá knižnica" v ľavom bočnom paneli.
+2. Ťuknite na tri bodky v pravom hornom rohu obrazovky „Knižnica".
+3. Vyberte položku „+ Pridať súbory" pre otvorenie výberu súborov.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="pridať hudbu do knižnice" caption="Pridať hudbu do knižnice" width="600" >}}
 
@@ -174,7 +174,7 @@ Môžete tiež pridať súbory z iCloud do zoznamu skladieb a zmeniť poradie pi
 
 1. Ťuknite na položku „Všetky zoznamy skladieb" v ľavom bočnom paneli.
 2. Na obrazovke „Všetky zoznamy skladieb" ťuknite na tlačidlo troch bodiek v pravom hornom rohu, vyberte položku „+ Nový zoznam skladieb" a zadajte názov nového zoznamu.
-3. Potom sa zobrazí dialóg „Pridať skladby".
+3. Potom sa zobrazí dialóg „Pridať piesne".
 4. Ťuknite na položku „Pripojenia" a vyberte pripojený priečinok iCloud Drive.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="pridať skladby do zoznamu" caption="Pridať skladby do zoznamu" width="600" >}}
@@ -187,15 +187,15 @@ Môžete tiež pridať súbory z iCloud do zoznamu skladieb a zmeniť poradie pi
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="zoznam skladieb s pridanými skladbami z icloud drive" caption="Zoznam skladieb s pridanými skladbami z iCloud Drive" width="600" >}}
 
-Ak máte povolenú možnosť „Uložiť stav audio prehrávača" v Nastavenia aplikácie — pozícia prehrávania sa uloží pre všetky vaše priečinky/albumy/zoznamy skladieb medzi spusteniami aplikácie. Pre obnovenie pozície prehrávania otvorte zoznam skladieb a ťuknite na tlačidlo „Pokračovať v prehrávaní".
+Ak máte povolenú možnosť „Uložiť front prehrávania" v Nastavenia aplikácie — pozícia prehrávania sa uloží pre všetky vaše priečinky/albumy/zoznamy skladieb medzi spusteniami aplikácie. Pre obnovenie pozície prehrávania otvorte zoznam skladieb a ťuknite na tlačidlo „Pokračovať v prehrávaní".
 
 „Prehrať všetko" — spustí novú frontu audio prehrávača a skladby sa budú prehrávať jedna po druhej od prvej skladby (ak je režim náhodného prehrávania vypnutý).
 
-„Náhodne prehrať všetko" — spustí novú frontu audio prehrávača a náhodne zamieša všetky skladby z tohto zoznamu pred spustením prehrávania.
+„Zamiešať všetko" — spustí novú frontu audio prehrávača a náhodne zamieša všetky skladby z tohto zoznamu pred spustením prehrávania.
 
 ## Riešenie problémov so streamovaním
 
-Niekedy sa môžu vyskytnúť problémy pri streamovaní hudby z vášho priečinka iCloud. V takom prípade odporúčame povoliť vyrovnávaciu pamäť audio prehrávača. Táto funkcia vopred stiahne ďalšiu skladbu počas prehrávania aktuálnej, čím zabezpečí plynulé prechody bez prerušení. Pre povolenie vyrovnávacej pamäte audio prehrávača prejdite do Nastavenia -> Audio prehrávač -> Vyrovnávacia pamäť audio prehrávača -> Povoliť. Môžete tiež nastaviť veľkosť vyrovnávacej pamäte, aby sa staré stopy mazali a pamäť zostala v limite na vašom zariadení.
+Niekedy sa môžu vyskytnúť problémy pri streamovaní hudby z vášho priečinka iCloud. V takom prípade odporúčame povoliť vyrovnávaciu pamäť audio prehrávača. Táto funkcia vopred stiahne ďalšiu skladbu počas prehrávania aktuálnej, čím zabezpečí plynulé prechody bez prerušení. Pre povolenie vyrovnávacej pamäte audio prehrávača prejdite do Nastavenia -> Audio prehrávač -> Vyrovnávacia pamäť prehrávania a zapnite Vyrovnávacia pamäť prehrávania. Môžete tiež nastaviť veľkosť vyrovnávacej pamäte, aby sa staré stopy mazali a pamäť zostala v limite na vašom zariadení.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="povolenie vyrovnávacej pamäte audio prehrávača v nastaveniach" caption="Povolenie vyrovnávacej pamäte audio prehrávača v nastaveniach" width="600" >}}
 

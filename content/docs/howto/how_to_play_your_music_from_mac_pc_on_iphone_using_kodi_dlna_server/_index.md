@@ -193,7 +193,7 @@ You can enable **Last.fm scrobbling** here as well. Playback statistics will be 
 
 Both **Evermusic** and **Flacbox** let you add music to your library and organize it by **metadata tags** such as artists, albums, genres, and composers.
 
-To start, open the **Music Library** section. Scroll down to **Tools and Preferences** and tap **Add Music**.
+To start, open the **Library** section. Tap the **More Actions** button in the top right corner and choose **Add Files**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic music library" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

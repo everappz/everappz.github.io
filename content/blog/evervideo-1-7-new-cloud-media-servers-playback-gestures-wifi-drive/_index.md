@@ -75,7 +75,7 @@ Watching videos in full-screen should feel effortless. Evervideo 1.7 introduces 
 
 ### Double Tap — Jump Forward or Backward
 
-Double tap the **right side** of the screen to **skip forward** by a configurable number of seconds. Double tap the **left side** to **jump back**. You can change the interval (default: 10 seconds) in **Settings → Playback → Gesture Skip Interval** — pick anything from 5 seconds (for fine seeking) to 60 seconds (for skipping intros).
+Double tap the **right side** of the screen to **skip forward** by a configurable number of seconds. Double tap the **left side** to **jump back**. You can change the intervals (default: 10 seconds) in **Settings → Multimedia Player → Personalization** under **Skip Time Forward** and **Skip Time Backward** — pick anything from 5 seconds (for fine seeking) to 60 seconds (for skipping intros).
 
 This is the gesture YouTube and Netflix users will recognize instantly, and it's now native in Evervideo for any video, on any source.
 
@@ -186,7 +186,7 @@ In full-screen video playback, **double tap the right side** to jump forward and
 {{% /ls-details %}}
 
 {{% ls-details title="Can I change the double-tap skip interval?" closed="true" %}}
-Yes. Go to **Settings → Playback → Gesture Skip Interval** and pick a value between 5 and 60 seconds. Most users keep it at 10 or 15 seconds.
+Yes. Go to **Settings → Multimedia Player → Personalization**, then set **Skip Time Forward** and **Skip Time Backward** to a value between 5 and 60 seconds. Most users keep it at 10 or 15 seconds.
 {{% /ls-details %}}
 
 {{% ls-details title="What is Wi-Fi Drive in Evervideo?" closed="true" %}}

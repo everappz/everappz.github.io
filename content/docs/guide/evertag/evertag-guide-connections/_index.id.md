@@ -20,12 +20,12 @@ Di layar ini, Anda dapat menghubungkan berbagai sumber yang berisi file audio An
 
 ## Akses cepat
 
-Di bagian atas layar Koneksi Anda akan menemukan daftar **Akses cepat**. Folder cloud apa pun yang Anda tambahkan ke favorit — bahkan yang tersembunyi beberapa level — muncul di sini sehingga Anda dapat langsung menuju ke sana tanpa menavigasi melalui folder induk setiap saat.
+Di bagian atas tab File Anda akan menemukan daftar **Akses cepat**. Folder cloud apa pun yang Anda tambahkan ke favorit — bahkan yang tersembunyi beberapa level — muncul di sini sehingga Anda dapat langsung menuju ke sana tanpa menavigasi melalui folder induk setiap saat.
 
 ## Hubungkan ke penyimpanan cloud
 
-- Buka tab 'Koneksi'  
-- Pilih 'Hubungkan ke penyimpanan cloud' dari menu  
+- Buka tab 'File' (di iPad dan Mac, gunakan bagian Koneksi di bilah samping)  
+- Pilih 'Hubungkan penyimpanan cloud' dari menu  
 - Pilih layanan penyimpanan cloud dari daftar  
 - Masukkan kredensial Anda, dan ketuk 'Selesai.'
 
@@ -42,7 +42,7 @@ Kami hanya menggunakan SDK resmi dan koneksi aman untuk berinteraksi dengan laya
 
 Saat Anda memasukkan login dan kata sandi, aplikasi menampilkan halaman otorisasi resmi yang disediakan oleh penyedia layanan cloud, dan seluruh proses otorisasi terjadi di luar aplikasi. Penyedia layanan cloud mengirimkan token auth ke aplikasi setelah otorisasi berhasil, dan token tersebut digunakan untuk melakukan panggilan API.
 
-Token auth adalah kunci digital yang memungkinkan aplikasi pihak ketiga berinteraksi dengan penyimpanan cloud. Token auth disimpan di perangkat Anda dalam penyimpanan sistem aman yang disebut Keychain. Anda dapat mengunduh file dari layanan cloud yang terhubung ke perangkat, dan file tersebut akan ditempatkan di direktori "Documents" aplikasi. Anda dapat menghapus file tersebut kapan saja menggunakan pengelola file bawaan.
+Token auth adalah kunci digital yang memungkinkan aplikasi pihak ketiga berinteraksi dengan penyimpanan cloud. Token auth disimpan di perangkat Anda dalam penyimpanan sistem aman yang disebut Keychain. Anda dapat mengunduh file dari layanan cloud yang terhubung ke perangkat, dan file tersebut akan ditempatkan di direktori "Dokumen" aplikasi. Anda dapat menghapus file tersebut kapan saja menggunakan pengelola file bawaan.
 
 Aplikasi tidak berbagi informasi apa pun dari akun cloud yang terhubung. Anda dapat mencabut akses ke akun cloud Anda kapan saja dengan membuka halaman pengaturan akun di browser web Anda.
 
@@ -66,9 +66,9 @@ Anda juga dapat menghubungkan komputer, NAS pribadi, atau perangkat jaringan lai
 
 ## Hubungkan ke komputer menggunakan SMB
 
-- Ketuk "Hubungkan ke penyimpanan cloud" → SMB.  
+- Ketuk "Hubungkan penyimpanan cloud" → SMB.  
 - Masukkan alamat IP komputer dan nama folder bersama di kolom URL menggunakan format smb://computer-ip-address/shared-folder-name  
-- Pilih versi protokol: Auto, SMB1, SMB2  
+- Pilih versi protokol: Versi otomatis, SMB1, SMB2  
 - Masukkan login dan kata sandi (jika diperlukan)  
 - Ketuk "Selesai."
 
@@ -86,7 +86,7 @@ Tutorial lengkap tentang cara menghubungkan NAS menggunakan protokol WebDAV ters
 Bagian ini menampilkan semua perangkat dalam jaringan lokal Anda yang dapat Anda hubungkan melalui aplikasi.  
 Untuk membuat koneksi dengan perangkat, ikuti langkah-langkah berikut:
 
-- Buka aplikasi dan pergi ke bagian "Perangkat yang Tersedia".  
+- Buka aplikasi, pergi ke tab "File", lalu ketuk "Perangkat yang tersedia" di bagian "Jaringan lokal".  
 - Ketuk perangkat yang ingin Anda hubungkan dari daftar.  
 - Jika diperlukan, masukkan detail login Anda untuk menyelesaikan koneksi.
 
@@ -98,8 +98,8 @@ Berikut panduan langkah demi langkah tentang cara menggunakan Wi-Fi Drive.
 
 ## Aktifkan Wi-Fi Drive
 
-- Buka aplikasi dan pergi ke tab "Koneksi".  
-- Pilih "Hubungkan melalui Wi-Fi" untuk mengakses layar utama Wi-Fi Drive.  
+- Buka aplikasi dan pergi ke tab "File".  
+- Pilih "Hubungkan menggunakan Wi-Fi" di bagian "Komputer" (atau ketuk tombol Wi-Fi di sudut kiri atas) untuk mengakses layar utama Wi-Fi Drive.  
 - Ketuk "Mulai Wi-Fi Drive" untuk mengaktifkan Wi-Fi Drive.
 
 ## Akses Wi-Fi Drive di Komputer Anda
@@ -126,11 +126,11 @@ Instruksi terperinci tentang cara menggunakan iTunes File Sharing tersedia [di s
 
 ## Hubungkan kartu flash USB
 
-Jika Anda memiliki kartu SD atau USB stick, Anda dapat menghubungkannya menggunakan pembaca kartu Lightning atau USB-C di iPhone/iPad, atau langsung menancapkannya ke Mac. Aplikasi saat ini mendukung pembaca kartu bersertifikat Apple. Kami memiliki instruksi terperinci tentang cara menghubungkan kartu flash USB ke iPhone atau iPad dan mengelola file di dalamnya, tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Drive yang terhubung muncul di bagian **Aksesori terhubung** di layar Koneksi.
+Jika Anda memiliki kartu SD atau USB stick, Anda dapat menghubungkannya menggunakan pembaca kartu Lightning atau USB-C di iPhone/iPad, atau langsung menancapkannya ke Mac. Aplikasi saat ini mendukung pembaca kartu bersertifikat Apple. Kami memiliki instruksi terperinci tentang cara menghubungkan kartu flash USB ke iPhone atau iPad dan mengelola file di dalamnya, tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Untuk membuka isi drive, gunakan "Buka file...", "Buka folder..." atau "Hubungkan folder" di bagian **File di iPhone/iPad/Mac ini** pada tab File.
 
 ## Pengelola File
 
-Setelah menghubungkan layanan penyimpanan cloud, ketuk ikonnya untuk melihat semua file dan folder yang tersedia. Anda dapat menggunakan pengelola file bawaan untuk bekerja dengan file-file ini — unduh, ganti nama, pindahkan, dan lainnya. Saat Anda memulai unduhan, file akan muncul di antrian transfer. Untuk melihat antrian transfer, buka tab "File Lokal" dan ketuk panah berputar di sudut kiri atas. Semua file dan folder yang diunduh tersedia di bagian "File Lokal".
+Setelah menghubungkan layanan penyimpanan cloud, ketuk ikonnya untuk melihat semua file dan folder yang tersedia. Anda dapat menggunakan pengelola file bawaan untuk bekerja dengan file-file ini — unduh, ganti nama, pindahkan, dan lainnya. Saat Anda memulai unduhan, file akan muncul di antrian transfer. Untuk melihat antrian transfer, buka "Pengaturan" → "Pengelola file" → "Tugas transfer file", atau ketuk tombol "Transfer file" yang muncul di bilah navigasi saat transfer sedang berjalan. Semua file dan folder yang diunduh tersedia di bagian "File dalam aplikasi ini" pada tab "File".
 
 ## Toolbar Atas
 
@@ -171,7 +171,7 @@ Saat Anda perlu mengelola beberapa file dalam penyimpanan cloud di aplikasi ini,
 Di dekat judul file, Anda akan melihat simbol elipsis "..." (tiga titik) – ini berfungsi sebagai menu tindakan.  
 Ketuk untuk menampilkan daftar tindakan yang tersedia:
 
-- **Mengedit tag audio**: Dengan memilih opsi ini, Anda dapat mengakses editor tag bawaan, memungkinkan Anda memodifikasi tag audio untuk file yang dipilih. File akan diunduh sementara ke direktori sementara dan kemudian diunggah ke penyimpanan setelah Anda mengkonfirmasi perubahan.  
+- **Edit tag audio**: Dengan memilih opsi ini, Anda dapat mengakses editor tag bawaan, memungkinkan Anda memodifikasi tag audio untuk file yang dipilih. File akan diunduh sementara ke direktori sementara dan kemudian diunggah ke penyimpanan setelah Anda mengkonfirmasi perubahan.  
 - **Tambahkan ke Favorit**: Tindakan ini menambahkan file ke daftar file favorit Anda untuk akses cepat dan mudah.  
 - **Unduh**: Pilih tindakan ini untuk mengunduh file atau folder ke perangkat Anda, membuatnya dapat diakses secara offline.  
 - **Ganti Nama**: Opsi ini memungkinkan Anda mengganti nama file langsung di penyimpanan jarak jauh.  

@@ -53,17 +53,6 @@ Når du oppgraderer appen, vil du se Premium-statusskjermen med detaljer om de g
   width="600"
 >}}
 
-## Prøv Premium gratis
-
-I tillegg er det en tidsbegrenset mulighet til å "**Prøv Premium gratis**". Du kan få tilgang til denne funksjonen via menyen "Prøv Premium gratis". Ved å se på en annonse eller spre ordet om appen til vennene dine, kan du låse opp Premium-versjonen gratis i denne kampanjeperioden. Dette gir deg en sjanse til å oppleve premium-funksjonene uten noen finansiell forpliktelse.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Inneholder annonser som av og til avbryter musikkluyttingen din.

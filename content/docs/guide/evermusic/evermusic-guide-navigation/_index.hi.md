@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic एक intuitive user interface प्रदान करता है जो native Music app से closely मिलती-जुलती है। जो चीज़ इसे कई popular music apps से अलग करती है वह है इसका built-in file manager, जो users को audio files edit करने और उन्हें cloud storage से transfer करने की शक्ति देता है।
 
-Evermusic की functionality दो distinct components में thoughtfully divided है: Music Library, "Music Library" और "Playlists" tabs के माध्यम से conveniently accessible, और Files section, "संपर्क" और "Local Files" tabs के अंतर्गत।
+Evermusic की functionality दो distinct components में thoughtfully divided है: Music Library, "लाइब्रेरी" और "प्लेलिस्ट्स" tabs के माध्यम से conveniently accessible, और Files section, "कनेक्शन" और "स्थानीय फ़ाइलें" tabs के अंतर्गत।
 
 ## Sections
 
@@ -28,19 +28,19 @@ Evermusic की functionality दो distinct components में thoughtfully
   {{< ls-card title="" subtitle="iPad और Mac पर Evermusic Left Sidebar" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-left-sidebar.webp" >}}
 {{< /cards >}}
 
-**संपर्क:** आप इस screen पर Google Drive, MEGA, OneDrive, और Dropbox जैसी cloud storage services, साथ ही आपका computer और personal NAS effortlessly connect कर सकते हैं।
+**कनेक्शन:** आप इस screen पर Google Drive, MEGA, OneDrive, और Dropbox जैसी cloud storage services, साथ ही आपका computer और personal NAS effortlessly connect कर सकते हैं।
 
 **प्लेलिस्ट्स:** अपनी सभी playlists यहां manage करें, जहां आप create, edit, remove, song orders change कर सकते हैं, offline mode enable कर सकते हैं, और player queue में songs add कर सकते हैं।
 
-**Library:** यह section सभी available tracks को neatly display करता है, Artist, Genre, और Album के अनुसार grouped। आप अपनी music library में songs manually या automatically add कर सकते हैं, और इसमें iPod tracks और downloaded music शामिल हैं।
+**लाइब्रेरी:** यह section सभी available tracks को neatly display करता है, Artist, Genre, और Album के अनुसार grouped। आप अपनी music library में songs manually या automatically add कर सकते हैं, और इसमें iPod tracks और downloaded music शामिल हैं।
 
-**Local Files:** अपनी downloaded files effortlessly locate करें और oversee करें, transfer queue पर control के साथ। आप इन local files को file management actions की range का उपयोग करके edit कर सकते हैं। Transfer queue access करने के लिए, 'Local Files' screen के top left corner में spinning arrows icon पर टैप करें।
+**स्थानीय फ़ाइलें:** अपनी downloaded files effortlessly locate करें और oversee करें, transfer queue पर control के साथ। आप इन local files को file management actions की range का उपयोग करके edit कर सकते हैं। Transfer queue access करने के लिए, 'स्थानीय फ़ाइलें' screen के top left corner में spinning arrows icon पर टैप करें।
 
 Local files section दो categories में divided है: Files in this application, application के Documents directory के भीतर local files displaying करता है, और Files on this iPad/iPhone/Mac, device पर लेकिन application के Documents directory के बाहर located local files revealing करता है।
 
 **सेटिंग्स:** Application settings modify करें, जिसमें crossfade playback, music library sync, player cache, album artwork cache, user interface, और localization जैसे popular options शामिल हैं।
 
-**Quick Access:** अपने favorite और recently played tracks और files पर seamlessly navigate करें। Mac और iPad users के लिए, एक dedicated section available है, जबकि iPhone users उन्हें conveniently screen के top पर located 'Local Files,' 'संपर्क,' और 'Music Library' sections के भीतर find कर सकते हैं।
+**त्वरित पहुँच:** अपने favorite और recently played tracks और files पर seamlessly navigate करें। Mac और iPad users के लिए, एक dedicated section available है, जबकि iPhone users उन्हें conveniently screen के top पर located 'स्थानीय फ़ाइलें,' 'कनेक्शन,' और 'लाइब्रेरी' sections के भीतर find कर सकते हैं।
 
 ## iPhone पर Mini Player
 
@@ -72,9 +72,9 @@ Top toolbar, navigation bar के ठीक नीचे conveniently situated,
 आप इस toolbar को straightforward swipe-down gesture के साथ easily reveal या conceal कर सकते हैं। यहां actions की list है।
 
 - **खोजें:** Current context के भीतर search begin करें।
-- **Continue Playback:** Evermusic एक seamless 'Continue Playback' feature offer करता है, जिसे last saved position से current directory, album, artist, या playlist के लिए audio player के state को effortlessly restore करने के लिए designed किया गया है। यह functionality application settings में enabled होने पर available है।
-- **सभी चलाएं:** Current page के सभी tracks को audio player queue में easily add करें, current sort order maintain करते हुए।
-- **सभी फेरबदल करें:** Current page के सभी tracks को audio player queue में add करें, एक delightful listening experience के लिए adding से पहले उन्हें shuffle करते हुए।
+- **प्लेबैक जारी रखें:** Evermusic एक seamless 'प्लेबैक जारी रखें' feature offer करता है, जिसे last saved position से current directory, album, artist, या playlist के लिए audio player के state को effortlessly restore करने के लिए designed किया गया है। यह functionality application settings में enabled होने पर available है।
+- **सभी चलाएँ:** Current page के सभी tracks को audio player queue में easily add करें, current sort order maintain करते हुए।
+- **सभी को शफ़ल करें:** Current page के सभी tracks को audio player queue में add करें, एक delightful listening experience के लिए adding से पहले उन्हें shuffle करते हुए।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Search, Play All, और Shuffle All के साथ Top Toolbar" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -105,8 +105,8 @@ Context menu devices across seamless interaction के लिए additional opt
 
 ### VoiceOver के साथ playlist में track position adjust करने के लिए
 
-1. एक playlist open करें और "More" button टैप करें।
-2. "Change Songs Order" select करें। View editing mode पर switch हो जाएगी।
+1. एक playlist open करें और "अधिक" button टैप करें।
+2. "गानों का क्रम बदलें" select करें। View editing mode पर switch हो जाएगी।
 3. Track title के पास reorder indicator icon टैप करें उसे focus देने के लिए।
 4. Reorder indicator icon quickly double-tap करें। Second tap पर, अपनी finger release न करें — hold करें जब तक आप एक sound न सुनें जो indicate करे कि cell move के लिए ready है।
 5. अब, आप cell को new position पर move कर सकते हैं।
@@ -119,7 +119,7 @@ Evermusic चार Home Screen / Lock Screen widgets के साथ आता
 
 - **Now Playing** — current track artwork, title, artist, और live playback controls (play/pause, next, previous)। Queue advance होते ही real time में updates।
 - **पसंदीदा** — आपके starred songs at a glance। Straight in the player open करने के लिए entry टैप करें।
-- **Lyrics** — currently playing track के lyrics (embedded या LRC), larger sizes में line-by-line scrolling।
+- **गीत के बोल** — currently playing track के lyrics (embedded या LRC), larger sizes में line-by-line scrolling।
 - **Recently Played** — सबसे recently play किए गए songs तक quick access, one-tap resume के साथ।
 
 सभी चार widgets Small, Medium, और Large sizes में available हैं ताकि आप वह layout pick कर सकें जो आपकी screen पर fit हो।
@@ -182,27 +182,27 @@ Evermusic में एक fully-featured **Apple CarPlay** interface (iOS only)
 
 CarPlay UI आपकी library के most-used parts को एक layout में mirror करता है जिसे Apple ने car के लिए tune किया है। Main menu से आप browse कर सकते हैं:
 
-- **Library** — Songs, Albums, Album Artists, Artists, Genres, Composers, Recently Played, Favorites.
+- **लाइब्रेरी** — गाने, एल्बम्स, एल्बम कलाकार, कलाकार, शैलियाँ, संगीतकार, हाल ही में चलाए गए गाने, पसंदीदा.
 - **प्लेलिस्ट्स** — हर playlist जो आपने created या imported की (offline-synced playlists सहित)।
-- **Local Files** — app के Documents directory में folders और आपके Offline Folders।
-- **संपर्क** — आपके connected cloud accounts ताकि आप parking में Google Drive, Dropbox, iCloud Drive, MEGA, Synology, या किसी अन्य source से directly एक song pick कर सकें।
+- **स्थानीय फ़ाइलें** — app के Documents directory में folders और आपके ऑफ़लाइन फ़ोल्डर।
+- **कनेक्शन** — आपके connected cloud accounts ताकि आप parking में Google Drive, Dropbox, iCloud Drive, MEGA, Synology, या किसी अन्य source से directly एक song pick कर सकें।
 
-हर track Evermusic के full audio engine के माध्यम से play होता है — **10-band equalizer**, **crossfade**, **gapless playback**, **spatial audio**, और **playback-speed control** सहित — इसलिए car में जो music आप सुनते हैं वह आपके phone पर same sound करता है, बिना किसी extra setup के।
+हर track Evermusic के full audio engine के माध्यम से play होता है — **10-band equalizer**, **crossfade**, **निर्बाध प्लेबैक**, **स्पेशियल ऑडियो**, और **playback-speed control** सहित — इसलिए car में जो music आप सुनते हैं वह आपके phone पर same sound करता है, बिना किसी extra setup के।
 
 ### Now Playing template
 
-Standard CarPlay **Now Playing** template आपको steering-wheel-friendly controls देता है जो हर driver expect करता है: large artwork, Play / Pause, Previous / Next, scrubber, और एक **Up Next** queue। आप **सेटिंग्स → Audio Player → Personalization → Playback Controls on the Lock Screen** में Lock Screen / CarPlay action set के लिए Add Bookmark और Add to Favorites भी enable कर सकते हैं ताकि आप road से अपनी eyes हटाए बिना tracks star कर सकें।
+Standard CarPlay **Now Playing** template आपको steering-wheel-friendly controls देता है जो हर driver expect करता है: large artwork, Play / Pause, Previous / Next, scrubber, और एक **Up Next** queue। आप **सेटिंग्स → ऑडियो प्लेयर → वैयक्तिकरण → लॉक स्क्रीन पर प्लेबैक नियंत्रण** में Lock Screen / CarPlay action set के लिए बुकमार्क जोड़ें और पसंदीदा में जोड़ें भी enable कर सकते हैं ताकि आप road से अपनी eyes हटाए बिना tracks star कर सकें।
 
 ### Safe-driving tips
 
 CarPlay आपका attention road पर रखने के लिए designed है — और Evermusic same principles follow करता है। Safe रहने के लिए इन habits का उपयोग करें:
 
-- **घर पर playlists pre-build करें।** Road पर dozens of albums browse करना distracting है। Advance में कुछ "drive" playlists बनाएं और हर पर **Offline mode** enable करें ताकि वे tunnels और rural areas में बिना cell signal के भी play करें।
-- **"Pause playback when connected" enable करें** **सेटिंग्स → CarPlay → Pause playback when connected** में। यह CarPlay attach होते ही Evermusic को stop करता है ताकि आपको headphones-era levels से sudden volume blast न मिले।
+- **घर पर playlists pre-build करें।** Road पर dozens of albums browse करना distracting है। Advance में कुछ "drive" playlists बनाएं और हर पर **ऑफ़लाइन मोड** enable करें ताकि वे tunnels और rural areas में बिना cell signal के भी play करें।
+- **"डिवाइस कनेक्ट होने पर फिर से शुरू करें" off रखें** **सेटिंग्स → ऑडियो प्लेयर → सामान्य** में (यह default रूप से off है)। तब CarPlay attach होते ही Evermusic playback automatically resume नहीं करता, ताकि आपको headphones-era levels से sudden volume blast न मिले।
 - **Voice control use करें।** अपने steering wheel पर **voice command** button press करें या कहें *"Hey Siri, play my Drive playlist in Evermusic"* — Siri Intents support का मतलब है आप screen touch किए बिना playback start, tracks skip, और volume adjust कर सकते हैं।
 - **CarPlay dashboard पर Now Playing widget pin करें** (ऊपर section देखें) ताकि pause या skip करने के लिए full app open न करना पड़े — अधिकांश actions dashboard से one tap पर हैं।
-- **Metadata reader speed lower करें**। अगर आप large library के साथ cellular data पर हैं, तो **सेटिंग्स → Music Library → Metadata Reading** को **Current Song** पर set करें ताकि app background में हजारों cloud requests pull न करे जबकि आप drive करते हैं।
-- **CarPlay में images disable करें** जब आपकी library बहुत बड़ी हो। **सेटिंग्स → CarPlay → Show images → Off** slower head units पर lists snappy रखता है और visual clutter कम करता है।
+- **Metadata reader speed lower करें**। अगर आप large library के साथ cellular data पर हैं, तो **सेटिंग्स → लाइब्रेरी → मेटाडेटा स्कैन → पठन मोड** को **वर्तमान गाना** पर set करें ताकि app background में हजारों cloud requests pull न करे जबकि आप drive करते हैं।
+- **CarPlay में images disable करें** जब आपकी library बहुत बड़ी हो। **सेटिंग्स → CarPlay → छवियाँ दिखाएँ → बंद** slower head units पर lists snappy रखता है और visual clutter कम करता है।
 - **Driving के दौरान Lyrics widget न पढ़ें।** Red light पर या passenger के साथ safe है, लेकिन otherwise अपना attention road पर रखें और बजाय सुनें।
 
 अगर drive के दौरान कुछ odd लगे, तो हमेशा safest fix है pull over करना और iPhone directly use करना — speed पर head unit के साथ fiddle न करें।

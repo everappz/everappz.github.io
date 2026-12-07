@@ -44,21 +44,21 @@ Tidak. Everdisk tidak memerlukan akaun dan tidak memerlukan sambungan internet. 
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya mula berkongsi?" closed="true" %}}
-Buka tab **Berkongsi**, ketik **Apa untuk Dikongsi** dan pilih fail, foto dan/atau muzik anda, kemudian ketik butang besar **Mula**. Bahagian **Cara Menyambung** kemudian menunjukkan alamat tepat yang digunakan peranti lain untuk menyambung. Ketik **Berhenti** untuk membawa semuanya luar talian semula.
+Buka tab **Perkongsian**, ketik **Apa untuk Dikongsi** dan pilih fail, foto dan/atau muzik anda, kemudian ketik butang besar **Mula**. Bahagian **Cara Menyambung** kemudian menunjukkan alamat tepat yang digunakan peranti lain untuk menyambung. Ketik **Berhenti** untuk membawa semuanya luar talian semula.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa yang boleh saya kongsi?" closed="true" %}}
 Tiga jenis kandungan, dalam apa jua gabungan:<br><br>
 
 - **Fail dan folder** - folder Dokumen aplikasi (dikongsi secara lalai), serta mana-mana folder atau fail individu yang anda tambah dengan **Tambah Folder** dan **Tambah Fail**.<br>
-- **Foto dan video** - seluruh pustaka Foto anda dengan **Benarkan capaian ke seluruh Pustaka Foto**, atau hanya item terpilih dengan **Tambah Foto**.<br>
-- **Muzik** - seluruh pustaka Muzik anda dengan **Benarkan capaian ke seluruh Pustaka Muzik**, atau lagu terpilih dengan **Tambah Trek**.<br><br>
+- **Foto dan video** - seluruh pustaka Foto anda dengan **Benarkan akses ke semua Pustaka Foto**, atau hanya item terpilih dengan **Tambah Foto**.<br>
+- **Muzik** - seluruh pustaka Muzik anda dengan **Benarkan akses ke semua Pustaka Muzik**, atau lagu terpilih dengan **Tambah Lagu**.<br><br>
 
 Anda mesti pilih sekurang-kurangnya satu perkara sebelum perkongsian boleh bermula. Trek yang dilindungi (DRM) dan trek awan sahaja tidak boleh dikongsi.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya kongsi foto dengan komputer saya?" closed="true" %}}
-1. Pada skrin **Berkongsi**, buka **Apa untuk Dikongsi → Foto dan Video** dan hidupkan **Benarkan capaian ke seluruh Pustaka Foto** (atau tambah foto tertentu).<br>
+1. Pada skrin **Perkongsian**, buka **Apa untuk Dikongsi → Foto dan Video** dan hidupkan **Benarkan akses ke semua Pustaka Foto** (atau tambah foto tertentu).<br>
 2. Ketik **Mula**.<br>
 3. Pada komputer, sama ada buka alamat **Pelayar** dalam mana-mana pelayar web dan muat turun, atau sambung ke alamat **Komputer (WebDAV)** dari Finder (Mac) atau File Explorer (Windows) dan seret foto ke sana.<br><br>
 
@@ -66,24 +66,24 @@ Petua: kekalkan **Format** Foto pada **Asal** untuk pemindahan paling pantas.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya tonton video atau foto saya pada TV?" closed="true" %}}
-1. Dalam **Tetapan → Berkongsi → Sambungan**, pastikan **TV & Pusat Media (DLNA)** dihidupkan.<br>
+1. Dalam **Tetapan → Perkongsian → Sambungan**, pastikan **TV & Pusat Media (DLNA)** dihidupkan.<br>
 2. Ketik **Mula**.<br>
 3. Pada TV, buka pemain media terbina atau aplikasi pelayan media dan pilih peranti anda dengan namanya dari senarai pelayan media.<br>
 4. Lihat dan mainkan. Lakaran kecil pratonton muncul secara automatik.<br><br>
 
-Jika TV lama tidak dapat memainkan video, turunkan kualiti dalam **Tetapan → Berkongsi → Video** supaya Everdisk menukarnya kepada format yang lebih serasi.
+Jika TV lama tidak dapat memainkan video, turunkan kualiti dalam **Tetapan → Perkongsian → Video** supaya Everdisk menukarnya kepada format yang lebih serasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya dengar muzik saya?" closed="true" %}}
-Hidupkan **Benarkan capaian ke seluruh Pustaka Muzik** (atau tambah trek) di bawah **Apa untuk Dikongsi**, kemudian **Mula**. Anda kemudian boleh mainkan muzik anda dari pelayar web peranti lain (ada pemain terbina dengan baris gilir, kocok dan ulang), dari TV DLNA, atau dalam Everdisk sendiri menggunakan mod **Dokumen → Muzik**. Muzik sentiasa dikongsi dalam kualiti asalnya.
+Hidupkan **Benarkan akses ke semua Pustaka Muzik** (atau tambah trek) di bawah **Apa untuk Dikongsi**, kemudian **Mula**. Anda kemudian boleh mainkan muzik anda dari pelayar web peranti lain (ada pemain terbina dengan baris gilir, kocok dan ulang), dari TV DLNA, atau dalam Everdisk sendiri menggunakan mod **Dokumen → Muzik**. Muzik sentiasa dikongsi dalam kualiti asalnya.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya tonton filem dalam Everdisk?" closed="true" %}}
-Ketik mana-mana video - dalam Dokumen anda, folder yang disambung, atau pelayan pada tab Peranti - dan ia dimainkan **skrin penuh** menggunakan pemain sistem terbina, dengan kawalan standard termasuk **AirPlay**, **Picture in Picture** dan **kelajuan main balik**. Audio dimainkan dalam **pemain mini** yang kekal di bahagian bawah aplikasi dengan baris gilir, kocok dan ulang.
+Ketik mana-mana video - dalam Dokumen anda, folder yang disambung, atau pelayan pada tab Peranti - dan ia dimainkan **skrin penuh** menggunakan pemain sistem terbina, dengan kawalan standard termasuk **AirPlay**, **Gambar dalam Gambar** dan **kelajuan main balik**. Audio dimainkan dalam **pemain mini** yang kekal di bahagian bawah aplikasi dengan baris gilir, kocok dan ulang.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya buka fail saya dalam pelayar web?" closed="true" %}}
-1. Dalam **Tetapan → Berkongsi → Sambungan**, pastikan **Pelayar (HTTP)** dihidupkan.<br>
+1. Dalam **Tetapan → Perkongsian → Sambungan**, pastikan **Pelayar (HTTP)** dihidupkan.<br>
 2. Ketik **Mula** dan salin alamat **Pelayar** (atau tunjukkan kod QR-nya).<br>
 3. Pada peranti lain, buka mana-mana pelayar web dan taip alamat itu.<br><br>
 
@@ -91,7 +91,7 @@ Orang lain boleh melihat dalam grid atau senarai, melihat foto dalam galeri skri
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya guna peranti saya sebagai pemacu rangkaian dalam Finder?" closed="true" %}}
-1. Dalam **Tetapan → Berkongsi → Sambungan**, pastikan **Komputer (WebDAV)** dihidupkan, kemudian **Mula**.<br>
+1. Dalam **Tetapan → Perkongsian → Sambungan**, pastikan **Komputer (WebDAV)** dihidupkan, kemudian **Mula**.<br>
 2. Pada Mac, buka Finder dan pilih **Go → Connect to Server** (atau tekan **⌘K**).<br>
 3. Masukkan alamat **Komputer (WebDAV)** yang ditunjukkan dalam Everdisk dan klik **Connect**.<br>
 4. Masukkan log masuk dan kata laluan anda jika anda menetapkannya; jika tidak, sambung sebagai tetamu.<br><br>
@@ -109,8 +109,8 @@ Masukkan log masuk dan kata laluan jika anda menetapkannya.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya sambung melalui SMB?" closed="true" %}}
-1. Dalam **Tetapan → Berkongsi → Sambungan**, pastikan **Komputer (Lanjutan)** (sambungan SMB) dihidupkan, kemudian **Mula**.<br>
-2. Salin alamat **SMB** yang ditunjukkan pada skrin Berkongsi - ia kelihatan seperti `smb://192.168.1.20:4455/Share`.<br>
+1. Dalam **Tetapan → Perkongsian → Sambungan**, pastikan **Komputer (Lanjutan)** (sambungan SMB) dihidupkan, kemudian **Mula**.<br>
+2. Salin alamat **SMB** yang ditunjukkan pada skrin Perkongsian - ia kelihatan seperti `smb://192.168.1.20:4455/Share`.<br>
 3. Sambung dari komputer anda:<br>
 &nbsp;&nbsp;- **Mac:** peranti anda muncul dengan sendirinya dalam **bar sisi Finder** di bawah **Locations** (Network) - klik sahaja padanya. Untuk menyambung secara manual, pilih **Go → Connect to Server** (**⌘K**) dan masukkan alamat itu.<br>
 &nbsp;&nbsp;- **Windows:** dalam File Explorer, klik kanan **This PC** dan pilih **Map network drive**, kemudian masukkan `\\<address>\Share`, atau taip alamat `smb://` dalam bar alamat.<br>
@@ -121,7 +121,7 @@ Kongsi itu dinamakan **Share**. Dengan **Penyuntingan Fail** dihidupkan anda bol
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya sulitkan sambungan SMB saya?" closed="true" %}}
-Ya - dan SMB ialah sambungan **satu-satunya** yang boleh disulitkan oleh Everdisk. Dalam **Tetapan → Berkongsi**, hidupkan **Wajibkan penyulitan SMB** untuk melindungi setiap pemindahan SMB dengan **penyulitan SMB3 (AES)**, supaya tiada sesiapa lain pada rangkaian yang sama boleh membaca fail anda. Ini pilihan yang bagus pada Wi-Fi yang anda tidak percayai sepenuhnya.<br><br>
+Ya - dan SMB ialah sambungan **satu-satunya** yang boleh disulitkan oleh Everdisk. Dalam **Tetapan → Perkongsian**, hidupkan **Wajibkan penyulitan SMB** untuk melindungi setiap pemindahan SMB dengan **penyulitan SMB3 (AES)**, supaya tiada sesiapa lain pada rangkaian yang sama boleh membaca fail anda. Ini pilihan yang bagus pada Wi-Fi yang anda tidak percayai sepenuhnya.<br><br>
 
 Beberapa keperluan:<br>
 - Anda mesti menetapkan **log masuk dan kata laluan** dahulu - sambungan yang disulitkan tidak boleh tanpa nama.<br>
@@ -132,7 +132,7 @@ Penyulitan SMB ialah sebahagian daripada pembelian **Premium Sepanjang Hayat** s
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Everdisk berfungsi tanpa Wi-Fi?" closed="true" %}}
-Ya, dengan **Mac** dan sebatang kabel. Palamkan iPhone atau iPad anda ke Mac, ketik **Trust** jika ditanya, dan ketik **Mula**. Alamat **Sambungan Kabel** yang berakhir dengan `.local` muncul pada skrin Berkongsi; sambung kepadanya dari Finder (**⌘K**). Ini berfungsi tanpa Wi-Fi langsung - hebat di dalam kapal terbang, di hotel, atau pada rangkaian terkunci - dan ia lebih laju serta lebih peribadi daripada Wi-Fi.
+Ya, dengan **Mac** dan sebatang kabel. Palamkan iPhone atau iPad anda ke Mac, ketik **Trust** jika ditanya, dan ketik **Mula**. Alamat **Sambungan Kabel** yang berakhir dengan `.local` muncul pada skrin Perkongsian; sambung kepadanya dari Finder (**⌘K**). Ini berfungsi tanpa Wi-Fi langsung - hebat di dalam kapal terbang, di hotel, atau pada rangkaian terkunci - dan ia lebih laju serta lebih peribadi daripada Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya guna kabel USB dengan PC Windows atau Android?" closed="true" %}}
@@ -140,7 +140,7 @@ Tidak. Sambungan kabel berfungsi dengan **Mac** sahaja. PC Windows dan peranti A
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa saya perlu biarkan aplikasi terbuka semasa berkongsi?" closed="true" %}}
-iPhone atau iPad anda ialah pelayan, dan iOS tidak membenarkan aplikasi mengekalkan pelayan rangkaian berjalan di latar belakang. Jadi perkongsian hanya berfungsi semasa Everdisk **terbuka pada skrin**. Untuk pemindahan yang panjang, biarkan aplikasi di latar depan, palamkan ke kuasa, dan tetapkan **Auto-Lock** kepada **Never** dalam aplikasi Tetapan iOS. Anda juga boleh hidupkan **Beritahu sebelum putus sambungan** supaya Everdisk mengingatkan anda sebelum sistem menjedanya.
+iPhone atau iPad anda ialah pelayan, dan iOS tidak membenarkan aplikasi mengekalkan pelayan rangkaian berjalan di latar belakang. Jadi perkongsian hanya berfungsi semasa Everdisk **terbuka pada skrin**. Untuk pemindahan yang panjang, biarkan aplikasi di latar depan, palamkan ke kuasa, dan tetapkan **Auto-Lock** kepada **Never** dalam aplikasi Tetapan iOS. Anda juga boleh hidupkan **Beritahu sebelum terputus** supaya Everdisk mengingatkan anda sebelum sistem menjedanya.
 {{% /ls-details %}}
 
 {{% ls-details title="Mana lebih laju - Wi-Fi atau kabel?" closed="true" %}}
@@ -156,21 +156,21 @@ Kesemuanya berkongsi kandungan yang sama tetapi sesuai untuk peranti yang berbez
 - **Komputer (Lanjutan)** (SMB) - pemacu rangkaian untuk Mac, Windows dan Linux; pada Mac ia muncul dengan sendirinya dalam bar sisi Finder, atau sambung secara manual dengan alamat `smb://`. Ia satu-satunya sambungan yang boleh anda sulitkan (SMB3, AES).<br>
 - **Aplikasi & Peranti Lain (FTP)** - untuk aplikasi fail dan alat mahir.<br><br>
 
-Anda boleh hidup atau matikan mana-mana daripadanya dalam **Tetapan → Berkongsi → Sambungan**.
+Anda boleh hidup atau matikan mana-mana daripadanya dalam **Tetapan → Perkongsian → Sambungan**.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya lindungi fail saya dengan kata laluan?" closed="true" %}}
-Pergi ke **Tetapan → Berkongsi → Capaian** dan tetapkan **Log Masuk** dan **Kata Laluan**. Sambungan Pelayar, Komputer, Komputer (Lanjutan) dan Aplikasi Lain kemudian akan meminta butiran tersebut. Biarkan kedua-duanya kosong untuk capaian terbuka.<br><br>
+Pergi ke **Tetapan → Perkongsian → Akses** dan tetapkan **Log Masuk** dan **Kata Laluan**. Sambungan Pelayar, Komputer, Komputer (Lanjutan) dan Aplikasi Lain kemudian akan meminta butiran tersebut. Biarkan kedua-duanya kosong untuk capaian terbuka.<br><br>
 
 Nota: sambungan **DLNA** (TV) tidak boleh dilindungi kata laluan, jadi ia terbuka kepada sesiapa sahaja pada Wi-Fi yang sama semasa ia dihidupkan. Matikannya jika anda hanya mahu sambungan yang dilindungi.
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya halang orang daripada mengubah fail saya?" closed="true" %}}
-Ya. Suis **Penyuntingan Fail** dalam **Tetapan → Berkongsi → Capaian** mengawal perkara ini. Dengan ia **dihidupkan** (lalai), peranti yang disambung boleh memuat naik, menamakan semula dan memadam. Matikannya untuk menjadikan fail kongsi anda **baca sahaja** - orang lain boleh melihat dan memuat turun tetapi tidak boleh mengubah apa-apa.
+Ya. Suis **Penyuntingan Fail** dalam **Tetapan → Perkongsian → Akses** mengawal perkara ini. Dengan ia **dihidupkan** (lalai), peranti yang disambung boleh memuat naik, menamakan semula dan memadam. Matikannya untuk menjadikan fail kongsi anda **baca sahaja** - orang lain boleh melihat dan memuat turun tetapi tidak boleh mengubah apa-apa.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya sekat peranti yang tidak saya kenali?" closed="true" %}}
-Pada skrin **Berkongsi**, cari peranti di bawah **Siapa Yang Disambung**, ketik butang lebih banyak tindakannya, dan pilih **Sekat peranti ini**. Urus peranti yang disekat dalam **Tetapan → Berkongsi → Capaian → Peranti Disekat**, di mana anda boleh nyahsekat satu atau **Nyahsekat Semua**.
+Pada skrin **Perkongsian**, cari peranti di bawah **Siapa Bersambung**, ketik butang lebih banyak tindakannya, dan pilih **Sekat peranti ini**. Urus peranti yang disekat dalam **Tetapan → Perkongsian → Akses → Peranti Disekat**, di mana anda boleh nyahsekat satu atau **Nyahsekat Semua Peranti**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jika seseorang memadam fail kongsi, adakah ia hilang selamanya?" closed="true" %}}
@@ -190,11 +190,11 @@ Everdisk tidak log masuk ke akaun awan seperti iCloud Drive, Google Drive, Dropb
 {{% /ls-details %}}
 
 {{% ls-details title="Untuk apa tab Peranti?" closed="true" %}}
-Ia adalah sisi klien Everdisk: **Sambungan** menyenaraikan pelayan yang anda simpan, dan **Peranti yang tersedia** menyenaraikan pelayan yang ditemui secara automatik pada rangkaian anda. Ketik satu untuk melihat, strim atau memuat turun failnya, atau ketik **Sambungan Baharu** untuk menambah pelayan DLNA, WebDAV, FTP, SFTP atau SMB secara manual.
+Ia adalah sisi klien Everdisk: **Sambungan** menyenaraikan pelayan yang anda simpan, dan **Peranti Tersedia** menyenaraikan pelayan yang ditemui secara automatik pada rangkaian anda. Ketik satu untuk melihat, strim atau memuat turun failnya, atau ketik **Sambungan Baharu** untuk menambah pelayan DLNA, WebDAV, FTP, SFTP atau SMB secara manual.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya muat turun fail dari pelayan ke peranti saya?" closed="true" %}}
-Buka pelayan pada tab **Peranti**, lihat apa yang anda mahu, dan pilih **Muat Turun** (pilih beberapa item untuk kelompok). Muat turun berjalan di latar belakang, muncul dalam **Pemindahan Fail** (kiri atas tab Dokumen), dan mendarat dalam folder **Dokumen** anda.
+Buka pelayan pada tab **Peranti**, lihat apa yang anda mahu, dan pilih **Muat turun** (pilih beberapa item untuk kelompok). Muat turun berjalan di latar belakang, muncul dalam **Pemindahan Fail** (kiri atas tab Dokumen), dan mendarat dalam folder **Dokumen** anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Everdisk mempunyai pengurus fail?" closed="true" %}}
@@ -214,7 +214,7 @@ Dalam tab **Dokumen**, buka menu lebih banyak tindakan (•••) dan pilih **I
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah alatan PDF yang disertakan Everdisk?" closed="true" %}}
-Everdisk mempunyai suite **Alatan PDF** terbina. Buka menu **•••** mana-mana PDF (atau skrin Maklumatnya) dalam tab **Dokumen** dan ketik **Alatan PDF**. Ia dikumpulkan kepada tiga bahagian:<br><br>
+Everdisk mempunyai suite **Alat PDF** terbina. Buka menu **•••** mana-mana PDF (atau skrin Maklumatnya) dalam tab **Dokumen** dan ketik **Alat PDF**. Ia dikumpulkan kepada tiga bahagian:<br><br>
 
 **Optimumkan**<br>
 - **Mampat** - jadikan PDF lebih kecil. Anda melihat saiz semasa dan anggaran saiz hasil untuk setiap pilihan sebelum anda menyimpan.<br>
@@ -228,11 +228,11 @@ Everdisk mempunyai suite **Alatan PDF** terbina. Buka menu **•••** mana-ma
 **Metadata**<br>
 - **Sunting Metadata** - tukar atau kosongkan tajuk, pengarang, subjek, kata kunci dan maklumat dokumen lain.<br><br>
 
-Alatan PDF disertakan secara percuma. Jika PDF dilindungi kata laluan, Everdisk meminta kata laluannya sebelum anda boleh menggunakan alatan tersebut.
+Alat PDF disertakan secara percuma. Jika PDF dilindungi kata laluan, Everdisk meminta kata laluannya sebelum anda boleh menggunakan alatan tersebut.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya mampatkan PDF?" closed="true" %}}
-Buka menu **•••** PDF → **Alatan PDF** → **Mampat**. Everdisk menunjukkan saiz fail semasa dan anggaran saiz untuk setiap pilihan:<br><br>
+Buka menu **•••** PDF → **Alat PDF** → **Mampat**. Everdisk menunjukkan saiz fail semasa dan anggaran saiz untuk setiap pilihan:<br><br>
 
 - **Standard** mengekalkan teks boleh dipilih dan hanya memampat semula imej.<br>
 - **Tinggi**, **Sederhana**, **Kecil** dan **Terkecil** memaparkan semula halaman sebagai imej pada resolusi lebih rendah - terbaik untuk imbasan dan foto, tetapi teks tidak lagi boleh dipilih.<br><br>
@@ -241,11 +241,11 @@ Ketik pilihan yang anda mahu dan Everdisk menyimpan PDF yang lebih kecil.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya jadikan PDF terimbas boleh cari (OCR)?" closed="true" %}}
-Buka menu **•••** PDF → **Alatan PDF** → **Pengecaman Teks**. Pilih **PDF Boleh Cari** untuk menambah lapisan teks tersembunyi supaya anda boleh mencari dan memilih teks (halaman kelihatan sama seperti asal), atau **Fail Teks (.txt)** untuk menyimpan hanya teks yang dikecam di sebelah PDF. Fail yang besar atau terimbas boleh mengambil sedikit masa.
+Buka menu **•••** PDF → **Alat PDF** → **Pengecaman Teks**. Pilih **PDF Boleh Cari** untuk menambah lapisan teks tersembunyi supaya anda boleh mencari dan memilih teks (halaman kelihatan sama seperti asal), atau **Fail Teks (.txt)** untuk menyimpan hanya teks yang dikecam di sebelah PDF. Fail yang besar atau terimbas boleh mengambil sedikit masa.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya lindungi fail PDF dengan kata laluan?" closed="true" %}}
-Buka menu **•••** PDF → **Alatan PDF** → **Kata Laluan**. Jika PDF belum dilindungi, masukkan kata laluan baharu dan sahkannya untuk menetapkannya. Jika ia sudah dilindungi, masukkan kata laluan semasa untuk **membuang** atau **menukarnya**. Simpan kata laluan di tempat yang selamat - PDF yang dilindungi tidak boleh dibuka tanpanya.<br><br>
+Buka menu **•••** PDF → **Alat PDF** → **Kata Laluan**. Jika PDF belum dilindungi, masukkan kata laluan baharu dan sahkannya untuk menetapkannya. Jika ia sudah dilindungi, masukkan kata laluan semasa untuk **membuang** atau **menukarnya**. Simpan kata laluan di tempat yang selamat - PDF yang dilindungi tidak boleh dibuka tanpanya.<br><br>
 
 Ini melindungi **fail** PDF itu sendiri, yang berbeza daripada **log masuk dan kata laluan** yang melindungi seluruh sesi perkongsian anda (lihat soalan keselamatan di atas).
 {{% /ls-details %}}
@@ -253,25 +253,25 @@ Ini melindungi **fail** PDF itu sendiri, yang berbeza daripada **log masuk dan k
 {{% ls-details title="Boleh saya lukis atau tandatangani PDF dalam Everdisk?" closed="true" %}}
 Ya. Ketik PDF (atau foto) dalam tab **Dokumen** untuk membukanya dalam pemapar terbina, kemudian gunakan alat **Tanda** untuk **melukis, menyerlah, menambah teks dan bentuk, serta menandatangani** dengan jari anda. Perubahan anda disimpan terus semula ke fail.<br><br>
 
-Jika anda mahu menjadikan tanda tersebut kekal supaya ia tidak boleh disunting kemudian, buka **••• → Alatan PDF → Ratakan** pada PDF. Untuk menambah kata laluan, menjalankan OCR, memampatkan, atau menyunting maklumat dokumen, gunakan **Alatan PDF** yang lain (lihat soalan di atas).
+Jika anda mahu menjadikan tanda tersebut kekal supaya ia tidak boleh disunting kemudian, buka **••• → Alat PDF → Ratakan** pada PDF. Untuk menambah kata laluan, menjalankan OCR, memampatkan, atau menyunting maklumat dokumen, gunakan **Alat PDF** yang lain (lihat soalan di atas).
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya sambung folder yang berada di tempat lain pada peranti saya?" closed="true" %}}
-Ya. Dalam tab **Dokumen**, buka menu ••• dan pilih **Sambung Folder**, kemudian pilih mana-mana folder pada peranti anda. Ia muncul di bahagian atas dengan label **Disambung** dan boleh dikongsi melalui rangkaian seperti mana-mana folder lain. Gunakan **Putuskan Sambungan** dari Maklumatnya untuk menyahpaut - folder dan fail kekal pada peranti anda.
+Ya. Dalam tab **Dokumen**, buka menu ••• dan pilih **Sambung Folder**, kemudian pilih mana-mana folder pada peranti anda. Ia muncul di bahagian atas dengan label **Bersambung** dan boleh dikongsi melalui rangkaian seperti mana-mana folder lain. Gunakan **Putuskan Folder** dari menu lebih banyak tindakan (•••)nya untuk menyahpaut - folder dan fail kekal pada peranti anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh orang muat naik fail semula ke peranti saya?" closed="true" %}}
-Ya, apabila **Penyuntingan Fail** dihidupkan. Dalam pelayar web mereka mendapat panel **Muat Naik**; pada sambungan WebDAV atau FTP mereka boleh menyalin fail ke peranti anda. Matikan **Penyuntingan Fail** (dalam Tetapan → Berkongsi → Capaian) untuk menjadikan perkongsian baca sahaja.
+Ya, apabila **Penyuntingan Fail** dihidupkan. Dalam pelayar web mereka mendapat panel **Muat Naik**; pada sambungan WebDAV atau FTP mereka boleh menyalin fail ke peranti anda. Matikan **Penyuntingan Fail** (dalam Tetapan → Perkongsian → Akses) untuk menjadikan perkongsian baca sahaja.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa pemindahan foto atau video perlahan?" closed="true" %}}
-Jika **Format** Foto atau Video ditetapkan kepada **Paling Serasi** atau **Kualiti** di bawah **Asal**, Everdisk menukar setiap fail semasa ia dikongsi, yang lebih perlahan dan menggunakan lebih banyak bateri. Tetapkan **Format** dan **Kualiti** kepada **Asal** dalam **Tetapan → Berkongsi** untuk pemindahan paling pantas, dan hanya tukar kepada Paling Serasi jika TV atau pelayar tertentu tidak dapat membuka fail.
+Jika **Format** Foto atau Video ditetapkan kepada **Paling Serasi** atau **Kualiti** di bawah **Asal**, Everdisk menukar setiap fail semasa ia dikongsi, yang lebih perlahan dan menggunakan lebih banyak bateri. Tetapkan **Format** dan **Kualiti** kepada **Asal** dalam **Tetapan → Perkongsian** untuk pemindahan paling pantas, dan hanya tukar kepada Paling Serasi jika TV atau pelayar tertentu tidak dapat membuka fail.
 {{% /ls-details %}}
 
 {{% ls-details title="Sebuah peranti tidak muncul atau tidak mahu menyambung. Apa yang boleh saya semak?" closed="true" %}}
 - Pastikan kedua-dua peranti berada pada **rangkaian Wi-Fi yang sama** (atau guna kabel Mac).<br>
-- Sahkan perkongsian sudah **dimulakan** dan pelayan yang betul **dihidupkan** dalam Tetapan → Berkongsi → Sambungan.<br>
-- Taip alamat tepat seperti yang ditunjukkan pada skrin Berkongsi; melalui Wi-Fi guna IP yang ditunjukkan, dan melalui kabel guna nama **`.local`** (jangan sekali-kali `localhost`).<br>
+- Sahkan perkongsian sudah **dimulakan** dan pelayan yang betul **dihidupkan** dalam Tetapan → Perkongsian → Sambungan.<br>
+- Taip alamat tepat seperti yang ditunjukkan pada skrin Perkongsian; melalui Wi-Fi guna IP yang ditunjukkan, dan melalui kabel guna nama **`.local`** (jangan sekali-kali `localhost`).<br>
 - Jika anda menetapkan log masuk dan kata laluan, masukkannya pada peranti lain.<br>
 - Semak kebenaran **Rangkaian Tempatan** dibenarkan untuk Everdisk dalam aplikasi Tetapan iOS.<br>
 - Pastikan peranti lain tidak berada dalam **Peranti Disekat**.
@@ -282,13 +282,13 @@ Everdisk memberi peranti anda nama dan avatar yang mesra secara automatik, dan a
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya tukar port sambungan?" closed="true" %}}
-Lalainya ialah **HTTP 80**, **WebDAV 8080**, **SMB 4455** dan **FTP 2121** (DLNA memilih portnya secara automatik). Anda boleh melihatnya secara percuma, dan menetapkan **port tersuai** adalah ciri Premium (**Lanjutan** dalam Tetapan → Berkongsi).
+Lalainya ialah **HTTP 80**, **WebDAV 8080**, **SMB 4455** dan **FTP 2121** (DLNA memilih portnya secara automatik). Anda boleh melihatnya secara percuma, dan menetapkan **port tersuai** adalah ciri Premium (**Lanjutan** dalam Tetapan → Perkongsian).
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Everdisk percuma, dan apa yang ditambah Premium?" closed="true" %}}
 Everdisk boleh dimuat turun secara **percuma**. Anda boleh menjalankan kelima-lima pelayan, lindungi capaian dengan kata laluan, kongsi seluruh pustaka Foto dan Muzik anda, gunakan pengurus fail, imbas ke PDF, dan sambung ke pelayan lain. Versi percuma berkongsi sehingga **5 folder** dan menyimpan sehingga **10 sambungan pelayan**.<br><br>
 
-Pembelian **Premium Sepanjang Hayat** sekali sahaja (bukan langganan) menambah: **Folder Tanpa Had**, **Sambungan Tanpa Had**, **Penukaran Foto & Video** (kualiti selain Asal), **Penyulitan SMB** (SMB3/AES), **Port Tersuai**, **Mula Kongsi Automatik**, dan **Penyesuaian Peranti**.
+Pembelian **Premium Sepanjang Hayat** sekali sahaja (bukan langganan) menambah: **Folder Tanpa Had**, **Sambungan Tanpa Had**, **Penukaran Foto & Video** (kualiti selain Asal), **Konfigurasi pelayan lanjutan** (port tersuai dan penyulitan SMB3/AES), **Mula Kongsi Automatik**, dan **Penyesuaian Peranti**.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Premium satu langganan? Adakah ia berfungsi pada peranti lain saya?" closed="true" %}}

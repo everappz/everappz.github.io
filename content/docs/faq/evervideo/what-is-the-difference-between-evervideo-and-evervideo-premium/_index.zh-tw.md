@@ -14,43 +14,35 @@ Evervideo 提供免費版（具有一定使用限制）和高級版（具有額�
   {{< ls-card title="" subtitle="預設方案升級介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/upgrade-default.webp" >}}
 {{< /cards >}}
 
-## 選擇您的 Premium 方案
+## 選擇你的 Premium 方案
 
-應用程式的免費版提供一次性買斷應用程式內購買和兩種訂閱選項（1個月和1年），以解除所有限制並升級到 Premium 版本，讓您選擇最好且最優惠的價格。價格可能因您的國家或地區而異。另外請記住，**Family Sharing** 已為所有購買和方案啟用，因此您可以與家庭成員共享 Premium 版本。
+應用程式的免費版提供一次性買斷應用程式內購買和兩種訂閱選項（1個月和1年），以解除所有限制並升級到 Premium 版本，讓你選擇最好且最優惠的價格。價格可能因你的國家或地區而異。另外請記住，**Family Sharing** 已為所有購買和方案啟用，因此你可以與家庭成員共享 Premium 版本。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo 方案選擇介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/plan-select.webp" >}}
 {{< /cards >}}
 
 ## 在 iOS 和 Mac 之間共享購買
-買斷和訂閱在 iOS 和 Mac 之間共享，使用 iCloud 同步此資訊。如果您的 iOS 裝置上有 Premium 版本，請確保安裝了最新版本並啟用了 iCloud。在 iOS 上啟動應用程式，等待一分鐘讓您的購買資訊上傳到 iCloud。
+買斷和訂閱在 iOS 和 Mac 之間共享，使用 iCloud 同步此資訊。如果你的 iOS 裝置上有 Premium 版本，請確保安裝了最新版本並啟用了 iCloud。在 iOS 上啟動應用程式，等待一分鐘讓你的購買資訊上傳到 iCloud。
 
-您也可以嘗試在應用程式設定中點選「還原購買」按鈕。之後，在 Mac 上從 App Store 安裝最新版本的應用程式並啟動它。確保您有網路連接，並且在 Mac 上使用與 iOS 裝置上相同的 iCloud 和 App Store 帳戶。等待一分鐘讓應用程式從 iCloud 下載購買資訊。Premium 版本應該會在您的 Mac 上自動啟用。
+你也可以嘗試在應用程式設定中點選「恢復購買」按鈕。之後，在 Mac 上從 App Store 安裝最新版本的應用程式並啟動它。確保你有網路連接，並且在 Mac 上使用與 iOS 裝置上相同的 iCloud 和 App Store 帳戶。等待一分鐘讓應用程式從 iCloud 下載購買資訊。Premium 版本應該會在你的 Mac 上自動啟用。
 
 ## 在新 iOS 裝置上還原
-要在新裝置上還原購買，只需使用「還原購買」選單。您將看到您的購買清單。如果您看不到所有購買，請檢查裝置是否連接到了用於購買的同一 iTunes 帳戶，並確保 iCloud 已啟用。
+要在新裝置上還原購買，只需使用「恢復購買」選單。你將看到你的購買清單。如果你看不到所有購買，請檢查裝置是否連接到了用於購買的同一 iTunes 帳戶，並確保 iCloud 已啟用。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="購買已還原介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
 {{< /cards >}}
 
-升級應用程式後，您將看到 Premium 狀態介面，其中包含目前購買的詳情。
+升級應用程式後，你將看到 Premium 狀態介面，其中包含目前購買的詳情。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="您正在使用 Premium 介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## 免費試用 Premium
-
-此外，還有一個限時機會「**免費試用 Premium**」。您可以透過「免費試用 Premium」選單存取此功能。只需觀看一個廣告或向朋友推廣應用程式，您就可以在此促銷期間免費解鎖 Premium 版本。這為您提供了無需任何財務承諾即可體驗 Premium 功能的機會。
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="免費試用 Premium 介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
+  {{< ls-card title="" subtitle="你正在使用 Premium 介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
 ## Evervideo 免費版
 
-- 顯示可能打斷您觀看體驗的廣告。
+- 顯示可能打斷你觀看體驗的廣告。
 - 允許建立最多 **10 個播放清單**來整理影片。
 - 支援連接 **3 個雲端服務**。
 - 允許最多 **3 個媒體合集**（播放清單、專輯、藝人或資料夾）的封存（ZIP）。
@@ -101,14 +93,14 @@ Evervideo 提供免費版（具有一定使用限制）和高級版（具有額�
 
 ## 該如何選擇？
 
-如果您剛剛入門或只需要基本的視訊播放功能，**Evervideo 免費版**是一個可靠的選擇。它讓您探索應用程式、播放影片，甚至連接雲端儲存——完全免費。不過，它包含廣告，並有一些功能限制，例如播放清單較少、最愛項目受限以及離線存取受限。
+如果你剛剛入門或只需要基本的視訊播放功能，**Evervideo 免費版**是一個可靠的選擇。它讓你探索應用程式、播放影片，甚至連接雲端儲存——完全免費。不過，它包含廣告，並有一些功能限制，例如播放清單較少、最愛項目受限以及離線存取受限。
 
-另一方面，**Evervideo Premium** 解鎖了完整體驗。您將享受無廣告介面、無限播放清單和佇列支援、完整離線功能、雲端儲存彈性以及進階匯出和個人化選項。對於擁有大型影片資料庫、從多個來源觀看內容或追求更專業、更流暢媒體播放器的使用者來說，這是最佳選擇。
+另一方面，**Evervideo Premium** 解鎖了完整體驗。你將享受無廣告介面、無限播放清單和佇列支援、完整離線功能、雲端儲存彈性以及進階匯出和個人化選項。對於擁有大型影片資料庫、從多個來源觀看內容或追求更專業、更流暢媒體播放器的使用者來說，這是最佳選擇。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="您已購買 Premium 介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-have-purchased-premium.webp" >}}
+  {{< ls-card title="" subtitle="你已購買 Premium 介面" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-have-purchased-premium.webp" >}}
 {{< /cards >}}
 
-如果您追求彈性，請嘗試**月付方案**。如需長期價值，請選擇**年付**或**買斷**升級——兩者均以更優惠的價格提供完整存取權限。
+如果你追求彈性，請嘗試**月付方案**。如需長期價值，請選擇**年付**或**買斷**升級——兩者均以更優惠的價格提供完整存取權限。
 
-無論您選擇什麼，Evervideo 都能為您提供以自己的方式管理和享受影片合集的工具。
+無論你選擇什麼，Evervideo 都能為你提供以自己的方式管理和享受影片合集的工具。

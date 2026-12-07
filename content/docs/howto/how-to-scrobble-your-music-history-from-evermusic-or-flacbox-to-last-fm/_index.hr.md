@@ -20,7 +20,7 @@ readingTime: 2
 {{< ls-author-byline >}}
 
 
-**Ukratko:** I Evermusic i Flacbox imaju ugrađeni Last.fm scrobbling. Povežite svoj račun u odjeljku **Povezivanja**, i svaka pjesma koju pustite automatski se bilježi -- čak i kada ste offline. Postavljanje traje manje od minute.
+**Ukratko:** I Evermusic i Flacbox imaju ugrađeni Last.fm scrobbling. Povežite svoj račun u odjeljku **Veze**, i svaka pjesma koju pustite automatski se bilježi -- čak i kada ste offline. Postavljanje traje manje od minute.
 
 ![Kako scrobblati svoju glazbenu povijest iz Evermusic ili Flacbox na Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_acb5cfbde21649a9841b86e236fd36de~mv2.png)
 
@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Kako aktivirati Last.fm u Evermusic ili Flacbox
 
-1. **Pokrenite** Evermusic ili Flacbox, otvorite odjeljak **Povezivanja** (na iPhone / iPad) ili odjeljak **Sva povezivanja** na Mac.
-2. **Pomaknite se** do odjeljka **Ostale usluge** i dodirnite **Last.fm**.
+1. **Pokrenite** Evermusic ili Flacbox i otvorite **Postavke**.
+2. **Pomaknite se** do odjeljka **Postavke aplikacije** i dodirnite **Last.fm**.
 3. **Unesite** svoje korisničko ime i lozinku za **Last.fm**, zatim dodirnite **Povezati**. Budite mirni, aplikacija ne pohranjuje vaše korisničko ime niti lozinku; sigurno sprema pristupni token u privjesak ključeva uređaja. Ovaj token koristi se za ažuriranje vaše povijesti slušanja putem službenog Last.fm API-ja preko sigurne veze.
 
 ![Kako aktivirati Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Što se događa nakon povezivanja
 
-- Nakon povezivanja, aplikacija će prikazati **posljednjih 10 scrobblanih pjesama** s vašeg Last.fm profila.
+- Nakon povezivanja, zaslon Last.fm prikazuje **Povezano kao** s vašim Last.fm korisničkim imenom i objašnjava kada se pjesma scrobbla: nakon što završi reprodukcija, ako traje najmanje 30 sekundi, ima naslov i ima podatke o izvođaču ili albumu. Prikazuje i gumb **Odspojiti**.
 - Počnite reproducirati bilo koju pjesmu, a aplikacija će **automatski ažurirati vašu povijest slušanja** na Last.fm.
 - **Offline scrobbling**: Ako ste offline, aplikacija pohranjuje vašu povijest reprodukcije lokalno i prenosi je na Last.fm kada se vratite na mrežu.
 
@@ -83,5 +83,5 @@ Da. Evermusic i Flacbox podržavaju Last.fm scrobbling na iPhone, iPad i Mac. Po
 {{% /ls-details %}}
 
 {{% ls-details title="Kako zaustaviti scrobbling bez brisanja Last.fm računa?" closed="true" %}}
-Otvorite odjeljak Povezivanja u Evermusic ili Flacbox i dodirnite Odspojiti pokraj Last.fm. Time se uklanja pristupni token i zaustavlja scrobbling dok vaš Last.fm račun i povijest ostaju netaknuti.
+Otvorite odjeljak Veze u Evermusic ili Flacbox i dodirnite Odspojiti pokraj Last.fm. Time se uklanja pristupni token i zaustavlja scrobbling dok vaš Last.fm račun i povijest ostaju netaknuti.
 {{% /ls-details %}}

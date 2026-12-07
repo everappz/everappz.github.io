@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Penyunting Tag** adalah skrin utama aplikasi Evertag di mana anda boleh melihat dan menyunting metadata fail audio. Buka skrin ini dengan mengetik fail dari bahagian **Fail Tempatan** atau dari mana-mana akaun **storan awan** yang disambungkan.
+**Penyunting Tag** adalah skrin utama aplikasi Evertag di mana anda boleh melihat dan menyunting metadata fail audio. Pada iPhone, ia ialah tab **Penyunting**. Buka skrin ini dengan mengetik fail dari tab **Fail** atau dari mana-mana akaun **storan awan** yang disambungkan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Skrin Penyunting Tag Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag menyediakan dua mod pengeditan:
 
 - **Mod kelompok**  
   - Sunting berbilang fail sekaligus dan terapkan metadata yang dikongsi.  
-  - Untuk mengaktifkan, tatal ke bawah dan ketik **Sunting fail secara serentak**.
+  - Untuk mengaktifkan, tatal ke bawah dan ketik **Edit fail secara serentak**.
 
 ## Mod Fail Tunggal
 
@@ -35,7 +35,7 @@ Secara lalai, aplikasi membuka penyunting tag dalam mod fail tunggal dengan hany
 
 **Tajuk Lagu, Sarikata, Artis Album, Album, Artis, Komposer, Pemain, Genre, Komen, Bit Per Minit, Podcast, Kompilasi, Nombor Cakera, Nombor Lagu, Jumlah Lagu, Penilaian, Tahun**
 
-Untuk mengakses semua tag yang tersedia, tatal ke bawah skrin dan ketik pilihan **Tunjukkan Tag Lanjutan**. Ini akan menukar penyunting ke mod lanjutan, membolehkan anda menyunting lebih daripada **120 medan metadata**, termasuk **Tag MusicBrainz**, **Lirik**, **Penilaian Penasihat**, nilai replay-gain, susunan isih, metadata podcast, dan banyak lagi. Gunakan **Tetapan → Penyunting tag audio → Butang pada skrin utama** untuk sentiasa menghidupkan Tunjukkan Tag Lanjutan secara kekal.
+Untuk mengakses semua tag yang tersedia, tatal ke bawah skrin dan ketik pilihan **Tunjukkan Tag Lanjutan**. Ini akan menukar penyunting ke mod lanjutan, membolehkan anda menyunting lebih daripada **120 medan metadata**, termasuk **Tag MusicBrainz**, **Lirik**, **Penilaian Penasihat**, nilai replay-gain, susunan isih, metadata podcast, dan banyak lagi. Gunakan **Tetapan → Editor tag audio → Butang pada skrin utama** untuk sentiasa menghidupkan Tunjukkan Tag Lanjutan secara kekal.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel Tindakan Bawah" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -50,7 +50,7 @@ Anda boleh memasuki pengeditan kelompok dengan dua cara:
    - Ketik **Pilih**, pilih berbilang fail, dan kemudian ketik **Edit tag audio**.
 
 2. **Dari Penyunting Tag**  
-   - Buka mana-mana fail, tatal ke bawah, dan ketik **Sunting fail secara serentak** untuk memuatkan semua fail dari folder yang sama.
+   - Buka mana-mana fail, tatal ke bawah, dan ketik **Edit fail secara serentak** untuk memuatkan semua fail dari folder yang sama.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Mod Pengeditan Kelompok" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -125,7 +125,7 @@ Nilai disimpan dalam medan penilaian penasihat standard untuk format fail (`rtng
 Untuk menukar kulit album:
 
 1. Ketik **ikon Kamera** dalam karusel karya seni.  
-2. Pilih lokasi imej: Fail Tempatan, Awan, Muat Turun, atau Perpustakaan Foto.  
+2. Pilih lokasi imej: Fail Tempatan, Awan, Muat turun, atau Perpustakaan Foto.  
 3. Pilih imej untuk diterapkan sebagai seni kulit.
 
 {{< cards cols="1">}}
@@ -145,7 +145,7 @@ Pilihan pengeditan tambahan tersedia melalui bar alat di bawah paparan karya sen
 Tindakan ini mengaktifkan enjin carian tag pintar, yang mencari dan mengisi metadata lengkap untuk fail audio anda berdasarkan maklumat yang sedia ada.  
 Aplikasi menggunakan pangkalan data MusicBrainz — salah satu pangkalan data tag paling komprehensif — dengan lebih daripada **50 juta** lagu.
 
-### Cari Kulit Album
+### Cari kulit album
 
 Gunakan metadata untuk mencari karya seni album yang betul di web.  
 
@@ -165,13 +165,13 @@ Anda boleh menyesuaikan cara imej kulit diskalakan dalam tetapan aplikasi.
 
 ### Simpan Karya Seni Album
 
-Tindakan ini menyimpan karya seni album semasa ke folder **Dokumen**, supaya anda boleh menggunakannya semula kemudian.
+Tindakan ini menyimpan karya seni album semasa sebagai fail imej ke folder yang anda pilih, supaya anda boleh menggunakannya semula kemudian.
 
 ### Normalkan Pengekodan
 
 Tindakan ini akan menormalkan pengekodan teks semua tag dalam metadata fail audio. Ini amat berguna jika anda beralih dari PC Windows, di mana fail mungkin menggunakan pengekodan yang berbeza yang muncul sebagai aksara tidak terbaca atau bercelaru pada Mac.
 
-### Carian Tag Manual
+### Cari tag audio secara manual
 
 Cari metadata album secara manual menggunakan pangkalan data MusicBrainz.  
 
@@ -201,7 +201,7 @@ Kosongkan semua medan metadata untuk fail. Berguna apabila memulakan dari awal. 
 
 ## Tetapan Penyunting Tag
 
-Navigasi ke **Tetapan → Penyunting tag audio** untuk menyesuaikan tingkah laku.
+Navigasi ke **Tetapan → Editor tag audio** untuk menyesuaikan tingkah laku.
 
 ### Penskalaan Kulit Album
 
@@ -210,9 +210,9 @@ Pilih cara kulit album sepatutnya diskalakan apabila disimpan ke dalam fail audi
 ### Pilihan Penyimpanan Tag
 
 - **ID3v2.4** — Apabila diaktifkan, aplikasi menyimpan tag dalam format ID3v2.4 apabila mungkin. Nyahaktifkan untuk kembali ke ID3v2.3 yang lebih disokong secara meluas jika tag audio anda tidak dipaparkan dengan betul pada pemain atau peranti lama.
-- **Tag duplikat** — Apabila diaktifkan, medan metadata biasa diduplikasikan ke dalam kedua-dua bahagian tag fail. Ini meningkatkan keserasian dengan pemain audio lama, tetapi dalam kebanyakan kes tidak diperlukan.
+- **Duplikasikan tag** — Apabila diaktifkan, medan metadata biasa diduplikasikan ke dalam kedua-dua bahagian tag fail. Ini meningkatkan keserasian dengan pemain audio lama, tetapi dalam kebanyakan kes tidak diperlukan.
 
-### Pilihan Kemas Kini Metadata Fail Awan
+### Kemas kini fail dalam talian
 
 Anda boleh mengawal cara aplikasi mengemas kini metadata untuk fail audio yang disimpan dalam perkhidmatan awan:
 
@@ -235,6 +235,6 @@ Pilih apa yang berlaku pada salinan yang dimuat turun secara tempatan bagi fail 
 - **Jangan padam fail yang dimuat turun**  
   Simpan fail yang dimuat turun pada peranti anda selepas menyunting.
 
-### Butang Skrin Utama
+### Butang pada skrin utama
 
-Sesuaikan tindakan yang muncul pada skrin utama penyunting tag (Carian automatik tag audio, Carian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalkan pengekodan, Padam tag audio). Anda juga boleh beralih **Tunjukkan tag lanjutan** dan **Sunting fail secara serentak** supaya penyunting sentiasa dibuka dalam mod pilihan anda.
+Sesuaikan tindakan yang muncul pada skrin utama penyunting tag (Carian automatik tag audio, Carian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalkan pengekodan, Padam tag audio). Anda juga boleh beralih **Tunjukkan tag lanjutan** dan **Edit fail secara serentak** supaya penyunting sentiasa dibuka dalam mod pilihan anda.

@@ -1,7 +1,7 @@
 ---
 title: "Zdieľanie"
 date: 2026-08-20
-description: "Zistite, ako funguje zdieľanie v Everdisku: ťuknutím na Start premeníte svoj iPhone alebo iPad na bezdrôtový disk, vyberiete, čo zdieľať (súbory, priečinky, fotografie a hudbu), spustíte päť serverov (DLNA, HTTP, WebDAV, SMB, FTP), zašifrujete pripojenie SMB pomocou SMB3 (AES), prečítate si adresy na pripojenie, uvidíte, kto je pripojený, a udržíte zdieľanie bežať cez Wi-Fi alebo USB kábel."
+description: "Zistite, ako funguje zdieľanie v Everdisku: ťuknutím na Spustiť premeníte svoj iPhone alebo iPad na bezdrôtový disk, vyberiete, čo zdieľať (súbory, priečinky, fotografie a hudbu), spustíte päť serverov (DLNA, HTTP, WebDAV, SMB, FTP), zašifrujete pripojenie SMB pomocou SMB3 (AES), prečítate si adresy na pripojenie, uvidíte, kto je pripojený, a udržíte zdieľanie bežať cez Wi-Fi alebo USB kábel."
 keywords: ["zdieľanie Everdisk", "bezdrôtový disk iPhone", "spustenie zdieľania", "zdieľanie súborov iPhone", "zdieľanie fotografií cez sieť", "DLNA HTTP WebDAV FTP", "čo zdieľať", "ako sa pripojiť", "nechať aplikáciu otvorenú", "zdieľanie cez Wi-Fi alebo USB kábel"]
 tags: ["everdisk", "guide", "sharing"]
 readingTime: 9
@@ -14,8 +14,8 @@ Karta **Zdieľanie** je srdcom Everdisku. Práve tu premeníte svoj iPhone alebo
 
 V strede obrazovky Zdieľanie je veľké okrúhle tlačidlo.
 
-- Ťuknutím na **Start** naraz zapnete všetky povolené servery. Tlačidlo najprv zobrazí **Starting...** a po spustení zdieľania **Stop**.
-- Ťuknutím na **Stop** všetko opäť vypnete. Pripojené zariadenia sa odpoja.
+- Ťuknutím na **Spustiť** naraz zapnete všetky povolené servery. Tlačidlo najprv zobrazí **Spúšťa sa…** a po spustení zdieľania **Zastaviť**.
+- Ťuknutím na **Zastaviť** všetko opäť vypnete. Pripojené zariadenia sa odpoja.
 
 Kým zdieľanie beží, vaše vybrané súbory, fotografie a hudba sú dostupné pre každé zariadenie v rovnakej sieti, ktoré sa pripojí niektorou z piatich metód uvedených nižšie.
 
@@ -31,7 +31,7 @@ Než začnete, ťuknite na hlavičku **Čo zdieľať** a otvoria sa tri skupiny.
 - Ťuknutím na **Pridať priečinok** zdieľate priečinok z ktorejkoľvek časti vášho zariadenia, alebo cez **Pridať súbor** zdieľate jednotlivé súbory.
 - Každá zdieľaná položka má tlačidlo **Informácie** a tlačidlo **Zastaviť zdieľanie**.
 
-**Fotografie a videá**
+**Fotky a videá**
 
 - Zapnite **Povoliť prístup k celej knižnici fotiek**, aby ste zdieľali celú svoju knižnicu fotografií a videí, alebo
 - ťuknite na **Pridať fotky** a ručne vyberte len tie fotografie a videá, ktoré chcete zdieľať.
@@ -58,7 +58,7 @@ Podrobné pokyny na pripojenie pre každý typ nájdete v časti [Pripojenie va�
 
 ## Ako sa pripojiť a adresy na pripojenie
 
-Keď ťuknete na Start, sekcia **Ako sa pripojiť** zobrazí kartu pre každý aktívny server s presnou **adresou**, ktorú zadáte na druhom zariadení. Každú adresu je jednoduché skopírovať - ťuknutím ju skopírujete, tlačidlom **Zdieľať** ju odošlete alebo tlačidlom **info (ⓘ)** zobrazíte podrobné pokyny pre daný protokol.
+Keď ťuknete na Spustiť, sekcia **Ako sa pripojiť** zobrazí kartu pre každý aktívny server s presnou **adresou**, ktorú zadáte na druhom zariadení. Každú adresu je jednoduché skopírovať - ťuknutím ju skopírujete, tlačidlom **Zdieľať** ju odošlete alebo tlačidlom **info (ⓘ)** zobrazíte podrobné pokyny pre daný protokol.
 
 - Karta DLNA zobrazuje adresu s popisom zariadenia, ktorá končí na `/device-desc.xml`, pre prehrávače, ktoré ju vyžadujú.
 - Keď je vaše zariadenie pripojené k Macu káblom, objaví sa ďalšia adresa s odznakom **Pripojenie cez kábel**, ktorá používa názov `.local` vášho zariadenia.
@@ -80,7 +80,7 @@ Zdieľanie môže bežať v dvoch situáciách:
 - **Cez Wi-Fi** - vaše zariadenie a ostatné zariadenia sú v rovnakej sieti Wi-Fi.
 - **Cez USB kábel** - vaše zariadenie je pripojené k **Macu** káblom, a to aj vtedy, keď žiadne Wi-Fi vôbec nie je. Toto je rýchlejšie než Wi-Fi a funguje aj v lietadle, v hoteli alebo v uzamknutej sieti.
 
-Ak nie je k dispozícii ani Wi-Fi, ani kábel, tlačidlo **Start** je neaktívne a objaví sa poznámka **Žiadne Wi-Fi pripojenie**. Ak sa počas zdieľania spojenie preruší, Everdisk zdieľanie automaticky zastaví a upozorní vás. Ťuknutím na tlačidlo info pri ktorejkoľvek z týchto poznámok získate úplné vysvetlenie.
+Ak nie je k dispozícii ani Wi-Fi, ani kábel, tlačidlo **Spustiť** je neaktívne a objaví sa poznámka **Žiadne Wi-Fi pripojenie**. Ak sa počas zdieľania spojenie preruší, Everdisk zdieľanie automaticky zastaví a upozorní vás. Ťuknutím na tlačidlo info pri ktorejkoľvek z týchto poznámok získate úplné vysvetlenie.
 
 ## Nechajte aplikáciu otvorenú
 

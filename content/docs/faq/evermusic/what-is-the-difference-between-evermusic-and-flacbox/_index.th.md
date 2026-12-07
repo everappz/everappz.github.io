@@ -22,18 +22,18 @@ Evermusic และ Flacbox เป็นเครื่องเล่นเพ�
 | **ฟอร์แมตที่รองรับ** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR และอื่นๆ | ทุกอย่างที่ Evermusic เล่นได้ บวกกับ DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) และทุกฟอร์แมตที่ถอดรหัสด้วย FFmpeg ได้ (50 กว่าฟอร์แมต) |
 | **เพลง Tracker / MOD** | ไม่ | ใช่: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **การเล่นต่อเนื่องไร้ช่องว่างอย่างแท้จริง** | ใช่ | ไม่ |
-| **การเล่นแบบเฟดสลับ** | ใช่ ปรับได้ตั้งแต่ 1 ถึง 30 วินาที | ไม่ |
+| **การเล่นต่อเนื่องแบบครอสเฟด** | ใช่ ปรับได้ตั้งแต่ 1 ถึง 30 วินาที | ไม่ |
 | **เสียงเชิงพื้นที่** | ใช่ | ไม่ |
 | **ระดับเสียง (Pitch) และจังหวะ (Tempo)** | อัลกอริทึม time-pitch (time-domain, spectral, varispeed) | ปรับระดับเสียงและจังหวะแยกอิสระผ่านเอนจิน BASS |
-| **เอฟเฟกต์เสียงเรียลไทม์** | Reverb, Delay, Distortion, Compressor, Crossfeed, การปรับระดับเสียง | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, การปรับระดับเสียง |
+| **เอฟเฟกต์เสียงเรียลไทม์** | Reverb, Delay, Distortion, Compressor, Crossfeed, การปรับระดับเสียงให้เป็นมาตรฐาน | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, การปรับระดับเสียงให้เป็นมาตรฐาน |
 | **ห่วงโซ่ DSP** | ไม่มี | 14 ฟิลเตอร์ที่จัดลำดับใหม่ได้: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **ตัวแสดงภาพเพลง (Visualizer)** | ใช่ | ใช่ |
-| **การปรับระดับเสียง (EBU R128)** | ใช่ | ใช่ |
+| **การปรับระดับเสียงให้เป็นมาตรฐาน (EBU R128)** | ใช่ | ใช่ |
 | **อีควอไลเซอร์ 10 แบนด์ + นำเข้า/ส่งออกพรีเซ็ต** | ใช่ | ใช่ |
 | **อัตราสุ่มตัวอย่างเอาต์พุต ช่องสัญญาณ โหมดผสม** | ใช่ | ใช่ พร้อมการตั้งค่าระยะเวลา IO buffer ที่ต้องการเพิ่มเติม |
 | **การควบคุมความเร็วการเล่น** | ใช่ | ใช่ |
-| **พื้นที่จัดเก็บบนคลาวด์** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ |
-| **มีเดียเซิร์ฟเวอร์** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
+| **ที่เก็บข้อมูลบนคลาวด์** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ |
+| **เซิร์ฟเวอร์สื่อ** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
 | **คอมพิวเตอร์และ NAS** | SMB, WebDAV, DLNA, FTP, SFTP, NFS; รองรับ QNAP, Synology Drive, Nextcloud, WD My Cloud Home โดยตรง | SMB, WebDAV, DLNA, FTP, SFTP, NFS; รองรับ QNAP, Synology Drive, Nextcloud, WD My Cloud Home โดยตรง |
 | **USB, ในเครื่อง และ Wi-Fi** | การ์ด SD และไดรฟ์ USB (SanDisk iXpand), iTunes File Sharing, การถ่ายโอนผ่าน Wi-Fi | การ์ด SD และไดรฟ์ USB (SanDisk iXpand), iTunes File Sharing, การถ่ายโอนผ่าน Wi-Fi |
 | **การนำเข้าคลังเพลง Apple Music / iTunes** | ใช่ | ไม่ |
@@ -67,9 +67,9 @@ Evermusic และ Flacbox เป็นเครื่องเล่นเพ�
 
 ทั้งสองแอปประมวลผลเอฟเฟกต์แบบเรียลไทม์กับทุกสิ่งที่คุณเล่น รวมถึงสตรีมบนคลาวด์และวิทยุอินเทอร์เน็ต โดยไม่มีการเข้ารหัสใหม่
 
-**Evermusic** มาพร้อมเอฟเฟกต์ 6 แบบ ที่สร้างบน Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed และการปรับระดับเสียง
+**Evermusic** มาพร้อมเอฟเฟกต์ 6 แบบ ที่สร้างบน Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed และการปรับระดับเสียงให้เป็นมาตรฐาน
 
-**Flacbox** มาพร้อมเอฟเฟกต์ 11 แบบ ซึ่งส่วนใหญ่ทำงานบนเอนจิน BASS™ พร้อมการควบคุมพารามิเตอร์เชิงลึกในแต่ละเอฟเฟกต์: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed และการปรับระดับเสียง หากคุณชอบปั้นแต่งเสียงของคุณ Flacbox มีแร็กเอฟเฟกต์ที่ใหญ่กว่าและมีความสามารถมากกว่า
+**Flacbox** มาพร้อมเอฟเฟกต์ 11 แบบ ซึ่งส่วนใหญ่ทำงานบนเอนจิน BASS™ พร้อมการควบคุมพารามิเตอร์เชิงลึกในแต่ละเอฟเฟกต์: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed และการปรับระดับเสียงให้เป็นมาตรฐาน หากคุณชอบปั้นแต่งเสียงของคุณ Flacbox มีแร็กเอฟเฟกต์ที่ใหญ่กว่าและมีความสามารถมากกว่า
 
 ## ห่วงโซ่ DSP
 
@@ -81,7 +81,7 @@ Evermusic และ Flacbox เป็นเครื่องเล่นเพ�
 
 ทั้งสองแอปมีตัวแสดงภาพเพลงแบบเรียลไทม์เต็มจอที่ตอบสนองต่อเสียงของคุณแบบสด พร้อมคลังพรีเซ็ตขนาดใหญ่ที่คุณเลือกได้เองหรือปล่อยให้หมุนเวียนไป มันทำงานบน iPhone, iPad และ Mac
 
-## การปรับระดับเสียง
+## การปรับระดับเสียงให้เป็นมาตรฐาน
 
 ทั้ง **Evermusic** และ **Flacbox** มีการปรับระดับเสียงตามความดังโดยใช้มาตรฐาน EBU R128 (ITU-R BS.1770) ต่างจาก ReplayGain ตรงที่ไม่ต้องใช้แท็กและไม่แก้ไขไฟล์ของคุณ จึงคงระดับเสียงของแทร็กให้สม่ำเสมอแม้แต่บนสตรีมคลาวด์และวิทยุอินเทอร์เน็ต
 
@@ -93,14 +93,14 @@ Evermusic และ Flacbox เป็นเครื่องเล่นเพ�
 
 ## การควบคุมเอาต์พุต
 
-ทั้งสองแอปให้คุณเลือกอัตราสุ่มตัวอย่างเอาต์พุตแบบกำหนดเอง กำหนดค่าช่องสัญญาณเอาต์พุต และเลือกโหมดเอาต์พุตแบบค่าเริ่มต้นหรือแบบผสม Flacbox เพิ่มการตั้งค่าระยะเวลา IO buffer ที่ต้องการเพื่อการควบคุม low-latency ที่ละเอียดกว่า สอดคล้องกับการเน้นออดิโอไฟล์ของมัน ทั้งสองมีอีควอไลเซอร์กราฟิก 10 แบนด์พร้อมพรีเซ็ต การขยายสัญญาณพรีแอมป์ และการนำเข้าและส่งออกพรีเซ็ต
+ทั้งสองแอปให้คุณเลือกอัตราสุ่มตัวอย่างเอาต์พุตแบบกำหนดเอง กำหนดค่าช่องสัญญาณเอาต์พุต และเลือกโหมดเอาต์พุตแบบค่าเริ่มต้นหรือแบบผสม Flacbox เพิ่มการตั้งค่าระยะเวลา IO buffer ที่ต้องการเพื่อการควบคุม low-latency ที่ละเอียดกว่า สอดคล้องกับการเน้นออดิโอไฟล์ของมัน ทั้งสองมีอีควอไลเซอร์กราฟิก 10 แบนด์พร้อมพรีเซ็ต การขยายสัญญาณปรีแอมป์ และการนำเข้าและส่งออกพรีเซ็ต
 
 ## การเชื่อมต่อ (เหมือนกันทั้งสองแอป)
 
 เนื่องจาก Evermusic และ Flacbox ใช้ชั้นการเชื่อมต่อเดียวกัน สิ่งเหล่านี้จึงทำงานเหมือนกันในทั้งสองแอป:
 
-- **พื้นที่จัดเก็บบนคลาวด์:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ
-- **มีเดียเซิร์ฟเวอร์:** Plex, Subsonic, Navidrome, Jellyfin และ Emby
+- **ที่เก็บข้อมูลบนคลาวด์:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud และอื่นๆ
+- **เซิร์ฟเวอร์สื่อ:** Plex, Subsonic, Navidrome, Jellyfin และ Emby
 - **คอมพิวเตอร์และ NAS:** SMB, WebDAV, DLNA, FTP, SFTP และ NFS พร้อมการรองรับ QNAP, Synology Drive, Nextcloud และ WD My Cloud Home โดยตรง
 - **USB, ในเครื่อง และ Wi-Fi:** การ์ด SD และแฟลชไดรฟ์ USB ผ่านตัวอ่านอย่าง SanDisk iXpand, iTunes File Sharing และการถ่ายโอนไร้สายผ่าน Wi-Fi
 - **การแคสต์และรถยนต์:** Apple CarPlay, AirPlay และ Google Chromecast
@@ -150,7 +150,7 @@ Flacbox ทั้งสองแอปเล่น FLAC ได้ แต่ Flac
 {{% /ls-details %}}
 
 {{% ls-details title="แอปไหนมีเอฟเฟกต์เสียงและห่วงโซ่ DSP มากกว่ากัน?" closed="true" %}}
-Flacbox Evermusic มีเอฟเฟกต์ 6 แบบ (Reverb, Delay, Distortion, Compressor, Crossfeed และการปรับระดับเสียง) ส่วน Flacbox มีเอฟเฟกต์ 11 แบบ (เพิ่ม Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation และ Multi-tap echo) บวกกับห่วงโซ่ DSP 14 ฟิลเตอร์ที่สร้างเองได้ ห่วงโซ่ DSP เป็นของ Flacbox เท่านั้น
+Flacbox Evermusic มีเอฟเฟกต์ 6 แบบ (Reverb, Delay, Distortion, Compressor, Crossfeed และการปรับระดับเสียงให้เป็นมาตรฐาน) ส่วน Flacbox มีเอฟเฟกต์ 11 แบบ (เพิ่ม Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation และ Multi-tap echo) บวกกับห่วงโซ่ DSP 14 ฟิลเตอร์ที่สร้างเองได้ ห่วงโซ่ DSP เป็นของ Flacbox เท่านั้น
 {{% /ls-details %}}
 
 {{% ls-details title="ทั้งสองแอปรองรับบริการคลาวด์ มีเดียเซิร์ฟเวอร์ และ CarPlay เดียวกันหรือไม่?" closed="true" %}}

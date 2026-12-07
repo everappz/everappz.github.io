@@ -20,14 +20,14 @@ På den här skärmen kan du ansluta olika källor som innehåller dina ljudfile
 
 ## Snabbåtkomst
 
-Längst upp på Anslutningsskärmen hittar du en lista för **Snabbåtkomst**. Varje molnmapp som du lägger till i favoriter — även en som är begravd flera nivåer djupt — visas här så att du kan hoppa till den utan att navigera genom överordnade mappar varje gång.
+Längst upp på fliken Filer hittar du en lista **Snabb åtkomst**. Varje molnmapp som du lägger till i favoriter — även en som är begravd flera nivåer djupt — visas här så att du kan hoppa till den utan att navigera genom överordnade mappar varje gång.
 
 ## Anslut till molnlagring
 
-- Öppna fliken 'Anslutningar'
-- Välj 'Anslut till molnlagring' från menyn
+- Öppna fliken 'Filer' (på iPad och Mac, använd avsnittet Anslutningar i sidofältet)
+- Välj 'Anslut en molnlagring' från menyn
 - Välj en molnlagringstjänst från listan
-- Ange dina uppgifter och tryck på 'Färdig.'
+- Ange dina uppgifter och tryck på 'Klar.'
 
 Om du stöter på problem, kontrollera din internetanslutning och inloggning/lösenord.  
 I Premium-versionen av appen kan du lägga till ett obegränsat antal tjänster.
@@ -66,11 +66,11 @@ Du kan också ansluta din dator, personliga NAS eller andra nätverksenheter med
 
 ## Anslut till dator med SMB
 
-- Tryck på "Anslut till molnlagring" → SMB.
+- Tryck på "Anslut en molnlagring" → SMB.
 - Ange datorns IP-adress och namnet på den delade mappen i URL-fältet med formatet smb://dator-ip-adress/delad-mappnamn
-- Välj protokollversion: Auto, SMB1, SMB2
+- Välj protokollversion: Automatisk version, SMB1, SMB2
 - Ange inloggning och lösenord (om nödvändigt)
-- Tryck på "Färdig."
+- Tryck på "Klar."
 
 Om din anslutning är framgångsrik ser du den anslutna lagringen i avsnittet "Molnlagring."  
 En fullständig handledning om hur du ansluter din Mac eller PC med SMB finns tillgänglig [här](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -86,7 +86,7 @@ En fullständig handledning om hur du ansluter NAS med WebDAV-protokollet finns 
 Det här avsnittet visar alla enheter i ditt lokala nätverk som du kan ansluta till via applikationen.  
 För att upprätta en anslutning med en enhet, följ dessa steg:
 
-- Öppna appen och gå till avsnittet "Tillgängliga enheter."
+- Öppna appen, gå till fliken "Filer" och tryck på "Tillgängliga enheter" i avsnittet "Lokalt nätverk".
 - Tryck på den enhet du vill ansluta till från listan.
 - Om nödvändigt, ange dina inloggningsuppgifter för att slutföra anslutningen.
 
@@ -98,8 +98,8 @@ Här är en steg-för-steg-guide om hur du använder Wi-Fi Drive.
 
 ## Aktivera Wi-Fi Drive
 
-- Öppna applikationen och gå till fliken "Anslutningar."
-- Välj "Anslut via Wi-Fi" för att komma åt Wi-Fi Drive-huvudskärmen.
+- Öppna applikationen och gå till fliken "Filer."
+- Välj "Anslut med Wi-Fi" i avsnittet "Dator" (eller tryck på Wi-Fi-knappen i det övre vänstra hörnet) för att komma åt Wi-Fi Drive-huvudskärmen.
 - Tryck på "Starta Wi-Fi Drive" för att aktivera Wi-Fi Drive.
 
 ## Kom åt Wi-Fi Drive på din dator
@@ -126,11 +126,11 @@ Detaljerade instruktioner om hur du använder iTunes File Sharing finns tillgän
 
 ## Anslut ett USB-flashkort
 
-Om du har ett SD-kort eller USB-minne kan du ansluta det med en Lightning- eller USB-C-kortläsare på iPhone/iPad, eller ansluta det direkt till en Mac. Appen stödjer för närvarande Apple-certifierade kortläsare. Vi har detaljerade instruktioner om hur du ansluter ett USB-flashkort till din iPhone eller iPad och hanterar filer på det, tillgängliga [här](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Anslutna enheter visas i avsnittet **Externa tillbehör** på Anslutningsskärmen.
+Om du har ett SD-kort eller USB-minne kan du ansluta det med en Lightning- eller USB-C-kortläsare på iPhone/iPad, eller ansluta det direkt till en Mac. Appen stödjer för närvarande Apple-certifierade kortläsare. Vi har detaljerade instruktioner om hur du ansluter ett USB-flashkort till din iPhone eller iPad och hanterar filer på det, tillgängliga [här](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). För att öppna enhetens innehåll, använd "Öppna filerna...", "Öppna mapparna..." eller "Anslut en mapp" i avsnittet **Filer på den här iPhone/iPad/Mac** på fliken Filer.
 
 ## Filhanterare
 
-När du har anslutit en molnlagringstjänst, tryck på dess ikon för att visa alla tillgängliga filer och mappar. Du kan använda den inbyggda filhanteraren för att arbeta med dessa filer — ladda ner, byta namn, flytta och mer. När du startar en nedladdning visas filen i överföringskön. För att visa överföringskön, gå till fliken "Lokala filer" och tryck på de roterande pilarna i det övre vänstra hörnet. Alla nedladdade filer och mappar finns tillgängliga i avsnittet "Lokala filer."
+När du har anslutit en molnlagringstjänst, tryck på dess ikon för att visa alla tillgängliga filer och mappar. Du kan använda den inbyggda filhanteraren för att arbeta med dessa filer — ladda ner, byta namn, flytta och mer. När du startar en nedladdning visas filen i överföringskön. För att visa överföringskön, gå till "Inställningar" → "Filhanterare" → "Filöverföringsuppgifter", eller tryck på knappen "Filöverföringar" som visas i navigeringsfältet medan överföringar pågår. Alla nedladdade filer och mappar finns tillgängliga i avsnittet "Filer i den här appen" på fliken "Filer".
 
 ## Övre verktygsfält
 
@@ -143,7 +143,7 @@ Det övre verktygsfältet, bekvämt placerat under navigeringsfältet, erbjuder 
 När du öppnar en mapp i appen hittar du en praktisk uppsättning åtgärder tillgängliga genom att trycka på "..."-knappen i det övre högra hörnet av skärmen.  
 Här är en genomgång av dessa åtgärder:
 
-- **Välja**: Aktivera filurvalläge. Det här läget gör att du kan välja en eller flera filer i mappen, vilket gör det enkelt att utföra åtgärder på valda objekt.
+- **Välj**: Aktivera filurvalläge. Det här läget gör att du kan välja en eller flera filer i mappen, vilket gör det enkelt att utföra åtgärder på valda objekt.
 - **Ny mapp**: Skapa en ny mapp i den aktuella mappen. Den här funktionen låter dig organisera dina filer och hålla ditt bibliotek välstrukturerat.
 - **Ladda upp filer**: Ladda upp filer från din enhet till onlinemappen. Den här åtgärden låter dig överföra filer till molnet eller servern, vilket gör dem tillgängliga från var som helst.
 - **Sök**: Sök efter specifika filer i den aktuella mappen. Det här är särskilt användbart för att snabbt hitta specifika objekt i en stor samling.
@@ -158,7 +158,7 @@ Här är en genomgång av dessa åtgärder:
 
 När du behöver hantera flera filer i din molnlagring i den här appen kan du använda urvalläget för att effektivisera dina åtgärder. Följ dessa steg för effektiv filhantering:
 
-- **Aktivera urvalläge**: Öppna appen på din enhet och navigera till avsnittet som innehåller din molnlagring. Leta efter "..."-knappen (ellips) i det övre högra hörnet. Tryck på den och välj menyalternativet "Välja" för att aktivera urvalläge.
+- **Aktivera urvalläge**: Öppna appen på din enhet och navigera till avsnittet som innehåller din molnlagring. Leta efter "..."-knappen (ellips) i det övre högra hörnet. Tryck på den och välj menyalternativet "Välj" för att aktivera urvalläge.
 - **Välj filer**: Du märker att kryssrutor visas bredvid varje fil eller mapp i listan. Välj en eller flera filer eller mappar genom att trycka på kryssrutorna bredvid dem.
 - **Utför olika åtgärder**: När du har valt de filer eller mappar du vill hantera, har du tillgång till flera åtgärder anpassade efter dina behov:
 

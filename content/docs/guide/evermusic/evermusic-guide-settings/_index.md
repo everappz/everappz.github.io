@@ -53,10 +53,6 @@ You can also tap **Restore Purchases** in app settings. Afterwards, install the 
 
 To restore your purchase on a new device, use **Purchases → Restore Purchases**. You will see the list of your purchases. If anything is missing, verify that the device is connected to the same iTunes account that was used to make the purchases and that iCloud is enabled.
 
-### Try Premium for Free
-
-You can upgrade to the Premium version for free for a limited time using this menu. Watch a short advertisement or share the app with friends to unlock Premium temporarily.
-
 ### Purchases
 
 Restore previous purchases from this menu. If you encounter activation errors, try enabling the **Restore Purchases at App Launch** option.
@@ -81,28 +77,28 @@ This sub-section contains general playback queue, audio output, and state-saving
 
 Specifies the audio player’s behavior when a track finishes playback:
 
-- **Repeat All** – loops all tracks in your player queue.
-- **Repeat One** – repeats only the current track.
-- **Repeat Stop** – pauses playback when the current track ends.
-- **Repeat None** – lets your queue play through without repeating.
+- **Repeat: All** – loops all tracks in your player queue.
+- **Repeat: One** – repeats only the current track.
+- **Repeat: Stop** – pauses playback when the current track ends.
+- **Repeat: Deactivated** – lets your queue play through without repeating.
 
 #### Shuffle Mode
 
-Plays the tracks in a randomized order. This actually shuffles the queue and plays tracks one by one in the new order. Available values: **Shuffle off** and **Shuffle on**.
+Plays the tracks in a randomized order. This actually shuffles the queue and plays tracks one by one in the new order. Available values: **Shuffle: Deactivated** and **Shuffle: Activated**.
 
-#### Audio Processor
+#### Playback Engine
 
-Possible values: **AVFoundation** and **CoreAudio**. By default, AVFoundation is used. Due to a known issue with AVFoundation on iOS 17.0–17.6, crossfade playback and the audio equalizer cannot be used at the same time. To enjoy both crossfade and the equalizer on those iOS versions, switch to the CoreAudio audio processor.
+Possible values: **Standard** (AVFoundation) and **Sound FX** (CoreAudio). By default, the Standard engine is used. Crossfade playback, spatial audio, and the audio pitch algorithm work only with Standard. Gapless playback, audio effects, pitch correction, and the audio output sample rate and number of channels work only with Sound FX. When you turn on crossfade or gapless playback, the app switches to the engine that supports it. The audio equalizer works with both engines, but on iPhone and iPad with iOS 17.0–17.6 it cannot be used together with crossfade because of a known iOS issue: turning one on turns the other off.
 
-If you experience issues with gapless playback using AVFoundation, try CoreAudio as well. The only limitations of CoreAudio are internet streaming of some radio stations and certain audio formats, since it does not support every system audio format (such as M4A and a few others).
+The only limitations of Sound FX are internet streaming of some radio stations and certain audio formats, since it does not support every system audio format (such as M4A and a few others).
 
 #### Audio Output Sample Rate
 
-Set the audio output sample rate from 8 KHz to 384 KHz. This option is available only when the CoreAudio processor is selected.
+Set the audio output sample rate from 8 KHz to 384 KHz. This option is available only when the Sound FX playback engine is selected.
 
 #### Audio Output Number of Channels
 
-Set the audio output number of channels — **MONO** or **STEREO**. This option is available only when the CoreAudio processor is selected.
+Set the audio output number of channels — **MONO** or **STEREO**. This option is available only when the Sound FX playback engine is selected.
 
 #### Audio Pitch Algorithm
 
@@ -110,7 +106,7 @@ Choose the algorithm used for pitch correction. Available values are **Time Doma
 
 #### Spatial Audio
 
-Spatial audio uses psychoacoustic methods to create a more immersive audio experience on supported headphones and speaker arrangements. Possible values: **Deactivated**, **Mono and Stereo**, **Multichannel**, **Mono Stereo Multichannel**.
+Spatial audio uses psychoacoustic methods to create a more immersive audio experience on supported headphones and speaker arrangements. Possible values: **Deactivated**, **Mono and Stereo**, **Multichannel**, **Mono, Stereo, and Multichannel**.
 
 #### Audio Output Mode
 
@@ -120,9 +116,9 @@ Available on iOS only. Lets you enable mixed mode so audio from this application
 
 Ensures the application saves and restores the playback position for songs in your music library.
 
-#### Save Audio Player State
+#### Save Playback Queue
 
-Saves the audio player state before closing the application, making it easy to resume from where you left off.
+Saves the playback queue before closing the application, making it easy to resume from where you left off.
 
 Once both of these features are enabled, open any folder, album, artist, or genre. You will see a **Continue Playback** action at the top of the screen, along with the last saved song and playback position. Tap **Continue Playback** to restore. To resume playback for an individual file, simply tap that file.
 
@@ -142,9 +138,9 @@ Choose the scrolling style for album covers on the audio player screen.
 
 Enable extra elements on the audio player screen. **Audio Format Info** displays the now-playing track’s technical info above the artwork; **Audio Volume Slider** shows the audio output slider below the playback controls.
 
-#### Main Screen Actions
+#### Actions on the Main Screen
 
-Configure which buttons are visible on the main audio player screen. Available options include Repeat and Shuffle Mode, Next and Previous Song, Skip Time, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Speed, Add Bookmark, Add to Favorites, Comments, and more.
+Configure which buttons are visible on the main audio player screen. Available options include Repeat and Shuffle Mode, Next Track and Previous Track, Skip Time, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Speed, Add Bookmark, Add to Favorites, Lyrics, and more.
 
 #### Playback Controls on the Lock Screen
 
@@ -168,7 +164,7 @@ When enabled, a direct URL is used to load the song if the server supports it. T
 
 #### Optimize File Loading
 
-When enabled, the system optimizes song loading for the AVFoundation audio processor, which can improve playback stability. The app uses the technology described [here](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+When enabled, the system optimizes song loading for the Standard playback engine, which can improve playback stability. The app uses the technology described [here](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Audio Equalizer
 
@@ -184,11 +180,11 @@ Adjust the audio player playback speed. For more precise control, enable the pre
 
 ### Crossfade Playback
 
-Crossfade allows songs to flow seamlessly in a continuous mix — the next song starts playing a few seconds before the current one finishes. Crossfade is not available for AirPlay and Google Chromecast. On this screen, choose how long the current and next song play simultaneously. If you experience issues with crossfade and the audio equalizer at the same time, switch the audio processor as described above.
+Crossfade allows songs to flow seamlessly in a continuous mix — the next song starts playing a few seconds before the current one finishes. Crossfade is not available for AirPlay and Google Chromecast. On this screen, choose how long the current and next song play simultaneously. Crossfade works only with the Standard playback engine, and on iOS 17.0–17.6 it cannot be used together with the audio equalizer (see **Playback Engine** above).
 
 ### Gapless Playback
 
-Gapless playback ensures that songs play without any interruption or silence in between. It is perfect for classical music, live recordings, and concept albums. If you have issues with gapless playback, switch the audio processor as described above.
+Gapless playback ensures that songs play without any interruption or silence in between. It is perfect for classical music, live recordings, and concept albums. Gapless playback works only with the Sound FX playback engine. Turning it on switches the engine to Sound FX and turns off crossfade.
 
 ### Playback Cache
 
@@ -202,57 +198,53 @@ Enable a timer to stop playback after a specified timeout. For more precise cont
 
 Music library settings — automatic sync, metadata reading, album cover loading, playlists, recents, and favorites — live here.
 
-### Metadata Reading
+### Metadata Scan
 
 When you add tracks to the library, the metadata reader processes them in the background and organizes them by Artist, Album, Genre, and Composer. You can adjust how fast metadata is read to load data faster (at the cost of more battery). You can also disable the metadata reader entirely and show file names instead of tag information.
 
 The metadata reader only updates the music library database; it does not alter files stored in your cloud account or local storage. If you need to edit audio file metadata, use the built-in tags editor via the corresponding action in the options menu.
 
-When **Metadata Reading in the Background** is on, the reader continues working in background mode. If the app uses too much energy during playback, iOS may suspend it.
+When **Background Scan** is on, the reader continues working in background mode. If the app uses too much energy during playback, iOS may suspend it.
 
-If you have a large music collection, it is advisable to perform metadata synchronization on the desktop version of the application. You can then transfer the synchronized music library to iOS using the **Backup & Restore** feature.
+If you have a large music collection, it is advisable to perform metadata synchronization on the desktop version of the application. You can then transfer the synchronized music library to iOS using the **Backup and Restore** feature.
 
-When **Normalize Metadata Encoding** is enabled, the app automatically normalizes the encoding of metadata for all songs. This fixes issues where audio tag encoding is broken (for example after editing files on a Windows PC) and prevents incorrect characters from appearing in track information.
+When **Normalize Encoding of Metadata** is enabled, the app automatically normalizes the encoding of metadata for all songs. This fixes issues where audio tag encoding is broken (for example after editing files on a Windows PC) and prevents incorrect characters from appearing in track information.
 
 **Reload Metadata** flags every file in your music library as having missing metadata, which causes the metadata reader to refresh every record.
 
-**Start Metadata Reading** triggers the metadata reader manually. Progress is shown below the action.
+**Start Metadata Scan** triggers the metadata reader manually. Progress is shown below the action.
 
-### Online Synchronization
+### Cloud Storage Scan
 
-Automatic online music sync adds tracks from connected cloud services to the music library automatically. To enable it, open the music library settings and select sync folders.
+Automatic online music sync adds tracks from connected cloud services to the music library automatically. To enable it, open **Cloud Storage Scan** in the library settings and select **Cloud Folders**.
 
-With this option enabled, the application scans the selected folders, identifies supported audio files, and adds them to your library. Start or stop synchronization with the corresponding menu action.
+With this option enabled, the application scans the selected folders, identifies supported audio files, and adds them to your library. Start or stop synchronization with the **Start Scan** / **Stop Scan** action.
 
-Online sync runs only when the app is in the foreground, so synchronizing a large library can take some time. To speed things up, keep the app open, connect to a power source, and enable **Screen → Always Active** in settings.
+Online sync runs only when the app is in the foreground, so synchronizing a large library can take some time. To speed things up, keep the app open, connect to a power source, and enable **Window → Prevent Screen Lock** in settings.
 
-Alternatively, perform online sync on the desktop version of the app and transfer the music library to iOS using **Backup & Restore**.
+Alternatively, perform online sync on the desktop version of the app and transfer the music library to iOS using **Backup and Restore**.
 
-You can also choose how often online sync runs. Setting the interval to **Immediately** triggers a sync every time you open the application.
+You can also choose how often online sync runs with **Scan Interval**. Setting the interval to **Immediately** triggers a sync every time you open the application.
 
-### Offline Synchronization
+### Local Storage Scan
 
-Configure offline music synchronization.
+Scan local storage, including files in this application and files on this device, to add media files to your library.
 
-#### Synchronized Offline Folders
+#### Local Folders Scan
 
-When you mark an online folder on your cloud server as available offline (using the More Actions menu), it appears here. The folder content is downloaded to **Local Files → Offline Folders**. When the online folder changes (files added, removed, or updated), the app checks for changes and updates the local copy on your device.
+Tap **Start Scan** to scan all local folders in the application Documents directory for supported audio files. Found files are added to the music library automatically. Use **Local Folders Scan Interval** to choose how often this happens; **Every Time the Application Opens** scans on every launch. Files located on your device but outside of the application Documents directory can't be scanned unless you connect their folder (see below), due to iOS/macOS security restrictions.
 
-On this screen you can manually start offline folder synchronization, reveal the offline folder in its enclosing folder, and disable offline mode for the folder. Disabling offline mode removes all local copies of files from your device.
+#### External Folders Scan
 
-#### Time Interval
+Scans the folders on your device that you connected to the app. Choose which connected folders are scanned under **External Folders**, and how often under **External Folders Scan Interval**.
 
-Choose how often the app checks offline folders for modifications.
-
-#### Start Local Folders Scanning
-
-Scan all local folders in the application Documents directory for supported audio files. Found files are added to the music library automatically. Files located on your device but outside of the application Documents directory must be added to the music library manually, as the app cannot access them due to iOS/macOS security restrictions.
+Offline folders (cloud folders you made available offline) are not part of this screen. Manage them in **File Manager → Synchronized Offline Folders**, and set how often they are checked in **File Manager → Offline Folders Synchronization Interval**.
 
 **Important:** It is advisable to periodically initiate offline music synchronization to keep your music library updated with your local files.
 
 ### Personalization
 
-Configure the music library screen style. Three options are available: **Plain menu**, **Grouped menu**, and **Tabbed menu**. You can also enable or disable album covers in the album details screen.
+Configure the library screen style. Two options are available: **Plain menu** and **Tabbed menu**. You can also enable or disable album covers in the album details screen.
 
 ### Album Covers
 
@@ -261,7 +253,7 @@ Choose how the application loads and stores album artwork.
 - **Network type** — pick **Wi-Fi** or **Wi-Fi & Cellular Data** for cover downloads.
 - **Load Album Covers for Online Files** — when enabled, embedded album covers are loaded for files stored in cloud storage. This may use additional network data.
 - **Search in the Folder** — when enabled, if a track has no embedded cover, the app looks for JPEG or PNG images in the same folder and uses them as the album artwork.
-- **Cover Quality** — select the quality of album covers stored on your device.
+- **Quality** — select the quality of album covers stored on your device.
 - **Show in Folder** — open the folder where album covers are cached so you can manage or back them up.
 - **Delete All** — delete cached album covers to free up storage and force the app to reload them on demand.
 
@@ -274,8 +266,8 @@ Enable the option to add the same song to a playlist twice. By default, this opt
 Manage your recently played songs list.
 
 - **Delete List** — delete the entire list of recently played songs.
-- **Change List Size** — set the number of items that appear in the list.
-- **Export Songs List** — export your recently played songs list as M3U, CSV, or TXT. Detailed instructions are available [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Number of Items in the List** — set the number of items that appear in the list.
+- **Export List** — export your recently played songs list as M3U, CSV, or TXT. Detailed instructions are available [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorites
 
@@ -283,9 +275,9 @@ Manage the list of your favorite songs.
 
 - **Simultaneous Editing** — when enabled, adding a song to favorites adds it both in the music library and the files section simultaneously.
 - **Delete List** — delete the entire list of favorite songs.
-- **Export Songs List** — like Recents, export favorites as M3U, CSV, or TXT.
+- **Export List** — like Recents, export favorites as M3U, CSV, or TXT.
 
-### Delete Music Library
+### Delete Library
 
 Erase the music library database. Your music files on storage are left untouched.
 
@@ -297,11 +289,11 @@ Activates the password protection screen if you want to protect your application
 
 The File Manager section controls how files are transferred, stored, and previewed.
 
-### File Transfers
+### Network Type for File Transfers
 
 Choose your network preference for downloading files to your device.
 
-### Maximum Number of Parallel Tasks
+### Parallel File Transfer Limit
 
 Set the number of parallel download threads. A higher number speeds up downloads but requires more battery.
 
@@ -319,13 +311,13 @@ Choose the default downloads directory, or have the app prompt you every time.
 
 ### Synchronized Offline Folders
 
-Manage offline sync for selected folders. To enable offline sync, tap the three-dots button next to a folder and select **Available Offline Mode**. New files added to the cloud folder are downloaded to your device automatically. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Manage offline sync for selected folders. To enable offline sync, tap the three-dots button next to a folder and select **Enable Offline Mode**. The folder content is downloaded to **Local Files → Offline Folders**, and new files added to the cloud folder are downloaded to your device automatically. On this screen you can manually start offline folder synchronization, reveal the offline folder in its enclosing folder, and disable offline mode for the folder. Disabling offline mode removes all local copies of files from your device. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Time Interval
+### Offline Folders Synchronization Interval
 
 Choose how often offline folders are synchronized. **Immediately** triggers a sync every time you open the app.
 
-### Show Full Filenames
+### Show All Filename Extensions
 
 Show complete filenames, including extensions, in the file manager.
 
@@ -333,17 +325,17 @@ Show complete filenames, including extensions, in the file manager.
 
 Disable online file editing to switch to read-only mode for connected cloud services and prevent accidental deletions. This action removes file editing operations from the user interface.
 
-### Copy Files When Opening
+### When You Open External Files in This App
 
 Specify how the app handles imported files from other applications.
 
-### Thumbnails for Files
+### Thumbnail Storage
 
 Manage and delete generated file thumbnails to free up storage space.
 
-### Delete Temporary Files
+### Temporary Files
 
-Clear the application’s cache folder to reclaim storage space.
+Tap **Delete All** to clear the application’s cache folder to reclaim storage space.
 
 ## Audio Tags Editor
 
@@ -357,11 +349,11 @@ Choose the scaling method used when an album cover is saved into audio tags.
 
 When enabled, the application automatically updates a file’s metadata on the cloud server after you finish editing it.
 
-### Delete File After Editing Online
+### Edit Online Files
 
 Choose whether the application should delete the downloaded copy after finishing the edit of an online file on a cloud server.
 
-### Main Screen Buttons
+### Buttons on the Main Screen
 
 Choose which buttons are visible on the main screen of the audio tags editor.
 
@@ -379,11 +371,11 @@ Change CarPlay settings here. This menu is also available inside the CarPlay int
 
 Configure sort options for all CarPlay screens.
 
-### Content Loading Limit
+### Items per Page
 
 Choose whether the app uses pagination on the CarPlay screen. Pagination keeps menus responsive on devices with limited memory and large libraries.
 
-### Menu Icons Gradient Color
+### Color Scheme
 
 Select the color scheme for the CarPlay home screen.
 
@@ -391,9 +383,9 @@ Select the color scheme for the CarPlay home screen.
 
 Disable images on the CarPlay screen to optimize loading speed and reduce memory usage on large libraries.
 
-### Pause Playback When Connected
+### Resume When a Device Connects
 
-Enable this to avoid sudden loud audio when you connect your device to CarPlay.
+This option is now in **Audio Player → General**. It is off by default: if playback was paused because CarPlay, headphones, or another audio device disconnected, it does not start again automatically when the device connects, which avoids sudden loud audio. Turn it on if you want playback to resume automatically.
 
 ## Wi-Fi Drive
 
@@ -419,7 +411,7 @@ Modify the background style of the application. Currently the only option is **B
 
 Tune how items are displayed in lists. Useful on small screens — you can let the app adjust row height automatically based on content, or show smaller icons in list cells to give text more space.
 
-### Content Loading Limit
+### Items per Page
 
 By default the application uses pagination to speed up content loading. You can disable pagination to load everything at once.
 
@@ -427,13 +419,13 @@ By default the application uses pagination to speed up content loading. You can 
 
 Change the presentation style of the **Local Files** section.
 
-### Music Library Screen Style
+### Library Screen Style
 
-Customize the look of the **Music Library** screen.
+Customize the look of the **Library** screen in **Library → Personalization**.
 
 ### Audio Player Screen Style
 
-Configure the look of the **Audio Player** screen.
+Configure the look of the **Audio Player** screen in **Audio Player → Personalization**.
 
 ### Context Menu Style
 
@@ -441,11 +433,11 @@ Choose the style of the context menu shown when you tap the More Actions button.
 
 ## Window
 
-Available on Mac and Catalyst. Configure window-related preferences such as default size and behavior on launch.
+Configure window-related preferences. On iPad and Mac, **New Window** opens an additional application window so you can work in multiple views side by side. On iPhone and iPad, this screen also contains **Prevent Screen Lock** (see below).
 
-## Screen
+## Prevent Screen Lock
 
-Choose whether the screen should stay active while you are using the application. Useful when scanning large libraries or doing prolonged tag-editing work.
+Found under **Window** on iPhone and iPad. Choose whether the screen should stay active while you are using the application. Useful when scanning large libraries or doing prolonged tag-editing work.
 
 ## Accessibility
 
@@ -455,7 +447,7 @@ Activate **Text Mode** to hide all images in the user interface. Text Mode is en
 
 Change the application language and override the system default. Currently the app supports the following localizations: Afrikaans, Akan, Albanian, Amharic, Arabic, Armenian, Assamese, Aymara, Azerbaijani, Bambara, Bangla, Basque, Belarusian, Bosnian, Bulgarian, Burmese, Catalan, Cebuano, Chinese Simplified, Chinese Traditional, Corsican, Croatian, Czech, Danish, Dhivehi, Dogri, Dutch, English, Esperanto, Estonian, Ewe, Filipino, Finnish, French, Galician, Ganda, Georgian, German, Greek, Guarani, Gujarati, Haitian Creole, Hausa, Hawaiian, Hebrew, Hindi, Hmong, Hungarian, Icelandic, Igbo, Iloko, Indonesian, Irish, Italian, Japanese, Javanese, Kannada, Kazakh, Khmer, Kinyarwanda, Korean, Krio, Kurdish, Kurdish Sorani, Kyrgyz, Lao, Latin, Latvian, Lingala, Lithuanian, Luxembourgish, Macedonian, Maithili, Malagasy, Malay, Malayalam, Maltese, Māori, Marathi, Mizo, Mongolian, Nepali, Northern Sotho, Norwegian Bokmål, Nyanja, Odia, Oromo, Pashto, Persian, Polish, Portuguese, Punjabi, Romanian, Russian, Samoan, Sanskrit, Scottish Gaelic, Serbian, Shona, Sindhi, Sinhala, Slovak, Slovenian, Somali, Southern Sotho, Spanish, Sundanese, Swahili, Swedish, Tajik, Tamil, Tatar, Telugu, Thai, Tsonga, Turkish, Turkmen, Ukrainian, Urdu, Uyghur, Uzbek, Vietnamese, Welsh, Xhosa, Yiddish, Yoruba, Zulu.
 
-## Backup & Restore
+## Backup and Restore
 
 Back up all of your application data or migrate it to another device. You can choose what to include:
 
@@ -469,7 +461,7 @@ To restore application data on a new device, move the backup file to the new dev
 
 We have a detailed step-by-step guide here: [How to Transfer Your Music Library Between Devices in Evermusic: Step-by-Step Guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Help
+## User Guide
 
 Open the application guide for assistance and guidance on using the app effectively.
 
@@ -485,7 +477,7 @@ Have feedback or need assistance? Send your feedback to our support team directl
 
 Share the application with your friends to help spread the word.
 
-## Discover More Apps
+## Get More Apps
 
 Explore other apps from Everappz.
 

@@ -48,7 +48,7 @@ authors:
 
 ## Gestión de archivos locales
 
-Ambas aplicaciones manejan música almacenada localmente en tu dispositivo. Evermusic proporciona navegación limpia basada en carpetas y organización. VOX permite subidas locales directamente a su nube.
+Ambas aplicaciones gestionan música almacenada localmente en tu dispositivo. Evermusic proporciona navegación limpia basada en carpetas y organización. VOX permite subidas locales directamente a su nube.
 
 **Ganador:** Evermusic
 

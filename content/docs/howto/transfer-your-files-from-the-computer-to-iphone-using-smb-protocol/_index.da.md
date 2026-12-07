@@ -65,12 +65,12 @@ Følg disse trin for at aktivere problemfri adgang mellem din computer og iOS-en
 
 *Hvis din computer vises i sektionen "Tilgængelige enheder":*
 
-Hvis din computer er synlig i sektionen "Tilgængelige enheder", og du valgte "Alle: Kun læsning" i det foregående trin, skal du blot trykke på din computer, og den vil forbinde automatisk.
+Hvis din computer er synlig, efter at du har trykket på "Tilgængelige enheder" i sektionen "Lokalt netværk", og du valgte "Alle: Kun læsning" i det foregående trin, skal du blot trykke på din computer, og den vil forbinde automatisk.
 
 *Hvis din computer ikke vises automatisk:*
 
-1. Tryk på "Tilslut en cloudtjeneste".
-2. Vælg "SMB" på skærmen "Tilslut en cloudtjeneste".
+1. Tryk på "Opret forbindelse til en cloud-lagring".
+2. Vælg "SMB" på skærmen "Opret forbindelse til en cloud-lagring".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Hvis din computer er synlig i sektionen "Tilgængelige enheder", og du valgte "A
   width="400"
 >}}
 
-6. Når du har tilsluttet din computer ved hjælp af SMB-protokollen, vises den i sektionen "Cloudtjenester" på skærmen "Forbindelser".
+6. Når du har tilsluttet din computer ved hjælp af SMB-protokollen, vises den i sektionen "Cloud-lagring" på skærmen "Forbindelser".
 7. Åbn den tilsluttede tjeneste og naviger til den ønskede mappe.
 
   {{< figure
@@ -127,7 +127,7 @@ Nogle gange kan du støde på problemer med mapper, der indeholder specialtegn, 
 2. **Brug systemets filåbningsmenu:**  
    • Naviger til "Lokale filer".  
    • Rul ned til sektionen "Filer på denne enhed".  
-   • Tryk på "Åbn filer..." eller "Åbn mapper...".  
+   • Tryk på "Åbn filerne..." eller "Åbn mapperne...".  
    • Find din server og vælg de filer eller mapper, du har brug for.  
    • Tryk på "Åbn" for at bekræfte dit valg.
 

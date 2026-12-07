@@ -55,7 +55,7 @@ Cho người dùng vận hành hạ tầng riêng:
 - **Jellyfin** — máy chủ truyền thông **hoàn toàn miễn phí và mã nguồn mở** (một nhánh cộng đồng của Emby). Quản lý phim, truyền hình, nhạc, sách và video gia đình. Không tài khoản, không telemetry, không đăng ký. Lựa chọn hàng đầu cho người dùng muốn phát trực tuyến tự host mà không vướng ràng buộc thương mại.
 - **Emby** — máy chủ truyền thông **freemium**. Máy chủ lõi miễn phí; **Emby Premiere** là gói mua một lần hoặc hàng năm, mở khóa ứng dụng di động, đồng bộ ngoại tuyến, Cinema Mode và nhiều hơn nữa. Evervideo kết nối với cả thư viện miễn phí và Premiere.
 
-Bất kể bạn chạy máy chủ nào, Evervideo phát trực tuyến toàn bộ thư viện của bạn — phim, chương trình truyền hình, video gia đình và các phụ đề nhúng — với equalizer video, hỗ trợ 360°, Picture-in-Picture, AirPlay và Chromecast.
+Bất kể bạn chạy máy chủ nào, Evervideo phát trực tuyến toàn bộ thư viện của bạn — phim, chương trình truyền hình, video gia đình và các phụ đề nhúng — với equalizer video, hỗ trợ 360°, Hình trong hình, AirPlay và Chromecast.
 
 ### Các giao thức mạng mới: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Việc xem video ở chế độ toàn màn hình nên dễ dàng như không c�
 
 ### Chạm đúp — Nhảy tới hoặc lùi
 
-Chạm đúp **bên phải** màn hình để **nhảy tới** một số giây có thể tùy chỉnh. Chạm đúp **bên trái** để **nhảy lùi**. Bạn có thể thay đổi khoảng thời gian (mặc định: 10 giây) tại **Cài đặt → Phát → Khoảng tua bằng cử chỉ** — chọn từ 5 giây (để tua tinh) đến 60 giây (để bỏ qua phần mở đầu).
+Chạm đúp **bên phải** màn hình để **nhảy tới** một số giây có thể tùy chỉnh. Chạm đúp **bên trái** để **nhảy lùi**. Bạn có thể thay đổi khoảng thời gian (mặc định: 10 giây) tại **Cài đặt → Trình phát đa phương tiện → Cá nhân hóa** trong **Tua tới** và **Tua lùi** — chọn từ 5 giây (để tua tinh) đến 60 giây (để bỏ qua phần mở đầu).
 
 Đây là cử chỉ mà người dùng YouTube và Netflix sẽ nhận ra ngay, và giờ đã có gốc trong Evervideo cho mọi video, từ mọi nguồn.
 
@@ -184,7 +184,7 @@ Trong chế độ phát video toàn màn hình, **chạm đúp bên phải** đ�
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể đổi khoảng tua bằng chạm đúp không?" closed="true" %}}
-Có. Vào **Cài đặt → Phát → Khoảng tua bằng cử chỉ** và chọn một giá trị từ 5 đến 60 giây. Hầu hết người dùng giữ ở 10 hoặc 15 giây.
+Có. Vào **Cài đặt → Trình phát đa phương tiện → Cá nhân hóa**, sau đó đặt **Tua tới** và **Tua lùi** thành một giá trị từ 5 đến 60 giây. Hầu hết người dùng giữ ở 10 hoặc 15 giây.
 {{% /ls-details %}}
 
 {{% ls-details title="Wi-Fi Drive trong Evervideo là gì?" closed="true" %}}

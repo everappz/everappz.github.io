@@ -134,7 +134,7 @@ Her parçayı önizlemek için aşağı kaydırın. Her şeyin doğru çaldığ�
 
 ### 2. Çalma Listesini İçe Aktarın
 
-**Add Playlist** öğesine dokunun, ardından **Import Playlist**'i seçin.
+**artı (+)** düğmesine dokunun, ardından **Çalma listesi içe aktar**'ı seçin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="İndirilen M3U'yu eklemek için Import Playlist'e dokunun" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Seçimi onaylamak için **Open**'a dokunun.
 
 Klasör bağlandıktan sonra `.m3u` dosyanızı bulun ve seçin.
 
-Seçimi onaylamak için **Done**'a dokunun.
+Seçimi onaylamak için **Bitti**'ye dokunun.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Klasörden M3U çalma listesi dosyasını seçin" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

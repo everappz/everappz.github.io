@@ -41,23 +41,23 @@ Evermusic je potpuno besplatan i dostupan za iPhone i iPad, kompatibilan s uređ
 
 ### Povežite svoj Dropbox
 
-Nakon što je Evermusic instaliran, otvorite karticu **Povezivanja** → **Poveži cloud uslugu**, odaberite **Dropbox** s popisa dostupnih cloud računa i dodajte svoj račun. Možete autorizirati koristeći izvornu aplikaciju ili web obrazac s korisničkim imenom i lozinkom. Ova veza je sigurna i Evermusic ne pristupa vašem računu ili podacima.
+Nakon što je Evermusic instaliran, otvorite karticu **Veze** → **Povezati pohranu u oblaku**, odaberite **Dropbox** s popisa dostupnih cloud računa i dodajte svoj račun. Možete autorizirati koristeći izvornu aplikaciju ili web obrazac s korisničkim imenom i lozinkom. Ova veza je sigurna i Evermusic ne pristupa vašem računu ili podacima.
 
 ## Uživajte u svojoj glazbi
 
 ### Neograničena glazbena knjižnica
 
-Povežite neograničen broj cloud računa. Evermusic skenira povezane pohrane tražeći audio datoteke (MP3, WAV i više), a sve pronađene pjesme pojavljuju se na kartici **Glazbena knjižnica**. Samo dodirnite za reprodukciju.
+Povežite neograničen broj cloud računa. Evermusic skenira povezane pohrane tražeći audio datoteke (MP3, WAV i više), a sve pronađene pjesme pojavljuju se na kartici **Biblioteka**. Samo dodirnite za reprodukciju.
 
 ### Poboljšajte svoje iskustvo slušanja
 
-Evermusic ima ugrađeni 10-pojasni ekvalizator s postavkama, predpojačalo i pojačalo basa. Ljubitelji audioknjiga mogu koristiti **audio zabilješke** i kontrole **brzine reprodukcije**. Tu je i **tajmer za spavanje**, kontrole na zaključanom zaslonu i podrška za streaming na **Google Chromecast** i **Apple TV**.
+Evermusic ima ugrađeni 10-pojasni ekvalizator s postavkama, predpojačalo i pojačalo basa. Ljubitelji audioknjiga mogu koristiti **audio zabilješke** i kontrole **brzine reprodukcije**. Tu je i **timer za spavanje**, kontrole na zaključanom zaslonu i podrška za streaming na **Google Chromecast** i **Apple TV**.
 
 ## Preuzmite za offline reprodukciju
 
 ### Offline pristup
 
-Preuzmite svoje omiljene pjesme za offline reprodukciju odabirom **Preuzeti** u izborniku opcija. Evermusic također uključuje **predmemoriju playera** — sve nedavno reproducirane datoteke dostupne su offline iz odjeljka **Datoteke**. Offline popisi pjesama su također dostupni; samo omogućite **Dostupno offline** za bilo koji popis pjesama.
+Preuzmite svoje omiljene pjesme za offline reprodukciju odabirom **Preuzeti** u izborniku opcija. Evermusic također uključuje **predmemoriju playera** — sve nedavno reproducirane datoteke dostupne su offline iz odjeljka **Datoteke**. Offline popisi pjesama su također dostupni; samo odaberite **Omogućiti izvanmrežni način rada** za bilo koji popis pjesama.
 
 ## Uređujte audio datoteke kao profesionalac
 
@@ -84,7 +84,7 @@ Da. Evermusic podržava Dropbox, Google Drive, OneDrive, Box, WebDAV, SMB, MEGA 
 {{% /ls-details %}}
 
 {{% ls-details title="Sinkronizira li Evermusic popise pjesama između uređaja?" closed="true" %}}
-Popisi pjesama stvoreni u Evermusicu pohranjeni su lokalno na vašem uređaju. Vaše Dropbox datoteke ostaju sinkronizirane na svim uređajima putem samog Dropboxa.
+Popisi za reprodukciju stvoreni u Evermusicu pohranjeni su lokalno na vašem uređaju. Vaše Dropbox datoteke ostaju sinkronizirane na svim uređajima putem samog Dropboxa.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako osloboditi prostor na iPhoneu s Dropbox glazbom?" closed="true" %}}

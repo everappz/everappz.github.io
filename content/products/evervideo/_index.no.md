@@ -339,7 +339,7 @@ Du har to alternativer for å legge til video i Evervideo: manuell tillegging el
 
 **Automatisk synkronisering**<br>
 • Gå til **Innstillinger** -> **Bibliotek**.<br>
-• Velg **Nettsynkronisering** -> **Wi-Fi** -> **Synkroniserte nettmapper** for å aktivere automatisk synkronisering.<br>
+• Velg **Skanning av skylagring** -> **Valgte mapper** for å aktivere automatisk synkronisering.<br>
 • Appen skanner valgte mapper, identifiserer mediefiler og integrerer dem i biblioteket ditt.<br><br>
 
 **Utforsk videobiblioteket ditt**<br>
@@ -353,7 +353,7 @@ Du har to alternativer for å legge til video i Evervideo: manuell tillegging el
 • Juster metadatasynkronisering, tilpasning, spillelister, nylige og favoritter.<br><br>
 
 **Nyt videoen din**<br>
-Når videoen din er organisert, bruk den øverste verktøylinjen for hurtighandlinger som **Søk**, **Spill alle**, **Tilfeldig rekkefølge** og **Fortsett avspilling**.<br><br>
+Når videoen din er organisert, bruk den øverste verktøylinjen for hurtighandlinger som **Søk**, **Spill av alt**, **Bland alle** og **Fortsett avspillingen**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Når videoen din er organisert, bruk den øverste verktøylinjen for hurtighandl
 Evervideo bruker kun offisiell SDK og sikre forbindelser for å samhandle med tilkoblede skytjenester. Påloggingen og passordet ditt er ikke tilgjengelig for applikasjonen. Alle forespørsler fra applikasjonen til skytjenesten er kryptert.<br>
 Når du skriver inn pålogging og passord, viser applikasjonen deg den offisielle autorisasjonssiden som leveres av skylagringstilbyderen, og hele autorisasjonsprosessen foregår utenfor applikasjonen. Skylagringstilbyderen sender et autorisasjonstoken til applikasjonen etter vellykket autorisasjon, og dette tokenet brukes til å utføre API-kall.<br><br>
 
-Autorisasjonstoken er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring. Autorisasjonstokenet lagres på enheten din i sikker systemlagring kalt Keychain. Du kan laste ned filene dine fra den tilkoblede skytjenesten til enheten, og disse filene vil bli plassert i appens «Documents»-katalog. Du kan fjerne disse filene når som helst ved hjelp av den innebygde filbehandleren.<br>
+Autorisasjonstoken er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring. Autorisasjonstokenet lagres på enheten din i sikker systemlagring kalt Keychain. Du kan laste ned filene dine fra den tilkoblede skytjenesten til enheten, og disse filene vil bli plassert i appens «Dokumenter»-katalog. Du kan fjerne disse filene når som helst ved hjelp av den innebygde filbehandleren.<br>
 Applikasjonen deler ingen informasjon fra den tilkoblede skykontoen. Du kan tilbakekalle tilgangen til skykontoen din når som helst ved å åpne kontoinnstillingssiden i nettleseren din.<br><br>
 
 For å avvise autorisasjonstokenet, logg inn på kontoen din i nettleseren og naviger til innstillingssiden. Der kan du finne alle tredjepartsapper som er koblet til skykontoen din og fjerne dem hvis du ikke lenger ønsker å bruke den applikasjonen.<br><br>
@@ -373,7 +373,7 @@ Du kan også koble fra de tilkoblede skykontoene i applikasjonen, og autorisasjo
 {{% ls-details title="Hvordan lager jeg en spilleliste i Evervideo?" closed="true" %}}
 - Åpne Spillelister-seksjonen.<br>
 - Trykk på «+»-knappen eller «...»-knappen øverst til høyre og velg «Ny spilleliste».<br>
-- Skriv inn et navn for spillelisten og trykk «Lagre». Dialogboksen «Legg til mediefiler» vises.<br>
+- Skriv inn et navn for spillelisten og trykk «Lagre». Dialogboksen «Legg til filer» vises.<br>
 - Velg sporene du vil legge til i spillelisten.<br><br>
 
 {{% /ls-details %}}
@@ -393,39 +393,39 @@ For øyeblikket støtter applikasjonen de mest populære skytjenestene: iCloud D
 
 - Aktiver frakoblet modus:<br>
  • Trykk på «Flere handlinger»-knappen ved siden av mappenavnet.<br>
- • Velg «Aktiver frakoblet modus».<br><br>
+ • Velg «Aktiver offline-modus».<br><br>
 
 - Last ned innhold:<br>
- • Den valgte mappen og alt innholdet lastes ned til «Filer» > «Frakoblede mapper».<br><br>
+ • Den valgte mappen og alt innholdet lastes ned til «Filer» > «Offline-mapper».<br><br>
 
 - Automatiske oppdateringer:<br>
  • Appen skanner kontinuerlig etter endringer. Nye filer som legges til i nettmappen lastes automatisk ned.<br><br>
 
 - Konfigurer skanningstidsintervall:<br>
- • Gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Tidsintervall» for å stille inn skanningsfrekvensen.<br><br>
+ • Gå til «Innstillinger» > «Filbehandler» > «Synkroniseringsintervall for offline-mapper» for å stille inn skanningsfrekvensen.<br><br>
 
 - Manuell synkronisering:<br>
- • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Synkroniserte frakoblede mapper».<br>
+ • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Offline-mapper» > «Synkroniserte offline-mapper».<br>
  • Trykk «Flere handlinger» og velg «Start synkronisering».<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan spille lokalt nedlastede videoer på iPhone?" closed="true" %}}
-Når du har installert applikasjonen, åpne «Filer»-skjermen og bla ned til «Filer på denne iPhone»-seksjonen. Derfra velger du «Åpne filer...» hvis du trenger å velge flere filer, eller «Åpne mappe...» hvis du vil velge en mediemappe. Appen skanner mappens innhold, og alle funne mediefiler blir valgt. Naviger til mediemappen din, trykk «Åpne» for å bekrefte valget, og filene legges til i spillerkøen. Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til applikasjonspakken.<br><br>
+Når du har installert applikasjonen, åpne «Filer»-skjermen og bla ned til «Filer på denne iPhone»-seksjonen. Derfra velger du «Åpne filene...» hvis du trenger å velge flere filer, eller «Åpne mappene...» hvis du vil velge en mediemappe. Appen skanner mappens innhold, og alle funne mediefiler blir valgt. Naviger til mediemappen din, trykk «Åpne» for å bekrefte valget, og filene legges til i spillerkøen. Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til applikasjonspakken.<br><br>
 
 **Legge til en mappe i favoritter for rask tilgang**<br>
-Forenkle prosessen ved å legge til en mappe på enheten din i favorittene. På denne måten trenger du ikke gjenta trinnene hver gang du vil spille musikk. Åpne «Filer»-skjermen, bla til «Hurtigtilgang»-seksjonen og trykk «Favoritter» for å få tilgang til «Favorittfiler»-skjermen. Trykk på flere handlinger-knappen (tre prikker) øverst til høyre og velg «Legg til mappe». Naviger til ønsket mappe og trykk «Åpne» for å bekrefte. Mappen din legges til i «Favorittfiler», noe som gir rask tilgang til mediefilene dine.<br><br>
+Forenkle prosessen ved å legge til en mappe på enheten din i favorittene. På denne måten trenger du ikke gjenta trinnene hver gang du vil spille musikk. Åpne «Filer»-skjermen, bla til «Rask tilgang»-seksjonen og trykk «Favoritter» for å få tilgang til «Favorittfiler»-skjermen. Trykk på flere handlinger-knappen (tre prikker) øverst til høyre og velg «Legg til mappe». Naviger til ønsket mappe og trykk «Åpne» for å bekrefte. Mappen din legges til i «Favorittfiler», noe som gir rask tilgang til mediefilene dine.<br><br>
 
 **Importere lokale filer til biblioteket**<br>
-Hvis du foretrekker å organisere de lokale filene dine i biblioteket, åpne «Bibliotek»-skjermen, trykk på tre-prikker-knappen øverst til høyre og velg «+ Legg til mediefiler». Velg menyelementet «Filer på denne enheten» og trykk «Åpne filer...». Velg filene du vil legge til og trykk «Åpne» for å bekrefte. Appen skanner de valgte filene og legger dem til i biblioteket ditt, organisert etter metadata.<br><br>
+Hvis du foretrekker å organisere de lokale filene dine i biblioteket, åpne «Bibliotek»-skjermen, trykk på tre-prikker-knappen øverst til høyre og velg «+ Legg til multimediefiler». Velg menyelementet «Filer på denne enheten» og trykk «Åpne filene...». Velg filene du vil legge til og trykk «Åpne» for å bekrefte. Appen skanner de valgte filene og legger dem til i biblioteket ditt, organisert etter metadata.<br><br>
 
 **Legge til lokale filer i en spilleliste**<br>
-For å legge til lokale filer i en spilleliste, åpne «Spillelister»-skjermen og trykk på mer-knappen øverst til høyre. Velg «+ Ny spilleliste», skriv inn et navn for den nye spillelisten, og på neste skjerm velger du «Filer på denne enheten»-alternativet og trykker «Åpne filer...». Velg mediefilene du vil legge til og trykk «Åpne» for å bekrefte. Filene legges til i spillelisten din, der du kan endre sporenes rekkefølge og utføre andre handlinger med mer-knappen.<br><br>
+For å legge til lokale filer i en spilleliste, åpne «Spillelister»-skjermen og trykk på mer-knappen øverst til høyre. Velg «+ Ny spilleliste», skriv inn et navn for den nye spillelisten, og på neste skjerm velger du «Filer på denne enheten»-alternativet og trykker «Åpne filene...». Velg mediefilene du vil legge til og trykk «Åpne» for å bekrefte. Filene legges til i spillelisten din, der du kan endre sporenes rekkefølge og utføre andre handlinger med mer-knappen.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg gjenoppta en spilleliste der jeg slapp?" closed="true" %}}
-Først, sørg for at «Lagre mediespillertilstand» er aktivert i Innstillinger > Mediespiller > Generelt. Når du bytter til en annen spilleliste og går tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: «Søk», «Fortsett avspilling», «Spill alle» og «Tilfeldig rekkefølge». Trykk «Fortsett avspilling» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.
+Først, sørg for at «Lagre avspillingskø» er aktivert i Innstillinger > Multimediaavspiller > Generelt. Når du bytter til en annen spilleliste og går tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: «Søk», «Fortsett avspillingen», «Spill av alt» og «Bland alle». Trykk «Fortsett avspillingen» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan overfører jeg video til Evervideo fra datamaskinen min?" closed="true" %}}
@@ -438,7 +438,7 @@ En fullstendig veiledning er tilgjengelig her:<br>
 
 For WebDAV-protokoll er alle trinn de samme bortsett fra URL-feltet. URL-en skal være i formatet http://servernavn eller https://servernavn hvis serveren støtter SSL.<br><br>
 
-Wi-Fi Drive er en populær teknologi som lar deg overføre filer fra datamaskinen til en iOS-enhet trådløst ved hjelp av en skrivebordsnettleser. For å bruke denne funksjonen må enheten og datamaskinen være koblet til det samme Wi-Fi-nettverket. Åpne «Filer» → «Datamaskin» → «Koble til via Wi-Fi» og aktiver serveren. Deretter åpner du en skrivebordsnettleser og skriver inn URL-en fra applikasjonen. Du kan dra og slippe filer fra datamaskinen til den åpnede nettsiden, og de vil vises på enheten.<br>
+Wi-Fi Drive er en populær teknologi som lar deg overføre filer fra datamaskinen til en iOS-enhet trådløst ved hjelp av en skrivebordsnettleser. For å bruke denne funksjonen må enheten og datamaskinen være koblet til det samme Wi-Fi-nettverket. Åpne «Filer» → «Datamaskin» → «Koble til med Wi-Fi» og aktiver serveren. Deretter åpner du en skrivebordsnettleser og skriver inn URL-en fra applikasjonen. Du kan dra og slippe filer fra datamaskinen til den åpnede nettsiden, og de vil vises på enheten.<br>
 Mer detaljert veiledning er tilgjengelig her:<br>
 [Slik overfører du filer trådløst fra en datamaskin til en iPhone med WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -462,8 +462,8 @@ Når du har lagt den til, kan du laste ned videoen din fra skyen.<br><br>
 
 **For å aktivere frakoblet modus for Artist/Spilleliste/Album**<br>
 – Åpne Artister/Album/Spillelister-skjermen<br>
-– Trykk på avmerkingsboksen «Frakoblet modus»<br>
-– Frakoblet Artist/Album/Spilleliste vises i «Filer» -> «Frakoblede mapper»-seksjonen.<br><br>
+– Trykk på avmerkingsboksen «Offline-modus»<br>
+– Frakoblet Artist/Album/Spilleliste vises i «Filer» -> «Offline-mapper»-seksjonen.<br><br>
 
 {{% /ls-details %}}
 
@@ -553,7 +553,7 @@ Merk: Sørg for at JavaScript er aktivert og at du bruker den nyeste nettleserve
 
   {{< ls-feature-card icon="collection" title="Spillelister" subtitle="Lag og organiser spillelister for videoer, musikk, serier eller kurs, og importer M3U / M3U8 / CUE-filer." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Mediaspiller" subtitle="Styr avspilling, kø, Bilde-i-bilde, lyd- og videospor, primære og sekundære undertekster og lyd- + videoequalizerne." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Mediaspiller" subtitle="Styr avspilling, kø, Bilde-i-bilde, lyd- og videospor, innebygde og eksterne undertekster og lyd- + videoequalizerne." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Innstillinger" subtitle="Tilpass utseende, dekoder, equalizere, undertekster, widgets, språk, tilgangskode, sikkerhetskopi og ytelsesinnstillinger i Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

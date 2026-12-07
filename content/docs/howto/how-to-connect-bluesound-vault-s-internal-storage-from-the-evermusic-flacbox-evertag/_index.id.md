@@ -24,7 +24,7 @@ Bluesound VAULT memiliki hard drive internal dan berfungsi sebagai Network Attac
 
    ![Aplikasi Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Buka layar "Koneksi" dan pilih item menu "Hubungkan layanan cloud".
+4. Buka layar "Koneksi" dan pilih item menu "Hubungkan penyimpanan cloud".
 
    ![Layar Koneksi Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

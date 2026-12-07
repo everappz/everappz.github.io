@@ -40,7 +40,7 @@ Setelah pengunggahan selesai, buka Evermusic, Flacbox, atau Evertag di iPhone, i
 
 ### Langkah 4.1: Buka Koneksi
 
-Buka tab **Koneksi** dan ketuk **Hubungkan layanan cloud**.
+Buka tab **Koneksi** dan ketuk **Hubungkan penyimpanan cloud**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -64,7 +64,7 @@ Izinkan aplikasi mengakses file di penyimpanan cloud Anda.
 
 ## Langkah 5: Kelola File Anda di Aplikasi
 
-Setelah terhubung, jelajahi file cloud Anda dan kelola menggunakan manajer file bawaan. Anda dapat memindahkan, mengganti nama, menghapus, atau mengunduh file dengan mengetuk tombol **Lebih banyak tindakan** `...`.
+Setelah terhubung, jelajahi file cloud Anda dan kelola menggunakan manajer file bawaan. Anda dapat memindahkan, mengganti nama, menghapus, atau mengunduh file dengan mengetuk tombol **Tindakan lainnya** `...`.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_ff782076be304029a555f38bd4517788~mv2.png" alt="Evermusic: List Of Files" width="400" >}}
 

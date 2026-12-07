@@ -60,7 +60,7 @@ Porta i tuoi commenti al livello successivo inserendo marcatori temporali. Utili
 Una volta che hai creato i tuoi commenti e aggiunto i marcatori temporali, un semplice tocco su «Salvare» applica le modifiche senza problemi. I tuoi commenti sono ora integrati nei metadati della traccia, pronti a migliorare la tua esperienza di ascolto.
 
 ## Come visualizzare i commenti
-Evermusic e Flacbox rendono facile accedere e goderti i tuoi commenti mentre ascolti la musica. Nella schermata del lettore, tocca il pulsante con i tre punti nell'angolo in alto a destra (nello stile Modern) e scegli «Commenti» dal menu. Appare una schermata «Commenti» a schermo intero, che presenta i tuoi commenti in modo visivamente attraente e organizzato.
+Evermusic e Flacbox rendono facile accedere e goderti i tuoi commenti mentre ascolti la musica. Nella schermata del lettore, tocca il pulsante con i tre punti nell'angolo in alto a destra (nello stile Modern) e scegli «Testi» dal menu. Appare una schermata «Commenti» a schermo intero, che presenta i tuoi commenti in modo visivamente attraente e organizzato.
 
 ![Immagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Se hai aggiunto commenti temporizzati, osserva l'app evidenziarli in modo intell
 
 ![Immagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Attivazione del pulsante «Commenti»
-Per chi utilizza frequentemente questa funzionalità, Evermusic e Flacbox offrono un modo più comodo per attivarla. Nella schermata del lettore, tocca il pulsante con i tre punti in alto a destra e seleziona «Impostazioni». Nella schermata «Impostazioni del lettore audio» scegli «Personalizzazione».
+## Attivazione del pulsante «Testi»
+Per chi utilizza frequentemente questa funzionalità, Evermusic e Flacbox offrono un modo più comodo per attivarla. Nella schermata del lettore, tocca il pulsante con i tre punti in alto a destra e seleziona «Impostazioni». Nella schermata «Impostazioni» scegli «Personalizzazione».
 
 ![Immagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Scorri verso il basso fino alla sezione «Pulsanti sulla schermata principale». Metti un segno di spunta accanto a «Commenti» per integrare questa funzionalità nella tua schermata principale senza problemi.
+Scorri verso il basso fino alla sezione «Azioni sulla schermata principale». Metti un segno di spunta accanto a «Testi» per integrare questa funzionalità nella tua schermata principale senza problemi.
 
 ![Immagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Passare da una modalità all'altra
-Ora, nella schermata del lettore, tocca il pulsante «Modalità visualizzazione» nella parte inferiore dello schermo accanto all'icona «Equalizzatore» per passare tra le modalità «Coda del lettore audio», «Commenti» e «Copertina». Questa personalizzazione aggiunge un ulteriore livello di personalizzazione alla tua esplorazione musicale.
+Ora, nella schermata del lettore, tocca il pulsante «Modalità visualizzazione» nella parte inferiore dello schermo accanto all'icona «Equalizzatore» per passare tra le modalità «Coda del lettore audio», «Testi» e «Copertina». Questa personalizzazione aggiunge un ulteriore livello di personalizzazione alla tua esplorazione musicale.
 
 ![Immagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

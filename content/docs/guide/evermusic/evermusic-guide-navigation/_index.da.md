@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic tilbyder en intuitiv brugergrænseflade, der ligner den native Music-app tæt. Det, der adskiller den fra mange populære musikapps, er den indbyggede filmanager, der giver brugere mulighed for at redigere lydfiler og overføre dem til og fra cloud-lagring problemfrit.
 
-Evermusics funktionalitet er opdelt i to separate komponenter: Musikbiblioteket, der er tilgængeligt via fanerne "Musikbibliotek" og "Afspilningslister", og Filer-sektionen, der findes under fanerne "Forbindelser" og "Lokale filer".
+Evermusics funktionalitet er opdelt i to separate komponenter: Musikbiblioteket, der er tilgængeligt via fanerne "Bibliotek" og "Playlister", og Filer-sektionen, der findes under fanerne "Forbindelser" og "Lokale filer".
 
 ## Sektioner
 
@@ -30,7 +30,7 @@ Uanset om du bruger en iPhone, iPad eller kompakt tilstand på en Mac, er alle a
 
 **Forbindelser:** Du kan nemt tilslutte cloud-lagringstjenester som Google Drive, MEGA, OneDrive og Dropbox samt din computer og personlige NAS på denne skærm.
 
-**Afspilningslister:** Administrer alle dine afspilningslister her, hvor du kan oprette, redigere, fjerne, ændre sangrækkefølge, aktivere offline-tilstand og tilføje sange til afspillerkøen.
+**Playlister:** Administrer alle dine afspilningslister her, hvor du kan oprette, redigere, fjerne, ændre sangrækkefølge, aktivere offline-tilstand og tilføje sange til afspillerkøen.
 
 **Bibliotek:** Denne sektion viser alle tilgængelige spor, grupperet efter Kunstner, Genre og Album. Du kan manuelt eller automatisk tilføje sange til dit musikbibliotek, og det inkluderer iPod-spor og downloadet musik.
 
@@ -40,7 +40,7 @@ Sektionen med lokale filer er opdelt i to kategorier: Filer i denne applikation 
 
 **Indstillinger:** Rediger applikationsindstillinger, herunder populære muligheder som crossfade-afspilning, musikbibliotekssynkronisering, afspiller-cache, albumomslags-cache, brugergrænseflade og lokalisering.
 
-**Hurtig adgang:** Naviger nemt til dine favorit- og senest afspillede spor og filer. For Mac- og iPad-brugere er en dedikeret sektion tilgængelig, mens iPhone-brugere bekvemt kan finde dem i sektionerne "Lokale filer", "Forbindelser" og "Musikbibliotek" øverst på skærmen.
+**Hurtig adgang:** Naviger nemt til dine favorit- og senest afspillede spor og filer. For Mac- og iPad-brugere er en dedikeret sektion tilgængelig, mens iPhone-brugere bekvemt kan finde dem i sektionerne "Lokale filer", "Forbindelser" og "Bibliotek" øverst på skærmen.
 
 ## Mini-afspiller på iPhone
 
@@ -106,7 +106,7 @@ Vores app er fuldt tilgængelig med VoiceOver-teknologi og sikrer, at hver kompo
 ### Til justering af sporposition i en afspilningsliste med VoiceOver
 
 1. Åbn en afspilningsliste og tryk på knappen "Mere".
-2. Vælg "Skift sangrækkefølge". Visningen skifter til redigeringstilstand.
+2. Vælg "Skift rækkefølgen af sangene". Visningen skifter til redigeringstilstand.
 3. Tryk på omarrangeringsindikator-ikonet nær spornavnet for at give det fokus.
 4. Dobbelttryk hurtigt på omarrangeringsindikator-ikonet. Ved andet tryk må du ikke slippe fingeren — hold den, indtil du hører en lyd, der indikerer, at cellen er klar til at blive flyttet.
 5. Nu kan du flytte cellen til en ny position.
@@ -119,7 +119,7 @@ Evermusic leveres med fire startskærm/låseskærm-widgets, der viser nøgledele
 
 - **Nu afspilles** — aktuelt spors kunstværk, titel, kunstner og live afspilningskontroller (afspil/pause, næste, forrige). Opdaterer i realtid, efterhånden som køen skrider frem.
 - **Favoritter** — dine stjernemarkerede sange med et blik. Tryk på en post for at åbne den direkte i afspilleren.
-- **Tekster** — teksterne til det aktuelt afspillende spor (indlejret eller LRC), der ruller linje for linje i større størrelser.
+- **Sangtekster** — teksterne til det aktuelt afspillende spor (indlejret eller LRC), der ruller linje for linje i større størrelser.
 - **Senest afspillet** — hurtig adgang til de senest afspillede sange med genoptagelse med ét tryk.
 
 Alle fire widgets er tilgængelige i små, mellemstore og store størrelser, så du kan vælge det layout, der passer til din skærm.
@@ -133,7 +133,7 @@ Alle fire widgets er tilgængelige i små, mellemstore og store størrelser, så
 1. Tryk og hold på et tomt område på startskærmen, indtil ikonerne begynder at ryste.
 2. Tryk på **+** (Rediger)-knappen i øverste venstre hjørne, og tryk derefter på **Tilføj widget**.
 3. Søg efter **Evermusic** (eller **Evermusic Pro**) og tryk på den.
-4. Stryg til venstre/højre for at vælge mellem Nu afspilles, Favoritter, Tekster eller Senest afspillet, og vælg derefter en størrelse (Lille / Mellem / Stor).
+4. Stryg til venstre/højre for at vælge mellem Nu afspilles, Favoritter, Sangtekster eller Senest afspillet, og vælg derefter en størrelse (Lille / Mellem / Stor).
 5. Tryk på **Tilføj widget**, placer den, hvor du vil, og tryk på **Færdig**.
 
 ### Tilføj en widget på iPhone (låseskærm)
@@ -165,7 +165,7 @@ Fra og med **iOS 17** understøtter CarPlay kompatible låseskærm/startskærm-w
 2. Tilslut din iPhone til din bil via USB eller trådløs CarPlay.
 3. På CarPlay-skærmen skal du trykke på **Dashboard**-ikonet (firer-feltet) i nederste venstre hjørne.
 4. Tryk og hold på en af dashboard-felterne for at gå i redigeringstilstand, og tryk derefter på **+** på den felt, du vil ændre.
-5. Vælg **Evermusic** fra listen over tilgængelige CarPlay-widgets, og vælg Nu afspilles, Favoritter, Tekster eller Senest afspillet.
+5. Vælg **Evermusic** fra listen over tilgængelige CarPlay-widgets, og vælg Nu afspilles, Favoritter, Sangtekster eller Senest afspillet.
 6. Tryk på **Færdig** — widgetten forbliver fastgjort til dashboardet for hver fremtidig CarPlay-session.
 
 CarPlay-widgetten opdateres live, efterhånden som din musik ændres, og er stor-fingerflade-venlig, så du ikke behøver at kigge ned på bilskærmen under kørsel.
@@ -183,11 +183,11 @@ Evermusic inkluderer en fuldt udstyret **Apple CarPlay**-brugerflade (kun iOS), 
 CarPlay-brugerfladen afspejler de mest brugte dele af dit bibliotek i et layout, som Apple har tilpasset til bilen. Fra hovedmenuen kan du gennemse:
 
 - **Bibliotek** — Sange, Albums, Albumkunstnere, Kunstnere, Genrer, Komponister, Senest afspillet, Favoritter.
-- **Afspilningslister** — alle afspilningslister, du har oprettet eller importeret (inklusive offline-synkroniserede afspilningslister).
+- **Playlister** — alle afspilningslister, du har oprettet eller importeret (inklusive offline-synkroniserede afspilningslister).
 - **Lokale filer** — mapper i appens dokumentmappe og dine offline-mapper.
 - **Forbindelser** — dine tilsluttede cloud-konti, så du kan vælge en sang direkte fra Google Drive, Dropbox, iCloud Drive, MEGA, Synology eller en anden kilde, mens du holder parkeret.
 
-Hvert spor afspilles igennem Evermusics fulde lydmotor — inklusive **10-bånds equalizer**, **crossfade**, **gapless afspilning**, **rumlig lyd** og **afspilningshastighedsstyring** — så den musik, du hører i bilen, lyder det samme som på din telefon uden ekstra opsætning.
+Hvert spor afspilles igennem Evermusics fulde lydmotor — inklusive **10-bånds equalizer**, **crossfade**, **afspilning uden pauser**, **rumlig lyd** og **afspilningshastighedsstyring** — så den musik, du hører i bilen, lyder det samme som på din telefon uden ekstra opsætning.
 
 ### Nu afspilles-skabelon
 
@@ -197,12 +197,12 @@ Den standard CarPlay **Nu afspilles**-skabelon giver dig de ratlvenlige kontroll
 
 CarPlay er designet til at holde din opmærksomhed på vejen — og Evermusic følger de samme principper. Brug disse vaner for at holde dig sikker:
 
-- **Byg afspilningslister hjemme på forhånd.** Det er distraherende at gennemse dusinvis af albums på vejen. Lav et par "køretur"-afspilningslister på forhånd og aktiver **Offline-tilstand** på hver, så de afspilles selv uden mobilsignal i tunneler og landdistrikter.
-- **Aktiver "Sæt afspilning på pause ved tilslutning"** i **Indstillinger → CarPlay → Sæt afspilning på pause ved tilslutning**. Dette stopper Evermusic i det øjeblik, CarPlay tilsluttes, så du ikke får et pludseligt voluminøst lydudbrud fra headset-niveauer.
+- **Byg afspilningslister hjemme på forhånd.** Det er distraherende at gennemse dusinvis af albums på vejen. Lav et par "køretur"-afspilningslister på forhånd og aktiver **Offlinetilstand** på hver, så de afspilles selv uden mobilsignal i tunneler og landdistrikter.
+- **Lad "Genoptag, når en enhed tilsluttes" være slået fra** i **Indstillinger → Lydafspiller → Generelt** (den er slået fra som standard). Evermusic genoptager så ikke afspilningen automatisk i det øjeblik, CarPlay tilsluttes, så du ikke får et pludseligt voluminøst lydudbrud fra headset-niveauer.
 - **Brug stemmestyring.** Tryk på **stemmekommando**-knappen på dit rat eller sig *"Hey Siri, afspil min Køretur-afspilningsliste i Evermusic"* — understøttelse af Siri Intents betyder, at du kan starte afspilning, springe spor over og justere lydstyrken uden at røre skærmen.
 - **Fastgør en Nu afspilles-widget til CarPlay-dashboardet** (se afsnittet ovenfor), så du ikke behøver at åbne hele appen for at pause eller springe over — de fleste handlinger er ét tryk fra dashboardet.
-- **Sænk metadatalæserens hastighed.** Hvis du er på mobildata med et stort bibliotek, skal du indstille **Indstillinger → Musikbibliotek → Metadataindlæsning** til **Aktuelt sang**, så appen ikke sender tusindvis af cloud-forespørgsler i baggrunden, mens du kører.
+- **Sænk metadatalæserens hastighed.** Hvis du er på mobildata med et stort bibliotek, skal du indstille **Indstillinger → Bibliotek → Scanning af metadata → Læsetilstand** til **Nuværende sang**, så appen ikke sender tusindvis af cloud-forespørgsler i baggrunden, mens du kører.
 - **Deaktiver billeder i CarPlay**, når dit bibliotek er enormt. **Indstillinger → CarPlay → Vis billeder → Fra** holder listerne hurtige på langsommere enheder og reducerer visuel rod.
-- **Læs ikke Tekster-widgetten under kørsel.** Det er sikkert ved rødt lys eller med en passager, men ellers hold opmærksomheden på vejen og lyt i stedet.
+- **Læs ikke Sangtekster-widgetten under kørsel.** Det er sikkert ved rødt lys eller med en passager, men ellers hold opmærksomheden på vejen og lyt i stedet.
 
 Hvis noget ser forkert ud under en køretur, er den sikreste løsning altid at holde til side og bruge iPhone direkte — rod ikke med enheden under fart.

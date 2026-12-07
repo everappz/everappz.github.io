@@ -1,67 +1,67 @@
 ---
 title: "Kuvat, musiikki ja video"
 date: 2026-08-20
-description: "Jaa koko kuva- ja musiikkikirjastosi verkon yli Everdiskilla ja toista mediaa laitteellasi: aanen minisoitin jonolla, satunnaistoistolla ja uusinnalla, koko naytön video AirPlaylla ja kuva kuvassa -toiminnolla, kuvagalleria ja se, miten alkuperainen vs. yhteensopiva laatuasetus vaikuttaa nopeuteen."
-keywords: ["jaa kuvia verkossa", "jaa musiikkikirjasto iPhone", "kuuntele musiikkia Everdisk", "katso videota iPhone", "aanen minisoitin jono", "koko naytön videosoitin", "kuvagalleria pyyhkaisy zoom", "alkuperainen vs yhteensopiva laatu", "AirPlay video"]
+description: "Jaa koko kuva- ja musiikkikirjastosi verkon yli Everdiskillä ja toista mediaa laitteellasi: äänen minisoitin jonolla, satunnaistoistolla ja uusinnalla, koko näytön video AirPlaylla ja Kuva kuvassa -toiminnolla, kuvagalleria ja se, miten alkuperäinen vs. yhteensopiva laatuasetus vaikuttaa nopeuteen."
+keywords: ["jaa kuvia verkossa", "jaa musiikkikirjasto iPhone", "kuuntele musiikkia Everdisk", "katso videota iPhone", "äänen minisoitin jono", "koko näytön videosoitin", "kuvagalleria pyyhkäisy zoom", "alkuperäinen vs yhteensopiva laatu", "AirPlay video"]
 tags: ["everdisk", "guide", "media", "photos", "music", "video"]
 readingTime: 8
 ---
 
 
-Everdisk toistaa mediasi laitteella ja jakaa koko kuva- ja musiikkikirjastosi verkon yli. Tama sivu kasittelee Asiakirjat-valilehden Kuvat- ja Musiikki-tilat, mediasoittimet seka laatuasetukset, jotka maaraavat, miten kuvia ja videoita jaetaan.
+Everdisk toistaa mediasi laitteella ja jakaa koko kuva- ja musiikkikirjastosi verkon yli. Tämä sivu käsittelee Asiakirjat-välilehden Kuvat- ja Musiikki-tilat, mediasoittimet sekä laatuasetukset, jotka määräävät, miten kuvia ja videoita jaetaan.
 
 ## Jaa koko kuva- ja musiikkikirjastosi
 
-[Jakaminen](/docs/guide/everdisk/everdisk-guide-sharing)-naytolla kohdassa **Mita jaetaan** voit ottaa kayttoon **Salli paasy koko kuvakirjastoon** ja **Salli paasy koko musiikkikirjastoon**. Kun jakaminen alkaa, jokainen albumi ja kappale tulee saataville kaikilla viidella palvelimella - televisiossa, selaimessa, verkkoasemalla (WebDAV tai SMB) tai tiedostosovelluksessa. Voit myos poimia kasin vain tietyt kuvat, videot tai kappaleet kohdilla **Lisaa kuvia** ja **Lisaa kappaleita**.
+[Jakaminen](/docs/guide/everdisk/everdisk-guide-sharing)-näytöllä kohdassa **Mitä jaetaan** voit ottaa käyttöön **Salli pääsy koko kuvakirjastoon** ja **Salli pääsy koko musiikkikirjastoon**. Kun jakaminen alkaa, jokainen albumi ja kappale tulee saataville kaikilla viidellä palvelimella - televisiossa, selaimessa, verkkoasemalla (WebDAV tai SMB) tai tiedostosovelluksessa. Voit myös poimia käsin vain tietyt kuvat, videot tai kappaleet kohdilla **Lisää kuvia** ja **Lisää kappaleita**.
 
 Suojattuja (DRM) kappaleita ja vain pilveen tallennettuja kappaleita ei voi jakaa.
 
-## Toista aanta minisoittimessa
+## Toista ääntä minisoittimessa
 
-Kun napautat aanitiedostoa - Asiakirjoistasi, yhdistetysta kansiosta, Musiikki-kirjastostasi tai Laitteet-valilehden palvelimelta - se toistuu **minisoittimessa**, joka pysyy nayton alareunassa liikkuessasi sovelluksessa.
+Kun napautat äänitiedostoa - Asiakirjoistasi, yhdistetystä kansiosta, Musiikki-kirjastostasi tai Laitteet-välilehden palvelimelta - se toistuu **minisoittimessa**, joka pysyy näytön alareunassa liikkuessasi sovelluksessa.
 
-- Palkki nayttaa kansikuvan, otsikon ja alaotsikon seka **toisto/tauko**- ja **seuraava**-saatimet.
-- Napauta tai pyyhkaise palkkia ylospain laajentaaksesi sen **taydeksi soittimeksi**; pyyhkaise alaspain kutistaaksesi sen jalleen aanentoiston jatkuessa.
-- **Napauta ja pida painettuna** palkkia avataksesi **jonon**, jossa naet kaikki kappaleet, otat kayttoon **Satunnaistoiston**, asetat **Uusinnan** (pois, kaikki tai yksi) tai valitset **Pysayta**.
-- Toisto nakyy myos **lukitusnaytolla** ja medianappaimilla nayttaen oikean otsikon, artistin ja albumin.
+- Palkki näyttää kansikuvan, otsikon ja alaotsikon sekä **toisto/tauko**- ja **seuraava**-säätimet.
+- Napauta tai pyyhkäise palkkia ylöspäin laajentaaksesi sen **täydeksi soittimeksi**; pyyhkäise alaspäin kutistaaksesi sen jälleen äänentoiston jatkuessa.
+- **Napauta ja pidä painettuna** palkkia ja valitse **Näytä jono** nähdäksesi kaikki kappaleet, ottaaksesi käyttöön **Satunnaistoiston** ja asettaaksesi **Uusinnan** (pois, kaikki tai yksi), tai valitse **Pysäytä jono** pysäyttääksesi toiston.
+- Toisto näkyy myös **lukitusnäytöllä** ja medianäppäimillä näyttäen oikean otsikon, artistin ja albumin.
 
-Yhden aanitiedoston napauttaminen kansiossa toistaa koko kansion aanet jonona.
+Yhden äänitiedoston napauttaminen kansiossa toistaa koko kansion äänet jonona.
 
-## Katso videota koko naytolla
+## Katso videota koko näytöllä
 
-Napauta videota toistaaksesi sen **koko naytolla**. Everdisk kayttaa sisaanrakennettua jarjestelman videosoitinta, joten saat vakiosaatimet, mukaan lukien **AirPlay**, **Picture in Picture** ja **toistonopeus**. Video toistuu paikallisista tiedostoista, yhdistetyista kansioista ja suoratoistamistasi palvelimista. Videon kaynnistaminen pysayttaa minisoittimen aanentoiston, jotta ne eivat menisi paallekkain.
+Napauta videota toistaaksesi sen **koko näytöllä**. Everdisk käyttää sisäänrakennettua järjestelmän videosoitinta, joten saat vakiosäätimet, mukaan lukien **AirPlay**, **Kuva kuvassa** ja **toistonopeus**. Video toistuu paikallisista tiedostoista, yhdistetyistä kansioista ja suoratoistamistasi palvelimista. Videon käynnistäminen pysäyttää minisoittimen äänentoiston, jotta ne eivät menisi päällekkäin.
 
 ## Katso kuvia
 
-- **Asiakirjat-valilehti -> Kuvat-tila** -kohdassa voit selata jaettuja kuviasi ja videoitasi.
-- Kuvan napauttaminen avaa jarjestelman esikatselun, jossa voit zoomata, pyyhkaista ja jakaa.
-- **Verkkoselaimessa** kuvat avautuvat koko nayton galleriaan, jossa on pyyhkaisy, nipistyszoomaus ja diaesityspainike.
-- **Televisiossa** kuvat nakyvat esikatselukuvien kera DLNAn kautta.
+- **Asiakirjat-välilehti -> Kuvat-tila** -kohdassa voit selata jaettuja kuviasi ja videoitasi.
+- Kuvan napauttaminen avaa järjestelmän esikatselun, jossa voit zoomata, pyyhkäistä ja jakaa.
+- **Verkkoselaimessa** kuvat avautuvat koko näytön galleriaan, jossa on pyyhkäisy, nipistyszoomaus ja diaesityspainike.
+- **Televisiossa** kuvat näkyvät esikatselukuvien kera DLNA:n kautta.
 
-Kuvat ja videot, joissa on sijaintitietoja, nayttavat **kartan neulalla** Tiedot-naytollaan.
+Kuvat ja videot, joissa on sijaintitietoja, näyttävät **kartan neulalla** Tiedot-näytöllään.
 
-## Laheta mediaa televisioon
+## Lähetä mediaa televisioon
 
-Nayttaaksesi mediaa televisiossa kayta **TV ja mediakeskus (DLNA)** -palvelinta: aloita jakaminen, valitse sitten laitteesi televisiossa ja selaa. TV hakee median laitteeltasi - katso [Yhdista laitteesi](/docs/guide/everdisk/everdisk-guide-connect). (Everdisk ei kayta Chromecastia; AirPlay on kaytettavissa koko nayton videosoittimesta.)
+Näyttääksesi mediaa televisiossa käytä **Televisio ja mediakeskus (DLNA)** -palvelinta: aloita jakaminen, valitse sitten laitteesi televisiossa ja selaa. TV hakee median laitteeltasi - katso [Yhdistä laitteesi](/docs/guide/everdisk/everdisk-guide-connect). (Everdisk ei käytä Chromecastia; AirPlay on käytettävissä koko näytön videosoittimesta.)
 
-## Alkuperainen vs. yhteensopiva laatu
+## Alkuperäinen vs. yhteensopiva laatu
 
-Kun jaat kuvia ja videoita, Everdisk voi lahettaa ne tarkalleen sellaisina kuin ne ovat tai muuntaa ne niin, etta vanhemmat televisiot ja selaimet voivat avata ne. Asetat taman kohdassa **Asetukset -> Jakaminen**:
+Kun jaat kuvia ja videoita, Everdisk voi lähettää ne tarkalleen sellaisina kuin ne ovat tai muuntaa ne niin, että vanhemmat televisiot ja selaimet voivat avata ne. Asetat tämän kohdassa **Asetukset -> Jakaminen**:
 
-- **Kuvat -> Muoto** (Alkuperainen tai Yhteensopivin / JPEG) ja **Laatu** (Alkuperainen, Korkea, Keskitaso, Matala).
-- **Videot -> Muoto** (Alkuperainen tai Yhteensopivin / H.264 MP4) ja **Laatu**.
+- **Kuvat -> Muoto** (Alkuperäinen tai Yhteensopivin / JPEG) ja **Laatu** (Alkuperäinen, Korkea, Keskitaso, Matala).
+- **Videot -> Muoto** (Alkuperäinen tai Yhteensopivin / H.264 MP4) ja **Laatu**.
 
-Pida mielessa:
+Pidä mielessä:
 
-- **Alkuperainen on nopein** - tiedosto lahetetaan sellaisenaan ilman muunnosta.
-- Mika tahansa muu asetus **muuntaa lennossa**, mika on hitaampaa ja kuluttaa enemman akkua, erityisesti WebDAVin, SMB:n ja FTP:n kautta.
-- Kokeile Alkuperaista ensin; vaihda Yhteensopivin-asetukseen vain, jos tietty TV tai selain ei voi avata tiedostoa.
-- **Musiikki** jaetaan aina alkuperaisessa muodossaan - musiikille ei ole laatuasetuksia.
+- **Alkuperäinen on nopein** - tiedosto lähetetään sellaisenaan ilman muunnosta.
+- Mikä tahansa muu asetus **muuntaa lennossa**, mikä on hitaampaa ja kuluttaa enemmän akkua, erityisesti WebDAVin, SMB:n ja FTP:n kautta.
+- Kokeile Alkuperäistä ensin; vaihda Yhteensopivin-asetukseen vain, jos tietty TV tai selain ei voi avata tiedostoa.
+- **Musiikki** jaetaan aina alkuperäisessä muodossaan - musiikille ei ole laatuasetuksia.
 
-Kuvan ja videon muuntaminen on Premium-ominaisuus; Alkuperainen laatu on aina saatavilla ilmaiseksi.
+Kuvan ja videon muuntaminen on Premium-ominaisuus; Alkuperäinen laatu on aina saatavilla ilmaiseksi.
 
 ## Seuraavat vaiheet
 
 - [Tiedostot ja asiakirjat](/docs/guide/everdisk/everdisk-guide-files) - hallitse mediasi taustalla olevia tiedostoja.
 - [Asetukset](/docs/guide/everdisk/everdisk-guide-settings) - kuvien ja videoiden muoto- ja laatuvaihtoehdot.
-- [Yhdista laitteesi](/docs/guide/everdisk/everdisk-guide-connect) - nayta mediaa televisiossa, selaimessa tai tietokoneessa.
+- [Yhdistä laitteesi](/docs/guide/everdisk/everdisk-guide-connect) - näytä mediaa televisiossa, selaimessa tai tietokoneessa.

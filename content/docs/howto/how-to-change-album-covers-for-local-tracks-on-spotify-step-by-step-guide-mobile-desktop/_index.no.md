@@ -137,7 +137,7 @@ Du kan redigere metadata direkte fra mapper uten å importere filene.
 #### iOS
 
 - Gå til **Lokale filer > Filer på denne enheten**
-- Trykk på **Koble en mappe**
+- Trykk på **Koble til en mappe**
 - I filvelgeren velg **Spotify-mappen** og trykk **Åpne**
 - Når den er lagt til, trykk på mappen for å se innholdet
 
@@ -150,7 +150,7 @@ Du kan redigere metadata direkte fra mapper uten å importere filene.
 {{< /cards >}}
 
 - Trykk på **Alle enhetsmapper**
-- Trykk på **Koble en mappe**
+- Trykk på **Koble til en mappe**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Koble mappe med filvelgeren" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -184,9 +184,9 @@ Evertag støtter to redigeringsmoduser:
   - Sveip til venstre eller høyre gjennom kunstverkskarusellen
   - Rediger grunnleggende tagger som Tittel, Artist, Album, Sjanger, År osv.
 
-- **Batchmodus**
+- **Batch-modus**
   - Velg og rediger flere filer samtidig
-  - Trykk på **Rediger flere filer samtidig** nederst på skjermen
+  - Trykk på **Rediger filer samtidig** nederst på skjermen
 
 ## Enkeltfilmodus: utvidede tagger
 
@@ -282,7 +282,7 @@ Tving Spotify-appen til å lukke og åpne den igjen. Spotify lagrer metadata i h
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere tagger for flere filer samtidig?" closed="true" %}}
-Ja. Evertag støtter batchredigering. Velg flere filer og trykk «Rediger flere filer samtidig» for å oppdatere tagger og kunstverk for alle valgte spor på én gang.
+Ja. Evertag støtter batchredigering. Velg flere filer og trykk «Rediger filer samtidig» for å oppdatere tagger og kunstverk for alle valgte spor på én gang.
 {{% /ls-details %}}
 
 {{% ls-details title="Må jeg kopiere filer til Spotify-mappen?" closed="true" %}}

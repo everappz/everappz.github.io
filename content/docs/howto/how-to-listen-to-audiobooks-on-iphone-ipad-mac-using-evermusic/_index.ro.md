@@ -44,7 +44,7 @@ Dacă cărțile audio sunt stocate într-un serviciu cloud precum iCloud Drive, 
 
 Cu Evermusic pornit și funcțional, este timpul să începeți să ascultați cărțile audio:
 
-1. Apăsați pe fila "Biblioteca Muzicală" sau "Fișiere Locale" din Evermusic.
+1. Apăsați pe fila "Bibliotecă" sau "Fișiere Locale" din Evermusic.
 2. Navigați la folderul sau locația unde sunt stocate cărțile audio.
 3. Răsfoiți fișierele de cărți audio și selectați-l pe cel pe care doriți să îl ascultați.
 
@@ -58,7 +58,7 @@ Evermusic oferă controale de redare intuitive pentru cărțile audio:
 
 **Salt Înainte/Înapoi:** Folosiți butoanele de salt pentru a vă deplasa înainte sau înapoi în cartea audio.
 
-**Butoane de salt temporal:** De asemenea, puteți activa butoanele de Salt Temporal accesând Setări > Player Audio > Personalizare > Butoane pe Ecranul Principal > Salt Temporal. Configurați intervalul de salt temporal în Setări > Player Audio > Personalizare > Butoane de Salt Temporal > Interval de Timp. Pentru a activa butonul de Salt Temporal pe ecranul de blocare, accesați Setări > Player Audio > Personalizare > Butoane pe Ecranul de Blocare > Salt Temporal.
+**Butoane de salt temporal:** De asemenea, puteți activa butoanele de Salt Temporal accesând Setări > Player Audio > Personalizare > Acțiuni pe ecranul principal > Salt înapoi în timp / Salt înainte în timp. Configurați intervalul de salt temporal în Setări > Player Audio > Personalizare > Salt înapoi în timp / Salt înainte în timp > Interval de timp. Pentru a activa butonul de Salt Temporal pe ecranul de blocare, accesați Setări > Player Audio > Personalizare > Controale de redare pe ecranul de blocare > Salt înapoi în timp / Salt înainte în timp.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="ecranul vitezei de redare" caption="Ajustarea vitezei de redare în Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic vă permite să controlați viteza de redare, permițându-vă să asc
 
 ## Pasul 6: Ajustați Controalele de Redare
 
-Evermusic vă permite să personalizați controalele de redare în setările aplicației. Setări > Player Audio > Personalizare > Butoane pe Ecranul Principal și Setări > Player Audio > Personalizare > Butoane pe Ecranul de Blocare
+Evermusic vă permite să personalizați controalele de redare în setările aplicației. Setări > Player Audio > Personalizare > Acțiuni pe ecranul principal și Setări > Player Audio > Personalizare > Controale de redare pe ecranul de blocare
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="ecranul de personalizare a playerului audio" caption="Personalizarea butoanelor de control al redării" width="400" >}}
 
@@ -87,32 +87,32 @@ Iată cum să creați marcaje audio în Evermusic:
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="ecranul marcajelor audio" caption="Gestionarea și vizualizarea marcajelor audio" width="400" >}}
 
-4. Pe ecranul următor, puteți atribui un titlu marcajului și selecta momentul specific din pista audio unde doriți să fie plasat marcajul. După ce ați completat detaliile, apăsați "Finalizat" pentru a salva marcajul.
+4. Pe ecranul următor, puteți atribui un titlu marcajului și selecta momentul specific din pista audio unde doriți să fie plasat marcajul. După ce ați completat detaliile, apăsați "OK" pentru a salva marcajul.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="ecranul de editare a marcajului" caption="Setarea titlului și poziției marcajului" width="400" >}}
 
-5. Dacă trebuie să editați sau să gestionați marcajele create, apăsați butonul "Editare" din colțul din dreapta sus. De aici, puteți șterge sau rearanja marcajele după cum este necesar. După ce ați făcut modificările, apăsați "Finalizat" pentru a le aplica.
+5. Dacă trebuie să editați sau să gestionați marcajele create, apăsați butonul "Editare" din colțul din dreapta sus. De aici, puteți șterge sau rearanja marcajele după cum este necesar. După ce ați făcut modificările, apăsați "OK" pentru a le aplica.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="ecranul de mutare a marcajelor" caption="Editarea și reordonarea marcajelor" width="400" >}}
 
 ## Pasul 8: Continuare Redare
 
-Evermusic oferă și o funcție convenabilă de "Continuare Redare", care salvează progresul de ascultare între lansările aplicației. Această funcție vă permite să reluați ușor de unde ați rămas cu un singur apăsare. Înainte de a utiliza această funcție, asigurați-vă că este activată în setările aplicației.
+Evermusic oferă și o funcție convenabilă de "Continuați redarea", care salvează progresul de ascultare între lansările aplicației. Această funcție vă permite să reluați ușor de unde ați rămas cu un singur apăsare. Înainte de a utiliza această funcție, asigurați-vă că este activată în setările aplicației.
 
 Iată cum:
 
 1. Deschideți Evermusic și navigați la setări accesând "Player Audio" > "General".
-2. Căutați opțiunile "Salvare Poziție de Redare" și "Salvare Stare Player Audio".
+2. Căutați opțiunile "Salvați poziția de redare" și "Salvare coadă de redare".
 
-**Salvare Poziție de Redare:** Această opțiune salvează progresul de redare pentru fișiere individuale și afișează acest progres pe ecranul principal.
+**Salvați poziția de redare:** Această opțiune salvează progresul de redare pentru fișiere individuale și afișează acest progres pe ecranul principal.
 
-**Salvare Stare Player Audio:** Această opțiune salvează și restaurează starea playerului pentru foldere, liste de redare, albume, artiști, genuri și compozitori.
+**Salvare coadă de redare:** Această opțiune salvează coada de redare înainte de a închide aplicația, astfel încât să puteți restaura ulterior ultima coadă salvată atingând butonul de redare.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="ecranul setărilor playerului audio" caption="Setări pentru continuarea redării" width="400" >}}
 
-După ce ați activat ambele funcții, deschideți orice folder din Evermusic. Veți observa un buton "Continuare Redare" în partea de sus a ecranului, împreună cu ultima poziție de redare salvată a melodiei.
+După ce ați activat ambele funcții, deschideți orice folder din Evermusic. Veți observa un buton "Continuați redarea" în partea de sus a ecranului, împreună cu ultima poziție de redare salvată a melodiei.
 
-Pentru a restaura progresul de redare al cărții audio, pur și simplu apăsați pe butonul "Continuare Redare". Dacă doriți să restaurați redarea pentru un fișier individual, apăsați pe acel fișier specific.
+Pentru a restaura progresul de redare al cărții audio, pur și simplu apăsați pe butonul "Continuați redarea". Dacă doriți să restaurați redarea pentru un fișier individual, apăsați pe acel fișier specific.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="ecranul progresului de redare" caption="Continuarea redării de la ultima poziție" width="400" >}}
 
@@ -121,7 +121,7 @@ Pentru a restaura progresul de redare al cărții audio, pur și simplu apăsaț
 Pentru mai multă comoditate și organizare, luați în considerare crearea de liste de redare în Evermusic pentru cărțile audio. Puteți grupa cărțile audio după gen, autor sau serie. Iată cum:
 
 1. Apăsați pe fila "Liste de redare" din Evermusic.
-2. Selectați "Creează Listă de Redare" și dați-i un nume (de exemplu, "Cărți Audio de Mister").
+2. Apăsați butonul plus (+), selectați "Listă de redare nouă" și dați-i un nume (de exemplu, "Cărți Audio de Mister").
 3. Adăugați fișierele de cărți audio dorite în lista de redare.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="ecranul detaliilor listei de redare" caption="Liste de redare pentru cărți audio pentru organizare ușoară" width="400" >}}
@@ -141,7 +141,7 @@ Acest ghid complet v-a navigat cu pricepere prin pașii de integrare perfectă a
 
 Cu Evermusic, puteți avea încredere că experiența dvs. cu cărți audio este nu doar convenabilă, ci și foarte adaptabilă la preferințele dvs. Fie că doriți să marcați pasaje memorabile, să personalizați controalele de redare sau să reluați ușor de unde ați rămas, Evermusic vă sprijină.
 
-Mai mult, funcția "Continuare Redare" vă asigură că nu veți pierde niciodată locul în poveste, chiar și în cele mai aglomerate momente. O simplă apăsare și sunteți din nou în inima narațiunii.
+Mai mult, funcția "Continuați redarea" vă asigură că nu veți pierde niciodată locul în poveste, chiar și în cele mai aglomerate momente. O simplă apăsare și sunteți din nou în inima narațiunii.
 
 Nu treceți cu vederea comoditatea suplimentară de a crea liste de redare personalizate pentru cărți audio, permițându-vă să vă categorizați favoritele după gen, autor sau serie. Și când sunteți offline, suportul robust al Evermusic garantează că cărțile audio sunt mereu la îndemână.
 
@@ -164,7 +164,7 @@ Da. Evermusic salvează marcajele audio în metadatele fișierului, astfel înc�
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic își amintește unde am oprit ascultarea?" closed="true" %}}
-Da. Activați "Salvare Poziție de Redare" și "Salvare Stare Player Audio" în Setări > Player Audio > General. Aplicația salvează și restaurează poziția exactă între sesiuni.
+Da. Activați "Salvați poziția de redare" și "Salvare coadă de redare" în Setări > Player Audio > General. Aplicația salvează și restaurează poziția exactă între sesiuni.
 {{% /ls-details %}}
 
 {{% ls-details title="Pot ajusta viteza de redare a cărților audio?" closed="true" %}}

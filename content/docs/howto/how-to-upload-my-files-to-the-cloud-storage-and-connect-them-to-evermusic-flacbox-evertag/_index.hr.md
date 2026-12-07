@@ -38,9 +38,9 @@ Koristite desktop aplikaciju ili web sučelje za premještanje datoteka na svoj 
 
 Nakon što je prijenos završen, otvorite Evermusic, Flacbox ili Evertag na svom iPhoneu, iPadu ili Macu.
 
-### Korak 4.1: Otvorite Povezivanja
+### Korak 4.1: Otvorite Veze
 
-Otvorite karticu **Povezivanja** i dodirnite **Poveži uslugu u oblaku**.
+Otvorite karticu **Veze** i dodirnite **Povezati pohranu u oblaku**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -89,7 +89,7 @@ Aplikacije ne nameću vlastita ograničenja veličine datoteke ili pohrane. Vaš
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li istovremeno povezati više računa u oblaku?" closed="true" %}}
-Da. Možete istovremeno povezati više usluga u oblaku i više računa od istog pružatelja. Svi povezani računi pojavljuju se na kartici Povezivanja za jednostavno prebacivanje.
+Da. Možete istovremeno povezati više usluga u oblaku i više računa od istog pružatelja. Svi povezani računi pojavljuju se na kartici Veze za jednostavno prebacivanje.
 {{% /ls-details %}}
 
 {{% ls-details title="Trebam li ponovno prenijeti datoteke ako prijeđem na drugu aplikaciju?" closed="true" %}}
@@ -102,10 +102,10 @@ Aplikacija ne dijeli nikakve informacije s vašeg računa u oblaku. Možete opoz
 {{% /ls-details %}}
 
 {{% ls-details title="Kako odspojiti uslugu u oblaku ili promijeniti njezinu konfiguraciju?" closed="true" %}}
-Pronađite pohranu u oblaku na kartici **Povezivanja** u aplikaciji i dodirnite gumb **...** pored nje. Vidjet ćete ove opcije:<br>
-- **Preimenuj** -- promijeni prikazni naziv usluge u oblaku<br>
-- **Postavke** -- izmijeni konfiguraciju ili ponovno autoriziraj ako je token istekao<br>
-- **Odspojiti** -- potpuno ukloni vezu. Ovo uklanja sve pjesme iz ove usluge u oblaku iz glazbene knjižnice aplikacije, ali datoteke ostaju na poslužitelju
+Pronađite pohranu u oblaku na kartici **Veze** u aplikaciji i dodirnite gumb **...** pored nje. Vidjet ćete ove opcije:<br>
+- **Preimenuj** -- promijenite prikazni naziv usluge u oblaku<br>
+- **Postavke** -- izmijenite konfiguraciju ili ponovno autorizirajte ako je token istekao<br>
+- **Odspojiti** -- potpuno uklonite vezu. Ovo uklanja sve pjesme iz ove usluge u oblaku iz glazbene knjižnice aplikacije, ali datoteke ostaju na poslužitelju
 {{% /ls-details %}}
 
 {{% ls-details title="Kako opozvati pristup aplikacije mom računu u oblaku?" closed="true" %}}

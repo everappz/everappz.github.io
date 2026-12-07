@@ -60,7 +60,7 @@ Posuňte své komentáře na další úroveň vložením časových značek. Pom
 Jakmile vytvoříte své komentáře a přidáte časové značky, jednoduchým klepnutím na «Uložit» se změny plynule uplatní. Vaše komentáře jsou nyní integrovány do metadat stopy a připraveny vylepšit váš poslechový zážitek.
 
 ## Jak zobrazit komentáře
-Evermusic a Flacbox vám umožňují snadno přistupovat ke komentářům a užívat si je při poslechu hudby. Na obrazovce přehrávače klepněte na tlačítko se třemi tečkami v pravém horním rohu (v moderním stylu) a z nabídky vyberte «Komentáře». Zobrazí se celoobrazovková obrazovka «Komentáře», která prezentuje vaše komentáře vizuálně atraktivním a organizovaným způsobem.
+Evermusic a Flacbox vám umožňují snadno přistupovat ke komentářům a užívat si je při poslechu hudby. Na obrazovce přehrávače klepněte na tlačítko se třemi tečkami v pravém horním rohu (v moderním stylu) a z nabídky vyberte «Texty písní». Zobrazí se celoobrazovková obrazovka «Komentáře», která prezentuje vaše komentáře vizuálně atraktivním a organizovaným způsobem.
 
 ![Obrázek](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Pokud jste přidali časované komentáře, sledujte, jak je aplikace inteligent
 
 ![Obrázek](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktivace tlačítka «Komentáře»
-Pro ty, kteří tuto funkci často používají, nabízí Evermusic a Flacbox pohodlnější způsob její aktivace. Na obrazovce přehrávače klepněte na tlačítko se třemi tečkami vpravo nahoře a vyberte «Nastavení». Na obrazovce «Nastavení audio přehrávače» zvolte «Personalizace».
+## Aktivace tlačítka «Texty písní»
+Pro ty, kteří tuto funkci často používají, nabízí Evermusic a Flacbox pohodlnější způsob její aktivace. Na obrazovce přehrávače klepněte na tlačítko se třemi tečkami vpravo nahoře a vyberte «Nastavení». Na obrazovce «Nastavení» zvolte «Personalizace».
 
 ![Obrázek](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Sjeďte dolů k sekci «Tlačítka na hlavní obrazovce». Zaškrtněte políčko vedle «Komentáře» pro bezproblémovou integraci této funkce na vaši hlavní obrazovku.
+Sjeďte dolů k sekci «Akce na hlavní obrazovce». Zaškrtněte políčko vedle «Texty písní» pro bezproblémovou integraci této funkce na vaši hlavní obrazovku.
 
 ![Obrázek](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Přepínání mezi režimy
-Nyní na obrazovce přehrávače klepněte na tlačítko «Režim zobrazení» ve spodní části obrazovky vedle ikony «Ekvalizér» pro přepínání mezi režimy «Fronta audio přehrávače», «Komentáře» a «Obal». Toto přizpůsobení přidává další vrstvu personalizace k vašemu průzkumu hudby.
+Nyní na obrazovce přehrávače klepněte na tlačítko «Režim zobrazení» ve spodní části obrazovky vedle ikony «Ekvalizér» pro přepínání mezi režimy «Fronta audio přehrávače», «Texty písní» a «Obal». Toto přizpůsobení přidává další vrstvu personalizace k vašemu průzkumu hudby.
 
 ![Obrázek](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

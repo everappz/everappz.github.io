@@ -50,21 +50,21 @@ U gornjem lijevom kutu navigacijske trake naći ćete gumb Prijenosi. Tapnite ga
 
 Na vrhu zaslona, odjeljak Brzi pristup pruža praktične veze do nedavnih i omiljenih datoteka i mapa.
 
-## Nedavne
+## Nedavno
 
 Ovaj odjeljak prikazuje svaku nedavno otvorenu datoteku ili mapu, tako da se možete jednim tapnutjem vratiti na svoje zadnje radno mjesto.
 
-## Omiljeni
+## Favoriti
 
-Datoteke ili mape možete označiti kao omiljene i pristupiti im u ovom odjeljku. Možete i dodati mapu smještenu na vašem uređaju u omiljene. Za to otvorite odjeljak Omiljeni, tapnite tri točkice u gornjem desnom kutu i odaberite Dodaj mapu. Slijedite upute za dodavanje mape s vašeg uređaja u omiljene za brzi pristup.
+Datoteke ili mape možete označiti kao omiljene i pristupiti im u ovom odjeljku. Možete i dodati mapu smještenu na vašem uređaju u omiljene. Za to otvorite odjeljak Favoriti, tapnite tri točkice u gornjem desnom kutu i odaberite Dodaj mapu. Slijedite upute za dodavanje mape s vašeg uređaja u omiljene za brzi pristup.
 
 ## Gornja alatna traka
 
 Gornja alatna traka, smještena ispod navigacijske trake, nudi nekoliko radnji:
 
-- **Pretraži** — izvršite pretragu unutar trenutne mape.
-- **Nastavi reprodukciju** — ako je omogućeno u postavkama aplikacije, ova funkcija obnavlja red čekanja audio playera i posljednju medijsku poziciju za trenutnu mapu, omogućujući vam nastavak tamo gdje ste stali.
-- **Pusti sve** — skenirajte trenutnu mapu i njene podmape, zatim dodajte datoteke u red čekanja playera s trenutnim redoslijedom sortiranja.
+- **Pretražiti** — izvršite pretragu unutar trenutne mape.
+- **Nastaviti reprodukciju** — ako je omogućeno u postavkama aplikacije, ova funkcija obnavlja red čekanja audio playera i posljednju medijsku poziciju za trenutnu mapu, omogućujući vam nastavak tamo gdje ste stali.
+- **Reproducirati sve** — skenirajte trenutnu mapu i njene podmape, zatim dodajte datoteke u red čekanja playera s trenutnim redoslijedom sortiranja.
 - **Reproduciraj sve nasumično** — slično kao Pusti sve, ali miješa datoteke prije dodavanja u red čekanja audio playera.
 
 Gornju alatnu traku možete prikazati ili sakriti gestom povlačenja prema dolje.
@@ -77,17 +77,17 @@ Na zaslonu Lokalnih datoteka naići ćete na nekoliko posebnih mapa koje Flacbox
 
 Sve datoteke preuzete iz cloud pohrane ovdje će se pojaviti prema zadanoj postavci. Ovo ponašanje možete prilagoditi u Postavke → Upravitelj datoteka → Spremi preuzete datoteke u.
 
-## Audio player
+## Predmemorija reprodukcije
 
-Ovo je mapa predmemorije audio playera. Prema zadanoj postavci, audio player preuzima nadolazeće pjesme u redu čekanja playera za primjenu crossfadea i optimizaciju reprodukcije. Možete onemogućiti predmemoriju audio playera u postavkama aplikacije ili jednostavno obrisati ovu mapu iz Lokalnih datoteka za oslobađanje prostora.
+Ovo je mapa predmemorije audio playera. Prema zadanoj postavci, audio player preuzima nadolazeće pjesme u redu čekanja playera za optimizaciju reprodukcije. Možete onemogućiti predmemoriju audio playera u postavkama aplikacije ili jednostavno obrisati ovu mapu iz Lokalnih datoteka za oslobađanje prostora.
 
 ## iCloud
 
 Smjestite datoteke u ovu mapu i one će se sinkronizirati na svim vašim uređajima koji su spojeni na isti iCloud račun — praktično za održavanje malog skupa neophodnih zapisa dostupnima svugdje bez prijenosa na cloud treće strane.
 
-## Offline mape
+## Izvanmrežne mape
 
-Kada popis pjesama, album, izvođač ili online mapa postanete dostupni za offline korištenje, sve te datoteke preuzimaju se u ovu mapu. Ako trebate onemogućiti offline način rada za određene stavke, možete koristiti izbornik Više radnji ili obrisati odgovarajuću mapu smještenu u Offline mapama.
+Kada popis pjesama, album, izvođač ili online mapa postanete dostupni za offline korištenje, sve te datoteke preuzimaju se u ovu mapu. Ako trebate onemogućiti offline način rada za određene stavke, možete koristiti izbornik Više radnji ili obrisati odgovarajuću mapu smještenu u Izvanmrežnim mapama.
 
 ## Dva različita odjeljka
 
@@ -99,13 +99,13 @@ Prikazuje datoteke i mape pohranjene u direktoriju Dokumenti aplikacije i iCloud
 
 ### Datoteke na ovom iPhoneu / iPadu / Macu
 
-Prikazuje datoteke smještene na vašem uređaju, ali u različitim aplikacijama. Možete ih uvesti u ovu aplikaciju koristeći sistemski birač datoteka. Za aktiviranje birača, odaberite **Otvori datoteke…** za odabir datoteka ili **Otvori mape…** za odabir mapa. Detaljne upute o tome kako uvesti lokalnu glazbu pohranjenu na iPhoneu ili Macu dostupne su [ovdje](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Prikazuje datoteke smještene na vašem uređaju, ali u različitim aplikacijama. Možete ih uvesti u ovu aplikaciju koristeći sistemski birač datoteka. Za aktiviranje birača, odaberite **Otvoriti datoteke…** za odabir datoteka ili **Otvoriti mape…** za odabir mapa. Detaljne upute o tome kako uvesti lokalnu glazbu pohranjenu na iPhoneu ili Macu dostupne su [ovdje](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Mape spojenog uređaja u Flacboxu" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Možete i spojiti mapu smještenu na vašem uređaju i imati brzi pristup njezinom sadržaju. Koristite stavku izbornika **Poveži mapu** i odaberite mapu smještenu na vašem uređaju. Tapnite **Završeno** i aplikacija stvara vezu na tu mapu s pristupom za čitanje / pisanje, omogućujući vam upravljanje datotekama izravno iz ove aplikacije. Za prekid veze s mapom smještenom na vašem uređaju, tapnite gumb **Više radnji** i odaberite **Odspoji**.
+Možete i spojiti mapu smještenu na vašem uređaju i imati brzi pristup njezinom sadržaju. Koristite stavku izbornika **Poveži mapu** i odaberite mapu smještenu na vašem uređaju. Tapnite **Gotovo** i aplikacija stvara vezu na tu mapu s pristupom za čitanje / pisanje, omogućujući vam upravljanje datotekama izravno iz ove aplikacije. Za prekid veze s mapom smještenom na vašem uređaju, tapnite gumb **Više radnji** i odaberite **Odspojiti mapu**.
 
 ## Uvoz datoteka smještenih na spojenim USB flash diskovima
 
@@ -115,26 +115,26 @@ Detaljne upute o tome kako spojiti USB flash disk na iPhone i slušati glazbu il
 
 Izbornik Više radnji za trenutno otvorenu mapu nalazi se u gornjem desnom kutu i pruža pristup različitim radnjama.
 
-- **Odaberi** — prebacite se u način odabira za datoteke i mape.
+- **Odabrati** — prebacite se u način odabira za datoteke i mape.
 - **Nova mapa** — stvorite novu mapu unutar trenutne mape.
-- **Pretraži** — aktivirajte funkciju pretraživanja za pronalaženje određene datoteke ili mape.
-- **Sortiraj** — organizirajte datoteke po imenu, veličini, datumu ili koristeći informacije o metapodacima.
+- **Pretražiti** — aktivirajte funkciju pretraživanja za pronalaženje određene datoteke ili mape.
+- **Sortirati** — organizirajte datoteke po imenu, veličini, datumu ili koristeći informacije o metapodacima.
 - **Popis / Mreža** — promijenite prezentaciju sadržaja iz prikaza tablice u prikaz mreže (ili obrnuto).
 - **Pomoć** — pristupite uputama za pomoć.
 
 ## Način odabira
 
-Ako trebate urediti nekoliko datoteka, aktivirajte način odabira tapnutjem na gumb **Više radnji** **"..."** na navigacijskoj traci u gornjem desnom kutu i odabirom stavke izbornika **Odaberi**. To prikazuje potvrdne okvire pokraj svake datoteke. Odaberite željene datoteke tapnutjem na njihove potvrdne okvire. Na odabranim datotekama možete izvesti sljedeće radnje:
+Ako trebate urediti nekoliko datoteka, aktivirajte način odabira tapnutjem na gumb **Više radnji** **"..."** na navigacijskoj traci u gornjem desnom kutu i odabirom stavke izbornika **Odabrati**. To prikazuje potvrdne okvire pokraj svake datoteke. Odaberite željene datoteke tapnutjem na njihove potvrdne okvire. Na odabranim datotekama možete izvesti sljedeće radnje:
 
-- **Pusti sljedeće** — dodajte odabrane datoteke ili mape na vrh reda čekanja playera s trenutnim redoslijedom sortiranja.
-- **Pusti poslije** — dodajte odabrane datoteke ili mape na dno reda čekanja playera s trenutnim redoslijedom sortiranja.
-- **Dodaj u glazbenu biblioteku** — uključite odabrane datoteke ili mape u glazbenu biblioteku.
-- **Dodaj u popis pjesama** — dodajte odabrane datoteke ili mape u popis pjesama.
-- **Kopiraj** — stvorite kopiju odabrane datoteke ili mape.
-- **Prenesi** — prenesite odabranu datoteku ili mapu na udaljenu pohranu.
-- **Premjesti** — premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
-- **Preimenuj** — promijenite naziv odabrane datoteke ili mape.
-- **Izbriši** — uklonite odabranu datoteku ili mapu s uređaja. **Ova radnja je nepovratna.**
+- **Reproducirati sljedeće** — dodajte odabrane datoteke ili mape na vrh reda čekanja playera s trenutnim redoslijedom sortiranja.
+- **Reproducirati kasnije** — dodajte odabrane datoteke ili mape na dno reda čekanja playera s trenutnim redoslijedom sortiranja.
+- **Dodati u biblioteku** — uključite odabrane datoteke ili mape u glazbenu biblioteku.
+- **Dodati na popis za reprodukciju** — dodajte odabrane datoteke ili mape u popis pjesama.
+- **Kopirati** — stvorite kopiju odabrane datoteke ili mape.
+- **Prenijeti** — prenesite odabranu datoteku ili mapu na udaljenu pohranu.
+- **Premjestiti** — premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
+- **Preimenovati** — promijenite naziv odabrane datoteke ili mape.
+- **Izbrisati** — uklonite odabranu datoteku ili mapu s uređaja. **Ova radnja je nepovratna.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Način odabira lokalnih datoteka u Flacboxu" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -144,29 +144,29 @@ Ako trebate urediti nekoliko datoteka, aktivirajte način odabira tapnutjem na g
 
 Za svaku datoteku ili mapu u aplikaciji dostupno je nekoliko radnji, kojima se pristupa tapnutjem na gumb **Više** **"..."**. Ako ne vidite sve radnje, pomaknite se prema dolje za njihov prikaz:
 
-- **Pusti sve** — zamijenite red čekanja playera stavkama iz odabrane mape.
-- **Pusti sljedeće** — dodajte datoteku ili mapu na vrh reda čekanja playera.
-- **Pusti poslije** — dodajte datoteku ili mapu na dno reda čekanja playera.
-- **Dodaj u glazbenu biblioteku** — uključite odabrane datoteke ili mape u glazbenu biblioteku.
-- **Dodaj u popis pjesama** — dodajte datoteku ili mapu u popis pjesama. Ako stvorite popis pjesama iz mape, naziv popisa pjesama bit će automatski dodijeljen.
-- **Dodaj u omiljene** — označite odabrane datoteke ili mape kao omiljene.
-- **Uredi audio oznake** — otvorite ugrađeni editor oznaka za promjenu audio oznaka za odabranu datoteku.
-- **Preimenuj** — izmijenite naziv odabrane datoteke ili mape.
-- **Premjesti** — premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
-- **Kopiraj** — stvorite kopiju odabrane datoteke ili mape.
-- **Prenesi** — prenesite odabranu datoteku ili mapu na udaljenu pohranu.
-- **Dodaj u arhivu** — spakirajte datoteku ili mapu u jednu ZIP datoteku (Premium funkcija).
+- **Reproducirati sve** — zamijenite red čekanja playera stavkama iz odabrane mape.
+- **Reproducirati sljedeće** — dodajte datoteku ili mapu na vrh reda čekanja playera.
+- **Reproducirati kasnije** — dodajte datoteku ili mapu na dno reda čekanja playera.
+- **Dodati u biblioteku** — uključite odabrane datoteke ili mape u glazbenu biblioteku.
+- **Dodati na popis za reprodukciju** — dodajte datoteku ili mapu u popis pjesama. Ako stvorite popis pjesama iz mape, naziv popisa pjesama bit će automatski dodijeljen.
+- **Dodati u favorite** — označite odabrane datoteke ili mape kao omiljene.
+- **Urediti audio oznake** — otvorite ugrađeni editor oznaka za promjenu audio oznaka za odabranu datoteku.
+- **Preimenovati** — izmijenite naziv odabrane datoteke ili mape.
+- **Premjestiti** — premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
+- **Kopirati** — stvorite kopiju odabrane datoteke ili mape.
+- **Prenijeti** — prenesite odabranu datoteku ili mapu na udaljenu pohranu.
+- **Dodati u arhivu** — spakirajte datoteku ili mapu u jednu ZIP datoteku (Premium funkcija).
 - **Prikaži u Finderu** — za datoteke uvezene s Maca, ova radnja otkriva direktorij u Finderu koji sadrži datoteku.
-- **Otvori u** — izvezite datoteku u drugu aplikaciju.
-- **Izbriši** — obrišite datoteku ili mapu s uređaja. **Ova radnja je nepovratna** i ne možete obnoviti obrisane datoteke.
+- **Otvoriti u** — izvezite datoteku u drugu aplikaciju.
+- **Izbrisati** — obrišite datoteku ili mapu s uređaja. **Ova radnja je nepovratna** i ne možete obnoviti obrisane datoteke.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Više radnji za lokalnu datoteku u Flacboxu" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
 {{< /cards >}}
 
-## Offline mape
+## Izvanmrežne mape
 
-Offline način rada je praktična funkcija koja vam omogućuje pristup omiljenoj glazbi čak i kada niste spojeni na internet. Kada omogućite offline način rada za bilo koji album, izvođača, popis pjesama, žanr ili udaljenu mapu, sve datoteke unutar te kolekcije automatski se preuzimaju na vaš uređaj za offline reprodukciju. Tim datotekama možete prikladno pristupiti u odjeljku **Offline mape** aplikacije.
+Offline način rada je praktična funkcija koja vam omogućuje pristup omiljenoj glazbi čak i kada niste spojeni na internet. Kada omogućite offline način rada za bilo koji album, izvođača, popis pjesama, žanr ili udaljenu mapu, sve datoteke unutar te kolekcije automatski se preuzimaju na vaš uređaj za offline reprodukciju. Tim datotekama možete prikladno pristupiti u odjeljku **Izvanmrežne mape** aplikacije.
 
 Još praktičnije je što kada dodate nove datoteke na udaljeni poslužitelj u mapi koju ste označili za offline korištenje, te nove dodaci se automatski preuzimaju na vaš uređaj. To osigurava da imate najnoviju glazbu spremnu za offline uživanje — savršeno za putovanja, letove ili prelazak između Wi-Fi mreža.
 
@@ -181,5 +181,5 @@ Detaljne upute o tome kako reproducirati offline glazbu u Flacboxu — uključuj
 Otvaranjem postavki aplikacije i odlaskom na Personalizacija → Stil zaslona Lokalnih datoteka, možete konfigurirati prezentaciju Lokalnih datoteka. 
 Dostupne opcije su:
 
-- **Jednostavni izbornik** — prikazuje mape smještene u direktoriju Dokumenti aplikacije izravno.
+- **Obični izbornik** — prikazuje mape smještene u direktoriju Dokumenti aplikacije izravno.
 - **Grupirani izbornik** — prikazuje sadržaj zaslona grupiran po kategorijama (Brzi pristup, Posebne mape, Datoteke u ovoj aplikaciji, Datoteke na ovom uređaju i slično) za pregledaniji pregled.

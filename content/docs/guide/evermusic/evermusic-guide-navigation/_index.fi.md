@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic tarjoaa intuitiivisen käyttöliittymän, joka muistuttaa läheisesti natiivaa Musiikki-sovellusta. Se erottuu monista suosituista musiikkisovelluksista sisäänrakennetun tiedostonhallinnan ansiosta, joka antaa käyttäjille mahdollisuuden muokata äänitiedostoja ja siirtää niitä saumattomasti pilvitallennukseen ja sieltä pois.
 
-Evermusicin toiminnallisuus on jaettu harkitusti kahteen erilliseen osaan: Musiikkikirjastoon, joka on kätevästi saatavilla "Musiikkikirjasto"- ja "Soittolistat"-välilehtien kautta, sekä Tiedostot-osioon, joka löytyy "Yhteydet"- ja "Paikalliset tiedostot" -välilehtien alta.
+Evermusicin toiminnallisuus on jaettu harkitusti kahteen erilliseen osaan: Musiikkikirjastoon, joka on kätevästi saatavilla "Kirjasto"- ja "Soittolistat"-välilehtien kautta, sekä Tiedostot-osioon, joka löytyy "Yhteydet"- ja "Paikalliset tiedostot" -välilehtien alta.
 
 ## Osiot
 
@@ -40,7 +40,7 @@ Paikalliset tiedostot -osio on jaettu kahteen kategoriaan: "Tiedostot tässä so
 
 **Asetukset:** Muokkaa sovelluksen asetuksia, mukaan lukien suosittuja vaihtoehtoja kuten crossfade-toisto, musiikkikirjaston synkronointi, soittimen välimuisti, albumikansitaiteen välimuisti, käyttöliittymä ja lokalisointi.
 
-**Pikakäyttö:** Navigoi saumattomasti suosikkikappaleisiisi ja tiedostoihisi sekä äskettäin toistettuihin kappaleisiin. Mac- ja iPad-käyttäjille on saatavilla erillinen osio, kun taas iPhone-käyttäjät löytävät ne kätevästi "Paikalliset tiedostot"-, "Yhteydet"- ja "Musiikkikirjasto"-osioista näytön yläosasta.
+**Pikakäyttö:** Navigoi saumattomasti suosikkikappaleisiisi ja tiedostoihisi sekä äskettäin toistettuihin kappaleisiin. Mac- ja iPad-käyttäjille on saatavilla erillinen osio, kun taas iPhone-käyttäjät löytävät ne kätevästi "Paikalliset tiedostot"-, "Yhteydet"- ja "Kirjasto"-osioista näytön yläosasta.
 
 ## Mini-soitin iPhonessa
 
@@ -71,7 +71,7 @@ Käytännöllisesti katsoen jokaisella näytön sisältöobjektilla on "Lisää 
 Ylätyökalupalkki, joka sijaitsee kätevästi juuri navigointipalkin alla, tarjoaa nopean pääsyn useisiin hyödyllisiin toimintoihin.  
 Voit helposti näyttää tai piilottaa tämän työkalupalkin yksinkertaisella alaspäin pyyhkäisyllä. Tässä on luettelo toiminnoista:
 
-- **Haku:** Aloita haku nykyisessä kontekstissa.
+- **Etsi:** Aloita haku nykyisessä kontekstissa.
 - **Jatka toistoa:** Evermusic tarjoaa saumattoman "Jatka toistoa" -ominaisuuden, joka on suunniteltu vaivattomasti palauttamaan äänisoittimen tila nykyiselle hakemistolle, albumille, artistille tai soittolistalle viimeksi tallennetusta kohdasta. Tämä toiminto on käytettävissä, jos se on otettu käyttöön sovelluksen asetuksissa.
 - **Toista kaikki:** Lisää helposti kaikki kappaleet nykyiseltä sivulta äänisoittimen jonoon säilyttäen nykyisen lajittelujärjestyksen.
 - **Sekoita kaikki:** Lisää kaikki kappaleet nykyiseltä sivulta äänisoittimen jonoon sekoittaen ne ennen lisäämistä ihastuttavan kuuntelukokemuksen saamiseksi.
@@ -187,22 +187,22 @@ CarPlay-käyttöliittymä peilaa kirjastosi eniten käytettyjä osia Applen auto
 - **Paikalliset tiedostot** — kansiot sovelluksen Asiakirjat-hakemistossa ja Offline-kansiot.
 - **Yhteydet** — yhdistetyt pilvipalvelutilisi, jotta voit valita kappaleen suoraan Google Drivesta, Dropboxista, iCloud Drivesta, MEGAsta, Synologysta tai muusta lähteestä pysäköinnin aikana.
 
-Jokainen kappale soi Evermusicin täydellisen äänimootterin kautta — mukaan lukien **10-bändinen taajuuskorjain**, **crossfade**, **tauoton toisto**, **tilaääni** ja **toistonopeuden säätö** — joten autossa kuulemasi musiikki kuulostaa samalta kuin puhelimellasi, ilman lisäasetuksia.
+Jokainen kappale soi Evermusicin täydellisen äänimootterin kautta — mukaan lukien **10-bändinen taajuuskorjain**, **crossfade**, **katkeamaton toisto**, **tilaääni** ja **toistonopeuden säätö** — joten autossa kuulemasi musiikki kuulostaa samalta kuin puhelimellasi, ilman lisäasetuksia.
 
 ### "Nyt soi" -malli
 
-Tavallinen CarPlay **Nyt soi** -malli antaa sinulle rattiin sopivat säätimet, joita jokainen kuljettaja odottaa: suuri kansitaide, Toista / Tauko, Edellinen / Seuraava, liukusäädin ja **Seuraavana**-jono. Voit myös ottaa käyttöön "Lisää kirjanmerkki" ja "Lisää suosikkeihin" Lukitusnäytön / CarPlayn toimintojoukolle kohdassa **Asetukset → Äänisoitin → Personointi → Toistosäätimet lukitusnäytöllä**, jotta voit tähdittää kappaleita katsomatta tietä.
+Tavallinen CarPlay **Nyt soi** -malli antaa sinulle rattiin sopivat säätimet, joita jokainen kuljettaja odottaa: suuri kansitaide, Toista / Tauko, Edellinen / Seuraava, liukusäädin ja **Seuraavana**-jono. Voit myös ottaa käyttöön "Lisää kirjanmerkki" ja "Lisää suosikkeihin" Lukitusnäytön / CarPlayn toimintojoukolle kohdassa **Asetukset → Äänisoitin → Personointi → Toiston säätimet lukitusnäytöllä**, jotta voit tähdittää kappaleita katsomatta tietä.
 
 ### Turvallisen ajamisen vinkkejä
 
 CarPlay on suunniteltu pitämään huomiosi tiellä — ja Evermusic noudattaa samoja periaatteita. Käytä näitä tapoja pysyäksesi turvassa:
 
 - **Luo soittolistat etukäteen kotona.** Kymmenien albumien selaaminen tiellä häiritsee. Tee muutama "ajo"-soittolista etukäteen ja ota käyttöön **Offline-tila** jokaiselle, jotta ne toistuvat ilman mobiiliverkon signaalia tunneleissa ja maaseudulla.
-- **Ota käyttöön "Keskeytä toisto yhdistettäessä"** kohdassa **Asetukset → CarPlay → Keskeytä toisto yhdistettäessä**. Tämä pysäyttää Evermusicin heti kun CarPlay yhdistää, jotta et saa äkillistä äänenpyrähdystä kuulokkeiden tasoista.
+- **Pidä "Jatka laitteen yhdistyessä" pois päältä** kohdassa **Asetukset → Äänisoitin → Yleinen** (se on oletuksena pois päältä). Tällöin Evermusic ei jatka toistoa automaattisesti heti kun CarPlay yhdistää, jotta et saa äkillistä äänenpyrähdystä kuulokkeiden tasoista.
 - **Käytä ääniohjauksia.** Paina **ääniohjainpainiketta** ohjauspyörässäsi tai sano *"Hei Siri, toista ajamissoittolistani Evermusic-sovelluksessa"* — Siri Intents -tuki tarkoittaa, että voit aloittaa toiston, ohittaa kappaleita ja säätää äänenvoimakkuutta koskematta näyttöön.
 - **Kiinnitä "Nyt soi" -widget CarPlay-kojelautaan** (katso yllä oleva osio), jotta sinun ei tarvitse avata koko sovellusta keskeyttääksesi tai ohittaaksesi — useimmat toiminnot ovat yhden napautuksen päässä kojelaudalta.
-- **Alenna metadatan lukurinopeutta.** Jos olet mobiiliverkolla suuren kirjaston kanssa, aseta **Asetukset → Musiikkikirjasto → Metadatan lukeminen** asetukseksi **Nykyinen kappale**, jotta sovellus ei tee tuhansia pilvi-pyyntöjä taustalla ajaessasi.
-- **Poista kuvat käytöstä CarPlayssä** kun kirjastosi on suuri. **Asetukset → CarPlay → Näytä kuvat → Pois** pitää luettelot nopeina hitaammissa päälaitteissa ja vähentää visuaalista sotkua.
+- **Alenna metadatan lukurinopeutta.** Jos olet mobiiliverkolla suuren kirjaston kanssa, aseta **Asetukset → Kirjasto → Metatietojen tarkistus → Lukutila** asetukseksi **Nykyinen kappale**, jotta sovellus ei tee tuhansia pilvi-pyyntöjä taustalla ajaessasi.
+- **Poista kuvat käytöstä CarPlayssä** kun kirjastosi on suuri. **Asetukset → CarPlay → Näytä kuvat → Pois päältä** pitää luettelot nopeina hitaammissa päälaitteissa ja vähentää visuaalista sotkua.
 - **Älä lue Sanoitukset-widgetiä ajaessasi.** Se on turvallista punaisilla liikennevaloilla tai matkustajan kanssa, mutta muuten pidä huomiosi tiellä ja kuuntele sen sijaan.
 
 Jos jokin näyttää vialliselta ajon aikana, turvallisin ratkaisu on aina pysähtyä ja käyttää iPhonea suoraan — älä säädä päälaitetta nopealla ajonopeudella.

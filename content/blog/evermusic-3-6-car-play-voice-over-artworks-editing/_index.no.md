@@ -35,7 +35,7 @@ Evermusic fungerer nå med Apple CarPlay. Få tilgang til spillelistene og album
 Evermusic 3.6 inkluderer komplett VoiceOver-støtte for brukere med synshemming:
 
 - Alle UI-elementer har beskrivende etiketter og tilgjengelighetstips
-- **Simple User Interface**-modus i **Settings > Accessibility** fjerner visuelt rot
+- **Tekstmodus** i **Innstillinger > Tilgjengelighet** fjerner visuelt rot
 - Jevn navigasjon gjennom hele appen
 
 Dette gjør Evermusic til en av få tredjeparts musikkspillere med grundig VoiceOver-støtte på iOS.
@@ -44,7 +44,7 @@ Dette gjør Evermusic til en av få tredjeparts musikkspillere med grundig Voice
 
 Spill Evermusic-lyd sammen med andre apper samtidig.
 
-- Aktiver i **Settings > Audio Player > General > Audio Output Mode**
+- Aktiver i **Innstillinger > Lydavspiller > Generelt > Lydutgangsmodus**
 - Nyttig for å mikse musikk med spilllyd, navigasjon eller DJ-apper
 
 ## Automatisk gjenopptaking av avspilling
@@ -54,7 +54,7 @@ Evermusic lagrer lytteposisjonen din automatisk. Når du åpner appen på nytt:
 - **Køen**, **gjeldende spor** og **avspillingsposisjonen** din gjenopprettes
 - Ideelt for lydbøker og podkaster
 
-Aktiver på: **Settings > Audio Player > General > Save Audio Player State**
+Aktiver på: **Innstillinger > Lydavspiller > Generelt > Lagre avspillingskø** for å gjenopprette køen og gjeldende spor, og **Lagre avspillingsposisjon** for å huske avspillingsposisjonen i hver fil
 
 ## Redigering av albumomslag og tagger
 
@@ -91,5 +91,5 @@ Ja. Evermusic inkluderer en innebygd tag-editor som fungerer med FLAC-, MP3- og 
 {{% /ls-details %}}
 
 {{% ls-details title="Husker Evermusic hvor jeg stoppet å lytte?" closed="true" %}}
-Ja. Når "Save Audio Player State" er aktivert, gjenoppretter Evermusic køen, gjeldende spor og nøyaktig avspillingsposisjon når du åpner appen på nytt.
+Ja. Når "Lagre avspillingskø" er aktivert, gjenoppretter Evermusic køen og gjeldende spor når du åpner appen på nytt. Slå også på "Lagre avspillingsposisjon" for å gjenoppta hver fil på nøyaktig det stedet du stoppet.
 {{% /ls-details %}}

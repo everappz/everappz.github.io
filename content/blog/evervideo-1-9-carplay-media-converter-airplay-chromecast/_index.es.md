@@ -58,7 +58,7 @@ Para ver vídeo en la pantalla del coche se necesita un coche compatible con ví
 El vídeo en CarPlay usa los **ajustes de transcodificación de AirPlay**, así que un solo lugar controla tanto tu Apple TV como tu coche:
 
 - **Transcodificación**: actívala para convertir los vídeos que el coche no puede reproducir. Si está desactivada, solo los archivos MP4, MOV y M4V se abren como vídeo, y los demás vídeos se reproducen como audio.
-- **Resolución de video**: las pantallas de los coches son pequeñas, así que 720p o 480p suele ser más que suficiente y hace que la conversión sea más rápida y gaste menos batería.
+- **Resolución de vídeo**: las pantallas de los coches son pequeñas, así que 720p o 480p suele ser más que suficiente y hace que la conversión sea más rápida y gaste menos batería.
 - **Limitar a 30 fps** y **Aceleración por hardware**: deja ambas activadas para una reproducción lo más fluida posible.
 - **Convertir HDR a SDR**: actívala si los vídeos HDR se ven demasiado oscuros o apagados en la pantalla del coche.
 - **Calidad de audio**: la tasa de bits AAC del sonido convertido, de 96 a 320 kbps.
@@ -106,7 +106,7 @@ Evervideo tiene un motor de transcodificación integrado basado en **FFmpeg**, e
 
 Cada tipo de transmisión tiene sus propios ajustes de transcodificación, para que puedas adaptarlos a tu televisor y a tu Wi-Fi:
 
-- **Resolución de video**: *Original*, 1080p, 720p, 480p, 360p, 240p o 160p. Elige una resolución más baja si el vídeo se entrecorta en una red lenta. Un ajuste más bajo también convierte más rápido. *Original* mantiene la resolución de origen y nunca la aumenta.
+- **Resolución de vídeo**: *Original*, 1080p, 720p, 480p, 360p, 240p o 160p. Elige una resolución más baja si el vídeo se entrecorta en una red lenta. Un ajuste más bajo también convierte más rápido. *Original* mantiene la resolución de origen y nunca la aumenta.
 - **Calidad de audio**: la tasa de bits AAC del audio convertido, de 96 a 320 kbps (192 kbps por defecto). Un valor más alto suena más parecido al original, pero necesita una conexión más potente.
 - **Limitar a 30 fps**: el vídeo a 60 fps es el más difícil de convertir en tiempo real. Limitarlo a 30 fps reduce aproximadamente a la mitad el trabajo y el ancho de banda.
 - **Aceleración por hardware**: usa el hardware de vídeo de tu dispositivo para convertir mucho más rápido. Desactívala solo si un vídeo no se reproduce.
@@ -126,7 +126,7 @@ También hemos rediseñado las pantallas de dispositivos de AirPlay y Chromecast
 
 Evervideo 1.9 añade un **conversor multimedia** completo integrado en la app. Hasta ahora, cambiar el formato de un vídeo, reducirlo para una app de mensajería o guardar su banda sonora implicaba instalar otra app de conversión o subir tus archivos a una web. Ahora todo ocurre en tu iPhone, iPad o Mac, sin subidas, sin marcas de agua y sin esperar en una cola en línea.
 
-Abre el menú contextual de cualquier archivo de vídeo o audio y elige **Convertir video**, **Convertir audio** o **Extraer audio**. Escoge una configuración predefinida o ajusta cada opción tú mismo, elige la pista de audio cuando un archivo tenga más de una y toca **Convertir**. Las conversiones se ejecutan en segundo plano como tareas: puedes seguir viendo vídeos, navegando o usando otras apps mientras trabajan, seguir el progreso en la lista de tareas de conversión y encontrar los resultados en la nueva carpeta **Archivos convertidos**. Desde ahí puedes reproducirlos, moverlos a una carpeta, subirlos a la nube o compartirlos con cualquier app.
+Abre el menú contextual de cualquier archivo de vídeo o audio y elige **Convertir vídeo**, **Convertir audio** o **Extraer audio**. Escoge una configuración predefinida o ajusta cada opción tú mismo, elige la pista de audio cuando un archivo tenga más de una y toca **Convertir**. Las conversiones se ejecutan en segundo plano como tareas: puedes seguir viendo vídeos, navegando o usando otras apps mientras trabajan, seguir el progreso en la lista de tareas de conversión y encontrar los resultados en la nueva carpeta **Archivos convertidos**. Desde ahí puedes reproducirlos, moverlos a una carpeta, subirlos a la nube o compartirlos con cualquier app.
 
 El conversor se basa en **FFmpeg**, así que lee prácticamente todos los formatos que Evervideo puede reproducir: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS y muchos más. Para la salida en MP4 y MOV usa el codificador de vídeo de Apple del chip de tu dispositivo, lo que hace que la conversión sea muchas veces más rápida que la codificación por software y gaste menos batería.
 
@@ -142,8 +142,8 @@ No necesitas saber qué es un códec o una tasa de bits. Los preajustes se agrup
 
 - *Vídeo vertical* (9:16) para Reels, TikTok, Shorts y Stories.
 - *Vídeo retrato* (4:5) para publicaciones de Instagram.
-- *Video cuadrado* (1:1) para el feed de Instagram.
-- *Video horizontal* (16:9) para YouTube.
+- *Vídeo cuadrado* (1:1) para el feed de Instagram.
+- *Vídeo horizontal* (16:9) para YouTube.
 
 Los formatos vertical (9:16 y 4:5) y cuadrado recortan el vídeo para llenar el encuadre, así que no hay barras negras. El horizontal conserva la imagen completa y añade barras solo cuando hace falta, así que no se corta nada.
 
@@ -161,7 +161,7 @@ Los formatos vertical (9:16 y 4:5) y cuadrado recortan el vídeo para llenar el 
 ¿Prefieres ajustarlo todo tú mismo? La configuración personalizada te da control total:
 
 - **Formato**: MP4, MOV, MKV, WebM, AVI, MPG o GIF. El formato determina qué códecs están disponibles.
-- **Códec de video**: H.264, HEVC (H.265), VP9, VP8, MPEG o Motion JPEG. H.264 se reproduce en todas partes y se codifica por hardware; HEVC ocupa menos pero es menos universal; VP9 y VP8 son para la web; MPEG y Motion JPEG son para dispositivos y software antiguos.
+- **Códec de vídeo**: H.264, HEVC (H.265), VP9, VP8, MPEG o Motion JPEG. H.264 se reproduce en todas partes y se codifica por hardware; HEVC ocupa menos pero es menos universal; VP9 y VP8 son para la web; MPEG y Motion JPEG son para dispositivos y software antiguos.
 - **Resolución**: desde el tamaño original, pasando por 4K, 1440p, 1080p, 720p, 480p, 360p, 240p y 160p.
 - **Relación de aspecto**: original, vertical 9:16, retrato 4:5, cuadrada 1:1, clásica 4:3, horizontal 16:9 o cinematográfica 21:9, con **Ajustar (letterbox)** para conservar la imagen completa o **Rellenar (recortar)** para llenar el encuadre.
 - **Frecuencia de fotogramas**: original, 24, 30 o 60 fps.
@@ -194,7 +194,7 @@ Los mismos preajustes de audio sirven para tus archivos de música y audio. Conv
 
 ### Exportar desde Fotos e iTunes
 
-Los vídeos de tu **fototeca** y de tu **biblioteca de iTunes / Apple Music** ahora se pueden convertir y exportar a tus archivos de Evervideo. Guarda un vídeo de Fotos como un MP4 más pequeño para enviarlo, convierte un clip a cámara lenta o HDR en una versión que se reproduzca en todas partes, o guarda una copia de un vídeo musical como archivo normal que puedes subir a la nube o pasar a tu ordenador.
+Los vídeos de tu **Biblioteca de fotos** y de tu **biblioteca de iTunes / Apple Music** ahora se pueden convertir y exportar a tus archivos de Evervideo. Guarda un vídeo de Fotos como un MP4 más pequeño para enviarlo, convierte un clip a cámara lenta o HDR en una versión que se reproduzca en todas partes, o guarda una copia de un vídeo musical como archivo normal que puedes subir a la nube o pasar a tu ordenador.
 
 ## Wi-Fi Drive: mira y escucha en el navegador de tu ordenador
 

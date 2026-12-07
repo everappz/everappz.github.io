@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Μάθετε πώς να χρησιμοποιείτε το Evervideo — τον all-in-one cloud βιντεοαναπαραγωγό για iPhone, iPad και Mac. Μεταδώστε και κατεβάστε βίντεο από iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA και S3 — καθώς και Plex, Jellyfin, Emby, Subsonic και Navidrome. Picture-in-Picture, πρωτεύοντες και δευτερεύοντες υπότιτλοι, ισοσταθμιστές ήχου και βίντεο, ροές RTSP IP κάμερας, Chromecast, AirPlay 2, αποκωδικοποίηση υλικού H.264/HEVC, ενσωμάτωση βιβλιοθήκης Φωτογραφιών και Apple Music και compact always-on-top αναπαραγωγός.'
+description: 'Μάθετε πώς να χρησιμοποιείτε το Evervideo — τον all-in-one cloud βιντεοαναπαραγωγό για iPhone, iPad και Mac. Μεταδώστε και κατεβάστε βίντεο από iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA και S3 — καθώς και Plex, Jellyfin, Emby, Subsonic και Navidrome. Εικόνα εντός εικόνας, ενσωματωμένοι και εξωτερικοί υπότιτλοι, ισοσταθμιστές ήχου και βίντεο, ροές RTSP IP κάμερας, Chromecast, AirPlay 2, αποκωδικοποίηση υλικού H.264/HEVC, ενσωμάτωση βιβλιοθήκης Φωτογραφιών και Apple Music και compact always-on-top αναπαραγωγός.'
 keywords: [
   "οδηγός Evervideo", "πώς να χρησιμοποιήσετε το Evervideo", "cloud βιντεοαναπαραγωγός iPhone", "βιντεοαναπαραγωγός Mac",
   "MKV player iOS", "FFmpeg βιντεοαναπαραγωγός", "HEVC βιντεοαναπαραγωγός iPhone",
   "Picture-in-Picture βίντεο iPhone", "PiP βιντεοαναπαραγωγός iPad",
   "RTSP player iPhone", "προβολέας IP κάμερας", "DLNA βιντεοαναπαραγωγός",
   "Plex client iPhone", "Jellyfin client iOS", "Emby client iPad",
-  "αναπαραγωγός υποτίτλων iOS", "SRT VTT ASS υπότιτλοι", "δευτερεύοντες υπότιτλοι iPhone",
+  "αναπαραγωγός υποτίτλων iOS", "SRT VTT ASS υπότιτλοι",
   "ισοσταθμιστής βίντεο iOS", "ισοσταθμιστής ήχου βιντεοαναπαραγωγός", "εξωτερικό DAC βίντεο",
   "μετάδοση βίντεο από Google Drive", "μετάδοση βίντεο από Dropbox",
   "μετάδοση βίντεο από OneDrive", "μετάδοση βίντεο από iCloud Drive",
@@ -49,7 +49,7 @@ tags: ["evervideo", "οδηγός", "βιντεοαναπαραγωγός", "PiP
 - **Επιλογή τράκ υποτίτλων** ιδανική για εκμάθηση γλωσσών.
 - **Εξωτερικά αρχεία υποτίτλων** (`.srt`, `.vtt`, `.ass`, `.ssa`) φορτωμένα από οπουδήποτε στη συσκευή σας ή από το cloud.
 - **libass** για πλήρως στυλιζαρισμένη απόδοση ASS/SSA.
-- **Επιλογή γραμματοσειράς ανά τράκ και καθολική** για υποτίτλους.
+- Επιλογή **Μέγεθος γραμματοσειράς υποτίτλων**.
 - **Επιλογή ηχητικού τράκ** — επιλέξτε τη μεταγλώττιση, το σχόλιο ή τον τράκ σκηνοθέτη.
 - **Επιλογή βιντεοτράκ** για αρχεία πολλαπλών γωνιών ή πολλαπλών εκδόσεων.
 
@@ -57,9 +57,9 @@ tags: ["evervideo", "οδηγός", "βιντεοαναπαραγωγός", "PiP
 
 Δύο ισοσταθμιστές, δίπλα-δίπλα: ένας ισοσταθμιστής ήχου για ρύθμιση μπάσων και πρίμα (με εισαγωγή / εξαγωγή προσαρμοσμένων προεπιλογών) και ένας ισοσταθμιστής βίντεο για ρύθμιση φωτεινότητας, αντίθεσης, κορεσμού και απόχρωσης (επίσης με εισαγωγή / εξαγωγή). Και οι δύο μηχανές εκθέτουν επίσης audiophile ελέγχους: ρυθμός δειγματοληψίας εξόδου ήχου, αριθμός καναλιών, διάρκεια IO buffer και μεικτός τρόπος — για χρήστες με εξωτερικά DAC και δέκτες οικιακού κινηματογράφου.
 
-### Cast, AirPlay και Picture-in-Picture
+### Cast, AirPlay και Εικόνα εντός εικόνας
 
-- **Picture-in-Picture (PiP):** συνεχίστε να παρακολουθείτε ενώ χρησιμοποιείτε άλλες εφαρμογές.
+- **Εικόνα εντός εικόνας (PiP):** συνεχίστε να παρακολουθείτε ενώ χρησιμοποιείτε άλλες εφαρμογές.
 - **AirPlay 2:** αποστολή βίντεο σε Apple TV, HomePod ή οποιοδήποτε ηχείο / τηλεόραση AirPlay 2.
 - **Google Chromecast:** μετάδοση απευθείας σε Chromecast ή Cast-ενεργοποιημένη τηλεόραση.
 - **Compact player:** ένας επίμονος mini player πάνω από κάθε οθόνη, ώστε να μπορείτε να περιηγείστε στη βιβλιοθήκη σας χωρίς να χάνετε το βίντεο.
@@ -82,7 +82,7 @@ tags: ["evervideo", "οδηγός", "βιντεοαναπαραγωγός", "PiP
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Λίστες αναπαραγωγής" subtitle="Δημιουργία λιστών αναπαραγωγής από cloud, τοπικά αρχεία, Φωτογραφίες ή βιβλιοθήκη Μουσικής, εισαγωγή M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Media Player" subtitle="Picture-in-Picture, ηχητικοί και βιντεοτράκ, υπότιτλοι, ισοσταθμιστές ήχου + βίντεο, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Media Player" subtitle="Εικόνα εντός εικόνας, ηχητικοί και βιντεοτράκ, υπότιτλοι, ισοσταθμιστές ήχου + βίντεο, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Ρυθμίσεις" subtitle="Μηχανή ήχου, αποκωδικοποιητής βίντεο, υπότιτλοι, βιβλιοθήκη, διαχειριστής αρχείων, widgets, εξατομίκευση, γλώσσα, αντίγραφο ασφαλείας." >}}
 

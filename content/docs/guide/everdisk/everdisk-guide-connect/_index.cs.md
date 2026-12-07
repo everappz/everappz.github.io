@@ -16,7 +16,7 @@ Jakmile na obrazovce [Sdílení](/docs/guide/everdisk/everdisk-guide-sharing) kl
 
 Použijte tuto možnost pro zobrazení fotek, videí a hudby na chytré televizi nebo mediálním přehrávači.
 
-1. V **Nastavení → Sdílení → Připojení** se ujistěte, že je **TV a mediální centrum** zapnuté (ve výchozím nastavení je).
+1. V **Nastavení → Sdílení → Připojení** se ujistěte, že je **Televize a mediální centrum** zapnuté (ve výchozím nastavení je).
 2. Na obrazovce Sdílení klepněte na **Spustit**.
 3. Na televizi otevřete její vestavěný mediální přehrávač nebo aplikaci mediálního serveru (může se jmenovat Media Player, SmartShare, AllShare a podobně).
 4. Vaše zařízení se objeví v seznamu mediálních serverů pod svým názvem (například "Speedy-Hare"). Vyberte je.
@@ -65,7 +65,7 @@ Použijte tuto možnost, aby se vaše zařízení zobrazilo jako běžný disk n
 2. Zadejte adresu WebDAV zobrazenou v Everdisku.
 3. Zadejte přihlašovací jméno a heslo, pokud jste je nastavili.
 
-**V Linuxu**
+**Na Linuxu**
 
 1. Otevřete svého správce souborů a zvolte **Připojit k serveru** (nebo použijte `davs://` / `dav://`).
 2. Zadejte adresu WebDAV zobrazenou v Everdisku.
@@ -110,7 +110,7 @@ Použijte tuto možnost, když není k dispozici Wi-Fi, nebo když chcete nejryc
 
 1. Připojte svůj iPhone nebo iPad k Macu běžným nabíjecím kabelem.
 2. Pokud budete na zařízení dotázáni, klepněte na **Důvěřovat tomuto počítači**.
-3. V Everdisku klepněte na **Spustit**. Objeví se poznámka **Rychlé připojení k dispozici** a obrazovka Sdílení zobrazí další adresu s odznakem **Kabelové připojení**, která končí na `.local`.
+3. V Everdisku klepněte na **Spustit**. Objeví se poznámka **K dispozici rychlé připojení** a obrazovka Sdílení zobrazí další adresu s odznakem **Připojení kabelem**, která končí na `.local`.
 4. Na Macu otevřete Finder → **Otevřít → Připojit k serveru** (**⌘K**) a zadejte tuto adresu `.local` (funguje pro připojení Prohlížeč i Počítač).
 5. Vaše zařízení se otevře přes kabel - rychleji než přes Wi-Fi a data se nikdy nedostanou na router ani na internet.
 

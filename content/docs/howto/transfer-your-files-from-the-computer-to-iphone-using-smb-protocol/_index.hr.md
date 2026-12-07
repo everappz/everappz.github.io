@@ -54,23 +54,23 @@ Slijedite ove korake za omogućavanje besprijekornog pristupa između vašeg ra�
 ## Korak 2: Povežite svoj iOS uređaj
 
 1. Otvorite aplikaciju na svom iPhoneu ili iPadu.
-2. Idite na karticu "Povezivanja".
+2. Idite na karticu "Veze".
 
    {{< figure
   src="/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_1b1864a302194414a6ec4dc14f95bfaf~mv2.png"
-  alt="Zaslon Povezivanja u Evermusicu"
-  caption="Zaslon Povezivanja u Evermusicu"
+  alt="Zaslon Veze u Evermusicu"
+  caption="Zaslon Veze u Evermusicu"
   width="400"
 >}}
 
 *Ako se vaše računalo pojavi u odjeljku "Dostupni uređaji":*
 
-Ako je vaše računalo vidljivo u odjeljku "Dostupni uređaji" i odabrali ste "Svi: Samo čitanje" u prethodnom koraku, jednostavno dodirnite svoje računalo i automatski će se povezati.
+Ako je vaše računalo vidljivo nakon što dodirnete "Dostupni uređaji" u odjeljku "Lokalna mreža" i odabrali ste "Svi: Samo čitanje" u prethodnom koraku, jednostavno dodirnite svoje računalo i automatski će se povezati.
 
 *Ako se vaše računalo ne pojavi automatski:*
 
-1. Dodirnite "Poveži se s uslugom u oblaku".
-2. Odaberite "SMB" na zaslonu "Poveži se s uslugom u oblaku".
+1. Dodirnite "Povezati pohranu u oblaku".
+2. Odaberite "SMB" na zaslonu "Povezati pohranu u oblaku".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Ako je vaše računalo vidljivo u odjeljku "Dostupni uređaji" i odabrali ste "S
   width="400"
 >}}
 
-6. Nakon što povežete računalo putem SMB protokola, pojavit će se u odjeljku "Usluge u oblaku" na zaslonu "Povezivanja".
+6. Nakon što povežete računalo putem SMB protokola, pojavit će se u odjeljku "Pohrana u oblaku" na zaslonu "Veze".
 7. Otvorite povezanu uslugu i idite do željene mape.
 
   {{< figure
@@ -127,7 +127,7 @@ Ponekad možete naići na probleme s mapama koje sadrže posebne znakove pri kor
 2. **Koristite sistemski izbornik za otvaranje datoteka:**  
    • Idite na "Lokalne datoteke".  
    • Pomaknite se prema dolje do odjeljka "Datoteke na ovom uređaju".  
-   • Dodirnite "Otvori datoteke..." ili "Otvori mape...".  
+   • Dodirnite "Otvoriti datoteke..." ili "Otvoriti mape...".  
    • Pronađite svoj poslužitelj i odaberite datoteke ili mape koje trebate.  
    • Dodirnite "Otvori" za potvrdu odabira.
 

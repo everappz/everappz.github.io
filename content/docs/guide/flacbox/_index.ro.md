@@ -39,7 +39,7 @@ Flacbox dispune de buffering inteligent pentru streaming fluid și un manager de
 
 ### Bibliotecă Muzicală Organizată Automat
 
-Când importați piese audio, Flacbox scanează metadatele acestora și le organizează într-o Bibliotecă Muzicală ordonată — grupate pe Cântece, Cântece neredate, Albume, Artiști de album, Artiști, Genuri și Compozitori. Folosiți căutarea integrată pentru a găsi orice în câteva secunde, filtrați după sursă (cloud online / offline / dispozitiv) și alegeți între aspectele de bibliotecă Simplu / Grupat / Cu file. Pentru biblioteci cu compilații mixte de „artiști diverși", Flacbox oferă vizualizări dedicate Toate albumele / Albume exclusive / Albume solo pentru a afișa rezultatele corecte fără zgomot.
+Când importați piese audio, Flacbox scanează metadatele acestora și le organizează într-o Bibliotecă Muzicală ordonată — grupate pe Cântece, Cântece neredate, Albume, Artiști de album, Artiști, Genuri și Compozitori. Folosiți căutarea integrată pentru a găsi orice în câteva secunde, filtrați după sursă (cloud online / offline / dispozitiv) și alegeți între aspectele de bibliotecă Simplu / Cu taburi. Pentru biblioteci cu compilații mixte de „artiști diverși", Flacbox oferă vizualizări dedicate Toate albumele / Albume exclusive / Albume solo pentru a afișa rezultatele corecte fără zgomot.
 
 ### Corectați Metadatele și Etichetați Muzica
 

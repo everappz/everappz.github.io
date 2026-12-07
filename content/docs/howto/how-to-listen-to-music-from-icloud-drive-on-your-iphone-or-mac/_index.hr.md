@@ -84,10 +84,10 @@ Sada kada imate potrebnu aplikaciju instaliranu, slijedite ove korake za postavl
 
 **Za iOS:**
 
-1. Otvorite aplikaciju i navigirajte na karticu «Povezivanja».
-2. Dodirnite «Poveži uslugu u oblaku».
+1. Otvorite aplikaciju i navigirajte na karticu «Veze».
+2. Dodirnite «Povezati pohranu u oblaku».
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="Poveži uslugu u oblaku" width="400" >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="Povežite uslugu u oblaku" width="400" >}}
 
 1. Odaberite «iCloud Drive» iz opcija.
 
@@ -101,7 +101,7 @@ Sada kada imate potrebnu aplikaciju instaliranu, slijedite ove korake za postavl
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="Odabir datoteka u mapi iCloud Drivea" width="400"  >}}
 
-6. Nakon što odaberete mapu, ona će se pojaviti u odjeljku «Usluge u oblaku».
+6. Nakon što odaberete mapu, ona će se pojaviti u odjeljku «Pohrana u oblaku».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="Povezana mapa iCloud Drivea na zaslonu povezivanja" width="400"  >}}
 
@@ -115,10 +115,10 @@ Sada kada imate potrebnu aplikaciju instaliranu, slijedite ove korake za postavl
 
 **Za MacOS:**
 
-1. Pokrenite aplikaciju i kliknite na «Sva Povezivanja» u lijevoj bočnoj traci.
-2. Odaberite «Poveži uslugu u oblaku» za početak dodavanja usluge u oblaku.
+1. Pokrenite aplikaciju i kliknite na «Sve veze» u lijevoj bočnoj traci.
+2. Odaberite «Povezati pohranu u oblaku» za početak dodavanja usluge u oblaku.
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Stavka izbornika Sva Povezivanja na zaslonu Maca" width="600"  >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Stavka izbornika Sve veze na zaslonu Maca" width="600"  >}}
 
 3. Odaberite «iCloud Drive» s popisa opcija.
 
@@ -136,15 +136,15 @@ Sada kada imate potrebnu aplikaciju instaliranu, slijedite ove korake za postavl
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="Odabir datoteka u mapi iCloud Drivea" width="600"  >}}
 
-7. Odabrana mapa sada će se pojaviti na zaslonu «Sva Povezivanja» u odjeljku «Usluge u oblaku».
+7. Odabrana mapa sada će se pojaviti na zaslonu «Sve veze» u odjeljku «Pohrana u oblaku».
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="Zaslon Sva Povezivanja s povezanom mapom iCloud Drivea" width="600"  >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="Zaslon Sve veze s povezanom mapom iCloud Drivea" width="600"  >}}
 
 8. Dodirnite dodanu mapu za otvaranje. Dodirnite audio datoteku za pokretanje reprodukcije.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_fd3f7b232d6042808cc01293e49fb104~mv2.webp" alt="Sadržaj mape iCloud Drivea" width="600"  >}}
 
-9. Dodirnite «Audio player» na lijevoj bočnoj traci za otvaranje audio playera na cijelom zaslonu.
+9. Dodirnite «Audio reproduktor» na lijevoj bočnoj traci za otvaranje audio playera na cijelom zaslonu.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_0e45427ecccd4ba79b290f78bbdc3fd6~mv2.webp" alt="Audio player na cijelom zaslonu na Macu" width="600"  >}}
 
@@ -152,15 +152,15 @@ Slijedeći ove korake, moći ćete uživati u glazbi izravno s iCloud Drivea, be
 
 ## Dodavanje pjesama s iCloud Drivea u Glazbenu biblioteku
 
-Također možete dodati pjesme s iCloud Drivea u «Glazbenu biblioteku» i sve pjesme će biti grupirane po Izvođaču, Albumu, Žanru i Skladatelju nakon što aplikacija završi čitanje metapodataka pjesama.
+Također možete dodati pjesme s iCloud Drivea u «Biblioteku» i sve pjesme će biti grupirane po Izvođaču, Albumu, Žanru i Skladatelju nakon što aplikacija završi čitanje metapodataka pjesama.
 
-1. Za dodavanje glazbe u «Glazbenu biblioteku», odaberite stavku izbornika «Cijela Glazbena biblioteka» u lijevoj bočnoj traci.
-2. Dodirnite tri točke u gornjem desnom kutu zaslona «Glazbena biblioteka».
-3. Odaberite stavku izbornika «+ Dodaj glazbu» za otvaranje birača datoteka.
+1. Za dodavanje glazbe u «Biblioteku», odaberite stavku izbornika «Cijela biblioteka» u lijevoj bočnoj traci.
+2. Dodirnite tri točke u gornjem desnom kutu zaslona «Biblioteka».
+3. Odaberite stavku izbornika «+ Dodati datoteke» za otvaranje birača datoteka.
 
-   {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="Dodaj glazbu u biblioteku" caption="Dodaj glazbu u biblioteku" width="600" >}}
+   {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="Dodajte glazbu u biblioteku" caption="Dodajte glazbu u biblioteku" width="600" >}}
 
-4. Na sljedećem zaslonu dodirnite «Povezivanja» i odaberite povezanu mapu iCloud Drivea.
+4. Na sljedećem zaslonu dodirnite «Veze» i odaberite povezanu mapu iCloud Drivea.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_a2e104591b1c4ef7b8e54c4ac6df2cdb~mv2.webp" alt="Odabir lokacije glazbe" caption="Odabir lokacije glazbe" width="600" >}}
 
@@ -172,14 +172,14 @@ Također možete dodati pjesme s iCloud Drivea u «Glazbenu biblioteku» i sve p
 
 Također možete dodati iCloud datoteke u popis pjesama i promijeniti redoslijed pjesama.
 
-1. Za to dodirnite stavku izbornika «Svi Popisi pjesama» u lijevoj bočnoj traci.
-2. Na zaslonu «Svi Popisi pjesama» dodirnite gumb s tri točke u gornjem desnom kutu, odaberite stavku izbornika «+ Novi popis pjesama» i unesite naziv za novi popis pjesama.
+1. Za to dodirnite stavku izbornika «Svi popisi za reprodukciju» u lijevoj bočnoj traci.
+2. Na zaslonu «Svi popisi za reprodukciju» dodirnite gumb s tri točke u gornjem desnom kutu, odaberite stavku izbornika «+ Novi popis pjesama» i unesite naziv za novi popis pjesama.
 3. Nakon toga vidjet ćete dijalog «Dodaj pjesme».
-4. Dodirnite stavku izbornika «Povezivanja» i odaberite povezanu mapu iCloud Drivea.
+4. Dodirnite stavku izbornika «Veze» i odaberite povezanu mapu iCloud Drivea.
 
-   {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="Dodaj pjesme u popis pjesama" caption="Dodaj pjesme u popis pjesama" width="600" >}}
+   {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="Dodajte pjesme u popis pjesama" caption="Dodajte pjesme u popis pjesama" width="600" >}}
 
-5. Na sljedećem zaslonu odaberite datoteke koje želite dodati u popis pjesama i dodirnite «Završeno» za potvrdu odabira.
+5. Na sljedećem zaslonu odaberite datoteke koje želite dodati u popis pjesama i dodirnite «Gotovo» za potvrdu odabira.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="Odabir pjesama za popis pjesama" caption="Odabir pjesama za popis pjesama" width="600" >}}
 
@@ -187,15 +187,15 @@ Također možete dodati iCloud datoteke u popis pjesama i promijeniti redoslijed
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="Popis pjesama s dodanim pjesmama s iCloud Drivea" caption="Popis pjesama s dodanim pjesmama s iCloud Drivea" width="600" >}}
 
-Ako ste omogućili opciju «Spremi stanje audio playera» u Postavkama aplikacije, pozicija reprodukcije bit će spremljena za sve vaše mape/albume/popise pjesama između pokretanja aplikacije. Za vraćanje pozicije reprodukcije, otvorite popis pjesama i dodirnite gumb «Nastavi reprodukciju».
+Ako ste omogućili opciju «Spremiti red za reprodukciju» u Postavkama aplikacije, pozicija reprodukcije bit će spremljena za sve vaše mape/albume/popise pjesama između pokretanja aplikacije. Za vraćanje pozicije reprodukcije, otvorite popis pjesama i dodirnite gumb «Nastaviti reprodukciju».
 
-«Reproduciraj sve» – pokreće novi red čekanja audio playera i pjesme će se reproducirati jedna za drugom od prve pjesme (ako je nasumični način rada isključen).
+«Reproducirati sve» – pokreće novi red čekanja audio playera i pjesme će se reproducirati jedna za drugom od prve pjesme (ako je nasumični način rada isključen).
 
-«Izmiješaj sve» – pokreće novi red čekanja audio playera i miješa sve pjesme s ovog popisa pjesama prije početka reprodukcije.
+«Sve nasumično» – pokreće novi red čekanja audio playera i miješa sve pjesme s ovog popisa pjesama prije početka reprodukcije.
 
 ## Rješavanje problema sa strujanjem
 
-Ponekad možete naići na probleme prilikom strujanja glazbe iz iCloud mape. U tom slučaju preporučujemo omogućavanje predmemorije audio playera. Ova značajka unaprijed preuzima sljedeću pjesmu dok se trenutna reproducira, osiguravajući glatke prijelaze bez prekida. Za omogućavanje predmemorije audio playera, idite na Postavke -> Audio Player -> Predmemorija Audio Playera -> Omogući. Također možete postaviti veličinu predmemorije tako da se stare pjesme brišu, održavajući predmemoriju unutar ograničenja na vašem uređaju.
+Ponekad možete naići na probleme prilikom strujanja glazbe iz iCloud mape. U tom slučaju preporučujemo omogućavanje predmemorije audio playera. Ova značajka unaprijed preuzima sljedeću pjesmu dok se trenutna reproducira, osiguravajući glatke prijelaze bez prekida. Za omogućavanje predmemorije audio playera, idite na Postavke -> Audio reproduktor -> Predmemorija reprodukcije i uključite Predmemorija reprodukcije. Također možete postaviti veličinu predmemorije tako da se stare pjesme brišu, održavajući predmemoriju unutar ograničenja na vašem uređaju.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="Omogućavanje predmemorije audio playera u postavkama" caption="Omogućavanje predmemorije audio playera u postavkama" width="600" >}}
 

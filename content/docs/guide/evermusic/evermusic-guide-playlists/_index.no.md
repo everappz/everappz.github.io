@@ -14,7 +14,7 @@ readingTime: 6
 
 ## Oversikt
 
-Spilleliste-seksjonen gir deg verktøyene til å organisere låtene dine i lister. Den inkluderer en innholdsvisning som viser alle opprettede spillelister, en "..."-knapp i navigasjonsbjelken som tilbyr ulike spillelisterelaterte handlinger, og en navigasjonsverktøylinje med knappene "Søk", "Spill alle" og "Bland alle". Dessuten har hver enkelt spilleliste selv en "..."-knapp nær spillelistetittelen, som tilbyr en rekke handlinger spesifikke for den spillelisten.
+Spilleliste-seksjonen gir deg verktøyene til å organisere låtene dine i lister. Den inkluderer en innholdsvisning som viser alle opprettede spillelister, en "..."-knapp i navigasjonsbjelken som tilbyr ulike spillelisterelaterte handlinger, og en navigasjonsverktøylinje med knappene "Søk", "Spill av alt" og "Bland alle". Dessuten har hver enkelt spilleliste selv en "..."-knapp nær spillelistetittelen, som tilbyr en rekke handlinger spesifikke for den spillelisten.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic spilleliste-skjerm" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-main.webp" >}}
@@ -35,7 +35,7 @@ Dette åpner dialogen "Legg til sanger", der du kan velge hvilke låter du vil l
 - **Filer på denne iPhone/iPad/Mac**: Lydfiler som er plassert i andre mapper på enheten, utenfor appen.
 - **Tilkoblinger**: Online-filer lagret i tilkoblede skylagringstjenester.
 
-Som standard kan du bare legge til en låt i en spilleliste én gang. For å tillate dupliserte sanger i en spilleliste, aktiver denne funksjonen i appinnstillingene - Musikkbibliotek - Spillelister - Duplikater i en spilleliste - Aktiver.
+Som standard kan du bare legge til en låt i en spilleliste én gang. For å tillate dupliserte sanger i en spilleliste, aktiver denne funksjonen i appinnstillingene - Bibliotek - Spillelister - Duplikater i en spilleliste - Aktiver.
 
 ## Importer spilleliste
 
@@ -59,29 +59,29 @@ Appen vil analysere spillelistefilen, opprette en liste over låter og finne dis
 
 ## Spillelistedetaljskjerm
 
-Når du åpner en spilleliste, vises "Spillelistedetaljskjermen". På denne skjermen finner du en "..."-knapp øverst til høyre med spillelistealternativer og tre knapper under omslaget: "Søk", "Fortsett avspilling", "Spill alle" og "Bland alle". I tillegg er det en "Offline-modus"-avmerkingsboks.
+Når du åpner en spilleliste, vises "Spillelistedetaljskjermen". På denne skjermen finner du en "..."-knapp øverst til høyre med spillelistealternativer og tre knapper under omslaget: "Søk", "Fortsett avspillingen", "Spill av alt" og "Bland alle". I tillegg er det en "Offline-modus"-avmerkingsboks.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Spillelistedetaljskjerm" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-detail-screen.webp" >}}
 {{< /cards >}}
 
-- **Fortsett avspilling**: Gjenopprett avspillingsposisjonen for denne spillelisten.
+- **Fortsett avspillingen**: Gjenopprett avspillingsposisjonen for denne spillelisten.
 - **Søk**: Utfør et søk i gjeldende spilleliste.
-- **Spill alle**: Legg til alle låter fra gjeldende spilleliste i spillerkøen.
-- **Bland alle**: Ligner på "Spill alle", men blander låtene før de legges til i lydspillerkøen.
+- **Spill av alt**: Legg til alle låter fra gjeldende spilleliste i spillerkøen.
+- **Bland alle**: Ligner på "Spill av alt", men blander låtene før de legges til i lydspillerkøen.
 - **Offline-modus**: Last ned alle låter fra denne spillelisten til lokale filer. Nye elementer som legges til spillelisten vil automatisk lastes ned.
 
 ## Flere handlinger for spilleliste i spilleliste-skjermen
 
 Du kan åpne handlinger for en spilleliste ved å trykke på "..."-knappen nær spillelistetittelen. Her er de tilgjengelige handlingene:
 
-- **Spill alle:** Legger spillelistelåter til den nye spillerkøen.
-- **Spill neste:** Legger spillelistelåter øverst i den eksisterende spillerkøen.
-- **Spill senere:** Legger spillelistelåter nederst i den eksisterende spillerkøen.
+- **Spill av alt:** Legger spillelistelåter til den nye spillerkøen.
+- **Spill av neste:** Legger spillelistelåter øverst i den eksisterende spillerkøen.
+- **Spill av senere:** Legger spillelistelåter nederst i den eksisterende spillerkøen.
 - **Rediger bilde:** Rediger spillelistens omslags bilde.
 - **Aktiver offline-modus:** Aktiverer offline-modus for spillelisten. I dette scenariet vil både eksisterende og nye låter lastes ned automatisk. Les mer om offline-modus [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Eksporter sangliste:** Du kan eksportere denne spillelisten til forskjellige formater som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Legg til arkiv:** Du kan arkivere denne spillelisten inkludert m3u-fil, albumomslag og alle låter som beskrevet [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Eksporter liste:** Du kan eksportere denne spillelisten til forskjellige formater som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Legg til i arkiv:** Du kan arkivere denne spillelisten inkludert m3u-fil, albumomslag og alle låter som beskrevet [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
 - **Legg til sanger:** Legg til flere sanger i den gjeldende spillelisten.
 - **Gi nytt navn:** Gi nytt navn til spillelisten.
 - **Slett spilleliste:** Slett spillelisten fra musikkbiblioteket. Merk at denne handlingen ikke kan angres.
@@ -94,23 +94,23 @@ Du kan åpne handlinger for en spilleliste ved å trykke på "..."-knappen nær 
 
 Du kan åpne handlinger for en spilleliste ved å trykke på "..."-knappen øverst til høyre. Her er de tilgjengelige handlingene:
 
-- **Velge:** Aktiverer sporvalg-modus, nyttig for å slette flere spor fra spillelisten eller endre rekkefølgen.
-- **Spill neste:** Legger spillelistelåter øverst i den eksisterende spillerkøen.
-- **Spill senere:** Legger spillelistelåter nederst i den eksisterende spillerkøen.
+- **Velg:** Aktiverer sporvalg-modus, nyttig for å slette flere spor fra spillelisten eller endre rekkefølgen.
+- **Spill av neste:** Legger spillelistelåter øverst i den eksisterende spillerkøen.
+- **Spill av senere:** Legger spillelistelåter nederst i den eksisterende spillerkøen.
 - **Legg til sanger:** Legg til nye sanger i spillelisten.
-- **Omorganiser sanger:** Endre rekkefølgen på sanger i spillelisten manuelt ved hjelp av dra-og-slipp.
+- **Endre rekkefølgen på sangene:** Endre rekkefølgen på sanger i spillelisten manuelt ved hjelp av dra-og-slipp.
 - **Gi nytt navn:** Gi nytt navn til den gjeldende spillelisten.
 - **Rediger bilde:** Rediger albumomslagets bilde for den gjeldende spillelisten.
-- **Eksporter sangliste:** Eksporter denne spillelisten til forskjellige formater. Du kan lese mer [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Legg til arkiv:** Zip gjeldende spilleliste inkludert alle låter og m3u-fil. Du kan lese mer [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sorter:** Endre rekkefølgen på låter i spillelisten. Sorteringsalternativer inkluderer "Sangtittel", "Sangnummer", "Album", "Artist", "Albumartist", "Sjanger", "Komponist", "Vurdering", "År", "Slag per minutt", "Varighet", "Filnavn", "Filredigeringsdato", "Filopprinstingsdato" og "Manuell". Sorteringsalternativet "Manuell" tillater manuell omsortering av sanger ved hjelp av dra-og-slipp.
+- **Eksporter liste:** Eksporter denne spillelisten til forskjellige formater. Du kan lese mer [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Legg til i arkiv:** Zip gjeldende spilleliste inkludert alle låter og m3u-fil. Du kan lese mer [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Sorter:** Endre rekkefølgen på låter i spillelisten. Sorteringsalternativer inkluderer "Tittel på sporet", "Nummer på sporet", "Album", "Artist", "Albumartist", "Sjanger", "Komponist", "Vurdering", "År", "Slag per minutt", "Varighet", "Filnavn", "Filredigeringsdato", "Filopprinstingsdato" og "Manuell". Sorteringsalternativet "Manuell" tillater manuell omsortering av sanger ved hjelp av dra-og-slipp.
 - **Søk:** Søk etter en bestemt sang i gjeldende spilleliste.
 - **Rutenett/Liste:** Endre skjermoppsettspresentasjonen.
 - **Slett spilleliste:** Slett spillelisten fra musikkbiblioteket. Viktig: denne handlingen sletter ikke låter fra lagringen din, og den kan ikke angres.
 
 ## Endre sangrekkefølge i en spilleliste
 
-For å endre rekkefølgen på sanger i en spilleliste, trykk på "..."-knappen øverst til høyre og velg "Velge" for å gå inn i valg modus. Bruk omordningskontrollen og dra-og-slipp-gest nær hvert spor for å flytte dem opp eller ned. Å trykke på omordningskontrollen vil flytte sporet til toppen av listen. For å gå ut av valg modus og bruke endringer, trykk "Ferdig."
+For å endre rekkefølgen på sanger i en spilleliste, trykk på "..."-knappen øverst til høyre og velg "Velg" for å gå inn i valg modus. Bruk omordningskontrollen og dra-og-slipp-gest nær hvert spor for å flytte dem opp eller ned. Å trykke på omordningskontrollen vil flytte sporet til toppen av listen. For å gå ut av valg modus og bruke endringer, trykk "Ferdig."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Endre sangrekkefølge i en spilleliste" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-change-songs-order.webp" >}}
@@ -126,7 +126,7 @@ For å endre omslagsbildet til en spilleliste, trykk på "..."-knappen øverst t
 
 ## Slette flere sanger fra en spilleliste
 
-Åpne spillelisten, trykk på "..."-knappen øverst til høyre og velg "Velge" for å gå inn i valg modus. Velg låtene du vil slette og trykk på knappen "Slett fra spilleliste" nederst på skjermen. Bekreft endringene ved å trykke "Ferdig."
+Åpne spillelisten, trykk på "..."-knappen øverst til høyre og velg "Velg" for å gå inn i valg modus. Velg låtene du vil slette og trykk på knappen "Fjern fra spilleliste" nederst på skjermen. Bekreft endringene ved å trykke "Ferdig."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Valgmodus inne i en spilleliste" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-selection-mode-in-playlist-details-screen.webp" >}}
@@ -140,18 +140,18 @@ Hvert spor i en spilleliste har en liste over handlinger, tilgjengelig ved å tr
   {{< ls-card title="" subtitle="Sporalternativmeny i en spilleliste" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-track-options.webp" >}}
 {{< /cards >}}
 
-- **Spill neste:** Legger til sporet øverst i spillerkøen.
-- **Spill senere:** Legger til sporet nederst i spillerkøen.
-- **Legg til en spilleliste:** Legger til sporet i en spilleliste.
-- **Legg til favoritter:** Merker sporet som favoritt for rask tilgang.
-- **Laste ned:** Gjør sporet tilgjengelig offline. Det vil vises i overføringskøen og fanen "Lokale filer" i seksjonen "Nedlastet musikk" i musikkbiblioteket.
+- **Spill av neste:** Legger til sporet øverst i spillerkøen.
+- **Spill av senere:** Legger til sporet nederst i spillerkøen.
+- **Legg til i spilleliste:** Legger til sporet i en spilleliste.
+- **Legg til i favoritter:** Merker sporet som favoritt for rask tilgang.
+- **Last ned:** Gjør sporet tilgjengelig offline. Det vil vises i overføringskøen, fanen "Lokale filer" og seksjonen "Lokale filer" i biblioteket.
 - **Rediger lydtagger:** Åpner den innebygde tag-redigereren for å endre spormetadata.
 - **Åpne i:** Eksporterer sporet og åpner det i en annen app.
 - **Vis i mappe:** Avslører mappen der lydfilen er plassert.
 - **Vis i Finder:** For filer importert fra Mac, avslører denne handlingen mappen der lydfilen er på Mac-datamaskinen.
-- **Slett fra spilleliste:** Sletter sporet fra spillelisten.
-- **Slett fra skytjeneste:** Sletter sporet fra spillelisten og den tilknyttede skytjenesten. Merk at denne handlingen ikke kan angres.
-- **Slett fra musikkbibliotek:** Sletter sporet fra musikkbiblioteket, og lar filen på lagringen være urørt.
+- **Fjern fra spilleliste:** Sletter sporet fra spillelisten.
+- **Slett fra skylagring:** Sletter sporet fra spillelisten og den tilknyttede skytjenesten. Merk at denne handlingen ikke kan angres.
+- **Slett fra biblioteket:** Sletter sporet fra musikkbiblioteket, og lar filen på lagringen være urørt.
 
 ## Tilgjengelighet
 
@@ -160,7 +160,7 @@ Appen vår er fullt tilgjengelig med VoiceOver-teknologi, noe som sikrer at hver
 For justering av sporposisjon i en spilleliste med VoiceOver:
 
 1. Åpne en spilleliste og trykk på "Mer"-knappen.
-2. Velg "Endre sangrekkefølge." Visningen bytter til redigeringsmodus.
+2. Velg "Endre rekkefølgen på sangene." Visningen bytter til redigeringsmodus.
 3. Trykk på ikonet for omordningsindikator nær sporttittelen for å gi det fokus.
 4. Dobbelttapp raskt på ikonet for omordningsindikator. På det andre trykket, ikke slipp fingeren — hold til du hører en lyd som indikerer at cellen er klar til å flyttes.
 5. Nå kan du flytte cellen til en ny posisjon.

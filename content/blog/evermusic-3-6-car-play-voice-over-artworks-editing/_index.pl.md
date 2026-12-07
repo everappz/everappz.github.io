@@ -35,7 +35,7 @@ Evermusic teraz współpracuje z Apple CarPlay. Uzyskaj dostęp do swoich playli
 Evermusic 3.6 zawiera pełną obsługę VoiceOver dla użytkowników z wadami wzroku:
 
 - Wszystkie elementy interfejsu mają opisowe etykiety i wskazówki dostępności
-- Tryb **Simple User Interface** w **Settings > Accessibility** usuwa bałagan wizualny
+- **Tryb tekstowy** w **Ustawienia > Dostępność** usuwa bałagan wizualny
 - Płynna nawigacja w całej aplikacji
 
 To czyni Evermusic jednym z niewielu zewnętrznych odtwarzaczy muzyki z dokładną obsługą VoiceOver na iOS.
@@ -44,7 +44,7 @@ To czyni Evermusic jednym z niewielu zewnętrznych odtwarzaczy muzyki z dokładn
 
 Odtwarzaj dźwięk Evermusic jednocześnie z innymi aplikacjami.
 
-- Włącz w **Settings > Audio Player > General > Audio Output Mode**
+- Włącz w **Ustawienia > Odtwarzacz audio > Ogólne > Tryb wyjścia audio**
 - Przydatne do miksowania muzyki z dźwiękiem gier, nawigacją lub aplikacjami DJ
 
 ## Automatyczne wznawianie odtwarzania
@@ -54,7 +54,7 @@ Evermusic automatycznie zapisuje pozycję słuchania. Po ponownym otwarciu aplik
 - Twoja **kolejka**, **bieżący utwór** i **pozycja odtwarzania** zostają przywrócone
 - Idealne dla audiobooków i podcastów
 
-Włącz w: **Settings > Audio Player > General > Save Audio Player State**
+Włącz w: **Ustawienia > Odtwarzacz audio > Ogólne > Zapisz kolejkę odtwarzania**, aby przywrócić kolejkę i bieżący utwór, oraz **Zapisz pozycję odtwarzania**, aby zapamiętać pozycję odtwarzania w każdym pliku
 
 ## Edycja okładek i tagów
 
@@ -91,5 +91,5 @@ Tak. Evermusic zawiera wbudowany edytor tagów, który działa z plikami FLAC, M
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evermusic pamięta, gdzie skończyłem słuchać?" closed="true" %}}
-Tak. Gdy włączona jest opcja "Save Audio Player State", Evermusic przywraca kolejkę, bieżący utwór i dokładną pozycję odtwarzania po ponownym otwarciu aplikacji.
+Tak. Gdy włączona jest opcja "Zapisz kolejkę odtwarzania", Evermusic przywraca kolejkę i bieżący utwór po ponownym otwarciu aplikacji. Włącz także "Zapisz pozycję odtwarzania", aby wznawiać każdy plik dokładnie od miejsca, w którym przerwano.
 {{% /ls-details %}}

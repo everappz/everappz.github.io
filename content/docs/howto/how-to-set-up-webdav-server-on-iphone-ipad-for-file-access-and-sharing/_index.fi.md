@@ -33,7 +33,7 @@ Siirry kohtaan **Asetukset**, sitten **Jakaminen** ja sitten **Yhteydet**, ja ot
 
 ### Vaihe 3: Aloita jakaminen ja merkitse osoite muistiin
 
-Palaa **Jakaminen**-välilehdelle ja napauta **Aloita**. **Miten yhdistät** -osio näyttää WebDAV-osoitteen. Se näyttää tältä:
+Palaa **Jakaminen**-välilehdelle ja napauta **KÄYNNISTÄ**. **Miten yhdistät** -osio näyttää WebDAV-osoitteen. Se näyttää tältä:
 
 ```
 http://192.168.1.20:8080

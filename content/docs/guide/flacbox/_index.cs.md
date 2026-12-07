@@ -39,7 +39,7 @@ Flacbox disponuje chytrým bufferováním pro plynulé streamování a vestavěn
 
 ### Automaticky Organizovaná Hudební Knihovna
 
-Když importujete zvukové stopy, Flacbox prohledá jejich metadata a zorganizuje je do přehledné hudební knihovny — seskupené podle Skladeb, Nepřehraných skladeb, Alb, Interpretů alba, Interpretů, Žánrů a Skladatelů. Pomocí vestavěného vyhledávání najdete cokoli během sekund, filtrujte podle zdroje (online cloud / offline / zařízení) a vybírejte mezi jednoduchým / seskupeným / záložkovým rozvržením knihovny. Pro knihovny se smíšenými kompilacemi 'různých interpretů' nabízí Flacbox speciální pohledy Všechna alba / Výhradní alba / Sólová alba pro zobrazení správných výsledků bez šumu.
+Když importujete zvukové stopy, Flacbox prohledá jejich metadata a zorganizuje je do přehledné hudební knihovny — seskupené podle Skladeb, Nepřehraných skladeb, Alb, Interpretů alba, Interpretů, Žánrů a Skladatelů. Pomocí vestavěného vyhledávání najdete cokoli během sekund, filtrujte podle zdroje (online cloud / offline / zařízení) a vybírejte mezi jednoduchým / záložkovým rozvržením knihovny. Pro knihovny se smíšenými kompilacemi 'různých interpretů' nabízí Flacbox speciální pohledy Všechna alba / Výhradní alba / Sólová alba pro zobrazení správných výsledků bez šumu.
 
 ### Opravte Metadata a Otagujte Svou Hudbu
 
@@ -51,7 +51,7 @@ Přesouvejte hudbu mezi počítačem a iPhonem nebo iPadem pomocí libovolného 
 
 ### Přizpůsobte Zvuk Pomocí Ekvalizéru
 
-Flacbox obsahuje 10pásmový ekvalizér s předvolbami ve stylu iPod (Akustika, Baskytara, Klasika, Dance, Rock, Pop, Jazz a mnoho dalšího), předzesilovač a možnost ukládat vlastní předvolby. Ať už ladíte pro audiofílní IEM, HomePod mini nebo autoradio, můžete zvuk tvarovat přesně podle svých představ.
+Flacbox obsahuje 10pásmový ekvalizér s předvolbami ve stylu iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz a mnoho dalšího), předzesilovač a možnost ukládat vlastní předvolby. Ať už ladíte pro audiofílní IEM, HomePod mini nebo autoradio, můžete zvuk tvarovat přesně podle svých představ.
 
 ### Vhodný pro Audioknihy
 
@@ -77,7 +77,7 @@ Tato příručka vás provede každou částí Flacboxu na iPhonu, iPadu a Macu 
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Hudební knihovna" subtitle="Skladby, alba, interpreti, žánry, skladatelé — synchronizace, vyhledávání, úprava metadat." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Seznamy skladeb" subtitle="Vytvářejte, importujte M3U / M3U8 / CUE, řaďte a exportujte do M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlisty" subtitle="Vytvářejte, importujte M3U / M3U8 / CUE, řaďte a exportujte do M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Místní soubory" subtitle="Offline hudba, USB disky, Wi-Fi Drive, správce souborů, offline složky." >}}
 

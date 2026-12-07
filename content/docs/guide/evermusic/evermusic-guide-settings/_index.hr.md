@@ -15,7 +15,7 @@ readingTime: 16
 ---
 
 
-Zaslon Postavki je upravljački centar Evermusicа. Odavde možete nadograditi na Premium, konfigurirati audio reproduktor, upravljati glazbenom bibliotekom, postaviti upravitelja datoteka, prilagoditi sučelje, omogućiti widgete i CarPlay, sigurnosno kopirati podatke i pristupiti pomoći i pravnim informacijama. Odjeljci su grupirani pod zaglavljima: **Kupnje i ažuriranja**, preferencije aplikacije, **Pomoć** i **Pravo i privatnost**.
+Zaslon Postavki je upravljački centar Evermusicа. Odavde možete nadograditi na Premium, konfigurirati audio reproduktor, upravljati glazbenom bibliotekom, postaviti upravitelja datoteka, prilagoditi sučelje, omogućiti widgete i CarPlay, sigurnosno kopirati podatke i pristupiti pomoći i pravnim informacijama. Odjeljci su grupirani pod zaglavljima: **Kupnje i ažuriranja**, preferencije aplikacije, **Pomoć** i **Pravne informacije i privatnost**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zaslon postavki Evermusicа" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
@@ -44,15 +44,11 @@ Budući da se bundle ID-jevi razlikuju između plave i crvene, Premium kupnja ak
 
 Doživotne kupnje i pretplate dijele se između iOS-a i Maca koristeći iCloud. Ako već posjedujete Premium na iOS-u, provjerite imate li instaliranu najnoviju verziju i je li iCloud omogućen. Pokrenite aplikaciju na iOS-u i pričekajte minutu da se podaci o kupnji uploadaju na iCloud.
 
-U postavkama aplikacije možete i dodirnuti **Obnovi kupnje**. Potom instalirajte najnoviju verziju aplikacije s App Storea na Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i jeste li prijavljeni s istim iCloud i App Store računom na oba uređaja. Pričekajte minutu da aplikacija preuzme podatke o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
+U postavkama aplikacije možete i dodirnuti **Vratiti kupnje**. Potom instalirajte najnoviju verziju aplikacije s App Storea na Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i jeste li prijavljeni s istim iCloud i App Store računom na oba uređaja. Pričekajte minutu da aplikacija preuzme podatke o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
 
 ### Obnova kupnji na novom uređaju
 
-Za obnovu kupnje na novom uređaju, koristite **Kupnje → Obnovi kupnje**. Vidjet ćete popis kupnji. Ako nešto nedostaje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za obavljanje kupnji i je li iCloud omogućen.
-
-### Isprobajte Premium besplatno
-
-Putem ovog izbornika možete nadograditi na Premium verziju besplatno na ograničeno vrijeme. Pogledajte kratki oglas ili podijelite aplikaciju s prijateljima za privremeno otključavanje Premiuma.
+Za obnovu kupnje na novom uređaju, koristite **Kupnje → Vratiti kupnje**. Vidjet ćete popis kupnji. Ako nešto nedostaje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za obavljanje kupnji i je li iCloud omogućen.
 
 ### Kupnje
 
@@ -78,28 +74,28 @@ Ovaj pododjeljak sadrži opće postavke reda reprodukcije, audio izlaza i sprema
 
 Specificira ponašanje audio reproduktora kada završi reprodukcija pjesme:
 
-- **Repeat All** – ponavlja sve pjesme u redu reproduktora.
-- **Repeat One** – ponavlja samo trenutnu pjesmu.
-- **Repeat Stop** – pauzira reprodukciju kada završi trenutna pjesma.
-- **Repeat None** – pušta red da se reproducira bez ponavljanja.
+- **Ponoviti: Sve** – ponavlja sve pjesme u redu reproduktora.
+- **Ponoviti: Jedan** – ponavlja samo trenutnu pjesmu.
+- **Ponoviti: Zaustaviti** – pauzira reprodukciju kada završi trenutna pjesma.
+- **Ponoviti: Deaktivirano** – pušta red da se reproducira bez ponavljanja.
 
 #### Način miješanja
 
-Reproducira pjesme nasumičnim redoslijedom. Ovo zapravo miješa red i reproducira pjesme jednu po jednu novim redoslijedom. Dostupne vrijednosti: **Shuffle off** i **Shuffle on**.
+Reproducira pjesme nasumičnim redoslijedom. Ovo zapravo miješa red i reproducira pjesme jednu po jednu novim redoslijedom. Dostupne vrijednosti: **Nasumično: Deaktivirano** i **Nasumično: Aktivirano**.
 
-#### Audio procesor
+#### Mehanizam reprodukcije
 
-Moguće vrijednosti: **AVFoundation** i **CoreAudio**. Prema zadanim postavkama, koristi se AVFoundation. Zbog poznatog problema s AVFoundation na iOS 17.0–17.6, crossfade reprodukcija i audio ekvilajzer ne mogu se koristiti istovremeno. Za uživanje u crossfadeu i ekvilajzeru na tim iOS verzijama, prebacite se na CoreAudio audio procesor.
+Moguće vrijednosti: **Standardno** (AVFoundation) i **Zvučni efekti** (CoreAudio). Prema zadanim postavkama, koristi se mehanizam Standardno. Crossfade reprodukcija, prostorni zvuk i algoritam visine tona rade samo s mehanizmom Standardno. Gapless reprodukcija, audio efekti, korekcija visine tona te brzina uzorkovanja i broj kanala audio izlaza rade samo s mehanizmom Zvučni efekti. Kada uključite crossfade ili gapless reprodukciju, aplikacija se prebacuje na mehanizam koji ih podržava. Audio ekvilajzer radi s oba mehanizma, ali na iPhoneu i iPadu s iOS 17.0–17.6 ne može se koristiti zajedno s crossfadeom zbog poznatog problema iOS-a: uključivanje jednog isključuje drugo.
 
-Ako imate problema s gapless reprodukcijom koristeći AVFoundation, isprobajte i CoreAudio. Jedina ograničenja CoreAudio su internetsko strujanje nekih radio stanica i određeni audio formati, jer ne podržava svaki sistemski audio format (kao M4A i nekoliko ostalih).
+Jedina ograničenja mehanizma Zvučni efekti su internetsko strujanje nekih radio stanica i određeni audio formati, jer ne podržava svaki sistemski audio format (kao M4A i nekoliko ostalih).
 
 #### Brzina uzorkovanja audio izlaza
 
-Postavite brzinu uzorkovanja audio izlaza od 8 KHz do 384 KHz. Ova je opcija dostupna samo kada je odabran CoreAudio procesor.
+Postavite brzinu uzorkovanja audio izlaza od 8 KHz do 384 KHz. Ova je opcija dostupna samo kada je odabran mehanizam reprodukcije Zvučni efekti.
 
 #### Broj kanala audio izlaza
 
-Postavite broj kanala audio izlaza — **MONO** ili **STEREO**. Ova je opcija dostupna samo kada je odabran CoreAudio procesor.
+Postavite broj kanala audio izlaza — **MONO** ili **STEREO**. Ova je opcija dostupna samo kada je odabran mehanizam reprodukcije Zvučni efekti.
 
 #### Algoritam visine tona
 
@@ -107,21 +103,21 @@ Odaberite algoritam koji se koristi za korekciju visine tona. Dostupne vrijednos
 
 #### Prostorni zvuk
 
-Prostorni zvuk koristi psihoakustičke metode za stvaranje iskusnog audio iskustva na podržanim slušalicama i rasporedima zvučnika. Moguće vrijednosti: **Deactivated**, **Mono and Stereo**, **Multichannel**, **Mono Stereo Multichannel**.
+Prostorni zvuk koristi psihoakustičke metode za stvaranje iskusnog audio iskustva na podržanim slušalicama i rasporedima zvučnika. Moguće vrijednosti: **Deaktivirano**, **Mono and Stereo**, **Multichannel**, **Mono, stereo i višekanalni**.
 
 #### Način audio izlaza
 
 Dostupno samo na iOS-u. Omogućuje vam aktiviranje miješanog načina rada kako bi se audio iz ove aplikacije miješao s drugim aplikacijama. Upute o korištenju miješanog načina možete pronaći [ovdje](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 
-#### Spremi poziciju reprodukcije
+#### Spremiti poziciju reprodukcije
 
 Osigurava da aplikacija sprema i vraća poziciju reprodukcije za pjesme u glazbenoj biblioteci.
 
-#### Spremi stanje audio reproduktora
+#### Spremiti red za reprodukciju
 
-Sprema stanje audio reproduktora prije zatvaranja aplikacije, čineći lakim nastavak od mjesta gdje ste stali.
+Sprema red za reprodukciju prije zatvaranja aplikacije, čineći lakim nastavak od mjesta gdje ste stali.
 
-Nakon što su obje ove značajke omogućene, otvorite bilo koju mapu, album, izvođača ili žanr. Vidjet ćete radnju **Nastavi reprodukciju** na vrhu zaslona, zajedno s posljednjom pohranjenom pjesmom i pozicijom reprodukcije. Dodirnite **Nastavi reprodukciju** za vraćanje. Za nastavak reprodukcije pojedinačne datoteke, jednostavno dodirnite tu datoteku.
+Nakon što su obje ove značajke omogućene, otvorite bilo koju mapu, album, izvođača ili žanr. Vidjet ćete radnju **Nastaviti reprodukciju** na vrhu zaslona, zajedno s posljednjom pohranjenom pjesmom i pozicijom reprodukcije. Dodirnite **Nastaviti reprodukciju** za vraćanje. Za nastavak reprodukcije pojedinačne datoteke, jednostavno dodirnite tu datoteku.
 
 ### Personalizacija
 
@@ -139,13 +135,13 @@ Odaberite stil pomicanja za omote albuma na zaslonu audio reproduktora.
 
 Omogućite dodatne elemente na zaslonu audio reproduktora. **Informacije o audio formatu** prikazuje tehničke informacije trenutno reproducirajuće pjesme iznad artwork; **Klizač audio glasnoće** prikazuje klizač audio izlaza ispod kontrola reprodukcije.
 
-#### Radnje glavnog zaslona
+#### Radnje na glavnom zaslonu
 
-Konfigurirajte koji su gumbi vidljivi na glavnom zaslonu audio reproduktora. Dostupne opcije uključuju Repeat i Shuffle način, sljedeću i prethodnu pjesmu, Skip Time, Sleep Timer, Google Chromecast, AirPlay i Bluetooth, Audio Equalizer, Pretraži, Bookmarks, Speed, Add Bookmark, Add to Favorites, Comments i više.
+Konfigurirajte koji su gumbi vidljivi na glavnom zaslonu audio reproduktora. Dostupne opcije uključuju Repeat i Shuffle način, Sljedeća pjesma i Prethodna pjesma, Skip Time, Sleep Timer, Google Chromecast, AirPlay i Bluetooth, Audio Equalizer, Pretraži, Bookmarks, Speed, Add Bookmark, Dodati u favorite, Tekst pjesme i više.
 
 #### Kontrole reprodukcije na zaključanom zaslonu
 
-Odaberite koje su dodatne kontrole omogućene na zaključanom zaslonu. Moguće vrijednosti: **Skip Time**, **Add Bookmark** i **Add to Favorites**.
+Odaberite koje su dodatne kontrole omogućene na zaključanom zaslonu. Moguće vrijednosti: **Skip Time**, **Add Bookmark** i **Dodati u favorite**.
 
 #### Intervali preskakivanja vremena
 
@@ -165,7 +161,7 @@ Kada je omogućeno, direktni URL se koristi za učitavanje pjesme ako ga posluž
 
 #### Optimizacija učitavanja datoteka
 
-Kada je omogućeno, sustav optimizira učitavanje pjesama za AVFoundation audio procesor, što može poboljšati stabilnost reprodukcije. Aplikacija koristi tehnologiju opisanu [ovdje](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Kada je omogućeno, sustav optimizira učitavanje pjesama za mehanizam reprodukcije Standardno, što može poboljšati stabilnost reprodukcije. Aplikacija koristi tehnologiju opisanu [ovdje](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Audio ekvilajzer
 
@@ -181,11 +177,11 @@ Podesite brzinu reprodukcije audio reproduktora. Za preciznije upravljanje, omog
 
 ### Crossfade reprodukcija
 
-Crossfade omogućuje besprijekoran tijek pjesama u kontinuiranoj mješavini — sljedeća pjesma počinje s reprodukcijom nekoliko sekundi prije nego trenutna završi. Crossfade nije dostupan za AirPlay i Google Chromecast. Na ovom zaslonu odaberite koliko dugo trenutna i sljedeća pjesma reproduciraju istovremeno. Ako imate problema s crossfadeom i audio ekvilajzerom istovremeno, prebacite audio procesor kao što je gore opisano.
+Crossfade omogućuje besprijekoran tijek pjesama u kontinuiranoj mješavini — sljedeća pjesma počinje s reprodukcijom nekoliko sekundi prije nego trenutna završi. Crossfade nije dostupan za AirPlay i Google Chromecast. Na ovom zaslonu odaberite koliko dugo trenutna i sljedeća pjesma reproduciraju istovremeno. Crossfade radi samo s mehanizmom reprodukcije Standardno, a na iOS 17.0–17.6 ne može se koristiti zajedno s audio ekvilajzerom (vidi **Mehanizam reprodukcije** gore).
 
 ### Gapless reprodukcija
 
-Gapless reprodukcija osigurava da se pjesme reproduciraju bez ikakvih prekida ili tišine između njih. Savršena je za klasičnu glazbu, live snimke i konceptualne albume. Ako imate problema s gapless reprodukcijom, prebacite audio procesor kao što je gore opisano.
+Gapless reprodukcija osigurava da se pjesme reproduciraju bez ikakvih prekida ili tišine između njih. Savršena je za klasičnu glazbu, live snimke i konceptualne albume. Gapless reprodukcija radi samo s mehanizmom reprodukcije Zvučni efekti. Njezino uključivanje prebacuje mehanizam na Zvučni efekti i isključuje crossfade.
 
 ### Predmemorija reprodukcije
 
@@ -199,90 +195,86 @@ Omogućite tajmer za zaustavljanje reprodukcije nakon određenog vremenskog ogra
 
 Postavke glazbene biblioteke — automatska sinkronizacija, čitanje metapodataka, učitavanje omota albuma, popisi pjesama, nedavne i omiljene — nalaze se ovdje.
 
-### Čitanje metapodataka
+### Skeniranje metapodataka
 
 Kada dodajete pjesme u biblioteku, čitač metapodataka ih obrađuje u pozadini i organizira prema Izvođaču, Albumu, Žanru i Skladatelju. Možete prilagoditi brzinu čitanja metapodataka za brže učitavanje podataka (na račun više baterije). Možete i potpuno onemogućiti čitač metapodataka i prikazivati nazive datoteka umjesto informacija iz oznaka.
 
 Čitač metapodataka samo ažurira bazu podataka glazbene biblioteke; ne mijenja datoteke pohranjene u oblak računu ili lokalnoj pohrani. Ako trebate urediti metapodatke audio datoteka, koristite ugrađeni uređivač oznaka putem odgovarajuće radnje u izborniku opcija.
 
-Kada je **Čitanje metapodataka u pozadini** uključeno, čitač nastavlja raditi u pozadinskom načinu. Ako aplikacija koristi previše energije tijekom reprodukcije, iOS je može suspendirati.
+Kada je **Pozadinsko skeniranje** uključeno, čitač nastavlja raditi u pozadinskom načinu. Ako aplikacija koristi previše energije tijekom reprodukcije, iOS je može suspendirati.
 
-Ako imate veliku glazbenu kolekciju, preporučljivo je izvesti sinkronizaciju metapodataka na desktop verziji aplikacije. Zatim možete prenijeti sinkroniziranu glazbenu biblioteku na iOS koristeći značajku **Sigurnosno kopiranje i obnavljanje**.
+Ako imate veliku glazbenu kolekciju, preporučljivo je izvesti sinkronizaciju metapodataka na desktop verziji aplikacije. Zatim možete prenijeti sinkroniziranu glazbenu biblioteku na iOS koristeći značajku **Sigurnosna kopija i obnova**.
 
-Kada je **Normalizacija kodiranja metapodataka** omogućena, aplikacija automatski normalizira kodiranje metapodataka za sve pjesme. Ovo popravlja probleme gdje je kodiranje audio oznaka pokvareno (npr. nakon uređivanja datoteka na Windows PC-u) i sprječava pojavu netočnih znakova u informacijama o pjesmi.
+Kada je **Normalizirati kodiranje metapodataka** omogućeno, aplikacija automatski normalizira kodiranje metapodataka za sve pjesme. Ovo popravlja probleme gdje je kodiranje audio oznaka pokvareno (npr. nakon uređivanja datoteka na Windows PC-u) i sprječava pojavu netočnih znakova u informacijama o pjesmi.
 
-**Ponovno učitavanje metapodataka** označava svaku datoteku u glazbenoj biblioteci kao datoteku s nedostajućim metapodacima, što uzrokuje da čitač metapodataka osvježi svaki zapis.
+**Ponovno učitati metapodatke** označava svaku datoteku u glazbenoj biblioteci kao datoteku s nedostajućim metapodacima, što uzrokuje da čitač metapodataka osvježi svaki zapis.
 
-**Pokretanje čitanja metapodataka** ručno pokreće čitač metapodataka. Napredak je prikazan ispod radnje.
+**Pokrenuti skeniranje metapodataka** ručno pokreće čitač metapodataka. Napredak je prikazan ispod radnje.
 
-### Online sinkronizacija
+### Skeniranje pohrane u oblaku
 
-Automatska online sinkronizacija glazbe dodaje pjesme iz spojenih oblak usluga u glazbenu biblioteku automatski. Za njeno omogućivanje, otvorite postavke glazbene biblioteke i odaberite mape za sinkronizaciju.
+Automatska online sinkronizacija glazbe dodaje pjesme iz spojenih oblak usluga u glazbenu biblioteku automatski. Za njeno omogućivanje, otvorite **Skeniranje pohrane u oblaku** u postavkama biblioteke i odaberite **Mape u oblaku**.
 
-S ovom opcijom omogućenom, aplikacija skenira odabrane mape, identificira podržane audio datoteke i dodaje ih u biblioteku. Pokrenite ili zaustavite sinkronizaciju odgovarajućom radnjom izbornika.
+S ovom opcijom omogućenom, aplikacija skenira odabrane mape, identificira podržane audio datoteke i dodaje ih u biblioteku. Pokrenite ili zaustavite sinkronizaciju radnjom **Pokrenuti skeniranje** / **Zaustaviti skeniranje**.
 
-Online sinkronizacija radi samo kada je aplikacija u prvom planu, pa sinkronizacija velike biblioteke može potrajati. Za ubrzavanje, držite aplikaciju otvorenom, spojite se na izvor napajanja i omogućite **Zaslon → Uvijek aktivno** u postavkama.
+Online sinkronizacija radi samo kada je aplikacija u prvom planu, pa sinkronizacija velike biblioteke može potrajati. Za ubrzavanje, držite aplikaciju otvorenom, spojite se na izvor napajanja i omogućite **Prozor → Spriječiti zaključavanje zaslona** u postavkama.
 
-Alternativno, izvršite online sinkronizaciju na desktop verziji aplikacije i prenesite glazbenu biblioteku na iOS koristeći **Sigurnosno kopiranje i obnavljanje**.
+Alternativno, izvršite online sinkronizaciju na desktop verziji aplikacije i prenesite glazbenu biblioteku na iOS koristeći **Sigurnosna kopija i obnova**.
 
-Možete i odabrati koliko često se pokreće online sinkronizacija. Postavljanje intervala na **Odmah** pokreće sinkronizaciju svaki put kada otvorite aplikaciju.
+Možete i odabrati koliko često se pokreće online sinkronizacija pomoću opcije **Interval skeniranja**. Postavljanje intervala na **Odmah** pokreće sinkronizaciju svaki put kada otvorite aplikaciju.
 
-### Offline sinkronizacija
+### Skeniranje lokalne pohrane
 
-Konfigurirajte offline sinkronizaciju glazbe.
+Skenirajte lokalnu pohranu, uključujući datoteke u ovoj aplikaciji i datoteke na ovom uređaju, kako biste dodali medijske datoteke u biblioteku.
 
-#### Sinkronizirani offline mape
+#### Skeniranje lokalnih mapa
 
-Kada označite online mapu na oblak poslužitelju kao dostupnu offline (koristeći izbornik Više radnji), pojavljuje se ovdje. Sadržaj mape preuzima se u **Lokalne datoteke → Offline mape**. Kada se online mapa promijeni (datoteke dodane, uklonjene ili ažurirane), aplikacija provjerava promjene i ažurira lokalnu kopiju na uređaju.
+Dodirnite **Pokrenuti skeniranje** za skeniranje svih lokalnih mapa u direktoriju Documents aplikacije za podržane audio datoteke. Pronađene datoteke automatski se dodaju u glazbenu biblioteku. Pomoću opcije **Interval skeniranja lokalnih mapa** odaberite koliko često se to događa; **Prilikom svakog otvaranja aplikacije** skenira pri svakom pokretanju. Datoteke smještene na uređaju, ali izvan direktorija Documents aplikacije, ne mogu se skenirati osim ako ne povežete njihovu mapu (vidi dolje), zbog iOS/macOS sigurnosnih ograničenja.
 
-Na ovom zaslonu možete ručno pokrenuti sinkronizaciju offline mape, otkriti offline mapu u njenoj nadređenoj mapi i onemogućiti offline način rada za mapu. Onemogućavanje offline načina rada uklanja sve lokalne kopije datoteka s uređaja.
+#### Skeniranje vanjskih mapa
 
-#### Vremenski interval
+Skenira mape na vašem uređaju koje ste povezali s aplikacijom. Odaberite koje se povezane mape skeniraju u **Vanjske mape**, a koliko često u **Interval skeniranja vanjskih mapa**.
 
-Odaberite koliko često aplikacija provjerava offline mape za izmjene.
-
-#### Pokretanje skeniranja lokalnih mapa
-
-Skenirajte sve lokalne mape u direktoriju Documents aplikacije za podržane audio datoteke. Pronađene datoteke automatski se dodaju u glazbenu biblioteku. Datoteke smještene na uređaju, ali izvan direktorija Documents aplikacije, moraju se ručno dodati u glazbenu biblioteku jer aplikacija im ne može pristupiti zbog iOS/macOS sigurnosnih ograničenja.
+Izvanmrežne mape (mape u oblaku koje ste učinili dostupnima offline) nisu dio ovog zaslona. Upravljajte njima u **Upravitelj datoteka → Sinkronizirane izvanmrežne mape**, a koliko često se provjeravaju postavite u **Upravitelj datoteka → Interval sinkronizacije izvanmrežnih mapa**.
 
 **Važno:** Preporučljivo je povremeno pokrenuti offline sinkronizaciju glazbe kako biste glazbenu biblioteku ažurirali lokalnim datotekama.
 
 ### Personalizacija
 
-Konfigurirajte stil zaslona glazbene biblioteke. Dostupne su tri opcije: **Jednostavni izbornik**, **Grupirani izbornik** i **Izbornik s karticama**. Možete i omogućiti ili onemogućiti omote albuma na zaslonu detalja albuma.
+Konfigurirajte stil zaslona biblioteke. Dostupne su dvije opcije: **Obični izbornik** i **Kartični izbornik**. Možete i omogućiti ili onemogućiti omote albuma na zaslonu detalja albuma.
 
 ### Omoti albuma
 
 Odaberite kako aplikacija učitava i pohranjuje artwork albuma.
 
 - **Vrsta mreže** — odaberite **Wi-Fi** ili **Wi-Fi i mobilni podaci** za preuzimanja omota.
-- **Učitaj omote albuma za online datoteke** — kada je omogućeno, ugrađeni omoti albuma učitavaju se za datoteke pohranjene u pohrani u oblaku. To može koristiti dodatne mrežne podatke.
+- **Učitati omote albuma za datoteke na mreži** — kada je omogućeno, ugrađeni omoti albuma učitavaju se za datoteke pohranjene u pohrani u oblaku. To može koristiti dodatne mrežne podatke.
 - **Pretraži u mapi** — kada je omogućeno, ako pjesma nema ugrađeni omot, aplikacija traži JPEG ili PNG slike u istoj mapi i koristi ih kao artwork albuma.
-- **Kvaliteta omota** — odaberite kvalitetu omota albuma pohranjenih na uređaju.
-- **Prikaži u mapi** — otvorite mapu gdje su predmemorirani omoti albuma kako biste ih mogli upravljati ili sigurnosno kopirati.
-- **Izbriši sve** — obrišite predmemorirane omote albuma za oslobađanje pohrane i prisiljavate aplikaciju da ih ponovo učita na zahtjev.
+- **Kvaliteta** — odaberite kvalitetu omota albuma pohranjenih na uređaju.
+- **Prikazati u mapi** — otvorite mapu gdje su predmemorirani omoti albuma kako biste ih mogli upravljati ili sigurnosno kopirati.
+- **Izbrisati sve** — obrišite predmemorirane omote albuma za oslobađanje pohrane i prisiljavate aplikaciju da ih ponovo učita na zahtjev.
 
-### Popisi pjesama
+### Popisi za reprodukciju
 
 Omogućite opciju dodavanja iste pjesme na popis dvaput. Prema zadanim postavkama, ova je opcija onemogućena.
 
-### Nedavne
+### Nedavno
 
 Upravljajte popisom nedavno reproduciranih pjesama.
 
 - **Izbriši popis** — obrišite cijeli popis nedavno reproduciranih pjesama.
-- **Promijeni veličinu popisa** — postavite broj stavki koje se pojavljuju na popisu.
-- **Izvezi popis pjesama** — izvezite popis nedavno reproduciranih pjesama kao M3U, CSV ili TXT. Detaljne upute dostupne su [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Broj stavki na popisu** — postavite broj stavki koje se pojavljuju na popisu.
+- **Izvesti popis** — izvezite popis nedavno reproduciranih pjesama kao M3U, CSV ili TXT. Detaljne upute dostupne su [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
-### Omiljeni
+### Favoriti
 
 Upravljajte popisom omiljenih pjesama.
 
-- **Simultano uređivanje** — kada je omogućeno, dodavanjem pjesme u omiljene dodaje je i u glazbenoj biblioteci i u odjeljku datoteka istovremeno.
+- **Istovremeno uređivanje** — kada je omogućeno, dodavanjem pjesme u omiljene dodaje je i u glazbenoj biblioteci i u odjeljku datoteka istovremeno.
 - **Izbriši popis** — obrišite cijeli popis omiljenih pjesama.
-- **Izvezi popis pjesama** — kao Nedavne, izvezite omiljene kao M3U, CSV ili TXT.
+- **Izvesti popis** — kao Nedavno, izvezite omiljene kao M3U, CSV ili TXT.
 
-### Brisanje glazbene biblioteke
+### Izbrisati biblioteku
 
 Obrišite bazu podataka glazbene biblioteke. Glazbene datoteke u pohrani ostaju netaknute.
 
@@ -294,11 +286,11 @@ Aktivira zaslon zaštite lozinkom ako želite zaštititi podatke aplikacije.
 
 Odjeljak Upravitelja datoteka kontrolira kako se datoteke prenose, pohranjuju i pregledavaju.
 
-### Prijenosi datoteka
+### Vrsta mreže za prijenose datoteka
 
 Odaberite preferenciju mreže za preuzimanje datoteka na uređaj.
 
-### Maksimalni broj paralelnih zadataka
+### Ograničenje paralelnog prijenosa datoteka
 
 Postavite broj paralelnih niti preuzimanja. Veći broj ubrzava preuzimanja, ali zahtijeva više baterije.
 
@@ -314,33 +306,33 @@ Dopustite preuzimanja dok je aplikacija u pozadini. Ako pozadinski prijenosi tro
 
 Odaberite zadani direktorij preuzimanja ili neka aplikacija pita svaki put.
 
-### Sinkronizirani offline mape
+### Sinkronizirane izvanmrežne mape
 
-Upravljajte offline sinkronizacijom za odabrane mape. Za omogućivanje offline sinkronizacije, dodirnite gumb s tri točke pored mape i odaberite **Dostupno offline**. Nove datoteke dodane u oblak mapu automatski se preuzimaju na uređaj. Pročitajte više o offline načinima [ovdje](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Upravljajte offline sinkronizacijom za odabrane mape. Za omogućivanje offline sinkronizacije, dodirnite gumb s tri točke pored mape i odaberite **Omogućiti izvanmrežni način rada**. Sadržaj mape preuzima se u **Lokalne datoteke → Izvanmrežne mape**, a nove datoteke dodane u oblak mapu automatski se preuzimaju na uređaj. Na ovom zaslonu možete ručno pokrenuti sinkronizaciju offline mape, otkriti offline mapu u njenoj nadređenoj mapi i onemogućiti offline način rada za mapu. Onemogućavanje offline načina rada uklanja sve lokalne kopije datoteka s uređaja. Pročitajte više o offline načinima [ovdje](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Vremenski interval
+### Interval sinkronizacije izvanmrežnih mapa
 
 Odaberite koliko često se offline mape sinkroniziraju. **Odmah** pokreće sinkronizaciju svaki put kada otvorite aplikaciju.
 
-### Prikaži pune nazive datoteka
+### Prikazati sve nastavke naziva datoteka
 
 Prikazuje potpune nazive datoteka uključujući ekstenzije u upravitelju datoteka.
 
-### Uredi online datoteke
+### Urediti datoteke na mreži
 
 Onemogućite online uređivanje datoteka za prebacivanje u način samo za čitanje za spojene oblak usluge i sprječavanje slučajnih brisanja. Ova radnja uklanja operacije uređivanja datoteka iz korisničkog sučelja.
 
-### Kopiraj datoteke pri otvaranju
+### Prilikom otvaranja vanjskih datoteka u ovoj aplikaciji
 
 Odredite kako aplikacija rukuje uvezenim datotekama iz drugih aplikacija.
 
-### Minijature datoteka
+### Pohrana minijatura
 
 Upravljajte i brišite generirane minijature datoteka za oslobađanje prostora za pohranu.
 
-### Brisanje privremenih datoteka
+### Privremene datoteke
 
-Ispraznite mapu predmemorije aplikacije za povrat prostora za pohranu.
+Dodirnite **Izbrisati sve** za pražnjenje mape predmemorije aplikacije za povrat prostora za pohranu.
 
 ## Uređivač audio oznaka
 
@@ -354,11 +346,11 @@ Odaberite metodu skaliranja koja se koristi kada se omot albuma sprema u audio o
 
 Kada je omogućeno, aplikacija automatski ažurira metapodatke datoteke na oblak poslužitelju nakon što završite s uređivanjem.
 
-### Izbriši datoteku nakon online uređivanja
+### Urediti datoteke na mreži
 
 Odaberite treba li aplikacija izbrisati preuzetu kopiju nakon završetka uređivanja online datoteke na oblak poslužitelju.
 
-### Gumbi glavnog zaslona
+### Gumbi na glavnom zaslonu
 
 Odaberite koji su gumbi vidljivi na glavnom zaslonu uređivača audio oznaka.
 
@@ -376,11 +368,11 @@ Ovdje promijenite CarPlay postavke. Ovaj izbornik dostupan je i unutar CarPlay s
 
 Konfigurirajte opcije sortiranja za sve CarPlay zaslone.
 
-### Ograničenje učitavanja sadržaja
+### Stavki po stranici
 
 Odaberite koristi li aplikacija paginaciju na CarPlay zaslonu. Paginacija održava responzivnost izbornika na uređajima s ograničenom memorijom i velikim bibliotekama.
 
-### Boja gradijenta ikona izbornika
+### Shema boja
 
 Odaberite shemu boja za CarPlay početni zaslon.
 
@@ -388,9 +380,9 @@ Odaberite shemu boja za CarPlay početni zaslon.
 
 Onemogućite slike na CarPlay zaslonu za optimizaciju brzine učitavanja i smanjenje korištenja memorije na velikim bibliotekama.
 
-### Pauziraj reprodukciju pri spajanju
+### Nastaviti pri povezivanju uređaja
 
-Omogućite ovo za izbjegavanje iznenadnog glasnog zvuka pri spajanju uređaja na CarPlay.
+Ova se opcija sada nalazi u **Audio reproduktor → Općenito**. Prema zadanim postavkama je isključena: ako je reprodukcija pauzirana jer se CarPlay, slušalice ili drugi audio uređaj odspojio, ne pokreće se ponovno automatski kada se uređaj poveže, čime se izbjegava iznenadni glasni zvuk. Uključite je ako želite da se reprodukcija automatski nastavi.
 
 ## Wi-Fi Drive
 
@@ -416,7 +408,7 @@ Modificirajte stil pozadine aplikacije. Trenutno jedina opcija je **Zamagljeni o
 
 Prilagodite prikaz stavki na popisima. Korisno na malim zaslonima — možete pustiti aplikaciju da automatski prilagodi visinu redaka prema sadržaju ili prikazati manje ikone u ćelijama popisa za više prostora za tekst.
 
-### Ograničenje učitavanja sadržaja
+### Stavki po stranici
 
 Prema zadanim postavkama aplikacija koristi paginaciju za ubrzavanje učitavanja sadržaja. Možete onemogućiti paginaciju za učitavanje svega odjednom.
 
@@ -424,13 +416,13 @@ Prema zadanim postavkama aplikacija koristi paginaciju za ubrzavanje učitavanja
 
 Promijenite stil prezentacije odjeljka **Lokalne datoteke**.
 
-### Stil zaslona glazbene biblioteke
+### Stil zaslona biblioteke
 
-Prilagodite izgled zaslona **Glazbena biblioteka**.
+Prilagodite izgled zaslona **Biblioteka** u **Biblioteka → Personalizacija**.
 
 ### Stil zaslona audio reproduktora
 
-Konfigurirajte izgled zaslona **Audio reproduktor**.
+Konfigurirajte izgled zaslona **Audio reproduktor** u **Audio reproduktor → Personalizacija**.
 
 ### Stil kontekstualnog izbornika
 
@@ -438,11 +430,11 @@ Odaberite stil kontekstualnog izbornika koji se prikazuje pri dodirivanju gumba 
 
 ## Prozor
 
-Dostupno na Macu i Catalystu. Konfigurirajte preferencije vezane uz prozor poput zadane veličine i ponašanja pri pokretanju.
+Konfigurirajte preferencije vezane uz prozor. Na iPadu i Macu **Novi prozor** otvara dodatni prozor aplikacije kako biste mogli raditi u više prikaza jedan uz drugi. Na iPhoneu i iPadu ovaj zaslon sadrži i **Spriječiti zaključavanje zaslona** (vidi dolje).
 
-## Zaslon
+## Spriječiti zaključavanje zaslona
 
-Odaberite treba li zaslon ostati aktivan dok koristite aplikaciju. Korisno pri skeniranju velikih biblioteka ili dugotrajnom uređivanju oznaka.
+Nalazi se pod **Prozor** na iPhoneu i iPadu. Odaberite treba li zaslon ostati aktivan dok koristite aplikaciju. Korisno pri skeniranju velikih biblioteka ili dugotrajnom uređivanju oznaka.
 
 ## Pristupačnost
 
@@ -452,7 +444,7 @@ Aktivirajte **Tekstualni način** za skrivanje svih slika u korisničkom sučelj
 
 Promijenite jezik aplikacije i nadjačajte sistemske zadane postavke. Trenutno aplikacija podržava sljedeće lokalizacije: Afrikaans, Akan, Albanski, Amharski, Arapski, Armenski, Asamski, Aymara, Azerbajdžanski, Bambara, Bengalski, Baskijski, Bjeloruski, Bosanski, Bugarski, Burmanski, Katalonski, Cebuanski, Kineski (pojednostavnjeni), Kineski (tradicionalni), Korzikanski, Hrvatski, Češki, Danski, Dhivehi, Dogri, Nizozemski, Engleski, Esperanto, Estonski, Ewe, Filipinski, Finski, Francuski, Galicijski, Ganda, Gruzijski, Njemački, Grčki, Guarani, Gujarati, Haitski kreolski, Hausa, Havajski, Hebrejski, Hindi, Hmong, Mađarski, Islandski, Igbo, Iloko, Indonezijski, Irski, Talijanski, Japanski, Javanski, Kannada, Kazaški, Khmer, Kinyarwanda, Korejski, Krio, Kurdski, Kurdski sorani, Kirgiški, Laoški, Latinski, Latvijski, Lingala, Litvanski, Luksemburški, Makedonski, Maithili, Malagaški, Malajski, Malajalam, Malteški, Maorski, Marathski, Mizo, Mongolski, Nepali, Sjeverni Sotho, Norveški bokmal, Nyanja, Odiya, Oromo, Paštu, Perzijski, Poljski, Portugalski, Punjabi, Rumunjski, Ruski, Samojski, Sanskrit, Škotski gaelski, Srpski, Shona, Sindhi, Sinhala, Slovački, Slovenački, Somalski, Južni Sotho, Španjolski, Sundanski, Svahili, Švedski, Tadžički, Tamilski, Tatarski, Telugu, Tajlandski, Tsonga, Turski, Turkmenski, Ukrajinski, Urdu, Ujgurski, Uzbekistanski, Vijetnamski, Velški, Xhosa, Jidiš, Joruba, Zulu.
 
-## Sigurnosno kopiranje i obnavljanje
+## Sigurnosna kopija i obnova
 
 Sigurnosno kopirajte sve podatke aplikacije ili ih migrirajte na drugi uređaj. Možete odabrati što uključiti:
 
@@ -466,7 +458,7 @@ Za obnavljanje podataka aplikacije na novom uređaju, premjestite datoteku sigur
 
 Imamo detaljan vodič korak po korak ovdje: [Kako prenijeti glazbenu biblioteku između uređaja u Evermusicu: Vodič korak po korak](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Pomoć
+## Korisnički priručnik
 
 Otvorite vodič aplikacije za pomoć i smjernice o učinkovitom korištenju aplikacije.
 
@@ -482,7 +474,7 @@ Imate povratne informacije ili trebate pomoć? Pošaljite povratne informacije t
 
 Podijelite aplikaciju s prijateljima kako biste pomogli u širenju.
 
-## Otkrijte više aplikacija
+## Nabaviti više aplikacija
 
 Istražite druge aplikacije tvrtke Everappz.
 

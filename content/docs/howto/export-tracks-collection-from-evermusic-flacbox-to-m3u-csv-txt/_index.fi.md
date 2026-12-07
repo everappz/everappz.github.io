@@ -17,11 +17,11 @@ tags: ["evermusic", "äskettäin", "suosikit", "vienti", "m3u", "soittolista", "
 
 ## Valitse muoto
 
-Viedäksesi äskettäin kuunnellut avaa 'Musiikkikirjasto'-osio ja valitse 'Äskettäin'-valikosta.
+Viedäksesi äskettäin kuunnellut avaa 'Kirjasto'-osio ja valitse 'Viimeisimmät'-valikosta.
 
 ![musiikkikirjasto](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Seuraavalla näytöllä napauta 'Lisää'-painiketta oikeassa yläkulmassa ja valitse 'Vie kappaleluettelo'.
+Seuraavalla näytöllä napauta 'Lisää'-painiketta oikeassa yläkulmassa ja valitse 'Vie luettelo'.
 
 ![vie äskettäin kuunnellut](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Esimerkiksi:
 
 ## M3U-muoto
 
-Seuraavaksi opastamme sinut soittolistan viemisessä M3U-muotoon, joka on de facto -standardi soittolistatiedostoille. Onnistuneen soittolistan viennin pääedellytys on, että kaikkien soittolistan tiedostojen tulee sijaita samassa tallennustilassa, olipa kyseessä pilvipalvelu kuten Google Drive, paikalliset tiedostot tai laitteellasi olevat tiedostot. Aloittaaksesi vientiprosessin avaa mikä tahansa soittolista ja napauta 'Lisää'-painiketta oikeassa yläkulmassa, valitse sitten 'Vie kappaleluettelo' -valikosta.
+Seuraavaksi opastamme sinut soittolistan viemisessä M3U-muotoon, joka on de facto -standardi soittolistatiedostoille. Onnistuneen soittolistan viennin pääedellytys on, että kaikkien soittolistan tiedostojen tulee sijaita samassa tallennustilassa, olipa kyseessä pilvipalvelu kuten Google Drive, paikalliset tiedostot tai laitteellasi olevat tiedostot. Aloittaaksesi vientiprosessin avaa mikä tahansa soittolista ja napauta 'Lisää'-painiketta oikeassa yläkulmassa, valitse sitten 'Vie luettelo' -valikosta.
 
 ![soittolistanäyttö](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Seuraavalla näytöllä valitse 'M3U'-tiedostomuoto, jossa kohtaat kaksi vaihtoehtoa 'Mediatiedoston sijaintityypille':
+Seuraavalla näytöllä valitse 'M3U'-tiedostomuoto, jossa kohtaat kaksi vaihtoehtoa asetukselle 'Multimedia-tiedoston polkuformaatti':
 
 ![valitse viennin tiedostomuoto -näyttö](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Tulostiedoston mediatiedoston URL on jotain tällaista:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Kun olet valinnut 'Mediatiedoston sijaintityypin', napauta 'Vie'. Sovellus pyytää sinua valitsemaan kohdekansion M3U-tiedoston vientiä varten. Napauta 'Valmis' vahvistaaksesi valintasi.
+Kun olet valinnut 'Multimedia-tiedoston polkuformaatti' -asetuksen, napauta 'Vie'. Sovellus pyytää sinua valitsemaan kohdekansion M3U-tiedoston vientiä varten. Napauta 'Valmis' vahvistaaksesi valintasi.
 
 ![valitse kansio](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Napauttamalla tätä paljastuu viety tiedosto sovelluksessa.
 
 ![viety m3u-tiedosto tiedostoluettelossa](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Jos valitsit 'Suhteellinen polku' 'Mediatiedoston sijaintityypiksi' edellisessä vaiheessa, tulostiedosto on seuraavassa muodossa:
+Jos valitsit 'Suhteellinen polku' asetukseksi 'Multimedia-tiedoston polkuformaatti' edellisessä vaiheessa, tulostiedosto on seuraavassa muodossa:
 
 ```
 #EXTM3U

@@ -16,29 +16,29 @@ authors:
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_641f376e779e47d4927b43c210d3c87f~mv2.jpeg)
 
-## Mit hoz az Evermusic 2.3 a zenei könyvtáradba
+## Mit hoz az Evermusic 2.3 a zenei könyvtárába
 
 **TL;DR:** Az Evermusic 2.3 bevezeti az automatikus felhőmappa-szinkronizálást, a lejátszási pozíció mentését (hangoskönyvekhez ideális), a háttérben futó metaadat-olvasást és az automatikus ID3 címke javítást. Működik a Dropbox-szal, Google Drive-val, OneDrive-val, MEGA-val, WebDAV-val és SMB-vel.
 
-Az Evermusic egy felhő zenelejátszó iOS-re és macOS-re, amellyel zenét streamelhetsz vagy tölthetsz le a Dropboxról, Google Drive-ról, OneDrive-ról, MEGA-ról, WebDAV-ról és SMB szerverekről. A 2.3-as verzió négy olyan funkciót ad hozzá, amelyeket a felhasználók kértek. Ha még nem próbáltad ki az Evermusicet, [töltsd le az App Store-ból](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198).
+Az Evermusic egy felhő zenelejátszó iOS-re és macOS-re, amellyel zenét streamelhet vagy tölthet le a Dropboxról, Google Drive-ról, OneDrive-ról, MEGA-ról, WebDAV-ról és SMB szerverekről. A 2.3-as verzió négy olyan funkciót ad hozzá, amelyeket a felhasználók kértek. Ha még nem próbálta ki az Evermusicet, [töltse le az App Store-ból](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198).
 
 ## Automatikus zenei könyvtár szinkronizálás
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_7ae554f5982649758176de1c994b6b05~mv2.jpg)
 
-Nincs több manuális mappa-szkennelés. Az Evermusic 2.3 figyeli a kiválasztott felhőmappáidat és automatikusan frissíti a zenei könyvtáradat, amikor a fájlok változnak. Állítsd be a követni kívánt mappákat, és az alkalmazás a háttérben intéz mindent.
+Nincs több manuális mappa-szkennelés. Az Evermusic 2.3 figyeli a kiválasztott felhőmappáit, és automatikusan frissíti zenei könyvtárát, amikor a fájlok változnak. Állítsa be a követni kívánt mappákat, és az alkalmazás a háttérben intéz mindent.
 
 Ez azt jelenti:
 
-- Az új feltöltések manuális frissítés nélkül jelennek meg a könyvtáradban
-- A törölt fájlok automatikusan eltávolításra kerülnek a könyvtáradból
+- Az új feltöltések manuális frissítés nélkül jelennek meg a könyvtárában
+- A törölt fájlok automatikusan eltávolításra kerülnek a könyvtárából
 - A változások szinkronizálódnak, akár előtérben, akár háttérben van az alkalmazás
 
 ## Lejátszási pozíció mentése hangoskönyvekhez és podcastokhoz
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_3baab435323443bcb788e5f6da0d39f3~mv2.jpg)
 
-Szüneteltesd a hangoskönyvet vagy előadást, és pontosan ott folytasd, ahol abbahagytad. Ha engedélyezve van, az Evermusic automatikusan megjegyzi minden fájl lejátszási pozícióját — nincs szükség manuális könyvjelzőkre.
+Szüneteltesse a hangoskönyvet vagy előadást, és pontosan ott folytassa, ahol abbahagyta. Ha engedélyezve van, az Evermusic automatikusan megjegyzi minden fájl lejátszási pozícióját — nincs szükség manuális könyvjelzőkre.
 
 Legjobb a következőkhöz:
 
@@ -47,40 +47,40 @@ Legjobb a következőkhöz:
 - Podcastok
 - Hosszú felvételek
 
-Engedélyezd ezt az alkalmazás hangbeállításaiban.
+Engedélyezze ezt az alkalmazás hangbeállításaiban.
 
 ## Háttérben futó metaadat-olvasás
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_511ee81f8b094059a2c14f1cfc32a1cc~mv2.jpg)
 
-Nagy zenei gyűjtemények esetén a metaadat-olvasás mostantól a háttérben fut. Miközben böngészel vagy hallgatsz, az Evermusic átvizsgálja a hangfájljaidat és Előadó, Album és Műfaj szerint rendezi őket. Ez jelentősen felgyorsítja a könyvtárböngészést több ezer számot tartalmazó gyűjtemények esetén.
+Nagy zenei gyűjtemények esetén a metaadat-olvasás mostantól a háttérben fut. Miközben böngészik vagy zenét hallgat, az Evermusic átvizsgálja hangfájljait, és Előadó, Album és Műfaj szerint rendezi őket. Ez jelentősen felgyorsítja a könyvtárböngészést több ezer számot tartalmazó gyűjtemények esetén.
 
 ## Automatikus ID3 címke javítás
 
 ![](/blog/evermusic-sync-your-music-library-save-playback-position-correct-music-tags/21260c_2374803418e74c8680fd3420fc1fc35a~mv2.jpg)
 
-Az Evermusic online adatbázisok segítségével felismeri és kijavítja az érvénytelen vagy hiányos ID3 címkéket. A rendezetlen, hiányzó vagy helytelen metaadatokkal rendelkező fájlok automatikusan megtisztulnak, rendezetten tartva a könyvtáradat manuális szerkesztés nélkül.
+Az Evermusic online adatbázisok segítségével felismeri és kijavítja az érvénytelen vagy hiányos ID3 címkéket. A rendezetlen, hiányzó vagy helytelen metaadatokkal rendelkező fájlok automatikusan megtisztulnak, így könyvtára manuális szerkesztés nélkül is rendezett marad.
 
 ---
 
-[Töltsd le az Evermusicet](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) és próbáld ki ezeket a funkciókat még ma.
+[Töltse le az Evermusicet](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198), és próbálja ki ezeket a funkciókat még ma.
 
 ## Gyakran ismételt kérdések
 
 {{% ls-details title="Az Evermusic automatikus szinkronizálása minden felhőszolgáltatással működik?" closed="true" %}}
-Igen. Az automatikus szinkronizálás működik a Dropbox-szal, Google Drive-val, OneDrive-val, MEGA-val, WebDAV-val és SMB-vel. Válaszd ki a figyelni kívánt mappákat, és az Evermusic naprakészen tartja a könyvtáradat.
+Igen. Az automatikus szinkronizálás működik a Dropbox-szal, Google Drive-val, OneDrive-val, MEGA-val, WebDAV-val és SMB-vel. Válassza ki a figyelni kívánt mappákat, és az Evermusic naprakészen tartja könyvtárát.
 {{% /ls-details %}}
 
 {{% ls-details title="Az Evermusic elmentheti a hangoskönyv pozíciómat?" closed="true" %}}
-Igen. Engedélyezd a lejátszási pozíció mentését a hangbeállításokban. Az Evermusic megjegyzi, hol álltál meg minden fájlnál, így manuális könyvjelzők nélkül folytathatod.
+Igen. Engedélyezze a lejátszási pozíció mentését a hangbeállításokban. Az Evermusic megjegyzi, hol állt meg az egyes fájloknál, így manuális könyvjelzők nélkül folytathatja.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan működik a háttérben futó metaadat-olvasás?" closed="true" %}}
-Az Evermusic a háttérben olvassa az ID3 címkéket és fájl metaadatokat, miközben te más funkciókat használsz. Automatikusan rendezi a könyvtáradat Előadó, Album és Műfaj szerint.
+Az Evermusic a háttérben olvassa az ID3 címkéket és fájl metaadatokat, miközben Ön más funkciókat használ. Automatikusan rendezi könyvtárát Előadó, Album és Műfaj szerint.
 {{% /ls-details %}}
 
 {{% ls-details title="Az Evermusic kijavítja a hibás zenei címkéimet?" closed="true" %}}
-Igen. Az automatikus címkejavító funkció online adatbázisokkal ellenőrzi a fájljaidat, és kijavítja az érvénytelen, hiányos vagy hiányzó ID3 metaadatokat.
+Igen. Az automatikus címkejavító funkció online adatbázisokkal ellenőrzi fájljait, és kijavítja az érvénytelen, hiányos vagy hiányzó ID3 metaadatokat.
 {{% /ls-details %}}
 
 {{% ls-details title="Ingyenesen letölthető az Evermusic?" closed="true" %}}

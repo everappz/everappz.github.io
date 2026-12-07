@@ -21,7 +21,7 @@ authors:
 Nový **štýl obalu albumu na celej obrazovke** poskytuje čistú obrazovku prehrávania bez rozptýlenia. Viditeľné sú len základné ovládacie prvky, pričom obal albumu zaujíma hlavné miesto.
 
 > Povoliť v:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Nastavenia > Audio prehrávač > Personalizácia > Štýl obrazovky prehrávača zvuku`
 
 ## Podpora Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Prechádzajte svoju knižnicu s novými vizuálnymi štýlmi pre obaly albumov:
 - CoverFlow
 
 > Upraviť v:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Nastavenia > Audio prehrávač > Personalizácia > Štýl posúvania obalov albumov`
 
 ## Kompaktné bunky zoznamov pre malé obrazovky
 
 Ovládajte rozloženie buniek zoznamu s **kompaktným režimom**, zmenšeným rozstupom a **menšími ikonami**. To pomáha maximalizovať viditeľný obsah na menších zariadeniach.
 
 > Prispôsobiť v:  
-> `Settings > Personalization > List Cells Style`
+> `Nastavenia > Personalizácia > Vzhľad položiek v zozname`
 
 ## Správa súborov presúvaním
 
@@ -65,7 +65,7 @@ Obaly albumov sa teraz načítavajú efektívnejšie v:
 - Cloudových súboroch s vloženými obalmi
 
 > Povoliť podporu vložených obalov pre cloudové súbory v:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Nastavenia > Knižnica > Obaly albumov > Načítať obaly albumov pre online súbory`
 
 ## Oprava obalov z iTunes knižnice
 
@@ -86,7 +86,7 @@ Prejdite na kartu Pripojenia, vyberte Synology a zadajte svoje QuickConnectID. E
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem prispôsobiť štýl posúvania obalov albumov?" closed="true" %}}
-Áno. Prejdite do Settings > Audio Player > Personalization > Album Covers Scrolling Style a vyberte si zo šiestich možností: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder alebo CoverFlow.
+Áno. Prejdite do Nastavenia > Audio prehrávač > Personalizácia > Štýl posúvania obalov albumov a vyberte si štýl, napríklad Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder alebo Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje minimálna obrazovka prehrávača na všetkých zariadeniach?" closed="true" %}}

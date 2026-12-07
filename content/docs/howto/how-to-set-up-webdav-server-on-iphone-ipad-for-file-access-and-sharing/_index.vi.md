@@ -33,7 +33,7 @@ Vào **Cài đặt**, rồi **Chia sẻ**, rồi **Kết nối**, và bật **M�
 
 ### Bước 3: Bắt đầu chia sẻ và ghi lại địa chỉ
 
-Trở lại thẻ **Chia sẻ** và chạm **Bắt đầu**. Phần **Cách kết nối** hiển thị địa chỉ WebDAV. Nó trông như thế này:
+Trở lại thẻ **Chia sẻ** và chạm **BẬT**. Phần **Cách kết nối** hiển thị địa chỉ WebDAV. Nó trông như thế này:
 
 ```
 http://192.168.1.20:8080

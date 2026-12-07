@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Özet:** [Evertag 4.2](/products/evertag), iPhone, iPad ve Mac için ses etiket düzenleyicisinde büyük bir güncellemedir. Etiket düzenlemedeki temel hataları gidermek ve 6'dan fazla yeni bulut ve sunucu bağlantısı eklemek için çalıştık — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** ile birlikte **FTP**, **SFTP** ve **NFS** protokolleri. Wi-Fi Drive yenilenmiş bir arayüz, çoklu seçim modu, daha akıllı yükleme kuyruğu ve daha hızlı aktarımlar kazandı. Tüm uygulama **Liquid Glass** tasarımı için ayarlandı. Bu yazı ayrıca Evertag'in etiket düzenleyici ayarlarına derinlemesine iniyor — **ID3v2.4 vs ID3v2.3**, **albüm kapağı ölçeklendirme**, **etiket çoğaltma**, **bulut yükleme modları**, **indirilen dosyayı silme** ve **Spotify**, **Apple Music**, **Plex**, **Jellyfin** veya başka bir akış hizmeti için ses hazırlıyorsanız tam olarak hangi seçenekleri seçeceğinizi açıklıyor.
+**Özet:** [Evertag 4.2](/products/evertag), iPhone, iPad ve Mac için ses etiket düzenleyicisinde büyük bir güncellemedir. Etiket düzenlemedeki temel hataları gidermek ve 6'dan fazla yeni bulut ve sunucu bağlantısı eklemek için çalıştık — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** ile birlikte **FTP**, **SFTP** ve **NFS** protokolleri. Wi-Fi Drive yenilenmiş bir arayüz, çoklu seçim modu, daha akıllı yükleme kuyruğu ve daha hızlı aktarımlar kazandı. Tüm uygulama **Liquid Glass** tasarımı için ayarlandı. Bu yazı ayrıca Evertag'in etiket düzenleyici ayarlarına derinlemesine iniyor — **ID3v2.4 vs ID3v2.3**, **albüm kapağı ölçeklendirme**, **yinelenen etiketler**, **bulut yükleme modları**, **indirilen dosyayı silme** ve **Spotify**, **Apple Music**, **Plex**, **Jellyfin** veya başka bir akış hizmeti için ses hazırlıyorsanız tam olarak hangi seçenekleri seçeceğinizi açıklıyor.
 
 ---
 
@@ -119,9 +119,9 @@ Bu, uyumluluk için en önemli tek ayardır. ID3v2, MP3 dosyalarının içinde k
 
 > **Pratik kural:** Etiketleriniz v2.4 ile her yerde doğru görüntüleniyorsa açık bırakın. Önemli bir oynatıcı bile yanlış karakter, boş veya etiketleri okumada başarısız olursa v2.4'ü kapatıp yeniden kaydedin.
 
-#### Etiket çoğaltma
+#### Yinelenen etiketler
 
-**Etiket çoğaltma**'yı etkinleştirdiğinizde Evertag, ortak meta veri alanlarını (başlık, sanatçı, albüm vb.) dosyanın **hem ID3v1 hem de ID3v2 bölümlerine** yazar. Bu, yalnızca ID3v1'i okuyan çok eski oynatıcılarla (dosyanın sonundaki orijinal 128 baytlık etiket) uyumluluğu artırır.
+**Yinelenen etiketler**'i etkinleştirdiğinizde Evertag, ortak meta veri alanlarını (başlık, sanatçı, albüm vb.) dosyanın **hem ID3v1 hem de ID3v2 bölümlerine** yazar. Bu, yalnızca ID3v1'i okuyan çok eski oynatıcılarla (dosyanın sonundaki orijinal 128 baytlık etiket) uyumluluğu artırır.
 
 - **Çoğu kullanıcının buna ihtiyacı yoktur.** Modern oynatıcılar önce ID3v2'yi okur.
 - **Yalnızca** vintage donanım veya ID3v2'yi yok sayan belirli yazılımlarla uğraşıyorsanız etkinleştirin.
@@ -130,9 +130,9 @@ Bu, uyumluluk için en önemli tek ayardır. ID3v2, MP3 dosyalarının içinde k
 
 Bağlı bir bulutta (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP vb.) saklanan bir dosyanın etiketlerini düzenlerken Evertag, değiştirilmiş dosyayı geri yüklemek zorundadır. Bunu nasıl olacağını siz kontrol edersiniz:
 
-- **Onay mesajı göster** *(varsayılan, önerilir)* — Evertag yüklemeden önce sorar. Temkinli kullanıcılar ve paylaşılan kütüphaneler için en iyisi.
-- **Dosya meta verilerini otomatik güncelle** — her düzenlemeden sonra sessizce yükler. Hızlı, güvenilir bağlantıları olan ve çok düzenleme yapan tek kullanıcılar için en iyisi.
-- **Dosya meta verilerini güncelleme** — Evertag yalnızca yerel kopyayı düzenler. Buluta göndermeden önce değişiklikleri önizlemek için yararlı.
+- **Onay mesajını göster** *(varsayılan, önerilir)* — Evertag yüklemeden önce sorar. Temkinli kullanıcılar ve paylaşılan kütüphaneler için en iyisi.
+- **Dosya meta verilerini otomatik olarak güncelle** — her düzenlemeden sonra sessizce yükler. Hızlı, güvenilir bağlantıları olan ve çok düzenleme yapan tek kullanıcılar için en iyisi.
+- **Dosyanın meta verilerini güncelleme** — Evertag yalnızca yerel kopyayı düzenler. Buluta göndermeden önce değişiklikleri önizlemek için yararlı.
 
 ### Çevrimiçi dosyaları düzenle: yerel dosya temizliği
 
@@ -145,9 +145,9 @@ Uzak bir dosyayı düzenlemek için Evertag önce dosyayı cihazınıza indirir.
 
 Evertag'in etiket düzenleyici ana ekranı, bireysel işlemlerin düğmelerini gösterebilir veya gizleyebilir. Arayüzü odaklı tutmak için yalnızca gerçekten kullandıklarınızı etkinleştirin:
 
-- **Otomatik ses etiketi arama** — dosyanın ses parmak izine göre çevrimiçi eksik meta verileri bulur.
-- **Manuel ses etiketi arama** — otomatik arama yetersiz kaldığında başlığa/sanatçıya göre arayın.
-- **Albüm kapağı ara** — yüksek kaliteli kapakları bulup gömer.
+- **Ses etiketlerini otomatik ara** — dosyanın ses parmak izine göre çevrimiçi eksik meta verileri bulur.
+- **Ses etiketlerini manuel ara** — otomatik arama yetersiz kaldığında başlığa/sanatçıya göre arayın.
+- **Albüm kapaklarını ara** — yüksek kaliteli kapakları bulup gömer.
 - **Albüm kapağını kaydet** — gömülü kapağı fotoğraf kütüphanenize veya dosyalarınıza dışa aktarır.
 - **Kodlamayı normalleştir** — eski kodlamaların neden olduğu Latin olmayan bozuk metni düzeltir (eski yazılımla rip edilmiş Kiril, Çince ve Japonca parçalar için çok yararlıdır).
 - **Ses etiketlerini sil** — bir dosyadan tüm etiketleri çıkarır. Temiz yeni etiketleme öncesinde yararlıdır.
@@ -170,7 +170,7 @@ Kısa cevap: **Akış servisleri yerel etiketlerinizi her zaman dikkate almaz.**
 
 - **ID3v2.4: ON** — Apple Music UTF-8'i doğru şekilde işler.
 - **Albüm kapağı: Büyük** — Apple uygulamaları büyük kapakları iyi gösterir; Orijinal abartılı.
-- **Etiket çoğaltma: OFF** — gerekli değil.
+- **Yinelenen etiketler: OFF** — gerekli değil.
 - **Album Artist**'in doğru doldurulduğundan emin olun — Apple Music gruplama için kullanır.
 
 ### Spotify Local Files için dosya hazırlığı
@@ -201,7 +201,7 @@ Bu kendi kendine barındırılan medya sunucuları çok hoşgörülüdür. Hem v
 
 - **ID3v2.4: OFF** (ID3v2.3 kullanın) — eski headunit'ler genellikle v2.4'ü desteklemez.
 - **Albüm kapağı: Orta** — birçok araç ekranı büyük gömülü sanatlarda boğulur.
-- **Etiket çoğaltma: ON** — eski araç stereoları bazen yalnızca ID3v1 yedeğini okur.
+- **Yinelenen etiketler: ON** — eski araç stereoları bazen yalnızca ID3v1 yedeğini okur.
 
 ## Diğer iyileştirmeler
 
@@ -254,7 +254,7 @@ Etiket çoğaltma, temel meta verileri dosyanın hem ID3v1 (eski 128 bayt) hem d
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag bulut dosyalarındaki etiketleri doğrudan düzenler mi?" closed="true" %}}
-Evet. Bulutunuza (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 vb.) veya FTP/SFTP/NFS aracılığıyla bağlanın, bir dosya açın ve yerelmiş gibi etiketleri düzenleyin. Evertag dosyayı indirir, düzenlemelerinizi uygular ve güncellenmiş sürümü geri yükler. Ayarlarda «Her zaman sor», «Otomatik yükle» veya «Yükleme» modları arasında seçim yapabilirsiniz.
+Evet. Bulutunuza (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 vb.) veya FTP/SFTP/NFS aracılığıyla bağlanın, bir dosya açın ve yerelmiş gibi etiketleri düzenleyin. Evertag dosyayı indirir, düzenlemelerinizi uygular ve güncellenmiş sürümü geri yükler. Ayarlarda «Onay mesajını göster», «Dosya meta verilerini otomatik olarak güncelle» veya «Dosyanın meta verilerini güncelleme» seçenekleri arasında seçim yapabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da Evertag ile FLAC etiketlerini düzenleyebilir miyim?" closed="true" %}}

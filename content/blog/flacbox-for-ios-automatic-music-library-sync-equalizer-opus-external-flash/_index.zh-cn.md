@@ -22,14 +22,14 @@ authors:
 
 ### 自动云音乐库同步
 
-不再需要手动刷新音乐库。新的同步引擎自动扫描选定的云文件夹并实时更新您的音乐库。
+不再需要手动刷新音乐库。新的同步引擎自动扫描选定的云文件夹并实时更新你的音乐库。
 
-- 通过以下位置启用：**Settings → Music Library → Automatic Sync**
-- 通过 **Sync Folder → Change Settings** 选择文件夹
-- 选择同步模式：仅 Wi-Fi 或 Wi-Fi + 蜂窝数据
-- 启用 **Background Sync** 在播放器活跃时自动更新（增加电池消耗）
+- 通过以下位置启用：**设置 → 资料库 → 扫描云存储**
+- 通过 **云文件夹 → 选择...** 选择文件夹
+- 选择网络类型：Wi-Fi 或 Wi-Fi 与移动数据
+- 启用 **后台扫描** 在播放器活跃时自动更新（增加电池消耗）
 
-您的云音乐收藏无需手动干预即可保持最新。
+你的云音乐收藏无需手动干预即可保持最新。
 
 ### 10 段均衡器定制音效
 
@@ -39,7 +39,7 @@ authors:
 - 使用内置预设或创建自己的
 - 微调前置放大器功率（注意保护听力）
 
-这让您在 iPhone 或 iPad 上拥有录音棚级别的音频控制。
+这让你在 iPhone 或 iPad 上拥有录音棚级别的音频控制。
 
 ### OPUS 文件格式支持
 
@@ -52,7 +52,7 @@ Flacbox 现在可以播放 **OPUS** 文件，以及 FLAC、ALAC、MP3 和其他�
 - 使用 **Lightning to SD Card Camera Reader Adapter**
 - 插入卡片并连接到设备
 - 打开 Flacbox -- 自动识别卡片
-- 通过 **Services → PowerDrive** 部分浏览和播放文件
+- 通过 **服务 → PowerDrive** 部分浏览和播放文件
 
 这非常适合在不使用设备存储的情况下扩展音乐库。
 
@@ -73,13 +73,13 @@ Flacbox 支持 FLAC、ALAC、MP3、AAC、OGG、OPUS、WAV、AIFF、DSD 和其他
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 iPhone 上从 SD 卡播放音乐吗？" closed="true" %}}
-可以。使用 Lightning to SD Card Camera Reader Adapter 连接 SD 或 microSD 卡。Flacbox 自动检测卡片，让您直接从外部存储浏览和播放文件。
+可以。使用 Lightning to SD Card Camera Reader Adapter 连接 SD 或 microSD 卡。Flacbox 自动检测卡片，让你直接从外部存储浏览和播放文件。
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 能自动与云存储同步吗？" closed="true" %}}
-能。从 1.6 版本开始，Flacbox 可以自动从云文件夹同步您的音乐库。在设置中启用自动同步并选择要监控的文件夹。
+能。从 1.6 版本开始，Flacbox 可以自动从云文件夹同步你的音乐库。在设置 → 资料库中启用扫描云存储并选择要监控的文件夹。
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 均衡器可以自定义吗？" closed="true" %}}
-可以。10 段均衡器允许您在 -12 dB 和 +12 dB 之间调整各个频率级别。您可以使用内置预设或保存自己的自定义设置。
+可以。10 段均衡器允许你在 -12 dB 和 +12 dB 之间调整各个频率级别。你可以使用内置预设或保存自己的自定义设置。
 {{% /ls-details %}}

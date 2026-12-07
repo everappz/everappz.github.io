@@ -20,7 +20,7 @@ A megjegyzések hozzáadásának megkezdéséhez egyszerűen használja a beép�
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Az elérhető lehetőségek közül válassza az «Audio címkék szerkesztése» menüpontot.
+Az elérhető lehetőségek közül válassza az «Audiocímkék szerkesztése» menüpontot.
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Emelje megjegyzéseit a következő szintre időjelölők beszúrásával. Az [M
 Miután elkészítette megjegyzéseit és hozzáadta az időjelölőket, egyetlen koppintás a «Mentés» gombra zökkenőmentesen alkalmazza a módosításokat. Megjegyzései mostantól a sáv metaadataiba vannak integrálva, készen arra, hogy javítsák hallgatási élményét.
 
 ## Hogyan tekintsük meg a megjegyzéseket
-Az Evermusic és Flacbox egyszerűvé teszi a megjegyzések elérését és élvezetét zenehallgatás közben. A lejátszó képernyőjén koppintson a jobb felső sarokban lévő három pont gombra (Modern stílusban), és válassza a «Megjegyzések» lehetőséget a menüből. Megjelenik egy teljes képernyős «Megjegyzések» képernyő, amely vizuálisan vonzó és rendezett módon mutatja be megjegyzéseit.
+Az Evermusic és Flacbox egyszerűvé teszi a megjegyzések elérését és élvezetét zenehallgatás közben. A lejátszó képernyőjén koppintson a jobb felső sarokban lévő három pont gombra (Modern stílusban), és válassza a «Dalszövegek» lehetőséget a menüből. Megjelenik egy teljes képernyős «Megjegyzések» képernyő, amely vizuálisan vonzó és rendezett módon mutatja be megjegyzéseit.
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Ha időzített megjegyzéseket adott hozzá, figyelje meg, ahogy az alkalmazás 
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## A «Megjegyzések» gomb aktiválása
-Azok számára, akik gyakran használják ezt a funkciót, az Evermusic és Flacbox kényelmesebb módot kínál az aktiválásra. A lejátszó képernyőjén koppintson a jobb felső sarokban lévő három pont gombra, és válassza a «Beállítások» lehetőséget. A «Hanglejátszó beállítások» képernyőn válassza a «Személyre szabás» lehetőséget.
+## A «Dalszövegek» gomb aktiválása
+Azok számára, akik gyakran használják ezt a funkciót, az Evermusic és Flacbox kényelmesebb módot kínál az aktiválásra. A lejátszó képernyőjén koppintson a jobb felső sarokban lévő három pont gombra, és válassza a «Beállítások» lehetőséget. A «Beállítások» képernyőn válassza a «Személyre szabás» lehetőséget.
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Görgessen le a «Gombok a főképernyőn» szakaszhoz. Jelölje be a «Megjegyzések» melletti jelölőnégyzetet, hogy zökkenőmentesen integrálja ezt a funkciót a főképernyőjébe.
+Görgessen le a «Műveletek a főképernyőn» szakaszhoz. Jelölje be a «Dalszövegek» melletti jelölőnégyzetet, hogy zökkenőmentesen integrálja ezt a funkciót a főképernyőjébe.
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Váltás módok között
-Most a lejátszó képernyőjén koppintson a «Nézet mód» gombra a képernyő alján az «Hangszínszabályzó» ikon mellett, hogy váltson a «Hanglejátszó várólistája», «Megjegyzések» és «Borító» módok között. Ez a testreszabás extra személyre szabási réteget ad a zene felfedezéséhez.
+Most a lejátszó képernyőjén koppintson a «Nézet mód» gombra a képernyő alján az «Hangszínszabályzó» ikon mellett, hogy váltson a «Hanglejátszó várólistája», «Dalszövegek» és «Borító» módok között. Ez a testreszabás extra személyre szabási réteget ad a zene felfedezéséhez.
 
 ![Kép](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

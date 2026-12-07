@@ -17,11 +17,11 @@ I denne guide gennemgår vi overførslen af hele dit musikbibliotek — inklusiv
 ## Trin 1: Opret en backup på den første enhed
 
 1. **Åbn appen på din første enhed** (den med dit musikbibliotek, afspilningslister og tilsluttede cloudtjenester).
-2. **Gå til Indstillinger** og vælg muligheden **Backup og gendannelse**.
+2. **Gå til Indstillinger** og vælg muligheden **Sikkerhedskopiering og gendannelse**.
 
 ![Backup og gendannelse](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. På skærmen **Backup og gendannelse** skal du vælge de elementer, der skal inkluderes i din backupfil:
+3. På skærmen **Sikkerhedskopiering og gendannelse** skal du vælge de elementer, der skal inkluderes i din backupfil:
    - **Database** (inkluderer dit musikbibliotek og afspilningslister)
    - **Albumcovers**
    - **Indstillinger**
@@ -45,7 +45,7 @@ Tryk på **Vis fil** for at afsløre backupfilen i mappen **Dokumenter**. Backup
 ## Trin 2: Start Wi-Fi Drive-serveren
 
 1. Gå til sektionen **Forbindelser** i appen.
-2. Rul ned til **Forbind via Wi-Fi** og tryk på den.
+2. Rul ned til **Opret forbindelse via Wi-Fi** og tryk på den.
 
 ![Forbind via Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -87,7 +87,7 @@ Tryk på **Vis fil** for at afsløre backupfilen i mappen **Dokumenter**. Backup
 
 ![Backup-mappe](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Tryk på knappen **Flere handlinger** (tre prikker) ved backupfilen og vælg **Downloade**.
+2. Tryk på knappen **Flere handlinger** (tre prikker) ved backupfilen og vælg **Download**.
 
 3. Opret en **Backup**-mappe på den anden enhed til at gemme de downloadede filer. Bekræft dit valg ved at trykke på **Færdig**.
 
@@ -98,7 +98,7 @@ Tryk på **Vis fil** for at afsløre backupfilen i mappen **Dokumenter**. Backup
 
 ![Overfør musikfiler](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Brug muligheden **Vælg** til at vælge filer, og tryk derefter på **Flere handlinger > Downloade**. Gem dem i den tilsvarende mappe på den anden enhed for at bevare den samme mappestruktur.
+- Brug muligheden **Vælg** til at vælge filer, og tryk derefter på **Flere handlinger > Download**. Gem dem i den tilsvarende mappe på den anden enhed for at bevare den samme mappestruktur.
 
 Målet er at overføre alle filer fra din første enhed til din aktuelle enhed og sikre, at mappestrukturen forbliver identisk. På denne måde forbliver links i dit musikbibliotek og afspilningslister intakte. Bemærk, at lokale filer gemt uden for appens Dokumenter-mappe på din første enhed skal overføres separat. Da appen ikke kan få adgang til disse filer i Wi-Fi Drive-tilstand, skal du bruge systemets Filer-app til deres overførsel.
 
@@ -106,9 +106,9 @@ Målet er at overføre alle filer fra din første enhed til din aktuelle enhed o
 
 ## Trin 6: Overvåg overførselsforløbet
 
-1. På den anden enhed skal du gå til sektionen **Lokale filer** (eller fanen **Hente** på iPad/Mac).
+1. På den anden enhed skal du gå til sektionen **Lokale filer** (eller fanen **Downloads** på iPad/Mac).
 
-2. Tryk på knappen **Overførselsaktivitet** i øverste venstre hjørne for at overvåge overførselskøen.
+2. Tryk på knappen **Filoverførsler** i øverste venstre hjørne for at overvåge overførselskøen.
 
 ![Overvåg overførsel](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Målet er at overføre alle filer fra din første enhed til din aktuelle enhed o
 
 ![Gendannelse fuldført](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Tjek sektionerne **Afspilningslister** eller **Musikbibliotek** for at verificere gendannelsen.
+Tjek sektionerne **Playlister** eller **Bibliotek** for at verificere gendannelsen.
 
 ![Verificer gendannelse](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Tjek sektionerne **Afspilningslister** eller **Musikbibliotek** for at verificer
 
 1. For de bedste resultater skal du genindeksere dit bibliotek for at sikre, at alle filer registreres korrekt.
 
-2. Gå til **Indstillinger > Musikbibliotek > Offline musiksynkronisering** og vælg **Start scanning af lokale mapper**.
+2. Gå til **Indstillinger > Bibliotek > Scanning af lokal lagring** og vælg **Start scanning**.
 
 Ved at følge disse trin vil du med succes overføre dit musikbibliotek, afspilningslister og indstillinger til en anden enhed. Hvis du støder på problemer, tøv ikke med at kontakte support.
 

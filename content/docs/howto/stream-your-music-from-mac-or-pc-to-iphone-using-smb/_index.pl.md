@@ -50,14 +50,14 @@ Toniesz w morzu muzyki na swoim MAC lub PC i chcesz cieszyć się nią bezproble
 ## Krok 2: Dodaj swój komputer automatycznie
 
 - Teraz otwórz Evermusic i przejdź do karty "Połączenia" ("Sieć" jeśli używasz starszej wersji aplikacji).
-- Jeśli widzisz swój komputer w sekcji "Dostępne urządzenia" ("Dostępne udziały" jeśli używasz starszej wersji aplikacji) i wybrałeś "Wszyscy: Tylko odczyt" w poprzednim kroku, po prostu dotknij swojego komputera, a połączy się automatycznie.
+- Jeśli widzisz swój komputer po dotknięciu "Dostępne urządzenia" w sekcji "Sieć lokalna" ("Dostępne udziały" jeśli używasz starszej wersji aplikacji) i wybrałeś "Wszyscy: Tylko odczyt" w poprzednim kroku, po prostu dotknij swojego komputera, a połączy się automatycznie.
 - Jeśli to nie nastąpi, możesz dodać swój komputer ręcznie.
 
 ![Evermusic - Obsługa SMB - Ekran łączenia konta](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Krok 3: Dodaj swój komputer ręcznie
 
-- Dotknij "Połącz usługę chmurową" ("Dodaj konto" jeśli używasz starszej wersji aplikacji)
+- Dotknij "Połącz pamięć w chmurze" ("Dodaj konto" jeśli używasz starszej wersji aplikacji)
 - Wybierz "SMB" z listy dostępnych serwerów na następnym ekranie.
 - Na ekranie ustawień "SMB":
   - Wprowadź URL serwera ze ścieżką do udostępnionego folderu. Możesz wprowadzić nazwę serwera lub IP serwera. Na przykład:
@@ -73,7 +73,7 @@ Toniesz w morzu muzyki na swoim MAC lub PC i chcesz cieszyć się nią bezproble
 
 ![Evermusic - Obsługa SMB - Ekran wprowadzania danych logowania](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Po połączeniu konta SMB pojawi się ono w sekcji "Usługi chmurowe" ("Konta"). Otwórz połączone konto, dotykając go, przejdź do folderu z muzyką i dotknij dowolnego pliku audio, aby uruchomić odtwarzacz.
+Po połączeniu konta SMB pojawi się ono w sekcji "Pamięć w chmurze" ("Konta"). Otwórz połączone konto, dotykając go, przejdź do folderu z muzyką i dotknij dowolnego pliku audio, aby uruchomić odtwarzacz.
 
 ![Evermusic - Obsługa SMB - Ekran otwierania połączonego folderu](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 

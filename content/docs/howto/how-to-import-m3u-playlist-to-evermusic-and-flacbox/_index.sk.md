@@ -80,7 +80,7 @@ Ak však chcete importovať zoznam skladieb umiestnený na vašom zariadení pom
 
 Kvôli bezpečnostným zásadám môže aplikácia pristupovať iba k súboru, ktorý vyberiete pomocou systémového výberu súborov. Súbor zoznamu skladieb však môže obsahovať odkazy na ďalšie mediálne súbory na vašom zariadení. Na import zoznamu skladieb z vášho zariadenia musíte vybrať priečinok obsahujúci súbor zoznamu skladieb aj všetky prepojené mediálne súbory. V tomto prípade aplikácia prehľadá vybraný priečinok, nájde súbor zoznamu skladieb, zostaví zoznam skladieb a importuje ho do hudobnej knižnice.
 
-Okrem toho môžete importovať viacero zoznamov skladieb naraz ťuknutím na tlačidlo "Viac akcií" a výberom "Importovať zoznamy skladieb z priečinka". Aplikácia potom prehľadá obsah priečinka, nájde podporované súbory zoznamov skladieb a importuje ich do knižnice.
+Okrem toho môžete importovať viacero zoznamov skladieb naraz ťuknutím na tlačidlo "Viac akcií", výberom "Importovať zoznam skladieb" a výberom viacerých súborov zoznamov skladieb. Aplikácia potom importuje všetky vybrané zoznamy skladieb do knižnice.
 
 ## Často kladené otázky
 
@@ -97,7 +97,7 @@ Súbor zoznamu skladieb musí obsahovať správne cesty k vašim mediálnym súb
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem importovať viacero zoznamov skladieb naraz?" closed="true" %}}
-Áno. Použite tlačidlo Viac akcií a vyberte "Importovať zoznamy skladieb z priečinka". Aplikácia prehľadá priečinok a nájde všetky podporované súbory zoznamov skladieb a importuje ich v jednom kroku.
+Áno. Použite tlačidlo Viac akcií, vyberte "Importovať zoznam skladieb" a vyberte viacero súborov zoznamov skladieb. Aplikácia ich všetky importuje v jednom kroku.
 {{% /ls-details %}}
 
 {{% ls-details title="Musím vytvárať zoznamy skladieb manuálne?" closed="true" %}}

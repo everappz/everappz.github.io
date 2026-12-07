@@ -75,14 +75,14 @@ Nuestras aplicaciones de música ofrecen dos métodos principales para hacer que
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3bc96980d2bc4b788fb3f8175793916a~mv2.png)
 
-   - Gestiona las carpetas sin conexión a través de **Ajustes** - Gestor de archivos - **Carpetas offline sincronizadas**.
+   - Gestiona las carpetas sin conexión a través de **Ajustes** - Gestor de archivos - **Carpetas sin conexión sincronizadas**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_832a86aa14604bebb8dba67691ee2e5c~mv2.png)
 
 ## Gestionar carpetas offline sincronizadas
 
 1. **Gestión de carpetas:**
-   - En la sección **Carpetas offline sincronizadas**, puedes iniciar y detener la sincronización, mostrar una carpeta en su directorio contenedor o desactivar el modo sin conexión (que elimina las copias locales de archivos de tu dispositivo).
+   - En la sección **Carpetas sin conexión sincronizadas**, puedes iniciar y detener la sincronización, mostrar una carpeta en su directorio contenedor o desactivar el modo sin conexión (que elimina las copias locales de archivos de tu dispositivo).
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0d9a712bc5ae448aa7f307926e8efdf5~mv2.png)
 
@@ -92,23 +92,23 @@ Nuestras aplicaciones de música ofrecen dos métodos principales para hacer que
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integración con la biblioteca musical:**
-   - Todos los archivos descargados se añaden a la biblioteca musical. Gestiona los ajustes de la biblioteca musical tocando el menú de más acciones en la esquina superior derecha de la sección de la biblioteca musical y seleccionando **Ajustes**.
+   - Todos los archivos descargados se añaden a la biblioteca musical. Gestiona los ajustes de la biblioteca musical tocando el menú de más acciones en la esquina superior derecha de la sección Biblioteca y seleccionando **Ajustes**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Usar la caché del reproductor de audio
 
-La última opción para descargar archivos de la nube es usar la caché del reproductor de audio. Así funciona: activa la caché del reproductor de audio en los ajustes de la aplicación (Reproductor de audio > Caché del reproductor de audio).
+La última opción para descargar archivos de la nube es usar la caché del reproductor de audio. Así funciona: activa la caché del reproductor de audio en los ajustes de la aplicación (Reproductor de audio > Caché de reproducción).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Establece el tamaño de la caché para que los archivos antiguos se eliminen automáticamente y los nuevos archivos se descarguen a la carpeta Archivos locales > Reproductor de audio. Cuando comiences a reproducir música desde la nube, la aplicación descargará automáticamente de antemano la siguiente pista en la cola, asegurando transiciones suaves entre pistas.
+- Establece el tamaño de la caché para que los archivos antiguos se eliminen automáticamente y los nuevos archivos se descarguen a la carpeta Archivos locales > Caché de reproducción. Cuando comiences a reproducir música desde la nube, la aplicación descargará automáticamente de antemano la siguiente pista en la cola, asegurando transiciones suaves entre pistas.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Activar la caché del reproductor de audio:**
-   - Ve a **Ajustes** - Reproductor de audio - Caché del reproductor de audio para activar la caché.
-   - Establece el tamaño de la caché para que los archivos antiguos se eliminen automáticamente y los nuevos archivos se descarguen a la carpeta Archivos locales - Reproductor de audio.
+   - Ve a **Ajustes** - Reproductor de audio - Caché de reproducción para activar la caché.
+   - Establece el tamaño de la caché para que los archivos antiguos se eliminen automáticamente y los nuevos archivos se descarguen a la carpeta Archivos locales - Caché de reproducción.
    - Al reproducir música desde la nube, la aplicación descargará de antemano la siguiente pista para asegurar transiciones suaves.
 
 2. **Verificar ubicación de la caché:**
@@ -161,5 +161,5 @@ Sí. Los archivos descargados se almacenan localmente en tu dispositivo y se rep
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo libero espacio ocupado por música sin conexión?" closed="true" %}}
-Desactiva el Modo sin conexión para carpetas específicas en **Ajustes** > Gestor de archivos > **Carpetas offline sincronizadas**. Esto elimina las copias locales de tu dispositivo. También puedes limpiar la caché del reproductor de audio o eliminar manualmente los archivos descargados.
+Desactiva el Modo sin conexión para carpetas específicas en **Ajustes** > Gestor de archivos > **Carpetas sin conexión sincronizadas**. Esto elimina las copias locales de tu dispositivo. También puedes limpiar la caché del reproductor de audio o eliminar manualmente los archivos descargados.
 {{% /ls-details %}}

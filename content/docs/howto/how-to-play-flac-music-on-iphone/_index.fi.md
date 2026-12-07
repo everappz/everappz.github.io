@@ -71,11 +71,11 @@ Se on yhteensä yli 120 formaattia, mikä kattaa lähes kaiken nykyaikaisessa mu
 
 ## Kolme äänimoottoria, mukaan lukien BASS-moottori
 
-Voit valita toistomoottorin kohdassa Asetukset, sitten Äänisoitin, sitten Äänikoodekki:
+Voit valita toistomoottorin kohdassa Asetukset, sitten Äänisoitin, sitten Yleinen, sitten Toistomoottori:
 
-- **System Codec + FFmpeg** — maksimaalinen yhteensopivuus ja vakaus.
-- **FFmpeg** — pakottaa FFmpeg-reitin, joka avaa sävelkorkeuden korjauksen ja mukautetun ulostulon näytteenottotaajuuden.
-- **BASS™-moottori** — ammattitason toistoydin, joka lisättiin versiossa [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Se avaa reaaliaikaiset äänitehosteet, DSP-prosessorin, musiikkivisualisoijan, tracker- ja MOD-toiston sekä korkealaatuisen uudelleennäytteistyksen. Se lisää myös itsenäisen sävelkorkeuden hallinnan (±60 semitones) ja tempon hallinnan (0.1× – 4×).
+- **Vakio** — maksimaalinen yhteensopivuus ja vakaus.
+- **Yleinen** — pakottaa FFmpeg-reitin, joka avaa sävelkorkeuden korjauksen ja mukautetun ulostulon näytteenottotaajuuden.
+- **Äänitehosteet** — BASS™-ammattitason toistoydin, joka lisättiin versiossa [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Se avaa reaaliaikaiset äänitehosteet, DSP-prosessorin, musiikkivisualisoijan, tracker- ja MOD-toiston sekä korkealaatuisen uudelleennäytteistyksen. Se lisää myös itsenäisen sävelkorkeuden hallinnan (±60 semitones) ja tempon hallinnan (0.1× – 4×).
 
 ## 10-kaistainen taajuuskorjain, bassotehostus ja esivahvistin
 

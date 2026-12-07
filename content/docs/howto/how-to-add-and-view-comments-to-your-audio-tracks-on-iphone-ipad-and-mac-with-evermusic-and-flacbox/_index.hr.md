@@ -60,7 +60,7 @@ Podignite svoje komentare na sljedeću razinu umetanjem vremenskih oznaka. Koris
 Nakon što ste sastavili svoje komentare i dodali vremenske oznake, jednostavan dodir na «Spremiti» besprijekorno primjenjuje promjene. Vaši komentari su sada integrirani u metapodatke zapisa, spremni za poboljšanje vašeg iskustva slušanja.
 
 ## Kako pregledati komentare
-Evermusic i Flacbox čine pristup i uživanje u vašim komentarima tijekom slušanja glazbe jednostavnim. Na zaslonu reproduktora dodirnite gumb s tri točke u gornjem desnom kutu (u Modern stilu) i odaberite «Komentari» iz izbornika. Pojavljuje se zaslon «Komentari» na cijelom zaslonu, prikazujući vaše komentare na vizualno privlačan i organiziran način.
+Evermusic i Flacbox čine pristup i uživanje u vašim komentarima tijekom slušanja glazbe jednostavnim. Na zaslonu reproduktora dodirnite gumb s tri točke u gornjem desnom kutu (u Modern stilu) i odaberite «Tekst pjesme» iz izbornika. Pojavljuje se zaslon «Komentari» na cijelom zaslonu, prikazujući vaše komentare na vizualno privlačan i organiziran način.
 
 ![Slika](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Ako ste dodali vremenski označene komentare, pogledajte kako ih aplikacija inte
 
 ![Slika](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktiviranje gumba «Komentari»
-Za one koji često koriste ovu značajku, Evermusic i Flacbox nude praktičniji način aktiviranja. Na zaslonu reproduktora dodirnite gumb s tri točke u gornjem desnom kutu i odaberite «Postavke». Na zaslonu «Postavke audio reproduktora» odaberite «Personalizacija».
+## Aktiviranje gumba «Tekst pjesme»
+Za one koji često koriste ovu značajku, Evermusic i Flacbox nude praktičniji način aktiviranja. Na zaslonu reproduktora dodirnite gumb s tri točke u gornjem desnom kutu i odaberite «Postavke». Na zaslonu «Postavke» odaberite «Personalizacija».
 
 ![Slika](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Pomaknite se prema dolje do odjeljka «Gumbi na glavnom zaslonu». Označite potvrdni okvir pored «Komentari» za besprijekornu integraciju ove značajke na vaš glavni zaslon.
+Pomaknite se prema dolje do odjeljka «Radnje na glavnom zaslonu». Označite potvrdni okvir pored «Tekst pjesme» za besprijekornu integraciju ove značajke na vaš glavni zaslon.
 
 ![Slika](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Prebacivanje između načina rada
-Sada, na zaslonu reproduktora, dodirnite gumb «Način prikaza» na dnu zaslona pored ikone «Ekvilajzer» za prebacivanje između načina «Red čekanja audio reproduktora», «Komentari» i «Naslovnica». Ova prilagodba dodaje dodatnu razinu personalizacije vašem istraživanju glazbe.
+Sada, na zaslonu reproduktora, dodirnite gumb «Način prikaza» na dnu zaslona pored ikone «Ekvilajzer» za prebacivanje između načina «Red čekanja audio reproduktora», «Tekst pjesme» i «Naslovnica». Ova prilagodba dodaje dodatnu razinu personalizacije vašem istraživanju glazbe.
 
 ![Slika](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

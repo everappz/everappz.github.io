@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo er en gratis HD-videoafspiller til iPhone og Mac, udviklet af Everappz, en spansk softwarevirksomhed. Evervideo afspiller stort set alle videoformater, herunder MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS og 3GP uden at kræve formatkonvertering. Appen har 360-graders og VR-videoafspilning, Picture-in-Picture-tilstand, en video- og lydequilizer med over 50 forudindstillinger, undertekststøtte for SRT-, SSA- og ASS-formater samt afspilningshastighedskontrol. Evervideo forbinder til cloud-lagringstjenester, herunder iCloud Drive, Google Drive, Dropbox, OneDrive og MEGA, hvilket giver brugerne mulighed for at streame videoer direkte fra skyen eller downloade dem til offline visning. Appen understøtter også lokal netværksstreaming via SMB-, WebDAV- og DLNA-protokoller, USB-flashdrev afspilning via Lightning- eller USB-C-adaptere og Wi-Fi filoverførsel fra en computer. Yderligere funktioner inkluderer et mediebibliotek med playlister, AirPlay- og Chromecast-casting samt en indbygget filhåndtering. Evervideo er tilgængelig som gratis download på App Store med valgfrie køb i appen, herunder et månedligt abonnement til $2.99, et årligt abonnement til $14.99 eller et engangskøb med livstidsadgang til $29.99.
+Evervideo er en gratis HD-videoafspiller til iPhone og Mac, udviklet af Everappz, en spansk softwarevirksomhed. Evervideo afspiller stort set alle videoformater, herunder MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS og 3GP uden at kræve formatkonvertering. Appen har 360-graders og VR-videoafspilning, Billede-i-billede-tilstand, en video- og lydequilizer med over 50 forudindstillinger, undertekststøtte for SRT-, SSA- og ASS-formater samt afspilningshastighedskontrol. Evervideo forbinder til cloud-lagringstjenester, herunder iCloud Drive, Google Drive, Dropbox, OneDrive og MEGA, hvilket giver brugerne mulighed for at streame videoer direkte fra skyen eller downloade dem til offline visning. Appen understøtter også lokal netværksstreaming via SMB-, WebDAV- og DLNA-protokoller, USB-flashdrev afspilning via Lightning- eller USB-C-adaptere og Wi-Fi filoverførsel fra en computer. Yderligere funktioner inkluderer et mediebibliotek med playlister, AirPlay- og Chromecast-casting samt en indbygget filhåndtering. Evervideo er tilgængelig som gratis download på App Store med valgfrie køb i appen, herunder et månedligt abonnement til $2.99, et årligt abonnement til $14.99 eller et engangskøb med livstidsadgang til $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,7 +316,7 @@ Start Evervideo ved at trykke på dens ikon på din enheds startskærm.<br><br>
 
 **Tilslut din cloud-tjeneste**<br>
 • Åbn fanen **Filer**.<br>
-• Vælg **Opret forbindelse til cloud-lagring** fra menuen.<br>
+• Vælg **Opret forbindelse til en cloud-lagring** fra menuen.<br>
 • Vælg den ønskede cloud-lagringstjeneste fra listen.<br>
 • Indtast dine legitimationsoplysninger og tryk på **Udført**.<br><br>
 
@@ -339,7 +339,7 @@ Du har to muligheder for at tilføje video til Evervideo: manuel tilføjelse ell
 
 **Automatisk synkronisering**<br>
 • Gå til **Indstillinger** -> **Bibliotek**.<br>
-• Vælg **Online synkronisering** -> **Wi-Fi** -> **Synkroniserede online mapper** for at aktivere automatisk synkronisering.<br>
+• Vælg **Scanning af cloud-lagring** -> **Valgte mapper** for at aktivere automatisk synkronisering.<br>
 • Appen scanner valgte mapper, identificerer mediefiler og integrerer dem i dit bibliotek.<br><br>
 
 **Udforsk dit videobibliotek**<br>
@@ -353,7 +353,7 @@ Du har to muligheder for at tilføje video til Evervideo: manuel tilføjelse ell
 • Juster metadatasynkronisering, tilpasning, afspilningslister, seneste og favoritter.<br><br>
 
 **Nyd din video**<br>
-Når din video er organiseret, brug den øverste værktøjslinje til hurtige handlinger som **Søg**, **Afspil alle**, **Bland** og **Fortsæt afspilning**.<br><br>
+Når din video er organiseret, brug den øverste værktøjslinje til hurtige handlinger som **Søg**, **Afspil alle**, **Bland alle** og **Fortsæt afspilning**.<br><br>
 
 {{% /ls-details %}}
 
@@ -371,9 +371,9 @@ Du kan også frakoble de tilsluttede cloud-konti i applikationen, og autorisatio
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan opretter jeg en afspilningsliste i Evervideo?" closed="true" %}}
-- Åbn sektionen Afspilningslister.<br>
+- Åbn sektionen Playlister.<br>
 - Tryk på «+»-knappen eller «...»-knappen i øverste højre hjørne og vælg «Ny afspilningsliste».<br>
-- Indtast et navn til afspilningslisten og tryk på «Gem». Dialogboksen «Tilføj mediefiler» vises.<br>
+- Indtast et navn til afspilningslisten og tryk på «Gem». Dialogboksen «Tilføj filer» vises.<br>
 - Vælg de spor, du vil tilføje til afspilningslisten.<br><br>
 
 {{% /ls-details %}}
@@ -386,14 +386,14 @@ I øjeblikket understøtter applikationen de mest populære cloud-tjenester: iCl
 {{% ls-details title="Hvordan aktiverer jeg offlinetilstand i Evervideo?" closed="true" %}}
 - Opret forbindelse til cloud-lagring:<br>
  • Gå til fanen «Filer».<br>
- • Vælg «Opret forbindelse til cloud-lagring» og følg instruktionerne for at tilslutte den ønskede tjeneste.<br><br>
+ • Vælg «Opret forbindelse til en cloud-lagring» og følg instruktionerne for at tilslutte den ønskede tjeneste.<br><br>
 
 - Naviger til mediefiler-mappen:<br>
  • Åbn den tilsluttede cloud-lagringstjeneste og find din mediemappe.<br><br>
 
 - Aktiver offlinetilstand:<br>
  • Tryk på knappen «Flere handlinger» ved siden af mappenavnet.<br>
- • Vælg «Aktiver offlinetilstand».<br><br>
+ • Vælg «Aktivér offlinetilstand».<br><br>
 
 - Download indhold:<br>
  • Den valgte mappe og alt dens indhold vil blive downloadet til «Filer» > «Offlinemapper».<br><br>
@@ -402,7 +402,7 @@ I øjeblikket understøtter applikationen de mest populære cloud-tjenester: iCl
  • Appen vil løbende scanne for ændringer. Nye filer tilføjet til onlinemappen vil automatisk blive downloadet.<br><br>
 
 - Konfigurer scanningstidsinterval:<br>
- • Gå til «Indstillinger» > «Filhåndtering» > «Offlinemapper» > «Tidsinterval» for at indstille scanningsfrekvensen.<br><br>
+ • Gå til «Indstillinger» > «Filhåndtering» > «Synkroniseringsinterval for offlinemapper» for at indstille scanningsfrekvensen.<br><br>
 
 - Manuel synkronisering:<br>
  • For at synkronisere manuelt, gå til «Indstillinger» > «Filhåndtering» > «Offlinemapper» > «Synkroniserede offlinemapper».<br>
@@ -411,27 +411,27 @@ I øjeblikket understøtter applikationen de mest populære cloud-tjenester: iCl
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan afspiller man lokalt downloadede videoer på iPhone?" closed="true" %}}
-Når du har installeret applikationen, åbn skærmen «Filer» og rul ned til sektionen «Filer på denne iPhone». Derfra vælger du «Åbn filer...» hvis du skal vælge flere filer, eller «Åbn mappe...» hvis du vil vælge en mediemappe. Appen scanner mappens indhold, og alle fundne mediefiler bliver valgt. Naviger til din mediemappe, tryk på «Åbn» for at bekræfte dit valg, og filerne vil blive tilføjet til afspillerkøen. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken.<br><br>
+Når du har installeret applikationen, åbn skærmen «Filer» og rul ned til sektionen «Filer på denne iPhone». Derfra vælger du «Åbn filerne...» hvis du skal vælge flere filer, eller «Åbn mapperne...» hvis du vil vælge en mediemappe. Appen scanner mappens indhold, og alle fundne mediefiler bliver valgt. Naviger til din mediemappe, tryk på «Åbn» for at bekræfte dit valg, og filerne vil blive tilføjet til afspillerkøen. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken.<br><br>
 
 **Tilføjelse af en mappe til favoritter for hurtig adgang**<br>
 Forenkl processen ved at tilføje en mappe på din enhed til favoritter. På denne måde behøver du ikke gentage trinnene, hver gang du vil afspille musik. Åbn skærmen «Filer», rul til sektionen «Hurtig adgang» og tryk på «Favoritter» for at få adgang til skærmen «Favoritfiler». Tryk på knappen flere handlinger (tre prikker) i øverste højre hjørne og vælg «Tilføj mappe». Naviger til den ønskede mappe og tryk på «Åbn» for at bekræfte. Din mappe vil blive tilføjet til «Favoritfiler», hvilket giver hurtig adgang til dine mediefiler.<br><br>
 
 **Import af lokale filer til biblioteket**<br>
-Hvis du foretrækker at organisere dine lokale filer i dit bibliotek, åbn skærmen «Bibliotek», tryk på tre-prikker-knappen i øverste højre hjørne og vælg «+ Tilføj mediefiler». Vælg menupunktet «Filer på denne enhed» og tryk på «Åbn filer...». Vælg de filer, du vil tilføje, og tryk på «Åbn» for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit bibliotek, organiseret efter metadata.<br><br>
+Hvis du foretrækker at organisere dine lokale filer i dit bibliotek, åbn skærmen «Bibliotek», tryk på tre-prikker-knappen i øverste højre hjørne og vælg «+ Tilføj multimediefiler». Vælg menupunktet «Filer på denne enhed» og tryk på «Åbn filerne...». Vælg de filer, du vil tilføje, og tryk på «Åbn» for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit bibliotek, organiseret efter metadata.<br><br>
 
 **Tilføjelse af lokale filer til en afspilningsliste**<br>
-For at tilføje lokale filer til en afspilningsliste, åbn skærmen «Afspilningslister» og tryk på mere-knappen i øverste højre hjørne. Vælg «+ Ny afspilningsliste», indtast et navn til din nye afspilningsliste, og på den næste skærm vælg muligheden «Filer på denne enhed» og tryk på «Åbn filer...». Vælg de mediefiler, du vil tilføje, og tryk på «Åbn» for at bekræfte. Filerne vil blive tilføjet til din afspilningsliste, hvor du kan ændre sporenes rækkefølge og udføre andre handlinger med mere-knappen.<br><br>
+For at tilføje lokale filer til en afspilningsliste, åbn skærmen «Playlister» og tryk på mere-knappen i øverste højre hjørne. Vælg «+ Ny afspilningsliste», indtast et navn til din nye afspilningsliste, og på den næste skærm vælg muligheden «Filer på denne enhed» og tryk på «Åbn filerne...». Vælg de mediefiler, du vil tilføje, og tryk på «Åbn» for at bekræfte. Filerne vil blive tilføjet til din afspilningsliste, hvor du kan ændre sporenes rækkefølge og udføre andre handlinger med mere-knappen.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg genoptage en afspilningsliste, hvor jeg slap?" closed="true" %}}
-Først skal du sikre dig, at «Gem medieafspillertilstand» er aktiveret i Indstillinger > Medieafspiller > Generelt. Når du skifter til en anden afspilningsliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumomslaget: «Søg», «Fortsæt afspilning», «Afspil alle» og «Bland». Tryk på «Fortsæt afspilning» for at genoptage afspilningslisten fra den sidst gemte tilstand og medieposition.
+Først skal du sikre dig, at «Gem afspilningskø» er aktiveret i Indstillinger > Multimedieafspiller > Generelt. Når du skifter til en anden afspilningsliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumomslaget: «Søg», «Fortsæt afspilning», «Afspil alle» og «Bland alle». Tryk på «Fortsæt afspilning» for at genoptage afspilningslisten fra den sidst gemte tilstand og medieposition.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan overfører jeg video til Evervideo fra min computer?" closed="true" %}}
 Du kan tilslutte din computer eller personlige NAS ved hjælp af SMB-, WebDAV- eller DLNA-protokoller. Alternativt kan du bruge iTunes fildeling til at overføre mediefiler.<br><br>
 
-For at tilslutte en computer ved hjælp af SMB-protokol, tryk på «Filer» «Opret forbindelse til cloud-lagring» → SMB. Indtast computerens IP-adresse og navnet på den delte mappe i URL-feltet med formatet smb://computer-ip-adresse/delt-mappe-navn, indtast login og adgangskode og tryk på «Udført». Hvis din forbindelse er vellykket, vil du se den tilsluttede lagring i sektionen «Cloud-lagring».<br><br>
+For at tilslutte en computer ved hjælp af SMB-protokol, tryk på «Filer» «Opret forbindelse til en cloud-lagring» → SMB. Indtast computerens IP-adresse og navnet på den delte mappe i URL-feltet med formatet smb://computer-ip-adresse/delt-mappe-navn, indtast login og adgangskode og tryk på «Udført». Hvis din forbindelse er vellykket, vil du se den tilsluttede lagring i sektionen «Cloud-lagring».<br><br>
 
 En komplet vejledning er tilgængelig her:<br>
 [Overfør dine filer fra computeren til iPhone ved hjælp af SMB-protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -461,7 +461,7 @@ Når du har tilføjet den, kan du downloade din video fra skyen.<br><br>
 – Vælg de filer, du vil downloade, og tryk på knappen «Download».<br><br>
 
 **For at aktivere offlinetilstand for Kunstner/Afspilningsliste/Album**<br>
-– Åbn skærmen Kunstnere/Album/Afspilningslister<br>
+– Åbn skærmen Kunstnere/Album/Playlister<br>
 – Tryk på afkrydsningsfeltet «Offlinetilstand»<br>
 – Offline Kunstner/Album/Afspilningsliste vises i sektionen «Filer» -> «Offlinemapper».<br><br>
 
@@ -477,7 +477,7 @@ Denne app understøtter standard **systemlydcodecs** og yderligere **ffmpeg soft
 Ja, Evervideo understøtter NAS-forbindelser ved hjælp af **SMB**-, **WebDAV**- og **DLNA**-protokoller.<br><br>
 
 **For at tilslutte en NAS ved hjælp af SMB-protokol:**<br>
-• Tryk på **Filer** -> **«Opret forbindelse til cloud-lagring» → SMB**.<br>
+• Tryk på **Filer** -> **«Opret forbindelse til en cloud-lagring» → SMB**.<br>
 • Indtast NAS-serverens IP-adresse og navnet på den delte mappe i dette format: `smb://din-ip/delt-mappe`<br>
 • Vælg protokolversion: **Auto**, **SMB1** eller **SMB2**.<br>
 • Indtast login og adgangskode (hvis påkrævet).<br>
@@ -553,7 +553,7 @@ Bemærk: Sørg for, at JavaScript er aktiveret, og at du bruger den nyeste brows
 
   {{< ls-feature-card icon="collection" title="Spillelister" subtitle="Opret og arrangér spillelister til videoer, musik, serier eller kurser og importér M3U / M3U8 / CUE-filer." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Medieafspiller" subtitle="Styr afspilning, kø, Billed-i-billede, lyd- og videospor, primære og sekundære undertekster samt lyd- og video­equalizere." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Medieafspiller" subtitle="Styr afspilning, kø, Billed-i-billede, lyd- og videospor, indlejrede og eksterne undertekster samt lyd- og video­equalizere." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Indstillinger" subtitle="Tilpas Evervideos udseende, afkoder, equalizere, undertekster, widgets, sprog, adgangskode, sikkerhedskopiering og ydeevneindstillinger." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

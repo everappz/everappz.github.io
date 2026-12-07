@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Inställningsskärmen är kontrollcentret för Flacbox. Härifrån kan du uppgradera till Premium, konfigurera ljudmotorn (systemkodekar eller FFmpeg), hantera ditt musikbibliotek, konfigurera filhanteraren, anpassa ljudtaggsredigeraren, aktivera hemskärmswidgetar och Apple CarPlay, säkerhetskopiera dina data och komma åt hjälp och juridisk information. Avsnitt är grupperade under rubriker: Köp och uppdateringar, Appinställningar, Hjälp samt Juridik och integritet.
+Inställningsskärmen är kontrollcentret för Flacbox. Härifrån kan du uppgradera till Premium, välja uppspelningsmotor (Standard, Universell eller Ljudeffekter), hantera ditt musikbibliotek, konfigurera filhanteraren, anpassa ljudtaggsredigeraren, aktivera hemskärmswidgetar och Apple CarPlay, säkerhetskopiera dina data och komma åt hjälp och juridisk information. Avsnitt är grupperade under rubriker: Köp och uppdateringar, Appinställningar, Hjälp, Feedback och mer samt Juridik och integritet.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox inställningarnas huvudskärm" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Du kan också trycka på knappen Återställ köp i appinställningarna. Install
 
 För att återställa ditt köp på en ny enhet, använd menyn Köp → Återställ köp. Du ser listan med dina köp. Om du inte ser alla, bekräfta att enheten är ansluten till samma Apple ID som användes för att göra köpen, och se till att iCloud är aktiverat.
 
-## Prova Premium gratis
-
-Du kan uppgradera till premiumversionen gratis, under en begränsad tid, med den här menyn. Titta bara på en annons eller berätta för dina vänner om appen för att få Premium gratis.
-
 ## Köp
 
 Du kan återställa tidigare köp från den här menyn. Om du stöter på aktiveringsfel, prova att aktivera alternativet Återställ köp vid appstart.
@@ -68,29 +64,30 @@ Den här menyn är tillgänglig efter att en ny version har släppts. Den visar 
 
 ## Ljudspelaren
 
-Det här avsnittet konfigurerar ljudspelaren och den underliggande ljudmotorn, inklusive valet av FFmpeg / systemkodek och Hi-Res-ljudutgångsalternativ.
+Det här avsnittet konfigurerar ljudspelaren och den underliggande ljudmotorn, inklusive valet av uppspelningsmotor och Hi-Res-ljudutgångsalternativ.
 
 ### Allmänt
 
-Dessa inställningar täcker de grundläggande aspekterna av ljudspelaren — uppspelningskö, ljudutgång och sparandet av spelarens tillstånd.
+Dessa inställningar täcker de grundläggande aspekterna av ljudspelaren — uppspelningskö, ljudutgång och sparandet av uppspelningskön och uppspelningspositionen.
 
-- **Upprepningsläge** — välj hur ljudspelaren beter sig när ett spår är klart:
-  - **Upprepa alla** — spelar om alla spår i din kö.
-  - **Upprepa en** — upprepar bara det aktuella spåret.
-  - **Upprepa stopp** — pausar uppspelning när det aktuella spåret är slut.
-  - **Upprepa ingen** — låter kön spela igenom utan att upprepa.
-- **Blandningsläge** — randomisera ordningen på spår i din kö. Du kan stänga av **Blandning** eller slå på **Blandning**.
-- **Ljudkodek** — välj den ljudmotor som används för uppspelning:
-  - **Systemkodek + FFmpeg** — prioriterar systemets ljudkodek där det är möjligt, vilket förbättrar kompatibilitet och stabilitet. Tonhöjdskorrigering och samplingsfrekvens för ljudutgång kan vara begränsade.
-  - **FFmpeg** — tvingar FFmpeg-kodeken för alla ljudfiler och låser upp tonhöjdskorrigering och samplingsfrekvens för ljudutgång.
-- **Samplingsfrekvens för ljudutgång** — justera samplingsfrekvensen för ljudutgången för att optimera ljudkvaliteten, särskilt användbart med en extern DAC. Tillgängliga värden: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** och **96 kHz**.
+- **Upprepa** — välj hur ljudspelaren beter sig när ett spår är klart:
+  - **Alla** — spelar om alla spår i din kö.
+  - **En** — upprepar bara det aktuella spåret.
+  - **Stoppa** — pausar uppspelning när det aktuella spåret är slut.
+  - **Avaktiverad** — låter kön spela igenom utan att upprepa.
+- **Blanda** — randomisera ordningen på spår i din kö. Du kan ställa in det på **Avaktiverad** eller **Aktiverad**.
+- **Uppspelningsmotor** — välj den ljudmotor som används för uppspelning:
+  - **Standard** — använder systemets inbyggda avkodare (AVPlayer) med hårdvaruacceleration och lägre batteriförbrukning. Tonhöjdskorrigering och samplingsfrekvens för ljudutgång är inte tillgängliga.
+  - **Universell** — använder FFmpeg för alla ljudfiler, med stöd för ett brett utbud av format, tonhöjdskorrigering och samplingsfrekvens för ljudutgång.
+  - **Ljudeffekter** — använder BASS™-motorn och lägger till ljudeffekter och digital signalbehandling utöver tonhöjdskorrigering och samplingsfrekvens för ljudutgång.
+- **Ljudutgångens samplingsfrekvens** — justera samplingsfrekvensen för ljudutgången för att optimera ljudkvaliteten, särskilt användbart med en extern DAC. Tillgängliga värden: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** och **384 kHz**.
 - **Antal kanaler för ljudutgång** — för flerkanals ljudsystem med en extern DAC, ange antal kanaler: Mono, Stereo, Center / Vänster / Höger, Center / Vänster / Höger / Surround, ITU BS.775-1, 5.1 Surround och SDDS.
 - **Önskad IO-buffertduration för ljudutgång** — konfigurera in- / utbuffertdurationen. Ett typiskt värde för att minimera latens vid uppspelning av högupplöst ljud är runt **5 millisekunder (0,005 sekunder)**. Testa olika durationer på din målenhet för att hitta bästa balansen mellan låg latens och störningsfri uppspelning.
 - **Ljudutgångsläge (endast iOS)** — konfigurera blandat ljudutgångsläge så att ljud från Flacbox blandas med andra applikationer. Detaljerade instruktioner finns [här](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Spara uppspelningsposition** — sparar och återställer uppspelningspositionen för låtar i ditt musikbibliotek.
-- **Spara ljudspelartillstånd** — bevarar ljudspelarens tillstånd innan du stänger appen, vilket gör det enkelt att återuppta från där du slutade.
+- **Spara uppspelningskö** — sparar uppspelningskön innan du stänger appen. Tryck på uppspelningsknappen för att återställa din senast sparade uppspelningskö och fortsätta där du slutade.
 
-När du har aktiverat både **Spara uppspelningsposition** och **Spara ljudspelartillstånd**, öppna valfri mapp, album, artist eller genre och du ser en knapp **Fortsätt uppspelning** längst upp på skärmen.
+När du har aktiverat både **Spara uppspelningsposition** och **Spara uppspelningskö**, öppna valfri mapp, album, artist eller genre och du ser en knapp **Fortsätt uppspelningen** längst upp på skärmen.
 
 ### Personalisering
 
@@ -99,9 +96,9 @@ Personalisering låter dig anpassa utseendet på ljudspelarskärmen, ändra till
 - **Stil för ljudspelarskärmen** — konfigurera placeringen av element på ljudspelarskärmen.
 - **Rullningsstil för albumomslag** — konfigurera den föredragna rullningsstilen för albumomslag.
 - **Ytterligare element** — aktivera extra element på ljudspelarskärmen. Ljudformatinfo visar det nu spelande spårets ljudinfo ovanför omslaget; Ljudvolymreglage visar reglaget för ljudutgång under uppspelningskontrollerna.
-- **Åtgärder på huvudskärmen** — konfigurera vilka knappar som ska synas på den primära ljudspelarskärmen som standard: Upprepnings- och blandningsläge, Nästa och föregående låt, Hoppa tid, Sovtimer, Google Chromecast, AirPlay och Bluetooth, Audioequalizer, Sök, Bokmärken, Hastighet, Lägg till bokmärke, Lägg till i favoriter, Kommentarer och mer.
-- **Uppspelningskontroller på låsskärmen** — välj vilka kontroller som visas på låsskärmen. Möjliga värden: Hoppa tid, Lägg till bokmärke, Lägg till i favoriter.
-- **Hoppa-tid-knappar** — välj tidsintervallet för Hoppa tid-knapparna.
+- **Åtgärder på huvudskärmen** — konfigurera vilka knappar som ska synas på den primära ljudspelarskärmen som standard: Upprepnings- och blandningsläge, Nästa spår, Föregående spår, Hoppa bakåt, Hoppa framåt, Sovtimer, Google Chromecast, AirPlay och Bluetooth, Audioequalizer, Sök, Bokmärken, Låttext, Hastighet, Lägg till bokmärke, Lägg till i favoriter och mer.
+- **Uppspelningskontroller på låsskärmen** — välj vilka kontroller som visas på låsskärmen. Möjliga värden: Hoppa bakåt, Hoppa framåt, Lägg till bokmärke, Lägg till i favoriter.
+- **Hoppa framåt** och **Hoppa bakåt** — välj tidsintervallet för varje hoppknapp.
 
 ### Filladdning
 
@@ -120,7 +117,7 @@ Justera uppspelningshastigheten för ljudspelaren från **0,02× till 3,00×**. 
 
 ### Tonhöjdskorrigering
 
-Ändra inställningar för tonhöjdskorrigering med de fördefinierade värdena, eller växla till **precist läge** genom att trycka på knappen i det övre högra hörnet. Tonhöjdskorrigering är tillgänglig i FFmpeg-kodekvärdet, med ett intervall från **-1000 till +1000**.
+Ändra inställningar för tonhöjdskorrigering med de fördefinierade värdena, eller växla till **precist läge** genom att trycka på knappen i det övre högra hörnet. Tonhöjdskorrigering är tillgänglig med uppspelningsmotorerna Universell och Ljudeffekter, med ett intervall från **-1000 till +1000**.
 
 ### Uppspelningscache
 
@@ -134,68 +131,68 @@ Aktivera en timer för att automatiskt stoppa uppspelning efter en angiven perio
 
 Dina musikbiblioteksinställningar — automatisk synkronisering, metadataläsning, albumomslags laddning, spellistor, senaste och favoriter — finns här.
 
-### Metadataläsning
+### Skanna metadata
 
 När du lägger till spår i biblioteket sätter **metadataläsaren** igång. Den här bakgrundsprocessen läser all metadata från dina spår och organiserar dem efter Artist, Album, Genre och Kompositör. Du kan justera hastigheten för metadataläsning för att ladda data snabbare (till priset av mer batteri). Du kan också inaktivera metadataläsaren och visa filnamn i stället för tagginformation.
 
 Metadataläsaren **uppdaterar bara metadata i ditt musikbibliotek** och ändrar inte filerna lagrade i ditt molnkonto eller lokal lagring. För att redigera metadata i själva ljudfilerna, använd den inbyggda **taggredigeraren** via motsvarande åtgärd i alternativmenyn.
 
-När **Metadataläsning i bakgrunden** är på fortsätter läsaren att arbeta i bakgrundsläge. Om appen använder för mycket energi under ljuduppspelning kan iOS avbryta den.
+När **Bakgrundsskanning** är på fortsätter läsaren att arbeta i bakgrundsläge. Om appen använder för mycket energi under ljuduppspelning kan iOS avbryta den.
 
 Om du har en stor musiksamling, utför metadatasynkronisering på skrivbordsversionen av applikationen och överför det synkroniserade musikbiblioteket till iOS med **Säkerhetskopiering och återställning**.
 
-När **Normalisera metadatakodning** är aktiverat normaliserar appen automatiskt kodningen av metadata för alla låtar. Det åtgärdar trasiga taggenkodar (till exempel efter redigering av filer på en Windows-PC) och förhindrar att felaktiga tecken visas i spårinformation.
+När **Normalisera kodning av metadata** är aktiverat normaliserar appen automatiskt kodningen av metadata för alla låtar. Det åtgärdar trasiga taggenkodar (till exempel efter redigering av filer på en Windows-PC) och förhindrar att felaktiga tecken visas i spårinformation.
 
 **Ladda om metadata** flaggar varje fil i ditt musikbibliotek som att metadata saknas, vilket gör att metadataläsaren uppdaterar varje post.
 
-**Starta metadataläsning** utlöser metadataläsaren manuellt. Förloppet visas under åtgärden.
+**Starta metadataskanning** utlöser metadataläsaren manuellt. Förloppet visas under åtgärden.
 
-### Onlinesynkronisering
+### Genomsökning av molnlagring
 
-Automatisk onlinemusiksync lägger till spår från anslutna molntjänster i musikbiblioteket automatiskt. För att aktivera det, öppna musikbiblioteksinställningarna och välj synkroniseringsmappar.
+Automatisk onlinemusiksync lägger till spår från anslutna molntjänster i musikbiblioteket automatiskt. För att aktivera det, öppna **Inställningar → Bibliotek → Genomsökning av molnlagring** och välj **Molnmappar**.
 
-Med det här alternativet aktiverat skannar applikationen de valda mapparna, identifierar stödda ljudfiler och lägger till dem i ditt bibliotek. Starta eller stoppa synkronisering med motsvarande menyåtgärd.
+Med det här alternativet aktiverat skannar applikationen de valda mapparna, identifierar stödda ljudfiler och lägger till dem i ditt bibliotek. Starta eller stoppa skanningen med åtgärden **Starta skanning** / **Stoppa skanning**.
 
-Onlinesync körs bara när appen är i förgrunden, så synkronisering av ett stort bibliotek kan ta ett tag. För att påskynda processen, håll Flacbox öppen, anslut din enhet till ström och aktivera **Inställningar → Skärm → Alltid aktiv**.
+Onlinesync körs bara när appen är i förgrunden, så synkronisering av ett stort bibliotek kan ta ett tag. För att påskynda processen, håll Flacbox öppen, anslut din enhet till ström och aktivera **Inställningar → Fönster → Förhindra skärmlås**.
 
 Alternativt, utför onlinesync på skrivbordsversionen av appen och överför resultatet till iOS med **Säkerhetskopiering och återställning**.
 
-Du kan också välja hur ofta onlinesync körs. Om du ställer in intervallet till **Omedelbart** utlöses en synkronisering varje gång du öppnar applikationen.
+Du kan också välja hur ofta skanningen körs med **Skanningsintervall**. Om du ställer in intervallet till **Omedelbart** utlöses en synkronisering varje gång du öppnar applikationen.
 
-### Offlinesynkronisering
+### Skanna lokal lagring
 
-Konfigurera offlinemusiksync.
+Konfigurera skanning av lokal lagring och synkronisering av offlinemusik.
 
-#### Synkroniserade offlinemappar
+#### Synkroniserade offline-mappar
 
-När du markerar en onlinemapp på din molnserver som tillgänglig offline (med menyn **Fler åtgärder**) visas den här. Mappinnehållet laddas ner till **Lokala filer → Offlinemappar**. När onlinemappen ändras (filer läggs till, tas bort eller uppdateras) kontrollerar appen efter ändringar och uppdaterar den lokala kopian på din enhet.
+När du markerar en onlinemapp på din molnserver som tillgänglig offline (med **Aktivera offline-läge** i menyn **Fler åtgärder**) visas den här. Mappinnehållet laddas ner till **Lokala filer → Offline-mappar**. När onlinemappen ändras (filer läggs till, tas bort eller uppdateras) kontrollerar appen efter ändringar och uppdaterar den lokala kopian på din enhet. Listan över offline-mappar finns i **Inställningar → Filhanterare → Synkroniserade offline-mappar**.
 
 På den här skärmen kan du manuellt starta offlinemappssynkronisering, visa offlinemappen i dess överordnade mapp och inaktivera offline-läge för mappen. Inaktivering av offline-läge tar bort alla lokala kopior av filer från din enhet.
 
 #### Tidsintervall
 
-Välj hur ofta appen kontrollerar offlinemappar efter ändringar.
+Välj hur ofta appen kontrollerar offlinemappar efter ändringar. Det här alternativet finns i **Inställningar → Filhanterare → Synkroniseringsintervall för offline-mappar**.
 
-#### Starta skanning av lokala mappar
+#### Skanna lokala mappar
 
-Skanna alla lokala mappar i applikationens **Documents**-katalog efter stödda ljudfiler. Hittade filer läggs automatiskt till i musikbiblioteket. Filer på din enhet men utanför applikationens Documents-katalog måste läggas till i musikbiblioteket manuellt, eftersom appen inte kan komma åt dem på grund av iOS / macOS säkerhetsbegränsningar.
+Tryck på **Starta skanning** för att skanna alla lokala mappar i applikationens **Documents**-katalog efter stödda ljudfiler. Hittade filer läggs automatiskt till i musikbiblioteket. Filer på din enhet men utanför applikationens Documents-katalog måste läggas till i musikbiblioteket manuellt, eftersom appen inte kan komma åt dem på grund av iOS / macOS säkerhetsbegränsningar.
 
 **Viktigt:** Det är lämpligt att regelbundet initiera offlinemusiksync för att hålla ditt musikbibliotek uppdaterat med dina lokala filer.
 
 ### Personalisering
 
-Konfigurera musikbiblioteksskärmstilen. Tre alternativ är tillgängliga: **Vanlig meny, Grupperad meny, Flikad meny**. Du kan också aktivera eller inaktivera albumomslag på albumdetaljskärmen.
+Konfigurera musikbiblioteksskärmstilen. Två alternativ är tillgängliga: **Enkel meny** och **Flikmeny**. Du kan också aktivera eller inaktivera albumomslag på albumdetaljskärmen.
 
 ### Albumomslag
 
 Konfigurera hur applikationen laddar och lagrar albumkonstverk.
 
 - **Nätverkstyp** — välj **Wi-Fi** eller **Wi-Fi och mobildatanät** för omslagnedladdningar.
-- **Ladda albumomslag för onlinefiler** — när det är aktiverat laddas inbyggda albumomslag för filer lagrade i molnlagring. Det kan använda ytterligare nätverksdata.
+- **Läs in albumomslag för onlinefiler** — när det är aktiverat laddas inbyggda albumomslag för filer lagrade i molnlagring. Det kan använda ytterligare nätverksdata.
 - **Sök i mappen** — när det är aktiverat, om ett spår saknar inbyggt omslag, letar appen efter JPEG- eller PNG-bilder i samma mapp och använder dem som albumkonstverk.
-- **Omslagskvalitet** — välj kvaliteten på albumomslag lagrade på din enhet.
+- **Kvalitet** — välj kvaliteten på albumomslag lagrade på din enhet.
 - **Visa i mapp** — öppna mappen där albumomslag är cachade.
-- **Ta bort alla** — ta bort cachade albumomslag för att frigöra lagring och tvinga appen att ladda om dem vid behov.
+- **Ta bort allt** — ta bort cachade albumomslag för att frigöra lagring och tvinga appen att ladda om dem vid behov.
 
 ### Spellistor
 
@@ -206,8 +203,8 @@ Aktivera alternativet att lägga till samma låt i en spellista två gånger. So
 Hantera din lista med nyligen spelade låtar.
 
 - **Ta bort lista** — ta bort hela listan med nyligen spelade låtar.
-- **Ändra liststorlek** — ange antalet objekt som visas i listan.
-- **Exportera låtlista** — exportera din lista med nyligen spelade låtar som M3U, CSV eller TXT. Detaljerade instruktioner finns [här](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Antal objekt i listan** — ange antalet objekt som visas i listan.
+- **Exportera lista** — exportera din lista med nyligen spelade låtar som M3U, CSV eller TXT. Detaljerade instruktioner finns [här](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoriter
 
@@ -215,9 +212,9 @@ Hantera listan med dina favoritlåtar.
 
 - **Samtidig redigering** — när det är aktiverat lägger till en låt i favoriter både i musikbiblioteket och filsektionen samtidigt.
 - **Ta bort lista** — ta bort hela listan med favoritlåtar.
-- **Exportera låtlista** — liknar Senaste, exportera favoriter som M3U, CSV eller TXT.
+- **Exportera lista** — liknar Senaste, exportera favoriter som M3U, CSV eller TXT.
 
-### Ta bort musikbibliotek
+### Ta bort bibliotek
 
 Radera musikbiblioteksdatabasen. Dina musikfiler på lagringen lämnas orörda.
 
@@ -229,11 +226,11 @@ Aktivera lösenkodsskärmen för att skydda din applikationsdata med en 4-siffri
 
 Avsnittet Filhanteraren styr hur filer överförs, lagras och förhandsgranskas.
 
-### Filöverföringar
+### Nätverkstyp för filöverföringar
 
 Välj din nätverkspreferens för att ladda ner filer till din enhet.
 
-### Maximalt antal parallella uppgifter
+### Gräns för parallella filöverföringar
 
 Ange antalet parallella nedladdningstrådar. Ett högre antal påskyndar nedladdningar men använder mer batteri.
 
@@ -251,13 +248,13 @@ Välj standardnedladdningskatalogen, eller låt appen fråga dig varje gång.
 
 ### Synkroniserade offlinemappar
 
-Hantera offlinesync för valda mappar. För att aktivera offlinesync, tryck på tre-punktsknappen bredvid en mapp och välj **Tillgängligt offline-läge**. Nya filer som läggs till i molnmappen laddas automatiskt ner till din enhet. Läs mer om offline-lägen [här](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Hantera offlinesync för valda mappar. För att aktivera offlinesync, tryck på tre-punktsknappen bredvid en mapp och välj **Aktivera offline-läge**. Nya filer som läggs till i molnmappen laddas automatiskt ner till din enhet. Läs mer om offline-lägen [här](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Tidsintervall
+### Synkroniseringsintervall för offline-mappar
 
 Välj hur ofta offlinemappar synkroniseras. **Omedelbart** utlöser en synkronisering varje gång du öppnar appen.
 
-### Visa fullständiga filnamn
+### Visa alla filnamnstillägg
 
 Visa fullständiga filnamn, inklusive filändelser, i filhanteraren.
 
@@ -265,15 +262,15 @@ Visa fullständiga filnamn, inklusive filändelser, i filhanteraren.
 
 Inaktivera redigering av onlinefiler för att växla till skrivskyddat läge för anslutna molntjänster och förhindra oavsiktliga borttagningar. Den här åtgärden tar bort filredigeringsåtgärder från användargränssnittet.
 
-### Kopiera filer vid öppning
+### Vid öppning av externa filer i denna app
 
 Ange hur appen hanterar importerade filer från andra applikationer.
 
-### Miniatyrer för filer
+### Lagring av miniatyrbilder
 
 Hantera och ta bort genererade filminiatyrer för att frigöra lagringsutrymme.
 
-### Ta bort temporära filer
+### Tillfälliga filer
 
 Rensa applikationens cachemapp för att återta lagringsutrymme.
 
@@ -289,9 +286,9 @@ Välj skalningsmetoden som används när ett albumomslag sparas i ljudtaggar.
 
 När det är aktiverat uppdaterar applikationen automatiskt en fils metadata på molnservern efter att du har redigerat den.
 
-### Ta bort fil efter redigering online
+### Redigera onlinefiler
 
-Välj om applikationen ska ta bort den nedladdade kopian efter att redigeringen av en onlinefil på en molnserver är klar.
+Välj om applikationen ska ta bort den nedladdade kopian efter att redigeringen av en onlinefil på en molnserver är klar: **Ta alltid bort nedladdad fil** eller **Ta inte bort nedladdad fil**.
 
 ### Knappar på huvudskärmen
 
@@ -313,21 +310,17 @@ Du kan lägga till Flacbox-widgetar genom att trycka länge på din hemskärm el
 
 Konfigurera sorteringsalternativ för alla CarPlay-skärmar.
 
-### Gräns för innehållsladdning
+### Objekt per sida
 
 Välj om appen använder sidnumrering på CarPlay-skärmen. Sidnumrering håller menyer responsiva på stora bibliotek.
 
-### Gradientfärg för menyikoner
+### Färgschema
 
 Välj färgschemat för CarPlay-hemskärmen.
 
 ### Visa bilder
 
 Inaktivera bilder på CarPlay-skärmen för att optimera laddningshastigheten och minska minnesanvändningen på stora bibliotek.
-
-### Pausa uppspelning vid anslutning
-
-Aktivera detta för att undvika plötsligt högt ljud när du ansluter din enhet till CarPlay.
 
 ## Wi-Fi Drive
 
@@ -337,13 +330,9 @@ Aktivera **Wi-Fi Drive** för att överföra filer från en dator till din enhet
 
 Anpassa användargränssnittet efter dina önskemål.
 
-### Applikationsikon
-
-Välj en alternativ applikationsikon för din hemskärm (Premium).
-
 ### Färgschema
 
-Välj användargränssnittets tema och aktivera mörkt läge. När **Standard** är valt följer applikationen enhetens övergripande utseendeinställningar.
+Välj användargränssnittets tema och aktivera mörkt läge. När **Automatisk** är valt följer applikationen enhetens övergripande utseendeinställningar.
 
 ### Bakgrundsstil
 
@@ -353,7 +342,7 @@ Välj användargränssnittets tema och aktivera mörkt läge. När **Standard** 
 
 Justera hur objekt visas i listor. Användbart på små skärmar — du kan låta appen justera radhöjden automatiskt baserat på innehåll, eller visa mindre ikoner i listceller för att ge text mer utrymme.
 
-### Gräns för innehållsladdning
+### Objekt per sida
 
 Som standard använder applikationen sidnumrering för att påskynda innehållsladdning. Du kan inaktivera sidnumrering för att ladda allt på en gång.
 
@@ -361,13 +350,13 @@ Som standard använder applikationen sidnumrering för att påskynda innehållsl
 
 Ändra presentationsstilen för avsnittet **Lokala filer**.
 
-### Stil för musikbiblioteksskärmen
+### Biblioteksvisningsstil
 
-Anpassa utseendet på skärmen **Musikbibliotek**.
+Anpassa utseendet på skärmen **Bibliotek**. Det här alternativet finns i **Inställningar → Bibliotek → Personalisering**.
 
-### Stil för ljudspelarskärmen
+### Stil för ljudspelarskärm
 
-Konfigurera utseendet på skärmen **Ljudspelaren**.
+Konfigurera utseendet på skärmen **Ljudspelare**. Det här alternativet finns i **Inställningar → Ljudspelare → Personalisering**.
 
 ### Snabbmenystil
 
@@ -375,9 +364,13 @@ Välj stilen på snabbmenyn som visas när du trycker på knappen **Fler åtgär
 
 ## Fönster
 
-Tillgänglig på Mac och Catalyst. Konfigurera fönsterrelaterade inställningar som standardstorlek och beteende vid start.
+Konfigurera fönsterrelaterade inställningar.
 
-## Skärm
+### Nytt fönster
+
+Öppna ett extra programfönster för att arbeta i flera vyer sida vid sida (tillgängligt på enheter som stöder flera fönster).
+
+### Förhindra skärmlås
 
 Välj om skärmen ska förbli aktiv medan du använder applikationen. Användbart vid skanning av stora bibliotek eller utföring av långvarigt taggredigeringsarbete.
 
@@ -403,7 +396,7 @@ För att återställa applikationsdata på en ny enhet, flytta säkerhetskopieri
 
 Detaljerade steg-för-steg-instruktioner: [Hur man överför ditt musikbibliotek mellan enheter: Steg-för-steg-guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Hjälp
+## Användarhandbok
 
 Öppna applikationsguiden för hjälp och vägledning om hur du använder appen effektivt.
 
@@ -419,7 +412,7 @@ Har du feedback eller behöver hjälp? Skicka din feedback till vårt supporttea
 
 Dela applikationen med dina vänner för att sprida budskapet.
 
-## Utforska fler appar
+## Hämta fler appar
 
 Utforska andra appar från Everappz.
 

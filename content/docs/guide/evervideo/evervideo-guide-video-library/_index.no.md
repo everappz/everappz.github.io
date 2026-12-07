@@ -15,7 +15,7 @@ tags: ["evervideo", "guide", "mediebibliotek"]
 readingTime: 8
 ---
 
-**Mediebiblioteket** er hjertet av Evervideo. Det samler alle video- og musikfiler du kan få tilgang til — fra tilkoblede skytjenester, NAS-delinger, nedlastede filer, **Fotobiblioteket** ditt og **Musikbiblioteket** — i ett søkbart knutepunkt. Du kan bla etter Album, Sjanger, Spillelister, Nylige, Favoritter, Alle videoer og Uavspilte videoer, og Evervideo sporer automatisk **visningsframgang** slik at du kan gjenoppta enhver tittel nøyaktig der du sluttet.
+**Biblioteket** er hjertet av Evervideo. Det samler alle video- og musikfiler du kan få tilgang til — fra tilkoblede skytjenester, NAS-delinger, nedlastede filer, **Bilder-bibliotek** og **Musikbiblioteket** — i ett søkbart knutepunkt. Du kan bla etter Album, Sjanger, Spillelister, Nylige, Favoritter, Alle videoer og Uavspilte videoer, og Evervideo sporer automatisk **visningsframgang** slik at du kan gjenoppta enhver tittel nøyaktig der du sluttet.
 
 Du har to måter å legge til medier i biblioteket ditt: **manuell tillegg** (du velger nøyaktig hva som legges til) eller **automatisk synkronisering** (Evervideo skanner utpekte skymapper og legger til nye filer automatisk når de dukker opp).
 
@@ -25,21 +25,21 @@ Du har to måter å legge til medier i biblioteket ditt: **manuell tillegg** (du
 
 ## Manuelt Tillegg
 
-For å legge til videoer og musikk manuelt, trykk på ikonet **Legg til media** øverst til venstre og velg mapper eller filer fra en tilkoblet skylagringstjeneste, en NAS-deling, en medieserver, eller filer på enheten din. Når du legger til filer i biblioteket, opprettes det bare **lenker** til dem — det faktiske innholdet forblir på originalplassen for å spare verdifull diskplass. Hvis du vil gjøre medier tilgjengelig offline, bruk handlingen **Last ned** fra alternativmenyen eller aktiver **Offline modus** for mapper, album, sjangre eller spillelister.
+For å legge til videoer og musikk manuelt, trykk på ikonet **Legg til multimediefiler** øverst til venstre og velg mapper eller filer fra en tilkoblet skylagringstjeneste, en NAS-deling, en medieserver, eller filer på enheten din. Når du legger til filer i biblioteket, opprettes det bare **lenker** til dem — det faktiske innholdet forblir på originalplassen for å spare verdifull diskplass. Hvis du vil gjøre medier tilgjengelig offline, bruk handlingen **Last ned** fra alternativmenyen eller aktiver **Offline-modus** for mapper, album, sjangre eller spillelister.
 
 På Mac kan du også dra og slippe filer inn i bibliotekvinduet.
 
 ## Fortsett Avspilling
 
-Gjenopprett spillerens tilstand fra den sist lagrede posisjonen hvis **Lagre spillertilstand** er aktivert i Innstillinger → Spiller → Generelt. Når det er aktivert, vises en knapp **Fortsett avspilling** øverst på hvert mappe-, album-, sjanger- og spillelisteskjerm — trykk på den for å hoppe rett tilbake til den eksakte videoen og posisjonen du sist forlot.
+Gjenopprett avspillingskøen fra den sist lagrede posisjonen hvis **Lagre avspillingskø** er aktivert i Innstillinger → Multimediaavspiller → Generelt. Når det er aktivert, vises en knapp **Fortsett avspillingen** øverst på hvert mappe-, album-, sjanger- og spillelisteskjerm — trykk på den for å hoppe rett tilbake til den eksakte videoen og posisjonen du sist forlot.
 
 Evervideo sporer også avspillingsframgang per fil slik at selv om du ikke brukte Fortsett avspilling, viser hver video i en liste en liten fremdriftslinje som viser hvor mye du allerede har sett. Dette gjør lange TV-serier, forelesningsserier og opplæringssamlinger spesielt enkle å administrere.
 
 ## Plasseringer
 
-Alle videoene i biblioteket ditt er nøye gruppert etter kildetype. Du kan filtrere videoer etter plassering ved å bruke knappen **Flere handlinger** øverst til høyre og velge **Filter**.
+Alle videoene i biblioteket ditt er nøye gruppert etter kildetype. Du kan filtrere videoer etter plassering ved å bruke knappen **Flere handlinger** øverst til høyre og velge **Filtrer**.
 
-### Online videoer
+### Nettfiler
 
 Denne seksjonen viser videoer fra dine tilkoblede skylagringstjenester, NAS-delinger og medieservere (Plex / Jellyfin / Emby / Subsonic / Navidrome). Videoene her streames på forespørsel; ingenting tar opp lokal lagring inntil du eksplisitt laster dem ned eller aktiverer offline modus for mappen som inneholder dem.
 
@@ -57,16 +57,16 @@ Evervideo kan bla og spille av alle videoer lagret i iOS Fotobiblioteket ditt �
 
 - **Alle videoer** — alle videoer i Foto, uavhengig av lengde.
 - **Korte videoer** — klipp under 60 sekunder (flott for memer og raske opptak).
-- **Middels videoer** — mellom 1 minutt og 5 minutter.
+- **Middels store videoer** — mellom 1 minutt og 5 minutter.
 - **Lange videoer** — 5 minutter og lengre.
 - **Skjermopptak** — kun iOS-skjermopptak.
-- **Album** — videoer gruppert etter Fotoalbumene dine (inkludert iCloud-delte og Smarte Album).
+- **Albumer** — videoer gruppert etter Fotoalbumene dine (inkludert iCloud-delte og Smarte Album).
 
-Dette betyr at du ikke trenger å kopiere noe ut av Foto for å se det i Evervideo med undertekster, Picture-in-Picture, equalizeren eller Chromecast.
+Dette betyr at du ikke trenger å kopiere noe ut av Foto for å se det i Evervideo med undertekster, Bilde-i-bilde, equalizeren eller Chromecast.
 
-### iOS Musikbibliotek
+### iTunes-bibliotek
 
-Evervideo leser også videoer fra Musikk-app-biblioteket (alt du har kjøpt fra iTunes, rippet fra egne DVD-er, eller lagt til via Apple Music sine offline-nedlastinger der det er aktuelt). Du kan bla etter Album, Sjangre og Spillelister — uten kopiering eller transkoding.
+Evervideo leser også videoer fra Musikk-app-biblioteket (alt du har kjøpt fra iTunes, rippet fra egne DVD-er, eller lagt til via Apple Music sine offline-nedlastinger der det er aktuelt). Du kan bla etter Alle lydfiler, Alle videoer, Korte / Middels store / Lange videoer, Filmer, TV-programmer, Videopodkaster, Musikkvideoer, Utdanningsvideoer, Hjemmevideoer, Albumer, Sjangre og Spillelister — uten kopiering eller transkoding.
 
 ## Kategorier
 
@@ -78,17 +78,17 @@ Disse kategoriene hjelper deg å organisere videoene etter metadata. Når du leg
 
 - **Alle videoer** — alle videoer i biblioteket, sortert etter tittel.
 - **Uavspilte videoer** — videoer som aldri har blitt spilt helt gjennom.
-- **Album** — videoer gruppert etter ALBUM_NAME-taggen (hendig for serier og boksett).
+- **Albumer** — videoer gruppert etter ALBUM_NAME-taggen (hendig for serier og boksett).
 - **Sjangre** — videoer gruppert etter GENRE-taggen.
 - **Spillelister** — dine egne spillelister, i den rekkefølgen du opprettet dem.
 - **Nylige** — videoer du nylig har spilt.
 - **Favoritter** — videoer du har merket som favoritter.
 
-Hvis du ikke ser alle titlene dine, sørg for at appen har skannet alle filer. Du kan sjekke skannefremgangen i Innstillinger → Mediebibliotek → Metadata-lesing → Antall behandlede filer.
+Hvis du ikke ser alle titlene dine, sørg for at appen har skannet alle filer. Du kan sjekke skannefremgangen i Innstillinger → Bibliotek → Skanning av metadata → Filer behandlet i biblioteket.
 
 ## Nylige
 
-Denne seksjonen viser alle nylig avspilte videoer med siste avspillingsposisjon, slik at du kan gjenoppta dem med ett trykk. Du kan endre hvor mange oppføringer listen beholder i Innstillinger → Mediebibliotek → Nylige → Endre listestørrelse, og eksportere listen til M3U / CSV / TXT for å sikkerhetskopiere seerhistorikken din.
+Denne seksjonen viser alle nylig avspilte videoer med siste avspillingsposisjon, slik at du kan gjenoppta dem med ett trykk. Du kan endre hvor mange oppføringer listen beholder i Innstillinger → Bibliotek → Nylige → Antall elementer i listen, og eksportere listen til M3U / CSV / TXT for å sikkerhetskopiere seerhistorikken din.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Nylige — Nylig sette videoer" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -124,29 +124,28 @@ Alle videoer i biblioteket ditt har en meny med flere handlinger, som åpnes ved
 
 ### For individuelle videoer
 
-- **Spill neste** — legger til videoen øverst i spillerkøen.
-- **Spill senere** — legger til videoen nederst i spillerkøen.
+- **Spill av neste** — legger til videoen øverst i spillerkøen.
+- **Spill av senere** — legger til videoen nederst i spillerkøen.
 - **Legg til i spilleliste** — legger til videoen i en spilleliste.
 - **Legg til i favoritter** — merker videoen som favoritt.
 - **Last ned** — lagrer videoen i lokale filer for offline avspilling.
-- **Rediger tagger** — åpner den innebygde tagreditoren for å fikse manglende metadata.
 - **Vis i mappe** — avslører mappen der videofilen er lagret.
 - **Vis i Finder** — for filer importert fra Mac-en din, avslører mappen i macOS Finder.
 - **Åpne i** — eksporterer videofilen til en annen app.
-- **Slett fra skytjeneste** — fjerner filen fra både mediebiblioteket og skylagringen. **Denne handlingen er irreversibel.**
-- **Slett fra mediebibliotek** — sletter videoen fra biblioteket ditt, men filen forblir i lagringen. Hvis automatisk synkronisering er aktivert og filen finnes på ekstern lagring, vil den dukke opp igjen etter en synkronisering.
+- **Slett fra skylagring** — fjerner filen fra både biblioteket og skylagringen. **Denne handlingen er irreversibel.**
+- **Slett fra biblioteket** — sletter videoen fra biblioteket ditt, men filen forblir i lagringen. Hvis automatisk synkronisering er aktivert og filen finnes på ekstern lagring, vil den dukke opp igjen etter en synkronisering.
 
 ### For samlinger (Album, Sjangre, Spillelister)
 
-- **Spill alle** — erstatter spillerkøen med videoer fra den valgte samlingen.
-- **Spill neste** — legger til videoene øverst i spillerkøen.
-- **Spill senere** — legger dem til nederst i køen.
+- **Spill av alt** — erstatter spillerkøen med videoer fra den valgte samlingen.
+- **Spill av neste** — legger til videoene øverst i spillerkøen.
+- **Spill av senere** — legger dem til nederst i køen.
 - **Legg til i spilleliste** — legger dem til i en spilleliste, med mulighet til å opprette en ny.
-- **Aktiver offline modus** — laster ned videoer fra samlingen til lokale filer. Nye elementer som legges til på serveren lastes automatisk ned.
+- **Aktiver offline-modus** — laster ned videoer fra samlingen til lokale filer. Nye elementer som legges til på serveren lastes automatisk ned.
 - **Rediger bilde** — endre omslagsbildet for samlingen.
 - **Legg til i arkiv** — pakk hele samlingen i en enkelt ZIP (Premium).
-- **Eksporter sangliste** — eksporter samlingen til M3U, CSV eller TXT.
-- **Slett fra mediebibliotek** — fjerner samlingen fra biblioteket, men sletter ikke kildefilene.
+- **Eksporter liste** — eksporter samlingen til M3U, CSV eller TXT.
+- **Slett fra biblioteket** — fjerner samlingen fra biblioteket, men sletter ikke kildefilene.
 
 ## Valgmodus
 
@@ -156,6 +155,6 @@ Du kan aktivere valgmodus ved å bruke knappen **Flere handlinger** øverst til 
 
 Trykk på Flere handlinger → Innstillinger for å konfigurere mediebibliotekets preferanser — inkludert lesehastighet for metadata, mapper for online og offline synkronisering, bibliotekpresentasjonsstil, albumomslagkvalitet og -søk, duplikatoppførsel for spillelister, listestørrelse for nylige og samtidig redigering av favoritter. Se [Innstillingsveiledningen](/docs/guide/evervideo/evervideo-guide-settings/) for fullstendig gjennomgang.
 
-## Slett mediebibliotek
+## Slett bibliotek
 
-I Innstillinger → Mediebibliotek → Slett bibliotek kan du slette mediebibliotekets database. Videofilene dine i lagringen forblir urørt.
+I Innstillinger → Bibliotek → Slett bibliotek kan du slette bibliotekets database. Videofilene dine i lagringen forblir urørt.

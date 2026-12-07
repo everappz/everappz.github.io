@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Instructies'
-description: 'Stapsgewijze handleidingen en tips om u te helpen Everappz-apps in te stellen, te gebruiken en optimaal te benutten.'
+description: 'Stapsgewijze handleidingen en tips om je te helpen Everappz-apps in te stellen, te gebruiken en optimaal te benutten.'
 excludeSearch: true
 ---
 
@@ -10,8 +10,8 @@ excludeSearch: true
 
 Dit gedeelte biedt praktische, gemakkelijk te volgen handleidingen voor het gebruik van Everappz-apps.
 
-Of u nu voor de eerste keer instelt of tips zoekt over geavanceerde functies, u vindt hier de antwoorden.
+Of je nu voor de eerste keer instelt of tips zoekt over geavanceerde functies, je vindt hier de antwoorden.
 
-Verken onze tutorials om problemen op te lossen, nieuwe trucs te leren en het meeste uit uw app-ervaring te halen.
+Verken onze tutorials om problemen op te lossen, nieuwe trucs te leren en het meeste uit je app-ervaring te halen.
 
 {{< ls-posts-list path="/docs/howto" >}}

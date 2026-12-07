@@ -121,9 +121,9 @@ File Sharing kullanarak bilgisayardan iOS uygulamasına kopyalanan ses dosyalar�
 #### Yerleşik Dosya Yöneticisini Kullanarak  
 
 1. "Yerel dosyalar" bölümünü açın.
-2. Sağ üst köşedeki "Daha fazla eylem" düğmesine dokunun ve "Seçmek" menü öğesini seçin.
+2. Sağ üst köşedeki "Daha fazla eylem" düğmesine dokunun ve "Seç" menü öğesini seçin.
 3. Silmek istediğiniz dosyaları seçin.
-4. "Silmek" eylemine dokunun. Bu eylem hemen görünmüyorsa, "Daha fazla eylem" menüsüne dokunun.
+4. "Sil" eylemine dokunun. Bu eylem hemen görünmüyorsa, "Daha fazla eylem" menüsüne dokunun.
 5. Açılır mesajda silme işlemini onaylayın.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Select Files" width="400" >}}

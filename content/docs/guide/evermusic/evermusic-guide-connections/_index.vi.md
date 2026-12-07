@@ -14,7 +14,7 @@ readingTime: 11
 
 Trên màn hình Kết nối bạn có thể kết nối mọi nguồn chứa nhạc của bạn — dịch vụ đám mây phổ biến, máy chủ đa phương tiện tự lưu trữ, Mac hoặc PC, NAS cá nhân, Apple Time Capsule, WD My Cloud Home, thậm chí USB flash drive — và sử dụng tất cả chúng từ một giao diện thống nhất. Kết nối cũng là nơi bạn thiết lập Truy cập nhanh đến các thư mục đám mây sâu và nơi bạn xác thực Last.fm để scrobbling.
 
-Màn hình được chia thành các phần được đánh nhãn rõ ràng: Truy cập nhanh ở trên cùng (thư mục đám mây yêu thích của bạn), Lưu trữ đám mây (các tài khoản đã thêm), Mạng cục bộ (thiết bị được Bonjour phát hiện), Máy tính (Wi-Fi Drive, iTunes File Sharing, SMB), Phụ kiện ngoài (USB flash drive đã kết nối), và Dịch vụ khác (Last.fm và tương tự).
+Màn hình được chia thành các phần được đánh nhãn rõ ràng, nên phù hợp từ một tài khoản iCloud Drive duy nhất đến một thư viện trải rộng trên nhiều đám mây và thiết bị NAS: Truy cập nhanh ở trên cùng (thư mục đám mây yêu thích của bạn), Lưu trữ đám mây (các tài khoản đã thêm), Mạng cục bộ (thiết bị được Bonjour phát hiện), Máy tính (Wi-Fi Drive, iTunes File Sharing, SMB), Phụ kiện ngoài (USB flash drive đã kết nối), và Dịch vụ khác (Last.fm và tương tự).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình Kết nối Evermusic" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-main.webp" >}}
@@ -23,10 +23,10 @@ Màn hình được chia thành các phần được đánh nhãn rõ ràng: Tru
 ## Kết nối lưu trữ đám mây
 
 - Mở tab Kết nối.
-- Chọn Kết nối lưu trữ đám mây từ menu.
+- Chọn Kết nối một dịch vụ lưu trữ đám mây từ menu.
 - Chọn dịch vụ lưu trữ đám mây từ danh sách.
 - Đăng nhập trên trang ủy quyền chính thức của nhà cung cấp (Evermusic không bao giờ thấy mật khẩu của bạn).
-- Nhấn Hoàn tất.
+- Nhấn Xong.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bộ chọn nhà cung cấp lưu trữ đám mây" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -57,7 +57,7 @@ Auth token là khóa kỹ thuật số cho phép các ứng dụng bên thứ ba
 
 ## Thu hồi auth token
 
-Đăng nhập vào tài khoản của bạn trên trình duyệt web và điều hướng đến trang cài đặt. Ở đó bạn có thể tìm thấy tất cả các ứng dụng bên thứ ba được kết nối với tài khoản đám mây của bạn và xóa bất kỳ ứng dụng nào. Hướng dẫn chi tiết có tại [đây](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account).
+Đăng nhập vào tài khoản của bạn trên trình duyệt web và điều hướng đến trang cài đặt. Ở đó bạn có thể tìm thấy tất cả các ứng dụng bên thứ ba được kết nối với tài khoản đám mây của bạn và xóa bất kỳ ứng dụng nào nếu bạn không muốn sử dụng ứng dụng đó nữa. Hướng dẫn chi tiết có tại [đây](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account).
 
 Bạn cũng có thể ngắt kết nối các tài khoản đám mây đã kết nối trong ứng dụng và auth token cũng sẽ bị xóa khỏi thiết bị của bạn. Nếu bạn xóa ứng dụng khỏi thiết bị, tất cả dữ liệu đã tải xuống và token truy cập cũng sẽ bị xóa.
 
@@ -79,11 +79,11 @@ Bạn cũng có thể kết nối máy tính, NAS cá nhân hoặc các thiết 
 
 ## Kết nối đến máy tính bằng SMB
 
-- Nhấn «Kết nối lưu trữ đám mây» → SMB.
+- Nhấn «Kết nối một dịch vụ lưu trữ đám mây» → SMB.
 - Nhập địa chỉ IP máy tính và tên thư mục chia sẻ trong trường URL theo định dạng smb://computer-ip-address/shared-folder-name
 - Chọn phiên bản giao thức: Auto, SMB1, SMB2
 - Nhập thông tin đăng nhập và mật khẩu (nếu cần)
-- Nhấn «Hoàn tất».
+- Nhấn «Xong».
 
 Nếu kết nối thành công, bạn sẽ thấy lưu trữ đã kết nối trong phần «Lưu trữ đám mây».  
 Hướng dẫn đầy đủ về cách kết nối Mac hoặc PC bằng SMB có tại [đây](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -132,7 +132,7 @@ Dưới đây là hướng dẫn từng bước về cách sử dụng Wi-Fi Dri
 ## Bật Wi-Fi Drive
 
 - Mở ứng dụng và vào tab «Kết nối».
-- Chọn «Kết nối qua Wi-Fi» để truy cập màn hình chính Wi-Fi Drive.
+- Chọn «Kết nối bằng Wi-Fi» để truy cập màn hình chính Wi-Fi Drive.
 - Nhấn «Khởi động Wi-Fi Drive» để bật Wi-Fi Drive.
 
 ## Truy cập Wi-Fi Drive trên Máy tính
@@ -153,7 +153,7 @@ Hướng dẫn chi tiết về cách truyền tệp không dây bằng WiFi-Driv
 
 ## iTunes File Sharing
 
-iTunes File Sharing là công nghệ khác cho phép bạn truyền tệp từ máy tính sang thiết bị bằng ứng dụng Finder trên Mac và cáp.  
+iTunes File Sharing là công nghệ khác cho phép bạn truyền tệp từ máy tính sang thiết bị bằng ứng dụng Finder trên Mac và cáp Lightning.  
 - Chỉ cần kết nối thiết bị với máy tính bằng cáp và chạy ứng dụng Finder trên Mac. 
 - Mở «Vị trí» → «Thiết bị đã kết nối của bạn» → «Tệp» → và tìm ứng dụng Evermusic. 
 - Nhấn vào biểu tượng ứng dụng để xem tất cả thư mục chia sẻ. 
@@ -167,7 +167,7 @@ Hướng dẫn chi tiết về cách sử dụng iTunes file sharing có tại [
 
 ## Kết nối USB flash drive
 
-Nếu bạn có thẻ SD, bạn có thể kết nối nó bằng đầu đọc thẻ lightning. Ứng dụng hiện hỗ trợ đầu đọc thẻ Apple Certified và iXpand Flash Drives. Nếu bạn có iXpand Flash Drive - hãy cắm vào cổng lightning và mở ứng dụng. Bạn sẽ thấy thông báo «Thiết bị ngoài đã kết nối» và thông tin thiết bị. Chỉ cần nhấn vào biểu tượng flash drive để truy cập thư mục nhạc và nhấn vào bất kỳ tệp âm thanh nào để bắt đầu phát. Hướng dẫn chi tiết về cách kết nối USB flash drive với iPhone và nghe nhạc hoặc quản lý tệp có tại [đây](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Nếu bạn có thẻ SD, bạn có thể kết nối nó bằng đầu đọc thẻ lightning. Ứng dụng hiện hỗ trợ đầu đọc thẻ Apple Certified và iXpand Flash Drives. Nếu bạn có iXpand Flash Drive - hãy cắm vào cổng lightning và mở ứng dụng. Bạn sẽ thấy thông báo «Thiết bị đã kết nối» và thông tin thiết bị. Chỉ cần nhấn vào biểu tượng flash drive để truy cập thư mục nhạc và nhấn vào bất kỳ tệp âm thanh nào để bắt đầu phát. Hướng dẫn chi tiết về cách kết nối USB flash drive với iPhone và nghe nhạc hoặc quản lý tệp có tại [đây](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Trình quản lý tệp
 
@@ -177,10 +177,10 @@ Sau khi kết nối dịch vụ lưu trữ đám mây, nhấn vào biểu tượ
 
 Thanh công cụ trên cùng, nằm thuận tiện dưới thanh điều hướng, cung cấp một số hành động hữu ích để truy cập dễ dàng. Bạn có thể hiện hoặc ẩn thanh công cụ này bằng cử chỉ vuốt xuống. Đây là các hành động có sẵn:
 
-- **Tìm kiếm**: tùy chọn này cho phép bạn thực hiện tìm kiếm nhanh trong thư mục hiện tại.
-- **Tiếp tục phát**: nếu được bật trong cài đặt ứng dụng, tính năng này khôi phục hàng đợi trình phát âm thanh và vị trí phương tiện cuối cùng cho thư mục hiện tại.
-- **Phát tất cả**: khi chọn hành động này, ứng dụng sẽ quét thư mục hiện tại và các thư mục con, thêm tất cả tệp âm thanh tìm thấy vào hàng đợi trình phát mới.
-- **Phát ngẫu nhiên**: tương tự «Phát tất cả», nhưng trộn các tệp trước khi thêm vào hàng đợi trình phát âm thanh.
+- **Tìm kiếm**: tùy chọn này cho phép bạn thực hiện tìm kiếm nhanh trong thư mục hiện tại, giúp dễ dàng tìm các tệp hoặc thư mục cụ thể.
+- **Tiếp tục phát lại**: nếu được bật trong cài đặt ứng dụng, tính năng này khôi phục hàng đợi trình phát âm thanh và vị trí phương tiện cuối cùng cho thư mục hiện tại. Đây là cách tiện lợi để tiếp tục từ chỗ bạn đã dừng trong thư viện nhạc.
+- **Phát tất cả**: khi chọn hành động này, ứng dụng sẽ quét thư mục hiện tại và các thư mục con, thêm tất cả tệp âm thanh tìm thấy vào hàng đợi trình phát mới. Điều này hữu ích khi bạn muốn phát toàn bộ nhạc trong một thư mục cụ thể.
+- **Xáo trộn tất cả**: tương tự «Phát tất cả», hành động này quét thư mục hiện tại và các thư mục con nhưng trộn các tệp trước khi thêm vào hàng đợi trình phát âm thanh. Đây là cách tuyệt vời để thưởng thức nhạc theo thứ tự ngẫu nhiên cho thêm phần đa dạng.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Thanh công cụ trên cùng bên trong thư mục đám mây" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -191,13 +191,13 @@ Thanh công cụ trên cùng, nằm thuận tiện dưới thanh điều hướn
 Khi bạn mở thư mục trong ứng dụng, bạn sẽ tìm thấy một bộ hành động tiện dụng có thể truy cập bằng cách nhấn nút «...» ở góc trên bên phải màn hình.  
 Dưới đây là mô tả các hành động này:
 
-- **Chọn**: kích hoạt chế độ chọn tệp. Chế độ này cho phép bạn chọn một hoặc nhiều tệp trong thư mục.
-- **Thư mục mới**: tạo thư mục mới trong thư mục hiện tại.
-- **Bật chế độ ngoại tuyến**: bật chế độ ngoại tuyến cho thư mục hiện tại. Chế độ ngoại tuyến không chỉ tải xuống đơn giản; nó tích cực theo dõi thư mục để phát hiện thay đổi. Nếu bạn thêm tệp mới vào thư mục trực tuyến, ứng dụng sẽ tự động tải xuống các tệp này.
-- **Tải tệp lên**: tải tệp từ thiết bị của bạn lên thư mục trực tuyến.
-- **Tìm kiếm**: tìm kiếm tệp cụ thể trong thư mục hiện tại.
-- **Sắp xếp**: sắp xếp tệp trong thư mục theo tiêu chí như tên, kích thước hoặc ngày chỉnh sửa.
-- **Chế độ lưới/danh sách**: chuyển đổi giữa hai chế độ xem: dạng bảng và dạng hình thu nhỏ.
+- **Chọn**: kích hoạt chế độ chọn tệp. Chế độ này cho phép bạn chọn một hoặc nhiều tệp trong thư mục, giúp dễ dàng thực hiện hành động trên các mục đã chọn.
+- **Thư mục mới**: tạo thư mục mới trong thư mục hiện tại. Tính năng này giúp bạn sắp xếp tệp và giữ thư viện có cấu trúc rõ ràng.
+- **Bật chế độ ngoại tuyến**: bật chế độ ngoại tuyến cho thư mục hiện tại. Chế độ ngoại tuyến không chỉ tải xuống đơn giản; nó tích cực theo dõi thư mục để phát hiện thay đổi. Nếu bạn thêm tệp mới vào thư mục trực tuyến, ứng dụng sẽ tự động tải xuống các tệp này về thiết bị. Điều này đảm bảo thư viện cục bộ của bạn luôn được cập nhật theo các thay đổi trên máy chủ.
+- **Tải tệp lên**: tải tệp từ thiết bị của bạn lên thư mục trực tuyến. Hành động này cho phép bạn chuyển tệp lên đám mây hoặc máy chủ để có thể truy cập từ bất cứ đâu.
+- **Tìm kiếm**: tìm kiếm tệp cụ thể trong thư mục hiện tại. Điều này đặc biệt hữu ích để nhanh chóng tìm các mục cụ thể trong một bộ sưu tập lớn.
+- **Sắp xếp**: sắp xếp tệp trong thư mục theo tiêu chí như tên, kích thước hoặc ngày chỉnh sửa. Chế độ sắp xếp mặc định thường giống thứ tự sắp xếp trên máy chủ, nhưng bạn có thể thay đổi theo ý thích.
+- **Chế độ lưới/danh sách**: chuyển đổi giữa hai chế độ xem: dạng bảng và dạng hình thu nhỏ. Dạng bảng hiển thị tệp theo danh sách, còn dạng hình thu nhỏ hiển thị hình ảnh minh họa của tệp, giúp bạn nhận ra nội dung chỉ trong nháy mắt.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Thêm hành động cho thư mục hiện tại" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-folder-options.webp" >}}
@@ -205,11 +205,11 @@ Dưới đây là mô tả các hành động này:
 
 ## Chỉnh sửa tệp trực tuyến
 
-Khi bạn cần quản lý nhiều tệp trong lưu trữ đám mây trên Evermusic, bạn có thể sử dụng chế độ chọn. Thực hiện các bước sau:
+Khi bạn cần quản lý nhiều tệp trong lưu trữ đám mây trên Evermusic, bạn có thể sử dụng chế độ chọn để đơn giản hóa các thao tác. Hãy thực hiện các bước sau để quản lý tệp hiệu quả:
 
-- **Kích hoạt chế độ chọn**: mở ứng dụng và điều hướng đến phần chứa lưu trữ đám mây của bạn. Tìm nút «...» (dấu chấm lửng) ở góc trên bên phải. Nhấn vào đó và chọn mục menu «Chọn» để kích hoạt chế độ chọn.
+- **Kích hoạt chế độ chọn**: mở ứng dụng trên thiết bị và điều hướng đến phần chứa lưu trữ đám mây của bạn. Tìm nút «...» (dấu chấm lửng) ở góc trên bên phải. Nhấn vào đó và chọn mục menu «Chọn» để kích hoạt chế độ chọn.
 - **Chọn tệp**: bạn sẽ thấy hộp kiểm xuất hiện bên cạnh mỗi tệp hoặc thư mục. Chọn một hoặc nhiều tệp hoặc thư mục bằng cách nhấn vào hộp kiểm bên cạnh chúng.
-- **Thực hiện các hành động khác nhau**: sau khi chọn tệp hoặc thư mục bạn muốn quản lý, bạn sẽ có quyền truy cập vào một số hành động.
+- **Thực hiện các hành động khác nhau**: sau khi chọn tệp hoặc thư mục bạn muốn quản lý, bạn sẽ có quyền truy cập vào một số hành động phù hợp với nhu cầu của mình:
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Chế độ chọn cho tệp trực tuyến" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-selection-mode.webp" >}}
@@ -220,17 +220,17 @@ Khi bạn cần quản lý nhiều tệp trong lưu trữ đám mây trên Everm
 Gần tiêu đề tệp, bạn sẽ thấy ký hiệu dấu chấm lửng «...» (ba chấm) — đây là menu hành động.  
 Nhấn vào đó để xem danh sách các hành động có sẵn:
 
-- **Phát tiếp theo**: chèn tệp đã chọn lên đầu hàng đợi trình phát của bạn.
-- **Phát sau**: thêm tệp vào cuối hàng đợi trình phát của bạn.
-- **Thêm vào thư viện nhạc**: kết hợp tệp vào thư viện nhạc của bạn.
+- **Phát tiếp theo**: chọn hành động này để chèn tệp đã chọn lên đầu hàng đợi trình phát, đảm bảo tệp được phát ngay sau mục đang phát.
+- **Phát sau**: chọn tùy chọn này để thêm tệp vào cuối hàng đợi trình phát, đảm bảo tệp được phát sau hàng đợi hiện có.
+- **Thêm vào thư viện nhạc**: hành động này cho phép bạn đưa tệp vào thư viện nhạc, giúp dễ dàng truy cập và được sắp xếp gọn gàng theo nghệ sĩ, album, thể loại hoặc nhà soạn nhạc.
 - **Thêm vào danh sách phát**: sử dụng hành động này để thêm tệp vào danh sách phát hiện có hoặc tạo danh sách phát mới.
-- **Chỉnh sửa thẻ âm thanh**: truy cập trình chỉnh sửa thẻ tích hợp của Evermusic để sửa đổi thẻ âm thanh cho tệp đã chọn.
-- **Thêm vào mục yêu thích**: thêm tệp vào danh sách tệp yêu thích của bạn.
+- **Chỉnh sửa thẻ âm thanh**: truy cập trình chỉnh sửa thẻ tích hợp của Evermusic để sửa đổi thẻ âm thanh cho tệp đã chọn. Tệp sẽ được tải xuống tạm thời vào một thư mục tạm, sau đó được tải lên bộ lưu trữ sau khi bạn xác nhận các thay đổi.
+- **Thêm vào danh sách yêu thích**: thêm tệp vào danh sách tệp yêu thích của bạn để truy cập nhanh chóng và thuận tiện.
 - **Tải xuống**: tải xuống tệp hoặc thư mục về thiết bị để sử dụng ngoại tuyến.
-- **Đổi tên**: đổi tên tệp trực tiếp trên lưu trữ từ xa.
-- **Di chuyển**: di chuyển tệp đến thư mục khác trong lưu trữ đám mây của bạn.
-- **Mở trong**: xuất tệp sang ứng dụng tương thích khác.
-- **Xóa**: hành động này sẽ xóa vĩnh viễn tệp khỏi lưu trữ đám mây của bạn.
+- **Đổi tên**: đổi tên tệp trực tiếp trên lưu trữ từ xa, cho phép đặt tên tệp theo ý muốn.
+- **Di chuyển**: di chuyển tệp đến thư mục khác trong lưu trữ đám mây của bạn, giúp duy trì cấu trúc tệp gọn gàng.
+- **Mở trong**: xuất tệp sang ứng dụng tương thích khác. Tệp sẽ được tải xuống thiết bị, sau đó hộp thoại Chia sẻ sẽ xuất hiện để bạn tiếp tục chia sẻ hoặc thao tác.
+- **Xóa**: hãy thận trọng với hành động này, vì nó sẽ xóa vĩnh viễn tệp khỏi lưu trữ đám mây của bạn. Không thể hoàn tác thao tác xóa này.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Thêm hành động cho một tệp đơn lẻ" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -240,19 +240,19 @@ Nếu danh sách hành động vượt quá không gian màn hình hiện có, c
 
 ## Hành động thư mục
 
-Đối với mỗi thư mục trong lưu trữ đám mây của bạn, có nhiều hành động khác nhau. Để truy cập các tùy chọn này, chỉ cần nhấn biểu tượng dấu chấm lửng «...» bên cạnh tiêu đề thư mục. Dưới đây là các hành động có sẵn:
+Đối với mỗi thư mục trong lưu trữ đám mây của bạn, có nhiều hành động khác nhau. Để truy cập các tùy chọn này, chỉ cần nhấn biểu tượng dấu chấm lửng «...» bên cạnh tiêu đề thư mục. Nếu không thấy tất cả hành động, hãy cuộn xuống để xem thêm lựa chọn. Dưới đây là các hành động có sẵn:
 
 - **Phát tất cả**: thay thế hàng đợi trình phát hiện tại bằng tất cả các mục từ thư mục đã chọn.
-- **Phát tiếp theo**: thêm toàn bộ thư mục lên đầu hàng đợi trình phát.
+- **Phát tiếp theo**: thêm toàn bộ thư mục lên đầu hàng đợi trình phát, ngay sau mục đang phát.
 - **Phát sau**: thêm nội dung thư mục vào cuối hàng đợi trình phát.
-- **Thêm vào thư viện nhạc**: kết hợp liền mạch nội dung thư mục vào thư viện nhạc của bạn.
-- **Thêm vào danh sách phát**: bạn có thể đưa toàn bộ thư mục vào danh sách phát.
-- **Thêm vào mục yêu thích**: sử dụng hành động này để thêm thư mục vào danh sách tệp yêu thích của bạn.
-- **Bật chế độ ngoại tuyến**: bằng cách bật chế độ ngoại tuyến cho thư mục đã chọn, ứng dụng liên tục quét để phát hiện thay đổi và tự động tải xuống tệp mới.
+- **Thêm vào thư viện nhạc**: kết hợp liền mạch nội dung thư mục vào thư viện nhạc của bạn, giúp dễ dàng truy cập và được sắp xếp gọn gàng theo nghệ sĩ, album, thể loại hoặc nhà soạn nhạc.
+- **Thêm vào danh sách phát**: bạn có thể đưa toàn bộ thư mục vào danh sách phát. Bạn cũng có thể tạo danh sách phát mới, và tên thư mục sẽ được tự động đặt cho danh sách phát đó.
+- **Thêm vào danh sách yêu thích**: sử dụng hành động này để thêm thư mục vào danh sách tệp yêu thích của bạn để truy cập nhanh chóng và thuận tiện.
+- **Bật chế độ ngoại tuyến**: bằng cách bật chế độ ngoại tuyến cho thư mục đã chọn, ứng dụng không chỉ tải xuống đơn giản. Ứng dụng liên tục quét để phát hiện thay đổi, và nếu có tệp mới được thêm vào thư mục trực tuyến, chúng sẽ được tự động tải xuống ứng dụng.
 - **Tải xuống**: tải xuống tất cả nội dung thư mục về thiết bị để truy cập ngoại tuyến.
 - **Đổi tên**: đổi tên thư mục trực tiếp trên lưu trữ từ xa.
 - **Di chuyển**: di chuyển thư mục đến vị trí khác trong lưu trữ đám mây của bạn.
-- **Xóa**: hãy thận trọng với hành động này vì nó xóa vĩnh viễn thư mục và nội dung của nó khỏi lưu trữ đám mây.
+- **Xóa**: hãy thận trọng với hành động này vì nó xóa vĩnh viễn thư mục và nội dung của nó khỏi lưu trữ đám mây. Không thể hoàn tác hành động này.
 
 
 ## Truy cập nhanh

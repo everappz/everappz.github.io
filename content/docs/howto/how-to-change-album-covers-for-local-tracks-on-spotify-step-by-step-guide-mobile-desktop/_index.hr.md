@@ -137,7 +137,7 @@ Možete uređivati metapodatke izravno iz mapa bez uvoza datoteka.
 #### iOS
 
 - Idite na **Lokalne datoteke > Datoteke na ovom uređaju**
-- Dodirnite **Poveži mapu**
+- Dodirnite **Povezati mapu**
 - U biraču datoteka odaberite **Spotify mapu** i dodirnite **Otvori**
 - Nakon dodavanja, dodirnite mapu za prikaz njenog sadržaja
 
@@ -150,7 +150,7 @@ Možete uređivati metapodatke izravno iz mapa bez uvoza datoteka.
 {{< /cards >}}
 
 - Dodirnite **Sve mape uređaja**
-- Dodirnite **Poveži mapu**
+- Dodirnite **Povezati mapu**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Povezivanje mape pomoću birača datoteka" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -186,11 +186,11 @@ Evertag podržava dva načina uređivanja:
 
 - **Skupni način**
   - Odaberite i uredite više datoteka odjednom
-  - Dodirnite **Uredi nekoliko datoteka istovremeno** na dnu zaslona
+  - Dodirnite **Urediti datoteke istovremeno** na dnu zaslona
 
 ## Način jedne datoteke: proširene oznake
 
-Za otkrivanje **preko 120 dodatnih oznaka**, pomaknite se na dno zaslona uređivača oznaka i dodirnite **Prikaži proširene oznake**.
+Za otkrivanje **preko 120 dodatnih oznaka**, pomaknite se na dno zaslona uređivača oznaka i dodirnite **Prikazati proširene oznake**.
 
 Oznake uključuju:
 - MusicBrainz oznake
@@ -204,12 +204,12 @@ Oznake uključuju:
 Skupni način možete pokrenuti iz:
 
 1. **Upravitelja datoteka**
-   - Dodirnite **Više radnji (•••)** > **Odaberi datoteke** > **Uredi audio oznake**
+   - Dodirnite **Više radnji (•••)** > **Odaberi datoteke** > **Urediti audio oznake**
 
 2. **Uređivača oznaka**
-   - Dodirnite datoteku > pomaknite se prema dolje > dodirnite **Uredi datoteke istovremeno**
+   - Dodirnite datoteku > pomaknite se prema dolje > dodirnite **Urediti datoteke istovremeno**
 
-Kada završite s uređivanjem, dodirnite **Spremi**.
+Kada završite s uređivanjem, dodirnite **Spremiti**.
 
 ## Uređivanje omota albuma
 
@@ -233,10 +233,10 @@ Za zamjenu ili dodavanje novog omota albuma:
 {{< ls-card title="" subtitle="Pregled uređenog omota albuma" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-edited-album-cover.webp" >}}
 {{< /cards >}}
 
-4. Dodirnite **Spremi** za primjenu promjena
+4. Dodirnite **Spremiti** za primjenu promjena
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Spremi ažurirane audio oznake" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-save-tags.webp" >}}
+{{< ls-card title="" subtitle="Spremite ažurirane audio oznake" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-save-tags.webp" >}}
 {{< /cards >}}
 
 ## Ažurirajte Spotify knjižnicu
@@ -282,7 +282,7 @@ Prisilno zatvorite Spotify aplikaciju i ponovno je otvorite. Spotify sprema meta
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li uređivati oznake za više datoteka odjednom?" closed="true" %}}
-Da. Evertag podržava skupno uređivanje. Odaberite više datoteka i dodirnite «Uredi nekoliko datoteka istovremeno» za ažuriranje oznaka i omota za sve odabrane pjesme odjednom.
+Da. Evertag podržava skupno uređivanje. Odaberite više datoteka i dodirnite «Urediti datoteke istovremeno» za ažuriranje oznaka i omota za sve odabrane pjesme odjednom.
 {{% /ls-details %}}
 
 {{% ls-details title="Trebam li kopirati datoteke u Spotify mapu?" closed="true" %}}

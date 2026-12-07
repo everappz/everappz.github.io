@@ -47,16 +47,16 @@ Att slå på det visar en kort varning eftersom det låter andra personer ändra
 
 Om du ser en enhet du inte känner igen:
 
-1. På delningsskärmen, hitta den under **Vem som är ansluten**.
+1. På delningsskärmen, hitta den under **Vem är ansluten**.
 2. Tryck på dess knapp Fler åtgärder och välj **Blockera den här enheten**.
 
-Blockerade enheter listas i **Inställningar → Delning → Åtkomst → Blockerade enheter**, där du kan **avblockera** en eller **Avblockera alla**. Blockering följer enheten även om dess nätverksadress ändras (för anslutningarna Webbläsare, Dator och TV).
+Blockerade enheter listas i **Inställningar → Delning → Åtkomst → Blockerade enheter**, där du kan **avblockera** en eller **Avblockera alla enheter**. Blockering följer enheten även om dess nätverksadress ändras (för anslutningarna Webbläsare, Dator och TV).
 
 ## Papperskorg kontra permanent borttagning
 
 När en fil tas bort - av dig i filhanteraren eller av en ansluten enhet - hamnar den normalt i en återställningsbar **papperskorg** så att du kan få tillbaka den.
 
-Om du föredrar att filer tas bort omedelbart utan möjlighet till återställning, slå på **Ta bort filer permanent** i **Inställningar → Filhanterare → Ta bort filer**. Detta är av som standard. **Det påverkar filhanteraren på enheten** och **borttagningar som görs över nätverket**; det ändrar inte hur systemets fotobibliotek eller musikbibliotek hanterar borttagning.
+Om du föredrar att filer tas bort omedelbart utan möjlighet till återställning, slå på **Radera filer permanent** i **Inställningar → Filhanterare → Raderar filer**. Detta är av som standard. **Det påverkar filhanteraren på enheten** och **borttagningar som görs över nätverket**; det ändrar inte hur systemets fotobibliotek eller musikbibliotek hanterar borttagning.
 
 ## Allt stannar lokalt
 

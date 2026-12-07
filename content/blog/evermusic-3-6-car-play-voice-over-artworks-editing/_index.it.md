@@ -35,7 +35,7 @@ Evermusic ora funziona con Apple CarPlay. Accedi alle tue playlist e album diret
 Evermusic 3.6 include il supporto VoiceOver completo per utenti con disabilità visive:
 
 - Tutti gli elementi dell'interfaccia hanno etichette descrittive e suggerimenti per l'accessibilità
-- La modalità **Simple User Interface** in **Settings > Accessibility** rimuove il disordine visivo
+- La **Modalità testo** in **Impostazioni > Accessibilità** rimuove il disordine visivo
 - Navigazione fluida in tutta l'app
 
 Questo rende Evermusic uno dei pochi lettori musicali di terze parti con un supporto VoiceOver approfondito su iOS.
@@ -44,7 +44,7 @@ Questo rende Evermusic uno dei pochi lettori musicali di terze parti con un supp
 
 Riproduci l'audio di Evermusic contemporaneamente ad altre app.
 
-- Attiva in **Settings → Audio Player → General → Audio Output Mode**
+- Attiva in **Impostazioni → Lettore audio → Generale → Modalità di uscita audio**
 - Utile per mixare musica con audio di giochi, navigazione o app DJ
 
 ## Ripresa automatica della riproduzione
@@ -54,7 +54,7 @@ Evermusic salva automaticamente la tua posizione di ascolto. Quando riapri l'app
 - La tua **coda**, **traccia corrente** e **posizione di riproduzione** vengono ripristinate
 - Ideale per audiolibri e podcast
 
-Attiva in: **Settings → Audio Player → General → Save Audio Player State**
+Attiva in: **Impostazioni → Lettore audio → Generale → Salvare la coda di riproduzione** per ripristinare la coda e il brano corrente, e **Salvare la posizione di riproduzione** per ricordare la posizione di riproduzione in ogni file
 
 ## Modifica copertine e tag
 
@@ -91,5 +91,5 @@ Sì. Evermusic include un editor di tag integrato che funziona con file FLAC, MP
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic ricorda dove ho smesso di ascoltare?" closed="true" %}}
-Sì. Quando "Save Audio Player State" è attivato, Evermusic ripristina la coda, la traccia corrente e la posizione esatta di riproduzione quando riapri l'app.
+Sì. Quando "Salvare la coda di riproduzione" è attivato, Evermusic ripristina la coda e la traccia corrente quando riapri l'app. Attiva anche "Salvare la posizione di riproduzione" per riprendere ogni file dalla posizione esatta in cui ti eri fermato.
 {{% /ls-details %}}

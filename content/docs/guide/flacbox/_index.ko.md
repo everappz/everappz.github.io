@@ -39,7 +39,7 @@ Flacbox는 원활한 스트리밍을 위한 스마트 버퍼링과 내장 다운
 
 ### 자동으로 구성된 음악 라이브러리
 
-오디오 트랙을 가져오면 Flacbox가 메타데이터를 스캔하여 곡, 미재생 곡, 앨범, 앨범 아티스트, 아티스트, 장르, 작곡가로 그룹화된 깔끔한 음악 라이브러리로 구성합니다. 내장 검색을 사용하여 몇 초 안에 원하는 항목을 찾고, 소스(온라인 클라우드 / 오프라인 / 기기)별로 필터링하고, 일반 / 그룹 / 탭 라이브러리 레이아웃을 선택하세요. '다양한 아티스트' 컴필레이션이 혼합된 라이브러리의 경우 Flacbox는 전체 앨범 / 독점 앨범 / 솔로 앨범 보기를 제공하여 노이즈 없이 올바른 결과를 표시합니다.
+오디오 트랙을 가져오면 Flacbox가 메타데이터를 스캔하여 곡, 미재생 곡, 앨범, 앨범 아티스트, 아티스트, 장르, 작곡가로 그룹화된 깔끔한 음악 라이브러리로 구성합니다. 내장 검색을 사용하여 몇 초 안에 원하는 항목을 찾고, 소스(온라인 클라우드 / 오프라인 / 기기)별로 필터링하고, 일반 / 탭 라이브러리 레이아웃을 선택하세요. '다양한 아티스트' 컴필레이션이 혼합된 라이브러리의 경우 Flacbox는 전체 앨범 / 독점 앨범 / 솔로 앨범 보기를 제공하여 노이즈 없이 올바른 결과를 표시합니다.
 
 ### 메타데이터 수정 및 음악 태그 편집
 
@@ -73,7 +73,7 @@ Flacbox는 각 클라우드 제공업체의 공식 SDK와 OAuth 기반 로그인
 
 {{< ls-card icon="map" link="/docs/guide/flacbox/flacbox-guide-navigation" title="탐색" subtitle="iPhone의 탭 바, iPad 및 Mac의 왼쪽 메뉴, 미니 플레이어, 위젯, CarPlay." >}}
 
-{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="연결하기" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
+{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="연결" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="음악 라이브러리" subtitle="곡, 앨범, 아티스트, 장르, 작곡가 — 동기화, 검색, 메타데이터 편집." >}}
 

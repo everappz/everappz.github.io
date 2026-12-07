@@ -116,24 +116,26 @@ Tämä näyttö antaa sinulle nopean pääsyn suosikkeihisi, viimeaikaisiin, soi
 {{< ls-card title="" subtitle="Kirjasto" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-**Kirjasto**-osio sisältää seuraavat kategoriat:
+**Kirjasto**-osio on järjestetty seuraavasti:
 
-- **Jatka toistoa** – Jatka viimeistä soittolistaasi tai kappalejonoasi  
-- **Suosikit** – Kappaleet, jotka olet merkinnyt tähdellä  
-- **Äskettäin** – Viimeksi toistamasi kappaleet  
-- **Toistamattomat kappaleet** – Kappaleet, jotka olet lisännyt mutta et ole vielä toistanut  
-- **Kirjanmerkit** – Tallennetut sijainnit pitkissä äänitiedostoissa  
-- **Soittolistat** – Omat ja automaattisesti luodut kokoelmasi  
-- **Kappaleet** – Kaikki kappaleet ryhmiteltyinä nimen mukaan  
-- **Albumit** – Ryhmiteltyinä albumin nimen mukaan  
-- **Albumiartistit** – Ryhmiteltyinä albumiartistin metatietojen mukaan  
-- **Artistit** – Ryhmiteltyinä artistitunnisteen mukaan  
-- **Genret** – Upotettujen genretietojen perusteella  
-- **Säveltäjät** – Järjestettyinä säveltäjän metatietojen mukaan  
-- **Tiedostot tässä sovelluksessa** – Sovellukseen tallennetut offline-tiedostot  
-- **Tiedostot tässä iPhonessa** – Manuaalisesti tuodut kappaleet Tiedostot-sovelluksesta  
-- **iTunes-musiikki** – Musiikki iPod-kirjastostasi (pois lukien Apple Music)  
-- **Online-tiedostot** – Suoraan pilvipalveluista suoratoistettu musiikki
+- **Jatka toistoa** – Näkyy ylhäällä, kun **Tallenna toistojono** on käytössä. Jatka viimeistä soittolistaasi tai kappalejonoasi
+- **Nopea pääsy**:
+  - **Suosikit** – Kappaleet, jotka olet merkinnyt tähdellä
+  - **Viimeisimmät** – Viimeksi toistamasi kappaleet
+  - **Toistamattomat kappaleet** – Kappaleet, jotka olet lisännyt mutta et ole vielä toistanut
+  - **Kirjanmerkit** – Tallennetut sijainnit pitkissä äänitiedostoissa
+- **Kategoriat**:
+  - **Soittolistat** – Omat ja automaattisesti luodut kokoelmasi
+  - **Kappaleet** – Kaikki kappaleet ryhmiteltyinä nimen mukaan
+  - **Albumit** – Ryhmiteltyinä albumin nimen mukaan
+  - **Albumin esittäjät** – Ryhmiteltyinä albumiartistin metatietojen mukaan
+  - **Esittäjät** – Ryhmiteltyinä artistitunnisteen mukaan
+  - **Genret** – Upotettujen genretietojen perusteella
+  - **Säveltäjät** – Järjestettyinä säveltäjän metatietojen mukaan
+- **Sijainnit**:
+  - **Paikalliset tiedostot** – Sovellukseen tallennetut offline-tiedostot ja Tiedostot-sovelluksesta tuodut kappaleet ryhmiteltyinä kappaleiden, albumien, esittäjien ja muiden mukaan. Selataksesi niitä kansioina käytä **Paikalliset tiedostot** -välilehteä (osiot **Tämän sovelluksen tiedostot** ja **Tiedostot tässä iPhonessa**)
+  - **Verkkotiedostot** – Suoraan pilvipalveluista suoratoistettu musiikki
+- **iTunes-musiikki** – Näkyy Sijaintien jälkeen: musiikki iPod-kirjastostasi (pois lukien Apple Music) ryhmiteltyinä kappaleiden, albumien, esittäjien ja muiden mukaan
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albuminäkymä" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Täältä voit yhdistää suosittuihin pilvipalveluihin kuten Dropbox, Google Dr
 
 **Yhteydet**-näyttö sisältää seuraavat osiot:
 
-- **Suosikkitiedostot** – Nopea pääsy kansioihin tai tiedostoihin, jotka olet merkinnyt suosikeiksi nopeaa navigointia varten, erityisen hyödyllinen CarPlayssa.
-- **Äskettäin avatut tiedostot** – Näytä viimeisimmät tiedostot, joita olet käyttänyt yhdistetyistä palveluistasi.
-- **Pilvipalvelut** – Hallitse kaikkia yhdistettyjä pilvipalveluitasi ja paikallisia verkkolevyjä.
+- **Suosikit** (kohdassa **Nopea pääsy**) – Nopea pääsy kansioihin tai tiedostoihin, jotka olet merkinnyt suosikeiksi nopeaa navigointia varten, erityisen hyödyllinen CarPlayssa.
+- **Viimeisimmät** (kohdassa **Nopea pääsy**) – Näytä viimeisimmät tiedostot, joita olet käyttänyt yhdistetyistä palveluistasi.
+- **Pilvitallennus** – Hallitse kaikkia yhdistettyjä pilvipalveluitasi ja paikallisia verkkolevyjä.
 
-Voit yhdistää uusia pilvipalveluita käyttämällä **«Yhdistä pilvipalveluun»** -vaihtoehtoa Yhteydet-päänäytöllä. Yhdistämisen jälkeen voit navigoida kansioissa, selata musiikkikirjastoja ja jopa suoratoistaa tai ladata kappaleita liikkeellä ollessasi. Jos kansio on syvälle sisäkkäistetty, voit **merkitä sen suosikiksi** helppoa pääsyä varten myöhemmin — erityisen hyödyllistä CarPlay-käyttäjille, jotka haluavat nopean navigoinnin.
+Voit yhdistää uusia pilvipalveluita käyttämällä **«Yhdistä pilvitallennus»** -vaihtoehtoa Yhteydet-päänäytöllä. Yhdistämisen jälkeen voit navigoida kansioissa, selata musiikkikirjastoja ja jopa suoratoistaa tai ladata kappaleita liikkeellä ollessasi. Jos kansio on syvälle sisäkkäistetty, voit **merkitä sen suosikiksi** helppoa pääsyä varten myöhemmin — erityisen hyödyllistä CarPlay-käyttäjille, jotka haluavat nopean navigoinnin.
 
 Voit myös käyttää **Wi-Fi Drivea** tai **iTunes-tiedostonjakoa** musiikin tuomiseen tietokoneeltasi langattomasti tai USB:n kautta. Tuki NAS-laitteisiin, ulkoisiin asemiin ja paikallisiin verkkoihin yhdistämiselle antaa sinulle täyden hallinnan musiikin tallennuksesta ja käytöstä.
 
@@ -174,13 +176,13 @@ Saat lisätietoja kaikista tavoista yhdistää ja hallita pilvi- ja verkkokirjas
 
 **Paikalliset tiedostot** -näyttö on järjestetty seuraaviin avainosioihin:
 
-- **Suosikkitiedostot** – Pikakuvakkeet kansioihin tai tiedostoihin, jotka olet merkinnyt suosikeiksi. Erityisen hyödyllinen CarPlaylle tai nopealle pääsylle.
-- **Äskettäin avatut tiedostot** – Kappaleet ja kansiot, jotka olet äskettäin avannut paikallisesta tallennustilasta.
+- **Suosikit** (kohdassa **Nopea pääsy**) – Pikakuvakkeet kansioihin tai tiedostoihin, jotka olet merkinnyt suosikeiksi. Erityisen hyödyllinen CarPlaylle tai nopealle pääsylle.
+- **Viimeisimmät** (kohdassa **Nopea pääsy**) – Kappaleet ja kansiot, jotka olet äskettäin avannut paikallisesta tallennustilasta.
 - **Asiakirjat** – Näyttää kaikki tiedostot ja kansiot sovelluksen sisäisessä Asiakirjat-hakemistossa. Tämä sisältää kohteet, jotka on lisätty pilvilatauksilla, Wi-Fi Drivella, iTunes-tiedostonjaolla tai USB-siirroilla.
 - **Offline-kansiot** – Näyttää kaikki kansiot, jotka olet merkinnyt offline-käyttöön (esim. pilvikansiot, albumit, soittolistat tai artistikokoelmat, jotka on ladattu offline-toistoa varten).
 - **iCloud** – Näyttää iCloud Driven kautta synkronoidun sisällön, varmistaen pääsyn kaikilla laitteilla.
 - **Laitekansiot** – Kansiot, jotka sijaitsevat sovelluksen ulkopuolella iPhonessasi/iPadissasi. Nämä lisätään manuaalisesti järjestelmän tiedostonvalitsimen tai kansioyhteyden kautta.
-- **Äänisoitin** – Välimuistikansio, jota käytetään ristiinhäivytykseen ja suorituskyvyn optimointiin. Voidaan poistaa käytöstä tai tyhjentää asetuksissa.
+- **Toiston välimuisti** – Välimuistikansio, jota käytetään ristiinhäivytykseen ja suorituskyvyn optimointiin. Voidaan poistaa käytöstä tai tyhjentää asetuksissa.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Laitekansiot paikallisissa tiedostoissa" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ Kun avaat kansion, löydät ylhäältä joukon käteviä toimintoja:
 - **Sekoita kaikki** – Lisää samat tiedostot satunnaisessa järjestyksessä.
 - **Jatka toistoa** – Jatka toistoa viimeksi tallennetusta kohdasta, jos se on käytössä sovelluksen asetuksissa.
 
-## Sisällön syvyysrajoitus
+## Navigointirajoitus
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Sisällön syvyysrajoitus" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigointirajoitus" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-CarPlayta käytettäessä saatat kohdata **«Sisällön syvyysrajoitus»** -virheen — erityisesti jos musiikkikirjastossasi on monia syvälle sisäkkäistettyjä kansioita.  
+CarPlayta käytettäessä saatat kohdata **«Navigointirajoitus»**-ilmoituksen — erityisesti jos musiikkikirjastossasi on monia syvälle sisäkkäistettyjä kansioita.  
 Tämä johtuu CarPlay-järjestelmän rajoituksista, joka rajoittaa näytettävien kansiotasojen määrää.
 
 **Kuinka korjata se**
@@ -234,7 +236,7 @@ Voit tarkastella ja hallita toistoa napauttamalla **Nyt toistetaan** -kuvaketta 
 
 - Täydelliset toiston hallintapainikkeet (toista, tauko, seuraava, edellinen)  
 - Kappaleen nimi, artisti ja albumin kansikuva  
-- Toistotilat kuten **Toista uudelleen**, **Sekoita** ja **Toistonopeuden** säätö
+- Toistotilat kuten **Jatkuva toisto**, **Sekoita** ja **Toistonopeuden** säätö
 
 Tämä näyttö pitää sinut kuuntelukokemuksesi hallinnassa ajon aikana — turvallisesti ja tehokkaasti.
 
@@ -247,25 +249,25 @@ Tämä näyttö pitää sinut kuuntelukokemuksesi hallinnassa ajon aikana — tu
 **Asetukset**-osio CarPlay-käyttöliittymässä mahdollistaa sovelluksen toiminnan mukauttamisen ajon aikana. Nämä asetukset auttavat parantamaan suorituskykyä, vähentämään häiriötekijöitä ja tarjoamaan sujuvamman kuuntelukokemuksen.
 
 - **Päivitä näyttö** – Lataa CarPlay-käyttöliittymä uudelleen manuaalisesti ja päivitä kaikki sisältöelementit.
-- **Yleinen** – Määritä olennaiset äänentoiston asetukset:
+- **Toisto** – Määritä olennaiset toiston asetukset:
   - Toistotila
   - Sekoitustila
-  - Äänilähtötila
-  - Tallenna toiston sijainti
-  - Tallenna äänisoittimen tila
+  - Tallenna toistopaikka
+  - Tallenna toistojono
+- **Ääni** – Ääniasetukset, kuten Äänilähtötila, sekä alla kuvatut Äänentaajuuskorjain, Ristihäivytys ja Katkeamaton toisto.
 
-- **Lajittelu** – Säädä sisällön lajittelua CarPlay-valikoissa kuten tiedostot, musiikkikirjasto ja yhteydet.
+- **Lajittele** – Säädä sisällön lajittelua CarPlay-valikoissa kuten tiedostot, musiikkikirjasto ja yhteydet.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lajitteluvaihtoehtojen valikko" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Sisällön latausrajoitus** – Aseta kuinka monta kohdetta näytetään näyttöä kohti. Alhaisemmat rajoitukset parantavat latausnopeutta ja vähentävät vieritystä.
+- **Kohteita sivulla** – Aseta kuinka monta kohdetta näytetään näyttöä kohti. Alhaisemmat rajoitukset parantavat latausnopeutta ja vähentävät vieritystä.
 - **Näytä kuvat** – Vaihda albumikansien ja kuvakkeiden näkyvyyttä. Kuvien poistaminen käytöstä voi parantaa CarPlayn suorituskykyä.
-- **Keskeytä toisto yhdistettäessä** – Keskeyttää äänen automaattisesti CarPlayn yhdistäessä äkillisen kovaäänisen toiston välttämiseksi.
-- **Tiedostojen lataus** – Määritä mikä verkkotyyppi (vain Wi-Fi tai Wi-Fi + mobiilidata) tulisi käyttää pilvitiedostojen lataamisessa.
+- **Jatka laitteen yhdistyessä** – Tämä vaihtoehto on sovelluksessa kohdassa **Asetukset → Äänisoitin → Yleinen**, ei CarPlay-näytöllä. Kytke se pois päältä, jos et halua toiston alkavan automaattisesti CarPlayn yhdistäessä, äkillisen kovaäänisen toiston välttämiseksi.
+- **Tiedoston lataaminen** – Määritä mikä verkkotyyppi (vain Wi-Fi tai Wi-Fi + mobiilidata) tulisi käyttää pilvitiedostojen lataamisessa.
 
-- **Äänitaajuuskorjain**
+- **Äänentaajuuskorjain**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Taajuuskorjaimen määrityspaneeli" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Ota käyttöön sisäänrakennettu äänitaajuuskorjain, säädä taajuuskaistoj
 {{< ls-card title="" subtitle="Taajuuskorjaimen esiasetusluettelo" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Ristiinhäivytystoisto**
+- **Ristihäivytys**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ristiinhäivytystoisto" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Ota käyttöön sisäänrakennettu äänitaajuuskorjain, säädä taajuuskaistoj
 
 Luo sujuvia siirtymiä kappaleiden välille limittämällä yhden kappaleen loppu seuraavan alkuun. Ristiinhäivytyksen kesto on mukautettavissa.
 
-- **Tauoton toisto**
+- **Katkeamaton toisto**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tauoton toisto" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Kyllä. Sekä Evermusic että Flacbox mahdollistavat yhdistämisen pilvipalvelui
 Et. Voit ladata musiikkia pilvipalvelusta offline-toistoa varten. Kun tiedostot on tallennettu paikallisesti iPhoneesi, ne toistuvat CarPlayn kautta ilman internet-yhteyttä.
 {{% /ls-details %}}
 
-{{% ls-details title="Miksi näen Sisällön syvyysrajoitus -virheen CarPlayssa?" closed="true" %}}
+{{% ls-details title="Miksi näen Navigointirajoitus-ilmoituksen CarPlayssa?" closed="true" %}}
 CarPlay rajoittaa näytettävien kansiotasojen määrää. Jos musiikkisi on syvälle sisäkkäistetyissä kansioissa, lisää ne Suosikkeihin, jotta pääset niihin suoraan Suosikit-valikosta CarPlayssa.
 {{% /ls-details %}}
 

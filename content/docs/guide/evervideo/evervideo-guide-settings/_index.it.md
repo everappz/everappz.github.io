@@ -2,12 +2,12 @@
 title: "Impostazioni"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Esplora ogni impostazione di Evervideo — Lettore Media (Picture-in-Picture, decodifica hardware H.264 / HEVC, equalizzatore video, ridimensionamento, rotazione, viewport VR), Audio (equalizzatore, sample rate, canali, IO buffer, modalità mista), Sottotitoli (primario / secondario, font, file esterno, libass), Libreria Media, Gestore File, Wi-Fi Drive, Widget, Personalizzazione, Lingua, Codice d'Accesso, Backup e Ripristino — per iPhone, iPad e Mac."
+description: "Esplora ogni impostazione di Evervideo — Lettore multimediale (equalizzatore video, ridimensionamento, rotazione, modalità di visualizzazione, fotogrammi al secondo), Audio (equalizzatore, sample rate, canali, IO buffer, modalità mista), Sottotitoli (traccia dei sottotitoli, file dei sottotitoli, dimensione del carattere, libass), Libreria, Gestore File, Wi-Fi Drive, Widget, Personalizzazione, Lingua, Codice d'Accesso, Backup e Ripristino — per iPhone, iPad e Mac."
 keywords: [
   "impostazioni Evervideo", "configurazione lettore video", "upgrade premium Evervideo",
   "impostazioni Picture-in-Picture", "impostazioni equalizzatore video",
   "modalità ridimensionamento video", "rotazione video", "decoder hardware iPhone",
-  "impostazioni sottotitoli", "sottotitolo secondario iOS", "impostazioni libass",
+  "impostazioni sottotitoli", "impostazioni libass",
   "file sottotitolo esterno", "font sottotitolo",
   "impostazioni equalizzatore audio", "sample rate output audio",
   "canali output audio", "durata IO buffer", "modalità mista audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-La schermata Impostazioni è il centro di controllo di Evervideo. Da qui puoi eseguire l'upgrade a Premium, configurare i motori video e audio (codec di sistema o FFmpeg), gestire il Picture-in-Picture, impostare i sottotitoli (primario, secondario, libass, file esterni, font), organizzare la libreria media, impostare il gestore file, abilitare i widget della Schermata Home, eseguire il backup dei tuoi dati e accedere alle informazioni di aiuto e legali. Le sezioni sono raggruppate sotto intestazioni: Acquisti e Aggiornamenti, Preferenze app, Aiuto, Legale e Privacy.
+La schermata Impostazioni è il centro di controllo di Evervideo. Da qui puoi eseguire l'upgrade a Premium, configurare i motori video e audio (codec di sistema o FFmpeg), impostare i sottotitoli (traccia dei sottotitoli, file dei sottotitoli, dimensione del carattere, libass), organizzare la libreria media, impostare il gestore file, abilitare i widget della Schermata Home, eseguire il backup dei tuoi dati e accedere alle informazioni di aiuto e legali. Le sezioni sono raggruppate sotto intestazioni: Acquisti e Aggiornamenti, Preferenze app, Aiuto, Feedback e altro, Legale e Privacy.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Schermata Principale Impostazioni Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -44,19 +44,15 @@ Aggiorna l'applicazione alla versione Premium per rimuovere tutti i limiti. La v
 
 Gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac usando **iCloud** per sincronizzare queste informazioni. Se hai Premium sul tuo dispositivo iOS, assicurati di avere l'ultima versione installata e che iCloud sia abilitato. Avvia l'app su iOS e attendi un minuto che le informazioni sull'acquisto vengano caricate su iCloud, poi avvia la versione Mac — Premium dovrebbe attivarsi automaticamente.
 
-Puoi anche toccare il pulsante **Ripristina Acquisti** nelle impostazioni dell'app. Assicurati di avere una connessione internet e di aver effettuato l'accesso allo stesso account iCloud e App Store su entrambi i dispositivi.
+Puoi anche toccare il pulsante **Ripristinare acquisti** nelle impostazioni dell'app. Assicurati di avere una connessione internet e di aver effettuato l'accesso allo stesso account iCloud e App Store su entrambi i dispositivi.
 
 ## Ripristina Acquisti su un Nuovo Dispositivo
 
-Per ripristinare il tuo acquisto su un nuovo dispositivo, usa il menu **Acquisti → Ripristina Acquisti**. Vedrai l'elenco dei tuoi acquisti. Se non li vedi tutti, conferma che il dispositivo sia connesso allo stesso Apple ID utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
+Per ripristinare il tuo acquisto su un nuovo dispositivo, usa il menu **Acquisti → Ripristinare acquisti**. Vedrai l'elenco dei tuoi acquisti. Se non li vedi tutti, conferma che il dispositivo sia connesso allo stesso Apple ID utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Acquisti Evervideo nelle Impostazioni" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
-
-## Prova Premium Gratis
-
-Puoi eseguire l'upgrade alla versione Premium gratuitamente, per un periodo limitato, utilizzando questo menu. Basta guardare una pubblicità o parlare ai tuoi amici dell'app.
 
 ## Aggiornamento Software
 
@@ -66,7 +62,7 @@ Tocca **Aggiornamento Software** per verificare se è disponibile una versione p
 
 Questo menu è disponibile dopo il rilascio di una nuova versione. Mostra un riepilogo delle modifiche e delle nuove funzionalità nell'aggiornamento più recente.
 
-## Lettore
+## Lettore multimediale
 
 Tutto ciò che riguarda la riproduzione è qui — audio, video, sottotitoli, dispositivi, personalizzazione, cache e timer di stop.
 
@@ -74,29 +70,25 @@ Tutto ciò che riguarda la riproduzione è qui — audio, video, sottotitoli, di
 
 Queste impostazioni coprono gli aspetti fondamentali del lettore.
 
-- **Modalità Ripetizione** — scegli come si comporta il lettore quando un video termina:
-  - **Ripeti Tutto** — riproduce ogni video nella tua coda.
-  - **Ripeti Uno** — ripete solo il video corrente.
-  - **Stop Ripetizione** — mette in pausa quando il video corrente termina.
-  - **Nessuna Ripetizione** — riproduce la coda una volta senza ripetere.
-- **Modalità Casuale** — randomizza l'ordine dei video nella tua coda (**On** o **Off**).
-- **Salva Posizione di Riproduzione** — salva e ripristina la posizione di riproduzione per i video nella tua libreria.
-- **Salva Stato Lettore** — preserva lo stato del lettore prima di chiudere l'app, così puoi riprendere da dove hai lasciato.
+- **Ripetere** — scegli come si comporta il lettore quando un video termina:
+  - **Tutti** — riproduce ogni video nella tua coda.
+  - **Uno** — ripete solo il video corrente.
+  - **Fermare** — la riproduzione si ferma quando la coda termina.
+  - **Disattivato** — nessun video nella coda viene ripetuto.
+- **Riproduzione casuale** — randomizza l'ordine dei video nella tua coda (**Attivato** o **Disattivato**).
+- **Salvare la posizione di riproduzione** — salva e ripristina la posizione di riproduzione per i video nella tua libreria.
+- **Salvare la coda di riproduzione** — salva la coda di riproduzione prima di chiudere l'app; tocca il pulsante di riproduzione per ripristinare l'ultima coda salvata.
 
 ### Video
 
 Configura come Evervideo decodifica e renderizza il video.
 
-- **Decodifica Hardware H.264** — attiva / disattiva la decodifica AVC con accelerazione hardware. Usa quando le prestazioni della batteria e termiche sono importanti; disattiva per compatibilità con profili esotici.
-- **Decodifica Hardware H.265 (HEVC)** — uguale per HEVC. iPhone, iPad e Mac moderni decodificano HEVC in modo efficiente.
-- **Formato Pixel Preferito** — scegli il formato pixel che il lettore presenta al renderer (i valori predefiniti sono ottimizzati per il dispositivo).
-- **FPS Preferiti** — imposta un FPS di riproduzione target. Utile per abbinare una frequenza di aggiornamento specifica del monitor.
-- **Modalità Ridimensionamento Video** — Adatta / Riempi / Allunga / Originale. Determina come l'immagine riempie l'area di visualizzazione.
-- **Modalità Visualizzazione Video** (iOS / iPadOS) — come il video viene presentato nella vista lettore.
-- **Rotazione Video** — ruota manualmente l'immagine 0° / 90° / 180° / 270° (utile per i video registrati con orientamento errato).
+- **Traccia video** — scegli lo stream video quando un file ne ha più di uno.
+- **Frequenza fotogrammi preferita** — imposta un FPS di riproduzione target. Utile per abbinare una frequenza di aggiornamento specifica del monitor.
+- **Modalità di ridimensionamento video** — Adattare allo schermo / Riempire schermo / Espandere per riempire. Determina come l'immagine riempie l'area di visualizzazione.
+- **Modalità di visualizzazione video** (iOS / iPadOS) — **Modalità standard**, **Modalità VR** per i video a 360° (ruotando il dispositivo cambia l'angolo di visione) o **Modalità VR Box** per un visore VR (schermo diviso).
+- **Modalità di rotazione video** — ruota manualmente l'immagine 0° / 90° / 180° / 270° o capovolgila (utile per i video registrati con orientamento errato).
 - **Equalizzatore Video** — regola luminosità, contrasto, saturazione e tonalità con anteprima in tempo reale. I preset personalizzati possono essere **esportati e importati**.
-- **Viewport VR** (iOS / iPadOS) — per video sferici a 360°. Trascina per guardarsi intorno, pizzica per ingrandire.
-- **Picture-in-Picture (PiP)** (iOS / iPadOS) — abilita il supporto PiP; l'app passa a una finestra lettore mobile quando si mette l'app in background o si tocca il pulsante PiP.
 
 ### Audio
 
@@ -104,18 +96,18 @@ Configura la riproduzione audio e l'output.
 
 - **Traccia Audio** — scegli lo stream audio quando un video ne ha più di uno (commento, doppiaggio, ecc.).
 - **Equalizzatore Audio** — EQ a 10 bande con preset e preamplificatore. I preset personalizzati possono essere esportati / importati.
-- **Sample Rate Output Audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Utile con DAC esterni.
-- **Numero di Canali Output Audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS e altri.
+- **Frequenza di campionamento dell'uscita audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Utile con DAC esterni.
+- **Numero di canali di uscita audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS e altri.
 - **Durata IO Buffer Output Audio Preferita** — il valore tipico per la riproduzione hi-res a bassa latenza è intorno a 5 ms (0,005 s). Regola per il tuo hardware.
-- **Modalità Output Audio** (solo iOS) — la modalità mista consente all'audio di Evervideo di mescolarsi con altre app.
+- **Modalità di uscita audio** (solo iOS) — la modalità mista consente all'audio di Evervideo di mescolarsi con altre app.
 
 ### Sottotitoli
 
 Evervideo include un supporto completo per i sottotitoli.
 
-- **Traccia Sottotitoli** — scegli tra le tracce di sottotitoli incorporate nel file.
-- **File Sottotitolo Esterno** — carica un file `.srt`, `.vtt`, `.ass` o `.ssa` esterno dal tuo dispositivo o da qualsiasi servizio cloud connesso.
-- **Font** — scegli un font per la traccia dei sottotitoli primaria.
+- **Traccia dei sottotitoli** — scegli tra le tracce di sottotitoli incorporate nel file.
+- **File dei sottotitoli** — carica un file `.srt`, `.vtt`, `.ass` o `.ssa` esterno dal tuo dispositivo o da qualsiasi servizio cloud connesso.
+- **Dimensione del carattere dei sottotitoli** — scegli la dimensione del carattere usata per visualizzare i sottotitoli.
 
 ### Dispositivi (Solo iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Scegli un dispositivo **AirPlay** o **Google Chromecast** per l'output video.
 
 ### Personalizzazione
 
-- **Stile Layout Lettore** — Minimalista (predefinito per Evervideo), Inferiore, Antico, Classico e altri.
-- **Azioni Schermata Principale** — scegli quali pulsanti compaiono sulla schermata principale del lettore.
-- **Controlli Schermata di Blocco** — Tempo di Salto, Aggiungi Segnalibro, Aggiungi ai Preferiti.
-- **Intervalli di Tempo di Salto** — scegli l'intervallo di tempo per i pulsanti di salto (5 s, 10 s, 15 s, 30 s, ecc.).
-- **Stile Scorrimento Copertine Album** — stile di scorrimento preferito per le copertine.
-- **Elementi Aggiuntivi** — Informazioni Formato Audio, Cursore Volume.
+- **Stile dello schermo del lettore multimediale** — Stile allineato in basso (predefinito per Evervideo), Stile allineato in alto, Stile centrato e Stile minimale.
+- **Azioni sulla schermata principale** — scegli quali pulsanti compaiono sulla schermata principale del lettore.
+- **Controlli di riproduzione sulla schermata di blocco** — Saltare in avanti / indietro nel tempo, Aggiungi Segnalibro, Aggiungi ai Preferiti e altro.
+- **Saltare in avanti nel tempo** / **Saltare indietro nel tempo** — scegli l'**Intervallo di tempo** per i pulsanti di salto (5 s, 10 s, 15 s, 30 s, ecc.).
 
 ### Caricamento File
 
-Configura come i dati video vengono trasmessi dalla rete.
+Configura come i dati video vengono trasmessi dalla rete. Questa sezione si trova in **Generale**.
 
 - **Tipo di Rete** — solo Wi-Fi, o Wi-Fi + Cellulare.
-- **Tempo di Precaricamento** — lunghezza del buffer per una riproduzione più fluida su reti lente.
+- **Tempo di pre-caricamento** — lunghezza del buffer per una riproduzione più fluida su reti lente.
 - **Usa URL Diretto** — quando supportato, usa un URL diretto per un caricamento più veloce.
 
 ### Cache di Riproduzione
@@ -146,15 +136,15 @@ I video nella coda del lettore vengono scaricati automaticamente per garantire u
 
 Attiva un timer per fermare automaticamente la riproduzione dopo un periodo specificato. Tocca l'icona di configurazione per la **modalità precisa** con granularità minuto per minuto.
 
-## Libreria Media
+## Libreria
 
 Gestisci sincronizzazione automatica, metadati, copertine album, playlist, recenti e preferiti.
 
-### Lettura Metadati
+### Scansione dei metadati
 
-Quando aggiungi video alla libreria, il lettore di metadati li scansiona in background e li organizza per Album e Genere. Puoi regolare la velocità di scansione, disabilitare il lettore, o attivare una riscansione completa con **Ricarica Metadati**. **Normalizza Codifica Metadati** corregge automaticamente le codifiche dei caratteri corrotte (comune con file da PC Windows).
+Quando aggiungi video alla libreria, il lettore di metadati li scansiona in background e li organizza per Album e Genere. Puoi regolare la velocità di scansione, disabilitare il lettore, o attivare una riscansione completa con **Ricaricare i metadati**. **Normalizzare la codifica dei metadati** corregge automaticamente le codifiche dei caratteri corrotte (comune con file da PC Windows).
 
-### Sincronizzazione Online
+### Scansione dell'archiviazione cloud
 
 Aggiungi automaticamente video da servizi cloud connessi e server multimediali alla tua libreria. Scegli quali cartelle scansionare, configura la frequenza di sincronizzazione e avvia / interrompi la sincronizzazione manualmente. La sincronizzazione online funziona solo mentre l'app è attiva — per librerie grandi, usa la versione desktop e poi trasferisci la libreria sincronizzata con **Backup e Ripristino**.
 
@@ -164,16 +154,16 @@ Quando contrassegni una cartella cloud come disponibile offline, appare in **Fil
 
 ### Personalizzazione
 
-- **Stile Schermata Libreria Media** — Menu Normale, Menu Raggruppato, Menu a Schede.
-- Attiva/disattiva la visualizzazione di grandi copertine album nelle schermate di dettaglio.
+- **Stile della schermata Libreria** — Menu semplice o Menu a schede.
+- **Mostrare le copertine degli album** — attiva/disattiva la visualizzazione di grandi copertine album nelle schermate di dettaglio.
 
-### Copertine Album
+### Copertine degli album
 
 - **Tipo di Rete** — Wi-Fi o Wi-Fi + Cellulare.
-- **Carica Copertine Album per File Online** — recupera le copertine incorporate dai file cloud (usa dati extra).
+- **Caricare copertine degli album per file online** — recupera le copertine incorporate dai file cloud (usa dati extra).
 - **Cerca nella Cartella** — usa immagini JPEG / PNG nella stessa cartella quando un video non ha una copertina incorporata.
-- **Qualità Copertina** — regola la risoluzione alla quale le copertine vengono memorizzate nella cache.
-- **Mostra nella Cartella** / **Elimina Tutto** — gestisci la cache delle copertine.
+- **Qualità** — regola la risoluzione alla quale le copertine vengono memorizzate nella cache.
+- **Mostrare nella cartella** / **Eliminare tutto** — gestisci la cache delle copertine.
 
 ### Playlist
 
@@ -185,13 +175,13 @@ Gestisci l'elenco dei video riprodotti di recente — cambia la dimensione, elim
 
 ### Preferiti
 
-- **Modifica Simultanea** — specchia i preferiti tra la libreria media e la sezione file.
+- **Modifica simultanea** — specchia i preferiti tra la libreria e la sezione file.
 - **Elimina Lista** — svuota l'elenco dei preferiti.
-- **Esporta Lista Brani** — esporta i preferiti come M3U / CSV / TXT.
+- **Esportare elenco** — esporta i preferiti come M3U / CSV / TXT.
 
-### Elimina Libreria Media
+### Eliminare la libreria
 
-Cancella il database della libreria media. I tuoi file video e audio nell'archiviazione rimangono intatti.
+Cancella il database della libreria. I tuoi file video e audio nell'archiviazione rimangono intatti.
 
 ## Codice d'Accesso
 
@@ -201,18 +191,18 @@ Proteggi Evervideo con un **codice d'accesso numerico a 4 cifre**. Quando abilit
 
 Controlla come i file vengono trasferiti, archiviati e visualizzati in anteprima.
 
-- **Trasferimenti File** — preferenza di rete (solo Wi-Fi o Wi-Fi + Cellulare).
-- **Numero Massimo di Attività Parallele** — imposta il numero di thread di download paralleli.
+- **Tipo di rete per i trasferimenti di file** — solo Wi-Fi o Wi-Fi e dati cellulari.
+- **Limite di trasferimenti di file paralleli** — imposta il numero di thread di download paralleli.
 - **Attività di Trasferimento File** — visualizza upload e download attualmente attivi.
 - **Trasferimenti in Background** — consenti i download mentre l'app è in background.
 - **Salva File Scaricati In** — directory di download predefinita.
 - **Cartelle Offline Sincronizzate** — gestisci le cartelle in modalità offline.
-- **Intervallo di Tempo** — con quale frequenza le cartelle offline vengono controllate per le modifiche.
-- **Mostra Nomi File Completi** — mostra le estensioni nel gestore file.
-- **Modifica File Online** — disabilita per passare alla modalità di sola lettura per i servizi cloud connessi.
-- **Copia File all'Apertura** — come gestire i file importati da altre app.
-- **Miniature per File** — gestisci le miniature file generate.
-- **Elimina File Temporanei** — svuota la cartella cache dell'applicazione.
+- **Intervallo di sincronizzazione delle cartelle offline** — con quale frequenza le cartelle offline vengono controllate per le modifiche.
+- **Mostrare tutte le estensioni dei nomi file** — mostra le estensioni nel gestore file.
+- **Modificare file online** — disabilita per passare alla modalità di sola lettura per i servizi cloud connessi.
+- **All'apertura di file esterni in questa app** — scegli **Copiare sempre i file all'apertura** o **Non copiare file all'apertura**.
+- **Archiviazione delle miniature** — gestisci le miniature file generate.
+- **File temporanei** — tocca **Eliminare tutto** per svuotare la cartella cache dell'applicazione.
 
 ## Wi-Fi Drive
 
@@ -229,22 +219,19 @@ Puoi aggiungere widget Evervideo tenendo premuto la tua Schermata Home o Scherma
 Personalizza l'interfaccia utente secondo le tue preferenze.
 
 - **Icona Applicazione** — icona alternativa della Schermata Home (Premium).
-- **Schema Colori** — Scuro, Chiaro o Predefinito (segue l'aspetto del sistema).
-- **Stile Sfondo** — Copertina Album Sfocata o colore solido.
-- **Aspetto degli Elementi nell'Elenco** — regola automaticamente l'altezza delle righe; mostra miniature più piccole.
-- **Limite Caricamento Contenuto** — attiva / disattiva la paginazione.
-- **Stile Schermata File** — Menu Normale o Menu Raggruppato.
-- **Stile Schermata Libreria Media** — Menu Normale / Raggruppato / a Schede.
-- **Stile Schermata Lettore** — Minimalista / Inferiore / Antico / Classico.
+- **Combinazione di colori** — Scuro, Chiaro o Predefinito (segue l'aspetto del sistema).
+- **Elementi per pagina** — attiva / disattiva la paginazione.
+- **Stile della schermata Libreria** — spostato in **Libreria → Personalizzazione** (Menu semplice / a schede).
+- **Stile dello schermo del lettore multimediale** — spostato in **Lettore multimediale → Personalizzazione** (Stile allineato in basso / allineato in alto / centrato / minimale).
 - **Stile Menu Contestuale** — menu di sistema o stile pannello inferiore.
 
 ## Finestra
 
-Disponibile su Mac e Catalyst. Configura le preferenze relative alla finestra come la dimensione predefinita e il comportamento all'avvio.
+Configura le preferenze relative alla finestra: apri una **Nuova finestra** sui dispositivi che supportano più finestre e (su iPhone e iPad) imposta il comportamento del **Blocco automatico**.
 
-## Schermo
+## Impedire il blocco dello schermo
 
-Scegli se lo schermo deve rimanere attivo mentre stai usando l'applicazione.
+In **Finestra → Blocco automatico** (iPhone e iPad), attiva **Impedire il blocco dello schermo** per mantenere lo schermo attivo mentre stai usando l'applicazione.
 
 ## Accessibilità
 
@@ -280,7 +267,7 @@ Invia il tuo feedback al nostro team di supporto direttamente dall'app, con info
 
 Condividi Evervideo con i tuoi amici per diffondere la notizia.
 
-## Scopri Altre App
+## Scopri altre app
 
 Esplora altre app di Everappz.
 
@@ -291,10 +278,6 @@ Leggi i termini e le condizioni prima di utilizzare l'applicazione.
 ## Informativa sulla Privacy
 
 Leggi l'informativa sulla privacy per comprendere le nostre pratiche di gestione dei dati.
-
-## Analisi e Raccolta Dati
-
-Controlla quali servizi sono abilitati per analisi e raccolta dati e disattiva quelli che non desideri.
 
 ## Note Legali
 

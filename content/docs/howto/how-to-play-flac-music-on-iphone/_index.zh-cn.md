@@ -71,11 +71,11 @@ Flacbox专为在意音质的人打造,而不仅仅是随意播放:
 
 ## 三种音频引擎,包括BASS引擎
 
-你可以在设置,然后音频播放器,再到音频编解码器中选择播放引擎:
+你可以在设置,然后音频播放器,然后通用,再到播放引擎中选择播放引擎:
 
-- **System Codec + FFmpeg** — 最大程度的兼容性和稳定性。
-- **FFmpeg** — 强制使用FFmpeg路径,可解锁音调校正和自定义输出采样率。
-- **BASS™引擎** — 在[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)中加入的专业播放核心。它可解锁实时音频效果、DSP处理器、音乐可视化工具、Tracker和MOD播放以及高质量重采样。它还增加了独立的音调控制(±60 semitones)和速度控制(0.1× to 4×)。
+- **标准** — 最大程度的兼容性和稳定性。
+- **通用** — 强制使用FFmpeg路径,可解锁音调校正和自定义输出采样率。
+- **音效** — 在[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer)中加入的BASS™专业播放核心。它可解锁实时音频效果、DSP处理器、音乐可视化工具、Tracker和MOD播放以及高质量重采样。它还增加了独立的音调控制(±60 semitones)和速度控制(0.1× to 4×)。
 
 ## 10段均衡器、低音增强与前置放大
 
@@ -89,10 +89,10 @@ Flacbox包含一个10段图形均衡器,带有类似iPod的预设,如Acoustic、
 
 当BASS引擎开启时,你可以获得十一种实时效果,可在音乐播放时叠加和调整。任何内容都不会被重新编码,关闭某个效果会立即恢复原始声音:
 
-- **混响** — 从小房间到大教堂。
-- **延迟与多重回声** — 从紧凑的slapback到悠长的氛围余韵。
-- **交叉馈送** — 混合立体声声道,使耳机在硬声像混音上听起来更像真实的扬声器。
-- **压缩器** — 均衡响亮和安静的部分,非常适合车内或健身房。
+- **Reverb** — 从小房间到大教堂。
+- **Delay 与 multi-tap echo** — 从紧凑的slapback到悠长的氛围余韵。
+- **Crossfeed** — 混合立体声声道,使耳机在硬声像混音上听起来更像真实的扬声器。
+- **Compressor** — 均衡响亮和安静的部分,非常适合车内或健身房。
 - **Chorus、Flanger、Phaser、Auto-Wah、Distortion和Stereo Rotation** — 富有创意的调制与音色效果。
 
 Flacbox还具备基于广播级EBU R128响度标准的自动音量平衡功能。专辑和随机播放列表会以稳定的音量播放,因此你不必总是去调整音量。它自带Light、Standard、Strong和Night预设。

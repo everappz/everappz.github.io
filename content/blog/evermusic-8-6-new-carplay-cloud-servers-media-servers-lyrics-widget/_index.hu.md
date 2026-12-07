@@ -14,53 +14,53 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Röviden:** Az [Evermusic 8.6](/products/evermusic) jelentős frissítés iPhone-ra, iPadre és Macre. A CarPlay alapjaitól újraépült — gyors rendezés, több színséma, újratervezett Most játszik képernyő, teljes lejátszási sor nézete és gyors betűindex-görgetés. A kiadás több mint 10 új kapcsolatot ad hozzá — **Plex**, **Jellyfin**, **Emby**, **Subsonic**, **Navidrome**, **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** —, valamint **FTP**, **SFTP** és **NFS** protokollokat. Egy új **kezdőképernyős szinkronizált dalszöveg-widget** időhöz igazított dalszövegeket mutat, miközben hallgatsz. A Wi-Fi Drive új felületet, kiválasztási módot és gyorsabb feltöltési sort kapott. Az egész app frissült a **Liquid Glass** dizájnra, és a kínai szerverekről, mint a **Baidu Netdisk (百度网盘)** és az **Aliyun Drive (阿里云盘)**, történő streaming megbízhatóbb.
+**Röviden:** Az [Evermusic 8.6](/products/evermusic) jelentős frissítés iPhone-ra, iPadre és Macre. A CarPlay alapjaitól újraépült — gyors rendezés, több színséma, újratervezett Most játszik képernyő, teljes lejátszási sor nézete és gyors betűindex-görgetés. A kiadás több mint 10 új kapcsolatot ad hozzá — **Plex**, **Jellyfin**, **Emby**, **Subsonic**, **Navidrome**, **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** —, valamint **FTP**, **SFTP** és **NFS** protokollokat. Egy új **kezdőképernyős szinkronizált dalszöveg-widget** időhöz igazított dalszövegeket mutat, miközben zenét hallgat. A Wi-Fi Drive új felületet, kiválasztási módot és gyorsabb feltöltési sort kapott. Az egész app frissült a **Liquid Glass** dizájnra, és a kínai szerverekről, mint a **Baidu Netdisk (百度网盘)** és az **Aliyun Drive (阿里云盘)**, történő streaming megbízhatóbb.
 
 ---
 
-## Sziasztok!
+## Kedves Felhasználók!
 
 Az Evermusic 8.6 elérhető letöltésre. Ez az egyik legnagyobb frissítés, amit valaha kiadtunk: teljesen újratervezett CarPlay-élmény, több mint tíz új felhő- és szerverintegráció, vadonatúj szinkronizált dalszöveg-widget a kezdőképernyőre és frissített Liquid Glass felület az egész alkalmazásban.
 
-[Töltsd le az Evermusic 8.6-ot az App Store-ból](https://apps.apple.com/app/evermusic-offline-music-player/id885367198), vagy frissíts a jelenlegi verziódról.
+[Töltse le az Evermusic 8.6-ot az App Store-ból](https://apps.apple.com/app/evermusic-offline-music-player/id885367198), vagy frissítsen a jelenlegi verziójáról.
 
 ## Teljesen új CarPlay-élmény
 
 Az Evermusicot az **Apple CarPlay**-hez teljesen újraépítettük. Az eredmény gyorsabb, simább és sokkal könnyebben használható kormány mögött.
 
-- **Gyors rendezés** — találj meg bármilyen számot másodpercek alatt albumokban, előadókban, lejátszási listákban és mappákban.
-- **Több színséma** — válassz olyan témát, ami illik a műszerfalhoz vagy az autó belső világításához.
+- **Gyors rendezés** — találjon meg bármilyen számot másodpercek alatt albumokban, előadókban, lejátszási listákban és mappákban.
+- **Több színséma** — válasszon olyan témát, ami illik a műszerfalhoz vagy az autó belső világításához.
 - **Újratervezett Most játszik képernyő** — nagyobb borító, érthetőbb vezérlők és új lejátszási műveletek egyetlen koppintással.
-- **Teljes lejátszási sor egy pillantásra** — lásd, mi következik anélkül, hogy elhagynád az aktuális képernyőt.
-- **Gyors betűindex-görgetés** — ugorj át hatalmas könyvtárakon (10 000+ szám) végtelen görgetés nélkül.
+- **Teljes lejátszási sor egy pillantásra** — lássa, mi következik anélkül, hogy elhagyná az aktuális képernyőt.
+- **Gyors betűindex-görgetés** — ugorjon át hatalmas könyvtárakon (10 000+ szám) végtelen görgetés nélkül.
 - **Simább tartalombetöltés** — nincs többé fagyás nagy mappák, felhőkönyvtárak vagy médiaszerver-könyvtárak megnyitásakor.
 
-Ha vezetés közben felhőből streamelsz zenét — Dropbox, Google Drive, OneDrive, iCloud Drive, [Plex](#media-servers), [Jellyfin](#media-servers) és mások —, az új CarPlay-élmény miatt minden úgy érződik, mintha az autóhoz natív lenne.
+Ha vezetés közben felhőből streamel zenét — Dropbox, Google Drive, OneDrive, iCloud Drive, [Plex](#media-servers), [Jellyfin](#media-servers) és mások —, az új CarPlay-élmény miatt minden úgy érződik, mintha az autóhoz natív lenne.
 
 ## 10+ új felhő-, NAS- és szerverintegráció
 
-Az Evermusic 8.6 kiterjeszti azt, ami a "zenei könyvtáradnak" számít. Akár megbízható felhőben, otthoni NAS-on vagy saját üzemeltetésű médiaszerveren tárolod a hangfájlokat, az Evermusic mostantól közvetlenül onnan tud streamelni — szinkronizálás vagy export nélkül.
+Az Evermusic 8.6 kiterjeszti azt, ami a "zenei könyvtárának" számít. Akár megbízható felhőben, otthoni NAS-on vagy saját üzemeltetésű médiaszerveren tárolja a hangfájlokat, az Evermusic mostantól közvetlenül onnan tud streamelni — szinkronizálás vagy export nélkül.
 
 ### Adatvédelmi fókuszú felhők: Internxt és Proton Drive
 
-Ha fontos számodra a végpontok közötti titkosítás és a zero-knowledge tárolás, két, az adatvédelmi-elsődleges felhők közül a legtekintélyesebb név mostantól natívan elérhető az Evermusicban:
+Ha fontos Önnek a végpontok közötti titkosítás és a zero-knowledge tárolás, két, az adatvédelmi-elsődleges felhők közül a legtekintélyesebb név mostantól natívan elérhető az Evermusicban:
 
 - **Internxt** — nyílt forráskódú, posztkvantum titkosítású, GDPR-kompatibilis spanyol felhő. Ingyenes szint elérhető.
 - **Proton Drive** — végpontok közötti titkosítású tároló a Proton Mail és a Proton VPN készítőitől, svájci központtal. Ingyenes szint elérhető, fizetős csomagok nagyobb könyvtárakhoz.
 
-Csatlakozz egyszer, és a zenéd a titkosított alagúton keresztül halad — az Evermusic soha nem látja az adataidat sima szövegben, és a szolgáltató szervere sem.
+Csatlakozzon egyszer, és zenéje a titkosított alagúton keresztül halad — az Evermusic soha nem látja az adatait sima szövegben, és a szolgáltató szervere sem.
 
 ### Saját üzemeltetésű tárhely: QNAP, Nextcloud, Amazon S3
 
 Olyan felhasználóknak, akik saját infrastruktúrát üzemeltetnek:
 
 - **QNAP** — natív API-kapcsolat QNAP NAS-eszközökhöz a gyors és megbízható lejátszáshoz helyi Wi-Fin vagy távolról.
-- **Nextcloud** — csatlakozz bármilyen Nextcloud-példányhoz, akár saját üzemeltetésű, akár felügyelt. Kiváló, ha már átálltál a Google Drive-ról vagy Dropboxról adatvédelmi okokból.
-- **Amazon S3** — irányítsd az Evermusicot bármely S3-tárolóra (vagy S3-kompatibilis tárolóra, mint a Backblaze B2, Wasabi, MinIO, Cloudflare R2), és streameld a kollekciódat közvetlenül.
+- **Nextcloud** — csatlakozzon bármilyen Nextcloud-példányhoz, akár saját üzemeltetésű, akár felügyelt. Kiváló, ha már átállt a Google Drive-ról vagy Dropboxról adatvédelmi okokból.
+- **Amazon S3** — irányítsa az Evermusicot bármely S3-tárolóra (vagy S3-kompatibilis tárolóra, mint a Backblaze B2, Wasabi, MinIO, Cloudflare R2), és streamelje a kollekcióját közvetlenül.
 
 ### <a id="media-servers"></a>Médiaszerverek: Plex, Subsonic, Navidrome, Jellyfin, Emby
 
-Ez a saját üzemeltetésű zene rajongóinak a legnagyobb újdonsága. Az Evermusic 8.6 első osztályú klienssé teszi az iPhone-odat, iPadedet vagy Macedet a legnépszerűbb nyílt forráskódú és freemium médiaszerverekhez:
+Ez a saját üzemeltetésű zene rajongóinak a legnagyobb újdonsága. Az Evermusic 8.6 első osztályú klienssé teszi iPhone-ját, iPadjét vagy Macjét a legnépszerűbb nyílt forráskódú és freemium médiaszerverekhez:
 
 - **Plex** — A Plex Media Server **ingyenesen** letölthető és futtatható. A **Plex Pass** előfizetés opcionális, és olyan funkciókat nyit meg, mint a mobilszinkron, a hardveres átkódolás és az élő tévé. Az Evermusic ingyenes és Plex Pass könyvtárakkal is működik.
 - **Subsonic** — az eredeti saját üzemeltetésű zenei streaming szerver. A hivatalos Subsonic szerver **fizetős** (1 $/hó a 30 napos próbaidőszak után), de az Evermusic a Subsonic API-t több tucat kompatibilis szerverrel is használja.
@@ -68,51 +68,51 @@ Ez a saját üzemeltetésű zene rajongóinak a legnagyobb újdonsága. Az Everm
 - **Jellyfin** — **teljesen ingyenes és nyílt forráskódú** médiaszerver (az Emby közösségi forkja). Kezeli a zenét, filmeket, tévét, könyveket és hangoskönyveket. Nincsenek fiókok, telemetria, előfizetések.
 - **Emby** — **freemium** médiaszerver. Az alap szerver ingyenes; az **Emby Premiere** egyszeri vagy éves vásárlás, ami megnyitja a mobilalkalmazásokat, az offline szinkront, a Cinema módot és továbbiakat. Az Evermusic ingyenes és Premiere könyvtárakhoz is csatlakozik.
 
-Akármilyen szervert futtatsz, az Evermusic streamingben elérhetővé teszi a teljes könyvtáradat — albumok, előadók, lejátszási listák, műfajok és beágyazott borítók — offline gyorsítótárral, gapless és crossfade lejátszással, 10 sávos hangszínszabályzóval, AirPlayjel, Chromecast-tel és **CarPlay-jel**. A szervered tárolja a hallgatási előzményeket; az Evermusic tiszteletben tartja azokat.
+Akármilyen szervert futtat, az Evermusic streamingben elérhetővé teszi a teljes könyvtárát — albumok, előadók, lejátszási listák, műfajok és beágyazott borítók — offline gyorsítótárral, gapless és crossfade lejátszással, 10 sávos hangszínszabályzóval, AirPlayjel, Chromecast-tel és **CarPlay-jel**. Az Ön szervere tárolja a hallgatási előzményeket; az Evermusic tiszteletben tartja azokat.
 
 ### Új hálózati protokollok: FTP, SFTP, NFS
 
 Egyedi szervert, otthoni laboratóriumot vagy csiszolt mobilalkalmazás nélküli általános NAS-t használóknak az Evermusic 8.6 három klasszikus protokollt ad hozzá:
 
-- **SFTP (SSH File Transfer Protocol)** — a megfelelő válasz a **biztonságos távoli streamingre saját szerverről**. Az SFTP az SSH-n fut, így a teljes átvitel (hitelesítés és audioadat) titkosított. Ha van VPS-ed, dedikált szervered vagy otthoni Linux géped SSH-hozzáféréssel, oda dobhatsz egy zenei mappát, és a nyílt interneten keresztül streamelhetsz anélkül, hogy bármi mást felfednél. Támogatja a jelszó és a kulcs alapú hitelesítést is.
-- **FTP** — a fájlátvitel régóta bevált szabványa. Hasznos, ha az **otthoni NAS-od** (régebbi Synology, ASUS, D-Link, TerraMaster vagy általános dobozok) FTP-szervert kínál, de nincs natív API-integrációja. A legjobb a helyi hálózaton belül használni.
+- **SFTP (SSH File Transfer Protocol)** — a megfelelő válasz a **biztonságos távoli streamingre saját szerverről**. Az SFTP az SSH-n fut, így a teljes átvitel (hitelesítés és audioadat) titkosított. Ha van VPS-e, dedikált szervere vagy otthoni Linux gépe SSH-hozzáféréssel, oda tehet egy zenei mappát, és a nyílt interneten keresztül streamelhet anélkül, hogy bármi mást felfedne. Támogatja a jelszó és a kulcs alapú hitelesítést is.
+- **FTP** — a fájlátvitel régóta bevált szabványa. Hasznos, ha az **otthoni NAS-a** (régebbi Synology, ASUS, D-Link, TerraMaster vagy általános dobozok) FTP-szervert kínál, de nincs natív API-integrációja. A legjobb a helyi hálózaton belül használni.
 - **NFS (Network File System)** — a Linux és a legtöbb NAS de facto megosztási protokollja. Az NFS-megosztások általánosak otthoni laboratóriumokban és kis céges hálózatokban; az Evermusic mostantól csatlakoztatja és közvetlenül streameli őket. Kisebb a többletköltség, mint az SMB-é ugyanazon hardveren.
 
-> **Tipp:** Az SFTP a kívánt protokoll a nyílt internetre történő streaminghez. Az FTP-t és az NFS-t a legjobb a helyi hálózaton belül használni — ne tedd ki őket az internetnek, hacsak nem csomagolod őket VPN-be.
+> **Tipp:** Az SFTP a kívánt protokoll a nyílt internetre történő streaminghez. Az FTP-t és az NFS-t a legjobb a helyi hálózaton belül használni — ne tegye ki őket az internetnek, hacsak nem csomagolja őket VPN-be.
 
 ## Wi-Fi Drive: új felület és gyorsabb feltöltések
 
-A [**Wi-Fi Drive**](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/) az Evermusic beépített funkciója a **zene vezeték nélküli átviteléhez számítógépről iPhone-ra vagy iPadre — iTunes, kábel és felhőfiók nélkül**. Mindkét eszköznek ugyanazon a Wi-Fi-hálózaton kell lennie. Elindítod a szervert az iOS-alkalmazásban, majd:
+A [**Wi-Fi Drive**](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/) az Evermusic beépített funkciója a **zene vezeték nélküli átviteléhez számítógépről iPhone-ra vagy iPadre — iTunes, kábel és felhőfiók nélkül**. Mindkét eszköznek ugyanazon a Wi-Fi-hálózaton kell lennie. Elindítja a szervert az iOS-alkalmazásban, majd:
 
-- megnyitod az URL-t bármely asztali böngészőben (Safari, Chrome, Firefox, Edge), a zenefájlokat a lapra húzod, és közvetlenül feltöltődnek az eszközre, vagy
-- hálózati megosztásként csatlakoztatod az eszközt **Mac Finder** ("Csatlakozás kiszolgálóhoz...") vagy **Windows File Explorer** (Hálózati meghajtó hozzáadása) segítségével WebDAV-on keresztül.
+- megnyitja az URL-t bármely asztali böngészőben (Safari, Chrome, Firefox, Edge), a zenefájlokat a lapra húzza, és közvetlenül feltöltődnek az eszközre, vagy
+- hálózati megosztásként csatlakoztatja az eszközt **Mac Finder** ("Csatlakozás kiszolgálóhoz...") vagy **Windows File Explorer** (Hálózati meghajtó hozzáadása) segítségével WebDAV-on keresztül.
 
-Ez a leggyorsabb módja annak, hogy nagy helyi zenei könyvtárat helyezz át a telefonra harmadik féltől származó szolgáltatás nélkül. Lásd a [lépésről lépésre szóló útmutatót itt](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
+Ez a leggyorsabb módja annak, hogy nagy helyi zenei könyvtárat helyezzen át a telefonra harmadik féltől származó szolgáltatás nélkül. Lásd a [lépésről lépésre szóló útmutatót itt](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
 
 Az Evermusic 8.6-ban a Wi-Fi Drive a következőket kapja:
 
 - **Új felhasználói felület** — letisztultabb, könnyebben olvasható egy pillantásra.
-- **Kiválasztási mód** — válassz több fájlt vagy mappát, és tömegesen műveleteket végezhetsz rajtuk.
+- **Kiválasztási mód** — válasszon ki több fájlt vagy mappát, és végezzen rajtuk tömeges műveleteket.
 - **Javított feltöltési sor** — jobb folyamatvisszajelzés és nagyobb ellenálló képesség a hálózati zavarokkal szemben.
 - **Jobb teljes teljesítmény** — gyorsabb átvitelek nagy könyvtáraknál.
 
 ## Új szinkronizált dalszöveg-widget a kezdőképernyőn
 
-Az egyik legtöbbet kért funkció végre megérkezett: **szinkronizált dalszöveg-widget, amit az iPhone, iPad vagy Mac kezdőképernyőjére tűzhetsz**.
+Az egyik legtöbbet kért funkció végre megérkezett: **szinkronizált dalszöveg-widget, amit az iPhone, iPad vagy Mac kezdőképernyőjére tűzhet**.
 
-Amikor időhöz igazított dalszöveggel rendelkező számot játszol le, a widget valós időben mutatja a dal **aktuális sorát** — és a sor halad a zenével. Koppints a widgetre, hogy az Evermusicot teljes dalszöveges nézetben nyisd meg.
+Amikor időhöz igazított dalszöveggel rendelkező számot játszik le, a widget valós időben mutatja a dal **aktuális sorát** — és a sor halad a zenével. Koppintson a widgetre, hogy az Evermusicot teljes dalszöveges nézetben nyissa meg.
 
 Mit csinál:
 
 - **Szinkronizált, időbélyeggel ellátott dalszövegeket** jelenít meg az éppen lejátszott számhoz.
 - A dal előrehaladtával frissül — nincs manuális frissítés, nincs görgetés.
 - Működik a hangfájlokba ágyazott LRC dalszövegekkel és az alkalmazásban letöltött szövegekkel.
-- **Több widgetméretben** elérhető, hogy te válaszd meg, mennyi szöveg férjen el a kezdőképernyőn.
+- **Több widgetméretben** elérhető, hogy Ön válassza meg, mennyi szöveg férjen el a kezdőképernyőn.
 - Működik **iPhone-on**, **iPaden** és **Macen** (kezdőképernyő és Értesítési központ ott, ahol támogatott).
 
 A widget tökéletes azoknak a felhasználóknak, akik szeretik követni a dalszöveget, miközben a telefon az asztalon, állványon vagy a zárolási képernyőn van egy hosszú hallgatás során. Különösen jól illik hangoskönyvekhez és podcast-szerű tartalmakhoz, ahol az olvasás segíti a megértést.
 
-Az aktiváláshoz nyomd meg hosszan a kezdőképernyőt, koppints a **Szerkesztés > Widget hozzáadása** lehetőségre, keress rá az **Evermusic**-ra, és válaszd ki a **Dalszöveg** widgetet a kívánt méretben.
+Az aktiváláshoz nyomja meg hosszan a kezdőképernyőt, koppintson a **Szerkesztés > Widget hozzáadása** lehetőségre, keressen rá az **Evermusic**-ra, és válassza ki a **Dalszöveg** widgetet a kívánt méretben.
 
 ## Egyéb fejlesztések
 
@@ -122,7 +122,7 @@ Az Evermusic 8.6 felülete az Apple új **Liquid Glass** anyagához igazodik az 
 
 ### Jobb megbízhatóság a kínai szervereken
 
-Ebben a kiadásban jelentős munkát fektettünk a **Baidu Netdisk (百度网盘)** és az **Aliyun Drive (阿里云盘)** lejátszási stabilitásába. Ha már használtad ezeket a szolgáltatásokat az Evermusiccel, észre fogod venni:
+Ebben a kiadásban jelentős munkát fektettünk a **Baidu Netdisk (百度网盘)** és az **Aliyun Drive (阿里云盘)** lejátszási stabilitásába. Ha már használta ezeket a szolgáltatásokat az Evermusiccel, észre fogja venni:
 
 - Gyorsabb könyvtárlistázás több ezer fájlt tartalmazó könyvtárakban.
 - Megbízhatóbb streaming lassú vagy földrajzilag távoli kapcsolatokon.
@@ -149,15 +149,15 @@ Az új dalszöveg-widget mellett a meglévő kezdőképernyő-widgetek — Most 
 
 Az Evermusic 8.6 három gondolat köré épül:
 
-1. **A zenéd, akárhol tárolod is.** Akár az iCloud Drive-on, adatvédelmi fókuszú felhőben, mint a Proton Drive vagy az Internxt, médiaszerveren, mint a Plex vagy a Jellyfin, otthoni NAS-on, vagy a Navidromeot futtató Raspberry Pi-on van a könyvtárad — az Evermusic mostantól natívan kapcsolódik hozzájuk, ugyanazzal a lejátszási élménnyel mindenhol.
+1. **Az Ön zenéje, akárhol tárolja is.** Akár az iCloud Drive-on, adatvédelmi fókuszú felhőben, mint a Proton Drive vagy az Internxt, médiaszerveren, mint a Plex vagy a Jellyfin, otthoni NAS-on, vagy a Navidromeot futtató Raspberry Pi-on van a könyvtára — az Evermusic mostantól natívan kapcsolódik hozzájuk, ugyanazzal a lejátszási élménnyel mindenhol.
 2. **Jobb az autóban.** A CarPlay az a képernyő, amit sok felhasználó a leggyakrabban néz, és az újraépített élmény ezt tükrözi.
-3. **Dalszövegek a kezdőképernyőn.** Az új szinkronizált dalszöveg-widget olyasvalamit hoz a fő, egy pillantásra elérhető felületedre, amit más nem csinál igazán jól.
+3. **Dalszövegek a kezdőképernyőn.** Az új szinkronizált dalszöveg-widget olyasvalamit hoz a fő, egy pillantásra elérhető felületére, amit más nem csinál igazán jól.
 
-## Szerezd be az Evermusic 8.6-ot
+## Szerezze be az Evermusic 8.6-ot
 
-[**Töltsd le az Evermusicot az App Store-ból**](https://apps.apple.com/app/evermusic-offline-music-player/id885367198), vagy frissíts az App Store-on belül. Az Evermusic ingyenes letöltésű, opcionális alkalmazáson belüli fejlesztésekkel a haladó funkciókhoz. Az új CarPlay, a dalszöveg-widget és az összes új szerverintegráció része az alapfrissítésnek.
+[**Töltse le az Evermusicot az App Store-ból**](https://apps.apple.com/app/evermusic-offline-music-player/id885367198), vagy frissítsen az App Store-on belül. Az Evermusic ingyenes letöltésű, opcionális alkalmazáson belüli fejlesztésekkel a haladó funkciókhoz. Az új CarPlay, a dalszöveg-widget és az összes új szerverintegráció része az alapfrissítésnek.
 
-Ha tetszik az alkalmazás, kérjük, hagyj értékelést az App Store-ban — ez sokat segít. Visszajelzés vagy probléma? Írj nekünk a **support@everappz.com** címre. Minden üzenetet elolvasunk.
+Ha tetszik az alkalmazás, kérjük, hagyjon értékelést az App Store-ban — ez sokat segít. Visszajelzés vagy probléma? Írjon nekünk a **support@everappz.com** címre. Minden üzenetet elolvasunk.
 
 ## Gyakran ismételt kérdések
 
@@ -166,7 +166,7 @@ Az Evermusic 8.6 teljesen újratervezett CarPlay-élményt vezet be, támogatás
 {{% /ls-details %}}
 
 {{% ls-details title="Működik az Evermusic Plex-szel?" closed="true" %}}
-Igen. Az Evermusic 8.6-tól csatlakozhatsz a Plex Media Serverhez, és streamelheted a teljes zenei könyvtáradat. A Plex Media Server ingyenesen futtatható; a Plex Pass opcionális. Az Evermusic ingyenes és Plex Pass beállítást is támogat.
+Igen. Az Evermusic 8.6-tól csatlakozhat a Plex Media Serverhez, és streamelheti a teljes zenei könyvtárát. A Plex Media Server ingyenesen futtatható; a Plex Pass opcionális. Az Evermusic ingyenes és Plex Pass beállítást is támogat.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatott a Jellyfin vagy a Navidrome az Evermusicban?" closed="true" %}}
@@ -186,7 +186,7 @@ Igen. Az Evermusic 8.6 az SFTP-t, FTP-t és NFS-t natív kapcsolattípusként ad
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan csatlakoztassam az Evermusicot egy egyedi szerverhez SFTP-n keresztül?" closed="true" %}}
-Nyisd meg az Evermusicot, lépj a Kapcsolatok lapra, válaszd az SFTP-t, és add meg a szerver gazdaneveét vagy IP-jét, a portot (általában 22), a felhasználónevet, valamint vagy egy jelszót, vagy egy SSH-magánkulcsot. Az Evermusic böngészi a távoli mappáidat, és közvetlenül streameli a hangfájlokat végpontok közötti titkosítással.
+Nyissa meg az Evermusicot, lépjen a Kapcsolatok lapra, válassza az SFTP-t, és adja meg a szerver gazdanevét vagy IP-jét, a portot (általában 22), a felhasználónevet, valamint vagy egy jelszót, vagy egy SSH-magánkulcsot. Az Evermusic böngészi a távoli mappáit, és közvetlenül streameli a hangfájlokat végpontok közötti titkosítással.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evermusic az Internxtet és a Proton Drive-ot?" closed="true" %}}
@@ -194,11 +194,11 @@ Igen. Mindkét adatvédelmi fókuszú felhő támogatott az Evermusic 8.6-tól k
 {{% /ls-details %}}
 
 {{% ls-details title="Mi a Wi-Fi Drive az Evermusicban?" closed="true" %}}
-A Wi-Fi Drive az Evermusic beépített vezeték nélküli fájlátviteli funkciója. Lehetővé teszi, hogy zenét tölts fel a számítógépedről az iPhone-ra vagy iPadre a helyi Wi-Fi-hálózaton — iTunes, kábel és felhőfiók nélkül. Bármilyen asztali böngészőt vagy WebDAV-klienst, például Mac Finder vagy Windows File Explorer, használhatsz. Lásd a [teljes Wi-Fi Drive útmutatót](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
+A Wi-Fi Drive az Evermusic beépített vezeték nélküli fájlátviteli funkciója. Lehetővé teszi, hogy zenét töltsön fel a számítógépéről az iPhone-ra vagy iPadre a helyi Wi-Fi-hálózaton — iTunes, kábel és felhőfiók nélkül. Bármilyen asztali böngészőt vagy WebDAV-klienst, például Mac Finder vagy Windows File Explorer, használhat. Lásd a [teljes Wi-Fi Drive útmutatót](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan működik az új dalszöveg-widget?" closed="true" %}}
-A dalszöveg-widget időben szinkronizált dalszövegeket jelenít meg az iPhone, iPad vagy Mac kezdőképernyőjén az éppen lejátszott számhoz. A megjelenített sor automatikusan halad a dallal együtt. Add hozzá hosszan nyomva a kezdőképernyőt, koppintva a Szerkesztés > Widget hozzáadása lehetőségre, keresve az Evermusic-ot, és kiválasztva a Dalszöveg widgetet.
+A dalszöveg-widget időben szinkronizált dalszövegeket jelenít meg az iPhone, iPad vagy Mac kezdőképernyőjén az éppen lejátszott számhoz. A megjelenített sor automatikusan halad a dallal együtt. Adja hozzá hosszan nyomva a kezdőképernyőt, koppintva a Szerkesztés > Widget hozzáadása lehetőségre, keresve az Evermusic-ot, és kiválasztva a Dalszöveg widgetet.
 {{% /ls-details %}}
 
 {{% ls-details title="Javítja az Evermusic 8.6 a Baidu Netdisk és Aliyun Drive lejátszási problémáit?" closed="true" %}}

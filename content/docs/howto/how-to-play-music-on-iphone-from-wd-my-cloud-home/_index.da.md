@@ -44,7 +44,7 @@ Følg disse trin for at forbinde din WD My Cloud Home til Evermusic:
    Swipe gennem introduktions-/tutorialsiderne, indtil du når den sidste opsætningsskærm.
 
 4. **Forbind til cloudlagring**  
-   Åbn **Forbindelser**, tryk på **Forbind til cloudlagring**, tryk på **WD My Cloud Home** fra listen over tilgængelige cloudlagringstjenester.
+   Åbn **Forbindelser**, tryk på **Opret forbindelse til en cloud-lagring**, tryk på **WD My Cloud Home** fra listen over tilgængelige cloudlagringstjenester.
 
 5. **Indtast dine legitimationsoplysninger**  
    Log ind med de legitimationsoplysninger, du oprettede, da du registrerede din WD My Cloud Home-enhed på [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Du vil have fuld kontrol over dine filer, mulighed for at redigere tags, ændre 
 
 ## Sådan afspiller du musik på iPhone fra WD MyCloud EX2 Ultra, WD MyCloud Mirror eller enhver anden WD MyCloud-lagring
 
-Når du tilføjer en forbindelse i appen gennem **Forbindelser > Forbind en cloudtjeneste > My Cloud Home**, er den designet til officielt at understøtte WD MyCloud Home-enheder.
+Når du tilføjer en forbindelse i appen gennem **Forbindelser > Opret forbindelse til en cloud-lagring > My Cloud Home**, er den designet til officielt at understøtte WD MyCloud Home-enheder.
 
 Men hvis du har kunnet forbinde din WD MyCloud EX2 Ultra, WD MyCloud Mirror eller enhver anden WD MyCloud-lagring, er her en løsning, der kan hjælpe dig med at bruge den.
 
@@ -73,7 +73,7 @@ Brug venligst Evermusics filhåndtering til at uploade dine sange til denne mapp
 
 **Trin:**
 
-1. **Forbind til WD MyCloud-lagring:** Gå til *Forbindelser > Forbind en cloudtjeneste > My Cloud Home*.
+1. **Forbind til WD MyCloud-lagring:** Gå til *Forbindelser > Opret forbindelse til en cloud-lagring > My Cloud Home*.
 2. **Opret en mappe:** På den tilsluttede cloudtjeneste (kun synlig i appen).
 3. **Upload musikfiler:** Upload dine lokale lydfiler fra din enhed til denne mappe.
 4. **Slet lokale filer:** Når de er uploadet, slet originalerne fra din enhed, hvis det er nødvendigt.

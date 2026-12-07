@@ -60,7 +60,7 @@ Ta dina kommentarer till nästa nivå genom att infoga tidsmarkörer. Med format
 När du har skapat dina kommentarer och lagt till tidsmarkörer tillämpar en enkel tryckning på «Spara» ändringarna sömlöst. Dina kommentarer är nu integrerade i spårets metadata, redo att förbättra din lyssningsupplevelse.
 
 ## Hur du visar kommentarer
-Evermusic och Flacbox gör det enkelt att komma åt och njuta av dina kommentarer medan du lyssnar på musik. På spelarskärmen, tryck på knappen med tre punkter i övre högra hörnet (i Modern stil) och välj «Kommentarer» från menyn. En helskärms «Kommentarer»-skärm visas, som presenterar dina kommentarer på ett visuellt tilltalande och organiserat sätt.
+Evermusic och Flacbox gör det enkelt att komma åt och njuta av dina kommentarer medan du lyssnar på musik. På spelarskärmen, tryck på knappen med tre punkter i övre högra hörnet (i Modern stil) och välj «Låttext» från menyn. En helskärms «Kommentarer»-skärm visas, som presenterar dina kommentarer på ett visuellt tilltalande och organiserat sätt.
 
 ![Bild](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Om du har lagt till tidsbestämda kommentarer, se hur appen intelligent markerar
 
 ![Bild](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktivera knappen «Kommentarer»
-För de som ofta använder denna funktion erbjuder Evermusic och Flacbox ett bekvämare sätt att aktivera den. På spelarskärmen, tryck på knappen med tre punkter uppe till höger och välj «Inställningar». På skärmen «Ljudspelarinställningar» välj «Personalisering».
+## Aktivera knappen «Låttext»
+För de som ofta använder denna funktion erbjuder Evermusic och Flacbox ett bekvämare sätt att aktivera den. På spelarskärmen, tryck på knappen med tre punkter uppe till höger och välj «Inställningar». På skärmen «Inställningar» välj «Personalisering».
 
 ![Bild](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Scrolla ner till sektionen «Knappar på huvudskärmen». Markera kryssrutan bredvid «Kommentarer» för att sömlöst integrera denna funktion på din huvudskärm.
+Scrolla ner till sektionen «Åtgärder på huvudskärmen». Markera kryssrutan bredvid «Låttext» för att sömlöst integrera denna funktion på din huvudskärm.
 
 ![Bild](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Växla mellan lägen
-Nu, på spelarskärmen, tryck på knappen «Visningsläge» längst ner på skärmen bredvid «Equalizer»-ikonen för att växla mellan lägena «Ljudspelarens kö», «Kommentarer» och «Omslag». Denna anpassning lägger till ett extra lager av personalisering till din musikutforskning.
+Nu, på spelarskärmen, tryck på knappen «Visningsläge» längst ner på skärmen bredvid «Equalizer»-ikonen för att växla mellan lägena «Ljudspelarens kö», «Låttext» och «Omslag». Denna anpassning lägger till ett extra lager av personalisering till din musikutforskning.
 
 ![Bild](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

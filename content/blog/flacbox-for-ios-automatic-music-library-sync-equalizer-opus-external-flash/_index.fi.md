@@ -24,10 +24,10 @@ authors:
 
 Ei enää kirjaston manuaalista päivittämistä. Uusi synkronointimoottori skannaa automaattisesti valitut pilvikansiot ja päivittää musiikkikirjastosi reaaliajassa.
 
-- Ota käyttöön: **Settings → Music Library → Automatic Sync**
-- Valitse kansiot: **Sync Folder → Change Settings**
-- Valitse synkronointitila: vain Wi-Fi tai Wi-Fi + mobiilidata
-- Ota käyttöön **Background Sync** automaattisille päivityksille soittimen ollessa aktiivinen (lisää akunkäyttöä)
+- Ota käyttöön: **Asetukset → Kirjasto → Pilvitallennuksen tarkistus**
+- Valitse kansiot: **Pilvikansiot → Valitse...**
+- Valitse verkkotyyppi: Wi-Fi tai Wi-Fi ja mobiilidata
+- Ota käyttöön **Taustaskannaus** automaattisille päivityksille soittimen ollessa aktiivinen (lisää akunkäyttöä)
 
 Pilvimusiikkikokoelmasi pysyy ajan tasalla ilman manuaalista toimintaa.
 
@@ -52,7 +52,7 @@ Toista musiikkia suoraan SD- tai microSD-kortilta, joka on yhdistetty iPhoneesi 
 - Käytä **Lightning to SD Card Camera Reader Adapteria**
 - Aseta kortti ja yhdistä laitteeseesi
 - Avaa Flacbox -- se tunnistaa kortin automaattisesti
-- Selaa ja toista tiedostoja **Services → PowerDrive** -osiossa
+- Selaa ja toista tiedostoja **Palvelut → PowerDrive** -osiossa
 
 Ihanteellinen musiikkikirjaston laajentamiseen käyttämättä laitteen tallennustilaa.
 
@@ -77,7 +77,7 @@ Kyllä. Yhdistä SD- tai microSD-kortti Lightning to SD Card Camera Reader Adapt
 {{% /ls-details %}}
 
 {{% ls-details title="Synkronoiko Flacbox pilvitallennuksen kanssa automaattisesti?" closed="true" %}}
-Kyllä. Versiosta 1.6 alkaen Flacbox voi synkronoida musiikkikirjastosi automaattisesti pilvikansioista. Ota automaattinen synkronointi käyttöön asetuksissa ja valitse seurattavat kansiot.
+Kyllä. Versiosta 1.6 alkaen Flacbox voi synkronoida musiikkikirjastosi automaattisesti pilvikansioista. Ota Pilvitallennuksen tarkistus käyttöön kohdassa Asetukset → Kirjasto ja valitse seurattavat kansiot.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Flacboxin taajuuskorjain muokattavissa?" closed="true" %}}

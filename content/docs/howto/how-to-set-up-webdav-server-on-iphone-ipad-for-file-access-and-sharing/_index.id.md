@@ -141,4 +141,3 @@ Ya, Everdisk gratis diunduh dan server WebDAV sudah termasuk. Pembelian Premium 
 {{% /ls-details %}}
 
 Siap mencobanya? [Unduh Everdisk dari App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) dan pasang iPhone Anda sebagai drive dalam beberapa menit. Ada pertanyaan atau masukan? Kirim email ke **support@everappz.com**.
-</content>

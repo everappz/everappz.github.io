@@ -22,11 +22,11 @@ Evermusic 和 Flacbox 是 Everappz 为 iPhone、iPad 和 Mac 推出的两款先�
 | **支持的格式** | MP3、AAC、M4A、M4B、ALAC、FLAC、Ogg Vorbis、WAV、AIFF、AC-3、CAF、MP4、AMR 等 | Evermusic 可播放的所有格式，外加 DSD（DSF/DFF）、APE、WavPack（WV）、TTA、OPUS、WMA、Musepack（MPC）以及所有可由 FFmpeg 解码的格式（50 多种） |
 | **Tracker / MOD 音乐** | 否 | 是：MOD、XM、IT、S3M、MTM、UMX、MO3 |
 | **真正的无缝播放** | 是 | 否 |
-| **交叉淡入淡出播放** | 是，可在 1 到 30 秒之间调节 | 否 |
+| **交叉淡化播放** | 是，可在 1 到 30 秒之间调节 | 否 |
 | **空间音频** | 是 | 否 |
 | **音高与速度** | 时间-音高算法（时域、频谱、变速） | 通过 BASS 引擎实现独立的音高与速度控制 |
-| **实时音频效果** | 混响、延迟、失真、压缩器、串音消除、音量标准化 | 混响（Freeverb）、多抽头回声、合唱、镶边、移相、自动哇音、失真、压缩器、立体声旋转、串音消除、音量标准化 |
-| **DSP 链** | 无 | 14 个可重新排序的滤波器：增益、低通、高通、带通、陷波、峰值、低架、高架、软削波饱和、比特压碎、颤音、延迟、环形调制器、立体声宽度 |
+| **实时音频效果** | Reverb、Delay、Distortion、Compressor、Crossfeed、音量标准化 | Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed、音量标准化 |
+| **DSP 链** | 无 | 14 个可重新排序的滤波器：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator、Stereo width |
 | **音乐可视化** | 是 | 是 |
 | **音量标准化（EBU R128）** | 是 | 是 |
 | **10 段均衡器 + 预设导入/导出** | 是 | 是 |
@@ -67,13 +67,13 @@ Evermusic 和 Flacbox 是 Everappz 为 iPhone、iPad 和 Mac 推出的两款先�
 
 两款应用都会对你播放的任何内容进行实时音效处理，包括云端流媒体和网络电台，且无需重新编码。
 
-**Evermusic** 提供 6 种基于 Core Audio 的音效：混响、延迟、失真、压缩器、串音消除和音量标准化。
+**Evermusic** 提供 6 种基于 Core Audio 的音效：Reverb、Delay、Distortion、Compressor、Crossfeed 和音量标准化。
 
-**Flacbox** 提供 11 种音效，其中大多数运行在其 BASS™ 引擎上，并具备深度的逐音效参数控制：混响（Freeverb）、多抽头回声、合唱、镶边、移相、自动哇音、失真、压缩器、立体声旋转、串音消除和音量标准化。如果你喜欢雕琢自己的声音，Flacbox 拥有更大、更强大的音效机架。
+**Flacbox** 提供 11 种音效，其中大多数运行在其 BASS™ 引擎上，并具备深度的逐音效参数控制：Reverb（Freeverb）、Multi-tap echo、Chorus、Flanger、Phaser、Auto-Wah、Distortion、Compressor、Stereo rotation、Crossfeed 和音量标准化。如果你喜欢雕琢自己的声音，Flacbox 拥有更大、更强大的音效机架。
 
 ## DSP 链
 
-**Flacbox** 包含一个可自行搭建的 DSP 链，由 14 个实时滤波器组成，你可以添加、移除并重新排序：增益、低通、高通、带通、陷波、峰值、低架、高架、软削波饱和、比特压碎、颤音、延迟、环形调制器和立体声宽度。用它来校正房间声学、驯服刺耳的录音，或设计出完全自定义的音色。
+**Flacbox** 包含一个可自行搭建的 DSP 链，由 14 个实时滤波器组成，你可以添加、移除并重新排序：Gain、Low-pass、High-pass、Band-pass、Notch、Peaking、Low-shelf、High-shelf、Soft-clip saturation、Bit crusher、Tremolo、Delay、Ring modulator 和 Stereo width。用它来校正房间声学、驯服刺耳的录音，或设计出完全自定义的音色。
 
 **Evermusic** 不包含 DSP 链。这是 Flacbox 独有的、面向发烧友的功能。
 
@@ -150,7 +150,7 @@ Flacbox。两款应用都能播放 FLAC，但 Flacbox 是高解析和无损专�
 {{% /ls-details %}}
 
 {{% ls-details title="哪款应用拥有更多音频效果和 DSP 链？" closed="true" %}}
-Flacbox。Evermusic 有 6 种音效（混响、延迟、失真、压缩器、串音消除和音量标准化）。Flacbox 有 11 种音效（增加了合唱、镶边、移相、自动哇音、立体声旋转和多抽头回声），外加一个可自行搭建的 14 个滤波器 DSP 链。DSP 链是 Flacbox 独有的。
+Flacbox。Evermusic 有 6 种音效（Reverb、Delay、Distortion、Compressor、Crossfeed 和音量标准化）。Flacbox 有 11 种音效（增加了 Chorus、Flanger、Phaser、Auto-Wah、Stereo rotation 和 Multi-tap echo），外加一个可自行搭建的 14 个滤波器 DSP 链。DSP 链是 Flacbox 独有的。
 {{% /ls-details %}}
 
 {{% ls-details title="两款应用是否支持相同的云服务、媒体服务器和 CarPlay？" closed="true" %}}

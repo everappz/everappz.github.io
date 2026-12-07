@@ -23,7 +23,7 @@ Obrazovka je rozdelená do zreteľne označených sekcií, takže sa škáluje o
 ## Pripojiť sa ku cloudovému úložisku
 
 - Otvorte kartu Pripojenia.
-- Vyberte Pripojiť sa ku cloudovému úložisku z menu.
+- Vyberte Pripojiť cloudové úložisko z menu.
 - Vyberte cloudovú úložnú službu zo zoznamu.
 - Prihláste sa na oficiálnej autorizačnej stránke poskytovateľa (Evermusic nikdy nevidí vaše heslo).
 - Klepnite na Hotovo.
@@ -51,7 +51,7 @@ Používame iba oficiálne SDK a zabezpečené pripojenie na interakciu s pripoj
 
 Keď zadáte svoje prihlasovacie meno a heslo, aplikácia vám zobrazí oficiálnu autorizačnú stránku poskytnutú poskytovateľom cloudovej služby a celý autorizačný proces prebieha mimo aplikácie. Poskytovateľ cloudovej služby odošle autorizačný token do aplikácie po úspešnej autorizácii a tento token sa používa na volania API.
 
-Auth-token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán komunikovať s cloudovým úložiskom. Auth-token je uložený na vašom zariadení v bezpečnom systémovom úložisku nazývanom Keychain. Môžete si stiahnuť súbory z pripojenej cloudovej služby do zariadenia a tieto súbory budú umiestnené v adresári „Documents" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.
+Auth-token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán komunikovať s cloudovým úložiskom. Auth-token je uložený na vašom zariadení v bezpečnom systémovom úložisku nazývanom Keychain. Môžete si stiahnuť súbory z pripojenej cloudovej služby do zariadenia a tieto súbory budú umiestnené v adresári „Dokumenty" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.
 
 Aplikácia nezdieľa žiadne informácie z pripojeného cloudového účtu. Prístup ku svojmu cloudovému účtu môžete kedykoľvek zrušiť otvorením stránky nastavení účtu vo webovom prehliadači.
 
@@ -79,7 +79,7 @@ Môžete tiež pripojiť svoj počítač, osobný NAS alebo iné sieťové zaria
 
 ## Pripojiť sa k počítaču pomocou SMB
 
-- Klepnite na „Pripojiť sa ku cloudovému úložisku" → SMB.
+- Klepnite na „Pripojiť cloudové úložisko" → SMB.
 - Zadajte IP adresu počítača a názov zdieľaného priečinka do poľa URL vo formáte smb://computer-ip-address/shared-folder-name
 - Vyberte verziu protokolu: Auto, SMB1, SMB2
 - Zadajte prihlasovacie meno a heslo (ak je požadované)
@@ -132,7 +132,7 @@ Tu je sprievodca krok za krokom, ako používať Wi-Fi Drive.
 ## Aktivovať Wi-Fi Drive
 
 - Otvorte aplikáciu a prejdite na kartu „Pripojenia".
-- Vyberte „Pripojiť cez Wi-Fi" pre prístup k hlavnej obrazovke Wi-Fi Drive.
+- Vyberte „Pripojiť pomocou Wi-Fi" pre prístup k hlavnej obrazovke Wi-Fi Drive.
 - Klepnite na „Spustiť Wi-Fi Drive" na aktiváciu Wi-Fi Drive.
 
 ## Prístup k Wi-Fi Drive na vašom počítači
@@ -167,11 +167,11 @@ Podrobné pokyny o tom, ako používať iTunes file sharing, sú dostupné [tu](
 
 ## Pripojiť USB flash disk
 
-Ak máte SD kartu, môžete ju pripojiť pomocou lightning čítačky kariet. Aplikácia momentálne podporuje Apple Certified čítačky kariet a iXpand Flash Drives. Ak máte iXpand Flash Drive — vložte ho do lightning portu a otvorte aplikáciu. Uvidíte správu „Pripojené externé zariadenie" a informácie o zariadení. Jednoducho klepnite na ikonu flash disku pre prístup k hudobnému priečinku a klepnite na ľubovoľný audio súbor a začnite prehrávanie. Máme podrobné pokyny, ako pripojiť USB flash disk k iPhone a počúvať hudbu alebo spravovať súbory na ňom umiestnené, dostupné [tu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Ak máte SD kartu, môžete ju pripojiť pomocou lightning čítačky kariet. Aplikácia momentálne podporuje Apple Certified čítačky kariet a iXpand Flash Drives. Ak máte iXpand Flash Drive — vložte ho do lightning portu a otvorte aplikáciu. Uvidíte správu „Zariadenie pripojené" a informácie o zariadení. Jednoducho klepnite na ikonu flash disku pre prístup k hudobnému priečinku a klepnite na ľubovoľný audio súbor a začnite prehrávanie. Máme podrobné pokyny, ako pripojiť USB flash disk k iPhone a počúvať hudbu alebo spravovať súbory na ňom umiestnené, dostupné [tu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Správca súborov
 
-Po pripojení cloudovej úložnej služby klepnite na jej ikonu pre zobrazenie všetkých dostupných súborov a priečinkov. Môžete použiť vstavaný správca súborov na prácu s týmito súbormi — sťahovanie, premenovanie, presúvanie a ďalšie. Keď začnete sťahovanie, súbor sa objaví vo fronte prenosov. Pre zobrazenie frontu prenosov prejdite na kartu „Lokálne súbory" a klepnite na točiace sa šípky v ľavom hornom rohu. Všetky stiahnuté súbory a priečinky sú dostupné v sekcii „Lokálne súbory".
+Po pripojení cloudovej úložnej služby klepnite na jej ikonu pre zobrazenie všetkých dostupných súborov a priečinkov. Môžete použiť vstavaný správca súborov na prácu s týmito súbormi — sťahovanie, premenovanie, presúvanie a ďalšie. Keď začnete sťahovanie, súbor sa objaví vo fronte prenosov. Pre zobrazenie frontu prenosov prejdite na kartu „Miestne súbory" a klepnite na točiace sa šípky v ľavom hornom rohu. Všetky stiahnuté súbory a priečinky sú dostupné v sekcii „Miestne súbory".
 
 ## Horný panel nástrojov
 
@@ -180,7 +180,7 @@ Horný panel nástrojov, umiestnený pod navigačnou lištou, ponúka niekoľko 
 - **Hľadať**: Táto možnosť vám umožňuje vykonať rýchle vyhľadávanie v aktuálnom adresári, čím uľahčuje nájdenie konkrétnych súborov alebo priečinkov.
 - **Pokračovať v prehrávaní**: Ak je to povolené v nastaveniach aplikácie, táto funkcia obnoví front audio prehrávača a poslednú pozíciu médiá pre aktuálny priečinok. Je to praktický spôsob, ako pokračovať tam, kde ste skončili vo svojej hudobnej knižnici.
 - **Prehrať všetko**: Výberom tejto akcie aplikácia prehľadá aktuálny priečinok a jeho podpriečinky, pričom pridá všetky nájdené audio súbory do nového frontu prehrávača. Toto je užitočné, keď chcete prehrať všetku hudbu v konkrétnom adresári.
-- **Náhodne prehrať všetko**: Podobné ako „Prehrať všetko", táto akcia prehľadá aktuálny priečinok a jeho podpriečinky, ale zamieša súbory pred ich pridaním do frontu audio prehrávača. Je to skvelý spôsob, ako si vychutnať hudbu v náhodnom poradí pre trochu rozmanitosti.
+- **Zamiešať všetko**: Podobné ako „Prehrať všetko", táto akcia prehľadá aktuálny priečinok a jeho podpriečinky, ale zamieša súbory pred ich pridaním do frontu audio prehrávača. Je to skvelý spôsob, ako si vychutnať hudbu v náhodnom poradí pre trochu rozmanitosti.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Top Toolbar Inside a Cloud Folder" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -220,17 +220,17 @@ Keď potrebujete spravovať viacero súborov v cloudovom úložisku v Evermusic,
 Vedľa názvu súboru uvidíte symbol elipsy „..." (tri bodky) — toto je menu akcií.  
 Klepnite naň pre zobrazenie zoznamu dostupných akcií:
 
-- **Prehrať ďalej**: Vyberte túto akciu na vloženie vybraného súboru na začiatok frontu prehrávača, čím sa zabezpečí, že sa prehrá ihneď po aktuálne prehrávanej položke.
+- **Prehrať ako ďalšie**: Vyberte túto akciu na vloženie vybraného súboru na začiatok frontu prehrávača, čím sa zabezpečí, že sa prehrá ihneď po aktuálne prehrávanej položke.
 - **Prehrať neskôr**: Výberom tejto možnosti sa súbor pridá na koniec frontu prehrávača, čím sa zabezpečí, že sa prehrá po existujúcom fronte.
 - **Pridať do hudobnej knižnice**: Táto akcia vám umožňuje zaradiť súbor do hudobnej knižnice, čím bude ľahko prístupný a prehľadne usporiadaný podľa interpreta, albumu, žánru alebo skladateľa.
 - **Pridať do playlistu**: Použite túto akciu na pridanie súboru do existujúceho playlistu alebo vytvorenie nového.
-- **Upraviť audio tagy**: Výberom tejto možnosti môžete pristupovať k vstavanému editoru tagov Evermusic, čo vám umožní upravovať audio tagy pre vybraný súbor. Súbor bude dočasne stiahnutý do dočasného adresára a potom nahraný do úložiska po potvrdení zmien.
-- **Pridať do obľúbených**: Táto akcia pridá súbor do vášho zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
+- **Upraviť audio značky**: Výberom tejto možnosti môžete pristupovať k vstavanému editoru tagov Evermusic, čo vám umožní upravovať audio tagy pre vybraný súbor. Súbor bude dočasne stiahnutý do dočasného adresára a potom nahraný do úložiska po potvrdení zmien.
+- **Pridať medzi obľúbené**: Táto akcia pridá súbor do vášho zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
 - **Stiahnuť**: Vyberte túto akciu na stiahnutie súboru alebo priečinka do vášho zariadenia, čím bude prístupný pre offline použitie.
 - **Premenovať**: Táto možnosť vám umožňuje premenovať súbor priamo na vzdialenom úložisku, čo umožňuje vlastné pomenovanie súborov.
 - **Presunúť**: Vyberte túto akciu na premiestnenie súboru do iného priečinka v rámci vášho cloudového úložiska, čím pomáhate udržiavať organizovanú štruktúru súborov.
 - **Otvoriť v**: Použite túto akciu na export súboru do inej kompatibilnej aplikácie. Súbor bude stiahnutý do vášho zariadenia a potom sa zobrazí dialóg Zdieľať pre ďalšie zdieľanie alebo interakciu.
-- **Vymazať**: Pri tejto akcii buďte opatrní, pretože trvalo odstraňuje súbor z vášho cloudového úložiska. Toto vymazanie nemožno vrátiť späť.
+- **Odstrániť**: Pri tejto akcii buďte opatrní, pretože trvalo odstraňuje súbor z vášho cloudového úložiska. Toto vymazanie nemožno vrátiť späť.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="More Actions Menu for a Single File" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -243,22 +243,22 @@ Ak zoznam akcií presahuje dostupný priestor na obrazovke, jednoducho sa posúv
 Pre každý priečinok v cloudovom úložisku máte k dispozícii rôzne akcie. Pre prístup k týmto možnostiam jednoducho klepnite na ikonu elipsy „..." umiestnenú vedľa názvu priečinka. Ak nevidíte všetky akcie, posuňte sa nadol pre zobrazenie ďalších možností. Tu sú dostupné akcie:
 
 - **Prehrať všetko**: Nahraďte aktuálny front prehrávača všetkými položkami z vybraného priečinka.
-- **Prehrať ďalej**: Pridajte celý priečinok na začiatok frontu prehrávača, hneď za aktuálne prehrávanú položku.
+- **Prehrať ako ďalšie**: Pridajte celý priečinok na začiatok frontu prehrávača, hneď za aktuálne prehrávanú položku.
 - **Prehrať neskôr**: Pridajte obsah priečinka na koniec frontu prehrávača.
 - **Pridať do hudobnej knižnice**: Táto akcia bezproblémovo zaraďuje obsah priečinka do hudobnej knižnice, čím je ľahko prístupný a prehľadne usporiadaný podľa interpreta, albumu, žánru alebo skladateľa.
-- **Pridať do playlistu**: Môžete zaradiť celý priečinok do playlistu. Máte tiež možnosť vytvoriť nový playlist a názov priečinka bude automaticky priradený.
-- **Pridať do obľúbených**: Použite túto akciu na pridanie priečinka do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
+- **Pridať do zoznamu skladieb**: Môžete zaradiť celý priečinok do zoznamu skladieb. Máte tiež možnosť vytvoriť nový playlist a názov priečinka bude automaticky priradený.
+- **Pridať medzi obľúbené**: Použite túto akciu na pridanie priečinka do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
 - **Povoliť offline režim**: Povolením offline režimu pre vybraný priečinok aplikácia ide za jednoduché sťahovanie. Nepretržite skenuje zmeny a ak sú do online priečinka pridané nové súbory, budú automaticky stiahnuté do aplikácie.
 - **Stiahnuť**: Stiahnite celý obsah priečinka do zariadenia pre offline prístup.
 - **Premenovať**: Premenujte priečinok priamo na vzdialenom úložisku.
 - **Presunúť**: Premiestnite priečinok na iné miesto v rámci cloudového úložiska.
-- **Vymazať**: Buďte opatrní pri tejto akcii, pretože trvalo odstraňuje priečinok a jeho obsah z vášho cloudového úložiska. Túto akciu nemožno vrátiť späť.
+- **Odstrániť**: Buďte opatrní pri tejto akcii, pretože trvalo odstraňuje priečinok a jeho obsah z vášho cloudového úložiska. Túto akciu nemožno vrátiť späť.
 
 
 ## Rýchly prístup
 
 Sekcia Rýchly prístup sa nachádza v hornej časti obrazovky. Poskytuje vám rýchly prístup k vašim obľúbeným a nedávno otvoreným súborom z pripojených cloudových služieb.
-Vždy, keď otvoríte súbor alebo priečinok z cloudu, je pridaný do zoznamu „Nedávno otvorené". Na vymazanie tohto zoznamu otvorte „Nedávne", klepnite na tlačidlo „Viac akcií" a vyberte „Vymazať zoznam". Môžete tiež označiť hlboko vnorené priečinky ako Obľúbené, aby ste k nim mali rýchly prístup bez prehľadávania štruktúry adresárov.
+Vždy, keď otvoríte súbor alebo priečinok z cloudu, je pridaný do zoznamu „Nedávne". Na vymazanie tohto zoznamu otvorte „Nedávne", klepnite na tlačidlo „Viac akcií" a vyberte „Odstrániť zoznam". Môžete tiež označiť hlboko vnorené priečinky ako Obľúbené, aby ste k nim mali rýchly prístup bez prehľadávania štruktúry adresárov.
 
 ## Ďalšie služby
 

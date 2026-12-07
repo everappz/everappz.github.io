@@ -57,7 +57,7 @@ Zenei alkalmazásaink két elsődleges módszert kínálnak a zene offline elér
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Kézi szinkronizálás:**
-   - Manuálisan szinkronizálja offline mappáját a **Szinkronizálni** művelet kiválasztásával a további műveletek menüből, amely a három pont gombon keresztül érhető el.
+   - Manuálisan szinkronizálja offline mappáját a **Szinkronizálás** művelet kiválasztásával a további műveletek menüből, amely a három pont gombon keresztül érhető el.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -92,23 +92,23 @@ Zenei alkalmazásaink két elsődleges módszert kínálnak a zene offline elér
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Zenei könyvtár integráció:**
-   - Az összes letöltött fájl hozzáadódik a zenei könyvtárhoz. Kezelje a zenei könyvtár beállításait a zenei könyvtár szakasz jobb felső sarkában lévő további műveletek menüre koppintva, majd válassza a **Beállítások** lehetőséget.
+   - Az összes letöltött fájl hozzáadódik a zenei könyvtárhoz. Kezelje a zenei könyvtár beállításait a Könyvtár szakasz jobb felső sarkában lévő további műveletek menüre koppintva, majd válassza a **Beállítások** lehetőséget.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Hanglejátszó gyorsítótár használata
 
-Az utolsó lehetőség a felhőfájlok letöltéséhez a hanglejátszó gyorsítótár használata. Így működik: engedélyezze a hanglejátszó gyorsítótárat az alkalmazás beállításaiban (Hanglejátszó > Hanglejátszó gyorsítótár).
+Az utolsó lehetőség a felhőfájlok letöltéséhez a hanglejátszó gyorsítótár használata. Így működik: engedélyezze a hanglejátszó gyorsítótárat az alkalmazás beállításaiban (Hanglejátszó > Lejátszási gyorsítótár).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Állítsa be a gyorsítótár méretét úgy, hogy a régi fájlok automatikusan eltávolításra kerüljenek, és az új fájlok a Helyi fájlok > Hanglejátszó mappába töltődjenek le. Amikor elkezdi lejátszani a zenét a felhőből, az alkalmazás automatikusan előre letölti a következő számot a sorban, biztosítva a zökkenőmentes átmeneteket a számok között.
+- Állítsa be a gyorsítótár méretét úgy, hogy a régi fájlok automatikusan eltávolításra kerüljenek, és az új fájlok a Helyi fájlok > Lejátszási gyorsítótár mappába töltődjenek le. Amikor elkezdi lejátszani a zenét a felhőből, az alkalmazás automatikusan előre letölti a következő számot a sorban, biztosítva a zökkenőmentes átmeneteket a számok között.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Hanglejátszó gyorsítótár engedélyezése:**
-   - Lépjen a **Beállítások** - Hanglejátszó - Hanglejátszó gyorsítótár menüpontra a gyorsítótár engedélyezéséhez.
-   - Állítsa be a gyorsítótár méretét úgy, hogy a régi fájlok automatikusan eltávolításra kerüljenek, és az új fájlok a Helyi fájlok - Hanglejátszó mappába töltődjenek le.
+   - Lépjen a **Beállítások** - Hanglejátszó - Lejátszási gyorsítótár menüpontra a gyorsítótár engedélyezéséhez.
+   - Állítsa be a gyorsítótár méretét úgy, hogy a régi fájlok automatikusan eltávolításra kerüljenek, és az új fájlok a Helyi fájlok - Lejátszási gyorsítótár mappába töltődjenek le.
    - A felhőből történő zenelejátszás során az alkalmazás előre letölti a következő számot a zökkenőmentes átmenetek biztosításához.
 
 2. **Gyorsítótár helyének ellenőrzése:**

@@ -24,7 +24,7 @@ readingTime: 1
 
    ![אפליקציות Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. פתחו את מסך "חיבורים" ובחרו בפריט התפריט "חבר שירות ענן".
+4. פתחו את מסך "חיבורים" ובחרו בפריט התפריט "לחבר אחסון בענן".
 
    ![מסך חיבורים של Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
@@ -44,7 +44,7 @@ readingTime: 1
 
    ![מסך חיבור SMB של Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_f8fc082181d34a97aabc07f766cfc0a9~mv2.png)
 
-7. הקישו על כפתור "התחבר" כדי לשמור את ההגדרות.
+7. הקישו על כפתור "להיכנס" כדי לשמור את ההגדרות.
 
 8. פתחו את אחסון הענן המחובר, נווטו לתיקייה עם קבצי אודיו והקישו על כל קובץ כדי להפעיל את נגן האודיו.
 

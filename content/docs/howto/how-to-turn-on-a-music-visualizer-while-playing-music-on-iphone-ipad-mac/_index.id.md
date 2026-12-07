@@ -1,7 +1,7 @@
 ---
 title: "Cara Mengaktifkan Visualizer Musik Saat Memutar Musik di iPhone, iPad, dan Mac"
 date: 2026-07-24
-description: "Panduan lengkap menggunakan visualizer musik saat Anda memutar musik di iPhone, iPad, dan Mac. Pelajari cara mengaktifkannya di Evermusic dan Flacbox, bagaimana visual Milkdrop (projectM) real-time bereaksi terhadap musik Anda, kontrol di layar, cara mengganti preset atau menggunakan mode Auto, dan bagaimana ia berjalan di iOS dan macOS dengan OpenGL dan 500 preset."
+description: "Panduan lengkap menggunakan visualizer musik saat Anda memutar musik di iPhone, iPad, dan Mac. Pelajari cara mengaktifkannya di Evermusic dan Flacbox, bagaimana visual Milkdrop (projectM) real-time bereaksi terhadap musik Anda, kontrol di layar, cara mengganti preset atau menggunakan mode Otomatis, dan bagaimana ia berjalan di iOS dan macOS dengan OpenGL dan 500 preset."
 keywords: ["visualizer musik iPhone", "visualizer musik iPad", "visualizer musik Mac", "visualizer saat memutar musik", "cara mengaktifkan visualizer musik", "aktifkan visualizer iPhone", "visualizer Evermusic", "visualizer Flacbox", "Milkdrop iOS", "projectM iOS", "preset Milkdrop", "aplikasi visualizer audio", "500 preset visualizer", "visualizer musik OpenGL", "alternatif visualizer iTunes", "visual musik trippy iPhone", "visualizer spektrum iOS", "visualizer musik layar penuh"]
 tags: ["Evermusic", "Flacbox", "Visualizer", "Cara", "Milkdrop", "projectM", "OpenGL", "iOS", "macOS", "Preset", "Pemutar Musik"]
 readingTime: 9
@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Jawaban singkat:** [Evermusic](/products/evermusic) dan [Flacbox](/products/flacbox) keduanya memiliki **visualizer musik** layar penuh yang melukis visual bergerak dan berwarna seiring dengan musik Anda. Buka dari pemutar **Now Playing** (**⋯ More > Visualization**) atau dari **Pengaturan > Visualization**, lalu pilih preset atau **Auto** dan ketuk **Start visualization**. Pada layar visualizer, ketuk sekali untuk menampilkan atau menyembunyikan kontrol dan gunakan panah **Previous** dan **Next** untuk mengganti tampilan. Ia menggunakan engine **Milkdrop (projectM)** yang terkenal dengan **500 preset**, merender dengan **OpenGL**, dan bekerja di **iPhone, iPad, dan Mac**. Langkahnya sama di kedua aplikasi. Langkah lengkap ada di bawah.
+**Jawaban singkat:** [Evermusic](/products/evermusic) dan [Flacbox](/products/flacbox) keduanya memiliki **visualizer musik** layar penuh yang melukis visual bergerak dan berwarna seiring dengan musik Anda. Buka dari pemutar **Now Playing** (**⋯ Lainnya > Visualisasi**) atau dari **Pengaturan > Visualisasi**, lalu pilih preset atau **Otomatis** dan ketuk **Mulai visualisasi**. Pada layar visualizer, ketuk sekali untuk menampilkan atau menyembunyikan kontrol dan gunakan panah **Sebelumnya** dan **Berikutnya** untuk mengganti tampilan. Ia menggunakan engine **Milkdrop (projectM)** yang terkenal dengan **500 preset**, merender dengan **OpenGL**, dan bekerja di **iPhone, iPad, dan Mac**. Langkahnya sama di kedua aplikasi. Langkah lengkap ada di bawah.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Visualizer musik: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -28,13 +28,13 @@ Ada dua cara untuk membukanya, dan keduanya sama di Evermusic dan Flacbox.
 **Dari pemutar (tercepat):**
 
 1. Buka layar pemutar **Now Playing**.
-2. Ketuk tombol **⋯ (More)**.
-3. Ketuk **Visualization**.
+2. Ketuk tombol **⋯ (Lainnya)**.
+3. Ketuk **Visualisasi**.
 
 **Dari Pengaturan:**
 
 1. Buka tab **Pengaturan**.
-2. Ketuk **Visualization**.
+2. Ketuk **Visualisasi**.
 
 Bagaimanapun, Anda mendarat di **pemilih preset**.
 
@@ -42,10 +42,10 @@ Bagaimanapun, Anda mendarat di **pemilih preset**.
 
 Pemilih preset adalah daftar sederhana tempat Anda memilih bagaimana visualizer dimulai:
 
-- **Auto** berada di bagian atas daftar. Pilih ini untuk membiarkan aplikasi mengacak preset dengan sendirinya, berganti ke yang baru setiap **30 detik** dengan **crossfade** yang mulus. Ini adalah cara termudah untuk menikmati pertunjukan tanpa menyentuh apa pun.
+- **Otomatis** berada di bagian atas daftar. Pilih ini untuk membiarkan aplikasi mengacak preset dengan sendirinya, berganti ke yang baru setiap **30 detik** dengan **crossfade** yang mulus. Ini adalah cara termudah untuk menikmati pertunjukan tanpa menyentuh apa pun.
 - **Preset bernama apa pun** (daftar diurutkan berdasarkan nama) memulai visualizer pada tampilan persis itu. Preset yang terakhir Anda gunakan diingat dan disorot, jadi mudah ditemukan lagi.
 
-Setelah Anda membuat pilihan, ketuk **Start visualization** dan pertunjukan layar penuh dimulai. Seperti yang dikatakan aplikasi: *"Pilih preset untuk memulai dengannya, atau gunakan mode Auto yang mengacak preset, berganti setiap 30 detik dengan crossfade yang mulus."*
+Setelah Anda membuat pilihan, ketuk **Mulai visualisasi** dan pertunjukan layar penuh dimulai. Seperti yang dikatakan aplikasi: *"Pilih preset untuk memulainya, atau gunakan mode Auto yang mengacak preset dan beralih setiap 30 detik dengan transisi crossfade yang mulus."*
 
 ## Kontrol pada Layar Visualizer
 
@@ -54,7 +54,7 @@ Visualizer berjalan layar penuh sehingga tidak ada yang menghalangi visual. **Ke
 Saat kontrol ditampilkan, Anda akan melihat:
 
 - **Judul preset dan penghitung (tengah atas).** Nama preset saat ini, dengan penghitung di bawahnya, seperti **429 / 500**, sehingga Anda selalu tahu yang mana yang Anda lihat dan berapa banyak jumlahnya. Pada tangkapan layar di atas, preset saat ini adalah **Starfield Sectors**.
-- **Panah Previous dan Next (bawah).** Ketuk **Next (>)** untuk melompat ke tampilan berikutnya, atau **Previous (<)** untuk kembali. Ini memungkinkan Anda membolak-balik preset secara manual hingga menemukan yang Anda sukai.
+- **Panah Previous dan Next (bawah).** Ketuk **Berikutnya (>)** untuk melompat ke tampilan berikutnya, atau **Sebelumnya (<)** untuk kembali. Ini memungkinkan Anda membolak-balik preset secara manual hingga menemukan yang Anda sukai.
 - **Tombol Tutup (sudut atas).** Ketuk untuk meninggalkan visualizer dan kembali ke aplikasi.
 
 Layar juga **tetap menyala** saat visualizer aktif, jadi ia tidak akan meredup atau terkunci di tengah pertunjukan.
@@ -63,8 +63,8 @@ Layar juga **tetap menyala** saat visualizer aktif, jadi ia tidak akan meredup a
 
 Anda memiliki dua cara mudah untuk mengganti tampilan:
 
-1. **Secara manual.** Ketuk layar untuk menampilkan kontrol, lalu gunakan panah **Previous** dan **Next** untuk berpindah antar preset satu per satu. Judul dan penghitung di bagian atas diperbarui saat Anda berpindah, dan aplikasi mengingat preset terakhir yang Anda mendarat untuk lain kali.
-2. **Secara otomatis.** Mulai visualizer dalam mode **Auto** (dari pemilih preset). Aplikasi kemudian mengacak preset untuk Anda, berganti setiap **30 detik** dengan crossfade lembut, sehingga pertunjukan terus berubah dengan sendirinya.
+1. **Secara manual.** Ketuk layar untuk menampilkan kontrol, lalu gunakan panah **Sebelumnya** dan **Berikutnya** untuk berpindah antar preset satu per satu. Judul dan penghitung di bagian atas diperbarui saat Anda berpindah, dan aplikasi mengingat preset terakhir yang Anda mendarat untuk lain kali.
+2. **Secara otomatis.** Mulai visualizer dalam mode **Otomatis** (dari pemilih preset). Aplikasi kemudian mengacak preset untuk Anda, berganti setiap **30 detik** dengan crossfade lembut, sehingga pertunjukan terus berubah dengan sendirinya.
 
 ## iPhone, iPad, dan Mac
 
@@ -78,7 +78,7 @@ Bagaimanapun, visual bereaksi terhadap audio persis yang Anda putar, baik itu fi
 ## Tips
 
 - **Ketuk sekali untuk menyembunyikan kontrol** untuk gambar layar penuh yang bersih, lalu ketuk lagi untuk memunculkannya kembali.
-- **Coba mode Auto** pertama kali, lalu beralih ke memilih preset secara manual setelah Anda menemukan gaya yang Anda suka.
+- **Coba mode Otomatis** pertama kali, lalu beralih ke memilih preset secara manual setelah Anda menemukan gaya yang Anda suka.
 - **Penghitung (seperti 429 / 500)** membantu Anda mengingat favorit, sehingga Anda dapat membolak kembali ke preset yang Anda nikmati.
 - **Terus putar.** Visual mengikuti musik, jadi semakin dinamis track, semakin banyak adegan bergerak.
 - **Di Mac**, ubah ukuran jendela visualizer agar sesuai dengan layar Anda atau layar kedua.
@@ -86,7 +86,7 @@ Bagaimanapun, visual bereaksi terhadap audio persis yang Anda putar, baik itu fi
 ## FAQ
 
 {{% ls-details title="Bagaimana cara mengaktifkan visualizer di Evermusic atau Flacbox?" closed="true" %}}
-Buka pemutar Now Playing, ketuk tombol ⋯ (More), dan pilih Visualization. Anda juga dapat membukanya dari Pengaturan > Visualization. Lalu pilih preset (atau Auto) dan ketuk Start visualization. Langkahnya sama di kedua aplikasi.
+Buka pemutar Now Playing, ketuk tombol ⋯ (Lainnya), dan pilih Visualisasi. Anda juga dapat membukanya dari Pengaturan > Visualisasi. Lalu pilih preset (atau Otomatis) dan ketuk Mulai visualisasi. Langkahnya sama di kedua aplikasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Visualizer didasarkan pada apa?" closed="true" %}}
@@ -94,7 +94,7 @@ Ia menggunakan engine projectM open-source, yang memainkan preset gaya Milkdrop.
 {{% /ls-details %}}
 
 {{% ls-details title="Berapa banyak preset visualizer yang ada?" closed="true" %}}
-500 preset. Masing-masing adalah adegan animasi yang berbeda, dan Anda dapat berpindah melaluinya dengan panah Next dan Previous, atau biarkan mode Auto mengacaknya untuk Anda.
+500 preset. Masing-masing adalah adegan animasi yang berbeda, dan Anda dapat berpindah melaluinya dengan panah Next dan Previous, atau biarkan mode Otomatis mengacaknya untuk Anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah visualizer bereaksi terhadap musik?" closed="true" %}}
@@ -102,11 +102,11 @@ Ya. Visual merespons audio yang Anda putar secara real time, sehingga bentuk, wa
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengganti preset visualizer?" closed="true" %}}
-Ketuk layar sekali untuk menampilkan kontrol, lalu gunakan panah Previous dan Next di bagian bawah untuk berpindah antar preset. Nama dan penghitung di bagian atas (misalnya, 429 / 500) diperbarui saat Anda menggantinya. Anda juga dapat memulai dalam mode Auto agar aplikasi mengganti preset secara otomatis.
+Ketuk layar sekali untuk menampilkan kontrol, lalu gunakan panah Previous dan Next di bagian bawah untuk berpindah antar preset. Nama dan penghitung di bagian atas (misalnya, 429 / 500) diperbarui saat Anda menggantinya. Anda juga dapat memulai dalam mode Otomatis agar aplikasi mengganti preset secara otomatis.
 {{% /ls-details %}}
 
-{{% ls-details title="Apa itu mode Auto?" closed="true" %}}
-Mode Auto, dipilih dari pemilih preset, mengacak preset dengan sendirinya, berganti ke yang baru setiap 30 detik dengan crossfade yang mulus. Ini adalah cara termudah untuk menikmati pertunjukan tanpa menyentuh layar.
+{{% ls-details title="Apa itu mode Otomatis?" closed="true" %}}
+Mode Otomatis, dipilih dari pemilih preset, mengacak preset dengan sendirinya, berganti ke yang baru setiap 30 detik dengan crossfade yang mulus. Ini adalah cara termudah untuk menikmati pertunjukan tanpa menyentuh layar.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menyembunyikan kontrol di layar?" closed="true" %}}

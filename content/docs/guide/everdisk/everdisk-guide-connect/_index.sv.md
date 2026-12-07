@@ -8,7 +8,7 @@ readingTime: 11
 ---
 
 
-När du har tryckt på **Start** på [Delning](/docs/guide/everdisk/everdisk-guide-sharing)-skärmen kan andra enheter ansluta till dina filer på fem olika sätt. Välj den metod som passar den enhet du vill använda. I samtliga fall visas den exakta **adressen** du behöver i sektionen **Så ansluter du** på delningsskärmen.
+När du har tryckt på **Starta** på [Delning](/docs/guide/everdisk/everdisk-guide-sharing)-skärmen kan andra enheter ansluta till dina filer på fem olika sätt. Välj den metod som passar den enhet du vill använda. I samtliga fall visas den exakta **adressen** du behöver i sektionen **Så ansluter du** på delningsskärmen.
 
 > Båda enheterna måste vara på **samma Wi-Fi-nätverk** - eller, för en Mac, anslutna med en **USB-kabel** (se sista avsnittet).
 
@@ -17,7 +17,7 @@ När du har tryckt på **Start** på [Delning](/docs/guide/everdisk/everdisk-gui
 Använd detta för att visa foton, videor och musik på en smart-TV eller mediaspelare.
 
 1. I **Inställningar → Delning → Anslutningar**, se till att **TV och mediacenter** är på (det är på som standard).
-2. På delningsskärmen, tryck på **Start**.
+2. På delningsskärmen, tryck på **Starta**.
 3. På din TV, öppna dess inbyggda mediaspelare eller mediaserverapp (den kan heta Media Player, SmartShare, AllShare eller liknande).
 4. Din enhet visas i listan över mediaservrar med sitt namn (till exempel "Speedy-Hare"). Välj den.
 5. Bläddra bland dina delade foton, videor och din musik och börja spela upp. Förhandsvisningsminiatyrer visas automatiskt.
@@ -32,14 +32,14 @@ Att tänka på:
 Använd detta för att ge filer till vem som helst med en webbläsare - ingen app att installera.
 
 1. I **Inställningar → Delning → Anslutningar**, se till att **Webbläsare** är på.
-2. Tryck på **Start**.
+2. Tryck på **Starta**.
 3. På delningsskärmen, kopiera **Webbläsare**-adressen (eller visa dess QR-kod).
 4. På den andra telefonen, surfplattan eller datorn, öppna valfri webbläsare (Safari, Chrome, Edge, Firefox) och skriv in den adressen.
 5. Sidan öppnas med dina delade filer.
 
 I webbläsaren kan den andra personen:
 
-- Växla mellan **list**- och **rutnätsvy** och sortera efter namn, datum eller storlek.
+- Växla mellan vyerna **Lista** och **Rutnät** och sortera efter namn, datum eller storlek.
 - Se riktiga **miniatyrer** för foton, videor, PDF-filer och musikomslag.
 - Öppna ett foto till ett **galleri** i helskärm med svep, nyp för att zooma och ett bildspel.
 - Spela musik i en inbyggd **spelare** med kö, blandning och upprepning.
@@ -53,7 +53,7 @@ Använd detta för att få din enhet att visas som en vanlig disk på en Mac, Wi
 **På en Mac (Finder)**
 
 1. I **Inställningar → Delning → Anslutningar**, se till att **Dator** är på.
-2. Tryck på **Start** och notera adressen för **Dator (WebDAV)**.
+2. Tryck på **Starta** och notera adressen för **Dator (WebDAV)**.
 3. I Finder, välj **Gå → Anslut till server** (eller tryck på **⌘K**).
 4. Skriv in WebDAV-adressen exakt som den visas och klicka på **Anslut**.
 5. Ange inloggning och lösenord om du har angett något, annars anslut som gäst.
@@ -77,7 +77,7 @@ Om anslutningen är skrivskyddad eller dubbelriktad beror på inställningen **F
 SMB är en nätverksdisk för Mac, Windows och Linux, byggd på fildelningen som redan finns i de systemen, så din enhet dyker upp som en vanlig nätverksdisk - och det är den enda anslutningen du kan kryptera.
 
 1. I **Inställningar → Delning → Anslutningar**, se till att **Dator (avancerat)** (SMB-anslutningen) är på.
-2. Tryck på **Start** och notera **SMB**-adressen, som ser ut som `smb://192.168.1.20:4455/Share`.
+2. Tryck på **Starta** och notera **SMB**-adressen, som ser ut som `smb://192.168.1.20:4455/Share`.
 3. Anslut från din dator:
    - **Mac:** din enhet dyker upp av sig själv i **Finders sidofält** under **Platser** (Nätverk) - klicka bara på den och logga in. För att ansluta för hand istället väljer du **Gå → Anslut till server** (**⌘K**) och anger adressen.
    - **Windows:** öppna **Utforskaren**, högerklicka på **Den här datorn** och välj **Anslut en nätverksdisk**, ange sedan `\\<address>\Share` med värddatorn och resursnamnet från delningsskärmen (eller skriv `smb://`-adressen i adressfältet).
@@ -100,7 +100,7 @@ Din klient måste stödja SMB3 - Finder på en modern Mac, eller **Windows 10 oc
 Använd detta för filhanterings- och överföringsappar som talar FTP (till exempel FileZilla eller Cyberduck på en dator).
 
 1. I **Inställningar → Delning → Anslutningar**, se till att **Andra appar och enheter** är på.
-2. Tryck på **Start** och notera **FTP**-adressen.
+2. Tryck på **Starta** och notera **FTP**-adressen.
 3. I din FTP-app, lägg till en ny anslutning med den adressen.
 4. Ange inloggning och lösenord om du har angett något, eller lämna dem tomma för anonym åtkomst.
 
@@ -110,7 +110,7 @@ Använd detta när det inte finns någon Wi-Fi, eller när du vill ha den snabba
 
 1. Anslut din iPhone eller iPad till Mac-datorn med den vanliga laddkabeln.
 2. Om du blir tillfrågad på enheten, tryck på **Lita på den här datorn**.
-3. I Everdisk, tryck på **Start**. Meddelandet **Snabb anslutning tillgänglig** visas och delningsskärmen visar en extra adress med märkningen **Kabelanslutning** som slutar på `.local`.
+3. I Everdisk, tryck på **Starta**. Meddelandet **Snabb anslutning tillgänglig** visas och delningsskärmen visar en extra adress med märkningen **Kabelanslutning** som slutar på `.local`.
 4. På Mac-datorn, öppna Finder → **Gå → Anslut till server** (**⌘K**) och ange den `.local`-adressen (den fungerar för både Webbläsare- och Dator-anslutningarna).
 5. Din enhet öppnas via kabeln - snabbare än Wi-Fi, och datan når aldrig routern eller internet.
 

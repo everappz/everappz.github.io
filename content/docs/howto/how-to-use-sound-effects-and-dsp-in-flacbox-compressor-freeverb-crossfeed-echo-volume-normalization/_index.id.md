@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Jawaban singkat:** Di Flacbox Anda memilih satu **Playback engine** di **Pengaturan > Audio player**: **Standard** (engine sistem Apple), **Universal** (engine FFmpeg), atau **Sound FX** (**engine BASS™**). Engine yang Anda pilih menentukan format file mana yang dapat diputar, jadi pilihan ini penting. Engine **Sound FX** memutar format tambahan yang dilewati sebagian besar aplikasi iPhone (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan musik **MOD dan tracker** lama seperti MOD, XM, IT, dan S3M), dan ini adalah satu-satunya engine yang menjalankan alat suara: **equalizer 10 band**, **Normalisasi Volume**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, dan **rantai DSP** bikinan sendiri. Jadi untuk menggunakan efek dalam panduan ini, atur Playback engine Anda ke **Sound FX** terlebih dahulu. Setiap alat memiliki **preset** siap pakai. Buka mereka di **Pengaturan > Audio player** (Audio effects, Audio equalizer, Signal processing), atau ketuk tombol **⋯ (More)** pada pemutar dan pilih **Audio effects**. Apa pun yang Anda lakukan di sini tidak pernah mengubah file Anda.
+**Jawaban singkat:** Di Flacbox Anda memilih satu **Mesin pemutaran** di **Pengaturan > Pemutar audio > Umum**: **Standar** (engine sistem Apple), **Universal** (engine FFmpeg), atau **Efek Suara** (**engine BASS™**). Engine yang Anda pilih menentukan format file mana yang dapat diputar, jadi pilihan ini penting. Engine **Efek Suara** memutar format tambahan yang dilewati sebagian besar aplikasi iPhone (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan musik **MOD dan tracker** lama seperti MOD, XM, IT, dan S3M), dan ini adalah satu-satunya engine yang menjalankan efek audio dan rantai DSP: **Normalisasi Volume**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, dan **rantai DSP** bikinan sendiri. Jadi untuk menggunakan efek dalam panduan ini, atur Mesin pemutaran Anda ke **Efek Suara** terlebih dahulu. **Ekualiser 10 band** bekerja dengan engine apa pun. Setiap alat memiliki **preset** siap pakai. Buka mereka di **Pengaturan > Pemutar audio** (Efek audio, Ekualiser audio, Pemrosesan sinyal), atau ketuk tombol **⋯ (Lainnya)** pada pemutar dan pilih **Efek audio**. Apa pun yang Anda lakukan di sini tidak pernah mengubah file Anda.
 
 > Penjelasan slider dan preset di bawah ini adalah deskripsi singkat yang sama yang ditampilkan Flacbox kepada Anda di dalam aplikasi, dipadukan dengan sedikit latar belakang tambahan agar Anda mendapatkan gambaran utuh sebelum mengetuk.
 
@@ -25,21 +25,21 @@ Setiap alat bekerja dengan cara yang sama:
 
 Tidak ada yang disimpan ke dalam file Anda. Ini adalah efek langsung. Matikan efek dan suara asli Anda langsung kembali.
 
-## Pilih Playback Engine Anda (Sound FX Memiliki Efek)
+## Pilih Mesin Pemutaran Anda (Efek Suara Memiliki Efek)
 
-Flacbox tidak mencampur engine bersama-sama. Anda memilih **satu** di **Pengaturan > Audio player > Playback engine**, dan engine yang Anda pilih menentukan format file mana yang dapat Anda putar dan apakah efek tersedia. Ada tiga pilihan, ditampilkan di aplikasi dengan nama persis ini:
+Flacbox tidak mencampur engine bersama-sama. Anda memilih **satu** di **Pengaturan > Pemutar audio > Umum > Mesin pemutaran**, dan engine yang Anda pilih menentukan format file mana yang dapat Anda putar dan apakah efek tersedia. Ada tiga pilihan, ditampilkan di aplikasi dengan nama persis ini:
 
-1. **Standard.** Engine sistem bawaan Apple. Menggunakan dekode perangkat keras untuk penggunaan baterai yang lebih rendah.
+1. **Standar.** Engine sistem bawaan Apple. Menggunakan dekode perangkat keras untuk penggunaan baterai yang lebih rendah.
 2. **Universal.** Engine FFmpeg, yang membuka rentang format yang sangat luas.
-3. **Sound FX.** **Engine BASS™**. Ini memutar file lossless dan resolusi tinggi dengan akurasi penuh, menambahkan musik modul (tracker), dan menjalankan setiap efek, equalizer 10 band, dan rantai DSP dalam panduan ini.
+3. **Efek Suara.** **Engine BASS™**. Ini memutar file lossless dan resolusi tinggi dengan akurasi penuh, menambahkan musik modul (tracker), dan menjalankan setiap efek dan rantai DSP dalam panduan ini.
 
-Karena setiap engine mendukung set formatnya sendiri, file yang dapat Anda putar berubah sesuai engine yang Anda pilih. Yang lebih penting, efek, equalizer, dan rantai DSP bekerja **hanya** dengan engine **Sound FX**, jadi pilih itu terlebih dahulu jika Anda ingin menggunakannya.
+Karena setiap engine mendukung set formatnya sendiri, file yang dapat Anda putar berubah sesuai engine yang Anda pilih. Yang lebih penting, efek dan rantai DSP bekerja **hanya** dengan engine **Efek Suara**, jadi pilih itu terlebih dahulu jika Anda ingin menggunakannya. Ekualiser bekerja dengan ketiga engine.
 
-Sound FX dibangun di atas **BASS™**, pustaka audio profesional dari Un4seen Developments. Anda dapat membaca lebih lanjut di halaman utamanya di [un4seen.com](https://www.un4seen.com/).
+Efek Suara dibangun di atas **BASS™**, pustaka audio profesional dari Un4seen Developments. Anda dapat membaca lebih lanjut di halaman utamanya di [un4seen.com](https://www.un4seen.com/).
 
-## Format Musik: Apa yang Ditambahkan Engine Sound FX (BASS™) (Termasuk Musik MOD dan Tracker)
+## Format Musik: Apa yang Ditambahkan Engine Efek Suara (BASS™) (Termasuk Musik MOD dan Tracker)
 
-Dengan engine **Sound FX (BASS™)** dipilih, Flacbox memutar format spesialis di bawah ini, di atas format sehari-hari. Yang paling istimewa adalah **musik modul**, juga disebut **musik tracker**. File modul bukanlah rekaman biasa. Ia menyimpan suara instrumen kecil ditambah sebuah "partitur" yang menyatakan cara memainkannya, dan Flacbox membangun ulang lagu secara langsung dari partitur itu, sebagaimana file-file ini dimaksudkan untuk dimainkan. Pemutar biasa tidak dapat melakukan ini.
+Dengan engine **Efek Suara (BASS™)** dipilih, Flacbox memutar format spesialis di bawah ini, di atas format sehari-hari. Yang paling istimewa adalah **musik modul**, juga disebut **musik tracker**. File modul bukanlah rekaman biasa. Ia menyimpan suara instrumen kecil ditambah sebuah "partitur" yang menyatakan cara memainkannya, dan Flacbox membangun ulang lagu secara langsung dari partitur itu, sebagaimana file-file ini dimaksudkan untuk dimainkan. Pemutar biasa tidak dapat melakukan ini.
 
 | Jenis musik | Format | Perlu diketahui |
 |---|---|---|
@@ -49,25 +49,25 @@ Dengan engine **Sound FX (BASS™)** dipilih, Flacbox memutar format spesialis d
 | **DSD resolusi tinggi** | DSF, DFF | Diputar pada perangkat keras biasa menggunakan DSD over PCM. |
 | **Lossy modern** | Opus, Ogg Vorbis, MP3 | Jenis streaming dan unduhan yang biasa. |
 
-Engine Sound FX juga memutar format arus utama Apple (AAC, ALAC, M4A, WAV, AIFF) dan streaming langsung, jadi efek dan equalizer bekerja pada format itu juga.
+Engine Efek Suara juga memutar format arus utama Apple (AAC, ALAC, M4A, WAV, AIFF) dan streaming langsung, jadi efek dan equalizer bekerja pada format itu juga.
 
 **Mengapa ini membantu Anda:** jika Anda memiliki campuran album FLAC, file DSD resolusi tinggi, dan folder lagu tracker MOD atau XM lama, Flacbox memutar semuanya, dan equalizer serta efek bekerja pada setiap satunya.
 
 ## Tiga Menu yang Akan Anda Gunakan
 
-Flacbox menyimpan alat suaranya di tiga tempat, semuanya di dalam pengaturan audio player. Pertama pastikan **Playback engine** Anda diatur ke **Sound FX** (Pengaturan > Audio player > Playback engine), karena efek, equalizer, dan rantai DSP tersedia hanya dengan engine tersebut.
+Flacbox menyimpan alat suaranya di tiga tempat, semuanya di dalam pengaturan audio player. Pertama pastikan **Mesin pemutaran** Anda diatur ke **Efek Suara** (Pengaturan > Pemutar audio > Umum > Mesin pemutaran), karena efek dan rantai DSP tersedia hanya dengan engine tersebut (ekualiser bekerja dengan engine apa pun).
 
-- **Audio effects** (rak efek): buka pemutar, ketuk **⋯ (More)**, ketuk **Audio effects**. Atau buka **Pengaturan > Audio player > Audio effects**.
-- **Audio equalizer** (10 band dan preset): **Pengaturan > Audio player > Audio equalizer**.
-- **Signal processing** (rantai DSP Anda sendiri): **Pengaturan > Audio player > Signal processing**.
+- **Efek audio** (rak efek): buka pemutar, ketuk **⋯ (Lainnya)**, ketuk **Efek audio**. Atau buka **Pengaturan > Pemutar audio > Efek audio**.
+- **Ekualiser audio** (10 band dan preset): **Pengaturan > Pemutar audio > Ekualiser audio**.
+- **Pemrosesan sinyal** (rantai DSP Anda sendiri): **Pengaturan > Pemutar audio > Pemrosesan sinyal**.
 
-Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size** di **Pengaturan > Audio player**.
+Anda juga dapat mengatur **laju sampel output**, **saluran**, dan **ukuran buffer** di **Pengaturan > Pemutar audio > Umum**.
 
-## Equalizer 10 Band
+## Ekualiser 10 Band
 
 **Apa yang dilakukannya:** Mengubah nada musik, dari bass dalam hingga treble cerah. Ini adalah alat terbaik untuk **bass boost** yang bersih atau ujung atas yang lebih cerah dan lebih jernih. Anggap saja sebagai sepuluh kenop volume, masing-masing untuk irisan suara yang berbeda. Naikkan band untuk membawa bagian itu ke depan, turunkan untuk menariknya kembali. Perubahan kecil beberapa dB biasanya terdengar paling baik, dan ini bekerja pada semua yang Anda putar.
 
-**Cara kerjanya:** Sepuluh slider pada **32, 64, 125, 250, 500 Hz dan 1, 2, 4, 8, 16 kHz**. Masing-masing berkisar dari **-12 dB (cut)** hingga **+12 dB (boost)**. Ada juga **Preamplifier** dari **-24 hingga +24 dB** untuk level keseluruhan. Anda dapat menyimpan preset Anda sendiri dan **mengekspor atau mengimpornya** antar perangkat.
+**Cara kerjanya:** Sepuluh slider pada **32, 64, 125, 250, 500 Hz dan 1, 2, 4, 8, 16 kHz**. Masing-masing berkisar dari **-12 dB (cut)** hingga **+12 dB (boost)**. Ada juga **Prapenguat** dari **-24 hingga +24 dB** untuk level keseluruhan. Anda dapat menyimpan preset Anda sendiri dan **mengekspor atau mengimpornya** antar perangkat.
 
 **Apa yang dilakukan setiap preset bawaan (22 preset):**
 
@@ -96,7 +96,7 @@ Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size
 | **Spoken Word** | Mengangkat rentang suara dan memotong bass dalam. Membuat pembicaraan jelas. |
 | **Vocal Booster** | Mendorong bagian tengah tempat suara berada, memotong di sekitarnya. Vokal menonjol. |
 
-**Tips untuk bass:** Mulai dengan **Bass Booster**, lalu, jika terdengar keruh, turunkan Preamplifier 1 hingga 2 dB sehingga tidak ada yang terdistorsi.
+**Tips untuk bass:** Mulai dengan **Bass Booster**, lalu, jika terdengar keruh, turunkan Prapenguat 1 hingga 2 dB sehingga tidak ada yang terdistorsi.
 
 ## Normalisasi Volume (Kenyaringan Merata)
 
@@ -192,8 +192,8 @@ Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size
 
 | Preset | Apa yang dilakukannya |
 |---|---|
-| **Classic** | Sapuan wah klasik yang seimbang. Titik awal yang baik untuk funk dan rock. |
-| **Slow** | Sapuan lambat dan lebar yang melayang lembut naik dan turun. Bagus untuk pad dan nada panjang. |
+| **Classic Wah** | Sapuan wah klasik yang seimbang. Titik awal yang baik untuk funk dan rock. |
+| **Slow Sweep** | Sapuan lambat dan lebar yang melayang lembut naik dan turun. Bagus untuk pad dan nada panjang. |
 | **Funky** | Sapuan cepat dan punchy dengan banyak gerakan. Menambahkan gigitan ritmis pada gitar dan synth. |
 | **Deep** | Sapuan dalam dan lebar dimulai dari frekuensi rendah. Besar dan dramatis. |
 | **Subtle** | Gerakan lembut dan tak mencolok. Menambahkan karakter tanpa mendominasi suara. |
@@ -267,7 +267,7 @@ Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size
 | **Room** | Gema pendek dan alami, seperti ruangan kecil. Menambahkan ruang tanpa mengaburkan suara. |
 | **Tape** | Pengulangan sedang yang hangat yang memudar bertahap, seperti tape delay lama. |
 | **Dub** | Pengulangan panjang dan berat dengan feedback kuat. Besar, dubby, dan lapang. |
-| **Ping Pong** | Gema memantul antara speaker kiri dan kanan untuk efek stereo yang lebar. |
+| **Ping-Pong** | Gema memantul antara speaker kiri dan kanan untuk efek stereo yang lebar. |
 | **Long** | Pengulangan lambat dan berjarak lebar yang menjuntai jauh di belakang suara. |
 
 ## Chorus (Suara Lebih Tebal, Lebih Lebar)
@@ -292,7 +292,7 @@ Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size
 | **Ensemble** | Kilau berlapis penuh yang membuat satu instrumen terdengar seperti beberapa. |
 | **Vibrato** | Sepenuhnya wet dengan rate cepat, untuk vibrato bergoyang alih-alih chorus halus. |
 | **Wide** | Kilau lambat dan lebar yang membuka citra stereo. Lapang dan penuh mimpi. |
-| **Twelve-String** | Kilau cerah dan resonan yang mengingatkan pada gitar dua belas senar. |
+| **12-String** | Kilau cerah dan resonan yang mengingatkan pada gitar dua belas senar. |
 
 ## Distortion (Kekasaran dan Ketajaman)
 
@@ -318,7 +318,7 @@ Anda juga dapat mengatur **output sample rate**, **channels**, dan **buffer size
 | **Fuzz** | Fuzz tebal dan jenuh. Berat dan penuh harmonik. |
 | **Metal** | Nada high-gain yang rapat dan fokus mid untuk suara agresif dan berat. |
 | **Screamer** | Overdrive yang diboost mid yang menembus, seperti tube screamer. |
-| **LoFi** | Distorsi pita sempit yang dihancurkan untuk karakter lo-fi yang kasar. |
+| **Lo-Fi** | Distorsi pita sempit yang dihancurkan untuk karakter lo-fi yang kasar. |
 
 ## Rotate (Stereo Berputar)
 
@@ -367,13 +367,13 @@ Crossfeed memperbaiki ini dengan mencampur sedikit jumlah yang difilter dari set
 | **Speaker-like** | Disetel untuk reproduksi gaya speaker yang paling alami melalui headphone. |
 | **Vintage Stereo** | Crossfeed agresif yang disetel untuk campuran tahun 1960-an dan 1970-an dengan drum dan vokal yang di-pan keras. |
 
-## Signal Processing: Bangun Rantai DSP Anda Sendiri
+## Pemrosesan Sinyal: Bangun Rantai DSP Anda Sendiri
 
-Di luar efek siap pakai, Flacbox memungkinkan Anda membangun rantai Anda sendiri di **Pengaturan > Audio player > Signal processing**. Seperti yang dijelaskan aplikasi saat rantai kosong: *"Ketuk + untuk menambahkan efek. Nyalakan atau matikan masing-masing dengan sakelarnya, seret untuk mengatur ulang, ketuk untuk mengedit parameternya, dan tekan lama untuk menduplikasi atau menghapus."*
+Di luar efek siap pakai, Flacbox memungkinkan Anda membangun rantai Anda sendiri di **Pengaturan > Pemutar audio > Pemrosesan sinyal**. Seperti yang dijelaskan aplikasi saat rantai kosong: *"Ketuk + untuk menambahkan efek. Nyalakan atau matikan masing-masing dengan sakelarnya, seret untuk mengatur ulang, ketuk untuk mengedit parameternya, dan tekan lama untuk menduplikasi atau menghapus."*
 
-**Urutan itu penting**: filter sebelum distorsi terdengar berbeda dari filter yang sama setelahnya. Anda juga dapat mengarahkan seluruh rantai ke **All channels**, **Left channel**, atau **Right channel**.
+**Urutan itu penting**: filter sebelum distorsi terdengar berbeda dari filter yang sama setelahnya. Anda juga dapat mengarahkan seluruh rantai ke **Semua saluran**, **Saluran kiri**, atau **Saluran kanan**.
 
-Di bawah ini adalah setiap blok, dengan teks aplikasi sendiri untuk setiap slider dan setiap preset.
+Di bawah ini adalah blok yang paling sering digunakan, dengan teks aplikasi sendiri untuk setiap slider dan setiap preset. Aplikasi memiliki beberapa blok lagi selain yang dibahas dalam panduan ini.
 
 ### Gain (Trim Level)
 
@@ -447,14 +447,14 @@ Menaikkan atau menurunkan level pada satu titik dalam rantai.
 
 | Preset | Apa yang dilakukannya |
 |---|---|
-| **Mains Hum 60** | Menghilangkan dengung listrik 60 Hz (listrik Amerika Utara). Titik awal netral. |
-| **Mains Hum 50** | Menghilangkan dengung listrik 50 Hz (listrik Eropa dan lainnya). |
+| **Hum 60 Hz** | Menghilangkan dengung listrik 60 Hz (listrik Amerika Utara). Titik awal netral. |
+| **Hum 50 Hz** | Menghilangkan dengung listrik 50 Hz (listrik Eropa dan lainnya). |
 | **Rumble** | Memotong gemuruh atau resonansi frekuensi rendah tanpa menipiskan seluruh bagian bawah. |
 | **Mud** | Mengeruk kekeruhan low-mid untuk suara yang lebih bersih dan lebih jernih. |
 | **Boxy** | Menghilangkan honk mid-range yang kotak. |
 | **Harsh** | Menjinakkan puncak yang kasar dan menusuk di upper-mid. |
 
-### Peaking (Band EQ Parametrik)
+### Parametric EQ (Band Peaking)
 
 | Kontrol | Apa yang dilakukannya | Rentang (default) |
 |---|---|---|
@@ -528,12 +528,12 @@ Menaikkan atau menurunkan level pada satu titik dalam rantai.
 | Kontrol | Apa yang dilakukannya | Rentang (default) |
 |---|---|---|
 | **Bit depth** | Mengatur berapa banyak bit yang menggambarkan setiap sampel. Lebih sedikit bit berarti langkah lebih kasar dan lebih banyak noise kuantisasi, untuk suara digital yang kasar dan berbutir. | 1 hingga 16 bit (16) |
-| **Sample rate** | Menurunkan sampel audio. Pada seratus persen rate tak tersentuh; turunkan untuk menahan setiap sampel lebih lama, menumpulkan highs dan menambahkan tepi aliasing yang kasar. | 1% hingga 100% (100%) |
+| **Laju sampel** | Menurunkan sampel audio. Pada seratus persen rate tak tersentuh; turunkan untuk menahan setiap sampel lebih lama, menumpulkan highs dan menambahkan tepi aliasing yang kasar. | 1% hingga 100% (100%) |
 
 | Preset | Apa yang dilakukannya |
 |---|---|
 | **Vintage** | Penurunan kualitas yang halus, seperti sampler digital awal. |
-| **LoFi** | Lo-fi 8-bit half-rate klasik. Berbutir dan retro. |
+| **Lo-Fi** | Lo-fi 8-bit half-rate klasik. Berbutir dan retro. |
 | **Crunch** | Penghancuran lebih berat dengan tepi renyah yang terdengar. |
 | **Gritty** | Kasar dan berbutir. Langkah antar level jelas. |
 | **Destroy** | Pengurangan ekstrem. Kasar, pecah, hampir tak dikenali. |
@@ -572,7 +572,7 @@ Menaikkan atau menurunkan level pada satu titik dalam rantai.
 
 | Kontrol | Apa yang dilakukannya | Rentang (default) |
 |---|---|---|
-| **Time** | Mengatur jeda sebelum setiap gema. Waktu pendek memberikan slapback rapat; waktu lebih panjang menjarakkan pengulangan lebih jauh. | 0.01 hingga 2 s (0.25) |
+| **Waktu** | Mengatur jeda sebelum setiap gema. Waktu pendek memberikan slapback rapat; waktu lebih panjang menjarakkan pengulangan lebih jauh. | 0.01 hingga 2 s (0.25) |
 | **Feedback** | Mengatur seberapa banyak dari setiap gema diumpankan kembali. Nilai rendah memberikan pengulangan tunggal; nilai lebih tinggi membangun serangkaian gema panjang yang menjuntai. | 0 hingga 0.95 (0.4) |
 | **Mix** | Memadukan gema dengan aslinya. Pada nol persen Anda hanya mendengar sinyal dry; pada seratus persen hanya gema. | 0% hingga 100% (0%) |
 
@@ -602,7 +602,7 @@ Menaikkan atau menurunkan level pada satu titik dalam rantai.
 
 ## Cara Semuanya Bekerja di Balik Layar (Versi Sederhana)
 
-- **Engine:** Anda memilih satu di Pengaturan > Audio player > Playback engine: **Standard** (sistem), **Universal** (FFmpeg), atau **Sound FX** (**engine BASS™** dari [Un4seen Developments](https://www.un4seen.com/)). Engine yang Anda pilih menentukan format mana yang diputar, dan efek, equalizer, serta rantai DSP berjalan hanya di engine Sound FX.
+- **Engine:** Anda memilih satu di Pengaturan > Pemutar audio > Umum > Mesin pemutaran: **Standar** (sistem), **Universal** (FFmpeg), atau **Efek Suara** (**engine BASS™** dari [Un4seen Developments](https://www.un4seen.com/)). Engine yang Anda pilih menentukan format mana yang diputar, dan efek serta rantai DSP berjalan hanya di engine Efek Suara. Ekualiser bekerja di engine apa pun.
 - **Format:** engine BASS™ menambahkan FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan musik modul (tracker) di atas format sistem dan FFmpeg.
 - **Efek:** equalizer, compressor, dan sebagian besar efek menggunakan add-on efek BASS™. Freeverb adalah reverb Freeverb. Chorus, Flanger, dan Distortion menggunakan efek gaya DirectX klasik dengan kontrolnya sendiri.
 - **Normalisasi Volume:** perata kenyaringan **EBU R128** langsung (standar kenyaringan yang digunakan dalam siaran dan streaming).
@@ -621,11 +621,11 @@ Karena semua ini berjalan langsung saat musik diputar, efek:
 
 **Mendengarkan sehari-hari**
 
-- **Lebih banyak bass, dengan bersih:** Equalizer > Bass Booster, lalu turunkan Preamplifier 1 hingga 2 dB. Atau tambahkan DSP Low Shelf pada Bass Boost.
+- **Lebih banyak bass, dengan bersih:** Ekualiser > Bass Booster, lalu turunkan Prapenguat 1 hingga 2 dB. Atau tambahkan DSP Low Shelf pada Bass Boost.
 - **Volume merata di daftar putar campuran:** Normalisasi Volume > Standard, ditambah Compressor > Soft.
 - **Pemolesan keseluruhan yang lembut:** Compressor > Transparent, ditambah Normalisasi Volume > Light.
-- **Vokal lebih jernih:** Equalizer > Vocal Booster, atau blok DSP Peaking pada Vocal Boost.
-- **Suara lebih penuh pada speaker ponsel kecil:** Equalizer > Small Speakers.
+- **Vokal lebih jernih:** Ekualiser > Vocal Booster, atau blok DSP Parametric EQ pada Vocal Boost.
+- **Suara lebih penuh pada speaker ponsel kecil:** Ekualiser > Small Speakers.
 
 **Headphone**
 
@@ -637,28 +637,28 @@ Karena semua ini berjalan langsung saat musik diputar, efek:
 **Waktu tenang dan audio ucapan**
 
 - **Mendengarkan tenang larut malam:** Normalisasi Volume > Night, ditambah Compressor > Late Night.
-- **Podcast dan buku audio:** Compressor > Voice / Podcast, ditambah Equalizer > Spoken Word.
+- **Podcast dan buku audio:** Compressor > Voice / Podcast, ditambah Ekualiser > Spoken Word.
 - **Suara paling keras dan paling merata di mobil berisik:** Normalisasi Volume > Strong, ditambah Compressor > Heavy.
 
 **Memperbaiki masalah**
 
-- **Jinakkan rekaman yang kasar dan cerah:** Equalizer > Treble Reducer, atau blok DSP Peaking pada Tame Harsh.
-- **Hilangkan dengung listrik:** rantai DSP > Notch > Mains Hum 60 (atau Mains Hum 50 di Eropa).
+- **Jinakkan rekaman yang kasar dan cerah:** Ekualiser > Treble Reducer, atau blok DSP Parametric EQ pada Tame Harsh.
+- **Hilangkan dengung listrik:** rantai DSP > Notch > Hum 60 Hz (atau Hum 50 Hz di Eropa).
 - **Bass lebih rapat dan lebih bersih:** DSP High Pass > Tighten, untuk memotong low end yang menggema.
-- **Kurangi gema pada campuran bass-berat:** DSP Low Shelf > Trim Bass, atau Peaking > De-Boom.
+- **Kurangi gema pada campuran bass-berat:** DSP Low Shelf > Trim Bass, atau Parametric EQ > De-Boom.
 
 **Kreatif dan menyenangkan**
 
 - **Nuansa hangat dan lapang:** Freeverb > Hall, dijaga rendah.
 - **Gitar penuh mimpi dan lapang:** Chorus > Wide, ditambah Echo > Long.
-- **Lo-fi retro:** rantai DSP > Bit Crusher (LoFi) ke Soft Clip (Warm).
+- **Lo-fi retro:** rantai DSP > Bit Crusher (Lo-Fi) ke Soft Clip (Warm).
 - **Gerakan funky pada lagu elektronik:** Auto Wah > Funky, atau Phaser > Fast.
 - **Sapuan pesawat jet klasik:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Engine suara apa yang digunakan Flacbox?" closed="true" %}}
-Anda memilih satu Playback engine di Pengaturan > Audio player: Standard (engine sistem Apple), Universal (engine FFmpeg), atau Sound FX (engine BASS™ dari Un4seen Developments, un4seen.com). Engine yang Anda pilih menentukan format file mana yang diputar. Sound FX adalah yang memutar format tambahan seperti FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan musik MOD atau tracker, dan ini adalah satu-satunya engine yang menyediakan efek langsung, equalizer 10 band, dan rantai DSP. Untuk menggunakan efek, atur Playback engine ke Sound FX.
+Anda memilih satu Mesin pemutaran di Pengaturan > Pemutar audio > Umum: Standar (engine sistem Apple), Universal (engine FFmpeg), atau Efek Suara (engine BASS™ dari Un4seen Developments, un4seen.com). Engine yang Anda pilih menentukan format file mana yang diputar. Efek Suara adalah yang memutar format tambahan seperti FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, dan musik MOD atau tracker, dan ini adalah satu-satunya engine yang menyediakan efek langsung dan rantai DSP. Ekualiser 10 band bekerja dengan engine apa pun. Untuk menggunakan efek, atur Mesin pemutaran ke Efek Suara.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah Flacbox memutar MOD, XM, IT, dan musik tracker atau modul lainnya?" closed="true" %}}
@@ -678,15 +678,15 @@ Preset adalah pengaturan siap pakai untuk sebuah efek. Alih-alih menggeser slide
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara membuka efek audio di Flacbox?" closed="true" %}}
-Buka pemutar Now Playing, ketuk tombol ⋯ (More), dan pilih Audio effects. Atau buka Pengaturan > Audio player > Audio effects. Ketuk efek, nyalakan sakelarnya, dan pilih preset, atau buka slider untuk menyesuaikan halus.
+Buka pemutar Now Playing, ketuk tombol ⋯ (Lainnya), dan pilih Efek audio. Atau buka Pengaturan > Pemutar audio > Efek audio. Ketuk efek, nyalakan sakelarnya, dan pilih preset, atau buka slider untuk menyesuaikan halus.
 {{% /ls-details %}}
 
 {{% ls-details title="Di mana equalizer, dan apa pengaturan terbaik?" closed="true" %}}
-Buka Pengaturan > Audio player > Audio equalizer. Ia memiliki 10 band dari 32 Hz hingga 16 kHz, masing-masing dari -12 hingga +12 dB, ditambah Preamplifier -24 hingga +24 dB dan 22 preset. Untuk lebih banyak bass, gunakan Bass Booster. Untuk suara lebih jernih, gunakan Vocal Booster atau Pop. Untuk suara lebih cerah, gunakan Treble Booster. Lalu sesuaikan band tunggal sesuai selera.
+Buka Pengaturan > Pemutar audio > Ekualiser audio. Ia memiliki 10 band dari 32 Hz hingga 16 kHz, masing-masing dari -12 hingga +12 dB, ditambah Prapenguat -24 hingga +24 dB dan 22 preset. Untuk lebih banyak bass, gunakan Bass Booster. Untuk suara lebih jernih, gunakan Vocal Booster atau Pop. Untuk suara lebih cerah, gunakan Treble Booster. Lalu sesuaikan band tunggal sesuai selera.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara meningkatkan bass di Flacbox?" closed="true" %}}
-Dua cara mudah. Di Audio equalizer, pilih Bass Booster (atau naikkan band 32 Hz dan 64 Hz beberapa dB). Atau, di Signal processing, tambahkan blok Low Shelf yang diatur ke Bass Boost. Dalam kedua kasus, turunkan Preamplifier atau tambahkan blok Gain 1 hingga 2 dB sehingga bass tetap bersih dan tidak terdistorsi.
+Dua cara mudah. Di Ekualiser audio, pilih Bass Booster (atau naikkan band 32 Hz dan 64 Hz beberapa dB). Atau, di Pemrosesan sinyal, tambahkan blok Low Shelf yang diatur ke Bass Boost. Dalam kedua kasus, turunkan Prapenguat atau tambahkan blok Gain 1 hingga 2 dB sehingga bass tetap bersih dan tidak terdistorsi.
 {{% /ls-details %}}
 
 {{% ls-details title="Preset equalizer mana yang terbaik untuk musik saya?" closed="true" %}}
@@ -705,12 +705,12 @@ Crossfeed mencampur sedikit channel kiri dan kanan bersama sehingga headphone te
 Normalisasi Volume mencocokkan kenyaringan antara lagu-lagu yang berbeda. Compressor meratakan bagian keras dan pelan di dalam satu lagu. Keduanya menyelesaikan masalah yang berbeda dan bekerja baik bersama-sama, terutama di mobil atau tempat berisik.
 {{% /ls-details %}}
 
-{{% ls-details title="Apa itu rantai Signal processing (DSP)?" closed="true" %}}
-Ini adalah rak bikinan sendiri di Pengaturan > Audio player > Signal processing. Tambahkan blok seperti filter, shelf, gain, soft clip, bit crusher, ring modulator, tremolo, delay, dan stereo width, susun dalam urutan apa pun, nyalakan atau matikan masing-masing, dan arahkan rantai ke semua channel, kiri, atau kanan. Karena urutan penting, Anda dapat merancang persis suara yang Anda inginkan.
+{{% ls-details title="Apa itu rantai Pemrosesan sinyal (DSP)?" closed="true" %}}
+Ini adalah rak bikinan sendiri di Pengaturan > Pemutar audio > Pemrosesan sinyal. Tambahkan blok seperti filter, shelf, gain, soft clip, bit crusher, ring modulator, tremolo, delay, dan stereo width, susun dalam urutan apa pun, nyalakan atau matikan masing-masing, dan arahkan rantai ke semua channel, kiri, atau kanan. Karena urutan penting, Anda dapat merancang persis suara yang Anda inginkan.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa perbedaan antara Equalizer, efek, dan rantai DSP?" closed="true" %}}
-Equalizer adalah kontrol nada 10 band sederhana. Audio effects adalah alat siap pakai (compressor, reverb, echo, dan sebagainya) dengan preset. Rantai DSP adalah tempat Anda membangun urutan efek Anda sendiri dari blok individual. Anda dapat menjalankan ketiganya secara bersamaan.
+Equalizer adalah kontrol nada 10 band sederhana. Efek audio adalah alat siap pakai (compressor, reverb, echo, dan sebagainya) dengan preset. Rantai DSP adalah tempat Anda membangun urutan efek Anda sendiri dari blok individual. Anda dapat menjalankan ketiganya secara bersamaan.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah efek mengubah atau merusak file musik saya?" closed="true" %}}
@@ -738,7 +738,7 @@ Ya. Efek berjalan di dalam engine BASS™, jadi mereka berlaku untuk file lokal,
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengubah kualitas output audio?" closed="true" %}}
-Ya. Di Pengaturan > Audio player Anda dapat mengatur output sample rate, jumlah channel, dan buffer size agar sesuai dengan headphone, speaker, atau DAC Anda.
+Ya. Di Pengaturan > Pemutar audio > Umum Anda dapat mengatur output sample rate, jumlah channel, dan buffer size agar sesuai dengan headphone, speaker, atau DAC Anda.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa pengaturan awal yang baik untuk headphone?" closed="true" %}}

@@ -44,7 +44,7 @@ Följ dessa steg för att ansluta din WD My Cloud Home till Evermusic:
    Svep genom introduktions-/handledningssidorna tills du når den sista installationsskärmen.
 
 4. **Anslut till molnlagring**  
-   Öppna **Anslutningar**, tryck på **Anslut till molnlagring**, tryck på **WD My Cloud Home** från listan över tillgängliga molnlagringstjänster.
+   Öppna **Anslutningar**, tryck på **Anslut en molnlagring**, tryck på **WD My Cloud Home** från listan över tillgängliga molnlagringstjänster.
 
 5. **Ange dina inloggningsuppgifter**  
    Logga in med de inloggningsuppgifter du skapade när du registrerade din WD My Cloud Home-enhet på [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Du har full kontroll över dina filer, möjlighet att redigera taggar, ändra up
 
 ## Hur man spelar musik på iPhone från WD MyCloud EX2 Ultra, WD MyCloud Mirror eller annan WD MyCloud-lagring
 
-När du lägger till en anslutning i appen via **Anslutningar > Anslut molntjänst > My Cloud Home** är den utformad för att officiellt stödja WD MyCloud Home-enheter.
+När du lägger till en anslutning i appen via **Anslutningar > Anslut en molnlagring > My Cloud Home** är den utformad för att officiellt stödja WD MyCloud Home-enheter.
 
 Om du dock har lyckats ansluta din WD MyCloud EX2 Ultra, WD MyCloud Mirror eller annan WD MyCloud-lagring, finns här en lösning som hjälper dig att använda den.
 
@@ -73,7 +73,7 @@ Använd Evermusics filhanterare för att ladda upp dina låtar till denna mapp. 
 
 **Steg:** 
 
-1. **Anslut till WD MyCloud-lagring:** Gå till *Anslutningar > Anslut molntjänst > My Cloud Home*.
+1. **Anslut till WD MyCloud-lagring:** Gå till *Anslutningar > Anslut en molnlagring > My Cloud Home*.
 2. **Skapa en mapp:** På den anslutna molntjänsten (synlig bara i appen).
 3. **Ladda upp musikfiler:** Ladda upp dina lokala ljudfiler från enheten till denna mapp.
 4. **Ta bort lokala filer:** När de har laddats upp, ta bort originalen från din enhet om det behövs.

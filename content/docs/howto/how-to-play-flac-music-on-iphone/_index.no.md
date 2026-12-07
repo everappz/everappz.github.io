@@ -71,11 +71,11 @@ Det er mer enn 120 formater totalt, noe som dekker så godt som alt i en moderne
 
 ## Tre lydmotorer, inkludert BASS-motoren
 
-Du kan velge avspillingsmotor i Innstillinger, deretter Audio Player, deretter Audio Codec:
+Du kan velge avspillingsmotor i Innstillinger, deretter Lydavspiller, deretter Generelt, deretter Avspillingsmotor:
 
-- **System Codec + FFmpeg** — maksimal kompatibilitet og stabilitet.
-- **FFmpeg** — tvinger frem FFmpeg-banen, som låser opp tonehøydekorreksjon og en tilpasset utgangssamplingsfrekvens.
-- **BASS™-motor** — den profesjonelle avspillingskjernen som ble lagt til i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser opp sanntids lydeffekter, DSP-prosessoren, musikkvisualiseringen, tracker- og MOD-avspilling og resampling av høy kvalitet. Den legger også til uavhengig tonehøydekontroll (±60 semitones) og tempokontroll (0.1× til 4×).
+- **Standard** — maksimal kompatibilitet og stabilitet.
+- **Universell** — tvinger frem FFmpeg-banen, som låser opp tonehøydekorreksjon og en tilpasset utgangssamplingsfrekvens.
+- **Lydeffekter** — den profesjonelle BASS™-avspillingskjernen som ble lagt til i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser opp sanntids lydeffekter, DSP-prosessoren, musikkvisualiseringen, tracker- og MOD-avspilling og resampling av høy kvalitet. Den legger også til uavhengig tonehøydekontroll (±60 semitones) og tempokontroll (0.1× til 4×).
 
 ## 10-bånds equalizer, bass boost og forforsterker
 

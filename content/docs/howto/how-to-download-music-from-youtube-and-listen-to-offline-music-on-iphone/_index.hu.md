@@ -1,7 +1,7 @@
 ---
-title: "Hogyan tölts le zenét a YouTube-ról és hallgass offline zenét iPhone-on"
+title: "Hogyan töltsön le zenét a YouTube-ról és hallgasson offline zenét iPhone-on"
 date: 2021-12-01
-description: "Tanuld meg, hogyan konvertáld a YouTube videókat hanggá, töltsd le a zenefájlokat, és használd az Evermusic alkalmazást offline hallgatáshoz iPhone-on vagy Mac-en."
+description: "Ismerje meg, hogyan konvertálhatja a YouTube videókat hanggá, töltheti le a zenefájlokat, és használhatja az Evermusic alkalmazást offline hallgatáshoz iPhone-on vagy Mac-en."
 keywords: ["youtube letöltés", "offline zene iphone", "evermusic", "youtube mp3 konvertálás", "youtube zenelejátszó", "clipgrab", "hang letöltés"]
 tags: ["zene", "hang", "lejátszó", "iphone", "lejátszás", "offline", "letöltés", "youtube"]
 readingTime: 5
@@ -10,29 +10,29 @@ readingTime: 5
 {{< ls-author-byline >}}
 
 
-**Összefoglaló:** Konvertáld a YouTube videókat MP3 formátumba egy böngésző-alapú konverterrel vagy az ingyenes ClipGrab asztali alkalmazással. Ezután importáld az audiofájlokat az Evermusic-ba iPhone-odon vagy Mac-eden az offline lejátszáshoz -- nincs szükség internetre.
+**Összefoglaló:** Konvertálja a YouTube videókat MP3 formátumba egy böngésző-alapú konverterrel vagy az ingyenes ClipGrab asztali alkalmazással. Ezután importálja az audiofájlokat az Evermusic-ba iPhone-ján vagy Mac-jén az offline lejátszáshoz -- nincs szükség internetre.
 
 A YouTube egy kedvelt platform videók streamelésére, de a lassú vagy megbízhatatlan internetkapcsolat akadályozhatja a zenehallgatási élményt. Ilyen esetekben a kedvenc dalok letöltése offline hallgatásra válik előnyben részesített lehetőséggé.
 
-Az Evermusic, amely elérhető iPhone-ra, iPad-re és Mac-re, nemcsak offline zenelejátszást tesz lehetővé, hanem azt is, hogy kedvenc YouTube dalaidat internetkapcsolat nélkül élvezd.
+Az Evermusic, amely elérhető iPhone-ra, iPad-re és Mac-re, nemcsak offline zenelejátszást tesz lehetővé, hanem azt is, hogy kedvenc YouTube dalait internetkapcsolat nélkül élvezze.
 
-Ez a cikk végigvezet azon a folyamaton, hogyan játssz le YouTube dalokat offline a mobileszközödön az Evermusic alkalmazás segítségével.
+Ez a cikk végigvezet azon a folyamaton, hogyan játsszon le YouTube dalokat offline a mobileszközén az Evermusic alkalmazás segítségével.
 
-## Hogyan hallgass YouTube dalokat az Evermusic-kal
+## Hogyan hallgasson YouTube dalokat az Evermusic-kal
 
-A dalok letöltése az egyik módja a zenehallgatásnak, még megbízhatatlan internet mellett is. Az offline zenelejátszás különösen hasznos utazás közben, vagy ha az internetkapcsolatod folyamatosan megszakad.
+A dalok letöltése az egyik módja a zenehallgatásnak, még megbízhatatlan internet mellett is. Az offline zenelejátszás különösen hasznos utazás közben, vagy ha az internetkapcsolata folyamatosan megszakad.
 
-A zene letöltéséhez csatlakoztasd eszközödet egy stabil internetkapcsolatú routerhez vagy hozzáférési ponthoz, töltsd le a dalaidat, és hallgasd őket offline az Evermusic segítségével.
+A zene letöltéséhez csatlakoztassa eszközét egy stabil internetkapcsolatú routerhez vagy hozzáférési ponthoz, töltse le a dalait, és hallgassa őket offline az Evermusic segítségével.
 
 Mi a helyzet a dalok letöltésével a YouTube-ról? Íme a következő lépések:
 
 ## YouTube videó konvertálása MP3-ba
 
-Mielőtt YouTube dalokat hallgatnál az eszközödön, a zenefájlt videó formátumból hang formátumba kell konvertálnod. A megközelítés azonban nem feltétlenül olyan egyszerű, mint a "letöltés" gombra kattintani, mert a YouTube-nak nincs ilyen gombja. Ehelyett YouTube-MP3 konverter szolgáltatásait használhatod.
+Mielőtt YouTube dalokat hallgatna az eszközén, a zenefájlt videó formátumból hang formátumba kell konvertálnia. A megközelítés azonban nem feltétlenül olyan egyszerű, mint a "letöltés" gombra kattintani, mert a YouTube-nak nincs ilyen gombja. Ehelyett YouTube-MP3 konverter szolgáltatásait használhatja.
 
 ### 1. lépés: A YouTube link másolása
 
-Először menj arra a YouTube videóra, amelyet hangfájllá szeretnél konvertálni. Nyisd meg a YouTube-ot a Safariban, keresd meg a videót, és tartsd nyomva a videó címét a helyi menü megnyitásához. Válaszd a "Másolás" műveletet a videó URL-jének vágólapra másolásához. A "Megosztás" gombra kattintva is másolhatod a videó linkjét.
+Először menjen arra a YouTube videóra, amelyet hangfájllá szeretne konvertálni. Nyissa meg a YouTube-ot a Safariban, keresse meg a videót, és tartsa nyomva a videó címét a helyi menü megnyitásához. Válassza a "Másolás" műveletet a videó URL-jének vágólapra másolásához. A "Megosztás" gombra kattintva is másolhatja a videó linkjét.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_483d5b4e7bb2459280a1f3555bbf4a41~mv2.jpg"
@@ -43,7 +43,7 @@ Először menj arra a YouTube videóra, amelyet hangfájllá szeretnél konvert�
 
 ### 2. lépés: YouTube-MP3 konverter használata
 
-Ezután menj egy YouTube-MP3 konverter weboldalra és illeszd be az URL linket a szövegmezőbe. Kattints a "Konvertálás" gombra és várd meg, amíg a művelet befejeződik. A weboldal ezután megad egy linket, amelyre kattintva letöltheted a konvertált hangfájlt.
+Ezután menjen egy YouTube-MP3 konverter weboldalra és illessze be az URL linket a szövegmezőbe. Kattintson a "Konvertálás" gombra és várja meg, amíg a művelet befejeződik. A weboldal ezután megad egy linket, amelyre kattintva letöltheti a konvertált hangfájlt.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_200ac3cb05d24fbe82ca4139dffab17e~mv2.png"
@@ -54,7 +54,7 @@ Ezután menj egy YouTube-MP3 konverter weboldalra és illeszd be az URL linket a
 
 ### 3. lépés: Az MP3 fájl mentése
 
-A fájl általában MP3 formátumba konvertálódik, bár más hangformátumok is elérhetők. A fájl letöltése után választhatsz, hogy iCloud-ban vagy Helyi fájlokban tárolod.
+A fájl általában MP3 formátumba konvertálódik, bár más hangformátumok is elérhetők. A fájl letöltése után választhat, hogy iCloud-ban vagy Helyi fájlokban tárolja.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_daf0349d6e3e464699c4bd44182e4548~mv2.png"
@@ -63,13 +63,13 @@ A fájl általában MP3 formátumba konvertálódik, bár más hangformátumok i
   width="400"
 >}}
 
-Fájlok átvitelekor egyik Apple eszközről a másikra az AirDrop funkciót használhatod a letöltött fájl megosztásához más eszközökkel.
+Fájlok átvitelekor egyik Apple eszközről a másikra az AirDrop funkciót használhatja a letöltött fájl megosztásához más eszközökkel.
 
 ### 4. lépés: Az MP3 fájl hozzáadása az Evermusic-hoz
 
-Ha nincs meg az Evermusic alkalmazás, töltsd le az App Store-ból. Az alkalmazás ingyenes és számos funkcióval rendelkezik, mint felhő lejátszó, hangszínszabályzó, audio címke szerkesztő és fájlkezelő.
+Ha nincs meg az Evermusic alkalmazás, töltse le az App Store-ból. Az alkalmazás ingyenes és számos funkcióval rendelkezik, mint felhő lejátszó, hangszínszabályzó, audio címke szerkesztő és fájlkezelő.
 
-Miután letöltötted a fájlt az eszközödre, add hozzá a zenét az alkalmazásodhoz. Az Evermusic rendelkezik fájlkezelő funkcióval, ahol tárolhatod és kezelheted a zenefájljaidat.
+Miután letöltötte a fájlt az eszközére, adja hozzá a zenét az alkalmazásához. Az Evermusic rendelkezik fájlkezelő funkcióval, ahol tárolhatja és kezelheti a zenefájljait.
 
 Több módja van a letöltött fájlok importálásának az Evermusic alkalmazásba. Az első a Fájlok alkalmazás megnyitása és a letöltött fájl megkeresése a "Letöltések" mappában.
 
@@ -83,7 +83,7 @@ Több módja van a letöltött fájlok importálásának az Evermusic alkalmazá
 
 ### 5. lépés: A fájl megnyitása a Megosztás menüvel
 
-Ezután érintsd meg a fájlt a megnyitásához és válaszd a megosztás műveletet.
+Ezután érintse meg a fájlt a megnyitásához és válassza a megosztás műveletet.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_37d5ace0c1574fa5bb4ac3944ce919cf~mv2.png"
@@ -92,7 +92,7 @@ Ezután érintsd meg a fájlt a megnyitásához és válaszd a megosztás művel
   width="400"
 >}}
 
-A megosztás képernyőn érintsd meg a "Továbbiak" gombot és válaszd az Evermusic alkalmazást a fájl megnyitásához az Evermusic-ban.
+A megosztás képernyőn érintse meg a "Továbbiak" gombot és válassza az Evermusic alkalmazást a fájl megnyitásához az Evermusic-ban.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_5500693141dc42709ff45315fe96c303~mv2.jpg"
@@ -101,7 +101,7 @@ A megosztás képernyőn érintsd meg a "Továbbiak" gombot és válaszd az Ever
   width="400"
 >}}
 
-Ezután a fájl megnyílik az Evermusic alkalmazásban, és megjelenik egy megerősítő figyelmeztetés, amely megkérdezi, hogy szeretnéd-e másolni a fájlt az Evermusic alkalmazásba a gyors hozzáférés érdekében.
+Ezután a fájl megnyílik az Evermusic alkalmazásban, és megjelenik egy megerősítő figyelmeztetés, amely megkérdezi, hogy szeretné-e másolni a fájlt az Evermusic alkalmazásba a gyors hozzáférés érdekében.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_24eba0c09ce04c3e8226d5d18cb79c98~mv2.png"
@@ -110,11 +110,11 @@ Ezután a fájl megnyílik az Evermusic alkalmazásban, és megjelenik egy meger
   width="400"
 >}}
 
-Az Evermusic rendelkezik lejátszási lista kezelővel is, így csoportosíthatod dalaidat preferenciáid szerint.
+Az Evermusic rendelkezik lejátszási lista kezelővel is, így csoportosíthatja dalait preferenciái szerint.
 
 ### 6. lépés: Importálás a "Helyi fájlok" használatával az Evermusic-ban
 
-Egy másik eset sokkal egyszerűbb. Nyisd meg a "Helyi fájlok" fület, navigálj a "Fájlok ezen az iPhone-on" részhez és válaszd a "Fájlok megnyitása..." lehetőséget a fájl importálási párbeszédablak megnyitásához. Kiválaszthatod a letöltött fájlt abban a párbeszédablakban és importálhatod az alkalmazásba. Ha több fájlod van letöltve az iPhone-odra, egyszerűen válaszd a "Mappa megnyitása..." lehetőséget és válaszd a "Letöltések" mappát. Ebben az esetben a "Letöltések" mappa összes fájlja importálásra kerül az alkalmazásba.
+Egy másik eset sokkal egyszerűbb. Nyissa meg a "Helyi fájlok" fület, navigáljon a "Fájlok ezen az iPhone-on" részhez és válassza a "Fájlok megnyitása..." lehetőséget a fájl importálási párbeszédablak megnyitásához. Kiválaszthatja a letöltött fájlt abban a párbeszédablakban és importálhatja az alkalmazásba. Ha több fájlja van letöltve az iPhone-jára, egyszerűen válassza a "Mappa megnyitása..." lehetőséget és válassza a "Letöltések" mappát. Ebben az esetben a "Letöltések" mappa összes fájlja importálásra kerül az alkalmazásba.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"
@@ -125,12 +125,12 @@ Egy másik eset sokkal egyszerűbb. Nyisd meg a "Helyi fájlok" fület, navigál
 
 ## A ClipGrab alkalmazás használata (Mac és Windows)
 
-Alternatívaként használhatod az ingyenes ClipGrab alkalmazást, amely elérhető Mac-re és Windows-ra. Az alkalmazás a jól ismert youtube-dlp könyvtárat használja a YouTube-ról való letöltéshez és rendszeresen frissül.
+Alternatívaként használhatja az ingyenes ClipGrab alkalmazást, amely elérhető Mac-re és Windows-ra. Az alkalmazás a jól ismert youtube-dlp könyvtárat használja a YouTube-ról való letöltéshez és rendszeresen frissül.
 
-Így használd a ClipGrab-ot:
+Így használja a ClipGrab-ot:
 
-- **Alkalmazás telepítése**: Töltsd le és telepítsd a ClipGrab-ot a [https://clipgrab.org](https://clipgrab.org) oldalról.
-- **Videók keresése**: Nyisd meg az alkalmazást, menj a "Keresés" fülre és írd be a keresési szöveget a kívánt videó megtalálásához. Érintsd meg a videót a "Letöltések" fülre lépéshez.
+- **Alkalmazás telepítése**: Töltse le és telepítse a ClipGrab-ot a [https://clipgrab.org](https://clipgrab.org) oldalról.
+- **Videók keresése**: Nyissa meg az alkalmazást, lépjen a "Keresés" fülre és írja be a keresési szöveget a kívánt videó megtalálásához. Érintse meg a videót a "Letöltések" fülre lépéshez.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_1422bfb63d924db69729fd4d8eb8cdfa~mv2.png"
@@ -139,7 +139,7 @@ Alternatívaként használhatod az ingyenes ClipGrab alkalmazást, amely elérhe
   width="600"
 >}}
 
-- **YouTube URL megadása**: Alternatívaként közvetlenül megadhatod a YouTube URL-t a "Letöltések" fülön. Az alkalmazás megkeresi a közvetlen linket.
+- **YouTube URL megadása**: Alternatívaként közvetlenül megadhatja a YouTube URL-t a "Letöltések" fülön. Az alkalmazás megkeresi a közvetlen linket.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_ec6e17a9cb2d45a1bc221277bbe8c50b~mv2.png"
@@ -148,7 +148,7 @@ Alternatívaként használhatod az ingyenes ClipGrab alkalmazást, amely elérhe
   width="600"
 >}}
 
-- **Kimeneti formátum kiválasztása**: Válaszd ki a kívánt hangformátumot és a célkönyvtárat Mac-eden vagy PC-den.
+- **Kimeneti formátum kiválasztása**: Válassza ki a kívánt hangformátumot és a célkönyvtárat Mac-jén vagy PC-jén.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_41fa5a184c28499d9f18edfba518cba1~mv2.png"
@@ -157,7 +157,7 @@ Alternatívaként használhatod az ingyenes ClipGrab alkalmazást, amely elérhe
   width="400"
 >}}
 
-- **Letöltés indítása**: Érintsd meg a "Grab this clip!" gombot a letöltés indításához.
+- **Letöltés indítása**: Érintse meg a "Grab this clip!" gombot a letöltés indításához.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_06217f48c61747cf8a9788a8d11414af~mv2.png"
@@ -166,14 +166,14 @@ Alternatívaként használhatod az ingyenes ClipGrab alkalmazást, amely elérhe
   width="600"
 >}}
 
-- **Letöltött zene átvitele**: A letöltés után átviheted a zenét az eszközödre Wi-Fi Drive vagy iTunes File Sharing segítségével. Az utasítások elérhetők a weboldalunkon.
+- **Letöltött zene átvitele**: A letöltés után átviheti a zenét az eszközére Wi-Fi Drive vagy iTunes File Sharing segítségével. Az utasítások elérhetők a weboldalunkon.
 
 ## ClipGrab letöltési problémák elhárítása
 
-Ha letöltési problémákat tapasztalsz a ClipGrab használatakor, próbáld a következő lépéseket:
+Ha letöltési problémákat tapasztal a ClipGrab használatakor, próbálja a következő lépéseket:
 
-- **yt-dlp könyvtár eltávolítása**: Töröld a yt-dlp könyvtárat a számítógépedről.
-- **ClipGrab újraindítása**: Indítsd újra az alkalmazást. Indításkor az alkalmazás ellenőrzi a könyvtár verzióját és letölti a legújabb verziót a tárolóból.
+- **yt-dlp könyvtár eltávolítása**: Törölje a yt-dlp könyvtárat a számítógépéről.
+- **ClipGrab újraindítása**: Indítsa újra az alkalmazást. Indításkor az alkalmazás ellenőrzi a könyvtár verzióját és letölti a legújabb verziót a tárolóból.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_3814963362b047109f462adbd1901356~mv2.png"
@@ -182,7 +182,7 @@ Ha letöltési problémákat tapasztalsz a ClipGrab használatakor, próbáld a 
   width="600"
 >}}
 
-- **Könyvtár útvonal ellenőrzése**: Ellenőrizheted a yt-dlp könyvtár aktuális útvonalát a "Névjegy" fül megnyitásával az alkalmazásban.
+- **Könyvtár útvonal ellenőrzése**: Ellenőrizheti a yt-dlp könyvtár aktuális útvonalát a "Névjegy" fül megnyitásával az alkalmazásban.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_58b4eb59fb4a42a7bff226780655268e~mv2.png"
@@ -191,7 +191,7 @@ Ha letöltési problémákat tapasztalsz a ClipGrab használatakor, próbáld a 
   width="600"
 >}}
 
-Ezen lépések követésével biztosíthatod a zökkenőmentes letöltést és könnyű hozzáférést kedvenc zenéidhez.
+Ezen lépések követésével biztosíthatja a zökkenőmentes letöltést és könnyű hozzáférést kedvenc zenéihez.
 
 ## Szerzői jogi kérdések megértése
 
@@ -201,23 +201,23 @@ A dalok és zenei videók művészeti alkotások, és általában nemzetközi sz
 
 Más szóval, a dal előállításában és terjesztésében részt vevő összes személy, mint az énekes, a producer és a stúdió, keres valamit a termék eladásából.
 
-A szerzői jog értelmében nem másolhatod, reprodukálhatod vagy értékesítheted újra a védett terméket ezen személyek engedélye nélkül. Ráadásul a szerzői joggal védett termék fizetés nélküli letöltése bűncselekmény.
+A szerzői jog értelmében nem másolhatja, reprodukálhatja vagy értékesítheti újra a védett terméket ezen személyek engedélye nélkül. Ráadásul a szerzői joggal védett termék fizetés nélküli letöltése bűncselekmény.
 
-A szerzői jogok a YouTube dalokat és videókat is védik. Bár letölthetsz dalokat a YouTube-ról, meg kell értened a kockázatokat és költségeket is.
+A szerzői jogok a YouTube dalokat és videókat is védik. Bár letölthet dalokat a YouTube-ról, meg kell értenie a kockázatokat és költségeket is.
 
-Ha azonban a szerzői jogi rendelkezések lehetővé teszik a YouTube videó letöltését és használatát az általad preferált módon, bátran tedd meg.
+Ha azonban a szerzői jogi rendelkezések lehetővé teszik a YouTube videó letöltését és használatát az Ön által preferált módon, bátran tegye meg.
 
-Például létezik jogdíjmentes zene online, amelyet letölthetsz személyes használatra.
+Például létezik jogdíjmentes zene online, amelyet letölthet személyes használatra.
 
 ## Következtetés
 
-Az Evermusic lehetővé teszi YouTube dalok lejátszását még offline állapotban is. Ez a funkció lehetővé teszi, hogy kedvenc zenéidet hallgasd, még akkor is, ha nem vagy csatlakozva az internethez.
+Az Evermusic lehetővé teszi YouTube dalok lejátszását még offline állapotban is. Ez a funkció lehetővé teszi, hogy kedvenc zenéit hallgassa, még akkor is, ha nincs csatlakozva az internethez.
 
-Egyszerűen kövesd a cikkben leírt lépéseket, a videó hangfájllá konvertálásától a letöltésen át a fájl alkalmazáshoz adásáig.
+Egyszerűen kövesse a cikkben leírt lépéseket, a videó hangfájllá konvertálásától a letöltésen át a fájl alkalmazáshoz adásáig.
 
-Figyelembe kell venned, hogy szerzői jogi kockázatok merülhetnek fel YouTube videók letöltésekor, hacsak konkrét rendelkezések nem engedélyezik.
+Figyelembe kell vennie, hogy szerzői jogi kockázatok merülhetnek fel YouTube videók letöltésekor, hacsak konkrét rendelkezések nem engedélyezik.
 
-Ha bizonytalan vagy a lehetőségeidet illetően, fontold meg, hogy szerzői jogi szakértőtől kérsz további információt.
+Ha bizonytalan a lehetőségeit illetően, fontolja meg, hogy szerzői jogi szakértőtől kérjen további információt.
 
 P.S. Több **videó oktatóanyag** is elérhető a YouTube-on:
 <br><br>
@@ -234,11 +234,11 @@ A tartalom szerzői jogi státuszától függ. A jogdíjmentes és Creative Comm
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen hangformátumokat támogat az Evermusic?" closed="true" %}}
-Az Evermusic támogatja az MP3, FLAC, AAC, WAV, OGG, AIFF és számos más hangformátumot. Gyakorlatilag bármilyen letöltött hangfájlt le tudsz játszani.
+Az Evermusic támogatja az MP3, FLAC, AAC, WAV, OGG, AIFF és számos más hangformátumot. Gyakorlatilag bármilyen letöltött hangfájlt le tud játszani.
 {{% /ls-details %}}
 
 {{% ls-details title="Használhatom az Evermusic-ot internetkapcsolat nélkül?" closed="true" %}}
-Igen. Miután a hangfájlok importálva vannak az Evermusic-ba, teljesen offline lejátszhatod őket -- nincs szükség internetkapcsolatra.
+Igen. Miután a hangfájlok importálva vannak az Evermusic-ba, teljesen offline lejátszhatja őket -- nincs szükség internetkapcsolatra.
 {{% /ls-details %}}
 
 {{% ls-details title="A ClipGrab ingyenes?" closed="true" %}}
@@ -246,5 +246,5 @@ Igen. A ClipGrab ingyenes és elérhető Mac-re és Windows-ra is. A nyílt forr
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan vihetem át a letöltött zenét Mac-ről iPhone-ra?" closed="true" %}}
-Használhatod az AirDrop-ot, az iTunes File Sharing-et vagy az Evermusic beépített Wi-Fi Drive funkcióját hangfájlok átviteléhez a Mac-edről az iPhone-odra.
+Használhatja az AirDrop-ot, az iTunes File Sharing-et vagy az Evermusic beépített Wi-Fi Drive funkcióját hangfájlok átviteléhez a Mac-jéről az iPhone-jára.
 {{% /ls-details %}}

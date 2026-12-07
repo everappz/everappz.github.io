@@ -27,68 +27,68 @@ authors:
 
 ## App Store Daten in Sekunden abrufen
 
-**Kurzfassung:** [AppLookup.pro](https://applookup.pro) ist ein kostenloses Tool, das öffentliche Daten jeder iOS, iPadOS, macOS oder tvOS App abruft. Sie erhalten den Titel, die Beschreibung, die Neuerungen, die Version, den Preis, die Bewertungen, das App Icon, die Screenshots, die unterstützten Geräte und die Rohantwort der iTunes API. Jedes Feld hat eine Ein Tipp Kopierschaltfläche. Öffnen Sie die Seite, fügen Sie einen App Store Link ein oder tippen Sie den App Namen, und Sie haben die Daten.
+**Kurzfassung:** [AppLookup.pro](https://applookup.pro) ist ein kostenloses Tool, das öffentliche Daten jeder iOS, iPadOS, macOS oder tvOS App abruft. Du erhältst den Titel, die Beschreibung, die Neuerungen, die Version, den Preis, die Bewertungen, das App Icon, die Screenshots, die unterstützten Geräte und die Rohantwort der iTunes API. Jedes Feld hat eine Ein Tipp Kopierschaltfläche. Öffne die Seite, füge einen App Store Link ein oder tippe den App Namen, und du hast die Daten.
 
-Nutzen Sie es für:
+Nutze es für:
 
-- **ASO Recherche.** Sehen Sie, wie Top Apps ihre Titel, Untertitel, Beschreibungen und Keywords formulieren.
-- **Wettbewerbsbeobachtung.** Prüfen Sie Versions Updates, Bewertungen und Preise in allen Märkten.
-- **Asset Download.** Sichern Sie das offizielle App Icon und Screenshots in voller Größe in einem ZIP.
-- **Lokalisierungsprüfungen.** Vergleichen Sie Beschreibung, Neuerungen und Screenshots in über 40 App Store Ländern.
-- **API Tests.** Kopieren Sie das rohe iTunes Search API JSON direkt in Ihren Code oder in Postman.
+- **ASO Recherche.** Sieh, wie Top Apps ihre Titel, Untertitel, Beschreibungen und Keywords formulieren.
+- **Wettbewerbsbeobachtung.** Prüfe Versions Updates, Bewertungen und Preise in allen Märkten.
+- **Asset Download.** Sichere das offizielle App Icon und Screenshots in voller Größe in einem ZIP.
+- **Lokalisierungsprüfungen.** Vergleiche Beschreibung, Neuerungen und Screenshots in über 40 App Store Ländern.
+- **API Tests.** Kopiere das rohe iTunes Search API JSON direkt in deinen Code oder in Postman.
 
 ## Was ist AppLookup.pro?
 
-[AppLookup.pro](https://applookup.pro) ist ein kostenloses, browserbasiertes App Store Lookup Tool. Es läuft komplett auf Ihrem Gerät. Jedes Ergebnis kommt direkt aus Apples offizieller [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html). Kein Scraping. Keine Anmeldung. Kein Tracking.
+[AppLookup.pro](https://applookup.pro) ist ein kostenloses, browserbasiertes App Store Lookup Tool. Es läuft komplett auf deinem Gerät. Jedes Ergebnis kommt direkt aus Apples offizieller [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html). Kein Scraping. Keine Anmeldung. Kein Tracking.
 
-### Was Sie bekommen
+### Was du bekommst
 
-- **Suche nach App Name oder App Store URL.** Die Autovervollständigung zeigt Live Ergebnisse während Sie tippen.
-- **Über 40 Länder Storefronts.** Wechseln Sie zwischen US, UK, JP, DE, FR, BR und mehr.
+- **Suche nach App Name oder App Store URL.** Die Autovervollständigung zeigt Live Ergebnisse, während du tippst.
+- **Über 40 Länder Storefronts.** Wechsle zwischen US, UK, JP, DE, FR, BR und mehr.
 - **Vollständige Metadaten.** Titel, Untertitel, Entwickler, Bundle ID, Version, Preis, Dateigröße, Bewertungen, Veröffentlichungsdatum, Altersfreigabe, Sprachen und unterstützte Geräte.
 - **Hochauflösende Assets.** App Icons und Screenshots für iPhone, iPad, macOS und Apple TV.
-- **Bulk ZIP Download.** Holen Sie sich alle Icons oder alle Screenshots in einem Archiv.
+- **Bulk ZIP Download.** Hol dir alle Icons oder alle Screenshots in einem Archiv.
 - **Rohes iTunes API JSON.** Die exakte Antwort von Apple, fertig zum Kopieren.
 - **Kopierschaltflächen an jedem Feld.** Ein Tipp legt den Wert in die Zwischenablage.
 
-## So nutzen Sie AppLookup.pro Schritt für Schritt
+## So nutzt du AppLookup.pro Schritt für Schritt
 
 ### Schritt 1. App Namen eingeben oder App Store URL einfügen
 
-Öffnen Sie [applookup.pro](https://applookup.pro) und beginnen Sie, den App Namen einzutippen. Die Autovervollständigung zeigt Live Ergebnisse aus dem App Store während Sie tippen.
+Öffne [applookup.pro](https://applookup.pro) und beginne, den App Namen einzutippen. Die Autovervollständigung zeigt Live Ergebnisse aus dem App Store, während du tippst.
 
-Sie können auch einen direkten App Store Link wie `https://apps.apple.com/us/app/instagram/id389801252` oder nur die App ID einfügen. Das Tool extrahiert die ID für Sie. Es verarbeitet auch Google Redirect URLs.
+Du kannst auch einen direkten App Store Link wie `https://apps.apple.com/us/app/instagram/id389801252` oder nur die App ID einfügen. Das Tool extrahiert die ID für dich. Es verarbeitet auch Google Redirect URLs.
 
 ![App Namen oder App Store URL in AppLookup.pro eingeben](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
 
 ### Schritt 2. App Infos abrufen und das Icon herunterladen
 
-Klicken Sie auf **Lookup** oder drücken Sie Enter. Das Tool ruft die offizielle iTunes Search API auf und zeigt das App Icon, den Entwicklernamen, die Bewertung, die Version und den Preis in weniger als einer Sekunde.
+Klicke auf **Lookup** oder drücke Enter. Das Tool ruft die offizielle iTunes Search API auf und zeigt das App Icon, den Entwicklernamen, die Bewertung, die Version und den Preis in weniger als einer Sekunde.
 
-Scrollen Sie zum Abschnitt **App Icon**. Jede von Apple zurückgegebene Icon Größe erscheint als Karte. Jede Karte hat:
+Scrolle zum Abschnitt **App Icon**. Jede von Apple zurückgegebene Icon Größe erscheint als Karte. Jede Karte hat:
 
 - **Direct Link.** Öffnet das Bild in voller Größe in einem neuen Tab.
-- **Download.** Speichert die Datei auf Ihrem Computer.
+- **Download.** Speichert die Datei auf deinem Computer.
 
-Nutzen Sie **Download All Icons (ZIP)**, um alle Icon Größen in einem Archiv zu erhalten. Genauso bei Screenshots: jeder Plattformabschnitt hat seine eigene **Download All (ZIP)** Schaltfläche.
+Nutze **Download All Icons (ZIP)**, um alle Icon Größen in einem Archiv zu erhalten. Genauso bei Screenshots: jeder Plattformabschnitt hat seine eigene **Download All (ZIP)** Schaltfläche.
 
 ![App Icons und Screenshots von AppLookup.pro herunterladen](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/2-app-store-lookup-view-app-details-icons.webp)
 
 ### Schritt 3. App Details lesen und beliebige Felder kopieren
 
-Scrollen Sie zu **App Details**. Sie sehen Bundle ID, Version, Preis, Dateigröße, Mindest OS, Veröffentlichungsdatum, letztes Aktualisierungsdatum, Altersfreigabe, Genres, Genre IDs, Sprachen, Verkäufer, Artist ID und Track ID.
+Scrolle zu **App Details**. Du siehst Bundle ID, Version, Preis, Dateigröße, Mindest OS, Veröffentlichungsdatum, letztes Aktualisierungsdatum, Altersfreigabe, Genres, Genre IDs, Sprachen, Verkäufer, Artist ID und Track ID.
 
-Tippen Sie die **Copy** Schaltfläche auf einer beliebigen Karte. Der Wert wandert in Ihre Zwischenablage und die Schaltfläche zeigt ein grünes 'Copied' Häkchen.
+Tippe auf die **Copy** Schaltfläche auf einer beliebigen Karte. Der Wert wandert in deine Zwischenablage und die Schaltfläche zeigt ein grünes 'Copied' Häkchen.
 
-Das funktioniert genauso bei **Description**, **What's New** und **Supported Devices**. Diese Abschnitte sind scrollbar, sodass Sie den gesamten Text lesen können, ohne die Stelle zu verlieren, und die Copy Schaltfläche legt das gesamte Feld in Ihre Zwischenablage.
+Das funktioniert genauso bei **Description**, **What's New** und **Supported Devices**. Diese Abschnitte sind scrollbar, sodass du den gesamten Text lesen kannst, ohne die Stelle zu verlieren, und die Copy Schaltfläche legt das gesamte Feld in deine Zwischenablage.
 
 ![Vollständige App Store Details ansehen und jedes Feld mit einem Tipp kopieren](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
 
 ### Schritt 4. Die rohe App Store API Antwort ansehen
 
-Brauchen Sie das exakte JSON, das Apple zurückgibt? Scrollen Sie zu **Raw API Response**. Die vollständige Payload der iTunes Search API wird in einem scrollbaren Viewer mit einer **Copy** Schaltfläche oben angezeigt. Ein Tipp kopiert das gesamte JSON Objekt.
+Brauchst du das exakte JSON, das Apple zurückgibt? Scrolle zu **Raw API Response**. Die vollständige Payload der iTunes Search API wird in einem scrollbaren Viewer mit einer **Copy** Schaltfläche oben angezeigt. Ein Tipp kopiert das gesamte JSON Objekt.
 
-Die **iTunes Lookup URL** wird direkt darüber gezeigt. Fügen Sie sie in Postman, curl oder Ihren Browser ein, um dieselbe Anfrage zu wiederholen.
+Die **iTunes Lookup URL** wird direkt darüber gezeigt. Füge sie in Postman, curl oder deinen Browser ein, um dieselbe Anfrage zu wiederholen.
 
 ![Die rohe iTunes Search API JSON Antwort ansehen und kopieren](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/4-app-store-lookup-view-app-raw-api-response.webp)
 
@@ -96,7 +96,7 @@ Die **iTunes Lookup URL** wird direkt darüber gezeigt. Fügen Sie sie in Postma
 
 App Store Metadaten ändern sich je nach Land. Dieselbe App hat oft einen anderen Titel, Untertitel, Beschreibung, Screenshots und Preis in jedem Markt.
 
-Wählen Sie ein Land aus dem Dropdown oben. Die URL im Eingabefeld wird automatisch aktualisiert. Klicken Sie erneut auf **Lookup**, um die App in diesem Markt erneut abzurufen.
+Wähle ein Land aus dem Dropdown oben. Die URL im Eingabefeld wird automatisch aktualisiert. Klicke erneut auf **Lookup**, um die App in diesem Markt erneut abzurufen.
 
 Das ist der schnellste Weg zu prüfen, wie ein Wettbewerber seine App in Japan, Deutschland, Brasilien oder in einem der über 40 unterstützten Länder präsentiert.
 
@@ -104,7 +104,7 @@ Das ist der schnellste Weg zu prüfen, wie ein Wettbewerber seine App in Japan, 
 
 ### Schritt 6. Die lokalisierten Metadaten kopieren
 
-Sobald das Länderergebnis geladen ist, funktioniert jedes Feld gleich. Tippen Sie **Copy** bei Beschreibung, Neuerungen, App Name, Entwickler, Bundle ID oder einer beliebigen Detailkarte, um den lokalisierten Text zu erfassen.
+Sobald das Länderergebnis geladen ist, funktioniert jedes Feld gleich. Tippe auf **Copy** bei Beschreibung, Neuerungen, App Name, Entwickler, Bundle ID oder einer beliebigen Detailkarte, um den lokalisierten Text zu erfassen.
 
 So lassen sich leicht Vergleichstabellen Seite an Seite erstellen oder lokalisierte Texte in ein Übersetzungs Review einspeisen.
 
@@ -121,13 +121,13 @@ So lassen sich leicht Vergleichstabellen Seite an Seite erstellen oder lokalisie
 
 ## Datenschutz und Haftungsausschluss
 
-AppLookup.pro läuft in Ihrem Browser. Es gibt keinen Login. Es gibt kein Tracking. Es gibt keine serverseitige Protokollierung der Apps, die Sie nachschlagen. Anfragen gehen direkt von Ihrem Browser an Apples [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html).
+AppLookup.pro läuft in deinem Browser. Es gibt keinen Login. Es gibt kein Tracking. Es gibt keine serverseitige Protokollierung der Apps, die du nachschlägst. Anfragen gehen direkt von deinem Browser an Apples [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html).
 
-Dieses Tool dient **ausschließlich Bildungs und Recherchezwecken**. Alle Daten werden über Apples offizielle öffentliche API abgerufen und bleiben Eigentum von Apple Inc. und der aufgeführten App Anbieter. Die Nutzung des Tools unterliegt den [Apple Media Services Geschäftsbedingungen](https://www.apple.com/legal/internet-services/terms/site.html). Bitte respektieren Sie Apples Rate Limits und verteilen Sie keine urheberrechtlich geschützten Assets weiter.
+Dieses Tool dient **ausschließlich Bildungs und Recherchezwecken**. Alle Daten werden über Apples offizielle öffentliche API abgerufen und bleiben Eigentum von Apple Inc. und der aufgeführten App Anbieter. Die Nutzung des Tools unterliegt den [Apple Media Services Geschäftsbedingungen](https://www.apple.com/legal/internet-services/terms/site.html). Bitte respektiere Apples Rate Limits und verteile keine urheberrechtlich geschützten Assets weiter.
 
 ## Jetzt ausprobieren
 
-Sie brauchen keinen API Schlüssel, kein Entwicklerkonto und keinen Bezahltarif, um App Store Daten zu prüfen. Öffnen Sie [applookup.pro](https://applookup.pro), fügen Sie eine beliebige App Store URL ein, und Sie haben die Metadaten, Icons und das rohe JSON in Sekunden.
+Du brauchst keinen API Schlüssel, kein Entwicklerkonto und keinen Bezahltarif, um App Store Daten zu prüfen. Öffne [applookup.pro](https://applookup.pro), füge eine beliebige App Store URL ein, und du hast die Metadaten, Icons und das rohe JSON in Sekunden.
 
 ## Open Source
 
@@ -142,7 +142,7 @@ AppLookup.pro ist Open Source. Bug Reports, Länder Ergänzungen und Pull Reques
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Ist AppLookup.pro wirklich kostenlos?" closed="true" %}}
-Ja. AppLookup.pro ist zu 100 Prozent kostenlos und Open Source. Es läuft in Ihrem Browser. Es gibt keine Anmeldung, keine kostenpflichtige Stufe und keine Nutzungsgrenze über Apples eigene iTunes Search API Limits hinaus.
+Ja. AppLookup.pro ist zu 100 Prozent kostenlos und Open Source. Es läuft in deinem Browser. Es gibt keine Anmeldung, keine kostenpflichtige Stufe und keine Nutzungsgrenze über Apples eigene iTunes Search API Limits hinaus.
 {{% /ls-details %}}
 
 {{% ls-details title="Woher kommen die Daten?" closed="true" %}}
@@ -158,7 +158,7 @@ Ja. Jeder Screenshot Abschnitt (iPhone, iPad, macOS und Apple TV) hat eine **Dow
 {{% /ls-details %}}
 
 {{% ls-details title="Wie sehe ich, wie eine App in einem anderen Land aussieht?" closed="true" %}}
-Wählen Sie ein Land im Dropdown oben auf der Seite. Über 40 Storefronts werden unterstützt. Klicken Sie erneut auf **Lookup**, und das Tool ruft die App für dieses Land erneut ab und zeigt den lokalisierten Titel, die Beschreibung, die Screenshots, die Neuerungen und den Preis.
+Wähle ein Land im Dropdown oben auf der Seite. Über 40 Storefronts werden unterstützt. Klicke erneut auf **Lookup**, und das Tool ruft die App für dieses Land erneut ab und zeigt den lokalisierten Titel, die Beschreibung, die Screenshots, die Neuerungen und den Preis.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich einzelne Felder wie Bundle ID oder Veröffentlichungsdatum kopieren?" closed="true" %}}
@@ -174,13 +174,13 @@ Ja. Wenn die App macOS oder Apple TV Screenshots in der Antwort der iTunes Searc
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich das rohe JSON in meinem eigenen Code verwenden?" closed="true" %}}
-Ja. Der Abschnitt Raw API Response zeigt das exakte JSON, das Apple zurückgibt. Kopieren Sie es in Postman, einen Unit Test oder eine Backend Pipeline. Bitte respektieren Sie die API Bedingungen von Apple und vernünftige Rate Limits.
+Ja. Der Abschnitt Raw API Response zeigt das exakte JSON, das Apple zurückgibt. Kopiere es in Postman, einen Unit Test oder eine Backend Pipeline. Bitte respektiere die API Bedingungen von Apple und vernünftige Rate Limits.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist es sicher, App Store URLs in das Tool einzufügen?" closed="true" %}}
-Ja. Die URL wird in Ihrem Browser geparst. Der einzige ausgehende Netzwerkaufruf ist die Lookup Anfrage an Apples iTunes Search API.
+Ja. Die URL wird in deinem Browser geparst. Der einzige ausgehende Netzwerkaufruf ist die Lookup Anfrage an Apples iTunes Search API.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist der Unterschied zwischen AppLookup.pro und AppKeywords.pro?" closed="true" %}}
-[AppLookup.pro](https://applookup.pro) ist zum Lesen von App Store Metadaten jeder veröffentlichten App: Wettbewerbsrecherche, Asset Download, Lokalisierungsprüfungen. [AppKeywords.pro](https://appkeywords.pro) ist zum Schreiben von App Store Metadaten für Ihre eigene App: Titel, Untertitel und Keyword Optimierung mit Fastlane Unterstützung. Die beiden Tools ergänzen sich gut.
+[AppLookup.pro](https://applookup.pro) ist zum Lesen von App Store Metadaten jeder veröffentlichten App: Wettbewerbsrecherche, Asset Download, Lokalisierungsprüfungen. [AppKeywords.pro](https://appkeywords.pro) ist zum Schreiben von App Store Metadaten für deine eigene App: Titel, Untertitel und Keyword Optimierung mit Fastlane Unterstützung. Die beiden Tools ergänzen sich gut.
 {{% /ls-details %}}

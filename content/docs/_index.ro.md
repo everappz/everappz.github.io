@@ -10,9 +10,9 @@ title: 'Documentație'
 
 Această secțiune include documentație utilă pentru toate aplicațiile Everappz — inclusiv instrucțiuni de configurare, descrieri ale funcțiilor și sfaturi avansate.
 
-Dacă ești nou sau dorești să înveți mai multe, ghidurile și întrebările frecvente sunt un loc excelent pentru a începe.
+Dacă sunteți nou sau doriți să învățați mai multe, ghidurile și întrebările frecvente sunt un loc excelent pentru a începe.
 
-## Începe
+## Începeți
 
 {{< cards >}}
   {{< ls-card icon="book-open" link="/docs/guide" title="Ghid de utilizare" >}}
@@ -20,13 +20,13 @@ Dacă ești nou sau dorești să înveți mai multe, ghidurile și întrebările
   {{< ls-card icon="light-bulb" link="/docs/howto" title="Instrucțiuni" >}}
 {{< /cards >}}
 
-- **Ghidul de utilizare** te ajută să instalezi, să configurezi și să profiți la maximum de aplicațiile noastre.
+- **Ghidul de utilizare** vă ajută să instalați, să configurați și să profitați la maximum de aplicațiile noastre.
 - **Întrebările frecvente** acoperă cele mai comune solicitări pe care le primim, economisind timp.
 - **Instrucțiunile** oferă ghiduri pas cu pas pentru sarcini și funcții specifice — perfecte pentru referință rapidă sau depanare.
   
-## Ai nevoie de ajutor?
+## Aveți nevoie de ajutor?
 
-Dacă întrebarea ta nu are răspuns în documentație, vizitează pagina noastră de [Suport](/support) pentru a ne contacta direct. Suntem bucuroși să te ajutăm.
+Dacă întrebarea dumneavoastră nu are răspuns în documentație, vizitați pagina noastră de [Suport](/support) pentru a ne contacta direct. Suntem bucuroși să vă ajutăm.
 
 ## Informații legale
 

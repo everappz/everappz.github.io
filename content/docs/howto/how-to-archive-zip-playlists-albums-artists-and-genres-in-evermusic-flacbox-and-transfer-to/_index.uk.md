@@ -24,7 +24,7 @@ readingTime: 2
 
 ![Зображення](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_fdea8fb2cbb9400babf3a192089127d6~mv2.png)
 
-**3. Відкрийте Більше дій:** Натисніть кнопку **Більше дій** (три крапки), щоб показати всі доступні опції.
+**3. Відкрийте Інші дії:** Натисніть кнопку **Інші дії** (три крапки), щоб показати всі доступні опції.
 
 ![Зображення](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e420b168becb46efa4dd83f31761113f~mv2.png)
 
@@ -63,7 +63,7 @@ readingTime: 2
 
 ### 4. Використання створеного архіву
 
-- Натисніть **Більше дій** на архіві для опцій:
+- Натисніть **Інші дії** на архіві для опцій:
   - **Завантажити / Копіювати:** Перенесіть архів на інший пристрій або хмарне сховище. Ви також можете використовувати функцію Wi-Fi Drive, як описано тут: [Як бездротово передавати файли з комп'ютера на iPhone за допомогою WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
   - **Показати у Finder:** Знайдіть архів на вашому Mac (лише для користувачів Mac).
 
@@ -79,7 +79,7 @@ readingTime: 2
 2. Відкрийте додаток на новому пристрої та знайдіть архів у локальному каталозі.
 3. Натисніть на архів, щоб розархівувати його вміст.
 4. Перейдіть до розділу **Плейлисти**:
-   - Натисніть **Більше дій** та виберіть **Імпортувати плейлист з файлу**.
+   - Натисніть **Інші дії** та виберіть **Імпортувати плейлист**.
 
 ![Зображення](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

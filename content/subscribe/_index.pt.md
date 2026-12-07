@@ -1,19 +1,19 @@
 ---
-title: 'Inscrever-se'
+title: 'Subscrever'
 sitemap:
   disable: true
 date: 2025-06-12
-description: "Inscreva-se para receber as últimas atualizações, dicas e ofertas especiais dos aplicativos Everappz — players de música e vídeo, editores de tags e ferramentas poderosas para iPhone e Mac."
+description: "Subscreva para receber as últimas atualizações, dicas e ofertas especiais das aplicações Everappz — leitores de música e vídeo, editores de tags e ferramentas poderosas para iPhone e Mac."
 keywords: [
-  "newsletter everappz", "inscrever-se para atualizações", "notícias de aplicativos", "notícias do player flac", "atualizações do editor de tags de áudio", 
-  "player de música iphone", "player de vídeo mac", "novos lançamentos de aplicativos", "notícias evermusic", 
-  "atualizações evertag", "recursos flacbox", "assinatura de player offline", 
-  "aplicativos de áudio mac", "aplicativos de música ios", "ofertas exclusivas de aplicativos", 
-  "notificações do player de mídia", "anúncios de recursos de aplicativos", "ferramentas de áudio mac", 
-  "ferramentas de áudio iphone", "cadastro na newsletter"
+  "newsletter everappz", "subscrever atualizações", "notícias de aplicações", "notícias do leitor flac", "atualizações do editor de tags de áudio", 
+  "leitor de música iphone", "leitor de vídeo mac", "novos lançamentos de aplicações", "notícias evermusic", 
+  "atualizações evertag", "funcionalidades flacbox", "subscrição de leitor offline", 
+  "aplicações de áudio mac", "aplicações de música ios", "ofertas exclusivas de aplicações", 
+  "notificações do leitor multimédia", "anúncios de funcionalidades de aplicações", "ferramentas de áudio mac", 
+  "ferramentas de áudio iphone", "registo na newsletter"
 ]
 tags: [
-  "inscrever-se", "newsletter", "atualizações de aplicativos", "everappz","ofertas de aplicativos", "acesso antecipado"
+  "subscrever", "newsletter", "atualizações de aplicações", "everappz","ofertas de aplicações", "acesso antecipado"
 ]
 hidden: true
 layout: hextra-home
@@ -44,7 +44,7 @@ sidebar:
 <div class="hx:mt-6"></div>
 
 {{< ls-section-headline >}}
-Inscrever-se
+Subscrever
 {{< /ls-section-headline >}}
 
 <div class="hx:mt-6"></div>
@@ -52,9 +52,9 @@ Inscrever-se
 <div class="hx:w-full hx:text-center">
 
 {{< ls-hero-paragraph >}}
-Junte-se às pessoas que recebem as últimas notícias e ofertas exclusivas da equipe Everappz.  
-Não esqueça de nos seguir nas redes sociais para as últimas notícias e atualizações sobre o aplicativo.  
-Ao se inscrever, você concorda com nossa [Política de Privacidade](/legal/privacy-policy) e aceita os [Termos e Condições](/legal/terms-and-conditions/).
+Junte-se às pessoas que recebem as últimas notícias e ofertas exclusivas da equipa Everappz.  
+Não se esqueça de nos seguir nas redes sociais para as últimas notícias e atualizações sobre a aplicação.  
+Ao subscrever, concorda com a nossa [Política de Privacidade](/legal/privacy-policy) e aceita os [Termos e Condições](/legal/terms-and-conditions/).
 {{< /ls-hero-paragraph >}}
 
 </div>
@@ -77,7 +77,7 @@ novalidate
 <!-- style from shortcodes/card -->
 <input
   type="email"
-  placeholder="Digite seu e-mail"
+  placeholder="Introduza o seu e-mail"
   value=""
   name="EMAIL"
   id="mce-EMAIL"
@@ -101,7 +101,7 @@ style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="
 <!-- style from hextra/hero-button -->
 <button type="submit"
 class="not-prose hx:font-bold hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-flex hx:items-center hx:gap-2 hx:bg-primary-600 hx:hover:bg-primary-700 hx:focus:outline-hidden hx:focus:ring-4 hx:focus:ring-primary-300 hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:dark:focus:ring-primary-800 hx:transition-all hx:ease-in hx:duration-200" 
-style="outline: none; box-shadow: none;">Inscrever-se</button>
+style="outline: none; box-shadow: none;">Subscrever</button>
 
 {{< /ls-rawhtml >}}
 

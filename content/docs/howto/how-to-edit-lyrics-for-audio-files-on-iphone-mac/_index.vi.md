@@ -32,7 +32,7 @@ Bạn có thể chỉnh sửa thẻ âm thanh cho cả **tệp cục bộ** lưu
 
 - Đi tới **Kết nối**
 
-- Nhấn **Kết nối với lưu trữ đám mây**
+- Nhấn **Kết nối một dịch vụ lưu trữ đám mây**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kết nối với lưu trữ đám mây" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -60,7 +60,7 @@ Bạn có thể chỉnh sửa thẻ âm thanh cho tệp lưu trữ trực tiếp
 
 - **Đi tới phần "Tệp cục bộ"**, sau đó cuộn xuống **"Tệp trên thiết bị này"**
 
-- Nhấn **"Kết nối thư mục"**.
+- Nhấn **"Kết nối một thư mục"**.
 
 - Trong trình chọn thư mục, chọn thư mục bạn muốn truy cập và nhấn **"Mở"** để xác nhận.
 
@@ -76,7 +76,7 @@ Bạn có thể chỉnh sửa thẻ âm thanh cho tệp lưu trữ trực tiếp
   
 - Nhấn mục menu **Tất cả thư mục thiết bị**
   
-- Nhấn **Kết nối thư mục**
+- Nhấn **Kết nối một thư mục**
 
 - Trong trình chọn thư mục, chọn thư mục bạn muốn truy cập và nhấn **"Mở"** để xác nhận.
 
@@ -100,7 +100,7 @@ Evertag cung cấp hai chế độ chỉnh sửa:
 
 - **Chế độ hàng loạt**  
   - Chỉnh sửa nhiều tệp cùng lúc và áp dụng siêu dữ liệu chung.  
-  - Để kích hoạt, cuộn xuống và nhấn **Chỉnh sửa nhiều tệp đồng thời**.
+  - Để kích hoạt, cuộn xuống và nhấn **Chỉnh sửa tệp cùng lúc**.
 
 ## Chế độ tệp đơn
 
@@ -121,7 +121,7 @@ Bạn có thể vào chỉnh sửa hàng loạt bằng hai cách:
    - Nhấn **Chọn**, chọn nhiều tệp, sau đó nhấn **Chỉnh sửa thẻ âm thanh**.
 
 2. **Từ Trình chỉnh sửa thẻ**  
-   - Mở bất kỳ tệp nào, cuộn xuống và nhấn **Chỉnh sửa tệp đồng thời** để tải tất cả tệp từ cùng thư mục.
+   - Mở bất kỳ tệp nào, cuộn xuống và nhấn **Chỉnh sửa tệp cùng lúc** để tải tất cả tệp từ cùng thư mục.
 
 Sau khi chỉnh sửa, nhấn **Lưu** để áp dụng thay đổi.
 
@@ -129,20 +129,20 @@ Sau khi chỉnh sửa, nhấn **Lưu** để áp dụng thay đổi.
 
 Đây là cách thêm hoặc cập nhật **Lời bài hát chưa đồng bộ** được nhúng trong tệp âm thanh của bạn bằng ứng dụng Evertag.
 
-### Nhấn trường văn bản "Lời bài hát chưa đồng bộ"
+### Nhấn trường văn bản "Lời bài hát"
 
-Trong chế độ **Thẻ mở rộng**, cuộn xuống và nhấn trường văn bản **Lời bài hát chưa đồng bộ**.
+Trong chế độ **Thẻ mở rộng**, cuộn xuống và nhấn trường văn bản **Lời bài hát**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Trường văn bản lời bài hát chưa đồng bộ" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Trường văn bản lời bài hát" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Tệp âm thanh hỗ trợ **thẻ ID3** (như `.mp3` hoặc `.wav`) cho phép bạn thêm lời bài hát bằng nhiều ngôn ngữ. Nếu bạn đang chỉnh sửa tệp có thẻ ID3, Evertag cho phép hỗ trợ đa ngôn ngữ đầy đủ.  
-> Đối với các định dạng khác (ví dụ: FLAC, M4A), chỉ hỗ trợ một mục lời bài hát duy nhất. Sau khi nhấn trường **Lời bài hát chưa đồng bộ**, bạn sẽ có thể thêm hoặc chỉnh sửa nội dung lời bài hát.
+> Đối với các định dạng khác (ví dụ: FLAC, M4A), chỉ hỗ trợ một mục lời bài hát duy nhất. Sau khi nhấn trường **Lời bài hát**, bạn sẽ có thể thêm hoặc chỉnh sửa nội dung lời bài hát.
 
-### Thêm trang mới (chỉ thẻ ID3)
+### Thêm một trang mới (chỉ thẻ ID3)
 
-Nếu bạn đang chỉnh sửa thẻ ID3, màn hình tiếp theo sẽ hiển thị nút **Thêm trang mới**. Nhấn để bắt đầu thêm mục lời bài hát mới.
+Nếu bạn đang chỉnh sửa thẻ ID3, màn hình tiếp theo sẽ hiển thị nút **Thêm một trang mới**. Nhấn để bắt đầu thêm mục lời bài hát mới.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Thêm trang lời bài hát mới" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

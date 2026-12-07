@@ -37,7 +37,7 @@ Siirry kohtaan **Asetukset**, sitten **Jakaminen** ja sitten **Yhteydet**. Varmi
 
 ### Vaihe 3: Aloita jakaminen
 
-Napauta takaisin **Jakaminen**-välilehdellä isoa **Aloita**-painiketta. Laitteesi on nyt mediapalvelin Wi-Fi-verkossasi. Se näkyy muille laitteille ystävällisellä nimellään, sillä joka näkyy sovelluksessa laitteesi nimenä (jotain kuten "Speedy-Hare", kunnes muutat sen).
+Napauta takaisin **Jakaminen**-välilehdellä isoa **KÄYNNISTÄ**-painiketta. Laitteesi on nyt mediapalvelin Wi-Fi-verkossasi. Se näkyy muille laitteille ystävällisellä nimellään, sillä joka näkyy sovelluksessa laitteesi nimenä (jotain kuten "Speedy-Hare", kunnes muutat sen).
 
 DLNA-suoratoisto on aina avoin, joten televisioon ei tarvitse syöttää salasanaa. Pidä Everdisk avoinna näytöllä katselun aikana, koska iOS pysäyttää sovellukset, jotka työnnetään kokonaan taustalle.
 

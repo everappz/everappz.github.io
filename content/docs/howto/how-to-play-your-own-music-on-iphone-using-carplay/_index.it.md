@@ -116,24 +116,26 @@ Questa schermata ti dà accesso rapido ai preferiti, ai recenti, alle playlist, 
 {{< ls-card title="" subtitle="Libreria" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-La sezione **Libreria** contiene le seguenti categorie:
+La sezione **Libreria** è organizzata come segue:
 
-- **Continua riproduzione** – Riprendi la tua ultima playlist o coda di brani
-- **Preferiti** – Brani che hai contrassegnato con una stella
-- **Recenti** – I brani riprodotti di recente
-- **Brani non riprodotti** – Brani aggiunti ma non ancora riprodotti
-- **Segnalibri** – Posizioni salvate in file audio lunghi
-- **Playlist** – Le tue raccolte personalizzate e generate automaticamente
-- **Brani** – Tutti i brani raggruppati per titolo
-- **Album** – Raggruppati per nome album
-- **Artisti album** – Raggruppati per metadati dell'artista dell'album
-- **Artisti** – Raggruppati per tag artista
-- **Generi** – Basati sulle informazioni di genere incorporate
-- **Compositori** – Organizzati per metadati del compositore
-- **File in questa applicazione** – File offline archiviati nell'app
-- **File su questo iPhone** – Brani importati manualmente dall'app File
-- **Musica iTunes** – Musica dalla tua libreria iPod (escluso Apple Music)
-- **File online** – Musica riprodotta in streaming direttamente dai servizi cloud
+- **Continuare la riproduzione** – Mostrato in alto quando **Salvare la coda di riproduzione** è abilitato. Riprendi la tua ultima playlist o coda di brani
+- **Accesso rapido**:
+  - **Preferiti** – Brani che hai contrassegnato con una stella
+  - **Recenti** – I brani riprodotti di recente
+  - **Brani non riprodotti** – Brani aggiunti ma non ancora riprodotti
+  - **Segnalibri** – Posizioni salvate in file audio lunghi
+- **Categorie**:
+  - **Playlist** – Le tue raccolte personalizzate e generate automaticamente
+  - **Canzoni** – Tutti i brani raggruppati per titolo
+  - **Album** – Raggruppati per nome album
+  - **Artisti dell'album** – Raggruppati per metadati dell'artista dell'album
+  - **Artisti** – Raggruppati per tag artista
+  - **Generi** – Basati sulle informazioni di genere incorporate
+  - **Compositori** – Organizzati per metadati del compositore
+- **Posizioni**:
+  - **File locali** – File offline archiviati nell'app e brani importati dall'app File, raggruppati per canzoni, album, artisti e altro. Per sfogliarli come cartelle, usa la scheda **File locali** (sezioni **File in questa applicazione** e **File su questo iPhone**)
+  - **File online** – Musica riprodotta in streaming direttamente dai servizi cloud
+- **Musica di iTunes** – Mostrata dopo Posizioni: musica dalla tua libreria iPod (escluso Apple Music), raggruppata per canzoni, album, artisti e altro
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Vista Album" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Da qui, puoi connetterti a piattaforme cloud popolari come Dropbox, Google Drive
 
 La schermata **Connessioni** include le seguenti sezioni:
 
-- **File preferiti** – Accesso rapido a cartelle o file che hai contrassegnato come preferiti per una navigazione veloce, particolarmente utile in CarPlay.
-- **File aperti di recente** – Visualizza i file più recenti a cui hai avuto accesso dai tuoi servizi connessi.
-- **Archiviazioni cloud** – Gestisci tutti i servizi cloud e le unità di rete locale connessi.
+- **Preferiti** (in **Accesso rapido**) – Accesso rapido a cartelle o file che hai contrassegnato come preferiti per una navigazione veloce, particolarmente utile in CarPlay.
+- **Recenti** (in **Accesso rapido**) – Visualizza i file più recenti a cui hai avuto accesso dai tuoi servizi connessi.
+- **Archiviazione cloud** – Gestisci tutti i servizi cloud e le unità di rete locale connessi.
 
-Puoi connettere nuovi servizi cloud usando l'opzione **"Connetti all'archiviazione cloud"** nella schermata principale delle Connessioni. Una volta connesso, puoi navigare nelle cartelle, sfogliare le librerie musicali e persino riprodurre in streaming o scaricare brani in movimento. Se una cartella è profondamente nidificata, puoi **contrassegnarla come Preferita** per un facile accesso successivo — particolarmente utile per gli utenti CarPlay che desiderano una navigazione rapida.
+Puoi connettere nuovi servizi cloud usando l'opzione **"Connettere un'archiviazione cloud"** nella schermata principale delle Connessioni. Una volta connesso, puoi navigare nelle cartelle, sfogliare le librerie musicali e persino riprodurre in streaming o scaricare brani in movimento. Se una cartella è profondamente nidificata, puoi **contrassegnarla come Preferita** per un facile accesso successivo — particolarmente utile per gli utenti CarPlay che desiderano una navigazione rapida.
 
 Puoi anche utilizzare **Wi-Fi Drive** o **Condivisione file iTunes** per importare musica dal tuo computer in modalità wireless o tramite USB. Il supporto per la connessione a dispositivi NAS, unità esterne e reti locali ti offre il pieno controllo su come archivi e accedi alla tua musica.
 
@@ -174,13 +176,13 @@ La sezione **File locali** è il tuo centro principale per la gestione dei file 
 
 La schermata **File locali** è organizzata nelle seguenti sezioni principali:
 
-- **File preferiti** – Scorciatoie a cartelle o file che hai contrassegnato come preferiti. Particolarmente utile per CarPlay o accesso rapido.
-- **File aperti di recente** – Brani e cartelle che hai aperto di recente dall'archiviazione locale.
+- **Preferiti** (in **Accesso rapido**) – Scorciatoie a cartelle o file che hai contrassegnato come preferiti. Particolarmente utile per CarPlay o accesso rapido.
+- **Recenti** (in **Accesso rapido**) – Brani e cartelle che hai aperto di recente dall'archiviazione locale.
 - **Documenti** – Mostra tutti i file e le cartelle nella directory Documenti interna dell'app. Include elementi aggiunti tramite download dal cloud, Wi-Fi Drive, Condivisione file iTunes o trasferimenti USB.
 - **Cartelle offline** – Mostra tutte le cartelle che hai contrassegnato per l'uso offline (ad es. cartelle cloud, album, playlist o raccolte di artisti scaricate per la riproduzione offline).
 - **iCloud** – Mostra i contenuti sincronizzati tramite iCloud Drive, garantendo l'accesso su tutti i dispositivi.
 - **Cartelle del dispositivo** – Cartelle situate al di fuori dell'app sul tuo iPhone/iPad. Vengono aggiunte manualmente tramite il selettore file di sistema o la connessione cartella.
-- **Lettore audio** – Una cartella cache utilizzata per il crossfade e l'ottimizzazione delle prestazioni. Può essere disabilitata o svuotata nelle impostazioni.
+- **Cache di riproduzione** – Una cartella cache utilizzata per il crossfade e l'ottimizzazione delle prestazioni. Può essere disabilitata o svuotata nelle impostazioni.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Cartelle del dispositivo nei File locali" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -196,17 +198,17 @@ Puoi saperne di più nella guida completa [Guida ai file locali](/docs/guide/eve
 
 Quando apri una cartella, troverai una serie di azioni utili in alto:
 
-- **Riproduci tutto** – Aggiunge tutti i file audio nella cartella corrente (e sottocartelle) alla coda del lettore.
-- **Riproduzione casuale** – Aggiunge gli stessi file in ordine casuale.
-- **Continua riproduzione** – Riprendi la riproduzione dall'ultima posizione salvata se abilitato nelle impostazioni dell'app.
+- **Riprodurre tutto** – Aggiunge tutti i file audio nella cartella corrente (e sottocartelle) alla coda del lettore.
+- **Riprodurre tutto in ordine casuale** – Aggiunge gli stessi file in ordine casuale.
+- **Continuare la riproduzione** – Riprendi la riproduzione dall'ultima posizione salvata se abilitato nelle impostazioni dell'app.
 
-## Limite di profondità del contenuto
+## Limite di navigazione
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Limite di profondità del contenuto" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Limite di navigazione" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Durante l'uso di CarPlay, potresti incontrare un errore **"Limite di profondità del contenuto"** — specialmente se la tua libreria musicale ha molte cartelle profondamente nidificate.
+Durante l'uso di CarPlay, potresti incontrare un avviso **"Limite di navigazione"** — specialmente se la tua libreria musicale ha molte cartelle profondamente nidificate.
 Questo accade a causa delle limitazioni nel sistema CarPlay, che limita quanti livelli di cartelle può visualizzare.
 
 **Come risolvere**
@@ -234,7 +236,7 @@ La schermata **In riproduzione** include:
 
 - Controlli di riproduzione completi (riproduci, pausa, successivo, precedente)
 - Titolo del brano, artista e copertina dell'album
-- Modalità di riproduzione come **Ripeti**, **Casuale** e regolazione della **Velocità di riproduzione**
+- Modalità di riproduzione come **Ripetere**, **Casuale** e regolazione della **Velocità di riproduzione**
 
 Questa schermata ti permette di mantenere il controllo della tua esperienza di ascolto durante la guida — in modo sicuro ed efficiente.
 
@@ -247,12 +249,12 @@ Questa schermata ti permette di mantenere il controllo della tua esperienza di a
 La sezione **Impostazioni** nell'interfaccia CarPlay ti permette di personalizzare il comportamento dell'app durante la guida. Queste impostazioni aiutano a migliorare le prestazioni, ridurre le distrazioni e fornire un'esperienza di ascolto più fluida.
 
 - **Aggiorna schermo** – Ricarica manualmente l'interfaccia CarPlay e aggiorna tutti gli elementi del contenuto.
-- **Generale** – Configura le impostazioni essenziali di riproduzione audio:
+- **Riproduzione** – Configura le impostazioni essenziali di riproduzione:
   - Modalità ripetizione
   - Modalità casuale
-  - Modalità uscita audio
-  - Salva posizione di riproduzione
-  - Salva stato del lettore audio
+  - Salvare la posizione di riproduzione
+  - Salvare la coda di riproduzione
+- **Audio** – Impostazioni audio come la Modalità di uscita audio, insieme all'Equalizzatore audio, alla Riproduzione con dissolvenza incrociata e alla Riproduzione senza pause descritti di seguito.
 
 - **Ordinamento** – Regola come il contenuto viene ordinato nei menu CarPlay come file, libreria musicale e connessioni.
 
@@ -260,9 +262,9 @@ La sezione **Impostazioni** nell'interfaccia CarPlay ti permette di personalizza
 {{< ls-card title="" subtitle="Menu opzioni di ordinamento" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Limite di caricamento contenuto** – Imposta quanti elementi devono apparire per schermata. Limiti più bassi migliorano la velocità di caricamento e riducono lo sforzo di scorrimento.
+- **Elementi per pagina** – Imposta quanti elementi devono apparire per schermata. Limiti più bassi migliorano la velocità di caricamento e riducono lo sforzo di scorrimento.
 - **Mostra immagini** – Attiva/disattiva le copertine degli album e le icone. Disabilitare le immagini può migliorare le prestazioni di CarPlay.
-- **Pausa riproduzione alla connessione** – Mette automaticamente in pausa l'audio quando CarPlay si connette per evitare una riproduzione improvvisa ad alto volume.
+- **Riprendere alla connessione di un dispositivo** – Questa opzione si trova nell'app in **Impostazioni → Lettore audio → Generale**, non nella schermata CarPlay. Disattivala se non vuoi che la riproduzione inizi automaticamente quando CarPlay si connette, per evitare una riproduzione improvvisa ad alto volume.
 - **Caricamento file** – Specifica quale tipo di rete (solo Wi-Fi o Wi-Fi + Cellulare) deve essere utilizzato durante il caricamento dei file cloud.
 
 - **Equalizzatore audio**
@@ -277,7 +279,7 @@ Abilita l'equalizzatore audio integrato, regola le bande di frequenza e selezion
 {{< ls-card title="" subtitle="Elenco preset dell'equalizzatore" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Riproduzione crossfade**
+- **Riproduzione con dissolvenza incrociata**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Riproduzione crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Abilita l'equalizzatore audio integrato, regola le bande di frequenza e selezion
 
 Crea transizioni fluide tra i brani sovrapponendo la fine di un brano con l'inizio del successivo. La durata del crossfade può essere personalizzata.
 
-- **Riproduzione gapless**
+- **Riproduzione senza pause**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Riproduzione gapless" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Sì. Sia Evermusic che Flacbox ti permettono di connetterti a servizi di archivi
 No. Puoi scaricare musica dall'archiviazione cloud per la riproduzione offline. Una volta che i file sono archiviati localmente sul tuo iPhone, vengono riprodotti tramite CarPlay senza alcuna connessione Internet.
 {{% /ls-details %}}
 
-{{% ls-details title="Perché vedo un errore Limite di profondità del contenuto su CarPlay?" closed="true" %}}
+{{% ls-details title="Perché vedo un avviso Limite di navigazione su CarPlay?" closed="true" %}}
 CarPlay limita quanti livelli di cartelle può visualizzare. Se la tua musica si trova in cartelle profondamente nidificate, aggiungi quelle cartelle ai Preferiti in modo da potervi accedere direttamente dal menu Preferiti in CarPlay.
 {{% /ls-details %}}
 

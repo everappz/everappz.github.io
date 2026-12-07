@@ -38,7 +38,7 @@ Anda dapat menandai lagu sebagai favorit di layar pemutar audio atau menggunakan
 
 Bagian ini menampilkan semua trek yang baru diputar.
 
-### Tandai Halaman
+### Penanda
 
 Anda dapat membuat bookmark audio saat lagu diputar dan mengelolanya di layar ini. Instruksi terperinci tentang cara bekerja dengan bookmark audio dapat ditemukan [di sini](/docs/guide/evermusic/evermusic-guide-music-library).
 
@@ -50,7 +50,7 @@ Pulihkan antrean pemutar audio dari posisi tersimpan terakhir jika fitur ini dia
 
 Semua trek di perpustakaan Anda dikelompokkan dengan cermat berdasarkan jenis sumber dan tag musik.
 
-### Musik online
+### File Online
 
 Bagian ini menampilkan musik dari layanan penyimpanan cloud Anda.
 
@@ -80,7 +80,7 @@ Terletak tepat di bawah bilah navigasi, toolbar atas menawarkan beberapa tindaka
 
 ## Pencarian
 
-Fitur pencarian memberdayakan Anda untuk menemukan trek, artis, album, atau genre tertentu di perpustakaan musik Anda. Di dalam "Layar pencarian," Anda memiliki akses ke tindakan berikut: "Urutkan," "Filter," "Grid/Daftar."
+Fitur pencarian memberdayakan Anda untuk menemukan trek, artis, album, atau genre tertentu di perpustakaan musik Anda. Di dalam "Layar pencarian," Anda memiliki akses ke tindakan berikut: "Urutkan," "Saring," "Grid/Daftar."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Hasil Pencarian Perpustakaan Musik" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-search.webp" >}}
@@ -100,13 +100,13 @@ Setiap lagu di perpustakaan musik Anda memiliki menu dengan lebih banyak tindaka
 - **Putar nanti**: Menambahkan lagu ke bagian bawah antrean pemutar.
 - **Tambahkan ke daftar putar**: Menambahkan lagu ke daftar putar.
 - **Tambahkan ke favorit**: Menandai lagu sebagai favorit untuk akses cepat.
-- **Unduh**: Menyimpan lagu ke file lokal. Lagu akan muncul di tab "File Lokal" dan bagian "Musik offline".
-- **Mengedit tag audio**: Membuka editor tag audio bawaan untuk memperbaiki metadata yang hilang; perhatikan bahwa ini akan mengubah lagu di penyimpanan Anda.
+- **Unduh**: Menyimpan lagu ke file lokal. Lagu akan muncul di tab "File Lokal" dan bagian "File lokal".
+- **Edit tag audio**: Membuka editor tag audio bawaan untuk memperbaiki metadata yang hilang; perhatikan bahwa ini akan mengubah lagu di penyimpanan Anda.
 - **Tampilkan di folder**: Mengungkapkan folder di mana file audio disimpan.
 - **Tampilkan di Finder**: Untuk file yang diimpor dari Mac Anda, tindakan ini mengungkapkan folder di mana file audio berada di Mac Anda.
-- **Buka dengan**: Mengekspor file audio ke aplikasi lain.
-- **Hapus dari layanan cloud**: Menghapus file dari perpustakaan musik dan penyimpanan cloud, dan harap perhatikan bahwa tindakan ini tidak dapat dibatalkan.
-- **Hapus dari perpustakaan musik**: Menghapus lagu dari perpustakaan musik Anda, tetapi file tetap ada di penyimpanan. Jika sinkronisasi otomatis diaktifkan dan file ada di penyimpanan jarak jauh, lagu akan muncul kembali di perpustakaan Anda setelah operasi sinkronisasi.
+- **Buka di**: Mengekspor file audio ke aplikasi lain.
+- **Hapus dari penyimpanan cloud**: Menghapus file dari perpustakaan musik dan penyimpanan cloud, dan harap perhatikan bahwa tindakan ini tidak dapat dibatalkan.
+- **Hapus dari perpustakaan**: Menghapus lagu dari perpustakaan musik Anda, tetapi file tetap ada di penyimpanan. Jika sinkronisasi otomatis diaktifkan dan file ada di penyimpanan jarak jauh, lagu akan muncul kembali di perpustakaan Anda setelah operasi sinkronisasi.
 
 ### Untuk Koleksi Lagu
 
@@ -116,13 +116,13 @@ Untuk koleksi lagu seperti Album, Artis, Genre, atau Komposer, menu opsi menyert
 - **Putar berikutnya**: Menambahkan lagu dari koleksi ini ke bagian atas antrean pemutar.
 - **Putar nanti**: Menambahkan lagu dari koleksi ini ke bagian bawah antrean pemutar.
 - **Tambahkan ke daftar putar**: Menyertakan lagu dari koleksi ini dalam daftar putar, dengan opsi untuk membuat daftar putar baru.
-- **Mengaktifkan mode offline**: Mengunduh lagu dari koleksi ini ke file lokal. Lagu yang diunduh ini akan muncul di tab "File Lokal" dan bagian "Musik offline" dari Perpustakaan Musik Anda. Jika item baru ditambahkan ke koleksi di server, item tersebut akan diunduh secara otomatis ke "File Lokal."
+- **Aktifkan mode offline**: Mengunduh lagu dari koleksi ini ke file lokal. Lagu yang diunduh ini akan muncul di tab "File Lokal" dan bagian "File lokal" dari Perpustakaan Anda. Jika item baru ditambahkan ke koleksi di server, item tersebut akan diunduh secara otomatis ke "File Lokal."
 - **Edit gambar**: Memungkinkan Anda mengubah sampul album untuk koleksi lagu.
-- **Hapus dari perpustakaan musik**: Menghapus koleksi lagu dari perpustakaan musik Anda. Namun, tindakan ini tidak menghapus file aktual dari penyimpanan. Jika sinkronisasi otomatis diaktifkan dan file ada di penyimpanan jarak jauh, file tersebut akan muncul kembali di perpustakaan Anda setelah operasi sinkronisasi.
+- **Hapus dari perpustakaan**: Menghapus koleksi lagu dari perpustakaan musik Anda. Namun, tindakan ini tidak menghapus file aktual dari penyimpanan. Jika sinkronisasi otomatis diaktifkan dan file ada di penyimpanan jarak jauh, file tersebut akan muncul kembali di perpustakaan Anda setelah operasi sinkronisasi.
 
 ## Mode pilih
 
-Anda dapat mengaktifkan mode pilih menggunakan tombol Lebih Banyak Tindakan di sudut kanan atas. Dalam mode ini, Anda dapat memilih beberapa trek dan melakukan berbagai tindakan.
+Anda dapat mengaktifkan mode pilih menggunakan tombol Tindakan lainnya di sudut kanan atas. Dalam mode ini, Anda dapat memilih beberapa trek dan melakukan berbagai tindakan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Mode Pemilihan di Perpustakaan Musik" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-selection-mode.webp" >}}
@@ -130,10 +130,10 @@ Anda dapat mengaktifkan mode pilih menggunakan tombol Lebih Banyak Tindakan di s
 
 ## Pengelompokan Tag
 
-Kategori ini membantu Anda mengatur trek berdasarkan tag musik: Lagu, Album, Artis Album, Artis, Genre, Komposer. Ketika Anda menambahkan trek ke perpustakaan musik, aplikasi membaca metadata trek dan mengelompokkannya berdasarkan kategori ini. Jika Anda tidak melihat semua album Anda, pastikan aplikasi telah memindai semua trek. Anda dapat memeriksa kemajuan pemindaian di Pengaturan -> Perpustakaan Musik -> Pembacaan Metadata -> Jumlah File yang Diproses di Perpustakaan Musik. Untuk file lokal, Anda juga dapat memindai ulang folder offline di Pengaturan -> Perpustakaan Musik -> Sinkronisasi Folder Offline -> Mulai Pemindaian Folder Lokal. Setelah pembaca metadata menyelesaikan semua operasi, Anda dapat melihat kategori berikut di perpustakaan musik Anda.
+Kategori ini membantu Anda mengatur trek berdasarkan tag musik: Lagu, Album, Artis Album, Artis, Genre, Komposer. Ketika Anda menambahkan trek ke perpustakaan musik, aplikasi membaca metadata trek dan mengelompokkannya berdasarkan kategori ini. Jika Anda tidak melihat semua album Anda, pastikan aplikasi telah memindai semua trek. Anda dapat memeriksa kemajuan pemindaian di Pengaturan -> Perpustakaan -> Pemindaian metadata -> File diproses di perpustakaan. Untuk file lokal, Anda juga dapat memindai ulang folder offline di Pengaturan -> Perpustakaan -> Pemindaian penyimpanan lokal -> Pemindaian folder lokal -> Mulai pemindaian. Setelah pembaca metadata menyelesaikan semua operasi, Anda dapat melihat kategori berikut di perpustakaan musik Anda.
 
-- **Lagu**: Semua lagu dikelompokkan berdasarkan tag TRACK_TITLE. Anda dapat memeriksa urutan pengurutan menggunakan menu Lebih Banyak Tindakan di sudut kanan atas.
-- **Lagu belum diputar**: Semua lagu dikelompokkan berdasarkan tag TRACK_TITLE dan belum diputar.
+- **Lagu**: Semua lagu dikelompokkan berdasarkan tag TRACK_TITLE. Anda dapat memeriksa urutan pengurutan menggunakan menu Tindakan lainnya di sudut kanan atas.
+- **Lagu yang belum diputar**: Semua lagu dikelompokkan berdasarkan tag TRACK_TITLE dan belum diputar.
 - **Album**: Lagu dikelompokkan berdasarkan tag ALBUM_NAME, sedangkan tag artis, artis album, dan komposer dilewati. Jika Anda memiliki beberapa album dengan nama yang sama tetapi artis yang berbeda, pertimbangkan untuk menggunakan pengurutan Album Eksklusif yang dijelaskan di bawah.
 - **Artis Album**: Lagu dikelompokkan hanya berdasarkan ALBUM_ARTIST_TAG.
 - **Artis**: Lagu dikelompokkan hanya berdasarkan ARTIST_TAG.
@@ -169,7 +169,7 @@ Ketuk item menu "Pengaturan" untuk mengkonfigurasi preferensi perpustakaan musik
   {{< ls-card title="" subtitle="Pengaturan Perpustakaan Musik" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-settings.webp" >}}
 {{< /cards >}}
 
-#### Pembacaan Metadata
+#### Pemindaian Metadata
 
 Ketika Anda menambahkan trek ke perpustakaan, pembaca metadata mulai bekerja. Proses latar belakang ini membaca semua metadata dari trek Anda dan mengaturnya berdasarkan Artis, Album, Genre, dan Komposer. Anda memiliki fleksibilitas untuk menyesuaikan kecepatan pembacaan metadata untuk memuat data lebih cepat, tetapi ketahuilah bahwa ini dapat menggunakan lebih banyak energi. Anda juga dapat menonaktifkan pembaca metadata dan menampilkan nama file alih-alih informasi tag.
 
@@ -182,45 +182,43 @@ Pentingnya, pembaca metadata hanya memperbarui metadata di perpustakaan musik An
 - **Antrean Pemutaran**: Aplikasi akan membaca metadata untuk semua lagu di antrean pemutar audio.
 - **Perpustakaan**: Aplikasi akan membaca metadata untuk semua lagu di perpustakaan musik.
 
-Ketika sakelar pembacaan Metadata di latar belakang aktif, pembaca metadata bekerja dalam mode latar belakang. Namun, harap perhatikan bahwa jika aplikasi menggunakan banyak energi selama pemutaran audio, sistem operasi iOS dapat menangguhkannya.
+Ketika sakelar Pemindaian latar belakang aktif, pembaca metadata bekerja dalam mode latar belakang. Namun, harap perhatikan bahwa jika aplikasi menggunakan banyak energi selama pemutaran audio, sistem operasi iOS dapat menangguhkannya.
 
 Jadi, jika Anda memiliki koleksi musik yang besar, disarankan untuk menggunakan versi desktop aplikasi untuk sinkronisasi metadata. Anda kemudian dapat menggunakan fitur backup dan restore data untuk mentransfer perpustakaan musik yang disinkronkan dari desktop, yang tersedia di pengaturan aplikasi.
 
-Ketika Normalisasi pengkodean metadata diaktifkan, aplikasi akan secara otomatis menormalkan pengkodean metadata untuk semua lagu di perpustakaan musik. Ini memperbaiki masalah di mana pengkodean tag audio rusak (seperti setelah mengedit file di PC Windows) dan mencegah informasi yang salah ditampilkan saat trek sedang diputar atau ditambahkan ke perpustakaan.
+Ketika Normalisasi pengodean metadata diaktifkan, aplikasi akan secara otomatis menormalkan pengkodean metadata untuk semua lagu di perpustakaan musik. Ini memperbaiki masalah di mana pengkodean tag audio rusak (seperti setelah mengedit file di PC Windows) dan mencegah informasi yang salah ditampilkan saat trek sedang diputar atau ditambahkan ke perpustakaan.
 
 Tindakan Muat ulang metadata akan menandai semua file di perpustakaan musik Anda sebagai memiliki metadata yang hilang, memicu pembaca metadata untuk menyegarkan metadata untuk setiap file di perpustakaan musik Anda.
 
-Ketuk tindakan Mulai Pembacaan Metadata untuk memulai pembaca metadata. Kemajuan operasi akan ditampilkan di bawah.
+Ketuk tindakan Mulai pemindaian metadata untuk memulai pembaca metadata. Kemajuan operasi akan ditampilkan di bawah.
 
-#### Sinkronisasi Online
+#### Pemindaian Penyimpanan Cloud
 
 Sinkronisasi musik online otomatis memungkinkan Anda menambahkan trek dari layanan cloud yang terhubung ke perpustakaan musik secara otomatis. Untuk mengaktifkan fitur ini, buka pengaturan perpustakaan musik dan pilih folder sinkronisasi.
 
 Dengan opsi ini diaktifkan, aplikasi memindai semua folder yang dipilih, mengidentifikasi file audio yang didukung, dan mengintegrasikannya dengan mulus ke perpustakaan Anda. Anda dapat memulai atau menghentikan sinkronisasi dengan mengetuk tindakan menu yang sesuai.
 
-Sinkronisasi musik online hanya beroperasi ketika aplikasi berada di latar depan, yang berarti sinkronisasi mungkin memakan beberapa waktu. Untuk mempercepat prosesnya, biarkan aplikasi Anda terbuka, hubungkan ke sumber daya, dan aktifkan opsi Layar -> Selalu aktif di pengaturan aplikasi.
+Sinkronisasi musik online hanya beroperasi ketika aplikasi berada di latar depan, yang berarti sinkronisasi mungkin memakan beberapa waktu. Untuk mempercepat prosesnya, biarkan aplikasi Anda terbuka, hubungkan ke sumber daya, dan aktifkan opsi Jendela -> Cegah kunci layar di pengaturan aplikasi.
 
 Alternatifnya, Anda dapat melakukan sinkronisasi musik online di versi desktop aplikasi dan mentransfer perpustakaan musik ke versi iOS menggunakan fitur backup restore data.
 
 Anda juga dapat mengatur seberapa sering Anda ingin menyinkronkan perpustakaan musik online Anda. Jika Anda mengaturnya ke "Segera," sinkronisasi online akan dimulai setiap kali Anda membuka aplikasi.
 
-#### Sinkronisasi Offline
+#### Pemindaian Penyimpanan Lokal
 
-Di sini Anda dapat mengkonfigurasi sinkronisasi musik offline.
+Di sini Anda dapat memindai penyimpanan lokal, termasuk file di aplikasi ini dan file di perangkat ini, untuk menambahkan file media ke perpustakaan Anda.
 
-##### Folder Offline yang Disinkronkan
+##### Pemindaian Folder Lokal
 
-Ketika Anda membuat folder cloud tersedia offline (melalui menu Lebih Banyak Tindakan), folder tersebut akan muncul di bagian File Lokal → Folder Offline. Aplikasi akan mengunduh isinya ke perangkat Anda. Jika Anda melakukan perubahan pada folder di cloud — seperti menambahkan, menghapus, atau memperbarui file — aplikasi akan mendeteksi perubahan tersebut dan memperbarui salinan lokal secara otomatis.
+Opsi ini memindai semua folder lokal yang terletak di direktori Documents aplikasi untuk menemukan file audio yang didukung. Semua file lokal ini ditambahkan dengan mulus ke perpustakaan musik Anda. Gunakan Interval pemindaian folder lokal untuk mengatur seberapa sering pemindaian berjalan; Setiap kali aplikasi dibuka memindai pada setiap peluncuran. File lokal yang terletak di perangkat Anda tetapi di luar aplikasi ini tidak dapat dipindai kecuali Anda menghubungkan foldernya (lihat di bawah), karena aplikasi tidak memiliki akses ke file tersebut karena batasan keamanan iOS/MacOS.
 
-Di layar ini, Anda dapat memulai sinkronisasi folder offline secara manual, menampilkan folder offline di folder yang memuatnya, dan menonaktifkan mode offline untuk folder ini. Menonaktifkan mode offline akan menghapus semua salinan lokal file dari perangkat Anda.
+##### Pemindaian Folder Eksternal
 
-##### Interval Waktu
+Opsi ini memindai folder di perangkat Anda yang telah Anda hubungkan ke aplikasi. Pilih folder terhubung mana yang dipindai di Folder eksternal, dan seberapa sering di Interval pemindaian folder eksternal.
 
-Anda dapat mengatur interval waktu untuk seberapa sering aplikasi harus memeriksa folder offline untuk modifikasi.
+##### Folder Offline
 
-##### Mulai Pemindaian Folder Lokal
-
-Opsi ini memindai semua folder lokal yang terletak di direktori Documents aplikasi untuk menemukan file audio yang didukung. Semua file lokal ini ditambahkan dengan mulus ke perpustakaan musik Anda. File lokal yang terletak di perangkat Anda tetapi di luar aplikasi ini harus ditambahkan ke perpustakaan musik secara manual, karena aplikasi tidak memiliki akses ke file di luar direktori Documents aplikasi karena batasan keamanan iOS/MacOS.
+Ketika Anda membuat folder cloud tersedia offline (melalui menu Tindakan lainnya), folder tersebut akan muncul di bagian File Lokal → Folder Offline, dan aplikasi menjaga salinan lokal tetap mutakhir. Folder offline dikelola di Pengaturan → Pengelola file → Folder offline yang disinkronkan, dan frekuensi pemeriksaan diatur di Pengaturan → Pengelola file → Interval sinkronisasi folder offline.
 
 ##### Penting
 
@@ -228,7 +226,7 @@ Disarankan untuk secara berkala memulai sinkronisasi musik offline untuk menjaga
 
 #### Personalisasi
 
-Di bagian ini, Anda dapat mengkonfigurasi gaya layar perpustakaan musik sesuai preferensi Anda. Tiga opsi tersedia: Menu polos, Menu berkelompok, Menu bertab.
+Di bagian ini, Anda dapat mengkonfigurasi gaya layar perpustakaan musik sesuai preferensi Anda. Dua opsi tersedia: Menu biasa, Menu tab.
 
 #### Sampul Album
 
@@ -243,25 +241,25 @@ Anda dapat mengaktifkan opsi untuk menambahkan lagu yang sama ke daftar putar du
 Anda dapat mengelola daftar lagu yang baru diputar.
 
 - **Hapus Daftar**: Anda dapat menghapus seluruh daftar lagu yang baru diputar.
-- **Ubah Ukuran Daftar**: Anda dapat mengatur jumlah item yang harus muncul di daftar.
-- **Ekspor Daftar Lagu**: Gunakan tindakan ini untuk mengekspor daftar lagu yang baru diputar dalam berbagai format: M3U, CSV, atau TXT. Instruksi terperinci tersedia di situs web kami [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Jumlah item dalam daftar**: Anda dapat mengatur jumlah item yang harus muncul di daftar.
+- **Ekspor daftar**: Gunakan tindakan ini untuk mengekspor daftar lagu yang baru diputar dalam berbagai format: M3U, CSV, atau TXT. Instruksi terperinci tersedia di situs web kami [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 #### Favorit
 
 Anda dapat mengelola daftar lagu favorit Anda.
 
-- **Pengeditan Serentak**: Aktifkan opsi ini untuk menambahkan lagu ke daftar favorit di perpustakaan musik dan bagian file secara bersamaan.
+- **Pengeditan simultan**: Aktifkan opsi ini untuk menambahkan lagu ke daftar favorit di perpustakaan musik dan bagian file secara bersamaan.
 - **Hapus Daftar**: Anda dapat menghapus seluruh daftar lagu favorit.
-- **Ekspor Daftar Lagu**: Mirip dengan bagian Terbaru, Anda dapat mengekspor daftar trek favorit Anda dalam berbagai format: M3U, CSV, atau TXT.
+- **Ekspor daftar**: Mirip dengan bagian Terbaru, Anda dapat mengekspor daftar trek favorit Anda dalam berbagai format: M3U, CSV, atau TXT.
 
-#### Hapus perpustakaan musik
+#### Hapus perpustakaan
 
 Tindakan ini akan menghapus database perpustakaan musik, tetapi akan membiarkan file musik Anda tidak tersentuh.
 
-#### Batas pemuatan konten
+#### Item per halaman
 
-Secara default, aplikasi menggunakan paginasi untuk mengurangi waktu pemuatan konten. Namun, Anda dapat menonaktifkan opsi ini dan mengizinkan aplikasi memuat semua data yang tersedia sekaligus. Untuk melakukannya, buka pengaturan aplikasi, gulir ke bawah ke "Personalisasi" -> "Batas pemuatan konten" dan pilih "Dinonaktifkan".
+Secara default, aplikasi menggunakan paginasi untuk mengurangi waktu pemuatan konten. Namun, Anda dapat menonaktifkan opsi ini dan mengizinkan aplikasi memuat semua data yang tersedia sekaligus. Untuk melakukannya, buka pengaturan aplikasi, gulir ke bawah ke "Personalisasi" -> "Item per halaman" dan pilih "Semua item".
 
-#### Gaya Menu Utama
+#### Gaya Layar Perpustakaan
 
-Anda dapat mengkonfigurasi gaya menu Perpustakaan Media. Opsi yang tersedia adalah Menu Polos dan Menu Berkelompok. Untuk mengubah ini, buka Pengaturan, lalu pergi ke Personalisasi, dan pilih Gaya Menu Utama.
+Anda dapat mengkonfigurasi gaya layar Perpustakaan. Opsi yang tersedia adalah Menu biasa dan Menu tab. Untuk mengubah ini, buka Pengaturan, lalu pergi ke Perpustakaan → Personalisasi, dan pilih Gaya layar perpustakaan.

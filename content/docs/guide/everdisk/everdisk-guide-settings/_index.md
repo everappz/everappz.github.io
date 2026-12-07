@@ -14,11 +14,11 @@ aliases:
 ---
 
 
-The **Settings** tab groups everything into three main areas - **Sharing**, **Network** and **File Manager** - plus Premium, feedback and legal links. This page explains every setting and its default.
+The **Settings** tab groups everything into five areas - **Sharing**, **Network**, **File Manager**, **Viewers** and **Appearance** - plus Premium, notices, help, feedback and legal links. This page explains the Sharing, Network and File Manager settings in detail; **Viewers** chooses which viewer opens PDF, Word, spreadsheet, presentation and OpenDocument files, and **Appearance** sets the light/dark mode and tint color. This page explains every setting and its default.
 
 ## Premium
 
-At the top of Settings you see your Premium status, or an **Unlock all features** button. Everdisk is free to use with a few limits; a one-time **Premium Lifetime** purchase removes them. See [Premium](#premium-lifetime) at the end of this page.
+At the top of Settings you see your Premium status, or an **Upgrade to Premium** button. Everdisk is free to use with a few limits; a one-time **Premium Lifetime** purchase removes them. See [Premium](#premium-lifetime) at the end of this page.
 
 ## Sharing settings
 
@@ -49,8 +49,8 @@ Turn each server on or off. All five are on by default, and each has an info (â“
 - **TV & Media Center** (DLNA)
 - **Browser** (HTTP)
 - **Computer** (WebDAV)
-- **Computer (Advanced)** (SMB) - a network drive for Mac, Windows and Linux; on a Mac it appears on its own in the Finder sidebar. The only connection that can be encrypted.
 - **Other Apps & Devices** (FTP)
+- **Computer (Advanced)** (SMB) - a network drive for Mac, Windows and Linux; on a Mac it appears on its own in the Finder sidebar. The only connection that can be encrypted.
 
 ### Photos
 
@@ -77,7 +77,7 @@ Same idea as Photos: Original is fastest, and conversion is Premium. Lower the q
 ### DLNA Thumbnails
 
 - **Show Thumbnails** - publish preview images for TVs. On by default (free).
-- Choose which sizes to publish: **Small (160px)**, **Medium (640px)**, **Large (1024px)**, **Extra Large (4096px)**.
+- Choose which sizes to publish: **Small (160 px)**, **Medium (640 px)**, **Large (1024 px)**, **Extra Large (4096 px)**.
 
 ## Network settings
 
@@ -89,8 +89,11 @@ Same idea as Photos: Original is fastest, and conversion is Premium. Lower the q
 ## File Manager settings
 
 - **Permanently Delete Files** - delete immediately with no trash. Off by default. See [Access & Privacy](/docs/guide/everdisk/everdisk-guide-access).
-- **Reset All Notice Messages** - bring back the tip banners you have closed.
 - **Thumbnail Cache** - see how much space cached thumbnails use, and **Clear Thumbnail Cache**.
+
+## Notices
+
+- **Reset All Notice Messages** - bring back the tip banners you have closed. You find it on the main Settings screen, under **Notices**.
 
 ## Feedback and legal
 
@@ -103,8 +106,7 @@ Everdisk is free to use. A single **Premium Lifetime** purchase - a one-time pay
 - **Unlimited Folders** - share more than 5 folders.
 - **Unlimited Connections** - save more than 10 servers on the Devices tab.
 - **Photo & Video Conversion** - share in any quality other than Original.
-- **SMB Encryption** - protect SMB transfers with SMB3 encryption (AES).
-- **Custom Ports** - set your own HTTP, WebDAV, SMB and FTP ports.
+- **Advanced Server Configuration** - set your own HTTP, WebDAV, SMB and FTP ports, and require SMB3 encryption (AES) for SMB transfers.
 - **Auto-Start Sharing** - start sharing automatically when you open the app.
 - **Device Customization** - a custom device name, avatar icon, background gradient, or photo avatar.
 

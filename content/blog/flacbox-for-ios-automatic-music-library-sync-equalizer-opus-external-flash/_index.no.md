@@ -24,10 +24,10 @@ authors:
 
 Ikke mer manuell oppdatering av biblioteket. Den nye synkroniseringsmotoren skanner automatisk valgte skymapper og oppdaterer musikkbiblioteket ditt i sanntid.
 
-- Aktiver via: **Settings → Music Library → Automatic Sync**
-- Velg mapper via **Sync Folder → Change Settings**
-- Velg synkroniseringsmodus: Kun Wi-Fi eller Wi-Fi + mobildata
-- Aktiver **Background Sync** for automatiske oppdateringer mens spilleren er aktiv (øker batteribruk)
+- Aktiver via: **Innstillinger → Bibliotek → Skanning av skylagring**
+- Velg mapper via **Skymapper → Velg …**
+- Velg nettverkstype: Wi-Fi eller Wi-Fi og mobildata
+- Aktiver **Bakgrunnsskanning** for automatiske oppdateringer mens spilleren er aktiv (øker batteribruk)
 
 Skymusikksamlingen din holder seg oppdatert uten manuell inngripen.
 
@@ -52,7 +52,7 @@ Spill musikk direkte fra et SD- eller microSD-kort koblet til din iPhone eller i
 - Bruk en **Lightning to SD Card Camera Reader Adapter**
 - Sett inn kortet og koble til enheten
 - Åpne Flacbox -- den gjenkjenner kortet automatisk
-- Bla og spill filer via **Services → PowerDrive**-seksjonen
+- Bla og spill filer via **Tjenester → PowerDrive**-seksjonen
 
 Dette er ideelt for å utvide musikkbiblioteket uten å bruke enhetslagring.
 
@@ -77,7 +77,7 @@ Ja. Koble et SD- eller microSD-kort med en Lightning to SD Card Camera Reader Ad
 {{% /ls-details %}}
 
 {{% ls-details title="Synkroniserer Flacbox med skylagring automatisk?" closed="true" %}}
-Ja. Fra versjon 1.6 kan Flacbox automatisk synkronisere musikkbiblioteket ditt fra skymapper. Aktiver Automatisk synkronisering i Innstillinger og velg mappene du vil overvåke.
+Ja. Fra versjon 1.6 kan Flacbox automatisk synkronisere musikkbiblioteket ditt fra skymapper. Aktiver Skanning av skylagring i Innstillinger → Bibliotek og velg mappene du vil overvåke.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Flacbox-equalizeren tilpassbar?" closed="true" %}}

@@ -32,11 +32,11 @@ Besplatna verzija aplikacije nudi jednokratnu doživotnu kupnju unutar aplikacij
 
  Doživotne kupnje i pretplate dijele se između iOS-a i Maca, koristeći iCloud za sinkronizaciju tih informacija. Ako imate Premium verziju na svom iOS uređaju, provjerite imate li instaliranu najnoviju verziju i je li iCloud omogućen. Pokrenite aplikaciju na iOS-u i pričekajte jednu minutu da se informacije o vašoj kupnji prenesu na iCloud.
 
-Možete pokušati i pritisnuti gumb Vraćanje kupnji u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Storea na svom Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li na svom Macu isti iCloud i App Store račun koji ste koristili na svom iOS uređaju. Pričekajte jednu minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na vašem Macu.
+Možete pokušati i pritisnuti gumb "Vratiti kupnje" u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Storea na svom Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li na svom Macu isti iCloud i App Store račun koji ste koristili na svom iOS uređaju. Pričekajte jednu minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na vašem Macu.
 
 ## Vraćanje kupnji
 
-Da biste vratili svoju kupnju na novom uređaju, jednostavno upotrijebite izbornik Vraćanje kupnji. Vidjet ćete popis svojih kupnji. Ako ne vidite sve svoje kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnju i provjerite je li iCloud omogućen.
+Da biste vratili svoju kupnju na novom uređaju, jednostavno upotrijebite izbornik "Vratiti kupnje". Vidjet ćete popis svojih kupnji. Ako ne vidite sve svoje kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnju i provjerite je li iCloud omogućen.
 
 {{< figure
   src="/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/7.webp"

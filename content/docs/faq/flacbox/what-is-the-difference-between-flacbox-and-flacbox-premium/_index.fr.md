@@ -53,17 +53,6 @@ Une fois que vous avez mis à niveau l'application, vous verrez l'écran de stat
   width="600"
 >}}
 
-## Essayez Premium gratuitement
-
-De plus, il y a une opportunité limitée dans le temps d'«**Essayer Premium gratuitement**». Vous pouvez accéder à cette fonctionnalité via le menu « Essayer Premium gratuitement ». En regardant simplement une publicité ou en faisant la promotion de l'application auprès de vos amis, vous pouvez débloquer la version Premium gratuitement pendant cette période promotionnelle. Cela vous donne l'occasion de découvrir les fonctionnalités premium sans aucun engagement financier.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Contient des publicités, interrompant occasionnellement votre écoute musicale.

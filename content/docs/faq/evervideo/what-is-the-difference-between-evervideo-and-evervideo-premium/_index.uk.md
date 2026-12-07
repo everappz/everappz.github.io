@@ -40,14 +40,6 @@ Evervideo пропонує як безкоштовну версію з певн�
   {{< ls-card title="" subtitle="Екран «Ви використовуєте Premium»" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Спробуйте Premium безкоштовно
-
-Крім того, є обмежена за часом можливість «**Спробувати Premium безкоштовно**». Ви можете отримати доступ до цієї функції через меню «Спробувати Premium безкоштовно». Просто переглянувши рекламу або поділившись інформацією про програму з друзями, ви можете розблокувати Premium-версію безкоштовно в цей промо-період. Це дає вам можливість ознайомитися з преміум-функціями без фінансових зобов'язань.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Екран «Спробуйте Premium безкоштовно»" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Безкоштовно
 
 - Відображає рекламу, яка може переривати перегляд.

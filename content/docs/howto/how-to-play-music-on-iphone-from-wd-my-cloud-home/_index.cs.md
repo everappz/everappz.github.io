@@ -44,7 +44,7 @@ Postupujte podle těchto kroků pro připojení vašeho WD My Cloud Home k Everm
    Přejeďte přes úvodní/tutoriálové stránky, dokud se nedostanete na poslední obrazovku nastavení.
 
 4. **Připojte se ke cloudovému úložišti**  
-   Otevřete **Připojení**, klepněte na **Připojit ke cloudovému úložišti**, klepněte na **WD My Cloud Home** ze seznamu dostupných cloudových úložišť.
+   Otevřete **Připojení**, klepněte na **Připojit cloudové úložiště**, klepněte na **WD My Cloud Home** ze seznamu dostupných cloudových úložišť.
 
 5. **Zadejte své přihlašovací údaje**  
    Přihlaste se pomocí přihlašovacích údajů, které jste vytvořili při registraci vašeho zařízení WD My Cloud Home na [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Budete mít plnou kontrolu nad svými soubory, možnost upravovat tagy, měnit r
 
 ## Jak přehrávat hudbu na iPhone z WD MyCloud EX2 Ultra, WD MyCloud Mirror nebo jakéhokoli jiného úložiště WD MyCloud
 
-Když přidáte připojení v aplikaci přes **Připojení > Připojit cloudovou službu > My Cloud Home**, je navrženo pro oficiální podporu zařízení WD MyCloud Home.
+Když přidáte připojení v aplikaci přes **Připojení > Připojit cloudové úložiště > My Cloud Home**, je navrženo pro oficiální podporu zařízení WD MyCloud Home.
 
 Pokud jste však byli schopni připojit svůj WD MyCloud EX2 Ultra, WD MyCloud Mirror nebo jakékoli jiné úložiště WD MyCloud, zde je náhradní řešení, které vám pomůže ho používat.
 
@@ -73,7 +73,7 @@ Prosím použijte správce souborů Evermusic k nahrání vašich písní do té
 
 **Kroky:**
 
-1. **Připojte se k úložišti WD MyCloud:** Přejděte na *Připojení > Připojit cloudovou službu > My Cloud Home*.
+1. **Připojte se k úložišti WD MyCloud:** Přejděte na *Připojení > Připojit cloudové úložiště > My Cloud Home*.
 2. **Vytvořte složku:** Na připojeném cloudovém úložišti (viditelné pouze v aplikaci).
 3. **Nahrajte hudební soubory:** Nahrajte své lokální audio soubory z vašeho zařízení do této složky.
 4. **Smažte lokální soubory:** Po nahrání smažte originály z vašeho zařízení, pokud je to potřeba.

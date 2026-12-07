@@ -44,7 +44,7 @@ Streaming atau unduh musik kapan saja tanpa menyimpan semuanya di perangkat Anda
 Evermusic juga berfungsi sebagai pemutar buku audio dengan fitur yang dirancang untuk mendengarkan jangka panjang:
 
 - Penyimpanan posisi pemutaran otomatis
-- Beberapa **bookmark** per file
+- Beberapa **penanda** per file
 - Kontrol **kecepatan pemutaran** (0,5x hingga 2,0x)
 - **Timer tidur** (1 menit hingga 24 jam)
 - Mode pemutaran **berhenti setelah pengulangan**

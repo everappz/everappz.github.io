@@ -76,7 +76,7 @@ Apri la **scheda Playlist** nell'app.
   {{< ls-card title="" subtitle="Apri Playlist in Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Tocca il pulsante **Aggiungi** e seleziona **Importa playlist**.
+Tocca il pulsante **Aggiungere** e seleziona **Importare playlist**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importa la playlist in Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,14 +134,14 @@ Evermusic e Flacbox offrono funzionalità avanzate di gestione delle playlist.
 Una di queste è la possibilità di archiviare una playlist in un **file ZIP**, che include il file della playlist e tutti i brani.  
 Questo rende il trasferimento delle playlist su un altro dispositivo rapido e affidabile.
 
-Scegli semplicemente **Altre azioni → Aggiungi all'archivio** dal menu della playlist.
+Scegli semplicemente **Altre azioni → Aggiungere all'archivio** dal menu della playlist.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Apri altre azioni per la playlist" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-Dopo aver selezionato **Aggiungi all'archivio**, attendi un momento mentre l'app elabora la playlist.  
-Una volta completata l'archiviazione, vedrai un **avviso di successo**. Tocca **Mostra file** per far mostrare all'app l'archivio ZIP appena creato.
+Dopo aver selezionato **Aggiungere all'archivio**, attendi un momento mentre l'app elabora la playlist.  
+Una volta completata l'archiviazione, vedrai un **avviso di successo**. Tocca **Mostrare file** per far mostrare all'app l'archivio ZIP appena creato.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Archiviazione completata" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}

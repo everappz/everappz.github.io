@@ -54,11 +54,11 @@ Dalam panduan ini, kami akan menunjukkan cara menyediakan sambungan WebDAV pada 
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Tab Sambungan di Evermusic" width="600" >}}
 
-2. Untuk sambungan automatik, cari Synology NAS anda di bahagian **Peranti yang tersedia** dan ketuk untuk menyambung.
+2. Untuk sambungan automatik, ketuk **Peranti yang tersedia** dalam bahagian **Rangkaian tempatan**, cari Synology NAS anda dan ketuk untuk menyambung.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Senarai Peranti yang Tersedia" width="600" >}}
 
-3. Untuk sambungan manual, pilih **Sambung perkhidmatan awan** dan pilih **WebDAV**. Masukkan alamat pelayan dalam format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (contoh, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Untuk sambungan manual, pilih **Sambungkan storan awan** dan pilih **WebDAV**. Masukkan alamat pelayan dalam format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (contoh, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Konfigurasi WebDAV Manual" width="600" >}}
 
@@ -66,7 +66,7 @@ Dalam panduan ini, kami akan menunjukkan cara menyediakan sambungan WebDAV pada 
 
 ## Langkah 6: Navigasi dan Main Muzik
 
-1. Setelah disambungkan, peranti akan muncul dalam senarai **Aksesori yang disambungkan**.
+1. Setelah disambungkan, pelayan akan muncul dalam bahagian **Storan awan**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Peranti Tersambung di Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ Dalam panduan ini, kami akan menunjukkan cara menyediakan sambungan WebDAV pada 
 
 ## Langkah 7: Tambah Folder Awan yang Disambungkan ke Pustaka Muzik
 
-1. Buka bahagian **Pustaka Muzik** dalam aplikasi.
-2. Pilih **Tambah Muzik** dan pilih **Sambungan**.
+1. Buka bahagian **Perpustakaan** dalam aplikasi.
+2. Ketuk butang **Lebih banyak tindakan**, pilih **Tambah fail** dan pilih **Sambungan**.
 3. Pilih pelayan NAS yang disambungkan dan pilih folder **Muzik**. Ketuk **Selesai**.
 4. Aplikasi akan mengimbas folder muzik dan menambah fail audio yang disokong ke pustaka muzik. Metadata akan dimuatkan, dan trek anda akan dikumpulkan mengikut album, artis, dan genre.
 

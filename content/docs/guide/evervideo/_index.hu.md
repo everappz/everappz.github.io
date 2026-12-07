@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Ismerje meg, hogyan használhatja az Evervideót — az iPhone-ra, iPadre és Macre készült mindent-egyben felhővideó-lejátszót. Videók streamelése és letöltése iCloud Drive-ról, Google Drive-ról, Dropboxról, OneDrive-ról, MEGÁról, Boxból, pCloudból, Synologyról, QNAP-ről, NAS-ről, WebDAV-on, SMB-n, NFS-en, FTP / SFTP-n, DLNA-n és S3-on keresztül — valamint Plex, Jellyfin, Emby, Subsonic és Navidrome támogatással. Kép-a-képben nézet, elsődleges és másodlagos feliratok, hang- és videóegyenlítők, RTSP IP-kamera streamek, Chromecast, AirPlay 2, hardveres H.264 / HEVC dekódolás, Fotók és Apple Music könyvtár integráció, valamint kompakt, mindig látható lejátszó.'
+description: 'Ismerje meg, hogyan használhatja az Evervideót — az iPhone-ra, iPadre és Macre készült mindent-egyben felhővideó-lejátszót. Videók streamelése és letöltése iCloud Drive-ról, Google Drive-ról, Dropboxról, OneDrive-ról, MEGÁról, Boxból, pCloudból, Synologyról, QNAP-ről, NAS-ről, WebDAV-on, SMB-n, NFS-en, FTP / SFTP-n, DLNA-n és S3-on keresztül — valamint Plex, Jellyfin, Emby, Subsonic és Navidrome támogatással. Kép a képben nézet, beágyazott és külső feliratok, hang- és videóegyenlítők, RTSP IP-kamera streamek, Chromecast, AirPlay 2, hardveres H.264 / HEVC dekódolás, Fotók és Apple Music könyvtár integráció, valamint kompakt, mindig látható lejátszó.'
 keywords: [
   "Evervideo útmutató", "Evervideo hogyan", "felhővideó-lejátszó iPhone", "videólejátszó Mac",
   "MKV lejátszó iOS", "FFmpeg videólejátszó", "HEVC videólejátszó iPhone",
-  "Kép-a-képben videó iPhone", "PiP videólejátszó iPad",
+  "Kép a képben videó iPhone", "PiP videólejátszó iPad",
   "RTSP lejátszó iPhone", "IP kamera néző", "DLNA videólejátszó",
   "Plex kliens iPhone", "Jellyfin kliens iOS", "Emby kliens iPad",
-  "felirat lejátszó iOS", "SRT VTT ASS feliratok", "másodlagos feliratok iPhone",
+  "felirat lejátszó iOS", "SRT VTT ASS feliratok",
   "videóegyenlítő iOS", "hangegyenlítő videólejátszó", "külső DAC videó",
   "videó streamelése Google Drive-ról", "videó streamelése Dropboxról",
   "videó streamelése OneDrive-ról", "videó streamelése iCloud Drive-ról",
@@ -27,7 +27,7 @@ tags: ["evervideo", "útmutató", "videólejátszó", "PiP", "feliratok", "RTSP"
 
 Az Evervideo egy teljes funkcionalitású felhőmédialejátszó iPhone-ra, iPadre és Macre, amely bármely felhőtároló-fiókot, NAS-t vagy médiaszervert személyes médiakönyvtárrá alakítja — mindenféle újrafeltöltés nélkül, miközben teljes irányítást biztosít a fájlok felett.
 
-Az egyedi FFmpeg-alapú lejátszómotor hardveres H.264 és HEVC dekódolással szinte minden modern tárolóformátumot és kodeket lejátszik — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS és az FFmpeg-formátumok hosszú sora — teljes minőségben, intelligens pufferelés segítségével Wi-Fi-n vagy mobilhálózaton keresztül. A Kép-a-képben funkció minden más alkalmazás felett tartja a videót, a kompakt, mindig látható lejátszó lehetővé teszi, hogy tovább nézzen, miközben böngészi a könyvtárat, a Chromecast és az AirPlay 2 pedig egy érintéssel elküldi a lejátszást a tévére, HomePodra vagy hangszórókra.
+Az egyedi FFmpeg-alapú lejátszómotor hardveres H.264 és HEVC dekódolással szinte minden modern tárolóformátumot és kodeket lejátszik — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS és az FFmpeg-formátumok hosszú sora — teljes minőségben, intelligens pufferelés segítségével Wi-Fi-n vagy mobilhálózaton keresztül. A Kép a képben funkció minden más alkalmazás felett tartja a videót, a kompakt, mindig látható lejátszó lehetővé teszi, hogy tovább nézzen, miközben böngészi a könyvtárat, a Chromecast és az AirPlay 2 pedig egy érintéssel elküldi a lejátszást a tévére, HomePodra vagy hangszórókra.
 
 Az Evervideo rendkívül széles forráslista-hoz csatlakozik, mindezt egyetlen alkalmazásból:
 
@@ -49,7 +49,7 @@ Kiválaszthatja a videósávot (többsávos Blu-ray másolatok), a hangsávot (k
 - **Felirat sávválasztás** — tökéletes nyelvtanuláshoz.
 - **Külső feliratfájlok** (`.srt`, `.vtt`, `.ass`, `.ssa`) betölthetők az eszköz bármely helyéről vagy a felhőből.
 - **libass** a teljes mértékben stílusos ASS / SSA rendereléshez.
-- **Sávonkénti és globális betűtípus-kiválasztás** feliratokhoz.
+- **Feliratok betűmérete** kiválasztása.
 - **Hangsáv-kiválasztás** — válassza a szinkronizálást, a kommentárt vagy a rendező sávját.
 - **Videósáv-kiválasztás** — többszögű vagy többverziós fájlokhoz.
 
@@ -57,9 +57,9 @@ Kiválaszthatja a videósávot (többsávos Blu-ray másolatok), a hangsávot (k
 
 Két egyenlítő egymás mellett: egy hangegyenlítő a mély- és magashangok beállításához (egyéni előbeállítások importálása / exportálása), és egy videóegyenlítő a fényerő, kontraszt, telítettség és árnyalat beállításához (szintén importálással / exportálással). Mindkét motor audiofil vezérlőket is kínál: kimeneti mintavételezési frekvencia, csatornaszám, IO puffer időtartama és vegyes mód — külső DAC-okkal és otthoni mozgófilmrendszerekkel rendelkező felhasználók számára.
 
-### Cast, AirPlay és Kép-a-képben
+### Cast, AirPlay és Kép a képben
 
-- **Kép-a-képben (PiP):** nézzen tovább, miközben más alkalmazásokat használ.
+- **Kép a képben (PiP):** nézzen tovább, miközben más alkalmazásokat használ.
 - **AirPlay 2:** videó küldése Apple TV-re, HomePodra vagy bármely AirPlay 2 hangszóróra / tévére.
 - **Google Chromecast:** leadás közvetlenül Chromecastra vagy Cast-kompatibilis tévére.
 - **Kompakt lejátszó:** állandó mini lejátszó minden képernyő tetején, így böngészheti a könyvtárat a videó elvesztése nélkül.
@@ -70,7 +70,7 @@ Az Evervideo hivatalos SDK-kat és OAuth-alapú bejelentkezéseket használ mind
 
 ### Az Evervideo használatának megkezdése
 
-Ez az útmutató végigvezeti az Evervideo minden részén iPhone-on, iPaden és Macon — a felhőszolgáltatások csatlakoztatásától, a könyvtár böngészésétől, a fájlok letöltésétől és átvitelétől, a lejátszási listák kezelésétől a médialejátszó, egyenlítők, feliratok és Kép-a-képben finomhangolásáig. Az alábbi kártyák segítségével ugorjon közvetlenül a szükséges szakaszhoz.<br><br>
+Ez az útmutató végigvezeti az Evervideo minden részén iPhone-on, iPaden és Macon — a felhőszolgáltatások csatlakoztatásától, a könyvtár böngészésétől, a fájlok letöltésétől és átvitelétől, a lejátszási listák kezelésétől a médialejátszó, egyenlítők, feliratok és Kép a képben finomhangolásáig. Az alábbi kártyák segítségével ugorjon közvetlenül a szükséges szakaszhoz.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Ez az útmutató végigvezeti az Evervideo minden részén iPhone-on, iPaden és
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Lejátszási listák" subtitle="Lejátszási listák készítése felhőből, helyi, Fotók vagy Music könyvtárból, M3U / M3U8 / CUE importálása." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Médialejátszó" subtitle="Kép-a-képben, hang- és videósávok, feliratok, hang- és videóegyenlítők, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Médialejátszó" subtitle="Kép a képben, hang- és videósávok, feliratok, hang- és videóegyenlítők, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Beállítások" subtitle="Hangmotor, videódekóder, feliratok, könyvtár, fájlkezelő, widgetek, személyre szabás, nyelv, biztonsági mentés." >}}
 

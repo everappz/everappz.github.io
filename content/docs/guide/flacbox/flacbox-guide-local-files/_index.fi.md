@@ -14,7 +14,9 @@ readingTime: 8
 ---
 
 
-Paikalliset Tiedostot -osio toimii keskuksena sovelluksen Documents-kansiossa sijaitsevien tiedostojen hallinnointiin sekä laitteeltasi lisättyjen offline-toistoon saatavilla olevien tiedostojen hallintaan.
+Paikalliset tiedostot -osio toimii keskuksena sovelluksen Asiakirjat-kansiossa sijaitsevien tiedostojen sekä laitteeltasi lisättyjen, offline-toistoon saatavilla olevien tiedostojen hallintaan.
+
+Tämän sisäänrakennetun tiedostonhallinnan avulla voit muokata tiedostoja (nimetä uudelleen, siirtää, kopioida, lähettää, poistaa) ja seurata siirtoja, ja se tarjoaa useita tapoja tuoda äänitiedostoja sovellukseen — suorat lataukset pilvestä, offline-tilan synkronointi, USB-muistitikut, Wi-Fi Drive ja Finderin tiedostojako.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Paikalliset Tiedostot -näyttö" image="/docs/guide/flacbox/img/local-files.webp" >}}
@@ -22,115 +24,117 @@ Paikalliset Tiedostot -osio toimii keskuksena sovelluksen Documents-kansiossa si
 
 ## Tiedostojen Lataaminen Pilvivarastosta
 
-Voit lisätä äänitiedostoja sovellukseen lataamalla ne yhdistettyistä pilvivarastopalveluista, kuten kuvataan [täällä](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag).
+Voit lisätä äänitiedostoja sovellukseen lataamalla ne yhdistetyistä pilvitallennuspalveluista [tässä](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag) kuvatulla tavalla.
 
 ## Offline-tila
 
-Synkronoi automaattisesti kokonaisia kansioita, soittolistoja, albumeja, artisteja tai genrejä offline-toistoa varten, kuten kuvataan [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Synkronoi automaattisesti kokonaisia kansioita, soittolistoja, albumeja, esittäjiä tai genrejä offline-toistoa varten [tässä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) kuvatulla tavalla. Offline-tila pitää paikallisen kopiosi synkronoituna pilven kanssa — kun palvelimelle lisätään uusia tiedostoja, ne ladataan automaattisesti.
 
 ## Tiedostojen Tuominen Laitteeltasi
 
-Tuo tiedostoja helposti laitteeltasi, kuten kuvataan [täällä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac), tai liitetystä USB-asemasta, kuten kuvataan [täällä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Tuo tiedostoja helposti laitteeltasi [tässä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) kuvatulla tavalla tai liitetystä USB-asemasta [tässä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) kuvatulla tavalla. Voit myös yhdistää laitteellasi olevan kansion — Flacbox luo siihen linkin (luku/kirjoitus), joten voit hallita kansion sisältöä suoraan Flacboxissa.
 
 ## iTunes / Finder File Sharing
 
-Siirrä tiedostoja Lightning- tai USB-C-kaapelilla, kuten kuvataan [täällä](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder).
+Siirrä tiedostoja Lightning- tai USB-C-kaapelilla [tässä](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder) kuvatulla tavalla. macOS Catalinassa ja uudemmissa Finder korvaa tähän iTunesin — muuten menettely on täysin sama.
 
 ## Wi-Fi Drive
 
-Siirrä tiedostoja langattomasti minkä tahansa pöytäselaimen kautta, kuten kuvataan [täällä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Siirrä tiedostoja langattomasti minkä tahansa työpöytäselaimen kautta [tässä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) kuvatulla tavalla. macOS:ssä voit myös liittää Wi-Fi Driven suoraan Finderiin (Siirry → Yhdistä palvelimeen…) ja Windowsissa Resurssienhallintaan (Yhdistä verkkoasema…).
 
 ## Siirtojono
 
-Navigointipalkin vasemmassa yläkulmassa on Siirrot-painike. Napauta sitä päästäksesi siirtojonoon, jossa voit seurata ja hallita jokaista latausta. Voit myös säätää siirtojonon nopeutta kohdassa **Asetukset → Tiedostohallinta**.
+Navigointipalkin vasemmasta yläkulmasta löydät Siirrot-painikkeen. Napauta sitä avataksesi siirtojonon, jossa voit seurata ja hallita jokaista latausta ja lähetystä — keskeyttää, jatkaa, yrittää epäonnistuneita siirtoja uudelleen ja tarkastella kunkin kohteen yksityiskohtaista edistymistä. Voit myös säätää siirtojonon nopeutta (rinnakkaisten tehtävien enimmäismäärä) ja verkkotyyppiä kohdassa Asetukset → Tiedostonhallinta.
 
-## Pikakäyttö-osio
+## Nopea pääsy -osio
 
-Näytön yläosassa Pikakäyttö-osio tarjoaa kätevät linkit viimeaikaisiin ja suosikkitiedostoihin ja -kansioihin.
+Näytön yläosassa oleva Nopea pääsy -osio tarjoaa kätevät linkit viimeisimpiin ja suosikkitiedostoihisi ja -kansioihisi.
 
-## Äskettäin
+## Viimeisimmät
 
-Tässä osiossa näkyy jokainen äskettäin avattu tiedosto tai kansio.
+Tässä osiossa näkyy jokainen äskettäin avattu tiedosto tai kansio, joten pääset takaisin viimeisimpään työtilaasi yhdellä napautuksella.
 
 ## Suosikit
 
-Voit merkitä tiedostoja tai kansioita suosikeiksi. Lisätäksesi kansion laitteeltasi, avaa Suosikit-osio, napauta oikeassa yläkulmassa olevia kolmea pistettä ja valitse Lisää kansio.
+Voit merkitä tiedostoja tai kansioita suosikeiksi ja käyttää niitä tässä osiossa. Voit myös lisätä laitteellasi olevan kansion suosikkeihisi. Avaa tätä varten Suosikit-osio, napauta oikean yläkulman kolmea pistettä ja valitse Lisää kansio. Seuraa ohjeita lisätäksesi laitteesi kansion suosikkeihin nopeaa käyttöä varten.
 
 ## Ylätyökalupalkki
 
-Ylätyökalupalkki tarjoaa useita toimintoja:
+Navigointipalkin alapuolella sijaitseva ylätyökalupalkki tarjoaa useita toimintoja:
 
-- **Hae** — etsi nykyisessä kansiossa.
-- **Jatka toistoa** — palauttaa äänisoittimen jonon ja viimeisen mediasijainnin nykyiselle kansiolle.
-- **Toista kaikki** — skannaa nykyisen kansion ja sen alikansiot ja lisää tiedostot jonoon.
-- **Toista kaikki satunnaisessa järjestyksessä** — kuten Toista kaikki, mutta sekoittaa tiedostot ensin.
+- **Etsi** — tee haku nykyisessä kansiossa.
+- **Jatka toistoa** — jos tämä ominaisuus on käytössä sovelluksen asetuksissa, se palauttaa äänisoittimen jonon ja viimeisen toistokohdan nykyiselle kansiolle, jolloin voit jatkaa siitä, mihin jäit.
+- **Toista kaikki** — skannaa nykyisen kansion ja sen alikansiot ja lisää tiedostot soittimen jonoon nykyisessä lajittelujärjestyksessä.
+- **Sekoita kaikki** — kuten Toista kaikki, mutta sekoittaa tiedostot ennen niiden lisäämistä äänisoittimen jonoon.
+
+Voit näyttää tai piilottaa ylätyökalupalkin alaspäin pyyhkäisyllä.
 
 ## Erikoiskansiot
 
-Paikalliset Tiedostot -näytöllä on useita erikoiskansioita, joita Flacbox käyttää sisällön järjestämiseen.
+Paikalliset tiedostot -näytöllä on useita erikoiskansioita, joita Flacbox käyttää sisällön järjestämiseen.
 
 ## Lataukset
 
-Kaikki pilvivarastopalvelusta ladatut tiedostot näkyvät täällä oletuksena. Voit mukauttaa tätä toimintaa kohdassa **Asetukset → Tiedostohallinta → Tallenna Ladatut Tiedostot Kohteeseen**.
+Kaikki pilvitallennuspalvelusta ladatut tiedostot näkyvät oletuksena täällä. Voit muuttaa tätä toimintaa kohdassa Asetukset → Tiedostonhallinta → Tallenna ladatut tiedostot kohteeseen.
 
-## Äänisoitin
+## Toiston välimuisti
 
-Tämä on äänisoittimen välimuistikansio. Oletuksena äänisoitin lataa tulevia kappaleita jonossa crossfaden soveltamiseksi. Voit poistaa välimuistin käytöstä sovelluksen asetuksissa tai poistaa tämän kansion.
+Tämä on äänisoittimen välimuistikansio. Oletuksena äänisoitin lataa jonossa seuraavina olevat kappaleet toiston optimoimiseksi. Voit poistaa äänisoittimen välimuistin käytöstä sovelluksen asetuksissa tai yksinkertaisesti poistaa tämän kansion Paikallisista tiedostoista vapauttaaksesi tilaa.
 
 ## iCloud
 
-Sijoita tiedostoja tähän kansioon, ja ne synkronoituvat kaikkiin samaan iCloud-tiliin yhdistettyihin laitteisiisi.
+Sijoita tiedostoja tähän kansioon, niin ne synkronoituvat kaikkiin samaan iCloud-tiliin yhdistettyihin laitteisiisi — kätevä tapa pitää pieni joukko välttämättömiä kappaleita saatavilla kaikkialla lähettämättä niitä kolmannen osapuolen pilveen.
 
 ## Offline-kansiot
 
-Kun teet soittolistan, albumin, artistin tai online-kansion saataville offline-käyttöön, kaikki nuo tiedostot ladataan tähän kansioon.
+Kun asetat soittolistan, albumin, esittäjän tai verkkokansion saataville offline-käyttöön, kaikki sen tiedostot ladataan tähän kansioon. Jos haluat poistaa offline-tilan käytöstä tietyiltä kohteilta, voit käyttää Lisää toimintoja -valikkoa tai poistaa vastaavan kansion Offline-kansioista.
 
 ## Kaksi Erillistä Osiota
 
-Paikalliset Tiedostot -näyttö on jaettu kahteen erilliseen osioon.
+Paikalliset tiedostot -näyttö on jaettu kahteen erilliseen osioon.
 
 ### Tiedostot Tässä Sovelluksessa
 
-Näyttää sovelluksen Documents-hakemistossa ja iCloud Drivessa tallennetut tiedostot ja kansiot.
+Näyttää sovelluksen Asiakirjat-hakemistoon ja iCloud Driveen tallennetut tiedostot ja kansiot.
 
 ### Tiedostot Tässä iPhonessa / iPadissa / Macissa
 
-Näyttää laitteellasi mutta eri sovelluksissa sijaitsevat tiedostot. Voit tuoda ne järjestelmän tiedostovalitsimen avulla käyttäen **Avaa tiedostoja…** tiedostoille tai **Avaa kansioita…** kansioille. Yksityiskohtaiset ohjeet ovat saatavilla [täällä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Näyttää tiedostot, jotka ovat laitteellasi mutta muissa sovelluksissa. Voit tuoda ne tähän sovellukseen järjestelmän tiedostovalitsimella. Avaa valitsin valitsemalla **Avaa tiedostot...** tiedostojen valitsemiseksi tai **Avaa kansiot...** kansioiden valitsemiseksi. Yksityiskohtaiset ohjeet iPhonelle tai Macille tallennetun paikallisen musiikin tuomisesta ovat saatavilla [täällä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Yhdistetyn Laitteen Kansiot" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Voit myös yhdistää kansion laitteeltasi. Käytä **Yhdistä kansio** -valikkoa ja valitse kansio. Napauta **Valmis**, ja sovellus luo linkin luku-/kirjoitusoikeudella. Kansion irrottamiseksi napauta **Lisää toimintoja** ja valitse **Irrottaa**.
+Voit myös yhdistää laitteellasi olevan kansion ja päästä nopeasti käsiksi sen sisältöön. Käytä **Yhdistä kansio** -valikkokohtaa ja valitse laitteellasi oleva kansio. Napauta **Valmis**, niin sovellus luo kansioon linkin luku- ja kirjoitusoikeuksin, jolloin voit hallita tiedostoja suoraan tästä sovelluksesta. Irrottaaksesi laitteesi kansion napauta **Lisää toimintoja** -painiketta ja valitse **Irrota kansio**.
 
-## Tiedostojen Tuominen Yhdistettyiltä USB-muistitikuilta
+## Tiedostojen Tuominen Yhdistetyiltä USB-muistitikuilta
 
-Yksityiskohtaiset ohjeet ovat saatavilla [täällä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Yksityiskohtaiset ohjeet USB-muistitikun yhdistämisestä iPhoneen sekä sillä olevan musiikin kuuntelemisesta ja tiedostojen hallinnasta ovat saatavilla [täällä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Lisää Toimintoja
 
-Tällä hetkellä avatun kansion Lisää toimintoja -valikko sijaitsee oikeassa yläkulmassa.
+Avoinna olevan kansion Lisää toimintoja -valikko sijaitsee oikeassa yläkulmassa ja tarjoaa pääsyn erilaisiin toimintoihin.
 
-- **Valita** — siirry tiedostojen ja kansioiden valintatilaan.
+- **Valitse** — siirry tiedostojen ja kansioiden valintatilaan.
 - **Uusi kansio** — luo uusi kansio nykyiseen kansioon.
-- **Hae** — aktivoi hakutoiminto.
-- **Lajittele** — järjestä tiedostoja nimen, koon, päivämäärän tai metatietojen mukaan.
-- **Lista / Ruudukko** — muuta sisällön esitys taulukkonäkymästä ruudukkonäkymään.
-- **Ohje** — avaa ohjetoiminnot.
+- **Etsi** — ota hakutoiminto käyttöön tietyn tiedoston tai kansion löytämiseksi.
+- **Lajittele** — järjestä tiedostot nimen, koon, päivämäärän tai metatietojen mukaan.
+- **Luettelo / Ruudukko** — vaihda sisällön esitys taulukkonäkymästä ruudukkonäkymään (tai päinvastoin).
+- **Ohje** — avaa ohjeet.
 
 ## Valintatila
 
-Useiden tiedostojen muokkaamista varten aktivoi valintatila napauttamalla **Lisää toimintoja** **"..."** -painiketta ja valitsemalla **Valita**. Voit suorittaa seuraavat toiminnot:
+Jos haluat muokata useita tiedostoja, ota valintatila käyttöön napauttamalla oikean yläkulman navigointipalkin **Lisää toimintoja** -painiketta **"..."** ja valitsemalla **Valitse**-valikkokohdan. Tällöin jokaisen tiedoston viereen ilmestyy valintaruutu. Valitse haluamasi tiedostot napauttamalla niiden valintaruutuja. Voit suorittaa valituille tiedostoille seuraavat toiminnot:
 
-- **Toista seuraavaksi** — lisää jonon alkuun.
-- **Toista myöhemmin** — lisää jonon loppuun.
-- **Lisää musiikkikirjastoon** — sisällytä musiikkikirjastoon.
-- **Lisää soittolistaan** — lisää soittolistaan.
-- **Kopioi** — luo kopio.
-- **Lataa** — lataa etätallenteeseen.
-- **Siirrä** — siirrä eri sijaintiin.
-- **Nimeä uudelleen** — muuta nimeä.
-- **Poistaa** — poista laitteelta. **Tämä toiminto on peruuttamaton.**
+- **Toista seuraavaksi** — lisää valitut tiedostot tai kansiot soittimen jonon alkuun nykyisessä lajittelujärjestyksessä.
+- **Toista myöhemmin** — lisää valitut tiedostot tai kansiot soittimen jonon loppuun nykyisessä lajittelujärjestyksessä.
+- **Lisää kirjastoon** — sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
+- **Lisää soittolistalle** — lisää valitut tiedostot tai kansiot soittolistaan.
+- **Kopioi** — luo kopio valitusta tiedostosta tai kansiosta.
+- **Lähetä** — lähetä valittu tiedosto tai kansio etätallennustilaan.
+- **Siirrä** — siirrä valittu tiedosto tai kansio toiseen sijaintiin laitteella.
+- **Nimeä uudelleen** — muuta valitun tiedoston tai kansion nimeä.
+- **Poista** — poista valittu tiedosto tai kansio laitteelta. **Tämä toiminto on peruuttamaton.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Paikallisten Tiedostojen Valintatila" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -138,23 +142,23 @@ Useiden tiedostojen muokkaamista varten aktivoi valintatila napauttamalla **Lis�
 
 ## Asetusvalikko
 
-Jokaiselle tiedostolle tai kansiolle napauta **Lisää toimintoja** **"..."** -painiketta:
+Jokaiselle sovelluksen tiedostolle tai kansiolle on tarjolla useita toimintoja, jotka saat esiin napauttamalla **Lisää**-painiketta **"..."**. Jos et näe kaikkia toimintoja, vieritä alaspäin nähdäksesi ne:
 
-- **Toista kaikki** — korvaa jono valitun kansion kohteilla.
-- **Toista seuraavaksi** — lisää tiedosto tai kansio jonon alkuun.
-- **Toista myöhemmin** — lisää jonon loppuun.
-- **Lisää musiikkikirjastoon** — sisällytä musiikkikirjastoon.
-- **Lisää soittolistaan** — lisää soittolistaan.
-- **Lisää suosikkeihin** — merkitse suosikeiksi.
-- **Muokata äänitunnisteita** — avaa sisäänrakennettu tunniste-editori.
-- **Nimeä uudelleen** — muokkaa nimeä.
-- **Siirrä** — siirrä eri sijaintiin.
-- **Kopioi** — luo kopio.
-- **Lataa** — lataa etätallenteeseen.
-- **Lisää arkistoon** — pakkaa ZIP-tiedostoksi (Premium-ominaisuus).
-- **Näytä Finderissa** — Macilta tuoduille tiedostoille paljastaa hakemiston Finderissa.
-- **Avaa sovelluksessa** — vie toiseen sovellukseen.
-- **Poistaa** — poista laitteelta. **Tämä toiminto on peruuttamaton** eikä poistettuja tiedostoja voi palauttaa.
+- **Toista kaikki** — korvaa soittimen jono valitun kansion kohteilla.
+- **Toista seuraavaksi** — lisää tiedosto tai kansio soittimen jonon alkuun.
+- **Toista myöhemmin** — lisää tiedosto tai kansio soittimen jonon loppuun.
+- **Lisää kirjastoon** — sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
+- **Lisää soittolistalle** — lisää tiedosto tai kansio soittolistaan. Jos luot soittolistan kansiosta, soittolistan nimi määritetään automaattisesti.
+- **Lisää suosikkeihin** — merkitse valitut tiedostot tai kansiot suosikeiksi.
+- **Muokkaa äänitunnisteita** — avaa sisäänrakennettu tunnisteiden muokkain valitun tiedoston äänitunnisteiden muuttamiseksi.
+- **Nimeä uudelleen** — muokkaa valitun tiedoston tai kansion nimeä.
+- **Siirrä** — siirrä valittu tiedosto tai kansio toiseen sijaintiin laitteella.
+- **Kopioi** — luo kopio valitusta tiedostosta tai kansiosta.
+- **Lähetä** — lähetä valittu tiedosto tai kansio etätallennustilaan.
+- **Lisää arkistoon** — pakkaa tiedosto tai kansio yhdeksi ZIP-tiedostoksi (Premium-ominaisuus).
+- **Näytä Finderissa** — Macilta tuoduille tiedostoille tämä toiminto näyttää Finderissa hakemiston, jossa tiedosto on.
+- **Avaa sovelluksessa** — vie tiedosto toiseen sovellukseen.
+- **Poista** — poista tiedosto tai kansio laitteelta. **Tämä toiminto on peruuttamaton**, etkä voi palauttaa poistettuja tiedostoja.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Lisää Toimintoja Paikalliselle Tiedostolle" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
@@ -162,18 +166,20 @@ Jokaiselle tiedostolle tai kansiolle napauta **Lisää toimintoja** **"..."** -p
 
 ## Offline-kansiot
 
-Offline-tila on kätevä ominaisuus, jonka avulla voit käyttää suosikkimusiikkiasi myös ilman internet-yhteyttä. Kun aktivoit offline-tilan mille tahansa albumille, artistille, soittolistalle, genrelle tai etäkansioon, kaikki kokoelman tiedostot ladataan automaattisesti laitteellesi.
+Offline-tila on kätevä ominaisuus, jonka avulla voit kuunnella suosikkimusiikkiasi silloinkin, kun et ole yhteydessä internetiin. Kun otat offline-tilan käyttöön millä tahansa albumilla, esittäjällä, soittolistalla, genrellä tai etäkansiolla, kaikki kokoelman tiedostot ladataan automaattisesti laitteellesi offline-toistoa varten. Löydät nämä tiedostot kätevästi sovelluksen **Offline-kansiot**-osiosta.
 
-Kun lisäät uusia tiedostoja etäpalvelimelle kansioon, joka on merkitty offline-käyttöön, nämä uudet lisäykset ladataan myös automaattisesti.
+Vielä kätevämpää on, että kun lisäät etäpalvelimelle uusia tiedostoja kansioon, jonka olet merkinnyt offline-käyttöön, myös nämä uudet lisäykset ladataan automaattisesti laitteellesi. Näin sinulla on aina uusin musiikki valmiina offline-kuunteluun — täydellistä matkoille, lennoille tai Wi-Fi-verkkojen välillä liikkumiseen.
 
-Manuaalista synkronointia varten napauta kolmea pistettä oikeassa yläkulmassa ja valitse **Synkronoida**.
+Jos haluat joskus synkronoida pilvipalvelusi offline-kansion manuaalisesti, toimi näin: napauta sovelluksen oikean yläkulman kolmea pistettä ja valitse **Synkronoi**. Tämä päivittää offline-kokoelmasi pilvipalvelun uusimmilla kappaleilla silloin, kun sinulle sopii.
 
-Yksityiskohtaiset ohjeet ovat saatavilla [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Jos haluat mukauttaa kokemustasi vielä pidemmälle, voit säätää synkronoinnin aikakatkaisuasetuksia sovelluksen asetuksissa mieltymystesi mukaan. Näin hallitset täysin, milloin ja miten offline-kokoelmasi päivitetään, ja suosikkikappaleesi ovat aina saatavilla ilman internetyhteyttäkin.
+
+Yksityiskohtaiset ohjeet offline-musiikin toistamisesta Flacboxissa — mukaan lukien lataaminen ja synkronointi pilvestä paikallisiin tiedostoihin — ovat saatavilla [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
 ## Personointi
 
-Avaamalla sovelluksen asetukset ja siirtymällä kohtaan **Personointi → Paikallisten Tiedostojen Näyttötyyli**, voit määrittää Paikalliset Tiedostot -esityksen.
-Saatavilla olevat vaihtoehdot ovat:
+Avaamalla sovelluksen asetukset ja siirtymällä kohtaan Personointi → Paikallisten tiedostojen näytön tyyli voit määrittää Paikalliset tiedostot -näkymän esitystavan.
+Käytettävissä olevat vaihtoehdot ovat:
 
-- **Yksinkertainen valikko** — näyttää sovelluksen Documents-hakemistossa sijaitsevat kansiot suoraan.
-- **Ryhmitelty valikko** — näyttää näytön sisällön ryhmiteltynä kategorioittain (Pikakäyttö, Erikoiskansiot, Tiedostot Tässä Sovelluksessa, Tiedostot Tässä Laitteessa jne.) siistimpää yleiskatsausta varten.
+- **Yksinkertainen valikko** — näyttää sovelluksen Asiakirjat-hakemistossa sijaitsevat kansiot suoraan.
+- **Ryhmitetty valikko** — näyttää näytön sisällön ryhmiteltynä kategorioittain (Nopea pääsy, Erikoiskansiot, Tämän sovelluksen tiedostot, Tämän laitteen tiedostot ja niin edelleen) siistimpää yleiskuvaa varten.

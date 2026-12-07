@@ -73,7 +73,7 @@ Medzi modrou a červenou sa líši **spôsob, akým sú zabalené v App Store**,
 
 - **Kompatibilita s Macom.** Modrá aplikácia Evermusic Free pre Mac je univerzálna a podporuje **oba typy Macov — Apple Silicon aj Intel**. Červený Evermusic Pro je **len pre Apple Silicon (M1 a novšie)** — nemožno ho nainštalovať na Intel Macy. Ak vy (alebo ktokoľvek vo vašej skupine Rodinného zdieľania) stále používate Intel Mac, vyberte si modrý Evermusic Free + Premium, aby bola podpora pre Mac pokrytá.
 - **Cena.** Keďže Evermusic Pro (červená) vynecháva zostavenie pre Intel Mac, jeho cena v App Store je **o niečo nižšia** ako ekvivalentný nákup Premium v aplikácii v modrej aplikácii.
-- **Súkromie / analytika.** Evermusic Pro (červená) **nezhromažďuje vôbec žiadne používateľské diagnostické údaje ani analytiku** — analytika je v zostavení úplne vypnutá, bez možnosti prihlásenia sa. Modrý Evermusic Free používa štandardné predvolené nastavenia analytiky, ktoré môžete kedykoľvek vypnúť v časti **Nastavenia → Analytika a zhromažďovanie údajov**.
+- **Súkromie / analytika.** Evermusic Pro (červená) **nezhromažďuje vôbec žiadne používateľské diagnostické údaje ani analytiku** — analytika je v zostavení úplne vypnutá, bez možnosti prihlásenia sa. Modrý Evermusic Free používa štandardné predvolené nastavenia analytiky, ktoré môžete kedykoľvek vypnúť v časti **Nastavenia → Analytika a zber údajov**.
 - **Nákup naprieč aplikáciami.** Bundle ID sa medzi modrou a červenou líšia, takže nákup Premium aktivovaný v modrej aplikácii **neodomkne červenú aplikáciu zadarmo** a naopak. Synchronizácia nákupov funguje **v rámci rovnakej farby** — modrá iOS ↔ modrá Mac cez iCloud alebo červená automaticky naprieč všetkými jej podporovanými zariadeniami.
 
 ### Ktorú si mám vybrať?

@@ -79,7 +79,7 @@ A generált M3U fájlra koppintva megtekintheti az összes lejátszási lista sz
 2. Nyissa meg az alkalmazást az új eszközön és keresse meg az archívumot a helyi könyvtárban.
 3. Koppintson az archívumra a tartalom kicsomagolásához.
 4. Navigáljon a **Lejátszási listák** részhez:
-   - Koppintson a **További műveletek** gombra és válassza a **Lejátszási lista importálása fájlból** lehetőséget.
+   - Koppintson a **További műveletek** gombra és válassza a **Lejátszási lista importálása** lehetőséget.
 
 ![Kép](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

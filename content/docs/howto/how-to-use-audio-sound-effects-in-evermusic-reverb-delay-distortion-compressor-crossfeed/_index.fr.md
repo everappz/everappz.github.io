@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**En bref :** Evermusic comprend six effets audio en temps réel — **Normalisation du volume, Compresseur, Réverbération, Crossfeed, Delay et Distorsion**. Ouvrez-les depuis le menu **⋯ (Plus) du lecteur > Effets audio**, ou depuis **Réglages > Lecteur audio > Effets audio**. Touchez un effet, mettez son interrupteur sur **ACTIVÉ** (en haut à droite), choisissez un **préréglage** et, si vous le souhaitez, ouvrez le **mode Avancé** pour affiner les curseurs. Chaque effet fonctionne indépendamment et s'applique en temps réel à tout ce que vous lisez — fichiers locaux, flux cloud et radio Internet — sans réencodage.
+**En bref :** Evermusic comprend six effets audio en temps réel — **Normalisation du volume, Compressor, Reverb, Crossfeed, Delay et Distortion**. Ouvrez-les depuis le menu **⋯ (Plus) du lecteur > Effets audio**, ou depuis **Réglages > Lecteur audio > Effets audio**. Touchez un effet, mettez son interrupteur sur **ACTIVÉ** (en haut à droite), choisissez un **préréglage** et, si vous le souhaitez, ouvrez le **mode Avancé** pour affiner les curseurs. Chaque effet fonctionne indépendamment et s'applique en temps réel à tout ce que vous lisez — fichiers locaux, flux cloud et radio Internet — sans réencodage.
 
 ## Que sont les effets audio d'Evermusic ?
 
@@ -18,11 +18,11 @@ Les effets audio modifient le caractère de votre son pendant la lecture. Evermu
 Il y a six effets, et chacun est **indépendant** : il n'y a pas d'interrupteur principal unique, vous pouvez donc en utiliser un, plusieurs ou tous à la fois :
 
 1. **Normalisation du volume** — maintient chaque morceau à un niveau sonore constant.
-2. **Compresseur** — équilibre les passages forts et faibles au sein d'un même morceau.
-3. **Réverbération** — ajoute une sensation d'espace, d'une petite pièce à une cathédrale.
+2. **Compressor** (compresseur) — équilibre les passages forts et faibles au sein d'un même morceau.
+3. **Reverb** (réverbération) — ajoute une sensation d'espace, d'une petite pièce à une cathédrale.
 4. **Crossfeed** — donne au casque un rendu plus proche de vrais haut-parleurs.
 5. **Delay** — ajoute un écho, d'un slap serré à une longue traîne ambiante.
-6. **Distorsion** — ajoute du grain et un caractère lo-fi, pour le plaisir.
+6. **Distortion** (distorsion) — ajoute du grain et un caractère lo-fi, pour le plaisir.
 
 La Normalisation du volume et le Compresseur concernent la **cohérence et la clarté**. La Réverbération, le Delay et la Distorsion sont des **effets créatifs**. Le Crossfeed est un outil de **confort au casque**. Ensemble, ils transforment Evermusic en un petit studio dans votre poche.
 
@@ -42,7 +42,7 @@ Il y a deux façons d'accéder à l'écran des effets audio.
 2. Touchez **Lecteur audio**.
 3. Touchez **Effets audio**.
 
-Dans les deux cas, vous arrivez sur la liste **Effets audio**, qui affiche les six effets dans cet ordre : **Normalisation du volume, Compresseur, Réverbération, Crossfeed, Delay, Distorsion**. Touchez-en un pour ouvrir son éditeur.
+Dans les deux cas, vous arrivez sur la liste **Effets audio**, qui affiche les six effets dans cet ordre : **Normalisation du volume, Compressor, Reverb, Crossfeed, Delay, Distortion**. Touchez-en un pour ouvrir son éditeur.
 
 ## Comment fonctionne l'éditeur de chaque effet
 
@@ -59,74 +59,74 @@ Les modifications sont enregistrées automatiquement. Voici ce que fait chaque e
 
 **Ce qu'elle fait :** Certains morceaux sont masterisés plus fort que d'autres, ce qui vous oblige à toucher sans cesse au volume. La Normalisation du volume mesure le niveau sonore réel perçu de chaque morceau et l'ajuste doucement vers une cible constante, de sorte que tout se lit à peu près au même volume. Elle utilise le standard de niveau sonore de qualité broadcast **EBU R128** (ITU-R BS.1770), fonctionne en temps réel sur n'importe quelle source et — contrairement à ReplayGain — ne nécessite **aucun tag de niveau sonore dans vos fichiers** et n'altère jamais l'audio.
 
-**Préréglages :** Léger, Standard, Fort et Nuit.
+**Préréglages :** Light, Standard, Strong et Night.
 
 **Commandes avancées :**
 
-- **Niveau cible** — le niveau sonore vers lequel chaque morceau est ajusté, exprimé en LUFS. Plus élevé (par exemple −14 LUFS), tout se lit plus fort dans l'ensemble ; plus bas (−23 LUFS), c'est plus calme et plus doux.
-- **Gain maximal** — limite l'amplification possible d'un morceau faible, en dB. Des valeurs plus élevées rapprochent les enregistrements doux de la cible.
+- **Target loudness** — le niveau sonore vers lequel chaque morceau est ajusté, exprimé en LUFS. Plus élevé (par exemple −14 LUFS), tout se lit plus fort dans l'ensemble ; plus bas (−23 LUFS), c'est plus calme et plus doux.
+- **Max boost** — limite l'amplification possible d'un morceau faible, en dB. Des valeurs plus élevées rapprochent les enregistrements doux de la cible.
 
-**Comment l'utiliser :** Activez-la et choisissez **Standard** pour un niveau sonore de type streaming, ou **Nuit** pour une écoute constante et calme en fin de soirée. Idéale pour les listes de lecture aléatoires qui mélangent d'anciens et de nouveaux enregistrements.
+**Comment l'utiliser :** Activez-la et choisissez **Standard** pour un niveau sonore de type streaming, ou **Night** pour une écoute constante et calme en fin de soirée. Idéale pour les listes de lecture aléatoires qui mélangent d'anciens et de nouveaux enregistrements.
 
-## Compresseur
+## Compressor (compresseur)
 
 **Ce qu'il fait :** Au sein d'un même morceau, les passages calmes peuvent être trop doux et les passages forts trop forts. Le Compresseur les rapproche pour que tout le morceau reste facile à entendre — en voiture, en courant ou dans n'importe quel environnement bruyant. C'est un processeur de dynamique complet construit sur le `AUDynamicsProcessor` d'Apple.
 
-**Préréglages :** Transparent, Doux, Standard, Puissant, Voix / Podcast, Anciens enregistrements, Tard le soir, Dialogue de film, Correspondance streaming et Volume maximal.
+**Préréglages :** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match et Maximum Loudness.
 
 **Commandes avancées (sept curseurs) :**
 
-- **Seuil** — le niveau où la compression commence. Plus bas, plus ça écrase.
-- **Marge (headroom)** — l'espace au-dessus du seuil avant que la limitation dure ne s'enclenche.
-- **Ratio d'expansion** — l'intensité avec laquelle les sons très faibles (comme le bruit de fond) sont atténués.
-- **Seuil d'expansion** — le niveau en dessous duquel ce noise gate commence.
-- **Attaque** — la vitesse à laquelle l'effet réagit à un pic sonore soudain.
-- **Relâchement** — la vitesse à laquelle il se relâche une fois le passage fort passé.
-- **Gain de sortie** — le gain de compensation final appliqué après traitement.
+- **Threshold** — le niveau où la compression commence. Plus bas, plus ça écrase.
+- **Headroom** — l'espace au-dessus du seuil avant que la limitation dure ne s'enclenche.
+- **Expansion ratio** — l'intensité avec laquelle les sons très faibles (comme le bruit de fond) sont atténués.
+- **Expansion threshold** — le niveau en dessous duquel ce noise gate commence.
+- **Attack** — la vitesse à laquelle l'effet réagit à un pic sonore soudain.
+- **Release** — la vitesse à laquelle il se relâche une fois le passage fort passé.
+- **Master gain** — le gain de compensation final appliqué après traitement.
 
-**Comment l'utiliser :** Pour la plupart des écoutes, activez-le et choisissez **Standard**. Choisissez **Voix / Podcast** ou **Dialogue de film** pour du contenu parlé, **Tard le soir** pour une écoute calme, ou **Volume maximal** pour le résultat le plus fort et le plus régulier.
+**Comment l'utiliser :** Pour la plupart des écoutes, activez-le et choisissez **Standard**. Choisissez **Voice / Podcast** ou **Movie Dialog** pour du contenu parlé, **Late Night** pour une écoute calme, ou **Maximum Loudness** pour le résultat le plus fort et le plus régulier.
 
-## Réverbération
+## Reverb (réverbération)
 
 **Ce qu'elle fait :** Donne à la musique l'impression d'être jouée dans un espace réel, avec une traîne d'écho naturelle — d'une pièce intime à une grande salle ou à une cathédrale. Construite sur le `AVAudioUnitReverb` d'Apple.
 
-**Préréglages (13) :** Petite pièce, Pièce moyenne, Grande pièce, Salle moyenne, Grande salle, Plate, Chambre moyenne, Grande chambre, Cathédrale, et plusieurs variantes de salle et de pièce.
+**Préréglages (13) :** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral, et plusieurs variantes de salle et de pièce.
 
 **Commande avancée :**
 
 - **Mix** — la quantité de réverbération à mélanger, de 0 % (son sec, d'origine) à 100 % (pleinement dans l'espace choisi).
 
-**Comment l'utiliser :** Activez-la, choisissez un espace (par exemple **Salle moyenne** pour un rendu chaleureux et ample) et gardez le **Mix** modéré — un peu suffit largement. Utilisez-la pour aérer les enregistrements pris au micro proche ou « secs ».
+**Comment l'utiliser :** Activez-la, choisissez un espace (par exemple **Medium Hall** pour un rendu chaleureux et ample) et gardez le **Mix** modéré — un peu suffit largement. Utilisez-la pour aérer les enregistrements pris au micro proche ou « secs ».
 
 ## Crossfeed
 
 **Ce qu'il fait :** Au casque, les canaux gauche et droit restent totalement séparés, ce qui peut donner l'impression que la musique est coincée dans votre tête — surtout sur les vieux mixages stéréo fortement panoramiqués. Le Crossfeed mélange une petite quantité filtrée de chaque canal dans l'autre, comme vos oreilles entendent naturellement des haut-parleurs dans une pièce, pour que le son paraisse plus naturel et moins fatigant sur de longues écoutes. Il est construit sur le célèbre algorithme **Bauer stereophonic-to-binaural (bs2b)**.
 
-**Préréglages (6) :** Subtil, Chu Moy, Fort, Jan Meier, Type haut-parleurs et Stéréo vintage.
+**Préréglages (6) :** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like et Vintage Stereo.
 
 **Commandes avancées :**
 
-- **Fréquence de coupure** — le point où le mélange entre canaux commence à s'atténuer. Des valeurs plus basses donnent un effet plus chaud et plus prononcé.
-- **Niveau de mélange** — la quantité d'un canal qui passe dans l'autre. Des valeurs plus élevées sonnent davantage comme des haut-parleurs.
+- **Cutoff** — le point où le mélange entre canaux commence à s'atténuer. Des valeurs plus basses donnent un effet plus chaud et plus prononcé.
+- **Feed level** — la quantité d'un canal qui passe dans l'autre. Des valeurs plus élevées sonnent davantage comme des haut-parleurs.
 
-**Comment l'utiliser :** C'est un effet pour **casque** — laissez-le désactivé pour les haut-parleurs. Activez-le et essayez **Chu Moy** ou **Jan Meier** (deux favoris des audiophiles), ou **Stéréo vintage** pour les enregistrements des années 1960 et 1970 fortement panoramiqués.
+**Comment l'utiliser :** C'est un effet pour **casque** — laissez-le désactivé pour les haut-parleurs. Activez-le et essayez **Chu Moy** ou **Jan Meier** (deux favoris des audiophiles), ou **Vintage Stereo** pour les enregistrements des années 1960 et 1970 fortement panoramiqués.
 
 ## Delay (écho)
 
 **Ce qu'il fait :** Répète le son comme un écho dans les montagnes. Un peu rend la musique plus pleine ; davantage laisse un écho clair et rythmé après chaque note. Construit sur le `AVAudioUnitDelay` d'Apple.
 
-**Préréglages (10) :** Slapback, Doubleur, Écho court, Standard, Écho à bande, Écho brillant, Écho long, Dub, Spacieux et Ambiant.
+**Préréglages (10) :** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious et Ambient.
 
 **Commandes avancées :**
 
-- **Temps de delay** — la pause entre le son d'origine et son écho. Court, c'est un slap serré ; long, c'est une répétition nette.
+- **Delay time** — la pause entre le son d'origine et son écho. Court, c'est un slap serré ; long, c'est une répétition nette.
 - **Feedback** — le nombre de fois où l'écho se répète avant de s'estomper.
-- **Tonalité** — filtre la brillance de l'écho pour un son plus chaud, façon bande.
+- **Tone** — filtre la brillance de l'écho pour un son plus chaud, façon bande.
 - **Mix** — la quantité d'écho à mélanger.
 
-**Comment l'utiliser :** Activez-le et commencez par **Slapback** ou **Écho à bande** pour une profondeur subtile, ou **Ambiant** et **Dub** pour de longues traînes spacieuses.
+**Comment l'utiliser :** Activez-le et commencez par **Slapback** ou **Tape Echo** pour une profondeur subtile, ou **Ambient** et **Dub** pour de longues traînes spacieuses.
 
-## Distorsion
+## Distortion (distorsion)
 
 **Ce qu'elle fait :** Rend la musique rugueuse et granuleuse, comme un haut-parleur cassé ou une transmission lo-fi. C'est un effet créatif et ludique plutôt qu'un outil de fidélité, à utiliser avec parcimonie. Construite sur le `AVAudioUnitDistortion` d'Apple.
 
@@ -134,7 +134,7 @@ Les modifications sont enregistrées automatiquement. Voici ce que fait chaque e
 
 **Commandes avancées :**
 
-- **Pré-gain** — l'intensité avec laquelle le signal attaque la distorsion. Plus élevé, plus c'est agressif.
+- **Pre-gain** — l'intensité avec laquelle le signal attaque la distorsion. Plus élevé, plus c'est agressif.
 - **Mix** — la quantité de distorsion à mélanger avec le son propre.
 
 **Comment l'utiliser :** Activez-la, choisissez un préréglage de caractère et gardez le **Mix** bas, sauf si vous voulez un son très cassé. Amusante sur les morceaux électroniques et expérimentaux.
@@ -157,7 +157,7 @@ Ils fonctionnent aussi de concert avec l'**égaliseur graphique à 10 bandes** d
 - **Commencez en mode Simple.** Choisissez d'abord un préréglage ; n'ouvrez le mode Avancé que lorsque vous voulez affiner.
 - **Moins, c'est mieux** pour la Réverbération, le Delay et la Distorsion — gardez le Mix modéré pour des résultats musicaux.
 - **Le Crossfeed est pour le casque**, pas pour les haut-parleurs.
-- **Normalisation du volume + Compresseur** ensemble donnent le résultat le plus régulier et le plus facile à entendre pour les listes de lecture mixtes et l'écoute en voiture.
+- **Normalisation du volume + Compressor** ensemble donnent le résultat le plus régulier et le plus facile à entendre pour les listes de lecture mixtes et l'écoute en voiture.
 - Chaque curseur possède un bouton de **réinitialisation** si vous voulez revenir à sa valeur par défaut.
 
 ## FAQ
@@ -167,7 +167,7 @@ Ouvrez le lecteur, touchez le bouton ⋯ (Plus) et choisissez Effets audio (ou a
 {{% /ls-details %}}
 
 {{% ls-details title="Quels effets audio Evermusic propose-t-il ?" closed="true" %}}
-Six effets en temps réel : Normalisation du volume (nivellement du niveau sonore EBU R128), Compresseur (dynamique), Réverbération (espace et traîne d'écho), Crossfeed (image sonore naturelle au casque), Delay (écho) et Distorsion (grain lo-fi). Chacun est indépendant et peut être utilisé seul ou combiné.
+Six effets en temps réel : Normalisation du volume (nivellement du niveau sonore EBU R128), Compressor (dynamique), Reverb (espace et traîne d'écho), Crossfeed (image sonore naturelle au casque), Delay (écho) et Distortion (grain lo-fi). Chacun est indépendant et peut être utilisé seul ou combiné.
 {{% /ls-details %}}
 
 {{% ls-details title="Les effets modifient-ils ou endommagent-ils mes fichiers audio ?" closed="true" %}}
@@ -183,7 +183,7 @@ Le Crossfeed mélange une petite quantité filtrée de chaque canal stéréo dan
 {{% /ls-details %}}
 
 {{% ls-details title="Qu'est-ce que la Normalisation du volume et en quoi diffère-t-elle de ReplayGain ?" closed="true" %}}
-La Normalisation du volume maintient chaque morceau à un niveau sonore constant en mesurant le niveau sonore perçu avec le standard EBU R128 et en l'ajustant vers une cible. Contrairement à ReplayGain, elle n'a pas besoin de tags de niveau sonore dans vos fichiers et n'altère pas l'audio — elle fonctionne en direct sur n'importe quelle source, y compris les flux cloud et la radio Internet. Préréglages : Léger, Standard, Fort et Nuit.
+La Normalisation du volume maintient chaque morceau à un niveau sonore constant en mesurant le niveau sonore perçu avec le standard EBU R128 et en l'ajustant vers une cible. Contrairement à ReplayGain, elle n'a pas besoin de tags de niveau sonore dans vos fichiers et n'altère pas l'audio — elle fonctionne en direct sur n'importe quelle source, y compris les flux cloud et la radio Internet. Préréglages : Light, Standard, Strong et Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Quelle est la différence entre le mode Simple et le mode Avancé ?" closed="true" %}}

@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ukratko:** [Evermusic 9.0](/products/evermusic) veliko je izdanje rasporeda za iPhone, iPad i Mac. Sada možete preraspoređivati i uređivati traku s karticama i bočnu traku, birati koje se stavke prikazuju, dodavati dodatne stavke te sažimati ili proširivati odjeljke Povezati, Lokalne datoteke, Medijska biblioteka i Postavke. Nova mogućnost smanjuje traku s karticama dok se pomičete radi čišćeg prikaza, a datoteke u oblaku sada imaju pretraživanje. Vaša medijska biblioteka može sinkronizirati vanjske mape, a sinkronizacija metapodataka ponovno je izgrađena s ukupnim brojem uživo i brojačem obrađenih stavki tako da uvijek vidite napredak. Dizajn je osvježen za najnovije iPhone i iPad, uključujući preklopive uređaje, s ugođenim staklenim pozadinama, gornjim i donjim trakama te bojama koje odgovaraju svijetlom i tamnom izgledu sustava. Postavke su reorganizirane, kartice Zabilješke i Komentari rade na iPhoneu, možete isključiti aplikaciju iz iTunes i iCloud sigurnosne kopije, a tu je i Last.fm scrobbling izvođača albuma, ispravak naslovnica za Google Cast i novi prijevodi.
+**Ukratko:** [Evermusic 9.0](/products/evermusic) veliko je izdanje rasporeda za iPhone, iPad i Mac. Sada možete preraspoređivati i uređivati traku s karticama i bočnu traku, birati koje se stavke prikazuju, dodavati dodatne stavke te sažimati ili proširivati odjeljke Povezati, Lokalne datoteke, Medijska biblioteka i Postavke. Nova mogućnost smanjuje traku s karticama dok se pomičete radi čišćeg prikaza, a datoteke u oblaku sada imaju pretraživanje. Vaša medijska biblioteka može sinkronizirati vanjske mape, a sinkronizacija metapodataka ponovno je izgrađena s ukupnim brojem uživo i brojačem obrađenih stavki tako da uvijek vidite napredak. Dizajn je osvježen za najnovije iPhone i iPad, uključujući preklopive uređaje, s ugođenim staklenim pozadinama, gornjim i donjim trakama te bojama koje odgovaraju svijetlom i tamnom izgledu sustava. Postavke su reorganizirane, kartice Oznake i Komentari rade na iPhoneu, možete isključiti aplikaciju iz iTunes i iCloud sigurnosne kopije, a tu je i Last.fm scrobbling izvođača albuma, ispravak naslovnica za Google Cast i novi prijevodi.
 
 ---
 
@@ -59,7 +59,7 @@ Evermusic 9.0 izgrađen je za najnoviji hardver i najnoviji izgled sustava.
 Postavke su rasle tijekom godina, pa smo im dali pospremanje. Mogućnosti su ista snaga koju očekujete, samo lakše dostupne.
 
 - **Jasnija struktura.** Postavke su grupirane kroz User Interface, Personalizacija, Medijska biblioteka, Upravitelj datoteka i CarPlay, tako da povezane mogućnosti žive zajedno i trošite manje vremena na traženje.
-- **Zabilješke i Komentari na iPhoneu.** Kartice Zabilješke i Komentari, koje vam pomažu označiti mjesta u dugim pjesmama i voditi bilješke, sada su dostupne na iPhoneu, a ne samo na većim zaslonima.
+- **Oznake i Komentari na iPhoneu.** Kartice Oznake i Komentari, koje vam pomažu označiti mjesta u dugim pjesmama i voditi bilješke, sada su dostupne na iPhoneu, a ne samo na većim zaslonima.
 
 ## Sigurnosna kopija
 
@@ -89,11 +89,11 @@ Hvala vam što koristite Evermusic. Čitamo vaše povratne informacije i nastavl
 ## Često postavljana pitanja
 
 {{% ls-details title="Što je novo u Evermusicu 9.0?" closed="true" %}}
-Evermusic 9.0 dodaje prilagodljivu traku s karticama i bočnu traku koje možete preraspoređivati i uređivati, mogućnost sažimanja i proširivanja odjeljaka Povezati, Lokalne datoteke, Medijska biblioteka i Postavke, postavku za smanjivanje trake s karticama tijekom pomicanja te pretraživanje unutar datoteka u oblaku. Medijska biblioteka sada može sinkronizirati vanjske mape, a sinkronizacija metapodataka ponovno je izgrađena s ukupnim brojem uživo i brojačem obrađenih stavki. Dizajn je osvježen za najnovije iPhone i iPad te preklopive uređaje, postavke su reorganizirane, kartice Zabilješke i Komentari rade na iPhoneu, a možete isključiti aplikaciju iz iTunes i iCloud sigurnosne kopije. Također dodaje Last.fm scrobbling izvođača albuma, ispravak naslovnica za Google Cast, nove prijevode i mnoge manje ispravke.
+Evermusic 9.0 dodaje prilagodljivu traku s karticama i bočnu traku koje možete preraspoređivati i uređivati, mogućnost sažimanja i proširivanja odjeljaka Povezati, Lokalne datoteke, Medijska biblioteka i Postavke, postavku za smanjivanje trake s karticama tijekom pomicanja te pretraživanje unutar datoteka u oblaku. Medijska biblioteka sada može sinkronizirati vanjske mape, a sinkronizacija metapodataka ponovno je izgrađena s ukupnim brojem uživo i brojačem obrađenih stavki. Dizajn je osvježen za najnovije iPhone i iPad te preklopive uređaje, postavke su reorganizirane, kartice Oznake i Komentari rade na iPhoneu, a možete isključiti aplikaciju iz iTunes i iCloud sigurnosne kopije. Također dodaje Last.fm scrobbling izvođača albuma, ispravak naslovnica za Google Cast, nove prijevode i mnoge manje ispravke.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako prilagoditi traku s karticama i bočnu traku u Evermusicu?" closed="true" %}}
-Otvorite postavke korisničkog sučelja, zatim odaberite koje se stavke pojavljuju u traci s karticama i bočnoj traci te ih povucite onim redoslijedom koji želite. Možete dodati dodatne stavke tako da vaši omiljeni zasloni budu na dodir udaljenosti, a možete sažeti ili proširiti odjeljke Povezati, Lokalne datoteke, Medijska biblioteka i Postavke. Reproduktor i glavni zasloni uvijek ostaju dostupni, tako da možete slobodno presložiti stvari bez gubitka pristupa bilo čemu.
+Otvorite Postavke → Personalizacija, zatim odaberite koje se stavke pojavljuju u traci s karticama i bočnoj traci te ih povucite onim redoslijedom koji želite. Možete dodati dodatne stavke tako da vaši omiljeni zasloni budu na dodir udaljenosti, a možete sažeti ili proširiti odjeljke Povezati, Lokalne datoteke, Medijska biblioteka i Postavke. Reproduktor i glavni zasloni uvijek ostaju dostupni, tako da možete slobodno presložiti stvari bez gubitka pristupa bilo čemu.
 {{% /ls-details %}}
 
 {{% ls-details title="Što radi smanjivanje trake s karticama pri pomicanju?" closed="true" %}}

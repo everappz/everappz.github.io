@@ -76,7 +76,7 @@ Deschideți **fila Playlisturi** în aplicație.
   {{< ls-card title="" subtitle="Deschideți Playlisturi în Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Atingeți butonul **Adăugare** și selectați **Import playlist**.
+Atingeți butonul **Adăugați** și selectați **Importați lista de redare**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importați playlistul în Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,14 +134,14 @@ Evermusic și Flacbox oferă funcții avansate de gestionare a playlisturilor.
 Una dintre ele este posibilitatea de a arhiva un playlist într-un **fișier ZIP**, care include fișierul playlistului și toate piesele.  
 Acest lucru face transferul playlisturilor pe alt dispozitiv rapid și fiabil.
 
-Pur și simplu alegeți **Mai multe acțiuni → Adăugare la arhivă** din meniul playlistului.
+Pur și simplu alegeți **Mai multe acțiuni → Adăugați la arhivă** din meniul playlistului.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Deschideți mai multe acțiuni pentru playlist" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-După selectarea **Adăugare la arhivă**, așteptați un moment scurt în timp ce aplicația procesează playlistul.  
-Odată ce arhivarea este completă, veți vedea o **alertă de succes**. Atingeți **Afișare fișier** pentru ca aplicația să dezvăluie arhiva ZIP nou creată.
+După selectarea **Adăugați la arhivă**, așteptați un moment scurt în timp ce aplicația procesează playlistul.  
+Odată ce arhivarea este completă, veți vedea o **alertă de succes**. Atingeți **Afișați fișierul** pentru ca aplicația să dezvăluie arhiva ZIP nou creată.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Arhivare completă" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}

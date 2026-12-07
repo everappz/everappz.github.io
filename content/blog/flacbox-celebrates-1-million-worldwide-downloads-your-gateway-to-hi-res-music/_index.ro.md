@@ -43,7 +43,7 @@ Organizați-vă biblioteca cu liste de redare **M3U** și **CUE**. Suportul CUE 
 Ajustați-vă experiența de ascultare:
 
 - 10 benzi de frecvență ajustabile
-- Presetări specifice genului (Rock, Jazz, Clasic și altele)
+- Presetări specifice genului (Rock, Jazz, Classical și altele)
 - Control manual pentru modelarea precisă a sunetului
 
 ### Redare Offline

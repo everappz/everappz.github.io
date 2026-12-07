@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk förvandlar din iPhone eller iPad till en **trådlös disk** och ett nav som även ansluter till dina andra enheter. Du delar de filer, foton, videor och den musik du väljer, och allt på ditt lokala nätverk kan nå dem - en smart-TV, en Mac eller PC, en webbläsare eller en annan telefon. Det finns inga konton, inget moln och inget extra att installera på den andra sidan. Du trycker bara på **Start** så är du redo.
+Everdisk förvandlar din iPhone eller iPad till en **trådlös disk** och ett nav som även ansluter till dina andra enheter. Du delar de filer, foton, videor och den musik du väljer, och allt på ditt lokala nätverk kan nå dem - en smart-TV, en Mac eller PC, en webbläsare eller en annan telefon. Det finns inga konton, inget moln och inget extra att installera på den andra sidan. Du trycker bara på **Starta** så är du redo.
 
 Appen kör **fem servrar samtidigt**, så varje enhet ansluter på det sätt den föredrar:
 
@@ -28,7 +28,7 @@ Den här guiden förklarar varje del av appen steg för steg. Välj en sektion n
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Delning" subtitle="Tryck på Start, välj vad du vill dela och kör alla fem servrar samtidigt. Lär dig delningsskärmen från början till slut." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Delning" subtitle="Tryck på Starta, välj vad du vill dela och kör alla fem servrar samtidigt. Lär dig delningsskärmen från början till slut." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Anslut dina enheter" subtitle="Så ansluter en TV, en Mac eller PC, en webbläsare, en annan telefon eller en USB-kabel till dina delade filer." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

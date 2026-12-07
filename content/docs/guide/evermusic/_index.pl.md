@@ -78,7 +78,7 @@ Ten przewodnik pomoże Ci w pełni wykorzystać Evermusic na iPhone, iPad lub Ma
 
   {{< ls-card icon="collection" title="Biblioteka muzyki" subtitle="Organizuj i przeglądaj utwory, albumy i artystów w Bibliotece Muzyki." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Listy odtwarzania" subtitle="Twórz i układaj listy odtwarzania dopasowane do nastroju lub okazji." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Playlisty" subtitle="Twórz i układaj listy odtwarzania dopasowane do nastroju lub okazji." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Pliki lokalne" subtitle="Uzyskaj dostęp do muzyki offline i zarządzaj nią w sekcji Pliki lokalne." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

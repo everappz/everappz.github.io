@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo to darmowy odtwarzacz wideo HD na iPhone'a i Maca, opracowany przez Everappz, hiszpańską firmę programistyczną. Evervideo odtwarza praktycznie każdy format wideo, w tym MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS i 3GP bez konieczności konwersji formatów. Aplikacja oferuje odtwarzanie wideo 360 stopni i VR, tryb Picture-in-Picture, korektor wideo i dźwięku z ponad 50 ustawieniami wstępnymi, obsługę napisów w formatach SRT, SSA i ASS oraz regulację szybkości odtwarzania. Evervideo łączy się z usługami przechowywania w chmurze, w tym iCloud Drive, Google Drive, Dropbox, OneDrive i MEGA, umożliwiając użytkownikom strumieniowanie filmów bezpośrednio z chmury lub pobieranie ich do oglądania offline. Aplikacja obsługuje również strumieniowanie w sieci lokalnej przez protokoły SMB, WebDAV i DLNA, odtwarzanie z pamięci USB flash za pomocą adapterów Lightning lub USB-C oraz przesyłanie plików przez Wi-Fi z komputera. Dodatkowe funkcje obejmują bibliotekę multimediów z listami odtwarzania, przesyłanie przez AirPlay i Chromecast oraz wbudowany menedżer plików. Evervideo jest dostępny do bezpłatnego pobrania w App Store z opcjonalnymi zakupami w aplikacji obejmującymi subskrypcję miesięczną za $2.99, subskrypcję roczną za $14.99 lub jednorazowy zakup dożywotni za $29.99.
+Evervideo to darmowy odtwarzacz wideo HD na iPhone'a i Maca, opracowany przez Everappz, hiszpańską firmę programistyczną. Evervideo odtwarza praktycznie każdy format wideo, w tym MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS i 3GP bez konieczności konwersji formatów. Aplikacja oferuje odtwarzanie wideo 360 stopni i VR, tryb Obraz w obrazie, korektor wideo i dźwięku z ponad 50 ustawieniami wstępnymi, obsługę napisów w formatach SRT, SSA i ASS oraz regulację szybkości odtwarzania. Evervideo łączy się z usługami przechowywania w chmurze, w tym iCloud Drive, Google Drive, Dropbox, OneDrive i MEGA, umożliwiając użytkownikom strumieniowanie filmów bezpośrednio z chmury lub pobieranie ich do oglądania offline. Aplikacja obsługuje również strumieniowanie w sieci lokalnej przez protokoły SMB, WebDAV i DLNA, odtwarzanie z pamięci USB flash za pomocą adapterów Lightning lub USB-C oraz przesyłanie plików przez Wi-Fi z komputera. Dodatkowe funkcje obejmują bibliotekę multimediów z listami odtwarzania, przesyłanie przez AirPlay i Chromecast oraz wbudowany menedżer plików. Evervideo jest dostępny do bezpłatnego pobrania w App Store z opcjonalnymi zakupami w aplikacji obejmującymi subskrypcję miesięczną za $2.99, subskrypcję roczną za $14.99 lub jednorazowy zakup dożywotni za $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,7 +316,7 @@ Uruchom Evervideo, dotykając jego ikony na ekranie głównym urządzenia.<br><b
 
 **Połącz usługę chmurową**<br>
 • Otwórz kartę **Pliki**.<br>
-• Wybierz **Połącz z chmurą** z menu.<br>
+• Wybierz **Połącz pamięć w chmurze** z menu.<br>
 • Wybierz żądaną usługę chmurową z listy.<br>
 • Wprowadź swoje dane logowania i dotknij **Gotowe**.<br><br>
 
@@ -339,21 +339,21 @@ Masz dwie opcje dodawania wideo do Evervideo: ręczne dodawanie lub automatyczna
 
 **Automatyczna synchronizacja**<br>
 • Przejdź do **Ustawienia** -> **Biblioteka**.<br>
-• Wybierz **Synchronizacja online** -> **Wi-Fi** -> **Zsynchronizowane foldery online**, aby włączyć automatyczną synchronizację.<br>
+• Wybierz **Skanowanie pamięci w chmurze** -> **Wybrane foldery**, aby włączyć automatyczną synchronizację.<br>
 • Aplikacja skanuje wybrane foldery, identyfikuje pliki multimedialne i integruje je z biblioteką.<br><br>
 
 **Przeglądaj bibliotekę wideo**<br>
 • Zorganizowana według typów źródeł i tagów metadanych.<br>
 • Filtry: pliki online, pliki offline itp.<br>
 • Kategorie: Wszystkie filmy, Albumy, Artyści, Gatunki itp.<br>
-• Użyj **Wyszukiwania**, aby szybko znaleźć ścieżki multimedialne.<br><br>
+• Użyj opcji **Szukaj**, aby szybko znaleźć ścieżki multimedialne.<br><br>
 
 **Dostosuj ustawienia**<br>
-• Dotknij przycisku z trzema kropkami, aby uzyskać dostęp do **Więcej działań** i **Ustawień**.<br>
+• Dotknij przycisku z trzema kropkami, aby uzyskać dostęp do **Więcej akcji** i **Ustawienia**.<br>
 • Dostosuj synchronizację metadanych, personalizację, playlisty, ostatnie i ulubione.<br><br>
 
 **Ciesz się swoim wideo**<br>
-Po zorganizowaniu wideo użyj górnego paska narzędzi do szybkich działań, takich jak **Wyszukiwanie**, **Odtwórz wszystko**, **Losowo** i **Kontynuuj odtwarzanie**.<br><br>
+Po zorganizowaniu wideo użyj górnego paska narzędzi do szybkich działań, takich jak **Szukaj**, **Odtwórz wszystko**, **Odtwarzaj wszystko losowo** i **Kontynuuj odtwarzanie**.<br><br>
 
 {{% /ls-details %}}
 
@@ -373,7 +373,7 @@ Możesz również odłączyć połączone konta chmurowe w aplikacji, a token au
 {{% ls-details title="Jak utworzyć playlistę w Evervideo?" closed="true" %}}
 - Otwórz sekcję Playlisty.<br>
 - Dotknij przycisku "+" lub przycisku "..." w prawym górnym rogu i wybierz "Nowa playlista."<br>
-- Wprowadź nazwę playlisty i dotknij "Zapisz." Pojawi się okno dialogowe "Dodaj pliki multimedialne".<br>
+- Wprowadź nazwę playlisty i dotknij "Zapisz." Pojawi się okno dialogowe "Dodaj pliki".<br>
 - Wybierz utwory, które chcesz dodać do playlisty.<br><br>
 
 {{% /ls-details %}}
@@ -386,13 +386,13 @@ Obecnie aplikacja obsługuje najpopularniejsze usługi chmurowe: iCloud Drive, G
 {{% ls-details title="Jak włączyć tryb offline w Evervideo?" closed="true" %}}
 - Połącz się z chmurą:<br>
  • Przejdź do karty "Pliki".<br>
- • Wybierz "Połącz z chmurą" i postępuj zgodnie z instrukcjami, aby połączyć żądaną usługę.<br><br>
+ • Wybierz "Połącz pamięć w chmurze" i postępuj zgodnie z instrukcjami, aby połączyć żądaną usługę.<br><br>
 
 - Przejdź do folderu z plikami multimedialnymi:<br>
  • Otwórz połączoną usługę chmurową i znajdź folder z mediami.<br><br>
 
 - Włącz tryb offline:<br>
- • Dotknij przycisku "Więcej działań" obok nazwy folderu.<br>
+ • Dotknij przycisku "Więcej akcji" obok nazwy folderu.<br>
  • Wybierz "Włącz tryb offline."<br><br>
 
 - Pobierz zawartość:<br>
@@ -402,16 +402,16 @@ Obecnie aplikacja obsługuje najpopularniejsze usługi chmurowe: iCloud Drive, G
  • Aplikacja będzie stale skanować w poszukiwaniu zmian. Nowe pliki dodane do folderu online zostaną automatycznie pobrane.<br><br>
 
 - Skonfiguruj limit czasu skanowania:<br>
- • Przejdź do "Ustawienia" > "Menedżer plików" > "Foldery offline" > "Interwał czasowy", aby ustawić częstotliwość skanowania.<br><br>
+ • Przejdź do "Ustawienia" > "Menedżer plików" > "Interwał synchronizacji folderów offline", aby ustawić częstotliwość skanowania.<br><br>
 
 - Ręczna synchronizacja:<br>
  • Aby zsynchronizować ręcznie, przejdź do "Ustawienia" > "Menedżer plików" > "Foldery offline" > "Zsynchronizowane foldery offline."<br>
- • Dotknij "Więcej działań" i wybierz "Rozpocznij synchronizację."<br><br>
+ • Dotknij "Więcej akcji" i wybierz "Rozpocznij synchronizację."<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak odtwarzać lokalnie pobrane filmy na iPhone?" closed="true" %}}
-Po zainstalowaniu aplikacji otwórz ekran "Pliki" i przewiń w dół do sekcji "Pliki na tym iPhonie". Wybierz "Otwórz pliki...", jeśli chcesz wybrać kilka plików, lub "Otwórz folder...", jeśli chcesz wybrać folder z mediami. Aplikacja przeskanuje zawartość folderu i wszystkie znalezione pliki multimedialne zostaną wybrane. Przejdź do folderu z mediami, dotknij "Otwórz", aby potwierdzić wybór, a pliki zostaną dodane do kolejki odtwarzacza. Pliki te będą odtwarzane bezpośrednio z wybranej lokalizacji bez kopiowania do pakietu aplikacji.<br><br>
+Po zainstalowaniu aplikacji otwórz ekran "Pliki" i przewiń w dół do sekcji "Pliki na tym iPhonie". Wybierz "Otwórz pliki...", jeśli chcesz wybrać kilka plików, lub "Otwórz foldery...", jeśli chcesz wybrać folder z mediami. Aplikacja przeskanuje zawartość folderu i wszystkie znalezione pliki multimedialne zostaną wybrane. Przejdź do folderu z mediami, dotknij "Otwórz", aby potwierdzić wybór, a pliki zostaną dodane do kolejki odtwarzacza. Pliki te będą odtwarzane bezpośrednio z wybranej lokalizacji bez kopiowania do pakietu aplikacji.<br><br>
 
 **Dodawanie folderu do ulubionych dla szybkiego dostępu**<br>
 Uprość proces, dodając folder znajdujący się na urządzeniu do ulubionych. W ten sposób nie będziesz musiał powtarzać kroków za każdym razem, gdy chcesz odtwarzać muzykę. Otwórz ekran "Pliki", przewiń do sekcji "Szybki dostęp" i dotknij "Ulubione", aby uzyskać dostęp do ekranu "Ulubione pliki". Dotknij przycisku więcej działań (trzy kropki) w prawym górnym rogu i wybierz "Dodaj folder." Przejdź do żądanego folderu i dotknij "Otwórz", aby potwierdzić. Folder zostanie dodany do "Ulubionych plików", zapewniając szybki dostęp do plików multimedialnych.<br><br>
@@ -425,13 +425,13 @@ Aby dodać pliki lokalne do playlisty, otwórz ekran "Playlisty" i dotknij przyc
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wznowić playlistę od miejsca, w którym skończyłem?" closed="true" %}}
-Najpierw upewnij się, że opcja "Zapisz stan odtwarzacza mediów" jest włączona w Ustawienia > Odtwarzacz mediów > Ogólne. Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery działania na górnym pasku narzędzi pod okładką albumu: "Wyszukiwanie", "Kontynuuj odtwarzanie", "Odtwórz wszystko" i "Losuj wszystko". Dotknij "Kontynuuj odtwarzanie", aby wznowić playlistę od ostatniego zapisanego stanu i pozycji multimedialnej.
+Najpierw upewnij się, że opcja "Zapisz kolejkę odtwarzania" jest włączona w Ustawienia > Odtwarzacz multimedialny > Ogólne. Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery działania na górnym pasku narzędzi pod okładką albumu: "Szukaj", "Kontynuuj odtwarzanie", "Odtwórz wszystko" i "Odtwarzaj wszystko losowo". Dotknij "Kontynuuj odtwarzanie", aby wznowić playlistę od ostatniego zapisanego stanu i pozycji multimedialnej.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak przesłać wideo do Evervideo z komputera?" closed="true" %}}
 Możesz połączyć komputer lub osobisty NAS za pomocą protokołów SMB, WebDAV lub DLNA. Alternatywnie możesz użyć Udostępniania plików iTunes do przesyłania plików multimedialnych.<br><br>
 
-Aby połączyć komputer za pomocą protokołu SMB, dotknij "Pliki" "Połącz z chmurą" → SMB. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego, wprowadź login i hasło i dotknij "Gotowe". Jeśli połączenie zakończy się pomyślnie, zobaczysz połączone miejsce przechowywania w sekcji "Chmura".<br><br>
+Aby połączyć komputer za pomocą protokołu SMB, dotknij "Pliki" "Połącz pamięć w chmurze" → SMB. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego, wprowadź login i hasło i dotknij "Gotowe". Jeśli połączenie zakończy się pomyślnie, zobaczysz połączone miejsce przechowywania w sekcji "Pamięć w chmurze".<br><br>
 
 Pełny samouczek dostępny tutaj:<br>
 [Przesyłanie plików z komputera na iPhone za pomocą protokołu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -477,13 +477,13 @@ Ta aplikacja obsługuje domyślne **systemowe kodeki audio** oraz dodatkowe **ko
 Tak, Evervideo obsługuje połączenia NAS za pomocą protokołów **SMB**, **WebDAV** i **DLNA**.<br><br>
 
 **Aby połączyć NAS za pomocą protokołu SMB:**<br>
-• Dotknij **Pliki** -> **"Połącz z chmurą" → SMB**.<br>
+• Dotknij **Pliki** -> **"Połącz pamięć w chmurze" → SMB**.<br>
 • Wprowadź adres IP serwera NAS i nazwę folderu udostępnionego w tym formacie: `smb://your-ip/shared-folder`<br>
 • Wybierz wersję protokołu: **Auto**, **SMB1** lub **SMB2**.<br>
 • Wprowadź login i hasło (jeśli wymagane).<br>
 • Dotknij **"Gotowe"**.<br><br>
 
-Jeśli połączenie zakończy się pomyślnie, zobaczysz swój NAS w sekcji **Chmura**.<br><br>
+Jeśli połączenie zakończy się pomyślnie, zobaczysz swój NAS w sekcji **Pamięć w chmurze**.<br><br>
 
 **Aby połączyć się przez protokół WebDAV:**<br>
 • Kroki są takie same jak dla SMB, ale użyj URL WebDAV, takiego jak `http://your-server-name` lub `https://your-server-name`, jeśli używasz SSL.<br><br>
@@ -551,9 +551,9 @@ Uwaga: Upewnij się, że JavaScript jest włączony i używasz najnowszej wersji
 
   {{< ls-feature-card icon="library" title="Biblioteka multimediów" subtitle="Organizuj i przeglądaj wideo i muzykę według albumów, gatunków, ostatnio odtwarzanych i ulubionych — w tym bibliotekę Zdjęć iOS i bibliotekę Apple Music." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Listy odtwarzania" subtitle="Twórz i organizuj listy odtwarzania dla wideo, muzyki, seriali lub kursów oraz importuj pliki M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Playlisty" subtitle="Twórz i organizuj listy odtwarzania dla wideo, muzyki, seriali lub kursów oraz importuj pliki M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Odtwarzacz multimediów" subtitle="Steruj odtwarzaniem, kolejką, obrazem w obrazie, ścieżkami audio i wideo, napisami głównymi i drugorzędnymi oraz korektorami audio i wideo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Odtwarzacz multimediów" subtitle="Steruj odtwarzaniem, kolejką, obrazem w obrazie, ścieżkami audio i wideo, napisami wbudowanymi i zewnętrznymi oraz korektorami audio i wideo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Ustawienia" subtitle="Dostosuj wygląd, dekoder, korektory, napisy, widżety, język, kod dostępu, kopię zapasową i ustawienia wydajności Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

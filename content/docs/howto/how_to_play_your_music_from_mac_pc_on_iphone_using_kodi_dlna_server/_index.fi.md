@@ -193,7 +193,7 @@ Voit myös ottaa käyttöön **Last.fm-seurannan** täällä. Toistotilastot tal
 
 Sekä **Evermusic** että **Flacbox** antavat sinun lisätä musiikkia kirjastoosi ja järjestää sen **metatietotunnisteilla** kuten artistit, albumit, genret ja säveltäjät.
 
-Aloita avaamalla **Musiikkikirjasto**-osio. Vieritä alas kohtaan **Työkalut ja asetukset** ja napauta **Lisää musiikkia**.
+Aloita avaamalla **Kirjasto**-osio. Napauta **Lisää toimintoja** -painiketta oikeassa yläkulmassa ja valitse **Lisää tiedostoja**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusicin musiikkikirjasto" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -239,7 +239,7 @@ Napauta **plus (+)** -painiketta ja valitse **Uusi soittolista**.
 {{< ls-card title="" subtitle="Luo uusi soittolista" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
 {{< /cards >}}
 
-Kirjoita soittolistan nimi ja napauta **Tallentaa**.
+Kirjoita soittolistan nimi ja napauta **Tallenna**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kirjoita soittolistan nimi" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}

@@ -32,7 +32,7 @@ Müzik uygulamalarımız, müziği çevrimdışı kullanılabilir hale getirmek 
 
 3. **Müzik indirin:**
    - Daha fazla eylem menüsünü açmak için klasör adının yanındaki üç noktaya dokunun.
-   - Çevrimdışı oynatma için klasörü indirmeye başlamak üzere **İndirmek** seçeneğini seçin.
+   - Çevrimdışı oynatma için klasörü indirmeye başlamak üzere **İndir** seçeneğini seçin.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
@@ -57,7 +57,7 @@ Müzik uygulamalarımız, müziği çevrimdışı kullanılabilir hale getirmek 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Manuel senkronizasyon:**
-   - Üç nokta düğmesiyle erişilebilen daha fazla eylem menüsünden **Senkranize Etmek** eylemini seçerek çevrimdışı klasörünüzü manuel olarak senkronize edin.
+   - Üç nokta düğmesiyle erişilebilen daha fazla eylem menüsünden **Senkronize Et** eylemini seçerek çevrimdışı klasörünüzü manuel olarak senkronize edin.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -75,14 +75,14 @@ Müzik uygulamalarımız, müziği çevrimdışı kullanılabilir hale getirmek 
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3bc96980d2bc4b788fb3f8175793916a~mv2.png)
 
-   - Çevrimdışı klasörleri Ayarlar - Dosya Yöneticisi - Senkrone edilmiş çevrimdışı klasörler üzerinden yönetin.
+   - Çevrimdışı klasörleri Ayarlar - Dosya Yöneticisi - Senkronize edilen çevrimdışı klasörler üzerinden yönetin.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_832a86aa14604bebb8dba67691ee2e5c~mv2.png)
 
 ## Senkrone Edilmiş Çevrimdışı Klasörleri Yönetme
 
 1. **Klasör yönetimi:**
-   - Senkrone edilmiş çevrimdışı klasörler bölümünde senkronizasyonu başlatabilir ve durdurabilir, bir klasörü içeren dizininde gösterebilir veya çevrimdışı modu devre dışı bırakabilirsiniz (bu, dosyaların yerel kopyalarını cihazınızdan kaldırır).
+   - Senkronize edilen çevrimdışı klasörler bölümünde senkronizasyonu başlatabilir ve durdurabilir, bir klasörü içeren dizininde gösterebilir veya çevrimdışı modu devre dışı bırakabilirsiniz (bu, dosyaların yerel kopyalarını cihazınızdan kaldırır).
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0d9a712bc5ae448aa7f307926e8efdf5~mv2.png)
 
@@ -92,23 +92,23 @@ Müzik uygulamalarımız, müziği çevrimdışı kullanılabilir hale getirmek 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Müzik kitaplığı entegrasyonu:**
-   - İndirilen tüm dosyalar müzik kitaplığına eklenir. Müzik Kitaplığı bölümünün sağ üst köşesindeki daha fazla eylem menüsüne dokunup **Ayarlar** seçeneğini seçerek müzik kitaplığı ayarlarını yönetin.
+   - İndirilen tüm dosyalar müzik kitaplığına eklenir. Kütüphane bölümünün sağ üst köşesindeki daha fazla eylem menüsüne dokunup **Ayarlar** seçeneğini seçerek müzik kitaplığı ayarlarını yönetin.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Ses Oynatıcı Önbelleğini Kullanma
 
-Bulut dosyalarını indirmek için son seçenek, ses oynatıcı önbelleğini kullanmaktır. Nasıl çalıştığı: uygulama ayarlarında ses oynatıcı önbelleğini etkinleştirin (Ses Oynatıcı > Ses Oynatıcı Önbelleği).
+Bulut dosyalarını indirmek için son seçenek, ses oynatıcı önbelleğini kullanmaktır. Nasıl çalıştığı: uygulama ayarlarında ses oynatıcı önbelleğini etkinleştirin (Ses Oynatıcı > Oynatma Önbelleği).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Önbellek boyutunu ayarlayın; böylece eski dosyalar otomatik olarak kaldırılır ve yeni dosyalar Yerel Dosyalar > Ses Oynatıcı klasörüne indirilir. Buluttan müzik çalmaya başladığınızda, uygulama sıradaki bir sonraki parçayı otomatik olarak önceden indirecek ve parçalar arasında sorunsuz geçişler sağlayacaktır.
+- Önbellek boyutunu ayarlayın; böylece eski dosyalar otomatik olarak kaldırılır ve yeni dosyalar Yerel Dosyalar > Oynatma Önbelleği klasörüne indirilir. Buluttan müzik çalmaya başladığınızda, uygulama sıradaki bir sonraki parçayı otomatik olarak önceden indirecek ve parçalar arasında sorunsuz geçişler sağlayacaktır.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Ses oynatıcı önbelleğini etkinleştirin:**
-   - Önbelleği etkinleştirmek için Ayarlar - Ses Oynatıcı - Ses Oynatıcı Önbelleği'ne gidin.
-   - Önbellek boyutunu ayarlayın; böylece eski dosyalar otomatik olarak kaldırılır ve yeni dosyalar Yerel Dosyalar - Ses Oynatıcı klasörüne indirilir.
+   - Önbelleği etkinleştirmek için Ayarlar - Ses Oynatıcı - Oynatma Önbelleği'ne gidin.
+   - Önbellek boyutunu ayarlayın; böylece eski dosyalar otomatik olarak kaldırılır ve yeni dosyalar Yerel Dosyalar - Oynatma Önbelleği klasörüne indirilir.
    - Buluttan müzik çalarken uygulama, sorunsuz geçişler için bir sonraki parçayı önceden indirecektir.
 
 2. **Önbellek konumunu kontrol edin:**
@@ -161,5 +161,5 @@ Evet. İndirilen dosyalar cihazınızda yerel olarak depolanır ve internet bağ
 {{% /ls-details %}}
 
 {{% ls-details title="Çevrimdışı müziğin kapladığı alanı nasıl boşaltırım?" closed="true" %}}
-Ayarlar > Dosya Yöneticisi > Senkrone edilmiş çevrimdışı klasörler bölümünde belirli klasörler için Çevrimdışı Modu devre dışı bırakın. Bu, cihazınızdan yerel kopyaları kaldırır. Ayrıca ses oynatıcı önbelleğini temizleyebilir veya indirilen dosyaları manuel olarak silebilirsiniz.
+Ayarlar > Dosya Yöneticisi > Senkronize edilen çevrimdışı klasörler bölümünde belirli klasörler için Çevrimdışı Modu devre dışı bırakın. Bu, cihazınızdan yerel kopyaları kaldırır. Ayrıca ses oynatıcı önbelleğini temizleyebilir veya indirilen dosyaları manuel olarak silebilirsiniz.
 {{% /ls-details %}}

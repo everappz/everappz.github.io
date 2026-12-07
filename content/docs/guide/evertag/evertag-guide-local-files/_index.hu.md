@@ -13,7 +13,7 @@ readingTime: 6
 ---
 
 
-A Helyi fájlok szakasz az alkalmazás "Documents" mappájában elhelyezkedő, valamint az eszközről hozzáadott, offline elérhető fájlok kezelésének központja.
+A Helyi fájlok szakasz az alkalmazás "Dokumentumok" mappájában elhelyezkedő, valamint az eszközről hozzáadott, offline elérhető fájlok kezelésének központja.
 
 Ez a beépített fájlkezelő lehetővé teszi a fájlok szerkesztését, és különböző módszereket kínál audio fájlok importálásához az alkalmazásba. A nemrégiben megnyitott fájlok automatikusan megjelennek a **Legutóbbiak** lapon, a csillaggal jelölt elemek pedig a **Kedvencek** alatt, így a leggyakrabban használt fájlokhoz azonnal hozzáférhet anélkül, hogy vissza kellene böngésznie erre a képernyőre.
 
@@ -39,7 +39,7 @@ Vigyen át fájlokat vezeték nélkül, ahogy azt [itt](/docs/howto/how-to-trans
 
 ## Átviteli sor
 
-A navigációs sáv bal felső sarkában találja az 'Átvitelek' gombot. Koppintson rá az átviteli sor eléréséhez, ahol figyelheti és kezelheti az összes letöltést és feltöltést. Emellett az alkalmazás beállításaiban rugalmasan módosíthatja az átviteli sor sebességét és a hálózattípust.
+Amíg átvitelek futnak, a navigációs sávon egy 'Fájlátvitelek' gombot talál (a **Beállítások → Fájlkezelő → Fájlátviteli feladatok** menüpontban is elérheti). Koppintson rá az átviteli sor eléréséhez, ahol figyelheti és kezelheti az összes letöltést és feltöltést. Emellett az alkalmazás beállításaiban rugalmasan módosíthatja az átviteli sor sebességét és a hálózattípust.
 
 ## Felső eszköztár
 
@@ -51,7 +51,7 @@ A felső eszköztárat lefelé húzva jelenítheti meg vagy rejtheti el.
 
 ## Speciális mappák
 
-A "Helyi fájlok" képernyőn számos speciális mappával találkozhat.
+A "Fájlok" lapon számos speciális mappával találkozhat.
 
 ## Letöltések
 
@@ -63,7 +63,7 @@ Helyezzen fájlokat ebbe a mappába, és azok szinkronizálva lesznek az ugyanah
 
 ## Két különböző szakasz
 
-A "Helyi fájlok" képernyő két különböző szakaszra van szervezve.
+A "Fájlok" lap helyi fájljai két különböző szakaszra vannak szervezve.
 
 ## Az alkalmazás fájljai
 
@@ -71,7 +71,7 @@ Az alkalmazás Documents könyvtárában és az iCloud Drive-on tárolt fájloka
 
 ## Fájlok ezen az iPhone/iPad/Mac eszközön
 
-Az eszközön, de különböző alkalmazásokban lévő fájlokat jeleníti meg. A rendszer fájlválasztóval importálhatja őket ebbe az alkalmazásba. A választó aktiválásához válassza a "Fájlok megnyitása..." lehetőséget fájlok kiválasztásához, vagy a "Mappák megnyitása..." lehetőséget mappák kiválasztásához. A részletes utasítások az iPhone-on vagy Macen tárolt helyi zenék importálásáról [itt](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) érhetők el. Csatlakoztathat az eszközén lévő mappát is, és gyors hozzáférést kaphat a mappa tartalmához. Használja a "Mappa csatlakoztatása" menüpontot, és válasszon egy mappát az eszközön. Koppintson a "Kész" gombra, és az alkalmazás létrehoz egy hivatkozást arra a mappára olvasási/írási hozzáféréssel, amely lehetővé teszi a fájlok kezelését közvetlenül ebből az alkalmazásból. Az eszközén lévő mappa leválasztásához koppintson a "További műveletek" gombra, és válassza a "Leválasztás" lehetőséget.
+Az eszközön, de különböző alkalmazásokban lévő fájlokat jeleníti meg. A rendszer fájlválasztóval importálhatja őket ebbe az alkalmazásba. A választó aktiválásához válassza a "Fájlok megnyitása..." lehetőséget fájlok kiválasztásához, vagy a "Mappák megnyitása..." lehetőséget mappák kiválasztásához. A részletes utasítások az iPhone-on vagy Macen tárolt helyi zenék importálásáról [itt](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) érhetők el. Csatlakoztathat az eszközén lévő mappát is, és gyors hozzáférést kaphat a mappa tartalmához. Használja a "Mappa csatlakoztatása" menüpontot, és válasszon egy mappát az eszközön. Koppintson a "Kész" gombra, és az alkalmazás létrehoz egy hivatkozást arra a mappára olvasási/írási hozzáféréssel, amely lehetővé teszi a fájlok kezelését közvetlenül ebből az alkalmazásból. Az eszközén lévő mappa leválasztásához koppintson a "További műveletek" gombra, és válassza a "Mappa leválasztása" lehetőséget.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag fájlok importálása eszközről" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -100,7 +100,7 @@ Az aktuálisan megnyitott mappa További műveletek menüje a jobb felső sarokb
 
 Ha több fájlt kell szerkesztenie, aktiválja a kiválasztási módot a jobb felső sarokban lévő navigációs sávon a "..." (További műveletek) gombra koppintva, majd a "Kiválasztás" menüpont kiválasztásával. Ez jelölőnégyzeteket jelenít meg minden fájl mellett. Válassza ki a kívánt fájlokat a jelölőnégyzetükre koppintva. A kiválasztott fájlokon a következő műveleteket hajthatja végre:
 
-- **Audio tagek szerkesztése:** Az összes kiválasztott fájl audio tagjainak egyidejű szerkesztése (kötegelt szerkesztés).  
+- **Audiocímkék szerkesztése:** Az összes kiválasztott fájl audio tagjainak egyidejű szerkesztése (kötegelt szerkesztés).  
 - **Másolás:** A kiválasztott fájl vagy mappa másolatának létrehozása.  
 - **Feltöltés:** A kiválasztott fájl vagy mappa feltöltése a távoli tárhelyre.  
 - **Áthelyezés:** A kiválasztott fájl vagy mappa áthelyezése egy másik helyre az eszközön.  
@@ -112,11 +112,11 @@ Ha több fájlt kell szerkesztenie, aktiválja a kiválasztási módot a jobb fe
 Az alkalmazás minden fájljához vagy mappájához számos művelet érhető el, amelyek a "..." (További) gombra koppintva érhetők el. Ha nem látja az összes műveletet, görgessen le azok megtekintéséhez:
 
 - **Hozzáadás a kedvencekhez:** Kiválasztott fájlok vagy mappák megjelölése kedvencként.  
-- **Audio tagek szerkesztése:** A beépített tag szerkesztő megnyitása a kiválasztott fájl audio tagjainak módosításához.  
+- **Audiocímkék szerkesztése:** A beépített tag szerkesztő megnyitása a kiválasztott fájl audio tagjainak módosításához.  
 - **Átnevezés:** A kiválasztott fájl vagy mappa nevének módosítása.  
 - **Áthelyezés:** A kiválasztott fájl vagy mappa áthelyezése egy másik helyre az eszközön.  
 - **Másolás:** A kiválasztott fájl vagy mappa másolatának létrehozása.  
 - **Feltöltés:** A kiválasztott fájl vagy mappa feltöltése a távoli tárhelyre.  
 - **Megjelenítés Finderben:** Mac-ről importált fájlok esetén ez a művelet megmutatja a Finderben a fájlt tartalmazó könyvtárat.  
-- **Megnyitás más alkalmazásban:** A fájl exportálása egy másik alkalmazásba.  
+- **Megnyitás itt:** A fájl exportálása egy másik alkalmazásba.  
 - **Törlés:** A fájl vagy mappa törlése az eszközről. **Kérjük, vegye figyelembe, hogy ez a művelet visszafordíthatatlan**, és a törölt fájlok nem állíthatók vissza.

@@ -35,7 +35,7 @@ Evermusic fungerer nu med Apple CarPlay. Få adgang til dine playlister og album
 Evermusic 3.6 inkluderer komplet VoiceOver-understøttelse til brugere med synshandicap:
 
 - Alle brugerfladeelementer har beskrivende etiketter og tilgængelighedstip
-- Tilstanden **Simpel brugerflade** under **Indstillinger > Tilgængelighed** fjerner visuelt rod
+- **Teksttilstand** under **Indstillinger > Tilgængelighed** fjerner visuelt rod
 - Problemfri navigation i hele appen
 
 Dette gør Evermusic til en af de få tredjeparts-musikafspillere med grundig VoiceOver-understøttelse på iOS.
@@ -54,7 +54,7 @@ Evermusic gemmer din lytteposition automatisk. Når du genåbner appen:
 - Din **kø**, **aktuelle nummer** og **afspilningsposition** gendannes
 - Ideel til lydbøger og podcasts
 
-Aktivér under: **Indstillinger > Lydafspiller > Generelt > Gem lydafspillerens tilstand**
+Aktivér under: **Indstillinger > Lydafspiller > Generelt > Gem afspilningskø** for at gendanne din kø og det aktuelle nummer, og **Gem afspilningsposition** for at huske afspilningspositionen i hver fil
 
 ## Redigering af omslag og tags
 
@@ -91,5 +91,5 @@ Ja. Evermusic inkluderer en indbygget tag-editor, der fungerer med FLAC-, MP3- o
 {{% /ls-details %}}
 
 {{% ls-details title="Husker Evermusic, hvor jeg stoppede med at lytte?" closed="true" %}}
-Ja. Når "Gem lydafspillerens tilstand" er aktiveret, gendanner Evermusic din kø, aktuelle nummer og præcise afspilningsposition, når du genåbner appen.
+Ja. Når "Gem afspilningskø" er aktiveret, gendanner Evermusic din kø og det aktuelle nummer, når du genåbner appen. Slå også "Gem afspilningsposition" til for at genoptage hver fil på præcis den position, hvor du stoppede.
 {{% /ls-details %}}

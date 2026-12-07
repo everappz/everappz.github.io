@@ -1,7 +1,7 @@
 ---
 title: "Navegação"
 date: 2020-02-01
-description: "Aprenda a navegar na interface do Evertag no iPhone, iPad e Mac. Este guia abrange Ficheiros Locais, Gestor de Ficheiros, Conexões, Editor de Tags, Configurações e funcionalidades de acessibilidade como VoiceOver."
+description: "Aprenda a navegar na interface do Evertag no iPhone, iPad e Mac. Este guia abrange Ficheiros Locais, Gestor de Ficheiros, Ligações, Editor de Tags, Definições e funcionalidades de acessibilidade como VoiceOver."
 keywords: [
   "navegação Evertag", "interface do editor de tags", "gestor de ficheiros de áudio iOS", "editar metadados musicais",
   "organizar ficheiros de áudio locais", "gestor de ficheiros para tags", "editor de tags Mac iPhone",
@@ -21,25 +21,23 @@ O Evertag oferece uma interface de utilizador intuitiva. O que o distingue de mu
 
 ## Secções
 
-Quer esteja a usar um iPhone, iPad ou modo compacto num Mac, todas as funcionalidades da aplicação são facilmente acessíveis através da barra de separadores na parte inferior do ecrã. Para utilizadores de iPad e Mac, o mesmo menu pode ser encontrado no lado esquerdo do ecrã. Esta organização cuidadosa categoriza todas as funcionalidades da aplicação em secções facilmente acessíveis, garantindo uma experiência amigável e eficiente.
+No iPhone (e no modo compacto num Mac), todas as funcionalidades da aplicação são facilmente acessíveis através da barra de separadores na parte inferior do ecrã: **Recentes**, **Favoritos**, **Editor**, **Ficheiros** e **Definições**. No iPad e Mac, as mesmas funcionalidades encontram-se na barra lateral do lado esquerdo do ecrã, agrupadas em **Acesso rápido**, **Ligações**, **Ficheiros nesta aplicação** e **Ficheiros neste iPad/Mac**, e as Definições abrem-se a partir do botão Definições na barra lateral. Esta organização cuidadosa categoriza todas as funcionalidades da aplicação em secções facilmente acessíveis, garantindo uma experiência amigável e eficiente.
 
-**Recentes:** Separador predefinido que abre quando a aplicação é iniciada. Lista os seus ficheiros de áudio recentemente abertos para que possa retomar a edição de onde ficou.
+**Recentes:** Lista os seus ficheiros de áudio recentemente abertos para que possa retomar a edição de onde ficou. No iPad e Mac, este é o ecrã que abre quando a aplicação é iniciada.
 
 **Favoritos:** Aceda rapidamente a ficheiros e pastas que marcou como favoritos — incluindo pastas de cloud profundamente aninhadas.
 
-**Conexões:** Pode ligar facilmente serviços de armazenamento na nuvem como iCloud Drive, Google Drive, MEGA, OneDrive e Dropbox, bem como o seu computador e NAS pessoal a partir deste ecrã. O topo do ecrã também mostra uma lista de **Acesso rápido** com as pastas de cloud que adicionou aos favoritos para acesso com um toque.
+**Ficheiros:** Um único separador para os seus ficheiros na nuvem e locais. Pode ligar facilmente serviços de armazenamento na nuvem como iCloud Drive, Google Drive, MEGA, OneDrive e Dropbox, bem como o seu computador e NAS pessoal a partir deste ecrã (secções **Armazenamento na nuvem** e **Rede local**). O topo do ecrã também mostra uma lista de **Acesso rápido** com as pastas que adicionou aos favoritos para acesso com um toque. Aqui também pode localizar e supervisionar os seus ficheiros transferidos e editá-los com uma série de ações de gestão de ficheiros. Para aceder à fila de transferências, vá a **Definições → Gestor de ficheiros → Tarefas de transferência de ficheiros**; enquanto há transferências em curso, aparece também um botão **Transferências de ficheiros** na barra de navegação.
 
-**Ficheiros Locais:** Localize e supervisione facilmente os seus ficheiros descarregados, com controlo sobre a fila de transferências. Pode editar estes ficheiros locais usando uma série de ações de gestão de ficheiros. Para aceder à fila de transferências, toque no ícone de setas giratórias encontrado no canto superior esquerdo do ecrã "Ficheiros Locais."
+Os ficheiros locais estão divididos em duas categorias: **Ficheiros nesta aplicação**, exibindo ficheiros locais no diretório Documentos da aplicação, e **Ficheiros neste iPad/iPhone/Mac**, revelando ficheiros locais no dispositivo mas fora do diretório Documentos da aplicação.
 
-A secção Ficheiros Locais está dividida em duas categorias: **Ficheiros nesta aplicação**, exibindo ficheiros locais no diretório Documentos da aplicação, e **Ficheiros neste iPad/iPhone/Mac**, revelando ficheiros locais no dispositivo mas fora do diretório Documentos da aplicação.
+**Definições:** Modifique as definições da aplicação, incluindo o editor de etiquetas de áudio (dimensionamento de capa de álbum, ID3v2.4 / tags duplicadas, botões no ecrã principal), gestor de ficheiros, Wi-Fi Drive, código de acesso, personalização (tema, itens da barra de separadores, densidade da lista, estilo do menu de contexto), definições de janela (iPad/Mac) e idioma.
 
-**Configurações:** Modifique as configurações da aplicação, incluindo o gestor de ficheiros, preferências do editor de tags (dimensionamento de capa de álbum, ID3v2.4 / tags duplicadas, botões do ecrã principal), Wi-Fi Drive, personalização (ícone da aplicação, tema, densidade da lista, estilo do menu de contexto), idioma, código de acesso, acessibilidade e configurações de janela (iPad/Mac).
-
-**Editor de Tags:** O editor de tags abre quando toca num ficheiro ou escolhe a opção "Editar Tags de Áudio" do menu. No iPad e Mac, o editor de tags é apresentado como o detalhe do lado do ecrã dividido principal, ficando à direita enquanto navega pelos ficheiros à esquerda.
+**Editor:** O separador do editor de tags. No iPhone, é o separador que abre quando a aplicação é iniciada, e o editor de tags também abre quando toca num ficheiro ou escolhe a opção "Editar etiquetas de áudio" do menu. No iPad e Mac, o editor de tags é apresentado como o detalhe do lado do ecrã dividido principal, ficando à direita enquanto navega pelos ficheiros à esquerda.
 
 ## Mais Ações
 
-Virtualmente todos os itens de conteúdo no ecrã têm um botão "Mais Ações". Toque nele para aceder a todas as ações disponíveis.
+Praticamente todos os itens de conteúdo no ecrã têm um botão "Mais ações". Toque nele para aceder a todas as ações disponíveis.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag More Actions" image="/docs/guide/evertag/img/downloads-file-actions.webp" >}}
@@ -58,31 +56,31 @@ Cada célula no Evertag — um ficheiro local, um ficheiro de cloud, uma pasta, 
 
 ### Como abri-lo
 
-Há duas formas de convocar o menu de contexto, e ambas produzem o mesmo conjunto de ações:
+Há duas formas de abrir o menu de contexto, e ambas produzem o mesmo conjunto de ações:
 
-- **O botão "..."** Cada célula mostra um botão "..." (Mais Ações) perto do seu título. Toque nele para apresentar o menu. Funciona da mesma forma no iPhone, iPad e Mac e é acessível aos utilizadores de VoiceOver.
+- **O botão "..."** Cada célula mostra um botão "..." (Mais ações) perto do seu título. Toque nele para apresentar o menu. Funciona da mesma forma no iPhone, iPad e Mac e é acessível aos utilizadores de VoiceOver.
 - **Pressão longa / clique direito.** No iPhone e iPad, **pressione e mantenha** a célula para abrir o menu. No Mac, **clique com o botão direito** (ou Control-clique) na célula. Uma pré-visualização do item aparece ao lado do menu para que possa confirmar que está a agir sobre o ficheiro correto.
 
-O mesmo gesto também funciona na barra de título da pasta no canto superior direito do ecrã — esse menu atua na **pasta atualmente aberta** e dá-lhe acesso a Selecionar, Nova Pasta, Pesquisar, Ordenar, Grelha/Lista e ações ao nível da pasta.
+O mesmo gesto também funciona na barra de título da pasta no canto superior direito do ecrã — esse menu atua na **pasta atualmente aberta** e dá-lhe acesso a Selecionar, Nova pasta, Pesquisar, Ordenar, Grelha/Lista e ações ao nível da pasta.
 
 ### O que contém
 
 A lista exata depende do item, mas normalmente verá ações como:
 
-- **Editar Tags de Áudio** — abrir o ficheiro no editor de tags integrado.
-- **Adicionar aos Favoritos** — fixar o ficheiro ou pasta no separador Favoritos.
+- **Editar etiquetas de áudio** — abrir o ficheiro no editor de tags integrado.
+- **Adicionar aos favoritos** — fixar o ficheiro ou pasta no separador Favoritos.
 - **Transferir** — obter um ficheiro ou pasta de cloud para uso offline; as transferências aparecem na fila de transferências.
 - **Carregar** — enviar um ficheiro ou pasta local para um serviço de cloud ligado.
 - **Renomear / Mover / Copiar** — gerir o ficheiro no seu armazenamento de origem.
-- **Abrir Em** — exportar o ficheiro para outra aplicação através da folha de partilha do sistema.
+- **Abrir em** — exportar o ficheiro para outra aplicação através da folha de partilha do sistema.
 - **Mostrar no Finder** *(Mac e "Ficheiros neste Mac")* — revelar o ficheiro no Finder.
-- **Excluir** — remover o ficheiro da sua localização atual. Esta ação é irreversível.
+- **Eliminar** — remover o ficheiro da sua localização atual. Esta ação é irreversível.
 
 Se a lista de ações transbordar o ecrã, deslize dentro do menu para revelar o restante.
 
 ### Estilo do menu de contexto
 
-Pode escolher como o menu de contexto é apresentado em **Configurações → Personalização → Estilo do menu de contexto**:
+Pode escolher como o menu de contexto é apresentado em **Definições → Personalização → Estilo do menu de contexto**:
 
 - **Menu do sistema** — usa o menu de contexto nativo iOS/macOS com uma pré-visualização. Predefinição no iPhone e iPad.
 - **Folha inferior** — menu de folha inferior personalizado do Evertag, útil quando prefere um alvo de toque maior ou quer que os rótulos sejam mais fáceis de ler.

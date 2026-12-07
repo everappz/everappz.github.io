@@ -31,11 +31,11 @@ Whether you're using an iPhone, iPad, or the compact window mode on a Mac, all a
 
 - **Recents** — Evervideo opens here by default. A list of every video you've recently watched, with thumbnail and per-file watch progress, so you can resume any of them with one tap.
 - **Favorites** — every video and folder you've marked as a favorite, with quick More Actions on each item.
-- **Media Library** — your media library, grouped by Albums, Genres, Playlists, Recents, and Favorites. You can also browse videos from the Photos library (All Videos, Short, Medium, Long, Screen Recordings, and your Photo Albums) and the Music library (Albums, Genres, Playlists).
+- **Library** — your media library, grouped by Albums, Genres, Playlists, Recents, and Favorites. You can also browse videos from the Photos library (All Videos, Short, Medium, Long, Screen Recordings, and your Photo Albums) and the Music library (Albums, Genres, Playlists).
 - **Playlists** — manage every video playlist in one place: create, rename, edit cover art, reorder, enable offline mode, import M3U / M3U8 / CUE files, and export to M3U / CSV / TXT.
 - **Files** — the all-in-one file manager. The Files tab combines what most apps would split into "Connections" and "Local Files": cloud storage (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk, and many more), NAS shares over SMB / WebDAV / FTP / SFTP / NFS / DLNA, self-hosted media servers (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP IP-camera streams, S3-compatible object storage, your Documents folder, files on this iPhone / iPad / Mac, the transfers queue, and the Available Devices section. A spinning-arrows Transfers icon in the top-left corner gives instant access to active downloads and uploads.
-- **Settings** — change application settings: media player (Picture-in-Picture, hardware decoder, video equalizer, video scaling, rotation), audio (equalizer, sample rate, channels, IO buffer), subtitles (primary / secondary track, font, external file), media library, file manager, Home Screen widgets, personalization, language, passcode, and backup & restore.
-- **Quick Access** — sits at the top of the Files and Media Library screens for fast access to recents and favorites in each context.
+- **Settings** — change application settings: multimedia player (video equalizer, video scaling, rotation, display mode), audio (equalizer, sample rate, channels, IO buffer), subtitles (subtitle track, subtitle file, font size), media library, file manager, Home Screen widgets, personalization, language, passcode, and backup & restore.
+- **Quick Access** — sits at the top of the Files and Library screens for fast access to recents and favorites in each context.
 
 ## The Compact Media Player
 
@@ -53,7 +53,7 @@ PiP works with all video formats Evervideo plays, including cloud-streamed files
 
 ## More Actions
 
-Virtually every content item on the screen has a More Actions button (the "⋯" three-dots icon). Tap it to open a context-sensitive menu with every action available for that item — play next, play later, add to playlist, add to favorites, edit tags, download, share, rename, move, and so on. Long lists scroll vertically so you can reach less-common actions without crowding the main UI.
+Virtually every content item on the screen has a More Actions button (the "⋯" three-dots icon). Tap it to open a context-sensitive menu with every action available for that item — play next, play later, add to playlist, add to favorites, download, share, rename, move, and so on. Long lists scroll vertically so you can reach less-common actions without crowding the main UI.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Favorites More Actions Menu" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -64,7 +64,7 @@ Virtually every content item on the screen has a More Actions button (the "⋯" 
 The top toolbar, situated just beneath the navigation bar, provides quick access to the most common per-screen actions. You can show or hide it with a simple swipe-down gesture.
 
 - **Search** — start a search within the current screen (folder, playlist, album, genre, library, or queue).
-- **Continue Playback** — Evervideo can restore the player state and last position for the current directory, album, genre, or playlist. This option appears when **Save Audio / Media Player State** is enabled in settings.
+- **Continue Playback** — Evervideo can restore the player state and last position for the current directory, album, genre, or playlist. This option appears when **Save Playback Queue** is enabled in settings.
 - **Play All** — adds every video from the current page to the player queue, preserving the current sort order.
 - **Shuffle All** — adds every video from the current page to the player queue, shuffled. Great for rediscovering a long-forgotten album of clips.
 
@@ -114,7 +114,7 @@ Evervideo is fully accessible with **VoiceOver**: every component has a descript
 ### Adjusting Track Position in a Playlist with VoiceOver
 
 1. Open a playlist and tap the **More** button.
-2. Select **Rearrange Songs**. The list switches into editing mode.
+2. Select **Change the Order of Files**. The list switches into editing mode.
 3. Tap the reorder indicator icon near the track title to give it focus.
 4. **Double-tap** the reorder indicator. On the second tap, do not release your finger — hold it until you hear a sound indicating the cell is ready to be moved.
 5. You can now move the cell to its new position.

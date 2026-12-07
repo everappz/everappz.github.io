@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Tiivistelmä:** Avaa **Asetukset > Äänisoitin > Saumaton toisto** ja kytke kytkin **päälle**. Siitä eteenpäin kappaleet soivat ilman taukoa, napsahdusta tai naksahdusta niiden välillä. Evermusic esipuskuroi ja purkaa seuraavan kappaleen jo silloin, kun nykyinen vielä soi, ja luovuttaa sitten vuoron ääninäytteiden välissä jatkuvassa puskurissa, joten siirtymä on aidosti saumaton. Se on aitoa, näytetarkkaa saumatonta toistoa, ei ristihäivytystä.
+**Tiivistelmä:** Avaa **Asetukset > Äänisoitin > Katkeamaton toisto** ja kytke kytkin **päälle**. Siitä eteenpäin kappaleet soivat ilman taukoa, napsahdusta tai naksahdusta niiden välillä. Evermusic esipuskuroi ja purkaa seuraavan kappaleen jo silloin, kun nykyinen vielä soi, ja luovuttaa sitten vuoron ääninäytteiden välissä jatkuvassa puskurissa, joten siirtymä on aidosti saumaton. Se on aitoa, näytetarkkaa saumatonta toistoa, ei ristihäivytystä.
 
 ## Mitä saumaton toisto on?
 
@@ -31,7 +31,7 @@ Saumaton toisto on **oletuksena pois päältä**, joten kytket sen kerran pääl
 1. Avaa **Evermusic**.
 2. Siirry **Asetukset**-välilehdelle.
 3. Napauta **Äänisoitin**.
-4. Napauta **Saumaton toisto**.
+4. Napauta **Katkeamaton toisto**.
 5. Kytke **Saumaton toisto** -kytkin **päälle**.
 
 Siinä kaikki. Muutos tallentuu heti ja koskee kaikkea, mitä soitat seuraavaksi.
@@ -74,7 +74,7 @@ Lopputulos on, että live-albumi, iskukohtaisesti sovitettu DJ-setti tai konsept
 ## Usein kysytyt kysymykset
 
 {{% ls-details title="Miten otan saumattoman toiston käyttöön Evermusicissa?" closed="true" %}}
-Avaa Evermusic, siirry kohtaan Asetukset > Äänisoitin > Saumaton toisto ja kytke kytkin päälle. Se on oletuksena pois päältä. Käyttöön otettuna se koskee kaikkea, mitä soitat, ja pysyy päällä, kunnes kytket sen pois.
+Avaa Evermusic, siirry kohtaan Asetukset > Äänisoitin > Katkeamaton toisto ja kytke kytkin päälle. Se on oletuksena pois päältä. Käyttöön otettuna se koskee kaikkea, mitä soitat, ja pysyy päällä, kunnes kytket sen pois.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evermusicin saumaton toisto aidosti saumatonta vai vain ristihäivytystä?" closed="true" %}}
@@ -82,7 +82,7 @@ Se on aitoa, näytetarkkaa saumatonta toistoa. Evermusic purkaa ja esipuskuroi s
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi kuulen yhä tauon joidenkin kappaleiden välissä?" closed="true" %}}
-Varmista, että saumaton toisto on kytketty päälle kohdassa Asetukset > Äänisoitin > Saumaton toisto. Jos tauko jää yhä jäljelle, se voi olla sisäänrakennettu itse tallenteeseen (jotkin tiedostot sisältävät muutaman sekunnin aitoa hiljaisuutta kappaleen alussa tai lopussa). Saumaton toisto poistaa tauon, jonka soitin normaalisti lisäisi kappaleiden väliin; se ei voi poistaa hiljaisuutta, joka on osa äänitiedostoa.
+Varmista, että saumaton toisto on kytketty päälle kohdassa Asetukset > Äänisoitin > Katkeamaton toisto. Jos tauko jää yhä jäljelle, se voi olla sisäänrakennettu itse tallenteeseen (jotkin tiedostot sisältävät muutaman sekunnin aitoa hiljaisuutta kappaleen alussa tai lopussa). Saumaton toisto poistaa tauon, jonka soitin normaalisti lisäisi kappaleiden väliin; se ei voi poistaa hiljaisuutta, joka on osa äänitiedostoa.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko saumaton toisto FLAC- ja muiden häviöttömien tiedostojen kanssa?" closed="true" %}}

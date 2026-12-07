@@ -8,7 +8,7 @@ keywords: ["FLAC-spiller iPhone", "tapsfri musikkspiller", "hi-res lydspiller", 
 tags: ["FLAC-spiller", "Hi-Res lyd", "frakoblet avspilling", "skymusikk", "DSD-lyd", "Mac-apper", "iPhone-apper", "USB-lyd iOS", "musikkfilbehandler", "lyd-equalizer", "metadataredigerer", "MP3-spiller", "SMB-spiller", "Chromecast-musikk", "CarPlay musikkspiller", "multiformat-støtte", "musikkstrømming", "lydbibliotekbehandler"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC-avspilling, Skystrømming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Lyd-equalizer med forhåndsinnstillinger, Crossfade og gapless avspilling, M3U-spilleliste import/eksport, Tekstvisning, Lydbokmerker, Apple CarPlay, AirPlay og Chromecast, SMB/WebDAV/DLNA-støtte, USB-minnepinne avspilling, Last.fm-scrobbling, Innebygd taggredigerer"
+features: "Hi-Res FLAC/DSD/APE/ALAC-avspilling, Skystrømming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Lyd-equalizer med forhåndsinnstillinger, Gapless avspilling, M3U-spilleliste import/eksport, Tekstvisning, Lydbokmerker, Apple CarPlay, AirPlay og Chromecast, SMB/WebDAV/DLNA-støtte, USB-minnepinne avspilling, Last.fm-scrobbling, Innebygd taggredigerer"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,11 +116,11 @@ Komplett funksjonsoversikt
   {{< ls-feature-card title="Tapsfri og hi-res lyd" subtitle="Spill tapsfrie og hi-res formater som FLAC, ALAC, WAV, AIFF, APE, WV og DSF (DSD), pluss MP3, AAC, OGG og OPUS, med samplingsrater opp til 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker- og MOD-musikk" subtitle="Spill klassisk tracker- og modulmusikk naturlig, inkludert MOD-, XM-, IT- og S3M-formater fra chiptune- og demoscene-miljøet som de fleste spillere ikke kan åpne." icon="table" >}}
 
-  {{< ls-feature-card title="Lydmotorer" subtitle="Velg mellom tre avspillingsmotorer: standard systemmotor, en allsidig FFmpeg-motor, og den profesjonelle BASS™-motoren som låser opp effekter, DSP og visualiseringer." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Lydmotorer" subtitle="Velg mellom tre avspillingsmotorer: standard systemmotor, en allsidig FFmpeg-motor, og den profesjonelle BASS™-motoren som låser opp lydeffekter og DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Lydeffekter" subtitle="Form lyden i sanntid med romklang, delay, ekko, chorus, flanger, phaser, auto-wah, forvrengning, en kompressor og naturlig crossfeed for hodetelefoner." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP-kjede" subtitle="Bygg din egen signalkjede i sanntid av profesjonelle filtre og EQ-bånd, metning og en bit-crusher, pluss kreative prosessorer som tremolo og stereobredde." icon="chip" >}}
 
-  {{< ls-feature-card title="Lyd-equalizer" subtitle="Finjuster lyden med en flerbånds-equalizer, ferdiglagde sjangerforhåndsinnstillinger, manuell kontroll og forforsterkerforsterkning for å løfte stille spor uten forvrengning." icon="adjustments" >}}
+  {{< ls-feature-card title="Lydequalizer" subtitle="Finjuster lyden med en flerbånds-equalizer, ferdiglagde sjangerforhåndsinnstillinger, manuell kontroll og forforsterkerforsterkning for å løfte stille spor uten forvrengning." icon="adjustments" >}}
   {{< ls-feature-card title="Musikkvisualisering" subtitle="Se animerte fullskjermsvisualiseringer som reagerer live på musikken din, velg fra et stort bibliotek av forhåndsinnstillinger eller la dem veksle automatisk." icon="sparkles" >}}
   {{< ls-feature-card title="Avspillingskontroller" subtitle="Juster avspillingshastigheten uten å endre tonehøyden, lagre og gjenopprett køen og posisjonen din, og bruk søvntimer, tilfeldig avspilling, gjentakelse og bakgrunnsavspilling." icon="play" >}}
 
@@ -175,7 +175,7 @@ Intuitivt design
 
   {{< ls-design-feature-card 
     image="/products/flacbox/screenshots/2048x2732/2.png"  
-    title="Lyd-equalizer" 
+    title="Lydequalizer" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Tilpasset equalizer med forhåndsinnstillinger, bassforsterkning og forforsterker for bedre lyd." 
@@ -317,26 +317,26 @@ Du kan justere skannehastigheten for raskere lasting, selv om det kan øke energ
 Metadataleseren **endrer ikke** de originale lydfilene dine i skyen eller lokal lagring. Hvis du vil redigere tagger, bruk den innebygde taggredigereren fra filens alternativmeny.<br><br>
 
 Hvis bakgrunnssynkronisering er aktivert, vil metadataleseren fortsette å kjøre selv når appen er i bakgrunnen, men husk at iOS kan suspendere den hvis den bruker for mye energi.<br>
-For store biblioteker anbefales det å synkronisere metadata på skrivebordsversjonen og bruke funksjonen **sikkerhetskopiering og gjenoppretting av data** for å overføre den til mobilenheten din.<br><br>
+For store biblioteker anbefales det å synkronisere metadata på skrivebordsversjonen og bruke funksjonen **sikkerhetskopiering og gjenoppretting** for å overføre den til mobilenheten din.<br><br>
 
 Bruk handlingen **«Last inn metadata på nytt»** for å tvinge en full metadataoppdatering på tvers av biblioteket ditt.<br><br>
 
-**Online musikksynkronisering**<br>
+**Skanning av skylagring**<br>
 Online synkronisering lar deg legge til musikk fra skylagring i biblioteket ditt automatisk.<br>
-Gå til **Musikkbibliotekinnstillinger → Synkroniseringsmapper**, velg mappene som skal skannes, og appen vil finne og legge til støttede lydfiler.<br><br>
+Gå til **Innstillinger → Bibliotek → Skanning av skylagring → Skymapper**, velg mappene som skal skannes, og appen vil finne og legge til støttede lydfiler.<br><br>
 
-Online synkronisering fungerer **bare når appen er aktiv**, så det er best å la appen stå åpen, koblet til strøm, og aktivere **«Alltid aktiv skjerm»** i innstillingene for raskere synkronisering.<br>
+Online synkronisering fungerer **bare når appen er aktiv**, så det er best å la appen stå åpen, koblet til strøm, og aktivere **«Forhindre skjermlås»** i innstillingene for raskere synkronisering.<br>
 Du kan også gjøre dette på skrivebordet og deretter overføre biblioteket til mobil ved hjelp av sikkerhetskopiering og gjenoppretting.<br>
 Synkroniseringsfrekvensen kan konfigureres (f.eks. «umiddelbart» starter synkronisering hver gang appen åpnes).
 
-**Frakoblet musikksynkronisering**<br>  
+**Skanning av lokal lagring**<br>  
 Dette skanner alle mapper inne i appens **Dokumenter**-katalog og legger til støttede lokale filer i musikkbiblioteket.<br>
 Filer utenfor appens sandkasse (på grunn av iOS/macOS-sikkerhet) må legges til manuelt.<br>
 Kjør frakoblet synkronisering jevnlig for å holde biblioteket oppdatert med dine lokale filer.<br><br>
 
-**Frakoblede mapper**<br>  
+**Offline-mapper**<br>  
 Aktivering av frakoblet modus for et album, artist, sjanger, spilleliste eller ekstern mappe laster ned alle filer i den gruppen for frakoblet tilgang.<br>
-De lagres under seksjonen **Frakoblede mapper**.<br><br>
+De lagres under seksjonen **Offline-mapper**.<br><br>
 
 Nye filer lagt til i samme eksterne mappe vil automatisk bli lastet ned.<br>
 For å **synkronisere manuelt**, trykk på trepunktsmenyen og velg **«Synkroniser»**.<br><br>
@@ -358,14 +358,14 @@ Start Flacbox ved å trykke på ikonet på enhetens startskjerm.<br><br>
 
 **Koble til skytjenesten din**<br>
 • Åpne **Tilkoblinger**-fanen.<br>
-• Velg **Koble til en skytjeneste** fra menyen.<br>
+• Velg **Koble til skylagring** fra menyen.<br>
 • Velg ønsket skytjeneste fra listen.<br>
 • Skriv inn påloggingsinformasjonen din og trykk **Ferdig**.<br><br>
 
 **Importer filer på enheten din**<br>
 Du kan importere filer fra enheten din, en ekstern USB-minnepinne, en personlig datamaskin eller en NAS.<br>
 • Åpne **Lokale filer**-fanen.<br>
-• Trykk **Åpne filer...** eller **Åpne mapper...** fra menyen **Filer på denne enheten**.<br>
+• Trykk **Åpne filene...** eller **Åpne mappene...** fra menyen **Filer på denne enheten**.<br>
 • Velg filer eller mapper på enheten din.<br>
 • Trykk **Åpne** for å importere filer til appen.<br><br>
 
@@ -379,13 +379,13 @@ Du har to alternativer for å legge til musikk i Flacbox: manuell tillegging ell
 • For å gjøre spor tilgjengelige frakoblet, bruk den innebygde nedlastingsbehandleren eller aktiver frakoblet modus.<br><br>
 
 **Automatisk synkronisering**<br>
-• Gå til **Musikkbibliotekinnstillinger**.<br>
-• Velg **Synkroniseringsmapper** for å aktivere automatisk synkronisering.<br>
+• Gå til **Bibliotek**-innstillingene.<br>
+• Velg **Skanning av skylagring** for å aktivere automatisk synkronisering.<br>
 • Appen skanner valgte mapper, identifiserer lydfiler og integrerer dem i biblioteket ditt.<br><br>
 
 **Utforsk musikkbiblioteket ditt**<br>
 • Organisert etter kildetyper og musikktagger.<br>
-• Seksjoner: Online musikk, Frakoblet musikk, Lokale filer osv.<br>
+• Seksjoner: Nettfiler, Offline-musikk, Lokale filer osv.<br>
 • Kategorier: Sanger, Album, Artister, Sjangre, Komponister.<br>
 • Bruk **Søk** for å finne spor raskt.<br><br>
 
@@ -394,7 +394,7 @@ Du har to alternativer for å legge til musikk i Flacbox: manuell tillegging ell
 • Juster metadatasynkronisering, personalisering, albumomslagsinnstillinger, spillelister, nylige og favoritter.<br><br>
 
 **Nyt musikken din**<br>
-Når musikken din er organisert, bruk den øverste verktøylinjen for raske handlinger som **Søk**, **Spill alle**, **Tilfeldig avspilling** og **Fortsett avspilling**.<br><br>
+Når musikken din er organisert, bruk den øverste verktøylinjen for raske handlinger som **Søk**, **Spill av alt**, **Bland alle** og **Fortsett avspillingen**.<br><br>
 
 **Lær mer**<br>
 Utforsk veiledninger i appen eller besøk disse guidene:<br><br>
@@ -453,42 +453,42 @@ Full veiledning tilgjengelig her:<br>
 {{% ls-details title="Hvordan aktiverer jeg frakoblet modus i Flacbox?" closed="true" %}}
 - Koble til en skytjeneste:<br>
  • Gå til «Tilkoblinger»-fanen.<br>
- • Velg «Koble til en skytjeneste» og følg instruksjonene for å koble til ønsket tjeneste.<br><br>
+ • Velg «Koble til skylagring» og følg instruksjonene for å koble til ønsket tjeneste.<br><br>
 
 - Naviger til musikkmappe:<br>
  • Åpne den tilkoblede skytjenesten og finn musikkmappen din.<br><br>
 
 - Aktiver frakoblet modus:<br>
  • Trykk på «Flere handlinger»-knappen ved siden av mappenavnet.<br>
- • Velg «Aktiver frakoblet modus».<br><br>
+ • Velg «Aktiver offline-modus».<br><br>
 
 - Last ned innhold:<br>
- • Den valgte mappen og alt innholdet lastes ned til «Lokale filer» > «Frakoblede mapper».<br><br>
+ • Den valgte mappen og alt innholdet lastes ned til «Lokale filer» > «Offline-mapper».<br><br>
 
 - Automatiske oppdateringer:<br>
  • Appen vil kontinuerlig skanne etter endringer. Nye filer lagt til i den nettbaserte mappen vil automatisk bli lastet ned.<br><br>
 
 - Konfigurer skannetidsavbrudd:<br>
- • Gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Tidsintervall» for å stille inn skannefrekvensen.<br><br>
+ • Gå til «Innstillinger» > «Filbehandler» > «Synkroniseringsintervall for offline-mapper» for å stille inn skannefrekvensen.<br><br>
 
 - Manuell synkronisering:<br>
- • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Frakoblede mapper» > «Synkroniserte frakoblede mapper».<br>
+ • For å synkronisere manuelt, gå til «Innstillinger» > «Filbehandler» > «Offline-mapper» > «Synkroniserte offline-mapper».<br>
  • Trykk «Flere handlinger» og velg «Start synkronisering».<br><br>
 
 [Les mer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan spille lokalt nedlastet musikk på iPhone?" closed="true" %}}
-Når du har installert applikasjonen, åpne «Lokale filer»-skjermen og bla ned til seksjonen «Filer på denne iPhone». Derfra velger du «Åpne filer...» hvis du trenger å velge flere lydfiler, eller «Åpne mappe...» hvis du vil velge en musikkmappe. Appen vil skanne mappens innhold, og alle funnet lydfiler vil bli valgt. Naviger til musikkmappen din, trykk «Åpne» for å bekrefte valget ditt, og filene vil bli lagt til i spillerkøen. Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til applikasjonspakken.<br><br>
+Når du har installert applikasjonen, åpne «Lokale filer»-skjermen og bla ned til seksjonen «Filer på denne iPhone». Derfra velger du «Åpne filene...» hvis du trenger å velge flere lydfiler, eller «Åpne en mappe...» hvis du vil velge en musikkmappe. Appen vil skanne mappens innhold, og alle funnet lydfiler vil bli valgt. Naviger til musikkmappen din, trykk «Åpne» for å bekrefte valget ditt, og filene vil bli lagt til i spillerkøen. Disse filene spilles direkte fra den valgte plasseringen uten å bli kopiert til applikasjonspakken.<br><br>
 
 **Legge til en mappe i favoritter for rask tilgang**<br>
-Forenkle prosessen ved å legge til en mappe på enheten din i favorittene dine. På denne måten trenger du ikke gjenta trinnene hver gang du vil spille musikk. Åpne «Lokale filer»-skjermen, bla til «Hurtigtilgang»-seksjonen og trykk «Favoritter» for å åpne «Favorittfiler»-skjermen. Trykk på flere handlinger-knappen (tre prikker) øverst til høyre og velg «Legg til mappe». Naviger til ønsket mappe og trykk «Åpne» for å bekrefte. Mappen din vil bli lagt til i «Favorittfiler», noe som gir rask tilgang til musikken din.<br><br>
+Forenkle prosessen ved å legge til en mappe på enheten din i favorittene dine. På denne måten trenger du ikke gjenta trinnene hver gang du vil spille musikk. Åpne «Lokale filer»-skjermen, bla til «Rask tilgang»-seksjonen og trykk «Favoritter» for å åpne «Favorittfiler»-skjermen. Trykk på flere handlinger-knappen (tre prikker) øverst til høyre og velg «Legg til mappe». Naviger til ønsket mappe og trykk «Åpne» for å bekrefte. Mappen din vil bli lagt til i «Favorittfiler», noe som gir rask tilgang til musikken din.<br><br>
 
 **Importere lokale filer til musikkbiblioteket**<br>
-Hvis du foretrekker å organisere lokale filer i musikkbiblioteket ditt, åpne «Musikkbibliotek»-skjermen, trykk på trepunktsknappen øverst til høyre og velg «+ Legg til musikk». Velg menypunktet «Lokale filer», bla ned til seksjonen «Filer på denne iPhone» og trykk «Åpne filer...». Velg filene du vil legge til og trykk «Åpne» for å bekrefte. Appen vil skanne de valgte filene og legge dem til i musikkbiblioteket ditt, organisert etter metadata som artist, album og sjanger.<br><br>
+Hvis du foretrekker å organisere lokale filer i musikkbiblioteket ditt, åpne «Bibliotek»-skjermen, trykk på trepunktsknappen øverst til høyre og velg «+ Legg til musikk». Velg menypunktet «Lokale filer», bla ned til seksjonen «Filer på denne iPhone» og trykk «Åpne filene...». Velg filene du vil legge til og trykk «Åpne» for å bekrefte. Appen vil skanne de valgte filene og legge dem til i musikkbiblioteket ditt, organisert etter metadata som artist, album og sjanger.<br><br>
 
 **Legge til lokale filer i en spilleliste**<br>
-For å legge til lokale filer i en spilleliste, åpne «Spillelister»-skjermen og trykk på mer-knappen øverst til høyre. Velg «+ Ny spilleliste», skriv inn et navn for den nye spillelisten, og velg alternativet «Lokale filer» på neste skjerm. Bla ned til seksjonen «Filer på denne iPhone» og trykk «Åpne filer...». Velg lydfilene du vil legge til og trykk «Åpne» for å bekrefte. Filene vil bli lagt til i spillelisten din, der du kan endre sangrekkefølgen og utføre andre handlinger ved hjelp av mer-knappen.<br><br>
+For å legge til lokale filer i en spilleliste, åpne «Spillelister»-skjermen og trykk på mer-knappen øverst til høyre. Velg «+ Ny spilleliste», skriv inn et navn for den nye spillelisten, og velg alternativet «Lokale filer» på neste skjerm. Bla ned til seksjonen «Filer på denne iPhone» og trykk «Åpne filene...». Velg lydfilene du vil legge til og trykk «Åpne» for å bekrefte. Filene vil bli lagt til i spillelisten din, der du kan endre sangrekkefølgen og utføre andre handlinger ved hjelp av mer-knappen.<br><br>
 
 Med disse enkle trinnene kan du utnytte det fulle potensialet til iPhone og Mac som de ultimate plattformene for å nyte din kjære lokale musikksamling.<br><br>
 
@@ -496,7 +496,7 @@ Med disse enkle trinnene kan du utnytte det fulle potensialet til iPhone og Mac 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg gjenoppta en spilleliste der jeg slapp?" closed="true" %}}
-Først, sørg for at «Lagre lydspillerstatus» er aktivert i Innstillinger > Lydspiller > Generelt. Når du bytter til en annen spilleliste og kommer tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: «Søk», «Fortsett avspilling», «Spill alle» og «Tilfeldig avspilling». Trykk «Fortsett avspilling» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.
+Først, sørg for at «Lagre avspillingskø» og «Lagre avspillingsposisjon» er aktivert i Innstillinger > Lydavspiller > Generelt. Når du bytter til en annen spilleliste og kommer tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: «Søk», «Fortsett avspillingen», «Spill av alt» og «Bland alle». Trykk «Fortsett avspillingen» for å gjenoppta spillelisten fra sist lagrede tilstand og medieposisjon.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan vise sangtekster i Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Du kan vise innebygde sangtekster for spor i appen ved å **følge disse trinnen
 1. Start avspilling av en lydfil ved å trykke på den.<br>
 2. Åpne fullskjerms lydspilleren.<br>
 3. Trykk på «Flere handlinger»-knappen øverst til høyre for å se menyen for flere handlinger.<br>
-4. Velg menypunktet «Vis kommentarer».<br>
+4. Velg menypunktet «Tekst».<br>
 5. På sporkommentarskjermen har du tre moduser som du kan bytte mellom ved å sveipe til høyre: Kommentarer, Innebygde sangtekster og LRC-fil.<br><br>
 
 **Moduser**:<br>
@@ -518,14 +518,14 @@ Du kan vise innebygde sangtekster for spor i appen ved å **følge disse trinnen
 {{% ls-details title="Hvordan overfører jeg musikk til Flacbox fra datamaskinen min?" closed="true" %}}
 Du kan koble datamaskinen eller personlig NAS ved hjelp av SMB-, WebDAV- eller DLNA-protokoller. Alternativt kan du bruke iTunes Fildeling for å overføre musikk.<br><br>
 
-For å koble til en datamaskin ved hjelp av SMB-protokollen, trykk «Koble til en skytjeneste» → SMB. Skriv inn datamaskinens IP-adresse og navnet på den delte mappen i URL-feltet med formatet smb://datamaskin-ip-adresse/delt-mappenavn, skriv inn brukernavn og passord og trykk «Ferdig». Hvis tilkoblingen er vellykket, vil du se tilkoblet lagring i «Skytjenester»-seksjonen.<br><br>
+For å koble til en datamaskin ved hjelp av SMB-protokollen, trykk «Koble til skylagring» → SMB. Skriv inn datamaskinens IP-adresse og navnet på den delte mappen i URL-feltet med formatet smb://datamaskin-ip-adresse/delt-mappenavn, skriv inn brukernavn og passord og trykk «Ferdig». Hvis tilkoblingen er vellykket, vil du se tilkoblet lagring i «Skylagring»-seksjonen.<br><br>
 
 En fullstendig veiledning er tilgjengelig her:<br>
 [Overfør filene dine fra datamaskinen til iPhone ved hjelp av SMB-protokollen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 For WebDAV-protokollen er alle trinn de samme bortsett fra URL-feltet. URL-en skal ha formatet http://servernavn eller https://servernavn hvis serveren støtter SSL.<br><br>
 
-Wi-Fi Drive er en populær teknologi som lar deg overføre filer fra datamaskinen til en iOS-enhet trådløst ved hjelp av en nettleser. For å bruke denne funksjonen må enheten og datamaskinen være koblet til samme Wi-Fi-nettverk. Åpne «Tilkoblinger» → «Datamaskin» → «Koble til via Wi-Fi» og aktiver serveren. Deretter åpner du en nettleser og skriver inn URL-en fra applikasjonen. Du kan dra og slippe filer fra datamaskinen til den åpnede nettsiden, og de vil vises på enheten.<br>
+Wi-Fi Drive er en populær teknologi som lar deg overføre filer fra datamaskinen til en iOS-enhet trådløst ved hjelp av en nettleser. For å bruke denne funksjonen må enheten og datamaskinen være koblet til samme Wi-Fi-nettverk. Åpne «Tilkoblinger» → «Datamaskin» → «Koble til med Wi-Fi» og aktiver serveren. Deretter åpner du en nettleser og skriver inn URL-en fra applikasjonen. Du kan dra og slippe filer fra datamaskinen til den åpnede nettsiden, og de vil vises på enheten.<br>
 Mer detaljert veiledning tilgjengelig her:<br>
 [Hvordan overføre filer trådløst fra en datamaskin til en iPhone ved hjelp av WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -551,8 +551,8 @@ Når du har lagt til en nettverkskonto, kan du laste ned musikken din fra skyen.
 
 **For å aktivere frakoblet modus for Artist/Spilleliste/Album/Sjanger**<br>
 – Åpne Artister/Album/Spillelister/Sjanger-skjermen<br>
-– Trykk på «Frakoblet modus»-avmerkingsboksen<br>
-– Frakoblet Artist/Album/Spilleliste/Sjanger vil vises i «Frakoblet musikk»-seksjonen i musikkbiblioteket<br><br>
+– Trykk på «Offline-modus»-avmerkingsboksen<br>
+– Frakoblet Artist/Album/Spilleliste/Sjanger vil vises i «Offline-musikk»-seksjonen i musikkbiblioteket<br><br>
 
 Mer detaljert instruksjon om frakoblet modus tilgjengelig her:<br>
 [Spill frakoblet musikk i Evermusic og Flacbox: Last ned og synkroniser fra sky til lokale filer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -576,11 +576,11 @@ Ja, Flacbox kan brukes som en kraftig lydbokspiller.<br><br>
 • For **skyfiler**, koble til tjenester som iCloud Drive, Google Drive, Dropbox og andre inne i Flacbox-appen for å få tilgang til lydbøkene dine eksternt.<br><br>
 
 **Avspillingsfunksjoner**<br>
-• Naviger til lydbøkene dine via **Musikkbibliotek** eller **Lokale filer**.<br>
+• Naviger til lydbøkene dine via **Bibliotek** eller **Lokale filer**.<br>
 • Flacbox støtter **spill, pause, hopp** og **justerbar avspillingshastighet**.<br>
-• Du kan aktivere **Hopptid**-knapper i innstillingene for rask navigering.<br>
+• Du kan aktivere knappene **Hopp fremover** og **Hopp bakover** i innstillingene for rask navigering.<br>
 • Opprett **lydbokmerker** for å lagre posisjonen din.<br>
-• Bruk **Fortsett avspilling** for å gjenoppta der du slapp.<br><br>
+• Bruk **Fortsett avspillingen** for å gjenoppta der du slapp.<br><br>
 
 **Organisering og frakoblet tilgang**<br>
 • Organiser lydbøker i spillelister etter **sjanger**, **forfatter** eller **serie**.<br>
@@ -599,13 +599,13 @@ Flacbox tilbyr en fullstendig løsning for lydbokentusiaster på iPhone, iPad og
 Ja, Flacbox støtter NAS-tilkoblinger ved hjelp av **SMB**-, **WebDAV**- og **DLNA**-protokoller.<br><br>
 
 **For å koble til en NAS ved hjelp av SMB-protokollen:**<br>
-• Trykk **«Koble til en skytjeneste» → SMB**.<br>
+• Trykk **«Koble til skylagring» → SMB**.<br>
 • Skriv inn NAS-serverens IP-adresse og det delte mappenavnet i dette formatet: `smb://din-ip/delt-mappe`<br>
 • Velg protokollversjon: **Auto**, **SMB1** eller **SMB2**.<br>
 • Skriv inn brukernavn og passord (hvis nødvendig).<br>
 • Trykk **«Ferdig»**.<br><br>
 
-Hvis tilkoblingen er vellykket, vil du se NAS-en din i **Skytjenester**-seksjonen.<br>
+Hvis tilkoblingen er vellykket, vil du se NAS-en din i **Skylagring**-seksjonen.<br>
 [Les fullstendig veiledning](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **For å koble til via WebDAV-protokollen:**<br>
@@ -632,14 +632,14 @@ Hvis tilkoblingen er vellykket, vil du se NAS-en din i **Skytjenester**-seksjone
 
 **Koble til skytjenesten din**<br>
 • Åpne **Tilkoblinger**-fanen.<br>
-• Velg **Koble til en skytjeneste** fra menyen.<br>
+• Velg **Koble til skylagring** fra menyen.<br>
 • Velg ønsket skytjeneste fra listen.<br>
 • Skriv inn påloggingsinformasjonen din og trykk **Ferdig**.<br><br>
 
 **Importer filer på enheten din**<br>
 Du kan importere filer fra enheten din, en USB-minnepinne, en datamaskin eller en NAS.<br>
 • Åpne **Lokale filer**-fanen.<br>
-• Trykk **Åpne filer...** eller **Åpne mapper...** fra menyen **Filer på denne enheten**.<br>
+• Trykk **Åpne filene...** eller **Åpne mappene...** fra menyen **Filer på denne enheten**.<br>
 • Velg filer eller mapper på enheten din.<br>
 • Trykk **Åpne** for å importere filer til appen.<br><br>
 
@@ -650,11 +650,11 @@ Du kan legge til musikk manuelt eller automatisk ved hjelp av synkroniseringsmap
 • Trykk på menypunktet **Legg til musikk**.<br>
 • Velg mapper eller filer fra tilkoblede skytjenester eller enheten din.<br>
 • Flacbox oppretter lenker til sporene dine uten å kopiere dem.<br>
-• For å gjøre spor tilgjengelige frakoblet, bruk nedlastingsbehandleren eller aktiver **Frakoblet modus**.<br><br>
+• For å gjøre spor tilgjengelige frakoblet, bruk nedlastingsbehandleren eller aktiver **Offline-modus**.<br><br>
 
 **Automatisk synkronisering**<br>
-• Åpne **Musikkbibliotekinnstillinger**.<br>
-• Velg **Synkroniseringsmapper** for å aktivere automatisk synkronisering.<br>
+• Åpne **Bibliotek**-innstillingene.<br>
+• Velg **Skanning av skylagring** for å aktivere automatisk synkronisering.<br>
 • Appen skanner valgte mapper og legger til støttede lydfiler i biblioteket ditt.<br><br>
 
 **Utforsk musikkbiblioteket ditt**<br>
@@ -681,7 +681,7 @@ Utforsk disse veiledningene for mer hjelp:<br><br>
 
 **Trådløs overføring ved hjelp av en nettleser**<br>
 1. Start appen: Åpne Flacbox.<br>
-2. Koble til via Wi-Fi: Gå til «Tilkoblinger» → «Datamaskin» → «Koble til via Wi-Fi».<br>
+2. Koble til via Wi-Fi: Gå til «Tilkoblinger» → «Datamaskin» → «Koble til med Wi-Fi».<br>
 3. (Valgfritt) Legg til sikkerhet: Skriv inn brukernavn og passord hvis nødvendig.<br>
 4. Start Wi-Fi Drive: Trykk «Start Wi-Fi Drive» og kopier den oppgitte URL-en.<br>
 5. Åpne en nettleser (Safari, Chrome, Opera, Firefox osv.) og skriv inn URL-en.<br>

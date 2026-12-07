@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tóm tắt:** [Everdisk](/products/everdisk) là ứng dụng mới của chúng tôi, biến **iPhone hoặc iPad của bạn thành ổ đĩa không dây**, và cũng là trung tâm kết nối với các thiết bị khác của bạn. Nhấn **Start** và Everdisk chạy **bốn máy chủ cùng lúc**: **DLNA** cho smart TV và trình phát media, **HTTP** cho mọi trình duyệt web, **WebDAV** cho Finder, Windows và Linux, và **FTP** cho các ứng dụng tập tin. Mỗi thiết bị kết nối theo cách nó thích. Chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, phát lên TV không cần cáp, gắn thiết bị của bạn làm ổ đĩa mạng, hoặc di chuyển tập tin qua **cáp USB** khi không có Wi-Fi. Everdisk cũng kết nối ra ngoài đến các máy chủ **DLNA, WebDAV, FTP và SFTP**, có sẵn **trình quản lý tập tin** với nén và giải nén, và có thể **quét tài liệu thành PDF**, **đánh dấu và ký PDF**, cùng một **bộ công cụ PDF** đầy đủ. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Mọi thứ đều nằm trong mạng nội bộ của bạn. Tải miễn phí, với tùy chọn mua Premium Lifetime một lần.
+**Tóm tắt:** [Everdisk](/products/everdisk) là ứng dụng mới của chúng tôi, biến **iPhone hoặc iPad của bạn thành ổ đĩa không dây**, và cũng là trung tâm kết nối với các thiết bị khác của bạn. Nhấn **BẬT** và Everdisk chạy **bốn máy chủ cùng lúc**: **DLNA** cho smart TV và trình phát media, **HTTP** cho mọi trình duyệt web, **WebDAV** cho Finder, Windows và Linux, và **FTP** cho các ứng dụng tập tin. Mỗi thiết bị kết nối theo cách nó thích. Chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, phát lên TV không cần cáp, gắn thiết bị của bạn làm ổ đĩa mạng, hoặc di chuyển tập tin qua **cáp USB** khi không có Wi-Fi. Everdisk cũng kết nối ra ngoài đến các máy chủ **DLNA, WebDAV, FTP và SFTP**, có sẵn **trình quản lý tập tin** với nén và giải nén, và có thể **quét tài liệu thành PDF**, **đánh dấu và ký PDF**, cùng một **bộ công cụ PDF** đầy đủ. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Mọi thứ đều nằm trong mạng nội bộ của bạn. Tải miễn phí, với tùy chọn mua Premium Lifetime một lần.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 Chúng tôi rất vui giới thiệu một ứng dụng mới: **[Everdisk](/products/everdisk)**.
 
-Everdisk biến **iPhone hoặc iPad của bạn thành ổ đĩa không dây**, và cũng là trung tâm kết nối với các thiết bị khác của bạn. Chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, duyệt và phát từ các máy chủ khác, và quản lý mọi thứ ngay trên thiết bị của bạn. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Bạn chỉ cần nhấn Start và mọi thứ đã sẵn sàng.
+Everdisk biến **iPhone hoặc iPad của bạn thành ổ đĩa không dây**, và cũng là trung tâm kết nối với các thiết bị khác của bạn. Chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, duyệt và phát từ các máy chủ khác, và quản lý mọi thứ ngay trên thiết bị của bạn. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Bạn chỉ cần nhấn BẬT và mọi thứ đã sẵn sàng.
 
 Ý tưởng rất đơn giản. Chiếc điện thoại trong túi bạn đã chứa ảnh, video, nhạc và tài liệu của bạn. Vậy tại sao việc chuyển chúng sang TV, laptop hay điện thoại khác lại cần tài khoản đám mây, đồng bộ iTunes, hay một sợi cáp mà bạn chẳng bao giờ tìm thấy? Everdisk bỏ hết tất cả những thứ đó. Nó chia sẻ những gì đã có sẵn trên thiết bị của bạn, qua chính mạng mà bạn đang dùng.
 
@@ -37,13 +37,13 @@ Cốt lõi của Everdisk là nó chạy **bốn máy chủ cùng một lúc**, 
 - **WebDAV** làm cho thiết bị của bạn hiển thị như một ổ đĩa mạng thông thường trong Mac Finder, Windows hoặc Linux, để bạn có thể kéo tập tin theo cả hai chiều.
 - **FTP** hoạt động với các ứng dụng tập tin và người dùng chuyên sâu thích một ứng dụng khách cổ điển.
 
-Nhấn **Start** một lần và cả bốn đều hoạt động. Một smart TV, một MacBook, chiếc điện thoại Android của bạn bè trong trình duyệt, và một ứng dụng tập tin đều có thể kết nối cùng một thiết bị cùng một lúc.
+Nhấn **BẬT** một lần và cả bốn đều hoạt động. Một smart TV, một MacBook, chiếc điện thoại Android của bạn bè trong trình duyệt, và một ứng dụng tập tin đều có thể kết nối cùng một thiết bị cùng một lúc.
 
 ## Xem trên TV của bạn
 
 Phát ảnh, video và nhạc thẳng đến **smart TV và trình phát media qua DLNA**. Thư viện của bạn tự hiển thị trên TV, kèm **ảnh thu nhỏ xem trước**, để bạn có thể thưởng thức trên màn hình lớn mà không cần cáp và không cần ứng dụng bổ sung.
 
-Đặt thiết bị của bạn và TV trên cùng một mạng Wi-Fi, nhấn Start, và điện thoại của bạn xuất hiện trong danh sách máy chủ media của TV. Mở nó ra và ảnh cùng video của bạn đã có ngay trên màn hình lớn. Một cách không cần cáp để trình chiếu album kỳ nghỉ hay phát một bộ phim trong phòng khách.
+Đặt thiết bị của bạn và TV trên cùng một mạng Wi-Fi, nhấn BẬT, và điện thoại của bạn xuất hiện trong danh sách máy chủ media của TV. Mở nó ra và ảnh cùng video của bạn đã có ngay trên màn hình lớn. Một cách không cần cáp để trình chiếu album kỳ nghỉ hay phát một bộ phim trong phòng khách.
 
 ## Mở trong bất kỳ trình duyệt web nào
 
@@ -87,7 +87,7 @@ Bên cạnh đó, Everdisk có một bộ **Công cụ PDF** đầy đủ:
 - **Nhận dạng văn bản (OCR)** biến một bản quét thành PDF có thể tìm kiếm, hoặc xuất văn bản ra một tập tin `.txt`.
 - **Mật khẩu** đặt, thay đổi hoặc xóa mật khẩu cần để mở một PDF.
 - **Quyền** cho biết PDF cho phép những gì (in, sao chép, và nhiều hơn nữa).
-- **Chỉnh sửa siêu dữ liệu** thay đổi hoặc xóa tiêu đề, tác giả, từ khóa và thông tin tài liệu khác.
+- **Sửa siêu dữ liệu** thay đổi hoặc xóa tiêu đề, tác giả, từ khóa và thông tin tài liệu khác.
 - **Làm phẳng** ghi chú thích và các mục nhập biểu mẫu vào trang để chúng không thể bị thay đổi.
 
 ## Phát ngay trong ứng dụng
@@ -134,7 +134,7 @@ Nếu bạn thích ứng dụng, vui lòng để lại đánh giá trên App Sto
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Everdisk là gì?" closed="true" %}}
-Everdisk là một ứng dụng mới biến iPhone hoặc iPad của bạn thành ổ đĩa không dây và trung tâm kết nối với các thiết bị khác của bạn. Bạn có thể chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, duyệt và phát từ các máy chủ khác, và quản lý mọi thứ ngay trên thiết bị của bạn. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Bạn chỉ cần nhấn Start và mọi thứ đã sẵn sàng. Ứng dụng chạy bốn máy chủ cùng một lúc: DLNA cho smart TV và trình phát media, HTTP cho mọi trình duyệt web, WebDAV cho Finder, Windows và Linux, và FTP cho các ứng dụng tập tin và người dùng chuyên sâu.
+Everdisk là một ứng dụng mới biến iPhone hoặc iPad của bạn thành ổ đĩa không dây và trung tâm kết nối với các thiết bị khác của bạn. Bạn có thể chia sẻ tập tin, ảnh, video và nhạc với bất cứ thứ gì trong mạng của bạn, duyệt và phát từ các máy chủ khác, và quản lý mọi thứ ngay trên thiết bị của bạn. Không tài khoản, không đám mây và không cần cài thêm ứng dụng ở phía bên kia. Bạn chỉ cần nhấn BẬT và mọi thứ đã sẵn sàng. Ứng dụng chạy bốn máy chủ cùng một lúc: DLNA cho smart TV và trình phát media, HTTP cho mọi trình duyệt web, WebDAV cho Finder, Windows và Linux, và FTP cho các ứng dụng tập tin và người dùng chuyên sâu.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk có giá bao nhiêu?" closed="true" %}}
@@ -146,7 +146,7 @@ Không. Đó chính là điểm cốt lõi. Thiết bị kia kết nối bằng 
 {{% /ls-details %}}
 
 {{% ls-details title="Làm sao để phát ảnh và video lên TV của tôi?" closed="true" %}}
-Đặt TV hoặc trình phát media của bạn và thiết bị của bạn trên cùng một mạng Wi-Fi, rồi nhấn Start trong Everdisk với ảnh, video hoặc nhạc đã được chia sẻ. Thiết bị của bạn tự xuất hiện trong danh sách máy chủ media của TV, kèm ảnh thu nhỏ xem trước. Mở nó trên TV và thưởng thức thư viện của bạn trên màn hình lớn. Không cần cáp và không cần ứng dụng bổ sung.
+Đặt TV hoặc trình phát media của bạn và thiết bị của bạn trên cùng một mạng Wi-Fi, rồi nhấn BẬT trong Everdisk với ảnh, video hoặc nhạc đã được chia sẻ. Thiết bị của bạn tự xuất hiện trong danh sách máy chủ media của TV, kèm ảnh thu nhỏ xem trước. Mở nó trên TV và thưởng thức thư viện của bạn trên màn hình lớn. Không cần cáp và không cần ứng dụng bổ sung.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm sao để kết nối Everdisk từ Mac hoặc PC của tôi?" closed="true" %}}

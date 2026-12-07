@@ -20,7 +20,7 @@ Om te beginnen met het toevoegen van opmerkingen, gebruik je eenvoudig de ingebo
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Selecteer uit de beschikbare opties het menu-item «Audio-tags bewerken».
+Selecteer uit de beschikbare opties het menu-item «Audiotags bewerken».
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Til je opmerkingen naar het volgende niveau door tijdmarkeringen in te voegen. M
 Zodra je je opmerkingen hebt opgesteld en tijdmarkeringen hebt toegevoegd, past een eenvoudige tik op «Opslaan» de wijzigingen naadloos toe. Je opmerkingen zijn nu geïntegreerd in de metadata van de track, klaar om je luisterervaring te verbeteren.
 
 ## Hoe opmerkingen bekijken
-Evermusic en Flacbox maken het moeiteloos om je opmerkingen te openen en ervan te genieten terwijl je naar muziek luistert. Tik op het spelerscherm op de knop met drie puntjes in de rechterbovenhoek (in Modern stijl) en kies «Opmerkingen» uit het menu. Er verschijnt een volledig scherm «Opmerkingen» dat je opmerkingen op een visueel aantrekkelijke en georganiseerde manier presenteert.
+Evermusic en Flacbox maken het moeiteloos om je opmerkingen te openen en ervan te genieten terwijl je naar muziek luistert. Tik op het spelerscherm op de knop met drie puntjes in de rechterbovenhoek (in Modern stijl) en kies «Songteksten» uit het menu. Er verschijnt een volledig scherm «Opmerkingen» dat je opmerkingen op een visueel aantrekkelijke en georganiseerde manier presenteert.
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Als je getimede opmerkingen hebt toegevoegd, zie hoe de app ze intelligent marke
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## De knop «Opmerkingen» activeren
-Voor degenen die deze functie vaak gebruiken, bieden Evermusic en Flacbox een handiger manier om deze te activeren. Tik op het spelerscherm op de knop met drie puntjes rechtsboven en selecteer «Instellingen». Kies op het scherm «Instellingen audiospeler» de optie «Personalisatie».
+## De knop «Songteksten» activeren
+Voor degenen die deze functie vaak gebruiken, bieden Evermusic en Flacbox een handiger manier om deze te activeren. Tik op het spelerscherm op de knop met drie puntjes rechtsboven en selecteer «Instellingen». Kies op het scherm «Instellingen» de optie «Personalisatie».
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Scroll naar beneden naar de sectie «Knoppen op het hoofdscherm». Zet een vinkje naast «Opmerkingen» om deze functie naadloos in je hoofdscherm te integreren.
+Scroll naar beneden naar de sectie «Acties op het hoofdscherm». Zet een vinkje naast «Songteksten» om deze functie naadloos in je hoofdscherm te integreren.
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Schakelen tussen modi
-Tik nu op het spelerscherm op de knop «Weergavemodus» onderaan het scherm naast het «Equalizer»-pictogram om te schakelen tussen de modi «Wachtrij audiospeler», «Opmerkingen» en «Artwork». Deze aanpassing voegt een extra laag personalisatie toe aan je muziekverkenning.
+Tik nu op het spelerscherm op de knop «Weergavemodus» onderaan het scherm naast het «Equalizer»-pictogram om te schakelen tussen de modi «Wachtrij audiospeler», «Songteksten» en «Artwork». Deze aanpassing voegt een extra laag personalisatie toe aan je muziekverkenning.
 
 ![Afbeelding](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

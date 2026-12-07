@@ -44,7 +44,7 @@ Seuraa näitä vaiheita yhdistääksesi WD My Cloud Homen Evermusiciin:
    Pyyhkäise esittely-/tutorialisivujen läpi kunnes saavut viimeiseen asennusnäyttöön.
 
 4. **Yhdistä pilvitallennustilaan**  
-   Avaa **Yhteydet**, napauta **Yhdistä pilvitallennustilaan**, napauta **WD My Cloud Home** saatavilla olevien pilvitallennuspalvelujen luettelosta.
+   Avaa **Yhteydet**, napauta **Yhdistä pilvitallennus**, napauta **WD My Cloud Home** saatavilla olevien pilvitallennuspalvelujen luettelosta.
 
 5. **Syötä tunnistetietosi**  
    Kirjaudu sisään tunnistetiedoilla, jotka loit rekisteröidessäsi WD My Cloud Home -laitteesi osoitteessa [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Sinulla on täysi hallinta tiedostoihisi, kyky muokata tunnisteita, muuttaa tois
 
 ## Kuinka toistaa musiikkia iPhonella WD MyCloud EX2 Ultrasta, WD MyCloud Mirrorista tai mistä tahansa muusta WD MyCloud -tallennustilasta
 
-Kun lisäät yhteyden sovelluksessa kohdasta **Yhteydet > Yhdistä pilvipalvelu > My Cloud Home**, se on suunniteltu tukemaan virallisesti WD MyCloud Home -laitteita.
+Kun lisäät yhteyden sovelluksessa kohdasta **Yhteydet > Yhdistä pilvitallennus > My Cloud Home**, se on suunniteltu tukemaan virallisesti WD MyCloud Home -laitteita.
 
 Jos olet kuitenkin onnistunut yhdistämään WD MyCloud EX2 Ultran, WD MyCloud Mirrorin tai minkä tahansa muun WD MyCloud -tallennustilan, tässä on vaihtoehtoinen ratkaisu, joka auttaa sinua käyttämään sitä.
 
@@ -73,7 +73,7 @@ Käytä Evermusicin tiedostonhallintaa lähettääksesi kappaleesi tähän kansi
 
 **Vaiheet:**
 
-1. **Yhdistä WD MyCloud -tallennustilaan:** Siirry kohtaan *Yhteydet > Yhdistä pilvipalvelu > My Cloud Home*.
+1. **Yhdistä WD MyCloud -tallennustilaan:** Siirry kohtaan *Yhteydet > Yhdistä pilvitallennus > My Cloud Home*.
 2. **Luo kansio:** Yhdistetyssä pilvipalvelussa (näkyy vain sovelluksessa).
 3. **Lataa musiikkitiedostot:** Lataa paikalliset äänitiedostosi laitteestasi tähän kansioon.
 4. **Poista paikalliset tiedostot:** Lataamisen jälkeen poista alkuperäiset laitteestasi tarvittaessa.

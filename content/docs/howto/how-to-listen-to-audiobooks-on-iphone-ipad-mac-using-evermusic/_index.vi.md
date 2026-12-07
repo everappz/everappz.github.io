@@ -44,7 +44,7 @@ Nếu sách nói của bạn được lưu trữ trong dịch vụ đám mây nh
 
 Với Evermusic đã sẵn sàng, đã đến lúc bắt đầu nghe sách nói:
 
-1. Nhấn vào tab "Thư viện Nhạc" hoặc "Tệp Cục Bộ" trong Evermusic.
+1. Nhấn vào tab "Thư viện" hoặc "Tệp Cục Bộ" trong Evermusic.
 2. Điều hướng đến thư mục hoặc vị trí nơi sách nói được lưu trữ.
 3. Duyệt qua các tệp sách nói và chọn tệp bạn muốn bắt đầu nghe.
 
@@ -58,7 +58,7 @@ Evermusic cung cấp các điều khiển phát lại trực quan cho sách nói
 
 **Tua Tiến/Tua Lùi:** Sử dụng các nút tua để di chuyển tiến hoặc lùi trong sách nói.
 
-**Nút tua theo thời gian:** Bạn cũng có thể kích hoạt nút Tua Theo Thời Gian bằng cách vào Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Nút trên Màn Hình Chính > Tua Theo Thời Gian. Cấu hình khoảng thời gian tua trong Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Nút Tua Theo Thời Gian > Khoảng Thời Gian. Để bật nút Tua Theo Thời Gian trên màn hình khóa, vào Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Nút trên Màn Hình Khóa > Tua Theo Thời Gian.
+**Nút tua theo thời gian:** Bạn cũng có thể kích hoạt nút Tua Theo Thời Gian bằng cách vào Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Hành động trên màn hình chính > Tua lùi / Tua tới. Cấu hình khoảng thời gian tua trong Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Tua lùi / Tua tới > Khoảng thời gian. Để bật nút Tua Theo Thời Gian trên màn hình khóa, vào Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Điều khiển phát lại trên màn hình khóa > Tua lùi / Tua tới.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="màn hình tốc độ phát" caption="Điều chỉnh tốc độ phát trong Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic cho phép bạn điều khiển tốc độ phát, cho phép nghe theo
 
 ## Bước 6: Điều Chỉnh Các Điều Khiển Phát Lại
 
-Evermusic cho phép bạn tùy chỉnh các điều khiển phát lại trong cài đặt ứng dụng. Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Nút trên Màn Hình Chính và Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Nút trên Màn Hình Khóa
+Evermusic cho phép bạn tùy chỉnh các điều khiển phát lại trong cài đặt ứng dụng. Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Hành động trên màn hình chính và Cài đặt > Trình Phát Âm Thanh > Cá nhân hóa > Điều khiển phát lại trên màn hình khóa
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="màn hình cá nhân hóa trình phát âm thanh" caption="Tùy chỉnh các nút điều khiển phát lại" width="400" >}}
 
@@ -79,40 +79,40 @@ Evermusic cung cấp tính năng tiện lợi cho phép bạn tạo đánh dấu
 Đây là cách tạo đánh dấu trang âm thanh trong Evermusic:
 
 1. Mở màn hình trình phát âm thanh trong Evermusic bằng cách chọn bài hát bạn muốn tạo đánh dấu.
-2. Nhấn nút "Thêm hành động", thường được biểu thị bằng ba chấm, sau đó chọn mục menu "Đánh dấu trang".
+2. Nhấn nút "Thêm hành động", thường được biểu thị bằng ba chấm, sau đó chọn mục menu "Dấu trang".
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_093fee004f344a08bcd96a8264312420~mv2.jpeg" alt="màn hình tùy chọn trình phát âm thanh" caption="Truy cập đánh dấu trang từ Thêm hành động" width="400" >}}
 
-3. Trên màn hình tiếp theo, bạn sẽ thấy điều khiển phân đoạn trong thanh điều hướng. Điều khiển này cho phép bạn chuyển đổi giữa đánh dấu trang âm thanh cho bài hát hiện tại và tất cả bài hát trong thư viện. Để tạo đánh dấu trang âm thanh mới, nhấn "Thêm đánh dấu".
+3. Trên màn hình tiếp theo, bạn sẽ thấy điều khiển phân đoạn trong thanh điều hướng. Điều khiển này cho phép bạn chuyển đổi giữa đánh dấu trang âm thanh cho bài hát hiện tại và tất cả bài hát trong thư viện. Để tạo đánh dấu trang âm thanh mới, nhấn "Thêm dấu trang".
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="màn hình đánh dấu trang âm thanh" caption="Quản lý và xem đánh dấu trang âm thanh" width="400" >}}
 
-4. Trên màn hình tiếp theo, bạn có thể đặt tiêu đề cho đánh dấu và chọn thời điểm cụ thể trong bản âm thanh nơi bạn muốn đặt đánh dấu. Sau khi điền xong thông tin, nhấn "Hoàn tất" để lưu đánh dấu.
+4. Trên màn hình tiếp theo, bạn có thể đặt tiêu đề cho đánh dấu và chọn thời điểm cụ thể trong bản âm thanh nơi bạn muốn đặt đánh dấu. Sau khi điền xong thông tin, nhấn "Xong" để lưu đánh dấu.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="màn hình chỉnh sửa đánh dấu" caption="Đặt tiêu đề và vị trí đánh dấu" width="400" >}}
 
-5. Nếu bạn cần chỉnh sửa hoặc quản lý các đánh dấu đã tạo, nhấn nút "Sửa" ở góc trên bên phải. Từ đây, bạn có thể xóa hoặc sắp xếp lại các đánh dấu theo nhu cầu. Sau khi thực hiện thay đổi, nhấn "Hoàn tất" để áp dụng.
+5. Nếu bạn cần chỉnh sửa hoặc quản lý các đánh dấu đã tạo, nhấn nút "Sửa" ở góc trên bên phải. Từ đây, bạn có thể xóa hoặc sắp xếp lại các đánh dấu theo nhu cầu. Sau khi thực hiện thay đổi, nhấn "Xong" để áp dụng.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="màn hình di chuyển đánh dấu" caption="Chỉnh sửa và sắp xếp lại đánh dấu" width="400" >}}
 
 ## Bước 8: Tiếp Tục Phát
 
-Evermusic cũng cung cấp tính năng "Tiếp Tục Phát" tiện lợi, lưu tiến trình nghe giữa các lần khởi chạy ứng dụng. Tính năng này cho phép bạn dễ dàng tiếp tục từ nơi bạn đã dừng chỉ với một lần nhấn. Trước khi sử dụng tính năng này, hãy đảm bảo nó đã được bật trong cài đặt ứng dụng.
+Evermusic cũng cung cấp tính năng "Tiếp tục phát lại" tiện lợi, lưu tiến trình nghe giữa các lần khởi chạy ứng dụng. Tính năng này cho phép bạn dễ dàng tiếp tục từ nơi bạn đã dừng chỉ với một lần nhấn. Trước khi sử dụng tính năng này, hãy đảm bảo nó đã được bật trong cài đặt ứng dụng.
 
 Đây là cách thực hiện:
 
-1. Mở Evermusic và điều hướng đến cài đặt bằng cách vào "Trình Phát Âm Thanh" > "Chung chung".
-2. Tìm các tùy chọn "Lưu Vị Trí Phát" và "Lưu Trạng Thái Trình Phát Âm Thanh".
+1. Mở Evermusic và điều hướng đến cài đặt bằng cách vào "Trình Phát Âm Thanh" > "Chung".
+2. Tìm các tùy chọn "Lưu vị trí phát lại" và "Lưu hàng đợi phát lại".
 
-**Lưu Vị Trí Phát:** Tùy chọn này lưu tiến trình phát cho từng tệp riêng lẻ và hiển thị tiến trình này trên màn hình chính.
+**Lưu vị trí phát lại:** Tùy chọn này lưu tiến trình phát cho từng tệp riêng lẻ và hiển thị tiến trình này trên màn hình chính.
 
-**Lưu Trạng Thái Trình Phát Âm Thanh:** Tùy chọn này lưu và khôi phục trạng thái trình phát cho thư mục, danh sách phát, album, nghệ sĩ, thể loại và nhạc sĩ.
+**Lưu hàng đợi phát lại:** Tùy chọn này lưu hàng đợi phát của bạn trước khi bạn đóng ứng dụng, để sau đó bạn có thể khôi phục hàng đợi đã lưu cuối cùng bằng cách nhấn nút phát.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="màn hình cài đặt trình phát âm thanh" caption="Cài đặt tiếp tục phát" width="400" >}}
 
-Sau khi bật cả hai tính năng, mở bất kỳ thư mục nào trong Evermusic. Bạn sẽ thấy nút "Tiếp Tục Phát" ở đầu màn hình, cùng với vị trí phát đã lưu cuối cùng của bài hát.
+Sau khi bật cả hai tính năng, mở bất kỳ thư mục nào trong Evermusic. Bạn sẽ thấy nút "Tiếp tục phát lại" ở đầu màn hình, cùng với vị trí phát đã lưu cuối cùng của bài hát.
 
-Để khôi phục tiến trình phát sách nói, chỉ cần nhấn vào nút "Tiếp Tục Phát". Nếu bạn muốn khôi phục phát lại cho một tệp riêng lẻ, nhấn vào tệp cụ thể đó.
+Để khôi phục tiến trình phát sách nói, chỉ cần nhấn vào nút "Tiếp tục phát lại". Nếu bạn muốn khôi phục phát lại cho một tệp riêng lẻ, nhấn vào tệp cụ thể đó.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="màn hình tiến trình phát" caption="Tiếp tục phát từ vị trí cuối cùng" width="400" >}}
 
@@ -121,7 +121,7 @@ Sau khi bật cả hai tính năng, mở bất kỳ thư mục nào trong Evermu
 Để thuận tiện và tổ chức hơn, hãy cân nhắc tạo danh sách phát trong Evermusic cho sách nói. Bạn có thể nhóm sách nói theo thể loại, tác giả hoặc bộ truyện. Đây là cách:
 
 1. Nhấn vào tab "Danh sách phát" trong Evermusic.
-2. Chọn "Tạo Danh Sách Phát" và đặt tên (ví dụ: "Sách Nói Trinh Thám").
+2. Nhấn nút dấu cộng (+), chọn "Danh sách phát mới" và đặt tên (ví dụ: "Sách Nói Trinh Thám").
 3. Thêm các tệp sách nói mong muốn vào danh sách phát.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="màn hình chi tiết danh sách phát" caption="Danh sách phát sách nói để tổ chức dễ dàng" width="400" >}}
@@ -141,7 +141,7 @@ Hướng dẫn toàn diện này đã dẫn bạn qua các bước tích hợp s
 
 Với Evermusic, bạn có thể tin tưởng rằng trải nghiệm sách nói không chỉ tiện lợi mà còn dễ dàng thích ứng với sở thích của bạn. Dù bạn muốn đánh dấu những đoạn văn đáng nhớ, tùy chỉnh điều khiển phát lại hay dễ dàng tiếp tục từ nơi bạn dừng lại, Evermusic luôn hỗ trợ bạn.
 
-Hơn nữa, tính năng "Tiếp Tục Phát" đảm bảo bạn không bao giờ mất vị trí trong câu chuyện, ngay cả trong những lúc bận rộn nhất. Chỉ cần một lần nhấn, bạn đã quay lại trung tâm của câu chuyện.
+Hơn nữa, tính năng "Tiếp tục phát lại" đảm bảo bạn không bao giờ mất vị trí trong câu chuyện, ngay cả trong những lúc bận rộn nhất. Chỉ cần một lần nhấn, bạn đã quay lại trung tâm của câu chuyện.
 
 Đừng bỏ qua sự tiện lợi của việc tạo danh sách phát sách nói cá nhân hóa, cho phép bạn phân loại yêu thích theo thể loại, tác giả hoặc bộ truyện. Và khi ngoại tuyến, hỗ trợ mạnh mẽ của Evermusic đảm bảo sách nói luôn trong tầm tay.
 
@@ -164,7 +164,7 @@ Có. Evermusic lưu đánh dấu trang âm thanh trong siêu dữ liệu của t
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic có nhớ nơi tôi dừng nghe không?" closed="true" %}}
-Có. Bật "Lưu Vị Trí Phát" và "Lưu Trạng Thái Trình Phát Âm Thanh" trong Cài đặt > Trình Phát Âm Thanh > Chung chung. Ứng dụng lưu và khôi phục vị trí chính xác giữa các phiên.
+Có. Bật "Lưu vị trí phát lại" và "Lưu hàng đợi phát lại" trong Cài đặt > Trình Phát Âm Thanh > Chung. Ứng dụng lưu và khôi phục vị trí chính xác giữa các phiên.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể điều chỉnh tốc độ phát sách nói không?" closed="true" %}}

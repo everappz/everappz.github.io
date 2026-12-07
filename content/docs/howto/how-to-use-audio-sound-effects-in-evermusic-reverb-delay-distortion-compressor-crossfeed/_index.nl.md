@@ -59,72 +59,72 @@ Wijzigingen worden automatisch opgeslagen. Hieronder staat wat elk effect doet e
 
 **Wat het doet:** Sommige nummers zijn luider gemasterd dan andere, dus grijp je steeds naar het volume. Volumenormalisatie meet de werkelijke waargenomen luidheid van elk nummer en nivelleert het voorzichtig naar een consistent doel, zodat alles op ongeveer hetzelfde volume speelt. Het gebruikt de broadcast-waardige **EBU R128** luidheidsstandaard (ITU-R BS.1770), werkt in realtime op elke bron en heeft — in tegenstelling tot ReplayGain — **geen luidheidstags in je bestanden nodig** en wijzigt de audio nooit.
 
-**Presets:** Licht, Standaard, Sterk en Nacht.
+**Presets:** Light, Standard, Strong en Night.
 
 **Geavanceerde bediening:**
 
-- **Doelluidheid** — de luidheid waar elk nummer naartoe wordt genivelleerd, weergegeven in LUFS. Hoger (bijvoorbeeld −14 LUFS) laat alles luider spelen; lager (−23 LUFS) is zachter en rustiger.
-- **Max. boost** — beperkt hoeveel een zacht nummer kan worden versterkt, in dB. Hogere waarden brengen zachte opnames dichter bij het doel.
+- **Target loudness** — de luidheid waar elk nummer naartoe wordt genivelleerd, weergegeven in LUFS. Hoger (bijvoorbeeld −14 LUFS) laat alles luider spelen; lager (−23 LUFS) is zachter en rustiger.
+- **Max boost** — beperkt hoeveel een zacht nummer kan worden versterkt, in dB. Hogere waarden brengen zachte opnames dichter bij het doel.
 
-**Hoe te gebruiken:** Zet het aan en kies **Standaard** voor streaming-achtige luidheid, of **Nacht** voor consistent, rustig luisteren laat op de avond. Ideaal voor shuffle-afspeellijsten die oude en nieuwe opnames mengen.
+**Hoe te gebruiken:** Zet het aan en kies **Standard** voor streaming-achtige luidheid, of **Night** voor consistent, rustig luisteren laat op de avond. Ideaal voor shuffle-afspeellijsten die oude en nieuwe opnames mengen.
 
 ## Compressor
 
 **Wat het doet:** Binnen één nummer kunnen zachte delen te zacht en luide delen te luid zijn. De Compressor trekt ze dichter naar elkaar toe zodat het hele nummer goed te horen is — in de auto, tijdens het hardlopen of waar dan ook met veel omgevingslawaai. Het is een volwaardige dynamiekprocessor gebouwd op Apple's `AUDynamicsProcessor`.
 
-**Presets:** Transparant, Zacht, Standaard, Zwaar, Spraak / Podcast, Oude opnames, Late avond, Filmdialoog, Streaming-match en Maximale luidheid.
+**Presets:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match en Maximum Loudness.
 
 **Geavanceerde bediening (zeven schuifregelaars):**
 
-- **Drempel** — het niveau waarop compressie begint. Lager knijpt meer samen.
+- **Threshold** — het niveau waarop compressie begint. Lager knijpt meer samen.
 - **Headroom** — ruimte boven de drempel voordat harde limiting inschakelt.
-- **Expansieverhouding** — hoe sterk zeer zachte geluiden (zoals achtergrondruis) omlaag worden getrokken.
-- **Expansiedrempel** — het niveau waaronder die gating begint.
+- **Expansion ratio** — hoe sterk zeer zachte geluiden (zoals achtergrondruis) omlaag worden getrokken.
+- **Expansion threshold** — het niveau waaronder die gating begint.
 - **Attack** — hoe snel het effect reageert op een plotselinge luide piek.
 - **Release** — hoe snel het loslaat nadat het luide deel voorbij is.
-- **Master-gain** — de uiteindelijke makeup-boost die na de verwerking wordt toegepast.
+- **Master gain** — de uiteindelijke makeup-boost die na de verwerking wordt toegepast.
 
-**Hoe te gebruiken:** Voor de meeste situaties zet je het aan en kies je **Standaard**. Kies **Spraak / Podcast** of **Filmdialoog** voor gesproken content, **Late avond** voor rustig luisteren, of **Maximale luidheid** voor het luidste, meest gelijkmatige resultaat.
+**Hoe te gebruiken:** Voor de meeste situaties zet je het aan en kies je **Standard**. Kies **Voice / Podcast** of **Movie Dialog** voor gesproken content, **Late Night** voor rustig luisteren, of **Maximum Loudness** voor het luidste, meest gelijkmatige resultaat.
 
 ## Reverb
 
 **Wat het doet:** Laat muziek klinken alsof ze in een echte ruimte speelt, met een natuurlijke echo-staart — van een intieme kamer tot een grote zaal of kathedraal. Gebouwd op Apple's `AVAudioUnitReverb`.
 
-**Presets (13):** Kleine kamer, Middelgrote kamer, Grote kamer, Middelgrote zaal, Grote zaal, Plate, Middelgrote chamber, Grote chamber, Kathedraal, en diverse zaal- en kamervarianten.
+**Presets (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral, en diverse zaal- en kamervarianten.
 
 **Geavanceerde bediening:**
 
 - **Mix** — hoeveel reverb je erbij mengt, van 0% (dry, origineel geluid) tot 100% (volledig in de gekozen ruimte).
 
-**Hoe te gebruiken:** Zet het aan, kies een ruimte (bijvoorbeeld **Middelgrote zaal** voor een warm, ruim gevoel) en houd de **Mix** bescheiden — een beetje gaat een lange weg. Gebruik het om lucht toe te voegen aan dicht opgenomen of "droge" opnames.
+**Hoe te gebruiken:** Zet het aan, kies een ruimte (bijvoorbeeld **Medium Hall** voor een warm, ruim gevoel) en houd de **Mix** bescheiden — een beetje gaat een lange weg. Gebruik het om lucht toe te voegen aan dicht opgenomen of "droge" opnames.
 
 ## Crossfeed
 
 **Wat het doet:** Op een koptelefoon blijven het linker- en rechterkanaal volledig gescheiden, waardoor muziek vast kan lijken te zitten in je hoofd — vooral bij hard gepande oudere stereomixen. Crossfeed mengt een kleine, gefilterde hoeveelheid van elk kanaal in het andere, zoals je oren luidsprekers in een ruimte van nature horen, zodat het geluid natuurlijker aanvoelt en minder vermoeiend is bij lang luisteren. Het is gebouwd op het bekende **Bauer stereophonic-to-binaural (bs2b)** algoritme.
 
-**Presets (6):** Subtiel, Chu Moy, Sterk, Jan Meier, Luidsprekerachtig en Vintage stereo.
+**Presets (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like en Vintage Stereo.
 
 **Geavanceerde bediening:**
 
 - **Cutoff** — waar het overvloeien tussen kanalen begint af te rollen. Lagere waarden geven een warmer, uitgesprokener effect.
-- **Feed-niveau** — hoeveel van het ene kanaal in het andere overvloeit. Hogere waarden klinken meer luidsprekerachtig.
+- **Feed level** — hoeveel van het ene kanaal in het andere overvloeit. Hogere waarden klinken meer luidsprekerachtig.
 
-**Hoe te gebruiken:** Dit is een **koptelefoon**-effect — laat het uit voor luidsprekers. Zet het aan en probeer **Chu Moy** of **Jan Meier** (beide audiofiel-favorieten), of **Vintage stereo** voor hard gepande opnames uit de jaren 60 en 70.
+**Hoe te gebruiken:** Dit is een **koptelefoon**-effect — laat het uit voor luidsprekers. Zet het aan en probeer **Chu Moy** of **Jan Meier** (beide audiofiel-favorieten), of **Vintage Stereo** voor hard gepande opnames uit de jaren 60 en 70.
 
 ## Delay (Echo)
 
 **Wat het doet:** Herhaalt het geluid als een echo in de bergen. Een beetje laat muziek voller aanvoelen; meer laat een duidelijke, ritmische echo na elke noot achter. Gebouwd op Apple's `AVAudioUnitDelay`.
 
-**Presets (10):** Slapback, Doubler, Korte echo, Standaard, Tape-echo, Heldere echo, Lange echo, Dub, Ruimtelijk en Ambient.
+**Presets (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious en Ambient.
 
 **Geavanceerde bediening:**
 
-- **Delaytijd** — de pauze tussen het originele geluid en zijn echo. Kort is een strakke slap; lang is een duidelijke herhaling.
+- **Delay time** (delaytijd) — de pauze tussen het originele geluid en zijn echo. Kort is een strakke slap; lang is een duidelijke herhaling.
 - **Feedback** — hoe vaak de echo zich herhaalt voordat hij wegvalt.
-- **Toon** — filtert helderheid uit de echo voor een warmer, tape-achtig geluid.
+- **Tone** — filtert helderheid uit de echo voor een warmer, tape-achtig geluid.
 - **Mix** — hoeveel echo je erbij mengt.
 
-**Hoe te gebruiken:** Zet het aan en begin met **Slapback** of **Tape-echo** voor subtiele diepte, of **Ambient** en **Dub** voor lange, ruimtelijke staarten.
+**Hoe te gebruiken:** Zet het aan en begin met **Slapback** of **Tape Echo** voor subtiele diepte, of **Ambient** en **Dub** voor lange, ruimtelijke staarten.
 
 ## Distortion
 
@@ -150,7 +150,7 @@ Omdat de effecten deel uitmaken van de afspeelengine zelf:
 - **Onthouden** ze je instellingen tussen sessies, per effect.
 - Kunnen ze vrij worden gecombineerd, omdat elk onafhankelijk is.
 
-Ze werken ook samen met de **10-bands grafische equalizer** van Evermusic en het **naadloos afspelen**, zodat je de toon kunt vormgeven, de luidheid kunt nivelleren en de overgangen naadloos kunt houden, allemaal tegelijk.
+Ze werken ook samen met de **10-bands grafische equalizer** van Evermusic en de **naadloze weergave**, zodat je de toon kunt vormgeven, de luidheid kunt nivelleren en de overgangen naadloos kunt houden, allemaal tegelijk.
 
 ## Tips
 
@@ -183,7 +183,7 @@ Crossfeed mengt een kleine, gefilterde hoeveelheid van elk stereokanaal in het a
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is Volumenormalisatie en hoe verschilt het van ReplayGain?" closed="true" %}}
-Volumenormalisatie houdt elk nummer op een consistente luidheid door de waargenomen luidheid te meten met de EBU R128-standaard en te nivelleren naar een doel. In tegenstelling tot ReplayGain heeft het geen luidheidstags in je bestanden nodig en wijzigt het de audio niet — het werkt live op elke bron, inclusief cloudstreams en internetradio. Presets: Licht, Standaard, Sterk en Nacht.
+Volumenormalisatie houdt elk nummer op een consistente luidheid door de waargenomen luidheid te meten met de EBU R128-standaard en te nivelleren naar een doel. In tegenstelling tot ReplayGain heeft het geen luidheidstags in je bestanden nodig en wijzigt het de audio niet — het werkt live op elke bron, inclusief cloudstreams en internetradio. Presets: Light, Standard, Strong en Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is het verschil tussen de modus Eenvoudig en Geavanceerd?" closed="true" %}}

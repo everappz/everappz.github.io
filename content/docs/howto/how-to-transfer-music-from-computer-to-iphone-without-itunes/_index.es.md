@@ -12,7 +12,7 @@ readingTime: 2
 
 **Resumen:** Usa Wi-Fi Drive en Evermusic, Flacbox o Evertag para transferir música desde tu ordenador a tu iPhone o iPad. No se necesita iTunes. Ambos dispositivos deben estar en la misma red Wi-Fi. Transfiere a través de un navegador web o WebDAV (Mac Finder / Windows Explorador de archivos).
 
-Puedes ver un video tutorial de [**TECHGUYPH**](https://www.youtube.com/channel/UCgpf09gGFE_c_3pPTtTpnzg) o leer la versión de texto a continuación.
+Puedes ver un vídeo tutorial de [**TECHGUYPH**](https://www.youtube.com/channel/UCgpf09gGFE_c_3pPTtTpnzg) o leer la versión de texto a continuación.
 <br><br>
 {{< ls-youtubecard id="CqdqrQ0ge70" title="Can We Wirelessly Put Offline Music on iPhones?" >}}
 
@@ -23,7 +23,7 @@ Aquí tienes dos formas sencillas de transferir tus archivos de audio de forma i
 ## Transferir archivos de audio a través del navegador web de escritorio
 
 1. Abre tu aplicación preferida, como Evermusic, Flacbox o Evertag en tu dispositivo iOS.
-2. Navega a "Conexiones" > "Ordenador" > "Conectar mediante Wi-Fi" dentro de la aplicación.
+2. Navega a "Conexiones" > "Ordenador" > "Conectar usando Wi-Fi" dentro de la aplicación.
 3. Para mayor seguridad, puedes introducir un nombre de usuario y contraseña (opcional).
 4. Toca "Iniciar Wi-Fi Drive" para iniciar la conexión.
 

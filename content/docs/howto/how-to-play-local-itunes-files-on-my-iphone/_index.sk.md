@@ -97,7 +97,7 @@ Ak používate staršiu verziu macOS, môžete použiť iTunes pre File Sharing.
 Po úspešnom kopírovaní súborov z počítača do zariadenia iOS ich môžete jednoducho prehrávať.
 
 - Otvorte aplikáciu, ktorú ste vybrali pre File Sharing, ako napríklad Evermusic alebo Flacbox.
-- Ťuknite na sekciu „Lokálne súbory" pre zobrazenie zoznamu dostupných súborov.
+- Ťuknite na sekciu „Miestne súbory" pre zobrazenie zoznamu dostupných súborov.
 - Jednoducho ťuknite na akýkoľvek súbor pre spustenie prehrávania.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="iTunes File Sharing: Accessing Files From The App" caption="iTunes File Sharing: Accessing Files From The App" width="400" >}}
@@ -120,10 +120,10 @@ Pre odstránenie audio súborov skopírovaných z počítača do iOS aplikácie 
 
 #### Používanie vstavaného správcu súborov  
 
-1. Otvorte sekciu „Lokálne súbory".
+1. Otvorte sekciu „Miestne súbory".
 2. Ťuknite na tlačidlo „Viac akcií" v pravom hornom rohu a vyberte položku menu „Vybrať".
 3. Vyberte súbory, ktoré chcete vymazať.
-4. Ťuknite na akciu „Vymazať". Ak táto akcia nie je okamžite viditeľná, ťuknite na menu „Viac akcií".
+4. Ťuknite na akciu „Odstrániť". Ak táto akcia nie je okamžite viditeľná, ťuknite na menu „Viac akcií".
 5. Potvrďte vymazanie vo vyskakovacej správe.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Select Files" width="400" >}}

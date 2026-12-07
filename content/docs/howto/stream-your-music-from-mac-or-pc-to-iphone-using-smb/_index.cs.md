@@ -50,14 +50,14 @@ Topíte se v moři hudby na svém MAC nebo PC a chcete si ji bez starostí uží
 ## Krok 2: Přidejte svůj počítač automaticky
 
 - Nyní otevřete Evermusic a přejděte na záložku "Připojení" ("Síť" pokud používáte starší verzi aplikace).
-- Pokud vidíte svůj počítač v sekci "Dostupná zařízení" ("Dostupná sdílení" pokud používáte starší verzi aplikace) a v předchozím kroku jste vybrali "Všichni: Pouze čtení", stačí klepnout na svůj počítač a připojí se automaticky.
+- Pokud vidíte svůj počítač po klepnutí na "Dostupná zařízení" v sekci "Místní síť" ("Dostupná sdílení" pokud používáte starší verzi aplikace) a v předchozím kroku jste vybrali "Všichni: Pouze čtení", stačí klepnout na svůj počítač a připojí se automaticky.
 - Pokud se to nestane, můžete svůj počítač přidat ručně.
 
 ![Evermusic - Podpora SMB - Obrazovka připojení účtu](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Krok 3: Přidejte svůj počítač ručně
 
-- Klepněte na "Připojit cloudovou službu" ("Přidat účet" pokud používáte starší verzi aplikace)
+- Klepněte na "Připojit cloudové úložiště" ("Přidat účet" pokud používáte starší verzi aplikace)
 - Na další obrazovce vyberte "SMB" ze seznamu dostupných serverů.
 - Na obrazovce nastavení "SMB":
   - Zadejte URL serveru s cestou ke sdílené složce. Můžete zadat název serveru nebo IP serveru. Například:
@@ -73,7 +73,7 @@ Topíte se v moři hudby na svém MAC nebo PC a chcete si ji bez starostí uží
 
 ![Evermusic - Podpora SMB - Obrazovka zadání přihlašovacích údajů](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Po připojení vašeho účtu SMB se zobrazí v sekci "Cloudové služby" ("Účty"). Otevřete připojený účet klepnutím na něj, přejděte do složky s hudbou a klepněte na libovolný audio soubor pro spuštění přehrávače.
+Po připojení vašeho účtu SMB se zobrazí v sekci "Cloudové úložiště" ("Účty"). Otevřete připojený účet klepnutím na něj, přejděte do složky s hudbou a klepněte na libovolný audio soubor pro spuštění přehrávače.
 
 ![Evermusic - Podpora SMB - Obrazovka otevření připojené složky](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -87,8 +87,8 @@ Pokud narazíte na problémy s procházením složek nebo přehráváním soubor
 
 Jako dočasné řešení zkuste povolit SMB 1 na vašem serveru a v nastavení aplikace. Alternativně se můžete připojit k serveru SMB pomocí systémové nabídky otevření souborů. Postupujte takto:
 
-1. Přejděte na "Lokální soubory."
-2. Posuňte se dolů k sekci "Soubory na tomto zařízení" a klepněte na "Otevřít soubory..." nebo "Otevřít složky..."
+1. Přejděte na "Místní soubory."
+2. Posuňte se dolů k sekci "Soubory v tomto zařízení" a klepněte na "Otevřít soubory..." nebo "Otevřít složky..."
 3. Najděte svůj server a vyberte potřebné soubory nebo složky.
 4. Klepněte na "Otevřít" pro potvrzení výběru.
 

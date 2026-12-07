@@ -25,10 +25,10 @@ Application का मुफ़्त संस्करण सभी restrictio
 ## iOS और Mac के बीच Purchases Share करना
 Lifetime purchases और subscriptions iOS और Mac के बीच shared हैं, इस जानकारी को sync करने के लिए iCloud का उपयोग करते हुए। यदि आपके iOS device पर premium version है, तो कृपया सुनिश्चित करें कि आपके पास latest version installed है और iCloud सक्षम है। iOS पर ऐप start करें और अपनी purchase information iCloud पर upload होने के लिए एक मिनट प्रतीक्षा करें।
 
-आप ऐप settings में "Restore Purchases" button press करने का भी प्रयास कर सकते हैं। इसके बाद, अपने Mac पर App Store से latest app version install करें और ऐप start करें। सुनिश्चित करें कि आपके पास internet connection है और आप अपने Mac पर वही iCloud और App Store account उपयोग कर रहे हैं जो आपने अपने iOS device पर उपयोग किया था। ऐप को iCloud से purchase info download करने के लिए एक मिनट प्रतीक्षा करें। Premium version आपके Mac पर automatically activate हो जाना चाहिए।
+आप ऐप settings में "खरीदारी पुनर्स्थापित करें" button press करने का भी प्रयास कर सकते हैं। इसके बाद, अपने Mac पर App Store से latest app version install करें और ऐप start करें। सुनिश्चित करें कि आपके पास internet connection है और आप अपने Mac पर वही iCloud और App Store account उपयोग कर रहे हैं जो आपने अपने iOS device पर उपयोग किया था। ऐप को iCloud से purchase info download करने के लिए एक मिनट प्रतीक्षा करें। Premium version आपके Mac पर automatically activate हो जाना चाहिए।
 
 ## नए iOS Device पर Restore करना
-नए device पर अपनी purchase restore करने के लिए बस "Restore purchases" menu का उपयोग करें। आप अपनी purchases की list देखेंगे। यदि आप अपनी सभी purchases नहीं देखते हैं तो कृपया check करें कि device उसी iTunes account से connected है जो purchases करने के लिए उपयोग किया गया था, और सुनिश्चित करें कि iCloud सक्षम है।
+नए device पर अपनी purchase restore करने के लिए बस "खरीदारी पुनर्स्थापित करें" menu का उपयोग करें। आप अपनी purchases की list देखेंगे। यदि आप अपनी सभी purchases नहीं देखते हैं तो कृपया check करें कि device उसी iTunes account से connected है जो purchases करने के लिए उपयोग किया गया था, और सुनिश्चित करें कि iCloud सक्षम है।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Purchase Restored Screen" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Lifetime purchases और subscriptions iOS और Mac के बीच shared �
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="You Are Using Premium Screen" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Premium को मुफ़्त में आज़माएं
-
-इसके अतिरिक्त, "**Try Premium for Free**" का एक limited-time opportunity है। आप इस feature को "Try Premium for Free" menu के माध्यम से access कर सकते हैं। बस एक advertisement देखकर या app के बारे में अपने दोस्तों को बताकर, आप इस promotional period के दौरान Premium version मुफ़्त में unlock कर सकते हैं। यह आपको कोई financial commitment किए बिना premium features अनुभव करने का मौका देता है।
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Try Premium For Free Screen" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Free

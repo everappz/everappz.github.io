@@ -154,7 +154,7 @@ Setelah mengunduh aplikasi iOS, buka bagian **Semua Koneksi**.
 {{< ls-card title="" subtitle="Sidebar utama aplikasi Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
 {{< /cards >}}
 
-Gulir ke bawah dan ketuk **Jaringan Lokal - Perangkat yang Tersedia** untuk menemukan server DLNA. Di bagian ini, Anda akan melihat semua perangkat yang tersedia di jaringan lokal Anda. **Server Kodi DLNA** Anda seharusnya muncul di sini. Ketuk server Kodi untuk terhubung.
+Gulir ke bawah dan ketuk **Jaringan Lokal - Perangkat yang tersedia** untuk menemukan server DLNA. Di bagian ini, Anda akan melihat semua perangkat yang tersedia di jaringan lokal Anda. **Server Kodi DLNA** Anda seharusnya muncul di sini. Ketuk server Kodi untuk terhubung.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Perangkat DLNA tersedia di Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/19_evermusic_app_available_devices.webp" >}}
@@ -190,7 +190,7 @@ Anda juga dapat mengaktifkan **scrobbling Last.fm** di sini. Statistik pemutaran
 
 Baik **Evermusic** maupun **Flacbox** memungkinkan Anda menambahkan musik ke perpustakaan dan mengaturnya berdasarkan **tag metadata** seperti artis, album, genre, dan komposer.
 
-Untuk memulai, buka bagian **Perpustakaan Musik**. Gulir ke bawah ke **Alat dan Preferensi** dan ketuk **Tambah Musik**.
+Untuk memulai, buka bagian **Perpustakaan**. Ketuk tombol **Tindakan lainnya** di pojok kanan atas dan pilih **Tambahkan file**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Perpustakaan musik Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -266,7 +266,7 @@ Secara default, lagu tersedia untuk streaming. Untuk mendengarkan offline, aktif
 {{< ls-card title="" subtitle="Mode offline diaktifkan untuk daftar putar" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-Ketuk tombol **Lebih banyak tindakan** untuk menjelajahi opsi tambahan. Anda dapat:
+Ketuk tombol **Tindakan lainnya** untuk menjelajahi opsi tambahan. Anda dapat:
 
 - Mengarsipkan daftar putar  
 - Mengubah sampul album  

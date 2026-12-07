@@ -23,7 +23,7 @@ Her er to enkle måder at overføre dine lydfiler trådløst.
 ## Overfør lydfiler via skrivebordets webbrowser
 
 1. Start din foretrukne app, såsom Evermusic, Flacbox eller Evertag på din iOS-enhed.
-2. Naviger til "Forbindelser" > "Computer" > "Forbind via Wi-Fi" i appen.
+2. Naviger til "Forbindelser" > "Computer" > "Opret forbindelse via Wi-Fi" i appen.
 3. For ekstra sikkerhed kan du indtaste et brugernavn og en adgangskode (valgfrit).
 4. Tryk på "Start Wi-Fi Drive" for at starte forbindelsen.
 

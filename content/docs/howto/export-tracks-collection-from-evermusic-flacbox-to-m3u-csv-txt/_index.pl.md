@@ -17,11 +17,11 @@ Eksportowanie ostatnich, ulubionych, albumów i playlist z aplikacji do pliku ze
 
 ## Wybierz format
 
-Aby eksportować ostatnie, otwórz sekcję «Biblioteka muzyczna» i wybierz element menu «Ostatnie».
+Aby eksportować ostatnie, otwórz sekcję «Biblioteka» i wybierz element menu «Ostatnie».
 
 ![biblioteka muzyczna](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Na następnym ekranie naciśnij przycisk «Więcej» w prawym górnym rogu i wybierz «Eksportuj listę utworów».
+Na następnym ekranie naciśnij przycisk «Więcej» w prawym górnym rogu i wybierz «Eksportuj listę».
 
 ![eksportuj ostatnie](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Na przykład:
 
 ## Format M3U
 
-Teraz przeprowadzimy Cię przez eksport playlisty do formatu M3U, który jest de facto standardem plików playlist. Głównym warunkiem pomyślnego eksportu playlisty jest to, że wszystkie pliki w playliście muszą znajdować się na tym samym nośniku, niezależnie od tego, czy jest to usługa chmurowa, taka jak Google Drive, pliki lokalne czy pliki na urządzeniu. Aby rozpocząć proces eksportu, otwórz dowolną playlistę i naciśnij przycisk «Więcej» w prawym górnym rogu, a następnie wybierz element menu «Eksportuj listę utworów».
+Teraz przeprowadzimy Cię przez eksport playlisty do formatu M3U, który jest de facto standardem plików playlist. Głównym warunkiem pomyślnego eksportu playlisty jest to, że wszystkie pliki w playliście muszą znajdować się na tym samym nośniku, niezależnie od tego, czy jest to usługa chmurowa, taka jak Google Drive, pliki lokalne czy pliki na urządzeniu. Aby rozpocząć proces eksportu, otwórz dowolną playlistę i naciśnij przycisk «Więcej» w prawym górnym rogu, a następnie wybierz element menu «Eksportuj listę».
 
 ![ekran playlisty](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Na następnym ekranie wybierz format pliku «M3U», gdzie napotkasz dwie opcje «Typ lokalizacji pliku multimedialnego»:
+Na następnym ekranie wybierz format pliku «M3U», gdzie napotkasz dwie opcje «Format ścieżki pliku multimedialnego»:
 
 ![ekran wyboru formatu eksportu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Wynikowy adres URL pliku multimedialnego będzie wyglądał mniej więcej tak:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Po wybraniu «Typu lokalizacji pliku multimedialnego» naciśnij «Eksportuj». Aplikacja poprosi o wybranie folderu docelowego do eksportu pliku M3U. Naciśnij «Zrobione», aby potwierdzić wybór.
+Po wybraniu «Formatu ścieżki pliku multimedialnego» naciśnij «Eksportuj». Aplikacja poprosi o wybranie folderu docelowego do eksportu pliku M3U. Naciśnij «Gotowe», aby potwierdzić wybór.
 
 ![wybierz folder](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Naciśnięcie go wyświetli wyeksportowany plik w aplikacji.
 
 ![wyeksportowany plik m3u na liście plików](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Jeśli w poprzednim kroku wybrałeś «Ścieżka względna» jako «Typ lokalizacji pliku multimedialnego», plik wyjściowy będzie w następującym formacie:
+Jeśli w poprzednim kroku wybrałeś «Ścieżka względna» jako «Format ścieżki pliku multimedialnego», plik wyjściowy będzie w następującym formacie:
 
 ```
 #EXTM3U

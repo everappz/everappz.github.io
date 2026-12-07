@@ -17,11 +17,11 @@ Eksport af dine seneste, favoritter, albums og afspilningslister fra appen til e
 
 ## Vælg format
 
-For at eksportere dine seneste, åbn sektionen 'Musikbibliotek' og vælg menupunktet 'Seneste'.
+For at eksportere dine seneste, åbn sektionen 'Bibliotek' og vælg menupunktet 'Seneste'.
 
 ![musikbibliotek](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-På næste skærm tryk på knappen 'Flere handlinger' i øverste højre hjørne og vælg 'Eksporter sangliste'.
+På næste skærm tryk på knappen 'Flere handlinger' i øverste højre hjørne og vælg 'Eksportér liste'.
 
 ![eksporter seneste](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -41,7 +41,7 @@ Dette format er i bund og grund go-to for oprettelse af afspilningslister. Det e
 
 ## CSV-format
 
-Lad os nu vælge CSV og se, hvad vi modtager. Vælg blot CSV og tryk på knappen 'Eksporter'.
+Lad os nu vælge CSV og se, hvad vi modtager. Vælg blot CSV og tryk på knappen 'Eksportér'.
 
 ![vælg filformat](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_001c15e241744c1bab444c64f278b6d8~mv2.png)
 
@@ -89,7 +89,7 @@ Dernæst guider vi dig gennem eksport af din afspilningsliste til M3U-format, so
 
 ![afspilningslisteskærm](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-På næste skærm skal du vælge filformatet 'M3U', hvor du vil støde på to muligheder for 'Mediefilplaceringstype':
+På næste skærm skal du vælge filformatet 'M3U', hvor du vil støde på to muligheder for 'Format for multimediefilstier':
 
 ![vælg eksportfilformatskærm](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Output-mediefil-URL'en vil være noget som:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Når du har valgt 'Mediefilplaceringstype', tryk på 'Eksporter'. Appen vil bede dig om at vælge en destinationsmappe til eksport af M3U-filen. Tryk på 'Færdig' for at bekræfte dit valg.
+Når du har valgt 'Format for multimediefilstier', tryk på 'Eksportér'. Appen vil bede dig om at vælge en destinationsmappe til eksport af M3U-filen. Tryk på 'Færdig' for at bekræfte dit valg.
 
 ![vælg en mappe](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Tryk på dette for at afsløre den eksporterede fil i appen.
 
 ![eksporteret m3u-fil i filliste](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Hvis du valgte 'Relativ sti' som 'Mediefilplaceringstype' i det forrige trin, vil outputfilen være i følgende format:
+Hvis du valgte 'Relativ sti' som 'Format for multimediefilstier' i det forrige trin, vil outputfilen være i følgende format:
 
 ```
 #EXTM3U

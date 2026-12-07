@@ -4,7 +4,7 @@ title: 'Termékek'
 # toc: false
 seo:
   title: 'Termékek | iOS és Mac alkalmazások zenéhez és videóhoz – Everappz'
-description: "Fedezze fel az Everappz alkalmazásokat iPhone-ra és Mac-re: játsszon le FLAC, DSD, APE és ALAC fájlokat, streamelj felhőtárhelyről vagy NAS-ról, töltsön le zenéket és videókat, szerkesszen címkéket, és szabja testre a lejátszást hangszínszabályzóval és lejátszási lista eszközökkel."
+description: "Fedezze fel az Everappz alkalmazásokat iPhone-ra és Mac-re: játsszon le FLAC, DSD, APE és ALAC fájlokat, streameljen felhőtárhelyről vagy NAS-ról, töltsön le zenéket és videókat, szerkesszen címkéket, és szabja testre a lejátszást hangszínszabályzóval és lejátszási lista eszközökkel."
 keywords: [
   "FLAC lejátszó iPhone", "DSD audio lejátszó iOS", "ALAC lejátszó Mac", "offline zenelejátszó iPhone", 
   "hi-res audio alkalmazás iOS", "veszteségmentes zenelejátszó", "zene streamelése NAS-ról", "felhő zenelejátszó", 

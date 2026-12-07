@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic erbjuder ett intuitivt användargränssnitt som liknar den inbyggda Music-appen. Det som skiljer den från många populära musikappar är den inbyggda filhanteraren, som ger användarna möjlighet att redigera ljudfiler och sömlöst överföra dem till och från molnlagring.
 
-Evermusics funktionalitet är genomtänkt uppdelad i två distinkta komponenter: Musikbiblioteket, bekvämt tillgängligt via flikarna "Musikbibliotek" och "Spellistor", och Filsektionen, som finns under flikarna "Anslutningar" och "Lokala filer".
+Evermusics funktionalitet är genomtänkt uppdelad i två distinkta komponenter: Musikbiblioteket, bekvämt tillgängligt via flikarna "Bibliotek" och "Spellistor", och Filsektionen, som finns under flikarna "Anslutningar" och "Lokala filer".
 
 ## Sektioner
 
@@ -40,7 +40,7 @@ Sektionen för lokala filer är uppdelad i två kategorier: Filer i den här app
 
 **Inställningar:** Ändra appinställningar, inklusive populära alternativ som crossfade-uppspelning, synkronisering av musikbibliotek, spelarcache, albumomslags-cache, användargränssnitt och lokalisering.
 
-**Snabbåtkomst:** Navigera sömlöst till dina favoritlåtar och nyligen spelade låtar och filer. För Mac- och iPad-användare finns en dedikerad sektion tillgänglig, medan iPhone-användare bekvämt kan hitta dem i sektionerna 'Lokala filer', 'Anslutningar' och 'Musikbibliotek' längst upp på skärmen.
+**Snabbåtkomst:** Navigera sömlöst till dina favoritlåtar och nyligen spelade låtar och filer. För Mac- och iPad-användare finns en dedikerad sektion tillgänglig, medan iPhone-användare bekvämt kan hitta dem i sektionerna 'Lokala filer', 'Anslutningar' och 'Bibliotek' längst upp på skärmen.
 
 ## Minispelaren på iPhone
 
@@ -72,9 +72,9 @@ Det övre verktygsfältet, bekvämt placerat precis under navigeringsfältet, ge
 Du kan enkelt visa eller dölja det här verktygsfältet med en enkel svepning nedåt. Här är en lista över åtgärderna.
 
 - **Sök:** Börja söka i det aktuella sammanhanget.
-- **Fortsätt uppspelning:** Evermusic erbjuder en sömlös funktion för 'Fortsätt uppspelning', utformad för att enkelt återställa ljudspelarens tillstånd för den aktuella katalogen, albumet, artisten eller spellistan från den senast sparade positionen. Den här funktionen är tillgänglig om den är aktiverad i appinställningarna.
-- **Spela alla:** Lägg enkelt till alla låtar från den aktuella sidan i ljudspelarköön och behåll den aktuella sorteringsordningen.
-- **Blanda alla:** Lägg till alla låtar från den aktuella sidan i ljudspelarköön och blanda dem innan de läggs till för en härlig lyssnarupplevelse.
+- **Fortsätt uppspelningen:** Evermusic erbjuder en sömlös funktion för 'Fortsätt uppspelningen', utformad för att enkelt återställa ljudspelarens tillstånd för den aktuella katalogen, albumet, artisten eller spellistan från den senast sparade positionen. Den här funktionen är tillgänglig om den är aktiverad i appinställningarna.
+- **Spela allt:** Lägg enkelt till alla låtar från den aktuella sidan i ljudspelarköön och behåll den aktuella sorteringsordningen.
+- **Blanda allt:** Lägg till alla låtar från den aktuella sidan i ljudspelarköön och blanda dem innan de läggs till för en härlig lyssnarupplevelse.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Övre verktygsfält med Sök, Spela alla och Blanda alla" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ Vår app är fullt tillgänglig med VoiceOver-teknologi, vilket säkerställer a
 ### För att justera låtposition i en spellista med VoiceOver
 
 1. Öppna en spellista och tryck på knappen "Mer".
-2. Välj "Ändra låtordning." Vyn byter till redigeringsläge.
+2. Välj "Ändra ordningen på låtar." Vyn byter till redigeringsläge.
 3. Tryck på sorteringsindikatorikonen nära låttiteln för att ge den fokus.
 4. Dubbeltryck snabbt på sorteringsindikatorikonen. Vid det andra trycket, släpp inte fingret — håll det tills du hör ett ljud som indikerar att cellen är redo att flyttas.
 5. Nu kan du flytta cellen till en ny position.
@@ -119,7 +119,7 @@ Evermusic levereras med fyra widgets för hemskärm / låsskärm som visar vikti
 
 - **Nu spelar** — aktuell låts omslag, titel, artist och direktuppspelningskontroller (spela/pausa, nästa, föregående). Uppdateras i realtid när kön fortskrider.
 - **Favoriter** — dina stjärnmärkta låtar i ett ögonkast. Tryck på en post för att öppna den direkt i spelaren.
-- **Texter** — texterna för den för tillfället spelande låten (inbäddade eller LRC), rullar rad för rad i större storlekar.
+- **Låttext** — texterna för den för tillfället spelande låten (inbäddade eller LRC), rullar rad för rad i större storlekar.
 - **Nyligen spelad** — snabb åtkomst till de senast spelade låtarna med ett-trycks-återupptagning.
 
 Alla fyra widgets är tillgängliga i storlekar Liten, Medium och Stor, så att du kan välja den layout som passar din skärm.
@@ -187,7 +187,7 @@ CarPlay-gränssnittet speglar de mest använda delarna av ditt bibliotek i en la
 - **Lokala filer** — mappar i appens dokumentkatalog och dina Offlinemappar.
 - **Anslutningar** — dina anslutna molnkonton så att du kan välja en låt direkt från Google Drive, Dropbox, iCloud Drive, MEGA, Synology eller någon annan källa medan du är parkerad.
 
-Varje låt spelas via Evermusics fullständiga ljudmotor — inklusive **10-bands equalizer**, **crossfade**, **gapless-uppspelning**, **spatial audio** och **uppspelningshastighetsreglage** — så att musiken du hör i bilen låter likadant som i telefonen utan extra inställning.
+Varje låt spelas via Evermusics fullständiga ljudmotor — inklusive **10-bands equalizer**, **crossfade**, **sömlös uppspelning**, **rumsljud** och **uppspelningshastighetsreglage** — så att musiken du hör i bilen låter likadant som i telefonen utan extra inställning.
 
 ### Mall för Nu spelar
 
@@ -197,11 +197,11 @@ Standardmallen för CarPlay **Nu spelar** ger dig de rattanpassade kontrollerna 
 
 CarPlay är utformat för att hålla din uppmärksamhet på vägen — och Evermusic följer samma principer. Använd dessa vanor för att hålla dig säker:
 
-- **Bygg spellistor hemma i förväg.** Att bläddra igenom dussintals album på vägen är distraherande. Gör några "körnings"-spellistor i förväg och aktivera **Offlineläge** på var och en så att de spelas även utan mobilsignal i tunnlar och på landsbygden.
-- **Aktivera "Pausa uppspelning vid anslutning"** i **Inställningar → CarPlay → Pausa uppspelning vid anslutning**. Detta stoppar Evermusic i det ögonblick CarPlay kopplas på så att du inte får ett plötsligt högt ljud från hörlurarnas nivåer.
+- **Bygg spellistor hemma i förväg.** Att bläddra igenom dussintals album på vägen är distraherande. Gör några "körnings"-spellistor i förväg och aktivera **Offline-läge** på var och en så att de spelas även utan mobilsignal i tunnlar och på landsbygden.
+- **Låt "Återuppta när en enhet ansluts" vara avstängt** i **Inställningar → Ljudspelare → Allmänt** (det är avstängt som standard). Då återupptar Evermusic inte uppspelningen automatiskt i det ögonblick CarPlay kopplas på, så att du inte får ett plötsligt högt ljud från hörlurarnas nivåer.
 - **Använd röststyrning.** Tryck på **röstkommandoknappen** på ratten eller säg *"Hey Siri, spela min körspellista i Evermusic"* — Siri Intents-stöd innebär att du kan starta uppspelning, hoppa över låtar och justera volym utan att röra skärmen.
 - **Fäst en Nu spelar-widget på CarPlay-instrumentpanelen** (se avsnittet ovan) så att du inte behöver öppna hela appen för att pausa eller hoppa över — de flesta åtgärder är ett tryck från instrumentpanelen.
-- **Sänk metadataläsarens hastighet**. Om du använder mobildata med ett stort bibliotek, ställ in **Inställningar → Musikbibliotek → Metadataläsning** till **Aktuell låt** så att appen inte skickar tusentals molnförfrågningar i bakgrunden medan du kör.
+- **Sänk metadataläsarens hastighet**. Om du använder mobildata med ett stort bibliotek, ställ in **Inställningar → Bibliotek → Skanna metadata → Läsläge** till **Aktuell låt** så att appen inte skickar tusentals molnförfrågningar i bakgrunden medan du kör.
 - **Inaktivera bilder i CarPlay** när ditt bibliotek är enormt. **Inställningar → CarPlay → Visa bilder → Av** håller listorna snabba på långsammare enheter och minskar visuellt brus.
 - **Läs inte Texter-widgeten under körning.** Det är säkert vid rött ljus eller med en passagerare, men annars håll uppmärksamheten på vägen och lyssna istället.
 

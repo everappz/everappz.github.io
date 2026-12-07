@@ -24,10 +24,10 @@ authors:
 
 Koniec z ręcznym odświeżaniem biblioteki. Nowy silnik synchronizacji automatycznie skanuje wybrane foldery w chmurze i aktualizuje bibliotekę muzyczną w czasie rzeczywistym.
 
-- Włącz przez: **Settings → Music Library → Automatic Sync**
-- Wybierz foldery przez **Sync Folder → Change Settings**
-- Wybierz tryb synchronizacji: tylko Wi-Fi lub Wi-Fi + sieć komórkowa
-- Włącz **Background Sync** dla automatycznych aktualizacji podczas aktywności odtwarzacza (zwiększa zużycie baterii)
+- Włącz przez: **Ustawienia → Biblioteka → Skanowanie pamięci w chmurze**
+- Wybierz foldery przez **Foldery w chmurze → Wybierz...**
+- Wybierz typ sieci: Wi-Fi lub Wi-Fi i dane komórkowe
+- Włącz **Skanowanie w tle** dla automatycznych aktualizacji podczas aktywności odtwarzacza (zwiększa zużycie baterii)
 
 Twoja kolekcja muzyki w chmurze pozostaje aktualna bez ręcznej interwencji.
 
@@ -52,7 +52,7 @@ Odtwarzaj muzykę bezpośrednio z karty SD lub microSD podłączonej do iPhone'a
 - Użyj **Lightning to SD Card Camera Reader Adapter**
 - Włóż kartę i podłącz do urządzenia
 - Otwórz Flacbox -- automatycznie rozpozna kartę
-- Przeglądaj i odtwarzaj pliki przez sekcję **Services → PowerDrive**
+- Przeglądaj i odtwarzaj pliki przez sekcję **Usługi → PowerDrive**
 
 Idealne do rozszerzenia biblioteki muzycznej bez używania pamięci urządzenia.
 
@@ -77,7 +77,7 @@ Tak. Podłącz kartę SD lub microSD za pomocą Lightning to SD Card Camera Read
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Flacbox automatycznie synchronizuje się z chmurą?" closed="true" %}}
-Tak. Od wersji 1.6 Flacbox może automatycznie synchronizować bibliotekę muzyczną z folderów w chmurze. Włącz Automatyczną Synchronizację w Ustawieniach i wybierz foldery do monitorowania.
+Tak. Od wersji 1.6 Flacbox może automatycznie synchronizować bibliotekę muzyczną z folderów w chmurze. Włącz Skanowanie pamięci w chmurze w Ustawienia → Biblioteka i wybierz foldery do monitorowania.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy equalizer Flacbox jest konfigurowalny?" closed="true" %}}

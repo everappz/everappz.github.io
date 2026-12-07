@@ -8,7 +8,7 @@ keywords: ["Pemutar FLAC iPhone", "pemutar musik lossless", "pemutar audio hi-re
 tags: ["Pemutar FLAC", "Audio Hi-Res", "pemutaran offline", "musik cloud", "audio DSD", "aplikasi Mac", "aplikasi iPhone", "audio USB iOS", "pengelola file musik", "equalizer audio", "editor metadata", "pemutar MP3", "pemutar SMB", "musik Chromecast", "pemutar musik CarPlay", "dukungan multi-format", "streaming musik", "pengelola pustaka audio"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Pemutaran Hi-Res FLAC/DSD/APE/ALAC, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Equalizer audio dengan preset, Pemutaran crossfade dan gapless, Impor/ekspor playlist M3U, Penampil lirik, Penanda audio, Apple CarPlay, AirPlay dan Chromecast, Dukungan SMB/WebDAV/DLNA, Pemutaran dari USB flash drive, Scrobbling Last.fm, Editor tag bawaan"
+features: "Pemutaran Hi-Res FLAC/DSD/APE/ALAC, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Equalizer audio dengan preset, Pemutaran gapless, Impor/ekspor playlist M3U, Penampil lirik, Penanda audio, Apple CarPlay, AirPlay dan Chromecast, Dukungan SMB/WebDAV/DLNA, Pemutaran dari USB flash drive, Scrobbling Last.fm, Editor tag bawaan"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,11 +116,11 @@ Fitur Lengkap
   {{< ls-feature-card title="Audio Lossless & Hi-Res" subtitle="Putar format lossless dan hi-res seperti FLAC, ALAC, WAV, AIFF, APE, WV, dan DSF (DSD), ditambah MP3, AAC, OGG, dan OPUS, pada sample rate hingga 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Musik Tracker & MOD" subtitle="Putar musik tracker dan modul klasik secara native, termasuk format MOD, XM, IT, dan S3M dari dunia chiptune dan demoscene yang tak bisa dibuka kebanyakan pemutar." icon="table" >}}
 
-  {{< ls-feature-card title="Mesin Audio" subtitle="Pilih dari tiga mesin pemutaran: mesin sistem standar, mesin FFmpeg yang serbaguna, dan mesin BASS™ profesional yang membuka efek, DSP, dan visual." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Mesin Audio" subtitle="Pilih dari tiga mesin pemutaran: mesin sistem standar, mesin FFmpeg yang serbaguna, dan mesin BASS™ profesional yang membuka efek audio dan DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Efek Audio" subtitle="Bentuk suara Anda secara real-time dengan reverb, delay, echo, chorus, flanger, phaser, auto-wah, distorsi, kompresor, dan crossfeed headphone yang alami." icon="lightning-bolt" >}}
   {{< ls-feature-card title="Rantai DSP" subtitle="Bangun rantai sinyal real-time Anda sendiri dari filter profesional dan band EQ, saturasi dan bit crusher, ditambah prosesor kreatif seperti tremolo dan lebar stereo." icon="chip" >}}
 
-  {{< ls-feature-card title="Equalizer Audio" subtitle="Sempurnakan suara Anda dengan equalizer multi-band, preset genre siap pakai, kontrol manual, dan gain preamp untuk mengangkat lagu pelan tanpa clipping." icon="adjustments" >}}
+  {{< ls-feature-card title="Ekualiser Audio" subtitle="Sempurnakan suara Anda dengan equalizer multi-band, preset genre siap pakai, kontrol manual, dan gain preamp untuk mengangkat lagu pelan tanpa clipping." icon="adjustments" >}}
   {{< ls-feature-card title="Visualizer Musik" subtitle="Saksikan visual animasi layar penuh yang bereaksi langsung terhadap musik Anda, memilih dari pustaka preset yang luas atau membiarkannya berputar otomatis." icon="sparkles" >}}
   {{< ls-feature-card title="Kontrol Pemutaran" subtitle="Sesuaikan kecepatan pemutaran tanpa mengubah pitch, simpan dan pulihkan antrean serta posisi Anda, dan gunakan timer tidur, acak, ulang, serta putar di latar belakang." icon="play" >}}
 
@@ -175,7 +175,7 @@ Desain Intuitif
 
   {{< ls-design-feature-card 
     image="/products/flacbox/screenshots/2048x2732/2.png"  
-    title="Equalizer Audio" 
+    title="Ekualiser Audio" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Equalizer kustom dengan preset, bass boost, dan preamp untuk suara yang lebih baik." 
@@ -317,19 +317,19 @@ Anda dapat menyesuaikan kecepatan pemindaian untuk pemuatan lebih cepat, meskipu
 Pembaca metadata **tidak mengubah** file audio asli Anda di cloud atau penyimpanan lokal. Jika Anda ingin mengedit tag, gunakan editor tag bawaan dari menu opsi file.<br><br>
 
 Jika sinkronisasi latar belakang diaktifkan, pembaca metadata akan terus berjalan bahkan saat aplikasi di latar belakang, tetapi perlu diingat bahwa iOS dapat menangguhkannya jika mengonsumsi terlalu banyak energi.<br>
-Untuk pustaka besar, disarankan untuk menyinkronkan metadata di versi desktop dan menggunakan fitur **cadangan & pemulihan data** untuk mentransfer ke perangkat mobile Anda.<br><br>
+Untuk pustaka besar, disarankan untuk menyinkronkan metadata di versi desktop dan menggunakan fitur **Cadangkan dan pulihkan** untuk mentransfer ke perangkat mobile Anda.<br><br>
 
 Gunakan tindakan **'Muat ulang metadata'** untuk memaksa penyegaran metadata penuh di seluruh pustaka Anda.<br><br>
 
-**Sinkronisasi Musik Online**<br>
+**Pemindaian penyimpanan cloud**<br>
 Sinkronisasi online memungkinkan Anda menambahkan musik dari penyimpanan cloud ke pustaka secara otomatis.<br>
-Buka **Pengaturan Pustaka Musik → Folder sinkronisasi**, pilih folder untuk dipindai, dan aplikasi akan menemukan dan menambahkan file audio yang didukung.<br><br>
+Buka **Pengaturan → Perpustakaan → Pemindaian penyimpanan cloud → Folder cloud**, pilih folder untuk dipindai, dan aplikasi akan menemukan dan menambahkan file audio yang didukung.<br><br>
 
-Sinkronisasi online hanya berfungsi **saat aplikasi aktif**, jadi sebaiknya biarkan aplikasi terbuka, terhubung ke daya, dan aktifkan **"Layar selalu aktif"** di pengaturan untuk sinkronisasi lebih cepat.<br>
-Anda juga dapat melakukan ini di desktop dan kemudian mentransfer pustaka ke mobile menggunakan cadangan & pemulihan.<br>
+Sinkronisasi online hanya berfungsi **saat aplikasi aktif**, jadi sebaiknya biarkan aplikasi terbuka, terhubung ke daya, dan aktifkan **"Cegah kunci layar"** di pengaturan untuk sinkronisasi lebih cepat.<br>
+Anda juga dapat melakukan ini di desktop dan kemudian mentransfer pustaka ke mobile menggunakan Cadangkan dan pulihkan.<br>
 Frekuensi sinkronisasi dapat dikonfigurasi (misalnya "segera" memulai sinkronisasi setiap kali aplikasi dibuka).
 
-**Sinkronisasi Musik Offline**<br>  
+**Pemindaian penyimpanan lokal**<br>  
 Ini memindai semua folder di dalam direktori **Dokumen** aplikasi dan menambahkan file lokal yang didukung ke pustaka musik.<br>
 File di luar sandbox aplikasi (karena keamanan iOS/macOS) harus ditambahkan secara manual.<br>
 Jalankan sinkronisasi offline secara berkala untuk menjaga pustaka tetap terbaru dengan file lokal Anda.<br><br>
@@ -339,7 +339,7 @@ Mengaktifkan mode offline untuk album, artis, genre, playlist, atau folder jarak
 Disimpan di bagian **Folder Offline**.<br><br>
 
 File baru yang ditambahkan ke folder jarak jauh yang sama akan diunduh secara otomatis.<br>
-Untuk **sinkronisasi ulang manual**, ketuk menu tiga titik dan pilih **"Sinkronisasi"**.<br><br>
+Untuk **sinkronisasi ulang manual**, ketuk menu tiga titik dan pilih **"Sinkronkan"**.<br><br>
 
 Anda juga dapat menyesuaikan **interval timeout sinkronisasi** di pengaturan untuk kontrol lebih baik atas perilaku sinkronisasi dan memastikan musik offline Anda tetap terbaru.<br><br>
 
@@ -358,7 +358,7 @@ Luncurkan Flacbox dengan mengetuk ikonnya di layar beranda perangkat Anda.<br><b
 
 **Hubungkan Layanan Cloud Anda**<br>
 • Buka tab **Koneksi**.<br>
-• Pilih **Hubungkan layanan cloud** dari menu.<br>
+• Pilih **Hubungkan penyimpanan cloud** dari menu.<br>
 • Pilih layanan cloud yang diinginkan dari daftar.<br>
 • Masukkan kredensial Anda dan ketuk **Selesai**.<br><br>
 
@@ -379,13 +379,13 @@ Anda memiliki dua opsi untuk menambahkan musik ke Flacbox: penambahan manual ata
 • Untuk membuat trek tersedia offline, gunakan pengelola unduhan bawaan atau aktifkan mode offline.<br><br>
 
 **Sinkronisasi Otomatis**<br>
-• Buka **Pengaturan Pustaka Musik**.<br>
-• Pilih **Folder sinkronisasi** untuk mengaktifkan sinkronisasi otomatis.<br>
+• Buka pengaturan **Perpustakaan**.<br>
+• Pilih **Pemindaian penyimpanan cloud** untuk mengaktifkan sinkronisasi otomatis.<br>
 • Aplikasi memindai folder yang dipilih, mengidentifikasi file audio, dan mengintegrasikannya ke pustaka Anda.<br><br>
 
 **Jelajahi Pustaka Musik Anda**<br>
 • Diatur berdasarkan jenis sumber dan tag musik.<br>
-• Bagian: Musik online, Musik offline, File lokal, dll.<br>
+• Bagian: File online, Musik offline, File lokal, dll.<br>
 • Kategori: Lagu, Album, Artis, Genre, Komposer.<br>
 • Gunakan **Pencarian** untuk menemukan trek dengan cepat.<br><br>
 
@@ -394,7 +394,7 @@ Anda memiliki dua opsi untuk menambahkan musik ke Flacbox: penambahan manual ata
 • Sesuaikan sinkronisasi metadata, personalisasi, preferensi sampul album, playlist, terbaru, dan favorit.<br><br>
 
 **Nikmati Musik Anda**<br>
-Setelah musik Anda teratur, gunakan toolbar atas untuk tindakan cepat seperti **Pencarian**, **Putar Semua**, **Acak**, dan **Lanjutkan Pemutaran**.<br><br>
+Setelah musik Anda teratur, gunakan toolbar atas untuk tindakan cepat seperti **Pencarian**, **Putar Semua**, **Acak semua**, dan **Lanjutkan Pemutaran**.<br><br>
 
 **Pelajari Lebih Lanjut**<br>
 Jelajahi tutorial dalam aplikasi atau kunjungi panduan ini:<br><br>
@@ -428,7 +428,7 @@ Anda juga dapat memutuskan akun cloud yang terhubung di aplikasi dan auth-token 
 {{% ls-details title="Bagaimana cara membuat playlist di Flacbox?" closed="true" %}}
 - Buka bagian Playlist.<br>
 - Ketuk tombol "+" atau tombol "..." di pojok kanan atas dan pilih "Playlist Baru."<br>
-- Masukkan nama untuk playlist dan ketuk "Simpan." Dialog "Tambah Lagu" akan muncul.<br>
+- Masukkan nama untuk playlist dan ketuk "Simpan." Dialog "Tambahkan lagu" akan muncul.<br>
 - Pilih trek yang ingin Anda tambahkan ke playlist.<br><br>
 
 [Baca selengkapnya](/docs/guide/flacbox/flacbox-guide-playlists)
@@ -442,7 +442,7 @@ Saat ini, aplikasi mendukung layanan cloud paling populer: iCloud Drive, Google 
 
 {{% ls-details title="Bagaimana cara menggunakan equalizer?" closed="true" %}}
 - Buka Layar Pemutar Audio.<br>
-- Ketuk ikon "Equalizer" di bagian bawah layar.<br>
+- Ketuk ikon "Ekualiser" di bagian bawah layar.<br>
 - Alihkan kontrol saklar di pojok kanan atas layar equalizer untuk mengaktifkan equalizer.<br>
 - Pilih salah satu preset yang tersedia (rock, pop, dance, disco..) atau ubah slider equalizer untuk membuat preset Anda sendiri.<br><br>
 
@@ -453,7 +453,7 @@ Tutorial lengkap tersedia di sini:<br>
 {{% ls-details title="Bagaimana cara mengaktifkan mode offline di Flacbox?" closed="true" %}}
 - Hubungkan Layanan Cloud:<br>
  • Buka tab "Koneksi".<br>
- • Pilih "Hubungkan layanan cloud" dan ikuti petunjuk untuk menghubungkan layanan yang diinginkan.<br><br>
+ • Pilih "Hubungkan penyimpanan cloud" dan ikuti petunjuk untuk menghubungkan layanan yang diinginkan.<br><br>
 
 - Navigasi ke Folder Musik:<br>
  • Buka layanan cloud yang terhubung dan temukan folder musik Anda.<br><br>
@@ -469,10 +469,10 @@ Tutorial lengkap tersedia di sini:<br>
  • Aplikasi akan terus memindai perubahan. File baru yang ditambahkan ke folder online akan diunduh secara otomatis.<br><br>
 
 - Konfigurasi Timeout Pemindaian:<br>
- • Buka "Pengaturan" > "Pengelola file" > "Folder offline" > "Interval waktu" untuk mengatur frekuensi pemindaian.<br><br>
+ • Buka "Pengaturan" > "Pengelola file" > "Interval sinkronisasi folder offline" untuk mengatur frekuensi pemindaian.<br><br>
 
 - Sinkronisasi Manual:<br>
- • Untuk sinkronisasi manual, buka "Pengaturan" > "Pengelola file" > "Folder offline" > "Folder offline tersinkronisasi."<br>
+ • Untuk sinkronisasi manual, buka "Pengaturan" > "Pengelola file" > "Folder offline" > "Folder offline yang disinkronkan."<br>
  • Ketuk "Tindakan lainnya" dan pilih "Mulai sinkronisasi."<br><br>
 
 [Baca selengkapnya](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -482,13 +482,13 @@ Tutorial lengkap tersedia di sini:<br>
 Setelah Anda menginstal aplikasi, buka layar "File Lokal" dan gulir ke bawah ke bagian "File di iPhone ini". Dari sana, pilih "Buka file..." jika Anda perlu memilih beberapa file audio atau "Buka folder..." jika Anda ingin memilih folder musik. Aplikasi akan memindai konten folder, dan semua file audio yang ditemukan akan dipilih. Navigasi ke folder musik Anda, ketuk "Buka" untuk mengonfirmasi pilihan Anda, dan file akan ditambahkan ke antrean pemutar. File-file ini akan diputar langsung dari lokasi yang dipilih tanpa disalin ke bundel aplikasi.<br><br>
 
 **Menambahkan Folder ke Favorit untuk Akses Cepat**<br>
-Sederhanakan prosesnya dengan menambahkan folder di perangkat Anda ke favorit. Dengan cara ini, Anda tidak perlu mengulangi langkah-langkah setiap kali ingin memutar musik. Buka layar "File Lokal", gulir ke bagian "Akses Cepat", dan ketuk "Favorit" untuk mengakses layar "File Favorit". Ketuk tombol tindakan lainnya (tiga titik) di pojok kanan atas dan pilih "Tambah Folder." Navigasi ke folder yang diinginkan dan ketuk "Buka" untuk mengonfirmasi. Folder Anda akan ditambahkan ke "File Favorit", memberikan akses cepat ke musik Anda.<br><br>
+Sederhanakan prosesnya dengan menambahkan folder di perangkat Anda ke favorit. Dengan cara ini, Anda tidak perlu mengulangi langkah-langkah setiap kali ingin memutar musik. Buka layar "File Lokal", gulir ke bagian "Akses Cepat", dan ketuk "Favorit" untuk mengakses layar "File Favorit". Ketuk tombol tindakan lainnya (tiga titik) di pojok kanan atas dan pilih "Tambahkan folder." Navigasi ke folder yang diinginkan dan ketuk "Buka" untuk mengonfirmasi. Folder Anda akan ditambahkan ke "File Favorit", memberikan akses cepat ke musik Anda.<br><br>
 
 **Mengimpor File Lokal ke Pustaka Musik**<br>
-Jika Anda lebih suka mengatur file lokal dalam pustaka musik, buka layar "Pustaka Musik", ketuk tombol tiga titik di pojok kanan atas, dan pilih "+ Tambah Musik." Pilih item menu "File Lokal", gulir ke bawah ke bagian "File di iPhone ini", dan ketuk "Buka File...". Pilih file yang ingin Anda tambahkan dan ketuk "Buka" untuk mengonfirmasi. Aplikasi akan memindai file yang dipilih dan menambahkannya ke pustaka musik Anda, mengaturnya berdasarkan metadata seperti artis, album, dan genre.<br><br>
+Jika Anda lebih suka mengatur file lokal dalam pustaka musik, buka layar "Perpustakaan", ketuk tombol tiga titik di pojok kanan atas, dan pilih "+ Tambah Musik." Pilih item menu "File Lokal", gulir ke bawah ke bagian "File di iPhone ini", dan ketuk "Buka File...". Pilih file yang ingin Anda tambahkan dan ketuk "Buka" untuk mengonfirmasi. Aplikasi akan memindai file yang dipilih dan menambahkannya ke pustaka musik Anda, mengaturnya berdasarkan metadata seperti artis, album, dan genre.<br><br>
 
 **Menambahkan File Lokal ke Playlist**<br>
-Untuk menambahkan file lokal ke playlist, buka layar "Playlist" dan ketuk tombol lainnya di pojok kanan atas. Pilih "+ Playlist Baru," masukkan nama untuk playlist baru Anda, dan di layar berikutnya, pilih opsi "File Lokal". Gulir ke bawah ke bagian "File di iPhone ini" dan ketuk "Buka File...". Pilih file audio yang ingin Anda tambahkan dan ketuk "Buka" untuk mengonfirmasi. File akan ditambahkan ke playlist Anda, di mana Anda dapat mengubah urutan lagu dan melakukan tindakan lain menggunakan tombol lainnya.<br><br>
+Untuk menambahkan file lokal ke playlist, buka layar "Daftar Putar" dan ketuk tombol lainnya di pojok kanan atas. Pilih "+ Playlist Baru," masukkan nama untuk playlist baru Anda, dan di layar berikutnya, pilih opsi "File Lokal". Gulir ke bawah ke bagian "File di iPhone ini" dan ketuk "Buka File...". Pilih file audio yang ingin Anda tambahkan dan ketuk "Buka" untuk mengonfirmasi. File akan ditambahkan ke playlist Anda, di mana Anda dapat mengubah urutan lagu dan melakukan tindakan lain menggunakan tombol lainnya.<br><br>
 
 Dengan langkah-langkah sederhana ini, Anda dapat membuka potensi penuh iPhone dan Mac Anda sebagai platform terbaik untuk menikmati koleksi musik lokal kesayangan Anda.<br><br>
 
@@ -496,7 +496,7 @@ Dengan langkah-langkah sederhana ini, Anda dapat membuka potensi penuh iPhone da
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara melanjutkan playlist dari tempat saya berhenti?" closed="true" %}}
-Pertama, pastikan "Simpan Status Pemutar Audio" diaktifkan di Pengaturan > Pemutar Audio > Umum. Saat Anda beralih ke playlist lain dan kembali, Anda akan melihat empat tindakan di toolbar atas di bawah sampul album: "Pencarian," "Lanjutkan Pemutaran," "Putar Semua," dan "Acak Semua." Ketuk "Lanjutkan Pemutaran" untuk melanjutkan playlist dari status dan posisi media terakhir yang disimpan.
+Pertama, pastikan "Simpan antrean pemutaran" dan "Simpan posisi pemutaran" diaktifkan di Pengaturan > Pemutar Audio > Umum. Saat Anda beralih ke playlist lain dan kembali, Anda akan melihat empat tindakan di toolbar atas di bawah sampul album: "Pencarian," "Lanjutkan Pemutaran," "Putar Semua," dan "Acak Semua." Ketuk "Lanjutkan Pemutaran" untuk melanjutkan playlist dari status dan posisi media terakhir yang disimpan.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara melihat lirik lagu di Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Anda dapat melihat lirik yang tertanam untuk trek di aplikasi dengan **mengikuti
 1. Mulai memutar file audio dengan mengetuknya.<br>
 2. Buka pemutar audio layar penuh.<br>
 3. Ketuk tombol "Tindakan Lainnya" di pojok kanan atas untuk melihat menu tindakan lainnya.<br>
-4. Pilih item menu "Lihat Komentar".<br>
+4. Pilih item menu "Lirik".<br>
 5. Di layar komentar trek, Anda memiliki tiga mode yang dapat Anda ubah dengan menggulir ke kanan: Komentar, Lirik Tertanam, dan File LRC.<br><br>
 
 **Mode**:<br>
@@ -518,7 +518,7 @@ Anda dapat melihat lirik yang tertanam untuk trek di aplikasi dengan **mengikuti
 {{% ls-details title="Bagaimana cara mentransfer musik ke Flacbox dari komputer saya?" closed="true" %}}
 Anda dapat menghubungkan komputer atau NAS pribadi menggunakan protokol SMB, WebDAV, atau DLNA. Alternatifnya, gunakan iTunes File Sharing untuk mentransfer musik.<br><br>
 
-Untuk menghubungkan komputer menggunakan protokol SMB ketuk "Hubungkan layanan cloud" → SMB. Masukkan alamat IP komputer dan nama folder bersama di bidang URL menggunakan format smb://alamat-ip-komputer/nama-folder-bersama, masukkan login dan kata sandi dan ketuk "Selesai". Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Layanan cloud".<br><br>
+Untuk menghubungkan komputer menggunakan protokol SMB ketuk "Hubungkan penyimpanan cloud" → SMB. Masukkan alamat IP komputer dan nama folder bersama di bidang URL menggunakan format smb://alamat-ip-komputer/nama-folder-bersama, masukkan login dan kata sandi dan ketuk "Selesai". Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Layanan cloud".<br><br>
 
 Tutorial lengkap tersedia di sini:<br>
 [Transfer file dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -576,9 +576,9 @@ Ya, Flacbox dapat digunakan sebagai pemutar buku audio yang andal.<br><br>
 • Untuk **file cloud**, hubungkan layanan seperti iCloud Drive, Google Drive, Dropbox, dan lainnya di dalam aplikasi Flacbox untuk mengakses buku audio dari jarak jauh.<br><br>
 
 **Fitur Pemutaran**<br>
-• Navigasi ke buku audio melalui **Pustaka Musik** atau **File Lokal**.<br>
+• Navigasi ke buku audio melalui **Perpustakaan** atau **File Lokal**.<br>
 • Flacbox mendukung **putar, jeda, lewati**, dan **kecepatan pemutaran yang dapat disesuaikan**.<br>
-• Anda dapat mengaktifkan tombol **Waktu Lewati** di pengaturan untuk navigasi cepat.<br>
+• Anda dapat mengaktifkan tombol **Lewati waktu ke depan** dan **Lewati waktu ke belakang** di pengaturan untuk navigasi cepat.<br>
 • Buat **Penanda audio** untuk menyimpan posisi Anda.<br>
 • Gunakan **Lanjutkan Pemutaran** untuk melanjutkan dari tempat Anda berhenti.<br><br>
 
@@ -599,13 +599,13 @@ Flacbox menyediakan solusi lengkap untuk pecinta buku audio di iPhone, iPad, dan
 Ya, Flacbox mendukung koneksi NAS menggunakan protokol **SMB**, **WebDAV**, dan **DLNA**.<br><br>
 
 **Untuk menghubungkan NAS menggunakan protokol SMB:**<br>
-• Ketuk **"Hubungkan layanan cloud" → SMB**.<br>
+• Ketuk **"Hubungkan penyimpanan cloud" → SMB**.<br>
 • Masukkan alamat IP server NAS dan nama folder bersama dalam format ini: `smb://ip-anda/folder-bersama`<br>
-• Pilih versi protokol: **Auto**, **SMB1**, atau **SMB2**.<br>
+• Pilih versi protokol: **Otomatis**, **SMB1**, atau **SMB2**.<br>
 • Masukkan login dan kata sandi (jika diperlukan).<br>
 • Ketuk **"Selesai"**.<br><br>
 
-Jika koneksi berhasil, Anda akan melihat NAS Anda di bagian **Layanan cloud**.<br>
+Jika koneksi berhasil, Anda akan melihat NAS Anda di bagian **Penyimpanan cloud**.<br>
 [Baca tutorial lengkap](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Untuk menghubungkan melalui protokol WebDAV:**<br>
@@ -615,7 +615,7 @@ Jika koneksi berhasil, Anda akan melihat NAS Anda di bagian **Layanan cloud**.<b
 • Anda dapat streaming dari Windows PC dengan mengaktifkan server media DLNA-nya.<br>
 [Baca panduan pengaturan DLNA](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br><br>
 
-**Bagian Perangkat yang Tersedia:**<br>
+**Bagian Perangkat yang tersedia:**<br>
 • Menampilkan semua perangkat NAS yang dapat ditemukan di jaringan lokal Anda.<br>
 • Ketuk nama perangkat untuk menghubungkan, lalu masukkan kredensial login jika diperlukan.<br><br>
 
@@ -632,7 +632,7 @@ Jika koneksi berhasil, Anda akan melihat NAS Anda di bagian **Layanan cloud**.<b
 
 **Hubungkan Layanan Cloud Anda**<br>
 • Buka tab **Koneksi**.<br>
-• Pilih **Hubungkan layanan cloud** dari menu.<br>
+• Pilih **Hubungkan penyimpanan cloud** dari menu.<br>
 • Pilih layanan cloud yang diinginkan dari daftar.<br>
 • Masukkan kredensial Anda dan ketuk **Selesai**.<br><br>
 
@@ -653,8 +653,8 @@ Anda dapat menambahkan musik secara manual atau otomatis menggunakan folder sink
 • Untuk membuat trek tersedia offline, gunakan pengelola unduhan atau aktifkan **Mode offline**.<br><br>
 
 **Sinkronisasi Otomatis**<br>
-• Buka **Pengaturan Pustaka Musik**.<br>
-• Pilih **Folder sinkronisasi** untuk mengaktifkan sinkronisasi otomatis.<br>
+• Buka pengaturan **Perpustakaan**.<br>
+• Pilih **Pemindaian penyimpanan cloud** untuk mengaktifkan sinkronisasi otomatis.<br>
 • Aplikasi memindai folder yang dipilih dan menambahkan file audio yang didukung ke pustaka Anda.<br><br>
 
 **Jelajahi Pustaka Musik Anda**<br>

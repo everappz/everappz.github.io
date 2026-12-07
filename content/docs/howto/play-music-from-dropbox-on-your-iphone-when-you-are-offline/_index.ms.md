@@ -41,23 +41,23 @@ Evermusic adalah percuma sepenuhnya dan tersedia untuk kedua-dua iPhone dan iPad
 
 ### Sambungkan Dropbox Anda
 
-Setelah Evermusic dipasang, buka tab **Sambungan** → **Sambung perkhidmatan awan**, pilih **Dropbox** daripada senarai akaun awan yang tersedia, dan tambah akaun anda. Anda boleh memberi kebenaran menggunakan aplikasi asli atau borang web dengan log masuk dan kata laluan. Sambungan ini selamat, dan Evermusic tidak mengakses akaun atau data anda.
+Setelah Evermusic dipasang, buka tab **Sambungan** → **Sambungkan storan awan**, pilih **Dropbox** daripada senarai akaun awan yang tersedia, dan tambah akaun anda. Anda boleh memberi kebenaran menggunakan aplikasi asli atau borang web dengan log masuk dan kata laluan. Sambungan ini selamat, dan Evermusic tidak mengakses akaun atau data anda.
 
 ## Nikmati Muzik Anda
 
 ### Perpustakaan Muzik Tanpa Had
 
-Sambungkan akaun awan tanpa had. Evermusic mengimbas storan yang disambungkan untuk fail audio (MP3, WAV dan banyak lagi), dan semua trek yang ditemui muncul dalam tab **Perpustakaan Muzik**. Hanya ketik untuk main.
+Sambungkan akaun awan tanpa had. Evermusic mengimbas storan yang disambungkan untuk fail audio (MP3, WAV dan banyak lagi), dan semua trek yang ditemui muncul dalam tab **Perpustakaan**. Hanya ketik untuk main.
 
 ### Tingkatkan Pengalaman Mendengar Anda
 
-Evermusic mempunyai penyama 10 jalur terbina dalam dengan pratetap, praamplifier dan penggalak bes. Peminat buku audio boleh menggunakan kawalan **penanda buku audio** dan **kelajuan main balik**. Terdapat juga **pemasa tidur**, kawalan skrin kunci dan sokongan penstriman untuk **Google Chromecast** dan **Apple TV**.
+Evermusic mempunyai penyama 10 jalur terbina dalam dengan pratetap, prapenguat dan penggalak bes. Peminat buku audio boleh menggunakan kawalan **penanda buku audio** dan **kelajuan main balik**. Terdapat juga **pemasa tidur**, kawalan skrin kunci dan sokongan penstriman untuk **Google Chromecast** dan **Apple TV**.
 
 ## Muat Turun untuk Main Balik Luar Talian
 
 ### Akses Luar Talian
 
-Muat turun trek kegemaran anda untuk main balik luar talian dengan memilih **Muat Turun** dalam menu pilihan. Evermusic juga menyertakan **cache pemain** — semua fail yang baru dimainkan boleh diakses secara luar talian dari bahagian **Fail**. Senarai main luar talian juga tersedia; hanya aktifkan **Tersedia Luar Talian** untuk mana-mana senarai main.
+Muat turun trek kegemaran anda untuk main balik luar talian dengan memilih **Muat turun** dalam menu pilihan. Evermusic juga menyertakan **cache pemain** — semua fail yang baru dimainkan boleh diakses secara luar talian dari bahagian **Fail**. Senarai main luar talian juga tersedia; hanya pilih **Aktifkan mod luar talian** untuk mana-mana senarai main.
 
 ## Edit Fail Audio Seperti Profesional
 

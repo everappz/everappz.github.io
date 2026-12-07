@@ -56,7 +56,7 @@ iPhone से USB फ्लैश या SD कार्ड कनेक्ट �
 
 एक बार जब आपको समर्थित iXpand Flash Drive मिल जाए, उदाहरण के लिए: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), इसे Lightning पोर्ट में डालें और एप्लिकेशन खोलें। आपको "डिवाइस कनेक्टेड" संदेश और डिवाइस जानकारी दिखाई देगी।
 
-बस "संपर्क" स्क्रीन खोलें और "जुड़े हुए उपकरण" अनुभाग तक स्क्रॉल करें।
+बस "कनेक्शन" स्क्रीन खोलें और "जुड़े हुए उपकरण" अनुभाग तक स्क्रॉल करें।
 
 ![Evermusic: जुड़े हुए उपकरण](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
 

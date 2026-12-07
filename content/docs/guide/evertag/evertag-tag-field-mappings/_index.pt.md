@@ -29,7 +29,7 @@ Utilize-o para compreender melhor como o Evertag organiza e edita dados de tags 
 - **MP4 (3g2, m4a, m4b, m4p, m4r, m4v, mp4)**: ----:com.apple.iTunes:Acoustid Id
 - **Vorbis Comments (flac, ogg)**: ACOUSTID_ID
 
-## Album
+## Álbum
 - **APE (ape)**: Album, ALBUM
 - **ASF/Windows Media (asf, wma)**: WM/AlbumTitle
 - **ID3v2 (afc, aif, aifc, aiff, mp3, wav)**: TALB
@@ -309,7 +309,7 @@ Utilize-o para compreender melhor como o Evertag organiza e edita dados de tags 
 - **MP4 (3g2, m4a, m4b, m4p, m4r, m4v, mp4)**: ----:com.apple.iTunes:LYRICIST
 - **Vorbis Comments (flac, ogg)**: LYRICIST
 
-## Classificação Consultiva de Letras
+## Classificação de Aviso Parental da Letra
 - **APE (ape)**: N/A
 - **ASF/Windows Media (asf, wma)**: N/A
 - **ID3v2 (afc, aif, aifc, aiff, mp3, wav)**: TXXX:ITUNESADVISORY
@@ -617,7 +617,7 @@ Utilize-o para compreender melhor como o Evertag organiza e edita dados de tags 
 - **MP4 (3g2, m4a, m4b, m4p, m4r, m4v, mp4)**: ©pub
 - **Vorbis Comments (flac, ogg)**: PUBLISHER
 
-## Classificação
+## Avaliação
 - **APE (ape)**: Rating, RATING
 - **ASF/Windows Media (asf, wma)**: WM/SharedUserRating
 - **ID3v2 (afc, aif, aifc, aiff, mp3, wav)**: POPM

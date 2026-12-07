@@ -76,16 +76,16 @@ A felhőfiókot az alkalmazáson belül is leválaszthatja — amikor ezt teszi,
 
 - Nyissa meg a **Lejátszási listák** szakaszt.<br>
 - Koppintson a **+** gombra vagy a jobb felső sarokban lévő **„..."** gombra, és válassza az **Új lejátszási lista** lehetőséget.<br>
-- Adjon nevet a lejátszási listának, és koppintson a **Mentés** gombra. Megjelenik a **Számok hozzáadása** párbeszédpanel.<br>
+- Adjon nevet a lejátszási listának, és koppintson a **Mentés** gombra. Megjelenik a **Dalok hozzáadása** párbeszédpanel.<br>
 - Válassza ki a lejátszási listához hozzáadni kívánt számokat, majd koppintson a **Kész** gombra.<br><br>
 
-Alapértelmezés szerint minden szám csak egyszer adható hozzá egy lejátszási listához. Az ismétlődő számok engedélyezéséhez kapcsolja be a **Beállítások → Zenetár → Lejátszási listák → Ismétlődések a lejátszási listában → Engedélyezés** lehetőséget. Később megváltoztathatja a dalok sorrendjét, átnevezheti a lejátszási listát, szerkesztheti a borítóképét, archiválhatja ZIP-ként, és exportálhatja M3U, CSV vagy TXT formátumban.<br><br>
+Alapértelmezés szerint minden szám csak egyszer adható hozzá egy lejátszási listához. Az ismétlődő számok engedélyezéséhez kapcsolja be a **Beállítások → Könyvtár → Lejátszási listák → Duplikátumok a lejátszási listában** lehetőséget. Később megváltoztathatja a dalok sorrendjét, átnevezheti a lejátszási listát, szerkesztheti a borítóképét, archiválhatja ZIP-ként, és exportálhatja M3U, CSV vagy TXT formátumban.<br><br>
 
 [Tudjon meg többet](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen felhőszolgáltatásokat, médiaszervereket és protokollokat támogat a Flacbox?" closed="true" %}}
-**A Flacbox szinte minden népszerű felhőtárhely-szolgáltatást, saját üzemeltetésű médiaszervert, fájlmegosztási protokollt és S3-kompatibilis objektumtárat támogat — mind egyetlen Csatlakozás a felhőtárhelyhez képernyőről.**<br><br>
+**A Flacbox szinte minden népszerű felhőtárhely-szolgáltatást, saját üzemeltetésű médiaszervert, fájlmegosztási protokollt és S3-kompatibilis objektumtárat támogat — mind egyetlen Felhőtárhely csatlakoztatása képernyőről.**<br><br>
 
 **Személyes felhőtárhely:** iCloud Drive · Google Drive · Dropbox · OneDrive (személyes és üzleti) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -106,7 +106,7 @@ Minden kapcsolat a szolgáltatás **hivatalos SDK-ját vagy nyílt protokollját
 **Nyissa meg a hanglejátszó képernyőt, koppintson az Equalizer ikonra, kapcsolja be az egyenlítőt, majd válasszon egy előbeállítást, vagy mozgassa a csúszkákat saját beállítás létrehozásához.**<br><br>
 
 - Nyissa meg a **Hanglejátszó** képernyőt.<br>
-- Koppintson a képernyő alján lévő **Equalizer** ikonra.<br>
+- Koppintson a képernyő alján lévő **Hangszínszabályzó** ikonra.<br>
 - Az aktiváláshoz kapcsolja át az egyenlítő képernyő jobb felső sarkában lévő kapcsolót.<br>
 - Válasszon az elérhető előbeállítások közül (Rock, Pop, Dance, Disco, Classical, Jazz, Acoustic, Bass Booster és más), vagy húzza a sávcsúszkákat saját előbeállítás létrehozásához.<br>
 - A **előerősítő** segítségével adhat hozzá összesített erősítést vagy csökkentheti azt. Koppintson a **Mentés** gombra az egyéni előbeállítás tetszőleges névvel való megőrzéséhez.<br><br>
@@ -118,12 +118,12 @@ A Flacbox **10 sávos egyenlítőt** használ, és az EQ AirPlay, Chromecast és
 {{% ls-details title="Hogyan engedélyezzem az offline módot a Flacboxban?" closed="true" %}}
 **Csatlakoztasson egy felhőszolgáltatást, keressen egy zenei mappát, koppintson a „További műveletek → Offline mód engedélyezése" lehetőségre — a mappa és az abba hozzáadott új fájlok automatikusan letöltődnek a Helyi fájlok → Offline mappák helyre.**<br><br>
 
-- **Csatlakozzon egy felhőszolgáltatáshoz:** nyissa meg a **Kapcsolatok** lapot. Válassza a **Csatlakozás egy felhőszolgáltatáshoz** lehetőséget, és kövesse az utasításokat.<br>
+- **Csatlakozzon egy felhőszolgáltatáshoz:** nyissa meg a **Kapcsolatok** lapot. Válassza a **Felhőtárhely csatlakoztatása** lehetőséget, és kövesse az utasításokat.<br>
 - **Navigáljon a zenei mappához:** nyissa meg a csatlakoztatott felhőszolgáltatást, és keresse meg a zenei mappát.<br>
 - **Offline mód engedélyezése:** koppintson a mappa neve melletti **„..."** gombra, és válassza az **Offline mód engedélyezése** lehetőséget.<br>
 - **Tartalom letöltése:** a kiválasztott mappa és annak összes tartalma letöltődik a **Helyi fájlok → Offline mappák** helyre.<br>
 - **Automatikus frissítések:** az alkalmazás folyamatosan figyeli a változásokat. Az online mappába hozzáadott új fájlok automatikusan letöltődnek.<br>
-- **Vizsgálati időkorlát beállítása:** lépjen a **Beállítások → Fájlkezelő → Offline mappák → Időintervallum** menübe a vizsgálati gyakoriság beállításához.<br>
+- **Vizsgálati időkorlát beállítása:** lépjen a **Beállítások → Fájlkezelő → Offline mappák szinkronizálási időköze** menübe a vizsgálati gyakoriság beállításához.<br>
 - **Kézi szinkronizálás:** a kézi szinkronizáláshoz lépjen a **Beállítások → Fájlkezelő → Offline mappák → Szinkronizált offline mappák** menübe. Koppintson a **„..."** gombra, és válassza a **Szinkronizálás indítása** lehetőséget.<br><br>
 
 [Tudjon meg többet](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -138,7 +138,7 @@ Az alkalmazás beolvassa a mappa tartalmát, a talált hangfájlokat hozzáadja 
 Nyissa meg a **Helyi fájlok** képernyőt, görgessen a **Gyors hozzáférés** részhez, és koppintson a **Kedvencek** elemre a **Kedvenc fájlok** képernyő megnyitásához. Koppintson a jobb felső sarokban lévő **„..."** további műveletek gombra, és válassza a **Mappa hozzáadása** lehetőséget. Navigáljon a kívánt mappához, és a megerősítéshez koppintson a **Megnyitás** gombra. A mappa hozzáadódik a **Kedvenc fájlok** listához, így gyorsan hozzáférhet zenéjéhez a lépések megismétlése nélkül.<br><br>
 
 **Helyi fájlok importálása a Zenetárba**<br>
-Ha a helyi fájlokat a zenetárban szeretné rendezni, nyissa meg a **Zenetár** képernyőt, koppintson a jobb felső sarokban lévő három pontos gombra, és válassza a **+ Zene hozzáadása** lehetőséget. Válassza a **Helyi fájlok** menüelemet, görgessen le az **Ezen iPhone fájljai** szakaszhoz, és koppintson a **Fájlok megnyitása…** lehetőségre. Válassza ki a hozzáadni kívánt fájlokat, és koppintson a **Megnyitás** gombra a megerősítéshez. Az alkalmazás beolvassa a kiválasztott fájlokat, és hozzáadja őket a zenetárhoz, előadó, album és műfaj szerinti metaadatok alapján rendezve.<br><br>
+Ha a helyi fájlokat a zenetárban szeretné rendezni, nyissa meg a **Könyvtár** képernyőt, koppintson a jobb felső sarokban lévő három pontos gombra, és válassza a **+ Zene hozzáadása** lehetőséget. Válassza a **Helyi fájlok** menüelemet, görgessen le az **Ezen iPhone fájljai** szakaszhoz, és koppintson a **Fájlok megnyitása…** lehetőségre. Válassza ki a hozzáadni kívánt fájlokat, és koppintson a **Megnyitás** gombra a megerősítéshez. Az alkalmazás beolvassa a kiválasztott fájlokat, és hozzáadja őket a zenetárhoz, előadó, album és műfaj szerinti metaadatok alapján rendezve.<br><br>
 
 **Helyi fájlok hozzáadása egy lejátszási listához**<br>
 Helyi fájlok lejátszási listához való hozzáadásához nyissa meg a **Lejátszási listák** képernyőt, és koppintson a jobb felső sarokban lévő további műveletek gombra. Válassza az **+ Új lejátszási lista** lehetőséget, adjon nevet az új lejátszási listának, majd a következő képernyőn válassza a **Helyi fájlok** lehetőséget. Görgessen le az **Ezen iPhone fájljai** szakaszhoz, és koppintson a **Fájlok megnyitása…** lehetőségre. Válassza ki a hozzáadni kívánt hangfájlokat, és koppintson a **Megnyitás** gombra a megerősítéshez. A fájlok hozzáadódnak a lejátszási listához, ahol megváltoztathatja a dalok sorrendjét és más műveleteket végezhet a további műveletek gombbal.<br><br>
@@ -147,18 +147,18 @@ Helyi fájlok lejátszási listához való hozzáadásához nyissa meg a **Lejá
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan lehet folytatni a lejátszási listát onnan, ahol abbahagytam?" closed="true" %}}
-**Engedélyezze a Hanglejátszó állapot mentése funkciót a Beállítások → Hanglejátszó → Általános menüben, majd koppintson a Lejátszás folytatása gombra bármely lejátszási lista, album, előadó vagy mappa tetején a folytatáshoz az utolsó pozíciótól.**<br><br>
+**Engedélyezze a Lejátszási sor mentése funkciót a Beállítások → Hanglejátszó → Általános menüben, majd koppintson a Lejátszás folytatása gombra bármely lejátszási lista, album, előadó vagy mappa tetején a folytatáshoz az utolsó pozíciótól.**<br><br>
 
-Amikor átváltott egy másik lejátszási listára és visszatér, négy műveletet lát a felső eszköztáron az albumborítókép alatt: **Keresés, Lejátszás folytatása, Összes lejátszása** és **Összes véletlenszerű lejátszása**. Koppintson a **Lejátszás folytatása** gombra a lejátszási lista folytatásához az utolsó mentett állapotból és médiapoziícóból. A **Lejátszási pozíció mentése** funkciót is engedélyezheti az egyes számokban elfoglalt pozíció emlékezéséhez — hangoskönyvek és hosszú mixek esetén hasznos.
+Amikor átváltott egy másik lejátszási listára és visszatér, négy műveletet lát a felső eszköztáron az albumborítókép alatt: **Keresés, Lejátszás folytatása, Összes lejátszása** és **Összes keverése**. Koppintson a **Lejátszás folytatása** gombra a lejátszási lista folytatásához az utolsó mentett állapotból és médiapoziícóból. A **Lejátszási pozíció mentése** funkciót is engedélyezheti az egyes számokban elfoglalt pozíció emlékezéséhez — hangoskönyvek és hosszú mixek esetén hasznos.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan jeleníthetők meg a dalszövegek a Flacboxban?" closed="true" %}}
-**Nyissa meg a teljes képernyős hanglejátszót, koppintson a „..." → Megjegyzések megtekintése gombra, majd csúsztatással váltson a Megjegyzések, Beágyazott dalszövegek és LRC-fájl módok között.**<br><br>
+**Nyissa meg a teljes képernyős hanglejátszót, koppintson a „..." → Dalszövegek gombra, majd csúsztatással váltson a Megjegyzések, Beágyazott dalszövegek és LRC-fájl módok között.**<br><br>
 
 1. Kezdjen el lejátszani egy számot.<br>
 2. Nyissa meg a teljes képernyős hanglejátszót.<br>
 3. Koppintson a jobb felső sarokban lévő **További műveletek** gombra.<br>
-4. Válassza a **Megjegyzések megtekintése** lehetőséget.<br>
+4. Válassza a **Dalszövegek** lehetőséget.<br>
 5. Csúsztassa jobbra a **Megjegyzések**, **Beágyazott dalszövegek** és **LRC-fájl** módok közötti váltáshoz.<br><br>
 
 **Módok:**<br>
@@ -172,7 +172,7 @@ Amikor átváltott egy másik lejátszási listára és visszatér, négy művel
 {{% ls-details title="Hogyan vigyük át a zenét számítógépről a Flacboxba?" closed="true" %}}
 **Zenét vihet át a Flacboxba SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive vagy iTunes / Finder fájlmegosztás útján — bármely módszer, amely hozzáférhetővé teszi a fájlokat az eszközön, működik.**<br><br>
 
-A számítógép **SMB** protokollal való csatlakoztatásához koppintson a **Csatlakozás egy felhőszolgáltatáshoz → SMB** lehetőségre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben a `smb://számítógép-ip-cím/megosztott-mappa-neve` formátumban, adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra. Ha a csatlakozás sikeres, a megosztás megjelenik a Kapcsolatok képernyő **Felhőszolgáltatások** szakaszában.<br><br>
+A számítógép **SMB** protokollal való csatlakoztatásához koppintson a **Felhőtárhely csatlakoztatása → SMB** lehetőségre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben a `smb://számítógép-ip-cím/megosztott-mappa-neve` formátumban, adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra. Ha a csatlakozás sikeres, a megosztás megjelenik a Kapcsolatok képernyő **Felhőtárhely** szakaszában.<br><br>
 
 [Teljes oktatóanyag: fájlok átvitele számítógépről iPhone-ra SMB protokollal](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -180,7 +180,7 @@ A **WebDAV** esetén minden lépés ugyanaz, kivéve az URL mezőt — használj
 
 [Teljes oktatóanyag: hogyan csatlakoztassunk NAS tárolót WebDAV segítségével és hallgassunk zenét iPhone-on vagy Macon](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-A **Wi-Fi Drive** egy népszerű technológia, amely lehetővé teszi a fájlok vezeték nélküli átvitelét számítógépről iOS-eszközre bármilyen asztali böngészőn keresztül. A funkció használatához az eszköznek és a számítógépnek ugyanazon a Wi-Fi hálózaton kell lenniük. Nyissa meg a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi segítségével** menüt, és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt, és adja meg az alkalmazás által megjelenített URL-t. Húzza és ejtse a fájlokat a számítógépről a megnyitott weboldalra, és azok szinte azonnal megjelennek az eszközön.<br><br>
+A **Wi-Fi Drive** egy népszerű technológia, amely lehetővé teszi a fájlok vezeték nélküli átvitelét számítógépről iOS-eszközre bármilyen asztali böngészőn keresztül. A funkció használatához az eszköznek és a számítógépnek ugyanazon a Wi-Fi hálózaton kell lenniük. Nyissa meg a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi-n keresztül** menüt, és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt, és adja meg az alkalmazás által megjelenített URL-t. Húzza és ejtse a fájlokat a számítógépről a megnyitott weboldalra, és azok szinte azonnal megjelennek az eszközön.<br><br>
 
 [Részletesebb oktatóanyag: hogyan vigyünk át fájlokat vezeték nélkül számítógépről iPhone-ra a WiFi-Drive segítségével](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -202,7 +202,7 @@ A zene letöltése és offline hallgatása előtt legalább egy felhőfiókot ke
 - Navigáljon a letölteni kívánt zenét tartalmazó mappába.<br>
 - Koppintson a jobb felső sarokban lévő **„..."** gombra, és válassza a **Kiválasztás** lehetőséget.<br>
 - Válassza ki a letölteni kívánt fájlokat, és koppintson a képernyő alján lévő **Letöltés** gombra.<br>
-- Kövesse a folyamatot a **Helyi fájlok → Átviteli sor** menüben.<br><br>
+- Kövesse a folyamatot a **Helyi fájlok → Fájlátvitelek** menüben.<br><br>
 
 **Offline mód engedélyezése előadóhoz, albumhoz, lejátszási listához vagy műfajhoz:**<br>
 - Nyissa meg az **Előadó / Album / Lejátszási lista / Műfaj** képernyőt.<br>
@@ -228,9 +228,9 @@ A teljes lista a támogatott fájlkiterjesztésekről:<br><br>
 - **Felhőfájlok** esetén csatlakoztassa az iCloud Drive-ot, Google Drive-ot, Dropboxot és más szolgáltatásokat a Flacbox alkalmazásban a hangoskönyvek távoli eléréséhez.<br><br>
 
 **Lejátszási funkciók**<br>
-- Navigáljon a hangoskönyvekhez a **Zenetár** vagy a **Helyi fájlok** menün keresztül.<br>
+- Navigáljon a hangoskönyvekhez a **Könyvtár** vagy a **Helyi fájlok** menün keresztül.<br>
 - A Flacbox támogatja a **lejátszást, szüneteltetést, ugrást** és a **beállítható lejátszási sebességet**.<br>
-- Engedélyezze a **Kihagyás** gombokat a beállításokban a 15, 30, 60 vagy bármely más másodperces ugráshoz.<br>
+- Engedélyezze az **Ugrás előre** és **Ugrás vissza** gombokat a beállításokban a 15, 30, 60 vagy bármely más másodperces ugráshoz.<br>
 - Hozzon létre **Hangkönyvjelzőket** a helyzet mentéséhez — tökéletes fejezetek vagy kedvenc részek esetén.<br>
 - Használja a **Lejátszás folytatása** funkciót az onnan való folytatáshoz, ahol abbahagyta, még az alkalmazás bezárása után is.<br><br>
 
@@ -247,13 +247,13 @@ A Flacbox teljes funkcionalitású megoldást kínál iPhone-on, iPaden és Maco
 **Igen — a Flacbox támogatja a NAS-kapcsolatokat SMB, WebDAV, FTP / FTPS, SFTP, NFS és DLNA / UPnP protokollokon keresztül, ami azt jelenti, hogy működik a Synology-val, QNAP-pal, WD My Cloud Home-mal, Buffalo-val, Apple Time Capsule-lal** és bármely más NAS-sal, amely ezen standard protokollok egyikét teszi elérhetővé.<br><br>
 
 **NAS csatlakoztatása SMB protokollal:**<br>
-- Koppintson a **Csatlakozás egy felhőszolgáltatáshoz → SMB** lehetőségre.<br>
+- Koppintson a **Felhőtárhely csatlakoztatása → SMB** lehetőségre.<br>
 - Adja meg a NAS-szerver IP-címét és a megosztott mappa nevét a `smb://az-ön-ip/megosztott-mappa` formátumban.<br>
-- Válassza a protokoll verzióját: **Auto**, **SMB1** vagy **SMB2**.<br>
+- Válassza a protokoll verzióját: **Automatikus**, **SMB1** vagy **SMB2**.<br>
 - Adja meg a bejelentkezési nevét és jelszavát (ha szükséges).<br>
 - Koppintson a **Kész** gombra.<br><br>
 
-Ha a csatlakozás sikeres, a NAS-a megjelenik a **Felhőszolgáltatások** szakaszban.<br>
+Ha a csatlakozás sikeres, a NAS-a megjelenik a **Felhőtárhely** szakaszban.<br>
 [Teljes oktatóanyag olvasása](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Csatlakozás WebDAV protokollon keresztül:**<br>
@@ -277,10 +277,10 @@ Ha a csatlakozás sikeres, a NAS-a megjelenik a **Felhőszolgáltatások** szaka
 {{% ls-details title="Támogatja a Flacbox a Plex, Jellyfin, Emby, Subsonic és Navidrome alkalmazásokat?" closed="true" %}}
 **Igen — a Flacbox natívan csatlakozik a Plex Media Serverhez, Jellyfinhez, Embyhez, Subsonichoz és Navidrome-hoz**, így streamelheti saját üzemeltetésű zenekönyvtárát anélkül, hogy bármikor ki kellene tenni az alapul szolgáló fájlmegosztást.<br><br>
 
-- **Plex Media Server** — koppintson a **Csatlakozás a felhőtárhelyhez → Plex** lehetőségre, jelentkezzen be Plex-fiókjával, és válasszon egy szervert. Az ugyanazon helyi hálózaton lévő Plex-szerverek automatikusan megjelennek az **Elérhető eszközök** menüben is.<br>
-- **Jellyfin** (nyílt forrású) — koppintson a **Csatlakozás a felhőtárhelyhez → Jellyfin** lehetőségre, adja meg a szerver URL-jét (pl. `http://szerver-ip:8096`) és a hitelesítő adatokat.<br>
-- **Emby** — koppintson a **Csatlakozás a felhőtárhelyhez → Emby** lehetőségre, majd adja meg a szerver URL-jét és bejelentkezési adatait.<br>
-- **Subsonic és Subsonic-kompatibilis szerverek** — koppintson a **Csatlakozás a felhőtárhelyhez → Subsonic** lehetőségre, adja meg a szerver URL-jét és a hitelesítő adatokat. Ez működik az eredeti **Subsonic** szerverrel, valamint a **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** alkalmazásokkal — bármivel, amely a Subsonic API-t használja.<br><br>
+- **Plex Media Server** — koppintson a **Felhőtárhely csatlakoztatása → Plex** lehetőségre, jelentkezzen be Plex-fiókjával, és válasszon egy szervert. Az ugyanazon helyi hálózaton lévő Plex-szerverek automatikusan megjelennek az **Elérhető eszközök** menüben is.<br>
+- **Jellyfin** (nyílt forrású) — koppintson a **Felhőtárhely csatlakoztatása → Jellyfin** lehetőségre, adja meg a szerver URL-jét (pl. `http://szerver-ip:8096`) és a hitelesítő adatokat.<br>
+- **Emby** — koppintson a **Felhőtárhely csatlakoztatása → Emby** lehetőségre, majd adja meg a szerver URL-jét és bejelentkezési adatait.<br>
+- **Subsonic és Subsonic-kompatibilis szerverek** — koppintson a **Felhőtárhely csatlakoztatása → Subsonic** lehetőségre, adja meg a szerver URL-jét és a hitelesítő adatokat. Ez működik az eredeti **Subsonic** szerverrel, valamint a **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** alkalmazásokkal — bármivel, amely a Subsonic API-t használja.<br><br>
 
 A csatlakozás után a szerver megjelenik a Kapcsolatok képernyőn a felhőfiókjai mellett. Böngészhet előadók, albumok, műfajok, lejátszási listák és a szerver saját mappaelrendezése szerint, letöltheti a számokat offline lejátszáshoz, hozzáadhatja őket a hanglejátszóhoz, sőt a Flacbox zenekönyvtárába is húzhatja őket, így megjelennek a globális Előadók / Albumok / Műfajok / Szerzők nézetekben.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ A csatlakozás után a szerver megjelenik a Kapcsolatok képernyőn a felhőfió
 {{% ls-details title="Támogatja a Flacbox az FTP-t, FTPS-t, SFTP-t és NFS-t?" closed="true" %}}
 **Igen — a Flacbox támogatja a klasszikus Unix fájlátviteli protokollokat: FTP, FTPS, SFTP (SSH fájlátviteli protokoll) és NFS.**<br><br>
 
-- **FTP / FTPS** — koppintson a **Csatlakozás a felhőtárhelyhez → FTP** lehetőségre, adja meg a gazdagép URL-jét az `ftp://szerver-neve` formátumban (vagy `ftps://szerver-neve` titkosított kapcsolathoz), adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra.<br>
-- **SFTP** — koppintson a **Csatlakozás a felhőtárhelyhez → SFTP** lehetőségre, adja meg a szerver címét, és hitelesítse magát jelszóval vagy SSH-kulcspárral. Az SFTP NAS-eszközökkel, Linux-gazdákkal és bármely `sshd`-t futtató szerverrel működik.<br>
-- **NFS (hálózati fájlrendszer)** — koppintson a **Csatlakozás a felhőtárhelyhez → NFS** lehetőségre, és adja meg a szerver címét és az exportált elérési utat. Hasznos Linux-gazdák, BSD-szerverek és az SMB helyett NFS-t preferáló NAS-eszközök esetén.<br><br>
+- **FTP / FTPS** — koppintson a **Felhőtárhely csatlakoztatása → FTP** lehetőségre, adja meg a gazdagép URL-jét az `ftp://szerver-neve` formátumban (vagy `ftps://szerver-neve` titkosított kapcsolathoz), adja meg a bejelentkezési nevét és jelszavát, majd koppintson a **Kész** gombra.<br>
+- **SFTP** — koppintson a **Felhőtárhely csatlakoztatása → SFTP** lehetőségre, adja meg a szerver címét, és hitelesítse magát jelszóval vagy SSH-kulcspárral. Az SFTP NAS-eszközökkel, Linux-gazdákkal és bármely `sshd`-t futtató szerverrel működik.<br>
+- **NFS (hálózati fájlrendszer)** — koppintson a **Felhőtárhely csatlakoztatása → NFS** lehetőségre, és adja meg a szerver címét és az exportált elérési utat. Hasznos Linux-gazdák, BSD-szerverek és az SMB helyett NFS-t preferáló NAS-eszközök esetén.<br><br>
 
 Ez az **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** és **DLNA / UPnP** mellett érhető el, amelyeket a Flacbox szintén natívan támogat.
 {{% /ls-details %}}
@@ -298,15 +298,15 @@ Ez az **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** és **DLNA / UPnP** mell
 {{% ls-details title="Támogatja a Flacbox az S3-kompatibilis objektumtárolót (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Igen — a Flacbox tartalmaz egy S3-kompatibilis csatlakozót, amely működik az AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces és bármely más S3-API végpontot biztosító szolgáltatással.**<br><br>
 
-Koppintson a **Csatlakozás a felhőtárhelyhez → S3 tároló** lehetőségre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. A csatlakozás után a tároló megjelenik a többi felhőszolgáltatása mellett — ugyanúgy böngészhet, streamelhet, letölthet, szinkronizálhat és adhat hozzá számokat a zenotárhoz.
+Koppintson a **Felhőtárhely csatlakoztatása → S3 tároló** lehetőségre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. A csatlakozás után a tároló megjelenik a többi felhőszolgáltatása mellett — ugyanúgy böngészhet, streamelhet, letölthet, szinkronizálhat és adhat hozzá számokat a zenotárhoz.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja a Flacbox az Apple CarPlay-t?" closed="true" %}}
 **Igen — a Flacbox teljes mértékben támogatja az Apple CarPlay-t**, dedikált lapokkal a **Könyvtárhoz**, **Kapcsolatokhoz**, **Helyi fájlokhoz** és **Beállításokhoz**, így böngészhet és vezérelheti a lejátszást közvetlenül az autó infotainment-képernyőjéről.<br><br>
 
-Streamelhet felhőtárhelyről, lejátszhat offline számokat, vezérelheti a véletlenszerű lejátszást, ismétlést, sorkezelést és még a **hangegyenlítőt** is anélkül, hogy felvenné a telefont. A CarPlay használatához győződjön meg arról, hogy a Siri engedélyezve van iPhone-ján, majd csatlakoztassa a járműhöz **USB-n vagy vezeték nélküli CarPlay-en** keresztül.<br><br>
+Streamelhet felhőtárhelyről, lejátszhat offline számokat, vezérelheti a véletlenszerű lejátszást, ismétlést, sorkezelést és még a **Hangszínszabályzót** is anélkül, hogy felvenné a telefont. A CarPlay használatához győződjön meg arról, hogy a Siri engedélyezve van iPhone-ján, majd csatlakoztassa a járműhöz **USB-n vagy vezeték nélküli CarPlay-en** keresztül.<br><br>
 
-Finomhangolja a CarPlay élményt a **Beállítások → CarPlay** menüben — rendezési lehetőségek, tartalom betöltési korlát (lapozás), menüikonok színátmenet-színe, képek megjelenítése a nagy könyvtárak gyorsabb betöltéséhez, és a **Lejátszás szüneteltetése csatlakozáskor** a hirtelen hangos hang elkerülésére.<br><br>
+Finomhangolja a CarPlay élményt a **Beállítások → CarPlay** menüben — rendezési lehetőségek, elemek száma oldalanként (lapozás), színséma, valamint a képek megjelenítése a nagy könyvtárak gyorsabb betöltéséhez.<br><br>
 
 [Olvassa el a teljes útmutatót](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -316,7 +316,7 @@ Finomhangolja a CarPlay élményt a **Beállítások → CarPlay** menüben — 
 
 **Vezeték nélküli átvitel asztali böngészőn keresztül**<br>
 1. Indítsa el az alkalmazást: nyissa meg a Flacboxot.<br>
-2. Csatlakozzon Wi-Fi-n: lépjen a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi segítségével** menübe.<br>
+2. Csatlakozzon Wi-Fi-n: lépjen a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi-n keresztül** menübe.<br>
 3. (Opcionális) Adjon hozzá biztonságot: szükség esetén adjon meg felhasználónevet és jelszót.<br>
 4. Indítsa el a Wi-Fi Drive-ot: koppintson a **Wi-Fi Drive indítása** gombra, és másolja a megadott URL-t.<br>
 5. Nyisson meg egy böngészőt (Safari, Chrome, Opera, Firefox stb.), és adja meg az URL-t.<br>
@@ -341,23 +341,23 @@ Megjegyzés: Győződjön meg arról, hogy a JavaScript engedélyezve van, és a
 {{% ls-details title="Le tudja játszani a Flacbox a FLAC fájlokat iPhone-on?" closed="true" %}}
 **Igen — a Flacbox natívan játssza le a FLAC veszteségmentes hangot iPhone-on, iPaden és Macon**, beleértve a nagyon nagy felbontású fájlokat is, teljes támogatással a beágyazott albumborítókhoz, dalszövegekhez és metaadatokhoz.<br><br>
 
-A FLAC fájlok közvetlenül streamelhetők a csatlakoztatott felhőtárhelyről, vagy helyben játszhatók le átalakítás vagy konvertálás nélkül. A legjobb eredmény érdekében nagyon nagy felbontású fájloknál hagyja az **Audio kodek** beállítást **Rendszer kodek + FFmpeg**-re, vagy válassza az **FFmpeg**-et a **Beállítások → Hanglejátszó → Általános** menüben, hogy a mintavételezési sebességet és a hangmagasság-korrekciót is módosíthassa.
+A FLAC fájlok közvetlenül streamelhetők a csatlakoztatott felhőtárhelyről, vagy helyben játszhatók le átalakítás vagy konvertálás nélkül. A legjobb eredmény érdekében nagyon nagy felbontású fájloknál hagyja a **Lejátszómotor** beállítást **Standard** értéken, vagy válassza az **Univerzális** (FFmpeg) lehetőséget a **Beállítások → Hanglejátszó → Általános** menüben, hogy a mintavételezési sebességet és a hangmagasság-korrekciót is módosíthassa.
 {{% /ls-details %}}
 
 {{% ls-details title="Le tudja játszani a Flacbox a DSD, DSF és DFF fájlokat?" closed="true" %}}
 **Igen — a Flacbox a beépített FFmpeg motoron keresztül játssza le a DSD-családba tartozó formátumokat (DSF, DFF).** A legtöbb fogyasztói DAC nem fogad el natív DSD-t Lightning / USB-C-n keresztül, ezért a DSD valós időben PCM-mé konvertálódik a kimenet előtt.<br><br>
 
-A legjobb eredmény érdekében DSD esetén kapcsolja át az **Audio kodeket** **FFmpeg**-re a **Beállítások → Hanglejátszó → Általános** menüben, és válasszon **88,2 kHz** vagy **96 kHz** **hangkimeneti mintavételezési sebességet**, amely megfelel a DAC-jának. Párosítsa a Flacboxot USB vagy Lightning DAC-kal a teljesen transzparens dekódoláshoz.
+A legjobb eredmény érdekében DSD esetén kapcsolja át a **Lejátszómotort** **Univerzális** értékre a **Beállítások → Hanglejátszó → Általános** menüben, és válasszon **88,2 kHz** vagy **96 kHz** **Hangkimenet mintavételi frekvenciája** értéket, amely megfelel a DAC-jának. Párosítsa a Flacboxot USB vagy Lightning DAC-kal a teljesen transzparens dekódoláshoz.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja a Flacbox a Hi-Res hangot (24 bit / 96 kHz)?" closed="true" %}}
-**Igen — a Flacbox támogatja a Hi-Res hanglejátszást az FFmpeg motoron keresztül, konfigurálható kimeneti mintavételezési sebességgel: 44,1, 48, 64, 88,2 és 96 kHz.**<br><br>
+**Igen — a Flacbox támogatja a Hi-Res hanglejátszást az FFmpeg motoron keresztül, konfigurálható kimeneti mintavételezési sebességgel 8 kHz-től 384 kHz-ig (beleértve a 44,1, 48, 88,2, 96, 176,4, 192, 352,8 és 384 kHz-et).**<br><br>
 
-A **Beállítások → Hanglejátszó → Általános** menüben váltson **Audio kodekre** az **FFmpeg** értékre, majd válassza ki a kívánt **hangkimeneti mintavételezési sebességet** és csatornák számát. Párosítsa ezt egy kompatibilis **külső DAC-kal vagy USB / Lightning hanginterfésszel** a bitpontos kimenethez iPhone-ról, iPadről vagy Macről.
+A **Beállítások → Hanglejátszó → Általános** menüben váltson a **Lejátszómotor** beállításnál **Univerzális** értékre, majd válassza ki a kívánt **Hangkimenet mintavételi frekvenciája** értéket és a csatornák számát. Párosítsa ezt egy kompatibilis **külső DAC-kal vagy USB / Lightning hanginterfésszel** a bitpontos kimenethez iPhone-ról, iPadről vagy Macről.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan használjak külső USB DAC-ot a Flacboxszal?" closed="true" %}}
-**Csatlakoztassa az USB DAC-ot az iPhone-hoz, iPadhez vagy Machoz (Lightning-to-USB, USB-C adapteren vagy közvetlenül), majd a Beállítások → Hanglejátszó → Általános menüben váltson az FFmpeg kodekre, és válassza ki a DAC által elvárt mintavételezési sebességet és csatornaszámot.**<br><br>
+**Csatlakoztassa az USB DAC-ot az iPhone-hoz, iPadhez vagy Machoz (Lightning-to-USB, USB-C adapteren vagy közvetlenül), majd a Beállítások → Hanglejátszó → Általános menüben váltsa a lejátszómotort Univerzális értékre, és válassza ki a DAC által elvárt mintavételezési sebességet és csatornaszámot.**<br><br>
 
 Sok audiofil DAC **88,2 kHz** vagy **96 kHz** **Sztereó** kimenetet preferál. Csökkentse a **Hangkimenet preferált IO puffertartam** értékét körülbelül **5 ms (0,005 s)**-ra az alacsony késleltetés érdekében, majd növelje kissé, ha zörejeket hall. A Flacbox a legtöbb osztálykompatibilis USB DAC-kal és Lightning DAC-kal működik, beleértve az AudioQuest, iFi, Chord, FiiO, Topping és mások termékeit.
 {{% /ls-details %}}
@@ -369,7 +369,7 @@ Nincs szükség konvertálásra: töltse fel a fájlokat az iCloud Drive-ra, Dro
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja a Flacbox a többcsatornás vagy 5.1-es surround kimenetet?" closed="true" %}}
-**Igen — a Flacbox lehetővé teszi a Mono, Sztereó, Közép/Bal/Jobb, Közép/Bal/Jobb/Surround, ITU BS.775-1, 5.1 Surround és SDDS kiválasztását** a **Beállítások → Hanglejátszó → Általános → Hangkimenet csatornák száma** menüben (FFmpeg kodek szükséges).<br><br>
+**Igen — a Flacbox lehetővé teszi a Mono, Sztereó, Közép/Bal/Jobb, Közép/Bal/Jobb/Surround, ITU BS.775-1, 5.1 Surround és SDDS kiválasztását** a **Beállítások → Hanglejátszó → Általános → Hangkimeneti csatornák száma** menüben (az Univerzális lejátszómotor szükséges).<br><br>
 
 Ez hasznos külső többcsatornás DAC-okkal és AV-vevőkkel. A legtöbb felhasználónak **Sztereón** kell maradnia, hacsak nem rendelkezik konkrét többcsatornás hardverrel, mivel az iPhone beépített hangszórói és a legtöbb fejhallgató sztereó.
 {{% /ls-details %}}
@@ -377,7 +377,7 @@ Ez hasznos külső többcsatornás DAC-okkal és AV-vevőkkel. A legtöbb felhas
 {{% ls-details title="Támogatja a Flacbox a hangmagasság-korrekciót?" closed="true" %}}
 **Igen — a Flacbox hangmagasság-korrekciót kínál széles tartományban, -1000-től +1000 centen**, a **Beállítások → Hanglejátszó → Hangmagasság-korrekció** menüben konfigurálható.<br><br>
 
-Használja a **Precíz módot** (koppintson a jobb felső sarokban lévő konfigurációs ikonra) a finomabb beállításokhoz. A hangmagasság-korrekció az **FFmpeg** kodek útvonalon érhető el, ezért győződjön meg arról, hogy az **FFmpeg** van kiválasztva a **Beállítások → Hanglejátszó → Általános → Audio kodek** menüben a hozzáféréshez.
+Használja a **Precíz módot** (koppintson a jobb felső sarokban lévő konfigurációs ikonra) a finomabb beállításokhoz. A hangmagasság-korrekció az **Univerzális** és a **Hangeffektek** lejátszómotorral érhető el, ezért győződjön meg arról, hogy ezek egyike van kiválasztva a **Beállítások → Hanglejátszó → Általános → Lejátszómotor** menüben a hozzáféréshez.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan importáljak M3U, M3U8 vagy CUE lejátszási listát a Flacboxba?" closed="true" %}}
@@ -389,7 +389,7 @@ Az alkalmazás értelmezi a lejátszási lista fájlját, megkeresi az egyes hiv
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan exportáljak lejátszási listát a Flacboxból M3U, CSV vagy TXT formátumba?" closed="true" %}}
-**Nyissa meg a lejátszási listát, koppintson a „..." menüre, és válassza a „Dalok listájának exportálása" lehetőséget — az eredményt M3U, M3U8, CSV vagy TXT formátumban mentheti.**<br><br>
+**Nyissa meg a lejátszási listát, koppintson a „..." menüre, és válassza a „Lista exportálása" lehetőséget — az eredményt M3U, M3U8, CSV vagy TXT formátumban mentheti.**<br><br>
 
 Ugyanez a művelet elérhető albumokhoz, előadókhoz, műfajokhoz, a Legutóbbiak listához és a Kedvencek listához is. Használja az M3U-t más lejátszókba való visszaimportáláshoz, CSV-t táblázatokhoz, és TXT-t egyszerű, emberi olvasásra alkalmas másolathoz.<br><br>
 
@@ -399,7 +399,7 @@ Ugyanez a művelet elérhető albumokhoz, előadókhoz, műfajokhoz, a Legutóbb
 {{% ls-details title="Hogyan közvetíthetek zenét a Flacboxból Google Chromecastra vagy AirPlay-re?" closed="true" %}}
 **Nyissa meg a hanglejátszót, koppintson az AirPlay vagy Chromecast ikonra, és válasszon a hangsugárzót, TV-t vagy AV-vevőt a listából.**<br><br>
 
-Az **AirPlay 2** és a **Google Chromecast** egyaránt támogatott iOS-en — a gombok hozzáadhatók a főlejátszó képernyőjéhez a **Beállítások → Hanglejátszó → Személyre szabás → Főképernyő-műveletek** menün keresztül. Előfordulhat, hogy egyes hi-res formátumokat transzkódolni kell a Chromecast lejátszáshoz. Az AirPlay 2 lehetővé teszi a lejátszást egyszerre több HomePodra vagy Apple TV-re is.
+Az **AirPlay 2** és a **Google Chromecast** egyaránt támogatott iOS-en — a gombok hozzáadhatók a főlejátszó képernyőjéhez a **Beállítások → Hanglejátszó → Személyre szabás → Műveletek a főképernyőn** menün keresztül. Előfordulhat, hogy egyes hi-res formátumokat transzkódolni kell a Chromecast lejátszáshoz. Az AirPlay 2 lehetővé teszi a lejátszást egyszerre több HomePodra vagy Apple TV-re is.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezzem a Flacbox widgeteket iPhone kezdőképernyőjén vagy zárolási képernyőjén?" closed="true" %}}
@@ -409,21 +409,21 @@ A widget megjeleníti az aktuálisan lejátszott számot albumborítóval és al
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szerkeszthetem az MP3 tageket a Flacboxból?" closed="true" %}}
-**Koppintson a „..." gombra bármely számon, és válassza az Audio tagek szerkesztése lehetőséget a beépített tagszerkesztő megnyitásához — megváltoztathatja a címet, előadót, albumot, évet, műfajt, dalszövegeket, albumborítót és egyebeket.**<br><br>
+**Koppintson a „..." gombra bármely számon, és válassza az Audiocímkék szerkesztése lehetőséget a beépített tagszerkesztő megnyitásához — megváltoztathatja a címet, előadót, albumot, évet, műfajt, dalszövegeket, albumborítót és egyebeket.**<br><br>
 
-Online fájloknál a Flacbox ideiglenesen letölti a számot, lehetővé teszi a szerkesztést, majd újra feltölti a felhőszolgáltatásba. Ezt a viselkedést a **Beállítások → Audio tagszerkesztő** menüben konfigurálhatja — beleértve az albumborító méretezését, azt, hogy a változások automatikusan visszakerülnek-e a felhőfájlokba, és mely gombok jelennek meg a szerkesztő főképernyőjén. A sok fájlon egyszerre végzett mélyebb kötegelt szerkesztéshez telepítse a kísérő **Evertag** alkalmazást. [Tudjon meg többet az Evertagről](/products/evertag/).
+Online fájloknál a Flacbox ideiglenesen letölti a számot, lehetővé teszi a szerkesztést, majd újra feltölti a felhőszolgáltatásba. Ezt a viselkedést a **Beállítások → Audiocímke-szerkesztő** menüben konfigurálhatja — beleértve az albumborító méretezését, azt, hogy a változások automatikusan visszakerülnek-e a felhőfájlokba, és mely gombok jelennek meg a szerkesztő főképernyőjén. A sok fájlon egyszerre végzett mélyebb kötegelt szerkesztéshez telepítse a kísérő **Evertag** alkalmazást. [Tudjon meg többet az Evertagről](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan javítsam a hiányzó albumborítókat a Flacboxban?" closed="true" %}}
-**Nyissa meg a Beállítások → Könyvtár → Albumborítók menüt, engedélyezze az „Online fájlok albumborítóinak betöltése" és a „Keresés a mappában" lehetőségeket, majd szükség esetén növelje a borítóminőséget — az alkalmazás beágyazott képeket húz le a felhőfájlokból, és JPEG / PNG képeket használ, amelyek a hangfájlok mellett tárolódnak, ha nem létezik beágyazott borító.**<br><br>
+**Nyissa meg a Beállítások → Könyvtár → Albumborítók menüt, engedélyezze az „Online fájlok albumborítóinak betöltése" és a „Keresés a mappában" lehetőségeket, majd szükség esetén növelje a Minőség értékét — az alkalmazás beágyazott képeket húz le a felhőfájlokból, és JPEG / PNG képeket használ, amelyek a hangfájlok mellett tárolódnak, ha nem létezik beágyazott borító.**<br><br>
 
-Az **Összes törlése** gombra is koppinthat a borítócache törlésére és a frissítés kényszerítésére. Egy adott borító manuális cseréjéhez koppintson a **„..." → Kép szerkesztése** gombra az albumon, lejátszási listán vagy számon, és válasszon új képet a fotókönyvtárból, a Fájlok alkalmazásból vagy a csatlakoztatott felhőszolgáltatások egyikéből. A hangfájlban magában tárolt képanyag mélyebb vezérléséhez használja az **Audio tagek szerkesztése** lehetőséget vagy az **Evertag** kísérő alkalmazást.
+Az **Összes törlése** gombra is koppinthat a borítócache törlésére és a frissítés kényszerítésére. Egy adott borító manuális cseréjéhez koppintson a **„..." → Kép szerkesztése** gombra az albumon, lejátszási listán vagy számon, és válasszon új képet a fotókönyvtárból, a Fájlok alkalmazásból vagy a csatlakoztatott felhőszolgáltatások egyikéből. A hangfájlban magában tárolt képanyag mélyebb vezérléséhez használja az **Audiocímkék szerkesztése** lehetőséget vagy az **Evertag** kísérő alkalmazást.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan törölhetek egy dalt a Flacboxból a felhőtárhelyről való törlés nélkül?" closed="true" %}}
-**Bármely számon koppintson a „..." → Törlés a Zenotárból gombra — ez eltávolítja a dalt a könyvtár adatbázisából, de a fájlt érintetlenül hagyja a felhőtárhelyen és a Helyi fájlokban.**<br><br>
+**Bármely számon koppintson a „..." → Törlés a könyvtárból gombra — ez eltávolítja a dalt a könyvtár adatbázisából, de a fájlt érintetlenül hagyja a felhőtárhelyen és a Helyi fájlokban.**<br><br>
 
-A fájl felhőből vagy helyi eszközről való eltávolításához válassza a **Törlés a felhőszolgáltatásból** vagy a **Törlés a helyi fájlokból** lehetőséget. Ezek a romboló műveletek nem vonhatók vissza, ezért legyen óvatos, ha több fájl van kiválasztva.
+A fájl felhőből vagy helyi eszközről való eltávolításához válassza a **Törlés a felhőtárhelyről** vagy a **Törlés a helyi fájlokból** lehetőséget. Ezek a romboló műveletek nem vonhatók vissza, ezért legyen óvatos, ha több fájl van kiválasztva.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan készítsek biztonsági mentést és visszaállítsam a Flacbox zenekönyvtáramat?" closed="true" %}}
@@ -447,15 +447,15 @@ Az élethosszig tartó alkalmazáson belüli vásárlások nem előfizetések, �
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan védhessem jelszóval a Flacboxot?" closed="true" %}}
-**Nyissa meg a Beállítások → Jelszó menüt, koppintson az Engedélyezés gombra, és válasszon egy 4 jegyű kódot — minden egyes alkalmazásindításkor meg kell adnia azt.**<br><br>
+**Nyissa meg a Beállítások → Jelszó menüt, koppintson a Jelkód bekapcsolása gombra, és válasszon egy 4 jegyű kódot — minden egyes alkalmazásindításkor meg kell adnia azt.**<br><br>
 
 A Flacbox rögzített 4 jegyű numerikus jelszót használ. A jelszó megakadályozza, hogy az eszközéhez hozzáférő bárki megnyissa a Flacboxot és böngéssze a csatlakoztatott felhőfiókokat, letöltött fájlokat és könyvtárat. Kombinálja az iOS Face ID / Touch ID funkcióval az eszközön a további védelemért.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezzem a sötét módot a Flacboxban?" closed="true" %}}
-**Nyissa meg a Beállítások → Személyre szabás → Színséma menüt, majd válasszon a Sötét, Világos vagy Alapértelmezett lehetőségek közül (ami a rendszer megjelenését követi).**<br><br>
+**Nyissa meg a Beállítások → Személyre szabás → Színséma menüt, majd válasszon a Sötét, Világos vagy Automatikus lehetőségek közül (ami a rendszer megjelenését követi).**<br><br>
 
-Az **Alkalmazás ikon** menüben alternatív alkalmazásikonokat is választhat a **Beállítások → Személyre szabás → Alkalmazás ikon** (Premium) menüben, és elmozdított albumborítót választhat az alkalmazás háttereként a **Háttérstílus** alatt.
+Elmosódott albumborítót is választhat az alkalmazás háttereként a **Beállítások → Személyre szabás → Háttérstílus** menüben.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan változtassam meg a lejátszási sebességet a Flacboxban?" closed="true" %}}
@@ -467,7 +467,7 @@ Az alapértelmezett sebességet a **Beállítások → Hanglejátszó → Leját
 {{% ls-details title="Hogyan állítsak be alvásidőzítőt a Flacboxban?" closed="true" %}}
 **Nyissa meg a Beállítások → Hanglejátszó → Alvásidőzítő menüt, kapcsolja be, és válassza meg, mennyi ideig szeretné hallgatni a zenét, mielőtt leáll.**<br><br>
 
-Az **Alvásidőzítő** gombot közvetlenül a hanglejátszó képernyőjén is engedélyezheti a **Beállítások → Hanglejátszó → Személyre szabás → Főképernyő-műveletek** menün keresztül való hozzáadásával. Koppintson az Alvásidőzítő képernyő jobb felső sarkában lévő konfigurációs ikonra a percenkénti precíz beállítások engedélyezéséhez.
+Az **Alvásidőzítő** gombot közvetlenül a hanglejátszó képernyőjén is engedélyezheti a **Beállítások → Hanglejátszó → Személyre szabás → Műveletek a főképernyőn** menün keresztül való hozzáadásával. Koppintson az Alvásidőzítő képernyő jobb felső sarkában lévő konfigurációs ikonra a percenkénti precíz beállítások engedélyezéséhez.
 {{% /ls-details %}}
 
 {{% ls-details title="Használhatom a Flacboxot internet-kapcsolat nélkül?" closed="true" %}}
@@ -479,7 +479,7 @@ Az offline tartalom a **Helyi fájlok** alatt él, és tovább működik repül�
 {{% ls-details title="Scrobbolja a Flacbox a Last.fm-re?" closed="true" %}}
 **Igen — a Flacbox támogatja a Last.fm scrobbling funkciót, így minden lejátszott szám automatikusan naplózódik a Last.fm-profiljára.**<br><br>
 
-Csatlakoztassa Last.fm-fiókját a **Kapcsolatok → Egyéb szolgáltatások** szakaszból. A csatlakoztatás után az összes lejátszási statisztika a háttérben kerül a Last.fm-re. Ezután meglátogathatja Last.fm-profilját a hallgatási trendek, a heti legjobb előadók és személyre szabott ajánlások megtekintéséhez.<br><br>
+Csatlakoztassa Last.fm-fiókját a **Beállítások → Last.fm** menüben. A csatlakoztatás után az összes lejátszási statisztika a háttérben kerül a Last.fm-re. Ezután meglátogathatja Last.fm-profilját a hallgatási trendek, a heti legjobb előadók és személyre szabott ajánlások megtekintéséhez.<br><br>
 
 [Olvassa el a teljes beállítási útmutatót](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Az alkalmazás számos lokalizációt támogat, beleértve az angolt, franciát,
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan kereshetek dal, album vagy előadó után a Flacboxban?" closed="true" %}}
-**Koppintson a nagyítólencse ikonra bármely listában — Zenotár, Lejátszási listák, Albumok, Előadók, Műfajok vagy egy mappán belül —, és gépeljen nevet az eredmények azonnali szűréséhez.**<br><br>
+**Koppintson a nagyítólencse ikonra bármely listában — Könyvtár, Lejátszási listák, Albumok, Előadók, Műfajok vagy egy mappán belül —, és gépeljen nevet az eredmények azonnali szűréséhez.**<br><br>
 
 A keresés helyi és teljesen offline működik a könyvtár adatbázisa alapján, így az eredmények gépelés közben jelennek meg akár lassú hálózaton is. Kereshet egy adott lejátszási listán, albumon vagy mappán belül is, hogy megtaláljon egy számos zeneszámok közül. Számok, albumok, előadók, műfajok, szerzők és mappák mind kereshetők.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ A keresés helyi és teljesen offline működik a könyvtár adatbázisa alapjá
 {{% ls-details title="Működik a Flacbox Bluetooth fejhallgatókkal, AirPodokkal és külső DAC-okkal?" closed="true" %}}
 **Igen — a Flacbox bármely hangkimeneten lejátszik, amelyet iPhone-ja, iPadje vagy Macja használhat: beépített hangszórók, vezetékes fejhallgatók, Bluetooth eszközök (AirPods, Beats, Sony, Bose stb.) és USB / Lightning DAC-ok.**<br><br>
 
-Hi-Res kimenethez külső DAC-ra, váltsa a hangkodeket **FFmpeg**-re a **Beállítások → Hanglejátszó → Általános** menüben, és válassza ki a megfelelő **hangkimeneti mintavételezési sebességet** és csatornák számát. Az AirPods szár vezérlői (lejátszás / szünet, következő / előző) a vártnak megfelelően működnek, és a zárolási képernyő vezérlők testreszabhatók a **Beállítások → Hanglejátszó → Személyre szabás → Lejátszásvezérlők a zárolási képernyőn** menüben.
+Hi-Res kimenethez külső DAC-ra, váltsa a lejátszómotort **Univerzális** értékre a **Beállítások → Hanglejátszó → Általános** menüben, és válassza ki a megfelelő **Hangkimenet mintavételi frekvenciája** értéket és a csatornák számát. Az AirPods szár vezérlői (lejátszás / szünet, következő / előző) a vártnak megfelelően működnek, és a zárolási képernyő vezérlők testreszabhatók a **Beállítások → Hanglejátszó → Személyre szabás → Lejátszási vezérlők a lezárási képernyőn** menüben.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan használhatok USB flash meghajtót vagy SD-kártyát a Flacboxszal iPhone-on vagy iPaden?" closed="true" %}}
-**Csatlakoztassa a meghajtót iPhone-jához vagy iPadjéhez a Lightning-to-USB vagy USB-C adapteren keresztül, majd a Flacboxban nyissa meg a Helyi fájlok → Ezen iPhone fájljai → Mappa megnyitása menüt, navigáljon a meghajtóhoz, és válassza ki a zenei mappát.**<br><br>
+**Csatlakoztassa a meghajtót iPhone-jához vagy iPadjéhez a Lightning-to-USB vagy USB-C adapteren keresztül, majd a Flacboxban nyissa meg a Helyi fájlok → Ezen iPhone fájljai → Mappa megnyitása... menüt, navigáljon a meghajtóhoz, és válassza ki a zenei mappát.**<br><br>
 
 A Flacbox közvetlenül a meghajtóról játssza le a fájlokat anélkül, hogy belső tárolóra másolná azokat, ami nagyon nagy veszteségmentes könyvtárak esetén hasznos. Ugyanolyan módon számokat is importálhat a zenekönyvtárba vagy lejátszási listákhoz adhatja őket. Az alkalmazás támogatja az **Apple Certified kártyaolvasókat** és az **iXpand Flash Drives** meghajtókat — iXpand esetén helyezze be a Lightning-portba, és a meghajtó automatikusan megjelenik a Kapcsolatok képernyőn. Lásd a teljes lépésről lépésre szóló utasításokat a [Hogyan csatlakoztassunk USB flash meghajtót az iPhone-hoz és hallgassunk zenét](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) cikkben.
 {{% /ls-details %}}
 
 {{% ls-details title="Miért nem szinkronizál a felhőalapú zenéim a Flacboxban?" closed="true" %}}
-**A legtöbb szinkronizálási problémát lejárt auth-token, alkalmazás-háttérbe helyezés vagy aktív internetkapcsolat hiánya okozza — nyissa meg a Kapcsolatokat, engedélyezze újra a szolgáltatást, majd futtassa kézzel a szinkronizálást a Beállítások → Könyvtár → Online szinkronizálás menüből.**<br><br>
+**A legtöbb szinkronizálási problémát lejárt auth-token, alkalmazás-háttérbe helyezés vagy aktív internetkapcsolat hiánya okozza — nyissa meg a Kapcsolatokat, engedélyezze újra a szolgáltatást, majd futtassa kézzel a szinkronizálást a Beállítások → Könyvtár → Felhőtárhely vizsgálata menüből.**<br><br>
 
-Az online szinkronizálás csak akkor fut, ha az alkalmazás az előtérben van, ezért egy nagy könyvtár szinkronizálása eltarthat egy ideig. A gyorsítás érdekében tartsa nyitva a Flacboxot, csatlakoztassa az eszközt tápellátáshoz, és engedélyezze a **Beállítások → Képernyő → Mindig aktív** lehetőséget. Nagyon nagy könyvtárak esetén futtassa a szinkronizálást az alkalmazás asztali verziójában, és vigye át az eredményt iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
+Az online szinkronizálás csak akkor fut, ha az alkalmazás az előtérben van, ezért egy nagy könyvtár szinkronizálása eltarthat egy ideig. A gyorsítás érdekében tartsa nyitva a Flacboxot, csatlakoztassa az eszközt tápellátáshoz, és engedélyezze a **Beállítások → Ablak → Képernyőzár megakadályozása** lehetőséget. Nagyon nagy könyvtárak esetén futtassa a szinkronizálást az alkalmazás asztali verziójában, és vigye át az eredményt iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan lépjek kapcsolatba a Flacbox támogatással?" closed="true" %}}

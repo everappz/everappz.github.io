@@ -115,7 +115,7 @@ Bạn có thể chỉnh sửa siêu dữ liệu trực tiếp từ thư mục m�
 
 #### iOS
 - Đi đến **Tệp cục bộ > Tệp trên thiết bị này**
-- Nhấn **Kết nối thư mục**
+- Nhấn **Kết nối một thư mục**
 - Trong bộ chọn tệp, chọn **thư mục Spotify** và nhấn **Mở**
 - Sau khi thêm, nhấn vào thư mục để xem nội dung
 
@@ -126,7 +126,7 @@ Bạn có thể chỉnh sửa siêu dữ liệu trực tiếp từ thư mục m�
 {{< /cards >}}
 
 - Nhấn **Tất cả thư mục thiết bị**
-- Nhấn **Kết nối thư mục**
+- Nhấn **Kết nối một thư mục**
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kết nối thư mục bằng bộ chọn tệp" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
 {{< /cards >}}
@@ -156,7 +156,7 @@ Evertag hỗ trợ hai chế độ chỉnh sửa:
 
 - **Chế độ hàng loạt**
   - Chọn và chỉnh sửa nhiều tệp cùng lúc
-  - Nhấn **Chỉnh sửa nhiều tệp cùng lúc** ở cuối màn hình
+  - Nhấn **Chỉnh sửa tệp cùng lúc** ở cuối màn hình
 
 ## Chế độ tệp đơn: Thẻ mở rộng
 Để hiển thị **hơn 120 thẻ bổ sung**, cuộn xuống cuối màn hình trình chỉnh sửa thẻ và nhấn **Hiển thị thẻ mở rộng**.
@@ -243,7 +243,7 @@ Buộc đóng ứng dụng Spotify và mở lại. Spotify lưu bộ nhớ đệ
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể chỉnh sửa thẻ cho nhiều tệp cùng lúc không?" closed="true" %}}
-Có. Evertag hỗ trợ chỉnh sửa hàng loạt. Chọn nhiều tệp và nhấn «Chỉnh sửa nhiều tệp cùng lúc» để cập nhật thẻ và ảnh bìa cho tất cả bài hát đã chọn cùng lúc.
+Có. Evertag hỗ trợ chỉnh sửa hàng loạt. Chọn nhiều tệp và nhấn «Chỉnh sửa tệp cùng lúc» để cập nhật thẻ và ảnh bìa cho tất cả bài hát đã chọn cùng lúc.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có cần sao chép tệp vào thư mục Spotify không?" closed="true" %}}

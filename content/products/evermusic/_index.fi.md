@@ -364,7 +364,7 @@ Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloudin avulla
 Evermusic käyttää vain virallista SDK:ta ja turvallisia yhteyksiä vuorovaikutukseen yhdistettyjen pilvipalveluiden kanssa. Käyttäjätunnuksesi ja salasanasi eivät ole sovelluksen käytettävissä. Kaikki sovelluksen pyynnöt pilvipalveluun ovat salattuja.<br>
 Kun syötät käyttäjätunnuksen ja salasanan, sovellus näyttää sinulle virallisen valtuutussivun, jonka pilvipalveluntarjoaja tarjoaa, ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Pilvipalveluntarjoaja lähettää auth-tokenin sovellukselle onnistuneen valtuutuksen jälkeen ja tätä tokenia käytetään API-kutsuihin.<br><br>
 
-Auth-token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikutuksen pilvitallennuksen kanssa. Auth-token tallennetaan laitteeseesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteelle ja nämä tiedostot sijoitetaan sovelluksen "Documents"-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br>
+Auth-token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikutuksen pilvitallennuksen kanssa. Auth-token tallennetaan laitteeseesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteelle ja nämä tiedostot sijoitetaan sovelluksen "Asiakirjat"-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br>
 Sovellus ei jaa mitään tietoja yhdistetystä pilvitilistä. Voit peruuttaa pääsyn pilvitiliisi milloin tahansa avaamalla tilin asetussivun verkkoselaimessasi.<br><br>
 
 Auth-tokenin peruuttamiseksi kirjaudu tilillesi verkkoselaimessa ja siirry asetussivulle. Sieltä löydät kaikki kolmannen osapuolen sovellukset, jotka ovat yhteydessä pilvitiliisi, ja voit poistaa minkä tahansa niistä, jos et halua enää käyttää kyseistä sovellusta.<br><br>
@@ -391,7 +391,7 @@ Tällä hetkellä sovellus tukee suosituimpia pilvipalveluita: iCloud Drive, Goo
 
 {{% ls-details title="Miten voin käyttää taajuuskorjainta?" closed="true" %}}
 - Avaa äänisoittimen näyttö.<br>
-- Napauta "Taajuuskorjain"-kuvaketta näytön alaosassa.<br>
+- Napauta "Äänentaajuuskorjain"-kuvaketta näytön alaosassa.<br>
 - Aktivoi taajuuskorjain kytkinohjaimella oikeassa yläkulmassa.<br>
 - Valitse yksi käytettävissä olevista esiasetuksista (rock, pop, dance, disco..) tai muuta taajuuskorjaimen liukusäätimiä luodaksesi oman esiasetuksesi.<br><br>
 
@@ -402,7 +402,7 @@ Täydellinen opas saatavilla täältä:<br>
 {{% ls-details title="Miten otan offline-tilan käyttöön Evermusicissa?" closed="true" %}}
 - Yhdistä pilvipalvelu:<br>
  • Siirry "Yhteydet"-välilehteen.<br>
- • Valitse "Yhdistä pilvitallennustila" ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
+ • Valitse "Yhdistä pilvitallennus" ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
 
 - Siirry musiikkikansioon:<br>
  • Avaa yhdistetty pilvitallennustila ja etsi musiikkikansiosi.<br><br>
@@ -416,7 +416,7 @@ Täydellinen opas saatavilla täältä:<br>
  • Sovellus skannaa jatkuvasti muutoksia. Online-kansioon lisätyt uudet tiedostot ladataan automaattisesti.<br><br>
 
 - Määritä skannausväli:<br>
- • Siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansiot" > "Aikaväli" asettaaksesi skannaustaajuuden.<br><br>
+ • Siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansioiden synkronointiväli" asettaaksesi skannaustaajuuden.<br><br>
 
 - Manuaalinen synkronointi:<br>
  • Manuaalista synkronointia varten siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansiot" > "Synkronoidut offline-kansiot".<br>
@@ -427,7 +427,7 @@ Täydellinen opas saatavilla täältä:<br>
 
 {{% ls-details title="Miten toistaa paikallisesti ladattua musiikkia iPhonella?" closed="true" %}}
 Kun olet asentanut sovelluksen, avaa "Paikalliset tiedostot" -näyttö ja vieritä alas "Tiedostot tässä iPhonessa" -osioon.<br>
-Valitse sieltä "Avaa tiedostoja..." jos haluat valita useita äänitiedostoja tai "Avaa kansio..." jos haluat valita musiikkikansion.<br>
+Valitse sieltä "Avaa tiedostot..." jos haluat valita useita äänitiedostoja tai "Avaa kansio..." jos haluat valita musiikkikansion.<br>
 Sovellus skannaa kansion sisällön ja kaikki löydetyt äänitiedostot valitaan.<br>
 Siirry musiikkikansioosi, napauta "Avaa" vahvistaaksesi valintasi ja tiedostot lisätään soittimen jonoon.<br>
 Nämä tiedostot toistetaan suoraan valitusta sijainnista ilman kopiointia sovelluspakettiin.<br><br>
@@ -441,15 +441,15 @@ Siirry haluamaasi kansioon ja napauta "Avaa" vahvistaaksesi.<br>
 Kansiosi lisätään "Suosikkitiedostoihin" tarjoten nopean pääsyn musiikkiisi.<br><br>
 
 **Paikallisten tiedostojen tuonti musiikkikirjastoon**<br>
-Jos haluat järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa "Musiikkikirjasto"-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+" (Lisää musiikkia).<br>
-Valitse "Paikalliset tiedostot" -valikkovaihtoehto, vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja...".<br>
+Jos haluat järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa "Kirjasto"-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+" (Lisää musiikkia).<br>
+Valitse "Paikalliset tiedostot" -valikkovaihtoehto, vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot...".<br>
 Valitse tiedostot, jotka haluat lisätä, ja napauta "Avaa" vahvistaaksesi.<br>
 Sovellus skannaa valitut tiedostot ja lisää ne musiikkikirjastoosi järjestäen ne metatietojen kuten artistin, albumin ja genren mukaan.<br><br>
 
 **Paikallisten tiedostojen lisääminen soittolistaan**<br>
 Paikallisten tiedostojen lisäämiseksi soittolistaan avaa "Soittolistat"-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa.<br>
 Valitse "+" (Uusi soittolista), syötä nimi uudelle soittolistallesi ja seuraavalla näytöllä valitse "Paikalliset tiedostot" -vaihtoehto.<br>
-Vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja...".<br>
+Vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot...".<br>
 Valitse äänitiedostot, jotka haluat lisätä, ja napauta "Avaa" vahvistaaksesi.<br>
 Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappaleiden järjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
 
@@ -459,7 +459,7 @@ Näillä yksinkertaisilla vaiheilla voit vapauttaa iPhonesi ja Macisi täyden po
 {{% /ls-details %}}
 
 {{% ls-details title="Miten voin jatkaa soittolistaa siitä mihin jäin?" closed="true" %}}
-Varmista ensin, että "Tallenna äänisoittimen tila" on käytössä kohdassa Asetukset > Äänisoitin > Yleiset.<br>
+Varmista ensin, että "Tallenna toistojono" ja "Tallenna toistopaikka" ovat käytössä kohdassa Asetukset > Äänisoitin > Yleiset.<br>
 Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa ylätyökalupalkissa albumin kansikuvan alla: "Haku", "Jatka toistoa", "Toista kaikki" ja "Sekoita kaikki".<br>
 Napauta "Jatka toistoa" jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja mediasijainnista.<br>
 {{% /ls-details %}}
@@ -469,7 +469,7 @@ Voit tarkastella upotettuja sanoituksia Evermusic-sovelluksessa seuraavilla vaih
 1. Aloita äänitiedoston toisto napauttamalla sitä.<br>
 2. Avaa koko näytön äänisoitin.<br>
 3. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa nähdäksesi lisätoimintojen valikon.<br>
-4. Valitse "Näytä kommentit" -valikkokohta.<br>
+4. Valitse "Sanoitukset"-valikkokohta.<br>
 5. Kappaleen kommenttinäytössä sinulla on kolme tilaa, joita voit vaihtaa pyyhkäisemällä oikealle: "Kommentit", "Upotetut sanoitukset" ja "LRC-tiedosto".<br><br>
 
 **Tilat**:<br>
@@ -483,10 +483,10 @@ Voit tarkastella upotettuja sanoituksia Evermusic-sovelluksessa seuraavilla vaih
 {{% ls-details title="Miten siirrän musiikkia Evermusiciin tietokoneeltani?" closed="true" %}}
 Voit yhdistää tietokoneesi tai henkilökohtaisen NAS:isi SMB-, WebDAV- tai DLNA-protokollilla. Vaihtoehtoisesti käytä iTunes File Sharingia musiikin siirtämiseen.<br><br>
 
-Yhdistääksesi tietokoneen **SMB**-protokollalla napauta "Yhdistä pilvipalvelu" → SMB.<br>
+Yhdistääksesi tietokoneen **SMB**-protokollalla napauta "Yhdistä pilvitallennus" → SMB.<br>
 Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://computer-ip-address/shared-folder-name,<br>
 syötä käyttäjätunnus ja salasana ja napauta "Valmis".<br>
-Jos yhteys onnistuu, näet yhdistetyn tallennustilan "Pilvipalvelut"-osiossa.<br><br>
+Jos yhteys onnistuu, näet yhdistetyn tallennustilan "Pilvitallennus"-osiossa.<br><br>
 
 Täydellinen opas saatavilla täältä:<br>
 [Siirrä tiedostosi tietokoneelta iPhoneen SMB-protokollalla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Täydellinen opas saatavilla täältä:<br>
 
 **Wi-Fi Drive** on suosittu teknologia, joka mahdollistaa tiedostojen siirtämisen tietokoneelta iOS-laitteelle langattomasti työpöytäselaimen avulla.<br>
 Tämän ominaisuuden käyttämiseksi laitteesi ja tietokoneesi tulee olla yhdistettyinä samaan Wi-Fi-verkkoon.<br>
-Avaa "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fi:llä" ja ota palvelin käyttöön.<br>
+Avaa "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fillä" ja ota palvelin käyttöön.<br>
 Avaa sitten työpöytäselain ja syötä sovelluksen URL.<br>
 Voit vetää ja pudottaa tiedostoja tietokoneeltasi avatulle verkkosivulle ja ne ilmestyvät laitteelle.<br><br>
 
@@ -533,7 +533,7 @@ Kun olet lisännyt verkkotilin, voit ladata musiikkisi pilvestä.<br><br>
 **Offline-tilan käyttöönotto artistille/soittolistalle/albumille/genrelle**<br>
 – Avaa Artistit/Albumit/Soittolistat/Genret-näyttö<br>
 – Napauta "Offline-tila"-valintaruutua<br>
-– Offline-artisti/albumi/soittolista/genre ilmestyy musiikkikirjaston "Offline-musiikki"-osioon<br><br>
+– Offline-artisti/albumi/soittolista/genre ilmestyy kirjaston "Paikalliset tiedostot" -osioon<br><br>
 
 Yksityiskohtaisemmat ohjeet offline-tilasta saatavilla täältä:<br>
 [Toista offline-musiikkia Evermusicissa ja Flacboxissa: Lataa ja synkronoi pilvestä paikallisiin tiedostoihin](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

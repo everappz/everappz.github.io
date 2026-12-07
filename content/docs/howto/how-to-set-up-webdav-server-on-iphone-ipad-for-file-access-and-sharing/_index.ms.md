@@ -33,7 +33,7 @@ Pergi ke **Tetapan**, kemudian **Perkongsian**, kemudian **Sambungan**, dan hidu
 
 ### Langkah 3: Mula berkongsi dan catat alamat
 
-Kembali ke tab **Perkongsian** dan ketik **Mula**. Bahagian **How to Connect** menunjukkan alamat WebDAV. Ia kelihatan seperti ini:
+Kembali ke tab **Perkongsian** dan ketik **Mula**. Bahagian **Cara Menyambung** menunjukkan alamat WebDAV. Ia kelihatan seperti ini:
 
 ```
 http://192.168.1.20:8080

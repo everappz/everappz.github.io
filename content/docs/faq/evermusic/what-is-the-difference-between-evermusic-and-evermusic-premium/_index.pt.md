@@ -32,7 +32,7 @@ A versão gratuita da aplicação oferece uma compra vitalícia única na aplica
 
  As compras vitalícias e as subscrições são partilhadas entre iOS e Mac, utilizando o iCloud para sincronizar esta informação. Se tiver a versão Premium no seu dispositivo iOS, certifique-se de que tem a versão mais recente instalada e de que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que a informação da sua compra seja carregada para o iCloud.
 
-Também pode tentar premir o botão «Restaurar compras» nas Definições da aplicação. Em seguida, instale a versão mais recente da aplicação a partir da App Store no seu Mac e inicie a aplicação. Certifique-se de que tem ligação à Internet e de que está a utilizar a mesma conta iCloud e da App Store no seu Mac que utilizou no seu dispositivo iOS. Aguarde um minuto para que a aplicação descarregue a informação da compra a partir do iCloud. A versão Premium deverá ativar-se automaticamente no seu Mac.
+Também pode tentar premir o botão «Restaurar compras» nas Definições da aplicação. Em seguida, instale a versão mais recente da aplicação a partir da App Store no seu Mac e inicie a aplicação. Certifique-se de que tem ligação à Internet e de que está a utilizar a mesma conta iCloud e da App Store no seu Mac que utilizou no seu dispositivo iOS. Aguarde um minuto para que a aplicação transfira a informação da compra a partir do iCloud. A versão Premium deverá ativar-se automaticamente no seu Mac.
 
 ## Restaurar compras
 
@@ -60,7 +60,7 @@ Depois de atualizar a sua aplicação, verá o ecrã de estado Premium com os de
 
 O que difere entre o azul e o vermelho é **a forma como estão organizados na App Store**, as plataformas em que cada um funciona e algumas predefinições.
 
-### Descarregar na App Store
+### Transferir na App Store
 
 {{< ls-app-details ids="885367198, 905746421, 1564384601" notes="false" >}}
 
@@ -71,7 +71,7 @@ O que difere entre o azul e o vermelho é **a forma como estão organizados na A
 
 ### Diferenças principais
 
-- **Compatibilidade com Mac.** A aplicação azul Evermusic Free para Mac é Universal e é compatível com **Macs com Apple Silicon e Macs Intel**. O Evermusic Pro vermelho é **exclusivo para Apple Silicon (M1 e posteriores)** — não pode ser instalado em Macs Intel. Se você (ou alguém no seu grupo de Partilha com a Família) ainda utilizar um Mac Intel, escolha o Evermusic Free azul + Premium para garantir a compatibilidade com Mac.
+- **Compatibilidade com Mac.** A aplicação azul Evermusic Free para Mac é Universal e é compatível com **Macs com Apple Silicon e Macs Intel**. O Evermusic Pro vermelho é **exclusivo para Apple Silicon (M1 e posteriores)** — não pode ser instalado em Macs Intel. Se ainda utilizar um Mac Intel (ou se alguém no seu grupo de Partilha com a Família o fizer), escolha o Evermusic Free azul + Premium para garantir a compatibilidade com Mac.
 - **Preço.** Como o Evermusic Pro (vermelho) prescinde da versão para Mac Intel, o seu preço na App Store é **ligeiramente mais baixo** do que a compra Premium equivalente na aplicação azul.
 - **Privacidade / análise.** O Evermusic Pro (vermelho) **não recolhe qualquer diagnóstico ou análise do utilizador** — a análise está completamente desativada na versão, sem opção de adesão. O Evermusic Free azul utiliza as predefinições de análise padrão, que pode desativar a qualquer momento em **Definições → Análise e recolha de dados**.
 - **Compra entre aplicações.** Os identificadores de pacote (bundle IDs) diferem entre o azul e o vermelho, pelo que uma compra Premium ativada na aplicação azul **não desbloqueia a aplicação vermelha gratuitamente**, e vice-versa. A sincronização de compras funciona **dentro da mesma cor** — azul iOS ↔ azul Mac através do iCloud, ou vermelho em todos os seus dispositivos compatíveis automaticamente.
@@ -89,7 +89,7 @@ O que difere entre o azul e o vermelho é **a forma como estão organizados na A
 – **Arquivamento limitado**: Na versão gratuita, pode arquivar (ZIP) até 3 coleções de multimédia (lista de reprodução, álbum, artista ou género).
 - **Favoritos limitados**: Pode adicionar um máximo de 100 músicas aos seus favoritos na versão gratuita.
 - **Limites de lista de reprodução e fila**: A versão gratuita tem limites para o número de músicas que pode adicionar a uma única lista de reprodução (1000) e para o número máximo de músicas na fila do leitor (750).
-- **Funcionalidades offline limitadas**: A versão gratuita tem restrições no acesso offline, incluindo apenas 1 pasta offline e a possibilidade de descarregar álbuns, artistas, géneros, listas de reprodução e compositores para utilização offline.
+- **Funcionalidades offline limitadas**: A versão gratuita tem restrições no acesso offline, incluindo apenas 1 pasta offline e a possibilidade de transferir álbuns, artistas, géneros, listas de reprodução e compositores para utilização offline.
 - **Sem exportação de coleções de música do iTunes**: Não pode exportar coleções de música do iTunes para os Ficheiros locais na versão gratuita.
 - **Funcionalidades de pesquisa de tags limitadas**: Oferece 20 pedidos de pesquisa automática de tags e 20 pedidos de pesquisa de capas de álbuns por dia.
 - **Exportação de coleções de multimédia limitada**: Permite 5 exportações de coleções de multimédia (listas de reprodução, álbuns, artistas, géneros) para M3U/CSV/TXT por dia.
@@ -103,7 +103,7 @@ O que difere entre o azul e o vermelho é **a forma como estão organizados na A
 - **Arquivamento ilimitado**: O Premium permite-lhe arquivar (ZIP) coleções de multimédia ilimitadas, incluindo listas de reprodução, álbuns, artistas e géneros.
 - **Favoritos ilimitados**: Pode adicionar um número ilimitado de músicas aos seus favoritos no Evermusic Premium.
 - **Flexibilidade de listas de reprodução e fila**: O Evermusic Premium remove as limitações do tamanho das listas de reprodução e da fila, dando-lhe mais controlo sobre a organização da sua música.
-- **Funcionalidades offline abrangentes**: O Evermusic Premium oferece capacidades offline avançadas, incluindo a possibilidade de descarregar pastas, álbuns, artistas, géneros, listas de reprodução e compositores para utilização offline.
+- **Funcionalidades offline abrangentes**: O Evermusic Premium oferece capacidades offline avançadas, incluindo a possibilidade de transferir pastas, álbuns, artistas, géneros, listas de reprodução e compositores para utilização offline.
 - **Exportação de coleções de música do iTunes**: Pode exportar coleções de música do iTunes para os Ficheiros locais.
 - **Pesquisa de tags ilimitada**: Oferece pedidos ilimitados de pesquisa automática de tags.
 - **Pesquisa de capas de álbuns ilimitada**: Oferece pedidos ilimitados de pesquisa de capas de álbuns.
@@ -119,9 +119,9 @@ O que difere entre o azul e o vermelho é **a forma como estão organizados na A
 | Músicas que pode marcar como favoritas                          | 100            | Ilimitado         |
 | Músicas permitidas numa única lista de reprodução               | 1000           | Ilimitado         |
 | Músicas permitidas na fila de reprodução                        | 750            | Ilimitado         |
-| Descarregar ficheiros individuais do armazenamento na nuvem     | Sim            | Sim               |
-| Descarregar e carregar pastas inteiras                          | Não            | Sim               |
-| Descarregar álbuns, artistas e géneros inteiros                 | Não            | Sim               |
+| Transferir ficheiros individuais do armazenamento na nuvem     | Sim            | Sim               |
+| Transferir e carregar pastas inteiras                          | Não            | Sim               |
+| Transferir álbuns, artistas e géneros inteiros                 | Não            | Sim               |
 | Número de pastas que pode disponibilizar offline                | 1              | Ilimitado         |
 | Álbuns, artistas, géneros, listas de reprodução, compositores disponíveis offline | 1  | Ilimitado         |
 | Exportar músicas individuais do iTunes / Apple Music            | Sim            | Sim               |
@@ -157,11 +157,11 @@ Pode encontrar as instruções oficiais da Apple para utilizar uma Conta Apple d
 
 https://support.apple.com/en-us/102552
 
-Depois de a Partilha de Compras estar configurada, a Apple também fornece instruções para descarregar aplicações compradas por membros do seu grupo de Partilha com a Família.
+Depois de a Partilha de Compras estar configurada, a Apple também fornece instruções para transferir aplicações compradas por membros do seu grupo de Partilha com a Família.
 
 Pode encontrar as aplicações compradas através de:
 
-App Store → foto de perfil → Apps → selecionar o membro da família
+App Store → fotografia de perfil → Apps → selecionar o membro da família
 
 As instruções oficiais da Apple estão disponíveis aqui:
 
@@ -192,10 +192,10 @@ Só precisa de manter o Evermusic Pro instalado no dispositivo. Não precisa de 
 Por isso, se configurar a Partilha com a Família da Apple com a conta antiga for inconveniente, esta pode ser uma solução alternativa:
 
 1. Inicie sessão na App Store utilizando a Conta Apple antiga.
-2. Descarregue o Evermusic Pro, que foi anteriormente comprado com essa conta.
+2. Transfira o Evermusic Pro, que foi anteriormente comprado com essa conta.
 3. Mantenha o Evermusic Pro instalado no dispositivo.
 4. Volte a mudar a App Store para a sua nova Conta Apple.
-5. Descarregue a aplicação Evermusic mais recente utilizando a sua nova conta.
+5. Transfira a aplicação Evermusic mais recente utilizando a sua nova conta.
 6. Abra o Evermusic. Deverá detetar o Evermusic Pro e ativar automaticamente as funcionalidades Premium.
 7. Continue a utilizar e a atualizar a aplicação Evermusic mais recente com a sua nova Conta Apple.
 
@@ -209,7 +209,7 @@ Não. O Evermusic Pro (ícone vermelho) é a mesma aplicação que o Evermusic F
 {{% /ls-details %}}
 
 {{% ls-details title="A Partilha com a Família é suportada e quantas pessoas podem utilizar a minha compra?" closed="true" %}}
-Sim. A Partilha com a Família funciona com todas as compras e subscrições do Evermusic, pelo que pode partilhar o Premium com até cinco membros da família. Ative a Partilha de Compras em Definições → Família no seu dispositivo. Cada membro da família descarrega a aplicação com a sua própria Conta Apple e obtém o Premium automaticamente.
+Sim. A Partilha com a Família funciona com todas as compras e subscrições do Evermusic, pelo que pode partilhar o Premium com até cinco membros da família. Ative a Partilha de Compras em Definições → Família no seu dispositivo. Cada membro da família transfere a aplicação com a sua própria Conta Apple e obtém o Premium automaticamente.
 {{% /ls-details %}}
 
 {{% ls-details title="Atualizei para Premium no meu iPhone, mas o meu Mac continua a mostrar a versão gratuita. Como resolvo isto?" closed="true" %}}

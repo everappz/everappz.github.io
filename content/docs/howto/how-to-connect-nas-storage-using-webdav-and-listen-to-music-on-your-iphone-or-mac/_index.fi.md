@@ -54,11 +54,11 @@ Tässä oppaassa näytämme, kuinka WebDAV-yhteys asetetaan yhdellä suosituimmi
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Yhteydet-välilehti Evermusicissa" width="600" >}}
 
-2. Automaattista yhteyttä varten etsi Synology NAS **Saatavilla olevat laitteet** -osiosta ja napauta sitä yhdistääksesi.
+2. Automaattista yhteyttä varten napauta **Saatavilla olevat laitteet** **Paikallinen verkko** -osiossa, etsi Synology NAS ja napauta sitä yhdistääksesi.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Saatavilla olevien laitteiden lista" width="600" >}}
 
-3. Manuaalista yhteyttä varten valitse **Yhdistä pilvipalvelu** ja valitse **WebDAV**. Syötä palvelimen osoite muodossa: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (esim. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Manuaalista yhteyttä varten valitse **Yhdistä pilvitallennus** ja valitse **WebDAV**. Syötä palvelimen osoite muodossa: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (esim. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Manuaalinen WebDAV-konfiguraatio" width="600" >}}
 
@@ -66,7 +66,7 @@ Tässä oppaassa näytämme, kuinka WebDAV-yhteys asetetaan yhdellä suosituimmi
 
 ## Vaihe 6: Selaa ja toista musiikkia
 
-1. Kun yhteys on muodostettu, laite näkyy **Liitetyt lisävarusteet** -listassa.
+1. Kun yhteys on muodostettu, palvelin näkyy **Pilvitallennus**-osiossa.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Yhdistetyt laitteet Evermusicissa" width="600" >}}
 
@@ -76,8 +76,8 @@ Tässä oppaassa näytämme, kuinka WebDAV-yhteys asetetaan yhdellä suosituimmi
 
 ## Vaihe 7: Lisää yhdistetty pilvikansio musiikkikirjastoon
 
-1. Avaa **Musiikkikirjasto**-osio sovelluksessa.
-2. Valitse **Lisää musiikkia** ja valitse **Yhteydet**.
+1. Avaa **Kirjasto**-osio sovelluksessa.
+2. Napauta **Lisää toimintoja** -painiketta, valitse **Lisää tiedostoja** ja valitse **Yhteydet**.
 3. Valitse yhdistetty NAS-palvelin ja valitse **Musiikki**-kansio. Napauta **Valmis**.
 4. Sovellus skannaa musiikkikansion ja lisää tuetut äänitiedostot musiikkikirjastoon. Metatiedot ladataan ja kappaleet ryhmitellään albumin, esittäjän ja genren mukaan.
 

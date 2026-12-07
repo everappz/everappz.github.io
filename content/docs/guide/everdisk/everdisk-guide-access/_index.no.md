@@ -8,14 +8,14 @@ readingTime: 8
 ---
 
 
-Everdisk holder filene dine på ditt eget nettverk og gir deg enkle kontroller over hvem som kan nå dem og hva de kan gjøre. Du finner disse kontrollene i **Innstillinger → Deling → Tilgang**, i tillegg til noen relaterte innstillinger i Filbehandler.
+Everdisk holder filene dine på ditt eget nettverk og gir deg enkle kontroller over hvem som kan nå dem og hva de kan gjøre. Du finner disse kontrollene i **Innstillinger → Deling → Tilgang**, i tillegg til noen relaterte innstillinger i Filbehandling.
 
 ## Beskytt tilgang med brukernavn og passord
 
 Som standard kan hvem som helst på samme nettverk som har adressen din åpne de delte filene dine. For å kreve en innlogging:
 
 1. Gå til **Innstillinger → Deling → Tilgang**.
-2. Skriv inn et **Brukernavn** og et **Passord**.
+2. Skriv inn en **Innlogging** og et **Passord**.
 3. Nå ber **Nettleser (HTTP)**-, **Datamaskin (WebDAV)**-, **Datamaskin (avansert) (SMB)**- og **Andre apper og enheter (FTP)**-tilkoblingene alle om disse detaljene før de viser filene dine.
 
 La begge feltene stå tomme for åpen tilgang. Passordet ditt lagres trygt i enhetens nøkkelring.
@@ -28,7 +28,7 @@ Et brukernavn og passord styrer **hvem** som kan koble til, men selve dataene se
 
 For å slå det på:
 
-1. Sett opp et **Brukernavn** og **Passord** som over - krypterte tilkoblinger kan ikke være anonyme.
+1. Sett opp en **Innlogging** og et **Passord** som over - krypterte tilkoblinger kan ikke være anonyme.
 2. Gå til **Innstillinger → Deling** og slå på **Krev SMB-kryptering**.
 3. **Stopp og Start** deling på nytt slik at endringen trer i kraft.
 
@@ -50,13 +50,13 @@ Hvis du ser en enhet du ikke kjenner igjen:
 1. På Deling-skjermen finner du den under **Hvem er tilkoblet**.
 2. Trykk på flere handlinger-knappen dens og velg **Blokker denne enheten**.
 
-Blokkerte enheter listes opp i **Innstillinger → Deling → Tilgang → Blokkerte enheter**, der du kan **oppheve blokkeringen** av én eller **Opphev blokkering av alle**. Blokkeringen følger enheten selv om nettverksadressen dens endres (for Nettleser-, Datamaskin- og TV-tilkoblingene).
+Blokkerte enheter listes opp i **Innstillinger → Deling → Tilgang → Blokkerte enheter**, der du kan **oppheve blokkeringen** av én eller **Opphev blokkering for alle enheter**. Blokkeringen følger enheten selv om nettverksadressen dens endres (for Nettleser-, Datamaskin- og TV-tilkoblingene).
 
 ## Papirkurv kontra permanent sletting
 
 Når en fil slettes - av deg i filbehandleren, eller av en tilkoblet enhet - går den normalt til en gjenopprettbar **papirkurv** slik at du kan få den tilbake.
 
-Hvis du foretrekker at filer fjernes umiddelbart uten mulighet for gjenoppretting, slå på **Slett filer permanent** i **Innstillinger → Filbehandler → Slette filer**. Dette er av som standard. **Det påvirker filbehandleren på enheten** og **sletting gjort over nettverket**; det endrer ikke hvordan systemets Bilder-bibliotek eller Musikk-bibliotek håndterer sletting.
+Hvis du foretrekker at filer fjernes umiddelbart uten mulighet for gjenoppretting, slå på **Slett filer permanent** i **Innstillinger → Filbehandling → Sletter filer**. Dette er av som standard. **Det påvirker filbehandleren på enheten** og **sletting gjort over nettverket**; det endrer ikke hvordan systemets Bilder-bibliotek eller Musikk-bibliotek håndterer sletting.
 
 ## Alt blir værende lokalt
 

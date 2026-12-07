@@ -32,7 +32,7 @@ Om een cloudopslagservice te verbinden:
 
 - Ga naar **Verbindingen**
 
-- Tik op **Verbinden met cloudopslag**
+- Tik op **Cloudopslag verbinden**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Verbinden met cloudopslag" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -60,7 +60,7 @@ Je kunt audiotags bewerken voor bestanden die direct op je apparaat zijn opgesla
 
 - **Ga naar het gedeelte "Lokale bestanden"**, scroll vervolgens naar beneden naar **"Bestanden op dit apparaat"**
 
-- Tik op **"Verbind een map"**.
+- Tik op **"Een map verbinden"**.
 
 - Kies in de mapkiezer de directory die je wilt openen en tik op **"Open"** om te bevestigen.
 
@@ -76,7 +76,7 @@ Je kunt audiotags bewerken voor bestanden die direct op je apparaat zijn opgesla
   
 - Tik op het menu-item **Alle apparaatmappen**
   
-- Tik op **Verbind een map**
+- Tik op **Een map verbinden**
 
 - Kies in de mapkiezer de directory die je wilt openen en tik op **"Open"** om te bevestigen.
 
@@ -100,7 +100,7 @@ Evertag biedt twee bewerkingsmodi:
 
 - **Batchmodus**  
   - Bewerk meerdere bestanden tegelijk en pas gedeelde metadata toe.  
-  - Om te activeren, scroll naar beneden en tik op **Meerdere bestanden tegelijk bewerken**.
+  - Om te activeren, scroll naar beneden en tik op **Bestanden gelijktijdig bewerken**.
 
 ## Enkelvoudig bestandsmodus
 
@@ -121,7 +121,7 @@ Je kunt batchbewerking op twee manieren openen:
    - Tik op **Selecteer**, kies meerdere bestanden en tik vervolgens op **Audiotags bewerken**.
 
 2. **Vanuit de Tag-editor**  
-   - Open een bestand, scroll naar beneden en tik op **Bestanden tegelijk bewerken** om alle bestanden uit dezelfde map te laden.
+   - Open een bestand, scroll naar beneden en tik op **Bestanden gelijktijdig bewerken** om alle bestanden uit dezelfde map te laden.
 
 Tik na het bewerken op **Opslaan** om de wijzigingen toe te passen.
 
@@ -129,16 +129,16 @@ Tik na het bewerken op **Opslaan** om de wijzigingen toe te passen.
 
 Hier lees je hoe je **niet-gesynchroniseerde songteksten** die in je audiobestanden zijn ingesloten, kunt toevoegen of bijwerken met de Evertag-app.
 
-### Tik op het tekstveld "Niet-gesynchroniseerde songteksten"
+### Tik op het tekstveld "Songteksten"
 
-Scroll in de modus **Uitgebreide tags** naar beneden en tik op het tekstveld **Niet-gesynchroniseerde songteksten**.
+Scroll in de modus **Uitgebreide tags** naar beneden en tik op het tekstveld **Songteksten**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tekstveld niet-gesynchroniseerde songteksten" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Tekstveld songteksten" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Audiobestanden die **ID3-tags** ondersteunen (zoals `.mp3` of `.wav`) stellen je in staat songteksten in meerdere talen toe te voegen. Als je een ID3-getagd bestand bewerkt, schakelt Evertag volledige meertalige ondersteuning in.  
-> Voor andere formaten (bijv. FLAC, M4A) wordt slechts één songtekstvermelding ondersteund. Na het tikken op het veld **Niet-gesynchroniseerde songteksten** kun je de songtekstinhoud toevoegen of bewerken.
+> Voor andere formaten (bijv. FLAC, M4A) wordt slechts één songtekstvermelding ondersteund. Na het tikken op het veld **Songteksten** kun je de songtekstinhoud toevoegen of bewerken.
 
 ### Nieuwe pagina toevoegen (alleen ID3-tags)
 

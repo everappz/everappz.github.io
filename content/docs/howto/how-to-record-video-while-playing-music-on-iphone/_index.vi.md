@@ -27,7 +27,7 @@ Thêm nhạc bằng [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer
 
 ## Thay đổi chế độ đầu ra âm thanh
 
-Mở "Cài đặt" của ứng dụng - "Trình phát âm thanh" - "Chung chung" - "Chế độ đầu ra âm thanh" và thay đổi thành "Chế độ hỗn hợp".
+Mở "Cài đặt" của ứng dụng - "Trình phát âm thanh" - "Chung" - "Chế độ đầu ra âm thanh" và thay đổi thành "Chế độ hỗn hợp".
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="Chế độ đầu ra âm thanh - Hỗn hợp" width="400" >}}
 

@@ -8,11 +8,11 @@ readingTime: 12
 ---
 
 
-Tab **Pengaturan** mengelompokkan semuanya ke dalam tiga area utama - **Berbagi**, **Jaringan**, dan **Pengelola File** - ditambah Premium, umpan balik, dan tautan legal. Halaman ini menjelaskan setiap pengaturan beserta nilai default-nya.
+Tab **Pengaturan** mengelompokkan semuanya ke dalam lima area - **Berbagi**, **Jaringan**, **Pengelola Berkas**, **Penampil**, dan **Tampilan** - ditambah Premium, pemberitahuan, bantuan, umpan balik, dan tautan legal. Halaman ini menjelaskan pengaturan Berbagi, Jaringan, dan Pengelola Berkas secara terperinci; **Penampil** memilih penampil yang membuka file PDF, Word, spreadsheet, presentasi, dan OpenDocument, dan **Tampilan** mengatur mode terang/gelap dan warna aksen. Halaman ini menjelaskan setiap pengaturan beserta nilai default-nya.
 
 ## Premium
 
-Di bagian atas Pengaturan Anda melihat status Premium Anda, atau tombol **Buka semua fitur**. Everdisk gratis digunakan dengan beberapa batasan; pembelian **Premium Seumur Hidup** sekali bayar menghilangkannya. Lihat [Premium](#premium-lifetime) di akhir halaman ini.
+Di bagian atas Pengaturan Anda melihat status Premium Anda, atau tombol **Tingkatkan ke Premium**. Everdisk gratis digunakan dengan beberapa batasan; pembelian **Premium Seumur Hidup** sekali bayar menghilangkannya. Lihat [Premium](#premium-lifetime) di akhir halaman ini.
 
 ## Pengaturan Berbagi
 
@@ -31,8 +31,8 @@ Di bagian atas Pengaturan Anda melihat status Premium Anda, atau tombol **Buka s
 ### Akses
 
 - **Info Masuk** dan **Kata Sandi** - wajibkan masuk untuk koneksi Peramban, Komputer, dan Aplikasi Lain.
-- **Pengeditan File** - izinkan perangkat yang terhubung mengunggah, mengganti nama, dan menghapus. Aktif secara default.
-- **Perangkat yang Diblokir** - kelola perangkat yang telah Anda blokir.
+- **Pengeditan Berkas** - izinkan perangkat yang terhubung mengunggah, mengganti nama, dan menghapus. Aktif secara default.
+- **Perangkat Diblokir** - kelola perangkat yang telah Anda blokir.
 
 Lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access) untuk detailnya.
 
@@ -40,11 +40,11 @@ Lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access) untuk detail
 
 Nyalakan atau matikan tiap server. Kelimanya aktif secara default, dan masing-masing punya tombol info (ⓘ) dengan petunjuk koneksi:
 
-- **TV & Pusat Media** (DLNA)
+- **TV & Media Center** (DLNA)
 - **Peramban** (HTTP)
 - **Komputer** (WebDAV)
+- **Aplikasi dan perangkat lain** (FTP)
 - **Komputer (Lanjutan)** (SMB) - network drive untuk Mac, Windows, dan Linux; di Mac muncul dengan sendirinya di bilah samping Finder. Satu-satunya koneksi yang bisa dienkripsi.
-- **Aplikasi & Perangkat Lain** (FTP)
 
 ### Foto
 
@@ -68,39 +68,41 @@ Idenya sama seperti Foto: Asli paling cepat, dan konversi bersifat Premium. Turu
 
 - **Wajibkan enkripsi SMB** - enkripsi setiap transfer SMB dengan **enkripsi SMB3 (AES)** sehingga tidak ada orang lain di jaringan yang bisa membaca file Anda. Nonaktif secara default. Ini memerlukan **login dan kata sandi** yang diatur di atas (koneksi terenkripsi tidak bisa anonim) dan klien yang mendukung SMB3, seperti Finder di Mac modern atau Windows 10 dan yang lebih baru. Perubahan berlaku saat Anda mulai berbagi berikutnya. *(Premium.)*
 
-### Thumbnail DLNA
+### Gambar Kecil DLNA
 
-- **Tampilkan Thumbnail** - publikasikan gambar pratinjau untuk TV. Aktif secara default (gratis).
-- Pilih ukuran mana yang dipublikasikan: **Kecil (160px)**, **Sedang (640px)**, **Besar (1024px)**, **Sangat Besar (4096px)**.
+- **Tampilkan Gambar Kecil** - publikasikan gambar pratinjau untuk TV. Aktif secara default (gratis).
+- Pilih ukuran mana yang dipublikasikan: **Kecil (160 px)**, **Sedang (640 px)**, **Besar (1024 px)**, **Sangat Besar (4096 px)**.
 
 ## Pengaturan Jaringan
 
-- **Transfer File** - gunakan **Wi-Fi** saja, atau **Wi-Fi & Data Seluler**, untuk unduhan dan unggahan. Default Wi-Fi.
+- **Transfer Berkas** - gunakan **Wi-Fi** saja, atau **Wi-Fi & Data Seluler**, untuk unduhan dan unggahan. Default Wi-Fi.
 - **Batas Transfer Paralel** - berapa banyak transfer yang berjalan sekaligus. Default 5.
 - **Transfer Latar Belakang** - biarkan transfer terus berjalan saat Anda memakai layar lain. Aktif secara default.
-- **Thumbnail untuk File** - apakah mengambil thumbnail untuk file di perangkat lain lewat Wi-Fi saja atau juga seluler. Default Wi-Fi.
+- **Thumbnail untuk Berkas** - apakah mengambil thumbnail untuk file di perangkat lain lewat Wi-Fi saja atau juga seluler. Default Wi-Fi.
 
-## Pengaturan Pengelola File
+## Pengaturan Pengelola Berkas
 
 - **Hapus File Secara Permanen** - hapus langsung tanpa tempat sampah. Nonaktif secara default. Lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access).
-- **Atur Ulang Semua Pesan Pemberitahuan** - munculkan kembali banner tip yang telah Anda tutup.
-- **Cache Thumbnail** - lihat berapa banyak ruang yang dipakai thumbnail dalam cache, dan **Bersihkan Cache Thumbnail**.
+- **Cache Thumbnail** - lihat berapa banyak ruang yang dipakai thumbnail dalam cache, dan **Hapus Cache Thumbnail**.
+
+## Pemberitahuan
+
+- **Atur Ulang Semua Pesan Pemberitahuan** - munculkan kembali banner tip yang telah Anda tutup. Anda menemukannya di layar Pengaturan utama, di bawah **Pemberitahuan**.
 
 ## Umpan balik dan legal
 
-Di bagian bawah Anda bisa **Beri Nilai Aplikasi Ini**, **Kirim Umpan Balik**, **Dapatkan Aplikasi Lainnya**, serta membuka **Syarat dan Ketentuan** dan **Kebijakan Privasi**.
+Di bagian bawah Anda bisa **Beri Rating Aplikasi Ini**, **Kirim Masukan**, **Dapatkan Aplikasi Lainnya**, serta membuka **Syarat dan Ketentuan** dan **Kebijakan Privasi**.
 
 ## Premium Lifetime
 
 Everdisk gratis digunakan. Satu pembelian **Premium Seumur Hidup** - pembayaran sekali, bukan langganan - membuka:
 
-- **Folder Tanpa Batas** - bagikan lebih dari 5 folder.
+- **Folder Tak Terbatas** - bagikan lebih dari 5 folder.
 - **Koneksi Tanpa Batas** - simpan lebih dari 10 server di tab Perangkat.
 - **Konversi Foto & Video** - bagikan dalam kualitas apa pun selain Asli.
-- **Enkripsi SMB** - lindungi transfer SMB dengan enkripsi SMB3 (AES).
-- **Port Khusus** - atur sendiri port HTTP, WebDAV, SMB, dan FTP Anda.
+- **Konfigurasi server lanjutan** - atur sendiri port HTTP, WebDAV, SMB, dan FTP Anda, dan wajibkan enkripsi SMB3 (AES) untuk transfer SMB.
 - **Berbagi Otomatis** - mulai berbagi otomatis saat Anda membuka aplikasi.
-- **Kustomisasi Perangkat** - nama perangkat khusus, ikon avatar, gradien latar, atau avatar foto.
+- **Penyesuaian Perangkat** - nama perangkat khusus, ikon avatar, gradien latar, atau avatar foto.
 
 Premium terikat pada Apple ID Anda. Gunakan **Pulihkan Pembelian** untuk membukanya di perangkat lain Anda yang masuk dengan Apple ID yang sama.
 

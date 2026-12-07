@@ -17,18 +17,18 @@ readingTime: 5
 
 Flacbox, yerli Müzik uygulamasına yakından benzeyen sezgisel bir kullanıcı arayüzü sunar; ancak ses dosyalarını düzenlemenize, klasörlere ayırmanıza ve bulut depolama ile cihazınız arasında sorunsuzca taşımanıza — uygulamadan çıkmadan — olanak tanıyan gerçek bir yerleşik dosya yöneticisi ekler.
 
-Flacbox'ın işlevselliği iki mantıksal yarıya bölünmüştür: Müzik Kitaplığı ve Çalma Listeleri sekmeleri aracılığıyla sunulan Müzik Kitaplığı ile Bağlantılar ve Yerel Dosyalar sekmeleri aracılığıyla sunulan Dosyalar bölümü. Müzik Kitaplığı, parçalara meta veri farkında medya öğeleri olarak davranır (sanatçı / albüm / tür / besteci hiyerarşileriyle); Dosyalar bölümü ise bu öğelerin arkasındaki ham ses dosyaları üzerinde tam dosya ve klasör kontrolü sağlar.
+Flacbox'ın işlevselliği iki mantıksal yarıya bölünmüştür: Kütüphane ve Çalma Listeleri sekmeleri aracılığıyla sunulan Müzik Kitaplığı ile Bağlantılar ve Yerel Dosyalar sekmeleri aracılığıyla sunulan Dosyalar bölümü. Müzik Kitaplığı, parçalara meta veri farkında medya öğeleri olarak davranır (sanatçı / albüm / tür / besteci hiyerarşileriyle); Dosyalar bölümü ise bu öğelerin arkasındaki ham ses dosyaları üzerinde tam dosya ve klasör kontrolü sağlar.
 
 ## Bölümler
 
 iPhone, iPad veya Mac'te kompakt pencere modunu kullansanız da, tüm uygulama özellikleri ekranın alt kısmındaki sekme çubuğundan erişilebilir. iPad ve Mac'te aynı menü, içerik için daha fazla ekran alanı bırakmak amacıyla sol kenar çubuğunda da mevcuttur. Bu düşünceli organizasyon, her özelliği açıkça adlandırılmış bölümlere ayırarak 50 parçalık veya 50.000 parçalık bir kitaplığa göz atıyor olmanızdan bağımsız olarak kullanıcı dostu bir deneyim sağlar.
 
 - **Bağlantılar** — Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive ve daha fazlası gibi bulut depolama hizmetlerini, ayrıca SMB, WebDAV veya DLNA üzerinden kendi bilgisayarınızı veya NAS'ınızı bağlayın.
-- **Müzik Kitaplığı** — kitaplığınızdaki her parçayı Sanatçı, Albüm Sanatçısı, Albüm, Tür, Besteci, Şarkılar ve Oynatılmamış Şarkılara göre gruplandırılmış şekilde, ayrıca Son Çalınanlar, Favoriler ve Yer İmleri için özel bölümlerle düzenli biçimde görüntüler. Şarkıları manuel olarak ekleyebilir veya çevrimiçi eşitleme yoluyla otomatik olarak görünmelerini sağlayabilirsiniz.
+- **Kütüphane** — kitaplığınızdaki her parçayı Sanatçı, Albüm Sanatçısı, Albüm, Tür, Besteci, Şarkılar ve Oynatılmamış Şarkılara göre gruplandırılmış şekilde, ayrıca Son Çalınanlar, Favoriler ve Yer İmleri için özel bölümlerle düzenli biçimde görüntüler. Şarkıları manuel olarak ekleyebilir veya çevrimiçi eşitleme yoluyla otomatik olarak görünmelerini sağlayabilirsiniz.
 - **Çalma Listeleri** — tüm çalma listelerinizi tek bir yerde yönetin: oluşturma, yeniden adlandırma, kapak resmi düzenleme, şarkıları yeniden sıralama, çevrimdışı modu etkinleştirme, M3U / M3U8 / CUE dosyaları içe aktarma, M3U / CSV / TXT olarak dışa aktarma ve çalar kuyruğuna şarkı ekleme.
 - **Yerel Dosyalar** — indirilen dosyaları bulun ve yönetin; aktarım kuyruğu üzerinde tam kontrol edinin. Aktarım kuyruğunu açmak için Yerel Dosyalar ekranının sol üst köşesindeki dönen oklar simgesine dokunun. Yerel Dosyalar ekranı, Bu Uygulamadaki Dosyalar (uygulamanın korumalı alan Documents dizini) ve Bu iPhone / iPad / Mac'teki Dosyalar (Apple'ın sistem dosya seçicisi aracılığıyla erişilen cihazınızdaki diğer klasörler) olarak ikiye ayrılır.
 - **Ayarlar** — ses motoru ve kodekler, ekolayzer, müzik kitaplığı eşitleme, dosya aktarımları, albüm kapak önbelleği, Ana Ekran widget'ları, CarPlay, kullanıcı arayüzü, dil, parola ve yedekleme ve geri yükleme gibi uygulama ayarlarını değiştirin.
-- **Hızlı Erişim** — favori ve son çalınan parçalarınıza ve dosyalarınıza atlamak için kullanın. Mac ve iPad'de Hızlı Erişim'in kendi özel bölümü vardır; iPhone'da ise Yerel Dosyalar, Bağlantılar ve Müzik Kitaplığı ekranlarının üstünde bulunur.
+- **Hızlı Erişim** — favori ve son çalınan parçalarınıza ve dosyalarınıza atlamak için kullanın. Mac ve iPad'de Hızlı Erişim'in kendi özel bölümü vardır; iPhone'da ise Yerel Dosyalar, Bağlantılar ve Kütüphane ekranlarının üstünde bulunur.
 
 ## iPhone'da Mini Oynatıcı
 
@@ -40,7 +40,7 @@ macOS'ta Flacbox'ı diğer uygulamalarınızın üzerinde yüzen kompakt, her za
 
 1. İmlecinizi Flacbox penceresinin sağ alt köşesine getirin ve en küçük boyutuna küçültün.
 2. Mini oynatıcı penceresine geçmek için **daralt düğmesine** (aşağı ok) dokunun.
-3. Her zaman diğer uygulamaların üstünde tutmak için macOS menü çubuğundan Pencere → Pencereyi Her Zaman Üstte Göster seçeneğini belirleyin.
+3. Her zaman diğer uygulamaların üstünde tutmak için macOS menü çubuğundan Pencere → Pencereleri Her Zaman Üstte Göster seçeneğini belirleyin.
 
 Bu, ses dersleri, podcast'ler veya sesli kitap dinlerken okuyup yazmanız için harikadır — Flacbox yolunuzdan çekilir ama aktarım kontrollerinizden her zaman bir tıklama uzakta olur.
 
@@ -53,7 +53,7 @@ Ekrandaki hemen her içerik öğesinin bir **Daha Fazla Eylem** düğmesi ("⋯"
 Gezinme çubuğunun hemen altında konumlanan üst araç çubuğu, en yaygın ekran başına eylemlere hızlı erişim sağlar. Basit bir aşağı kaydırma hareketiyle gösterebilir veya gizleyebilirsiniz.
 
 - **Arama** — geçerli ekranda (klasör, çalma listesi, albüm, sanatçı, tür, kitaplık veya kuyruk) arama başlatır.
-- **Oynatmaya Devam Et** — Flacbox, ses çalıcının durumunu geçerli dizin, albüm, sanatçı veya çalma listesi için son kaydedilen konumdan geri yükleyebilir. Bu seçenek yalnızca Ayarlar → Ses Çalar → Genel'de Ses Çalar Durumunu Kaydet etkinleştirilmişse görünür.
+- **Oynatmaya Devam Et** — Flacbox, ses çalıcının durumunu geçerli dizin, albüm, sanatçı veya çalma listesi için son kaydedilen konumdan geri yükleyebilir. Bu seçenek yalnızca Ayarlar → Ses Oynatıcı → Genel'de Oynatma Kuyruğunu Kaydet etkinleştirilmişse görünür.
 - **Tümünü Oynat** — geçerli sayfadaki her parçayı geçerli sıralama düzenini koruyarak çalar kuyruğuna ekler.
 - **Tümünü Karıştır** — geçerli sayfadaki her parçayı karıştırılmış olarak çalar kuyruğuna ekler. Eski bir albümü veya devasa bir sanatçı kataloğunu yeniden keşfetmek için harikadır.
 
@@ -73,7 +73,7 @@ Gezinme çubuğunun hemen altında konumlanan üst araç çubuğu, en yaygın ek
 
 Flacbox, şu an çalan parçayı bir bakışta görebilmeniz için iOS Ana Ekran ve Kilit Ekranı widget'larını destekler.
 
-1. **Ayarlar → Widget'lar → Widget'ları Etkinleştir** bölümünde **Widget'ların** etkinleştirildiğinden emin olun (widget güncellemeleri küçük miktarda enerji kullandığından geçiş varsayılan olarak kapalıdır).
+1. **Ayarlar → Widget'lar → Widget’ları Etkinleştir** bölümünde **Widget'ların** etkinleştirildiğinden emin olun (widget güncellemeleri küçük miktarda enerji kullandığından geçiş varsayılan olarak kapalıdır).
 2. **Ana Ekran**'ınızın veya **Kilit Ekranı**'nızın boş bir alanını uzun basın.
 3. Üst köşedeki **+** düğmesine dokunun ve **Flacbox**'ı arayın.
 4. Bir widget boyutu seçin ve **Widget Ekle**'ye dokunun.
@@ -84,7 +84,7 @@ Widget, şu anki kapak resmini, parça başlığını ve sanatçıyı gösterir;
 
 Flacbox, Apple CarPlay'i tam olarak destekler; güvenli araç içi kullanım için özel bir arayüze sahiptir. iPhone'unuzu Lightning / USB-C kablo veya kablosuz CarPlay ile bağlayın; Flacbox simgesi CarPlay ana ekranınızda görünür. CarPlay arayüzü; Kitaplık, Bağlantılar, Yerel Dosyalar ve Ayarlar için özel sekmeleri kapsar; böylece telefonunuzu elinize almadan tüm müzik koleksiyonunuz — bulut, çevrimdışı veya yerel — üzerinde tam kontrole sahip olursunuz.
 
-CarPlay düzenini Ayarlar → CarPlay bölümünden ince ayarlayabilirsiniz — sıralama seçenekleri, sayfalama, menü simgeleri gradyan rengi, albüm kapak resminin gösterilip gösterilmeyeceği ve CarPlay'e bağlandığınız anda oynatmayı otomatik olarak duraklatma seçeneği (ani yüksek sesli sesi önlemek için kullanışlıdır).
+CarPlay düzenini Ayarlar → CarPlay bölümünden ince ayarlayabilirsiniz — sıralama seçenekleri, sayfalama, renk şeması, albüm kapak resminin gösterilip gösterilmeyeceği ve CarPlay'e bağlandığınız anda oynatmayı otomatik olarak duraklatma seçeneği (ani yüksek sesli sesi önlemek için kullanışlıdır).
 
 ## Erişilebilirlik
 
@@ -98,7 +98,7 @@ Flacbox, **VoiceOver** ile tamamen erişilebilirdir: her bileşenin açıklayıc
 ### VoiceOver ile Çalma Listesindeki Parça Konumunu Ayarlama
 
 1. Bir çalma listesi açın ve **Daha Fazla** düğmesine dokunun.
-2. **Şarkı Sırasını Değiştir**'i seçin. Liste düzenleme moduna geçer.
+2. **Şarkıların Sırasını Değiştir**'i seçin. Liste düzenleme moduna geçer.
 3. Parça başlığının yakınındaki yeniden sıralama göstergesi simgesine odak vermek için dokunun.
 4. Yeniden sıralama göstergesine **çift dokunun**. İkinci dokunuşta parmağınızı bırakmayın — hücrenin taşınmaya hazır olduğunu belirten bir ses duyulana kadar basılı tutun.
 5. Artık hücreyi yeni konumuna taşıyabilirsiniz.

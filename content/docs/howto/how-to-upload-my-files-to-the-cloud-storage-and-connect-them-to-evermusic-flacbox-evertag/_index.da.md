@@ -40,7 +40,7 @@ Når uploaden er færdig, skal du åbne Evermusic, Flacbox eller Evertag på din
 
 ### Trin 4.1: Åbn Forbindelser
 
-Åbn fanen **Forbindelser** og tryk på **Forbind en cloud-tjeneste**.
+Åbn fanen **Forbindelser** og tryk på **Opret forbindelse til en cloud-lagring**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -105,7 +105,7 @@ Appen deler ingen oplysninger fra din cloud-konto. Du kan tilbagekalde adgangen 
 Find cloud-lageret i appens fane **Forbindelser** og tryk på knappen **...** ved siden af. Du vil se disse muligheder:<br>
 - **Omdøb** -- ændr visningsnavnet for cloud-tjenesten<br>
 - **Indstillinger** -- ændr konfiguration eller genautoriser, hvis tokenet er udløbet<br>
-- **Frakoble** -- fjern forbindelsen helt. Dette fjerner alle sange fra denne cloud-tjeneste fra appens musikbibliotek, men filerne forbliver på serveren
+- **Frakobl** -- fjern forbindelsen helt. Dette fjerner alle sange fra denne cloud-tjeneste fra appens musikbibliotek, men filerne forbliver på serveren
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan tilbagekalder jeg appens adgang til min cloud-konto?" closed="true" %}}

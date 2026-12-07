@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Uređivač oznaka** je glavni zaslon aplikacije Evertag gdje možete pregledavati i uređivati metapodatke audio datoteka. Otvorite ovaj zaslon tapkanjem datoteke iz odjeljka **Lokalne datoteke** ili s bilo kojeg povezanog računa **pohrane u oblaku**.
+**Uređivač oznaka** je glavni zaslon aplikacije Evertag gdje možete pregledavati i uređivati metapodatke audio datoteka. Na iPhoneu je to kartica **Uređivač**. Otvorite ovaj zaslon tapkanjem datoteke s kartice **Datoteke** ili s bilo kojeg povezanog računa **pohrane u oblaku**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zaslon Uređivača oznaka u Evertagu" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,9 +25,9 @@ Evertag pruža dva načina uređivanja:
 - **Način rada s jednom datotekom**
   - Navigirajte između datoteka prelazeći prstom lijevo ili desno po karuselu grafike.
 
-- **Grupni način rada**
+- **Skupni način**
   - Uređujte više datoteka odjednom i primijenite zajedničke metapodatke.
-  - Za aktivaciju, pomaknite se do dna i tapnite **Uredi nekoliko datoteka istovremeno**.
+  - Za aktivaciju, pomaknite se do dna i tapnite **Urediti datoteke istovremeno**.
 
 ## Način rada s jednom datotekom
 
@@ -35,7 +35,7 @@ Prema zadanim postavkama, aplikacija otvara uređivač oznaka u načinu rada s j
 
 **Track Title, Subtitle, Album Artist, Album, Artist, Composer, Performer, Genre, Comment, Beats Per Minute, Podcast, Compilation, Disc Number, Track Number, Track Total, Rating, Year**
 
-Za pristup svim dostupnim oznakama, pomaknite se do dna zaslona i tapnite opciju **Prikaži proširene oznake**. To će prebaciti uređivač u prošireni način rada, omogućujući vam uređivanje više od **120 polja metapodataka**, uključujući **MusicBrainz oznake**, **Tekst pjesme**, **Savjetodavne ocjene**, replay-gain vrijednosti, redoslijede sortiranja, metapodatke podcastova i još mnogo toga. Koristite **Postavke → Uređivač audio oznaka → Gumbi na glavnom zaslonu** za trajno uključivanje opcije Prikaži proširene oznake tako da uvijek bude uključena.
+Za pristup svim dostupnim oznakama, pomaknite se do dna zaslona i tapnite opciju **Prikazati proširene oznake**. To će prebaciti uređivač u prošireni način rada, omogućujući vam uređivanje više od **120 polja metapodataka**, uključujući **MusicBrainz oznake**, **Tekst pjesme**, **Savjetodavne ocjene**, replay-gain vrijednosti, redoslijede sortiranja, metapodatke podcastova i još mnogo toga. Koristite **Postavke → Uređivač audio oznaka → Gumbi na glavnom zaslonu** za trajno uključivanje opcije Prikazati proširene oznake tako da uvijek bude uključena.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel akcija na dnu" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,16 +47,16 @@ Grupno uređivanje možete pokrenuti na dva načina:
 
 1. **Iz Upravitelja datoteka**
    - Tapnite **Više radnji** (•••) u gornjem desnom kutu.
-   - Tapnite **Odaberi**, odaberite više datoteka, a zatim tapnite **Uredi audio oznake**.
+   - Tapnite **Odabrati**, odaberite više datoteka, a zatim tapnite **Urediti audio oznake**.
 
 2. **Iz Uređivača oznaka**
-   - Otvorite bilo koju datoteku, pomaknite se do dna i tapnite **Uredi datoteke istovremeno** za učitavanje svih datoteka iz iste mape.
+   - Otvorite bilo koju datoteku, pomaknite se do dna i tapnite **Urediti datoteke istovremeno** za učitavanje svih datoteka iz iste mape.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Grupni način uređivanja" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
 {{< /cards >}}
 
-Nakon uređivanja, tapnite **Spremi** za primjenu promjena.
+Nakon uređivanja, tapnite **Spremiti** za primjenu promjena.
 
 ## Uređivanje teksta pjesme
 
@@ -69,7 +69,7 @@ Ne morate sami tipkati tekst pjesme. Uređivač uključuje prečace za pretraži
 - **Lyricsify** — baza podataka vođena zajednicom s plain i vremenski označenim tekstovima.
 - **Google** — opće web pretraživanje kao rezervna opcija kada namjenske baze podataka nemaju podudaranje.
 
-Svaki prečac se pojavljuje samo kada je odgovarajuća usluga dostupna s vašeg uređaja. Tapnite uslugu, kopirajte tekst (ili LRC vremenske oznake) koji želite, vratite se na Evertag i zalijepite ih u tekstualno polje — zatim **Spremi** za pisanje teksta natrag u oznake audio datoteke.
+Svaki prečac se pojavljuje samo kada je odgovarajuća usluga dostupna s vašeg uređaja. Tapnite uslugu, kopirajte tekst (ili LRC vremenske oznake) koji želite, vratite se na Evertag i zalijepite ih u tekstualno polje — zatim **Spremiti** za pisanje teksta natrag u oznake audio datoteke.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Stranice teksta pjesme" image="/docs/guide/evertag/img/tag-editor-lyrics-pages.webp" >}}
@@ -145,18 +145,18 @@ Dodatne opcije uređivanja dostupne su putem alatne trake ispod prikaza grafike.
 Ova akcija aktivira pametni motor pretraživanja oznaka, koji pronalazi i ispunjava potpune metapodatke za vašu audio datoteku na temelju postojećih informacija.
 Aplikacija koristi MusicBrainz bazu podataka — jednu od najsveobuhvatnijih baza podataka oznaka — s više od **50 milijuna** trackova.
 
-### Pretraži naslovnicu albuma
+### Potražiti omot albuma
 
 Koristite metapodatke za pretraživanje weba za ispravnu grafiku albuma.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Pretraži naslovnicu albuma" image="/docs/guide/evertag/img/search-album-cover.webp" >}}
+  {{< ls-card title="" subtitle="Pretražite naslovnicu albuma" image="/docs/guide/evertag/img/search-album-cover.webp" >}}
 {{< /cards >}}
 
 Nakon pronalaska, sačuvajte sliku u **Fotografijama** koristeći sistemski kontekstni izbornik.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Dodaj sliku u Fotografije" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
+  {{< ls-card title="" subtitle="Dodajte sliku u Fotografije" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
 Nakon toga, vratite se na uređivač oznaka, tapnite ikonu Kamere, idite na **Biblioteku fotografija** i odaberite spremljenu sliku. Aplikacija će je postaviti kao naslovnicu vaše audio datoteke.
@@ -165,13 +165,13 @@ Možete prilagoditi način skaliranja naslovnica u postavkama aplikacije.
 
 ### Spremi naslovnicu albuma
 
-Ova akcija sprema trenutnu naslovnicu albuma u mapu **Documents**, tako da je možete ponovo koristiti kasnije.
+Ova akcija sprema trenutnu naslovnicu albuma kao slikovnu datoteku u mapu koju odaberete, tako da je možete ponovo koristiti kasnije.
 
 ### Normaliziraj kodiranje
 
 Ova akcija će normalizirati tekstualno kodiranje svih oznaka u metapodacima audio datoteke. Posebno je korisna ako prelazite s Windows PC-ja, gdje datoteke mogu koristiti različita kodiranja koja se pojavljuju kao nečitljivi ili iskrivljeni znakovi na Macu.
 
-### Ručno pretraži oznake
+### Ručno pretraživanje audio oznaka
 
 Ručno pretražujte metapodatke albuma koristeći MusicBrainz bazu podataka.
 
@@ -197,7 +197,7 @@ Tapnite **Gotovo** za primjenu odabranih metapodataka na track.
 
 ### Izbriši audio oznake
 
-Obrišite sva polja metapodataka za datoteku. Korisno pri početku od nule. Tapnite **Spremi** za potvrdu.
+Obrišite sva polja metapodataka za datoteku. Korisno pri početku od nule. Tapnite **Spremiti** za potvrdu.
 
 ## Postavke Uređivača oznaka
 
@@ -210,31 +210,31 @@ Odaberite kako naslovnice albuma trebaju biti skalirane pri pohrani u audio dato
 ### Opcije pohrane oznaka
 
 - **ID3v2.4** — Kada je omogućeno, aplikacija pohranjuje oznake u formatu ID3v2.4 kada je to moguće. Onemogućite za povratak na šire podržani ID3v2.3 ako vaše audio oznake nisu ispravno prikazane na starijim playerima ili uređajima.
-- **Duplicate oznake** — Kada je omogućeno, uobičajena polja metapodataka duplicirana su u oba odjeljka oznaka datoteke. To poboljšava kompatibilnost sa starijim audio playerima, ali u većini slučajeva nije potrebno.
+- **Duplicirati oznake** — Kada je omogućeno, uobičajena polja metapodataka duplicirana su u oba odjeljka oznaka datoteke. To poboljšava kompatibilnost sa starijim audio playerima, ali u većini slučajeva nije potrebno.
 
-### Opcije ažuriranja metapodataka datoteka u oblaku
+### Ažurirati datoteke na mreži
 
 Možete kontrolirati kako aplikacija ažurira metapodatke za audio datoteke pohranjene u uslugama oblaka:
 
-- **Prikaži poruku za potvrdu**
+- **Prikazati poruku o potvrdi**
   Pitajte prije primjene promjena metapodataka na datoteke u oblaku.
 
-- **Automatski ažuriraj metapodatke datoteke**
+- **Automatski ažurirati metapodatke datoteke**
   Pohranite promjene metapodataka u datoteku u oblaku automatski nakon uređivanja.
 
-- **Ne ažuriraj metapodatke datoteke**
+- **Ne ažurirati metapodatke datoteke**
   Preskočite ažuriranje datoteka u oblaku — promjene će se primjenjivati samo lokalno.
 
 ### Uredi online datoteke
 
 Odaberite što se događa s lokalno preuzetim kopijama datoteka iz oblaka nakon uređivanja:
 
-- **Uvijek izbriši preuzetu datoteku**
+- **Uvijek izbrisati preuzetu datoteku**
   Uklonite lokalnu kopiju nakon pohrane promjena.
 
-- **Ne briši preuzetu datoteku**
+- **Ne brisati preuzetu datoteku**
   Zadržite preuzetu datoteku na uređaju nakon uređivanja.
 
 ### Gumbi na glavnom zaslonu
 
-Prilagodite koje akcije se pojavljuju na glavnom zaslonu uređivača oznaka (Auto-pretraži audio oznake, Ručno pretraži audio oznake, Pretraži naslovnicu albuma, Spremi naslovnicu albuma, Normaliziraj kodiranje, Izbriši audio oznake). Možete i uključiti **Prikaži proširene oznake** i **Uredi datoteke istovremeno** tako da se uređivač uvijek otvara u preferiranom načinu rada.
+Prilagodite koje akcije se pojavljuju na glavnom zaslonu uređivača oznaka (Auto-pretraži audio oznake, Ručno pretraži audio oznake, Pretraži naslovnicu albuma, Spremi naslovnicu albuma, Normaliziraj kodiranje, Izbriši audio oznake). Možete i uključiti **Prikazati proširene oznake** i **Urediti datoteke istovremeno** tako da se uređivač uvijek otvara u preferiranom načinu rada.

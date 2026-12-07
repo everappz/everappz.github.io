@@ -24,7 +24,7 @@ Panduan lengkap ini akan memandu Anda melalui proses pengarsipan (ZIP) daftar pu
 
 ![Gambar](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_fdea8fb2cbb9400babf3a192089127d6~mv2.png)
 
-**3. Akses Lebih banyak tindakan:** Ketuk tombol **Lebih banyak tindakan** (tiga titik) untuk menampilkan semua opsi yang tersedia.
+**3. Akses Tindakan lainnya:** Ketuk tombol **Tindakan lainnya** (tiga titik) untuk menampilkan semua opsi yang tersedia.
 
 ![Gambar](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e420b168becb46efa4dd83f31761113f~mv2.png)
 
@@ -63,7 +63,7 @@ Panduan lengkap ini akan memandu Anda melalui proses pengarsipan (ZIP) daftar pu
 
 ### 4. Menggunakan Arsip yang Dibuat
 
-- Ketuk **Lebih banyak tindakan** pada arsip untuk opsi seperti:
+- Ketuk **Tindakan lainnya** pada arsip untuk opsi seperti:
   - **Unggah / Salin:** Transfer arsip ke perangkat lain atau penyimpanan cloud. Anda juga dapat menggunakan fitur Wi-Fi Drive seperti yang dijelaskan di sini: [Cara Mentransfer File Secara Nirkabel dari Komputer ke iPhone Menggunakan WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
   - **Tampilkan di Finder:** Temukan arsip di Mac Anda (khusus pengguna Mac).
 
@@ -79,11 +79,11 @@ Dengan mengetuk file M3U yang dihasilkan, Anda dapat melihat semua trek daftar p
 2. Buka aplikasi di perangkat baru dan temukan arsip di direktori lokal.
 3. Ketuk arsip untuk mengekstrak isinya.
 4. Navigasi ke bagian **Daftar Putar**:
-   - Ketuk **Lebih banyak tindakan** dan pilih **Impor Daftar Putar dari File**.
+   - Ketuk **Tindakan lainnya** dan pilih **Impor daftar putar**.
 
 ![Gambar](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
-- Pilih **File di Aplikasi Ini.**
+- Pilih **File dalam aplikasi ini.**
 
 ![Gambar](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_bee3177d4a304c07baebc2e1f6a89025~mv2.png)
 

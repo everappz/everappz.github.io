@@ -30,7 +30,7 @@ Crossfade eliminuje ticho medzi skladbami miešaním konca jednej piesne so zač
 
 Dĺžku crossfade môžete nastaviť od **3 do 15 sekúnd** alebo ho úplne vypnúť.
 
-`Settings → Audio Player → Crossfade Playback`
+`Nastavenia → Audio prehrávač → Prehrávanie s prelínaním`
 
 ### Prepracovaná hudobná knižnica
 
@@ -41,7 +41,7 @@ Rozhranie hudobnej knižnice bolo prestavaté pre rýchlosť a prehľadnosť:
 - Triedenie podľa mena, veľkosti, čísla stopy, albumu alebo interpreta
 - Úprava **rýchlosti skenovania metadát** pre vyváženie výkonu a výdrže batérie
 
-`Settings → Music Library → Metadata Reading`
+`Nastavenia → Knižnica → Skenovanie metadát`
 
 ### Zálohovanie a obnova hudobnej knižnice
 
@@ -51,14 +51,14 @@ Chráňte svoje hudobné dáta jedným klepnutím:
 - Uloží jeden archívny súbor do pripojeného cloudového úložiska
 - Obnovte všetko jedným klepnutím na akomkoľvek zariadení
 
-`Settings → Backup & Restore`
+`Nastavenia → Zálohovať a obnoviť`
 
 ### Vylepšená fronta audio prehrávača
 
 Nové ovládanie fronty vám dáva väčšiu flexibilitu:
 
-- **Play Next** — vložte pieseň hneď za aktuálnu skladbu
-- **Play Later** — pridajte piesne na koniec fronty
+- **Prehrať ako ďalšie** — vložte pieseň hneď za aktuálnu skladbu
+- **Prehrať neskôr** — pridajte piesne na koniec fronty
 - Preusporiadajte alebo odstráňte skladby jednoduchými gestami
 
 ### Integrácia iPod knižnice
@@ -67,7 +67,7 @@ Prehliadajte svoju iPod knižnicu priamo z domovskej obrazovky Evermusic. Môže
 
 Dostupné kategórie:
 
-- Playlisty
+- Zoznamy skladieb
 - Albumy
 - Interpreti
 - Žánre
@@ -78,9 +78,9 @@ Upravte prihlasovacie údaje pre akúkoľvek pripojenú cloudovú službu bez od
 
 ### Vylepšený editor tagov
 
-**Audio Tags Editor** teraz zvláda opravu metadát spoľahlivejšie:
+**Editor audio značiek** teraz zvláda opravu metadát spoľahlivejšie:
 
-- Použite akciu **Identify** na skenovanie názvov súborov a automatickú aktualizáciu ID3 tagov
+- Použite akciu **Automaticky vyhľadávať audio značky** na skenovanie názvov súborov a automatickú aktualizáciu ID3 tagov
 - Opravte poškodené metadáta alebo hromadne doplňte chýbajúce informácie o albume
 
 [Stiahnite si Evermusic z App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) a vyskúšajte tieto funkcie ešte dnes.
@@ -90,7 +90,7 @@ Upravte prihlasovacie údaje pre akúkoľvek pripojenú cloudovú službu bez od
 ## Často kladené otázky
 
 {{% ls-details title="Čo je crossfade prehrávanie v Evermusic?" closed="true" %}}
-Crossfade prehrávanie plynule mieša koniec jednej skladby so začiatkom nasledujúcej, čím vytvára plynulé prechody. Dĺžku môžete nastaviť medzi 3 a 15 sekundami v Settings → Audio Player → Crossfade Playback.
+Crossfade prehrávanie plynule mieša koniec jednej skladby so začiatkom nasledujúcej, čím vytvára plynulé prechody. Dĺžku môžete nastaviť medzi 3 a 15 sekundami v Nastavenia → Audio prehrávač → Prehrávanie s prelínaním.
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem zálohovať svoje Evermusic playlisty do cloudového úložiska?" closed="true" %}}
@@ -102,7 +102,7 @@ Crossfade prehrávanie plynule mieša koniec jednej skladby so začiatkom nasled
 {{% /ls-details %}}
 
 {{% ls-details title="Ako opravím nesprávne tagy piesní v Evermusic?" closed="true" %}}
-Použite vstavaný Tags Editor a klepnite na akciu Identify. Evermusic skenuje názvy vašich súborov a automaticky aktualizuje ID3 tagy s opravenými metadátami.
+Použite vstavaný editor tagov a klepnite na akciu Automaticky vyhľadávať audio značky. Evermusic skenuje názvy vašich súborov a automaticky aktualizuje ID3 tagy s opravenými metadátami.
 {{% /ls-details %}}
 
 {{% ls-details title="Aké cloudové služby Evermusic podporuje?" closed="true" %}}

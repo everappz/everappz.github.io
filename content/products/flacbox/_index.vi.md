@@ -8,7 +8,7 @@ keywords: ["trình phát FLAC iPhone", "trình phát nhạc lossless", "trình p
 tags: ["trình phát FLAC", "âm thanh Hi-Res", "phát ngoại tuyến", "nhạc đám mây", "âm thanh DSD", "ứng dụng Mac", "ứng dụng iPhone", "âm thanh USB iOS", "quản lý tệp nhạc", "bộ cân bằng âm thanh", "trình chỉnh sửa metadata", "trình phát MP3", "trình phát SMB", "nhạc Chromecast", "trình phát nhạc CarPlay", "hỗ trợ đa định dạng", "phát trực tuyến nhạc", "quản lý thư viện âm thanh"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Phát Hi-Res FLAC/DSD/APE/ALAC, Phát trực tuyến đám mây (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Bộ cân bằng âm thanh với cài đặt sẵn, Crossfade và phát liền mạch, Nhập/xuất danh sách phát M3U, Trình xem lời bài hát, Đánh dấu âm thanh, Apple CarPlay, AirPlay và Chromecast, Hỗ trợ SMB/WebDAV/DLNA, Phát từ ổ USB flash, Scrobbling Last.fm, Trình chỉnh sửa tag tích hợp"
+features: "Phát Hi-Res FLAC/DSD/APE/ALAC, Phát trực tuyến đám mây (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Bộ cân bằng âm thanh với cài đặt sẵn, Phát liền mạch, Nhập/xuất danh sách phát M3U, Trình xem lời bài hát, Đánh dấu âm thanh, Apple CarPlay, AirPlay và Chromecast, Hỗ trợ SMB/WebDAV/DLNA, Phát từ ổ USB flash, Scrobbling Last.fm, Trình chỉnh sửa tag tích hợp"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -95,7 +95,7 @@ Tính năng đầy đủ
   {{< ls-feature-card title="Âm thanh Lossless và Hi-Res" subtitle="Phát các định dạng lossless và hi-res như FLAC, ALAC, WAV, AIFF, APE, WV và DSF (DSD), cùng với MP3, AAC, OGG và OPUS, ở tần số lấy mẫu lên đến 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Nhạc Tracker và MOD" subtitle="Phát nhạc tracker và module cổ điển một cách gốc, bao gồm các định dạng MOD, XM, IT và S3M từ giới chiptune và demoscene mà hầu hết trình phát không thể mở." icon="table" >}}
 
-  {{< ls-feature-card title="Các engine âm thanh" subtitle="Chọn từ ba engine phát lại: engine hệ thống tiêu chuẩn, engine FFmpeg linh hoạt, và engine BASS™ chuyên nghiệp mở khóa hiệu ứng, DSP và hình ảnh động." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Các engine âm thanh" subtitle="Chọn từ ba engine phát lại: engine hệ thống tiêu chuẩn, engine FFmpeg linh hoạt, và engine BASS™ chuyên nghiệp mở khóa hiệu ứng âm thanh và DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Hiệu ứng âm thanh" subtitle="Định hình âm thanh của bạn theo thời gian thực với reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, một bộ nén và crossfeed tai nghe tự nhiên." icon="lightning-bolt" >}}
   {{< ls-feature-card title="Chuỗi DSP" subtitle="Xây dựng chuỗi xử lý tín hiệu thời gian thực của riêng bạn từ các bộ lọc và dải EQ chuyên nghiệp, bão hòa và bit crusher, cùng các bộ xử lý sáng tạo như tremolo và độ rộng stereo." icon="chip" >}}
 
@@ -215,34 +215,117 @@ Khám phá các hướng dẫn của chúng tôi:<br>
 
 {{% ls-details title="Flacbox có miễn phí không?" closed="true" %}}
 Flacbox miễn phí sử dụng với một số giới hạn, có thể gỡ bỏ bằng cách nâng cấp lên phiên bản Premium.<br>
-Bạn có thể chọn giữa mua trọn đời một lần hoặc hai tùy chọn đăng ký (hàng tháng hoặc hàng năm). Giá có thể thay đổi tùy theo khu vực.<br><br>
-Chia sẻ gia đình được bật cho tất cả các gói, nên bạn có thể chia sẻ phiên bản Premium với các thành viên gia đình.<br><br>
-Giao dịch mua và đăng ký Premium được chia sẻ giữa iOS và Mac qua iCloud.<br><br>
+Bạn có thể chọn giữa mua trọn đời một lần hoặc hai tùy chọn đăng ký (hàng tháng hoặc hàng năm). Giá có thể thay đổi tùy theo khu vực của bạn.<br><br>
+
+Chia sẻ trong gia đình được bật cho tất cả các gói, nên bạn có thể chia sẻ phiên bản Premium với các thành viên trong gia đình.<br><br>
+
+Giao dịch mua và đăng ký Premium được chia sẻ giữa iOS và Mac qua iCloud. Để đồng bộ giao dịch mua, hãy đảm bảo iCloud đã được bật, mở ứng dụng trên thiết bị iOS và đợi khoảng một phút để quá trình đồng bộ hoàn tất.<br><br>
+
 [Đọc thêm về sự khác biệt giữa Flacbox và Flacbox Premium](/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/)
 {{% /ls-details %}}
 
 {{% ls-details title="Sự khác biệt giữa Flacbox và Evermusic là gì?" closed="true" %}}
-**Flacbox** được xây dựng để hỗ trợ tất cả các định dạng âm thanh iOS mặc định cùng với nhiều định dạng bổ sung không được hỗ trợ natively trên iPhone, như WMA, OGG, M4A, DSD và nhiều hơn nữa.<br><br>
-**Evermusic** hỗ trợ các định dạng âm thanh mặc định và bao gồm các tính năng nâng cao như crossfade, phát liền mạch, bộ cân bằng âm thanh, điều khiển tốc độ phát lại và nhiều hơn nữa.<br><br>
-Nếu bạn chủ yếu sử dụng MP3, ALAC hoặc FLAC, **Evermusic** có thể là lựa chọn tốt hơn.<br>
-Nếu bạn cần khả năng tương thích rộng với nhiều loại tệp âm thanh, **Flacbox** là lựa chọn đúng đắn.<br><br>
+**Flacbox** được xây dựng để hỗ trợ tất cả các định dạng âm thanh mặc định của iOS cùng với nhiều định dạng bổ sung mà iPhone không hỗ trợ sẵn, như WMA, OGG, M4A, DSD và nhiều định dạng khác.<br>
+Ứng dụng sử dụng một engine âm thanh riêng để xử lý gần như mọi định dạng và cung cấp các tính năng như điều chỉnh tần số lấy mẫu đầu ra và hiệu chỉnh cao độ.<br><br>
+
+Trong khi đó, **Evermusic** hỗ trợ các định dạng âm thanh mặc định và có các tính năng nâng cao như phát crossfade, phát liền mạch, bộ cân bằng âm thanh, điều khiển tốc độ phát và nhiều tính năng khác.<br><br>
+
+Nếu bạn chủ yếu sử dụng MP3, ALAC hoặc FLAC, **Evermusic** có thể là lựa chọn tốt hơn nhờ các tính năng phát nhạc.<br>
+Nếu bạn cần khả năng tương thích rộng với nhiều loại tệp âm thanh, **Flacbox** là lựa chọn phù hợp.<br><br>
+
 [Tìm hiểu thêm về sự khác biệt giữa Flacbox và Evermusic](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-flacbox/)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để đồng bộ Flacbox?" closed="true" %}}
-**Đồng bộ hóa metadata** — Khi bạn thêm bài hát vào thư viện, trình đọc metadata nền sẽ quét tệp và sắp xếp theo Nghệ sĩ, Album, Thể loại và Nhạc sĩ.<br><br>
-**Đồng bộ nhạc trực tuyến** — Cho phép tự động thêm nhạc từ bộ nhớ đám mây vào thư viện. Đi tới **Cài đặt thư viện nhạc → Thư mục đồng bộ**.<br><br>
-**Đồng bộ nhạc ngoại tuyến** — Quét tất cả thư mục trong thư mục **Documents** của ứng dụng và thêm tệp cục bộ được hỗ trợ.<br><br>
-**Thư mục ngoại tuyến** — Bật chế độ ngoại tuyến cho bất kỳ album, nghệ sĩ, thể loại, danh sách phát hoặc thư mục từ xa nào sẽ tải xuống tất cả tệp để truy cập ngoại tuyến.<br><br>
+
+**Đồng bộ siêu dữ liệu**  
+Khi bạn thêm bản nhạc vào thư viện, trình đọc siêu dữ liệu chạy nền sẽ quét các tệp và sắp xếp chúng theo Nghệ sĩ, Album, Thể loại và Nhà soạn nhạc.<br>
+Bạn có thể điều chỉnh tốc độ quét để tải nhanh hơn, dù việc này có thể tiêu tốn nhiều năng lượng hơn. Bạn cũng có thể tắt hoàn toàn để chỉ hiển thị tên tệp thay vì thẻ.<br><br>
+
+Trình đọc siêu dữ liệu **không sửa đổi** các tệp âm thanh gốc của bạn trên đám mây hoặc bộ nhớ cục bộ. Nếu bạn muốn chỉnh sửa thẻ, hãy dùng trình chỉnh sửa thẻ tích hợp trong menu tùy chọn của tệp.<br><br>
+
+Nếu bật đồng bộ nền, trình đọc siêu dữ liệu sẽ tiếp tục chạy ngay cả khi ứng dụng ở chế độ nền, nhưng xin lưu ý rằng iOS có thể tạm dừng nó nếu tiêu thụ quá nhiều năng lượng.<br>
+Với các thư viện lớn, bạn nên đồng bộ siêu dữ liệu trên phiên bản máy tính và dùng tính năng **sao lưu và khôi phục** để chuyển sang thiết bị di động.<br><br>
+
+Dùng hành động **'Tải lại siêu dữ liệu'** để buộc làm mới toàn bộ siêu dữ liệu trong thư viện.<br><br>
+
+**Quét lưu trữ đám mây**<br>
+Đồng bộ trực tuyến cho phép bạn tự động thêm nhạc từ bộ nhớ đám mây vào thư viện.<br>
+Đi tới **Cài đặt → Thư viện → Quét lưu trữ đám mây → Thư mục đám mây**, chọn các thư mục cần quét, và ứng dụng sẽ tìm và thêm các tệp âm thanh được hỗ trợ.<br><br>
+
+Đồng bộ trực tuyến **chỉ hoạt động khi ứng dụng đang mở**, vì vậy tốt nhất bạn nên để ứng dụng mở, cắm sạc và bật **'Ngăn chặn khóa màn hình'** trong cài đặt để đồng bộ nhanh hơn.<br>
+Bạn cũng có thể thực hiện việc này trên máy tính rồi chuyển thư viện sang thiết bị di động bằng sao lưu và khôi phục.<br>
+Có thể cấu hình tần suất đồng bộ (ví dụ: “ngay lập tức” sẽ bắt đầu đồng bộ mỗi khi mở ứng dụng).
+
+**Quét bộ nhớ cục bộ**<br>  
+Tùy chọn này quét tất cả các thư mục bên trong thư mục **Documents** của ứng dụng và thêm các tệp cục bộ được hỗ trợ vào thư viện nhạc.<br>
+Các tệp nằm ngoài sandbox của ứng dụng (do bảo mật của iOS/macOS) phải được thêm thủ công.<br>
+Hãy chạy đồng bộ ngoại tuyến định kỳ để giữ thư viện luôn cập nhật với các tệp cục bộ.<br><br>
+
+**Thư mục ngoại tuyến**<br>  
+Bật chế độ ngoại tuyến cho bất kỳ album, nghệ sĩ, thể loại, danh sách phát hoặc thư mục từ xa nào sẽ tải xuống tất cả các tệp trong nhóm đó để truy cập ngoại tuyến.<br>
+Các tệp được lưu trong mục **Thư mục ngoại tuyến**.<br><br>
+
+Các tệp mới được thêm vào cùng thư mục từ xa sẽ được tự động tải xuống.<br>
+Để **đồng bộ lại thủ công**, hãy chạm vào menu ba chấm và chọn **“Đồng bộ hóa”**.<br><br>
+
+Bạn cũng có thể tùy chỉnh **khoảng thời gian đồng bộ** trong cài đặt để kiểm soát tốt hơn cách đồng bộ và đảm bảo nhạc ngoại tuyến của bạn luôn được cập nhật.<br><br>
+
 [Đọc thêm](/docs/guide/flacbox/flacbox-guide-music-library)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sử dụng Flacbox?" closed="true" %}}
-**Cài đặt Flacbox** từ cửa hàng ứng dụng. Có sẵn cho cả iOS và Mac.<br><br>
-**Kết nối dịch vụ đám mây**: Mở tab **Kết nối** → **Kết nối dịch vụ đám mây** → Chọn dịch vụ → Nhập thông tin đăng nhập → **Xong**.<br><br>
-**Nhập tệp từ thiết bị**: Tab **Tệp cục bộ** → **Mở tệp...** hoặc **Mở thư mục...**.<br><br>
-**Thêm nhạc** thủ công hoặc qua đồng bộ tự động.<br><br>
-**Tìm hiểu thêm:**<br>
+
+**Cài đặt Flacbox**<br>
+Tải về và cài đặt ứng dụng Flacbox từ cửa hàng ứng dụng trên thiết bị của bạn. Ứng dụng có sẵn cho cả thiết bị iOS và Mac.<br><br>
+
+**Mở ứng dụng**<br>
+Khởi chạy Flacbox bằng cách chạm vào biểu tượng của ứng dụng trên màn hình chính.<br><br>
+
+**Kết nối dịch vụ đám mây của bạn**<br>
+• Mở tab **Kết nối**.<br>
+• Chọn **Kết nối một dịch vụ lưu trữ đám mây** từ menu.<br>
+• Chọn dịch vụ đám mây bạn muốn từ danh sách.<br>
+• Nhập thông tin đăng nhập và chạm **Xong**.<br><br>
+
+**Nhập tệp nằm trên thiết bị của bạn**<br>
+Bạn có thể nhập tệp từ thiết bị, ổ USB flash ngoài, máy tính cá nhân hoặc NAS.<br>
+• Mở tab **Tệp cục bộ**.<br>
+• Chạm **Mở các tệp...** hoặc **Mở các thư mục...** trong menu **Tệp trên thiết bị này**.<br>
+• Chọn các tệp hoặc thư mục nằm trên thiết bị của bạn.<br>
+• Chạm **Mở** để nhập tệp vào ứng dụng.<br><br>
+
+**Thêm nhạc của bạn**<br>
+Bạn có hai cách để thêm nhạc vào Flacbox: thêm thủ công hoặc đồng bộ tự động.<br><br>
+
+**Thêm thủ công**<br>
+• Chạm vào mục menu **Thêm nhạc** hoặc mục tương tự.<br>
+• Chọn thư mục/tệp từ các dịch vụ đám mây đã kết nối hoặc tệp cục bộ.<br>
+• Flacbox tạo liên kết đến các bản nhạc, giữ nguyên vị trí của tệp gốc.<br>
+• Để bản nhạc khả dụng ngoại tuyến, hãy dùng trình quản lý tải xuống tích hợp hoặc bật chế độ ngoại tuyến.<br><br>
+
+**Đồng bộ tự động**<br>
+• Đi tới cài đặt **Thư viện**.<br>
+• Chọn **Quét lưu trữ đám mây** để bật đồng bộ tự động.<br>
+• Ứng dụng quét các thư mục đã chọn, nhận diện tệp âm thanh và đưa chúng vào thư viện của bạn.<br><br>
+
+**Khám phá thư viện nhạc của bạn**<br>
+• Được sắp xếp theo loại nguồn và thẻ nhạc.<br>
+• Các mục: Tệp trực tuyến, Nhạc ngoại tuyến, Tệp cục bộ, v.v.<br>
+• Danh mục: Bài hát, Album, Nghệ sĩ, Thể loại, Nhà soạn nhạc.<br>
+• Dùng **Tìm kiếm** để tìm bản nhạc nhanh chóng.<br><br>
+
+**Tùy chỉnh cài đặt**<br>
+• Chạm nút ba chấm để truy cập **Thêm hành động** và **Cài đặt**.<br>
+• Điều chỉnh đồng bộ siêu dữ liệu, cá nhân hóa, tùy chọn bìa album, danh sách phát, mục gần đây và mục yêu thích.<br><br>
+
+**Thưởng thức âm nhạc**<br>
+Khi nhạc đã được sắp xếp, hãy dùng thanh công cụ phía trên cho các thao tác nhanh như **Tìm kiếm**, **Phát tất cả**, **Xáo trộn tất cả** và **Tiếp tục phát lại**.<br><br>
+
+**Tìm hiểu thêm**<br>
+Khám phá các hướng dẫn trong ứng dụng hoặc xem các bài hướng dẫn sau:<br><br>
+
 • [Hướng dẫn Flacbox](/docs/guide/flacbox/flacbox-guide)<br>
 • [Tải tệp lên đám mây và kết nối với Flacbox](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
 • [Nghe sách nói](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)<br>
@@ -251,11 +334,20 @@ Nếu bạn cần khả năng tương thích rộng với nhiều loại tệp �
 • [Sử dụng bộ cân bằng âm thanh](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)<br>
 • [Kết nối thẻ USB flash](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it)<br>
 • [Chuyển tệp không dây WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có an toàn không?" closed="true" %}}
-Flacbox chỉ sử dụng SDK chính thức và kết nối bảo mật để tương tác với các dịch vụ đám mây đã kết nối. Tên đăng nhập và mật khẩu của bạn không khả dụng cho ứng dụng. Tất cả yêu cầu từ ứng dụng đến dịch vụ đám mây đều được mã hóa.<br><br>
-Auth-token được lưu trữ trên thiết bị trong bộ nhớ hệ thống an toàn gọi là Keychain. Bạn có thể thu hồi quyền truy cập tài khoản đám mây bất cứ lúc nào.<br><br>
+Flacbox chỉ sử dụng SDK chính thức và kết nối bảo mật để tương tác với các dịch vụ đám mây đã kết nối. Ứng dụng không thể truy cập tên đăng nhập và mật khẩu của bạn. Tất cả yêu cầu từ ứng dụng đến dịch vụ đám mây đều được mã hóa.<br>
+Khi bạn nhập tên đăng nhập và mật khẩu, ứng dụng hiển thị trang ủy quyền chính thức do nhà cung cấp dịch vụ đám mây cung cấp, và toàn bộ quá trình ủy quyền diễn ra bên ngoài ứng dụng. Sau khi ủy quyền thành công, nhà cung cấp dịch vụ đám mây gửi một auth-token đến ứng dụng, và token đó được dùng để thực hiện các lệnh gọi API.<br><br>
+
+Auth-token là một khóa kỹ thuật số cho phép ứng dụng bên thứ ba tương tác với bộ nhớ đám mây. Auth-token được lưu trên thiết bị của bạn trong bộ nhớ hệ thống an toàn gọi là Keychain. Bạn có thể tải tệp từ dịch vụ đám mây đã kết nối về thiết bị, và các tệp đó sẽ được đặt trong thư mục "Documents" của ứng dụng. Bạn có thể xóa các tệp đó bất cứ lúc nào bằng trình quản lý tệp tích hợp.<br>
+Ứng dụng không chia sẻ bất kỳ thông tin nào từ tài khoản đám mây đã kết nối. Bạn có thể thu hồi quyền truy cập vào tài khoản đám mây bất cứ lúc nào bằng cách mở trang cài đặt tài khoản trên trình duyệt web.<br><br>
+
+Để thu hồi auth-token, hãy đăng nhập vào tài khoản trên trình duyệt web và đi tới trang cài đặt. Tại đó, bạn có thể thấy tất cả các ứng dụng bên thứ ba đã kết nối với tài khoản đám mây và xóa bất kỳ ứng dụng nào nếu bạn không muốn sử dụng nữa.<br><br>
+
+Bạn cũng có thể ngắt kết nối các tài khoản đám mây trong ứng dụng, và auth-token cũng sẽ bị xóa khỏi thiết bị. Nếu bạn xóa ứng dụng khỏi thiết bị, tất cả dữ liệu đã tải xuống và token truy cập cũng sẽ bị xóa.<br><br>
+
 [Đọc thêm](/docs/guide/flacbox/flacbox-guide-connections)
 {{% /ls-details %}}
 
@@ -274,44 +366,123 @@ Hiện tại, ứng dụng hỗ trợ các dịch vụ đám mây phổ biến n
 
 {{% ls-details title="Làm thế nào để sử dụng bộ cân bằng?" closed="true" %}}
 - Mở màn hình trình phát âm thanh.<br>
-- Nhấn vào biểu tượng "Bộ cân bằng" ở cuối màn hình.<br>
-- Bật công tắc ở góc trên bên phải để kích hoạt bộ cân bằng.<br>
-- Chọn một trong các cài đặt sẵn (rock, pop, dance, disco..) hoặc điều chỉnh thanh trượt để tạo cài đặt riêng.<br><br>
-[Hướng dẫn đầy đủ](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
+- Chạm vào biểu tượng "Bộ cân bằng" ở cuối màn hình.<br>
+- Bật công tắc ở góc trên bên phải của màn hình bộ cân bằng để kích hoạt bộ cân bằng.<br>
+- Chọn một trong các preset có sẵn (rock, pop, dance, disco..) hoặc thay đổi các thanh trượt của bộ cân bằng để tạo preset của riêng bạn.<br><br>
+
+Hướng dẫn đầy đủ có tại đây:<br>
+[Cách sử dụng bộ cân bằng âm thanh trên iPhone, iPad, Mac với Evermusic và Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để bật chế độ ngoại tuyến trong Flacbox?" closed="true" %}}
-- Kết nối dịch vụ đám mây → Tìm thư mục nhạc → Nhấn "Thêm hành động" → "Bật chế độ ngoại tuyến".<br>
-- Thư mục và nội dung sẽ được tải xuống "Tệp cục bộ" > "Thư mục ngoại tuyến".<br>
-- Ứng dụng tự động quét thay đổi và tải xuống tệp mới.<br><br>
+- Kết nối dịch vụ đám mây:<br>
+ • Đi tới tab “Kết nối”.<br>
+ • Chọn “Kết nối một dịch vụ lưu trữ đám mây” và làm theo hướng dẫn để kết nối dịch vụ bạn muốn.<br><br>
+
+- Đi tới thư mục nhạc:<br>
+ • Mở dịch vụ đám mây đã kết nối và tìm thư mục nhạc của bạn.<br><br>
+
+- Bật chế độ ngoại tuyến:<br>
+ • Chạm nút “Thêm hành động” bên cạnh tên thư mục.<br>
+ • Chọn “Bật chế độ ngoại tuyến”.<br><br>
+
+- Tải nội dung xuống:<br>
+ • Thư mục đã chọn và toàn bộ nội dung sẽ được tải xuống “Tệp cục bộ” > “Thư mục ngoại tuyến”.<br><br>
+
+- Cập nhật tự động:<br>
+ • Ứng dụng sẽ liên tục quét tìm thay đổi. Các tệp mới được thêm vào thư mục trực tuyến sẽ được tự động tải xuống.<br><br>
+
+- Cấu hình thời gian quét:<br>
+ • Đi tới “Cài đặt” > “Trình quản lý tệp” > “Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến” để đặt tần suất quét.<br><br>
+
+- Đồng bộ thủ công:<br>
+ • Để đồng bộ thủ công, hãy đi tới “Cài đặt” > “Trình quản lý tệp” > “Thư mục ngoại tuyến” > “Thư mục ngoại tuyến đã đồng bộ hóa”.<br>
+ • Chạm “Thêm hành động” và chọn “Bắt đầu đồng bộ hóa”.<br><br>
+
 [Đọc thêm](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Cách phát nhạc đã tải xuống cục bộ trên iPhone?" closed="true" %}}
-Mở "Tệp cục bộ" → "Tệp trên iPhone này" → "Mở tệp..." hoặc "Mở thư mục..." → chọn thư mục nhạc → nhấn "Mở". Tệp sẽ được thêm vào hàng đợi phát.<br><br>
+Sau khi cài đặt ứng dụng, hãy mở màn hình "Tệp cục bộ" và cuộn xuống mục "Tệp trên thiết bị này". Từ đó, chọn "Mở các tệp..." nếu bạn cần chọn nhiều tệp âm thanh, hoặc "Mở các thư mục..." nếu bạn muốn chọn một thư mục nhạc. Ứng dụng sẽ quét nội dung thư mục và tất cả các tệp âm thanh tìm thấy sẽ được chọn. Đi tới thư mục nhạc, chạm "Mở" để xác nhận lựa chọn, và các tệp sẽ được thêm vào hàng đợi phát. Các tệp này sẽ được phát trực tiếp từ vị trí đã chọn mà không bị sao chép vào gói ứng dụng.<br><br>
+
+**Thêm thư mục vào Yêu thích để truy cập nhanh**<br>
+Đơn giản hóa quy trình bằng cách thêm một thư mục trên thiết bị vào mục yêu thích. Như vậy, bạn không cần lặp lại các bước mỗi lần muốn phát nhạc. Mở màn hình "Tệp cục bộ", cuộn đến mục "Truy cập nhanh" và chạm "Yêu thích" để mở màn hình "Tệp yêu thích". Chạm nút thêm hành động (ba chấm) ở góc trên bên phải và chọn "Thêm thư mục". Đi tới thư mục bạn muốn và chạm "Mở" để xác nhận. Thư mục sẽ được thêm vào "Tệp yêu thích", giúp bạn truy cập nhạc nhanh chóng.<br><br>
+
+**Nhập tệp cục bộ vào thư viện nhạc**<br>
+Nếu bạn muốn sắp xếp các tệp cục bộ trong thư viện nhạc, hãy mở màn hình "Thư viện", chạm nút ba chấm ở góc trên bên phải và chọn "+ Thêm nhạc". Chọn mục menu "Tệp cục bộ", cuộn xuống mục "Tệp trên thiết bị này" và chạm "Mở các tệp...". Chọn các tệp bạn muốn thêm và chạm "Mở" để xác nhận. Ứng dụng sẽ quét các tệp đã chọn và thêm chúng vào thư viện nhạc, sắp xếp theo siêu dữ liệu như nghệ sĩ, album và thể loại.<br><br>
+
+**Thêm tệp cục bộ vào danh sách phát**<br>
+Để thêm tệp cục bộ vào danh sách phát, hãy mở màn hình "Danh sách phát" và chạm nút thêm ở góc trên bên phải. Chọn "+ Danh sách phát mới", nhập tên cho danh sách phát mới, và ở màn hình tiếp theo, chọn tùy chọn "Tệp cục bộ". Cuộn xuống mục "Tệp trên thiết bị này" và chạm "Mở các tệp...". Chọn các tệp âm thanh bạn muốn thêm và chạm "Mở" để xác nhận. Các tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bài hát và thực hiện các thao tác khác bằng nút thêm.<br><br>
+
+Với những bước đơn giản này, bạn có thể khai thác toàn bộ tiềm năng của iPhone và Mac như những nền tảng tuyệt vời để thưởng thức bộ sưu tập nhạc cục bộ yêu quý của mình.<br><br>
+
 [Đọc thêm](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tiếp tục danh sách phát từ nơi tôi đã dừng?" closed="true" %}}
-Đảm bảo "Lưu trạng thái trình phát âm thanh" được bật trong Cài đặt > Trình phát âm thanh > Chung. Nhấn "Tiếp tục phát lại" để tiếp tục từ trạng thái đã lưu cuối cùng.
+Trước tiên, hãy đảm bảo "Lưu hàng đợi phát lại" và "Lưu vị trí phát lại" đã được bật trong Cài đặt > Trình phát âm thanh > Chung. Khi bạn chuyển sang danh sách phát khác rồi quay lại, bạn sẽ thấy bốn hành động trên thanh công cụ phía trên, bên dưới ảnh bìa album: "Tìm kiếm", "Tiếp tục phát lại", "Phát tất cả" và "Xáo trộn tất cả". Chạm "Tiếp tục phát lại" để tiếp tục danh sách phát từ trạng thái và vị trí phát đã lưu gần nhất.
 {{% /ls-details %}}
 
 {{% ls-details title="Cách xem lời bài hát trong Flacbox?" closed="true" %}}
-1. Bắt đầu phát tệp âm thanh. 2. Mở trình phát toàn màn hình. 3. Nhấn "Thêm hành động" → "Xem bình luận". 4. Ba chế độ: Bình luận, Lời bài hát nhúng và Tệp LRC.<br><br>
+Bạn có thể xem lời bài hát được nhúng của các bản nhạc trong ứng dụng **theo các bước sau**:<br>
+1. Bắt đầu phát một tệp âm thanh bằng cách chạm vào tệp đó.<br>
+2. Mở trình phát âm thanh toàn màn hình.<br>
+3. Chạm nút “Thêm hành động” ở góc trên bên phải để xem menu thêm hành động.<br>
+4. Chọn mục menu “Lời bài hát”.<br>
+5. Trên màn hình nhận xét của bản nhạc, có ba chế độ mà bạn có thể chuyển đổi bằng cách vuốt sang phải: Nhận xét, Lời bài hát nhúng và Tệp LRC.<br><br>
+
+**Các chế độ**:<br>
+1. Chế độ Nhận xét: Hiển thị nội dung từ trường COMMENT của tệp âm thanh.<br>
+2. Chế độ Lời bài hát: Hiển thị lời bài hát được nhúng trong tệp âm thanh. Nếu tệp âm thanh có lời bài hát trong thẻ, chúng sẽ xuất hiện ở đây. Chế độ này cũng hỗ trợ văn bản theo thời gian ở định dạng LRC. Để chỉnh sửa thẻ lời bài hát, hãy dùng trình chỉnh sửa thẻ âm thanh bên ngoài như Evertag. Bạn có thể tìm lời bài hát định dạng LRC miễn phí trên các trang web như Lyricsify. Sao chép lời bài hát cần thiết vào thẻ và lưu lại để hiển thị sau này trên màn hình này.<br>
+3. Chế độ Tệp LRC: Thay vì chỉnh sửa tệp âm thanh, bạn có thể đặt một tệp LRC trong cùng thư mục với tệp âm thanh gốc. Hai tệp phải có cùng tên nhưng khác phần mở rộng. Khi bạn vuốt sang trang thứ ba trên màn hình Nhận xét, ứng dụng sẽ tìm tệp LRC trong cùng thư mục và hiển thị nội dung của tệp.<br><br>
+
 [Đọc thêm](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để chuyển nhạc vào Flacbox từ máy tính?" closed="true" %}}
-Kết nối qua SMB, WebDAV hoặc DLNA. Hoặc sử dụng iTunes File Sharing hoặc Wi-Fi Drive.<br><br>
-[Chuyển tệp qua SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br>
-[Chuyển tệp không dây WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br>
-[Phát tệp cục bộ iTunes](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br>
-[Bật máy chủ DLNA trên Windows 10](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)
+Bạn có thể kết nối máy tính hoặc NAS cá nhân bằng các giao thức SMB, WebDAV hoặc DLNA. Ngoài ra, bạn có thể dùng iTunes File Sharing để chuyển nhạc.<br><br>
+
+Để kết nối máy tính bằng giao thức SMB, hãy chạm "Kết nối một dịch vụ lưu trữ đám mây" → SMB. Nhập địa chỉ IP của máy tính và tên thư mục chia sẻ vào trường URL theo định dạng smb://computer-ip-address/shared-folder-name, nhập tên đăng nhập và mật khẩu rồi chạm "Xong". Nếu kết nối thành công, bạn sẽ thấy bộ nhớ đã kết nối trong mục "Lưu trữ đám mây".<br><br>
+
+Hướng dẫn đầy đủ có tại đây:<br>
+[Chuyển tệp từ máy tính sang iPhone bằng giao thức SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+
+Với giao thức WebDAV, tất cả các bước đều giống nhau, chỉ khác trường URL. URL phải có định dạng http://server-name hoặc https://server-name nếu máy chủ hỗ trợ SSL.<br><br>
+
+Wi-Fi Drive là công nghệ phổ biến cho phép bạn chuyển tệp từ máy tính sang thiết bị iOS không dây bằng trình duyệt trên máy tính. Để dùng tính năng này, thiết bị và máy tính của bạn phải kết nối cùng một mạng Wi-Fi. Mở "Kết nối" → "Máy tính" → "Kết nối bằng Wi-Fi" và bật máy chủ. Sau đó mở trình duyệt trên máy tính và nhập URL từ ứng dụng. Bạn có thể kéo và thả tệp từ máy tính vào trang web đã mở và chúng sẽ xuất hiện trên thiết bị.<br>
+Hướng dẫn chi tiết hơn có tại đây:<br>
+[Cách chuyển tệp không dây từ máy tính sang iPhone bằng WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
+
+iTunes File Sharing là một công nghệ khác cho phép bạn chuyển tệp từ máy tính sang thiết bị bằng iTunes và cáp Lightning. Chỉ cần kết nối thiết bị với máy tính bằng cáp và chạy iTunes. Mở iTunes → "mục Ứng dụng" → và tìm Evermusic. Chạm vào biểu tượng ứng dụng để xem thư mục chia sẻ. Sao chép tệp từ máy tính vào thư mục chia sẻ trên thiết bị.<br><br>
+
+Hướng dẫn chi tiết có tại đây:<br>
+[Cách phát tệp cục bộ (tệp iTunes) trên iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
+
+DLNA: Bạn cũng có thể thiết lập máy chủ đa phương tiện DLNA và phát trực tuyến nhạc từ PC Windows như mô tả tại đây:<br>
+[Cách bật máy chủ đa phương tiện DLNA trên Windows 10 và phát nhạc trên iPhone](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)
 {{% /ls-details %}}
 
 {{% ls-details title="Cách tải nhạc xuống?" closed="true" %}}
-Kết nối tài khoản mạng, mở dịch vụ đám mây, chọn tệp và nhấn "Tải xuống". Hoặc bật chế độ ngoại tuyến cho Nghệ sĩ/Danh sách phát/Album/Thể loại.<br><br>
-[Đọc thêm](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
+Trước khi có thể tải nhạc xuống và nghe nhạc ngoại tuyến, bạn cần kết nối tài khoản mạng.<br>
+Chỉ cần mở màn hình "Kết nối" và thêm tài khoản của bạn.<br>
+Sau khi đã thêm tài khoản mạng, bạn có thể tải nhạc từ đám mây.<br><br>
+
+**Để tải nhạc từ đám mây**<br>
+– Mở dịch vụ đám mây đã kết nối.<br>
+– Đi vào thư mục bạn muốn tải xuống.<br>
+– Chạm nút thêm hành động "..." ở góc trên bên phải và chọn mục menu "Chọn".<br>
+– Chọn các tệp bạn muốn tải xuống và chạm nút "Tải xuống".<br><br>
+
+**Để bật chế độ ngoại tuyến cho Nghệ sĩ/Danh sách phát/Album/Thể loại**<br>
+– Mở màn hình Nghệ sĩ/Album/Danh sách phát/Thể loại<br>
+– Chạm ô đánh dấu "Chế độ ngoại tuyến"<br>
+– Nghệ sĩ/Album/Danh sách phát/Thể loại ngoại tuyến sẽ xuất hiện trong mục "Nhạc ngoại tuyến" của thư viện nhạc<br><br>
+
+Hướng dẫn chi tiết hơn về chế độ ngoại tuyến có tại đây:<br>
+[Phát nhạc ngoại tuyến trong Evermusic & Flacbox: Tải xuống & đồng bộ từ đám mây sang tệp cục bộ](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
+
+Một lựa chọn khác là tải nhạc từ các dịch vụ đám mây và nhập vào Evermusic như mô tả tại đây:<br>
+[Cách tải nhạc từ YouTube và nghe nhạc ngoại tuyến trên iPhone](/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone)
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox hỗ trợ những định dạng âm thanh nào?" closed="true" %}}
@@ -320,36 +491,144 @@ Kết nối tài khoản mạng, mở dịch vụ đám mây, chọn tệp và n
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể sử dụng Flacbox để phát sách nói không?" closed="true" %}}
-Có, Flacbox có thể được sử dụng như một trình phát sách nói mạnh mẽ với đánh dấu, hẹn giờ ngủ và tiếp tục phát lại.<br><br>
+
+Có, Flacbox có thể được dùng như một trình phát sách nói mạnh mẽ.<br><br>
+
+**Cách thêm sách nói**<br>
+• Với **tệp cục bộ**, hãy kết nối iPhone hoặc iPad với máy tính, mở iTunes (hoặc Finder trên macOS Catalina trở lên) và kéo các tệp sách nói vào mục “Flacbox”.<br>
+• Với **tệp trên đám mây**, hãy kết nối các dịch vụ như iCloud Drive, Google Drive, Dropbox và các dịch vụ khác trong ứng dụng Flacbox để truy cập sách nói từ xa.<br><br>
+
+**Tính năng phát**<br>
+• Truy cập sách nói qua **Thư viện** hoặc **Tệp cục bộ**.<br>
+• Flacbox hỗ trợ **phát, tạm dừng, bỏ qua** và **điều chỉnh tốc độ phát**.<br>
+• Bạn có thể bật các nút **Tua tới** và **Tua lùi** trong cài đặt để điều hướng nhanh.<br>
+• Tạo **dấu trang âm thanh** để lưu vị trí đang nghe.<br>
+• Dùng **Tiếp tục phát lại** để nghe tiếp từ chỗ đã dừng.<br><br>
+
+**Sắp xếp và truy cập ngoại tuyến**<br>
+• Sắp xếp sách nói thành danh sách phát theo **thể loại**, **tác giả** hoặc **bộ sách**.<br>
+• Tải sách nói về để **nghe ngoại tuyến**, rất phù hợp khi đi du lịch hoặc khi kết nối hạn chế.<br><br>
+
+Flacbox mang đến giải pháp đầy đủ tính năng cho những người yêu sách nói trên iPhone, iPad và Mac.<br><br>
+
 [Đọc thêm](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hoạt động với thiết bị NAS không?" closed="true" %}}
-Có, Flacbox hỗ trợ kết nối NAS qua **SMB**, **WebDAV** và **DLNA**.<br><br>
-• [Phát nhạc từ WD My Cloud Home](/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home)<br>
-• [Phát nhạc từ MAC hoặc PC qua SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br>
-• [Kết nối Bluesound Vault](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag)<br>
-• [Kết nối NAS qua WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)
+
+Có, Flacbox hỗ trợ kết nối NAS bằng các giao thức **SMB**, **WebDAV** và **DLNA**.<br><br>
+
+**Để kết nối NAS bằng giao thức SMB:**<br>
+• Chạm **"Kết nối một dịch vụ lưu trữ đám mây" → SMB**.<br>
+• Nhập địa chỉ IP của máy chủ NAS và tên thư mục chia sẻ theo định dạng: `smb://your-ip/shared-folder`<br>
+• Chọn phiên bản giao thức: **Tự động**, **SMB1** hoặc **SMB2**.<br>
+• Nhập tên đăng nhập và mật khẩu (nếu cần).<br>
+• Chạm **"Xong"**.<br><br>
+
+Nếu kết nối thành công, bạn sẽ thấy NAS của mình trong mục **Lưu trữ đám mây**.<br>
+[Đọc hướng dẫn đầy đủ](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
+
+**Để kết nối qua giao thức WebDAV:**<br>
+• Các bước giống như SMB, nhưng dùng URL WebDAV như `http://your-server-name` hoặc `https://your-server-name` nếu dùng SSL.<br><br>
+
+**Để phát trực tuyến qua DLNA:**<br>
+• Bạn có thể phát trực tuyến từ PC Windows bằng cách bật máy chủ đa phương tiện DLNA của máy.<br>
+[Đọc hướng dẫn thiết lập DLNA](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br><br>
+
+**Mục Thiết bị có sẵn:**<br>
+• Hiển thị tất cả các thiết bị NAS có thể phát hiện trong mạng cục bộ của bạn.<br>
+• Chạm vào tên thiết bị để kết nối, sau đó nhập thông tin đăng nhập nếu cần.<br><br>
+
+**Liên kết hữu ích:**<br>
+• [Phát nhạc trên iPhone từ WD My Cloud Home](/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home)<br>
+• [Phát trực tuyến nhạc từ MAC hoặc PC sang iPhone qua SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br>
+• [Kết nối bộ nhớ Bluesound Vault](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag)<br>
+• [Kết nối bộ nhớ NAS qua WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để nhập nhạc vào Flacbox?" closed="true" %}}
-Kết nối dịch vụ đám mây, nhập tệp từ thiết bị, thêm nhạc thủ công hoặc qua đồng bộ tự động.<br><br>
+
+**Kết nối dịch vụ đám mây của bạn**<br>
+• Mở tab **Kết nối**.<br>
+• Chọn **Kết nối một dịch vụ lưu trữ đám mây** từ menu.<br>
+• Chọn dịch vụ đám mây bạn muốn từ danh sách.<br>
+• Nhập thông tin đăng nhập và chạm **Xong**.<br><br>
+
+**Nhập tệp nằm trên thiết bị của bạn**<br>
+Bạn có thể nhập tệp từ thiết bị, ổ USB flash, máy tính hoặc NAS.<br>
+• Mở tab **Tệp cục bộ**.<br>
+• Chạm **Mở các tệp...** hoặc **Mở các thư mục...** trong menu **Tệp trên thiết bị này**.<br>
+• Chọn các tệp hoặc thư mục nằm trên thiết bị của bạn.<br>
+• Chạm **Mở** để nhập tệp vào ứng dụng.<br><br>
+
+**Thêm nhạc của bạn**<br>
+Bạn có thể thêm nhạc thủ công hoặc tự động bằng các thư mục đồng bộ.<br><br>
+
+**Thêm thủ công**<br>
+• Chạm vào mục menu **Thêm nhạc**.<br>
+• Chọn thư mục hoặc tệp từ các dịch vụ đám mây đã kết nối hoặc từ thiết bị của bạn.<br>
+• Flacbox tạo liên kết đến các bản nhạc mà không sao chép chúng.<br>
+• Để bản nhạc khả dụng ngoại tuyến, hãy dùng trình quản lý tải xuống hoặc bật **Chế độ ngoại tuyến**.<br><br>
+
+**Đồng bộ tự động**<br>
+• Mở cài đặt **Thư viện**.<br>
+• Chọn **Quét lưu trữ đám mây** để bật đồng bộ tự động.<br>
+• Ứng dụng quét các thư mục đã chọn và thêm các tệp âm thanh được hỗ trợ vào thư viện của bạn.<br><br>
+
+**Khám phá thư viện nhạc của bạn**<br>
+• Thư viện được sắp xếp theo nguồn (trực tuyến, ngoại tuyến, cục bộ).<br>
+• Duyệt theo bài hát, album, nghệ sĩ, thể loại và nhà soạn nhạc.<br>
+• Dùng thanh tìm kiếm để tìm nhanh bất kỳ bài hát nào.<br><br>
+
+**Tìm hiểu thêm**<br>
+Khám phá các hướng dẫn sau để được trợ giúp thêm:<br><br>
+
 • [Tải tệp lên đám mây và kết nối với Flacbox](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
-• [Phát nhạc cục bộ trên iPhone hoặc Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)<br>
-• [Phát từ iCloud Drive](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>
-• [Chuyển tệp qua SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)
+• [Nghe sách nói trên iPhone, iPad hoặc Mac](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)<br>
+• [Phát nhạc cục bộ lưu trên iPhone hoặc Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)<br>
+• [Phát nhạc từ iCloud Drive](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>
+• [Sử dụng bộ cân bằng âm thanh](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)<br>
+• [Kết nối thẻ USB flash với iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it)<br>
+• [Chuyển tệp không dây bằng WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br>
+• [Chuyển tệp bằng giao thức SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sử dụng tính năng Wi-Fi Drive trong Flacbox?" closed="true" %}}
-1. Mở Flacbox → "Kết nối" → "Máy tính" → "Kết nối qua Wi-Fi".<br>
-2. Nhấn "Bắt đầu Wi-Fi Drive" và sao chép URL.<br>
-3. Mở trình duyệt và nhập URL.<br>
-4. Sử dụng trình quản lý tệp tích hợp để tải lên, tải xuống, đổi tên hoặc xóa tệp.<br><br>
+
+**Chuyển tệp không dây bằng trình duyệt trên máy tính**<br>
+1. Khởi chạy ứng dụng: Mở Flacbox.<br>
+2. Kết nối qua Wi-Fi: Đi tới “Kết nối” → “Máy tính” → “Kết nối bằng Wi-Fi”.<br>
+3. (Tùy chọn) Thêm bảo mật: Nhập tên người dùng và mật khẩu nếu cần.<br>
+4. Khởi động Wi-Fi Drive: Chạm “Bắt đầu Wi-Fi Drive” và sao chép URL được cung cấp.<br>
+5. Mở trình duyệt (Safari, Chrome, Opera, Firefox, v.v.) và nhập URL.<br>
+6. Dùng trình quản lý tệp tích hợp để tải lên, tải xuống, đổi tên hoặc xóa tệp. Bạn có thể kéo và thả tệp trực tiếp vào iPhone.<br>
+7. Khi hoàn tất, hãy chạm “Dừng Wi-Fi Drive” trên iPhone.<br><br>
+
+Lưu ý: Hãy đảm bảo JavaScript đã được bật và bạn đang dùng phiên bản trình duyệt mới nhất để có hiệu suất tốt nhất.<br><br>
+
+**Chuyển tệp bằng Finder trên Mac**<br>
+1. Trong Finder, bấm “Đi” → “Kết nối với máy chủ…”.<br>
+2. Nhập URL máy chủ hiển thị trong ứng dụng Flacbox.<br>
+3. Bấm “Kết nối” và quản lý tệp trên iPhone như với bất kỳ ổ đĩa mạng nào.<br><br>
+
+**Chuyển tệp bằng File Explorer trên Windows**<br>
+1. Nhấp chuột phải vào “This PC” → “Map Network Drive…”.<br>
+2. Nhập URL máy chủ từ ứng dụng Flacbox vào trường “Folder”.<br>
+3. Chọn ký tự ổ đĩa, bấm “Finish” và duyệt trực tiếp các tệp trên iPhone.<br><br>
+
 [Đọc thêm](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
+
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ Apple CarPlay không?" closed="true" %}}
 Có, **Flacbox hỗ trợ đầy đủ Apple CarPlay**. Bạn có thể duyệt thư viện nhạc, phát tệp cục bộ hoặc ngoại tuyến, kết nối bộ nhớ đám mây và điều khiển phát lại trực tiếp từ màn hình giải trí trên xe.
+
+Giao diện CarPlay có các tab riêng cho **Thư viện**, **Kết nối**, **Tệp cục bộ** và **Cài đặt**, giúp bạn kiểm soát hoàn toàn âm nhạc khi đang lái xe. Các điều khiển phát, xáo trộn, lặp lại và quản lý hàng đợi cũng có sẵn.
+
+Để dùng CarPlay, hãy đảm bảo Siri đã được bật và iPhone được kết nối qua USB hoặc không dây.
 
 [Đọc hướng dẫn đầy đủ](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}

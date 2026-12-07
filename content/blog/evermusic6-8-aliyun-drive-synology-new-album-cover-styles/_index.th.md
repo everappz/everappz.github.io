@@ -21,7 +21,7 @@ authors:
 **สไตล์ปกอัลบั้มเต็มจอ**ใหม่ให้หน้าจอเล่นที่สะอาดปราศจากสิ่งรบกวน มีเฉพาะปุ่มควบคุมที่จำเป็นเท่านั้น ให้ปกอัลบั้มเป็นจุดเด่น
 
 > เปิดใช้งานที่:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `การตั้งค่า > เครื่องเล่นเสียง > การปรับแต่งส่วนบุคคล > สไตล์หน้าจอเครื่องเล่นเสียง`
 
 ## รองรับ Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Evermusic เชื่อมต่อกับ **Aliyun Drive** ได้แล�
 - CoverFlow
 
 > ปรับที่:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `การตั้งค่า > เครื่องเล่นเสียง > การปรับแต่งส่วนบุคคล > สไตล์การเลื่อนปกอัลบั้ม`
 
 ## เซลล์รายการแบบกะทัดรัดสำหรับหน้าจอเล็ก
 
 ควบคุมเลย์เอาต์ของเซลล์รายการด้วย**โหมดกะทัดรัด** ลดระยะห่าง และ**ไอคอนขนาดเล็กลง** ช่วยเพิ่มเนื้อหาที่มองเห็นได้บนอุปกรณ์ขนาดเล็ก
 
 > ปรับแต่งที่:  
-> `Settings > Personalization > List Cells Style`
+> `การตั้งค่า > การปรับแต่งส่วนบุคคล > รูปแบบการแสดงรายการ`
 
 ## การจัดการไฟล์ด้วยการลากและวาง
 
@@ -65,7 +65,7 @@ Evermusic เชื่อมต่อกับ **Aliyun Drive** ได้แล�
 - ไฟล์บนคลาวด์ที่มีปกฝังอยู่
 
 > เปิดใช้งานการรองรับปกฝังสำหรับไฟล์บนคลาวด์ที่:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `การตั้งค่า > คลัง > ปกอัลบั้ม > โหลดปกอัลบั้มสำหรับไฟล์ออนไลน์`
 
 ## แก้ไขปกไลบรารี iTunes
 
@@ -86,7 +86,7 @@ Evermusic 6.8 มุ่งเน้นสามด้าน: ความเข�
 {{% /ls-details %}}
 
 {{% ls-details title="ฉันสามารถปรับแต่งสไตล์การเลื่อนปกอัลบั้มได้หรือไม่?" closed="true" %}}
-ได้ ไปที่ Settings > Audio Player > Personalization > Album Covers Scrolling Style แล้วเลือกจากหกตัวเลือก: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder หรือ CoverFlow
+ได้ ไปที่ การตั้งค่า > เครื่องเล่นเสียง > การปรับแต่งส่วนบุคคล > สไตล์การเลื่อนปกอัลบั้ม แล้วเลือกสไตล์ เช่น Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder หรือ Cover Flow
 {{% /ls-details %}}
 
 {{% ls-details title="หน้าจอเครื่องเล่นแบบมินิมอลใช้ได้กับทุกอุปกรณ์หรือไม่?" closed="true" %}}

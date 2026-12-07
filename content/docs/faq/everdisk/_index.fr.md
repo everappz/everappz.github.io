@@ -44,7 +44,7 @@ Non. Everdisk ne nécessite ni compte ni connexion Internet. Il fonctionne enti�
 {{% /ls-details %}}
 
 {{% ls-details title="Comment démarrer le partage ?" closed="true" %}}
-Ouvrez l'onglet **Partage**, appuyez sur **Que partager** et choisissez vos fichiers, photos et/ou musique, puis appuyez sur le gros bouton **Démarrer**. La section **Comment se connecter** affiche ensuite les adresses exactes que les autres appareils utilisent pour se connecter. Appuyez sur **Arrêter** pour tout remettre hors ligne.
+Ouvrez l'onglet **Partage**, appuyez sur **Ce qu'il faut partager** et choisissez vos fichiers, photos et/ou musique, puis appuyez sur le gros bouton **Démarrer**. La section **Comment se connecter** affiche ensuite les adresses exactes que les autres appareils utilisent pour se connecter. Appuyez sur **Arrêter** pour tout remettre hors ligne.
 {{% /ls-details %}}
 
 {{% ls-details title="Que puis-je partager ?" closed="true" %}}
@@ -52,13 +52,13 @@ Trois types de contenu, dans n'importe quelle combinaison :<br><br>
 
 - **Fichiers et dossiers** - le dossier Documents de l'app (partagé par défaut), ainsi que tous les dossiers ou fichiers individuels que vous ajoutez avec **Ajouter un dossier** et **Ajouter un fichier**.<br>
 - **Photos et vidéos** - toute votre photothèque avec **Autoriser l'accès à toute la photothèque**, ou uniquement les éléments sélectionnés avec **Ajouter des photos**.<br>
-- **Musique** - toute votre musicothèque avec **Autoriser l'accès à toute la musicothèque**, ou les morceaux sélectionnés avec **Ajouter des morceaux**.<br><br>
+- **Musique** - toute votre musicothèque avec **Autoriser l'accès à toute la bibliothèque musicale**, ou les morceaux sélectionnés avec **Ajouter des morceaux**.<br><br>
 
 Vous devez sélectionner au moins un élément avant de pouvoir démarrer le partage. Les morceaux protégés (DRM) et ceux stockés uniquement sur le cloud ne peuvent pas être partagés.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment partager des photos avec mon ordinateur ?" closed="true" %}}
-1. Sur l'écran **Partage**, ouvrez **Que partager → Photos et vidéos** et activez **Autoriser l'accès à toute la photothèque** (ou ajoutez des photos spécifiques).<br>
+1. Sur l'écran **Partage**, ouvrez **Ce qu'il faut partager → Photos et vidéos** et activez **Autoriser l'accès à toute la photothèque** (ou ajoutez des photos spécifiques).<br>
 2. Appuyez sur **Démarrer**.<br>
 3. Sur l'ordinateur, ouvrez l'adresse **Navigateur** dans n'importe quel navigateur web et téléchargez, ou connectez-vous à l'adresse **Ordinateur (WebDAV)** depuis Finder (Mac) ou l'Explorateur de fichiers (Windows) et glissez les photos.<br><br>
 
@@ -66,24 +66,24 @@ Astuce : gardez le **Format** des photos sur **Original** pour le transfert le p
 {{% /ls-details %}}
 
 {{% ls-details title="Comment regarder mes vidéos ou photos sur une TV ?" closed="true" %}}
-1. Dans **Paramètres → Partage → Connexions**, assurez-vous que **TV et centre multimédia (DLNA)** est activé.<br>
+1. Dans **Réglages → Partage → Connexions**, assurez-vous que **TV et centre multimédia (DLNA)** est activé.<br>
 2. Appuyez sur **Démarrer**.<br>
 3. Sur la TV, ouvrez son lecteur multimédia intégré ou son application de serveur multimédia et choisissez votre appareil par son nom dans la liste des serveurs multimédias.<br>
 4. Parcourez et lisez. Les vignettes d'aperçu apparaissent automatiquement.<br><br>
 
-Si une TV plus ancienne ne lit pas une vidéo, réduisez la qualité dans **Paramètres → Partage → Vidéos** pour qu'Everdisk la convertisse dans un format plus compatible.
+Si une TV plus ancienne ne lit pas une vidéo, réduisez la qualité dans **Réglages → Partage → Vidéos** pour qu'Everdisk la convertisse dans un format plus compatible.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment écouter ma musique ?" closed="true" %}}
-Activez **Autoriser l'accès à toute la musicothèque** (ou ajoutez des morceaux) sous **Que partager**, puis appuyez sur **Démarrer**. Vous pouvez ensuite lire votre musique depuis le navigateur web d'un autre appareil (il y a un lecteur intégré avec file d'attente, lecture aléatoire et répétition), depuis une TV DLNA, ou dans Everdisk lui-même via le mode **Documents → Musique**. La musique est toujours partagée en qualité originale.
+Activez **Autoriser l'accès à toute la bibliothèque musicale** (ou ajoutez des morceaux) sous **Ce qu'il faut partager**, puis appuyez sur **Démarrer**. Vous pouvez ensuite lire votre musique depuis le navigateur web d'un autre appareil (il y a un lecteur intégré avec file d'attente, lecture aléatoire et répétition), depuis une TV DLNA, ou dans Everdisk lui-même via le mode **Documents → Musique**. La musique est toujours partagée en qualité originale.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment regarder des films dans Everdisk ?" closed="true" %}}
-Touchez n'importe quelle vidéo - dans vos Documents, un dossier connecté ou un serveur de l'onglet Appareils - et elle se lit en **plein écran** avec le lecteur système intégré, avec des commandes standards dont **AirPlay**, **Picture in Picture** et la **vitesse de lecture**. L'audio se lit dans un **mini-lecteur** qui reste en bas de l'app avec file d'attente, lecture aléatoire et répétition.
+Touchez n'importe quelle vidéo - dans vos Documents, un dossier connecté ou un serveur de l'onglet Appareils - et elle se lit en **plein écran** avec le lecteur système intégré, avec des commandes standards dont **AirPlay**, **Image dans l'image** et la **vitesse de lecture**. L'audio se lit dans un **mini-lecteur** qui reste en bas de l'app avec file d'attente, lecture aléatoire et répétition.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment ouvrir mes fichiers dans un navigateur web ?" closed="true" %}}
-1. Dans **Paramètres → Partage → Connexions**, assurez-vous que **Navigateur (HTTP)** est activé.<br>
+1. Dans **Réglages → Partage → Connexions**, assurez-vous que **Navigateur (HTTP)** est activé.<br>
 2. Appuyez sur **Démarrer** et copiez l'adresse **Navigateur** (ou affichez son QR code).<br>
 3. Sur l'autre appareil, ouvrez n'importe quel navigateur web et saisissez cette adresse.<br><br>
 
@@ -91,7 +91,7 @@ L'autre personne peut parcourir en grille ou en liste, voir les photos dans une 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment utiliser mon appareil comme lecteur réseau dans Finder ?" closed="true" %}}
-1. Dans **Paramètres → Partage → Connexions**, assurez-vous que **Ordinateur (WebDAV)** est activé, puis appuyez sur **Démarrer**.<br>
+1. Dans **Réglages → Partage → Connexions**, assurez-vous que **Ordinateur (WebDAV)** est activé, puis appuyez sur **Démarrer**.<br>
 2. Sur le Mac, ouvrez Finder et choisissez **Aller → Se connecter au serveur** (ou appuyez sur **⌘K**).<br>
 3. Saisissez l'adresse **Ordinateur (WebDAV)** affichée dans Everdisk et cliquez sur **Se connecter**.<br>
 4. Saisissez votre identifiant et votre mot de passe si vous en avez défini ; sinon, connectez-vous en invité.<br><br>
@@ -156,25 +156,25 @@ Ils partagent tous le même contenu mais conviennent à des appareils différent
 - **Ordinateur (avancé)** (SMB) - un lecteur réseau pour Mac, Windows et Linux ; sur un Mac il apparaît tout seul dans la barre latérale du Finder, ou connectez-vous manuellement avec une adresse `smb://`. C'est la seule connexion que vous pouvez chiffrer (SMB3, AES).<br>
 - **Autres apps et appareils (FTP)** - pour les applications de fichiers et outils avancés.<br><br>
 
-Vous pouvez activer ou désactiver chacun d'eux dans **Paramètres → Partage → Connexions**.
+Vous pouvez activer ou désactiver chacun d'eux dans **Réglages → Partage → Connexions**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment protéger mes fichiers par mot de passe ?" closed="true" %}}
-Allez dans **Paramètres → Partage → Accès** et définissez un **Identifiant** et un **Mot de passe**. Les connexions Navigateur, Ordinateur, Ordinateur (avancé) et Autres apps demanderont alors ces informations. Laissez les deux vides pour un accès libre.<br><br>
+Allez dans **Réglages → Partage → Accès** et définissez un **Identifiant** et un **Mot de passe**. Les connexions Navigateur, Ordinateur, Ordinateur (avancé) et Autres apps demanderont alors ces informations. Laissez les deux vides pour un accès libre.<br><br>
 
 Remarque : la connexion **DLNA** (TV) ne peut pas être protégée par mot de passe, elle est donc ouverte à quiconque est sur le même Wi-Fi tant qu'elle est activée. Désactivez-la si vous ne voulez que des connexions protégées.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je empêcher les autres de modifier mes fichiers ?" closed="true" %}}
-Oui. Le bouton **Modification des fichiers** dans **Paramètres → Partage → Accès** contrôle cela. Lorsqu'il est **activé** (par défaut), les appareils connectés peuvent envoyer, renommer et supprimer. Désactivez-le pour rendre vos fichiers partagés en **lecture seule** - les autres peuvent les voir et les télécharger mais ne peuvent rien modifier.
+Oui. Le bouton **Modification des fichiers** dans **Réglages → Partage → Accès** contrôle cela. Lorsqu'il est **activé** (par défaut), les appareils connectés peuvent envoyer, renommer et supprimer. Désactivez-le pour rendre vos fichiers partagés en **lecture seule** - les autres peuvent les voir et les télécharger mais ne peuvent rien modifier.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment bloquer un appareil que je ne reconnais pas ?" closed="true" %}}
-Sur l'écran **Partage**, trouvez l'appareil sous **Qui est connecté**, appuyez sur son bouton de plus d'actions et choisissez **Bloquer cet appareil**. Gérez les appareils bloqués dans **Paramètres → Partage → Accès → Appareils bloqués**, où vous pouvez en débloquer un ou **Tout débloquer**.
+Sur l'écran **Partage**, trouvez l'appareil sous **Appareils connectés**, appuyez sur son bouton de plus d'actions et choisissez **Bloquer cet appareil**. Gérez les appareils bloqués dans **Réglages → Partage → Accès → Appareils bloqués**, où vous pouvez en débloquer un ou **Débloquer tous les appareils**.
 {{% /ls-details %}}
 
 {{% ls-details title="Si quelqu'un supprime un fichier partagé, est-il perdu à jamais ?" closed="true" %}}
-Pas par défaut. Les fichiers supprimés vont dans une corbeille récupérable pour que vous puissiez les récupérer. Si vous préférez une suppression immédiate sans récupération possible, activez **Supprimer définitivement les fichiers** dans **Paramètres → Gestionnaire de fichiers → Suppression des fichiers**.
+Pas par défaut. Les fichiers supprimés vont dans une corbeille récupérable pour que vous puissiez les récupérer. Si vous préférez une suppression immédiate sans récupération possible, activez **Supprimer définitivement les fichiers** dans **Réglages → Gestionnaire de fichiers → Suppression des fichiers**.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk est-il privé et sûr ?" closed="true" %}}
@@ -241,7 +241,7 @@ Appuyez sur l'option souhaitée et Everdisk enregistre le PDF réduit.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment rendre un PDF numérisé consultable (OCR) ?" closed="true" %}}
-Ouvrez le menu **•••** du PDF → **Outils PDF** → **Reconnaissance de texte**. Choisissez **PDF consultable** pour ajouter une couche de texte masquée afin de pouvoir rechercher et sélectionner le texte (les pages ont exactement le même aspect), ou **Fichier texte (.txt)** pour enregistrer uniquement le texte reconnu à côté du PDF. Les fichiers volumineux ou numérisés peuvent prendre un peu de temps.
+Ouvrez le menu **•••** du PDF → **Outils PDF** → **Reconnaissance de texte**. Choisissez **PDF cherchable** pour ajouter une couche de texte masquée afin de pouvoir rechercher et sélectionner le texte (les pages ont exactement le même aspect), ou **Fichier texte (.txt)** pour enregistrer uniquement le texte reconnu à côté du PDF. Les fichiers volumineux ou numérisés peuvent prendre un peu de temps.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment protéger un fichier PDF par mot de passe ?" closed="true" %}}
@@ -257,20 +257,20 @@ Si vous voulez rendre ces marques permanentes pour qu'elles ne puissent plus êt
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je connecter un dossier situé ailleurs sur mon appareil ?" closed="true" %}}
-Oui. Dans l'onglet **Documents**, ouvrez le menu ••• et choisissez **Connecter un dossier**, puis sélectionnez n'importe quel dossier de votre appareil. Il apparaît en haut avec une étiquette **Connecté** et peut être partagé sur le réseau comme n'importe quel autre dossier. Utilisez **Déconnecter** depuis ses Infos pour le dissocier - le dossier et les fichiers restent sur votre appareil.
+Oui. Dans l'onglet **Documents**, ouvrez le menu ••• et choisissez **Connecter un dossier**, puis sélectionnez n'importe quel dossier de votre appareil. Il apparaît en haut avec une étiquette **Connecté** et peut être partagé sur le réseau comme n'importe quel autre dossier. Utilisez **Déconnecter le dossier** depuis son menu de plus d'actions (•••) pour le dissocier - le dossier et les fichiers restent sur votre appareil.
 {{% /ls-details %}}
 
 {{% ls-details title="Les autres peuvent-ils renvoyer des fichiers vers mon appareil ?" closed="true" %}}
-Oui, lorsque la **Modification des fichiers** est activée. Dans un navigateur web, ils obtiennent un panneau **Envoyer** ; sur une connexion WebDAV ou FTP, ils peuvent copier des fichiers sur votre appareil. Désactivez la **Modification des fichiers** (dans Paramètres → Partage → Accès) pour rendre le partage en lecture seule.
+Oui, lorsque la **Modification des fichiers** est activée. Dans un navigateur web, ils obtiennent un panneau **Envoyer** ; sur une connexion WebDAV ou FTP, ils peuvent copier des fichiers sur votre appareil. Désactivez la **Modification des fichiers** (dans Réglages → Partage → Accès) pour rendre le partage en lecture seule.
 {{% /ls-details %}}
 
 {{% ls-details title="Pourquoi une photo ou une vidéo se transfère-t-elle lentement ?" closed="true" %}}
-Si le **Format** des photos ou des vidéos est réglé sur **Le plus compatible** ou si la **Qualité** est inférieure à **Original**, Everdisk convertit chaque fichier au fur et à mesure du partage, ce qui est plus lent et consomme plus de batterie. Réglez le **Format** et la **Qualité** sur **Original** dans **Paramètres → Partage** pour les transferts les plus rapides, et ne passez à Le plus compatible que si une TV ou un navigateur précis ne parvient pas à ouvrir un fichier.
+Si le **Format** des photos ou des vidéos est réglé sur **Le plus compatible** ou si la **Qualité** est inférieure à **Original**, Everdisk convertit chaque fichier au fur et à mesure du partage, ce qui est plus lent et consomme plus de batterie. Réglez le **Format** et la **Qualité** sur **Original** dans **Réglages → Partage** pour les transferts les plus rapides, et ne passez à Le plus compatible que si une TV ou un navigateur précis ne parvient pas à ouvrir un fichier.
 {{% /ls-details %}}
 
 {{% ls-details title="Un appareil n'apparaît pas ou ne se connecte pas. Que puis-je vérifier ?" closed="true" %}}
 - Assurez-vous que les deux appareils sont sur le **même réseau Wi-Fi** (ou utilisez le câble Mac).<br>
-- Confirmez que le partage est **démarré** et que le bon serveur est **activé** dans Paramètres → Partage → Connexions.<br>
+- Confirmez que le partage est **démarré** et que le bon serveur est **activé** dans Réglages → Partage → Connexions.<br>
 - Saisissez l'adresse exactement comme indiquée sur l'écran Partage ; en Wi-Fi, utilisez l'IP affichée, et par câble, utilisez le nom **`.local`** (jamais `localhost`).<br>
 - Si vous avez défini un identifiant et un mot de passe, saisissez-les sur l'autre appareil.<br>
 - Vérifiez que l'autorisation **Réseau local** est accordée à Everdisk dans l'app Réglages d'iOS.<br>
@@ -282,13 +282,13 @@ Everdisk attribue automatiquement à votre appareil un nom et un avatar sympathi
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je changer les ports de connexion ?" closed="true" %}}
-Les valeurs par défaut sont **HTTP 80**, **WebDAV 8080**, **SMB 4455** et **FTP 2121** (le DLNA choisit son port automatiquement). Vous pouvez les consulter gratuitement, et définir des **ports personnalisés** est une fonction Premium (**Avancé** dans Paramètres → Partage).
+Les valeurs par défaut sont **HTTP 80**, **WebDAV 8080**, **SMB 4455** et **FTP 2121** (le DLNA choisit son port automatiquement). Vous pouvez les consulter gratuitement, et définir des **ports personnalisés** est une fonction Premium (**Avancé** dans Réglages → Partage).
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk est-il gratuit, et qu'apporte Premium ?" closed="true" %}}
 Everdisk est un téléchargement **gratuit**. Vous pouvez faire tourner les cinq serveurs, protéger l'accès par mot de passe, partager toute votre photothèque et musicothèque, utiliser le gestionnaire de fichiers, numériser en PDF et vous connecter à d'autres serveurs. La version gratuite partage jusqu'à **5 dossiers** et enregistre jusqu'à **10 connexions** de serveur.<br><br>
 
-Un achat unique **Premium à vie** (pas un abonnement) ajoute : **Dossiers illimités**, **Connexions illimitées**, **Conversion photo et vidéo** (une qualité autre qu'Original), **Chiffrement SMB** (SMB3/AES), **Ports personnalisés**, **Démarrage automatique du partage** et **Personnalisation de l'appareil**.
+Un achat unique **Premium à vie** (pas un abonnement) ajoute : **Dossiers illimités**, **Connexions illimitées**, **Conversion des photos et vidéos** (une qualité autre qu'Original), **Configuration avancée du serveur** (ports personnalisés et chiffrement SMB3/AES), **Démarrage automatique du partage** et **Personnalisation de l'appareil**.
 {{% /ls-details %}}
 
 {{% ls-details title="Premium est-il un abonnement ? Fonctionne-t-il sur mes autres appareils ?" closed="true" %}}

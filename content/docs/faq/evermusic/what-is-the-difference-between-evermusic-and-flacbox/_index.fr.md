@@ -22,11 +22,11 @@ Evermusic et Flacbox sont deux lecteurs de musique avancés d'Everappz pour iPho
 | **Formats pris en charge** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR, et plus | Tout ce que lit Evermusic, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) et tous les formats décodables par FFmpeg (plus de 50) |
 | **Musique tracker / MOD** | Non | Oui : MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Véritable lecture sans blanc** | Oui | Non |
-| **Fondu enchaîné** | Oui, réglable de 1 à 30 secondes | Non |
+| **Lecture en fondu enchaîné** | Oui, réglable de 1 à 30 secondes | Non |
 | **Audio spatial** | Oui | Non |
 | **Hauteur et tempo** | Algorithmes temps-hauteur (domaine temporel, spectral, varispeed) | Hauteur et tempo indépendants via le moteur BASS |
-| **Effets audio en temps réel** | Réverbération, Delay, Distorsion, Compresseur, Crossfeed, Normalisation du volume | Réverbération (Freeverb), Écho multi-tap, Chorus, Flanger, Phaser, Auto-Wah, Distorsion, Compresseur, Rotation stéréo, Crossfeed, Normalisation du volume |
-| **Chaîne DSP** | Aucune | 14 filtres réorganisables : Gain, Passe-bas, Passe-haut, Passe-bande, Coupe-bande (Notch), Peaking, Low-shelf, High-shelf, Saturation soft-clip, Bit crusher, Trémolo, Delay, Modulateur en anneau, Largeur stéréo |
+| **Effets audio en temps réel** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalisation du volume | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalisation du volume |
+| **Chaîne DSP** | Aucune | 14 filtres réorganisables : Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Visualiseur de musique** | Oui | Oui |
 | **Normalisation du volume (EBU R128)** | Oui | Oui |
 | **Égaliseur 10 bandes + import/export de préréglages** | Oui | Oui |
@@ -67,13 +67,13 @@ Evermusic et Flacbox sont deux lecteurs de musique avancés d'Everappz pour iPho
 
 Les deux applications traitent les effets en temps réel sur tout ce que vous écoutez, y compris les flux cloud et les radios Internet, sans réencodage.
 
-**Evermusic** propose 6 effets, basés sur Core Audio : Réverbération, Delay, Distorsion, Compresseur, Crossfeed et Normalisation du volume.
+**Evermusic** propose 6 effets, basés sur Core Audio : Reverb, Delay, Distortion, Compressor, Crossfeed et Normalisation du volume.
 
-**Flacbox** propose 11 effets, la plupart tournant sur son moteur BASS™ avec un contrôle approfondi des paramètres par effet : Réverbération (Freeverb), un Écho multi-tap, Chorus, Flanger, Phaser, Auto-Wah, Distorsion, Compresseur, Rotation stéréo, Crossfeed et Normalisation du volume. Si vous aimez sculpter votre son, Flacbox dispose du banc d'effets le plus grand et le plus performant.
+**Flacbox** propose 11 effets, la plupart tournant sur son moteur BASS™ avec un contrôle approfondi des paramètres par effet : Reverb (Freeverb), un Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed et Normalisation du volume. Si vous aimez sculpter votre son, Flacbox dispose du banc d'effets le plus grand et le plus performant.
 
 ## Chaîne DSP
 
-**Flacbox** inclut une chaîne DSP à construire soi-même, composée de 14 filtres en temps réel que vous pouvez ajouter, supprimer et réorganiser : Gain, Passe-bas, Passe-haut, Passe-bande, Coupe-bande (Notch), Peaking, Low-shelf, High-shelf, Saturation soft-clip, Bit crusher, Trémolo, Delay, Modulateur en anneau et Largeur stéréo. Utilisez-la pour corriger une pièce, adoucir un enregistrement agressif ou concevoir une tonalité entièrement personnalisée.
+**Flacbox** inclut une chaîne DSP à construire soi-même, composée de 14 filtres en temps réel que vous pouvez ajouter, supprimer et réorganiser : Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator et Stereo width. Utilisez-la pour corriger une pièce, adoucir un enregistrement agressif ou concevoir une tonalité entièrement personnalisée.
 
 **Evermusic** n'inclut pas de chaîne DSP. C'est une fonctionnalité exclusive à Flacbox, orientée audiophile.
 
@@ -150,7 +150,7 @@ Flacbox. Les deux applications lisent le FLAC, mais Flacbox est le spécialiste 
 {{% /ls-details %}}
 
 {{% ls-details title="Quelle application a le plus d'effets audio et une chaîne DSP ?" closed="true" %}}
-Flacbox. Evermusic a 6 effets (Réverbération, Delay, Distorsion, Compresseur, Crossfeed et Normalisation du volume). Flacbox a 11 effets (ajoutant Chorus, Flanger, Phaser, Auto-Wah, Rotation stéréo et un Écho multi-tap) plus une chaîne DSP à construire soi-même avec 14 filtres. La chaîne DSP est exclusive à Flacbox.
+Flacbox. Evermusic a 6 effets (Reverb, Delay, Distortion, Compressor, Crossfeed et Normalisation du volume). Flacbox a 11 effets (ajoutant Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation et un Multi-tap echo) plus une chaîne DSP à construire soi-même avec 14 filtres. La chaîne DSP est exclusive à Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Les deux applications prennent-elles en charge les mêmes services cloud, serveurs multimédias et CarPlay ?" closed="true" %}}

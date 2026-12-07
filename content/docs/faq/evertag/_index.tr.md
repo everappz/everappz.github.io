@@ -40,7 +40,7 @@ Düzen cihaza uyum sağlar: iPhone'da altta sekme çubuğu, iPad ve Mac'te kenar
 {{% ls-details title="Evertag ücretsiz mi?" closed="true" %}}
 Evet, Evertag sınırları kaldırmak için isteğe bağlı uygulama içi satın alımlarla **ücretsiz indirilebilir**. Uygulama, size en uygun planı seçebilmeniz için **tek seferlik ömür boyu** satın alma ve iki abonelik seçeneği (aylık ve yıllık) sunar. Fiyatlar ülkeye veya bölgeye göre değişebilir ve her plan için **Aile Paylaşımı etkinleştirilmiştir** — Premium'u beş aile üyesiyle paylaşın.<br><br>
 
-Ömür boyu satın almalar ve abonelikler iCloud üzerinden iOS ve Mac arasında paylaşılır. iOS'ta zaten ödeme yaptıysanız, en son uygulama sürümünü yükleyin, iCloud'un etkin olduğundan emin olun ve satın alma işleminizin yüklenmesi için yaklaşık bir dakika bekleyin — ardından Mac'te uygulamayı başlatın (aynı Apple ID + iCloud) ve Premium otomatik olarak etkinleşecektir. İstediğiniz zaman **Ayarlar → Satın Almalar → Satın almaları geri yükle** seçeneğine de dokunabilirsiniz.<br><br>
+Ömür boyu satın almalar ve abonelikler iCloud üzerinden iOS ve Mac arasında paylaşılır. iOS'ta zaten ödeme yaptıysanız, en son uygulama sürümünü yükleyin, iCloud'un etkin olduğundan emin olun ve satın alma işleminizin yüklenmesi için yaklaşık bir dakika bekleyin — ardından Mac'te uygulamayı başlatın (aynı Apple ID + iCloud) ve Premium otomatik olarak etkinleşecektir. İstediğiniz zaman **Ayarlar → Satın Almalar → Satın alımları geri yükle** seçeneğine de dokunabilirsiniz.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag Free ve Evertag Premium arasındaki fark nedir?" closed="true" %}}
@@ -58,7 +58,7 @@ Tüm Premium seçenekleri aynı özellik setinin kilidini açar. [Özel karşıl
 {{% /ls-details %}}
 
 {{% ls-details title="Yeni bir iPhone, iPad veya Mac'te Premium satın almalarımı nasıl geri yüklerim?" closed="true" %}}
-Orijinal satın alma işlemi için kullandığınız **aynı Apple ID** ile oturum açın ve Evertag'da **Ayarlar → Satın Almalar → Satın almaları geri yükle** seçeneğine dokunun.<br><br>
+Orijinal satın alma işlemi için kullandığınız **aynı Apple ID** ile oturum açın ve Evertag'da **Ayarlar → Satın Almalar → Satın alımları geri yükle** seçeneğine dokunun.<br><br>
 
 Geri yükleme Premium durumunuzu getirmezse:<br>
 • Yeni cihazda iCloud'un etkin olduğundan emin olun — Evertag satın alma verilerini iCloud üzerinden senkronize eder.<br>
@@ -75,7 +75,7 @@ Evet. Evertag, hesaplarınıza erişmek için yalnızca **resmi bulut sağlayıc
 Auth-token, sunucularımıza asla gönderilmeksizin cihazınızda güvenli sistem **Anahtarlığında** saklanır. Bağlı bir bulut hizmetinden indirdiğiniz dosyalar uygulamanın 'Documents' dizinine yerleştirilir ve yerleşik dosya yöneticisinden istediğiniz zaman kaldırabilirsiniz.<br><br>
 
 Evertag, bağlı bulut hesabınızdaki hiçbir bilgiyi paylaşmaz. Erişimi istediğiniz zaman iptal edebilirsiniz:<br>
-• Evertag içinde — bulut hesabını açın, **…** simgesine dokunun ve **Bağlantıyı Kesmek** seçeneğini belirleyin. Auth-token cihazınızdan kaldırılır.<br>
+• Evertag içinde — bulut hesabını açın, **…** simgesine dokunun ve **Bağlantıyı kes** seçeneğini belirleyin. Auth-token cihazınızdan kaldırılır.<br>
 • Bulut sağlayıcısının web sitesinde — oturum açın, üçüncü taraf uygulamalar / bağlı uygulamalar sayfasına gidin ve Evertag'ı listeden kaldırın.<br><br>
 
 Evertag'ı cihazınızdan silerseniz, tüm indirilen veriler ve erişim tokenları da birlikte kaldırılır.<br><br>
@@ -140,7 +140,7 @@ Evertag, popüler bulut hizmetlerinin tam listesine bağlanır ve uzak dosyalard
 {{% /ls-details %}}
 
 {{% ls-details title="Yeni bir bulut hesabını nasıl eklerim?" closed="true" %}}
-**Bağlantılar** sekmesini açın → **Bulut depolamaya bağlan** seçeneğine dokunun → listeden bir sağlayıcı seçin (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru veya Baidu Pan) → sağlayıcının resmi sayfasında oturum açın → **Tamamlandı** seçeneğine dokunun.<br><br>
+**Dosyalar** sekmesini açın → **Bulut depolama hizmeti bağla** seçeneğine dokunun → listeden bir sağlayıcı seçin (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru veya Baidu Pan) → sağlayıcının resmi sayfasında oturum açın → **Bitti** seçeneğine dokunun.<br><br>
 
 Bağlantı başarısız olursa internet bağlantınızı ve kimlik bilgilerinizi iki kez kontrol edin ve bu hizmet için iki faktörlü kimlik doğrulamanın doğru şekilde ayarlandığından emin olun. **Premium** sürümde sınırsız sayıda hesap ekleyebilir ve tek dokunuşla göz atma için Bağlantılar ekranının üst kısmındaki **Hızlı Erişim** listesine derinlemesine iç içe geçmiş klasörleri sabitleyebilirsiniz.<br><br>
 {{% /ls-details %}}
@@ -160,29 +160,29 @@ Kaydetme davranışını **Ayarlar → Ses etiketleri düzenleyici → Çevrimi�
 {{% ls-details title="Synology, QNAP, Asustor veya Apple Time Capsule gibi bir NAS ile Evertag'ı kullanabilir miyim?" closed="true" %}}
 Evet. Herhangi bir NAS'ı **SMB** veya **WebDAV** kullanarak bağlayın — bunlar her büyük NAS satıcısının (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) kutudan çıkar çıkmaz desteklediği iki protokoldür.<br><br>
 
-• **SMB** — **Bulut depolamaya bağlan → SMB** seçeneğine dokunun, `smb://nas-ip-adresi/paylasilan-klasor-adi` girin, protokol sürümü seçin (Otomatik / SMB1 / SMB2), oturum açma + parola girin, **Tamamlandı** seçeneğine dokunun. Tam öğretici: [SMB üzerinden Mac veya PC'den müzik akışı yapın](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — **Bulut depolama hizmeti bağla → SMB** seçeneğine dokunun, `smb://nas-ip-adresi/paylasilan-klasor-adi` girin, protokol sürümü seçin (Otomatik sürüm / SMB1 / SMB2), oturum açma + parola girin, **Bitti** seçeneğine dokunun. Tam öğretici: [SMB üzerinden Mac veya PC'den müzik akışı yapın](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — aynı akış, ancak SSL için `http://sunucu-adi` veya `https://sunucu-adi` girin. Tam öğretici: [WebDAV aracılığıyla NAS depolamayı bağlayın](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — birinci sınıf entegrasyon olarak desteklenir (genel WebDAV'dan ayrı). Tam öğretici: [Synology NAS'ı bağlayın ve iPhone veya Mac'inizde müzik dinleyin](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Yerel ağda yayın yapan cihazlar da Bağlantılar ekranının **Mevcut cihazlar** bölümünde otomatik olarak görünür.<br><br>
+Yerel ağda yayın yapan cihazlar da Dosyalar sekmesinin **Yerel ağ** bölümünde **Mevcut cihazlar** altında otomatik olarak görünür.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Düzenlemeden sonra bir bulut hizmetindeki dosya meta verilerini otomatik olarak nasıl güncellerim?" closed="true" %}}
 Bulut dosyaları için kaydetme davranışı, üç seçenekle **Ayarlar → Ses etiketleri düzenleyici → Çevrimiçi dosyaları güncelle** bölümünde kontrol edilir:<br><br>
 
-• **Onay mesajı göster** *(varsayılan)* — uygulama, düzenlenen dosyayı buluta yüklemeden önce sizi uyarır.<br>
-• **Dosyanın meta verilerini otomatik olarak güncelle** — uygulama, etiket düzenleyicisinde **Kaydet** seçeneğine dokunduktan hemen sonra dosyayı sessizce yeniden yükler.<br>
+• **Onay mesajını göster** *(varsayılan)* — uygulama, düzenlenen dosyayı buluta yüklemeden önce sizi uyarır.<br>
+• **Dosya meta verilerini otomatik olarak güncelle** — uygulama, etiket düzenleyicisinde **Kaydet** seçeneğine dokunduktan hemen sonra dosyayı sessizce yeniden yükler.<br>
 • **Dosyanın meta verilerini güncelleme** — uygulama yüklemeyi tamamen atlar; değişiklikleriniz yerel kalır ve bulut kopyası değişmez.<br><br>
 
 Her düzenlemeden sonra yerel olarak indirilen kopyanın silinip silinmeyeceğine (yer tasarrufu sağlar) veya saklanıp saklanmayacağına (daha hızlı yeniden açma) karar vermek için bunu **Ayarlar → Ses etiketleri düzenleyici → Çevrimiçi dosyaları düzenle** ile eşleştirin.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bir bulut dosyasını düzenledikten sonra değişikliklerim neden görünmüyor?" closed="true" %}}
-Önce **Çevrimiçi dosyaları güncelle** tercihinizin **Dosyanın meta verilerini güncelleme** olarak ayarlanmadığını kontrol edin — bu mod değişiklikleri yerel tutar ve buluta asla yeniden yüklemez. **Ayarlar → Ses etiketleri düzenleyici → Çevrimiçi dosyaları güncelle** bölümünü açın ve bunun yerine **Onay mesajı göster** veya **Dosyanın meta verilerini otomatik olarak güncelle** seçeneğini belirleyin.<br><br>
+Önce **Çevrimiçi dosyaları güncelle** tercihinizin **Dosyanın meta verilerini güncelleme** olarak ayarlanmadığını kontrol edin — bu mod değişiklikleri yerel tutar ve buluta asla yeniden yüklemez. **Ayarlar → Ses etiketleri düzenleyici → Çevrimiçi dosyaları güncelle** bölümünü açın ve bunun yerine **Onay mesajını göster** veya **Dosya meta verilerini otomatik olarak güncelle** seçeneğini belirleyin.<br><br>
 
 Doğrulanacak diğer şeyler:<br>
 • Bulut klasörü için **yazma izniniz** var. Bazı paylaşılan / salt okunur WebDAV / SMB bağlamaları yüklemeyi sessizce kabul eder ancak atar.<br>
-• Bulut sağlayıcısı sizi sessizce oturumu kapatmadı — hesabı açın ve **Bağlantılar → … → Ayarlar** bölümünden yeniden kimlik doğrulaması yapın.<br>
+• Bulut sağlayıcısı sizi sessizce oturumu kapatmadı — hesabı açın ve **Dosyalar → … → Ayarlar** bölümünden yeniden kimlik doğrulaması yapın.<br>
 • Bulut hizmetinin masaüstü veya web istemcisi eski sürümü hala senkronize ediyor olabilir. Bir dakika bekleyin ve yenileyin.<br>
 • **iCloud Drive** kullanıyorsanız, dosya başka bir cihazdan hala yükleniyor olabilir. Dosyayı iOS Dosyalar uygulamasında açın ve senkronizasyon göstergesinin artık dönmediğini onaylayın.<br><br>
 
@@ -190,26 +190,26 @@ Hala takılı mısınız? Dosya formatı, bulut hizmeti ve kısa bir açıklama 
 {{% /ls-details %}}
 
 {{% ls-details title="Bulut depolama alanından dosyaları nasıl indiririm?" closed="true" %}}
-Önce en az bir bağlı bulut hesabına ihtiyacınız var — **Bağlantılar** ekranını açın ve bir sağlayıcı ekleyin.<br><br>
+Önce en az bir bağlı bulut hesabına ihtiyacınız var — **Dosyalar** sekmesini açın ve bir sağlayıcı ekleyin.<br><br>
 
 Dosyaları veya klasörleri indirmek için:<br>
 1. Bağlı bulut depolama hizmetini açın.<br>
 2. İndirmek istediğiniz klasöre gidin.<br>
-3. Sağ üstteki **Daha fazla eylem** (`…`) düğmesine dokunun ve **Seçmek** seçeneğini belirleyin.<br>
-4. İhtiyacınız olan dosyaları veya klasörleri işaretleyin, ardından **İndirmek** seçeneğine dokunun.<br><br>
+3. Sağ üstteki **Daha fazla eylem** (`…`) düğmesine dokunun ve **Seç** seçeneğini belirleyin.<br>
+4. İhtiyacınız olan dosyaları veya klasörleri işaretleyin, ardından **İndir** seçeneğine dokunun.<br><br>
 
-İndirilenler **Yerel Dosyalar → İndirilenler** klasörüne yerleştirilir ve **aktarım kuyruğunda** görünür — Yerel Dosyalar ekranının sol üst kısmındaki dönen oklar simgesinden açın. Varsayılan hedefi **Ayarlar → Dosya yöneticisi → İndirilen dosyaları şuraya kaydet** bölümünden değiştirebilir ve arka plan aktarımlarını aynı ekrandan değiştirebilirsiniz.<br><br>
+İndirilenler **Dosyalar → İndirilenler** klasörüne yerleştirilir ve **aktarım kuyruğunda** görünür — kuyruğu **Ayarlar → Dosya yöneticisi → Dosya aktarım görevleri** bölümünden veya aktarımlar sürerken gezinme çubuğunda görünen **Dosya aktarımları** düğmesinden açın. Varsayılan hedefi **Ayarlar → Dosya yöneticisi → İndirilen dosyaları şuraya kaydet** bölümünden değiştirebilir ve arka plan aktarımlarını aynı ekrandan değiştirebilirsiniz.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Ağ depolama alanındaki dosyaları nasıl yönetirim?" closed="true" %}}
-Bir bulut klasörü açın, sağ üstteki **…** düğmesine dokunun ve seçim moduna girmek için **Seçmek** seçeneğini belirleyin. Bir veya birden fazla öğe seçebilmek için her dosya ve klasörün yanında onay kutuları görünür.<br><br>
+Bir bulut klasörü açın, sağ üstteki **…** düğmesine dokunun ve seçim moduna girmek için **Seç** seçeneğini belirleyin. Bir veya birden fazla öğe seçebilmek için her dosya ve klasörün yanında onay kutuları görünür.<br><br>
 
 Seçimde kullanılabilen eylemler:<br>
-• **Ses etiketlerini düzenlemek** — [etiket düzenleyicide](/docs/guide/evertag/evertag-guide-tag-editor/) bir veya birden fazla dosya açın (çoklu seçim için toplu mod).<br>
-• **İndirmek** — dosya(lar)ı veya klasörü **Yerel Dosyalar** bölümüne kopyalayın.<br>
+• **Ses etiketlerini düzenle** — [etiket düzenleyicide](/docs/guide/evertag/evertag-guide-tag-editor/) bir veya birden fazla dosya açın (çoklu seçim için toplu mod).<br>
+• **İndir** — dosya(lar)ı veya klasörü **Bu uygulamadaki dosyalar** bölümüne kopyalayın.<br>
 • **Taşı** — öğeyi aynı bulut hesabındaki başka bir klasöre taşıyın.<br>
 • **Yeniden adlandır** — uzak sunucudaki dosya veya klasörü yeniden adlandırın.<br>
-• **Silmek** — dosyayı veya klasörü buluttan kalıcı olarak kaldırın (geri alınamaz).<br>
+• **Sil** — dosyayı veya klasörü buluttan kalıcı olarak kaldırın (geri alınamaz).<br>
 • **Sırala** — ada, boyuta veya düzenleme tarihine göre yeniden sırala.<br>
 • **Izgara / Liste** — tablo ve küçük resim görünümü arasında geçiş yapın.<br><br>
 
@@ -217,27 +217,27 @@ Her eylem için yer yoksa araç çubuğu bir **Daha fazla eylem** taşma düğme
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone veya iPad'de yerel olarak depolanan müzik dosyaları için meta verileri nasıl düzenlerim?" closed="true" %}}
-**Yerel Dosyalar** bölümünü açın ve **Bu iPhone'daki Dosyalar** (veya iPad / Mac) bölümüne gidin.<br><br>
+**Dosyalar** sekmesini açın ve **Bu iPhone'daki Dosyalar** (veya iPad / Mac) bölümüne gidin.<br><br>
 
 • Cihazdaki herhangi bir yerde bir veya daha fazla ses dosyası seçmek için **Dosyaları aç…** veya tüm klasörü seçmek için **Klasörü aç…** seçeneğini belirleyin.<br>
 • **Aç** ile onaylayın — dosyalar hemen düzenleyiciye eklenir, **yerinde düzenlenir** ve asla Evertag'a kopyalanmaz.<br><br>
 
 **Bir cihaz klasörüne hızlı erişim.** Bölüme bir klasör ekleyerek seçiciyi her seferinde atlayın:<br>
-1. **Yerel Dosyalar** bölümünü açın.<br>
-2. **Bu cihazdaki dosyalar** bölümüne gidin ve **Klasör bağla** seçeneğine dokunun.<br>
+1. **Dosyalar** sekmesini açın.<br>
+2. **Bu cihazdaki dosyalar** bölümüne gidin ve **Bir klasör bağla** seçeneğine dokunun.<br>
 3. Müzik klasörünü seçin ve **Aç** seçeneğine dokunun.<br><br>
 
-Klasör, okuma/yazma erişimiyle **Bu iPhone'daki Dosyalar** listesinde görünür — sistem Dosyalar uygulaması veya başka bir uygulamanın açık klasöründe depolanan müzik kütüphaneleri için idealdir. Daha sonra bağlantıyı kesmek için klasörün yanındaki **…** simgesine dokunun ve **Bağlantıyı Kesmek** seçeneğini belirleyin. Ayrıntılı öğretici: [iPhone veya Mac'inizde depolanan yerel müziği çalın](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+Klasör, okuma/yazma erişimiyle **Bu iPhone'daki Dosyalar** listesinde görünür — sistem Dosyalar uygulaması veya başka bir uygulamanın açık klasöründe depolanan müzik kütüphaneleri için idealdir. Daha sonra bağlantıyı kesmek için klasörün yanındaki **…** simgesine dokunun ve **Bağlantıyı kes** seçeneğini belirleyin. Ayrıntılı öğretici: [iPhone veya Mac'inizde depolanan yerel müziği çalın](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bilgisayarımdan Evertag'a müziği nasıl aktarırım?" closed="true" %}}
 Bilgisayarınızı veya NAS'ınızı **SMB**, **WebDAV**, **Wi-Fi Drive** veya **Finder Dosya Paylaşımı** (eski macOS'ta iTunes Dosya Paylaşımı) kullanarak bağlayabilirsiniz.<br><br>
 
-**SMB** — **Bulut depolamaya bağlan → SMB** seçeneğine dokunun, `smb://bilgisayar-ip-adresi/paylasilan-klasor-adi` girin, kimlik bilgilerini ayarlayın, **Tamamlandı** seçeneğine dokunun. Tam öğretici: [Bilgisayardan iPhone'a SMB kullanarak dosya aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — **Bulut depolama hizmeti bağla → SMB** seçeneğine dokunun, `smb://bilgisayar-ip-adresi/paylasilan-klasor-adi` girin, kimlik bilgilerini ayarlayın, **Bitti** seçeneğine dokunun. Tam öğretici: [Bilgisayardan iPhone'a SMB kullanarak dosya aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — SSL için `http://sunucu-adi` (veya `https://`) ile aynı akış. Tam öğretici: [WebDAV aracılığıyla NAS depolamayı bağlayın](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — tamamen kablosuz. **Bağlantılar → Bilgisayar → Wi-Fi ile bağlan** bölümünü açın ve sunucuyu başlatın, ardından bilgisayarın tarayıcısında gösterilen URL'yi açın ve sayfaya dosyaları **sürükleyip bırakın**. Her iki cihazın aynı Wi-Fi ağını paylaşması gerekir. Tam öğretici: [Wi-Fi Drive kullanarak dosyaları kablosuz aktarın](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — tamamen kablosuz. **Dosyalar → Bilgisayar → Wi-Fi ile bağlan** bölümünü açın ve sunucuyu başlatın, ardından bilgisayarın tarayıcısında gösterilen URL'yi açın ve sayfaya dosyaları **sürükleyip bırakın**. Her iki cihazın aynı Wi-Fi ağını paylaşması gerekir. Tam öğretici: [Wi-Fi Drive kullanarak dosyaları kablosuz aktarın](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder Dosya Paylaşımı** (veya eski macOS / Windows'ta iTunes Dosya Paylaşımı) — iPhone/iPad'inizi bir kablo ile bilgisayara takın, **Finder → cihazınız → Dosyalar → Evertag** bölümünü açın ve dosyaları paylaşılan klasöre sürükleyin. Tam öğretici: [iPhone'umda yerel iTunes dosyalarını çalın](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -253,9 +253,9 @@ Aynı meta veri değişikliğini aynı anda birçok parçaya uygulamak için **t
 
 **Dosya yöneticisinden**<br>
 1. Dosyaları içeren klasörü açın.<br>
-2. **Daha fazla eylem** (`…`) düğmesine dokunun → **Seçmek**.<br>
+2. **Daha fazla eylem** (`…`) düğmesine dokunun → **Seç**.<br>
 3. Düzenlemek istediğiniz dosyaları işaretleyin.<br>
-4. **Ses etiketlerini düzenlemek** seçeneğine dokunun.<br><br>
+4. **Ses etiketlerini düzenle** seçeneğine dokunun.<br><br>
 
 **Etiket düzenleyicisinden**<br>
 1. Klasörden herhangi bir dosya açın.<br>
@@ -273,15 +273,15 @@ Yeni kapağı şunlardan alabilirsiniz:<br>
 • **Yerel Dosyalar / İndirilenler** — cihazınızda zaten bulunan herhangi bir görüntü.<br>
 • **Bağlı bir bulut hesabı** — Evertag'ı bulutunuzdaki bir JPG/PNG'ye yönlendirin.<br><br>
 
-Kaydedilen görüntü kalitesini **Ayarlar → Ses etiketleri düzenleyici → Albüm kapağı ölçeklendirme** bölümünden kontrol edin — Küçük / Orta / Büyük / Ekstra Büyük veya orijinal boyutu korumak için 'Devre dışı' (Premium).<br><br>
+Kaydedilen görüntü kalitesini **Ayarlar → Ses etiketleri düzenleyici → Albüm kapağı ölçeklendirme** bölümünden kontrol edin — Küçük / Orta / Büyük / Ekstra Büyük veya orijinal boyutu korumak için 'Devre Dışı Bırakıldı' (Premium).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Eksik albüm kapakları nasıl otomatik olarak bulunur?" closed="true" %}}
-Etiket düzenleyicisindeki kapak resmi altındaki **Albüm kapağı ara** düğmesine dokunun. Evertag, eşleşen kapak resmini çevrimiçi aramak için parçanın mevcut sanatçı ve albüm meta verilerini kullanır.<br><br>
+Etiket düzenleyicisindeki kapak resmi altındaki **Albüm kapaklarını ara** düğmesine dokunun. Evertag, eşleşen kapak resmini çevrimiçi aramak için parçanın mevcut sanatçı ve albüm meta verilerini kullanır.<br><br>
 
 Arama sonuçları göründüğünde, beğendiğiniz görüntüye uzun basın ve sistem menüsünden **Fotoğraflara Kaydet** seçeneğini belirleyin. Evertag'a dönün, kapak üzerindeki **kamera simgesine** dokunun, **Fotoğraf Kütüphanesi** seçeneğini belirleyin ve kaydedilen görüntüyü seçin — kapak dosyaya uygulanır. Aynı menü altındaki Albüm kapağını kaydet düğmesi, geçerli kapağı daha sonra yeniden kullanmak üzere Documents klasörüne yedeklemenize de olanak tanır.<br><br>
 
-Albüm kapağı ara düğmesi görünmüyorsa **Ayarlar → Ses etiketleri düzenleyici → Ana ekrandaki düğmeler** bölümünden etkinleştirin.<br><br>
+Albüm kapaklarını ara düğmesi görünmüyorsa **Ayarlar → Ses etiketleri düzenleyici → Ana ekrandaki düğmeler** bölümünden etkinleştirin.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag MusicBrainz kullanıyor mu?" closed="true" %}}
@@ -302,7 +302,7 @@ MusicBrainz tanımlayıcılarını doğrudan da saklayabilirsiniz: Album ID, Alb
 3. **Senkronize edilmemiş şarkı sözleri** bölümüne kaydırın ve alana dokunun.<br>
 4. **Yeni sayfa ekle** seçeneğine dokunun — her şarkı sözü sayfasının kendi **Dil** ve **Açıklaması** vardır, böylece tek bir parça birden fazla çeviri içerebilir.<br>
 5. **Metin** alanına düz şarkı sözlerini veya **LRC biçimli (zaman damgalı) şarkı sözlerini** yapıştırın — yer tutucu bir örnek gösterir.<br>
-6. Her ekranda **Tamamlandı** seçeneğine, ardından şarkı sözlerini ses dosyasına yazmak için **Kaydet** seçeneğine dokunun.<br><br>
+6. Her ekranda **Bitti** seçeneğine, ardından şarkı sözlerini ses dosyasına yazmak için **Kaydet** seçeneğine dokunun.<br><br>
 
 **Yazmak istemez misiniz?** Şarkı sözü düzenleyicisinde, geçerli parçanın sanatçısı ve başlığıyla önceden doldurulmuş en popüler şarkı sözü veritabanlarına tek dokunuşla **arama kısayolları** vardır:<br>
 • **Lrclib** — **zamanlı (LRC) şarkı sözleri** için en iyi kaynak.<br>
@@ -325,10 +325,10 @@ Kendi kendine servis yanıtları için [Kullanıcı Kılavuzunu](/docs/guide/eve
 Uygulamayı iOS, iPadOS veya macOS'tan silmek, indirilen şarkılar, önbelleğe alınmış küçük resimler, albüm kapakları, ayarlar, parola ve bağlı bulut hesaplarının auth-tokenları dahil olmak üzere Evertag'ın oluşturduğu **tüm** dosyaları kaldırır.<br><br>
 
 Uygulamayı kaldırmadan saklamayı ancak yer açmayı tercih ederseniz:<br>
-• **Ayarlar → Dosya yöneticisi → Dosyalar için küçük resimler → Tümünü Sil** — önbelleğe alınmış küçük resimleri siler.<br>
-• **Ayarlar → Dosya yöneticisi → Geçici dosyaları sil** — önbellek klasörünü temizler.<br>
-• **Yerel Dosyalar → İndirilenler** bölümünü açın ve artık ihtiyaç duymadığınız bireysel dosyaları veya klasörleri silin.<br>
-• Auth-tokenlarını kaldırmak için **Bağlantılar** ekranından bulut hesaplarının bağlantısını kesin.<br><br>
+• **Ayarlar → Dosya yöneticisi → Küçük resim depolama → Tümünü sil** — önbelleğe alınmış küçük resimleri siler.<br>
+• **Ayarlar → Dosya yöneticisi → Geçici dosyalar → Tümünü sil** — önbellek klasörünü temizler.<br>
+• **Dosyalar → İndirilenler** bölümünü açın ve artık ihtiyaç duymadığınız bireysel dosyaları veya klasörleri silin.<br>
+• Auth-tokenlarını kaldırmak için **Dosyalar** sekmesinden bulut hesaplarının bağlantısını kesin.<br><br>
 
 Bulut tarafındaki dosyalar Evertag'ı kaldırarak asla kaldırılmaz — bulut sağlayıcısının sunucularında kalırlar ve herhangi bir web istemcisinden yeniden ziyaret edilebilirler.<br><br>
 {{% /ls-details %}}

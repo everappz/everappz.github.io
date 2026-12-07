@@ -72,7 +72,7 @@ Upravljajte cijelom svojom audio kolekcijom izravno u aplikaciji:
 
 - Preimenujte, premjestite, izbrišite, prenesite i preuzmite datoteke
 - Organizirajte mape unutar bilo koje povezane pohrane u oblaku
-- Dijelite datoteke s drugim aplikacijama koristeći **Otvori u**
+- Dijelite datoteke s drugim aplikacijama koristeći **Otvoriti u**
 
 ### Uređivač ID3 oznaka
 

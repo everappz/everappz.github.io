@@ -1,7 +1,7 @@
 ---
 title: "Streaming de audio en iOS con AVAssetResourceLoader"
 date: 2015-06-20
-description: "Aprenda a hacer streaming y almacenamiento en caché de audio en iOS usando AVAssetResourceLoaderDelegate y AVPlayer con esquemas de URL personalizados y caché en disco."
+description: "Aprende a hacer streaming y almacenamiento en caché de audio en iOS usando AVAssetResourceLoaderDelegate y AVPlayer con esquemas de URL personalizados y caché en disco."
 keywords: ["streaming de audio iOS", "AVAssetResourceLoaderDelegate", "AVURLAsset", "tutorial AVPlayer", "AVFoundation audio", "AVAssetResourceLoadingRequest", "reproductor de audio personalizado iOS", "streaming de audio en la nube iOS", "caché de audio iOS", "Swift AVPlayer esquema personalizado"]
 tags: ["streaming", "AVPlayer", "AVFoundation", "iOS", "AVAssetResourceLoader", "tutorial", "Objective-C", "audio caching"]
 cascade:
@@ -16,30 +16,30 @@ authors:
 
 ![](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/diagram.png)
 
-**TL;DR:** Use `AVAssetResourceLoaderDelegate` con un esquema de URL personalizado para interceptar la carga de recursos de AVPlayer. Esto le permite agregar cabeceras de autorización personalizadas para servicios en la nube, almacenar audio en caché en el disco y controlar el comportamiento del streaming -- todo sin necesidad de escribir un proxy HTTP local. El código fuente completo está en [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
+**TL;DR:** Usa `AVAssetResourceLoaderDelegate` con un esquema de URL personalizado para interceptar la carga de recursos de AVPlayer. Esto te permite añadir cabeceras de autorización personalizadas para servicios en la nube, almacenar audio en caché en el disco y controlar el comportamiento del streaming -- todo sin necesidad de escribir un proxy HTTP local. El código fuente completo está en [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
 
 ---
 
 ## Por qué AVPlayer Necesita un Resource Loader Personalizado
 
-`AVPlayer` reproduce audio desde archivos locales y URLs remotas. Para la mayoría de los servicios en la nube (Dropbox, Google Drive, Box), puede pasar una URL de descarga directa y la reproducción funciona de inmediato.
+`AVPlayer` reproduce audio desde archivos locales y URLs remotas. Para la mayoría de los servicios en la nube (Dropbox, Google Drive, Box), puedes pasar una URL de descarga directa y la reproducción funciona de inmediato.
 
 Sin embargo, algunos servicios como **Yandex.Disk** y **WebDAV** requieren cabeceras de autorización personalizadas en las solicitudes GET. `AVPlayer` no proporciona ninguna forma integrada de inyectar estas cabeceras.
 
-La solución: use la propiedad `resourceLoader` de `AVURLAsset`. Esta API intercepta las solicitudes de carga de recursos, actuando como un proxy HTTP local sin la complejidad.
+La solución: usa la propiedad `resourceLoader` de `AVURLAsset`. Esta API intercepta las solicitudes de carga de recursos, actuando como un proxy HTTP local sin la complejidad.
 
 ### Cómo Funciona
 
-`AVPlayer` usa `resourceLoader` cuando no reconoce el esquema de URL. Al reemplazar `https://` con un esquema personalizado (p. ej., `customscheme://`), se fuerza a AVPlayer a delegar toda la carga en su aplicación.
+`AVPlayer` usa `resourceLoader` cuando no reconoce el esquema de URL. Al reemplazar `https://` con un esquema personalizado (p. ej., `customscheme://`), se fuerza a AVPlayer a delegar toda la carga en tu aplicación.
 
-Necesita implementar dos métodos de `AVAssetResourceLoaderDelegate`:
+Necesitas implementar dos métodos de `AVAssetResourceLoaderDelegate`:
 
-1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- se llama cuando AVPlayer necesita datos. Guarde el `AVAssetResourceLoadingRequest` e inicie su operación de carga de datos.
+1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- se llama cuando AVPlayer necesita datos. Guarda el `AVAssetResourceLoadingRequest` e inicia tu operación de carga de datos.
 2. **`resourceLoader:didCancelLoadingRequest:`** -- se llama cuando una solicitud es cancelada o superada.
 
 ## Cómo Crear un AVPlayer Personalizado
 
-Configure un AVPlayer con un esquema de URL personalizado:
+Configura un AVPlayer con un esquema de URL personalizado:
 
 ```objc
 NSURL *url = [NSURL URLWithString:@"customscheme://host/audio.mp3"];
@@ -52,14 +52,14 @@ self.player = [AVPlayer playerWithPlayerItem:item];
 ```
 
 Este código:
-- Define una URL con su esquema personalizado
+- Define una URL con tu esquema personalizado
 - Crea un `AVURLAsset` con un delegate en la cola principal
 - Construye un `AVPlayerItem` a partir del asset
 - Inicializa `AVPlayer`
 
 ## Implementación del Delegate del Resource Loader
 
-Cree una clase llamada `LSFilePlayerResourceLoader` para gestionar la obtención de datos del servidor y entregarlos de vuelta a `AVURLAsset`. Almacene las instancias del loader en un diccionario con clave la URL del recurso.
+Crea una clase llamada `LSFilePlayerResourceLoader` para gestionar la obtención de datos del servidor y entregarlos de vuelta a `AVURLAsset`. Almacena las instancias del loader en un diccionario con clave la URL del recurso.
 
 ```objc
 - (BOOL)resourceLoader:(AVAssetResourceLoader *)resourceLoader shouldWaitForLoadingOfRequestedResource:(AVAssetResourceLoadingRequest *)loadingRequest {
@@ -84,7 +84,7 @@ Cree una clase llamada `LSFilePlayerResourceLoader` para gestionar la obtención
 }
 ```
 
-Estos métodos verifican el esquema de URL, crean o recuperan un loader y agregan la solicitud a la cola del loader. Los esquemas no reconocidos devuelven `NO`.
+Estos métodos verifican el esquema de URL, crean o recuperan un loader y añaden la solicitud a la cola del loader. Los esquemas no reconocidos devuelven `NO`.
 
 ## Interfaz de LSFilePlayerResourceLoader
 
@@ -141,17 +141,17 @@ Este enfoque impulsa el motor de streaming de audio en [Evermusic](https://apps.
 ## Preguntas Frecuentes
 
 {{% ls-details title="¿Cuándo debo usar AVAssetResourceLoaderDelegate en lugar de una URL directa?" closed="true" %}}
-Úselo cuando el servicio en la nube requiere cabeceras de autorización personalizadas, cuando necesita caché en disco para el audio en streaming, o cuando desea un control detallado sobre cómo se cargan y almacenan en búfer los datos.
+Úsalo cuando el servicio en la nube requiere cabeceras de autorización personalizadas, cuando necesitas caché en disco para el audio en streaming, o cuando quieres un control detallado sobre cómo se cargan y almacenan en búfer los datos.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Funciona este enfoque con Swift?" closed="true" %}}
 Sí. El protocolo `AVAssetResourceLoaderDelegate` funciona de la misma manera en Swift. Los ejemplos de Objective-C aquí se traducen directamente.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Puedo usar esto también para streaming de video?" closed="true" %}}
-Sí. `AVAssetResourceLoaderDelegate` funciona con cualquier tipo de medio que AVPlayer soporte, incluido el video. El mismo enfoque de esquema personalizado se aplica.
+{{% ls-details title="¿Puedo usar esto también para streaming de vídeo?" closed="true" %}}
+Sí. `AVAssetResourceLoaderDelegate` funciona con cualquier tipo de medio que AVPlayer soporte, incluido el vídeo. El mismo enfoque de esquema personalizado se aplica.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Se admite la reproducción de audio en segundo plano?" closed="true" %}}
-Sí, siempre que habilite el modo de fondo "Audio, AirPlay y Imagen en Imagen" en las capacidades de su aplicación y configure correctamente su `AVAudioSession`.
+Sí, siempre que habilites el modo de fondo "Audio, AirPlay y Imagen en Imagen" en las capacidades de tu aplicación y configures correctamente tu `AVAudioSession`.
 {{% /ls-details %}}

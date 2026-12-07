@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ve zkratce:** [Everdisk](/products/everdisk) je naše nová aplikace, která promění váš **iPhone nebo iPad v bezdrátový disk** a centrum, které se připojí i k vašim ostatním zařízením. Klepněte na **Start** a Everdisk spustí **čtyři servery najednou**: **DLNA** pro chytré televize a mediální přehrávače, **HTTP** pro jakýkoli webový prohlížeč, **WebDAV** pro Finder, Windows a Linux a **FTP** pro souborové aplikace. Každé zařízení se připojí tak, jak mu vyhovuje. Sdílejte své soubory, fotky, videa a hudbu s čímkoli ve vaší síti, streamujte do televize bez kabelů, připojte své zařízení jako síťový disk nebo přesouvejte soubory přes **USB kabel**, když není Wi-Fi. Everdisk se také připojuje ven k serverům **DLNA, WebDAV, FTP a SFTP**, má vestavěný **správce souborů** s komprimací a rozbalováním a umí **skenovat dokumenty do PDF**, **anotovat a podepisovat PDF** a spustit kompletní **sadu nástrojů pro PDF**. Bez účtů, bez cloudu a bez další aplikace, kterou byste museli instalovat na druhé straně. Vše zůstává ve vaší místní síti. Ke stažení zdarma, s volitelným jednorázovým nákupem Premium Lifetime.
+**Ve zkratce:** [Everdisk](/products/everdisk) je naše nová aplikace, která promění váš **iPhone nebo iPad v bezdrátový disk** a centrum, které se připojí i k vašim ostatním zařízením. Klepněte na **Spustit** a Everdisk spustí **čtyři servery najednou**: **DLNA** pro chytré televize a mediální přehrávače, **HTTP** pro jakýkoli webový prohlížeč, **WebDAV** pro Finder, Windows a Linux a **FTP** pro souborové aplikace. Každé zařízení se připojí tak, jak mu vyhovuje. Sdílejte své soubory, fotky, videa a hudbu s čímkoli ve vaší síti, streamujte do televize bez kabelů, připojte své zařízení jako síťový disk nebo přesouvejte soubory přes **USB kabel**, když není Wi-Fi. Everdisk se také připojuje ven k serverům **DLNA, WebDAV, FTP a SFTP**, má vestavěný **správce souborů** s komprimací a rozbalováním a umí **skenovat dokumenty do PDF**, **anotovat a podepisovat PDF** a spustit kompletní **sadu nástrojů pro PDF**. Bez účtů, bez cloudu a bez další aplikace, kterou byste museli instalovat na druhé straně. Vše zůstává ve vaší místní síti. Ke stažení zdarma, s volitelným jednorázovým nákupem Premium Lifetime.
 
 ---
 
@@ -37,7 +37,7 @@ Srdcem Everdisku je to, že spouští **čtyři servery ve stejnou dobu**, takž
 - **WebDAV** způsobí, že se vaše zařízení zobrazí jako běžný síťový disk ve Finderu na Macu, ve Windows nebo v Linuxu, takže můžete přetahovat soubory oběma směry.
 - **FTP** funguje se souborovými aplikacemi a pokročilými uživateli, kteří mají rádi klasického klienta.
 
-Klepněte na **Start** jednou a všechny čtyři jsou aktivní. Chytrá televize, MacBook, kamarádův telefon s Androidem v prohlížeči i souborová aplikace se mohou připojit ke stejnému zařízení ve stejnou chvíli.
+Klepněte na **Spustit** jednou a všechny čtyři jsou aktivní. Chytrá televize, MacBook, kamarádův telefon s Androidem v prohlížeči i souborová aplikace se mohou připojit ke stejnému zařízení ve stejnou chvíli.
 
 ## Sledujte na své televizi
 
@@ -83,12 +83,12 @@ Otevřete PDF nebo fotku a anotujte je několika klepnutími. **Přidejte pozná
 
 Kromě toho má Everdisk kompletní sadu **nástrojů pro PDF**:
 
-- **Komprimace** zmenší PDF, s odhadovanou velikostí zobrazenou před uložením.
+- **Komprimovat** zmenší PDF, s odhadovanou velikostí zobrazenou před uložením.
 - **Rozpoznávání textu (OCR)** promění sken v prohledávatelné PDF nebo exportuje text do souboru `.txt`.
 - **Heslo** nastaví, změní nebo odebere heslo potřebné k otevření PDF.
 - **Oprávnění** ukazuje, co PDF povoluje (tisk, kopírování a další).
-- **Úprava metadat** změní nebo vymaže název, autora, klíčová slova a další informace o dokumentu.
-- **Sloučení** zapíše anotace a záznamy formulářů do stránky, aby je nešlo změnit.
+- **Upravit metadata** změní nebo vymaže název, autora, klíčová slova a další informace o dokumentu.
+- **Sloučit** zapíše anotace a záznamy formulářů do stránky, aby je nešlo změnit.
 
 ## Přehrávejte v aplikaci
 

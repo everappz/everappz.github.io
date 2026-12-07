@@ -34,9 +34,9 @@ Sådan slår du det til:
 
 Hver SMB-overførsel er derefter beskyttet med **SMB3-kryptering (AES)**. Den forbindende enhed skal understøtte SMB3 - Finder på en moderne Mac eller **Windows 10 og nyere**. Det er et godt valg på Wi-Fi, du ikke helt har tillid til. SMB-kryptering er en Premium-funktion.
 
-## Tillad eller bloker redigering (Redigering af filer)
+## Tillad eller bloker redigering (Filredigering)
 
-Kontakten **Redigering af filer** styrer, om forbundne enheder kun kan se dine filer eller også ændre dem.
+Kontakten **Filredigering** styrer, om forbundne enheder kun kan se dine filer eller også ændre dem.
 
 - **Til** (standard): forbundne enheder kan **uploade, omdøbe og slette** dine delte filer - så din enhed fungerer som et rigtigt netværksdrev, der virker begge veje.
 - **Fra**: dine delte filer er **skrivebeskyttede**. Andre kan se og downloade, men kan ikke tilføje eller ændre noget.
@@ -47,16 +47,16 @@ Når du slår den til, vises en kort advarsel, fordi den lader andre ændre dine
 
 Hvis du ser en enhed, du ikke genkender:
 
-1. På Deling-skærmen finder du den under **Hvem er forbundet**.
+1. På Deling-skærmen finder du den under **Hvem er tilsluttet**.
 2. Tryk på dens knap med flere handlinger, og vælg **Bloker denne enhed**.
 
-Blokerede enheder er listet under **Indstillinger → Deling → Adgang → Blokerede enheder**, hvor du kan **ophæve blokeringen** af en eller **Ophæv blokering af alle**. Blokeringen følger enheden, selv om dens netværksadresse ændres (for forbindelserne Browser, Computer og TV).
+Blokerede enheder er listet under **Indstillinger → Deling → Adgang → Blokerede enheder**, hvor du kan **ophæve blokeringen** af en eller **Ophæv blokering af alle enheder**. Blokeringen følger enheden, selv om dens netværksadresse ændres (for forbindelserne Browser, Computer og TV).
 
 ## Papirkurv vs. permanent sletning
 
 Når en fil slettes - af dig i filhåndteringen eller af en forbundet enhed - havner den normalt i en **papirkurv**, hvorfra den kan gendannes, så du kan få den tilbage.
 
-Hvis du foretrækker, at filer fjernes med det samme uden mulighed for gendannelse, kan du slå **Slet filer permanent** til under **Indstillinger → Filhåndtering → Sletning af filer**. Den er slået fra som standard. **Den påvirker filhåndteringen på enheden** og **sletninger foretaget over netværket**; den ændrer ikke, hvordan systemets fotobibliotek eller musikbibliotek håndterer sletning.
+Hvis du foretrækker, at filer fjernes med det samme uden mulighed for gendannelse, kan du slå **Slet filer permanent** til under **Indstillinger → Filhåndtering → Sletter filer**. Den er slået fra som standard. **Den påvirker filhåndteringen på enheden** og **sletninger foretaget over netværket**; den ændrer ikke, hvordan systemets fotobibliotek eller musikbibliotek håndterer sletning.
 
 ## Alt bliver lokalt
 

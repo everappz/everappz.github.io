@@ -25,9 +25,9 @@ Na tym ekranie możesz połączyć każde źródło, które przechowuje Twoją m
 ## Połącz z Pamięcią Chmurową
 
 - Otwórz kartę **Połączenia**.
-- Wybierz **Połącz z pamięcią chmurową** z menu.
+- Wybierz **Połącz pamięć w chmurze** z menu.
 - Wybierz usługę przechowywania w chmurze z listy.
-- Wprowadź swoje dane uwierzytelniające na oficjalnej stronie autoryzacji udostępnionej przez dostawcę chmury, a następnie dotknij **Zrobione**.
+- Wprowadź swoje dane uwierzytelniające na oficjalnej stronie autoryzacji udostępnionej przez dostawcę chmury, a następnie dotknij **Gotowe**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Dodaj Usługę Pamięci Chmurowej" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Jeśli napotkasz problemy, sprawdź połączenie internetowe oraz login / hasło
 
 ## Obsługiwane Usługi Przechowywania w Chmurze, Serwery Multimediów i Protokoły
 
-Flacbox obsługuje wyjątkowo szeroki zakres źródeł muzyki. Wszystko poniżej działa z jednego ekranu **Połącz z pamięcią chmurową**.
+Flacbox obsługuje wyjątkowo szeroki zakres źródeł muzyki. Wszystko poniżej działa z jednego ekranu **Połącz pamięć w chmurze**.
 
 **Osobista pamięć chmurowa:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,11 +81,11 @@ Możesz również podłączyć komputer, osobisty NAS lub inne urządzenia sieci
 
 ## Połącz z Komputerem za Pomocą SMB
 
-- Dotknij **Połącz z pamięcią chmurową → SMB**.
+- Dotknij **Połącz pamięć w chmurze → SMB**.
 - Wprowadź adres IP komputera i nazwę folderu współdzielonego w polu URL w formacie `smb://ip-komputera/nazwa-folderu-wspoldzielonego`.
 - Wybierz wersję protokołu: **Auto**, **SMB1** lub **SMB2**.
 - Wprowadź login i hasło (jeśli wymagane).
-- Dotknij **Zrobione**.
+- Dotknij **Gotowe**.
 
 Jeśli połączenie zakończy się sukcesem, zobaczysz podłączone urządzenie w sekcji **Pamięć w chmurze**. Pełny samouczek dotyczący połączenia Mac lub PC za pomocą SMB jest dostępny [tutaj](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -101,27 +101,27 @@ Możesz również udostępnić bibliotekę muzyczną znajdującą się na Twoim 
 
 ## Połącz z NAS lub Serwerem za Pomocą FTP, FTPS lub SFTP
 
-Flacbox obsługuje również klasyczne protokoły transferu plików. Aby połączyć serwer przez FTP lub FTPS, dotknij **Połącz z pamięcią chmurową → FTP**, wprowadź adres URL hosta w formie `ftp://nazwa-serwera` (lub `ftps://nazwa-serwera` dla zaszyfrowanego połączenia), podaj login i hasło, a następnie dotknij **Zrobione**. W przypadku **SFTP** (SSH File Transfer Protocol) wybierz **SFTP** zamiast tego i podaj albo hasło, albo parę kluczy SSH. Oba działają z urządzeniami NAS, hostami Linux i każdym serwerem, który ma demona FTP / FTPS / SSH.
+Flacbox obsługuje również klasyczne protokoły transferu plików. Aby połączyć serwer przez FTP lub FTPS, dotknij **Połącz pamięć w chmurze → FTP**, wprowadź adres URL hosta w formie `ftp://nazwa-serwera` (lub `ftps://nazwa-serwera` dla zaszyfrowanego połączenia), podaj login i hasło, a następnie dotknij **Gotowe**. W przypadku **SFTP** (SSH File Transfer Protocol) wybierz **SFTP** zamiast tego i podaj albo hasło, albo parę kluczy SSH. Oba działają z urządzeniami NAS, hostami Linux i każdym serwerem, który ma demona FTP / FTPS / SSH.
 
 ## Połącz z Udziałem NFS
 
-Flacbox obsługuje **NFS** (Network File System) — przydatne dla hostów Linux, serwerów BSD i urządzeń NAS, które preferują udostępnianie bibliotek muzycznych przez NFS zamiast SMB. Wybierz **NFS** w menu **Połącz z pamięcią chmurową**, wprowadź adres serwera i eksportowaną ścieżkę, a następnie dotknij **Zrobione**.
+Flacbox obsługuje **NFS** (Network File System) — przydatne dla hostów Linux, serwerów BSD i urządzeń NAS, które preferują udostępnianie bibliotek muzycznych przez NFS zamiast SMB. Wybierz **NFS** w menu **Połącz pamięć w chmurze**, wprowadź adres serwera i eksportowaną ścieżkę, a następnie dotknij **Gotowe**.
 
 ## Połącz Serwer Plex Media Server
 
-Flacbox może połączyć się bezpośrednio z Plex Media Server i przeglądać bibliotekę muzyczną według Artystów, Albumów, Gatunków i Playlist. Dotknij **Połącz z pamięcią chmurową → Plex**, zaloguj się na konto Plex, wybierz serwer, a biblioteka pojawi się obok usług chmurowych. Serwery Plex w tej samej sieci lokalnej są również wykrywane automatycznie w sekcji **Dostępne urządzenia**.
+Flacbox może połączyć się bezpośrednio z Plex Media Server i przeglądać bibliotekę muzyczną według Artystów, Albumów, Gatunków i Playlist. Dotknij **Połącz pamięć w chmurze → Plex**, zaloguj się na konto Plex, wybierz serwer, a biblioteka pojawi się obok usług chmurowych. Serwery Plex w tej samej sieci lokalnej są również wykrywane automatycznie w sekcji **Dostępne urządzenia**.
 
 ## Połącz Serwer Jellyfin lub Emby
 
-Zarówno **Jellyfin** (open-source), jak i **Emby** (komercyjny) serwery multimediów działają natywnie w Flacbox. Dotknij **Połącz z pamięcią chmurową → Jellyfin** lub **Emby**, wprowadź adres URL serwera (coś w stylu `http://ip-serwera:8096`) i dane uwierzytelniające, a Twoja biblioteka muzyczna jest gotowa do streamingu. Podobnie jak w przypadku Plex, biblioteki w sieci lokalnej są automatycznie wyświetlane w **Dostępne urządzenia**.
+Zarówno **Jellyfin** (open-source), jak i **Emby** (komercyjny) serwery multimediów działają natywnie w Flacbox. Dotknij **Połącz pamięć w chmurze → Jellyfin** lub **Emby**, wprowadź adres URL serwera (coś w stylu `http://ip-serwera:8096`) i dane uwierzytelniające, a Twoja biblioteka muzyczna jest gotowa do streamingu. Podobnie jak w przypadku Plex, biblioteki w sieci lokalnej są automatycznie wyświetlane w **Dostępne urządzenia**.
 
 ## Połącz Serwer Subsonic lub Navidrome
 
-Flacbox obsługuje API Subsonic, co oznacza, że działa z **Subsonic**, **Navidrome** i każdym innym serwerem kompatybilnym z Subsonic — w tym Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Dotknij **Połącz z pamięcią chmurową → Subsonic**, wprowadź adres URL serwera i dane uwierzytelniające, a biblioteka pojawi się na ekranie Połączeń. To najprostszy sposób na udostępnienie Flacbox własnoręcznie hostowanej kolekcji muzycznej bez ujawniania podstawowego udziału plikowego.
+Flacbox obsługuje API Subsonic, co oznacza, że działa z **Subsonic**, **Navidrome** i każdym innym serwerem kompatybilnym z Subsonic — w tym Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Dotknij **Połącz pamięć w chmurze → Subsonic**, wprowadź adres URL serwera i dane uwierzytelniające, a biblioteka pojawi się na ekranie Połączeń. To najprostszy sposób na udostępnienie Flacbox własnoręcznie hostowanej kolekcji muzycznej bez ujawniania podstawowego udziału plikowego.
 
 ## Połącz z Kompatybilną Pamięcią Obiektową S3
 
-Dla osób samodzielnie hostujących i audiofilów korzystających z chmurowej pamięci obiektowej, Flacbox zawiera łącznik kompatybilny z S3. Dotknij **Połącz z pamięcią chmurową → Pamięć S3**, a następnie wprowadź adres URL punktu końcowego, region, klucz dostępu, klucz tajny i nazwę zasobnika. Działa z AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i każdą inną usługą, która udostępnia punkt końcowy S3-API.
+Dla osób samodzielnie hostujących i audiofilów korzystających z chmurowej pamięci obiektowej, Flacbox zawiera łącznik kompatybilny z S3. Dotknij **Połącz pamięć w chmurze → Pamięć S3**, a następnie wprowadź adres URL punktu końcowego, region, klucz dostępu, klucz tajny i nazwę zasobnika. Działa z AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i każdą inną usługą, która udostępnia punkt końcowy S3-API.
 
 ## Dostępne Urządzenia
 
@@ -193,15 +193,15 @@ Górny pasek narzędzi, wygodnie umieszczony pod paskiem nawigacji, oferuje kilk
 - **Szukaj** — szybkie wyszukiwanie w bieżącym katalogu, ułatwiające zlokalizowanie konkretnych plików lub folderów.
 - **Kontynuuj odtwarzanie** — jeśli włączone w ustawieniach aplikacji, przywraca kolejkę odtwarzacza audio i ostatnią pozycję multimediów dla bieżącego folderu. Wygodny sposób na wznowienie od miejsca, w którym skończyłeś.
 - **Odtwórz wszystko** — skanuje bieżący folder i jego podfoldery, a następnie dodaje wszystkie znalezione pliki audio do nowej kolejki odtwarzacza. Przydatne gdy chcesz odtworzyć każdy utwór w katalogu.
-- **Odtwarzaj losowo** — jak Odtwórz wszystko, ale tasuje pliki przed dodaniem ich do kolejki odtwarzacza audio. Świetne do ponownego odkrywania starego folderu muzyki.
+- **Odtwarzaj wszystko losowo** — jak Odtwórz wszystko, ale tasuje pliki przed dodaniem ich do kolejki odtwarzacza audio. Świetne do ponownego odkrywania starego folderu muzyki.
 
 ## Opcje Folderu
 
 Gdy otworzysz folder, znajdziesz poręczny zestaw akcji dostępnych przez dotknięcie przycisku **„..."** w prawym górnym rogu.
 
-- **Wybrać** — aktywuj tryb wyboru pliku. Umożliwia to wybranie jednego lub więcej plików w folderze i wykonanie akcji na całym wyborze.
+- **Wybierz** — aktywuj tryb wyboru pliku. Umożliwia to wybranie jednego lub więcej plików w folderze i wykonanie akcji na całym wyborze.
 - **Nowy folder** — utwórz nowy folder w bieżącym folderze. Świetne do utrzymania dobrze zorganizowanej biblioteki.
-- **Włączyć tryb offline** — włącz tryb offline dla bieżącego folderu. Tryb offline wykracza poza zwykłe pobieranie: aktywnie monitoruje folder pod kątem zmian. Jeśli dodasz nowe pliki online, automatycznie pojawią się na Twoim urządzeniu.
+- **Włącz tryb offline** — włącz tryb offline dla bieżącego folderu. Tryb offline wykracza poza zwykłe pobieranie: aktywnie monitoruje folder pod kątem zmian. Jeśli dodasz nowe pliki online, automatycznie pojawią się na Twoim urządzeniu.
 - **Prześlij pliki** — prześlij pliki z urządzenia do folderu online. Dzięki temu będą dostępne z dowolnego miejsca za pośrednictwem tej samej usługi chmurowej.
 - **Szukaj** — wyszukaj konkretne pliki w bieżącym folderze.
 - **Sortuj** — sortuj pliki według nazwy, rozmiaru, daty modyfikacji lub metadanych. Domyślny tryb sortowania odzwierciedla kolejność sortowania na serwerze, ale możesz ją zmienić zgodnie z własnymi preferencjami.
@@ -211,9 +211,9 @@ Gdy otworzysz folder, znajdziesz poręczny zestaw akcji dostępnych przez dotkni
 
 Gdy chcesz zarządzać wieloma plikami w swoim magazynie chmurowym, użyj **Trybu wyboru**, aby usprawnić swoje działania:
 
-- **Aktywuj tryb wyboru** — dotknij przycisku **„..."** w prawym górnym rogu i wybierz **Wybrać**.
+- **Aktywuj tryb wyboru** — dotknij przycisku **„..."** w prawym górnym rogu i wybierz **Wybierz**.
 - **Wybierz pliki** — obok każdego pliku i folderu pojawią się pola wyboru. Dotknij, aby wybrać jeden lub kilka elementów.
-- **Wykonaj akcje** — po wybraniu plików lub folderów będziesz mieć dostęp do opcji Odtwórz następny, Odtwórz później, Dodaj do biblioteki muzycznej, Dodaj do playlisty, Kopiuj, Prześlij, Przenieś, Zmień nazwę i Usuń.
+- **Wykonaj akcje** — po wybraniu plików lub folderów będziesz mieć dostęp do opcji Odtwórz jako następny, Odtwórz później, Dodaj do biblioteki, Dodaj do playlisty, Kopiuj, Prześlij, Przenieś, Zmień nazwę i Usuń.
 
 Jeśli wolisz traktować podłączone pamięci chmurowe jako tylko do odczytu (aby zapobiec przypadkowemu usuwaniu), włącz Ustawienia → Menedżer plików → Edytuj pliki online → Wyłącz, aby ukryć wszystkie destrukcyjne operacje z interfejsu użytkownika.
 
@@ -221,17 +221,17 @@ Jeśli wolisz traktować podłączone pamięci chmurowe jako tylko do odczytu (a
 
 Dotknij ikony **„..."** obok tytułu pliku, aby wyświetlić jego menu akcji:
 
-- **Odtwórz następny** — wstaw plik na górę kolejki odtwarzacza, aby odtworzył się zaraz po bieżącym utworze.
+- **Odtwórz jako następny** — wstaw plik na górę kolejki odtwarzacza, aby odtworzył się zaraz po bieżącym utworze.
 - **Odtwórz później** — dołącz plik na dół kolejki odtwarzacza.
-- **Dodaj do biblioteki muzycznej** — włącz plik do biblioteki muzycznej, zorganizowanej według artysty, albumu, gatunku lub kompozytora.
+- **Dodaj do biblioteki** — włącz plik do biblioteki muzycznej, zorganizowanej według artysty, albumu, gatunku lub kompozytora.
 - **Dodaj do playlisty** — dodaj plik do istniejącej playlisty lub utwórz nową.
-- **Edytować tagi audio** — otwórz wbudowany edytor tagów, aby zmodyfikować metadane. W przypadku plików online utwór jest tymczasowo pobierany, edytowany, a następnie ponownie przesyłany po potwierdzeniu.
+- **Edytuj tagi audio** — otwórz wbudowany edytor tagów, aby zmodyfikować metadane. W przypadku plików online utwór jest tymczasowo pobierany, edytowany, a następnie ponownie przesyłany po potwierdzeniu.
 - **Dodaj do Ulubionych** — dodaj plik do listy ulubionych, aby uzyskać szybki dostęp.
 - **Pobierz** — pobierz plik lub folder na urządzenie do użytku offline.
 - **Zmień nazwę** — zmień nazwę pliku bezpośrednio na zdalnym urządzeniu.
 - **Przenieś** — przenieś plik do innego folderu w chmurze.
 - **Otwórz w** — wyeksportuj plik do innej zgodnej aplikacji. Plik jest pobierany na urządzenie, a następnie pojawia się systemowy arkusz udostępniania.
-- **Usunąć** — trwale usuń plik z chmurowego magazynu. **Tej akcji nie można cofnąć.**
+- **Usuń** — trwale usuń plik z chmurowego magazynu. **Tej akcji nie można cofnąć.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Więcej Akcji dla Pliku w Podłączonej Pamięci Chmurowej" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -244,17 +244,17 @@ Jeśli lista akcji przekracza dostępne miejsce na ekranie, po prostu przewiń w
 Dla każdego folderu w chmurze masz dostępną szeroką gamę akcji, dotykając ikony **„..."** obok tytułu folderu. Jeśli nie widzisz wszystkich akcji, przewiń w dół, aby wyświetlić więcej.
 
 - **Odtwórz wszystko** — zastąp bieżącą kolejkę odtwarzacza każdym elementem w wybranym folderze.
-- **Odtwórz następny** — dodaj cały folder na górę kolejki odtwarzacza.
+- **Odtwórz jako następny** — dodaj cały folder na górę kolejki odtwarzacza.
 - **Odtwórz później** — dołącz zawartość folderu na dół kolejki odtwarzacza.
-- **Dodaj do biblioteki muzycznej** — włącz zawartość folderu do biblioteki muzycznej.
+- **Dodaj do biblioteki** — włącz zawartość folderu do biblioteki muzycznej.
 - **Dodaj do playlisty** — dodaj cały folder do playlisty. Masz też opcję utworzenia nowej playlisty; jej nazwa jest automatycznie uzupełniana na podstawie nazwy folderu.
 - **Dodaj do Ulubionych** — dodaj folder do ulubionych, aby uzyskać szybki dostęp.
-- **Włączyć tryb offline** — poza prostym pobieraniem, ta opcja stale monitoruje folder pod kątem nowych plików i automatycznie pobiera je po pojawieniu się online.
+- **Włącz tryb offline** — poza prostym pobieraniem, ta opcja stale monitoruje folder pod kątem nowych plików i automatycznie pobiera je po pojawieniu się online.
 - **Pobierz** — pobierz całą zawartość folderu na urządzenie w celu dostępu offline.
 - **Zmień nazwę** — zmień nazwę folderu bezpośrednio na zdalnym urządzeniu.
 - **Przenieś** — przenieś folder do innej lokalizacji w chmurze.
-- **Archiwum (ZIP)** — spakuj zawartość folderu do jednego pliku ZIP (funkcja Premium).
-- **Usunąć** — trwale usuń folder i jego zawartość z chmurowego magazynu. **Tej akcji nie można cofnąć.**
+- **Dodaj do archiwum** — spakuj zawartość folderu do jednego pliku ZIP (funkcja Premium).
+- **Usuń** — trwale usuń folder i jego zawartość z chmurowego magazynu. **Tej akcji nie można cofnąć.**
 
 ## Szybki Dostęp
 

@@ -50,14 +50,14 @@ Verdrink je in een zee van muziek op je MAC of PC en wil je er probleemloos van 
 ## Stap 2: Voeg je computer automatisch toe
 
 - Open nu Evermusic en ga naar het tabblad "Verbindingen" ("Netwerk" als je een oudere versie van de app gebruikt).
-- Als je je computer ziet in het gedeelte "Beschikbare apparaten" ("Beschikbare shares" als je een oudere versie van de app gebruikt) en je hebt "Iedereen: Alleen lezen" geselecteerd in de vorige stap, tik dan gewoon op je computer en deze maakt automatisch verbinding.
+- Als je je computer ziet nadat je op "Beschikbare apparaten" in het gedeelte "Lokaal netwerk" hebt getikt ("Beschikbare shares" als je een oudere versie van de app gebruikt) en je hebt "Iedereen: Alleen lezen" geselecteerd in de vorige stap, tik dan gewoon op je computer en deze maakt automatisch verbinding.
 - Als dit niet gebeurt, kun je je computer handmatig toevoegen.
 
 ![Evermusic - SMB-ondersteuning - Account verbinden scherm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Stap 3: Voeg je computer handmatig toe
 
-- Tik op "Verbind een cloudservice" ("Account toevoegen" als je een oudere versie van de app gebruikt)
+- Tik op "Cloudopslag verbinden" ("Account toevoegen" als je een oudere versie van de app gebruikt)
 - Selecteer "SMB" uit de lijst met beschikbare servers op het volgende scherm.
 - Op het "SMB" instellingenscherm:
   - Voer de server-URL in met het pad naar de gedeelde map. Je kunt de servernaam of het server-IP invoeren. Bijvoorbeeld:
@@ -73,7 +73,7 @@ Verdrink je in een zee van muziek op je MAC of PC en wil je er probleemloos van 
 
 ![Evermusic - SMB-ondersteuning - Inloggegevens invoeren scherm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Zodra je je SMB-account hebt verbonden, verschijnt het in het gedeelte "Cloudservices" ("Accounts"). Open het verbonden account door erop te tikken, navigeer naar de muziekmap en tik op een audiobestand om de speler te starten.
+Zodra je je SMB-account hebt verbonden, verschijnt het in het gedeelte "Cloudopslag" ("Accounts"). Open het verbonden account door erop te tikken, navigeer naar de muziekmap en tik op een audiobestand om de speler te starten.
 
 ![Evermusic - SMB-ondersteuning - Verbonden map openen scherm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 

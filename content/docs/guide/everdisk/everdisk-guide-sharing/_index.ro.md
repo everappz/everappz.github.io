@@ -1,101 +1,101 @@
 ---
 title: "Partajare"
 date: 2026-08-20
-description: "Află cum funcționează partajarea în Everdisk: apeși Start ca să transformi iPhone-ul sau iPad-ul într-un disc wireless, alegi ce vrei să partajezi (fișiere, foldere, fotografii și muzică), pornești cele cinci servere (DLNA, HTTP, WebDAV, SMB, FTP), criptezi conexiunea SMB cu SMB3 (AES), citești adresele de conectare, vezi cine este conectat și menții partajarea activă prin Wi-Fi sau printr-un cablu USB."
-keywords: ["partajare Everdisk", "disc wireless iPhone", "pornire partajare", "partajare fișiere iPhone", "partajare fotografii în rețea", "DLNA HTTP WebDAV FTP", "ce să partajezi", "cum să te conectezi", "menține aplicația deschisă", "partajare prin Wi-Fi sau cablu USB"]
+description: "Aflați cum funcționează partajarea în Everdisk: apăsați Start ca să transformați iPhone-ul sau iPad-ul într-un disc wireless, alegeți ce doriți să partajați (fișiere, foldere, fotografii și muzică), porniți cele cinci servere (DLNA, HTTP, WebDAV, SMB, FTP), criptați conexiunea SMB cu SMB3 (AES), citiți adresele de conectare, vedeți cine este conectat și mențineți partajarea activă prin Wi-Fi sau printr-un cablu USB."
+keywords: ["partajare Everdisk", "disc wireless iPhone", "pornire partajare", "partajare fișiere iPhone", "partajare fotografii în rețea", "DLNA HTTP WebDAV FTP", "ce să partajați", "cum să vă conectați", "menține aplicația deschisă", "partajare prin Wi-Fi sau cablu USB"]
 tags: ["everdisk", "ghid", "partajare"]
 readingTime: 9
 ---
 
 
-Fila **Partajare** este inima aplicației Everdisk. Aici îți transformi iPhone-ul sau iPad-ul într-un disc wireless, alegi exact ce vrei să partajezi și obții adresele pe care celelalte dispozitive le folosesc ca să se conecteze. Este prima filă pe care o vezi când deschizi aplicația.
+Fila **Partajare** este inima aplicației Everdisk. Aici vă transformați iPhone-ul sau iPad-ul într-un disc wireless, alegeți exact ce doriți să partajați și obțineți adresele pe care celelalte dispozitive le folosesc ca să se conecteze. Este prima filă pe care o vedeți când deschideți aplicația.
 
 ## Pornirea și oprirea partajării
 
 În mijlocul ecranului de Partajare se află un buton mare, rotund.
 
-- Apasă **Start** ca să pornești toate serverele activate deodată. Butonul afișează **Se pornește...**, apoi **Stop** odată ce partajarea este activă.
-- Apasă **Stop** ca să oprești din nou totul. Dispozitivele conectate sunt deconectate.
+- Apăsați **Start** ca să porniți toate serverele activate deodată. Butonul afișează **Se pornește…**, apoi **Stop** odată ce partajarea este activă.
+- Apăsați **Stop** ca să opriți din nou totul. Dispozitivele conectate sunt deconectate.
 
-Cât timp partajarea rulează, fișierele, fotografiile și muzica alese de tine sunt disponibile pentru orice dispozitiv din aceeași rețea care se conectează folosind una dintre cele cinci metode de mai jos.
+Cât timp partajarea rulează, fișierele, fotografiile și muzica alese de dumneavoastră sunt disponibile pentru orice dispozitiv din aceeași rețea care se conectează folosind una dintre cele cinci metode de mai jos.
 
-> Partajarea rulează doar cât timp aplicația este deschisă. Vezi **Menține aplicația deschisă** aproape de finalul acestei pagini pentru a înțelege de ce și cum poți menține transferurile mari în desfășurare.
+> Partajarea rulează doar cât timp aplicația este deschisă. Vedeți **Menține aplicația deschisă** aproape de finalul acestei pagini pentru a înțelege de ce și cum puteți menține transferurile mari în desfășurare.
 
-## Alege ce vrei să partajezi
+## Alegeți ce doriți să partajați
 
-Înainte de a porni, apasă antetul **Ce să partajezi** ca să deschizi trei grupuri. Poți partaja orice combinație dintre ele și trebuie să alegi cel puțin un element înainte ca partajarea să poată începe.
+Înainte de a porni, apăsați antetul **Ce partajați** ca să deschideți trei grupuri. Puteți partaja orice combinație dintre ele și trebuie să alegeți cel puțin un element înainte ca partajarea să poată începe.
 
 **Fișiere și foldere**
 
-- Folderul **Documente** propriu al aplicației este partajat în mod implicit. Poți opri partajarea lui dacă preferi.
-- Apasă **Adaugă folder** ca să partajezi un folder de oriunde de pe dispozitivul tău sau **Adaugă fișier** ca să partajezi fișiere individuale.
-- Fiecare element partajat are un buton **Info** și un buton **Oprește partajarea**.
+- Folderul **Documente** propriu al aplicației este partajat în mod implicit. Puteți opri partajarea lui dacă preferați.
+- Apăsați **Adaugă folder** ca să partajați un folder de oriunde de pe dispozitivul dumneavoastră sau **Adaugă fișier** ca să partajați fișiere individuale.
+- Fiecare element partajat are un buton **Informații** și un buton **Oprește partajarea**.
 
-**Fotografii și videoclipuri**
+**Poze și videoclipuri**
 
-- Activează **Permite accesul la întreaga bibliotecă foto** ca să partajezi toată biblioteca ta de fotografii și videoclipuri sau
-- apasă **Adaugă fotografii** ca să alegi manual doar fotografiile și videoclipurile pe care vrei să le partajezi.
+- Activați **Permite accesul la toată biblioteca foto** ca să partajați toată biblioteca dumneavoastră de fotografii și videoclipuri sau
+- apăsați **Adaugă poze** ca să alegeți manual doar fotografiile și videoclipurile pe care doriți să le partajați.
 
 **Muzică**
 
-- Activează **Permite accesul la întreaga bibliotecă muzicală** ca să partajezi toată biblioteca ta muzicală sau
-- apasă **Adaugă piese** ca să partajezi doar melodiile selectate.
+- Activați **Permite accesul la toată biblioteca muzicală** ca să partajați toată biblioteca dumneavoastră muzicală sau
+- apăsați **Adaugă melodii** ca să partajați doar melodiile selectate.
 - Piesele protejate (DRM) sau stocate doar în cloud nu pot fi partajate.
 
-Dacă încerci să pornești fără să fi selectat nimic, Everdisk afișează o notă **Nimic de partajat**. Dacă modifici ce este partajat în timp ce partajarea rulează, apasă **Stop și Start din nou** ca să aplici schimbarea.
+Dacă încercați să porniți fără să fi selectat nimic, Everdisk afișează o notă **Nimic de partajat**. Dacă modificați ce este partajat în timp ce partajarea rulează, apăsați **Stop**, apoi **Start** din nou ca să aplicați schimbarea.
 
 ## Cele cinci servere
 
 Everdisk partajează același conținut în cinci moduri deodată. Fiecare este gândit pentru un alt tip de dispozitiv și fiecare poate fi activat sau dezactivat în **Setări → Partajare → Conexiuni**. În mod implicit, toate cele cinci sunt active.
 
-- **TV și Media Center (DLNA)** - pentru televizoare smart și playere media. Îți descoperă singure dispozitivul și îți afișează fotografiile, videoclipurile și muzica, cu miniaturi de previzualizare.
-- **Browser (HTTP)** - pentru orice telefon, tabletă sau computer. Cealaltă persoană deschide un link într-un browser web ca să răsfoiască și să descarce fișierele tale. Nu trebuie instalat nimic.
-- **Computer (WebDAV)** - pentru un Mac, un PC cu Windows sau o mașină Linux. Dispozitivul tău apare ca o unitate de rețea obișnuită, așa că poți trage fișiere în ambele sensuri.
-- **Computer (avansat) (SMB)** - un disc de rețea pentru Mac, Windows și Linux. Pe un Mac apare de la sine în bara laterală Finder; pe Windows, îl deschizi în File Explorer cu o adresă `smb://`. Este singura conexiune pe care o poți **cripta**, cu criptare SMB3 (AES).
+- **TV și Media Center (DLNA)** - pentru televizoare smart și playere media. Vă descoperă singure dispozitivul și vă afișează fotografiile, videoclipurile și muzica, cu miniaturi de previzualizare.
+- **Browser (HTTP)** - pentru orice telefon, tabletă sau computer. Cealaltă persoană deschide un link într-un browser web ca să răsfoiască și să descarce fișierele dumneavoastră. Nu trebuie instalat nimic.
+- **Computer (WebDAV)** - pentru un Mac, un PC cu Windows sau o mașină Linux. Dispozitivul dumneavoastră apare ca o unitate de rețea obișnuită, așa că puteți trage fișiere în ambele sensuri.
+- **Computer (avansat) (SMB)** - un disc de rețea pentru Mac, Windows și Linux. Pe un Mac apare de la sine în bara laterală Finder; pe Windows, îl deschideți în File Explorer cu o adresă `smb://`. Este singura conexiune pe care o puteți **cripta**, cu criptare SMB3 (AES).
 - **Alte aplicații și dispozitive (FTP)** - pentru aplicații de fișiere și utilizatori avansați care vorbesc FTP.
 
-Pentru instrucțiuni de conectare pas cu pas pentru fiecare tip, vezi [Conectează-ți dispozitivele](/docs/guide/everdisk/everdisk-guide-connect).
+Pentru instrucțiuni de conectare pas cu pas pentru fiecare tip, vedeți [Conectați-vă dispozitivele](/docs/guide/everdisk/everdisk-guide-connect).
 
-## Cum să te conectezi și adresele de conectare
+## Cum să vă conectați și adresele de conectare
 
-După ce apeși Start, secțiunea **Cum să te conectezi** afișează câte un card pentru fiecare server activ, cu **adresa** exactă pe care o tastezi pe celălalt dispozitiv. Fiecare adresă se copiază ușor - apasă pe ea ca să o copiezi, folosește butonul **Partajează** ca să o trimiți sau apasă butonul **info (ⓘ)** pentru instrucțiuni detaliate, specifice fiecărui protocol.
+După ce apăsați Start, secțiunea **Cum vă conectați** afișează câte un card pentru fiecare server activ, cu **adresa** exactă pe care o tastați pe celălalt dispozitiv. Fiecare adresă se copiază ușor - apăsați pe ea ca să o copiați, folosiți butonul **Partajează** ca să o trimiteți sau apăsați butonul **info (ⓘ)** pentru instrucțiuni detaliate, specifice fiecărui protocol.
 
 - Cardul DLNA afișează o adresă de descriere a dispozitivului care se termină în `/device-desc.xml`, pentru playerele care cer una.
-- Când dispozitivul tău este conectat la un Mac cu un cablu, apare o adresă suplimentară cu o insignă **Conexiune prin cablu**, care folosește numele `.local` al dispozitivului tău.
+- Când dispozitivul dumneavoastră este conectat la un Mac cu un cablu, apare o adresă suplimentară cu o insignă **Conexiune prin cablu**, care folosește numele `.local` al dispozitivului dumneavoastră.
 
-Poți deschide adresa și sub forma unui **cod QR**, ca să sară camera altui dispozitiv direct la ea.
+Puteți deschide adresa și sub forma unui **cod QR**, ca să sară camera altui dispozitiv direct la ea.
 
 ## Cine este conectat
 
-Secțiunea **Cine este conectat** listează în timp real dispozitivele conectate la tine în acest moment. Apasă butonul de mai multe acțiuni de lângă orice dispozitiv ca să **Blochezi acest dispozitiv** dacă nu îl recunoști. Dispozitivele blocate se gestionează în [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access).
+Secțiunea **Cine este conectat** listează în timp real dispozitivele conectate la dumneavoastră în acest moment. Apăsați butonul de mai multe acțiuni de lângă orice dispozitiv ca să alegeți **Blochează acest dispozitiv** dacă nu îl recunoașteți. Dispozitivele blocate se gestionează în [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access).
 
-## Numele și avatarul dispozitivului tău
+## Numele și avatarul dispozitivului dumneavoastră
 
-Fiecare dispozitiv are un nume prietenos (de exemplu "Speedy-Hare") și un avatar colorat. Acesta este numele pe care un TV, un computer sau o altă aplicație îl afișează pentru dispozitivul tău în rețea, așa că este ușor de recunoscut. Poți genera din nou numele și avatarul gratuit sau poți seta un nume, o pictogramă sau un avatar din fotografii personalizat cu Premium. Vezi [Setări](/docs/guide/everdisk/everdisk-guide-settings).
+Fiecare dispozitiv are un nume prietenos (de exemplu "Speedy-Hare") și un avatar colorat. Acesta este numele pe care un TV, un computer sau o altă aplicație îl afișează pentru dispozitivul dumneavoastră în rețea, așa că este ușor de recunoscut. Puteți genera din nou numele și avatarul gratuit sau puteți seta un nume, o pictogramă sau un avatar din fotografii personalizat cu Premium. Vedeți [Setări](/docs/guide/everdisk/everdisk-guide-settings).
 
 ## Partajarea prin Wi-Fi sau printr-un cablu USB
 
 Partajarea poate rula în două situații:
 
-- **Prin Wi-Fi** - dispozitivul tău și celelalte dispozitive sunt în aceeași rețea Wi-Fi.
-- **Printr-un cablu USB** - dispozitivul tău este conectat la un **Mac** cu un cablu, chiar și atunci când nu există deloc Wi-Fi. Este mai rapid decât Wi-Fi și continuă să funcționeze într-un avion, într-un hotel sau într-o rețea blocată.
+- **Prin Wi-Fi** - dispozitivul dumneavoastră și celelalte dispozitive sunt în aceeași rețea Wi-Fi.
+- **Printr-un cablu USB** - dispozitivul dumneavoastră este conectat la un **Mac** cu un cablu, chiar și atunci când nu există deloc Wi-Fi. Este mai rapid decât Wi-Fi și continuă să funcționeze într-un avion, într-un hotel sau într-o rețea blocată.
 
-Dacă nu ai nici Wi-Fi, nici cablu, butonul **Start** este dezactivat și apare o notă **Fără conexiune Wi-Fi**. Dacă se întrerupe conexiunea în timpul partajării, Everdisk oprește partajarea automat și te anunță. Apasă butonul info de pe oricare dintre aceste note pentru o explicație completă.
+Dacă nu aveți nici Wi-Fi, nici cablu, butonul **Start** este dezactivat și apare o notă **Fără conexiune Wi-Fi**. Dacă se întrerupe conexiunea în timpul partajării, Everdisk oprește partajarea automat și vă anunță. Apăsați butonul info de pe oricare dintre aceste note pentru o explicație completă.
 
 ## Menține aplicația deschisă
 
-Deoarece iPhone-ul sau iPad-ul tău funcționează ca server, **partajarea funcționează doar cât timp Everdisk este deschis pe ecran**. Dacă închizi aplicația sau blochezi dispozitivul pentru mult timp, sistemul poate pune aplicația în pauză și partajarea se oprește.
+Deoarece iPhone-ul sau iPad-ul dumneavoastră funcționează ca server, **partajarea funcționează doar cât timp Everdisk este deschis pe ecran**. Dacă închideți aplicația sau blocați dispozitivul pentru mult timp, sistemul poate pune aplicația în pauză și partajarea se oprește.
 
 Pentru transferuri mari:
 
-- Menține Everdisk deschis și în prim-plan.
-- Conectează dispozitivul la o sursă de alimentare.
-- Setează **Blocare automată** pe **Niciodată** în aplicația Setări din iOS cât timp faci transferul.
+- Mențineți Everdisk deschis și în prim-plan.
+- Conectați dispozitivul la o sursă de alimentare.
+- Setați **Blocare automată** pe **Niciodată** în aplicația Setări din iOS cât timp faceți transferul.
 
-Poți activa **Notifică înainte de deconectare** (în Setări → Partajare), ca Everdisk să îți amintească să redeschizi aplicația înainte ca sistemul să o suspende. Apasă butonul info de pe bannerul **Menține aplicația deschisă** pentru mai multe detalii.
+Puteți activa **Anunță înainte de deconectare** (în Setări → Partajare), ca Everdisk să vă amintească să redeschideți aplicația înainte ca sistemul să o suspende. Apăsați butonul info de pe bannerul **Menține aplicația deschisă** pentru mai multe detalii.
 
 ## Pașii următori
 
-- [Conectează-ți dispozitivele](/docs/guide/everdisk/everdisk-guide-connect) - conectează un TV, un computer, un browser, un telefon sau un cablu USB.
-- [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access) - adaugă o parolă și controlează editarea.
-- [Setări](/docs/guide/everdisk/everdisk-guide-settings) - activează sau dezactivează servere și reglează calitatea.
+- [Conectați-vă dispozitivele](/docs/guide/everdisk/everdisk-guide-connect) - conectați un TV, un computer, un browser, un telefon sau un cablu USB.
+- [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access) - adăugați o parolă și controlați editarea.
+- [Setări](/docs/guide/everdisk/everdisk-guide-settings) - activați sau dezactivați servere și reglați calitatea.

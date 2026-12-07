@@ -54,11 +54,11 @@ V tomto průvodci vám ukážeme, jak nastavit připojení WebDAV na jednom z ne
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Karta Připojení v Evermusic" width="600" >}}
 
-2. Pro automatické připojení najděte svůj Synology NAS v sekci **Dostupná zařízení** a klepnutím se připojte.
+2. Pro automatické připojení klepněte na **Dostupná zařízení** v sekci **Místní síť**, najděte svůj Synology NAS a klepnutím se připojte.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Seznam dostupných zařízení" width="600" >}}
 
-3. Pro ruční připojení vyberte **Připojit cloudovou službu** a zvolte **WebDAV**. Zadejte adresu serveru ve formátu: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (např. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Pro ruční připojení vyberte **Připojit cloudové úložiště** a zvolte **WebDAV**. Zadejte adresu serveru ve formátu: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (např. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Ruční konfigurace WebDAV" width="600" >}}
 
@@ -66,7 +66,7 @@ V tomto průvodci vám ukážeme, jak nastavit připojení WebDAV na jednom z ne
 
 ## Krok 6: Procházení a přehrávání hudby
 
-1. Po připojení se zařízení zobrazí v seznamu **Připojené příslušenství**.
+1. Po připojení se server zobrazí v sekci **Cloudové úložiště**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Připojená zařízení v Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ V tomto průvodci vám ukážeme, jak nastavit připojení WebDAV na jednom z ne
 
 ## Krok 7: Přidání připojené cloudové složky do hudební knihovny
 
-1. Otevřete sekci **Hudební knihovna** v aplikaci.
-2. Vyberte **Přidat hudbu** a zvolte **Připojení**.
+1. Otevřete sekci **Knihovna** v aplikaci.
+2. Klepněte na tlačítko **Další akce**, vyberte **Přidat soubory** a zvolte **Připojení**.
 3. Vyberte připojený server NAS a zvolte složku **Hudba**. Klepněte na **Hotovo**.
 4. Aplikace prohledá hudební složku a přidá podporované zvukové soubory do hudební knihovny. Načtou se metadata a vaše skladby budou seskupeny podle alba, interpreta a žánru.
 

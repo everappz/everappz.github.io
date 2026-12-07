@@ -62,7 +62,7 @@ Bạn có thể chọn giữa **mua một lần trọn đời** hoặc **hai tù
 
 Khi bạn nhập tên đăng nhập và mật khẩu, ứng dụng hiển thị trang ủy quyền chính thức do nhà cung cấp dịch vụ đám mây cung cấp, và toàn bộ quá trình ủy quyền diễn ra bên ngoài Flacbox. Nhà cung cấp đám mây sau đó gửi **auth-token** đến ứng dụng sau khi ủy quyền thành công, và token đó được sử dụng để thực hiện các lệnh gọi API.<br><br>
 
-Auth-token là khóa kỹ thuật số cho phép các ứng dụng bên thứ ba tương tác với bộ nhớ đám mây. Token được lưu trữ trên thiết bị của bạn trong **bộ nhớ hệ thống an toàn của Apple (Keychain)**, được mã hóa khi lưu trữ và được bảo vệ bằng mã passcode thiết bị hoặc khóa sinh trắc học. Các tệp đã tải xuống được lưu trữ trong thư mục **Documents** của ứng dụng; bạn có thể xóa chúng bất kỳ lúc nào bằng trình quản lý tệp tích hợp.<br><br>
+Auth-token là khóa kỹ thuật số cho phép các ứng dụng bên thứ ba tương tác với bộ nhớ đám mây. Token được lưu trữ trên thiết bị của bạn trong **bộ nhớ hệ thống an toàn của Apple (Keychain)**, được mã hóa khi lưu trữ và được bảo vệ bằng mã passcode thiết bị hoặc khóa sinh trắc học. Các tệp đã tải xuống được lưu trữ trong thư mục **Tài liệu** của ứng dụng; bạn có thể xóa chúng bất kỳ lúc nào bằng trình quản lý tệp tích hợp.<br><br>
 
 Ứng dụng **không chia sẻ bất kỳ thông tin nào** từ các tài khoản đám mây được kết nối với Everappz, nhà quảng cáo hoặc bất kỳ bên thứ ba nào. Bạn có thể thu hồi quyền truy cập vào tài khoản đám mây của mình bất kỳ lúc nào bằng cách mở trang cài đặt tài khoản trong trình duyệt web. Để thu hồi auth-token, hãy đăng nhập vào tài khoản đám mây của bạn trên web, điều hướng đến trang bảo mật hoặc ứng dụng đã kết nối và xóa mục nhập cho Flacbox.<br><br>
 
@@ -77,15 +77,15 @@ Bạn cũng có thể ngắt kết nối tài khoản đám mây bên trong ứn
 - Mở phần **Danh sách phát**.<br>
 - Nhấn nút **+** hoặc nút **«...»** ở góc trên bên phải và chọn **Danh sách phát mới**.<br>
 - Nhập tên cho danh sách phát và nhấn **Lưu**. Hộp thoại **Thêm bài hát** xuất hiện.<br>
-- Chọn các bài hát bạn muốn thêm vào danh sách phát, sau đó nhấn **Hoàn tất**.<br><br>
+- Chọn các bài hát bạn muốn thêm vào danh sách phát, sau đó nhấn **Xong**.<br><br>
 
-Theo mặc định, mỗi bài hát chỉ có thể được thêm vào danh sách phát một lần. Để cho phép các bài hát trùng lặp, hãy bật **Cài đặt → Thư viện nhạc → Danh sách phát → Trùng lặp trong Danh sách phát → Bật**. Sau đó bạn có thể thay đổi thứ tự bài hát, đổi tên danh sách phát, chỉnh sửa ảnh bìa, lưu trữ dưới dạng ZIP và xuất sang M3U, CSV hoặc TXT.<br><br>
+Theo mặc định, mỗi bài hát chỉ có thể được thêm vào danh sách phát một lần. Để cho phép các bài hát trùng lặp, hãy bật **Cài đặt → Thư viện → Danh sách phát → Trùng lặp trong danh sách phát**. Sau đó bạn có thể thay đổi thứ tự bài hát, đổi tên danh sách phát, chỉnh sửa ảnh bìa, lưu trữ dưới dạng ZIP và xuất sang M3U, CSV hoặc TXT.<br><br>
 
 [Đọc thêm](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox hỗ trợ những dịch vụ đám mây, máy chủ phương tiện và giao thức nào?" closed="true" %}}
-**Flacbox hỗ trợ hầu hết mọi dịch vụ lưu trữ đám mây phổ biến, máy chủ phương tiện tự lưu trữ, giao thức chia sẻ tệp và kho lưu trữ đối tượng tương thích S3 — tất cả từ một màn hình Kết nối với bộ nhớ đám mây.**<br><br>
+**Flacbox hỗ trợ hầu hết mọi dịch vụ lưu trữ đám mây phổ biến, máy chủ phương tiện tự lưu trữ, giao thức chia sẻ tệp và kho lưu trữ đối tượng tương thích S3 — tất cả từ một màn hình Kết nối một dịch vụ lưu trữ đám mây.**<br><br>
 
 **Bộ nhớ đám mây cá nhân:** iCloud Drive · Google Drive · Dropbox · OneDrive (Cá nhân và Doanh nghiệp) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -106,10 +106,10 @@ Mỗi kết nối sử dụng **SDK chính thức hoặc giao thức mở** củ
 **Mở màn hình trình phát âm thanh, nhấn biểu tượng Equalizer, bật equalizer và chọn một preset hoặc di chuyển các thanh trượt để tạo preset của riêng bạn.**<br><br>
 
 - Mở màn hình **Trình phát âm thanh**.<br>
-- Nhấn biểu tượng **Equalizer** ở cuối màn hình.<br>
+- Nhấn biểu tượng **Bộ cân bằng** ở cuối màn hình.<br>
 - Chuyển đổi nút gạt ở góc trên bên phải của màn hình equalizer để kích hoạt.<br>
 - Chọn một trong các preset có sẵn (Rock, Pop, Dance, Disco, Classical, Jazz, Acoustic, Bass Booster và nhiều hơn nữa) hoặc kéo các thanh trượt dải để tạo preset của riêng bạn.<br>
-- Sử dụng **bộ khuếch đại trước** để thêm độ khuếch đại tổng thể hoặc giảm bớt. Nhấn **Lưu** để giữ preset tùy chỉnh của bạn dưới bất kỳ tên nào.<br><br>
+- Sử dụng **Bộ tiền khuếch đại** để thêm độ khuếch đại tổng thể hoặc giảm bớt. Nhấn **Lưu** để giữ preset tùy chỉnh của bạn dưới bất kỳ tên nào.<br><br>
 
 Flacbox sử dụng **equalizer 10 dải**, và EQ cũng có sẵn trong quá trình phát AirPlay, Chromecast và CarPlay. Chúng tôi có hướng dẫn đầy đủ tại đây:<br>
 [Cách sử dụng equalizer âm thanh trên iPhone, iPad, Mac với Evermusic và Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
@@ -118,19 +118,19 @@ Flacbox sử dụng **equalizer 10 dải**, và EQ cũng có sẵn trong quá tr
 {{% ls-details title="Làm thế nào để bật chế độ ngoại tuyến trong Flacbox?" closed="true" %}}
 **Kết nối dịch vụ đám mây, tìm thư mục nhạc, nhấn «Thêm hành động → Bật chế độ ngoại tuyến» — thư mục và các tệp mới được thêm vào sẽ tự động tải xuống Tệp cục bộ → Thư mục ngoại tuyến.**<br><br>
 
-- **Kết nối Dịch vụ Đám mây:** mở tab **Kết nối**. Chọn **Kết nối dịch vụ đám mây** và làm theo hướng dẫn.<br>
+- **Kết nối Dịch vụ Đám mây:** mở tab **Kết nối**. Chọn **Kết nối một dịch vụ lưu trữ đám mây** và làm theo hướng dẫn.<br>
 - **Điều hướng đến Thư mục Nhạc:** mở dịch vụ đám mây đã kết nối và tìm thư mục nhạc của bạn.<br>
 - **Bật Chế độ Ngoại tuyến:** nhấn nút **«...»** bên cạnh tên thư mục và chọn **Bật chế độ ngoại tuyến**.<br>
 - **Tải xuống Nội dung:** thư mục đã chọn và tất cả nội dung của nó sẽ được tải xuống **Tệp cục bộ → Thư mục ngoại tuyến**.<br>
 - **Cập nhật Tự động:** ứng dụng liên tục quét các thay đổi. Các tệp mới được thêm vào thư mục trực tuyến sẽ tự động tải xuống.<br>
-- **Cấu hình Thời gian Quét:** vào **Cài đặt → Trình quản lý tệp → Thư mục ngoại tuyến → Khoảng thời gian** để đặt tần suất quét.<br>
-- **Đồng bộ hóa Thủ công:** để đồng bộ thủ công, vào **Cài đặt → Trình quản lý tệp → Thư mục ngoại tuyến → Thư mục ngoại tuyến đồng bộ hóa**. Nhấn **«...»** và chọn **Bắt đầu đồng bộ hóa**.<br><br>
+- **Cấu hình Thời gian Quét:** vào **Cài đặt → Trình quản lý tệp → Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến** để đặt tần suất quét.<br>
+- **Đồng bộ hóa Thủ công:** để đồng bộ thủ công, vào **Cài đặt → Trình quản lý tệp → Thư mục ngoại tuyến → Thư mục ngoại tuyến đã đồng bộ hóa**. Nhấn **«...»** và chọn **Bắt đầu đồng bộ hóa**.<br><br>
 
 [Đọc thêm](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để phát nhạc đã tải xuống cục bộ trên iPhone?" closed="true" %}}
-**Mở Tệp cục bộ, cuộn đến «Tệp trên iPhone này», nhấn «Mở tệp…» hoặc «Mở thư mục…» và chọn các tệp âm thanh hoặc thư mục bạn muốn phát.**<br><br>
+**Mở Tệp cục bộ, cuộn đến «Tệp trên iPhone này», nhấn «Mở các tệp…» hoặc «Mở một thư mục…» và chọn các tệp âm thanh hoặc thư mục bạn muốn phát.**<br><br>
 
 Ứng dụng quét nội dung thư mục, thêm các tệp âm thanh tìm thấy vào hàng đợi phát và phát chúng trực tiếp từ vị trí gốc mà không sao chép bất cứ điều gì vào gói ứng dụng.<br><br>
 
@@ -138,27 +138,27 @@ Flacbox sử dụng **equalizer 10 dải**, và EQ cũng có sẵn trong quá tr
 Mở màn hình **Tệp cục bộ**, cuộn đến **Truy cập nhanh** và nhấn **Yêu thích** để truy cập màn hình **Tệp yêu thích**. Nhấn nút thêm hành động **«...»** ở góc trên bên phải và chọn **Thêm thư mục**. Điều hướng đến thư mục mong muốn và nhấn **Mở** để xác nhận. Thư mục của bạn sẽ được thêm vào **Tệp yêu thích**, cho phép bạn truy cập nhanh vào nhạc mà không cần lặp lại các bước.<br><br>
 
 **Nhập Tệp cục bộ vào Thư viện nhạc**<br>
-Nếu bạn muốn sắp xếp các tệp cục bộ trong thư viện nhạc của mình, hãy mở màn hình **Thư viện nhạc**, nhấn nút ba chấm ở góc trên bên phải và chọn **+ Thêm nhạc**. Chọn mục menu **Tệp cục bộ**, cuộn xuống phần **Tệp trên iPhone này** và nhấn **Mở tệp…**. Chọn các tệp bạn muốn thêm và nhấn **Mở** để xác nhận. Ứng dụng quét các tệp đã chọn và thêm chúng vào thư viện nhạc, sắp xếp chúng theo siêu dữ liệu như nghệ sĩ, album và thể loại.<br><br>
+Nếu bạn muốn sắp xếp các tệp cục bộ trong thư viện nhạc của mình, hãy mở màn hình **Thư viện**, nhấn nút ba chấm ở góc trên bên phải và chọn **+ Thêm nhạc**. Chọn mục menu **Tệp cục bộ**, cuộn xuống phần **Tệp trên iPhone này** và nhấn **Mở các tệp…**. Chọn các tệp bạn muốn thêm và nhấn **Mở** để xác nhận. Ứng dụng quét các tệp đã chọn và thêm chúng vào thư viện nhạc, sắp xếp chúng theo siêu dữ liệu như nghệ sĩ, album và thể loại.<br><br>
 
 **Thêm Tệp cục bộ vào Danh sách phát**<br>
-Để thêm tệp cục bộ vào danh sách phát, hãy mở màn hình **Danh sách phát** và nhấn nút thêm ở góc trên bên phải. Chọn **+ Danh sách phát mới**, nhập tên cho danh sách phát mới, và ở màn hình tiếp theo, chọn tùy chọn **Tệp cục bộ**. Cuộn xuống phần **Tệp trên iPhone này** và nhấn **Mở tệp…**. Chọn các tệp âm thanh bạn muốn thêm và nhấn **Mở** để xác nhận. Các tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bài hát và thực hiện các thao tác khác bằng nút thêm.<br><br>
+Để thêm tệp cục bộ vào danh sách phát, hãy mở màn hình **Danh sách phát** và nhấn nút thêm ở góc trên bên phải. Chọn **+ Danh sách phát mới**, nhập tên cho danh sách phát mới, và ở màn hình tiếp theo, chọn tùy chọn **Tệp cục bộ**. Cuộn xuống phần **Tệp trên iPhone này** và nhấn **Mở các tệp…**. Chọn các tệp âm thanh bạn muốn thêm và nhấn **Mở** để xác nhận. Các tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bài hát và thực hiện các thao tác khác bằng nút thêm.<br><br>
 
 [Đọc thêm](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tiếp tục phát danh sách phát từ chỗ tôi đã dừng?" closed="true" %}}
-**Bật Lưu trạng thái trình phát âm thanh trong Cài đặt → Trình phát âm thanh → Chung chung, sau đó nhấn Tiếp tục phát ở đầu bất kỳ danh sách phát, album, nghệ sĩ hoặc thư mục nào để tiếp tục từ đúng vị trí cuối cùng.**<br><br>
+**Bật Lưu hàng đợi phát lại trong Cài đặt → Trình phát âm thanh → Chung, sau đó nhấn Tiếp tục phát lại ở đầu bất kỳ danh sách phát, album, nghệ sĩ hoặc thư mục nào để tiếp tục từ đúng vị trí cuối cùng.**<br><br>
 
-Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn hành động trên thanh công cụ trên cùng bên dưới ảnh bìa album: **Tìm kiếm, Tiếp tục phát, Phát tất cả** và **Phát ngẫu nhiên**. Nhấn **Tiếp tục phát** để tiếp tục danh sách phát từ trạng thái đã lưu cuối cùng và vị trí phương tiện. Bạn cũng có thể bật **Lưu vị trí phát** để nhớ vị trí trong từng bài hát riêng lẻ — tiện lợi cho sách nói và các bản mix dài.
+Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn hành động trên thanh công cụ trên cùng bên dưới ảnh bìa album: **Tìm kiếm, Tiếp tục phát lại, Phát tất cả** và **Xáo trộn tất cả**. Nhấn **Tiếp tục phát lại** để tiếp tục danh sách phát từ trạng thái đã lưu cuối cùng và vị trí phương tiện. Bạn cũng có thể bật **Lưu vị trí phát lại** để nhớ vị trí trong từng bài hát riêng lẻ — tiện lợi cho sách nói và các bản mix dài.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để xem lời bài hát trong Flacbox?" closed="true" %}}
-**Mở trình phát âm thanh toàn màn hình, nhấn «...» → Xem nhận xét, sau đó vuốt để chuyển đổi giữa các chế độ Nhận xét, Lời nhúng và Tệp LRC.**<br><br>
+**Mở trình phát âm thanh toàn màn hình, nhấn «...» → Lời bài hát, sau đó vuốt để chuyển đổi giữa các chế độ Nhận xét, Lời nhúng và Tệp LRC.**<br><br>
 
 1. Bắt đầu phát một bài hát.<br>
 2. Mở trình phát âm thanh toàn màn hình.<br>
 3. Nhấn nút **Thêm hành động** ở góc trên bên phải.<br>
-4. Chọn **Xem nhận xét**.<br>
+4. Chọn **Lời bài hát**.<br>
 5. Vuốt sang phải để chuyển đổi giữa các chế độ **Nhận xét**, **Lời nhúng** và **Tệp LRC**.<br><br>
 
 **Các chế độ:**<br>
@@ -172,7 +172,7 @@ Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy
 {{% ls-details title="Làm thế nào để chuyển nhạc sang Flacbox từ máy tính?" closed="true" %}}
 **Bạn có thể chuyển nhạc sang Flacbox qua SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive, hoặc qua iTunes / Finder File Sharing — bất kỳ phương pháp nào hiển thị tệp cho thiết bị của bạn đều hoạt động.**<br><br>
 
-Để kết nối máy tính bằng giao thức **SMB**, nhấn **Kết nối dịch vụ đám mây → SMB**. Nhập địa chỉ IP của máy tính và tên thư mục được chia sẻ trong trường URL bằng định dạng `smb://computer-ip-address/shared-folder-name`, nhập tên đăng nhập và mật khẩu, sau đó nhấn **Hoàn tất**. Nếu kết nối thành công, chia sẻ sẽ xuất hiện trong phần **Dịch vụ đám mây** của màn hình Kết nối.<br><br>
+Để kết nối máy tính bằng giao thức **SMB**, nhấn **Kết nối một dịch vụ lưu trữ đám mây → SMB**. Nhập địa chỉ IP của máy tính và tên thư mục được chia sẻ trong trường URL bằng định dạng `smb://computer-ip-address/shared-folder-name`, nhập tên đăng nhập và mật khẩu, sau đó nhấn **Xong**. Nếu kết nối thành công, chia sẻ sẽ xuất hiện trong phần **Lưu trữ đám mây** của màn hình Kết nối.<br><br>
 
 [Hướng dẫn đầy đủ: chuyển tệp từ máy tính sang iPhone bằng giao thức SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -228,11 +228,11 @@ Dưới đây là danh sách đầy đủ các phần mở rộng tệp được
 - Đối với **tệp đám mây**: kết nối các dịch vụ như iCloud Drive, Google Drive, Dropbox và những dịch vụ khác trong ứng dụng Flacbox để truy cập sách nói từ xa.<br><br>
 
 **Tính năng Phát**<br>
-- Điều hướng đến sách nói qua **Thư viện nhạc** hoặc **Tệp cục bộ**.<br>
+- Điều hướng đến sách nói qua **Thư viện** hoặc **Tệp cục bộ**.<br>
 - Flacbox hỗ trợ **phát, tạm dừng, bỏ qua** và **tốc độ phát có thể điều chỉnh**.<br>
-- Bật các nút **Bỏ qua thời gian** trong cài đặt để điều hướng nhanh theo khoảng 15, 30, 60 hoặc bất kỳ khoảng thời gian nào khác.<br>
+- Bật các nút **Tua tới** và **Tua lùi** trong cài đặt để điều hướng nhanh theo khoảng 15, 30, 60 hoặc bất kỳ khoảng thời gian nào khác.<br>
 - Tạo **Đánh dấu trang âm thanh** để lưu vị trí của bạn — hoàn hảo cho các chương hoặc đoạn yêu thích.<br>
-- Sử dụng **Tiếp tục phát** để tiếp tục từ chỗ bạn đã dừng, ngay cả sau khi đóng ứng dụng.<br><br>
+- Sử dụng **Tiếp tục phát lại** để tiếp tục từ chỗ bạn đã dừng, ngay cả sau khi đóng ứng dụng.<br><br>
 
 **Tổ chức và Truy cập Ngoại tuyến**<br>
 - Tổ chức sách nói vào danh sách phát theo thể loại, tác giả hoặc bộ truyện.<br>
@@ -247,13 +247,13 @@ Flacbox cung cấp giải pháp đầy đủ tính năng cho những người y�
 **Có — Flacbox hỗ trợ kết nối NAS bằng các giao thức SMB, WebDAV, FTP / FTPS, SFTP, NFS và DLNA / UPnP, có nghĩa là ứng dụng hoạt động với Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** và bất kỳ NAS nào khác có một trong những giao thức chuẩn đó.<br><br>
 
 **Để kết nối NAS bằng giao thức SMB:**<br>
-- Nhấn **Kết nối dịch vụ đám mây → SMB**.<br>
+- Nhấn **Kết nối một dịch vụ lưu trữ đám mây → SMB**.<br>
 - Nhập địa chỉ IP máy chủ NAS và tên thư mục chia sẻ theo định dạng `smb://your-ip/shared-folder`.<br>
-- Chọn phiên bản giao thức: **Auto**, **SMB1** hoặc **SMB2**.<br>
+- Chọn phiên bản giao thức: **Tự động**, **SMB1** hoặc **SMB2**.<br>
 - Nhập tên đăng nhập và mật khẩu (nếu cần).<br>
-- Nhấn **Hoàn tất**.<br><br>
+- Nhấn **Xong**.<br><br>
 
-Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Dịch vụ đám mây**.<br>
+Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Lưu trữ đám mây**.<br>
 [Đọc hướng dẫn đầy đủ](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Để kết nối qua giao thức WebDAV:**<br>
@@ -277,10 +277,10 @@ Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Dịch vụ
 {{% ls-details title="Flacbox có hỗ trợ Plex, Jellyfin, Emby, Subsonic và Navidrome không?" closed="true" %}}
 **Có — Flacbox kết nối natively với Plex Media Server, Jellyfin, Emby, Subsonic và Navidrome**, vì vậy bạn có thể phát trực tuyến thư viện nhạc tự lưu trữ mà không cần mở chia sẻ tệp cơ bản.<br><br>
 
-- **Plex Media Server** — nhấn **Kết nối với bộ nhớ đám mây → Plex**, đăng nhập bằng tài khoản Plex và chọn máy chủ. Các máy chủ Plex trên cùng mạng cục bộ cũng được tự động khám phá trong **Thiết bị có sẵn**.<br>
-- **Jellyfin** (mã nguồn mở) — nhấn **Kết nối với bộ nhớ đám mây → Jellyfin**, nhập URL máy chủ (như `http://server-ip:8096`) và thông tin đăng nhập.<br>
-- **Emby** — nhấn **Kết nối với bộ nhớ đám mây → Emby**, sau đó nhập URL máy chủ và thông tin đăng nhập.<br>
-- **Subsonic và các máy chủ tương thích Subsonic** — nhấn **Kết nối với bộ nhớ đám mây → Subsonic**, nhập URL máy chủ và thông tin đăng nhập. Tính năng này hoạt động với máy chủ **Subsonic** gốc cũng như **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** và **Ampache** — bất cứ thứ gì hỗ trợ Subsonic API.<br><br>
+- **Plex Media Server** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → Plex**, đăng nhập bằng tài khoản Plex và chọn máy chủ. Các máy chủ Plex trên cùng mạng cục bộ cũng được tự động khám phá trong **Thiết bị có sẵn**.<br>
+- **Jellyfin** (mã nguồn mở) — nhấn **Kết nối một dịch vụ lưu trữ đám mây → Jellyfin**, nhập URL máy chủ (như `http://server-ip:8096`) và thông tin đăng nhập.<br>
+- **Emby** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → Emby**, sau đó nhập URL máy chủ và thông tin đăng nhập.<br>
+- **Subsonic và các máy chủ tương thích Subsonic** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → Subsonic**, nhập URL máy chủ và thông tin đăng nhập. Tính năng này hoạt động với máy chủ **Subsonic** gốc cũng như **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** và **Ampache** — bất cứ thứ gì hỗ trợ Subsonic API.<br><br>
 
 Sau khi kết nối, máy chủ xuất hiện cùng các tài khoản đám mây của bạn trên màn hình Kết nối. Bạn có thể duyệt theo Nghệ sĩ, Album, Thể loại, Danh sách phát và bố cục thư mục riêng của máy chủ, tải các bài hát xuống để phát ngoại tuyến, xếp hàng trong trình phát âm thanh và thậm chí đưa chúng vào thư viện nhạc của Flacbox để chúng xuất hiện trong các chế độ xem Nghệ sĩ / Album / Thể loại / Nhạc sĩ toàn cục.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Sau khi kết nối, máy chủ xuất hiện cùng các tài khoản đám mây
 {{% ls-details title="Flacbox có hỗ trợ FTP, FTPS, SFTP và NFS không?" closed="true" %}}
 **Có — Flacbox hỗ trợ các giao thức truyền tệp Unix cổ điển: FTP, FTPS, SFTP (SSH File Transfer Protocol) và NFS.**<br><br>
 
-- **FTP / FTPS** — nhấn **Kết nối với bộ nhớ đám mây → FTP**, nhập URL máy chủ theo dạng `ftp://server-name` (hoặc `ftps://server-name` cho kết nối được mã hóa), cung cấp tên đăng nhập và mật khẩu, sau đó nhấn **Hoàn tất**.<br>
-- **SFTP** — nhấn **Kết nối với bộ nhớ đám mây → SFTP**, nhập địa chỉ máy chủ và xác thực bằng mật khẩu hoặc cặp khóa SSH. SFTP hoạt động với thiết bị NAS, máy chủ Linux và bất kỳ máy chủ nào chạy `sshd`.<br>
-- **NFS (Network File System)** — nhấn **Kết nối với bộ nhớ đám mây → NFS** và nhập địa chỉ máy chủ và đường dẫn xuất. Tiện lợi cho các máy chủ Linux, BSD và thiết bị NAS ưu tiên NFS hơn SMB.<br><br>
+- **FTP / FTPS** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → FTP**, nhập URL máy chủ theo dạng `ftp://server-name` (hoặc `ftps://server-name` cho kết nối được mã hóa), cung cấp tên đăng nhập và mật khẩu, sau đó nhấn **Xong**.<br>
+- **SFTP** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → SFTP**, nhập địa chỉ máy chủ và xác thực bằng mật khẩu hoặc cặp khóa SSH. SFTP hoạt động với thiết bị NAS, máy chủ Linux và bất kỳ máy chủ nào chạy `sshd`.<br>
+- **NFS (Network File System)** — nhấn **Kết nối một dịch vụ lưu trữ đám mây → NFS** và nhập địa chỉ máy chủ và đường dẫn xuất. Tiện lợi cho các máy chủ Linux, BSD và thiết bị NAS ưu tiên NFS hơn SMB.<br><br>
 
 Điều này là ngoài **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** và **DLNA / UPnP**, mà Flacbox cũng hỗ trợ natively.
 {{% /ls-details %}}
@@ -298,15 +298,15 @@ Sau khi kết nối, máy chủ xuất hiện cùng các tài khoản đám mây
 {{% ls-details title="Flacbox có hỗ trợ bộ nhớ đối tượng tương thích S3 (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2) không?" closed="true" %}}
 **Có — Flacbox bao gồm bộ kết nối tương thích S3 hoạt động với AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces và bất kỳ dịch vụ nào khác có endpoint S3-API.**<br><br>
 
-Nhấn **Kết nối với bộ nhớ đám mây → S3 storage**, sau đó nhập URL endpoint, khu vực, khóa truy cập, khóa bí mật và tên bucket. Sau khi kết nối, bucket xuất hiện cùng các dịch vụ đám mây khác — bạn có thể duyệt, phát trực tuyến, tải xuống, đồng bộ hóa và thêm bài hát vào thư viện nhạc theo cùng cách.
+Nhấn **Kết nối một dịch vụ lưu trữ đám mây → S3 storage**, sau đó nhập URL endpoint, khu vực, khóa truy cập, khóa bí mật và tên bucket. Sau khi kết nối, bucket xuất hiện cùng các dịch vụ đám mây khác — bạn có thể duyệt, phát trực tuyến, tải xuống, đồng bộ hóa và thêm bài hát vào thư viện nhạc theo cùng cách.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ Apple CarPlay không?" closed="true" %}}
 **Có — Flacbox hỗ trợ đầy đủ Apple CarPlay**, với các tab chuyên dụng cho **Thư viện**, **Kết nối**, **Tệp cục bộ** và **Cài đặt**, vì vậy bạn có thể duyệt và kiểm soát phát lại ngay trên màn hình giải trí thông tin của xe.<br><br>
 
-Bạn có thể phát trực tuyến từ bộ nhớ đám mây, phát các bài hát ngoại tuyến, kiểm soát phát ngẫu nhiên, lặp lại, quản lý hàng đợi và thậm chí **equalizer âm thanh** mà không cần cầm điện thoại. Để sử dụng CarPlay, hãy đảm bảo Siri được bật trên iPhone, sau đó kết nối với xe qua **USB hoặc CarPlay không dây**.<br><br>
+Bạn có thể phát trực tuyến từ bộ nhớ đám mây, phát các bài hát ngoại tuyến, kiểm soát phát ngẫu nhiên, lặp lại, quản lý hàng đợi và thậm chí **bộ cân bằng âm thanh** mà không cần cầm điện thoại. Để sử dụng CarPlay, hãy đảm bảo Siri được bật trên iPhone, sau đó kết nối với xe qua **USB hoặc CarPlay không dây**.<br><br>
 
-Tinh chỉnh trải nghiệm CarPlay trong **Cài đặt → CarPlay** — tùy chọn sắp xếp, giới hạn tải nội dung (phân trang), màu gradient biểu tượng menu, có hiển thị hình ảnh để tải nhanh hơn trên thư viện lớn hay không, và **Tạm dừng phát khi kết nối** để tránh âm thanh đột ngột lớn.<br><br>
+Tinh chỉnh trải nghiệm CarPlay trong **Cài đặt → CarPlay** — tùy chọn sắp xếp, số mục trên mỗi trang (phân trang), bảng phối màu, và có hiển thị hình ảnh để tải nhanh hơn trên thư viện lớn hay không.<br><br>
 
 [Đọc hướng dẫn đầy đủ](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -341,25 +341,25 @@ Lưu ý: Đảm bảo JavaScript được bật và bạn đang sử dụng phi�
 {{% ls-details title="Flacbox có phát FLAC trên iPhone không?" closed="true" %}}
 **Có — Flacbox phát âm thanh FLAC lossless natively trên iPhone, iPad và Mac**, bao gồm các tệp có độ phân giải rất cao, với hỗ trợ đầy đủ cho ảnh bìa album nhúng, lời bài hát và siêu dữ liệu.<br><br>
 
-Các tệp FLAC phát trực tuyến trực tiếp từ bộ nhớ đám mây đã kết nối hoặc phát cục bộ mà không cần chuyển đổi hoặc chuyển mã. Để có kết quả tốt nhất với các tệp có độ phân giải rất cao, hãy để **Codec âm thanh** được đặt thành **System Codec + FFmpeg** hoặc chọn **FFmpeg** trong **Cài đặt → Trình phát âm thanh → Chung chung** để cũng tinh chỉnh tốc độ lấy mẫu và chỉnh cao độ.
+Các tệp FLAC phát trực tuyến trực tiếp từ bộ nhớ đám mây đã kết nối hoặc phát cục bộ mà không cần chuyển đổi hoặc chuyển mã. Để có kết quả tốt nhất với các tệp có độ phân giải rất cao, hãy để **Bộ máy phát lại** được đặt thành **Tiêu chuẩn** hoặc chọn **Phổ quát** (FFmpeg) trong **Cài đặt → Trình phát âm thanh → Chung** để cũng tinh chỉnh tốc độ lấy mẫu và chỉnh cao độ.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có phát các tệp DSD, DSF và DFF không?" closed="true" %}}
 **Có — Flacbox phát các định dạng họ DSD (DSF, DFF) qua engine FFmpeg tích hợp.** Hầu hết DAC tiêu dùng không chấp nhận DSD native qua Lightning / USB-C, vì vậy DSD được giải mã thành PCM trong thời gian thực trước khi xuất.<br><br>
 
-Để có kết quả tốt nhất với DSD, hãy chuyển **Codec âm thanh** sang **FFmpeg** trong **Cài đặt → Trình phát âm thanh → Chung chung** và chọn **Tốc độ lấy mẫu đầu ra âm thanh** là **88,2 kHz** hoặc **96 kHz** phù hợp với DAC của bạn. Kết hợp Flacbox với USB hoặc Lightning DAC để giải mã hoàn toàn trong suốt.
+Để có kết quả tốt nhất với DSD, hãy chuyển **Bộ máy phát lại** sang **Phổ quát** trong **Cài đặt → Trình phát âm thanh → Chung** và chọn **Tần số mẫu đầu ra âm thanh** là **88,2 kHz** hoặc **96 kHz** phù hợp với DAC của bạn. Kết hợp Flacbox với USB hoặc Lightning DAC để giải mã hoàn toàn trong suốt.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ âm thanh Hi-Res (24-bit / 96 kHz) không?" closed="true" %}}
-**Có — Flacbox hỗ trợ phát âm thanh Hi-Res qua engine FFmpeg, với tốc độ lấy mẫu đầu ra có thể cấu hình là 44,1, 48, 64, 88,2 và 96 kHz.**<br><br>
+**Có — Flacbox hỗ trợ phát âm thanh Hi-Res qua engine FFmpeg, với tốc độ lấy mẫu đầu ra có thể cấu hình từ 8 kHz đến 384 kHz (bao gồm 44,1, 48, 88,2, 96, 176,4, 192, 352,8 và 384 kHz).**<br><br>
 
-Trong **Cài đặt → Trình phát âm thanh → Chung chung**, chuyển **Codec âm thanh** sang **FFmpeg**, sau đó chọn **Tốc độ lấy mẫu đầu ra âm thanh** và số kênh ưa thích. Kết hợp điều này với **DAC ngoài hoặc giao diện âm thanh USB / Lightning** tương thích để có đầu ra hoàn hảo bit từ iPhone, iPad hoặc Mac.
+Trong **Cài đặt → Trình phát âm thanh → Chung**, chuyển **Bộ máy phát lại** sang **Phổ quát**, sau đó chọn **Tần số mẫu đầu ra âm thanh** và số kênh ưa thích. Kết hợp điều này với **DAC ngoài hoặc giao diện âm thanh USB / Lightning** tương thích để có đầu ra hoàn hảo bit từ iPhone, iPad hoặc Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sử dụng USB DAC ngoài với Flacbox?" closed="true" %}}
-**Cắm USB DAC vào iPhone, iPad hoặc Mac (qua adapter Lightning-to-USB, USB-C hoặc trực tiếp), sau đó trong Cài đặt → Trình phát âm thanh → Chung chung chuyển sang codec FFmpeg và chọn tốc độ lấy mẫu và số kênh mà DAC của bạn yêu cầu.**<br><br>
+**Cắm USB DAC vào iPhone, iPad hoặc Mac (qua adapter Lightning-to-USB, USB-C hoặc trực tiếp), sau đó trong Cài đặt → Trình phát âm thanh → Chung chuyển bộ máy phát lại sang Phổ quát và chọn tốc độ lấy mẫu và số kênh mà DAC của bạn yêu cầu.**<br><br>
 
-Nhiều DAC audiophile ưu tiên **88,2 kHz** hoặc **96 kHz** với đầu ra **Stereo**. Giảm **Thời lượng bộ đệm IO đầu ra âm thanh ưu tiên** xuống khoảng **5 ms (0,005 s)** để có độ trễ thấp, sau đó tăng lên một chút nếu bạn nghe thấy lỗi. Flacbox hoạt động với hầu hết DAC USB class-compliant và Lightning DAC, bao gồm các sản phẩm từ AudioQuest, iFi, Chord, FiiO, Topping và các nhà sản xuất khác.
+Nhiều DAC audiophile ưu tiên **88,2 kHz** hoặc **96 kHz** với đầu ra **Âm thanh nổi**. Giảm **Thời lượng bộ đệm IO đầu ra âm thanh ưu tiên** xuống khoảng **5 ms (0,005 s)** để có độ trễ thấp, sau đó tăng lên một chút nếu bạn nghe thấy lỗi. Flacbox hoạt động với hầu hết DAC USB class-compliant và Lightning DAC, bao gồm các sản phẩm từ AudioQuest, iFi, Chord, FiiO, Topping và các nhà sản xuất khác.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có phát các tệp WMA, OGG, OPUS và APE không?" closed="true" %}}
@@ -369,15 +369,15 @@ Không cần chuyển đổi: thả các tệp vào iCloud Drive, Dropbox, Googl
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ đầu ra đa kênh hoặc surround 5.1 không?" closed="true" %}}
-**Có — Flacbox cho phép bạn chọn Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround và SDDS** trong **Cài đặt → Trình phát âm thanh → Chung chung → Số kênh đầu ra âm thanh** (yêu cầu codec FFmpeg).<br><br>
+**Có — Flacbox cho phép bạn chọn Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround và SDDS** trong **Cài đặt → Trình phát âm thanh → Chung → Số kênh đầu ra âm thanh** (yêu cầu bộ máy phát lại Phổ quát).<br><br>
 
-Điều này hữu ích với DAC đa kênh ngoài và AV receiver. Hầu hết người dùng nên ở lại **Stereo** trừ khi họ có phần cứng đa kênh cụ thể được kết nối, vì loa tích hợp của iPhone và hầu hết tai nghe chỉ là stereo.
+Điều này hữu ích với DAC đa kênh ngoài và AV receiver. Hầu hết người dùng nên ở lại **Âm thanh nổi** trừ khi họ có phần cứng đa kênh cụ thể được kết nối, vì loa tích hợp của iPhone và hầu hết tai nghe chỉ là stereo.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ chỉnh cao độ không?" closed="true" %}}
-**Có — Flacbox cung cấp chỉnh cao độ trong phạm vi rộng từ -1000 đến +1000 cents**, có thể cấu hình trong **Cài đặt → Trình phát âm thanh → Chỉnh cao độ**.<br><br>
+**Có — Flacbox cung cấp chỉnh cao độ trong phạm vi rộng từ -1000 đến +1000 cents**, có thể cấu hình trong **Cài đặt → Trình phát âm thanh → Hiệu chỉnh cao độ**.<br><br>
 
-Sử dụng **Chế độ chính xác** (nhấn biểu tượng cấu hình ở góc trên bên phải) để điều chỉnh tốt hơn. Chỉnh cao độ có sẵn trong đường codec **FFmpeg**, vì vậy hãy đảm bảo bạn đã chọn **FFmpeg** trong **Cài đặt → Trình phát âm thanh → Chung chung → Codec âm thanh** để truy cập.
+Sử dụng **Chế độ chính xác** (nhấn biểu tượng cấu hình ở góc trên bên phải) để điều chỉnh tốt hơn. Chỉnh cao độ có sẵn với các bộ máy phát lại **Phổ quát** và **Hiệu ứng âm thanh**, vì vậy hãy đảm bảo bạn đã chọn một trong hai trong **Cài đặt → Trình phát âm thanh → Chung → Bộ máy phát lại** để truy cập.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để nhập danh sách phát M3U, M3U8 hoặc CUE vào Flacbox?" closed="true" %}}
@@ -389,7 +389,7 @@ Sử dụng **Chế độ chính xác** (nhấn biểu tượng cấu hình ở 
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để xuất danh sách phát từ Flacbox sang M3U, CSV hoặc TXT?" closed="true" %}}
-**Mở danh sách phát, nhấn menu «...» và chọn «Xuất danh sách bài hát» — bạn có thể lưu kết quả dưới dạng M3U, M3U8, CSV hoặc TXT.**<br><br>
+**Mở danh sách phát, nhấn menu «...» và chọn «Xuất danh sách» —  bạn có thể lưu kết quả dưới dạng M3U, M3U8, CSV hoặc TXT.**<br><br>
 
 Hành động tương tự cũng có sẵn cho album, nghệ sĩ, thể loại, danh sách Gần đây và danh sách Yêu thích. Sử dụng M3U để nhập lại vào các trình phát khác, CSV cho bảng tính và TXT cho bản sao đơn giản, dễ đọc.<br><br>
 
@@ -399,13 +399,13 @@ Hành động tương tự cũng có sẵn cho album, nghệ sĩ, thể loại, 
 {{% ls-details title="Làm thế nào để phát nhạc từ Flacbox sang Google Chromecast hoặc AirPlay?" closed="true" %}}
 **Mở trình phát âm thanh, nhấn biểu tượng AirPlay hoặc Chromecast và chọn loa, TV hoặc AV receiver từ danh sách.**<br><br>
 
-Cả **AirPlay 2** và **Google Chromecast** đều được hỗ trợ trên iOS — các nút có thể được thêm vào màn hình trình phát chính qua **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Hành động màn hình chính**. Một số định dạng hi-res có thể cần được chuyển mã cho phát lại Chromecast. AirPlay 2 cũng cho phép phát đồng thời tới nhiều HomePod hoặc Apple TV.
+Cả **AirPlay 2** và **Google Chromecast** đều được hỗ trợ trên iOS — các nút có thể được thêm vào màn hình trình phát chính qua **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Hành động trên màn hình chính**. Một số định dạng hi-res có thể cần được chuyển mã cho phát lại Chromecast. AirPlay 2 cũng cho phép phát đồng thời tới nhiều HomePod hoặc Apple TV.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để bật widget Flacbox trên Màn hình chính hoặc Màn hình khóa iPhone?" closed="true" %}}
 **Bật cập nhật widget trong Cài đặt → Widget, sau đó nhấn giữ Màn hình chính hoặc Màn hình khóa, nhấn «+», tìm kiếm «Flacbox» và chọn kích thước widget.**<br><br>
 
-Widget hiển thị bài hát đang phát với ảnh bìa và thông tin cơ bản. Vì việc làm mới widget sử dụng một lượng nhỏ năng lượng, nút gạt **Bật Widget** mặc định tắt — chỉ bật nếu bạn thường xuyên sử dụng widget. Widget hoạt động trên Màn hình chính và Màn hình khóa của iPhone và iPad, và cũng trong Trung tâm thông báo macOS.
+Widget hiển thị bài hát đang phát với ảnh bìa và thông tin cơ bản. Vì việc làm mới widget sử dụng một lượng nhỏ năng lượng, nút gạt **Bật tiện ích** mặc định tắt — chỉ bật nếu bạn thường xuyên sử dụng widget. Widget hoạt động trên Màn hình chính và Màn hình khóa của iPhone và iPad, và cũng trong Trung tâm thông báo macOS.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để chỉnh sửa thẻ MP3 từ Flacbox?" closed="true" %}}
@@ -415,15 +415,15 @@ Widget hiển thị bài hát đang phát với ảnh bìa và thông tin cơ b�
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để khắc phục ảnh bìa album bị thiếu trong Flacbox?" closed="true" %}}
-**Mở Cài đặt → Thư viện → Ảnh bìa album, bật «Tải ảnh bìa album cho tệp trực tuyến» và «Tìm kiếm trong thư mục», sau đó tăng Chất lượng ảnh bìa nếu cần — ứng dụng sẽ lấy ảnh bìa nhúng từ tệp đám mây và sử dụng hình ảnh JPEG / PNG được lưu cùng các tệp âm thanh khi không có ảnh bìa nhúng.**<br><br>
+**Mở Cài đặt → Thư viện → Ảnh bìa album, bật «Tải ảnh bìa album cho tệp trực tuyến» và «Tìm kiếm trong thư mục», sau đó tăng Chất lượng nếu cần — ứng dụng sẽ lấy ảnh bìa nhúng từ tệp đám mây và sử dụng hình ảnh JPEG / PNG được lưu cùng các tệp âm thanh khi không có ảnh bìa nhúng.**<br><br>
 
 Bạn cũng có thể nhấn **Xóa tất cả** để xóa bộ nhớ cache ảnh bìa và buộc làm mới. Để thay thế một ảnh bìa cụ thể theo cách thủ công, nhấn **«...» → Chỉnh sửa hình ảnh** trên album, danh sách phát hoặc bài hát và chọn hình ảnh mới từ thư viện ảnh, ứng dụng Files hoặc một trong các dịch vụ đám mây được kết nối. Để kiểm soát sâu hơn đối với ảnh bìa được lưu trữ bên trong chính tệp âm thanh, hãy sử dụng **Chỉnh sửa thẻ âm thanh** hoặc ứng dụng đồng hành **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để xóa bài hát khỏi Flacbox mà không xóa khỏi bộ nhớ đám mây?" closed="true" %}}
-**Trên bất kỳ bài hát nào, nhấn «...» → Xóa khỏi thư viện nhạc — thao tác này xóa bài hát khỏi cơ sở dữ liệu thư viện nhưng để nguyên tệp trong bộ nhớ đám mây và Tệp cục bộ.**<br><br>
+**Trên bất kỳ bài hát nào, nhấn «...» → Xóa khỏi thư viện —  thao tác này xóa bài hát khỏi cơ sở dữ liệu thư viện nhưng để nguyên tệp trong bộ nhớ đám mây và Tệp cục bộ.**<br><br>
 
-Để cũng xóa tệp khỏi đám mây hoặc thiết bị cục bộ, hãy chọn **Xóa khỏi dịch vụ đám mây** hoặc **Xóa khỏi tệp cục bộ** thay thế. Các thao tác hủy diệt này không thể hoàn tác, vì vậy hãy cẩn thận khi chọn nhiều tệp.
+Để cũng xóa tệp khỏi đám mây hoặc thiết bị cục bộ, hãy chọn **Xóa khỏi bộ nhớ đám mây** hoặc **Xóa khỏi tệp cục bộ** thay thế. Các thao tác hủy diệt này không thể hoàn tác, vì vậy hãy cẩn thận khi chọn nhiều tệp.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sao lưu và khôi phục thư viện nhạc Flacbox?" closed="true" %}}
@@ -447,15 +447,15 @@ Các giao dịch mua trong ứng dụng trọn đời không phải là đăng k
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để bảo vệ Flacbox bằng mật mã?" closed="true" %}}
-**Mở Cài đặt → Mật mã, nhấn Bật và chọn mã 4 chữ số — bạn sẽ được nhắc nhập mã mỗi khi ứng dụng khởi động.**<br><br>
+**Mở Cài đặt → Mã truy cập, nhấn Bật mã truy cập và chọn mã 4 chữ số — bạn sẽ được nhắc nhập mã mỗi khi ứng dụng khởi động.**<br><br>
 
 Flacbox sử dụng mật mã số 4 chữ số cố định. Mật mã ngăn bất kỳ ai có quyền truy cập thiết bị của bạn mở Flacbox và duyệt các tài khoản đám mây đã kết nối, tệp đã tải xuống và thư viện. Kết hợp với iOS Face ID / Touch ID trên thiết bị để bảo vệ thêm.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để bật chế độ tối trong Flacbox?" closed="true" %}}
-**Mở Cài đặt → Cá nhân hóa → Bảng màu, sau đó chọn Tối, Sáng hoặc Mặc định (theo giao diện hệ thống).**<br><br>
+**Mở Cài đặt → Cá nhân hóa → Bảng màu, sau đó chọn Tối, Sáng hoặc Tự động (theo giao diện hệ thống).**<br><br>
 
-Bạn cũng có thể chọn biểu tượng ứng dụng thay thế trong **Cài đặt → Cá nhân hóa → Biểu tượng ứng dụng** (Premium) và chọn ảnh bìa album mờ làm nền ứng dụng trong **Kiểu nền**.
+Bạn cũng có thể chọn ảnh bìa album mờ làm nền ứng dụng trong **Cài đặt → Cá nhân hóa → Kiểu nền**.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để thay đổi tốc độ phát trong Flacbox?" closed="true" %}}
@@ -467,7 +467,7 @@ Bạn cũng có thể thay đổi tốc độ mặc định trong **Cài đặt 
 {{% ls-details title="Làm thế nào để đặt hẹn giờ ngủ trong Flacbox?" closed="true" %}}
 **Mở Cài đặt → Trình phát âm thanh → Hẹn giờ ngủ, bật lên và chọn thời gian bạn muốn nhạc phát trước khi dừng.**<br><br>
 
-Bạn cũng có thể bật nút **Hẹn giờ ngủ** trực tiếp trên màn hình trình phát âm thanh bằng cách thêm nó qua **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Hành động màn hình chính**. Nhấn biểu tượng cấu hình ở góc trên bên phải của màn hình hẹn giờ ngủ để bật điều chỉnh chính xác theo từng phút.
+Bạn cũng có thể bật nút **Hẹn giờ ngủ** trực tiếp trên màn hình trình phát âm thanh bằng cách thêm nó qua **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Hành động trên màn hình chính**. Nhấn biểu tượng cấu hình ở góc trên bên phải của màn hình hẹn giờ ngủ để bật điều chỉnh chính xác theo từng phút.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể sử dụng Flacbox mà không có kết nối internet không?" closed="true" %}}
@@ -479,7 +479,7 @@ Nội dung ngoại tuyến nằm trong **Tệp cục bộ** và tiếp tục ho�
 {{% ls-details title="Flacbox có scrobble lên Last.fm không?" closed="true" %}}
 **Có — Flacbox hỗ trợ scrobbling Last.fm, vì vậy mỗi bài hát bạn phát sẽ tự động được ghi vào hồ sơ Last.fm của bạn.**<br><br>
 
-Kết nối tài khoản Last.fm từ phần **Kết nối → Dịch vụ khác**. Sau khi kết nối, tất cả thống kê phát lại được gửi đến Last.fm trong nền. Sau đó bạn có thể truy cập hồ sơ Last.fm để xem xu hướng nghe nhạc, nghệ sĩ hàng đầu hàng tuần và các đề xuất được cá nhân hóa.<br><br>
+Kết nối tài khoản Last.fm trong **Cài đặt → Last.fm**. Sau khi kết nối, tất cả thống kê phát lại được gửi đến Last.fm trong nền. Sau đó bạn có thể truy cập hồ sơ Last.fm để xem xu hướng nghe nhạc, nghệ sĩ hàng đầu hàng tuần và các đề xuất được cá nhân hóa.<br><br>
 
 [Đọc hướng dẫn thiết lập đầy đủ](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Kết nối tài khoản Last.fm từ phần **Kết nối → Dịch vụ khác
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tìm kiếm bài hát, album hoặc nghệ sĩ trong Flacbox?" closed="true" %}}
-**Nhấn biểu tượng kính lúp trong bất kỳ danh sách nào — Thư viện nhạc, Danh sách phát, Album, Nghệ sĩ, Thể loại hoặc bên trong thư mục — và nhập tên để lọc kết quả ngay lập tức.**<br><br>
+**Nhấn biểu tượng kính lúp trong bất kỳ danh sách nào — Thư viện, Danh sách phát, Album, Nghệ sĩ, Thể loại hoặc bên trong thư mục — và nhập tên để lọc kết quả ngay lập tức.**<br><br>
 
 Tìm kiếm là cục bộ và hoạt động hoàn toàn ngoại tuyến đối với cơ sở dữ liệu thư viện của bạn, vì vậy kết quả xuất hiện khi bạn nhập ngay cả trên mạng chậm. Bạn cũng có thể tìm kiếm bên trong một danh sách phát, album hoặc thư mục cụ thể để tìm một bài hát trong số hàng trăm bài. Các bài hát, album, nghệ sĩ, thể loại, nhạc sĩ và thư mục đều có thể tìm kiếm.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Tìm kiếm là cục bộ và hoạt động hoàn toàn ngoại tuyến đối
 {{% ls-details title="Flacbox có hoạt động với tai nghe Bluetooth, AirPods và DAC ngoài không?" closed="true" %}}
 **Có — Flacbox phát qua bất kỳ đầu ra âm thanh nào mà iPhone, iPad hoặc Mac có thể sử dụng: loa tích hợp, tai nghe có dây, thiết bị Bluetooth (AirPods, Beats, Sony, Bose, v.v.) và USB / Lightning DAC.**<br><br>
 
-Để đầu ra Hi-Res sang DAC ngoài, hãy chuyển codec âm thanh sang **FFmpeg** trong **Cài đặt → Trình phát âm thanh → Chung chung** và chọn **Tốc độ lấy mẫu đầu ra âm thanh** và số kênh phù hợp. Các nút điều khiển trên thân AirPods (phát / tạm dừng, tiếp theo / trước) hoạt động như mong đợi, và các nút trên màn hình khóa có thể được tùy chỉnh trong **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Nút điều khiển phát trên màn hình khóa**.
+Để đầu ra Hi-Res sang DAC ngoài, hãy chuyển bộ máy phát lại sang **Phổ quát** trong **Cài đặt → Trình phát âm thanh → Chung** và chọn **Tần số mẫu đầu ra âm thanh** và số kênh phù hợp. Các nút điều khiển trên thân AirPods (phát / tạm dừng, tiếp theo / trước) hoạt động như mong đợi, và các nút trên màn hình khóa có thể được tùy chỉnh trong **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Điều khiển phát lại trên màn hình khóa**.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sử dụng ổ đĩa USB hoặc thẻ SD với Flacbox trên iPhone hoặc iPad?" closed="true" %}}
-**Cắm ổ đĩa vào iPhone hoặc iPad qua adapter Lightning-to-USB hoặc USB-C, sau đó trong Flacbox mở Tệp cục bộ → Tệp trên iPhone này → Mở thư mục, điều hướng đến ổ đĩa và chọn thư mục nhạc.**<br><br>
+**Cắm ổ đĩa vào iPhone hoặc iPad qua adapter Lightning-to-USB hoặc USB-C, sau đó trong Flacbox mở Tệp cục bộ → Tệp trên iPhone này → Mở một thư mục, điều hướng đến ổ đĩa và chọn thư mục nhạc.**<br><br>
 
 Flacbox phát tệp trực tiếp từ ổ đĩa mà không sao chép chúng vào bộ nhớ trong, điều này hữu ích cho các thư viện lossless rất lớn. Bạn cũng có thể nhập bài hát vào thư viện nhạc hoặc thêm chúng vào danh sách phát theo cùng cách. Ứng dụng hỗ trợ **đầu đọc thẻ được Apple chứng nhận** và **iXpand Flash Drives** — đối với iXpand, cắm vào cổng Lightning và ổ đĩa tự động xuất hiện trong màn hình Kết nối. Xem hướng dẫn từng bước đầy đủ trong [Cách kết nối ổ đĩa USB với iPhone và nghe nhạc](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Tại sao nhạc đám mây của tôi không đồng bộ trong Flacbox?" closed="true" %}}
-**Hầu hết các vấn đề đồng bộ là do token xác thực hết hạn, ứng dụng chạy nền hoặc không có kết nối internet — mở Kết nối, ủy quyền lại dịch vụ, sau đó chạy đồng bộ thủ công từ Cài đặt → Thư viện → Đồng bộ hóa trực tuyến.**<br><br>
+**Hầu hết các vấn đề đồng bộ là do token xác thực hết hạn, ứng dụng chạy nền hoặc không có kết nối internet — mở Kết nối, ủy quyền lại dịch vụ, sau đó chạy đồng bộ thủ công từ Cài đặt → Thư viện → Quét lưu trữ đám mây.**<br><br>
 
-Đồng bộ trực tuyến chỉ chạy khi ứng dụng ở nền trước, vì vậy việc đồng bộ thư viện lớn có thể mất một lúc. Để tăng tốc, hãy giữ Flacbox mở, cắm thiết bị vào nguồn điện và bật **Cài đặt → Màn hình → Luôn hoạt động**. Đối với các thư viện rất lớn, hãy chạy đồng bộ trên phiên bản máy tính của ứng dụng và chuyển kết quả sang iOS bằng **Sao lưu và khôi phục**.
+Đồng bộ trực tuyến chỉ chạy khi ứng dụng ở nền trước, vì vậy việc đồng bộ thư viện lớn có thể mất một lúc. Để tăng tốc, hãy giữ Flacbox mở, cắm thiết bị vào nguồn điện và bật **Cài đặt → Cửa sổ → Ngăn chặn khóa màn hình**. Đối với các thư viện rất lớn, hãy chạy đồng bộ trên phiên bản máy tính của ứng dụng và chuyển kết quả sang iOS bằng **Sao lưu và khôi phục**.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để liên hệ với bộ phận hỗ trợ Flacbox?" closed="true" %}}

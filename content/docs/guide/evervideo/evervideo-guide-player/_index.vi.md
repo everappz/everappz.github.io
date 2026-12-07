@@ -2,7 +2,7 @@
 title: "Trình phát phương tiện"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Tìm hiểu cách sử dụng trình phát phương tiện Evervideo trên iPhone, iPad và Mac. Picture-in-Picture, giải mã phần cứng H.264 / HEVC, bộ chỉnh âm thanh và video, phụ đề chính và phụ, chọn track âm thanh và video, tỷ lệ và xoay video, tốc độ phát lại, hẹn giờ ngủ, AirPlay 2, Google Chromecast, luồng RTSP và trình phát nhỏ gọn luôn hiển thị trên màn hình."
+description: "Tìm hiểu cách sử dụng trình phát phương tiện Evervideo trên iPhone, iPad và Mac. Hình trong hình, giải mã phần cứng H.264 / HEVC, bộ chỉnh âm thanh và video, phụ đề nhúng và bên ngoài, chọn track âm thanh và video, tỷ lệ và xoay video, tốc độ phát lại, hẹn giờ ngủ, AirPlay 2, Google Chromecast, luồng RTSP và trình phát nhỏ gọn luôn hiển thị trên màn hình."
 keywords: [
   "hướng dẫn trình phát Evervideo", "cài đặt trình phát video", "bộ chỉnh Evervideo",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -54,16 +54,16 @@ Evervideo phát hầu hết mọi container và codec hiện đại thông qua c
 
 Nhấn nút lặp lại để chuyển đổi giữa các chế độ:
 
-- **Lặp lại tất cả** — phát vòng lặp mọi video trong hàng đợi.
-- **Lặp lại một** — chỉ lặp lại video hiện tại.
-- **Dừng lặp lại** — tạm dừng khi video hiện tại kết thúc.
-- **Không lặp lại** — phát hàng đợi một lần mà không lặp lại.
+- **Lặp lại: Tất cả** — phát vòng lặp mọi video trong hàng đợi.
+- **Lặp lại: Một** — chỉ lặp lại video hiện tại.
+- **Lặp lại: Dừng** — dừng phát khi hàng đợi kết thúc.
+- **Lặp lại: Đã vô hiệu hóa** — không video nào trong hàng đợi được lặp lại.
 
-Sử dụng nút **Phát ngẫu nhiên** để ngẫu nhiên hóa thứ tự video trong hàng đợi.
+Sử dụng nút **Xáo trộn** để ngẫu nhiên hóa thứ tự video trong hàng đợi.
 
-## Picture-in-Picture (PiP)
+## Hình trong hình (PiP)
 
-Trên iPhone và iPad, Evervideo hỗ trợ đầy đủ Picture-in-Picture (PiP). Nhấn biểu tượng PiP trên màn hình trình phát hoặc đơn giản chuyển Evervideo vào nền — video tiếp tục phát trong cửa sổ nổi phía trên tất cả các ứng dụng khác. Kéo cửa sổ nổi đến bất kỳ góc nào; chụm để thay đổi kích thước; nhấn một lần để hiển thị các điều khiển phát / dừng / bỏ qua cơ bản; nhấn nút mở rộng nhỏ để quay lại Evervideo đầy đủ.
+Trên iPhone và iPad, Evervideo hỗ trợ đầy đủ Hình trong hình (PiP). Nhấn biểu tượng PiP trên màn hình trình phát hoặc đơn giản chuyển Evervideo vào nền — video tiếp tục phát trong cửa sổ nổi phía trên tất cả các ứng dụng khác. Kéo cửa sổ nổi đến bất kỳ góc nào; chụm để thay đổi kích thước; nhấn một lần để hiển thị các điều khiển phát / dừng / bỏ qua cơ bản; nhấn nút mở rộng nhỏ để quay lại Evervideo đầy đủ.
 
 PiP hoạt động với mọi định dạng video Evervideo phát, bao gồm các tệp phát trực tuyến từ đám mây và luồng RTSP. PiP cũng tiếp tục chạy khi điện thoại bị khóa (tùy thuộc vào cài đặt Tự động khóa).
 
@@ -85,59 +85,59 @@ Trình phát nhỏ gọn là mini-player liên tục vẫn hiển thị ở đ�
 
 ## Luồng RTSP trực tiếp
 
-Evervideo có thể phát các nguồn RTSP trực tiếp — camera IP, camera chuông cửa, luồng IPTV, nguồn phát sóng và bất kỳ URL `rtsp://` nào. Thêm luồng như kết nối RTSP trong Tệp → Liên kết trực tuyến → Thêm liên kết, sau đó nhấn vào để bắt đầu xem. Luồng RTSP hoạt động trong Picture-in-Picture, trình phát nhỏ gọn và truyền qua AirPlay 2 và Chromecast giống như video thông thường.
+Evervideo có thể phát các nguồn RTSP trực tiếp — camera IP, camera chuông cửa, luồng IPTV, nguồn phát sóng và bất kỳ URL `rtsp://` nào. Thêm luồng như kết nối RTSP trong Tệp → Liên kết trực tuyến → Thêm liên kết, sau đó nhấn vào để bắt đầu xem. Luồng RTSP hoạt động trong Hình trong hình, trình phát nhỏ gọn và truyền qua AirPlay 2 và Chromecast giống như video thông thường.
 
 ## Chọn track âm thanh
 
-Đối với video có nhiều track âm thanh (bình luận, lồng tiếng ngôn ngữ thay thế, track của đạo diễn), nhấn nút Thêm hành động trên trình phát và chọn Track âm thanh — sau đó chọn track bạn muốn. Điều này rất cần thiết cho phim nước ngoài, tệp BDMV / MKV với nhiều bản lồng tiếng và nội dung giáo dục với track bình luận.
+Đối với video có nhiều track âm thanh (bình luận, lồng tiếng ngôn ngữ thay thế, track của đạo diễn), nhấn nút Cài đặt âm thanh và video trên trình phát, mở tab Âm thanh và chọn Rãnh âm thanh — sau đó chọn track bạn muốn. Điều này rất cần thiết cho phim nước ngoài, tệp BDMV / MKV với nhiều bản lồng tiếng và nội dung giáo dục với track bình luận.
 
 ## Chọn track video
 
-Một số tệp video bao gồm nhiều luồng video (Blu-ray đa góc, bản cắt thay thế). Chọn Track video từ menu Thêm hành động để chuyển đổi giữa chúng trong khi phát lại.
+Một số tệp video bao gồm nhiều luồng video (Blu-ray đa góc, bản cắt thay thế). Chọn Rãnh video trong Cài đặt âm thanh và video → Video để chuyển đổi giữa chúng trong khi phát lại.
 
 ## Phụ đề — Nội bộ và Bên ngoài
 
 Evervideo cung cấp cho bạn quyền kiểm soát chi tiết đối với phụ đề:
 
-- **Track phụ đề** — chọn từ các track được nhúng trong tệp.
-- **Tệp phụ đề bên ngoài** — tải tệp `.srt`, `.vtt`, `.ass` hoặc `.ssa` từ thiết bị, iCloud Drive hoặc bất kỳ dịch vụ đám mây đã kết nối nào.
+- **Rãnh phụ đề** — chọn từ các rãnh được nhúng trong tệp.
+- **Tệp phụ đề** — tải tệp `.srt`, `.vtt`, `.ass` hoặc `.ssa` từ thiết bị, iCloud Drive hoặc bất kỳ dịch vụ đám mây đã kết nối nào.
 - **Hiển thị Libass** — kiểu dáng ASS / SSA nâng cao (phông chữ, màu sắc, vị trí, hiệu ứng karaoke) được hiển thị chính xác nhờ libass được tích hợp.
-- **Chọn phông chữ** — chọn phông chữ tùy chỉnh cho track phụ đề chính và phông chữ riêng biệt cho phụ đề phụ. Phông chữ được tích hợp cùng với bất kỳ phông chữ nào được cài đặt trên thiết bị đều có sẵn.
+- **Kích thước phông chữ phụ đề** — chọn cỡ chữ dùng để hiển thị phụ đề.
 
-Bạn có thể cấu hình tất cả những điều này trong Cài đặt → Phụ đề trước khi phát lại, hoặc sử dụng Thêm hành động → Phụ đề từ trình phát để chuyển đổi trong khi phát.
+Bạn có thể cấu hình tất cả những điều này trong Cài đặt → Trình phát đa phương tiện → Phụ đề trước khi phát lại, hoặc sử dụng Cài đặt âm thanh và video → Phụ đề từ trình phát để chuyển đổi trong khi phát.
 
-## Bộ chỉnh âm thanh
+## Bộ cân bằng âm thanh
 
-Evervideo bao gồm bộ chỉnh âm thanh đầy đủ để điều chỉnh âm thanh video cho tai nghe, loa hoặc hệ thống hi-fi của bạn. Nhấn biểu tượng bộ chỉnh trên thanh âm lượng (hoặc hành động Bộ chỉnh âm thanh trong menu Thêm hành động của trình phát), bật bộ chỉnh với công tắc ở góc trên bên phải, và chọn preset hoặc kéo thanh trượt để tạo preset của riêng bạn. Các preset tùy chỉnh có thể được xuất và nhập để chia sẻ chúng trên các thiết bị hoặc sao lưu.
+Evervideo bao gồm bộ cân bằng âm thanh đầy đủ để điều chỉnh âm thanh video cho tai nghe, loa hoặc hệ thống hi-fi của bạn. Nhấn biểu tượng bộ cân bằng trên thanh âm lượng (hoặc Cài đặt âm thanh và video → Âm thanh → Bộ cân bằng âm thanh), bật bộ chỉnh với công tắc ở góc trên bên phải, và chọn cài đặt sẵn hoặc kéo thanh trượt để tạo cài đặt sẵn của riêng bạn. Các cài đặt sẵn tùy chỉnh có thể được xuất và nhập để chia sẻ chúng trên các thiết bị hoặc sao lưu.
 
-## Bộ chỉnh video
+## Bộ cân bằng video
 
-Để điều chỉnh hình ảnh, Evervideo cung cấp bộ chỉnh video chuyên dụng — điều chỉnh độ sáng, độ tương phản, độ bão hòa và sắc độ trong thời gian thực trong khi phát lại. Giống như bộ chỉnh âm thanh, các preset video tùy chỉnh có thể được xuất và nhập để chia sẻ hoặc sao lưu. Sử dụng nó để làm sáng cảnh tối trong ngày nắng, tăng độ bão hòa trên nội dung phai màu, hoặc làm ấm màu sắc lạnh.
+Để điều chỉnh hình ảnh, Evervideo cung cấp bộ cân bằng video chuyên dụng — điều chỉnh độ sáng, độ tương phản, độ bão hòa và sắc độ trong thời gian thực trong khi phát lại. Giống như bộ cân bằng âm thanh, các cài đặt sẵn video tùy chỉnh có thể được xuất và nhập để chia sẻ hoặc sao lưu. Sử dụng nó để làm sáng cảnh tối trong ngày nắng, tăng độ bão hòa trên nội dung phai màu, hoặc làm ấm màu sắc lạnh.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Bộ chỉnh video Evervideo" image="/docs/guide/evervideo/img/evervideo-video-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Bộ cân bằng video Evervideo" image="/docs/guide/evervideo/img/evervideo-video-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Chế độ tỷ lệ video
 
 Chọn cách video lấp đầy màn hình:
 
-- **Vừa vặn** — giữ nguyên tỷ lệ khung hình gốc; thanh đen nơi cần thiết.
-- **Lấp đầy** — lấp đầy toàn bộ màn hình, cắt video nếu cần.
-- **Kéo giãn** — kéo giãn video để lấp đầy màn hình, biến dạng nếu cần.
-- **Gốc** — giữ độ phân giải gốc 1:1.
+- **Vừa với màn hình** — giữ nguyên tỷ lệ khung hình gốc; thanh đen nơi cần thiết.
+- **Lấp đầy màn hình** — lấp đầy toàn bộ màn hình, cắt video nếu cần.
+- **Kéo giãn để lấp đầy** — kéo giãn video để lấp đầy màn hình, biến dạng nếu cần.
+- **Bản gốc** — giữ độ phân giải gốc 1:1.
 
 ## Xoay video
 
-Đối với video được quay sai hướng, chọn **Thêm hành động → Xoay** và chọn **0°**, **90°**, **180°** hoặc **270°** để xoay hình ảnh mà không cần rời trình phát.
+Đối với video được quay sai hướng, chọn **Cài đặt âm thanh và video → Video → Chế độ xoay video** và chọn **0°**, **90°**, **180°** hoặc **270°** để xoay hình ảnh mà không cần rời trình phát.
 
 ## Giải mã phần cứng (H.264 và HEVC)
 
-Trong Cài đặt → Trình phát → Video, bạn có thể bật / tắt Giải mã phần cứng H.264 và Giải mã phần cứng H.265 (HEVC) độc lập. Giải mã phần cứng nhanh hơn, tiêu thụ ít pin hơn và chạy mát hơn — nhưng trong những trường hợp hiếm hoi (tệp bị hỏng, hồ sơ kỳ lạ) bạn có thể cần tắt giải mã phần cứng và quay lại giải mã phần mềm FFmpeg. Evervideo cho phép bạn thực hiện điều đó từng tệp từ menu Thêm hành động của trình phát.
+Evervideo giải mã H.264 và HEVC bằng phần cứng trên các thiết bị được hỗ trợ và dùng giải mã phần mềm FFmpeg cho mọi định dạng khác. Giải mã phần cứng nhanh hơn, tiêu thụ ít pin hơn và chạy mát hơn. Không có cài đặt nào để chuyển đổi — Evervideo tự động chọn bộ giải mã dựa trên tệp và thiết bị.
 
 ## Cổng nhìn VR 360°
 
-Evervideo bao gồm cổng nhìn VR / 360° cho các tệp video cầu. Khi phát video 360°, bạn có thể kéo để nhìn xung quanh, chụm để thu phóng và Evervideo sẽ làm cong quá trình hiển thị trong thời gian thực.
+Để xem video cầu 360°, mở **Cài đặt âm thanh và video → Video → Chế độ hiển thị video** trên trình phát và chọn **Chế độ VR** — xoay thiết bị sẽ thay đổi góc nhìn. Chọn **Chế độ VR Box** để chia đôi màn hình cho kính VR, hoặc **Chế độ tiêu chuẩn** để quay lại chế độ xem phẳng thông thường. Tùy chọn tương tự cũng có trong **Cài đặt → Trình phát đa phương tiện → Video**.
 
 ## Tốc độ phát lại
 
@@ -157,7 +157,7 @@ Nhấn điều khiển Tốc độ trên thanh công cụ trình phát để tha
 
 ## Hẹn giờ ngủ
 
-Mở Cài đặt → Trình phát → Hẹn giờ ngủ, bật nó và chọn thời gian bạn muốn phát lại tiếp tục trước khi tự động dừng. Bạn cũng có thể thêm nút Hẹn giờ ngủ trực tiếp vào màn hình trình phát chính qua Cài đặt → Trình phát → Cá nhân hóa → Hành động màn hình chính.
+Mở Cài đặt → Trình phát đa phương tiện → Hẹn giờ ngủ, bật nó và chọn thời gian bạn muốn phát lại tiếp tục trước khi tự động dừng. Bạn cũng có thể thêm nút Hẹn giờ ngủ trực tiếp vào màn hình trình phát chính qua Cài đặt → Trình phát đa phương tiện → Cá nhân hóa → Hành động trên màn hình chính.
 
 ## Dấu trang trình phát
 
@@ -167,20 +167,15 @@ Lưu vị trí của bạn trong các video dài — bài giảng, sách nói-tr
 
 Nhấn nút **Thêm hành động «...»** trên trình phát để truy cập các chức năng bổ sung.
 
-- **Tiếp tục phát** — tiếp tục hàng đợi từ vị trí cuối cùng.
+- **Tiếp tục phát lại** — tiếp tục hàng đợi từ vị trí cuối cùng.
 - **Tìm kiếm** — tìm video cụ thể trong hàng đợi.
-- **Đánh dấu trang** — xem và chuyển đến các dấu trang.
+- **Dấu trang** — xem và chuyển đến các dấu trang.
 - **Tốc độ** — điều chỉnh tốc độ phát lại.
 - **Gần đây** — các video đã phát gần đây.
 - **Yêu thích** — các video yêu thích.
-- **Bộ chỉnh âm thanh** — kích hoạt bộ chỉnh âm thanh.
-- **Bộ chỉnh video** — kích hoạt bộ chỉnh video.
-- **Track âm thanh** — chọn luồng âm thanh.
-- **Track video** — chọn luồng video.
-- **Phụ đề** — track chính / phụ, tệp bên ngoài, phông chữ.
-- **Xoay** — xoay hình ảnh 0° / 90° / 180° / 270°.
-- **Chế độ tỷ lệ** — Vừa vặn / Lấp đầy / Kéo giãn / Gốc.
-- **Picture-in-Picture** — vào chế độ PiP.
+- **Bộ cân bằng âm thanh** — kích hoạt bộ cân bằng âm thanh.
+- **Cài đặt âm thanh và video** — mặc định là một nút trên màn hình trình phát chính (nút này chuyển vào Thêm hành động nếu bạn xóa nó khỏi màn hình chính). Các tab **Video**, **Âm thanh**, **Phụ đề**, **Thiết bị** và **Chung** của nó chứa bộ cân bằng video, lựa chọn rãnh âm thanh / video / phụ đề, tệp phụ đề và kích thước phông chữ, chế độ xoay video và chế độ co giãn video.
+- **Kích hoạt Chế độ Hình trong Hình** — vào chế độ PiP.
 - **AirPlay** / **Chromecast** — gửi đến thiết bị.
 - **Hẹn giờ ngủ** — đặt bộ hẹn giờ để dừng phát lại.
 - **Lưu hàng đợi thành danh sách phát** — lưu hàng đợi hiện tại như danh sách phát mới.
@@ -196,18 +191,18 @@ Nhấn nút **Thêm hành động «...»** trên trình phát để truy cập 
 
 Cây cài đặt trình phát đầy đủ được ghi lại trong [hướng dẫn Cài đặt](/docs/guide/evervideo/evervideo-guide-settings/). Các phần được sử dụng nhiều nhất:
 
-- **Chung chung** — Chế độ lặp lại, Chế độ phát ngẫu nhiên, Lưu trạng thái trình phát, Lưu vị trí phát lại, Khoảng thời gian bỏ qua.
-- **Video** — Giải mã phần cứng H.264 / HEVC, bộ chỉnh video, chế độ tỷ lệ, xoay, chế độ hiển thị, FPS ưu tiên, định dạng pixel ưu tiên, cổng nhìn VR.
-- **Âm thanh** — Bộ chỉnh âm thanh, tần số lấy mẫu, kênh, thời lượng bộ đệm IO, chế độ hỗn hợp.
-- **Phụ đề** — Track chính / phụ, chọn tệp bên ngoài, phông chữ, phông chữ phụ.
+- **Chung** — Lặp lại, Xáo trộn, Đang tải tệp, Lưu vị trí phát lại, Lưu hàng đợi phát lại.
+- **Video** — Rãnh video, bộ cân bằng video, chế độ co giãn video, chế độ xoay video, chế độ hiển thị video, số khung hình/giây ưu tiên.
+- **Âm thanh** — Bộ cân bằng âm thanh, tần số lấy mẫu, kênh, thời lượng bộ đệm IO, chế độ hỗn hợp.
+- **Phụ đề** — Rãnh phụ đề, tệp phụ đề, kích thước phông chữ phụ đề.
 - **Thiết bị** (iOS) — AirPlay / Chromecast.
-- **Cá nhân hóa** — Kiểu bố cục trình phát (Tối giản / Dưới / Cổ điển / Cổ điển), hành động màn hình chính, điều khiển màn hình khóa.
+- **Cá nhân hóa** — Kiểu màn hình trình phát đa phương tiện (Kiểu căn lề trên / Kiểu canh giữa / Kiểu căn dưới cùng / Phong cách tối giản), hành động trên màn hình chính, điều khiển phát lại trên màn hình khóa, tua tới / tua lùi.
 - **Bộ nhớ đệm phát lại** — Bộ nhớ đệm đĩa để phát trực tuyến mượt hơn.
 - **Hẹn giờ ngủ** — Dừng tự động.
 
 ## Khả năng tiếp cận
 
-Evervideo hoàn toàn có thể tiếp cận với VoiceOver. Mọi thành phần đều có nhãn và mô tả được thiết kế tốt. Khi VoiceOver hoạt động, ứng dụng chuyển sang Chế độ văn bản để chỉ hiển thị các yếu tố có ý nghĩa — cải thiện tốc độ điều hướng và sự rõ ràng. Bạn cũng có thể kích hoạt Chế độ văn bản trong Cài đặt → Khả năng tiếp cận → Chế độ văn bản.
+Evervideo hoàn toàn có thể tiếp cận với VoiceOver. Mọi thành phần đều có nhãn và mô tả được thiết kế tốt. Khi VoiceOver hoạt động, ứng dụng chuyển sang Chế độ văn bản để chỉ hiển thị các yếu tố có ý nghĩa — cải thiện tốc độ điều hướng và sự rõ ràng. Bạn cũng có thể kích hoạt Chế độ văn bản trong Cài đặt → Trợ năng → Chế độ văn bản.
 
 ### Điều chỉnh thanh trượt với VoiceOver
 

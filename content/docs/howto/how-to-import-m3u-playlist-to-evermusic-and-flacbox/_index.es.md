@@ -12,7 +12,7 @@ readingTime: 3
 
 **Resumen:** Evermusic y Flacbox admiten la importación de archivos de listas de reproducción M3U, M3U8 y CUE desde almacenamiento en la nube, archivos locales de la aplicación o tu dispositivo. Ve a Listas de reproducción > Más > Importar lista de reproducción, selecciona una fuente, elige tu archivo y la aplicación creará tu lista de reproducción automáticamente.
 
-M3U, que significa MP3 URL o Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, es un formato de archivo de computadora utilizado para listas de reproducción multimedia. Uno de sus usos principales es crear archivos de listas de reproducción de una sola entrada que apuntan a transmisiones en Internet. Estos archivos ofrecen acceso conveniente al contenido de streaming y se utilizan comúnmente para descargas, correo electrónico y escuchar radio por Internet.
+M3U, que significa MP3 URL o Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, es un formato de archivo de ordenador utilizado para listas de reproducción multimedia. Uno de sus usos principales es crear archivos de listas de reproducción de una sola entrada que apuntan a transmisiones en Internet. Estos archivos ofrecen acceso conveniente al contenido de streaming y se utilizan comúnmente para descargas, correo electrónico y escuchar radio por Internet.
 
 A pesar de su uso generalizado, no existe una especificación formal para el formato M3U; se ha convertido en un estándar de facto. Un archivo M3U es esencialmente un archivo de texto plano que especifica las ubicaciones de uno o más archivos multimedia. Dependiendo de la codificación, se guarda con la extensión "m3u" o "m3u8". Cada entrada en el archivo especifica la ubicación de un archivo multimedia, que puede ser una ruta local absoluta, una ruta local relativa a la ubicación del archivo M3U o una URL. Las entradas están separadas por saltos de línea, y algunos dispositivos requieren saltos de línea representados como CR LF.
 
@@ -80,7 +80,7 @@ Sin embargo, si deseas importar una lista de reproducción ubicada en tu disposi
 
 Debido a las políticas de seguridad, la aplicación solo puede acceder al archivo que selecciones usando el selector de archivos del sistema. Sin embargo, el archivo de la lista de reproducción puede incluir enlaces a otros archivos multimedia en tu dispositivo. Para importar una lista de reproducción desde tu dispositivo, debes seleccionar una carpeta que contenga tanto el archivo de la lista de reproducción como todos los archivos multimedia vinculados a ella. En este caso, la aplicación escaneará la carpeta seleccionada, encontrará el archivo de la lista de reproducción, construirá la lista de pistas y la importará a la biblioteca de música.
 
-Además, puedes importar múltiples listas de reproducción a la vez tocando el botón "Más acciones" y seleccionando "Importar listas de reproducción desde una carpeta". La aplicación escaneará el contenido de la carpeta, encontrará los archivos de listas de reproducción compatibles y los importará a la biblioteca.
+Además, puedes importar múltiples listas de reproducción a la vez tocando el botón "Más acciones", seleccionando "Importar lista de reproducción" y eligiendo varios archivos de listas de reproducción. La aplicación importará entonces todas las listas seleccionadas a la biblioteca.
 
 ## Preguntas frecuentes
 
@@ -97,7 +97,7 @@ El archivo de la lista de reproducción debe contener rutas correctas a tus arch
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo importar múltiples listas de reproducción a la vez?" closed="true" %}}
-Sí. Usa el botón Más acciones y selecciona "Importar listas de reproducción desde una carpeta". La aplicación escanea la carpeta en busca de todos los archivos de listas de reproducción compatibles y los importa en un solo paso.
+Sí. Usa el botón Más acciones, selecciona "Importar lista de reproducción" y elige varios archivos de listas de reproducción. La aplicación los importa todos en un solo paso.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Necesito crear las listas de reproducción manualmente?" closed="true" %}}

@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic ofrece una interfaz de usuario intuitiva que se asemeja mucho a la aplicación de Música nativa. Lo que lo diferencia de muchas aplicaciones de música populares es su gestor de archivos integrado, que da a los usuarios el poder de editar archivos de audio y transferirlos sin problemas hacia y desde el almacenamiento en la nube.
 
-La funcionalidad de Evermusic está cuidadosamente dividida en dos componentes distintos: la Biblioteca de Música, accesible cómodamente a través de las pestañas "Biblioteca de Música" y "Listas de reproducción", y la sección de Archivos, que se encuentra bajo las pestañas "Conexiones" y "Archivos locales".
+La funcionalidad de Evermusic está cuidadosamente dividida en dos componentes distintos: la Biblioteca de Música, accesible cómodamente a través de las pestañas "Biblioteca" y "Listas de reproducción", y la sección de Archivos, que se encuentra bajo las pestañas "Conexiones" y "Archivos locales".
 
 ## Secciones
 
@@ -28,23 +28,23 @@ Ya sea que uses un iPhone, iPad o modo compacto en un Mac, todas las funciones d
   {{< ls-card title="" subtitle="Barra lateral izquierda de Evermusic en iPad y Mac" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-left-sidebar.webp" >}}
 {{< /cards >}}
 
-**Conexiones:** Puedes conectar sin esfuerzo servicios de almacenamiento en la nube como Google Drive, MEGA, OneDrive y Dropbox, así como tu computadora y NAS personal en esta pantalla.
+**Conexiones:** Puedes conectar sin esfuerzo servicios de almacenamiento en la nube como Google Drive, MEGA, OneDrive y Dropbox, así como tu ordenador y NAS personal en esta pantalla.
 
 **Listas de reproducción:** Gestiona todas tus listas de reproducción aquí, donde puedes crear, editar, eliminar, cambiar el orden de las canciones, activar el modo sin conexión y añadir canciones a la cola del reproductor.
 
 **Biblioteca:** Esta sección muestra ordenadamente todas las pistas disponibles, agrupadas por Artista, Género y Álbum. Puedes añadir canciones manual o automáticamente a tu biblioteca de música, e incluye pistas de iPod y música descargada.
 
-**Archivos locales:** Localiza y supervisa sin esfuerzo tus archivos descargados, con control sobre la cola de transferencia. Puedes editar estos archivos locales usando una variedad de acciones de gestión de archivos. Para acceder a la cola de transferencia, toca el ícono de flechas giratorias que se encuentra en la esquina superior izquierda de la pantalla "Archivos locales".
+**Archivos locales:** Localiza y supervisa sin esfuerzo tus archivos descargados, con control sobre la cola de transferencia. Puedes editar estos archivos locales usando una variedad de acciones de gestión de archivos. Para acceder a la cola de transferencia, toca el icono de flechas giratorias que se encuentra en la esquina superior izquierda de la pantalla "Archivos locales".
 
 La sección de archivos locales se divide en dos categorías: "Archivos en esta aplicación", que muestra archivos locales dentro del directorio de Documentos de la aplicación, y "Archivos en este iPad/iPhone/Mac", que muestra archivos locales ubicados en el dispositivo pero fuera del directorio de Documentos de la aplicación.
 
 **Ajustes:** Modifica la configuración de la aplicación, incluyendo opciones populares como reproducción con crossfade, sincronización de biblioteca de música, caché del reproductor, caché de portada de álbum, interfaz de usuario y localización.
 
-**Acceso rápido:** Navega sin problemas a tus pistas y archivos favoritos y reproducidos recientemente. Para usuarios de Mac e iPad hay una sección dedicada disponible, mientras que los usuarios de iPhone pueden encontrarlos cómodamente en las secciones "Archivos locales", "Conexiones" y "Biblioteca de música" en la parte superior de la pantalla.
+**Acceso rápido:** Navega sin problemas a tus pistas y archivos favoritos y reproducidos recientemente. Para usuarios de Mac e iPad hay una sección dedicada disponible, mientras que los usuarios de iPhone pueden encontrarlos cómodamente en las secciones "Archivos locales", "Conexiones" y "Biblioteca" en la parte superior de la pantalla.
 
 ## Mini reproductor en iPhone
 
-Activa un reproductor a pantalla completa tocando el ícono del mini reproductor y usando un gesto de deslizamiento hacia abajo para ocultarlo. En iPad y Mac, la pantalla del mini reproductor está ubicada en la parte superior de la pantalla y se puede ocultar al abrir el reproductor a pantalla completa desde el menú principal.
+Activa un reproductor a pantalla completa tocando el icono del mini reproductor y usando un gesto de deslizamiento hacia abajo para ocultarlo. En iPad y Mac, la pantalla del mini reproductor está ubicada en la parte superior de la pantalla y se puede ocultar al abrir el reproductor a pantalla completa desde el menú principal.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barra de pestañas del iPhone" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-bottom-tabbar.webp" >}}
@@ -74,7 +74,7 @@ Puedes revelar u ocultar fácilmente esta barra de herramientas con un simple ge
 - **Buscar:** Inicia una búsqueda dentro del contexto actual.
 - **Continuar reproducción:** Evermusic ofrece una función "Continuar reproducción" fluida, diseñada para restaurar sin esfuerzo el estado del reproductor de audio para el directorio, álbum, artista o lista de reproducción actual desde la última posición guardada. Esta funcionalidad está disponible si está activada en la configuración de la aplicación.
 - **Reproducir todo:** Añade fácilmente todas las pistas de la página actual a la cola del reproductor de audio, manteniendo el orden de clasificación actual.
-- **Reproducción aleatoria:** Añade todas las pistas de la página actual a la cola del reproductor de audio, mezclándolas antes de añadirlas para una experiencia de escucha deliciosa.
+- **Reproducir todo en orden aleatorio:** Añade todas las pistas de la página actual a la cola del reproductor de audio, mezclándolas antes de añadirlas para una experiencia de escucha deliciosa.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barra de herramientas superior con Buscar, Reproducir todo y Reproducción aleatoria" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,9 +106,9 @@ Nuestra app es completamente accesible con tecnología VoiceOver, lo que garanti
 ### Para ajustar la posición de la pista en una lista de reproducción con VoiceOver
 
 1. Abre una lista de reproducción y toca el botón "Más".
-2. Selecciona "Cambiar orden de canciones." La vista cambiará al modo de edición.
-3. Toca el ícono indicador de reordenación cerca del título de la pista para darle enfoque.
-4. Toca dos veces rápidamente el ícono indicador de reordenación. En el segundo toque, no sueltes el dedo — mantenlo hasta que escuches un sonido que indica que la celda está lista para moverse.
+2. Selecciona "Cambiar el orden de las canciones." La vista cambiará al modo de edición.
+3. Toca el icono indicador de reordenación cerca del título de la pista para darle enfoque.
+4. Toca dos veces rápidamente el icono indicador de reordenación. En el segundo toque, no sueltes el dedo — mantenlo hasta que escuches un sonido que indica que la celda está lista para moverse.
 5. Ahora puedes mover la celda a una nueva posición.
 
 Otros componentes funcionan como se espera, usando patrones de VoiceOver proporcionados por el sistema.
@@ -130,7 +130,7 @@ Los cuatro widgets están disponibles en tamaños Pequeño, Mediano y Grande par
 
 ### Añadir un widget en iPhone (Pantalla de inicio)
 
-1. Toca y mantén cualquier área vacía en la Pantalla de inicio hasta que los íconos comiencen a agitarse.
+1. Toca y mantén cualquier área vacía en la Pantalla de inicio hasta que los iconos comiencen a agitarse.
 2. Toca el botón **+** (Editar) en la esquina superior izquierda, luego toca **Añadir Widget**.
 3. Busca **Evermusic** (o **Evermusic Pro**) y tócalo.
 4. Desliza hacia la izquierda/derecha para elegir entre "Reproduciendo ahora", "Favoritos", "Letras" o "Reproducido recientemente", luego elige un tamaño (Pequeño / Mediano / Grande).
@@ -146,7 +146,7 @@ Los cuatro widgets están disponibles en tamaños Pequeño, Mediano y Grande par
 
 El iPad admite tanto widgets de Vista de hoy como widgets de Pantalla de inicio:
 
-1. Toca y mantén la Pantalla de inicio hasta que los íconos se agiten.
+1. Toca y mantén la Pantalla de inicio hasta que los iconos se agiten.
 2. Toca **+** en la esquina superior → busca **Evermusic** → elige un widget y tamaño → **Añadir Widget**.
 
 En iPadOS 15+ también puedes apilar múltiples widgets de Evermusic verticalmente para deslizarte entre "Reproduciendo ahora", "Favoritos" y "Reproducido recientemente" en el mismo espacio.
@@ -163,7 +163,7 @@ A partir de **iOS 17**, CarPlay admite widgets compatibles de Pantalla de bloque
 
 1. En tu iPhone, añade el widget de Evermusic a un **diseño de Pantalla de bloqueo** (Personalizar → Pantalla de bloqueo → espacio de widget → Evermusic) como se describe arriba. La misma instancia de widget se refleja en CarPlay.
 2. Conecta tu iPhone a tu automóvil mediante USB o CarPlay inalámbrico.
-3. En la pantalla de CarPlay, toca el ícono del **Panel** (la cuadrícula de cuatro mosaicos) en la esquina inferior izquierda.
+3. En la pantalla de CarPlay, toca el icono del **Panel** (la cuadrícula de cuatro mosaicos) en la esquina inferior izquierda.
 4. Toca y mantén cualquiera de los mosaicos del panel para entrar en el modo de edición, luego toca **+** en el mosaico que quieras cambiar.
 5. Elige **Evermusic** de la lista de widgets de CarPlay disponibles y selecciona "Reproduciendo ahora", "Favoritos", "Letras" o "Reproducido recientemente".
 6. Toca **Hecho** — el widget permanece fijado en el panel para cada sesión futura de CarPlay.
@@ -187,7 +187,7 @@ La interfaz de CarPlay refleja las partes más usadas de tu biblioteca en un dis
 - **Archivos locales** — carpetas en el directorio de Documentos de la app y tus Carpetas sin conexión.
 - **Conexiones** — tus cuentas de nube conectadas para que puedas elegir una canción directamente desde Google Drive, Dropbox, iCloud Drive, MEGA, Synology u otra fuente mientras estás estacionado.
 
-Cada pista se reproduce a través del motor de audio completo de Evermusic — incluyendo el **ecualizador de 10 bandas**, **crossfade**, **reproducción sin interrupciones**, **audio espacial** y **control de velocidad de reproducción** — por lo que la música que escuchas en el automóvil suena igual que en tu teléfono, sin configuración adicional.
+Cada pista se reproduce a través del motor de audio completo de Evermusic — incluyendo el **ecualizador de 10 bandas**, **crossfade**, **reproducción sin pausas**, **audio espacial** y **control de velocidad de reproducción** — por lo que la música que escuchas en el automóvil suena igual que en tu teléfono, sin configuración adicional.
 
 ### Plantilla "Reproduciendo ahora"
 
@@ -197,11 +197,11 @@ La plantilla estándar de CarPlay **Reproduciendo ahora** te brinda los controle
 
 CarPlay está diseñado para mantener tu atención en la carretera — y Evermusic sigue los mismos principios. Usa estos hábitos para mantenerte seguro:
 
-- **Crea listas de reproducción en casa por adelantado.** Explorar docenas de álbumes en la carretera es una distracción. Haz algunas listas de reproducción "de conducción" con anticipación y activa el **modo sin conexión** en cada una para que se reproduzcan incluso sin señal celular en túneles y áreas rurales.
-- **Activa "Pausar reproducción al conectar"** en **Ajustes → CarPlay → Pausar reproducción al conectar**. Esto detiene Evermusic en el momento en que se conecta CarPlay para que no tengas un estallido repentino de volumen desde los niveles de auriculares.
+- **Crea listas de reproducción en casa por adelantado.** Explorar docenas de álbumes en la carretera es una distracción. Haz algunas listas de reproducción "de conducción" con anticipación y activa el **modo sin conexión** en cada una para que se reproduzcan incluso sin cobertura móvil en túneles y áreas rurales.
+- **Mantén "Reanudar al conectar un dispositivo" desactivado** en **Ajustes → Reproductor de audio → General** (está desactivado de forma predeterminada). Así Evermusic no reanuda la reproducción automáticamente en el momento en que se conecta CarPlay, para que no tengas un estallido repentino de volumen desde los niveles de auriculares.
 - **Usa control de voz.** Presiona el **botón de comando de voz** en tu volante o di *"Oye Siri, reproduce mi lista de reproducción de conducción en Evermusic"* — el soporte de Siri Intents significa que puedes iniciar la reproducción, saltar pistas y ajustar el volumen sin tocar la pantalla.
 - **Fija un widget "Reproduciendo ahora" en el panel de CarPlay** (consulta la sección anterior) para que no tengas que abrir la app completa para pausar o saltar — la mayoría de las acciones están a un toque desde el panel.
-- **Reduce la velocidad del lector de metadatos.** Si estás usando datos móviles con una biblioteca grande, establece **Ajustes → Biblioteca de música → Lectura de metadatos** en **Canción actual** para que la app no realice miles de solicitudes en la nube en segundo plano mientras conduces.
+- **Reduce la velocidad del lector de metadatos.** Si estás usando datos móviles con una biblioteca grande, establece **Ajustes → Biblioteca → Análisis de metadatos → Modo de lectura** en **Canción actual** para que la app no realice miles de solicitudes en la nube en segundo plano mientras conduces.
 - **Desactiva imágenes en CarPlay** cuando tu biblioteca sea grande. **Ajustes → CarPlay → Mostrar imágenes → Desactivado** mantiene las listas ágiles en unidades principales más lentas y reduce el desorden visual.
 - **No leas el widget de Letras mientras conduces.** Es seguro en un semáforo en rojo o con un pasajero, pero de lo contrario mantén tu atención en la carretera y escucha en cambio.
 

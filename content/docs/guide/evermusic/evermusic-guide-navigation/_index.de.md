@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic bietet eine intuitive Benutzeroberfläche, die der nativen Musik-App stark ähnelt. Was es von vielen populären Musik-Apps unterscheidet, ist der integrierte Dateimanager, der Benutzern die Möglichkeit gibt, Audiodateien zu bearbeiten und sie nahtlos in und aus dem Cloud-Speicher zu übertragen.
 
-Die Funktionalität von Evermusic ist durchdacht in zwei verschiedene Bereiche unterteilt: die Musikbibliothek, die bequem über die Registerkarten "Musikbibliothek" und "Wiedergabelisten" zugänglich ist, und den Dateienbereich, der unter den Registerkarten "Verbindungen" und "Lokale Dateien" zu finden ist.
+Die Funktionalität von Evermusic ist durchdacht in zwei verschiedene Bereiche unterteilt: die Musikbibliothek, die bequem über die Registerkarten "Bibliothek" und "Wiedergabelisten" zugänglich ist, und den Dateienbereich, der unter den Registerkarten "Verbindungen" und "Lokale Dateien" zu finden ist.
 
 ## Bereiche
 
@@ -40,7 +40,7 @@ Der Bereich "Lokale Dateien" ist in zwei Kategorien unterteilt: "Dateien in dies
 
 **Einstellungen:** Ändere die Anwendungseinstellungen, einschließlich beliebter Optionen wie Crossfade-Wiedergabe, Musikbibliothek-Synchronisation, Player-Cache, Album-Artwork-Cache, Benutzeroberfläche und Lokalisierung.
 
-**Schnellzugriff:** Navigiere nahtlos zu deinen Lieblings- und zuletzt gespielten Titeln und Dateien. Für Mac- und iPad-Benutzer ist ein eigener Bereich verfügbar, während iPhone-Benutzer sie bequem in den Bereichen "Lokale Dateien", "Verbindungen" und "Musikbibliothek" oben am Bildschirm finden.
+**Schnellzugriff:** Navigiere nahtlos zu deinen Lieblings- und zuletzt gespielten Titeln und Dateien. Für Mac- und iPad-Benutzer ist ein eigener Bereich verfügbar, während iPhone-Benutzer sie bequem in den Bereichen "Lokale Dateien", "Verbindungen" und "Bibliothek" oben am Bildschirm finden.
 
 ## Mini-Player auf iPhone
 
@@ -73,8 +73,8 @@ Du kannst diese Symbolleiste ganz einfach mit einer Wisch-nach-unten-Geste ein- 
 
 - **Suchen:** Starte eine Suche im aktuellen Kontext.
 - **Wiedergabe fortsetzen:** Evermusic bietet eine nahtlose Funktion "Wiedergabe fortsetzen", die den Zustand des Audioplayers für das aktuelle Verzeichnis, Album, Künstler oder die Wiedergabeliste aus der zuletzt gespeicherten Position mühelos wiederherstellt. Diese Funktionalität ist verfügbar, wenn sie in den Anwendungseinstellungen aktiviert ist.
-- **Alles abspielen:** Füge alle Titel von der aktuellen Seite einfach zur Audioplayer-Warteschlange hinzu, wobei die aktuelle Sortierreihenfolge beibehalten wird.
-- **Alles zufällig abspielen:** Füge alle Titel von der aktuellen Seite zur Audioplayer-Warteschlange hinzu, wobei sie vor dem Hinzufügen für ein abwechslungsreiches Hörerlebnis zufällig geordnet werden.
+- **Alle wiedergeben:** Füge alle Titel von der aktuellen Seite einfach zur Audioplayer-Warteschlange hinzu, wobei die aktuelle Sortierreihenfolge beibehalten wird.
+- **Alle zufällig wiedergeben:** Füge alle Titel von der aktuellen Seite zur Audioplayer-Warteschlange hinzu, wobei sie vor dem Hinzufügen für ein abwechslungsreiches Hörerlebnis zufällig geordnet werden.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obere Symbolleiste mit Suchen, Alles abspielen und Alles zufällig abspielen" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ Unsere App ist vollständig mit VoiceOver-Technologie barrierefrei zugänglich, 
 ### Zum Anpassen der Titelposition in einer Wiedergabeliste mit VoiceOver
 
 1. Öffne eine Wiedergabeliste und tippe auf die Schaltfläche "Mehr".
-2. Wähle "Reihenfolge der Songs ändern." Die Ansicht wechselt in den Bearbeitungsmodus.
+2. Wähle "Reihenfolge der Lieder ändern." Die Ansicht wechselt in den Bearbeitungsmodus.
 3. Tippe auf das Symbol der Sortieranzeige neben dem Titelnamen, um den Fokus darauf zu legen.
 4. Doppeltippe schnell auf das Symbol der Sortieranzeige. Beim zweiten Tippen lasse deinen Finger nicht los — halte ihn gedrückt, bis du einen Ton hörst, der anzeigt, dass die Zelle bereit zum Verschieben ist.
 5. Jetzt kannst du die Zelle an eine neue Position verschieben.
@@ -187,21 +187,21 @@ Die CarPlay-Oberfläche spiegelt die meistgenutzten Teile deiner Bibliothek in e
 - **Lokale Dateien** — Ordner im Dokumentenverzeichnis der App und deine Offline-Ordner.
 - **Verbindungen** — deine verbundenen Cloud-Konten, damit du einen Song direkt von Google Drive, Dropbox, iCloud Drive, MEGA, Synology oder einer anderen Quelle auswählen kannst, während du geparkt bist.
 
-Jeder Titel wird über die vollständige Audio-Engine von Evermusic abgespielt — einschließlich des **10-Band-Equalizers**, **Crossfade**, **nahtloser Wiedergabe**, **Spatial Audio** und **Wiedergabegeschwindigkeitssteuerung** — sodass die Musik, die du im Auto hörst, genauso klingt wie auf deinem Telefon, ohne zusätzliche Einrichtung.
+Jeder Titel wird über die vollständige Audio-Engine von Evermusic abgespielt — einschließlich **10-Band-Equalizer**, **Crossfade**, **Lückenlose Wiedergabe**, **Räumlicher Klang** und **Wiedergabegeschwindigkeitssteuerung** — sodass die Musik, die du im Auto hörst, genauso klingt wie auf deinem Telefon, ohne zusätzliche Einrichtung.
 
 ### Vorlage "Jetzt läuft"
 
-Die standardmäßige CarPlay-Vorlage **Jetzt läuft** bietet dir die lenkradfreundlichen Steuerungen, die jeder Fahrer erwartet: großes Artwork, Wiedergabe/Pause, Zurück/Weiter, Schieberegler und eine **Als nächstes**-Warteschlange. Du kannst auch "Lesezeichen hinzufügen" und "Zu Favoriten hinzufügen" für das Sperrbildschirm-/CarPlay-Aktionsset in **Einstellungen → Audioplayer → Personalisierung → Wiedergabesteuerungen auf dem Sperrbildschirm** aktivieren, damit du Titel markieren kannst, ohne deine Augen von der Straße zu nehmen.
+Die standardmäßige CarPlay-Vorlage **Jetzt läuft** bietet dir die lenkradfreundlichen Steuerungen, die jeder Fahrer erwartet: großes Artwork, Wiedergabe/Pause, Zurück/Weiter, Schieberegler und eine **Als nächstes**-Warteschlange. Du kannst auch "Lesezeichen hinzufügen" und "Zu Favoriten hinzufügen" für das Sperrbildschirm-/CarPlay-Aktionsset in **Einstellungen → Audioplayer → Personalisierung → Wiedergabesteuerung auf dem Sperrbildschirm** aktivieren, damit du Titel markieren kannst, ohne deine Augen von der Straße zu nehmen.
 
 ### Tipps für sicheres Fahren
 
 CarPlay ist so gestaltet, dass deine Aufmerksamkeit auf der Straße bleibt — und Evermusic folgt denselben Grundsätzen. Verwende diese Gewohnheiten, um sicher zu bleiben:
 
 - **Erstelle Wiedergabelisten im Voraus zu Hause.** Das Durchsuchen von Dutzenden von Alben unterwegs ist ablenkend. Erstelle vorab einige "Fahr"-Wiedergabelisten und aktiviere den **Offline-Modus** für jede, damit sie auch ohne Mobilfunksignal in Tunneln und ländlichen Gebieten abgespielt werden.
-- **Aktiviere "Wiedergabe pausieren, wenn verbunden"** in **Einstellungen → CarPlay → Wiedergabe pausieren, wenn verbunden**. Dadurch wird Evermusic in dem Moment gestoppt, in dem CarPlay angeschlossen wird, sodass du keinen plötzlichen Lautstärkeknall aus den Kopfhörerpegeln bekommst.
+- **Lass "Beim Verbinden eines Geräts fortsetzen" ausgeschaltet** in **Einstellungen → Audioplayer → Allgemein** (standardmäßig ist es ausgeschaltet). Dann setzt Evermusic die Wiedergabe nicht automatisch fort, sobald CarPlay angeschlossen wird, sodass du keinen plötzlichen Lautstärkeknall aus den Kopfhörerpegeln bekommst.
 - **Verwende Sprachsteuerung.** Drücke die **Sprachbefehlsschaltfläche** an deinem Lenkrad oder sage *"Hey Siri, spiele meine Fahr-Wiedergabeliste in Evermusic"* — die Unterstützung von Siri Intents bedeutet, dass du die Wiedergabe starten, Titel überspringen und die Lautstärke anpassen kannst, ohne den Bildschirm zu berühren.
 - **Hefte ein "Jetzt läuft"-Widget an das CarPlay-Dashboard** (siehe obigen Abschnitt), damit du die vollständige App nicht öffnen musst, um zu pausieren oder zu überspringen — die meisten Aktionen sind mit einem Tippen vom Dashboard aus erreichbar.
-- **Senke die Metadaten-Lesergeschwindigkeit.** Wenn du mit mobilen Daten und einer großen Bibliothek unterwegs bist, setze **Einstellungen → Musikbibliothek → Metadaten lesen** auf **Aktueller Song**, damit die App nicht Tausende von Cloud-Anfragen im Hintergrund stellt, während du fährst.
+- **Senke die Metadaten-Lesergeschwindigkeit.** Wenn du mit mobilen Daten und einer großen Bibliothek unterwegs bist, setze **Einstellungen → Bibliothek → Metadatenscan → Lesemodus** auf **Aktuelles Lied**, damit die App nicht Tausende von Cloud-Anfragen im Hintergrund stellt, während du fährst.
 - **Deaktiviere Bilder in CarPlay**, wenn deine Bibliothek groß ist. **Einstellungen → CarPlay → Bilder anzeigen → Aus** hält die Listen auf langsameren Haupteinheiten flüssig und reduziert visuelle Unordnung.
 - **Lies das Liedtext-Widget nicht während der Fahrt.** Es ist sicher an einer roten Ampel oder mit einem Beifahrer, aber ansonsten halte deine Aufmerksamkeit auf der Straße und höre stattdessen zu.
 

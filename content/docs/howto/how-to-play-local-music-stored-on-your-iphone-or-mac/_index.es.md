@@ -28,7 +28,7 @@ Para comenzar tu viaje en el mundo de la música local en tu iPhone y Mac, empie
 
 ## Paso 2: Reproducir archivos locales ubicados en tu dispositivo
 
-Una vez que hayas instalado la aplicación, abre la pantalla "Archivos locales" y desplázate hacia abajo hasta la sección "Archivos en este iPhone". Desde allí, elige "Abrir archivos..." si necesitas seleccionar varios archivos de audio o "Abrir carpeta..." si deseas elegir una carpeta de música. La aplicación escaneará el contenido de la carpeta y se seleccionarán todos los archivos de audio encontrados.
+Una vez que hayas instalado la aplicación, abre la pantalla "Archivos locales" y desplázate hacia abajo hasta la sección "Archivos en este iPhone". Desde allí, elige "Abrir los archivos..." si necesitas seleccionar varios archivos de audio o "Abrir una carpeta..." si deseas elegir una carpeta de música. La aplicación escaneará el contenido de la carpeta y se seleccionarán todos los archivos de audio encontrados.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,11 +40,11 @@ Navega hasta tu carpeta de música y toca "Abrir" para confirmar la selección d
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternativamente, si elegiste "Abrir archivos..." inicialmente, selecciona los archivos que deseas abrir y toca "Abrir" para confirmar tu selección.
+Alternativamente, si elegiste "Abrir los archivos..." inicialmente, selecciona los archivos que deseas abrir y toca "Abrir" para confirmar tu selección.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Después de tocar "Abrir", aparecerá un reproductor de audio a pantalla completa y los archivos se añadirán a la cola del reproductor. Estos archivos se reproducirán directamente desde la ubicación seleccionada sin copiarse al paquete de la aplicación. Si prefieres copiar los archivos a la aplicación cada vez que los abras, navega a **Ajustes** - "Gestor de archivos" - "Copiar archivos al abrir" y selecciona "Copiar siempre los archivos al abrir".
+Después de tocar "Abrir", aparecerá un reproductor de audio a pantalla completa y los archivos se añadirán a la cola del reproductor. Estos archivos se reproducirán directamente desde la ubicación seleccionada sin copiarse al paquete de la aplicación. Si prefieres copiar los archivos a la aplicación cada vez que los abras, navega a **Ajustes** - "Gestor de archivos" - "Al abrir archivos externos en esta aplicación" y selecciona "Copiar siempre archivos al abrir".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -74,11 +74,11 @@ Tu carpeta se añadirá a "Archivos favoritos", proporcionándote acceso rápido
 
 Si deseas hacer más que simplemente reproducir archivos de audio en tu iPhone o iPad y prefieres organizarlos dentro de tu biblioteca de música, sigue estos pasos:
 
-1. Abre la pantalla "Biblioteca de música".
+1. Abre la pantalla "Biblioteca".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Toca el botón de tres puntos en la esquina superior derecha y selecciona "+ Añadir música".
+2. Toca el botón de tres puntos en la esquina superior derecha y selecciona "+ Añadir archivos".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Si deseas hacer más que simplemente reproducir archivos de audio en tu iPhone o
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir archivos..."
+4. Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir los archivos..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -112,7 +112,7 @@ Para añadir archivos locales en tu dispositivo a una lista de reproducción, si
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir archivos..."
+6. Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir los archivos..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic reproduce MP3, WAV, AAC, M4A y otros formatos estándar. Flacbox añad
 {{% /ls-details %}}
 
 {{% ls-details title="¿Estas aplicaciones copian archivos al almacenamiento de la aplicación?" closed="true" %}}
-Por defecto, los archivos se reproducen desde su ubicación original sin copiarse. Para cambiar este comportamiento, activa "Copiar siempre los archivos al abrir" en **Ajustes** > Gestor de archivos.
+Por defecto, los archivos se reproducen desde su ubicación original sin copiarse. Para cambiar este comportamiento, activa "Copiar siempre archivos al abrir" en **Ajustes** > Gestor de archivos.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo organizar la música local por artista y álbum?" closed="true" %}}

@@ -58,7 +58,7 @@ Setelah Anda meningkatkan aplikasi, Anda akan melihat layar status Premium denga
 - Favorit tanpa batas
 - Pencarian tag tanpa batas
 - Pencarian sampul album tanpa batas
-- Personalisasi UI penuh, termasuk ikon dan tema
+- Personalisasi UI penuh, termasuk tema
 
 | Deskripsi Fitur                                                      | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Setelah Anda meningkatkan aplikasi, Anda akan melihat layar status Premium denga
 | File yang dapat Anda tandai sebagai favorit                          | 10           | Tanpa Batas     |
 | Pencarian tag audio otomatis harian (MusicBrainz)                    | 20           | Tanpa Batas     |
 | Pencarian sampul album otomatis harian                               | 20           | Tanpa Batas     |
-| Personalisasi penuh (ikon aplikasi kustom, tema, tata letak)         | Tidak        | Ya              |
+| Personalisasi penuh (tema, tata letak)                               | Tidak        | Ya              |
 
-
-## Coba Premium secara gratis
-
-Anda dapat meningkatkan ke versi Premium secara gratis tetapi hanya untuk waktu terbatas menggunakan menu "Coba premium secara gratis". Cukup tonton iklan atau beritahu teman-teman Anda tentang aplikasi ini untuk mendapatkan versi Premium secara gratis.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Apa yang Harus Dipilih?
 

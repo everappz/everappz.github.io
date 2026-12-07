@@ -53,7 +53,7 @@ Muuta iPhone tai iPad langattomaksi levyksi joka jakaa tiedostot <strong>kaikkie
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Napauta Aloita ja jaa viidellä tavalla kerralla: DLNA, HTTP, WebDAV, SMB ja FTP  
+• Napauta KÄYNNISTÄ ja jaa viidellä tavalla kerralla: DLNA, HTTP, WebDAV, SMB ja FTP  
 • Suoratoista kuvat, videot ja musiikki suoraan älytelevisioihin DLNAn kautta  
 • Liitä laitteesi verkkolevyksi Finderissa, Windowsissa tai Linuxissa - valinnaisella SMB-salauksella  
 • Ei Wi-Fiä? Siirrä tiedostot USB-kaapelilla, langatonta nopeammin  
@@ -74,7 +74,7 @@ Muuta iPhone tai iPad langattomaksi levyksi joka jakaa tiedostot <strong>kaikkie
 
   {{< ls-glass-feature-card
     title="Laitteestasi tulee levy"
-    subtitle="Napauta Aloita ja iPhone tai iPad muuttuu langattomaksi levyksi. Everdisk pyörittää viittä palvelinta samaan aikaan - DLNA, HTTP, WebDAV, SMB ja FTP - joten älytelevisiot, tietokoneet, selaimet ja tiedostosovellukset yhdistävät kukin haluamallaan tavalla. Ei tilejä, ei pilveä eikä mitään ylimääräistä asennettavaa vastaanottavaan laitteeseen."
+    subtitle="Napauta KÄYNNISTÄ ja iPhone tai iPad muuttuu langattomaksi levyksi. Everdisk pyörittää viittä palvelinta samaan aikaan - DLNA, HTTP, WebDAV, SMB ja FTP - joten älytelevisiot, tietokoneet, selaimet ja tiedostosovellukset yhdistävät kukin haluamallaan tavalla. Ei tilejä, ei pilveä eikä mitään ylimääräistä asennettavaa vastaanottavaan laitteeseen."
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ Muuta iPhone tai iPad langattomaksi levyksi joka jakaa tiedostot <strong>kaikkie
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Viisi palvelinta kerralla" subtitle="Napauta Aloita ja jaa tiedostosi viidellä tavalla samaan aikaan: DLNA televisioille ja mediasoittimille, HTTP mille tahansa selaimelle, WebDAV Finderille, Windowsille ja Linuxille, SMB verkkolevynä Macille, Windowsille ja Linuxille sekä FTP tiedostosovelluksille ja tehokäyttäjille." icon="wifi" >}}
+  {{< ls-feature-card title="Viisi palvelinta kerralla" subtitle="Napauta KÄYNNISTÄ ja jaa tiedostosi viidellä tavalla samaan aikaan: DLNA televisioille ja mediasoittimille, HTTP mille tahansa selaimelle, WebDAV Finderille, Windowsille ja Linuxille, SMB verkkolevynä Macille, Windowsille ja Linuxille sekä FTP tiedostosovelluksille ja tehokäyttäjille." icon="wifi" >}}
 
   {{< ls-feature-card title="Suoratoista älytelevisioihin" subtitle="Lähetä kuvat, videot ja musiikki suoraan älytelevisioihin ja mediasoittimiin DLNAn kautta. Kirjastosi ilmestyy televisioon itsestään esikatselukuvineen, valmiina isolle ruudulle." icon="desktop-computer" >}}
 
@@ -302,13 +302,13 @@ Muuta iPhone tai iPad langattomaksi levyksi joka jakaa tiedostot <strong>kaikkie
 {{% ls-details title="Mikä Everdisk on?" closed="true" %}}
 Everdisk muuttaa iPhonen tai iPadin langattomaksi levyksi ja keskukseksi, joka yhdistää myös muihin laitteisiisi.<br>
 Voit jakaa tiedostosi, kuvasi, videosi ja musiikkisi kaiken verkkosi kanssa, selata ja suoratoistaa muilta palvelimilta sekä hallita kaikkea suoraan laitteellasi.<br>
-Ei tilejä, ei pilveä eikä erillistä sovellusta vastaanottavassa laitteessa - napautat vain Aloita ja olet valmis.<br><br>
+Ei tilejä, ei pilveä eikä erillistä sovellusta vastaanottavassa laitteessa - napautat vain KÄYNNISTÄ ja olet valmis.<br><br>
 
 Sovellus pyörittää viittä palvelinta samaan aikaan, joten jokainen laite yhdistää haluamallaan tavalla: älytelevisiot DLNAn kautta, tietokoneet ja selaimet HTTPn kautta, Finder, Windows ja Linux WebDAVn kautta, verkkolevy SMB:n kautta (valinnaisella salauksella) sekä tiedostosovellukset FTPn kautta.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten Everdisk toimii?" closed="true" %}}
-Kun napautat Aloita, Everdisk alkaa jakaa valitsemaasi sisältöä ja pyörittää viittä palvelinta kerralla, jotta eri laitteet voivat yhdistää haluamallaan tavalla.<br><br>
+Kun napautat KÄYNNISTÄ, Everdisk alkaa jakaa valitsemaasi sisältöä ja pyörittää viittä palvelinta kerralla, jotta eri laitteet voivat yhdistää haluamallaan tavalla.<br><br>
 
 - <strong>DLNAn</strong> avulla älytelevisiot ja mediasoittimet löytävät kuvasi, videosi ja musiikkisi automaattisesti ja näyttävät ne esikatselukuvineen.<br>
 - <strong>HTTP</strong> antaa kenelle tahansa yksinkertaisen linkin, jonka voi avata selaimessa tiedostojen selaamiseen, esikatseluun ja lataamiseen ilman asennuksia.<br>
@@ -342,13 +342,13 @@ SMB on myös ainoa yhteys, jonka voit <strong>salata</strong>. Aseta käyttäjä
 {{% /ls-details %}}
 
 {{% ls-details title="Miten suoratoistan televisiooni?" closed="true" %}}
-Varmista, että televisiosi tai mediasoittimesi ja laitteesi ovat samassa Wi-Fi-verkossa, ja napauta sitten Everdiskissä Aloita kuvien, videoiden tai musiikin ollessa jaettuna.<br><br>
+Varmista, että televisiosi tai mediasoittimesi ja laitteesi ovat samassa Wi-Fi-verkossa, ja napauta sitten Everdiskissä KÄYNNISTÄ kuvien, videoiden tai musiikin ollessa jaettuna.<br><br>
 
 Laitteesi ilmestyy itsestään television mediapalvelinluetteloon esikatselukuvineen. Avaa se televisiosta ja nauti kirjastostasi isolta ruudulta - kaapeleita tai lisäsovelluksia ei tarvita.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten avaan tiedostoni selaimessa?" closed="true" %}}
-Napauta Aloita, niin Everdisk antaa sinulle yksinkertaisen verkko-osoitteen HTTP-palvelimelle.<br><br>
+Napauta KÄYNNISTÄ, niin Everdisk antaa sinulle yksinkertaisen verkko-osoitteen HTTP-palvelimelle.<br><br>
 
 Jaa tuo linkki kenelle tahansa samassa verkossa. He avaavat sen missä tahansa selaimessa selatakseen tiedostojasi siistissä ruudukossa tai listassa, katsellakseen kuvia koko näytön galleriassa, toistaakseen musiikkia sisäänrakennetussa soittimessa ja ladatakseen mitä tahansa. Vastaanottajan ei tarvitse asentaa mitään, mikä tekee tästä nopeimman tavan luovuttaa tiedostoja toiseen puhelimeen tai tietokoneeseen.
 {{% /ls-details %}}
@@ -400,7 +400,7 @@ Minisoittimessa on täysi jono satunnaistoistolla ja uusinnalla (pois, kaikki ta
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko katsoa videoita sovelluksessa?" closed="true" %}}
-Kyllä. Napauta videota toistaaksesi sen koko näytöllä. Everdisk käyttää sisäänrakennettua järjestelmän videosoitinta, joten saat tutut ohjaimet, mukaan lukien AirPlay, Picture in Picture ja toistonopeus.<br><br>
+Kyllä. Napauta videota toistaaksesi sen koko näytöllä. Everdisk käyttää sisäänrakennettua järjestelmän videosoitinta, joten saat tutut ohjaimet, mukaan lukien AirPlay, Kuva kuvassa ja toistonopeus.<br><br>
 
 Videot toistuvat paikallisista tiedostoistasi ja liitetyistä kansioista tai suoratoistuvat suoraan laitteesta, johon yhdistät Laitteet-välilehdellä, joten sinun ei tarvitse ladata koko tiedostoa ensin.
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Kuvasi näyttävät aidot esikatselukuvat myös televisiossa DLNAn kautta ja sel
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="Jakaminen" subtitle="Napauta Aloita, valitse mitä jaat, ja pyöritä kaikkia viittä palvelinta kerralla." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="Jakaminen" subtitle="Napauta KÄYNNISTÄ, valitse mitä jaat, ja pyöritä kaikkia viittä palvelinta kerralla." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="Yhdistä laitteesi" subtitle="Miten televisio, Mac tai PC, selain, toinen puhelin tai USB-kaapeli yhdistää tiedostoihisi." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

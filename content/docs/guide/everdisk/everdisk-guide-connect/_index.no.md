@@ -43,8 +43,8 @@ I nettleseren kan den andre personen:
 - Se ekte **miniatyrer** for bilder, videoer, PDF-er og musikkomslag.
 - Åpne et bilde til et **galleri** i fullskjerm med sveiping, knip for å zoome og en lysbildefremvisning.
 - Spille musikk i en innebygd **spiller** med kø, tilfeldig rekkefølge og gjentakelse.
-- **Laste ned** en hvilken som helst fil, eller laste ned en hel mappe (eller flere valgte elementer) som en enkelt **Archive.zip**.
-- **Laste opp** filer tilbake til enheten din - bare hvis du slo på **Filredigering** (se [Tilgang og personvern](/docs/guide/everdisk/everdisk-guide-access)).
+- **Last ned** en hvilken som helst fil, eller laste ned en hel mappe (eller flere valgte elementer) som en enkelt **Archive.zip**.
+- **Last opp** filer tilbake til enheten din - bare hvis du slo på **Filredigering** (se [Tilgang og personvern](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Bruk den som en nettverksdisk (WebDAV)
 
@@ -89,7 +89,7 @@ SMB er en nettverksdisk for Mac, Windows og Linux, bygget på fildelingen som al
 
 SMB er den eneste Everdisk-tilkoblingen som kan krypteres. For å beskytte hver overføring med **SMB3-kryptering (AES)**:
 
-1. I **Innstillinger → Deling → Tilgang**, sett opp et **Brukernavn** og **Passord** - krypterte tilkoblinger kan ikke være anonyme.
+1. I **Innstillinger → Deling → Tilgang**, sett opp en **Innlogging** og et **Passord** - krypterte tilkoblinger kan ikke være anonyme.
 2. I **Innstillinger → Deling**, slå på **Krev SMB-kryptering**.
 3. **Stopp og Start** deling på nytt slik at endringen trer i kraft.
 

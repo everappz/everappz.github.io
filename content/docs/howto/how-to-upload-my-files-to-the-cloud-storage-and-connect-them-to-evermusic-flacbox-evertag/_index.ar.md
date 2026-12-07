@@ -40,7 +40,7 @@ keywords: ["ربط الخدمة السحابية بـ Evermusic", "رفع الم
 
 ### الخطوة 4.1: فتح الاتصالات
 
-افتح تبويب **الاتصالات** واضغط على **ربط خدمة سحابية**.
+افتح تبويب **الاتصالات** واضغط على **الاتصال بتخزين سحابي**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

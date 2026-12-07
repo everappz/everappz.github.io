@@ -128,7 +128,7 @@ Shows files and folders stored in the app’s Documents directory and iCloud Dri
 
 ## Files on this iPhone/iPad/Mac
 
-Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose "Open files..." to select files or "Open folders..." to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). You can also connect a folder located on your device and have quick access to the folder's content. Use "Connect a folder" menu item and choose a folder located on your device. Tap "Done" and the app will create link to that folder with read/write access and you can manage files directly from this app. To disconnect folder located on your device tap "More actions" button and choose "Disconnect".
+Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose "Open the files..." to select files or "Open the folders..." to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). You can also connect a folder located on your device and have quick access to the folder's content. Use "Connect a folder" menu item and choose a folder located on your device. Tap "Done" and the app will create link to that folder with read/write access and you can manage files directly from this app. To disconnect folder located on your device tap "More actions" button and choose "Disconnect".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Files on This iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -159,8 +159,8 @@ If you need to edit several files, activate selection mode by tapping the more a
 
 - **Play next:** Add selected files or folders to the top of the player queue with the current sort order.
 - **Play later:** Add selected files or folders to the bottom of the player queue with the current sort order.
-- **Add to Music Library:** Include selected files or folders in the music library.
-- **Add to a Playlist:** Add selected files or folders to a playlist.
+- **Add to Library:** Include selected files or folders in the music library.
+- **Add to Playlist:** Add selected files or folders to a playlist.
 - **Copy:** Create a copy of the selected file or folder.
 - **Upload:** Upload the selected file or folder to remote storage.
 - **Move:** Relocate the selected file or folder to a different location on the device.
@@ -174,8 +174,8 @@ For every file or folder in the app, several actions are available, accessible b
 - **Play all:** Replace the player queue with items from the selected folder.
 - **Play next:** Add the file or folder to the top of the player queue.
 - **Play later:** Add the file or folder to the bottom of the player queue.
-- **Add to Music Library:** Include selected files or folders in the music library.
-- **Add to a Playlist:** Add the file or folder to a playlist. If you create a playlist from a folder, a playlist name will be automatically assigned.
+- **Add to Library:** Include selected files or folders in the music library.
+- **Add to Playlist:** Add the file or folder to a playlist. If you create a playlist from a folder, a playlist name will be automatically assigned.
 - **Add to Favorites:** Mark selected files or folders as favorites.
 - **Edit Audio Tags:** Open the built-in tags editor to change audio tags for the selected file.
 - **Rename:** Modify the name of the selected file or folder.
@@ -212,7 +212,7 @@ Almost every behavior of the Local Files screen — from network bandwidth to wh
 
 The screen exposes every option grouped into clearly-labeled sections:
 
-### File transfers (network type)
+### Network type for file transfers
 
 Choose how downloads and uploads are allowed to use the network:
 
@@ -236,22 +236,23 @@ When enabled, downloads continue even after you put Evermusic in the background 
 Define your default destination for cloud downloads:
 
 - **Downloads:** *(default)* All downloads land in the **Local Files → Downloads** folder.
-- **Always ask:** Evermusic prompts you to pick the destination folder for every download. Useful if you organize your library by artist or genre folders on the device.
+- **Ask every time:** Evermusic prompts you to pick the destination folder for every download. Useful if you organize your library by artist or genre folders on the device.
 - **Custom folder:** Pick a specific folder once and have every download land there until you change the setting.
 
 ### Synchronized offline folders
 
-Shows every folder you've marked as "Available offline" and lets you manage them. Tap a folder to manually trigger a sync, show its location, or **Disable offline mode** to stop watching it and remove the local copy. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Shows every folder you've marked with "Enable offline mode" and lets you manage them. Tap a folder to manually trigger a sync, show its location, or **Disable offline mode** to stop watching it and remove the local copy. Read more about offline modes [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Time interval (offline sync)
+### Offline folders synchronization interval
 
 Selects how often the app checks offline folders for changes:
 
 - **Immediately:** Offline folders are synced every time you open the app.
-- **15 / 30 / 60 minutes:** Periodic checks while the app is active.
-- **Manual:** Sync only when you tap the **Synchronize** action on a folder.
+- **15 minutes to 1 year:** Periodic checks while the app is active.
 
-### Show full filenames
+To sync a folder at any other time, tap the **Synchronize** action on it.
+
+### Show all filename extensions
 
 When enabled, the file manager displays complete filenames including extensions (e.g. `Song Title - Artist.flac`). Disable to hide extensions and show shorter, cleaner names. Useful when working with mixed audio formats or non-audio files.
 
@@ -259,24 +260,23 @@ When enabled, the file manager displays complete filenames including extensions 
 
 Toggles the entire app between read-write and read-only mode for connected cloud accounts. When **read-only mode** is enabled, every destructive action (rename, move, delete, upload, edit audio tags) is hidden from the user interface for online files — a great safety net if you're worried about accidental data loss in a shared family library or work cloud drive. Local files remain fully editable regardless of this setting.
 
-### Copy files when opening
+### When you open external files in this app
 
 Controls what happens when you open audio files from another app (e.g. via the Files app, Mail attachments, AirDrop, or Share extensions):
 
-- **Always ask:** Evermusic prompts each time whether to copy the file into the app's Documents folder or open it in place.
-- **Always copy:** Files are imported into the Local Files → Downloads section, becoming permanent local copies.
-- **Open in place:** Files stay in their original location and Evermusic accesses them by reference. The link disappears if the source is removed.
+- **Always copy files when opening:** Files are imported into the Local Files → Downloads section, becoming permanent local copies.
+- **Do not copy files when opening:** Files stay in their original location and Evermusic accesses them by reference. The link disappears if the source is removed.
 
 ### Thumbnails for files
 
 Manages cached thumbnails (album artwork, audio waveforms, image previews) shown next to files:
 
 - **Load thumbnails for online files:** Toggle whether thumbnails are fetched for files in the cloud. Disable to reduce data usage on slow connections.
-- **Network type (thumbnails):** Restrict thumbnail loading to Wi-Fi or allow cellular data.
+- **Network type for file thumbnails:** Restrict thumbnail loading to Wi-Fi or allow cellular data.
 - **Show in folder:** Reveal the thumbnail cache folder so you can inspect what's stored.
 - **Delete all:** Wipe every cached thumbnail to reclaim storage space. The app will regenerate thumbnails as you re-open folders.
 
-### Delete temporary files
+### Temporary files
 
 Empties the application's cache folder (audio buffers, half-completed downloads, image previews, decoded artwork). The button shows the current cache size so you know how much you'll reclaim. Safe to run anytime — Evermusic regenerates whatever it needs on the next playback.
 

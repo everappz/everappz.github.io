@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-O WebDAV transforma uma pasta numa unidade de rede que um computador pode abrir no seu gestor de ficheiros normal. Funciona sobre o mesmo protocolo web que o seu navegador usa, e é por isso que viaja bem entre Mac, Windows e Linux sem controladores especiais. Com o [Everdisk](/products/everdisk) pode executar um servidor WebDAV no seu iPhone ou iPad, de forma a que o telemóvel apareça como uma unidade que pode navegar, copiar a partir dela e copiar para ela a partir de quase qualquer computador.
+O WebDAV transforma uma pasta numa unidade de rede que um computador pode abrir no seu gestor de ficheiros normal. Funciona sobre o mesmo protocolo web que o seu navegador utiliza, e é por isso que viaja bem entre Mac, Windows e Linux sem controladores especiais. Com o [Everdisk](/products/everdisk) pode executar um servidor WebDAV no seu iPhone ou iPad, de forma a que o telemóvel apareça como uma unidade que pode navegar, copiar a partir dela e copiar para ela a partir de quase qualquer computador.
 
 O WebDAV é a melhor escolha quando o Windows está envolvido, porque o Explorador de Ficheiros do Windows liga-se a ele de forma limpa. Este guia cobre a configuração e como ligar a partir de um Mac, Windows, Linux, Android e um segundo iPhone.
 
@@ -53,7 +53,7 @@ O seu iPhone abre-se numa janela do Finder e comporta-se como uma pasta normal. 
 
 O Windows tem um cliente WebDAV integrado, por isso isto funciona a partir do Explorador de Ficheiros.
 
-1. Abra o **Explorador de Ficheiros**, clique com o botão direito em **Este PC** na barra lateral e escolha **Adicionar uma localização de rede** (também pode usar **Mapear unidade de rede**).
+1. Abra o **Explorador de Ficheiros**, clique com o botão direito em **Este PC** na barra lateral e escolha **Adicionar uma localização de rede** (também pode utilizar **Mapear unidade de rede**).
 2. Quando for pedido o endereço, escreva o mesmo endereço WebDAV do Everdisk, por exemplo `http://192.168.1.20:8080`, e clique em **Seguinte**.
 3. Introduza o seu **Login** e **Palavra-passe** se definiu algum.
 
@@ -62,12 +62,12 @@ O dispositivo aparece então em Este PC como uma localização de rede que pode 
 ## Ligar a partir do Linux
 
 1. Abra o seu gestor de ficheiros e escolha **Ligar ao servidor** ou **Outras localizações**.
-2. Introduza o endereço com um prefixo WebDAV, por exemplo `dav://192.168.1.20:8080` (use `davs://` apenas se configurou TLS).
+2. Introduza o endereço com um prefixo WebDAV, por exemplo `dav://192.168.1.20:8080` (utilize `davs://` apenas se configurou TLS).
 3. Ligue-se como convidado ou introduza o seu início de sessão.
 
 ## Ligar a partir do Android
 
-O Android não tem um navegador WebDAV de sistema, por isso use um gestor de ficheiros que o suporte:
+O Android não tem um navegador WebDAV de sistema, por isso utilize um gestor de ficheiros que o suporte:
 
 1. Instale uma app como o **Solid Explorer** ou o **CX File Explorer**.
 2. Adicione uma nova ligação **WebDAV**.
@@ -75,7 +75,7 @@ O Android não tem um navegador WebDAV de sistema, por isso use um gestor de fic
 
 ## Ligar a partir de outro iPhone ou iPad
 
-A app Ficheiros do iOS não inclui um cliente WebDAV, por isso use uma destas opções:
+A app Ficheiros do iOS não inclui um cliente WebDAV, por isso utilize uma destas opções:
 
 - **O próprio separador Dispositivos do Everdisk.** No segundo dispositivo, abra o Everdisk, vá a **Dispositivos**, toque em **Nova ligação**, escolha **WebDAV** e introduza o endereço, por exemplo `http://192.168.1.20:8080`. Esta é a via mais simples e não precisa de nada mais.
 - **Uma app WebDAV** como o Documents da Readdle, que pode adicionar uma ligação WebDAV com o mesmo endereço e início de sessão.
@@ -88,32 +88,32 @@ Se só precisa de obter um ficheiro depressa e não quer montar uma unidade de t
 
 O interruptor **Edição de ficheiros** em Definições, Partilha, Acesso decide isto. Ativado significa que os computadores ligados podem enviar, mudar o nome e eliminar. Desativado significa que a unidade é só de leitura, por isso os outros podem ver e copiar os seus ficheiros mas não os podem alterar.
 
-## Formas reais de as pessoas usarem isto
+## Formas reais de as pessoas utilizarem isto
 
-- **Copiar ficheiros para o seu iPhone a partir de um PC com Windows** mapeando-o como uma localização de rede e arrastando-os.
-- **Descarregar fotografias e documentos para um portátil** usando o gestor de ficheiros que já conhece, sem cabo e sem iTunes.
-- **Editar um documento no lugar** a partir do seu Mac, abrindo-o diretamente do telemóvel e voltando a guardá-lo.
-- **Mover uma pasta entre um iPhone e um iPad** usando o separador Dispositivos do Everdisk no dispositivo que a recebe.
+- **Copiar ficheiros para o seu iPhone a partir de um PC com Windows**: mapeie-o como uma localização de rede e arraste os ficheiros.
+- **Transferir fotografias e documentos para um portátil** com o gestor de ficheiros que já conhece, sem cabo e sem iTunes.
+- **Editar um documento no lugar** a partir do seu Mac: abra-o diretamente do telemóvel e volte a guardá-lo.
+- **Mover uma pasta entre um iPhone e um iPad** através do separador Dispositivos do Everdisk no dispositivo que a recebe.
 
 ## Algumas dicas
 
 - Mantenha o Everdisk aberto enquanto um dispositivo estiver ligado. Bloquear o telemóvel durante muito tempo pode suspender a app.
 - No Windows, se a ligação falhar, inicie o serviço WebClient e tente o endereço de novo.
-- O WebDAV e o SMB montam-se ambos como unidades de rede. Use WebDAV quando o Windows estiver envolvido, e [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/) quando quiser a velocidade do Finder e encriptação.
-- Para as transferências mais rápidas, mantenha a qualidade de fotos e vídeos em Original nas Definições.
+- O WebDAV e o SMB montam-se ambos como unidades de rede. Utilize WebDAV quando o Windows estiver envolvido, e [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/) quando quiser a velocidade do Finder e encriptação.
+- Para as transferências mais rápidas, mantenha a qualidade de fotografias e vídeos em Original nas Definições.
 
 ## Perguntas frequentes
 
 {{% ls-details title="Qual é o endereço e a porta WebDAV do meu iPhone?" closed="true" %}}
-Depois de iniciar a partilha, o Everdisk mostra o endereço no ecrã de Partilha. Tem o aspeto http://192.168.1.20:8080. O 8080 é a porta que o Everdisk usa para WebDAV, e a primeira parte é o endereço do seu iPhone na rede Wi-Fi, por isso o seu será diferente.
+Depois de iniciar a partilha, o Everdisk mostra o endereço no ecrã de Partilha. Tem o aspeto http://192.168.1.20:8080. O 8080 é a porta que o Everdisk utiliza para WebDAV, e a primeira parte é o endereço do seu iPhone na rede Wi-Fi, por isso o seu será diferente.
 {{% /ls-details %}}
 
 {{% ls-details title="Como me ligo ao WebDAV do meu iPhone a partir do Windows?" closed="true" %}}
 Abra o Explorador de Ficheiros, clique com o botão direito em Este PC e escolha Adicionar uma localização de rede ou Mapear unidade de rede. Introduza o endereço WebDAV do Everdisk, por exemplo http://192.168.1.20:8080, depois introduza o seu início de sessão se definiu algum. Se o Windows não se ligar, certifique-se de que o serviço WebClient está em execução (procure Serviços, encontre o WebClient, inicie-o) e tente de novo.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso usar WebDAV entre dois iPhones?" closed="true" %}}
-Sim, mas a app Ficheiros do iOS não tem cliente WebDAV, por isso use o Everdisk no segundo dispositivo. Abra o separador Dispositivos, toque em Nova ligação, escolha WebDAV e introduza o endereço mostrado no primeiro telemóvel. Uma app WebDAV como o Documents da Readdle também funciona.
+{{% ls-details title="Posso utilizar WebDAV entre dois iPhones?" closed="true" %}}
+Sim, mas a app Ficheiros do iOS não tem cliente WebDAV, por isso utilize o Everdisk no segundo dispositivo. Abra o separador Dispositivos, toque em Nova ligação, escolha WebDAV e introduza o endereço mostrado no primeiro telemóvel. Uma app WebDAV como o Documents da Readdle também funciona.
 {{% /ls-details %}}
 
 {{% ls-details title="O WebDAV precisa de palavra-passe?" closed="true" %}}
@@ -137,7 +137,7 @@ Sim, se ligar o seu iPhone a um Mac com um cabo. O Everdisk mostra então um end
 {{% /ls-details %}}
 
 {{% ls-details title="O Everdisk é gratuito?" closed="true" %}}
-Sim, o Everdisk é gratuito para transferir e o servidor WebDAV está incluído. Uma compra opcional Premium, feita uma única vez, adiciona extras como portas personalizadas e conversão de fotos e vídeos. Pode configurar o WebDAV e partilhar ficheiros sem pagar.
+Sim, o Everdisk é gratuito para transferir e o servidor WebDAV está incluído. Uma compra opcional Premium, feita uma única vez, adiciona extras como portas personalizadas e conversão de fotografias e vídeos. Pode configurar o WebDAV e partilhar ficheiros sem pagar.
 {{% /ls-details %}}
 
-Pronto para experimentar? [Transfira o Everdisk da App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) e monte o seu iPhone como uma unidade em poucos minutos. Perguntas ou comentários? Envie-nos um email para **support@everappz.com**.
+Pronto para experimentar? [Transfira o Everdisk da App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) e monte o seu iPhone como uma unidade em poucos minutos. Perguntas ou comentários? Envie-nos um e-mail para **support@everappz.com**.

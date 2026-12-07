@@ -85,7 +85,7 @@ Most, hogy telepítette a szükséges alkalmazást, kövesse ezeket a lépéseke
 **iOS-hez:**
 
 1. Nyissa meg az alkalmazást és navigáljon a «Kapcsolatok» fülre.
-2. Érintse meg a «Felhőszolgáltatás csatlakoztatása» lehetőséget.
+2. Érintse meg a «Felhőtárhely csatlakoztatása» lehetőséget.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="Felhőszolgáltatás csatlakoztatása" width="400" >}}
 
@@ -101,7 +101,7 @@ Most, hogy telepítette a szükséges alkalmazást, kövesse ezeket a lépéseke
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="Fájlok kiválasztása az iCloud Drive mappában" width="400"  >}}
 
-6. A mappa kiválasztása után az megjelenik a «Felhőszolgáltatások» részben.
+6. A mappa kiválasztása után az megjelenik a «Felhőtárhely» részben.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="Csatlakoztatott iCloud Drive mappa a kapcsolatok képernyőn" width="400"  >}}
 
@@ -115,8 +115,8 @@ Most, hogy telepítette a szükséges alkalmazást, kövesse ezeket a lépéseke
 
 **MacOS-hez:**
 
-1. Indítsa el az alkalmazást és kattintson az «Összes Kapcsolat» elemre a bal oldali oldalsávon.
-2. Válassza a «Felhőszolgáltatás csatlakoztatása» lehetőséget egy felhőszolgáltatás hozzáadásához.
+1. Indítsa el az alkalmazást és kattintson az «Minden kapcsolat» elemre a bal oldali oldalsávon.
+2. Válassza a «Felhőtárhely csatlakoztatása» lehetőséget egy felhőszolgáltatás hozzáadásához.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Összes Kapcsolat menüelem a Mac képernyőn" width="600"  >}}
 
@@ -136,7 +136,7 @@ Most, hogy telepítette a szükséges alkalmazást, kövesse ezeket a lépéseke
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="Fájlok kiválasztása az iCloud Drive mappában" width="600"  >}}
 
-7. A kiválasztott mappa most megjelenik az «Összes Kapcsolat» képernyőn a «Felhőszolgáltatások» részben.
+7. A kiválasztott mappa most megjelenik az «Minden kapcsolat» képernyőn a «Felhőtárhely» részben.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="Összes Kapcsolat képernyő csatlakoztatott iCloud Drive mappával" width="600"  >}}
 
@@ -152,11 +152,11 @@ Ezeket a lépéseket követve közvetlenül az iCloud Drive-ról élvezheti zen�
 
 ## Dalok hozzáadása az iCloud Drive-ról a Zenekönyvtárhoz
 
-Az iCloud Drive-ról dalokat is hozzáadhat a «Zenekönyvtárhoz», és az összes szám Előadó, Album, Műfaj és Zeneszerző szerint lesz csoportosítva, miután az alkalmazás befejezte a szám metaadatok olvasását.
+Az iCloud Drive-ról dalokat is hozzáadhat a «Könyvtárhoz», és az összes szám Előadó, Album, Műfaj és Zeneszerző szerint lesz csoportosítva, miután az alkalmazás befejezte a szám metaadatok olvasását.
 
-1. A zene «Zenekönyvtárához» való hozzáadásához válassza a «Teljes Zenekönyvtár» menüelemet a bal oldali oldalsávon.
-2. Érintse meg a három pontot a «Zenekönyvtár» képernyő jobb felső sarkában.
-3. Válassza a «+ Zene hozzáadása» menüelemet a fájlválasztó megnyitásához.
+1. A zene «Könyvtárhoz» való hozzáadásához válassza a «Teljes könyvtár» menüelemet a bal oldali oldalsávon.
+2. Érintse meg a három pontot a «Könyvtár» képernyő jobb felső sarkában.
+3. Válassza a «+ Fájlok hozzáadása» menüelemet a fájlválasztó megnyitásához.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="Zene hozzáadása a könyvtárhoz" caption="Zene hozzáadása a könyvtárhoz" width="600" >}}
 
@@ -187,7 +187,7 @@ iCloud fájlokat is hozzáadhat egy lejátszási listához és megváltoztathatj
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="Lejátszási lista hozzáadott iCloud Drive dalokkal" caption="Lejátszási lista hozzáadott iCloud Drive dalokkal" width="600" >}}
 
-Ha engedélyezte a «Hanglejátszó állapot mentése» opciót az alkalmazás Beállításaiban, a lejátszási pozíció minden mappájához/albumához/lejátszási listájához mentésre kerül az alkalmazás indításai között. A lejátszási pozíció visszaállításához nyisson meg egy lejátszási listát és érintse meg a «Lejátszás folytatása» gombot.
+Ha engedélyezte a «Lejátszási sor mentése» opciót az alkalmazás Beállításaiban, a lejátszási pozíció minden mappájához/albumához/lejátszási listájához mentésre kerül az alkalmazás indításai között. A lejátszási pozíció visszaállításához nyisson meg egy lejátszási listát és érintse meg a «Lejátszás folytatása» gombot.
 
 «Összes lejátszása» – új hanglejátszó várólistát indít, és a dalok egymás után kerülnek lejátszásra az első daltól (ha a keverés mód ki van kapcsolva).
 
@@ -195,7 +195,7 @@ Ha engedélyezte a «Hanglejátszó állapot mentése» opciót az alkalmazás B
 
 ## Streamelési problémák javítása
 
-Néha problémákba ütközhet a zene streamelése során az iCloud mappájából. Ebben az esetben javasoljuk a hanglejátszó gyorsítótár engedélyezését. Ez a funkció előre letölti a következő dalt, miközben az aktuális szól, biztosítva a zökkenőmentes átmeneteket megszakítások nélkül. A hanglejátszó gyorsítótár engedélyezéséhez lépjen a Beállítások -> Hanglejátszó -> Hanglejátszó gyorsítótár -> Engedélyezés menüpontra. Beállíthatja a gyorsítótár méretét is, hogy a régi számok törlődjenek, és a gyorsítótár az eszköz korlátján belül maradjon.
+Néha problémákba ütközhet a zene streamelése során az iCloud mappájából. Ebben az esetben javasoljuk a hanglejátszó gyorsítótár engedélyezését. Ez a funkció előre letölti a következő dalt, miközben az aktuális szól, biztosítva a zökkenőmentes átmeneteket megszakítások nélkül. A hanglejátszó gyorsítótár engedélyezéséhez lépjen a Beállítások -> Hanglejátszó -> Lejátszási gyorsítótár menüpontra, és kapcsolja be a Lejátszási gyorsítótár opciót. Beállíthatja a gyorsítótár méretét is, hogy a régi számok törlődjenek, és a gyorsítótár az eszköz korlátján belül maradjon.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="Hanglejátszó gyorsítótár engedélyezése a beállításokban" caption="Hanglejátszó gyorsítótár engedélyezése a beállításokban" width="600" >}}
 

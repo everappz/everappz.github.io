@@ -28,18 +28,18 @@ Suosituimmat äänimuodot ovat tuettuja: mpeg, aifc, 3gp, avi, aif, latm, 3gpp, 
 
 ## Toistosäätimet
 
-Soittimen näytön alareunassa löydät toistosäätimet. Nämä sisältävät painikkeita kuten "Toista", "Tauko", "Seuraava kappale" ja "Edellinen kappale". On myös joitakin oletusarvoisesti piilotettuja säätimiä kuten "Seuraavat 30 sek" ja "Edelliset 30 sek", jotka voidaan ottaa käyttöön sovelluksen asetuksissa. Pikakelaukseen tai taaksepäin kelaukseen käytä napauta-ja-pidä-elettä Seuraava/Edellinen kappale -painikkeilla. Kun haluat hypätä kappaleen tiettyyn kohtaan, käytä toiston liukusäädintä.
+Soittimen näytön alareunassa löydät toistosäätimet. Nämä sisältävät painikkeita kuten "Toista", "Keskeytä", "Seuraava kappale" ja "Edellinen kappale". On myös joitakin oletusarvoisesti piilotettuja säätimiä kuten "Siirry eteenpäin" ja "Siirry taaksepäin", jotka voidaan ottaa käyttöön sovelluksen asetuksissa. Pikakelaukseen tai taaksepäin kelaukseen käytä napauta-ja-pidä-elettä Seuraava/Edellinen kappale -painikkeilla. Kun haluat hypätä kappaleen tiettyyn kohtaan, käytä toiston liukusäädintä.
 
 ## Toisto ja Satunnaistoisto
 
 Kun haluat vaihtaa toistotilaa, yksinkertainen napautus toistopainikkeeseen riittää. Sinulla on useita vaihtoehtoja:
 
-- "Toista kaikki" – kaikkien kappaleiden silmukaksi soittojonossasi.
-- "Toista yksi" – vain nykyisen kappaleen toistamiseen.
-- "Pysäytä toisto" – toiston keskeyttämiseksi kun nykyinen kappale päättyy.
-- "Ei toistoa" – jonon läpikäymiseen ilman toistoa.
+- "Jatkuva toisto: Kaikki" – kaikkien kappaleiden silmukaksi soittojonossasi.
+- "Jatkuva toisto: Yksi" – vain nykyisen kappaleen toistamiseen.
+- "Jatkuva toisto: Pysäytä" – toiston keskeyttämiseksi kun nykyinen kappale päättyy.
+- "Jatkuva toisto: Poistettu käytöstä" – jonon läpikäymiseen ilman toistoa.
 
-Jos haluatkin jotain satunnaista, "Satunnaistoisto"-vaihtoehto on valintasi. Se sekoittaa kappaleiden järjestyksen jonossasi antaen sinulle raikasta kuuntelukokemusta joka kerta. Voit helposti vaihtaa "Satunnaistoisto pois" ja "Satunnaistoisto päällä" välillä.
+Jos haluatkin jotain satunnaista, "Sekoita"-vaihtoehto on valintasi. Se sekoittaa kappaleiden järjestyksen jonossasi antaen sinulle raikasta kuuntelukokemusta joka kerta. Voit helposti vaihtaa tilojen "Sekoita: Poistettu käytöstä" ja "Sekoita: Aktivoitu" välillä.
 
 ## Äänenvoimakkuuden säätö
 
@@ -60,13 +60,13 @@ Google Castia käyttäville Google Cast -kuvake löytyy äänisoittimen näytön
 
 Jos taas pidät AirPlaysta, etsi AirPlay-painike äänisoittimen näytön alareunasta tai Ääniasetusten näytöltä, johon pääset napauttamalla äänenvoimakkuuspainiketta näytön alareunassa. Nopea napautus mahdollistaa käytettävissä olevan laitteen valitsemisen, johon haluat suoratoistaa ääni-sisältösi. Sovellus tukee jopa AirPlay2-teknologiaa, joka mahdollistaa ääni-sisällön jakamisen useille AirPlay-laitteille samanaikaisesti.
 
-## Äänen taajuuskorjain
+## Äänentaajuuskorjain
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="10-bändinen äänen taajuuskorjain" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic sisältää 10-bändisen taajuuskorjaimen iPod-tyylisillä esiasetuksilla, etuasteella ja manuaalisilla taajuuskorjainasetuksilla. Aktivoidaksesi taajuuskorjaimen, napauta yksinkertaisesti "Taajuuskorjain"-painiketta alemmassa työkalupalkissa ja kytke kytkinsäädin oikeassa yläkulmassa. Voit valita useista ennalta määritellyistä taajuuskorjainesiasetuista kuten "Acoustic", "Bass Booster", "Classical" ja muut. Jos olet äänen harrastaja, arvostat kykyä hienosäätää jokaista taajuuskaistaa liukusäätimillä. Luo ja tallenna omia äänen taajuuskorjainesiasetteitasi. Jos kappale ei ole tarpeeksi voimakas, voit myös säätää etuasteen vahvistusta. Meillä on yksityiskohtaisemmat ohjeet taajuuskorjaimen käytöstä [täällä](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic sisältää 10-bändisen taajuuskorjaimen iPod-tyylisillä esiasetuksilla, esivahvistimella ja manuaalisilla taajuuskorjainasetuksilla. Aktivoidaksesi taajuuskorjaimen, napauta yksinkertaisesti "Äänentaajuuskorjain"-painiketta alemmassa työkalupalkissa ja kytke kytkinsäädin oikeassa yläkulmassa. Voit valita useista ennalta määritellyistä taajuuskorjainesiasetuista kuten "Acoustic", "Bass Booster", "Classical" ja muut. Jos olet äänen harrastaja, arvostat kykyä hienosäätää jokaista taajuuskaistaa liukusäätimillä. Luo ja tallenna omia äänen taajuuskorjainesiasetteitasi. Jos kappale ei ole tarpeeksi voimakas, voit myös säätää esivahvistinta. Meillä on yksityiskohtaisemmat ohjeet taajuuskorjaimen käytöstä [täällä](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Soittimen tilatyökalupalkki
 
@@ -77,7 +77,7 @@ Evermusic sisältää 10-bändisen taajuuskorjaimen iPod-tyylisillä esiasetuksi
 Joillekin soittimen näyttötyyleille löydät soittimen tilatyökalupalkin soittimen näytön yläosasta, juuri navigointipalkin alla. Tässä kätevässä työkalupalkissa on kolme painiketta:
 
 - "Haku" – Ihanteellinen tietyn kappaleen nopeaan paikantamiseen soittojonossasi.
-- "Toistonopeuden säätö" – Säädä toistonopeuttasi välillä 0,02x - 3,00x. Täydellinen niille, jotka nauttivat äänikirjoista ja luennoista. Palautaksesi oletusnopeusasetukset, napauta vain "Normaali" nopeus.
+- "Toistonopeuden säätö" – Säädä toistonopeuttasi välillä 0,02x - 3,00x. Täydellinen niille, jotka nauttivat äänikirjoista ja luennoista. Palautaksesi oletusnopeusasetukset, napauta vain "Normaali nopeus".
 
 ## Äänikirjanmerkit
 
@@ -106,8 +106,8 @@ Kappaleiden kommenttien ja upotettujen sanoitusten sekä LRC-tiedostojen katsele
 1. Avaa Asetukset.
 2. Siirry Äänisoittimeen.
 3. Valitse Personointi.
-4. Napauta Painikkeet päänäytöllä.
-5. Ota Kommentit käyttöön.
+4. Napauta Toiminnot päänäytössä.
+5. Ota Sanoitukset käyttöön.
 
 Meillä on täydet ohjeet sanoitusten katselemiseen [täällä](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -120,17 +120,17 @@ Meillä on täydet ohjeet sanoitusten katselemiseen [täällä](/docs/howto/how-
 Jokaisella kappaleella äänisoittimesi jonossa on valikko lisätoiminnoilla, joihin pääset napauttamalla kolmen pisteen painiketta kappaleen otsikon lähellä. Käytettävissä olevat toiminnot ovat:
 
 - **Toista seuraavaksi**: Lisää kappaleen soittojonon ylhäälle.
-- **Lisää soittolistaan**: Lisää kappaleen soittolistaan, jossa on mahdollisuus luoda uusi soittolista.
+- **Lisää soittolistalle**: Lisää kappaleen soittolistaan, jossa on mahdollisuus luoda uusi soittolista.
 - **Lisää suosikkeihin**: Merkitsee kappaleen suosikiksi nopeaa käyttöä varten.
-- **Lataa**: Tallentaa kappaleen paikallisiin tiedostoihin, ilmestyy "Paikalliset tiedostot" -välilehdelle ja "Offline-musiikki"-osioon.
-- **Muokata äänitunnisteita**: Avaa sisäänrakennetun äänitunnistemuokkaimen puuttuvien metatietojen korjaamiseksi, muokaten kappaletta tallennuksessasi.
+- **Lataa**: Tallentaa kappaleen paikallisiin tiedostoihin, ilmestyy "Paikalliset tiedostot" -välilehdelle ja kirjaston "Paikalliset tiedostot" -osioon.
+- **Muokkaa äänitunnisteita**: Avaa sisäänrakennetun äänitunnistemuokkaimen puuttuvien metatietojen korjaamiseksi, muokaten kappaletta tallennuksessasi.
 - **Näytä kansiossa**: Paljastaa kansion, johon äänitiedosto on tallennettu.
 - **Näytä Finderissä**: Macilta tuoduille tiedostoille tämä toiminto paljastaa kansion, johon äänitiedosto sijaitsee Macillasi.
 - **Avaa sovelluksessa**: Vie äänitiedoston toiseen sovellukseen.
 - **Poista jonosta**: Poistaa valitun kappaleen äänisoittimen jonosta.
-- **Poista pilvipalvelusta**: Poistaa kappaleen sekä musiikkikirjastosta että pilvipalvelusta (huomaa, että tätä toimintoa ei voi kumota).
+- **Poista pilvitallennuksesta**: Poistaa kappaleen sekä musiikkikirjastosta että pilvipalvelusta (huomaa, että tätä toimintoa ei voi kumota).
 - **Poista paikallisista tiedostoista**: Poistaa kappaleen sekä musiikkikirjastosta että paikallisesta tallennustilasta (huomaa, että tätä toimintoa ei voi kumota).
-- **Poista musiikkikirjastosta**: Poistaa kappaleen musiikkikirjastostasi, pitäen tiedoston tallennuksessa.
+- **Poista kirjastosta**: Poistaa kappaleen musiikkikirjastostasi, pitäen tiedoston tallennuksessa.
 
 ## Lisätoiminnot soittimessa
 
@@ -139,24 +139,24 @@ Napauta lisätoiminnot-painiketta "..." parhaillaan soitettavan kappaleen otsiko
 - **Jatka toistoa**: Jatka siitä, mihin jäit, mukaan lukien jono ja median sijainti. Tämä on erityisen hyödyllistä äänikirjoille ja se voidaan aktivoida sovelluksen asetuksissa.
 - **Haku**: Löydä nopeasti tietty kappale äänisoittimen jonosta.
 - **Kirjanmerkit**: Katso luomiesi äänikirjanmerkkien luettelo.
-- **Kommentit**: Katso kappaleiden kommentit ja upotetut sanoitukset sekä LRC-tiedostot.
+- **Sanoitukset**: Katso kappaleiden kommentit ja upotetut sanoitukset sekä LRC-tiedostot.
 - **Nopeus**: Säädä toistonopeutta mieltymystesi mukaan.
-- **Äskettäin**: Pääse viimeksi toistettujen kappaleiden luetteloon.
+- **Viimeisimmät**: Pääse viimeksi toistettujen kappaleiden luetteloon.
 - **Suosikit**: Katso suosikkeina merkitsemiesi kappaleiden kokoelma.
-- **Äänen taajuuskorjain**: Aktivoi äänen taajuuskorjain.
+- **Äänentaajuuskorjain**: Aktivoi äänentaajuuskorjain.
 - **Uniajastin**: Aseta ajastin toiston pysäyttämiseksi määritetyn ajan kuluttua. Loistava niille hetkille, kun haluat nukahtaa musiikin äärellä.
 - **Tallenna jono soittolistaksi**: Mahdollistaa nykyisen äänisoittimen jonon tallentamisen soittolistaksi.
 - **Poista jono**: Tyhjennä soittojono ja pysäytä toisto.
 - **Asetukset**: Pääsy äänisoittimen asetuksiin.
 - **Ohje**: Löydä apua ja ohjeistusta.
 
-## Äskettäin ja Suosikit
+## Viimeisimmät ja Suosikit
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Äskettäin toistetut kappaleet soittimesta" image="/docs/guide/evermusic/evermusic-guide-player/img/player-recents.webp" >}}
 {{< /cards >}}
 
-Soittimen näytöllä voit käyttää "Äskettäin"- ja "Suosikit"-osioita napauttamalla Lisää toimintoja -painiketta '…' ja valitsemalla vastaavan valikkokohteen. Molemmissa osioissa voit hakea kappaleita, toistaa kaikki kappaleet, toistaa kaikki kappaleet satunnaisesti, viedä luettelon ja poistaa luettelon. Meillä on yksityiskohtaiset ohjeet kappaleiden luetteloiden vientiin [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Soittimen näytöllä voit käyttää "Viimeisimmät"- ja "Suosikit"-osioita napauttamalla Lisää toimintoja -painiketta '…' ja valitsemalla vastaavan valikkokohteen. Molemmissa osioissa voit hakea kappaleita, toistaa kaikki kappaleet, toistaa kaikki kappaleet satunnaisesti, viedä luettelon ja poistaa luettelon. Meillä on yksityiskohtaiset ohjeet kappaleiden luetteloiden vientiin [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Mini-soittimen ikkuna (vain Mac)
 
@@ -164,7 +164,7 @@ Soittimen näytöllä voit käyttää "Äskettäin"- ja "Suosikit"-osioita napau
   {{< ls-card title="" subtitle="Macin mini-soittimen ikkuna" image="/docs/guide/evermusic/evermusic-guide-player/img/player-mini-mac.webp" >}}
 {{< /cards >}}
 
-Mac-käyttäjille on kätevä mini-soittimen ikkuna. Päästäksesi siihen, siirrä kursorisi yksinkertaisesti sovelluksen ikkunan oikeaan alakulmaan ja muuta sen koko mahdollisimman pieneksi. Napauta sitten tiivistämispainiketta (kuvattu alaspäin osoittavana nuolena) aktivoidaksesi mini-soittimen ikkunan. Jos haluat pitää sen muiden ikkunoiden päällä, siirry Macisi ylävalikkoriville, valitse "Ikkuna" ja valitse "Näytä ikkuna aina päällimmäisenä". Tämä ominaisuus on erityisen kätevä ääniluento-opiskelun aikana, kun et halua keskeytyksiä.
+Mac-käyttäjille on kätevä mini-soittimen ikkuna. Päästäksesi siihen, siirrä kursorisi yksinkertaisesti sovelluksen ikkunan oikeaan alakulmaan ja muuta sen koko mahdollisimman pieneksi. Napauta sitten tiivistämispainiketta (kuvattu alaspäin osoittavana nuolena) aktivoidaksesi mini-soittimen ikkunan. Jos haluat pitää sen muiden ikkunoiden päällä, siirry Macisi ylävalikkoriville, valitse "Ikkuna" ja valitse "Näytä ikkunat aina päällimmäisinä". Tämä ominaisuus on erityisen kätevä ääniluento-opiskelun aikana, kun et halua keskeytyksiä.
 
 ## Pikanäppäimet (vain Mac)
 
@@ -189,28 +189,28 @@ Sisältää yleiset äänisoittimen asetukset toistojononhallintaa, ääniläht�
 **Käytettävissä olevat asetukset:**
 
 - **Toistotila**: vaihda toistotilaa määrittääksesi äänisoittimen käyttäytymisen kappaleen toiston päättyessä. Sinulla on useita vaihtoehtoja:  
-  - "Toista kaikki" – kaikkien kappaleiden silmukaksi soittojonossasi.  
-  - "Toista yksi" – vain nykyisen kappaleen toistamiseen.  
-  - "Pysäytä toisto" – toiston keskeyttämiseksi kun nykyinen kappale päättyy.  
-  - "Ei toistoa" – jonon läpikäymiseen ilman toistoa.
+  - "Jatkuva toisto: Kaikki" – kaikkien kappaleiden silmukaksi soittojonossasi.  
+  - "Jatkuva toisto: Yksi" – vain nykyisen kappaleen toistamiseen.  
+  - "Jatkuva toisto: Pysäytä" – toiston keskeyttämiseksi kun nykyinen kappale päättyy.  
+  - "Jatkuva toisto: Poistettu käytöstä" – jonon läpikäymiseen ilman toistoa.
 
-- **Satunnaistoistotila**: vaihda kappaleiden järjestys satunnaisesti. Tämä toiminto muuttaa kappaleiden järjestyksen jonossa ja kappaleet soivat yksi kerrallaan uudessa järjestyksessä. Käytettävissä olevat arvot: "Satunnaistoisto pois", "Satunnaistoisto päällä".
+- **Satunnaistoistotila**: vaihda kappaleiden järjestys satunnaisesti. Tämä toiminto muuttaa kappaleiden järjestyksen jonossa ja kappaleet soivat yksi kerrallaan uudessa järjestyksessä. Käytettävissä olevat arvot: "Sekoita: Poistettu käytöstä", "Sekoita: Aktivoitu".
 
-- **Ääniprocessori**: Mahdolliset arvot: AVFoundation ja CoreAudio. Oletuksena käytetään AVFoundation-ääniprocessoria. iOS-versioissa 17.0–17.6 tunnetun AVFoundation-ääniprocessori-ongelman vuoksi crossfade-toisto-ominaisuutta ja äänen taajuuskorjainta ei voida käyttää samanaikaisesti. Voidaksesi nauttia sekä crossfade-toistosta että äänen taajuuskorjaimesta iOS 17.0-17.6:ssa, vaihda CoreAudio-ääniprocessoriin.
+- **Toistomoottori**: Mahdolliset arvot: Vakio (AVFoundation) ja Äänitehosteet (CoreAudio). Oletuksena käytetään Vakio-toistomoottoria. Ristihäivytys, tilaääni ja sävelkorkeuden algoritmi toimivat vain Vakio-moottorilla; katkeamaton toisto, äänitehosteet, sävelkorkeuden korjaus sekä äänilähdön näytteenottotaajuus ja kanavien määrä toimivat vain Äänitehosteet-moottorilla. Kun otat ristihäivytyksen tai katkeamattoman toiston käyttöön, sovellus vaihtaa sitä tukevaan moottoriin. Äänentaajuuskorjain toimii molemmilla moottoreilla, mutta iPhonessa ja iPadissa, joissa on iOS 17.0-17.6, sitä ei voi käyttää yhdessä ristihäivytyksen kanssa tunnetun iOS-ongelman vuoksi.
 
-- **Äänilähdön näytteenottotaajuus**: Tämä mahdollistaa äänilähdön näytteenottotaajuuden asettamisen 8 KHz:stä 384 KHz:iin. Tämä ominaisuus on saatavilla, jos CoreAudio-ääniprocessori on valittu.
+- **Äänilähdön näytteenottotaajuus**: Tämä mahdollistaa äänilähdön näytteenottotaajuuden asettamisen 8 KHz:stä 384 KHz:iin. Tämä ominaisuus on saatavilla, jos Äänitehosteet-toistomoottori on valittu.
 
-- **Äänilähdön kanavien määrä**: Tämä mahdollistaa äänilähdön kanavien määrän asettamisen. Mahdolliset arvot ovat MONO ja STEREO. Tämä ominaisuus on saatavilla, jos CoreAudio-ääniprocessori on valittu.
+- **Äänilähdön kanavien määrä**: Tämä mahdollistaa äänilähdön kanavien määrän asettamisen. Mahdolliset arvot ovat MONO ja STEREO. Tämä ominaisuus on saatavilla, jos Äänitehosteet-toistomoottori on valittu.
 
-- **Äänen sävelkorkeusalgoritmi**: Tämä mahdollistaa sävelkorkeudenkorjaukseen käytettävän äänen sävelkorkeusalgoritmin asettamisen. Käytettävissä olevat arvot ovat "Aikataso", "Spektraalinen" ja "Varispeed". Hyödyllinen jos tarvitset toistonopeuden kasvattamista.
+- **Sävelkorkeuden algoritmi**: Tämä mahdollistaa sävelkorkeudenkorjaukseen käytettävän äänen sävelkorkeusalgoritmin asettamisen. Käytettävissä olevat arvot ovat "Aikataso", "Spektraalinen" ja "Varispeed". Hyödyllinen jos tarvitset toistonopeuden kasvattamista.
 
-- **Tilaääni**: Tilaääni käyttää psykoakustisia menetelmiä luomaan immersiivisempää äänikokemusta. Mahdolliset arvot: Poistettu käytöstä, Mono ja Stereo, Monikanava, Mono Stereo Monikanava.
+- **Tilaääni**: Tilaääni käyttää psykoakustisia menetelmiä luomaan immersiivisempää äänikokemusta. Mahdolliset arvot: Poistettu käytöstä, Mono ja Stereo, Monikanava, Mono, stereo ja monikanavainen.
 
 - **Äänilähtötila**: (saatavilla vain iOS:ssa) mahdollistaa sekaäänilähdetilan asettamisen, jotta tämän sovelluksen ääni sekoittuu muiden sovellusten kanssa. [Ohjeet saatavilla täällä].
 
-- **Tallenna toistosijainti**: varmistaa, että sovellus tallentaa ja palauttaa toistosijainnin musiikkikirjastosi kappaleille.
+- **Tallenna toistopaikka**: varmistaa, että sovellus tallentaa ja palauttaa toistosijainnin musiikkikirjastosi kappaleille.
 
-- **Tallenna äänisoittimen tila**: tallentaa äänisoittimen tilan ennen sovelluksen sulkemista.
+- **Tallenna toistojono**: tallentaa toistojonon ennen sovelluksen sulkemista.
 
 Kun olet ottanut molemmat ominaisuudet käyttöön, avaa mikä tahansa kansio, albumi, artisti tai genre Evermusic-sovelluksessa. Näet "Jatka toistoa" -painikkeen näytön yläosassa. Napauta jatkaaksesi.
 
@@ -218,11 +218,11 @@ Kun olet ottanut molemmat ominaisuudet käyttöön, avaa mikä tahansa kansio, a
 
 Mahdollistaa äänisoittimen näytön ulkoasun mukauttamisen ja ohitusajan säädinten konfiguroinnin.
 
-- **Äänisoittimen näyttötyyli**: Valitse komponenttien sijainti äänisoittimen päänäytöllä.
+- **Äänisoittimen näytön tyyli**: Valitse komponenttien sijainti äänisoittimen päänäytöllä.
 - **Albumikansien vierityylitapa**: Valitse haluamasi albumikansien vierityylitapa.
 - **Lisäelementit**: Ota käyttöön "Äänimuototiedot" ja "Äänen äänenvoimakkuuden liukusäädin" näyttääksesi ne äänisoittimen näytöllä.
-- **Päänäytön toiminnot**: Valitse näkyvät painikkeet kuten Toisto, Satunnaistoisto, Uniajastin, Chromecast, AirPlay, Kirjanmerkit, Nopeus, Sanoitukset jne.
-- **Toistosäätimet lukitusnäytöllä**: Ota käyttöön Ohitusaika, Lisää kirjanmerkki, Lisää suosikkeihin ja muut säätimet lukitusnäytöllä.
+- **Toiminnot päänäytössä**: Valitse näkyvät painikkeet kuten Toisto, Satunnaistoisto, Uniajastin, Chromecast, AirPlay, Kirjanmerkit, Nopeus, Sanoitukset jne.
+- **Toiston säätimet lukitusnäytöllä**: Ota käyttöön Ohitusaika, Lisää kirjanmerkki, Lisää suosikkeihin ja muut säätimet lukitusnäytöllä.
 - **Ohitusajan painikkeet**: Valitse aikaväli ohituspainikkeille.
 
 ### Tiedoston lataaminen
@@ -230,9 +230,9 @@ Mahdollistaa äänisoittimen näytön ulkoasun mukauttamisen ja ohitusajan sää
 - **Verkkotyyppi**: Valitse Wi-Fi:n tai Wi-Fi:n ja mobiiliverkon välillä.
 - **Esilatausaika**: Aseta puskurointiväli.
 - **Käytä suoraa URL-osoitetta**: Ota käyttöön suora suoratoisto jos tuettu.
-- **Optimoi kappaleen lataaminen**: Paranna vakautta AVFoundation-ääniprocessorille.
+- **Optimoi tiedostojen lataus**: Paranna vakautta Vakio-toistomoottorille.
 
-### Äänen taajuuskorjain
+### Äänentaajuuskorjain
 
 Muuta äänen taajuuskorjaimen konfiguraatiota ja esiasetuksia. Voit lukea lisää [täällä](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -242,11 +242,11 @@ Tämä mahdollistaa äänisoittimen toistonopeuden säätämisen. Tarkempia sä�
 
 ### Crossfade-toisto
 
-Crossfade mahdollistaa kappaleiden virtaavuuden saumattomasti jatkuvassa sekoituksessa. Seuraava kappale alkaa soida muutama sekunti ennen nykyisen päättymistä. Huomaa, että crossfade ei ole saatavilla AirPlaylle ja Google Chromecastille. Tällä näytöllä voit valita keston, jonka ajan nykyinen ja seuraava kappale soivat samanaikaisesti. Jos sinulla on ongelmia crossfade-toiston ja äänen taajuuskorjaimen samanaikaisen käytön kanssa, harkitse ääniprocessorin vaihtamista kuten yllä on kuvattu.
+Crossfade mahdollistaa kappaleiden virtaavuuden saumattomasti jatkuvassa sekoituksessa. Seuraava kappale alkaa soida muutama sekunti ennen nykyisen päättymistä. Huomaa, että crossfade ei ole saatavilla AirPlaylle ja Google Chromecastille. Tällä näytöllä voit valita keston, jonka ajan nykyinen ja seuraava kappale soivat samanaikaisesti. Crossfade toimii vain Vakio-toistomoottorilla, eikä sitä voi iOS 17.0-17.6:ssa käyttää yhdessä äänentaajuuskorjaimen kanssa.
 
 ### Tauoton toisto
 
-Tauoton toisto varmistaa, että kappaleet soivat ilman keskeytyksiä tai hiljaisuutta välissä. Se on täydellinen genreille kuten klassinen musiikki, liveäänitteet ja konseptalbumit. Jos sinulla on ongelmia tauottoman toiston kanssa, harkitse ääniprocessorin vaihtamista kuten yllä on kuvattu.
+Tauoton toisto varmistaa, että kappaleet soivat ilman keskeytyksiä tai hiljaisuutta välissä. Se on täydellinen genreille kuten klassinen musiikki, liveäänitteet ja konseptalbumit. Tauoton toisto toimii vain Äänitehosteet-toistomoottorilla; sen käyttöönotto vaihtaa moottoriksi Äänitehosteet ja poistaa crossfaden käytöstä.
 
 ### Toiston välimuisti
 

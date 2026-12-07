@@ -12,7 +12,7 @@ Everdisk mengubah iPhone atau iPad Anda menjadi **drive nirkabel** sekaligus pus
 
 Aplikasi ini menjalankan **lima server sekaligus**, sehingga setiap perangkat bisa terhubung dengan caranya masing-masing:
 
-- **TV & Pusat Media (DLNA)** - smart TV dan media player menemukan foto, video, dan musik Anda dengan sendirinya.
+- **TV & Media Center (DLNA)** - smart TV dan media player menemukan foto, video, dan musik Anda dengan sendirinya.
 - **Peramban (HTTP)** - siapa pun cukup membuka tautan di peramban web untuk melihat dan mengunduh file Anda.
 - **Komputer (WebDAV)** - perangkat Anda muncul sebagai network drive biasa di Finder, Windows, atau Linux.
 - **Komputer (Lanjutan) (SMB)** - network drive untuk Mac, Windows, dan Linux, dibangun di atas berbagi file yang sudah ada di sistem tersebut; di Mac perangkat Anda muncul dengan sendirinya di bilah samping Finder. Ini satu-satunya koneksi yang bisa Anda enkripsi, dengan enkripsi SMB3 (AES).

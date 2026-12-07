@@ -10,7 +10,7 @@ keywords: ["vis indlejrede sangtekster iPhone", "Evermusic vis sangtekster", "LR
 {{< ls-author-byline >}}
 
 
-**Resumé:** Evermusic til iPhone og Mac viser indlejrede sangtekster, kommentartags og eksterne .lrc-filer for ethvert lydspor. Åbn afspilleren, tryk på Flere handlinger, og vælg derefter Kommentarer for at se sangtekster i tre tilstande: Kommentarer, Indlejrede sangtekster og LRC-fil.
+**Resumé:** Evermusic til iPhone og Mac viser indlejrede sangtekster, kommentartags og eksterne .lrc-filer for ethvert lydspor. Åbn afspilleren, tryk på Flere handlinger, og vælg derefter Sangtekster for at se sangtekster i tre tilstande: Kommentarer, Indlejrede sangtekster og LRC-fil.
 
 Opdag hvordan du nemt kan se indlejrede sangtekster til din musik på din iPhone eller Mac med **Evermusic**-appen. Uanset om det er tekst, sangtekster, kommentarer eller LRC-filer, vil denne guide vise dig trin for trin, hvordan du kan få adgang til og nyde dine sangtekster problemfrit.
 
@@ -25,10 +25,10 @@ Opdag hvordan du nemt kan se indlejrede sangtekster til din musik på din iPhone
 3. Tryk på knappen **Flere handlinger** i øverste højre hjørne.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Vælg menupunktet **Kommentarer**.  
+4. Vælg menupunktet **Sangtekster**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. På skærmen **Sporkommentarer** kan du swipe for at skifte mellem tre visningstilstande:
+5. På skærmen **Sangtekster** kan du swipe for at skifte mellem tre visningstilstande:
    - **Kommentarer**
    - **Indlejrede sangtekster**
    - **LRC-fil**
@@ -48,17 +48,17 @@ Opdag hvordan du nemt kan se indlejrede sangtekster til din musik på din iPhone
 
 ## Aktivér hurtig adgang til kommentarer fra lydafspilleren
 
-Du kan skifte mellem visningerne **Artwork**, **Kø** og **Kommentarer** ved hjælp af visningstoglen på lydafspillerskærmen.
+Du kan skifte mellem visningerne **Albumcover**, **Kø** og **Sangtekster** ved hjælp af visningstoglen på lydafspillerskærmen.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Gå til **Indstillinger > Lydafspiller > Personalisering**
-2. Rul til **Knapper på hovedskærmen**
-3. Aktivér menupunktet **Kommentarer**
+2. Rul til **Handlinger på hovedskærmen**
+3. Aktivér menupunktet **Sangtekster**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Vend tilbage til hovedafspilleren og tryk på **lydkøknappen** flere gange for at skifte mellem visninger og nå skærmen **Kommentarer**.
+Vend tilbage til hovedafspilleren og tryk på **lydkøknappen** flere gange for at skifte mellem visninger og nå skærmen **Sangtekster**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Det er ubesværet at se indlejrede sangtekster, kommentarer eller synkroniserede
 ## Ofte stillede spørgsmål
 
 {{% ls-details title="Hvordan ser jeg indlejrede sangtekster på min iPhone?" closed="true" %}}
-Åbn Evermusic, afspil en sang, tryk på Flere handlinger i fuldskærmsafspilleren, og vælg Kommentarer. Swipe til fanen Indlejrede sangtekster for at se sangtekster gemt i lydfilens tags.
+Åbn Evermusic, afspil en sang, tryk på Flere handlinger i fuldskærmsafspilleren, og vælg Sangtekster. Swipe til fanen Indlejrede sangtekster for at se sangtekster gemt i lydfilens tags.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er en LRC-fil, og hvordan fungerer den?" closed="true" %}}

@@ -1,5 +1,5 @@
 ---
-title: "Afspilningslister"
+title: "Playlister"
 date: 2020-02-01
 description: "Lær at oprette, importere, administrere og tilpasse afspilningslister i Flacbox på iPhone, iPad og Mac. Byg afspilningslister fra cloud- og lokale filer, importer M3U / M3U8 / CUE, omarranger sange, rediger coverbillede, arkiver til ZIP, eksporter til M3U / CSV / TXT og brug offline-tilstand."
 keywords: [
@@ -15,7 +15,7 @@ readingTime: 7
 ---
 
 
-I sektionen Afspilningslister finder du nyttige værktøjer til at administrere dine musiksamlinger. Dette område viser alle dine afspilningslister på ét sted. Øverst er der en knap **"..."** i navigationslinjen, der åbner en menu med forskellige afspilningslistemuligheder, samt en værktøjslinje med hurtige handlinger som Søg, Afspil alle og Bland alle. Hver afspilningsliste har også sin egen **"..."**-knap ved siden af titlen, der giver dig flere muligheder for netop den afspilningsliste.
+I sektionen Playlister finder du nyttige værktøjer til at administrere dine musiksamlinger. Dette område viser alle dine afspilningslister på ét sted. Øverst er der en knap **"..."** i navigationslinjen, der åbner en menu med forskellige afspilningslistemuligheder, samt en værktøjslinje med hurtige handlinger som Søg, Afspil alle og Bland alle. Hver afspilningsliste har også sin egen **"..."**-knap ved siden af titlen, der giver dig flere muligheder for netop den afspilningsliste.
 
 Afspilningslister i Flacbox kan indeholde en blanding af online cloud-numre, offline downloadede filer og lokale filer fra din enhed — alt i én afspilningsliste — og afspilles problemfrit sammen.
 
@@ -34,13 +34,13 @@ Dette åbner dialogen Tilføj sange, hvor du kan håndplukke de numre, du vil in
 - **Filer på denne enhed** — lydfiler placeret andre steder på din enhed, ikke i denne applikation.
 - **Forbindelser** — online filer placeret i dine tilsluttede cloudlagringstjenester.
 
-Som standard kan du kun tilføje et enkelt nummer til en afspilningsliste én gang. Hvis du vil tillade dubletter, skal du aktivere denne funktion i Indstillinger → Musikbibliotek → Afspilningslister → Dubletter i en afspilningsliste → Aktiver.
+Som standard kan du kun tilføje et enkelt nummer til en afspilningsliste én gang. Hvis du vil tillade dubletter, skal du aktivere denne funktion i Indstillinger → Bibliotek → Playlister → Duplikater i en playliste → Aktiver.
 
 ## Importer afspilningsliste
 
 I Flacbox har vi tilføjet M3U / M3U8 / CUE-filimport, så du ikke manuelt skal genskabe afspilningslister efter at have skiftet fra en anden afspiller.
 
-Gå først til sektionen Afspilningslister. Tryk derefter på knappen Mere i øverste højre hjørne. Vælg Importer afspilningsliste i menuen.
+Gå først til sektionen Playlister. Tryk derefter på knappen Mere i øverste højre hjørne. Vælg Importer afspilningsliste i menuen.
 
 Vælg filplaceringen på den næste skærm. Understøttede muligheder inkluderer:
 
@@ -60,7 +60,7 @@ Når du åbner en afspilningsliste, vises skærmen Afspilningslistedetaljer. Du 
 - **Søg** — udfør en søgning inden for den aktuelle afspilningsliste.
 - **Afspil alle** — tilføjer alle numre fra den aktuelle afspilningsliste til afspillerkøen.
 - **Bland alle** — som **Afspil alle**, men blander numrene, inden de tilføjes til lydafspillerens kø.
-- **Offline-tilstand** — downloader alle numre fra denne afspilningsliste til lokale filer. Nye elementer tilføjet til afspilningslisten downloades også automatisk.
+- **Offlinetilstand** — downloader alle numre fra denne afspilningsliste til lokale filer. Nye elementer tilføjet til afspilningslisten downloades også automatisk.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox afspilningslistedetaljerskærm" image="/docs/guide/flacbox/img/playlist-details-screen.webp" >}}
@@ -74,12 +74,12 @@ Du kan tilgå handlinger for en afspilningsliste ved at trykke på knappen **"..
 - **Afspil næste** — tilføjer afspilningslistenumre til toppen af den eksisterende afspillerkø.
 - **Afspil senere** — tilføjer afspilningslistenumre til bunden af den eksisterende afspillerkø.
 - **Rediger billede** — ændrer afspilningslistens coverbillede.
-- **Aktiver offline-tilstand** — slår offline-tilstand til for afspilningslisten. Både eksisterende og nye numre downloades automatisk. Læs mere om offline-tilstand [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Eksporter sangliste** — eksporterer denne afspilningsliste til **M3U / M3U8 / CSV / TXT** som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Føj til arkiv** — arkiverer denne afspilningsliste (inkl. m3u-fil, albumcover og alle numre) i en enkelt ZIP som beskrevet [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Premium-funktion.
+- **Aktivér offlinetilstand** — slår offline-tilstand til for afspilningslisten. Både eksisterende og nye numre downloades automatisk. Læs mere om offline-tilstand [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+- **Eksportér liste** — eksporterer denne afspilningsliste til **M3U / M3U8 / CSV / TXT** som beskrevet [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Tilføj til arkiv** — arkiverer denne afspilningsliste (inkl. m3u-fil, albumcover og alle numre) i en enkelt ZIP som beskrevet [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Premium-funktion.
 - **Tilføj sange** — tilføjer flere sange til den aktuelle afspilningsliste.
 - **Omdøb** — omdøber afspilningslisten.
-- **Slet afspilningsliste** — sletter afspilningslisten fra musikbiblioteket. **Denne handling kan ikke fortrydes.**
+- **Slet playliste** — sletter afspilningslisten fra musikbiblioteket. **Denne handling kan ikke fortrydes.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox – Flere handlinger for en afspilningsliste på hovedskærmen" image="/docs/guide/flacbox/img/more-actions-for-playlist-in-playlists-main-screen.webp" >}}
@@ -93,21 +93,21 @@ Du kan tilgå handlinger for en afspilningsliste ved at trykke på knappen **"..
 - **Afspil næste** — tilføjer afspilningslistenumre til toppen af den eksisterende afspillerkø.
 - **Afspil senere** — tilføjer afspilningslistenumre til bunden af den eksisterende afspillerkø.
 - **Tilføj sange** — tilføjer nye sange til afspilningslisten.
-- **Omarranger sange** — skifter manuelt rækkefølgen af sange i afspilningslisten ved hjælp af træk-og-slip.
+- **Skift rækkefølgen af sangene** — skifter manuelt rækkefølgen af sange i afspilningslisten ved hjælp af træk-og-slip.
 - **Omdøb** — omdøber den aktuelle afspilningsliste.
 - **Rediger billede** — ændrer albumcoverbilledet for den aktuelle afspilningsliste.
-- **Eksporter sangliste** — eksporterer denne afspilningsliste til **M3U / M3U8 / CSV / TXT**. Læs mere [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Føj til arkiv** — ZIP-komprimerer den aktuelle afspilningsliste inkl. alle numre og m3u-fil. Læs mere [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sorter** — ændrer rækkefølgen af numre i afspilningslisten. Sorteringsmuligheder inkluderer **Sangtitel, Sangnummer, Album, Kunstner, Albumkunstner, Genre, Komponist, Bedømmelse, År, Slag pr. minut, Varighed, Filnavn, Filændringsdato, Filoprettelsesdato** og **Manuel**. Sorteringsindstillingen **Manuel** giver mulighed for manuel omarrangering af sange ved hjælp af træk-og-slip.
+- **Eksportér liste** — eksporterer denne afspilningsliste til **M3U / M3U8 / CSV / TXT**. Læs mere [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Tilføj til arkiv** — ZIP-komprimerer den aktuelle afspilningsliste inkl. alle numre og m3u-fil. Læs mere [her](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Sorter** — ændrer rækkefølgen af numre i afspilningslisten. Sorteringsmuligheder inkluderer **Titel på nummeret, Spornummer, Album, Kunstner, Albumkunstner, Genre, Komponist, Bedømmelse, År, Slag pr. minut, Varighed, Filnavn, Filændringsdato, Filoprettelsesdato** og **Manuel**. Sorteringsindstillingen **Manuel** giver mulighed for manuel omarrangering af sange ved hjælp af træk-og-slip.
 - **Søg** — søger efter en bestemt sang inden for den aktuelle afspilningsliste.
 - **Gitter / Liste** — ændrer skærmlayoutpræsentation.
-- **Slet afspilningsliste** — sletter afspilningslisten fra musikbiblioteket. Denne handling sletter ikke numre fra dit lager, men **den kan ikke fortrydes**.
+- **Slet playliste** — sletter afspilningslisten fra musikbiblioteket. Denne handling sletter ikke numre fra dit lager, men **den kan ikke fortrydes**.
 
 ## Ændring af sangrækkefølge i en afspilningsliste
 
 For at ændre rækkefølgen af sange i en afspilningsliste skal du trykke på knappen **"..."** i øverste højre hjørne og vælge **Vælg** for at gå i valgstilstand. Brug omarranger-kontrollen og træk-og-slip-gestikker nær hvert nummer for at flytte dem op eller ned. Tryk på omarranger-kontrollen for at flytte nummeret til toppen af listen. For at afslutte valgstilstand og anvende ændringer skal du trykke på **Færdig**.
 
-For en endnu enklere arbejdsgang på lange afspilningslister skal du vælge Flere handlinger → Omarranger sange for at gå i dedikeret træk-og-slip-omarranger-tilstand.
+For en endnu enklere arbejdsgang på lange afspilningslister skal du vælge Flere handlinger → Skift rækkefølgen af sangene for at gå i dedikeret træk-og-slip-omarranger-tilstand.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox – Omarranger sange i en afspilningsliste" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -123,7 +123,7 @@ For at ændre coverbilledet for en afspilningsliste skal du trykke på knappen *
 
 ## Sletning af flere sange fra en afspilningsliste
 
-Åbn afspilningslisten, tryk på knappen **"..."** i øverste højre hjørne, og vælg **Vælg** for at gå i valgstilstand. Vælg de numre, du vil slette, og tryk på **Slet fra afspilningsliste** nederst på skærmen. Bekræft ved at trykke på **Færdig**.
+Åbn afspilningslisten, tryk på knappen **"..."** i øverste højre hjørne, og vælg **Vælg** for at gå i valgstilstand. Vælg de numre, du vil slette, og tryk på **Fjern fra playliste** nederst på skærmen. Bekræft ved at trykke på **Færdig**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox – valgstilstand på afspilningslistedetaljerskærmen" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -135,16 +135,16 @@ Hvert nummer i en afspilningsliste har en liste over handlinger, tilgængeligt v
 
 - **Afspil næste** — tilføjer nummeret til toppen af afspillerkøen.
 - **Afspil senere** — tilføjer nummeret til bunden af afspillerkøen.
-- **Føj til en afspilningsliste** — tilføjer nummeret til en anden afspilningsliste.
-- **Føj til favoritter** — markerer nummeret som en favorit for hurtig adgang.
-- **Downloade** — gør nummeret tilgængeligt offline. Det vises i overførselskøen og i fanen **Lokale filer** i sektionen **Downloadet musik** i musikbiblioteket.
-- **Redigere lydtags** — åbner den indbyggede tag-editor til ændring af nummers metadata.
+- **Tilføj til playliste** — tilføjer nummeret til en anden afspilningsliste.
+- **Tilføj til favoritter** — markerer nummeret som en favorit for hurtig adgang.
+- **Download** — gør nummeret tilgængeligt offline. Det vises i overførselskøen og i fanen **Lokale filer** i sektionen **Filer i denne app** i musikbiblioteket.
+- **Rediger lydtags** — åbner den indbyggede tag-editor til ændring af nummers metadata.
 - **Åbn i** — eksporterer nummeret og åbner det i en anden app.
 - **Vis i mappe** — afslører mappen, hvor lydfilen er placeret.
 - **Vis i Finder** — for filer importeret fra din Mac afslører dette mappen, hvor lydfilen er placeret på din Mac.
-- **Slet fra afspilningsliste** — sletter nummeret fra afspilningslisten.
-- **Slet fra cloudtjeneste** — sletter nummeret fra afspilningslisten og den tilknyttede cloudtjeneste. **Denne handling kan ikke fortrydes.**
-- **Slet fra musikbibliotek** — sletter nummeret fra musikbiblioteket, mens filen i lagringen forbliver uberørt.
+- **Fjern fra playliste** — sletter nummeret fra afspilningslisten.
+- **Slet fra cloud-lagring** — sletter nummeret fra afspilningslisten og den tilknyttede cloudtjeneste. **Denne handling kan ikke fortrydes.**
+- **Slet fra biblioteket** — sletter nummeret fra musikbiblioteket, mens filen i lagringen forbliver uberørt.
 
 ## Tilgængelighed
 
@@ -153,7 +153,7 @@ Flacbox er fuldt tilgængeligt med **VoiceOver**-teknologi, hvilket sikrer, at h
 ### Justering af nummers position på en afspilningsliste med VoiceOver
 
 1. Åbn en afspilningsliste og tryk på knappen **Mere**.
-2. Vælg **Skift sangrækkefølge**. Visningen skifter til redigeringstilstand.
+2. Vælg **Skift rækkefølgen af sangene**. Visningen skifter til redigeringstilstand.
 3. Tryk på ikonet for omarranger-indikatoren nær nummertitlen for at give det fokus.
 4. **Dobbeltryk** hurtigt på ikonet for omarranger-indikatoren. Ved andet tryk skal du ikke slippe fingeren — hold den, indtil du hører en lyd, der indikerer, at cellen er klar til at blive flyttet.
 5. Nu kan du flytte cellen til en ny position.

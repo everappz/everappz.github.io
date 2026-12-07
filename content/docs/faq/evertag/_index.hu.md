@@ -75,7 +75,7 @@ Igen. Az Evertag csak **hivatalos felhőszolgáltató SDK-kat és titkosított k
 A hitelesítési token az eszközön a biztonságos rendszer **Kulcstárban** tárolódik, soha nem kerül a szervereinkre. A csatlakoztatott felhőszolgáltatásból letöltött fájlok az alkalmazás "Dokumentumok" könyvtárába kerülnek, és bármikor eltávolíthatja azokat a beépített fájlkezelőből.<br><br>
 
 Az Evertag nem oszt meg semmilyen információt a csatlakoztatott felhőfiókjából. A hozzáférést bármikor visszavonhatja:<br>
-• Az Evertagban — nyissa meg a felhőfiókot, nyomja meg a **…** gombot, és válassza a **Kibővítés megszüntetése** lehetőséget. A hitelesítési token eltávolítódik az eszközéről.<br>
+• Az Evertagban — nyissa meg a felhőfiókot, nyomja meg a **…** gombot, és válassza a **Leválasztás** lehetőséget. A hitelesítési token eltávolítódik az eszközéről.<br>
 • A felhőszolgáltató weboldalán — jelentkezzen be, lépjen a harmadik féltől származó alkalmazások / csatlakoztatott alkalmazások oldalra, és távolítsa el az Evertagot a listából.<br><br>
 
 Ha törli az Evertagot az eszközéről, az összes letöltött adat és hozzáférési token törlődik vele együtt.<br><br>
@@ -88,7 +88,7 @@ Az Evertag minimális szolgáltatáskészletet használ elemzéshez és összeom
 {{% /ls-details %}}
 
 {{% ls-details title="Megvédhetem az Evertagot jelszóval vagy Face ID-vel?" closed="true" %}}
-Igen. Nyissa meg a **Beállítások → Jelszó** menüt, és állítson be egy 4 vagy 6 jegyű kódot. Az engedélyezés után az Evertag minden alkalommal kérni fogja a jelszót (vagy Face ID / Touch ID-t, ha bekapcsolja) az alkalmazás előtérbe kerülésekor.<br><br>
+Igen. Nyissa meg a **Beállítások → Jelkód** menüt, és állítson be egy 4 vagy 6 jegyű kódot. Az engedélyezés után az Evertag minden alkalommal kérni fogja a jelszót (vagy Face ID / Touch ID-t, ha bekapcsolja) az alkalmazás előtérbe kerülésekor.<br><br>
 
 A jelszó helyileg tárolódik az iOS Kulcstárban — nincs online helyreállítás. Tiltsa le ugyanarról a Beállítások képernyőről, ha már nem szükséges a védelem.<br><br>
 {{% /ls-details %}}
@@ -112,12 +112,12 @@ Tekintse meg a [Tag mezőleképezések](/docs/guide/evertag/evertag-tag-field-ma
 {{% /ls-details %}}
 
 {{% ls-details title="Tud az Evertag ID3v2.3 vagy ID3v2.4 formátumban tageket írni?" closed="true" %}}
-Igen. Nyissa meg a **Beállítások → Audio tagek szerkesztője → Tag mentési beállítások** menüt, és kapcsolja be vagy ki az **ID3v2.4** funkciót.<br><br>
+Igen. Nyissa meg a **Beállítások → Audiocímke-szerkesztő → Tag mentési beállítások** menüt, és kapcsolja be vagy ki az **ID3v2.4** funkciót.<br><br>
 
 • **ID3v2.4 bekapcsolva** (alapértelmezett) — modern szabvány teljes UTF-8 támogatással, többértékes keretekkel és gazdagabb metaadatokkal. Ideális jelenlegi asztali lejátszókhoz, zenekezelőkhöz és a legtöbb modern autós sztereóhoz.<br>
 • **ID3v2.4 kikapcsolva** — a szélesebb körben támogatott **ID3v2.3** formátumban menti a tageket. Használja ezt, ha egy régebbi eszköz, autós fejegység vagy DJ szoftver szerkesztés után üres tageket mutat.<br><br>
 
-Ugyanez a beállítási oldal teszi közzé a **Duplikált tagek** opciót, amely a közös metaadatokat egy fájl mindkét ID3 szakaszába írja, maximális kompatibilitás érdekében a régi lejátszókkal.<br><br>
+Ugyanez a beállítási oldal teszi közzé a **Duplikált címkék** opciót, amely a közös metaadatokat egy fájl mindkét ID3 szakaszába írja, maximális kompatibilitás érdekében a régi lejátszókkal.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Meg tudja az Evertag javítani a hibásan kódolt karaktereket az audio tagekben (cirill, kínai, japán stb.)?" closed="true" %}}
@@ -128,7 +128,7 @@ Használatához:<br>
 2. Nyomja meg a **Kódolás normalizálása** gombot a borítókép alatt.<br>
 3. Mentse el a fájlt.<br><br>
 
-Ha nem látja a gombot, engedélyezze a **Beállítások → Audio tagek szerkesztője → Gombok a főképernyőn** menüben. A kódolásjavítások különösen hasznosak Windows-on eredetileg tagelt könyvtárakhoz, ahol a tag olvasók alapértelmezés szerint ANSI / CP-1251 / Shift-JIS kódolást használnak UTF-8 helyett.<br><br>
+Ha nem látja a gombot, engedélyezze a **Beállítások → Audiocímke-szerkesztő → Gombok a főképernyőn** menüben. A kódolásjavítások különösen hasznosak Windows-on eredetileg tagelt könyvtárakhoz, ahol a tag olvasók alapértelmezés szerint ANSI / CP-1251 / Shift-JIS kódolást használnak UTF-8 helyett.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen felhőszolgáltatások támogatottak?" closed="true" %}}
@@ -140,7 +140,7 @@ Bármilyen személyes NAS-t, Apple Time Capsule-t vagy **SMB** vagy **WebDAV** p
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan adhatok hozzá új felhőfiókot?" closed="true" %}}
-Nyissa meg a **Kapcsolatok** lapot → nyomja meg a **Csatlakozás felhőtárhelyhez** gombot → válasszon egy szolgáltatót a listából (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru vagy Baidu Pan) → jelentkezzen be a szolgáltató hivatalos oldalán → nyomja meg a **Kész** gombot.<br><br>
+Nyissa meg a **Fájlok** lapot → nyomja meg a **Felhőtárhely csatlakoztatása** gombot → válasszon egy szolgáltatót a listából (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru vagy Baidu Pan) → jelentkezzen be a szolgáltató hivatalos oldalán → nyomja meg a **Kész** gombot.<br><br>
 
 Ha a csatlakozás sikertelen, ellenőrizze az internetkapcsolatot és a hitelesítő adatokat, és győződjön meg arról, hogy a kétfaktoros hitelesítés megfelelően van beállítva az adott szolgáltatáshoz. A **Premium** verzióban korlátlan számú fiókot adhat hozzá, és mélyen egymásba ágyazott mappákat rögzíthet a **Gyors hozzáférés** listához a Kapcsolatok képernyő tetején az egykattintásos böngészéshez.<br><br>
 {{% /ls-details %}}
@@ -152,37 +152,37 @@ Amikor megnyom egy távoli fájlt:<br>
 1. Az Evertag letölti azt egy ideiglenes mappába.<br>
 2. Szerkeszti a tageket megszokott módon.<br>
 3. A **Mentés** gomb megnyomásakor a frissített fájl újra feltöltődik ugyanarra a helyre a felhőben.<br>
-4. Az ideiglenes másolat eltávolítódik (vagy megmarad, a **Beállítások → Audio tagek szerkesztője → Online fájlok szerkesztése** beállítástól függően).<br><br>
+4. Az ideiglenes másolat eltávolítódik (vagy megmarad, a **Beállítások → Audiocímke-szerkesztő → Online fájlok szerkesztése** beállítástól függően).<br><br>
 
-A mentések viselkedését a **Beállítások → Audio tagek szerkesztője → Online fájlok frissítése** menüben vezérelheti: kérdezzen minden mentés előtt, töltse fel automatikusan, vagy hagyja ki a feltöltést teljesen (csak helyi szerkesztések).<br><br>
+A mentések viselkedését a **Beállítások → Audiocímke-szerkesztő → Online fájlok frissítése** menüben vezérelheti: kérdezzen minden mentés előtt, töltse fel automatikusan, vagy hagyja ki a feltöltést teljesen (csak helyi szerkesztések).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Használhatom az Evertagot NAS-szal, például Synology-val, QNAP-pal, Asustorral vagy Apple Time Capsule-lel?" closed="true" %}}
 Igen. Csatlakoztasson bármilyen NAS-t **SMB** vagy **WebDAV** segítségével — ez a két protokoll, amelyet minden nagyobb NAS gyártó (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) alapból támogat.<br><br>
 
-• **SMB** — nyomja meg a **Csatlakozás felhőtárhelyhez → SMB** gombot, adja meg az `smb://nas-ip-cim/megosztott-mappa-neve` értéket, válasszon protokollverziót (Auto / SMB1 / SMB2), adja meg a bejelentkezési adatokat + jelszót, nyomja meg a **Kész** gombot. Teljes oktatóanyag: [Zene streamelése Mac-ről vagy PC-ről SMB-n keresztül](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — nyomja meg a **Felhőtárhely csatlakoztatása → SMB** gombot, adja meg az `smb://nas-ip-cim/megosztott-mappa-neve` értéket, válasszon protokollverziót (Automatikus verzió / SMB1 / SMB2), adja meg a bejelentkezési adatokat + jelszót, nyomja meg a **Kész** gombot. Teljes oktatóanyag: [Zene streamelése Mac-ről vagy PC-ről SMB-n keresztül](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — ugyanaz a folyamat, de adja meg a `http://szerver-neve` vagy `https://szerver-neve` értéket SSL-hez. Teljes oktatóanyag: [NAS tárhely csatlakoztatása WebDAV-on keresztül](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — első osztályú integrációként támogatott (a generikus WebDAV-tól elkülönítve). Teljes oktatóanyag: [Synology NAS csatlakoztatása és zene hallgatása iPhone-on vagy Macon](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-A helyi hálózaton sugárzó eszközök automatikusan megjelennek a Kapcsolatok képernyő **Elérhető eszközök** részében.<br><br>
+A helyi hálózaton sugárzó eszközök automatikusan megjelennek a Fájlok lap **Helyi hálózat** szakaszában, az **Elérhető eszközök** alatt.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan frissíthetem automatikusan a fájl metaadatait egy felhőszolgáltatásban szerkesztés után?" closed="true" %}}
-A felhőfájlok mentési viselkedése a **Beállítások → Audio tagek szerkesztője → Online fájlok frissítése** menüben vezérelhető három lehetőséggel:<br><br>
+A felhőfájlok mentési viselkedése a **Beállítások → Audiocímke-szerkesztő → Online fájlok frissítése** menüben vezérelhető három lehetőséggel:<br><br>
 
-• **Megerősítési üzenet megjelenítése** *(alapértelmezett)* — az alkalmazás kérést küld, mielőtt visszatölti a szerkesztett fájlt a felhőbe.<br>
-• **Automatikus metaadat-frissítés** — az alkalmazás csendesen újra feltölti a fájlt azonnal, miután megnyomja a **Mentés** gombot a tag szerkesztőben.<br>
+• **Megerősítő üzenet megjelenítése** *(alapértelmezett)* — az alkalmazás kérést küld, mielőtt visszatölti a szerkesztett fájlt a felhőbe.<br>
+• **A fájl metaadatainak automatikus frissítése** — az alkalmazás csendesen újra feltölti a fájlt azonnal, miután megnyomja a **Mentés** gombot a tag szerkesztőben.<br>
 • **Ne frissítse a fájl metaadatait** — az alkalmazás kihagyja a feltöltést teljesen; a változtatások helyiek maradnak, és a felhőbeli másolat érintetlen marad.<br><br>
 
-Párosítsa ezt a **Beállítások → Audio tagek szerkesztője → Online fájlok szerkesztése** beállítással, hogy eldöntse, a helyileg letöltött másolat törlődjön-e (helyet takarít meg) vagy maradjon (gyorsabb újranyitás) minden szerkesztés után.<br><br>
+Párosítsa ezt a **Beállítások → Audiocímke-szerkesztő → Online fájlok szerkesztése** beállítással, hogy eldöntse, a helyileg letöltött másolat törlődjön-e (helyet takarít meg) vagy maradjon (gyorsabb újranyitás) minden szerkesztés után.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Miért nem jelennek meg a változtatásaim egy felhőfájl szerkesztése után?" closed="true" %}}
-Először ellenőrizze, hogy az **Online fájlok frissítése** beállítása nincs-e **Ne frissítse a fájl metaadatait** értékre állítva — ez a mód helyben tartja a változtatásokat, és soha nem tölt fel újra a felhőbe. Nyissa meg a **Beállítások → Audio tagek szerkesztője → Online fájlok frissítése** menüt, és válassza helyette a **Megerősítési üzenet megjelenítése** vagy az **Automatikus metaadat-frissítés** lehetőséget.<br><br>
+Először ellenőrizze, hogy az **Online fájlok frissítése** beállítása nincs-e **Ne frissítse a fájl metaadatait** értékre állítva — ez a mód helyben tartja a változtatásokat, és soha nem tölt fel újra a felhőbe. Nyissa meg a **Beállítások → Audiocímke-szerkesztő → Online fájlok frissítése** menüt, és válassza helyette a **Megerősítő üzenet megjelenítése** vagy **A fájl metaadatainak automatikus frissítése** lehetőséget.<br><br>
 
 Egyéb ellenőrzendő dolgok:<br>
 • **Írási engedélye van** a felhőmappához. Egyes megosztott / csak olvasható WebDAV / SMB csatlakozások csendesen elfogadják a feltöltést, de elvetik azt.<br>
-• A felhőszolgáltató nem jelentkeztette ki csendesen — nyissa meg a fiókot, és hitelesítse újra a **Kapcsolatok → … → Beállítások** menüből.<br>
+• A felhőszolgáltató nem jelentkeztette ki csendesen — nyissa meg a fiókot, és hitelesítse újra a **Fájlok → … → Beállítások** menüből.<br>
 • A felhőszolgáltatás asztali vagy webes kliense még szinkronizálhatja a régi verziót. Várjon egy percet, és frissítse.<br>
 • Ha **iCloud Drive**-ot használ, a fájl még feltölthet egy másik eszközről. Nyissa meg a fájlt az iOS Fájlok alkalmazásban, és erősítse meg, hogy a szinkronizálás jelzője már nem forog.<br><br>
 
@@ -190,7 +190,7 @@ Még mindig elakadt? Használja a **Beállítások → Visszajelzés küldése**
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan tölthetek le fájlokat a felhőtárhelyről?" closed="true" %}}
-Először legalább egy csatlakoztatott felhőfiókra van szüksége — nyissa meg a **Kapcsolatok** képernyőt, és adjon hozzá egy szolgáltatót.<br><br>
+Először legalább egy csatlakoztatott felhőfiókra van szüksége — nyissa meg a **Fájlok** lapot, és adjon hozzá egy szolgáltatót.<br><br>
 
 Fájlok vagy mappák letöltéséhez:<br>
 1. Nyissa meg a csatlakoztatott felhőtárhely-szolgáltatást.<br>
@@ -198,15 +198,15 @@ Fájlok vagy mappák letöltéséhez:<br>
 3. Nyomja meg a **További műveletek** (`…`) gombot a jobb felső sarokban, és válassza a **Kiválasztás** lehetőséget.<br>
 4. Jelölje be a szükséges fájlokat vagy mappákat, majd nyomja meg a **Letöltés** gombot.<br><br>
 
-A letöltések a **Helyi fájlok → Letöltések** mappába kerülnek, és megjelennek az **átviteli sorban** — nyissa meg a forgó nyilak ikonjáról a Helyi fájlok képernyő bal felső sarkában. Az alapértelmezett célmappát a **Beállítások → Fájlkezelő → Letöltött fájlok mentése ide** menüben módosíthatja, és a háttérátviteleket ugyanarról a képernyőről váltogathatja.<br><br>
+A letöltések a **Fájlok → Letöltések** mappába kerülnek, és megjelennek az **átviteli sorban** — nyissa meg a **Beállítások → Fájlkezelő → Fájlátviteli feladatok** menüből, vagy a navigációs sávon az átvitelek közben megjelenő **Fájlátvitelek** gombbal. Az alapértelmezett célmappát a **Beállítások → Fájlkezelő → Letöltött fájlok mentése ide** menüben módosíthatja, és a háttérátviteleket ugyanarról a képernyőről váltogathatja.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan kezelhetem a fájlokat egy hálózati tárhelyen?" closed="true" %}}
 Nyisson meg egy felhőmappát, nyomja meg a **…** gombot a jobb felső sarokban, és válassza a **Kiválasztás** lehetőséget a kijelölési módba lépéshez. Jelölőnégyzetek jelennek meg minden fájl és mappa mellett, így egy vagy több elemet kijelölhet.<br><br>
 
 A kijelölésen elérhető műveletek:<br>
-• **Audio címkék szerkesztése** — egy vagy több fájl megnyitása a [tag szerkesztőben](/docs/guide/evertag/evertag-guide-tag-editor/) (tömeges mód többszörös kijelöléshez).<br>
-• **Letöltés** — fájl(ok) vagy mappa másolása a **Helyi fájlok** részbe.<br>
+• **Audiocímkék szerkesztése** — egy vagy több fájl megnyitása a [tag szerkesztőben](/docs/guide/evertag/evertag-guide-tag-editor/) (tömeges mód többszörös kijelöléshez).<br>
+• **Letöltés** — fájl(ok) vagy mappa másolása a **Fájlok ebben az alkalmazásban** részbe.<br>
 • **Áthelyezés** — az elem áthelyezése egy másik mappába ugyanazon a felhőfiókon belül.<br>
 • **Átnevezés** — a fájl vagy mappa átnevezése a távoli szerveren.<br>
 • **Törlés** — a fájl vagy mappa végleges eltávolítása a felhőből (visszafordíthatatlan).<br>
@@ -217,27 +217,27 @@ Ha nincs hely minden műveletnek, az eszköztár egy **További műveletek** tú
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szerkeszthetem az iPhone-on vagy iPaden helyileg tárolt zenefájlok metaadatait?" closed="true" %}}
-Nyissa meg a **Helyi fájlok** menüt, és görgessen a **Fájlok ezen az iPhone-on** (vagy iPad / Mac) részhez.<br><br>
+Nyissa meg a **Fájlok** lapot, és görgessen a **Fájlok ezen: iPhone** (vagy iPad / Mac) részhez.<br><br>
 
 • Válassza a **Fájlok megnyitása…** lehetőséget egy vagy több hangfájl kijelöléséhez az eszköz bármely részéről, vagy a **Mappa megnyitása…** lehetőséget egy teljes mappa kiválasztásához.<br>
 • Erősítse meg a **Megnyitás** gombbal — a fájlok azonnal hozzáadódnak a szerkesztőhöz, **helyben szerkesztve**, és soha nem másolódnak az Evertagba.<br><br>
 
 **Gyors hozzáférés egy eszközmappához.** Hagyja ki a választót minden alkalommal azzal, hogy hozzáad egy mappát a részhez:<br>
-1. Nyissa meg a **Helyi fájlok** menüt.<br>
-2. Görgessen a **Fájlok ezen az eszközön** részhez, és nyomja meg a **Mappa csatlakoztatása** gombot.<br>
+1. Nyissa meg a **Fájlok** lapot.<br>
+2. Görgessen az **Az eszközön található fájlok** részhez, és nyomja meg a **Mappa csatlakoztatása** gombot.<br>
 3. Válassza ki a zenei mappát, és nyomja meg a **Megnyitás** gombot.<br><br>
 
-A mappa megjelenik a **Fájlok ezen az iPhone-on** listában olvasás/írás hozzáféréssel — ideális a rendszer Fájlok alkalmazásában vagy egy másik alkalmazás közzétett mappájában tárolt zenei könyvtárakhoz. A leválasztáshoz nyomja meg a **…** gombot a mappa mellett, és válassza a **Kibővítés megszüntetése** lehetőséget. Részletes oktatóanyag: [Helyi zenék lejátszása iPhone-on vagy Macon](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+A mappa megjelenik a **Fájlok ezen: iPhone** listában olvasás/írás hozzáféréssel — ideális a rendszer Fájlok alkalmazásában vagy egy másik alkalmazás közzétett mappájában tárolt zenei könyvtárakhoz. A leválasztáshoz nyomja meg a **…** gombot a mappa mellett, és válassza a **Leválasztás** lehetőséget. Részletes oktatóanyag: [Helyi zenék lejátszása iPhone-on vagy Macon](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan vihetek át zenét az Evertagba a számítógépemről?" closed="true" %}}
 Csatlakoztathatja számítógépét vagy NAS-át **SMB**, **WebDAV**, **Wi-Fi Drive** vagy **Finder File Sharing** (iTunes File Sharing régebbi macOS-en) segítségével.<br><br>
 
-**SMB** — nyomja meg a **Csatlakozás felhőtárhelyhez → SMB** gombot, adja meg az `smb://szamitogep-ip-cim/megosztott-mappa-neve` értéket, állítsa be a hitelesítő adatokat, nyomja meg a **Kész** gombot. Teljes oktatóanyag: [Fájlok átvitele számítógépről iPhone-ra SMB segítségével](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — nyomja meg a **Felhőtárhely csatlakoztatása → SMB** gombot, adja meg az `smb://szamitogep-ip-cim/megosztott-mappa-neve` értéket, állítsa be a hitelesítő adatokat, nyomja meg a **Kész** gombot. Teljes oktatóanyag: [Fájlok átvitele számítógépről iPhone-ra SMB segítségével](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — ugyanaz a folyamat `http://szerver-neve` értékkel (vagy `https://` SSL-hez). Teljes oktatóanyag: [NAS tárhely csatlakoztatása WebDAV-on keresztül](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — teljesen vezeték nélküli. Nyissa meg a **Kapcsolatok → Számítógép → Csatlakozás Wi-Fi-n** menüt, és indítsa el a szervert, majd nyissa meg a megjelenített URL-t a számítógép böngészőjében, és **húzza és ejtse** a fájlokat az oldalra. Mindkét eszköznek ugyanazon a Wi-Fi hálózaton kell lennie. Teljes oktatóanyag: [Fájlok vezeték nélküli átvitele Wi-Fi Drive segítségével](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — teljesen vezeték nélküli. Nyissa meg a **Fájlok → Számítógép → Csatlakozás Wi-Fi-n keresztül** menüt, és indítsa el a szervert, majd nyissa meg a megjelenített URL-t a számítógép böngészőjében, és **húzza és ejtse** a fájlokat az oldalra. Mindkét eszköznek ugyanazon a Wi-Fi hálózaton kell lennie. Teljes oktatóanyag: [Fájlok vezeték nélküli átvitele Wi-Fi Drive segítségével](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (vagy iTunes File Sharing régebbi macOS / Windows rendszeren) — csatlakoztassa iPhone-ját/iPadjét a számítógéphez kábellel, nyissa meg a **Finder → eszköze → Fájlok → Evertag** menüt, és húzza a fájlokat a megosztott mappába. Teljes oktatóanyag: [Helyi iTunes fájlok lejátszása iPhone-on](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -255,7 +255,7 @@ Használjon **tömeges módot** ugyanazon metaadat-változás egyszerre sok szá
 1. Nyissa meg a fájlokat tartalmazó mappát.<br>
 2. Nyomja meg a **További műveletek** (`…`) gombot → **Kiválasztás**.<br>
 3. Jelölje be a szerkeszteni kívánt fájlokat.<br>
-4. Nyomja meg az **Audio címkék szerkesztése** gombot.<br><br>
+4. Nyomja meg az **Audiocímkék szerkesztése** gombot.<br><br>
 
 **A tag szerkesztőből**<br>
 1. Nyisson meg bármilyen fájlt a mappából.<br>
@@ -273,7 +273,7 @@ Az új borítót a következő forrásokból szerezheti be:<br>
 • **Helyi fájlok / Letöltések** — bármilyen, már az eszközön lévő kép.<br>
 • **Csatlakoztatott felhőfiók** — irányítsa az Evertagot egy JPG/PNG fájlra a felhőjében.<br><br>
 
-A mentett kép minőségét a **Beállítások → Audio tagek szerkesztője → Albumborító méretezése** menüben vezérelheti — Kicsi / Közepes / Nagy / Extra Nagy, vagy "Deaktiválva" (Premium) az eredeti méret megtartásához.<br><br>
+A mentett kép minőségét a **Beállítások → Audiocímke-szerkesztő → Albumborító méretezése** menüben vezérelheti — Kicsi / Közepes / Nagy / Extra Nagy, vagy "Deaktiválva" (Premium) az eredeti méret megtartásához.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan találhatom meg automatikusan a hiányzó albumborítókat?" closed="true" %}}
@@ -281,15 +281,15 @@ Nyomja meg az **Albumborító keresése** gombot a borítókép alatt a tag szer
 
 Amikor megjelennek a keresési eredmények, hosszan nyomja meg a tetszett képet, és válassza a **Mentés a Fotókba** lehetőséget a rendszer menüjéből. Térjen vissza az Evertaghoz, nyomja meg a **kamera ikont** a borítón, válassza a **Fotókönyvtár** lehetőséget, és jelölje ki a mentett képet — a borító alkalmazódik a fájlra. Az Albumborító mentése gomb (ugyanazon menü alatt) lehetővé teszi a jelenlegi borító biztonsági mentését a Dokumentumok mappába későbbi újrafelhasználás céljából.<br><br>
 
-Ha az Albumborító keresése gomb nem látható, engedélyezze a **Beállítások → Audio tagek szerkesztője → Gombok a főképernyőn** menüben.<br><br>
+Ha az Albumborító keresése gomb nem látható, engedélyezze a **Beállítások → Audiocímke-szerkesztő → Gombok a főképernyőn** menüben.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Használja az Evertag a MusicBrainz-t?" closed="true" %}}
 Igen. Az Evertag automatikus és manuális tag keresése a **MusicBrainz** adatbázisán alapul — az egyik legnagyobb nyílt zenei metaadat-projekten, amely több mint 50 millió számot tartalmaz.<br><br>
 
 Két folyamat érhető el a tag szerkesztő alsó eszköztárából:<br>
-• **Audio tagek automatikus keresése** — a legjobb egyezés keresése meglévő előadó / album / cím metaadatok alapján.<br>
-• **Audio tagek manuális keresése** — válassza ki az albumot, a dalt és az alkalmazandó mezők pontos készletét.<br><br>
+• **Audiocímkék automatikus keresése** — a legjobb egyezés keresése meglévő előadó / album / cím metaadatok alapján.<br>
+• **Audiocímkék kézi keresése** — válassza ki az albumot, a dalt és az alkalmazandó mezők pontos készletét.<br><br>
 
 MusicBrainz azonosítókat közvetlenül is tárolhat: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID és még sok más (lásd a [Tag mezőleképezések](/docs/guide/evertag/evertag-tag-field-mappings/) referenciát). Ezek az azonosítók lehetővé teszik, hogy más MusicBrainz-tudatos alkalmazások (Picard, MusicBrainz Browser, Roon, Plex) megbízhatóan kereszthivatkozzák a számait.<br><br>
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ MusicBrainz azonosítókat közvetlenül is tárolhat: Album ID, Album Artist ID
 A dalszövegek a **kiterjesztett tag szerkesztőben** találhatók. Íme a gyors út:<br><br>
 
 1. Nyomja meg egy fájlt a tag szerkesztő megnyitásához.<br>
-2. Nyomja meg a **Kiterjesztett tagek megjelenítése** gombot a teljes mezőkészlet engedélyezéséhez.<br>
+2. Nyomja meg a **Kiterjesztett címkék megjelenítése** gombot a teljes mezőkészlet engedélyezéséhez.<br>
 3. Görgessen a **Dalszövegek (nem szinkronizált)** részhez, és nyomja meg a mezőt.<br>
 4. Nyomja meg az **Új oldal hozzáadása** gombot — minden dalszöveg-oldalnak saját **Nyelve** és **Leírása** van, így egyetlen szám több fordítást is tartalmazhat.<br>
 5. A **Szöveg** mezőbe illesszen be egyszerű dalszövegeket vagy **LRC-formátumú (időbélyeges) dalszövegeket** — a helyőrző mutat egy példát.<br>
@@ -325,10 +325,10 @@ Nyissa meg a **Beállítások → Visszajelzés küldése** menüt, hogy e-mailt
 Az alkalmazás törlése iOS, iPadOS vagy macOS rendszeren eltávolítja az Evertag által létrehozott **összes** fájlt, beleértve a letöltött dalokat, gyorsítótárazott miniatűröket, albumborítókat, beállításokat, a jelszót és a csatlakoztatott felhőfiókok hitelesítési tokenjeit.<br><br>
 
 Ha inkább meg szeretné tartani az alkalmazást, de helyet szeretne felszabadítani eltávolítás nélkül:<br>
-• **Beállítások → Fájlkezelő → Miniatűrök a fájlokhoz → Összes törlése** — eltávolítja a gyorsítótárazott miniatűröket.<br>
-• **Beállítások → Fájlkezelő → Ideiglenes fájlok törlése** — törli a gyorsítótár mappáját.<br>
-• Nyissa meg a **Helyi fájlok → Letöltések** menüt, és törölje az egyedi fájlokat vagy mappákat, amelyekre már nincs szüksége.<br>
-• Csatlakoztassa le a felhőfiókokat a **Kapcsolatok** képernyőről a hitelesítési tokenjeik eltávolításához.<br><br>
+• **Beállítások → Fájlkezelő → Bélyegképek tárolása → Összes törlése** — eltávolítja a gyorsítótárazott miniatűröket.<br>
+• **Beállítások → Fájlkezelő → Ideiglenes fájlok → Összes törlése** — törli a gyorsítótár mappáját.<br>
+• Nyissa meg a **Fájlok → Letöltések** menüt, és törölje az egyedi fájlokat vagy mappákat, amelyekre már nincs szüksége.<br>
+• Csatlakoztassa le a felhőfiókokat a **Fájlok** lapról a hitelesítési tokenjeik eltávolításához.<br><br>
 
 Az Evertag eltávolítása soha nem távolítja el a felhőbeli fájlokat — azok a felhőszolgáltató szerverein maradnak, és bármely webes kliensről hozzáférhetők.<br><br>
 {{% /ls-details %}}

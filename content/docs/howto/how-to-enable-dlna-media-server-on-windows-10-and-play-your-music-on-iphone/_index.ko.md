@@ -66,13 +66,13 @@ DLNA(Digital Living Network Alliance)는 네트워크에서 DLNA 지원 장치 �
 1. App Store에서 무료 **Evermusic** 앱을 설치합니다:  
    [Evermusic 앱](https://apps.apple.com/us/app/evermusic-offline-music-player-cloud-streamer/id885367198?ls=1)
 
-2. '연결' 탭을 열고 '로컬 네트워크' 섹션에서 '사용 가능한 장치'를 탭합니다.
+2. '연결' 탭을 열고 '로컬 네트워크' 섹션에서 '사용 가능한 기기'를 탭합니다.
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_51ea5a3f90d745b188d1a0ca539116e9~mv2.jpg" alt="Evermusic 연결" caption="Evermusic: 연결 화면" width="500" >}}
 
 3. 장치 목록이 로드될 때까지 몇 초 기다린 다음 Windows Media Player DLNA 서버를 탭합니다(예: 'MSEDGEWIN10: My Windows Library').
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_281a535137cb409a9721da4a07581546~mv2.jpg" alt="사용 가능한 장치" caption="Evermusic에서 사용 가능한 DLNA 서버" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_281a535137cb409a9721da4a07581546~mv2.jpg" alt="사용 가능한 기기" caption="Evermusic에서 사용 가능한 DLNA 서버" width="500" >}}
 
 4. 미디어 서버에서 사용 가능한 폴더 목록이 표시됩니다.
 

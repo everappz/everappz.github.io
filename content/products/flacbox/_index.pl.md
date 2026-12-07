@@ -8,7 +8,7 @@ keywords: ["odtwarzacz FLAC iPhone", "bezstratny odtwarzacz muzyki", "odtwarzacz
 tags: ["odtwarzacz FLAC", "audio Hi-Res", "odtwarzanie offline", "muzyka w chmurze", "audio DSD", "aplikacje Mac", "aplikacje iPhone", "audio USB iOS", "menedżer plików muzycznych", "equalizer audio", "edytor metadanych", "odtwarzacz MP3", "odtwarzacz SMB", "muzyka Chromecast", "odtwarzacz muzyki CarPlay", "obsługa wielu formatów", "streamowanie muzyki", "menedżer biblioteki audio"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Odtwarzanie Hi-Res FLAC/DSD/APE/ALAC, Streamowanie z chmury (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Equalizer audio z presetami, Crossfade i bezprzerwowe odtwarzanie, Import/eksport playlist M3U, Przeglądarka tekstów, Zakładki audio, Apple CarPlay, AirPlay i Chromecast, Obsługa SMB/WebDAV/DLNA, Odtwarzanie z pendrive USB, Scrobbling Last.fm, Wbudowany edytor tagów"
+features: "Odtwarzanie Hi-Res FLAC/DSD/APE/ALAC, Streamowanie z chmury (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Equalizer audio z presetami, Bezprzerwowe odtwarzanie, Import/eksport playlist M3U, Przeglądarka tekstów, Zakładki audio, Apple CarPlay, AirPlay i Chromecast, Obsługa SMB/WebDAV/DLNA, Odtwarzanie z pendrive USB, Scrobbling Last.fm, Wbudowany edytor tagów"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Kompletne Funkcje
   {{< ls-feature-card title="Audio Bezstratne i Hi-Res" subtitle="Odtwarzaj formaty bezstratne i hi-res jak FLAC, ALAC, WAV, AIFF, APE, WV i DSF (DSD), a także MP3, AAC, OGG i OPUS, z częstotliwością próbkowania do 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Muzyka Tracker i MOD" subtitle="Odtwarzaj natywnie klasyczną muzykę tracker i modułową, w tym formaty MOD, XM, IT i S3M ze świata chiptune i demosceny, których większość odtwarzaczy nie potrafi otworzyć." icon="table" >}}
 
-  {{< ls-feature-card title="Silniki Audio" subtitle="Wybieraj spośród trzech silników odtwarzania: standardowego silnika systemowego, wszechstronnego silnika FFmpeg oraz profesjonalnego silnika BASS™, który odblokowuje efekty, DSP i wizualizacje." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Silniki Audio" subtitle="Wybieraj spośród trzech silników odtwarzania: standardowego silnika systemowego, wszechstronnego silnika FFmpeg oraz profesjonalnego silnika BASS™, który odblokowuje efekty audio i DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Efekty Audio" subtitle="Kształtuj swój dźwięk w czasie rzeczywistym za pomocą pogłosu, delaya, echa, chorusa, flangera, phasera, auto-wah, przesteru, kompresora i naturalnego crossfeedu słuchawkowego." icon="lightning-bolt" >}}
   {{< ls-feature-card title="Łańcuch DSP" subtitle="Zbuduj własny łańcuch sygnału w czasie rzeczywistym z profesjonalnych filtrów i pasm EQ, saturacji i bit crushera, a także kreatywnych procesorów jak tremolo i szerokość stereo." icon="chip" >}}
 
@@ -317,19 +317,19 @@ Możesz dostosować prędkość skanowania dla szybszego ładowania, choć może
 Czytnik metadanych **nie modyfikuje** oryginalnych plików audio w chmurze lub pamięci lokalnej. Jeśli chcesz edytować tagi, użyj wbudowanego edytora tagów z menu opcji pliku.<br><br>
 
 Jeśli synchronizacja w tle jest włączona, czytnik metadanych będzie kontynuował pracę nawet gdy aplikacja jest w tle, ale pamiętaj, że iOS może go zawiesić, jeśli zużywa zbyt dużo energii.<br>
-Dla dużych bibliotek zaleca się synchronizację metadanych na wersji desktopowej i użycie funkcji **kopii zapasowej i przywracania danych**, aby przenieść je na urządzenie mobilne.<br><br>
+Dla dużych bibliotek zaleca się synchronizację metadanych na wersji desktopowej i użycie funkcji **Kopia zapasowa i przywracanie**, aby przenieść je na urządzenie mobilne.<br><br>
 
 Użyj akcji **'Odśwież metadane'**, aby wymusić pełne odświeżenie metadanych w bibliotece.<br><br>
 
-**Synchronizacja Muzyki Online**<br>
+**Skanowanie pamięci w chmurze**<br>
 Synchronizacja online pozwala automatycznie dodawać muzykę z chmury do biblioteki.<br>
-Przejdź do **Ustawienia Biblioteki Muzycznej → Foldery synchronizacji**, wybierz foldery do skanowania, a aplikacja znajdzie i doda obsługiwane pliki audio.<br><br>
+Przejdź do **Ustawienia → Biblioteka → Skanowanie pamięci w chmurze → Foldery w chmurze**, wybierz foldery do skanowania, a aplikacja znajdzie i doda obsługiwane pliki audio.<br><br>
 
-Synchronizacja online działa **tylko gdy aplikacja jest aktywna**, więc najlepiej zostawić aplikację otwartą, podłączoną do zasilania i włączyć **"Zawsze aktywny ekran"** w ustawieniach dla szybszej synchronizacji.<br>
+Synchronizacja online działa **tylko gdy aplikacja jest aktywna**, więc najlepiej zostawić aplikację otwartą, podłączoną do zasilania i włączyć **"Zapobiegaj blokadzie ekranu"** w ustawieniach dla szybszej synchronizacji.<br>
 Możesz to również zrobić na komputerze, a następnie przenieść bibliotekę na urządzenie mobilne za pomocą kopii zapasowej i przywracania.<br>
 Częstotliwość synchronizacji można skonfigurować (np. "natychmiast" uruchamia synchronizację przy każdym otwarciu aplikacji).
 
-**Synchronizacja Muzyki Offline**<br>  
+**Skanowanie pamięci lokalnej**<br>  
 Skanuje wszystkie foldery w katalogu **Dokumenty** aplikacji i dodaje obsługiwane pliki lokalne do biblioteki muzycznej.<br>
 Pliki poza piaskownicą aplikacji (ze względu na bezpieczeństwo iOS/macOS) muszą być dodane ręcznie.<br>
 Uruchamiaj synchronizację offline okresowo, aby biblioteka była aktualna z plikami lokalnymi.<br><br>
@@ -358,7 +358,7 @@ Uruchom Flacbox, dotykając jego ikony na ekranie głównym urządzenia.<br><br>
 
 **Połącz Usługę Chmurową**<br>
 • Otwórz zakładkę **Połączenia**.<br>
-• Wybierz **Połącz usługę chmurową** z menu.<br>
+• Wybierz **Połącz pamięć w chmurze** z menu.<br>
 • Wybierz żądaną usługę chmurową z listy.<br>
 • Wprowadź dane logowania i dotknij **Gotowe**.<br><br>
 
@@ -379,13 +379,13 @@ Masz dwie opcje dodawania muzyki do Flacbox: ręczne dodawanie lub automatyczna 
 • Aby udostępnić utwory offline, użyj wbudowanego menedżera pobierania lub włącz tryb offline.<br><br>
 
 **Automatyczna Synchronizacja**<br>
-• Przejdź do **Ustawień Biblioteki Muzycznej**.<br>
-• Wybierz **Foldery synchronizacji**, aby włączyć automatyczną synchronizację.<br>
+• Przejdź do ustawień sekcji **Biblioteka**.<br>
+• Wybierz **Skanowanie pamięci w chmurze**, aby włączyć automatyczną synchronizację.<br>
 • Aplikacja skanuje wybrane foldery, identyfikuje pliki audio i integruje je z biblioteką.<br><br>
 
 **Przeglądaj Swoją Bibliotekę Muzyczną**<br>
 • Uporządkowana według typów źródeł i tagów muzycznych.<br>
-• Sekcje: Muzyka online, Muzyka offline, Pliki lokalne itp.<br>
+• Sekcje: Pliki online, Muzyka offline, Pliki lokalne itp.<br>
 • Kategorie: Utwory, Albumy, Artyści, Gatunki, Kompozytorzy.<br>
 • Użyj **Wyszukiwania**, aby szybko znaleźć utwory.<br><br>
 
@@ -394,7 +394,7 @@ Masz dwie opcje dodawania muzyki do Flacbox: ręczne dodawanie lub automatyczna 
 • Dostosuj synchronizację metadanych, personalizację, preferencje okładek albumów, playlisty, ostatnie i ulubione.<br><br>
 
 **Ciesz Się Swoją Muzyką**<br>
-Gdy muzyka jest zorganizowana, użyj górnego paska narzędzi do szybkich akcji, takich jak **Wyszukiwanie**, **Odtwórz Wszystko**, **Losowo** i **Kontynuuj Odtwarzanie**.<br><br>
+Gdy muzyka jest zorganizowana, użyj górnego paska narzędzi do szybkich akcji, takich jak **Szukaj**, **Odtwórz wszystko**, **Odtwarzaj wszystko losowo** i **Kontynuuj odtwarzanie**.<br><br>
 
 **Dowiedz Się Więcej**<br>
 Przeglądaj samouczki w aplikacji lub odwiedź te przewodniki:<br><br>
@@ -442,7 +442,7 @@ Obecnie aplikacja obsługuje najpopularniejsze usługi chmurowe: iCloud Drive, G
 
 {{% ls-details title="Jak mogę używać equalizera?" closed="true" %}}
 - Otwórz Ekran Odtwarzacza Audio.<br>
-- Dotknij ikony "Equalizer" na dole ekranu.<br>
+- Dotknij ikony "Korektor dźwięku" na dole ekranu.<br>
 - Włącz przełącznik w prawym górnym rogu ekranu equalizera, aby aktywować equalizer.<br>
 - Wybierz jeden z dostępnych presetów (rock, pop, dance, disco..) lub zmień suwaki equalizera, aby stworzyć własny preset.<br><br>
 
@@ -453,7 +453,7 @@ Pełny samouczek dostępny tutaj:<br>
 {{% ls-details title="Jak włączyć tryb offline w Flacbox?" closed="true" %}}
 - Połącz Usługę Chmurową:<br>
  • Przejdź do zakładki "Połączenia".<br>
- • Wybierz "Połącz usługę chmurową" i postępuj zgodnie z instrukcjami, aby połączyć żądaną usługę.<br><br>
+ • Wybierz "Połącz pamięć w chmurze" i postępuj zgodnie z instrukcjami, aby połączyć żądaną usługę.<br><br>
 
 - Przejdź do Folderu Muzyki:<br>
  • Otwórz połączoną usługę chmurową i znajdź folder z muzyką.<br><br>
@@ -469,7 +469,7 @@ Pełny samouczek dostępny tutaj:<br>
  • Aplikacja będzie stale skanować w poszukiwaniu zmian. Nowe pliki dodane do folderu online zostaną automatycznie pobrane.<br><br>
 
 - Skonfiguruj Częstotliwość Skanowania:<br>
- • Przejdź do "Ustawienia" > "Menedżer plików" > "Foldery offline" > "Interwał czasowy", aby ustawić częstotliwość skanowania.<br><br>
+ • Przejdź do "Ustawienia" > "Menedżer plików" > "Interwał synchronizacji folderów offline", aby ustawić częstotliwość skanowania.<br><br>
 
 - Ręczna Synchronizacja:<br>
  • Aby zsynchronizować ręcznie, przejdź do "Ustawienia" > "Menedżer plików" > "Foldery offline" > "Zsynchronizowane foldery offline."<br>
@@ -485,10 +485,10 @@ Po zainstalowaniu aplikacji otwórz ekran "Pliki Lokalne" i przewiń w dół do 
 Uprość proces, dodając folder na urządzeniu do ulubionych. W ten sposób nie musisz powtarzać kroków za każdym razem, gdy chcesz odtwarzać muzykę. Otwórz ekran "Pliki Lokalne", przewiń do sekcji "Szybki Dostęp" i dotknij "Ulubione", aby uzyskać dostęp do ekranu "Ulubione Pliki". Dotknij przycisku więcej akcji (trzy kropki) w prawym górnym rogu i wybierz "Dodaj Folder." Przejdź do żądanego folderu i dotknij "Otwórz", aby potwierdzić. Folder zostanie dodany do "Ulubionych Plików", zapewniając szybki dostęp do muzyki.<br><br>
 
 **Importowanie Plików Lokalnych do Biblioteki Muzycznej**<br>
-Jeśli wolisz organizować pliki lokalne w bibliotece muzycznej, otwórz ekran "Biblioteka Muzyczna", dotknij przycisku z trzema kropkami w prawym górnym rogu i wybierz "+ Dodaj Muzykę." Wybierz pozycję menu "Pliki Lokalne", przewiń w dół do sekcji "Pliki na tym iPhonie" i dotknij "Otwórz Pliki...". Wybierz pliki, które chcesz dodać, i dotknij "Otwórz", aby potwierdzić. Aplikacja przeskanuje wybrane pliki i doda je do biblioteki muzycznej, organizując według metadanych, takich jak artysta, album i gatunek.<br><br>
+Jeśli wolisz organizować pliki lokalne w bibliotece muzycznej, otwórz ekran "Biblioteka", dotknij przycisku z trzema kropkami w prawym górnym rogu i wybierz "+ Dodaj Muzykę." Wybierz pozycję menu "Pliki Lokalne", przewiń w dół do sekcji "Pliki na tym iPhonie" i dotknij "Otwórz pliki...". Wybierz pliki, które chcesz dodać, i dotknij "Otwórz", aby potwierdzić. Aplikacja przeskanuje wybrane pliki i doda je do biblioteki muzycznej, organizując według metadanych, takich jak artysta, album i gatunek.<br><br>
 
 **Dodawanie Plików Lokalnych do Playlisty**<br>
-Aby dodać pliki lokalne do playlisty, otwórz ekran "Playlisty" i dotknij przycisku więcej w prawym górnym rogu. Wybierz "+ Nowa Playlista", wprowadź nazwę nowej playlisty, a na następnym ekranie wybierz opcję "Pliki Lokalne". Przewiń w dół do sekcji "Pliki na tym iPhonie" i dotknij "Otwórz Pliki...". Wybierz pliki audio, które chcesz dodać, i dotknij "Otwórz", aby potwierdzić. Pliki zostaną dodane do playlisty, gdzie możesz zmienić kolejność utworów i wykonać inne akcje za pomocą przycisku więcej.<br><br>
+Aby dodać pliki lokalne do playlisty, otwórz ekran "Playlisty" i dotknij przycisku więcej w prawym górnym rogu. Wybierz "+ Nowa Playlista", wprowadź nazwę nowej playlisty, a na następnym ekranie wybierz opcję "Pliki Lokalne". Przewiń w dół do sekcji "Pliki na tym iPhonie" i dotknij "Otwórz pliki...". Wybierz pliki audio, które chcesz dodać, i dotknij "Otwórz", aby potwierdzić. Pliki zostaną dodane do playlisty, gdzie możesz zmienić kolejność utworów i wykonać inne akcje za pomocą przycisku więcej.<br><br>
 
 Dzięki tym prostym krokom możesz odblokować pełny potencjał swojego iPhone'a i Maca jako najlepszej platformy do cieszenia się lokalną kolekcją muzyczną.<br><br>
 
@@ -496,7 +496,7 @@ Dzięki tym prostym krokom możesz odblokować pełny potencjał swojego iPhone'
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mogę wznowić playlistę od miejsca, w którym skończyłem?" closed="true" %}}
-Najpierw upewnij się, że "Zapisz Stan Odtwarzacza Audio" jest włączone w Ustawienia > Odtwarzacz Audio > Ogólne. Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: "Wyszukiwanie", "Kontynuuj Odtwarzanie", "Odtwórz Wszystko" i "Losowo Wszystko." Dotknij "Kontynuuj Odtwarzanie", aby wznowić playlistę od ostatnio zapisanego stanu i pozycji mediów.
+Najpierw upewnij się, że "Zapisz kolejkę odtwarzania" i "Zapisz pozycję odtwarzania" są włączone w Ustawienia > Odtwarzacz Audio > Ogólne. Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: "Szukaj", "Kontynuuj Odtwarzanie", "Odtwórz Wszystko" i "Odtwarzaj wszystko losowo." Dotknij "Kontynuuj Odtwarzanie", aby wznowić playlistę od ostatnio zapisanego stanu i pozycji mediów.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak przeglądać teksty piosenek w Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Możesz przeglądać osadzone teksty utworów w aplikacji, **wykonując te kroki
 1. Rozpocznij odtwarzanie pliku audio, dotykając go.<br>
 2. Otwórz odtwarzacz audio na pełnym ekranie.<br>
 3. Dotknij przycisku "Więcej Akcji" w prawym górnym rogu, aby zobaczyć menu więcej akcji.<br>
-4. Wybierz pozycję menu "Pokaż Komentarze".<br>
+4. Wybierz pozycję menu "Tekst piosenki".<br>
 5. Na ekranie komentarzy utworu masz trzy tryby, które możesz zmienić, przewijając w prawo: Komentarze, Osadzone Teksty i Plik LRC.<br><br>
 
 **Tryby**:<br>
@@ -518,7 +518,7 @@ Możesz przeglądać osadzone teksty utworów w aplikacji, **wykonując te kroki
 {{% ls-details title="Jak przenieść muzykę do Flacbox z komputera?" closed="true" %}}
 Możesz połączyć komputer lub osobisty NAS za pomocą protokołów SMB, WebDAV lub DLNA. Alternatywnie użyj Udostępniania plików iTunes, aby przenieść muzykę.<br><br>
 
-Aby połączyć komputer za pomocą protokołu SMB, dotknij "Połącz usługę chmurową" → SMB. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego, wprowadź login i hasło i dotknij "Gotowe". Jeśli połączenie jest udane, zobaczysz połączoną pamięć w sekcji "Usługi chmurowe".<br><br>
+Aby połączyć komputer za pomocą protokołu SMB, dotknij "Połącz pamięć w chmurze" → SMB. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego, wprowadź login i hasło i dotknij "Gotowe". Jeśli połączenie jest udane, zobaczysz połączoną pamięć w sekcji "Pamięć w chmurze".<br><br>
 
 Pełny samouczek dostępny tutaj:<br>
 [Przenieś pliki z komputera na iPhone za pomocą protokołu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -576,9 +576,9 @@ Tak, Flacbox może być używany jako potężny odtwarzacz audiobooków.<br><br>
 • Dla **plików w chmurze** połącz usługi takie jak iCloud Drive, Google Drive, Dropbox i inne w aplikacji Flacbox, aby uzyskać zdalny dostęp do audiobooków.<br><br>
 
 **Funkcje Odtwarzania**<br>
-• Przejdź do audiobooków przez **Bibliotekę Muzyczną** lub **Pliki Lokalne**.<br>
+• Przejdź do audiobooków przez sekcję **Biblioteka** lub **Pliki Lokalne**.<br>
 • Flacbox obsługuje **odtwarzanie, pauzę, pomijanie** i **regulowaną prędkość odtwarzania**.<br>
-• Możesz włączyć przyciski **Czas Pomijania** w ustawieniach dla szybkiej nawigacji.<br>
+• Możesz włączyć przyciski **Przewiń czas do przodu** i **Przewiń czas wstecz** w ustawieniach dla szybkiej nawigacji.<br>
 • Twórz **Zakładki audio**, aby zapisać swoje miejsce.<br>
 • Użyj **Kontynuuj Odtwarzanie**, aby wznowić od miejsca, w którym skończyłeś.<br><br>
 
@@ -599,13 +599,13 @@ Flacbox zapewnia kompletne rozwiązanie dla miłośników audiobooków na iPhoni
 Tak, Flacbox obsługuje połączenia NAS za pomocą protokołów **SMB**, **WebDAV** i **DLNA**.<br><br>
 
 **Aby połączyć NAS za pomocą protokołu SMB:**<br>
-• Dotknij **"Połącz usługę chmurową" → SMB**.<br>
+• Dotknij **"Połącz pamięć w chmurze" → SMB**.<br>
 • Wprowadź adres IP serwera NAS i nazwę folderu udostępnionego w tym formacie: `smb://twój-ip/folder-udostępniony`<br>
 • Wybierz wersję protokołu: **Auto**, **SMB1** lub **SMB2**.<br>
 • Wprowadź login i hasło (jeśli wymagane).<br>
 • Dotknij **"Gotowe"**.<br><br>
 
-Jeśli połączenie jest udane, zobaczysz swój NAS w sekcji **Usługi chmurowe**.<br>
+Jeśli połączenie jest udane, zobaczysz swój NAS w sekcji **Pamięć w chmurze**.<br>
 [Przeczytaj pełny samouczek](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Aby połączyć przez protokół WebDAV:**<br>
@@ -632,7 +632,7 @@ Jeśli połączenie jest udane, zobaczysz swój NAS w sekcji **Usługi chmurowe*
 
 **Połącz Usługę Chmurową**<br>
 • Otwórz zakładkę **Połączenia**.<br>
-• Wybierz **Połącz usługę chmurową** z menu.<br>
+• Wybierz **Połącz pamięć w chmurze** z menu.<br>
 • Wybierz żądaną usługę chmurową z listy.<br>
 • Wprowadź dane logowania i dotknij **Gotowe**.<br><br>
 
@@ -653,8 +653,8 @@ Możesz dodać muzykę ręcznie lub automatycznie za pomocą folderów synchroni
 • Aby udostępnić utwory offline, użyj menedżera pobierania lub włącz **Tryb offline**.<br><br>
 
 **Automatyczna Synchronizacja**<br>
-• Otwórz **Ustawienia Biblioteki Muzycznej**.<br>
-• Wybierz **Foldery synchronizacji**, aby włączyć automatyczną synchronizację.<br>
+• Otwórz ustawienia sekcji **Biblioteka**.<br>
+• Wybierz **Skanowanie pamięci w chmurze**, aby włączyć automatyczną synchronizację.<br>
 • Aplikacja skanuje wybrane foldery i dodaje obsługiwane pliki audio do biblioteki.<br><br>
 
 **Przeglądaj Swoją Bibliotekę Muzyczną**<br>

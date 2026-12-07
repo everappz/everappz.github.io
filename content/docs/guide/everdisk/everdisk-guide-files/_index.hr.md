@@ -28,7 +28,7 @@ Otvorite izbornik za više radnji (•••) na vrhu mape ili izbornik pokraj p
 - **Preimenuj** - promijenite naziv datoteke ili mape.
 - **Premjesti** - premjestite stavke u drugu mapu.
 - **Kopiraj** - umnožite stavke u drugu mapu.
-- **Prijenos** - pošaljite stavke na uređaj s kojim ste povezani na kartici Uređaji.
+- **Prenesi** - pošaljite stavke na uređaj s kojim ste povezani na kartici Uređaji.
 - **Otvori u** - predajte datoteku drugoj aplikaciji putem sustavnog izbornika za dijeljenje.
 - **Izbriši** - uklonite stavke. Prema zadanim postavkama izbrisane stavke odlaze u smeće iz kojeg se mogu vratiti; trenutačno brisanje možete uključiti u Postavkama (pogledajte [Pristup i privatnost](/docs/guide/everdisk/everdisk-guide-access)).
 - **Info** - otvorite zaslon s podacima o datoteci (pogledajte u nastavku).
@@ -37,7 +37,7 @@ Otvorite izbornik za više radnji (•••) na vrhu mape ili izbornik pokraj p
 
 Everdisk ima ugrađeno arhiviranje - nije potrebna dodatna aplikacija.
 
-- **Stvaranje zip datoteke:** odaberite jednu stavku ili nekoliko njih, a zatim odaberite **Arhiviraj**. Jedna se stavka pakira zasebno; nekoliko stavki objedinjuje se u jednu datoteku **Archive.zip**.
+- **Stvaranje zip datoteke:** odaberite jednu stavku ili nekoliko njih, a zatim odaberite **Arhiva**. Jedna se stavka pakira zasebno; nekoliko stavki objedinjuje se u jednu datoteku **Archive.zip**.
 - **Raspakiravanje:** dodirnite datoteku **.zip** ili **.rar** i Everdisk je raspakira u trenutnu mapu.
 
 Pakiranje i raspakiravanje prikazuju traku napretka koju možete otkazati. Kad je nova mapa ili arhiva spremna, Everdisk se pomiče do nje i nakratko je istakne.
@@ -50,7 +50,7 @@ Možete raditi s mapama koje se nalaze na drugim mjestima na vašem uređaju, ne
 2. Odaberite mapu bilo gdje na svom uređaju.
 3. Ona se pojavljuje na vrhu kartice Dokumenti s oznakom **Povezano**.
 
-Povezane mape omogućuju čitanje i pisanje te se mogu dijeliti preko mreže kao i svaka druga mapa. Da biste jednu uklonili, otvorite njezin **Info** i odaberite **Odspoji** - time se samo prekida veza; mapa i njezine datoteke ostaju na vašem uređaju.
+Povezane mape omogućuju čitanje i pisanje te se mogu dijeliti preko mreže kao i svaka druga mapa. Da biste jednu uklonili, otvorite njezin izbornik više radnji (•••) i odaberite **Prekini vezu s mapom** - time se samo prekida veza; mapa i njezine datoteke ostaju na vašem uređaju.
 
 ## Skeniranje dokumenata u PDF
 
@@ -68,9 +68,9 @@ Everdisk uključuje ugrađeni paket **PDF alati** za rad s PDF datotekama. Otvor
 
 **Optimiziraj**
 
-- **Kompresija** - smanjite PDF. Everdisk prikazuje trenutnu veličinu i procijenjenu veličinu rezultata za svaku opciju. **Standardna** zadržava tekst odabirljivim i ponovno komprimira samo slike; **Visoka**, **Srednja**, **Mala** i **Najmanja** ponovno iscrtavaju stranice kao slike u nižoj razlučivosti (najbolje za skenove i fotografije, ali tekst više nije odabirljiv).
-- **Prepoznavanje teksta (OCR)** - prepoznajte tekst u PDF-u. Odaberite **Pretraživ PDF** da biste dodali skriveni sloj teksta kako bi se dokument mogao pretraživati i njegov tekst odabrati (stranice izgledaju identično) ili **Tekstualnu datoteku (.txt)** da biste spremili samo prepoznati tekst uz PDF.
-- **Spljoštavanje** - ugradite napomene i unose u polja obrasca u stranicu tako da se više ne mogu uređivati. Time se finaliziraju i potpisi, isticanja i pečati.
+- **Sažmi** - smanjite PDF. Everdisk prikazuje trenutnu veličinu i procijenjenu veličinu rezultata za svaku opciju. **Standardno** zadržava tekst odabirljivim i ponovno komprimira samo slike; **Visoka**, **Srednja**, **Mala** i **Najmanja** ponovno iscrtavaju stranice kao slike u nižoj razlučivosti (najbolje za skenove i fotografije, ali tekst više nije odabirljiv).
+- **Prepoznavanje teksta (OCR)** - prepoznajte tekst u PDF-u. Odaberite **Pretraživi PDF** da biste dodali skriveni sloj teksta kako bi se dokument mogao pretraživati i njegov tekst odabrati (stranice izgledaju identično) ili **Tekstualna datoteka (.txt)** da biste spremili samo prepoznati tekst uz PDF.
+- **Stopi** - ugradite napomene i unose u polja obrasca u stranicu tako da se više ne mogu uređivati. Time se finaliziraju i potpisi, isticanja i pečati.
 
 **Sigurnost**
 
@@ -83,11 +83,11 @@ Everdisk uključuje ugrađeni paket **PDF alati** za rad s PDF datotekama. Otvor
 
 ## Označavanje i potpisivanje PDF-ova i fotografija
 
-Da biste dodali napomene u PDF (ili fotografiju), samo ga **dodirnite** na kartici Dokumenti kako biste ga otvorili u ugrađenom pregledniku, a zatim otvorite alate za **Označavanje**. Možete **crtati, isticati, dodavati tekst i oblike te dodati potpis** prstom, a vaše se izmjene spremaju natrag u datoteku. Ako te oznake kasnije želite zaključati kako se ne bi mogle uređivati, na datoteci pokrenite **PDF alati → Spljoštavanje**.
+Da biste dodali napomene u PDF (ili fotografiju), samo ga **dodirnite** na kartici Dokumenti kako biste ga otvorili u ugrađenom pregledniku, a zatim otvorite alate za **Označavanje**. Možete **crtati, isticati, dodavati tekst i oblike te dodati potpis** prstom, a vaše se izmjene spremaju natrag u datoteku. Ako te oznake kasnije želite zaključati kako se ne bi mogle uređivati, na datoteci pokrenite **PDF alati → Stopi**.
 
 ## Odabir nekoliko stavki odjednom
 
-Uključite **način odabira** (Odabrati) da biste djelovali na više stavki zajedno. Pokraj svake stavke pojavljuju se potvrdni okviri, a traka na dnu nudi **Premjesti**, **Kopiraj**, **Prijenos**, **Arhiviraj**, **Otvori u** i **Izbriši** za sve što ste odabrali. Upotrijebite **Odaberi sve** ili **Poništi odabir svega** da biste ubrzali stvari.
+Uključite **način odabira** (Odabrati) da biste djelovali na više stavki zajedno. Pokraj svake stavke pojavljuju se potvrdni okviri, a traka na dnu nudi **Premjesti**, **Kopiraj**, **Prenesi**, **Arhiva**, **Otvori u** i **Izbriši** za sve što ste odabrali. Upotrijebite **Odaberi sve** ili **Poništi odabir svega** da biste ubrzali stvari.
 
 ## Podaci o datoteci
 

@@ -61,7 +61,7 @@ Minden alkalommal, amikor megérinti a **Hangkönyvjelző** gombot, egy új kön
 
 A zökkenőmentes lejátszásfolytatás engedélyezéséhez:
 
-1. Az alkalmazásban lépjen a **Beállítások > Audiolejátszó > Általános** menüpontra, és engedélyezze az **Audiolejátszó állapotának mentése** opciót.  
+1. Az alkalmazásban lépjen a **Beállítások > Hanglejátszó > Általános** menüpontra, és engedélyezze a **Lejátszási sor mentése** opciót. Ha azt is szeretné, hogy minden fájl pontosan onnan folytatódjon, ahol abbahagyta, engedélyezze a **Lejátszási pozíció mentése** opciót is.  
 2. Ezzel a beállítással, ha az alkalmazás bezárul vagy eltávolításra kerül, a widget egy aktív lejátszás gombot jelenít meg. Megérintése újra megnyitja az alkalmazást a háttérben, és folytatja a lejátszást az utoljára mentett pozícióból.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Válassza a Kicsit az alapvető lejátszás/szünet és kedvencek funkcióhoz. V
 {{% /ls-details %}}
 
 {{% ls-details title="Használhatom a widgetet hangoskönyv folytatásához?" closed="true" %}}
-Igen. Engedélyezze az "Audiolejátszó állapotának mentése" opciót a Beállítások-ban, és a widget folytatja a lejátszást az utolsó pozíciójából, még az alkalmazás bezárása után is.
+Igen. Engedélyezze a "Lejátszási sor mentése" és a "Lejátszási pozíció mentése" opciót a Beállítások > Hanglejátszó > Általános menüben, és a widget folytatja a lejátszást az utolsó pozíciójából, még az alkalmazás bezárása után is.
 {{% /ls-details %}}
 
 {{% ls-details title="Elérhetők a widgetek iPaden?" closed="true" %}}

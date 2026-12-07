@@ -56,7 +56,7 @@ Menghantar muzik dari komputer anda ke iPhone atau iPad anda adalah mudah. Everm
 
 ### Kawalan Bunyi Yang Berkuasa
 
-Evermusic termasuk penyama audio 10-jalur penuh dengan praset gaya iPod (Acoustic, Bass Booster, Classical, Dance, Electronic, Flat, Hip-Hop, Jazz, Latin, Loudness, Lounge, Piano, Pop, R&B, Rock, Small Speakers, Spoken Word, Treble Booster, Vocal Booster), pramplifier untuk trek yang senyap, praset tersuai yang boleh dieksport dan diimport, dan pengiraan kenyaringan berasaskan RMS. Tambah main balik crossfade (1–15 saat), main balik gapless, audio spatial, pembetulan nada, dan output CoreAudio sehingga 384 kHz mono atau stereo, dan anda boleh menala bunyi tepat seperti yang anda suka.
+Evermusic termasuk penyama audio 10-jalur penuh dengan pratetap gaya iPod (Acoustic, Bass Booster, Classical, Dance, Electronic, Flat, Hip-Hop, Jazz, Latin, Loudness, Lounge, Piano, Pop, R&B, Rock, Small Speakers, Spoken Word, Treble Booster, Vocal Booster), prapenguat untuk trek yang senyap, pratetap tersuai yang boleh dieksport dan diimport, dan pengiraan kenyaringan berasaskan RMS. Tambah main balik crossfade (1–15 saat), main balik gapless, audio spatial, pembetulan nada, dan output CoreAudio sehingga 384 kHz mono atau stereo, dan anda boleh menala bunyi tepat seperti yang anda suka.
 
 ### Sesuai Untuk Buku Audio
 
@@ -78,7 +78,7 @@ Panduan ini akan membantu anda mendapatkan yang terbaik daripada Evermusic pada 
 
   {{< ls-card icon="collection" title="Perpustakaan Muzik" subtitle="Susun dan terokai trek, album, dan artis anda dalam Perpustakaan Muzik." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Senarai Main" subtitle="Cipta dan susun senarai main untuk memadankan mood atau majlis anda." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Senarai main" subtitle="Cipta dan susun senarai main untuk memadankan mood atau majlis anda." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Fail Tempatan" subtitle="Akses dan urus muzik luar talian melalui bahagian Fail Tempatan." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

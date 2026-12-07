@@ -54,11 +54,11 @@ W tym przewodniku pokażemy, jak skonfigurować połączenie WebDAV na jednym z 
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Karta Połączenia w Evermusic" width="600" >}}
 
-2. Aby połączyć się automatycznie, znajdź Synology NAS w sekcji **Dostępne urządzenia** i dotknij, aby się połączyć.
+2. Aby połączyć się automatycznie, dotknij **Dostępne urządzenia** w sekcji **Sieć lokalna**, znajdź Synology NAS i dotknij go, aby się połączyć.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Lista dostępnych urządzeń" width="600" >}}
 
-3. Aby połączyć się ręcznie, wybierz **Połącz z usługą chmurową** i wybierz **WebDAV**. Wpisz adres serwera w formacie: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (np. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Aby połączyć się ręcznie, wybierz **Połącz pamięć w chmurze** i wybierz **WebDAV**. Wpisz adres serwera w formacie: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (np. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Ręczna konfiguracja WebDAV" width="600" >}}
 
@@ -66,7 +66,7 @@ W tym przewodniku pokażemy, jak skonfigurować połączenie WebDAV na jednym z 
 
 ## Krok 6: Przeglądaj i odtwarzaj muzykę
 
-1. Po połączeniu urządzenie pojawi się na liście **Podłączone akcesoria**.
+1. Po połączeniu serwer pojawi się w sekcji **Pamięć w chmurze**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Podłączone urządzenia w Evermusic" width="600" >}}
 
@@ -76,9 +76,9 @@ W tym przewodniku pokażemy, jak skonfigurować połączenie WebDAV na jednym z 
 
 ## Krok 7: Dodaj podłączony folder chmurowy do biblioteki muzycznej
 
-1. Otwórz sekcję **Biblioteka muzyczna** w aplikacji.
-2. Wybierz **Dodaj muzykę** i wybierz **Połączenia**.
-3. Wybierz podłączony serwer NAS i wybierz folder **Muzyka**. Dotknij **Zrobione**.
+1. Otwórz sekcję **Biblioteka** w aplikacji.
+2. Dotknij przycisku **Więcej akcji**, wybierz **Dodaj pliki** i wybierz **Połączenia**.
+3. Wybierz podłączony serwer NAS i wybierz folder **Muzyka**. Dotknij **Gotowe**.
 4. Aplikacja przeskanuje folder z muzyką i doda obsługiwane pliki audio do biblioteki muzycznej. Metadane zostaną załadowane, a utwory zostaną pogrupowane według albumu, wykonawcy i gatunku.
 
 ## Podsumowanie

@@ -60,7 +60,7 @@ Wacht terwijl het bestand naar de cache wordt gedownload en het bewerkingsscherm
 
 ## Tags bewerken  
 
-Op het scherm 'Tag-editor' wijzig je metadatavelden zoals Titel, Artiest, Album, Jaar, Opmerking, Tracknummer, Genre.   
+Op het scherm 'Editor voor audiotags' wijzig je metadatavelden zoals Titel, Artiest, Album, Jaar, Opmerking, Tracknummer, Genre.   
 
 Als je klaar bent met bewerken, tik je op de knop 'Bewaar' om je wijzigingen op te slaan.
 
@@ -86,7 +86,7 @@ Je kunt audiotags bewerken voor bestanden die **direct op je apparaat** zijn opg
 {{< ls-card title="" subtitle="Bestanden op dit apparaat" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- Tik op **"Map verbinden"**.
+- Tik op **"Een map verbinden"**.
 
 - Kies in de mapkiezer de directory die je wilt openen en tik op **"Open"** om te bevestigen.
 
@@ -151,7 +151,7 @@ Wis alle metadatavelden voor een bestand. Handig als je opnieuw wilt beginnen. T
 
 ## Tag-editor-instellingen
 
-Navigeer naar **Instellingen → Tag-editor** om het gedrag aan te passen.
+Navigeer naar **Instellingen → Editor voor audiotags** om het gedrag aan te passen.
 
 ### Albumhoes schalen
 
@@ -161,20 +161,20 @@ Selecteer hoe albumhoezen moeten worden geschaald bij het opslaan in audiobestan
 
 Je kunt bepalen hoe de app metadata bijwerkt voor audiobestanden die in clouddiensten zijn opgeslagen:
 
-- **Bevestigingsbericht tonen**  
+- **Bevestigingsbericht weergeven**  
 Vraag voordat metadatawijzigingen op cloudbestanden worden toegepast.
 
-- **Metadata van het bestand automatisch bijwerken**  
+- **Automatisch metadata van bestand bijwerken**  
 Sla metadatawijzigingen automatisch op in het cloudbestand na bewerking.
 
-- **Metadata van het bestand niet bijwerken**  
+- **Metadata van bestand niet bijwerken**  
 Sla het bijwerken van cloudbestanden over — wijzigingen worden alleen lokaal toegepast.
 
 ### Online bestanden bewerken
 
 Kies wat er gebeurt met lokaal gedownloade kopieën van cloudbestanden na bewerking:
 
-- **Gedownload bestand altijd verwijderen**  
+- **Altijd gedownloade bestanden verwijderen**  
   Verwijder de lokale kopie na het opslaan van wijzigingen.
 
 - **Gedownload bestand niet verwijderen**  

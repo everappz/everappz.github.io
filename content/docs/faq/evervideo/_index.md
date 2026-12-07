@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: 'Evervideo FAQ: HD and 4K cloud video player for iPhone, iPad, and Mac. Stream and download videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, and S3 — plus Plex, Jellyfin, Emby, Subsonic, and Navidrome. Answers about MKV, HEVC, AV1, 360° / VR video from Insta360 and GoPro Max, Picture-in-Picture, primary and secondary subtitles (SRT, VTT, ASS, libass), audio and video equalizers with presets, RTSP IP-camera streams, AirPlay 2, Chromecast, hardware H.264 / HEVC decoding, Photos and Apple Music library integration, offline mode, backup, Family Sharing, and Premium plans.'
+description: 'Evervideo FAQ: HD and 4K cloud video player for iPhone, iPad, and Mac. Stream and download videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, and S3 — plus Plex, Jellyfin, Emby, Subsonic, and Navidrome. Answers about MKV, HEVC, AV1, 360° / VR video from Insta360 and GoPro Max, Picture-in-Picture, embedded and external subtitles (SRT, VTT, ASS, libass), audio and video equalizers with presets, RTSP IP-camera streams, AirPlay 2, Chromecast, hardware H.264 / HEVC decoding, Photos and Apple Music library integration, offline mode, backup, Family Sharing, and Premium plans.'
 keywords: [
   "Evervideo FAQ", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "cloud video player", "HD video player iOS", "4K video player iPhone",
@@ -12,7 +12,7 @@ keywords: [
   "RTSP player iPhone", "IP camera viewer", "DLNA video player",
   "Plex client iPhone", "Jellyfin client iOS", "Emby client iPad",
   "Subsonic video", "Navidrome client", "video subtitle player",
-  "SRT VTT ASS subtitles", "secondary subtitles iPhone", "dual subtitles",
+  "SRT VTT ASS subtitles",
   "video equalizer iOS", "video equalizer presets",
   "stream video from Google Drive", "stream video from Dropbox",
   "stream video from OneDrive", "stream video from iCloud Drive",
@@ -29,14 +29,14 @@ aliases:
 
 <div class="hx:mt-6"></div>
 
-Evervideo is an HD and 4K **cloud video player** for **iPhone, iPad, and Mac** that streams and downloads videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP, and any WebDAV, SMB, NFS, FTP / SFTP, DLNA, or S3 source — plus self-hosted media servers like **Plex, Jellyfin, Emby, Subsonic,** and **Navidrome**, and live **RTSP** streams from IP cameras. Built on a custom **FFmpeg-based player engine** with **hardware-accelerated H.264 / HEVC decoding**, primary and secondary subtitle tracks (SRT / VTT / ASS / libass), a video equalizer with presets, an audio equalizer, **Picture-in-Picture**, **360° / VR playback** for Insta360 and GoPro Max footage, **AirPlay 2** and **Chromecast** casting, and an always-on-screen compact player. This FAQ answers the questions users send most often. For deeper walkthroughs, see the [Evervideo User Guide](/docs/guide/evervideo/).
+Evervideo is an HD and 4K **cloud video player** for **iPhone, iPad, and Mac** that streams and downloads videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP, and any WebDAV, SMB, NFS, FTP / SFTP, DLNA, or S3 source — plus self-hosted media servers like **Plex, Jellyfin, Emby, Subsonic,** and **Navidrome**, and live **RTSP** streams from IP cameras. Built on a custom **FFmpeg-based player engine** with **hardware-accelerated H.264 / HEVC decoding**, embedded and external subtitles (SRT / VTT / ASS / libass), a video equalizer with presets, an audio equalizer, **Picture-in-Picture**, **360° / VR playback** for Insta360 and GoPro Max footage, **AirPlay 2** and **Chromecast** casting, and an always-on-screen compact player. This FAQ answers the questions users send most often. For deeper walkthroughs, see the [Evervideo User Guide](/docs/guide/evervideo/).
 
 <div class="hx:w-full">
 
 {{% ls-details title="What is Evervideo?" closed="true" %}}
 **Evervideo is a full-featured HD and 4K cloud video player for iPhone, iPad, and Mac** that turns any cloud storage account, NAS, or media server into your personal video library with full control of your files.<br><br>
 
-Built on a custom FFmpeg-based player engine with hardware-accelerated H.264 and HEVC decoding, Evervideo plays virtually any modern container and codec (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, and the long tail of FFmpeg formats), supports primary and secondary subtitles, includes an audio and a video equalizer, and works in Picture-in-Picture mode so you can keep watching while you use other apps.
+Built on a custom FFmpeg-based player engine with hardware-accelerated H.264 and HEVC decoding, Evervideo plays virtually any modern container and codec (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, and the long tail of FFmpeg formats), supports embedded and external subtitles, includes an audio and a video equalizer, and works in Picture-in-Picture mode so you can keep watching while you use other apps.
 {{% /ls-details %}}
 
 {{% ls-details title="Is Evervideo free? What is the difference between Free and Premium?" closed="true" %}}
@@ -85,13 +85,13 @@ This is one of the main reasons people install Evervideo over Apple's default pl
 {{% ls-details title="Does Evervideo support 4K and HDR video?" closed="true" %}}
 **Yes — Evervideo plays 4K (Ultra HD) video and HDR-encoded content** on every device that has the hardware to decode it. Modern iPhones, iPads, and Apple Silicon Macs all decode 4K H.264 and 4K HEVC in hardware, so playback is smooth and battery-friendly.<br><br>
 
-For best results on cloud-streamed 4K, increase the **Preloading Time** in **Settings → Player → File Loading** so the buffer can keep up with high-bitrate files, and connect to a Wi-Fi network rather than cellular.
+For best results on cloud-streamed 4K, increase the **Preloading Time** in **Settings → Multimedia Player → General → File Loading** so the buffer can keep up with high-bitrate files, and connect to a Wi-Fi network rather than cellular.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evervideo support hardware H.264 and HEVC decoding?" closed="true" %}}
 **Yes — Evervideo uses hardware H.264 (AVC) and H.265 (HEVC) decoders by default** on every iPhone, iPad, and Mac that supports them, which means smoother playback, lower battery use, and cooler device temperature compared with pure software decoding.<br><br>
 
-You can toggle hardware decoding independently for H.264 and HEVC in **Settings → Player → Video → Hardware Decode H.264 / H.265**. If a specific file has compatibility issues (corrupted streams, exotic profiles), disable hardware decoding for that file to fall back to FFmpeg software decoding.
+There is no setting to switch it: Evervideo picks hardware or FFmpeg software decoding automatically based on the file and the device, so files with exotic profiles still play through FFmpeg.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evervideo support Picture-in-Picture (PiP)?" closed="true" %}}
@@ -103,7 +103,7 @@ Drag the floating window to any corner, pinch to resize, tap once to bring up ba
 {{% ls-details title="Does Evervideo have a YouTube-style player UI for my local videos?" closed="true" %}}
 **Yes — Evervideo's default layout is built around a YouTube-style experience for your own videos: a compact video player permanently visible at the top of the screen while you browse your library below.**<br><br>
 
-The **compact player** stays on-screen across every tab — Recents, Favorites, Media Library, Playlists, Files, and Settings — so you can browse, search, organize, and queue up the next video without ever interrupting playback. Tap the compact player to expand it into the full-screen view; swipe down to collapse it back to compact without stopping the video. On macOS, the compact player can detach into a separate **always-on-top floating window** for true picture-in-picture style multitasking on the desktop.<br><br>
+The **compact player** stays on-screen across every tab — Recents, Favorites, Library, Playlists, Files, and Settings — so you can browse, search, organize, and queue up the next video without ever interrupting playback. Tap the compact player to expand it into the full-screen view; swipe down to collapse it back to compact without stopping the video. On macOS, the compact player can detach into a separate **always-on-top floating window** for true picture-in-picture style multitasking on the desktop.<br><br>
 
 Unlike YouTube, there are no ads, no algorithmic recommendations, no autoplay nags, and no tracking — you keep full control over your own video library from iCloud, Google Drive, Dropbox, your NAS, Plex / Jellyfin / Emby, or anywhere else.
 {{% /ls-details %}}
@@ -111,18 +111,18 @@ Unlike YouTube, there are no ads, no algorithmic recommendations, no autoplay na
 {{% ls-details title="Does Evervideo play 360° videos from Insta360 and other 360 cameras?" closed="true" %}}
 **Yes — Evervideo plays 360° / VR (spherical) videos directly, with no pre-processing or conversion required**, including footage from Insta360 (One X, X3, X4, ONE RS, GO 3), GoPro Max, Ricoh Theta, Samsung Gear 360, Vuze, and any other equirectangular 360° source.<br><br>
 
-Just drop the 360° video into iCloud Drive, Google Drive, Dropbox, your NAS, or play it from the iOS Photos library — Evervideo recognizes the spherical format and switches into VR-viewport rendering automatically. From there you can:<br>
+Just drop the 360° video into iCloud Drive, Google Drive, Dropbox, your NAS, or play it from the iOS Photos library — Evervideo plays it directly. Open **Audio and Video Settings → Video → Video Display Mode** on the player and choose **VR Mode**. From there you can:<br>
 
 - **Rotate your device** — physically tilt and turn your iPhone or iPad and the video viewport rotates in real time to look around the scene.<br>
 - **Drag with your finger** to pan in any direction without moving the device.<br>
 - **Pinch to zoom** in and out of the spherical view.<br>
-- Switch projection / view modes in the player More Actions menu, and use a VR headset enclosure for a fully immersive experience.<br><br>
+- Choose **VR Box Mode** in the same **Video Display Mode** setting to split the screen for a VR headset enclosure, or **Standard Mode** to return to the flat view.<br><br>
 
 This means your Insta360 footage works out of the box on iPhone and iPad — no extra apps, no transcoding, no cloud subscription required.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I use the video equalizer and presets?" closed="true" %}}
-**Open the player, tap More Actions → Video Equalizer, then drag the sliders for brightness, contrast, saturation, and hue — or pick a preset.**<br><br>
+**Open the player, tap Audio and Video Settings → Video → Video Equalizer, then drag the sliders for brightness, contrast, saturation, and hue — or pick a preset.**<br><br>
 
 The Evervideo **video equalizer** is a real-time picture adjustment tool that runs inside the FFmpeg rendering pipeline:<br>
 
@@ -135,38 +135,38 @@ You can save your favorite settings as a **custom preset** and re-apply it with 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I rotate or change the scaling mode of a video?" closed="true" %}}
-**Tap More Actions on the player and choose Rotation (0° / 90° / 180° / 270°) or Scaling Mode (Fit / Fill / Stretch / Original).**<br><br>
+**Tap Audio and Video Settings on the player, open the Video tab, and choose Video Rotation Mode (0° / 90° / 180° / 270°) or Video Scaling Mode (Fit to Screen / Fill Screen / Stretch to Fill).**<br><br>
 
-**Rotation** is handy for videos recorded sideways or upside down — rotate the picture without leaving the player. **Scaling Mode** controls how the picture fills the screen:<br>
+**Video Rotation Mode** is handy for videos recorded sideways or upside down — rotate the picture without leaving the player. **Video Scaling Mode** controls how the picture fills the screen:<br>
 
-- **Fit** — preserve the original aspect ratio with black bars where needed.<br>
-- **Fill** — fill the entire screen, cropping the video if necessary.<br>
-- **Stretch** — stretch to fill the screen, distorting the picture.<br>
+- **Fit to Screen** — preserve the original aspect ratio with black bars where needed.<br>
+- **Fill Screen** — fill the entire screen, cropping the video if necessary.<br>
+- **Stretch to Fill** — stretch to fill the screen, distorting the picture.<br>
 - **Original** — keep the native resolution at 1:1.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I pick a different audio track (dub, commentary) in a video?" closed="true" %}}
-**Tap the More Actions ("...") button on the player and choose Audio Track — then pick the track you want from the list.**<br><br>
+**Tap the Audio and Video Settings button on the player, open the Audio tab, and choose Audio Track — then pick the track you want from the list.**<br><br>
 
 For videos with multiple audio tracks (alternate language dubs, director's commentary, original / live mixes), Evervideo shows every embedded track with its language and codec. This works for MKV, MP4, M2TS, and any other container that exposes multiple audio streams.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I add or change subtitles in Evervideo?" closed="true" %}}
-**Tap the More Actions ("...") button on the player and choose Subtitles — then pick an embedded subtitle track, load an external subtitle file, or change the font.**<br><br>
+**Tap the Audio and Video Settings button on the player and open the Subtitles tab — then pick an embedded subtitle track, load an external subtitle file, or change the font size.**<br><br>
 
-Evervideo automatically lists every subtitle track embedded in a video. To load an external subtitle file, choose **External File** and pick a `.srt`, `.vtt`, `.ass`, or `.ssa` file from your device, iCloud Drive, or any connected cloud service. You can also configure default subtitle behavior in **Settings → Player → Subtitles**.
+Evervideo automatically lists every subtitle track embedded in a video. To load an external subtitle file, choose **Subtitle File** and pick a `.srt`, `.vtt`, `.ass`, or `.ssa` file from your device, iCloud Drive, or any connected cloud service. You can also configure default subtitle behavior in **Settings → Multimedia Player → Subtitles**.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evervideo support external SRT, VTT, and ASS subtitle files?" closed="true" %}}
 **Yes — Evervideo loads external subtitle files in SRT, VTT (WebVTT), ASS, and SSA formats** from anywhere on your device or any connected cloud service.<br><br>
 
-ASS / SSA files with advanced styling (custom fonts, colors, positions, karaoke effects) are rendered correctly thanks to the bundled **libass** library — perfect for fansubbed anime, professional caption files, and presentations. You can also assign a specific font to subtitles in **Settings → Player → Subtitles → Font**.
+ASS / SSA files with advanced styling (custom fonts, colors, positions, karaoke effects) are rendered correctly thanks to the bundled **libass** library — perfect for fansubbed anime, professional caption files, and presentations. You can also set the subtitle font size in **Settings → Multimedia Player → Subtitles → Subtitle Font Size**.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I delete a video from Evervideo without deleting it from my cloud storage?" closed="true" %}}
-**On any video, tap "..." → Delete from Media Library — this removes the entry from your library database but leaves the original file untouched in cloud storage, your NAS, or the iOS Photos library.**<br><br>
+**On any video, tap "..." → Delete from Library — this removes the entry from your library database but leaves the original file untouched in cloud storage, your NAS, or the iOS Photos library.**<br><br>
 
-If you want to also remove the file from its source, choose **Delete from Cloud Service** or **Delete from Local Files** instead. These destructive actions cannot be undone, so be careful when you have multiple videos selected.<br><br>
+If you want to also remove the file from its source, choose **Delete from Cloud Storage** or **Delete from Local Files** instead. These destructive actions cannot be undone, so be careful when you have multiple videos selected.<br><br>
 
 To remove a downloaded copy without touching anything in the cloud, open the **Files** tab, find the video under **Files in This Application** or **Offline Folders**, and use **"..." → Delete**. The cloud original stays exactly where it was — Evervideo only removes the local copy.
 {{% /ls-details %}}
@@ -178,9 +178,9 @@ You can slow content down for frame-by-frame analysis (0.25× / 0.5×) or speed 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I set a sleep timer in Evervideo?" closed="true" %}}
-**Open Settings → Player → Sleep Timer, turn it on, and choose how long you want playback to continue before automatically stopping.**<br><br>
+**Open Settings → Multimedia Player → Sleep Timer, turn it on, and choose how long you want playback to continue before automatically stopping.**<br><br>
 
-You can also add the **Sleep Timer** button directly to the main player screen via **Settings → Player → Personalization → Main Screen Actions**. Tap the configuration icon for precise mode with minute-by-minute granularity — handy for falling asleep to a show.
+You can also add the **Sleep Timer** button directly to the main player screen via **Settings → Multimedia Player → Personalization → Actions on the Main Screen**. Tap the configuration icon for precise mode with minute-by-minute granularity — handy for falling asleep to a show.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I bookmark a specific position in a video?" closed="true" %}}
@@ -190,7 +190,7 @@ Bookmarks are stored per-video and persist between sessions, making them perfect
 {{% /ls-details %}}
 
 {{% ls-details title="How can I resume a playlist from where I left off?" closed="true" %}}
-First, ensure "Save Media Player State" is enabled in Settings > Media Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
+First, ensure "Save Playback Queue" is enabled in Settings > Multimedia Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I cast a video from Evervideo to Chromecast or AirPlay?" closed="true" %}}
@@ -206,7 +206,7 @@ If you want a cloud-connected app that does support CarPlay, our music apps **Ev
 {{% /ls-details %}}
 
 {{% ls-details title="What cloud services does Evervideo support?" closed="true" %}}
-**Evervideo connects to virtually every popular cloud storage provider, self-hosted media server, and file-share protocol — all from one Connect to cloud storage screen.**<br><br>
+**Evervideo connects to virtually every popular cloud storage provider, self-hosted media server, and file-share protocol — all from one Connect a cloud storage screen.**<br><br>
 
 **Personal cloud storage:** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -224,10 +224,10 @@ Premium users can connect an unlimited number of services; the free version is l
 {{% ls-details title="Does Evervideo support Plex, Jellyfin, Emby, Subsonic, and Navidrome?" closed="true" %}}
 **Yes — Evervideo connects natively to Plex Media Server, Jellyfin, Emby, Subsonic, and Navidrome**, so you can stream your self-hosted video library directly without exposing the underlying file share.<br><br>
 
-- **Plex Media Server** — tap **Files → Connect to cloud storage → Plex**, sign in with your Plex account, and pick a server. Plex servers on the same local network are also auto-discovered in the **Available Devices** section.<br>
-- **Jellyfin** (open-source) — tap **Files → Connect to cloud storage → Jellyfin**, enter your server URL (something like `http://server-ip:8096`) and credentials.<br>
-- **Emby** (commercial) — tap **Files → Connect to cloud storage → Emby** and enter the server URL and login.<br>
-- **Subsonic and Subsonic-compatible servers** — tap **Files → Connect to cloud storage → Subsonic**, enter the server URL and credentials. The same API path works with **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)**, and **Ampache**.<br><br>
+- **Plex Media Server** — tap **Files → Connect a cloud storage → Plex**, sign in with your Plex account, and pick a server. Plex servers on the same local network are also auto-discovered under **Local Network → Available Devices**.<br>
+- **Jellyfin** (open-source) — tap **Files → Connect a cloud storage → Jellyfin**, enter your server URL (something like `http://server-ip:8096`) and credentials.<br>
+- **Emby** (commercial) — tap **Files → Connect a cloud storage → Emby** and enter the server URL and login.<br>
+- **Subsonic and Subsonic-compatible servers** — tap **Files → Connect a cloud storage → Subsonic**, enter the server URL and credentials. The same API path works with **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)**, and **Ampache**.<br><br>
 
 Once connected, each server appears alongside your cloud accounts in the Files tab. You can browse Movies, TV Shows, Home Videos, Music, Playlists, and collections; download for offline playback; queue items in the player; and pull them into your global Media Library — all without leaving Evervideo.
 {{% /ls-details %}}
@@ -235,13 +235,13 @@ Once connected, each server appears alongside your cloud accounts in the Files t
 {{% ls-details title="Does Evervideo connect via SMB, WebDAV, FTP / SFTP, NFS, and DLNA?" closed="true" %}}
 **Yes — Evervideo supports every major NAS and file-share protocol: SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (password or public-key auth), NFS, and DLNA / UPnP.**<br><br>
 
-This lets you connect to almost any NAS device (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), a Linux / macOS / Windows file share, a self-hosted Nextcloud / ownCloud server, or any UPnP / DLNA media server, all from the **Files → Connect to cloud storage** menu.
+This lets you connect to almost any NAS device (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), a Linux / macOS / Windows file share, a self-hosted Nextcloud / ownCloud server, or any UPnP / DLNA media server, all from the **Files → Connect a cloud storage** menu.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evervideo support S3-compatible object storage?" closed="true" %}}
 **Yes — Evervideo includes an S3-compatible connector** that works with **AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces,** and any other service that exposes an S3-API endpoint.<br><br>
 
-Tap **Files → Connect to cloud storage → S3 storage**, then enter the endpoint URL, region, access key, secret key, and bucket name. Once connected, the bucket behaves like any other cloud — browse, stream, download, queue, and add to your library.
+Tap **Files → Connect a cloud storage → S3 storage**, then enter the endpoint URL, region, access key, secret key, and bucket name. Once connected, the bucket behaves like any other cloud — browse, stream, download, queue, and add to your library.
 {{% /ls-details %}}
 
 {{% ls-details title="Can I play RTSP streams (IP cameras, IPTV) in Evervideo?" closed="true" %}}
@@ -253,7 +253,7 @@ Tap **Files → Online Links → Add link**, paste in the full URL (`rtsp://came
 {{% ls-details title="How do I transfer video to Evervideo from my computer?" closed="true" %}}
 You can connect your computer or personal NAS using SMB, WebDAV, or DLNA protocols. Alternatively, use iTunes File Sharing to transfer media files.<br><br>
 
-To connect a computer using SMB protocol tap "Files" "Connect to cloud storage" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
+To connect a computer using SMB protocol tap "Files" "Connect a cloud storage" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
 
 A full tutorial available here:<br>
 [Transfer your files from the computer to iPhone using SMB protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -278,7 +278,7 @@ Detailed instruction available here:<br>
 
 **Wireless transfer using a desktop browser**<br>
 1. Launch the app: Open Evervideo.<br>
-2. Connect via Wi-Fi: Go to Files → “Computer” → “Connect via Wi-Fi”.<br>
+2. Connect via Wi-Fi: Go to Files → “Computer” → “Connect using Wi-Fi”.<br>
 3. (Optional) Add security: Enter a username and password if needed.<br>
 4. Start Wi-Fi Drive: Tap “Start Wi-Fi Drive” and copy the provided URL.<br>
 5. Open a browser (Safari, Chrome, Opera, Firefox, etc.) and enter the URL.<br>
@@ -302,19 +302,19 @@ Note: Ensure JavaScript is enabled and you're using the latest browser version f
 {{% /ls-details %}}
 
 {{% ls-details title="How do I use a USB flash drive or SD card with Evervideo on iPhone?" closed="true" %}}
-**Plug the drive into your iPhone, iPad, or Mac via Lightning-to-USB, USB-C, or a card reader, then in Evervideo open Files → Files on This iPhone → Open Folder, navigate to the drive, and pick the video.**<br><br>
+**Plug the drive into your iPhone, iPad, or Mac via Lightning-to-USB, USB-C, or a card reader, then in Evervideo open Files → Files on This iPhone → Open the Folders…, navigate to the drive, and pick the video.**<br><br>
 
 Evervideo plays files directly from the drive without copying them to internal storage — perfect for very large 4K or HDR libraries. Works with Apple Certified card readers.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I import videos from the iOS Photos library?" closed="true" %}}
-**Open the Media Library tab → Photos Library to browse every video in your iOS Photos app, organized by All Videos, Short, Medium, Long, Screen Recordings, and Photo Albums.**<br><br>
+**Open the Library tab → Photos Library to browse every video in your iOS Photos app, organized by All Videos, Short, Medium, Long, Screen Recordings, and Photo Albums.**<br><br>
 
 You don't need to copy anything out of Photos — Evervideo plays them in place, with full subtitle support, Picture-in-Picture, the equalizer, and Chromecast / AirPlay. Camera recordings, AirDropped clips, iCloud-shared albums, and Smart Albums are all included.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I search for a video, album, or genre in Evervideo?" closed="true" %}}
-**Tap the magnifying-glass icon in any list — Media Library, Playlists, Albums, Genres, Recents, Favorites, or inside a folder — and type a name to filter results instantly.**<br><br>
+**Tap the magnifying-glass icon in any list — Library, Playlists, Albums, Genres, Recents, Favorites, or inside a folder — and type a name to filter results instantly.**<br><br>
 
 Search is local and runs against the video library database, so results appear as you type even on slow networks. You can also search inside a specific playlist, album, or folder to find a single video among hundreds. Titles, albums, genres, folders, and playlists are all searchable.
 {{% /ls-details %}}
@@ -322,19 +322,19 @@ Search is local and runs against the video library database, so results appear a
 {{% ls-details title="How do I view recently watched videos with playback progress?" closed="true" %}}
 **Open the Recents tab (Evervideo opens here by default) to see every video you have recently watched, each with a thumbnail and a per-file watch-progress bar so you can resume any of them with one tap.**<br><br>
 
-Evervideo tracks the playback position of every video you watch, so even videos you didn't explicitly bookmark can be resumed exactly where you stopped. Change how many entries the Recents list keeps via **Settings → Media Library → Recents → Change List Size**. You can also export the list to M3U, CSV, or TXT to back up your watch history, or clear it with **Delete List** for a fresh start.
+Evervideo tracks the playback position of every video you watch, so even videos you didn't explicitly bookmark can be resumed exactly where you stopped. Change how many entries the Recents list keeps via **Settings → Library → Recents → Number of Items in the List**. You can also export the list to M3U, CSV, or TXT to back up your watch history, or clear it with **Delete List** for a fresh start.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I add a video to favorites in Evervideo?" closed="true" %}}
-**Tap "..." on any video and choose Add to Favorites — favorites appear under Media Library → Favorites and, optionally, under Files → Favorites.**<br><br>
+**Tap "..." on any video and choose Add to Favorites — favorites appear under Library → Favorites and, optionally, under Files → Favorites.**<br><br>
 
-Enable **Simultaneous Editing** in **Settings → Media Library → Favorites** to mirror favorites between the media library and the files section. You can also export the favorites list to M3U, CSV, or TXT for backup, and reach favorites from the dedicated **Favorites** tab in the bottom tab bar.
+Enable **Simultaneous Editing** in **Settings → Library → Favorites** to mirror favorites between the library and the files section. You can also export the favorites list to M3U, CSV, or TXT for backup, and reach favorites from the dedicated **Favorites** tab in the bottom tab bar.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I make a playlist on Evervideo?" closed="true" %}}
 - Open the Playlists section.<br>
 - Tap the "+" button or the "..." button in the top right corner and select "New Playlist."<br>
-- Enter a name for the playlist and tap "Save." The "Add Media Files" dialog will appear.<br>
+- Enter a name for the playlist and tap "Save." The "Add Files" dialog will appear.<br>
 - Select the tracks you want to add to the playlist.<br><br>
 
 {{% /ls-details %}}
@@ -346,23 +346,23 @@ Evervideo parses the playlist file, locates each referenced video on your storag
 {{% /ls-details %}}
 
 {{% ls-details title="How to play locally Downloaded videos on iPhone?" closed="true" %}}
-Once you've installed the application, open the "Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open files..." if you need to select several files or "Open folder..." if you want to pick a media folder. The app will scan the folder's content, and all found media files will be selected. Navigate to your media folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
+Once you've installed the application, open the "Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open the files..." if you need to select several files or "Open the folders..." if you want to pick a media folder. The app will scan the folder's content, and all found media files will be selected. Navigate to your media folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
 
 **Adding a Folder to Favorites for Quick Access**<br>
 Simplify the process by adding a folder located on your device to your favorites. This way, you won't need to repeat the steps every time you want to play music. Open the "Files" screen, scroll to the "Quick Access" section, and tap "Favorites" to access the "Favorite Files" screen. Tap the more actions button (three dots) in the top right corner and select "Add Folder." Navigate to your desired folder and tap "Open" to confirm. Your folder will be added to "Favorite Files," providing quick access to your media files.<br><br>
 
 **Importing Local Files to the Library**<br>
-If you prefer to organize your local files within your library, open the "Library" screen, tap the three dots button at the top right corner, and select "+ Add media files". Choose the "Files on this device" menu item, and tap "Open Files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your library, organizing them by metadata.<br><br>
+If you prefer to organize your local files within your library, open the "Library" screen, tap the three dots button at the top right corner, and select "+ Add multimedia files". Choose the "Files on this device" menu item, and tap "Open the files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your library, organizing them by metadata.<br><br>
 
 **Adding Local Files to a Playlist**<br>
-To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Files on this device" option and tap "Open Files...". Select the media files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the tracks order and perform other actions using the more button.<br><br>
+To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Files on this device" option and tap "Open the files...". Select the media files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the tracks order and perform other actions using the more button.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I enable offline mode in Evervideo?" closed="true" %}}
 - Connect to Cloud Storage:<br>
  • Go to the “Files” tab.<br>
- • Select “Connect to cloud storage” and follow the prompts to connect your desired service.<br><br>
+ • Select “Connect a cloud storage” and follow the prompts to connect your desired service.<br><br>
 
 - Navigate to Media Files Folder:<br>
  • Open the connected cloud storage service and find your media folder.<br><br>
@@ -378,7 +378,7 @@ To add local files to a playlist, open the "Playlists" screen and tap the more b
  • The app will continuously scan for changes. New files added to the online folder will be automatically downloaded.<br><br>
 
 - Configure Scanning Timeout:<br>
- • Go to “Settings” > “File manager” > “Offline folders” > “Time interval” to set the scanning frequency.<br><br>
+ • Go to “Settings” > “File manager” > “Offline folders synchronization interval” to set the scanning frequency.<br><br>
 
 - Manual Synchronization:<br>
  • To sync manually, go to “Settings” > “File manager” > “Offline folders” > “Synchronized offline folders.”<br>
@@ -416,7 +416,7 @@ Offline content lives under **Files → Files in This Application** and continue
 {{% ls-details title="How do I enable dark mode in Evervideo?" closed="true" %}}
 **Open Settings → Personalization → Color Scheme, then pick Dark, Light, or Default (which follows your system appearance).**<br><br>
 
-You can also pick alternate app icons in **Settings → Personalization → Application Icon** (Premium), and choose a blurred poster as the app background under **Background Style**.
+You can also pick alternate app icons in **Settings → Personalization → Application Icon** (Premium).
 {{% /ls-details %}}
 
 {{% ls-details title="How do I change the language of the Evervideo interface?" closed="true" %}}
@@ -456,7 +456,7 @@ The backup contains your media library entries, playlists, favorites, watch prog
 {{% /ls-details %}}
 
 {{% ls-details title="How do I free up storage used by Evervideo?" closed="true" %}}
-**Open Settings → File Manager → Delete Temporary Files and Settings → Media Library → Album Covers → Delete All to clear caches; use the Files tab to delete downloaded videos you no longer need.**<br><br>
+**Open Settings → File Manager → Temporary Files → Delete All and Settings → Library → Album Covers → Delete All to clear caches; use the Files tab to delete downloaded videos you no longer need.**<br><br>
 
 You can also remove individual offline folders in **Settings → File Manager → Synchronized Offline Folders → "..." → Disable Offline Mode**, which deletes the local copies. Streaming-only videos do not use device storage at all. Clearing the **Player Cache** folder under **Files → Files in This Application** can also free up several gigabytes after heavy playback of high-bitrate 4K content.
 {{% /ls-details %}}
@@ -466,9 +466,8 @@ You can also remove individual offline folders in **Settings → File Manager �
 
 A few practical tips:<br>
 
-- **Increase the buffer** in **Settings → Player → File Loading → Preloading Time** for high-bitrate 4K or HEVC content.<br>
+- **Increase the buffer** in **Settings → Multimedia Player → General → File Loading → Preloading Time** for high-bitrate 4K or HEVC content.<br>
 - **Switch to Wi-Fi** if you're on cellular, or move closer to your router.<br>
-- **Enable Hardware Decode** for H.264 and HEVC in **Settings → Player → Video** so the CPU isn't the bottleneck.<br>
 - **Download the file for offline playback** if the source is slower than your viewing speed — large 4K files can easily exceed cellular bandwidth.<br>
 - **Re-authorize your cloud account** in the Files tab if a connection has expired.
 {{% /ls-details %}}

@@ -17,14 +17,14 @@ readingTime: 5
 
 Flacbox biedt een intuïtieve gebruikersinterface die sterk lijkt op de native Muziek-app, maar voegt een echte ingebouwde bestandsbeheerder toe zodat je audiobestanden kunt bewerken, ze kunt organiseren in mappen en ze naadloos kunt verplaatsen naar en van cloudopslag en je apparaat — zonder de app te verlaten.
 
-De functionaliteit van Flacbox is zorgvuldig verdeeld in twee logische helften: de Muziekbibliotheek, weergegeven via de tabbladen Muziekbibliotheek en Afspeellijsten, en de sectie Bestanden, weergegeven via de tabbladen Verbindingen en Lokale bestanden.
+De functionaliteit van Flacbox is zorgvuldig verdeeld in twee logische helften: de Muziekbibliotheek, weergegeven via de tabbladen Bibliotheek en Afspeellijsten, en de sectie Bestanden, weergegeven via de tabbladen Verbindingen en Lokale bestanden.
 
 ## Secties
 
 Of je nu een iPhone, iPad of de compacte venstermodus op een Mac gebruikt, alle appfuncties zijn bereikbaar via de tabbalk onderaan het scherm. Op iPad en Mac is hetzelfde menu beschikbaar in de linker zijbalk zodat je meer schermruimte overhoudt voor inhoud. Deze doordachte organisatie categoriseert elke functie in duidelijk benoemde secties, wat zorgt voor een gebruiksvriendelijke ervaring of je nu een bibliotheek van 50 of 50.000 tracks bladert.
 
 - **Verbindingen** — verbind cloudopslagservices zoals Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive en nog veel meer, plus je computer of NAS via SMB, WebDAV of DLNA.
-- **Muziekbibliotheek** — toont overzichtelijk elke track in je bibliotheek, gegroepeerd op Artiest, Albumartiest, Album, Genre, Componist, Nummers en Niet-afgespeelde nummers, plus speciale secties voor Recenties, Favorieten en Bladwijzers.
+- **Bibliotheek** — toont overzichtelijk elke track in je bibliotheek, gegroepeerd op Artiest, Albumartiest, Album, Genre, Componist, Nummers en Niet-afgespeelde nummers, plus speciale secties voor Recent, Favorieten en Bladwijzers.
 - **Afspeellijsten** — beheer al je afspeellijsten op één plek: maak aan, hernoem, bewerk omslagillustratie, herorden nummers, schakel offline modus in, importeer M3U / M3U8 / CUE-bestanden, exporteer naar M3U / CSV / TXT en voeg nummers toe aan de spelerwachtrij.
 - **Lokale bestanden** — zoek en beheer gedownloade bestanden, met volledige controle over de overdrachtwachtrij. Om de overdrachtwachtrij te openen, tik op het roterende pijlen-pictogram in de linkerbovenhoek van het scherm Lokale bestanden.
 - **Instellingen** — pas applicatie-instellingen aan, waaronder audio-engine en codecs, equalizer, muziekbibliotheeknchronisatie, bestandsoverdrachten, albumhoezencache, beginschermwidgets, CarPlay, gebruikersinterface, taal, toegangscode en back-up & herstel.
@@ -40,7 +40,7 @@ Op macOS kun je Flacbox verkleinen naar een compacte altijd-bovenaan minispeler 
 
 1. Beweeg de cursor naar de rechteronderhoek van het Flacbox-venster en verklein het naar de kleinste maat.
 2. Tik op de **samenvouwknop** (de neerwaartse pijl) om over te schakelen naar het minispelervenster.
-3. Om het bovenop elk ander app te houden, kies Venster → Venster altijd bovenop tonen in de macOS-menubalk.
+3. Om het bovenop elk ander app te houden, kies Venster → Vensters altijd bovenaan tonen in de macOS-menubalk.
 
 ## Meer Acties
 
@@ -51,7 +51,7 @@ Vrijwel elk inhoudsitem op het scherm heeft een knop **Meer acties** (het "⋯" 
 De bovenste werkbalk, vlak onder de navigatiebalk, biedt snelle toegang tot de meest gebruikte acties per scherm. Je kunt hem tonen of verbergen met een eenvoudige swipe-down-beweging.
 
 - **Zoeken** — start een zoekopdracht in het huidige scherm (map, afspeellijst, album, artiest, genre, bibliotheek of wachtrij).
-- **Afspelen hervatten** — Flacbox kan de staat van de audiospeler herstellen voor de huidige map, album, artiest of afspeellijst vanaf de laatste opgeslagen positie. Deze optie verschijnt alleen als Audiospelerstatus opslaan is ingeschakeld in Instellingen → Audiospeler → Algemeen.
+- **Afspelen voortzetten** — Flacbox kan de staat van de audiospeler herstellen voor de huidige map, album, artiest of afspeellijst vanaf de laatste opgeslagen positie. Deze optie verschijnt alleen als Afspeelwachtrij opslaan is ingeschakeld in Instellingen → Audiospeler → Algemeen.
 - **Alles afspelen** — voegt elke track van de huidige pagina toe aan de spelerwachtrij, met behoud van de huidige sorteervolgorde.
 - **Alles shufflen** — voegt elke track van de huidige pagina toe aan de spelerwachtrij, geshuffeld.
 
@@ -82,7 +82,7 @@ De widget toont het huidige plaatje, de tracktitel en de artiest, en laat je dir
 
 Flacbox ondersteunt Apple CarPlay volledig, met een gestroomlijnde interface ontworpen voor veilig gebruik in de auto. Verbind je iPhone via een Lightning / USB-C-kabel of draadloze CarPlay, en het Flacbox-pictogram verschijnt op je CarPlay-beginscherm. De CarPlay-UI omvat speciale tabbladen voor Bibliotheek, Verbindingen, Lokale bestanden en Instellingen, zodat je volledige controle hebt over je hele muziekcollectie — cloud, offline of lokaal — zonder je telefoon op te pakken.
 
-Je kunt de CarPlay-indeling verfijnen in Instellingen → CarPlay — sorteeropties, paginering, kleurverloop van menu-iconen, of albumhoes wordt getoond en een optie om afspelen automatisch te pauzeren zodra je verbinding maakt met CarPlay.
+Je kunt de CarPlay-indeling verfijnen in Instellingen → CarPlay — sorteeropties, paginering, kleurenschema, of albumhoes wordt getoond en een optie om afspelen automatisch te pauzeren zodra je verbinding maakt met CarPlay.
 
 ## Toegankelijkheid
 
@@ -96,7 +96,7 @@ Flacbox is volledig toegankelijk met **VoiceOver**: elk onderdeel heeft een besc
 ### Trackpositie Aanpassen in een Afspeellijst met VoiceOver
 
 1. Open een afspeellijst en tik op de knop **Meer**.
-2. Selecteer **Volgorde nummers wijzigen**. De lijst schakelt over naar bewerkingsmodus.
+2. Selecteer **De volgorde van nummers wijzigen**. De lijst schakelt over naar bewerkingsmodus.
 3. Tik op het herordenpictogram bij de tracktitel om er focus op te geven.
 4. **Dubbeltik** snel op het herordenpictogram. Laat bij de tweede tik je vinger niet los — houd vast totdat je een geluid hoort dat aangeeft dat de cel klaar is om te worden verplaatst.
 5. Je kunt de cel nu naar zijn nieuwe positie verplaatsen.

@@ -44,7 +44,7 @@ Als je audioboeken zijn opgeslagen in een cloudservice zoals iCloud Drive, Googl
 
 Met Evermusic actief is het tijd om naar je audioboeken te gaan luisteren:
 
-1. Tik op het tabblad "Muziekbibliotheek" of "Lokale bestanden" in Evermusic.
+1. Tik op het tabblad "Bibliotheek" of "Lokale bestanden" in Evermusic.
 2. Navigeer naar de map of locatie waar je audioboeken zijn opgeslagen.
 3. Blader door je audioboekenbestanden en selecteer degene waarnaar je wilt luisteren.
 
@@ -58,7 +58,7 @@ Evermusic biedt intuïtieve afspeelbesturing voor je audioboeken:
 
 **Vooruit/Achteruit springen:** Gebruik de springknoppen om vooruit of achteruit te gaan binnen het audioboek.
 
-**Springtijdknoppen:** Je kunt ook springtijdknoppen activeren door te gaan naar Instellingen > Audiospeler > Personalisatie > Knoppen op het hoofdscherm > Springtijd. Configureer het springtijdinterval in Instellingen > Audiospeler > Personalisatie > Springtijdknoppen > Tijdsinterval. Om de springtijdknop op het vergrendelscherm in te schakelen, ga naar Instellingen > Audiospeler > Personalisatie > Knoppen op het vergrendelscherm > Springtijd.
+**Springtijdknoppen:** Je kunt ook springtijdknoppen activeren door te gaan naar Instellingen > Audiospeler > Personalisatie > Acties op het hoofdscherm > Achteruit springen / Vooruit springen. Configureer het springtijdinterval in Instellingen > Audiospeler > Personalisatie > Achteruit springen / Vooruit springen > Tijdinterval. Om de springtijdknop op het vergrendelscherm in te schakelen, ga naar Instellingen > Audiospeler > Personalisatie > Afspeelbediening op het vergrendelscherm > Achteruit springen / Vooruit springen.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="afspeelsnelheidscherm" caption="Pas de afspeelsnelheid aan in Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Met Evermusic kun je de afspeelsnelheid regelen, zodat je op je gewenste tempo k
 
 ## Stap 6: Pas de afspeelbesturing aan
 
-Met Evermusic kun je de afspeelbesturing aanpassen in de applicatie-instellingen. Instellingen > Audiospeler > Personalisatie > Knoppen op het hoofdscherm en Instellingen > Audiospeler > Personalisatie > Knoppen op het vergrendelscherm
+Met Evermusic kun je de afspeelbesturing aanpassen in de applicatie-instellingen. Instellingen > Audiospeler > Personalisatie > Acties op het hoofdscherm en Instellingen > Audiospeler > Personalisatie > Afspeelbediening op het vergrendelscherm
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="scherm personalisatie audiospeler" caption="Pas de afspeelbesturingsknoppen aan" width="400" >}}
 
@@ -87,32 +87,32 @@ Zo maak je audiobladwijzers aan in Evermusic:
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="scherm audiobladwijzers" caption="Beheer en bekijk audiobladwijzers" width="400" >}}
 
-4. Op het volgende scherm kun je een titel aan je bladwijzer toewijzen en het specifieke tijdstip in de audiotrack selecteren waar je de bladwijzer wilt plaatsen. Nadat je de details hebt ingevuld, tik op "Voltooid" om je bladwijzer op te slaan.
+4. Op het volgende scherm kun je een titel aan je bladwijzer toewijzen en het specifieke tijdstip in de audiotrack selecteren waar je de bladwijzer wilt plaatsen. Nadat je de details hebt ingevuld, tik op "Gereed" om je bladwijzer op te slaan.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="scherm bladwijzer bewerken" caption="Stel bladwijzertitel en -positie in" width="400" >}}
 
-5. Als je ooit je aangemaakte bladwijzers wilt bewerken of beheren, tik op de knop "Bewerken" in de rechterbovenhoek. Hier kun je bladwijzers verwijderen of herschikken naar behoefte. Nadat je je wijzigingen hebt aangebracht, tik op "Voltooid" om ze toe te passen.
+5. Als je ooit je aangemaakte bladwijzers wilt bewerken of beheren, tik op de knop "Bewerken" in de rechterbovenhoek. Hier kun je bladwijzers verwijderen of herschikken naar behoefte. Nadat je je wijzigingen hebt aangebracht, tik op "Gereed" om ze toe te passen.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="scherm bladwijzers verplaatsen" caption="Bewerk en herschik bladwijzers" width="400" >}}
 
 ## Stap 8: Afspelen hervatten
 
-Evermusic biedt ook een handige functie "Afspelen hervatten", die je luistervoortgang opslaat tussen het starten van de applicatie. Met deze functie kun je eenvoudig verdergaan waar je was gebleven met slechts een tik. Zorg er voordat je deze functie gebruikt voor dat deze is ingeschakeld in de applicatie-instellingen.
+Evermusic biedt ook een handige functie "Afspelen voortzetten", die je luistervoortgang opslaat tussen het starten van de applicatie. Met deze functie kun je eenvoudig verdergaan waar je was gebleven met slechts een tik. Zorg er voordat je deze functie gebruikt voor dat deze is ingeschakeld in de applicatie-instellingen.
 
 Zo doe je dat:
 
 1. Open Evermusic en navigeer naar de instellingen door te gaan naar "Audiospeler" > "Algemeen."
-2. Zoek de opties met de labels "Afspeelpositie opslaan" en "Audiospelerstatus opslaan."
+2. Zoek de opties met de labels "Afspeelpositie opslaan" en "Afspeelwachtrij opslaan."
 
 **Afspeelpositie opslaan:** Deze optie slaat de afspeelvoortgang op voor individuele bestanden en toont deze voortgang op het hoofdscherm.
 
-**Audiospelerstatus opslaan:** Deze optie slaat de spelerstatus op en herstelt deze voor mappen, afspeellijsten, albums, artiesten, genres en componisten.
+**Afspeelwachtrij opslaan:** Deze optie slaat je afspeelwachtrij op voordat je de applicatie sluit, zodat je de laatst opgeslagen wachtrij later kunt herstellen door op de afspeelknop te tikken.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="scherm instellingen audiospeler" caption="Instellingen voor afspelen hervatten" width="400" >}}
 
-Nadat je beide functies hebt ingeschakeld, open je een willekeurige map in Evermusic. Je ziet een knop "Afspelen hervatten" bovenaan het scherm, samen met de laatst opgeslagen afspeelpositie van het nummer.
+Nadat je beide functies hebt ingeschakeld, open je een willekeurige map in Evermusic. Je ziet een knop "Afspelen voortzetten" bovenaan het scherm, samen met de laatst opgeslagen afspeelpositie van het nummer.
 
-Om de afspeelvoortgang van het audioboek te herstellen, tik je simpelweg op de knop "Afspelen hervatten". Als je het afspelen voor een individueel bestand wilt herstellen, tik dan op dat specifieke bestand.
+Om de afspeelvoortgang van het audioboek te herstellen, tik je simpelweg op de knop "Afspelen voortzetten". Als je het afspelen voor een individueel bestand wilt herstellen, tik dan op dat specifieke bestand.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="scherm afspeelvoortgang audiospeler" caption="Afspelen hervatten vanaf laatste positie" width="400" >}}
 
@@ -121,7 +121,7 @@ Om de afspeelvoortgang van het audioboek te herstellen, tik je simpelweg op de k
 Voor extra gemak en organisatie kun je overwegen om afspeellijsten aan te maken in Evermusic voor je audioboeken. Je kunt je audioboeken groeperen op genre, auteur of serie. Zo doe je dat:
 
 1. Tik op het tabblad "Afspeellijsten" in Evermusic.
-2. Selecteer "Afspeellijst maken" en geef het een naam (bijv. "Mystery Audioboeken").
+2. Tik op de knop plus (+), selecteer "Nieuwe afspeellijst" en geef het een naam (bijv. "Mystery Audioboeken").
 3. Voeg je gewenste audioboekenbestanden toe aan de afspeellijst.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="scherm details afspeellijst" caption="Audioboeken-afspeellijsten voor eenvoudige organisatie" width="400" >}}
@@ -141,7 +141,7 @@ Deze uitgebreide gids heeft je deskundig door de stappen geleid om audioboeken n
 
 Met Evermusic kun je erop vertrouwen dat je audioboekenervaring niet alleen handig is, maar ook zeer aanpasbaar aan je voorkeuren. Of je nu gedenkwaardige passages wilt bladwijzeren, afspeelbesturing wilt aanpassen, of moeiteloos wilt verdergaan waar je was gebleven, Evermusic staat voor je klaar.
 
-Bovendien zorgt de functie "Afspelen hervatten" ervoor dat je nooit je plek in het verhaal kwijtraakt, zelfs tijdens de drukste momenten. Een simpele tik en je bent terug in het hart van het verhaal.
+Bovendien zorgt de functie "Afspelen voortzetten" ervoor dat je nooit je plek in het verhaal kwijtraakt, zelfs tijdens de drukste momenten. Een simpele tik en je bent terug in het hart van het verhaal.
 
 Vergeet ook niet het extra gemak van het maken van gepersonaliseerde audioboeken-afspeellijsten, waarmee je je favorieten kunt categoriseren op genre, auteur of serie. En wanneer je offline bent, garandeert de robuuste ondersteuning van Evermusic dat je audioboeken altijd binnen handbereik zijn.
 
@@ -164,7 +164,7 @@ Ja. Evermusic slaat audiobladwijzers op in de metadata van het bestand, dus ze w
 {{% /ls-details %}}
 
 {{% ls-details title="Onthoudt Evermusic waar ik gestopt ben met luisteren?" closed="true" %}}
-Ja. Schakel "Afspeelpositie opslaan" en "Audiospelerstatus opslaan" in via Instellingen > Audiospeler > Algemeen. De app slaat je exacte positie op en herstelt deze tussen sessies.
+Ja. Schakel "Afspeelpositie opslaan" en "Afspeelwachtrij opslaan" in via Instellingen > Audiospeler > Algemeen. De app slaat je exacte positie op en herstelt deze tussen sessies.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik de afspeelsnelheid van audioboeken aanpassen?" closed="true" %}}

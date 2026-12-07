@@ -12,7 +12,7 @@ Aquesta secció inclou documentació útil per a totes les aplicacions d'Everapp
 
 Si sou nous o voleu aprendre més, les nostres guies i preguntes freqüents són un bon lloc per començar.
 
-## Comença
+## Comenceu
 
 {{< cards >}}
   {{< ls-card icon="book-open" link="/docs/guide" title="Guia d'usuari" >}}

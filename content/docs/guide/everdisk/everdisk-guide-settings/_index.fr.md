@@ -1,111 +1,113 @@
 ---
 title: "Paramètres"
 date: 2026-08-20
-description: "Un tour complet des paramètres d'Everdisk : profil de l'appareil (nom et avatar), les cinq serveurs de connexion, les controles d'acces, le chiffrement SMB (SMB3/AES), la qualite photo et video, les ports personnalises, les miniatures DLNA, les options de reseau et de transfert, les options du gestionnaire de fichiers, et Premium."
-keywords: ["paramètres Everdisk", "nom avatar de l'appareil", "serveurs de connexion", "qualite photo video", "ports personnalises HTTP WebDAV FTP", "miniatures DLNA", "transferts parallèles", "supprimer definitivement des fichiers", "cache des miniatures", "Everdisk Premium"]
+description: "Un tour complet des paramètres d'Everdisk : profil de l'appareil (nom et avatar), les cinq serveurs de connexion, les contrôles d'accès, le chiffrement SMB (SMB3/AES), la qualité photo et vidéo, les ports personnalisés, les miniatures DLNA, les options de réseau et de transfert, les options du gestionnaire de fichiers, et Premium."
+keywords: ["paramètres Everdisk", "nom avatar de l'appareil", "serveurs de connexion", "qualité photo vidéo", "ports personnalisés HTTP WebDAV FTP", "miniatures DLNA", "transferts parallèles", "supprimer définitivement des fichiers", "cache des miniatures", "Everdisk Premium"]
 tags: ["everdisk", "guide", "settings"]
 readingTime: 12
 ---
 
 
-L'onglet **Paramètres** regroupe tout en trois grandes zones - **Partage**, **Reseau** et **Gestionnaire de fichiers** - plus Premium, les commentaires et les liens legaux. Cette page explique chaque reglage et sa valeur par defaut.
+L'onglet **Réglages** regroupe tout en cinq zones - **Partage**, **Réseau**, **Gestionnaire de fichiers**, **Visionneuses** et **Apparence** - plus Premium, les avis, l'aide, les commentaires et les liens légaux. Cette page explique en détail les réglages Partage, Réseau et Gestionnaire de fichiers ; **Visionneuses** choisit la visionneuse qui ouvre les fichiers PDF, Word, tableurs, présentations et OpenDocument, et **Apparence** définit le mode clair/sombre et la couleur d'accentuation. Cette page explique chaque réglage et sa valeur par défaut.
 
 ## Premium
 
-En haut des Paramètres, vous voyez votre statut Premium, ou un bouton **Debloquer toutes les fonctionnalites**. Everdisk est gratuit avec quelques limites ; un achat unique **Premium a vie** les supprime. Voir [Premium](#premium-lifetime) a la fin de cette page.
+En haut des Réglages, vous voyez votre statut Premium, ou un bouton **Passer à Premium**. Everdisk est gratuit avec quelques limites ; un achat unique **Premium à vie** les supprime. Voir [Premium](#premium-lifetime) à la fin de cette page.
 
 ## Paramètres de partage
 
 ### Général
 
-- **Demarrer le partage de l'appareil automatiquement** - lance le partage des l'ouverture de l'application. *(Premium.)*
-- **Partager le dossier Documents** - partage le dossier Documents de l'application. Active par defaut.
-- **Prevenir avant la deconnexion** - vous rappelle de rouvrir l'application avant que le systeme ne la suspende en arriere-plan. Desactive par defaut ; demande l'autorisation de notification la première fois.
+- **Démarrer automatiquement le partage de l'appareil** - lance le partage dès l'ouverture de l'application. *(Premium.)*
+- **Partager le dossier Documents** - partage le dossier Documents de l'application. Activé par défaut.
+- **Prévenir avant la déconnexion** - vous rappelle de rouvrir l'application avant que le système ne la suspende en arrière-plan. Désactivé par défaut ; demande l'autorisation de notification la première fois.
 
 ### Profil de l'appareil
 
-- **Nom de l'appareil** - le nom que les autres appareils voient pour vous sur le reseau. Appuyez pour le modifier. *(Premium.)*
-- **Avatar de l'appareil** - l'icone et la couleur de fond de votre appareil. Vous pouvez choisir une icone, un degrade de fond, ou **choisir un avatar depuis Photos**. *(Premium.)*
-- **Regenerer le nom et l'avatar** et **Regenerer l'avatar** - obtenez un nouveau nom et/ou avatar aleatoire. *(Gratuit.)*
+- **Nom de l'appareil** - le nom que les autres appareils voient pour vous sur le réseau. Appuyez pour le modifier. *(Premium.)*
+- **Avatar de l'appareil** - l'icône et la couleur de fond de votre appareil. Vous pouvez choisir une icône, un dégradé de fond, ou **choisir un avatar dans Photos**. *(Premium.)*
+- **Régénérer le nom et l'avatar** et **Régénérer l'avatar** - obtenez un nouveau nom et/ou avatar aléatoire. *(Gratuit.)*
 
-### Acces
+### Accès
 
 - **Identifiant** et **Mot de passe** - exigez une connexion pour les connexions Navigateur, Ordinateur et Autres applications.
-- **Modification des fichiers** - laissez les appareils connectes televerser, renommer et supprimer. Active par defaut.
-- **Appareils bloques** - gerez les appareils que vous avez bloques.
+- **Modification des fichiers** - laissez les appareils connectés téléverser, renommer et supprimer. Activé par défaut.
+- **Appareils bloqués** - gérez les appareils que vous avez bloqués.
 
-Voir [Acces et confidentialite](/docs/guide/everdisk/everdisk-guide-access) pour plus de details.
+Voir [Accès et confidentialité](/docs/guide/everdisk/everdisk-guide-access) pour plus de détails.
 
 ### Connexions
 
-Activez ou desactivez chaque serveur. Les cinq sont actives par defaut, et chacun dispose d'un bouton infos (ⓘ) avec des instructions de connexion :
+Activez ou désactivez chaque serveur. Les cinq sont activés par défaut, et chacun dispose d'un bouton infos (ⓘ) avec des instructions de connexion :
 
-- **TV et centre multimedia** (DLNA)
+- **TV et centre multimédia** (DLNA)
 - **Navigateur** (HTTP)
 - **Ordinateur** (WebDAV)
-- **Ordinateur (avance)** (SMB) - un lecteur reseau pour Mac, Windows et Linux ; sur un Mac il apparait tout seul dans la barre laterale du Finder. La seule connexion qui peut etre chiffree.
-- **Autres applications et appareils** (FTP)
+- **Autres apps et appareils** (FTP)
+- **Ordinateur (avancé)** (SMB) - un lecteur réseau pour Mac, Windows et Linux ; sur un Mac il apparaît tout seul dans la barre latérale du Finder. La seule connexion qui peut être chiffrée.
 
 ### Photos
 
 - **Format** - Original ou Le plus compatible (JPEG).
-- **Qualite** - Original, Elevee, Moyenne ou Basse.
+- **Qualité** - Original, Élevée, Moyenne ou Basse.
 
-Tout autre choix qu'Original convertit les photos au moment du partage, ce qui est plus lent. La conversion est une fonctionnalite Premium.
+Tout autre choix qu'Original convertit les photos au moment du partage, ce qui est plus lent. La conversion est une fonctionnalité Premium.
 
-### Videos
+### Vidéos
 
 - **Format** - Original ou Le plus compatible (H.264 MP4).
-- **Qualite** - Original, Elevee, Moyenne ou Basse.
+- **Qualité** - Original, Élevée, Moyenne ou Basse.
 
-Meme principe que pour les Photos : Original est le plus rapide, et la conversion est Premium. Baissez la qualite si une TV ancienne ne parvient pas a lire une video.
+Même principe que pour les Photos : Original est le plus rapide, et la conversion est Premium. Baissez la qualité si une TV ancienne ne parvient pas à lire une vidéo.
 
 ### Avancé
 
-- **Port HTTP** (par defaut 80), **Port WebDAV** (par defaut 8080), **Port SMB** (par defaut 4455), **Port FTP** (par defaut 2121). Le DLNA choisit son port automatiquement. *(La modification des ports est Premium ; les utilisateurs gratuits peuvent voir les valeurs.)*
+- **Port HTTP** (par défaut 80), **Port WebDAV** (par défaut 8080), **Port SMB** (par défaut 4455), **Port FTP** (par défaut 2121). Le DLNA choisit son port automatiquement. *(La modification des ports est Premium ; les utilisateurs gratuits peuvent voir les valeurs.)*
 
 ### Chiffrement SMB
 
-- **Exiger le chiffrement SMB** - chiffre chaque transfert SMB avec le **chiffrement SMB3 (AES)** pour que personne d'autre sur le reseau ne puisse lire vos fichiers. Desactive par defaut. Cela necessite un **identifiant et un mot de passe** definis ci-dessus (les connexions chiffrees ne peuvent pas etre anonymes) et un client qui prend en charge SMB3, comme le Finder sur un Mac recent ou Windows 10 et versions ulterieures. Les modifications prennent effet au prochain demarrage du partage. *(Premium.)*
+- **Exiger le chiffrement SMB** - chiffre chaque transfert SMB avec le **chiffrement SMB3 (AES)** pour que personne d'autre sur le réseau ne puisse lire vos fichiers. Désactivé par défaut. Cela nécessite un **identifiant et un mot de passe** définis ci-dessus (les connexions chiffrées ne peuvent pas être anonymes) et un client qui prend en charge SMB3, comme le Finder sur un Mac récent ou Windows 10 et versions ultérieures. Les modifications prennent effet au prochain démarrage du partage. *(Premium.)*
 
 ### Miniatures DLNA
 
-- **Afficher les miniatures** - publie des images d'apercu pour les TV. Active par defaut (gratuit).
-- Choisissez les tailles a publier : **Petite (160px)**, **Moyenne (640px)**, **Grande (1024px)**, **Très grande (4096px)**.
+- **Afficher les miniatures** - publie des images d'aperçu pour les TV. Activé par défaut (gratuit).
+- Choisissez les tailles à publier : **Petit (160 px)**, **Moyen (640 px)**, **Grand (1024 px)**, **Très grand (4096 px)**.
 
-## Paramètres reseau
+## Paramètres réseau
 
-- **Transferts de fichiers** - utilisez le **Wi-Fi** uniquement, ou le **Wi-Fi et les donnees cellulaires**, pour les telechargements et televersements. Par defaut Wi-Fi.
-- **Limite de transferts parallèles** - combien de transferts s'executent en meme temps. Par defaut 5.
-- **Transferts en arriere-plan** - maintient les transferts en cours pendant que vous utilisez d'autres ecrans. Active par defaut.
-- **Miniatures des fichiers** - indique s'il faut recuperer les miniatures des fichiers sur les autres appareils en Wi-Fi uniquement ou aussi en cellulaire. Par defaut Wi-Fi.
+- **Transferts de fichiers** - utilisez le **Wi-Fi** uniquement, ou **Wi-Fi et données cellulaires**, pour les téléchargements et téléversements. Par défaut Wi-Fi.
+- **Limite de transferts parallèles** - combien de transferts s'exécutent en même temps. Par défaut 5.
+- **Transferts en arrière-plan** - maintient les transferts en cours pendant que vous utilisez d'autres écrans. Activé par défaut.
+- **Miniatures des fichiers** - indique s'il faut récupérer les miniatures des fichiers sur les autres appareils en Wi-Fi uniquement ou aussi en cellulaire. Par défaut Wi-Fi.
 
 ## Paramètres du gestionnaire de fichiers
 
-- **Supprimer definitivement les fichiers** - supprime immediatement, sans corbeille. Desactive par defaut. Voir [Acces et confidentialite](/docs/guide/everdisk/everdisk-guide-access).
-- **Reinitialiser tous les messages d'information** - fait revenir les bannières de conseils que vous avez fermees.
-- **Cache des miniatures** - voyez l'espace occupe par les miniatures en cache, et **Vider le cache des miniatures**.
+- **Supprimer définitivement les fichiers** - supprime immédiatement, sans corbeille. Désactivé par défaut. Voir [Accès et confidentialité](/docs/guide/everdisk/everdisk-guide-access).
+- **Cache des miniatures** - voyez l'espace occupé par les miniatures en cache, et **Vider le cache des miniatures**.
 
-## Commentaires et mentions legales
+## Avis
 
-En bas, vous pouvez **Noter cette application**, **Envoyer un commentaire**, **Obtenir plus d'applications**, et ouvrir les **Conditions generales** et la **Politique de confidentialite**.
+- **Réinitialiser tous les messages d'avis** - fait revenir les bannières de conseils que vous avez fermées. Vous le trouverez sur l'écran principal des Réglages, sous **Avis**.
+
+## Commentaires et mentions légales
+
+En bas, vous pouvez **Noter cette app**, **Envoyer un commentaire**, **Découvrir d’autres apps**, et ouvrir les **Conditions générales** et la **Politique de confidentialité**.
 
 ## Premium Lifetime
 
-Everdisk est gratuit. Un unique achat **Premium a vie** - un paiement unique, pas un abonnement - debloque :
+Everdisk est gratuit. Un unique achat **Premium à vie** - un paiement unique, pas un abonnement - débloque :
 
-- **Dossiers illimites** - partagez plus de 5 dossiers.
-- **Connexions illimitees** - enregistrez plus de 10 serveurs dans l'onglet Appareils.
-- **Conversion photo et video** - partagez dans n'importe quelle qualite autre qu'Original.
-- **Chiffrement SMB** - protegez les transferts SMB avec le chiffrement SMB3 (AES).
-- **Ports personnalises** - definissez vos propres ports HTTP, WebDAV, SMB et FTP.
-- **Demarrage automatique du partage** - lancez le partage automatiquement a l'ouverture de l'application.
-- **Personnalisation de l'appareil** - un nom d'appareil, une icone d'avatar, un degrade de fond ou un avatar photo personnalises.
+- **Dossiers illimités** - partagez plus de 5 dossiers.
+- **Connexions illimitées** - enregistrez plus de 10 serveurs dans l'onglet Appareils.
+- **Conversion des photos et vidéos** - partagez dans n'importe quelle qualité autre qu'Original.
+- **Configuration avancée du serveur** - définissez vos propres ports HTTP, WebDAV, SMB et FTP, et exigez le chiffrement SMB3 (AES) pour les transferts SMB.
+- **Démarrage automatique du partage** - lancez le partage automatiquement à l'ouverture de l'application.
+- **Personnalisation de l'appareil** - un nom d'appareil, une icône d'avatar, un dégradé de fond ou un avatar photo personnalisés.
 
-Premium est lie a votre Apple ID. Utilisez **Restaurer les achats** pour le debloquer sur vos autres appareils connectes avec le meme Apple ID.
+Premium est lié à votre Apple ID. Utilisez **Restaurer les achats** pour le débloquer sur vos autres appareils connectés avec le même Apple ID.
 
-## Etapes suivantes
+## Étapes suivantes
 
-- [Partage](/docs/guide/everdisk/everdisk-guide-sharing) - l'ecran Partage en detail.
-- [Acces et confidentialite](/docs/guide/everdisk/everdisk-guide-access) - mots de passe, modification et blocage.
-- [FAQ](/docs/faq/everdisk) - des reponses rapides aux questions frequentes.
+- [Partage](/docs/guide/everdisk/everdisk-guide-sharing) - l'écran Partage en détail.
+- [Accès et confidentialité](/docs/guide/everdisk/everdisk-guide-access) - mots de passe, modification et blocage.
+- [FAQ](/docs/faq/everdisk) - des réponses rapides aux questions fréquentes.

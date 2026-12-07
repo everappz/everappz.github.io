@@ -121,7 +121,7 @@ Dette er den enkeltvis viktigste innstillingen for kompatibilitet. ID3v2 er meta
 
 #### Duplisering av tagger
 
-Når du aktiverer **Duplisering av tagger**, skriver Evertag vanlige metadatafelter (tittel, artist, album osv.) i **både ID3v1- og ID3v2-seksjonene** av filen. Dette forbedrer kompatibilitet med svært gamle spillere som bare leser ID3v1 (det opprinnelige 128-byte tagget på slutten av filen).
+Når du aktiverer **Dupliser tagger**, skriver Evertag vanlige metadatafelter (tittel, artist, album osv.) i **både ID3v1- og ID3v2-seksjonene** av filen. Dette forbedrer kompatibilitet med svært gamle spillere som bare leser ID3v1 (det opprinnelige 128-byte tagget på slutten av filen).
 
 - **De fleste brukere trenger ikke dette.** Moderne spillere leser ID3v2 først.
 - **Aktiver det bare hvis** du arbeider med vintage-maskinvare eller spesifikk programvare som ignorerer ID3v2.
@@ -145,9 +145,9 @@ For å redigere en fjernfil laster Evertag den først ned til enheten din. Etter
 
 Hovedskjermen i Evertags tag-redigerer kan vise eller skjule knapper for individuelle operasjoner. Aktiver bare de du faktisk bruker for å holde grensesnittet fokusert:
 
-- **Søk lyd-tagger automatisk** — finner manglende metadata online basert på filens lyd-fingeravtrykk.
-- **Søk lyd-tagger manuelt** — søk etter tittel/artist når automatisk søk feiler.
-- **Søk albumcover** — finner og bygger inn cover av høy kvalitet.
+- **Automatisk søk etter lydtagger** — finner manglende metadata online basert på filens lyd-fingeravtrykk.
+- **Manuelt søk etter lydtagger** — søk etter tittel/artist når automatisk søk feiler.
+- **Søk etter albumomslag** — finner og bygger inn cover av høy kvalitet.
 - **Lagre albumcover** — eksporterer det innebygde coveret til fotobiblioteket eller filene dine.
 - **Normaliser koding** — fikser forvansket ikke-latinsk tekst forårsaket av gamle kodinger (svært nyttig for kyrilliske, kinesiske og japanske spor rippet med eldre programvare).
 - **Slett lyd-tagger** — fjerner alle tagger fra en fil. Nyttig før en fersk om-tagging.
@@ -254,7 +254,7 @@ Duplisering av tagger skriver kjerne-metadata til både ID3v1- (legacy 128-byte)
 {{% /ls-details %}}
 
 {{% ls-details title="Redigerer Evertag tagger direkte på sky-filer?" closed="true" %}}
-Ja. Koble til skyen din (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, åpne en fil og rediger tagger som om den var lokal. Evertag laster ned filen, anvender redigeringene dine og laster opp den oppdaterte versjonen tilbake. Du kan velge mellom modusene «Spør alltid», «Auto-opplasting» eller «Ikke last opp» i innstillingene.
+Ja. Koble til skyen din (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, åpne en fil og rediger tagger som om den var lokal. Evertag laster ned filen, anvender redigeringene dine og laster opp den oppdaterte versjonen tilbake. Du kan velge mellom «Vis bekreftelsesmelding», «Oppdater filens metadata automatisk» eller «Ikke oppdater filens metadata» i innstillingene.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere FLAC-tagger på iPhone med Evertag?" closed="true" %}}

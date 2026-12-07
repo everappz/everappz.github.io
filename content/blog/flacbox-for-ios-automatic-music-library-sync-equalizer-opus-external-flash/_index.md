@@ -27,10 +27,10 @@ authors:
 
 No more manually refreshing your library. The new sync engine automatically scans selected cloud folders and updates your music library in real time.
 
-- Enable via: **Settings → Music Library → Automatic Sync**
-- Select folders via **Sync Folder → Change Settings**
-- Choose sync mode: Wi-Fi only or Wi-Fi + Cellular
-- Enable **Background Sync** for auto-updates while the player is active (increases battery usage)
+- Enable via: **Settings → Library → Cloud Storage Scan**
+- Select folders via **Cloud Folders → Select...**
+- Choose network type: Wi-Fi or Wi-Fi & Cellular Data
+- Enable **Background Scan** for auto-updates while the player is active (increases battery usage)
 
 Your cloud music collection stays current without manual intervention.
 
@@ -80,7 +80,7 @@ Yes. Connect an SD or microSD card using a Lightning to SD Card Camera Reader Ad
 {{% /ls-details %}}
 
 {{% ls-details title="Does Flacbox sync with cloud storage automatically?" closed="true" %}}
-Yes. Starting with version 1.6, Flacbox can automatically sync your music library from cloud folders. Enable Automatic Sync in Settings and select the folders you want to monitor.
+Yes. Starting with version 1.6, Flacbox can automatically sync your music library from cloud folders. Enable Cloud Storage Scan in Settings → Library and select the folders you want to monitor.
 {{% /ls-details %}}
 
 {{% ls-details title="Is the Flacbox equalizer customizable?" closed="true" %}}

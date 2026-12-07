@@ -26,11 +26,11 @@ La versione gratuita dell'applicazione offre un acquisto in-app una tantum a vit
 
 Gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac, utilizzando iCloud per sincronizzare queste informazioni. Se hai la versione Premium sul tuo dispositivo iOS, assicurati di avere l'ultima versione installata e che iCloud sia abilitato. Avvia l'app su iOS e attendi un minuto per il caricamento delle informazioni di acquisto su iCloud.
 
-Puoi anche provare a premere il pulsante "Ripristina acquisti" nelle impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai utilizzato sul tuo dispositivo iOS. Attendi un minuto per il download delle informazioni di acquisto da iCloud. La versione Premium dovrebbe attivarsi automaticamente sul tuo Mac.
+Puoi anche provare a premere il pulsante "Ripristinare acquisti" nelle impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai utilizzato sul tuo dispositivo iOS. Attendi un minuto per il download delle informazioni di acquisto da iCloud. La versione Premium dovrebbe attivarsi automaticamente sul tuo Mac.
 
 ## Ripristina acquisti
 
-Per ripristinare il tuo acquisto sul nuovo dispositivo usa semplicemente il menu "Ripristina acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, verifica che il dispositivo sia connesso allo stesso account iTunes utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
+Per ripristinare il tuo acquisto sul nuovo dispositivo usa semplicemente il menu "Ripristinare acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, verifica che il dispositivo sia connesso allo stesso account iTunes utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
 
 Una volta aggiornata l'app, vedrai la schermata di stato Premium con i dettagli dei tuoi acquisti correnti.
 
@@ -58,7 +58,7 @@ Una volta aggiornata l'app, vedrai la schermata di stato Premium con i dettagli 
 - Preferiti illimitati
 - Ricerche tag illimitate
 - Ricerche copertine album illimitate
-- Personalizzazione UI completa, inclusi icona e tema
+- Personalizzazione UI completa, inclusi i temi
 
 | Descrizione della funzionalità                                         | Evertag Free | Evertag Premium |
 |------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Una volta aggiornata l'app, vedrai la schermata di stato Premium con i dettagli 
 | File che puoi contrassegnare come preferiti                            | 10           | Illimitato      |
 | Ricerche automatiche di tag audio giornaliere (MusicBrainz)            | 20           | Illimitato      |
 | Ricerche automatiche giornaliere di artwork copertine album            | 20           | Illimitato      |
-| Personalizzazione completa (icona app personalizzata, temi, layout)    | No           | Sì              |
+| Personalizzazione completa (temi, layout)                              | No           | Sì              |
 
-
-## Prova Premium gratuitamente
-
-Puoi passare alla versione Premium gratuitamente ma solo per un tempo limitato usando il menu "Prova premium gratuitamente". Guarda semplicemente una pubblicità o racconta ai tuoi amici di questa app per ottenere la versione Premium gratuitamente.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Cosa scegliere?
 

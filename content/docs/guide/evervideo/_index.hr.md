@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Naučite kako koristiti Evervideo — sveobuhvatni cloud video player za iPhone, iPad i Mac. Streamajte i preuzimajte videozapise s iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA i S3 — te Plex, Jellyfin, Emby, Subsonic i Navidrome. Picture-in-Picture, primarni i sekundarni titlovi, audio i video ekvalizatori, RTSP IP kamera streamovi, Chromecast, AirPlay 2, hardversko H.264 / HEVC dekodiranje, integracija biblioteka Photos i Apple Music, te kompaktni uvijek vidljivi player.'
+description: 'Naučite kako koristiti Evervideo — sveobuhvatni cloud video player za iPhone, iPad i Mac. Streamajte i preuzimajte videozapise s iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA i S3 — te Plex, Jellyfin, Emby, Subsonic i Navidrome. Slika u slici, ugrađeni i vanjski titlovi, audio i video ekvalizatori, RTSP IP kamera streamovi, Chromecast, AirPlay 2, hardversko H.264 / HEVC dekodiranje, integracija biblioteka Photos i Apple Music, te kompaktni uvijek vidljivi player.'
 keywords: [
   "Evervideo vodič", "Evervideo kako koristiti", "cloud video player iPhone", "video player Mac",
   "MKV player iOS", "FFmpeg video player", "HEVC video player iPhone",
   "Picture-in-Picture video iPhone", "PiP video player iPad",
   "RTSP player iPhone", "IP kamera preglednik", "DLNA video player",
   "Plex klijent iPhone", "Jellyfin klijent iOS", "Emby klijent iPad",
-  "player titlova iOS", "SRT VTT ASS titlovi", "sekundarni titlovi iPhone",
+  "player titlova iOS", "SRT VTT ASS titlovi",
   "video ekvalizator iOS", "audio ekvalizator video player", "vanjski DAC video",
   "stream video s Google Drive", "stream video s Dropbox",
   "stream video s OneDrive", "stream video s iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "vodič", "video player", "PiP", "titlovi", "RTSP", "cloud",
 
 Evervideo je potpuno opremljeni cloud medijski player za iPhone, iPad i Mac koji pretvara svaki cloud storage račun, NAS ili medijski server u vašu osobnu medijsku biblioteku, bez potrebe za ponovnim učitavanjem bilo čega i uz zadržavanje pune kontrole nad datotekama.
 
-Izgrađen na prilagođenom FFmpeg-baziranom player engine s hardverski ubrzanim H.264 i HEVC dekodiranjem, Evervideo reproducira gotovo svaki moderni kontejner i kodek — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS i dug popis FFmpeg formata — u punoj kvaliteti, s pametnim baferiranjem za glatko streamanje putem Wi-Fi ili mobilne mreže. Picture-in-Picture drži vaš video iznad svake druge aplikacije, kompaktni uvijek vidljivi player omogućuje vam nastavak gledanja dok pregledavate svoju biblioteku, a Chromecast i AirPlay 2 šalju reprodukciju na vaš TV, HomePod ili zvučnički sustav jednim dodirom.
+Izgrađen na prilagođenom FFmpeg-baziranom player engine s hardverski ubrzanim H.264 i HEVC dekodiranjem, Evervideo reproducira gotovo svaki moderni kontejner i kodek — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS i dug popis FFmpeg formata — u punoj kvaliteti, s pametnim baferiranjem za glatko streamanje putem Wi-Fi ili mobilne mreže. Slika u slici drži vaš video iznad svake druge aplikacije, kompaktni uvijek vidljivi player omogućuje vam nastavak gledanja dok pregledavate svoju biblioteku, a Chromecast i AirPlay 2 šalju reprodukciju na vaš TV, HomePod ili zvučnički sustav jednim dodirom.
 
 Evervideo se spaja na iznimno širok popis izvora, sve iz jedne aplikacije:
 
@@ -49,7 +49,7 @@ Možete odabrati video zapis (Blu-ray rip s više tokova), audio zapis (komentar
 - **Odabir zapisa titlova** — savršeno za učenje jezika.
 - **Vanjske datoteke titlova** (`.srt`, `.vtt`, `.ass`, `.ssa`) učitane s bilo kojeg mjesta na vašem uređaju ili iz clouda.
 - **libass** za potpuno stilizirano ASS / SSA prikazivanje.
-- **Odabir fonta po zapisu i globalni** za titlove.
+- Odabir **Veličina fonta titlova**.
 - **Odabir audio zapisa** — odaberite sinkroni prijevod, komentar ili režiserski zapis.
 - **Odabir video zapisa** za datoteke s više kutova ili verzija.
 
@@ -57,9 +57,9 @@ Možete odabrati video zapis (Blu-ray rip s više tokova), audio zapis (komentar
 
 Dva ekvalizatora, jedan pored drugog: audio ekvalizator za podešavanje basa i visokih tonova (s uvozom / izvozom prilagođenih predodređenih postavki) i video ekvalizator za podešavanje svjetline, kontrasta, zasićenosti i nijanse (također s uvozom / izvozom). Oba motora također izlažu audiofil kontrole: brzina uzorkovanja audio izlaza, broj kanala, trajanje IO buffera i mješoviti način — za korisnike s vanjskim DAC-ovima i home-theater prijemnicima.
 
-### Cast, AirPlay i Picture-in-Picture
+### Cast, AirPlay i Slika u slici
 
-- **Picture-in-Picture (PiP):** nastavite gledati dok koristite druge aplikacije.
+- **Slika u slici (PiP):** nastavite gledati dok koristite druge aplikacije.
 - **AirPlay 2:** šaljite video na Apple TV, HomePod ili bilo koji AirPlay 2 zvučnik / TV.
 - **Google Chromecast:** castajte izravno na Chromecast ili Cast-kompatibilni TV.
 - **Kompaktni player:** stalni mini player iznad svakog zaslona kako biste pregledavali svoju biblioteku bez gubitka videa.
@@ -70,7 +70,7 @@ Evervideo koristi službene SDK-ove i OAuth-temeljene prijave svakog cloud pruž
 
 ### Početak rada s Everviodeom
 
-Ovaj vodič provodi vas kroz svaki dio Evervideo na iPhone, iPad i Mac — od povezivanja cloud usluga, pregledavanja biblioteke, preuzimanja i prijenosa datoteka, upravljanja popisima za reproduciju, do finog podešavanja medijskog playera, ekvalizatora, titlova i Picture-in-Picture. Koristite kartice ispod za izravni skok na odjeljak koji vam treba.<br><br>
+Ovaj vodič provodi vas kroz svaki dio Evervideo na iPhone, iPad i Mac — od povezivanja cloud usluga, pregledavanja biblioteke, preuzimanja i prijenosa datoteka, upravljanja popisima za reproduciju, do finog podešavanja medijskog playera, ekvalizatora, titlova i načina Slika u slici. Koristite kartice ispod za izravni skok na odjeljak koji vam treba.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Ovaj vodič provodi vas kroz svaki dio Evervideo na iPhone, iPad i Mac — od po
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Popisi za reproduciju" subtitle="Izgradite popise za reproduciju iz clouda, lokalnih datoteka, Photos ili biblioteke Music, uvezite M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medijski player" subtitle="Picture-in-Picture, audio i video zapisi, titlovi, audio + video ekvalizatori, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medijski player" subtitle="Slika u slici, audio i video zapisi, titlovi, audio + video ekvalizatori, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Postavke" subtitle="Audio engine, video dekoder, titlovi, biblioteka, upravitelj datoteka, widgeti, personalizacija, jezik, sigurnosna kopija." >}}
 

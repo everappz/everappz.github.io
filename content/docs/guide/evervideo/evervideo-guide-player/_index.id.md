@@ -2,7 +2,7 @@
 title: "Pemutar Media"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Pelajari cara menggunakan pemutar media Evervideo di iPhone, iPad, dan Mac. Picture-in-Picture, dekoding hardware H.264 / HEVC, equalizer audio dan video, subtitle primer dan sekunder, pemilihan trek audio dan video, penskalaan dan rotasi video, kecepatan pemutaran, sleep timer, AirPlay 2, Google Chromecast, stream RTSP, dan pemutar kompak yang selalu aktif di layar."
+description: "Pelajari cara menggunakan pemutar media Evervideo di iPhone, iPad, dan Mac. Gambar-dalam-Gambar, dekoding hardware H.264 / HEVC, equalizer audio dan video, subtitle tertanam dan eksternal, pemilihan trek audio dan video, penskalaan dan rotasi video, kecepatan pemutaran, sleep timer, AirPlay 2, Google Chromecast, stream RTSP, dan pemutar kompak yang selalu aktif di layar."
 keywords: [
   "panduan pemutar Evervideo", "pengaturan pemutar video", "equalizer Evervideo",
   "Picture-in-Picture iPhone", "video PiP iPad", "video PiP Mac",
@@ -54,16 +54,16 @@ Di bagian bawah layar pemutar, Anda akan melihat tombol Putar, Jeda, Berikutnya,
 
 Ketuk tombol ulangi untuk beralih antara mode ulangi:
 
-- **Ulangi Semua** — mengulang setiap video dalam antrean Anda.
-- **Ulangi Satu** — mengulangi video saat ini saja.
-- **Hentikan Ulangi** — berhenti ketika video saat ini berakhir.
-- **Tidak Ada Pengulangan** — memutar antrean sekali tanpa mengulang.
+- **Ulangi: Semua** — mengulang setiap video dalam antrean Anda.
+- **Ulangi: Satu** — mengulangi video saat ini saja.
+- **Ulangi: Hentikan** — pemutaran berhenti ketika antrean selesai.
+- **Ulangi: Dinonaktifkan** — tidak ada video dalam antrean yang diulang.
 
 Gunakan tombol **Acak** untuk mengacak urutan video dalam antrean.
 
-## Picture-in-Picture (PiP)
+## Gambar-dalam-Gambar (PiP)
 
-Di iPhone dan iPad, Evervideo sepenuhnya mendukung Picture-in-Picture (PiP). Ketuk ikon PiP pada layar pemutar atau cukup geser Evervideo ke latar belakang — video terus diputar dalam jendela mengambang di atas setiap aplikasi lain. Seret jendela mengambang ke sudut mana pun; cubit untuk mengubah ukuran; ketuk sekali untuk memunculkan kontrol dasar putar / jeda / lewati; ketuk tombol perluas kecil untuk kembali ke Evervideo penuh.
+Di iPhone dan iPad, Evervideo sepenuhnya mendukung Gambar-dalam-Gambar (PiP). Ketuk ikon PiP pada layar pemutar atau cukup geser Evervideo ke latar belakang — video terus diputar dalam jendela mengambang di atas setiap aplikasi lain. Seret jendela mengambang ke sudut mana pun; cubit untuk mengubah ukuran; ketuk sekali untuk memunculkan kontrol dasar putar / jeda / lewati; ketuk tombol perluas kecil untuk kembali ke Evervideo penuh.
 
 PiP bekerja dengan setiap format video yang diputar Evervideo, termasuk file yang di-streaming cloud dan stream RTSP. PiP juga terus berjalan saat ponsel Anda terkunci (tergantung pengaturan Auto-Lock Anda).
 
@@ -85,32 +85,32 @@ Untuk pengguna Google Cast, ikon Cast muncul pada pemutar. Ketuk untuk memilih p
 
 ## Stream RTSP Langsung
 
-Evervideo dapat memutar sumber RTSP secara langsung — kamera IP, kamera bel pintu, stream IPTV, siaran langsung, dan URL `rtsp://` lainnya. Tambahkan stream sebagai koneksi RTSP di File → Tautan Online → Tambahkan tautan, lalu ketuk untuk mulai menonton. Stream RTSP bekerja dalam Picture-in-Picture, pemutar kompak, dan dapat dicast melalui AirPlay 2 dan Chromecast seperti video biasa.
+Evervideo dapat memutar sumber RTSP secara langsung — kamera IP, kamera bel pintu, stream IPTV, siaran langsung, dan URL `rtsp://` lainnya. Tambahkan stream sebagai koneksi RTSP di File → Tautan Online → Tambahkan tautan, lalu ketuk untuk mulai menonton. Stream RTSP bekerja dalam Gambar-dalam-Gambar, pemutar kompak, dan dapat dicast melalui AirPlay 2 dan Chromecast seperti video biasa.
 
 ## Pemilihan Trek Audio
 
-Untuk video dengan beberapa trek audio (komentar, dubbing bahasa alternatif, trek sutradara), ketuk tombol Lebih banyak tindakan pada pemutar dan pilih Trek Audio — lalu pilih trek yang diinginkan. Ini penting untuk film berbahasa asing, file BDMV / MKV dengan beberapa dubbing, dan konten instruksional dengan trek komentar.
+Untuk video dengan beberapa trek audio (komentar, dubbing bahasa alternatif, trek sutradara), ketuk tombol Pengaturan audio dan video pada pemutar, buka tab Audio, dan pilih Trek audio — lalu pilih trek yang diinginkan. Ini penting untuk film berbahasa asing, file BDMV / MKV dengan beberapa dubbing, dan konten instruksional dengan trek komentar.
 
 ## Pemilihan Trek Video
 
-Beberapa file video menyertakan beberapa aliran video (Blu-ray multi-sudut, potongan alternatif). Pilih Trek Video dari menu Lebih banyak tindakan untuk beralih di antara keduanya saat pemutaran berlangsung.
+Beberapa file video menyertakan beberapa aliran video (Blu-ray multi-sudut, potongan alternatif). Pilih Trek video di Pengaturan audio dan video → Video untuk beralih di antara keduanya saat pemutaran berlangsung.
 
 ## Subtitle — Internal dan Eksternal
 
 Evervideo memberi Anda kontrol yang halus atas subtitle:
 
 - **Trek subtitle** — pilih dari trek yang tertanam dalam file.
-- **File subtitle eksternal** — muat file `.srt`, `.vtt`, `.ass`, atau `.ssa` dari perangkat, iCloud Drive, atau layanan cloud yang terhubung.
+- **File subtitle** — muat file `.srt`, `.vtt`, `.ass`, atau `.ssa` dari perangkat, iCloud Drive, atau layanan cloud yang terhubung.
 - **Rendering Libass** — gaya ASS / SSA lanjutan (font, warna, posisi, efek karaoke) dirender dengan benar berkat libass yang disertakan.
-- **Pemilihan font** — pilih font kustom untuk subtitle primer dan font terpisah untuk subtitle sekunder. Font bawaan ditambah font yang diinstal di perangkat tersedia.
+- **Ukuran font subtitle** — pilih ukuran font yang digunakan untuk menampilkan subtitle.
 
-Anda dapat mengonfigurasi semua ini di Pengaturan → Subtitle sebelum pemutaran, atau gunakan Lebih banyak tindakan → Subtitle dari pemutar untuk beralih saat sedang berjalan.
+Anda dapat mengonfigurasi semua ini di Pengaturan → Pemutar multimedia → Subtitle sebelum pemutaran, atau gunakan Pengaturan audio dan video → Subtitle dari pemutar untuk beralih saat sedang berjalan.
 
-## Equalizer Audio
+## Ekualiser Audio
 
-Evervideo menyertakan equalizer audio penuh untuk menyetel soundtrack video untuk headphone, speaker, atau pengaturan hi-fi Anda. Ketuk ikon equalizer pada tampilan volume (atau tindakan Equalizer Audio pada menu Lebih banyak tindakan pemutar), nyalakan equalizer dengan sakelar di pojok kanan atas, dan pilih preset atau seret slider band untuk membuat preset Anda sendiri. Preset kustom dapat diekspor dan diimpor sehingga Anda dapat berbaginya di seluruh perangkat atau mencadangkannya.
+Evervideo menyertakan equalizer audio penuh untuk menyetel soundtrack video untuk headphone, speaker, atau pengaturan hi-fi Anda. Ketuk ikon equalizer pada tampilan volume (atau Pengaturan audio dan video → Audio → Ekualiser audio), nyalakan equalizer dengan sakelar di pojok kanan atas, dan pilih preset atau seret slider band untuk membuat preset Anda sendiri. Preset kustom dapat diekspor dan diimpor sehingga Anda dapat berbaginya di seluruh perangkat atau mencadangkannya.
 
-## Equalizer Video
+## Ekualiser Video
 
 Untuk menyetel gambar, Evervideo menyediakan equalizer video khusus — sesuaikan kecerahan, kontras, saturasi, dan rona secara real time selama pemutaran. Seperti equalizer audio, preset video kustom dapat diekspor dan diimpor untuk berbagi atau pencadangan. Gunakan untuk mencerahkan adegan gelap di hari yang cerah, meningkatkan saturasi pada konten yang pudar, atau menghangatkan cast warna dingin.
 
@@ -122,22 +122,22 @@ Untuk menyetel gambar, Evervideo menyediakan equalizer video khusus — sesuaika
 
 Pilih cara video mengisi layar:
 
-- **Pas** — pertahankan rasio aspek asli; bilah hitam jika diperlukan.
-- **Isi** — isi seluruh layar, memotong video jika diperlukan.
-- **Regangkan** — regangkan video untuk mengisi layar, mendistorsi jika diperlukan.
+- **Sesuaikan dengan layar** — pertahankan rasio aspek asli; bilah hitam jika diperlukan.
+- **Isi layar** — isi seluruh layar, memotong video jika diperlukan.
+- **Regangkan untuk mengisi** — regangkan video untuk mengisi layar, mendistorsi jika diperlukan.
 - **Asli** — pertahankan resolusi asli pada 1:1.
 
 ## Rotasi Video
 
-Untuk video yang direkam dengan orientasi yang salah, pilih **Lebih banyak tindakan → Rotasi** dan pilih **0°**, **90°**, **180°**, atau **270°** untuk memutar gambar tanpa meninggalkan pemutar.
+Untuk video yang direkam dengan orientasi yang salah, pilih **Pengaturan audio dan video → Video → Mode rotasi video** dan pilih **0°**, **90°**, **180°**, atau **270°** untuk memutar gambar tanpa meninggalkan pemutar.
 
 ## Dekoding Hardware (H.264 dan HEVC)
 
-Di Pengaturan → Pemutar → Video, Anda dapat mengaktifkan / menonaktifkan Dekoding Hardware H.264 dan Dekoding Hardware H.265 (HEVC) secara independen. Dekoding hardware lebih cepat, menggunakan lebih sedikit baterai, dan berjalan lebih dingin — tetapi dalam kasus yang jarang terjadi (file rusak, profil eksotis) Anda mungkin perlu menonaktifkan dekoding hardware dan kembali ke dekoding FFmpeg perangkat lunak. Evervideo memungkinkan Anda melakukan itu per file dari menu Lebih banyak tindakan pemutar.
+Evervideo mendekode H.264 dan HEVC dengan perangkat keras pada perangkat yang didukung dan menggunakan dekoding perangkat lunak FFmpeg untuk semua format lainnya. Dekoding hardware lebih cepat, menggunakan lebih sedikit baterai, dan berjalan lebih dingin. Tidak ada pengaturan untuk mengubahnya — Evervideo memilih decoder secara otomatis berdasarkan file dan perangkat.
 
 ## Viewport VR 360°
 
-Evervideo menyertakan viewport VR / 360° untuk file video sferis. Saat memutar video 360°, Anda dapat menyeret untuk melihat sekeliling, mencubit untuk memperbesar, dan Evervideo akan memperbarui rendering secara real time.
+Untuk menonton video sferis 360°, buka **Pengaturan audio dan video → Video → Mode tampilan video** pada pemutar dan pilih **Mode VR** — memutar perangkat Anda akan mengubah sudut pandang. Pilih **Mode VR Box** untuk membagi layar untuk headset VR, atau **Mode standar** untuk kembali ke tampilan datar biasa. Opsi yang sama tersedia di **Pengaturan → Pemutar multimedia → Video**.
 
 ## Kecepatan Pemutaran
 
@@ -157,32 +157,27 @@ Untuk melihat antrean pemutar, ketuk tombol antrean pada pemutar. Setiap video d
 
 ## Sleep Timer
 
-Buka Pengaturan → Pemutar → Sleep Timer, nyalakan, dan pilih berapa lama Anda ingin pemutaran berlanjut sebelum berhenti otomatis. Anda juga dapat menambahkan tombol Sleep Timer langsung ke layar pemutar utama melalui Pengaturan → Pemutar → Personalisasi → Tindakan Layar Utama.
+Buka Pengaturan → Pemutar multimedia → Pengatur waktu tidur, nyalakan, dan pilih berapa lama Anda ingin pemutaran berlanjut sebelum berhenti otomatis. Anda juga dapat menambahkan tombol Sleep Timer langsung ke layar pemutar utama melalui Pengaturan → Pemutar multimedia → Personalisasi → Tindakan pada layar utama.
 
 ## Bookmark Pemutar
 
-Simpan tempat Anda dalam video panjang — kuliah, audiobook-on-video, tutorial, unduhan YouTube satu jam — dengan mengetuk Tambahkan Bookmark dari menu Lebih banyak tindakan. Bookmark muncul di daftar Lebih banyak tindakan → Bookmark video dan bertahan antar sesi.
+Simpan tempat Anda dalam video panjang — kuliah, audiobook-on-video, tutorial, unduhan YouTube satu jam — dengan mengetuk Tambahkan Bookmark dari menu Tindakan lainnya. Bookmark muncul di daftar Tindakan lainnya → Bookmark video dan bertahan antar sesi.
 
-## Menu Lebih banyak tindakan
+## Menu Tindakan lainnya
 
-Ketuk tombol **Lebih banyak tindakan "..."** pada pemutar untuk mengakses fungsi tambahan.
+Ketuk tombol **Tindakan lainnya "..."** pada pemutar untuk mengakses fungsi tambahan.
 
 - **Lanjutkan Pemutaran** — lanjutkan antrean dari posisi terakhir.
 - **Cari** — temukan video tertentu dalam antrean.
-- **Bookmark** — lihat dan lompat ke bookmark.
+- **Penanda** — lihat dan lompat ke bookmark.
 - **Kecepatan** — sesuaikan kecepatan pemutaran.
 - **Terbaru** — video yang baru diputar.
 - **Favorit** — video yang difavoritkan.
-- **Equalizer Audio** — aktifkan equalizer audio.
-- **Equalizer Video** — aktifkan equalizer video.
-- **Trek Audio** — pilih aliran audio.
-- **Trek Video** — pilih aliran video.
-- **Subtitle** — trek primer / sekunder, file eksternal, font.
-- **Rotasi** — putar gambar 0° / 90° / 180° / 270°.
-- **Mode Penskalaan** — Pas / Isi / Regangkan / Asli.
-- **Picture-in-Picture** — masuk ke mode PiP.
+- **Ekualiser audio** — aktifkan equalizer audio.
+- **Pengaturan audio dan video** — tombol di layar utama pemutar secara default (berpindah ke Tindakan lainnya jika Anda menghapusnya dari layar utama). Tab **Video**, **Audio**, **Subtitle**, **Perangkat**, dan **Umum** berisi equalizer video, pemilihan trek audio / video / subtitle, file subtitle dan ukuran font, mode rotasi video, dan mode skala video.
+- **Aktifkan Gambar-dalam-Gambar** — masuk ke mode PiP.
 - **AirPlay** / **Chromecast** — kirim ke perangkat.
-- **Sleep Timer** — atur timer untuk menghentikan pemutaran.
+- **Pengatur waktu tidur** — atur timer untuk menghentikan pemutaran.
 - **Simpan Antrean ke Daftar Putar** — simpan antrean saat ini sebagai daftar putar baru.
 - **Hapus Antrean** — bersihkan antrean dan hentikan pemutaran.
 - **Pengaturan** — langsung ke pengaturan pemutar.
@@ -196,14 +191,14 @@ Ketuk tombol **Lebih banyak tindakan "..."** pada pemutar untuk mengakses fungsi
 
 Pohon pengaturan Pemutar lengkap didokumentasikan dalam [panduan Pengaturan](/docs/guide/evervideo/evervideo-guide-settings/). Bagian yang paling sering digunakan:
 
-- **Umum** — Mode Ulangi, Mode Acak, Simpan Status Pemutar, Simpan Posisi Pemutaran, Interval waktu lewati.
-- **Video** — Dekoding hardware H.264 / HEVC, equalizer video, mode penskalaan, rotasi, mode tampilan, FPS pilihan, format piksel pilihan, viewport VR.
+- **Umum** — Ulangi, Acak, Pemuatan file, Simpan posisi pemutaran, Simpan antrean pemutaran.
+- **Video** — Trek video, Ekualiser video, Mode skala video, Mode rotasi video, Mode tampilan video, Frame per detik yang diinginkan.
 - **Audio** — Equalizer audio, laju sampel, saluran, durasi buffer IO, mode campuran.
-- **Subtitle** — Trek primer / sekunder, pemilihan file eksternal, font, font sekunder.
+- **Subtitle** — Trek subtitle, File subtitle, Ukuran font subtitle.
 - **Perangkat** (iOS) — AirPlay / Chromecast.
-- **Personalisasi** — Gaya tata letak pemutar (Minimal / Bawah / Antik / Klasik), tindakan layar utama, kontrol layar kunci.
+- **Personalisasi** — Gaya layar pemutar multimedia (Gaya sejajar atas / Gaya rata tengah / Gaya rata bawah / Gaya minimalis), Tindakan pada layar utama, Kontrol pemutaran di layar kunci, Lewati waktu ke depan / Lewati waktu ke belakang.
 - **Cache Pemutaran** — cache disk untuk streaming yang lebih lancar.
-- **Sleep Timer** — berhenti otomatis.
+- **Pengatur waktu tidur** — berhenti otomatis.
 
 ## Aksesibilitas
 

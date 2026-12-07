@@ -93,7 +93,7 @@ Evermusic 9.0 añade una barra de pestañas y una barra lateral personalizables 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo personalizo la barra de pestañas y la barra lateral en Evermusic?" closed="true" %}}
-Abre los ajustes de la interfaz de usuario, luego elige qué elementos aparecen en la barra de pestañas y la barra lateral y arrástralos al orden que quieras. Puedes añadir elementos adicionales para que tus pantallas favoritas estén a un toque de distancia, y puedes contraer o expandir las secciones Conectar, Archivos locales, Biblioteca multimedia y Ajustes. El reproductor y las pantallas principales siempre permanecen disponibles, por lo que puedes reorganizar las cosas libremente sin perder el acceso a nada.
+Abre Ajustes → Personalización, luego elige qué elementos aparecen en la barra de pestañas y la barra lateral y arrástralos al orden que quieras. Puedes añadir elementos adicionales para que tus pantallas favoritas estén a un toque de distancia, y puedes contraer o expandir las secciones Conectar, Archivos locales, Biblioteca multimedia y Ajustes. El reproductor y las pantallas principales siempre permanecen disponibles, por lo que puedes reorganizar las cosas libremente sin perder el acceso a nada.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué hace minimizar la barra de pestañas al desplazarse?" closed="true" %}}

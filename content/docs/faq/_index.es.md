@@ -46,7 +46,7 @@ Como alternativa, puedes usar el protocolo **WebDAV**, compatible con pCloud y q
 - **Nombre de usuario:** Tu dirección de correo electrónico de pCloud  
 - **Contraseña:** La contraseña de tu cuenta pCloud  
 
-Abre la aplicación → Conexiones → Conectar con almacenamiento en la nube → Elige **WebDAV** → Introduce tus credenciales y la URL del servidor.
+Abre la aplicación → Conexiones → Conectar un almacenamiento en la nube → Elige **WebDAV** → Introduce tus credenciales y la URL del servidor.
 
 Este método te permitirá conectarte a tu almacenamiento pCloud y acceder a tus archivos sin problemas en dispositivos antiguos.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Sí, tu privacidad es nuestra máxima prioridad.<br><br>
 - Todos los datos — archivos de música, configuración, inicios de sesión en la nube — se quedan en tu dispositivo<br>
 - Las credenciales de inicio de sesión se almacenan de forma segura en el **iOS Keychain**<br>
 - Solo recopilamos informes anónimos de errores y uso<br>
-- Puedes desactivarlo en **Configuración de la aplicación → Análisis**<br><br>
+- Puedes desactivarlo en **Configuración de la aplicación → Análisis y recopilación de datos**<br><br>
 
 Más información:<br>
 - [Política de privacidad](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Para compartir compras integradas en la aplicación:<br>
 {{% ls-details title="¿Cómo acelero la sincronización de metadatos y de la nube?" closed="true" %}}
 Para mejorar la velocidad de sincronización, activa las tareas en segundo plano:<br><br>
 
-- **Ajustes → Biblioteca de música → Lectura de metadatos → Lectura de metadatos en segundo plano**<br>
-- **Ajustes → Biblioteca de música → Sincronización de música en línea → Sincronización en segundo plano**<br><br>
+- **Ajustes → Biblioteca → Análisis de metadatos → Escaneo en segundo plano**<br>
+- **Ajustes → Biblioteca → Análisis del almacenamiento en la nube → Escaneo en segundo plano**<br><br>
 
-Además, en macOS, aumenta la velocidad de lectura de metadatos en **Ajustes → Biblioteca de música**.<br>
+Además, en macOS, aumenta la velocidad de lectura de metadatos en **Ajustes → Biblioteca → Análisis de metadatos → Velocidad de lectura de metadatos**.<br>
 Si el reproductor está activo (reproduciendo audio), iOS no suspenderá la aplicación, lo que permite una sincronización continua.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Puedes cancelar tu suscripción siguiendo las instrucciones oficiales de Apple:<
 
 {{% ls-details title="¿Cómo puedo conectarme y transmitir audio desde WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Cuando añades una conexión en la aplicación mediante **Conexiones > Conectar con almacenamiento en la nube > My Cloud Home**, está diseñado oficialmente para admitir dispositivos **WD MyCloud Home**.<br>
+Cuando añades una conexión en la aplicación mediante **Conexiones > Conectar un almacenamiento en la nube > My Cloud Home**, está diseñado oficialmente para admitir dispositivos **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra utiliza acceso restringido para las aplicaciones.<br><br>
 
 Sin embargo, si te has conectado correctamente a un **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** u otro modelo de almacenamiento **WD MyCloud**, puedes seguir usándolo con la siguiente solución:<br><br>
 
-1. Abre **Conexiones → Conectar con almacenamiento en la nube → My Cloud Home**<br>
+1. Abre **Conexiones → Conectar un almacenamiento en la nube → My Cloud Home**<br>
 2. Crea una carpeta usando el gestor de archivos integrado<br>
 3. Sube archivos de música a esta carpeta<br>
 4. Se almacenarán en un "sandbox" accesible solo por la aplicación<br>
@@ -176,28 +176,28 @@ Aquí están los esquemas compatibles:<br><br>
 
 {{% ls-details title="La música se detiene cuando la aplicación está en segundo plano — ¿cómo lo soluciono?" closed="true" %}}
 Si la aplicación falla o se pausa en segundo plano:<br>
-- Ve a **Ajustes > Biblioteca de música > Sincronización de música en línea > Sincronización en segundo plano → Desactivar**<br>
-- **Ajustes > Biblioteca de música > Lectura de metadatos > Lectura de metadatos en segundo plano → Desactivar**<br>
+- Ve a **Ajustes > Biblioteca > Análisis del almacenamiento en la nube > Escaneo en segundo plano → Desactivar**<br>
+- **Ajustes > Biblioteca > Análisis de metadatos > Escaneo en segundo plano → Desactivar**<br>
 - **Ajustes > Gestor de archivos > Transferencias en segundo plano → Desactivar**
 {{% /ls-details %}}
 
 {{% ls-details title="La reproducción sin interrupciones no funciona — ¿cómo lo soluciono?" closed="true" %}}
 La reproducción sin interrupciones depende de la versión de iOS y del motor de audio.<br>
 Prueba a cambiar el motor de audio:<br>
-- Ve a **Ajustes → Reproductor de audio → General → Procesador de audio**<br>
-- Selecciona **Core Audio** para mejor compatibilidad con la reproducción sin interrupciones
+- Ve a **Ajustes → Reproductor de audio → General → Motor de reproducción**<br>
+- Selecciona **Efectos de sonido** — la reproducción sin pausas solo funciona con este motor
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué la aplicación solo muestra 100 elementos en una lista?" closed="true" %}}
 La aplicación usa paginación para el rendimiento.<br>
 Para desactivarla:<br>
-- Ve a **Ajustes → Personalización → Límite de carga de contenido → Desactivado**<br>
+- Ve a **Ajustes → Personalización → Elementos por página → Todos los elementos**<br>
 Ahora todos los elementos se cargarán a la vez.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué hay caracteres extraños en los metadatos?" closed="true" %}}
 Prueba a activar la normalización de metadatos:<br>
-- **Ajustes → Biblioteca de música → Lectura de metadatos → Normalizar codificación de metadatos**
+- **Ajustes → Biblioteca → Análisis de metadatos → Normalizar la codificación de metadatos**
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué la aplicación no puede leer nombres de carpetas con caracteres especiales?" closed="true" %}}
@@ -206,7 +206,7 @@ Este es un problema conocido con el **protocolo SMB2**.<br><br>
 Prueba las siguientes soluciones:<br>
 - Activa **SMB1** en tu servidor y en la configuración de la aplicación<br>
 - Usa el **selector de archivos del sistema**:<br>
-  - Ve a **Archivos locales > Archivos en este dispositivo > Abrir archivos...**<br>
+  - Ve a **Archivos locales > Archivos en este iPhone/iPad/Mac > Abrir los archivos...**<br>
   - Selecciona carpetas/archivos usando el menú nativo de Apple<br><br>
 
 Alternativamente, conéctate usando **WebDAV** o **DLNA** si tu NAS los admite.
@@ -219,7 +219,7 @@ Ve a [https://www.icloud.com](https://www.icloud.com) en tu navegador, crea una 
 – **¿Cómo gestiono el almacenamiento de iCloud?**  <br>
 Tienes dos opciones:  <br>
 1. Usa [https://www.icloud.com](https://www.icloud.com) en tu navegador para organizar, subir o eliminar archivos.<br>  
-2. En la aplicación, después de conectarte a iCloud mediante **Conexiones → Conectar con almacenamiento en la nube → iCloud Drive**, usa el gestor de archivos integrado para subir, descargar, renombrar carpetas o eliminar archivos directamente en tu almacenamiento iCloud — sin guardarlos en tu dispositivo.<br>
+2. En la aplicación, después de conectarte a iCloud mediante **Conexiones → Conectar un almacenamiento en la nube → iCloud Drive**, usa el gestor de archivos integrado para subir, descargar, renombrar carpetas o eliminar archivos directamente en tu almacenamiento iCloud — sin guardarlos en tu dispositivo.<br>
 
 ⚠️ Ten cuidado al eliminar archivos. La aplicación los elimina permanentemente (no irán a la papelera y no podrán recuperarse).<br>
 
@@ -237,7 +237,7 @@ Tienes varias opciones fiables para mover tu biblioteca de música desde tu PC c
    https://support.apple.com/en-ph/120402 <br>
 
 2. **De forma inalámbrica a través de Wi-Fi Drive**  <br>
-   Activa la función **WiFi Drive** en la aplicación y sube tu música a través de un navegador en tu ordenador.  
+   Activa la función **Wi-Fi Drive** en la aplicación y sube tu música a través de un navegador en tu ordenador.  
    Instrucciones paso a paso aquí:  
    [Cómo transferir archivos de música del ordenador al iPhone sin iTunes con WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

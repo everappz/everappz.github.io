@@ -54,11 +54,11 @@ I denne guiden viser vi deg hvordan du setter opp en WebDAV-tilkobling på en av
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Tilkoblinger-fanen i Evermusic" width="600" >}}
 
-2. For automatisk tilkobling, finn din Synology NAS i seksjonen **Tilgjengelige enheter** og trykk for å koble til.
+2. For automatisk tilkobling, trykk på **Tilgjengelige enheter** i seksjonen **Lokalt nettverk**, finn din Synology NAS og trykk på den for å koble til.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Liste over tilgjengelige enheter" width="600" >}}
 
-3. For manuell tilkobling, velg **Koble til en skytjeneste** og velg **WebDAV**. Skriv inn serveradressen i formatet: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (f.eks. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. For manuell tilkobling, velg **Koble til skylagring** og velg **WebDAV**. Skriv inn serveradressen i formatet: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (f.eks. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Manuell WebDAV-konfigurasjon" width="600" >}}
 
@@ -66,7 +66,7 @@ I denne guiden viser vi deg hvordan du setter opp en WebDAV-tilkobling på en av
 
 ## Trinn 6: Naviger og spill musikk
 
-1. Når du er tilkoblet, vises enheten i listen **Tilkoblede tilbehør**.
+1. Når du er tilkoblet, vises serveren i seksjonen **Skylagring**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Tilkoblede enheter i Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ I denne guiden viser vi deg hvordan du setter opp en WebDAV-tilkobling på en av
 
 ## Trinn 7: Legg til tilkoblet skymappe i musikkbiblioteket
 
-1. Åpne seksjonen **Musikkbibliotek** i appen.
-2. Velg **Legg til musikk** og velg **Tilkoblinger**.
+1. Åpne seksjonen **Bibliotek** i appen.
+2. Trykk på **Flere handlinger**-knappen, velg **Legg til filer** og velg **Tilkoblinger**.
 3. Velg din tilkoblede NAS-server og velg **Musikk**-mappen. Trykk **Ferdig**.
 4. Appen vil skanne musikkmappen og legge til støttede lydfiler i musikkbiblioteket. Metadata lastes inn, og sporene dine grupperes etter album, artist og sjanger.
 

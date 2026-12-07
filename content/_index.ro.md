@@ -39,8 +39,8 @@ headless: false
 {{< hextra/feature-grid >}}
 
   {{< ls-glass-feature-card
-    title="Creat pentru tine. Îmbunătățit de tine."
-    subtitle=`Citim toate recenziile și folosim feedback-ul tău pentru a îmbunătăți fiecare actualizare.`
+    title="Creat pentru dumneavoastră. Îmbunătățit de dumneavoastră."
+    subtitle=`Citim toate recenziile și folosim feedback-ul dumneavoastră pentru a îmbunătăți fiecare actualizare.`
     icon="code"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
@@ -54,7 +54,7 @@ headless: false
 
   {{< ls-glass-feature-card
     title="Confidențialitate. Accesibilitate. Simplitate."
-    subtitle=`Ușor de utilizat, complet accesibile și construite cu confidențialitatea ta în minte.`
+    subtitle=`Ușor de utilizat, complet accesibile și construite cu confidențialitatea dumneavoastră în minte.`
     icon="shield-check"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}

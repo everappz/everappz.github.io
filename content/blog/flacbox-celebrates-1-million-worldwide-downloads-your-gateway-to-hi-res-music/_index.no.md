@@ -43,7 +43,7 @@ Organiser biblioteket ditt med **M3U**- og **CUE**-spillelister. CUE-støtte er 
 Finjuster lytteopplevelsen din:
 
 - 10 justerbare frekvensbånd
-- Sjangerspesifikke forhåndsinnstillinger (Rock, Jazz, Klassisk og mer)
+- Sjangerspesifikke forhåndsinnstillinger (Rock, Jazz, Classical og mer)
 - Manuell kontroll for presis lydforming
 
 ### Frakoblet Avspilling

@@ -80,7 +80,7 @@ Namun, jika Anda ingin mengimpor daftar putar yang terletak di perangkat Anda me
 
 Karena kebijakan keamanan, aplikasi hanya dapat mengakses file yang Anda pilih menggunakan pemilih file sistem. Namun, file daftar putar mungkin menyertakan tautan ke file media lain di perangkat Anda. Untuk mengimpor daftar putar dari perangkat Anda, Anda harus memilih folder yang berisi file daftar putar dan semua file media yang ditautkan. Dalam hal ini, aplikasi akan memindai folder yang dipilih, menemukan file daftar putar, membangun daftar trek, dan mengimpornya ke perpustakaan musik.
 
-Selain itu, Anda dapat mengimpor beberapa daftar putar sekaligus dengan mengetuk tombol "Lebih banyak tindakan" dan memilih "Impor Daftar Putar dari Folder." Aplikasi kemudian akan memindai konten folder, menemukan file daftar putar yang didukung, dan mengimpornya ke perpustakaan.
+Selain itu, Anda dapat mengimpor beberapa daftar putar sekaligus dengan mengetuk tombol "Tindakan lainnya", memilih "Impor daftar putar", dan memilih beberapa file daftar putar. Aplikasi kemudian akan mengimpor semua daftar putar yang dipilih ke perpustakaan.
 
 ## Pertanyaan yang Sering Diajukan
 
@@ -97,7 +97,7 @@ File daftar putar harus berisi jalur yang benar ke file media Anda, dan file-fil
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengimpor beberapa daftar putar sekaligus?" closed="true" %}}
-Ya. Gunakan tombol Lebih banyak tindakan dan pilih "Impor Daftar Putar dari Folder." Aplikasi memindai folder untuk semua file daftar putar yang didukung dan mengimpornya dalam satu langkah.
+Ya. Gunakan tombol Tindakan lainnya, pilih "Impor daftar putar", dan pilih beberapa file daftar putar. Aplikasi mengimpor semuanya dalam satu langkah.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah saya perlu membuat daftar putar secara manual?" closed="true" %}}

@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Short answer:** In Flacbox you choose one **Playback engine** in **Settings > Audio player**: **Standard** (Apple's system engine), **Universal** (the FFmpeg engine), or **Sound FX** (the **BASS™ engine**). The engine you pick decides which file formats play, so the choice matters. The **Sound FX** engine plays extra formats that most iPhone apps skip (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, and old **MOD and tracker music** like MOD, XM, IT, and S3M), and it is the only engine that powers the sound tools: a **10-band equalizer**, **Volume Normalization**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, and a build-your-own **DSP chain**. So to use the effects in this guide, set your Playback engine to **Sound FX** first. Each tool has ready-made **presets**. Open them in **Settings > Audio player** (Audio effects, Audio equalizer, Signal processing), or tap the **⋯ (More)** button on the player and choose **Audio effects**. Nothing you do here ever changes your files.
+**Short answer:** In Flacbox you choose one **Playback engine** in **Settings > Audio player > General**: **Standard** (Apple's system engine), **Universal** (the FFmpeg engine), or **Sound FX** (the **BASS™ engine**). The engine you pick decides which file formats play, so the choice matters. The **Sound FX** engine plays extra formats that most iPhone apps skip (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, and old **MOD and tracker music** like MOD, XM, IT, and S3M), and it is the only engine that powers the audio effects and the DSP chain: **Volume Normalization**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, and a build-your-own **DSP chain**. So to use the effects in this guide, set your Playback engine to **Sound FX** first. The **10-band equalizer** works with every engine. Each tool has ready-made **presets**. Open them in **Settings > Audio player** (Audio effects, Audio equalizer, Signal processing), or tap the **⋯ (More)** button on the player and choose **Audio effects**. Nothing you do here ever changes your files.
 
 > The slider and preset explanations below are the same short descriptions Flacbox shows you inside the app, blended with a little extra background so you get the full picture before you tap.
 
@@ -27,13 +27,13 @@ Nothing is saved into your files. These are live effects. Turn an effect off and
 
 ## Choose Your Playback Engine (Sound FX Has the Effects)
 
-Flacbox does not blend engines together. You pick **one** in **Settings > Audio player > Playback engine**, and the engine you choose decides which file formats you can play and whether the effects are available. There are three choices, shown in the app under these exact names:
+Flacbox does not blend engines together. You pick **one** in **Settings > Audio player > General > Playback engine**, and the engine you choose decides which file formats you can play and whether the effects are available. There are three choices, shown in the app under these exact names:
 
 1. **Standard.** Apple's built-in system engine. Uses hardware decoding for lower battery use.
 2. **Universal.** The FFmpeg engine, which opens a very wide range of formats.
-3. **Sound FX.** The **BASS™ engine**. It plays lossless and high-resolution files with full accuracy, adds module (tracker) music, and powers every effect, the 10-band equalizer, and the DSP chain in this guide.
+3. **Sound FX.** The **BASS™ engine**. It plays lossless and high-resolution files with full accuracy, adds module (tracker) music, and powers every effect and the DSP chain in this guide.
 
-Because each engine supports its own set of formats, the files you can play change with the engine you select. More importantly, the effects, equalizer, and DSP chain work **only** with the **Sound FX** engine, so choose it first if you want to use them.
+Because each engine supports its own set of formats, the files you can play change with the engine you select. More importantly, the effects and the DSP chain work **only** with the **Sound FX** engine, so choose it first if you want to use them. The equalizer works with all three engines.
 
 Sound FX is built on **BASS™**, a professional audio library from Un4seen Developments. You can read more about it on its home page at [un4seen.com](https://www.un4seen.com/).
 
@@ -55,13 +55,13 @@ The Sound FX engine also plays the mainstream Apple formats (AAC, ALAC, M4A, WAV
 
 ## The Three Menus You Will Use
 
-Flacbox keeps its sound tools in three places, all inside the audio player settings. First make sure your **Playback engine** is set to **Sound FX** (Settings > Audio player > Playback engine), because the effects, equalizer, and DSP chain are available only with that engine.
+Flacbox keeps its sound tools in three places, all inside the audio player settings. First make sure your **Playback engine** is set to **Sound FX** (Settings > Audio player > General > Playback engine), because the effects and the DSP chain are available only with that engine (the equalizer works with any engine).
 
 - **Audio effects** (the effects rack): open the player, tap **⋯ (More)**, tap **Audio effects**. Or go to **Settings > Audio player > Audio effects**.
 - **Audio equalizer** (10 bands and presets): **Settings > Audio player > Audio equalizer**.
 - **Signal processing** (your own DSP chain): **Settings > Audio player > Signal processing**.
 
-You can also set the **output sample rate**, **channels**, and **buffer size** under **Settings > Audio player**.
+You can also set the **output sample rate**, **channels**, and **buffer size** under **Settings > Audio player > General**.
 
 ## The 10-Band Equalizer
 
@@ -192,8 +192,8 @@ You can also set the **output sample rate**, **channels**, and **buffer size** u
 
 | Preset | What it does |
 |---|---|
-| **Classic** | A balanced, classic wah sweep. A good starting point for funk and rock. |
-| **Slow** | A slow, wide sweep that drifts gently up and down. Great for pads and long notes. |
+| **Classic Wah** | A balanced, classic wah sweep. A good starting point for funk and rock. |
+| **Slow Sweep** | A slow, wide sweep that drifts gently up and down. Great for pads and long notes. |
 | **Funky** | A fast, punchy sweep with plenty of movement. Adds rhythmic bite to guitars and synths. |
 | **Deep** | A deep, wide sweep starting from a low frequency. Big and dramatic. |
 | **Subtle** | A gentle, understated movement. Adds character without dominating the sound. |
@@ -267,7 +267,7 @@ You can also set the **output sample rate**, **channels**, and **buffer size** u
 | **Room** | A short, natural echo, like a small room. Adds space without smearing the sound. |
 | **Tape** | Warm, medium repeats that fade gradually, like an old tape delay. |
 | **Dub** | Long, heavy repeats with strong feedback. Big, dubby and spacious. |
-| **Ping Pong** | Echoes bounce between the left and right speakers for a wide stereo effect. |
+| **Ping-Pong** | Echoes bounce between the left and right speakers for a wide stereo effect. |
 | **Long** | Slow, widely spaced repeats that trail off far behind the sound. |
 
 ## Chorus (Thicker, Wider Sound)
@@ -292,7 +292,7 @@ You can also set the **output sample rate**, **channels**, and **buffer size** u
 | **Ensemble** | A full, layered shimmer that makes a single instrument sound like several. |
 | **Vibrato** | Fully wet with a fast rate, for a wobbling vibrato instead of a subtle chorus. |
 | **Wide** | A slow, wide shimmer that opens up the stereo image. Spacious and dreamy. |
-| **Twelve-String** | A bright, resonant shimmer reminiscent of a twelve-string guitar. |
+| **12-String** | A bright, resonant shimmer reminiscent of a twelve-string guitar. |
 
 ## Distortion (Grit and Edge)
 
@@ -318,7 +318,7 @@ You can also set the **output sample rate**, **channels**, and **buffer size** u
 | **Fuzz** | A thick, saturated fuzz. Heavy and full of harmonics. |
 | **Metal** | A tight, mid-focused high-gain tone for aggressive, heavy sounds. |
 | **Screamer** | A mid-boosted overdrive that cuts through, like a tube screamer. |
-| **LoFi** | A crushed, narrow-band distortion for a gritty lo-fi character. |
+| **Lo-Fi** | A crushed, narrow-band distortion for a gritty lo-fi character. |
 
 ## Rotate (Spinning Stereo)
 
@@ -373,7 +373,7 @@ Beyond the ready-made effects, Flacbox lets you build your own chain in **Settin
 
 The **order matters**: a filter before a distortion sounds different from the same filter after it. You can also point the whole chain at **All channels**, **Left channel**, or **Right channel**.
 
-Below is every block, with the app's own text for each slider and each preset.
+Below are the most-used blocks, with the app's own text for each slider and each preset. The app has a few more blocks than this guide covers.
 
 ### Gain (Level Trim)
 
@@ -447,14 +447,14 @@ Raises or lowers the level at one point in the chain.
 
 | Preset | What it does |
 |---|---|
-| **Mains Hum 60** | Removes 60 Hz electrical hum (North American mains). A neutral starting point. |
-| **Mains Hum 50** | Removes 50 Hz electrical hum (European and other mains). |
+| **Hum 60 Hz** | Removes 60 Hz electrical hum (North American mains). A neutral starting point. |
+| **Hum 50 Hz** | Removes 50 Hz electrical hum (European and other mains). |
 | **Rumble** | Cuts a low-frequency rumble or resonance without thinning the whole bottom end. |
 | **Mud** | Scoops out low-mid mud for a cleaner, clearer sound. |
 | **Boxy** | Removes a boxy mid-range honk. |
 | **Harsh** | Tames a harsh, piercing peak in the upper-mids. |
 
-### Peaking (Parametric EQ Band)
+### Parametric EQ (Peaking Band)
 
 | Control | What it does | Range (default) |
 |---|---|---|
@@ -533,7 +533,7 @@ Raises or lowers the level at one point in the chain.
 | Preset | What it does |
 |---|---|
 | **Vintage** | A subtle drop in quality, like an early digital sampler. |
-| **LoFi** | Classic 8-bit, half-rate lo-fi. Grainy and retro. |
+| **Lo-Fi** | Classic 8-bit, half-rate lo-fi. Grainy and retro. |
 | **Crunch** | Heavier crushing with an audible crunchy edge. |
 | **Gritty** | Coarse and gritty. The steps between levels are obvious. |
 | **Destroy** | Extreme reduction. Harsh, broken, barely recognizable. |
@@ -602,7 +602,7 @@ Raises or lowers the level at one point in the chain.
 
 ## How It All Works Under the Hood (Simple Version)
 
-- **Engines:** you pick one in Settings > Audio player > Playback engine: **Standard** (system), **Universal** (FFmpeg), or **Sound FX** (the **BASS™ engine** from [Un4seen Developments](https://www.un4seen.com/)). The engine you choose decides which formats play, and the effects, equalizer, and DSP chain run only in the Sound FX engine.
+- **Engines:** you pick one in Settings > Audio player > General > Playback engine: **Standard** (system), **Universal** (FFmpeg), or **Sound FX** (the **BASS™ engine** from [Un4seen Developments](https://www.un4seen.com/)). The engine you choose decides which formats play, and the effects and DSP chain run only in the Sound FX engine. The equalizer works in every engine.
 - **Formats:** the BASS™ engine adds FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, and module (tracker) music on top of the system and FFmpeg formats.
 - **Effects:** the equalizer, compressor, and most effects use the BASS™ effects add-ons. Freeverb is the Freeverb reverb. Chorus, Flanger, and Distortion use classic DirectX-style effects with their own controls.
 - **Volume Normalization:** a live **EBU R128** loudness leveler (the loudness standard used in broadcast and streaming).
@@ -624,7 +624,7 @@ Because all of this runs live while the music plays, the effects:
 - **More bass, cleanly:** Equalizer > Bass Booster, then lower the Preamplifier 1 to 2 dB. Or add a DSP Low Shelf on Bass Boost.
 - **Even volume across a mixed playlist:** Volume Normalization > Standard, plus Compressor > Soft.
 - **Gentle overall polish:** Compressor > Transparent, plus Volume Normalization > Light.
-- **Clearer vocals:** Equalizer > Vocal Booster, or a DSP Peaking block on Vocal Boost.
+- **Clearer vocals:** Equalizer > Vocal Booster, or a DSP Parametric EQ block on Vocal Boost.
 - **Fuller sound on small phone speakers:** Equalizer > Small Speakers.
 
 **Headphones**
@@ -642,23 +642,23 @@ Because all of this runs live while the music plays, the effects:
 
 **Fixing problems**
 
-- **Tame a harsh, bright recording:** Equalizer > Treble Reducer, or a DSP Peaking block on Tame Harsh.
-- **Remove electrical hum:** DSP chain > Notch > Mains Hum 60 (or Mains Hum 50 in Europe).
+- **Tame a harsh, bright recording:** Equalizer > Treble Reducer, or a DSP Parametric EQ block on Tame Harsh.
+- **Remove electrical hum:** DSP chain > Notch > Hum 60 Hz (or Hum 50 Hz in Europe).
 - **Tighter, cleaner bass:** DSP High Pass > Tighten, to cut the boomy low end.
-- **Less boom in a bass-heavy mix:** DSP Low Shelf > Trim Bass, or Peaking > De-Boom.
+- **Less boom in a bass-heavy mix:** DSP Low Shelf > Trim Bass, or Parametric EQ > De-Boom.
 
 **Creative and fun**
 
 - **Warm, roomy feel:** Freeverb > Hall, kept low.
 - **Dreamy, spacious guitars:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** DSP chain > Bit Crusher (LoFi) into Soft Clip (Warm).
+- **Retro lo-fi:** DSP chain > Bit Crusher (Lo-Fi) into Soft Clip (Warm).
 - **Funky movement on electronic tracks:** Auto Wah > Funky, or Phaser > Fast.
 - **Classic jet-plane sweep:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="What sound engine does Flacbox use?" closed="true" %}}
-You choose one Playback engine in Settings > Audio player: Standard (Apple's system engine), Universal (the FFmpeg engine), or Sound FX (the BASS™ engine from Un4seen Developments, un4seen.com). The engine you pick decides which file formats play. Sound FX is the one that plays extra formats like FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, and MOD or tracker music, and it is the only engine that provides the live effects, the 10-band equalizer, and the DSP chain. To use the effects, set the Playback engine to Sound FX.
+You choose one Playback engine in Settings > Audio player > General: Standard (Apple's system engine), Universal (the FFmpeg engine), or Sound FX (the BASS™ engine from Un4seen Developments, un4seen.com). The engine you pick decides which file formats play. Sound FX is the one that plays extra formats like FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, and MOD or tracker music, and it is the only engine that provides the live effects and the DSP chain. The 10-band equalizer works with every engine. To use the effects, set the Playback engine to Sound FX.
 {{% /ls-details %}}
 
 {{% ls-details title="Can Flacbox play MOD, XM, IT, and other tracker or module music?" closed="true" %}}
@@ -738,7 +738,7 @@ Yes. The effects run inside the BASS™ engine, so they apply to local files, cl
 {{% /ls-details %}}
 
 {{% ls-details title="Can I change the audio output quality?" closed="true" %}}
-Yes. In Settings > Audio player you can set the output sample rate, the number of channels, and the buffer size to match your headphones, speakers, or DAC.
+Yes. In Settings > Audio player > General you can set the output sample rate, the number of channels, and the buffer size to match your headphones, speakers, or DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="What is a good starting setup for headphones?" closed="true" %}}

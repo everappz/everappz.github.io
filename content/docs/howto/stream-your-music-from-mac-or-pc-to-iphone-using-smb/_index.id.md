@@ -50,14 +50,14 @@ Apakah Anda tenggelam dalam lautan musik di MAC atau PC Anda dan ingin menikmati
 ## Langkah 2: Tambahkan Komputer Anda Secara Otomatis
 
 - Sekarang, buka Evermusic dan pergi ke tab "Koneksi" ("Jaringan" jika Anda menggunakan versi aplikasi lama).
-- Jika Anda melihat komputer Anda di bagian "Perangkat yang Tersedia" ("Share yang tersedia" jika Anda menggunakan versi aplikasi lama) dan memilih "Everyone: Read Only" di langkah sebelumnya, cukup ketuk komputer Anda dan akan terhubung secara otomatis.
+- Jika Anda melihat komputer Anda setelah mengetuk "Perangkat yang tersedia" di bagian "Jaringan lokal" ("Share yang tersedia" jika Anda menggunakan versi aplikasi lama) dan memilih "Everyone: Read Only" di langkah sebelumnya, cukup ketuk komputer Anda dan akan terhubung secara otomatis.
 - Jika ini tidak terjadi, Anda dapat menambahkan komputer Anda secara manual.
 
 ![Evermusic - Dukungan SMB - Layar Hubungkan Akun](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Langkah 3: Tambahkan Komputer Anda Secara Manual
 
-- Ketuk "Hubungkan layanan cloud" ("Tambah Akun" jika Anda menggunakan versi aplikasi lama)
+- Ketuk "Hubungkan penyimpanan cloud" ("Tambah Akun" jika Anda menggunakan versi aplikasi lama)
 - Pilih "SMB" dari daftar server yang tersedia di layar berikutnya.
 - Di layar pengaturan "SMB":
   - Masukkan URL server dengan jalur folder yang dibagikan. Anda dapat memasukkan nama server atau IP server. Contoh:
@@ -73,7 +73,7 @@ Apakah Anda tenggelam dalam lautan musik di MAC atau PC Anda dan ingin menikmati
 
 ![Evermusic - Dukungan SMB - Layar Masukkan Kredensial](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Setelah Anda menghubungkan Akun SMB, itu akan muncul di bagian "Layanan cloud" ("Akun"). Buka akun yang terhubung dengan mengetuknya, navigasi ke folder musik, dan ketuk file audio apa pun untuk memulai pemutar.
+Setelah Anda menghubungkan Akun SMB, itu akan muncul di bagian "Penyimpanan cloud" ("Akun"). Buka akun yang terhubung dengan mengetuknya, navigasi ke folder musik, dan ketuk file audio apa pun untuk memulai pemutar.
 
 ![Evermusic - Dukungan SMB - Layar Buka Folder yang Terhubung](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 

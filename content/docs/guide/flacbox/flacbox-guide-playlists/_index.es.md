@@ -15,7 +15,7 @@ readingTime: 7
 ---
 
 
-En la sección Listas de Reproducción encontrarás herramientas útiles para gestionar tus colecciones de música. Esta área muestra todas tus listas de reproducción en un lugar. En la parte superior hay un botón **«...»** en la barra de navegación que abre un menú con diferentes opciones de lista, más una barra de herramientas con acciones rápidas como Buscar, Reproducir Todo y Aleatorio Total. Cada lista también tiene su propio botón **«...»** junto a su título, ofreciéndote más opciones solo para esa lista.
+En la sección Listas de Reproducción encontrarás herramientas útiles para gestionar tus colecciones de música. Esta área muestra todas tus listas de reproducción en un lugar. En la parte superior hay un botón **«...»** en la barra de navegación que abre un menú con diferentes opciones de lista, más una barra de herramientas con acciones rápidas como Buscar, Reproducir Todo y Reproducir todo en orden aleatorio. Cada lista también tiene su propio botón **«...»** junto a su título, ofreciéndote más opciones solo para esa lista.
 
 Las listas de reproducción en Flacbox pueden contener una mezcla de pistas en línea de la nube, archivos descargados sin conexión y archivos locales de tu dispositivo — todo en una lista — y se reproducen juntos sin problemas.
 
@@ -30,11 +30,11 @@ Crear una nueva lista de reproducción es sencillo. Tienes dos opciones: toca el
 Esto abre el diálogo Añadir Canciones, donde puedes elegir manualmente las pistas que deseas incluir en tu nueva lista. Las pistas están convenientemente categorizadas por tipo de fuente:
 
 - **Biblioteca** — pistas que ya están en tu biblioteca de música.
-- **Archivos en Esta App** — archivos de audio en la carpeta Documentos de la app (descargados de almacenamiento en la nube, importados mediante Wi-Fi Drive, o añadidos a través de Compartir Archivos de Finder).
+- **Archivos en esta aplicación** — archivos de audio en la carpeta Documentos de la app (descargados de almacenamiento en la nube, importados mediante Wi-Fi Drive, o añadidos a través de Compartir Archivos de Finder).
 - **Archivos en Este Dispositivo** — archivos de audio ubicados en otro lugar de tu dispositivo, no en esta app.
 - **Conexiones** — archivos en línea ubicados dentro de tus servicios de almacenamiento en la nube conectados.
 
-Por defecto, solo puedes añadir una pista a una lista una vez. Si quieres permitir duplicados, activa esta función en Ajustes → Biblioteca Musical → Listas de Reproducción → Duplicados en una Lista → Activar.
+Por defecto, solo puedes añadir una pista a una lista una vez. Si quieres permitir duplicados, activa esta función en Ajustes → Biblioteca → Listas de Reproducción → Duplicados en una lista de reproducción → Activar.
 
 ## Importar Lista de Reproducción
 
@@ -54,12 +54,12 @@ La app analiza el archivo de lista, crea una lista de pistas y localiza esos arc
 
 ## Pantalla de Detalle de Lista de Reproducción
 
-Cuando abres una lista de reproducción, aparece la pantalla de Detalle de Lista. Encontrarás un botón **«...»** en la esquina superior derecha con opciones de lista, y tres botones bajo la portada: Buscar, Continuar Reproducción, Reproducir Todo y Aleatorio Total. También hay una casilla de verificación de Modo Sin Conexión para activar o desactivar la sincronización offline completa de la lista.
+Cuando abres una lista de reproducción, aparece la pantalla de Detalle de Lista. Encontrarás un botón **«...»** en la esquina superior derecha con opciones de lista, y tres botones bajo la portada: Buscar, Continuar Reproducción, Reproducir Todo y Reproducir todo en orden aleatorio. También hay una casilla de verificación de Modo Sin Conexión para activar o desactivar la sincronización offline completa de la lista.
 
 - **Continuar Reproducción** — restaura la última posición de reproducción guardada para esta lista.
 - **Buscar** — realiza una búsqueda dentro de la lista actual.
 - **Reproducir Todo** — añade todas las pistas de la lista actual a la cola del reproductor.
-- **Aleatorio Total** — como **Reproducir Todo**, pero mezcla las pistas antes de añadirlas a la cola.
+- **Reproducir todo en orden aleatorio** — como **Reproducir Todo**, pero mezcla las pistas antes de añadirlas a la cola.
 - **Modo Sin Conexión** — descarga todas las pistas de esta lista a archivos locales. Los nuevos elementos añadidos a la lista también se descargan automáticamente.
 
 {{< cards cols="1">}}
@@ -74,12 +74,12 @@ Puedes acceder a las acciones de una lista tocando el botón **«...»** junto a
 - **Reproducir a Continuación** — añade pistas de la lista al inicio de la cola existente.
 - **Reproducir Más Tarde** — añade pistas de la lista al final de la cola existente.
 - **Editar Imagen** — cambia la portada de la lista.
-- **Activar modo offline** — activa el modo sin conexión para la lista. Tanto las pistas existentes como las nuevas se descargan automáticamente. Lee más sobre el modo sin conexión [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Exportar Lista de Canciones** — exporta esta lista a **M3U / M3U8 / CSV / TXT** como se describe [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Añadir al Archivo** — archiva esta lista (incluyendo archivo m3u, portada y todas las pistas) en un ZIP como se describe [aquí](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Función Premium.
+- **Activar modo sin conexión** — activa el modo sin conexión para la lista. Tanto las pistas existentes como las nuevas se descargan automáticamente. Lee más sobre el modo sin conexión [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+- **Exportar lista** — exporta esta lista a **M3U / M3U8 / CSV / TXT** como se describe [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Añadir al archivo comprimido** — archiva esta lista (incluyendo archivo m3u, portada y todas las pistas) en un ZIP como se describe [aquí](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Función Premium.
 - **Añadir Canciones** — añade más canciones a la lista actual.
 - **Renombrar** — cambia el nombre de la lista.
-- **Eliminar Lista** — elimina la lista de la biblioteca de música. **Esta acción no se puede deshacer.**
+- **Eliminar lista de reproducción** — elimina la lista de la biblioteca de música. **Esta acción no se puede deshacer.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Más Acciones para una Lista en la Pantalla Principal" image="/docs/guide/flacbox/img/more-actions-for-playlist-in-playlists-main-screen.webp" >}}
@@ -93,21 +93,21 @@ Puedes acceder a las acciones de una lista tocando el botón **«...»** en la e
 - **Reproducir a Continuación** — añade pistas de la lista al inicio de la cola existente.
 - **Reproducir Más Tarde** — añade pistas de la lista al final de la cola existente.
 - **Añadir Canciones** — añade nuevas canciones a la lista.
-- **Reordenar Canciones** — cambia manualmente el orden de las canciones usando arrastrar y soltar.
+- **Cambiar el orden de las canciones** — cambia manualmente el orden de las canciones usando arrastrar y soltar.
 - **Renombrar** — cambia el nombre de la lista actual.
 - **Editar Imagen** — cambia la portada de la lista actual.
-- **Exportar Lista de Canciones** — exporta esta lista a **M3U / M3U8 / CSV / TXT**. Lee más [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Añadir al Archivo** — crea un ZIP de la lista actual incluyendo todas las pistas y el archivo m3u. Lee más [aquí](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Ordenar** — cambia el orden de las pistas. Opciones: **Título de Canción, Número de Canción, Álbum, Artista, Artista de Álbum, Género, Compositor, Valoración, Año, Pulsaciones por Minuto, Duración, Nombre de Archivo, Fecha de Modificación, Fecha de Creación** y **Manual**. La opción **Manual** permite reordenar canciones manualmente con arrastrar y soltar.
+- **Exportar lista** — exporta esta lista a **M3U / M3U8 / CSV / TXT**. Lee más [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Añadir al archivo comprimido** — crea un ZIP de la lista actual incluyendo todas las pistas y el archivo m3u. Lee más [aquí](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Ordenar** — cambia el orden de las pistas. Opciones: **Título de la pista, Número de la pista, Álbum, Artista, Artista de Álbum, Género, Compositor, Valoración, Año, Pulsaciones por Minuto, Duración, Nombre de Archivo, Fecha de Modificación, Fecha de Creación** y **Manual**. La opción **Manual** permite reordenar canciones manualmente con arrastrar y soltar.
 - **Buscar** — busca una canción específica dentro de la lista actual.
 - **Cuadrícula / Lista** — cambia la presentación del diseño de pantalla.
-- **Eliminar Lista** — elimina la lista de la biblioteca de música. Esta acción no elimina pistas del almacenamiento, pero **no se puede deshacer**.
+- **Eliminar lista de reproducción** — elimina la lista de la biblioteca de música. Esta acción no elimina pistas del almacenamiento, pero **no se puede deshacer**.
 
 ## Cambiar el Orden de Canciones en una Lista
 
 Para cambiar el orden de las canciones, toca el botón **«...»** en la esquina superior derecha y selecciona **Seleccionar** para entrar en el modo de selección. Usa el control de reordenamiento y gestos de arrastrar y soltar junto a cada pista para moverlas arriba o abajo. Tocar el control de reordenamiento mueve la pista al inicio de la lista. Para salir del modo de selección y aplicar los cambios, toca **Hecho**.
 
-Para un flujo de trabajo aún más sencillo en listas largas, elige Más Acciones → Reordenar Canciones para entrar en el modo dedicado de reordenamiento con arrastrar y soltar.
+Para un flujo de trabajo aún más sencillo en listas largas, elige Más Acciones → Cambiar el orden de las canciones para entrar en el modo dedicado de reordenamiento con arrastrar y soltar.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Reordenar Canciones en una Lista de Reproducción" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -123,7 +123,7 @@ Abre la lista y toca el botón **«...»** en la esquina superior derecha, luego
 
 ## Eliminar Varias Canciones de una Lista
 
-Abre la lista, toca el botón **«...»** en la esquina superior derecha y selecciona **Seleccionar** para entrar en el modo de selección. Elige las pistas que quieres eliminar y toca **Eliminar de la Lista** en la parte inferior de la pantalla. Confirma tocando **Hecho**.
+Abre la lista, toca el botón **«...»** en la esquina superior derecha y selecciona **Seleccionar** para entrar en el modo de selección. Elige las pistas que quieres eliminar y toca **Eliminar de la lista de reproducción** en la parte inferior de la pantalla. Confirma tocando **Hecho**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Modo de Selección en la Pantalla de Detalle de Lista" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -135,25 +135,25 @@ Cada pista de una lista tiene una lista de acciones a las que se accede tocando 
 
 - **Reproducir a Continuación** — añade la pista al inicio de la cola del reproductor.
 - **Reproducir Más Tarde** — añade la pista al final de la cola del reproductor.
-- **Añadir a una Lista** — añade la pista a otra lista de reproducción.
+- **Añadir a la lista de reproducción** — añade la pista a otra lista de reproducción.
 - **Añadir a Favoritos** — marca la pista como favorita para acceso rápido.
-- **Descargar** — hace que la pista esté disponible sin conexión. Aparece en la cola de transferencias y en la pestaña **Archivos Locales** en la sección **Música Descargada** de la biblioteca.
+- **Descargar** — hace que la pista esté disponible sin conexión. Aparece en la cola de transferencias y en la pestaña **Archivos Locales** en la sección **Archivos en esta aplicación** de la biblioteca.
 - **Editar Etiquetas de Audio** — abre el editor de etiquetas integrado para cambiar metadatos de la pista.
 - **Abrir en** — exporta la pista y la abre en otra app.
 - **Mostrar en Carpeta** — revela la carpeta donde está el archivo de audio.
 - **Mostrar en Finder** — para archivos importados desde tu Mac, revela la carpeta en el Mac.
-- **Eliminar de la Lista** — elimina la pista de la lista.
-- **Eliminar del Servicio en la Nube** — elimina la pista de la lista y del servicio en la nube asociado. **Esta acción no se puede deshacer.**
-- **Eliminar de la Biblioteca Musical** — elimina la pista de la biblioteca, dejando el archivo en el almacenamiento intacto.
+- **Eliminar de la lista de reproducción** — elimina la pista de la lista.
+- **Eliminar de almacenamiento en la nube** — elimina la pista de la lista y del servicio en la nube asociado. **Esta acción no se puede deshacer.**
+- **Eliminar de la biblioteca** — elimina la pista de la biblioteca, dejando el archivo en el almacenamiento intacto.
 
 ## Accesibilidad
 
-Flacbox es totalmente accesible con tecnología **VoiceOver**, garantizando que cada componente tenga una etiqueta y descripción bien diseñadas. Cuando VoiceOver está activo, la app traduce la interfaz de usuario al **Modo Texto**, mostrando solo los elementos accesibles y útiles para mejorar la velocidad de navegación y comodidad. También puedes activar el Modo Texto en Ajustes → Accesibilidad → Modo Texto.
+Flacbox es totalmente accesible con tecnología **VoiceOver**, garantizando que cada componente tenga una etiqueta y descripción bien diseñadas. Cuando VoiceOver está activo, la app traduce la interfaz de usuario al **Modo de texto**, mostrando solo los elementos accesibles y útiles para mejorar la velocidad de navegación y comodidad. También puedes activar el Modo Texto en Ajustes → Accesibilidad → Modo Texto.
 
 ### Ajustar la Posición de una Pista en una Lista con VoiceOver
 
 1. Abre una lista de reproducción y toca el botón **Más**.
-2. Selecciona **Cambiar Orden de Canciones**. La vista cambia al modo de edición.
+2. Selecciona **Cambiar el orden de las canciones**. La vista cambia al modo de edición.
 3. Toca el icono del indicador de reordenamiento cerca del título de la pista para darle foco.
 4. **Doble toque** rápido en el indicador de reordenamiento. En el segundo toque, no sueltes el dedo — mantenlo hasta que escuches un sonido que indica que la celda está lista para moverse.
 5. Ahora puedes mover la celda a una nueva posición.

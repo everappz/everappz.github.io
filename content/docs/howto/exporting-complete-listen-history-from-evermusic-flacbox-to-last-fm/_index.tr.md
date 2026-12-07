@@ -20,11 +20,11 @@ Scrobbling, çalmakta olduğunuz şarkının başlığı ve sanatçısı gibi te
 
 Dinleme geçmişinizi ücretsiz bir araç kullanarak Evermusic ve Flacbox uygulamalarından [Last.fm](http://Last.fm)'e yükleyebilirsiniz ve bunu nasıl yapacağınızı size göstereceğiz.
 
-Uygulamanın 'Müzik Kütüphanesi' bölümünü açın ve 'Hızlı erişim' bölümüne kaydırın. 'Sonlar' menü öğesine dokunun.
+Uygulamanın 'Kütüphane' bölümünü açın ve 'Hızlı erişim' bölümüne kaydırın. 'Son Kullanılanlar' menü öğesine dokunun.
 
 ![müzik kütüphanesi ekranı](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-'Sonlar' ekranında sağ üst köşedeki 'Daha fazla' düğmesine dokunarak 'Daha fazla eylem' menüsünü etkinleştirin. 'Şarkı listesini dışa aktar' menü öğesine dokunun.
+'Son Kullanılanlar' ekranında sağ üst köşedeki 'Daha fazla' düğmesine dokunarak 'Daha fazla eylem' menüsünü etkinleştirin. 'Listeyi dışa aktar' menü öğesine dokunun.
 
 ![son çalınanlar ekranı](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

@@ -10,7 +10,7 @@ keywords: ["vizualizare versuri încorporate iPhone", "Evermusic afișare versur
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic pentru iPhone și Mac afișează versuri încorporate, taguri de comentarii și fișiere .lrc externe pentru orice pistă audio. Deschideți playerul, atingeți **Mai multe acțiuni**, apoi selectați **Comentarii** pentru a vizualiza versurile în trei moduri: Comentarii, Versuri încorporate și Fișier LRC.
+**TL;DR:** Evermusic pentru iPhone și Mac afișează versuri încorporate, taguri de comentarii și fișiere .lrc externe pentru orice pistă audio. Deschideți playerul, atingeți **Mai multe acțiuni**, apoi selectați **Versuri** pentru a vizualiza versurile în trei moduri: Comentarii, Versuri încorporate și Fișier LRC.
 
 Descoperiți cum să vizualizați cu ușurință versurile încorporate pentru muzica dvs. pe iPhone sau Mac folosind aplicația **Evermusic**. Fie că este vorba de text, versuri, comentarii sau fișiere LRC, acest ghid vă va arăta pas cu pas cum să accesați și să vă bucurați de versurile melodiilor fără probleme.
 
@@ -25,10 +25,10 @@ Descoperiți cum să vizualizați cu ușurință versurile încorporate pentru m
 3. Atingeți butonul **Mai multe acțiuni** din colțul din dreapta sus.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Selectați elementul de meniu **Comentarii**.  
+4. Selectați elementul de meniu **Versuri**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Pe ecranul **Comentarii pistă**, glisați pentru a comuta între trei moduri de afișare:
+5. Pe ecranul **Versuri**, glisați pentru a comuta între trei moduri de afișare:
    - **Comentarii**
    - **Versuri încorporate**
    - **Fișier LRC**
@@ -48,17 +48,17 @@ Descoperiți cum să vizualizați cu ușurință versurile încorporate pentru m
 
 ## Activarea accesului rapid la comentarii din playerul audio
 
-Puteți comuta între vizualizările **Copertă**, **Coadă** și **Comentarii** folosind comutatorul de vizualizare de pe ecranul playerului audio.
+Puteți comuta între vizualizările **Copertă**, **Coadă** și **Versuri** folosind comutatorul de vizualizare de pe ecranul playerului audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Mergeți la **Setări > Player audio > Personalizare**
-2. Derulați la **Butoane pe ecranul principal**
-3. Activați elementul de meniu **Comentarii**
+2. Derulați la **Acțiuni pe ecranul principal**
+3. Activați elementul de meniu **Versuri**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Reveniți la playerul principal și atingeți **butonul de coadă audio** de mai multe ori pentru a parcurge vizualizările și a ajunge la ecranul **Comentarii**.
+Reveniți la playerul principal și atingeți **butonul de coadă audio** de mai multe ori pentru a parcurge vizualizările și a ajunge la ecranul **Versuri**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Vizualizarea versurilor încorporate, comentariilor sau fișierelor `.lrc` sincr
 ## Întrebări frecvente
 
 {{% ls-details title="Cum vizualizez versurile încorporate pe iPhone-ul meu?" closed="true" %}}
-Deschideți Evermusic, redați o melodie, atingeți Mai multe acțiuni în playerul pe ecran complet și selectați Comentarii. Glisați la fila Versuri încorporate pentru a vedea versurile stocate în tagurile fișierului audio.
+Deschideți Evermusic, redați o melodie, atingeți Mai multe acțiuni în playerul pe ecran complet și selectați Versuri. Glisați la fila Versuri încorporate pentru a vedea versurile stocate în tagurile fișierului audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Ce este un fișier LRC și cum funcționează?" closed="true" %}}

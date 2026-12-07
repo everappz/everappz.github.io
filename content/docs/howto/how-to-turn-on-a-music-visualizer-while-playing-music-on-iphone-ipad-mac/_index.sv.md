@@ -1,7 +1,7 @@
 ---
 title: "Så slår du på en musikvisualiserare medan du spelar musik på iPhone, iPad och Mac"
 date: 2026-07-24
-description: "En komplett guide till att använda en musikvisualiserare medan du spelar musik på iPhone, iPad och Mac. Lär dig hur du slår på den i Evermusic och Flacbox, hur de realtidsbaserade Milkdrop- (projectM-) visualerna reagerar på din musik, kontrollerna på skärmen, hur du byter förinställningar eller använder Auto-läge, och hur den körs på iOS och macOS med OpenGL och 500 förinställningar."
+description: "En komplett guide till att använda en musikvisualiserare medan du spelar musik på iPhone, iPad och Mac. Lär dig hur du slår på den i Evermusic och Flacbox, hur de realtidsbaserade Milkdrop- (projectM-) visualerna reagerar på din musik, kontrollerna på skärmen, hur du byter förinställningar eller använder autoläge, och hur den körs på iOS och macOS med OpenGL och 500 förinställningar."
 keywords: ["musikvisualiserare iPhone", "musikvisualiserare iPad", "musikvisualiserare Mac", "visualiserare medan du spelar musik", "hur man slår på musikvisualiserare", "aktivera visualiserare iPhone", "Evermusic visualiserare", "Flacbox visualiserare", "Milkdrop iOS", "projectM iOS", "Milkdrop förinställningar", "ljudvisualiserare-app", "500 visualiserare-förinställningar", "OpenGL musikvisualiserare", "iTunes visualiserare-alternativ", "psykedeliska musikvisualer iPhone", "spektrumvisualiserare iOS", "helskärms musikvisualiserare"]
 tags: ["Evermusic", "Flacbox", "Visualiserare", "Hur man gör", "Milkdrop", "projectM", "OpenGL", "iOS", "macOS", "Förinställningar", "Musikspelare"]
 readingTime: 9
@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Kort svar:** [Evermusic](/products/evermusic) och [Flacbox](/products/flacbox) har båda en musikvisualiserare i helskärm som målar rörliga, färgglada visualer i takt med din musik. Öppna den från spelaren **Spelas nu** (**⋯ Fler åtgärder > Visualisering**) eller från **Inställningar > Visualisering**, välj sedan en förinställning eller **Auto** och tryck på **Starta visualisering**. På visualiserarskärmen trycker du en gång för att visa eller dölja kontrollerna och använder pilarna **Föregående** och **Nästa** för att ändra utseendet. Den använder den välkända **Milkdrop- (projectM-) motorn** med **500 förinställningar**, renderar med **OpenGL** och fungerar på **iPhone, iPad och Mac**. Stegen är desamma i båda apparna. Fullständiga steg finns nedan.
+**Kort svar:** [Evermusic](/products/evermusic) och [Flacbox](/products/flacbox) har båda en musikvisualiserare i helskärm som målar rörliga, färgglada visualer i takt med din musik. Öppna den från spelaren **Spelas nu** (**⋯ Fler åtgärder > Visualisering**) eller från **Inställningar > Visualisering**, välj sedan en förinställning eller **Automatiskt** och tryck på **Starta visualisering**. På visualiserarskärmen trycker du en gång för att visa eller dölja kontrollerna och använder pilarna **Föregående** och **Nästa** för att ändra utseendet. Den använder den välkända **Milkdrop- (projectM-) motorn** med **500 förinställningar**, renderar med **OpenGL** och fungerar på **iPhone, iPad och Mac**. Stegen är desamma i båda apparna. Fullständiga steg finns nedan.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Musikvisualiserare: förinställningen Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,10 +42,10 @@ Hur som helst landar du på **förinställningsväljaren**.
 
 Förinställningsväljaren är en enkel lista där du väljer hur visualiseraren startar:
 
-- **Auto** sitter överst i listan. Välj den för att låta appen blanda igenom förinställningarna på egen hand, med byte till en ny var **30:e sekund** med en mjuk **övertoning**. Detta är det enklaste sättet att njuta av showen utan att röra något.
+- **Automatiskt** sitter överst i listan. Välj den för att låta appen blanda igenom förinställningarna på egen hand, med byte till en ny var **30:e sekund** med en mjuk **övertoning**. Detta är det enklaste sättet att njuta av showen utan att röra något.
 - **Vilken namngiven förinställning som helst** (listan är sorterad efter namn) startar visualiseraren på det exakta utseendet. Förinställningen du använde senast kommer ihåg och markeras, så att den är lätt att hitta igen.
 
-När du har gjort ditt val trycker du på **Starta visualisering** och helskärmsshowen börjar. Som appen uttrycker det: *«Välj en förinställning att börja med, eller använd Auto-läget som blandar igenom förinställningarna och byter var 30:e sekund med en mjuk övertoning.»*
+När du har gjort ditt val trycker du på **Starta visualisering** och helskärmsshowen börjar. Som appen uttrycker det: *«Välj en förinställning för att börja med den, eller använd autoläge som växlar mellan förinställningarna och byter var 30:e sekund med en mjuk övertoning.»*
 
 ## Kontrollerna på visualiserarskärmen
 
@@ -64,7 +64,7 @@ Skärmen **förblir också vaken** medan visualiseraren är på, så den kommer 
 Du har två enkla sätt att ändra utseendet:
 
 1. **För hand.** Tryck på skärmen för att visa kontrollerna, använd sedan pilarna **Föregående** och **Nästa** för att flytta genom förinställningarna en i taget. Titeln och räknaren överst uppdateras allteftersom, och appen kommer ihåg den senaste förinställningen du landade på till nästa gång.
-2. **Automatiskt.** Starta visualiseraren i **Auto**-läge (från förinställningsväljaren). Appen blandar då igenom förinställningarna åt dig, med byte var **30:e sekund** med en mjuk övertoning, så att showen fortsätter att ändras på egen hand.
+2. **Automatiskt.** Starta visualiseraren i autoläge (välj **Automatiskt** i förinställningsväljaren). Appen blandar då igenom förinställningarna åt dig, med byte var **30:e sekund** med en mjuk övertoning, så att showen fortsätter att ändras på egen hand.
 
 ## iPhone, iPad och Mac
 
@@ -78,7 +78,7 @@ Hur som helst reagerar visualerna på exakt det ljud du spelar, oavsett om det �
 ## Tips
 
 - **Tryck en gång för att dölja kontrollerna** för en ren helskärmsbild, tryck sedan igen för att ta tillbaka dem.
-- **Prova Auto-läge** första gången, byt sedan till att välja förinställningar för hand när du hittar stilar du gillar.
+- **Prova autoläge** första gången, byt sedan till att välja förinställningar för hand när du hittar stilar du gillar.
 - **Räknaren (som 429 / 500)** hjälper dig att komma ihåg favoriter, så att du kan bläddra tillbaka till en förinställning du gillade.
 - **Fortsätt spela.** Visualerna följer musiken, så ju mer dynamiskt spåret är, desto mer rör sig scenen.
 - **På Mac**, ändra storlek på visualiserarfönstret för att passa din skärm eller en andra skärm.
@@ -94,7 +94,7 @@ Den använder motorn projectM med öppen källkod, som spelar Milkdrop-liknande 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur många visualiserare-förinställningar finns det?" closed="true" %}}
-500 förinställningar. Var och en är en annan animerad scen, och du kan flytta genom dem med pilarna Nästa och Föregående, eller låta Auto-läget blanda igenom dem åt dig.
+500 förinställningar. Var och en är en annan animerad scen, och du kan flytta genom dem med pilarna Nästa och Föregående, eller låta autoläget blanda igenom dem åt dig.
 {{% /ls-details %}}
 
 {{% ls-details title="Reagerar visualiseraren på musiken?" closed="true" %}}
@@ -102,11 +102,11 @@ Ja. Visualerna svarar på ljudet du spelar i realtid, så att formerna, färgern
 {{% /ls-details %}}
 
 {{% ls-details title="Hur byter jag visualiserare-förinställning?" closed="true" %}}
-Tryck på skärmen en gång för att visa kontrollerna, använd sedan pilarna Föregående och Nästa längst ner för att flytta mellan förinställningar. Namnet och räknaren överst (till exempel 429 / 500) uppdateras när du byter dem. Du kan också starta i Auto-läge för att låta appen byta förinställningar automatiskt.
+Tryck på skärmen en gång för att visa kontrollerna, använd sedan pilarna Föregående och Nästa längst ner för att flytta mellan förinställningar. Namnet och räknaren överst (till exempel 429 / 500) uppdateras när du byter dem. Du kan också starta i autoläge för att låta appen byta förinställningar automatiskt.
 {{% /ls-details %}}
 
-{{% ls-details title="Vad är Auto-läge?" closed="true" %}}
-Auto-läge, som väljs från förinställningsväljaren, blandar igenom förinställningarna på egen hand, med byte till en ny var 30:e sekund med en mjuk övertoning. Det är det enklaste sättet att njuta av showen utan att röra skärmen.
+{{% ls-details title="Vad är autoläge?" closed="true" %}}
+autoläge, som väljs från förinställningsväljaren, blandar igenom förinställningarna på egen hand, med byte till en ny var 30:e sekund med en mjuk övertoning. Det är det enklaste sättet att njuta av showen utan att röra skärmen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur döljer jag kontrollerna på skärmen?" closed="true" %}}

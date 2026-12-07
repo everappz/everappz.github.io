@@ -22,11 +22,11 @@ Scrobbling is a simple way to automatically save basic details like the title an
 
 You can upload your listening history to [Last.fm](http://Last.fm) from Evermusic and Flacbox apps using a free tool, and we'll walk you through how to do this.
 
-Open the 'Music Library' section of the application and scroll to the 'Quick access' section. Tap the 'Recents' menu item.
+Open the 'Library' section of the application and scroll to the 'Quick access' section. Tap the 'Recents' menu item.
 
 ![music library screen](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-On the 'Recents' screen tap the 'More' button in the top right corner to activate the 'More actions' menu. Tap the 'Export songs list' menu item.
+On the 'Recents' screen tap the 'More' button in the top right corner to activate the 'More actions' menu. Tap the 'Export list' menu item.
 
 ![recents screen](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

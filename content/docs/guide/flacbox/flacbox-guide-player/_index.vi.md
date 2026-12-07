@@ -36,16 +36,16 @@ Flacbox phát các định dạng âm thanh phổ biến nhất — cả codec h
 
 ## Điều khiển Phát lại
 
-Ở cuối màn hình trình phát, bạn sẽ thấy các nút Phát, Tạm dừng, Bài tiếp theo và Bài trước. Cũng có các nút tùy chọn như Tiếp 30 giây và Lùi 30 giây mà bạn có thể bật trong cài đặt ứng dụng (tiện cho sách nói). Bạn có thể tua nhanh hoặc tua lại bằng cách nhấn giữ nút Tiếp / Trước. Để chuyển đến một phần cụ thể của bài nhạc, kéo thanh trượt phát lại.
+Ở cuối màn hình trình phát, bạn sẽ thấy các nút Phát, Tạm dừng, Bài tiếp theo và Bài trước. Cũng có các nút tùy chọn như Tua tới và Tua lùi mà bạn có thể bật trong cài đặt ứng dụng (tiện cho sách nói). Bạn có thể tua nhanh hoặc tua lại bằng cách nhấn giữ nút Tiếp / Trước. Để chuyển đến một phần cụ thể của bài nhạc, kéo thanh trượt phát lại.
 
 ## Lặp lại và Ngẫu nhiên
 
 Nhấn nút lặp lại để chuyển đổi giữa các chế độ lặp lại:
 
-- **Lặp lại Tất cả** — lặp lại tất cả các bài nhạc trong hàng đợi.
-- **Lặp lại Một** — chỉ lặp lại bài nhạc hiện tại.
-- **Dừng Lặp lại** — tạm dừng khi bài nhạc hiện tại kết thúc.
-- **Không Lặp lại** — phát hàng đợi một lần mà không lặp lại.
+- **Lặp lại: Tất cả** — lặp lại tất cả các bài nhạc trong hàng đợi.
+- **Lặp lại: Một** — chỉ lặp lại bài nhạc hiện tại.
+- **Lặp lại: Dừng** — tạm dừng khi bài nhạc hiện tại kết thúc.
+- **Lặp lại: Đã vô hiệu hóa** — phát hàng đợi một lần mà không lặp lại.
 
 Sử dụng nút **Ngẫu nhiên** để xáo trộn thứ tự bài nhạc trong hàng đợi.
 
@@ -61,12 +61,12 @@ Mở màn hình Cài đặt Âm thanh bằng cách nhấn biểu tượng âm th
 
 Đối với AirPlay, hãy tìm nút **AirPlay** ở cuối trình phát. Nhấn nó và chọn thiết bị để phát trực tuyến. Flacbox hỗ trợ **AirPlay 2**, vì vậy bạn có thể phát đến nhiều HomePod, Apple TV hoặc loa tương thích AirPlay 2 cùng lúc.
 
-## Bộ Chỉnh Âm
+## Bộ cân bằng âm thanh
 
-Flacbox bao gồm **bộ chỉnh âm 10 dải** với các preset theo phong cách iPod. Nhấn Bộ chỉnh âm trên chế độ xem âm lượng, sau đó bật nó ở góc trên bên phải. Bạn có thể sử dụng các preset như Acoustic và Bass Booster, hoặc điều chỉnh từng dải tần số bằng thanh trượt. Tạo preset của riêng bạn, lưu chúng với bất kỳ tên nào, và tăng âm lượng tổng thể bằng bộ khuếch đại. Chúng tôi có hướng dẫn chi tiết hơn về cách sử dụng bộ chỉnh âm [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox bao gồm **bộ cân bằng 10 dải** với các cài đặt sẵn theo phong cách iPod. Nhấn Bộ cân bằng âm thanh trên chế độ xem âm lượng, sau đó bật nó ở góc trên bên phải. Bạn có thể sử dụng các cài đặt sẵn như Acoustic và Bass Booster, hoặc điều chỉnh từng dải tần số bằng thanh trượt. Tạo cài đặt sẵn của riêng bạn, lưu chúng với bất kỳ tên nào, và tăng âm lượng tổng thể bằng bộ khuếch đại. Chúng tôi có hướng dẫn chi tiết hơn về cách sử dụng bộ cân bằng [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Bộ Chỉnh Âm Trình phát Âm thanh Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Bộ cân bằng Trình phát Âm thanh Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Thanh Công cụ Chế độ Trình phát
@@ -74,8 +74,8 @@ Flacbox bao gồm **bộ chỉnh âm 10 dải** với các preset theo phong cá
 Đối với một số kiểu trình phát, có một thanh công cụ chuyên dụng ở đầu trình phát toàn màn hình. Thanh công cụ này chứa ba nút hữu ích:
 
 - **Tìm kiếm** — nhanh chóng tìm một bài nhạc cụ thể trong hàng đợi trình phát.
-- **Điều khiển Tốc độ Phát lại** — điều chỉnh tốc độ phát lại từ 0,02× đến 3,00×. Hoàn hảo cho sách nói, podcast và bài giảng. Nhấn Bình thường để trở về tốc độ mặc định.
-- **Dấu trang Âm thanh** — tạo nhiều dấu trang cho mỗi bài nhạc. Chúng tôi có hướng dẫn đầy đủ về cách sử dụng dấu trang [tại đây](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Tốc độ** — điều chỉnh tốc độ phát lại từ 0,02× đến 3,00×. Hoàn hảo cho sách nói, podcast và bài giảng. Nhấn Bình thường để trở về tốc độ mặc định.
+- **Dấu trang** — tạo nhiều dấu trang cho mỗi bài nhạc. Chúng tôi có hướng dẫn đầy đủ về cách sử dụng dấu trang [tại đây](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Hàng đợi Trình phát
 
@@ -92,10 +92,10 @@ Flacbox bao gồm **bộ chỉnh âm 10 dải** với các preset theo phong cá
 1. Mở **Cài đặt**.
 2. Vào **Trình phát Âm thanh**.
 3. Chọn **Cá nhân hóa**.
-4. Nhấn **Các nút trên màn hình chính**.
-5. Bật **Bình luận**.
+4. Nhấn **Hành động trên màn hình chính**.
+5. Bật **Lời bài hát**.
 
-Sau đó, nhấn nút hàng đợi trình phát ở cuối màn hình nhiều lần để chuyển từ chế độ xem artwork / hàng đợi sang chế độ xem bình luận. Trên màn hình Bình luận, vuốt phải để chuyển đổi giữa **Bình luận**, **Lời bài hát Nhúng** và **File LRC**. Hướng dẫn đầy đủ có sẵn [tại đây](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+Sau đó, nhấn nút hàng đợi trình phát ở cuối màn hình nhiều lần để chuyển từ chế độ xem artwork / hàng đợi sang chế độ xem bình luận. Trên màn hình Nhận xét, vuốt phải để chuyển đổi giữa **Nhận xét**, **Lời bài hát Nhúng** và **File LRC**. Hướng dẫn đầy đủ có sẵn [tại đây](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình Lời bài hát và Bình luận Flacbox" image="/docs/guide/flacbox/img/lyrics-screen.webp" >}}
@@ -107,16 +107,16 @@ Mỗi bài nhạc trong hàng đợi trình phát âm thanh có menu với nhi�
 
 - **Phát Tiếp theo** — thêm bài nhạc vào đầu hàng đợi trình phát.
 - **Thêm vào Danh sách phát** — đưa bài nhạc vào danh sách phát, với tùy chọn tạo mới.
-- **Thêm vào Yêu thích** — đánh dấu bài nhạc là yêu thích để truy cập nhanh.
-- **Tải xuống** — lưu bài nhạc vào file cục bộ, xuất hiện trong tab **File cục bộ** và phần **Nhạc Ngoại tuyến**.
+- **Thêm vào danh sách yêu thích** — đánh dấu bài nhạc là yêu thích để truy cập nhanh.
+- **Tải xuống** — lưu bài nhạc vào file cục bộ, xuất hiện trong tab **Tệp cục bộ** và phần **Tệp trong ứng dụng này**.
 - **Chỉnh sửa Thẻ Âm thanh** — mở trình chỉnh sửa thẻ âm thanh tích hợp để sửa siêu dữ liệu còn thiếu, sửa đổi bài nhạc trên bộ nhớ của bạn.
 - **Hiển thị trong Thư mục** — hiển thị thư mục nơi file âm thanh được lưu.
 - **Hiển thị trong Finder** — đối với các file được nhập từ Mac, điều này hiển thị thư mục nơi file âm thanh nằm trên Mac của bạn.
 - **Mở Trong** — xuất file âm thanh sang ứng dụng khác.
 - **Xóa khỏi Hàng đợi** — xóa bài nhạc đã chọn khỏi hàng đợi trình phát âm thanh.
-- **Xóa khỏi Dịch vụ Đám mây** — xóa bài nhạc khỏi cả thư viện nhạc và lưu trữ đám mây. **Hành động này không thể hoàn tác.**
-- **Xóa khỏi File Cục bộ** — xóa bài nhạc khỏi cả thư viện nhạc và lưu trữ cục bộ. **Hành động này không thể hoàn tác.**
-- **Xóa khỏi Thư viện Nhạc** — xóa bài nhạc khỏi thư viện nhạc, trong khi giữ file trong bộ nhớ.
+- **Xóa khỏi bộ nhớ đám mây** — xóa bài nhạc khỏi cả thư viện nhạc và lưu trữ đám mây. **Hành động này không thể hoàn tác.**
+- **Xóa khỏi tệp cục bộ** — xóa bài nhạc khỏi cả thư viện nhạc và lưu trữ cục bộ. **Hành động này không thể hoàn tác.**
+- **Xóa khỏi thư viện** — xóa bài nhạc khỏi thư viện nhạc, trong khi giữ file trong bộ nhớ.
 
 Các tùy chọn tương tự có sẵn cho mục đang phát trong hàng đợi trình phát âm thanh, mà bạn có thể truy cập bằng cách nhấn biểu tượng **Thêm Hành động** gần tiêu đề bài nhạc.
 
@@ -128,15 +128,15 @@ Các tùy chọn tương tự có sẵn cho mục đang phát trong hàng đợi
 
 Nhấn nút **Thêm Hành động** "..." ở bên trái tiêu đề bài nhạc đang phát để xem các hành động bổ sung.
 
-- **Tiếp tục Phát** — tiếp tục từ nơi bạn dừng lại, bao gồm hàng đợi và vị trí phát lại. Đặc biệt hữu ích cho sách nói. Được kích hoạt trong cài đặt ứng dụng.
+- **Tiếp tục phát lại** — tiếp tục từ nơi bạn dừng lại, bao gồm hàng đợi và vị trí phát lại. Đặc biệt hữu ích cho sách nói. Được kích hoạt trong cài đặt ứng dụng.
 - **Tìm kiếm** — nhanh chóng tìm một bài nhạc cụ thể trong hàng đợi trình phát âm thanh.
 - **Dấu trang** — xem danh sách các dấu trang âm thanh đã tạo.
-- **Bình luận** — xem bình luận bài nhạc và lời bài hát nhúng, cũng như file LRC. Hướng dẫn đầy đủ [tại đây](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Lời bài hát** — xem bình luận bài nhạc và lời bài hát nhúng, cũng như file LRC. Hướng dẫn đầy đủ [tại đây](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Tốc độ** — điều chỉnh tốc độ phát lại theo ý thích.
 - **Gần đây** — truy cập danh sách các bài nhạc đã phát gần đây.
 - **Yêu thích** — xem bộ sưu tập các bài nhạc yêu thích.
-- **Bộ Chỉnh Âm** — kích hoạt bộ chỉnh âm.
-- **Hẹn giờ Tắt** — đặt hẹn giờ để dừng phát lại sau một khoảng thời gian nhất định. Tuyệt vời cho những lúc bạn muốn chìm vào giấc ngủ với nhạc.
+- **Bộ cân bằng âm thanh** — kích hoạt bộ cân bằng âm thanh.
+- **Hẹn giờ ngủ** — đặt hẹn giờ để dừng phát lại sau một khoảng thời gian nhất định. Tuyệt vời cho những lúc bạn muốn chìm vào giấc ngủ với nhạc.
 - **Lưu Hàng đợi vào Danh sách phát** — lưu hàng đợi trình phát âm thanh hiện tại dưới dạng danh sách phát mới.
 - **Xóa Hàng đợi** — xóa hàng đợi trình phát và dừng phát lại.
 - **Cài đặt** — truy cập cài đặt trình phát âm thanh.
@@ -170,7 +170,7 @@ Trên màn hình trình phát, nhấn ba chấm để truy cập Gần đây và
 
 ## Apple CarPlay (iPhone)
 
-Kết nối iPhone với xe qua USB hoặc Apple CarPlay không dây và Flacbox xuất hiện trên màn hình chính CarPlay, sẵn sàng phát nhạc an toàn khi lái xe. Giao diện CarPlay bao gồm các tab riêng cho Thư viện, Kết nối, File cục bộ và Cài đặt, với các điều khiển phát lại, ngẫu nhiên, lặp lại, quản lý hàng đợi và bộ chỉnh âm đều có sẵn mà không cần cầm điện thoại. Cấu hình thêm trải nghiệm CarPlay trong Cài đặt → CarPlay — tùy chọn sắp xếp, phân trang, màu gradient biểu tượng menu, có tải hình ảnh không, và tùy chọn tự động tạm dừng khi CarPlay kết nối.
+Kết nối iPhone với xe qua USB hoặc Apple CarPlay không dây và Flacbox xuất hiện trên màn hình chính CarPlay, sẵn sàng phát nhạc an toàn khi lái xe. Giao diện CarPlay bao gồm các tab riêng cho Thư viện, Kết nối, File cục bộ và Cài đặt, với các điều khiển phát lại, ngẫu nhiên, lặp lại, quản lý hàng đợi và bộ cân bằng đều có sẵn mà không cần cầm điện thoại. Cấu hình thêm trải nghiệm CarPlay trong Cài đặt → CarPlay — tùy chọn sắp xếp, phân trang, bảng phối màu, có tải hình ảnh không, và tùy chọn tự động tạm dừng khi CarPlay kết nối.
 
 [Đọc hướng dẫn CarPlay đầy đủ](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -180,11 +180,11 @@ Kết nối iPhone với xe qua USB hoặc Apple CarPlay không dây và Flacbox
 
 ## Widget Màn hình chính (iPhone & iPad)
 
-Flacbox hỗ trợ widget Màn hình chính và Màn hình khóa iOS để bạn có thể xem và điều khiển phát lại ngay. Đảm bảo Widget được bật trong Cài đặt → Widget → Bật Widget, sau đó nhấn giữ Màn hình chính hoặc Màn hình khóa, nhấn **+**, tìm kiếm **Flacbox** và thêm widget. Widget tự động cập nhật trong quá trình phát để hiển thị artwork, tiêu đề và nghệ sĩ của bài đang phát.
+Flacbox hỗ trợ widget Màn hình chính và Màn hình khóa iOS để bạn có thể xem và điều khiển phát lại ngay. Đảm bảo Tiện ích được bật trong Cài đặt → Tiện ích → Bật tiện ích, sau đó nhấn giữ Màn hình chính hoặc Màn hình khóa, nhấn **+**, tìm kiếm **Flacbox** và thêm widget. Widget tự động cập nhật trong quá trình phát để hiển thị artwork, tiêu đề và nghệ sĩ của bài đang phát.
 
 ## Cửa sổ Mini Player (Chỉ dành cho Mac)
 
-Người dùng Mac có thể sử dụng mini player nhỏ gọn luôn hiển thị trên cùng. Di chuyển con trỏ đến cạnh dưới bên phải của cửa sổ Flacbox, thu nhỏ xuống kích thước nhỏ nhất, và nhấn nút thu gọn. Giữ nó trên cùng của mọi cửa sổ khác bằng cách chọn Cửa sổ → Hiển thị Cửa sổ Luôn trên Cùng trong thanh menu — hoàn hảo để giữ điều khiển nhạc luôn hiển thị khi bạn làm việc trong ứng dụng khác.
+Người dùng Mac có thể sử dụng mini player nhỏ gọn luôn hiển thị trên cùng. Di chuyển con trỏ đến cạnh dưới bên phải của cửa sổ Flacbox, thu nhỏ xuống kích thước nhỏ nhất, và nhấn nút thu gọn. Giữ nó trên cùng của mọi cửa sổ khác bằng cách chọn Cửa sổ → Luôn hiển thị cửa sổ ở trên cùng trong thanh menu — hoàn hảo để giữ điều khiển nhạc luôn hiển thị khi bạn làm việc trong ứng dụng khác.
 
 ## Phím tắt Bàn phím (Chỉ dành cho Mac)
 
@@ -198,23 +198,24 @@ Người dùng Mac có thể sử dụng mini player nhỏ gọn luôn hiển th
 
 Những cài đặt này bao gồm các khía cạnh cơ bản của trình phát âm thanh, bao gồm hàng đợi phát lại, đầu ra âm thanh và lưu trạng thái trình phát.
 
-- **Chế độ Lặp lại** — chọn cách trình phát âm thanh hoạt động khi bài nhạc kết thúc:
-  - **Lặp lại Tất cả** — phát lại tất cả bài nhạc trong hàng đợi.
-  - **Lặp lại Một** — chỉ lặp lại bài nhạc hiện tại.
-  - **Dừng Lặp lại** — tạm dừng phát lại khi bài nhạc hiện tại kết thúc.
-  - **Không Lặp lại** — cho phép hàng đợi phát qua mà không lặp lại.
-- **Chế độ Ngẫu nhiên** — xáo trộn thứ tự bài nhạc trong hàng đợi. Bạn có thể tắt hoặc bật **Ngẫu nhiên**.
-- **Codec Âm thanh** — chọn bộ máy âm thanh dùng cho phát lại:
-  - **Codec Hệ thống + FFmpeg** — ưu tiên codec âm thanh của hệ thống khi có thể, tăng cường khả năng tương thích và ổn định. Chỉnh sửa cao độ và điều chỉnh tốc độ lấy mẫu đầu ra âm thanh có thể bị giới hạn trong chế độ này.
-  - **FFmpeg** — buộc dùng codec FFmpeg cho tất cả file âm thanh, cho phép bạn tinh chỉnh chỉnh sửa cao độ và tốc độ lấy mẫu đầu ra âm thanh.
-- **Tốc độ Lấy mẫu Đầu ra Âm thanh** — điều chỉnh tốc độ lấy mẫu đầu ra âm thanh để tối ưu hóa chất lượng âm thanh, đặc biệt hữu ích với DAC ngoài. Các giá trị có sẵn: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** và **96 kHz**.
+- **Lặp lại** — chọn cách trình phát âm thanh hoạt động khi bài nhạc kết thúc:
+  - **Tất cả** — phát lại tất cả bài nhạc trong hàng đợi.
+  - **Một** — chỉ lặp lại bài nhạc hiện tại.
+  - **Dừng** — tạm dừng phát lại khi bài nhạc hiện tại kết thúc.
+  - **Đã vô hiệu hóa** — cho phép hàng đợi phát qua mà không lặp lại.
+- **Xáo trộn** — xáo trộn thứ tự bài nhạc trong hàng đợi. Bật công tắc (**Đã kích hoạt**) hoặc tắt (**Đã vô hiệu hóa**).
+- **Bộ máy phát lại** — chọn bộ máy âm thanh dùng cho phát lại:
+  - **Tiêu chuẩn** — dùng bộ giải mã tích hợp của hệ thống (AVPlayer) với tăng tốc phần cứng và tiêu thụ pin thấp hơn. Chỉnh sửa cao độ và điều chỉnh tần số mẫu đầu ra âm thanh không khả dụng với bộ máy này.
+  - **Phổ quát** — dùng FFmpeg để hỗ trợ nhiều định dạng đa phương tiện, cho phép bạn tinh chỉnh chỉnh sửa cao độ và tần số mẫu đầu ra âm thanh.
+  - **Hiệu ứng âm thanh** — dùng bộ máy BASS™, bổ sung hiệu ứng âm thanh, xử lý tín hiệu số, chỉnh sửa cao độ và các cài đặt phát lại nâng cao.
+- **Tần số mẫu đầu ra âm thanh** — điều chỉnh tần số mẫu đầu ra âm thanh để tối ưu hóa chất lượng âm thanh, đặc biệt hữu ích với DAC ngoài. Các giá trị có sẵn: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** và **384 kHz**.
 - **Số Kênh Đầu ra Âm thanh** — đối với hệ thống âm thanh đa kênh với DAC ngoài, chỉ định số kênh: **Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround** và **SDDS**.
 - **Thời gian Đệm IO Đầu ra Âm thanh** — cấu hình thời gian đệm đầu vào / đầu ra cho phát lại âm thanh. Giá trị điển hình để giảm thiểu độ trễ khi phát âm thanh độ phân giải cao là khoảng **5 mili giây (0,005 giây)**. Kích thước đệm chấp nhận được phụ thuộc vào phần cứng và phần mềm của bạn, vì vậy hãy thử các khoảng thời gian khác nhau trên thiết bị mục tiêu và chọn cái cân bằng tốt nhất giữa độ trễ thấp và phát lại không bị ngắt.
 - **Chế độ Đầu ra Âm thanh (chỉ iOS)** — cấu hình chế độ đầu ra âm thanh hỗn hợp để âm thanh từ Flacbox kết hợp với các ứng dụng khác. Hướng dẫn chi tiết [tại đây](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
-- **Lưu Vị trí Phát lại** — đảm bảo ứng dụng lưu và khôi phục vị trí phát lại cho các bài nhạc trong thư viện nhạc.
-- **Lưu Trạng thái Trình phát Âm thanh** — lưu trạng thái trình phát âm thanh trước khi bạn đóng ứng dụng. Để tiếp tục phát lại, nhấn **Tiếp tục Phát** ở đầu bất kỳ thư mục, album, nghệ sĩ hoặc thể loại nào khi bạn mở lại ứng dụng. Bạn cũng có thể khôi phục phát lại cho các file riêng lẻ bằng cách nhấn vào bài nhạc cụ thể.
+- **Lưu vị trí phát lại** — đảm bảo ứng dụng lưu và khôi phục vị trí phát lại cho các bài nhạc trong thư viện nhạc.
+- **Lưu hàng đợi phát lại** — lưu hàng đợi phát lại của bạn trước khi bạn đóng ứng dụng. Để tiếp tục phát lại, nhấn **Tiếp tục phát lại** ở đầu bất kỳ thư mục, album, nghệ sĩ hoặc thể loại nào khi bạn mở lại ứng dụng. Bạn cũng có thể khôi phục phát lại cho các file riêng lẻ bằng cách nhấn vào bài nhạc cụ thể.
 
-Sau khi bật cả **Lưu Vị trí Phát lại** và **Lưu Trạng thái Trình phát Âm thanh**, mở bất kỳ thư mục, album, nghệ sĩ hoặc thể loại nào và bạn sẽ thấy nút **Tiếp tục Phát** ở đầu màn hình cùng với bài nhạc và vị trí được lưu cuối cùng. Nhấn nó để tiếp tục ngay nơi bạn dừng lại.
+Sau khi bật cả **Lưu vị trí phát lại** và **Lưu hàng đợi phát lại**, mở bất kỳ thư mục, album, nghệ sĩ hoặc thể loại nào và bạn sẽ thấy nút **Tiếp tục phát lại** ở đầu màn hình cùng với bài nhạc và vị trí được lưu cuối cùng. Nhấn nó để tiếp tục ngay nơi bạn dừng lại.
 
 ### Cá nhân hóa
 
@@ -223,9 +224,9 @@ Cá nhân hóa cho phép bạn tùy chỉnh giao diện màn hình trình phát 
 - **Kiểu Màn hình Trình phát Âm thanh** — cấu hình vị trí các phần tử trên màn hình trình phát âm thanh.
 - **Kiểu Cuộn Ảnh bìa Album** — cấu hình kiểu cuộn ưa thích cho ảnh bìa album.
 - **Phần tử Bổ sung** — bật thêm các phần tử trên màn hình trình phát âm thanh. **Thông tin Định dạng Âm thanh** hiển thị thông tin âm thanh của bài đang phát phía trên artwork; **Thanh trượt Âm lượng** hiển thị thanh trượt đầu ra âm thanh bên dưới các điều khiển phát lại.
-- **Hành động Màn hình Chính** — cấu hình nút nào sẽ hiển thị trên màn hình trình phát âm thanh chính theo mặc định: **Chế độ Lặp lại và Ngẫu nhiên, Bài tiếp theo và Bài trước, Bỏ qua Thời gian, Hẹn giờ Tắt, Google Chromecast, AirPlay và Bluetooth, Bộ Chỉnh Âm, Tìm kiếm, Dấu trang, Tốc độ, Thêm Dấu trang, Thêm vào Yêu thích, Bình luận** và nhiều hơn nữa.
-- **Điều khiển Phát lại trên Màn hình Khóa** — chọn điều khiển nào xuất hiện trên màn hình khóa. Các giá trị có thể: **Bỏ qua Thời gian, Thêm Dấu trang, Thêm vào Yêu thích**.
-- **Nút Bỏ qua Thời gian** — chọn khoảng thời gian cho các nút **Bỏ qua Thời gian**.
+- **Hành động trên màn hình chính** — cấu hình nút nào sẽ hiển thị trên màn hình trình phát âm thanh chính theo mặc định: **Chế độ Lặp lại và Xáo trộn, Bản nhạc tiếp theo, Bản nhạc trước, Tua lùi, Tua tới, Hẹn giờ ngủ, Google Chromecast, AirPlay và Bluetooth, Bộ cân bằng âm thanh, Tìm kiếm, Dấu trang, Lời bài hát, Tốc độ, Thêm Dấu trang, Thêm vào danh sách yêu thích,** và nhiều hơn nữa.
+- **Điều khiển Phát lại trên Màn hình Khóa** — chọn điều khiển nào xuất hiện trên màn hình khóa. Các giá trị có thể: **Tua lùi, Tua tới, Thêm Dấu trang, Thêm vào danh sách yêu thích**.
+- **Tua tới** / **Tua lùi** — chọn khoảng thời gian cho từng nút tua.
 
 ### Tải File
 
@@ -234,9 +235,9 @@ Trong quá trình tải file, bạn có thể thay đổi loại mạng dùng đ
 - **Thời gian Tải trước** — đặt khoảng thời gian đệm. Tăng nếu bạn có kết nối mạng kém.
 - **Sử dụng URL Trực tiếp** — khi được bật, URL trực tiếp được dùng để tải bài nhạc nếu máy chủ hỗ trợ. Điều này có thể tăng tốc tải bài nhạc nhưng có thể ảnh hưởng đến độ ổn định phát lại.
 
-### Bộ Chỉnh Âm
+### Bộ cân bằng âm thanh
 
-Tùy chỉnh cài đặt bộ chỉnh âm. Bạn có thể đọc thêm về cấu hình bộ chỉnh âm [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Tùy chỉnh cài đặt bộ cân bằng. Bạn có thể đọc thêm về cấu hình bộ cân bằng [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Tốc độ Phát lại
 
@@ -248,7 +249,7 @@ Tùy chỉnh cài đặt bộ chỉnh âm. Bạn có thể đọc thêm về c�
 
 ### Chỉnh sửa Cao độ
 
-Thay đổi cài đặt chỉnh sửa cao độ bằng các giá trị được xác định trước. Bạn cũng có thể chuyển đổi giữa các giá trị được xác định trước và chế độ chính xác bằng cách nhấn nút ở góc trên bên phải. Chỉnh sửa cao độ có sẵn trong đường dẫn codec FFmpeg, với phạm vi từ **-1000 đến +1000**.
+Thay đổi cài đặt chỉnh sửa cao độ bằng các giá trị được xác định trước. Bạn cũng có thể chuyển đổi giữa các giá trị được xác định trước và chế độ chính xác bằng cách nhấn nút ở góc trên bên phải. Chỉnh sửa cao độ có sẵn với các bộ máy phát lại **Phổ quát** và **Hiệu ứng âm thanh**, với phạm vi từ **-1000 đến +1000**.
 
 ### Bộ nhớ đệm Phát lại
 
@@ -260,7 +261,7 @@ Kích hoạt hẹn giờ để tự động dừng phát lại sau một khoản
 
 ## Khả năng Tiếp cận
 
-Flacbox hoàn toàn tiếp cận được với **VoiceOver**. Mọi thành phần đều có nhãn và mô tả được thiết kế tốt. Khi VoiceOver hoạt động, ứng dụng chuyển sang **Chế độ Văn bản** để chỉ hiển thị các phần tử có ý nghĩa — cải thiện tốc độ điều hướng và sự rõ ràng. Bạn cũng có thể kích hoạt Chế độ Văn bản trong **Cài đặt → Khả năng tiếp cận → Chế độ Văn bản**.
+Flacbox hoàn toàn tiếp cận được với **VoiceOver**. Mọi thành phần đều có nhãn và mô tả được thiết kế tốt. Khi VoiceOver hoạt động, ứng dụng chuyển sang **Chế độ Văn bản** để chỉ hiển thị các phần tử có ý nghĩa — cải thiện tốc độ điều hướng và sự rõ ràng. Bạn cũng có thể kích hoạt Chế độ Văn bản trong **Cài đặt → Trợ năng → Chế độ văn bản**.
 
 ### Điều chỉnh Thanh trượt với VoiceOver
 

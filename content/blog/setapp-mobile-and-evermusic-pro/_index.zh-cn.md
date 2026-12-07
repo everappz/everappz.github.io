@@ -16,7 +16,7 @@ authors:
 
 ![](/blog/setapp-mobile-and-evermusic-pro/21260c_766c4fbc81e6433cb8fc21b9c2862ce0~mv2.png)
 
-**摘要：** Evermusic Pro 通过 Setapp Mobile 提供，为您提供功能齐全的 iPhone 和 iPad 云音乐播放器，无需额外费用。从 Google Drive、Dropbox、OneDrive、NAS 等流式播放。下载以离线收听。使用 10 段均衡器微调音频。全部包含在一个 Setapp 订阅中。
+**摘要：** Evermusic Pro 通过 Setapp Mobile 提供，为你提供功能齐全的 iPhone 和 iPad 云音乐播放器，无需额外费用。从 Google Drive、Dropbox、OneDrive、NAS 等流式播放。下载以离线收听。使用 10 段均衡器微调音频。全部包含在一个 Setapp 订阅中。
 
 ## 什么是 Setapp Mobile？
 
@@ -45,7 +45,7 @@ Evermusic Pro 包含在 Setapp Mobile 订阅中。无隐藏费用即可获得完
 下载专辑、艺术家或播放列表供离线使用。
 
 ### 发烧级播放
-内置 10 段均衡器和低音增强器让您调整音频输出。
+内置 10 段均衡器和低音增强器让你调整音频输出。
 
 ### NAS 和网络存储访问
 连接 **NAS、SMB** 和 **WebDAV 服务器** 远程流式播放。
@@ -56,7 +56,7 @@ Evermusic Pro 包含在 Setapp Mobile 订阅中。无隐藏费用即可获得完
 - **一站式音乐中心**：跨云服务和设备流式播放、下载和组织音乐
 - **专业音频功能**：完整格式支持、EQ 调谐、标签编辑和网络存储访问
 
-准备试用了吗？通过 Setapp Mobile 获取 Evermusic Pro，立即开始流式播放您的云音乐库。
+准备试用了吗？通过 Setapp Mobile 获取 Evermusic Pro，立即开始流式播放你的云音乐库。
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile" title="通过 Setapp Mobile 下载 Evermusic Pro" icon="download" >}}
@@ -73,7 +73,7 @@ Evermusic Pro 连接 Google Drive、Dropbox、OneDrive、iCloud、Box、MEGA、Y
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用 Evermusic Pro 离线听吗？" closed="true" %}}
-可以。您可以下载单曲、专辑、艺术家或整个播放列表进行离线播放。
+可以。你可以下载单曲、专辑、艺术家或整个播放列表进行离线播放。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic Pro 播放哪些音频格式？" closed="true" %}}

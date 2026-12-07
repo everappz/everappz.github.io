@@ -63,7 +63,7 @@ Sovellus tarjoaa **kertaluonteisen elinikäisen sovelluksen sisäisen oston** ja
 
 Elinikäiset ostot ja tilaukset **jaetaan iOS:n ja Macin välillä** käyttäen iCloudia tietojen synkronointiin. Jos sinulla on jo Premium-versio iOS-laitteellasi, varmista, että sinulla on asennettuna uusin versio ja että iCloud on käytössä. Käynnistä sovellus iOS:ssä ja odota noin minuutti, että ostotietosi ladataan iCloudiin, sitten käynnistä Mac-versio samalla Apple ID:llä kirjautuneena — Premium aktivoituu automaattisesti.<br><br>
 
-Jos aktivointi ei tapahdu automaattisesti, avaa **Asetukset → Ostot → Palauta ostot** hakeaksesi ostotiedot manuaalisesti App Storesta.<br><br>
+Jos aktivointi ei tapahdu automaattisesti, avaa **Asetukset → Ostokset → Palauta ostokset** hakeaksesi ostotiedot manuaalisesti App Storesta.<br><br>
 
 [Lue lisää](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/)
 {{% /ls-details %}}
@@ -111,7 +111,7 @@ Jos mietit myös **punaisen kuvakkeen Evermusic Pro** -sovellusta, katso seuraav
 **Tärkeimmät erot:**<br>
 - **Mac-yhteensopivuus.** Sininen Mac-sovellus on Universal ja toimii sekä **Apple Siliconilla että Intel Mac -tietokoneilla**. Punainen sovellus on **vain Apple Silicon (M1, M2, M3, M4, M5 ja uudemmat)** — ei Intel Mac -tukea.<br>
 - **Hinta.** Koska Evermusic Pro (punainen) ohittaa Intel Mac -version, sen App Store -hinta on **hieman alhaisempi** kuin sinisen sovelluksen vastaava Premium-sovelluksen sisäinen osto.<br>
-- **Yksityisyys / analytiikka.** Evermusic Pro (punainen) **ei kerää lainkaan käyttäjädiagnostiikkaa tai analytiikkaa** — analytiikka on kokonaan poistettu käytöstä versiossa ilman opt-in-vaihtoehtoa. Sininen Evermusic Free käyttää analytiikan vakioasetuksia, jotka voit poistaa käytöstä milloin tahansa **Asetukset → Analytiikka ja tietojen kerääminen** -kohdasta.<br>
+- **Yksityisyys / analytiikka.** Evermusic Pro (punainen) **ei kerää lainkaan käyttäjädiagnostiikkaa tai analytiikkaa** — analytiikka on kokonaan poistettu käytöstä versiossa ilman opt-in-vaihtoehtoa. Sininen Evermusic Free käyttää analytiikan vakioasetuksia, jotka voit poistaa käytöstä milloin tahansa **Asetukset → Analytiikka ja tietojen keruu** -kohdasta.<br>
 - **Sovellustenvälinen osto.** Pakettitunnisteet eroavat sinisen ja punaisen välillä, joten sinisessä sovelluksessa aktivoitu Premium-osto **ei avaa punaista sovellusta ilmaiseksi**, ja päinvastoin. Ostosesynkronointi toimii **saman värin sisällä** — sininen iOS ↔ sininen Mac iCloudin kautta tai punainen automaattisesti kaikilla tuetuilla laitteilla.<br><br>
 
 **Kumman pitäisi valita?**<br>
@@ -128,7 +128,7 @@ Jos käytät jo sinistä sovellusta aktivoituna Premiumina, **punaista sovellust
 
 Kun syötät käyttäjätunnuksesi ja salasanasi, sovellus näyttää sinulle **pilvipalvelun itse tarjoaman virallisen valtuutussivun**, ja koko valtuutusprosessi tapahtuu Evermusicin ulkopuolella. Pilvitarjoaja lähettää sitten **autentikoinnin tokenin** takaisin sovellukselle onnistuneen valtuutuksen jälkeen, ja tätä tokenia käytetään kaikissa myöhemmissä API-kutsuissa — Evermusic ei koskaan näe todellisia tunnistetietojasi.<br><br>
 
-Autentikoinnin token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikuttaa pilvitallennustilan kanssa puolestasi. Token tallennetaan laitteellesi **Applen turvalliseen järjestelmätallennustilaan (Keychain)**, joka on salattu levossa ja suojattu laitteesi tunnuskoodilla tai biometrisellä lukolla. Voit ladata tiedostoja mistä tahansa yhdistetystä pilvipalvelusta laitteellesi; nämä tiedostot sijoitetaan sovelluksen **Documents**-hakemistoon, jossa voit hallita tai poistaa niitä milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br><br>
+Autentikoinnin token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikuttaa pilvitallennustilan kanssa puolestasi. Token tallennetaan laitteellesi **Applen turvalliseen järjestelmätallennustilaan (Keychain)**, joka on salattu levossa ja suojattu laitteesi tunnuskoodilla tai biometrisellä lukolla. Voit ladata tiedostoja mistä tahansa yhdistetystä pilvipalvelusta laitteellesi; nämä tiedostot sijoitetaan sovelluksen **Asiakirjat**-hakemistoon, jossa voit hallita tai poistaa niitä milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br><br>
 
 Sovellus **ei jaa mitään tietoja** yhdistettyjen pilvitilisi tiedoista Everappzille, mainostajille tai kolmansille osapuolille. Voit peruuttaa pääsyn pilvitiliisi milloin tahansa avaamalla tilin asetussivun verkkoselaimessasi. Peruuttaaksesi autentikoinnin tokenin, kirjaudu pilvitilillesi verkossa, siirry suojaus- tai yhdistettyjen sovellusten sivulle ja poista Evermusic-merkintä.<br><br>
 
@@ -142,15 +142,15 @@ Voit myös katkaista pilvitilin yhteyden sovelluksen sisältä — kun teet niin
 
 - Avaa **Soittolistat**-osio päänavigaatiosta.<br>
 - Napauta **+** tai **'...'**-painiketta oikeassa yläkulmassa ja valitse **Uusi soittolista**.<br>
-- Syötä soittolistan nimi ja napauta **Tallentaa** — **Lisää kappaleita** -valintaikkuna ilmestyy automaattisesti.<br>
+- Syötä soittolistan nimi ja napauta **Tallenna** — **Lisää kappaleita** -valintaikkuna ilmestyy automaattisesti.<br>
 - Valitse kappaleet yhdestä neljästä lähteestä:<br>
   - **Kirjasto** — kappaleet, jotka on jo tuotu musiikkikirjastoosi.<br>
-  - **Tiedostot tässä sovelluksessa** — sovelluksen Documents-hakemistoon tallennetut äänitiedostot.<br>
+  - **Tämän sovelluksen tiedostot** — sovelluksen Documents-hakemistoon tallennetut äänitiedostot.<br>
   - **Tiedostot tällä iPhonella / iPadilla / Macilla** — äänitiedostot laitteesi muissa kansioissa, sovelluksen ulkopuolella.<br>
   - **Yhteydet** — verkossa olevat tiedostot yhdistettyihin pilvipalveluihin tallennetuissa.<br>
 - Napauta **Valmis** tallentaaksesi valintasi.<br><br>
 
-Oletuksena jokainen kappale voidaan lisätä soittolistaan vain kerran. Salli kaksoiskappaleet ottamalla käyttöön **Asetukset → Kirjasto → Soittolistat → Kaksoiskappaleet soittolistassa → Ota käyttöön**. Voit myöhemmin muuttaa kappaleiden järjestystä, nimetä soittolistan uudelleen, muokata sen kansikuvaa ja viedä sen M3U-, CSV- tai TXT-muotoon.<br><br>
+Oletuksena jokainen kappale voidaan lisätä soittolistaan vain kerran. Salli kaksoiskappaleet ottamalla käyttöön **Asetukset → Kirjasto → Soittolistat → Päällekkäiset kohteet soittolistassa → Ota käyttöön**. Voit myöhemmin muuttaa kappaleiden järjestystä, nimetä soittolistan uudelleen, muokata sen kansikuvaa ja viedä sen M3U-, CSV- tai TXT-muotoon.<br><br>
 
 [Lue täysi Soittolistat-opas](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
@@ -164,9 +164,9 @@ Sovellus jäsentää soittolistatiedoston, paikantaa jokaisen viitatun kappaleen
 {{% /ls-details %}}
 
 {{% ls-details title="Miten vien soittolistan M3U-, CSV- tai TXT-muotoon?" closed="true" %}}
-**Avaa soittolista, napauta '...'-valikko ja valitse 'Vie kappalelista' — voit tallentaa tuloksen M3U-, M3U8-, CSV- tai TXT-muodossa.**<br><br>
+**Avaa soittolista, napauta '...'-valikko ja valitse 'Vie luettelo' — voit tallentaa tuloksen M3U-, M3U8-, CSV- tai TXT-muodossa.**<br><br>
 
-Sama toiminto on saatavilla myös albumeille, artisteille, genreille, Äskettäin-listalle ja Suosikit-listalle. Käytä M3U:ta uudelleentuontiin muihin soittimiin, CSV:tä laskentataulukoihin ja TXT:tä yksinkertaiseen, ihmisluettavaan kopioon.<br><br>
+Sama toiminto on saatavilla myös albumeille, artisteille, genreille, Viimeisimmät-listalle ja Suosikit-listalle. Käytä M3U:ta uudelleentuontiin muihin soittimiin, CSV:tä laskentataulukoihin ja TXT:tä yksinkertaiseen, ihmisluettavaan kopioon.<br><br>
 
 [Lue täysi opas](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)
 {{% /ls-details %}}
@@ -182,7 +182,7 @@ Jokainen yhteys käyttää palvelun **virallista SDK:ta tai avointa protokollaa*
 {{% /ls-details %}}
 
 {{% ls-details title="Miten yhdistän NAS:n Evermusic-sovellukseen SMB:n kautta?" closed="true" %}}
-**Yhdistääksesi NAS:n SMB:n kautta, napauta 'Yhdistä pilvipalvelu' → SMB, syötä `smb://<ip-osoite>/<jaettu-kansio>`, käyttäjätunnuksesi ja salasanasi, sitten napauta Valmis.**<br><br>
+**Yhdistääksesi NAS:n SMB:n kautta, napauta 'Yhdistä pilvitallennus' → SMB, syötä `smb://<ip-osoite>/<jaettu-kansio>`, käyttäjätunnuksesi ja salasanasi, sitten napauta Valmis.**<br><br>
 
 Sekä iPhonesi / iPadisi / Macisi että NAS:n on oltava samassa paikallisverkossa. Sama toiminta toimii Synologyn, QNAP:n, WD My Cloud Homen, Buffalon, Apple Time Capsulen ja minkä tahansa muun SMB-jakoa tarjoavan laitteen kanssa — mukaan lukien Windowsin ja macOS:n tiedostojako.<br><br>
 
@@ -190,7 +190,7 @@ Sekä iPhonesi / iPadisi / Macisi että NAS:n on oltava samassa paikallisverkoss
 {{% /ls-details %}}
 
 {{% ls-details title="Miten yhdistän WebDAV-palvelimen Evermusic-sovellukseen?" closed="true" %}}
-**Yhdistääksesi WebDAV-palvelimen, napauta 'Yhdistä pilvipalvelu' → WebDAV, syötä URL muodossa `http://palvelin` tai `https://palvelin`, käyttäjätunnuksesi ja salasanasi, sitten napauta Valmis.**<br><br>
+**Yhdistääksesi WebDAV-palvelimen, napauta 'Yhdistä pilvitallennus' → WebDAV, syötä URL muodossa `http://palvelin` tai `https://palvelin`, käyttäjätunnuksesi ja salasanasi, sitten napauta Valmis.**<br><br>
 
 Tämä toimii Synology WebDAV -palvelimen, QNAP:n, Nextcloudin, ownCloudin ja useimpien muiden WebDAV-toteutusten kanssa. Käytä HTTPS:ää kun palvelimellasi on voimassa oleva sertifikaatti pitääksesi liikenteen salattuna.<br><br>
 
@@ -200,10 +200,10 @@ Tämä toimii Synology WebDAV -palvelimen, QNAP:n, Nextcloudin, ownCloudin ja us
 {{% ls-details title="Tukeeko Evermusic Plexia, Jellyfinniä, Embyä, Subsoniciaä ja Navidromeä?" closed="true" %}}
 **Kyllä — Evermusic yhdistää natiivisti Plex Media Serveriin, Jellyfinniin, Embyyn, Subsoniciin ja Naviromeen**, joten voit suoratoistaa itse isännöimäsi musiikkikirjaston suoraan mistä tahansa niistä paljastamatta taustalla olevaa tiedostojakoa.<br><br>
 
-- **Plex Media Server** — napauta **Yhdistä pilvipalvelu → Plex**, kirjaudu Plex-tililläsi ja valitse palvelin. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti **Saatavilla olevat laitteet** -osiossa.<br>
-- **Jellyfin** (avoimen lähdekoodin) — napauta **Yhdistä pilvipalvelu → Jellyfin**, syötä palvelimesi URL (kuten `http://server-ip:8096`) ja tunnistetiedot.<br>
-- **Emby** (kaupallinen) — napauta **Yhdistä pilvipalvelu → Emby** ja syötä palvelimen URL ja kirjautumistiedot.<br>
-- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Yhdistä pilvipalvelu → Subsonic**, syötä palvelimen URL ja tunnistetiedot. Sama API-polku toimii **Navidromen**, **Airsonicin**, **Funkwhalen**, **Gonicin**, **Logitech Media Serverin (LMS)** ja **Ampachen** kanssa.<br><br>
+- **Plex Media Server** — napauta **Yhdistä pilvitallennus → Plex**, kirjaudu Plex-tililläsi ja valitse palvelin. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti **Saatavilla olevat laitteet** -osiossa.<br>
+- **Jellyfin** (avoimen lähdekoodin) — napauta **Yhdistä pilvitallennus → Jellyfin**, syötä palvelimesi URL (kuten `http://server-ip:8096`) ja tunnistetiedot.<br>
+- **Emby** (kaupallinen) — napauta **Yhdistä pilvitallennus → Emby** ja syötä palvelimen URL ja kirjautumistiedot.<br>
+- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Yhdistä pilvitallennus → Subsonic**, syötä palvelimen URL ja tunnistetiedot. Sama API-polku toimii **Navidromen**, **Airsonicin**, **Funkwhalen**, **Gonicin**, **Logitech Media Serverin (LMS)** ja **Ampachen** kanssa.<br><br>
 
 Yhdistämisen jälkeen jokainen palvelin näkyy pilvitilistesi rinnalla Yhteydet-näytöllä. Voit selata artisteja, albumeita, genrejä ja soittolistoja; ladata kappaleita offline-toistoa varten; lisätä niitä soittimen jonoon; ja tuoda ne Evermusicin globaaliin musiikkikirjastoon, jotta ne näkyvät Artistit / Albumit / Genret / Säveltäjät -näkymissäsi — kaikki poistumatta sovelluksesta.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Yhdistämisen jälkeen jokainen palvelin näkyy pilvitilistesi rinnalla Yhteydet
 {{% ls-details title="Miten siirrän musiikkia tietokoneelta Evermusic-sovellukseen?" closed="true" %}}
 **Voit siirtää musiikkia Evermusic-sovellukseen SMB:n, WebDAV:n, FTP:n / SFTP:n, DLNAn, Wi-Fi Driven tai iTunesin / Finderin tiedostonjaon kautta — mikä tahansa menetelmä, joka paljastaa tiedostot laitteellesi, toimii.**<br><br>
 
-Yhdistääksesi tietokoneen **SMB**-protokollan avulla, napauta **Yhdistä pilvipalvelu → SMB**. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa `smb://tietokone-ip-osoite/jaettu-kansio-nimi`, syötä käyttäjätunnuksesi ja salasanasi, sitten napauta **Valmis**. Jos yhteys onnistuu, jako näkyy **Pilvipalvelut**-osiossa Yhteydet-näytöllä.<br><br>
+Yhdistääksesi tietokoneen **SMB**-protokollan avulla, napauta **Yhdistä pilvitallennus → SMB**. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa `smb://tietokone-ip-osoite/jaettu-kansio-nimi`, syötä käyttäjätunnuksesi ja salasanasi, sitten napauta **Valmis**. Jos yhteys onnistuu, jako näkyy **Pilvitallennus**-osiossa Yhteydet-näytöllä.<br><br>
 
 [Täysi opas: tiedostojen siirtäminen tietokoneelta iPhoneen SMB-protokollan avulla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Yhdistääksesi tietokoneen **SMB**-protokollan avulla, napauta **Yhdistä pilvi
 
 [Täysi opas: NAS-tallennustilan yhdistäminen WebDAV:n avulla ja musiikin kuunteleminen iPhonella tai Macilla](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** on suosittu teknologia, jonka avulla voit siirtää tiedostoja langattomasti tietokoneeltasi iOS-laitteelle millä tahansa tietokoneselaimella. Käyttääksesi tätä ominaisuutta, laitteesi ja tietokoneesi on oltava samassa Wi-Fi-verkossa. Avaa **Yhteydet → Tietokone → Yhdistä Wi-Fin kautta** ja ota palvelin käyttöön. Avaa sitten tietokoneselain ja syötä sovelluksen näyttämä URL. Voit raahata ja pudottaa tiedostoja tietokoneeltasi avoimen verkkosivun päälle ja ne ilmestyvät laitteellesi lähes välittömästi.<br><br>
+**Wi-Fi Drive** on suosittu teknologia, jonka avulla voit siirtää tiedostoja langattomasti tietokoneeltasi iOS-laitteelle millä tahansa tietokoneselaimella. Käyttääksesi tätä ominaisuutta, laitteesi ja tietokoneesi on oltava samassa Wi-Fi-verkossa. Avaa **Yhteydet → Tietokone → Yhdistä Wi-Fillä** ja ota palvelin käyttöön. Avaa sitten tietokoneselain ja syötä sovelluksen näyttämä URL. Voit raahata ja pudottaa tiedostoja tietokoneeltasi avoimen verkkosivun päälle ja ne ilmestyvät laitteellesi lähes välittömästi.<br><br>
 
 [Yksityiskohtaisempi opas: tiedostojen langaton siirtäminen tietokoneelta iPhonelle WiFi-Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -256,13 +256,13 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 {{% ls-details title="Miten käytän äänen taajuuskorjainta Evermusic-sovelluksessa?" closed="true" %}}
 **Avaa äänentoistonäyttö, napauta taajuuskorjainkuvaketta, kytke taajuuskorjain päälle ja valitse esiasetus tai siirrä liukusäätimiä luodaksesi oman.**<br><br>
 
-- Avaa **Äänentoistonäyttö** napauttamalla toistonäyttöpalkkia.<br>
-- Napauta **Taajuuskorjain**-kuvaketta alareunassa olevassa työkalupalkissa.<br>
+- Avaa **Äänisoitin**-näyttö napauttamalla toistonäyttöpalkkia.<br>
+- Napauta **Äänentaajuuskorjain**-kuvaketta alareunassa olevassa työkalupalkissa.<br>
 - Vaihda kytkin taajuuskorjainnäytön oikeassa yläkulmassa aktivoidaksesi sen.<br>
 - Valitse yksi saatavilla olevista esiasetuksista — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** ja muut — tai vedä band-liukusäätimiä luodaksesi oman esiasetuksen.<br>
-- Napauta **Tallentaa** tallentaaksesi mukautetun esiasetuksen haluamallasi nimellä.<br><br>
+- Napauta **Tallenna** tallentaaksesi mukautetun esiasetuksen haluamallasi nimellä.<br><br>
 
-Evermusic tukee 10-kaistan taajuuskorjainta säädettävällä vahvistuksella per kaista ja päääänenvoimakkuuden säätimellä. Jos kohtaat yhteensopivuusongelmia taajuuskorjaimen ja crossfaden kanssa yhdessä iOS 17.0–17.6:ssa, vaihda ääniproessori **CoreAudio**ksi **Asetukset → Äänentoisto → Yleinen** -kohdassa. Taajuuskorjain on saatavilla myös **CarPlayssa** ja **AirPlay / Chromecast** -toiston aikana (näiden ulostulopolkujen rajoituksilla).<br><br>
+Evermusic tukee 10-kaistan taajuuskorjainta säädettävällä vahvistuksella per kaista ja päääänenvoimakkuuden säätimellä. iPhonessa ja iPadissa, joissa on iOS 17.0–17.6, taajuuskorjainta ja crossfadea ei voi käyttää samanaikaisesti tunnetun iOS-ongelman vuoksi: toisen käyttöönotto poistaa toisen käytöstä. Itse taajuuskorjain toimii molemmilla toistomoottoreilla (**Asetukset → Äänisoitin → Yleinen → Toistomoottori**). Taajuuskorjain on saatavilla myös **CarPlayssa** ja **AirPlay / Chromecast** -toiston aikana (näiden ulostulopolkujen rajoituksilla).<br><br>
 
 [Täysi opas: äänen taajuuskorjaimen käyttö iPhonella, iPadilla, Macilla Evermusicin ja Flacboxin kanssa](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,25 +270,25 @@ Evermusic tukee 10-kaistan taajuuskorjainta säädettävällä vahvistuksella pe
 {{% ls-details title="Tukeeko Evermusic saumatonta toistoa?" closed="true" %}}
 **Kyllä — Evermusic tukee todellista saumatonta toistoa**, ihanteellinen klassiselle musiikille, livetallenteille, DJ-miksauksille ja konseptialbumille.<br><br>
 
-Ota se käyttöön **Asetukset → Äänentoisto → Saumaton toisto** -kohdassa. Jos kohtaat ongelmia, vaihda ääniprosessori **CoreAudio**ksi **Asetukset → Äänentoisto → Yleinen** -kohdassa, koska saumaton toisto käyttäytyy eri tavalla AVFoundation- ja CoreAudio-taustojen välillä. Huomaa, että saumatonta toistoa ei voi käyttää yhdessä crossfaden kanssa — valitse se, joka sopii parhaiten kuuntelemallesi albumille.
+Ota se käyttöön **Asetukset → Äänisoitin → Katkeamaton toisto** -kohdassa. Katkeamaton toisto toimii vain **Äänitehosteet**-toistomoottorilla (**Asetukset → Äänisoitin → Yleinen**); kun otat sen käyttöön, sovellus vaihtaa automaattisesti Äänitehosteet-moottoriin. Huomaa, että saumatonta toistoa ei voi käyttää yhdessä crossfaden kanssa — valitse se, joka sopii parhaiten kuuntelemallesi albumille.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Evermusic crossfade-toistoa?" closed="true" %}}
 **Kyllä — Evermusic tukee crossfade-toistoa**, joten seuraava kappale alkaa sekoittua ennen kuin nykyinen loppuu.<br><br>
 
-Avaa **Asetukset → Äänentoisto → Crossfade-toisto** ja valitse kuinka monta sekuntia päällekkäisyyttä haluat. Crossfade ei ole saatavilla AirPlay- tai Google Chromecast -ulostulolla. Jos crossfade ja taajuuskorjain eivät toimi yhdessä iOS 17.0–17.6:ssa, vaihda ääniprosessori **CoreAudio**ksi.
+Avaa **Asetukset → Äänisoitin → Ristihäivytys** ja valitse kuinka monta sekuntia päällekkäisyyttä haluat. Crossfade ei ole saatavilla AirPlay- tai Google Chromecast -ulostulolla. Crossfade toimii vain **Vakio**-toistomoottorilla, joten sen käyttöönotto vaihtaa moottoriksi Vakio. iPhonessa ja iPadissa, joissa on iOS 17.0–17.6, crossfadea ja taajuuskorjainta ei voi käyttää samanaikaisesti.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten vaihdan toistonopeutta Evermusic-sovelluksessa?" closed="true" %}}
 **Avaa äänentoistin, napauta nopeuden ohjausta ja vedä liukusäädintä — tai käytä tarkkaa liukusäädintä hienosäätöön 0,05× askelein.**<br><br>
 
-Voit myös muuttaa oletusnopeutta **Asetukset → Äänentoisto → Toistonopeus** -kohdassa. Korkeammille nopeuksille vaihda **Äänen korkeus -algoritmi** **Spektraali**ksi tai **Varispeediksi** valitaksesi haluamasi ääniominaisuuden.
+Voit myös muuttaa oletusnopeutta **Asetukset → Äänisoitin → Toistonopeus** -kohdassa. Korkeammille nopeuksille vaihda **Sävelkorkeuden algoritmi** **Spektraali**ksi tai **Varispeediksi** valitaksesi haluamasi ääniominaisuuden.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten asetan uniajastimen Evermusic-sovellukseen?" closed="true" %}}
-**Avaa Asetukset → Äänentoisto → Uniajastin, ota se käyttöön ja valitse kuinka kauan haluat musiikin soivan ennen kuin se pysähtyy.**<br><br>
+**Avaa Asetukset → Äänisoitin → Uniajastin, ota se käyttöön ja valitse kuinka kauan haluat musiikin soivan ennen kuin se pysähtyy.**<br><br>
 
-Voit myös ottaa **Uniajastin**-painikkeen käyttöön suoraan äänentoistonäytöllä lisäämällä sen **Asetukset → Äänentoisto → Personointi → Päänäytön toiminnot** -kautta. Napauta asetuskuvaketta Uniajastin-näytön oikeassa yläkulmassa ottaaksesi käyttöön tarkat minuutti-minuutilta säädöt.
+Voit myös ottaa **Uniajastin**-painikkeen käyttöön suoraan äänentoistonäytöllä lisäämällä sen **Asetukset → Äänisoitin → Personointi → Toiminnot päänäytössä** -kautta. Napauta asetuskuvaketta Uniajastin-näytön oikeassa yläkulmassa ottaaksesi käyttöön tarkat minuutti-minuutilta säädöt.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan offline-tilan käyttöön Evermusic-sovelluksessa?" closed="true" %}}
@@ -298,22 +298,22 @@ Voit myös ottaa **Uniajastin**-painikkeen käyttöön suoraan äänentoistonäy
 - **Siirry** musiikkikansioosi.<br>
 - Napauta **'...'** kansion nimen vieressä ja valitse **Ota offline-tila käyttöön**.<br>
 - Kansio näkyy kohdassa **Paikalliset tiedostot → Offline-kansiot**.<br>
-- Määritä skannaustaajuus **Asetukset → Tiedostonhallinta → Offline-kansiot → Aikaväli** -kohdassa.<br>
-- Synkronoidaksesi manuaalisesti, avaa **Asetukset → Tiedostonhallinta → Offline-kansiot → Synkronoidut offline-kansiot**, napauta **'...'** ja valitse **Aloita synkronoida**.<br><br>
+- Määritä skannaustaajuus **Asetukset → Tiedostonhallinta → Offline-kansioiden synkronointiväli** -kohdassa.<br>
+- Synkronoidaksesi manuaalisesti, avaa **Asetukset → Tiedostonhallinta → Offline-kansiot → Synkronoidut offline-kansiot**, napauta **'...'** ja valitse **Aloita synkronointi**.<br><br>
 
 [Lue lisää](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Miten lataan musiikkia pilvitallennustilasta Evermusic-sovelluksessa?" closed="true" %}}
-**Avaa yhdistetty pilvipalvelu, selaa kansioon, napauta '...' → Valita, valitse tiedostot ja napauta Ladata — ne tallennetaan Paikallisiin tiedostoihin offline-toistoa varten.**<br><br>
+**Avaa yhdistetty pilvipalvelu, selaa kansioon, napauta '...' → Valitse, valitse tiedostot ja napauta Lataa — ne tallennetaan Paikallisiin tiedostoihin offline-toistoa varten.**<br><br>
 
 Ennen kuin voit ladata musiikkia ja kuunnella sitä offline-tilassa, sinun on yhdistettävä vähintään yksi pilvitili. Avaa **Yhteydet**-näyttö ja lisää tilisi — yhdistettynä voit ladata mitä tahansa kyseisestä palvelusta.<br><br>
 
 **Musiikin lataaminen pilvestä:**<br>
 - Avaa yhdistetty pilvipalvelu **Yhteydet**-näytöltä.<br>
 - Siirry kansioon, joka sisältää musiikin, jonka haluat ladata.<br>
-- Napauta **'...'**-painiketta oikeassa yläkulmassa ja valitse **Valita**.<br>
-- Valitse ladattavat tiedostot ja napauta **Ladata**-painiketta näytön alareunassa.<br>
+- Napauta **'...'**-painiketta oikeassa yläkulmassa ja valitse **Valitse**.<br>
+- Valitse ladattavat tiedostot ja napauta **Lataa**-painiketta näytön alareunassa.<br>
 - Seuraa edistymistä **Paikalliset tiedostot → Siirtojonossa**.<br><br>
 
 **Offline-tilan ottaminen käyttöön artistille, albumille, soittolistalle tai genrelle:**<br>
@@ -340,9 +340,9 @@ Offline-sisältö sijaitsee **Paikalliset tiedostot** -kohdassa ja toimii edelle
 
 Sovellus skannaa valinnan, lisää tiedostot soitinjonoon ja toistaa ne suoraan alkuperäisestä sijainnistaan — kopiointia ei tarvita.<br><br>
 
-**Lisää kansio suosikkeihin nopeaa pääsyä varten:** avaa **Paikalliset tiedostot → Pikakäyttö → Suosikit**, napauta **'...' → Lisää kansio** ja valitse sitten kansio. Se näkyy **Suosikkitiedostot**-kohdassa, joten sinun ei tarvitse toistaa valintaa joka kerta.<br><br>
+**Lisää kansio suosikkeihin nopeaa pääsyä varten:** avaa **Paikalliset tiedostot → Nopea pääsy → Suosikit**, napauta **'...' → Lisää kansio** ja valitse sitten kansio. Se näkyy **Suosikkitiedostot**-kohdassa, joten sinun ei tarvitse toistaa valintaa joka kerta.<br><br>
 
-**Tuo paikalliset tiedostot musiikkikirjastoon:** avaa **Musiikkikirjasto**, napauta **'...' → +** (Lisää musiikkia), valitse **Paikalliset tiedostot → Tiedostot tällä iPhonella → Avaa tiedostot...** ja vahvista. Metatietojen lukija järjestää ne artistin, albumin, genren ja säveltäjän mukaan.<br><br>
+**Tuo paikalliset tiedostot musiikkikirjastoon:** avaa **Kirjasto**, napauta **'...' → +** (Lisää musiikkia), valitse **Paikalliset tiedostot → Tiedostot tällä iPhonella → Avaa tiedostot...** ja vahvista. Metatietojen lukija järjestää ne artistin, albumin, genren ja säveltäjän mukaan.<br><br>
 
 **Lisää paikalliset tiedostot soittolistaan:** avaa **Soittolistat**, napauta **'...' → +** (Uusi soittolista), nimeä se ja valitse sitten **Lisää kappaleita** -näytöllä **Paikalliset tiedostot → Tiedostot tällä iPhonella → Avaa tiedostot...**.<br><br>
 
@@ -350,7 +350,7 @@ Sovellus skannaa valinnan, lisää tiedostot soitinjonoon ja toistaa ne suoraan 
 {{% /ls-details %}}
 
 {{% ls-details title="Miten tuon musiikkia iTunesista tai Apple Musicista Evermusic-sovellukseen?" closed="true" %}}
-**Avaa Musiikkikirjasto → iTunes-musiikki selataksesi paikallista Apple Music / iTunes -kirjastoasi.**<br><br>
+**Avaa Kirjasto → iTunes-musiikki selataksesi paikallista Apple Music / iTunes -kirjastoasi.**<br><br>
 
 DRM-suojattuja Apple Music -suoratoistokappaleita ei voi tuoda Applen rajoitusten vuoksi; vain omistamiasi tiedostoja (iTunes Storesta ostetut, CD:ltä ripatut tai omasta kokoelmastasi lisätyt) voidaan kopioida. Kokonaisten kokoelmien vieminen Paikallisiin tiedostoihin vaatii Premiumin.<br><br>
 
@@ -358,20 +358,20 @@ DRM-suojattuja Apple Music -suoratoistokappaleita ei voi tuoda Applen rajoituste
 {{% /ls-details %}}
 
 {{% ls-details title="Miten voin jatkaa soittolistan tai albumin toistoa siitä, mihin jäin?" closed="true" %}}
-**Ota 'Tallenna äänentoistotila' käyttöön Asetukset → Äänentoisto → Yleinen -kohdassa, napauta sitten 'Jatka toistoa' minkä tahansa soittolistan tai albumin yläosassa jatkaaksesi tasan viimeisestä kohdasta.**<br><br>
+**Ota 'Tallenna toistojono' käyttöön Asetukset → Äänisoitin → Yleinen -kohdassa, napauta sitten 'Jatka toistoa' minkä tahansa soittolistan tai albumin yläosassa jatkaaksesi tasan viimeisestä kohdasta.**<br><br>
 
-Varmista ensin, että **Tallenna äänentoistotila** on käytössä **Asetukset → Äänentoisto → Yleinen** -kohdassa. Voit myös haluta ottaa käyttöön **Tallenna toistoasento**, jotta myös asento kunkin yksittäisen kappaleen sisällä muistetaan. Molempien vaihtoehtojen ollessa käytössä, kun vaihdat toiseen soittolistaan, albumiin, artistiin, genreen tai kansioon ja tulet takaisin, näet neljä toimintoa yläreunan työkalupalkissa albumin kansikuvan alla: **Haku**, **Jatka toistoa**, **Toista kaikki** ja **Sekoita kaikki**.<br><br>
+Varmista ensin, että **Tallenna toistojono** on käytössä **Asetukset → Äänisoitin → Yleinen** -kohdassa. Voit myös haluta ottaa käyttöön **Tallenna toistopaikka**, jotta myös asento kunkin yksittäisen kappaleen sisällä muistetaan. Molempien vaihtoehtojen ollessa käytössä, kun vaihdat toiseen soittolistaan, albumiin, artistiin, genreen tai kansioon ja tulet takaisin, näet neljä toimintoa yläreunan työkalupalkissa albumin kansikuvan alla: **Haku**, **Jatka toistoa**, **Toista kaikki** ja **Sekoita kaikki**.<br><br>
 
 Napauta **Jatka toistoa** jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja median asennosta. Jos haluat palauttaa toiston yksittäiselle tiedostolle koko kokoelman sijaan, napauta kyseistä tiedostoa — se alkaa tasan siitä sekunnista, johon pysähdyit, mukaan lukien oikean levyn, kappaleen ja luvun asento monilevy-albumeille ja äänikirjoille.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten näen kappaleiden lyriikat Evermusic-sovelluksessa?" closed="true" %}}
-**Avaa koko näytön äänentoistin, napauta '...' → Näytä kommentit, ja pyyhkäise vaihtaaksesi Kommentit-, Upotetut lyriikat- ja LRC-tiedosto-tilojen välillä.**<br><br>
+**Avaa koko näytön äänentoistin, napauta '...' → Sanoitukset, ja pyyhkäise vaihtaaksesi Kommentit-, Upotetut lyriikat- ja LRC-tiedosto-tilojen välillä.**<br><br>
 
 1. Aloita kappaleen toisto.<br>
 2. Avaa koko näytön äänentoistin.<br>
 3. Napauta **'...'** oikeassa yläkulmassa.<br>
-4. Valitse **Näytä kommentit**.<br>
+4. Valitse **Sanoitukset**.<br>
 5. Pyyhkäise oikealle vaihtaaksesi **Kommentit**-, **Upotetut lyriikat**- ja **LRC-tiedosto**-tilojen välillä.<br><br>
 
 **Tilat:**<br>
@@ -385,11 +385,11 @@ Napauta **Jatka toistoa** jatkaaksesi soittolistaa viimeisestä tallennetusta ti
 {{% ls-details title="Tukeeko Evermusic Apple CarPlayta?" closed="true" %}}
 **Kyllä — Evermusic tukee täysin Apple CarPlayta.** Voit selata musiikkikirjastoasi, toistaa paikallisia tai offline-tiedostoja, yhdistää pilvitallennustilaan ja hallita toistoa suoraan autosi infotainment-näytöltä.<br><br>
 
-CarPlay-käyttöliittymässä on erilliset välilehdet **Kirjastolle**, **Yhteyksille**, **Paikallisille tiedostoille** ja **Asetuksille**, antaen sinulle täyden hallinnan musiikkiisi tien päällä. Toiston ohjaimet — toista / tauko, seuraava / edellinen, **sekoita**, **toista uudelleen**, jonon hallinta ja **äänitaajuuskorjain** — ovat kaikki saatavilla suoraan CarPlay-näytöltä, joten sinun ei tarvitse koskea puhelimeesi ajaessa.<br><br>
+CarPlay-käyttöliittymässä on erilliset välilehdet **Kirjastolle**, **Yhteyksille**, **Paikallisille tiedostoille** ja **Asetuksille**, antaen sinulle täyden hallinnan musiikkiisi tien päällä. Toiston ohjaimet — toista / tauko, seuraava / edellinen, **sekoita**, **jatkuva toisto**, jonon hallinta ja **äänentaajuuskorjain** — ovat kaikki saatavilla suoraan CarPlay-näytöltä, joten sinun ei tarvitse koskea puhelimeesi ajaessa.<br><br>
 
 Käyttääksesi CarPlayta, varmista, että Siri on käytössä iPhonessasi, sitten yhdistä iPhone ajoneuvoonsa **USB:n tai langattoman CarPlayn** kautta. Kun auto näyttää CarPlay-aloitusnäytön, napauta Evermusic-kuvaketta käynnistääksesi sovelluksen.<br><br>
 
-Voit hienosäätää CarPlay-kokemusta **Asetukset → CarPlay** -kohdassa — aseta lajitteluvaihtoehdot kaikille CarPlay-listoille, valitse käytetäänkö sivutusta CarPlay-näytöllä, vaihda valikkoikonien liukuvärin väriä, ota kuvat käyttöön tai poista ne käytöstä nopeampaa lataamista varten suurilla kirjastoilla ja ota **Keskeytä toisto yhdistettäessä** käyttöön välttääksesi äkillisen kovan äänen, kun iPhonesi yhdistyy autoon.<br><br>
+Voit hienosäätää CarPlay-kokemusta **Asetukset → CarPlay** -kohdassa — aseta lajitteluvaihtoehdot kaikille CarPlay-listoille, valitse käytetäänkö sivutusta CarPlay-näytöllä, vaihda värimallia, ota kuvat käyttöön tai poista ne käytöstä nopeampaa lataamista varten suurilla kirjastoilla. Välttääksesi äkillisen kovan äänen, kun iPhonesi yhdistyy autoon, pidä **Asetukset → Äänisoitin → Yleinen → Jatka laitteen yhdistyessä** pois päältä (oletus), jotta toisto ei jatku automaattisesti.<br><br>
 
 [Lue täysi opas](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,7 +397,7 @@ Voit hienosäätää CarPlay-kokemusta **Asetukset → CarPlay** -kohdassa — a
 {{% ls-details title="Miten suoratoistan musiikkia Evermusicista Google Chromecastiin tai AirPlayhin?" closed="true" %}}
 **iPhonella tai iPadilla, avaa äänentoistin, napauta AirPlay- tai Chromecast-kuvaketta ja valitse kaiuttimesi tai televisiosi listasta.**<br><br>
 
-Sekä AirPlay että Google Chromecast ovat tuettu iOS:ssa. Painikkeet voidaan lisätä soittimen päänäytölle **Asetukset → Äänentoisto → Personointi → Päänäytön toiminnot** -kautta. Crossfade ei ole saatavilla suoratoistettaessa AirPlayhin tai Chromecastiin. AirPlay toimii myös natiivisti macOS:ssa järjestelmäohjainten kautta.
+Sekä AirPlay että Google Chromecast ovat tuettu iOS:ssa. Painikkeet voidaan lisätä soittimen päänäytölle **Asetukset → Äänisoitin → Personointi → Toiminnot päänäytössä** -kautta. Crossfade ei ole saatavilla suoratoistettaessa AirPlayhin tai Chromecastiin. AirPlay toimii myös natiivisti macOS:ssa järjestelmäohjainten kautta.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan Evermusic-widgetit käyttöön iPhoneni aloitusnäytöllä tai lukitusnäytöllä?" closed="true" %}}
@@ -407,19 +407,19 @@ Widget näyttää parhaillaan toistettavan kappaleen kansikuvalla ja perusohjaim
 {{% /ls-details %}}
 
 {{% ls-details title="Miten muokkaan MP3-tageja Evermusic-sovelluksessa?" closed="true" %}}
-**Napauta '...' missä tahansa kappaleessa ja valitse 'Muokata äänitunnisteita' avataksesi sisäänrakennetun tagieditorin — voit muuttaa otsikkoa, artistia, albumia, vuotta, genreä, lyriikoita, albumin kansikuvaa ja paljon muuta.**<br><br>
+**Napauta '...' missä tahansa kappaleessa ja valitse 'Muokkaa äänitunnisteita' avataksesi sisäänrakennetun tagieditorin — voit muuttaa otsikkoa, artistia, albumia, vuotta, genreä, lyriikoita, albumin kansikuvaa ja paljon muuta.**<br><br>
 
-Voit hienosäätää editoria **Asetukset → Äänitagieditori** -kohdassa — mukaan lukien albumin kansikuvan skaalaus, kirjoitetaanko muutokset takaisin pilven tiedostoihin ja mitkä painikkeet näkyvät editorin päänäytöllä. Useiden tiedostojen erämuokkausta varten asenna kumppanisovelluksemme **Evertag**, joka on suunniteltu erityisesti tagien muokkaamiseen ja kirjaston siistimiseen. [Lisätietoja Evertag-sovelluksesta](/products/evertag/).
+Voit hienosäätää editoria **Asetukset → Äänitunnisteiden muokkain** -kohdassa — mukaan lukien albumin kansikuvan skaalaus, kirjoitetaanko muutokset takaisin pilven tiedostoihin ja mitkä painikkeet näkyvät editorin päänäytöllä. Useiden tiedostojen erämuokkausta varten asenna kumppanisovelluksemme **Evertag**, joka on suunniteltu erityisesti tagien muokkaamiseen ja kirjaston siistimiseen. [Lisätietoja Evertag-sovelluksesta](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Miten korjaan puuttuvat albumikansikuvat Evermusic-sovelluksessa?" closed="true" %}}
 **Avaa Asetukset → Kirjasto → Albumikansikuvat, ota käyttöön 'Lataa albumikansikuvat verkkotiedostoille' ja 'Hae kansiosta', sitten valitse tarvittaessa korkeampi kansikuvan laatu — sovellus hakee upotetun kansikuvan pilvitiedostoistasi ja käyttää JPEG / PNG -kuvia, jotka on tallennettu äänitiedostojesi rinnalle, kun upotettua kansikuvaa ei ole.**<br><br>
 
-Voit myös valita albumikansikuvan laadun ja napauttaa **Poistaa kaikki** tyhjentääksesi kansikuvan välimuistin ja pakottaa päivityksen. Korvata tietyn kansikuvan manuaalisesti, napauta **'...' → Muokkaa kuvaa** albumilla, soittolistalla tai kappaleella ja valitse uusi kuva valokuvakirjastostasi, Tiedostot-sovelluksesta tai jostakin yhdistetystä pilvipalvelustasi. Syvemmälle äänitiedoston sisällä tallennetun kansikuvan hallintaan käytä **Muokata äänitunnisteita** tai kumppanisovellustamme **Evertag**.
+Voit myös valita albumikansikuvan laadun ja napauttaa **Poista kaikki** tyhjentääksesi kansikuvan välimuistin ja pakottaa päivityksen. Korvata tietyn kansikuvan manuaalisesti, napauta **'...' → Muokkaa kuvaa** albumilla, soittolistalla tai kappaleella ja valitse uusi kuva valokuvakirjastostasi, Tiedostot-sovelluksesta tai jostakin yhdistetystä pilvipalvelustasi. Syvemmälle äänitiedoston sisällä tallennetun kansikuvan hallintaan käytä **Muokkaa äänitunnisteita** tai kumppanisovellustamme **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten arvioin kappaleita Evermusic-sovelluksessa?" closed="true" %}}
-**Avaa äänentoistin tai minkä tahansa kappaleen '...'-valikko, valitse 'Muokata äänitunnisteita' ja aseta sitten arvosana 1–5 tähdellä — arvosanat tallennetaan tiedoston metatietoihin ja seuraavat sitä eri laitteille.**<br><br>
+**Avaa äänentoistin tai minkä tahansa kappaleen '...'-valikko, valitse 'Muokkaa äänitunnisteita' ja aseta sitten arvosana 1–5 tähdellä — arvosanat tallennetaan tiedoston metatietoihin ja seuraavat sitä eri laitteille.**<br><br>
 
 Voit lajitella albumit, soittolistat ja musiikkikirjaston arvosanan mukaan, jotta korkeasti arvostetut kappaleet nousevat ylös. Arvosanat pysyvät luettavina myös muissa tagieditoreissa ja musiikkisoittimissa, jotka tukevat standardin arvosanatagn.
 {{% /ls-details %}}
@@ -431,19 +431,19 @@ Ota **Samanaikainen muokkaus** käyttöön **Asetukset → Kirjasto → Suosikit
 {{% /ls-details %}}
 
 {{% ls-details title="Miten näen äskettäin toistettuja kappaleita?" closed="true" %}}
-**Avaa Musiikkikirjasto → Äskettäin nähdäksesi luettelon kaikista äskettäin toistamistasi kappaleista; voit tyhjentää luettelon tai viedä sen M3U-, CSV- tai TXT-muotoon.**<br><br>
+**Avaa Musiikkikirjasto → Viimeisimmät nähdäksesi luettelon kaikista äskettäin toistamistasi kappaleista; voit tyhjentää luettelon tai viedä sen M3U-, CSV- tai TXT-muotoon.**<br><br>
 
-Muuta luettelon pitämien merkintöjen määrää **Asetukset → Kirjasto → Äskettäin → Muuta luettelon kokoa** -kautta. Käytä **Poistaa luettelo** historian tyhjentämiseen, jos haluat aloittaa alusta, tai **Vie kappalelista** pitääksesi arkiston kuunteluhistoriastasi.
+Muuta luettelon pitämien merkintöjen määrää **Asetukset → Kirjasto → Viimeisimmät → Listan kohteiden määrä** -kautta. Käytä **Poista luettelo** historian tyhjentämiseen, jos haluat aloittaa alusta, tai **Vie luettelo** pitääksesi arkiston kuunteluhistoriastasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten poistan kappaleen Evermusicistä poistamatta sitä pilvitallennustilasta?" closed="true" %}}
-**Missä tahansa kappaleessa, napauta '...' → Poista musiikkikirjastosta — tämä poistaa kappaleen kirjastotietokannastasi, mutta jättää tiedoston koskemattomaksi pilvitallennustilaan ja paikallisiin tiedostoihin.**<br><br>
+**Missä tahansa kappaleessa, napauta '...' → Poista kirjastosta — tämä poistaa kappaleen kirjastotietokannastasi, mutta jättää tiedoston koskemattomaksi pilvitallennustilaan ja paikallisiin tiedostoihin.**<br><br>
 
-Poistaaksesi tiedoston myös pilvestä tai paikalliselta laitteelta, valitse sen sijaan **Poista pilvipalvelusta** tai **Poistaa tiedosto**. Näitä toimintoja ei voi kumota, joten ole varovainen, kun sinulla on useita tiedostoja valittuna.
+Poistaaksesi tiedoston myös pilvestä tai paikalliselta laitteelta, valitse sen sijaan **Poista pilvipalvelusta** tai **Poista tiedosto**. Näitä toimintoja ei voi kumota, joten ole varovainen, kun sinulla on useita tiedostoja valittuna.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten varmuuskopioin ja palautin Evermusic-musiikkikirjastoni?" closed="true" %}}
-**Avaa Asetukset → Varmuuskopio ja palautus, valitse mitä sisällyttää (Tietokanta, Albumikansikuvat, Asetukset), napauta 'Varmuuskopioi sovelluksen tiedot' ja tallenna varmuuskopiotiedosto — avaa se toisella laitteella palauttaaksesi.**<br><br>
+**Avaa Asetukset → Varmuuskopiointi ja palautus, valitse mitä sisällyttää (Tietokanta, Albumikansikuvat, Asetukset), napauta 'Varmuuskopioi sovelluksen tiedot' ja tallenna varmuuskopiotiedosto — avaa se toisella laitteella palauttaaksesi.**<br><br>
 
 Varmuuskopio sisältää musiikkikirjastosi merkinnät, soittolistat, arvosanat, suosikit, asetukset ja albumikansikuvan välimuistin. Se ei sisällä offline-ladattuja äänitiedostoja tiedostokoon pitämiseksi hallittavana. Siirrä varmuuskopiotiedosto uudelle laitteelle iCloudin, AirDropin tai minkä tahansa yhdistetyn pilvipalvelun kautta, sitten avaa se Evermusic-sovelluksessa soveltaaksesi.<br><br>
 
@@ -463,7 +463,7 @@ Elinikäiset sovelluksen sisäiset ostot eivät ole tilauksia, eikä niitä tarv
 {{% /ls-details %}}
 
 {{% ls-details title="Miten suojaan Evermusicin salasanakoodilla?" closed="true" %}}
-**Avaa Asetukset → Salasanakoodi, napauta Ota käyttöön ja valitse 4-numeroinen koodi — sinua pyydetään syöttämään se joka kerta sovelluksen käynnistyessä.**<br><br>
+**Avaa Asetukset → Pääsykoodi, napauta Laita pääsykoodi päälle ja valitse 4-numeroinen koodi — sinua pyydetään syöttämään se joka kerta sovelluksen käynnistyessä.**<br><br>
 
 Evermusic käyttää kiinteää 4-numeroista numerokoodia. Salasanakoodi estää ketä tahansa, jolla on pääsy laitteellesi, avaamasta Evermusicia ja selaamasta yhdistettyjä pilvitilisi, ladattuja tiedostoja ja kirjastoa. Yhdistä se iOS Face ID / Touch ID:n kanssa laitteessa lisäsuojausta varten.
 {{% /ls-details %}}
@@ -475,15 +475,15 @@ Voit myös valita vaihtoehtoisia sovelluskuvakkeita **Asetukset → Personointi 
 {{% /ls-details %}}
 
 {{% ls-details title="Miten vapautin Evermusicin käyttämää tallennustilaa?" closed="true" %}}
-**Avaa Asetukset → Tiedostonhallinta → Poistaa väliaikaiset tiedostot ja Asetukset → Kirjasto → Albumikansikuvat → Poistaa kaikki välimuistien tyhjentämiseen; käytä Paikallisia tiedostoja poistaaksesi ladattua musiikkia, jota et enää tarvitse.**<br><br>
+**Avaa Asetukset → Tiedostonhallinta → Väliaikaiset tiedostot → Poista kaikki ja Asetukset → Kirjasto → Albumikannet → Poista kaikki välimuistien tyhjentämiseen; käytä Paikallisia tiedostoja poistaaksesi ladattua musiikkia, jota et enää tarvitse.**<br><br>
 
 Voit myös poistaa yksittäisiä offline-kansioita **Asetukset → Tiedostonhallinta → Synkronoidut offline-kansiot → '...' → Poista offline-tila käytöstä** -kohdassa, mikä poistaa paikalliset kopiot. Pelkkä suoratoistosisältö ei käytä lainkaan tallennustilaa.
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi pilvimusiikkini ei synkronoidu Evermusicissä?" closed="true" %}}
-**Useimmat synkronointiongelmat johtuvat vanhentuneesta autentikoinnin tokenista, sovelluksen taustalla ajamisesta tai aktiivisen internet-yhteyden puuttumisesta — avaa Yhteydet, valtuuta palvelu uudelleen, sitten suorita synkronointi manuaalisesti Asetukset → Kirjasto → Online-synkronointi -kohdasta.**<br><br>
+**Useimmat synkronointiongelmat johtuvat vanhentuneesta autentikoinnin tokenista, sovelluksen taustalla ajamisesta tai aktiivisen internet-yhteyden puuttumisesta — avaa Yhteydet, valtuuta palvelu uudelleen, sitten suorita synkronointi manuaalisesti Asetukset → Kirjasto → Pilvitallennuksen tarkistus -kohdasta.**<br><br>
 
-Online-synkronointi toimii vain kun sovellus on etualalla, joten suuren kirjaston synkronointi voi kestää hetken. Nopeuttaaksesi sitä, pidä Evermusic auki, kytke laite virtaan ja ota käyttöön **Asetukset → Näyttö → Aina aktiivinen**. Hyvin suurille kirjastoille suorita synkronointi sovelluksen työpöytäversiossa ja siirrä tulos iOS:lle **Varmuuskopio ja palautus** -toiminnon avulla.
+Online-synkronointi toimii vain kun sovellus on etualalla, joten suuren kirjaston synkronointi voi kestää hetken. Nopeuttaaksesi sitä, pidä Evermusic auki, kytke laite virtaan ja ota käyttöön **Asetukset → Ikkuna → Estä näytön lukitus**. Hyvin suurille kirjastoille suorita synkronointi sovelluksen työpöytäversiossa ja siirrä tulos iOS:lle **Varmuuskopiointi ja palautus** -toiminnon avulla.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan yhteyttä Evermusic-tukeen?" closed="true" %}}
@@ -501,23 +501,23 @@ Haku on paikallinen ja toimii täysin offline-tilassa kirjastotietokantaasi vast
 {{% ls-details title="Voinko toistaa äänikirjoja tai podcasteja Evermusicillä?" closed="true" %}}
 **Kyllä — Evermusic toistaa minkä tahansa äänikirja- tai podcast-tiedoston, jonka tallennustilasi sisältää tuetussa muodossa (MP3, M4A, M4B, AAC, WAV, AIFF ja muut), kirjanmerkeillä, vaihtelevalla toistonopeudella ja uniajastimella nukkumaanmenoaikaiseen kuunteluun.**<br><br>
 
-Käytä **Kirjanmerkkejä** mielenkiintoisten kohtien merkitsemiseen, ota **Tallenna toistoasento** käyttöön **Asetukset → Äänentoisto → Yleinen** -kohdassa, jotta sovellus muistaa mihin pysähdyit, ja lisää **Toistonopeus** soittimen päänäytölle nopeaa 1,25× / 1,5× / 2× ohjausta varten. Pitkät äänikirjan luvut ja `.m4b`-tiedostot, joissa on luvun merkinnät, ovat täysin tuettuja.
+Käytä **Kirjanmerkkejä** mielenkiintoisten kohtien merkitsemiseen, ota **Tallenna toistopaikka** käyttöön **Asetukset → Äänisoitin → Yleinen** -kohdassa, jotta sovellus muistaa mihin pysähdyit, ja lisää **Nopeus** soittimen päänäytölle nopeaa 1,25× / 1,5× / 2× ohjausta varten. Pitkät äänikirjan luvut ja `.m4b`-tiedostot, joissa on luvun merkinnät, ovat täysin tuettuja.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten merkitsen tietyn kohdan kappaleessa tai äänikirjassa?" closed="true" %}}
 **Avaa äänentoistin ja napauta 'Lisää kirjanmerkki' -painiketta tallentaaksesi nykyisen toistoasennon — kirjanmerkit näkyvät kappaleen '...'-valikossa Kirjanmerkit-kohdassa.**<br><br>
 
-Ota **Lisää kirjanmerkki** -toiminto käyttöön **Asetukset → Äänentoisto → Personointi → Päänäytön toiminnot** -kohdassa laittaaksesi painikkeen suoraan soittimeen. Kirjanmerkit tallennetaan kappalekohtaisesti ja säilyvät istuntojen välillä, mikä tekee niistä ihanteellisia äänikirjoille, luennoille ja pitkille DJ-miksauksille.
+Ota **Lisää kirjanmerkki** -toiminto käyttöön **Asetukset → Äänisoitin → Personointi → Toiminnot päänäytössä** -kohdassa laittaaksesi painikkeen suoraan soittimeen. Kirjanmerkit tallennetaan kappalekohtaisesti ja säilyvät istuntojen välillä, mikä tekee niistä ihanteellisia äänikirjoille, luennoille ja pitkille DJ-miksauksille.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko Evermusic Bluetooth-kuulokkeiden, AirPodien ja ulkoisten DAC-laitteiden kanssa?" closed="true" %}}
 **Kyllä — Evermusic toistaa minkä tahansa ääniulostulon kautta, jota iPhonesi, iPadisi tai Macisi voi käyttää: sisäänrakennetut kaiuttimet, langalliset kuulokkeet, Bluetooth-laitteet (AirPodit, Beats, Sony, Bose jne.) ja USB / Lightning DAC:t.**<br><br>
 
-Hi-Res-ulostuloa varten ulkoiselle DAC:lle vaihda ääniprosessori **CoreAudio**ksi **Asetukset → Äänentoisto → Yleinen** -kohdassa ja valitse sopiva **Ääniulostulon näytteenottotaajuus** ja kanavien määrä. AirPodien ohjainpainikkeet (toisto/tauko, seuraava/edellinen) toimivat odotetusti, ja lukitusnäytön ohjaimet voidaan mukauttaa **Asetukset → Äänentoisto → Personointi → Toiston ohjaimet lukitusnäytöllä** -kohdassa.
+Hi-Res-ulostuloa varten ulkoiselle DAC:lle vaihda toistomoottoriksi **Äänitehosteet** **Asetukset → Äänisoitin → Yleinen** -kohdassa ja valitse sopiva **Äänilähdön näytteenottotaajuus** ja kanavien määrä. AirPodien ohjainpainikkeet (toisto/tauko, seuraava/edellinen) toimivat odotetusti, ja lukitusnäytön ohjaimet voidaan mukauttaa **Asetukset → Äänisoitin → Personointi → Toiston säätimet lukitusnäytöllä** -kohdassa.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten käytän USB-muistitikkua tai SD-korttia Evermusicin kanssa iPhonella tai iPadilla?" closed="true" %}}
-**Yhdistä asema iPhoneen tai iPadiin Lightning-USB- tai USB-C-sovittimen kautta, sitten Evermusicissä avaa Paikalliset tiedostot → Tiedostot tällä iPhonella → Avaa kansio, siirry asemaan ja valitse musiikkikansio.**<br><br>
+**Yhdistä asema iPhoneen tai iPadiin Lightning-USB- tai USB-C-sovittimen kautta, sitten Evermusicissä avaa Paikalliset tiedostot → Tiedostot tällä iPhonella → Avaa kansio..., siirry asemaan ja valitse musiikkikansio.**<br><br>
 
 Sovellus toistaa tiedostoja suoraan asemalta kopioimatta niitä sisäiseen tallennustilaan, mikä on hyödyllistä hyvin suurille häviöttömille kirjastoille. Voit myös tuoda kappaleita musiikkikirjastoon tai lisätä niitä soittolistoihin samalla tavalla. Katso täydelliset vaiheittaiset ohjeet oppaasta [USB-muistitikun yhdistäminen iPhoneen ja musiikin kuunteleminen](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
@@ -525,7 +525,7 @@ Sovellus toistaa tiedostoja suoraan asemalta kopioimatta niitä sisäiseen talle
 {{% ls-details title="Miten vaihdan Evermusic-käyttöliittymän kieltä?" closed="true" %}}
 **Avaa Asetukset → Kieli, valitse yli 120 tuetusta kielestä, sitten käynnistä sovellus uudelleen muutoksen voimaan saattamiseksi.**<br><br>
 
-Sovellus tukee lokalisointeja, mukaan lukien englanti, ranska, saksa, espanja, italia, portugali, venäjä, ukraina, puola, hollanti, arabia, heprea, hindi, japani, korea, kiina (yksinkertaistettu ja perinteinen), vietnam, turkki ja monet muut. Valitse **Oletus** seurataksesi automaattisesti laitteen kieliasetusta. Uuden kielen valinnan jälkeen sulje Evermusic kokonaan ja avaa se uudelleen, jotta kaikki näytöt piirretään uudelleen uusilla käännöksillä.
+Sovellus tukee lokalisointeja, mukaan lukien englanti, ranska, saksa, espanja, italia, portugali, venäjä, ukraina, puola, hollanti, arabia, heprea, hindi, japani, korea, kiina (yksinkertaistettu ja perinteinen), vietnam, turkki ja monet muut. Valitse **Oletusarvo** seurataksesi automaattisesti laitteen kieliasetusta. Uuden kielen valinnan jälkeen sulje Evermusic kokonaan ja avaa se uudelleen, jotta kaikki näytöt piirretään uudelleen uusilla käännöksillä.
 {{% /ls-details %}}
 
 </div>

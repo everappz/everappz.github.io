@@ -56,7 +56,7 @@ Evermusic يتيح لك بناء نظام بث موسيقى سحابي خاص ب
 
 ### عناصر تحكم صوتية قوية
 
-يتضمن Evermusic معادل صوت كامل 10 نطاقات مع إعدادات مسبقة بأسلوب iPod (Acoustic وBass Booster وClassical وDance وElectronic وFlat وHip-Hop وJazz وLatin وLoudness وLounge وPiano وPop وR&B وRock وSmall Speakers وSpoken Word وTreble Booster وVocal Booster)، ومكبر مسبق للمقطوعات الهادئة، وإعدادات مسبقة مخصصة قابلة للتصدير والاستيراد، وحساب الصوت المستند إلى RMS. أضف تشغيل التلاشي التقاطعي (1-15 ثانية) والتشغيل بلا فجوات والصوت المكاني وتصحيح الطبقة الصوتية وإخراج CoreAudio حتى 384 كيلوهرتز أحادي أو ستيريو، ويمكنك ضبط الصوت تمامًا كما تريد.
+يتضمن Evermusic معادل صوت كامل 10 نطاقات مع إعدادات مسبقة بأسلوب iPod (Acoustic وBass Booster وClassical وDance وElectronic وFlat وHip-Hop وJazz وLatin وLoudness وLounge وPiano وPop وR&B وRock وSmall Speakers وSpoken Word وTreble Booster وVocal Booster)، ومضخم تمهيدي للمقطوعات الهادئة، وإعدادات مسبقة مخصصة قابلة للتصدير والاستيراد، وحساب الصوت المستند إلى RMS. أضف تشغيل التلاشي التقاطعي (1-15 ثانية) والتشغيل بلا فجوات والصوت المكاني وتصحيح الطبقة الصوتية وإخراج CoreAudio حتى 384 كيلوهرتز أحادي أو ستيريو، ويمكنك ضبط الصوت تمامًا كما تريد.
 
 ### مثالي للكتب الصوتية
 

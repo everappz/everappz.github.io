@@ -85,7 +85,7 @@ Nyt kun sinulla on tarvittava sovellus asennettuna, seuraa näitä vaiheita iClo
 **iOS:lle:**
 
 1. Avaa sovellus ja siirry «Yhteydet»-välilehdelle.
-2. Napauta «Yhdistä pilvipalvelu».
+2. Napauta «Yhdistä pilvitallennus».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="Yhdistä pilvipalvelu" width="400" >}}
 
@@ -101,7 +101,7 @@ Nyt kun sinulla on tarvittava sovellus asennettuna, seuraa näitä vaiheita iClo
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="Valitse tiedostot iCloud Drive -kansiosta" width="400"  >}}
 
-6. Kun olet valinnut kansion, se näkyy «Pilvipalvelut»-osiossa.
+6. Kun olet valinnut kansion, se näkyy «Pilvitallennus»-osiossa.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="Yhdistetty iCloud Drive -kansio yhteydet-näytöllä" width="400"  >}}
 
@@ -116,7 +116,7 @@ Nyt kun sinulla on tarvittava sovellus asennettuna, seuraa näitä vaiheita iClo
 **MacOS:lle:**
 
 1. Käynnistä sovellus ja napsauta «Kaikki Yhteydet» vasemmassa sivupalkissa.
-2. Valitse «Yhdistä pilvipalvelu» aloittaaksesi pilvipalvelun lisäämisen.
+2. Valitse «Yhdistä pilvitallennus» aloittaaksesi pilvipalvelun lisäämisen.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Kaikki Yhteydet -valikkokohta Mac-näytöllä" width="600"  >}}
 
@@ -136,7 +136,7 @@ Nyt kun sinulla on tarvittava sovellus asennettuna, seuraa näitä vaiheita iClo
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="Valitse tiedostot iCloud Drive -kansiosta" width="600"  >}}
 
-7. Valittu kansio näkyy nyt «Kaikki Yhteydet» -näytöllä «Pilvipalvelut»-osiossa.
+7. Valittu kansio näkyy nyt «Kaikki Yhteydet» -näytöllä «Pilvitallennus»-osiossa.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="Kaikki Yhteydet -näyttö yhdistetyn iCloud Drive -kansion kanssa" width="600"  >}}
 
@@ -152,11 +152,11 @@ Seuraamalla näitä vaiheita voit nauttia musiikistasi suoraan iCloud Drivesta i
 
 ## Kappaleiden lisääminen iCloud Drivestä Musiikkikirjastoon
 
-Voit myös lisätä kappaleita iCloud Drivestasi «Musiikkikirjastoon», ja kaikki kappaleet ryhmitellään Esittäjän, Albumin, Genren ja Säveltäjän mukaan, kun sovellus on lukenut kappaleiden metatiedot.
+Voit myös lisätä kappaleita iCloud Drivestasi «Kirjastoon», ja kaikki kappaleet ryhmitellään Esittäjän, Albumin, Genren ja Säveltäjän mukaan, kun sovellus on lukenut kappaleiden metatiedot.
 
-1. Lisätäksesi musiikkia «Musiikkikirjastoosi», valitse «Koko Musiikkikirjasto» -valikkokohta vasemmasta sivupalkista.
-2. Napauta kolmea pistettä «Musiikkikirjasto»-näytön oikeassa yläkulmassa.
-3. Valitse «+ Lisää musiikkia» -valikkokohta avataksesi tiedostonvalitsimen.
+1. Lisätäksesi musiikkia «Kirjastoosi», valitse «Koko kirjasto» -valikkokohta vasemmasta sivupalkista.
+2. Napauta kolmea pistettä «Kirjasto»-näytön oikeassa yläkulmassa.
+3. Valitse «+ Lisää tiedostoja» -valikkokohta avataksesi tiedostonvalitsimen.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="Lisää musiikkia kirjastoon" caption="Lisää musiikkia kirjastoon" width="600" >}}
 
@@ -187,7 +187,7 @@ Voit myös lisätä iCloud-tiedostoja soittolistaan ja muuttaa kappaleiden järj
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="Soittolista lisätyillä iCloud Drive -kappaleilla" caption="Soittolista lisätyillä iCloud Drive -kappaleilla" width="600" >}}
 
-Jos olet ottanut käyttöön «Tallenna äänisoittimen tila» -vaihtoehdon sovelluksen Asetuksissa, toiston sijainti tallennetaan kaikille kansioillesi/albumeillesi/soittolistoillesi sovelluksen käynnistysten välillä. Palauttaaksesi toiston sijainnin, avaa soittolista ja napauta «Jatka toistoa» -painiketta.
+Jos olet ottanut käyttöön «Tallenna toistojono» -vaihtoehdon sovelluksen Asetuksissa, toiston sijainti tallennetaan kaikille kansioillesi/albumeillesi/soittolistoillesi sovelluksen käynnistysten välillä. Palauttaaksesi toiston sijainnin, avaa soittolista ja napauta «Jatka toistoa» -painiketta.
 
 «Toista kaikki» – aloittaa uuden äänisoittimen jonon ja kappaleet toistetaan yksi kerrallaan ensimmäisestä kappaleesta (jos satunnaistoisto on pois päältä).
 
@@ -195,7 +195,7 @@ Jos olet ottanut käyttöön «Tallenna äänisoittimen tila» -vaihtoehdon sove
 
 ## Suoratoisto-ongelmien korjaaminen
 
-Joskus saatat kohdata ongelmia suoratoistaessasi musiikkia iCloud-kansiostasi. Tässä tapauksessa suosittelemme ottamaan käyttöön äänisoittimen välimuistin. Tämä ominaisuus lataa seuraavan kappaleen etukäteen nykyisen kappaleen soidessa, varmistaen sujuvat siirtymät ilman keskeytyksiä. Ottaaksesi äänisoittimen välimuistin käyttöön, siirry kohtaan Asetukset -> Äänisoitin -> Äänisoittimen välimuisti -> Ota käyttöön. Voit myös asettaa välimuistin koon niin, että vanhat kappaleet poistetaan pitäen välimuistin laitteesi rajan sisällä.
+Joskus saatat kohdata ongelmia suoratoistaessasi musiikkia iCloud-kansiostasi. Tässä tapauksessa suosittelemme ottamaan käyttöön äänisoittimen välimuistin. Tämä ominaisuus lataa seuraavan kappaleen etukäteen nykyisen kappaleen soidessa, varmistaen sujuvat siirtymät ilman keskeytyksiä. Ottaaksesi äänisoittimen välimuistin käyttöön, siirry kohtaan Asetukset -> Äänisoitin -> Toiston välimuisti ja ota Toiston välimuisti käyttöön. Voit myös asettaa välimuistin koon niin, että vanhat kappaleet poistetaan pitäen välimuistin laitteesi rajan sisällä.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="Äänisoittimen välimuistin ottaminen käyttöön asetuksissa" caption="Äänisoittimen välimuistin ottaminen käyttöön asetuksissa" width="600" >}}
 

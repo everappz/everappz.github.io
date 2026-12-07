@@ -85,7 +85,7 @@ Nu när du har den nödvändiga appen installerad, följ dessa steg för att kon
 **För iOS:**
 
 1. Öppna appen och navigera till fliken „Anslutningar".
-2. Tryck på „Anslut en molntjänst."
+2. Tryck på „Anslut en molnlagring."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="anslut en molntjänst" width="400" >}}
 
@@ -101,7 +101,7 @@ Nu när du har den nödvändiga appen installerad, följ dessa steg för att kon
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="välj filer i icloud drive-mapp" width="400"  >}}
 
-6. När du har valt mappen visas den i avsnittet „Molntjänster".
+6. När du har valt mappen visas den i avsnittet „Molnlagring".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="ansluten icloud drive-mapp på anslutningsskärmen" width="400"  >}}
 
@@ -116,7 +116,7 @@ Nu när du har den nödvändiga appen installerad, följ dessa steg för att kon
 **För MacOS:**
 
 1. Starta appen och klicka på „Alla anslutningar" i vänstra sidofältet.
-2. Välj „Anslut en molntjänst" för att börja lägga till en molntjänst.
+2. Välj „Anslut en molnlagring" för att börja lägga till en molnlagring.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="menyalternativet alla anslutningar på mac-skärmen" width="600"  >}}
 
@@ -136,7 +136,7 @@ Nu när du har den nödvändiga appen installerad, följ dessa steg för att kon
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="välj filer i icloud drive-mapp" width="600"  >}}
 
-7. Den valda mappen visas nu på skärmen „Alla anslutningar" under avsnittet „Molntjänster".
+7. Den valda mappen visas nu på skärmen „Alla anslutningar" under avsnittet „Molnlagring".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="alla anslutningar-skärmen med ansluten icloud drive-mapp" width="600"  >}}
 
@@ -152,11 +152,11 @@ Genom att följa dessa steg kan du njuta av din musik direkt från iCloud Drive,
 
 ## Lägg till låtar från iCloud Drive till musikbiblioteket
 
-Du kan också lägga till låtar från din iCloud Drive till „Musikbiblioteket" och alla spår kommer att grupperas efter artist, album, genre och kompositör efter att applikationen har läst spårens metadata.
+Du kan också lägga till låtar från din iCloud Drive till „Biblioteket" och alla spår kommer att grupperas efter artist, album, genre och kompositör efter att applikationen har läst spårens metadata.
 
-1. För att lägga till musik i ditt „Musikbibliotek", välj menyalternativet „Hela musikbiblioteket" i vänstra sidofältet.
-2. Tryck på tre prickar i övre högra hörnet på skärmen „Musikbibliotek".
-3. Välj menyalternativet „+ Lägg till musik" för att öppna filväljaren.
+1. För att lägga till musik i ditt „Bibliotek", välj menyalternativet „Hela biblioteket" i vänstra sidofältet.
+2. Tryck på tre prickar i övre högra hörnet på skärmen „Bibliotek".
+3. Välj menyalternativet „+ Lägg till filer" för att öppna filväljaren.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="lägg till musik i biblioteket" caption="Lägg till musik i biblioteket" width="600" >}}
 
@@ -179,7 +179,7 @@ Du kan också lägga till iCloud-filer till en spellista och ändra låtordninge
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="lägg till låtar i en spellista" caption="Lägg till låtar i en spellista" width="600" >}}
 
-5. På nästa skärm välj de filer du vill lägga till i en spellista och tryck på knappen „Färdig" för att bekräfta valet.
+5. På nästa skärm välj de filer du vill lägga till i en spellista och tryck på knappen „Klar" för att bekräfta valet.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="välj låtar för en spellista" caption="Välj låtar för en spellista" width="600" >}}
 
@@ -187,15 +187,15 @@ Du kan också lägga till iCloud-filer till en spellista och ändra låtordninge
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="spellista med tillagda icloud drive-låtar" caption="Spellista med tillagda iCloud Drive-låtar" width="600" >}}
 
-Om du har aktiverat alternativet „Spara ljudspelarens tillstånd" i applikationens Inställningar — kommer uppspelningspositionen att sparas för alla dina mappar/album/spellistor mellan appstarter. För att återställa uppspelningspositionen öppna en spellista och tryck på knappen „Fortsätt uppspelning".
+Om du har aktiverat alternativet „Spara uppspelningskö" i applikationens Inställningar — kommer uppspelningspositionen att sparas för alla dina mappar/album/spellistor mellan appstarter. För att återställa uppspelningspositionen öppna en spellista och tryck på knappen „Fortsätt uppspelningen".
 
-„Spela alla" — startar en ny ljudspelarkö och låtarna spelas en efter en från den första låten (om slumpläge är inaktiverat).
+„Spela allt" — startar en ny ljudspelarkö och låtarna spelas en efter en från den första låten (om slumpläge är inaktiverat).
 
-„Blanda alla" — startar en ny ljudspelarkö och blandar alla låtar från denna spellista innan uppspelningen börjar.
+„Blanda allt" — startar en ny ljudspelarkö och blandar alla låtar från denna spellista innan uppspelningen börjar.
 
 ## Åtgärda streamingproblem
 
-Ibland kan du stöta på problem när du streamar musik från din iCloud-mapp. I det fallet rekommenderar vi att du aktiverar ljudspelarens cache. Denna funktion förladdar nästa låt medan den aktuella spelas, vilket säkerställer smidiga övergångar utan avbrott. För att aktivera ljudspelarens cache, gå till Inställningar -> Ljudspelare -> Ljudspelarens cache -> Aktivera. Du kan också ställa in cachestorleken så att gamla spår raderas och cachen hålls inom gränsen på din enhet.
+Ibland kan du stöta på problem när du streamar musik från din iCloud-mapp. I det fallet rekommenderar vi att du aktiverar ljudspelarens cache. Denna funktion förladdar nästa låt medan den aktuella spelas, vilket säkerställer smidiga övergångar utan avbrott. För att aktivera ljudspelarens cache, gå till Inställningar -> Ljudspelare -> Uppspelningscache och slå på Uppspelningscache. Du kan också ställa in cachestorleken så att gamla spår raderas och cachen hålls inom gränsen på din enhet.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="aktivera ljudspelarens cache i inställningar" caption="Aktivera ljudspelarens cache i inställningar" width="600" >}}
 

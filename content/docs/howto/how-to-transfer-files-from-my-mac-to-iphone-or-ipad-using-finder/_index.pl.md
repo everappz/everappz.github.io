@@ -106,9 +106,9 @@ Aby odtwarzać pliki skopiowane z komputera na urządzenie iOS, otwórz aplikacj
 
 ### Za pomocą wbudowanego menedżera plików  
 1. Otwórz sekcję „Pliki lokalne".
-2. Stuknij przycisk „Więcej akcji" w prawym górnym rogu i wybierz „Wybrać" z menu.
+2. Stuknij przycisk „Więcej akcji" w prawym górnym rogu i wybierz „Wybierz" z menu.
 3. Wybierz pliki, które chcesz usunąć.
-4. Stuknij akcję „Usunąć" (jeśli nie jest widoczna, stuknij menu „Więcej akcji").
+4. Stuknij akcję „Usuń" (jeśli nie jest widoczna, stuknij menu „Więcej akcji").
 5. Potwierdź usunięcie.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

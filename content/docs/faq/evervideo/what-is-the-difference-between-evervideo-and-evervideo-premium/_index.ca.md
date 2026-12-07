@@ -40,14 +40,6 @@ Un cop actualitzeu l'app, veureu la pantalla d'estat Premium amb els detalls de 
   {{< ls-card title="" subtitle="Pantalla d'ús de Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Proveu Premium gratuïtament
-
-A més, hi ha una oportunitat per temps limitat de '**Provar Premium gratuïtament**'. Podeu accedir a aquesta funció a través del menú 'Provar Premium gratuïtament'. Simplement veient un anunci o difonent la paraula sobre l'app entre els vostres amics, podeu desbloquejar la versió Premium gratuïtament durant aquest període promocional. Això us dona l'oportunitat d'experimentar les funcions premium sense cap compromís econòmic.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Pantalla de prova de Premium gratuïtament" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo gratuït
 
 - Mostra anuncis que poden interrompre la vostra experiència de visualització.

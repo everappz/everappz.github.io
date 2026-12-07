@@ -55,7 +55,7 @@ Tohle je velká novinka pro fanoušky vlastního streamování videa. Evervideo 
 - **Jellyfin** — **zcela zdarma a open-source** mediální server (komunitní fork Emby). Zvládá filmy, TV, hudbu, knihy a domácí video. Žádné účty, žádná telemetrie, žádná předplatná. Volba pro uživatele, kteří chtějí vlastní streamování bez komerčních závazků.
 - **Emby** — **freemium** mediální server. Základní server je zdarma; **Emby Premiere** je jednorázový nebo roční nákup, který odemkne mobilní aplikace, offline synchronizaci, režim Cinema a další. Evervideo se připojuje ke knihovnám zdarma i Premiere.
 
-Ať už provozujete jakýkoli server, Evervideo streamuje vaši kompletní knihovnu — filmy, seriály, domácí videa a vložené stopy titulků — s ekvalizérem videa, podporou 360°, Picture-in-Picture, AirPlay a Chromecast.
+Ať už provozujete jakýkoli server, Evervideo streamuje vaši kompletní knihovnu — filmy, seriály, domácí videa a vložené stopy titulků — s ekvalizérem videa, podporou 360°, režimu Obraz v obraze, AirPlay a Chromecast.
 
 ### Nové síťové protokoly: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Sledování videí na celé obrazovce by mělo být snadné. Evervideo 1.7 zavá
 
 ### Dvojité klepnutí — Skok dopředu nebo dozadu
 
-Dvakrát klepněte na **pravou stranu** obrazovky pro **posun dopředu** o nastavitelný počet sekund. Dvakrát klepněte na **levou stranu** pro **skok zpět**. Interval (výchozí: 10 sekund) můžete změnit v **Nastavení → Přehrávání → Interval skoku gestem** — vyberte cokoli od 5 sekund (pro jemné hledání) až po 60 sekund (pro přeskakování úvodních titulků).
+Dvakrát klepněte na **pravou stranu** obrazovky pro **posun dopředu** o nastavitelný počet sekund. Dvakrát klepněte na **levou stranu** pro **skok zpět**. Intervaly (výchozí: 10 sekund) můžete změnit v **Nastavení → Multimediální přehrávač → Personalizace** v položkách **Přeskočit čas vpřed** a **Přeskočit čas zpět** — vyberte cokoli od 5 sekund (pro jemné hledání) až po 60 sekund (pro přeskakování úvodních titulků).
 
 Je to gesto, které uživatelé YouTube a Netflixu okamžitě poznají, a teď je nativní v Evervideo pro jakékoli video z jakéhokoli zdroje.
 
@@ -184,7 +184,7 @@ Při přehrávání videa na celé obrazovce **dvakrát klepněte na pravou stra
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu změnit interval skoku dvojklikem?" closed="true" %}}
-Ano. Přejděte do **Nastavení → Přehrávání → Interval skoku gestem** a vyberte hodnotu mezi 5 a 60 sekundami. Většina uživatelů ho ponechává na 10 nebo 15 sekundách.
+Ano. Přejděte do **Nastavení → Multimediální přehrávač → Personalizace** a poté nastavte **Přeskočit čas vpřed** a **Přeskočit čas zpět** na hodnotu mezi 5 a 60 sekundami. Většina uživatelů ho ponechává na 10 nebo 15 sekundách.
 {{% /ls-details %}}
 
 {{% ls-details title="Co je Wi-Fi Drive v Evervideo?" closed="true" %}}

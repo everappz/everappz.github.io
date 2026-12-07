@@ -75,7 +75,7 @@ Tak. Evertag używa wyłącznie **oficjalnych SDK dostawców chmury i szyfrowany
 Token uwierzytelniający jest przechowywany na Twoim urządzeniu w bezpiecznym systemowym **Pęku kluczy**, nigdy nie jest wysyłany na nasze serwery. Pliki pobrane z połączonej usługi w chmurze są umieszczane w katalogu „Dokumenty" aplikacji i możesz je usunąć w dowolnym momencie za pomocą wbudowanego menedżera plików.<br><br>
 
 Evertag nie udostępnia żadnych informacji z Twojego połączonego konta w chmurze. Możesz cofnąć dostęp w dowolnym momencie:<br>
-• W Evertag — otwórz konto w chmurze, dotknij **…** i wybierz **Rozłączyć**. Token uwierzytelniający zostanie usunięty z urządzenia.<br>
+• W Evertag — otwórz konto w chmurze, dotknij **…** i wybierz **Rozłącz**. Token uwierzytelniający zostanie usunięty z urządzenia.<br>
 • Na stronie dostawcy chmury — zaloguj się, przejdź do strony aplikacji zewnętrznych / połączonych aplikacji i usuń Evertag z listy.<br><br>
 
 Jeśli usuniesz Evertag ze swojego urządzenia, wszystkie pobrane dane i tokeny dostępu zostaną usunięte wraz z nim.<br><br>
@@ -88,7 +88,7 @@ Evertag korzysta z minimalnego zestawu usług do analityki i raportowania awarii
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę chronić Evertag kodem PIN lub Face ID?" closed="true" %}}
-Tak. Otwórz **Ustawienia → Kod PIN** i ustaw 4- lub 6-cyfrowy kod. Po włączeniu Evertag będzie prosić o podanie kodu PIN (lub Face ID / Touch ID, jeśli zdecydujesz się go włączyć) za każdym razem, gdy aplikacja przejdzie na pierwszy plan.<br><br>
+Tak. Otwórz **Ustawienia → Kod dostępu** i ustaw 4- lub 6-cyfrowy kod. Po włączeniu Evertag będzie prosić o podanie kodu PIN (lub Face ID / Touch ID, jeśli zdecydujesz się go włączyć) za każdym razem, gdy aplikacja przejdzie na pierwszy plan.<br><br>
 
 Kod PIN jest przechowywany lokalnie w Pęku kluczy iOS — nie ma możliwości odzyskania przez internet. Wyłącz go z tego samego ekranu Ustawień, jeśli nie potrzebujesz już ochrony.<br><br>
 {{% /ls-details %}}
@@ -117,7 +117,7 @@ Tak. Otwórz **Ustawienia → Edytor tagów audio → Opcje zapisu tagów** i pr
 • **ID3v2.4 włączone** (domyślnie) — nowoczesny standard z pełną obsługą UTF-8, wielowartościowymi ramkami i bogatszymi metadanymi. Idealny do aktualnych odtwarzaczy komputerowych, menedżerów muzyki i większości nowoczesnych samochodowych systemów audio.<br>
 • **ID3v2.4 wyłączone** — zapisuje tagi w szerzej obsługiwanym formacie **ID3v2.3**. Użyj tego, jeśli starsze urządzenie, samochodowy system audio lub oprogramowanie DJ wyświetla puste tagi po edycji.<br><br>
 
-Ta sama strona ustawień udostępnia opcję **Zduplikowane tagi**, która zapisuje wspólne metadane w obu sekcjach ID3 pliku w celu zapewnienia maksymalnej zgodności ze starszymi odtwarzaczami.<br><br>
+Ta sama strona ustawień udostępnia opcję **Duplikuj tagi**, która zapisuje wspólne metadane w obu sekcjach ID3 pliku w celu zapewnienia maksymalnej zgodności ze starszymi odtwarzaczami.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evertag może naprawić zniekształcone lub uszkodzone znaki w tagach audio (cyrylica, chiński, japoński itp.)?" closed="true" %}}
@@ -128,7 +128,7 @@ Aby z niego skorzystać:<br>
 2. Dotknij przycisku **Normalizuj kodowanie** pod okładką.<br>
 3. Zapisz plik.<br><br>
 
-Jeśli nie widzisz przycisku, włącz go w **Ustawienia → Edytor tagów audio → Przyciski na ekranie głównym**. Naprawy kodowania są szczególnie przydatne w przypadku bibliotek pierwotnie otagowanych w systemie Windows, gdzie czytniki tagów domyślnie używają ANSI / CP-1251 / Shift-JIS zamiast UTF-8.<br><br>
+Jeśli nie widzisz przycisku, włącz go w **Ustawienia → Edytor tagów audio → Przyciski na głównym ekranie**. Naprawy kodowania są szczególnie przydatne w przypadku bibliotek pierwotnie otagowanych w systemie Windows, gdzie czytniki tagów domyślnie używają ANSI / CP-1251 / Shift-JIS zamiast UTF-8.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jakie usługi chmurowe są obsługiwane?" closed="true" %}}
@@ -140,7 +140,7 @@ Możesz też połączyć dowolny osobisty NAS, Apple Time Capsule lub komputer o
 {{% /ls-details %}}
 
 {{% ls-details title="Jak dodać nowe konto w chmurze?" closed="true" %}}
-Otwórz kartę **Połączenia** → dotknij **Połącz z chmurą** → wybierz dostawcę z listy (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru lub Baidu Pan) → zaloguj się na oficjalnej stronie dostawcy → dotknij **Zrobione**.<br><br>
+Otwórz kartę **Pliki** → dotknij **Połącz pamięć w chmurze** → wybierz dostawcę z listy (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru lub Baidu Pan) → zaloguj się na oficjalnej stronie dostawcy → dotknij **Gotowe**.<br><br>
 
 Jeśli połączenie się nie powiedzie, sprawdź ponownie swoje połączenie z internetem i dane logowania oraz upewnij się, że uwierzytelnianie dwuetapowe jest poprawnie skonfigurowane dla tej usługi. W wersji **Premium** możesz dodać nieograniczoną liczbę kont i przypiąć głęboko zagnieżdżone foldery do listy **Szybki dostęp** u góry ekranu Połączeń, aby przeglądać jednym dotknięciem.<br><br>
 {{% /ls-details %}}
@@ -154,23 +154,23 @@ Gdy dotkniesz zdalnego pliku:<br>
 3. Po **Zapisz** zaktualizowany plik jest ponownie przesyłany do tej samej lokalizacji w chmurze.<br>
 4. Tymczasowa kopia jest usuwana (lub zachowywana, w zależności od **Ustawienia → Edytor tagów audio → Edytuj pliki online**).<br><br>
 
-Możesz kontrolować sposób zapisywania w **Ustawienia → Edytor tagów audio → Aktualizuj pliki online**: pytaj przed każdym zapisem, zawsze przesyłaj automatycznie lub pomijaj przesyłanie (tylko lokalne edycje).<br><br>
+Możesz kontrolować sposób zapisywania w **Ustawienia → Edytor tagów audio → Zaktualizuj pliki online**: pytaj przed każdym zapisem, zawsze przesyłaj automatycznie lub pomijaj przesyłanie (tylko lokalne edycje).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę używać Evertag z NAS, takim jak Synology, QNAP, Asustor lub Apple Time Capsule?" closed="true" %}}
 Tak. Połącz dowolny NAS za pomocą protokołu **SMB** lub **WebDAV** — to dwa protokoły obsługiwane przez wszystkich głównych producentów NAS (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) od razu po wyjęciu z pudełka.<br><br>
 
-• **SMB** — dotknij **Połącz z chmurą → SMB**, wpisz `smb://adres-ip-nas/nazwa-folderu-udostępnionego`, wybierz wersję protokołu (Auto / SMB1 / SMB2), wpisz login i hasło, dotknij **Zrobione**. Pełny samouczek: [Strumieniuj muzykę z Mac lub PC przez SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — dotknij **Połącz pamięć w chmurze → SMB**, wpisz `smb://adres-ip-nas/nazwa-folderu-udostępnionego`, wybierz wersję protokołu (Wersja automatyczna / SMB1 / SMB2), wpisz login i hasło, dotknij **Gotowe**. Pełny samouczek: [Strumieniuj muzykę z Mac lub PC przez SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — ten sam przepływ, ale wpisz `http://nazwa-serwera` lub `https://nazwa-serwera` dla SSL. Pełny samouczek: [Podłącz pamięć NAS przez WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — obsługiwany jako integracja pierwszej klasy (oddzielna od ogólnego WebDAV). Pełny samouczek: [Podłącz Synology NAS i słuchaj muzyki na iPhone lub Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Urządzenia nadające w sieci lokalnej pojawiają się również automatycznie w sekcji **Dostępne urządzenia** na ekranie Połączeń.<br><br>
+Urządzenia nadające w sieci lokalnej pojawiają się również automatycznie w obszarze **Dostępne urządzenia** w sekcji **Sieć lokalna** karty Pliki.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak automatycznie aktualizować metadane pliku w usłudze chmurowej po edycji?" closed="true" %}}
-Zachowanie zapisu plików w chmurze jest kontrolowane w **Ustawienia → Edytor tagów audio → Aktualizuj pliki online** za pomocą trzech opcji:<br><br>
+Zachowanie zapisu plików w chmurze jest kontrolowane w **Ustawienia → Edytor tagów audio → Zaktualizuj pliki online** za pomocą trzech opcji:<br><br>
 
-• **Pokaż wiadomość potwierdzającą** *(domyślnie)* — aplikacja pyta przed przesłaniem edytowanego pliku z powrotem do chmury.<br>
+• **Wyświetl komunikat potwierdzenia** *(domyślnie)* — aplikacja pyta przed przesłaniem edytowanego pliku z powrotem do chmury.<br>
 • **Automatycznie aktualizuj metadane pliku** — aplikacja cicho ponownie przesyła plik natychmiast po dotknięciu **Zapisz** w edytorze tagów.<br>
 • **Nie aktualizuj metadanych pliku** — aplikacja całkowicie pomija przesyłanie; Twoje zmiany pozostają lokalne, a kopia w chmurze jest niezmieniona.<br><br>
 
@@ -178,11 +178,11 @@ Połącz to z **Ustawienia → Edytor tagów audio → Edytuj pliki online**, ab
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego moje zmiany nie pojawiają się po edycji pliku w chmurze?" closed="true" %}}
-Najpierw sprawdź, czy Twoje preferencje **Aktualizuj pliki online** nie są ustawione na **Nie aktualizuj metadanych pliku** — ten tryb przechowuje zmiany lokalnie i nigdy nie przesyła ich ponownie do chmury. Otwórz **Ustawienia → Edytor tagów audio → Aktualizuj pliki online** i zamiast tego wybierz **Pokaż wiadomość potwierdzającą** lub **Automatycznie aktualizuj metadane pliku**.<br><br>
+Najpierw sprawdź, czy Twoje preferencje **Zaktualizuj pliki online** nie są ustawione na **Nie aktualizuj metadanych pliku** — ten tryb przechowuje zmiany lokalnie i nigdy nie przesyła ich ponownie do chmury. Otwórz **Ustawienia → Edytor tagów audio → Zaktualizuj pliki online** i zamiast tego wybierz **Wyświetl komunikat potwierdzenia** lub **Automatycznie aktualizuj metadane pliku**.<br><br>
 
 Inne rzeczy do sprawdzenia:<br>
 • Masz **uprawnienia do zapisu** w folderze chmury. Niektóre współdzielone / tylko do odczytu katalogi WebDAV / SMB zaakceptują przesyłanie bez błędu, ale je odrzucą.<br>
-• Dostawca chmury nie wylogował Cię po cichu — otwórz konto i ponownie uwierzytelnij się z **Połączenia → … → Ustawienia**.<br>
+• Dostawca chmury nie wylogował Cię po cichu — otwórz konto i ponownie uwierzytelnij się z **Pliki → … → Ustawienia**.<br>
 • Klient komputerowy lub webowy usługi chmurowej może nadal synchronizować starą wersję. Poczekaj chwilę i odśwież.<br>
 • Jeśli korzystasz z **iCloud Drive**, plik może nadal być przesyłany z innego urządzenia. Otwórz plik w aplikacji Pliki iOS i upewnij się, że wskaźnik synchronizacji nie kręci się już.<br><br>
 
@@ -190,26 +190,26 @@ Nadal masz problem? Użyj **Ustawienia → Wyślij opinię** z formatem pliku, u
 {{% /ls-details %}}
 
 {{% ls-details title="Jak pobierać pliki z chmury?" closed="true" %}}
-Najpierw potrzebujesz co najmniej jednego połączonego konta w chmurze — otwórz ekran **Połączenia** i dodaj dostawcę.<br><br>
+Najpierw potrzebujesz co najmniej jednego połączonego konta w chmurze — otwórz kartę **Pliki** i dodaj dostawcę.<br><br>
 
 Aby pobrać pliki lub foldery:<br>
 1. Otwórz połączoną usługę chmurową.<br>
 2. Przejdź do folderu, który chcesz pobrać.<br>
-3. Dotknij przycisku **Więcej akcji** (`…`) w prawym górnym rogu i wybierz **Wybrać**.<br>
+3. Dotknij przycisku **Więcej akcji** (`…`) w prawym górnym rogu i wybierz **Wybierz**.<br>
 4. Zaznacz pliki lub foldery, których potrzebujesz, a następnie dotknij **Pobierz**.<br><br>
 
-Pobrane pliki trafiają do folderu **Pliki lokalne → Pobrania** i pojawiają się w **kolejce transferu** — otwórz ją z ikony kręcących się strzałek w lewym górnym rogu ekranu Pliki lokalne. Możesz zmienić domyślny folder docelowy w **Ustawienia → Menedżer plików → Zapisuj pobrane pliki do** i przełączać transfery w tle z tego samego ekranu.<br><br>
+Pobrane pliki trafiają do folderu **Pliki → Pobrania** i pojawiają się w **kolejce transferu** — otwórz ją z **Ustawienia → Menedżer plików → Zadania transferu plików** lub za pomocą przycisku **Transfer plików**, który pojawia się na pasku nawigacji podczas trwania transferów. Możesz zmienić domyślny folder docelowy w **Ustawienia → Menedżer plików → Zapisuj pobrane pliki do** i przełączać transfery w tle z tego samego ekranu.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zarządzać plikami w sieciowym magazynie danych?" closed="true" %}}
-Otwórz folder w chmurze, dotknij przycisku **…** w prawym górnym rogu i wybierz **Wybrać**, aby wejść w tryb zaznaczania. Obok każdego pliku i folderu pojawią się pola wyboru, dzięki którym możesz wybrać jeden lub wiele elementów.<br><br>
+Otwórz folder w chmurze, dotknij przycisku **…** w prawym górnym rogu i wybierz **Wybierz**, aby wejść w tryb zaznaczania. Obok każdego pliku i folderu pojawią się pola wyboru, dzięki którym możesz wybrać jeden lub wiele elementów.<br><br>
 
 Dostępne działania na zaznaczeniu:<br>
-• **Edytować tagi audio** — otwórz jeden lub kilka plików w [edytorze tagów](/docs/guide/evertag/evertag-guide-tag-editor/) (tryb wsadowy dla wielokrotnego zaznaczenia).<br>
-• **Pobierz** — skopiuj pliki lub foldery do sekcji **Pliki lokalne**.<br>
+• **Edytuj tagi audio** — otwórz jeden lub kilka plików w [edytorze tagów](/docs/guide/evertag/evertag-guide-tag-editor/) (tryb wsadowy dla wielokrotnego zaznaczenia).<br>
+• **Pobierz** — skopiuj pliki lub foldery do sekcji **Pliki w tej aplikacji**.<br>
 • **Przenieś** — przenieś element do innego folderu w tym samym koncie w chmurze.<br>
 • **Zmień nazwę** — zmień nazwę pliku lub folderu na zdalnym serwerze.<br>
-• **Usunąć** — trwale usuń plik lub folder z chmury (nieodwracalne).<br>
+• **Usuń** — trwale usuń plik lub folder z chmury (nieodwracalne).<br>
 • **Sortuj** — zmień kolejność według nazwy, rozmiaru lub daty edycji.<br>
 • **Siatka / Lista** — przełączaj między widokiem tabeli a widokiem miniatur.<br><br>
 
@@ -217,27 +217,27 @@ Jeśli nie ma miejsca na wszystkie akcje, pasek narzędzi pokazuje przycisk prze
 {{% /ls-details %}}
 
 {{% ls-details title="Jak edytować metadane plików muzycznych przechowywanych lokalnie na iPhone lub iPad?" closed="true" %}}
-Otwórz **Pliki lokalne** i przewiń do sekcji **Pliki na tym iPhone** (lub iPad / Mac).<br><br>
+Otwórz kartę **Pliki** i przewiń do sekcji **Pliki na tym iPhone** (lub iPad / Mac).<br><br>
 
 • Wybierz **Otwórz pliki…**, aby wybrać jeden lub więcej plików audio w dowolnym miejscu na urządzeniu, lub **Otwórz folder…**, aby wybrać cały folder.<br>
 • Potwierdź za pomocą **Otwórz** — pliki są natychmiast dodawane do edytora, **edytowane w miejscu** i nigdy nie są kopiowane do Evertag.<br><br>
 
 **Szybki dostęp do folderu na urządzeniu.** Pomiń selektor za każdym razem, dodając folder do sekcji:<br>
-1. Otwórz **Pliki lokalne**.<br>
+1. Otwórz kartę **Pliki**.<br>
 2. Przewiń do **Pliki na tym urządzeniu** i dotknij **Połącz folder**.<br>
 3. Wybierz folder z muzyką i dotknij **Otwórz**.<br><br>
 
-Folder pojawi się na liście **Pliki na tym iPhone** z dostępem do odczytu/zapisu — idealny dla bibliotek muzycznych przechowywanych w systemowej aplikacji Pliki lub w folderze udostępnionym przez inną aplikację. Aby później odłączyć, dotknij **…** obok folderu i wybierz **Rozłączyć**. Szczegółowy samouczek: [Odtwarzaj lokalną muzykę przechowywaną na iPhone lub Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+Folder pojawi się na liście **Pliki na tym iPhone** z dostępem do odczytu/zapisu — idealny dla bibliotek muzycznych przechowywanych w systemowej aplikacji Pliki lub w folderze udostępnionym przez inną aplikację. Aby później odłączyć, dotknij **…** obok folderu i wybierz **Rozłącz**. Szczegółowy samouczek: [Odtwarzaj lokalną muzykę przechowywaną na iPhone lub Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak przesyłać muzykę do Evertag z komputera?" closed="true" %}}
 Możesz podłączyć komputer lub NAS za pomocą **SMB**, **WebDAV**, **Wi-Fi Drive** lub **Udostępniania plików Finder** (iTunes File Sharing na starszym macOS).<br><br>
 
-**SMB** — dotknij **Połącz z chmurą → SMB**, wpisz `smb://adres-ip-komputera/nazwa-folderu-udostępnionego`, ustaw dane uwierzytelniające, dotknij **Zrobione**. Pełny samouczek: [Przesyłaj pliki z komputera na iPhone przez SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — dotknij **Połącz pamięć w chmurze → SMB**, wpisz `smb://adres-ip-komputera/nazwa-folderu-udostępnionego`, ustaw dane uwierzytelniające, dotknij **Gotowe**. Pełny samouczek: [Przesyłaj pliki z komputera na iPhone przez SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — ten sam przepływ z `http://nazwa-serwera` (lub `https://` dla SSL). Pełny samouczek: [Podłącz pamięć NAS przez WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — w pełni bezprzewodowy. Otwórz **Połączenia → Komputer → Połącz przez Wi-Fi** i uruchom serwer, a następnie otwórz pokazany adres URL w przeglądarce komputera i **przeciągnij i upuść** pliki na stronę. Oba urządzenia muszą być w tej samej sieci Wi-Fi. Pełny samouczek: [Bezprzewodowo przesyłaj pliki przez Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — w pełni bezprzewodowy. Otwórz **Pliki → Komputer → Połącz przez Wi-Fi** i uruchom serwer, a następnie otwórz pokazany adres URL w przeglądarce komputera i **przeciągnij i upuść** pliki na stronę. Oba urządzenia muszą być w tej samej sieci Wi-Fi. Pełny samouczek: [Bezprzewodowo przesyłaj pliki przez Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Udostępnianie plików Finder** (lub iTunes File Sharing na starszym macOS / Windows) — podłącz iPhone/iPad do komputera kablem, otwórz **Finder → twoje urządzenie → Pliki → Evertag** i przeciągnij pliki do folderu udostępnionego. Pełny samouczek: [Odtwarzaj lokalne pliki iTunes na iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -253,9 +253,9 @@ Użyj **trybu wsadowego**, aby zastosować tę samą zmianę metadanych do wielu
 
 **Z menedżera plików**<br>
 1. Otwórz folder zawierający pliki.<br>
-2. Dotknij przycisku **Więcej akcji** (`…`) → **Wybrać**.<br>
+2. Dotknij przycisku **Więcej akcji** (`…`) → **Wybierz**.<br>
 3. Zaznacz pliki, które chcesz edytować.<br>
-4. Dotknij **Edytować tagi audio**.<br><br>
+4. Dotknij **Edytuj tagi audio**.<br><br>
 
 **Z edytora tagów**<br>
 1. Otwórz dowolny plik z folderu.<br>
@@ -273,7 +273,7 @@ Możesz pobrać nową okładkę z:<br>
 • **Pliki lokalne / Pobrania** — dowolny obraz już na urządzeniu.<br>
 • **Połączonego konta w chmurze** — wskaż Evertag na plik JPG/PNG w chmurze.<br><br>
 
-Kontroluj jakość zapisywanego obrazu w **Ustawienia → Edytor tagów audio → Skalowanie okładki albumów** — Mały / Średni / Duży / Bardzo duży lub „Dezaktywowany" (Premium), aby zachować oryginalny rozmiar.<br><br>
+Kontroluj jakość zapisywanego obrazu w **Ustawienia → Edytor tagów audio → Skalowanie okładki albumu** — Mały / Średni / Duży / Bardzo duży lub „Dezaktywowane" (Premium), aby zachować oryginalny rozmiar.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Jak automatycznie znaleźć brakującą okładkę albumu?" closed="true" %}}
@@ -281,7 +281,7 @@ Dotknij przycisku **Wyszukaj okładkę albumu** pod okładką w edytorze tagów.
 
 Gdy pojawią się wyniki wyszukiwania, naciśnij długo obraz, który Ci się podoba, i wybierz **Zapisz do Zdjęć** w menu systemowym. Wróć do Evertag, dotknij **ikony aparatu** na okładce, wybierz **Biblioteka zdjęć** i zaznacz zapisany obraz — okładka jest stosowana do pliku. Przycisk Zapisz okładkę albumu (pod tym samym menu) pozwala też zarchiwizować bieżącą okładkę do folderu Dokumenty do ponownego użycia.<br><br>
 
-Jeśli przycisk Wyszukaj okładkę albumu nie jest widoczny, włącz go w **Ustawienia → Edytor tagów audio → Przyciski na ekranie głównym**.<br><br>
+Jeśli przycisk Wyszukaj okładkę albumu nie jest widoczny, włącz go w **Ustawienia → Edytor tagów audio → Przyciski na głównym ekranie**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evertag korzysta z MusicBrainz?" closed="true" %}}
@@ -298,11 +298,11 @@ Możesz też przechowywać identyfikatory MusicBrainz bezpośrednio: Album ID, A
 Teksty piosenek znajdują się w **rozszerzonym edytorze tagów**. Oto szybka ścieżka:<br><br>
 
 1. Dotknij pliku, aby otworzyć edytor tagów.<br>
-2. Dotknij **Pokaż rozszerzone tagi**, aby włączyć pełny zestaw pól.<br>
+2. Dotknij **Wyświetl rozszerzone tagi**, aby włączyć pełny zestaw pól.<br>
 3. Przewiń do sekcji **Lyrics unsynced** i dotknij pola.<br>
 4. Dotknij **Dodaj nową stronę** — każda strona tekstów ma własny **Język** i **Opis**, dzięki czemu jeden utwór może zawierać wiele tłumaczeń.<br>
 5. W polu **Tekst** wklej zwykłe teksty lub **teksty w formacie LRC (z znacznikami czasu)** — placeholder pokazuje przykład.<br>
-6. Dotknij **Zrobione** na każdym ekranie, a następnie **Zapisz**, aby zapisać teksty do pliku audio.<br><br>
+6. Dotknij **Gotowe** na każdym ekranie, a następnie **Zapisz**, aby zapisać teksty do pliku audio.<br><br>
 
 **Nie chcesz ich wpisywać?** Edytor tekstów ma jednoklickowe **skróty do wyszukiwania** w najpopularniejszych bazach danych tekstów — wypełnione z góry artystą i tytułem bieżącego utworu:<br>
 • **Lrclib** — podstawowe źródło **zsynchronizowanych tekstów (LRC)**.<br>
@@ -325,10 +325,10 @@ W celu samodzielnego znalezienia odpowiedzi sprawdź [Przewodnik użytkownika](/
 Usunięcie aplikacji z iOS, iPadOS lub macOS usuwa **wszystkie** pliki utworzone przez Evertag, w tym pobrane piosenki, zapisane miniatury, okładki albumów, ustawienia, kod PIN i tokeny uwierzytelniające dla połączonych kont w chmurze.<br><br>
 
 Jeśli wolisz zachować aplikację, ale zwolnić miejsce bez odinstalowania:<br>
-• **Ustawienia → Menedżer plików → Miniatury plików → Usuń wszystkie** — usuwa zapisane miniatury.<br>
-• **Ustawienia → Menedżer plików → Usuń pliki tymczasowe** — czyści folder cache.<br>
-• Otwórz **Pliki lokalne → Pobrania** i usuń pojedyncze pliki lub foldery, których już nie potrzebujesz.<br>
-• Odłącz konta w chmurze z ekranu **Połączenia**, aby usunąć ich tokeny uwierzytelniające.<br><br>
+• **Ustawienia → Menedżer plików → Przechowywanie miniatur → Usuń wszystko** — usuwa zapisane miniatury.<br>
+• **Ustawienia → Menedżer plików → Pliki tymczasowe → Usuń wszystko** — czyści folder cache.<br>
+• Otwórz **Pliki → Pobrania** i usuń pojedyncze pliki lub foldery, których już nie potrzebujesz.<br>
+• Odłącz konta w chmurze z karty **Pliki**, aby usunąć ich tokeny uwierzytelniające.<br><br>
 
 Pliki po stronie chmury nigdy nie są usuwane przez odinstalowanie Evertag — pozostają na serwerach dostawcy chmury i można do nich uzyskać dostęp z dowolnego klienta webowego.<br><br>
 {{% /ls-details %}}

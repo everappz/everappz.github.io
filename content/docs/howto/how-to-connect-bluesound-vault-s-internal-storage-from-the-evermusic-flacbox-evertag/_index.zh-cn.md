@@ -10,9 +10,9 @@ readingTime: 1
 {{< ls-author-byline >}}
 
 
-**摘要：** 使用Evermusic、Flacbox或Evertag通过SMB连接到Bluesound VAULT的内部存储。在BluOS应用中找到VAULT的IP地址，将其作为SMB连接输入并使用访客访问，然后开始播放或管理您的音乐文件。
+**摘要：** 使用Evermusic、Flacbox或Evertag通过SMB连接到Bluesound VAULT的内部存储。在BluOS应用中找到VAULT的IP地址，将其作为SMB连接输入并使用访客访问，然后开始播放或管理你的音乐文件。
 
-Bluesound VAULT拥有内部硬盘，可作为网络附加存储（NAS）使用。访问VAULT的内部硬盘可以让您从我们的应用Evermusic、Flacbox、Evertag中添加/删除文件、编辑元数据标签。
+Bluesound VAULT拥有内部硬盘，可作为网络附加存储（NAS）使用。访问VAULT的内部硬盘可以让你从我们的应用Evermusic、Flacbox、Evertag中添加/删除文件、编辑元数据标签。
 
 **以下是访问VAULT内部硬盘的步骤：**
 
@@ -24,7 +24,7 @@ Bluesound VAULT拥有内部硬盘，可作为网络附加存储（NAS）使用�
 
    ![Everappz应用程序](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. 打开"连接"界面，选择"连接云服务"菜单项。
+4. 打开"连接"界面，选择"连接云存储"菜单项。
 
    ![Evermusic连接界面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
@@ -50,11 +50,11 @@ Bluesound VAULT拥有内部硬盘，可作为网络附加存储（NAS）使用�
 
    ![Evermusic已打开的SMB服务器界面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_7995f7c14e0d457e9a41b0bebe9838ce~mv2.png)
 
-9. 您还可以使用内置文件管理器编辑文件。
+9. 你还可以使用内置文件管理器编辑文件。
 
    ![Evermusic文件管理器界面](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_d925743af9384755a17b699b304d70af~mv2.png)
 
-通过这些简单的步骤，您可以轻松访问Bluesound VAULT的内部硬盘，并使用Evermusic、Flacbox或Evertag控制您的音乐库。
+通过这些简单的步骤，你可以轻松访问Bluesound VAULT的内部硬盘，并使用Evermusic、Flacbox或Evertag控制你的音乐库。
 
 ## 常见问题
 
@@ -63,7 +63,7 @@ Bluesound VAULT拥有内部硬盘，可作为网络附加存储（NAS）使用�
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在Bluesound VAULT上编辑音乐标签吗？" closed="true" %}}
-可以。使用Evertag，您可以编辑直接存储在VAULT内部硬盘上的音频文件的元数据标签（标题、艺术家、专辑等）。
+可以。使用Evertag，你可以编辑直接存储在VAULT内部硬盘上的音频文件的元数据标签（标题、艺术家、专辑等）。
 {{% /ls-details %}}
 
 {{% ls-details title="Bluesound VAULT支持哪些协议？" closed="true" %}}
@@ -71,5 +71,5 @@ Bluesound VAULT通过SMB（Server Message Block）公开其内部存储。Evermu
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在不将文件复制到iPhone的情况下从VAULT串流音乐吗？" closed="true" %}}
-可以。通过SMB连接后，您可以直接从VAULT的内部驱动器串流音频文件，无需将其复制到您的设备。
+可以。通过SMB连接后，你可以直接从VAULT的内部驱动器串流音频文件，无需将其复制到你的设备。
 {{% /ls-details %}}

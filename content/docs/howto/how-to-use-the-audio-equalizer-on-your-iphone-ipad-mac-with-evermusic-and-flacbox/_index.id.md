@@ -10,13 +10,13 @@ keywords: ["equalizer audio iPhone", "preset EQ Evermusic", "equalizer 10 band F
 {{< ls-author-byline >}}
 
 
-**Ringkasan:** Evermusic dan Flacbox menyertakan equalizer audio profesional 10 band dengan preset (Rock, Hip-Hop, Bass Booster, dan lainnya), pembuatan preset kustom, dan preamplifier untuk peningkatan volume. Tersedia di iPhone, iPad, dan Mac.
+**Ringkasan:** Evermusic dan Flacbox menyertakan equalizer audio profesional 10 band dengan preset (Rock, Hip-Hop, Bass Booster, dan lainnya), pembuatan preset kustom, dan prapenguat untuk peningkatan volume. Tersedia di iPhone, iPad, dan Mac.
 
 Dalam hal pemutar audio, menemukan equalizer yang tepat dapat membuat perbedaan besar dalam pengalaman mendengarkan musik Anda. Aplikasi audio kami, **Evermusic** dan **Flacbox**, menonjol sebagai pemutar berfitur lengkap yang dilengkapi dengan equalizer profesional 10 band dan berbagai fitur menarik.
 
 Di dunia yang sempurna, di mana file musik dan headphone sempurna, equalizer mungkin tampak tidak diperlukan. Namun, kehidupan sehari-hari kita sering melibatkan lingkungan mendengarkan yang kurang ideal — bepergian, berolahraga, atau berjalan di jalan-jalan kota yang bising. Situasi ini, dikombinasikan dengan keterbatasan headphone standar, memerlukan kekuatan penyesuaian EQ. Equalizer memungkinkan Anda menyetel keseimbangan frekuensi, mengompensasi headphone atau speaker yang tidak sempurna, dan beradaptasi dengan kebisingan latar belakang. Baik Anda meningkatkan bass dan treble untuk suasana pesta atau menyetel suara untuk sesi DJ, equalizer kami menawarkan peningkatan audio kreatif untuk meningkatkan pengalaman mendengarkan Anda.
 
-## Bagaimana Equalizer di Evermusic dan Flacbox Bekerja?
+## Bagaimana Ekualiser di Evermusic dan Flacbox Bekerja?
 
 Aplikasi kami memiliki equalizer 10 band yang kuat, menawarkan kontrol presisi atas frekuensi suara tertentu. Begini cara kerjanya:
 
@@ -28,18 +28,18 @@ Aplikasi kami memiliki equalizer 10 band yang kuat, menawarkan kontrol presisi a
 
 **Buat Preset Anda Sendiri:** Merasa kreatif? Buat dan simpan preset equalizer kustom Anda untuk menyesuaikan preferensi unik atau peralatan audio Anda.
 
-**Gain Preamplifier:** Jika trek Anda kurang volume, gunakan slider preamplifier untuk meningkatkan output dan menikmati suara yang lebih keras dan jernih.
+**Gain Prapenguat:** Jika trek Anda kurang volume, gunakan slider prapenguat untuk meningkatkan output dan menikmati suara yang lebih keras dan jernih.
 
-**Indikator Level Audio:** Setelah lagu diputar, Anda dapat memeriksa indikator level output dan menyesuaikan gain preamplifier sesuai kebutuhan.
+**Indikator Level Audio:** Setelah lagu diputar, Anda dapat memeriksa indikator level output dan menyesuaikan gain prapenguat sesuai kebutuhan.
 
-## Mengaktifkan Equalizer di Evermusic dan Flacbox
+## Mengaktifkan Ekualiser di Evermusic dan Flacbox
 
 Sangat mudah untuk mengaktifkan dan menyesuaikan equalizer di aplikasi kami:
 
 1. Buka layar **Pemutar Audio** di Evermusic atau Flacbox.  
-2. Ketuk **ikon equalizer** di bagian bawah layar.  
+2. Ketuk **ikon ekualiser** di bagian bawah layar.  
 3. Alihkan sakelar di bagian atas untuk mengaktifkan equalizer.  
-   (Sebagai alternatif, buka **Pengaturan > Pemutar Audio > Equalizer Audio**)
+   (Sebagai alternatif, buka **Pengaturan > Pemutar audio > Ekualiser audio**)
 
 4. Pilih dari berbagai opsi preset di menu pop-up.
 
@@ -53,13 +53,13 @@ Sangat mudah untuk mengaktifkan dan menyesuaikan equalizer di aplikasi kami:
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Untuk peningkatan volume ekstra, gunakan slider **preamplifier**.
+7. Untuk peningkatan volume ekstra, gunakan slider **prapenguat**.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 
 ## Mengelola Konfigurasi Preset
 
-Di sudut kiri atas layar equalizer, ketuk tombol **Lebih banyak tindakan** (tiga titik) untuk mengakses opsi lanjutan:
+Di sudut kiri atas layar equalizer, ketuk tombol **Tindakan lainnya** (tiga titik) untuk mengakses opsi lanjutan:
 
 - **Impor Konfigurasi:** Muat file equalizer yang tersimpan.  
 - **Ekspor Konfigurasi:** Simpan preset Anda ke file.  
@@ -68,7 +68,7 @@ Di sudut kiri atas layar equalizer, ketuk tombol **Lebih banyak tindakan** (tiga
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_342cfe573a0b428285cc42a95dfaa6c6~mv2.png" width="400" >}}
 
-## Preset Equalizer Bawaan
+## Preset Ekualiser Bawaan
 
 Evermusic dan Flacbox menyertakan 22 preset bawaan. 10 band sesuai dengan frekuensi: 32 Hz, 64 Hz, 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 4 kHz, 8 kHz, dan 16 kHz. Semua nilai dalam dB.
 
@@ -117,12 +117,12 @@ Ya. Setelah Anda mengaktifkan equalizer dan memilih preset, itu berlaku untuk se
 Ya. Anda dapat membuat, menyimpan, dan beralih di antara beberapa preset kustom. Gunakan fitur Ekspor untuk mencadangkannya.
 {{% /ls-details %}}
 
-{{% ls-details title="Apakah preamplifier menyebabkan distorsi?" closed="true" %}}
-Bisa jika diatur terlalu tinggi. Perhatikan indikator level audio saat menyesuaikan. Jika levelnya terpotong (mencapai puncak), kurangi sedikit gain preamplifier.
+{{% ls-details title="Apakah prapenguat menyebabkan distorsi?" closed="true" %}}
+Bisa jika diatur terlalu tinggi. Perhatikan indikator level audio saat menyesuaikan. Jika levelnya terpotong (mencapai puncak), kurangi sedikit gain prapenguat.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah equalizer tersedia di Evermusic dan Flacbox?" closed="true" %}}
-Ya. Kedua aplikasi menyertakan equalizer 10 band yang sama dengan preset, preset kustom, dan preamplifier.
+Ya. Kedua aplikasi menyertakan equalizer 10 band yang sama dengan preset, preset kustom, dan prapenguat.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya membagikan preset EQ saya dengan orang lain?" closed="true" %}}

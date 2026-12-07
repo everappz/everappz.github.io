@@ -32,7 +32,7 @@ Trên màn hình tiếp theo, chọn vị trí tệp. Các tùy chọn được 
 
 ![chọn vị trí tệp](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Hãy chọn bộ nhớ đám mây đã kết nối và mở thư mục chứa tệp danh sách phát. Các phần mở rộng tệp danh sách phát được hỗ trợ bao gồm M3U, M3U8 và CUE. Chọn tệp danh sách phát và nhấn 'Hoàn tất' để xác nhận lựa chọn của bạn.
+Hãy chọn bộ nhớ đám mây đã kết nối và mở thư mục chứa tệp danh sách phát. Các phần mở rộng tệp danh sách phát được hỗ trợ bao gồm M3U, M3U8 và CUE. Chọn tệp danh sách phát và nhấn 'Xong' để xác nhận lựa chọn của bạn.
 
 ![chọn tệp M3U](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Tuy nhiên, nếu bạn muốn nhập danh sách phát nằm trên thiết bị 
 
 Do chính sách bảo mật, ứng dụng chỉ có thể truy cập tệp bạn chọn bằng trình chọn tệp hệ thống. Tuy nhiên, tệp danh sách phát có thể bao gồm liên kết đến các tệp phương tiện khác trên thiết bị của bạn. Để nhập danh sách phát từ thiết bị, bạn phải chọn một thư mục chứa cả tệp danh sách phát và tất cả tệp phương tiện được liên kết. Trong trường hợp này, ứng dụng sẽ quét thư mục đã chọn, tìm tệp danh sách phát, xây dựng danh sách bài hát và nhập vào thư viện nhạc.
 
-Ngoài ra, bạn có thể nhập nhiều danh sách phát cùng lúc bằng cách nhấn nút "Thêm hành động" và chọn "Nhập danh sách phát từ thư mục". Ứng dụng sẽ quét nội dung thư mục, tìm các tệp danh sách phát được hỗ trợ và nhập chúng vào thư viện.
+Ngoài ra, bạn có thể nhập nhiều danh sách phát cùng lúc bằng cách nhấn nút "Thêm hành động", chọn "Nhập danh sách phát" và chọn nhiều tệp danh sách phát. Ứng dụng sẽ nhập tất cả danh sách phát đã chọn vào thư viện.
 
 ## Câu hỏi thường gặp
 
@@ -97,7 +97,7 @@ Tệp danh sách phát phải chứa đường dẫn chính xác đến các t�
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể nhập nhiều danh sách phát cùng lúc không?" closed="true" %}}
-Có. Sử dụng nút Thêm hành động và chọn "Nhập danh sách phát từ thư mục". Ứng dụng quét thư mục tìm tất cả tệp danh sách phát được hỗ trợ và nhập chúng trong một bước.
+Có. Sử dụng nút Thêm hành động, chọn "Nhập danh sách phát" và chọn nhiều tệp danh sách phát. Ứng dụng nhập tất cả chúng trong một bước.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có cần tạo danh sách phát thủ công không?" closed="true" %}}

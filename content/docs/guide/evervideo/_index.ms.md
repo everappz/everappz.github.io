@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Ketahui cara menggunakan Evervideo — pemain video awan semua-dalam-satu untuk iPhone, iPad, dan Mac. Strim dan muat turun video dari iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, dan S3 — serta Plex, Jellyfin, Emby, Subsonic, dan Navidrome. Picture-in-Picture, sarikata utama dan sekunder, penyama audio dan video, strim kamera IP RTSP, Chromecast, AirPlay 2, penyahkodan perkakasan H.264 / HEVC, integrasi perpustakaan Foto dan Apple Music, serta pemain kompak yang sentiasa berada di atas.'
+description: 'Ketahui cara menggunakan Evervideo — pemain video awan semua-dalam-satu untuk iPhone, iPad, dan Mac. Strim dan muat turun video dari iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, dan S3 — serta Plex, Jellyfin, Emby, Subsonic, dan Navidrome. Gambar dalam Gambar, sarikata terbenam dan luaran, penyama audio dan video, strim kamera IP RTSP, Chromecast, AirPlay 2, penyahkodan perkakasan H.264 / HEVC, integrasi perpustakaan Foto dan Apple Music, serta pemain kompak yang sentiasa berada di atas.'
 keywords: [
   "panduan Evervideo", "cara guna Evervideo", "pemain video awan iPhone", "pemain video Mac",
   "pemain MKV iOS", "pemain video FFmpeg", "pemain video HEVC iPhone",
-  "video Picture-in-Picture iPhone", "pemain video PiP iPad",
+  "video Gambar dalam Gambar iPhone", "pemain video PiP iPad",
   "pemain RTSP iPhone", "pemapar kamera IP", "pemain video DLNA",
   "klien Plex iPhone", "klien Jellyfin iOS", "klien Emby iPad",
-  "pemain sarikata iOS", "sarikata SRT VTT ASS", "sarikata sekunder iPhone",
+  "pemain sarikata iOS", "sarikata SRT VTT ASS",
   "penyama video iOS", "penyama audio pemain video", "DAC luaran video",
   "strim video dari Google Drive", "strim video dari Dropbox",
   "strim video dari OneDrive", "strim video dari iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "panduan", "pemain video", "PiP", "sarikata", "RTSP", "awan"
 
 Evervideo ialah pemain media awan berciri lengkap untuk iPhone, iPad, dan Mac yang mengubah mana-mana akaun storan awan, NAS, atau pelayan media menjadi perpustakaan media peribadi anda, tanpa perlu memuat naik semula apa-apa dan sambil mengekalkan kawalan penuh ke atas fail anda.
 
-Dibina atas enjin pemain berasaskan FFmpeg tersuai dengan penyahkodan H.264 dan HEVC dipercepat perkakasan, Evervideo memainkan hampir semua bekas dan codec moden — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, dan format FFmpeg lain — pada kualiti penuh, dengan penampan pintar untuk penstriman lancar melalui Wi-Fi atau selular. Picture-in-Picture mengekalkan video anda di atas setiap aplikasi lain, pemain kompak yang sentiasa berada di skrin membolehkan anda terus menonton semasa melayari perpustakaan, dan Chromecast serta AirPlay 2 menghantar main balik ke TV, HomePod, atau persediaan pembesar suara anda dengan satu ketik.
+Dibina atas enjin pemain berasaskan FFmpeg tersuai dengan penyahkodan H.264 dan HEVC dipercepat perkakasan, Evervideo memainkan hampir semua bekas dan codec moden — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, dan format FFmpeg lain — pada kualiti penuh, dengan penampan pintar untuk penstriman lancar melalui Wi-Fi atau selular. Gambar dalam Gambar mengekalkan video anda di atas setiap aplikasi lain, pemain kompak yang sentiasa berada di skrin membolehkan anda terus menonton semasa melayari perpustakaan, dan Chromecast serta AirPlay 2 menghantar main balik ke TV, HomePod, atau persediaan pembesar suara anda dengan satu ketik.
 
 Evervideo menyambung ke senarai sumber yang luas, semuanya dari satu aplikasi:
 
@@ -49,7 +49,7 @@ Anda boleh memilih trek video (rip Blu-ray berbilang strim), trek audio (trek ul
 - **Pemilihan trek sarikata** sempurna untuk pembelajaran bahasa.
 - **Fail sarikata luaran** (`.srt`, `.vtt`, `.ass`, `.ssa`) dimuatkan dari mana sahaja di peranti atau dari awan.
 - **libass** untuk rendering ASS / SSA yang bergaya sepenuhnya.
-- **Pemilihan fon per trek dan global** untuk sarikata.
+- Pemilihan **Saiz fon sari kata**.
 - **Pemilihan trek audio** pilih dubbing, ulasan, atau trek pengarah.
 - **Pemilihan trek video** untuk fail berbilang sudut atau berbilang versi.
 
@@ -57,9 +57,9 @@ Anda boleh memilih trek video (rip Blu-ray berbilang strim), trek audio (trek ul
 
 Dua penyama bersebelahan: penyama audio untuk menala bass dan treble (dengan import / eksport pratetap tersuai), dan penyama video untuk melaraskan kecerahan, kontras, ketepuan, dan rona (sekali lagi dengan import / eksport). Kedua-dua enjin juga mendedahkan kawalan audiofil: kadar sampel output audio, bilangan saluran, tempoh penimbal IO, dan mod campuran — untuk pengguna dengan DAC luaran dan penerima teater rumah.
 
-### Kast, AirPlay, dan Picture-in-Picture
+### Kast, AirPlay, dan Gambar dalam Gambar
 
-- **Picture-in-Picture (PiP):** terus menonton semasa menggunakan aplikasi lain.
+- **Gambar dalam Gambar (PiP):** terus menonton semasa menggunakan aplikasi lain.
 - **AirPlay 2:** hantar video ke Apple TV, HomePod, atau mana-mana pembesar suara / TV serasi AirPlay 2.
 - **Google Chromecast:** kast terus ke Chromecast atau TV berkemampuan Cast.
 - **Pemain kompak:** pemain mini berterusan di atas setiap skrin supaya anda boleh melayari perpustakaan tanpa kehilangan video.
@@ -70,7 +70,7 @@ Evervideo menggunakan SDK rasmi dan log masuk berasaskan OAuth dari setiap pembe
 
 ### Bermula dengan Evervideo
 
-Panduan ini membawa anda melalui setiap bahagian Evervideo di iPhone, iPad, dan Mac — daripada menyambung perkhidmatan awan, melayari perpustakaan anda, memuat turun dan memindahkan fail, mengurus senarai main, hingga melaraskan pemain media, penyama, sarikata, dan Picture-in-Picture. Gunakan kad di bawah untuk melompat terus ke bahagian yang anda perlukan.<br><br>
+Panduan ini membawa anda melalui setiap bahagian Evervideo di iPhone, iPad, dan Mac — daripada menyambung perkhidmatan awan, melayari perpustakaan anda, memuat turun dan memindahkan fail, mengurus senarai main, hingga melaraskan pemain media, penyama, sarikata, dan Gambar dalam Gambar. Gunakan kad di bawah untuk melompat terus ke bahagian yang anda perlukan.<br><br>
 
 {{< cards cols="2">}}
 
@@ -80,9 +80,9 @@ Panduan ini membawa anda melalui setiap bahagian Evervideo di iPhone, iPad, dan 
 
 {{< ls-card icon="collection" link="/docs/guide/evervideo/evervideo-guide-video-library" title="Perpustakaan Media" subtitle="Layari mengikut Album, Genre, Terkini, Kegemaran — serta perpustakaan Foto iOS dan perpustakaan Apple Music." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Senarai Main" subtitle="Bina senarai main dari awan, tempatan, Foto, atau perpustakaan Muzik, import M3U / M3U8 / CUE." >}}
+{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Senarai main" subtitle="Bina senarai main dari awan, tempatan, Foto, atau perpustakaan Muzik, import M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Pemain Media" subtitle="Picture-in-Picture, trek audio dan video, sarikata, penyama audio + video, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Pemain Media" subtitle="Gambar dalam Gambar, trek audio dan video, sarikata, penyama audio + video, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Tetapan" subtitle="Enjin audio, penyahkod video, sarikata, perpustakaan, pengurus fail, widget, peribadi, bahasa, sandaran." >}}
 

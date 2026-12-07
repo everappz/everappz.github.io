@@ -22,11 +22,11 @@ Evermusic en Flacbox zijn twee geavanceerde muziekspelers van Everappz voor iPho
 | **Ondersteunde formaten** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR, en meer | Alles wat Evermusic afspeelt, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) en alle door FFmpeg decodeerbare formaten (50+) |
 | **Tracker- / MOD-muziek** | Nee | Ja: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Echte gapless-weergave** | Ja | Nee |
-| **Crossfade-weergave** | Ja, instelbaar van 1 tot 30 seconden | Nee |
+| **Afspelen met crossfade** | Ja, instelbaar van 1 tot 30 seconden | Nee |
 | **Ruimtelijke audio** | Ja | Nee |
 | **Toonhoogte & tempo** | Time-pitch-algoritmen (tijddomein, spectraal, varispeed) | Onafhankelijke toonhoogte en tempo via de BASS-engine |
-| **Realtime audio-effecten** | Reverb, Delay, Distortion, Compressor, Crossfeed, Volumenormalisatie | Reverb (Freeverb), Multi-tap-echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo-rotatie, Crossfeed, Volumenormalisatie |
-| **DSP-keten** | Geen | 14 herschikbare filters: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-saturatie, Bit crusher, Tremolo, Delay, Ringmodulator, Stereobreedte |
+| **Realtime audio-effecten** | Reverb, Delay, Distortion, Compressor, Crossfeed, Volumenormalisatie | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Volumenormalisatie |
+| **DSP-keten** | Geen | 14 herschikbare filters: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Muziekvisualizer** | Ja | Ja |
 | **Volumenormalisatie (EBU R128)** | Ja | Ja |
 | **10-bands equalizer + import/export van presets** | Ja | Ja |
@@ -69,11 +69,11 @@ Beide apps verwerken effecten in realtime op alles wat je afspeelt, inclusief cl
 
 **Evermusic** levert 6 effecten, gebouwd op Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed en Volumenormalisatie.
 
-**Flacbox** levert 11 effecten, waarvan de meeste draaien op de BASS™-engine met diepgaande parameterbediening per effect: Reverb (Freeverb), een Multi-tap-echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo-rotatie, Crossfeed en Volumenormalisatie. Als je graag je geluid boetseert, heeft Flacbox de grotere en meer capabele effectenrack.
+**Flacbox** levert 11 effecten, waarvan de meeste draaien op de BASS™-engine met diepgaande parameterbediening per effect: Reverb (Freeverb), een Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed en Volumenormalisatie. Als je graag je geluid boetseert, heeft Flacbox de grotere en meer capabele effectenrack.
 
 ## DSP-keten
 
-**Flacbox** bevat een zelf samen te stellen DSP-keten van 14 realtime-filters die je kunt toevoegen, verwijderen en herschikken: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-saturatie, Bit crusher, Tremolo, Delay, Ringmodulator en Stereobreedte. Gebruik het om een ruimte te corrigeren, een harde opname te temmen, of een volledig aangepaste klank te ontwerpen.
+**Flacbox** bevat een zelf samen te stellen DSP-keten van 14 realtime-filters die je kunt toevoegen, verwijderen en herschikken: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator en Stereo width. Gebruik het om een ruimte te corrigeren, een harde opname te temmen, of een volledig aangepaste klank te ontwerpen.
 
 **Evermusic** bevat geen DSP-keten. Dit is een functie die alleen Flacbox biedt en die op audiofielen is gericht.
 
@@ -150,7 +150,7 @@ Flacbox. Beide apps spelen FLAC af, maar Flacbox is de specialist in high-resolu
 {{% /ls-details %}}
 
 {{% ls-details title="Welke app heeft meer audio-effecten en een DSP-keten?" closed="true" %}}
-Flacbox. Evermusic heeft 6 effecten (Reverb, Delay, Distortion, Compressor, Crossfeed en Volumenormalisatie). Flacbox heeft 11 effecten (met daarbij Chorus, Flanger, Phaser, Auto-Wah, Stereo-rotatie en een Multi-tap-echo) plus een zelf samen te stellen DSP-keten met 14 filters. De DSP-keten is exclusief voor Flacbox.
+Flacbox. Evermusic heeft 6 effecten (Reverb, Delay, Distortion, Compressor, Crossfeed en Volumenormalisatie). Flacbox heeft 11 effecten (met daarbij Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation en een Multi-tap echo) plus een zelf samen te stellen DSP-keten met 14 filters. De DSP-keten is exclusief voor Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunen beide apps dezelfde cloudservices, mediaservers en CarPlay?" closed="true" %}}

@@ -61,7 +61,7 @@ Cada vegada que toqueu el botó **Marcador d'àudio**, es crea un nou marcador p
 
 Per habilitar la continuació de reproducció sense interrupcions:
 
-1. A l'aplicació, aneu a **Configuració > Reproductor d'àudio > General** i activeu **Desar l'estat del reproductor d'àudio**.  
+1. A l'aplicació, aneu a **Configuració > Reproductor d'àudio > General** i activeu **Desar la cua de reproducció**. Per reprendre també cada fitxer des del punt exacte on us vau aturar, activeu **Desar la posició de reproducció**.  
 2. Amb aquesta configuració activada, si l'aplicació es tanca o es descarrega, el widget mostrarà un botó de reproducció actiu. Tocar-lo tornarà a obrir l'aplicació en segon pla i reprendrà la reproducció des de l'última posició desada.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Trieu Petit per a reproducció/pausa bàsica i favorits. Trieu Mitjà si voleu b
 {{% /ls-details %}}
 
 {{% ls-details title="Puc utilitzar el widget per reprendre un audiolllibre?" closed="true" %}}
-Sí. Activeu "Desar l'estat del reproductor d'àudio" a Configuració i el widget reprendrà la reproducció des de la vostra última posició fins i tot després de tancar l'aplicació.
+Sí. Activeu "Desar la cua de reproducció" i "Desar la posició de reproducció" a Configuració > Reproductor d'àudio > General i el widget reprendrà la reproducció des de la vostra última posició fins i tot després de tancar l'aplicació.
 {{% /ls-details %}}
 
 {{% ls-details title="Els widgets estan disponibles a l'iPad?" closed="true" %}}

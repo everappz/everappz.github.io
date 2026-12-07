@@ -65,12 +65,12 @@ Urmați acești pași pentru a activa accesul fluid între computer și dispozit
 
 *Dacă computerul apare în secțiunea "Dispozitive disponibile":*
 
-Dacă computerul este vizibil în secțiunea "Dispozitive disponibile" și ați selectat "Toată lumea: Doar Citire" în pasul anterior, atingeți pur și simplu computerul și se va conecta automat.
+Dacă computerul este vizibil după ce atingeți "Dispozitive disponibile" în secțiunea "Rețea locală" și ați selectat "Toată lumea: Doar Citire" în pasul anterior, atingeți pur și simplu computerul și se va conecta automat.
 
 *Dacă computerul nu apare automat:*
 
-1. Atingeți "Conectare serviciu cloud".
-2. Selectați "SMB" în ecranul "Conectare serviciu cloud".
+1. Atingeți "Conectare la un serviciu de stocare în cloud".
+2. Selectați "SMB" în ecranul "Conectare la un serviciu de stocare în cloud".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Dacă computerul este vizibil în secțiunea "Dispozitive disponibile" și ați 
   width="400"
 >}}
 
-6. După ce ați conectat computerul folosind protocolul SMB, va apărea în secțiunea "Servicii cloud" din ecranul "Conexiuni".
+6. După ce ați conectat computerul folosind protocolul SMB, va apărea în secțiunea "Stocare în cloud" din ecranul "Conexiuni".
 7. Deschideți serviciul conectat și navigați la folderul dorit.
 
   {{< figure
@@ -126,8 +126,8 @@ Uneori puteți întâmpina probleme cu folderele care conțin caractere speciale
 
 2. **Folosiți meniul de deschidere fișiere al sistemului:**  
    • Navigați la "Fișiere locale".  
-   • Derulați în jos la secțiunea "Fișiere pe acest dispozitiv".  
-   • Atingeți "Deschideți fișiere..." sau "Deschideți foldere...".  
+   • Derulați în jos la secțiunea "Fișiere de pe acest dispozitiv".  
+   • Atingeți "Deschideți fișierele..." sau "Deschideți folderele...".  
    • Localizați serverul și selectați fișierele sau folderele de care aveți nevoie.  
    • Atingeți "Deschideți" pentru a confirma selecția.
 

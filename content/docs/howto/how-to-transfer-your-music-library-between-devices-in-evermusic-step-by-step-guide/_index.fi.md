@@ -23,7 +23,7 @@ Tässä oppaassa opastamme sinut koko musiikkikirjastosi siirtämisessä — muk
 
 3. **Varmuuskopiointi ja palautus** -näytöllä valitse varmuuskopiotiedostoon sisällytettävät kohteet:
    - **Tietokanta** (sisältää musiikkikirjastosi ja soittolistat)
-   - **Albumin kansikuvat**
+   - **Albumikannet**
    - **Asetukset**
 
 Nämä vaihtoehdot ovat oletuksena käytössä.
@@ -45,7 +45,7 @@ Napauta **Näytä tiedosto** paljastaaksesi varmuuskopiotiedoston **Asiakirjat**
 ## Vaihe 2: Käynnistä Wi-Fi Drive -palvelin
 
 1. Siirry sovelluksen **Yhteydet**-osioon.
-2. Vieritä alas kohtaan **Yhdistä Wi-Fin kautta** ja napauta sitä.
+2. Vieritä alas kohtaan **Yhdistä Wi-Fillä** ja napauta sitä.
 
 ![Yhdistä Wi-Fin kautta](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -87,7 +87,7 @@ Napauta **Näytä tiedosto** paljastaaksesi varmuuskopiotiedoston **Asiakirjat**
 
 ![Varmuuskopiokansio](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Napauta **Lisää toimintoja** -painiketta (kolme pistettä) varmuuskopiotiedoston vieressä ja valitse **Ladata**.
+2. Napauta **Lisää toimintoja** -painiketta (kolme pistettä) varmuuskopiotiedoston vieressä ja valitse **Lataa**.
 
 3. Luo **Backup**-kansio toiselle laitteelle ladattujen tiedostojen tallentamista varten. Vahvista valintasi napauttamalla **Valmis**.
 
@@ -98,7 +98,7 @@ Napauta **Näytä tiedosto** paljastaaksesi varmuuskopiotiedoston **Asiakirjat**
 
 ![Siirrä musiikkitiedostot](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Käytä **Valita**-vaihtoehtoa tiedostojen valitsemiseen ja napauta sitten **Lisää toimintoja > Ladata**. Tallenna ne vastaavaan kansioon toisella laitteella säilyttääksesi saman hakemistorakenteen.
+- Käytä **Valitse**-vaihtoehtoa tiedostojen valitsemiseen ja napauta sitten **Lisää toimintoja > Lataa**. Tallenna ne vastaavaan kansioon toisella laitteella säilyttääksesi saman hakemistorakenteen.
 
 Tavoitteena on siirtää kaikki tiedostot ensimmäiseltä laitteeltasi nykyiselle laitteellesi varmistaen, että kansiorakenne pysyy identtisenä. Tällä tavoin musiikkikirjastosi ja soittolistojesi linkit pysyvät ehjinä. Huomaa, että ensimmäisen laitteesi sovelluksen Asiakirjat-hakemiston ulkopuolelle tallennetut paikalliset tiedostot on siirrettävä erikseen. Koska sovellus ei voi käyttää näitä tiedostoja Wi-Fi Drive -tilassa, sinun on käytettävä järjestelmän Tiedostot-sovellusta niiden siirtämiseen.
 
@@ -108,7 +108,7 @@ Tavoitteena on siirtää kaikki tiedostot ensimmäiseltä laitteeltasi nykyisell
 
 1. Toisella laitteella siirry **Paikalliset tiedostot** -osioon (tai **Lataukset**-välilehteen iPadilla/Macilla).
 
-2. Napauta **Siirtoaktiviteetti**-painiketta vasemmassa yläkulmassa seurataksesi siirtojonoa.
+2. Napauta **Tiedostosiirrot**-painiketta vasemmassa yläkulmassa seurataksesi siirtojonoa.
 
 ![Seuraa siirtoa](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Tavoitteena on siirtää kaikki tiedostot ensimmäiseltä laitteeltasi nykyisell
 
 ![Palautus valmis](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Tarkista **Soittolistat**- tai **Musiikkikirjasto**-osiot palautuksen vahvistamiseksi.
+Tarkista **Soittolistat**- tai **Kirjasto**-osiot palautuksen vahvistamiseksi.
 
 ![Vahvista palautus](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Tarkista **Soittolistat**- tai **Musiikkikirjasto**-osiot palautuksen vahvistami
 
 1. Parhaan tuloksen saamiseksi indeksoi kirjastosi uudelleen varmistaaksesi, että kaikki tiedostot havaitaan onnistuneesti.
 
-2. Siirry kohtaan **Asetukset > Musiikkikirjasto > Offline-musiikin synkronointi** ja valitse **Aloita paikallisten kansioiden skannaus**.
+2. Siirry kohtaan **Asetukset > Kirjasto > Paikallisen tallennustilan tarkistaminen** ja valitse **Aloita skannaus**.
 
 Noudattamalla näitä vaiheita siirrät onnistuneesti musiikkikirjastosi, soittolistasi ja asetuksesi toiselle laitteelle. Jos kohtaat ongelmia, älä epäröi ottaa yhteyttä tukeen.
 

@@ -40,19 +40,19 @@ Svaki efekt dolazi s **pomno biranom bibliotekom predložaka** kako biste jednim
 
 ### Reverb
 
-Dodaje osjećaj prostora, od uske sobe do katedrale. Izrađen na Appleovom `AVAudioUnitReverb`, nudi **13 predložaka prostora** (Mala soba, Srednja dvorana, Plate, Katedrala i drugi) te kontrolu **miješanja wet/dry** od 0 do 100% tako da vi odlučujete koliko prostora dodati.
+Dodaje osjećaj prostora, od uske sobe do katedrale. Izrađen na Appleovom `AVAudioUnitReverb`, nudi **13 predložaka prostora** (Small Room, Medium Hall, Plate, Cathedral i drugi) te kontrolu **miješanja wet/dry** od 0 do 100% tako da vi odlučujete koliko prostora dodati.
 
 ### Delay (jeka)
 
-Klasična jeka s **10 predložaka** — Slapback, Vrpčana jeka, Dub, Ambijentalan i drugi. Možete namjestiti **vrijeme kašnjenja** (do 2 sekunde), **povratnu vezu** (koliko ponavljanja), **niskopropusnu graničnu frekvenciju** za zagrijavanje ponavljanja i **miješanje wet/dry**.
+Klasična jeka s **10 predložaka** — Slapback, Tape Echo, Dub, Ambient i drugi. Možete namjestiti **vrijeme kašnjenja** (do 2 sekunde), **povratnu vezu** (koliko ponavljanja), **niskopropusnu graničnu frekvenciju** za zagrijavanje ponavljanja i **miješanje wet/dry**.
 
-### Distorzija
+### Distortion
 
 Od suptilne hrapavosti do potpunog lo-fi razaranja, pogonjena `AVAudioUnitDistortion`-om s **22 predloška s karakterom** (Bit Brush, Cellphone Concert, Radio Tower i drugi), kontrolom pogona **predpojačanja** i miješanjem wet/dry kako biste efekt vratili u čisti signal.
 
-### Kompresor
+### Compressor
 
-Procesor dinamike (Appleov `AUDynamicsProcessor`) koji izjednačuje glasne i tihe dionice. Izlaže potpun profesionalni skup kontrola — **prag, omjer/rezervu, napad, otpuštanje, ekspanziju i kompenzacijsko pojačanje** — s **10 predložaka** ugođenih za stvarne situacije: Glas / Podcast, Kasna noć, Filmski dijalog, Usklađen sa streamingom i Najveća glasnoća među njima.
+Procesor dinamike (Appleov `AUDynamicsProcessor`) koji izjednačuje glasne i tihe dionice. Izlaže potpun profesionalni skup kontrola — **prag, omjer/rezervu, napad, otpuštanje, ekspanziju i kompenzacijsko pojačanje** — s **10 predložaka** ugođenih za stvarne situacije: Voice / Podcast, Late Night, Movie Dialog, Streaming Match i Maximum Loudness među njima.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ Za razliku od ReplayGaina, **ne** zahtijeva nikakve oznake u vašim datotekama i
 
 Četiri predloška pokrivaju uobičajene slučajeve:
 
-- **Lagana** — nježno izjednačavanje (cilj −20 LUFS).
-- **Standardna** — zadana, glasnoća u stilu streaminga (cilj −16 LUFS, do +12 dB pojačanja za tihe pjesme).
-- **Jaka** — agresivno usklađivanje za vrlo mješovite biblioteke (cilj −14 LUFS).
-- **Noć** — tiša i dosljedna za večernje slušanje na niskoj glasnoći (cilj −23 LUFS).
+- **Light** — nježno izjednačavanje (cilj −20 LUFS).
+- **Standard** — zadana, glasnoća u stilu streaminga (cilj −16 LUFS, do +12 dB pojačanja za tihe pjesme).
+- **Strong** — agresivno usklađivanje za vrlo mješovite biblioteke (cilj −14 LUFS).
+- **Night** — tiša i dosljedna za večernje slušanje na niskoj glasnoći (cilj −23 LUFS).
 
 Više ne morate posezati za glasnoćom između pjesama.
 
@@ -138,7 +138,7 @@ Da. Počevši od Evermusica 8.7, reprodukcija je uistinu bez pauza: nema pauze, 
 {{% /ls-details %}}
 
 {{% ls-details title="Koje audio efekte Evermusic 8.7 uključuje?" closed="true" %}}
-Pet efekata u stvarnom vremenu: **Reverb** (13 predložaka prostora, miješanje wet/dry), **Delay/jeka** (10 predložaka s vremenom kašnjenja, povratnom vezom, niskopropusnim filtrom i miješanjem), **Distorzija** (22 predloška s karakterom s predpojačanjem i miješanjem), **Kompresor** (potpun procesor dinamike s pragom, omjerom, napadom, otpuštanjem, ekspanzijom i kompenzacijskim pojačanjem, plus 10 predložaka) i **Crossfeed** (Bauer bs2b crossfeed za slušalice s kontrolama razine i granične frekvencije te 6 predložaka). Svaki efekt dolazi s pomno biranim predlošcima, a vaše prilagođene postavke pamte se između sesija.
+Pet efekata u stvarnom vremenu: **Reverb** (13 predložaka prostora, miješanje wet/dry), **Delay/Echo** (10 predložaka s vremenom kašnjenja, povratnom vezom, niskopropusnim filtrom i miješanjem), **Distortion** (22 predloška s karakterom s predpojačanjem i miješanjem), **Compressor** (potpun procesor dinamike s pragom, omjerom, napadom, otpuštanjem, ekspanzijom i kompenzacijskim pojačanjem, plus 10 predložaka) i **Crossfeed** (Bauer bs2b crossfeed za slušalice s kontrolama razine i granične frekvencije te 6 predložaka). Svaki efekt dolazi s pomno biranim predlošcima, a vaše prilagođene postavke pamte se između sesija.
 {{% /ls-details %}}
 
 {{% ls-details title="Što je Crossfeed i zašto bih ga koristio?" closed="true" %}}

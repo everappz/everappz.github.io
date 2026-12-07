@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Lyhyesti:** [Everdisk](/products/everdisk) on uusi sovelluksemme, joka muuttaa **iPhonesi tai iPadisi langattomaksi levyksi** ja keskukseksi, joka yhdistyy myös muihin laitteisiisi. Napauta **Käynnistä**, ja Everdisk ajaa **neljää palvelinta yhtä aikaa**: **DLNA** älytelevisioille ja mediasoittimille, **HTTP** mille tahansa verkkoselaimelle, **WebDAV** Finderille, Windowsille ja Linuxille sekä **FTP** tiedostosovelluksille. Jokainen laite yhdistyy haluamallaan tavalla. Jaa tiedostosi, valokuvasi, videosi ja musiikkisi minkä tahansa verkkosi laitteen kanssa, suoratoista televisioon ilman kaapeleita, liitä laitteesi verkkolevyksi tai siirrä tiedostoja **USB-kaapelin** kautta, kun Wi-Fiä ei ole. Everdisk yhdistyy myös ulospäin **DLNA-, WebDAV-, FTP- ja SFTP**-palvelimiin, siinä on sisäänrakennettu **tiedostonhallinta** pakkaamisella ja purkamisella, ja se voi **skannata asiakirjoja PDF:ksi**, **merkitä ja allekirjoittaa PDF-tiedostoja** sekä ajaa täyden **PDF-työkalupakin**. Ei tilejä, ei pilveä eikä ylimääräistä sovellusta asennettavaksi toiselle puolelle. Kaikki pysyy paikallisverkossasi. Ilmainen ladata, valinnaisella kertaostoksella Premium Lifetime.
+**Lyhyesti:** [Everdisk](/products/everdisk) on uusi sovelluksemme, joka muuttaa **iPhonesi tai iPadisi langattomaksi levyksi** ja keskukseksi, joka yhdistyy myös muihin laitteisiisi. Napauta **KÄYNNISTÄ**, ja Everdisk ajaa **neljää palvelinta yhtä aikaa**: **DLNA** älytelevisioille ja mediasoittimille, **HTTP** mille tahansa verkkoselaimelle, **WebDAV** Finderille, Windowsille ja Linuxille sekä **FTP** tiedostosovelluksille. Jokainen laite yhdistyy haluamallaan tavalla. Jaa tiedostosi, valokuvasi, videosi ja musiikkisi minkä tahansa verkkosi laitteen kanssa, suoratoista televisioon ilman kaapeleita, liitä laitteesi verkkolevyksi tai siirrä tiedostoja **USB-kaapelin** kautta, kun Wi-Fiä ei ole. Everdisk yhdistyy myös ulospäin **DLNA-, WebDAV-, FTP- ja SFTP**-palvelimiin, siinä on sisäänrakennettu **tiedostonhallinta** pakkaamisella ja purkamisella, ja se voi **skannata asiakirjoja PDF:ksi**, **merkitä ja allekirjoittaa PDF-tiedostoja** sekä ajaa täyden **PDF-työkalupakin**. Ei tilejä, ei pilveä eikä ylimääräistä sovellusta asennettavaksi toiselle puolelle. Kaikki pysyy paikallisverkossasi. Ilmainen ladata, valinnaisella kertaostoksella Premium Lifetime.
 
 ---
 
@@ -37,7 +37,7 @@ Everdiskin ydin on se, että se ajaa **neljää palvelinta samanaikaisesti**, jo
 - **WebDAV** saa laitteesi näkymään tavallisena verkkolevynä Macin Finderissä, Windowsissa tai Linuxissa, joten voit vetää tiedostoja molempiin suuntiin.
 - **FTP** toimii tiedostosovellusten ja tehokäyttäjien kanssa, jotka pitävät klassisesta asiakkaasta.
 
-Napauta **Käynnistä** kerran, ja kaikki neljä ovat aktiivisia. Älytelevisio, MacBook, ystävän Android-puhelin selaimessa ja tiedostosovellus voivat kaikki yhdistyä samaan laitteeseen yhtä aikaa.
+Napauta **KÄYNNISTÄ** kerran, ja kaikki neljä ovat aktiivisia. Älytelevisio, MacBook, ystävän Android-puhelin selaimessa ja tiedostosovellus voivat kaikki yhdistyä samaan laitteeseen yhtä aikaa.
 
 ## Katso televisiossasi
 
@@ -86,7 +86,7 @@ Tämän lisäksi Everdiskissä on täysi valikoima **PDF-työkaluja**:
 - **Pakkaa** pienentää PDF:ää ja näyttää arvioidun koon ennen tallentamista.
 - **Tekstintunnistus (OCR)** muuttaa skannauksen haettavaksi PDF:ksi tai vie tekstin `.txt`-tiedostoon.
 - **Salasana** asettaa, muuttaa tai poistaa salasanan, jota PDF:n avaaminen vaatii.
-- **Oikeudet** näyttää, mitä PDF sallii (tulostuksen, kopioinnin ja muuta).
+- **Käyttöoikeudet** näyttää, mitä PDF sallii (tulostuksen, kopioinnin ja muuta).
 - **Muokkaa metatietoja** muuttaa tai tyhjentää otsikon, tekijän, avainsanat ja muut asiakirjan tiedot.
 - **Litistä** kiinnittää merkinnät ja lomakemerkinnät sivulle, jotta niitä ei voi muuttaa.
 

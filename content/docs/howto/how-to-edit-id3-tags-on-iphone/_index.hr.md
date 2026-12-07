@@ -33,7 +33,7 @@ Ali prije nego što počnete, pogledajte aplikaciju **Evertag** — podržava **
 Povežite svoj preferirani račun u oblaku unutar aplikacije.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Poveži oblačni poslužitelj" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connect_cloud_server.webp" >}}
+{{< ls-card title="" subtitle="Povežite oblačni poslužitelj" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connect_cloud_server.webp" >}}
 {{< /cards >}}
 
 ## Navigirajte do svojih audio datoteka  
@@ -54,13 +54,13 @@ Dodirnite gumb 'Više' ('...') pored datoteke koju želite urediti.
 
 U skočnom izborniku odaberite 'Uredi audio oznake.'
 
-## Preuzmi i uredi  
+## Preuzmite i uredite  
 
 Pričekajte dok se datoteka preuzme u predmemoriju i pojavi se zaslon za uređivanje.
 
 ## Uređivanje oznaka  
 
-Na zaslonu 'Uređivač oznaka' izmijenite polja metapodataka kao što su Naslov, Izvođač, Album, Godina, Komentar, Broj pjesme, Žanr.   
+Na zaslonu 'Uređivač audio oznaka' izmijenite polja metapodataka kao što su Naslov, Izvođač, Album, Godina, Komentar, Broj pjesme, Žanr.   
 
 Kada završite s uređivanjem, dodirnite gumb 'Spremi' za spremanje promjena.
 
@@ -86,12 +86,12 @@ Možete uređivati audio oznake za datoteke pohranjene **izravno na vašem uređ
 {{< ls-card title="" subtitle="Datoteke na ovom uređaju" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- Dodirnite **"Poveži mapu"**.
+- Dodirnite **"Povezati mapu"**.
 
 - U biraču mapa odaberite direktorij kojem želite pristupiti i dodirnite **"Otvori"** za potvrdu.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Poveži vanjsku mapu" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connect_external_folder.webp" >}}
+{{< ls-card title="" subtitle="Povežite vanjsku mapu" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connect_external_folder.webp" >}}
 {{< /cards >}}
 
 - Nakon dodavanja mape, dodirnite je za pregled datoteka unutra.
@@ -106,7 +106,7 @@ Možete uređivati audio oznake za datoteke pohranjene **izravno na vašem uređ
 {{< ls-card title="" subtitle="Više radnji - Lokalna datoteka" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
 {{< /cards >}}
 
-- Otvorit će se uređivač oznaka. Napravite promjene i dodirnite **"Spremi"**. To je to! Vaše izmjene se primjenjuju izravno na datoteku — nema potrebe za kopiranjem ili premještanjem.
+- Otvorit će se uređivač oznaka. Napravite promjene i dodirnite **"Spremiti"**. To je to! Vaše izmjene se primjenjuju izravno na datoteku — nema potrebe za kopiranjem ili premještanjem.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Uređivač oznaka - Lokalna datoteka" image="/docs/howto/how-to-edit-id3-tags-on-iphone/tag_editor_local_file.webp" >}}
@@ -121,7 +121,7 @@ Za promjenu omota albuma:
 3. Odaberite sliku za primjenu kao omot.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Odaberi sliku" image="/docs/howto/how-to-edit-id3-tags-on-iphone/tags_editor_choose_image.webp" >}}
+{{< ls-card title="" subtitle="Odaberite sliku" image="/docs/howto/how-to-edit-id3-tags-on-iphone/tags_editor_choose_image.webp" >}}
 {{< /cards >}}
 
 ## Više radnji u uređivaču oznaka
@@ -147,11 +147,11 @@ Ova radnja normalizira tekstualno kodiranje svih oznaka u metapodacima audio dat
 
 ### Izbriši audio oznake
 
-Očistite sva polja metapodataka datoteke. Korisno kada počinjete ispočetka. Dodirnite **Spremi** za potvrdu.
+Očistite sva polja metapodataka datoteke. Korisno kada počinjete ispočetka. Dodirnite **Spremiti** za potvrdu.
 
 ## Postavke uređivača oznaka
 
-Navigirajte na **Postavke → Uređivač oznaka** za prilagodbu ponašanja.
+Navigirajte na **Postavke → Uređivač audio oznaka** za prilagodbu ponašanja.
 
 ### Skaliranje omota albuma
 
@@ -161,24 +161,24 @@ Odaberite kako se omoti albuma trebaju skalirati prilikom spremanja u audio dato
 
 Možete kontrolirati kako aplikacija ažurira metapodatke za audio datoteke pohranjene u oblačnim uslugama:
 
-- **Prikaži poruku potvrde**  
-Pitaj prije primjene promjena metapodataka na oblačne datoteke.
+- **Prikazati poruku o potvrdi**  
+Pitajte prije primjene promjena metapodataka na oblačne datoteke.
 
-- **Automatski ažuriraj metapodatke datoteke**  
-Spremi promjene metapodataka u oblačnu datoteku automatski nakon uređivanja.
+- **Automatski ažurirati metapodatke datoteke**  
+Spremite promjene metapodataka u oblačnu datoteku automatski nakon uređivanja.
 
-- **Ne ažuriraj metapodatke datoteke**  
-Preskoči ažuriranje oblačnih datoteka — promjene će se primijeniti samo lokalno.
+- **Ne ažurirati metapodatke datoteke**  
+Preskočite ažuriranje oblačnih datoteka — promjene će se primijeniti samo lokalno.
 
 ### Uređivanje online datoteka
 
 Odaberite što se događa s lokalno preuzetim kopijama oblačnih datoteka nakon uređivanja:
 
-- **Uvijek izbriši preuzetu datoteku**  
-  Ukloni lokalnu kopiju nakon spremanja promjena.
+- **Uvijek izbrisati preuzetu datoteku**  
+  Uklonite lokalnu kopiju nakon spremanja promjena.
 
-- **Ne briši preuzetu datoteku**  
-  Zadrži preuzetu datoteku na uređaju nakon uređivanja.
+- **Ne brisati preuzetu datoteku**  
+  Zadržite preuzetu datoteku na uređaju nakon uređivanja.
 
 ### Gumbi glavnog zaslona
 

@@ -391,7 +391,7 @@ Obecnie aplikacja obsługuje najpopularniejsze usługi chmurowe: iCloud Drive, G
 
 {{% ls-details title="Jak mogę korzystać z korektora?" closed="true" %}}
 - Otwórz ekran odtwarzacza audio.<br>
-- Dotknij ikony „Korektor" na dole ekranu.<br>
+- Dotknij ikony „Korektor dźwięku" na dole ekranu.<br>
 - Włącz przełącznik w prawym górnym rogu ekranu korektora, aby aktywować korektor.<br>
 - Wybierz jeden z dostępnych presetów (rock, pop, dance, disco..) lub zmień suwaki korektora, aby stworzyć własny preset.<br><br>
 
@@ -402,7 +402,7 @@ Pełny samouczek dostępny tutaj:<br>
 {{% ls-details title="Jak włączyć tryb offline w Evermusic?" closed="true" %}}
 - Podłącz usługę chmurową:<br>
  • Przejdź do zakładki „Połączenia".<br>
- • Wybierz „Połącz z chmurą" i postępuj zgodnie z instrukcjami, aby połączyć wybraną usługę.<br><br>
+ • Wybierz „Połącz pamięć w chmurze" i postępuj zgodnie z instrukcjami, aby połączyć wybraną usługę.<br><br>
 
 - Przejdź do folderu z muzyką:<br>
  • Otwórz podłączoną chmurę i znajdź folder z muzyką.<br><br>
@@ -416,7 +416,7 @@ Pełny samouczek dostępny tutaj:<br>
  • Aplikacja będzie stale skanować w poszukiwaniu zmian. Nowe pliki dodane do folderu online zostaną automatycznie pobrane.<br><br>
 
 - Konfiguracja limitu czasu skanowania:<br>
- • Przejdź do „Ustawienia" > „Menedżer plików" > „Foldery offline" > „Interwał czasowy", aby ustawić częstotliwość skanowania.<br><br>
+ • Przejdź do „Ustawienia" > „Menedżer plików" > „Interwał synchronizacji folderów offline", aby ustawić częstotliwość skanowania.<br><br>
 
 - Ręczna synchronizacja:<br>
  • Aby zsynchronizować ręcznie, przejdź do „Ustawienia" > „Menedżer plików" > „Foldery offline" > „Zsynchronizowane foldery offline".<br>
@@ -441,7 +441,7 @@ Przejdź do wybranego folderu i dotknij „Otwórz", aby potwierdzić.<br>
 Folder zostanie dodany do „Ulubionych plików", zapewniając szybki dostęp do muzyki.<br><br>
 
 **Importowanie plików lokalnych do biblioteki muzycznej**<br>
-Jeśli wolisz organizować pliki lokalne w bibliotece muzycznej, otwórz ekran „Biblioteka muzyczna", dotknij przycisku trzech kropek w prawym górnym rogu i wybierz „+" (Dodaj muzykę).<br>
+Jeśli wolisz organizować pliki lokalne w bibliotece muzycznej, otwórz ekran „Biblioteka", dotknij przycisku trzech kropek w prawym górnym rogu i wybierz „+" (Dodaj muzykę).<br>
 Wybierz element menu „Pliki lokalne", przewiń do sekcji „Pliki na tym iPhone" i dotknij „Otwórz pliki...".<br>
 Wybierz pliki, które chcesz dodać, i dotknij „Otwórz", aby potwierdzić.<br>
 Aplikacja zeskanuje wybrane pliki i doda je do biblioteki muzycznej, organizując według metadanych, takich jak artysta, album i gatunek.<br><br>
@@ -459,8 +459,8 @@ Dzięki tym prostym krokom możesz odblokować pełny potencjał iPhone i Mac ja
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mogę wznowić playlistę od miejsca, w którym skończyłem?" closed="true" %}}
-Najpierw upewnij się, że opcja „Zapisz stan odtwarzacza audio" jest włączona w Ustawienia > Odtwarzacz audio > Ogólne.<br>
-Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: „Szukaj", „Kontynuuj odtwarzanie", „Odtwórz wszystko" i „Losuj wszystko".<br>
+Najpierw upewnij się, że opcje „Zapisz kolejkę odtwarzania" i „Zapisz pozycję odtwarzania" są włączone w Ustawienia > Odtwarzacz audio > Ogólne.<br>
+Gdy przełączysz się na inną playlistę i wrócisz, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: „Szukaj", „Kontynuuj odtwarzanie", „Odtwórz wszystko" i „Odtwarzaj wszystko losowo".<br>
 Dotknij „Kontynuuj odtwarzanie", aby wznowić playlistę od ostatniego zapisanego stanu i pozycji mediów.<br>
 {{% /ls-details %}}
 
@@ -469,7 +469,7 @@ Możesz wyświetlić osadzone teksty piosenek w aplikacji Evermusic, wykonując 
 1. Rozpocznij odtwarzanie pliku audio, dotykając go.<br>
 2. Otwórz pełnoekranowy odtwarzacz audio.<br>
 3. Dotknij przycisku „Więcej akcji" w prawym górnym rogu, aby zobaczyć menu dodatkowych akcji.<br>
-4. Wybierz element menu „Wyświetl komentarze".<br>
+4. Wybierz element menu „Tekst piosenki".<br>
 5. Na ekranie komentarzy utworu masz trzy tryby, które możesz zmienić, przewijając w prawo: „Komentarze", „Osadzone teksty" i „Plik LRC".<br><br>
 
 **Tryby**:<br>
@@ -483,10 +483,10 @@ Możesz wyświetlić osadzone teksty piosenek w aplikacji Evermusic, wykonując 
 {{% ls-details title="Jak przesłać muzykę do Evermusic z komputera?" closed="true" %}}
 Możesz podłączyć komputer lub osobisty NAS za pomocą protokołów SMB, WebDAV lub DLNA. Alternatywnie użyj iTunes File Sharing do przesyłania muzyki.<br><br>
 
-Aby połączyć komputer za pomocą protokołu **SMB**, dotknij „Połącz z usługą chmurową" → SMB.<br>
+Aby połączyć komputer za pomocą protokołu **SMB**, dotknij „Połącz pamięć w chmurze" → SMB.<br>
 Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego,<br>
 wprowadź login i hasło, a następnie dotknij „Gotowe".<br>
-Jeśli połączenie jest udane, zobaczysz podłączoną pamięć w sekcji „Usługi chmurowe".<br><br>
+Jeśli połączenie jest udane, zobaczysz podłączoną pamięć w sekcji „Pamięć w chmurze".<br><br>
 
 Pełny samouczek dostępny tutaj:<br>
 [Przesyłanie plików z komputera na iPhone za pomocą protokołu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -533,7 +533,7 @@ Po dodaniu konta sieciowego możesz pobierać muzykę z chmury.<br><br>
 **Aby włączyć tryb offline dla Artysty/Playlisty/Albumu/Gatunku**<br>
 – Otwórz ekran Artyści/Albumy/Playlisty/Gatunki<br>
 – Dotknij pola wyboru „Tryb offline"<br>
-– Artysta/Album/Playlista/Gatunek offline pojawi się w sekcji „Muzyka offline" biblioteki muzycznej<br><br>
+– Artysta/Album/Playlista/Gatunek offline pojawi się w sekcji „Pliki lokalne" biblioteki<br><br>
 
 Bardziej szczegółowa instrukcja dotycząca trybu offline dostępna tutaj:<br>
 [Odtwarzaj muzykę offline w Evermusic i Flacbox: Pobieranie i synchronizacja z chmury do plików lokalnych](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

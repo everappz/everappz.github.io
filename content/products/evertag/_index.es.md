@@ -119,7 +119,7 @@ Evertag es un editor de etiquetas de música para iPhone y Mac desarrollado por 
 
   {{< ls-glass-feature-card
     title="Transferencia de música por Wi-Fi"
-    subtitle="Sube fácilmente música a tu iPhone o iPad desde tu computadora mediante conexión Wi-Fi. Sin cables necesarios."
+    subtitle="Sube fácilmente música a tu iPhone o iPad desde tu ordenador mediante conexión Wi-Fi. Sin cables necesarios."
     icon="wifi"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(245,158,11,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -186,7 +186,7 @@ La app es compatible con una amplia gama de formatos de audio populares, incluye
 
 Una de las funciones destacadas de Evertag es su capacidad para obtener portadas de álbum faltantes directamente de internet o permitirte añadir las tuyas manualmente. También puedes usar el editor de letras para añadir letras no sincronizadas a tus canciones, mejorando la reproducción en reproductores compatibles. La app soporta la edición in situ, por lo que puedes modificar las etiquetas de audio sin necesidad de copiar o mover tus archivos.<br><br>
 
-Ya sea que gestiones música en tu dispositivo o en la nube con Dropbox, OneDrive, MEGA u otros servicios, Evertag ofrece acceso y edición de archivos sin interrupciones. Es la solución perfecta para músicos, DJs y coleccionistas que quieren mantener una biblioteca musical limpia y bien organizada en iPhone y iPad sin necesidad de una computadora de escritorio.<br><br>
+Ya sea que gestiones música en tu dispositivo o en la nube con Dropbox, OneDrive, MEGA u otros servicios, Evertag ofrece acceso y edición de archivos sin interrupciones. Es la solución perfecta para músicos, DJs y coleccionistas que quieren mantener una biblioteca musical limpia y bien organizada en iPhone y iPad sin necesidad de un ordenador de escritorio.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="¿Es Evertag gratis?" closed="true" %}}
@@ -204,7 +204,7 @@ Esta versión es ideal para usuarios que quieren probar las funciones principale
 **Evertag Premium (mensual, anual o de por vida)**  <br>
 La actualización a Premium elimina los anuncios y desbloquea todo el potencial de Evertag. Obtienes acceso ilimitado a todas las funciones: edita más de 120 etiquetas, edición por lotes de múltiples archivos, corrige codificación y gestiona favoritos ilimitados. Puedes conectar servicios de almacenamiento en la nube ilimitados, realizar búsquedas automáticas de etiquetas ilimitadas y buscar portadas de álbum ilimitadas.<br><br>
 
-Los usuarios Premium también obtienen acceso a la configuración completa de personalización, incluyendo la posibilidad de cambiar el icono de la app y el tema. Este plan es ideal para coleccionistas de música, DJs o cualquier persona que gestione grandes bibliotecas musicales en diferentes dispositivos y plataformas en la nube.<br><br>
+Los usuarios Premium también obtienen acceso a la configuración completa de personalización, incluyendo la posibilidad de cambiar el tema. Este plan es ideal para coleccionistas de música, DJs o cualquier persona que gestione grandes bibliotecas musicales en diferentes dispositivos y plataformas en la nube.<br><br>
 
 **Opciones de precios**  <br>
 • Premium mensual — $1.99/mes  <br>
@@ -219,7 +219,7 @@ Cada opción premium incluye el mismo conjunto de funciones, por lo que puedes e
 Evertag utiliza solo SDK oficial y conexiones seguras para interactuar con los servicios en la nube conectados. Tu nombre de usuario y contraseña no están disponibles para la aplicación. Todas las solicitudes de la aplicación al servicio en la nube están cifradas.<br>
 Cuando introduces tu nombre de usuario y contraseña, la aplicación te muestra la página de autorización oficial proporcionada por el proveedor del servicio en la nube y todo el proceso de autorización se realiza fuera de la aplicación. El proveedor del servicio en la nube envía un token de autenticación a la aplicación después de la autorización exitosa y ese token se usa para hacer llamadas API.<br><br>
 
-El token de autenticación es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El token de autenticación se almacena en tu dispositivo en el almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio «Documents» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
+El token de autenticación es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El token de autenticación se almacena en tu dispositivo en el almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio «Documentos» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
 La aplicación no comparte ninguna información de la cuenta en la nube conectada. Puedes revocar el acceso a tu cuenta en la nube en cualquier momento abriendo la página de configuración de la cuenta en tu navegador web.<br><br>
 
 Para rechazar el token de autenticación, inicia sesión en tu cuenta en el navegador web y navega a la página de configuración. Allí puedes encontrar todas las aplicaciones de terceros conectadas a tu cuenta en la nube y eliminar cualquiera de ellas si ya no deseas usar esa aplicación.<br><br>
@@ -229,7 +229,7 @@ También puedes desconectar las cuentas en la nube conectadas en la aplicación 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo editar metadatos de archivos en música descargada localmente en iPhone?" closed="true" %}}
-Una vez que hayas instalado la aplicación, abre la pantalla «Archivos locales» y desplázate hacia abajo hasta la sección «Archivos en este iPhone».<br>
+Una vez que hayas instalado la aplicación, abre la pestaña «Archivos» y desplázate hacia abajo hasta la sección «Archivos en este iPhone».<br>
 Desde ahí, elige «Abrir archivos...» si necesitas seleccionar varios archivos de audio o «Abrir carpeta...» si quieres elegir una carpeta de música.<br>
 La app escaneará el contenido de la carpeta y todos los archivos de audio encontrados serán seleccionados.<br>
 Navega a tu carpeta de música, toca «Abrir» para confirmar tu selección y los archivos se añadirán al editor de etiquetas.<br>
@@ -260,16 +260,16 @@ Tutorial más detallado disponible aquí:<br>
 
 {{% /ls-details %}}
 
-{{% ls-details title="¿Cómo transfiero música a Evertag desde mi computadora?" closed="true" %}}
-Puedes conectar tu computadora o NAS personal usando SMB, WebDAV. Alternativamente, usa Compartir archivos de iTunes para transferir música.<br><br>
+{{% ls-details title="¿Cómo transfiero música a Evertag desde mi ordenador?" closed="true" %}}
+Puedes conectar tu ordenador o NAS personal usando SMB, WebDAV. Alternativamente, usa Compartir archivos de iTunes para transferir música.<br><br>
 
-Para conectar una computadora usando el protocolo **SMB** toca «Conectar al almacenamiento en la nube» → SMB.<br>
-Introduce la dirección IP de la computadora y el nombre de la carpeta compartida en el campo URL con el formato smb://dirección-ip-computadora/nombre-carpeta-compartida,<br>
+Para conectar un ordenador usando el protocolo **SMB** toca «Conectar un almacenamiento en la nube» → SMB.<br>
+Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL con el formato smb://dirección-ip-ordenador/nombre-carpeta-compartida,<br>
 introduce usuario y contraseña y toca «Hecho».<br>
 Si la conexión es exitosa verás el almacenamiento conectado en la sección «Almacenamiento en la nube».<br><br>
 
 Tutorial completo disponible aquí:<br>
-[Transfiere tus archivos de la computadora al iPhone usando el protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+[Transfiere tus archivos del ordenador al iPhone usando el protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Para el protocolo **WebDAV**, todos los pasos son los mismos excepto el campo URL.<br>
 La URL debe estar en formato http://nombre-servidor o https://nombre-servidor si el servidor soporta SSL.<br><br>
@@ -277,20 +277,20 @@ La URL debe estar en formato http://nombre-servidor o https://nombre-servidor si
 Tutorial completo disponible aquí:<br>
 [Cómo conectar almacenamiento NAS usando WebDAV y escuchar música en tu iPhone o Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** es una tecnología popular que te permite transferir archivos de tu computadora a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio.<br>
-Para usar esta función, tu dispositivo y computadora deben estar conectados a la misma red Wi-Fi.<br>
-Abre «Conexiones» → «Computadora» → «Conectar vía Wi-Fi» y activa el servidor.<br>
+**Wi-Fi Drive** es una tecnología popular que te permite transferir archivos de tu ordenador a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio.<br>
+Para usar esta función, tu dispositivo y ordenador deben estar conectados a la misma red Wi-Fi.<br>
+Abre «Archivos» → «Ordenador» → «Conectar usando Wi-Fi» y activa el servidor.<br>
 Luego abre un navegador de escritorio e introduce la URL de la aplicación.<br>
-Puedes arrastrar y soltar archivos de tu computadora a la página web abierta y aparecerán en el dispositivo.<br><br>
+Puedes arrastrar y soltar archivos de tu ordenador a la página web abierta y aparecerán en el dispositivo.<br><br>
 
 Tutorial más detallado disponible aquí:<br>
-[Cómo transferir archivos de forma inalámbrica desde una computadora a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
+[Cómo transferir archivos de forma inalámbrica desde un ordenador a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
-**Compartir archivos de iTunes** es otra tecnología que te permite transferir archivos de la computadora al dispositivo usando iTunes y cable lightning.<br>
-Solo conecta el dispositivo a la computadora con un cable y ejecuta iTunes.<br>
+**Compartir archivos de iTunes** es otra tecnología que te permite transferir archivos del ordenador al dispositivo usando iTunes y cable lightning.<br>
+Solo conecta el dispositivo al ordenador con un cable y ejecuta iTunes.<br>
 Abre iTunes → «Sección de aplicaciones» → y encuentra Evertag.<br>
 Toca el icono de la app para ver una carpeta compartida.<br>
-Copia archivos de la computadora a la carpeta compartida en el dispositivo.<br><br>
+Copia archivos del ordenador a la carpeta compartida en el dispositivo.<br><br>
 
 Instrucciones detalladas disponibles aquí:<br>
 [Cómo reproducir archivos locales (archivos de iTunes) en mi iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="¿Cómo descargar archivos?" closed="true" %}}
 Antes de poder descargar archivos de audio y editar etiquetas de audio, necesitas conectar un servicio de almacenamiento en la nube.<br>
-Abre la pantalla «Conexiones» y añade tu proveedor de almacenamiento en la nube.<br>
+Abre la pestaña «Archivos» y añade tu proveedor de almacenamiento en la nube.<br>
 Una vez añadido, puedes comenzar a descargar archivos a la app.<br><br>
 
 Para descargar archivos de la nube:<br>
@@ -341,14 +341,14 @@ Si estás editando un archivo almacenado en la nube, la app te da varias opcione
 
 • **Mostrar mensaje de confirmación** – Cuando está activado, la app te pedirá confirmación antes de actualizar el archivo en la nube.<br>
 • **Actualizar automáticamente los metadatos del archivo** – Cuando está activado, la app aplicará los cambios al archivo en la nube justo después de guardar.<br>
-• **No actualizar los metadatos del archivo** – Cuando está activado, la app omitirá la actualización de los metadatos del archivo en la nube después de editar.<br><br>
+• **No actualizar metadatos del archivo** – Cuando está activado, la app omitirá la actualización de los metadatos del archivo en la nube después de editar.<br><br>
 
 Puedes encontrar y modificar estas opciones en los ajustes de Evertag en la sección de preferencias de actualización de metadatos.
 {{% /ls-details %}}
 
 
 {{% ls-details title="¿Cómo añadir una nueva cuenta?" closed="true" %}}
-Para conectar un servicio en la nube, abre la pestaña «Conexiones» → selecciona el elemento de menú «Conectar al almacenamiento en la nube» → elige un servicio de almacenamiento en la nube de la lista → introduce tus credenciales y toca «Hecho».<br><br>
+Para conectar un servicio en la nube, abre la pestaña «Archivos» → selecciona el elemento de menú «Conectar un almacenamiento en la nube» → elige un servicio de almacenamiento en la nube de la lista → introduce tus credenciales y toca «Hecho».<br><br>
 
 Si encuentras problemas, asegúrate de que tu conexión a internet esté activa y verifica tu nombre de usuario y contraseña.<br><br>
 
@@ -363,7 +363,7 @@ Si necesitas editar varios archivos ubicados en tu almacenamiento en la nube, ac
 Una vez activado, aparecerán casillas de verificación junto a cada archivo. Puedes realizar acciones en archivos individuales o seleccionar múltiples archivos para aplicar acciones masivas.<br><br>
 
 Acciones disponibles para archivos seleccionados:<br>
-• <strong>Descargar</strong> – Descarga un archivo o carpeta del almacenamiento en la nube a la sección «Archivos locales».<br>
+• <strong>Descargar</strong> – Descarga un archivo o carpeta del almacenamiento en la nube a la sección «Archivos en esta aplicación».<br>
 • <strong>Mover</strong> – Mueve un archivo o carpeta a una carpeta diferente dentro del almacenamiento en la nube.<br>
 • <strong>Renombrar</strong> – Renombra un archivo o carpeta en el almacenamiento remoto.<br>
 • <strong>Eliminar</strong> – Elimina permanentemente un archivo o carpeta del almacenamiento en la nube.<br>
@@ -379,7 +379,7 @@ Con el «modo por lotes», puedes editar múltiples archivos a la vez y aplicar 
 
 Para activar el modo por lotes:<br>
 • Desplázate hasta el final de la pantalla.<br>
-• Toca el botón «Editar varios archivos simultáneamente».<br><br>
+• Toca el botón «Editar archivos simultáneamente».<br><br>
 
 Este modo es especialmente útil cuando necesitas aplicar el mismo nombre de álbum, artista, género u otros campos de metadatos en múltiples archivos de audio.
 {{% /ls-details %}}

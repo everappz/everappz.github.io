@@ -87,9 +87,9 @@ Bu seçenekler varsayılan olarak etkindir.
 
 ![Backup Folder](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Yedek dosyasının yanındaki **Daha fazla eylem** düğmesine (üç nokta) dokunun ve **İndirmek**'i seçin.
+2. Yedek dosyasının yanındaki **Daha fazla eylem** düğmesine (üç nokta) dokunun ve **İndir**'i seçin.
 
-3. İndirilen dosyaları saklamak için ikinci cihazda bir **Backup** klasörü oluşturun. **Tamamlandı**'ya dokunarak seçiminizi onaylayın.
+3. İndirilen dosyaları saklamak için ikinci cihazda bir **Backup** klasörü oluşturun. **Bitti**'ye dokunarak seçiminizi onaylayın.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -98,7 +98,7 @@ Bu seçenekler varsayılan olarak etkindir.
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Dosyaları seçmek için **Seçmek** seçeneğini kullanın, ardından **Daha fazla eylem > İndirmek**'e dokunun. Aynı dizin yapısını korumak için ikinci cihazdaki ilgili klasöre kaydedin.
+- Dosyaları seçmek için **Seç** seçeneğini kullanın, ardından **Daha fazla eylem > İndir**'e dokunun. Aynı dizin yapısını korumak için ikinci cihazdaki ilgili klasöre kaydedin.
 
 Amaç, ilk cihazınızdaki tüm dosyaları mevcut cihazınıza aktarmak ve klasör yapısının aynı kalmasını sağlamaktır. Bu şekilde müzik kütüphanenizdeki ve çalma listelerinizdeki bağlantılar bozulmaz. İlk cihazınızda uygulamanın Belgeler dizini dışında saklanan yerel dosyaların ayrıca aktarılması gerektiğini unutmayın. Uygulama Wi-Fi Drive modunda bu dosyalara erişemediğinden, aktarım için Sistem Dosyaları uygulamasını kullanmanız gerekecektir.
 
@@ -108,7 +108,7 @@ Amaç, ilk cihazınızdaki tüm dosyaları mevcut cihazınıza aktarmak ve klas�
 
 1. İkinci cihazda **Yerel Dosyalar** bölümüne (veya iPad/Mac'te **İndirilenler** sekmesine) gidin.
 
-2. Aktarım kuyruğunu izlemek için sol üst köşedeki **Aktarım Etkinliği** düğmesine dokunun.
+2. Aktarım kuyruğunu izlemek için sol üst köşedeki **Dosya Aktarımları** düğmesine dokunun.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Amaç, ilk cihazınızdaki tüm dosyaları mevcut cihazınıza aktarmak ve klas�
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Geri yüklemeyi doğrulamak için **Çalma Listeleri** veya **Müzik Kütüphanesi** bölümlerini kontrol edin.
+Geri yüklemeyi doğrulamak için **Çalma Listeleri** veya **Kütüphane** bölümlerini kontrol edin.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Geri yüklemeyi doğrulamak için **Çalma Listeleri** veya **Müzik Kütüphane
 
 1. En iyi sonuçlar için, tüm dosyaların başarıyla algılandığından emin olmak için kütüphanenizi yeniden indeksleyin.
 
-2. **Ayarlar > Müzik Kütüphanesi > Çevrimdışı Müzik Senkronizasyonu**'na gidin ve **Yerel Klasör Taramasını Başlat**'ı seçin.
+2. **Ayarlar > Kütüphane > Yerel Depolama Taraması**'na gidin ve **Taramayı Başlat**'ı seçin.
 
 Bu adımları izleyerek müzik kütüphanenizi, çalma listelerinizi ve ayarlarınızı başarıyla başka bir cihaza aktaracaksınız. Herhangi bir sorunla karşılaşırsanız, destek ekibiyle iletişime geçmekten çekinmeyin.
 

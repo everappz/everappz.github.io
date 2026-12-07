@@ -1,7 +1,7 @@
 ---
 title: "Hoe afspeellijsten, albums, artiesten en genres te archiveren (ZIP) in Evermusic & Flacbox en over te zetten naar een ander apparaat"
 date: 2024-12-24
-description: "Leer hoe u afspeellijsten, albums, artiesten en genres archiveert in ZIP-bestanden in Evermusic en Flacbox, en ze overzet naar een ander apparaat met behoud van structuur en metadata."
+description: "Leer hoe je afspeellijsten, albums, artiesten en genres archiveert in ZIP-bestanden in Evermusic en Flacbox, en ze overzet naar een ander apparaat met behoud van structuur en metadata."
 keywords: ["evermusic", "flacbox", "zip-archief", "afspeellijsten exporteren", "afspeellijst overdracht", "m3u", "muziekback-up"]
 tags: ["evermusic", "flacbox", "archief", "back-up", "exporteren", "afspeellijst", "m3u"]
 readingTime: 2
@@ -12,7 +12,7 @@ readingTime: 2
 
 **Samenvatting:** Evermusic en Flacbox kunnen elke afspeellijst, elk album, elke artiest of elk genre archiveren in een ZIP-bestand met een M3U-afspeellijst, albumhoes en alle audiobestanden. Zet de ZIP over naar een ander apparaat, pak het uit en importeer de M3U om de afspeellijst direct opnieuw op te bouwen.
 
-Deze uitgebreide handleiding begeleidt u door het proces van het archiveren (ZIP) van afspeellijsten, albums, artiesten en genres in **Evermusic** en **Flacbox** en het overzetten ervan naar een ander apparaat.
+Deze uitgebreide handleiding begeleidt je door het proces van het archiveren (ZIP) van afspeellijsten, albums, artiesten en genres in **Evermusic** en **Flacbox** en het overzetten ervan naar een ander apparaat.
 
 ## Stapsgewijze instructies
 
@@ -20,7 +20,7 @@ Deze uitgebreide handleiding begeleidt u door het proces van het archiveren (ZIP
 
 **1. Open de sectie Afspeellijsten:** Start de app en navigeer naar de sectie afspeellijsten.
 
-**2. Selecteer een afspeellijst:** Kies de afspeellijst die u wilt archiveren.
+**2. Selecteer een afspeellijst:** Kies de afspeellijst die je wilt archiveren.
 
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_fdea8fb2cbb9400babf3a192089127d6~mv2.png)
 
@@ -46,9 +46,9 @@ Deze uitgebreide handleiding begeleidt u door het proces van het archiveren (ZIP
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
 - Zodra het archiveren is voltooid, verschijnt er een **Informatiebericht**.  
-  U kunt:
+  Je kunt:
   - Het bericht sluiten.
-  - **Bestand weergeven** selecteren om het archief in de app te vinden.
+  - **Bestand tonen** selecteren om het archief in de app te vinden.
 
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -64,12 +64,12 @@ Deze uitgebreide handleiding begeleidt u door het proces van het archiveren (ZIP
 ### 4. Het gemaakte archief gebruiken
 
 - Tik op **Meer acties** bij het archief voor opties zoals:
-  - **Uploaden / Kopiëren:** Zet het archief over naar een ander apparaat of cloudopslag. U kunt ook de Wi-Fi Drive-functie gebruiken zoals hier beschreven: [Hoe bestanden draadloos over te zetten van een computer naar een iPhone met WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
-  - **Weergeven in Finder:** Zoek het archief op uw Mac (alleen voor Mac-gebruikers).
+  - **Uploaden / Kopiëren:** Zet het archief over naar een ander apparaat of cloudopslag. Je kunt ook de Wi-Fi Drive-functie gebruiken zoals hier beschreven: [Hoe bestanden draadloos over te zetten van een computer naar een iPhone met WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
+  - **Weergeven in Finder:** Zoek het archief op je Mac (alleen voor Mac-gebruikers).
 
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_6a67e1837cfb4227a63bd1dd863c1fed~mv2.png)
 
-Door op het gegenereerde M3U-bestand te tikken, kunt u alle nummers van de afspeellijst bekijken samen met hun relatieve paden, wat zorgt voor eenvoudige navigatie en naadloos herstel van de afspeellijst.
+Door op het gegenereerde M3U-bestand te tikken, kun je alle nummers van de afspeellijst bekijken samen met hun relatieve paden, wat zorgt voor eenvoudige navigatie en naadloos herstel van de afspeellijst.
 
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_23a2f7975dbf4df9a96aa58ad0d20636~mv2.png)
 
@@ -79,7 +79,7 @@ Door op het gegenereerde M3U-bestand te tikken, kunt u alle nummers van de afspe
 2. Open de app op het nieuwe apparaat en zoek het archief in de lokale map.
 3. Tik op het archief om de inhoud uit te pakken.
 4. Navigeer naar de sectie **Afspeellijsten**:
-   - Tik op **Meer acties** en selecteer **Afspeellijst importeren uit bestand**.
+   - Tik op **Meer acties** en selecteer **Afspeellijst importeren**.
 
 ![Afbeelding](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
@@ -100,7 +100,7 @@ Door op het gegenereerde M3U-bestand te tikken, kunt u alle nummers van de afspe
 
 ### 7. Conclusie
 
-Door deze handleiding te volgen, kunt u uw afspeellijsten, albums, artiesten of genres efficiënt archiveren en overzetten tussen apparaten met Evermusic of Flacbox. Deze methode zorgt ervoor dat uw afspeellijsten intact en toegankelijk blijven waar u ook gaat.
+Door deze handleiding te volgen, kun je je afspeellijsten, albums, artiesten of genres efficiënt archiveren en overzetten tussen apparaten met Evermusic of Flacbox. Deze methode zorgt ervoor dat je afspeellijsten intact en toegankelijk blijven waar je ook gaat.
 
 ## Veelgestelde vragen
 
@@ -109,7 +109,7 @@ Het archief bevat alle audiobestanden, een M3U-afspeellijstbestand dat de nummer
 {{% /ls-details %}}
 
 {{% ls-details title="Werkt archiveren met cloudbestanden?" closed="true" %}}
-Ja. De app downloadt automatisch alle in de cloud opgeslagen bestanden voordat ze aan het archief worden toegevoegd. U kunt de downloadvoortgang volgen in de sectie bestandsoverdrachten.
+Ja. De app downloadt automatisch alle in de cloud opgeslagen bestanden voordat ze aan het archief worden toegevoegd. Je kunt de downloadvoortgang volgen in de sectie bestandsoverdrachten.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik ook albums, artiesten en genres archiveren?" closed="true" %}}
@@ -117,9 +117,9 @@ Ja. De optie «Toevoegen aan archief» is beschikbaar voor afspeellijsten, album
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe zet ik het archief over naar een ander apparaat?" closed="true" %}}
-U kunt de ZIP uploaden naar cloudopslag (Google Drive, Dropbox, enz.), AirDrop gebruiken of draadloos overzetten via de ingebouwde Wi-Fi Drive-functie in Evermusic en Flacbox.
+Je kunt de ZIP uploaden naar cloudopslag (Google Drive, Dropbox, enz.), AirDrop gebruiken of draadloos overzetten via de ingebouwde Wi-Fi Drive-functie in Evermusic en Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Blijft de structuur van de afspeellijst behouden na overdracht?" closed="true" %}}
-Ja. Het M3U-bestand slaat de afspeellijststructuur op met relatieve paden. Na het uitpakken op het nieuwe apparaat importeert u het M3U-bestand om de afspeellijst opnieuw op te bouwen met alle nummers in de oorspronkelijke volgorde.
+Ja. Het M3U-bestand slaat de afspeellijststructuur op met relatieve paden. Na het uitpakken op het nieuwe apparaat importeer je het M3U-bestand om de afspeellijst opnieuw op te bouwen met alle nummers in de oorspronkelijke volgorde.
 {{% /ls-details %}}

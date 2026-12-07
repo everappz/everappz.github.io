@@ -1,12 +1,12 @@
 ---
 title: "Ficheiros locais"
 date: 2020-02-01
-description: "Aprenda a gerir ficheiros de áudio locais com o Evertag. Importe ficheiros a partir do armazenamento na nuvem, unidades USB, iTunes ou Wi-Fi Drive e organize-os com o gestor de ficheiros integrado para edição de tags e acesso offline."
+description: "Aprenda a gerir ficheiros de áudio locais com o Evertag. Importe ficheiros a partir do armazenamento na nuvem, unidades USB, iTunes ou Wi-Fi Drive e organize-os com o gestor de ficheiros integrado para edição de etiquetas e acesso offline."
 keywords: [
-  "Evertag ficheiros locais", "editor de tags áudio offline", "descarregar áudio da nuvem iPhone",
+  "Evertag ficheiros locais", "editor de etiquetas de áudio offline", "transferir áudio da nuvem iPhone",
   "transferência de ficheiros Wi-Fi Drive", "iTunes File Sharing áudio", "importar áudio iPhone",
-  "ficheiros de áudio USB iOS", "acesso a pastas offline", "gestor de ficheiros tags áudio",
-  "editar tags musicais localmente"
+  "ficheiros de áudio USB iOS", "acesso a pastas offline", "gestor de ficheiros etiquetas de áudio",
+  "editar etiquetas musicais localmente"
 ]
 tags: ["guia", "evertag", "ficheiros locais"]
 readingTime: 6
@@ -31,7 +31,7 @@ Importe facilmente ficheiros do seu dispositivo conforme descrito [aqui](/docs/h
 
 ## iTunes File Sharing
 
-Transfira ficheiros usando uma ligação por cabo conforme descrito [aqui](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder).
+Transfira ficheiros através de uma ligação por cabo conforme descrito [aqui](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder).
 
 ## Wi-Fi Drive
 
@@ -39,7 +39,7 @@ Transfira ficheiros sem fios conforme descrito [aqui](/docs/howto/how-to-transfe
 
 ## Fila de Transferências
 
-No canto superior esquerdo da barra de navegação, encontrará um botão 'Transferências'. Toque nele para aceder à fila de transferências, onde pode monitorizar e gerir todos os seus descarregamentos e carregamentos. Adicionalmente, tem a flexibilidade de ajustar a velocidade da fila de transferências e o tipo de rede nas definições da aplicação.
+Enquanto há transferências em curso, encontrará um botão 'Transferências de ficheiros' na barra de navegação (também pode ir a **Definições → Gestor de ficheiros → Tarefas de transferência de ficheiros**). Toque nele para aceder à fila de transferências, onde pode monitorizar e gerir todos os seus transferências e carregamentos. Adicionalmente, tem a flexibilidade de ajustar a velocidade da fila de transferências e o tipo de rede nas definições da aplicação.
 
 ## Barra de Ferramentas Superior
 
@@ -47,15 +47,15 @@ A barra de ferramentas superior, localizada abaixo da barra de navegação, ofer
 
 - **Pesquisar:** Efetue uma pesquisa dentro da pasta atual.  
 
-Pode mostrar ou ocultar a barra de ferramentas superior usando um gesto de deslizar para baixo.
+Pode mostrar ou ocultar a barra de ferramentas superior através de um gesto de deslizar para baixo.
 
 ## Pastas Especiais
 
-No ecrã "Ficheiros Locais", encontrará várias pastas especiais.
+No separador "Ficheiros", encontrará várias pastas especiais.
 
 ## Transferências
 
-Todos os ficheiros descarregados de um serviço de armazenamento na nuvem aparecerão aqui por predefinição. Pode personalizar este comportamento nas definições da aplicação.
+Todos os ficheiros transferidos de um serviço de armazenamento na nuvem aparecerão aqui por predefinição. Pode personalizar este comportamento nas definições da aplicação.
 
 ## iCloud
 
@@ -63,7 +63,7 @@ Coloque ficheiros nesta pasta e serão sincronizados em todos os seus dispositiv
 
 ## Duas Secções Distintas
 
-O ecrã "Ficheiros Locais" está organizado em duas secções distintas.
+Os ficheiros locais no separador "Ficheiros" estão organizados em duas secções distintas.
 
 ## Ficheiros nesta Aplicação
 
@@ -71,13 +71,13 @@ Mostra ficheiros e pastas armazenados no diretório Documentos da aplicação e 
 
 ## Ficheiros neste iPhone/iPad/Mac
 
-Mostra ficheiros localizados no seu dispositivo mas em aplicações diferentes. Pode importá-los para esta aplicação usando o seletor de ficheiros do sistema. Para ativar o seletor, escolha "Abrir ficheiros..." para selecionar ficheiros ou "Abrir pastas..." para selecionar pastas. Instruções detalhadas sobre como importar música local armazenada no seu iPhone ou Mac estão disponíveis [aqui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Pode também ligar uma pasta localizada no seu dispositivo e ter acesso rápido ao conteúdo da pasta. Use o item de menu "Ligar uma pasta" e escolha uma pasta localizada no seu dispositivo. Toque em "Concluído" e a aplicação criará uma ligação para essa pasta com acesso de leitura/escrita, permitindo-lhe gerir ficheiros diretamente a partir desta aplicação. Para desligar uma pasta localizada no seu dispositivo, toque no botão "Mais Ações" e escolha "Desligar."
+Mostra ficheiros localizados no seu dispositivo mas em aplicações diferentes. Pode importá-los para esta aplicação através do seletor de ficheiros do sistema. Para ativar o seletor, escolha "Abrir os ficheiros..." para selecionar ficheiros ou "Abrir as pastas..." para selecionar pastas. Instruções detalhadas sobre como importar música local armazenada no seu iPhone ou Mac estão disponíveis [aqui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Pode também ligar uma pasta localizada no seu dispositivo e ter acesso rápido ao conteúdo da pasta. Utilize o item de menu "Ligar uma pasta" e escolha uma pasta localizada no seu dispositivo. Toque em "Concluído" e a aplicação criará uma ligação para essa pasta com acesso de leitura/escrita, permitindo-lhe gerir ficheiros diretamente a partir desta aplicação. Para desligar uma pasta localizada no seu dispositivo, toque no botão "Mais Ações" e escolha "Desligar pasta."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}
 {{< /cards >}}
 
-## Importar Ficheiros Localizados em Memorias USB Ligadas
+## Importar Ficheiros Localizados em Memórias USB Ligadas
 
 Instruções detalhadas sobre como ligar uma memória USB ao seu iPhone e gerir os ficheiros nela localizados estão disponíveis [aqui](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
@@ -98,25 +98,25 @@ O menu Mais Ações para a pasta atualmente aberta está localizado no canto sup
 
 ## Modo de Seleção
 
-Se precisar de editar vários ficheiros, ative o modo de seleção tocando no botão Mais Ações "..." na barra de navegação no canto superior direito e depois escolhendo o item de menu "Selecionar". Isto irá apresentar caixas de verificação perto de cada ficheiro. Selecione os ficheiros pretendidos tocando nas suas caixas de verificação. Pode realizar as seguintes ações nos ficheiros selecionados:
+Se precisar de editar vários ficheiros, ative o modo de seleção: toque no botão Mais Ações "..." na barra de navegação no canto superior direito e depois escolha o item de menu "Selecionar". Isto irá apresentar caixas de verificação perto de cada ficheiro. Selecione os ficheiros pretendidos nas respetivas caixas de verificação. Pode realizar as seguintes ações nos ficheiros selecionados:
 
-- **Editar tags de áudio:** Edite tags de áudio para todos os ficheiros selecionados simultaneamente (edição em lote).  
+- **Editar etiquetas de áudio:** Edite as etiquetas de áudio para todos os ficheiros selecionados simultaneamente (edição em lote).  
 - **Copiar:** Crie uma cópia do ficheiro ou pasta selecionado.  
 - **Carregar:** Carregue o ficheiro ou pasta selecionado para armazenamento remoto.  
 - **Mover:** Mova o ficheiro ou pasta selecionado para uma localização diferente no dispositivo.  
 - **Renomear:** Altere o nome do ficheiro ou pasta selecionado.  
-- **Excluir:** Remova o ficheiro ou pasta selecionado do dispositivo. Tenha em atenção que esta ação é irreversível.
+- **Eliminar:** Remova o ficheiro ou pasta selecionado do dispositivo. Tenha em atenção que esta ação é irreversível.
 
 ## Menu de Opções
 
-Para cada ficheiro ou pasta na aplicação, estão disponíveis várias ações, acessíveis tocando no botão Mais "..." Se não vir todas as ações, deslize para baixo para as visualizar:
+Para cada ficheiro ou pasta na aplicação, estão disponíveis várias ações, acessíveis através do botão Mais "..." Se não vir todas as ações, deslize para baixo para as visualizar:
 
-- **Adicionar aos Favoritos:** Marque os ficheiros ou pastas selecionados como favoritos.  
-- **Editar Tags de Áudio:** Abra o editor de tags integrado para alterar tags de áudio do ficheiro selecionado.  
+- **Adicionar aos favoritos:** Marque os ficheiros ou pastas selecionados como favoritos.  
+- **Editar etiquetas de áudio:** Abra o editor de etiquetas integrado para alterar as etiquetas de áudio do ficheiro selecionado.  
 - **Renomear:** Modifique o nome do ficheiro ou pasta selecionado.  
 - **Mover:** Mova o ficheiro ou pasta selecionado para uma localização diferente no dispositivo.  
 - **Copiar:** Crie uma cópia do ficheiro ou pasta selecionado.  
 - **Carregar:** Carregue o ficheiro ou pasta selecionado para armazenamento remoto.  
 - **Mostrar no Finder:** Para ficheiros importados do seu Mac, esta ação revela o diretório no Finder que contém o ficheiro.  
 - **Abrir em:** Exporte o ficheiro para outra aplicação.  
-- **Excluir:** Elimine o ficheiro ou pasta do dispositivo. **Tenha em atenção que esta ação é irreversível** e não pode restaurar ficheiros eliminados.
+- **Eliminar:** Elimine o ficheiro ou pasta do dispositivo. **Tenha em atenção que esta ação é irreversível** e não pode restaurar ficheiros eliminados.

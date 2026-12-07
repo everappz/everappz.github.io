@@ -33,7 +33,7 @@ Evermusic आपको अपना खुद का क्लाउड म्�
 - **सेल्फ-होस्टेड सर्वर और मीडिया लाइब्रेरी:** Plex · Jellyfin · Emby · Subsonic (और हर Subsonic-compatible सर्वर — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud (और Owncloud, shared API के माध्यम से) · Synology Drive · QNAP.
 - **NAS और फाइल-शेयर प्रोटोकॉल:** SMB (SMB1, SMB2, Auto) · WebDAV (HTTP / HTTPS) · FTP / FTPS · SFTP (SSH File Transfer Protocol, password or public-key auth) · NFS · DLNA / UPnP (playback and download). Apple Time Capsule, Synology, QNAP, WD My Cloud Home, Buffalo, किसी भी Linux Samba / NFS / SSH होस्ट, या आपके Mac या Windows PC पर shared folder के साथ काम करता है।
 - **S3-compatible object storage:** AWS S3 · Backblaze B2 · Wasabi · Cloudflare R2 · MinIO · DigitalOcean Spaces · Linode Object Storage · IBM Cloud Object Storage · कोई भी S3-API endpoint.
-- **लोकल-नेटवर्क डिस्कवरी:** उपलब्ध उपकरण सेक्शन आपके Wi-Fi पर हर Bonjour / mDNS डिवाइस को ऑटो-लिस्ट करता है — Plex, Jellyfin, Emby सर्वर, Synology, QNAP, AirPort राउटर जिनमें attached drives हैं, Time Capsule — ताकि आप IP टाइप किए बिना tap करके कनेक्ट कर सकें।
+- **लोकल-नेटवर्क डिस्कवरी:** उपलब्ध डिवाइस सेक्शन आपके Wi-Fi पर हर Bonjour / mDNS डिवाइस को ऑटो-लिस्ट करता है — Plex, Jellyfin, Emby सर्वर, Synology, QNAP, AirPort राउटर जिनमें attached drives हैं, Time Capsule — ताकि आप IP टाइप किए बिना tap करके कनेक्ट कर सकें।
 - **डिवाइस और बाहरी स्रोत:** iPod / Apple Music लाइब्रेरी (non-DRM ट्रैक), सिस्टम Files ऐप में फाइलें (दूसरे ऐप, external SSD, माउंटेड फोल्डर), Apple Certified card readers और iXpand Flash Drives के जरिए USB flash drives, Wi-Fi Drive (desktop browser में drag-and-drop), और USB केबल से iTunes / Finder File Sharing।
 
 एक ऐप में 30+ सोर्स टाइप। एक बार जब आपका संगीत क्लाउड में है, तो आप इसे कहीं भी, कभी भी, हर डिवाइस पर एक ही लाइब्रेरी के साथ प्ले कर सकते हैं। Backup & Restore आपको पूरी लाइब्रेरी को एक फाइल में स्नैपशॉट करने और सेकंड में किसी अन्य iPhone, iPad, या Mac पर इम्पोर्ट करने देता है।
@@ -74,7 +74,7 @@ Evermusic में iPod-style presets (Acoustic, Bass Booster, Classical, Dance
 {{< cards >}}
   {{< ls-card icon="location-marker" title="नेविगेशन" subtitle="iPhone पर Tab Bar या iPad और Mac पर Left Menu का उपयोग करके Evermusic नेविगेट करना सीखें।" link="/docs/guide/evermusic/evermusic-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="संपर्क" subtitle="अपने क्लाउड अकाउंट कनेक्ट करें और built-in file manager का उपयोग करके ऑनलाइन फाइलें मैनेज करें।" link="/docs/guide/evermusic/evermusic-guide-connections" >}}
+  {{< ls-card icon="cloud" title="कनेक्शन" subtitle="अपने क्लाउड अकाउंट कनेक्ट करें और built-in file manager का उपयोग करके ऑनलाइन फाइलें मैनेज करें।" link="/docs/guide/evermusic/evermusic-guide-connections" >}}
 
   {{< ls-card icon="collection" title="म्यूजिक लाइब्रेरी" subtitle="Music Library में अपने tracks, albums, और artists को organize और explore करें।" link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 

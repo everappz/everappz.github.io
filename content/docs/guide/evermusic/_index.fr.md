@@ -78,7 +78,7 @@ Ce guide vous aidera à tirer le meilleur parti d'Evermusic sur votre iPhone, iP
 
   {{< ls-card icon="collection" title="Bibliothèque musicale" subtitle="Organisez et explorez vos pistes, albums et artistes dans la bibliothèque musicale." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Listes de lecture" subtitle="Créez et organisez des playlists selon votre humeur ou l'occasion." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Playlists" subtitle="Créez et organisez des playlists selon votre humeur ou l'occasion." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Fichiers locaux" subtitle="Accédez et gérez la musique hors ligne via la section Fichiers locaux." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

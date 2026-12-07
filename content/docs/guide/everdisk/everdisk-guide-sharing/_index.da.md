@@ -31,10 +31,10 @@ Inden du starter, skal du trykke på overskriften **Hvad skal deles** for at åb
 - Tryk på **Tilføj mappe** for at dele en mappe fra hvor som helst på din enhed, eller **Tilføj fil** for at dele enkelte filer.
 - Hvert delt element har en **Info**-knap og en **Stop deling**-knap.
 
-**Fotos og videoer**
+**Billeder og videoer**
 
-- Slå **Tillad adgang til hele fotobiblioteket** til for at dele hele dit foto- og videobibliotek, eller
-- tryk på **Tilføj fotos** for at håndplukke kun de fotos og videoer, du vil dele.
+- Slå **Tillad adgang til hele billedbiblioteket** til for at dele hele dit foto- og videobibliotek, eller
+- tryk på **Tilføj billeder** for at håndplukke kun de fotos og videoer, du vil dele.
 
 **Musik**
 
@@ -65,9 +65,9 @@ Når du har trykket på Start, viser afsnittet **Sådan opretter du forbindelse*
 
 Du kan også åbne adressen som en **QR-kode**, så en anden enheds kamera kan hoppe direkte til den.
 
-## Hvem er forbundet
+## Hvem er tilsluttet
 
-Afsnittet **Hvem er forbundet** viser de enheder, der er forbundet til dig lige nu, i realtid. Tryk på knappen med flere handlinger ved siden af en enhed for at **Bloker denne enhed**, hvis du ikke genkender den. Blokerede enheder håndteres i [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access).
+Afsnittet **Hvem er tilsluttet** viser de enheder, der er forbundet til dig lige nu, i realtid. Tryk på knappen med flere handlinger ved siden af en enhed for at **Bloker denne enhed**, hvis du ikke genkender den. Blokerede enheder håndteres i [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Dit enhedsnavn og din avatar
 
@@ -92,7 +92,7 @@ Til store overførsler:
 - Sæt din enhed til opladning.
 - Sæt **Automatisk lås** til **Aldrig** i iOS Indstillinger, mens du overfører.
 
-Du kan slå **Giv besked før frakobling** til (under Indstillinger → Deling), så Everdisk minder dig om at åbne appen igen, før systemet suspenderer den. Tryk på info-knappen på banneret **Hold appen åben** for at få flere detaljer.
+Du kan slå **Giv besked før afbrydelse** til (under Indstillinger → Deling), så Everdisk minder dig om at åbne appen igen, før systemet suspenderer den. Tryk på info-knappen på banneret **Hold appen åben** for at få flere detaljer.
 
 ## Næste skridt
 

@@ -43,21 +43,21 @@ Drunknar du i ett hav av musik på din MAC eller PC och vill njuta av den proble
 - Klicka på "Dela..."
 - Välj personerna att dela med och ställ in deras behörighetsnivåer.
 - Precis som med MAC kan du välja "Alla: Läs" för den valda musikmappen.
-- Klicka på "Färdig" för att spara dina inställningar.
+- Klicka på "Klar" för att spara dina inställningar.
 
 ![Evermusic - SMB-stöd - Delad mapp på Windows](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_350e2dca694b41bcade8f455acc4e481~mv2.png)
 
 ## Steg 2: Lägg till din dator automatiskt
 
 - Öppna nu Evermusic och gå till fliken "Anslutningar" ("Nätverk" om du använder en äldre version av appen).
-- Om du ser din dator i avsnittet "Tillgängliga enheter" ("Tillgängliga delningar" om du använder en äldre version av appen) och valde "Alla: Enbart läsning" i föregående steg, tryck bara på din dator och den ansluts automatiskt.
+- Om du ser din dator efter att du tryckt på "Tillgängliga enheter" i avsnittet "Lokalt nätverk" ("Tillgängliga delningar" om du använder en äldre version av appen) och valde "Alla: Enbart läsning" i föregående steg, tryck bara på din dator och den ansluts automatiskt.
 - Om detta inte händer kan du lägga till din dator manuellt.
 
 ![Evermusic - SMB-stöd - Anslut konto skärm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Steg 3: Lägg till din dator manuellt
 
-- Tryck på "Anslut en molntjänst" ("Lägg till konto" om du använder en äldre version av appen)
+- Tryck på "Anslut en molnlagring" ("Lägg till konto" om du använder en äldre version av appen)
 - Välj "SMB" från listan över tillgängliga servrar på nästa skärm.
 - På "SMB" inställningsskärmen:
   - Ange serverns URL med sökvägen till den delade mappen. Du kan ange servernamnet eller serverns IP. Till exempel:
@@ -73,7 +73,7 @@ Drunknar du i ett hav av musik på din MAC eller PC och vill njuta av den proble
 
 ![Evermusic - SMB-stöd - Ange inloggningsuppgifter skärm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-När du har anslutit ditt SMB-konto visas det i avsnittet "Molntjänster" ("Konton"). Öppna det anslutna kontot genom att trycka på det, navigera till musikmappen och tryck på valfri ljudfil för att starta spelaren.
+När du har anslutit ditt SMB-konto visas det i avsnittet "Molnlagring" ("Konton"). Öppna det anslutna kontot genom att trycka på det, navigera till musikmappen och tryck på valfri ljudfil för att starta spelaren.
 
 ![Evermusic - SMB-stöd - Öppna ansluten mapp skärm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Om du stöter på problem med att bläddra i mappar eller spela filer som inneh�
 Som en tillfällig lösning kan du prova att aktivera SMB 1 på din server och i appinställningarna. Alternativt kan du ansluta till din SMB-server via systemets filöppningsmeny. Så här gör du:
 
 1. Navigera till "Lokala filer."
-2. Scrolla ner till avsnittet "Filer på denna enhet" och tryck "Öppna filer..." eller "Öppna mappar..."
+2. Scrolla ner till avsnittet "Filer på den här enheten" och tryck "Öppna filerna..." eller "Öppna mapparna..."
 3. Hitta din server och välj de filer eller mappar du behöver.
 4. Tryck "Öppna" för att bekräfta ditt val.
 

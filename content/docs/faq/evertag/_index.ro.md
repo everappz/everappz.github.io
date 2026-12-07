@@ -24,7 +24,7 @@ Evertag este un editor de metadate muzicale pentru **iPhone, iPad și Mac** care
 {{% ls-details title="Ce este Evertag?" closed="true" %}}
 Evertag este un editor de metadate muzicale și un manager de coperți de album pentru **iOS și macOS** care vă permite să corectați etichete, să adăugați imagini de copertă și să organizați fișierele audio stocate pe dispozitiv sau în cloud.<br><br>
 
-Aplicația suportă o gamă largă de formate audio populare — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE și multe altele — și vă permite să editați etichete comune precum **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, plus câmpuri extinse precum **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, valori **REPLAY-GAIN** și clasificări **PARENTAL ADVISORY**. Puteți lucra cu un fișier pe rând sau puteți comuta la **modul lot** pentru a edita mai multe piese simultan — perfect pentru organizarea albumelor complete sau a listelor de redare.<br><br>
+Aplicația suportă o gamă largă de formate audio populare — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE și multe altele — și vă permite să editați etichete comune precum **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, plus câmpuri extinse precum **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, valori **REPLAY-GAIN** și clasificări **PARENTAL ADVISORY**. Puteți lucra cu un fișier pe rând sau puteți comuta la **modul de procesare în lot** pentru a edita mai multe piese simultan — perfect pentru organizarea albumelor complete sau a listelor de redare.<br><br>
 
 Una dintre funcționalitățile remarcabile ale Evertag este capacitatea de a prelua coperți de album lipsă de pe internet (prin MusicBrainz) sau de a vă permite să adăugați propriile dvs. din biblioteca de Fotografii. Editorul de versuri integrat suportă atât versuri simple, cât și **sincronizate (LRC)** și include comenzi rapide cu o singură atingere către Lrclib, Genius, Lyricsify și căutare Google. Aplicația suportă editarea **open-in-place**, astfel încât puteți modifica etichetele audio fără a copia fișiere.<br><br>
 
@@ -84,7 +84,7 @@ Dacă ștergeți Evertag de pe dispozitivul dvs., toate datele descărcate și t
 {{% ls-details title="Evertag colectează sau partajează datele mele personale?" closed="true" %}}
 Aplicația nu stochează nimic despre biblioteca dvs. muzicală pe serverele noastre; tot ce editați rămâne pe dispozitivul dvs. sau în propriul dvs. cont cloud.<br><br>
 
-Evertag utilizează un set minim de servicii pentru analiză și raportare a erorilor (Firebase Analytics și Crashlytics) și afișează reclame în versiunea gratuită prin AdMob. Puteți examina și dezactiva aceste servicii în **Setări → Analiză și colectare de date**. Promptul Apple App Tracking Transparency vă permite, de asemenea, să refuzați urmărirea la prima pornire a aplicației. Consultați [Politica noastră de confidențialitate](/legal/privacy-policy/) pentru prezentarea completă.<br><br>
+Evertag utilizează un set minim de servicii pentru analiză și raportare a erorilor (Firebase Analytics și Crashlytics) și afișează reclame în versiunea gratuită prin AdMob. Puteți examina și dezactiva aceste servicii în **Setări → Analiza și colectarea datelor**. Promptul Apple App Tracking Transparency vă permite, de asemenea, să refuzați urmărirea la prima pornire a aplicației. Consultați [Politica noastră de confidențialitate](/legal/privacy-policy/) pentru prezentarea completă.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Pot proteja Evertag cu un cod sau Face ID?" closed="true" %}}
@@ -112,7 +112,7 @@ Consultați referința [Maparea câmpurilor de etichete](/docs/guide/evertag/eve
 {{% /ls-details %}}
 
 {{% ls-details title="Poate Evertag să scrie etichete în format ID3v2.3 sau ID3v2.4?" closed="true" %}}
-Da. Deschideți **Setări → Editor etichete audio → Opțiuni de salvare etichete** și comutați **ID3v2.4** activat sau dezactivat.<br><br>
+Da. Deschideți **Setări → Editor de etichete audio → Opțiuni de salvare etichete** și comutați **ID3v2.4** activat sau dezactivat.<br><br>
 
 • **ID3v2.4 activat** (implicit) — standard modern cu suport complet UTF-8, cadre cu valori multiple și metadate mai bogate. Ideal pentru playerele de muzică actuale, managerii de muzică și majoritatea sistemelor audio moderne pentru mașini.<br>
 • **ID3v2.4 dezactivat** — salvează etichetele în formatul **ID3v2.3** mai larg suportat. Utilizați aceasta dacă un dispozitiv mai vechi, un sistem audio pentru mașini sau un software DJ afișează etichete goale după editare.<br><br>
@@ -128,7 +128,7 @@ Pentru a-l utiliza:<br>
 2. Atingeți butonul **Normalizare codificare** de sub imagine.<br>
 3. Salvați fișierul.<br><br>
 
-Dacă nu vedeți butonul, activați-l în **Setări → Editor etichete audio → Butoane pe ecranul principal**. Corecțiile de codificare sunt deosebit de utile pentru bibliotecile etichetate inițial pe Windows, unde cititorii de etichete folosesc implicit ANSI / CP-1251 / Shift-JIS în loc de UTF-8.<br><br>
+Dacă nu vedeți butonul, activați-l în **Setări → Editor de etichete audio → Butoanele de pe ecranul principal**. Corecțiile de codificare sunt deosebit de utile pentru bibliotecile etichetate inițial pe Windows, unde cititorii de etichete folosesc implicit ANSI / CP-1251 / Shift-JIS în loc de UTF-8.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Ce servicii cloud sunt suportate?" closed="true" %}}
@@ -140,7 +140,7 @@ De asemenea, puteți conecta orice NAS personal, Apple Time Capsule sau computer
 {{% /ls-details %}}
 
 {{% ls-details title="Cum adaug un nou cont cloud?" closed="true" %}}
-Deschideți fila **Conexiuni** → atingeți **Conectare la stocare cloud** → alegeți un furnizor din listă (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru sau Baidu Pan) → conectați-vă pe pagina oficială a furnizorului → atingeți **Finalizat**.<br><br>
+Deschideți fila **Fișiere** → atingeți **Conectare la un serviciu de stocare în cloud** → alegeți un furnizor din listă (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru sau Baidu Pan) → conectați-vă pe pagina oficială a furnizorului → atingeți **OK**.<br><br>
 
 Dacă conexiunea eșuează, verificați din nou conexiunea la internet și acreditările și asigurați-vă că autentificarea în doi pași este configurată corect pentru acel serviciu. În versiunea **Premium** puteți adăuga un număr nelimitat de conturi și puteți fixa folderele adânc imbricate la lista **Acces rapid** din partea de sus a ecranului Conexiuni pentru navigare cu o singură atingere.<br><br>
 {{% /ls-details %}}
@@ -152,37 +152,37 @@ Când atingeți un fișier la distanță:<br>
 1. Evertag îl descarcă într-un folder temporar.<br>
 2. Editați etichetele ca de obicei.<br>
 3. La **Salvare**, fișierul actualizat este reîncărcat în același loc din cloud.<br>
-4. Copia temporară este eliminată (sau păstrată, în funcție de **Setări → Editor etichete audio → Editare fișiere online**).<br><br>
+4. Copia temporară este eliminată (sau păstrată, în funcție de **Setări → Editor de etichete audio → Editare fișiere online**).<br><br>
 
-Puteți controla comportamentul salvărilor în **Setări → Editor etichete audio → Actualizare fișiere online**: întrebați înainte de fiecare salvare, încărcați întotdeauna automat sau săriți încărcarea complet (editări doar locale).<br><br>
+Puteți controla comportamentul salvărilor în **Setări → Editor de etichete audio → Actualizați fișierele online**: întrebați înainte de fiecare salvare, încărcați întotdeauna automat sau săriți încărcarea complet (editări doar locale).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Pot folosi Evertag cu un NAS precum Synology, QNAP, Asustor sau Apple Time Capsule?" closed="true" %}}
 Da. Conectați orice NAS folosind **SMB** sau **WebDAV** — sunt cele două protocoale pe care fiecare producător major de NAS (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) le suportă implicit.<br><br>
 
-• **SMB** — atingeți **Conectare la stocare cloud → SMB**, introduceți `smb://adresă-ip-nas/nume-folder-partajat`, alegeți versiunea protocolului (Auto / SMB1 / SMB2), introduceți login și parolă, atingeți **Finalizat**. Tutorial complet: [Transmiteți muzică de pe Mac sau PC prin SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — atingeți **Conectare la un serviciu de stocare în cloud → SMB**, introduceți `smb://adresă-ip-nas/nume-folder-partajat`, alegeți versiunea protocolului (Versiune automată / SMB1 / SMB2), introduceți login și parolă, atingeți **OK**. Tutorial complet: [Transmiteți muzică de pe Mac sau PC prin SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — același flux, dar introduceți `http://nume-server` sau `https://nume-server` pentru SSL. Tutorial complet: [Conectați stocare NAS prin WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — suportat ca integrare de primă clasă (separat de WebDAV generic). Tutorial complet: [Conectați NAS Synology și ascultați muzică pe iPhone sau Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Dispozitivele care transmit în rețeaua locală apar și ele automat în secțiunea **Dispozitive disponibile** a ecranului Conexiuni.<br><br>
+Dispozitivele care transmit în rețeaua locală apar și ele automat la **Dispozitive disponibile** în secțiunea **Rețea locală** a filei Fișiere.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Cum actualizez automat metadatele fișierului dintr-un serviciu cloud după editare?" closed="true" %}}
-Comportamentul de salvare pentru fișierele cloud este controlat în **Setări → Editor etichete audio → Actualizare fișiere online** cu trei opțiuni:<br><br>
+Comportamentul de salvare pentru fișierele cloud este controlat în **Setări → Editor de etichete audio → Actualizați fișierele online** cu trei opțiuni:<br><br>
 
-• **Afișați mesajul de confirmare** *(implicit)* — aplicația vă solicită înainte de a încărca fișierul editat înapoi în cloud.<br>
-• **Actualizați automat metadatele fișierului** — aplicația reîncarcă silențios fișierul imediat după ce atingeți **Salvați** în editorul de etichete.<br>
+• **Afișați mesaj de confirmare** *(implicit)* — aplicația vă solicită înainte de a încărca fișierul editat înapoi în cloud.<br>
+• **Actualizare automată a metadatelor fișierului** — aplicația reîncarcă silențios fișierul imediat după ce atingeți **Salvați** în editorul de etichete.<br>
 • **Nu actualizați metadatele fișierului** — aplicația sare complet la încărcare; modificările dvs. rămân locale și copia din cloud este neatinsă.<br><br>
 
-Combinați aceasta cu **Setări → Editor etichete audio → Editare fișiere online** pentru a decide dacă copia descărcată local este ștearsă (economisește spațiu) sau păstrată (redeschidere mai rapidă) după fiecare editare.<br><br>
+Combinați aceasta cu **Setări → Editor de etichete audio → Editare fișiere online** pentru a decide dacă copia descărcată local este ștearsă (economisește spațiu) sau păstrată (redeschidere mai rapidă) după fiecare editare.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="De ce modificările mele nu apar după editarea unui fișier cloud?" closed="true" %}}
-Mai întâi, verificați că preferința **Actualizare fișiere online** nu este setată la **Nu actualizați metadatele fișierului** — acel mod păstrează modificările local și nu le reîncarcă niciodată în cloud. Deschideți **Setări → Editor etichete audio → Actualizare fișiere online** și alegeți **Afișați mesajul de confirmare** sau **Actualizați automat metadatele fișierului** în schimb.<br><br>
+Mai întâi, verificați că preferința **Actualizați fișierele online** nu este setată la **Nu actualizați metadatele fișierului** — acel mod păstrează modificările local și nu le reîncarcă niciodată în cloud. Deschideți **Setări → Editor de etichete audio → Actualizați fișierele online** și alegeți **Afișați mesaj de confirmare** sau **Actualizare automată a metadatelor fișierului** în schimb.<br><br>
 
 Alte lucruri de verificat:<br>
 • Aveți **permisiunea de scriere** pentru folderul cloud. Unele montări WebDAV / SMB partajate / numai în citire vor accepta încărcarea silențios, dar o vor elimina.<br>
-• Furnizorul cloud nu v-a deconectat silențios — deschideți contul și reautentificați-vă din **Conexiuni → … → Setări**.<br>
+• Furnizorul cloud nu v-a deconectat silențios — deschideți contul și reautentificați-vă din **Fișiere → … → Setări**.<br>
 • Clientul desktop sau web al serviciului cloud poate sincroniza în continuare versiunea veche. Așteptați un minut și reîmprospătați.<br>
 • Dacă utilizați **iCloud Drive**, fișierul poate fi încă încărcat de pe alt dispozitiv. Deschideți fișierul în aplicația Fișiere iOS și confirmați că indicatorul de sincronizare nu se mai rotește.<br><br>
 
@@ -190,7 +190,7 @@ Tot blocat? Utilizați **Setări → Trimiteți feedback** cu formatul fișierul
 {{% /ls-details %}}
 
 {{% ls-details title="Cum descarc fișiere din stocarea cloud?" closed="true" %}}
-Aveți nevoie de cel puțin un cont cloud conectat mai întâi — deschideți ecranul **Conexiuni** și adăugați un furnizor.<br><br>
+Aveți nevoie de cel puțin un cont cloud conectat mai întâi — deschideți fila **Fișiere** și adăugați un furnizor.<br><br>
 
 Pentru a descărca fișiere sau foldere:<br>
 1. Deschideți serviciul de stocare cloud conectat.<br>
@@ -198,7 +198,7 @@ Pentru a descărca fișiere sau foldere:<br>
 3. Atingeți butonul **Mai multe acțiuni** (`…`) din colțul din dreapta sus și alegeți **Selectați**.<br>
 4. Bifați fișierele sau folderele de care aveți nevoie, apoi atingeți **Descărcați**.<br><br>
 
-Descărcările ajung în folderul **Fișiere locale → Descărcări** și apar în **coada de transfer** — deschideți-o din pictograma cu săgeți rotative din colțul din stânga sus al ecranului Fișiere locale. Puteți schimba destinația implicită din **Setări → Manager fișiere → Salvați fișierele descărcate în** și puteți comuta transferurile în fundal de pe același ecran.<br><br>
+Descărcările ajung în folderul **Fișiere → Descărcări** și apar în **coada de transfer** — deschideți-o din **Setări → Gestionare fișiere → Sarcini de transfer de fișiere** sau din butonul **Transferuri de fișiere** care apare în bara de navigare cât timp transferurile rulează. Puteți schimba destinația implicită din **Setări → Gestionare fișiere → Salvați fișierele descărcate în** și puteți comuta transferurile în fundal de pe același ecran.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Cum gestionez fișierele dintr-o stocare de rețea?" closed="true" %}}
@@ -206,10 +206,10 @@ Deschideți un folder cloud, atingeți butonul **…** din colțul din dreapta s
 
 Acțiuni disponibile la selecție:<br>
 • **Editați etichetele audio** — deschideți unul sau mai multe fișiere în [editorul de etichete](/docs/guide/evertag/evertag-guide-tag-editor/) (modul lot pentru selecție multiplă).<br>
-• **Descărcați** — copiați fișierul(ele) sau folderul în secțiunea **Fișiere locale**.<br>
-• **Mutați** — relocalizați elementul în alt folder din același cont cloud.<br>
-• **Redenumiți** — redenumiți fișierul sau folderul pe serverul la distanță.<br>
-• **Șterge** — eliminați permanent fișierul sau folderul din cloud (ireversibil).<br>
+• **Descărcați** — copiați fișierul(ele) sau folderul în secțiunea **Fișiere din această aplicație**.<br>
+• **Mutare** — relocalizați elementul în alt folder din același cont cloud.<br>
+• **Redenumire** — redenumiți fișierul sau folderul pe serverul la distanță.<br>
+• **Ștergeți** — eliminați permanent fișierul sau folderul din cloud (ireversibil).<br>
 • **Sortați** — reordonați după nume, dimensiune sau dată editare.<br>
 • **Grilă / Listă** — comutați între vizualizarea tabel și vizualizarea miniaturi.<br><br>
 
@@ -217,14 +217,14 @@ Dacă nu există suficient spațiu pentru toate acțiunile, bara de instrumente 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum editez metadatele pentru fișierele muzicale stocate local pe iPhone sau iPad?" closed="true" %}}
-Deschideți **Fișiere locale** și derulați până la secțiunea **Fișiere pe acest iPhone** (sau iPad / Mac).<br><br>
+Deschideți fila **Fișiere** și derulați până la secțiunea **Fișiere pe acest iPhone** (sau iPad / Mac).<br><br>
 
 • Alegeți **Deschideți fișiere…** pentru a selecta unul sau mai multe fișiere audio oriunde pe dispozitiv sau **Deschideți folderul…** pentru a alege un întreg folder.<br>
 • Confirmați cu **Deschideți** — fișierele sunt adăugate imediat la editor, **editate la locul lor**, și niciodată copiate în Evertag.<br><br>
 
 **Acces rapid la un folder al dispozitivului.** Săriți de la selector de fiecare dată adăugând un folder la secțiune:<br>
-1. Deschideți **Fișiere locale**.<br>
-2. Derulați la **Fișiere pe acest dispozitiv** și atingeți **Conectare folder**.<br>
+1. Deschideți fila **Fișiere**.<br>
+2. Derulați la **Fișiere de pe acest dispozitiv** și atingeți **Conectare folder**.<br>
 3. Alegeți folderul muzical și atingeți **Deschideți**.<br><br>
 
 Folderul apare în lista **Fișiere pe acest iPhone** cu acces citire/scriere — ideal pentru bibliotecile muzicale stocate în aplicația de sistem Fișiere sau într-un folder expus al altei aplicații. Pentru a deconecta mai târziu, atingeți **…** lângă folder și alegeți **Deconectare**. Tutorial detaliat: [Redați muzică locală stocată pe iPhone sau Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
@@ -233,11 +233,11 @@ Folderul apare în lista **Fișiere pe acest iPhone** cu acces citire/scriere �
 {{% ls-details title="Cum transfer muzică în Evertag de pe computerul meu?" closed="true" %}}
 Puteți conecta computerul sau NAS-ul dvs. folosind **SMB**, **WebDAV**, **Wi-Fi Drive** sau **Partajare fișiere Finder** (iTunes File Sharing pe macOS mai vechi).<br><br>
 
-**SMB** — atingeți **Conectare la stocare cloud → SMB**, introduceți `smb://adresă-ip-computer/nume-folder-partajat`, setați acreditările, atingeți **Finalizat**. Tutorial complet: [Transferați fișiere de pe computer pe iPhone folosind SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — atingeți **Conectare la un serviciu de stocare în cloud → SMB**, introduceți `smb://adresă-ip-computer/nume-folder-partajat`, setați acreditările, atingeți **OK**. Tutorial complet: [Transferați fișiere de pe computer pe iPhone folosind SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — același flux cu `http://nume-server` (sau `https://` pentru SSL). Tutorial complet: [Conectați stocare NAS prin WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — complet wireless. Deschideți **Conexiuni → Computer → Conectare prin Wi-Fi** și porniți serverul, apoi deschideți URL-ul afișat în browserul computerului dvs. și **trageți și plasați** fișierele pe pagină. Ambele dispozitive trebuie să partajeze aceeași rețea Wi-Fi. Tutorial complet: [Transferați fișiere wireless folosind Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — complet wireless. Deschideți **Fișiere → Calculator → Conectare prin Wi-Fi** și porniți serverul, apoi deschideți URL-ul afișat în browserul computerului dvs. și **trageți și plasați** fișierele pe pagină. Ambele dispozitive trebuie să partajeze aceeași rețea Wi-Fi. Tutorial complet: [Transferați fișiere wireless folosind Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Partajare fișiere Finder** (sau iTunes File Sharing pe macOS / Windows mai vechi) — conectați iPhone/iPad-ul la computer cu un cablu, deschideți **Finder → dispozitivul dvs. → Fișiere → Evertag** și trageți fișierele în folderul partajat. Tutorial complet: [Redați fișiere iTunes locale pe iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -249,7 +249,7 @@ Funcționalitățile care au nevoie de internet sunt clar marcate: căutarea aut
 {{% /ls-details %}}
 
 {{% ls-details title="Cum editez mai multe fișiere simultan (modul lot)?" closed="true" %}}
-Utilizați **modul lot** pentru a aplica aceeași modificare de metadate la mai multe piese simultan. Există două moduri de a-l porni:<br><br>
+Utilizați **modul de procesare în lot** pentru a aplica aceeași modificare de metadate la mai multe piese simultan. Există două moduri de a-l porni:<br><br>
 
 **Din managerul de fișiere**<br>
 1. Deschideți folderul care conține fișierele.<br>
@@ -266,22 +266,22 @@ Faceți modificările o singură dată și atingeți **Salvați** — noile valo
 {{% /ls-details %}}
 
 {{% ls-details title="Cum schimb coperta albumului pe mai multe melodii simultan?" closed="true" %}}
-Activați **modul lot** (vezi mai sus), atingeți **pictograma camerei** pe caruselul de coperți și alegeți imaginea nouă — aceeași copertă este scrisă în fiecare fișier selectat la o singură salvare.<br><br>
+Activați **modul de procesare în lot** (vedeți mai sus), atingeți **pictograma camerei** pe caruselul de coperți și alegeți imaginea nouă — aceeași copertă este scrisă în fiecare fișier selectat la o singură salvare.<br><br>
 
 Puteți obține noua copertă din:<br>
-• **Biblioteca Fotografii** — utilă pentru o copertă pe care ați salvat-o deja sau ați scanat-o.<br>
+• **Biblioteca Poze** — utilă pentru o copertă pe care ați salvat-o deja sau ați scanat-o.<br>
 • **Fișiere locale / Descărcări** — orice imagine deja pe dispozitivul dvs.<br>
 • **Un cont cloud conectat** — îndreptați Evertag spre un JPG/PNG în cloud-ul dvs.<br><br>
 
-Controlați calitatea imaginii salvate din **Setări → Editor etichete audio → Scalare copertă album** — Mic / Mediu / Mare / Extra Mare sau 'Dezactivat' (Premium) pentru a păstra dimensiunea originală.<br><br>
+Controlați calitatea imaginii salvate din **Setări → Editor de etichete audio → Scalare copertă album** — Mic / Mediu / Mare / Extra Mare sau 'Dezactivat' (Premium) pentru a păstra dimensiunea originală.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Cum găsesc automat coperta de album lipsă?" closed="true" %}}
-Atingeți butonul **Căutare copertă album** de sub copertă în editorul de etichete. Evertag utilizează metadatele actuale de artist și album ale piesei pentru a căuta coperți corespunzătoare online.<br><br>
+Atingeți butonul **Căutați coperta albumului** de sub copertă în editorul de etichete. Evertag utilizează metadatele actuale de artist și album ale piesei pentru a căuta coperți corespunzătoare online.<br><br>
 
 Când apar rezultatele căutării, apăsați lung pe imaginea care vă place și alegeți **Salvați în Fotografii** din meniul sistemului. Reveniți la Evertag, atingeți **pictograma camerei** pe copertă, alegeți **Biblioteca Fotografii** și selectați imaginea salvată — coperta este aplicată fișierului. Butonul Salvare copertă album (sub același meniu) vă permite, de asemenea, să faceți backup la coperta actuală în folderul Documente pentru reutilizare ulterioară.<br><br>
 
-Dacă butonul Căutare copertă album nu este vizibil, activați-l în **Setări → Editor etichete audio → Butoane pe ecranul principal**.<br><br>
+Dacă butonul Căutați coperta albumului nu este vizibil, activați-l în **Setări → Editor de etichete audio → Butoanele de pe ecranul principal**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag folosește MusicBrainz?" closed="true" %}}
@@ -302,7 +302,7 @@ Versurile se află în **editorul de etichete extins**. Iată calea rapidă:<br>
 3. Derulați la secțiunea **Lyrics unsynced** și atingeți câmpul.<br>
 4. Atingeți **Adăugare pagină nouă** — fiecare pagină de versuri are propria sa **Limbă** și **Descriere**, astfel o singură piesă poate conține mai multe traduceri.<br>
 5. În câmpul **Text**, lipiți versuri simple sau **versuri formatate LRC (cu marcaje de timp)** — substituentul afișează un exemplu.<br>
-6. Atingeți **Finalizat** pe fiecare ecran, apoi **Salvați** pentru a scrie versurile în fișierul audio.<br><br>
+6. Atingeți **OK** pe fiecare ecran, apoi **Salvați** pentru a scrie versurile în fișierul audio.<br><br>
 
 **Nu doriți să le scrieți?** Editorul de versuri are **comenzi rapide de căutare** cu o singură atingere pentru cele mai populare baze de date de versuri — precompletate cu artistul și titlul piesei curente:<br>
 • **Lrclib** — sursa principală pentru **versuri sincronizate (LRC)**.<br>
@@ -325,10 +325,10 @@ Pentru răspunsuri de autoservire, consultați [Ghidul utilizatorului](/docs/gui
 Ștergerea aplicației din iOS, iPadOS sau macOS elimină **toate** fișierele create de Evertag, inclusiv melodii descărcate, miniaturi din cache, coperți de album, setări, codul de acces și token-urile de autentificare pentru conturile cloud conectate.<br><br>
 
 Dacă preferați să păstrați aplicația, dar să eliberați spațiu fără a o dezinstala:<br>
-• **Setări → Manager fișiere → Miniaturi fișiere → Ștergeți tot** — elimină miniaturile din cache.<br>
-• **Setări → Manager fișiere → Ștergere fișiere temporare** — curăță folderul cache.<br>
-• Deschideți **Fișiere locale → Descărcări** și ștergeți fișierele sau folderele individuale de care nu mai aveți nevoie.<br>
-• Deconectați conturile cloud din ecranul **Conexiuni** pentru a elimina token-urile lor de autentificare.<br><br>
+• **Setări → Gestionare fișiere → Stocare miniaturi → Ștergeți tot** — elimină miniaturile din cache.<br>
+• **Setări → Gestionare fișiere → Fișiere temporare → Ștergeți tot** — curăță folderul cache.<br>
+• Deschideți **Fișiere → Descărcări** și ștergeți fișierele sau folderele individuale de care nu mai aveți nevoie.<br>
+• Deconectați conturile cloud din fila **Fișiere** pentru a elimina token-urile lor de autentificare.<br><br>
 
 Fișierele din cloud nu sunt niciodată eliminate prin dezinstalarea Evertag — acestea rămân pe serverele furnizorului cloud și pot fi accesate din orice client web.<br><br>
 {{% /ls-details %}}

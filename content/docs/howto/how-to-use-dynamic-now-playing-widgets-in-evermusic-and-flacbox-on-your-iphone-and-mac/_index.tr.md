@@ -61,7 +61,7 @@ Parçaları favorilerinize eklemek için **Favoriler** düğmesine dokunun veya 
 
 Kesintisiz çalmaya devam etmeyi etkinleştirmek için:
 
-1. Uygulamada **Ayarlar > Audio Player > Genel** bölümüne gidin ve **Ses Oynatıcı Durumunu Kaydet** seçeneğini etkinleştirin.  
+1. Uygulamada **Ayarlar > Ses Oynatıcı > Genel** bölümüne gidin ve **Oynatma Kuyruğunu Kaydet** seçeneğini etkinleştirin. Her dosyaya tam olarak durduğunuz yerden devam etmek için **Oynatma Konumunu Kaydet** seçeneğini de etkinleştirin.  
 2. Bu ayar etkinleştirildiğinde, uygulama kapatılır veya kaldırılırsa, widget aktif bir çalma düğmesi gösterecektir. Dokunduğunuzda uygulama arka planda yeniden açılır ve son kaydedilen konumdan çalmaya devam eder.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Temel çalma/duraklatma ve favoriler için Küçük'ü seçin. Atlama düğmeler
 {{% /ls-details %}}
 
 {{% ls-details title="Widget'ı bir sesli kitaba devam etmek için kullanabilir miyim?" closed="true" %}}
-Evet. Ayarlar'da "Ses Oynatıcı Durumunu Kaydet" seçeneğini etkinleştirin, widget uygulama kapatıldıktan sonra bile son konumunuzdan çalmaya devam edecektir.
+Evet. Ayarlar > Ses Oynatıcı > Genel'de "Oynatma Kuyruğunu Kaydet" ve "Oynatma Konumunu Kaydet" seçeneklerini etkinleştirin; widget uygulama kapatıldıktan sonra bile son konumunuzdan çalmaya devam edecektir.
 {{% /ls-details %}}
 
 {{% ls-details title="Widget'lar iPad'de kullanılabilir mi?" closed="true" %}}

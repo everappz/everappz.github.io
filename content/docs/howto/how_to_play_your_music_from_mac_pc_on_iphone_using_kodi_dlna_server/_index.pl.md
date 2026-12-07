@@ -192,7 +192,7 @@ Możesz także włączyć **śledzenie Last.fm** tutaj. Statystyki odtwarzania z
 
 Zarówno **Evermusic**, jak i **Flacbox** pozwalają dodawać muzykę do biblioteki i organizować ją według **tagów metadanych**, takich jak artyści, albumy, gatunki i kompozytorzy.
 
-Aby rozpocząć, otwórz sekcję **Biblioteka muzyczna**. Przewiń w dół do **Narzędzia i ustawienia** i dotknij **Dodaj muzykę**.
+Aby rozpocząć, otwórz sekcję **Biblioteka**. Dotknij przycisku **Więcej akcji** w prawym górnym rogu i wybierz **Dodaj pliki**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Biblioteka muzyczna Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -210,7 +210,7 @@ Znajdź **serwer Kodi DLNA** w Połączeniach i dotknij, aby wyświetlić folder
 {{< ls-card title="" subtitle="Wybierz serwer DLNA do importu muzyki" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Wybierz foldery lub pliki, które chcesz dodać, i dotknij **Zrobione**.
+Wybierz foldery lub pliki, które chcesz dodać, i dotknij **Gotowe**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Wybierz folder muzyczny do dodania" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -226,13 +226,13 @@ Aplikacja przeskanuje wybrane pliki i uporządkuje je za pomocą metadanych w se
 
 Możesz także tworzyć własne listy odtwarzania.
 
-Najpierw otwórz kartę **Listy odtwarzania**.
+Najpierw otwórz kartę **Playlisty**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Karta List odtwarzania w Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Dotknij przycisku **plus (+)** i wybierz **Nowa lista odtwarzania**.
+Dotknij przycisku **plus (+)** i wybierz **Nowa playlista**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Utwórz nową listę odtwarzania" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
@@ -250,7 +250,7 @@ Następnie wybierz źródło do dodania utworów — tutaj wybieramy **Bibliotek
 {{< ls-card title="" subtitle="Dodaj utwory do nowej listy odtwarzania" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Wybierz żądane utwory i dotknij **Zrobione**, aby je dodać.
+Wybierz żądane utwory i dotknij **Gotowe**, aby je dodać.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dodaj muzykę z biblioteki do listy odtwarzania" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

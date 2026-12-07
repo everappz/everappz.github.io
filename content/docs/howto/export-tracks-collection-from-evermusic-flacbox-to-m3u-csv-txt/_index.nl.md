@@ -17,11 +17,11 @@ Het exporteren van je recenties, favorieten, albums en afspeellijsten vanuit de 
 
 ## Kies een formaat
 
-Om je recenties te exporteren, open je het gedeelte 'Muziekbibliotheek' en selecteer je het menu-item 'Recenties'.
+Om je recenties te exporteren, open je het gedeelte 'Bibliotheek' en selecteer je het menu-item 'Recent'.
 
 ![muziekbibliotheek](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Tik op het volgende scherm op de knop 'Meer' in de rechterbovenhoek en kies 'Songslijst exporteren'.
+Tik op het volgende scherm op de knop 'Meer' in de rechterbovenhoek en kies 'Lijst exporteren'.
 
 ![recenties exporteren](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Bijvoorbeeld:
 
 ## M3U-formaat
 
-Vervolgens begeleiden we je bij het exporteren van je afspeellijst naar M3U-formaat, de de facto standaard voor afspeellijstbestanden. De belangrijkste voorwaarde voor een succesvol afspeellijst-export is dat alle bestanden in de afspeellijst op dezelfde opslaglocatie staan, of dat nu een cloudservice is zoals je Google Drive, lokale bestanden of bestanden op je apparaat. Om het exportproces te starten, open je een willekeurige afspeellijst en tik je op de knop 'Meer' in de rechterbovenhoek, en kies vervolgens het menu-item 'Songslijst exporteren'.
+Vervolgens begeleiden we je bij het exporteren van je afspeellijst naar M3U-formaat, de de facto standaard voor afspeellijstbestanden. De belangrijkste voorwaarde voor een succesvol afspeellijst-export is dat alle bestanden in de afspeellijst op dezelfde opslaglocatie staan, of dat nu een cloudservice is zoals je Google Drive, lokale bestanden of bestanden op je apparaat. Om het exportproces te starten, open je een willekeurige afspeellijst en tik je op de knop 'Meer' in de rechterbovenhoek, en kies vervolgens het menu-item 'Lijst exporteren'.
 
 ![afspeellijstscherm](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Selecteer op het volgende scherm het bestandsformaat 'M3U', waar je twee opties ziet voor 'Type mediabestandslocatie':
+Selecteer op het volgende scherm het bestandsformaat 'M3U', waar je twee opties ziet voor 'Padindeling voor multimediabestanden':
 
 ![scherm bestandsformaat voor export selecteren](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ De URL van het uitvoermediabestand ziet er ongeveer zo uit:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Zodra je het 'Type mediabestandslocatie' hebt geselecteerd, tik je op 'Exporteren'. De app vraagt je om een doelmap te kiezen voor het exporteren van het M3U-bestand. Tik op 'Voltooid' om je selectie te bevestigen.
+Zodra je het 'Padindeling voor multimediabestanden' hebt geselecteerd, tik je op 'Exporteren'. De app vraagt je om een doelmap te kiezen voor het exporteren van het M3U-bestand. Tik op 'Gereed' om je selectie te bevestigen.
 
 ![selecteer een map](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Door hierop te tikken wordt het geëxporteerde bestand in de app getoond.
 
 ![geëxporteerd m3u-bestand in bestandenlijst](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Als je in de vorige stap 'Relatief pad' hebt geselecteerd als 'Type mediabestandslocatie', heeft het uitvoerbestand het volgende formaat:
+Als je in de vorige stap 'Relatief pad' hebt geselecteerd als 'Padindeling voor multimediabestanden', heeft het uitvoerbestand het volgende formaat:
 
 ```
 #EXTM3U

@@ -1,7 +1,7 @@
 ---
 title: "Udostępnianie"
 date: 2026-08-20
-description: "Dowiedz się, jak działa udostępnianie w Everdisk: dotknij Start, aby zamienić iPhone'a lub iPada w bezprzewodowy dysk, wybierz, co udostępnić (pliki, foldery, zdjęcia i muzykę), uruchom pięć serwerów (DLNA, HTTP, WebDAV, SMB, FTP), zaszyfruj połączenie SMB szyfrowaniem SMB3 (AES), odczytaj adresy połączeń, zobacz, kto jest podłączony, i utrzymaj udostępnianie przez Wi-Fi lub kabel USB."
+description: "Dowiedz się, jak działa udostępnianie w Everdisk: dotknij Uruchom, aby zamienić iPhone'a lub iPada w bezprzewodowy dysk, wybierz, co udostępnić (pliki, foldery, zdjęcia i muzykę), uruchom pięć serwerów (DLNA, HTTP, WebDAV, SMB, FTP), zaszyfruj połączenie SMB szyfrowaniem SMB3 (AES), odczytaj adresy połączeń, zobacz, kto jest podłączony, i utrzymaj udostępnianie przez Wi-Fi lub kabel USB."
 keywords: ["udostępnianie Everdisk", "bezprzewodowy dysk iPhone", "rozpocznij udostępnianie", "udostępnianie plików iPhone", "udostępnianie zdjęć w sieci", "DLNA HTTP WebDAV FTP", "co udostępnić", "jak się połączyć", "utrzymaj aplikację otwartą", "udostępnianie przez Wi-Fi lub kabel USB"]
 tags: ["everdisk", "guide", "sharing"]
 readingTime: 9
@@ -14,8 +14,8 @@ Karta **Udostępnianie** to serce Everdisk. To tutaj zamieniasz iPhone'a lub iPa
 
 Na środku ekranu Udostępniania znajduje się duży okrągły przycisk.
 
-- Dotknij **Start**, aby jednocześnie uruchomić wszystkie włączone serwery. Przycisk pokaże **Uruchamianie...**, a następnie **Stop**, gdy udostępnianie ruszy.
-- Dotknij **Stop**, aby ponownie wyłączyć wszystko. Podłączone urządzenia zostaną odłączone.
+- Dotknij **Uruchom**, aby jednocześnie uruchomić wszystkie włączone serwery. Przycisk pokaże **Uruchamianie…**, a następnie **Zatrzymaj**, gdy udostępnianie ruszy.
+- Dotknij **Zatrzymaj**, aby ponownie wyłączyć wszystko. Podłączone urządzenia zostaną odłączone.
 
 Gdy udostępnianie działa, wybrane pliki, zdjęcia i muzyka są dostępne dla każdego urządzenia w tej samej sieci, które połączy się jedną z pięciu metod opisanych poniżej.
 
@@ -33,12 +33,12 @@ Zanim zaczniesz, dotknij nagłówka **Co udostępnić**, aby otworzyć trzy grup
 
 **Zdjęcia i filmy**
 
-- Włącz **Zezwalaj na dostęp do całej biblioteki zdjęć**, aby udostępnić całą bibliotekę zdjęć i filmów, lub
+- Włącz **Zezwól na dostęp do całej biblioteki zdjęć**, aby udostępnić całą bibliotekę zdjęć i filmów, lub
 - Dotknij **Dodaj zdjęcia**, aby ręcznie wybrać tylko te zdjęcia i filmy, które chcesz udostępnić.
 
 **Muzyka**
 
-- Włącz **Zezwalaj na dostęp do całej biblioteki muzycznej**, aby udostępnić całą bibliotekę muzyczną, lub
+- Włącz **Zezwól na dostęp do całej biblioteki muzyki**, aby udostępnić całą bibliotekę muzyczną, lub
 - Dotknij **Dodaj utwory**, aby udostępnić tylko wybrane piosenki.
 - Utworów chronionych (DRM) lub przechowywanych wyłącznie w chmurze nie można udostępnić.
 
@@ -58,16 +58,16 @@ Instrukcje połączenia krok po kroku dla każdego typu znajdziesz w [Podłącz 
 
 ## Jak się połączyć i adresy połączeń
 
-Po dotknięciu Start sekcja **Jak się połączyć** pokazuje kartę dla każdego aktywnego serwera z dokładnym **adresem** do wpisania na drugim urządzeniu. Każdy adres łatwo skopiować - dotknij go, aby skopiować, użyj przycisku **Udostępnij**, aby go wysłać, lub dotknij przycisku **informacji (ⓘ)**, aby uzyskać szczegółowe instrukcje dla danego protokołu.
+Po dotknięciu Uruchom sekcja **Jak się połączyć** pokazuje kartę dla każdego aktywnego serwera z dokładnym **adresem** do wpisania na drugim urządzeniu. Każdy adres łatwo skopiować - dotknij go, aby skopiować, użyj przycisku **Udostępnij**, aby go wysłać, lub dotknij przycisku **informacji (ⓘ)**, aby uzyskać szczegółowe instrukcje dla danego protokołu.
 
 - Karta DLNA pokazuje adres opisu urządzenia zakończony `/device-desc.xml` dla odtwarzaczy, które go wymagają.
 - Gdy urządzenie jest podłączone do Maca kablem, pojawia się dodatkowy adres z plakietką **Połączenie kablowe**, który używa nazwy `.local` Twojego urządzenia.
 
 Adres możesz również otworzyć jako **kod QR**, aby aparat innego urządzenia mógł od razu do niego przejść.
 
-## Kto jest podłączony
+## Kto jest połączony
 
-Sekcja **Kto jest podłączony** wyświetla na bieżąco urządzenia obecnie do Ciebie podłączone. Dotknij przycisku Więcej akcji obok dowolnego urządzenia, aby **Zablokować to urządzenie**, jeśli go nie rozpoznajesz. Zablokowanymi urządzeniami zarządzasz w [Dostęp i prywatność](/docs/guide/everdisk/everdisk-guide-access).
+Sekcja **Kto jest połączony** wyświetla na bieżąco urządzenia obecnie do Ciebie podłączone. Dotknij przycisku Więcej akcji obok dowolnego urządzenia i wybierz **Zablokuj to urządzenie**, jeśli go nie rozpoznajesz. Zablokowanymi urządzeniami zarządzasz w [Dostęp i prywatność](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Nazwa i awatar Twojego urządzenia
 
@@ -80,7 +80,7 @@ Udostępnianie może działać w dwóch sytuacjach:
 - **Przez Wi-Fi** - Twoje urządzenie i pozostałe urządzenia są w tej samej sieci Wi-Fi.
 - **Przez kabel USB** - Twoje urządzenie jest podłączone kablem do **Maca**, nawet gdy w ogóle nie ma Wi-Fi. Jest to szybsze niż Wi-Fi i działa w samolocie, w hotelu czy w zablokowanej sieci.
 
-Jeśli nie ma ani Wi-Fi, ani kabla, przycisk **Start** jest nieaktywny i pojawia się komunikat **Brak połączenia Wi-Fi**. Jeśli połączenie zerwie się podczas udostępniania, Everdisk automatycznie zatrzymuje udostępnianie i informuje Cię o tym. Dotknij przycisku informacji przy dowolnym z tych komunikatów, aby uzyskać pełne wyjaśnienie.
+Jeśli nie ma ani Wi-Fi, ani kabla, przycisk **Uruchom** jest nieaktywny i pojawia się komunikat **Brak połączenia Wi-Fi**. Jeśli połączenie zerwie się podczas udostępniania, Everdisk automatycznie zatrzymuje udostępnianie i informuje Cię o tym. Dotknij przycisku informacji przy dowolnym z tych komunikatów, aby uzyskać pełne wyjaśnienie.
 
 ## Utrzymaj aplikację otwartą
 
@@ -92,7 +92,7 @@ W przypadku dużych transferów:
 - Podłącz urządzenie do zasilania.
 - Ustaw **Autoblokadę** na **Nigdy** w aplikacji Ustawienia iOS na czas transferu.
 
-Możesz włączyć **Powiadamiaj przed rozłączeniem** (w Ustawienia → Udostępnianie), aby Everdisk przypominał Ci o ponownym otwarciu aplikacji, zanim system ją zawiesi. Dotknij przycisku informacji na banerze **Utrzymaj aplikację otwartą**, aby poznać szczegóły.
+Możesz włączyć **Powiadom przed rozłączeniem** (w Ustawienia → Udostępnianie), aby Everdisk przypominał Ci o ponownym otwarciu aplikacji, zanim system ją zawiesi. Dotknij przycisku informacji na banerze **Trzymaj aplikację otwartą**, aby poznać szczegóły.
 
 ## Następne kroki
 

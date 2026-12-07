@@ -1,7 +1,7 @@
 ---
-title: "Como editar letras de músicas para arquivos de áudio no iPhone ou MAC"
+title: "Como editar letras de músicas em ficheiros de áudio no iPhone ou MAC"
 date: 2025-07-14
-description: "Edite facilmente letras, tags ID3 e metadados para arquivos de áudio MP3 e FLAC diretamente no seu iPhone usando o Evertag."
+description: "Edite facilmente letras, tags ID3 e metadados de ficheiros de áudio MP3 e FLAC diretamente no seu iPhone com o Evertag."
 keywords: ["editar letras", "editor de tags mp3", "editor de tags id3", "metadados de áudio", "editor de música iphone", "app evertag"]
 tags: ["lyrics", "mp3", "id3", "metadata", "iphone", "audio editing"]
 readingTime: 2
@@ -10,65 +10,65 @@ readingTime: 2
 {{< ls-author-byline >}}
 
 
-**Resumo:** Use o aplicativo gratuito **Evertag** para editar letras não sincronizadas, classificações de conteúdo e mais de 120 tags de áudio no iPhone ou Mac. Funciona com arquivos locais e armazenados na nuvem, suporta edição em lote e salva letras visíveis no Evermusic, Flacbox e outros reprodutores.
+**Resumo:** Utilize a aplicação gratuita **Evertag** para editar letras não sincronizadas, classificações de conteúdo e mais de 120 tags de áudio no iPhone ou Mac. Funciona com ficheiros locais e armazenados na nuvem, suporta edição em lote e guarda letras visíveis no Evermusic, Flacbox e outros leitores.
 
 ## Introdução
 
-Neste tutorial, você aprenderá como editar **letras não sincronizadas** e a **classificação de conteúdo das letras** nas tags de áudio dos seus arquivos de música. Uma vez atualizadas, essas letras serão visíveis em qualquer reprodutor de música que suporte a tag de letras, como **Evermusic** ou **Flacbox**.
+Neste tutorial, aprenderá a editar **letras não sincronizadas** e a **classificação de conteúdo das letras** nas tags de áudio dos seus ficheiros de música. Depois de atualizadas, estas letras serão visíveis em qualquer leitor de música que suporte a tag de letras, como o **Evermusic** ou o **Flacbox**.
 
-Para demonstração, usaremos o aplicativo **Evertag**. Ele suporta **mais de 120 tags de áudio**, **mais de 30 formatos de áudio** e inclui recursos poderosos de **edição em lote**. Se você está procurando uma ferramenta completa de gerenciamento de tags para iPhone ou Mac, o **Evertag** é sua melhor escolha.
+Para demonstração, utilizaremos a aplicação **Evertag**. Suporta **mais de 120 tags de áudio**, **mais de 30 formatos de áudio** e inclui poderosas funcionalidades de **edição em lote**. Se procura uma ferramenta completa de gestão de tags para iPhone ou Mac, o **Evertag** é a sua melhor escolha.
 
-## Baixar o aplicativo
+## Transferir a aplicação
 
-Comece baixando o aplicativo **Evertag** na App Store. Está disponível para **iOS** e **macOS**, e é gratuito.
+Comece por transferir a aplicação **Evertag** da App Store. Está disponível para **iOS** e **macOS**, e é gratuita.
 
 {{< ls-app-details ids="1450763230, 1594027661" notes="false" >}}
 
-## Conectar sua conta na nuvem
+## Ligar a sua conta na nuvem
 
-Você pode editar tags de áudio tanto para **arquivos locais** armazenados no seu dispositivo quanto para **arquivos na nuvem** armazenados em contas de armazenamento em nuvem conectadas. No modo de armazenamento em nuvem, o aplicativo baixará automaticamente o arquivo do seu serviço de nuvem, permitirá que você edite as tags e depois fará o upload da versão atualizada de volta para a nuvem após a conclusão da edição. Você também pode escolher se deseja excluir a cópia local temporária após a edição.
+Pode editar tags de áudio tanto de **ficheiros locais** armazenados no seu dispositivo como de **ficheiros na nuvem** armazenados em contas de armazenamento na nuvem ligadas. No modo de armazenamento na nuvem, a aplicação transfere automaticamente o ficheiro do seu serviço na nuvem, permite-lhe editar as tags e depois carrega a versão atualizada de volta para a nuvem quando a edição estiver concluída. Também pode escolher se pretende eliminar a cópia local temporária após a edição.
 
-Para conectar um serviço de armazenamento em nuvem:
+Para ligar um serviço de armazenamento na nuvem:
 
-- Vá para **Conexões**
+- Vá a **Ligações**
 
-- Toque em **Conectar ao armazenamento em nuvem**
-
-{{< cards cols="1">}}
-{{< ls-card title="" subtitle="Conectar ao armazenamento em nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
-{{< /cards >}}
-
-- Selecione um provedor suportado, insira suas credenciais e toque em **Concluído**
+- Toque em **Ligar um armazenamento na nuvem**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Conectar ao armazenamento em nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
+{{< ls-card title="" subtitle="Ligar um armazenamento na nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- Uma vez conectado, seu armazenamento em nuvem aparecerá na seção **Armazenamento em nuvem** do aplicativo.
+- Selecione um fornecedor suportado, introduza as suas credenciais e toque em **Concluído**
 
-- Toque no seu armazenamento em nuvem conectado para navegar e carregar o conteúdo de suas pastas.
+{{< cards cols="1">}}
+{{< ls-card title="" subtitle="Ligar um armazenamento na nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
+{{< /cards >}}
+
+- Depois de ligado, o seu armazenamento na nuvem aparecerá na secção **Armazenamento na nuvem** da aplicação.
+
+- Toque no seu armazenamento na nuvem ligado para navegar e carregar o conteúdo das suas pastas.
   
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Lista de arquivos do armazenamento em nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-list-audio-files.webp" >}}
+{{< ls-card title="" subtitle="Lista de ficheiros do armazenamento na nuvem" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-list-audio-files.webp" >}}
 {{< /cards >}}
 
-## Conectar pasta local
+## Ligar uma pasta local
 
-Você pode editar tags de áudio para arquivos armazenados diretamente no seu dispositivo sem importá-los para o aplicativo.
+Pode editar tags de áudio de ficheiros armazenados diretamente no seu dispositivo sem os importar para a aplicação.
 
 ### iOS
 
-- **Vá para a seção "Arquivos locais"**, depois role para baixo até **"Arquivos neste dispositivo"**
+- **Vá à secção "Ficheiros locais"** e depois desloque-se para baixo até **"Ficheiros neste dispositivo"**
 
-- Toque em **"Conectar uma pasta"**.
+- Toque em **"Ligar uma pasta"**.
 
-- No seletor de pastas, escolha o diretório que deseja acessar e toque em **"Abrir"** para confirmar.
+- No seletor de pastas, escolha o diretório a que pretende aceder e toque em **"Abrir"** para confirmar.
 
-- Após adicionar a pasta, toque nela para ver os arquivos dentro.
+- Depois de adicionar a pasta, toque nela para ver os ficheiros que contém.
 
 ### macOS
 
-- Role para baixo até **Arquivos neste dispositivo** no menu da barra lateral
+- Desloque-se para baixo até **Ficheiros neste dispositivo** no menu da barra lateral
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pastas do dispositivo" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -76,37 +76,37 @@ Você pode editar tags de áudio para arquivos armazenados diretamente no seu di
   
 - Toque no item de menu **Todas as pastas do dispositivo**
   
-- Toque em **Conectar uma pasta**
+- Toque em **Ligar uma pasta**
 
-- No seletor de pastas, escolha o diretório que deseja acessar e toque em **"Abrir"** para confirmar.
+- No seletor de pastas, escolha o diretório a que pretende aceder e toque em **"Abrir"** para confirmar.
 
-- Após adicionar a pasta, toque nela para ver os arquivos dentro.
+- Depois de adicionar a pasta, toque nela para ver os ficheiros que contém.
 
 
 ## Editor de tags
 
-O **Editor de tags** é a tela principal do aplicativo Evertag onde você pode visualizar e editar metadados de arquivos de áudio. Abra esta tela tocando em um arquivo da seção **Arquivos locais** ou de qualquer conta de **armazenamento em nuvem** conectada.
+O **Editor de tags** é o ecrã principal da aplicação Evertag, onde pode ver e editar os metadados dos ficheiros de áudio. Para abrir este ecrã, toque num ficheiro da secção **Ficheiros locais** ou de qualquer conta de **armazenamento na nuvem** ligada.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tela do Editor de tags do Evertag" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-audio-file-tag-editor.webp" >}}
+{{< ls-card title="" subtitle="Ecrã do Editor de tags do Evertag" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-audio-file-tag-editor.webp" >}}
 {{< /cards >}}
 
 ## Modos de edição
 
 O Evertag oferece dois modos de edição:
 
-- **Modo de arquivo único**  
-  - Navegue entre arquivos deslizando para a esquerda ou direita no carrossel de capas.  
+- **Modo de ficheiro único**  
+  - Navegue entre ficheiros ao deslizar para a esquerda ou para a direita no carrossel de capas.  
 
 - **Modo em lote**  
-  - Edite vários arquivos de uma vez e aplique metadados compartilhados.  
-  - Para ativar, role para baixo e toque em **Editar vários arquivos simultaneamente**.
+  - Edite vários ficheiros de uma vez e aplique metadados partilhados.  
+  - Para o ativar, desloque-se até ao fim e toque em **Editar ficheiros em simultâneo**.
 
-## Modo de arquivo único
+## Modo de ficheiro único
 
-Por padrão, o aplicativo abre o editor de tags no modo de arquivo único com apenas as opções principais de edição habilitadas. Neste modo, você pode editar os campos de metadados mais comuns, como: Título da faixa, Subtítulo, Artista do álbum, Álbum, Artista, Compositor, Intérprete, Gênero, Comentário, Batidas por minuto, Podcast, Compilação, Número do disco, Número da faixa, Total de faixas, Classificação, Ano.
+Por predefinição, a aplicação abre o editor de tags no modo de ficheiro único, apenas com as opções principais de edição ativadas. Neste modo, pode editar os campos de metadados mais comuns, como: Título da faixa, Subtítulo, Artista do álbum, Álbum, Artista, Compositor, Intérprete, Género, Comentário, Batidas por minuto, Podcast, Compilação, Número do disco, Número da faixa, Total de faixas, Avaliação, Ano.
 
-Para acessar todas as tags disponíveis, role até o final da tela e toque na opção **Mostrar tags estendidas**. Isso alternará o editor para o modo estendido, permitindo editar mais de **120 campos de metadados**, incluindo **tags MusicBrainz**, **letras**, **classificações de conteúdo** e mais.
+Para aceder a todas as tags disponíveis, desloque-se até ao fim do ecrã e toque na opção **Mostrar etiquetas estendidas**. Isto muda o editor para o modo estendido, permitindo-lhe editar mais de **120 campos de metadados**, incluindo **tags MusicBrainz**, **letras**, **classificações de conteúdo** e muito mais.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Painel de ações inferior" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -114,56 +114,56 @@ Para acessar todas as tags disponíveis, role até o final da tela e toque na op
 
 ## Modo em lote
 
-Você pode entrar na edição em lote de duas formas:
+Pode entrar na edição em lote de duas formas:
 
-1. **Do gerenciador de arquivos**  
+1. **A partir do Gestor de ficheiros**  
    - Toque em **Mais ações** (•••) no canto superior direito.  
-   - Toque em **Selecionar**, escolha vários arquivos e depois toque em **Editar tags de áudio**.
+   - Toque em **Selecionar**, escolha vários ficheiros e depois toque em **Editar etiquetas de áudio**.
 
-2. **Do editor de tags**  
-   - Abra qualquer arquivo, role para baixo e toque em **Editar arquivos simultaneamente** para carregar todos os arquivos da mesma pasta.
+2. **A partir do Editor de tags**  
+   - Abra qualquer ficheiro, desloque-se até ao fim e toque em **Editar ficheiros em simultâneo** para carregar todos os ficheiros da mesma pasta.
 
-Após a edição, toque em **Salvar** para aplicar as alterações.
+Após a edição, toque em **Guardar** para aplicar as alterações.
 
 ## Editar letras
 
-Veja como adicionar ou atualizar **letras não sincronizadas** incorporadas nos seus arquivos de áudio usando o aplicativo Evertag.
+Veja como adicionar ou atualizar **letras não sincronizadas** incorporadas nos seus ficheiros de áudio com a aplicação Evertag.
 
-### Toque no campo de texto "Letras não sincronizadas"
+### Toque no campo de texto "Letra"
 
-No modo **Tags estendidas**, role para baixo e toque no campo de texto **Letras não sincronizadas**.
+No modo **Etiquetas estendidas**, desloque-se para baixo e toque no campo de texto **Letra**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Campo de texto de letras não sincronizadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Campo de texto Letra" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
-> Arquivos de áudio que suportam **tags ID3** (como `.mp3` ou `.wav`) permitem adicionar letras em vários idiomas. Se você está editando um arquivo com tags ID3, o Evertag habilita suporte multilíngue completo.  
-> Para outros formatos (ex.: FLAC, M4A), apenas uma única entrada de letras é suportada. Após tocar no campo **Letras não sincronizadas**, você poderá adicionar ou editar o conteúdo das letras.
+> Os ficheiros de áudio que suportam **tags ID3** (como `.mp3` ou `.wav`) permitem adicionar letras em vários idiomas. Se estiver a editar um ficheiro com tags ID3, o Evertag ativa o suporte multilíngue completo.  
+> Para outros formatos (p. ex., FLAC, M4A), apenas é suportada uma única entrada de letras. Depois de tocar no campo **Letra**, poderá adicionar ou editar o conteúdo das letras.
 
 ### Adicionar uma nova página (apenas tags ID3)
 
-Se você está editando tags ID3, a próxima tela mostrará um botão **Adicionar nova página**. Toque nele para começar a adicionar uma nova entrada de letras.
+Se estiver a editar tags ID3, o ecrã seguinte mostrará um botão **Adicionar uma nova página**. Toque nele para começar a adicionar uma nova entrada de letras.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Adicionar nova página de letras" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
 {{< /cards >}}
 
-### Escolher idioma, comentário e conteúdo das letras
+### Escolher o idioma, o comentário e o conteúdo das letras
 
-Na tela de entrada de letras, você poderá:
-- Selecionar o **idioma** para suas letras (padrão é inglês)
+No ecrã de introdução de letras, poderá:
+- Selecionar o **idioma** das suas letras (a predefinição é inglês)
 - Adicionar um **comentário** opcional
-- Inserir o **texto das letras** real
+- Introduzir o **texto das letras** propriamente dito
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Selecionar idioma" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/choose-language.webp" >}}
 {{< /cards >}}
 
-### Inserir as letras
+### Introduzir as letras
 
-Digite ou cole o conteúdo das suas letras. O Evertag suporta letras no formato LRC com timestamps.
+Escreva ou cole o conteúdo das suas letras. O Evertag suporta letras no formato LRC com marcas temporais.
 
-> Dica: Procurando letras de alta qualidade? Visite [lyricsify.com](https://www.lyricsify.com) para encontrar letras no formato LRC para milhares de faixas.
+> Dica: Procura letras de alta qualidade? Visite [lyricsify.com](https://www.lyricsify.com) para encontrar letras no formato LRC para milhares de faixas.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Letras adicionadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/added-lyrics.webp" >}}
@@ -171,15 +171,15 @@ Digite ou cole o conteúdo das suas letras. O Evertag suporta letras no formato 
 
 ### Toque em "Concluído" para confirmar
 
-Após inserir suas letras, toque em **Concluído** na página de letras. Depois toque em **Concluído** novamente na tela anterior para confirmar suas alterações.
+Depois de introduzir as suas letras, toque em **Concluído** na página de letras. Em seguida, toque novamente em **Concluído** no ecrã anterior para confirmar as alterações.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Letras salvas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/saved-lyrics.webp" >}}
+{{< ls-card title="" subtitle="Letras guardadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/saved-lyrics.webp" >}}
 {{< /cards >}}
 
-### Salvar as alterações das tags
+### Guardar as alterações das tags
 
-Por fim, na tela do **Editor de tags**, toque em **Salvar** para gravar as tags atualizadas — incluindo suas novas letras — de volta no arquivo.
+Por fim, no ecrã do **Editor de tags**, toque em **Guardar** para gravar as tags atualizadas — incluindo as suas novas letras — de volta no ficheiro.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Editor de tags com letras" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/tags-editor-with-lyrics.webp" >}}
@@ -187,36 +187,36 @@ Por fim, na tela do **Editor de tags**, toque em **Salvar** para gravar as tags 
 
 ### Definir a classificação de conteúdo das letras
 
-Opcionalmente, atualize a **Classificação de conteúdo das letras** usando o controle segmentado. Esta configuração ajuda reprodutores de música e bibliotecas a marcar faixas como explícitas ou limpas.
+Opcionalmente, atualize a **Classificação de aviso parental da letra** com o controlo segmentado. Esta definição ajuda os leitores de música e as bibliotecas a marcar faixas como explícitas ou limpas.
 
 | Value | Symbol | Rótulo           | Descrição                                           |
 |-------|--------|------------------|-------------------------------------------------------|
-| 0     | –      | Não classificado        | Nenhuma classificação de conteúdo foi atribuída.                |
+| 0     | –      | Não classificado        | Não foi atribuída nenhuma classificação de conteúdo.                |
 | 1     | 🅒     | Letras limpas     | Conteúdo rotulado como limpo; seguro para todos os públicos. |
-| 2     | 🅔     | Letras explícitas  | Contém letras explícitas ou conteúdo adulto.           |
+| 2     | 🅔     | Letras explícitas  | Contém letras explícitas ou conteúdo para adultos.           |
 
 ## Conclusão
 
-Seguindo estes passos, suas letras serão devidamente incorporadas nos metadados do arquivo de áudio e visíveis em aplicativos compatíveis como **Evermusic**, **Flacbox** e outros.
+Seguindo estes passos, as suas letras ficarão devidamente incorporadas nos metadados do ficheiro de áudio e visíveis em aplicações compatíveis como o **Evermusic**, o **Flacbox** e outras.
 
 ## Perguntas frequentes
 
-{{% ls-details title="Quais formatos de áudio o Evertag suporta para edição de letras?" closed="true" %}}
-O Evertag suporta mais de 30 formatos de áudio, incluindo MP3, FLAC, WAV, M4A, OGG, AIFF e mais. Você pode editar letras e outras tags de metadados em qualquer um desses formatos.
+{{% ls-details title="Que formatos de áudio o Evertag suporta para edição de letras?" closed="true" %}}
+O Evertag suporta mais de 30 formatos de áudio, incluindo MP3, FLAC, WAV, M4A, OGG, AIFF e outros. Pode editar letras e outras tags de metadados em qualquer um destes formatos.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso adicionar letras em vários idiomas?" closed="true" %}}
-Sim, mas apenas para arquivos de áudio que usam tags ID3 (como MP3 e WAV). Para outros formatos como FLAC ou M4A, apenas uma única entrada de letras é suportada.
+Sim, mas apenas em ficheiros de áudio que utilizam tags ID3 (como MP3 e WAV). Para outros formatos como FLAC ou M4A, apenas é suportada uma única entrada de letras.
 {{% /ls-details %}}
 
 {{% ls-details title="O Evertag suporta edição em lote de letras?" closed="true" %}}
-Sim. Você pode entrar no modo em lote para editar metadados de vários arquivos de uma vez. Isso é útil para aplicar a mesma classificação de conteúdo de letras ou outras tags compartilhadas a um álbum inteiro.
+Sim. Pode entrar no modo em lote para editar os metadados de vários ficheiros de uma vez. Isto é útil para aplicar a mesma classificação de conteúdo das letras ou outras tags partilhadas a um álbum inteiro.
 {{% /ls-details %}}
 
-{{% ls-details title="As letras editadas aparecerão no Apple Music ou Spotify?" closed="true" %}}
-Letras editadas com o Evertag são incorporadas nos metadados do arquivo de áudio. Elas aparecerão em qualquer reprodutor de música que leia tags de letras incorporadas, como Evermusic, Flacbox, VLC e foobar2000. Aplicativos de streaming como Spotify e Apple Music usam seus próprios bancos de dados de letras e não leem tags incorporadas.
+{{% ls-details title="As letras editadas aparecerão no Apple Music ou no Spotify?" closed="true" %}}
+As letras editadas com o Evertag são incorporadas nos metadados do ficheiro de áudio. Aparecerão em qualquer leitor de música que leia tags de letras incorporadas, como o Evermusic, Flacbox, VLC e foobar2000. Aplicações de streaming como o Spotify e o Apple Music utilizam as suas próprias bases de dados de letras e não leem tags incorporadas.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso editar tags para arquivos armazenados na nuvem?" closed="true" %}}
-Sim. O Evertag suporta conexão com serviços de armazenamento em nuvem. O aplicativo baixa o arquivo, permite que você edite as tags e faz o upload do arquivo atualizado de volta para a nuvem automaticamente.
+{{% ls-details title="Posso editar tags de ficheiros armazenados na nuvem?" closed="true" %}}
+Sim. O Evertag suporta a ligação a serviços de armazenamento na nuvem. A aplicação transfere o ficheiro, permite-lhe editar as tags e carrega automaticamente o ficheiro atualizado de volta para a nuvem.
 {{% /ls-details %}}

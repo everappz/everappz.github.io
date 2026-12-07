@@ -39,7 +39,7 @@ Flacbox disponuje inteligentným bufferovaním pre plynulé streamovanie a zabud
 
 ### Automaticky organizovaná hudobná knižnica
 
-Keď importujete audio skladby, Flacbox skenuje ich metadáta a organizuje ich do prehľadnej hudobnej knižnice — zoskupené podľa Skladieb, Neprehrané skladby, Albumov, Albumových umelcov, Umelcov, Žánrov a Skladateľov. Pomocou zabudovaného vyhľadávania nájdete čokoľvek v priebehu sekúnd, filtrujete podľa zdroja (online cloud / offline / zariadenie) a vyberáte medzi rozloženiami knižnice Plain / Grouped / Tabbed. Pre knižnice so zmiešanými kompilačnými albumami "rôznych umelcov" Flacbox poskytuje dedikované zobrazenia Všetky albumy / Exkluzívne albumy / Sólové albumy pre správne výsledky bez šumu.
+Keď importujete audio skladby, Flacbox skenuje ich metadáta a organizuje ich do prehľadnej hudobnej knižnice — zoskupené podľa Skladieb, Neprehrané skladby, Albumov, Albumových umelcov, Umelcov, Žánrov a Skladateľov. Pomocou zabudovaného vyhľadávania nájdete čokoľvek v priebehu sekúnd, filtrujete podľa zdroja (online cloud / offline / zariadenie) a vyberáte medzi rozloženiami knižnice Jednoduché menu / Ponuka s kartami. Pre knižnice so zmiešanými kompilačnými albumami "rôznych umelcov" Flacbox poskytuje dedikované zobrazenia Všetky albumy / Exkluzívne albumy / Sólové albumy pre správne výsledky bez šumu.
 
 ### Opravte metadáta a tagujte svoju hudbu
 

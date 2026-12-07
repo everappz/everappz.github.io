@@ -1,17 +1,17 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Como fazer'
-description: 'Guias passo a passo e dicas para ajudá-lo a configurar, usar e aproveitar ao máximo os aplicativos Everappz.'
+description: 'Guias passo a passo e dicas para o ajudar a configurar, utilizar e tirar o máximo partido das aplicações Everappz.'
 excludeSearch: true
 ---
 
 
 {{< ls-lottie src="/images/juicy-json/juicy-team-analyzes-graphs-and-diagrams.json" width="85%" >}}
 
-Esta seção oferece guias práticos e fáceis de seguir para usar os aplicativos Everappz.
+Esta secção oferece guias práticos e fáceis de seguir para utilizar as aplicações Everappz.
 
-Seja configurando pela primeira vez ou procurando dicas sobre recursos avançados, você encontrará as respostas aqui.
+Quer esteja a configurar pela primeira vez ou à procura de dicas sobre funcionalidades avançadas, encontrará aqui as respostas.
 
-Explore nossos tutoriais para resolver problemas, aprender novos truques e aproveitar ao máximo sua experiência com o aplicativo.
+Explore os nossos tutoriais para resolver problemas, aprender novos truques e tirar o máximo partido da sua experiência com a aplicação.
 
 {{< ls-posts-list path="/docs/howto" >}}

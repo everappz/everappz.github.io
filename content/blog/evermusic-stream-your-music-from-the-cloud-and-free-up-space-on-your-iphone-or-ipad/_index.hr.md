@@ -64,7 +64,7 @@ Pokrenite Evermusic na svom iPhoneu ili iPadu.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_db1789de9eb2413ca71b809c5e76e00e~mv2.jpg)
 
-Idite na karticu „Veze" i odaberite „Poveži cloud servis".
+Idite na karticu „Veze" i odaberite „Povezati pohranu u oblaku".
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_c5999a87b4cf4d04bf2714e6ee48c954~mv2.jpg)
 

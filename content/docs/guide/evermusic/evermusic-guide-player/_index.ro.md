@@ -28,18 +28,18 @@ Cele mai populare formate audio sunt suportate: mpeg, aifc, 3gp, avi, aif, latm,
 
 ## Comenzi de Redare
 
-În partea inferioară a ecranului playerului, veți descoperi comenzile de redare. Acestea includ butoane precum „Redare", „Pauză", „Piesa Următoare" și „Piesa Anterioară". Există, de asemenea, unele comenzi ascunse implicit, cum ar fi „Următor 30 sec" și „Anterior 30 sec", care pot fi activate în setările aplicației. Pentru a avansa rapid sau a derula înapoi, utilizați un gest de atingere și menținere apăsată cu butoanele Piesa Următoare/Anterioară. Când doriți să săriți la o parte specifică a piesei, utilizați bara glisantă de redare.
+În partea inferioară a ecranului playerului, veți descoperi comenzile de redare. Acestea includ butoane precum „Redare", „Pauză", „Pista următoare" și „Pista anterioară". Există, de asemenea, unele comenzi ascunse implicit, cum ar fi „Salt înainte în timp" și „Salt înapoi în timp", care pot fi activate în setările aplicației. Pentru a avansa rapid sau a derula înapoi, utilizați un gest de atingere și menținere apăsată cu butoanele Piesa Următoare/Anterioară. Când doriți să săriți la o parte specifică a piesei, utilizați bara glisantă de redare.
 
 ## Repetare și Redare Aleatorie
 
 Când doriți să schimbați modul de repetare, o simplă atingere a butonului de repetare face trucul. Aveți mai multe opțiuni:
 
-- „Repetă tot" – pentru a face buclă tuturor pieselor din coada playerului.
-- „Repetă una" – pentru a repeta doar piesa curentă.
-- „Oprire după repetare" – pentru a face pauză când piesa curentă se termină.
-- „Fără repetare" – pentru a lăsa coada să se redea fără a repeta.
+- „Repetare: Toate" – pentru a face buclă tuturor pieselor din coada playerului.
+- „Repetare: Unu" – pentru a repeta doar piesa curentă.
+- „Repetare: Oprire" – pentru a face pauză când piesa curentă se termină.
+- „Repetare: Dezactivat" – pentru a lăsa coada să se redea fără a repeta.
 
-Dacă sunteți în dispoziție pentru ceva aleatoriu, opțiunea „Aleatoriu" este alegerea dvs. Amestecă ordinea pieselor dvs. din coadă, oferindu-vă o experiență de ascultare proaspătă de fiecare dată. Puteți comuta cu ușurință între „Aleatoriu dezactivat" și „Aleatoriu activat".
+Dacă sunteți în dispoziție pentru ceva aleatoriu, opțiunea „Amestecare" este alegerea dvs. Amestecă ordinea pieselor dvs. din coadă, oferindu-vă o experiență de ascultare proaspătă de fiecare dată. Puteți comuta cu ușurință între „Amestecare: Dezactivat" și „Amestecare: Activat".
 
 ## Control Volum
 
@@ -66,7 +66,7 @@ Pe de altă parte, dacă preferați AirPlay, căutați butonul AirPlay în parte
   {{< ls-card title="" subtitle="Egalizator Audio pe 10 Benzi" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic vine echipat cu un egalizator de 10 benzi, cu preset-uri în stil iPod, un preamplificator și setări manuale de egalizator. Pentru a activa egalizatorul, atingeți pur și simplu butonul „Egalizator" de pe bara de instrumente inferioară și comutați controlul de comutare din colțul din dreapta sus. Puteți selecta dintr-o gamă de preset-uri de egalizator predefinite, cum ar fi „Acustic", „Amplificator de bas", „Clasic" și altele. Dacă sunteți un entuziast al sunetului, veți aprecia capacitatea de a regla fin fiecare bandă de frecvență folosind bare glisante. Nu ezitați să creați și să salvați propriile preset-uri de egalizator audio. Dacă o piesă nu este suficient de puternică, puteți ajusta și câștigul preamplificatorului. Avem instrucțiuni mai detaliate despre cum să folosiți egalizatorul [aici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic vine echipat cu un egalizator de 10 benzi, cu preset-uri în stil iPod, un preamplificator și setări manuale de egalizator. Pentru a activa egalizatorul, atingeți pur și simplu butonul „Egalizator audio" de pe bara de instrumente inferioară și comutați controlul de comutare din colțul din dreapta sus. Puteți selecta dintr-o gamă de preset-uri de egalizator predefinite, cum ar fi „Acoustic", „Bass Booster", „Classical" și altele. Dacă sunteți un entuziast al sunetului, veți aprecia capacitatea de a regla fin fiecare bandă de frecvență folosind bare glisante. Nu ezitați să creați și să salvați propriile preset-uri de egalizator audio. Dacă o piesă nu este suficient de puternică, puteți ajusta și câștigul preamplificatorului. Avem instrucțiuni mai detaliate despre cum să folosiți egalizatorul [aici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Bara de Instrumente a Modului Player
 
@@ -77,7 +77,7 @@ Evermusic vine echipat cu un egalizator de 10 benzi, cu preset-uri în stil iPod
 Pentru câteva stiluri selectate de ecran al playerului, veți găsi o bară de instrumente a modului player în partea superioară a ecranului playerului, chiar sub bara de navigare. Această bară de instrumente utilă conține trei butoane.
 
 - „Căutare" – Ideal pentru localizarea rapidă a unei piese specifice în coada playerului.
-- „Control viteză de redare" – Ajustați viteza de redare de la 0,02x la 3,00x. Perfect pentru cei care se bucură de cărți audio și prelegeri. Pentru a reveni la setările implicite de viteză, atingeți pur și simplu viteza „Normală".
+- „Control viteză de redare" – Ajustați viteza de redare de la 0,02x la 3,00x. Perfect pentru cei care se bucură de cărți audio și prelegeri. Pentru a reveni la setările implicite de viteză, atingeți pur și simplu „Viteză normală".
 
 ## Marcaje Audio
 
@@ -106,8 +106,8 @@ Pentru a vizualiza comentariile piesei și versurile încorporate, precum și fi
 1. Deschideți Setările.
 2. Mergeți la Player Audio.
 3. Selectați Personalizare.
-4. Atingeți Butoane pe ecranul principal.
-5. Activați Comentarii.
+4. Atingeți Acțiuni pe ecranul principal.
+5. Activați Versuri.
 
 Avem o instrucțiune completă despre cum să vizualizați versurile [aici](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -119,44 +119,44 @@ Avem o instrucțiune completă despre cum să vizualizați versurile [aici](/doc
 
 Fiecare melodie din coada playerului audio are un meniu cu mai multe acțiuni, pe care îl puteți accesa atingând butonul cu trei puncte de lângă titlul melodiei. Acțiunile disponibile sunt:
 
-- **Redare următor**: Adaugă melodia la începutul cozii playerului.
-- **Adăugare la lista de redare**: Adaugă melodia la o listă de redare, cu opțiunea de a crea una nouă.
-- **Adăugare la preferințe**: Marchează melodia ca preferată pentru acces rapid.
-- **Descărcați**: Salvează melodia în fișierele locale, apărând în fila „Fișiere locale" și în secțiunea „Muzică offline".
+- **Redare în continuare**: Adaugă melodia la începutul cozii playerului.
+- **Adăugați la lista de redare**: Adaugă melodia la o listă de redare, cu opțiunea de a crea una nouă.
+- **Adăugați la favorite**: Marchează melodia ca preferată pentru acces rapid.
+- **Descărcați**: Salvează melodia în fișierele locale, apărând în fila „Fișiere locale" și în secțiunea „Fișiere locale" a bibliotecii.
 - **Editați etichetele audio**: Deschide editorul de etichete audio incorporat pentru a repara metadatele lipsă, modificând melodia din spațiul dvs. de stocare.
-- **Afișare în folder**: Dezvăluie folderul unde este stocat fișierul audio.
+- **Afișați în folder**: Dezvăluie folderul unde este stocat fișierul audio.
 - **Afișare în Finder**: Pentru fișierele importate de pe Mac, această acțiune dezvăluie folderul unde este localizat fișierul audio pe Mac.
-- **Deschidere în**: Exportă fișierul audio în altă aplicație.
-- **Ștergere din coadă**: Elimină melodia selectată din coada playerului audio.
-- **Ștergere din serviciul cloud**: Șterge melodia atât din biblioteca de muzică, cât și din stocarea cloud (rețineți că această acțiune este ireversibilă).
-- **Ștergere din fișierele locale**: Șterge melodia atât din biblioteca de muzică, cât și din stocarea locală (rețineți că această acțiune este ireversibilă).
-- **Ștergere din biblioteca de muzică**: Șterge melodia din biblioteca dvs. de muzică, păstrând fișierul în stocare.
+- **Deschideți în**: Exportă fișierul audio în altă aplicație.
+- **Ștergeți din coadă**: Elimină melodia selectată din coada playerului audio.
+- **Ștergeți din stocarea în cloud**: Șterge melodia atât din biblioteca de muzică, cât și din stocarea cloud (rețineți că această acțiune este ireversibilă).
+- **Ștergeți din fișierele locale**: Șterge melodia atât din biblioteca de muzică, cât și din stocarea locală (rețineți că această acțiune este ireversibilă).
+- **Ștergeți din bibliotecă**: Șterge melodia din biblioteca dvs. de muzică, păstrând fișierul în stocare.
 
 ## Acțiuni Suplimentare ale Playerului
 
 Atingeți butonul de acțiuni suplimentare „..." din partea stângă a titlului melodiei redate în prezent pentru a vedea acțiunile suplimentare.
 
-- **Continuare redare**: Reluați de unde ați rămas, inclusiv coada și poziția media. Acesta este deosebit de util pentru cărți audio și poate fi activat în setările aplicației.
+- **Continuați redarea**: Reluați de unde ați rămas, inclusiv coada și poziția media. Acesta este deosebit de util pentru cărți audio și poate fi activat în setările aplicației.
 - **Căutare**: Găsiți rapid o piesă specifică în coada playerului audio.
 - **Marcaje**: Vizualizați lista marcajelor audio create.
-- **Comentarii**: Vizualizați comentariile piesei și versurile încorporate, precum și fișierele LRC.
+- **Versuri**: Vizualizați comentariile piesei și versurile încorporate, precum și fișierele LRC.
 - **Viteză**: Ajustați viteza de redare după preferință.
 - **Recente**: Accesați o listă de melodii redate recent.
-- **Preferințe**: Vedeți colecția dvs. de melodii preferate.
+- **Favorite**: Vedeți colecția dvs. de melodii preferate.
 - **Egalizator Audio**: Activați egalizatorul audio.
-- **Cronometru de somn**: Setați un cronometru pentru a opri redarea după un interval specificat. Grozav pentru acele momente când doriți să adormiți la melodiile dvs.
+- **Temporizator de somn**: Setați un cronometru pentru a opri redarea după un interval specificat. Grozav pentru acele momente când doriți să adormiți la melodiile dvs.
 - **Salvare coadă ca listă de redare**: Vă permite să salvați coada curentă a playerului audio ca listă de redare.
 - **Ștergere coadă**: Goliți coada playerului și opriți redarea.
 - **Setări**: Accesați setările playerului audio.
 - **Ajutor**: Găsiți asistență și îndrumare.
 
-## Recente și Preferințe
+## Recente și Favorite
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Melodii Redate Recent din Player" image="/docs/guide/evermusic/evermusic-guide-player/img/player-recents.webp" >}}
 {{< /cards >}}
 
-Pe ecranul playerului, puteți accesa secțiunile „Recente" și „Preferințe" atingând butonul Mai multe Acțiuni „…" și selectând elementul de meniu respectiv. În ambele secțiuni, puteți căuta melodii, reda toate piesele, reda toate piesele aleatoriu, exporta lista și șterge lista. Avem instrucțiuni detaliate despre cum să exportați listele de melodii [aici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Pe ecranul playerului, puteți accesa secțiunile „Recente" și „Favorite" atingând butonul Mai multe Acțiuni „…" și selectând elementul de meniu respectiv. În ambele secțiuni, puteți căuta melodii, reda toate piesele, reda toate piesele aleatoriu, exporta lista și șterge lista. Avem instrucțiuni detaliate despre cum să exportați listele de melodii [aici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Fereastra Mini Player (Exclusiv Mac)
 
@@ -189,28 +189,28 @@ Conține setările generale ale playerului audio pentru coada de redare, ieșire
 **Opțiuni disponibile:**
 
 - **Mod de repetare**: schimbați modul de repetare pentru a specifica comportamentul playerului audio când piesa a terminat redarea. Aveți mai multe opțiuni:  
-  - „Repetă tot" – pentru a face buclă tuturor pieselor din coada playerului.  
-  - „Repetă una" – pentru a repeta doar piesa curentă.  
-  - „Oprire după repetare" – pentru a face pauză când piesa curentă se termină.  
-  - „Fără repetare" – pentru a lăsa coada să se redea fără a repeta.
+  - „Repetare: Toate" – pentru a face buclă tuturor pieselor din coada playerului.  
+  - „Repetare: Unu" – pentru a repeta doar piesa curentă.  
+  - „Repetare: Oprire" – pentru a face pauză când piesa curentă se termină.  
+  - „Repetare: Dezactivat" – pentru a lăsa coada să se redea fără a repeta.
 
-- **Mod aleatoriu**: schimbați ordinea pieselor aleatoriu. Această acțiune schimbă ordinea pieselor din coadă și piesele sunt redate una câte una cu noua ordine. Valori disponibile: „Aleatoriu dezactivat", „Aleatoriu activat".
+- **Mod aleatoriu**: schimbați ordinea pieselor aleatoriu. Această acțiune schimbă ordinea pieselor din coadă și piesele sunt redate una câte una cu noua ordine. Valori disponibile: „Amestecare: Dezactivat", „Amestecare: Activat".
 
-- **Procesor audio**: Valori posibile: AVFoundation și CoreAudio. În mod implicit, se folosește procesorul audio AVFoundation. Cu toate acestea, din cauza unei probleme cunoscute cu procesorul audio AVFoundation în versiunile iOS 17.0 până la 17.6, funcția de redare crossfade și egalizatorul audio nu pot fi utilizate simultan. Pentru a folosi atât redarea crossfade, cât și egalizatorul audio pe iOS 17.0-17.6, comutați la procesorul audio CoreAudio.
+- **Motor de redare**: Valori posibile: Standard (AVFoundation) și Efecte sonore (CoreAudio). În mod implicit, se folosește motorul de redare Standard. Redarea cu estompare încrucișată, audio spațial și algoritmul de modificare a înălțimii tonului funcționează numai cu Standard; redarea fără pauze, efectele audio, corectarea tonalității, precum și rata de eșantionare și numărul de canale ale ieșirii audio funcționează numai cu Efecte sonore. Când activați estomparea încrucișată sau redarea fără pauze, aplicația comută la motorul care o acceptă. Egalizatorul audio funcționează cu ambele motoare, dar pe iPhone și iPad cu iOS 17.0-17.6 nu poate fi utilizat împreună cu estomparea încrucișată din cauza unei probleme cunoscute a iOS.
 
-- **Rata de eșantionare a ieșirii audio**: Vă permite să setați rata de eșantionare a ieșirii audio de la 8KHz la 384KHz. Această funcție este disponibilă dacă este selectat procesorul audio CoreAudio.
+- **Rata de eșantionare a ieșirii audio**: Vă permite să setați rata de eșantionare a ieșirii audio de la 8KHz la 384KHz. Această funcție este disponibilă dacă este selectat motorul de redare Efecte sonore.
 
-- **Număr de canale de ieșire audio**: Vă permite să setați numărul de canale de ieșire audio. Valorile posibile sunt MONO și STEREO. Această funcție este disponibilă dacă este selectat procesorul audio CoreAudio.
+- **Număr de canale de ieșire audio**: Vă permite să setați numărul de canale de ieșire audio. Valorile posibile sunt MONO și STEREO. Această funcție este disponibilă dacă este selectat motorul de redare Efecte sonore.
 
-- **Algoritm de pitch audio**: Vă permite să setați algoritmul de pitch audio care va fi aplicat pentru corecția de pitch. Valorile disponibile sunt „Domeniu de timp", „Spectral" și „Varispeed". Util dacă aveți nevoie să creșteți viteza de redare.
+- **Algoritm de modificare a înălțimii tonului**: Vă permite să setați algoritmul de pitch audio care va fi aplicat pentru corecția de pitch. Valorile disponibile sunt „Domeniu de timp", „Spectral" și „Varispeed". Util dacă aveți nevoie să creșteți viteza de redare.
 
-- **Audio spațial**: Audio spațial folosește metode psihoacustice pentru a crea o experiență audio mai captivantă. Valorile posibile sunt: Dezactivat, Mono și Stereo, Multicanal, Mono Stereo Multicanal.
+- **Audio spațial**: Audio spațial folosește metode psihoacustice pentru a crea o experiență audio mai captivantă. Valorile posibile sunt: Dezactivat, Mono și Stereo, Multicanal, Mono, stereo și multicanal.
 
-- **Mod ieșire audio**: (disponibil numai pe iOS) vă permite să setați modul mixt de ieșire audio, astfel încât audio din această aplicație să se îmbine cu alte aplicații. [Instrucțiuni disponibile aici].
+- **Mod de ieșire audio**: (disponibil numai pe iOS) vă permite să setați modul mixt de ieșire audio, astfel încât audio din această aplicație să se îmbine cu alte aplicații. [Instrucțiuni disponibile aici].
 
-- **Salvare poziție de redare**: asigură că aplicația salvează și restaurează poziția de redare pentru melodiile din biblioteca dvs. de muzică.
+- **Salvați poziția de redare**: asigură că aplicația salvează și restaurează poziția de redare pentru melodiile din biblioteca dvs. de muzică.
 
-- **Salvare stare player audio**: salvează starea playerului audio înainte de închiderea aplicației.
+- **Salvare coadă de redare**: salvează coada de redare înainte de închiderea aplicației.
 
 Odată ce ați activat ambele funcții, deschideți orice folder, album, artist sau gen în Evermusic. Veți observa un buton „Continuare redare" în partea superioară a ecranului. Atingeți pentru a relua.
 
@@ -218,19 +218,19 @@ Odată ce ați activat ambele funcții, deschideți orice folder, album, artist 
 
 Vă permite să personalizați aspectul ecranului playerului audio și să configurați comenzile de sărire timp.
 
-- **Stilul ecranului playerului audio**: Alegeți poziția componentelor pe ecranul principal al playerului audio.
+- **Stil ecran player audio**: Alegeți poziția componentelor pe ecranul principal al playerului audio.
 - **Stilul de derulare a copertelor albumelor**: Selectați stilul de derulare preferat al copertelor albumelor.
 - **Elemente suplimentare**: Activați „Informații despre formatul audio" și „Bara glisantă de volum audio" pentru a le afișa pe ecranul playerului audio.
 - **Acțiuni pe ecranul principal**: Alegeți butoanele vizibile precum Repetare, Aleatoriu, Cronometru de somn, Chromecast, AirPlay, Marcaje, Viteză, Versuri etc.
-- **Comenzi de redare pe ecranul de blocare**: Activați Sărire Timp, Adăugare marcaj, Adăugare la Preferințe și alte comenzi pe ecranul de blocare.
+- **Controale de redare pe ecranul de blocare**: Activați Sărire Timp, Adăugare marcaj, Adăugați la favorite și alte comenzi pe ecranul de blocare.
 - **Butoane de sărire timp**: Selectați intervalul de timp pentru butoanele de sărire.
 
 ### Încărcarea fișierelor
 
-- **Tip rețea**: Alegeți între Wi-Fi sau Wi-Fi și date mobile.
+- **Tip de rețea**: Alegeți între Wi-Fi sau Wi-Fi și date mobile.
 - **Timp de preîncărcare**: Setați intervalul de buffering.
 - **Folosire URL direct**: Activați streaming direct dacă este suportat.
-- **Optimizare încărcare melodii**: Îmbunătățiți stabilitatea pentru procesorul audio AVFoundation.
+- **Optimizare încărcare fișiere**: Îmbunătățiți stabilitatea pentru motorul de redare Standard.
 
 ### Egalizator Audio
 
@@ -242,11 +242,11 @@ Vă permite să ajustați viteza de redare a playerului audio. Dacă aveți nevo
 
 ### Redare Crossfade
 
-Crossfade permite melodiilor să curgă fără probleme într-un mix continuu. Melodia următoare începe să se redea cu câteva secunde înainte ca cea curentă să se termine. Rețineți că crossfade nu este disponibil pentru AirPlay și Google Chromecast. Pe acest ecran, puteți selecta durata în care melodia curentă și cea următoare se redau simultan. Dacă aveți probleme cu redarea crossfade și egalizatorul audio simultan, luați în considerare schimbarea procesorului audio conform descrierii de mai sus.
+Crossfade permite melodiilor să curgă fără probleme într-un mix continuu. Melodia următoare începe să se redea cu câteva secunde înainte ca cea curentă să se termine. Rețineți că crossfade nu este disponibil pentru AirPlay și Google Chromecast. Pe acest ecran, puteți selecta durata în care melodia curentă și cea următoare se redau simultan. Estomparea încrucișată funcționează numai cu motorul de redare Standard, iar pe iOS 17.0-17.6 nu poate fi utilizată împreună cu egalizatorul audio.
 
 ### Redare Gapless
 
-Redarea gapless asigură că melodiile se redau fără întreruperi sau tăcere între ele. Este perfectă pentru genuri precum muzica clasică, înregistrările live și albumele conceptuale. Dacă aveți probleme cu redarea gapless, luați în considerare schimbarea procesorului audio conform descrierii de mai sus.
+Redarea gapless asigură că melodiile se redau fără întreruperi sau tăcere între ele. Este perfectă pentru genuri precum muzica clasică, înregistrările live și albumele conceptuale. Redarea fără pauze funcționează numai cu motorul de redare Efecte sonore; activarea ei comută motorul la Efecte sonore și dezactivează estomparea încrucișată.
 
 ### Memoria Cache a Redării
 

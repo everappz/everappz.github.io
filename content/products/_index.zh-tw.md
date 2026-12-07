@@ -26,7 +26,7 @@ tags: [
 
 <div class="hx:mb-6 hx:text-center">
 {{< ls-hero-paragraph >}}
-探索 Everappz 全系列應用程式，旨在提升您的媒體體驗。  
+探索 Everappz 全系列應用程式，旨在提升你的媒體體驗。  
 每款產品都提供強大的功能以及與 iOS 和 macOS 的無縫整合。  
 {{< /ls-hero-paragraph >}}
 </div>

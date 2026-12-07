@@ -1,5 +1,5 @@
 ---
-title: "Så använder du ljudeffekter och DSP i Flacbox: Kompressor, Freeverb, Crossfeed, Eko, Volymnormalisering och mer"
+title: "Så använder du ljudeffekter och DSP i Flacbox: Compressor, Freeverb, Crossfeed, Echo, Volymnormalisering och mer"
 date: 2026-07-24
 description: "Den kompletta guiden till Flacbox-ljud på iPhone, iPad och Mac. Lär dig hur BASS-motorn fungerar, vilka extra format den spelar (inklusive MOD- och trackermusik och DSD), och exakt vad varje effekt, varje reglage och varje förinställning gör med ditt ljud, plus 10-bands equalizern och den anpassade DSP-kedjan."
 keywords: ["Flacbox ljudeffekter", "Flacbox förinställningar förklarade", "Flacbox BASS-motor", "BASS ljudbibliotek iOS", "MOD-musikspelare iPhone", "trackermusikspelare iOS", "spela MOD XM IT S3M iPhone", "DSD-spelare iOS", "FLAC-spelare iPhone", "förlustfri musikspelare iOS", "Flacbox equalizer förinställningar", "10-bands equalizer iPhone", "volymnormalisering iPhone", "EBU R128 iOS", "loudness-normalisering musikspelare", "crossfeed hörlurar iOS", "bs2b crossfeed", "kompressor förinställningar musikspelare", "freeverb reverb iOS", "eko delay musikspelare", "DSP-kedja musikspelare", "basförstärkning iPhone", "hur man lägger till effekter på musik Flacbox", "bästa equalizer-inställningar iPhone"]
@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kort svar:** I Flacbox väljer du en **Uppspelningsmotor** i **Inställningar > Ljudspelare**: **Standard** (Apples systemmotor), **Universal** (FFmpeg-motorn) eller **Sound FX** (**BASS™-motorn**). Motorn du väljer avgör vilka filformat som spelas, så valet spelar roll. **Sound FX**-motorn spelar extra format som de flesta iPhone-appar hoppar över (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus och gammal **MOD- och trackermusik** som MOD, XM, IT och S3M), och den är den enda motorn som driver ljudverktygen: en **10-bands equalizer**, **Volymnormalisering**, **Kompressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Eko**, **Chorus**, **Distorsion**, **Rotate** och **Crossfeed**, samt en bygg-din-egen **DSP-kedja**. Så för att använda effekterna i den här guiden ska du först ställa in din uppspelningsmotor på **Sound FX**. Varje verktyg har färdiga **förinställningar**. Öppna dem i **Inställningar > Ljudspelare** (Ljudeffekter, Ljudequalizer, Signalbehandling), eller tryck på knappen **⋯ (Fler åtgärder)** på spelaren och välj **Ljudeffekter**. Ingenting du gör här ändrar någonsin dina filer.
+**Kort svar:** I Flacbox väljer du en **Uppspelningsmotor** i **Inställningar > Ljudspelare > Allmänt**: **Standard** (Apples systemmotor), **Universell** (FFmpeg-motorn) eller **Ljudeffekter** (**BASS™-motorn**). Motorn du väljer avgör vilka filformat som spelas, så valet spelar roll. Motorn **Ljudeffekter** spelar extra format som de flesta iPhone-appar hoppar över (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus och gammal **MOD- och trackermusik** som MOD, XM, IT och S3M), och den är den enda motorn som driver ljudeffekterna och DSP-kedjan: **Volymnormalisering**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate** och **Crossfeed**, samt en bygg-din-egen **DSP-kedja**. Så för att använda effekterna i den här guiden ska du först ställa in din uppspelningsmotor på **Ljudeffekter**. **10-bands equalizern** fungerar med alla motorer. Varje verktyg har färdiga **förinställningar**. Öppna dem i **Inställningar > Ljudspelare** (Ljudeffekter, Ljudequalizer, Signalbehandling), eller tryck på knappen **⋯ (Fler åtgärder)** på spelaren och välj **Ljudeffekter**. Ingenting du gör här ändrar någonsin dina filer.
 
 > Förklaringarna av reglage och förinställningar nedan är samma korta beskrivningar som Flacbox visar dig inuti appen, blandade med lite extra bakgrund så att du får hela bilden innan du trycker.
 
@@ -25,21 +25,21 @@ Varje verktyg fungerar på samma sätt:
 
 Ingenting sparas i dina filer. Detta är liveeffekter. Slå av en effekt så kommer ditt ursprungliga ljud tillbaka på en gång.
 
-## Välj din uppspelningsmotor (Sound FX har effekterna)
+## Välj din uppspelningsmotor (motorn Ljudeffekter har effekterna)
 
-Flacbox blandar inte motorer med varandra. Du väljer **en** i **Inställningar > Ljudspelare > Uppspelningsmotor**, och motorn du väljer avgör vilka filformat du kan spela och om effekterna är tillgängliga. Det finns tre val, som visas i appen under dessa exakta namn:
+Flacbox blandar inte motorer med varandra. Du väljer **en** i **Inställningar > Ljudspelare > Allmänt > Uppspelningsmotor**, och motorn du väljer avgör vilka filformat du kan spela och om effekterna är tillgängliga. Det finns tre val, som visas i appen under dessa exakta namn:
 
 1. **Standard.** Apples inbyggda systemmotor. Använder hårdvaruavkodning för lägre batteriförbrukning.
-2. **Universal.** FFmpeg-motorn, som öppnar ett mycket brett urval av format.
-3. **Sound FX.** **BASS™-motorn**. Den spelar förlustfria och högupplösta filer med full noggrannhet, lägger till modul- (tracker-) musik och driver varje effekt, 10-bands equalizern och DSP-kedjan i den här guiden.
+2. **Universell.** FFmpeg-motorn, som öppnar ett mycket brett urval av format.
+3. **Ljudeffekter.** **BASS™-motorn**. Den spelar förlustfria och högupplösta filer med full noggrannhet, lägger till modul- (tracker-) musik och driver varje effekt och DSP-kedjan i den här guiden.
 
-Eftersom varje motor stöder sin egen uppsättning format ändras de filer du kan spela med motorn du väljer. Ännu viktigare är att effekterna, equalizern och DSP-kedjan fungerar **endast** med **Sound FX**-motorn, så välj den först om du vill använda dem.
+Eftersom varje motor stöder sin egen uppsättning format ändras de filer du kan spela med motorn du väljer. Ännu viktigare är att effekterna och DSP-kedjan fungerar **endast** med motorn **Ljudeffekter**, så välj den först om du vill använda dem. Equalizern fungerar med alla tre motorerna.
 
-Sound FX är byggd på **BASS™**, ett professionellt ljudbibliotek från Un4seen Developments. Du kan läsa mer om det på dess hemsida på [un4seen.com](https://www.un4seen.com/).
+Ljudeffekter är byggd på **BASS™**, ett professionellt ljudbibliotek från Un4seen Developments. Du kan läsa mer om det på dess hemsida på [un4seen.com](https://www.un4seen.com/).
 
-## Musikformat: Vad Sound FX- (BASS™-) motorn lägger till (inklusive MOD- och trackermusik)
+## Musikformat: Vad motorn Ljudeffekter (BASS™) lägger till (inklusive MOD- och trackermusik)
 
-Med **Sound FX (BASS™)**-motorn vald spelar Flacbox specialistformaten nedan, utöver de vardagliga. Det mest speciella är **modulmusik**, även kallad **trackermusik**. En modulfil är inte en vanlig inspelning. Den innehåller små instrumentljud plus ett «partitur» som säger hur man spelar dem, och Flacbox bygger om låten live utifrån det partituret, så som dessa filer var tänkta att spelas. Vanliga spelare kan inte göra detta.
+Med motorn **Ljudeffekter (BASS™)** vald spelar Flacbox specialistformaten nedan, utöver de vardagliga. Det mest speciella är **modulmusik**, även kallad **trackermusik**. En modulfil är inte en vanlig inspelning. Den innehåller små instrumentljud plus ett «partitur» som säger hur man spelar dem, och Flacbox bygger om låten live utifrån det partituret, så som dessa filer var tänkta att spelas. Vanliga spelare kan inte göra detta.
 
 | Typ av musik | Format | Bra att veta |
 |---|---|---|
@@ -49,19 +49,19 @@ Med **Sound FX (BASS™)**-motorn vald spelar Flacbox specialistformaten nedan, 
 | **Högupplöst DSD** | DSF, DFF | Spelas på vanlig hårdvara med DSD över PCM. |
 | **Modern förlustbringande** | Opus, Ogg Vorbis, MP3 | De vanliga streaming- och nedladdningstyperna. |
 
-Sound FX-motorn spelar också de vanliga Apple-formaten (AAC, ALAC, M4A, WAV, AIFF) och livestreams, så effekterna och equalizern fungerar på dem också.
+Motorn Ljudeffekter spelar också de vanliga Apple-formaten (AAC, ALAC, M4A, WAV, AIFF) och livestreams, så effekterna och equalizern fungerar på dem också.
 
 **Varför detta hjälper dig:** om du har en blandning av FLAC-album, högupplösta DSD-filer och en mapp med gamla MOD- eller XM-trackerlåtar spelar Flacbox dem alla, och equalizern och effekterna fungerar på var och en av dem.
 
 ## De tre menyerna du kommer att använda
 
-Flacbox håller sina ljudverktyg på tre platser, alla inuti ljudspelarens inställningar. Se först till att din **Uppspelningsmotor** är inställd på **Sound FX** (Inställningar > Ljudspelare > Uppspelningsmotor), eftersom effekterna, equalizern och DSP-kedjan endast är tillgängliga med den motorn.
+Flacbox håller sina ljudverktyg på tre platser, alla inuti ljudspelarens inställningar. Se först till att din **Uppspelningsmotor** är inställd på **Ljudeffekter** (Inställningar > Ljudspelare > Allmänt > Uppspelningsmotor), eftersom effekterna och DSP-kedjan endast är tillgängliga med den motorn (equalizern fungerar med alla motorer).
 
 - **Ljudeffekter** (effektracket): öppna spelaren, tryck på **⋯ (Fler åtgärder)**, tryck på **Ljudeffekter**. Eller gå till **Inställningar > Ljudspelare > Ljudeffekter**.
 - **Ljudequalizer** (10 band och förinställningar): **Inställningar > Ljudspelare > Ljudequalizer**.
 - **Signalbehandling** (din egen DSP-kedja): **Inställningar > Ljudspelare > Signalbehandling**.
 
-Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffertstorlek** under **Inställningar > Ljudspelare**.
+Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffertstorlek** under **Inställningar > Ljudspelare > Allmänt**.
 
 ## 10-bands equalizern
 
@@ -108,7 +108,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Målvolym** | Ställer in den volym som varje spår nivelleras mot. Högre värden gör att allt spelas högre överlag. | -30 till -6 LUFS (-16) |
+| **Target loudness** | Ställer in den volym som varje spår nivelleras mot. Högre värden gör att allt spelas högre överlag. | -30 till -6 LUFS (-16) |
 | **Max boost** | Begränsar hur mycket tysta spår kan förstärkas. Högre värden för mjuka inspelningar närmare målet. | 0 till 24 dB (12) |
 
 **Förinställningar:**
@@ -120,7 +120,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | **Strong** | Aggressiv matchning som skjuter upp tysta spår bestämt. Bäst för blandade bibliotek med stora nivåskillnader. |
 | **Night** | Ett tystare övergripande mål som ändå lyfter mjuka partier, så att lyssnande sent på kvällen förblir konsekvent och lågt. |
 
-## Kompressor (jämna ut höga och tysta partier)
+## Compressor (jämna ut höga och tysta partier)
 
 **Vad den gör:** I en låt kan de tysta partierna vara för mjuka och de höga partierna för höga. Detta för dem närmare varandra, så att hela låten är lätt att höra, även i bilen eller på en bullrig plats. Den vrider försiktigt ner de högsta ögonblicken och lyfter de mjukare, så att du slutar sträcka dig efter volymen under ett enda spår. Detta är annorlunda än Volymnormalisering: Kompressorn jämnar ut saker **inuti** en låt, medan Volymnormalisering matchar volymen **mellan** låtar. De två fungerar bra tillsammans. Börja med en förinställning, och öppna bara reglagen om du vill ha mer kontroll.
 
@@ -128,7 +128,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Tröskel** | Nivån där komprimeringen börjar. Lägre värden pressar ihop mer av ljudet och håller tysta och höga partier närmare varandra. | -60 till 0 dB (-20) |
+| **Threshold** | Nivån där komprimeringen börjar. Lägre värden pressar ihop mer av ljudet och håller tysta och höga partier närmare varandra. | -60 till 0 dB (-20) |
 | **Ratio** | Hur kraftigt de höga partierna hålls tillbaka när de passerar tröskeln. Högre värden komprimerar hårdare och håller ljudet jämnare. | 1:1 till 30:1 (4:1) |
 | **Attack** | Hur snabbt effekten reagerar på en plötslig hög topp. Korta värden fångar transienter; längre släpper igenom dem. | 0,1 till 1000 ms (10 ms) |
 | **Release** | Hur snabbt effekten släpper efter att det höga partiet passerat. Korta värden kan pumpa; längre låter mjukare. | 10 ms till 5 s (100 ms) |
@@ -157,11 +157,11 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Torr blandning** | Hur mycket av det ursprungliga, orörda ljudet som behålls. Högre värden lämnar mer av den torra signalen i blandningen. | 0 till 1 (0,0) |
-| **Våt blandning** | Hur mycket av det efterklingande ljudet som läggs till. Högre värden gör reverbet högre och tydligare. | 0 till 3 (1,0) |
-| **Rumsstorlek** | Storleken på den föreställda rymden. Högre värden ger en längre, större reverb-svans, från ett litet rum upp till en katedral. | 0 till 1 (0,5) |
-| **Dämpning** | Hur snabbt de höga frekvenserna klingar av i svansen. Högre värden gör reverbet mörkare och varmare. | 0 till 1 (0,5) |
-| **Bredd** | Reverbets stereospridning. Högre värden får rymden att kännas bredare mellan vänster och höger kanal. | 0 till 1 (1,0) |
+| **Dry mix** | Hur mycket av det ursprungliga, orörda ljudet som behålls. Högre värden lämnar mer av den torra signalen i blandningen. | 0 till 1 (0,0) |
+| **Wet mix** | Hur mycket av det efterklingande ljudet som läggs till. Högre värden gör reverbet högre och tydligare. | 0 till 3 (1,0) |
+| **Room size** | Storleken på den föreställda rymden. Högre värden ger en längre, större reverb-svans, från ett litet rum upp till en katedral. | 0 till 1 (0,5) |
+| **Damp** | Hur snabbt de höga frekvenserna klingar av i svansen. Högre värden gör reverbet mörkare och varmare. | 0 till 1 (0,5) |
+| **Width** | Reverbets stereospridning. Högre värden får rymden att kännas bredare mellan vänster och höger kanal. | 0 till 1 (1,0) |
 
 **Förinställningar:**
 
@@ -182,18 +182,18 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Våt blandning** | Hur stark wah-effekten är i blandningen. Högre värden gör det svepande filtret tydligare. | -2 till +2 (1,5) |
+| **Wet mix** | Hur stark wah-effekten är i blandningen. Högre värden gör det svepande filtret tydligare. | -2 till +2 (1,5) |
 | **Feedback** | Hur mycket av utgången som matas tillbaka in i effekten. Högre värden gör wah:et mer resonant och uttalat. | -1 till +1 (0,5) |
-| **Hastighet** | Hur snabbt filtret sveper upp och ner. Högre värden ger ett snabbare, mer rytmiskt wah. | 0,1 till 9 Hz (2,0) |
-| **Omfång** | Hur långt filtret sveper, i oktaver. Högre värden ger ett bredare, mer dramatiskt svep. | 0,1 till 9 oktaver (4,3) |
-| **Frekvens** | Basfrekvensen som filtret sveper runt. Lägre värden låter djupare; högre värden låter ljusare. | 1 till 1000 Hz (50) |
+| **Rate** | Hur snabbt filtret sveper upp och ner. Högre värden ger ett snabbare, mer rytmiskt wah. | 0,1 till 9 Hz (2,0) |
+| **Range** | Hur långt filtret sveper, i oktaver. Högre värden ger ett bredare, mer dramatiskt svep. | 0,1 till 9 oktaver (4,3) |
+| **Frequency** | Basfrekvensen som filtret sveper runt. Lägre värden låter djupare; högre värden låter ljusare. | 1 till 1000 Hz (50) |
 
 **Förinställningar:**
 
 | Förinställning | Vad den gör |
 |---|---|
-| **Classic** | Ett balanserat, klassiskt wah-svep. En bra utgångspunkt för funk och rock. |
-| **Slow** | Ett långsamt, brett svep som driver försiktigt upp och ner. Perfekt för pads och långa toner. |
+| **Classic Wah** | Ett balanserat, klassiskt wah-svep. En bra utgångspunkt för funk och rock. |
+| **Slow Sweep** | Ett långsamt, brett svep som driver försiktigt upp och ner. Perfekt för pads och långa toner. |
 | **Funky** | Ett snabbt, punchigt svep med mycket rörelse. Ger rytmiskt bett till gitarrer och synthar. |
 | **Deep** | Ett djupt, brett svep som börjar från en låg frekvens. Stort och dramatiskt. |
 | **Subtle** | En försiktig, underskattad rörelse. Ger karaktär utan att dominera ljudet. |
@@ -208,9 +208,9 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Feedback** | Hur mycket av utgången som matas tillbaka in i effekten. Högre värden gör phasern mer resonant och uttalad. | -1 till +1 (0,0) |
-| **Hastighet** | Hur snabbt filtret sveper upp och ner. Högre värden ger en snabbare, mer rytmisk phasing. | 0,1 till 9 Hz (1,0) |
-| **Omfång** | Hur långt filtret sveper, i oktaver. Högre värden ger ett bredare, mer dramatiskt svep. | 0,1 till 9 oktaver (4,0) |
-| **Frekvens** | Basfrekvensen som filtret sveper runt. Lägre värden låter djupare; högre värden låter ljusare. | 1 till 1000 Hz (100) |
+| **Rate** | Hur snabbt filtret sveper upp och ner. Högre värden ger en snabbare, mer rytmisk phasing. | 0,1 till 9 Hz (1,0) |
+| **Range** | Hur långt filtret sveper, i oktaver. Högre värden ger ett bredare, mer dramatiskt svep. | 0,1 till 9 oktaver (4,0) |
+| **Frequency** | Basfrekvensen som filtret sveper runt. Lägre värden låter djupare; högre värden låter ljusare. | 1 till 1000 Hz (100) |
 
 **Förinställningar:**
 
@@ -231,10 +231,10 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Djup** | Hur stark den svepande effekten är. Högre värden gör flangern tydligare. | 0 till 100 % (25) |
+| **Depth** | Hur stark den svepande effekten är. Högre värden gör flangern tydligare. | 0 till 100 % (25) |
 | **Feedback** | Hur mycket av utgången som matas tillbaka in i effekten. Högre värden gör flangern mer resonant och metallisk. | -99 till +99 % (-50) |
-| **Hastighet** | Hur snabbt svepet rör sig upp och ner. Högre värden ger en snabbare, mer skimrande rörelse. | 0 till 10 Hz (0,25) |
-| **Fördröjning** | Den grundläggande fördröjningstiden som svepet bygger på. Högre värden ger en djupare, mer ihålig karaktär. | 0 till 4 ms (2,0) |
+| **Rate** | Hur snabbt svepet rör sig upp och ner. Högre värden ger en snabbare, mer skimrande rörelse. | 0 till 10 Hz (0,25) |
+| **Delay** | Den grundläggande fördröjningstiden som svepet bygger på. Högre värden ger en djupare, mer ihålig karaktär. | 0 till 4 ms (2,0) |
 
 **Förinställningar:**
 
@@ -247,7 +247,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | **Fast** | Ett snabbt, skimrande svep med mycket rörelse och energi. |
 | **Wide** | Ett långsamt, brett svep med lång fördröjning. Frodigt och rymligt. |
 
-## Eko (upprepningar)
+## Echo (upprepningar)
 
 **Vad den gör:** Upprepar ljudet som avtonande ekon för en känsla av rymd och djup. Välj en förinställning, eller ställ in våt blandning, feedback och fördröjning själv. Det är som att ropa ut i en kanjon: ljudet kommer tillbaka en eller flera gånger efter ett kort mellanrum. En enda kort upprepning ger kropp och en retrokänsla, medan längre upprepningar med mer feedback skapar rymliga, avtonande svansar. Ping Pong-förinställningen studsar upprepningarna mellan dina vänstra och högra öron, vilket är kul i hörlurar. Håll den våta blandningen måttlig så att ekona stöttar musiken snarare än täcker den.
 
@@ -255,9 +255,9 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Våt blandning** | Hur höga ekona är jämfört med originalljudet. Högre värden gör att upprepningarna sticker ut mer. | -2 till +2 (0,6) |
+| **Wet mix** | Hur höga ekona är jämfört med originalljudet. Högre värden gör att upprepningarna sticker ut mer. | -2 till +2 (0,6) |
 | **Feedback** | Hur många gånger ekot upprepas. Högre värden ger fler upprepningar som tar längre tid att tona av. | -1 till +1 (0,5) |
-| **Fördröjning** | Tiden mellan ekon. Kortare värden ger ett tight slap-back; längre värden ger utspridda upprepningar. | 0,01 till 2 s (0,4) |
+| **Delay** | Tiden mellan ekon. Kortare värden ger ett tight slap-back; längre värden ger utspridda upprepningar. | 0,01 till 2 s (0,4) |
 
 **Förinställningar:**
 
@@ -267,7 +267,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | **Room** | Ett kort, naturligt eko, som ett litet rum. Ger rymd utan att smeta ut ljudet. |
 | **Tape** | Varma, medellånga upprepningar som tonar av gradvis, som en gammal bandfördröjning. |
 | **Dub** | Långa, tunga upprepningar med stark feedback. Stort, dubbigt och rymligt. |
-| **Ping Pong** | Ekon studsar mellan vänster och höger högtalare för en bred stereoeffekt. |
+| **Ping-Pong** | Ekon studsar mellan vänster och höger högtalare för en bred stereoeffekt. |
 | **Long** | Långsamma, brett utspridda upprepningar som tonar bort långt bakom ljudet. |
 
 ## Chorus (tjockare, bredare ljud)
@@ -278,9 +278,9 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Våt/Torr** | Hur mycket av chorusen du hör jämfört med originalljudet. Högre värden gör effekten tydligare. | 0 till 100 % (50) |
-| **Djup** | Hur långt tonhöjden vibrerar upp och ner. Högre värden ger ett tjockare, mer skimrande ljud. | 0 till 100 % (25) |
-| **Hastighet** | Hur snabbt skimret rör sig. Långsammare hastigheter låter försiktiga och frodiga; snabbare hastigheter låter mer som vibrato. | 0 till 10 Hz (1,1) |
+| **Wet/Dry** | Hur mycket av chorusen du hör jämfört med originalljudet. Högre värden gör effekten tydligare. | 0 till 100 % (50) |
+| **Depth** | Hur långt tonhöjden vibrerar upp och ner. Högre värden ger ett tjockare, mer skimrande ljud. | 0 till 100 % (25) |
+| **Rate** | Hur snabbt skimret rör sig. Långsammare hastigheter låter försiktiga och frodiga; snabbare hastigheter låter mer som vibrato. | 0 till 10 Hz (1,1) |
 | **Feedback** | Hur mycket av effekten som matas tillbaka in i sig själv. Högre värden gör chorusen mer resonant och intensiv. | -99 till +99 % (25) |
 
 **Förinställningar:**
@@ -292,9 +292,9 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | **Ensemble** | Ett fullt, skiktat skimmer som får ett enda instrument att låta som flera. |
 | **Vibrato** | Helt våt med en snabb hastighet, för ett vaggande vibrato istället för en subtil chorus. |
 | **Wide** | Ett långsamt, brett skimmer som öppnar upp stereobilden. Rymligt och drömskt. |
-| **Twelve-String** | Ett ljust, resonant skimmer som påminner om en tolvsträngad gitarr. |
+| **12-String** | Ett ljust, resonant skimmer som påminner om en tolvsträngad gitarr. |
 
-## Distorsion (grus och kant)
+## Distortion (grus och kant)
 
 **Vad den gör:** Lägger till grus och kant genom att överstyra ljudet. Välj en förinställning, eller ställ in drive, utgång och ton själv. Det gör ljudet medvetet skrovligt, från en varm, grusig kant till en trasig, luddig ton. Det är en kreativ effekt för skojs skull snarare än ett sätt att förbättra kvaliteten, så använd den i små mängder. Det är kul på elektroniska, rock- och experimentella spår. Sänk Utgången om en tung förinställning blir för hög.
 
@@ -303,10 +303,10 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Drive** | Hur hårt ljudet distorderas. Högre värden är grusigare och mer aggressiva. | 0 till 100 % (15) |
-| **Utgång** | Utgångsnivån efter distorsion. Sänk den om en tung inställning blir för hög. | -60 till 0 dB (-18) |
-| **Ton** | Rullar av diskanten före distorsion. Lägre värden låter mörkare och varmare. | 100 till 8000 Hz (8000) |
+| **Output** | Utgångsnivån efter distorsion. Sänk den om en tung inställning blir för hög. | -60 till 0 dB (-18) |
+| **Tone** | Rullar av diskanten före distorsion. Lägre värden låter mörkare och varmare. | 100 till 8000 Hz (8000) |
 | **Center** | Vilken frekvens distorsionen är fokuserad kring. Skiftar karaktären ljusare eller mörkare. | 100 till 8000 Hz (2400) |
-| **Bredd** | Hur bred det fokuset är. Smalt låter skarpt och nasalt; brett låter fullt och öppet. | 100 till 8000 Hz (2400) |
+| **Width** | Hur bred det fokuset är. Smalt låter skarpt och nasalt; brett låter fullt och öppet. | 100 till 8000 Hz (2400) |
 
 **Förinställningar:**
 
@@ -318,7 +318,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 | **Fuzz** | En tjock, mättad fuzz. Tung och full av övertoner. |
 | **Metal** | En tight, mellanregisterfokuserad högförstärkningston för aggressiva, tunga ljud. |
 | **Screamer** | En mellanregisterhöjd overdrive som skär igenom, som en tube screamer. |
-| **LoFi** | En krossad, smalbandig distorsion för en grusig lo-fi-karaktär. |
+| **Lo-Fi** | En krossad, smalbandig distorsion för en grusig lo-fi-karaktär. |
 
 ## Rotate (snurrande stereo)
 
@@ -328,7 +328,7 @@ Du kan också ställa in **utgångssamplingsfrekvens**, **kanaler** och **buffer
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Hastighet** | Hur snabbt ljudet snurrar runt stereofältet. Negativa värden snurrar åt andra hållet; noll håller det stilla. | -5 till +5 Hz (1,0) |
+| **Rate** | Hur snabbt ljudet snurrar runt stereofältet. Negativa värden snurrar åt andra hållet; noll håller det stilla. | -5 till +5 Hz (1,0) |
 
 **Förinställningar:**
 
@@ -347,14 +347,14 @@ På högtalare hör vart och ett av dina öron både vänster och höger högtal
 
 Crossfeed löser detta genom att blanda en liten, filtrerad mängd av varje kanal in i den andra, med en liten fördröjning och en försiktig avrullning av de höga frekvenserna. Det är nära hur ljud från riktiga högtalare når båda dina öron, inklusive hur ditt huvud något skuggar det bortre örat. Resultatet är en mer naturlig, högtalarliknande bild som sitter lite framför dig istället för inuti ditt huvud, och det minskar lyssningströtthet vid långa sessioner. Flacbox använder den välkända **bs2b-metoden (Bauer stereophonic-to-binaural)**, en respekterad crossfeed med öppen källkod som används av många audiofila spelare. Du kan läsa om algoritmen på [bs2b-projektsidan](https://bs2b.sourceforge.net/).
 
-**Cutoff** styr hur varm blandningen låter, och **Matningsnivå** styr hur stark den är. Förinställningarna täcker de klassiska bs2b-nivåerna, från en knappt märkbar antydan upp till en fast, högtalarliknande blandning. Crossfeed är en hörlurseffekt, så lämna den av när du lyssnar på högtalare.
+**Cutoff** styr hur varm blandningen låter, och **Feed level** styr hur stark den är. Förinställningarna täcker de klassiska bs2b-nivåerna, från en knappt märkbar antydan upp till en fast, högtalarliknande blandning. Crossfeed är en hörlurseffekt, så lämna den av när du lyssnar på högtalare.
 
 **Reglage:**
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Cutoff** | Ställer in var blödningen mellan kanaler börjar rulla av. Lägre värden ger en varmare, mer uttalad effekt. | 300 till 2000 Hz (700) |
-| **Matningsnivå** | Styr hur mycket av en kanal som blöder in i den andra. Högre värden ger ett mer högtalarliknande ljud. | 1 till 15 dB (4,5) |
+| **Feed level** | Styr hur mycket av en kanal som blöder in i den andra. Högre värden ger ett mer högtalarliknande ljud. | 1 till 15 dB (4,5) |
 
 **Förinställningar:**
 
@@ -373,7 +373,7 @@ Utöver de färdiga effekterna låter Flacbox dig bygga din egen kedja i **Inst�
 
 **Ordningen spelar roll**: ett filter före en distorsion låter annorlunda än samma filter efter den. Du kan också rikta hela kedjan mot **Alla kanaler**, **Vänster kanal** eller **Höger kanal**.
 
-Nedan är varje block, med appens egen text för varje reglage och varje förinställning.
+Nedan är de mest använda blocken, med appens egen text för varje reglage och varje förinställning. Appen har några fler block än den här guiden tar upp.
 
 ### Gain (nivåtrimning)
 
@@ -397,7 +397,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Cutoff** | Ställer in var filtret börjar rulla av diskanten. Sänk den för att göra ljudet mörkare och mjukare; höj den mot toppen för att öppna helt. | 20 Hz till 20 kHz (20 kHz) |
-| **Resonans** | Framhäver frekvenserna precis vid cutoffen. Håll den låg för en ren avrullning; höj den för en toppig, visslande kant. | 0,1 till 10 (0,707) |
+| **Resonance** | Framhäver frekvenserna precis vid cutoffen. Håll den låg för en ren avrullning; höj den för en toppig, visslande kant. | 0,1 till 10 (0,707) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -412,7 +412,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Cutoff** | Ställer in var filtret börjar rulla av basen. Höj den för att tunna ut lågregistret och ta bort mullrande; sänk den mot botten för att öppna helt. | 20 Hz till 20 kHz (20 Hz) |
-| **Resonans** | Framhäver frekvenserna precis vid cutoffen. Håll den låg för en ren avrullning; höj den för en toppig, visslande kant. | 0,1 till 10 (0,707) |
+| **Resonance** | Framhäver frekvenserna precis vid cutoffen. Håll den låg för en ren avrullning; höj den för en toppig, visslande kant. | 0,1 till 10 (0,707) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -427,7 +427,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
 | **Center** | Ställer in frekvensen som filtret släpper igenom. Allt över och under den rullas av. Svep den för att välja ut bas, mellanregister eller diskant. | 20 Hz till 20 kHz (1 kHz) |
-| **Resonans** | Styr hur brett bandet är. Låga värden släpper igenom ett brett register; höj den för att smalna in mot centret för en skarp, resonant ton. | 0,1 till 10 (0,707) |
+| **Resonance** | Styr hur brett bandet är. Låga värden släpper igenom ett brett register; höj den för att smalna in mot centret för en skarp, resonant ton. | 0,1 till 10 (0,707) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -442,25 +442,25 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Frekvens** | Ställer in frekvensen som filtret tar bort. Allt över och under den passerar igenom. Ställ in den på ett brum eller en resonans för att skära bort den. | 20 Hz till 20 kHz (60 Hz) |
-| **Resonans** | Styr hur bred sänkningen är. Låga värden gröper ur ett brett register; höj den för att bara ta bort ett punktband och lämna resten orört. | 0,1 till 10 (8,0) |
+| **Frequency** | Ställer in frekvensen som filtret tar bort. Allt över och under den passerar igenom. Ställ in den på ett brum eller en resonans för att skära bort den. | 20 Hz till 20 kHz (60 Hz) |
+| **Resonance** | Styr hur bred sänkningen är. Låga värden gröper ur ett brett register; höj den för att bara ta bort ett punktband och lämna resten orört. | 0,1 till 10 (8,0) |
 
 | Förinställning | Vad den gör |
 |---|---|
-| **Mains Hum 60** | Tar bort 60 Hz elektriskt brum (nordamerikanskt elnät). En neutral utgångspunkt. |
-| **Mains Hum 50** | Tar bort 50 Hz elektriskt brum (europeiskt och andra elnät). |
+| **Hum 60 Hz** | Tar bort 60 Hz elektriskt brum (nordamerikanskt elnät). En neutral utgångspunkt. |
+| **Hum 50 Hz** | Tar bort 50 Hz elektriskt brum (europeiskt och andra elnät). |
 | **Rumble** | Skär bort ett lågfrekvent mullrande eller en resonans utan att tunna ut hela botten. |
 | **Mud** | Gröper ur låg-mellanregistrets grumlighet för ett renare, tydligare ljud. |
 | **Boxy** | Tar bort ett boxigt mellanregistertutande. |
 | **Harsh** | Tämjer en skarp, genomträngande topp i övre mellanregistret. |
 
-### Peaking (parametriskt EQ-band)
+### Parametric EQ (Peaking-band)
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Frekvens** | Centret för bandet att höja eller sänka. Svep den för att hitta frekvensen du vill forma. | 20 Hz till 20 kHz (1 kHz) |
+| **Frequency** | Centret för bandet att höja eller sänka. Svep den för att hitta frekvensen du vill forma. | 20 Hz till 20 kHz (1 kHz) |
 | **Gain** | Hur mycket att höja eller sänka vid centret. Positivt lyfter bandet; negativt gröper ur det. | -15 till +15 dB (0) |
-| **Q-faktor** | Ställer in hur brett bandet är. Låga värden formar ett brett område; höga värden smalnar in för kirurgiska, punktvisa ändringar. | 0,1 till 10 (1,0) |
+| **Q factor** | Ställer in hur brett bandet är. Låga värden formar ett brett område; höga värden smalnar in för kirurgiska, punktvisa ändringar. | 0,1 till 10 (1,0) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -481,7 +481,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Frekvens** | Ställer in hörnet under vilket shelfen träder i kraft. Allt under den höjs eller sänks tillsammans. | 20 till 2000 Hz (200) |
+| **Frequency** | Ställer in hörnet under vilket shelfen träder i kraft. Allt under den höjs eller sänks tillsammans. | 20 till 2000 Hz (200) |
 | **Gain** | Hur mycket att lyfta eller sänka lågregistret. Positivt ger tyngd och värme; negativt tunnar ut det. | -15 till +15 dB (0) |
 
 | Förinställning | Vad den gör |
@@ -497,7 +497,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Frekvens** | Ställer in hörnet över vilket shelfen träder i kraft. Allt över den höjs eller sänks tillsammans. | 1 till 20 kHz (8 kHz) |
+| **Frequency** | Ställer in hörnet över vilket shelfen träder i kraft. Allt över den höjs eller sänks tillsammans. | 1 till 20 kHz (8 kHz) |
 | **Gain** | Hur mycket att lyfta eller sänka det höga registret. Positivt ger ljushet och luft; negativt jämnar ut och mörknar. | -15 till +15 dB (0) |
 
 | Förinställning | Vad den gör |
@@ -527,13 +527,13 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Bitdjup** | Ställer in hur många bitar som beskriver varje sampel. Färre bitar betyder grövre steg och mer kvantiseringsbrus, för ett crunchigt, grusigt digitalt ljud. | 1 till 16 bitar (16) |
+| **Bit depth** | Ställer in hur många bitar som beskriver varje sampel. Färre bitar betyder grövre steg och mer kvantiseringsbrus, för ett crunchigt, grusigt digitalt ljud. | 1 till 16 bitar (16) |
 | **Samplingsfrekvens** | Nedsamplar ljudet. Vid hundra procent är frekvensen orörd; sänk den för att hålla varje sampel längre, dämpa diskanten och lägga till en skarp, aliaskant. | 1 % till 100 % (100 %) |
 
 | Förinställning | Vad den gör |
 |---|---|
 | **Vintage** | En subtil sänkning i kvalitet, som en tidig digital sampler. |
-| **LoFi** | Klassisk 8-bitars lo-fi med halv frekvens. Kornig och retro. |
+| **Lo-Fi** | Klassisk 8-bitars lo-fi med halv frekvens. Kornig och retro. |
 | **Crunch** | Tyngre krossning med en hörbar crunchig kant. |
 | **Gritty** | Grov och grusig. Stegen mellan nivåerna är tydliga. |
 | **Destroy** | Extrem reduktion. Skarp, trasig, knappt igenkännlig. |
@@ -542,7 +542,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Bärvåg** | Ställer in frekvensen på tonen som signalen multipliceras med. Några hertz ger en tremolo-vaggning; högre frekvenser ger metalliska, klockliknande och robotliknande övertoner. | 1 till 4000 Hz (440) |
+| **Carrier** | Ställer in frekvensen på tonen som signalen multipliceras med. Några hertz ger en tremolo-vaggning; högre frekvenser ger metalliska, klockliknande och robotliknande övertoner. | 1 till 4000 Hz (440) |
 | **Mix** | Blandar in det modulerade ljudet med originalet. Vid noll procent hör du bara den torra signalen; vid hundra procent bara den fullt modulerade tonen. | 0 % till 100 % (0 %) |
 
 | Förinställning | Vad den gör |
@@ -557,8 +557,8 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Hastighet** | Ställer in hur snabbt volymen pulserar. Långsammare hastigheter ger en mjuk gungning; snabbare hastigheter ger ett snabbt stamningsljud. | 0,1 till 20 Hz (5) |
-| **Djup** | Ställer in hur mycket volymen sjunker vid varje puls. Vid noll procent är nivån stadig; vid hundra procent sjunker den hela vägen till tystnad. | 0 % till 100 % (0 %) |
+| **Rate** | Ställer in hur snabbt volymen pulserar. Långsammare hastigheter ger en mjuk gungning; snabbare hastigheter ger ett snabbt stamningsljud. | 0,1 till 20 Hz (5) |
+| **Depth** | Ställer in hur mycket volymen sjunker vid varje puls. Vid noll procent är nivån stadig; vid hundra procent sjunker den hela vägen till tystnad. | 0 % till 100 % (0 %) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -589,7 +589,7 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 | Kontroll | Vad den gör | Intervall (standard) |
 |---|---|---|
-| **Bredd** | Smalnar eller breddar stereobilden. Noll procent kollapsar till mono, hundra procent lämnar den orörd, och högre värden trycker sidorna bredare. Påverkar endast stereospår på målet Alla kanaler. | 0 % till 200 % (100 %) |
+| **Width** | Smalnar eller breddar stereobilden. Noll procent kollapsar till mono, hundra procent lämnar den orörd, och högre värden trycker sidorna bredare. Påverkar endast stereospår på målet Alla kanaler. | 0 % till 200 % (100 %) |
 
 | Förinställning | Vad den gör |
 |---|---|
@@ -602,9 +602,9 @@ Höjer eller sänker nivån vid en punkt i kedjan.
 
 ## Hur allt fungerar under huven (enkel version)
 
-- **Motorer:** du väljer en i Inställningar > Ljudspelare > Uppspelningsmotor: **Standard** (system), **Universal** (FFmpeg) eller **Sound FX** (**BASS™-motorn** från [Un4seen Developments](https://www.un4seen.com/)). Motorn du väljer avgör vilka format som spelas, och effekterna, equalizern och DSP-kedjan körs endast i Sound FX-motorn.
+- **Motorer:** du väljer en i Inställningar > Ljudspelare > Allmänt > Uppspelningsmotor: **Standard** (system), **Universell** (FFmpeg) eller **Ljudeffekter** (**BASS™-motorn** från [Un4seen Developments](https://www.un4seen.com/)). Motorn du väljer avgör vilka format som spelas, och effekterna och DSP-kedjan körs endast i motorn Ljudeffekter. Equalizern fungerar i alla motorer.
 - **Format:** BASS™-motorn lägger till FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus och modul- (tracker-) musik utöver system- och FFmpeg-formaten.
-- **Effekter:** equalizern, kompressorn och de flesta effekter använder BASS™-effekttilläggen. Freeverb är Freeverb-reverbet. Chorus, Flanger och Distorsion använder klassiska DirectX-liknande effekter med sina egna kontroller.
+- **Effekter:** equalizern, kompressorn och de flesta effekter använder BASS™-effekttilläggen. Freeverb är Freeverb-reverbet. Chorus, Flanger och Distortion använder klassiska DirectX-liknande effekter med sina egna kontroller.
 - **Volymnormalisering:** en live **EBU R128**-volymnivellerare (volymstandarden som används i broadcast och streaming).
 - **Crossfeed:** **bs2b-crossfeeden (Bauer)**, som körs inuti BASS™-motorn.
 - **DSP-kedja:** dina anpassade block, tillämpade i exakt den ordning du ställer in, på alla kanaler eller bara en sida.
@@ -622,9 +622,9 @@ Eftersom allt detta körs live medan musiken spelas är effekterna:
 **Vardagslyssnande**
 
 - **Mer bas, rent:** Equalizer > Bass Booster, sänk sedan Förförstärkaren 1 till 2 dB. Eller lägg till en DSP Low Shelf på Bass Boost.
-- **Jämn volym över en blandad spellista:** Volymnormalisering > Standard, plus Kompressor > Soft.
-- **Försiktig övergripande polering:** Kompressor > Transparent, plus Volymnormalisering > Light.
-- **Tydligare sång:** Equalizer > Vocal Booster, eller ett DSP Peaking-block på Vocal Boost.
+- **Jämn volym över en blandad spellista:** Volymnormalisering > Standard, plus Compressor > Soft.
+- **Försiktig övergripande polering:** Compressor > Transparent, plus Volymnormalisering > Light.
+- **Tydligare sång:** Equalizer > Vocal Booster, eller ett DSP Parametric EQ-block på Vocal Boost.
 - **Fylligare ljud på små telefonhögtalare:** Equalizer > Small Speakers.
 
 **Hörlurar**
@@ -636,29 +636,29 @@ Eftersom allt detta körs live medan musiken spelas är effekterna:
 
 **Tysta stunder och talat ljud**
 
-- **Tyst lyssnande sent på kvällen:** Volymnormalisering > Night, plus Kompressor > Late Night.
-- **Poddar och ljudböcker:** Kompressor > Voice / Podcast, plus Equalizer > Spoken Word.
-- **Högsta, jämnaste ljud i en bullrig bil:** Volymnormalisering > Strong, plus Kompressor > Heavy.
+- **Tyst lyssnande sent på kvällen:** Volymnormalisering > Night, plus Compressor > Late Night.
+- **Poddar och ljudböcker:** Compressor > Voice / Podcast, plus Equalizer > Spoken Word.
+- **Högsta, jämnaste ljud i en bullrig bil:** Volymnormalisering > Strong, plus Compressor > Heavy.
 
 **Fixa problem**
 
-- **Tämja en skarp, ljus inspelning:** Equalizer > Treble Reducer, eller ett DSP Peaking-block på Tame Harsh.
-- **Ta bort elektriskt brum:** DSP-kedja > Notch > Mains Hum 60 (eller Mains Hum 50 i Europa).
+- **Tämja en skarp, ljus inspelning:** Equalizer > Treble Reducer, eller ett DSP Parametric EQ-block på Tame Harsh.
+- **Ta bort elektriskt brum:** DSP-kedja > Notch > Hum 60 Hz (eller Hum 50 Hz i Europa).
 - **Tightare, renare bas:** DSP High Pass > Tighten, för att skära bort det dånande lågregistret.
-- **Mindre dån i en bastung mix:** DSP Low Shelf > Trim Bass, eller Peaking > De-Boom.
+- **Mindre dån i en bastung mix:** DSP Low Shelf > Trim Bass, eller Parametric EQ > De-Boom.
 
 **Kreativt och kul**
 
 - **Varm, rymlig känsla:** Freeverb > Hall, hållen låg.
-- **Drömska, rymliga gitarrer:** Chorus > Wide, plus Eko > Long.
-- **Retro lo-fi:** DSP-kedja > Bit Crusher (LoFi) in i Soft Clip (Warm).
+- **Drömska, rymliga gitarrer:** Chorus > Wide, plus Echo > Long.
+- **Retro lo-fi:** DSP-kedja > Bit Crusher (Lo-Fi) in i Soft Clip (Warm).
 - **Funkig rörelse på elektroniska spår:** Auto Wah > Funky, eller Phaser > Fast.
 - **Klassiskt jetplansvep:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Vilken ljudmotor använder Flacbox?" closed="true" %}}
-Du väljer en Uppspelningsmotor i Inställningar > Ljudspelare: Standard (Apples systemmotor), Universal (FFmpeg-motorn) eller Sound FX (BASS™-motorn från Un4seen Developments, un4seen.com). Motorn du väljer avgör vilka filformat som spelas. Sound FX är den som spelar extra format som FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus och MOD- eller trackermusik, och den är den enda motorn som ger liveeffekterna, 10-bands equalizern och DSP-kedjan. För att använda effekterna, ställ in Uppspelningsmotorn på Sound FX.
+Du väljer en Uppspelningsmotor i Inställningar > Ljudspelare > Allmänt: Standard (Apples systemmotor), Universell (FFmpeg-motorn) eller Ljudeffekter (BASS™-motorn från Un4seen Developments, un4seen.com). Motorn du väljer avgör vilka filformat som spelas. Ljudeffekter är den som spelar extra format som FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus och MOD- eller trackermusik, och den är den enda motorn som ger liveeffekterna och DSP-kedjan. 10-bands equalizern fungerar med alla motorer. För att använda effekterna, ställ in Uppspelningsmotorn på Ljudeffekter.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Flacbox spela MOD, XM, IT och annan tracker- eller modulmusik?" closed="true" %}}
@@ -670,7 +670,7 @@ Ja. Flacbox spelar DSD-filer (DSF och DFF) genom BASS™-motorn med DSD över PC
 {{% /ls-details %}}
 
 {{% ls-details title="Vilka ljudeffekter har Flacbox?" closed="true" %}}
-En 10-bands equalizer, Volymnormalisering, Kompressor, Freeverb, Auto Wah, Phaser, Flanger, Eko, Chorus, Distorsion, Rotate och Crossfeed, plus en bygg-din-egen DSP-kedja med filter, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay och stereobredd. Var och en är separat och kan kombineras med de andra.
+En 10-bands equalizer, Volymnormalisering, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate och Crossfeed, plus en bygg-din-egen DSP-kedja med filter, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay och stereobredd. Var och en är separat och kan kombineras med de andra.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad är en förinställning?" closed="true" %}}
@@ -718,7 +718,7 @@ Nej. Allt tillämpas live medan musiken spelas. Dina filer ändras eller sparas 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag använda mer än en effekt samtidigt?" closed="true" %}}
-Ja. Varje effekt har sin egen brytare och det finns ingen huvudbrytare, så vilken kombination som helst fungerar. Till exempel Volymnormalisering plus Kompressor för jämnt lyssnande, eller Freeverb plus Crossfeed i hörlurar, med equalizern ovanpå.
+Ja. Varje effekt har sin egen brytare och det finns ingen huvudbrytare, så vilken kombination som helst fungerar. Till exempel Volymnormalisering plus Compressor för jämnt lyssnande, eller Freeverb plus Crossfeed i hörlurar, med equalizern ovanpå.
 {{% /ls-details %}}
 
 {{% ls-details title="Varför är effektkontrollerna nedtonade?" closed="true" %}}
@@ -738,11 +738,11 @@ Ja. Effekterna körs inuti BASS™-motorn, så de tillämpas på lokala filer, m
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag ändra ljudutgångens kvalitet?" closed="true" %}}
-Ja. I Inställningar > Ljudspelare kan du ställa in utgångssamplingsfrekvensen, antalet kanaler och buffertstorleken för att matcha dina hörlurar, högtalare eller DAC.
+Ja. I Inställningar > Ljudspelare > Allmänt kan du ställa in utgångssamplingsfrekvensen, antalet kanaler och buffertstorleken för att matcha dina hörlurar, högtalare eller DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad är en bra startuppsättning för hörlurar?" closed="true" %}}
-Slå på Volymnormalisering (Standard), lägg till en lätt Kompressor (Soft), välj en equalizer-förinställning du gillar och slå på Crossfeed (Chu Moy eller Jan Meier). Lämna reverb, eko och distorsion av om du inte vill ha ett kreativt ljud.
+Slå på Volymnormalisering (Standard), lägg till en lätt Compressor (Soft), välj en equalizer-förinställning du gillar och slå på Crossfeed (Chu Moy eller Jan Meier). Lämna reverb, eko och distorsion av om du inte vill ha ett kreativt ljud.
 {{% /ls-details %}}
 
 ---

@@ -24,7 +24,7 @@ Evermusic 3.6 带来六项主要功能，专注于车载播放、无障碍和音
 
 ## Apple CarPlay 支持
 
-Evermusic 现在支持 Apple CarPlay。直接从汽车内置显示屏访问您的播放列表和专辑。
+Evermusic 现在支持 Apple CarPlay。直接从汽车内置显示屏访问你的播放列表和专辑。
 
 - 从车载屏幕浏览和播放音乐
 - 控件设计确保驾驶时眼睛注视道路，安全使用
@@ -35,7 +35,7 @@ Evermusic 现在支持 Apple CarPlay。直接从汽车内置显示屏访问您�
 Evermusic 3.6 为视障用户提供完整的 VoiceOver 支持：
 
 - 所有界面元素都有描述性标签和无障碍提示
-- **Settings > Accessibility** 中的 **Simple User Interface** 模式减少视觉干扰
+- **设置 > 辅助功能** 中的 **文本模式** 减少视觉干扰
 - 在整个应用中流畅导航
 
 这使 Evermusic 成为 iOS 上少数具有完善 VoiceOver 支持的第三方音乐播放器之一。
@@ -44,17 +44,17 @@ Evermusic 3.6 为视障用户提供完整的 VoiceOver 支持：
 
 同时播放 Evermusic 音频和其他应用的声音。
 
-- 在 **Settings > Audio Player > General > Audio Output Mode** 中启用
+- 在 **设置 > 音频播放器 > 通用 > 音频输出模式** 中启用
 - 适用于将音乐与游戏音频、导航或 DJ 应用混合
 
 ## 自动恢复播放
 
-Evermusic 自动保存您的收听位置。当您重新打开应用时：
+Evermusic 自动保存你的收听位置。当你重新打开应用时：
 
-- 您的**队列**、**当前曲目**和**播放位置**将被恢复
+- 你的**队列**、**当前曲目**和**播放位置**将被恢复
 - 非常适合有声书和播客
 
-启用位置：**Settings > Audio Player > General > Save Audio Player State**
+启用位置：**设置 > 音频播放器 > 通用 > 保存播放队列** 可恢复你的队列和当前曲目，**保存播放位置** 可记住每个文件中的播放位置
 
 ## 封面和标签编辑
 
@@ -70,7 +70,7 @@ Evermusic 自动保存您的收听位置。当您重新打开应用时：
 
 - 通过 iOS 原生 **Files** 应用浏览文件
 - 一键将曲目导入 Evermusic
-- 访问您的完整云端音乐收藏
+- 访问你的完整云端音乐收藏
 
 ## 获取更新
 
@@ -79,7 +79,7 @@ Evermusic 自动保存您的收听位置。当您重新打开应用时：
 ## FAQ
 
 {{% ls-details title="Evermusic 支持 CarPlay 吗？" closed="true" %}}
-是的。从 3.6 版本开始，Evermusic 完全支持 Apple CarPlay。您可以从汽车内置显示屏浏览和播放音乐库。
+是的。从 3.6 版本开始，Evermusic 完全支持 Apple CarPlay。你可以从汽车内置显示屏浏览和播放音乐库。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 对盲人或低视力用户是否无障碍？" closed="true" %}}
@@ -87,9 +87,9 @@ Evermusic 自动保存您的收听位置。当您重新打开应用时：
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 iPhone 上用 Evermusic 编辑 FLAC 标签吗？" closed="true" %}}
-可以。Evermusic 内置标签编辑器，支持 FLAC、MP3 和 AIFF 文件。您可以编辑标题、艺术家、专辑和封面。
+可以。Evermusic 内置标签编辑器，支持 FLAC、MP3 和 AIFF 文件。你可以编辑标题、艺术家、专辑和封面。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 会记住我上次听到哪里吗？" closed="true" %}}
-会的。启用"Save Audio Player State"后，Evermusic 会在您重新打开应用时恢复队列、当前曲目和精确的播放位置。
+会的。启用"保存播放队列"后，Evermusic 会在你重新打开应用时恢复队列和当前曲目。同时开启"保存播放位置"，即可让每个文件从你停止的确切位置继续播放。
 {{% /ls-details %}}

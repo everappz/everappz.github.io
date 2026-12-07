@@ -55,7 +55,7 @@ Berikut adalah dua cara sederhana untuk mentransfer file audio secara nirkabel.
 
    ![Evermusic Wi-Fi Drive: Mac Enter Server Address](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_a50e06395c734fb290a209518782d8c0~mv2.png)
 
-3. Ketuk tombol "Menghubungkan".
+3. Ketuk tombol "Hubungkan".
 4. Setelah koneksi terjalin, Anda akan melihat isi iPhone di Mac Finder.
 
    ![Evermusic Wi-Fi Drive: Mac File Manager](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_e388c17010904e7c9d124803d44799a9~mv2.png)

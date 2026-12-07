@@ -1,7 +1,7 @@
 ---
 title: "Evermusic vs VOX: Quin reproductor de música és millor?"
 date: 2020-03-04
-description: "Comparació d'Evermusic i VOX en 8 categories: emmagatzematge al núvol, audiollibres, edició d'etiquetes, transferència Wi-Fi i més. Descobreix quin reproductor de música iOS guanya."
+description: "Comparació d'Evermusic i VOX en 8 categories: emmagatzematge al núvol, audiollibres, edició d'etiquetes, transferència Wi-Fi i més. Descobriu quin reproductor de música iOS guanya."
 keywords: ["Evermusic vs VOX", "alternativa a VOX iOS", "millor reproductor de música iPhone", "comparació de reproductors de música al núvol", "reproductor d'audiollibres iOS", "editor d'etiquetes ID3 iPhone", "aplicació de música Wi-Fi Drive", "reproductor FLAC iPhone", "reproductor de música per a emmagatzematge al núvol", "alternativa a VOX Cloud"]
 tags: ["comparació", "evermusic", "vox", "núvol", "audiollibres", "etiquetes", "streaming", "aplicacions", "reproductor de música", "ios"]
 sidebar:
@@ -42,13 +42,13 @@ authors:
 
 **Evermusic** es connecta a iCloud Drive, Google Drive, Dropbox, MEGA, OneDrive, Box, WebDAV, SMB i més -- més de 12 plataformes al núvol. Això el fa ideal per a usuaris amb música distribuïda entre múltiples serveis.
 
-**VOX** se centra en el seu propietari VOX Cloud. Proporciona streaming d'àudio d'alta qualitat però limita la flexibilitat si utilitzes emmagatzematge al núvol de tercers.
+**VOX** se centra en el seu propietari VOX Cloud. Proporciona streaming d'àudio d'alta qualitat però limita la flexibilitat si utilitzeu emmagatzematge al núvol de tercers.
 
 **Guanyador:** Evermusic
 
 ## Gestió de fitxers locals
 
-Ambdues aplicacions gestionen la música emmagatzemada localment al teu dispositiu. Evermusic proporciona una navegació neta per carpetes i organització. VOX permet pujades locals directament al seu núvol.
+Ambdues aplicacions gestionen la música emmagatzemada localment al vostre dispositiu. Evermusic proporciona una navegació neta per carpetes i organització. VOX permet pujades locals directament al seu núvol.
 
 **Guanyador:** Evermusic
 
@@ -77,13 +77,13 @@ Evermusic ofereix un disseny directe i accessible. VOX és conegut per la seva e
 
 ## Streaming NAS i DLNA
 
-Ambdues aplicacions suporten streaming des de servidors NAS i DLNA, donant-te accés a les biblioteques multimèdia de la xarxa local.
+Ambdues aplicacions suporten streaming des de servidors NAS i DLNA, donant-vos accés a les biblioteques multimèdia de la xarxa local.
 
 **Guanyador:** Empat
 
 ## Wi-Fi Drive (Transferència de fitxers sense fils)
 
-Evermusic inclou un mode **Wi-Fi Drive** que et permet pujar o descarregar fitxers d'àudio entre dispositius mitjançant un navegador web. Sense cables necessaris. VOX no ofereix aquesta funció.
+Evermusic inclou un mode **Wi-Fi Drive** que us permet pujar o descarregar fitxers d'àudio entre dispositius mitjançant un navegador web. Sense cables necessaris. VOX no ofereix aquesta funció.
 
 **Guanyador:** Evermusic
 
@@ -101,9 +101,9 @@ Ambdues aplicacions suporten VoiceOver i altres funcions d'accessibilitat d'iOS 
 - Edició d'etiquetes ID3 al dispositiu
 - Transferència de fitxers sense fils des de l'ordinador
 
-**VOX** és una opció raonable si utilitzes principalment VOX Cloud i prefereixes una interfície minimalista.
+**VOX** és una opció raonable si utilitzeu principalment VOX Cloud i preferiu una interfície minimalista.
 
-Per a la majoria d'usuaris d'iOS que gestionen la seva pròpia col·lecció musical, Evermusic proporciona més funcions i major flexibilitat. [Descarrega Evermusic gratis](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) i prova'l amb el teu emmagatzematge al núvol actual.
+Per a la majoria d'usuaris d'iOS que gestionen la seva pròpia col·lecció musical, Evermusic proporciona més funcions i major flexibilitat. [Descarregueu Evermusic gratis](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) i proveu-lo amb el vostre emmagatzematge al núvol actual.
 
 ## Preguntes freqüents
 
@@ -120,5 +120,5 @@ Evermusic és significativament millor per a audiollibres. Inclou control de vel
 {{% /ls-details %}}
 
 {{% ls-details title="Puc editar etiquetes de música a l'iPhone amb Evermusic?" closed="true" %}}
-Sí. Evermusic inclou un editor d'etiquetes ID3 integrat que et permet corregir títols de pistes, noms d'artistes, informació d'àlbums i altres metadades directament al teu iPhone o iPad.
+Sí. Evermusic inclou un editor d'etiquetes ID3 integrat que us permet corregir títols de pistes, noms d'artistes, informació d'àlbums i altres metadades directament al vostre iPhone o iPad.
 {{% /ls-details %}}

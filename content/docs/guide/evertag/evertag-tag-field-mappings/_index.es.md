@@ -1,7 +1,7 @@
 ---
 title: "Correspondencias de campos de etiquetas"
 date: 2020-02-01
-description: "Explore la lista completa de campos de etiquetas de audio compatibles con la aplicación Evertag, incluidos los nombres de campos internos y las correspondencias con los principales formatos de metadatos."
+description: "Explora la lista completa de campos de etiquetas de audio compatibles con la aplicación Evertag, incluidos los nombres de campos internos y las correspondencias con los principales formatos de metadatos."
 keywords: ["metadatos de audio", "etiquetas de audio", "etiquetas ID3", "Vorbis Comments", "etiquetas MP4", "metadatos ASF", "compatibilidad de etiquetas Evertag", "etiquetas de archivos de música", "formatos de etiquetas de audio"]
 tags: ["Evertag", "etiquetas de audio", "metadatos", "ID3", "Vorbis", "MP4", "ASF"]
 cascade:
@@ -13,7 +13,7 @@ Evertag admite una amplia gama de campos de etiquetas de audio utilizados en for
 
 Esta guía de referencia describe cada campo de etiqueta, su nombre interno en Evertag y cómo se corresponde con los diferentes estándares de metadatos.   
 
-Úsela para comprender mejor cómo Evertag organiza y edita los datos de etiquetas de su biblioteca de música.
+Úsala para comprender mejor cómo Evertag organiza y edita los datos de etiquetas de tu biblioteca de música.
 
 ## AcoustID: Huella digital
 - **APE (ape)**: Acoustid Fingerprint, ACOUSTID_FINGERPRINT

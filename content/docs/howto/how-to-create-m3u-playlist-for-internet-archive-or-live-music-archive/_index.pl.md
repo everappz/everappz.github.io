@@ -134,7 +134,7 @@ Aby odtworzyć pobrany plik `.m3u` na urządzeniu Apple, użyj aplikacji **Everm
 
 ### 2. Importuj listę odtwarzania
 
-Dotknij **Add Playlist**, następnie wybierz **Import Playlist**.
+Dotknij przycisku **plus (+)**, następnie wybierz **Importuj playlistę**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Dotknij Import Playlist, aby dodać pobrany M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Dotknij **Open**, aby potwierdzić wybór.
 
 Po podłączeniu folderu znajdź i wybierz plik `.m3u`.
 
-Dotknij **Done**, aby potwierdzić wybór.
+Dotknij **Gotowe**, aby potwierdzić wybór.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Wybierz plik listy odtwarzania M3U z folderu" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}
@@ -227,7 +227,7 @@ Możesz wybrać VBR MP3, FLAC, 24-bit FLAC lub OGG Vorbis. Tylko utwory dostępn
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę odtwarzać listy M3U na iPhonie lub Macu?" closed="true" %}}
-Tak. Pobierz bezpłatną aplikację Evermusic na iOS lub macOS, a następnie użyj funkcji Import Playlist, aby załadować plik `.m3u`.
+Tak. Pobierz bezpłatną aplikację Evermusic na iOS lub macOS, a następnie użyj funkcji Importuj playlistę, aby załadować plik `.m3u`.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy narzędzie przechowuje moje dane lub hostuje muzykę?" closed="true" %}}

@@ -22,24 +22,24 @@ authors:
 
 ### Automatische Cloud-Musikbibliothek-Synchronisation
 
-Kein manuelles Aktualisieren der Bibliothek mehr. Die neue Synchronisations-Engine scannt automatisch ausgewählte Cloud-Ordner und aktualisiert Ihre Musikbibliothek in Echtzeit.
+Kein manuelles Aktualisieren der Bibliothek mehr. Die neue Synchronisations-Engine scannt automatisch ausgewählte Cloud-Ordner und aktualisiert deine Musikbibliothek in Echtzeit.
 
-- Aktivieren über: **Settings → Music Library → Automatic Sync**
-- Ordner auswählen über **Sync Folder → Change Settings**
-- Synchronisationsmodus wählen: nur Wi-Fi oder Wi-Fi + Mobilfunk
-- **Background Sync** aktivieren für automatische Updates bei aktivem Player (erhöht Batterieverbrauch)
+- Aktivieren über: **Einstellungen → Bibliothek → Cloud-Speicher-Scan**
+- Ordner auswählen über **Cloud-Ordner → Auswählen...**
+- Netzwerktyp wählen: Wi-Fi oder Wi-Fi & Mobilfunkdaten
+- **Hintergrundscan** aktivieren für automatische Updates bei aktivem Player (erhöht Batterieverbrauch)
 
-Ihre Cloud-Musiksammlung bleibt ohne manuellen Eingriff aktuell.
+Deine Cloud-Musiksammlung bleibt ohne manuellen Eingriff aktuell.
 
 ### 10-Band-Equalizer für individuellen Klang
 
-Formen Sie Ihren Sound mit dem integrierten **10-Band-Equalizer**, erreichbar über den Player-Bildschirm oder die Einstellungen.
+Forme deinen Sound mit dem integrierten **10-Band-Equalizer**, erreichbar über den Player-Bildschirm oder die Einstellungen.
 
 - Frequenzen zwischen **-12 dB** und **+12 dB** anpassen
 - Integrierte Voreinstellungen verwenden oder eigene erstellen
 - Vorverstärkerleistung feinabstimmen (Vorsicht zum Schutz des Gehörs)
 
-Das gibt Ihnen Audio-Kontrolle auf Studio-Niveau auf Ihrem iPhone oder iPad.
+Das gibt dir Audio-Kontrolle auf Studio-Niveau auf deinem iPhone oder iPad.
 
 ### OPUS-Dateiformat-Unterstützung
 
@@ -47,14 +47,14 @@ Flacbox spielt jetzt **OPUS**-Dateien neben FLAC, ALAC, MP3 und anderen Formaten
 
 ### Musik von externen SD-Karten abspielen
 
-Spielen Sie Musik direkt von einer SD- oder microSD-Karte ab, die mit Ihrem iPhone oder iPad verbunden ist:
+Spiele Musik direkt von einer SD- oder microSD-Karte ab, die mit deinem iPhone oder iPad verbunden ist:
 
-- Verwenden Sie einen **Lightning to SD Card Camera Reader Adapter**
+- Verwende einen **Lightning to SD Card Camera Reader Adapter**
 - Karte einlegen und mit dem Gerät verbinden
 - Flacbox öffnen -- es erkennt die Karte automatisch
-- Dateien durchsuchen und abspielen über den Bereich **Services → PowerDrive**
+- Dateien durchsuchen und abspielen über den Bereich **Dienste → PowerDrive**
 
-Ideal, um Ihre Musikbibliothek zu erweitern, ohne Gerätespeicher zu verbrauchen.
+Ideal, um deine Musikbibliothek zu erweitern, ohne Gerätespeicher zu verbrauchen.
 
 ### FLAC-Wiedergabefehler behoben
 
@@ -62,9 +62,9 @@ Ein **2-Sekunden-Sprung am Ende von FLAC-Dateien** wurde vollständig behoben. T
 
 ## Flacbox herunterladen
 
-Flacbox 1.6 ist jetzt im App Store verfügbar. [Laden Sie Flacbox herunter](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) und probieren Sie diese Funktionen noch heute aus.
+Flacbox 1.6 ist jetzt im App Store verfügbar. [Lade Flacbox herunter](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) und probiere diese Funktionen noch heute aus.
 
-Haben Sie Feedback oder Funktionswünsche? Kontaktieren Sie uns -- wir entwickeln Flacbox basierend auf dem, was unsere Nutzer brauchen.
+Hast du Feedback oder Funktionswünsche? Kontaktiere uns -- wir entwickeln Flacbox basierend auf dem, was unsere Nutzer brauchen.
 
 ## Häufig gestellte Fragen
 
@@ -73,13 +73,13 @@ Flacbox unterstützt FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD und andere 
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Musik von einer SD-Karte auf meinem iPhone abspielen?" closed="true" %}}
-Ja. Verbinden Sie eine SD- oder microSD-Karte über einen Lightning to SD Card Camera Reader Adapter. Flacbox erkennt die Karte automatisch und lässt Sie Dateien direkt vom externen Speicher durchsuchen und abspielen.
+Ja. Verbinde eine SD- oder microSD-Karte über einen Lightning to SD Card Camera Reader Adapter. Flacbox erkennt die Karte automatisch und lässt dich Dateien direkt vom externen Speicher durchsuchen und abspielen.
 {{% /ls-details %}}
 
 {{% ls-details title="Synchronisiert Flacbox automatisch mit Cloud-Speicher?" closed="true" %}}
-Ja. Ab Version 1.6 kann Flacbox Ihre Musikbibliothek automatisch aus Cloud-Ordnern synchronisieren. Aktivieren Sie die automatische Synchronisation in den Einstellungen und wählen Sie die zu überwachenden Ordner aus.
+Ja. Ab Version 1.6 kann Flacbox deine Musikbibliothek automatisch aus Cloud-Ordnern synchronisieren. Aktiviere den Cloud-Speicher-Scan unter Einstellungen → Bibliothek und wähle die zu überwachenden Ordner aus.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist der Flacbox-Equalizer anpassbar?" closed="true" %}}
-Ja. Der 10-Band-Equalizer ermöglicht die Anpassung einzelner Frequenzpegel zwischen -12 dB und +12 dB. Sie können integrierte Voreinstellungen verwenden oder eigene Einstellungen speichern.
+Ja. Der 10-Band-Equalizer ermöglicht die Anpassung einzelner Frequenzpegel zwischen -12 dB und +12 dB. Du kannst integrierte Voreinstellungen verwenden oder eigene Einstellungen speichern.
 {{% /ls-details %}}

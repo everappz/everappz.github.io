@@ -21,7 +21,7 @@ authors:
 Un nuevo **estilo de portada de álbum a pantalla completa** ofrece una pantalla de reproducción limpia y sin distracciones. Solo los controles esenciales son visibles, dejando que la carátula sea la protagonista.
 
 > Actívalo en:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Ajustes > Reproductor de audio > Personalización > Estilo de pantalla del reproductor de audio`
 
 ## Soporte para Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Navega por tu biblioteca con nuevos estilos visuales para las portadas de álbum
 - CoverFlow
 
 > Ajústalo en:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Ajustes > Reproductor de audio > Personalización > Estilo de desplazamiento de portadas de álbumes`
 
 ## Celdas de lista compactas para pantallas pequeñas
 
 Controla la disposición de las celdas de lista con el **modo compacto**, espaciado reducido e **iconos más pequeños**. Esto ayuda a maximizar el contenido visible en dispositivos más pequeños.
 
 > Personalízalo en:  
-> `Settings > Personalization > List Cells Style`
+> `Ajustes > Personalización > Aspecto de los elementos de la lista`
 
 ## Gestión de archivos con arrastrar y soltar
 
@@ -65,7 +65,7 @@ Las carátulas de álbumes ahora se cargan de forma más eficiente en:
 - Archivos en la nube con carátulas incrustadas
 
 > Activa el soporte de portadas incrustadas para archivos en la nube en:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Ajustes > Biblioteca > Portadas de álbumes > Cargar portadas de álbumes para archivos en línea`
 
 ## Corrección de portadas de la biblioteca iTunes
 
@@ -86,7 +86,7 @@ Sí. Si tienes una cuenta de Aliyun Drive, puedes conectarla a Evermusic sin cos
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo personalizar el estilo de desplazamiento de portadas?" closed="true" %}}
-Sí. Ve a Settings > Audio Player > Personalization > Album Covers Scrolling Style y elige entre seis opciones: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder o CoverFlow.
+Sí. Ve a Ajustes > Reproductor de audio > Personalización > Estilo de desplazamiento de portadas de álbumes y elige un estilo como Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder o Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Funciona la pantalla del reproductor minimal con todos los dispositivos?" closed="true" %}}

@@ -50,14 +50,14 @@ MAC veya PC'nizdeki müzik denizinde boğuluyor ve iPhone veya iPad'inizde sorun
 ## Adım 2: Bilgisayarınızı Otomatik Olarak Ekleyin
 
 - Şimdi Evermusic'i açın ve "Bağlantılar" sekmesine gidin (eski uygulama sürümü kullanıyorsanız "Ağ").
-- Bilgisayarınızı "Mevcut cihazlar" (eski uygulama sürümü kullanıyorsanız "Mevcut paylaşımlar") bölümünde görüyorsanız ve önceki adımda "Herkes: Yalnızca Okuma" seçtiyseniz, bilgisayarınıza dokunmanız yeterli, otomatik olarak bağlanacaktır.
+- Bilgisayarınızı "Yerel ağ" bölümünde "Mevcut cihazlar"a dokunduktan sonra (eski uygulama sürümü kullanıyorsanız "Mevcut paylaşımlar") görüyorsanız ve önceki adımda "Herkes: Yalnızca Okuma" seçtiyseniz, bilgisayarınıza dokunmanız yeterli, otomatik olarak bağlanacaktır.
 - Bu gerçekleşmezse, bilgisayarınızı elle ekleyebilirsiniz.
 
 ![Evermusic - SMB Desteği - Hesap Bağlama Ekranı](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Adım 3: Bilgisayarınızı Elle Ekleyin
 
-- "Bulut hizmetine bağlan"a dokunun (eski uygulama sürümü kullanıyorsanız "Hesap Ekle")
+- "Bulut depolama hizmeti bağla"ya dokunun (eski uygulama sürümü kullanıyorsanız "Hesap Ekle")
 - Sonraki ekranda mevcut sunucular listesinden "SMB"yi seçin.
 - "SMB" ayarlar ekranında:
   - Paylaşılan klasör yoluyla birlikte sunucu URL'sini girin. Sunucu adını veya sunucu IP'sini girebilirsiniz. Örneğin:
@@ -73,7 +73,7 @@ MAC veya PC'nizdeki müzik denizinde boğuluyor ve iPhone veya iPad'inizde sorun
 
 ![Evermusic - SMB Desteği - Kimlik Bilgileri Giriş Ekranı](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-SMB Hesabınızı bağladıktan sonra "Bulut hizmetleri" ("Hesaplar") bölümünde görünecektir. Bağlı hesabı dokunarak açın, müzik klasörüne gidin ve oynatıcıyı başlatmak için herhangi bir ses dosyasına dokunun.
+SMB Hesabınızı bağladıktan sonra "Bulut depolama" ("Hesaplar") bölümünde görünecektir. Bağlı hesabı dokunarak açın, müzik klasörüne gidin ve oynatıcıyı başlatmak için herhangi bir ses dosyasına dokunun.
 
 ![Evermusic - SMB Desteği - Bağlı Klasör Açma Ekranı](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 

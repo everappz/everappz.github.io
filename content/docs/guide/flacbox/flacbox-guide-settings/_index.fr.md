@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-L'écran Paramètres est le centre de contrôle de Flacbox. Depuis cet écran, vous pouvez passer à Premium, configurer le moteur audio (codecs système ou FFmpeg), gérer votre bibliothèque musicale, configurer le gestionnaire de fichiers, personnaliser l'éditeur de balises audio, activer les widgets de l'écran d'accueil et Apple CarPlay, sauvegarder vos données, et accéder à l'aide et aux informations légales. Les sections sont regroupées sous des en-têtes : Achats et mises à jour, Préférences de l'application, Aide, et Légal et confidentialité.
+L'écran Paramètres est le centre de contrôle de Flacbox. Depuis cet écran, vous pouvez passer à Premium, choisir le moteur de lecture (Standard, Universel ou Effets sonores), gérer votre bibliothèque musicale, configurer le gestionnaire de fichiers, personnaliser l'éditeur de balises audio, activer les widgets de l'écran d'accueil et Apple CarPlay, sauvegarder vos données, et accéder à l'aide et aux informations légales. Les sections sont regroupées sous des en-têtes : Achats et mises à jour, Préférences de l'application, Aide, Commentaires et plus, et Mentions légales et confidentialité.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Écran principal des paramètres Flacbox" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Vous pouvez également essayer d'appuyer sur le bouton Restaurer les achats dans
 
 Pour restaurer votre achat sur un nouvel appareil, utilisez le menu Achats → Restaurer les achats. Vous verrez la liste de vos achats. Si vous ne les voyez pas tous, confirmez que l'appareil est connecté au même Apple ID utilisé pour effectuer les achats et assurez-vous qu'iCloud est activé.
 
-## Essayer Premium gratuitement
-
-Vous pouvez passer à la version Premium gratuitement, pour une durée limitée, en utilisant ce menu. Regardez simplement une publicité ou parlez de l'application à vos amis pour obtenir Premium gratuitement.
-
 ## Achats
 
 Vous pouvez restaurer les achats précédents depuis ce menu. Si vous rencontrez des erreurs d'activation, essayez d'activer l'option Restaurer les achats au lancement de l'application.
@@ -66,42 +62,43 @@ Appuyez sur Mise à jour du logiciel pour vérifier si une version plus récente
 
 Ce menu est disponible après la sortie d'une nouvelle version. Il affiche un résumé des modifications et des nouvelles fonctionnalités de la mise à jour la plus récente.
 
-## Audio Player
+## Lecteur audio
 
-Cette section configure l'audio player et le moteur audio sous-jacent, y compris le choix du codec FFmpeg / système et les options de sortie audio haute résolution.
+Cette section configure l'audio player et le moteur audio sous-jacent, y compris le choix du moteur de lecture et les options de sortie audio haute résolution.
 
 ### Général
 
-Ces paramètres couvrent les aspects fondamentaux de l'audio player — file de lecture, sortie audio et enregistrement de l'état du lecteur.
+Ces paramètres couvrent les aspects fondamentaux de l'audio player — file de lecture, sortie audio et enregistrement de la file d'attente et de la position de lecture.
 
-- **Mode de répétition** — choisissez comment l'audio player se comporte lorsqu'une piste se termine :
-  - **Répéter tout** — rejoue toutes les pistes de votre file.
-  - **Répéter une** — répète uniquement la piste actuelle.
-  - **Répéter arrêt** — met en pause la lecture lorsque la piste actuelle se termine.
-  - **Pas de répétition** — permet à votre file de se lire sans répétition.
-- **Mode mélange** — aléatoiriser l'ordre des pistes dans votre file. Vous pouvez activer **Mélange désactivé** ou **Mélange activé**.
-- **Codec audio** — choisissez le moteur audio utilisé pour la lecture :
-  - **Codec système + FFmpeg** — donne la priorité au codec audio du système autant que possible, améliorant la compatibilité et la stabilité. La correction de hauteur tonale et le taux d'échantillonnage de sortie audio peuvent être limités.
-  - **FFmpeg** — force le codec FFmpeg pour tous les fichiers audio, débloquant la correction de hauteur tonale et le taux d'échantillonnage de sortie audio.
-- **Taux d'échantillonnage de sortie audio** — ajuster le taux d'échantillonnage de sortie audio pour optimiser la qualité sonore, particulièrement utile avec un DAC externe. Valeurs disponibles : **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** et **96 kHz**.
+- **Répéter** — choisissez comment l'audio player se comporte lorsqu'une piste se termine :
+  - **Tout** — rejoue toutes les pistes de votre file.
+  - **Un** — répète uniquement la piste actuelle.
+  - **Arrêter** — met en pause la lecture lorsque la piste actuelle se termine.
+  - **Désactivé** — permet à votre file de se lire sans répétition.
+- **Aléatoire** — rendre aléatoire l'ordre des pistes dans votre file. Vous pouvez le régler sur **Désactivé** ou **Activé**.
+- **Moteur de lecture** — choisissez le moteur audio utilisé pour la lecture :
+  - **Standard** — utilise le décodeur système intégré (AVPlayer) avec accélération matérielle et une consommation de batterie réduite. La correction de hauteur tonale et la fréquence d'échantillonnage de sortie audio ne sont pas disponibles.
+  - **Universel** — utilise FFmpeg pour tous les fichiers audio, avec la prise en charge d'un large éventail de formats, la correction de hauteur tonale et la fréquence d'échantillonnage de sortie audio.
+  - **Effets sonores** — utilise le moteur BASS™, qui ajoute des effets audio et un traitement numérique du signal en plus de la correction de hauteur tonale et de la fréquence d'échantillonnage de sortie audio.
+- **Fréquence d'échantillonnage de sortie audio** — ajuster la fréquence d'échantillonnage de sortie audio pour optimiser la qualité sonore, particulièrement utile avec un DAC externe. Valeurs disponibles : **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** et **384 kHz**.
 - **Nombre de canaux de sortie audio** — pour les systèmes audio multicanaux avec un DAC externe, spécifiez le nombre de canaux : Mono, Stéréo, Centre / Gauche / Droite, Centre / Gauche / Droite / Surround, ITU BS.775-1, 5.1 Surround et SDDS.
 - **Durée préférée du tampon d'E/S de sortie audio** — configurer la durée du tampon d'entrée / sortie. Une valeur typique pour minimiser la latence lors de la lecture audio haute résolution est d'environ **5 millisecondes (0,005 secondes)**. Testez différentes durées sur votre appareil cible pour trouver le meilleur équilibre entre faible latence et lecture sans accroc.
 - **Mode de sortie audio (iOS uniquement)** — configurer la sortie audio mixte pour que l'audio de Flacbox se mélange avec d'autres applications. Des instructions détaillées sont disponibles [ici](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Enregistrer la position de lecture** — enregistre et restaure la position de lecture pour les chansons de votre bibliothèque musicale.
-- **Enregistrer l'état de l'audio player** — préserve l'état de l'audio player avant que vous fermiez l'application, facilitant la reprise là où vous vous étiez arrêté.
+- **Enregistrer la file d’attente de lecture** — enregistre la file d'attente de lecture avant que vous fermiez l'application. Appuyez sur le bouton de lecture pour restaurer la dernière file d'attente enregistrée et reprendre là où vous vous étiez arrêté.
 
-Une fois que vous avez activé **Enregistrer la position de lecture** et **Enregistrer l'état de l'audio player**, ouvrez n'importe quel dossier, album, artiste ou genre et vous verrez un bouton **Reprendre la lecture** en haut de l'écran.
+Une fois que vous avez activé **Enregistrer la position de lecture** et **Enregistrer la file d’attente de lecture**, ouvrez n'importe quel dossier, album, artiste ou genre et vous verrez un bouton **Continuer la lecture** en haut de l'écran.
 
 ### Personnalisation
 
 La personnalisation vous permet de personnaliser l'apparence de l'écran de l'audio player, de modifier les commandes disponibles sur l'écran principal, l'écran de verrouillage et la barre d'état, et de configurer les contrôles de saut de temps.
 
-- **Style de l'écran de l'audio player** — configurer le positionnement des éléments sur l'écran de l'audio player.
+- **Style de l'écran du lecteur audio** — configurer le positionnement des éléments sur l'écran de l'audio player.
 - **Style de défilement des pochettes d'album** — configurer le style de défilement préféré pour les pochettes d'album.
 - **Éléments supplémentaires** — activer des éléments supplémentaires sur l'écran de l'audio player. Informations sur le format audio affiche les informations audio de la piste en cours au-dessus de l'illustration ; Curseur de volume audio affiche le curseur de sortie audio sous les commandes de lecture.
-- **Actions de l'écran principal** — configurer quels boutons doivent être visibles par défaut sur l'écran principal de l'audio player : Mode de répétition et de mélange, Chanson suivante et précédente, Sauter dans le temps, Minuteur de sommeil, Google Chromecast, AirPlay et Bluetooth, Égaliseur audio, Rechercher, Signets, Vitesse, Ajouter un signet, Ajouter aux favoris, Commentaires et plus encore.
-- **Commandes de lecture sur l'écran de verrouillage** — choisir quelles commandes apparaissent sur l'écran de verrouillage. Valeurs possibles : Sauter dans le temps, Ajouter un signet, Ajouter aux favoris.
-- **Boutons de saut de temps** — choisir l'intervalle de temps pour les boutons de saut de temps.
+- **Actions sur l'écran principal** — configurer quels boutons doivent être visibles par défaut sur l'écran principal de l'audio player : Mode de répétition et de mélange, Piste suivante, Piste précédente, Saut arrière, Saut avant, Minuteur de sommeil, Google Chromecast, AirPlay et Bluetooth, Égaliseur audio, Rechercher, Signets, Paroles, Vitesse, Ajouter un signet, Ajouter aux favoris et plus encore.
+- **Contrôles de lecture sur l'écran de verrouillage** — choisir quelles commandes apparaissent sur l'écran de verrouillage. Valeurs possibles : Saut arrière, Saut avant, Ajouter un signet, Ajouter aux favoris.
+- **Saut avant** et **Saut arrière** — choisir l'intervalle de temps pour chaque bouton de saut.
 
 ### Chargement des fichiers
 
@@ -120,7 +117,7 @@ Ajustez la vitesse de lecture de l'audio player de **0,02× à 3,00×**. Appuyez
 
 ### Correction de hauteur tonale
 
-Modifiez les paramètres de correction de hauteur tonale à l'aide des valeurs prédéfinies, ou passez en **mode précis** en appuyant sur le bouton dans le coin supérieur droit. La correction de hauteur tonale est disponible dans le chemin du codec FFmpeg, avec une plage de **-1000 à +1000**.
+Modifiez les paramètres de correction de hauteur tonale à l'aide des valeurs prédéfinies, ou passez en **mode précis** en appuyant sur le bouton dans le coin supérieur droit. La correction de hauteur tonale est disponible avec les moteurs de lecture Universel et Effets sonores, avec une plage de **-1000 à +1000**.
 
 ### Cache de lecture
 
@@ -134,13 +131,13 @@ Activez un minuteur pour arrêter automatiquement la lecture après une période
 
 Vos paramètres de bibliothèque musicale — synchronisation automatique, lecture des métadonnées, chargement des pochettes, listes de lecture, récents et favoris — se trouvent ici.
 
-### Lecture des métadonnées
+### Analyse des métadonnées
 
 Lorsque vous ajoutez des pistes à la bibliothèque, le **lecteur de métadonnées** se met au travail. Ce processus en arrière-plan lit toutes les métadonnées de vos pistes et les organise par Artiste, Album, Genre et Compositeur. Vous pouvez ajuster la vitesse de lecture des métadonnées pour charger les données plus rapidement (au détriment de la batterie). Vous pouvez également désactiver le lecteur de métadonnées et afficher les noms de fichiers à la place des informations de balise.
 
 Le lecteur de métadonnées **met uniquement à jour les métadonnées dans votre bibliothèque musicale** et ne modifie pas les fichiers stockés dans votre compte cloud ou dans le stockage local. Pour modifier les métadonnées dans les fichiers audio eux-mêmes, utilisez l'**éditeur de balises** intégré via l'action correspondante dans le menu options.
 
-Lorsque **Lecture des métadonnées en arrière-plan** est activé, le lecteur continue de fonctionner en mode arrière-plan. Si l'application utilise trop d'énergie pendant la lecture audio, iOS peut la suspendre.
+Lorsque **Analyse en arrière-plan** est activé, le lecteur continue de fonctionner en mode arrière-plan. Si l'application utilise trop d'énergie pendant la lecture audio, iOS peut la suspendre.
 
 Si vous avez une grande collection de musique, effectuez la synchronisation des métadonnées sur la version de bureau de l'application et transférez la bibliothèque musicale synchronisée vers iOS à l'aide de **Sauvegarde et restauration**.
 
@@ -148,56 +145,56 @@ Lorsque **Normaliser l'encodage des métadonnées** est activé, l'application n
 
 **Recharger les métadonnées** marque chaque fichier de votre bibliothèque musicale comme ayant des métadonnées manquantes, ce qui pousse le lecteur de métadonnées à actualiser chaque enregistrement.
 
-**Démarrer la lecture des métadonnées** déclenche manuellement le lecteur de métadonnées. La progression est affichée sous l'action.
+**Démarrer l’analyse des métadonnées** déclenche manuellement le lecteur de métadonnées. La progression est affichée sous l'action.
 
-### Synchronisation en ligne
+### Analyse du stockage cloud
 
-La synchronisation automatique de musique en ligne ajoute des pistes depuis les services cloud connectés à la bibliothèque musicale automatiquement. Pour l'activer, ouvrez les paramètres de la bibliothèque musicale et sélectionnez les dossiers de synchronisation.
+La synchronisation automatique de musique en ligne ajoute des pistes depuis les services cloud connectés à la bibliothèque musicale automatiquement. Pour l'activer, ouvrez **Paramètres → Bibliothèque → Analyse du stockage cloud** et sélectionnez **Dossiers cloud**.
 
-Avec cette option activée, l'application analyse les dossiers sélectionnés, identifie les fichiers audio pris en charge et les ajoute à votre bibliothèque. Démarrez ou arrêtez la synchronisation avec l'action de menu correspondante.
+Avec cette option activée, l'application analyse les dossiers sélectionnés, identifie les fichiers audio pris en charge et les ajoute à votre bibliothèque. Démarrez ou arrêtez l'analyse avec l'action **Démarrer l’analyse** / **Arrêter l’analyse**.
 
-La synchronisation en ligne ne fonctionne que lorsque l'application est au premier plan, donc la synchronisation d'une grande bibliothèque peut prendre du temps. Pour accélérer les choses, gardez Flacbox ouvert, branchez votre appareil sur secteur et activez **Paramètres → Écran → Toujours actif**.
+La synchronisation en ligne ne fonctionne que lorsque l'application est au premier plan, donc la synchronisation d'une grande bibliothèque peut prendre du temps. Pour accélérer les choses, gardez Flacbox ouvert, branchez votre appareil sur secteur et activez **Paramètres → Fenêtre → Empêcher le verrouillage de l’écran**.
 
 Vous pouvez également effectuer la synchronisation en ligne sur la version de bureau de l'application et transférer le résultat vers iOS à l'aide de **Sauvegarde et restauration**.
 
-Vous pouvez également choisir la fréquence d'exécution de la synchronisation en ligne. En définissant l'intervalle sur **Immédiatement**, une synchronisation est déclenchée chaque fois que vous ouvrez l'application.
+Vous pouvez également choisir la fréquence d'exécution de l'analyse avec **Intervalle d’analyse**. En définissant l'intervalle sur **Immédiatement**, une synchronisation est déclenchée chaque fois que vous ouvrez l'application.
 
-### Synchronisation hors ligne
+### Analyser le stockage local
 
-Configurez la synchronisation de musique hors ligne.
+Configurez l'analyse du stockage local et la synchronisation de musique hors ligne.
 
 #### Dossiers hors ligne synchronisés
 
-Lorsque vous marquez un dossier en ligne sur votre serveur cloud comme disponible hors ligne (en utilisant le menu **Plus d'actions**), il apparaît ici. Le contenu du dossier est téléchargé dans **Fichiers locaux → Dossiers hors ligne**. Lorsque le dossier en ligne change (fichiers ajoutés, supprimés ou mis à jour), l'application vérifie les modifications et met à jour la copie locale sur votre appareil.
+Lorsque vous marquez un dossier en ligne sur votre serveur cloud comme disponible hors ligne (en utilisant **Activer le mode hors ligne** dans le menu **Plus d'actions**), il apparaît ici. Le contenu du dossier est téléchargé dans **Fichiers locaux → Dossiers hors ligne**. Lorsque le dossier en ligne change (fichiers ajoutés, supprimés ou mis à jour), l'application vérifie les modifications et met à jour la copie locale sur votre appareil. La liste des dossiers hors ligne se trouve dans **Paramètres → Gestionnaire de fichiers → Dossiers hors ligne synchronisés**.
 
 Sur cet écran, vous pouvez démarrer manuellement la synchronisation des dossiers hors ligne, révéler le dossier hors ligne dans son dossier parent et désactiver le mode hors ligne pour le dossier. La désactivation du mode hors ligne supprime toutes les copies locales des fichiers de votre appareil.
 
 #### Intervalle de temps
 
-Choisissez la fréquence à laquelle l'application vérifie les modifications dans les dossiers hors ligne.
+Choisissez la fréquence à laquelle l'application vérifie les modifications dans les dossiers hors ligne. Cette option se trouve dans **Paramètres → Gestionnaire de fichiers → Intervalle de synchronisation des dossiers hors ligne**.
 
-#### Démarrer l'analyse des dossiers locaux
+#### Analyser les dossiers locaux
 
-Analysez tous les dossiers locaux dans le répertoire **Documents** de l'application pour trouver les fichiers audio pris en charge. Les fichiers trouvés sont ajoutés automatiquement à la bibliothèque musicale. Les fichiers situés sur votre appareil mais en dehors du répertoire Documents de l'application doivent être ajoutés manuellement à la bibliothèque musicale, car l'application ne peut pas y accéder en raison des restrictions de sécurité iOS / macOS.
+Appuyez sur **Démarrer l’analyse** pour analyser tous les dossiers locaux dans le répertoire **Documents** de l'application pour trouver les fichiers audio pris en charge. Les fichiers trouvés sont ajoutés automatiquement à la bibliothèque musicale. Les fichiers situés sur votre appareil mais en dehors du répertoire Documents de l'application doivent être ajoutés manuellement à la bibliothèque musicale, car l'application ne peut pas y accéder en raison des restrictions de sécurité iOS / macOS.
 
 **Important :** Il est conseillé de lancer périodiquement la synchronisation de musique hors ligne pour maintenir votre bibliothèque musicale à jour avec vos fichiers locaux.
 
 ### Personnalisation
 
-Configurez le style de l'écran de la bibliothèque musicale. Trois options sont disponibles : **Menu simple, Menu groupé, Menu à onglets**. Vous pouvez également activer ou désactiver les pochettes d'album dans l'écran de détail d'album.
+Configurez le style de l'écran de la bibliothèque musicale. Deux options sont disponibles : **Menu simple** et **Menu à onglets**. Vous pouvez également activer ou désactiver les pochettes d'album dans l'écran de détail d'album.
 
-### Pochettes d'album
+### Couvertures d'album
 
 Configurez la façon dont l'application charge et stocke les illustrations d'album.
 
 - **Type de réseau** — choisissez **Wi-Fi** ou **Wi-Fi et données cellulaires** pour les téléchargements de pochettes.
-- **Charger les pochettes pour les fichiers en ligne** — lorsque cette option est activée, les pochettes d'album intégrées sont chargées pour les fichiers stockés dans le stockage cloud. Cela peut utiliser des données réseau supplémentaires.
+- **Charger les couvertures d'album pour les fichiers en ligne** — lorsque cette option est activée, les pochettes d'album intégrées sont chargées pour les fichiers stockés dans le stockage cloud. Cela peut utiliser des données réseau supplémentaires.
 - **Rechercher dans le dossier** — lorsque cette option est activée, si une piste n'a pas de pochette intégrée, l'application recherche des images JPEG ou PNG dans le même dossier et les utilise comme illustration d'album.
-- **Qualité des pochettes** — sélectionner la qualité des pochettes d'album stockées sur votre appareil.
+- **Qualité** — sélectionner la qualité des pochettes d'album stockées sur votre appareil.
 - **Afficher dans le dossier** — ouvrir le dossier où les pochettes d'album sont mises en cache.
 - **Tout supprimer** — supprimer les pochettes d'album mises en cache pour libérer de l'espace de stockage et forcer l'application à les recharger à la demande.
 
-### Listes de lecture
+### Playlists
 
 Activez l'option d'ajout de la même chanson à une liste de lecture deux fois. Par défaut, cette option est désactivée.
 
@@ -206,18 +203,18 @@ Activez l'option d'ajout de la même chanson à une liste de lecture deux fois. 
 Gérez votre liste de chansons récemment lues.
 
 - **Supprimer la liste** — supprimer toute la liste des chansons récemment lues.
-- **Modifier la taille de la liste** — définir le nombre d'éléments qui apparaissent dans la liste.
-- **Exporter la liste des chansons** — exporter votre liste de chansons récemment lues en M3U, CSV ou TXT. Des instructions détaillées sont disponibles [ici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Nombre d'éléments dans la liste** — définir le nombre d'éléments qui apparaissent dans la liste.
+- **Exporter la liste** — exporter votre liste de chansons récemment lues en M3U, CSV ou TXT. Des instructions détaillées sont disponibles [ici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoris
 
 Gérez la liste de vos chansons favorites.
 
-- **Modification simultanée** — lorsque cette option est activée, l'ajout d'une chanson aux favoris l'ajoute à la fois dans la bibliothèque musicale et dans la section fichiers simultanément.
+- **Édition simultanée** — lorsque cette option est activée, l'ajout d'une chanson aux favoris l'ajoute à la fois dans la bibliothèque musicale et dans la section fichiers simultanément.
 - **Supprimer la liste** — supprimer toute la liste des chansons favorites.
-- **Exporter la liste des chansons** — comme pour les Récents, exporter les favoris en M3U, CSV ou TXT.
+- **Exporter la liste** — comme pour les Récents, exporter les favoris en M3U, CSV ou TXT.
 
-### Supprimer la bibliothèque musicale
+### Supprimer la bibliothèque
 
 Effacer la base de données de la bibliothèque musicale. Vos fichiers musicaux dans le stockage restent intacts.
 
@@ -229,11 +226,11 @@ Activez l'écran du code d'accès pour protéger les données de votre applicati
 
 La section Gestionnaire de fichiers contrôle la façon dont les fichiers sont transférés, stockés et prévisualisés.
 
-### Transferts de fichiers
+### Type de réseau pour les transferts de fichiers
 
 Choisissez votre préférence réseau pour le téléchargement de fichiers sur votre appareil.
 
-### Nombre maximum de tâches parallèles
+### Limite de transfert de fichiers en parallèle
 
 Définissez le nombre de fils de téléchargement parallèles. Un nombre plus élevé accélère les téléchargements mais utilise plus de batterie.
 
@@ -251,13 +248,13 @@ Choisissez le répertoire de téléchargements par défaut, ou faites en sorte q
 
 ### Dossiers hors ligne synchronisés
 
-Gérez la synchronisation hors ligne pour les dossiers sélectionnés. Pour activer la synchronisation hors ligne, appuyez sur le bouton à trois points à côté d'un dossier et sélectionnez **Mode hors ligne disponible**. Les nouveaux fichiers ajoutés au dossier cloud sont téléchargés automatiquement sur votre appareil. En savoir plus sur les modes hors ligne [ici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Gérez la synchronisation hors ligne pour les dossiers sélectionnés. Pour activer la synchronisation hors ligne, appuyez sur le bouton à trois points à côté d'un dossier et sélectionnez **Activer le mode hors ligne**. Les nouveaux fichiers ajoutés au dossier cloud sont téléchargés automatiquement sur votre appareil. En savoir plus sur les modes hors ligne [ici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalle de temps
+### Intervalle de synchronisation des dossiers hors ligne
 
 Choisissez la fréquence de synchronisation des dossiers hors ligne. **Immédiatement** déclenche une synchronisation à chaque ouverture de l'application.
 
-### Afficher les noms de fichiers complets
+### Afficher toutes les extensions de nom de fichier
 
 Afficher les noms de fichiers complets, y compris les extensions, dans le gestionnaire de fichiers.
 
@@ -265,15 +262,15 @@ Afficher les noms de fichiers complets, y compris les extensions, dans le gestio
 
 Désactivez la modification des fichiers en ligne pour passer en mode lecture seule pour les services cloud connectés et éviter les suppressions accidentelles. Cette action supprime les opérations de modification de fichiers de l'interface utilisateur.
 
-### Copier les fichiers à l'ouverture
+### Lors de l’ouverture de fichiers externes dans cette application
 
 Spécifiez comment l'application gère les fichiers importés depuis d'autres applications.
 
-### Miniatures pour les fichiers
+### Stockage des miniatures
 
 Gérez et supprimez les miniatures de fichiers générées pour libérer de l'espace de stockage.
 
-### Supprimer les fichiers temporaires
+### Fichiers temporaires
 
 Videz le dossier de cache de l'application pour récupérer de l'espace de stockage.
 
@@ -289,11 +286,11 @@ Choisissez la méthode de mise à l'échelle utilisée lorsqu'une pochette est e
 
 Lorsque cette option est activée, l'application met automatiquement à jour les métadonnées d'un fichier sur le serveur cloud après que vous ayez terminé de le modifier.
 
-### Supprimer le fichier après modification en ligne
+### Modifier des fichiers en ligne
 
-Choisissez si l'application doit supprimer la copie téléchargée après avoir terminé la modification d'un fichier en ligne sur un serveur cloud.
+Choisissez si l'application doit supprimer la copie téléchargée après avoir terminé la modification d'un fichier en ligne sur un serveur cloud : **Toujours supprimer le fichier téléchargé** ou **Ne pas supprimer le fichier téléchargé**.
 
-### Boutons de l'écran principal
+### Boutons sur l'écran principal
 
 Choisissez quels boutons sont visibles sur l'écran principal de l'éditeur de balises audio.
 
@@ -313,21 +310,17 @@ Modifiez les paramètres CarPlay ici. Ce menu est également disponible dans l'i
 
 Configurez les options de tri pour tous les écrans CarPlay.
 
-### Limite de chargement du contenu
+### Éléments par page
 
 Choisissez si l'application utilise la pagination sur l'écran CarPlay. La pagination maintient les menus réactifs sur les grandes bibliothèques.
 
-### Couleur de dégradé des icônes de menu
+### Palette de couleurs
 
 Sélectionnez le schéma de couleurs pour l'écran d'accueil CarPlay.
 
 ### Afficher les images
 
 Désactivez les images sur l'écran CarPlay pour optimiser la vitesse de chargement et réduire l'utilisation de la mémoire sur les grandes bibliothèques.
-
-### Mettre en pause la lecture à la connexion
-
-Activez cette option pour éviter un son soudain et fort lorsque vous connectez votre appareil à CarPlay.
 
 ## Wi-Fi Drive
 
@@ -337,13 +330,9 @@ Activez **Wi-Fi Drive** pour transférer des fichiers depuis un ordinateur vers 
 
 Personnalisez l'interface utilisateur selon vos préférences.
 
-### Icône de l'application
-
-Choisissez une icône d'application alternative pour votre écran d'accueil (Premium).
-
 ### Schéma de couleurs
 
-Choisissez le thème de l'interface utilisateur et activez le mode sombre. Lorsque **Par défaut** est sélectionné, l'application suit les paramètres d'apparence à l'échelle de l'appareil.
+Choisissez le thème de l'interface utilisateur et activez le mode sombre. Lorsque **Automatique** est sélectionné, l'application suit les paramètres d'apparence à l'échelle de l'appareil.
 
 ### Style d'arrière-plan
 
@@ -353,7 +342,7 @@ Modifiez le style d'arrière-plan de l'application. Actuellement, la seule optio
 
 Ajustez la façon dont les éléments sont affichés dans les listes. Utile sur les petits écrans — vous pouvez laisser l'application ajuster automatiquement la hauteur des lignes en fonction du contenu, ou afficher des icônes plus petites dans les cellules de liste pour donner plus d'espace au texte.
 
-### Limite de chargement du contenu
+### Éléments par page
 
 Par défaut, l'application utilise la pagination pour accélérer le chargement du contenu. Vous pouvez désactiver la pagination pour tout charger en une seule fois.
 
@@ -361,13 +350,13 @@ Par défaut, l'application utilise la pagination pour accélérer le chargement 
 
 Modifier le style de présentation de la section **Fichiers locaux**.
 
-### Style de l'écran Bibliothèque musicale
+### Style de l’écran Bibliothèque
 
-Personnaliser l'apparence de l'écran **Bibliothèque musicale**.
+Personnaliser l'apparence de l'écran **Bibliothèque**. Cette option se trouve dans **Paramètres → Bibliothèque → Personnalisation**.
 
-### Style de l'écran Audio Player
+### Style de l'écran du lecteur audio
 
-Configurer l'apparence de l'écran **Audio Player**.
+Configurer l'apparence de l'écran **Lecteur audio**. Cette option se trouve dans **Paramètres → Lecteur audio → Personnalisation**.
 
 ### Style du menu contextuel
 
@@ -375,9 +364,13 @@ Choisissez le style du menu contextuel affiché lorsque vous appuyez sur le bout
 
 ## Fenêtre
 
-Disponible sur Mac et Catalyst. Configurez les préférences liées à la fenêtre, telles que la taille par défaut et le comportement au lancement.
+Configurez les préférences liées à la fenêtre.
 
-## Écran
+### Nouvelle fenêtre
+
+Ouvrez une fenêtre supplémentaire de l'application pour travailler dans plusieurs vues côte à côte (disponible sur les appareils qui prennent en charge plusieurs fenêtres).
+
+### Empêcher le verrouillage de l’écran
 
 Choisissez si l'écran doit rester actif pendant que vous utilisez l'application. Utile lors de l'analyse de grandes bibliothèques ou de travaux d'édition de balises prolongés.
 
@@ -394,7 +387,7 @@ Modifiez la langue de l'application et remplacez le paramètre système par déf
 Utilisez cette fonctionnalité pour sauvegarder toutes les données de votre application ou les migrer vers un autre appareil. Vous pouvez choisir ce qui est inclus :
 
 - **Base de données** — toutes vos pistes dans la bibliothèque musicale, y compris les listes de lecture. Les pistes hors ligne ne sont pas incluses pour que la taille du fichier de sauvegarde reste gérable.
-- **Pochettes d'album** — toutes vos pochettes d'album mises en cache.
+- **Couvertures d'album** — toutes vos pochettes d'album mises en cache.
 - **Paramètres** — tous les paramètres de votre application.
 
 Appuyez sur **Sauvegarder les données de l'application** pour démarrer la sauvegarde. Les données de l'application sont écrites dans un seul fichier que vous pouvez utiliser ultérieurement pour restaurer l'état de l'application sur un nouvel appareil ou après avoir réinstallé l'application.
@@ -403,7 +396,7 @@ Pour restaurer les données de l'application sur un nouvel appareil, déplacez l
 
 Instructions détaillées étape par étape : [Comment transférer votre bibliothèque musicale entre appareils : guide étape par étape](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Aide
+## Guide de l'utilisateur
 
 Accédez au guide de l'application pour obtenir de l'aide et des conseils sur l'utilisation efficace de l'application.
 
@@ -419,7 +412,7 @@ Vous avez des commentaires ou besoin d'aide ? Envoyez vos commentaires directeme
 
 Partagez l'application avec vos amis pour faire connaître l'application.
 
-## Découvrir d'autres applications
+## Obtenir plus d'applications
 
 Explorez d'autres applications d'Everappz.
 

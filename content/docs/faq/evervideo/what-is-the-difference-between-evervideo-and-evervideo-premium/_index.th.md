@@ -40,14 +40,6 @@ Evervideo มีทั้งเวอร์ชันฟรีที่มีข�
   {{< ls-card title="" subtitle="หน้าจอ: คุณกำลังใช้พรีเมียม" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## ลองพรีเมียมฟรี
-
-นอกจากนี้ ยังมีโอกาสช่วงเวลาจำกัด "**ลองพรีเมียมฟรี**" คุณสามารถเข้าถึงฟีเจอร์นี้ผ่านเมนู "ลองพรีเมียมฟรี" เพียงแค่ดูโฆษณาหรือบอกเพื่อนเกี่ยวกับแอป คุณสามารถปลดล็อกเวอร์ชันพรีเมียมได้ฟรีในช่วงโปรโมชันนี้ สิ่งนี้ให้โอกาสคุณได้สัมผัสฟีเจอร์พรีเมียมโดยไม่มีข้อผูกมัดทางการเงิน
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="หน้าจอ: ลองพรีเมียมฟรี" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo ฟรี
 
 - แสดงโฆษณาที่อาจขัดจังหวะประสบการณ์การดูของคุณ

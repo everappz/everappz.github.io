@@ -8,11 +8,11 @@ readingTime: 12
 ---
 
 
-Fliken **Inställningar** grupperar allt i tre huvudområden - **Delning**, **Nätverk** och **Filhanterare** - plus Premium, feedback och juridiska länkar. Den här sidan förklarar varje inställning och dess standardvärde.
+Fliken **Inställningar** grupperar allt i fem områden - **Delning**, **Nätverk**, **Filhanterare**, **Visare** och **Utseende** - plus Premium, meddelanden, hjälp, feedback och juridiska länkar. Den här sidan förklarar inställningarna för Delning, Nätverk och Filhanterare i detalj; **Visare** väljer vilken visare som öppnar PDF-, Word-, kalkylblads-, presentations- och OpenDocument-filer, och **Utseende** ställer in ljust/mörkt läge och accentfärg. Den här sidan förklarar varje inställning och dess standardvärde.
 
 ## Premium
 
-Högst upp i Inställningar ser du din Premium-status, eller en knapp för att **Lås upp alla funktioner**. Everdisk är gratis att använda med några begränsningar; ett engångsköp av **Premium Lifetime** tar bort dem. Se [Premium Lifetime](#premium-lifetime) längst ner på den här sidan.
+Högst upp i Inställningar ser du din Premium-status, eller knappen **Uppgradera till Premium**. Everdisk är gratis att använda med några begränsningar; ett engångsköp av **Premium Lifetime** tar bort dem. Se [Premium Lifetime](#premium-lifetime) längst ner på den här sidan.
 
 ## Delningsinställningar
 
@@ -26,7 +26,7 @@ Högst upp i Inställningar ser du din Premium-status, eller en knapp för att *
 
 - **Enhetsnamn** - namnet andra enheter ser för dig i nätverket. Tryck för att redigera. *(Premium.)*
 - **Enhetsavatar** - ikonen och bakgrundsfärgen för din enhet. Du kan välja en ikon, en bakgrundsgradient eller **välja en avatar från Foton**. *(Premium.)*
-- **Generera nytt namn och ny avatar** och **Generera ny avatar** - få ett nytt slumpmässigt namn och/eller en ny avatar. *(Gratis.)*
+- **Skapa nytt namn och avatar** och **Skapa ny avatar** - få ett nytt slumpmässigt namn och/eller en ny avatar. *(Gratis.)*
 
 ### Åtkomst
 
@@ -43,8 +43,8 @@ Slå på eller av varje server. Alla fem är på som standard, och var och en ha
 - **TV och mediacenter** (DLNA)
 - **Webbläsare** (HTTP)
 - **Dator** (WebDAV)
-- **Dator (avancerat)** (SMB) - en nätverksdisk för Mac, Windows och Linux; på en Mac dyker den upp av sig själv i Finders sidofält. Den enda anslutningen som kan krypteras.
 - **Andra appar och enheter** (FTP)
+- **Dator (avancerat)** (SMB) - en nätverksdisk för Mac, Windows och Linux; på en Mac dyker den upp av sig själv i Finders sidofält. Den enda anslutningen som kan krypteras.
 
 ### Foton
 
@@ -71,36 +71,38 @@ Samma princip som Foton: Original är snabbast och konvertering är Premium. Sä
 ### DLNA-miniatyrer
 
 - **Visa miniatyrer** - publicera förhandsvisningsbilder för TV-apparater. På som standard (gratis).
-- Välj vilka storlekar som ska publiceras: **Liten (160px)**, **Medel (640px)**, **Stor (1024px)**, **Extra stor (4096px)**.
+- Välj vilka storlekar som ska publiceras: **Liten (160 px)**, **Medel (640 px)**, **Stor (1024 px)**, **Extra stor (4096 px)**.
 
 ## Nätverksinställningar
 
 - **Filöverföringar** - använd endast **Wi-Fi**, eller **Wi-Fi och mobildata**, för nedladdningar och uppladdningar. Standard Wi-Fi.
 - **Gräns för parallella överföringar** - hur många överföringar som körs samtidigt. Standard 5.
-- **Bakgrundsöverföringar** - håll överföringar igång medan du använder andra skärmar. På som standard.
+- **Överföringar i bakgrunden** - håll överföringar igång medan du använder andra skärmar. På som standard.
 - **Miniatyrer för filer** - om miniatyrer för filer på andra enheter ska hämtas endast över Wi-Fi eller även mobildata. Standard Wi-Fi.
 
 ## Filhanterarinställningar
 
-- **Ta bort filer permanent** - ta bort omedelbart utan papperskorg. Av som standard. Se [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access).
-- **Återställ alla notismeddelanden** - ta tillbaka tipsbannrarna du har stängt.
+- **Radera filer permanent** - ta bort omedelbart utan papperskorg. Av som standard. Se [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access).
 - **Miniatyrcache** - se hur mycket utrymme cachade miniatyrer använder, och **Rensa miniatyrcache**.
+
+## Meddelanden
+
+- **Återställ alla meddelanden** - ta tillbaka tipsbannrarna du har stängt. Du hittar det på huvudskärmen i Inställningar, under **Meddelanden**.
 
 ## Feedback och juridik
 
-Längst ner kan du **Betygsätt den här appen**, **Skicka feedback**, **Skaffa fler appar** och öppna **Användarvillkor** och **Integritetspolicy**.
+Längst ner kan du **Betygsätt appen**, **Skicka feedback**, **Fler appar** och öppna **Villkor** och **Integritetspolicy**.
 
 ## Premium Lifetime
 
 Everdisk är gratis att använda. Ett enda köp av **Premium Lifetime** - en engångsbetalning, inte en prenumeration - låser upp:
 
 - **Obegränsat antal mappar** - dela fler än 5 mappar.
-- **Obegränsat antal anslutningar** - spara fler än 10 servrar på fliken Enheter.
+- **Obegränsade anslutningar** - spara fler än 10 servrar på fliken Enheter.
 - **Foto- och videokonvertering** - dela i vilken kvalitet som helst utöver Original.
-- **SMB-kryptering** - skydda SMB-överföringar med SMB3-kryptering (AES).
-- **Anpassade portar** - ange dina egna portar för HTTP, WebDAV, SMB och FTP.
-- **Automatisk start av delning** - starta delning automatiskt när du öppnar appen.
-- **Enhetsanpassning** - ett eget enhetsnamn, en egen avatarikon, bakgrundsgradient eller fotoavatar.
+- **Avancerad serverkonfiguration** - ange dina egna portar för HTTP, WebDAV, SMB och FTP, och kräv SMB3-kryptering (AES) för SMB-överföringar.
+- **Starta delning automatiskt** - starta delning automatiskt när du öppnar appen.
+- **Anpassning av enhet** - ett eget enhetsnamn, en egen avatarikon, bakgrundsgradient eller fotoavatar.
 
 Premium är knutet till ditt Apple ID. Använd **Återställ köp** för att låsa upp det på dina andra enheter som är inloggade med samma Apple ID.
 

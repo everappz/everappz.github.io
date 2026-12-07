@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Respuesta corta:** tanto [Evermusic](/products/evermusic) como [Flacbox](/products/flacbox) tienen un **visualizador de música** a pantalla completa que pinta visuales coloridos en movimiento al ritmo de tu música. Ábrelo desde el reproductor **Reproduciendo ahora** (**⋯ Más acciones > Visualización**) o desde **Ajustes > Visualización**, luego elige un preset o **Auto** y toca **Iniciar visualización**. En la pantalla del visualizador, toca una vez para mostrar u ocultar los controles y usa las flechas **Anterior** y **Siguiente** para cambiar el aspecto. Utiliza el conocido motor **Milkdrop (projectM)** con **500 presets**, se renderiza con **OpenGL** y funciona en **iPhone, iPad y Mac**. Los pasos son los mismos en ambas apps. Los pasos completos están más abajo.
+**Respuesta corta:** tanto [Evermusic](/products/evermusic) como [Flacbox](/products/flacbox) tienen un **visualizador de música** a pantalla completa que pinta visuales coloridos en movimiento al ritmo de tu música. Ábrelo desde el reproductor **Reproduciendo ahora** (**⋯ Más acciones > Visualización**) o desde **Ajustes > Visualización**, luego elige un preset o **Automático** y toca **Iniciar visualización**. En la pantalla del visualizador, toca una vez para mostrar u ocultar los controles y usa las flechas **Anterior** y **Siguiente** para cambiar el aspecto. Utiliza el conocido motor **Milkdrop (projectM)** con **500 presets**, se renderiza con **OpenGL** y funciona en **iPhone, iPad y Mac**. Los pasos son los mismos en ambas apps. Los pasos completos están más abajo.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Visualizador de música: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,7 +42,7 @@ De cualquier forma, llegas al **selector de presets**.
 
 El selector de presets es una lista sencilla donde eliges cómo comienza el visualizador:
 
-- **Auto** está en la parte superior de la lista. Elígelo para que la app vaya alternando los presets por su cuenta, cambiando a uno nuevo cada **30 segundos** con un suave **fundido cruzado**. Esta es la forma más fácil de disfrutar del espectáculo sin tocar nada.
+- **Automático** está en la parte superior de la lista. Elígelo para que la app vaya alternando los presets por su cuenta, cambiando a uno nuevo cada **30 segundos** con un suave **fundido cruzado**. Esta es la forma más fácil de disfrutar del espectáculo sin tocar nada.
 - **Cualquier preset con nombre** (la lista está ordenada por nombre) inicia el visualizador con ese aspecto exacto. El último preset que usaste se recuerda y se resalta, así que es fácil encontrarlo de nuevo.
 
 Una vez que hayas hecho tu elección, toca **Iniciar visualización** y comienza el espectáculo a pantalla completa. Como lo expresa la app: *«Selecciona un preset para empezar con él, o usa el modo Auto que alterna los presets, cambiando cada 30 segundos con un suave fundido cruzado.»*
@@ -64,7 +64,7 @@ La pantalla también **permanece encendida** mientras el visualizador está acti
 Tienes dos formas sencillas de cambiar el aspecto:
 
 1. **A mano.** Toca la pantalla para mostrar los controles, luego usa las flechas **Anterior** y **Siguiente** para desplazarte por los presets de uno en uno. El título y el contador de la parte superior se actualizan a medida que avanzas, y la app recuerda el último preset en el que te detuviste para la próxima vez.
-2. **Automáticamente.** Inicia el visualizador en modo **Auto** (desde el selector de presets). La app entonces alterna los presets por ti, cambiando cada **30 segundos** con un suave fundido cruzado, de modo que el espectáculo sigue cambiando por su cuenta.
+2. **Automáticamente.** Inicia el visualizador en modo **Automático** (desde el selector de presets). La app entonces alterna los presets por ti, cambiando cada **30 segundos** con un suave fundido cruzado, de modo que el espectáculo sigue cambiando por su cuenta.
 
 ## iPhone, iPad y Mac
 
@@ -78,7 +78,7 @@ De cualquier forma, los visuales reaccionan al audio exacto que estás reproduci
 ## Consejos
 
 - **Toca una vez para ocultar los controles** y obtener una imagen limpia a pantalla completa, luego toca de nuevo para recuperarlos.
-- **Prueba el modo Auto** la primera vez, luego cambia a elegir los presets a mano una vez que encuentres estilos que te gusten.
+- **Prueba el modo Automático** la primera vez, luego cambia a elegir los presets a mano una vez que encuentres estilos que te gusten.
 - **El contador (como 429 / 500)** te ayuda a recordar tus favoritos, así puedes volver a un preset que hayas disfrutado.
 - **Mantén la reproducción activa.** Los visuales siguen la música, así que cuanto más dinámica sea la pista, más se moverá la escena.
 - **En Mac**, cambia el tamaño de la ventana del visualizador para ajustarla a tu pantalla o a una segunda pantalla.

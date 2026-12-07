@@ -39,7 +39,7 @@ Flacbox ima pametno međuspremnivanje za glatko streamanje i ugrađeni upravitel
 
 ### Automatski organizirana glazbena biblioteka
 
-Kada uvozite audio pjesme, Flacbox skenira njihove metapodatke i organizira ih u čistu glazbenu biblioteku — grupirane po Pjesmama, Nepuštenim pjesmama, Albumima, Izvođačima albuma, Izvođačima, Žanrovima i Skladateljima. Koristite ugrađenu pretragu za pronalaženje bilo čega za nekoliko sekundi, filtrirajte prema izvoru (online cloud / offline / uređaj) i birajte između Plain / Grupirani / Tabbed izgleda biblioteke. Za biblioteke s mješovitim kompilacijama 'raznih izvođača', Flacbox pruža namjenske prikaze Svi albumi / Ekskluzivni albumi / Solo albumi.
+Kada uvozite audio pjesme, Flacbox skenira njihove metapodatke i organizira ih u čistu glazbenu biblioteku — grupirane po Pjesmama, Nepuštenim pjesmama, Albumima, Izvođačima albuma, Izvođačima, Žanrovima i Skladateljima. Koristite ugrađenu pretragu za pronalaženje bilo čega za nekoliko sekundi, filtrirajte prema izvoru (online cloud / offline / uređaj) i birajte između Plain / Tabbed izgleda biblioteke. Za biblioteke s mješovitim kompilacijama 'raznih izvođača', Flacbox pruža namjenske prikaze Svi albumi / Ekskluzivni albumi / Solo albumi.
 
 ### Popravite metapodatke i označite glazbu
 
@@ -73,11 +73,11 @@ Ovaj vodič provodi vas kroz svaki dio Flacboxa na iPhoneu, iPadu i Macu — od 
 
 {{< ls-card icon="map" link="/docs/guide/flacbox/flacbox-guide-navigation" title="Navigacija" subtitle="Traka kartica na iPhoneu, lijevi izbornik na iPadu i Macu, mini player, widgeti, CarPlay." >}}
 
-{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="Povezivanja" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
+{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="Veze" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Glazbena biblioteka" subtitle="Pjesme, albumi, izvođači, žanrovi, skladatelji — sinkronizacija, pretraga, uređivanje metapodataka." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Popisi pjesama" subtitle="Izgradite, uvezite M3U / M3U8 / CUE, promijenite redoslijed i izvezite u M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Popisi za reprodukciju" subtitle="Izgradite, uvezite M3U / M3U8 / CUE, promijenite redoslijed i izvezite u M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Lokalne datoteke" subtitle="Offline glazba, USB diskovi, Wi-Fi Drive, upravitelj datoteka, offline mape." >}}
 

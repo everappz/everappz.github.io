@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Pelajari cara menggunakan Evervideo — pemutar video cloud all-in-one untuk iPhone, iPad, dan Mac. Streaming dan unduh video dari iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, dan S3 — ditambah Plex, Jellyfin, Emby, Subsonic, dan Navidrome. Picture-in-Picture, subtitle primer dan sekunder, equalizer audio dan video, stream kamera IP RTSP, Chromecast, AirPlay 2, dekoding hardware H.264 / HEVC, integrasi perpustakaan Foto dan Apple Music, serta pemutar kompak yang selalu aktif di layar.'
+description: 'Pelajari cara menggunakan Evervideo — pemutar video cloud all-in-one untuk iPhone, iPad, dan Mac. Streaming dan unduh video dari iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, dan S3 — ditambah Plex, Jellyfin, Emby, Subsonic, dan Navidrome. Gambar-dalam-Gambar, subtitle tertanam dan eksternal, equalizer audio dan video, stream kamera IP RTSP, Chromecast, AirPlay 2, dekoding hardware H.264 / HEVC, integrasi perpustakaan Foto dan Apple Music, serta pemutar kompak yang selalu aktif di layar.'
 keywords: [
   "panduan Evervideo", "cara menggunakan Evervideo", "pemutar video cloud iPhone", "pemutar video Mac",
   "pemutar MKV iOS", "pemutar video FFmpeg", "pemutar video HEVC iPhone",
   "video Picture-in-Picture iPhone", "pemutar video PiP iPad",
   "pemutar RTSP iPhone", "penampil kamera IP", "pemutar video DLNA",
   "klien Plex iPhone", "klien Jellyfin iOS", "klien Emby iPad",
-  "pemutar subtitle iOS", "subtitle SRT VTT ASS", "subtitle sekunder iPhone",
+  "pemutar subtitle iOS", "subtitle SRT VTT ASS",
   "equalizer video iOS", "equalizer audio pemutar video", "DAC eksternal video",
   "streaming video dari Google Drive", "streaming video dari Dropbox",
   "streaming video dari OneDrive", "streaming video dari iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "panduan", "pemutar video", "PiP", "subtitle", "RTSP", "clou
 
 Evervideo adalah pemutar media cloud berfitur lengkap untuk iPhone, iPad, dan Mac yang mengubah akun penyimpanan cloud, NAS, atau server media apa pun menjadi perpustakaan media pribadi Anda, tanpa perlu mengunggah ulang apa pun sambil tetap menjaga kendali penuh atas file Anda.
 
-Dibangun di atas mesin pemutar berbasis FFmpeg kustom dengan dekoding H.264 dan HEVC yang dipercepat perangkat keras, Evervideo memutar hampir semua kontainer dan codec modern — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, dan berbagai format FFmpeg lainnya — dengan kualitas penuh, dengan buffering cerdas untuk streaming yang mulus melalui Wi-Fi atau seluler. Picture-in-Picture menjaga video Anda di atas setiap aplikasi lain, pemutar kompak yang selalu terlihat memungkinkan Anda terus menonton sambil menjelajahi perpustakaan, serta Chromecast dan AirPlay 2 mengirimkan pemutaran ke TV, HomePod, atau speaker hanya dengan satu ketuk.
+Dibangun di atas mesin pemutar berbasis FFmpeg kustom dengan dekoding H.264 dan HEVC yang dipercepat perangkat keras, Evervideo memutar hampir semua kontainer dan codec modern — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS, dan berbagai format FFmpeg lainnya — dengan kualitas penuh, dengan buffering cerdas untuk streaming yang mulus melalui Wi-Fi atau seluler. Gambar-dalam-Gambar menjaga video Anda di atas setiap aplikasi lain, pemutar kompak yang selalu terlihat memungkinkan Anda terus menonton sambil menjelajahi perpustakaan, serta Chromecast dan AirPlay 2 mengirimkan pemutaran ke TV, HomePod, atau speaker hanya dengan satu ketuk.
 
 Evervideo terhubung ke daftar sumber yang sangat luas, semuanya dari satu aplikasi:
 
@@ -49,7 +49,7 @@ Anda dapat memilih trek video (rip Blu-ray multi-stream), trek audio (trek komen
 - **Pemilihan trek subtitle** sempurna untuk belajar bahasa.
 - **File subtitle eksternal** (`.srt`, `.vtt`, `.ass`, `.ssa`) dimuat dari mana saja di perangkat Anda atau dari cloud.
 - **libass** untuk rendering ASS / SSA yang sepenuhnya bergaya.
-- **Pemilihan font per trek dan global** untuk subtitle.
+- Pemilihan **Ukuran font subtitle**.
 - **Pemilihan trek audio** — pilih dubbing, komentar, atau trek sutradara.
 - **Pemilihan trek video** untuk file multi-sudut atau multi-versi.
 
@@ -57,9 +57,9 @@ Anda dapat memilih trek video (rip Blu-ray multi-stream), trek audio (trek komen
 
 Dua equalizer berdampingan: equalizer audio untuk menyetel bass dan treble (dengan impor / ekspor preset kustom), dan equalizer video untuk mengatur kecerahan, kontras, saturasi, dan rona (juga dengan impor / ekspor). Kedua mesin juga menyediakan kontrol audiofil: laju sampel output audio, jumlah saluran, durasi buffer IO, dan mode campuran — untuk pengguna dengan DAC eksternal dan receiver home theater.
 
-### Cast, AirPlay, dan Picture-in-Picture
+### Cast, AirPlay, dan Gambar-dalam-Gambar
 
-- **Picture-in-Picture (PiP):** terus menonton sambil menggunakan aplikasi lain.
+- **Gambar-dalam-Gambar (PiP):** terus menonton sambil menggunakan aplikasi lain.
 - **AirPlay 2:** kirim video ke Apple TV, HomePod, atau speaker / TV AirPlay 2 mana pun.
 - **Google Chromecast:** cast langsung ke Chromecast atau TV berkemampuan Cast.
 - **Pemutar kompak:** pemutar mini persisten di atas setiap layar sehingga Anda dapat menjelajahi perpustakaan tanpa kehilangan video.
@@ -70,7 +70,7 @@ Evervideo menggunakan SDK resmi dan login berbasis OAuth dari setiap penyedia cl
 
 ### Memulai dengan Evervideo
 
-Panduan ini memandu Anda melalui setiap bagian Evervideo di iPhone, iPad, dan Mac — mulai dari menghubungkan layanan cloud, menjelajahi perpustakaan, mengunduh dan mentransfer file, mengelola daftar putar, hingga menyempurnakan pemutar media, equalizer, subtitle, dan Picture-in-Picture. Gunakan kartu di bawah ini untuk langsung menuju bagian yang Anda butuhkan.<br><br>
+Panduan ini memandu Anda melalui setiap bagian Evervideo di iPhone, iPad, dan Mac — mulai dari menghubungkan layanan cloud, menjelajahi perpustakaan, mengunduh dan mentransfer file, mengelola daftar putar, hingga menyempurnakan pemutar media, equalizer, subtitle, dan Gambar-dalam-Gambar. Gunakan kartu di bawah ini untuk langsung menuju bagian yang Anda butuhkan.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Panduan ini memandu Anda melalui setiap bagian Evervideo di iPhone, iPad, dan Ma
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Daftar Putar" subtitle="Buat daftar putar dari cloud, lokal, Foto, atau perpustakaan Music, impor M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Pemutar Media" subtitle="Picture-in-Picture, trek audio dan video, subtitle, equalizer audio dan video, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Pemutar Media" subtitle="Gambar-dalam-Gambar, trek audio dan video, subtitle, equalizer audio dan video, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Pengaturan" subtitle="Mesin audio, dekoder video, subtitle, perpustakaan, manajer file, widget, personalisasi, bahasa, pencadangan." >}}
 

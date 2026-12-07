@@ -15,8 +15,8 @@ readingTime: 14
 På denne skærm kan du få adgang til programindstillingerne og opgradere det til Premium-versionen. Indstillingsroden er grupperet i følgende sektioner:
 
 - **Køb og opdateringer** — opgrader til Premium, gendan køb, se softwareopdatering / "Hvad er nyt"
-- **App-præferencer** — adgangskode, filhåndtering, lydtagseditor, Wi-Fi Drive, personalisering, vinduesindstillinger (iPad/Mac), sprog
-- **Feedback og mere** — bedøm appen, send feedback, fortæl en ven, abonner, opdag flere apps
+- **App-præferencer** — lydtagseditor, filhåndtering, Wi-Fi Drive, kode, personalisering, vindue (iPad/Mac), sprog
+- **Feedback og mere** — bedøm appen, send feedback, del denne app, nyheder og opdateringer, få flere apps
 - **Hjælp** — Hjælpecenter, Brugervejledning, Vejledning, FAQ
 - **Juridisk og privatliv** — Vilkår, Privatlivspolitik, Juridiske meddelelser, Analyse og dataindsamling
 
@@ -42,10 +42,6 @@ Du kan også prøve at trykke på knappen "Gendan køb" i appindstillingerne. In
 
 For at gendanne dit køb på den nye enhed skal du blot bruge menuen **Køb -> Gendan køb**. Du vil se en liste over dine køb. Hvis du ikke kan se alle dine køb, skal du kontrollere, om enheden er forbundet til den samme iTunes-konto, der blev brugt til at foretage køb, og sørge for, at iCloud er aktiveret.
 
-## Prøv Premium gratis 
-
-Du kan opgradere til Premium-versionen gratis, men kun i en begrænset periode, ved hjælp af denne menu. Se blot en reklame, eller fortæl dine venner om denne app for at få Premium-versionen gratis.
-
 ## Køb 
 
 Du kan gendanne tidligere køb fra denne menu. Hvis du støder på aktiveringsfejl, kan du prøve at aktivere indstillingen "Gendan køb ved appstart".
@@ -66,7 +62,7 @@ Filhåndteringen understøtter adgang til tilsluttede cloudlagringskonti og tilb
   {{< ls-card title="" subtitle="Evertag Indstillinger Filhåndteringsskærm" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Filoverførsler
+### Netværkstype til filoverførsler
 
 Vælg din netværkspræference, når du downloader filer til din enhed — kun Wi-Fi eller Wi-Fi og mobildata.
 
@@ -86,17 +82,25 @@ Du kan aktivere downloads, selv når appen kører i baggrunden. Vær opmærksom 
 
 Definer din standardmappe til downloads, eller vælg at blive bedt om at vælge, hvor filer skal gemmes, hver gang.
 
-### Vis fulde filnavne
+### Vis alle filtypenavne
 
 Aktivér denne mulighed, hvis du har brug for at se komplette filnavne, herunder udvidelser, i filhåndteringen.
 
-### Miniaturebilleder til filer
+### Netværkstype for filminiaturer
 
-Vælg, om miniaturebilleder til filer i cloudlager indlæses (og om mobildata er tilladt), åbn cache-mappen, eller slet cachelagrede miniaturebilleder for at frigøre lagerplads.
+Vælg, om miniaturebilleder til filer i cloudlager kun indlæses over Wi-Fi eller også over mobildata.
 
-### Slet midlertidige filer
+### Miniaturecache
 
-Ryd programmets cache-mappe for at genvinde lagerplads.
+Tryk på **Vis i mappe** for at åbne mappen, hvor cachelagrede miniaturebilleder gemmes.
+
+### Lagring af miniaturebilleder
+
+Tryk på **Slet alle** for at slette cachelagrede miniaturebilleder og frigøre lagerplads.
+
+### Midlertidige filer
+
+Tryk på **Slet alle** for at rydde programmets cache-mappe og genvinde lagerplads.
 
 ## Lydtagseditor
 
@@ -123,13 +127,13 @@ Kontrollér, hvordan appen opdaterer metadata for lydfiler gemt på en tilslutte
 
 Beslut, om den lokalt downloadede kopi af en cloudfil slettes automatisk, efter du er færdig med at redigere, eller om den beholdes på din enhed til offlineadgang.
 
-### Hovedskærmsknapper
+### Knapper på hovedskærmen
 
-Vælg, hvilke handlinger der vises på tagredaktørens hovedskærm — Automatisk søgning efter lydtags, Manuel søgning efter lydtags, Søg albumomslag, Gem albumomslag, Normaliser kodning, Slet lydtags — og om **Vis udvidede tags** og **Rediger filer samtidigt** altid er slået til som standard.
+Vælg, hvilke handlinger der vises på tagredaktørens hovedskærm — Automatisk søgning efter lydtags, Manuel søgning af lydtags, Søg efter albumcover, Gem albumomslag, Normaliser kodning, Slet lydtags — og om **Vis udvidede tags** og **Rediger filer samtidigt** altid er slået til som standard.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-I denne sektion kan du aktivere WiFi Drive-funktionen, der giver dig mulighed for at overføre filer fra din computer til denne enhed ved hjælp af en skrivebordswebbrowser. Vi har detaljerede instruktioner til, hvordan du bruger WiFi Drive [her](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+I denne sektion kan du aktivere Wi-Fi Drive-funktionen, der giver dig mulighed for at overføre filer fra din computer til denne enhed ved hjælp af en skrivebordswebbrowser. Vi har detaljerede instruktioner til, hvordan du bruger Wi-Fi Drive [her](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalisering
 
@@ -139,10 +143,6 @@ I denne sektion kan du tilpasse brugergrænsefladeindstillingerne efter dine pr�
   {{< ls-card title="" subtitle="Evertag Indstillinger Personaliseringsskærm" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Programikon
-
-Vælg et alternativt Hjem-skærm / Dock-ikon til appen, eller behold standarden. Nogle alternative ikoner er en del af Premium-personaliseringsfunktionerne.
-
 ### Farveskema
 
 Tilpas brugergrænseflademotivet, og aktivér mørk tilstand her. Når standardindstillingen er valgt, tilpasser programmet sit farveskema baseret på din enheds udseendeindstillinger.
@@ -151,23 +151,11 @@ Tilpas brugergrænseflademotivet, og aktivér mørk tilstand her. Når standardi
 
 Tilpas, hvordan elementer på listen vises, hvilket er særligt nyttigt for enheder med mindre skærme. Du kan vælge, om appen automatisk skal justere højden baseret på indholdet eller vise mindre ikoner i listeceller for at give mere plads til tekst.
 
-### Grænse for indlæsning af indhold
-
-Indstil det maksimale antal elementer, appen indlæser pr. side i en mappe (100, 500, 1000, 5000 eller ingen grænse). Paginering holder mappeindlæsning hurtig; deaktiver grænsen, hvis du foretrækker at indlæse alt på én gang.
-
-### Hovedmenustil (iPad og Mac)
-
-På iPad og Mac kan du vælge mellem en simpel hovedmenu eller en udvidelig, grupperet menu i sidepanelet.
-
-### Lokalfilsskærmstil
-
-Vælg et simpelt eller grupperet layout til skærmen Lokale filer.
-
 ### Kontekstmenustil
 
 Vælg en stil for den kontekstmenu, der vises, når du trykker på knappen 'Flere handlinger' — systemmenu eller appens brugerdefinerede bundark.
 
-## Vinduesindstillinger (iPad og Mac)
+## Vindue (iPad og Mac)
 
 På iPad og Mac kan du beslutte, om skærmen skal forblive aktiv, mens du bruger programmet, og konfigurere andre vindueselementindstillinger.
 
@@ -191,7 +179,7 @@ Har du feedback eller brug for hjælp? Send din feedback til vores supportteam.
 
 Del dette program med dine venner og spred ordet.
 
-## Opdag flere apps
+## Få flere apps
 
 Udforsk vores andre apps og opdag mere fra vores samling.
 

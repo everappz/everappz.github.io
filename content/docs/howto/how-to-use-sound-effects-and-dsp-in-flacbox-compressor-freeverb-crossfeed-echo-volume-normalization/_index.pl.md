@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Krótka odpowiedź:** W Flacbox wybierasz jeden **Silnik odtwarzania** w **Ustawienia > Odtwarzacz audio**: **Standard** (systemowy silnik Apple), **Universal** (silnik FFmpeg) lub **Sound FX** (**silnik BASS™**). Wybrany silnik decyduje, które formaty plików się odtwarzają, więc wybór ma znaczenie. Silnik **Sound FX** odtwarza dodatkowe formaty, które większość aplikacji na iPhone pomija (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus oraz starą **muzykę MOD i trackerową** jak MOD, XM, IT i S3M) i jest jedynym silnikiem, który zasila narzędzia dźwiękowe: **10-pasmowy korektor**, **Normalizację głośności**, **Kompresor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** oraz własny **łańcuch DSP**. Aby więc korzystać z efektów w tym przewodniku, najpierw ustaw silnik odtwarzania na **Sound FX**. Każde narzędzie ma gotowe **presety**. Otwórz je w **Ustawienia > Odtwarzacz audio** (Efekty audio, Korektor audio, Przetwarzanie sygnału) lub dotknij przycisku **⋯ (Więcej)** na odtwarzaczu i wybierz **Efekty audio**. Nic, co tu robisz, nigdy nie zmienia Twoich plików.
+**Krótka odpowiedź:** W Flacbox wybierasz jeden **Silnik odtwarzania** w **Ustawienia > Odtwarzacz audio > Ogólne**: **Standardowy** (systemowy silnik Apple), **Uniwersalny** (silnik FFmpeg) lub **Efekty dźwiękowe** (**silnik BASS™**). Wybrany silnik decyduje, które formaty plików się odtwarzają, więc wybór ma znaczenie. Silnik **Efekty dźwiękowe** odtwarza dodatkowe formaty, które większość aplikacji na iPhone pomija (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus oraz starą **muzykę MOD i trackerową** jak MOD, XM, IT i S3M) i jest jedynym silnikiem, który zasila efekty audio i łańcuch DSP: **Normalizację głośności**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** oraz własny **łańcuch DSP**. Aby więc korzystać z efektów w tym przewodniku, najpierw ustaw silnik odtwarzania na **Efekty dźwiękowe**. **10-pasmowy korektor** działa z każdym silnikiem. Każde narzędzie ma gotowe **presety**. Otwórz je w **Ustawienia > Odtwarzacz audio** (Efekty audio, Korektor dźwięku, Przetwarzanie sygnałów) lub dotknij przycisku **⋯ (Więcej)** na odtwarzaczu i wybierz **Efekty audio**. Nic, co tu robisz, nigdy nie zmienia Twoich plików.
 
 > Wyjaśnienia suwaków i presetów poniżej to te same krótkie opisy, które Flacbox pokazuje Ci wewnątrz aplikacji, wzbogacone o odrobinę dodatkowego tła, abyś miał pełny obraz, zanim dotkniesz.
 
@@ -25,21 +25,21 @@ Każde narzędzie działa tak samo:
 
 Nic nie jest zapisywane w Twoich plikach. To są efekty na żywo. Wyłącz efekt, a Twój oryginalny dźwięk natychmiast wraca.
 
-## Wybierz swój silnik odtwarzania (Sound FX ma efekty)
+## Wybierz swój silnik odtwarzania (silnik Efekty dźwiękowe ma efekty)
 
-Flacbox nie miesza silników ze sobą. Wybierasz **jeden** w **Ustawienia > Odtwarzacz audio > Silnik odtwarzania**, a wybrany silnik decyduje, które formaty plików możesz odtwarzać i czy efekty są dostępne. Są trzy opcje, pokazane w aplikacji pod tymi dokładnymi nazwami:
+Flacbox nie miesza silników ze sobą. Wybierasz **jeden** w **Ustawienia > Odtwarzacz audio > Ogólne > Silnik odtwarzania**, a wybrany silnik decyduje, które formaty plików możesz odtwarzać i czy efekty są dostępne. Są trzy opcje, pokazane w aplikacji pod tymi dokładnymi nazwami:
 
-1. **Standard.** Wbudowany silnik systemowy Apple. Używa dekodowania sprzętowego dla mniejszego zużycia baterii.
-2. **Universal.** Silnik FFmpeg, który otwiera bardzo szeroki zakres formatów.
-3. **Sound FX.** **Silnik BASS™**. Odtwarza pliki bezstratne i wysokiej rozdzielczości z pełną dokładnością, dodaje muzykę modułową (trackerową) i zasila każdy efekt, 10-pasmowy korektor oraz łańcuch DSP w tym przewodniku.
+1. **Standardowy.** Wbudowany silnik systemowy Apple. Używa dekodowania sprzętowego dla mniejszego zużycia baterii.
+2. **Uniwersalny.** Silnik FFmpeg, który otwiera bardzo szeroki zakres formatów.
+3. **Efekty dźwiękowe.** **Silnik BASS™**. Odtwarza pliki bezstratne i wysokiej rozdzielczości z pełną dokładnością, dodaje muzykę modułową (trackerową) i zasila każdy efekt oraz łańcuch DSP w tym przewodniku.
 
-Ponieważ każdy silnik obsługuje własny zestaw formatów, pliki, które możesz odtwarzać, zmieniają się wraz z wybranym silnikiem. Co ważniejsze, efekty, korektor i łańcuch DSP działają **tylko** z silnikiem **Sound FX**, więc wybierz go najpierw, jeśli chcesz z nich korzystać.
+Ponieważ każdy silnik obsługuje własny zestaw formatów, pliki, które możesz odtwarzać, zmieniają się wraz z wybranym silnikiem. Co ważniejsze, efekty i łańcuch DSP działają **tylko** z silnikiem **Efekty dźwiękowe**, więc wybierz go najpierw, jeśli chcesz z nich korzystać. Korektor działa ze wszystkimi trzema silnikami.
 
-Sound FX jest zbudowany na **BASS™**, profesjonalnej bibliotece audio od Un4seen Developments. Możesz przeczytać o niej więcej na jej stronie głównej pod adresem [un4seen.com](https://www.un4seen.com/).
+Silnik Efekty dźwiękowe jest zbudowany na **BASS™**, profesjonalnej bibliotece audio od Un4seen Developments. Możesz przeczytać o niej więcej na jej stronie głównej pod adresem [un4seen.com](https://www.un4seen.com/).
 
-## Formaty muzyki: co dodaje silnik Sound FX (BASS™) (w tym muzyka MOD i trackerowa)
+## Formaty muzyki: co dodaje silnik Efekty dźwiękowe (BASS™) (w tym muzyka MOD i trackerowa)
 
-Z wybranym silnikiem **Sound FX (BASS™)** Flacbox odtwarza poniższe specjalistyczne formaty, oprócz tych codziennych. Najbardziej wyjątkowa jest **muzyka modułowa**, nazywana także **muzyką trackerową**. Plik modułowy nie jest normalnym nagraniem. Zawiera małe brzmienia instrumentów plus „partyturę”, która mówi, jak je odtwarzać, a Flacbox odbudowuje utwór na żywo z tej partytury, w sposób, w jaki te pliki miały być odtwarzane. Normalne odtwarzacze nie potrafią tego zrobić.
+Z wybranym silnikiem **Efekty dźwiękowe (BASS™)** Flacbox odtwarza poniższe specjalistyczne formaty, oprócz tych codziennych. Najbardziej wyjątkowa jest **muzyka modułowa**, nazywana także **muzyką trackerową**. Plik modułowy nie jest normalnym nagraniem. Zawiera małe brzmienia instrumentów plus „partyturę”, która mówi, jak je odtwarzać, a Flacbox odbudowuje utwór na żywo z tej partytury, w sposób, w jaki te pliki miały być odtwarzane. Normalne odtwarzacze nie potrafią tego zrobić.
 
 | Rodzaj muzyki | Formaty | Warto wiedzieć |
 |---|---|---|
@@ -49,19 +49,19 @@ Z wybranym silnikiem **Sound FX (BASS™)** Flacbox odtwarza poniższe specjalis
 | **DSD wysokiej rozdzielczości** | DSF, DFF | Odtwarzane na normalnym sprzęcie z użyciem DSD over PCM. |
 | **Nowoczesna stratna** | Opus, Ogg Vorbis, MP3 | Zwykłe typy do strumieniowania i pobierania. |
 
-Silnik Sound FX odtwarza również popularne formaty Apple (AAC, ALAC, M4A, WAV, AIFF) oraz transmisje na żywo, więc efekty i korektor działają także na nich.
+Silnik Efekty dźwiękowe odtwarza również popularne formaty Apple (AAC, ALAC, M4A, WAV, AIFF) oraz transmisje na żywo, więc efekty i korektor działają także na nich.
 
 **Dlaczego to Ci pomaga:** jeśli masz mieszankę albumów FLAC, plików DSD wysokiej rozdzielczości i folder starych utworów trackerowych MOD lub XM, Flacbox odtwarza je wszystkie, a korektor i efekty działają na każdym z nich.
 
 ## Trzy menu, których będziesz używać
 
-Flacbox trzyma swoje narzędzia dźwiękowe w trzech miejscach, wszystkie wewnątrz ustawień odtwarzacza audio. Najpierw upewnij się, że Twój **Silnik odtwarzania** jest ustawiony na **Sound FX** (Ustawienia > Odtwarzacz audio > Silnik odtwarzania), ponieważ efekty, korektor i łańcuch DSP są dostępne tylko z tym silnikiem.
+Flacbox trzyma swoje narzędzia dźwiękowe w trzech miejscach, wszystkie wewnątrz ustawień odtwarzacza audio. Najpierw upewnij się, że Twój **Silnik odtwarzania** jest ustawiony na **Efekty dźwiękowe** (Ustawienia > Odtwarzacz audio > Ogólne > Silnik odtwarzania), ponieważ efekty i łańcuch DSP są dostępne tylko z tym silnikiem (korektor działa z każdym silnikiem).
 
 - **Efekty audio** (zestaw efektów): otwórz odtwarzacz, dotknij **⋯ (Więcej)**, dotknij **Efekty audio**. Lub przejdź do **Ustawienia > Odtwarzacz audio > Efekty audio**.
-- **Korektor audio** (10 pasm i presety): **Ustawienia > Odtwarzacz audio > Korektor audio**.
-- **Przetwarzanie sygnału** (Twój własny łańcuch DSP): **Ustawienia > Odtwarzacz audio > Przetwarzanie sygnału**.
+- **Korektor dźwięku** (10 pasm i presety): **Ustawienia > Odtwarzacz audio > Korektor dźwięku**.
+- **Przetwarzanie sygnałów** (Twój własny łańcuch DSP): **Ustawienia > Odtwarzacz audio > Przetwarzanie sygnałów**.
 
-Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kanały** i **rozmiar bufora** w **Ustawienia > Odtwarzacz audio**.
+Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kanały** i **rozmiar bufora** w **Ustawienia > Odtwarzacz audio > Ogólne**.
 
 ## 10-pasmowy korektor
 
@@ -102,14 +102,14 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 **Co robi:** Niektóre utwory grają głośniej niż inne, więc ciągle zmieniasz głośność. To sprawia, że każdy utwór gra na mniej więcej tej samej głośności sam z siebie, więc nie musisz tego robić. Idealne do losowych playlist mieszających stare i nowe nagrania, różne albumy lub różne źródła, gdzie jeden utwór może być znacznie głośniejszy od następnego.
 
-**Jak działa:** Nasłuchuje rzeczywistej głośności każdego utworu przy użyciu standardu **EBU R128** (mierzonej w **LUFS**, tej samej idei, której używają serwisy streamingowe), a następnie dostosowuje każdy utwór w kierunku Twojego celu. Nie potrzebuje żadnych tagów w plikach i nigdy nie zmienia dźwięku. EBU R128 mierzy głośność, którą Twoje uszy faktycznie odczuwają w całym utworze, a nie tylko najwyższy szczyt, dlatego odpowiada temu, jak głośno utwory naprawdę Ci się wydają. Flacbox oblicza to na żywo, gdy muzyka gra (i sprawdza głośność z wyprzedzeniem, gdy może), a następnie stosuje pojedynczą, stałą zmianę głośności do utworu. Limit **Maksymalne podbicie** powstrzymuje bardzo ciche nagrania przed wypchnięciem tak mocno, że się zniekształcą. Ponieważ odczytuje sam dźwięk, działa na dowolnym źródle, w tym plikach w chmurze, transmisjach na żywo i muzyce modułowej, nawet gdy pliki w ogóle nie mają tagów głośności.
+**Jak działa:** Nasłuchuje rzeczywistej głośności każdego utworu przy użyciu standardu **EBU R128** (mierzonej w **LUFS**, tej samej idei, której używają serwisy streamingowe), a następnie dostosowuje każdy utwór w kierunku Twojego celu. Nie potrzebuje żadnych tagów w plikach i nigdy nie zmienia dźwięku. EBU R128 mierzy głośność, którą Twoje uszy faktycznie odczuwają w całym utworze, a nie tylko najwyższy szczyt, dlatego odpowiada temu, jak głośno utwory naprawdę Ci się wydają. Flacbox oblicza to na żywo, gdy muzyka gra (i sprawdza głośność z wyprzedzeniem, gdy może), a następnie stosuje pojedynczą, stałą zmianę głośności do utworu. Limit **Max boost** powstrzymuje bardzo ciche nagrania przed wypchnięciem tak mocno, że się zniekształcą. Ponieważ odczytuje sam dźwięk, działa na dowolnym źródle, w tym plikach w chmurze, transmisjach na żywo i muzyce modułowej, nawet gdy pliki w ogóle nie mają tagów głośności.
 
 **Suwaki:**
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Docelowa głośność** | Ustawia głośność, do której wyrównywany jest każdy utwór. Wyższe wartości sprawiają, że wszystko gra ogólnie głośniej. | -30 do -6 LUFS (-16) |
-| **Maksymalne podbicie** | Ogranicza, o ile ciche utwory mogą zostać wzmocnione. Wyższe wartości przybliżają ciche nagrania do celu. | 0 do 24 dB (12) |
+| **Target loudness** | Ustawia głośność, do której wyrównywany jest każdy utwór. Wyższe wartości sprawiają, że wszystko gra ogólnie głośniej. | -30 do -6 LUFS (-16) |
+| **Max boost** | Ogranicza, o ile ciche utwory mogą zostać wzmocnione. Wyższe wartości przybliżają ciche nagrania do celu. | 0 do 24 dB (12) |
 
 **Presety:**
 
@@ -120,7 +120,7 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 | **Strong** | Agresywne dopasowanie, które zdecydowanie wypycha ciche utwory w górę. Najlepsze do mieszanych bibliotek z dużymi różnicami poziomu. |
 | **Night** | Cichszy ogólny cel, który wciąż podnosi ciche fragmenty, aby nocne słuchanie pozostało spójne i ciche. |
 
-## Kompresor (wyrównaj głośne i ciche fragmenty)
+## Compressor (wyrównaj głośne i ciche fragmenty)
 
 **Co robi:** W jednym utworze ciche fragmenty mogą być zbyt ciche, a głośne zbyt głośne. To zbliża je do siebie, więc cały utwór jest łatwy do usłyszenia, nawet w samochodzie lub głośnym miejscu. Delikatnie ścisza najgłośniejsze momenty i podnosi cichsze, więc przestajesz sięgać po głośność podczas jednego utworu. To różni się od Normalizacji głośności: Kompresor wyrównuje rzeczy **wewnątrz** jednego utworu, podczas gdy Normalizacja głośności dopasowuje głośność **między** utworami. Oba dobrze ze sobą współpracują. Zacznij od presetu i otwieraj suwaki tylko, jeśli chcesz większej kontroli.
 
@@ -128,11 +128,11 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Próg** | Poziom, przy którym rozpoczyna się kompresja. Niższe wartości ściskają więcej dźwięku, utrzymując ciche i głośne fragmenty bliżej siebie. | -60 do 0 dB (-20) |
-| **Współczynnik** | Jak mocno głośne fragmenty są wstrzymywane, gdy przekroczą próg. Wyższe wartości kompresują mocniej, utrzymując dźwięk bardziej równym. | 1:1 do 30:1 (4:1) |
-| **Atak** | Jak szybko efekt reaguje na nagły głośny szczyt. Krótkie wartości łapią transjenty; dłuższe je przepuszczają. | 0.1 do 1000 ms (10 ms) |
-| **Zwolnienie** | Jak szybko efekt puszcza po tym, jak minie głośny fragment. Krótkie wartości mogą pompować; dłuższe brzmią gładziej. | 10 ms do 5 s (100 ms) |
-| **Wzmocnienie główne** | Końcowe podbicie wyjścia stosowane po przetwarzaniu. Podnieś je, aby zwiększyć ogólną głośność po wyrównaniu dynamiki. | -30 do +30 dB (0) |
+| **Threshold** | Poziom, przy którym rozpoczyna się kompresja. Niższe wartości ściskają więcej dźwięku, utrzymując ciche i głośne fragmenty bliżej siebie. | -60 do 0 dB (-20) |
+| **Ratio** | Jak mocno głośne fragmenty są wstrzymywane, gdy przekroczą próg. Wyższe wartości kompresują mocniej, utrzymując dźwięk bardziej równym. | 1:1 do 30:1 (4:1) |
+| **Attack** | Jak szybko efekt reaguje na nagły głośny szczyt. Krótkie wartości łapią transjenty; dłuższe je przepuszczają. | 0.1 do 1000 ms (10 ms) |
+| **Release** | Jak szybko efekt puszcza po tym, jak minie głośny fragment. Krótkie wartości mogą pompować; dłuższe brzmią gładziej. | 10 ms do 5 s (100 ms) |
+| **Master gain** | Końcowe podbicie wyjścia stosowane po przetwarzaniu. Podnieś je, aby zwiększyć ogólną głośność po wyrównaniu dynamiki. | -30 do +30 dB (0) |
 
 **Presety:**
 
@@ -157,11 +157,11 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Miks suchy** | Ile oryginalnego, nietkniętego dźwięku jest zachowywane. Wyższe wartości pozostawiają więcej suchego sygnału w miksie. | 0 do 1 (0.0) |
-| **Miks mokry** | Ile dodawanego jest dźwięku z pogłosem. Wyższe wartości sprawiają, że pogłos jest głośniejszy i bardziej oczywisty. | 0 do 3 (1.0) |
-| **Rozmiar pomieszczenia** | Rozmiar wyobrażonej przestrzeni. Wyższe wartości dają dłuższy, większy ogon pogłosu, od małego pokoju po katedrę. | 0 do 1 (0.5) |
-| **Tłumienie** | Jak szybko wysokie częstotliwości zanikają w ogonie. Wyższe wartości sprawiają, że pogłos jest ciemniejszy i cieplejszy. | 0 do 1 (0.5) |
-| **Szerokość** | Rozpiętość stereo pogłosu. Wyższe wartości sprawiają, że przestrzeń wydaje się szersza między kanałem lewym a prawym. | 0 do 1 (1.0) |
+| **Dry mix** | Ile oryginalnego, nietkniętego dźwięku jest zachowywane. Wyższe wartości pozostawiają więcej suchego sygnału w miksie. | 0 do 1 (0.0) |
+| **Wet mix** | Ile dodawanego jest dźwięku z pogłosem. Wyższe wartości sprawiają, że pogłos jest głośniejszy i bardziej oczywisty. | 0 do 3 (1.0) |
+| **Room size** | Rozmiar wyobrażonej przestrzeni. Wyższe wartości dają dłuższy, większy ogon pogłosu, od małego pokoju po katedrę. | 0 do 1 (0.5) |
+| **Damp** | Jak szybko wysokie częstotliwości zanikają w ogonie. Wyższe wartości sprawiają, że pogłos jest ciemniejszy i cieplejszy. | 0 do 1 (0.5) |
+| **Width** | Rozpiętość stereo pogłosu. Wyższe wartości sprawiają, że przestrzeń wydaje się szersza między kanałem lewym a prawym. | 0 do 1 (1.0) |
 
 **Presety:**
 
@@ -182,18 +182,18 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Miks mokry** | Jak silny jest efekt wah w miksie. Wyższe wartości sprawiają, że przemiatający filtr jest bardziej oczywisty. | -2 do +2 (1.5) |
-| **Sprzężenie** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że wah jest bardziej rezonansowy i wyrazisty. | -1 do +1 (0.5) |
-| **Tempo** | Jak szybko filtr przemiata w górę i w dół. Wyższe wartości dają szybsze, bardziej rytmiczne wah. | 0.1 do 9 Hz (2.0) |
-| **Zakres** | Jak daleko filtr przemiata, w oktawach. Wyższe wartości dają szersze, bardziej dramatyczne przemiatanie. | 0.1 do 9 oktaw (4.3) |
-| **Częstotliwość** | Bazowa częstotliwość, wokół której filtr przemiata. Niższe wartości brzmią głębiej; wyższe brzmią jaśniej. | 1 do 1000 Hz (50) |
+| **Wet mix** | Jak silny jest efekt wah w miksie. Wyższe wartości sprawiają, że przemiatający filtr jest bardziej oczywisty. | -2 do +2 (1.5) |
+| **Feedback** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że wah jest bardziej rezonansowy i wyrazisty. | -1 do +1 (0.5) |
+| **Rate** | Jak szybko filtr przemiata w górę i w dół. Wyższe wartości dają szybsze, bardziej rytmiczne wah. | 0.1 do 9 Hz (2.0) |
+| **Range** | Jak daleko filtr przemiata, w oktawach. Wyższe wartości dają szersze, bardziej dramatyczne przemiatanie. | 0.1 do 9 oktaw (4.3) |
+| **Frequency** | Bazowa częstotliwość, wokół której filtr przemiata. Niższe wartości brzmią głębiej; wyższe brzmią jaśniej. | 1 do 1000 Hz (50) |
 
 **Presety:**
 
 | Preset | Co robi |
 |---|---|
-| **Classic** | Zrównoważone, klasyczne przemiatanie wah. Dobry punkt wyjścia dla funku i rocka. |
-| **Slow** | Wolne, szerokie przemiatanie, które delikatnie dryfuje w górę i w dół. Świetne do padów i długich nut. |
+| **Classic Wah** | Zrównoważone, klasyczne przemiatanie wah. Dobry punkt wyjścia dla funku i rocka. |
+| **Slow Sweep** | Wolne, szerokie przemiatanie, które delikatnie dryfuje w górę i w dół. Świetne do padów i długich nut. |
 | **Funky** | Szybkie, uderzeniowe przemiatanie z mnóstwem ruchu. Dodaje rytmicznego zgryzu gitarom i syntezatorom. |
 | **Deep** | Głębokie, szerokie przemiatanie zaczynające się od niskiej częstotliwości. Duże i dramatyczne. |
 | **Subtle** | Delikatny, powściągliwy ruch. Dodaje charakteru bez dominowania nad dźwiękiem. |
@@ -207,10 +207,10 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Sprzężenie** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że phaser jest bardziej rezonansowy i wyrazisty. | -1 do +1 (0.0) |
-| **Tempo** | Jak szybko filtr przemiata w górę i w dół. Wyższe wartości dają szybsze, bardziej rytmiczne fazowanie. | 0.1 do 9 Hz (1.0) |
-| **Zakres** | Jak daleko filtr przemiata, w oktawach. Wyższe wartości dają szersze, bardziej dramatyczne przemiatanie. | 0.1 do 9 oktaw (4.0) |
-| **Częstotliwość** | Bazowa częstotliwość, wokół której filtr przemiata. Niższe wartości brzmią głębiej; wyższe brzmią jaśniej. | 1 do 1000 Hz (100) |
+| **Feedback** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że phaser jest bardziej rezonansowy i wyrazisty. | -1 do +1 (0.0) |
+| **Rate** | Jak szybko filtr przemiata w górę i w dół. Wyższe wartości dają szybsze, bardziej rytmiczne fazowanie. | 0.1 do 9 Hz (1.0) |
+| **Range** | Jak daleko filtr przemiata, w oktawach. Wyższe wartości dają szersze, bardziej dramatyczne przemiatanie. | 0.1 do 9 oktaw (4.0) |
+| **Frequency** | Bazowa częstotliwość, wokół której filtr przemiata. Niższe wartości brzmią głębiej; wyższe brzmią jaśniej. | 1 do 1000 Hz (100) |
 
 **Presety:**
 
@@ -231,10 +231,10 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Głębia** | Jak silny jest efekt przemiatania. Wyższe wartości sprawiają, że flangowanie jest bardziej oczywiste. | 0 do 100% (25) |
-| **Sprzężenie** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że flanger jest bardziej rezonansowy i metaliczny. | -99 do +99% (-50) |
-| **Tempo** | Jak szybko przemiatanie porusza się w górę i w dół. Wyższe wartości dają szybszy, bardziej migoczący ruch. | 0 do 10 Hz (0.25) |
-| **Opóźnienie** | Bazowy czas opóźnienia, na którym budowane jest przemiatanie. Wyższe wartości dają głębszy, bardziej pusty charakter. | 0 do 4 ms (2.0) |
+| **Depth** | Jak silny jest efekt przemiatania. Wyższe wartości sprawiają, że flangowanie jest bardziej oczywiste. | 0 do 100% (25) |
+| **Feedback** | Ile wyjścia jest podawane z powrotem do efektu. Wyższe wartości sprawiają, że flanger jest bardziej rezonansowy i metaliczny. | -99 do +99% (-50) |
+| **Rate** | Jak szybko przemiatanie porusza się w górę i w dół. Wyższe wartości dają szybszy, bardziej migoczący ruch. | 0 do 10 Hz (0.25) |
+| **Delay** | Bazowy czas opóźnienia, na którym budowane jest przemiatanie. Wyższe wartości dają głębszy, bardziej pusty charakter. | 0 do 4 ms (2.0) |
 
 **Presety:**
 
@@ -255,9 +255,9 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Miks mokry** | Jak głośne są echa w porównaniu z oryginalnym dźwiękiem. Wyższe wartości sprawiają, że powtórzenia bardziej się wyróżniają. | -2 do +2 (0.6) |
-| **Sprzężenie** | Ile razy echo się powtarza. Wyższe wartości dają więcej powtórzeń, które dłużej zanikają. | -1 do +1 (0.5) |
-| **Opóźnienie** | Czas między echami. Krótsze wartości dają ciasny slap-back; dłuższe dają rozstawione powtórzenia. | 0.01 do 2 s (0.4) |
+| **Wet mix** | Jak głośne są echa w porównaniu z oryginalnym dźwiękiem. Wyższe wartości sprawiają, że powtórzenia bardziej się wyróżniają. | -2 do +2 (0.6) |
+| **Feedback** | Ile razy echo się powtarza. Wyższe wartości dają więcej powtórzeń, które dłużej zanikają. | -1 do +1 (0.5) |
+| **Delay** | Czas między echami. Krótsze wartości dają ciasny slap-back; dłuższe dają rozstawione powtórzenia. | 0.01 do 2 s (0.4) |
 
 **Presety:**
 
@@ -267,7 +267,7 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 | **Room** | Krótkie, naturalne echo, jak mały pokój. Dodaje przestrzeni bez rozmazywania dźwięku. |
 | **Tape** | Ciepłe, średnie powtórzenia, które zanikają stopniowo, jak stare taśmowe opóźnienie. |
 | **Dub** | Długie, ciężkie powtórzenia z mocnym sprzężeniem. Duże, dubowe i przestronne. |
-| **Ping Pong** | Echa odbijają się między lewym a prawym głośnikiem dla szerokiego efektu stereo. |
+| **Ping-Pong** | Echa odbijają się między lewym a prawym głośnikiem dla szerokiego efektu stereo. |
 | **Long** | Wolne, szeroko rozstawione powtórzenia, które ciągną się daleko za dźwiękiem. |
 
 ## Chorus (grubszy, szerszy dźwięk)
@@ -278,10 +278,10 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Mokry/Suchy** | Ile chorusu słyszysz w porównaniu z oryginalnym dźwiękiem. Wyższe wartości sprawiają, że efekt jest bardziej oczywisty. | 0 do 100% (50) |
-| **Głębia** | Jak daleko wysokość drży w górę i w dół. Wyższe wartości dają grubszy, bardziej migoczący dźwięk. | 0 do 100% (25) |
-| **Tempo** | Jak szybko porusza się migotanie. Wolniejsze tempa brzmią delikatnie i bujnie; szybsze brzmią bardziej jak vibrato. | 0 do 10 Hz (1.1) |
-| **Sprzężenie** | Ile efektu jest podawane z powrotem do siebie. Wyższe wartości sprawiają, że chorus jest bardziej rezonansowy i intensywny. | -99 do +99% (25) |
+| **Wet/Dry** | Ile chorusu słyszysz w porównaniu z oryginalnym dźwiękiem. Wyższe wartości sprawiają, że efekt jest bardziej oczywisty. | 0 do 100% (50) |
+| **Depth** | Jak daleko wysokość drży w górę i w dół. Wyższe wartości dają grubszy, bardziej migoczący dźwięk. | 0 do 100% (25) |
+| **Rate** | Jak szybko porusza się migotanie. Wolniejsze tempa brzmią delikatnie i bujnie; szybsze brzmią bardziej jak vibrato. | 0 do 10 Hz (1.1) |
+| **Feedback** | Ile efektu jest podawane z powrotem do siebie. Wyższe wartości sprawiają, że chorus jest bardziej rezonansowy i intensywny. | -99 do +99% (25) |
 
 **Presety:**
 
@@ -292,21 +292,21 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 | **Ensemble** | Pełne, warstwowe migotanie, które sprawia, że pojedynczy instrument brzmi jak kilka. |
 | **Vibrato** | W pełni mokry z szybkim tempem, dla drżącego vibrato zamiast subtelnego chorusu. |
 | **Wide** | Wolne, szerokie migotanie, które otwiera obraz stereo. Przestronne i marzycielskie. |
-| **Twelve-String** | Jasne, rezonansowe migotanie przypominające dwunastostrunową gitarę. |
+| **12-String** | Jasne, rezonansowe migotanie przypominające dwunastostrunową gitarę. |
 
 ## Distortion (chropowatość i ostrość)
 
-**Co robi:** Dodaje chropowatości i ostrości poprzez przesterowanie dźwięku. Wybierz preset lub sam ustaw drive, wyjście i barwę. Celowo szorstkuje dźwięk, od ciepłej, chropowatej krawędzi po połamany, zniekształcony ton. To efekt kreatywny, dla zabawy, a nie sposób na poprawę jakości, więc używaj go w małych ilościach. Jest zabawny na utworach elektronicznych, rockowych i eksperymentalnych. Obniż Wyjście, jeśli ciężki preset staje się zbyt głośny.
+**Co robi:** Dodaje chropowatości i ostrości poprzez przesterowanie dźwięku. Wybierz preset lub sam ustaw drive, wyjście i barwę. Celowo szorstkuje dźwięk, od ciepłej, chropowatej krawędzi po połamany, zniekształcony ton. To efekt kreatywny, dla zabawy, a nie sposób na poprawę jakości, więc używaj go w małych ilościach. Jest zabawny na utworach elektronicznych, rockowych i eksperymentalnych. Obniż Output, jeśli ciężki preset staje się zbyt głośny.
 
 **Suwaki:**
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
 | **Drive** | Jak mocno dźwięk jest zniekształcany. Wyższe wartości są bardziej chropowate i agresywne. | 0 do 100% (15) |
-| **Wyjście** | Poziom wyjścia po zniekształceniu. Obniż go, jeśli ciężkie ustawienie staje się zbyt głośne. | -60 do 0 dB (-18) |
-| **Barwa** | Ścina soprany przed zniekształceniem. Niższe wartości brzmią ciemniej i cieplej. | 100 do 8000 Hz (8000) |
-| **Środek** | Na której częstotliwości skupione jest zniekształcenie. Przesuwa charakter jaśniej lub ciemniej. | 100 do 8000 Hz (2400) |
-| **Szerokość** | Jak szerokie jest to skupienie. Wąskie brzmi ostro i nosowo; szerokie brzmi pełnie i otwarcie. | 100 do 8000 Hz (2400) |
+| **Output** | Poziom wyjścia po zniekształceniu. Obniż go, jeśli ciężkie ustawienie staje się zbyt głośne. | -60 do 0 dB (-18) |
+| **Tone** | Ścina soprany przed zniekształceniem. Niższe wartości brzmią ciemniej i cieplej. | 100 do 8000 Hz (8000) |
+| **Center** | Na której częstotliwości skupione jest zniekształcenie. Przesuwa charakter jaśniej lub ciemniej. | 100 do 8000 Hz (2400) |
+| **Width** | Jak szerokie jest to skupienie. Wąskie brzmi ostro i nosowo; szerokie brzmi pełnie i otwarcie. | 100 do 8000 Hz (2400) |
 
 **Presety:**
 
@@ -318,7 +318,7 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 | **Fuzz** | Gruby, nasycony fuzz. Ciężki i pełen harmonicznych. |
 | **Metal** | Ciasny, skupiony na średnicy ton o wysokim wzmocnieniu dla agresywnych, ciężkich brzmień. |
 | **Screamer** | Podbity w średnicy overdrive, który się przebija, jak tube screamer. |
-| **LoFi** | Zmiażdżone, wąskopasmowe zniekształcenie dla chropowatego charakteru lo-fi. |
+| **Lo-Fi** | Zmiażdżone, wąskopasmowe zniekształcenie dla chropowatego charakteru lo-fi. |
 
 ## Rotate (wirujące stereo)
 
@@ -328,7 +328,7 @@ Możesz również ustawić **wyjściową częstotliwość próbkowania**, **kana
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Tempo** | Jak szybko dźwięk obraca się wokół pola stereo. Wartości ujemne obracają w drugą stronę; zero trzyma go nieruchomo. | -5 do +5 Hz (1.0) |
+| **Rate** | Jak szybko dźwięk obraca się wokół pola stereo. Wartości ujemne obracają w drugą stronę; zero trzyma go nieruchomo. | -5 do +5 Hz (1.0) |
 
 **Presety:**
 
@@ -347,14 +347,14 @@ Na głośnikach każde z Twoich uszu słyszy zarówno lewy, jak i prawy głośni
 
 Crossfeed naprawia to, mieszając małą, filtrowaną ilość każdego kanału do drugiego, z niewielkim opóźnieniem i delikatnym ścięciem wysokich częstotliwości. To bliskie temu, jak dźwięk z prawdziwych głośników dociera do obu Twoich uszu, w tym sposobowi, w jaki Twoja głowa lekko zacienia dalsze ucho. Rezultatem jest bardziej naturalny, przypominający głośniki obraz, który siedzi trochę przed Tobą zamiast wewnątrz głowy, i zmniejsza zmęczenie słuchowe podczas długich sesji. Flacbox używa dobrze znanej metody **bs2b (Bauer stereophonic-to-binaural)**, cenionego otwartoźródłowego crossfeedu używanego przez wiele odtwarzaczy audiofilskich. Możesz przeczytać o algorytmie na [stronie projektu bs2b](https://bs2b.sourceforge.net/).
 
-**Odcięcie** kontroluje, jak ciepło brzmi mieszanie, a **Poziom przenikania** kontroluje, jak silne ono jest. Presety obejmują klasyczne poziomy bs2b, od ledwie obecnego dotknięcia po zdecydowane, przypominające głośniki mieszanie. Crossfeed to efekt dla słuchawek, więc pozostaw go wyłączony, gdy słuchasz na głośnikach.
+**Cutoff** kontroluje, jak ciepło brzmi mieszanie, a **Feed level** kontroluje, jak silne ono jest. Presety obejmują klasyczne poziomy bs2b, od ledwie obecnego dotknięcia po zdecydowane, przypominające głośniki mieszanie. Crossfeed to efekt dla słuchawek, więc pozostaw go wyłączony, gdy słuchasz na głośnikach.
 
 **Suwaki:**
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Odcięcie** | Ustawia, gdzie przenikanie między kanałami zaczyna się ścinać. Niższe wartości dają cieplejszy, bardziej wyrazisty efekt. | 300 do 2000 Hz (700) |
-| **Poziom przenikania** | Kontroluje, ile jednego kanału przenika do drugiego. Wyższe wartości dają bardziej przypominający głośniki dźwięk. | 1 do 15 dB (4.5) |
+| **Cutoff** | Ustawia, gdzie przenikanie między kanałami zaczyna się ścinać. Niższe wartości dają cieplejszy, bardziej wyrazisty efekt. | 300 do 2000 Hz (700) |
+| **Feed level** | Kontroluje, ile jednego kanału przenika do drugiego. Wyższe wartości dają bardziej przypominający głośniki dźwięk. | 1 do 15 dB (4.5) |
 
 **Presety:**
 
@@ -367,13 +367,13 @@ Crossfeed naprawia to, mieszając małą, filtrowaną ilość każdego kanału d
 | **Speaker-like** | Dostrojony do najbardziej naturalnego, głośnikowego odtwarzania przez słuchawki. |
 | **Vintage Stereo** | Agresywny crossfeed dostrojony do miksów z lat 60. i 70. z mocno panoramowaną perkusją i wokalami. |
 
-## Przetwarzanie sygnału: zbuduj własny łańcuch DSP
+## Przetwarzanie sygnałów: zbuduj własny łańcuch DSP
 
-Poza gotowymi efektami Flacbox pozwala Ci zbudować własny łańcuch w **Ustawienia > Odtwarzacz audio > Przetwarzanie sygnału**. Jak wyjaśnia aplikacja, gdy łańcuch jest pusty: *«Dotknij +, aby dodać efekt. Włącz lub wyłącz każdy z nich jego przełącznikiem, przeciągnij, aby zmienić kolejność, dotknij, aby edytować jego parametry, i przytrzymaj, aby zduplikować lub usunąć.»*
+Poza gotowymi efektami Flacbox pozwala Ci zbudować własny łańcuch w **Ustawienia > Odtwarzacz audio > Przetwarzanie sygnałów**. Jak wyjaśnia aplikacja, gdy łańcuch jest pusty: *«Dotknij +, aby dodać efekt. Włącz lub wyłącz każdy z nich jego przełącznikiem, przeciągnij, aby zmienić kolejność, dotknij, aby edytować jego parametry, i przytrzymaj, aby zduplikować lub usunąć.»*
 
 **Kolejność ma znaczenie**: filtr przed zniekształceniem brzmi inaczej niż ten sam filtr po nim. Możesz również skierować cały łańcuch na **Wszystkie kanały**, **Lewy kanał** lub **Prawy kanał**.
 
-Poniżej znajduje się każdy blok, z własnym tekstem aplikacji dla każdego suwaka i każdego presetu.
+Poniżej znajdują się najczęściej używane bloki, z własnym tekstem aplikacji dla każdego suwaka i każdego presetu. Aplikacja ma kilka bloków więcej, niż opisuje ten przewodnik.
 
 ### Gain (regulacja poziomu)
 
@@ -396,8 +396,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Odcięcie** | Ustawia, gdzie filtr zaczyna ścinać soprany. Obniż je, aby przyciemnić i zmiękczyć dźwięk; podnieś je ku górze, aby w pełni otworzyć. | 20 Hz do 20 kHz (20 kHz) |
-| **Rezonans** | Podkreśla częstotliwości tuż przy odcięciu. Trzymaj go nisko dla czystego ścięcia; podnieś dla szczytowej, gwiżdżącej krawędzi. | 0.1 do 10 (0.707) |
+| **Cutoff** | Ustawia, gdzie filtr zaczyna ścinać soprany. Obniż je, aby przyciemnić i zmiękczyć dźwięk; podnieś je ku górze, aby w pełni otworzyć. | 20 Hz do 20 kHz (20 kHz) |
+| **Resonance** | Podkreśla częstotliwości tuż przy odcięciu. Trzymaj go nisko dla czystego ścięcia; podnieś dla szczytowej, gwiżdżącej krawędzi. | 0.1 do 10 (0.707) |
 
 | Preset | Co robi |
 |---|---|
@@ -411,8 +411,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Odcięcie** | Ustawia, gdzie filtr zaczyna ścinać basy. Podnieś je, aby przerzedzić dolny zakres i usunąć dudnienie; obniż je ku dołowi, aby w pełni otworzyć. | 20 Hz do 20 kHz (20 Hz) |
-| **Rezonans** | Podkreśla częstotliwości tuż przy odcięciu. Trzymaj go nisko dla czystego ścięcia; podnieś dla szczytowej, gwiżdżącej krawędzi. | 0.1 do 10 (0.707) |
+| **Cutoff** | Ustawia, gdzie filtr zaczyna ścinać basy. Podnieś je, aby przerzedzić dolny zakres i usunąć dudnienie; obniż je ku dołowi, aby w pełni otworzyć. | 20 Hz do 20 kHz (20 Hz) |
+| **Resonance** | Podkreśla częstotliwości tuż przy odcięciu. Trzymaj go nisko dla czystego ścięcia; podnieś dla szczytowej, gwiżdżącej krawędzi. | 0.1 do 10 (0.707) |
 
 | Preset | Co robi |
 |---|---|
@@ -426,8 +426,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Środek** | Ustawia częstotliwość, którą filtr przepuszcza. Wszystko powyżej i poniżej niej jest ścinane. Przemiataj, aby wybrać basy, średnie lub soprany. | 20 Hz do 20 kHz (1 kHz) |
-| **Rezonans** | Kontroluje, jak szerokie jest pasmo. Niskie wartości przepuszczają szeroki zakres; podnieś je, aby zawęzić się do środka dla ostrego, rezonansowego tonu. | 0.1 do 10 (0.707) |
+| **Center** | Ustawia częstotliwość, którą filtr przepuszcza. Wszystko powyżej i poniżej niej jest ścinane. Przemiataj, aby wybrać basy, średnie lub soprany. | 20 Hz do 20 kHz (1 kHz) |
+| **Resonance** | Kontroluje, jak szerokie jest pasmo. Niskie wartości przepuszczają szeroki zakres; podnieś je, aby zawęzić się do środka dla ostrego, rezonansowego tonu. | 0.1 do 10 (0.707) |
 
 | Preset | Co robi |
 |---|---|
@@ -442,25 +442,25 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Częstotliwość** | Ustawia częstotliwość, którą filtr usuwa. Wszystko powyżej i poniżej niej przechodzi. Dostrój ją na buczenie lub rezonans, aby je wyciąć. | 20 Hz do 20 kHz (60 Hz) |
-| **Rezonans** | Kontroluje, jak szerokie jest cięcie. Niskie wartości wybierają szeroki zakres; podnieś je, aby usunąć tylko punktowe pasmo i pozostawić resztę nietkniętą. | 0.1 do 10 (8.0) |
+| **Frequency** | Ustawia częstotliwość, którą filtr usuwa. Wszystko powyżej i poniżej niej przechodzi. Dostrój ją na buczenie lub rezonans, aby je wyciąć. | 20 Hz do 20 kHz (60 Hz) |
+| **Resonance** | Kontroluje, jak szerokie jest cięcie. Niskie wartości wybierają szeroki zakres; podnieś je, aby usunąć tylko punktowe pasmo i pozostawić resztę nietkniętą. | 0.1 do 10 (8.0) |
 
 | Preset | Co robi |
 |---|---|
-| **Mains Hum 60** | Usuwa buczenie elektryczne 60 Hz (sieć północnoamerykańska). Neutralny punkt wyjścia. |
-| **Mains Hum 50** | Usuwa buczenie elektryczne 50 Hz (sieć europejska i inne). |
+| **Hum 60 Hz** | Usuwa buczenie elektryczne 60 Hz (sieć północnoamerykańska). Neutralny punkt wyjścia. |
+| **Hum 50 Hz** | Usuwa buczenie elektryczne 50 Hz (sieć europejska i inne). |
 | **Rumble** | Tnie niskoczęstotliwościowe dudnienie lub rezonans bez przerzedzania całego dolnego zakresu. |
 | **Mud** | Wybiera mętność niskiej średnicy dla czystszego, wyraźniejszego dźwięku. |
 | **Boxy** | Usuwa pudełkowe nosowanie średnicy. |
 | **Harsh** | Poskramia ostry, przeszywający szczyt w wysokiej średnicy. |
 
-### Peaking (parametryczne pasmo EQ)
+### Parametric EQ (pasmo Peaking)
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Częstotliwość** | Środek pasma do podbicia lub cięcia. Przemiataj, aby znaleźć częstotliwość, którą chcesz ukształtować. | 20 Hz do 20 kHz (1 kHz) |
+| **Frequency** | Środek pasma do podbicia lub cięcia. Przemiataj, aby znaleźć częstotliwość, którą chcesz ukształtować. | 20 Hz do 20 kHz (1 kHz) |
 | **Gain** | O ile podbić lub ciąć w środku. Dodatnie podnosi pasmo; ujemne je wybiera. | -15 do +15 dB (0) |
-| **Współczynnik Q** | Ustawia, jak szerokie jest pasmo. Niskie wartości kształtują szeroki obszar; wysokie wartości zawężają dla chirurgicznych, punktowych zmian. | 0.1 do 10 (1.0) |
+| **Q factor** | Ustawia, jak szerokie jest pasmo. Niskie wartości kształtują szeroki obszar; wysokie wartości zawężają dla chirurgicznych, punktowych zmian. | 0.1 do 10 (1.0) |
 
 | Preset | Co robi |
 |---|---|
@@ -481,7 +481,7 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Częstotliwość** | Ustawia narożnik, poniżej którego półka działa. Wszystko pod nim jest podbijane lub cięte razem. | 20 do 2000 Hz (200) |
+| **Frequency** | Ustawia narożnik, poniżej którego półka działa. Wszystko pod nim jest podbijane lub cięte razem. | 20 do 2000 Hz (200) |
 | **Gain** | O ile podnieść lub obniżyć dolny zakres. Dodatnie dodaje ciężaru i ciepła; ujemne go przerzedza. | -15 do +15 dB (0) |
 
 | Preset | Co robi |
@@ -497,7 +497,7 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Częstotliwość** | Ustawia narożnik, powyżej którego półka działa. Wszystko nad nim jest podbijane lub cięte razem. | 1 do 20 kHz (8 kHz) |
+| **Frequency** | Ustawia narożnik, powyżej którego półka działa. Wszystko nad nim jest podbijane lub cięte razem. | 1 do 20 kHz (8 kHz) |
 | **Gain** | O ile podnieść lub obniżyć górny zakres. Dodatnie dodaje jasności i powietrza; ujemne wygładza i przyciemnia. | -15 do +15 dB (0) |
 
 | Preset | Co robi |
@@ -527,13 +527,13 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Głębia bitowa** | Ustawia, ile bitów opisuje każdą próbkę. Mniej bitów oznacza grubsze stopnie i więcej szumu kwantyzacji, dla chrupiącego, chropowatego cyfrowego dźwięku. | 1 do 16 bitów (16) |
+| **Bit depth** | Ustawia, ile bitów opisuje każdą próbkę. Mniej bitów oznacza grubsze stopnie i więcej szumu kwantyzacji, dla chrupiącego, chropowatego cyfrowego dźwięku. | 1 do 16 bitów (16) |
 | **Częstotliwość próbkowania** | Zmniejsza próbkowanie dźwięku. Przy stu procentach częstotliwość jest nietknięta; obniż ją, aby dłużej trzymać każdą próbkę, przytępiając soprany i dodając ostrą, aliasingową krawędź. | 1% do 100% (100%) |
 
 | Preset | Co robi |
 |---|---|
 | **Vintage** | Subtelny spadek jakości, jak wczesny cyfrowy sampler. |
-| **LoFi** | Klasyczne 8-bitowe, półszybkościowe lo-fi. Ziarniste i retro. |
+| **Lo-Fi** | Klasyczne 8-bitowe, półszybkościowe lo-fi. Ziarniste i retro. |
 | **Crunch** | Cięższe kruszenie ze słyszalną chrupiącą krawędzią. |
 | **Gritty** | Szorstkie i chropowate. Stopnie między poziomami są oczywiste. |
 | **Destroy** | Ekstremalna redukcja. Ostre, połamane, ledwie rozpoznawalne. |
@@ -542,8 +542,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Nośna** | Ustawia częstotliwość tonu, przez który mnożony jest sygnał. Kilka herców daje drżące tremolo; wyższe częstotliwości dodają metalicznych, dzwonkowych i robotycznych alikwotów. | 1 do 4000 Hz (440) |
-| **Miks** | Miesza zmodulowany dźwięk z oryginałem. Przy zero procent słyszysz tylko suchy sygnał; przy stu procentach tylko w pełni zmodulowany ton. | 0% do 100% (0%) |
+| **Carrier** | Ustawia częstotliwość tonu, przez który mnożony jest sygnał. Kilka herców daje drżące tremolo; wyższe częstotliwości dodają metalicznych, dzwonkowych i robotycznych alikwotów. | 1 do 4000 Hz (440) |
+| **Mix** | Miesza zmodulowany dźwięk z oryginałem. Przy zero procent słyszysz tylko suchy sygnał; przy stu procentach tylko w pełni zmodulowany ton. | 0% do 100% (0%) |
 
 | Preset | Co robi |
 |---|---|
@@ -557,8 +557,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Tempo** | Ustawia, jak szybko pulsuje głośność. Wolniejsze tempa dają gładkie kołysanie; szybsze tempa dają szybkie jąkanie. | 0.1 do 20 Hz (5) |
-| **Głębia** | Ustawia, o ile spada głośność przy każdym pulsie. Przy zero procent poziom jest stały; przy stu procentach opada aż do ciszy. | 0% do 100% (0%) |
+| **Rate** | Ustawia, jak szybko pulsuje głośność. Wolniejsze tempa dają gładkie kołysanie; szybsze tempa dają szybkie jąkanie. | 0.1 do 20 Hz (5) |
+| **Depth** | Ustawia, o ile spada głośność przy każdym pulsie. Przy zero procent poziom jest stały; przy stu procentach opada aż do ciszy. | 0% do 100% (0%) |
 
 | Preset | Co robi |
 |---|---|
@@ -573,8 +573,8 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
 | **Czas** | Ustawia przerwę przed każdym echem. Krótkie czasy dają ciasny slapback; dłuższe czasy rozstawiają powtórzenia dalej od siebie. | 0.01 do 2 s (0.25) |
-| **Sprzężenie** | Ustawia, ile każdego echa jest podawane z powrotem. Niskie wartości dają pojedyncze powtórzenie; wyższe wartości budują długą, ciągnącą się serię ech. | 0 do 0.95 (0.4) |
-| **Miks** | Miesza echa z oryginałem. Przy zero procent słyszysz tylko suchy sygnał; przy stu procentach tylko echa. | 0% do 100% (0%) |
+| **Feedback** | Ustawia, ile każdego echa jest podawane z powrotem. Niskie wartości dają pojedyncze powtórzenie; wyższe wartości budują długą, ciągnącą się serię ech. | 0 do 0.95 (0.4) |
+| **Mix** | Miesza echa z oryginałem. Przy zero procent słyszysz tylko suchy sygnał; przy stu procentach tylko echa. | 0% do 100% (0%) |
 
 | Preset | Co robi |
 |---|---|
@@ -589,7 +589,7 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 | Kontrolka | Co robi | Zakres (domyślnie) |
 |---|---|---|
-| **Szerokość** | Zwęża lub poszerza obraz stereo. Zero procent zwija do mono, sto procent pozostawia nietknięty, a wyższe wartości pchają boki szerzej. Wpływa tylko na utwory stereo na celu Wszystkie kanały. | 0% do 200% (100%) |
+| **Width** | Zwęża lub poszerza obraz stereo. Zero procent zwija do mono, sto procent pozostawia nietknięty, a wyższe wartości pchają boki szerzej. Wpływa tylko na utwory stereo na celu Wszystkie kanały. | 0% do 200% (100%) |
 
 | Preset | Co robi |
 |---|---|
@@ -602,7 +602,7 @@ Podnosi lub obniża poziom w jednym punkcie łańcucha.
 
 ## Jak to wszystko działa pod maską (prosta wersja)
 
-- **Silniki:** wybierasz jeden w Ustawienia > Odtwarzacz audio > Silnik odtwarzania: **Standard** (systemowy), **Universal** (FFmpeg) lub **Sound FX** (**silnik BASS™** od [Un4seen Developments](https://www.un4seen.com/)). Wybrany silnik decyduje, które formaty się odtwarzają, a efekty, korektor i łańcuch DSP działają tylko w silniku Sound FX.
+- **Silniki:** wybierasz jeden w Ustawienia > Odtwarzacz audio > Ogólne > Silnik odtwarzania: **Standardowy** (systemowy), **Uniwersalny** (FFmpeg) lub **Efekty dźwiękowe** (**silnik BASS™** od [Un4seen Developments](https://www.un4seen.com/)). Wybrany silnik decyduje, które formaty się odtwarzają, a efekty i łańcuch DSP działają tylko w silniku Efekty dźwiękowe. Korektor działa w każdym silniku.
 - **Formaty:** silnik BASS™ dodaje FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus oraz muzykę modułową (trackerową) na wierzchu formatów systemowych i FFmpeg.
 - **Efekty:** korektor, kompresor i większość efektów używają dodatków efektów BASS™. Freeverb to pogłos Freeverb. Chorus, Flanger i Distortion używają klasycznych efektów w stylu DirectX z własnymi kontrolkami.
 - **Normalizacja głośności:** działający na żywo wyrównywacz głośności **EBU R128** (standard głośności używany w nadawaniu i streamingu).
@@ -622,9 +622,9 @@ Ponieważ to wszystko działa na żywo, gdy muzyka gra, efekty:
 **Codzienne słuchanie**
 
 - **Więcej basu, czysto:** Korektor > Bass Booster, następnie obniż Przedwzmacniacz o 1 do 2 dB. Lub dodaj DSP Low Shelf na Bass Boost.
-- **Równa głośność w mieszanej playliście:** Normalizacja głośności > Standard, plus Kompresor > Soft.
-- **Delikatne ogólne dopracowanie:** Kompresor > Transparent, plus Normalizacja głośności > Light.
-- **Wyraźniejsze wokale:** Korektor > Vocal Booster, lub blok DSP Peaking na Vocal Boost.
+- **Równa głośność w mieszanej playliście:** Normalizacja głośności > Standard, plus Compressor > Soft.
+- **Delikatne ogólne dopracowanie:** Compressor > Transparent, plus Normalizacja głośności > Light.
+- **Wyraźniejsze wokale:** Korektor > Vocal Booster, lub blok DSP Parametric EQ na Vocal Boost.
 - **Pełniejszy dźwięk na małych głośnikach telefonu:** Korektor > Small Speakers.
 
 **Słuchawki**
@@ -636,29 +636,29 @@ Ponieważ to wszystko działa na żywo, gdy muzyka gra, efekty:
 
 **Ciche pory i mowa**
 
-- **Ciche słuchanie późną nocą:** Normalizacja głośności > Night, plus Kompresor > Late Night.
-- **Podcasty i audiobooki:** Kompresor > Voice / Podcast, plus Korektor > Spoken Word.
-- **Najgłośniejszy, najbardziej równy dźwięk w hałaśliwym samochodzie:** Normalizacja głośności > Strong, plus Kompresor > Heavy.
+- **Ciche słuchanie późną nocą:** Normalizacja głośności > Night, plus Compressor > Late Night.
+- **Podcasty i audiobooki:** Compressor > Voice / Podcast, plus Korektor > Spoken Word.
+- **Najgłośniejszy, najbardziej równy dźwięk w hałaśliwym samochodzie:** Normalizacja głośności > Strong, plus Compressor > Heavy.
 
 **Rozwiązywanie problemów**
 
-- **Poskrom ostre, jasne nagranie:** Korektor > Treble Reducer, lub blok DSP Peaking na Tame Harsh.
-- **Usuń buczenie elektryczne:** łańcuch DSP > Notch > Mains Hum 60 (lub Mains Hum 50 w Europie).
+- **Poskrom ostre, jasne nagranie:** Korektor > Treble Reducer, lub blok DSP Parametric EQ na Tame Harsh.
+- **Usuń buczenie elektryczne:** łańcuch DSP > Notch > Hum 60 Hz (lub Hum 50 Hz w Europie).
 - **Ciaśniejszy, czystszy bas:** DSP High Pass > Tighten, aby wyciąć dudniący dolny zakres.
-- **Mniej dudnienia w basowo ciężkim miksie:** DSP Low Shelf > Trim Bass, lub Peaking > De-Boom.
+- **Mniej dudnienia w basowo ciężkim miksie:** DSP Low Shelf > Trim Bass, lub Parametric EQ > De-Boom.
 
 **Kreatywne i zabawne**
 
 - **Ciepły, przestronny klimat:** Freeverb > Hall, utrzymany nisko.
 - **Marzycielskie, przestronne gitary:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** łańcuch DSP > Bit Crusher (LoFi) do Soft Clip (Warm).
+- **Retro lo-fi:** łańcuch DSP > Bit Crusher (Lo-Fi) do Soft Clip (Warm).
 - **Funkowy ruch na utworach elektronicznych:** Auto Wah > Funky, lub Phaser > Fast.
 - **Klasyczne przemiatanie odrzutowca:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Jakiego silnika dźwięku używa Flacbox?" closed="true" %}}
-Wybierasz jeden Silnik odtwarzania w Ustawienia > Odtwarzacz audio: Standard (systemowy silnik Apple), Universal (silnik FFmpeg) lub Sound FX (silnik BASS™ od Un4seen Developments, un4seen.com). Wybrany silnik decyduje, które formaty plików się odtwarzają. Sound FX to ten, który odtwarza dodatkowe formaty jak FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus oraz muzykę MOD lub trackerową, i jest jedynym silnikiem, który zapewnia efekty na żywo, 10-pasmowy korektor i łańcuch DSP. Aby korzystać z efektów, ustaw silnik odtwarzania na Sound FX.
+Wybierasz jeden Silnik odtwarzania w Ustawienia > Odtwarzacz audio > Ogólne: Standardowy (systemowy silnik Apple), Uniwersalny (silnik FFmpeg) lub Efekty dźwiękowe (silnik BASS™ od Un4seen Developments, un4seen.com). Wybrany silnik decyduje, które formaty plików się odtwarzają. Efekty dźwiękowe to ten, który odtwarza dodatkowe formaty jak FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus oraz muzykę MOD lub trackerową, i jest jedynym silnikiem, który zapewnia efekty na żywo i łańcuch DSP. 10-pasmowy korektor działa z każdym silnikiem. Aby korzystać z efektów, ustaw silnik odtwarzania na Efekty dźwiękowe.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Flacbox może odtwarzać MOD, XM, IT i inną muzykę trackerową lub modułową?" closed="true" %}}
@@ -670,7 +670,7 @@ Tak. Flacbox odtwarza pliki DSD (DSF i DFF) przez silnik BASS™ z użyciem DSD 
 {{% /ls-details %}}
 
 {{% ls-details title="Jakie efekty dźwiękowe ma Flacbox?" closed="true" %}}
-10-pasmowy korektor, Normalizację głośności, Kompresor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate i Crossfeed, plus własny łańcuch DSP z filtrami, półkami, wzmocnieniem, soft clipem, bit crusherem, ring modulatorem, tremolo, opóźnieniem i szerokością stereo. Każdy z nich jest osobny i można go łączyć z pozostałymi.
+10-pasmowy korektor, Normalizację głośności, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate i Crossfeed, plus własny łańcuch DSP z filtrami, półkami, wzmocnieniem, soft clipem, bit crusherem, ring modulatorem, tremolo, opóźnieniem i szerokością stereo. Każdy z nich jest osobny i można go łączyć z pozostałymi.
 {{% /ls-details %}}
 
 {{% ls-details title="Czym jest preset?" closed="true" %}}
@@ -682,11 +682,11 @@ Otwórz odtwarzacz Teraz odtwarzane, dotknij przycisku ⋯ (Więcej) i wybierz E
 {{% /ls-details %}}
 
 {{% ls-details title="Gdzie jest korektor i jakie są najlepsze ustawienia?" closed="true" %}}
-Przejdź do Ustawienia > Odtwarzacz audio > Korektor audio. Ma 10 pasm od 32 Hz do 16 kHz, każde od -12 do +12 dB, plus Przedwzmacniacz od -24 do +24 dB i 22 presety. Dla większego basu użyj Bass Booster. Dla wyraźniejszych głosów użyj Vocal Booster lub Pop. Dla jaśniejszego dźwięku użyj Treble Booster. Następnie dostosuj pojedyncze pasma do gustu.
+Przejdź do Ustawienia > Odtwarzacz audio > Korektor dźwięku. Ma 10 pasm od 32 Hz do 16 kHz, każde od -12 do +12 dB, plus Przedwzmacniacz od -24 do +24 dB i 22 presety. Dla większego basu użyj Bass Booster. Dla wyraźniejszych głosów użyj Vocal Booster lub Pop. Dla jaśniejszego dźwięku użyj Treble Booster. Następnie dostosuj pojedyncze pasma do gustu.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak podbić basy w Flacbox?" closed="true" %}}
-Dwa łatwe sposoby. W Korektorze audio wybierz Bass Booster (lub podnieś pasma 32 Hz i 64 Hz o kilka dB). Lub, w Przetwarzaniu sygnału, dodaj blok Low Shelf ustawiony na Bass Boost. W obu przypadkach obniż Przedwzmacniacz lub dodaj blok Gain o 1 do 2 dB, aby bas pozostał czysty i się nie zniekształcał.
+Dwa łatwe sposoby. W Korektorze dźwięku wybierz Bass Booster (lub podnieś pasma 32 Hz i 64 Hz o kilka dB). Lub, w Przetwarzaniu sygnałów, dodaj blok Low Shelf ustawiony na Bass Boost. W obu przypadkach obniż Przedwzmacniacz lub dodaj blok Gain o 1 do 2 dB, aby bas pozostał czysty i się nie zniekształcał.
 {{% /ls-details %}}
 
 {{% ls-details title="Który preset korektora jest najlepszy dla mojej muzyki?" closed="true" %}}
@@ -705,8 +705,8 @@ Crossfeed miesza trochę lewego i prawego kanału razem, aby słuchawki bardziej
 Normalizacja głośności dopasowuje głośność między różnymi utworami. Kompresor wyrównuje głośne i ciche fragmenty wewnątrz pojedynczego utworu. Rozwiązują różne problemy i dobrze ze sobą współpracują, zwłaszcza w samochodzie lub głośnym miejscu.
 {{% /ls-details %}}
 
-{{% ls-details title="Czym jest łańcuch Przetwarzania sygnału (DSP)?" closed="true" %}}
-To własny zestaw w Ustawienia > Odtwarzacz audio > Przetwarzanie sygnału. Dodaj bloki jak filtry, półki, wzmocnienie, soft clip, bit crusher, ring modulator, tremolo, opóźnienie i szerokość stereo, ustaw je w dowolnej kolejności, włącz lub wyłącz każdy i skieruj łańcuch na wszystkie kanały, lewy lub prawy. Ponieważ kolejność ma znaczenie, możesz zaprojektować dokładnie ten dźwięk, którego chcesz.
+{{% ls-details title="Czym jest łańcuch Przetwarzania sygnałów (DSP)?" closed="true" %}}
+To własny zestaw w Ustawienia > Odtwarzacz audio > Przetwarzanie sygnałów. Dodaj bloki jak filtry, półki, wzmocnienie, soft clip, bit crusher, ring modulator, tremolo, opóźnienie i szerokość stereo, ustaw je w dowolnej kolejności, włącz lub wyłącz każdy i skieruj łańcuch na wszystkie kanały, lewy lub prawy. Ponieważ kolejność ma znaczenie, możesz zaprojektować dokładnie ten dźwięk, którego chcesz.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaka jest różnica między Korektorem, efektami a łańcuchem DSP?" closed="true" %}}
@@ -718,7 +718,7 @@ Nie. Wszystko jest stosowane na żywo, gdy muzyka gra. Twoje pliki nigdy nie są
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę używać więcej niż jednego efektu jednocześnie?" closed="true" %}}
-Tak. Każdy efekt ma własny przełącznik i nie ma głównego przełącznika, więc dowolna kombinacja działa. Na przykład Normalizacja głośności plus Kompresor dla równego słuchania, lub Freeverb plus Crossfeed na słuchawkach, z korektorem na wierzchu.
+Tak. Każdy efekt ma własny przełącznik i nie ma głównego przełącznika, więc dowolna kombinacja działa. Na przykład Normalizacja głośności plus Compressor dla równego słuchania, lub Freeverb plus Crossfeed na słuchawkach, z korektorem na wierzchu.
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego kontrolki efektu są wyszarzone?" closed="true" %}}
@@ -738,11 +738,11 @@ Tak. Efekty działają wewnątrz silnika BASS™, więc stosują się do plików
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę zmienić jakość wyjścia audio?" closed="true" %}}
-Tak. W Ustawienia > Odtwarzacz audio możesz ustawić wyjściową częstotliwość próbkowania, liczbę kanałów i rozmiar bufora, aby dopasować do swoich słuchawek, głośników lub DAC.
+Tak. W Ustawienia > Odtwarzacz audio > Ogólne możesz ustawić wyjściową częstotliwość próbkowania, liczbę kanałów i rozmiar bufora, aby dopasować do swoich słuchawek, głośników lub DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaka jest dobra początkowa konfiguracja dla słuchawek?" closed="true" %}}
-Włącz Normalizację głośności (Standard), dodaj lekki Kompresor (Soft), wybierz preset korektora, który lubisz, i włącz Crossfeed (Chu Moy lub Jan Meier). Pozostaw pogłos, echo i distortion wyłączone, chyba że chcesz kreatywnego brzmienia.
+Włącz Normalizację głośności (Standard), dodaj lekki Compressor (Soft), wybierz preset korektora, który lubisz, i włącz Crossfeed (Chu Moy lub Jan Meier). Pozostaw pogłos, echo i distortion wyłączone, chyba że chcesz kreatywnego brzmienia.
 {{% /ls-details %}}
 
 ---

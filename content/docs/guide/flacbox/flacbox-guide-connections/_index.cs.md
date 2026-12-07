@@ -25,7 +25,7 @@ Na této obrazovce můžete připojit každý zdroj, kde se nachází vaše hudb
 ## Připojit ke Cloudovému Úložišti
 
 - Otevřete kartu **Připojení**.
-- Vyberte **Připojit ke cloudovému úložišti** z nabídky.
+- Vyberte **Připojit cloudové úložiště** z nabídky.
 - Zvolte cloudovou úložnou službu ze seznamu.
 - Zadejte přihlašovací údaje na oficiální autorizační stránce poskytnuté poskytovatelem cloudu a klepněte na **Hotovo**.
 
@@ -37,7 +37,7 @@ Pokud narazíte na problémy, zkontrolujte připojení k internetu a přihlašov
 
 ## Podporované Cloudové Úložné Služby, Mediální Servery a Protokoly
 
-Flacbox podporuje výjimečně širokou škálu zdrojů vaší hudby. Vše níže funguje z jedné obrazovky **Připojit ke cloudovému úložišti**.
+Flacbox podporuje výjimečně širokou škálu zdrojů vaší hudby. Vše níže funguje z jedné obrazovky **Připojit cloudové úložiště**.
 
 **Osobní cloudové úložiště:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,7 +81,7 @@ Svůj počítač, osobní NAS nebo jiná síťová zařízení můžete připoji
 
 ## Připojit Počítač Pomocí SMB
 
-- Klepněte na **Připojit ke cloudovému úložišti → SMB**.
+- Klepněte na **Připojit cloudové úložiště → SMB**.
 - Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu `smb://computer-ip-address/shared-folder-name`.
 - Zvolte verzi protokolu: **Auto**, **SMB1** nebo **SMB2**.
 - Zadejte přihlašovací jméno a heslo (je-li vyžadováno).
@@ -101,27 +101,27 @@ Hudební knihovnu umístěnou na vašem Windows PC nebo osobním NAS můžete ta
 
 ## Připojit NAS nebo Server Pomocí FTP, FTPS nebo SFTP
 
-Flacbox podporuje také klasické protokoly pro přenos souborů. Chcete-li připojit server přes FTP nebo FTPS, klepněte na **Připojit ke cloudovému úložišti → FTP**, zadejte URL hostitele ve formátu `ftp://server-name` (nebo `ftps://server-name` pro šifrované připojení), zadejte přihlašovací jméno a heslo a klepněte na **Hotovo**. Pro **SFTP** (SSH File Transfer Protocol) zvolte **SFTP** a zadejte heslo nebo pár klíčů SSH. Oboje funguje se zařízeními NAS, hostiteli Linux a jakýmkoli serverem, který má démona FTP / FTPS / SSH.
+Flacbox podporuje také klasické protokoly pro přenos souborů. Chcete-li připojit server přes FTP nebo FTPS, klepněte na **Připojit cloudové úložiště → FTP**, zadejte URL hostitele ve formátu `ftp://server-name` (nebo `ftps://server-name` pro šifrované připojení), zadejte přihlašovací jméno a heslo a klepněte na **Hotovo**. Pro **SFTP** (SSH File Transfer Protocol) zvolte **SFTP** a zadejte heslo nebo pár klíčů SSH. Oboje funguje se zařízeními NAS, hostiteli Linux a jakýmkoli serverem, který má démona FTP / FTPS / SSH.
 
 ## Připojit Sdílenou Složku NFS
 
-Flacbox obsahuje podporu **NFS** (Network File System) — vhodné pro hostitele Linux, servery BSD a zařízení NAS, která preferují vystavování hudebních knihoven přes NFS místo SMB. Vyberte **NFS** v nabídce **Připojit ke cloudovému úložišti**, zadejte adresu serveru a exportovanou cestu a klepněte na **Hotovo**.
+Flacbox obsahuje podporu **NFS** (Network File System) — vhodné pro hostitele Linux, servery BSD a zařízení NAS, která preferují vystavování hudebních knihoven přes NFS místo SMB. Vyberte **NFS** v nabídce **Připojit cloudové úložiště**, zadejte adresu serveru a exportovanou cestu a klepněte na **Hotovo**.
 
 ## Připojit Plex Media Server
 
-Flacbox se může přímo připojit k serveru Plex Media Server a procházet vaši hudební knihovnu podle Interpretů, Alb, Žánrů a Seznamů skladeb. Klepněte na **Připojit ke cloudovému úložišti → Plex**, přihlaste se svým účtem Plex, vyberte server a knihovna se zobrazí vedle vašich cloudových služeb. Servery Plex ve stejné lokální síti jsou také automaticky objeveny v sekci **Dostupná zařízení**.
+Flacbox se může přímo připojit k serveru Plex Media Server a procházet vaši hudební knihovnu podle Interpretů, Alb, Žánrů a Playlistů. Klepněte na **Připojit cloudové úložiště → Plex**, přihlaste se svým účtem Plex, vyberte server a knihovna se zobrazí vedle vašich cloudových služeb. Servery Plex ve stejné lokální síti jsou také automaticky objeveny v sekci **Dostupná zařízení**.
 
 ## Připojit Server Jellyfin nebo Emby
 
-Oba servery **Jellyfin** (open-source) i **Emby** (komerční) fungují ve Flacboxu nativně. Klepněte na **Připojit ke cloudovému úložišti → Jellyfin** nebo **Emby**, zadejte URL svého serveru (něco jako `http://server-ip:8096`) a přihlašovací údaje, a vaše hudební knihovna je připravena ke streamování. Stejně jako u Plexu jsou knihovny v lokální síti automaticky uvedeny v části **Dostupná zařízení**.
+Oba servery **Jellyfin** (open-source) i **Emby** (komerční) fungují ve Flacboxu nativně. Klepněte na **Připojit cloudové úložiště → Jellyfin** nebo **Emby**, zadejte URL svého serveru (něco jako `http://server-ip:8096`) a přihlašovací údaje, a vaše hudební knihovna je připravena ke streamování. Stejně jako u Plexu jsou knihovny v lokální síti automaticky uvedeny v části **Dostupná zařízení**.
 
 ## Připojit Server Subsonic nebo Navidrome
 
-Flacbox hovoří API Subsonicu, což znamená, že funguje s **Subsonicем** samotným, **Navidrome** a každým dalším serverem kompatibilním se Subsonicem — včetně Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Klepněte na **Připojit ke cloudovému úložišti → Subsonic**, zadejte URL serveru a přihlašovací údaje, a knihovna se zobrazí na obrazovce Připojení. To je nejjednodušší způsob, jak dát Flacboxu přístup k vlastnoručně hostované hudební sbírce bez vystavení sdílené složky souborů.
+Flacbox hovoří API Subsonicu, což znamená, že funguje s **Subsonicем** samotným, **Navidrome** a každým dalším serverem kompatibilním se Subsonicem — včetně Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Klepněte na **Připojit cloudové úložiště → Subsonic**, zadejte URL serveru a přihlašovací údaje, a knihovna se zobrazí na obrazovce Připojení. To je nejjednodušší způsob, jak dát Flacboxu přístup k vlastnoručně hostované hudební sbírce bez vystavení sdílené složky souborů.
 
 ## Připojit k Objektovému Úložišti Kompatibilnímu s S3
 
-Pro vlastní hostitele a audiofily používající cloudové objektové úložiště obsahuje Flacbox konektor kompatibilní s S3. Klepněte na **Připojit ke cloudovému úložišti → Úložiště S3**, zadejte URL endpointu, oblast, přístupový klíč, tajný klíč a název bucketu. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a jakoukoliv jinou službou, která vystavuje endpoint S3-API.
+Pro vlastní hostitele a audiofily používající cloudové objektové úložiště obsahuje Flacbox konektor kompatibilní s S3. Klepněte na **Připojit cloudové úložiště → Úložiště S3**, zadejte URL endpointu, oblast, přístupový klíč, tajný klíč a název bucketu. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a jakoukoliv jinou službou, která vystavuje endpoint S3-API.
 
 ## Dostupná Zařízení
 
@@ -144,7 +144,7 @@ Wi-Fi Drive je pohodlná technologie, která umožňuje bezdrátový přenos sou
 ### Povolit Wi-Fi Drive
 
 - Otevřete aplikaci a přejděte na kartu **Připojení**.
-- Vyberte **Připojit přes Wi-Fi** pro přístup na hlavní obrazovku Wi-Fi Drive.
+- Vyberte **Připojit pomocí Wi-Fi** pro přístup na hlavní obrazovku Wi-Fi Drive.
 - (Volitelně) Nastavte uživatelské jméno a heslo pro vestavěný webový server, abyste chránili přístup.
 - Klepněte na **Spustit Wi-Fi Drive** pro aktivaci Wi-Fi Drive.
 
@@ -190,7 +190,7 @@ Jakmile jste připojili cloudovou úložnou službu, klepnutím na její ikonu z
 
 Horní panel nástrojů, pohodlně umístěný pod navigační lištou, nabízí několik užitečných akcí pro snadný přístup. Zobrazit nebo skrýt jej můžete jednoduše přejetím dolů.
 
-- **Hledat** — proveďte rychlé vyhledávání v aktuálním adresáři, čímž snadno najdete konkrétní soubory nebo složky.
+- **Vyhledat** — proveďte rychlé vyhledávání v aktuálním adresáři, čímž snadno najdete konkrétní soubory nebo složky.
 - **Pokračovat v přehrávání** — pokud je povoleno v nastavení aplikace, obnoví frontu přehrávače a poslední pozici médií pro aktuální složku. Praktický způsob, jak pokračovat tam, kde jste skončili.
 - **Přehrát vše** — prohledá aktuální složku a její podsložky a přidá všechny nalezené zvukové soubory do nové fronty přehrávače. Užitečné, když chcete přehrát každou stopu v adresáři.
 - **Přehrát vše náhodně** — jako Přehrát vše, ale před přidáním do fronty přehrávače soubory zamíchá. Skvělé pro znovuobjevování staré složky s hudbou.
@@ -203,7 +203,7 @@ Když otevřete složku, najdete sadu dostupných akcí klepnutím na tlačítko
 - **Nová složka** — vytvoří novou složku v aktuální složce. Skvělé pro udržení dobré struktury vaší knihovny.
 - **Povolit offline režim** — zapne offline režim pro aktuální složku. Offline režim jde nad rámec jednoduchého stahování: aktivně monitoruje složku na změny. Pokud online přidáte nové soubory, automaticky se zobrazí na vašem zařízení.
 - **Nahrát soubory** — nahraje soubory z vašeho zařízení do online složky. Tím budou přístupné odkudkoli prostřednictvím stejné cloudové služby.
-- **Hledat** — hledá konkrétní soubory v aktuální složce.
+- **Vyhledat** — hledá konkrétní soubory v aktuální složce.
 - **Seřadit** — seřadí soubory podle názvu, velikosti, data změny nebo metadat. Výchozí režim řazení odráží pořadí řazení na serveru, ale můžete jej změnit podle svých preferencí.
 - **Mřížka / Seznam** — přepínání mezi zobrazením tabulky a zobrazením miniatur. Tabulkové zobrazení ukazuje kompaktní seznam; zobrazení miniatur ukazuje velké náhledy obalů pro rychlou vizuální identifikaci.
 
@@ -213,7 +213,7 @@ Pokud potřebujete spravovat více souborů ve svém cloudovém úložišti, pou
 
 - **Aktivovat režim výběru** — klepněte na tlačítko **"..."** v pravém horním rohu a zvolte **Vybrat**.
 - **Zvolit soubory** — vedle každého souboru a složky se zobrazí zaškrtávací políčka. Klepnutím vyberte jednu nebo více položek.
-- **Provádět akce** — jakmile vyberete soubory nebo složky, budete mít přístup k Přehrát jako další, Přehrát později, Přidat do hudební knihovny, Přidat do seznamu skladeb, Kopírovat, Nahrát, Přesunout, Přejmenovat a Smazat.
+- **Provádět akce** — jakmile vyberete soubory nebo složky, budete mít přístup k Přehrát jako další, Přehrát později, Přidat do knihovny, Přidat do playlistu, Kopírovat, Nahrát, Přesunout, Přejmenovat a Smazat.
 
 Pokud dáváte přednost nakládání s připojeným cloudovým úložištěm pouze pro čtení (aby se předešlo náhodným mazáním), aktivujte Nastavení → Správce souborů → Upravit online soubory → Vypnout, abyste ze UI skryli všechny destruktivní operace.
 
@@ -223,10 +223,10 @@ Klepnutím na ikonu **"..."** poblíž názvu souboru odhalíte jeho nabídku ak
 
 - **Přehrát jako další** — vloží soubor na vrchol fronty přehrávače, takže se přehraje hned po aktuální stopě.
 - **Přehrát později** — přidá soubor na konec fronty přehrávače.
-- **Přidat do hudební knihovny** — zahrne soubor do vaší hudební knihovny, organizované podle interpreta, alba, žánru nebo skladatele.
-- **Přidat do seznamu skladeb** — přidá soubor do existujícího seznamu nebo vytvoří nový.
+- **Přidat do knihovny** — zahrne soubor do vaší hudební knihovny, organizované podle interpreta, alba, žánru nebo skladatele.
+- **Přidat do playlistu** — přidá soubor do existujícího seznamu nebo vytvoří nový.
 - **Upravit audio tagy** — otevře vestavěný editor tagů pro úpravu metadat. U online souborů se stopa dočasně stáhne, upraví a poté po potvrzení znovu nahraje.
-- **Přidat do oblíbených** — přidá soubor do vašeho seznamu oblíbených pro rychlý přístup.
+- **Přidat k oblíbeným** — přidá soubor do vašeho seznamu oblíbených pro rychlý přístup.
 - **Stáhnout** — stáhne soubor nebo složku do zařízení pro offline použití.
 - **Přejmenovat** — přejmenuje soubor přímo na vzdáleném úložišti.
 - **Přesunout** — přemístí soubor do jiné složky ve vašem cloudovém úložišti.
@@ -246,14 +246,14 @@ Pro každou složku ve vašem cloudovém úložišti máte k dispozici celou řa
 - **Přehrát vše** — nahradí aktuální frontu přehrávače všemi položkami ve vybrané složce.
 - **Přehrát jako další** — přidá celou složku na vrchol fronty přehrávače.
 - **Přehrát později** — připojí obsah složky na konec fronty přehrávače.
-- **Přidat do hudební knihovny** — zahrne obsah složky do vaší hudební knihovny.
-- **Přidat do seznamu skladeb** — přidá celou složku do seznamu. Máte také možnost vytvořit nový seznam; jeho název je automaticky vyplněn z názvu složky.
-- **Přidat do oblíbených** — přidá složku do oblíbených pro rychlý přístup.
+- **Přidat do knihovny** — zahrne obsah složky do vaší hudební knihovny.
+- **Přidat do playlistu** — přidá celou složku do seznamu. Máte také možnost vytvořit nový seznam; jeho název je automaticky vyplněn z názvu složky.
+- **Přidat k oblíbeným** — přidá složku do oblíbených pro rychlý přístup.
 - **Povolit offline režim** — jde nad rámec jednoduchého stahování, nepřetržitě monitoruje složku pro nové soubory a automaticky je stahuje v okamžiku, kdy se online zobrazí.
 - **Stáhnout** — stáhne veškerý obsah složky do zařízení pro offline přístup.
 - **Přejmenovat** — přejmenuje složku přímo na vzdáleném úložišti.
 - **Přesunout** — přemístí složku na jiné místo ve vašem cloudovém úložišti.
-- **Archivovat (ZIP)** — zabalí obsah složky do jednoho souboru ZIP (funkce Premium).
+- **Přidat do archivu** — zabalí obsah složky do jednoho souboru ZIP (funkce Premium).
 - **Smazat** — trvale odstraní složku a její obsah z cloudového úložiště. **Tato akce je nevratná.**
 
 ## Rychlý Přístup

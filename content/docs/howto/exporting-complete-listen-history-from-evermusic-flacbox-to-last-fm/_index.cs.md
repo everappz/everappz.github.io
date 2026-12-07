@@ -20,11 +20,11 @@ Scrobbling je jednoduchý způsob, jak automaticky uložit základní údaje, ja
 
 Svou historii poslechu můžete nahrát na [Last.fm](http://Last.fm) z aplikací Evermusic a Flacbox pomocí bezplatného nástroje a my vás provedeme, jak na to.
 
-Otevřete sekci 'Hudební knihovna' aplikace a přejděte do sekce 'Rychlý přístup'. Klepněte na položku nabídky 'Nedávné'.
+Otevřete sekci 'Knihovna' aplikace a přejděte do sekce 'Rychlý přístup'. Klepněte na položku nabídky 'Nedávné'.
 
 ![obrazovka hudební knihovny](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Na obrazovce 'Nedávné' klepněte na tlačítko 'Více' v pravém horním rohu pro aktivaci nabídky 'Další akce'. Klepněte na položku nabídky 'Exportovat seznam skladeb'.
+Na obrazovce 'Nedávné' klepněte na tlačítko 'Více' v pravém horním rohu pro aktivaci nabídky 'Další akce'. Klepněte na položku nabídky 'Exportovat seznam'.
 
 ![obrazovka nedávných](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

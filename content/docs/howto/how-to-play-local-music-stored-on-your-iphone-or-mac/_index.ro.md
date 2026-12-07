@@ -1,151 +1,151 @@
 ---
-title: "Cum sa redai muzica locala stocata pe iPhone sau Mac"
+title: "Cum să redați muzică locală stocată pe iPhone sau Mac"
 date: 2023-09-05
 readingTime: 3
-tags: ["muzica locala", "muzica offline", "player muzical", "iPhone", "Mac", "Evermusic", "Flacbox", "aplicatie muzica iOS", "redare fisiere locale", "muzica de pe dispozitiv", "redare audio", "cum sa"]
-keywords: ["cum sa redai muzica locala pe iPhone", "redare muzica din stocarea dispozitivului", "player muzical offline iOS", "tutorial aplicatie Evermusic", "player FLAC Flacbox", "redare fisiere locale iOS", "biblioteca muzicala Mac", "aplicatie muzicala pentru fisiere locale", "iPhone redare melodii descarcate", "cum sa folosesti Evermusic cu fisiere locale"]
+tags: ["muzică locală", "muzică offline", "player muzical", "iPhone", "Mac", "Evermusic", "Flacbox", "aplicație muzică iOS", "redare fișiere locale", "muzica de pe dispozitiv", "redare audio", "cum să"]
+keywords: ["cum să redați muzică locală pe iPhone", "redare muzică din stocarea dispozitivului", "player muzical offline iOS", "tutorial aplicație Evermusic", "player FLAC Flacbox", "redare fișiere locale iOS", "bibliotecă muzicală Mac", "aplicație muzicală pentru fișiere locale", "iPhone redare melodii descărcate", "cum să folosiți Evermusic cu fișiere locale"]
 ---
 
 {{< ls-author-byline >}}
 
 
-**Rezumat:** Instaleaza [Evermusic](/products/evermusic) (MP3/WAV) sau [Flacbox](/products/flacbox) (FLAC/DSD), deschide orice fisier audio sau folder local si incepe redarea. Adauga foldere la **Preferinte** pentru acces rapid, importa piese in Biblioteca muzicala sau creeaza **Liste de redare**.
+**Rezumat:** Instalați [Evermusic](/products/evermusic) (MP3/WAV) sau [Flacbox](/products/flacbox) (FLAC/DSD), deschideți orice fișier audio sau folder local și începeți redarea. Adăugați foldere la **Favorite** pentru acces rapid, importați piese în Biblioteca muzicală sau creați **Liste de redare**.
 
-In era digitala, serviciile de streaming au schimbat modul in care ascultam muzica, dar exista ceva special in muzica pe care am colectionat-o de-a lungul anilor pe Mac-uri, PC-uri sau unitati externe.
+În era digitală, serviciile de streaming au schimbat modul în care ascultăm muzică, dar există ceva special în muzica pe care am colecționat-o de-a lungul anilor pe Mac-uri, PC-uri sau unități externe.
 
-Aceste melodii locale pretioase au o semnificatie personala si nostalgie. Din fericire, redarea acestei muzici pe iPhone si Mac este inca posibila si placuta. Fie ca vrei sa retraiesti amintiri sau sa te bucuri de colectia ta unica offline, acest ghid iti va arata cum.
+Aceste melodii locale prețioase au o semnificație personală și nostalgie. Din fericire, redarea acestei muzici pe iPhone și Mac este încă posibilă și plăcută. Fie că doriți să retrăiți amintiri sau să vă bucurați de colecția dvs. unică offline, acest ghid vă va arăta cum.
 
-Vom explora metode si instrumente pentru a reda fara probleme muzica locala pe dispozitivele tale Apple, transformandu-le in sali de concert personale pentru melodiile tale preferate. Daca esti pregatit sa deblochezi potentialul iPhone-ului si Mac-ului tau pentru muzica locala, sa incepem aceasta calatorie muzicala impreuna!
+Vom explora metode și instrumente pentru a reda fără probleme muzica locală pe dispozitivele dvs. Apple, transformându-le în săli de concert personale pentru melodiile dvs. preferate. Dacă sunteți pregătit să deblocați potențialul iPhone-ului și Mac-ului dvs. pentru muzica locală, să începem această călătorie muzicală împreună!
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_fdc1e0845775498e844fbfafd92f9453~mv2.png" alt="evermusic on the app store" width="400" >}}
 
-## Pasul 1: Incepe cu Evermusic (pentru formate audio standard) sau Flacbox (pentru muzica fara pierderi)
+## Pasul 1: Începeți cu Evermusic (pentru formate audio standard) sau Flacbox (pentru muzică fără pierderi)
 
-Pentru a incepe calatoria in lumea muzicii locale pe iPhone si Mac, incepe prin a instala fie Evermusic (pentru formate audio standard precum mp3 si wav), fie Flacbox (pentru muzica fara pierderi in dsd si flac). Ambele aplicatii sunt disponibile pentru iOS si MacOS si le poti descarca gratuit.
+Pentru a începe călătoria în lumea muzicii locale pe iPhone și Mac, începeți prin a instala fie Evermusic (pentru formate audio standard precum mp3 și wav), fie Flacbox (pentru muzică fără pierderi în dsd și flac). Ambele aplicații sunt disponibile pentru iOS și MacOS și le puteți descărca gratuit.
 
 {{< ls-app-details ids="885367198, 1097564256, 1564384601, 1594027432" notes="false" >}}
 
 
-## Pasul 2: Redarea fisierelor locale de pe dispozitivul tau
+## Pasul 2: Redarea fișierelor locale de pe dispozitivul dvs.
 
-Dupa ce ai instalat aplicatia, deschide ecranul "Local Files" si deruleaza in jos pana la sectiunea "Files on this iPhone". De acolo, alege "Open files..." daca trebuie sa selectezi mai multe fisiere audio sau "Open folder..." daca vrei sa alegi un folder de muzica. Aplicatia va scana continutul folderului si toate fisierele audio gasite vor fi selectate.
+După ce ați instalat aplicația, deschideți ecranul "Fișiere locale" și derulați în jos până la secțiunea "Fișiere de pe acest iPhone". De acolo, alegeți "Deschideți fișierele..." dacă trebuie să selectați mai multe fișiere audio sau "Deschideți un folder..." dacă doriți să alegeți un folder de muzică. Aplicația va scana conținutul folderului și toate fișierele audio găsite vor fi selectate.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
-Pe urmatorul ecran, apasa pe elementul "Browse" din bara de file de jos si deruleaza pana la sectiunea "Locations". Selecteaza elementul de meniu "On My iPhone".
+Pe următorul ecran, apăsați pe elementul "Browse" din bara de file de jos și derulați până la secțiunea "Locations". Selectați elementul de meniu "On My iPhone".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_67b3f80c255b4be59588bfab8d978588~mv2.png" alt="system files picker" width="400" >}}
 
-Navigheaza la folderul tau de muzica si apasa "Open" pentru a confirma selectia folderului curent.
+Navigați la folderul dvs. de muzică și apăsați "Open" pentru a confirma selecția folderului curent.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternativ, daca ai ales "Open files..." initial, selecteaza fisierele pe care vrei sa le deschizi si apasa "Open" pentru a confirma selectia ta.
+Alternativ, dacă ați ales "Deschideți fișierele..." inițial, selectați fișierele pe care doriți să le deschideți și apăsați "Open" pentru a confirma selecția.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Dupa ce apesi "Open," va aparea un player audio pe ecran complet, iar fisierele vor fi adaugate in coada playerului. Aceste fisiere vor fi redate direct din locatia selectata fara a fi copiate in pachetul aplicatiei. Daca preferi sa copiezi fisierele in aplicatie de fiecare data cand le deschizi, navigheaza la **Setari** - "File manager" - "Copy files during opening" si selecteaza "Always copy files during opening."
+După ce apăsați "Open," va apărea un player audio pe ecran complet, iar fișierele vor fi adăugate în coada playerului. Aceste fișiere vor fi redate direct din locația selectată fără a fi copiate în pachetul aplicației. Dacă preferați să copiați fișierele în aplicație de fiecare dată când le deschideți, navigați la **Setări** - "Gestionare fișiere" - "La deschiderea fișierelor externe în această aplicație" și selectați "Copiați întotdeauna fișierele la deschidere."
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
-## Pasul 3: Adaugarea unui folder de pe dispozitiv la Preferinte pentru acces rapid
+## Pasul 3: Adăugarea unui folder de pe dispozitiv la Favorite pentru acces rapid
 
-Poti simplifica procesul adaugand un folder de pe dispozitiv la **Preferinte**. In acest fel, nu va trebui sa repeti pasii de mai sus de fiecare data cand vrei sa redai muzica. Pentru aceasta, deschide ecranul "Local Files" si deruleaza pana la sectiunea "Quick access". Apasa **Preferinte** pentru a accesa ecranul "Favorite files".
+Puteți simplifica procesul adăugând un folder de pe dispozitiv la **Favorite**. În acest fel, nu va trebui să repetați pașii de mai sus de fiecare dată când doriți să redați muzică. Pentru aceasta, deschideți ecranul "Fișiere locale" și derulați până la secțiunea "Acces rapid". Apăsați **Favorite** pentru a accesa ecranul "Fișiere favorite".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Apasa butonul **Mai multe actiuni** (reprezentat de trei puncte) in coltul din dreapta sus si selecteaza elementul de meniu "Add folder".
+Apăsați butonul **Mai multe acțiuni** (reprezentat de trei puncte) în colțul din dreapta sus și selectați elementul de meniu "Adăugați folder".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-Apasa "Files on this iPhone" pentru a deschide selectorul de fisiere al sistemului.
+Apăsați "Fișiere de pe acest iPhone" pentru a deschide selectorul de fișiere al sistemului.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
-Navigheaza in interiorul folderului care contine fisierele tale audio si apasa "Open" pentru a confirma selectia ta.
+Navigați în interiorul folderului care conține fișierele dvs. audio și apăsați "Open" pentru a confirma selecția.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-Folderul tau va fi adaugat la "Favorite files," oferindu-ti acces rapid la muzica ta.
+Folderul dvs. va fi adăugat la "Fișiere favorite," oferindu-vă acces rapid la muzica dvs.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
-## Pasul 4: Importarea fisierelor locale de pe iPhone in Biblioteca muzicala
+## Pasul 4: Importarea fișierelor locale de pe iPhone în Biblioteca muzicală
 
-Daca vrei sa faci mai mult decat sa redai fisiere audio de pe iPhone sau iPad si preferi sa le organizezi in Biblioteca muzicala, urmeaza acesti pasi:
+Dacă doriți să faceți mai mult decât să redați fișiere audio de pe iPhone sau iPad și preferați să le organizați în Biblioteca muzicală, urmați acești pași:
 
-1. Deschide ecranul "Music library".
+1. Deschideți ecranul "Bibliotecă".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Apasa butonul cu trei puncte in coltul din dreapta sus si selecteaza "+ Add music."
+2. Apăsați butonul cu trei puncte în colțul din dreapta sus și selectați "+ Adăugați fișiere."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. Pe urmatorul ecran, selecteaza elementul de meniu "Local files".
+3. Pe următorul ecran, selectați elementul de meniu "Fișiere locale".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Deruleaza in jos pana la sectiunea "Files on this iPhone" si apasa "Open files..."
+4. Derulați în jos până la secțiunea "Fișiere de pe acest iPhone" și apăsați "Deschideți fișierele..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
-5. Selecteaza fisierele de pe dispozitiv si apasa "Open" pentru a confirma selectia ta.
+5. Selectați fișierele de pe dispozitiv și apăsați "Open" pentru a confirma selecția.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5799a1e4b52e49b1946a77970daf40c5~mv2.png" alt="selected audio files" width="400" >}}
 
-## Pasul 5: Adaugarea fisierelor locale de pe iPhone intr-o lista de redare
+## Pasul 5: Adăugarea fișierelor locale de pe iPhone într-o listă de redare
 
-Pentru a adauga fisiere locale de pe dispozitiv intr-o **Lista de redare**, urmeaza acesti pasi:
+Pentru a adăuga fișiere locale de pe dispozitiv într-o **Listă de redare**, urmați acești pași:
 
-1. Deschide ecranul **Liste de redare**.
-2. Apasa butonul mai mult in coltul din dreapta sus.
-3. Selecteaza "+ New playlist" din meniu.
+1. Deschideți ecranul **Liste de redare**.
+2. Apăsați butonul mai mult în colțul din dreapta sus.
+3. Selectați "+ Listă de redare nouă" din meniu.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
-4. Introdu un nume pentru noua ta **Lista de redare**.
+4. Introduceți un nume pentru noua dvs. **Listă de redare**.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. Pe urmatorul ecran, selecteaza optiunea "Local files".
+5. Pe următorul ecran, selectați opțiunea "Fișiere locale".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Deruleaza in jos pana la sectiunea "Files on this iPhone" si apasa "Open files..."
+6. Derulați în jos până la secțiunea "Fișiere de pe acest iPhone" și apăsați "Deschideți fișierele..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
-7. Selecteaza fisierele audio pe care vrei sa le adaugi si apasa "Open" pentru a confirma selectia ta.
+7. Selectați fișierele audio pe care doriți să le adăugați și apăsați "Open" pentru a confirma selecția.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40bfea8b45b542d0a3f92f59203d461d~mv2.png" alt="selected audio files" width="400" >}}
 
-8. Fisierele vor fi adaugate intr-o **Lista de redare**, iar tu poti schimba ordinea melodiilor si efectua alte actiuni folosind butonul mai mult din coltul din dreapta sus.
+8. Fișierele vor fi adăugate într-o **Listă de redare**, iar dumneavoastră puteți schimba ordinea melodiilor și efectua alte acțiuni folosind butonul mai mult din colțul din dreapta sus.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_7a22420b2fcc43a59c745b93e7fb53e6~mv2.png" alt="playlist with local files screen" width="400" >}}
 
 ## Concluzie
 
-Cu acesti pasi simpli, poti debloca intregul potential al iPhone-ului si Mac-ului tau ca platforma definitiva pentru a te bucura de colectia ta pretioasa de muzica locala. Spune adio limitarilor serviciilor de streaming si redescopera magia **Listelor de redare** si melodiilor curatiate personal. Calatoria ta muzicala este la doar cateva atingeri distanta!
+Cu acești pași simpli, puteți debloca întregul potențial al iPhone-ului și Mac-ului dvs. ca platformă definitivă pentru a vă bucura de colecția dvs. prețioasă de muzică locală. Spuneți adio limitărilor serviciilor de streaming și redescoperiți magia **Listelor de redare** și melodiilor curatoriate personal. Călătoria dvs. muzicală este la doar câteva atingeri distanță!
 
 ## FAQ
 
-{{% ls-details title="Ce formate audio pot reda Evermusic si Flacbox?" closed="true" %}}
-Evermusic reda MP3, WAV, AAC, M4A si alte formate standard. Flacbox adauga suport pentru FLAC, DSD, OGG, OPUS, APE, WMA si ALAC.
+{{% ls-details title="Ce formate audio pot reda Evermusic și Flacbox?" closed="true" %}}
+Evermusic redă MP3, WAV, AAC, M4A și alte formate standard. Flacbox adaugă suport pentru FLAC, DSD, OGG, OPUS, APE, WMA și ALAC.
 {{% /ls-details %}}
 
-{{% ls-details title="Aceste aplicatii copiaza fisierele in stocarea aplicatiei?" closed="true" %}}
-Implicit, fisierele sunt redate din locatia lor originala fara a fi copiate. Pentru a schimba acest comportament, activeaza "Always copy files during opening" in **Setari** > File manager.
+{{% ls-details title="Aceste aplicații copiază fișierele în stocarea aplicației?" closed="true" %}}
+Implicit, fișierele sunt redate din locația lor originală fără a fi copiate. Pentru a schimba acest comportament, activați "Copiați întotdeauna fișierele la deschidere" în **Setări** > Gestionare fișiere.
 {{% /ls-details %}}
 
-{{% ls-details title="Pot organiza muzica locala dupa artist si album?" closed="true" %}}
-Da. Importa fisierele in Biblioteca muzicala (Pasul 4) si aplicatia citeste metadatele pentru a grupa piesele dupa Artist, Album, Gen si Compozitor.
+{{% ls-details title="Pot organiza muzica locală după artist și album?" closed="true" %}}
+Da. Importați fișierele în Biblioteca muzicală (Pasul 4) și aplicația citește metadatele pentru a grupa piesele după Artist, Album, Gen și Compozitor.
 {{% /ls-details %}}
 
-{{% ls-details title="Cum transfer muzica de pe computer pe iPhone?" closed="true" %}}
-Foloseste iTunes File Sharing (USB), WiFi Drive (wireless) sau SMB (streaming). Vezi ghidul nostru detaliat: [Transfera si reda fisiere locale pe iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/).
+{{% ls-details title="Cum transfer muzică de pe computer pe iPhone?" closed="true" %}}
+Folosiți iTunes File Sharing (USB), WiFi Drive (wireless) sau SMB (streaming). Consultați ghidul nostru detaliat: [Transferați și redați fișiere locale pe iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/).
 {{% /ls-details %}}
 
-{{% ls-details title="Sunt Evermusic si Flacbox gratuite?" closed="true" %}}
-Da, ambele aplicatii sunt gratuite de descarcat cu functii de baza incluzand redare, egalizator si streaming in cloud. Versiunile gratuite au cateva limitari (numar de **Liste de redare**, conturi cloud, foldere offline). Trecerea la Premium elimina aceste limitari.
+{{% ls-details title="Sunt Evermusic și Flacbox gratuite?" closed="true" %}}
+Da, ambele aplicații sunt gratuite de descărcat cu funcții de bază incluzând redare, egalizator și streaming în cloud. Versiunile gratuite au câteva limitări (număr de **Liste de redare**, conturi cloud, foldere offline). Trecerea la Premium elimină aceste limitări.
 {{% /ls-details %}}

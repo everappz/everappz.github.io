@@ -121,9 +121,9 @@ Poistaaksesi äänitiedostoja, jotka on kopioitu tietokoneeltasi iOS-sovelluksee
 #### Sisäänrakennetun tiedostonhallinnan avulla  
 
 1. Avaa "Paikalliset tiedostot" -osio.
-2. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa ja valitse "Valita"-valikkokohta.
+2. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa ja valitse "Valitse"-valikkokohta.
 3. Valitse tiedostot, jotka haluat poistaa.
-4. Napauta "Poistaa"-toimintoa. Jos tämä toiminto ei ole heti näkyvissä, napauta "Lisää toimintoja" -valikkoa.
+4. Napauta "Poista"-toimintoa. Jos tämä toiminto ei ole heti näkyvissä, napauta "Lisää toimintoja" -valikkoa.
 5. Vahvista poisto ponnahdusviestissä.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Valitse tiedostoja" width="400" >}}

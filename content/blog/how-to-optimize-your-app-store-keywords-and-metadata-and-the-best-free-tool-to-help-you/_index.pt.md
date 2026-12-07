@@ -16,39 +16,39 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Por Que as Palavras-chave da App Store Determinam Seus Downloads
+## Porque é que as Palavras-chave da App Store Determinam os Seus Downloads
 
-**Resumo:** Cada caractere no título, subtítulo e campo de palavras-chave da App Store afeta o ranking de pesquisa. Este guia cobre as regras para otimizar cada campo e apresenta o [AppKeywords.pro](https://appkeywords.pro) — uma ferramenta gratuita, privada e baseada em navegador que valida metadados, detecta duplicatas e exporta JSON para workflows Fastlane.
+**Resumo:** Cada carácter no título, subtítulo e campo de palavras-chave da App Store afeta a classificação nas pesquisas. Este guia aborda as regras para otimizar cada campo e apresenta o [AppKeywords.pro](https://appkeywords.pro) — uma ferramenta gratuita, privada e baseada no navegador que valida metadados, deteta duplicados e exporta JSON para fluxos de trabalho Fastlane.
 
 Metadados otimizados levam a:
 
-- Maior visibilidade nas buscas
+- Maior visibilidade nas pesquisas
 - Mais downloads orgânicos
-- Alcance mais amplo entre locais
-- Melhor ranking sem anúncios pagos
+- Maior alcance entre regiões
+- Melhor classificação sem anúncios pagos
 
-Gerenciar isso manualmente em vários idiomas é tedioso e propenso a erros. A [Ferramenta de Otimização de Palavras-chave da App Store](https://appkeywords.pro) resolve isso.
+Gerir isto manualmente em vários idiomas é fastidioso e propenso a erros. A [Ferramenta de Otimização de Palavras-chave da App Store](https://appkeywords.pro) resolve isso.
 
 ## O Que É o AppKeywords.pro?
 
-[AppKeywords.pro](https://appkeywords.pro) é uma ferramenta ASO gratuita e leve que roda inteiramente no seu navegador. Sem cadastro, sem rastreamento, sem processamento no servidor.
+O [AppKeywords.pro](https://appkeywords.pro) é uma ferramenta ASO gratuita e leve que funciona inteiramente no seu navegador. Sem registo, sem rastreamento, sem processamento no servidor.
 
-### Recursos Principais
+### Funcionalidades Principais
 
-- **100% local** — sem login, sem coleta de dados, tudo fica no seu navegador
+- **100% local** — sem início de sessão, sem recolha de dados, tudo fica no seu navegador
 - **Contagem de caracteres em tempo real** para título (30 caracteres), subtítulo (30 caracteres) e palavras-chave (100 caracteres)
-- **Otimização com um clique** — normaliza vírgulas, remove espaços, elimina duplicatas
-- **Bolhas visuais de palavras-chave** — azul para únicas, vermelho para duplicatas
-- **Salvamento automático** via localStorage — feche a aba e continue depois
+- **Otimização com um clique** — normaliza vírgulas, remove espaços, elimina duplicados
+- **Bolhas visuais de palavras-chave** — azul para únicas, vermelho para duplicados
+- **Gravação automática** via localStorage — feche o separador e continue mais tarde
 - **Importação/exportação JSON** para integração com Fastlane CI/CD
 
 ![](/blog/how-to-optimize-your-app-store-keywords-and-metadata-and-the-best-free-tool-to-help-you/21260c_d61d1cc8c0a341e08f1b3e8f4c0a3f38~mv2.png)
 
-## Como Otimizar Seus Metadados da App Store (Passo a Passo)
+## Como Otimizar os Seus Metadados da App Store (Passo a Passo)
 
-### 1. Insira Seu Título, Subtítulo e Palavras-chave
+### 1. Introduza o Seu Título, Subtítulo e Palavras-chave
 
-Cada locale tem três campos com limites de caracteres da Apple aplicados em tempo real:
+Cada região tem três campos com limites de caracteres da Apple aplicados em tempo real:
 
 - **Título** — máximo 30 caracteres
 - **Subtítulo** — máximo 30 caracteres
@@ -56,22 +56,22 @@ Cada locale tem três campos com limites de caracteres da Apple aplicados em tem
 
 ### 2. Execute o Otimizador
 
-Clique em **Optimize** para automaticamente:
+Clique em **Optimize** para, automaticamente:
 
 - Substituir espaços por vírgulas
 - Normalizar caracteres de vírgula internacionais
 - Remover vírgulas e espaços em excesso
-- Detectar palavras-chave já presentes no título ou subtítulo
-- Exibir bolhas de palavras-chave (clique em qualquer bolha para removê-la)
+- Detetar palavras-chave já presentes no título ou subtítulo
+- Apresentar bolhas de palavras-chave (clique em qualquer bolha para a remover)
 
-### 3. Confie no Salvamento Automático
+### 3. Confie na Gravação Automática
 
-Todas as alterações persistem no localStorage do navegador. Sem conta necessária, sem dados enviados a servidor. Feche e reabra a aba — seu trabalho continua lá.
+Todas as alterações persistem no localStorage do navegador. Sem necessidade de conta, sem dados enviados para servidores. Feche e reabra o separador — o seu trabalho continua lá.
 
 ### 4. Importar e Exportar JSON
 
-- **Importe** um arquivo `.json` salvo anteriormente para continuar editando
-- **Exporte** seus metadados para backup ou pipelines CI/CD
+- **Importe** um ficheiro `.json` guardado anteriormente para continuar a editar
+- **Exporte** os seus metadados para cópia de segurança ou pipelines CI/CD
 
 ### 5. Integrar com Fastlane
 
@@ -82,26 +82,26 @@ meta_to_json_dict.sh       # Converts Fastlane metadata into JSON
 json_dict_to_meta.sh       # Converts JSON back into Fastlane folders
 ```
 
-Esses scripts permitem transferir metadados entre a estrutura de pastas do Fastlane e a ferramenta de otimização durante o deploy do aplicativo.
+Estes scripts permitem transferir metadados entre a estrutura de pastas do Fastlane e a ferramenta de otimização durante a implementação da aplicação.
 
-## Melhores Práticas ASO para Rankings Mais Altos
+## Melhores Práticas ASO para Melhores Classificações
 
-- **Use palavras-chave baseadas em intenção** — evite palavras genéricas como "app" ou "mobile"
-- **Nunca duplique palavras-chave** entre título, subtítulo e campo de palavras-chave (Apple ignora duplicatas)
+- **Utilize palavras-chave baseadas na intenção** — evite palavras genéricas como "app" ou "mobile"
+- **Nunca duplique palavras-chave** entre título, subtítulo e campo de palavras-chave (a Apple ignora duplicados)
 - **Preencha todos os 100 caracteres** no campo de palavras-chave
-- **Localize metadados** para cada mercado principal que você visa
-- **Atualize palavras-chave trimestralmente** com base em analytics de busca e tendências sazonais
-- **Separe palavras-chave com vírgulas, sem espaços** para maximizar o uso de caracteres
+- **Localize os metadados** para cada mercado principal a que se dirige
+- **Atualize as palavras-chave trimestralmente** com base em análises de pesquisa e tendências sazonais
+- **Separe as palavras-chave com vírgulas, sem espaços** para maximizar a utilização de caracteres
 
 ## Comece Agora
 
-Otimização da App Store não requer ferramentas caras. Com planejamento inteligente e [AppKeywords.pro](https://appkeywords.pro), você pode melhorar a visibilidade e downloads orgânicos do seu app em minutos.
+A otimização da App Store não requer ferramentas caras. Com um planeamento inteligente e o [AppKeywords.pro](https://appkeywords.pro), pode melhorar a visibilidade e os downloads orgânicos da sua app em minutos.
 
-Experimente agora — seu próximo usuário está a uma busca de distância.
+Experimente agora — o seu próximo utilizador está à distância de uma pesquisa.
 
 ## Contribua para o Projeto
 
-A ferramenta é open source. Relatórios de bugs, sugestões de recursos e pull requests são bem-vindos.
+A ferramenta é open source. Relatórios de erros, sugestões de funcionalidades e pull requests são bem-vindos.
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://github.com/everappz/app-store-keyword-optimizer/tree/main" title="appkeywords.pro on GitHub" icon="github" tag= "open source" >}}
@@ -112,21 +112,21 @@ A ferramenta é open source. Relatórios de bugs, sugestões de recursos e pull 
 ## Perguntas Frequentes
 
 {{% ls-details title="O AppKeywords.pro é realmente gratuito?" closed="true" %}}
-Sim. É uma ferramenta totalmente open source, baseada em navegador, sem cadastro, sem anúncios e sem coleta de dados. Seus metadados nunca saem do dispositivo.
+Sim. É uma ferramenta totalmente open source, baseada no navegador, sem registo, sem anúncios e sem recolha de dados. Os seus metadados nunca saem do dispositivo.
 {{% /ls-details %}}
 
-{{% ls-details title="Esta ferramenta funciona para múltiplas localizações da App Store?" closed="true" %}}
-Sim. Você pode adicionar metadados para cada locale independentemente, e a exportação inclui todos os idiomas em um único arquivo JSON compatível com Fastlane.
+{{% ls-details title="Esta ferramenta funciona para várias localizações da App Store?" closed="true" %}}
+Sim. Pode adicionar metadados para cada região de forma independente, e a exportação inclui todos os idiomas num único ficheiro JSON compatível com o Fastlane.
 {{% /ls-details %}}
 
 {{% ls-details title="Devo repetir palavras-chave do título no campo de palavras-chave?" closed="true" %}}
-Não. Apple já indexa palavras do seu título e subtítulo. Repeti-las no campo de palavras-chave desperdiça caracteres.
+Não. A Apple já indexa as palavras do seu título e subtítulo. Repeti-las no campo de palavras-chave desperdiça caracteres.
 {{% /ls-details %}}
 
 {{% ls-details title="Com que frequência devo atualizar as palavras-chave da App Store?" closed="true" %}}
-Revise e atualize suas palavras-chave pelo menos uma vez por trimestre. Ajuste antes se notar quedas de ranking ou mudanças sazonais no comportamento de busca.
+Reveja e atualize as suas palavras-chave pelo menos uma vez por trimestre. Ajuste mais cedo se notar quedas na classificação ou alterações sazonais no comportamento de pesquisa.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso usar esta ferramenta com Fastlane?" closed="true" %}}
+{{% ls-details title="Posso utilizar esta ferramenta com o Fastlane?" closed="true" %}}
 Sim. O repositório GitHub inclui scripts shell para converter entre a estrutura de pastas de metadados do Fastlane e o formato JSON usado pelo AppKeywords.pro.
 {{% /ls-details %}}

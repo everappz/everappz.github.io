@@ -61,7 +61,7 @@ Elke keer dat je op de knop **Audiobladwijzer** tikt, wordt er een nieuwe bladwi
 
 Om naadloos hervatten van afspelen in te schakelen:
 
-1. Ga in de app naar **Instellingen > Audio Player > Algemeen** en schakel **Audiospelerstatus Opslaan** in.  
+1. Ga in de app naar **Instellingen > Audiospeler > Algemeen** en schakel **Afspeelwachtrij opslaan** in. Om ook elk bestand te hervatten vanaf het exacte punt waar je stopte, schakel je **Afspeelpositie opslaan** in.  
 2. Met deze instelling ingeschakeld, als de app is gesloten of verwijderd, toont de widget een actieve afspeelknop. Door erop te tikken wordt de app op de achtergrond heropend en het afspelen hervat vanaf de laatst opgeslagen positie.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Kies Klein voor basis afspelen/pauzeren en favorieten. Kies Medium als je knoppe
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik de widget gebruiken om een audioboek te hervatten?" closed="true" %}}
-Ja. Schakel "Audiospelerstatus Opslaan" in bij Instellingen, en de widget hervat het afspelen vanaf je laatste positie, zelfs nadat de app is gesloten.
+Ja. Schakel "Afspeelwachtrij opslaan" en "Afspeelpositie opslaan" in bij Instellingen > Audiospeler > Algemeen, en de widget hervat het afspelen vanaf je laatste positie, zelfs nadat de app is gesloten.
 {{% /ls-details %}}
 
 {{% ls-details title="Zijn de widgets beschikbaar op iPad?" closed="true" %}}

@@ -24,11 +24,11 @@ Everdisk muuttaa iPhonen tai iPadin langattomaksi levyksi, joka jakaa tiedostot,
 {{% ls-details title="Mikä Everdisk on?" closed="true" %}}
 Everdisk on **langaton levysovellus** iPhonelle ja iPadille. Se muuttaa laitteesi keskukseksi, joka jakaa valitsemasi tiedostot, kuvat, videot ja musiikin kaiken paikallisverkossasi olevan kanssa, ja se yhdistää myös muihin palvelimiin, joten voit selata ja suoratoistaa niiden tiedostoja.<br><br>
 
-Se pyörittää viittä palvelinta kerralla - **DLNA** televisioille, **HTTP** selaimille, **WebDAV** Finderille/Windowsille/Linuxille, **SMB** verkkolevynä Macille, Windowsille ja Linuxille valinnaisella salauksella ja **FTP** tiedostosovelluksille - joten jokainen laite yhdistää haluamallaan tavalla. Ei tilejä eikä pilveä: napautat **Aloita** ja olet valmis. Mukana on myös tiedostonhallinta, mediasoitin, kuvagalleria, asiakirjojen skannaus PDF-muotoon sekä pakkaus ja purku.
+Se pyörittää viittä palvelinta kerralla - **DLNA** televisioille, **HTTP** selaimille, **WebDAV** Finderille/Windowsille/Linuxille, **SMB** verkkolevynä Macille, Windowsille ja Linuxille valinnaisella salauksella ja **FTP** tiedostosovelluksille - joten jokainen laite yhdistää haluamallaan tavalla. Ei tilejä eikä pilveä: napautat **KÄYNNISTÄ** ja olet valmis. Mukana on myös tiedostonhallinta, mediasoitin, kuvagalleria, asiakirjojen skannaus PDF-muotoon sekä pakkaus ja purku.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten Everdisk toimii?" closed="true" %}}
-Kun napautat **Aloita**, Everdisk muuttaa laitteesi paikallisverkon palvelimeksi ja jakaa valitsemasi sisällön. Viisi eri yhteystapaa toimii samaan aikaan, jotta eri laitteet voivat yhdistää haluamallaan tavalla:<br><br>
+Kun napautat **KÄYNNISTÄ**, Everdisk muuttaa laitteesi paikallisverkon palvelimeksi ja jakaa valitsemasi sisällön. Viisi eri yhteystapaa toimii samaan aikaan, jotta eri laitteet voivat yhdistää haluamallaan tavalla:<br><br>
 
 - **DLNA** - älytelevisiot ja mediasoittimet löytävät laitteesi automaattisesti ja näyttävät mediasi esikatselukuvineen.<br>
 - **HTTP** - kuka tahansa avaa linkin selaimessa selatakseen ja ladatakseen tiedostojasi.<br>
@@ -44,13 +44,13 @@ En. Everdisk ei tarvitse tiliä eikä internetyhteyttä. Se toimii kokonaan **pa
 {{% /ls-details %}}
 
 {{% ls-details title="Miten aloitan jakamisen?" closed="true" %}}
-Avaa **Jakaminen**-välilehti, napauta **Mitä jaetaan** ja valitse tiedostosi, kuvasi ja/tai musiikkisi, ja napauta sitten isoa **Aloita**-painiketta. **Miten yhdistetään** -osio näyttää tämän jälkeen tarkat osoitteet, joilla muut laitteet yhdistävät. Napauta **Lopeta** ottaaksesi kaiken taas pois verkosta.
+Avaa **Jakaminen**-välilehti, napauta **Mitä jaetaan** ja valitse tiedostosi, kuvasi ja/tai musiikkisi, ja napauta sitten isoa **KÄYNNISTÄ**-painiketta. **Miten yhdistät** -osio näyttää tämän jälkeen tarkat osoitteet, joilla muut laitteet yhdistävät. Napauta **PYSÄYTÄ** ottaaksesi kaiken taas pois verkosta.
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä voin jakaa?" closed="true" %}}
 Kolmenlaista sisältöä missä tahansa yhdistelmässä:<br><br>
 
-- **Tiedostot ja kansiot** - sovelluksen Asiakirjat-kansio (jaettu oletuksena) sekä mitkä tahansa kansiot tai yksittäiset tiedostot, jotka lisäät toiminnoilla **Lisää kansio** ja **Lisää tiedosto**.<br>
+- **Tiedostot ja kansiot** - sovelluksen Dokumentit-kansio (jaettu oletuksena) sekä mitkä tahansa kansiot tai yksittäiset tiedostot, jotka lisäät toiminnoilla **Lisää kansio** ja **Lisää tiedosto**.<br>
 - **Kuvat ja videot** - koko kuvakirjastosi toiminnolla **Salli pääsy koko kuvakirjastoon** tai vain valitut kohteet toiminnolla **Lisää kuvia**.<br>
 - **Musiikki** - koko musiikkikirjastosi toiminnolla **Salli pääsy koko musiikkikirjastoon** tai valitut kappaleet toiminnolla **Lisää kappaleita**.<br><br>
 
@@ -59,7 +59,7 @@ Sinun on valittava vähintään yksi asia ennen kuin jakaminen voi alkaa. Suojat
 
 {{% ls-details title="Miten jaan kuvia tietokoneelleni?" closed="true" %}}
 1. Avaa **Jakaminen**-näytöllä **Mitä jaetaan → Kuvat ja videot** ja ota käyttöön **Salli pääsy koko kuvakirjastoon** (tai lisää tietyt kuvat).<br>
-2. Napauta **Aloita**.<br>
+2. Napauta **KÄYNNISTÄ**.<br>
 3. Avaa tietokoneella joko **Selain**-osoite missä tahansa selaimessa ja lataa, tai yhdistä **Tietokone (WebDAV)** -osoitteeseen Finderista (Mac) tai Resurssienhallinnasta (Windows) ja vedä kuvat siirtämällä.<br><br>
 
 Vinkki: pidä kuvien **Muoto** asetuksena **Alkuperäinen** nopeimman siirron takaamiseksi.
@@ -67,7 +67,7 @@ Vinkki: pidä kuvien **Muoto** asetuksena **Alkuperäinen** nopeimman siirron ta
 
 {{% ls-details title="Miten katson videoni tai kuvani televisiosta?" closed="true" %}}
 1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **TV ja mediakeskus (DLNA)** on käytössä.<br>
-2. Napauta **Aloita**.<br>
+2. Napauta **KÄYNNISTÄ**.<br>
 3. Avaa televisiossa sen sisäänrakennettu mediasoitin tai mediapalvelinsovellus ja valitse laitteesi sen nimellä mediapalvelinluettelosta.<br>
 4. Selaa ja toista. Esikatselukuvat ilmestyvät automaattisesti.<br><br>
 
@@ -75,23 +75,23 @@ Jos vanhempi televisio ei toista videota, laske laatua kohdassa **Asetukset → 
 {{% /ls-details %}}
 
 {{% ls-details title="Miten kuuntelen musiikkiani?" closed="true" %}}
-Ota käyttöön **Salli pääsy koko musiikkikirjastoon** (tai lisää kappaleita) kohdassa **Mitä jaetaan** ja napauta sitten **Aloita**. Voit tämän jälkeen toistaa musiikkiasi toisen laitteen selaimesta (mukana on sisäänrakennettu soitin, jossa on jono, satunnaistoisto ja uusinta), DLNA-televisiosta tai itse Everdiskissä käyttämällä **Asiakirjat → Musiikki** -tilaa. Musiikki jaetaan aina sen alkuperäisessä laadussa.
+Ota käyttöön **Salli pääsy koko musiikkikirjastoon** (tai lisää kappaleita) kohdassa **Mitä jaetaan** ja napauta sitten **KÄYNNISTÄ**. Voit tämän jälkeen toistaa musiikkiasi toisen laitteen selaimesta (mukana on sisäänrakennettu soitin, jossa on jono, satunnaistoisto ja uusinta), DLNA-televisiosta tai itse Everdiskissä käyttämällä **Dokumentit → Musiikki** -tilaa. Musiikki jaetaan aina sen alkuperäisessä laadussa.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten katson elokuvia Everdiskissä?" closed="true" %}}
-Napauta mitä tahansa videota - Asiakirjoissasi, liitetyssä kansiossa tai palvelimella Laitteet-välilehdellä - ja se toistuu **koko näytöllä** sisäänrakennetulla järjestelmäsoittimella tavallisilla ohjaimilla, mukaan lukien **AirPlay**, **Picture in Picture** ja **toistonopeus**. Ääntä toistetaan **minisoittimessa**, joka pysyy sovelluksen alareunassa ja jossa on jono, satunnaistoisto ja uusinta.
+Napauta mitä tahansa videota - Asiakirjoissasi, liitetyssä kansiossa tai palvelimella Laitteet-välilehdellä - ja se toistuu **koko näytöllä** sisäänrakennetulla järjestelmäsoittimella tavallisilla ohjaimilla, mukaan lukien **AirPlay**, **Kuva kuvassa** ja **toistonopeus**. Ääntä toistetaan **minisoittimessa**, joka pysyy sovelluksen alareunassa ja jossa on jono, satunnaistoisto ja uusinta.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten avaan tiedostoni selaimessa?" closed="true" %}}
 1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **Selain (HTTP)** on käytössä.<br>
-2. Napauta **Aloita** ja kopioi **Selain**-osoite (tai näytä sen QR-koodi).<br>
+2. Napauta **KÄYNNISTÄ** ja kopioi **Selain**-osoite (tai näytä sen QR-koodi).<br>
 3. Avaa toisella laitteella mikä tahansa selain ja kirjoita kyseinen osoite.<br><br>
 
 Toinen henkilö voi selata ruudukossa tai listassa, katsella kuvia koko näytön galleriassa, toistaa musiikkia ja ladata tiedostoja - mukaan lukien kokonaisen kansion lataamisen yhtenä **Archive.zip**-tiedostona. Jos otit käyttöön **Tiedostojen muokkaus**, hän voi myös lähettää tiedostoja sinulle takaisin. Hänen puolellaan ei tarvitse asentaa mitään.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten käytän laitettani verkkolevynä Finderissa?" closed="true" %}}
-1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **Tietokone (WebDAV)** on käytössä, ja napauta sitten **Aloita**.<br>
+1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **Tietokone (WebDAV)** on käytössä, ja napauta sitten **KÄYNNISTÄ**.<br>
 2. Avaa Macilla Finder ja valitse **Siirry → Yhdistä palvelimeen** (tai paina **⌘K**).<br>
 3. Syötä Everdiskissä näkyvä **Tietokone (WebDAV)** -osoite ja napsauta **Yhdistä**.<br>
 4. Syötä käyttäjätunnuksesi ja salasanasi, jos asetit sellaiset; muutoin yhdistä vieraana.<br><br>
@@ -109,7 +109,7 @@ Syötä käyttäjätunnus ja salasana, jos asetit sellaiset.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten yhdistän SMB:n kautta?" closed="true" %}}
-1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **Tietokone (lisäasetukset)** (SMB-yhteys) on käytössä, ja napauta sitten **Aloita**.<br>
+1. Varmista kohdassa **Asetukset → Jakaminen → Yhteydet**, että **Tietokone (lisäasetukset)** (SMB-yhteys) on käytössä, ja napauta sitten **KÄYNNISTÄ**.<br>
 2. Kopioi Jakaminen-näytöllä näkyvä **SMB**-osoite - se näyttää tältä: `smb://192.168.1.20:4455/Share`.<br>
 3. Yhdistä tietokoneeltasi:<br>
 &nbsp;&nbsp;- **Mac:** laitteesi näkyy omana kohteenaan **Finderin sivupalkissa** kohdassa **Sijainnit** (Verkko) - napsauta vain sitä. Yhdistääksesi käsin valitse **Siirry → Yhdistä palvelimeen** (**⌘K**) ja syötä osoite.<br>
@@ -132,7 +132,7 @@ SMB-salaus on osa kertaostoksena hankittavaa **Premium Lifetime** -hankintaa.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko Everdisk ilman Wi-Fiä?" closed="true" %}}
-Kyllä, **Macin** ja kaapelin kanssa. Kytke iPhone tai iPad Maciin, napauta **Luota** jos kysytään, ja napauta **Aloita**. Jakaminen-näytölle ilmestyy **Kaapeliyhteys**-osoite, joka päättyy `.local`-tunnukseen; yhdistä siihen Finderista (**⌘K**). Tämä toimii täysin ilman Wi-Fiä - loistavaa lentokoneessa, hotellissa tai suljetussa verkossa - ja se on Wi-Fiä nopeampi ja yksityisempi.
+Kyllä, **Macin** ja kaapelin kanssa. Kytke iPhone tai iPad Maciin, napauta **Luota** jos kysytään, ja napauta **KÄYNNISTÄ**. Jakaminen-näytölle ilmestyy **Kaapeliyhteys**-osoite, joka päättyy `.local`-tunnukseen; yhdistä siihen Finderista (**⌘K**). Tämä toimii täysin ilman Wi-Fiä - loistavaa lentokoneessa, hotellissa tai suljetussa verkossa - ja se on Wi-Fiä nopeampi ja yksityisempi.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää USB-kaapelia Windows-PC:n tai Androidin kanssa?" closed="true" %}}
@@ -170,11 +170,11 @@ Kyllä. **Tiedostojen muokkaus** -kytkin kohdassa **Asetukset → Jakaminen → 
 {{% /ls-details %}}
 
 {{% ls-details title="Miten estän laitteen, jota en tunnista?" closed="true" %}}
-Etsi **Jakaminen**-näytöllä laite kohdasta **Kuka on yhdistettynä**, napauta sen lisätoimintopainiketta ja valitse **Estä tämä laite**. Hallitse estettyjä laitteita kohdassa **Asetukset → Jakaminen → Käyttöoikeus → Estetyt laitteet**, jossa voit poistaa eston yhdeltä tai valita **Poista kaikki estot**.
+Etsi **Jakaminen**-näytöllä laite kohdasta **Yhdistetyt laitteet**, napauta sen lisätoimintopainiketta ja valitse **Estä tämä laite**. Hallitse estettyjä laitteita kohdassa **Asetukset → Jakaminen → Käyttöoikeus → Estetyt laitteet**, jossa voit poistaa eston yhdeltä tai valita **Poista kaikkien laitteiden esto**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jos joku poistaa jaetun tiedoston, onko se mennyttä ikuisiksi ajoiksi?" closed="true" %}}
-Ei oletuksena. Poistetut tiedostot menevät palautettavaan roskakoriin, joten voit saada ne takaisin. Jos haluat välittömän poiston ilman palautusmahdollisuutta, ota käyttöön **Poista tiedostot pysyvästi** kohdassa **Asetukset → Tiedostonhallinta → Tiedostojen poisto**.
+Ei oletuksena. Poistetut tiedostot menevät palautettavaan roskakoriin, joten voit saada ne takaisin. Jos haluat välittömän poiston ilman palautusmahdollisuutta, ota käyttöön **Poista tiedostot pysyvästi** kohdassa **Asetukset → Tiedostonhallinta → Poistetaan tiedostoja**.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Everdisk yksityinen ja turvallinen?" closed="true" %}}
@@ -190,31 +190,31 @@ Everdisk ei kirjaudu pilvitileille kuten iCloud Drive, Google Drive, Dropbox tai
 {{% /ls-details %}}
 
 {{% ls-details title="Mihin Laitteet-välilehti on tarkoitettu?" closed="true" %}}
-Se on Everdiskin asiakaspuoli: **Yhteydet** listaa tallentamasi palvelimet ja **Saatavilla olevat laitteet** listaa verkostasi automaattisesti löytyneet palvelimet. Napauta yhtä selataksesi, suoratoistaaksesi tai ladataksesi sen tiedostoja, tai napauta **Uusi yhteys** lisätäksesi DLNA-, WebDAV-, FTP-, SFTP- tai SMB-palvelimen käsin.
+Se on Everdiskin asiakaspuoli: **Yhteydet** listaa tallentamasi palvelimet ja **Käytettävissä olevat laitteet** listaa verkostasi automaattisesti löytyneet palvelimet. Napauta yhtä selataksesi, suoratoistaaksesi tai ladataksesi sen tiedostoja, tai napauta **Uusi yhteys** lisätäksesi DLNA-, WebDAV-, FTP-, SFTP- tai SMB-palvelimen käsin.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten lataan tiedostoja palvelimelta laitteelleni?" closed="true" %}}
-Avaa palvelin **Laitteet**-välilehdellä, selaa haluamaasi ja valitse **Lataa** (valitse useita kohteita eräajoa varten). Lataukset toimivat taustalla, näkyvät kohdassa **Tiedostosiirrot** (Asiakirjat-välilehden vasemmassa yläkulmassa) ja päätyvät **Asiakirjat**-kansioosi.
+Avaa palvelin **Laitteet**-välilehdellä, selaa haluamaasi ja valitse **Lataa** (valitse useita kohteita eräajoa varten). Lataukset toimivat taustalla, näkyvät kohdassa **Tiedostosiirrot** (Dokumentit-välilehden vasemmassa yläkulmassa) ja päätyvät **Dokumentit**-kansioosi.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Everdiskissä tiedostonhallinta?" closed="true" %}}
-Kyllä. **Asiakirjat**-välilehti on täysimittainen tiedostonhallinta. Voit selata lista- tai ruudukkonäkymässä, luoda kansioita, nimetä uudelleen, siirtää, kopioida, lähettää ja poistaa sekä avata **Tiedot**-näytön mille tahansa tiedostolle. Lataukset päätyvät tänne, ja Asiakirjat-kansio jaetaan oletuksena.
+Kyllä. **Dokumentit**-välilehti on täysimittainen tiedostonhallinta. Voit selata lista- tai ruudukkonäkymässä, luoda kansioita, nimetä uudelleen, siirtää, kopioida, lähettää ja poistaa sekä avata **Tiedot**-näytön mille tahansa tiedostolle. Lataukset päätyvät tänne, ja Dokumentit-kansio jaetaan oletuksena.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten pakkaan (arkistoin) tiedostoja?" closed="true" %}}
-Valitse **Asiakirjat**-välilehdellä yksi tai useampi kohde ja valitse **Arkistoi**. Yksittäinen kohde pakataan omakseen; useat kohteet niputetaan yhdeksi **Archive.zip**-tiedostoksi. Selaimessa voit myös ladata kokonaisen kansion tai useita valittuja kohteita yhtenä zip-tiedostona.
+Valitse **Dokumentit**-välilehdellä yksi tai useampi kohde ja valitse **Arkistoi**. Yksittäinen kohde pakataan omakseen; useat kohteet niputetaan yhdeksi **Archive.zip**-tiedostoksi. Selaimessa voit myös ladata kokonaisen kansion tai useita valittuja kohteita yhtenä zip-tiedostona.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten puran arkiston?" closed="true" %}}
-Napauta **.zip**- tai **.rar**-tiedostoa **Asiakirjat**-välilehdellä, ja Everdisk purkaa sen nykyiseen kansioon edistymispalkilla, jonka voit peruuttaa.
+Napauta **.zip**- tai **.rar**-tiedostoa **Dokumentit**-välilehdellä, ja Everdisk purkaa sen nykyiseen kansioon edistymispalkilla, jonka voit peruuttaa.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten skannaan asiakirjan PDF-muotoon?" closed="true" %}}
-Avaa **Asiakirjat**-välilehdellä lisätoimintovalikko (•••) ja valitse **Skannaa asiakirjoja**. Kohdista kamera kuhunkin sivuun - Everdisk löytää reunat ja oikaisee sivun automaattisesti - ja kaikki sivut tallennetaan yhdessä yhdeksi **monisivuiseksi PDF-tiedostoksi** nykyiseen kansioon. Tarvitset laitteen, jossa on kamera.
+Avaa **Dokumentit**-välilehdellä lisätoimintovalikko (•••) ja valitse **Skannaa asiakirjoja**. Kohdista kamera kuhunkin sivuun - Everdisk löytää reunat ja oikaisee sivun automaattisesti - ja kaikki sivut tallennetaan yhdessä yhdeksi **monisivuiseksi PDF-tiedostoksi** nykyiseen kansioon. Tarvitset laitteen, jossa on kamera.
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä PDF-työkaluja Everdiskissä on?" closed="true" %}}
-Everdiskissä on sisäänrakennettu **PDF-työkalut**-kokonaisuus. Avaa minkä tahansa PDF-tiedoston **•••**-valikko (tai sen Tiedot-näyttö) **Asiakirjat**-välilehdellä ja napauta **PDF-työkalut**. Se on ryhmitelty kolmeen osa-alueeseen:<br><br>
+Everdiskissä on sisäänrakennettu **PDF-työkalut**-kokonaisuus. Avaa minkä tahansa PDF-tiedoston **•••**-valikko (tai sen Tiedot-näyttö) **Dokumentit**-välilehdellä ja napauta **PDF-työkalut**. Se on ryhmitelty kolmeen osa-alueeseen:<br><br>
 
 **Optimoi**<br>
 - **Pakkaa** - pienennä PDF-tiedostoa. Näet nykyisen koon ja arvioidun tuloskoon jokaiselle vaihtoehdolle ennen tallennusta.<br>
@@ -251,13 +251,13 @@ Tämä suojaa itse PDF-**tiedoston**, mikä on eri asia kuin **käyttäjätunnus
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko piirtää PDF-tiedostoon tai allekirjoittaa sen Everdiskissä?" closed="true" %}}
-Kyllä. Napauta PDF-tiedostoa (tai kuvaa) **Asiakirjat**-välilehdellä avataksesi sen sisäänrakennetussa katselimessa, ja käytä sitten **Merkintä**-työkaluja **piirtämiseen, korostamiseen, tekstin ja muotojen lisäämiseen sekä allekirjoittamiseen** sormella. Muutoksesi tallentuvat suoraan takaisin tiedostoon.<br><br>
+Kyllä. Napauta PDF-tiedostoa (tai kuvaa) **Dokumentit**-välilehdellä avataksesi sen sisäänrakennetussa katselimessa, ja käytä sitten **Merkintä**-työkaluja **piirtämiseen, korostamiseen, tekstin ja muotojen lisäämiseen sekä allekirjoittamiseen** sormella. Muutoksesi tallentuvat suoraan takaisin tiedostoon.<br><br>
 
 Jos haluat tehdä merkinnöistä pysyviä, jottei niitä voi myöhemmin muokata, avaa PDF-tiedoston **••• → PDF-työkalut → Litistä**. Lisätäksesi salasanan, suorittaaksesi OCRn, pakataksesi tai muokataksesi asiakirjatietoja käytä muita **PDF-työkaluja** (katso yllä oleva kysymys).
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko liittää kansion, joka on jossain muualla laitteellani?" closed="true" %}}
-Kyllä. Avaa **Asiakirjat**-välilehdellä •••-valikko ja valitse **Liitä kansio**, ja valitse sitten mikä tahansa kansio laitteellasi. Se ilmestyy ylös **Liitetty**-merkinnällä, ja se voidaan jakaa verkon yli kuten mikä tahansa muu kansio. Käytä sen Tiedot-näytön **Irrota**-toimintoa poistaaksesi linkityksen - kansio ja tiedostot jäävät laitteellesi.
+Kyllä. Avaa **Dokumentit**-välilehdellä •••-valikko ja valitse **Yhdistä kansio**, ja valitse sitten mikä tahansa kansio laitteellasi. Se ilmestyy ylös **Yhdistetty**-merkinnällä, ja se voidaan jakaa verkon yli kuten mikä tahansa muu kansio. Käytä sen lisätoimintovalikon (•••) **Katkaise kansion yhteys** -toimintoa poistaaksesi linkityksen - kansio ja tiedostot jäävät laitteellesi.
 {{% /ls-details %}}
 
 {{% ls-details title="Voivatko muut lähettää tiedostoja takaisin laitteelleni?" closed="true" %}}
@@ -273,7 +273,7 @@ Jos kuvien tai videoiden **Muoto** on asetettu tilaan **Yhteensopivin** tai **La
 - Varmista, että jakaminen on **aloitettu** ja oikea palvelin on **käytössä** kohdassa Asetukset → Jakaminen → Yhteydet.<br>
 - Kirjoita osoite täsmälleen niin kuin se näkyy Jakaminen-näytöllä; käytä Wi-Fin yli näkyvää IP-osoitetta ja kaapelin yli **`.local`**-nimeä (ei koskaan `localhost`).<br>
 - Jos asetit käyttäjätunnuksen ja salasanan, syötä ne toisella laitteella.<br>
-- Tarkista, että **Paikallinen verkko** -käyttöoikeus on sallittu Everdiskille iOS:n Asetukset-sovelluksessa.<br>
+- Tarkista, että **Paikallisverkko**-käyttöoikeus on sallittu Everdiskille iOS:n Asetukset-sovelluksessa.<br>
 - Varmista, ettei toinen laite ole kohdassa **Estetyt laitteet**.
 {{% /ls-details %}}
 
@@ -288,11 +288,11 @@ Oletukset ovat **HTTP 80**, **WebDAV 8080**, **SMB 4455** ja **FTP 2121** (DLNA 
 {{% ls-details title="Onko Everdisk ilmainen, ja mitä Premium tuo lisää?" closed="true" %}}
 Everdisk on **ilmainen** ladata. Voit pyörittää kaikkia viittä palvelinta, suojata käytön salasanalla, jakaa koko kuva- ja musiikkikirjastosi, käyttää tiedostonhallintaa, skannata PDF-muotoon ja yhdistää muihin palvelimiin. Ilmaisversio jakaa enintään **5 kansiota** ja tallentaa enintään **10 palvelinyhteyttä**.<br><br>
 
-Kertaostoksena hankittava **Premium Lifetime** (ei tilaus) lisää: **Rajattomat kansiot**, **Rajattomat yhteydet**, **Kuvien ja videoiden muunnos** (muu laatu kuin Alkuperäinen), **SMB-salaus** (SMB3/AES), **Mukautetut portit**, **Jakamisen automaattinen aloitus** ja **Laitteen mukauttaminen**.
+Kertaostoksena hankittava **Premium Lifetime** (ei tilaus) lisää: **Rajattomasti kansioita**, **Rajattomat yhteydet**, **Kuvien ja videoiden muunto** (muu laatu kuin Alkuperäinen), **Palvelimen lisäasetukset** (mukautetut portit ja SMB3/AES-salaus), **Käynnistä jako automaattisesti** ja **Laitteen mukauttaminen**.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Premium tilaus? Toimiiko se muissa laitteissani?" closed="true" %}}
-Premium on **kertaosto**, ei tilaus - maksat kerran, eikä se koskaan uusiudu. Se on sidottu Apple ID:hesi, joten voit avata sen muissa laitteissasi, joihin olet kirjautunut samalla Apple ID:llä, käyttämällä **Palauta ostokset** -toimintoa.
+Premium on **kertaosto**, ei tilaus - maksat kerran, eikä se koskaan uusiudu. Se on sidottu Apple ID:hesi, joten voit avata sen muissa laitteissasi, joihin olet kirjautunut samalla Apple ID:llä, käyttämällä **Palauta ostot** -toimintoa.
 {{% /ls-details %}}
 
 </div>

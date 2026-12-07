@@ -14,7 +14,7 @@ Everdisk nije samo bežični disk - ujedno je i klijent za druge uređaje na va�
 
 Kartica Uređaji ima dva dijela:
 
-- **Povezivanja** - poslužitelji koje ste već spremili.
+- **Veze** - poslužitelji koje ste već spremili.
 - **Dostupni uređaji** - poslužitelji koje Everdisk automatski pronalazi na vašoj lokalnoj mreži.
 
 Da biste se povezali s nečim što je Everdisk već pronašao, samo to dodirnite u odjeljku **Dostupni uređaji**. Da biste poslužitelj dodali ručno, dodirnite gumb **plus (+)** ili **Nova veza**.
@@ -27,7 +27,7 @@ Dodirnite **Nova veza** i odaberite vrstu poslužitelja koji želite dosegnuti:
 - **WebDAV** - povežite se s poslužiteljima datoteka, mrežnim diskovima i diskovima u oblaku koji podržavaju WebDAV. Čitanje i pisanje kad poslužitelj to dopušta.
 - **FTP** - uobičajeno na usmjerivačima, mrežnim diskovima i web hostingu. Zadani port je 21 (990 za sigurni FTPS); možete postaviti prilagođeni port u adresi, na primjer `ftp://host:2121`. Ostavite prijavu i lozinku prazne za anonimni pristup.
 - **SFTP** - povežite se sigurno putem SSH-a. Zadani port je 22; upotrijebite prilagođeni port u adresi ako je potrebno, na primjer `sftp://host:2222`.
-- **SMB** - povežite se s Macovima, PC-ima s Windowsima, Linux poslužiteljima i mrežnim spremištima (NAS) koja dijele mape putem **SMB / CIFS**. Unesite adresu poput `smb://server-address/share-name/` (primjeri: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB dodaje dva neobvezna polja: naziv **Radne grupe** i **Verziju protokola** koju možete ostaviti na **Automatski** ili prisiliti na **SMB1** ili **SMB2**. Ako se datoteke ili mape s posebnim znakovima ne otvaraju, pokušajte prebaciti verziju na **SMB1**.
+- **SMB** - povežite se s Macovima, PC-ima s Windowsima, Linux poslužiteljima i mrežnim spremištima (NAS) koja dijele mape putem **SMB / CIFS**. Unesite adresu poput `smb://server-address/share-name/` (primjeri: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB dodaje dva neobvezna polja: naziv **Radne grupe** i **Verziju protokola** koju možete ostaviti na **Automatska verzija** ili prisiliti na **SMB1** ili **SMB2**. Ako se datoteke ili mape s posebnim znakovima ne otvaraju, pokušajte prebaciti verziju na **SMB1**.
 
 > Everdisk se povezuje samo s tim protokolima na lokalnoj mreži i onima s izravnom adresom. Ne prijavljuje se u račune u oblaku poput Google Drivea ili Dropboxa. Disk u oblaku dostupan je samo ako ta usluga nudi **WebDAV** adresu koju možete upisati.
 
@@ -35,7 +35,7 @@ Dodirnite **Nova veza** i odaberite vrstu poslužitelja koji želite dosegnuti:
 
 U uređivaču veze ispunite:
 
-- **Naziv** - prijateljski naziv za vezu.
+- **Naslov** - prijateljski naziv za vezu.
 - **URL / adresa** - adresa poslužitelja (primjeri su prikazani za svaku vrstu).
 - **Prijava** i **Lozinka** - ostavite oboje prazno ako poslužitelj dopušta anonimni pristup.
 
@@ -49,7 +49,7 @@ Kad se povežete, dodirnite poslužitelj da biste ga otvorili:
 
 - **Pregledavajte** mape u obliku popisa ili rešetke, razvrstajte ih i pogledajte sličice. DLNA poslužitelji prikazuju i pojedinosti o glazbi te naslovnice.
 - **Strujite** zvuk i video. Zvuk odlazi u red čekanja mini reproduktora; video se reproducira preko cijelog zaslona. Premotavanje radi dok se datoteka struji.
-- **Preuzimajte** datoteke na svoj uređaj. Odaberite nekoliko odjednom za skupno preuzimanje. Preuzimanja se pojavljuju u **Prijenosi datoteka** i završavaju u mapi **Dokumenti**.
+- **Preuzmi** - preuzmite datoteke na svoj uređaj. Odaberite nekoliko odjednom za skupno preuzimanje. Preuzimanja se pojavljuju u **Prijenosi datoteka** i završavaju u mapi **Dokumenti**.
 - **Info** za bilo koju stavku prikazuje njezinu vrstu, veličinu, datum, putanju i pojedinosti o mediju.
 
 ## Mijenjanje datoteka na poslužitelju
@@ -57,8 +57,8 @@ Kad se povežete, dodirnite poslužitelj da biste ga otvorili:
 Na poslužiteljima koji dopuštaju pisanje - **WebDAV, FTP, SFTP i SMB** - možete i upravljati datotekama:
 
 - **Nova mapa**
-- **Prijenos datoteka** s vašeg uređaja
-- **Preimenovanje**, **Premještanje** i **Brisanje** (jedne stavke ili nekoliko njih odjednom)
+- **Prenesi datoteke** s vašeg uređaja
+- **Preimenuj**, **Premjesti** i **Izbriši** (jedne stavke ili nekoliko njih odjednom)
 
 **DLNA** poslužitelji su samo za čitanje, pa te radnje ondje nisu dostupne.
 

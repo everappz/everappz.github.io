@@ -1,7 +1,7 @@
 ---
 title: "iOS-Audio-Streaming mit AVAssetResourceLoader"
 date: 2015-06-20
-description: "Erfahren Sie, wie Sie Audio in iOS mit AVAssetResourceLoaderDelegate und AVPlayer mit benutzerdefinierten URL-Schemata und Disk-Caching streamen und zwischenspeichern."
+description: "Erfahre, wie du Audio in iOS mit AVAssetResourceLoaderDelegate und AVPlayer mit benutzerdefinierten URL-Schemata und Disk-Caching streamst und zwischenspeicherst."
 keywords: ["iOS Audio-Streaming", "AVAssetResourceLoaderDelegate", "AVURLAsset", "AVPlayer Tutorial", "AVFoundation Audio", "AVAssetResourceLoadingRequest", "benutzerdefinierter Audio-Player iOS", "Cloud-Audio-Streaming iOS", "Audio-Caching iOS", "Swift AVPlayer benutzerdefiniertes Schema"]
 tags: ["streaming", "AVPlayer", "AVFoundation", "iOS", "AVAssetResourceLoader", "tutorial", "Objective-C", "audio caching"]
 cascade:
@@ -16,30 +16,30 @@ authors:
 
 ![](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/diagram.png)
 
-**TL;DR:** Verwenden Sie `AVAssetResourceLoaderDelegate` mit einem benutzerdefinierten URL-Schema, um das Laden von Ressourcen durch AVPlayer abzufangen. Damit können Sie benutzerdefinierte Autorisierungs-Header für Cloud-Dienste hinzufugen, Audio auf der Festplatte zwischenspeichern und das Streaming-Verhalten steuern -- ohne einen lokalen HTTP-Proxy schreiben zu mussen. Der vollstandige Quellcode ist auf [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader) verfugbar.
+**TL;DR:** Verwende `AVAssetResourceLoaderDelegate` mit einem benutzerdefinierten URL-Schema, um das Laden von Ressourcen durch AVPlayer abzufangen. Damit kannst du benutzerdefinierte Autorisierungs-Header für Cloud-Dienste hinzufugen, Audio auf der Festplatte zwischenspeichern und das Streaming-Verhalten steuern -- ohne einen lokalen HTTP-Proxy schreiben zu mussen. Der vollstandige Quellcode ist auf [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader) verfugbar.
 
 ---
 
 ## Warum AVPlayer einen benutzerdefinierten Resource Loader benotigt
 
-`AVPlayer` spielt Audio aus lokalen Dateien und Remote-URLs ab. Bei den meisten Cloud-Diensten (Dropbox, Google Drive, Box) können Sie eine direkte Download-URL übergeben und die Wiedergabe funktioniert sofort.
+`AVPlayer` spielt Audio aus lokalen Dateien und Remote-URLs ab. Bei den meisten Cloud-Diensten (Dropbox, Google Drive, Box) kannst du eine direkte Download-URL übergeben und die Wiedergabe funktioniert sofort.
 
 Einige Dienste wie **Yandex.Disk** und **WebDAV** erfordern jedoch benutzerdefinierte Autorisierungs-Header bei GET-Anfragen. `AVPlayer` bietet keine integrierte Moglichkeit, diese Header einzufügen.
 
-Die Losung: Verwenden Sie die `resourceLoader`-Eigenschaft von `AVURLAsset`. Diese API fängt Ressourcen-Ladeanfragen ab und fungiert wie ein lokaler HTTP-Proxy ohne die Komplexität.
+Die Lösung: Verwende die `resourceLoader`-Eigenschaft von `AVURLAsset`. Diese API fängt Ressourcen-Ladeanfragen ab und fungiert wie ein lokaler HTTP-Proxy ohne die Komplexität.
 
 ### Funktionsweise
 
-`AVPlayer` verwendet `resourceLoader`, wenn es das URL-Schema nicht erkennt. Indem Sie `https://` durch ein benutzerdefiniertes Schema ersetzen (z. B. `customscheme://`), zwingen Sie AVPlayer, das gesamte Laden an Ihre App zu delegieren.
+`AVPlayer` verwendet `resourceLoader`, wenn es das URL-Schema nicht erkennt. Indem du `https://` durch ein benutzerdefiniertes Schema ersetzt (z. B. `customscheme://`), zwingst du AVPlayer, das gesamte Laden an deine App zu delegieren.
 
-Sie mussen zwei `AVAssetResourceLoaderDelegate`-Methoden implementieren:
+Du musst zwei `AVAssetResourceLoaderDelegate`-Methoden implementieren:
 
-1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- wird aufgerufen, wenn AVPlayer Daten benotigt. Speichern Sie das `AVAssetResourceLoadingRequest` und starten Sie Ihren Datenladevorgang.
+1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- wird aufgerufen, wenn AVPlayer Daten benotigt. Speichere das `AVAssetResourceLoadingRequest` und starte deinen Datenladevorgang.
 2. **`resourceLoader:didCancelLoadingRequest:`** -- wird aufgerufen, wenn eine Anfrage abgebrochen oder uberholt wurde.
 
-## So erstellen Sie einen benutzerdefinierten AVPlayer
+## So erstellst du einen benutzerdefinierten AVPlayer
 
-Richten Sie einen AVPlayer mit einem benutzerdefinierten URL-Schema ein:
+Richte einen AVPlayer mit einem benutzerdefinierten URL-Schema ein:
 
 ```objc
 NSURL *url = [NSURL URLWithString:@"customscheme://host/audio.mp3"];
@@ -52,14 +52,14 @@ self.player = [AVPlayer playerWithPlayerItem:item];
 ```
 
 Dieser Code:
-- Definiert eine URL mit Ihrem benutzerdefinierten Schema
+- Definiert eine URL mit deinem benutzerdefinierten Schema
 - Erstellt ein `AVURLAsset` mit einem Delegate im Hauptthread
 - Erstellt ein `AVPlayerItem` aus dem Asset
 - Initialisiert `AVPlayer`
 
 ## Implementierung des Resource Loader Delegate
 
-Erstellen Sie eine Klasse namens `LSFilePlayerResourceLoader`, um Daten vom Server abzurufen und an `AVURLAsset` zurückzugeben. Speichern Sie Loader-Instanzen in einem Dictionary mit der Ressourcen-URL als Schlüssel.
+Erstelle eine Klasse namens `LSFilePlayerResourceLoader`, um Daten vom Server abzurufen und an `AVURLAsset` zurückzugeben. Speichere Loader-Instanzen in einem Dictionary mit der Ressourcen-URL als Schlüssel.
 
 ```objc
 - (BOOL)resourceLoader:(AVAssetResourceLoader *)resourceLoader shouldWaitForLoadingOfRequestedResource:(AVAssetResourceLoadingRequest *)loadingRequest {
@@ -141,7 +141,7 @@ Dieser Ansatz betreibt die Audio-Streaming-Engine in [Evermusic](https://apps.ap
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Wann sollte ich AVAssetResourceLoaderDelegate anstelle einer direkten URL verwenden?" closed="true" %}}
-Verwenden Sie es, wenn der Cloud-Dienst benutzerdefinierte Autorisierungs-Header erfordert, wenn Sie Disk-Caching fur gestreamtes Audio benotigen oder wenn Sie eine feingranulare Kontrolle uber das Laden und Puffern von Daten wunschen.
+Verwende es, wenn der Cloud-Dienst benutzerdefinierte Autorisierungs-Header erfordert, wenn du Disk-Caching für gestreamtes Audio benötigst oder wenn du eine feingranulare Kontrolle über das Laden und Puffern von Daten wünschst.
 {{% /ls-details %}}
 
 {{% ls-details title="Funktioniert dieser Ansatz mit Swift?" closed="true" %}}
@@ -153,5 +153,5 @@ Ja. `AVAssetResourceLoaderDelegate` funktioniert mit jedem Medientyp, den AVPlay
 {{% /ls-details %}}
 
 {{% ls-details title="Wird die Hintergrund-Audio-Wiedergabe unterstuzt?" closed="true" %}}
-Ja, solange Sie den Hintergrundmodus "Audio, AirPlay und Bild im Bild" in den Fähigkeiten Ihrer App aktivieren und Ihre `AVAudioSession` korrekt konfigurieren.
+Ja, solange du den Hintergrundmodus "Audio, AirPlay und Bild im Bild" in den Fähigkeiten deiner App aktivierst und deine `AVAudioSession` korrekt konfigurierst.
 {{% /ls-details %}}

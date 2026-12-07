@@ -39,7 +39,7 @@ Importera enkelt filer från din enhet enligt beskrivningen [här](/docs/howto/h
 
 ## Överföringskö
 
-I det övre vänstra hörnet av navigeringsfältet hittar du knappen 'Överföringar'. Tryck på den för att komma åt överföringskön, där du kan övervaka och hantera alla dina nedladdningar och uppladdningar. Dessutom har du möjlighet att justera överföringskösshastigheten och nätverkstypen i appinställningarna.
+Medan överföringar pågår hittar du knappen 'Filöverföringar' i navigeringsfältet (du kan också gå till **Inställningar → Filhanterare → Filöverföringsuppgifter**). Tryck på den för att komma åt överföringskön, där du kan övervaka och hantera alla dina nedladdningar och uppladdningar. Dessutom har du möjlighet att justera överföringskösshastigheten och nätverkstypen i appinställningarna.
 
 ## Övre verktygsfält
 
@@ -51,9 +51,9 @@ Du kan visa eller dölja det övre verktygsfältet med en svep-nedåt-gest.
 
 ## Specialmappar
 
-På skärmen "Lokala filer" stöter du på flera specialmappar.
+På fliken "Filer" stöter du på flera specialmappar.
 
-## Ladda ner
+## Nedladdningar
 
 Alla filer som laddas ner från en molnlagringstjänst visas här som standard. Du kan anpassa detta beteende i applikationsinställningarna.
 
@@ -63,7 +63,7 @@ Placera filer i den här mappen så synkroniseras de på alla dina enheter anslu
 
 ## Två distinkta avsnitt
 
-Skärmen "Lokala filer" är organiserad i två distinkta avsnitt.
+De lokala filerna på fliken "Filer" är organiserade i två distinkta avsnitt.
 
 ## Filer i den här applikationen
 
@@ -71,7 +71,7 @@ Visar filer och mappar lagrade i appens Dokument-katalog och iCloud Drive.
 
 ## Filer på den här iPhone/iPad/Mac
 
-Visar filer som finns på din enhet men i olika applikationer. Du kan importera dem till den här applikationen med systemets filväljare. För att aktivera väljaren, välj "Öppna filer..." för att välja filer eller "Öppna mappar..." för att välja mappar. Detaljerade instruktioner om hur du importerar lokal musik lagrad på din iPhone eller Mac finns tillgängliga [här](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan också ansluta en mapp på din enhet och ha snabb åtkomst till mappens innehåll. Använd menyalternativet "Anslut en mapp" och välj en mapp på din enhet. Tryck på "Färdig" så skapar appen en länk till den mappen med läs-/skrivåtkomst, vilket låter dig hantera filer direkt från den här appen. För att koppla från en mapp på din enhet, tryck på knappen "Fler åtgärder" och välj "Koppla bort."
+Visar filer som finns på din enhet men i olika applikationer. Du kan importera dem till den här applikationen med systemets filväljare. För att aktivera väljaren, välj "Öppna filerna..." för att välja filer eller "Öppna mapparna..." för att välja mappar. Detaljerade instruktioner om hur du importerar lokal musik lagrad på din iPhone eller Mac finns tillgängliga [här](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan också ansluta en mapp på din enhet och ha snabb åtkomst till mappens innehåll. Använd menyalternativet "Anslut en mapp" och välj en mapp på din enhet. Tryck på "Klar" så skapar appen en länk till den mappen med läs-/skrivåtkomst, vilket låter dig hantera filer direkt från den här appen. För att koppla från en mapp på din enhet, tryck på knappen "Fler åtgärder" och välj "Koppla bort mapp."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Importera filer från min enhet" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -89,7 +89,7 @@ Menyn Fler åtgärder för den för tillfället öppnade mappen finns i det övr
   {{< ls-card title="" subtitle="Evertag Importera filer från min enhet" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Välja:** Byt till urvalläge för filer och mappar.
+- **Välj:** Byt till urvalläge för filer och mappar.
 - **Ny mapp:** Skapa en ny mapp i den aktuella mappen.
 - **Sök:** Aktivera sökfunktionen för att hitta en specifik fil eller mapp.
 - **Sortera:** Organisera filer efter namn, storlek, datum eller med hjälp av metadatainformation.
@@ -98,7 +98,7 @@ Menyn Fler åtgärder för den för tillfället öppnade mappen finns i det övr
 
 ## Urvalläge
 
-Om du behöver redigera flera filer aktiverar du urvalläge genom att trycka på knappen Fler åtgärder "..." i navigeringsfältet i det övre högra hörnet och sedan välja menyalternativet "Välja". Detta visar kryssrutor bredvid varje fil. Välj önskade filer genom att trycka på deras kryssrutor. Du kan utföra följande åtgärder på de valda filerna:
+Om du behöver redigera flera filer aktiverar du urvalläge genom att trycka på knappen Fler åtgärder "..." i navigeringsfältet i det övre högra hörnet och sedan välja menyalternativet "Välj". Detta visar kryssrutor bredvid varje fil. Välj önskade filer genom att trycka på deras kryssrutor. Du kan utföra följande åtgärder på de valda filerna:
 
 - **Redigera ljudtaggar:** Redigera ljudtaggar för alla valda filer simultant (batchredigering).
 - **Kopiera:** Skapa en kopia av den valda filen eller mappen.

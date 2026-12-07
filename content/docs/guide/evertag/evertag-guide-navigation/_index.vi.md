@@ -21,21 +21,19 @@ Evertag có giao diện người dùng trực quan. Điều làm nó khác biệ
 
 ## Các phần
 
-Dù bạn đang sử dụng iPhone, iPad hay chế độ thu gọn trên Mac, tất cả các tính năng ứng dụng đều có thể truy cập dễ dàng qua thanh tab ở cuối màn hình. Đối với người dùng iPad và Mac, menu tương tự có thể tìm thấy ở phía bên trái màn hình. Cách tổ chức chu đáo này phân loại tất cả các tính năng ứng dụng thành các phần dễ truy cập, đảm bảo trải nghiệm thân thiện và hiệu quả.
+Trên iPhone (và ở chế độ thu gọn trên Mac), tất cả các tính năng ứng dụng đều có thể truy cập dễ dàng qua thanh tab ở cuối màn hình: **Gần đây**, **Yêu thích**, **Trình chỉnh sửa**, **Tệp** và **Cài đặt**. Trên iPad và Mac, các tính năng tương tự nằm trong thanh bên ở phía bên trái màn hình, được nhóm thành **Truy cập nhanh**, **Kết nối**, **Tệp trong ứng dụng này** và **Tệp trên iPad/Mac này**, còn Cài đặt được mở từ nút Cài đặt trong thanh bên. Cách tổ chức chu đáo này phân loại tất cả các tính năng ứng dụng thành các phần dễ truy cập, đảm bảo trải nghiệm thân thiện và hiệu quả.
 
-**Gần đây:** Tab mặc định mở khi ứng dụng khởi động. Liệt kê các tệp âm thanh bạn đã mở gần đây để bạn có thể tiếp tục chỉnh sửa từ nơi bạn dừng lại.
+**Gần đây:** Liệt kê các tệp âm thanh bạn đã mở gần đây để bạn có thể tiếp tục chỉnh sửa từ nơi bạn dừng lại. Trên iPad và Mac, đây là màn hình mở ra khi ứng dụng khởi động.
 
 **Yêu thích:** Nhanh chóng truy cập các tệp và thư mục bạn đã đánh dấu là yêu thích — bao gồm cả các thư mục đám mây được lồng sâu.
 
-**Kết nối:** Bạn có thể dễ dàng kết nối các dịch vụ lưu trữ đám mây như iCloud Drive, Google Drive, MEGA, OneDrive và Dropbox, cũng như máy tính và NAS cá nhân từ màn hình này. Đầu màn hình cũng hiển thị danh sách **Truy cập nhanh** với các thư mục đám mây bạn đã thêm vào yêu thích để truy cập một chạm.
+**Tệp:** Một tab cho các tệp đám mây và cục bộ của bạn. Bạn có thể dễ dàng kết nối các dịch vụ lưu trữ đám mây như iCloud Drive, Google Drive, MEGA, OneDrive và Dropbox, cũng như máy tính và NAS cá nhân từ màn hình này (các phần **Lưu trữ đám mây** và **Mạng cục bộ**). Đầu màn hình cũng hiển thị danh sách **Truy cập nhanh** với các thư mục bạn đã thêm vào yêu thích để truy cập một chạm. Tại đây, bạn cũng có thể tìm và quản lý các tệp đã tải xuống và chỉnh sửa chúng bằng nhiều hành động quản lý tệp. Để truy cập hàng đợi truyền, hãy vào **Cài đặt → Trình quản lý tệp → Tác vụ chuyển tệp**; trong khi đang truyền, nút **Chuyển tệp** cũng xuất hiện trên thanh điều hướng.
 
-**Tệp cục bộ:** Dễ dàng tìm và quản lý các tệp đã tải xuống, hoàn toàn kiểm soát hàng đợi truyền. Bạn có thể chỉnh sửa các tệp cục bộ này bằng nhiều hành động quản lý tệp. Để truy cập hàng đợi truyền, nhấn vào biểu tượng mũi tên quay tròn ở góc trên bên trái màn hình «Tệp cục bộ».
+Các tệp cục bộ được chia thành hai danh mục: **Tệp trong ứng dụng này**, hiển thị các tệp cục bộ trong thư mục Tài liệu của ứng dụng, và **Tệp trên iPad/iPhone/Mac này**, hiển thị các tệp cục bộ trên thiết bị nhưng nằm ngoài thư mục Tài liệu của ứng dụng.
 
-Phần Tệp cục bộ được chia thành hai danh mục: **Tệp trong ứng dụng này**, hiển thị các tệp cục bộ trong thư mục Tài liệu của ứng dụng, và **Tệp trên iPad/iPhone/Mac này**, hiển thị các tệp cục bộ trên thiết bị nhưng nằm ngoài thư mục Tài liệu của ứng dụng.
+**Cài đặt:** Sửa đổi cài đặt ứng dụng, bao gồm trình chỉnh sửa thẻ âm thanh (thu phóng ảnh bìa album, ID3v2.4 / nhân bản thẻ, nút trên màn hình chính), trình quản lý tệp, Wi-Fi Drive, mã truy cập, cá nhân hóa (chủ đề, các mục thanh tab, mật độ danh sách, kiểu menu ngữ cảnh), cài đặt cửa sổ (iPad/Mac) và ngôn ngữ.
 
-**Cài đặt:** Sửa đổi cài đặt ứng dụng, bao gồm trình quản lý tệp, tùy chọn trình chỉnh sửa thẻ (thu phóng ảnh bìa album, ID3v2.4 / thẻ trùng lặp, nút màn hình chính), Wi-Fi Drive, cá nhân hóa (biểu tượng ứng dụng, chủ đề, mật độ danh sách, kiểu menu ngữ cảnh), ngôn ngữ, mã PIN, hỗ trợ tiếp cận và cài đặt cửa sổ (iPad/Mac).
-
-**Trình chỉnh sửa thẻ:** Trình chỉnh sửa thẻ mở ra khi bạn nhấn vào tệp hoặc chọn tùy chọn «Chỉnh sửa thẻ âm thanh» từ menu. Trên iPad và Mac, trình chỉnh sửa thẻ được trình bày là phần chi tiết của chế độ xem phân chia chính, vì vậy nó nằm bên phải trong khi bạn điều hướng tệp ở bên trái.
+**Trình chỉnh sửa:** Tab trình chỉnh sửa thẻ. Trên iPhone, đây là tab mở ra khi ứng dụng khởi động, và trình chỉnh sửa thẻ cũng mở ra khi bạn nhấn vào tệp hoặc chọn tùy chọn «Chỉnh sửa thẻ âm thanh» từ menu. Trên iPad và Mac, trình chỉnh sửa thẻ được trình bày là phần chi tiết của chế độ xem phân chia chính, vì vậy nó nằm bên phải trong khi bạn điều hướng tệp ở bên trái.
 
 ## Thêm hành động
 
@@ -70,7 +68,7 @@ Cử chỉ tương tự cũng hoạt động trên thanh tiêu đề của chín
 Danh sách chính xác phụ thuộc vào mục, nhưng thông thường bạn sẽ thấy các hành động như:
 
 - **Chỉnh sửa thẻ âm thanh** — mở tệp trong trình chỉnh sửa thẻ tích hợp.
-- **Thêm vào yêu thích** — ghim tệp hoặc thư mục vào tab Yêu thích.
+- **Thêm vào danh sách yêu thích** — ghim tệp hoặc thư mục vào tab Yêu thích.
 - **Tải xuống** — lấy tệp hoặc thư mục đám mây để sử dụng ngoại tuyến; tải xuống xuất hiện trong hàng đợi truyền.
 - **Tải lên** — đẩy tệp hoặc thư mục cục bộ đến dịch vụ đám mây đã kết nối.
 - **Đổi tên / Di chuyển / Sao chép** — quản lý tệp trên bộ nhớ gốc của nó.

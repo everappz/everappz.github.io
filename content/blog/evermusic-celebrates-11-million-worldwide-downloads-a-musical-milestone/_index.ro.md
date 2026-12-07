@@ -20,7 +20,7 @@ authors:
 
 Evermusic a atins un reper major: peste **11 milioane de descărcări** la nivel mondial. Ceea ce a început ca un simplu player de muzică cloud a crescut într-o platformă audio completă, de încredere pentru milioane de utilizatori pe iOS și macOS.
 
-Mulțumim fiecărui ascultător care ne-a ajutat să ajungem aici. Feedback-ul, recenziile și solicitările de funcții ale voastre conduc fiecare actualizare.
+Mulțumim fiecărui ascultător care ne-a ajutat să ajungem aici. Feedback-ul, recenziile și solicitările de funcții ale dumneavoastră conduc fiecare actualizare.
 
 ## Funcții cheie care diferențiază Evermusic
 

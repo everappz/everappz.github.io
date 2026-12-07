@@ -8,11 +8,11 @@ readingTime: 12
 ---
 
 
-Tab **Tetapan** mengumpulkan segala-galanya ke dalam tiga bahagian utama - **Perkongsian**, **Rangkaian** dan **Pengurus Fail** - serta Premium, maklum balas dan pautan undang-undang. Halaman ini menerangkan setiap tetapan dan nilai lalainya.
+Tab **Tetapan** mengumpulkan segala-galanya ke dalam lima bahagian - **Perkongsian**, **Rangkaian**, **Pengurus Fail**, **Pemapar** dan **Penampilan** - serta Premium, notis, bantuan, maklum balas dan pautan undang-undang. Halaman ini menerangkan tetapan Perkongsian, Rangkaian dan Pengurus Fail secara terperinci; **Pemapar** memilih pemapar yang membuka fail PDF, Word, hamparan, pembentangan dan OpenDocument, dan **Penampilan** menetapkan mod cerah/gelap dan warna aksen. Halaman ini menerangkan setiap tetapan dan nilai lalainya.
 
 ## Premium
 
-Di bahagian atas Tetapan, anda akan melihat status Premium anda, atau butang **Buka kunci semua ciri**. Everdisk percuma untuk digunakan dengan beberapa had; pembelian **Premium Seumur Hidup** sekali bayar akan menghapuskannya. Lihat [Premium](#premium-lifetime) di penghujung halaman ini.
+Di bahagian atas Tetapan, anda akan melihat status Premium anda, atau butang **Naik Taraf ke Premium**. Everdisk percuma untuk digunakan dengan beberapa had; pembelian **Premium Seumur Hidup** sekali bayar akan menghapuskannya. Lihat [Premium](#premium-lifetime) di penghujung halaman ini.
 
 ## Tetapan perkongsian
 
@@ -20,7 +20,7 @@ Di bahagian atas Tetapan, anda akan melihat status Premium anda, atau butang **B
 
 - **Mulakan perkongsian peranti secara automatik** - mula berkongsi sebaik sahaja anda membuka aplikasi. *(Premium.)*
 - **Kongsi Folder Dokumen** - kongsi folder Dokumen milik aplikasi. Dihidupkan secara lalai.
-- **Beritahu sebelum memutuskan sambungan** - mengingatkan anda untuk membuka semula aplikasi sebelum sistem menggantungkannya di latar belakang. Dimatikan secara lalai; meminta kebenaran pemberitahuan pada kali pertama.
+- **Beritahu sebelum terputus** - mengingatkan anda untuk membuka semula aplikasi sebelum sistem menggantungkannya di latar belakang. Dimatikan secara lalai; meminta kebenaran pemberitahuan pada kali pertama.
 
 ### Profil Peranti
 
@@ -43,8 +43,8 @@ Hidupkan atau matikan setiap pelayan. Kelima-limanya dihidupkan secara lalai, da
 - **TV & Pusat Media** (DLNA)
 - **Pelayar** (HTTP)
 - **Komputer** (WebDAV)
+- **Apl dan peranti lain** (FTP)
 - **Komputer (Lanjutan)** (SMB) - pemacu rangkaian untuk Mac, Windows dan Linux; pada Mac ia muncul dengan sendirinya dalam bar sisi Finder. Satu-satunya sambungan yang boleh disulitkan.
-- **Aplikasi & Peranti Lain** (FTP)
 
 ### Foto
 
@@ -68,27 +68,30 @@ Idea yang sama seperti Foto: Asal adalah paling pantas, dan penukaran ialah Prem
 
 - **Wajibkan penyulitan SMB** - sulitkan setiap pemindahan SMB dengan **penyulitan SMB3 (AES)** supaya tiada sesiapa lain pada rangkaian boleh membaca fail anda. Dimatikan secara lalai. Ia memerlukan **log masuk dan kata laluan** yang ditetapkan di atas (sambungan yang disulitkan tidak boleh tanpa nama) dan klien yang menyokong SMB3, seperti Finder pada Mac moden atau Windows 10 dan lebih baharu. Perubahan berkuat kuasa pada kali seterusnya anda mula berkongsi. *(Premium.)*
 
-### Lakaran Kenit DLNA
+### Gambar Kecil DLNA
 
-- **Tunjukkan Lakaran Kenit** - terbitkan imej pratonton untuk TV. Dihidupkan secara lalai (percuma).
-- Pilih saiz yang hendak diterbitkan: **Kecil (160px)**, **Sederhana (640px)**, **Besar (1024px)**, **Sangat Besar (4096px)**.
+- **Tunjukkan Gambar Kecil** - terbitkan imej pratonton untuk TV. Dihidupkan secara lalai (percuma).
+- Pilih saiz yang hendak diterbitkan: **Kecil (160 px)**, **Sederhana (640 px)**, **Besar (1024 px)**, **Sangat Besar (4096 px)**.
 
 ## Tetapan rangkaian
 
 - **Pemindahan Fail** - guna **Wi-Fi** sahaja, atau **Wi-Fi & Data Selular**, untuk muat turun dan muat naik. Lalai Wi-Fi.
 - **Had Pemindahan Selari** - berapa banyak pemindahan berjalan serentak. Lalai 5.
 - **Pemindahan Latar Belakang** - kekalkan pemindahan berjalan sementara anda menggunakan skrin lain. Dihidupkan secara lalai.
-- **Lakaran Kenit untuk Fail** - sama ada hendak mengambil lakaran kenit untuk fail pada peranti lain menerusi Wi-Fi sahaja atau turut selular. Lalai Wi-Fi.
+- **Lakaran Kecil untuk Fail** - sama ada hendak mengambil lakaran kenit untuk fail pada peranti lain menerusi Wi-Fi sahaja atau turut selular. Lalai Wi-Fi.
 
 ## Tetapan pengurus fail
 
 - **Padam Fail Secara Kekal** - padam serta-merta tanpa tong sampah. Dimatikan secara lalai. Lihat [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access).
-- **Set Semula Semua Mesej Notis** - bawa kembali sepanduk petua yang telah anda tutup.
-- **Cache Lakaran Kenit** - lihat berapa banyak ruang yang digunakan oleh lakaran kenit yang dicache, dan **Kosongkan Cache Lakaran Kenit**.
+- **Cache Lakaran Kecil** - lihat berapa banyak ruang yang digunakan oleh lakaran kenit yang dicache, dan **Kosongkan Cache Lakaran Kecil**.
+
+## Notis
+
+- **Set Semula Semua Mesej Notis** - bawa kembali sepanduk petua yang telah anda tutup. Anda boleh menemuinya pada skrin Tetapan utama, di bawah **Notis**.
 
 ## Maklum balas dan undang-undang
 
-Di bahagian bawah, anda boleh **Nilai Aplikasi Ini**, **Hantar Maklum Balas**, **Dapatkan Lebih Banyak Aplikasi**, serta membuka **Terma dan Syarat** dan **Dasar Privasi**.
+Di bahagian bawah, anda boleh **Nilai Apl Ini**, **Hantar Maklum Balas**, **Dapatkan Lagi Apl**, serta membuka **Terma dan Syarat** dan **Dasar Privasi**.
 
 ## Premium Lifetime
 
@@ -97,9 +100,8 @@ Everdisk percuma untuk digunakan. Satu pembelian **Premium Seumur Hidup** - baya
 - **Folder Tanpa Had** - kongsi lebih daripada 5 folder.
 - **Sambungan Tanpa Had** - simpan lebih daripada 10 pelayan pada tab Peranti.
 - **Penukaran Foto & Video** - kongsi dalam apa-apa kualiti selain Asal.
-- **Penyulitan SMB** - lindungi pemindahan SMB dengan penyulitan SMB3 (AES).
-- **Port Tersuai** - tetapkan port HTTP, WebDAV, SMB dan FTP anda sendiri.
-- **Auto-Mula Perkongsian** - mula berkongsi secara automatik apabila anda membuka aplikasi.
+- **Konfigurasi pelayan lanjutan** - tetapkan port HTTP, WebDAV, SMB dan FTP anda sendiri, dan wajibkan penyulitan SMB3 (AES) untuk pemindahan SMB.
+- **Mula Kongsi Automatik** - mula berkongsi secara automatik apabila anda membuka aplikasi.
 - **Penyesuaian Peranti** - nama peranti tersuai, ikon avatar, kecerunan latar, atau avatar foto.
 
 Premium terikat dengan Apple ID anda. Guna **Pulihkan Pembelian** untuk membuka kuncinya pada peranti anda yang lain yang dilog masuk dengan Apple ID yang sama.

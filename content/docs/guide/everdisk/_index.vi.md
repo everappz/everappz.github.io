@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk biến iPhone hoặc iPad của bạn thành một **ổ đĩa không dây** và một trung tâm kết nối với các thiết bị khác của bạn. Bạn chỉ chia sẻ những tệp, ảnh, video và nhạc mà bạn muốn, và bất cứ thứ gì trong mạng nội bộ đều có thể truy cập chúng - từ một chiếc TV thông minh, máy Mac hay PC, trình duyệt web, cho tới một chiếc điện thoại khác. Không cần tài khoản, không cần đám mây, và không phải cài thêm bất cứ thứ gì ở phía bên kia. Bạn chỉ cần chạm **Bắt đầu** là đã sẵn sàng.
+Everdisk biến iPhone hoặc iPad của bạn thành một **ổ đĩa không dây** và một trung tâm kết nối với các thiết bị khác của bạn. Bạn chỉ chia sẻ những tệp, ảnh, video và nhạc mà bạn muốn, và bất cứ thứ gì trong mạng nội bộ đều có thể truy cập chúng - từ một chiếc TV thông minh, máy Mac hay PC, trình duyệt web, cho tới một chiếc điện thoại khác. Không cần tài khoản, không cần đám mây, và không phải cài thêm bất cứ thứ gì ở phía bên kia. Bạn chỉ cần chạm **BẬT** là đã sẵn sàng.
 
 Ứng dụng chạy **năm máy chủ cùng một lúc**, nhờ đó mỗi thiết bị đều kết nối theo cách phù hợp nhất với nó:
 
@@ -28,7 +28,7 @@ Hướng dẫn này giải thích từng phần của ứng dụng theo từng b
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Chia sẻ" subtitle="Chạm Bắt đầu, chọn nội dung để chia sẻ, và chạy cả năm máy chủ cùng lúc. Tìm hiểu màn hình Chia sẻ từ đầu đến cuối." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Chia sẻ" subtitle="Chạm BẬT, chọn nội dung để chia sẻ, và chạy cả năm máy chủ cùng lúc. Tìm hiểu màn hình Chia sẻ từ đầu đến cuối." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Kết nối các thiết bị của bạn" subtitle="Cách một chiếc TV, máy Mac hay PC, trình duyệt web, điện thoại khác, hoặc cáp USB kết nối với các tệp bạn chia sẻ." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

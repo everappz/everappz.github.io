@@ -108,7 +108,7 @@ Pentru a reda fișierele copiate de pe computer pe dispozitivul iOS, deschideți
 1. Deschideți secțiunea „Fișiere locale".
 2. Atingeți butonul „Mai multe acțiuni" din colțul din dreapta sus și alegeți „Selectați" din meniu.
 3. Selectați fișierele pe care doriți să le ștergeți.
-4. Atingeți acțiunea „Șterge" (dacă nu este vizibilă, atingeți meniul „Mai multe acțiuni").
+4. Atingeți acțiunea „Ștergeți" (dacă nu este vizibilă, atingeți meniul „Mai multe acțiuni").
 5. Confirmați ștergerea.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

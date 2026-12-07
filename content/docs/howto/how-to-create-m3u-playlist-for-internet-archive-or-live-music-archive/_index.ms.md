@@ -126,15 +126,15 @@ Untuk memainkan fail `.m3u` yang dimuat turun pada peranti Apple anda, gunakan a
 
 {{< ls-app-details ids="1564384601, 885367198" notes="false" >}}
 
-### 1. Buka Evermusic dan Pergi ke Senarai Main
+### 1. Buka Evermusic dan Pergi ke Senarai main
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Buka Evermusic dan pergi ke Senarai Main" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
+  {{< ls-card title="" subtitle="Buka Evermusic dan pergi ke Senarai main" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
 {{< /cards >}}
 
 ### 2. Import Senarai Main
 
-Ketik **Add Playlist**, kemudian pilih **Import Playlist**.
+Ketik butang **tambah (+)**, kemudian pilih **Import senarai main**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ketik Import Playlist untuk menambah M3U yang dimuat turun" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Ketik **Open** untuk mengesahkan pilihan.
 
 Setelah folder disambungkan, cari dan pilih fail `.m3u` anda.
 
-Ketik **Done** untuk mengesahkan pilihan.
+Ketik **Selesai** untuk mengesahkan pilihan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pilih fail senarai main M3U dari folder" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

@@ -12,7 +12,7 @@ readingTime: 1
 
 **簡介：** 將Evermusic的音訊輸出設定為「混合模式」，開始播放曲目，然後開啟相機應用程式並錄製。音樂將在背景繼續播放。適用於TikTok、Instagram和任何相機應用程式。
 
-我們剛剛分享了一個小技巧，可以讓您在iPhone上錄製影片時在背景播放音樂。下次您想為TikTok製作新的精彩影片時，可能會發現這很實用。
+我們剛剛分享了一個小技巧，可以讓你在iPhone上錄製影片時在背景播放音樂。下次你想為TikTok製作新的精彩影片時，可能會發現這很實用。
 
 ## 下載應用程式
 
@@ -50,7 +50,7 @@ readingTime: 1
 {{% /ls-details %}}
 
 {{% ls-details title="這在TikTok和Instagram上有效嗎？" closed="true" %}}
-是的。一旦Evermusic設定為混合模式並且正在播放曲目，當您開啟TikTok、Instagram或任何其他相機或錄製應用程式時，音樂會繼續播放。
+是的。一旦Evermusic設定為混合模式並且正在播放曲目，當你開啟TikTok、Instagram或任何其他相機或錄製應用程式時，音樂會繼續播放。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic中的混合模式是什麼？" closed="true" %}}
@@ -62,5 +62,5 @@ readingTime: 1
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic在背景播放音樂時可以玩遊戲嗎？" closed="true" %}}
-可以。啟用混合模式後，開啟任何遊戲或應用程式時，Evermusic的音樂會繼續播放。遊戲音訊和您的音樂將同時播放。
+可以。啟用混合模式後，開啟任何遊戲或應用程式時，Evermusic的音樂會繼續播放。遊戲音訊和你的音樂將同時播放。
 {{% /ls-details %}}

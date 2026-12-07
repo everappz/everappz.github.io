@@ -24,10 +24,10 @@ authors:
 
 Plus besoin de rafraîchir manuellement votre bibliothèque. Le nouveau moteur de synchronisation analyse automatiquement les dossiers cloud sélectionnés et met à jour votre bibliothèque musicale en temps réel.
 
-- Activer via : **Settings → Music Library → Automatic Sync**
-- Sélectionner les dossiers via **Sync Folder → Change Settings**
-- Choisir le mode de synchronisation : Wi-Fi uniquement ou Wi-Fi + Cellulaire
-- Activer **Background Sync** pour les mises à jour automatiques pendant que le lecteur est actif (augmente la consommation de batterie)
+- Activer via : **Paramètres → Bibliothèque → Analyse du stockage cloud**
+- Sélectionner les dossiers via **Dossiers cloud → Sélectionner...**
+- Choisir le type de réseau : Wi-Fi ou Wi-Fi et données cellulaires
+- Activer **Analyse en arrière-plan** pour les mises à jour automatiques pendant que le lecteur est actif (augmente la consommation de batterie)
 
 Votre collection musicale cloud reste à jour sans intervention manuelle.
 
@@ -77,7 +77,7 @@ Oui. Connectez une carte SD ou microSD à l'aide d'un adaptateur Lightning vers 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox se synchronise-t-il automatiquement avec le stockage cloud ?" closed="true" %}}
-Oui. À partir de la version 1.6, Flacbox peut synchroniser automatiquement votre bibliothèque musicale depuis les dossiers cloud. Activez la synchronisation automatique dans les réglages et sélectionnez les dossiers à surveiller.
+Oui. À partir de la version 1.6, Flacbox peut synchroniser automatiquement votre bibliothèque musicale depuis les dossiers cloud. Activez l'Analyse du stockage cloud dans Paramètres → Bibliothèque et sélectionnez les dossiers à surveiller.
 {{% /ls-details %}}
 
 {{% ls-details title="L'égaliseur de Flacbox est-il personnalisable ?" closed="true" %}}

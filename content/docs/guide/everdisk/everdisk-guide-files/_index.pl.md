@@ -37,7 +37,7 @@ Otwórz menu Więcej akcji (•••) u góry folderu lub menu obok pojedynczeg
 
 Everdisk ma wbudowaną archiwizację - nie potrzeba dodatkowej aplikacji.
 
-- **Utwórz archiwum zip:** zaznacz jeden element lub kilka elementów, a następnie wybierz **Archiwizuj**. Pojedynczy element jest pakowany osobno; kilka elementów zostaje zebranych w jeden **Archive.zip**.
+- **Utwórz archiwum zip:** zaznacz jeden element lub kilka elementów, a następnie wybierz **Archiwum**. Pojedynczy element jest pakowany osobno; kilka elementów zostaje zebranych w jeden **Archive.zip**.
 - **Rozpakuj:** dotknij pliku **.zip** lub **.rar**, a Everdisk wyodrębni go do bieżącego folderu.
 
 Pakowanie i wyodrębnianie pokazują pasek postępu, który możesz anulować. Gdy nowy folder lub archiwum jest gotowe, Everdisk przewija do niego i na chwilę je podświetla.
@@ -46,11 +46,11 @@ Pakowanie i wyodrębnianie pokazują pasek postępu, który możesz anulować. G
 
 Możesz pracować z folderami, które znajdują się gdzie indziej na Twoim urządzeniu, nie tylko z własnym folderem Dokumenty aplikacji.
 
-1. W folderze Dokumenty otwórz menu ••• i wybierz **Podłącz folder**.
+1. W folderze Dokumenty otwórz menu ••• i wybierz **Połącz folder**.
 2. Wybierz folder z dowolnego miejsca na urządzeniu.
-3. Pojawi się u góry karty Dokumenty z etykietą **Podłączony**.
+3. Pojawi się u góry karty Dokumenty z etykietą **Połączono**.
 
-Podłączone foldery są do odczytu i zapisu oraz można je udostępniać w sieci jak każdy inny folder. Aby usunąć taki folder, otwórz jego **Informacje** i wybierz **Odłącz** - to tylko rozłącza powiązanie; folder i jego pliki pozostają na urządzeniu.
+Podłączone foldery są do odczytu i zapisu oraz można je udostępniać w sieci jak każdy inny folder. Aby usunąć taki folder, otwórz jego menu więcej akcji (•••) i wybierz **Rozłącz folder** - to tylko rozłącza powiązanie; folder i jego pliki pozostają na urządzeniu.
 
 ## Skanowanie dokumentów do PDF
 
@@ -66,13 +66,13 @@ Skanowanie wymaga urządzenia z prawdziwym aparatem. PDF możesz następnie udos
 
 Everdisk zawiera wbudowany zestaw **Narzędzia PDF** do pracy z plikami PDF. Otwórz menu Więcej akcji (•••) dowolnego pliku PDF - lub jego ekran **Informacje** - na karcie Dokumenty i dotknij **Narzędzia PDF**. Ekran pokazuje miniaturę pliku PDF i liczbę stron oraz grupuje narzędzia w trzech obszarach. Jeśli plik PDF jest zabezpieczony hasłem, Everdisk najpierw poprosi o jego hasło. Narzędzia PDF są darmowe.
 
-**Optymalizacja**
+**Optymalizuj**
 
-- **Kompresja** - zmniejsz plik PDF. Everdisk pokazuje bieżący rozmiar i szacowany rozmiar wynikowy dla każdej opcji. **Standardowa** zachowuje możliwość zaznaczania tekstu i ponownie kompresuje tylko obrazy; **Wysoka**, **Średnia**, **Mała** i **Najmniejsza** renderują strony ponownie jako obrazy w niższej rozdzielczości (najlepsze dla skanów i zdjęć, ale tekstu nie można już zaznaczyć).
-- **Rozpoznawanie tekstu (OCR)** - rozpoznaj tekst w pliku PDF. Wybierz **PDF z możliwością przeszukiwania**, aby dodać ukrytą warstwę tekstową, dzięki której dokument można przeszukiwać i zaznaczać jego tekst (strony wyglądają identycznie), lub **Plik tekstowy (.txt)**, aby zapisać obok pliku PDF sam rozpoznany tekst.
+- **Kompresuj** - zmniejsz plik PDF. Everdisk pokazuje bieżący rozmiar i szacowany rozmiar wynikowy dla każdej opcji. **Standardowa** zachowuje możliwość zaznaczania tekstu i ponownie kompresuje tylko obrazy; **Wysoka**, **Średnia**, **Mała** i **Najmniejsza** renderują strony ponownie jako obrazy w niższej rozdzielczości (najlepsze dla skanów i zdjęć, ale tekstu nie można już zaznaczyć).
+- **Rozpoznawanie tekstu (OCR)** - rozpoznaj tekst w pliku PDF. Wybierz **Przeszukiwalny PDF**, aby dodać ukrytą warstwę tekstową, dzięki której dokument można przeszukiwać i zaznaczać jego tekst (strony wyglądają identycznie), lub **Plik tekstowy (.txt)**, aby zapisać obok pliku PDF sam rozpoznany tekst.
 - **Spłaszczanie** - wypal adnotacje i wpisy pól formularza w stronę, tak aby nie można ich było już edytować. To finalizuje również podpisy, wyróżnienia i pieczątki.
 
-**Bezpieczeństwo**
+**Zabezpieczenia**
 
 - **Hasło** - ustaw, zmień lub usuń hasło wymagane do otwarcia pliku PDF. Usunięcie lub zmiana hasła wymaga bieżącego hasła.
 - **Uprawnienia** - sprawdź, na co pozwala plik PDF, na przykład kopiowanie, drukowanie, komentowanie i wypełnianie formularzy. To widok tylko do odczytu; użyj narzędzia Hasło, aby zabezpieczyć plik.
@@ -87,7 +87,7 @@ Aby dodać adnotację do pliku PDF (lub zdjęcia), po prostu **dotknij go** na k
 
 ## Zaznaczanie kilku elementów naraz
 
-Włącz **tryb zaznaczania** (Wybierz), aby działać na wielu elementach jednocześnie. Obok każdego elementu pojawią się pola wyboru, a pasek na dole oferuje **Przenieś**, **Kopiuj**, **Prześlij**, **Archiwizuj**, **Otwórz w** i **Usuń** dla wszystkiego, co zaznaczysz. Użyj **Zaznacz wszystko** lub **Odznacz wszystko**, aby przyspieszyć pracę.
+Włącz **tryb zaznaczania** (Wybierz), aby działać na wielu elementach jednocześnie. Obok każdego elementu pojawią się pola wyboru, a pasek na dole oferuje **Przenieś**, **Kopiuj**, **Prześlij**, **Archiwum**, **Otwórz w** i **Usuń** dla wszystkiego, co zaznaczysz. Użyj **Zaznacz wszystko** lub **Odznacz wszystko**, aby przyspieszyć pracę.
 
 ## Informacje o pliku
 

@@ -204,7 +204,7 @@ Versi ini sesuai untuk pengguna yang ingin mencuba ciri teras Evertag tanpa lang
 **Evertag Premium (Bulanan, Tahunan atau Seumur Hidup)**  <br>
 Menaik taraf ke Premium mengalih keluar iklan dan membuka potensi penuh Evertag. Anda mendapat akses tanpa had kepada semua ciri: edit lebih 120+ tag, edit kelompok berbilang fail, betulkan pengekodan dan urus kegemaran tanpa had. Anda boleh menyambung perkhidmatan storan awan tanpa had, melakukan carian tag automatik tanpa had dan mencari kulit album tanpa had.<br><br>
 
-Pengguna Premium juga mendapat akses kepada tetapan pemperibadian penuh, termasuk keupayaan untuk menukar ikon aplikasi dan tema. Pelan ini sesuai untuk pengumpul muzik, DJ atau sesiapa yang menguruskan pustaka muzik besar merentas peranti dan platform awan yang berbeza.<br><br>
+Pengguna Premium juga mendapat akses kepada tetapan pemperibadian penuh, termasuk keupayaan untuk menukar tema. Pelan ini sesuai untuk pengumpul muzik, DJ atau sesiapa yang menguruskan pustaka muzik besar merentas peranti dan platform awan yang berbeza.<br><br>
 
 **Pilihan Harga**  <br>
 • Premium Bulanan — $1.99/bulan  <br>
@@ -229,7 +229,7 @@ Anda juga boleh memutuskan sambungan akaun awan yang disambungkan dalam aplikasi
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana untuk mengedit metadata fail muzik yang dimuat turun secara setempat di iPhone?" closed="true" %}}
-Setelah anda memasang aplikasi, buka skrin "Fail Setempat" dan tatal ke bawah ke bahagian "Fail pada iPhone ini".<br>
+Setelah anda memasang aplikasi, buka tab "Fail" dan tatal ke bawah ke bahagian "Fail pada iPhone ini".<br>
 Dari sana, pilih "Buka fail..." jika anda perlu memilih beberapa fail audio atau "Buka folder..." jika anda ingin memilih folder muzik.<br>
 Aplikasi akan mengimbas kandungan folder dan semua fail audio yang ditemui akan dipilih.<br>
 Navigasi ke folder muzik anda, ketik "Buka" untuk mengesahkan pilihan anda dan fail akan ditambah ke editor tag.<br>
@@ -238,7 +238,7 @@ Fail ini akan diedit terus dari lokasi yang dipilih tanpa disalin ke bundle apli
 **Menambah Folder Peranti untuk Akses Pantas**<br>
 Permudahkan proses dengan menambah folder yang terletak pada peranti anda ke bahagian akses pantas anda.<br>
 Dengan cara ini, anda tidak perlu mengulangi langkah-langkah setiap kali anda ingin mengedit tag untuk fail dalam folder muzik.<br>
-Buka skrin "Fail setempat".<br>
+Buka skrin "Fail tempatan".<br>
 Tatal ke bawah ke bahagian "Fail pada peranti ini" dan ketik "Sambung folder".<br>
 Pilih folder yang terletak pada peranti anda dan ketik "Buka" untuk mengesahkan pilihan.<br>
 Folder anda akan ditambah ke bahagian "Fail pada iPhone ini" memberikan akses pantas ke fail audio anda.<br><br>
@@ -263,7 +263,7 @@ Tutorial lebih terperinci tersedia di sini:<br>
 {{% ls-details title="Bagaimana untuk memindahkan muzik ke Evertag dari komputer saya?" closed="true" %}}
 Anda boleh menyambungkan komputer atau NAS peribadi anda menggunakan SMB, WebDAV. Sebagai alternatif, gunakan Perkongsian Fail iTunes untuk memindahkan muzik.<br><br>
 
-Untuk menyambungkan komputer menggunakan protokol **SMB**, ketik "Sambung ke storan awan" → SMB.<br>
+Untuk menyambungkan komputer menggunakan protokol **SMB**, ketik "Sambungkan storan awan" → SMB.<br>
 Masukkan alamat IP komputer dan nama folder dikongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-dikongsi,<br>
 masukkan log masuk dan kata laluan dan ketik "Selesai".<br>
 Jika sambungan anda berjaya, anda akan melihat storan yang disambungkan dalam bahagian "Storan awan".<br><br>
@@ -279,7 +279,7 @@ Tutorial penuh tersedia di sini:<br>
 
 **Wi-Fi Drive** ialah teknologi popular yang membolehkan anda memindahkan fail dari komputer ke peranti iOS secara wayarles menggunakan pelayar desktop.<br>
 Untuk menggunakan ciri ini, peranti dan komputer anda hendaklah disambungkan ke rangkaian Wi-Fi yang sama.<br>
-Buka "Sambungan" → "Komputer" → "Sambung melalui Wi-Fi" dan aktifkan pelayan.<br>
+Buka "Fail" → "Komputer" → "Sambung menggunakan Wi-Fi" dan aktifkan pelayan.<br>
 Selepas ini, buka pelayar desktop dan masukkan URL dari aplikasi.<br>
 Anda boleh seret dan lepas fail dari komputer ke halaman web yang dibuka dan ia akan muncul pada peranti.<br><br>
 
@@ -313,13 +313,13 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Bagaimana untuk memuat turun fail?" closed="true" %}}
 Sebelum anda boleh memuat turun fail audio dan mengedit tag audio, anda perlu menyambungkan perkhidmatan storan awan.<br>
-Buka skrin "Sambungan" dan tambah pembekal storan awan anda.<br>
+Buka tab "Fail" dan tambah pembekal storan awan anda.<br>
 Setelah ditambah, anda boleh mula memuat turun fail ke aplikasi.<br><br>
 
 Untuk memuat turun fail dari awan:<br>
 – Buka perkhidmatan storan awan yang disambungkan.<br>
 – Navigasi ke folder yang anda ingin muat turun.<br>
-– Ketik butang "Tindakan lain" ("...") di penjuru kanan atas dan pilih item menu "Pilih".<br>
+– Ketik butang "Lebih banyak tindakan" ("...") di penjuru kanan atas dan pilih item menu "Pilih".<br>
 – Pilih fail atau folder yang anda ingin muat turun dan ketik pada tindakan "Muat turun".<br>
 {{% /ls-details %}}
 
@@ -348,7 +348,7 @@ Anda boleh menemui dan mengubah suai pilihan ini dalam tetapan Evertag di bawah 
 
 
 {{% ls-details title="Bagaimana untuk menambah akaun baru?" closed="true" %}}
-Untuk menyambung perkhidmatan awan, buka tab "Sambungan" → pilih item menu "Sambung ke storan awan" → pilih perkhidmatan storan awan dari senarai → masukkan kelayakan anda dan ketik "Selesai".<br><br>
+Untuk menyambung perkhidmatan awan, buka tab "Fail" → pilih item menu "Sambungkan storan awan" → pilih perkhidmatan storan awan dari senarai → masukkan kelayakan anda dan ketik "Selesai".<br><br>
 
 Jika anda menghadapi masalah, pastikan sambungan Internet anda aktif dan semak semula log masuk dan kata laluan anda.<br><br>
 
@@ -363,14 +363,14 @@ Jika anda perlu mengedit beberapa fail yang terletak pada storan awan anda, akti
 Setelah diaktifkan, kotak semak akan muncul di sebelah setiap fail. Anda kemudian boleh melakukan tindakan pada fail individu atau memilih berbilang fail untuk menerapkan tindakan pukal.<br><br>
 
 Tindakan yang tersedia untuk fail yang dipilih:<br>
-• <strong>Muat turun</strong> – Muat turun fail atau folder dari storan awan ke bahagian "Fail Setempat".<br>
+• <strong>Muat turun</strong> – Muat turun fail atau folder dari storan awan ke bahagian "Fail dalam aplikasi ini".<br>
 • <strong>Alih</strong> – Alihkan fail atau folder ke folder lain dalam storan awan.<br>
 • <strong>Namakan Semula</strong> – Namakan semula fail atau folder pada storan jauh.<br>
 • <strong>Padam</strong> – Padam fail atau folder secara kekal dari storan awan.<br>
 • <strong>Susun</strong> – Susun fail mengikut nama, saiz atau tarikh diedit.<br>
 • <strong>Grid/Senarai</strong> – Tukar antara mod paparan jadual dan paparan lakaran kecil.<br><br>
 
-Jika tidak cukup ruang untuk memaparkan semua pilihan, butang "Tindakan lain" akan muncul. Ketiknya untuk mengakses senarai penuh tindakan yang tersedia.
+Jika tidak cukup ruang untuk memaparkan semua pilihan, butang "Lebih banyak tindakan" akan muncul. Ketiknya untuk mengakses senarai penuh tindakan yang tersedia.
 {{% /ls-details %}}
 
 
@@ -379,7 +379,7 @@ Dengan "mod kelompok", anda boleh mengedit berbilang fail sekaligus dan menerapk
 
 Untuk mengaktifkan mod kelompok:<br>
 • Tatal ke bahagian bawah skrin.<br>
-• Ketik butang "Edit beberapa fail serentak".<br><br>
+• Ketik butang "Edit fail secara serentak".<br><br>
 
 Mod ini sangat berguna apabila anda perlu menerapkan nama album, artis, genre atau medan metadata lain yang sama merentas berbilang fail audio.
 {{% /ls-details %}}

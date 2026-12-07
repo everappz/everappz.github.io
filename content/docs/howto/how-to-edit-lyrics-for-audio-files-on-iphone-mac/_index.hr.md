@@ -32,16 +32,16 @@ Za povezivanje usluge pohrane u oblaku:
 
 - Idite na **Veze**
 
-- Dodirnite **Poveži se s pohranom u oblaku**
+- Dodirnite **Povezati pohranu u oblaku**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Poveži se s pohranom u oblaku" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
+{{< ls-card title="" subtitle="Povežite se s pohranom u oblaku" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
 - Odaberite podržanog pružatelja, unesite svoje vjerodajnice i dodirnite **Gotovo**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Poveži se s pohranom u oblaku" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
+{{< ls-card title="" subtitle="Povežite se s pohranom u oblaku" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
 - Nakon povezivanja, vaša pohrana u oblaku pojavit će se u odjeljku **Pohrana u oblaku** aplikacije.
@@ -60,7 +60,7 @@ Možete uređivati audio oznake za datoteke pohranjene izravno na vašem uređaj
 
 - **Idite na odjeljak "Lokalne datoteke"**, zatim se pomaknite dolje do **"Datoteke na ovom uređaju"**
 
-- Dodirnite **"Poveži mapu"**.
+- Dodirnite **"Povezati mapu"**.
 
 - U biraču mapa odaberite direktorij kojem želite pristupiti i dodirnite **"Otvori"** za potvrdu.
 
@@ -76,7 +76,7 @@ Možete uređivati audio oznake za datoteke pohranjene izravno na vašem uređaj
   
 - Dodirnite stavku izbornika **Sve mape uređaja**
   
-- Dodirnite **Poveži mapu**
+- Dodirnite **Povezati mapu**
 
 - U biraču mapa odaberite direktorij kojem želite pristupiti i dodirnite **"Otvori"** za potvrdu.
 
@@ -100,13 +100,13 @@ Evertag pruža dva načina uređivanja:
 
 - **Skupni način**  
   - Uredite više datoteka odjednom i primijenite zajedničke metapodatke.  
-  - Za aktivaciju, pomaknite se dolje i dodirnite **Uredi nekoliko datoteka istovremeno**.
+  - Za aktivaciju, pomaknite se dolje i dodirnite **Urediti datoteke istovremeno**.
 
 ## Način pojedinačne datoteke
 
 Prema zadanim postavkama, aplikacija otvara uređivač oznaka u načinu pojedinačne datoteke s omogućenim samo glavnim opcijama uređivanja. U ovom načinu možete uređivati najčešća polja metapodataka, kao što su: Naslov zapisa, Podnaslov, Izvođač albuma, Album, Izvođač, Skladatelj, Izvođač, Žanr, Komentar, Otkucaji u minuti, Podcast, Kompilacija, Broj diska, Broj zapisa, Ukupno zapisa, Ocjena, Godina.
 
-Za pristup svim dostupnim oznakama, pomaknite se na dno zaslona i dodirnite opciju **Prikaži proširene oznake**. To će prebaciti uređivač u prošireni način, omogućujući uređivanje više od **120 polja metapodataka**, uključujući **MusicBrainz oznake**, **tekstove**, **ocjene sadržaja** i više.
+Za pristup svim dostupnim oznakama, pomaknite se na dno zaslona i dodirnite opciju **Prikazati proširene oznake**. To će prebaciti uređivač u prošireni način, omogućujući uređivanje više od **120 polja metapodataka**, uključujući **MusicBrainz oznake**, **tekstove**, **ocjene sadržaja** i više.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Donji panel radnji" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -118,34 +118,34 @@ Možete ući u skupno uređivanje na dva načina:
 
 1. **Iz upravitelja datoteka**  
    - Dodirnite **Više radnji** (•••) u gornjem desnom kutu.  
-   - Dodirnite **Odaberi**, odaberite više datoteka, zatim dodirnite **Uredi audio oznake**.
+   - Dodirnite **Odabrati**, odaberite više datoteka, zatim dodirnite **Urediti audio oznake**.
 
 2. **Iz uređivača oznaka**  
-   - Otvorite bilo koju datoteku, pomaknite se dolje i dodirnite **Uredi datoteke istovremeno** za učitavanje svih datoteka iz iste mape.
+   - Otvorite bilo koju datoteku, pomaknite se dolje i dodirnite **Urediti datoteke istovremeno** za učitavanje svih datoteka iz iste mape.
 
-Nakon uređivanja, dodirnite **Spremi** za primjenu promjena.
+Nakon uređivanja, dodirnite **Spremiti** za primjenu promjena.
 
 ## Uredi tekstove
 
 Evo kako dodati ili ažurirati **nesinkronizirane tekstove** ugrađene u vaše audio datoteke koristeći aplikaciju Evertag.
 
-### Dodirnite tekstualno polje "Nesinkronizirani tekstovi"
+### Dodirnite tekstualno polje "Tekst pjesme"
 
-U načinu **Proširene oznake**, pomaknite se dolje i dodirnite tekstualno polje **Nesinkronizirani tekstovi**.
+U načinu **Proširene oznake**, pomaknite se dolje i dodirnite tekstualno polje **Tekst pjesme**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tekstualno polje nesinkroniziranih tekstova" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Tekstualno polje teksta pjesme" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Audio datoteke koje podržavaju **ID3 oznake** (kao `.mp3` ili `.wav`) omogućuju dodavanje tekstova na više jezika. Ako uređujete datoteku s ID3 oznakama, Evertag omogućuje punu višejezičnu podršku.  
-> Za ostale formate (npr. FLAC, M4A), podržan je samo jedan unos teksta. Nakon dodira polja **Nesinkronizirani tekstovi**, moći ćete dodati ili urediti sadržaj tekstova.
+> Za ostale formate (npr. FLAC, M4A), podržan je samo jedan unos teksta. Nakon dodira polja **Tekst pjesme**, moći ćete dodati ili urediti sadržaj tekstova.
 
 ### Dodaj novu stranicu (samo ID3 oznake)
 
-Ako uređujete ID3 oznake, sljedeći zaslon prikazat će gumb **Dodaj novu stranicu**. Dodirnite ga za početak dodavanja novog unosa teksta.
+Ako uređujete ID3 oznake, sljedeći zaslon prikazat će gumb **Dodati novu stranicu**. Dodirnite ga za početak dodavanja novog unosa teksta.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Dodaj novu stranicu tekstova" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
+{{< ls-card title="" subtitle="Dodajte novu stranicu tekstova" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
 {{< /cards >}}
 
 ### Odaberite jezik, komentar i sadržaj tekstova
@@ -156,7 +156,7 @@ Na zaslonu unosa tekstova moći ćete:
 - Unijeti stvarni **tekst pjesme**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Odaberi jezik" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/choose-language.webp" >}}
+{{< ls-card title="" subtitle="Odaberite jezik" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/choose-language.webp" >}}
 {{< /cards >}}
 
 ### Unesite tekstove
@@ -179,7 +179,7 @@ Nakon unosa tekstova, dodirnite **Gotovo** na stranici tekstova. Zatim dodirnite
 
 ### Spremi promjene oznaka
 
-Na kraju, na zaslonu **Uređivač oznaka**, dodirnite **Spremi** za zapisivanje ažuriranih oznaka — uključujući vaše nove tekstove — natrag u datoteku.
+Na kraju, na zaslonu **Uređivač oznaka**, dodirnite **Spremiti** za zapisivanje ažuriranih oznaka — uključujući vaše nove tekstove — natrag u datoteku.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Uređivač oznaka s tekstovima" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/tags-editor-with-lyrics.webp" >}}

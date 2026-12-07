@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic menawarkan antarmuka pengguna yang intuitif yang sangat menyerupai aplikasi Musik bawaan. Yang membedakannya dari banyak aplikasi musik populer adalah pengelola file bawaan, yang memberi pengguna kemampuan untuk mengedit file audio dan mentransfernya ke dan dari penyimpanan cloud dengan mulus.
 
-Fungsionalitas Evermusic dibagi dengan cermat menjadi dua komponen berbeda: Perpustakaan Musik, yang dapat diakses dengan mudah melalui tab "Perpustakaan Musik" dan "Daftar Putar", serta bagian File, yang terdapat di tab "Koneksi" dan "File Lokal".
+Fungsionalitas Evermusic dibagi dengan cermat menjadi dua komponen berbeda: Perpustakaan Musik, yang dapat diakses dengan mudah melalui tab "Perpustakaan" dan "Daftar Putar", serta bagian File, yang terdapat di tab "Koneksi" dan "File Lokal".
 
 ## Bagian
 
@@ -40,7 +40,7 @@ Bagian file lokal dibagi menjadi dua kategori: File di aplikasi ini, yang menamp
 
 **Pengaturan:** Ubah pengaturan aplikasi, termasuk opsi populer seperti pemutaran crossfade, sinkronisasi perpustakaan musik, cache pemutar, cache sampul album, antarmuka pengguna, dan lokalisasi.
 
-**Akses Cepat:** Navigasi dengan mulus ke trek dan file favorit serta yang baru dimainkan. Untuk pengguna Mac dan iPad, bagian khusus tersedia, sementara pengguna iPhone dapat menemukannya dengan mudah di bagian 'File Lokal', 'Koneksi', dan 'Perpustakaan Musik' di bagian atas layar.
+**Akses Cepat:** Navigasi dengan mulus ke trek dan file favorit serta yang baru dimainkan. Untuk pengguna Mac dan iPad, bagian khusus tersedia, sementara pengguna iPhone dapat menemukannya dengan mudah di bagian 'File Lokal', 'Koneksi', dan 'Perpustakaan' di bagian atas layar.
 
 ## Mini Player di iPhone
 
@@ -58,9 +58,9 @@ Untuk mengakses jendela mini player di Mac Anda, cukup pindahkan kursor ke tepi 
   {{< ls-card title="" subtitle="Jendela Mini Player Mac" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-mac-exclusive-miniplayer.webp" >}}
 {{< /cards >}}
 
-## Lebih Banyak Tindakan
+## Tindakan lainnya
 
-Hampir setiap item konten di layar memiliki tombol "Lebih Banyak Tindakan". Ketuk untuk mengakses semua tindakan yang tersedia.
+Hampir setiap item konten di layar memiliki tombol "Tindakan lainnya". Ketuk untuk mengakses semua tindakan yang tersedia.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Konteks Lebih Banyak Tindakan" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-more-actions.webp" >}}
@@ -106,7 +106,7 @@ Aplikasi kami sepenuhnya dapat diakses dengan teknologi VoiceOver, memastikan se
 ### Untuk menyesuaikan posisi trek dalam daftar putar dengan VoiceOver
 
 1. Buka daftar putar dan ketuk tombol "Lebih".
-2. Pilih "Ubah Urutan Lagu." Tampilan akan beralih ke mode pengeditan.
+2. Pilih "Ubah urutan lagu." Tampilan akan beralih ke mode pengeditan.
 3. Ketuk ikon indikator pengurutan di dekat judul trek untuk memberikannya fokus.
 4. Ketuk dua kali ikon indikator pengurutan dengan cepat. Pada ketukan kedua, jangan lepaskan jari Anda — tahan sampai Anda mendengar suara yang menandakan sel siap dipindahkan.
 5. Sekarang, Anda dapat memindahkan sel ke posisi baru.
@@ -187,7 +187,7 @@ UI CarPlay mencerminkan bagian perpustakaan Anda yang paling sering digunakan da
 - **File Lokal** — folder di direktori Documents aplikasi dan Folder Offline Anda.
 - **Koneksi** — akun cloud yang terhubung sehingga Anda dapat memilih lagu langsung dari Google Drive, Dropbox, iCloud Drive, MEGA, Synology, atau sumber lain saat parkir.
 
-Setiap trek diputar melalui mesin audio lengkap Evermusic — termasuk **equalizer 10-band**, **crossfade**, **pemutaran gapless**, **audio spasial**, dan **kontrol kecepatan pemutaran** — sehingga musik yang Anda dengar di mobil terdengar sama seperti di ponsel, tanpa pengaturan ekstra.
+Setiap trek diputar melalui mesin audio lengkap Evermusic — termasuk **equalizer 10-band**, **crossfade**, **pemutaran tanpa jeda**, **audio spasial**, dan **kontrol kecepatan pemutaran** — sehingga musik yang Anda dengar di mobil terdengar sama seperti di ponsel, tanpa pengaturan ekstra.
 
 ### Template Now Playing
 
@@ -198,10 +198,10 @@ Template CarPlay **Now Playing** standar memberi Anda kontrol yang ramah kemudi 
 CarPlay dirancang untuk menjaga perhatian Anda di jalan — dan Evermusic mengikuti prinsip yang sama. Gunakan kebiasaan ini untuk tetap aman:
 
 - **Buat daftar putar di rumah terlebih dahulu.** Menelusuri lusinan album di jalan sangat mengalihkan perhatian. Buat beberapa daftar putar "berkendara" terlebih dahulu dan aktifkan **Mode Offline** pada masing-masing sehingga dapat diputar bahkan tanpa sinyal seluler di terowongan dan daerah pedesaan.
-- **Aktifkan "Jeda pemutaran saat terhubung"** di **Pengaturan → CarPlay → Jeda pemutaran saat terhubung**. Ini menghentikan Evermusic saat CarPlay terhubung sehingga Anda tidak mendapat ledakan volume tiba-tiba dari level headphone.
+- **Biarkan "Lanjutkan saat perangkat terhubung" nonaktif** di **Pengaturan → Pemutar audio → Umum** (nonaktif secara default). Evermusic kemudian tidak melanjutkan pemutaran secara otomatis saat CarPlay terhubung, sehingga Anda tidak mendapat ledakan volume tiba-tiba dari level headphone.
 - **Gunakan kontrol suara.** Tekan tombol **perintah suara** di kemudi atau katakan *"Hei Siri, putar Daftar Putar Berkendara saya di Evermusic"* — dukungan Siri Intents berarti Anda dapat memulai pemutaran, melewati trek, dan menyesuaikan volume tanpa menyentuh layar.
 - **Sematkan widget Now Playing ke dasbor CarPlay** (lihat bagian di atas) sehingga Anda tidak perlu membuka aplikasi penuh untuk menjeda atau melewati — sebagian besar tindakan hanya satu ketuk dari dasbor.
-- **Turunkan kecepatan pembaca metadata**. Jika Anda menggunakan data seluler dengan perpustakaan besar, atur **Pengaturan → Perpustakaan Musik → Pembacaan Metadata** ke **Lagu Saat Ini** sehingga aplikasi tidak menarik ribuan permintaan cloud di latar belakang saat Anda berkendara.
+- **Turunkan kecepatan pembaca metadata**. Jika Anda menggunakan data seluler dengan perpustakaan besar, atur **Pengaturan → Perpustakaan → Pemindaian metadata → Mode membaca** ke **Lagu saat ini** sehingga aplikasi tidak menarik ribuan permintaan cloud di latar belakang saat Anda berkendara.
 - **Nonaktifkan gambar di CarPlay** saat perpustakaan Anda besar. **Pengaturan → CarPlay → Tampilkan gambar → Nonaktif** menjaga daftar tetap responsif di head unit yang lebih lambat dan mengurangi kepadatan visual.
 - **Jangan membaca widget Lirik saat berkendara.** Aman di lampu merah atau dengan penumpang, tetapi selain itu jaga perhatian Anda di jalan dan dengarkan saja.
 

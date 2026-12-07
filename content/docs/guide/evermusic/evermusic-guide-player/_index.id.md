@@ -28,18 +28,18 @@ Format audio paling populer didukung: mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a
 
 ## Kontrol Pemutaran
 
-Di bagian bawah layar pemutar, Anda akan menemukan kontrol pemutaran. Ini mencakup tombol seperti "Putar", "Jeda", "Trek Berikutnya", dan "Trek Sebelumnya". Ada juga beberapa kontrol tersembunyi secara default seperti "30 dtk Berikutnya" dan "30 dtk Sebelumnya", yang dapat diaktifkan di pengaturan aplikasi. Untuk maju cepat atau mundur, gunakan gerakan ketuk dan tahan dengan tombol Trek Berikutnya/Sebelumnya. Saat ingin melompat ke bagian tertentu dari trek, gunakan slider pemutaran.
+Di bagian bawah layar pemutar, Anda akan menemukan kontrol pemutaran. Ini mencakup tombol seperti "Putar", "Jeda", "Trek Berikutnya", dan "Trek Sebelumnya". Ada juga beberapa kontrol tersembunyi secara default seperti "Lewati waktu ke depan" dan "Lewati waktu ke belakang", yang dapat diaktifkan di pengaturan aplikasi. Untuk maju cepat atau mundur, gunakan gerakan ketuk dan tahan dengan tombol Trek Berikutnya/Sebelumnya. Saat ingin melompat ke bagian tertentu dari trek, gunakan slider pemutaran.
 
 ## Ulangi dan Acak
 
 Saat ingin mengubah mode ulangi, cukup ketuk tombol ulangi. Anda memiliki beberapa opsi:
 
-- "Ulangi Semua" – untuk memutar semua trek dalam antrean pemutar secara berulang.
-- "Ulangi Satu" – untuk mengulang hanya trek saat ini.
-- "Ulangi Berhenti" – untuk menjeda pemutaran saat trek saat ini selesai.
-- "Tanpa Pengulangan" – untuk membiarkan antrean Anda diputar tanpa mengulang.
+- "Ulangi: Semua" – untuk memutar semua trek dalam antrean pemutar secara berulang.
+- "Ulangi: Satu" – untuk mengulang hanya trek saat ini.
+- "Ulangi: Hentikan" – untuk menjeda pemutaran saat trek saat ini selesai.
+- "Ulangi: Dinonaktifkan" – untuk membiarkan antrean Anda diputar tanpa mengulang.
 
-Jika Anda ingin keacakan, opsi "Acak" adalah pilihan Anda. Ini mengacak urutan trek dalam antrean, memberikan pengalaman mendengarkan yang segar setiap saat. Anda dapat dengan mudah beralih antara "Acak nonaktif" dan "Acak aktif".
+Jika Anda ingin keacakan, opsi "Acak" adalah pilihan Anda. Ini mengacak urutan trek dalam antrean, memberikan pengalaman mendengarkan yang segar setiap saat. Anda dapat dengan mudah beralih antara "Acak: Dinonaktifkan" dan "Acak: Diaktifkan".
 
 ## Kontrol Volume
 
@@ -60,13 +60,13 @@ Bagi pengguna Google Cast, Anda akan melihat ikon Google Cast di bagian bawah la
 
 Di sisi lain, jika Anda lebih suka AirPlay, cari tombol AirPlay di bagian bawah layar pemutar audio atau di layar Pengaturan Audio, yang dapat Anda akses dengan mengetuk tombol volume di bagian bawah layar. Ketuk cepat memungkinkan Anda memilih perangkat yang tersedia untuk streaming konten audio. Aplikasi bahkan mendukung teknologi AirPlay2, memungkinkan Anda berbagi konten audio ke beberapa perangkat AirPlay secara bersamaan.
 
-## Equalizer Audio
+## Ekualiser Audio
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Equalizer Audio 10-Band" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic hadir dengan equalizer 10-band, lengkap dengan preset bergaya iPod, preamplifier, dan pengaturan equalizer manual. Untuk mengaktifkan equalizer, cukup ketuk tombol "Equalizer" di toolbar bawah dan aktifkan kontrol sakelar di sudut kanan atas. Anda dapat memilih dari berbagai preset equalizer yang telah ditentukan seperti "Akustik", "Bass Booster", "Klasik", dan lainnya. Jika Anda penggemar suara, Anda akan menghargai kemampuan untuk menyempurnakan setiap band frekuensi menggunakan slider. Silakan buat dan simpan preset equalizer audio Anda sendiri. Jika sebuah trek tidak cukup keras, Anda juga dapat menyesuaikan gain preamplifier. Kami memiliki petunjuk lebih rinci tentang cara menggunakan equalizer [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic hadir dengan equalizer 10-band, lengkap dengan preset bergaya iPod, preamplifier, dan pengaturan equalizer manual. Untuk mengaktifkan equalizer, cukup ketuk tombol "Ekualiser audio" di toolbar bawah dan aktifkan kontrol sakelar di sudut kanan atas. Anda dapat memilih dari berbagai preset equalizer yang telah ditentukan seperti "Acoustic", "Bass Booster", "Classical", dan lainnya. Jika Anda penggemar suara, Anda akan menghargai kemampuan untuk menyempurnakan setiap band frekuensi menggunakan slider. Silakan buat dan simpan preset equalizer audio Anda sendiri. Jika sebuah trek tidak cukup keras, Anda juga dapat menyesuaikan gain preamplifier. Kami memiliki petunjuk lebih rinci tentang cara menggunakan equalizer [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Toolbar Mode Pemutar
 
@@ -77,7 +77,7 @@ Evermusic hadir dengan equalizer 10-band, lengkap dengan preset bergaya iPod, pr
 Untuk beberapa gaya layar pemutar tertentu, Anda akan menemukan toolbar mode pemutar di bagian atas layar pemutar, tepat di bawah bilah navigasi. Toolbar yang berguna ini memiliki tiga tombol.
 
 - "Cari" – Ideal untuk menemukan trek tertentu dengan cepat di antrean pemutar Anda.
-- "Kontrol kecepatan pemutaran" – Sesuaikan kecepatan pemutaran Anda dari 0,02x hingga 3,00x. Sempurna bagi mereka yang menikmati buku audio dan kuliah. Untuk kembali ke pengaturan kecepatan default, cukup ketuk kecepatan "Normal".
+- "Kontrol kecepatan pemutaran" – Sesuaikan kecepatan pemutaran Anda dari 0,02x hingga 3,00x. Sempurna bagi mereka yang menikmati buku audio dan kuliah. Untuk kembali ke pengaturan kecepatan default, cukup ketuk "Kecepatan normal".
 
 ## Penanda Audio
 
@@ -106,8 +106,8 @@ Untuk melihat komentar trek dan lirik tertanam, serta file LRC, ikuti langkah-la
 1. Buka Pengaturan.
 2. Buka Pemutar Audio.
 3. Pilih Personalisasi.
-4. Ketuk Tombol di layar utama.
-5. Aktifkan Komentar.
+4. Ketuk Tindakan pada layar utama.
+5. Aktifkan Lirik.
 
 Kami memiliki petunjuk lengkap tentang cara melihat lirik [di sini](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -122,29 +122,29 @@ Setiap lagu dalam antrean pemutar audio Anda memiliki menu dengan lebih banyak t
 - **Putar berikutnya**: Menambahkan lagu ke bagian atas antrean pemutar.
 - **Tambahkan ke daftar putar**: Menambahkan lagu ke daftar putar, dengan opsi untuk membuat daftar putar baru.
 - **Tambahkan ke favorit**: Menandai lagu sebagai favorit untuk akses cepat.
-- **Unduh**: Menyimpan lagu ke file lokal, muncul di tab 'File Lokal' dan bagian 'Musik Offline'.
-- **Mengedit tag audio**: Membuka editor tag audio bawaan untuk memperbaiki metadata yang hilang, memodifikasi lagu di penyimpanan Anda.
+- **Unduh**: Menyimpan lagu ke file lokal, muncul di tab 'File Lokal' dan bagian 'File lokal' di perpustakaan.
+- **Edit tag audio**: Membuka editor tag audio bawaan untuk memperbaiki metadata yang hilang, memodifikasi lagu di penyimpanan Anda.
 - **Tampilkan di folder**: Mengungkapkan folder tempat file audio disimpan.
 - **Tampilkan di Finder**: Untuk file yang diimpor dari Mac, tindakan ini mengungkapkan folder tempat file audio berada di Mac.
 - **Buka di**: Mengekspor file audio ke aplikasi lain.
 - **Hapus dari antrean**: Menghapus lagu yang dipilih dari antrean pemutar audio.
-- **Hapus dari layanan cloud**: Menghapus lagu dari perpustakaan musik dan penyimpanan cloud (harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan).
+- **Hapus dari penyimpanan cloud**: Menghapus lagu dari perpustakaan musik dan penyimpanan cloud (harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan).
 - **Hapus dari file lokal**: Menghapus lagu dari perpustakaan musik dan penyimpanan lokal (harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan).
-- **Hapus dari perpustakaan musik**: Menghapus lagu dari perpustakaan musik Anda, sementara menyimpan file di penyimpanan.
+- **Hapus dari perpustakaan**: Menghapus lagu dari perpustakaan musik Anda, sementara menyimpan file di penyimpanan.
 
 ## Tindakan Pemutar Tambahan
 
-Ketuk tombol lebih banyak tindakan "..." di sisi kiri judul lagu yang sedang diputar untuk melihat tindakan tambahan.
+Ketuk tombol Tindakan lainnya "..." di sisi kiri judul lagu yang sedang diputar untuk melihat tindakan tambahan.
 
 - **Lanjutkan Pemutaran**: Lanjutkan dari tempat Anda berhenti, termasuk antrean dan posisi media. Ini sangat berguna untuk buku audio dan dapat diaktifkan di pengaturan aplikasi.
 - **Cari**: Temukan trek tertentu dengan cepat di antrean pemutar audio Anda.
-- **Tandai Halaman**: Lihat daftar penanda audio yang dibuat.
-- **Komentar**: Lihat komentar trek dan lirik tertanam, serta file LRC.
+- **Penanda**: Lihat daftar penanda audio yang dibuat.
+- **Lirik**: Lihat komentar trek dan lirik tertanam, serta file LRC.
 - **Kecepatan**: Sesuaikan kecepatan pemutaran sesuai keinginan Anda.
 - **Terbaru**: Akses daftar lagu yang baru diputar.
 - **Favorit**: Lihat koleksi lagu favorit Anda.
-- **Equalizer Audio**: Aktifkan equalizer audio.
-- **Timer Tidur**: Atur timer untuk menghentikan pemutaran setelah interval tertentu. Bagus untuk saat-saat ketika Anda ingin tertidur dengan alunan musik Anda.
+- **Ekualiser audio**: Aktifkan equalizer audio.
+- **Pengatur waktu tidur**: Atur timer untuk menghentikan pemutaran setelah interval tertentu. Bagus untuk saat-saat ketika Anda ingin tertidur dengan alunan musik Anda.
 - **Simpan Antrean ke Daftar Putar**: Memungkinkan Anda menyimpan antrean pemutar audio saat ini ke daftar putar.
 - **Hapus Antrean**: Bersihkan antrean pemutar Anda dan hentikan pemutaran.
 - **Pengaturan**: Akses pengaturan pemutar audio.
@@ -156,7 +156,7 @@ Ketuk tombol lebih banyak tindakan "..." di sisi kiri judul lagu yang sedang dip
   {{< ls-card title="" subtitle="Lagu yang Baru Diputar dari Pemutar" image="/docs/guide/evermusic/evermusic-guide-player/img/player-recents.webp" >}}
 {{< /cards >}}
 
-Di layar pemutar, Anda dapat mengakses bagian 'Terbaru' dan 'Favorit' dengan mengetuk tombol Lebih Banyak Tindakan '…' dan memilih item menu yang sesuai. Di kedua bagian, Anda dapat mencari lagu, memutar semua trek, mengacak semua trek, mengekspor daftar, dan menghapus daftar. Kami memiliki petunjuk terperinci tentang cara mengekspor daftar lagu [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Di layar pemutar, Anda dapat mengakses bagian 'Terbaru' dan 'Favorit' dengan mengetuk tombol Tindakan lainnya '…' dan memilih item menu yang sesuai. Di kedua bagian, Anda dapat mencari lagu, memutar semua trek, mengacak semua trek, mengekspor daftar, dan menghapus daftar. Kami memiliki petunjuk terperinci tentang cara mengekspor daftar lagu [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Jendela Mini Player (Khusus Mac)
 
@@ -189,28 +189,28 @@ Berisi pengaturan pemutar audio umum untuk antrean pemutaran, keluaran audio, da
 **Opsi yang tersedia:**
 
 - **Mode ulangi**: ubah mode ulangi untuk menentukan perilaku pemutar audio saat trek selesai diputar. Anda memiliki beberapa opsi:  
-  - "Ulangi Semua" – untuk memutar semua trek dalam antrean pemutar secara berulang.  
-  - "Ulangi Satu" – untuk mengulang hanya trek saat ini.  
-  - "Ulangi Berhenti" – untuk menjeda pemutaran saat trek saat ini selesai.  
-  - "Tanpa Pengulangan" – untuk membiarkan antrean Anda diputar tanpa mengulang.
+  - "Ulangi: Semua" – untuk memutar semua trek dalam antrean pemutar secara berulang.  
+  - "Ulangi: Satu" – untuk mengulang hanya trek saat ini.  
+  - "Ulangi: Hentikan" – untuk menjeda pemutaran saat trek saat ini selesai.  
+  - "Ulangi: Dinonaktifkan" – untuk membiarkan antrean Anda diputar tanpa mengulang.
 
-- **Mode acak**: ubah urutan trek secara acak. Tindakan ini mengubah urutan trek dalam antrean dan trek diputar satu per satu dengan urutan baru. Nilai yang tersedia: "Acak nonaktif", "Acak aktif".
+- **Mode acak**: ubah urutan trek secara acak. Tindakan ini mengubah urutan trek dalam antrean dan trek diputar satu per satu dengan urutan baru. Nilai yang tersedia: "Acak: Dinonaktifkan", "Acak: Diaktifkan".
 
-- **Prosesor audio**: Nilai yang mungkin: AVFoundation dan CoreAudio. Secara default, prosesor audio AVFoundation digunakan. Namun, karena masalah yang diketahui dengan prosesor audio AVFoundation di iOS versi 17.0 hingga 17.6, fitur pemutaran crossfade dan equalizer audio tidak dapat digunakan secara bersamaan. Untuk menikmati pemutaran crossfade dan equalizer audio di iOS 17.0-17.6, beralih ke prosesor audio CoreAudio.
+- **Mesin pemutaran**: Nilai yang mungkin: Standar (AVFoundation) dan Efek Suara (CoreAudio). Secara default, mesin pemutaran Standar digunakan. Pemutaran silang lembut, audio spasial, dan algoritma nada audio hanya berfungsi dengan Standar; pemutaran tanpa jeda, efek audio, koreksi nada, serta laju sampel dan jumlah saluran keluaran audio hanya berfungsi dengan Efek Suara. Saat Anda mengaktifkan pemutaran silang lembut atau pemutaran tanpa jeda, aplikasi beralih ke mesin yang mendukungnya. Ekualiser audio berfungsi dengan kedua mesin, tetapi di iPhone dan iPad dengan iOS 17.0-17.6 tidak dapat digunakan bersama pemutaran silang lembut karena masalah iOS yang diketahui.
 
-- **Laju sampel keluaran audio**: Ini memungkinkan Anda mengatur laju sampel keluaran audio dari 8KHz hingga 384KHz. Fitur ini tersedia jika prosesor audio CoreAudio dipilih.
+- **Laju sampel keluaran audio**: Ini memungkinkan Anda mengatur laju sampel keluaran audio dari 8KHz hingga 384KHz. Fitur ini tersedia jika mesin pemutaran Efek Suara dipilih.
 
-- **Jumlah saluran keluaran audio**: Ini memungkinkan Anda mengatur jumlah saluran keluaran audio. Nilai yang mungkin adalah MONO dan STEREO. Fitur ini tersedia jika prosesor audio CoreAudio dipilih.
+- **Jumlah saluran keluaran audio**: Ini memungkinkan Anda mengatur jumlah saluran keluaran audio. Nilai yang mungkin adalah MONO dan STEREO. Fitur ini tersedia jika mesin pemutaran Efek Suara dipilih.
 
 - **Algoritma nada audio**: Ini memungkinkan Anda mengatur algoritma nada audio yang akan diterapkan untuk koreksi nada. Nilai yang tersedia adalah 'Time Domain,' 'Spectral,' dan 'Varispeed.' Berguna jika Anda perlu meningkatkan kecepatan pemutaran.
 
-- **Audio spasial**: Audio spasial menggunakan metode psikoakustik untuk menciptakan pengalaman audio yang lebih imersif. Nilai yang mungkin adalah: Dinonaktifkan, Mono dan Stereo, Multisaluran, Mono Stereo Multisaluran.
+- **Audio spasial**: Audio spasial menggunakan metode psikoakustik untuk menciptakan pengalaman audio yang lebih imersif. Nilai yang mungkin adalah: Dinonaktifkan, Mono dan Stereo, Multisaluran, Mono, stereo, dan multisaluran.
 
 - **Mode keluaran audio**: (hanya tersedia di iOS) memungkinkan Anda mengatur mode campuran keluaran audio sehingga audio dari aplikasi ini akan bercampur dengan aplikasi lain. [Petunjuk tersedia di sini].
 
 - **Simpan posisi pemutaran**: memastikan aplikasi menyimpan dan memulihkan posisi pemutaran untuk lagu di perpustakaan musik Anda.
 
-- **Simpan status pemutar audio**: menyimpan status pemutar audio Anda sebelum menutup aplikasi.
+- **Simpan antrean pemutaran**: menyimpan antrean pemutaran Anda sebelum menutup aplikasi.
 
 Setelah Anda mengaktifkan kedua fitur ini, buka folder, album, artis, atau genre apa pun di Evermusic. Anda akan melihat tombol 'Lanjutkan Pemutaran' di bagian atas layar. Ketuk untuk melanjutkan.
 
@@ -221,18 +221,18 @@ Memungkinkan Anda menyesuaikan tampilan layar pemutar audio dan mengonfigurasi k
 - **Gaya Layar Pemutar Audio**: Pilih posisi komponen di layar utama pemutar audio.
 - **Gaya Pengguliran Sampul Album**: Pilih gaya pengguliran sampul album yang diinginkan.
 - **Elemen Tambahan**: Aktifkan 'Info Format Audio' dan 'Slider Volume Audio' untuk menampilkannya di layar pemutar audio.
-- **Tindakan Layar Utama**: Pilih tombol yang terlihat seperti Ulangi, Acak, Timer Tidur, Chromecast, AirPlay, Tandai Halaman, Kecepatan, Lirik, dll.
+- **Tindakan pada layar utama**: Pilih tombol yang terlihat seperti Ulangi, Acak, Timer Tidur, Chromecast, AirPlay, Penanda, Kecepatan, Lirik, dll.
 - **Kontrol Pemutaran di Layar Kunci**: Aktifkan Lewati Waktu, Tambahkan Penanda, Tambahkan ke Favorit dan kontrol lainnya di layar kunci.
 - **Tombol Lewati Waktu**: Pilih interval waktu untuk tombol lewati.
 
 ### Pemuatan File
 
 - **Jenis jaringan**: Pilih antara Wi-Fi atau Wi-Fi dan Data Seluler.
-- **Waktu pramuat**: Atur interval buffer.
+- **Waktu pemuatan awal**: Atur interval buffer.
 - **Gunakan URL langsung**: Aktifkan streaming langsung jika didukung.
-- **Optimalkan pemuatan lagu**: Tingkatkan stabilitas untuk prosesor audio AVFoundation.
+- **Optimalkan pemuatan file**: Tingkatkan stabilitas untuk mesin pemutaran Standar.
 
-### Equalizer Audio
+### Ekualiser Audio
 
 Ubah konfigurasi dan preset untuk equalizer audio. Anda dapat membaca lebih lanjut [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -242,11 +242,11 @@ Ini memungkinkan Anda menyesuaikan kecepatan pemutaran pemutar audio. Jika Anda 
 
 ### Pemutaran crossfade
 
-Crossfade memungkinkan lagu mengalir dengan mulus dalam campuran yang berkelanjutan. Lagu berikutnya mulai diputar beberapa detik sebelum yang saat ini selesai. Harap diperhatikan bahwa crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Di layar ini, Anda dapat memilih durasi saat lagu saat ini dan lagu berikutnya diputar secara bersamaan. Jika Anda mengalami masalah dengan pemutaran crossfade dan equalizer audio secara bersamaan, pertimbangkan untuk mengubah prosesor audio seperti yang dijelaskan di atas.
+Crossfade memungkinkan lagu mengalir dengan mulus dalam campuran yang berkelanjutan. Lagu berikutnya mulai diputar beberapa detik sebelum yang saat ini selesai. Harap diperhatikan bahwa crossfade tidak tersedia untuk AirPlay dan Google Chromecast. Di layar ini, Anda dapat memilih durasi saat lagu saat ini dan lagu berikutnya diputar secara bersamaan. Crossfade hanya berfungsi dengan mesin pemutaran Standar, dan di iOS 17.0-17.6 tidak dapat digunakan bersama ekualiser audio.
 
 ### Pemutaran gapless
 
-Pemutaran gapless memastikan lagu diputar tanpa gangguan atau keheningan di antaranya. Sempurna untuk genre seperti musik klasik, rekaman langsung, dan album konsep. Jika Anda mengalami masalah dengan pemutaran gapless, pertimbangkan untuk mengubah prosesor audio seperti yang dijelaskan di atas.
+Pemutaran gapless memastikan lagu diputar tanpa gangguan atau keheningan di antaranya. Sempurna untuk genre seperti musik klasik, rekaman langsung, dan album konsep. Pemutaran tanpa jeda hanya berfungsi dengan mesin pemutaran Efek Suara; mengaktifkannya akan mengalihkan mesin ke Efek Suara dan menonaktifkan crossfade.
 
 ### Cache Pemutaran
 

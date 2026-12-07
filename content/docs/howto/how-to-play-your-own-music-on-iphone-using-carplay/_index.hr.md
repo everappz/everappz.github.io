@@ -32,10 +32,10 @@ Najprije morate dodati datoteke u aplikaciju. Postoji nekoliko načina za to:
 
 ### Povezivanje s pohranom u oblaku
 
-- Otvorite karticu '**Povezivanja**'
+- Otvorite karticu '**Veze**'
 - Odaberite 'Poveži se s pohranom u oblaku' iz izbornika
 - Odaberite uslugu pohrane u oblaku s popisa
-- Unesite svoje vjerodajnice i dodirnite '**Završeno**.'
+- Unesite svoje vjerodajnice i dodirnite '**Gotovo**.'
 
 Ako naiđete na probleme, provjerite internetsku vezu i korisničko ime/lozinku.
 U Premium verziji aplikacije možete dodati neograničen broj usluga.
@@ -100,7 +100,7 @@ Prenesite datoteke bežično kako je opisano [ovdje](/docs/howto/how-to-transfer
 
 ## Sučelje aplikacije u CarPlay načinu
 
-Nakon što pokrenete naše aplikacije Evermusic ili Flacbox u CarPlay načinu, vidjet ćete glavno sučelje podijeljeno na 4 glavne kartice: Biblioteka, Povezivanja, Lokalne datoteke, Postavke.
+Nakon što pokrenete naše aplikacije Evermusic ili Flacbox u CarPlay načinu, vidjet ćete glavno sučelje podijeljeno na 4 glavne kartice: Biblioteka, Veze, Lokalne datoteke, Postavke.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="CarPlay glavni izbornik" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -116,24 +116,26 @@ Ovaj zaslon pruža brz pristup vašim omiljenima, nedavnima, popisima pjesama, z
 {{< ls-card title="" subtitle="Biblioteka" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Odjeljak **Biblioteka** sadrži sljedeće kategorije:
+Odjeljak **Biblioteka** organiziran je na sljedeći način:
 
-- **Nastavi reprodukciju** – Nastavite svoj posljednji popis pjesama ili red čekanja
-- **Omiljeni** – Pjesme koje ste označili zvjezdicom
-- **Nedavne** – Vaše nedavno reproducirane pjesme
-- **Nereproducirane pjesme** – Pjesme koje ste dodali, ali još niste reproducirali
-- **Zabilješke** – Spremljene pozicije u dugim audio datotekama
-- **Popisi pjesama** – Vaše prilagođene i automatski generirane kolekcije
-- **Pjesme** – Sve pjesme grupirane po naslovu
-- **Albumi** – Grupirani po imenu albuma
-- **Izvođači albuma** – Grupirani po metapodacima izvođača albuma
-- **Izvođači** – Grupirani po oznaci izvođača
-- **Žanrovi** – Na temelju ugrađenih informacija o žanru
-- **Skladatelji** – Organizirani po metapodacima skladatelja
-- **Datoteke u ovoj aplikaciji** – Offline datoteke pohranjene u aplikaciji
-- **Datoteke na ovom iPhoneu** – Ručno uvezene pjesme iz aplikacije Datoteke
-- **iTunes glazba** – Glazba iz vaše iPod biblioteke (isključujući Apple Music)
-- **Online datoteke** – Glazba streamana izravno iz usluga u oblaku
+- **Nastaviti reprodukciju** – Prikazuje se na vrhu kada je omogućeno **Spremiti red za reprodukciju**. Nastavite svoj posljednji popis pjesama ili red čekanja
+- **Brzi pristup**:
+  - **Favoriti** – Pjesme koje ste označili zvjezdicom
+  - **Nedavno** – Vaše nedavno reproducirane pjesme
+  - **Neposlušane pjesme** – Pjesme koje ste dodali, ali još niste reproducirali
+  - **Oznake** – Spremljene pozicije u dugim audio datotekama
+- **Kategorije**:
+  - **Popisi za reprodukciju** – Vaše prilagođene i automatski generirane kolekcije
+  - **Pjesme** – Sve pjesme grupirane po naslovu
+  - **Albumi** – Grupirani po imenu albuma
+  - **Izvođači albuma** – Grupirani po metapodacima izvođača albuma
+  - **Izvođači** – Grupirani po oznaci izvođača
+  - **Žanrovi** – Na temelju ugrađenih informacija o žanru
+  - **Skladatelji** – Organizirani po metapodacima skladatelja
+- **Lokacije**:
+  - **Lokalne datoteke** – Offline datoteke pohranjene u aplikaciji i pjesme uvezene iz aplikacije Datoteke, grupirane po pjesmama, albumima, izvođačima i drugo. Za pregledavanje u obliku mapa koristite karticu **Lokalne datoteke** (odjeljci **Datoteke u ovoj aplikaciji** i **Datoteke na ovom iPhoneu**)
+  - **Datoteke na mreži** – Glazba streamana izravno iz usluga u oblaku
+- **iTunes glazba** – Prikazuje se nakon odjeljka Lokacije: glazba iz vaše iPod biblioteke (isključujući Apple Music), grupirana po pjesmama, albumima, izvođačima i drugo
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Prikaz albuma" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -142,23 +144,23 @@ Odjeljak **Biblioteka** sadrži sljedeće kategorije:
 Možete otvoriti bilo koji podizbornik i dodirnuti pjesmu za trenutno pokretanje reprodukcije. Za detaljnije informacije, pogledajte potpuni [Vodič za glazbenu biblioteku](/docs/guide/evermusic/evermusic-guide-music-library/).
 
 
-## Povezivanja
+## Veze
 
-Kartica **Povezivanja** vaše je centralno čvorište za pristup i upravljanje svim povezanim uslugama pohrane u oblaku i lokalnim mrežnim uređajima.
+Kartica **Veze** vaše je centralno čvorište za pristup i upravljanje svim povezanim uslugama pohrane u oblaku i lokalnim mrežnim uređajima.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Povezivanja" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/connections-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Veze" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/connections-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 Odavde se možete povezati s popularnim platformama u oblaku poput Dropbox, Google Drive, OneDrive, MEGA, iCloud Drive, pa čak i s mrežnim pogonima poput SMB, DLNA i WebDAV. Nakon povezivanja možete pregledavati, streamati, preuzimati i upravljati datotekama izravno iz aplikacije.
 
-Zaslon **Povezivanja** uključuje sljedeće odjeljke:
+Zaslon **Veze** uključuje sljedeće odjeljke:
 
-- **Omiljene datoteke** – Brzo pristupite mapama ili datotekama koje ste označili kao omiljene za brzu navigaciju, posebno korisno u CarPlayu.
-- **Nedavno otvorene datoteke** – Pregledajte najnovije datoteke kojima ste pristupili iz povezanih usluga.
-- **Pohrane u oblaku** – Upravljajte svim povezanim uslugama u oblaku i lokalnim mrežnim pogonima.
+- **Favoriti** (u **Brzi pristup**) – Brzo pristupite mapama ili datotekama koje ste označili kao omiljene za brzu navigaciju, posebno korisno u CarPlayu.
+- **Nedavno** (u **Brzi pristup**) – Pregledajte najnovije datoteke kojima ste pristupili iz povezanih usluga.
+- **Pohrana u oblaku** – Upravljajte svim povezanim uslugama u oblaku i lokalnim mrežnim pogonima.
 
-Možete povezati nove usluge u oblaku koristeći opciju **"Poveži se s pohranom u oblaku"** na glavnom zaslonu Povezivanja. Nakon povezivanja možete navigirati u mape, pregledavati glazbene biblioteke, pa čak i streamati ili preuzimati pjesme u pokretu. Ako je mapa duboko ugniježđena, možete je **označiti kao omiljenu** za lakši pristup kasnije — posebno korisno za korisnike CarPlaya koji žele brzu navigaciju.
+Možete povezati nove usluge u oblaku koristeći opciju **"Povezati pohranu u oblaku"** na glavnom zaslonu Veze. Nakon povezivanja možete navigirati u mape, pregledavati glazbene biblioteke, pa čak i streamati ili preuzimati pjesme u pokretu. Ako je mapa duboko ugniježđena, možete je **označiti kao omiljenu** za lakši pristup kasnije — posebno korisno za korisnike CarPlaya koji žele brzu navigaciju.
 
 Također možete koristiti **Wi-Fi Drive** ili **iTunes dijeljenje datoteka** za uvoz glazbe s računala bežično ili putem USB-a. Podrška za povezivanje s NAS uređajima, vanjskim pogonima i lokalnim mrežama daje vam potpunu kontrolu nad načinom pohrane i pristupa glazbi.
 
@@ -174,13 +176,13 @@ Odjeljak **Lokalne datoteke** vaše je centralno čvorište za upravljanje audio
 
 Zaslon **Lokalne datoteke** organiziran je u sljedeće ključne odjeljke:
 
-- **Omiljene datoteke** – Prečaci do mapa ili datoteka koje ste označili kao omiljene. Posebno korisno za CarPlay ili brzi pristup.
-- **Nedavno otvorene datoteke** – Pjesme i mape koje ste nedavno otvorili iz lokalne pohrane.
+- **Favoriti** (u **Brzi pristup**) – Prečaci do mapa ili datoteka koje ste označili kao omiljene. Posebno korisno za CarPlay ili brzi pristup.
+- **Nedavno** (u **Brzi pristup**) – Pjesme i mape koje ste nedavno otvorili iz lokalne pohrane.
 - **Dokumenti** – Prikazuje sve datoteke i mape u unutarnjem direktoriju Dokumenti aplikacije. Uključuje stavke dodane putem preuzimanja iz oblaka, Wi-Fi Drive, iTunes dijeljenja datoteka ili USB prijenosa.
-- **Offline mape** – Prikazuje sve mape koje ste označili za offline korištenje (npr. mape u oblaku, albumi, popisi pjesama ili kolekcije izvođača preuzete za offline reprodukciju).
+- **Izvanmrežne mape** – Prikazuje sve mape koje ste označili za offline korištenje (npr. mape u oblaku, albumi, popisi pjesama ili kolekcije izvođača preuzete za offline reprodukciju).
 - **iCloud** – Prikazuje sadržaj sinkroniziran putem iCloud Drive, osiguravajući pristup na svim uređajima.
 - **Mape uređaja** – Mape smještene izvan aplikacije na vašem iPhoneu/iPadu. Dodaju se ručno putem sistemskog birača datoteka ili povezivanja mape.
-- **Audio player** – Mapa predmemorije koja se koristi za crossfade i optimizaciju performansi. Može se onemogućiti ili očistiti u postavkama.
+- **Predmemorija reprodukcije** – Mapa predmemorije koja se koristi za crossfade i optimizaciju performansi. Može se onemogućiti ili očistiti u postavkama.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Mape uređaja u Lokalnim datotekama" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -196,25 +198,25 @@ Više možete saznati u potpunom [Vodiču za lokalne datoteke](/docs/guide/everm
 
 Kada otvorite mapu, na vrhu ćete pronaći skup korisnih radnji:
 
-- **Reproduciraj sve** – Dodaje sve audio datoteke u trenutnoj mapi (i podmapama) u red čekanja playera.
-- **Nasumično sve** – Dodaje iste datoteke u nasumičnom redoslijedu.
+- **Reproducirati sve** – Dodaje sve audio datoteke u trenutnoj mapi (i podmapama) u red čekanja playera.
+- **Sve nasumično** – Dodaje iste datoteke u nasumičnom redoslijedu.
 - **Nastavi reprodukciju** – Nastavite reprodukciju s posljednje spremljene pozicije ako je omogućeno u postavkama aplikacije.
 
-## Ograničenje dubine sadržaja
+## Ograničenje navigacije
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Ograničenje dubine sadržaja" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Ograničenje navigacije" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Prilikom korištenja CarPlaya, možete naići na pogrešku **"Ograničenje dubine sadržaja"** — posebno ako vaša glazbena biblioteka ima mnogo duboko ugniježđenih mapa.
+Prilikom korištenja CarPlaya, možete naići na upozorenje **"Ograničenje navigacije"** — posebno ako vaša glazbena biblioteka ima mnogo duboko ugniježđenih mapa.
 To se događa zbog ograničenja u CarPlay sustavu, koji ograničava koliko razina mapa može prikazati.
 
 **Kako to popraviti**
 
 Kako biste izbjegli ovaj problem i brže pristupili glazbi:
 
-- **Dodajte duboko ugniježđene mape u Omiljene**
-  To ih čini lako dostupnima izravno iz izbornika **Omiljeni** u CarPlayu.
+- **Dodajte duboko ugniježđene mape u Favorite**
+  To ih čini lako dostupnima izravno iz izbornika **Favoriti** u CarPlayu.
 
 - **Pojednostavite strukturu mapa**
   Ako je moguće, pokušajte spljoštiti hijerarhiju mapa za lakšu CarPlay navigaciju.
@@ -234,7 +236,7 @@ Zaslon **Sada se reproducira** uključuje:
 
 - Pune kontrole reprodukcije (reprodukcija, pauza, sljedeća, prethodna)
 - Naslov pjesme, izvođač i omot albuma
-- Načini reprodukcije poput **Ponavljanje**, **Nasumično** i prilagodba **Brzine reprodukcije**
+- Načini reprodukcije poput **Ponoviti**, **Nasumično** i prilagodba **Brzine reprodukcije**
 
 Ovaj vam zaslon omogućuje da ostanete u kontroli svog iskustva slušanja tijekom vožnje — sigurno i učinkovito.
 
@@ -247,25 +249,25 @@ Ovaj vam zaslon omogućuje da ostanete u kontroli svog iskustva slušanja tijeko
 Odjeljak **Postavke** u CarPlay sučelju omogućuje vam prilagodbu ponašanja aplikacije tijekom vožnje. Ove postavke pomažu poboljšati performanse, smanjiti smetnje i pružiti bolje iskustvo slušanja.
 
 - **Osvježi zaslon** – Ručno ponovno učitajte CarPlay sučelje i ažurirajte sve elemente sadržaja.
-- **Općenito** – Konfigurirajte bitne postavke reprodukcije zvuka:
+- **Reprodukcija** – Konfigurirajte bitne postavke reprodukcije:
   - Način ponavljanja
   - Način nasumične reprodukcije
-  - Način audio izlaza
-  - Spremi poziciju reprodukcije
-  - Spremi stanje audio playera
+  - Spremiti poziciju reprodukcije
+  - Spremiti red za reprodukciju
+- **Zvuk** – Postavke zvuka poput načina audio izlaza, zajedno s ekvilizatorom zvuka, reprodukcijom s pretapanjem i reprodukcijom bez stanki opisanima u nastavku.
 
-- **Sortiranje** – Prilagodite način sortiranja sadržaja u CarPlay izbornicima poput datoteka, glazbene biblioteke i povezivanja.
+- **Sortirati** – Prilagodite način sortiranja sadržaja u CarPlay izbornicima poput datoteka, glazbene biblioteke i povezivanja.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Izbornik opcija sortiranja" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Ograničenje učitavanja sadržaja** – Postavite koliko stavki treba prikazati po zaslonu. Niža ograničenja poboljšavaju brzinu učitavanja i smanjuju napor pri pomicanju.
+- **Stavki po stranici** – Postavite koliko stavki treba prikazati po zaslonu. Niža ograničenja poboljšavaju brzinu učitavanja i smanjuju napor pri pomicanju.
 - **Prikaži slike** – Uključite/isključite omote albuma i ikone. Onemogućavanje slika može poboljšati CarPlay performanse.
-- **Pauziraj reprodukciju pri povezivanju** – Automatski pauzira zvuk kada se CarPlay poveže kako bi se izbjegla iznenadna glasna reprodukcija.
-- **Učitavanje datoteka** – Odredite koju vrstu mreže (samo Wi-Fi ili Wi-Fi + mobilni podaci) koristiti pri učitavanju datoteka iz oblaka.
+- **Nastaviti pri povezivanju uređaja** – Ova se opcija nalazi u aplikaciji pod **Postavke → Audio reproduktor → Općenito**, a ne na CarPlay zaslonu. Isključite je ako ne želite da se reprodukcija automatski pokrene kada se CarPlay poveže, kako bi se izbjegla iznenadna glasna reprodukcija.
+- **Učitavanje datoteke** – Odredite koju vrstu mreže (samo Wi-Fi ili Wi-Fi + mobilni podaci) koristiti pri učitavanju datoteka iz oblaka.
 
-- **Audio ekvalizator**
+- **Ekvilizator zvuka**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ploča za konfiguraciju ekvalizatora" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Omogućite ugrađeni audio ekvalizator, prilagodite frekvencijske pojaseve i oda
 {{< ls-card title="" subtitle="Popis preset-a ekvalizatora" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade reprodukcija**
+- **Reprodukcija s pretapanjem**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade reprodukcija" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Omogućite ugrađeni audio ekvalizator, prilagodite frekvencijske pojaseve i oda
 
 Stvorite glatke prijelaze između pjesama preklapanjem kraja jedne pjesme s početkom sljedeće. Trajanje crossfadea može se prilagoditi.
 
-- **Reprodukcija bez pauza**
+- **Reprodukcija bez stanki**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Reprodukcija bez pauza" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -313,7 +315,7 @@ Prateći ovaj vodič, naučili ste kako:
 
 - Dodati glazbu iz oblaka, USB-a ili iTunesa na iPhone
 - Povezati i postaviti CarPlay s vozilom
-- Navigirati i upravljati glazbom iz Biblioteke, Povezivanja ili Lokalnih datoteka
+- Navigirati i upravljati glazbom iz Biblioteke, Veza ili Lokalnih datoteka
 - Prilagoditi CarPlay reprodukciju naprednim audio postavkama
 
 Sada je vaš red da uhvatite volan i uživate u svojoj omiljenoj glazbi — na svoj način — svaki put kad vozite.
@@ -334,8 +336,8 @@ Da. I Evermusic i Flacbox omogućuju vam povezivanje s uslugama pohrane u oblaku
 Ne. Možete preuzeti glazbu iz pohrane u oblaku za offline reprodukciju. Nakon što su datoteke pohranjene lokalno na vašem iPhoneu, reproduciraju se putem CarPlaya bez ikakve internetske veze.
 {{% /ls-details %}}
 
-{{% ls-details title="Zašto vidim pogrešku Ograničenje dubine sadržaja na CarPlayu?" closed="true" %}}
-CarPlay ograničava koliko razina mapa može prikazati. Ako je vaša glazba u duboko ugniježđenim mapama, dodajte te mape u Omiljene kako biste im mogli pristupiti izravno iz izbornika Omiljeni u CarPlayu.
+{{% ls-details title="Zašto vidim upozorenje Ograničenje navigacije na CarPlayu?" closed="true" %}}
+CarPlay ograničava koliko razina mapa može prikazati. Ako je vaša glazba u duboko ugniježđenim mapama, dodajte te mape u Favorite kako biste im mogli pristupiti izravno iz izbornika Favoriti u CarPlayu.
 {{% /ls-details %}}
 
 {{% ls-details title="Je li Evermusic ili Flacbox besplatan za korištenje s CarPlayom?" closed="true" %}}

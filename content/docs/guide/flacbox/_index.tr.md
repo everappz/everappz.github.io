@@ -39,7 +39,7 @@ Flacbox, akıcı akış için akıllı arabelleğe alma ve çevrimdışı kullan
 
 ### Otomatik Olarak Düzenlenmiş Müzik Kütüphanesi
 
-Ses parçalarını içe aktardığınızda Flacbox, meta verilerini tarar ve bunları temiz bir Müzik Kütüphanesi'nde düzenler — Şarkılar, Oynatılmamış Şarkılar, Albümler, Albüm Sanatçıları, Sanatçılar, Türler ve Besteciler olarak gruplandırılmış. Saniyeler içinde herhangi bir şeyi bulmak için yerleşik aramayı kullanın, kaynağa göre filtreleyin (çevrimiçi bulut / çevrimdışı / cihaz) ve Plain / Grouped / Tabbed kütüphane düzenleri arasında seçim yapın. Karışık "çeşitli sanatçılar" derlemeleriyle kütüphaneler için Flacbox, gürültü olmadan doğru sonuçları ortaya çıkarmak için özel Tüm Albümler / Özel Albümler / Solo Albümler görünümleri sunar.
+Ses parçalarını içe aktardığınızda Flacbox, meta verilerini tarar ve bunları temiz bir Müzik Kütüphanesi'nde düzenler — Şarkılar, Oynatılmamış Şarkılar, Albümler, Albüm Sanatçıları, Sanatçılar, Türler ve Besteciler olarak gruplandırılmış. Saniyeler içinde herhangi bir şeyi bulmak için yerleşik aramayı kullanın, kaynağa göre filtreleyin (çevrimiçi bulut / çevrimdışı / cihaz) ve Plain / Tabbed kütüphane düzenleri arasında seçim yapın. Karışık "çeşitli sanatçılar" derlemeleriyle kütüphaneler için Flacbox, gürültü olmadan doğru sonuçları ortaya çıkarmak için özel Tüm Albümler / Özel Albümler / Solo Albümler görünümleri sunar.
 
 ### Meta Verileri Düzeltin ve Müziğinizi Etiketleyin
 
@@ -77,7 +77,7 @@ Bu kılavuz, iPhone, iPad ve Mac'te Flacbox'ın her bölümünü anlatır — bu
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Müzik Kütüphanesi" subtitle="Şarkılar, albümler, sanatçılar, türler, besteciler — senkronizasyon, arama, meta veri düzenleme." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Çalma Listeleri" subtitle="Oluştur, M3U / M3U8 / CUE içe aktar, yeniden sırala ve M3U / CSV / TXT olarak dışa aktar." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Çalma Listeleri" subtitle="Oluşturma, M3U / M3U8 / CUE içe aktarma, yeniden sıralama ve M3U / CSV / TXT olarak dışa aktarma." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Yerel Dosyalar" subtitle="Çevrimdışı müzik, USB sürücüler, Wi-Fi Drive, dosya yöneticisi, çevrimdışı klasörler." >}}
 

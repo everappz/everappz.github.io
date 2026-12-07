@@ -65,12 +65,12 @@ Postupujte podľa týchto krokov na povolenie bezproblémového prístupu medzi 
 
 *Ak sa váš počítač zobrazí v sekcii "Dostupné zariadenia":*
 
-Ak je váš počítač viditeľný v sekcii "Dostupné zariadenia" a v predchádzajúcom kroku ste vybrali "Všetci: Len čítanie", jednoducho klepnite na svoj počítač a pripojí sa automaticky.
+Ak je váš počítač viditeľný po klepnutí na "Dostupné zariadenia" v sekcii "Lokálna sieť" a v predchádzajúcom kroku ste vybrali "Všetci: Len čítanie", jednoducho klepnite na svoj počítač a pripojí sa automaticky.
 
 *Ak sa váš počítač nezobrazí automaticky:*
 
-1. Klepnite na "Pripojiť cloudovú službu".
-2. Vyberte "SMB" na obrazovke "Pripojiť cloudovú službu".
+1. Klepnite na "Pripojiť cloudové úložisko".
+2. Vyberte "SMB" na obrazovke "Pripojiť cloudové úložisko".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Ak je váš počítač viditeľný v sekcii "Dostupné zariadenia" a v predchád
   width="400"
 >}}
 
-6. Po pripojení počítača pomocou protokolu SMB sa zobrazí v sekcii "Cloudové služby" na obrazovke "Pripojenia".
+6. Po pripojení počítača pomocou protokolu SMB sa zobrazí v sekcii "Cloudové úložisko" na obrazovke "Pripojenia".
 7. Otvorte pripojenú službu a prejdite do požadovaného priečinku.
 
   {{< figure
@@ -125,8 +125,8 @@ Niekedy môžete naraziť na problémy s priečinkami obsahujúcimi špeciálne 
    • Ako dočasné riešenie skúste povoliť SMB 1 na vašom serveri a v nastaveniach aplikácie. To môže pomôcť obísť problémy súvisiace so špeciálnymi znakmi v názvoch priečinkov.
 
 2. **Použitie systémového menu na otváranie súborov:**  
-   • Prejdite na "Lokálne súbory".  
-   • Prejdite nadol do sekcie "Súbory na tomto zariadení".  
+   • Prejdite na "Miestne súbory".  
+   • Prejdite nadol do sekcie "Súbory v tomto zariadení".  
    • Klepnite na "Otvoriť súbory..." alebo "Otvoriť priečinky...".  
    • Nájdite svoj server a vyberte súbory alebo priečinky, ktoré potrebujete.  
    • Klepnite na "Otvoriť" na potvrdenie výberu.

@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ringkasan:** [Evermusic 9.0](/products/evermusic) ialah keluaran susun atur yang besar untuk iPhone, iPad, dan Mac. Anda kini boleh menyusun semula dan menyunting bar tab serta bar sisi, memilih item yang muncul, menambah item tambahan, dan mengecil atau membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan. Pilihan baharu meminimumkan bar tab semasa anda menatal untuk paparan yang lebih kemas, dan Fail Awan kini mempunyai carian. Pustaka Media anda boleh menyelaraskan folder luaran, dan penyelarasan metadata telah dibina semula dengan jumlah langsung serta kaunter diproses supaya anda sentiasa melihat kemajuan. Reka bentuk diperbaharui untuk iPhone dan iPad terbaharu, termasuk peranti boleh lipat, dengan latar belakang kaca yang ditala, bar atas dan bawah, serta warna yang sepadan dengan rupa terang dan gelap sistem. Tetapan disusun semula, tab Penanda Buku dan Komen berfungsi pada iPhone, anda boleh mengecualikan aplikasi daripada sandaran iTunes dan iCloud, dan terdapat scrobbling artis album Last.fm, pembaikan karya seni Google Cast, serta terjemahan baharu.
+**Ringkasan:** [Evermusic 9.0](/products/evermusic) ialah keluaran susun atur yang besar untuk iPhone, iPad, dan Mac. Anda kini boleh menyusun semula dan menyunting bar tab serta bar sisi, memilih item yang muncul, menambah item tambahan, dan mengecil atau membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan. Pilihan baharu meminimumkan bar tab semasa anda menatal untuk paparan yang lebih kemas, dan Fail Awan kini mempunyai carian. Pustaka Media anda boleh menyelaraskan folder luaran, dan penyelarasan metadata telah dibina semula dengan jumlah langsung serta kaunter diproses supaya anda sentiasa melihat kemajuan. Reka bentuk diperbaharui untuk iPhone dan iPad terbaharu, termasuk peranti boleh lipat, dengan latar belakang kaca yang ditala, bar atas dan bawah, serta warna yang sepadan dengan rupa terang dan gelap sistem. Tetapan disusun semula, tab Penanda buku dan Komen berfungsi pada iPhone, anda boleh mengecualikan aplikasi daripada sandaran iTunes dan iCloud, dan terdapat scrobbling artis album Last.fm, pembaikan karya seni Google Cast, serta terjemahan baharu.
 
 ---
 
@@ -59,7 +59,7 @@ Evermusic 9.0 dibina untuk perkakasan terbaharu dan rupa sistem terkini.
 Tetapan berkembang selama bertahun-tahun, jadi kami memberikannya pengemasan. Pilihan tetap berkuasa seperti yang anda jangkakan, cuma lebih mudah dicapai.
 
 - **Struktur yang lebih jelas.** Tetapan dikumpulkan merentasi Antara Muka Pengguna, Personalisasi, Pustaka Media, Pengurus Fail, dan CarPlay, jadi pilihan yang berkaitan berada bersama dan anda menghabiskan masa yang lebih sedikit untuk mencari.
-- **Penanda Buku dan Komen pada iPhone.** Tab Penanda Buku dan Komen, yang membantu anda menanda tempat dalam trek panjang dan menyimpan nota, kini tersedia pada iPhone, bukan hanya pada skrin yang lebih besar.
+- **Penanda buku dan Komen pada iPhone.** Tab Penanda buku dan Komen, yang membantu anda menanda tempat dalam trek panjang dan menyimpan nota, kini tersedia pada iPhone, bukan hanya pada skrin yang lebih besar.
 
 ## Sandaran
 
@@ -89,11 +89,11 @@ Terima kasih kerana menggunakan Evermusic. Kami membaca maklum balas anda dan te
 ## Soalan Lazim
 
 {{% ls-details title="Apa yang baharu dalam Evermusic 9.0?" closed="true" %}}
-Evermusic 9.0 menambah bar tab dan bar sisi boleh disesuaikan yang boleh anda susun semula dan sunting, pilihan untuk mengecil dan membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan, tetapan untuk meminimumkan bar tab semasa menatal, dan carian di dalam Fail Awan. Pustaka Media kini boleh menyelaraskan folder luaran, dan penyelarasan metadata telah dibina semula dengan jumlah langsung serta kaunter diproses. Reka bentuk diperbaharui untuk iPhone dan iPad terbaharu serta peranti boleh lipat, Tetapan disusun semula, tab Penanda Buku dan Komen berfungsi pada iPhone, dan anda boleh mengecualikan aplikasi daripada sandaran iTunes dan iCloud. Ia juga menambah scrobbling artis album Last.fm, pembaikan karya seni Google Cast, terjemahan baharu, dan banyak pembaikan lebih kecil.
+Evermusic 9.0 menambah bar tab dan bar sisi boleh disesuaikan yang boleh anda susun semula dan sunting, pilihan untuk mengecil dan membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan, tetapan untuk meminimumkan bar tab semasa menatal, dan carian di dalam Fail Awan. Pustaka Media kini boleh menyelaraskan folder luaran, dan penyelarasan metadata telah dibina semula dengan jumlah langsung serta kaunter diproses. Reka bentuk diperbaharui untuk iPhone dan iPad terbaharu serta peranti boleh lipat, Tetapan disusun semula, tab Penanda buku dan Komen berfungsi pada iPhone, dan anda boleh mengecualikan aplikasi daripada sandaran iTunes dan iCloud. Ia juga menambah scrobbling artis album Last.fm, pembaikan karya seni Google Cast, terjemahan baharu, dan banyak pembaikan lebih kecil.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya menyesuaikan bar tab dan bar sisi dalam Evermusic?" closed="true" %}}
-Buka tetapan antara muka pengguna, kemudian pilih item yang muncul dalam bar tab dan bar sisi serta seretnya ke dalam susunan yang anda mahu. Anda boleh menambah item tambahan supaya skrin kegemaran anda hanya satu ketikan jauhnya, dan anda boleh mengecil atau membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan. Pemain dan skrin teras sentiasa kekal tersedia, jadi anda boleh menyusun semula dengan bebas tanpa kehilangan akses kepada apa-apa.
+Buka Tetapan → Personalisasi, kemudian pilih item yang muncul dalam bar tab dan bar sisi serta seretnya ke dalam susunan yang anda mahu. Anda boleh menambah item tambahan supaya skrin kegemaran anda hanya satu ketikan jauhnya, dan anda boleh mengecil atau membesarkan bahagian Sambung, Fail Setempat, Pustaka Media, dan Tetapan. Pemain dan skrin teras sentiasa kekal tersedia, jadi anda boleh menyusun semula dengan bebas tanpa kehilangan akses kepada apa-apa.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah fungsi minimumkan bar tab semasa menatal?" closed="true" %}}

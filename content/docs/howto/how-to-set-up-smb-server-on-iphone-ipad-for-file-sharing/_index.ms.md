@@ -35,7 +35,7 @@ Pergi ke **Tetapan**, kemudian **Perkongsian**, kemudian **Sambungan**, dan hidu
 
 ### Langkah 3: Mula berkongsi dan catat alamat
 
-Kembali ke tab **Perkongsian** dan ketik **Mula**. Bahagian **How to Connect** kini menunjukkan alamat SMB. Ia kelihatan seperti ini:
+Kembali ke tab **Perkongsian** dan ketik **Mula**. Bahagian **Cara Menyambung** kini menunjukkan alamat SMB. Ia kelihatan seperti ini:
 
 ```
 smb://192.168.1.20:4455/Share

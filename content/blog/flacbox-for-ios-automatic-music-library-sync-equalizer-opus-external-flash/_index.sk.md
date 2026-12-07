@@ -24,10 +24,10 @@ authors:
 
 Koniec s manuálnym obnovovaním knižnice. Nový synchronizačný engine automaticky skenuje vybrané cloudové priečinky a aktualizuje vašu hudobnú knižnicu v reálnom čase.
 
-- Povoľte cez: **Settings → Music Library → Automatic Sync**
-- Vyberte priečinky cez **Sync Folder → Change Settings**
-- Zvoľte režim synchronizácie: iba Wi-Fi alebo Wi-Fi + mobilné dáta
-- Povoľte **Background Sync** pre automatické aktualizácie, kým je prehrávač aktívny (zvyšuje spotrebu batérie)
+- Povoľte cez: **Nastavenia → Knižnica → Skenovanie cloudového úložiska**
+- Vyberte priečinky cez **Cloudové priečinky → Vybrať...**
+- Zvoľte typ siete: Wi-Fi alebo Wi-Fi a mobilné dáta
+- Povoľte **Skenovanie na pozadí** pre automatické aktualizácie, kým je prehrávač aktívny (zvyšuje spotrebu batérie)
 
 Vaša cloudová hudobná kolekcia zostáva aktuálna bez manuálneho zásahu.
 
@@ -52,7 +52,7 @@ Prehrávajte hudbu priamo z SD alebo microSD karty pripojenej k vášmu iPhone a
 - Použite **Lightning to SD Card Camera Reader Adapter**
 - Vložte kartu a pripojte k zariadeniu
 - Otvorte Flacbox -- karta sa rozpozná automaticky
-- Prehľadávajte a prehrávajte súbory cez sekciu **Services → PowerDrive**
+- Prehľadávajte a prehrávajte súbory cez sekciu **Služby → PowerDrive**
 
 Toto je ideálne na rozšírenie hudobnej knižnice bez využitia úložiska zariadenia.
 
@@ -77,7 +77,7 @@ Flacbox podporuje FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD a ďalšie pop
 {{% /ls-details %}}
 
 {{% ls-details title="Synchronizuje sa Flacbox s cloudovým úložiskom automaticky?" closed="true" %}}
-Áno. Od verzie 1.6 môže Flacbox automaticky synchronizovať vašu hudobnú knižnicu z cloudových priečinkov. Povoľte automatickú synchronizáciu v nastaveniach a vyberte priečinky, ktoré chcete monitorovať.
+Áno. Od verzie 1.6 môže Flacbox automaticky synchronizovať vašu hudobnú knižnicu z cloudových priečinkov. Povoľte Skenovanie cloudového úložiska v Nastavenia → Knižnica a vyberte priečinky, ktoré chcete monitorovať.
 {{% /ls-details %}}
 
 {{% ls-details title="Je ekvalizér Flacbox prispôsobiteľný?" closed="true" %}}

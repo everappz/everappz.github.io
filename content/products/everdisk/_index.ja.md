@@ -53,7 +53,7 @@ iPhone や iPad をワイヤレスドライブに変えて <strong>ネットワ�
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• スタートをタップするだけで 5 通りに同時共有: DLNA、HTTP、WebDAV、SMB、FTP  
+• 開始をタップするだけで 5 通りに同時共有: DLNA、HTTP、WebDAV、SMB、FTP  
 • 写真・動画・音楽を DLNA でスマート TV へ直接ストリーミング  
 • Finder、Windows、Linux でネットワークドライブとしてマウント - 任意で SMB 暗号化付き  
 • Wi-Fi がない? USB ケーブルでワイヤレスより速くファイルを移動  
@@ -74,7 +74,7 @@ iPhone や iPad をワイヤレスドライブに変えて <strong>ネットワ�
 
   {{< ls-glass-feature-card
     title="デバイスがドライブに変わる"
-    subtitle="スタートをタップすれば、iPhone や iPad がワイヤレスドライブに早変わり。Everdisk は DLNA、HTTP、WebDAV、SMB、FTP の 5 つのサーバーを同時に動かすので、スマート TV、パソコン、Web ブラウザ、ファイルアプリがそれぞれ自分に合った方法で接続できます。アカウントもクラウドも不要で、相手側に追加でインストールするものもありません。"
+    subtitle="開始をタップすれば、iPhone や iPad がワイヤレスドライブに早変わり。Everdisk は DLNA、HTTP、WebDAV、SMB、FTP の 5 つのサーバーを同時に動かすので、スマート TV、パソコン、Web ブラウザ、ファイルアプリがそれぞれ自分に合った方法で接続できます。アカウントもクラウドも不要で、相手側に追加でインストールするものもありません。"
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ iPhone や iPad をワイヤレスドライブに変えて <strong>ネットワ�
 
 {{< cards >}}
 
-  {{< ls-feature-card title="5 つのサーバーを同時に" subtitle="スタートをタップすれば、5 通りの方法でファイルを同時に共有。TV やメディアプレーヤー向けの DLNA、あらゆる Web ブラウザ向けの HTTP、Finder・Windows・Linux 向けの WebDAV、Mac・Windows・Linux でネットワークドライブになる SMB、ファイルアプリやパワーユーザー向けの FTP です。" icon="wifi" >}}
+  {{< ls-feature-card title="5 つのサーバーを同時に" subtitle="開始をタップすれば、5 通りの方法でファイルを同時に共有。TV やメディアプレーヤー向けの DLNA、あらゆる Web ブラウザ向けの HTTP、Finder・Windows・Linux 向けの WebDAV、Mac・Windows・Linux でネットワークドライブになる SMB、ファイルアプリやパワーユーザー向けの FTP です。" icon="wifi" >}}
 
   {{< ls-feature-card title="スマート TV へストリーミング" subtitle="写真・動画・音楽を DLNA でスマート TV やメディアプレーヤーへ直接送信。ライブラリはプレビューサムネイル付きで自動的にテレビに表示され、大画面ですぐに楽しめます。" icon="desktop-computer" >}}
 
@@ -302,13 +302,13 @@ iPhone や iPad をワイヤレスドライブに変えて <strong>ネットワ�
 {{% ls-details title="Everdisk とは何ですか?" closed="true" %}}
 Everdisk は、iPhone や iPad をワイヤレスドライブに変え、さらに他のデバイスにも接続できるハブにするアプリです。<br>
 ファイル・写真・動画・音楽をネットワーク上のあらゆる機器と共有し、他のサーバーを閲覧・ストリーミングし、すべてをデバイス上で管理できます。<br>
-アカウントもクラウドも不要で、相手側に追加のアプリをインストールする必要もありません。スタートをタップするだけで準備完了です。<br><br>
+アカウントもクラウドも不要で、相手側に追加のアプリをインストールする必要もありません。開始をタップするだけで準備完了です。<br><br>
 
 アプリは 5 つのサーバーを同時に動かすので、どのデバイスも自分に合った方法で接続できます。スマート TV は DLNA、パソコンや Web ブラウザは HTTP、Finder・Windows・Linux は WebDAV、ネットワークドライブは SMB (任意で暗号化)、ファイルアプリは FTP です。
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk はどのように動きますか?" closed="true" %}}
-スタートをタップすると、Everdisk は選択したコンテンツの共有を開始し、5 つのサーバーを同時に動かして、さまざまなデバイスがそれぞれ好みの方法で接続できるようにします。<br><br>
+開始をタップすると、Everdisk は選択したコンテンツの共有を開始し、5 つのサーバーを同時に動かして、さまざまなデバイスがそれぞれ好みの方法で接続できるようにします。<br><br>
 
 - <strong>DLNA</strong> により、スマート TV やメディアプレーヤーが写真・動画・音楽を自動的に見つけ、プレビューサムネイル付きで表示します。<br>
 - <strong>HTTP</strong> は、Web ブラウザで開けるシンプルなリンクを誰にでも提供し、ファイルの閲覧・プレビュー・ダウンロードができます。インストールは不要です。<br>
@@ -342,13 +342,13 @@ SMB は <strong>暗号化</strong> できる唯一の接続でもあります。
 {{% /ls-details %}}
 
 {{% ls-details title="テレビへはどうやってストリーミングしますか?" closed="true" %}}
-テレビやメディアプレーヤーとデバイスが同じ Wi-Fi ネットワークに接続されていることを確認し、写真・動画・音楽を共有した状態で Everdisk のスタートをタップします。<br><br>
+テレビやメディアプレーヤーとデバイスが同じ Wi-Fi ネットワークに接続されていることを確認し、写真・動画・音楽を共有した状態で Everdisk の開始をタップします。<br><br>
 
 デバイスがプレビューサムネイル付きで、テレビのメディアサーバー一覧に自動的に表示されます。テレビ側でそれを開けば、大画面でライブラリを楽しめます。ケーブルも追加アプリも必要ありません。
 {{% /ls-details %}}
 
 {{% ls-details title="Web ブラウザでファイルを開くにはどうしますか?" closed="true" %}}
-スタートをタップすると、Everdisk が HTTP サーバー用のシンプルな Web アドレスを表示します。<br><br>
+開始をタップすると、Everdisk が HTTP サーバー用のシンプルな Web アドレスを表示します。<br><br>
 
 そのリンクを同じネットワーク上の相手と共有してください。相手はどの Web ブラウザでも開いて、きれいなグリッドやリストでファイルを閲覧し、写真を全画面ギャラリーで見て、内蔵プレーヤーで音楽を再生し、何でもダウンロードできます。相手側にインストールするものは何もないので、別のスマホやパソコンにファイルを渡す一番手軽な方法です。
 {{% /ls-details %}}
@@ -400,7 +400,7 @@ Everdisk にはデバイス上のすべてを扱える本格的なファイル�
 {{% /ls-details %}}
 
 {{% ls-details title="アプリ内で動画を視聴できますか?" closed="true" %}}
-はい。動画をタップすると全画面で再生されます。Everdisk はシステム内蔵の動画プレーヤーを使うので、AirPlay、Picture in Picture、再生速度など馴染みのある操作が使えます。<br><br>
+はい。動画をタップすると全画面で再生されます。Everdisk はシステム内蔵の動画プレーヤーを使うので、AirPlay、ピクチャ・イン・ピクチャ、再生速度など馴染みのある操作が使えます。<br><br>
 
 動画はローカルファイルや接続したフォルダーから再生でき、デバイスタブで接続したデバイスから直接ストリーミングもできるので、ファイル全体を先にダウンロードする必要はありません。
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Everdisk にはデバイス上のすべてを扱える本格的なファイル�
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="共有" subtitle="スタートをタップし、共有するものを選び、5 つのサーバーを同時に動かします。" link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="共有" subtitle="開始をタップし、共有するものを選び、5 つのサーバーを同時に動かします。" link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="デバイスを接続する" subtitle="テレビ、Mac や PC、ブラウザ、別のスマホ、USB ケーブルがファイルに接続する方法。" link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

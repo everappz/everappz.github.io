@@ -21,21 +21,19 @@ Evertag tilbyder en intuitiv brugergrænseflade. Det, der adskiller den fra mang
 
 ## Sektioner
 
-Uanset om du bruger en iPhone, iPad eller kompakt tilstand på en Mac, er alle appfunktioner nemt tilgængelige via fanebjælken nederst på skærmen. For iPad- og Mac-brugere kan den samme menu findes i venstre side af skærmen. Denne gennemtænkte organisation kategoriserer alle appfunktioner i let tilgængelige sektioner og sikrer en brugervenlig og effektiv oplevelse.
+På iPhone (og i kompakt tilstand på en Mac) er alle appfunktioner nemt tilgængelige via fanebjælken nederst på skærmen: **Seneste**, **Favoritter**, **Redigeringsværktøj**, **Filer** og **Indstillinger**. På iPad og Mac findes de samme funktioner i sidebjælken i venstre side af skærmen, grupperet i **Hurtig adgang**, **Forbindelser**, **Filer i denne app** og **Filer på denne iPad/Mac**, og Indstillinger åbnes med knappen Indstillinger i sidebjælken. Denne gennemtænkte organisation kategoriserer alle appfunktioner i let tilgængelige sektioner og sikrer en brugervenlig og effektiv oplevelse.
 
-**Seneste:** Standardfane, der åbnes, når appen starter. Viser dine senest åbnede lydfiler, så du kan genoptage redigering, hvor du slap.
+**Seneste:** Viser dine senest åbnede lydfiler, så du kan genoptage redigering, hvor du slap. På iPad og Mac er det denne skærm, der åbnes, når appen starter.
 
 **Favoritter:** Hop hurtigt til filer og mapper, du har markeret som favoritter — herunder dybt indlejrede cloudmapper.
 
-**Forbindelser:** Du kan nemt forbinde cloudlagringstjenester såsom iCloud Drive, Google Drive, MEGA, OneDrive og Dropbox samt din computer og personlige NAS fra denne skærm. Øverst på skærmen vises også en liste med **Hurtig adgang** med de cloudmapper, du har tilføjet til favoritter for adgang med ét tryk.
+**Filer:** Én fane til dine cloud- og lokale filer. Du kan nemt forbinde cloudlagringstjenester såsom iCloud Drive, Google Drive, MEGA, OneDrive og Dropbox samt din computer og personlige NAS fra denne skærm (sektionerne **Cloud-lagring** og **Lokalt netværk**). Øverst på skærmen vises også en liste med **Hurtig adgang** med de mapper, du har tilføjet til favoritter for adgang med ét tryk. Her kan du også finde og administrere dine downloadede filer og redigere dem ved hjælp af en række filhåndteringshandlinger. For at få adgang til overførselskøen skal du gå til **Indstillinger → Filhåndtering → Filoverførselsopgaver**; mens overførsler kører, vises der også en knap **Filoverførsler** i navigationsbjælken.
 
-**Lokale filer:** Find og administrer nemt dine downloadede filer med kontrol over overførselskøen. Du kan redigere disse lokale filer ved hjælp af en række filhåndteringshandlinger. For at få adgang til overførselskøen skal du trykke på ikonet med roterende pile øverst til venstre på skærmen "Lokale filer".
+De lokale filer er opdelt i to kategorier: **Filer i denne app**, der viser lokale filer i appens Dokumenter-mappe, og **Filer på denne iPad/iPhone/Mac**, der afslører lokale filer på enheden uden for appens Dokumenter-mappe.
 
-Sektionen Lokale filer er opdelt i to kategorier: **Filer i denne app**, der viser lokale filer i appens Dokumenter-mappe, og **Filer på denne iPad/iPhone/Mac**, der afslører lokale filer på enheden uden for appens Dokumenter-mappe.
+**Indstillinger:** Rediger programindstillinger, herunder lydtagseditoren (albumomslagsskalering, ID3v2.4 / duplikerede tags, knapper på hovedskærmen), filhåndtering, Wi-Fi Drive, kode, personalisering (tema, elementer i fanelinjen, listedensitet, kontekstmenustil), vinduesindstillinger (iPad/Mac) og sprog.
 
-**Indstillinger:** Rediger programindstillinger, herunder filhåndtering, tagredaktørpræferencer (albumomslagsskalering, ID3v2.4 / duplikerede tags, hovedskærmsknapper), Wi-Fi Drive, personalisering (appikon, tema, listedensitet, kontekstmenustil), sprog, adgangskode, tilgængelighed og vinduesindstillinger (iPad/Mac).
-
-**Tageditor:** Tageditor åbnes, når du trykker på en fil eller vælger indstillingen "Rediger lydtags" fra menuen. På iPad og Mac præsenteres tagreditoren som detaljepanelet i den primære delte visning, så den forbliver til højre, mens du navigerer i filer til venstre.
+**Redigeringsværktøj:** Fanen med tagreditoren. På iPhone er det den fane, der åbnes, når appen starter, og tagreditoren åbnes også, når du trykker på en fil eller vælger indstillingen "Rediger lydtags" fra menuen. På iPad og Mac præsenteres tagreditoren som detaljepanelet i den primære delte visning, så den forbliver til højre, mens du navigerer i filer til venstre.
 
 ## Flere handlinger
 

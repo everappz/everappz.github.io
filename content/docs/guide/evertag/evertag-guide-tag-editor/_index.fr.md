@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-L'**Éditeur de tags** est l'écran principal de l'application Evertag où vous pouvez afficher et modifier les métadonnées des fichiers audio. Ouvrez cet écran en appuyant sur un fichier dans la section **Fichiers locaux** ou depuis n'importe quel compte de **stockage cloud** connecté.
+L'**Éditeur de tags** est l'écran principal de l'application Evertag où vous pouvez afficher et modifier les métadonnées des fichiers audio. Sur iPhone, il s'agit de l'onglet **Éditeur**. Ouvrez cet écran en appuyant sur un fichier dans l'onglet **Fichiers** ou depuis n'importe quel compte de **stockage cloud** connecté.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Écran de l'éditeur de tags Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,9 +25,9 @@ Evertag fournit deux modes d'édition :
 - **Mode fichier unique**
   - Naviguez entre les fichiers en faisant glisser vers la gauche ou la droite sur le carrousel d'illustrations.
 
-- **Mode lot**
+- **Mode par lots**
   - Modifiez plusieurs fichiers à la fois et appliquez des métadonnées partagées.
-  - Pour l'activer, faites défiler vers le bas et appuyez sur **Modifier plusieurs fichiers simultanément**.
+  - Pour l'activer, faites défiler vers le bas et appuyez sur **Modifier des fichiers simultanément**.
 
 ## Mode fichier unique
 
@@ -35,7 +35,7 @@ Par défaut, l'application ouvre l'éditeur de tags en mode fichier unique avec 
 
 **Titre de la piste, Sous-titre, Artiste de l'album, Album, Artiste, Compositeur, Interprète, Genre, Commentaire, Battements par minute, Podcast, Compilation, Numéro de disque, Numéro de piste, Total de pistes, Évaluation, Année**
 
-Pour accéder à tous les tags disponibles, faites défiler vers le bas de l'écran et appuyez sur l'option **Afficher les tags étendus**. Cela basculera l'éditeur en mode étendu, vous permettant de modifier plus de **120 champs de métadonnées**, y compris les **Tags MusicBrainz**, les **Paroles**, les **Évaluations de contenu**, les valeurs de replay-gain, les ordres de tri, les métadonnées de podcast, etc. Utilisez **Paramètres → Éditeur de tags audio → Boutons sur l'écran principal** pour activer définitivement Afficher les tags étendus de sorte qu'il soit toujours activé.
+Pour accéder à tous les tags disponibles, faites défiler vers le bas de l'écran et appuyez sur l'option **Afficher les balises étendues**. Cela basculera l'éditeur en mode étendu, vous permettant de modifier plus de **120 champs de métadonnées**, y compris les **Tags MusicBrainz**, les **Paroles**, les **Évaluations de contenu**, les valeurs de replay-gain, les ordres de tri, les métadonnées de podcast, etc. Utilisez **Paramètres → Éditeur de balises audio → Boutons sur l'écran principal** pour activer définitivement Afficher les balises étendues de sorte qu'il soit toujours activé.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panneau d'actions bas" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -50,7 +50,7 @@ Vous pouvez entrer en édition par lot de deux façons :
    - Appuyez sur **Sélectionner**, choisissez plusieurs fichiers, puis appuyez sur **Modifier les balises audio**.
 
 2. **Depuis l'éditeur de tags**
-   - Ouvrez n'importe quel fichier, faites défiler vers le bas et appuyez sur **Modifier les fichiers simultanément** pour charger tous les fichiers du même dossier.
+   - Ouvrez n'importe quel fichier, faites défiler vers le bas et appuyez sur **Modifier des fichiers simultanément** pour charger tous les fichiers du même dossier.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Mode d'édition par lot" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -89,11 +89,11 @@ Ensuite collez ou tapez le texte des paroles. Evertag prend en charge à la fois
 
 ## Définir une évaluation et une évaluation de contenu
 
-L'éditeur étendu offre un contrôle d'**Évaluation** par étoiles ainsi qu'un contrôle segmenté d'**Évaluation de contenu**.
+L'éditeur étendu offre un contrôle de **Note** par étoiles ainsi qu'un contrôle segmenté d'**Évaluation de contenu**.
 
 ### Évaluation par étoiles
 
-Utilisez le champ **Évaluation** pour donner à une piste un score personnel d'une à cinq étoiles. La valeur est écrite dans le tag d'évaluation standard du fichier (POPM pour ID3, `rate` pour MP4, `RATING` pour Vorbis/APE, etc.), de sorte que les autres applications qui lisent ce tag — y compris l'application Musique, Plex, Roon et la plupart des éditeurs de tags de bureau — récupèreront immédiatement vos scores.
+Utilisez le champ **Note** pour donner à une piste un score personnel d'une à cinq étoiles. La valeur est écrite dans le tag d'évaluation standard du fichier (POPM pour ID3, `rate` pour MP4, `RATING` pour Vorbis/APE, etc.), de sorte que les autres applications qui lisent ce tag — y compris l'application Musique, Plex, Roon et la plupart des éditeurs de tags de bureau — récupèreront immédiatement vos scores.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Évaluation" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -145,7 +145,7 @@ Des options d'édition supplémentaires sont disponibles via la barre d'outils s
 Cette action active le moteur de recherche de tags intelligent, qui trouve et remplit les métadonnées complètes de votre fichier audio en fonction des informations existantes.
 L'application utilise la base de données MusicBrainz — l'une des bases de données de tags les plus complètes — avec plus de **50 millions** de pistes.
 
-### Rechercher la pochette d'album
+### Rechercher la couverture d'album
 
 Utilisez les métadonnées pour rechercher la pochette d'album correcte sur le web.
 
@@ -165,13 +165,13 @@ Vous pouvez ajuster la façon dont les images de couverture sont mises à l'éch
 
 ### Enregistrer la pochette d'album
 
-Cette action enregistre la pochette d'album actuelle dans le dossier **Documents**, afin que vous puissiez la réutiliser plus tard.
+Cette action enregistre la pochette d'album actuelle sous forme de fichier image dans un dossier que vous sélectionnez, afin que vous puissiez la réutiliser plus tard.
 
 ### Normaliser l'encodage
 
 Cette action normalisera l'encodage du texte de tous les tags dans les métadonnées du fichier audio. C'est particulièrement utile si vous migrez depuis un PC Windows, où les fichiers peuvent utiliser des encodages différents qui apparaissent comme des caractères illisibles ou corrompus sur un Mac.
 
-### Recherche manuelle des tags
+### Recherche manuelle des balises audio
 
 Recherchez les métadonnées d'album manuellement à l'aide de la base de données MusicBrainz.
 
@@ -193,7 +193,7 @@ Recherchez les métadonnées d'album manuellement à l'aide de la base de donné
   {{< ls-card title="" subtitle="Sélectionner les tags audio" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Appuyez sur **Terminer** pour appliquer les métadonnées sélectionnées à votre piste.
+Appuyez sur **OK** pour appliquer les métadonnées sélectionnées à votre piste.
 
 ### Supprimer les tags audio
 
@@ -201,7 +201,7 @@ Effacez tous les champs de métadonnées d'un fichier. Utile pour repartir de z�
 
 ## Paramètres de l'éditeur de tags
 
-Accédez à **Paramètres → Éditeur de tags audio** pour personnaliser le comportement.
+Accédez à **Paramètres → Éditeur de balises audio** pour personnaliser le comportement.
 
 ### Mise à l'échelle des pochettes d'album
 
@@ -210,9 +210,9 @@ Sélectionnez la façon dont les pochettes d'album doivent être mises à l'éch
 ### Options d'enregistrement des tags
 
 - **ID3v2.4** — Lorsque cette option est activée, l'application enregistre les tags au format ID3v2.4 lorsque possible. Désactivez pour revenir à l'ID3v2.3 plus largement pris en charge si vos tags audio ne s'affichent pas correctement sur les anciens lecteurs ou appareils.
-- **Tags dupliqués** — Lorsque cette option est activée, les champs de métadonnées communs sont dupliqués dans les deux sections de tags du fichier. Cela améliore la compatibilité avec les anciens lecteurs audio, mais dans la plupart des cas n'est pas nécessaire.
+- **Dupliquer les balises** — Lorsque cette option est activée, les champs de métadonnées communs sont dupliqués dans les deux sections de tags du fichier. Cela améliore la compatibilité avec les anciens lecteurs audio, mais dans la plupart des cas n'est pas nécessaire.
 
-### Options de mise à jour des métadonnées des fichiers cloud
+### Mettre à jour les fichiers en ligne
 
 Vous pouvez contrôler la façon dont l'application met à jour les métadonnées pour les fichiers audio stockés dans les services cloud :
 
@@ -235,6 +235,6 @@ Choisissez ce qui arrive aux copies téléchargées localement des fichiers clou
 - **Ne pas supprimer le fichier téléchargé**
   Conserver le fichier téléchargé sur votre appareil après l'édition.
 
-### Boutons de l'écran principal
+### Boutons sur l'écran principal
 
-Personnalisez les actions qui apparaissent sur l'écran principal de l'éditeur de tags (Recherche automatique des tags audio, Recherche manuelle des tags audio, Rechercher la pochette d'album, Enregistrer la pochette d'album, Normaliser l'encodage, Supprimer les tags audio). Vous pouvez également activer **Afficher les tags étendus** et **Modifier les fichiers simultanément** pour que l'éditeur s'ouvre toujours dans votre mode préféré.
+Personnalisez les actions qui apparaissent sur l'écran principal de l'éditeur de tags (Recherche automatique des tags audio, Recherche manuelle des tags audio, Rechercher la pochette d'album, Enregistrer la pochette d'album, Normaliser l'encodage, Supprimer les tags audio). Vous pouvez également activer **Afficher les balises étendues** et **Modifier des fichiers simultanément** pour que l'éditeur s'ouvre toujours dans votre mode préféré.

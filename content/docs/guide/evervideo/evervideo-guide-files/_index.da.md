@@ -27,8 +27,8 @@ Filer-fanen er opdelt i klare sektioner, der vises i denne rækkefølge på din 
 - **Hurtig adgang** — seneste og favoritter for filer og mapper, du åbnede senest.
 - **Filer i denne applikation** — hvad der lever i Evervideos sandboxede Dokumenter-mappe.
 - **Filer på denne iPhone / iPad / Mac** — videoer andre steder på din enhed, vist via systemets filudvælger.
-- **Cloudlager** — alle cloudkonti, NAS og medieservere, du har tilsluttet.
-- **Tilgængelige enheder** — Bonjour / mDNS-automatisk-opdagede servere og drev på dit lokale netværk.
+- **Cloud-lagring** — alle cloudkonti, NAS og medieservere, du har tilsluttet.
+- **Lokalt netværk** — **Tilgængelige enheder** viser Bonjour / mDNS-automatisk-opdagede servere og drev på dit lokale netværk.
 
 I øverste højre hjørne af Filer-skærmen er en Overførsler-knap (et roterende-pile-ikon). Tryk på den for at åbne overførselskøen, hvor du overvåger alle downloads og uploads på tværs af alle dine kilder.
 
@@ -38,15 +38,15 @@ I øverste højre hjørne af Filer-skærmen er en Overførsler-knap (et roterend
 
 ## Tilslut til cloudlager
 
-Sektionen Cloudlager i Filer-fanen er, hvor alle tilsluttede konti, NAS, medieservere og streams befinder sig — side om side i én rullbar liste.
+Sektionen Cloud-lagring i Filer-fanen er, hvor alle tilsluttede konti, NAS, medieservere og streams befinder sig — side om side i én rullbar liste.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo cloudlagersektion i Filer-fanen" image="/docs/guide/evervideo/img/evervideo-connections.webp" >}}
 {{< /cards >}}
 
 - Åbn **Filer**-fanen.
-- Rul til **Cloudlager**-sektionen.
-- Tryk på **Tilslut til cloudlager** fra menuen.
+- Rul til sektionen **Cloud-lagring**.
+- Tryk på **Opret forbindelse til en cloud-lagring** fra menuen.
 - Vælg en cloudlagertjeneste fra listen.
 - Indtast dine legitimationsoplysninger på den officielle autorisationsside leveret af cloududbyderen, og tryk derefter på **Færdig**.
 
@@ -58,7 +58,7 @@ Hvis du støder på problemer, skal du tjekke din internetforbindelse og dit bru
 
 ## Understøttede cloudlagertjenester, medieservere og protokoller
 
-Evervideo understøtter en exceptionelt bred vifte af kilder til dine videoer. Alt nedenfor fungerer fra et enkelt Tilslut til cloudlager-flow.
+Evervideo understøtter en exceptionelt bred vifte af kilder til dine videoer. Alt nedenfor fungerer fra et enkelt "Opret forbindelse til en cloud-lagring"-flow.
 
 **Personligt cloudlager:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,11 +70,11 @@ Evervideo understøtter en exceptionelt bred vifte af kilder til dine videoer. A
 
 **S3-kompatibelt objektlager:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og ethvert andet S3-API-endpoint.
 
-**Lokale biblioteker:** Photos-biblioteket (alle videoer, skærmoptagelser, fotoalbummer) og Musik-app-biblioteket (Albums, Genrer, Afspilningslister) — begge vises inde i Mediebiblioteket, så du ikke behøver at kopiere noget.
+**Lokale biblioteker:** Photos-biblioteket (alle videoer, skærmoptagelser, fotoalbummer) og iTunes-biblioteket (Albums, Genrer, Playlister) — begge vises inde i Biblioteket, så du ikke behøver at kopiere noget.
 
-**Lokalt netværksopdagelse:** sektionen Tilgængelige enheder viser automatisk alle Bonjour / mDNS-tjenester på dit Wi-Fi-netværk — Plex, Jellyfin, Emby-servere, Synology, QNAP, AirPort-routere med tilsluttede drev, Apple Time Capsule — så du kan trykke for at forbinde uden at indtaste en IP-adresse.
+**Lokalt netværksopdagelse:** Tilgængelige enheder i sektionen Lokalt netværk viser automatisk alle Bonjour / mDNS-tjenester på dit Wi-Fi-netværk — Plex, Jellyfin, Emby-servere, Synology, QNAP, AirPort-routere med tilsluttede drev, Apple Time Capsule — så du kan trykke for at forbinde uden at indtaste en IP-adresse.
 
-Hver forbindelse bruger den officielle SDK eller åben protokol for tjenesten med OAuth-baseret autorisation, hvor det understøttes. Du kan tilslutte flere konti af samme tjeneste (for eksempel to Google Drive-konti eller både en Plex og en Jellyfin-server) og gennemse dem side om side i Cloudlager-sektionen.
+Hver forbindelse bruger den officielle SDK eller åben protokol for tjenesten med OAuth-baseret autorisation, hvor det understøttes. Du kan tilslutte flere konti af samme tjeneste (for eksempel to Google Drive-konti eller både en Plex og en Jellyfin-server) og gennemse dem side om side i sektionen Cloud-lagring.
 
 ## Sikkerhed og privatliv
 
@@ -94,11 +94,11 @@ Du kan også afbryde forbindelsen til cloudkontoen inden i selve applikationen �
 
 ## Afbryd et cloudlager eller skift konfiguration
 
-- **Adgang til cloudlager-indstillinger** — find den tilsluttede tjeneste i sektionen **Cloudlager** i Filer-fanen.
+- **Adgang til cloudlager-indstillinger** — find den tilsluttede tjeneste i sektionen **Cloud-lagring** i Filer-fanen.
 - **Tryk på knappen "..."** ud for tjenestens titel for at åbne yderligere indstillinger:
   - **Omdøb** — skift navn på cloudtjenesten, som den vises på din liste.
   - **Indstillinger** — rediger konfiguration eller autentificeringsdata. Nogle gange kan det være nødvendigt at re-autorisere den tilsluttede cloudtjeneste, hvis autorisationstokenet er udløbet.
-  - **Afbryd forbindelsen** — bryd fuldstændigt forbindelsen mellem appen og cloudtjenesten. Dette fjerner alle videoer tilknyttet den tjeneste fra dit mediebibliotek, men lader dem urørte på serveren.
+  - **Frakobl** — bryd fuldstændigt forbindelsen mellem appen og cloudtjenesten. Dette fjerner alle videoer tilknyttet den tjeneste fra dit mediebibliotek, men lader dem urørte på serveren.
 
 ## Tilslut til en computer eller NAS
 
@@ -106,13 +106,13 @@ Du kan tilslutte din computer, personlige NAS eller en anden netværksenhed ved 
 
 ### Tilslut til en computer via SMB
 
-- Tryk på **Tilslut til cloudlager → SMB**.
+- Tryk på **Opret forbindelse til en cloud-lagring → SMB**.
 - Indtast computerens IP-adresse og delt mappenavn i formatet `smb://computer-ip-adresse/delt-mappenavn`.
 - Vælg protokolversion: **Auto**, **SMB1** eller **SMB2**.
 - Indtast dit brugernavn og adgangskode (hvis påkrævet).
 - Tryk på **Færdig**.
 
-Hvis forbindelsen er vellykket, vises delingen i Cloudlager-sektionen. En komplet vejledning om, hvordan du tilslutter din Mac eller PC via SMB, er tilgængelig [her](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+Hvis forbindelsen er vellykket, vises delingen i sektionen Cloud-lagring. En komplet vejledning om, hvordan du tilslutter din Mac eller PC via SMB, er tilgængelig [her](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ### Tilslut til en NAS via WebDAV
 
@@ -126,23 +126,23 @@ Del et mediebibliotek placeret på din Windows PC eller NAS ved hjælp af DLNA /
 
 ### Tilslut via FTP, FTPS eller SFTP
 
-Evervideo understøtter også de klassiske filoverførselsprotokaller. For at tilslutte en server via FTP eller FTPS skal du trykke på Tilslut til cloudlager → FTP, indtaste vært-URL'en i formen `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angive dit brugernavn og adgangskode og derefter trykke på Færdig. For SFTP (SSH File Transfer Protocol) skal du vælge SFTP i stedet og angive enten en adgangskode eller et SSH-nøglepar.
+Evervideo understøtter også de klassiske filoverførselsprotokaller. For at tilslutte en server via FTP eller FTPS skal du trykke på Opret forbindelse til en cloud-lagring → FTP, indtaste vært-URL'en i formen `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angive dit brugernavn og adgangskode og derefter trykke på Færdig. For SFTP (SSH File Transfer Protocol) skal du vælge SFTP i stedet og angive enten en adgangskode eller et SSH-nøglepar.
 
 ### Tilslut til en NFS-deling
 
-Evervideo inkluderer NFS-support (Network File System) — praktisk til Linux-hosts, BSD-servere og NAS-enheder, der foretrækker at eksponere videobiblioteker via NFS i stedet for SMB. Vælg NFS i menuen Tilslut til cloudlager, indtast serveradressen og den eksporterede sti, og tryk på Færdig.
+Evervideo inkluderer NFS-support (Network File System) — praktisk til Linux-hosts, BSD-servere og NAS-enheder, der foretrækker at eksponere videobiblioteker via NFS i stedet for SMB. Vælg NFS i menuen Opret forbindelse til en cloud-lagring, indtast serveradressen og den eksporterede sti, og tryk på Færdig.
 
 ## Tilslut en Plex Media Server
 
-Evervideo kan oprette direkte forbindelse til en Plex Media Server og gennemse dine Film-, TV-shows- og Hjemmevideoer-biblioteker. Tryk på Tilslut til cloudlager → Plex, log ind med din Plex-konto, vælg en server, og biblioteket vises ved siden af dine cloudtjenester. Plex-servere på det samme lokale netværk opdages også automatisk i sektionen Tilgængelige enheder.
+Evervideo kan oprette direkte forbindelse til en Plex Media Server og gennemse dine Film-, TV-shows- og Hjemmevideoer-biblioteker. Tryk på Opret forbindelse til en cloud-lagring → Plex, log ind med din Plex-konto, vælg en server, og biblioteket vises ved siden af dine cloudtjenester. Plex-servere på det samme lokale netværk opdages også automatisk under Lokalt netværk → Tilgængelige enheder.
 
 ## Tilslut en Jellyfin eller Emby Server
 
-Både Jellyfin (open-source) og Emby (kommerciel) medieservere fungerer native i Evervideo. Tryk på Tilslut til cloudlager → Jellyfin eller Emby, indtast din server-URL (typisk noget som `http://server-ip:8096`) og legitimationsoplysninger, og dit bibliotek er klar til streaming.
+Både Jellyfin (open-source) og Emby (kommerciel) medieservere fungerer native i Evervideo. Tryk på Opret forbindelse til en cloud-lagring → Jellyfin eller Emby, indtast din server-URL (typisk noget som `http://server-ip:8096`) og legitimationsoplysninger, og dit bibliotek er klar til streaming.
 
 ## Tilslut en Subsonic eller Navidrome Server
 
-Evervideo taler Subsonic API, hvilket betyder, at det fungerer med Subsonic selv, Navidrome og alle andre Subsonic-kompatible servere — herunder Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) og Ampache. Tryk på Tilslut til cloudlager → Subsonic, indtast server-URL og legitimationsoplysninger, og biblioteket vises i Cloudlager-sektionen.
+Evervideo taler Subsonic API, hvilket betyder, at det fungerer med Subsonic selv, Navidrome og alle andre Subsonic-kompatible servere — herunder Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) og Ampache. Tryk på Opret forbindelse til en cloud-lagring → Subsonic, indtast server-URL og legitimationsoplysninger, og biblioteket vises i sektionen Cloud-lagring.
 
 ## Tilslut en RTSP-stream (IP-kameraer, live-TV, IPTV)
 
@@ -150,13 +150,13 @@ Evervideo har native RTSP-understøttelse, så du kan pege den mod enhver RTSP-k
 
 ## Tilslut til S3-kompatibelt objektlager
 
-Til selvhostere og superbrugere, der bruger cloud-objektlager, inkluderer Evervideo en S3-kompatibel connector. Tryk på Tilslut til cloudlager → S3-lager, og indtast derefter endpoint-URL, region, adgangsnøgle, hemmelig nøgle og bucket-navn. Dette fungerer med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og ethvert andet S3-API-endpoint.
+Til selvhostere og superbrugere, der bruger cloud-objektlager, inkluderer Evervideo en S3-kompatibel connector. Tryk på Opret forbindelse til en cloud-lagring → S3-lager, og indtast derefter endpoint-URL, region, adgangsnøgle, hemmelig nøgle og bucket-navn. Dette fungerer med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og ethvert andet S3-API-endpoint.
 
 ## Tilgængelige enheder
 
 Denne sektion viser alle enheder på dit lokale netværk, som du kan oprette forbindelse til fra Evervideo via Bonjour / mDNS-opdagelse — Plex, Jellyfin, Emby-servere, Synology, QNAP, AirPort-routere med tilsluttede drev, Apple Time Capsule og så videre. For at etablere en forbindelse:
 
-- Rul til sektionen Tilgængelige enheder i Filer-fanen.
+- Rul til sektionen Lokalt netværk i Filer-fanen, og tryk på Tilgængelige enheder.
 - Tryk på den enhed, du vil oprette forbindelse til.
 - Hvis det er nødvendigt, skal du indtaste dine loginoplysninger for at fuldføre forbindelsen.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive lader dig overføre filer trådløst fra din computer til din iOS-en
 
 ### Aktivér Wi-Fi Drive
 
-- I Filer-fanen, rul til Cloudlager → Tilslut via Wi-Fi for at åbne Wi-Fi Drive-startskærmen.
+- I Filer-fanen, rul til Computer → Opret forbindelse via Wi-Fi for at åbne Wi-Fi Drive-startskærmen.
 - (Valgfrit) Angiv et brugernavn og adgangskode til den indlejrede webserver.
 - Tryk på Start Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes Fildeling (nu Finder Fildeling på macOS Catalina og nyere) lader dig ove
 
 ## Tilslut et USB-flashdrev eller SD-kort
 
-Sæt et USB-drev eller SD-kort i din iPhone, iPad eller Mac via Lightning-til-USB / USB-C-adapteren eller kortlæseren. Åbn Filer → Filer på denne iPhone → Åbn mappe, naviger til drevet, og vælg en videofil eller mappe. Evervideo afspiller filer direkte fra drevet uden at kopiere dem til intern lager — praktisk til meget store 4K-biblioteker.
+Sæt et USB-drev eller SD-kort i din iPhone, iPad eller Mac via Lightning-til-USB / USB-C-adapteren eller kortlæseren. Åbn Filer → Filer på denne iPhone → Åbn mapperne..., naviger til drevet, og vælg en videofil eller mappe. Evervideo afspiller filer direkte fra drevet uden at kopiere dem til intern lager — praktisk til meget store 4K-biblioteker.
 
 ## Mappegennemsyn i tilsluttede lagre
 
@@ -232,8 +232,8 @@ Dokumenter-mappen er roden af alt inde i Filer i denne applikation. Du kan opret
 
 Denne sektion viser videoer placeret på din enhed, men i andre applikationer. Du kan importere dem til Evervideo ved hjælp af systemets filudvælger:
 
-- Tryk på Åbn filer… for at vælge bestemte filer.
-- Tryk på Åbn mappe… for at vælge en hel mappe.
+- Tryk på Åbn filerne... for at vælge bestemte filer.
+- Tryk på Åbn mapperne... for at vælge en hel mappe.
 
 Du kan også bruge Tilslut en mappe til at oprette et link til en mappe på din enhed med læse / skrive-adgang — perfekt til at arbejde med en mappe på iCloud Drive eller et tilsluttet USB-drev uden at kopiere noget.
 
@@ -245,10 +245,10 @@ Du kan også bruge Tilslut en mappe til at oprette et link til en mappe på din 
 
 I Filer-fanen vil du se adskillige specielle mapper, som Evervideo opretter og bruger automatisk:
 
-- **Hente** — alle filer downloaded fra clouden vises her som standard. Tilpas i Indstillinger → Filhåndtering → Gem downloadede filer til.
+- **Downloads** — alle filer downloaded fra clouden vises her som standard. Tilpas i Indstillinger → Filhåndtering → Gem downloadede filer til.
 - **Afspiller-cache** — medieafspillerens cache. Som standard downloader afspilleren kommende videoer for problemfri afspilning. Du kan deaktivere cachen i appindstillinger eller blot slette denne mappe.
 - **iCloud** — filer i denne mappe synkroniseres på tværs af alle dine enheder forbundet til den samme iCloud-konto.
-- **Offline mapper** — når du markerer en mappe, afspilningsliste, album eller genre som tilgængeligt offline, downloades filerne til denne mappe.
+- **Offlinemapper** — når du markerer en mappe, afspilningsliste, album eller genre som tilgængeligt offline, downloades filerne til denne mappe.
 
 ## Øverste værktøjslinje
 
@@ -265,7 +265,7 @@ Når du åbner en mappe, skal du trykke på knappen **"..."** i øverste højre 
 
 - **Vælg** — aktiver filvalg-tilstand.
 - **Ny mappe** — opret en ny mappe inden for den aktuelle mappe.
-- **Aktivér offline-tilstand** — slå offline-synkronisering til for den aktuelle mappe. Nye filer tilføjet online downloades automatisk.
+- **Aktivér offlinetilstand** — slå offline-synkronisering til for den aktuelle mappe. Nye filer tilføjet online downloades automatisk.
 - **Upload filer** — upload filer fra din enhed til den online mappe.
 - **Søg** — søg inden for mappen.
 - **Sorter** — sorter filer efter navn, størrelse, ændringsdato eller metadata.
@@ -273,13 +273,13 @@ Når du åbner en mappe, skal du trykke på knappen **"..."** i øverste højre 
 
 ## Valg-tilstand
 
-Tryk på **"..."** i øverste højre hjørne og vælg **Vælg** for at gå ind i valg-tilstand. Afkrydsningsfelter vises ved siden af alle filer og mapper. Tryk for at vælge et eller flere elementer, og udfør derefter batch-handlinger: Afspil næste, Afspil senere, Tilføj til mediebibliotek, Tilføj til en afspilningsliste, Kopier, Upload, Flyt, Omdøb eller Slet.
+Tryk på **"..."** i øverste højre hjørne og vælg **Vælg** for at gå ind i valg-tilstand. Afkrydsningsfelter vises ved siden af alle filer og mapper. Tryk for at vælge et eller flere elementer, og udfør derefter batch-handlinger: Afspil næste, Afspil senere, Tilføj til bibliotek, Tilføj til playliste, Kopier, Upload, Flyt, Omdøb eller Slet.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo valg-tilstand i filhåndteringen" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Hvis du foretrækker at behandle tilsluttet cloudlager som skrivebeskyttet (for at forhindre utilsigtede sletninger), skal du aktivere Indstillinger → Filhåndtering → Rediger online filer → Fra for at skjule alle destruktive handlinger fra brugerfladen.
+Hvis du foretrækker at behandle tilsluttet cloudlager som skrivebeskyttet (for at forhindre utilsigtede sletninger), skal du aktivere Indstillinger → Filhåndtering → Rediger onlinefiler → Fra for at skjule alle destruktive handlinger fra brugerfladen.
 
 ## Filhandlinger
 
@@ -287,16 +287,15 @@ Tryk på ikonet **"..."** nær en fils titel for at afsløre dens handlingsmenu:
 
 - **Afspil næste** — indsæt filen øverst i afspillerkøen.
 - **Afspil senere** — tilføj filen nederst i afspillerkøen.
-- **Tilføj til mediebibliotek** — inkorporer filen i dit mediebibliotek, organiseret efter Album og Genre.
-- **Tilføj til en afspilningsliste** — tilføj filen til en eksisterende afspilningsliste eller opret en ny.
-- **Rediger tags** — åbn den indbyggede tag-editor til at ændre metadata. For online filer downloades filen midlertidigt, redigeres og uploades derefter igen, efter du bekræfter.
+- **Tilføj til bibliotek** — inkorporer filen i dit mediebibliotek, organiseret efter Album og Genre.
+- **Tilføj til playliste** — tilføj filen til en eksisterende afspilningsliste eller opret en ny.
 - **Tilføj til favoritter** — tilføj filen til din favoritliste for hurtig adgang.
-- **Downloade** — download filen eller mappen til din enhed til offline brug.
+- **Download** — download filen eller mappen til din enhed til offline brug.
 - **Omdøb** — omdøb filen direkte på fjernlageret.
 - **Flyt** — flyt filen til en anden mappe inden for dit cloudlager.
 - **Tilføj til arkiv** — bundter filen i en enkelt ZIP-fil (Premium-funktion).
 - **Åbn i** — eksporter filen til en anden kompatibel app via systemets Del-ark.
-- **Slette** — fjern filen permanent. **Denne handling kan ikke fortrydes.**
+- **Slet** — fjern filen permanent. **Denne handling kan ikke fortrydes.**
 
 ## Mappehandlinger
 
@@ -304,14 +303,14 @@ For hver mappe i dit cloudlager har du mange handlinger tilgængelige ved at try
 
 - **Afspil alle** — erstat den aktuelle afspillerkø med alle videoer i mappen.
 - **Afspil næste / Afspil senere** — tilføj hele mappen til køen.
-- **Tilføj til mediebibliotek** — inkorporer mappens indhold i dit mediebibliotek.
-- **Tilføj til afspilningsliste** — tilføj hele mappen til en afspilningsliste.
+- **Tilføj til bibliotek** — inkorporer mappens indhold i dit mediebibliotek.
+- **Tilføj til playliste** — tilføj hele mappen til en afspilningsliste.
 - **Tilføj til favoritter** — tilføj mappen til dine favoritter.
-- **Aktivér offline-tilstand** — ud over en simpel download overvåger dette løbende mappen for nye filer og auto-downloader dem, efterhånden som de vises online.
-- **Downloade** — download alt indhold i mappen til din enhed til offline adgang.
+- **Aktivér offlinetilstand** — ud over en simpel download overvåger dette løbende mappen for nye filer og auto-downloader dem, efterhånden som de vises online.
+- **Download** — download alt indhold i mappen til din enhed til offline adgang.
 - **Omdøb / Flyt** — omdøb eller flyt mappen på fjernlageret.
 - **Tilføj til arkiv** — bundter mappeindholdet i en ZIP-fil (Premium-funktion).
-- **Slette** — fjern mappen og dens indhold permanent. **Denne handling kan ikke fortrydes.**
+- **Slet** — fjern mappen og dens indhold permanent. **Denne handling kan ikke fortrydes.**
 
 ## Overførselskø
 
@@ -321,7 +320,7 @@ I øverste højre hjørne af Filer-fanen er en **Overførsler**-knap (et roteren
   {{< ls-card title="" subtitle="Evervideo filoverførsels-kø" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Du kan sætte på pause, genoptage, genforsøge mislykkede overførsler, omarrangere elementer for at prioritere specifikke downloads eller annullere dem individuelt. Du kan også justere overførselskoens hastighed (maksimale parallelle opgaver), netværkstype (kun Wi-Fi eller Wi-Fi + Mobil) og baggrundsoverførsler i Indstillinger → Filhåndtering.
+Du kan sætte på pause, genoptage, genforsøge mislykkede overførsler, omarrangere elementer for at prioritere specifikke downloads eller annullere dem individuelt. Du kan også justere overførselskoens hastighed (maksimale parallelle opgaver), netværkstype (kun Wi-Fi eller Wi-Fi og mobildata) og baggrundsoverførsler i Indstillinger → Filhåndtering.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo handlinger på filoverførsels-køen" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -329,16 +328,10 @@ Du kan sætte på pause, genoptage, genforsøge mislykkede overførsler, omarran
 
 ## Offline-tilstand og synkroniserede offline mapper
 
-Offline-tilstand er en praktisk funktion, der lader dig se dine yndlingsvideoer, selv når du ikke er tilsluttet internettet. Når du aktiverer offline-tilstand for en mappe, afspilningsliste, album eller genre, downloades alle filer i den samling automatisk til din enhed til offline afspilning. De vises i sektionen Offline mapper.
+Offline-tilstand er en praktisk funktion, der lader dig se dine yndlingsvideoer, selv når du ikke er tilsluttet internettet. Når du aktiverer offline-tilstand for en mappe, afspilningsliste, album eller genre, downloades alle filer i den samling automatisk til din enhed til offline afspilning. De vises i sektionen Offlinemapper.
 
-Når du tilføjer nye filer til fjernserveren, downloades de også automatisk — så din offline samling holdes opdateret uden at du gør noget. For manuelt at synkronisere igen skal du trykke på de tre prikker i øverste højre hjørne af en offline mappe og vælge Synkronisere.
+Når du tilføjer nye filer til fjernserveren, downloades de også automatisk — så din offline samling holdes opdateret uden at du gør noget. For manuelt at synkronisere igen skal du trykke på de tre prikker i øverste højre hjørne af en offline mappe og vælge Synkroniser.
 
-Du kan justere synkroniseringstimeout i Indstillinger → Filhåndtering → Synkroniserede offline mapper → Tidsinterval.
+Du kan justere synkroniseringstimeout i Indstillinger → Filhåndtering → Synkroniseringsinterval for offlinemapper.
 
 Detaljerede instruktioner er tilgængelige [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalisering
-
-I Indstillinger → Personalisering kan du konfigurere, hvordan Filer-fanen præsenteres:
-
-- **Filer-skærmstil** — Simpel menu (viser mappalisten direkte) eller Grupperet menu (grupperer indhold efter kategori — Hurtig adgang, Specielle mapper, Cloudlager osv.).

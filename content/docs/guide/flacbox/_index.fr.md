@@ -39,7 +39,7 @@ Flacbox dispose d'une mise en mémoire tampon intelligente pour un streaming flu
 
 ### Bibliothèque musicale organisée automatiquement
 
-Lorsque vous importez des pistes audio, Flacbox analyse leurs métadonnées et les organise dans une bibliothèque musicale claire — regroupées par Chansons, Chansons non lues, Albums, Artistes d'albums, Artistes, Genres et Compositeurs. Utilisez la recherche intégrée pour trouver n'importe quoi en quelques secondes, filtrez par source (nuage en ligne / hors ligne / appareil) et choisissez entre les dispositions de bibliothèque Simple / Groupée / À onglets. Pour les bibliothèques avec des compilations de différents artistes, Flacbox propose des vues dédiées Tous les albums / Albums exclusifs / Albums solos pour afficher les bons résultats sans bruit.
+Lorsque vous importez des pistes audio, Flacbox analyse leurs métadonnées et les organise dans une bibliothèque musicale claire — regroupées par Chansons, Chansons non lues, Albums, Artistes d'albums, Artistes, Genres et Compositeurs. Utilisez la recherche intégrée pour trouver n'importe quoi en quelques secondes, filtrez par source (nuage en ligne / hors ligne / appareil) et choisissez entre les dispositions de bibliothèque Simple / À onglets. Pour les bibliothèques avec des compilations de différents artistes, Flacbox propose des vues dédiées Tous les albums / Albums exclusifs / Albums solos pour afficher les bons résultats sans bruit.
 
 ### Corrigez les métadonnées et taguez votre musique
 
@@ -51,7 +51,7 @@ Déplacez de la musique entre votre ordinateur et votre iPhone ou iPad avec l'un
 
 ### Personnalisez votre son avec l'égaliseur
 
-Flacbox inclut un égaliseur à 10 bandes avec des préréglages de style iPod (Acoustique, Renforcement des basses, Classique, Dance, Rock, Pop, Jazz et bien d'autres), un préamplificateur et la possibilité d'enregistrer vos propres préréglages. Que vous fassiez des réglages pour une paire d'IEM audiophile, un HomePod mini ou une autoradio, vous pouvez façonner le son exactement comme vous le souhaitez.
+Flacbox inclut un égaliseur à 10 bandes avec des préréglages de style iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz et bien d'autres), un préamplificateur et la possibilité d'enregistrer vos propres préréglages. Que vous fassiez des réglages pour une paire d'IEM audiophile, un HomePod mini ou une autoradio, vous pouvez façonner le son exactement comme vous le souhaitez.
 
 ### Adapté aux livres audio
 
@@ -77,7 +77,7 @@ Ce guide vous accompagne à travers chaque partie de Flacbox sur iPhone, iPad et
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Bibliothèque musicale" subtitle="Chansons, Albums, Artistes, Genres, Compositeurs — synchronisation, recherche, modification des métadonnées." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Listes de lecture" subtitle="Créez, importez M3U / M3U8 / CUE, réorganisez et exportez vers M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlists" subtitle="Créez, importez M3U / M3U8 / CUE, réorganisez et exportez vers M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Fichiers locaux" subtitle="Musique hors ligne, clés USB, Wi-Fi Drive, gestionnaire de fichiers, dossiers hors ligne." >}}
 

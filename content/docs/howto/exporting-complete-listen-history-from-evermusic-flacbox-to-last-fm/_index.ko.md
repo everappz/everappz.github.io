@@ -21,11 +21,11 @@ readingTime: 5
 
 다음에서 청취 기록을 업로드할 수 있습니다: [Last.fm](http://Last.fm) Evermusic과 Flacbox 앱에서 무료 도구를 사용하여, 이 방법을 안내해 드리겠습니다.
 
-앱의 '음악 라이브러리' 섹션을 열고 '빠른 액세스' 섹션으로 스크롤합니다. '최근 항목' 메뉴 항목을 탭합니다.
+앱의 '라이브러리' 섹션을 열고 '빠른 접근' 섹션으로 스크롤합니다. '최근 항목' 메뉴 항목을 탭합니다.
 
 ![음악 라이브러리 화면](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-'최근 항목' 화면에서 오른쪽 상단의 '더보기' 버튼을 탭하여 '추가 작업' 메뉴를 활성화합니다. '노래 목록 내보내기' 메뉴 항목을 탭합니다.
+'최근 항목' 화면에서 오른쪽 상단의 '더보기' 버튼을 탭하여 '추가 작업' 메뉴를 활성화합니다. '목록 내보내기' 메뉴 항목을 탭합니다.
 
 ![최근 항목 화면](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

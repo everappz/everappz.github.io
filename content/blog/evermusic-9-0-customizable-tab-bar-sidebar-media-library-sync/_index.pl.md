@@ -84,7 +84,7 @@ Evermusic 9.0 jest zbudowany wokół jednej idei: to aplikacja powinna dopasowa�
 
 {{< ls-app-details product="evermusic" notes="false" >}}
 
-Dziękujemy za korzystanie z Evermusic. Czytamy Wasze opinie i ulepszamy aplikację w każdej aktualizacji. Jeśli podoba Ci się aplikacja, zostaw ocenę w App Store, to naprawdę pomaga. Masz uwagi lub napotkałeś problem? Napisz do nas na support@everappz.com. Czytamy każdą wiadomość.
+Dziękujemy za korzystanie z Evermusic. Czytamy Twoje opinie i ulepszamy aplikację w każdej aktualizacji. Jeśli podoba Ci się aplikacja, zostaw ocenę w App Store, to naprawdę pomaga. Masz uwagi lub napotkałeś problem? Napisz do nas na support@everappz.com. Czytamy każdą wiadomość.
 
 ## Najczęściej zadawane pytania
 
@@ -93,7 +93,7 @@ Evermusic 9.0 dodaje konfigurowalny pasek kart i panel boczny, których kolejno�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak dostosować pasek kart i panel boczny w Evermusic?" closed="true" %}}
-Otwórz ustawienia interfejsu użytkownika, a następnie wybierz, które elementy pojawią się na pasku kart i w panelu bocznym, i przeciągnij je w żądanej kolejności. Możesz dodać dodatkowe elementy, aby Twoje ulubione ekrany były o jedno dotknięcie dalej, oraz zwinąć lub rozwinąć sekcje Połączenia, Pliki lokalne, Biblioteka multimediów i Ustawienia. Odtwarzacz i podstawowe ekrany zawsze pozostają dostępne, więc możesz dowolnie zmieniać układ bez utraty dostępu do czegokolwiek.
+Otwórz Ustawienia → Personalizacja, a następnie wybierz, które elementy pojawią się na pasku kart i w panelu bocznym, i przeciągnij je w żądanej kolejności. Możesz dodać dodatkowe elementy, aby Twoje ulubione ekrany były o jedno dotknięcie dalej, oraz zwinąć lub rozwinąć sekcje Połączenia, Pliki lokalne, Biblioteka multimediów i Ustawienia. Odtwarzacz i podstawowe ekrany zawsze pozostają dostępne, więc możesz dowolnie zmieniać układ bez utraty dostępu do czegokolwiek.
 {{% /ls-details %}}
 
 {{% ls-details title="Co robi minimalizacja paska kart podczas przewijania?" closed="true" %}}

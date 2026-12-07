@@ -40,7 +40,7 @@ Ako se vaša glazbena biblioteka nalazi u oblaku, besprijekorno povežite Everta
 
 ## Upravljanje datotekama
 
-Evertag uključuje ugrađeni upravitelj datoteka koji podržava sve temeljne operacije s datotekama. Također možete uređivati audio datoteke izravno na svom uređaju koristeći zgodnu funkciju otvaranja na licu mjesta, čime se eliminira potreba kopiranja datoteka iz vanjskih aplikacija. Brzi pristup, Nedavno otvoreno i Omiljeni pomažu vam da se brzo vratite na datoteke s kojima najčešće radite.
+Evertag uključuje ugrađeni upravitelj datoteka koji podržava sve temeljne operacije s datotekama. Također možete uređivati audio datoteke izravno na svom uređaju koristeći zgodnu funkciju otvaranja na licu mjesta, čime se eliminira potreba kopiranja datoteka iz vanjskih aplikacija. Brzi pristup, Nedavno otvoreno i Favoriti pomažu vam da se brzo vratite na datoteke s kojima najčešće radite.
 
 ## Wi-Fi prijenos
 
@@ -57,7 +57,7 @@ U ovom vodiču otkrit ćete kako iskoristiti snagu Evertaga na svom iPhoneu, iPa
 {{< cards >}}
   {{< ls-card icon="location-marker" title="Navigacija" subtitle="Naučite kako bez napora navigirati aplikacijom koristeći Tab Bar (za korisnike iPhonea) ili Lijevi izbornik (za korisnike iPada i Maca) za pristup svim funkcijama aplikacije." link="/docs/guide/evertag/evertag-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="Povezivanja" subtitle="Bez napora povežite sve dostupne račune u oblaku sa svojima dragocjenim audio datotekama. Čak možete uređivati online datoteke bez napora koristeći naš integrirani upravitelj datoteka." link="/docs/guide/evertag/evertag-guide-connections" >}}
+  {{< ls-card icon="cloud" title="Veze" subtitle="Bez napora povežite sve dostupne račune u oblaku sa svojima dragocjenim audio datotekama. Čak možete uređivati online datoteke bez napora koristeći naš integrirani upravitelj datoteka." link="/docs/guide/evertag/evertag-guide-connections" >}}
 
   {{< ls-card icon="folder" title="Lokalne datoteke" subtitle="Pregledajte i organizirajte datoteke pohranjene u mapi Documents aplikacije ili na uređaju. Koristite ugrađeni upravitelj datoteka za uređivanje i upravljanje audio datotekama s lakoćom." link="/docs/guide/evertag/evertag-guide-local-files" >}}
 

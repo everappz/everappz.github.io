@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Evervideo 사용 방법을 알아보세요 — iPhone, iPad, Mac용 올인원 클라우드 비디오 플레이어. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, S3 — 그리고 Plex, Jellyfin, Emby, Subsonic, Navidrome에서 동영상을 스트리밍하고 다운로드하세요. PiP(화면 속 화면), 기본 및 보조 자막, 오디오 및 비디오 이퀄라이저, RTSP IP 카메라 스트림, Chromecast, AirPlay 2, 하드웨어 H.264 / HEVC 디코딩, 사진 및 Apple Music 라이브러리 통합, 소형 항상 표시 플레이어를 지원합니다.'
+description: 'Evervideo 사용 방법을 알아보세요 — iPhone, iPad, Mac용 올인원 클라우드 비디오 플레이어. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, S3 — 그리고 Plex, Jellyfin, Emby, Subsonic, Navidrome에서 동영상을 스트리밍하고 다운로드하세요. PiP(화면 속 화면), 내장 및 외부 자막, 오디오 및 비디오 이퀄라이저, RTSP IP 카메라 스트림, Chromecast, AirPlay 2, 하드웨어 H.264 / HEVC 디코딩, 사진 및 Apple Music 라이브러리 통합, 소형 항상 표시 플레이어를 지원합니다.'
 keywords: [
   "Evervideo 가이드", "Evervideo 사용 방법", "클라우드 비디오 플레이어 iPhone", "비디오 플레이어 Mac",
   "MKV 플레이어 iOS", "FFmpeg 비디오 플레이어", "HEVC 비디오 플레이어 iPhone",
   "화면 속 화면 비디오 iPhone", "PiP 비디오 플레이어 iPad",
   "RTSP 플레이어 iPhone", "IP 카메라 뷰어", "DLNA 비디오 플레이어",
   "Plex 클라이언트 iPhone", "Jellyfin 클라이언트 iOS", "Emby 클라이언트 iPad",
-  "자막 플레이어 iOS", "SRT VTT ASS 자막", "보조 자막 iPhone",
+  "자막 플레이어 iOS", "SRT VTT ASS 자막",
   "비디오 이퀄라이저 iOS", "오디오 이퀄라이저 비디오 플레이어", "외부 DAC 비디오",
   "Google Drive에서 비디오 스트리밍", "Dropbox에서 비디오 스트리밍",
   "OneDrive에서 비디오 스트리밍", "iCloud Drive에서 비디오 스트리밍",
@@ -49,7 +49,7 @@ Evervideo는 하나의 앱에서 놀랍도록 다양한 소스에 연결합니�
 - **자막 트랙 선택** 언어 학습에 완벽합니다.
 - **외부 자막 파일** (`.srt`, `.vtt`, `.ass`, `.ssa`) 기기 어디서나 또는 클라우드에서 불러올 수 있습니다.
 - **libass** 완전히 스타일이 적용된 ASS / SSA 렌더링을 위해.
-- **트랙별 및 전체 폰트 선택** 자막에 사용됩니다.
+- **자막 글꼴 크기** 선택.
 - **오디오 트랙 선택** 더빙, 코멘터리 또는 감독 트랙을 선택합니다.
 - **비디오 트랙 선택** 다중 앵글 또는 다중 버전 파일에 사용됩니다.
 

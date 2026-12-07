@@ -1,9 +1,9 @@
 ---
-title: "Evermusic 8.7: reprodução sem intervalos de verdade, efeitos de áudio, normalização de volume e equalizador redesenhado"
+title: "Evermusic 8.7: verdadeira reprodução sem intervalos, efeitos de áudio, normalização de volume e equalizador redesenhado"
 date: 2026-07-05
-description: "O Evermusic 8.7 para iPhone, iPad e Mac adiciona reprodução sem intervalos de verdade, cinco efeitos de áudio de estúdio (reverb, delay, distorção, compressor, crossfeed), normalização de volume EBU R128, um equalizador de 10 bandas redesenhado com importação/exportação de presets, um motor de streaming AVAudioEngine reconstruído com suporte a FLAC e Ogg Vorbis, além de CarPlay e Tocando agora mais rápidos e precisos."
-keywords: ["Evermusic 8.7", "atualização Evermusic", "reprodução sem intervalos real iPhone", "reprodutor de música sem intervalos iOS", "reprodução sem intervalos CarPlay", "efeitos de áudio reprodutor de música iPhone", "reverb delay distorção compressor crossfeed iOS", "crossfeed fones de ouvido iOS", "normalização de volume iPhone", "normalização de loudness reprodutor de música", "normalização EBU R128 iOS", "alternativa ao replay gain iPhone", "equalizador de 10 bandas iPhone", "equalizador gráfico app iOS", "importar exportar presets do equalizador", "reprodutor FLAC iPhone", "reprodutor Ogg Vorbis iOS", "reprodutor de música lossless iPhone 2026", "reprodutor de música AVAudioEngine", "reprodutor de música CarPlay iPhone", "precisão Tocando agora tela bloqueada", "reprodutor de música na nuvem iOS 2026"]
-tags: ["Evermusic", "Evermusic 8.7", "Reprodução sem intervalos", "Efeitos de áudio", "Reverb", "Delay", "Distorção", "Compressor", "Crossfeed", "Normalização de volume", "EBU R128", "Equalizador", "FLAC", "Ogg Vorbis", "CarPlay", "Tocando agora", "Liquid Glass", "Novidades"]
+description: "O Evermusic 8.7 para iPhone, iPad e Mac adiciona verdadeira reprodução sem intervalos, cinco efeitos de áudio de estúdio (reverb, delay, distorção, compressor, crossfeed), normalização de volume EBU R128, um equalizador de 10 bandas redesenhado com importação/exportação de predefinições, um motor de streaming AVAudioEngine reconstruído com suporte para FLAC e Ogg Vorbis, além de CarPlay e A reproduzir mais rápidos e precisos."
+keywords: ["Evermusic 8.7", "atualização Evermusic", "reprodução sem intervalos real iPhone", "leitor de música sem intervalos iOS", "reprodução sem intervalos CarPlay", "efeitos de áudio leitor de música iPhone", "reverb delay distorção compressor crossfeed iOS", "crossfeed auscultadores iOS", "normalização de volume iPhone", "normalização de loudness leitor de música", "normalização EBU R128 iOS", "alternativa ao replay gain iPhone", "equalizador de 10 bandas iPhone", "equalizador gráfico app iOS", "importar exportar predefinições do equalizador", "leitor FLAC iPhone", "leitor Ogg Vorbis iOS", "leitor de música lossless iPhone 2026", "leitor de música AVAudioEngine", "leitor de música CarPlay iPhone", "precisão A reproduzir ecrã bloqueado", "leitor de música na nuvem iOS 2026"]
+tags: ["Evermusic", "Evermusic 8.7", "Reprodução sem intervalos", "Efeitos de áudio", "Reverb", "Delay", "Distorção", "Compressor", "Crossfeed", "Normalização de volume", "EBU R128", "Equalizador", "FLAC", "Ogg Vorbis", "CarPlay", "A reproduzir", "Liquid Glass", "Novidades"]
 cascade:
   type: docs
 authors:
@@ -14,165 +14,165 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Resumo:** O [Evermusic 8.7](/products/evermusic) é um lançamento voltado para a qualidade do som para iPhone, iPad e Mac. Ele traz **reprodução sem intervalos de verdade** (sem pausas, cliques ou estalos entre as faixas), um conjunto completo de **efeitos de áudio de estúdio** — reverb, delay, distorção, compressor e crossfeed — e **normalização de volume EBU R128** que mantém o loudness consistente de música para música sem tags de ReplayGain. O **equalizador de 10 bandas** foi redesenhado com novos controles deslizantes, troca de presets mais rápida, presets personalizados que você pode importar e exportar, e um layout melhor no modo paisagem e no iPad. Por dentro, um **motor de streaming AVAudioEngine reconstruído** melhora a confiabilidade e o suporte a formatos, incluindo **FLAC** e **Ogg Vorbis**. O **CarPlay** e o **Tocando agora** estão mais rápidos e precisos na tela bloqueada, no carro e nos controles remotos dos fones de ouvido.
+**Resumo:** O [Evermusic 8.7](/products/evermusic) é uma versão centrada na qualidade do som para iPhone, iPad e Mac. Traz **verdadeira reprodução sem intervalos** (sem pausas, cliques ou estalidos entre as faixas), um conjunto completo de **efeitos de áudio de estúdio** — Reverb, Delay, Distortion, Compressor e Crossfeed — e **normalização de volume EBU R128**, que mantém o loudness consistente de música para música sem etiquetas ReplayGain. O **equalizador de 10 bandas** foi redesenhado com novos controlos de deslize, troca de predefinições mais rápida, predefinições personalizadas que pode importar e exportar, e um esquema melhor no modo horizontal e no iPad. Internamente, um **motor de streaming AVAudioEngine reconstruído** melhora a fiabilidade e o suporte de formatos, incluindo **FLAC** e **Ogg Vorbis**. O **CarPlay** e o ecrã **A reproduzir** estão mais rápidos e precisos no ecrã bloqueado, no carro e nos comandos remotos dos auscultadores.
 
 ---
 
 ## Olá a todos!
 
-O Evermusic 8.7 está disponível para download. Esta atualização é toda sobre como sua música *soa*. Reconstruímos o motor de reprodução para uma reprodução sem intervalos de verdade, adicionamos um conjunto de efeitos de áudio de nível de estúdio, introduzimos a normalização de loudness e redesenhamos o equalizador dos controles deslizantes para cima. Tudo está envolto no novo design **Liquid Glass** da Apple.
+O Evermusic 8.7 está disponível para transferência. Esta atualização é inteiramente sobre a forma como a sua música *soa*. Reconstruímos o motor de reprodução para uma verdadeira reprodução sem intervalos, adicionámos um conjunto de efeitos de áudio de nível de estúdio, introduzimos a normalização de loudness e redesenhámos o equalizador a partir dos controlos de deslize. Tudo está envolto no novo design **Liquid Glass** da Apple.
 
-[Baixe o Evermusic 8.7 na App Store](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) ou atualize a partir da sua versão existente. O Evermusic é um download gratuito com upgrades opcionais no aplicativo.
+[Transfira o Evermusic 8.7 na App Store](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) ou atualize a partir da sua versão existente. O Evermusic é de transferência gratuita, com atualizações opcionais na aplicação.
 
-## Reprodução sem intervalos de verdade
+## Verdadeira reprodução sem intervalos
 
-Reprodução sem intervalos significa que o silêncio entre duas faixas desapareceu. Sem pausa, sem clique, sem estalo — a música atual flui diretamente para a próxima. Isso importa sobretudo para músicas projetadas para serem ouvidas como um todo: **gravações ao vivo, mixagens de DJ, obras clássicas e álbuns conceituais** em que uma faixa se funde diretamente em outra.
+Reprodução sem intervalos significa que o silêncio entre duas faixas desapareceu. Sem pausa, sem clique, sem estalido — a música atual flui diretamente para a seguinte. Isto é importante sobretudo para música pensada para ser ouvida como um todo: **gravações ao vivo, misturas de DJ, obras clássicas e álbuns conceptuais** em que uma faixa se funde diretamente na seguinte.
 
-Veja o que mudou tecnicamente. O motor de áudio do Evermusic mantém duas faixas em execução ao mesmo tempo: a que você está ouvindo e a próxima na fila. Enquanto a faixa atual toca, a próxima já está sendo **buscada, decodificada e pré-armazenada em buffer** em segundo plano. Quando a faixa atual chega ao fim, o motor faz a transição para a próxima faixa **dentro do reprodutor, e não dentro do fluxo de áudio**. O loop de renderização de saída continua puxando amostras de áudio de um buffer circular contínuo sem nunca parar, de modo que o ouvinte nunca percebe uma transição. A troca acontece entre amostras, e é exatamente por isso que não há intervalo audível.
+Eis o que mudou tecnicamente. O motor de áudio do Evermusic mantém duas faixas em execução ao mesmo tempo: a que está a ouvir e a seguinte na fila. Enquanto a faixa atual toca, a seguinte já está a ser **obtida, descodificada e pré-armazenada em buffer** em segundo plano. Quando a faixa atual chega ao fim, o motor faz a transição para a faixa seguinte **dentro do leitor, e não dentro do fluxo de áudio**. O ciclo de renderização de saída continua a retirar amostras de áudio de um buffer circular contínuo sem nunca parar, pelo que o ouvinte nunca se apercebe de uma transição. A troca acontece entre amostras, e é exatamente por isso que não há intervalo audível.
 
-Isso funciona da mesma forma esteja o arquivo no seu dispositivo, na nuvem ou em um servidor de mídia — o pré-buffer apenas começa um pouco mais cedo para fontes remotas.
+Isto funciona da mesma forma quer o ficheiro esteja no seu dispositivo, na nuvem ou num servidor multimédia — o pré-buffer apenas começa um pouco mais cedo para fontes remotas.
 
 ## Efeitos de áudio de estúdio
 
-O Evermusic 8.7 adiciona cinco efeitos de áudio em tempo real que você pode empilhar sobre a sua música. Cada um roda como um nó nativo de processamento de áudio no motor de reprodução, então se aplica a tudo o que você toca — arquivos locais, streams na nuvem e rádio pela internet — sem recodificação.
+O Evermusic 8.7 adiciona cinco efeitos de áudio em tempo real que pode empilhar sobre a sua música. Cada um funciona como um nó nativo de processamento de áudio no motor de reprodução, pelo que se aplica a tudo o que reproduz — ficheiros locais, streams na nuvem e rádio pela internet — sem recodificação.
 
-Cada efeito vem com uma **biblioteca curada de presets** para obter um ótimo som com um toque, e o Evermusic **lembra suas configurações exatas** entre sessões. Ajuste qualquer controle e o efeito muda para um estado **Manual**, para que você sempre saiba quando se afastou de um preset.
+Cada efeito inclui uma **biblioteca selecionada de predefinições** para obter um ótimo som com um toque, e o Evermusic **memoriza as suas definições exatas** entre sessões. Ajuste qualquer controlo e o efeito muda para um estado **Manual**, para que saiba sempre quando se afastou de uma predefinição.
 
 ### Reverb
 
-Adiciona uma sensação de espaço, de uma sala fechada a uma catedral. Construído sobre o `AVAudioUnitReverb` da Apple, oferece **13 presets de ambiente** (Sala pequena, Salão médio, Plate, Catedral e outros), além de um controle de **mix wet/dry** de 0 a 100%, para que você decida quanto espaço adicionar.
+Adiciona uma sensação de espaço, de uma sala fechada a uma catedral. Construído sobre o `AVAudioUnitReverb` da Apple, oferece **13 predefinições de ambiente** (Small Room, Medium Hall, Plate, Cathedral e outras), além de um controlo de **mistura wet/dry** de 0 a 100%, para que decida quanto espaço adicionar.
 
 ### Delay (eco)
 
-Um eco clássico com **10 presets** — Slapback, Eco de fita, Dub, Ambiente e outros. Você pode ajustar o **tempo de delay** (até 2 segundos), o **feedback** (quantas repetições), um **corte passa-baixa** para aquecer as repetições e o **mix wet/dry**.
+Um eco clássico com **10 predefinições** — Slapback, Tape Echo, Dub, Ambient e outras. Pode ajustar o **tempo de delay** (até 2 segundos), o **feedback** (quantas repetições), um **corte passa-baixo** para aquecer as repetições e a **mistura wet/dry**.
 
-### Distorção
+### Distortion
 
-De uma aspereza sutil à destruição lo-fi completa, movida pelo `AVAudioUnitDistortion` com **22 presets de caráter** (Bit Brush, Cellphone Concert, Radio Tower e outros), um controle de drive de **pré-ganho** e um mix wet/dry para você mesclar o efeito de volta ao sinal limpo.
+De uma aspereza subtil à destruição lo-fi completa, alimentada pelo `AVAudioUnitDistortion` com **22 predefinições de carácter** (Bit Brush, Cellphone Concert, Radio Tower e outras), um controlo de drive **Pre-gain** (pré-ganho) e uma mistura wet/dry para voltar a misturar o efeito com o sinal limpo.
 
 ### Compressor
 
-Um processador de dinâmica (o `AUDynamicsProcessor` da Apple) que equilibra passagens altas e baixas. Ele expõe o conjunto completo de controles profissionais — **limiar, razão/margem, ataque, liberação, expansão e ganho de compensação** — com **10 presets** ajustados para situações reais: Voz / Podcast, Alta madrugada, Diálogo de filme, Ajuste de streaming e Loudness máximo, entre outros.
+Um processador de dinâmica (o `AUDynamicsProcessor` da Apple) que equilibra passagens altas e baixas. Disponibiliza o conjunto completo de controlos profissionais — **limiar, rácio/margem, ataque, libertação, expansão e ganho de compensação** — com **10 predefinições** ajustadas para situações reais: Voice / Podcast, Late Night, Movie Dialog, Streaming Match e Maximum Loudness, entre outras.
 
 ### Crossfeed
 
-O crossfeed faz a audição em fones de ouvido soar mais natural ao misturar um pouco do canal esquerdo no direito e vice-versa, do jeito que seus ouvidos escutam alto-falantes reais. É construído sobre o conhecido algoritmo **Bauer stereophonic-to-binaural (bs2b)**, com controle sobre o **nível de crossfeed** e a **frequência de corte**, e **6 presets** incluindo as configurações favoritas dos audiófilos *Chu Moy* e *Jan Meier*. É especialmente bom em mixagens estéreo antigas dos anos 1960 e 1970 com panorâmica extrema.
+O crossfeed torna a audição com auscultadores mais natural ao misturar um pouco do canal esquerdo no direito e vice-versa, tal como os seus ouvidos ouvem colunas reais. Baseia-se no conhecido algoritmo **Bauer stereophonic-to-binaural (bs2b)**, com controlo sobre o **nível de crossfeed** e a **frequência de corte**, e **6 predefinições**, incluindo as definições favoritas dos audiófilos *Chu Moy* e *Jan Meier*. É especialmente bom em misturas estéreo antigas das décadas de 1960 e 1970 com panorâmica extrema.
 
 ## Normalização de volume
 
-Já montou uma playlist em que uma faixa explode e a próxima é um sussurro? A normalização de volume resolve isso. O Evermusic 8.7 usa a **medição de loudness EBU R128** (o mesmo padrão ITU-R BS.1770 usado em transmissões e por serviços de streaming) para medir o loudness percebido real de cada faixa e conduzi-lo suavemente a um alvo consistente.
+Já criou uma lista de reprodução em que uma faixa rebenta os ouvidos e a seguinte é um sussurro? A normalização de volume resolve isso. O Evermusic 8.7 utiliza a **medição de loudness EBU R128** (a mesma norma ITU-R BS.1770 utilizada na radiodifusão e pelos serviços de streaming) para medir o loudness percebido real de cada faixa e conduzi-lo suavemente para um alvo consistente.
 
-Ao contrário do ReplayGain, ela **não** exige nenhuma tag nos seus arquivos e **não** modifica seu áudio. Funciona em tempo real em qualquer coisa que você toque, incluindo streams na nuvem e rádio ao vivo, e se redefine de forma limpa quando você avança ou troca de faixa.
+Ao contrário do ReplayGain, **não** exige quaisquer etiquetas nos seus ficheiros e **não** modifica o seu áudio. Funciona em tempo real em tudo o que reproduz, incluindo streams na nuvem e rádio ao vivo, e reinicia-se de forma limpa quando avança ou muda de faixa.
 
-Quatro presets cobrem os casos comuns:
+Quatro predefinições cobrem os casos comuns:
 
-- **Leve** — nivelamento suave (alvo −20 LUFS).
-- **Padrão** — o padrão, loudness estilo streaming (alvo −16 LUFS, até +12 dB de reforço para faixas silenciosas).
-- **Forte** — correspondência agressiva para bibliotecas muito variadas (alvo −14 LUFS).
-- **Noturno** — mais silencioso e consistente para audição noturna em volume baixo (alvo −23 LUFS).
+- **Light** — nivelamento suave (alvo −20 LUFS).
+- **Standard** — a predefinição, loudness ao estilo do streaming (alvo −16 LUFS, até +12 dB de reforço para faixas silenciosas).
+- **Strong** — correspondência agressiva para bibliotecas muito variadas (alvo −14 LUFS).
+- **Night** — mais silencioso e consistente para audição noturna em volume baixo (alvo −23 LUFS).
 
-Você não precisa mais mexer no volume entre as músicas.
+Já não precisa de mexer no volume entre as músicas.
 
 ## Equalizador redesenhado
 
-O **equalizador gráfico de 10 bandas** do Evermusic recebeu um redesign completo. As bandas cobrem de **32 Hz a 16 kHz** (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), cada uma ajustável de **−12 dB a +12 dB** em passos finos de 0,1 dB, com um **preamp** de −24 dB a +24 dB para evitar clipping ao reforçar.
+O **equalizador gráfico de 10 bandas** do Evermusic foi totalmente redesenhado. As bandas cobrem de **32 Hz a 16 kHz** (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), cada uma ajustável de **−12 dB a +12 dB** em passos finos de 0,1 dB, com um **pré-amplificador** de −24 dB a +24 dB para evitar clipping ao reforçar.
 
 O que há de novo no 8.7:
 
-- **Novos controles deslizantes** — controles precisos e responsivos que adotam a aparência do controle deslizante nativo do sistema iOS 26 e o material **Liquid Glass**.
-- **Troca de presets mais rápida e suave** — salte entre presets instantaneamente, com uma barra de presets horizontal redesenhada no modo retrato e uma coluna de presets vertical no modo paisagem.
-- **Melhor layout no modo paisagem e no iPad** — os controles deslizantes e o seletor de presets se reorganizam para usar a largura extra, em vez de se espremer em uma coluna do tamanho de um telefone.
-- **Presets personalizados** — crie e salve suas próprias curvas, reordene-as e **importe e exporte** presets como arquivos `.eqp` para movê-los entre dispositivos ou compartilhá-los.
+- **Novos controlos de deslize** — controlos precisos e reativos que adotam o aspeto do controlo de deslize nativo do sistema iOS 26 e o material **Liquid Glass**.
+- **Troca de predefinições mais rápida e suave** — salte entre predefinições instantaneamente, com uma barra de predefinições horizontal redesenhada no modo vertical e uma coluna de predefinições vertical no modo horizontal.
+- **Melhor esquema no modo horizontal e no iPad** — os controlos de deslize e o seletor de predefinições reorganizam-se para aproveitar a largura extra, em vez de se comprimirem numa coluna do tamanho de um telemóvel.
+- **Predefinições personalizadas** — crie e guarde as suas próprias curvas, reordene-as e **importe e exporte** predefinições como ficheiros `.eqp` para as mover entre dispositivos ou partilhar.
 
-O equalizador roda nativamente no motor (`AVAudioUnitEQ`), então se aplica a todas as fontes, e também funciona por AirPlay, Chromecast e CarPlay onde houver suporte.
+O equalizador funciona nativamente no motor (`AVAudioUnitEQ`), pelo que se aplica a todas as fontes, e também funciona através de AirPlay, Chromecast e CarPlay, quando suportado.
 
 ## Motor de reprodução reconstruído
 
-Por dentro, o Evermusic 8.7 roda sobre um **motor de streaming reconstruído** construído sobre o `AVAudioEngine` da Apple com um pipeline de renderização personalizado. É isso que torna possível a transição sem intervalos, a cadeia de efeitos e o equalizador, e também torna a reprodução do dia a dia mais confiável.
+Internamente, o Evermusic 8.7 funciona sobre um **motor de streaming reconstruído**, baseado no `AVAudioEngine` da Apple, com um pipeline de renderização personalizado. É isto que torna possível a transição sem intervalos, a cadeia de efeitos e o equalizador, e também torna a reprodução do dia a dia mais fiável.
 
-- **Suporte a formatos aprimorado** — incluindo **FLAC** (via Core Audio) e **Ogg Vorbis** (via `libvorbisfile`), ao lado de MP3, AAC, Apple Lossless (ALAC), WAV, AIFF, AC-3, CAF e outros.
-- **Buffer mais inteligente** — um pré-buffer adaptativo se ajusta à sua conexão, com um buffer circular contínuo alimentando a saída para que pequenas oscilações da rede não virem cortes.
-- **Recuperação automática** — uma máquina de estados de rebuffer e uma lógica de nova tentativa com recuo retomam a reprodução de forma limpa após um momento de sinal fraco, em vez de parar a faixa.
-- **Menos interrupções** — o mesmo motor conduz arquivos locais, streams na nuvem, servidores de mídia e rádio pela internet, então o comportamento é consistente em toda parte.
+- **Suporte de formatos melhorado** — incluindo **FLAC** (via Core Audio) e **Ogg Vorbis** (via `libvorbisfile`), a par de MP3, AAC, Apple Lossless (ALAC), WAV, AIFF, AC-3, CAF e outros.
+- **Buffer mais inteligente** — um pré-buffer adaptativo ajusta-se à sua ligação, com um buffer circular contínuo a alimentar a saída para que pequenas oscilações da rede não se transformem em cortes.
+- **Recuperação automática** — uma máquina de estados de rebuffer e uma lógica de nova tentativa com recuo retomam a reprodução de forma limpa após um momento de sinal fraco, em vez de pararem a faixa.
+- **Menos interrupções** — o mesmo motor gere ficheiros locais, streams na nuvem, servidores multimédia e rádio pela internet, pelo que o comportamento é consistente em todo o lado.
 
-## Tocando agora e CarPlay
+## A reproduzir e CarPlay
 
-As telas que você realmente olha enquanto ouve — a **tela bloqueada**, o **CarPlay** e os botões de controle remoto do carro ou dos fones — estão mais precisas e rápidas no 8.7.
+Os ecrãs que realmente consulta enquanto ouve — o **ecrã bloqueado**, o **CarPlay** e os botões de comando remoto do carro ou dos auscultadores — estão mais precisos e rápidos no 8.7.
 
-- **Informações do Tocando agora mais precisas.** O Evermusic captura o estado do reprodutor sob um bloqueio antes de publicá-lo, então o título, o tempo decorrido, a duração e o estado de reprodução/pausa nunca podem discordar entre si na tela bloqueada ou no carro. Os estados de buffer e carregamento agora são reportados corretamente, em vez de mostrar "tocando" enquanto uma faixa ainda está sendo buscada.
-- **Controles remotos confiáveis.** Tocar, pausar, próxima, anterior, avançar, pular, aleatório, repetir e velocidade de reprodução respondem de forma consistente pelos botões dos fones, controles do carro e tela bloqueada, movidos pelo `MPRemoteCommandCenter`.
-- **Capas mais rápidas no CarPlay.** As capas de álbum agora carregam várias vezes mais rápido em listas longas (ritmo de lote reduzido de 1,0 s para 0,25 s, com a primeira tela visível carregando imediatamente), e agora aparecem nas linhas compactas da lista do CarPlay no iOS 26 que antes não mostravam capa.
-- **Correções de ordenação e estabilidade no CarPlay.** Ordenação mais rápida em bibliotecas grandes e proteção contra travamentos em casos extremos ao rolar listas longas.
-- **Atualizações de metadados limitadas.** As atualizações do Tocando agora e dos comandos remotos são limitadas para que mudanças rápidas não inundem o sistema, o que mantém os controles da tela bloqueada e do CarPlay responsivos.
+- **Informações do A reproduzir mais precisas.** O Evermusic captura o estado do leitor sob um bloqueio antes de o publicar, pelo que o título, o tempo decorrido, a duração e o estado de reprodução/pausa nunca podem divergir entre si no ecrã bloqueado ou no carro. Os estados de buffer e de carregamento são agora comunicados corretamente, em vez de mostrar "a reproduzir" enquanto uma faixa ainda está a ser obtida.
+- **Comandos remotos fiáveis.** Reproduzir, pausar, seguinte, anterior, avançar, saltar, aleatório, repetir e velocidade de reprodução respondem de forma consistente através dos botões dos auscultadores, dos comandos do carro e do ecrã bloqueado, com base no `MPRemoteCommandCenter`.
+- **Capas mais rápidas no CarPlay.** As capas de álbum carregam agora várias vezes mais rápido em listas longas (ritmo de lote reduzido de 1,0 s para 0,25 s, com o primeiro ecrã visível a carregar imediatamente), e aparecem agora nas linhas compactas da lista do CarPlay no iOS 26, que antes não mostravam capa.
+- **Correções de ordenação e estabilidade no CarPlay.** Ordenação mais rápida em bibliotecas grandes e proteção contra falhas em casos extremos ao deslocar listas longas.
+- **Atualizações de metadados limitadas.** As atualizações do A reproduzir e dos comandos remotos são limitadas para que alterações rápidas não sobrecarreguem o sistema, o que mantém os controlos do ecrã bloqueado e do CarPlay reativos.
 
 ## Outras melhorias
 
-- **Refinamentos do design Liquid Glass** por todo o aplicativo — superfícies translúcidas, animações mais suaves e controles refinados no iOS, iPadOS e macOS.
-- **Novos widgets da Tela de Início** com lógica de atualização aprimorada que os mantém sincronizados sem consumir bateria extra.
+- **Refinamentos do design Liquid Glass** em toda a aplicação — superfícies translúcidas, animações mais suaves e controlos refinados no iOS, iPadOS e macOS.
+- **Novos widgets do ecrã principal** com uma lógica de atualização melhorada que os mantém sincronizados sem gastar bateria extra.
 - Correções para versões recentes do iOS.
 - Correções de localização em vários idiomas.
 - Muitas melhorias menores baseadas nos seus e-mails e avaliações na App Store.
 
-## Por que esta atualização importa
+## Porque é que esta atualização é importante
 
-O Evermusic 8.7 foi construído em torno de uma ideia: **sua música deve soar da melhor forma possível, em qualquer fonte.**
+O Evermusic 8.7 foi construído em torno de uma ideia: **a sua música deve soar o melhor possível, em qualquer fonte.**
 
-1. **Álbuns inteiros, como foram concebidos.** A reprodução sem intervalos de verdade significa que sets ao vivo, mixagens de DJ e álbuns conceituais finalmente tocam do jeito que o artista masterizou.
-2. **Um estúdio no seu bolso.** Reverb, delay, distorção, compressor, crossfeed, um equalizador redesenhado e normalização de loudness dão a você controle real sobre o seu som, não apenas um interruptor de ligar/desligar.
-3. **A mesma experiência em toda parte.** Arquivos locais, unidades na nuvem, servidores de mídia e rádio pela internet passam todos pelo mesmo motor reconstruído, com um Tocando agora preciso e um CarPlay mais rápido por cima.
+1. **Álbuns inteiros, tal como foram concebidos.** A verdadeira reprodução sem intervalos significa que sets ao vivo, misturas de DJ e álbuns conceptuais são finalmente reproduzidos tal como o artista os masterizou.
+2. **Um estúdio no seu bolso.** Reverb, Delay, Distortion, Compressor, Crossfeed, um equalizador redesenhado e normalização de loudness dão-lhe controlo real sobre o seu som, não apenas um interruptor de ligar/desligar.
+3. **A mesma experiência em todo o lado.** Ficheiros locais, unidades na nuvem, servidores multimédia e rádio pela internet passam todos pelo mesmo motor reconstruído, com um A reproduzir preciso e um CarPlay mais rápido por cima.
 
 ## Obtenha o Evermusic 8.7
 
-[**Baixe o Evermusic na App Store**](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) ou atualize dentro da App Store. O Evermusic é um download gratuito com upgrades opcionais no aplicativo para recursos avançados.
+[**Transfira o Evermusic na App Store**](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) ou atualize dentro da App Store. O Evermusic é de transferência gratuita, com atualizações opcionais na aplicação para funcionalidades avançadas.
 
-Se você gosta do aplicativo, deixe uma avaliação na App Store — isso ajuda de verdade. Tem um comentário ou encontrou um problema? Escreva para nós em **support@everappz.com**. Lemos cada mensagem.
+Se gosta da aplicação, deixe uma avaliação na App Store — ajuda mesmo. Tem um comentário ou encontrou um problema? Escreva-nos para **support@everappz.com**. Lemos todas as mensagens.
 
 ## Perguntas frequentes
 
 {{% ls-details title="O que há de novo no Evermusic 8.7?" closed="true" %}}
-O Evermusic 8.7 adiciona reprodução sem intervalos de verdade, cinco efeitos de áudio de estúdio (reverb, delay, distorção, compressor e crossfeed), normalização de volume EBU R128, um equalizador de 10 bandas redesenhado com presets personalizados e importação/exportação, um motor de streaming AVAudioEngine reconstruído com suporte a formatos aprimorado (incluindo FLAC e Ogg Vorbis), CarPlay e Tocando agora mais rápidos e precisos, atualizações do design Liquid Glass, widgets da Tela de Início renovados e correções de bugs e de localização.
+O Evermusic 8.7 adiciona verdadeira reprodução sem intervalos, cinco efeitos de áudio de estúdio (Reverb, Delay, Distortion, Compressor e Crossfeed), normalização de volume EBU R128, um equalizador de 10 bandas redesenhado com predefinições personalizadas e importação/exportação, um motor de streaming AVAudioEngine reconstruído com suporte de formatos melhorado (incluindo FLAC e Ogg Vorbis), CarPlay e A reproduzir mais rápidos e precisos, atualizações do design Liquid Glass, widgets do ecrã principal renovados e correções de erros e de localização.
 {{% /ls-details %}}
 
-{{% ls-details title="O Evermusic tem reprodução sem intervalos de verdade?" closed="true" %}}
-Sim. A partir do Evermusic 8.7, a reprodução é verdadeiramente sem intervalos: não há pausa, clique ou estalo entre as faixas. O motor faz o pré-buffer e decodifica a próxima faixa enquanto a atual toca, e faz a transição entre amostras de áudio em um buffer circular contínuo, de modo que a passagem é inaudível. Funciona com arquivos locais, streams na nuvem e servidores de mídia, e é ideal para álbuns ao vivo, mixagens de DJ e álbuns conceituais.
+{{% ls-details title="O Evermusic tem verdadeira reprodução sem intervalos?" closed="true" %}}
+Sim. A partir do Evermusic 8.7, a reprodução é verdadeiramente sem intervalos: não há pausa, clique ou estalido entre as faixas. O motor faz o pré-buffer e descodifica a faixa seguinte enquanto a atual toca, e faz a transição entre amostras de áudio num buffer circular contínuo, de modo que a passagem é inaudível. Funciona com ficheiros locais, streams na nuvem e servidores multimédia, e é ideal para álbuns ao vivo, misturas de DJ e álbuns conceptuais.
 {{% /ls-details %}}
 
-{{% ls-details title="Quais efeitos de áudio o Evermusic 8.7 inclui?" closed="true" %}}
-Cinco efeitos em tempo real: **reverb** (13 presets de ambiente, mix wet/dry), **delay/eco** (10 presets com tempo de delay, feedback, passa-baixa e mix), **distorção** (22 presets de caráter com pré-ganho e mix), **compressor** (um processador de dinâmica completo com limiar, razão, ataque, liberação, expansão e ganho de compensação, além de 10 presets) e **crossfeed** (crossfeed para fones de ouvido Bauer bs2b com controles de nível e corte e 6 presets). Cada efeito vem com presets curados, e suas configurações personalizadas são lembradas entre sessões.
+{{% ls-details title="Que efeitos de áudio inclui o Evermusic 8.7?" closed="true" %}}
+Cinco efeitos em tempo real: **Reverb** (13 predefinições de ambiente, mistura wet/dry), **Delay/Echo** (10 predefinições com tempo de delay, feedback, passa-baixo e mistura), **Distortion** (22 predefinições de carácter com pré-ganho e mistura), **Compressor** (um processador de dinâmica completo com limiar, rácio, ataque, libertação, expansão e ganho de compensação, além de 10 predefinições) e **Crossfeed** (crossfeed para auscultadores Bauer bs2b com controlos de nível e corte e 6 predefinições). Cada efeito inclui predefinições selecionadas, e as suas definições personalizadas são memorizadas entre sessões.
 {{% /ls-details %}}
 
-{{% ls-details title="O que é o crossfeed e por que eu usaria?" closed="true" %}}
-O crossfeed mistura uma pequena quantidade filtrada de cada canal estéreo no outro, do jeito que seus ouvidos naturalmente escutam alto-falantes reais em uma sala. Em fones de ouvido, isso reduz a separação exagerada e "dentro da cabeça" de gravações com panorâmica extrema e torna audições longas mais confortáveis. O Evermusic usa o conhecido algoritmo Bauer stereophonic-to-binaural (bs2b) e inclui presets como Chu Moy e Jan Meier. É especialmente eficaz em mixagens estéreo antigas dos anos 1960 e 1970.
+{{% ls-details title="O que é o crossfeed e porque o utilizaria?" closed="true" %}}
+O crossfeed mistura uma pequena quantidade filtrada de cada canal estéreo no outro, tal como os seus ouvidos ouvem naturalmente colunas reais numa sala. Com auscultadores, isto reduz a separação exagerada "dentro da cabeça" de gravações com panorâmica extrema e torna as audições longas mais confortáveis. O Evermusic utiliza o conhecido algoritmo Bauer stereophonic-to-binaural (bs2b) e inclui predefinições como Chu Moy e Jan Meier. É especialmente eficaz em misturas estéreo antigas das décadas de 1960 e 1970.
 {{% /ls-details %}}
 
 {{% ls-details title="Como funciona a normalização de volume no Evermusic?" closed="true" %}}
-O Evermusic 8.7 mede o loudness percebido de cada faixa usando o padrão EBU R128 (ITU-R BS.1770) em tempo real e ajusta suavemente o nível em direção a um alvo consistente para que as faixas não deem saltos de volume. Ela não exige tags de ReplayGain e não altera seus arquivos. Há quatro presets disponíveis — Leve (−20 LUFS), Padrão (−16 LUFS), Forte (−14 LUFS) e Noturno (−23 LUFS) — e a normalização se redefine de forma limpa quando você avança ou troca de faixa.
+O Evermusic 8.7 mede o loudness percebido de cada faixa com a norma EBU R128 (ITU-R BS.1770) em tempo real e ajusta suavemente o nível em direção a um alvo consistente, para que as faixas não deem saltos de volume. Não exige etiquetas ReplayGain e não altera os seus ficheiros. Há quatro predefinições disponíveis — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) e Night (−23 LUFS) — e a normalização reinicia-se de forma limpa quando avança ou muda de faixa.
 {{% /ls-details %}}
 
 {{% ls-details title="A normalização de volume do Evermusic é a mesma coisa que o ReplayGain?" closed="true" %}}
-Ela alcança o mesmo objetivo — loudness consistente entre as faixas — mas funciona de forma diferente. O ReplayGain depende de tags de loudness armazenadas dentro dos seus arquivos. O normalizador do Evermusic mede o loudness ao vivo usando o EBU R128, então funciona em qualquer fonte, incluindo streams na nuvem e rádio pela internet, mesmo quando os arquivos não têm tag alguma.
+Alcança o mesmo objetivo — loudness consistente entre as faixas — mas funciona de forma diferente. O ReplayGain depende de etiquetas de loudness guardadas dentro dos seus ficheiros. O normalizador do Evermusic mede o loudness em tempo real com a EBU R128, pelo que funciona em qualquer fonte, incluindo streams na nuvem e rádio pela internet, mesmo quando os ficheiros não têm qualquer etiqueta.
 {{% /ls-details %}}
 
-{{% ls-details title="Quantas bandas tem o equalizador do Evermusic e posso criar meus próprios presets?" closed="true" %}}
-O equalizador do Evermusic é um equalizador gráfico de 10 bandas que cobre de 32 Hz a 16 kHz, com cada banda ajustável de −12 dB a +12 dB em passos de 0,1 dB e um preamp de −24 dB a +24 dB. Ele inclui presets integrados, permite criar e salvar presets personalizados e suporta importar e exportar presets como arquivos .eqp para que você possa movê-los ou compartilhá-los entre dispositivos.
+{{% ls-details title="Quantas bandas tem o equalizador do Evermusic e posso criar as minhas próprias predefinições?" closed="true" %}}
+O equalizador do Evermusic é um equalizador gráfico de 10 bandas que cobre de 32 Hz a 16 kHz, com cada banda ajustável de −12 dB a +12 dB em passos de 0,1 dB e um pré-amplificador de −24 dB a +24 dB. Inclui predefinições integradas, permite criar e guardar predefinições personalizadas e suporta a importação e exportação de predefinições como ficheiros .eqp, para que as possa mover ou partilhar entre dispositivos.
 {{% /ls-details %}}
 
 {{% ls-details title="O que mudou no equalizador do Evermusic 8.7?" closed="true" %}}
-O equalizador foi redesenhado com novos controles deslizantes mais precisos que adotam a aparência do controle deslizante do sistema iOS 26 e do Liquid Glass, troca de presets mais rápida e suave, e um layout melhor no modo paisagem e no iPad (uma barra de presets horizontal no modo retrato e uma coluna de presets vertical no modo paisagem). Presets personalizados e importação/exportação de .eqp são suportados.
+O equalizador foi redesenhado com novos controlos de deslize mais precisos que adotam o aspeto do controlo de deslize do sistema iOS 26 e do Liquid Glass, troca de predefinições mais rápida e suave, e um esquema melhor no modo horizontal e no iPad (uma barra de predefinições horizontal no modo vertical e uma coluna de predefinições vertical no modo horizontal). São suportadas predefinições personalizadas e a importação/exportação de .eqp.
 {{% /ls-details %}}
 
 {{% ls-details title="O Evermusic 8.7 suporta FLAC e Ogg Vorbis?" closed="true" %}}
-Sim. O motor reconstruído reproduz FLAC (via Core Audio) e Ogg Vorbis (via libvorbisfile), junto com MP3, AAC, Apple Lossless (ALAC), WAV, AIFF, AC-3, CAF e outros, a partir de arquivos locais, unidades na nuvem e servidores de mídia.
+Sim. O motor reconstruído reproduz FLAC (via Core Audio) e Ogg Vorbis (via libvorbisfile), a par de MP3, AAC, Apple Lossless (ALAC), WAV, AIFF, AC-3, CAF e outros, a partir de ficheiros locais, unidades na nuvem e servidores multimédia.
 {{% /ls-details %}}
 
-{{% ls-details title="O que melhorou no CarPlay e na tela bloqueada?" closed="true" %}}
-As capas de álbum do CarPlay carregam várias vezes mais rápido em listas longas e agora aparecem nas linhas compactas da lista do iOS 26 que antes não mostravam nenhuma. As informações do Tocando agora na tela bloqueada e no CarPlay estão mais precisas — o título, o tempo decorrido, a duração e o estado de reprodução/pausa são capturados juntos para que não possam discordar, e os estados de buffer são reportados corretamente. Os controles remotos (tocar, pausar, próxima, anterior, avançar, aleatório, repetir, velocidade) respondem de forma confiável pelos fones e pelo carro, e a ordenação do CarPlay em bibliotecas grandes está mais rápida.
+{{% ls-details title="O que melhorou no CarPlay e no ecrã bloqueado?" closed="true" %}}
+As capas de álbum do CarPlay carregam várias vezes mais rápido em listas longas e aparecem agora nas linhas compactas da lista do iOS 26, que antes não mostravam nenhuma. As informações do A reproduzir no ecrã bloqueado e no CarPlay estão mais precisas — o título, o tempo decorrido, a duração e o estado de reprodução/pausa são capturados em conjunto para que não possam divergir, e os estados de buffer são comunicados corretamente. Os comandos remotos (reproduzir, pausar, seguinte, anterior, avançar, aleatório, repetir, velocidade) respondem de forma fiável através dos auscultadores e do carro, e a ordenação do CarPlay em bibliotecas grandes está mais rápida.
 {{% /ls-details %}}
 
 {{% ls-details title="Os efeitos de áudio e o equalizador funcionam com streaming na nuvem e CarPlay?" closed="true" %}}
-Sim. Os efeitos, o equalizador e a normalização de volume rodam nativamente dentro do motor de reprodução, então se aplicam a tudo o que o Evermusic toca — arquivos locais, unidades na nuvem, servidores de mídia e rádio pela internet — e continuam funcionando durante a reprodução no CarPlay e, onde houver suporte, por AirPlay e Chromecast.
+Sim. Os efeitos, o equalizador e a normalização de volume funcionam nativamente dentro do motor de reprodução, pelo que se aplicam a tudo o que o Evermusic reproduz — ficheiros locais, unidades na nuvem, servidores multimédia e rádio pela internet — e continuam a funcionar durante a reprodução no CarPlay e, quando suportado, através de AirPlay e Chromecast.
 {{% /ls-details %}}
 
-{{% ls-details title="A atualização para o Evermusic 8.7 é gratuita e quais dispositivos ela suporta?" closed="true" %}}
-Sim. O Evermusic é um download gratuito na App Store, e o 8.7 é uma atualização gratuita para usuários existentes, com upgrades opcionais no aplicativo para recursos avançados. Ele roda em iPhone, iPad e Mac. O CarPlay requer um veículo ou central compatível com CarPlay.
+{{% ls-details title="A atualização para o Evermusic 8.7 é gratuita e que dispositivos suporta?" closed="true" %}}
+Sim. O Evermusic é de transferência gratuita na App Store, e o 8.7 é uma atualização gratuita para os utilizadores existentes, com atualizações opcionais na aplicação para funcionalidades avançadas. Funciona em iPhone, iPad e Mac. O CarPlay requer um veículo ou sistema multimédia compatível com CarPlay.
 {{% /ls-details %}}

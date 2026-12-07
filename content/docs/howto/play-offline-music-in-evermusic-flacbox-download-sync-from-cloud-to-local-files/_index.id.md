@@ -41,7 +41,7 @@ Aplikasi musik kami menawarkan dua metode utama untuk membuat musik tersedia sec
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Anda dapat menemukan semua file yang diunduh di folder **Dokumen** - **Unduh** atau folder unduhan kustom Anda jika dikonfigurasi di pengaturan aplikasi.
+   - Anda dapat menemukan semua file yang diunduh di folder **Dokumen** - **Unduhan** atau folder unduhan kustom Anda jika dikonfigurasi di pengaturan aplikasi.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -92,23 +92,23 @@ Aplikasi musik kami menawarkan dua metode utama untuk membuat musik tersedia sec
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrasi perpustakaan musik:**
-   - Semua file yang diunduh ditambahkan ke perpustakaan musik. Kelola pengaturan perpustakaan musik dengan mengetuk menu tindakan lebih lanjut di pojok kanan atas bagian perpustakaan musik dan memilih **Pengaturan**.
+   - Semua file yang diunduh ditambahkan ke perpustakaan musik. Kelola pengaturan perpustakaan musik dengan mengetuk menu tindakan lebih lanjut di pojok kanan atas bagian Perpustakaan dan memilih **Pengaturan**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Menggunakan Cache Pemutar Audio
 
-Opsi terakhir untuk mengunduh file cloud adalah menggunakan cache pemutar audio. Begini cara kerjanya: aktifkan cache pemutar audio di pengaturan aplikasi (Pemutar Audio > Cache Pemutar Audio).
+Opsi terakhir untuk mengunduh file cloud adalah menggunakan cache pemutar audio. Begini cara kerjanya: aktifkan cache pemutar audio di pengaturan aplikasi (Pemutar Audio > Cache pemutaran).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Atur ukuran cache sehingga file lama dihapus secara otomatis, dan file baru diunduh ke folder File Lokal > Pemutar Audio. Saat Anda mulai memutar musik dari cloud, aplikasi akan secara otomatis mengunduh terlebih dahulu trek berikutnya dalam antrian, memastikan transisi yang mulus antar trek.
+- Atur ukuran cache sehingga file lama dihapus secara otomatis, dan file baru diunduh ke folder File Lokal > Cache pemutaran. Saat Anda mulai memutar musik dari cloud, aplikasi akan secara otomatis mengunduh terlebih dahulu trek berikutnya dalam antrian, memastikan transisi yang mulus antar trek.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Aktifkan cache pemutar audio:**
-   - Buka **Pengaturan** - Pemutar Audio - Cache Pemutar Audio untuk mengaktifkan cache.
-   - Atur ukuran cache sehingga file lama dihapus secara otomatis dan file baru diunduh ke folder File Lokal - Pemutar Audio.
+   - Buka **Pengaturan** - Pemutar Audio - Cache pemutaran untuk mengaktifkan cache.
+   - Atur ukuran cache sehingga file lama dihapus secara otomatis dan file baru diunduh ke folder File Lokal - Cache pemutaran.
    - Saat memutar musik dari cloud, aplikasi akan mengunduh terlebih dahulu trek berikutnya untuk memastikan transisi yang mulus.
 
 2. **Periksa lokasi cache:**

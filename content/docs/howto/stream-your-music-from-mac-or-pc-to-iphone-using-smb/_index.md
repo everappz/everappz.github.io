@@ -53,14 +53,14 @@ Are you drowning in a sea of music on your MAC or PC and want to enjoy it hassle
 ## Step 2: Add Your Computer Automatically
 
 - Now, open Evermusic and go to the "Connections" tab ("Network" if you are using old app version).
-- If you see your computer in the "Available devices" ("Available shares" if you are using old app version) section and selected "Anyone: Read Only" in the previous step, simply tap on your computer, and it will connect automatically.
+- If you see your computer after tapping "Available devices" in the "Local network" section ("Available shares" if you are using old app version) and selected "Anyone: Read Only" in the previous step, simply tap on your computer, and it will connect automatically.
 - If this doesn't happen, you can add your computer manually.
 
 ![Evermusic - SMB Support - Connect Account Screen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Step 3: Add Your Computer Manually
 
-- Tap "Connect a cloud service" ("Add Account" if you are using old app version)
+- Tap "Connect a cloud storage" ("Add Account" if you are using old app version)
 - Select "SMB" from the list of available servers on the next screen.
 - In the "SMB" Settings screen:
   - Enter the server URL with the shared folder path. You may enter the server name or server IP. For example:
@@ -76,7 +76,7 @@ Are you drowning in a sea of music on your MAC or PC and want to enjoy it hassle
 
 ![Evermusic - SMB Support - Enter Credentials Screen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Once you've connected your SMB Account, it will appear in the "Cloud services"("Accounts") section. Open the connected account by tapping on it, navigate to the music folder, and tap on any audio file to start the player.
+Once you've connected your SMB Account, it will appear in the "Cloud storage"("Accounts") section. Open the connected account by tapping on it, navigate to the music folder, and tap on any audio file to start the player.
 
 ![Evermusic - SMB Support - Open Connected Folder Screen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -91,7 +91,7 @@ If you encounter issues with browsing folders or playing files that contain spec
 As a temporary solution, please try enabling SMB 1 on your server and in the app settings. Alternatively, you can connect to your SMB server using the system file open menu. Here's how:
 
 1. Navigate to "Local files."
-2. Scroll down to the "Files on this device" section and tap "Open files..." or "Open folders..."
+2. Scroll down to the "Files on this device" section and tap "Open the files..." or "Open the folders..."
 3. Locate your server and select the files or folders you need.
 4. Tap "Open" to confirm your selection.
 

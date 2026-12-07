@@ -41,23 +41,23 @@ Evermusic est entièrement gratuit et disponible pour iPhone et iPad, compatible
 
 ### Connectez votre Dropbox
 
-Une fois Evermusic installé, ouvrez l'onglet **Connexions** → **Connecter un service cloud**, sélectionnez **Dropbox** dans la liste des comptes cloud disponibles et ajoutez votre compte. Vous pouvez autoriser via l'application native ou un formulaire web avec identifiant et mot de passe. Cette connexion est sécurisée, et Evermusic n'accède pas à votre compte ni à vos données.
+Une fois Evermusic installé, ouvrez l'onglet **Connexions** → **Connecter un stockage cloud**, sélectionnez **Dropbox** dans la liste des comptes cloud disponibles et ajoutez votre compte. Vous pouvez autoriser via l'application native ou un formulaire web avec identifiant et mot de passe. Cette connexion est sécurisée, et Evermusic n'accède pas à votre compte ni à vos données.
 
 ## Profitez de votre musique
 
 ### Bibliothèque musicale illimitée
 
-Connectez un nombre illimité de comptes cloud. Evermusic analyse les stockages connectés à la recherche de fichiers audio (MP3, WAV et plus), et tous les morceaux trouvés apparaissent dans l'onglet **Bibliothèque musicale**. Appuyez simplement pour écouter.
+Connectez un nombre illimité de comptes cloud. Evermusic analyse les stockages connectés à la recherche de fichiers audio (MP3, WAV et plus), et tous les morceaux trouvés apparaissent dans l'onglet **Bibliothèque**. Appuyez simplement pour écouter.
 
 ### Améliorez votre expérience d'écoute
 
-Evermusic dispose d'un égaliseur 10 bandes intégré avec des préréglages, un préamplificateur et un amplificateur de basses. Les fans de livres audio peuvent utiliser les **signets audio** et les contrôles de **vitesse de lecture**. Il y a aussi une **minuterie de sommeil**, des contrôles sur l'écran de verrouillage et la prise en charge du streaming pour **Google Chromecast** et **Apple TV**.
+Evermusic dispose d'un égaliseur 10 bandes intégré avec des préréglages, un préamplificateur et un amplificateur de basses. Les fans de livres audio peuvent utiliser les **signets audio** et les contrôles de **vitesse de lecture**. Il y a aussi un **minuteur de mise en veille**, des contrôles sur l'écran de verrouillage et la prise en charge du streaming pour **Google Chromecast** et **Apple TV**.
 
 ## Téléchargement pour la lecture hors connexion
 
 ### Accès hors connexion
 
-Téléchargez vos morceaux favoris pour la lecture hors connexion en sélectionnant **Télécharger** dans le menu des options. Evermusic inclut également un **cache du lecteur** — tous les fichiers récemment lus sont accessibles hors connexion depuis la section **Fichiers**. Les listes de lecture hors connexion sont également disponibles ; activez simplement **Disponible hors connexion** pour n'importe quelle liste de lecture.
+Téléchargez vos morceaux favoris pour la lecture hors connexion en sélectionnant **Télécharger** dans le menu des options. Evermusic inclut également un **cache du lecteur** — tous les fichiers récemment lus sont accessibles hors connexion depuis la section **Fichiers**. Les listes de lecture hors connexion sont également disponibles ; choisissez simplement **Activer le mode hors ligne** pour n'importe quelle liste de lecture.
 
 ## Éditez vos fichiers audio comme un pro
 

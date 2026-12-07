@@ -77,7 +77,7 @@ In Evertag 4.2, Wi-Fi Drive ottiene:
 Quando salvi la copertina dell'album dentro un file audio, Evertag può scalare l'immagine prima di incorporarla. Le opzioni sono:
 
 - **Piccola** — minimo impatto sulla dimensione del file, qualità d'immagine più bassa.
-- **Media** — scelta bilanciata per la maggior parte degli utenti.
+- **Medio** — scelta bilanciata per la maggior parte degli utenti.
 - **Grande** — alta qualità, adatta a player con schermi grandi e CarPlay.
 - **Extra grande** — qualità molto alta, aumento sensibile della dimensione del file.
 - **Originale (Disattivata)** — incorpora la copertina alla risoluzione originale. **Nessuna scalatura.**
@@ -86,7 +86,7 @@ Quando salvi la copertina dell'album dentro un file audio, Evertag può scalare 
 
 - **Più qualità = file più grande.** Una copertina 3.000 × 3.000 pixel può aggiungere diversi MB a ogni traccia. Moltiplicato per un intero album, il costo in disco si accumula in fretta.
 - **Alcuni player non gestiscono bene immagini incorporate molto grandi.** Dispositivi più vecchi, alcuni sistemi auto e diversi player desktop legacy possono andare in difficoltà oltre i ~1.500 px o non visualizzarle.
-- **Per la maggior parte dei flussi cloud e streaming**, **Media** o **Grande** è il punto giusto. Usa **Originale** solo se serve qualità d'archivio o stai preparando file per un player di cui ti fidi.
+- **Per la maggior parte dei flussi cloud e streaming**, **Medio** o **Grande** è il punto giusto. Usa **Originale** solo se serve qualità d'archivio o stai preparando file per un player di cui ti fidi.
 
 > L'opzione **Originale** fa parte dell'aggiornamento personalizzazione premium di Evertag. Le dimensioni standard (Piccola/Media/Grande/Extra grande) sono gratuite.
 
@@ -121,7 +121,7 @@ Quando salvi la copertina dell'album dentro un file audio, Evertag può scalare 
 
 #### Tag duplicati
 
-Quando attivi **Tag duplicati**, Evertag scrive i campi metadati comuni (titolo, artista, album, ecc.) in **entrambe le sezioni ID3v1 e ID3v2** del file. Migliora la compatibilità con player molto vecchi che leggono solo ID3v1 (il tag originale di 128 byte alla fine del file).
+Quando attivi **Duplicare i tag**, Evertag scrive i campi metadati comuni (titolo, artista, album, ecc.) in **entrambe le sezioni ID3v1 e ID3v2** del file. Migliora la compatibilità con player molto vecchi che leggono solo ID3v1 (il tag originale di 128 byte alla fine del file).
 
 - **La maggior parte degli utenti non ne ha bisogno.** I player moderni leggono prima ID3v2.
 - **Attivalo solo se** hai a che fare con hardware vintage o software specifico che ignora ID3v2.
@@ -130,26 +130,26 @@ Quando attivi **Tag duplicati**, Evertag scrive i campi metadati comuni (titolo,
 
 Quando modifichi i tag su un file salvato su un cloud collegato (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP, ecc.), Evertag deve ricaricare il file modificato. Tu controlli come:
 
-- **Mostra messaggio di conferma** *(predefinito, consigliato)* — Evertag chiede prima di caricare. Ottimo per utenti prudenti e librerie condivise.
-- **Aggiorna automaticamente i metadati del file** — carica in silenzio dopo ogni modifica. Ottimo per utenti singoli con connessioni veloci e affidabili che modificano molto.
+- **Mostrare messaggio di conferma** *(predefinito, consigliato)* — Evertag chiede prima di caricare. Ottimo per utenti prudenti e librerie condivise.
+- **Aggiornare automaticamente i metadati del file** — carica in silenzio dopo ogni modifica. Ottimo per utenti singoli con connessioni veloci e affidabili che modificano molto.
 - **Non aggiornare i metadati del file** — Evertag modifica solo la copia locale. Utile per anteprima delle modifiche senza propagare al cloud.
 
 ### Modificare file online: pulizia del file locale
 
 Per modificare un file remoto, Evertag lo scarica prima sul dispositivo. Dopo la modifica, scegli cosa succede a quella copia locale:
 
-- **Elimina sempre il file scaricato** — Evertag rimuove il file temporaneo dopo la modifica. **Consigliato** se hai poco spazio o lavori su file altrui.
+- **Eliminare sempre il file scaricato** — Evertag rimuove il file temporaneo dopo la modifica. **Consigliato** se hai poco spazio o lavori su file altrui.
 - **Non eliminare il file scaricato** — mantiene il file modificato sul dispositivo. Utile per avere sia una copia offline sia una copia cloud aggiornata.
 
 ### Pulsanti nella schermata principale
 
 La schermata principale dell'editor di tag di Evertag può mostrare o nascondere pulsanti per singole operazioni. Attiva solo quelli che usi davvero per mantenere l'interfaccia focalizzata:
 
-- **Cerca tag audio automaticamente** — trova metadati mancanti online dall'impronta audio del file.
-- **Cerca tag audio manualmente** — cerca per titolo/artista quando la ricerca automatica fallisce.
-- **Cerca copertina** — trova e incorpora copertine di alta qualità.
+- **Ricerca automatica dei tag audio** — trova metadati mancanti online dall'impronta audio del file.
+- **Ricerca manuale dei tag audio** — cerca per titolo/artista quando la ricerca automatica fallisce.
+- **Cercare copertina album** — trova e incorpora copertine di alta qualità.
 - **Salva copertina** — esporta la copertina incorporata nella libreria foto o nei file.
-- **Normalizza codifica** — corregge testo non latino mal codificato da vecchie codifiche (molto utile per tracce in cirillico, cinese e giapponese rippate con software legacy).
+- **Normalizzare la codifica** — corregge testo non latino mal codificato da vecchie codifiche (molto utile per tracce in cirillico, cinese e giapponese rippate con software legacy).
 - **Elimina tag audio** — rimuove tutti i tag dal file. Utile prima di un re-tagging pulito.
 
 ### Mostra tag estesi
@@ -242,7 +242,7 @@ Spotify mostra principalmente metadati dal proprio catalogo — i tuoi tag local
 {{% /ls-details %}}
 
 {{% ls-details title="Quale dimensione di copertina dovrei scegliere in Evertag?" closed="true" %}}
-Per la maggior parte degli utenti: **Grande**. Sta benissimo su telefoni, iPad, Mac e moderni display auto senza gonfiare troppo i file. Usa **Media** se hai una libreria enorme e vuoi risparmiare disco. Usa **Originale** (nessuna scalatura) solo per master d'archivio o quando serve davvero la massima qualità — ma sappi che alcuni player più vecchi hanno difficoltà con copertine incorporate molto grandi. **Originale** fa parte dell'upgrade personalizzazione premium di Evertag.
+Per la maggior parte degli utenti: **Grande**. Sta benissimo su telefoni, iPad, Mac e moderni display auto senza gonfiare troppo i file. Usa **Medio** se hai una libreria enorme e vuoi risparmiare disco. Usa **Originale** (nessuna scalatura) solo per master d'archivio o quando serve davvero la massima qualità — ma sappi che alcuni player più vecchi hanno difficoltà con copertine incorporate molto grandi. **Originale** fa parte dell'upgrade personalizzazione premium di Evertag.
 {{% /ls-details %}}
 
 {{% ls-details title="Le copertine più grandi renderanno i miei file più grandi?" closed="true" %}}
@@ -254,7 +254,7 @@ I tag duplicati scrivono i metadati core sia nella sezione ID3v1 (legacy 128 byt
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag modifica i tag direttamente su file in cloud?" closed="true" %}}
-Sì. Connettiti al cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, ecc.) o tramite FTP/SFTP/NFS, apri un file e modifica i tag come se fosse locale. Evertag scarica il file, applica le modifiche e ricarica la versione aggiornata. Nelle impostazioni puoi scegliere tra le modalità «Chiedi sempre», «Auto-upload» o «Non caricare».
+Sì. Connettiti al cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, ecc.) o tramite FTP/SFTP/NFS, apri un file e modifica i tag come se fosse locale. Evertag scarica il file, applica le modifiche e ricarica la versione aggiornata. Nelle impostazioni puoi scegliere tra le modalità «Mostrare messaggio di conferma», «Aggiornare automaticamente i metadati del file» o «Non aggiornare i metadati del file».
 {{% /ls-details %}}
 
 {{% ls-details title="Posso modificare i tag FLAC su iPhone con Evertag?" closed="true" %}}

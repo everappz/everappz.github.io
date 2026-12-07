@@ -32,7 +32,7 @@ Untuk menghubungkan layanan penyimpanan cloud:
 
 - Buka **Koneksi**
 
-- Ketuk **Hubungkan ke Penyimpanan Cloud**
+- Ketuk **Hubungkan penyimpanan cloud**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hubungkan ke Penyimpanan Cloud" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -100,13 +100,13 @@ Evertag menyediakan dua mode pengeditan:
 
 - **Mode batch**  
   - Edit beberapa file sekaligus dan terapkan metadata bersama.  
-  - Untuk mengaktifkan, gulir ke bawah dan ketuk **Edit beberapa file secara bersamaan**.
+  - Untuk mengaktifkan, gulir ke bawah dan ketuk **Edit file secara bersamaan**.
 
 ## Mode File Tunggal
 
 Secara default, aplikasi membuka editor tag dalam mode file tunggal dengan hanya opsi pengeditan utama yang diaktifkan. Dalam mode ini, Anda dapat mengedit bidang metadata paling umum, seperti: Judul Trek, Subjudul, Artis Album, Album, Artis, Komposer, Performer, Genre, Komentar, Ketukan Per Menit, Podcast, Kompilasi, Nomor Disk, Nomor Trek, Total Trek, Peringkat, Tahun.
 
-Untuk mengakses semua tag yang tersedia, gulir ke bagian bawah layar dan ketuk opsi **Tampilkan Tag Diperluas**. Ini akan mengalihkan editor ke mode diperluas, memungkinkan Anda mengedit lebih dari **120 bidang metadata**, termasuk **tag MusicBrainz**, **lirik**, **peringkat konten**, dan lainnya.
+Untuk mengakses semua tag yang tersedia, gulir ke bagian bawah layar dan ketuk opsi **Tampilkan tag yang diperluas**. Ini akan mengalihkan editor ke mode diperluas, memungkinkan Anda mengedit lebih dari **120 bidang metadata**, termasuk **tag MusicBrainz**, **lirik**, **peringkat konten**, dan lainnya.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel Aksi Bawah" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -129,20 +129,20 @@ Setelah mengedit, ketuk **Simpan** untuk menerapkan perubahan.
 
 Berikut cara menambahkan atau memperbarui **Lirik Tidak Tersinkronisasi** yang tertanam di file audio Anda menggunakan aplikasi Evertag.
 
-### Ketuk Bidang Teks "Lirik Tidak Tersinkronisasi"
+### Ketuk Bidang Teks "Lirik"
 
-Dalam mode **Tag Diperluas**, gulir ke bawah dan ketuk bidang teks **Lirik Tidak Tersinkronisasi**.
+Dalam mode **Tag Diperluas**, gulir ke bawah dan ketuk bidang teks **Lirik**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Bidang Teks Lirik Tidak Tersinkronisasi" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Bidang Teks Lirik" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > File audio yang mendukung **tag ID3** (seperti `.mp3` atau `.wav`) memungkinkan Anda menambahkan lirik dalam beberapa bahasa. Jika Anda mengedit file bertag ID3, Evertag mengaktifkan dukungan multi-bahasa penuh.  
-> Untuk format lain (mis. FLAC, M4A), hanya satu entri lirik yang didukung. Setelah mengetuk bidang **Lirik Tidak Tersinkronisasi**, Anda akan dapat menambahkan atau mengedit konten lirik.
+> Untuk format lain (mis. FLAC, M4A), hanya satu entri lirik yang didukung. Setelah mengetuk bidang **Lirik**, Anda akan dapat menambahkan atau mengedit konten lirik.
 
 ### Tambah Halaman Baru (Hanya Tag ID3)
 
-Jika Anda mengedit tag ID3, layar berikutnya akan menampilkan tombol **Tambah Halaman Baru**. Ketuk untuk mulai menambahkan entri lirik baru.
+Jika Anda mengedit tag ID3, layar berikutnya akan menampilkan tombol **Tambahkan halaman baru**. Ketuk untuk mulai menambahkan entri lirik baru.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tambah Halaman Lirik Baru" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

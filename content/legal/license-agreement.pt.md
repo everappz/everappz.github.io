@@ -33,7 +33,7 @@ Esta Licença é válida até à sua rescisão. Os seus direitos ao abrigo desta
 
 ### Exclusão de garantias
 
-A utilização do Software é por sua conta e risco. O Software e os materiais escritos que o acompanham são fornecidos "TAL COMO ESTÃO" e "CONFORME DISPONÍVEIS" sem garantia de qualquer tipo, expressa ou implícita, e a Everappz exclui especificamente as garantias de adequação a um fim específico e de comercialização. Nenhum conselho oral ou escrito dado pela Everappz, seus revendedores, distribuidores, agentes ou funcionários criará uma garantia ou de alguma forma alargará o âmbito desta garantia, e não poderá confiar nessas informações ou conselhos.
+A utilização do Software é por sua conta e risco. O Software e os materiais escritos que o acompanham são fornecidos "TAL COMO ESTÃO" e "CONFORME DISPONÍVEIS" sem garantia de qualquer tipo, expressa ou implícita, e a Everappz exclui especificamente as garantias de adequação a um fim específico e de comercialização. Nenhum conselho oral ou escrito dado pela Everappz, pelos seus revendedores, distribuidores, agentes ou funcionários criará uma garantia ou de alguma forma alargará o âmbito desta garantia, e não poderá confiar nessas informações ou conselhos.
 
 ### Limitação de responsabilidade
 

@@ -53,17 +53,6 @@ Po uaktualnieniu aplikacji zobaczysz ekran statusu Premium ze szczegółami doty
   width="600"
 >}}
 
-## Wypróbuj Premium za darmo
-
-Dodatkowo istnieje ograniczona czasowo możliwość „**Wypróbuj Premium za darmo**". Możesz uzyskać dostęp do tej funkcji poprzez menu „Wypróbuj Premium za darmo". Oglądając reklamę lub polecając aplikację znajomym, możesz odblokować wersję Premium za darmo w tym promocyjnym okresie. Daje Ci to możliwość doświadczenia funkcji premium bez żadnego zobowiązania finansowego.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Zawiera reklamy, które od czasu do czasu przerywają słuchanie muzyki.

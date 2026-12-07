@@ -30,18 +30,18 @@ Crossfade-ul elimină tăcerea dintre piese, amestecând sfârșitul unei melodi
 
 Puteți seta durata crossfade de la **3 la 15 secunde** sau îl puteți dezactiva complet.
 
-`Settings → Audio Player → Crossfade Playback`
+`Setări → Player audio → Redare cu estompare încrucișată`
 
 ### Bibliotecă muzicală redesenată
 
 Interfața bibliotecii muzicale a fost reconstruită pentru viteză și claritate:
 
 - Răsfoiți melodii, artiști și albume într-un aspect mai curat
-- Atingeți butonul **Synchronization** pentru a actualiza după încărcarea de piese noi în stocarea cloud
+- Atingeți butonul **Sincronizare** pentru a actualiza după încărcarea de piese noi în stocarea cloud
 - Sortați după Nume, Dimensiune, Număr piesă, Album sau Artist
 - Ajustați **viteza de scanare a metadatelor** pentru a echilibra performanța și durata de viață a bateriei
 
-`Settings → Music Library → Metadata Reading`
+`Setări → Bibliotecă → Scanare metadate`
 
 ### Backup și restaurare a bibliotecii muzicale
 
@@ -51,14 +51,14 @@ Protejați-vă datele muzicale cu backup dintr-o singură atingere:
 - Salvați un singur fișier de arhivă în stocarea cloud conectată
 - Restaurați totul cu o singură atingere pe orice dispozitiv
 
-`Settings → Backup & Restore`
+`Setări → Backup și restaurare`
 
 ### Coadă îmbunătățită a playerului audio
 
 Noile controale ale cozii vă oferă mai multă flexibilitate:
 
-- **Play Next** — inserați o melodie imediat după piesa curentă
-- **Play Later** — adăugați melodii la sfârșitul cozii
+- **Redare în continuare** — inserați o melodie imediat după piesa curentă
+- **Redare mai târziu** — adăugați melodii la sfârșitul cozii
 - Reordonați sau eliminați piese cu gesturi simple
 
 ### Integrare bibliotecă iPod
@@ -78,9 +78,9 @@ Editați credențialele de autentificare pentru orice serviciu cloud conectat f�
 
 ### Editor de taguri îmbunătățit
 
-**Audio Tags Editor** gestionează acum corectarea metadatelor mai fiabil:
+**Editor de etichete audio** gestionează acum corectarea metadatelor mai fiabil:
 
-- Utilizați acțiunea **Identify** pentru a scana numele fișierelor și a actualiza automat tagurile ID3
+- Utilizați acțiunea **Căutare automată etichete audio** pentru a scana numele fișierelor și a actualiza automat tagurile ID3
 - Reparați metadatele deteriorate sau adăugați informațiile lipsă despre album în masă
 
 [Descărcați Evermusic din App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) și încercați aceste funcții astăzi.
@@ -90,7 +90,7 @@ Editați credențialele de autentificare pentru orice serviciu cloud conectat f�
 ## Întrebări frecvente
 
 {{% ls-details title="Ce este redarea crossfade în Evermusic?" closed="true" %}}
-Redarea crossfade amestecă sfârșitul unei piese cu începutul celei următoare, creând tranziții fluide. Puteți seta durata între 3 și 15 secunde în Settings → Audio Player → Crossfade Playback.
+Redarea crossfade amestecă sfârșitul unei piese cu începutul celei următoare, creând tranziții fluide. Puteți seta durata între 3 și 15 secunde în Setări → Player audio → Redare cu estompare încrucișată.
 {{% /ls-details %}}
 
 {{% ls-details title="Pot face backup la playlisturile Evermusic în stocarea cloud?" closed="true" %}}
@@ -102,7 +102,7 @@ Da. Puteți răsfoi biblioteca iPod după playlisturi, albume, artiști și genu
 {{% /ls-details %}}
 
 {{% ls-details title="Cum corectez tagurile incorecte ale melodiilor în Evermusic?" closed="true" %}}
-Utilizați editorul de taguri integrat și atingeți acțiunea Identify. Evermusic scanează numele fișierelor și actualizează automat tagurile ID3 cu metadate corectate.
+Utilizați editorul de taguri integrat și atingeți acțiunea Căutare automată etichete audio. Evermusic scanează numele fișierelor și actualizează automat tagurile ID3 cu metadate corectate.
 {{% /ls-details %}}
 
 {{% ls-details title="Ce servicii cloud suportă Evermusic?" closed="true" %}}

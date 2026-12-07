@@ -36,16 +36,16 @@ Dit dekt vrijwel elk modern lossy en lossless formaat dat je in een persoonlijke
 
 ## Afspeelbediening
 
-Onderaan het spelerscherm zie je knoppen voor Afspelen, Pauzeren, Volgende Track en Vorige Track. Er zijn ook optionele knoppen zoals Volgende 30 sec en Vorige 30 sec die je kunt inschakelen in de app-instellingen (handig voor luisterboeken). Je kunt snel vooruit- of terugspoelen door de knoppen Volgende / Vorige ingedrukt te houden. Om naar een specifiek deel van een track te springen, sleep de afspeelschuifregelaar.
+Onderaan het spelerscherm zie je knoppen voor Afspelen, Pauzeren, Volgende Track en Vorige Track. Er zijn ook optionele knoppen zoals Vooruit springen en Achteruit springen die je kunt inschakelen in de app-instellingen (handig voor luisterboeken). Je kunt snel vooruit- of terugspoelen door de knoppen Volgende / Vorige ingedrukt te houden. Om naar een specifiek deel van een track te springen, sleep de afspeelschuifregelaar.
 
 ## Herhalen en Shufflen
 
 Tik op de herhaalknop om door herhaalmodi te bladeren:
 
-- **Alles herhalen** — herhaalt alle tracks in je wachtrij.
-- **Één herhalen** — herhaalt alleen de huidige track.
-- **Herhalen stoppen** — pauzeert wanneer de huidige track eindigt.
-- **Niet herhalen** — speelt de wachtrij eenmalig af zonder te herhalen.
+- **Herhalen: Alle** — herhaalt alle tracks in je wachtrij.
+- **Herhalen: Eén** — herhaalt alleen de huidige track.
+- **Herhalen: Stoppen** — pauzeert wanneer de huidige track eindigt.
+- **Herhalen: Gedeactiveerd** — speelt de wachtrij eenmalig af zonder te herhalen.
 
 Gebruik de knop **Shufflen** om de volgorde van tracks in de wachtrij te willekeurig te maken.
 
@@ -63,7 +63,7 @@ Voor AirPlay, zoek de knop **AirPlay** onderaan de speler. Tik erop en selecteer
 
 ## Audio-equalizer
 
-Flacbox bevat een **10-bands equalizer** met iPod-stijl presets. Tik op Equalizer in de volumeweergave en schakel hem in de rechterbovenhoek in. Je kunt presets gebruiken zoals Akoestisch en Basversterker, of elke frequentieband aanpassen met schuifregelaars. Maak je eigen presets, sla ze op onder elke naam en verhoog het totale volume met de preamplifier. We hebben meer gedetailleerde instructies over het gebruik van de equalizer [hier](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox bevat een **10-bands equalizer** met iPod-stijl presets. Tik op Audio-equalizer in de volumeweergave en schakel hem in de rechterbovenhoek in. Je kunt presets gebruiken zoals Acoustic en Bass Booster, of elke frequentieband aanpassen met schuifregelaars. Maak je eigen presets, sla ze op onder elke naam en verhoog het totale volume met de Voorversterker. We hebben meer gedetailleerde instructies over het gebruik van de equalizer [hier](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Audiospeler Equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -74,8 +74,8 @@ Flacbox bevat een **10-bands equalizer** met iPod-stijl presets. Tik op Equalize
 Voor sommige spelerstijlen is er een speciale werkbalk bovenaan de volledig scherm speler. Deze werkbalk bevat drie handige knoppen:
 
 - **Zoeken** — zoek snel een specifieke track in je spelerwachtrij.
-- **Afspeelsnelheidsbeheer** — pas de afspeelsnelheid aan van 0,02× tot 3,00×. Perfect voor luisterboeken, podcasts en lezingen. Tik op Normaal om terug te keren naar de standaardsnelheid.
-- **Audiobladwijzers** — maak meerdere bladwijzers per track. We hebben volledige instructies over het gebruik van bladwijzers [hier](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Snelheid** — pas de afspeelsnelheid aan van 0,02× tot 3,00×. Perfect voor luisterboeken, podcasts en lezingen. Tik op Normaal om terug te keren naar de standaardsnelheid.
+- **Bladwijzers** — maak meerdere bladwijzers per track. We hebben volledige instructies over het gebruik van bladwijzers [hier](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Spelerwachtrij
 
@@ -92,8 +92,8 @@ Om trackopmerkingen en ingesloten songteksten, evenals LRC-bestanden te bekijken
 1. Open **Instellingen**.
 2. Ga naar **Audiospeler**.
 3. Selecteer **Personalisatie**.
-4. Tik op **Knoppen op het hoofdscherm**.
-5. Schakel **Opmerkingen** in.
+4. Tik op **Acties op het hoofdscherm**.
+5. Schakel **Songteksten** in.
 
 Tik daarna meerdere keren op de spelerwachtrijknop onderaan het scherm om te schakelen van de artwork / wachtrijweergave naar de opmerkingweergave. Scroll op het scherm Opmerkingen naar rechts om te schakelen tussen **Opmerkingen**, **Ingesloten songteksten** en het **LRC-bestand**. Volledige instructies zijn beschikbaar [hier](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -108,15 +108,15 @@ Elk nummer in de audiospelerwachtrij heeft een menu met meer acties, toegankelij
 - **Volgende afspelen** — voegt het nummer toe aan de top van de spelerwachtrij.
 - **Toevoegen aan afspeellijst** — voegt het nummer toe aan een afspeellijst, met de optie om een nieuwe te maken.
 - **Toevoegen aan favorieten** — markeert het nummer als favoriet voor snelle toegang.
-- **Downloaden** — slaat het nummer op in lokale bestanden, verschijnt in het tabblad **Lokale bestanden** en de sectie **Offline muziek**.
+- **Downloaden** — slaat het nummer op in lokale bestanden, verschijnt in het tabblad **Lokale bestanden** en de sectie **Bestanden in deze applicatie**.
 - **Audiotags bewerken** — opent de ingebouwde audiotags-editor om ontbrekende metadata te corrigeren, waardoor het nummer in je opslag wordt gewijzigd.
-- **Tonen in map** — onthult de map waar het audiobestand is opgeslagen.
+- **Weergeven in map** — onthult de map waar het audiobestand is opgeslagen.
 - **Tonen in Finder** — voor bestanden geïmporteerd van je Mac, onthult dit de map waar het audiobestand zich op je Mac bevindt.
 - **Openen in** — exporteert het audiobestand naar een andere app.
 - **Verwijderen uit wachtrij** — verwijdert het geselecteerde nummer uit de audiospelerwachtrij.
-- **Verwijderen uit cloudservice** — verwijdert het nummer uit zowel de muziekbibliotheek als de cloudopslag. **Deze actie is onomkeerbaar.**
+- **Verwijderen uit cloudopslag** — verwijdert het nummer uit zowel de muziekbibliotheek als de cloudopslag. **Deze actie is onomkeerbaar.**
 - **Verwijderen uit lokale bestanden** — verwijdert het nummer uit zowel de muziekbibliotheek als de lokale opslag. **Deze actie is onomkeerbaar.**
-- **Verwijderen uit muziekbibliotheek** — verwijdert het nummer uit je muziekbibliotheek, terwijl het bestand in opslag bewaard blijft.
+- **Verwijderen uit bibliotheek** — verwijdert het nummer uit je muziekbibliotheek, terwijl het bestand in opslag bewaard blijft.
 
 Dezelfde opties zijn beschikbaar voor het nu-spelende item in de audiospelerwachtrij, die je kunt openen door op het pictogram **Meer acties** bij de tracktitel te tikken.
 
@@ -128,12 +128,12 @@ Dezelfde opties zijn beschikbaar voor het nu-spelende item in de audiospelerwach
 
 Tik op de knop **Meer acties** "..." links van de momenteel spelende nummertitel om aanvullende acties te zien.
 
-- **Afspelen hervatten** — hervat vanaf waar je gebleven was, inclusief wachtrij en mediapositie. Bijzonder handig voor luisterboeken. Geactiveerd in de app-instellingen.
+- **Afspelen voortzetten** — hervat vanaf waar je gebleven was, inclusief wachtrij en mediapositie. Bijzonder handig voor luisterboeken. Geactiveerd in de app-instellingen.
 - **Zoeken** — zoek snel een specifieke track in je audiospelerwachtrij.
 - **Bladwijzers** — bekijk je lijst met gemaakte audiobladwijzers.
-- **Opmerkingen** — bekijk trackopmerkingen en ingesloten songteksten, evenals LRC-bestanden. Volledige instructies [hier](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Songteksten** — bekijk trackopmerkingen en ingesloten songteksten, evenals LRC-bestanden. Volledige instructies [hier](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Snelheid** — pas de afspeelsnelheid naar wens aan.
-- **Recenties** — open een lijst met recent gespeelde nummers.
+- **Recent** — open een lijst met recent gespeelde nummers.
 - **Favorieten** — bekijk je collectie favoriete nummers.
 - **Audio-equalizer** — activeer de audio-equalizer.
 - **Slaaptimer** — stel een timer in om het afspelen te stoppen na een opgegeven interval. Geweldig voor die momenten waarop je in slaap wilt vallen bij je muziek.
@@ -164,13 +164,13 @@ Het bewerken van bladwijzers voor de huidige track is eenvoudig: tik op Bewerken
   {{< ls-card title="" subtitle="Flacbox Audiobladwijzers Scherm" image="/docs/guide/flacbox/img/audio-bookmarks.webp" >}}
 {{< /cards >}}
 
-## Recenties en Favorieten
+## Recent en Favorieten
 
-Tik op het spelerscherm op de drie puntjes om Recenties en Favorieten te openen. In beide secties kun je zoeken naar nummers, alles afspelen, alles shufflen, de lijst exporteren en de lijst wissen. We hebben gedetailleerde instructies over het exporteren van nummerlijsten [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Tik op het spelerscherm op de drie puntjes om Recent en Favorieten te openen. In beide secties kun je zoeken naar nummers, alles afspelen, alles shufflen, de lijst exporteren en de lijst wissen. We hebben gedetailleerde instructies over het exporteren van nummerlijsten [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Apple CarPlay (iPhone)
 
-Verbind je iPhone met je auto via USB of draadloze Apple CarPlay en Flacbox verschijnt op je CarPlay-beginscherm, klaar om muziek veilig af te spelen tijdens het rijden. De CarPlay-interface bevat speciale tabbladen voor Bibliotheek, Verbindingen, Lokale bestanden en Instellingen, met afspeelbediening, shufflen, herhalen, wachtrijbeheer en de audio-equalizer allemaal beschikbaar zonder je telefoon op te pakken. Pas de CarPlay-ervaring verder aan in Instellingen → CarPlay — sorteeropties, paginering, kleurverloop van menu-iconen, of afbeeldingen worden geladen en een optie om afspelen automatisch te pauzeren wanneer CarPlay verbinding maakt.
+Verbind je iPhone met je auto via USB of draadloze Apple CarPlay en Flacbox verschijnt op je CarPlay-beginscherm, klaar om muziek veilig af te spelen tijdens het rijden. De CarPlay-interface bevat speciale tabbladen voor Bibliotheek, Verbindingen, Lokale bestanden en Instellingen, met afspeelbediening, shufflen, herhalen, wachtrijbeheer en de audio-equalizer allemaal beschikbaar zonder je telefoon op te pakken. Pas de CarPlay-ervaring verder aan in Instellingen → CarPlay — sorteeropties, paginering, kleurenschema, of afbeeldingen worden geladen en een optie om afspelen automatisch te pauzeren wanneer CarPlay verbinding maakt.
 
 [Lees de volledige CarPlay-gids](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox ondersteunt iOS Beginscherm- en Vergrendelschermwidgets zodat je het afs
 
 ## Minispelervenster (Mac Exclusief)
 
-Mac-gebruikers kunnen een compacte, altijd-bovenop minispeler gebruiken. Beweeg je cursor naar de rechteronderrand van het Flacbox-venster, verklein het naar zijn kleinste formaat en tik op de samenvouwknop. Houd het bovenop elk ander venster door Venster → Venster altijd bovenop tonen te selecteren in de menubalk — perfect om muziekbediening zichtbaar te houden terwijl je in een andere app werkt.
+Mac-gebruikers kunnen een compacte, altijd-bovenop minispeler gebruiken. Beweeg je cursor naar de rechteronderrand van het Flacbox-venster, verklein het naar zijn kleinste formaat en tik op de samenvouwknop. Houd het bovenop elk ander venster door Venster → Vensters altijd bovenaan tonen te selecteren in de menubalk — perfect om muziekbediening zichtbaar te houden terwijl je in een andere app werkt.
 
 ## Sneltoetsen (Mac Exclusief)
 
@@ -198,40 +198,41 @@ Om toegang te krijgen tot instellingen, tik op de knop Meer op het spelerscherm 
 
 Deze instellingen omvatten de fundamentele aspecten van de audiospeler, inclusief de afspeelwachtrij, audio-uitvoer en het opslaan van de spelerstatus.
 
-- **Herhaalmodus** — kies hoe de audiospeler zich gedraagt wanneer een track eindigt:
-  - **Alles herhalen** — herhaalt alle tracks in je wachtrij.
-  - **Één herhalen** — herhaalt alleen de huidige track.
-  - **Herhalen stoppen** — pauzeert het afspelen wanneer de huidige track eindigt.
-  - **Niet herhalen** — laat je wachtrij doorspelen zonder te herhalen.
-- **Shufflemodus** — maak de volgorde van tracks in je wachtrij willekeurig. Je kunt het **Shuffle uit** of **Shuffle aan** zetten.
-- **Audiocodec** — kies de audio-engine voor afspelen:
-  - **Systeemcodec + FFmpeg** — geeft prioriteit aan de systeemcodec waar mogelijk, waardoor compatibiliteit en stabiliteit worden verbeterd. Toonhoogtecorrectie en aanpassingen van de audio-uitvoer samplerate kunnen beperkt zijn in deze modus.
-  - **FFmpeg** — dwingt de FFmpeg-codec voor alle audiobestanden, waardoor je toonhoogtecorrectie en de audio-uitvoer samplerate kunt aanpassen.
-- **Audio-uitvoer samplerate** — pas de audio-uitvoer samplerate aan om de geluidskwaliteit te optimaliseren, vooral nuttig met een externe DAC. Beschikbare waarden: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** en **96 kHz**.
-- **Aantal kanalen audio-uitvoer** — voor multichannel-audiosystemen met een externe DAC, specificeer het aantal kanalen: **Mono, Stereo, Midden / Links / Rechts, Midden / Links / Rechts / Surround, ITU BS.775-1, 5.1 Surround** en **SDDS**.
+- **Herhalen** — kies hoe de audiospeler zich gedraagt wanneer een track eindigt:
+  - **Alle** — herhaalt alle tracks in je wachtrij.
+  - **Eén** — herhaalt alleen de huidige track.
+  - **Stoppen** — pauzeert het afspelen wanneer de huidige track eindigt.
+  - **Gedeactiveerd** — laat je wachtrij doorspelen zonder te herhalen.
+- **Shuffle** — maak de volgorde van tracks in je wachtrij willekeurig. Zet de schakelaar aan (**Geactiveerd**) of uit (**Gedeactiveerd**).
+- **Afspeelengine** — kies de audio-engine voor afspelen:
+  - **Standaard** — gebruikt de ingebouwde systeemdecoder (AVPlayer) met hardwareversnelling en een lager batterijverbruik. Toonhoogtecorrectie en aanpassingen van de samplefrequentie van audio-uitvoer zijn met deze engine niet beschikbaar.
+  - **Universeel** — gebruikt FFmpeg om een breed scala aan mediaformaten te ondersteunen, waardoor je toonhoogtecorrectie en de samplefrequentie van audio-uitvoer kunt aanpassen.
+  - **Geluidseffecten** — gebruikt de BASS™-engine en voegt audio-effecten, digitale signaalverwerking, toonhoogtecorrectie en geavanceerde afspeelinstellingen toe.
+- **Samplefrequentie van audio-uitvoer** — pas de samplefrequentie van audio-uitvoer aan om de geluidskwaliteit te optimaliseren, vooral nuttig met een externe DAC. Beschikbare waarden: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** en **384 kHz**.
+- **Aantal audio-uitgangskanalen** — voor multichannel-audiosystemen met een externe DAC, specificeer het aantal kanalen: **Mono, Stereo, Midden / Links / Rechts, Midden / Links / Rechts / Surround, ITU BS.775-1, 5.1 Surround** en **SDDS**.
 - **Voorkeurs IO-bufferduur audio-uitvoer** — configureer de invoer / uitvoer bufferduur voor audio-afspelen. Een typische waarde voor het minimaliseren van latentie bij het afspelen van hoge-resolutie audio is ongeveer **5 milliseconden (0,005 seconden)**. De acceptabele buffergrootte hangt af van je hardware- en softwareomgeving, dus test verschillende duurlengtes op je doelapparaat en kies die het beste evenwicht houdt tussen lage latentie en storingsvrij afspelen.
 - **Audio-uitvoermodus (alleen iOS)** — configureer gemengde audio-uitvoermodus zodat audio van Flacbox mengt met andere applicaties. Gedetailleerde instructies zijn [hier](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Afspeelpositie opslaan** — zorgt ervoor dat de applicatie de afspeelpositie voor nummers in je muziekbibliotheek opslaat en herstelt.
-- **Audiospelerstatus opslaan** — bewaart de status van je audiospeler voordat je de app sluit. Om het afspelen te hervatten, tik op **Afspelen hervatten** bovenaan een willekeurige map, album, artiest of genre wanneer je de app heropent. Je kunt het afspelen ook herstellen voor afzonderlijke bestanden door op de specifieke track te tikken.
+- **Afspeelwachtrij opslaan** — slaat je afspeelwachtrij op voordat je de app sluit. Om het afspelen te hervatten, tik op **Afspelen voortzetten** bovenaan een willekeurige map, album, artiest of genre wanneer je de app heropent. Je kunt het afspelen ook herstellen voor afzonderlijke bestanden door op de specifieke track te tikken.
 
-Zodra je zowel **Afspeelpositie opslaan** als **Audiospelerstatus opslaan** hebt ingeschakeld, open je een willekeurige map, album, artiest of genre en zie je een knop **Afspelen hervatten** bovenaan het scherm samen met de laatste opgeslagen track en positie. Tik erop om precies te hervatten waar je gebleven was.
+Zodra je zowel **Afspeelpositie opslaan** als **Afspeelwachtrij opslaan** hebt ingeschakeld, open je een willekeurige map, album, artiest of genre en zie je een knop **Afspelen voortzetten** bovenaan het scherm samen met de laatste opgeslagen track en positie. Tik erop om precies te hervatten waar je gebleven was.
 
 ### Personalisatie
 
 Personalisatie stelt je in staat de look van het audiospelerscherm aan te passen, de beschikbare bedieningen op het hoofdscherm, vergrendelscherm en statusbalk te wijzigen, en overslaatijdbedieningen te configureren.
 
-- **Audiospelerschermstijl** — configureer de positionering van elementen op het audiospelerscherm.
+- **Stijl van audiospelerscherm** — configureer de positionering van elementen op het audiospelerscherm.
 - **Scrollstijl albumhoezen** — configureer de gewenste scrollstijl voor albumhoezen.
 - **Aanvullende elementen** — schakel extra elementen in op het audiospelerscherm. **Audio-indelingsinformatie** toont de audio-informatie van de huidige track boven het artwork; **Audio-volumeschuifregelaar** toont de audio-uitvoerschuifregelaar onder de afspeelbediening.
-- **Acties op het hoofdscherm** — configureer welke knoppen standaard zichtbaar zijn op het hoofdscherm van de audiospeler: **Herhaal- en Shufflemodus, Volgend en Vorig nummer, Overslaatijd, Slaaptimer, Google Chromecast, AirPlay en Bluetooth, Audio-equalizer, Zoeken, Bladwijzers, Snelheid, Bladwijzer toevoegen, Toevoegen aan favorieten, Opmerkingen** en meer.
-- **Afspeelbedieningen op het vergrendelscherm** — kies welke bedieningen op het vergrendelscherm verschijnen. Mogelijke waarden: **Overslaatijd, Bladwijzer toevoegen, Toevoegen aan favorieten**.
-- **Overslaatijdknoppen** — kies het tijdsinterval voor de knoppen **Overslaatijd**.
+- **Acties op het hoofdscherm** — configureer welke knoppen standaard zichtbaar zijn op het hoofdscherm van de audiospeler: **Herhaal- en Shufflemodus, Volgend nummer, Vorig nummer, Achteruit springen, Vooruit springen, Slaaptimer, Google Chromecast, AirPlay en Bluetooth, Audio-equalizer, Zoeken, Bladwijzers, Songteksten, Snelheid, Bladwijzer toevoegen, Toevoegen aan favorieten** en meer.
+- **Afspeelbediening op het vergrendelscherm** — kies welke bedieningen op het vergrendelscherm verschijnen. Mogelijke waarden: **Achteruit springen, Vooruit springen, Bladwijzer toevoegen, Toevoegen aan favorieten**.
+- **Vooruit springen** / **Achteruit springen** — kies het tijdsinterval voor elke springknop.
 
 ### Bestanden Laden
 
-Tijdens het laden van bestanden kun je het netwerktype wijzigen dat wordt gebruikt om nummers te laden. Beschikbare opties: **Wi-Fi**, **Wi-Fi & Mobiele data**.
+Tijdens het laden van bestanden kun je het netwerktype wijzigen dat wordt gebruikt om nummers te laden. Beschikbare opties: **Wi-Fi**, **Wi-Fi en mobiele data**.
 
-- **Voorlaadtijd** — stel het bufferingstijdsinterval in. Verhoog dit als je een slechte netwerkverbinding hebt.
+- **Tijd voor vooraf laden** — stel het bufferingstijdsinterval in. Verhoog dit als je een slechte netwerkverbinding hebt.
 - **Directe URL gebruiken** — wanneer ingeschakeld, wordt een directe URL gebruikt om het nummer te laden als de server dit ondersteunt. Dit kan het laden van nummers versnellen maar kan de afspeelstabiliteit beïnvloeden.
 
 ### Audio-equalizer
@@ -248,7 +249,7 @@ Pas de afspeelsnelheid van de audiospeler aan van **0,02× tot 3,00×**. Tik op 
 
 ### Toonhoogtecorrectie
 
-Wijzig toonhoogtecorrectie-instellingen met behulp van de vooraf gedefinieerde waarden. Je kunt ook schakelen tussen vooraf gedefinieerde waarden en precieze modus door op de knop in de rechterbovenhoek te tikken. Toonhoogtecorrectie is beschikbaar in het FFmpeg-codecpad, met een bereik van **-1000 tot +1000**.
+Wijzig toonhoogtecorrectie-instellingen met behulp van de vooraf gedefinieerde waarden. Je kunt ook schakelen tussen vooraf gedefinieerde waarden en precieze modus door op de knop in de rechterbovenhoek te tikken. Toonhoogtecorrectie is beschikbaar met de afspeelengines **Universeel** en **Geluidseffecten**, met een bereik van **-1000 tot +1000**.
 
 ### Afspeelcache
 

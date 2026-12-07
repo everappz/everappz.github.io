@@ -20,12 +20,12 @@ Tässä näytössä voit yhdistää eri lähteitä, jotka sisältävät ääniti
 
 ## Pikakäyttö
 
-Yhteydet-näytön yläosassa löydät **Pikakäyttö**-luettelon. Mikä tahansa pilvipalvelukansio, jonka lisäät suosikkeihin — vaikka se olisi useita tasoja syvällä — näkyy täällä, jotta voit siirtyä siihen ilman, että sinun täytyy joka kerta selata ylätasoja.
+Tiedostot-välilehden yläosassa löydät **Nopea pääsy** -luettelon. Mikä tahansa pilvipalvelukansio, jonka lisäät suosikkeihin — vaikka se olisi useita tasoja syvällä — näkyy täällä, jotta voit siirtyä siihen ilman, että sinun täytyy joka kerta selata ylätasoja.
 
 ## Yhdistäminen pilvipalveluun
 
-- Avaa «Yhteydet»-välilehti
-- Valitse «Yhdistä pilvipalveluun» valikosta
+- Avaa «Tiedostot»-välilehti (iPadissa ja Macissa käytä sivupalkin Yhteydet-osiota)
+- Valitse «Yhdistä pilvitallennus» valikosta
 - Valitse pilvipalvelu luettelosta
 - Syötä kirjautumistietosi ja napauta «Valmis».
 
@@ -42,7 +42,7 @@ Käytämme vain virallisia SDK:ita ja suojattuja yhteyksiä vuorovaikutukseen yh
 
 Kun syötät käyttäjätunnuksesi ja salasanasi, sovellus näyttää sinulle pilvipalvelun tarjoajan virallisen valtuutussivun, ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Pilvipalvelun tarjoaja lähettää autentikointitokenin sovellukselle onnistuneen valtuutuksen jälkeen, ja tätä tokenia käytetään API-kutsuihin.
 
-Autentikointitoken on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikutuksen pilvipalvelun kanssa. Autentikointitoken tallennetaan laitteellesi turvalliseen järjestelmäsäilöön nimeltä Keychain. Voit ladata tiedostoja yhdistetystä pilvipalvelusta laitteellesi, ja ne sijoitetaan sovelluksen «Documents»-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.
+Autentikointitoken on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten vuorovaikutuksen pilvipalvelun kanssa. Autentikointitoken tallennetaan laitteellesi turvalliseen järjestelmäsäilöön nimeltä Keychain. Voit ladata tiedostoja yhdistetystä pilvipalvelusta laitteellesi, ja ne sijoitetaan sovelluksen «Asiakirjat»-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.
 
 Sovellus ei jaa yhdistetyn pilvipalvelutilisi tietoja. Voit peruuttaa pääsyn pilvipalvelutiliisi milloin tahansa avaamalla tilin asetussivun verkkoselaimessasi.
 
@@ -58,7 +58,7 @@ Voit myös katkaista yhdistetyt pilvipalvelutilit sovelluksessa, jolloin autenti
 - Napauta «...»-painiketta: Palvelun otsikon vieressä näet «...»-painikkeen. Napauta sitä lisävaihtoehtojen käyttämiseksi.
   - **Nimeä uudelleen**: Jos haluat muuttaa pilvipalvelun nimeä luettelossasi, valitse «Nimeä uudelleen».
   - **Asetukset**: Muokataksesi pilvipalvelun konfiguraatiota tai autentikointitietoja, valitse «Asetukset». Joskus saatat joutua valtuuttamaan yhdistetyn pilvipalvelun uudelleen, jos valtuutustoken on vanhentunut.
-  - **Irrottaa**: Jos haluat katkaista yhteyden sovelluksen ja pilvipalvelun välillä kokonaan, valitse «Irrottaa». Tiedäthän, että tämän vaihtoehdon valitseminen poistaa kaikki tähän pilvipalveluun liittyvät kappaleet sovelluksesi musiikkikirjastosta, mutta ne pysyvät palvelimella.
+  - **Katkaise yhteys**: Jos haluat katkaista yhteyden sovelluksen ja pilvipalvelun välillä kokonaan, valitse «Katkaise yhteys». Tiedäthän, että tämän vaihtoehdon valitseminen poistaa kaikki tähän pilvipalveluun liittyvät kappaleet sovelluksesi musiikkikirjastosta, mutta ne pysyvät palvelimella.
 
 ## Yhdistäminen tietokoneeseen tai NAS-laitteeseen
 
@@ -66,13 +66,13 @@ Voit myös yhdistää tietokoneesi, henkilökohtaisen NAS-laitteen tai muita ver
 
 ## Yhdistäminen tietokoneeseen SMB:n kautta
 
-- Napauta «Yhdistä pilvipalveluun» → SMB.
+- Napauta «Yhdistä pilvitallennus» → SMB.
 - Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään käyttämällä muotoa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi
-- Valitse protokollaversio: Auto, SMB1, SMB2
+- Valitse protokollaversio: Automaattinen versio, SMB1, SMB2
 - Syötä käyttäjätunnus ja salasana (tarvittaessa)
 - Napauta «Valmis».
 
-Jos yhteys onnistuu, näet yhdistetyn tallennustilan «Pilvipalvelu»-osiossa.
+Jos yhteys onnistuu, näet yhdistetyn tallennustilan «Pilvitallennus»-osiossa.
 Täydellinen opas Mac- tai PC-tietokoneesi yhdistämiseen SMB:n kautta on saatavilla [täällä](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Yhdistäminen NAS-laitteeseen WebDAV:n kautta
@@ -86,7 +86,7 @@ Täydellinen opas NAS-laitteen yhdistämiseen WebDAV-protokollan avulla on saata
 Tässä osiossa näytetään kaikki lähiverkossasi olevat laitteet, joihin voit muodostaa yhteyden sovelluksen kautta.
 Luo yhteys laitteeseen seuraamalla näitä vaiheita:
 
-- Avaa sovellus ja siirry «Saatavilla olevat laitteet» -osioon.
+- Avaa sovellus, siirry «Tiedostot»-välilehdelle ja napauta «Saatavilla olevat laitteet» «Paikallinen verkko» -osiossa.
 - Napauta laitetta, johon haluat muodostaa yhteyden, luettelosta.
 - Syötä tarvittaessa kirjautumistietosi yhteyden muodostamiseksi.
 
@@ -98,8 +98,8 @@ Tässä on vaiheittainen opas Wi-Fi Driven käyttöön.
 
 ## Wi-Fi Driven käyttöönotto
 
-- Avaa sovellus ja siirry «Yhteydet»-välilehdelle.
-- Valitse «Yhdistä Wi-Fi:n kautta» siirtyäksesi Wi-Fi Driven päänäyttöön.
+- Avaa sovellus ja siirry «Tiedostot»-välilehdelle.
+- Valitse «Yhdistä Wi-Fillä» «Tietokone»-osiossa (tai napauta Wi-Fi-painiketta vasemmassa yläkulmassa) siirtyäksesi Wi-Fi Driven päänäyttöön.
 - Napauta «Käynnistä Wi-Fi Drive» aktivoidaksesi Wi-Fi Driven.
 
 ## Wi-Fi Driven käyttäminen tietokoneelta
@@ -126,11 +126,11 @@ Yksityiskohtaiset ohjeet iTunes File Sharing -ominaisuuden käyttöön ovat saat
 
 ## USB-muistikortin yhdistäminen
 
-Jos sinulla on SD-kortti tai USB-tikku, voit yhdistää sen Lightning- tai USB-C-kortinlukijalla iPhonessa/iPadissa tai liittää sen suoraan Maciin. Sovellus tukee tällä hetkellä Applen sertifioimia kortinlukijoita. Meillä on yksityiskohtaiset ohjeet USB-muistikortin yhdistämisestä iPhoneen tai iPadiin ja siinä olevien tiedostojen hallinnoimisesta, saatavilla [täällä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Yhdistetyt asemat näkyvät Yhteydet-näytön **Liitetyt lisävarusteet** -osiossa.
+Jos sinulla on SD-kortti tai USB-tikku, voit yhdistää sen Lightning- tai USB-C-kortinlukijalla iPhonessa/iPadissa tai liittää sen suoraan Maciin. Sovellus tukee tällä hetkellä Applen sertifioimia kortinlukijoita. Meillä on yksityiskohtaiset ohjeet USB-muistikortin yhdistämisestä iPhoneen tai iPadiin ja siinä olevien tiedostojen hallinnoimisesta, saatavilla [täällä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Avaa aseman sisältö valitsemalla «Avaa tiedostot...», «Avaa kansiot...» tai «Yhdistä kansio» Tiedostot-välilehden **Tiedostot tässä iPhone/iPad/Mac-laitteessa** -osiossa.
 
 ## Tiedostonhallinta
 
-Kun olet yhdistänyt pilvipalvelun, napauta sen kuvaketta nähdäksesi kaikki saatavilla olevat tiedostot ja kansiot. Voit käyttää sisäänrakennettua tiedostonhallintaa näiden tiedostojen käsittelyyn — lataamiseen, uudelleennimeämiseen, siirtämiseen ja muuhun. Kun aloitat lataamisen, tiedosto näkyy siirtojonossa. Nähdäksesi siirtojonon, siirry «Paikalliset tiedostot» -välilehdelle ja napauta pyöriviä nuolia vasemmassa yläkulmassa. Kaikki ladatut tiedostot ja kansiot ovat saatavilla «Paikalliset tiedostot» -osiossa.
+Kun olet yhdistänyt pilvipalvelun, napauta sen kuvaketta nähdäksesi kaikki saatavilla olevat tiedostot ja kansiot. Voit käyttää sisäänrakennettua tiedostonhallintaa näiden tiedostojen käsittelyyn — lataamiseen, uudelleennimeämiseen, siirtämiseen ja muuhun. Kun aloitat lataamisen, tiedosto näkyy siirtojonossa. Nähdäksesi siirtojonon, siirry kohtaan «Asetukset» → «Tiedostonhallinta» → «Tiedostonsiirtotehtävät» tai napauta «Tiedostosiirrot»-painiketta, joka näkyy navigointipalkissa siirtojen ollessa käynnissä. Kaikki ladatut tiedostot ja kansiot ovat saatavilla «Tiedostot»-välilehden «Tämän sovelluksen tiedostot» -osiossa.
 
 ## Ylätyökalupalkki
 
@@ -143,7 +143,7 @@ Ylätyökalupalkki, joka sijaitsee kätevästi navigointipalkin alla, tarjoaa us
 Kun avaat kansion sovelluksessa, löydät käytännöllisen joukon toimintoja napauttamalla «...»-painiketta näytön oikeassa yläkulmassa.
 Tässä on erittely näistä toiminnoista:
 
-- **Valita**: Aktivoi tiedoston valinta -tila. Tämä tila mahdollistaa yhden tai useamman tiedoston valitsemisen kansiosta, mikä helpottaa toimintojen suorittamista valituille kohteille.
+- **Valitse**: Aktivoi tiedoston valinta -tila. Tämä tila mahdollistaa yhden tai useamman tiedoston valitsemisen kansiosta, mikä helpottaa toimintojen suorittamista valituille kohteille.
 - **Uusi kansio**: Luo uusi kansio nykyiseen kansioon. Tämä ominaisuus mahdollistaa tiedostojen järjestämisen ja kirjastosi rakenteen ylläpitämisen.
 - **Lataa tiedostoja**: Lähetä tiedostoja laitteeltasi online-kansioon. Tämä toiminto mahdollistaa tiedostojen siirtämisen pilveen tai palvelimelle, jolloin ne ovat käytettävissä mistä tahansa.
 - **Haku**: Etsi tiettyjä tiedostoja nykyisestä kansiosta. Tämä on erityisen hyödyllistä tiettyjen kohteiden nopeaan löytämiseen suuresta kokoelmasta.
@@ -158,7 +158,7 @@ Tässä on erittely näistä toiminnoista:
 
 Kun sinun täytyy hallita useita tiedostoja pilvipalvelussa tässä sovelluksessa, voit käyttää valinta-tilaa toimintojesi tehostamiseksi. Seuraa näitä vaiheita tehokkaaseen tiedostonhallintaan:
 
-- **Valinta-tilan aktivointi**: Avaa sovellus laitteellasi ja siirry pilvipalvelusi sisältävään osioon. Etsi oikeasta yläkulmasta «...» (kolme pistettä) -painike. Napauta sitä ja valitse «Valita»-valikkovaihtoehto aktivoidaksesi valinta-tilan.
+- **Valinta-tilan aktivointi**: Avaa sovellus laitteellasi ja siirry pilvipalvelusi sisältävään osioon. Etsi oikeasta yläkulmasta «...» (kolme pistettä) -painike. Napauta sitä ja valitse «Valitse»-valikkovaihtoehto aktivoidaksesi valinta-tilan.
 - **Tiedostojen valitseminen**: Huomaat valintaruutujen ilmestyvän jokaisen luetellun tiedoston tai kansion viereen. Valitse yksi tai useampi tiedosto tai kansio napauttamalla niiden vieressä olevia valintaruutuja.
 - **Erilaisten toimintojen suorittaminen**: Kun olet valinnut tiedostot tai kansiot, joita haluat hallita, sinulla on pääsy useisiin tarpeisiisi räätälöityihin toimintoihin:
 
@@ -171,13 +171,13 @@ Kun sinun täytyy hallita useita tiedostoja pilvipalvelussa tässä sovelluksess
 Tiedoston otsikon lähellä huomaat kolme pistettä «...» – tämä on toimintovalikko.
 Napauta sitä nähdäksesi luettelon saatavilla olevista toiminnoista:
 
-- **Muokata äänitunnisteita**: Valitsemalla tämän vaihtoehdon pääset sisäänrakennettuun tunnistemuokkaimeen, jonka avulla voit muokata valitun tiedoston äänitunnisteita. Tiedosto ladataan väliaikaisesti väliaikaiseen hakemistoon ja ladataan sitten takaisin tallennustilaan sen jälkeen, kun vahvistat muutokset.
+- **Muokkaa äänitunnisteita**: Valitsemalla tämän vaihtoehdon pääset sisäänrakennettuun tunnistemuokkaimeen, jonka avulla voit muokata valitun tiedoston äänitunnisteita. Tiedosto ladataan väliaikaisesti väliaikaiseen hakemistoon ja ladataan sitten takaisin tallennustilaan sen jälkeen, kun vahvistat muutokset.
 - **Lisää suosikkeihin**: Tämä toiminto lisää tiedoston suosittujen tiedostojesi luetteloon nopeaa ja kätevää käyttöä varten.
-- **Ladata**: Valitse tämä toiminto ladataksesi tiedoston tai kansion laitteellesi, jolloin se on käytettävissä offline-tilassa.
+- **Lataa**: Valitse tämä toiminto ladataksesi tiedoston tai kansion laitteellesi, jolloin se on käytettävissä offline-tilassa.
 - **Nimeä uudelleen**: Tämä vaihtoehto mahdollistaa tiedoston uudelleennimeämisen suoraan etätallennustilassa, mikä mahdollistaa mukautetun tiedostonimeämisen.
 - **Siirrä**: Valitse tämä toiminto siirtääksesi tiedoston eri kansioon pilvipalvelussasi, mikä auttaa järjestyneen tiedostorakenteen ylläpitämisessä.
 - **Avaa sovelluksessa**: Käytä tätä toimintoa viedäksesi tiedoston toiseen yhteensopivaan sovellukseen. Tiedosto ladataan laitteellesi ja sitten näkyviin ilmestyy Jaa-valintaikkuna lisäjakamista tai vuorovaikutusta varten.
-- **Poistaa**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa tiedoston pysyvästi pilvipalvelustasi. **Tätä poistoa ei voi peruuttaa**.
+- **Poista**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa tiedoston pysyvästi pilvipalvelustasi. **Tätä poistoa ei voi peruuttaa**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag File Options" image="/docs/guide/evertag/img/cloud-storage-file-options.webp" >}}
@@ -190,10 +190,10 @@ Jos toimintoluettelo ylittää käytettävissä olevan näyttötilan, selaa vain
 Jokaiselle pilvipalvelusi kansiolle on saatavilla useita toimintoja. Päästäksesi näihin vaihtoehtoihin, napauta vain kansion otsikon vieressä olevaa «...»-kuvaketta. Jos et näe kaikkia toimintoja, selaa alaspäin paljastaaksesi lisää. Tässä ovat saatavilla olevat toiminnot:
 
 - **Lisää suosikkeihin**: Käytä tätä toimintoa lisätäksesi kansion suosittujen tiedostojesi luetteloon nopeaa ja kätevää käyttöä varten.
-- **Ladata**: Lataa kansion kaikki sisältö laitteellesi offline-käyttöä varten.
+- **Lataa**: Lataa kansion kaikki sisältö laitteellesi offline-käyttöä varten.
 - **Nimeä uudelleen**: Nimeä kansio uudelleen suoraan etätallennustilassa.
 - **Siirrä**: Siirrä kansio eri sijaintiin pilvipalvelussasi.
-- **Poistaa**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa kansion ja sen sisällön pysyvästi pilvipalvelustasi. **Tätä toimintoa ei voi peruuttaa**.
+- **Poista**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa kansion ja sen sisällön pysyvästi pilvipalvelustasi. **Tätä toimintoa ei voi peruuttaa**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Folder Options" image="/docs/guide/evertag/img/cloud-storage-folder-options.webp" >}}

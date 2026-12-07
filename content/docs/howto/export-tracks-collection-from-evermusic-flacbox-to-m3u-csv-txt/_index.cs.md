@@ -17,11 +17,11 @@ Export vašich nedávných, oblíbených, alb a seznamů skladeb z aplikace do e
 
 ## Výběr formátu
 
-Pro export nedávných otevřete sekci 'Hudební knihovna' a vyberte položku menu 'Nedávné'.
+Pro export nedávných otevřete sekci 'Knihovna' a vyberte položku menu 'Nedávné'.
 
 ![hudební knihovna](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Na další obrazovce klepněte na tlačítko 'Další akce' v pravém horním rohu a zvolte 'Exportovat seznam skladeb'.
+Na další obrazovce klepněte na tlačítko 'Další akce' v pravém horním rohu a zvolte 'Exportovat seznam'.
 
 ![export nedávných](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Například:
 
 ## Formát M3U
 
-Dále vás provedeme exportem vašeho seznamu skladeb do formátu M3U, který je de facto standardem pro soubory seznamů skladeb. Hlavní podmínkou úspěšného exportu seznamu skladeb je, že všechny soubory v seznamu musí být umístěny na stejném úložišti, ať už v cloudové službě jako Google Drive, v lokálních souborech nebo souborech na vašem zařízení. Pro zahájení procesu exportu otevřete jakýkoli seznam skladeb a klepněte na tlačítko 'Další akce' v pravém horním rohu, poté zvolte položku menu 'Exportovat seznam skladeb'.
+Dále vás provedeme exportem vašeho seznamu skladeb do formátu M3U, který je de facto standardem pro soubory seznamů skladeb. Hlavní podmínkou úspěšného exportu seznamu skladeb je, že všechny soubory v seznamu musí být umístěny na stejném úložišti, ať už v cloudové službě jako Google Drive, v lokálních souborech nebo souborech na vašem zařízení. Pro zahájení procesu exportu otevřete jakýkoli seznam skladeb a klepněte na tlačítko 'Další akce' v pravém horním rohu, poté zvolte položku menu 'Exportovat seznam'.
 
 ![obrazovka seznamu skladeb](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Na další obrazovce vyberte formát souboru 'M3U', kde se setkáte se dvěma možnostmi pro 'Typ umístění mediálního souboru':
+Na další obrazovce vyberte formát souboru 'M3U', kde se setkáte se dvěma možnostmi pro 'Formát cesty k multimediálnímu souboru':
 
 ![obrazovka výběru formátu exportního souboru](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Výstupní URL adresa mediálního souboru bude něco jako:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Po výběru 'Typu umístění mediálního souboru' klepněte na 'Exportovat'. Aplikace vás vyzve k výběru cílové složky pro export souboru M3U. Klepněte na 'Hotovo' pro potvrzení vašeho výběru.
+Po výběru možnosti 'Formát cesty k multimediálnímu souboru' klepněte na 'Exportovat'. Aplikace vás vyzve k výběru cílové složky pro export souboru M3U. Klepněte na 'Hotovo' pro potvrzení vašeho výběru.
 
 ![výběr složky](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Klepnutím na toto zobrazíte exportovaný soubor v aplikaci.
 
 ![exportovaný soubor m3u v seznamu souborů](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Pokud jste v předchozím kroku vybrali 'Relativní cesta' jako 'Typ umístění mediálního souboru', výstupní soubor bude v následujícím formátu:
+Pokud jste v předchozím kroku vybrali 'Relativní cesta' jako 'Formát cesty k multimediálnímu souboru', výstupní soubor bude v následujícím formátu:
 
 ```
 #EXTM3U

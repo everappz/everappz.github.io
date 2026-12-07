@@ -41,14 +41,14 @@ Questa guida completa ti accompagnerà nel processo di archiviazione (ZIP) di pl
 
 ### 2. Monitorare l'avanzamento dell'archiviazione
 
-- Apri la sezione **File locali** e vai a **Trasferimenti file** per monitorare l'avanzamento del download dei file della playlist.
+- Apri la sezione **File locali** e vai a **Trasferimenti di file** per monitorare l'avanzamento del download dei file della playlist.
 
 ![Immagine](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
 - Una volta completata l'archiviazione, apparirà un **Avviso informativo**.  
   Puoi:
   - Chiudere l'avviso.
-  - Selezionare **Mostra file** per localizzare l'archivio nell'app.
+  - Selezionare **Mostrare file** per localizzare l'archivio nell'app.
 
 ![Immagine](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -79,7 +79,7 @@ Toccando il file M3U generato, puoi visualizzare tutti i brani della playlist in
 2. Apri l'app sul nuovo dispositivo e localizza l'archivio nella directory locale.
 3. Tocca l'archivio per estrarne il contenuto.
 4. Naviga alla sezione **Playlist**:
-   - Tocca **Altre azioni** e seleziona **Importa playlist da file**.
+   - Tocca **Altre azioni** e seleziona **Importare playlist**.
 
 ![Immagine](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

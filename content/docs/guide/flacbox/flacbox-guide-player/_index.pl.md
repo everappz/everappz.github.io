@@ -36,18 +36,18 @@ Obejmuje to niemal każdy nowoczesny stratny i bezstratny format, jaki możesz m
 
 ## Elementy Sterowania Odtwarzaniem
 
-Na dole ekranu odtwarzacza znajdziesz przyciski Odtwórz, Pauza, Następny utwór i Poprzedni utwór. Dostępne są również opcjonalne przyciski Następne 30 sek. i Poprzednie 30 sek., które możesz włączyć w ustawieniach aplikacji (przydatne do audiobooków). Możesz przewijać do przodu lub do tyłu, przytrzymując przyciski Następny / Poprzedni. Aby przejść do określonej części utworu, przeciągnij suwak odtwarzania.
+Na dole ekranu odtwarzacza znajdziesz przyciski Odtwórz, Pauza, Następny utwór i Poprzedni utwór. Dostępne są również opcjonalne przyciski Przewiń czas do przodu i Przewiń czas wstecz, które możesz włączyć w ustawieniach aplikacji (przydatne do audiobooków). Możesz przewijać do przodu lub do tyłu, przytrzymując przyciski Następny / Poprzedni. Aby przejść do określonej części utworu, przeciągnij suwak odtwarzania.
 
 ## Powtarzanie i Losowanie
 
 Stuknij przycisk powtarzania, aby przełączać między trybami:
 
-- **Powtórz wszystko** — zapętla wszystkie utwory w kolejce.
-- **Powtórz jeden** — powtarza tylko bieżący utwór.
-- **Zatrzymaj po utworze** — wstrzymuje po zakończeniu bieżącego utworu.
-- **Nie powtarzaj** — odtwarza kolejkę jeden raz bez powtarzania.
+- **Powtarzaj: Wszystko** — zapętla wszystkie utwory w kolejce.
+- **Powtarzaj: Jeden** — powtarza tylko bieżący utwór.
+- **Powtarzaj: Zatrzymaj** — wstrzymuje po zakończeniu bieżącego utworu.
+- **Powtarzaj: Dezaktywowane** — odtwarza kolejkę jeden raz bez powtarzania.
 
-Użyj przycisku **Losuj**, aby losować kolejność utworów w kolejce.
+Użyj przycisku **Losowo**, aby losować kolejność utworów w kolejce.
 
 ## Regulacja Głośności
 
@@ -61,9 +61,9 @@ Dla użytkowników Google Cast ikona **Cast** pojawia się na dole odtwarzacza. 
 
 W przypadku AirPlay poszukaj przycisku **AirPlay** na dole odtwarzacza. Stuknij go i wybierz urządzenie do strumieniowania. Flacbox obsługuje **AirPlay 2**, więc możesz odtwarzać jednocześnie na wielu urządzeniach HomePod, Apple TV lub głośnikach zgodnych z AirPlay 2.
 
-## Korektor Audio
+## Korektor dźwięku
 
-Flacbox zawiera **10-pasmowy korektor** z presetami w stylu iPod. Stuknij Korektor w widoku głośności, a następnie włącz go w prawym górnym rogu. Możesz używać presetów takich jak Akustyczny i Wzmocnienie basów lub dostosować każde pasmo częstotliwości suwakami. Twórz własne presety, zapisuj je pod dowolną nazwą i wzmacniaj ogólną głośność za pomocą wzmacniacza wstępnego. Szczegółowe instrukcje dotyczące korektora znajdziesz [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox zawiera **10-pasmowy korektor** z presetami w stylu iPod. Stuknij Korektor dźwięku w widoku głośności, a następnie włącz go w prawym górnym rogu. Możesz używać presetów takich jak Acoustic i Bass Booster lub dostosować każde pasmo częstotliwości suwakami. Twórz własne presety, zapisuj je pod dowolną nazwą i wzmacniaj ogólną głośność za pomocą wzmacniacza wstępnego. Szczegółowe instrukcje dotyczące korektora znajdziesz [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Audio Player Equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -74,8 +74,8 @@ Flacbox zawiera **10-pasmowy korektor** z presetami w stylu iPod. Stuknij Korekt
 W przypadku niektórych stylów odtwarzacza dostępny jest dedykowany pasek narzędzi na górze odtwarzacza pełnoekranowego. Pasek ten zawiera trzy przydatne przyciski:
 
 - **Szukaj** — szybko znajdź konkretny utwór w kolejce odtwarzacza.
-- **Kontrola prędkości odtwarzania** — dostosuj prędkość odtwarzania od 0,02× do 3,00×. Idealne do audiobooków, podcastów i wykładów. Stuknij Normalna, aby przywrócić domyślną prędkość.
-- **Zakładki audio** — twórz wiele zakładek dla jednego utworu. Pełne instrukcje dotyczące zakładek znajdziesz [tutaj](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Prędkość** — dostosuj prędkość odtwarzania od 0,02× do 3,00×. Idealne do audiobooków, podcastów i wykładów. Stuknij Normalna, aby przywrócić domyślną prędkość.
+- **Zakładki** — twórz wiele zakładek dla jednego utworu. Pełne instrukcje dotyczące zakładek znajdziesz [tutaj](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Kolejka Odtwarzacza
 
@@ -92,8 +92,8 @@ Aby wyświetlić komentarze do utworu i osadzone teksty, a także pliki LRC, wyk
 1. Otwórz **Ustawienia**.
 2. Przejdź do **Odtwarzacza audio**.
 3. Wybierz **Personalizację**.
-4. Stuknij **Przyciski na ekranie głównym**.
-5. Włącz **Komentarze**.
+4. Stuknij **Akcje na głównym ekranie**.
+5. Włącz **Tekst piosenki**.
 
 Następnie stuknij przycisk kolejki odtwarzacza na dole ekranu kilka razy, aby przełączyć się z widoku okładki / kolejki na widok komentarzy. Na ekranie Komentarze przewiń w prawo, aby przełączać się między **Komentarzami**, **Osadzonymi tekstami** i **Plikiem LRC**. Pełne instrukcje znajdziesz [tutaj](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -105,18 +105,18 @@ Następnie stuknij przycisk kolejki odtwarzacza na dole ekranu kilka razy, aby p
 
 Każda piosenka w kolejce odtwarzacza audio ma menu z dodatkowymi akcjami, dostępne przez stuknięcie przycisku z trzema kropkami przy tytule piosenki.
 
-- **Odtwórz następny** — dodaje piosenkę na górę kolejki odtwarzacza.
-- **Dodaj do listy odtwarzania** — dodaje piosenkę do listy odtwarzania z opcją tworzenia nowej.
+- **Odtwórz jako następny** — dodaje piosenkę na górę kolejki odtwarzacza.
+- **Dodaj do playlisty** — dodaje piosenkę do listy odtwarzania z opcją tworzenia nowej.
 - **Dodaj do ulubionych** — oznacza piosenkę jako ulubioną w celu szybkiego dostępu.
-- **Pobierz** — zapisuje piosenkę w plikach lokalnych, wyświetlaną na karcie **Pliki lokalne** i w sekcji **Muzyka offline**.
+- **Pobierz** — zapisuje piosenkę w plikach lokalnych, wyświetlaną na karcie **Pliki lokalne** i w sekcji **Pliki w tej aplikacji**.
 - **Edytuj tagi audio** — otwiera wbudowany edytor tagów audio, aby naprawić brakujące metadane, modyfikując piosenkę w pamięci.
 - **Pokaż w folderze** — pokazuje folder, w którym przechowywany jest plik audio.
 - **Pokaż w Finderze** — w przypadku plików zaimportowanych z komputera Mac pokazuje folder, w którym plik audio jest zlokalizowany na komputerze.
 - **Otwórz w** — eksportuje plik audio do innej aplikacji.
 - **Usuń z kolejki** — usuwa wybraną piosenkę z kolejki odtwarzacza audio.
-- **Usuń z usługi w chmurze** — usuwa piosenkę zarówno z biblioteki muzycznej, jak i z pamięci w chmurze. **Ta akcja jest nieodwracalna.**
+- **Usuń z pamięci w chmurze** — usuwa piosenkę zarówno z biblioteki muzycznej, jak i z pamięci w chmurze. **Ta akcja jest nieodwracalna.**
 - **Usuń z plików lokalnych** — usuwa piosenkę zarówno z biblioteki muzycznej, jak i z lokalnej pamięci. **Ta akcja jest nieodwracalna.**
-- **Usuń z biblioteki muzycznej** — usuwa piosenkę z biblioteki muzycznej, zachowując plik w pamięci.
+- **Usuń z biblioteki** — usuwa piosenkę z biblioteki muzycznej, zachowując plik w pamięci.
 
 Te same opcje są dostępne dla aktualnie odtwarzanego elementu w kolejce odtwarzacza audio, do którego można uzyskać dostęp, stukając ikonę **Więcej akcji** przy tytule utworu.
 
@@ -131,11 +131,11 @@ Stuknij przycisk **Więcej akcji** „..." po lewej stronie tytułu aktualnie od
 - **Kontynuuj odtwarzanie** — wznów od miejsca, w którym skończyłeś, łącznie z kolejką i pozycją w mediach. Szczególnie przydatne w przypadku audiobooków. Aktywowane w ustawieniach aplikacji.
 - **Szukaj** — szybko znajdź konkretny utwór w kolejce odtwarzacza audio.
 - **Zakładki** — wyświetl listę utworzonych zakładek audio.
-- **Komentarze** — wyświetl komentarze do utworu i osadzone teksty, a także pliki LRC. Pełne instrukcje [tutaj](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Tekst piosenki** — wyświetl komentarze do utworu i osadzone teksty, a także pliki LRC. Pełne instrukcje [tutaj](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Prędkość** — dostosuj prędkość odtwarzania do swoich preferencji.
 - **Ostatnie** — uzyskaj dostęp do listy ostatnio odtwarzanych piosenek.
 - **Ulubione** — wyświetl kolekcję ulubionych piosenek.
-- **Korektor audio** — aktywuj korektor audio.
+- **Korektor dźwięku** — aktywuj korektor audio.
 - **Timer snu** — ustaw timer, aby zatrzymać odtwarzanie po określonym czasie. Idealne dla tych chwil, gdy chcesz zasnąć przy muzyce.
 - **Zapisz kolejkę jako listę odtwarzania** — zapisz bieżącą kolejkę odtwarzacza audio jako nową listę odtwarzania.
 - **Usuń kolejkę** — wyczyść kolejkę odtwarzacza i zatrzymaj odtwarzanie.
@@ -170,7 +170,7 @@ Na ekranie odtwarzacza stuknij trzy kropki, aby uzyskać dostęp do Ostatnich i 
 
 ## Apple CarPlay (iPhone)
 
-Podłącz iPhone do samochodu przez USB lub bezprzewodowy Apple CarPlay, a Flacbox pojawi się na ekranie głównym CarPlay, gotowy do bezpiecznego odtwarzania muzyki podczas jazdy. Interfejs CarPlay zawiera dedykowane karty dla Biblioteki, Połączeń, Plików lokalnych i Ustawień, z elementami sterowania odtwarzaniem, losowaniem, powtarzaniem, zarządzaniem kolejką i korektorem audio — wszystko dostępne bez sięgania po telefon. Skonfiguruj środowisko CarPlay dalej w Ustawienia → CarPlay — opcje sortowania, paginacja, kolor gradientu ikon menu, czy obrazy są ładowane, i opcja automatycznego wstrzymywania odtwarzania po podłączeniu do CarPlay.
+Podłącz iPhone do samochodu przez USB lub bezprzewodowy Apple CarPlay, a Flacbox pojawi się na ekranie głównym CarPlay, gotowy do bezpiecznego odtwarzania muzyki podczas jazdy. Interfejs CarPlay zawiera dedykowane karty dla Biblioteki, Połączeń, Plików lokalnych i Ustawień, z elementami sterowania odtwarzaniem, losowaniem, powtarzaniem, zarządzaniem kolejką i korektorem audio — wszystko dostępne bez sięgania po telefon. Skonfiguruj środowisko CarPlay dalej w Ustawienia → CarPlay — opcje sortowania, paginacja, schemat kolorów, czy obrazy są ładowane, i opcja automatycznego wstrzymywania odtwarzania po podłączeniu do CarPlay.
 
 [Przeczytaj pełny przewodnik CarPlay](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox obsługuje widżety ekranu głównego i ekranu blokady iOS, dzięki czem
 
 ## Okno Mini Odtwarzacza (tylko Mac)
 
-Użytkownicy Mac mogą korzystać z kompaktowego mini odtwarzacza zawsze na górze. Przesuń kursor do prawego dolnego rogu okna Flacbox, zmień rozmiar do minimum i stuknij przycisk zwijania. Utrzymaj go na wierzchu każdego innego okna, wybierając Okno → Pokaż okno zawsze na górze na pasku menu — idealne do utrzymania widoczności elementów sterowania muzyką podczas pracy w innej aplikacji.
+Użytkownicy Mac mogą korzystać z kompaktowego mini odtwarzacza zawsze na górze. Przesuń kursor do prawego dolnego rogu okna Flacbox, zmień rozmiar do minimum i stuknij przycisk zwijania. Utrzymaj go na wierzchu każdego innego okna, wybierając Okno → Pokazuj okna zawsze na wierzchu na pasku menu — idealne do utrzymania widoczności elementów sterowania muzyką podczas pracy w innej aplikacji.
 
 ## Skróty Klawiszowe (tylko Mac)
 
@@ -198,23 +198,24 @@ Aby uzyskać dostęp do ustawień, stuknij przycisk Więcej na ekranie odtwarzac
 
 Te ustawienia dotyczą podstawowych aspektów odtwarzacza audio, w tym kolejki odtwarzania, wyjścia audio i zapisywania stanu odtwarzacza.
 
-- **Tryb powtarzania** — wybierz zachowanie odtwarzacza audio po zakończeniu utworu:
-  - **Powtórz wszystko** — powtarza wszystkie utwory w kolejce.
-  - **Powtórz jeden** — powtarza tylko bieżący utwór.
-  - **Zatrzymaj po utworze** — wstrzymuje odtwarzanie po zakończeniu bieżącego utworu.
-  - **Nie powtarzaj** — pozwala odtworzyć kolejkę do końca bez powtarzania.
-- **Tryb losowania** — losuje kolejność utworów w kolejce. Możesz go **wyłączyć** lub **włączyć**.
-- **Koder audio** — wybierz silnik audio używany do odtwarzania:
-  - **System Codec + FFmpeg** — priorytetowo używa systemowego kodeka audio tam gdzie to możliwe, zwiększając kompatybilność i stabilność. Korekcja wysokości tonu i regulacja częstotliwości próbkowania wyjścia audio mogą być ograniczone w tym trybie.
-  - **FFmpeg** — wymusza użycie kodeka FFmpeg dla wszystkich plików audio, umożliwiając dostosowanie korekcji wysokości tonu i częstotliwości próbkowania wyjścia audio.
-- **Częstotliwość próbkowania wyjścia audio** — dostosuj częstotliwość próbkowania wyjścia audio, aby zoptymalizować jakość dźwięku, szczególnie przydatne przy zewnętrznym DAC. Dostępne wartości: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** i **96 kHz**.
+- **Powtarzaj** — wybierz zachowanie odtwarzacza audio po zakończeniu utworu:
+  - **Wszystko** — powtarza wszystkie utwory w kolejce.
+  - **Jeden** — powtarza tylko bieżący utwór.
+  - **Zatrzymaj** — wstrzymuje odtwarzanie po zakończeniu bieżącego utworu.
+  - **Dezaktywowane** — pozwala odtworzyć kolejkę do końca bez powtarzania.
+- **Losowo** — losuje kolejność utworów w kolejce. Włącz przełącznik (**Aktywowano**) lub go wyłącz (**Dezaktywowane**).
+- **Silnik odtwarzania** — wybierz silnik audio używany do odtwarzania:
+  - **Standardowy** — używa wbudowanego dekodera systemowego (AVPlayer) z akceleracją sprzętową i mniejszym zużyciem baterii. Korekcja wysokości tonu i regulacja częstotliwości próbkowania wyjścia audio nie są dostępne z tym silnikiem.
+  - **Uniwersalny** — używa FFmpeg do obsługi szerokiej gamy formatów multimedialnych, umożliwiając dostosowanie korekcji wysokości tonu i częstotliwości próbkowania wyjścia audio.
+  - **Efekty dźwiękowe** — używa silnika BASS™, dodając efekty audio, cyfrowe przetwarzanie sygnału, korekcję wysokości tonu i zaawansowane ustawienia odtwarzania.
+- **Częstotliwość próbkowania wyjścia audio** — dostosuj częstotliwość próbkowania wyjścia audio, aby zoptymalizować jakość dźwięku, szczególnie przydatne przy zewnętrznym DAC. Dostępne wartości: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** i **384 kHz**.
 - **Liczba kanałów wyjścia audio** — dla wielokanałowych systemów audio z zewnętrznym DAC określ liczbę kanałów: **Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround** i **SDDS**.
 - **Preferowany czas buforowania IO wyjścia audio** — skonfiguruj czas trwania bufora wejścia/wyjścia dla odtwarzania audio. Typowa wartość minimalizująca opóźnienie przy odtwarzaniu audio wysokiej rozdzielczości wynosi około **5 milisekund (0,005 sekundy)**. Dopuszczalny rozmiar bufora zależy od środowiska sprzętowego i programowego, więc przetestuj różne czasy trwania na docelowym urządzeniu i wybierz ten, który najlepiej równoważy niskie opóźnienie i bezproblemowe odtwarzanie.
 - **Tryb wyjścia audio (tylko iOS)** — skonfiguruj mieszany tryb wyjścia audio, dzięki czemu dźwięk z Flacbox miesza się z innymi aplikacjami. Szczegółowe instrukcje znajdziesz [tutaj](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Zapisz pozycję odtwarzania** — zapewnia zapisywanie i przywracanie pozycji odtwarzania dla piosenek w bibliotece muzycznej.
-- **Zapisz stan odtwarzacza audio** — zachowuje stan odtwarzacza audio przed zamknięciem aplikacji. Aby kontynuować odtwarzanie, stuknij **Kontynuuj odtwarzanie** na górze dowolnego folderu, albumu, wykonawcy lub gatunku po ponownym otwarciu aplikacji. Możesz również przywrócić odtwarzanie dla poszczególnych plików, stukając konkretny utwór.
+- **Zapisz kolejkę odtwarzania** — zapisuje kolejkę odtwarzania przed zamknięciem aplikacji. Aby kontynuować odtwarzanie, stuknij **Kontynuuj odtwarzanie** na górze dowolnego folderu, albumu, wykonawcy lub gatunku po ponownym otwarciu aplikacji. Możesz również przywrócić odtwarzanie dla poszczególnych plików, stukając konkretny utwór.
 
-Po włączeniu zarówno **Zapisz pozycję odtwarzania**, jak i **Zapisz stan odtwarzacza audio**, otwórz dowolny folder, album, wykonawcę lub gatunek, a na górze ekranu zobaczysz przycisk **Kontynuuj odtwarzanie** wraz z ostatnio zapisanym utworem i pozycją. Stuknij go, aby wznowić dokładnie tam, gdzie skończyłeś.
+Po włączeniu zarówno **Zapisz pozycję odtwarzania**, jak i **Zapisz kolejkę odtwarzania**, otwórz dowolny folder, album, wykonawcę lub gatunek, a na górze ekranu zobaczysz przycisk **Kontynuuj odtwarzanie** wraz z ostatnio zapisanym utworem i pozycją. Stuknij go, aby wznowić dokładnie tam, gdzie skończyłeś.
 
 ### Personalizacja
 
@@ -223,9 +224,9 @@ Personalizacja pozwala dostosować wygląd ekranu odtwarzacza audio, zmienić do
 - **Styl ekranu odtwarzacza audio** — skonfiguruj rozmieszczenie elementów na ekranie odtwarzacza audio.
 - **Styl przewijania okładek albumów** — skonfiguruj preferowany styl przewijania dla okładek albumów.
 - **Dodatkowe elementy** — włącz dodatkowe elementy na ekranie odtwarzacza audio. **Informacje o formacie audio** wyświetlają informacje audio bieżącego utworu nad okładką; **Suwak głośności audio** wyświetla suwak wyjścia audio pod elementami sterowania odtwarzaniem.
-- **Akcje ekranu głównego** — skonfiguruj, które przyciski powinny być domyślnie widoczne na głównym ekranie odtwarzacza audio: **Tryb powtarzania i losowania, Następna i poprzednia piosenka, Pomiń czas, Timer snu, Google Chromecast, AirPlay i Bluetooth, Korektor audio, Szukaj, Zakładki, Prędkość, Dodaj zakładkę, Dodaj do ulubionych, Komentarze** i inne.
-- **Elementy sterowania odtwarzaniem na ekranie blokady** — wybierz, które elementy sterowania pojawiają się na ekranie blokady. Możliwe wartości: **Pomiń czas, Dodaj zakładkę, Dodaj do ulubionych**.
-- **Przyciski pomijania czasu** — wybierz interwał czasu dla przycisków **Pomiń czas**.
+- **Akcje na głównym ekranie** — skonfiguruj, które przyciski powinny być domyślnie widoczne na głównym ekranie odtwarzacza audio: **Tryb powtarzania i odtwarzania losowego, Następny utwór, Poprzedni utwór, Przewiń czas wstecz, Przewiń czas do przodu, Timer snu, Google Chromecast, AirPlay i Bluetooth, Korektor dźwięku, Szukaj, Zakładki, Tekst piosenki, Prędkość, Dodaj zakładkę, Dodaj do ulubionych** i inne.
+- **Kontrolki odtwarzania na ekranie blokady** — wybierz, które elementy sterowania pojawiają się na ekranie blokady. Możliwe wartości: **Przewiń czas wstecz, Przewiń czas do przodu, Dodaj zakładkę, Dodaj do ulubionych**.
+- **Przewiń czas do przodu** / **Przewiń czas wstecz** — wybierz interwał czasu dla każdego przycisku przewijania.
 
 ### Ładowanie Plików
 
@@ -234,7 +235,7 @@ Podczas procesu ładowania pliku możesz zmienić typ sieci używanej do ładowa
 - **Czas wstępnego ładowania** — ustaw interwał czasu buforowania. Zwiększ tę wartość, jeśli masz słabe połączenie sieciowe.
 - **Użyj bezpośredniego URL** — gdy włączone, bezpośredni URL jest używany do ładowania piosenki, jeśli serwer to obsługuje. Może to przyspieszyć ładowanie piosenek, ale może wpłynąć na stabilność odtwarzania.
 
-### Korektor Audio
+### Korektor dźwięku
 
 Dostosuj ustawienia korektora audio. Więcej informacji o konfiguracji korektora audio znajdziesz [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -248,7 +249,7 @@ Dostosuj prędkość odtwarzania odtwarzacza audio od **0,02× do 3,00×**. Stuk
 
 ### Korekcja Wysokości Tonu
 
-Zmień ustawienia korekcji wysokości tonu, używając predefiniowanych wartości. Możesz również przełączać się między predefiniowanymi wartościami a trybem precyzyjnym, stukając przycisk w prawym górnym rogu. Korekcja wysokości tonu jest dostępna w ścieżce kodeka FFmpeg z zakresem od **-1000 do +1000**.
+Zmień ustawienia korekcji wysokości tonu, używając predefiniowanych wartości. Możesz również przełączać się między predefiniowanymi wartościami a trybem precyzyjnym, stukając przycisk w prawym górnym rogu. Korekcja wysokości tonu jest dostępna z silnikami odtwarzania **Uniwersalny** i **Efekty dźwiękowe** z zakresem od **-1000 do +1000**.
 
 ### Pamięć Podręczna Odtwarzania
 
@@ -260,7 +261,7 @@ Aktywuj timer, aby automatycznie zatrzymać odtwarzanie po określonym czasie �
 
 ## Dostępność
 
-Flacbox jest w pełni dostępny z **VoiceOver**. Każdy komponent ma dobrze zaprojektowaną etykietę i opis. Gdy VoiceOver jest aktywny, aplikacja przełącza się do **Trybu tekstu**, dzięki czemu wyświetlane są tylko istotne elementy — poprawa prędkości nawigacji i przejrzystości. Możesz również aktywować Tryb tekstu w **Ustawienia → Dostępność → Tryb tekstu**.
+Flacbox jest w pełni dostępny z **VoiceOver**. Każdy komponent ma dobrze zaprojektowaną etykietę i opis. Gdy VoiceOver jest aktywny, aplikacja przełącza się do **Trybu tekstowego**, dzięki czemu wyświetlane są tylko istotne elementy — poprawa prędkości nawigacji i przejrzystości. Możesz również aktywować Tryb tekstowy w **Ustawienia → Dostępność → Tryb tekstowy**.
 
 ### Dostosowywanie Suwaków z VoiceOver
 

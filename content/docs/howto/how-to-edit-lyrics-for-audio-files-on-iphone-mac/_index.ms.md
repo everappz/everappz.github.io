@@ -32,7 +32,7 @@ Untuk menyambung perkhidmatan storan awan:
 
 - Pergi ke **Sambungan**
 
-- Ketik **Sambung ke Storan Awan**
+- Ketik **Sambungkan storan awan**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Sambung ke Storan Awan" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Anda boleh mengedit tag audio untuk fail yang disimpan terus di peranti anda tan
 
 ### iOS
 
-- **Pergi ke bahagian "Fail Tempatan"**, kemudian tatal ke bawah ke **"Fail di Peranti Ini"**
+- **Pergi ke bahagian "Fail Tempatan"**, kemudian tatal ke bawah ke **"Fail pada peranti ini"**
 
 - Ketik **"Sambung Folder"**.
 
@@ -68,7 +68,7 @@ Anda boleh mengedit tag audio untuk fail yang disimpan terus di peranti anda tan
 
 ### macOS
 
-- Tatal ke bawah ke **Fail di Peranti Ini** di menu bar sisi
+- Tatal ke bawah ke **Fail pada peranti ini** di menu bar sisi
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Folder Peranti" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -100,7 +100,7 @@ Evertag menyediakan dua mod pengeditan:
 
 - **Mod kelompok**  
   - Edit berbilang fail sekaligus dan gunakan metadata dikongsi.  
-  - Untuk mengaktifkan, tatal ke bawah dan ketik **Edit beberapa fail secara serentak**.
+  - Untuk mengaktifkan, tatal ke bawah dan ketik **Edit fail secara serentak**.
 
 ## Mod Fail Tunggal
 
@@ -117,7 +117,7 @@ Untuk mengakses semua tag yang tersedia, tatal ke bahagian bawah skrin dan ketik
 Anda boleh memasuki pengeditan kelompok dengan dua cara:
 
 1. **Dari Pengurus Fail**  
-   - Ketik **Lagi tindakan** (•••) di bahagian atas kanan.  
+   - Ketik **Lebih banyak tindakan** (•••) di bahagian atas kanan.  
    - Ketik **Pilih**, pilih berbilang fail, kemudian ketik **Edit tag audio**.
 
 2. **Dari Editor Tag**  
@@ -129,20 +129,20 @@ Selepas mengedit, ketik **Simpan** untuk menggunakan perubahan.
 
 Berikut cara menambah atau mengemas kini **Lirik Tidak Disegerakkan** yang tertanam dalam fail audio anda menggunakan aplikasi Evertag.
 
-### Ketik Medan Teks "Lirik Tidak Disegerakkan"
+### Ketik Medan Teks "Lirik"
 
-Dalam mod **Tag Lanjutan**, tatal ke bawah dan ketik medan teks **Lirik Tidak Disegerakkan**.
+Dalam mod **Tag Lanjutan**, tatal ke bawah dan ketik medan teks **Lirik**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Medan Teks Lirik Tidak Disegerakkan" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Medan Teks Lirik" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Fail audio yang menyokong **tag ID3** (seperti `.mp3` atau `.wav`) membolehkan anda menambah lirik dalam berbilang bahasa. Jika anda mengedit fail bertag ID3, Evertag mengaktifkan sokongan berbilang bahasa penuh.  
-> Untuk format lain (cth. FLAC, M4A), hanya satu entri lirik yang disokong. Selepas mengetik medan **Lirik Tidak Disegerakkan**, anda akan dapat menambah atau mengedit kandungan lirik.
+> Untuk format lain (cth. FLAC, M4A), hanya satu entri lirik yang disokong. Selepas mengetik medan **Lirik**, anda akan dapat menambah atau mengedit kandungan lirik.
 
-### Tambah Halaman Baru (Tag ID3 Sahaja)
+### Tambah halaman baharu (Tag ID3 Sahaja)
 
-Jika anda mengedit tag ID3, skrin seterusnya akan menunjukkan butang **Tambah Halaman Baru**. Ketik untuk mula menambah entri lirik baru.
+Jika anda mengedit tag ID3, skrin seterusnya akan menunjukkan butang **Tambah halaman baharu**. Ketik untuk mula menambah entri lirik baru.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tambah Halaman Lirik Baru" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

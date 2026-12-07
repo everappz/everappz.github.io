@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Jak aktivovat Last.fm v Evermusic nebo Flacbox
 
-1. **Spusťte** Evermusic nebo Flacbox, otevřete sekci **Připojení** (na iPhone / iPad) nebo sekci **Všechna připojení** na Mac.
-2. **Přejděte** do sekce **Ostatní služby** a klepněte na **Last.fm**.
+1. **Spusťte** Evermusic nebo Flacbox a otevřete **Nastavení**.
+2. **Přejděte** do sekce **Nastavení aplikace** a klepněte na **Last.fm**.
 3. **Zadejte** své uživatelské jméno a heslo pro **Last.fm**, poté klepněte na **Připojit**. Buďte v klidu, aplikace neukládá vaše uživatelské jméno ani heslo; bezpečně ukládá přístupový token do klíčenky zařízení. Tento token se používá k aktualizaci historie poslechu prostřednictvím oficiálního API Last.fm přes zabezpečené připojení.
 
 ![Jak aktivovat Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Co se stane po připojení
 
-- Po připojení aplikace zobrazí **posledních 10 scrobblovaných skladeb** z vašeho profilu Last.fm.
+- Po připojení obrazovka Last.fm zobrazí **Připojeno jako** s vaším uživatelským jménem Last.fm a vysvětlí, kdy se skladba scrobbluje: po dokončení přehrávání, pokud je dlouhá alespoň 30 sekund, má název a obsahuje informace o umělci nebo albu. Zobrazí také tlačítko **Odpojit**.
 - Začněte přehrávat jakoukoli skladbu a aplikace **automaticky aktualizuje vaši historii poslechu** na Last.fm.
 - **Offline scrobbling**: Pokud jste offline, aplikace ukládá historii přehrávání lokálně a nahraje ji na Last.fm, jakmile budete opět online.
 

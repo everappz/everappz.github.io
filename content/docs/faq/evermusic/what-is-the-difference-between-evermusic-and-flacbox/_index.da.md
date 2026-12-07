@@ -22,10 +22,10 @@ Evermusic og Flacbox er to avancerede musikafspillere fra Everappz til iPhone, i
 | **Understøttede formater** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR og flere | Alt det, Evermusic afspiller, samt DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) og alle FFmpeg-afkodelige formater (50+) |
 | **Tracker-/MOD-musik** | Nej | Ja: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Ægte pausefri afspilning** | Ja | Nej |
-| **Crossfade-afspilning** | Ja, justerbar fra 1 til 30 sekunder | Nej |
-| **Spatial audio** | Ja | Nej |
+| **Overblændet afspilning** | Ja, justerbar fra 1 til 30 sekunder | Nej |
+| **Rumlig lyd** | Ja | Nej |
 | **Toneleje og tempo** | Time-pitch-algoritmer (tidsdomæne, spektral, varispeed) | Uafhængigt toneleje og tempo via BASS-motoren |
-| **Realtidslydeffekter** | Rumklang, Delay, Forvrængning, Kompressor, Crossfeed, Lydstyrkenormalisering | Rumklang (Freeverb), Multi-tap-ekko, Chorus, Flanger, Phaser, Auto-Wah, Forvrængning, Kompressor, Stereorotation, Crossfeed, Lydstyrkenormalisering |
+| **Realtidslydeffekter** | Reverb, Delay, Distortion, Compressor, Crossfeed, Lydstyrkenormalisering | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Lydstyrkenormalisering |
 | **DSP-kæde** | Ingen | 14 filtre, der kan omarrangeres: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-mætning, Bit crusher, Tremolo, Delay, Ringmodulator, Stereobredde |
 | **Musikvisualisering** | Ja | Ja |
 | **Lydstyrkenormalisering (EBU R128)** | Ja | Ja |
@@ -67,9 +67,9 @@ Evermusic og Flacbox er to avancerede musikafspillere fra Everappz til iPhone, i
 
 Begge apps behandler effekter i realtid på alt, du afspiller, herunder cloud-streams og internetradio, uden genindkodning.
 
-**Evermusic** leveres med 6 effekter, bygget på Core Audio: Rumklang, Delay, Forvrængning, Kompressor, Crossfeed og Lydstyrkenormalisering.
+**Evermusic** leveres med 6 effekter, bygget på Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed og Lydstyrkenormalisering.
 
-**Flacbox** leveres med 11 effekter, hvoraf de fleste kører på dens BASS™-motor med dyb parameterkontrol pr. effekt: Rumklang (Freeverb), et Multi-tap-ekko, Chorus, Flanger, Phaser, Auto-Wah, Forvrængning, Kompressor, Stereorotation, Crossfeed og Lydstyrkenormalisering. Hvis du kan lide at forme din lyd, har Flacbox det større og mere kapable effektrack.
+**Flacbox** leveres med 11 effekter, hvoraf de fleste kører på dens BASS™-motor med dyb parameterkontrol pr. effekt: Reverb (Freeverb), et Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed og Lydstyrkenormalisering. Hvis du kan lide at forme din lyd, har Flacbox det større og mere kapable effektrack.
 
 ## DSP-kæde
 
@@ -150,7 +150,7 @@ Flacbox. Begge apps afspiller FLAC, men Flacbox er specialisten i høj opløsnin
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilken app har flere lydeffekter og en DSP-kæde?" closed="true" %}}
-Flacbox. Evermusic har 6 effekter (Rumklang, Delay, Forvrængning, Kompressor, Crossfeed og Lydstyrkenormalisering). Flacbox har 11 effekter (med tilføjelse af Chorus, Flanger, Phaser, Auto-Wah, Stereorotation og et Multi-tap-ekko) plus en byg-selv-DSP-kæde med 14 filtre. DSP-kæden er eksklusiv for Flacbox.
+Flacbox. Evermusic har 6 effekter (Reverb, Delay, Distortion, Compressor, Crossfeed og Lydstyrkenormalisering). Flacbox har 11 effekter (med tilføjelse af Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation og et Multi-tap echo) plus en byg-selv-DSP-kæde med 14 filtre. DSP-kæden er eksklusiv for Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter begge apps de samme cloud-tjenester, medieservere og CarPlay?" closed="true" %}}

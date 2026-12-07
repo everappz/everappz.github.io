@@ -34,7 +34,7 @@ Open the app and navigate to the **Connections** section.
 
 ![Connections Section](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Tap on **Connect a Cloud Service** and select **iCloud Drive** from the list of available cloud servers.
+Tap on **Connect a Cloud Storage** and select **iCloud Drive** from the list of available cloud servers.
 
 ![Connect a Cloud Service](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -54,19 +54,19 @@ To play audio files stored in the cloud, simply tap on any file in the connected
 
 ![Audio Player](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-If you want to add files to the Music library and organize tracks by Artist, Album, or Genre tags, open the **Music library** screen. Tap the **More actions** button in the top-right corner and select **Settings** to access the Music library settings.
+If you want to add files to the Music library and organize tracks by Artist, Album, or Genre tags, open the **Library** screen. Tap the **More actions** button in the top-right corner and select **Settings** to access the Library settings.
 
 ![Music Library Settings](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-In the Music library settings screen, several options are available. For now, focus on **Online Music Synchronization**.
+In the Library settings screen, several options are available. For now, focus on **Cloud Storage Scan**.
 
 ![Online Music Synchronization](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Tap on **Online Music Synchronization** to proceed to the next screen. First, activate this feature. On iPhone, you also have the option to choose the network type for synchronization: **Wi-Fi** only or **Wi-Fi and cellular data**.
+Tap on **Cloud Storage Scan** to proceed to the next screen. First, activate this feature with the **Cloud Storage Scan** switch. On iPhone, you also have the option to choose the network type for synchronization: **Wi-Fi** only or **Wi-Fi & Cellular Data**.
 
 ![Network Type](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Tap **Synchronized online folders** to start folders selection. When you select a folder, the app will scan the folder content, and all found audio files will appear in the **Music library**. The app creates only links to your media files located on a cloud server.
+In the **Cloud Folders** section, tap **Select...** to start folders selection. When you select a folder, the app will scan the folder content, and all found audio files will appear in the **Library**. The app creates only links to your media files located on a cloud server.
 
 ![Synchronized Online Folders](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -76,11 +76,11 @@ For now, tap on the connected iCloud server and select the music folders. Tap **
 
 The app will begin scanning your selected folders, and all found files will appear in your music library. You can also set a time interval to control how often the app scans for updates on your cloud server.
 
-With **Background Synchronization enabled**, the app continues scanning even when running in the background. We recommend enabling this feature to speed up the process; however, keep in mind that if the app consumes too much energy in the background, iOS may close it.
+With **Background Scan** enabled, the app continues scanning even when running in the background. We recommend enabling this feature to speed up the process; however, keep in mind that if the app consumes too much energy in the background, iOS may close it.
 
-For faster scanning, enable Background Synchronization and start audio playback, as playing audio in the background prevents the iOS/macOS system from unloading the app. Alternatively, you can keep the app open during the synchronization process.
+For faster scanning, enable Background Scan and start audio playback, as playing audio in the background prevents the iOS/macOS system from unloading the app. Alternatively, you can keep the app open during the synchronization process.
 
-Tap **Start Synchronization** to begin and view sync progress at the bottom of this screen.
+Tap **Start Scan** to begin and view sync progress at the bottom of this screen.
 
 That's all for online sync; let's move forward.
 
@@ -88,30 +88,31 @@ That's all for online sync; let's move forward.
 
 Another important process is metadata sync. This process loads metadata for tracks added to the music library, allowing the app to group them by artist, album, and genre using data from metadata tags.
 
-To configure this, go to the **Music Library settings** screen and tap **Metadata Reading** to update the settings.
+To configure this, go to the **Library** settings screen and tap **Metadata Scan** to update the settings.
 
 ![Metadata Reading](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Available Modes for Metadata Reader:**
+**Reading Mode:** In the **Reading Mode** section, turn on any combination of these three options:
 
-- **Deactivated**: The metadata reader will be deactivated, and file names will be shown instead of data from audio tags.
 - **Current Song**: The application will read metadata only for the currently playing song. Use this option if you have a slow network connection to prevent the metadata reader from sending many requests to the cloud server, which may cause playback interruptions.
-- **Audio Player Queue**: The app will read metadata for all songs in the audio player queue.
-- **Music Library**: The app will read metadata for all songs in the music library.
+- **Playback Queue**: The app will read metadata for all songs in the audio player queue.
+- **Library**: The app will read metadata for all songs in the music library.
+
+If all three options are turned off, the metadata reader is deactivated, and file names will be shown instead of data from audio tags.
 
 **Metadata reading speed**: You can adjust the speed of metadata reading to load data faster, but be aware that this may use more energy. This option is available on Mac only. If you want to update your music library metadata faster, consider using the Mac version of the app, and then use the data backup/restore feature in app settings to transfer the music library from the desktop version to the iOS version.
 
 **Importantly**, the metadata reader only updates metadata in your music library and does not alter files stored in your cloud account or local storage. If you wish to edit metadata for audio files, you can do so using the built-in tags editor, which can be activated from the corresponding action in the options menu.
 
-When the **Metadata reading in the background** switch is on, the metadata reader works in background mode. However, if the app consumes a lot of energy during audio playback, the iOS system may suspend it. To speed up metadata reading, connect your iOS device to a charger, start audio playback to keep the app active in the background, and enable metadata reading in the background. Or, you can leave the app open and set **Screen Always Active** in the app's Settings - Screen menu (iOS only). This will disable the auto-lock timer, keeping the app active continuously.
+When the **Background Scan** switch is on, the metadata reader works in background mode. However, if the app consumes a lot of energy during audio playback, the iOS system may suspend it. To speed up metadata reading, connect your iOS device to a charger, start audio playback to keep the app active in the background, and enable metadata reading in the background. Or, you can leave the app open and turn on **Prevent Screen Lock** in the app's **Settings → Window** menu. This will disable the auto-lock timer, keeping the app active continuously.
 
 **Importantly**, If you have a large music collection, it’s advisable to use the desktop version of the application for metadata synchronization. You can then use the data backup and restore feature to transfer the synchronized music library from the desktop, available in app settings.
 
-When **Normalize metadata encoding** is enabled, the app will automatically normalize metadata encoding for all songs in the music library. This fixes issues with broken encoding (e.g., from editing files on a Windows PC) and prevents incorrect information from displaying while a track is playing or added to the library.
+When **Normalize encoding of metadata** is enabled, the app will automatically normalize metadata encoding for all songs in the music library. This fixes issues with broken encoding (e.g., from editing files on a Windows PC) and prevents incorrect information from displaying while a track is playing or added to the library.
 
 The **Reload metadata** action will flag all files in your music library as having missing metadata, triggering the metadata reader to refresh metadata for every file in your library.
 
-Tap **Start Metadata Reading** to start the metadata reader. Operation progress will be displayed below.
+Tap **Start Metadata Scan** to start the metadata reader. Operation progress will be displayed below.
 
 ## Offline Music Synchronization
 
@@ -124,15 +125,15 @@ To activate offline mode for a folder tap **More actions** button and choose **E
 
 ![Enable Offline Mode](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-The app will add the selected folder to the transfer queue. You can check the queue in Settings - File manager - Transfer tasks.
+The app will add the selected folder to the transfer queue. You can check the queue in Settings - File manager - File transfer tasks.
 
 ![Transfer Queue](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 All downloaded files will appear in the **Local Files - Offline Folders** section. When you make changes to the online folder on the cloud server (such as adding, removing, or updating files), the app will check for updates and synchronize the local copy of this folder on your device.
 
-Now, let's go back to the **Music Library settings** and open the **Offline Music Synchronization** screen.
+Now, open **Settings > File Manager** and tap **Synchronized Offline Folders** in the **Offline Folders** section.
 
-In the **Synchronized Offline Folders section**, you can:
+On the **Synchronized Offline Folders** screen, you can:
 
 - Manually start offline folder synchronization
 - Show the offline folder in its enclosing folder
@@ -140,9 +141,9 @@ In the **Synchronized Offline Folders section**, you can:
 
 ![Synchronized Offline Folders](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Time Interval:** You can set the time interval for how often the app should check offline folders for modifications.
+**Sync Interval:** In the same **Settings > File Manager** screen, you can set the time interval for how often the app should check offline folders for modifications.
 
-**Start Local Folders Scanning:** This option scans all local folders located in the application’s Documents directory to find supported audio files. All these local files are seamlessly added to your music library. Note that local files stored outside this application must be added to the music library manually, as iOS/macOS security restrictions prevent the app from accessing files outside the application’s Documents directory.
+**Start Scan** (in **Settings > Library > Local Storage Scan**): This option scans all local folders located in the application’s Documents directory to find supported audio files. All these local files are seamlessly added to your music library. Note that local files stored outside this application must be added to the music library manually, as iOS/macOS security restrictions prevent the app from accessing files outside the application’s Documents directory.
 
 **Important:** It is advisable to periodically initiate offline music synchronization to keep your music library updated with your local files.
 
@@ -151,11 +152,11 @@ That's all for today! We hope this guide helps you configure synchronization bet
 ## FAQ
 
 {{% ls-details title="Can I stream iCloud music without downloading files to my iPhone?" closed="true" %}}
-Yes. When you connect iCloud Drive in Evermusic or Flacbox and use Online Music Synchronization, the app creates links to your cloud files and streams them on demand. Files are not downloaded unless you explicitly enable Offline Mode.
+Yes. When you connect iCloud Drive in Evermusic or Flacbox and use Cloud Storage Scan, the app creates links to your cloud files and streams them on demand. Files are not downloaded unless you explicitly enable Offline Mode.
 {{% /ls-details %}}
 
 {{% ls-details title="Why is iCloud music import slow in Flacbox or Evermusic?" closed="true" %}}
-Slow import is usually caused by metadata reading on a large library over a mobile connection. Enable Background Synchronization, start audio playback to keep the app active, and consider using the Mac version for the initial sync of large collections.
+Slow import is usually caused by metadata reading on a large library over a mobile connection. Enable Background Scan, start audio playback to keep the app active, and consider using the Mac version for the initial sync of large collections.
 {{% /ls-details %}}
 
 {{% ls-details title="Does this guide work with cloud services other than iCloud?" closed="true" %}}

@@ -24,7 +24,7 @@ Evertag er en musikk-metadata-editor for **iPhone, iPad og Mac** som lar deg fik
 {{% ls-details title="Hva er Evertag?" closed="true" %}}
 Evertag er en musikk-metadata-editor og albumkunstverk-behandler for **iOS og macOS** som lar deg fikse tagger, legge til omslagsillustrasjoner og rydde opp i lydfiler lagret på enheten eller i skyen.<br><br>
 
-Appen støtter et bredt utvalg av populære lydformater — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE og mange andre — og lar deg redigere vanlige tagger som **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, pluss utvidede felt som **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, **REPLAY-GAIN**-verdier og **PARENTAL ADVISORY**-vurderinger. Du kan jobbe med én fil om gangen eller bytte til **batchmodus** for å redigere flere spor samtidig — perfekt for å organisere hele album eller spillelister.<br><br>
+Appen støtter et bredt utvalg av populære lydformater — MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE og mange andre — og lar deg redigere vanlige tagger som **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER**, pluss utvidede felt som **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, **REPLAY-GAIN**-verdier og **PARENTAL ADVISORY**-vurderinger. Du kan jobbe med én fil om gangen eller bytte til **Batch-modus** for å redigere flere spor samtidig — perfekt for å organisere hele album eller spillelister.<br><br>
 
 En av de fremragende funksjonene i Evertag er evnen til å hente manglende albumomslag fra internett (via MusicBrainz) eller la deg legge til dine egne fra Fotobiblioteket. Den innebygde teksteditor støtter både vanlige og **synkroniserte (LRC)**-tekster og inkluderer ett-trykk-snarveier til Lrclib, Genius, Lyricsify og Google-søk. Appen støtter **åpne-på-sted**-redigering, så du kan endre lydtagger uten å kopiere filer.<br><br>
 
@@ -112,12 +112,12 @@ Se [Tagfelt-tilordninger](/docs/guide/evertag/evertag-tag-field-mappings/) refer
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Evertag skrive tagger i ID3v2.3- eller ID3v2.4-format?" closed="true" %}}
-Ja. Åpne **Innstillinger → Lydtag-editor → Alternativer for lagring av tagger** og bytt **ID3v2.4** på eller av.<br><br>
+Ja. Åpne **Innstillinger → Lydtaggredigerer → Alternativer for lagring av tagger** og bytt **ID3v2.4** på eller av.<br><br>
 
 • **ID3v2.4 på** (standard) — moderne standard med full UTF-8-støtte, flerverdirammer og rikere metadata. Ideelt for nåværende desktop-spillere, musikkbehandlere og de fleste moderne bilstereoanlegg.<br>
 • **ID3v2.4 av** — lagrer tagger i det mer bredt støttede **ID3v2.3**-formatet. Bruk dette hvis en eldre enhet, bilhovedunit eller DJ-programvare viser tomme tagger etter redigering.<br><br>
 
-Den samme innstillingssiden viser alternativet **Dupliserte tagger**, som skriver vanlige metadata til begge ID3-seksjonene i en fil for maksimal kompatibilitet med eldre spillere.<br><br>
+Den samme innstillingssiden viser alternativet **Dupliser tagger**, som skriver vanlige metadata til begge ID3-seksjonene i en fil for maksimal kompatibilitet med eldre spillere.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Evertag fikse kryptede eller korrupte tegn i lydtagger (kyrillisk, kinesisk, japansk, osv.)?" closed="true" %}}
@@ -128,7 +128,7 @@ For å bruke den:<br>
 2. Trykk på knappen **Normaliser koding** under kunstverket.<br>
 3. Lagre filen.<br><br>
 
-Hvis du ikke ser knappen, aktiver den under **Innstillinger → Lydtag-editor → Knapper på hovedskjermen**. Kodingsreparasjoner er spesielt nyttige for biblioteker som opprinnelig ble tagget på Windows der taglesere bruker ANSI / CP-1251 / Shift-JIS i stedet for UTF-8 som standard.<br><br>
+Hvis du ikke ser knappen, aktiver den under **Innstillinger → Lydtaggredigerer → Knapper på hovedskjermen**. Kodingsreparasjoner er spesielt nyttige for biblioteker som opprinnelig ble tagget på Windows der taglesere bruker ANSI / CP-1251 / Shift-JIS i stedet for UTF-8 som standard.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke skytjenester støttes?" closed="true" %}}
@@ -140,9 +140,9 @@ Du kan også koble til en personlig NAS, Apple Time Capsule eller datamaskin som
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan legger jeg til en ny skykonto?" closed="true" %}}
-Åpne fanen **Tilkoblinger** → trykk på **Koble til skylagring** → velg en leverandør fra listen (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru eller Baidu Pan) → logg inn på leverandørens offisielle side → trykk på **Ferdig**.<br><br>
+Åpne fanen **Filer** → trykk på **Koble til skylagring** → velg en leverandør fra listen (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru eller Baidu Pan) → logg inn på leverandørens offisielle side → trykk på **Ferdig**.<br><br>
 
-Hvis tilkoblingen mislykkes, dobbeltsjekk internettforbindelsen og legitimasjonen din, og sørg for at tofaktorautentisering er riktig konfigurert for den tjenesten. I **Premium**-versjonen kan du legge til et ubegrenset antall kontoer og feste dypt nestede mapper til **Hurtigtilgang**-listen øverst på Tilkoblinger-skjermen for ett-trykk-blar.<br><br>
+Hvis tilkoblingen mislykkes, dobbeltsjekk internettforbindelsen og legitimasjonen din, og sørg for at tofaktorautentisering er riktig konfigurert for den tjenesten. I **Premium**-versjonen kan du legge til et ubegrenset antall kontoer og feste dypt nestede mapper til **Rask tilgang**-listen øverst i Filer-fanen for ett-trykk-blar.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere lydtagger i Google Drive, Dropbox eller iCloud Drive uten å laste ned hele biblioteket?" closed="true" %}}
@@ -152,37 +152,37 @@ Når du trykker på en ekstern fil:<br>
 1. Evertag laster den ned til en midlertidig mappe.<br>
 2. Du redigerer tagger som vanlig.<br>
 3. Når du **Lagre**, lastes den oppdaterte filen opp igjen til samme sted i skyen.<br>
-4. Den midlertidige kopien fjernes (eller beholdes, avhengig av **Innstillinger → Lydtag-editor → Rediger onlinefiler**).<br><br>
+4. Den midlertidige kopien fjernes (eller beholdes, avhengig av **Innstillinger → Lydtaggredigerer → Rediger nettbaserte filer**).<br><br>
 
-Du kan kontrollere lagringsdriften under **Innstillinger → Lydtag-editor → Oppdater onlinefiler**: spør før hver lagring, last alltid opp automatisk, eller hopp over opplasting helt (bare lokale redigeringer).<br><br>
+Du kan kontrollere lagringsdriften under **Innstillinger → Lydtaggredigerer → Oppdater nettbaserte filer**: spør før hver lagring, last alltid opp automatisk, eller hopp over opplasting helt (bare lokale redigeringer).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg bruke Evertag med en NAS som Synology, QNAP, Asustor eller Apple Time Capsule?" closed="true" %}}
 Ja. Koble til en NAS med **SMB** eller **WebDAV** — de to protokollene som alle store NAS-leverandører (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) støtter rett ut av boksen.<br><br>
 
-• **SMB** — trykk på **Koble til skylagring → SMB**, skriv inn `smb://nas-ip-address/shared-folder-name`, velg protokollversjon (Auto / SMB1 / SMB2), skriv inn brukernavn + passord, trykk på **Ferdig**. Fullstendig opplæring: [Strøm musikk fra Mac eller PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — trykk på **Koble til skylagring → SMB**, skriv inn `smb://nas-ip-address/shared-folder-name`, velg protokollversjon (Automatisk versjon / SMB1 / SMB2), skriv inn brukernavn + passord, trykk på **Ferdig**. Fullstendig opplæring: [Strøm musikk fra Mac eller PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — samme flyt, men skriv inn `http://server-name` eller `https://server-name` for SSL. Fullstendig opplæring: [Koble til NAS-lagring via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — støttes som en førsteklasses integrasjon (atskilt fra generisk WebDAV). Fullstendig opplæring: [Koble til Synology NAS og lytt til musikk på iPhone eller Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Enheter som kringkaster på det lokale nettverket vises også automatisk i delen **Tilgjengelige enheter** på Tilkoblinger-skjermen.<br><br>
+Enheter som kringkaster på det lokale nettverket vises også automatisk under **Tilgjengelige enheter** i seksjonen **Lokalt nettverk** i Filer-fanen.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan oppdaterer jeg filmetadata automatisk på en skytjeneste etter redigering?" closed="true" %}}
-Lagringsatferd for skylagrerte filer kontrolleres i **Innstillinger → Lydtag-editor → Oppdater onlinefiler** med tre alternativer:<br><br>
+Lagringsatferd for skylagrerte filer kontrolleres i **Innstillinger → Lydtaggredigerer → Oppdater nettbaserte filer** med tre alternativer:<br><br>
 
 • **Vis bekreftelsesmelding** *(standard)* — appen ber deg om å bekrefte før den redigerte filen lastes opp tilbake til skyen.<br>
 • **Oppdater filens metadata automatisk** — appen laster stille opp filen igjen umiddelbart etter at du trykker på **Lagre** i tag-editoren.<br>
 • **Ikke oppdater filens metadata** — appen hopper over opplastingen helt; endringene dine forblir lokale og skykopien er urørt.<br><br>
 
-Par dette med **Innstillinger → Lydtag-editor → Rediger onlinefiler** for å bestemme om den lokalt nedlastede kopien slettes (sparer plass) eller beholdes (raskere gjenåpning) etter hver redigering.<br><br>
+Par dette med **Innstillinger → Lydtaggredigerer → Rediger nettbaserte filer** for å bestemme om den lokalt nedlastede kopien slettes (sparer plass) eller beholdes (raskere gjenåpning) etter hver redigering.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor vises ikke endringene mine etter redigering av en skyfil?" closed="true" %}}
-Først, sjekk at innstillingen **Oppdater onlinefiler** ikke er satt til **Ikke oppdater filens metadata** — den modusen beholder endringer lokalt og laster aldri opp igjen til skyen. Åpne **Innstillinger → Lydtag-editor → Oppdater onlinefiler** og velg **Vis bekreftelsesmelding** eller **Oppdater filens metadata automatisk**.<br><br>
+Først, sjekk at innstillingen **Oppdater nettbaserte filer** ikke er satt til **Ikke oppdater filens metadata** — den modusen beholder endringer lokalt og laster aldri opp igjen til skyen. Åpne **Innstillinger → Lydtaggredigerer → Oppdater nettbaserte filer** og velg **Vis bekreftelsesmelding** eller **Oppdater filens metadata automatisk**.<br><br>
 
 Andre ting å verifisere:<br>
 • Du har **skrivetillatelse** for skymappen. Noen delte / skrivebeskyttede WebDAV / SMB-monteringer aksepterer opplastingen stille, men forkaster den.<br>
-• Skyleverandøren har ikke logget deg ut stille — åpne kontoen og autentiser på nytt fra **Tilkoblinger → … → Innstillinger**.<br>
+• Skyleverandøren har ikke logget deg ut stille — åpne kontoen og autentiser på nytt fra **Filer → … → Innstillinger**.<br>
 • Desktop- eller webklienten til skytjenesten synkroniserer kanskje fortsatt den gamle versjonen. Vent et minutt og oppdater.<br>
 • Hvis du bruker **iCloud Drive**, kan filen fortsatt lastes opp fra en annen enhet. Åpne filen i iOS Filer-appen og bekreft at synkroniseringsindikatoren ikke lenger spinner.<br><br>
 
@@ -190,26 +190,26 @@ Fortsatt fast? Bruk **Innstillinger → Send tilbakemelding** med filformatet, s
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan laster jeg ned filer fra skylagring?" closed="true" %}}
-Du trenger minst én tilkoblet skykonto først — åpne skjermen **Tilkoblinger** og legg til en leverandør.<br><br>
+Du trenger minst én tilkoblet skykonto først — åpne fanen **Filer** og legg til en leverandør.<br><br>
 
 For å laste ned filer eller mapper:<br>
 1. Åpne den tilkoblede skylagringstjenesten.<br>
 2. Naviger til mappen du vil laste ned.<br>
-3. Trykk på knappen **Flere handlinger** (`…`) øverst til høyre og velg **Velge**.<br>
-4. Merk filene eller mappene du trenger, og trykk deretter på **Laste ned**.<br><br>
+3. Trykk på knappen **Flere handlinger** (`…`) øverst til høyre og velg **Velg**.<br>
+4. Merk filene eller mappene du trenger, og trykk deretter på **Last ned**.<br><br>
 
-Nedlastinger havner i mappen **Lokale filer → Nedlastinger** og vises i **overføringskøen** — åpne den fra ikonet med roterende piler øverst til venstre på skjermen Lokale filer. Du kan endre standarddestinasjonen fra **Innstillinger → Filbehandler → Lagre nedlastede filer til** og bytte bakgrunnsoverføringer fra den samme skjermen.<br><br>
+Nedlastinger havner i mappen **Filer → Nedlastinger** og vises i **overføringskøen** — åpne den fra **Innstillinger → Filbehandler → Filoverføringsoppgaver**, eller fra **Filoverføringer**-knappen som vises i navigasjonslinjen mens overføringer pågår. Du kan endre standarddestinasjonen fra **Innstillinger → Filbehandler → Lagre nedlastede filer til** og bytte bakgrunnsoverføringer fra den samme skjermen.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan administrerer jeg filer i nettverkslagring?" closed="true" %}}
-Åpne en skymappe, trykk på **…**-knappen øverst til høyre og velg **Velge** for å gå inn i valgmodus. Avmerkingsbokser vises ved siden av hver fil og mappe slik at du kan velge ett eller mange elementer.<br><br>
+Åpne en skymappe, trykk på **…**-knappen øverst til høyre og velg **Velg** for å gå inn i valgmodus. Avmerkingsbokser vises ved siden av hver fil og mappe slik at du kan velge ett eller mange elementer.<br><br>
 
 Tilgjengelige handlinger på utvalget:<br>
-• **Redigere lydtagger** — åpne en eller flere filer i [tag-editoren](/docs/guide/evertag/evertag-guide-tag-editor/) (batchmodus for flervalg).<br>
-• **Laste ned** — kopier fil(er) eller mappe til **Lokale filer**-seksjonen.<br>
+• **Rediger lydtagger** — åpne en eller flere filer i [tag-editoren](/docs/guide/evertag/evertag-guide-tag-editor/) (batchmodus for flervalg).<br>
+• **Last ned** — kopier fil(er) eller mappe til **Filer i denne applikasjonen**-seksjonen.<br>
 • **Flytte** — flytt elementet til en annen mappe i samme skykonto.<br>
 • **Gi nytt navn** — gi nytt navn til filen eller mappen på den eksterne serveren.<br>
-• **Slette** — fjern filen eller mappen permanent fra skyen (ugjenkallelig).<br>
+• **Slett** — fjern filen eller mappen permanent fra skyen (ugjenkallelig).<br>
 • **Sorter** — sorter på nytt etter navn, størrelse eller redigeringsdato.<br>
 • **Rutenett / Liste** — bytt mellom tabell- og miniatyrvisning.<br><br>
 
@@ -217,13 +217,13 @@ Hvis det ikke er plass til alle handlinger, viser verktøylinjen en **Flere hand
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer jeg metadata for musikkfiler lagret lokalt på iPhone eller iPad?" closed="true" %}}
-Åpne **Lokale filer** og bla til seksjonen **Filer på denne iPhone** (eller iPad / Mac).<br><br>
+Åpne **Filer**-fanen og bla til seksjonen **Filer på denne iPhone** (eller iPad / Mac).<br><br>
 
 • Velg **Åpne filer…** for å velge en eller flere lydfiler hvor som helst på enheten, eller **Åpne mappe…** for å velge en hel mappe.<br>
 • Bekreft med **Åpne** — filene legges umiddelbart til editoren, **redigeres på sted** og kopieres aldri inn i Evertag.<br><br>
 
-**Hurtigtilgang til en enhetsmappe.** Hopp over valgmenyen hver gang ved å legge til en mappe i seksjonen:<br>
-1. Åpne **Lokale filer**.<br>
+**Rask tilgang til en enhetsmappe.** Hopp over valgmenyen hver gang ved å legge til en mappe i seksjonen:<br>
+1. Åpne **Filer**-fanen.<br>
 2. Bla til **Filer på denne enheten** og trykk på **Koble til en mappe**.<br>
 3. Velg musikkmappe og trykk på **Åpne**.<br><br>
 
@@ -237,7 +237,7 @@ Du kan koble til datamaskinen eller NAS-en din ved hjelp av **SMB**, **WebDAV**,
 
 **WebDAV** — samme flyt med `http://server-name` (eller `https://` for SSL). Fullstendig opplæring: [Koble til NAS-lagring via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — helt trådløst. Åpne **Tilkoblinger → Datamaskin → Koble til via Wi-Fi** og start serveren, åpne deretter URL-en som vises i datamaskinens nettleser og **dra og slipp** filer på siden. Begge enhetene må dele det samme Wi-Fi-nettverket. Fullstendig opplæring: [Overfør filer trådløst ved hjelp av Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — helt trådløst. Åpne **Filer → Datamaskin → Koble til med Wi-Fi** og start serveren, åpne deretter URL-en som vises i datamaskinens nettleser og **dra og slipp** filer på siden. Begge enhetene må dele det samme Wi-Fi-nettverket. Fullstendig opplæring: [Overfør filer trådløst ved hjelp av Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder-fildeling** (eller iTunes-fildeling på eldre macOS / Windows) — koble iPhone/iPad til datamaskinen med en kabel, åpne **Finder → din enhet → Filer → Evertag**, og dra filer til den delte mappen. Fullstendig opplæring: [Spill av lokale iTunes-filer på iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -249,13 +249,13 @@ Funksjoner som trenger internett er tydelig merket: MusicBrainz auto-søk, manue
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer jeg flere filer på en gang (batchmodus)?" closed="true" %}}
-Bruk **batchmodus** for å anvende den samme metadataendringen på mange spor på en gang. Det er to måter å starte den på:<br><br>
+Bruk **Batch-modus** for å anvende den samme metadataendringen på mange spor på en gang. Det er to måter å starte den på:<br><br>
 
 **Fra filbehandleren**<br>
 1. Åpne mappen som inneholder filene.<br>
-2. Trykk på knappen **Flere handlinger** (`…`) → **Velge**.<br>
+2. Trykk på knappen **Flere handlinger** (`…`) → **Velg**.<br>
 3. Merk filene du vil redigere.<br>
-4. Trykk på **Redigere lydtagger**.<br><br>
+4. Trykk på **Rediger lydtagger**.<br><br>
 
 **Fra tag-editoren**<br>
 1. Åpne en fil fra mappen.<br>
@@ -266,14 +266,14 @@ Gjør endringene én gang og trykk på **Lagre** — de nye verdiene skrives til
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan endrer jeg albumomslagsbildet på flere sanger på en gang?" closed="true" %}}
-Aktiver **batchmodus** (se ovenfor), trykk på **kameraikonet** på kunstverk-karusellen og velg det nye bildet — det samme kunstverket skrives inn i hver valgte fil i én lagring.<br><br>
+Aktiver **Batch-modus** (se ovenfor), trykk på **kameraikonet** på kunstverk-karusellen og velg det nye bildet — det samme kunstverket skrives inn i hver valgte fil i én lagring.<br><br>
 
 Du kan hente det nye omslagsbildet fra:<br>
-• **Fotobibliotek** — nyttig for et omslag du allerede har lagret eller skannet.<br>
+• **Bilder-bibliotek** — nyttig for et omslag du allerede har lagret eller skannet.<br>
 • **Lokale filer / Nedlastinger** — ethvert bilde som allerede er på enheten din.<br>
 • **En tilkoblet skykonto** — pek Evertag på en JPG/PNG i skyen din.<br><br>
 
-Kontroller lagret bildekvalitet fra **Innstillinger → Lydtag-editor → Albumomslag-skalering** — Liten / Middels / Stor / Ekstra stor, eller "Deaktivert" (Premium) for å beholde originalstørrelsen.<br><br>
+Kontroller lagret bildekvalitet fra **Innstillinger → Lydtaggredigerer → Albumomslag-skalering** — Liten / Middels / Stor / Ekstra stor, eller "Deaktivert" (Premium) for å beholde originalstørrelsen.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan finner jeg manglende albumillustrasjoner automatisk?" closed="true" %}}
@@ -281,15 +281,15 @@ Trykk på knappen **Søk etter albumomslag** under kunstverket i tag-editoren. E
 
 Når søkeresultatene vises, trykk lenge på bildet du liker og velg **Lagre til Bilder** i systemmenyen. Gå tilbake til Evertag, trykk på **kameraikonet** på kunstverket, velg **Fotobibliotek** og velg det lagrede bildet — omslagsbildet brukes på filen. Knappen Lagre albumkunstverk (under den samme menyen) lar deg også sikkerhetskopiere det gjeldende kunstverket til Dokumenter-mappen for gjenbruk senere.<br><br>
 
-Hvis knappen Søk etter albumomslag ikke er synlig, aktiver den under **Innstillinger → Lydtag-editor → Knapper på hovedskjermen**.<br><br>
+Hvis knappen Søk etter albumomslag ikke er synlig, aktiver den under **Innstillinger → Lydtaggredigerer → Knapper på hovedskjermen**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bruker Evertag MusicBrainz?" closed="true" %}}
 Ja. Evertags automatiske og manuelle taggsøk drives av **MusicBrainz**-databasen — ett av de største åpne musikk-metadata-prosjektene med over 50 millioner spor.<br><br>
 
 To flyter er tilgjengelige fra den nederste verktøylinjen i tag-editoren:<br>
-• **Auto-søk lydtagger** — beste-samsvar-oppslag ved hjelp av eksisterende artist / album / tittels metadata.<br>
-• **Manuelt søk lydtagger** — velg albumet, sangen og det eksakte settet med felt som skal brukes.<br><br>
+• **Automatisk søk etter lydtagger** — beste-samsvar-oppslag ved hjelp av eksisterende artist / album / tittels metadata.<br>
+• **Manuelt søk etter lydtagger** — velg albumet, sangen og det eksakte settet med felt som skal brukes.<br><br>
 
 Du kan også lagre MusicBrainz-identifikatorer direkte: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID og mer (se [Tagfelt-tilordninger](/docs/guide/evertag/evertag-tag-field-mappings/) referansen). Disse ID-ene lar andre MusicBrainz-bevisste apper (Picard, MusicBrainz Browser, Roon, Plex) kryss-referere sporene dine pålitelig.<br><br>
 {{% /ls-details %}}
@@ -325,10 +325,10 @@ For selvbetjeningssvar, sjekk [Brukerveiledningen](/docs/guide/evertag/), [Veile
 Sletting av appen fra iOS, iPadOS eller macOS fjerner **alle** filer Evertag opprettet, inkludert nedlastede sanger, bufrede miniatyrbilder, albumomslag, innstillinger, passordkoden og autentiseringstoken for tilkoblede skykontoer.<br><br>
 
 Hvis du heller vil beholde appen men frigjøre plass uten å avinstallere:<br>
-• **Innstillinger → Filbehandler → Miniatyrbilder for filer → Slett alle** — fjerner bufrede miniatyrbilder.<br>
-• **Innstillinger → Filbehandler → Slett midlertidige filer** — tømmer buffer-mappen.<br>
-• Åpne **Lokale filer → Nedlastinger** og slett individuelle filer eller mapper du ikke lenger trenger.<br>
-• Koble fra skykontoer fra **Tilkoblinger**-skjermen for å fjerne autentiseringstoken.<br><br>
+• **Innstillinger → Filbehandler → Lagring av miniatyrbilder → Slett alle** — fjerner bufrede miniatyrbilder.<br>
+• **Innstillinger → Filbehandler → Midlertidige filer → Slett alle** — tømmer buffer-mappen.<br>
+• Åpne **Filer → Nedlastinger** og slett individuelle filer eller mapper du ikke lenger trenger.<br>
+• Koble fra skykontoer fra **Filer**-fanen for å fjerne autentiseringstoken.<br><br>
 
 Skylagrerte filer fjernes aldri ved å avinstallere Evertag — de forblir på skyleverandørens servere og kan nås igjen fra enhver nettleser.<br><br>
 {{% /ls-details %}}

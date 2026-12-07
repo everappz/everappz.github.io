@@ -16,7 +16,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-## 為什麼 App Store 關鍵字決定您的下載量
+## 為什麼 App Store 關鍵字決定你的下載量
 
 **摘要：** App Store 標題、副標題和關鍵字欄位中的每個字元都會影響搜尋排名。本指南介紹每個欄位的最佳化規則，並推薦 [AppKeywords.pro](https://appkeywords.pro) — 一個免費、私密的瀏覽器端工具，可驗證中繼資料、偵測重複並匯出 JSON 用於 Fastlane 工作流程。
 
@@ -95,9 +95,9 @@ json_dict_to_meta.sh       # Converts JSON back into Fastlane folders
 
 ## 開始使用
 
-App Store 最佳化不需要昂貴的工具。透過智慧規劃和 [AppKeywords.pro](https://appkeywords.pro)，您可以在幾分鐘內提高應用程式的可見度和自然下載量。
+App Store 最佳化不需要昂貴的工具。透過智慧規劃和 [AppKeywords.pro](https://appkeywords.pro)，你可以在幾分鐘內提高應用程式的可見度和自然下載量。
 
-立即試用 — 您的下一個使用者只差一次搜尋。
+立即試用 — 你的下一個使用者只差一次搜尋。
 
 ## 為專案做出貢獻
 
@@ -112,11 +112,11 @@ App Store 最佳化不需要昂貴的工具。透過智慧規劃和 [AppKeywords
 ## 常見問題
 
 {{% ls-details title="AppKeywords.pro 真的免費嗎？" closed="true" %}}
-是的。這是一個完全開放原始碼的瀏覽器端工具，無需註冊、無廣告、無資料收集。您的中繼資料永遠不會離開裝置。
+是的。這是一個完全開放原始碼的瀏覽器端工具，無需註冊、無廣告、無資料收集。你的中繼資料永遠不會離開裝置。
 {{% /ls-details %}}
 
 {{% ls-details title="該工具支援多個 App Store 本地化嗎？" closed="true" %}}
-支援。您可以為每個地區獨立新增中繼資料，匯出包含所有語言的單個 JSON 檔案，相容 Fastlane。
+支援。你可以為每個地區獨立新增中繼資料，匯出包含所有語言的單個 JSON 檔案，相容 Fastlane。
 {{% /ls-details %}}
 
 {{% ls-details title="應該在關鍵字欄位中重複標題關鍵字嗎？" closed="true" %}}

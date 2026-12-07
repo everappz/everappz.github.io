@@ -93,7 +93,7 @@ Evermusic 9.0 lägger till en anpassningsbar flikrad och ett sidofält som du ka
 {{% /ls-details %}}
 
 {{% ls-details title="Hur anpassar jag flikraden och sidofältet i Evermusic?" closed="true" %}}
-Öppna inställningarna för användargränssnittet, välj sedan vilka objekt som visas i flikraden och sidofältet och dra dem i den ordning du vill. Du kan lägga till extra objekt så att dina favoritskärmar är ett tryck bort, och du kan fälla ihop eller expandera sektionerna Anslut, Lokala filer, Mediabibliotek och Inställningar. Spelaren och kärnskärmarna förblir alltid tillgängliga, så du kan ordna om saker fritt utan att förlora tillgången till något.
+Öppna Inställningar → Personalisering, välj sedan vilka objekt som visas i flikraden och sidofältet och dra dem i den ordning du vill. Du kan lägga till extra objekt så att dina favoritskärmar är ett tryck bort, och du kan fälla ihop eller expandera sektionerna Anslut, Lokala filer, Mediabibliotek och Inställningar. Spelaren och kärnskärmarna förblir alltid tillgängliga, så du kan ordna om saker fritt utan att förlora tillgången till något.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad gör att minimera flikraden vid rullning?" closed="true" %}}

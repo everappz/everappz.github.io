@@ -1,7 +1,7 @@
 ---
 title: "Tag-Feld-Zuordnungen"
 date: 2020-02-01
-description: "Erkunden Sie die vollständige Liste der von der Evertag-App unterstützten Audio-Tag-Felder, einschließlich interner Feldnamen und Zuordnungen zu den wichtigsten Metadatenformaten."
+description: "Erkunde die vollständige Liste der von der Evertag-App unterstützten Audio-Tag-Felder, einschließlich interner Feldnamen und Zuordnungen zu den wichtigsten Metadatenformaten."
 keywords: ["Audio-Metadaten", "Audio-Tags", "ID3-Tags", "Vorbis Comments", "MP4-Tags", "ASF-Metadaten", "Evertag Tag-Unterstützung", "Musik-Datei-Tags", "Audio-Tag-Formate"]
 tags: ["Evertag", "Audio-Tags", "Metadaten", "ID3", "Vorbis", "MP4", "ASF"]
 cascade:
@@ -13,7 +13,7 @@ Evertag unterstützt eine Vielzahl von Audio-Tag-Feldern, die in gängigen Forma
 
 Dieses Referenzhandbuch beschreibt jedes Tag-Feld, seinen internen Namen in Evertag und wie es verschiedenen Metadatenstandards zugeordnet wird.   
 
-Verwenden Sie es, um besser zu verstehen, wie Evertag Tag-Daten für Ihre Musikbibliothek organisiert und bearbeitet.
+Verwende es, um besser zu verstehen, wie Evertag Tag-Daten für deine Musikbibliothek organisiert und bearbeitet.
 
 ## AcoustID: Fingerabdruck
 - **APE (ape)**: Acoustid Fingerprint, ACOUSTID_FINGERPRINT

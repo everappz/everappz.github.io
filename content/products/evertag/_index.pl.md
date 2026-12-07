@@ -182,7 +182,7 @@ Evertag to edytor tagów muzycznych na iPhone'a i Maca, opracowany przez Everapp
 {{% ls-details title="Czym jest Evertag?" closed="true" %}}
 Evertag to potężny edytor metadanych muzycznych i menedżer okładek albumów zaprojektowany dla iOS i macOS. Daje Ci narzędzia do organizowania kolekcji muzycznej jak profesjonalista, niezależnie od tego, czy Twoje pliki są przechowywane lokalnie, czy w chmurze. Dzięki przejrzystemu interfejsowi i zaawansowanym funkcjom edycji Evertag ułatwia naprawianie brakujących tagów, dodawanie wysokiej jakości okładek i dbanie o to, aby Twoja biblioteka muzyczna wyglądała świetnie i była spójna.<br><br>
 
-Aplikacja obsługuje szeroką gamę popularnych formatów audio, w tym MP3, FLAC, WAV, M4A, WMA, OGG i wiele innych. Pozwala edytować popularne tagi, takie jak tytuł, wykonawca, album, gatunek, rok, numer utworu, a także rozszerzone pola, takie jak BPM, numer dysku, teksty, identyfikatory MusicBrainz i inne. Możesz pracować z jednym plikiem naraz lub przełączyć się na tryb zbiorczy, aby edytować wiele utworów jednocześnie — idealny do organizowania całych albumów lub playlist.<br><br>
+Aplikacja obsługuje szeroką gamę popularnych formatów audio, w tym MP3, FLAC, WAV, M4A, WMA, OGG i wiele innych. Pozwala edytować popularne tagi, takie jak tytuł, artysta, album, gatunek, rok, numer utworu, a także rozszerzone pola, takie jak BPM, numer dysku, tekst piosenki, identyfikatory MusicBrainz i inne. Możesz pracować z jednym plikiem naraz lub przełączyć się na tryb wsadowy, aby edytować wiele utworów jednocześnie — idealny do organizowania całych albumów lub playlist.<br><br>
 
 Jedną z wyróżniających się funkcji Evertag jest możliwość pobierania brakujących okładek albumów bezpośrednio z internetu lub ręcznego ich dodawania. Możesz również użyć edytora tekstów, aby dodać niesynchronizowane teksty do swoich utworów, poprawiając odtwarzanie w kompatybilnych odtwarzaczach. Aplikacja obsługuje edycję w miejscu, więc możesz modyfikować tagi audio bez konieczności kopiowania lub przenoszenia plików.<br><br>
 
@@ -204,7 +204,7 @@ Ta wersja jest świetna dla użytkowników, którzy chcą wypróbować podstawow
 **Evertag Premium (Miesięczny, Roczny lub Dożywotni)**  <br>
 Uaktualnienie do Premium usuwa reklamy i odblokowuje pełny potencjał Evertag. Otrzymujesz nieograniczony dostęp do wszystkich funkcji: edycja ponad 120 tagów, zbiorcza edycja wielu plików, naprawa kodowania i zarządzanie nieograniczoną liczbą ulubionych. Możesz podłączyć nieograniczoną liczbę usług przechowywania w chmurze, wykonywać nieograniczone automatyczne wyszukiwania tagów i wyszukiwać nieograniczoną liczbę okładek albumów.<br><br>
 
-Użytkownicy Premium uzyskują również dostęp do pełnych ustawień personalizacji, w tym możliwości zmiany ikony aplikacji i motywu. Ten plan jest idealny dla kolekcjonerów muzyki, DJ-ów lub każdego, kto zarządza dużymi bibliotekami muzycznymi na różnych urządzeniach i platformach chmurowych.<br><br>
+Użytkownicy Premium uzyskują również dostęp do pełnych ustawień personalizacji, w tym możliwości zmiany motywu. Ten plan jest idealny dla kolekcjonerów muzyki, DJ-ów lub każdego, kto zarządza dużymi bibliotekami muzycznymi na różnych urządzeniach i platformach chmurowych.<br><br>
 
 **Opcje cenowe**  <br>
 • Premium Miesięczny — $1.99/miesiąc  <br>
@@ -229,7 +229,7 @@ Możesz również odłączyć podłączone konta chmurowe w aplikacji, a token a
 {{% /ls-details %}}
 
 {{% ls-details title="Jak edytować metadane plików w lokalnie pobranej muzyce na iPhone?" closed="true" %}}
-Po zainstalowaniu aplikacji otwórz ekran „Pliki lokalne" i przewiń w dół do sekcji „Pliki na tym iPhone".<br>
+Po zainstalowaniu aplikacji otwórz kartę „Pliki" i przewiń w dół do sekcji „Pliki na tym iPhone".<br>
 Stamtąd wybierz „Otwórz pliki...", jeśli chcesz wybrać kilka plików audio, lub „Otwórz folder...", jeśli chcesz wybrać folder z muzyką.<br>
 Aplikacja przeskanuje zawartość folderu i wszystkie znalezione pliki audio zostaną zaznaczone.<br>
 Przejdź do folderu z muzyką, dotknij „Otwórz", aby potwierdzić wybór, a pliki zostaną dodane do edytora tagów.<br>
@@ -247,7 +247,7 @@ Twój folder zostanie dodany do sekcji „Pliki na tym iPhone", zapewniając szy
 {{% ls-details title="Jak dodać teksty piosenek w Evertag?" closed="true" %}}
 Możesz dodać osadzone teksty do swoich utworów w aplikacji Evertag, wykonując następujące kroki:<br><br>
 * Rozpocznij edycję pliku audio, dotykając go.<br>
-* Dotknij „Pokaż rozszerzone tagi", aby przełączyć edytor tagów na tryb zaawansowany.<br>
+* Dotknij „Wyświetl rozszerzone tagi", aby przełączyć edytor tagów na tryb zaawansowany.<br>
 * Przewiń w dół do sekcji „Teksty niesynchronizowane" i dotknij pola tekstowego.<br>
 * Dotknij elementu menu „Dodaj nową stronę".<br>
 * W sekcji „Język" wybierz język tekstu lub pozostaw puste pole, aby domyślnie użyć angielskiego.<br>
@@ -263,10 +263,10 @@ Bardziej szczegółowy poradnik dostępny tutaj:<br>
 {{% ls-details title="Jak przenieść muzykę do Evertag z mojego komputera?" closed="true" %}}
 Możesz podłączyć komputer lub osobisty NAS za pomocą SMB, WebDAV. Alternatywnie użyj Udostępniania plików iTunes do przesyłania muzyki.<br><br>
 
-Aby podłączyć komputer za pomocą protokołu **SMB**, dotknij „Połącz z przechowywaniem w chmurze" → SMB.<br>
+Aby podłączyć komputer za pomocą protokołu **SMB**, dotknij „Połącz pamięć w chmurze" → SMB.<br>
 Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL w formacie smb://adres-ip-komputera/nazwa-folderu-udostępnionego,<br>
 wprowadź login i hasło i dotknij „Gotowe".<br>
-Jeśli połączenie się powiedzie, zobaczysz podłączone przechowywanie w sekcji „Przechowywanie w chmurze".<br><br>
+Jeśli połączenie się powiedzie, zobaczysz podłączone przechowywanie w sekcji „Pamięć w chmurze".<br><br>
 
 Pełny poradnik dostępny tutaj:<br>
 [Przenieś pliki z komputera na iPhone za pomocą protokołu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -279,7 +279,7 @@ Pełny poradnik dostępny tutaj:<br>
 
 **Wi-Fi Drive** to popularna technologia, która pozwala przesyłać pliki z komputera na urządzenie iOS bezprzewodowo za pomocą przeglądarki na komputerze.<br>
 Aby użyć tej funkcji, urządzenie i komputer muszą być podłączone do tej samej sieci Wi-Fi.<br>
-Otwórz „Połączenia" → „Komputer" → „Połącz przez Wi-Fi" i włącz serwer.<br>
+Otwórz „Pliki" → „Komputer" → „Połącz przez Wi-Fi" i włącz serwer.<br>
 Następnie otwórz przeglądarkę na komputerze i wprowadź URL z aplikacji.<br>
 Możesz przeciągać i upuszczać pliki z komputera na otwartą stronę internetową, a pojawią się one na urządzeniu.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Jak pobrać pliki?" closed="true" %}}
 Zanim będziesz mógł pobierać pliki audio i edytować tagi audio, musisz podłączyć usługę przechowywania w chmurze.<br>
-Otwórz ekran „Połączenia" i dodaj dostawcę przechowywania w chmurze.<br>
+Otwórz kartę „Pliki" i dodaj dostawcę przechowywania w chmurze.<br>
 Po dodaniu możesz rozpocząć pobieranie plików do aplikacji.<br><br>
 
 Aby pobrać pliki z chmury:<br>
@@ -339,7 +339,7 @@ Po zakończeniu edycji metadanych dotknij przycisku „Zapisz" w prawym górnym 
 
 Jeśli edytujesz plik przechowywany w chmurze, aplikacja daje kilka opcji aktualizacji metadanych pliku. Te zachowania można dostosować w ustawieniach:<br><br>
 
-• **Pokaż komunikat potwierdzenia** – Gdy włączone, aplikacja wyświetli komunikat potwierdzenia przed aktualizacją pliku w chmurze.<br>
+• **Wyświetl komunikat potwierdzenia** – Gdy włączone, aplikacja wyświetli komunikat potwierdzenia przed aktualizacją pliku w chmurze.<br>
 • **Automatycznie aktualizuj metadane pliku** – Gdy włączone, aplikacja zastosuje zmiany do pliku w chmurze zaraz po zapisaniu.<br>
 • **Nie aktualizuj metadanych pliku** – Gdy włączone, aplikacja pominie aktualizację metadanych pliku w chmurze po edycji.<br><br>
 
@@ -348,7 +348,7 @@ Możesz znaleźć i zmodyfikować te opcje w ustawieniach Evertag w sekcji prefe
 
 
 {{% ls-details title="Jak dodać nowe konto?" closed="true" %}}
-Aby podłączyć usługę chmurową, otwórz kartę „Połączenia" → wybierz element menu „Połącz z przechowywaniem w chmurze" → wybierz usługę przechowywania w chmurze z listy → wprowadź swoje dane logowania i dotknij „Gotowe".<br><br>
+Aby podłączyć usługę chmurową, otwórz kartę „Pliki" → wybierz element menu „Połącz pamięć w chmurze" → wybierz usługę przechowywania w chmurze z listy → wprowadź swoje dane logowania i dotknij „Gotowe".<br><br>
 
 Jeśli napotkasz problemy, upewnij się, że Twoje połączenie internetowe jest aktywne i sprawdź login i hasło.<br><br>
 
@@ -363,7 +363,7 @@ Jeśli chcesz edytować kilka plików znajdujących się w przechowywaniu w chmu
 Po aktywacji obok każdego pliku pojawią się pola wyboru. Następnie możesz wykonywać akcje na pojedynczych plikach lub zaznaczyć wiele plików, aby zastosować akcje zbiorcze.<br><br>
 
 Dostępne akcje dla zaznaczonych plików:<br>
-• <strong>Pobierz</strong> – Pobierz plik lub folder z przechowywania w chmurze do sekcji „Pliki lokalne".<br>
+• <strong>Pobierz</strong> – Pobierz plik lub folder z przechowywania w chmurze do sekcji „Pliki w tej aplikacji".<br>
 • <strong>Przenieś</strong> – Przenieś plik lub folder do innego folderu w przechowywaniu w chmurze.<br>
 • <strong>Zmień nazwę</strong> – Zmień nazwę pliku lub folderu w zdalnym przechowywaniu.<br>
 • <strong>Usuń</strong> – Trwale usuń plik lub folder z przechowywania w chmurze.<br>
@@ -375,11 +375,11 @@ Jeśli nie ma wystarczająco dużo miejsca na wyświetlenie wszystkich opcji, po
 
 
 {{% ls-details title="Jak edytować kilka plików jako jeden plik?" closed="true" %}}
-Dzięki „trybowi zbiorczemu" możesz edytować wiele plików naraz i szybko i sprawnie stosować wspólne zmiany metadanych.<br><br>
+Dzięki „trybowi wsadowemu" możesz edytować wiele plików naraz i szybko i sprawnie stosować wspólne zmiany metadanych.<br><br>
 
-Aby aktywować tryb zbiorczy:<br>
+Aby aktywować tryb wsadowy:<br>
 • Przewiń na dół ekranu.<br>
-• Dotknij przycisku „Edytuj kilka plików jednocześnie".<br><br>
+• Dotknij przycisku „Edytuj pliki jednocześnie".<br><br>
 
 Ten tryb jest szczególnie przydatny, gdy musisz zastosować tę samą nazwę albumu, wykonawcę, gatunek lub inne pola metadanych do wielu plików audio.
 {{% /ls-details %}}

@@ -67,7 +67,7 @@ EVERAPPZ SL 在 Facebook、Instagram、YouTube、Twitter、TikTok、LinkedIn、R
 
 您可以控制您的存取權限。如果您希望撤銷對 Google Drive 帳號的存取權限，您可以隨時透過在網頁瀏覽器中開啟帳號設定頁面來實現。請按照此處列出的步驟操作：[如何中斷第三方應用程式與您的 Google 帳號的連結](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account)。此外，在應用程式設定中，您可以中斷 Google Drive 帳號的連結，所有連接資料（包括存取權杖）將從您的裝置中刪除。
 
-您可以方便地將個人檔案從連接的 Google Drive 帳號下載到您的裝置，這些檔案將被放置在應用程式文件目錄中。您可以隨時使用應用程式中內建的檔案管理員刪除這些檔案。我們的應用程式不會分享您 Google 帳號中的任何資訊。
+您可以方便地將個人檔案從連接的 Google Drive 帳號下載到您的裝置，這些檔案將被放置在應用程式文件目錄中。您可以隨時使用應用程式中內建的檔案管理器刪除這些檔案。我們的應用程式不會分享您 Google 帳號中的任何資訊。
 
 我們對從 Google API 取得的資料的使用和處理符合 [Google API 服務使用者資料政策](https://developers.google.com/terms/api-services-user-data-policy)，包括有限使用要求。
 

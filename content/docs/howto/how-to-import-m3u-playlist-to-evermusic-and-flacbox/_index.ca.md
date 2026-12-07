@@ -80,7 +80,7 @@ No obstant això, si voleu importar una llista de reproducció ubicada al vostre
 
 A causa de les polítiques de seguretat, l'aplicació només pot accedir al fitxer que seleccioneu amb el selector de fitxers del sistema. No obstant això, el fitxer de la llista de reproducció pot incloure enllaços a altres fitxers multimèdia del vostre dispositiu. Per importar una llista de reproducció del vostre dispositiu, heu de seleccionar una carpeta que contingui tant el fitxer de la llista de reproducció com tots els fitxers multimèdia vinculats. En aquest cas, l'aplicació escanejarà la carpeta seleccionada, trobarà el fitxer de la llista de reproducció, crearà la llista de pistes i l'importarà a la biblioteca de música.
 
-A més, podeu importar diverses llistes de reproducció alhora tocant el botó "Més accions" i seleccionant "Importar llistes de reproducció des d'una carpeta". L'aplicació escanejarà el contingut de la carpeta, trobarà els fitxers de llistes de reproducció compatibles i els importarà a la biblioteca.
+A més, podeu importar diverses llistes de reproducció alhora tocant el botó "Més accions", seleccionant "Importar llista de reproducció" i seleccionant diversos fitxers de llistes de reproducció. L'aplicació importarà totes les llistes de reproducció seleccionades a la biblioteca.
 
 ## Preguntes freqüents
 
@@ -97,7 +97,7 @@ El fitxer de la llista de reproducció ha de contenir camins correctes als vostr
 {{% /ls-details %}}
 
 {{% ls-details title="Puc importar diverses llistes de reproducció alhora?" closed="true" %}}
-Sí. Utilitzeu el botó Més accions i seleccioneu "Importar llistes de reproducció des d'una carpeta". L'aplicació escaneja la carpeta per trobar tots els fitxers de llistes de reproducció compatibles i els importa en un sol pas.
+Sí. Utilitzeu el botó Més accions, seleccioneu "Importar llista de reproducció" i seleccioneu diversos fitxers de llistes de reproducció. L'aplicació els importa tots en un sol pas.
 {{% /ls-details %}}
 
 {{% ls-details title="Necessito crear les llistes de reproducció manualment?" closed="true" %}}

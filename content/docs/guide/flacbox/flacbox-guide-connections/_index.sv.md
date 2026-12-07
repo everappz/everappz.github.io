@@ -25,9 +25,9 @@ På den här skärmen kan du ansluta alla källor som innehåller din musik. Du 
 ## Anslut till molnlagring
 
 - Öppna fliken **Anslutningar**.
-- Välj **Anslut till molnlagring** från menyn.
+- Välj **Anslut en molnlagring** från menyn.
 - Välj en molnlagringstjänst från listan.
-- Ange dina uppgifter på den officiella auktoriseringssidan som tillhandahålls av molnleverantören och tryck sedan på **Färdig**.
+- Ange dina uppgifter på den officiella auktoriseringssidan som tillhandahålls av molnleverantören och tryck sedan på **Klar**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox lägg till en molnlagringstjänst" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Om du stöter på problem, kontrollera din internetanslutning och ditt inloggnin
 
 ## Stödda molnlagringstjänster, medieservrar och protokoll
 
-Flacbox stöder ett exceptionellt brett utbud av källor för din musik. Allt nedan fungerar från en enda skärm för **Anslut till molnlagring**.
+Flacbox stöder ett exceptionellt brett utbud av källor för din musik. Allt nedan fungerar från en enda skärm för **Anslut en molnlagring**.
 
 **Personlig molnlagring:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,11 +81,11 @@ Du kan också ansluta din dator, personliga NAS eller andra nätverksenheter med
 
 ## Anslut till en dator med SMB
 
-- Tryck på **Anslut till molnlagring → SMB**.
+- Tryck på **Anslut en molnlagring → SMB**.
 - Ange datorns IP-adress och delade mappnamn i URL-fältet med formatet `smb://dator-ip-adress/delade-mappnamnet`.
 - Välj protokollversion: **Auto**, **SMB1** eller **SMB2**.
 - Ange ditt inloggningsnamn och lösenord (om det krävs).
-- Tryck på **Färdig**.
+- Tryck på **Klar**.
 
 Om anslutningen lyckas ser du den anslutna lagringen i avsnittet **Molnlagring**. En fullständig handledning om hur du ansluter din Mac eller PC med SMB finns [här](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -101,27 +101,27 @@ Du kan också dela ett musikbibliotek som finns på din Windows-PC eller personl
 
 ## Anslut till en NAS eller server med FTP, FTPS eller SFTP
 
-Flacbox stöder också de klassiska filöverföringsprotokollen. För att ansluta en server via FTP eller FTPS, tryck på **Anslut till molnlagring → FTP**, ange värd-URL:en i formatet `ftp://servernamn` (eller `ftps://servernamn` för en krypterad anslutning), ange ditt inloggningsnamn och lösenord och tryck sedan på **Färdig**. För **SFTP** (SSH-filöverföringsprotokoll), välj **SFTP** i stället och ange antingen ett lösenord eller ett SSH-nyckelpar. Båda fungerar med NAS-enheter, Linux-värdar och alla servrar som har en FTP / FTPS / SSH-daemon.
+Flacbox stöder också de klassiska filöverföringsprotokollen. För att ansluta en server via FTP eller FTPS, tryck på **Anslut en molnlagring → FTP**, ange värd-URL:en i formatet `ftp://servernamn` (eller `ftps://servernamn` för en krypterad anslutning), ange ditt inloggningsnamn och lösenord och tryck sedan på **Klar**. För **SFTP** (SSH-filöverföringsprotokoll), välj **SFTP** i stället och ange antingen ett lösenord eller ett SSH-nyckelpar. Båda fungerar med NAS-enheter, Linux-värdar och alla servrar som har en FTP / FTPS / SSH-daemon.
 
 ## Anslut till en NFS-resurs
 
-Flacbox inkluderar stöd för **NFS** (Network File System) — praktiskt för Linux-värdar, BSD-servrar och NAS-enheter som föredrar att exponera musikbibliotek via NFS i stället för SMB. Välj **NFS** i menyn **Anslut till molnlagring**, ange serveradressen och den exporterade sökvägen och tryck på **Färdig**.
+Flacbox inkluderar stöd för **NFS** (Network File System) — praktiskt för Linux-värdar, BSD-servrar och NAS-enheter som föredrar att exponera musikbibliotek via NFS i stället för SMB. Välj **NFS** i menyn **Anslut en molnlagring**, ange serveradressen och den exporterade sökvägen och tryck på **Klar**.
 
 ## Anslut en Plex Media Server
 
-Flacbox kan ansluta direkt till en Plex Media Server och bläddra i ditt musikbibliotek efter Artister, Album, Genrer och Spellistor. Tryck på **Anslut till molnlagring → Plex**, logga in med ditt Plex-konto, välj en server, och biblioteket visas bredvid dina molntjänster. Plex-servrar på samma lokala nätverk identifieras också automatiskt i avsnittet **Tillgängliga enheter**.
+Flacbox kan ansluta direkt till en Plex Media Server och bläddra i ditt musikbibliotek efter Artister, Album, Genrer och Spellistor. Tryck på **Anslut en molnlagring → Plex**, logga in med ditt Plex-konto, välj en server, och biblioteket visas bredvid dina molntjänster. Plex-servrar på samma lokala nätverk identifieras också automatiskt i avsnittet **Tillgängliga enheter**.
 
 ## Anslut en Jellyfin- eller Emby-server
 
-Både **Jellyfin** (öppen källkod) och **Emby** (kommersiell) medieservrar fungerar nativt i Flacbox. Tryck på **Anslut till molnlagring → Jellyfin** eller **Emby**, ange din server-URL (något som `http://server-ip:8096`) och dina uppgifter, och ditt musikbibliotek är klart att strömma. Precis som med Plex listas bibliotek på det lokala nätverket automatiskt under **Tillgängliga enheter**.
+Både **Jellyfin** (öppen källkod) och **Emby** (kommersiell) medieservrar fungerar nativt i Flacbox. Tryck på **Anslut en molnlagring → Jellyfin** eller **Emby**, ange din server-URL (något som `http://server-ip:8096`) och dina uppgifter, och ditt musikbibliotek är klart att strömma. Precis som med Plex listas bibliotek på det lokala nätverket automatiskt under **Tillgängliga enheter**.
 
 ## Anslut en Subsonic- eller Navidrome-server
 
-Flacbox stöder Subsonic API, vilket innebär att det fungerar med **Subsonic** själv, **Navidrome** och alla andra Subsonic-kompatibla servrar — inklusive Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tryck på **Anslut till molnlagring → Subsonic**, ange server-URL och uppgifter, och biblioteket visas på anslutningsskärmen. Det här är det enklaste sättet att ge Flacbox tillgång till en självhostad musiksamling utan att exponera den underliggande filresursen.
+Flacbox stöder Subsonic API, vilket innebär att det fungerar med **Subsonic** själv, **Navidrome** och alla andra Subsonic-kompatibla servrar — inklusive Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tryck på **Anslut en molnlagring → Subsonic**, ange server-URL och uppgifter, och biblioteket visas på anslutningsskärmen. Det här är det enklaste sättet att ge Flacbox tillgång till en självhostad musiksamling utan att exponera den underliggande filresursen.
 
 ## Anslut till S3-kompatibel objektlagring
 
-För självhostare och audiofiler som använder molnobjektlagring inkluderar Flacbox en S3-kompatibel anslutning. Tryck på **Anslut till molnlagring → S3-lagring**, ange sedan slutpunkts-URL, region, åtkomstnyckel, hemlig nyckel och bucketnamn. Det fungerar med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces och alla andra tjänster som exponerar en S3-API-slutpunkt.
+För självhostare och audiofiler som använder molnobjektlagring inkluderar Flacbox en S3-kompatibel anslutning. Tryck på **Anslut en molnlagring → S3-lagring**, ange sedan slutpunkts-URL, region, åtkomstnyckel, hemlig nyckel och bucketnamn. Det fungerar med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces och alla andra tjänster som exponerar en S3-API-slutpunkt.
 
 ## Tillgängliga enheter
 
@@ -144,7 +144,7 @@ Wi-Fi Drive är en bekväm teknik som möjliggör trådlösa filöverföringar f
 ### Aktivera Wi-Fi Drive
 
 - Öppna applikationen och gå till fliken **Anslutningar**.
-- Välj **Anslut via Wi-Fi** för att komma åt Wi-Fi Drive-huvudskärmen.
+- Välj **Anslut med Wi-Fi** för att komma åt Wi-Fi Drive-huvudskärmen.
 - (Valfritt) Ange ett användarnamn och lösenord för den inbyggda webbservern för att skydda åtkomsten.
 - Tryck på **Starta Wi-Fi Drive** för att aktivera Wi-Fi Drive.
 
@@ -191,15 +191,15 @@ När du har anslutit en molnlagringstjänst trycker du på dess ikon för att vi
 Det övre verktygsfältet, som är bekvämt placerat under navigeringsfältet, erbjuder flera användbara åtgärder för enkel åtkomst. Du kan visa eller dölja det med en enkel svep-ned-gest.
 
 - **Sök** — utför en snabbsökning i den aktuella katalogen, vilket gör det enkelt att hitta specifika filer eller mappar.
-- **Fortsätt uppspelning** — om det är aktiverat i appinställningarna återställer detta ljudspelarens kö och den senaste mediepositionen för den aktuella mappen. Ett praktiskt sätt att fortsätta där du slutade.
-- **Spela alla** — skannar den aktuella mappen och dess undermappar och lägger sedan till alla hittade ljudfiler i en ny spelarkö. Användbart när du vill spela varje spår i en katalog.
-- **Blanda alla** — som Spela alla, men blandar filerna innan de läggs till i ljudspelarens kö. Bra för att återupptäcka en gammal musikmapp.
+- **Fortsätt uppspelningen** — om det är aktiverat i appinställningarna återställer detta ljudspelarens kö och den senaste mediepositionen för den aktuella mappen. Ett praktiskt sätt att fortsätta där du slutade.
+- **Spela allt** — skannar den aktuella mappen och dess undermappar och lägger sedan till alla hittade ljudfiler i en ny spelarkö. Användbart när du vill spela varje spår i en katalog.
+- **Blanda allt** — som Spela allt, men blandar filerna innan de läggs till i ljudspelarens kö. Bra för att återupptäcka en gammal musikmapp.
 
 ## Mappalternativ
 
 När du öppnar en mapp hittar du en praktisk uppsättning åtgärder genom att trycka på knappen **"..."** i det övre högra hörnet.
 
-- **Välja** — aktivera filvalläge. Det låter dig välja en eller flera filer i mappen och utföra åtgärder på hela urvalet.
+- **Välj** — aktivera filvalläge. Det låter dig välja en eller flera filer i mappen och utföra åtgärder på hela urvalet.
 - **Ny mapp** — skapa en ny mapp i den aktuella mappen. Bra för att hålla ditt bibliotek välstrukturerat.
 - **Aktivera offline-läge** — aktivera offline-läge för den aktuella mappen. Offline-läge går bortom enkel nedladdning: det övervakar aktivt mappen efter ändringar. Om du lägger till nya filer online visas de automatiskt på din enhet.
 - **Ladda upp filer** — ladda upp filer från din enhet till den onlinemappen. Det gör dem tillgängliga var som helst via samma molntjänst.
@@ -211,9 +211,9 @@ När du öppnar en mapp hittar du en praktisk uppsättning åtgärder genom att 
 
 När du behöver hantera flera filer i din molnlagring, använd **Markeringsläge** för att effektivisera dina åtgärder:
 
-- **Aktivera markeringsläge** — tryck på knappen **"..."** i det övre högra hörnet och välj **Välja**.
+- **Aktivera markeringsläge** — tryck på knappen **"..."** i det övre högra hörnet och välj **Välj**.
 - **Välj filer** — kryssrutor visas bredvid varje fil och mapp. Tryck för att välja ett eller flera objekt.
-- **Utför åtgärder** — när du har valt filerna eller mapparna får du tillgång till Spela härnäst, Spela senare, Lägg till i musikbibliotek, Lägg till i en spellista, Kopiera, Ladda upp, Flytta, Byt namn och Ta bort.
+- **Utför åtgärder** — när du har valt filerna eller mapparna får du tillgång till Spela nästa, Spela senare, Lägg till i biblioteket, Lägg till i spellista, Kopiera, Ladda upp, Flytta, Byt namn och Ta bort.
 
 Om du hellre vill behandla ansluten molnlagring som skrivskyddad (för att förhindra oavsiktliga borttagningar), aktivera Inställningar → Filhanteraren → Redigera onlinefiler → Av för att dölja alla destruktiva åtgärder från gränssnittet.
 
@@ -221,10 +221,10 @@ Om du hellre vill behandla ansluten molnlagring som skrivskyddad (för att förh
 
 Tryck på ikonen **"..."** nära en fils titel för att visa åtgärdsmenyn:
 
-- **Spela härnäst** — lägg in filen överst i spelarkön, så den spelas direkt efter det aktuella spåret.
+- **Spela nästa** — lägg in filen överst i spelarkön, så den spelas direkt efter det aktuella spåret.
 - **Spela senare** — lägg till filen längst ned i spelarkön.
-- **Lägg till i musikbibliotek** — inkludera filen i ditt musikbibliotek, organiserat efter artist, album, genre eller kompositör.
-- **Lägg till i en spellista** — lägg till filen i en befintlig spellista eller skapa en ny.
+- **Lägg till i biblioteket** — inkludera filen i ditt musikbibliotek, organiserat efter artist, album, genre eller kompositör.
+- **Lägg till i spellista** — lägg till filen i en befintlig spellista eller skapa en ny.
 - **Redigera ljudtaggar** — öppna den inbyggda taggredigeraren för att ändra metadata. För onlinefiler laddas spåret temporärt ner, redigeras och laddas sedan upp igen när du bekräftar.
 - **Lägg till i favoriter** — lägg till filen i din favoritlista för snabb åtkomst.
 - **Ladda ner** — ladda ner filen eller mappen till din enhet för offline-användning.
@@ -243,17 +243,17 @@ Om listan med åtgärder överskrider det tillgängliga skärmutrymmet, rulla ba
 
 För varje mapp i din molnlagring finns ett brett urval av åtgärder tillgängliga genom att trycka på ikonen **"..."** bredvid mapptiteln. Om du inte ser alla åtgärder, rulla ned för att visa fler.
 
-- **Spela alla** — ersätt den aktuella spelarkön med allt innehåll i den valda mappen.
-- **Spela härnäst** — lägg till hela mappen överst i spelarkön.
+- **Spela allt** — ersätt den aktuella spelarkön med allt innehåll i den valda mappen.
+- **Spela nästa** — lägg till hela mappen överst i spelarkön.
 - **Spela senare** — lägg till mappinnehållet längst ned i spelarkön.
-- **Lägg till i musikbibliotek** — inkludera mappens innehåll i ditt musikbibliotek.
+- **Lägg till i biblioteket** — inkludera mappens innehåll i ditt musikbibliotek.
 - **Lägg till i spellista** — lägg till hela mappen i en spellista. Du har också möjlighet att skapa en ny spellista; dess namn fylls i automatiskt från mappnamnet.
 - **Lägg till i favoriter** — lägg till mappen i dina favoriter för snabb åtkomst.
 - **Aktivera offline-läge** — utöver en enkel nedladdning övervakar detta kontinuerligt mappen efter nya filer och laddar automatiskt ner dem när de visas online.
 - **Ladda ner** — ladda ner allt innehåll i mappen till din enhet för offline-åtkomst.
 - **Byt namn** — byt namn på mappen direkt på fjärrlagringen.
 - **Flytta** — flytta mappen till en annan plats i din molnlagring.
-- **Arkivera (ZIP)** — packa ihop mappinnehållet till en enda ZIP-fil (premiumfunktion).
+- **Lägg till i arkiv** — packa ihop mappinnehållet till en enda ZIP-fil (premiumfunktion).
 - **Ta bort** — ta bort mappen och dess innehåll permanent från din molnlagring. **Den här åtgärden kan inte ångras.**
 
 ## Snabbåtkomst

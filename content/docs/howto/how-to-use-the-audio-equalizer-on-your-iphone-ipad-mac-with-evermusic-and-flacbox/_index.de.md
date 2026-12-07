@@ -1,6 +1,6 @@
 ---
-title: "So verwenden Sie den Audio-Equalizer auf Ihrem iPhone, iPad oder Mac mit Evermusic und Flacbox"
-description: "Passen Sie Ihre Musik mit dem 10-Band-Audio-Equalizer in Evermusic und Flacbox an. Erfahren Sie, wie Sie Frequenzbänder feinabstimmen, Voreinstellungen anwenden, die Lautstärke verstärken und Konfigurationen verwalten."
+title: "So verwendest du den Audio-Equalizer auf deinem iPhone, iPad oder Mac mit Evermusic und Flacbox"
+description: "Passe deine Musik mit dem 10-Band-Audio-Equalizer in Evermusic und Flacbox an. Erfahre, wie du Frequenzbänder feinabstimmen, Voreinstellungen anwenden, die Lautstärke verstärken und Konfigurationen verwalten."
 date: 2022-03-18
 readingTime: 2
 tags: ["Musik", "Audio", "Equalizer", "10-Band", "Verstärkung", "Konfiguration", "Vorverstärker", "Genre"]
@@ -12,9 +12,9 @@ keywords: ["Audio-Equalizer iPhone", "Evermusic EQ-Voreinstellungen", "Flacbox 1
 
 **Zusammenfassung:** Evermusic und Flacbox enthalten einen professionellen 10-Band-Audio-Equalizer mit Voreinstellungen (Rock, Hip-Hop, Bass Booster und mehr), Erstellung benutzerdefinierter Voreinstellungen und einen Vorverstärker zur Lautstärkeverstärkung. Verfügbar auf iPhone, iPad und Mac.
 
-Wenn es um Audio-Player geht, kann der richtige Equalizer den entscheidenden Unterschied für Ihr Musikerlebnis ausmachen. Unsere Audio-Apps, **Evermusic** und **Flacbox**, zeichnen sich als voll ausgestattete Player mit einem professionellen 10-Band-Equalizer und einer Reihe aufregender Funktionen aus.
+Wenn es um Audio-Player geht, kann der richtige Equalizer den entscheidenden Unterschied für dein Musikerlebnis ausmachen. Unsere Audio-Apps, **Evermusic** und **Flacbox**, zeichnen sich als voll ausgestattete Player mit einem professionellen 10-Band-Equalizer und einer Reihe aufregender Funktionen aus.
 
-In einer perfekten Welt, in der Musikdateien und Kopfhörer makellos sind, mag ein Equalizer unnötig erscheinen. Allerdings beinhaltet unser Alltag oft weniger als ideale Hörumgebungen — Pendeln, Training oder Spaziergänge durch laute Stadtstraßen. Diese Situationen, kombiniert mit den Einschränkungen von Standard-Kopfhörern, erfordern die Kraft von EQ-Anpassungen. Ein Equalizer ermöglicht es Ihnen, die Frequenzbalance feinzutunen, unvollkommene Kopfhörer oder Lautsprecher zu kompensieren und sich an Hintergrundgeräusche anzupassen. Ob Sie Bass und Höhen für eine Party-Atmosphäre verstärken oder den Klang für eine DJ-Session feinabstimmen — unser Equalizer bietet kreative Audioverbesserung, um Ihr Hörerlebnis zu steigern.
+In einer perfekten Welt, in der Musikdateien und Kopfhörer makellos sind, mag ein Equalizer unnötig erscheinen. Allerdings beinhaltet unser Alltag oft weniger als ideale Hörumgebungen — Pendeln, Training oder Spaziergänge durch laute Stadtstraßen. Diese Situationen, kombiniert mit den Einschränkungen von Standard-Kopfhörern, erfordern die Kraft von EQ-Anpassungen. Ein Equalizer ermöglicht es dir, die Frequenzbalance feinzutunen, unvollkommene Kopfhörer oder Lautsprecher zu kompensieren und sich an Hintergrundgeräusche anzupassen. Ob du Bass und Höhen für eine Party-Atmosphäre verstärken oder den Klang für eine DJ-Session feinabstimmen — unser Equalizer bietet kreative Audioverbesserung, um dein Hörerlebnis zu steigern.
 
 ## Wie funktioniert der Equalizer in Evermusic und Flacbox?
 
@@ -22,48 +22,48 @@ Unsere Apps verfügen über einen leistungsstarken 10-Band-Equalizer, der präzi
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_f94a834da7c84eb8bdf2494086527bb6~mv2.png" width="400" >}}
 
-**Frequenzsteuerung:** Der Equalizer umfasst 10 verschiedene Frequenzen von 32 Hz bis 16 kHz. Passen Sie die Verstärkung für jede Frequenz mit intuitiven Schiebereglern an.
+**Frequenzsteuerung:** Der Equalizer umfasst 10 verschiedene Frequenzen von 32 Hz bis 16 kHz. Passe die Verstärkung für jede Frequenz mit intuitiven Schiebereglern an.
 
-**Voreinstellungen:** Wählen Sie aus einer Vielzahl vordefinierter Equalizer-Voreinstellungen, darunter Acoustic, Bass Booster, Hip-Hop, Rock und mehr.
+**Voreinstellungen:** Wähle aus einer Vielzahl vordefinierter Equalizer-Voreinstellungen, darunter Acoustic, Bass Booster, Hip-Hop, Rock und mehr.
 
-**Eigene Voreinstellungen erstellen:** Fühlen Sie sich kreativ? Erstellen und speichern Sie Ihre benutzerdefinierten Equalizer-Voreinstellungen, die zu Ihren einzigartigen Vorlieben oder Audiogeräten passen.
+**Eigene Voreinstellungen erstellen:** Fühlst du dich kreativ? Erstelle und speichere deine benutzerdefinierten Equalizer-Voreinstellungen, die zu deinen einzigartigen Vorlieben oder Audiogeräten passen.
 
-**Vorverstärker-Verstärkung:** Wenn Ihrem Track Lautstärke fehlt, verwenden Sie den Vorverstärker-Schieberegler, um die Ausgabe zu verstärken und einen lauteren, klareren Klang zu genießen.
+**Vorverstärker-Verstärkung:** Wenn deinem Track Lautstärke fehlt, verwende den Vorverstärker-Schieberegler, um die Ausgabe zu verstärken und einen lauteren, klareren Klang zu genießen.
 
-**Audio-Pegelanzeigen:** Sobald der Song abgespielt wird, können Sie die Ausgangspegelanzeigen überprüfen und die Vorverstärkerverstärkung entsprechend anpassen.
+**Audio-Pegelanzeigen:** Sobald der Song abgespielt wird, kannst du die Ausgangspegelanzeigen überprüfen und die Vorverstärkerverstärkung entsprechend anpassen.
 
 ## Aktivierung des Equalizers in Evermusic und Flacbox
 
 Es ist kinderleicht, den Equalizer in unseren Apps zu aktivieren und anzupassen:
 
-1. Öffnen Sie den **Audio-Player**-Bildschirm in Evermusic oder Flacbox.  
-2. Tippen Sie auf das **Equalizer-Symbol** am unteren Bildschirmrand.  
-3. Schalten Sie den Schalter oben um, um den Equalizer zu aktivieren.  
-   (Alternativ gehen Sie zu **Einstellungen > Audio-Player > Audio-Equalizer**)
+1. Öffne den **Audioplayer**-Bildschirm in Evermusic oder Flacbox.  
+2. Tippe auf das **Equalizer-Symbol** am unteren Bildschirmrand.  
+3. Schalte den Schalter oben um, um den Equalizer zu aktivieren.  
+   (Alternativ gehe zu **Einstellungen > Audioplayer > Audio-Equalizer**)
 
-4. Wählen Sie aus der Auswahl an Voreinstellungsoptionen im Pop-up-Menü.
+4. Wähle aus der Auswahl an Voreinstellungsoptionen im Pop-up-Menü.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_165ec4812bde419cb824d130c581fd3f~mv2.png" width="400" >}}
 
-5. Verfeinern Sie Ihren Klang, indem Sie die Frequenzregler nach oben oder unten ziehen, um die Lautstärke in Dezibel anzupassen.
+5. Verfeinere deinen Klang, indem du die Frequenzregler nach oben oder unten ziehen, um die Lautstärke in Dezibel anzupassen.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_bb5f312caf63466aac3e0d6cfd274d38~mv2.png" width="400" >}}
 
-6. Speichern Sie Ihre einzigartige Equalizer-Konfiguration für zukünftiges Hören.
+6. Speichere deine einzigartige Equalizer-Konfiguration für zukünftiges Hören.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Für eine zusätzliche Lautstärkeverstärkung verwenden Sie den **Vorverstärker**-Schieberegler.
+7. Für eine zusätzliche Lautstärkeverstärkung verwende den **Vorverstärker**-Schieberegler.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 
 ## Voreinstellungskonfigurationen verwalten
 
-Tippen Sie in der oberen linken Ecke des Equalizer-Bildschirms auf die Schaltfläche **Weitere Aktionen** (drei Punkte), um auf erweiterte Optionen zuzugreifen:
+Tippe in der oberen linken Ecke des Equalizer-Bildschirms auf die Schaltfläche **Weitere Aktionen** (drei Punkte), um auf erweiterte Optionen zuzugreifen:
 
 - **Konfiguration importieren:** Eine gespeicherte Equalizer-Datei laden.  
-- **Konfiguration exportieren:** Ihre Voreinstellungen in einer Datei speichern.  
-- **Konfiguration bearbeiten:** Ihre gespeicherten Voreinstellungen sortieren und organisieren.  
+- **Konfiguration exportieren:** Deine Voreinstellungen in einer Datei speichern.  
+- **Konfiguration bearbeiten:** Deine gespeicherten Voreinstellungen sortieren und organisieren.  
 - **Alle Konfigurationen zurücksetzen:** Standardwerte wiederherstellen und alle benutzerdefinierten Voreinstellungen entfernen.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_342cfe573a0b428285cc42a95dfaa6c6~mv2.png" width="400" >}}
@@ -97,11 +97,11 @@ Evermusic und Flacbox enthalten 22 integrierte Voreinstellungen. Die 10 Bänder 
 | Treble Reducer | 0 | 0 | 0 | 0 | 0 | -1.3 | -2.5 | -3.5 | -4.3 | -5.5 |
 | Vocal Booster | -1.5 | -3.0 | -3.0 | +1.5 | +3.8 | +3.8 | +3.0 | +1.5 | 0 | -1.5 |
 
-Sie können jede Voreinstellung als Ausgangspunkt verwenden und einzelne Bänder nach Ihrem Geschmack anpassen. Verwenden Sie die Echtzeit-Pegelanzeigen, um die Ausgabe zu überprüfen und Verzerrungen zu vermeiden.
+Du kannst jede Voreinstellung als Ausgangspunkt verwenden und einzelne Bänder nach deinem Geschmack anpassen. Verwende die Echtzeit-Pegelanzeigen, um die Ausgabe zu überprüfen und Verzerrungen zu vermeiden.
 
 ## Fazit
 
-Verbessern Sie Ihr Musikerlebnis, passen Sie Ihren Klang an jedes Szenario an und genießen Sie den perfekten Sound mit dem vielseitigen Equalizer in Evermusic und Flacbox.
+Verbessere dein Musikerlebnis, passe deinen Klang an jedes Szenario an und genieße den perfekten Sound mit dem vielseitigen Equalizer in Evermusic und Flacbox.
 
 ## Häufig gestellte Fragen
 
@@ -110,15 +110,15 @@ Ja. Der 10-Band-EQ in Evermusic und Flacbox funktioniert mit MP3, FLAC, AAC, WAV
 {{% /ls-details %}}
 
 {{% ls-details title="Gelten die EQ-Einstellungen für alle Songs?" closed="true" %}}
-Ja. Sobald Sie den Equalizer aktivieren und eine Voreinstellung auswählen, gilt sie für die gesamte Wiedergabe, bis Sie sie ändern oder ausschalten.
+Ja. Sobald du den Equalizer aktivierst und eine Voreinstellung auswählst, gilt sie für die gesamte Wiedergabe, bis du sie änderst oder ausschaltest.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich mehr als eine benutzerdefinierte Voreinstellung erstellen?" closed="true" %}}
-Ja. Sie können mehrere benutzerdefinierte Voreinstellungen erstellen, speichern und zwischen ihnen wechseln. Verwenden Sie die Exportfunktion, um sie zu sichern.
+Ja. Du kannst mehrere benutzerdefinierte Voreinstellungen erstellen, speichern und zwischen ihnen wechseln. Verwende die Exportfunktion, um sie zu sichern.
 {{% /ls-details %}}
 
 {{% ls-details title="Verursacht der Vorverstärker Verzerrungen?" closed="true" %}}
-Das kann er, wenn er zu hoch eingestellt ist. Beobachten Sie die Audio-Pegelanzeigen während der Anpassung. Wenn die Pegel clippen (den oberen Bereich erreichen), reduzieren Sie die Vorverstärkerverstärkung leicht.
+Das kann er, wenn er zu hoch eingestellt ist. Beobachte die Audio-Pegelanzeigen während der Anpassung. Wenn die Pegel clippen (den oberen Bereich erreichen), reduziere die Vorverstärkerverstärkung leicht.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist der Equalizer in sowohl Evermusic als auch Flacbox verfügbar?" closed="true" %}}
@@ -126,5 +126,5 @@ Ja. Beide Apps enthalten denselben 10-Band-Equalizer mit Voreinstellungen, benut
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich meine EQ-Voreinstellungen mit jemand anderem teilen?" closed="true" %}}
-Ja. Verwenden Sie die Option Konfiguration exportieren, um Ihre Voreinstellungen in einer Datei zu speichern, und teilen Sie diese. Die andere Person kann sie mit der Option Konfiguration importieren importieren.
+Ja. Verwende die Option Konfiguration exportieren, um deine Voreinstellungen in einer Datei zu speichern, und teile diese. Die andere Person kann sie mit der Option Konfiguration importieren importieren.
 {{% /ls-details %}}

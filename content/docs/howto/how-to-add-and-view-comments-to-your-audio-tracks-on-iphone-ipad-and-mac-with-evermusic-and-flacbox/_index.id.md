@@ -20,7 +20,7 @@ Untuk mulai menambahkan komentar, cukup gunakan editor tag audio bawaan. Saat tr
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Dari opsi yang tersedia, pilih item menu «Mengedit tag audio».
+Dari opsi yang tersedia, pilih item menu «Edit tag audio».
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Tingkatkan komentar Anda ke level berikutnya dengan menyisipkan penanda waktu. M
 Setelah Anda menyusun komentar dan menambahkan penanda waktu, ketukan sederhana pada «Simpan» menerapkan perubahan dengan mulus. Komentar Anda sekarang terintegrasi ke dalam metadata trek, siap meningkatkan pengalaman mendengarkan Anda.
 
 ## Cara Melihat Komentar
-Evermusic dan Flacbox membuat akses dan menikmati komentar Anda saat mendengarkan musik menjadi mudah. Di layar pemutar, ketuk tombol tiga titik di sudut kanan atas (dalam gaya Modern) dan pilih «Komentar» dari menu. Layar «Komentar» layar penuh muncul, menyajikan komentar Anda dengan cara yang menarik secara visual dan terorganisir.
+Evermusic dan Flacbox membuat akses dan menikmati komentar Anda saat mendengarkan musik menjadi mudah. Di layar pemutar, ketuk tombol tiga titik di sudut kanan atas (dalam gaya Modern) dan pilih «Lirik» dari menu. Layar «Komentar» layar penuh muncul, menyajikan komentar Anda dengan cara yang menarik secara visual dan terorganisir.
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Jika Anda telah menambahkan komentar berwaktu, saksikan aplikasi dengan cerdas m
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Mengaktifkan Tombol «Komentar»
-Bagi mereka yang sering menggunakan fitur ini, Evermusic dan Flacbox menawarkan cara yang lebih nyaman untuk mengaktifkannya. Di layar pemutar, ketuk tombol tiga titik di kanan atas dan pilih «Pengaturan». Di layar «Pengaturan pemutar audio» pilih «Personalisasi».
+## Mengaktifkan Tombol «Lirik»
+Bagi mereka yang sering menggunakan fitur ini, Evermusic dan Flacbox menawarkan cara yang lebih nyaman untuk mengaktifkannya. Di layar pemutar, ketuk tombol tiga titik di kanan atas dan pilih «Pengaturan». Di layar «Pengaturan» pilih «Personalisasi».
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Gulir ke bawah ke bagian «Tombol di layar utama». Centang kotak di samping «Komentar» untuk mengintegrasikan fitur ini ke layar utama Anda dengan mulus.
+Gulir ke bawah ke bagian «Tindakan pada layar utama». Centang kotak di samping «Lirik» untuk mengintegrasikan fitur ini ke layar utama Anda dengan mulus.
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Beralih Antar Mode
-Sekarang, di layar pemutar, ketuk tombol «Mode tampilan» di bagian bawah layar di samping ikon «Equalizer» untuk beralih antara mode «Antrean pemutar audio», «Komentar», dan «Artwork». Kustomisasi ini menambahkan lapisan personalisasi ekstra pada eksplorasi musik Anda.
+Sekarang, di layar pemutar, ketuk tombol «Mode tampilan» di bagian bawah layar di samping ikon «Equalizer» untuk beralih antara mode «Antrean pemutar audio», «Lirik», dan «Artwork». Kustomisasi ini menambahkan lapisan personalisasi ekstra pada eksplorasi musik Anda.
 
 ![Gambar](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

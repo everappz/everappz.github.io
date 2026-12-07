@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Editor tagů** je hlavní obrazovka aplikace Evertag, kde můžete zobrazovat a upravovat metadata audio souborů. Tuto obrazovku otevřete klepnutím na soubor ze sekce **Místní soubory** nebo z libovolného připojeného účtu **cloudového úložiště**.
+**Editor tagů** je hlavní obrazovka aplikace Evertag, kde můžete zobrazovat a upravovat metadata audio souborů. Na iPhonu je to karta **Editor**. Tuto obrazovku otevřete klepnutím na soubor z karty **Soubory** nebo z libovolného připojeného účtu **cloudového úložiště**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obrazovka Editoru tagů Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,9 +25,9 @@ Evertag poskytuje dva režimy úprav:
 - **Režim jednoho souboru**  
   - Procházení mezi soubory přejetím doleva nebo doprava na karuselu obalů.  
 
-- **Hromadný režim**  
+- **Režim dávkového zpracování**  
   - Úprava více souborů najednou a aplikace sdílených metadat.  
-  - Pro aktivaci se posuňte dolů a klepněte na **Upravit více souborů současně**.
+  - Pro aktivaci se posuňte dolů a klepněte na **Upravit soubory současně**.
 
 ## Režim jednoho souboru
 
@@ -35,13 +35,13 @@ Ve výchozím nastavení aplikace otevírá editor tagů v režimu jednoho soubo
 
 **Název skladby, Podtitul, Interpret alba, Album, Interpret, Skladatel, Performer, Žánr, Komentář, Tempo, Podcast, Kompilace, Číslo disku, Číslo skladby, Celkem skladeb, Hodnocení, Rok**
 
-Pro přístup ke všem dostupným tagům se posuňte dolů na obrazovce a klepněte na možnost **Zobrazit rozšířené tagy**. Tím se editor přepne do rozšířeného režimu, který umožňuje upravovat více než **120 polí metadat**, včetně **MusicBrainz tagů**, **Textů**, **Poradních hodnocení**, hodnot replay-gain, pořadí řazení, metadat podcastů a dalšího. Použijte **Nastavení → Editor audio tagů → Tlačítka na hlavní obrazovce** pro trvalé přepnutí Zobrazit rozšířené tagy, aby bylo vždy zapnuté.
+Pro přístup ke všem dostupným tagům se posuňte dolů na obrazovce a klepněte na možnost **Zobrazit rozšířené tagy**. Tím se editor přepne do rozšířeného režimu, který umožňuje upravovat více než **120 polí metadat**, včetně **MusicBrainz tagů**, **Textů písní**, **Poradních hodnocení**, hodnot replay-gain, pořadí řazení, metadat podcastů a dalšího. Použijte **Nastavení → Editor audio tagů → Tlačítka na hlavní obrazovce** pro trvalé přepnutí Zobrazit rozšířené tagy, aby bylo vždy zapnuté.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel akcí na spodní části" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
 {{< /cards >}}
 
-## Hromadný režim
+## Režim dávkového zpracování
 
 Do hromadných úprav lze vstoupit dvěma způsoby:
 
@@ -60,7 +60,7 @@ Po úpravách klepněte na **Uložit** pro použití změn.
 
 ## Úprava textů
 
-Rozšířený editor zpřístupňuje pole **Texty**. Klepnutím na něj otevřete seznam textů — každý záznam textů má vlastní jazyk a popis, takže jedna skladba může ukládat několik překladů.
+Rozšířený editor zpřístupňuje pole **Texty písní**. Klepnutím na něj otevřete seznam textů — každý záznam textů má vlastní jazyk a popis, takže jedna skladba může ukládat několik překladů.
 
 Texty nemusíte psát od nuly. Editor obsahuje zkratky pro vyhledávání jedním klepnutím k nejoblíbenějším databázím textů na webu, předvyplněné aktuálním interpretem a názvem skladby:
 
@@ -145,7 +145,7 @@ Další možnosti úprav jsou dostupné prostřednictvím panelu nástrojů pod 
 Tato akce aktivuje chytrý vyhledávač tagů, který vyhledá a vyplní úplná metadata pro váš audio soubor na základě existujících informací.  
 Aplikace používá databázi MusicBrainz — jednu z nejkomplexnějších databází tagů — s více než **50 miliony** skladeb.
 
-### Vyhledávání obalu alba
+### Hledat obal alba
 
 Použijte metadata pro vyhledávání správného obalu alba na webu.  
 
@@ -165,13 +165,13 @@ Způsob škálování obrázků obalů si můžete upravit v nastavení aplikace
 
 ### Uložit obal alba
 
-Tato akce uloží aktuální obal alba do složky **Dokumenty**, takže jej můžete později znovu použít.
+Tato akce uloží aktuální obal alba jako soubor obrázku do vámi vybrané složky, takže jej můžete později znovu použít.
 
 ### Normalizovat kódování
 
 Tato akce normalizuje textové kódování všech tagů v metadatech audio souboru. Je zvláště užitečná, pokud přecházíte z počítače se systémem Windows, kde soubory mohou používat různá kódování, která se na Macu zobrazují jako nečitelné nebo poškozené znaky.
 
-### Ruční vyhledávání tagů
+### Ruční vyhledávání audio tagů
 
 Ručně vyhledejte metadata alba pomocí databáze MusicBrainz.  
 
@@ -210,9 +210,9 @@ Vyberte způsob škálování obalů alb při ukládání do audio souborů. Šk
 ### Možnosti ukládání tagů
 
 - **ID3v2.4** — při povolení aplikace ukládá tagy ve formátu ID3v2.4, kdykoli je to možné. Deaktivujte pro návrat na více podporovaný ID3v2.3, pokud se audio tagy na starších přehrávačích nebo zařízeních nezobrazují správně.
-- **Duplicitní tagy** — při povolení jsou běžná pole metadat duplikována do obou sekcí tagů souboru. To zlepšuje kompatibilitu se staršími audio přehrávači, ale ve většině případů to není nutné.
+- **Duplikovat tagy** — při povolení jsou běžná pole metadat duplikována do obou sekcí tagů souboru. To zlepšuje kompatibilitu se staršími audio přehrávači, ale ve většině případů to není nutné.
 
-### Možnosti aktualizace metadat cloudových souborů
+### Aktualizovat online soubory
 
 Můžete ovládat, jak aplikace aktualizuje metadata pro audio soubory uložené v cloudových službách:
 
@@ -232,9 +232,9 @@ Zvolte, co se stane s místně staženými kopiemi cloudových souborů po úpra
 - **Vždy smazat stažený soubor**  
   Odstraňte místní kopii po uložení změn.
 
-- **Nesmazat stažený soubor**  
+- **Nemazat stažený soubor**  
   Ponechte stažený soubor v zařízení po úpravách.
 
-### Tlačítka hlavní obrazovky
+### Tlačítka na hlavní obrazovce
 
 Přizpůsobte, které akce se zobrazí na hlavní obrazovce editoru tagů (Automatické vyhledávání audio tagů, Ruční vyhledávání audio tagů, Vyhledávání obalu alba, Uložit obal alba, Normalizovat kódování, Smazat audio tagy). Můžete také přepínat **Zobrazit rozšířené tagy** a **Upravit soubory současně**, aby se editor vždy otevíral v preferovaném režimu.

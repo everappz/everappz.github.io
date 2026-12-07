@@ -116,24 +116,26 @@ This screen gives you quick access to your favorites, recents, playlists, bookma
 {{< ls-card title="" subtitle="Library" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-The **Library** section contains the following categories:
+The **Library** section is organized as follows:
 
-- **Continue Playback** – Resume your last playlist or song queue  
-- **Favorites** – Tracks you've marked with a star  
-- **Recents** – Your recently played songs  
-- **Unplayed Songs** – Tracks you've added but haven’t played yet  
-- **Bookmarks** – Saved positions in long audio files  
-- **Playlists** – Your custom and auto-generated collections  
-- **Songs** – All songs grouped by title  
-- **Albums** – Grouped by album name  
-- **Album Artists** – Grouped by album artist metadata  
-- **Artists** – Grouped by artist tag  
-- **Genres** – Based on embedded genre info  
-- **Composers** – Organized by composer metadata  
-- **Files in This Application** – Offline files stored in the app  
-- **Files on This iPhone** – Manually imported tracks from the Files app  
-- **iTunes Music** – Music from your iPod library (excluding Apple Music)  
-- **Online Files** – Music streamed directly from cloud services
+- **Continue Playback** – Shown at the top when **Save Playback Queue** is enabled. Resume your last playlist or song queue
+- **Quick Access**:
+  - **Favorites** – Tracks you've marked with a star
+  - **Recents** – Your recently played songs
+  - **Unplayed Songs** – Tracks you've added but haven’t played yet
+  - **Bookmarks** – Saved positions in long audio files
+- **Categories**:
+  - **Playlists** – Your custom and auto-generated collections
+  - **Songs** – All songs grouped by title
+  - **Albums** – Grouped by album name
+  - **Album Artists** – Grouped by album artist metadata
+  - **Artists** – Grouped by artist tag
+  - **Genres** – Based on embedded genre info
+  - **Composers** – Organized by composer metadata
+- **Locations**:
+  - **Local Files** – Offline files stored in the app and tracks imported from the Files app, grouped by songs, albums, artists and more. To browse them as folders, use the **Local Files** tab (sections **Files in This Application** and **Files on This iPhone**)
+  - **Online Files** – Music streamed directly from cloud services
+- **iTunes Music** – Shown after Locations: music from your iPod library (excluding Apple Music), grouped by songs, albums, artists and more
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albums View" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ From here, you can connect to popular cloud platforms like Dropbox, Google Drive
 
 The **Connections** screen includes the following sections:
 
-- **Favorite Files** – Quickly access folders or files you’ve marked as favorites for fast navigation, especially useful in CarPlay.
-- **Recently Opened Files** – View the most recent files you’ve accessed from your connected services.
-- **Cloud Storages** – Manage all your connected cloud services and local network drives.
+- **Favorites** (in **Quick Access**) – Quickly access folders or files you’ve marked as favorites for fast navigation, especially useful in CarPlay.
+- **Recents** (in **Quick Access**) – View the most recent files you’ve accessed from your connected services.
+- **Cloud Storage** – Manage all your connected cloud services and local network drives.
 
-You can connect new cloud services using the **“Connect to Cloud Storage”** option on the main Connections screen. Once connected, you can navigate into folders, browse music libraries, and even stream or download tracks on the go. If a folder is deeply nested, you can **mark it as a Favorite** for easy access later — particularly helpful for CarPlay users who want quick navigation.
+You can connect new cloud services using the **“Connect a Cloud Storage”** option on the main Connections screen. Once connected, you can navigate into folders, browse music libraries, and even stream or download tracks on the go. If a folder is deeply nested, you can **mark it as a Favorite** for easy access later — particularly helpful for CarPlay users who want quick navigation.
 
 You can also use **Wi-Fi Drive** or **iTunes File Sharing** to import music from your computer wirelessly or via USB. Support for connecting to NAS devices, external drives, and local networks gives you full control over how you store and access your music.
 
@@ -174,13 +176,13 @@ The **Local Files** section is your central hub for managing audio files stored 
 
 The **Local Files** screen is organized into the following key sections:
 
-- **Favorite Files** – Shortcuts to folders or files you’ve marked as favorites. Especially useful for CarPlay or quick access.
-- **Recently Opened Files** – Tracks and folders you've opened recently from local storage.
+- **Favorites** (in **Quick Access**) – Shortcuts to folders or files you’ve marked as favorites. Especially useful for CarPlay or quick access.
+- **Recents** (in **Quick Access**) – Tracks and folders you've opened recently from local storage.
 - **Documents** – Displays all files and folders located in the app’s internal Documents directory. This includes items added via cloud downloads, Wi-Fi Drive, iTunes File Sharing, or USB transfers.
 - **Offline Folders** – Shows all folders you've marked for offline use (e.g., cloud folders, albums, playlists, or artist collections downloaded for offline playback).
 - **iCloud** – Displays content synchronized via iCloud Drive, ensuring access across all devices.
 - **Device Folders** – Folders located outside the app on your iPhone/iPad. These are added manually via the system file picker or folder connection.
-- **Audio Player** – A cache folder used for crossfade and performance optimization. Can be disabled or cleared in settings.
+- **Playback Cache** – A cache folder used for crossfade and performance optimization. Can be disabled or cleared in settings.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Device Folders in Local Files" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ When you open a folder, you'll find a set of handy actions at the top:
 - **Shuffle All** – Adds the same files in random order.
 - **Continue Playback** – Resume playback from the last saved position if enabled in app settings.
 
-## Content Depth Limit
+## Navigation Limit
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Content Depth Limit" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigation Limit" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-When using CarPlay, you may encounter a **"Content Depth Limit"** error — especially if your music library has many deeply nested folders.  
+When using CarPlay, you may encounter a **"Navigation Limit"** alert — especially if your music library has many deeply nested folders.  
 This happens due to limitations in the CarPlay system, which restricts how many levels of folders it can display.
 
 **How to Fix It**
@@ -247,12 +249,12 @@ This screen lets you stay in control of your listening experience while driving 
 The **Settings** section in the CarPlay interface allows you to customize how the app behaves while you're driving. These settings help enhance performance, reduce distractions, and provide a smoother listening experience.
 
 - **Refresh Screen** – Manually reload the CarPlay UI and update all content elements.
-- **General** – Configure essential audio playback settings:
+- **Playback** – Configure essential playback settings:
   - Repeat Mode
   - Shuffle Mode
-  - Audio Output Mode
   - Save Playback Position
-  - Save Audio Player State
+  - Save Playback Queue
+- **Sound** – Audio settings such as Audio Output Mode, together with the Audio Equalizer, Crossfade Playback and Gapless Playback described below.
 
 - **Sort** – Adjust how content is sorted in CarPlay menus such as files, music library, and connections.
 
@@ -260,10 +262,10 @@ The **Settings** section in the CarPlay interface allows you to customize how th
 {{< ls-card title="" subtitle="Sort Options Menu" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Content Loading Limit** – Set how many items should appear per screen. Lower limits improve loading speed and reduce scrolling effort.
+- **Items per Page** – Set how many items should appear per screen. Lower limits improve loading speed and reduce scrolling effort.
 - **Show Images** – Toggle album artwork and icons. Disabling images may improve CarPlay performance.
-- **Pause Playback When Connected** – Automatically pauses audio when CarPlay connects to avoid sudden loud playback.
-- **Files Loading** – Specify which network type (Wi-Fi only or Wi-Fi + Cellular) should be used when loading cloud files.
+- **Resume When a Device Connects** – This option is in the app under **Settings → Audio Player → General**, not on the CarPlay screen. Turn it off if you don't want playback to start automatically when CarPlay connects, to avoid sudden loud playback.
+- **File Loading** – Specify which network type (Wi-Fi only or Wi-Fi + Cellular) should be used when loading cloud files.
 
 - **Audio Equalizer**
 
@@ -334,7 +336,7 @@ Yes. Both Evermusic and Flacbox let you connect to cloud storage services like G
 No. You can download music from cloud storage for offline playback. Once files are stored locally on your iPhone, they play through CarPlay without any internet connection.
 {{% /ls-details %}}
 
-{{% ls-details title="Why do I see a Content Depth Limit error on CarPlay?" closed="true" %}}
+{{% ls-details title="Why do I see a Navigation Limit alert on CarPlay?" closed="true" %}}
 CarPlay restricts how many folder levels it can display. If your music is in deeply nested folders, add those folders to Favorites so you can access them directly from the Favorites menu in CarPlay.
 {{% /ls-details %}}
 

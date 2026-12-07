@@ -60,9 +60,9 @@ Video CarPlay menggunakan **tetapan transkod AirPlay**, jadi satu tempat mengawa
 - **Pengekodan transkod**: hidupkan untuk menukar video yang tidak boleh dimainkan oleh kereta. Jika dimatikan, hanya fail MP4, MOV dan M4V dibuka sebagai video, dan video lain dimainkan sebagai audio.
 - **Resolusi video**: paparan kereta adalah kecil, jadi 720p atau 480p selalunya sudah memadai dan menjadikan penukaran lebih pantas serta lebih jimat bateri.
 - **Hadkan kepada 30 fps** dan **Pecutan perkakasan**: biarkan kedua-duanya hidup untuk main balik yang paling lancar.
-- **Menukar HDR kepada SDR**: hidupkan jika video HDR kelihatan terlalu gelap atau pudar pada paparan kereta.
+- **Tukar HDR kepada SDR**: hidupkan jika video HDR kelihatan terlalu gelap atau pudar pada paparan kereta.
 - **Kualiti audio**: kadar bit AAC untuk bunyi yang ditukar, dari 96 hingga 320 kbps.
-- **Menukar kod semua fail**: tukar setiap video, termasuk yang disokong, jika fail berhenti atau gagal dimainkan.
+- **Transkod semua fail**: tukar setiap video, termasuk yang disokong, jika fail berhenti atau gagal dimainkan.
 
 ### Menyambung Semula Apabila Peranti Bersambung
 
@@ -84,7 +84,7 @@ Evervideo mempunyai enjin transkod terbina dalam berasaskan **FFmpeg**, kit alat
 
 ### Beberapa Butiran Lagi
 
-- **HDR kepada SDR.** Dengan *Menukar HDR kepada SDR* dihidupkan, warna HDR10 dan HLG dipetakan nada kepada warna BT.709 standard, jadi video HDR kelihatan betul pada TV tanpa HDR.
+- **HDR kepada SDR.** Dengan *Tukar HDR kepada SDR* dihidupkan, warna HDR10 dan HLG dipetakan nada kepada warna BT.709 standard, jadi video HDR kelihatan betul pada TV tanpa HDR.
 - **Penyama suara disertakan.** Apple TV atau Chromecast menyahkod strim itu sendiri, jadi kesan yang berjalan pada telefon anda tidak akan sampai kepadanya. Semasa penyama suara audio atau video dihidupkan, Evervideo menambah tetapan penyama suara anda ke dalam strim yang ditukar. Apabila anda menggerakkan peluncur, strim dimulakan semula dari kedudukan semasa dengan tetapan baharu.
 - **Pilihan trek disertakan.** Strim yang ditukar membawa satu trek audio dan satu trek video yang anda pilih. Memilih trek lain memulakan semula penukaran dari kedudukan semasa.
 - **AirPlay menggunakan pemain sistem.** Semasa AirPlay aktif, Evervideo bermain melalui AVPlayer Apple, yang menimbal ke hadapan dan memastikan pembesar suara AirPlay 2 kekal segerak, serta mengekalkan satu pemain untuk keseluruhan sesi supaya sambungan AirPlay kekal apabila fail seterusnya bermula.
@@ -110,8 +110,8 @@ Setiap jenis penghantaran mempunyai tetapan transkodnya sendiri, jadi anda boleh
 - **Kualiti audio**: kadar bit AAC untuk audio yang ditukar, dari 96 hingga 320 kbps (192 kbps secara lalai). Lebih tinggi kedengaran lebih dekat dengan asal tetapi memerlukan sambungan yang lebih kuat.
 - **Hadkan kepada 30 fps**: video 60 fps paling sukar ditukar dalam masa nyata. Mengehadkannya kepada 30 fps lebih kurang mengurangkan separuh kerja dan lebar jalur.
 - **Pecutan perkakasan**: menggunakan perkakasan video peranti anda untuk menukar dengan lebih pantas. Matikan hanya jika video gagal dimainkan.
-- **Menukar HDR kepada SDR**: video HDR boleh kelihatan pudar atau terlalu gelap pada sesetengah TV. Hidupkan ini untuk memetakan warna HDR kepada julat standard.
-- **Menukar kod semua fail**: menukar setiap fail, termasuk yang disokong. Berguna apabila video berhenti atau gagal dimainkan, contohnya video 4K pada Chromecast yang hanya menyokong HD.
+- **Tukar HDR kepada SDR**: video HDR boleh kelihatan pudar atau terlalu gelap pada sesetengah TV. Hidupkan ini untuk memetakan warna HDR kepada julat standard.
+- **Transkod semua fail**: menukar setiap fail, termasuk yang disokong. Berguna apabila video berhenti atau gagal dimainkan, contohnya video 4K pada Chromecast yang hanya menyokong HD.
 - **Cache transcoding**: bahagian yang ditukar disimpan semasa menghantar, jadi main semula dan ulangan menggunakannya semula. Anda boleh mengosongkan cache pada bila-bila masa untuk mengosongkan ruang.
 
 > **Petua:** Transkod berjalan pada peranti anda semasa anda menonton, jadi ia menggunakan lebih banyak bateri dan berfungsi paling baik melalui sambungan Wi-Fi yang kuat. Transkod terpakai pada fail yang disimpan pada peranti anda dan dalam pustaka Foto anda; video yang distrim daripada awan dan sumber dalam talian dihantar ke TV seadanya.
@@ -167,7 +167,7 @@ Lebih suka menetapkan semuanya sendiri? Konfigurasi tersuai memberi anda kawalan
 - **Kadar bingkai**: asal, 24, 30 atau 60 fps.
 - **Kualiti**: Automatik, Tinggi, Sederhana atau Rendah. *Automatik* memilih kadar bit yang munasabah untuk resolusi.
 - **Audio**: kekalkan trek audio asal tanpa kehilangan kualiti, kodkan semula atau buang sepenuhnya.
-- **Menukar HDR kepada SDR**: memetakan warna HDR kepada warna standard, supaya video HDR daripada iPhone terkini tidak kelihatan pudar atau terlalu gelap pada skrin biasa.
+- **Tukar HDR kepada SDR**: memetakan warna HDR kepada warna standard, supaya video HDR daripada iPhone terkini tidak kelihatan pudar atau terlalu gelap pada skrin biasa.
 - **Pecutan perkakasan**: dihidupkan secara lalai; matikan hanya jika video gagal ditukar.
 - **Karya seni album**: ambil kulit segi empat sama daripada bingkai tengah video.
 
@@ -194,7 +194,7 @@ Pratetap audio yang sama berfungsi untuk fail muzik dan audio anda. Tukar FLAC k
 
 ### Eksport daripada Foto dan iTunes
 
-Video dalam **pustaka Foto** dan **pustaka iTunes / Apple Music** anda kini boleh ditukar dan dieksport ke dalam fail Evervideo anda. Simpan video daripada Foto sebagai MP4 yang lebih kecil untuk menghantarnya, jadikan klip gerak perlahan atau HDR sebagai versi yang boleh dimainkan di mana-mana, atau simpan salinan video muzik sebagai fail biasa yang boleh anda muat naik ke awan atau alihkan ke komputer anda.
+Video dalam **Perpustakaan Foto** dan **pustaka iTunes / Apple Music** anda kini boleh ditukar dan dieksport ke dalam fail Evervideo anda. Simpan video daripada Foto sebagai MP4 yang lebih kecil untuk menghantarnya, jadikan klip gerak perlahan atau HDR sebagai versi yang boleh dimainkan di mana-mana, atau simpan salinan video muzik sebagai fail biasa yang boleh anda muat naik ke awan atau alihkan ke komputer anda.
 
 ## Wi-Fi Drive: Tonton dan Dengar dalam Pelayar Komputer Anda
 

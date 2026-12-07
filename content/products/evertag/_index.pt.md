@@ -16,7 +16,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Everappz, uma empresa de software espanhola. O Evertag permite que os usuários editem mais de 120 tags de metadados de áudio, incluindo título, artista, álbum, artista do álbum, gênero, ano, número da faixa, número do disco, compositor, BPM, letras, comentários e muito mais. O aplicativo suporta edição de tags em lote, permitindo que os usuários atualizem metadados de vários arquivos simultaneamente. O Evertag inclui um localizador automático de tags alimentado pelo banco de dados MusicBrainz que identifica músicas e preenche metadados ausentes, além de um localizador de capas de álbum que busca e aplica artes às faixas. O aplicativo suporta mais de 30 formatos de áudio, incluindo MP3, FLAC, OGG, OPUS, M4A, WAV, WMA, APE, AIFF, ALAC, MKA, MOD, XM, IT e S3M. O Evertag pode acessar arquivos de serviços de armazenamento em nuvem, incluindo iCloud Drive, Google Drive, Dropbox e OneDrive, bem como de pen drives USB e locais de rede local via SMB e WebDAV. O aplicativo também possui um gerenciador de arquivos integrado, transferência de arquivos via Wi-Fi, correção de codificação para tags exibidas incorretamente em scripts não latinos e um editor de letras. O Evertag está disponível para download gratuito na App Store com compras opcionais dentro do aplicativo que incluem uma assinatura mensal de $2.99, uma assinatura anual de $9.99 ou uma compra única vitalícia de $29.99.
+O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Everappz, uma empresa de software espanhola. O Evertag permite aos utilizadores editar mais de 120 tags de metadados de áudio, incluindo título, artista, álbum, artista do álbum, género, ano, número da faixa, número do disco, compositor, BPM, letras, comentários e muito mais. A aplicação suporta a edição de tags em lote, permitindo aos utilizadores atualizar os metadados de vários ficheiros em simultâneo. O Evertag inclui um localizador automático de tags baseado na base de dados MusicBrainz, que identifica músicas e preenche os metadados em falta, além de um localizador de capas de álbum que procura e aplica imagens às faixas. A aplicação suporta mais de 30 formatos de áudio, incluindo MP3, FLAC, OGG, OPUS, M4A, WAV, WMA, APE, AIFF, ALAC, MKA, MOD, XM, IT e S3M. O Evertag pode aceder a ficheiros de serviços de armazenamento na nuvem, incluindo iCloud Drive, Google Drive, Dropbox e OneDrive, bem como de pens USB e locais da rede local através de SMB e WebDAV. A aplicação também possui um gestor de ficheiros integrado, transferência de ficheiros por Wi-Fi, correção de codificação para tags apresentadas incorretamente em alfabetos não latinos e um editor de letras. O Evertag está disponível para transferência gratuita na App Store, com compras opcionais na aplicação que incluem uma subscrição mensal de $2.99, uma subscrição anual de $9.99 ou uma compra única vitalícia de $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -98,7 +98,7 @@ O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Ever
 
   {{< ls-glass-feature-card
     title="Pesquisa automática de tags"
-    subtitle="Detete informações em falta nas músicas e preencha-as automaticamente usando a base de dados MusicBrainz. Escolha rever as alterações ou aplicá-las instantaneamente."
+    subtitle="Detete informações em falta nas músicas e preencha-as automaticamente com a base de dados MusicBrainz. Escolha rever as alterações ou aplicá-las instantaneamente."
     icon="search"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -119,7 +119,7 @@ O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Ever
 
   {{< ls-glass-feature-card
     title="Transferência de música por Wi-Fi"
-    subtitle="Carregue facilmente música para o seu iPhone ou iPad a partir do computador usando uma ligação Wi-Fi. Sem cabos necessários."
+    subtitle="Carregue facilmente música para o seu iPhone ou iPad a partir do computador através de uma ligação Wi-Fi. Sem necessidade de cabos."
     icon="wifi"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(245,158,11,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -160,7 +160,7 @@ O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Ever
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center">
   {{< ls-info-paragraph border="true" >}}
-   <strong>Partilha Familiar</strong>: Todas as compras e subscrições suportam a Partilha Familiar, permitindo-lhe partilhar o acesso Premium com a sua família.<br><strong>Acesso Universal</strong>: Os planos vitalícios e de subscrição são partilhados entre dispositivos iOS e Mac através da sincronização iCloud.<br><strong>Preços</strong>: Os preços são apresentados em dólares americanos para os Estados Unidos. O preço final pode variar consoante a sua região.  
+   <strong>Partilha com a família</strong>: Todas as compras e subscrições suportam a Partilha com a família, permitindo-lhe partilhar o acesso Premium com a sua família.<br><strong>Acesso Universal</strong>: Os planos vitalícios e de subscrição são partilhados entre dispositivos iOS e Mac através da sincronização iCloud.<br><strong>Preços</strong>: Os preços são apresentados em dólares americanos para os Estados Unidos. O preço final pode variar consoante a sua região.  
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -182,29 +182,29 @@ O Evertag é um editor de tags musicais para iPhone e Mac desenvolvido pela Ever
 {{% ls-details title="O que é o Evertag?" closed="true" %}}
 O Evertag é um poderoso editor de metadados musicais e gestor de capas de álbuns concebido para iOS e macOS. Fornece-lhe as ferramentas para organizar a sua coleção musical como um profissional, quer os seus ficheiros estejam armazenados localmente ou na nuvem. Com uma interface limpa e funcionalidades de edição avançadas, o Evertag facilita a correção de tags em falta, a adição de capas de alta qualidade e a garantia de que a sua biblioteca musical tem um ótimo aspeto e se mantém consistente.<br><br>
 
-A aplicação suporta uma vasta gama de formatos de áudio populares, incluindo MP3, FLAC, WAV, M4A, WMA, OGG e muitos outros. Permite-lhe editar tags comuns como título, artista, álbum, género, ano, número da faixa, e também campos alargados como BPM, número do disco, letras, IDs do MusicBrainz e muito mais. Pode trabalhar com um ficheiro de cada vez ou mudar para o modo em lote para editar múltiplas faixas simultaneamente — perfeito para organizar álbuns ou playlists inteiros.<br><br>
+A aplicação suporta uma vasta gama de formatos de áudio populares, incluindo MP3, FLAC, WAV, M4A, WMA, OGG e muitos outros. Permite-lhe editar tags comuns como título, artista, álbum, género, ano, número da faixa, e também campos alargados como BPM, número do disco, letras, IDs do MusicBrainz e muito mais. Pode trabalhar com um ficheiro de cada vez ou mudar para o modo em lote para editar múltiplas faixas simultaneamente — perfeito para organizar álbuns ou listas de reprodução inteiros.<br><br>
 
-Uma das funcionalidades de destaque do Evertag é a capacidade de procurar capas de álbum em falta diretamente na internet ou permitir-lhe adicioná-las manualmente. Também pode usar o editor de letras para adicionar letras não sincronizadas às suas músicas, melhorando a reprodução em leitores compatíveis. A aplicação suporta a edição no local, para que possa modificar tags de áudio sem necessidade de copiar ou mover os seus ficheiros.<br><br>
+Uma das funcionalidades de destaque do Evertag é a capacidade de procurar capas de álbum em falta diretamente na internet ou permitir-lhe adicioná-las manualmente. Também pode utilizar o editor de letras para adicionar letras não sincronizadas às suas músicas, melhorando a reprodução em leitores compatíveis. A aplicação suporta a edição no local, para que possa modificar tags de áudio sem necessidade de copiar ou mover os seus ficheiros.<br><br>
 
-Quer esteja a gerir música no seu dispositivo ou na nuvem usando Dropbox, OneDrive, MEGA ou outros serviços, o Evertag oferece acesso e edição de ficheiros sem problemas. É a solução perfeita para músicos, DJs e colecionadores que querem manter uma biblioteca musical limpa e bem organizada no iPhone, iPad sem necessidade de um computador de secretária.<br><br>
+Quer esteja a gerir música no seu dispositivo ou na nuvem com o Dropbox, OneDrive, MEGA ou outros serviços, o Evertag oferece acesso e edição de ficheiros sem problemas. É a solução perfeita para músicos, DJs e colecionadores que querem manter uma biblioteca musical limpa e bem organizada no iPhone e iPad sem necessidade de um computador de secretária.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="O Evertag é gratuito?" closed="true" %}}
-O Evertag é uma aplicação gratuita com alguns limites que pode remover após atualizar para a versão Premium. A aplicação oferece uma compra vitalícia única na app e duas opções de subscrição (1 mês e 1 ano) para remover todas as restrições, permitindo-lhe escolher o melhor e mais otimizado preço para si. Os preços podem variar dependendo do seu país ou território. Além disso, tenha em atenção que a Partilha Familiar está ativada para todas as compras e planos, para que possa partilhar a versão Premium com membros da sua família.<br><br>
-As compras vitalícias e subscrições são partilhadas entre iOS e Mac, usando o iCloud para sincronizar esta informação. Se tem a versão Premium no seu dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que a informação de compra seja carregada para o iCloud.<br><br>
+O Evertag é uma aplicação gratuita com alguns limites que pode remover após atualizar para a versão Premium. A aplicação oferece uma compra vitalícia única na app e duas opções de subscrição (1 mês e 1 ano) para remover todas as restrições, permitindo-lhe escolher o melhor e mais otimizado preço para si. Os preços podem variar dependendo do seu país ou território. Além disso, tenha em atenção que a Partilha com a família está ativada para todas as compras e planos, para que possa partilhar a versão Premium com membros da sua família.<br><br>
+As compras vitalícias e subscrições são partilhadas entre iOS e Mac, utilizando o iCloud para sincronizar esta informação. Se tem a versão Premium no seu dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que a informação de compra seja carregada para o iCloud.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Qual é a diferença entre Evertag Free e Evertag Premium?" closed="true" %}}
 
 **Evertag Free**  <br>
-O Evertag Free dá-lhe acesso a poderosas funcionalidades de edição de metadados musicais com algumas limitações funcionais. Inclui anúncios e permite o uso básico do editor de tags, editor de capas de álbum e edição em lote. Pode corrigir problemas de codificação, ligar 1 conta de armazenamento na nuvem e marcar até 10 ficheiros favoritos. Adicionalmente, pode realizar 20 pesquisas automáticas de tags e 20 pesquisas de capas de álbum por dia.<br><br>
+O Evertag Free dá-lhe acesso a poderosas funcionalidades de edição de metadados musicais com algumas limitações funcionais. Inclui anúncios e permite a utilização básica do editor de tags, editor de capas de álbum e edição em lote. Pode corrigir problemas de codificação, ligar 1 conta de armazenamento na nuvem e marcar até 10 ficheiros favoritos. Adicionalmente, pode realizar 20 pesquisas automáticas de tags e 20 pesquisas de capas de álbum por dia.<br><br>
 
-Esta versão é ótima para utilizadores que querem experimentar as funcionalidades principais do Evertag sem uma subscrição. Pode editar mais de 120 tags de áudio, gerir os seus ficheiros diretamente a partir da nuvem e organizar a sua biblioteca musical usando o gestor de ficheiros integrado.<br><br>
+Esta versão é ótima para utilizadores que querem experimentar as funcionalidades principais do Evertag sem uma subscrição. Pode editar mais de 120 tags de áudio, gerir os seus ficheiros diretamente a partir da nuvem e organizar a sua biblioteca musical com o gestor de ficheiros integrado.<br><br>
 
 **Evertag Premium (Mensal, Anual ou Vitalício)**  <br>
 Atualizar para Premium remove os anúncios e desbloqueia todo o potencial do Evertag. Obtém acesso ilimitado a todas as funcionalidades: editar mais de 120 tags, editar vários ficheiros em lote, corrigir codificação e gerir favoritos ilimitados. Pode ligar serviços de armazenamento na nuvem ilimitados, realizar pesquisas automáticas de tags ilimitadas e pesquisar capas de álbum ilimitadas.<br><br>
 
-Os utilizadores Premium também obtêm acesso às definições completas de personalização, incluindo a possibilidade de alterar o ícone da app e o tema. Este plano é ideal para colecionadores de música, DJs ou qualquer pessoa que gere grandes bibliotecas musicais em diferentes dispositivos e plataformas na nuvem.<br><br>
+Os utilizadores Premium também obtêm acesso às definições completas de personalização, incluindo a possibilidade de alterar o tema. Este plano é ideal para colecionadores de música, DJs ou qualquer pessoa que gere grandes bibliotecas musicais em diferentes dispositivos e plataformas na nuvem.<br><br>
 
 **Opções de preços**  <br>
 • Premium Mensal — $1.99/mês  <br>
@@ -216,20 +216,20 @@ Cada opção premium inclui o mesmo conjunto de funcionalidades, para que possa 
 {{% /ls-details %}}
 
 {{% ls-details title="O Evertag é seguro?" closed="true" %}}
-O Evertag usa apenas SDK oficiais e ligações seguras para interagir com os serviços na nuvem ligados. O seu nome de utilizador e palavra-passe não estão disponíveis para a aplicação. Todos os pedidos da aplicação ao serviço na nuvem são encriptados.<br>
-Quando introduz o nome de utilizador e a palavra-passe, a aplicação mostra-lhe a página de autorização oficial fornecida pelo fornecedor do serviço na nuvem e todo o processo de autorização é feito fora da aplicação. O fornecedor do serviço na nuvem envia um token de autenticação à aplicação após uma autorização bem-sucedida e esse token é usado para fazer chamadas à API.<br><br>
+O Evertag utiliza apenas SDK oficiais e ligações seguras para interagir com os serviços na nuvem ligados. O seu nome de utilizador e palavra-passe não estão disponíveis para a aplicação. Todos os pedidos da aplicação ao serviço na nuvem são encriptados.<br>
+Quando introduz o nome de utilizador e a palavra-passe, a aplicação mostra-lhe a página de autorização oficial fornecida pelo fornecedor do serviço na nuvem e todo o processo de autorização é feito fora da aplicação. O fornecedor do serviço na nuvem envia um token de autenticação à aplicação após uma autorização bem-sucedida e esse token é utilizado para fazer chamadas à API.<br><br>
 
-O token de autenticação é uma chave digital que permite a aplicações de terceiros interagir com o armazenamento na nuvem. O token de autenticação é armazenado no seu dispositivo num armazenamento seguro do sistema chamado Keychain. Pode descarregar os seus ficheiros do serviço na nuvem ligado para o dispositivo e esses ficheiros serão colocados no diretório "Documents" da app. Pode remover esses ficheiros a qualquer momento usando o gestor de ficheiros integrado.<br>
-A aplicação não partilha nenhuma informação da conta na nuvem ligada. Pode revogar o acesso à sua conta na nuvem a qualquer momento abrindo a página de definições da conta no seu navegador web.<br><br>
+O token de autenticação é uma chave digital que permite a aplicações de terceiros interagir com o armazenamento na nuvem. O token de autenticação é armazenado no seu dispositivo num armazenamento seguro do sistema chamado Keychain. Pode transferir os seus ficheiros do serviço na nuvem ligado para o dispositivo e esses ficheiros serão colocados no diretório "Documents" da app. Pode remover esses ficheiros a qualquer momento com o gestor de ficheiros integrado.<br>
+A aplicação não partilha nenhuma informação da conta na nuvem ligada. Pode revogar o acesso à sua conta na nuvem a qualquer momento na página de definições da conta no seu navegador web.<br><br>
 
-Para rejeitar o token de autenticação, inicie sessão na sua conta no navegador web e navegue até à página de definições. Aí pode encontrar todas as aplicações de terceiros ligadas à sua conta na nuvem e remover qualquer uma delas se já não quiser usar essa aplicação.<br><br>
+Para rejeitar o token de autenticação, inicie sessão na sua conta no navegador web e navegue até à página de definições. Aí pode encontrar todas as aplicações de terceiros ligadas à sua conta na nuvem e remover qualquer uma delas se já não quiser utilizar essa aplicação.<br><br>
 
-Também pode desligar as contas na nuvem ligadas na aplicação e o token de autenticação também será removido do seu dispositivo. Se remover a aplicação do seu dispositivo, todos os dados descarregados e tokens de acesso também serão removidos.<br><br>
+Também pode desligar as contas na nuvem ligadas na aplicação e o token de autenticação também será removido do seu dispositivo. Se remover a aplicação do seu dispositivo, todos os dados transferidos e tokens de acesso também serão removidos.<br><br>
 
 {{% /ls-details %}}
 
-{{% ls-details title="Como editar metadados de ficheiros de música descarregados localmente no iPhone?" closed="true" %}}
-Depois de instalar a aplicação, abra o ecrã "Ficheiros Locais" e deslize para baixo até à secção "Ficheiros neste iPhone".<br>
+{{% ls-details title="Como editar metadados de ficheiros de música transferidos localmente no iPhone?" closed="true" %}}
+Depois de instalar a aplicação, abra o separador "Ficheiros" e deslize para baixo até à secção "Ficheiros neste iPhone".<br>
 A partir daí, escolha "Abrir ficheiros..." se precisar de selecionar vários ficheiros de áudio ou "Abrir pasta..." se quiser escolher uma pasta de música.<br>
 A aplicação irá analisar o conteúdo da pasta e todos os ficheiros de áudio encontrados serão selecionados.<br>
 Navegue até à sua pasta de música, toque em "Abrir" para confirmar a sua seleção e os ficheiros serão adicionados ao editor de tags.<br>
@@ -246,11 +246,11 @@ A sua pasta será adicionada à secção "Ficheiros neste iPhone" proporcionando
 
 {{% ls-details title="Como adicionar letras a músicas no Evertag?" closed="true" %}}
 Pode adicionar letras incorporadas às suas faixas na aplicação Evertag seguindo estes passos:<br><br>
-* Comece a editar um ficheiro de áudio tocando nele.<br>
-* Toque em "Mostrar tags alargadas" para mudar o editor de tags para o modo avançado.<br>
+* Toque num ficheiro de áudio para começar a editá-lo.<br>
+* Toque em "Mostrar etiquetas estendidas" para mudar o editor de tags para o modo avançado.<br>
 * Deslize para baixo até à secção "Letras não sincronizadas" e toque no campo de texto.<br>
 * Toque no item de menu "Adicionar nova página".<br>
-* Na secção "Idioma", selecione o idioma das letras ou deixe em branco para usar inglês por predefinição.<br>
+* Na secção "Idioma", selecione o idioma das letras ou deixe em branco para utilizar inglês por predefinição.<br>
 * Na secção "Texto", introduza as suas letras em texto simples ou formato LRC com códigos de tempo. Um exemplo é mostrado no ecrã. Também pode encontrar letras em formato LRC em [lyricsify.com](https://www.lyricsify.com/)<br>
 * Toque em "Concluído" para confirmar as alterações tanto no ecrã atual como no ecrã de edição de letras.<br>
 * Feche o ecrã de edição de letras e toque em "Guardar" para aplicar as alterações ao ficheiro atual.<br><br>
@@ -261,33 +261,33 @@ Tutorial mais detalhado disponível aqui:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Como transfiro música para o Evertag a partir do meu computador?" closed="true" %}}
-Pode ligar o seu computador ou NAS pessoal usando SMB, WebDAV. Alternativamente, use a Partilha de Ficheiros do iTunes para transferir música.<br><br>
+Pode ligar o seu computador ou NAS pessoal através de SMB ou WebDAV. Em alternativa, utilize a Partilha de Ficheiros do iTunes para transferir música.<br><br>
 
-Para ligar um computador usando o protocolo **SMB** toque em "Ligar ao armazenamento na nuvem" → SMB.<br>
-Introduza o endereço IP do computador e o nome da pasta partilhada no campo URL usando o formato smb://endereço-ip-computador/nome-pasta-partilhada,<br>
+Para ligar um computador através do protocolo **SMB** toque em "Ligar um armazenamento na nuvem" → SMB.<br>
+Introduza o endereço IP do computador e o nome da pasta partilhada no campo URL com o formato smb://endereço-ip-computador/nome-pasta-partilhada,<br>
 introduza o nome de utilizador e a palavra-passe e toque em "Concluído".<br>
 Se a ligação for bem-sucedida, verá o armazenamento ligado na secção "Armazenamento na nuvem".<br><br>
 
 Tutorial completo disponível aqui:<br>
-[Transfira os seus ficheiros do computador para o iPhone usando o protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+[Transfira os seus ficheiros do computador para o iPhone através do protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Para o protocolo **WebDAV**, todos os passos são iguais, exceto o campo URL.<br>
 O URL deve ter o formato http://nome-servidor ou https://nome-servidor se o servidor suportar SSL.<br><br>
 
 Tutorial completo disponível aqui:<br>
-[Como ligar armazenamento NAS usando WebDAV e ouvir música no seu iPhone ou Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
+[Como ligar armazenamento NAS através de WebDAV e ouvir música no seu iPhone ou Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** é uma tecnologia popular que lhe permite transferir ficheiros do seu computador para um dispositivo iOS sem fios usando um navegador de secretária.<br>
-Para usar esta funcionalidade, o seu dispositivo e computador devem estar ligados à mesma rede Wi-Fi.<br>
-Abra "Ligações" → "Computador" → "Ligar via Wi-Fi" e ative o servidor.<br>
-Depois abra um navegador de secretária e introduza o URL da aplicação.<br>
+**Wi-Fi Drive** é uma tecnologia popular que lhe permite transferir ficheiros do seu computador para um dispositivo iOS sem fios através de um navegador de computador.<br>
+Para utilizar esta funcionalidade, o seu dispositivo e computador devem estar ligados à mesma rede Wi-Fi.<br>
+Abra "Ficheiros" → "Computador" → "Ligar através de Wi-Fi" e ative o servidor.<br>
+Depois abra um navegador no computador e introduza o URL da aplicação.<br>
 Pode arrastar e largar ficheiros do seu computador para a página web aberta e eles aparecerão no dispositivo.<br><br>
 
 Tutorial mais detalhado disponível aqui:<br>
-[Como transferir ficheiros sem fios de um computador para um iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
+[Como transferir ficheiros sem fios de um computador para um iPhone através do WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
-**Partilha de Ficheiros do iTunes** é outra tecnologia que lhe permite transferir ficheiros do computador para o dispositivo usando o iTunes e um cabo lightning.<br>
-Basta ligar o dispositivo ao computador usando um cabo e executar o iTunes.<br>
+**Partilha de Ficheiros do iTunes** é outra tecnologia que lhe permite transferir ficheiros do computador para o dispositivo com o iTunes e um cabo Lightning.<br>
+Basta ligar o dispositivo ao computador com um cabo e executar o iTunes.<br>
 Abra o iTunes → "Secção de aplicações" → e encontre o Evertag.<br>
 Toque no ícone da app para ver a pasta partilhada.<br>
 Copie ficheiros do computador para a pasta partilhada no dispositivo.<br><br>
@@ -311,16 +311,16 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 [Ler mais](/docs/guide/evertag/evertag-tag-field-mappings/)
 {{% /ls-details %}}
 
-{{% ls-details title="Como descarregar ficheiros?" closed="true" %}}
-Antes de poder descarregar ficheiros de áudio e editar tags de áudio, precisa de ligar um serviço de armazenamento na nuvem.<br>
-Abra o ecrã "Ligações" e adicione o seu fornecedor de armazenamento na nuvem.<br>
-Depois de adicionado, pode começar a descarregar ficheiros para a aplicação.<br><br>
+{{% ls-details title="Como transferir ficheiros?" closed="true" %}}
+Antes de poder transferir ficheiros de áudio e editar tags de áudio, precisa de ligar um serviço de armazenamento na nuvem.<br>
+Abra o separador "Ficheiros" e adicione o seu fornecedor de armazenamento na nuvem.<br>
+Depois de adicionado, pode começar a transferir ficheiros para a aplicação.<br><br>
 
-Para descarregar ficheiros da nuvem:<br>
+Para transferir ficheiros da nuvem:<br>
 – Abra o serviço de armazenamento na nuvem ligado.<br>
-– Navegue até à pasta que deseja descarregar.<br>
+– Navegue até à pasta que pretende transferir.<br>
 – Toque no botão "Mais ações" ("...") no canto superior direito e selecione o item de menu "Selecionar".<br>
-– Escolha os ficheiros ou pastas que deseja descarregar e toque na ação "Descarregar".<br>
+– Escolha os ficheiros ou pastas que pretende transferir e toque na ação "Transferir".<br>
 {{% /ls-details %}}
 
 
@@ -328,9 +328,9 @@ Para descarregar ficheiros da nuvem:<br>
 Se a sua biblioteca musical está armazenada na nuvem, pode ligar os serviços na nuvem mais populares diretamente na aplicação:<br>
 Dropbox, OneDrive, Box, MEGA, Yandex.Disk, MediaFire, pCloud, HiDrive.<br><br>
 
-Pode navegar e gerir os seus ficheiros usando o gestor de ficheiros integrado. A aplicação suporta todas as operações básicas de ficheiros como renomear, eliminar, mover e mais.<br><br>
+Pode navegar e gerir os seus ficheiros com o gestor de ficheiros integrado. A aplicação suporta todas as operações básicas de ficheiros como renomear, eliminar, mover e mais.<br><br>
 
-Também pode editar ficheiros de áudio armazenados localmente no seu dispositivo usando a funcionalidade de edição no local. Não precisa de os copiar de outras aplicações — simplesmente abra e edite-os diretamente.<br><br>
+Também pode editar ficheiros de áudio armazenados localmente no seu dispositivo através da funcionalidade de edição no local. Não precisa de os copiar de outras aplicações — simplesmente abra e edite-os diretamente.<br><br>
 
 {{% /ls-details %}}
 
@@ -348,7 +348,7 @@ Pode encontrar e modificar estas opções nas definições do Evertag na secçã
 
 
 {{% ls-details title="Como adicionar uma nova conta?" closed="true" %}}
-Para ligar um serviço na nuvem, abra o separador "Ligações" → selecione o item de menu "Ligar ao armazenamento na nuvem" → escolha um serviço de armazenamento na nuvem da lista → introduza as suas credenciais e toque em "Concluído".<br><br>
+Para ligar um armazenamento na nuvem, abra o separador "Ficheiros" → selecione o item de menu "Ligar um armazenamento na nuvem" → escolha um serviço de armazenamento na nuvem da lista → introduza as suas credenciais e toque em "Concluído".<br><br>
 
 Se encontrar problemas, certifique-se de que a sua ligação à Internet está ativa e verifique o seu nome de utilizador e palavra-passe.<br><br>
 
@@ -358,12 +358,12 @@ Na versão Premium da aplicação, pode adicionar um número ilimitado de contas
 {{% /ls-details %}}
 
 {{% ls-details title="Como gerir os meus ficheiros no armazenamento de rede?" closed="true" %}}
-Se precisar de editar vários ficheiros localizados no seu armazenamento na nuvem, ative o modo de seleção tocando no botão "..." no canto superior direito.<br><br>
+Se precisar de editar vários ficheiros localizados no seu armazenamento na nuvem, toque no botão "..." no canto superior direito para ativar o modo de seleção.<br><br>
 
 Uma vez ativado, aparecerão caixas de seleção junto a cada ficheiro. Pode então executar ações em ficheiros individuais ou selecionar vários ficheiros para aplicar ações em massa.<br><br>
 
 Ações disponíveis para ficheiros selecionados:<br>
-• <strong>Descarregar</strong> – Descarregar um ficheiro ou pasta do armazenamento na nuvem para a secção "Ficheiros Locais".<br>
+• <strong>Transferir</strong> – Transferir um ficheiro ou pasta do armazenamento na nuvem para a secção "Ficheiros nesta aplicação".<br>
 • <strong>Mover</strong> – Mover um ficheiro ou pasta para uma pasta diferente dentro do armazenamento na nuvem.<br>
 • <strong>Renomear</strong> – Renomear um ficheiro ou pasta no armazenamento remoto.<br>
 • <strong>Eliminar</strong> – Eliminar permanentemente um ficheiro ou pasta do armazenamento na nuvem.<br>
@@ -379,7 +379,7 @@ Com o "modo em lote", pode editar vários ficheiros de uma vez e aplicar altera�
 
 Para ativar o modo em lote:<br>
 • Deslize até ao fundo do ecrã.<br>
-• Toque no botão "Editar vários ficheiros simultaneamente".<br><br>
+• Toque no botão "Editar ficheiros em simultâneo".<br><br>
 
 Este modo é especialmente útil quando precisa de aplicar o mesmo nome de álbum, artista, género ou outros campos de metadados a vários ficheiros de áudio.
 {{% /ls-details %}}
@@ -403,11 +403,11 @@ Este modo é especialmente útil quando precisa de aplicar o mesmo nome de álbu
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="location-marker" title="Navegação" subtitle="Aprenda a navegar sem esforço pela nossa app usando a Barra de Separadores (para utilizadores de iPhone) ou o Menu Esquerdo (para utilizadores de iPad e Mac) para aceder e explorar todas as funcionalidades da app." link="/docs/guide/evertag/evertag-guide-navigation" >}}
+  {{< ls-feature-card icon="location-marker" title="Navegação" subtitle="Aprenda a navegar sem esforço pela nossa app através da Barra de Separadores (para utilizadores de iPhone) ou o Menu Esquerdo (para utilizadores de iPad e Mac) para aceder e explorar todas as funcionalidades da app." link="/docs/guide/evertag/evertag-guide-navigation" >}}
 
-  {{< ls-feature-card icon="cloud" title="Ligações" subtitle="Ligue sem esforço todas as suas contas na nuvem disponíveis com os seus preciosos ficheiros de áudio. Pode até editar os seus ficheiros online facilmente usando o nosso gestor de ficheiros integrado." link="/docs/guide/evertag/evertag-guide-connections" >}}
+  {{< ls-feature-card icon="cloud" title="Ligações" subtitle="Ligue sem esforço todas as suas contas na nuvem disponíveis com os seus preciosos ficheiros de áudio. Pode até editar os seus ficheiros online facilmente com o nosso gestor de ficheiros integrado." link="/docs/guide/evertag/evertag-guide-connections" >}}
 
-  {{< ls-feature-card icon="folder" title="Ficheiros Locais" subtitle="Visualize e organize ficheiros armazenados na pasta Documentos da app ou no seu dispositivo. Use o gestor de ficheiros integrado para editar e gerir os seus ficheiros de áudio com facilidade." link="/docs/guide/evertag/evertag-guide-local-files" >}}
+  {{< ls-feature-card icon="folder" title="Ficheiros Locais" subtitle="Visualize e organize ficheiros armazenados na pasta Documentos da app ou no seu dispositivo. Utilize o gestor de ficheiros integrado para editar e gerir os seus ficheiros de áudio com facilidade." link="/docs/guide/evertag/evertag-guide-local-files" >}}
 
   {{< ls-feature-card icon="pencil-alt" title="Editor de Tags" subtitle="Domine a arte da manipulação de metadados de ficheiros de áudio. Descubra como editar metadados, transformar capas de álbum e gerir múltiplos ficheiros simultaneamente sem problemas." link="/docs/guide/evertag/evertag-guide-tag-editor" >}}
 

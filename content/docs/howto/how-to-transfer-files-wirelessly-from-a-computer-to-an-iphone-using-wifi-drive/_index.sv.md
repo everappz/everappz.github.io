@@ -24,7 +24,7 @@ Du kan titta på en videohandledning från [**TECHGUYPH**](https://www.youtube.c
 
 1. Öppna någon av våra appar som [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo).
 
-2. Starta appen > gå till "Anslutningar" > "Dator" > "Anslut via Wi-Fi".
+2. Starta appen > gå till "Anslutningar" > "Dator" > "Anslut med Wi-Fi".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Wi-Fi Drive Connect Screen" width="400" >}}
 

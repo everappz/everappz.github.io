@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Cách bật Last.fm trong Evermusic hoặc Flacbox
 
-1. **Khởi chạy** Evermusic hoặc Flacbox, mở phần **Kết nối** (trên iPhone / iPad) hoặc phần **All connections** trên Mac.
-2. **Cuộn** đến phần **Other Services** và chạm vào **Last.fm**.
+1. **Khởi chạy** Evermusic hoặc Flacbox và mở **Cài đặt**.
+2. **Cuộn** đến phần **Tùy chọn ứng dụng** và chạm vào **Last.fm**.
 3. **Nhập** tên người dùng và mật khẩu **Last.fm** của bạn, sau đó chạm **Kết nối**. Yên tâm, ứng dụng không lưu trữ tên người dùng hoặc mật khẩu của bạn; nó lưu an toàn một mã truy cập trong keychain của thiết bị. Mã này được sử dụng để cập nhật lịch sử nghe của bạn thông qua API chính thức của Last.fm qua kết nối bảo mật.
 
 ![Cách bật Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Điều gì xảy ra sau khi kết nối
 
-- Sau khi kết nối, ứng dụng sẽ hiển thị **10 bản nhạc được scrobble gần nhất** từ hồ sơ Last.fm của bạn.
+- Sau khi kết nối, màn hình Last.fm hiển thị **Đã kết nối dưới tên** kèm tên người dùng Last.fm của bạn và giải thích khi nào một bản nhạc được scrobble: sau khi phát xong, nếu bản nhạc có thời lượng ít nhất 30 giây, có tiêu đề và có thông tin về nghệ sĩ hoặc album. Màn hình cũng hiển thị nút **Ngắt kết nối**.
 - Bắt đầu phát bất kỳ bài hát nào, ứng dụng sẽ **tự động cập nhật lịch sử nghe** của bạn trên Last.fm.
 - **Scrobbling ngoại tuyến**: Nếu bạn ngoại tuyến, ứng dụng lưu trữ lịch sử phát nhạc cục bộ và tải lên Last.fm khi bạn trực tuyến trở lại.
 

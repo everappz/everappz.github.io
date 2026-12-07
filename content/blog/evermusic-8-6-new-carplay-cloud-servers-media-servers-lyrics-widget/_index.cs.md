@@ -112,7 +112,7 @@ Co umí:
 
 Widget je perfektní, když máte rádi sledování textů, zatímco telefon leží na stole, ve stojanu nebo na zamykací obrazovce při dlouhém poslechu. Skvěle se hodí k audioknihám a obsahu typu podcast, kde čtení usnadňuje porozumění.
 
-K aktivaci podržte plochu, klepněte na **Upravit > Přidat widget**, vyhledejte **Evermusic** a vyberte widget **Texty** v požadované velikosti.
+K aktivaci podržte plochu, klepněte na **Upravit > Přidat widget**, vyhledejte **Evermusic** a vyberte widget **Texty písní** v požadované velikosti.
 
 ## Další vylepšení
 

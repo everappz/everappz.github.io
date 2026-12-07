@@ -1,7 +1,7 @@
 ---
-title: "Flacbox'ta Ses Efektleri ve DSP Nasıl Kullanılır: Compressor, Freeverb, Crossfeed, Echo, Ses Normalizasyonu ve daha fazlası"
+title: "Flacbox'ta Ses Efektleri ve DSP Nasıl Kullanılır: Compressor, Freeverb, Crossfeed, Echo, Ses Düzeyini Normalleştirme ve daha fazlası"
 date: 2026-07-24
-description: "iPhone, iPad ve Mac'te Flacbox sesi için eksiksiz rehber. BASS motorunun nasıl çalıştığını, hangi ek formatları (MOD ve tracker müziği ile DSD dahil) çaldığını ve her efektin, her sürgünün ve her ön ayarın sesinize tam olarak ne yaptığını, ayrıca 10 bantlı ekolayzeri ve özel DSP zincirini öğrenin."
+description: "iPhone, iPad ve Mac'te Flacbox sesi için eksiksiz rehber. BASS motorunun nasıl çalıştığını, hangi ek formatları (MOD ve tracker müziği ile DSD dahil) çaldığını ve her efektin, her sürgünün ve her ön ayarın sesinize tam olarak ne yaptığını, ayrıca 10 bantlı ekolayzırı ve özel DSP zincirini öğrenin."
 keywords: ["Flacbox ses efektleri", "Flacbox ön ayarları açıklaması", "Flacbox BASS motoru", "BASS ses kütüphanesi iOS", "MOD müzik çalar iPhone", "tracker müzik çalar iOS", "MOD XM IT S3M çal iPhone", "DSD çalar iOS", "FLAC çalar iPhone", "kayıpsız müzik çalar iOS", "Flacbox ekolayzer ön ayarları", "10 bantlı ekolayzer iPhone", "ses normalizasyonu iPhone", "EBU R128 iOS", "ses düzeyi normalizasyonu müzik çalar", "kulaklık crossfeed iOS", "bs2b crossfeed", "compressor ön ayarları müzik çalar", "freeverb reverb iOS", "echo gecikme müzik çalar", "DSP zinciri müzik çalar", "bas artırma iPhone", "Flacbox ile müziğe efekt ekleme", "en iyi ekolayzer ayarları iPhone"]
 tags: ["Flacbox", "Ses Efektleri", "Nasıl Yapılır", "BASS", "Ekolayzer", "Bas Artırma", "Compressor", "Freeverb", "Crossfeed", "Echo", "Ses Normalizasyonu", "EBU R128", "MOD Müzik", "Tracker Müzik", "DSD", "FLAC", "DSP", "Kulaklık", "Ön Ayarlar"]
 readingTime: 30
@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kısa cevap:** Flacbox'ta **Ayarlar > Ses çalar** içinde bir **Oynatma motoru** seçersiniz: **Standard** (Apple'ın sistem motoru), **Universal** (FFmpeg motoru) veya **Sound FX** (**BASS™ motoru**). Seçtiğiniz motor hangi dosya formatlarının çalacağına karar verir, bu yüzden seçim önemlidir. **Sound FX** motoru, çoğu iPhone uygulamasının atladığı ek formatları çalar (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus ve MOD, XM, IT ve S3M gibi eski **MOD ve tracker müziği**) ve ses araçlarını çalıştıran tek motordur: **10 bantlı ekolayzer**, **Ses Normalizasyonu**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** ve kendi kendinize kurduğunuz bir **DSP zinciri**. Yani bu rehberdeki efektleri kullanmak için önce Oynatma motorunuzu **Sound FX** olarak ayarlayın. Her aracın hazır **ön ayarları** vardır. Bunları **Ayarlar > Ses çalar** içinde açın (Ses efektleri, Ses ekolayzeri, Sinyal işleme) veya çalarda **⋯ (Daha fazla eylem)** düğmesine dokunup **Ses efektleri**'ni seçin. Burada yaptığınız hiçbir şey dosyalarınızı asla değiştirmez.
+**Kısa cevap:** Flacbox'ta **Ayarlar > Ses oynatıcı > Genel** içinde bir **Oynatma altyapısı** seçersiniz: **Standart** (Apple'ın sistem motoru), **Evrensel** (FFmpeg motoru) veya **Ses Efektleri** (**BASS™ motoru**). Seçtiğiniz motor hangi dosya formatlarının çalacağına karar verir, bu yüzden seçim önemlidir. **Ses Efektleri** motoru, çoğu iPhone uygulamasının atladığı ek formatları çalar (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus ve MOD, XM, IT ve S3M gibi eski **MOD ve tracker müziği**) ve ses efektlerini ve DSP zincirini çalıştıran tek motordur: **Ses düzeyini normalleştirme**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** ve kendi kendinize kurduğunuz bir **DSP zinciri**. Yani bu rehberdeki efektleri kullanmak için önce Oynatma altyapınızı **Ses Efektleri** olarak ayarlayın. **10 bantlı ekolayzır** her motorla çalışır. Her aracın hazır **ön ayarları** vardır. Bunları **Ayarlar > Ses oynatıcı** içinde açın (Ses efektleri, Ses ekolayzırı, Sinyal işleme) veya çalarda **⋯ (Daha fazla eylem)** düğmesine dokunup **Ses efektleri**'ni seçin. Burada yaptığınız hiçbir şey dosyalarınızı asla değiştirmez.
 
 > Aşağıdaki sürgü ve ön ayar açıklamaları, Flacbox'ın uygulama içinde size gösterdiği kısa açıklamaların aynısıdır ve dokunmadan önce tam bir resim elde etmeniz için biraz ek arka plan bilgisiyle harmanlanmıştır.
 
@@ -21,25 +21,25 @@ Her araç aynı şekilde çalışır:
 
 1. **Açın.** Her efektin kendi açma/kapama düğmesi vardır. Başlangıçta hepsi kapalıdır. Aynı anda istediğiniz kadar efekti açabilirsiniz.
 2. **Bir ön ayar seçin.** Ön ayar, hazır bir ayardır. Birine dokunun ve ses hemen değişir. Bu rehber **her** ön ayarın ne yaptığını listeler.
-3. **İnce ayar (isteğe bağlı).** Sürgüleri açıp elle ayarlayın. Bir sürgüyü hareket ettirdiğiniz an efekt **Manual** gösterir, böylece ön ayardan ayrıldığınızı bilirsiniz. Her sürgünün bir sıfırlama düğmesi vardır.
+3. **İnce ayar (isteğe bağlı).** Sürgüleri açıp elle ayarlayın. Bir sürgüyü hareket ettirdiğiniz an efekt **Manuel** gösterir, böylece ön ayardan ayrıldığınızı bilirsiniz. Her sürgünün bir sıfırlama düğmesi vardır.
 
 Dosyalarınıza hiçbir şey kaydedilmez. Bunlar canlı efektlerdir. Bir efekti kapatın ve orijinal sesiniz anında geri gelir.
 
-## Oynatma Motorunuzu Seçin (Efektler Sound FX'te)
+## Oynatma Altyapınızı Seçin (Efektler Ses Efektleri'nde)
 
-Flacbox motorları birbirine karıştırmaz. **Ayarlar > Ses çalar > Oynatma motoru** içinde **bir** tane seçersiniz ve seçtiğiniz motor hangi dosya formatlarını çalabileceğinize ve efektlerin kullanılabilir olup olmayacağına karar verir. Uygulamada tam olarak bu adlarla gösterilen üç seçenek vardır:
+Flacbox motorları birbirine karıştırmaz. **Ayarlar > Ses oynatıcı > Genel > Oynatma altyapısı** içinde **bir** tane seçersiniz ve seçtiğiniz motor hangi dosya formatlarını çalabileceğinize ve efektlerin kullanılabilir olup olmayacağına karar verir. Uygulamada tam olarak bu adlarla gösterilen üç seçenek vardır:
 
-1. **Standard.** Apple'ın yerleşik sistem motoru. Daha düşük pil kullanımı için donanım kod çözme kullanır.
-2. **Universal.** Çok geniş bir format yelpazesini açan FFmpeg motoru.
-3. **Sound FX.** **BASS™ motoru**. Kayıpsız ve yüksek çözünürlüklü dosyaları tam doğrulukla çalar, modül (tracker) müziği ekler ve bu rehberdeki her efekti, 10 bantlı ekolayzeri ve DSP zincirini çalıştırır.
+1. **Standart.** Apple'ın yerleşik sistem motoru. Daha düşük pil kullanımı için donanım kod çözme kullanır.
+2. **Evrensel.** Çok geniş bir format yelpazesini açan FFmpeg motoru.
+3. **Ses Efektleri.** **BASS™ motoru**. Kayıpsız ve yüksek çözünürlüklü dosyaları tam doğrulukla çalar, modül (tracker) müziği ekler ve bu rehberdeki her efekti ve DSP zincirini çalıştırır.
 
-Her motor kendi format setini desteklediğinden, çalabileceğiniz dosyalar seçtiğiniz motorla değişir. Daha da önemlisi, efektler, ekolayzer ve DSP zinciri **yalnızca** **Sound FX** motoruyla çalışır, bu yüzden bunları kullanmak istiyorsanız önce onu seçin.
+Her motor kendi format setini desteklediğinden, çalabileceğiniz dosyalar seçtiğiniz motorla değişir. Daha da önemlisi, efektler ve DSP zinciri **yalnızca** **Ses Efektleri** motoruyla çalışır, bu yüzden bunları kullanmak istiyorsanız önce onu seçin. Ekolayzır üç motorun hepsiyle çalışır.
 
-Sound FX, Un4seen Developments'ın profesyonel bir ses kütüphanesi olan **BASS™** üzerine kuruludur. Ana sayfasında daha fazla bilgiye ulaşabilirsiniz: [un4seen.com](https://www.un4seen.com/).
+Ses Efektleri, Un4seen Developments'ın profesyonel bir ses kütüphanesi olan **BASS™** üzerine kuruludur. Ana sayfasında daha fazla bilgiye ulaşabilirsiniz: [un4seen.com](https://www.un4seen.com/).
 
-## Müzik Formatları: Sound FX (BASS™) Motorunun Eklediği Formatlar (MOD ve Tracker Müziği Dahil)
+## Müzik Formatları: Ses Efektleri (BASS™) Motorunun Eklediği Formatlar (MOD ve Tracker Müziği Dahil)
 
-**Sound FX (BASS™)** motoru seçiliyken Flacbox, günlük formatların üstüne aşağıdaki özel formatları çalar. En özeli **modül müziği**dir, ayrıca **tracker müziği** olarak da adlandırılır. Bir modül dosyası normal bir kayıt değildir. Küçük enstrüman sesleri ile bunların nasıl çalınacağını söyleyen bir "partisyon" içerir ve Flacbox şarkıyı bu partisyondan, bu dosyaların çalınması gereken şekilde canlı olarak yeniden oluşturur. Normal çalarlar bunu yapamaz.
+**Ses Efektleri (BASS™)** motoru seçiliyken Flacbox, günlük formatların üstüne aşağıdaki özel formatları çalar. En özeli **modül müziği**dir, ayrıca **tracker müziği** olarak da adlandırılır. Bir modül dosyası normal bir kayıt değildir. Küçük enstrüman sesleri ile bunların nasıl çalınacağını söyleyen bir "partisyon" içerir ve Flacbox şarkıyı bu partisyondan, bu dosyaların çalınması gereken şekilde canlı olarak yeniden oluşturur. Normal çalarlar bunu yapamaz.
 
 | Müzik türü | Formatlar | Bilmekte fayda var |
 |---|---|---|
@@ -49,25 +49,25 @@ Sound FX, Un4seen Developments'ın profesyonel bir ses kütüphanesi olan **BASS
 | **Yüksek çözünürlüklü DSD** | DSF, DFF | DSD over PCM kullanarak normal donanımda çalar. |
 | **Modern kayıplı** | Opus, Ogg Vorbis, MP3 | Her zamanki akış ve indirme türleri. |
 
-Sound FX motoru ayrıca ana akım Apple formatlarını (AAC, ALAC, M4A, WAV, AIFF) ve canlı yayınları da çalar, böylece efektler ve ekolayzer bunlarda da çalışır.
+Ses Efektleri motoru ayrıca ana akım Apple formatlarını (AAC, ALAC, M4A, WAV, AIFF) ve canlı yayınları da çalar, böylece efektler ve ekolayzır bunlarda da çalışır.
 
-**Bu size neden yardımcı olur:** FLAC albümleri, DSD yüksek çözünürlüklü dosyalar ve eski MOD veya XM tracker şarkılarından oluşan bir klasör karışımınız varsa, Flacbox hepsini çalar ve ekolayzer ile efektler her birinde çalışır.
+**Bu size neden yardımcı olur:** FLAC albümleri, DSD yüksek çözünürlüklü dosyalar ve eski MOD veya XM tracker şarkılarından oluşan bir klasör karışımınız varsa, Flacbox hepsini çalar ve ekolayzır ile efektler her birinde çalışır.
 
 ## Kullanacağınız Üç Menü
 
-Flacbox ses araçlarını hepsi ses çalar ayarlarının içinde olan üç yerde tutar. Önce **Oynatma motorunuzun** **Sound FX** olarak ayarlandığından emin olun (Ayarlar > Ses çalar > Oynatma motoru), çünkü efektler, ekolayzer ve DSP zinciri yalnızca o motorla kullanılabilir.
+Flacbox ses araçlarını hepsi ses çalar ayarlarının içinde olan üç yerde tutar. Önce **Oynatma altyapınızın** **Ses Efektleri** olarak ayarlandığından emin olun (Ayarlar > Ses oynatıcı > Genel > Oynatma altyapısı), çünkü efektler ve DSP zinciri yalnızca o motorla kullanılabilir (ekolayzır her motorla çalışır).
 
-- **Ses efektleri** (efekt rafı): çaları açın, **⋯ (Daha fazla eylem)**'e dokunun, **Ses efektleri**'ne dokunun. Veya **Ayarlar > Ses çalar > Ses efektleri**'ne gidin.
-- **Ses ekolayzeri** (10 bant ve ön ayarlar): **Ayarlar > Ses çalar > Ses ekolayzeri**.
-- **Sinyal işleme** (kendi DSP zinciriniz): **Ayarlar > Ses çalar > Sinyal işleme**.
+- **Ses efektleri** (efekt rafı): çaları açın, **⋯ (Daha fazla eylem)**'e dokunun, **Ses efektleri**'ne dokunun. Veya **Ayarlar > Ses oynatıcı > Ses efektleri**'ne gidin.
+- **Ses ekolayzırı** (10 bant ve ön ayarlar): **Ayarlar > Ses oynatıcı > Ses ekolayzırı**.
+- **Sinyal işleme** (kendi DSP zinciriniz): **Ayarlar > Ses oynatıcı > Sinyal işleme**.
 
-Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **kanalları** ve **arabellek boyutunu** da ayarlayabilirsiniz.
+Ayrıca **Ayarlar > Ses oynatıcı > Genel** altında **çıkış örnekleme hızını**, **kanalları** ve **arabellek boyutunu** da ayarlayabilirsiniz.
 
-## 10 Bantlı Ekolayzer
+## 10 Bantlı Ekolayzır
 
 **Ne yapar:** Müziğin tonunu, derin bastan parlak tizlere kadar değiştirir. Temiz bir **bas artırma** veya daha parlak, daha net bir üst uç için en iyi araçtır. Bunu her biri sesin farklı bir dilimi için olan on ses düğmesi gibi düşünün. O kısmı öne getirmek için bir bandı yükseltin, geri çekmek için düşürün. Genellikle birkaç dB'lik küçük değişiklikler en iyi ses verir ve çaldığınız her şeyde çalışır.
 
-**Nasıl çalışır:** **32, 64, 125, 250, 500 Hz ve 1, 2, 4, 8, 16 kHz**'de on sürgü. Her biri **-12 dB (kesme)** ile **+12 dB (artırma)** arasında gider. Ayrıca genel seviye için **-24 ile +24 dB** arasında bir **Preamplifier** vardır. Kendi ön ayarlarınızı kaydedebilir ve bunları cihazlar arasında **dışa veya içe aktarabilirsiniz**.
+**Nasıl çalışır:** **32, 64, 125, 250, 500 Hz ve 1, 2, 4, 8, 16 kHz**'de on sürgü. Her biri **-12 dB (kesme)** ile **+12 dB (artırma)** arasında gider. Ayrıca genel seviye için **-24 ile +24 dB** arasında bir **Ön amplifikatör** vardır. Kendi ön ayarlarınızı kaydedebilir ve bunları cihazlar arasında **dışa veya içe aktarabilirsiniz**.
 
 **Her yerleşik ön ayarın ne yaptığı (22 ön ayar):**
 
@@ -96,9 +96,9 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 | **Spoken Word** | Ses aralığını yükseltir ve derin bası keser. Konuşmayı net hale getirir. |
 | **Vocal Booster** | Seslerin bulunduğu ortayı öne iter, çevresini keser. Vokaller öne çıkar. |
 
-**Bas için ipucu:** **Bass Booster** ile başlayın, sonra bulanık geliyorsa hiçbir şeyin bozulmaması için Preamplifier'ı 1 ila 2 dB düşürün.
+**Bas için ipucu:** **Bass Booster** ile başlayın, sonra bulanık geliyorsa hiçbir şeyin bozulmaması için Ön amplifikatör'ü 1 ila 2 dB düşürün.
 
-## Ses Normalizasyonu (Eşit Ses Düzeyi)
+## Ses Düzeyini Normalleştirme (Eşit Ses Düzeyi)
 
 **Ne yapar:** Bazı şarkılar diğerlerinden daha yüksek çalar, bu yüzden sürekli ses seviyesini değiştirirsiniz. Bu, her şarkıyı kendiliğinden yaklaşık aynı ses seviyesinde çaldırır, böylece bunu yapmanıza gerek kalmaz. Eski ve yeni kayıtları, farklı albümleri veya farklı kaynakları karıştıran ve bir parçanın diğerinden çok daha yüksek olabildiği karışık çalma listeleri için mükemmeldir.
 
@@ -122,7 +122,7 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 
 ## Compressor (Yüksek ve Sessiz Kısımları Dengeleyin)
 
-**Ne yapar:** Bir şarkıda sessiz kısımlar çok yumuşak, yüksek kısımlar çok yüksek olabilir. Bu, onları birbirine yaklaştırır, böylece tüm şarkı arabada veya gürültülü bir yerde bile kolayca duyulur. En yüksek anları nazikçe kısar ve daha yumuşak olanları yükseltir, böylece tek bir parça sırasında ses seviyesine uzanmayı bırakırsınız. Bu, Ses Normalizasyonu'ndan farklıdır: Compressor işleri tek bir şarkının **içinde** dengelerken, Ses Normalizasyonu ses düzeyini şarkılar **arasında** eşleştirir. İkisi birlikte iyi çalışır. Bir ön ayarla başlayın ve yalnızca daha fazla denetim istiyorsanız sürgüleri açın.
+**Ne yapar:** Bir şarkıda sessiz kısımlar çok yumuşak, yüksek kısımlar çok yüksek olabilir. Bu, onları birbirine yaklaştırır, böylece tüm şarkı arabada veya gürültülü bir yerde bile kolayca duyulur. En yüksek anları nazikçe kısar ve daha yumuşak olanları yükseltir, böylece tek bir parça sırasında ses seviyesine uzanmayı bırakırsınız. Bu, Ses düzeyini normalleştirme'den farklıdır: Compressor işleri tek bir şarkının **içinde** dengelerken, Ses düzeyini normalleştirme ses düzeyini şarkılar **arasında** eşleştirir. İkisi birlikte iyi çalışır. Bir ön ayarla başlayın ve yalnızca daha fazla denetim istiyorsanız sürgüleri açın.
 
 **Sürgüler:**
 
@@ -192,8 +192,8 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 
 | Ön ayar | Ne yapar |
 |---|---|
-| **Classic** | Dengeli, klasik bir wah süpürmesi. Funk ve rock için iyi bir başlangıç noktası. |
-| **Slow** | Nazikçe yukarı ve aşağı sürüklenen yavaş, geniş bir süpürme. Pad'ler ve uzun notalar için harika. |
+| **Classic Wah** | Dengeli, klasik bir wah süpürmesi. Funk ve rock için iyi bir başlangıç noktası. |
+| **Slow Sweep** | Nazikçe yukarı ve aşağı sürüklenen yavaş, geniş bir süpürme. Pad'ler ve uzun notalar için harika. |
 | **Funky** | Bol hareketli, hızlı, vurucu bir süpürme. Gitarlara ve synth'lere ritmik ısırık ekler. |
 | **Deep** | Düşük bir frekanstan başlayan derin, geniş bir süpürme. Büyük ve dramatik. |
 | **Subtle** | Nazik, gösterişsiz bir hareket. Sese hakim olmadan karakter ekler. |
@@ -267,7 +267,7 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 | **Room** | Küçük bir oda gibi kısa, doğal bir yankı. Sesi bulanıklaştırmadan mekân ekler. |
 | **Tape** | Eski bir teyp gecikmesi gibi kademeli olarak solan sıcak, orta tekrarlar. |
 | **Dub** | Güçlü geri beslemeli uzun, ağır tekrarlar. Büyük, dub tarzı ve ferah. |
-| **Ping Pong** | Geniş bir stereo efekti için yankılar sol ve sağ hoparlörler arasında sekiyor. |
+| **Ping-Pong** | Geniş bir stereo efekti için yankılar sol ve sağ hoparlörler arasında sekiyor. |
 | **Long** | Sesin çok arkasında iz bırakan yavaş, geniş aralıklı tekrarlar. |
 
 ## Chorus (Daha Kalın, Daha Geniş Ses)
@@ -292,7 +292,7 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 | **Ensemble** | Tek bir enstrümanı birkaç tanesi gibi duyuran dolu, katmanlı bir parıltı. |
 | **Vibrato** | İnce bir chorus yerine sallanan bir vibrato için tamamen ıslak ve hızlı bir oran. |
 | **Wide** | Stereo görüntüyü açan yavaş, geniş bir parıltı. Ferah ve rüya gibi. |
-| **Twelve-String** | On iki telli bir gitarı andıran parlak, rezonanslı bir parıltı. |
+| **12-String** | On iki telli bir gitarı andıran parlak, rezonanslı bir parıltı. |
 
 ## Distortion (Pürüz ve Kenar)
 
@@ -318,7 +318,7 @@ Ayrıca **Ayarlar > Ses çalar** altında **çıkış örnekleme hızını**, **
 | **Fuzz** | Kalın, doymuş bir fuzz. Ağır ve harmoniklerle dolu. |
 | **Metal** | Agresif, ağır sesler için sıkı, orta odaklı bir yüksek kazançlı ton. |
 | **Screamer** | Bir tube screamer gibi öne çıkan orta artırılmış bir overdrive. |
-| **LoFi** | Pürüzlü bir lo-fi karakteri için ezilmiş, dar bantlı bir distortion. |
+| **Lo-Fi** | Pürüzlü bir lo-fi karakteri için ezilmiş, dar bantlı bir distortion. |
 
 ## Rotate (Dönen Stereo)
 
@@ -369,11 +369,11 @@ Crossfeed bunu, her kanalın küçük, filtrelenmiş bir miktarını diğerine, 
 
 ## Sinyal İşleme: Kendi DSP Zincirinizi Kurun
 
-Hazır efektlerin ötesinde, Flacbox **Ayarlar > Ses çalar > Sinyal işleme** içinde kendi zincirinizi kurmanıza olanak tanır. Zincir boşken uygulamanın açıkladığı gibi: *"Bir efekt eklemek için + öğesine dokunun. Her birini anahtarıyla açın veya kapatın, yeniden sıralamak için sürükleyin, parametrelerini düzenlemek için dokunun ve çoğaltmak veya silmek için uzun basın."*
+Hazır efektlerin ötesinde, Flacbox **Ayarlar > Ses oynatıcı > Sinyal işleme** içinde kendi zincirinizi kurmanıza olanak tanır. Zincir boşken uygulamanın açıkladığı gibi: *"Bir efekt eklemek için + öğesine dokunun. Her birini anahtarıyla açın veya kapatın, yeniden sıralamak için sürükleyin, parametrelerini düzenlemek için dokunun ve çoğaltmak veya silmek için uzun basın."*
 
 **Sıra önemlidir**: distortion'dan önceki bir filtre, aynı filtrenin sonrasından farklı duyulur. Ayrıca tüm zinciri **Tüm kanallara**, **Sol kanala** veya **Sağ kanala** yönlendirebilirsiniz.
 
-Aşağıda, her sürgü ve her ön ayar için uygulamanın kendi metniyle birlikte her blok yer alır.
+Aşağıda, her sürgü ve her ön ayar için uygulamanın kendi metniyle birlikte en çok kullanılan bloklar yer alır. Uygulamada bu rehberin kapsadığından birkaç blok daha vardır.
 
 ### Gain (Seviye Ayarı)
 
@@ -447,14 +447,14 @@ Zincirdeki bir noktada seviyeyi yükseltir veya düşürür.
 
 | Ön ayar | Ne yapar |
 |---|---|
-| **Mains Hum 60** | 60 Hz elektriksel uğultuyu kaldırır (Kuzey Amerika şebekesi). Nötr bir başlangıç noktası. |
-| **Mains Hum 50** | 50 Hz elektriksel uğultuyu kaldırır (Avrupa ve diğer şebekeler). |
+| **Hum 60 Hz** | 60 Hz elektriksel uğultuyu kaldırır (Kuzey Amerika şebekesi). Nötr bir başlangıç noktası. |
+| **Hum 50 Hz** | 50 Hz elektriksel uğultuyu kaldırır (Avrupa ve diğer şebekeler). |
 | **Rumble** | Tüm alt ucu inceltmeden düşük frekanslı bir gürültüyü veya rezonansı keser. |
 | **Mud** | Daha temiz, daha net bir ses için alt-orta bulanıklığı oyar. |
 | **Boxy** | Kutu gibi bir orta aralık homurtusunu kaldırır. |
 | **Harsh** | Üst-ortalarda sert, delici bir tepeyi evcilleştirir. |
 
-### Peaking (Parametrik EQ Bandı)
+### Parametric EQ (Peaking Bandı)
 
 | Denetim | Ne yapar | Aralık (varsayılan) |
 |---|---|---|
@@ -533,7 +533,7 @@ Zincirdeki bir noktada seviyeyi yükseltir veya düşürür.
 | Ön ayar | Ne yapar |
 |---|---|
 | **Vintage** | Erken bir dijital örnekleyici gibi kalitede ince bir düşüş. |
-| **LoFi** | Klasik 8-bit, yarı hızlı lo-fi. Grenli ve retro. |
+| **Lo-Fi** | Klasik 8-bit, yarı hızlı lo-fi. Grenli ve retro. |
 | **Crunch** | Duyulabilir crunchy bir kenarla daha ağır ezme. |
 | **Gritty** | Kaba ve pürüzlü. Seviyeler arasındaki adımlar bariz. |
 | **Destroy** | Aşırı azaltma. Sert, bozuk, zar zor tanınabilir. |
@@ -602,10 +602,10 @@ Zincirdeki bir noktada seviyeyi yükseltir veya düşürür.
 
 ## Tüm Bunlar Kaputun Altında Nasıl Çalışır (Basit Sürüm)
 
-- **Motorlar:** Ayarlar > Ses çalar > Oynatma motoru içinde bir tane seçersiniz: **Standard** (sistem), **Universal** (FFmpeg) veya **Sound FX** ([Un4seen Developments](https://www.un4seen.com/)'ten **BASS™ motoru**). Seçtiğiniz motor hangi formatların çalacağına karar verir ve efektler, ekolayzer ve DSP zinciri yalnızca Sound FX motorunda çalışır.
+- **Motorlar:** Ayarlar > Ses oynatıcı > Genel > Oynatma altyapısı içinde bir tane seçersiniz: **Standart** (sistem), **Evrensel** (FFmpeg) veya **Ses Efektleri** ([Un4seen Developments](https://www.un4seen.com/)'ten **BASS™ motoru**). Seçtiğiniz motor hangi formatların çalacağına karar verir ve efektler ve DSP zinciri yalnızca Ses Efektleri motorunda çalışır. Ekolayzır her motorda çalışır.
 - **Formatlar:** BASS™ motoru, sistem ve FFmpeg formatlarının üstüne FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus ve modül (tracker) müziği ekler.
-- **Efektler:** ekolayzer, compressor ve çoğu efekt BASS™ efekt eklentilerini kullanır. Freeverb, Freeverb reverb'idir. Chorus, Flanger ve Distortion kendi denetimleriyle klasik DirectX tarzı efektleri kullanır.
-- **Ses Normalizasyonu:** canlı bir **EBU R128** ses düzeyi seviyeleyici (yayın ve akışta kullanılan ses düzeyi standardı).
+- **Efektler:** ekolayzır, compressor ve çoğu efekt BASS™ efekt eklentilerini kullanır. Freeverb, Freeverb reverb'idir. Chorus, Flanger ve Distortion kendi denetimleriyle klasik DirectX tarzı efektleri kullanır.
+- **Ses düzeyini normalleştirme:** canlı bir **EBU R128** ses düzeyi seviyeleyici (yayın ve akışta kullanılan ses düzeyi standardı).
 - **Crossfeed:** BASS™ motorunun içinde çalışan **bs2b (Bauer)** crossfeed'i.
 - **DSP zinciri:** özel bloklarınız, belirlediğiniz tam sırada, tüm kanallarda veya yalnızca bir tarafta uygulanır.
 - **Çıkış:** örnekleme hızını, kanal sayısını ve arabellek boyutunu ekipmanınıza uyacak şekilde ayarlayabilirsiniz.
@@ -621,11 +621,11 @@ Tüm bunlar müzik çalarken canlı olarak çalıştığından, efektler:
 
 **Günlük dinleme**
 
-- **Daha fazla bas, temizce:** Ekolayzer > Bass Booster, sonra Preamplifier'ı 1 ila 2 dB düşürün. Veya Bass Boost'ta bir DSP Low Shelf ekleyin.
-- **Karışık bir çalma listesinde eşit ses düzeyi:** Ses Normalizasyonu > Standard, artı Compressor > Soft.
-- **Nazik genel cila:** Compressor > Transparent, artı Ses Normalizasyonu > Light.
-- **Daha net vokaller:** Ekolayzer > Vocal Booster veya Vocal Boost'ta bir DSP Peaking bloğu.
-- **Küçük telefon hoparlörlerinde daha dolu ses:** Ekolayzer > Small Speakers.
+- **Daha fazla bas, temizce:** Ekolayzır > Bass Booster, sonra Ön amplifikatör'ü 1 ila 2 dB düşürün. Veya Bass Boost'ta bir DSP Low Shelf ekleyin.
+- **Karışık bir çalma listesinde eşit ses düzeyi:** Ses düzeyini normalleştirme > Standard, artı Compressor > Soft.
+- **Nazik genel cila:** Compressor > Transparent, artı Ses düzeyini normalleştirme > Light.
+- **Daha net vokaller:** Ekolayzır > Vocal Booster veya Vocal Boost'ta bir DSP Parametric EQ bloğu.
+- **Küçük telefon hoparlörlerinde daha dolu ses:** Ekolayzır > Small Speakers.
 
 **Kulaklıklar**
 
@@ -636,33 +636,33 @@ Tüm bunlar müzik çalarken canlı olarak çalıştığından, efektler:
 
 **Sessiz zamanlar ve konuşma sesi**
 
-- **Gece geç saat sessiz dinleme:** Ses Normalizasyonu > Night, artı Compressor > Late Night.
-- **Podcast'ler ve sesli kitaplar:** Compressor > Voice / Podcast, artı Ekolayzer > Spoken Word.
-- **Gürültülü bir arabada en yüksek, en eşit ses:** Ses Normalizasyonu > Strong, artı Compressor > Heavy.
+- **Gece geç saat sessiz dinleme:** Ses düzeyini normalleştirme > Night, artı Compressor > Late Night.
+- **Podcast'ler ve sesli kitaplar:** Compressor > Voice / Podcast, artı Ekolayzır > Spoken Word.
+- **Gürültülü bir arabada en yüksek, en eşit ses:** Ses düzeyini normalleştirme > Strong, artı Compressor > Heavy.
 
 **Sorunları düzeltme**
 
-- **Sert, parlak bir kaydı evcilleştirin:** Ekolayzer > Treble Reducer veya Tame Harsh'ta bir DSP Peaking bloğu.
-- **Elektriksel uğultuyu kaldırın:** DSP zinciri > Notch > Mains Hum 60 (veya Avrupa'da Mains Hum 50).
+- **Sert, parlak bir kaydı evcilleştirin:** Ekolayzır > Treble Reducer veya Tame Harsh'ta bir DSP Parametric EQ bloğu.
+- **Elektriksel uğultuyu kaldırın:** DSP zinciri > Notch > Hum 60 Hz (veya Avrupa'da Hum 50 Hz).
 - **Daha sıkı, daha temiz bas:** Yankılı alt ucu kesmek için DSP High Pass > Tighten.
-- **Bas ağırlıklı bir mikste daha az yankı:** DSP Low Shelf > Trim Bass veya Peaking > De-Boom.
+- **Bas ağırlıklı bir mikste daha az yankı:** DSP Low Shelf > Trim Bass veya Parametric EQ > De-Boom.
 
 **Yaratıcı ve eğlenceli**
 
 - **Sıcak, ferah his:** Freeverb > Hall, düşük tutulmuş.
 - **Rüya gibi, ferah gitarlar:** Chorus > Wide, artı Echo > Long.
-- **Retro lo-fi:** DSP zinciri > Bit Crusher (LoFi) içine Soft Clip (Warm).
+- **Retro lo-fi:** DSP zinciri > Bit Crusher (Lo-Fi) içine Soft Clip (Warm).
 - **Elektronik parçalarda funky hareket:** Auto Wah > Funky veya Phaser > Fast.
 - **Klasik jet uçağı süpürmesi:** Flanger > Jet.
 
 ## SSS
 
 {{% ls-details title="Flacbox hangi ses motorunu kullanır?" closed="true" %}}
-Ayarlar > Ses çalar içinde bir Oynatma motoru seçersiniz: Standard (Apple'ın sistem motoru), Universal (FFmpeg motoru) veya Sound FX (Un4seen Developments'ten BASS™ motoru, un4seen.com). Seçtiğiniz motor hangi dosya formatlarının çalacağına karar verir. Sound FX, FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus ve MOD veya tracker müziği gibi ek formatları çalan tek motordur ve canlı efektleri, 10 bantlı ekolayzeri ve DSP zincirini sağlayan tek motordur. Efektleri kullanmak için Oynatma motorunu Sound FX olarak ayarlayın.
+Ayarlar > Ses oynatıcı > Genel içinde bir Oynatma altyapısı seçersiniz: Standart (Apple'ın sistem motoru), Evrensel (FFmpeg motoru) veya Ses Efektleri (Un4seen Developments'ten BASS™ motoru, un4seen.com). Seçtiğiniz motor hangi dosya formatlarının çalacağına karar verir. Ses Efektleri, FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus ve MOD veya tracker müziği gibi ek formatları çalan tek motordur ve canlı efektleri ve DSP zincirini sağlayan tek motordur. 10 bantlı ekolayzır her motorla çalışır. Efektleri kullanmak için Oynatma altyapısını Ses Efektleri olarak ayarlayın.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox MOD, XM, IT ve diğer tracker veya modül müziğini çalabilir mi?" closed="true" %}}
-Evet. BASS™ motorunun, MOD, XM, IT, S3M, MTM, UMX ve MO3 dosyalarını yükleyen ve şarkıyı desenlerinden ve enstrüman seslerinden, tracker müziğinin çalınması gerektiği şekilde canlı olarak yeniden oluşturan yerleşik bir modül çalar vardır. Sıradan iPhone çalarlar bunu yapamaz. Efektler ve ekolayzer modül müziğinde de çalışır.
+Evet. BASS™ motorunun, MOD, XM, IT, S3M, MTM, UMX ve MO3 dosyalarını yükleyen ve şarkıyı desenlerinden ve enstrüman seslerinden, tracker müziğinin çalınması gerektiği şekilde canlı olarak yeniden oluşturan yerleşik bir modül çalar vardır. Sıradan iPhone çalarlar bunu yapamaz. Efektler ve ekolayzır modül müziğinde de çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox DSD ve yüksek çözünürlüklü dosyaları destekler mi?" closed="true" %}}
@@ -670,30 +670,30 @@ Evet. Flacbox, DSD dosyalarını (DSF ve DFF) normal çıkış donanımında ça
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta hangi ses efektleri var?" closed="true" %}}
-10 bantlı bir ekolayzer, Ses Normalizasyonu, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate ve Crossfeed, ayrıca filtreler, shelf'ler, gain, soft clip, bit crusher, ring modulator, tremolo, delay ve stereo width ile kendi kendinize kurduğunuz bir DSP zinciri. Her biri ayrıdır ve diğerleriyle birleştirilebilir.
+10 bantlı bir ekolayzır, Ses düzeyini normalleştirme, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate ve Crossfeed, ayrıca filtreler, shelf'ler, gain, soft clip, bit crusher, ring modulator, tremolo, delay ve stereo width ile kendi kendinize kurduğunuz bir DSP zinciri. Her biri ayrıdır ve diğerleriyle birleştirilebilir.
 {{% /ls-details %}}
 
 {{% ls-details title="Ön ayar nedir?" closed="true" %}}
-Ön ayar, bir efekt için hazır bir ayardır. Sürgüleri kendiniz hareket ettirmek yerine bir ön ayara dokunursunuz ve ses ona uyacak şekilde değişir. Flacbox'taki her efektin birkaç ön ayarı vardır ve bu rehber her birinin ne yaptığını listeler. Bir ön ayar seçtikten sonra bir sürgüyü hareket ettirirseniz, efekt artık kendi değerlerinizi kullandığını söylemek için «Manual» gösterir.
+Ön ayar, bir efekt için hazır bir ayardır. Sürgüleri kendiniz hareket ettirmek yerine bir ön ayara dokunursunuz ve ses ona uyacak şekilde değişir. Flacbox'taki her efektin birkaç ön ayarı vardır ve bu rehber her birinin ne yaptığını listeler. Bir ön ayar seçtikten sonra bir sürgüyü hareket ettirirseniz, efekt artık kendi değerlerinizi kullandığını söylemek için «Manuel» gösterir.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta ses efektlerini nasıl açarım?" closed="true" %}}
-Şimdi Çalınıyor çalarını açın, ⋯ (Daha fazla eylem) düğmesine dokunun ve Ses efektleri'ni seçin. Veya Ayarlar > Ses çalar > Ses efektleri'ne gidin. Bir efekte dokunun, anahtarını açın ve bir ön ayar seçin veya ince ayar yapmak için sürgüleri açın.
+Şimdi Çalınıyor çalarını açın, ⋯ (Daha fazla eylem) düğmesine dokunun ve Ses efektleri'ni seçin. Veya Ayarlar > Ses oynatıcı > Ses efektleri'ne gidin. Bir efekte dokunun, anahtarını açın ve bir ön ayar seçin veya ince ayar yapmak için sürgüleri açın.
 {{% /ls-details %}}
 
-{{% ls-details title="Ekolayzer nerede ve en iyi ayarlar nelerdir?" closed="true" %}}
-Ayarlar > Ses çalar > Ses ekolayzeri'ne gidin. 32 Hz'den 16 kHz'e her biri -12 ila +12 dB olan 10 bant, ayrıca -24 ila +24 dB'lik bir Preamplifier ve 22 ön ayar vardır. Daha fazla bas için Bass Booster kullanın. Daha net sesler için Vocal Booster veya Pop kullanın. Daha parlak bir ses için Treble Booster kullanın. Sonra tek bantları zevkinize göre ayarlayın.
+{{% ls-details title="Ekolayzır nerede ve en iyi ayarlar nelerdir?" closed="true" %}}
+Ayarlar > Ses oynatıcı > Ses ekolayzırı'na gidin. 32 Hz'den 16 kHz'e her biri -12 ila +12 dB olan 10 bant, ayrıca -24 ila +24 dB'lik bir Ön amplifikatör ve 22 ön ayar vardır. Daha fazla bas için Bass Booster kullanın. Daha net sesler için Vocal Booster veya Pop kullanın. Daha parlak bir ses için Treble Booster kullanın. Sonra tek bantları zevkinize göre ayarlayın.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta bası nasıl artırırım?" closed="true" %}}
-İki kolay yol. Ses ekolayzerinde Bass Booster'ı seçin (veya 32 Hz ve 64 Hz bantlarını birkaç dB yükseltin). Veya Sinyal işleme içinde Bass Boost olarak ayarlanmış bir Low Shelf bloğu ekleyin. Her iki durumda da, basın temiz kalması ve bozulmaması için Preamplifier'ı düşürün veya 1 ila 2 dB'lik bir Gain bloğu ekleyin.
+İki kolay yol. Ses ekolayzırında Bass Booster'ı seçin (veya 32 Hz ve 64 Hz bantlarını birkaç dB yükseltin). Veya Sinyal işleme içinde Bass Boost olarak ayarlanmış bir Low Shelf bloğu ekleyin. Her iki durumda da, basın temiz kalması ve bozulmaması için Ön amplifikatör'ü düşürün veya 1 ila 2 dB'lik bir Gain bloğu ekleyin.
 {{% /ls-details %}}
 
-{{% ls-details title="Müziğim için hangi ekolayzer ön ayarı en iyisi?" closed="true" %}}
+{{% ls-details title="Müziğim için hangi ekolayzır ön ayarı en iyisi?" closed="true" %}}
 Rock ve Electronic, güçlü baslar ve tizlerle enerji ekler. Acoustic, Jazz ve Classical sıcak ve doğal kalır. Pop ve Vocal Booster sesleri öne iter. Bass Booster ve Hip-Hop ağırlık ekler. Deep ve Loudness düşük ses seviyesinde daha dolu duyulur. Türünüze uyanla başlayın, sonra ince ayar yapın.
 {{% /ls-details %}}
 
-{{% ls-details title="Ses Normalizasyonu nedir ve ReplayGain'den nasıl farklıdır?" closed="true" %}}
+{{% ls-details title="Ses düzeyini normalleştirme nedir ve ReplayGain'den nasıl farklıdır?" closed="true" %}}
 Her parçayı yaklaşık aynı ses düzeyinde çaldırır. Gerçek ses düzeyini EBU R128 standardını (akış hizmetleri gibi LUFS cinsinden) kullanarak ölçer ve her parçayı bir max-boost sınırıyla hedefinize doğru ayarlar. ReplayGain'in aksine, dosyalarınızda etikete ihtiyaç duymaz ve sesi değiştirmeden herhangi bir kaynakta canlı olarak çalışır. Ön ayarlar: Light, Standard, Strong ve Night.
 {{% /ls-details %}}
 
@@ -701,16 +701,16 @@ Her parçayı yaklaşık aynı ses düzeyinde çaldırır. Gerçek ses düzeyini
 Crossfeed, sol ve sağ kanallardan biraz karıştırır, böylece kulaklıklar gerçek hoparlörlere daha çok benzer ve ses kafanızda takılı kalmış gibi olmaz. Yalnızca kulaklıklar içindir, bu yüzden hoparlörler için kapatın. Flacbox, Chu Moy ve Jan Meier gibi ön ayarlarla bs2b (Bauer) yöntemini kullanır.
 {{% /ls-details %}}
 
-{{% ls-details title="Compressor ile Ses Normalizasyonu arasındaki fark nedir?" closed="true" %}}
-Ses Normalizasyonu, farklı şarkılar arasındaki ses düzeyini eşleştirir. Compressor, tek bir şarkının içindeki yüksek ve sessiz kısımları dengeler. Farklı sorunları çözerler ve özellikle bir arabada veya gürültülü bir yerde birlikte iyi çalışırlar.
+{{% ls-details title="Compressor ile Ses düzeyini normalleştirme arasındaki fark nedir?" closed="true" %}}
+Ses düzeyini normalleştirme, farklı şarkılar arasındaki ses düzeyini eşleştirir. Compressor, tek bir şarkının içindeki yüksek ve sessiz kısımları dengeler. Farklı sorunları çözerler ve özellikle bir arabada veya gürültülü bir yerde birlikte iyi çalışırlar.
 {{% /ls-details %}}
 
 {{% ls-details title="Sinyal işleme (DSP) zinciri nedir?" closed="true" %}}
-Ayarlar > Ses çalar > Sinyal işleme içinde kendi kendinize kurduğunuz bir raftır. Filtreler, shelf'ler, gain, soft clip, bit crusher, ring modulator, tremolo, delay ve stereo width gibi bloklar ekleyin, herhangi bir sıraya koyun, her birini açın veya kapatın ve zinciri tüm kanallara, sola veya sağa yönlendirin. Sıra önemli olduğundan, tam olarak istediğiniz sesi tasarlayabilirsiniz.
+Ayarlar > Ses oynatıcı > Sinyal işleme içinde kendi kendinize kurduğunuz bir raftır. Filtreler, shelf'ler, gain, soft clip, bit crusher, ring modulator, tremolo, delay ve stereo width gibi bloklar ekleyin, herhangi bir sıraya koyun, her birini açın veya kapatın ve zinciri tüm kanallara, sola veya sağa yönlendirin. Sıra önemli olduğundan, tam olarak istediğiniz sesi tasarlayabilirsiniz.
 {{% /ls-details %}}
 
-{{% ls-details title="Ekolayzer, efektler ve DSP zinciri arasındaki fark nedir?" closed="true" %}}
-Ekolayzer, basit bir 10 bantlı ton denetimidir. Ses efektleri, ön ayarları olan hazır araçlardır (compressor, reverb, echo vb.). DSP zinciri, kendi efekt sıranızı bireysel bloklardan kurduğunuz yerdir. Üçünü de aynı anda çalıştırabilirsiniz.
+{{% ls-details title="Ekolayzır, efektler ve DSP zinciri arasındaki fark nedir?" closed="true" %}}
+Ekolayzır, basit bir 10 bantlı ton denetimidir. Ses efektleri, ön ayarları olan hazır araçlardır (compressor, reverb, echo vb.). DSP zinciri, kendi efekt sıranızı bireysel bloklardan kurduğunuz yerdir. Üçünü de aynı anda çalıştırabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Efektler müzik dosyalarımı değiştirir veya bozar mı?" closed="true" %}}
@@ -718,18 +718,18 @@ Hayır. Her şey müzik çalarken canlı olarak uygulanır. Dosyalarınız asla 
 {{% /ls-details %}}
 
 {{% ls-details title="Aynı anda birden fazla efekt kullanabilir miyim?" closed="true" %}}
-Evet. Her efektin kendi anahtarı vardır ve ana anahtar yoktur, bu yüzden herhangi bir kombinasyon çalışır. Örneğin, eşit dinleme için Ses Normalizasyonu artı Compressor veya kulaklıkta Freeverb artı Crossfeed, üstünde ekolayzer ile.
+Evet. Her efektin kendi anahtarı vardır ve ana anahtar yoktur, bu yüzden herhangi bir kombinasyon çalışır. Örneğin, eşit dinleme için Ses düzeyini normalleştirme artı Compressor veya kulaklıkta Freeverb artı Crossfeed, üstünde ekolayzır ile.
 {{% /ls-details %}}
 
 {{% ls-details title="Efekt denetimleri neden gri görünüyor?" closed="true" %}}
 Efekt kapalıdır. Denetimleri kullanmak için düzenleyicinin üstündeki anahtarını açın. Her efekt varsayılan olarak kapalıdır.
 {{% /ls-details %}}
 
-{{% ls-details title="Manual etiketi ne anlama gelir?" closed="true" %}}
+{{% ls-details title="Manuel etiketi ne anlama gelir?" closed="true" %}}
 Bir sürgüyü bir ön ayardan uzaklaştırdığınız anlamına gelir, yani efekt artık adlandırılmış bir ön ayar yerine kendi özel değerlerinizi kullanıyor. Her sürgünün bir sıfırlama düğmesi vardır ve bir ön ayarı tekrar seçmek manuel değerlerinizin yerini alır.
 {{% /ls-details %}}
 
-{{% ls-details title="Ekolayzer ön ayarlarımı kaydedip paylaşabilir miyim?" closed="true" %}}
+{{% ls-details title="Ekolayzır ön ayarlarımı kaydedip paylaşabilir miyim?" closed="true" %}}
 Evet. 22 yerleşik ön ayarın yanı sıra, kendinizinkileri oluşturabilir, yeniden sıralayabilir ve ayarlarınızı başka bir cihaza taşımak için dışa veya içe aktarabilirsiniz.
 {{% /ls-details %}}
 
@@ -738,11 +738,11 @@ Evet. Efektler BASS™ motorunun içinde çalışır, bu yüzden yerel dosyalara
 {{% /ls-details %}}
 
 {{% ls-details title="Ses çıkış kalitesini değiştirebilir miyim?" closed="true" %}}
-Evet. Ayarlar > Ses çalar içinde çıkış örnekleme hızını, kanal sayısını ve arabellek boyutunu kulaklıklarınıza, hoparlörlerinize veya DAC'nize uyacak şekilde ayarlayabilirsiniz.
+Evet. Ayarlar > Ses oynatıcı > Genel içinde çıkış örnekleme hızını, kanal sayısını ve arabellek boyutunu kulaklıklarınıza, hoparlörlerinize veya DAC'nize uyacak şekilde ayarlayabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Kulaklıklar için iyi bir başlangıç kurulumu nedir?" closed="true" %}}
-Ses Normalizasyonu'nu (Standard) açın, hafif bir Compressor (Soft) ekleyin, beğendiğiniz bir ekolayzer ön ayarı seçin ve Crossfeed'i (Chu Moy veya Jan Meier) açın. Yaratıcı bir ses istemiyorsanız reverb, echo ve distortion'ı kapalı bırakın.
+Ses düzeyini normalleştirme'yi (Standard) açın, hafif bir Compressor (Soft) ekleyin, beğendiğiniz bir ekolayzır ön ayarı seçin ve Crossfeed'i (Chu Moy veya Jan Meier) açın. Yaratıcı bir ses istemiyorsanız reverb, echo ve distortion'ı kapalı bırakın.
 {{% /ls-details %}}
 
 ---

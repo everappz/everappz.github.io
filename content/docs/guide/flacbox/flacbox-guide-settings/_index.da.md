@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Indstillingsskærmen er kontrolcentret for Flacbox. Herfra kan du opgradere til Premium, konfigurere lydmotoren (systemkodeks eller FFmpeg), administrere dit musikbibliotek, konfigurere filhåndtering, tilpasse lydtags-editoren, aktivere startskærmswidgets og Apple CarPlay, sikkerhedskopiere dine data og tilgå hjælp og juridiske oplysninger. Sektioner er grupperet under overskrifter: Køb og opdateringer, Appræferencer, Hjælp og Juridisk og privatliv.
+Indstillingsskærmen er kontrolcentret for Flacbox. Herfra kan du opgradere til Premium, vælge afspilningsmotoren (Standard, Universel eller Lydeffekter), administrere dit musikbibliotek, konfigurere filhåndtering, tilpasse lydtags-editoren, aktivere startskærmswidgets og Apple CarPlay, sikkerhedskopiere dine data og tilgå hjælp og juridiske oplysninger. Sektioner er grupperet under overskrifter: Køb og opdateringer, App-præferencer, Hjælp, Feedback og mere og Juridisk og privatliv.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox indstillingers hovedskærm" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Du kan også prøve at trykke på knappen Gendan køb i appindstillingerne. Inst
 
 For at gendanne dit køb på en ny enhed skal du bruge menuen Køb → Gendan køb. Du vil se listen over dine køb. Hvis du ikke kan se alle, skal du bekræfte, at enheden er tilsluttet det samme Apple ID, der blev brugt til at foretage købene, og sørge for, at iCloud er aktiveret.
 
-## Prøv Premium gratis
-
-Du kan opgradere til Premium-versionen gratis i en begrænset periode ved hjælp af denne menu. Se bare en reklame eller fortæl dine venner om appen for at få Premium gratis.
-
 ## Køb
 
 Du kan gendanne tidligere køb fra denne menu. Hvis du støder på aktiveringsfejl, kan du prøve at aktivere indstillingen Gendan køb ved appstart.
@@ -68,46 +64,47 @@ Denne menu er tilgængelig efter frigivelse af en ny version. Den viser en overs
 
 ## Lydafspiller
 
-Denne sektion konfigurerer lydafspilleren og den underliggende lydmotor, herunder FFmpeg / systemkodeksvalget og Hi-Res lydoutputmuligheder.
+Denne sektion konfigurerer lydafspilleren og den underliggende lydmotor, herunder valget af afspilningsmotor og Hi-Res lydoutputmuligheder.
 
 ### Generelt
 
-Disse indstillinger dækker de grundlæggende aspekter af lydafspilleren — afspilningskøen, lydoutput og gemning af afspillerens tilstand.
+Disse indstillinger dækker de grundlæggende aspekter af lydafspilleren — afspilningskøen, lydoutput og gemning af afspilningskøen og afspilningspositionen.
 
-- **Gentagelsestilstand** — vælg, hvordan lydafspilleren opfører sig, når et nummer slutter:
-  - **Gentag alle** — afspiller alle numre i din kø igen.
-  - **Gentag ét** — gentager kun det aktuelle nummer.
-  - **Stop gentag** — sætter afspilning på pause, når det aktuelle nummer slutter.
-  - **Ingen gentagelse** — lader din kø afspille uden gentagelse.
-- **Blandingstilstand** — tilfældigiserer rækkefølgen af numre i din kø. Du kan slå det **Bland fra** eller **Bland til**.
-- **Lydkodeks** — vælg den lydmotor, der bruges til afspilning:
-  - **Systemkodeks + FFmpeg** — prioriterer systemets lydkodeks, hvor det er muligt, og forbedrer kompatibilitet og stabilitet. Tonejustering og lydudgangssamplingfrekvens kan være begrænset.
-  - **FFmpeg** — tvinger FFmpeg-kodeksen for alle lydfiler og låser op for tonejustering og lydudgangssamplingfrekvens.
-- **Lydudgangssamplingfrekvens** — juster lydudgangssamplingfrekvensen for at optimere lydkvaliteten, særligt nyttig med en ekstern DAC. Tilgængelige værdier: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** og **96 kHz**.
-- **Antal lydudgangskanaler** — for multikanals lydsystemer med en ekstern DAC skal du angive antallet af kanaler: Mono, Stereo, Center / Venstre / Højre, Center / Venstre / Højre / Surround, ITU BS.775-1, 5.1 Surround og SDDS.
+- **Gentag** — vælg, hvordan lydafspilleren opfører sig, når et nummer slutter:
+  - **Alle** — afspiller alle numre i din kø igen.
+  - **En** — gentager kun det aktuelle nummer.
+  - **Stop** — sætter afspilning på pause, når det aktuelle nummer slutter.
+  - **Deaktiveret** — lader din kø afspille uden gentagelse.
+- **Bland** — tilfældigiserer rækkefølgen af numre i din kø. Du kan indstille det til **Deaktiveret** eller **Aktiveret**.
+- **Afspilningsmotor** — vælg den lydmotor, der bruges til afspilning:
+  - **Standard** — bruger systemets indbyggede dekoder (AVPlayer) med hardwareacceleration og lavere batteriforbrug. Tonejustering og samplingsfrekvens for lydudgang er ikke tilgængelige.
+  - **Universel** — bruger FFmpeg til alle lydfiler med understøttelse af en lang række formater, tonejustering og samplingsfrekvens for lydudgang.
+  - **Lydeffekter** — bruger BASS™-motoren og tilføjer lydeffekter og digital signalbehandling oven i tonejustering og samplingsfrekvens for lydudgang.
+- **Samplingsfrekvens for lydudgang** — juster samplingsfrekvensen for lydudgang for at optimere lydkvaliteten, særligt nyttig med en ekstern DAC. Tilgængelige værdier: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** og **384 kHz**.
+- **Antal kanaler for lydudgang** — for multikanals lydsystemer med en ekstern DAC skal du angive antallet af kanaler: Mono, Stereo, Center / Venstre / Højre, Center / Venstre / Højre / Surround, ITU BS.775-1, 5.1 Surround og SDDS.
 - **Foretrukken IO-buffertid for lydudgang** — konfigurer input-/outputbuffertiden. En typisk værdi for at minimere latens under afspilning af lyd med høj opløsning er ca. **5 millisekunder (0,005 sekunder)**. Test forskellige varigheder på din målenhed for at finde den bedste balance mellem lav latens og fejlfri afspilning.
 - **Lydudgangstilstand (kun iOS)** — konfigurer blandet lydudgangstilstand, så lyd fra Flacbox blandes med andre applikationer. Detaljerede instruktioner er [her](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Gem afspilningsposition** — gemmer og gendanner afspilningspositionen for sange i dit musikbibliotek.
-- **Gem lydafspillertilstand** — bevarer lydafspillerens tilstand, inden du lukker appen, og gør det nemt at genoptage fra, hvor du slap.
+- **Gem afspilningskø** — gemmer afspilningskøen, inden du lukker appen. Tryk på afspil-knappen for at gendanne din senest gemte afspilningskø og fortsætte, hvor du slap.
 
-Når du har aktiveret både **Gem afspilningsposition** og **Gem lydafspillertilstand**, skal du åbne en vilkårlig mappe, album, kunstner eller genre, og du vil se en knap **Fortsæt afspilning** øverst på skærmen.
+Når du har aktiveret både **Gem afspilningsposition** og **Gem afspilningskø**, skal du åbne en vilkårlig mappe, album, kunstner eller genre, og du vil se en knap **Fortsæt afspilning** øverst på skærmen.
 
 ### Personalisering
 
 Personalisering giver dig mulighed for at tilpasse udseendet af lydafspillerskærmen, ændre de tilgængelige kontroller på hovedskærmen, låseskærmen og statuslinjen og konfigurere spring-tid-kontroller.
 
-- **Lydafspillerskærmstil** — konfigurer placeringen af elementer på lydafspillerskærmen.
+- **Skærmstil for lydafspiller** — konfigurer placeringen af elementer på lydafspillerskærmen.
 - **Albumbilledernes scrollstil** — konfigurer den foretrukne scrollstil for albumbilleder.
 - **Yderligere elementer** — aktiver ekstra elementer på lydafspillerskærmen. Lydformatinfo viser det aktuelt afspillede nummers lydinfo over coverbilledet; Lydstyrkeindstilling viser lydudgangsindstillingen under afspilningskontrollerne.
-- **Handlinger på hovedskærmen** — konfigurer hvilke knapper der som standard skal være synlige på lydafspillerens hovedskærm: gentagelses- og blandingstilstand, næste og forrige sang, spring tid, søvntimer, Google Chromecast, AirPlay og Bluetooth, lydequalizer, søg, bogmærker, hastighed, tilføj bogmærke, føj til favoritter, kommentarer og mere.
-- **Afspilningskontroller på låseskærmen** — vælg hvilke kontroller der vises på låseskærmen. Mulige værdier: spring tid, tilføj bogmærke, føj til favoritter.
-- **Spring tid-knapper** — vælg tidsintervallet for spring tid-knapperne.
+- **Handlinger på hovedskærmen** — konfigurer hvilke knapper der som standard skal være synlige på lydafspillerens hovedskærm: gentagelses- og blandingstilstand, Næste nummer, Forrige nummer, Spring tid tilbage, Spring tid frem, søvntimer, Google Chromecast, AirPlay og Bluetooth, lydequalizer, søg, bogmærker, Sangtekster, hastighed, tilføj bogmærke, føj til favoritter og mere.
+- **Afspilningskontroller på låseskærmen** — vælg hvilke kontroller der vises på låseskærmen. Mulige værdier: Spring tid tilbage, Spring tid frem, tilføj bogmærke, føj til favoritter.
+- **Spring tid frem** og **Spring tid tilbage** — vælg tidsintervallet for hver spring tid-knap.
 
 ### Filindlæsning
 
 Under filindlæsning kan du ændre den netværkstype, der bruges til at indlæse sange. Tilgængelige muligheder: **Wi-Fi**, **Wi-Fi og mobildata**.
 
-- **Forudindlæsningstid** — indstil buffertidsintervallet. Forøg dette, hvis du har en dårlig netværksforbindelse.
+- **Forudlæsningstid** — indstil buffertidsintervallet. Forøg dette, hvis du har en dårlig netværksforbindelse.
 - **Brug direkte URL** — når det er aktiveret, bruges en direkte URL til at indlæse sangen, hvis serveren understøtter det. Dette kan fremskynde sangindlæsning, men kan påvirke afspilningsstabiliteten.
 
 ### Lydequalizer
@@ -120,7 +117,7 @@ Juster afspilningshastigheden for lydafspilleren fra **0,02× til 3,00×**. Tryk
 
 ### Tonejustering
 
-Skift tonejusteringsindstillinger ved hjælp af de foruddefinerede værdier, eller skift til **præcis tilstand** ved at trykke på knappen i øverste højre hjørne. Tonejustering er tilgængelig i FFmpeg-kodekstien med et interval fra **-1000 til +1000**.
+Skift tonejusteringsindstillinger ved hjælp af de foruddefinerede værdier, eller skift til **præcis tilstand** ved at trykke på knappen i øverste højre hjørne. Tonejustering er tilgængelig med afspilningsmotorerne Universel og Lydeffekter med et interval fra **-1000 til +1000**.
 
 ### Afspilningscache
 
@@ -134,70 +131,70 @@ Aktiver en timer til automatisk at stoppe afspilning efter en specificeret perio
 
 Dine musikbiblioteksindstillinger — automatisk synkronisering, metadatalæsning, albumcoverindlæsning, afspilningslister, seneste og favoritter — befinder sig her.
 
-### Metadatalæsning
+### Scanning af metadata
 
 Når du tilføjer numre til biblioteket, begynder **metadatalæseren** at arbejde. Denne baggrundsproces læser alle metadata fra dine numre og organiserer dem efter Kunstner, Album, Genre og Komponist. Du kan justere hastigheden for metadatalæsning for at indlæse data hurtigere (på bekostning af mere batteri). Du kan også deaktivere metadatalæseren og vise filnavne i stedet for tagoplysninger.
 
 Metadatalæseren **opdaterer kun metadata i dit musikbibliotek** og ændrer ikke filer gemt i din cloudkonto eller lokale lager. For at redigere metadata i selve lydfilerne skal du bruge den indbyggede **tag-editor** via den tilsvarende handling i valgmenuen.
 
-Når **Metadatalæsning i baggrunden** er slået til, fortsætter læseren med at arbejde i baggrundstilstand. Hvis appen bruger for meget energi under lydafspilning, kan iOS suspendere den.
+Når **Baggrundsscanning** er slået til, fortsætter læseren med at arbejde i baggrundstilstand. Hvis appen bruger for meget energi under lydafspilning, kan iOS suspendere den.
 
 Hvis du har en stor musiksamling, skal du udføre metadatasynkronisering på desktopversionen af applikationen og overføre det synkroniserede musikbibliotek til iOS ved hjælp af **Sikkerhedskopiering og gendannelse**.
 
-Når **Normaliser metadatakodning** er aktiveret, normaliserer appen automatisk kodningen af metadata for alle sange. Dette retter ødelagte tagkodninger (for eksempel efter redigering af filer på en Windows-pc) og forhindrer forkerte tegn i at vises i nummeroplysninger.
+Når **Normaliser kodning af metadata** er aktiveret, normaliserer appen automatisk kodningen af metadata for alle sange. Dette retter ødelagte tagkodninger (for eksempel efter redigering af filer på en Windows-pc) og forhindrer forkerte tegn i at vises i nummeroplysninger.
 
-**Genindlæse metadata** markerer alle filer i dit musikbibliotek som havende manglende metadata, hvilket forårsager, at metadatalæseren opdaterer alle poster.
+**Genindlæs metadata** markerer alle filer i dit musikbibliotek som havende manglende metadata, hvilket forårsager, at metadatalæseren opdaterer alle poster.
 
-**Start metadatalæsning** udløser metadatalæseren manuelt. Fremskridt vises under handlingen.
+**Start metadatascanning** udløser metadatalæseren manuelt. Fremskridt vises under handlingen.
 
-### Online synkronisering
+### Scanning af cloud-lagring
 
-Automatisk online musiksynkronisering tilføjer numre fra tilsluttede cloudtjenester til musikbiblioteket automatisk. For at aktivere det skal du åbne musikbiblioteksindstillingerne og vælge synkroniseringsmapper.
+Automatisk online musiksynkronisering tilføjer numre fra tilsluttede cloudtjenester til musikbiblioteket automatisk. For at aktivere det skal du åbne **Indstillinger → Bibliotek → Scanning af cloud-lagring** og vælge **Cloud-mapper**.
 
-Med denne mulighed aktiveret scanner applikationen de valgte mapper, identificerer understøttede lydfiler og tilføjer dem til dit bibliotek. Start eller stop synkronisering med den tilsvarende menuhandling.
+Med denne mulighed aktiveret scanner applikationen de valgte mapper, identificerer understøttede lydfiler og tilføjer dem til dit bibliotek. Start eller stop scanningen med handlingen **Start scanning** / **Stop scanning**.
 
-Online synkronisering kører kun, når appen er i forgrunden, så synkronisering af et stort bibliotek kan tage et stykke tid. For at fremskynde tingene skal du holde Flacbox åben, tilslutte din enhed til strøm og aktivere **Indstillinger → Skærm → Altid aktiv**.
+Online synkronisering kører kun, når appen er i forgrunden, så synkronisering af et stort bibliotek kan tage et stykke tid. For at fremskynde tingene skal du holde Flacbox åben, tilslutte din enhed til strøm og aktivere **Indstillinger → Vindue → Forhindr skærmlås**.
 
 Alternativt kan du udføre online synkronisering på desktopversionen af appen og overføre resultatet til iOS ved hjælp af **Sikkerhedskopiering og gendannelse**.
 
-Du kan også vælge, hvor ofte online synkronisering kører. Indstilling af intervallet til **Øjeblikkeligt** udløser en synkronisering, hver gang du åbner applikationen.
+Du kan også vælge, hvor ofte scanningen kører, med **Scanningsinterval**. Indstilling af intervallet til **Øjeblikkeligt** udløser en synkronisering, hver gang du åbner applikationen.
 
-### Offline synkronisering
+### Scanning af lokal lagring
 
-Konfigurer offline musiksynkronisering.
+Konfigurer scanning af lokal lagring og offline musiksynkronisering.
 
-#### Synkroniserede offline mapper
+#### Synkroniserede offlinemapper
 
-Når du markerer en online mappe på din cloudserver som tilgængelig offline (ved hjælp af menuen **Flere handlinger**), vises den her. Mappeindholdet downloades til **Lokale filer → Offline mapper**. Når onlinemappen ændres (filer tilføjet, fjernet eller opdateret), kontrollerer appen for ændringer og opdaterer den lokale kopi på din enhed.
+Når du markerer en online mappe på din cloudserver som tilgængelig offline (ved hjælp af **Aktivér offlinetilstand** i menuen **Flere handlinger**), vises den her. Mappeindholdet downloades til **Lokale filer → Offlinemapper**. Når onlinemappen ændres (filer tilføjet, fjernet eller opdateret), kontrollerer appen for ændringer og opdaterer den lokale kopi på din enhed. Listen over offlinemapper findes i **Indstillinger → Filhåndtering → Synkroniserede offlinemapper**.
 
 På denne skærm kan du manuelt starte offline mappesynkronisering, afsløre offline-mappen i dens indeholdende mappe og deaktivere offline-tilstand for mappen. Deaktivering af offline-tilstand fjerner alle lokale kopier af filer fra din enhed.
 
 #### Tidsinterval
 
-Vælg, hvor ofte appen kontrollerer offline mapper for ændringer.
+Vælg, hvor ofte appen kontrollerer offline mapper for ændringer. Denne indstilling findes i **Indstillinger → Filhåndtering → Synkroniseringsinterval for offlinemapper**.
 
-#### Start scanning af lokale mapper
+#### Scanning af lokale mapper
 
-Scan alle lokale mapper i applikationens **Documents**-mappe for understøttede lydfiler. Fundne filer tilføjes automatisk til musikbiblioteket. Filer placeret på din enhed men uden for applikationens Documents-mappe skal tilføjes til musikbiblioteket manuelt, da appen ikke kan tilgå dem på grund af iOS / macOS-sikkerhedsbegrænsninger.
+Tryk på **Start scanning** for at scanne alle lokale mapper i applikationens **Documents**-mappe for understøttede lydfiler. Fundne filer tilføjes automatisk til musikbiblioteket. Filer placeret på din enhed men uden for applikationens Documents-mappe skal tilføjes til musikbiblioteket manuelt, da appen ikke kan tilgå dem på grund af iOS / macOS-sikkerhedsbegrænsninger.
 
 **Vigtigt:** Det tilrådes periodisk at starte offline musiksynkronisering for at holde dit musikbibliotek opdateret med dine lokale filer.
 
 ### Personalisering
 
-Konfigurer musikbibliotekets skærmstil. Tre muligheder er tilgængelige: **Simpel menu, Grupperet menu, Fanebladsmenu**. Du kan også aktivere eller deaktivere albumbilleder på albumdetaljeskærmen.
+Konfigurer musikbibliotekets skærmstil. To muligheder er tilgængelige: **Simpel menu** og **Fanemenu**. Du kan også aktivere eller deaktivere albumbilleder på albumdetaljeskærmen.
 
 ### Albumbilleder
 
 Konfigurer, hvordan applikationen indlæser og gemmer albumcovers.
 
 - **Netværkstype** — vælg **Wi-Fi** eller **Wi-Fi og mobildata** for coverdownloads.
-- **Indlæs albumbilleder for onlinefiler** — når det er aktiveret, indlæses indlejrede albumbilleder for filer gemt i cloudlagring. Dette kan bruge yderligere netværksdata.
+- **Indlæs albumcovers for onlinefiler** — når det er aktiveret, indlæses indlejrede albumbilleder for filer gemt i cloudlagring. Dette kan bruge yderligere netværksdata.
 - **Søg i mappen** — når det er aktiveret og et nummer ikke har noget indlejret cover, leder appen efter JPEG- eller PNG-billeder i samme mappe og bruger dem som albumcover.
-- **Coverkvalitet** — vælg kvaliteten af albumbilleder gemt på din enhed.
+- **Kvalitet** — vælg kvaliteten af albumbilleder gemt på din enhed.
 - **Vis i mappe** — åbn mappen, hvor albumbilleder er cachet.
 - **Slet alle** — slet cachede albumbilleder for at frigøre lager og tvinge appen til at genindlæse dem efter behov.
 
-### Afspilningslister
+### Playlister
 
 Aktiver muligheden for at tilføje den samme sang til en afspilningsliste to gange. Som standard er denne mulighed deaktiveret.
 
@@ -206,18 +203,18 @@ Aktiver muligheden for at tilføje den samme sang til en afspilningsliste to gan
 Administrer din liste over nyligt afspillede sange.
 
 - **Slet liste** — slet hele listen over nyligt afspillede sange.
-- **Skift listestørrelse** — indstil antallet af elementer, der vises på listen.
-- **Eksporter sangliste** — eksporter din liste over nyligt afspillede sange som M3U, CSV eller TXT. Detaljerede instruktioner er tilgængelige [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Antal elementer i listen** — indstil antallet af elementer, der vises på listen.
+- **Eksportér liste** — eksporter din liste over nyligt afspillede sange som M3U, CSV eller TXT. Detaljerede instruktioner er tilgængelige [her](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoritter
 
 Administrer listen over dine favoritssange.
 
-- **Simultan redigering** — når det er aktiveret, tilføjer tilføjelse af en sang til favoritter den i både musikbiblioteket og filsektionen simultant.
+- **Samtidig redigering** — når det er aktiveret, tilføjer tilføjelse af en sang til favoritter den i både musikbiblioteket og filsektionen simultant.
 - **Slet liste** — slet hele listen over favoritssange.
-- **Eksporter sangliste** — som med Seneste, eksporter favoritter som M3U, CSV eller TXT.
+- **Eksportér liste** — som med Seneste, eksporter favoritter som M3U, CSV eller TXT.
 
-### Slet musikbibliotek
+### Slet bibliotek
 
 Slet musikbiblioteksdatabasen. Dine musikfiler i lagringen forbliver uberørt.
 
@@ -229,11 +226,11 @@ Aktiver adgangskodeskærmen for at beskytte dine applikationsdata med en 4-cifre
 
 Sektionen Filhåndtering styrer, hvordan filer overføres, gemmes og forhåndsvises.
 
-### Filoverførsler
+### Netværkstype til filoverførsler
 
 Vælg din netværkspræference for download af filer til din enhed.
 
-### Maksimalt antal parallelle opgaver
+### Grænse for parallelle filoverførsler
 
 Indstil antallet af parallelle downloadtråde. Et højere tal fremskynder downloads men bruger mere batteri.
 
@@ -249,15 +246,15 @@ Tillad downloads, mens appen er i baggrunden. Hvis baggrundsoverførsler forbrug
 
 Vælg standarddownloadmappen, eller lad appen spørge dig hver gang.
 
-### Synkroniserede offline mapper
+### Synkroniserede offlinemapper
 
-Administrer offline synkronisering for valgte mapper. For at aktivere offline synkronisering skal du trykke på trepriks-knappen ved siden af en mappe og vælge **Tilgængelig offline-tilstand**. Nye filer tilføjet til cloudmappen downloades automatisk til din enhed. Læs mere om offline-tilstande [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Administrer offline synkronisering for valgte mapper. For at aktivere offline synkronisering skal du trykke på trepriks-knappen ved siden af en mappe og vælge **Aktivér offlinetilstand**. Nye filer tilføjet til cloudmappen downloades automatisk til din enhed. Læs mere om offline-tilstande [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Tidsinterval
+### Synkroniseringsinterval for offlinemapper
 
 Vælg, hvor ofte offline mapper synkroniseres. **Øjeblikkeligt** udløser en synkronisering, hver gang du åbner appen.
 
-### Vis fulde filnavne
+### Vis alle filtypenavne
 
 Vis komplette filnavne, inklusive udvidelser, i filhåndteringen.
 
@@ -265,15 +262,15 @@ Vis komplette filnavne, inklusive udvidelser, i filhåndteringen.
 
 Deaktiver online filredigering for at skifte til skrivebeskyttet tilstand for tilsluttede cloudtjenester og forhindre utilsigtede sletninger. Denne handling fjerner filredigeringsoperationer fra brugergrænsefladen.
 
-### Kopier filer ved åbning
+### Ved åbning af eksterne filer i denne app
 
 Angiv, hvordan appen håndterer importerede filer fra andre applikationer.
 
-### Miniaturer for filer
+### Lagring af miniaturebilleder
 
 Administrer og slet genererede filminiaturer for at frigøre lagerplads.
 
-### Slet midlertidige filer
+### Midlertidige filer
 
 Ryd applikationens cachemappe for at genvinde lagerplads.
 
@@ -289,9 +286,9 @@ Vælg den skaleringsmetode, der bruges, når et albumcover gemmes i lydtags.
 
 Når det er aktiveret, opdaterer applikationen automatisk en fils metadata på cloudserveren, efter du er færdig med at redigere den.
 
-### Slet fil efter online redigering
+### Rediger onlinefiler
 
-Vælg, om applikationen skal slette den downloadede kopi, efter at redigering af en onlinefil på en cloudserver er afsluttet.
+Vælg, om applikationen skal slette den downloadede kopi, efter at redigering af en onlinefil på en cloudserver er afsluttet: **Slet altid downloadet fil** eller **Slet ikke den downloadede fil**.
 
 ### Knapper på hovedskærmen
 
@@ -313,21 +310,17 @@ Skift CarPlay-indstillinger her. Denne menu er også tilgængelig inde i CarPlay
 
 Konfigurer sorteringsmuligheder for alle CarPlay-skærme.
 
-### Grænse for indlæsning af indhold
+### Elementer pr. side
 
 Vælg, om appen bruger paginering på CarPlay-skærmen. Paginering holder menuer responsive på store biblioteker.
 
-### Menuikonernes gradientfarve
+### Farveskema
 
 Vælg farvevalget for CarPlay-startskærmen.
 
 ### Vis billeder
 
 Deaktiver billeder på CarPlay-skærmen for at optimere indlæsningshastigheden og reducere hukommelsesforbrug på store biblioteker.
-
-### Sæt afspilning på pause ved tilslutning
-
-Aktiver dette for at undgå pludselig høj lyd, når du tilslutter din enhed til CarPlay.
 
 ## Wi-Fi Drive
 
@@ -337,13 +330,9 @@ Aktiver **Wi-Fi Drive** for at overføre filer fra en computer til din enhed ved
 
 Tilpas brugergrænsefladen til dine præferencer.
 
-### Appikon
-
-Vælg et alternativt appikon til din startskærm (Premium).
-
 ### Farveskema
 
-Vælg brugergrænsefladeens tema og aktiver mørk tilstand. Når **Standard** er valgt, følger applikationen enhedens systemdækkende udseendeindstillinger.
+Vælg brugergrænsefladeens tema og aktiver mørk tilstand. Når **Automatisk** er valgt, følger applikationen enhedens systemdækkende udseendeindstillinger.
 
 ### Baggrundsstil
 
@@ -353,7 +342,7 @@ Modificer baggrundsstilen for applikationen. I øjeblikket er den eneste mulighe
 
 Juster, hvordan elementer vises på lister. Nyttigt på små skærme — du kan lade appen justere rækkehøjden automatisk baseret på indhold, eller vise mindre ikoner i listeceller for at give tekst mere plads.
 
-### Grænse for indlæsning af indhold
+### Elementer pr. side
 
 Som standard bruger applikationen paginering til at fremskynde indlæsning af indhold. Du kan deaktivere paginering for at indlæse alt på én gang.
 
@@ -361,13 +350,13 @@ Som standard bruger applikationen paginering til at fremskynde indlæsning af in
 
 Skift præsentationsstilen for sektionen **Lokale filer**.
 
-### Musikbibliotekets skærmstil
+### Biblioteksskærmstil
 
-Tilpas udseendet af skærmen **Musikbibliotek**.
+Tilpas udseendet af skærmen **Bibliotek**. Denne indstilling findes i **Indstillinger → Bibliotek → Personalisering**.
 
-### Lydafspillerens skærmstil
+### Skærmstil for lydafspiller
 
-Konfigurer udseendet af skærmen **Lydafspiller**.
+Konfigurer udseendet af skærmen **Lydafspiller**. Denne indstilling findes i **Indstillinger → Lydafspiller → Personalisering**.
 
 ### Kontextmenustil
 
@@ -375,9 +364,13 @@ Vælg stilen på kontextmenuen, der vises, når du trykker på knappen **Flere h
 
 ## Vindue
 
-Tilgængeligt på Mac og Catalyst. Konfigurer vinduesrelaterede præferencer som standardstørrelse og adfærd ved opstart.
+Konfigurer vinduesrelaterede præferencer.
 
-## Skærm
+### Nyt vindue
+
+Åbn et ekstra programvindue for at arbejde i flere visninger side om side (tilgængeligt på enheder, der understøtter flere vinduer).
+
+### Forhindr skærmlås
 
 Vælg, om skærmen skal forblive aktiv, mens du bruger applikationen. Nyttigt ved scanning af store biblioteker eller ved langvarig tag-redigeringsarbejde.
 
@@ -403,7 +396,7 @@ For at gendanne applikationsdata på en ny enhed skal du flytte sikkerhedskopifi
 
 Detaljerede trin-for-trin-instruktioner: [Sådan overfører du dit musikbibliotek mellem enheder: Trin-for-trin-guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Hjælp
+## Brugervejledning
 
 Tilgå applikationsguiden for assistance og vejledning til effektiv brug af appen.
 
@@ -419,7 +412,7 @@ Har du feedback eller brug for assistance? Send din feedback til vores supportte
 
 Del applikationen med dine venner for at sprede budskabet.
 
-## Opdag flere apps
+## Få flere apps
 
 Udforsk andre apps fra Everappz.
 

@@ -12,7 +12,7 @@ Everdisk phát media trên thiết bị và chia sẻ toàn bộ thư viện ả
 
 ## Chia sẻ toàn bộ thư viện ảnh và nhạc của bạn
 
-Trên màn hình [Chia sẻ](/docs/guide/everdisk/everdisk-guide-sharing), trong phần **Nội dung chia sẻ**, bạn có thể bật **Cho phép truy cập toàn bộ Thư viện ảnh** và **Cho phép truy cập toàn bộ Thư viện nhạc**. Khi việc chia sẻ bắt đầu, mọi album và bản nhạc sẽ có sẵn qua cả năm máy chủ - trên TV, trong trình duyệt, trên ổ đĩa mạng (WebDAV hoặc SMB), hoặc trong ứng dụng quản lý tệp. Bạn cũng có thể tự chọn riêng một số ảnh, video hay bản nhạc nhất định với **Thêm ảnh** và **Thêm bản nhạc**.
+Trên màn hình [Chia sẻ](/docs/guide/everdisk/everdisk-guide-sharing), trong phần **Chia sẻ gì**, bạn có thể bật **Cho phép truy cập toàn bộ Thư viện Ảnh** và **Cho phép truy cập toàn bộ Thư viện Nhạc**. Khi việc chia sẻ bắt đầu, mọi album và bản nhạc sẽ có sẵn qua cả năm máy chủ - trên TV, trong trình duyệt, trên ổ đĩa mạng (WebDAV hoặc SMB), hoặc trong ứng dụng quản lý tệp. Bạn cũng có thể tự chọn riêng một số ảnh, video hay bản nhạc nhất định với **Thêm ảnh** và **Thêm bài hát**.
 
 Những bài hát được bảo vệ (DRM) và những bản nhạc chỉ lưu trên đám mây thì không thể chia sẻ.
 
@@ -22,14 +22,14 @@ Khi bạn chạm vào một tệp âm thanh - từ Tài liệu của bạn, mộ
 
 - Thanh này hiển thị ảnh bìa, tiêu đề và phụ đề, cùng các nút **phát/tạm dừng** và **tiếp theo**.
 - Chạm hoặc vuốt lên trên thanh để mở rộng thành **trình phát đầy đủ**; vuốt xuống để thu nhỏ nó lại trong khi nhạc vẫn tiếp tục phát.
-- **Chạm và giữ** thanh này để mở **hàng đợi**, nơi bạn có thể xem tất cả các bản nhạc, bật **Phát ngẫu nhiên**, đặt **Lặp lại** (tắt, tất cả hoặc một bài), hoặc **Dừng**.
+- **Chạm và giữ** thanh này rồi chọn **Hiển thị hàng đợi** để xem tất cả các bản nhạc, bật **Phát ngẫu nhiên** và đặt **Lặp lại** (tắt, tất cả hoặc một bài), hoặc chọn **Dừng hàng đợi** để dừng phát.
 - Việc phát nhạc cũng hiển thị trên **màn hình khóa** và với các phím media, cho thấy tiêu đề, nghệ sĩ và album thật.
 
 Chạm vào một tệp âm thanh trong một thư mục sẽ phát toàn bộ âm thanh của thư mục đó dưới dạng một hàng đợi.
 
 ## Xem video toàn màn hình
 
-Chạm vào một video để phát nó **toàn màn hình**. Everdisk dùng trình phát video tích hợp của hệ thống, nên bạn có các điều khiển tiêu chuẩn, bao gồm **AirPlay**, **Picture in Picture** và **tốc độ phát**. Video phát được từ tệp cục bộ, thư mục đã kết nối và các máy chủ mà bạn phát trực tuyến. Việc bắt đầu một video sẽ dừng mọi âm thanh trong trình phát thu nhỏ để hai thứ không chồng lên nhau.
+Chạm vào một video để phát nó **toàn màn hình**. Everdisk dùng trình phát video tích hợp của hệ thống, nên bạn có các điều khiển tiêu chuẩn, bao gồm **AirPlay**, **Hình trong hình** và **tốc độ phát**. Video phát được từ tệp cục bộ, thư mục đã kết nối và các máy chủ mà bạn phát trực tuyến. Việc bắt đầu một video sẽ dừng mọi âm thanh trong trình phát thu nhỏ để hai thứ không chồng lên nhau.
 
 ## Xem ảnh
 

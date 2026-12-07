@@ -1,39 +1,39 @@
 ---
-title: "Como adicionar e visualizar comentários nas suas faixas de áudio no iPhone, iPad e Mac com Evermusic e Flacbox"
+title: "Como adicionar e visualizar comentários nas suas faixas de áudio no iPhone, iPad e Mac com o Evermusic e o Flacbox"
 date: 2023-12-26
-description: "Aprenda a adicionar, editar e exibir comentários com marcadores de tempo para faixas de áudio usando Evermusic e Flacbox no iPhone, iPad e Mac."
-keywords: ["evermusic", "flacbox", "comentários de áudio", "editar tags de áudio", "metadados de áudio", "letras", "LRC", "visualizador de comentários"]
-tags: ["evermusic", "áudio", "editor", "tags", "comentários"]
+description: "Saiba como adicionar, editar e apresentar comentários com marcadores de tempo em faixas de áudio com o Evermusic e o Flacbox no iPhone, iPad e Mac."
+keywords: ["evermusic", "flacbox", "comentários de áudio", "editar etiquetas de áudio", "metadados de áudio", "letras", "LRC", "visualizador de comentários"]
+tags: ["evermusic", "áudio", "editor", "etiquetas", "comentários"]
 readingTime: 4
 ---
 
 {{< ls-author-byline >}}
 
 
-**Resumo:** Evermusic e Flacbox permitem adicionar comentários de texto com marcadores de tempo a qualquer faixa de áudio e exibi-los sincronizados durante a reprodução. Você também pode visualizar letras incorporadas e arquivos LRC. As funcionalidades de comentários e letras são gratuitas em ambos os aplicativos.
+**Resumo:** O Evermusic e o Flacbox permitem adicionar comentários de texto com marcadores de tempo a qualquer faixa de áudio e apresentá-los sincronizados durante a reprodução. Também pode visualizar letras incorporadas e ficheiros LRC. As funcionalidades de comentários e letras são gratuitas em ambas as aplicações.
 
 ## Introdução
-Existem momentos em que você precisa adicionar comentários às suas faixas e lê-los enquanto uma música está tocando. Considere cenários como aprender um idioma estrangeiro através de aulas de áudio, onde informações textuais são essenciais. A boa notícia é que na versão mais recente do Evermusic e Flacbox, você pode adicionar seus comentários a uma faixa, e o aplicativo os exibe perfeitamente enquanto a música está tocando. Esta funcionalidade adiciona um novo nível de interatividade, tornando sua experiência musical ainda mais personalizada e versátil.
+Há momentos em que precisa de adicionar comentários às suas faixas e lê-los enquanto uma música está a tocar. Considere cenários como aprender uma língua estrangeira através de aulas de áudio, em que a informação textual é essencial. A boa notícia é que, na versão mais recente do Evermusic e do Flacbox, pode adicionar os seus comentários a uma faixa e a aplicação apresenta-os perfeitamente enquanto a música está a tocar. Esta funcionalidade acrescenta um novo nível de interatividade, tornando a sua experiência musical ainda mais personalizada e versátil.
 
 ## Como adicionar comentários
-Para começar a adicionar comentários, basta utilizar o editor de tags de áudio integrado. Enquanto uma faixa está tocando, navegue até a tela do reprodutor de áudio e toque no botão de três pontos ao lado do título da faixa.
+Para começar a adicionar comentários, basta utilizar o editor de etiquetas de áudio integrado. Enquanto uma faixa está a tocar, navegue até ao ecrã do leitor de áudio e toque no botão de três pontos ao lado do título da faixa.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Das opções disponíveis, selecione o item de menu «Editar tags de áudio».
+Das opções disponíveis, selecione o item de menu «Editar etiquetas de áudio».
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
-No editor de tags de áudio, você encontrará a opção de editar várias tags de áudio como «Título da faixa», «Álbum», «Artista», «Gênero» e «Capa».
+No editor de etiquetas de áudio, encontra a opção de editar várias etiquetas de áudio, como «Título da faixa», «Álbum», «Artista», «Género» e «Capa».
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_b6f3c28a70284077a6891d9bfed56625~mv2.png)
 
-No entanto, o que nos interessa neste momento é a seção «Comentário». Basta rolar para baixo e tocar no campo de texto para iniciar o processo de edição. Sejam seus pensamentos sobre a música ou notas de aprendizado de idiomas, esta funcionalidade permite inserir qualquer texto.
+No entanto, o que nos interessa neste momento é a secção «Comentário». Basta deslocar-se para baixo e tocar no campo de texto para iniciar o processo de edição. Sejam os seus pensamentos sobre a música ou notas de aprendizagem de línguas, esta funcionalidade permite introduzir qualquer texto.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_e6163727561e4ca1ae02c5eb1076c19a~mv2.png)
 
 ## Comentários temporizados
-Leve seus comentários ao próximo nível inserindo marcadores de tempo. Usando o formato [MM:SS.SS], você pode garantir que seus comentários sejam destacados precisamente quando o reprodutor de áudio atingir intervalos de tempo específicos durante a reprodução. É uma forma dinâmica de interagir com sua música, fornecendo contexto e insights em momentos-chave.
+Leve os seus comentários ao próximo nível com marcadores de tempo. Com o formato [MM:SS.SS], pode garantir que os seus comentários são destacados precisamente quando o leitor de áudio atinge intervalos de tempo específicos durante a reprodução. É uma forma dinâmica de interagir com a sua música, fornecendo contexto e informações úteis em momentos-chave.
 
 ```
 [id: Phasellus]
@@ -56,63 +56,63 @@ Leve seus comentários ao próximo nível inserindo marcadores de tempo. Usando 
 [01:38.11]a dictum tortor.
 ```
 
-## Salvar seus comentários
-Depois de criar seus comentários e adicionar marcadores de tempo, um simples toque em «Salvar» aplica as alterações perfeitamente. Seus comentários agora estão integrados aos metadados da faixa, prontos para melhorar sua experiência de audição.
+## Guardar os seus comentários
+Depois de criar os seus comentários e adicionar marcadores de tempo, um simples toque em «Guardar» aplica as alterações. Os seus comentários ficam integrados nos metadados da faixa, prontos para melhorar a sua experiência de audição.
 
 ## Como visualizar comentários
-Evermusic e Flacbox tornam fácil acessar e aproveitar seus comentários enquanto ouve música. Na tela do reprodutor, toque no botão de três pontos no canto superior direito (no estilo Modern) e escolha «Comentários» no menu. Uma tela de «Comentários» em tela cheia aparece, apresentando seus comentários de forma visualmente atraente e organizada.
+O Evermusic e o Flacbox facilitam o acesso aos seus comentários enquanto ouve música. No ecrã do leitor, toque no botão de três pontos no canto superior direito (no estilo Modern) e escolha «Letra» no menu. Aparece um ecrã «Letra» em ecrã inteiro, que apresenta os seus comentários de forma visualmente atraente e organizada.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
 ## Comentários temporizados em ação
-Se você adicionou comentários temporizados, observe o aplicativo destacá-los inteligentemente em sincronia com a reprodução da sua música. Ao rolar pelos comentários, tocar em qualquer comentário específico faz o reprodutor de áudio pular instantaneamente para o tempo correspondente, oferecendo uma experiência fluida e interativa.
+Se adicionou comentários temporizados, verá a aplicação destacá-los de forma inteligente em sincronia com a reprodução da sua música. Ao percorrer os comentários, tocar num comentário específico faz o leitor de áudio saltar instantaneamente para o tempo correspondente, oferecendo uma experiência fluida e interativa.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Ativar o botão «Comentários»
-Para quem usa essa funcionalidade com frequência, Evermusic e Flacbox oferecem uma forma mais conveniente de ativá-la. Na tela do reprodutor, toque no botão de três pontos no canto superior direito e selecione «Configurações». Na tela «Configurações do reprodutor de áudio» escolha «Personalização».
+## Ativar o botão «Letra»
+Para quem utiliza esta funcionalidade com frequência, o Evermusic e o Flacbox oferecem uma forma mais prática de a ativar. No ecrã do leitor, toque no botão de três pontos no canto superior direito e selecione «Definições». No ecrã «Definições», escolha «Personalização».
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Role para baixo até a seção «Botões na tela principal». Marque a caixa de seleção ao lado de «Comentários» para integrar esta funcionalidade à sua tela principal perfeitamente.
+Desloque-se para baixo até à secção «Ações no ecrã principal». Assinale a caixa de verificação ao lado de «Letra» para integrar esta funcionalidade no seu ecrã principal.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Alternar entre modos
-Agora, na tela do reprodutor, toque no botão «Modo de visualização» na parte inferior da tela ao lado do ícone «Equalizador» para alternar entre os modos «Fila do reprodutor de áudio», «Comentários» e «Capa». Esta personalização adiciona uma camada extra de personalização à sua exploração musical.
+Agora, no ecrã do leitor, toque no botão «Modo de visualização» na parte inferior do ecrã, ao lado do ícone «Equalizador», para alternar entre os modos «Fila do leitor de áudio», «Letra» e «Capa». Esta opção acrescenta uma camada extra de personalização à sua exploração musical.
 
 ![Imagem](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 
-## Alternar entre Comentários / Letras incorporadas / Arquivo LRC
-Ao abrir a tela de Comentários, você pode alternar entre três modos deslizando para a direita: Comentários, Letras incorporadas e Arquivo LRC.
+## Alternar entre Comentários / Letras incorporadas / Ficheiro LRC
+Ao abrir o ecrã Comentários, pode alternar entre três modos ao deslizar para a direita: Comentários, Letras incorporadas e Ficheiro LRC.
 
-1. **Modo Comentários:** Exibe o conteúdo do campo COMENTÁRIO do seu arquivo de áudio.
-2. **Modo Letras:** Exibe as letras incorporadas do seu arquivo de áudio. Se seu arquivo de áudio tiver letras nas tags, elas aparecerão aqui. Este modo também suporta texto temporizado no formato LRC. Para editar a tag de letras, use um editor de tags de áudio externo como o Evertag. Você pode encontrar letras no formato LRC gratuitamente em sites como [Lyricsify](https://www.lyricsify.com). Copie as letras necessárias para suas tags e salve-as para exibi-las posteriormente nesta tela.
-3. **Modo Arquivo LRC:** Em vez de editar arquivos de áudio, você pode colocar um arquivo LRC na mesma pasta do arquivo de áudio original. Ambos os arquivos devem ter o mesmo nome, mas extensões diferentes. Quando você deslizar para a terceira página na tela de Comentários, o aplicativo procurará o arquivo LRC no mesmo diretório e exibirá seu conteúdo.
+1. **Modo Comentários:** Apresenta o conteúdo do campo COMENTÁRIO do seu ficheiro de áudio.
+2. **Modo Letras:** Apresenta as letras incorporadas do seu ficheiro de áudio. Se o seu ficheiro de áudio tiver letras nas etiquetas, estas aparecem aqui. Este modo também suporta texto temporizado no formato LRC. Para editar a etiqueta de letras, utilize um editor de etiquetas de áudio externo como o Evertag. Pode encontrar letras no formato LRC gratuitamente em sites como o [Lyricsify](https://www.lyricsify.com). Copie as letras necessárias para as suas etiquetas e guarde-as para as apresentar posteriormente neste ecrã.
+3. **Modo Ficheiro LRC:** Em vez de editar ficheiros de áudio, pode colocar um ficheiro LRC na mesma pasta do ficheiro de áudio original. Ambos os ficheiros devem ter o mesmo nome, mas extensões diferentes. Quando deslizar para a terceira página no ecrã Comentários, a aplicação procura o ficheiro LRC no mesmo diretório e apresenta o seu conteúdo.
 
-Esta configuração garante que você possa visualizar facilmente comentários, letras e arquivos LRC para suas faixas de áudio.
+Esta configuração garante que pode visualizar facilmente comentários, letras e ficheiros LRC das suas faixas de áudio.
 
 ## Conclusão
-A adição de comentários às faixas de áudio no Evermusic e Flacbox marca um salto significativo no engajamento do usuário e personalização. Seja você um entusiasta de música ou um estudante de idiomas, esta funcionalidade permite interagir com suas faixas de uma maneira completamente nova. Mergulhe no mundo dos comentários de áudio personalizados e redescubra sua biblioteca musical com Evermusic e Flacbox. Melhore sua experiência musical, um comentário de cada vez.
+A adição de comentários às faixas de áudio no Evermusic e no Flacbox marca um salto significativo no envolvimento do utilizador e na personalização. Quer seja um entusiasta de música ou um estudante de línguas, esta funcionalidade permite-lhe interagir com as suas faixas de uma forma completamente nova. Mergulhe no mundo dos comentários de áudio personalizados e redescubra a sua biblioteca de música com o Evermusic e o Flacbox. Melhore a sua experiência musical, um comentário de cada vez.
 
 ## Perguntas frequentes
 
-{{% ls-details title="A funcionalidade de comentários é gratuita no Evermusic e Flacbox?" closed="true" %}}
-Sim. Adicionar, editar e visualizar comentários e letras é uma funcionalidade gratuita tanto no Evermusic quanto no Flacbox.
+{{% ls-details title="A funcionalidade de comentários é gratuita no Evermusic e no Flacbox?" closed="true" %}}
+Sim. Adicionar, editar e visualizar comentários e letras é uma funcionalidade gratuita tanto no Evermusic como no Flacbox.
 {{% /ls-details %}}
 
-{{% ls-details title="Qual formato devo usar para comentários temporizados?" closed="true" %}}
-Use o formato de marcador de tempo LRC: `[MM:SS.SS]` seguido do seu texto. Por exemplo: `[01:23.45]Este é meu comentário`. Você pode atribuir múltiplas marcações de tempo a uma única linha.
+{{% ls-details title="Que formato devo utilizar para comentários temporizados?" closed="true" %}}
+Utilize o formato de marcador de tempo LRC: `[MM:SS.SS]` seguido do seu texto. Por exemplo: `[01:23.45]Este é o meu comentário`. Pode atribuir várias marcações de tempo a uma única linha.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso visualizar letras e arquivos LRC na mesma tela?" closed="true" %}}
-Sim. A tela de Comentários suporta três modos entre os quais você pode deslizar: Comentários, Letras incorporadas e Arquivo LRC.
+{{% ls-details title="Posso visualizar letras e ficheiros LRC no mesmo ecrã?" closed="true" %}}
+Sim. O ecrã Comentários suporta três modos entre os quais pode deslizar: Comentários, Letras incorporadas e Ficheiro LRC.
 {{% /ls-details %}}
 
-{{% ls-details title="Onde posso encontrar arquivos de letras LRC?" closed="true" %}}
-Letras LRC gratuitas estão disponíveis em sites como Lyricsify.com. Você pode incorporá-las na tag de letras do seu arquivo de áudio ou colocar um arquivo `.lrc` separado ao lado do seu arquivo de áudio.
+{{% ls-details title="Onde posso encontrar ficheiros de letras LRC?" closed="true" %}}
+Há letras LRC gratuitas disponíveis em sites como o Lyricsify.com. Pode incorporá-las na etiqueta de letras do seu ficheiro de áudio ou colocar um ficheiro `.lrc` separado ao lado do seu ficheiro de áudio.
 {{% /ls-details %}}
 
-{{% ls-details title="Preciso de um aplicativo separado para editar tags de letras?" closed="true" %}}
-Você pode editar comentários diretamente no Evermusic e Flacbox. Para editar especificamente a tag de letras, use o Evertag, um editor de metadados de áudio gratuito para iOS e macOS.
+{{% ls-details title="Preciso de uma aplicação separada para editar etiquetas de letras?" closed="true" %}}
+Pode editar comentários diretamente no Evermusic e no Flacbox. Para editar especificamente a etiqueta de letras, utilize o Evertag, um editor de metadados de áudio gratuito para iOS e macOS.
 {{% /ls-details %}}

@@ -23,7 +23,7 @@ Skærmen er opdelt i tydeligt mærkede sektioner, så den skalerer fra en enkelt
 ## Tilslut til cloud-lagring
 
 - Åbn fanen Forbindelser.
-- Vælg Tilslut til cloud-lagring fra menuen.
+- Vælg Opret forbindelse til en cloud-lagring fra menuen.
 - Vælg en cloud-lagringstjeneste fra listen.
 - Log ind på udbyderens officielle autorisationsside (Evermusic ser aldrig din adgangskode).
 - Tryk på Færdig.
@@ -67,7 +67,7 @@ Du kan også frakoble de tilsluttede cloud-konti i applikationen, og auth-token 
 - Tryk på "..."-knappen: ved siden af tjenestenavnet vil du se en "..."-knap. Tryk på den for at få adgang til yderligere indstillinger.
   - **Omdøb**: hvis du vil ændre navnet på cloud-tjenesten, som det vises på din liste, skal du vælge "Omdøb".
   - **Indstillinger**: for at ændre konfiguration eller godkendelsesdata for cloud-tjenesten skal du vælge "Indstillinger". Til tider kan du have behov for at genautentificere den tilsluttede cloud-tjeneste, hvis autorisationstokenet er udløbet.
-  - **Frakoble**: hvis du vil fuldstændig afbryde forbindelsen mellem appen og cloud-tjenesten, skal du vælge "Frakoble". Vær opmærksom på, at valg af denne mulighed vil fjerne alle sange, der er knyttet til denne cloud-tjeneste, fra appens musikbibliotek, men de forbliver på serveren.
+  - **Frakobl**: hvis du vil fuldstændig afbryde forbindelsen mellem appen og cloud-tjenesten, skal du vælge "Frakobl". Vær opmærksom på, at valg af denne mulighed vil fjerne alle sange, der er knyttet til denne cloud-tjeneste, fra appens musikbibliotek, men de forbliver på serveren.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu med Flere handlinger for tilsluttet cloud-lagring" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-storage-more-actions.webp" >}}
@@ -79,7 +79,7 @@ Du kan også tilslutte din computer, personlige NAS eller andre netværksenheder
 
 ## Tilslut til computer med SMB
 
-- Tryk på "Tilslut til cloud-lagring" → SMB.
+- Tryk på "Opret forbindelse til en cloud-lagring" → SMB.
 - Indtast computerens IP-adresse og delt mappenavn i URL-feltet i formatet smb://computer-ip-adresse/delt-mappenavn
 - Vælg protokolversion: Auto, SMB1, SMB2
 - Indtast brugernavn og adgangskode (hvis påkrævet)
@@ -132,7 +132,7 @@ Her er en trin-for-trin guide til, hvordan du bruger Wi-Fi Drive.
 ## Aktiver Wi-Fi Drive
 
 - Åbn applikationen og gå til fanen "Forbindelser".
-- Vælg "Tilslut via Wi-Fi" for at få adgang til Wi-Fi Drive-startskærmen.
+- Vælg "Opret forbindelse via Wi-Fi" for at få adgang til Wi-Fi Drive-startskærmen.
 - Tryk på "Start Wi-Fi Drive" for at aktivere Wi-Fi Drive.
 
 ## Adgang til Wi-Fi Drive på din computer
@@ -167,7 +167,7 @@ Detaljerede instruktioner om, hvordan du bruger iTunes-fildeling, er tilgængeli
 
 ## Tilslut et USB-flashkort
 
-Hvis du har et SD-kort, kan du tilslutte det ved hjælp af en lightning-kortlæser. Appen understøtter i øjeblikket Apple Certified kortlæsere og iXpand Flash Drives. Hvis du har iXpand Flash Drive — indsæt det i lightning-porten og åbn applikationen. Du vil se en besked om "Ekstern enhed tilsluttet" og enhedsoplysninger. Tryk blot på flashdrev-ikonet for at få adgang til musikmappen og tryk på en lydfil for at starte afspilning. Vi har detaljerede instruktioner om, hvordan du tilslutter et USB-flashkort til iPhone og lytter til musik eller administrerer filer på det, som er tilgængelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Hvis du har et SD-kort, kan du tilslutte det ved hjælp af en lightning-kortlæser. Appen understøtter i øjeblikket Apple Certified kortlæsere og iXpand Flash Drives. Hvis du har iXpand Flash Drive — indsæt det i lightning-porten og åbn applikationen. Du vil se en besked om "Enhed tilsluttet" og enhedsoplysninger. Tryk blot på flashdrev-ikonet for at få adgang til musikmappen og tryk på en lydfil for at starte afspilning. Vi har detaljerede instruktioner om, hvordan du tilslutter et USB-flashkort til iPhone og lytter til musik eller administrerer filer på det, som er tilgængelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Filmanager
 
@@ -193,7 +193,7 @@ Her er en oversigt over disse handlinger:
 
 - **Vælg**: Aktiver filvalgtilstand. Denne tilstand giver dig mulighed for at vælge en eller flere filer i mappen, hvilket gør det nemt at udføre handlinger på valgte elementer.
 - **Ny mappe**: Opret en ny mappe i den aktuelle mappe. Denne funktion giver dig mulighed for at organisere dine filer og holde dit bibliotek velstruktureret.
-- **Aktivere offline-tilstand**: Slå offline-tilstand til for den aktuelle mappe. Offline-tilstand går ud over blot at downloade; den overvåger aktivt mappen for ændringer. Hvis du tilføjer nye filer til mappen online, downloader appen automatisk disse filer til din enhed. Dette sikrer, at dit lokale bibliotek holdes opdateret med ændringer på serveren.
+- **Aktivér offlinetilstand**: Slå offline-tilstand til for den aktuelle mappe. Offline-tilstand går ud over blot at downloade; den overvåger aktivt mappen for ændringer. Hvis du tilføjer nye filer til mappen online, downloader appen automatisk disse filer til din enhed. Dette sikrer, at dit lokale bibliotek holdes opdateret med ændringer på serveren.
 - **Upload filer**: Upload filer fra din enhed til den online mappe. Denne handling lader dig overføre filer til skyen eller serveren og gøre dem tilgængelige overalt.
 - **Søg**: Søg efter specifikke filer i den aktuelle mappe. Dette er især nyttigt til hurtigt at finde specifikke elementer i en stor samling.
 - **Sorter**: Sorter filer i mappen efter kriterier som navn, størrelse eller redigeringsdato. Standardsorteringstilstanden afspejler typisk sorteringsrækkefølgen på serveren, men du kan ændre den efter dine præferencer.
@@ -224,13 +224,13 @@ Tryk på det for at afsløre en liste over tilgængelige handlinger:
 - **Afspil senere**: Valg af denne mulighed tilføjer filen til bunden af din afspillerkø og sikrer, at den afspilles efter den eksisterende kø.
 - **Tilføj til musikbibliotek**: Denne handling lader dig inkorporere filen i dit musikbibliotek og gøre den let tilgængelig og pænt organiseret efter kunstner, album, genre eller komponist.
 - **Tilføj til en afspilningsliste**: Brug denne handling til at tilføje filen til en eksisterende afspilningsliste eller oprette en ny.
-- **Redigere lydtags**: Ved at vælge denne mulighed kan du få adgang til Evermusics indbyggede tageditor, der giver dig mulighed for at ændre lydtags for den valgte fil. Filen vil midlertidigt blive downloadet til en midlertidig mappe og derefter uploadet til lagringen, efter du bekræfter ændringerne.
+- **Rediger lydtags**: Ved at vælge denne mulighed kan du få adgang til Evermusics indbyggede tageditor, der giver dig mulighed for at ændre lydtags for den valgte fil. Filen vil midlertidigt blive downloadet til en midlertidig mappe og derefter uploadet til lagringen, efter du bekræfter ændringerne.
 - **Tilføj til favoritter**: Denne handling tilføjer filen til din liste over favoritfiler for hurtig og bekvem adgang.
-- **Downloade**: Vælg denne handling for at downloade filen eller mappen til din enhed og gøre den tilgængelig til offline brug.
+- **Download**: Vælg denne handling for at downloade filen eller mappen til din enhed og gøre den tilgængelig til offline brug.
 - **Omdøb**: Denne mulighed giver dig mulighed for at omdøbe filen direkte på fjernlagringen og give tilpasset filnavngivning.
 - **Flyt**: Vælg denne handling for at flytte filen til en anden mappe i din cloud-lagring og bidrage til at opretholde en organiseret filstruktur.
 - **Åbn i**: Brug denne handling til at eksportere filen til en anden kompatibel app. Filen downloades til din enhed, og derefter vises delingsdialogen for yderligere deling eller interaktion.
-- **Slette**: Vær forsigtig med denne handling, da den permanent fjerner filen fra din cloud-lagring. Denne sletning kan ikke fortrydes.
+- **Slet**: Vær forsigtig med denne handling, da den permanent fjerner filen fra din cloud-lagring. Denne sletning kan ikke fortrydes.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu med Flere handlinger for en enkelt fil" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -246,18 +246,18 @@ For hver mappe i din cloud-lagring har du forskellige tilgængelige handlinger. 
 - **Afspil næste**: Tilføj hele mappen øverst i afspillerkøen, lige efter det aktuelt afspillede element.
 - **Afspil senere**: Tilføj mappeindholdet til bunden af afspillerkøen.
 - **Tilføj til musikbibliotek**: Denne handling inkorporerer problemfrit mappens indhold i dit musikbibliotek og gør det let tilgængeligt og pænt organiseret efter kunstner, album, genre eller komponist.
-- **Tilføj til afspilningsliste**: Du kan inkludere hele mappen i en afspilningsliste. Du har også mulighed for at oprette en ny afspilningsliste, og mappens navn tildeles automatisk.
+- **Tilføj til playliste**: Du kan inkludere hele mappen i en afspilningsliste. Du har også mulighed for at oprette en ny afspilningsliste, og mappens navn tildeles automatisk.
 - **Tilføj til favoritter**: Brug denne handling til at tilføje mappen til din liste over favoritfiler for hurtig og bekvem adgang.
-- **Aktivere offline-tilstand**: Ved at aktivere offline-tilstand for en valgt mappe går applikationen ud over blot at downloade. Den scanner løbende for ændringer, og hvis nye filer tilføjes til den online mappe, downloades de automatisk til appen.
-- **Downloade**: Download alt indhold i mappen til din enhed til offline adgang.
+- **Aktivér offlinetilstand**: Ved at aktivere offline-tilstand for en valgt mappe går applikationen ud over blot at downloade. Den scanner løbende for ændringer, og hvis nye filer tilføjes til den online mappe, downloades de automatisk til appen.
+- **Download**: Download alt indhold i mappen til din enhed til offline adgang.
 - **Omdøb**: Omdøb mappen direkte på fjernlagringen.
 - **Flyt**: Flyt mappen til et andet sted i din cloud-lagring.
-- **Slette**: Vær forsigtig med denne handling, da den permanent fjerner mappen og dens indhold fra din cloud-lagring. Denne handling kan ikke fortrydes.
+- **Slet**: Vær forsigtig med denne handling, da den permanent fjerner mappen og dens indhold fra din cloud-lagring. Denne handling kan ikke fortrydes.
 
 ## Hurtig adgang
 
 Sektionen Hurtig adgang er placeret øverst på skærmen. Den giver dig hurtig adgang til favorit- og senest åbnede filer fra tilsluttede cloud-tjenester.
-Når du åbner en fil eller mappe fra skyen, tilføjes den til listen "Senest åbnet". For at rydde denne liste skal du åbne "Seneste", trykke på knappen "Flere handlinger" og vælge "Slet liste". Du kan også markere dybt indlejrede mapper som Favoritter for at få hurtig adgang til dem uden at grave igennem mappestrukturen.
+Når du åbner en fil eller mappe fra skyen, tilføjes den til listen "Seneste". For at rydde denne liste skal du åbne "Seneste", trykke på knappen "Flere handlinger" og vælge "Slet liste". Du kan også markere dybt indlejrede mapper som Favoritter for at få hurtig adgang til dem uden at grave igennem mappestrukturen.
 
 ## Andre tjenester
 

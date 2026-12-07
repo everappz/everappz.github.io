@@ -123,7 +123,7 @@ Pentru a elimina fișierele audio copiate de pe computer într-o aplicație iOS 
 1. Deschideți secțiunea "Fișiere locale".
 2. Atingeți butonul "Mai multe acțiuni" din colțul din dreapta sus și selectați elementul de meniu "Selectați".
 3. Alegeți fișierele pe care doriți să le ștergeți.
-4. Atingeți acțiunea "Șterge". Dacă această acțiune nu este vizibilă imediat, atingeți meniul "Mai multe acțiuni".
+4. Atingeți acțiunea "Ștergeți". Dacă această acțiune nu este vizibilă imediat, atingeți meniul "Mai multe acțiuni".
 5. Confirmați ștergerea în mesajul pop-up.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Select Files" width="400" >}}

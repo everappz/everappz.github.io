@@ -1,5 +1,5 @@
 ---
-title: "Cum să preiei gratuit metadatele, pictogramele și capturile de ecran din App Store"
+title: "Cum să preluați gratuit metadatele, pictogramele și capturile de ecran din App Store"
 date: 2026-06-13
 description: "Ghid pas cu pas pentru preluarea metadatelor, pictogramei, capturilor de ecran și detaliilor localizate din App Store pentru orice aplicație iOS folosind AppLookup.pro, un instrument gratuit de browser bazat pe API-ul oficial iTunes Search."
 keywords: [
@@ -25,90 +25,90 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Obține date App Store în câteva secunde
+## Obțineți date App Store în câteva secunde
 
-**Versiunea scurtă:** [AppLookup.pro](https://applookup.pro) este un instrument gratuit care obține date publice pentru orice aplicație iOS, iPadOS, macOS sau tvOS. Obții titlul, descrierea, noutățile, versiunea, prețul, evaluările, pictograma aplicației, capturile de ecran, dispozitivele acceptate și răspunsul brut iTunes API. Fiecare câmp are un buton de copiere cu o atingere. Deschide site-ul, lipește un link App Store sau tastează numele aplicației și ai datele.
+**Versiunea scurtă:** [AppLookup.pro](https://applookup.pro) este un instrument gratuit care obține date publice pentru orice aplicație iOS, iPadOS, macOS sau tvOS. Obțineți titlul, descrierea, noutățile, versiunea, prețul, evaluările, pictograma aplicației, capturile de ecran, dispozitivele acceptate și răspunsul brut iTunes API. Fiecare câmp are un buton de copiere cu o atingere. Deschideți site-ul, lipiți un link App Store sau tastați numele aplicației și aveți datele.
 
-Folosește-l pentru:
+Folosiți-l pentru:
 
-- **Cercetare ASO.** Vezi cum scriu aplicațiile de top titlurile, subtitlurile, descrierile și cuvintele cheie.
-- **Urmărirea concurenților.** Verifică actualizările de versiuni, evaluările și prețurile pe diferite piețe.
-- **Descărcare resurse.** Salvează pictograma oficială a aplicației și capturile de ecran la dimensiune completă într-un singur ZIP.
-- **Verificări de localizare.** Compară descrierea, noutățile și capturile de ecran pe peste 40 de țări App Store.
-- **Testare API.** Copiază JSON-ul brut iTunes Search API direct în codul tău sau în Postman.
+- **Cercetare ASO.** Vedeți cum scriu aplicațiile de top titlurile, subtitlurile, descrierile și cuvintele cheie.
+- **Urmărirea concurenților.** Verificați actualizările de versiuni, evaluările și prețurile pe diferite piețe.
+- **Descărcare resurse.** Salvați pictograma oficială a aplicației și capturile de ecran la dimensiune completă într-un singur ZIP.
+- **Verificări de localizare.** Comparați descrierea, noutățile și capturile de ecran pe peste 40 de țări App Store.
+- **Testare API.** Copiați JSON-ul brut iTunes Search API direct în codul dvs. sau în Postman.
 
 ## Ce este AppLookup.pro?
 
-[AppLookup.pro](https://applookup.pro) este un instrument gratuit de căutare în App Store bazat pe browser. Rulează în întregime pe dispozitivul tău. Fiecare rezultat vine direct din [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) oficial de la Apple. Fără scraping. Fără înregistrare. Fără urmărire.
+[AppLookup.pro](https://applookup.pro) este un instrument gratuit de căutare în App Store bazat pe browser. Rulează în întregime pe dispozitivul dvs. Fiecare rezultat vine direct din [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) oficial de la Apple. Fără scraping. Fără înregistrare. Fără urmărire.
 
-### Ce obții
+### Ce obțineți
 
-- **Căutare după numele aplicației sau URL App Store.** Completarea automată afișează rezultate live pe măsură ce tastezi.
-- **Peste 40 de magazine pe țări.** Comută între US, UK, JP, DE, FR, BR și altele.
+- **Căutare după numele aplicației sau URL App Store.** Completarea automată afișează rezultate live pe măsură ce tastați.
+- **Peste 40 de magazine pe țări.** Comutați între US, UK, JP, DE, FR, BR și altele.
 - **Metadate complete.** Titlu, subtitlu, dezvoltator, bundle ID, versiune, preț, dimensiune fișier, evaluări, dată lansare, rating de conținut, limbi și dispozitive acceptate.
 - **Resurse în rezoluție înaltă.** Pictograme de aplicație și capturi de ecran pentru iPhone, iPad, macOS și Apple TV.
-- **Descărcare ZIP în bloc.** Obține toate pictogramele sau toate capturile de ecran într-o singură arhivă.
+- **Descărcare ZIP în bloc.** Obțineți toate pictogramele sau toate capturile de ecran într-o singură arhivă.
 - **JSON brut iTunes API.** Răspunsul exact de la Apple, gata de copiat.
 - **Butoane de copiere pe fiecare câmp.** O atingere pune valoarea în clipboard.
 
-## Cum să folosești AppLookup.pro pas cu pas
+## Cum să folosiți AppLookup.pro pas cu pas
 
-### Pasul 1. Introdu numele aplicației sau lipește un URL App Store
+### Pasul 1. Introduceți numele aplicației sau lipiți un URL App Store
 
-Deschide [applookup.pro](https://applookup.pro) și începe să tastezi numele aplicației. Completarea automată afișează rezultate live App Store pe măsură ce tastezi.
+Deschideți [applookup.pro](https://applookup.pro) și începeți să tastați numele aplicației. Completarea automată afișează rezultate live App Store pe măsură ce tastați.
 
-Poți de asemenea să lipești un link direct App Store, precum `https://apps.apple.com/us/app/instagram/id389801252`, sau doar ID-ul aplicației. Instrumentul extrage ID-ul pentru tine. Gestionează și URL-urile de redirecționare Google.
+Puteți de asemenea să lipiți un link direct App Store, precum `https://apps.apple.com/us/app/instagram/id389801252`, sau doar ID-ul aplicației. Instrumentul extrage ID-ul pentru dvs. Gestionează și URL-urile de redirecționare Google.
 
-![Introdu un nume de aplicație sau URL App Store în AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
+![Introduceți un nume de aplicație sau URL App Store în AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
 
-### Pasul 2. Preia informațiile aplicației și descarcă pictograma
+### Pasul 2. Preluați informațiile aplicației și descărcați pictograma
 
-Apasă **Lookup** sau apasă Enter. Instrumentul apelează iTunes Search API oficial și afișează pictograma aplicației, numele dezvoltatorului, evaluarea, versiunea și prețul în mai puțin de o secundă.
+Apăsați **Lookup** sau apăsați Enter. Instrumentul apelează iTunes Search API oficial și afișează pictograma aplicației, numele dezvoltatorului, evaluarea, versiunea și prețul în mai puțin de o secundă.
 
-Derulează la secțiunea **App Icon**. Fiecare dimensiune de pictogramă pe care o returnează Apple apare ca un card. Fiecare card are:
+Derulați la secțiunea **App Icon**. Fiecare dimensiune de pictogramă pe care o returnează Apple apare ca un card. Fiecare card are:
 
 - **Direct Link.** Deschide imaginea la dimensiune completă într-o filă nouă.
-- **Download.** Salvează fișierul pe computerul tău.
+- **Download.** Salvează fișierul pe computerul dvs.
 
-Folosește **Download All Icons (ZIP)** pentru a obține fiecare dimensiune de pictogramă într-o singură arhivă. Același lucru este valabil pentru capturile de ecran: fiecare secțiune de platformă are propriul buton **Download All (ZIP)**.
+Folosiți **Download All Icons (ZIP)** pentru a obține fiecare dimensiune de pictogramă într-o singură arhivă. Același lucru este valabil pentru capturile de ecran: fiecare secțiune de platformă are propriul buton **Download All (ZIP)**.
 
-![Descarcă pictograme de aplicație și capturi de ecran din AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/2-app-store-lookup-view-app-details-icons.webp)
+![Descărcați pictograme de aplicație și capturi de ecran din AppLookup.pro](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/2-app-store-lookup-view-app-details-icons.webp)
 
-### Pasul 3. Citește detaliile aplicației și copiază orice câmp
+### Pasul 3. Citiți detaliile aplicației și copiați orice câmp
 
-Derulează la **App Details**. Vei vedea bundle ID, versiune, preț, dimensiune fișier, OS minim, dată lansare, dată ultimei actualizări, rating de conținut, genuri, ID-uri de gen, limbi, vânzător, ID artist și ID melodie.
+Derulați la **App Details**. Veți vedea bundle ID, versiune, preț, dimensiune fișier, OS minim, dată lansare, dată ultimei actualizări, rating de conținut, genuri, ID-uri de gen, limbi, vânzător, ID artist și ID melodie.
 
-Atinge butonul **Copy** pe orice card. Valoarea merge în clipboard-ul tău și butonul afișează o bifă verde «Copied».
+Atingeți butonul **Copy** pe orice card. Valoarea merge în clipboard-ul dvs. și butonul afișează o bifă verde «Copied».
 
-Același lucru funcționează pentru **Description**, **What's New** și **Supported Devices**. Aceste secțiuni sunt derulabile, astfel încât poți citi textul complet fără să-ți pierzi locul, iar butonul Copy pune întregul câmp în clipboard.
+Același lucru funcționează pentru **Description**, **What's New** și **Supported Devices**. Aceste secțiuni sunt derulabile, astfel încât puteți citi textul complet fără să vă pierdeți locul, iar butonul Copy pune întregul câmp în clipboard.
 
-![Vizualizează detaliile complete App Store și copiază orice câmp cu o atingere](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
+![Vizualizați detaliile complete App Store și copiați orice câmp cu o atingere](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
 
-### Pasul 4. Vizualizează răspunsul API brut App Store
+### Pasul 4. Vizualizați răspunsul API brut App Store
 
-Ai nevoie de JSON-ul exact pe care îl returnează Apple? Derulează la **Raw API Response**. Întreaga încărcătură utilă iTunes Search API este afișată într-un vizualizator derulabil cu un buton **Copy** în partea de sus. O atingere copiază întregul obiect JSON.
+Aveți nevoie de JSON-ul exact pe care îl returnează Apple? Derulați la **Raw API Response**. Întreaga încărcătură utilă iTunes Search API este afișată într-un vizualizator derulabil cu un buton **Copy** în partea de sus. O atingere copiază întregul obiect JSON.
 
-**iTunes Lookup URL** este afișat chiar deasupra acestuia. Lipește-l în Postman, curl sau în browserul tău pentru a relua aceeași cerere.
+**iTunes Lookup URL** este afișat chiar deasupra acestuia. Lipiți-l în Postman, curl sau în browserul dvs. pentru a relua aceeași cerere.
 
-![Vizualizează și copiază răspunsul JSON brut iTunes Search API](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/4-app-store-lookup-view-app-raw-api-response.webp)
+![Vizualizați și copiați răspunsul JSON brut iTunes Search API](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/4-app-store-lookup-view-app-raw-api-response.webp)
 
-### Pasul 5. Schimbă țara pentru a vedea versiunea localizată
+### Pasul 5. Schimbați țara pentru a vedea versiunea localizată
 
 Metadatele App Store se schimbă în funcție de țară. Aceeași aplicație are adesea un titlu, subtitlu, descriere, capturi de ecran și preț diferite în fiecare piață.
 
-Alege o țară din meniul derulant din partea de sus. URL-ul din caseta de introducere se actualizează automat. Apasă **Lookup** din nou pentru a relua preluarea aplicației pe acea piață.
+Alegeți o țară din meniul derulant din partea de sus. URL-ul din caseta de introducere se actualizează automat. Apăsați **Lookup** din nou pentru a relua preluarea aplicației pe acea piață.
 
 Acesta este cel mai rapid mod de a verifica cum își prezintă un concurent aplicația în Japonia, Germania, Brazilia sau în oricare dintre cele peste 40 de țări acceptate.
 
-![Comută magazinele pe țări pentru a vedea metadatele localizate App Store](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/5-app-store-lookup-change-app-country.webp)
+![Comutați magazinele pe țări pentru a vedea metadatele localizate App Store](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/5-app-store-lookup-change-app-country.webp)
 
-### Pasul 6. Copiază metadatele localizate
+### Pasul 6. Copiați metadatele localizate
 
-Odată ce rezultatul țării se încarcă, fiecare câmp funcționează în același mod. Atinge **Copy** pe descriere, noutăți, numele aplicației, dezvoltator, bundle ID sau orice card de detalii pentru a captura textul localizat.
+Odată ce rezultatul țării se încarcă, fiecare câmp funcționează în același mod. Atingeți **Copy** pe descriere, noutăți, numele aplicației, dezvoltator, bundle ID sau orice card de detalii pentru a captura textul localizat.
 
 Acest lucru face ușoară construirea de foi de calcul de comparație una lângă alta sau alimentarea textului localizat în revizuirea traducerii.
 
-![Copiază descrierea și metadatele localizate App Store cu o atingere](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/6-app-store-lookup-copy-localized-app-description.webp)
+![Copiați descrierea și metadatele localizate App Store cu o atingere](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/6-app-store-lookup-copy-localized-app-description.webp)
 
 ## Cine folosește AppLookup.pro
 
@@ -121,13 +121,13 @@ Acest lucru face ușoară construirea de foi de calcul de comparație una lâng�
 
 ## Confidențialitate și declinare a responsabilității
 
-AppLookup.pro rulează în browserul tău. Nu există autentificare. Nu există urmărire. Nu există jurnalizare pe server a aplicațiilor pe care le cauți. Cererile merg direct din browserul tău către [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) de la Apple.
+AppLookup.pro rulează în browserul dvs. Nu există autentificare. Nu există urmărire. Nu există jurnalizare pe server a aplicațiilor pe care le căutați. Cererile merg direct din browserul dvs. către [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) de la Apple.
 
-Acest instrument este destinat doar **scopurilor educaționale și de cercetare**. Toate datele sunt preluate din API-ul public oficial Apple și rămân proprietatea Apple Inc. și a editorilor de aplicații listați. Utilizarea instrumentului este supusă [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/terms/site.html). Te rugăm să respecți limitele de rată Apple și să nu redistribui resurse protejate de drepturi de autor.
+Acest instrument este destinat doar **scopurilor educaționale și de cercetare**. Toate datele sunt preluate din API-ul public oficial Apple și rămân proprietatea Apple Inc. și a editorilor de aplicații listați. Utilizarea instrumentului este supusă [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/terms/site.html). Vă rugăm să respectați limitele de rată Apple și să nu redistribuiți resurse protejate de drepturi de autor.
 
-## Încearcă acum
+## Încercați acum
 
-Nu ai nevoie de o cheie API, un cont de dezvoltator sau un plan plătit pentru a inspecta datele App Store. Deschide [applookup.pro](https://applookup.pro), lipește orice URL App Store și vei avea metadatele, pictogramele și JSON-ul brut în câteva secunde.
+Nu aveți nevoie de o cheie API, un cont de dezvoltator sau un plan plătit pentru a inspecta datele App Store. Deschideți [applookup.pro](https://applookup.pro), lipiți orice URL App Store și veți avea metadatele, pictogramele și JSON-ul brut în câteva secunde.
 
 ## Open Source
 
@@ -142,7 +142,7 @@ AppLookup.pro este open source. Rapoartele de erori, adăugările de țări și 
 ## Întrebări frecvente
 
 {{% ls-details title="AppLookup.pro este cu adevărat gratuit?" closed="true" %}}
-Da. AppLookup.pro este 100 la sută gratuit și open source. Rulează în browserul tău. Nu există înregistrare, nivel plătit sau plafon de utilizare dincolo de propriile limite iTunes Search API ale Apple.
+Da. AppLookup.pro este 100 la sută gratuit și open source. Rulează în browserul dvs. Nu există înregistrare, nivel plătit sau plafon de utilizare dincolo de propriile limite iTunes Search API ale Apple.
 {{% /ls-details %}}
 
 {{% ls-details title="De unde provin datele?" closed="true" %}}
@@ -158,7 +158,7 @@ Da. Fiecare secțiune de capturi de ecran (iPhone, iPad, macOS și Apple TV) are
 {{% /ls-details %}}
 
 {{% ls-details title="Cum văd cum arată o aplicație într-o altă țară?" closed="true" %}}
-Alege o țară din meniul derulant din partea de sus a paginii. Sunt acceptate peste 40 de magazine. Apasă **Lookup** din nou și instrumentul va relua preluarea aplicației pentru acea țară, afișând titlul, descrierea, capturile de ecran, noutățile și prețul localizate.
+Alegeți o țară din meniul derulant din partea de sus a paginii. Sunt acceptate peste 40 de magazine. Apăsați **Lookup** din nou și instrumentul va relua preluarea aplicației pentru acea țară, afișând titlul, descrierea, capturile de ecran, noutățile și prețul localizate.
 {{% /ls-details %}}
 
 {{% ls-details title="Pot copia câmpuri individuale precum bundle ID sau data lansării?" closed="true" %}}
@@ -174,13 +174,13 @@ Da. Dacă aplicația are capturi de ecran macOS sau Apple TV în răspunsul iTun
 {{% /ls-details %}}
 
 {{% ls-details title="Pot folosi JSON-ul brut în propriul cod?" closed="true" %}}
-Da. Secțiunea Raw API Response afișează JSON-ul exact pe care îl returnează Apple. Copiază-l în Postman, un test unitar sau un pipeline backend. Te rugăm să respecți termenii API Apple și limitele de rată rezonabile.
+Da. Secțiunea Raw API Response afișează JSON-ul exact pe care îl returnează Apple. Copiați-l în Postman, un test unitar sau un pipeline backend. Vă rugăm să respectați termenii API Apple și limitele de rată rezonabile.
 {{% /ls-details %}}
 
-{{% ls-details title="Este sigur să lipești URL-uri App Store în instrument?" closed="true" %}}
-Da. URL-ul este analizat în browserul tău. Singurul apel de rețea de ieșire este căutarea către iTunes Search API de la Apple.
+{{% ls-details title="Este sigur să lipiți URL-uri App Store în instrument?" closed="true" %}}
+Da. URL-ul este analizat în browserul dvs. Singurul apel de rețea de ieșire este căutarea către iTunes Search API de la Apple.
 {{% /ls-details %}}
 
 {{% ls-details title="Care este diferența dintre AppLookup.pro și AppKeywords.pro?" closed="true" %}}
-[AppLookup.pro](https://applookup.pro) este pentru citirea metadatelor App Store din orice aplicație publicată: cercetarea concurenței, descărcarea resurselor, verificările de localizare. [AppKeywords.pro](https://appkeywords.pro) este pentru scrierea metadatelor App Store pentru propria ta aplicație: optimizarea titlului, subtitlului și cuvintelor cheie cu suport Fastlane. Cele două instrumente funcționează bine împreună.
+[AppLookup.pro](https://applookup.pro) este pentru citirea metadatelor App Store din orice aplicație publicată: cercetarea concurenței, descărcarea resurselor, verificările de localizare. [AppKeywords.pro](https://appkeywords.pro) este pentru scrierea metadatelor App Store pentru propria dvs. aplicație: optimizarea titlului, subtitlului și cuvintelor cheie cu suport Fastlane. Cele două instrumente funcționează bine împreună.
 {{% /ls-details %}}

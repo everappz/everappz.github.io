@@ -10,7 +10,7 @@ keywords: ["penyama audio iPhone", "pratetap EQ Evermusic", "penyama 10 jalur Fl
 {{< ls-author-byline >}}
 
 
-**Ringkasan:** Evermusic dan Flacbox menyertakan penyama audio 10 jalur profesional dengan pratetap (Rock, Hip-Hop, Bass Booster dan banyak lagi), penciptaan pratetap tersuai dan praamplifier untuk peningkatan kelantangan. Tersedia pada iPhone, iPad dan Mac.
+**Ringkasan:** Evermusic dan Flacbox menyertakan penyama audio 10 jalur profesional dengan pratetap (Rock, Hip-Hop, Bass Booster dan banyak lagi), penciptaan pratetap tersuai dan prapenguat untuk peningkatan kelantangan. Tersedia pada iPhone, iPad dan Mac.
 
 Apabila bercakap tentang pemain audio, mencari penyama yang tepat boleh membuat perbezaan besar dalam pengalaman mendengar muzik anda. Aplikasi audio kami, **Evermusic** dan **Flacbox**, menonjol sebagai pemain berciri penuh yang dilengkapi dengan penyama 10 jalur profesional dan pelbagai ciri menarik.
 
@@ -28,9 +28,9 @@ Aplikasi kami mempunyai penyama 10 jalur yang berkuasa, menawarkan kawalan tepat
 
 **Cipta Pratetap Anda Sendiri:** Berasa kreatif? Cipta dan simpan pratetap penyama tersuai anda untuk disesuaikan dengan keutamaan unik atau peralatan audio anda.
 
-**Gandaan Praamplifier:** Jika trek anda kurang kelantangan, gunakan peluncur praamplifier untuk meningkatkan output dan nikmati bunyi yang lebih kuat dan jernih.
+**Gandaan Prapenguat:** Jika trek anda kurang kelantangan, gunakan peluncur prapenguat untuk meningkatkan output dan nikmati bunyi yang lebih kuat dan jernih.
 
-**Penunjuk Tahap Audio:** Setelah lagu dimainkan, anda boleh menyemak penunjuk tahap output dan melaraskan gandaan praamplifier dengan sewajarnya.
+**Penunjuk Tahap Audio:** Setelah lagu dimainkan, anda boleh menyemak penunjuk tahap output dan melaraskan gandaan prapenguat dengan sewajarnya.
 
 ## Mengaktifkan Penyama dalam Evermusic dan Flacbox
 
@@ -53,7 +53,7 @@ Sangat mudah untuk mengaktifkan dan menyesuaikan penyama dalam aplikasi kami:
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Untuk peningkatan kelantangan tambahan, gunakan peluncur **praamplifier**.
+7. Untuk peningkatan kelantangan tambahan, gunakan peluncur **prapenguat**.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 
@@ -117,12 +117,12 @@ Ya. Setelah anda mengaktifkan penyama dan memilih pratetap, ia terpakai untuk se
 Ya. Anda boleh mencipta, menyimpan dan bertukar antara pelbagai pratetap tersuai. Gunakan ciri Eksport untuk membuat sandaran.
 {{% /ls-details %}}
 
-{{% ls-details title="Adakah praamplifier menyebabkan herotan?" closed="true" %}}
-Ia boleh jika ditetapkan terlalu tinggi. Perhatikan penunjuk tahap audio semasa melaraskan. Jika tahap terlebih (mencecah bahagian atas), kurangkan gandaan praamplifier sedikit.
+{{% ls-details title="Adakah prapenguat menyebabkan herotan?" closed="true" %}}
+Ia boleh jika ditetapkan terlalu tinggi. Perhatikan penunjuk tahap audio semasa melaraskan. Jika tahap terlebih (mencecah bahagian atas), kurangkan gandaan prapenguat sedikit.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah penyama tersedia pada kedua-dua Evermusic dan Flacbox?" closed="true" %}}
-Ya. Kedua-dua aplikasi menyertakan penyama 10 jalur yang sama dengan pratetap, pratetap tersuai dan praamplifier.
+Ya. Kedua-dua aplikasi menyertakan penyama 10 jalur yang sama dengan pratetap, pratetap tersuai dan prapenguat.
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya berkongsi pratetap EQ saya dengan orang lain?" closed="true" %}}

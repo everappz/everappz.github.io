@@ -44,13 +44,13 @@ Evermusic is absolutely free and available for both iPhone and iPad, compatible 
 
 ### Connect Your Dropbox
 
-Once Evermusic is installed, open the **Connections** tab → **Connect a cloud service**, select **Dropbox** from the list of available cloud accounts, and add your account. You can authorize using the native app or a web form with login and password. This connection is secure, and Evermusic does not access your account or data.
+Once Evermusic is installed, open the **Connections** tab → **Connect a cloud storage**, select **Dropbox** from the list of available cloud accounts, and add your account. You can authorize using the native app or a web form with login and password. This connection is secure, and Evermusic does not access your account or data.
 
 ## Enjoy Your Music
 
 ### Limitless Music Library
 
-Connect unlimited cloud accounts. Evermusic scans connected storages for audio files (MP3, WAV, and more), and all found tracks appear in the **Music Library** tab. Just tap to play.
+Connect unlimited cloud accounts. Evermusic scans connected storages for audio files (MP3, WAV, and more), and all found tracks appear in the **Library** tab. Just tap to play.
 
 ### Enhance Your Listening Experience
 
@@ -60,7 +60,7 @@ Evermusic features a built-in 10-band equalizer with presets, preamplifier, and 
 
 ### Offline Access
 
-Download your favorite tracks for offline playback by selecting **Download** in the options menu. Evermusic also includes a **player cache** — all recently played files are accessible offline from the **Files** section. Offline playlists are available too; just enable **Available Offline** for any playlist.
+Download your favorite tracks for offline playback by selecting **Download** in the options menu. Evermusic also includes a **player cache** — all recently played files are accessible offline from the **Files** section. Offline playlists are available too; just choose **Enable Offline Mode** for any playlist.
 
 ## Edit Audio Files Like a Pro
 

@@ -17,18 +17,18 @@ readingTime: 5
 
 Flacbox oferuje intuicyjny interfejs użytkownika, który ściśle przypomina natywną aplikację Muzyka, ale dodaje prawdziwy wbudowany menedżer plików, dzięki czemu możesz edytować pliki audio, organizować je w foldery i płynnie przenosić do i z chmury oraz urządzenia — bez opuszczania aplikacji.
 
-Funkcjonalność Flacbox jest przemyślanie podzielona na dwie logiczne połowy: Bibliotekę muzyczną, dostępną przez karty Biblioteka muzyczna i Playlisty, oraz sekcję Pliki, dostępną przez karty Połączenia i Pliki lokalne. Biblioteka muzyczna traktuje utwory jako elementy multimedialne świadome metadanych (z hierarchiami artysta / album / gatunek / kompozytor), podczas gdy sekcja Pliki zapewnia pełną kontrolę nad surowym plikami audio stojącymi za tymi elementami.
+Funkcjonalność Flacbox jest przemyślanie podzielona na dwie logiczne połowy: Bibliotekę muzyczną, dostępną przez karty Biblioteka i Playlisty, oraz sekcję Pliki, dostępną przez karty Połączenia i Pliki lokalne. Biblioteka muzyczna traktuje utwory jako elementy multimedialne świadome metadanych (z hierarchiami artysta / album / gatunek / kompozytor), podczas gdy sekcja Pliki zapewnia pełną kontrolę nad surowym plikami audio stojącymi za tymi elementami.
 
 ## Sekcje
 
 Niezależnie od tego, czy używasz iPhone, iPad, czy kompaktowego trybu okna na Mac, wszystkie funkcje aplikacji są dostępne z paska kart na dole ekranu. Na iPad i Mac to samo menu jest dostępne na lewym pasku bocznym, abyś mógł przeznaczyć więcej ekranu na treść. Ta przemyślana organizacja kategoryzuje każdą funkcję w wyraźnie nazwane sekcje, zapewniając przyjazne użytkownikowi doświadczenie, niezależnie od tego, czy przeglądasz bibliotekę 50 czy 50 000 utworów.
 
 - **Połączenia** — łącz usługi chmurowe, takie jak Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive i wiele innych, a także swój komputer lub NAS przez SMB, WebDAV lub DLNA.
-- **Biblioteka muzyczna** — schludnie wyświetla każdy utwór w bibliotece, pogrupowany według Artysty, Artysty albumów, Albumu, Gatunku, Kompozytora, Utworów i Nieodtwarzanych utworów, a także dedykowane sekcje dla Ostatnich, Ulubionych i Zakładek. Możesz dodawać utwory ręcznie lub sprawiać, by pojawiały się automatycznie przez synchronizację online.
-- **Listy odtwarzania** — zarządzaj wszystkimi playlistami w jednym miejscu: twórz, zmieniaj nazwy, edytuj okładki, zmieniaj kolejność utworów, włączaj tryb offline, importuj pliki M3U / M3U8 / CUE, eksportuj do M3U / CSV / TXT i dodawaj utwory do kolejki odtwarzacza.
+- **Biblioteka** — schludnie wyświetla każdy utwór w bibliotece, pogrupowany według Artysty, Artysty albumów, Albumu, Gatunku, Kompozytora, Utworów i Nieodtwarzanych utworów, a także dedykowane sekcje dla Ostatnich, Ulubionych i Zakładek. Możesz dodawać utwory ręcznie lub sprawiać, by pojawiały się automatycznie przez synchronizację online.
+- **Playlisty** — zarządzaj wszystkimi playlistami w jednym miejscu: twórz, zmieniaj nazwy, edytuj okładki, zmieniaj kolejność utworów, włączaj tryb offline, importuj pliki M3U / M3U8 / CUE, eksportuj do M3U / CSV / TXT i dodawaj utwory do kolejki odtwarzacza.
 - **Pliki lokalne** — znajdź i zarządzaj pobranymi plikami z pełną kontrolą nad kolejką transferu. Aby otworzyć kolejkę transferu, dotknij ikony obracających się strzałek w lewym górnym rogu ekranu Pliki lokalne. Ekran Pliki lokalne jest podzielony na Pliki w tej aplikacji (katalog Dokumenty aplikacji w trybie piaskownicy) i Pliki na tym iPhone / iPad / Mac (inne foldery na urządzeniu, dostępne przez systemowy wybór pliku Apple).
 - **Ustawienia** — modyfikuj ustawienia aplikacji, w tym silnik audio i kodeki, equalizer, synchronizację biblioteki muzycznej, transfery plików, pamięć podręczną okładek albumów, widgety na ekranie głównym, CarPlay, interfejs użytkownika, język, kod dostępu i tworzenie kopii zapasowych i przywracanie.
-- **Szybki dostęp** — przejdź do ulubionych i ostatnio odtwarzanych utworów i plików. Na Mac i iPad Szybki dostęp ma własną dedykowaną sekcję; na iPhone znajdziesz go na górze ekranów Pliki lokalne, Połączenia i Biblioteka muzyczna.
+- **Szybki dostęp** — przejdź do ulubionych i ostatnio odtwarzanych utworów i plików. Na Mac i iPad Szybki dostęp ma własną dedykowaną sekcję; na iPhone znajdziesz go na górze ekranów Pliki lokalne, Połączenia i Biblioteka.
 
 ## Mini Odtwarzacz na iPhone
 
@@ -40,7 +40,7 @@ Na macOS możesz zmniejszyć Flacbox do kompaktowego mini odtwarzacza zawsze na 
 
 1. Przesuń kursor do dolnej prawej krawędzi okna Flacbox i zmniejsz je do minimalnego rozmiaru.
 2. Dotknij przycisku **zwiń** (strzałka w dół), aby przełączyć się do okna mini odtwarzacza.
-3. Aby zachować je na wierzchu każdej innej aplikacji, wybierz Okno → Pokaż okno zawsze na wierzchu z paska menu macOS.
+3. Aby zachować je na wierzchu każdej innej aplikacji, wybierz Okno → Pokazuj okna zawsze na wierzchu z paska menu macOS.
 
 To świetne do słuchania wykładów audio, podcastów lub audiobooków podczas czytania lub pisania — Flacbox pozostaje z dala od drogi, ale zawsze jednym kliknięciem od kontrolek transportu.
 
@@ -53,9 +53,9 @@ Praktycznie każdy element treści na ekranie ma przycisk **Więcej akcji** (iko
 Górny pasek narzędzi, umieszczony tuż pod paskiem nawigacji, zapewnia szybki dostęp do najczęstszych akcji na ekran. Możesz go pokazać lub ukryć prostym gestem przeciągnięcia w dół.
 
 - **Szukaj** — rozpocznij wyszukiwanie w bieżącym ekranie (folder, playlista, album, artysta, gatunek, biblioteka lub kolejka).
-- **Kontynuuj odtwarzanie** — Flacbox może przywrócić stan odtwarzacza audio dla bieżącego katalogu, albumu, artysty lub playlisty z ostatniej zapisanej pozycji. Ta opcja pojawia się tylko jeśli Zapisz stan odtwarzacza audio jest włączone w Ustawienia → Odtwarzacz audio → Ogólne.
+- **Kontynuuj odtwarzanie** — Flacbox może przywrócić stan odtwarzacza audio dla bieżącego katalogu, albumu, artysty lub playlisty z ostatniej zapisanej pozycji. Ta opcja pojawia się tylko jeśli Zapisz kolejkę odtwarzania jest włączone w Ustawienia → Odtwarzacz audio → Ogólne.
 - **Odtwórz wszystko** — dodaje każdy utwór z bieżącej strony do kolejki odtwarzacza, zachowując bieżący porządek sortowania.
-- **Odtwarzaj losowo** — dodaje każdy utwór z bieżącej strony do kolejki odtwarzacza, losowo. Świetne do ponownego odkrywania starego albumu lub ogromnego katalogu artysty.
+- **Odtwarzaj wszystko losowo** — dodaje każdy utwór z bieżącej strony do kolejki odtwarzacza, losowo. Świetne do ponownego odkrywania starego albumu lub ogromnego katalogu artysty.
 
 ## Menu Kontekstowe
 
@@ -73,7 +73,7 @@ Kliknij prawym przyciskiem myszy na komórkach, mini odtwarzaczu lub kompaktowym
 
 Flacbox obsługuje widgety ekranu głównego i ekranu blokady iOS, dzięki czemu możesz zobaczyć aktualnie odtwarzany utwór jednym spojrzeniem.
 
-1. Upewnij się, że **Widgety** są włączone w **Ustawienia → Widgety → Włącz widgety** (aktualizacje widgetów zużywają niewielką ilość energii, więc przełącznik jest domyślnie wyłączony).
+1. Upewnij się, że **Widżety** są włączone w **Ustawienia → Widżety → Włącz widżety** (aktualizacje widgetów zużywają niewielką ilość energii, więc przełącznik jest domyślnie wyłączony).
 2. Naciśnij i przytrzymaj pusty obszar **Ekranu głównego** lub **Ekranu blokady**.
 3. Dotknij przycisku **+** w górnym rogu i wyszukaj **Flacbox**.
 4. Wybierz rozmiar widgetu i dotknij **Dodaj widget**.
@@ -84,7 +84,7 @@ Widget pokazuje bieżącą okładkę, tytuł utworu i artystę oraz pozwala dotk
 
 Flacbox w pełni obsługuje Apple CarPlay z uproszczonym interfejsem zaprojektowanym do bezpiecznego użytkowania w samochodzie. Podłącz iPhone kablem Lightning / USB-C lub bezprzewodowym CarPlay, a ikona Flacbox pojawi się na ekranie głównym CarPlay. Interfejs CarPlay zawiera dedykowane karty dla Biblioteki, Połączeń, Pliki lokalne i Ustawień, dzięki czemu masz pełną kontrolę nad całą kolekcją muzyczną — chmurową, offline lub lokalną — bez podnoszenia telefonu.
 
-Możesz dostosować układ CarPlay w Ustawienia → CarPlay — opcje sortowania, paginacja, kolor gradientu ikon menu, czy wyświetlane są okładki albumów i opcja automatycznego wstrzymywania odtwarzania po podłączeniu do CarPlay (przydatne do unikania nagłego głośnego dźwięku).
+Możesz dostosować układ CarPlay w Ustawienia → CarPlay — opcje sortowania, paginacja, schemat kolorów, czy wyświetlane są okładki albumów i opcja automatycznego wstrzymywania odtwarzania po podłączeniu do CarPlay (przydatne do unikania nagłego głośnego dźwięku).
 
 ## Dostępność
 

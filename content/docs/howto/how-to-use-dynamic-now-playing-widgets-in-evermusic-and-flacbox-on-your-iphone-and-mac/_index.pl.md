@@ -61,7 +61,7 @@ Za każdym razem, gdy dotkniesz przycisku **Zakładka Audio**, zostanie utworzon
 
 Aby włączyć płynne kontynuowanie odtwarzania:
 
-1. W aplikacji przejdź do **Ustawienia > Audio Player > Ogólne** i włącz **Zapisz Stan Odtwarzacza Audio**.  
+1. W aplikacji przejdź do **Ustawienia > Odtwarzacz audio > Ogólne** i włącz **Zapisz kolejkę odtwarzania**. Aby wznawiać każdy plik dokładnie od miejsca, w którym przerwano, włącz także **Zapisz pozycję odtwarzania**.  
 2. Po włączeniu tego ustawienia, jeśli aplikacja zostanie zamknięta lub wyładowana, widget wyświetli aktywny przycisk odtwarzania. Dotknięcie go ponownie otworzy aplikację w tle i wznowi odtwarzanie od ostatniej zapisanej pozycji.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Wybierz Mały dla podstawowego odtwarzania/pauzy i ulubionych. Wybierz Średni, 
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę użyć widgetu do wznowienia audiobooka?" closed="true" %}}
-Tak. Włącz "Zapisz Stan Odtwarzacza Audio" w Ustawieniach, a widget wznowi odtwarzanie od ostatniej pozycji, nawet po zamknięciu aplikacji.
+Tak. Włącz "Zapisz kolejkę odtwarzania" i "Zapisz pozycję odtwarzania" w Ustawienia > Odtwarzacz audio > Ogólne, a widget wznowi odtwarzanie od ostatniej pozycji, nawet po zamknięciu aplikacji.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy widgety są dostępne na iPadzie?" closed="true" %}}

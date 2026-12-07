@@ -1,7 +1,7 @@
 ---
 title: "Beállítások"
 date: 2020-01-01
-description: "Fedezd fel az Evermusic összes beállítását, beleértve a hangkonfigurációt, a zenei könyvtár szinkronizálást, az offline mappákat, a metaadatokat, a személyre szabást, az akadálymentességet, a widgeteket, a CarPlay-t és a biztonsági mentési lehetőségeket."
+description: "Fedezze fel az Evermusic összes beállítását, beleértve a hangkonfigurációt, a zenei könyvtár szinkronizálást, az offline mappákat, a metaadatokat, a személyre szabást, az akadálymentességet, a widgeteket, a CarPlay-t és a biztonsági mentési lehetőségeket."
 keywords: [
   "Evermusic", "beállítások", "hangbeállítások", "zenei könyvtár szinkronizálás",
   "offline mappák", "hangszínszabályozó", "crossfade", "szünet nélküli lejátszás",
@@ -15,7 +15,7 @@ readingTime: 16
 ---
 
 
-A Beállítások képernyő az Evermusic vezérlőközpontja. Innen frissíthetsz Prémiumra, konfigurálhatod a hanglejátszót, kezelheted a zenei könyvtárat, beállíthatod a fájlkezelőt, testreszabhatod a felületet, engedélyezheted a widgeteket és a CarPlay-t, biztonsági másolatot készíthetsz az adataidról, és elérheted a súgót és jogi információkat. A szakaszok fejlécek alatt vannak csoportosítva: **Vásárlások és frissítések**, alkalmazásbeállítások, **Súgó** és **Jogi és adatvédelem**.
+A Beállítások képernyő az Evermusic vezérlőközpontja. Innen frissíthet Prémiumra, konfigurálhatja a hanglejátszót, kezelheti a zenei könyvtárat, beállíthatja a fájlkezelőt, testreszabhatja a felületet, engedélyezheti a widgeteket és a CarPlay-t, biztonsági másolatot készíthet adatairól, és elérheti a súgót és jogi információkat. A szakaszok fejlécek alatt vannak csoportosítva: **Vásárlások és frissítések**, alkalmazásbeállítások, **Súgó** és **Jogi információk és adatvédelem**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic Beállítások képernyő" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
@@ -25,42 +25,38 @@ A Beállítások képernyő az Evermusic vezérlőközpontja. Innen frissíthets
 
 ### Frissítés Prémiumra
 
-Frissítsd az alkalmazást a Prémium verzióra az összes korlát eltávolításához. Az ingyenes verzió egy egyszeri élettartam-vásárlást és két előfizetési lehetőséget kínál, amelyek feloldják a teljes funkciókat.
+Frissítse az alkalmazást a Prémium verzióra az összes korlát eltávolításához. Az ingyenes verzió egy egyszeri élettartam-vásárlást és két előfizetési lehetőséget kínál, amelyek feloldják a teljes funkciókat.
 
-A Family Sharing az összes vásárláshoz és csomaghoz engedélyezett, így megoszthatod a Prémium verziót a családtagjaiddal.
+A Family Sharing az összes vásárláshoz és csomaghoz engedélyezett, így megoszthatja a Prémium verziót a családtagjaival.
 
-A vásárlásokról és a Prémium verzióról bővebbet olvashatsz itt: [Mi a különbség az Evermusic és az Evermusic Premium között](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/).
+A vásárlásokról és a Prémium verzióról bővebbet olvashat itt: [Mi a különbség az Evermusic és az Evermusic Premium között](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/).
 
 #### Evermusic Free (kék ikon) vs Evermusic Pro (piros ikon)
 
 Az Evermusic az App Store-ban két különböző ikon/szín alatt jelenik meg:
 
-- **Evermusic Free (kék ikon)** **két különálló App Store-alkalmazásra van felosztva különböző bundle ID-kkel** — egy **iOS/iPadOS** és egy dedikált **macOS** (Universal bináris, amely **Apple Silicon és Intel Mac-en** is fut). A Prémium alkalmazáson belüli vásárlások **iCloudon keresztül vannak megosztva az iOS és Mac kék alkalmazások között** — vásárolj Prémiumot iPhone-on, és automatikusan aktiválódik a Macon (és fordítva), amíg mindkét eszköz ugyanazt az Apple ID-t használja engedélyezett iClouddal.
+- **Evermusic Free (kék ikon)** **két különálló App Store-alkalmazásra van felosztva különböző bundle ID-kkel** — egy **iOS/iPadOS** és egy dedikált **macOS** (Universal bináris, amely **Apple Silicon és Intel Mac-en** is fut). A Prémium alkalmazáson belüli vásárlások **iCloudon keresztül vannak megosztva az iOS és Mac kék alkalmazások között** — vásároljon Prémiumot iPhone-on, és automatikusan aktiválódik a Macon (és fordítva), amíg mindkét eszköz ugyanazt az Apple ID-t használja engedélyezett iClouddal.
 - **Evermusic Pro (piros ikon)** egy **egyetlen App Store-alkalmazás** **egyetlen bundle ID-vel**, amely **iPhone-on, iPaden és Apple Silicon Mac-en (M1 és újabb)** fut. **Ugyanolyan funkcionalitással rendelkezik, mint az Evermusic Free aktivált Prémium csomaggal**. A piros alkalmazás **nem támogatja az Intel Mac-et**, ezért ára valamivel alacsonyabb, mint a kék alkalmazásban lévő egyenértékű Prémium vásárlás. Az Evermusic Pro **egyáltalán nem gyűjt felhasználói diagnosztikát vagy analitikát** — az analitika teljesen le van tiltva a buildben, opt-in lehetőség nélkül.
 
-Mivel a bundle ID-k különböznek a kék és piros között, a kék alkalmazásban aktivált Prémium alkalmazáson belüli vásárlás nem oldja fel a piros alkalmazást ingyen, és fordítva. Ha már a kék alkalmazást használod aktivált Prémiummal, nincs szükség a piros alkalmazás telepítésére — már minden megvan, amit a Pro kínál.
+Mivel a bundle ID-k különböznek a kék és piros között, a kék alkalmazásban aktivált Prémium alkalmazáson belüli vásárlás nem oldja fel a piros alkalmazást ingyen, és fordítva. Ha már a kék alkalmazást használja aktivált Prémiummal, nincs szükség a piros alkalmazás telepítésére — már minden megvan, amit a Pro kínál.
 
 ### Vásárlások megosztása iOS és Mac között
 
-Az egyszeri vásárlások és előfizetések iCloudon keresztül vannak megosztva az iOS és Mac között. Ha már rendelkezel Prémiummal iOS-en, győződj meg róla, hogy a legújabb verzió van telepítve, és az iCloud engedélyezett. Indítsd el az alkalmazást iOS-en, és várj egy percet, amíg a vásárlási adatok feltöltődnek az iCloudba.
+Az egyszeri vásárlások és előfizetések iCloudon keresztül vannak megosztva az iOS és Mac között. Ha már rendelkezik Prémiummal iOS-en, győződjön meg róla, hogy a legújabb verzió van telepítve, és az iCloud engedélyezett. Indítsa el az alkalmazást iOS-en, és várjon egy percet, amíg a vásárlási adatok feltöltődnek az iCloudba.
 
-A **Vásárlások visszaállítása** lehetőséget is megnyomhatod az alkalmazás beállításaiban. Ezután telepítsd a legújabb alkalmazás verziót az App Store-ból a Macon, és indítsd el az alkalmazást. Győződj meg róla, hogy internetkapcsolatod van, és mindkét eszközön ugyanazzal az iCloud és App Store fiókkal vagy bejelentkezve. Várj egy percet, amíg az alkalmazás letölti a vásárlási adatokat az iCloudból. A Prémium verziónak automatikusan aktiválódnia kell a Macon.
+A **Vásárlások visszaállítása** lehetőséget is megnyomhatja az alkalmazás beállításaiban. Ezután telepítse a legújabb alkalmazás verziót az App Store-ból a Macon, és indítsa el az alkalmazást. Győződjön meg róla, hogy van internetkapcsolata, és mindkét eszközön ugyanazzal az iCloud és App Store fiókkal van bejelentkezve. Várjon egy percet, amíg az alkalmazás letölti a vásárlási adatokat az iCloudból. A Prémium verziónak automatikusan aktiválódnia kell a Macon.
 
 ### Vásárlások visszaállítása új eszközön
 
-A vásárlásod visszaállításához új eszközön használd a **Vásárlások → Vásárlások visszaállítása** lehetőséget. Látni fogod a vásárlásaid listáját. Ha bármi hiányzik, ellenőrizd, hogy az eszköz ugyanahhoz az iTunes-fiókhoz csatlakozik-e, amellyel a vásárlásokat végeztük, és az iCloud engedélyezett-e.
-
-### Próbáld ki a Prémiumot ingyen
-
-Ezt a menüt használva korlátozott ideig ingyenesen frissíthetsz a Prémium verzióra. Nézz meg egy rövid hirdetést, vagy oszd meg az alkalmazást a barátaiddal, hogy ideiglenesen feloldd a Prémiumot.
+A vásárlás visszaállításához új eszközön használja a **Vásárlások → Vásárlások visszaállítása** lehetőséget. Látni fogja vásárlásai listáját. Ha bármi hiányzik, ellenőrizze, hogy az eszköz ugyanahhoz az iTunes-fiókhoz csatlakozik-e, amellyel a vásárlásokat végezte, és az iCloud engedélyezett-e.
 
 ### Vásárlások
 
-Korábbi vásárlások visszaállítása ebből a menüből. Ha aktiválási hibákat tapasztalsz, próbáld meg engedélyezni az **Vásárlások visszaállítása alkalmazás indításakor** opciót.
+Korábbi vásárlások visszaállítása ebből a menüből. Ha aktiválási hibákat tapasztal, próbálja meg engedélyezni az **Vásárlások visszaállítása alkalmazás indításakor** opciót.
 
 ### Szoftverfrissítés
 
-Koppints a **Szoftverfrissítés** lehetőségre annak ellenőrzéséhez, hogy elérhető-e az Evermusic újabb verziója. Az alkalmazás összehasonlítja a telepített verziót az App Store legújabb verziójával, és tájékoztat, ha frissítés ajánlott.
+Koppintson a **Szoftverfrissítés** lehetőségre annak ellenőrzéséhez, hogy elérhető-e az Evermusic újabb verziója. Az alkalmazás összehasonlítja a telepített verziót az App Store legújabb verziójával, és tájékoztat, ha frissítés ajánlott.
 
 ### Újdonságok
 
@@ -78,36 +74,36 @@ Ez az alszakasz általános lejátszóvárólistá, hangkimenet és állapotment
 
 Meghatározza a hanglejátszó viselkedését, amikor egy szám lejárása befejeződik:
 
-- **Összes ismétlése** – az összes számot a lejátszóvárólistában hurokszerűen játssza le.
-- **Egy ismétlése** – csak az aktuális számot ismétli.
-- **Ismétlés leállítása** – szünetelteti a lejátszást, amikor az aktuális szám lejár.
-- **Nincs ismétlés** – hagyja a várólistán lévő számokat ismétlés nélkül lejátszani.
+- **Ismétlés: Összes** – az összes számot a lejátszóvárólistában hurokszerűen játssza le.
+- **Ismétlés: Egy** – csak az aktuális számot ismétli.
+- **Ismétlés: Leállítás** – szünetelteti a lejátszást, amikor az aktuális szám lejár.
+- **Ismétlés: Deaktiválva** – hagyja a várólistán lévő számokat ismétlés nélkül lejátszani.
 
 #### Keverési mód
 
-Véletlenszerű sorrendben játssza le a számokat. Ez valójában összekeveri a várólistát, és a számokat az új sorrendben egymás után játssza le. Elérhető értékek: **Keverés ki** és **Keverés be**.
+Véletlenszerű sorrendben játssza le a számokat. Ez valójában összekeveri a várólistát, és a számokat az új sorrendben egymás után játssza le. Elérhető értékek: **Keverés: Deaktiválva** és **Keverés: Aktiválva**.
 
-#### Hangprocesszor
+#### Lejátszómotor
 
-Lehetséges értékek: **AVFoundation** és **CoreAudio**. Alapértelmezés szerint az AVFoundation van használatban. Az AVFoundation iOS 17.0–17.6 rendszeren ismert probléma miatt a crossfade lejátszás és az hangequalizer nem használható egyszerre. Ha mindkettőt élvezni szeretnéd ezeken az iOS verziókon, váltsd a CoreAudio hangprocesszorra.
+Lehetséges értékek: **Standard** (AVFoundation) és **Hangeffektek** (CoreAudio). Alapértelmezés szerint a Standard motor van használatban. Az átúsztatott lejátszás, a térbeli hangzás és a hangmagasság-algoritmus csak a Standard motorral működik. A szünetmentes lejátszás, a hangeffektek, a hangmagasság-korrekció, valamint a hangkimenet mintavételi frekvenciája és csatornáinak száma csak a Hangeffektek motorral működik. Ha bekapcsolja az átúsztatást vagy a szünetmentes lejátszást, az alkalmazás átvált az azt támogató motorra. A hangszínszabályzó mindkét motorral működik, de iOS 17.0–17.6 rendszerű iPhone-on és iPaden egy ismert iOS-hiba miatt nem használható együtt az átúsztatással: az egyik bekapcsolása kikapcsolja a másikat.
 
-Ha szünet nélküli lejátszással kapcsolatos problémákat tapasztalsz AVFoundation használatával, próbáld ki a CoreAudio-t is. A CoreAudio egyetlen korlátja néhány rádióállomás internetes streamelése és bizonyos hangformátumok, mivel nem támogat minden rendszerhangformátumot (például M4A és még néhány más).
+A Hangeffektek motor egyetlen korlátja néhány rádióállomás internetes streamelése és bizonyos hangformátumok, mivel nem támogat minden rendszerhangformátumot (például M4A és még néhány más).
 
 #### Hangkimenet mintavételi rátája
 
-Állítsd be a hangkimenet mintavételi rátáját 8 kHz-től 384 kHz-ig. Ez az opció csak akkor érhető el, ha a CoreAudio processzor van kiválasztva.
+Állítsa be a hangkimenet mintavételi rátáját 8 kHz-től 384 kHz-ig. Ez az opció csak akkor érhető el, ha a Hangeffektek lejátszómotor van kiválasztva.
 
 #### Hangkimenet csatornáinak száma
 
-Állítsd be a hangkimenet csatornáinak számát — **MONO** vagy **STEREO**. Ez az opció csak akkor érhető el, ha a CoreAudio processzor van kiválasztva.
+Állítsa be a hangkimenet csatornáinak számát — **MONO** vagy **STEREO**. Ez az opció csak akkor érhető el, ha a Hangeffektek lejátszómotor van kiválasztva.
 
 #### Hangtónus algoritmus
 
-Válaszd ki a hangtónus korrekciójához használt algoritmust. Elérhető értékek: **Időtartomány**, **Spektrális** és **Varispeed**. Hasznos, ha beállítod a lejátszási sebességet, és szeretnéd ellenőrizni a kapott hangminőséget.
+Válassza ki a hangtónus korrekciójához használt algoritmust. Elérhető értékek: **Időtartomány**, **Spektrális** és **Varispeed**. Hasznos, ha beállítja a lejátszási sebességet, és szeretné ellenőrizni a kapott hangminőséget.
 
 #### Térhangzás
 
-A térhangzás pszichoakusztikai módszereket alkalmaz magasabb szintű hangélmény létrehozásához a támogatott fejhallgatókon és hangszóró elrendezéseken. Lehetséges értékek: **Deaktiválva**, **Mono és Sztereó**, **Többcsatornás**, **Mono Sztereó Többcsatornás**.
+A térhangzás pszichoakusztikai módszereket alkalmaz magasabb szintű hangélmény létrehozásához a támogatott fejhallgatókon és hangszóró elrendezéseken. Lehetséges értékek: **Deaktiválva**, **Mono és Sztereó**, **Többcsatornás**, **Mono, sztereó és többcsatornás**.
 
 #### Hangkimeneti mód
 
@@ -117,15 +113,15 @@ Csak iOS-en elérhető. Lehetővé teszi a vegyes mód engedélyezését, hogy a
 
 Biztosítja, hogy az alkalmazás elmentse és visszaállítsa a zenei könyvtárban lévő dalok lejátszási pozícióját.
 
-#### Hanglejátszó állapotának mentése
+#### Lejátszási sor mentése
 
-Elmenti a hanglejátszó állapotát az alkalmazás bezárása előtt, így könnyen folytathatod, ahol abbahagytad.
+Elmenti a lejátszási sort az alkalmazás bezárása előtt, így könnyen folytathatja, ahol abbahagyta.
 
-Miután mindkét funkciót engedélyezted, nyiss meg bármely mappát, albumot, előadót vagy műfajt. A képernyő tetején egy **Lejátszás folytatása** műveletet fogsz látni az utolsó mentett dallal és lejátszási pozícióval együtt. Koppints a **Lejátszás folytatása** lehetőségre a visszaállításhoz. Egy egyedi fájl lejátszásának folytatásához egyszerűen koppints arra a fájlra.
+Miután mindkét funkciót engedélyezte, nyisson meg bármely mappát, albumot, előadót vagy műfajt. A képernyő tetején egy **Lejátszás folytatása** műveletet fog látni az utolsó mentett dallal és lejátszási pozícióval együtt. Koppintson a **Lejátszás folytatása** lehetőségre a visszaállításhoz. Egy egyedi fájl lejátszásának folytatásához egyszerűen koppintson arra a fájlra.
 
 ### Személyre szabás
 
-Testre szabhatod a hanglejátszó képernyő megjelenését, kiválaszthatod, mely vezérlők láthatók a lejátszón, a lezárási képernyőn és az állapotsávon, valamint konfigurálhatod az ugrásidő gombokat.
+Testre szabhatja a hanglejátszó képernyő megjelenését, kiválaszthatja, mely vezérlők láthatók a lejátszón, a lezárási képernyőn és az állapotsávon, valamint konfigurálhatja az ugrásidő gombokat.
 
 #### Hanglejátszó képernyőstílusa
 
@@ -139,25 +135,25 @@ Az albumborítók görgetési stílusának kiválasztása a hanglejátszó képe
 
 Extra elemek engedélyezése a hanglejátszó képernyőn. Az **Hangformátum-információ** az éppen lejátszott szám technikai adatait jeleníti meg az albumkép felett; az **Hang hangerőcsúszka** az hangkimenet csúszkáját mutatja a lejátszásvezérlők alatt.
 
-#### Főképernyő műveletek
+#### Műveletek a főképernyőn
 
-A hanglejátszó főképernyőjén látható gombok konfigurálása. Az elérhető lehetőségek: Ismétlés és Keverési mód, Következő és Előző szám, Időugrás, Alvásidőzítő, Google Chromecast, AirPlay és Bluetooth, Hangequalizer, Keresés, Könyvjelzők, Sebesség, Könyvjelző hozzáadása, Kedvencekhez adás, Megjegyzések és egyebek.
+A hanglejátszó főképernyőjén látható gombok konfigurálása. Az elérhető lehetőségek: Ismétlés és keverés mód, Következő szám és Előző szám, Időugrás, Alvásidőzítő, Google Chromecast, AirPlay és Bluetooth, Hangszínszabályzó, Keresés, Könyvjelzők, Sebesség, Könyvjelző hozzáadása, Hozzáadás a kedvencekhez, Dalszövegek és egyebek.
 
 #### Lejátszásvezérlők a lezárási képernyőn
 
-Válaszd ki, mely extra vezérlők vannak engedélyezve a lezárási képernyőn. Lehetséges értékek: **Időugrás**, **Könyvjelző hozzáadása** és **Kedvencekhez adás**.
+Válassza ki, mely extra vezérlők vannak engedélyezve a lezárási képernyőn. Lehetséges értékek: **Időugrás**, **Könyvjelző hozzáadása** és **Hozzáadás a kedvencekhez**.
 
 #### Időugrás intervallumok
 
-Válaszd ki az előre és visszafelé mutató Időugrás gombok által használt időközöket.
+Válassza ki az előre és visszafelé mutató Időugrás gombok által használt időközöket.
 
 ### Fájlbetöltés
 
-Válaszd ki a dalok streamelésére használt hálózattípust. Elérhető lehetőségek: **Wi-Fi** és **Wi-Fi & Mobiladat**.
+Válassza ki a dalok streamelésére használt hálózattípust. Elérhető lehetőségek: **Wi-Fi** és **Wi-Fi és mobil adat**.
 
 #### Előtöltési idő
 
-Állítsd be a bufferelési időközt. Növeld ezt az értéket, ha gyenge hálózati kapcsolatod van.
+Állítsa be a bufferelési időközt. Növelje ezt az értéket, ha gyenge a hálózati kapcsolata.
 
 #### Közvetlen URL használata
 
@@ -165,11 +161,11 @@ Ha engedélyezve van, közvetlen URL-t használ a dal betöltéséhez, ha a szer
 
 #### Fájlbetöltés optimalizálása
 
-Ha engedélyezve van, a rendszer optimalizálja a dalok betöltését az AVFoundation hangprocesszorhoz, ami javíthatja a lejátszás stabilitását. Az alkalmazás az [itt](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) leírt technológiát használja.
+Ha engedélyezve van, a rendszer optimalizálja a dalok betöltését a Standard lejátszómotorhoz, ami javíthatja a lejátszás stabilitását. Az alkalmazás az [itt](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) leírt technológiát használja.
 
 ### Hangequalizer
 
-Konfiguráld az hangequalizert. Az előbeállításokról és EQ konfigurációkról bővebbet [itt](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) olvashatsz.
+Konfigurálja a hangequalizert. Az előbeállításokról és EQ konfigurációkról bővebbet [itt](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) olvashat.
 
 ### Eszközök
 
@@ -177,130 +173,126 @@ Csatlakozás AirPlay vagy Google Chromecast eszközhöz (csak iOS).
 
 ### Lejátszási sebesség
 
-Állítsd be a hanglejátszó lejátszási sebességét. A pontosabb vezérléshez engedélyezd a precíz csúszkát a jobb felső sarokban lévő konfigurációs ikonra koppintva.
+Állítsa be a hanglejátszó lejátszási sebességét. A pontosabb vezérléshez engedélyezze a precíz csúszkát a jobb felső sarokban lévő konfigurációs ikonra koppintva.
 
 ### Crossfade lejátszás
 
-A crossfade lehetővé teszi a dalok zökkenőmentes folytatólagos mixbe való áramlását — a következő dal néhány másodperccel az aktuális befejezése előtt kezd el lejátszódni. A crossfade nem elérhető AirPlay és Google Chromecast esetén. Ezen a képernyőn válaszd ki, mennyi ideig szólnak egyszerre a jelenlegi és a következő dal. Ha egyszerre tapasztalsz problémákat a crossfade-del és az hangequalizerrel, váltsd a hangprocesszort a fentiek szerint.
+A crossfade lehetővé teszi a dalok zökkenőmentes folytatólagos mixbe való áramlását — a következő dal néhány másodperccel az aktuális befejezése előtt kezd el lejátszódni. A crossfade nem elérhető AirPlay és Google Chromecast esetén. Ezen a képernyőn válassza ki, mennyi ideig szólnak egyszerre a jelenlegi és a következő dal. Az átúsztatás csak a Standard lejátszómotorral működik, és iOS 17.0–17.6 rendszeren nem használható együtt a hangszínszabályzóval (lásd fent a **Lejátszómotor** részt).
 
 ### Szünet nélküli lejátszás
 
-A szünet nélküli lejátszás biztosítja, hogy a dalok megszakítás vagy csend nélkül játszódjanak le. Tökéletes a klasszikus zene, élő felvételek és konceptalbumok számára. Ha szünet nélküli lejátszással kapcsolatos problémákat tapasztalsz, váltsd a hangprocesszort a fentiek szerint.
+A szünet nélküli lejátszás biztosítja, hogy a dalok megszakítás vagy csend nélkül játszódjanak le. Tökéletes a klasszikus zene, élő felvételek és konceptalbumok számára. A szünetmentes lejátszás csak a Hangeffektek lejátszómotorral működik. Bekapcsolása a lejátszómotort Hangeffektek értékre váltja, és kikapcsolja az átúsztatást.
 
 ### Lejátszási gyorsítótár
 
-A hanglejátszó várólistán lévő dalok automatikusan letöltődnek a zökkenőmentes lejátszás érdekében. Ha manuálisan töltesz le hangfájlokat, letilthatod ezt a lehetőséget a duplikátumok elkerülése érdekében. A hanglejátszó gyorsítótár méretét is beállíthatod itt. Az offline módról és a lejátszási gyorsítótárról bővebben: [Offline zene lejátszása az Evermusicban és a Flacboxban: Felhőből helyi fájlokba letöltés és szinkronizálás](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+A hanglejátszó várólistán lévő dalok automatikusan letöltődnek a zökkenőmentes lejátszás érdekében. Ha manuálisan tölt le hangfájlokat, letilthatja ezt a lehetőséget a duplikátumok elkerülése érdekében. A hanglejátszó gyorsítótár méretét is beállíthatja itt. Az offline módról és a lejátszási gyorsítótárról bővebben: [Offline zene lejátszása az Evermusicban és a Flacboxban: Felhőből helyi fájlokba letöltés és szinkronizálás](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
 ### Alvásidőzítő
 
-Engedélyezz egy időzítőt a lejátszás leállítására egy meghatározott időtúllépés után. A pontosabb vezérléshez engedélyezd a precíz módot a jobb felső sarokban lévő konfigurációs ikonra koppintva.
+Engedélyezzen egy időzítőt a lejátszás leállítására egy meghatározott időtúllépés után. A pontosabb vezérléshez engedélyezze a precíz módot a jobb felső sarokban lévő konfigurációs ikonra koppintva.
 
 ## Könyvtár
 
 A zenei könyvtár beállításai — automatikus szinkronizálás, metaadatok olvasása, albumborítók betöltése, lejátszólisták, nemrég lejátszott és kedvencek — itt találhatók.
 
-### Metaadatok olvasása
+### Metaadatok vizsgálata
 
-Amikor számokat adsz a könyvtárhoz, a metaadatolvasó a háttérben feldolgozza azokat, és előadó, album, műfaj és szerző szerint rendezi. Beállíthatod, milyen gyorsan olvasódnak a metaadatok az adatok gyorsabb betöltéséhez (több akkumulátor rovására). A metaadatolvasót teljesen le is tilthatod, és az egyedi információk helyett fájlneveket jeleníthetsz meg.
+Amikor számokat ad a könyvtárhoz, a metaadatolvasó a háttérben feldolgozza azokat, és előadó, album, műfaj és szerző szerint rendezi. Beállíthatja, milyen gyorsan olvasódnak a metaadatok az adatok gyorsabb betöltéséhez (több akkumulátor rovására). A metaadatolvasót teljesen le is tilthatja, és az egyedi információk helyett fájlneveket jeleníthet meg.
 
-A metaadatolvasó csak a zenei könyvtár adatbázisát frissíti; nem változtatja meg a felhőfiókodban vagy helyi tárhelyen tárolt fájlokat. Ha szerkeszteni kell a hangfájlok metaadatait, használd a beépített jelzőszerkesztőt az opciók menüben lévő megfelelő művelet segítségével.
+A metaadatolvasó csak a zenei könyvtár adatbázisát frissíti; nem változtatja meg a felhőfiókjában vagy helyi tárhelyen tárolt fájlokat. Ha szerkeszteni kell a hangfájlok metaadatait, használja a beépített jelzőszerkesztőt az opciók menüben lévő megfelelő művelet segítségével.
 
-Ha a **Metaadatok olvasása a háttérben** be van kapcsolva, az olvasó háttér módban is folytatja a munkát. Ha az alkalmazás túl sok energiát használ lejátszás közben, az iOS felfüggesztheti.
+Ha a **Háttérvizsgálat** be van kapcsolva, az olvasó háttér módban is folytatja a munkát. Ha az alkalmazás túl sok energiát használ lejátszás közben, az iOS felfüggesztheti.
 
-Ha nagy zenegyűjteményed van, érdemes az alkalmazás asztali verziójában elvégezni a metaadat-szinkronizálást. Ezután átviheties a szinkronizált zenei könyvtárat iOS-re a **Biztonsági mentés és visszaállítás** funkcióval.
+Ha nagy zenegyűjteménye van, érdemes az alkalmazás asztali verziójában elvégezni a metaadat-szinkronizálást. Ezután átviheti a szinkronizált zenei könyvtárat iOS-re a **Biztonsági mentés és visszaállítás** funkcióval.
 
-Ha a **Metaadat-kódolás normalizálása** engedélyezve van, az alkalmazás automatikusan normalizálja az összes szám metaadatainak kódolását. Ez javítja azokat a problémákat, ahol a hangjelző kódolás sérült (például Windows PC-n szerkesztett fájlok után), és megakadályozza a helytelen karakterek megjelenését a szám információkban.
+Ha **A metaadatok kódolásának normalizálása** engedélyezve van, az alkalmazás automatikusan normalizálja az összes szám metaadatainak kódolását. Ez javítja azokat a problémákat, ahol a hangjelző kódolás sérült (például Windows PC-n szerkesztett fájlok után), és megakadályozza a helytelen karakterek megjelenését a szám információkban.
 
 A **Metaadatok újratöltése** minden fájlt a zenei könyvtárban hiányzó metaadatúnak jelöl, ami miatt a metaadatolvasó frissíti az összes rekordot.
 
-A **Metaadatok olvasásának indítása** manuálisan indítja el a metaadatolvasót. Az előrehaladás az akció alatt jelenik meg.
+A **Metaadatok vizsgálatának indítása** manuálisan indítja el a metaadatolvasót. Az előrehaladás az akció alatt jelenik meg.
 
-### Online szinkronizálás
+### Felhőtárhely vizsgálata
 
-Az automatikus online zeneszinkronizálás automatikusan hozzáadja a csatlakoztatott felhőszolgáltatásokból érkező számokat a zenei könyvtárhoz. Az engedélyezéséhez nyisd meg a zenei könyvtár beállításait, és válaszd ki a szinkronizálási mappákat.
+Az automatikus online zeneszinkronizálás automatikusan hozzáadja a csatlakoztatott felhőszolgáltatásokból érkező számokat a zenei könyvtárhoz. Az engedélyezéséhez nyissa meg a könyvtárbeállítások között a **Felhőtárhely vizsgálata** lehetőséget, és válassza a **Felhőmappák** opciót.
 
-Ezzel az opcióval engedélyezve az alkalmazás átvizsgálja a kiválasztott mappákat, azonosítja a támogatott hangfájlokat, és hozzáadja azokat a könyvtárhoz. A szinkronizálást a megfelelő menüfunkcióval indíthatod el vagy állíthatod le.
+Ezzel az opcióval engedélyezve az alkalmazás átvizsgálja a kiválasztott mappákat, azonosítja a támogatott hangfájlokat, és hozzáadja azokat a könyvtárhoz. A szinkronizálást a **Vizsgálat indítása** / **Vizsgálat leállítása** művelettel indíthatja el vagy állíthatja le.
 
-Az online szinkronizálás csak akkor fut, amikor az alkalmazás az előtérben van, így egy nagy könyvtár szinkronizálása időbe telhet. A felgyorsításhoz tartsd nyitva az alkalmazást, csatlakoztasd az áramforráshoz, és engedélyezd a **Képernyő → Mindig aktív** lehetőséget a beállításokban.
+Az online szinkronizálás csak akkor fut, amikor az alkalmazás az előtérben van, így egy nagy könyvtár szinkronizálása időbe telhet. A felgyorsításhoz tartsa nyitva az alkalmazást, csatlakoztassa az áramforráshoz, és engedélyezze az **Ablak → Képernyőzár megakadályozása** lehetőséget a beállításokban.
 
-Alternatívaként végezd el az online szinkronizálást az alkalmazás asztali verziójában, és vidd át a zenei könyvtárat iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
+Alternatívaként végezze el az online szinkronizálást az alkalmazás asztali verziójában, és vigye át a zenei könyvtárat iOS-re a **Biztonsági mentés és visszaállítás** segítségével.
 
-Azt is meghatározhatod, milyen gyakran fusson az online szinkronizálás. Az **Azonnal** értékre állítás az alkalmazás megnyitásakor minden alkalommal szinkronizálást vált ki.
+Azt is meghatározhatja a **Vizsgálati időköz** beállítással, milyen gyakran fusson az online szinkronizálás. Az **Azonnal** értékre állítás az alkalmazás megnyitásakor minden alkalommal szinkronizálást vált ki.
 
-### Offline szinkronizálás
+### Helyi tároló vizsgálata
 
-Konfiguráld az offline zeneszinkronizálást.
+Vizsgálja át a helyi tárolót, beleértve az ebben az alkalmazásban és az ezen az eszközön található fájlokat, hogy médiafájlokat adjon a könyvtárához.
 
-#### Szinkronizált offline mappák
+#### Helyi mappák vizsgálata
 
-Ha egy online mappát a felhőszerveren offline elérhetőként jelölsz meg (a További műveletek menü segítségével), az itt jelenik meg. A mappa tartalma letöltődik a **Helyi fájlok → Offline mappák** helyre. Amikor az online mappa megváltozik (fájlok hozzáadva, eltávolítva vagy frissítve), az alkalmazás ellenőrzi a változásokat, és frissíti a helyi másolatot az eszközödön.
+Koppintson a **Vizsgálat indítása** gombra, hogy az alkalmazás Dokumentumok könyvtárában lévő összes helyi mappát átvizsgálja a támogatott hangfájlok szempontjából. A talált fájlok automatikusan hozzáadódnak a zenei könyvtárhoz. A **Helyi mappák vizsgálati időköze** beállítással választhatja ki, milyen gyakran történjen ez; **Az alkalmazás minden egyes megnyitásakor** érték minden indításkor vizsgál. Az eszközön, de az alkalmazás Dokumentumok könyvtárán kívül lévő fájlokat iOS/macOS biztonsági korlátozások miatt csak akkor lehet átvizsgálni, ha csatlakoztatja a mappájukat (lásd alább).
 
-Ezen a képernyőn manuálisan elindíthatod az offline mappa szinkronizálást, megmutathatod az offline mappát a befoglaló mappájában, és letilthatod az offline módot a mappához. Az offline mód letiltása eltávolítja az összes helyi fájlmásolatot az eszközödről.
+#### Külső mappák vizsgálata
 
-#### Időköz
+Átvizsgálja az eszköze azon mappáit, amelyeket csatlakoztatott az alkalmazáshoz. A **Külső mappák** alatt választhatja ki, mely csatlakoztatott mappák kerüljenek vizsgálatra, a **Külső mappák vizsgálati időköze** alatt pedig azt, milyen gyakran.
 
-Válaszd ki, milyen gyakran ellenőrizze az alkalmazás az offline mappákat módosítások szempontjából.
-
-#### Helyi mappák vizsgálatának indítása
-
-Vizsgáld meg az alkalmazás Documents könyvtárában lévő összes helyi mappát a támogatott hangfájlok szempontjából. A talált fájlok automatikusan hozzáadódnak a zenei könyvtárhoz. Az eszközön, de az alkalmazás Documents könyvtárán kívül lévő fájlokat manuálisan kell hozzáadni a zenei könyvtárhoz, mivel az alkalmazás nem fér hozzájuk iOS/macOS biztonsági korlátozások miatt.
+Az offline mappák (a felhőmappák, amelyeket offline elérhetővé tett) nem részei ennek a képernyőnek. Ezeket a **Fájlkezelő → Szinkronizált offline mappák** menüpontban kezelheti, az ellenőrzésük gyakoriságát pedig a **Fájlkezelő → Offline mappák szinkronizálási időköze** menüpontban állíthatja be.
 
 **Fontos:** Érdemes rendszeresen elvégezni az offline zeneszinkronizálást, hogy a zenei könyvtár naprakész legyen a helyi fájlokkal.
 
 ### Személyre szabás
 
-Konfiguráld a zenei könyvtár képernyőstílusát. Három lehetőség érhető el: **Egyszerű menü**, **Csoportosított menü** és **Füles menü**. Az albumrészletek képernyőn is engedélyezheted vagy letilthatod az albumborítókat.
+Konfigurálja a zenei könyvtár képernyőstílusát. Két lehetőség érhető el: **Egyszerű menü** és **Füles menü**. Az albumrészletek képernyőn is engedélyezheti vagy letilthatja az albumborítókat.
 
 ### Albumborítók
 
-Válaszd ki, hogyan töltse be és tárolja az alkalmazás az albumborítókat.
+Válassza ki, hogyan töltse be és tárolja az alkalmazás az albumborítókat.
 
-- **Hálózat típusa** — válassz **Wi-Fi** vagy **Wi-Fi & Mobiladat** lehetőséget a borítóletöltésekhez.
+- **Hálózattípus** — válasszon **Wi-Fi** vagy **Wi-Fi és mobil adat** lehetőséget a borítóletöltésekhez.
 - **Albumborítók betöltése online fájlokhoz** — ha engedélyezve van, a beágyazott albumborítók betöltődnek a felhőtárhelyen tárolt fájlokhoz. Ez további hálózati adatot használhat.
 - **Keresés a mappában** — ha engedélyezve van, ha egy számnak nincs beágyazott borítója, az alkalmazás JPEG vagy PNG képeket keres ugyanabban a mappában, és albumborítóként használja azokat.
-- **Borítóminőség** — válaszd ki az eszközödön tárolt albumborítók minőségét.
-- **Megjelenítés mappában** — nyisd meg a mappát, ahol az albumborítók gyorsítótárazva vannak, hogy kezeld vagy biztonsági másolatot készíts róluk.
-- **Összes törlése** — töröld a gyorsítótárazott albumborítókat a tárhely felszabadításához, és kényszerítsd az alkalmazást, hogy igény szerint töltse be újra azokat.
+- **Minőség** — válassza ki az eszközén tárolt albumborítók minőségét.
+- **Megjelenítés mappában** — nyissa meg a mappát, ahol az albumborítók gyorsítótárazva vannak, hogy kezelje vagy biztonsági másolatot készítsen róluk.
+- **Összes törlése** — törölje a gyorsítótárazott albumborítókat a tárhely felszabadításához, és kényszerítse az alkalmazást, hogy igény szerint töltse be újra azokat.
 
 ### Lejátszólisták
 
-Engedélyezd az opciót, hogy ugyanazt a dalt kétszer hozzá lehessen adni egy lejátszólistához. Alapértelmezés szerint ez az opció le van tiltva.
+Engedélyezze az opciót, hogy ugyanazt a dalt kétszer hozzá lehessen adni egy lejátszólistához. Alapértelmezés szerint ez az opció le van tiltva.
 
 ### Legutóbbiak
 
-Kezeld a nemrég lejátszott dalok listáját.
+Kezelje a nemrég lejátszott dalok listáját.
 
-- **Lista törlése** — töröld a nemrég lejátszott dalok teljes listáját.
-- **Listaméret módosítása** — állítsd be a listában megjelenő elemek számát.
-- **Dalok listájának exportálása** — exportáld a nemrég lejátszott dalok listáját M3U, CSV vagy TXT formátumban. Részletes utasítások [itt](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) érhetők el.
+- **Lista törlése** — törölje a nemrég lejátszott dalok teljes listáját.
+- **A lista elemeinek száma** — állítsa be a listában megjelenő elemek számát.
+- **Lista exportálása** — exportálja a nemrég lejátszott dalok listáját M3U, CSV vagy TXT formátumban. Részletes utasítások [itt](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) érhetők el.
 
 ### Kedvencek
 
-Kezeld a kedvenc dalaid listáját.
+Kezelje kedvenc dalai listáját.
 
-- **Egyidejű szerkesztés** — ha engedélyezve van, egy dal kedvencekhez adása egyszerre hozzáadja azt a zenei könyvtárban és a fájlok szekcióban is.
-- **Lista törlése** — töröld a kedvenc dalok teljes listáját.
-- **Dalok listájának exportálása** — a Legutóbbiakhoz hasonlóan exportáld a kedvenceket M3U, CSV vagy TXT formátumban.
+- **Párhuzamos szerkesztés** — ha engedélyezve van, egy dal kedvencekhez adása egyszerre hozzáadja azt a zenei könyvtárban és a fájlok szekcióban is.
+- **Lista törlése** — törölje a kedvenc dalok teljes listáját.
+- **Lista exportálása** — a Legutóbbiakhoz hasonlóan exportálja a kedvenceket M3U, CSV vagy TXT formátumban.
 
-### Zenei könyvtár törlése
+### Könyvtár törlése
 
-Töröld a zenei könyvtár adatbázisát. A tárolón lévő zenefájlok érintetlenek maradnak.
+Törölje a zenei könyvtár adatbázisát. A tárolón lévő zenefájlok érintetlenek maradnak.
 
 ## Jelszó
 
-Aktiválja a jelszóvédelmi képernyőt, ha védeni szeretnéd az alkalmazásadatokat.
+Aktiválja a jelszóvédelmi képernyőt, ha védeni szeretné az alkalmazásadatokat.
 
 ## Fájlkezelő
 
 A Fájlkezelő szakasz szabályozza, hogyan kerülnek átvitelre, tárolásra és előnézetbe a fájlok.
 
-### Fájlátvitelek
+### Hálózattípus a fájlátvitelekhez
 
-Válaszd ki a hálózati preferenciát a fájlok eszközre való letöltéséhez.
+Válassza ki a hálózati preferenciát a fájlok eszközre való letöltéséhez.
 
-### Párhuzamos feladatok maximális száma
+### Párhuzamos fájlátviteli korlát
 
-Állítsd be a párhuzamos letöltési szálak számát. A magasabb szám felgyorsítja a letöltéseket, de több akkumulátort igényel.
+Állítsa be a párhuzamos letöltési szálak számát. A magasabb szám felgyorsítja a letöltéseket, de több akkumulátort igényel.
 
 ### Fájlátviteli feladatok
 
@@ -312,193 +304,193 @@ Letöltések engedélyezése, amikor az alkalmazás háttérben van. Ha a hátt�
 
 ### Letöltött fájlok mentési helye
 
-Válaszd ki az alapértelmezett letöltési könyvtárat, vagy kérd az alkalmazást, hogy minden alkalommal kérdezzen rá.
+Válassza ki az alapértelmezett letöltési könyvtárat, vagy kérje az alkalmazást, hogy minden alkalommal kérdezzen rá.
 
 ### Szinkronizált offline mappák
 
-Kezeld a kiválasztott mappák offline szinkronizálását. Az offline szinkronizálás engedélyezéséhez koppints a mappa melletti hárompontos gombra, és válaszd az **Elérhető offline mód** lehetőséget. A felhőmappához hozzáadott új fájlok automatikusan letöltődnek az eszközödre. Az offline módokról bővebbet [itt](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) olvashatsz.
+Kezelje a kiválasztott mappák offline szinkronizálását. Az offline szinkronizálás engedélyezéséhez koppintson a mappa melletti hárompontos gombra, és válassza az **Offline mód engedélyezése** lehetőséget. A mappa tartalma letöltődik a **Helyi fájlok → Offline mappák** helyre, a felhőmappához hozzáadott új fájlok pedig automatikusan letöltődnek az eszközére. Ezen a képernyőn manuálisan elindíthatja az offline mappa szinkronizálását, megmutathatja az offline mappát a befoglaló mappájában, és letilthatja az offline módot a mappához. Az offline mód letiltása eltávolítja az összes helyi fájlmásolatot az eszközéről. Az offline módokról bővebbet [itt](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) olvashat.
 
-### Időköz
+### Offline mappák szinkronizálási időköze
 
-Válaszd ki, milyen gyakran szinkronizálódjanak az offline mappák. Az **Azonnal** az alkalmazás megnyitásakor minden alkalommal szinkronizálást vált ki.
+Válassza ki, milyen gyakran szinkronizálódjanak az offline mappák. Az **Azonnal** az alkalmazás megnyitásakor minden alkalommal szinkronizálást vált ki.
 
-### Teljes fájlnevek megjelenítése
+### Az összes fájlnévkiterjesztés megjelenítése
 
 Teljes fájlnevek megjelenítése, beleértve a kiterjesztéseket, a fájlkezelőben.
 
 ### Online fájlok szerkesztése
 
-Tiltsd le az online fájlszerkesztést, hogy csak olvasható módra váltson a csatlakoztatott felhőszolgáltatásokhoz, és megakadályozd a véletlen törléseket. Ez a művelet eltávolítja a fájlszerkesztési műveleteket a felhasználói felületről.
+Tiltsa le az online fájlszerkesztést, hogy csak olvasható módra váltson a csatlakoztatott felhőszolgáltatásokhoz, és megakadályozza a véletlen törléseket. Ez a művelet eltávolítja a fájlszerkesztési műveleteket a felhasználói felületről.
 
-### Fájlok másolása megnyitáskor
+### Külső fájlok megnyitásakor ebben az alkalmazásban
 
-Add meg, hogyan kezeli az alkalmazás a más alkalmazásokból importált fájlokat.
+Adja meg, hogyan kezeli az alkalmazás a más alkalmazásokból importált fájlokat.
 
-### Fájlok bélyegképei
+### Bélyegképek tárolása
 
-Kezeld és töröld a generált fájlbélyegképeket a tárhely felszabadítása érdekében.
+Kezelje és törölje a generált fájlbélyegképeket a tárhely felszabadítása érdekében.
 
-### Ideiglenes fájlok törlése
+### Ideiglenes fájlok
 
-Töröld az alkalmazás gyorsítótár mappáját a tárhely visszanyeréséhez.
+Koppintson az **Összes törlése** gombra az alkalmazás gyorsítótár mappájának törléséhez a tárhely visszanyeréséhez.
 
 ## Audio jelzőszerkesztő
 
-Konfiguráld a beépített audio jelzőszerkesztőt.
+Konfigurálja a beépített audio jelzőszerkesztőt.
 
 ### Albumborító méretezés
 
-Válaszd ki az albumborító mentésekor az audio jelzőkbe használt méretezési módszert.
+Válassza ki az albumborító mentésekor az audio jelzőkbe használt méretezési módszert.
 
 ### Online fájlok frissítése
 
-Ha engedélyezve van, az alkalmazás automatikusan frissíti a fájl metaadatait a felhőszerveren, miután befejezted a szerkesztést.
+Ha engedélyezve van, az alkalmazás automatikusan frissíti a fájl metaadatait a felhőszerveren, miután befejezte a szerkesztést.
 
-### Fájl törlése online szerkesztés után
+### Online fájlok szerkesztése
 
-Válaszd ki, hogy az alkalmazás törölje-e a letöltött másolatot, miután befejezi egy online fájl szerkesztését egy felhőszerveren.
+Válassza ki, hogy az alkalmazás törölje-e a letöltött másolatot, miután befejezi egy online fájl szerkesztését egy felhőszerveren.
 
-### Főképernyő gombok
+### Gombok a főképernyőn
 
-Válaszd ki, mely gombok láthatók az audio jelzőszerkesztő főképernyőjén.
+Válassza ki, mely gombok láthatók az audio jelzőszerkesztő főképernyőjén.
 
 ## Widgetek
 
-Engedélyezd a widgeteket, hogy az alkalmazás frissítse a widget adatokat lejátszás közben. A widget frissítések további energiát igényelnek, ezért csak akkor engedélyezd, ha valóban widgeteket használsz a Kezdőképernyőn vagy Lezárási képernyőn.
+Engedélyezze a widgeteket, hogy az alkalmazás frissítse a widget adatokat lejátszás közben. A widget frissítések további energiát igényelnek, ezért csak akkor engedélyezze, ha valóban widgeteket használ a Kezdőképernyőn vagy Lezárási képernyőn.
 
-Az Evermusic widgetekről bővebbet a [Navigáció útmutatóban](/docs/guide/evermusic/evermusic-guide-navigation/) olvashatsz.
+Az Evermusic widgetekről bővebbet a [Navigáció útmutatóban](/docs/guide/evermusic/evermusic-guide-navigation/) olvashat.
 
 ## CarPlay
 
-Változtasd meg a CarPlay beállításokat itt. Ez a menü a CarPlay felületen belül is elérhető, hogy menet közben is beállíthasd az élményt.
+Itt változtathatja meg a CarPlay beállításokat. Ez a menü a CarPlay felületen belül is elérhető, hogy menet közben is beállíthassa az élményt.
 
 ### Rendezés
 
-Konfiguráld az összes CarPlay képernyő rendezési lehetőségeit.
+Konfigurálja az összes CarPlay képernyő rendezési lehetőségeit.
 
-### Tartalom betöltési korlát
+### Elemek száma oldalanként
 
-Válaszd ki, hogy az alkalmazás használ-e lapozást a CarPlay képernyőn. A lapozás reagóképessé tartja a menüket korlátozott memóriájú eszközökön és nagy könyvtárak esetén.
-
-### Menüikonok gradiens színe
-
-Válaszd ki a CarPlay kezdőképernyő színsémáját.
-
-### Képek megjelenítése
-
-Tiltsd le a képeket a CarPlay képernyőn a betöltési sebesség optimalizálása és memóriahasználat csökkentése érdekében nagy könyvtárak esetén.
-
-### Lejátszás szüneteltetése csatlakozáskor
-
-Engedélyezd ezt, hogy elkerüld a hirtelen hangos audio megjelenését, amikor csatlakoztatod az eszközödet a CarPlay-hez.
-
-## Wi-Fi Drive
-
-Aktiváld a Wi-Fi Drive-ot fájlok átviteléhez számítógépről az eszközödre asztali böngésző segítségével. A Wi-Fi Drive használatának részletes utasításai [itt](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) érhetők el.
-
-## Személyre szabás
-
-Testre szabhatod a felhasználói felületet az ízlésednek megfelelően.
-
-### Alkalmazásikon
-
-Válassz alternatív alkalmazásikonr a Kezdőképernyőhöz.
+Válassza ki, hogy az alkalmazás használ-e lapozást a CarPlay képernyőn. A lapozás reagóképessé tartja a menüket korlátozott memóriájú eszközökön és nagy könyvtárak esetén.
 
 ### Színséma
 
-Válaszd ki a felhasználói felület témáját, és engedélyezd a sötét módot. Ha az **Alapértelmezett** van kiválasztva, az alkalmazás követi az eszköz szintű megjelenési beállításokat.
+Válassza ki a CarPlay kezdőképernyő színsémáját.
+
+### Képek megjelenítése
+
+Tiltsa le a képeket a CarPlay képernyőn a betöltési sebesség optimalizálása és memóriahasználat csökkentése érdekében nagy könyvtárak esetén.
+
+### Folytatás eszköz csatlakoztatásakor
+
+Ez az opció most a **Hanglejátszó → Általános** menüben található. Alapértelmezés szerint ki van kapcsolva: ha a lejátszás azért állt le, mert a CarPlay, a fejhallgató vagy egy másik audioeszköz lecsatlakozott, nem indul újra automatikusan, amikor az eszköz csatlakozik, így elkerülhető a hirtelen hangos hang. Kapcsolja be, ha szeretné, hogy a lejátszás automatikusan folytatódjon.
+
+## Wi-Fi Drive
+
+Aktiválja a Wi-Fi Drive-ot fájlok átviteléhez számítógépről az eszközére asztali böngésző segítségével. A Wi-Fi Drive használatának részletes utasításai [itt](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) érhetők el.
+
+## Személyre szabás
+
+Testre szabhatja a felhasználói felületet ízlésének megfelelően.
+
+### Alkalmazásikon
+
+Válasszon alternatív alkalmazásikont a Kezdőképernyőhöz.
+
+### Színséma
+
+Válassza ki a felhasználói felület témáját, és engedélyezze a sötét módot. Ha az **Alapértelmezett** van kiválasztva, az alkalmazás követi az eszköz szintű megjelenési beállításokat.
 
 ### Háttérstílus
 
-Módosítsd az alkalmazás háttérstílusát. Jelenleg az egyetlen lehetőség az **Elmosott albumborító**, amely az éppen lejátszott szám albumképét használja elmosott alkalmazás hátterként.
+Módosítsa az alkalmazás háttérstílusát. Jelenleg az egyetlen lehetőség az **Elmosott albumborító**, amely az éppen lejátszott szám albumképét használja elmosott alkalmazás hátterként.
 
 ### Elemek megjelenése a listában
 
-Finomhangold, hogyan jelenjenek meg az elemek a listákban. Hasznos kis képernyőkön — engedheted, hogy az alkalmazás automatikusan igazítsa a sor magasságát a tartalom alapján, vagy kisebb ikonokat jelenítsen meg a lista cellákban, hogy több helye legyen a szövegnek.
+Finomhangolja, hogyan jelenjenek meg az elemek a listákban. Hasznos kis képernyőkön — engedheti, hogy az alkalmazás automatikusan igazítsa a sor magasságát a tartalom alapján, vagy kisebb ikonokat jelenítsen meg a lista cellákban, hogy több helye legyen a szövegnek.
 
-### Tartalom betöltési korlát
+### Elemek száma oldalanként
 
-Alapértelmezés szerint az alkalmazás lapozást használ a tartalom betöltésének felgyorsításához. Letilthatod a lapozást, hogy mindent egyszerre tölts be.
+Alapértelmezés szerint az alkalmazás lapozást használ a tartalom betöltésének felgyorsításához. Letilthatja a lapozást, hogy mindent egyszerre töltsön be.
 
 ### Helyi fájlok képernyőstílusa
 
-Módosítsd a **Helyi fájlok** szakasz megjelenítési stílusát.
+Módosítsa a **Helyi fájlok** szakasz megjelenítési stílusát.
 
-### Zenei könyvtár képernyőstílusa
+### Könyvtár képernyőstílusa
 
-Testre szabhatod a **Zenei könyvtár** képernyő megjelenését.
+Testre szabhatja a **Könyvtár** képernyő megjelenését a **Könyvtár → Személyre szabás** menüben.
 
 ### Hanglejátszó képernyőstílusa
 
-Konfiguráld a **Hanglejátszó** képernyő megjelenését.
+Konfigurálja a **Hanglejátszó** képernyő megjelenését a **Hanglejátszó → Személyre szabás** menüben.
 
 ### Kontextus menü stílusa
 
-Válaszd ki a kontextus menü stílusát, amely megjelenik, amikor a További műveletek gombra koppintasz.
+Válassza ki a kontextus menü stílusát, amely megjelenik, amikor a További műveletek gombra koppint.
 
 ## Ablak
 
-Elérhető Macon és Catalyst-on. Konfiguráld az ablakhoz kapcsolódó beállításokat, például az alapértelmezett méretet és az indításkor való viselkedést.
+Konfigurálja az ablakhoz kapcsolódó beállításokat. iPaden és Macen az **Új ablak** egy további alkalmazásablakot nyit meg, így több nézetben dolgozhat egymás mellett. iPhone-on és iPaden ez a képernyő tartalmazza a **Képernyőzár megakadályozása** opciót is (lásd alább).
 
-## Képernyő
+## Képernyőzár megakadályozása
 
-Válaszd ki, hogy a képernyő aktív maradjon-e, miközben az alkalmazást használod. Hasznos nagy könyvtárak vizsgálatakor vagy hosszú jelzőszerkesztési munkák során.
+iPhone-on és iPaden az **Ablak** alatt található. Válassza ki, hogy a képernyő aktív maradjon-e, miközben az alkalmazást használja. Hasznos nagy könyvtárak vizsgálatakor vagy hosszú jelzőszerkesztési munkák során.
 
 ## Akadálymentesség
 
-Aktiváld a **Szöveges módot** az összes kép elrejtéséhez a felhasználói felületen. A szöveges mód automatikusan engedélyezve van, amikor a VoiceOver aktív, és hasznos nagyon kis vagy csak szöveges beállításokhoz is.
+Aktiválja a **Szöveges módot** az összes kép elrejtéséhez a felhasználói felületen. A szöveges mód automatikusan engedélyezve van, amikor a VoiceOver aktív, és hasznos nagyon kis vagy csak szöveges beállításokhoz is.
 
 ## Nyelv
 
-Módosítsd az alkalmazás nyelvét és felülírd a rendszer alapértelmezését. Jelenleg az alkalmazás a következő lokalizációkat támogatja: Afrikaans, Akan, Albán, Amhara, Arab, Örmény, Asszámi, Ajmara, Azerbajdzsáni, Bambara, Bangla, Baszk, Belorusz, Bosnyák, Bolgár, Burmai, Katalán, Cebuano, Egyszerűsített kínai, Hagyományos kínai, Korzikai, Horvát, Cseh, Dán, Divehi, Dogri, Holland, Angol, Eszperantó, Észt, Ewe, Filippínó, Finn, Francia, Galíciai, Ganda, Grúz, Német, Görög, Guaraní, Gudzsaráti, Haiti kreol, Hausa, Hawaii, Héber, Hindi, Hmong, Magyar, Izlandi, Igbo, Iloko, Indonéz, Ír, Olasz, Japán, Jávai, Kannada, Kazak, Khmer, Kinyarwanda, Koreai, Krio, Kurd, Kurd szoráni, Kirgiz, Laoszi, Latin, Lett, Lingala, Litván, Luxemburgi, Macedón, Maithili, Malagasy, Maláj, Malajálam, Máltai, Maori, Marathi, Mizo, Mongol, Nepáli, Északi szotho, Norvég bokmal, Nyanja, Odia, Oromo, Pastho, Perzsa, Lengyel, Portugál, Pandzsábi, Román, Orosz, Szamoai, Szanszkrit, Skót gael, Szerb, Shona, Sindhi, Szingaléz, Szlovák, Szlovén, Szomáli, Dél-szotho, Spanyol, Szundanéz, Szuahéli, Svéd, Tádzsik, Tamil, Tatár, Telugu, Thai, Tsonga, Török, Türkmén, Ukrán, Urdu, Ujgur, Üzbég, Vietnami, Walesi, Xhosa, Jiddis, Joruba, Zulu.
+Módosítsa az alkalmazás nyelvét, és írja felül a rendszer alapértelmezését. Jelenleg az alkalmazás a következő lokalizációkat támogatja: Afrikaans, Akan, Albán, Amhara, Arab, Örmény, Asszámi, Ajmara, Azerbajdzsáni, Bambara, Bangla, Baszk, Belorusz, Bosnyák, Bolgár, Burmai, Katalán, Cebuano, Egyszerűsített kínai, Hagyományos kínai, Korzikai, Horvát, Cseh, Dán, Divehi, Dogri, Holland, Angol, Eszperantó, Észt, Ewe, Filippínó, Finn, Francia, Galíciai, Ganda, Grúz, Német, Görög, Guaraní, Gudzsaráti, Haiti kreol, Hausa, Hawaii, Héber, Hindi, Hmong, Magyar, Izlandi, Igbo, Iloko, Indonéz, Ír, Olasz, Japán, Jávai, Kannada, Kazak, Khmer, Kinyarwanda, Koreai, Krio, Kurd, Kurd szoráni, Kirgiz, Laoszi, Latin, Lett, Lingala, Litván, Luxemburgi, Macedón, Maithili, Malagasy, Maláj, Malajálam, Máltai, Maori, Marathi, Mizo, Mongol, Nepáli, Északi szotho, Norvég bokmal, Nyanja, Odia, Oromo, Pastho, Perzsa, Lengyel, Portugál, Pandzsábi, Román, Orosz, Szamoai, Szanszkrit, Skót gael, Szerb, Shona, Sindhi, Szingaléz, Szlovák, Szlovén, Szomáli, Dél-szotho, Spanyol, Szundanéz, Szuahéli, Svéd, Tádzsik, Tamil, Tatár, Telugu, Thai, Tsonga, Török, Türkmén, Ukrán, Urdu, Ujgur, Üzbég, Vietnami, Walesi, Xhosa, Jiddis, Joruba, Zulu.
 
 ## Biztonsági mentés és visszaállítás
 
-Biztonsági másolatot készíthetsz az összes alkalmazásadatodról, vagy átviheted azokat egy másik eszközre. Kiválaszthatod, mit vegyél bele:
+Biztonsági másolatot készíthet az összes alkalmazásadatáról, vagy átviheti azokat egy másik eszközre. Kiválaszthatja, mit tartalmazzon:
 
 - **Adatbázis** — az összes zenei könyvtárszám és lejátszólista. Az offline számok nem szerepelnek benne, hogy a biztonsági mentés mérete kezelhető maradjon.
 - **Albumborítók** — az összes gyorsítótárazott albumborító.
 - **Beállítások** — az összes alkalmazásbeállítás.
 
-Koppints az **Alkalmazásadatok biztonsági mentése** gombra a biztonsági mentés megkezdéséhez. Az alkalmazásadatok egyetlen fájlba kerülnek, amelyet később felhasználhatsz az alkalmazás állapotának visszaállításához egy új eszközön vagy az alkalmazás újratelepítése után.
+Koppintson az **Alkalmazásadatok biztonsági mentése** gombra a biztonsági mentés megkezdéséhez. Az alkalmazásadatok egyetlen fájlba kerülnek, amelyet később felhasználhat az alkalmazás állapotának visszaállításához egy új eszközön vagy az alkalmazás újratelepítése után.
 
-Az alkalmazásadatok visszaállításához egy új eszközön vidd át a biztonsági mentési fájlt az új eszközre egy csatlakoztatott felhőszolgáltatáson vagy iCloudon keresztül, és nyisd meg az új eszközön.
+Az alkalmazásadatok visszaállításához egy új eszközön vigye át a biztonsági mentési fájlt az új eszközre egy csatlakoztatott felhőszolgáltatáson vagy iCloudon keresztül, és nyissa meg az új eszközön.
 
-Részletes lépésenkénti útmutató itt: [Hogyan vihesd át a zenei könyvtáradat az eszközök között az Evermusicban: Lépésenkénti útmutató](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
+Részletes lépésenkénti útmutató itt: [Hogyan viheti át zenei könyvtárát az eszközök között az Evermusicban: Lépésenkénti útmutató](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Súgó
+## Felhasználói kézikönyv
 
-Nyisd meg az alkalmazás útmutatóját az alkalmazás hatékony használatával kapcsolatos segítségért és útmutatásért.
+Nyissa meg az alkalmazás útmutatóját az alkalmazás hatékony használatával kapcsolatos segítségért és útmutatásért.
 
 ## Gyakran Ismételt Kérdések
 
-A GYIK szekcióban válaszokat találsz a leggyakoribb kérdésekre.
+A GYIK szekcióban válaszokat talál a leggyakoribb kérdésekre.
 
 ## Visszajelzés küldése
 
-Van visszajelzésed, vagy segítségre van szükséged? Küldd el a visszajelzésed a támogatási csapatunknak közvetlenül az alkalmazásból.
+Van visszajelzése, vagy segítségre van szüksége? Küldje el visszajelzését a támogatási csapatunknak közvetlenül az alkalmazásból.
 
 ## Alkalmazás megosztása
 
-Oszd meg az alkalmazást a barátaiddal, hogy segíts terjeszteni.
+Ossza meg az alkalmazást barátaival, hogy segítsen terjeszteni.
 
-## További alkalmazások felfedezése
+## További alkalmazások beszerzése
 
-Fedezz fel más alkalmazásokat az Everappztól.
+Fedezzen fel más alkalmazásokat az Everappztól.
 
 ## Felhasználási feltételek
 
-Az alkalmazás használatára vonatkozó feltételeket és kikötéseket ismerteti. Kérjük, olvasd el az alkalmazás használata előtt.
+Az alkalmazás használatára vonatkozó feltételeket és kikötéseket ismerteti. Kérjük, olvassa el az alkalmazás használata előtt.
 
 ## Adatvédelmi irányelvek
 
-Látogasd meg az adatvédelmi irányelvek oldalát, hogy megértsd az adatkezelési gyakorlatainkat. Kérjük, olvasd el az alkalmazás használata előtt.
+Látogasson el az adatvédelmi irányelvek oldalára, hogy megértse az adatkezelési gyakorlatainkat. Kérjük, olvassa el az alkalmazás használata előtt.
 
 ## Analitika és adatgyűjtés
 
-Ellenőrizd, hogy mely szolgáltatások vannak engedélyezve az analitika és adatgyűjtés céljából, és deaktiváld azokat, amelyeket nem szeretnél.
+Ellenőrizze, hogy mely szolgáltatások vannak engedélyezve az analitika és adatgyűjtés céljából, és deaktiválja azokat, amelyeket nem szeretne.
 
-Az **Evermusic Free (kék ikon)** esetén az analitika és diagnosztika alapértelmezés szerint engedélyezve van, hogy segítsen nekünk az alkalmazás fejlesztésében — bármikor kikapcsolhatod itt. Az **Evermusic Pro (piros ikon) egyáltalán nem tartalmaz analitikát vagy diagnosztikát** — a szakasz üres (vagy rejtett), mert semmi sem kerül gyűjtésre, és nincs opt-in lehetőség.
+Az **Evermusic Free (kék ikon)** esetén az analitika és diagnosztika alapértelmezés szerint engedélyezve van, hogy segítsen nekünk az alkalmazás fejlesztésében — bármikor kikapcsolhatja itt. Az **Evermusic Pro (piros ikon) egyáltalán nem tartalmaz analitikát vagy diagnosztikát** — a szakasz üres (vagy rejtett), mert semmi sem kerül gyűjtésre, és nincs opt-in lehetőség.
 
 ## Jogi nyilatkozatok
 

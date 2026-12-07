@@ -137,7 +137,7 @@ Puoi modificare i metadati direttamente dalle cartelle senza importare i file.
 #### iOS
 
 - Vai su **File locali > File su questo dispositivo**
-- Tocca **Collega una cartella**
+- Tocca **Connettere una cartella**
 - Nel selettore file, scegli la **cartella Spotify** e tocca **Apri**
 - Una volta aggiunta, tocca la cartella per visualizzare il suo contenuto
 
@@ -150,7 +150,7 @@ Puoi modificare i metadati direttamente dalle cartelle senza importare i file.
 {{< /cards >}}
 
 - Tocca **Tutte le cartelle del dispositivo**
-- Tocca **Collega una cartella**
+- Tocca **Connettere una cartella**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Collega cartella tramite il selettore file" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -186,11 +186,11 @@ Evertag supporta due modalità di modifica:
 
 - **Modalità batch**
   - Seleziona e modifica più file contemporaneamente
-  - Tocca **Modifica più file simultaneamente** nella parte inferiore dello schermo
+  - Tocca **Modificare file simultaneamente** nella parte inferiore dello schermo
 
 ## Modalità file singolo: tag estesi
 
-Per rivelare **oltre 120 tag aggiuntivi**, scorri fino in fondo alla schermata dell'editor dei tag e tocca **Mostra tag estesi**.
+Per rivelare **oltre 120 tag aggiuntivi**, scorri fino in fondo alla schermata dell'editor dei tag e tocca **Mostrare tag estesi**.
 
 I tag includono:
 - Tag MusicBrainz
@@ -204,12 +204,12 @@ I tag includono:
 Puoi avviare la modalità batch da:
 
 1. **Gestore file**
-   - Tocca **Altre azioni (•••)** > **Seleziona file** > **Modifica tag audio**
+   - Tocca **Altre azioni (•••)** > **Seleziona file** > **Modificare i tag audio**
 
 2. **Editor dei tag**
-   - Tocca un file > scorri verso il basso > tocca **Modifica file simultaneamente**
+   - Tocca un file > scorri verso il basso > tocca **Modificare file simultaneamente**
 
-Una volta completate le modifiche, tocca **Salva**.
+Una volta completate le modifiche, tocca **Salvare**.
 
 ## Modifica la copertina dell'album
 
@@ -233,7 +233,7 @@ Per sostituire o aggiungere una nuova copertina:
 {{< ls-card title="" subtitle="Anteprima della copertina dell'album modificata" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-edited-album-cover.webp" >}}
 {{< /cards >}}
 
-4. Tocca **Salva** per applicare le modifiche
+4. Tocca **Salvare** per applicare le modifiche
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Salva i tag audio aggiornati" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-save-tags.webp" >}}

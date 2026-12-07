@@ -181,7 +181,7 @@ Toca cualquier archivo de audio para comenzar a transmitir instantáneamente.
 {{< ls-card title="" subtitle="Archivo MP3 reproduciéndose en Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-Regresa a la sección **Conexiones**. El servidor DLNA añadido aparecerá aquí ahora. Toca su icono para reconectarte en cualquier momento. También puedes conectar otros servicios en la nube desde esta pantalla usando los mismos pasos.
+Vuelve a la sección **Conexiones**. El servidor DLNA añadido aparecerá aquí ahora. Toca su icono para reconectarte en cualquier momento. También puedes conectar otros servicios en la nube desde esta pantalla usando los mismos pasos.
 
 También puedes activar el **scrobbling de Last.fm** aquí. Las estadísticas de reproducción se guardarán en tu cuenta de Last.fm, proporcionando recomendaciones musicales personalizadas más adelante.
 
@@ -193,7 +193,7 @@ También puedes activar el **scrobbling de Last.fm** aquí. Las estadísticas de
 
 Tanto **Evermusic** como **Flacbox** te permiten añadir música a tu biblioteca y organizarla por **etiquetas de metadatos** como artistas, álbumes, géneros y compositores.
 
-Para empezar, abre la sección **Biblioteca musical**. Desplázate hacia abajo hasta **Herramientas y preferencias** y toca **Añadir música**.
+Para empezar, abre la sección **Biblioteca**. Toca el botón **Más acciones** en la esquina superior derecha y elige **Añadir archivos**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Biblioteca musical de Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

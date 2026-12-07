@@ -122,7 +122,7 @@ DLNA předá soubor TV tak, jak je, a TV ho musí umět dekódovat. Pokud se kli
 
 - Během streamování mějte Everdisk otevřený. Pokud telefon na dlouho zamknete, iOS může aplikaci pozastavit a přehrávání se zastaví.
 - Při dlouhých filmových seancích připojte telefon k napájení.
-- Pro nejrychlejší streamování ponechte v Nastavení **Formát** a **Kvalitu** na **Original** a snižujte je jen tehdy, když má konkrétní TV se souborem potíže.
+- Pro nejrychlejší streamování ponechte v Nastavení **Formát** a **Kvalitu** na **Originál** a snižujte je jen tehdy, když má konkrétní TV se souborem potíže.
 - DLNA slouží jen ke streamování. Nikdo na straně TV nemůže vaše soubory měnit ani mazat. Pro obousměrný přenos souborů použijte místo toho server [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) nebo [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/).
 
 ## Často kladené otázky

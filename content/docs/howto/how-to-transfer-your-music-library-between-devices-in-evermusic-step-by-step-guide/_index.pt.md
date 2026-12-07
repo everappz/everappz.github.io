@@ -1,165 +1,165 @@
 ---
-title: "Como transferir sua biblioteca de músicas entre dispositivos no Evermusic: guia passo a passo"
-description: "Transfira facilmente sua biblioteca de músicas do Evermusic, listas de reprodução, capas de álbuns e configurações de um iPhone, iPad ou Mac para outro usando Wi-Fi Drive e ferramentas de backup."
+title: "Como transferir a sua biblioteca de música entre dispositivos no Evermusic: guia passo a passo"
+description: "Transfira facilmente a sua biblioteca de música do Evermusic, listas de reprodução, capas de álbuns e definições de um iPhone, iPad ou Mac para outro com o Wi-Fi Drive e as ferramentas de cópia de segurança."
 date: 2024-12-29
-tags: ["bibliotecademusicas", "transferencia", "wifi", "backup", "webdav", "restauracao"]
-keywords: ["transferir biblioteca de músicas Evermusic", "backup e restauração de listas de reprodução Evermusic", "Evermusic WiFi Drive", "sincronizar Evermusic entre dispositivos", "mover banco de dados Evermusic", "transferência de arquivos Evermusic", "restaurar configurações do player de áudio", "transferência de música WebDAV iOS"]
+tags: ["bibliotecademusica", "transferencia", "wifi", "backup", "webdav", "restauro"]
+keywords: ["transferir biblioteca de música Evermusic", "cópia de segurança e restauro de listas de reprodução Evermusic", "Evermusic WiFi Drive", "sincronizar Evermusic entre dispositivos", "mover base de dados Evermusic", "transferência de ficheiros Evermusic", "restaurar definições do leitor de áudio", "transferência de música WebDAV iOS"]
 readingTime: 3
 ---
 
 {{< ls-author-byline >}}
 
 
-**Resumo:** Para transferir sua biblioteca do Evermusic para um novo dispositivo, crie um backup no dispositivo de origem, inicie o Wi-Fi Drive, conecte o segundo dispositivo pela mesma rede, baixe o backup e os arquivos de música e restaure a partir do backup. Todo o processo leva cerca de 10 minutos, dependendo do tamanho da biblioteca.
+**Resumo:** Para transferir a sua biblioteca do Evermusic para um novo dispositivo, crie uma cópia de segurança no dispositivo de origem, inicie o Wi-Fi Drive, ligue o segundo dispositivo através da mesma rede, transfira a cópia de segurança e os ficheiros de música e restaure a partir da cópia de segurança. Todo o processo demora cerca de 10 minutos, consoante o tamanho da biblioteca.
 
-Neste guia, vamos orientá-lo na transferência de toda a sua biblioteca de músicas — incluindo banco de dados, capas de álbuns e configurações — de um dispositivo (iPhone ou Mac) para outro. Embora a sincronização automática da biblioteca de músicas e listas de reprodução seja um recurso planejado para o futuro, este processo atualmente precisa ser feito manualmente.
+Neste guia, vamos orientá-lo na transferência de toda a sua biblioteca de música — incluindo a base de dados, as capas de álbuns e as definições — de um dispositivo (iPhone ou Mac) para outro. Embora a sincronização automática da biblioteca de música e das listas de reprodução seja uma funcionalidade planeada para o futuro, atualmente este processo tem de ser feito manualmente.
 
-## Passo 1: Crie um backup no primeiro dispositivo
+## Passo 1: Crie uma cópia de segurança no primeiro dispositivo
 
-1. **Abra o aplicativo no seu primeiro dispositivo** (aquele com sua biblioteca de músicas, listas de reprodução e serviços em nuvem conectados).
-2. **Navegue até Configurações** e selecione a opção **Backup e Restauração**.
+1. **Abra a aplicação no seu primeiro dispositivo** (aquele com a sua biblioteca de música, listas de reprodução e serviços na nuvem ligados).
+2. **Navegue até Definições** e selecione a opção **Cópia de segurança e restauro**.
 
 ![Backup and Restore](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. Na tela de **Backup e Restauração**, escolha os itens para incluir no arquivo de backup:
-   - **Banco de dados** (inclui sua biblioteca de músicas e listas de reprodução)
+3. No ecrã **Cópia de segurança e restauro**, escolha os itens a incluir no ficheiro de cópia de segurança:
+   - **Base de dados** (inclui a sua biblioteca de música e listas de reprodução)
    - **Capas de álbuns**
-   - **Configurações**
+   - **Definições**
 
-Essas opções estão ativadas por padrão.
+Estas opções estão ativadas por predefinição.
 
 ![Backup Options](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_160d11e81b104384a5fef09ae196c260~mv2.png)
 
-4. Toque em **Fazer backup dos dados do aplicativo** para iniciar o processo.
+4. Toque em **Fazer cópia de segurança dos dados da aplicação** para iniciar o processo.
 
 ![Backup Application Data](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_5bab30ce6d7b4fcf8b67ad6bd18b5f21~mv2.png)
 
-5. Quando o backup estiver concluído, um alerta informativo aparecerá.
+5. Quando a cópia de segurança estiver concluída, aparecerá um alerta informativo.
 
 ![Backup Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_cc751d3e710941479102d286d0504a80~mv2.png)
 
-Toque em **Mostrar arquivo** para revelar o arquivo de backup no diretório **Documentos**. Os arquivos de backup geralmente são salvos na pasta **Backup**.
+Toque em **Mostrar ficheiro** para revelar o ficheiro de cópia de segurança no diretório **Documentos**. Os ficheiros de cópia de segurança são normalmente guardados na pasta **Backup**.
 
 ![Show Backup File](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_d857f23f0ad94ae8851f93baed15aeb1~mv2.png)
 
 ## Passo 2: Inicie o servidor Wi-Fi Drive
 
-1. Vá para a seção **Conexões** no aplicativo.
-2. Role para baixo até **Conectar usando Wi-Fi** e toque nele.
+1. Vá à secção **Ligações** na aplicação.
+2. Desloque-se para baixo até **Ligar através de Wi-Fi** e toque nessa opção.
 
 ![Connect Using Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
-3. Na próxima tela, toque em **Iniciar Wi-Fi Drive**.
+3. No ecrã seguinte, toque em **Iniciar Wi-Fi Drive**.
 
-- Opcionalmente, você pode definir um login e senha para segurança, mas isso é desnecessário para redes domésticas.
+- Opcionalmente, pode definir um nome de utilizador e uma palavra-passe por segurança, mas isso é desnecessário em redes domésticas.
 
-4. Uma vez iniciado, você verá os endereços de servidor disponíveis. Isso pode ser usado para navegadores de desktop ou aplicativos WebDAV, mas neste guia, prosseguiremos diretamente para os próximos passos.
+4. Depois de iniciado, verá os endereços de servidor disponíveis. Estes podem ser utilizados em navegadores de computador ou aplicações WebDAV, mas neste guia avançaremos diretamente para os passos seguintes.
 
 ![Wi-Fi Drive Started](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_11ed60c4073640cc9aafda20cec8431c~mv2.png)
 
-## Passo 3: Conecte seu segundo dispositivo ao primeiro
+## Passo 3: Ligue o seu segundo dispositivo ao primeiro
 
-1. Abra o aplicativo no segundo dispositivo (para onde você deseja transferir a biblioteca).
-2. Certifique-se de que ambos os dispositivos estejam conectados à mesma rede Wi-Fi.
-3. No segundo dispositivo, abra a aba **Conexões** e selecione **Dispositivos disponíveis**.
+1. Abra a aplicação no segundo dispositivo (para onde pretende transferir a biblioteca).
+2. Certifique-se de que ambos os dispositivos estão ligados à mesma rede Wi-Fi.
+3. No segundo dispositivo, abra o separador **Ligações** e selecione **Dispositivos disponíveis**.
 
 ![Available Devices](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_4d9abdd7dd80409caabfeca89535754d~mv2.png)
 
-4. Você deve ver uma conexão WebDAV chamada **Evermusic** (o servidor que iniciamos no primeiro dispositivo). Toque nela para conectar.
+4. Deverá ver uma ligação WebDAV chamada **Evermusic** (o servidor que iniciámos no primeiro dispositivo). Toque nela para ligar.
 
-5. Uma vez conectado, você verá todas as pastas do primeiro dispositivo.
+5. Depois de ligado, verá todas as pastas do primeiro dispositivo.
 
 ![Connected to First Device](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_3075c7ee8dfb41f6a2496f8be0673d37~mv2.png)
 
-## Passo 4: Prepare-se para a transferência de arquivos
+## Passo 4: Prepare a transferência de ficheiros
 
-1. No segundo dispositivo, vá para **Configurações > Gerenciador de arquivos** e ative **Salvar arquivos baixados em - Perguntar sempre**.
+1. No segundo dispositivo, vá a **Definições > Gestor de ficheiros** e ative **Guardar ficheiros transferidos em - Perguntar sempre**.
 
-- Isso garante que você possa selecionar a pasta de destino para cada download.
+- Isto garante que pode selecionar a pasta de destino para cada transferência.
 
-2. Retorne à aba **Conexões** e navegue até o servidor WebDAV conectado.
+2. Regresse ao separador **Ligações** e navegue até ao servidor WebDAV ligado.
 
 ![Prepare for File Transfers](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_fb325a9cc68d419389ee76cd19b821d5~mv2.png)
 
-## Passo 5: Transfira o backup e os arquivos de música
+## Passo 5: Transfira a cópia de segurança e os ficheiros de música
 
-1. Abra a pasta **Backup** no servidor WebDAV conectado.
+1. Abra a pasta **Backup** no servidor WebDAV ligado.
 
 ![Backup Folder](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Toque no botão **Mais ações** (três pontos) próximo ao arquivo de backup e selecione **Baixar**.
+2. Toque no botão **Mais ações** (três pontos) junto ao ficheiro de cópia de segurança e selecione **Transferir**.
 
-3. Crie uma pasta **Backup** no segundo dispositivo para armazenar os arquivos baixados. Confirme sua seleção tocando em **Concluído**.
+3. Crie uma pasta **Backup** no segundo dispositivo para armazenar os ficheiros transferidos. Toque em **Concluído** para confirmar a sua seleção.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
-4. Transfira quaisquer arquivos de música adicionais:
-   - Verifique a pasta **Baixar** ou outras pastas relevantes no servidor WebDAV.
+4. Transfira quaisquer ficheiros de música adicionais:
+   - Verifique a pasta **Transferências** ou outras pastas relevantes no servidor WebDAV.
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Use a opção **Selecionar** para escolher arquivos e toque em **Mais ações > Baixar**. Salve-os na pasta correspondente no segundo dispositivo para manter a mesma estrutura de diretórios.
+- Utilize a opção **Selecionar** para escolher ficheiros e toque em **Mais ações > Transferir**. Guarde-os na pasta correspondente no segundo dispositivo para manter a mesma estrutura de diretórios.
 
-O objetivo é transferir todos os arquivos do primeiro dispositivo para o dispositivo atual, garantindo que a estrutura de pastas permaneça idêntica. Dessa forma, os links na sua biblioteca de músicas e listas de reprodução permanecem intactos. Observe que arquivos locais armazenados fora do diretório Documentos do aplicativo no primeiro dispositivo devem ser transferidos separadamente. Como o aplicativo não pode acessar esses arquivos no modo Wi-Fi Drive, você precisará usar o aplicativo Arquivos do Sistema para a transferência.
+O objetivo é transferir todos os ficheiros do primeiro dispositivo para o dispositivo atual, garantindo que a estrutura de pastas permanece idêntica. Desta forma, as ligações na sua biblioteca de música e nas listas de reprodução mantêm-se intactas. Tenha em atenção que os ficheiros locais armazenados fora do diretório Documentos da aplicação no primeiro dispositivo têm de ser transferidos separadamente. Como a aplicação não consegue aceder a esses ficheiros no modo Wi-Fi Drive, terá de utilizar a aplicação Ficheiros do sistema para a transferência.
 
 ![Transfer Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_352edb4aeb584d53b8646d7bf779de02~mv2.png)
 
-## Passo 6: Monitore o progresso da transferência
+## Passo 6: Acompanhe o progresso da transferência
 
-1. No segundo dispositivo, vá para a seção **Arquivos locais** (ou a aba **Baixar** no iPad/Mac).
+1. No segundo dispositivo, vá à secção **Ficheiros locais** (ou ao separador **Transferências** no iPad/Mac).
 
-2. Toque no botão **Atividade de transferência** no canto superior esquerdo para monitorar a fila de transferência.
+2. Toque no botão **Transferências de ficheiros** no canto superior esquerdo para acompanhar a fila de transferência.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
-## Passo 7: Restaure os dados do backup
+## Passo 7: Restaure os dados da cópia de segurança
 
-1. Quando o arquivo de backup e todos os arquivos de áudio necessários forem baixados para o segundo dispositivo, abra a pasta **Backup**.
+1. Quando o ficheiro de cópia de segurança e todos os ficheiros de áudio necessários tiverem sido transferidos para o segundo dispositivo, abra a pasta **Backup**.
 
-2. Toque no arquivo de backup e uma mensagem de confirmação aparecerá.
+2. Toque no ficheiro de cópia de segurança e aparecerá uma mensagem de confirmação.
 
 ![Restore Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_480c20fc3d664307b135881d04444fb5~mv2.png)
 
-- **Nota:** A restauração substituirá todos os dados atuais da biblioteca de músicas, listas de reprodução, configurações e capas de álbuns pelos dados do backup.
+- **Nota:** O restauro substituirá todos os dados atuais da biblioteca de música, listas de reprodução, definições e capas de álbuns pelos dados da cópia de segurança.
 
 3. Toque em **Restaurar** para iniciar o processo.
 
 ![Restore Process](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_469647cffde34ae7a448f7928d1436a9~mv2.png)
 
-4. Após a restauração ser concluída, um alerta confirmará o sucesso.
+4. Depois de concluído o restauro, um alerta confirmará o sucesso.
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Verifique as seções **Listas de reprodução** ou **Biblioteca de músicas** para confirmar a restauração.
+Verifique as secções **Listas de reprodução** ou **Biblioteca** para confirmar o restauro.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
-## Passo 8: Reindexe a biblioteca de músicas
+## Passo 8: Volte a indexar a biblioteca de música
 
-1. Para melhores resultados, reindexe sua biblioteca para garantir que todos os arquivos foram detectados com sucesso.
+1. Para obter os melhores resultados, volte a indexar a sua biblioteca para garantir que todos os ficheiros foram detetados com sucesso.
 
-2. Vá para **Configurações > Biblioteca de músicas > Sincronização de música offline** e selecione **Iniciar varredura de pastas locais**.
+2. Vá a **Definições > Biblioteca > Análise do armazenamento local** e selecione **Iniciar análise**.
 
-Seguindo estes passos, você transferirá com sucesso sua biblioteca de músicas, listas de reprodução e configurações para outro dispositivo. Se encontrar algum problema, não hesite em entrar em contato com o suporte.
+Seguindo estes passos, transferirá com sucesso a sua biblioteca de música, listas de reprodução e definições para outro dispositivo. Se encontrar algum problema, não hesite em contactar o suporte.
 
 ## Perguntas frequentes
 
-{{% ls-details title="Posso transferir minha biblioteca do Evermusic sem Wi-Fi?" closed="true" %}}
-O Wi-Fi Drive requer que ambos os dispositivos estejam na mesma rede Wi-Fi. Atualmente não há opção de transferência por Bluetooth ou celular. Como alternativa, você pode usar o AirDrop ou o aplicativo Arquivos para mover manualmente o arquivo de backup e as pastas de música entre dispositivos.
+{{% ls-details title="Posso transferir a minha biblioteca do Evermusic sem Wi-Fi?" closed="true" %}}
+O Wi-Fi Drive requer que ambos os dispositivos estejam na mesma rede Wi-Fi. Atualmente não existe opção de transferência por Bluetooth ou dados móveis. Em alternativa, pode utilizar o AirDrop ou a aplicação Ficheiros para mover manualmente o ficheiro de cópia de segurança e as pastas de música entre dispositivos.
 {{% /ls-details %}}
 
-{{% ls-details title="As conexões dos serviços em nuvem são transferidas com o backup?" closed="true" %}}
-O backup inclui seu banco de dados, listas de reprodução, capas de álbuns e configurações. As credenciais de login dos serviços em nuvem não são incluídas por motivos de segurança. Você precisará reconectar suas contas em nuvem no novo dispositivo após a restauração.
+{{% ls-details title="As ligações aos serviços na nuvem são transferidas com a cópia de segurança?" closed="true" %}}
+A cópia de segurança inclui a sua base de dados, listas de reprodução, capas de álbuns e definições. As credenciais de início de sessão dos serviços na nuvem não são incluídas por motivos de segurança. Terá de voltar a ligar as suas contas na nuvem no novo dispositivo após o restauro.
 {{% /ls-details %}}
 
-{{% ls-details title="O que acontece com a biblioteca existente no segundo dispositivo?" closed="true" %}}
-A restauração de um backup substitui todos os dados existentes da biblioteca de músicas, listas de reprodução, configurações e capas de álbuns no segundo dispositivo. Faça um backup separado do segundo dispositivo primeiro se quiser preservar seus dados.
+{{% ls-details title="O que acontece à biblioteca existente no segundo dispositivo?" closed="true" %}}
+O restauro de uma cópia de segurança substitui todos os dados existentes da biblioteca de música, listas de reprodução, definições e capas de álbuns no segundo dispositivo. Faça primeiro uma cópia de segurança separada do segundo dispositivo se quiser preservar os seus dados.
 {{% /ls-details %}}
 
 {{% ls-details title="Este processo funciona entre iPhone e Mac?" closed="true" %}}
-Sim. O Evermusic suporta transferência Wi-Fi Drive entre qualquer combinação de iPhone, iPad e Mac. Ambos os dispositivos precisam apenas estar na mesma rede Wi-Fi.
+Sim. O Evermusic suporta a transferência por Wi-Fi Drive entre qualquer combinação de iPhone, iPad e Mac. Ambos os dispositivos só precisam de estar na mesma rede Wi-Fi.
 {{% /ls-details %}}
 
-{{% ls-details title="Quanto tempo leva a transferência?" closed="true" %}}
-O tempo de transferência depende do tamanho da sua biblioteca de músicas e da velocidade do Wi-Fi. Uma biblioteca típica de alguns gigabytes é transferida em 5-15 minutos em uma rede doméstica padrão.
+{{% ls-details title="Quanto tempo demora a transferência?" closed="true" %}}
+O tempo de transferência depende do tamanho da sua biblioteca de música e da velocidade do Wi-Fi. Uma biblioteca típica de alguns gigabytes é transferida em 5-15 minutos numa rede doméstica normal.
 {{% /ls-details %}}

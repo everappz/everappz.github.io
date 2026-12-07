@@ -23,7 +23,7 @@ Tu sú dva jednoduché spôsoby bezdrôtového prenosu zvukových súborov.
 ## Prenos zvukových súborov cez webový prehliadač na počítači
 
 1. Spustite preferovanú aplikáciu, ako napríklad Evermusic, Flacbox alebo Evertag na vašom iOS zariadení.
-2. Prejdite na "Pripojenia" > "Počítač" > "Pripojiť cez Wi-Fi" v aplikácii.
+2. Prejdite na "Pripojenia" > "Počítač" > "Pripojiť pomocou Wi-Fi" v aplikácii.
 3. Pre zvýšenú bezpečnosť môžete zadať meno používateľa a heslo (voliteľné).
 4. Ťuknite na "Spustiť Wi-Fi Drive" pre inicializáciu pripojenia.
 

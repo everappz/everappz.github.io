@@ -21,7 +21,7 @@ authors:
 Yeni **tam ekran albüm kapağı stili**, temiz ve dikkat dağıtmayan bir oynatma ekranı sunar. Yalnızca temel kontroller görünür, resmin ön plana çıkmasını sağlar.
 
 > Şurada etkinleştirin:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Ayarlar > Ses oynatıcı > Kişiselleştirme > Ses oynatıcı ekran stili`
 
 ## Aliyun Drive (阿里云盘) Desteği
 
@@ -43,14 +43,14 @@ Albüm kapakları için yeni görsel stillerle kitaplığınıza göz atın:
 - CoverFlow
 
 > Şurada ayarlayın:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Ayarlar > Ses oynatıcı > Kişiselleştirme > Albüm kapakları kaydırma stili`
 
 ## Küçük Ekranlar İçin Kompakt Liste Hücreleri
 
 **Kompakt mod**, azaltılmış boşluk ve **daha küçük simgeler** ile liste hücrelerinin düzenini kontrol edin. Bu, daha küçük cihazlarda görünür içeriği en üst düzeye çıkarmaya yardımcı olur.
 
 > Şurada özelleştirin:  
-> `Settings > Personalization > List Cells Style`
+> `Ayarlar > Kişiselleştirme > Liste içindeki öğelerin görünümü`
 
 ## Sürükle-Bırak Dosya Yönetimi
 
@@ -65,7 +65,7 @@ Albüm kapakları artık şu alanlarda daha verimli yükleniyor:
 - Gömülü kapaklı bulut dosyaları
 
 > Bulut dosyaları için gömülü kapak desteğini şurada etkinleştirin:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Ayarlar > Kütüphane > Albüm kapakları > Çevrimiçi dosyalar için albüm kapaklarını yükle`
 
 ## iTunes Kitaplık Kapak Düzeltmesi
 
@@ -86,7 +86,7 @@ Evet. Bir Aliyun Drive hesabınız varsa, ek maliyet olmadan Evermusic'e bağlay
 {{% /ls-details %}}
 
 {{% ls-details title="Albüm kapağı kaydırma stilini özelleştirebilir miyim?" closed="true" %}}
-Evet. Settings > Audio Player > Personalization > Album Covers Scrolling Style'a gidin ve altı seçenek arasından seçim yapın: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder veya CoverFlow.
+Evet. Ayarlar > Ses Oynatıcı > Kişiselleştirme > Albüm Kapakları Kaydırma Stili'ne gidin ve Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder veya Cover Flow gibi bir stil seçin.
 {{% /ls-details %}}
 
 {{% ls-details title="Minimal çalar ekranı tüm cihazlarda çalışır mı?" closed="true" %}}

@@ -50,7 +50,7 @@ Du kan skapa ljudbokmärken medan en låt spelas och hantera dem på den här sk
 
 Alla spår i ditt bibliotek är genomtänkt grupperade efter källtyper och musiktagger.
 
-### Onlinemusik
+### Online-filer
 
 Det här avsnittet visar musik från dina molnlagringstjänster.
 
@@ -60,7 +60,7 @@ Här hittar du musik tillgänglig för offlineuppspelning, hämtad från dina lo
 
 ### Filer på den här iPhone/iPad/Mac
 
-Den här kategorin inkluderar musik importerad till applikationen från din enhet, tillagd via systemdialogen 'Öppna filer…'.
+Den här kategorin inkluderar musik importerad till applikationen från din enhet, tillagd via systemdialogen 'Öppna filerna…'.
 
 ### iTunes-musik
 
@@ -72,7 +72,7 @@ När du lägger till spår i ditt musikbibliotek läser appen automatiskt deras 
 
 ## Övre verktygsfält
 
-Placerat precis under navigeringsfältet erbjuder det övre verktygsfältet flera bekväma åtgärder: "Sök", "Spela alla", "Blanda alla" och "Fortsätt uppspelning". Du kan visa eller dölja det här verktygsfältet med ett enkelt nedåt-svepgestur.
+Placerat precis under navigeringsfältet erbjuder det övre verktygsfältet flera bekväma åtgärder: "Sök", "Spela allt", "Blanda allt" och "Fortsätt uppspelningen". Du kan visa eller dölja det här verktygsfältet med ett enkelt nedåt-svepgestur.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Albums View — Grouped by Music Tags" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-albums.webp" >}}
@@ -100,25 +100,25 @@ Varje låt i ditt musikbibliotek har en meny med fler åtgärder, som du öppnar
 - **Spela senare**: Lägger till låten längst ned i spelarkön.
 - **Lägg till i spellista**: Lägger till låten i en spellista.
 - **Lägg till i favoriter**: Markerar låten som favorit för snabb åtkomst.
-- **Ladda ner**: Sparar låten till lokala filer. Den visas på fliken "Lokala filer" och i avsnittet "Offline-musik".
+- **Ladda ner**: Sparar låten till lokala filer. Den visas på fliken "Lokala filer" och i avsnittet "Lokala filer".
 - **Redigera ljudtaggar**: Öppnar den inbyggda ljudtaggeditorn för att fixa saknad metadata; observera att detta ändrar låten i din lagring.
 - **Visa i mapp**: Visar mappen där ljudfilen lagras.
 - **Visa i Finder**: För filer importerade från din Mac visar den här åtgärden mappen där ljudfilen finns på din Mac.
 - **Öppna i**: Exporterar ljudfilen till en annan app.
-- **Ta bort från molntjänst**: Tar bort filen från både musikbiblioteket och molnlagringen, och observera att den här åtgärden är oåterkallelig.
-- **Ta bort från musikbibliotek**: Tar bort låten från ditt musikbibliotek, men filen finns kvar i lagringen. Om automatisk synkronisering är aktiverad och filen finns på fjärrlagring, visas den igen i ditt bibliotek efter en synkroniseringsoperation.
+- **Ta bort från molnlagring**: Tar bort filen från både musikbiblioteket och molnlagringen, och observera att den här åtgärden är oåterkallelig.
+- **Ta bort från biblioteket**: Tar bort låten från ditt musikbibliotek, men filen finns kvar i lagringen. Om automatisk synkronisering är aktiverad och filen finns på fjärrlagring, visas den igen i ditt bibliotek efter en synkroniseringsoperation.
 
 ### För låtsamlingar
 
 För låtsamlingar som Album, Artister, Genrer eller Kompositörer inkluderar alternativmenyn följande åtgärder.
 
-- **Spela alla**: Ersätter spelarkön med låtar från den valda samlingen.
+- **Spela allt**: Ersätter spelarkön med låtar från den valda samlingen.
 - **Spela nästa**: Lägger till låtar från den här samlingen längst upp i spelarkön.
 - **Spela senare**: Lägger till låtar från den här samlingen längst ned i spelarkön.
 - **Lägg till i spellista**: Inkluderar låtar från den här samlingen i en spellista, med möjlighet att skapa en ny spellista.
-- **Aktivera offline-läge**: Laddar ner låtar från den här samlingen till lokala filer. Dessa nedladdade låtar visas på fliken "Lokala filer" och i avsnittet "Offline-musik" i ditt musikbibliotek. Om nya objekt läggs till i samlingen på servern laddas de ner automatiskt till "Lokala filer".
+- **Aktivera offline-läge**: Laddar ner låtar från den här samlingen till lokala filer. Dessa nedladdade låtar visas på fliken "Lokala filer" och i avsnittet "Lokala filer" i ditt bibliotek. Om nya objekt läggs till i samlingen på servern laddas de ner automatiskt till "Lokala filer".
 - **Redigera bild**: Låter dig ändra albumomslaget för låtsamlingen.
-- **Ta bort från musikbibliotek**: Tar bort låtsamlingen från ditt musikbibliotek. Men den här åtgärden tar inte bort de faktiska filerna från lagringen. Om automatisk synkronisering är aktiverad och filerna finns på fjärrlagring, visas de igen i ditt bibliotek efter en synkroniseringsoperation.
+- **Ta bort från biblioteket**: Tar bort låtsamlingen från ditt musikbibliotek. Men den här åtgärden tar inte bort de faktiska filerna från lagringen. Om automatisk synkronisering är aktiverad och filerna finns på fjärrlagring, visas de igen i ditt bibliotek efter en synkroniseringsoperation.
 
 ## Valläge
 
@@ -130,7 +130,7 @@ Du kan aktivera valläge med knappen Fler åtgärder i det övre högra hörnet.
 
 ## Tagggruppering
 
-Dessa kategorier hjälper dig att organisera dina spår efter musiktagger: Låtar, Album, Albumartister, Artister, Genrer, Kompositörer. När du lägger till spår i musikbiblioteket läser appen spårens metadata och grupperar dem efter dessa kategorier. Om du inte ser alla dina album, se till att appen har skannat alla spår. Du kan kontrollera skanningsförloppet i Inställningar → Musikbibliotek → Metadataläsning → Antal bearbetade filer i musikbibliotek. För lokala filer kan du också skanna om offlinemappar i Inställningar → Musikbibliotek → Synkronisering av offlinemappar → Starta skanning av lokala mappar. Efter att metadataläsaren slutför alla operationer kan du se följande kategorier i ditt musikbibliotek.
+Dessa kategorier hjälper dig att organisera dina spår efter musiktagger: Låtar, Album, Albumartister, Artister, Genrer, Kompositörer. När du lägger till spår i musikbiblioteket läser appen spårens metadata och grupperar dem efter dessa kategorier. Om du inte ser alla dina album, se till att appen har skannat alla spår. Du kan kontrollera skanningsförloppet i Inställningar → Bibliotek → Skanna metadata → Filer som har bearbetats i biblioteket. För lokala filer kan du också skanna om offlinemappar i Inställningar → Bibliotek → Skanna lokal lagring → Skanna lokala mappar → Starta skanning. Efter att metadataläsaren slutför alla operationer kan du se följande kategorier i ditt musikbibliotek.
 
 - **Låtar**: Alla låtar grupperas efter taggen TRACK_TITLE. Du kan kontrollera sorteringsordningen med menyn Fler åtgärder i det övre högra hörnet.
 - **Ospelade låtar**: Alla låtar grupperas efter taggen TRACK_TITLE och ej spelade.
@@ -169,7 +169,7 @@ Tryck på menyobjektet "Inställningar" för att konfigurera dina musikbibliotek
   {{< ls-card title="" subtitle="Music Library Settings" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-settings.webp" >}}
 {{< /cards >}}
 
-#### Metadataläsning
+#### Skanna metadata
 
 När du lägger till spår i biblioteket sätter metadataläsaren igång. Den här bakgrundsprocessen läser all metadata från dina spår och organiserar dem efter Artist, Album, Genre och Kompositör. Du har möjlighet att justera hastigheten för metadataläsning för att ladda data snabbare, men tänk på att det kan använda mer energi. Du kan också inaktivera metadataläsaren och visa filnamn istället för tagginformation.
 
@@ -177,50 +177,48 @@ Viktigt är att metadataläsaren bara uppdaterar metadata i ditt musikbibliotek 
 
 #### Tillgängliga lägen för metadataläsare
 
-- **Inaktiverad**: Metadataläsaren inaktiveras och filnamn visas istället för data från ljudtaggar.
+- **Avaktiverad**: Metadataläsaren inaktiveras och filnamn visas istället för data från ljudtaggar.
 - **Aktuell låt**: Applikationen läser metadata bara för den aktuella låten. Använd det här alternativet om du har en långsam nätverksanslutning för att förhindra att metadataläsaren skickar många förfrågningar till molnservern, vilket kan orsaka uppspelningsavbrott.
 - **Uppspelningskö**: Appen läser metadata för alla låtar i ljudspelarens kö.
 - **Bibliotek**: Appen läser metadata för alla låtar i musikbiblioteket.
 
-När omkopplaren Metadataläsning i bakgrunden är på, arbetar metadataläsaren i bakgrundsläge. Observera dock att om appen förbrukar mycket energi under ljuduppspelning kan iOS-operativsystemet stänga av den.
+När omkopplaren Bakgrundsskanning är på, arbetar metadataläsaren i bakgrundsläge. Observera dock att om appen förbrukar mycket energi under ljuduppspelning kan iOS-operativsystemet stänga av den.
 
 Om du har en stor musiksamling är det lämpligt att använda skrivbordsversionen av applikationen för metadatasynkronisering. Du kan sedan använda säkerhetskopierings- och återställningsfunktionen för att överföra det synkroniserade musikbiblioteket från skrivbordet, som finns i appinställningarna.
 
-När Normalisera metadatakodning är aktiverat normaliserar appen automatiskt metadatakodning för alla låtar i musikbiblioteket. Det åtgärdar problem där ljudtaggernas kodning är trasig (till exempel efter att ha redigerat filer på en Windows-PC) och förhindrar att felaktig information visas när ett spår spelas eller läggs till i biblioteket.
+När Normalisera kodning av metadata är aktiverat normaliserar appen automatiskt metadatakodning för alla låtar i musikbiblioteket. Det åtgärdar problem där ljudtaggernas kodning är trasig (till exempel efter att ha redigerat filer på en Windows-PC) och förhindrar att felaktig information visas när ett spår spelas eller läggs till i biblioteket.
 
 Åtgärden Ladda om metadata flaggar alla filer i ditt musikbibliotek som att de saknar metadata, vilket utlöser metadataläsaren att uppdatera metadata för varje fil i ditt musikbibliotek.
 
-Tryck på åtgärden Starta metadataläsning för att starta metadataläsaren. Åtgärdsförloppet visas nedan.
+Tryck på åtgärden Starta metadataskanning för att starta metadataläsaren. Åtgärdsförloppet visas nedan.
 
-#### Online-synkronisering
+#### Genomsökning av molnlagring
 
 Automatisk online-musiksynkronisering låter dig lägga till spår från anslutna molntjänster till musikbiblioteket automatiskt. För att aktivera den här funktionen, gå till musikbiblioteksinställningarna och välj synkroniseringsmappar.
 
 Med det här alternativet aktiverat skannar applikationen alla valda mappar, identifierar stödda ljudfiler och integrerar dem sömlöst i ditt bibliotek. Du kan starta eller stoppa synkronisering genom att trycka på motsvarande menyåtgärd.
 
-Online-musiksynkronisering körs enbart när appen är i förgrunden, vilket innebär att synkronisering kan ta lite tid. För att påskynda processen, håll appen öppen, anslut den till en strömkälla och aktivera alternativet Skärm → Alltid aktiv i appinställningarna.
+Online-musiksynkronisering körs enbart när appen är i förgrunden, vilket innebär att synkronisering kan ta lite tid. För att påskynda processen, håll appen öppen, anslut den till en strömkälla och aktivera alternativet Fönster → Förhindra skärmlås i appinställningarna.
 
 Alternativt kan du utföra online-musiksynkronisering på skrivbordsversionen av appen och överföra musikbiblioteket till iOS-versionen med hjälp av säkerhetskopierings- och återställningsfunktionen.
 
 Du kan också ange hur ofta du vill synkronisera ditt online-musikbibliotek. Om du ställer in det på "Omedelbart" startar online-synkronisering varje gång du öppnar applikationen.
 
-#### Offline-synkronisering
+#### Skanna lokal lagring
 
-Här kan du konfigurera offline-musiksynkronisering.
+Här kan du skanna lokal lagring, inklusive filer i den här appen och filer på den här enheten, för att lägga till mediefiler i ditt bibliotek.
 
-##### Synkroniserade offline-mappar
+##### Skanna lokala mappar
 
-När du gör en molnmapp tillgänglig offline (via menyn Fler åtgärder) visas den i avsnittet Lokala filer → Offline mappar. Appen laddar ner dess innehåll till din enhet. Om du gör ändringar i mappen i molnet — som att lägga till, ta bort eller uppdatera filer — kontrollerar appen för ändringar och uppdaterar den lokala kopian automatiskt.
+Det här alternativet skannar alla lokala mappar i applikationens Documents-katalog för att hitta stödda ljudfiler. Alla dessa lokala filer läggs sömlöst till i ditt musikbibliotek. Använd Skanningsintervall för lokala mappar för att ange hur ofta skanningen körs; Varje gång appen öppnas skannar vid varje start. Lokala filer på din enhet men utanför den här applikationen kan inte skannas om du inte ansluter deras mapp (se nedan), eftersom appen inte har åtkomst till dem på grund av iOS/MacOS säkerhetsbegränsningar.
 
-På den här skärmen kan du manuellt starta synkronisering av offlinemapp, visa offlinemappen i dess omslutande mapp och inaktivera offline-läge för den här mappen. Att inaktivera offline-läge tar bort alla lokala kopior av filer från din enhet.
+##### Skanna externa mappar
 
-##### Tidsintervall
+Det här alternativet skannar de mappar på din enhet som du har anslutit till appen. Välj vilka anslutna mappar som skannas under Externa mappar, och hur ofta under Skanningsintervall för externa mappar.
 
-Du kan ange tidsintervallet för hur ofta appen bör kontrollera offlinemappar för ändringar.
+##### Offline-mappar
 
-##### Starta skanning av lokala mappar
-
-Det här alternativet skannar alla lokala mappar i applikationens Documents-katalog för att hitta stödda ljudfiler. Alla dessa lokala filer läggs sömlöst till i ditt musikbibliotek. Lokala filer på din enhet men utanför den här applikationens Documents-katalog måste läggas till musikbiblioteket manuellt, eftersom appen inte har åtkomst till filer utanför applikationens Documents-katalog på grund av iOS/MacOS säkerhetsbegränsningar.
+När du gör en molnmapp tillgänglig offline (via menyn Fler åtgärder) visas den i avsnittet Lokala filer → Offline-mappar, och appen håller den lokala kopian uppdaterad. Offlinemappar hanteras i Inställningar → Filhanterare → Synkroniserade offline-mappar, och kontrollfrekvensen ställs in i Inställningar → Filhanterare → Synkroniseringsintervall för offline-mappar.
 
 ##### Viktigt
 
@@ -228,7 +226,7 @@ Det är lämpligt att regelbundet initiera offline-musiksynkronisering för att 
 
 #### Personalisering
 
-I det här avsnittet kan du konfigurera musikbiblioteksskärmens stil efter dina önskemål. Tre alternativ är tillgängliga: Enkel meny, Grupperad meny, Flikad meny.
+I det här avsnittet kan du konfigurera musikbiblioteksskärmens stil efter dina önskemål. Två alternativ är tillgängliga: Enkel meny, Flikmeny.
 
 #### Albumomslag
 
@@ -243,8 +241,8 @@ Du kan aktivera alternativet att lägga till samma låt i en spellista två gån
 Du kan hantera din nyligen spelade låtlista.
 
 - **Ta bort lista**: Du kan ta bort hela listan med nyligen spelade låtar.
-- **Ändra liststorlek**: Du kan ange antalet objekt som ska visas i listan.
-- **Exportera låtlista**: Använd den här åtgärden för att exportera din lista med nyligen spelade låtar i olika format: M3U, CSV eller TXT. Detaljerade instruktioner finns på vår webbplats [här](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Antal objekt i listan**: Du kan ange antalet objekt som ska visas i listan.
+- **Exportera lista**: Använd den här åtgärden för att exportera din lista med nyligen spelade låtar i olika format: M3U, CSV eller TXT. Detaljerade instruktioner finns på vår webbplats [här](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 #### Favoriter
 
@@ -252,16 +250,16 @@ Du kan hantera listan med dina favoritlåtar.
 
 - **Samtidig redigering**: Aktivera det här alternativet för att lägga till en låt i favoritlevelistenl i både musikbiblioteket och filsektionen samtidigt.
 - **Ta bort lista**: Du kan ta bort hela listan med favoritlåtar.
-- **Exportera låtlista**: Liknande avsnittet Senaste, kan du exportera listan med dina favoritspår i olika format: M3U, CSV eller TXT.
+- **Exportera lista**: Liknande avsnittet Senaste, kan du exportera listan med dina favoritspår i olika format: M3U, CSV eller TXT.
 
-#### Ta bort musikbibliotek
+#### Ta bort bibliotek
 
 Den här åtgärden raderar musikbiblioteksdatabasen, men dina musikfiler lämnas orörda.
 
-#### Innehållsladdningsgräns
+#### Objekt per sida
 
-Som standard använder applikationen paginering för att minska innehållsladdningstiden. Du kan dock inaktivera det här alternativet och låta applikationen ladda all tillgänglig data på en gång. För att göra det, öppna appinställningarna, scrolla ner till "Personalisering" → "Innehållsladdningsgräns" och välj "Inaktiverad".
+Som standard använder applikationen paginering för att minska innehållsladdningstiden. Du kan dock inaktivera det här alternativet och låta applikationen ladda all tillgänglig data på en gång. För att göra det, öppna appinställningarna, scrolla ner till "Personalisering" → "Objekt per sida" och välj "Alla objekt".
 
-#### Huvudmenystil
+#### Biblioteksvisningsstil
 
-Du kan konfigurera mediebibliotekets menystil. Tillgängliga alternativ är Enkel meny och Grupperad meny. För att ändra detta, öppna Inställningar, gå sedan till Personalisering och välj Huvudmenystil.
+Du kan konfigurera skärmstilen för Bibliotek. Tillgängliga alternativ är Enkel meny och Flikmeny. För att ändra detta, öppna Inställningar, gå sedan till Bibliotek → Personalisering och välj Biblioteksvisningsstil.

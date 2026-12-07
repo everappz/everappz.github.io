@@ -28,7 +28,7 @@ Om je reis in de wereld van lokale muziek op je iPhone en Mac te beginnen, insta
 
 ## Stap 2: Lokale bestanden op je apparaat afspelen
 
-Nadat je de applicatie hebt geinstalleerd, open je het scherm "Local Files" en scroll je naar beneden naar het gedeelte "Files on this iPhone". Kies daar "Open files..." als je meerdere audiobestanden wilt selecteren of "Open folder..." als je een muziekmap wilt kiezen. De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd.
+Nadat je de applicatie hebt geinstalleerd, open je het scherm "Lokale bestanden" en scroll je naar beneden naar het gedeelte "Bestanden op deze iPhone". Kies daar "Bestanden openen..." als je meerdere audiobestanden wilt selecteren of "Een map openen..." als je een muziekmap wilt kiezen. De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,25 +40,25 @@ Navigeer naar je muziekmap en tik op "Open" om de huidige mapselectie te bevesti
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Als je in het begin "Open files..." hebt gekozen, selecteer dan de bestanden die je wilt openen en tik op "Open" om je selectie te bevestigen.
+Als je in het begin "Bestanden openen..." hebt gekozen, selecteer dan de bestanden die je wilt openen en tik op "Open" om je selectie te bevestigen.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Na het tikken op "Open" verschijnt er een audiospeler op volledig scherm en worden de bestanden toegevoegd aan de afspeelwachtrij. Deze bestanden worden direct afgespeeld vanaf de geselecteerde locatie zonder te worden gekopieerd naar de applicatiebundel. Als je liever bestanden naar de applicatie kopieert telkens wanneer je ze opent, ga dan naar **Instellingen** - "File manager" - "Copy files during opening" en selecteer "Always copy files during opening."
+Na het tikken op "Open" verschijnt er een audiospeler op volledig scherm en worden de bestanden toegevoegd aan de afspeelwachtrij. Deze bestanden worden direct afgespeeld vanaf de geselecteerde locatie zonder te worden gekopieerd naar de applicatiebundel. Als je liever bestanden naar de applicatie kopieert telkens wanneer je ze opent, ga dan naar **Instellingen** - "Bestandsbeheerder" - "Bij het openen van externe bestanden in deze app" en selecteer "Altijd bestanden kopiëren bij openen."
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## Stap 3: Een map op je apparaat toevoegen aan Favorieten voor snelle toegang
 
-Je kunt het proces vereenvoudigen door een map op je apparaat toe te voegen aan je **Favorieten**. Op deze manier hoef je de bovenstaande stappen niet elke keer te herhalen wanneer je muziek wilt afspelen. Open hiervoor het scherm "Local Files" en scroll naar het gedeelte "Quick access". Tik op **Favorieten** om het scherm "Favorite files" te openen.
+Je kunt het proces vereenvoudigen door een map op je apparaat toe te voegen aan je **Favorieten**. Op deze manier hoef je de bovenstaande stappen niet elke keer te herhalen wanneer je muziek wilt afspelen. Open hiervoor het scherm "Lokale bestanden" en scroll naar het gedeelte "Snelle toegang". Tik op **Favorieten** om het scherm "Favoriete bestanden" te openen.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Tik op de knop **Meer acties** (weergegeven door drie puntjes) in de rechterbovenhoek en selecteer het menu-item "Add folder".
+Tik op de knop **Meer acties** (weergegeven door drie puntjes) in de rechterbovenhoek en selecteer het menu-item "Map toevoegen".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-Tik op "Files on this iPhone" om de systeembestandskiezer te openen.
+Tik op "Bestanden op deze iPhone" om de systeembestandskiezer te openen.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
@@ -66,7 +66,7 @@ Navigeer naar de map met je audiobestanden en tik op "Open" om je selectie te be
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-Je map wordt toegevoegd aan "Favorite files," waardoor je snel toegang hebt tot je muziek.
+Je map wordt toegevoegd aan "Favoriete bestanden", waardoor je snel toegang hebt tot je muziek.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
@@ -74,19 +74,19 @@ Je map wordt toegevoegd aan "Favorite files," waardoor je snel toegang hebt tot 
 
 Als je meer wilt doen dan alleen audiobestanden op je iPhone of iPad afspelen en ze liever organiseert in je Muziekbibliotheek, volg dan deze stappen:
 
-1. Open het scherm "Music library".
+1. Open het scherm "Bibliotheek".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Tik op de drie puntjes-knop rechtsboven en selecteer "+ Add music."
+2. Tik op de drie puntjes-knop rechtsboven en selecteer "+ Bestanden toevoegen".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. Selecteer op het volgende scherm het menu-item "Local files".
+3. Selecteer op het volgende scherm het menu-item "Lokale bestanden".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Scroll naar beneden naar het gedeelte "Files on this iPhone" en tik op "Open files..."
+4. Scroll naar beneden naar het gedeelte "Bestanden op deze iPhone" en tik op "Bestanden openen..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -100,7 +100,7 @@ Om lokale bestanden op je apparaat toe te voegen aan een **Afspeellijst**, volg 
 
 1. Open het scherm **Afspeellijsten**.
 2. Tik op de meer-knop in de rechterbovenhoek.
-3. Selecteer "+ New playlist" uit het menu.
+3. Selecteer "+ Nieuwe afspeellijst" uit het menu.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
@@ -108,11 +108,11 @@ Om lokale bestanden op je apparaat toe te voegen aan een **Afspeellijst**, volg 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. Selecteer op het volgende scherm de optie "Local files".
+5. Selecteer op het volgende scherm de optie "Lokale bestanden".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Scroll naar beneden naar het gedeelte "Files on this iPhone" en tik op "Open files..."
+6. Scroll naar beneden naar het gedeelte "Bestanden op deze iPhone" en tik op "Bestanden openen..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic speelt MP3, WAV, AAC, M4A en andere standaardformaten af. Flacbox voeg
 {{% /ls-details %}}
 
 {{% ls-details title="Kopieren deze apps bestanden naar de app-opslag?" closed="true" %}}
-Standaard worden bestanden afgespeeld vanaf hun oorspronkelijke locatie zonder te worden gekopieerd. Om dit gedrag te wijzigen, schakel "Always copy files during opening" in via **Instellingen** > File manager.
+Standaard worden bestanden afgespeeld vanaf hun oorspronkelijke locatie zonder te worden gekopieerd. Om dit gedrag te wijzigen, schakel "Altijd bestanden kopiëren bij openen" in via **Instellingen** > Bestandsbeheerder.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik lokale muziek ordenen op artiest en album?" closed="true" %}}

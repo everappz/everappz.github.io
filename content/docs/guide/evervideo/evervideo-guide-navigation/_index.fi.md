@@ -26,13 +26,13 @@ Toisin kuin useimmat mediasovellukset, Evervideo yhdistää pilvipalvelutilisi, 
 
 Käytitkö iPhonea, iPadia tai kompaktia ikkunatilaa Macilla, kaikki sovelluksen toiminnot ovat saavutettavissa näytön alareunassa olevasta välilehtirivistä. iPadilla ja Macilla sama valikko on saatavilla vasemmassa sivupalkissa, jotta voit pitää enemmän näyttötilaa videosisällölle.
 
-- **Äskettäin** — Evervideo avautuu tähän oletuksena. Luettelo kaikista äskettäin katsomistasi videoista, pienoiskuvalla ja tiedostokohtaisella katseluedistymisellä, jotta voit jatkaa mitä tahansa yhdellä napautuksella.
+- **Viimeisimmät** — Evervideo avautuu tähän oletuksena. Luettelo kaikista äskettäin katsomistasi videoista, pienoiskuvalla ja tiedostokohtaisella katseluedistymisellä, jotta voit jatkaa mitä tahansa yhdellä napautuksella.
 - **Suosikit** — jokainen video ja kansio, jonka olet merkinnyt suosikiksi, pikaisia Lisää toimintoja -toimintoja jokaiselle kohteelle.
-- **Mediakirjasto** — mediakirjastosi, ryhmiteltynä albumeittain, lajeittain, soittolistoittain, äskettäin katsotuiksi ja suosikeiksi. Voit myös selata videoita Kuvat-kirjastosta (Kaikki videot, Lyhyet, Keskipitkät, Pitkät, Näytön tallenteet ja Kuva-albumisi) ja Musiikki-kirjastosta (Albumit, Lajit, Soittolistat).
+- **Kirjasto** — mediakirjastosi, ryhmiteltynä albumeittain, lajeittain, soittolistoittain, äskettäin katsotuiksi ja suosikeiksi. Voit myös selata videoita Kuvat-kirjastosta (Kaikki videot, Lyhyet, Keskipitkät, Pitkät, Näytön tallenteet ja Kuva-albumisi) ja Musiikki-kirjastosta (Albumit, Lajit, Soittolistat).
 - **Soittolistat** — hallinnoi jokaista videosoittolistaa yhdessä paikassa: luo, nimeä uudelleen, muokkaa kansikuvaa, järjestä uudelleen, ota offline-tila käyttöön, tuo M3U / M3U8 / CUE -tiedostoja ja vie M3U / CSV / TXT -muotoon.
 - **Tiedostot** — all-in-one-tiedostohallinta. Tiedostot-välilehti yhdistää sen, mitä useimmat sovellukset jakaisivat "Yhteydet"- ja "Paikalliset tiedostot" -osioihin: pilvitallennus (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk ja monet muut), NAS-jaot SMB / WebDAV / FTP / SFTP / NFS / DLNA:n kautta, itse isännöidyt mediapalvelimet (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP IP-kameravirrat, S3-yhteensopiva objektitallennus, Asiakirjat-kansio, tiedostot tällä iPhone / iPad / Mac, siirtojono ja Saatavilla olevat laitteet -osio. Siirto-kuvake pyörivillä nuolilla vasemmassa yläkulmassa antaa välittömän pääsyn aktiivisiin latauksiin ja latauksiin.
-- **Asetukset** — sovellusasetusten muuttaminen: mediasoitin (Picture-in-Picture, laitteistodekooderi, videotaajuuskorjain, videon skaalaus, pyöritys), ääni (taajuuskorjain, näytteenottotaajuus, kanavat, IO-puskuri), tekstitykset (ensisijainen / toissijainen raita, fontti, ulkoinen tiedosto), mediakirjasto, tiedostohallinta, aloitusnäytön widgetit, personointi, kieli, pääsykoodi ja varmuuskopiointi ja palautus.
-- **Pikakäyttö** — sijaitsee Tiedostot- ja Mediakirjasto-näyttöjen yläosassa pikakäyttöön äskettäin katsotuille ja suosikeille kussakin yhteydessä.
+- **Asetukset** — sovellusasetusten muuttaminen: multimediasoitin (videotaajuuskorjain, videon skaalaus, pyöritys, näyttötila), ääni (taajuuskorjain, näytteenottotaajuus, kanavat, IO-puskuri), tekstitykset (tekstitysraita, tekstitystiedosto, fonttikoko), mediakirjasto, tiedostohallinta, aloitusnäytön widgetit, personointi, kieli, pääsykoodi ja varmuuskopiointi ja palautus.
+- **Nopea pääsy** — sijaitsee Tiedostot- ja Kirjasto-näyttöjen yläosassa pikakäyttöön äskettäin katsotuille ja suosikeille kussakin yhteydessä.
 
 ## Kompakti Mediasoitin
 
@@ -44,13 +44,13 @@ macOS:ssä kompakti soitin voidaan myös irrottaa erilliseksi kelluvaksi mini-so
 
 ## Picture-in-Picture (PiP)
 
-iPhonella ja iPadilla Evervideo tukee täysin Picture-in-Picture (PiP) -toimintoa. Kun vaihdat toiseen sovellukseen, video jatkaa toistamista liikkuvassa kelluvassa ikkunassa. Napauta PiP-kuvaketta koko näytön soittimessa siirtyäksesi PiP-tilaan manuaalisesti; vedä kelluva ikkuna mihin tahansa kulmaan; nipistä muuttaaksesi kokoa; napauta kerran esittääksesi toisto- / tauko- / ohituskontrollit; ja napauta pientä laajennuspainiketta palataksesi koko Evervideo-sovellukseen.
+iPhonella ja iPadilla Evervideo tukee täysin Kuva kuvassa (PiP) -toimintoa. Kun vaihdat toiseen sovellukseen, video jatkaa toistamista liikkuvassa kelluvassa ikkunassa. Napauta PiP-kuvaketta koko näytön soittimessa siirtyäksesi PiP-tilaan manuaalisesti; vedä kelluva ikkuna mihin tahansa kulmaan; nipistä muuttaaksesi kokoa; napauta kerran esittääksesi toisto- / tauko- / ohituskontrollit; ja napauta pientä laajennuspainiketta palataksesi koko Evervideo-sovellukseen.
 
 PiP toimii kaikilla videoformaateilla, joita Evervideo toistaa, mukaan lukien pilvistä suoratoistettavat tiedostot ja RTSP-virrat, ja jatkuu puhelimen ollessa lukittuna.
 
 ## Lisää toimintoja
 
-Käytännöllisesti katsoen jokaisella sisältökohteella näytöllä on Lisää toimintoja -painike ("⋯" kolme pistettä -kuvake). Napauta sitä avataksesi kontekstisensitiivisen valikon, jossa on kaikki kyseiselle kohteelle käytettävissä olevat toiminnot — toista seuraavaksi, toista myöhemmin, lisää soittolistaan, lisää suosikkeihin, muokkaa tunnisteita, lataa, jaa, nimeä uudelleen, siirrä ja niin edelleen. Pitkät listat vierivät pystysuunnassa, jotta pääset vähemmän yleisiin toimintoihin täyttämättä pääkäyttöliittymää.
+Käytännöllisesti katsoen jokaisella sisältökohteella näytöllä on Lisää toimintoja -painike ("⋯" kolme pistettä -kuvake). Napauta sitä avataksesi kontekstisensitiivisen valikon, jossa on kaikki kyseiselle kohteelle käytettävissä olevat toiminnot — toista seuraavaksi, toista myöhemmin, lisää soittolistaan, lisää suosikkeihin, lataa, jaa, nimeä uudelleen, siirrä ja niin edelleen. Pitkät listat vierivät pystysuunnassa, jotta pääset vähemmän yleisiin toimintoihin täyttämättä pääkäyttöliittymää.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Suosikkien Lisää Toimintoja -valikko" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,7 +61,7 @@ Käytännöllisesti katsoen jokaisella sisältökohteella näytöllä on Lisää
 Ylätyökalupalkki, sijaitsee navigointipalkin alapuolella, tarjoaa pikakäyttöön yleisimmille näyttökohtaisille toiminnoille. Voit näyttää tai piilottaa sen yksinkertaisella alaspäin pyyhkäisyelillä.
 
 - **Haku** — aloita haku nykyisessä näytössä (kansio, soittolista, albumi, laji, kirjasto tai jono).
-- **Jatka toistoa** — Evervideo voi palauttaa soittimen tilan ja viimeisen sijainnin nykyisessä hakemistossa, albumissa, lajissa tai soittolistassa. Tämä vaihtoehto näkyy, kun **Tallenna ääni / mediasoittimen tila** on käytössä asetuksissa.
+- **Jatka toistoa** — Evervideo voi palauttaa soittimen tilan ja viimeisen sijainnin nykyisessä hakemistossa, albumissa, lajissa tai soittolistassa. Tämä vaihtoehto näkyy, kun **Tallenna toistojono** on käytössä asetuksissa.
 - **Toista kaikki** — lisää kaikki videot nykyiseltä sivulta soittimen jonoon säilyttäen nykyisen lajittelujärjestyksen.
 - **Sekoita kaikki** — lisää kaikki videot nykyiseltä sivulta soittimen jonoon sekoitettuna. Loistava pitkään unohduksissa olleiden klippien albumin uudelleenlöytämiseen.
 
@@ -83,7 +83,7 @@ Evervideo tukee widgetejä iPhonella, iPadilla ja Macilla, jotta näet toistetta
 
 Ota ensin widgetit käyttöön sovelluksessa:
 
-1. Avaa **Asetukset → Widgetit → Ota widgetit käyttöön** (widgettien päivitykset kuluttavat pienen määrän energiaa, joten kytkin on oletuksena pois päältä).
+1. Avaa **Asetukset → Pienoisohjelmat → Ota widgetit käyttöön** (widgettien päivitykset kuluttavat pienen määrän energiaa, joten kytkin on oletuksena pois päältä).
 
 Lisää sitten widget laitteellesi:
 
@@ -101,7 +101,7 @@ Widget näyttää nykyisen videon otsikon, pienoiskuvan ja peruskontrollit kaiki
 
 ## Esteettömyys
 
-Evervideo on täysin käytettävissä **VoiceOver**in kanssa: jokaisella komponentilla on kuvaava tunniste ja järkevä esteettömyysvihje. Kun VoiceOver on aktiivinen, sovellus vaihtaa automaattisesti **Tekstitilaan** — kuvarikkaat koristeluelementit piilotetaan ja vain merkitykselliset kontrollit näytetään, parantaen navigointinopeutta ja selkeyttä ruudunlukuohjelman käyttäjille. Voit myös ottaa Tekstitilan käyttöön manuaalisesti kohdassa Asetukset → Esteettömyys → Tekstimoodi.
+Evervideo on täysin käytettävissä **VoiceOver**in kanssa: jokaisella komponentilla on kuvaava tunniste ja järkevä esteettömyysvihje. Kun VoiceOver on aktiivinen, sovellus vaihtaa automaattisesti **Tekstimuoto**-tilaan — kuvarikkaat koristeluelementit piilotetaan ja vain merkitykselliset kontrollit näytetään, parantaen navigointinopeutta ja selkeyttä ruudunlukuohjelman käyttäjille. Voit myös ottaa tekstimuodon käyttöön manuaalisesti kohdassa Asetukset → Käyttöapu → Tekstimuoto.
 
 ### Liukusäätimien Säätäminen VoiceOverin Kanssa
 
@@ -111,7 +111,7 @@ Evervideo on täysin käytettävissä **VoiceOver**in kanssa: jokaisella kompone
 ### Raidan Sijainnin Säätäminen Soittolistassa VoiceOverin Kanssa
 
 1. Avaa soittolista ja napauta **Lisää**-painiketta.
-2. Valitse **Järjestä kappaleet uudelleen**. Lista vaihtuu muokkaustilaan.
+2. Valitse **Muuta tiedostojen järjestystä**. Lista vaihtuu muokkaustilaan.
 3. Napauta järjestämisohjainkuvaketta kappaleen otsikon lähellä antaaksesi sille kohdistuksen.
 4. **Kaksoisnapauta** järjestysohjain. Toisella napautuksella älä vapauta sormeasi — pidä sitä, kunnes kuulet äänen, joka osoittaa, että solu on valmis siirrettäväksi.
 5. Voit nyt siirtää solun uuteen sijaintiinsa.

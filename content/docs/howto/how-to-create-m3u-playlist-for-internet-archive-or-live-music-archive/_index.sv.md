@@ -134,7 +134,7 @@ För att spela upp den nedladdade `.m3u`-filen på din Apple-enhet, använd appe
 
 ### 2. Importera spellistan
 
-Tryck på **Add Playlist**, välj sedan **Import Playlist**.
+Tryck på **plusknappen (+)**, välj sedan **Importera spellista**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tryck på Import Playlist för att lägga till den nedladdade M3U:n" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}

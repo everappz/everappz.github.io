@@ -34,7 +34,7 @@ Questo apre il dialogo Aggiungi Brani, dove puoi selezionare manualmente le trac
 - **File su Questo Dispositivo** — file audio situati altrove sul tuo dispositivo, non in questa applicazione.
 - **Connessioni** — file online situati nei servizi di cloud storage connessi.
 
-Per impostazione predefinita, puoi aggiungere un singolo brano a una playlist solo una volta. Se vuoi consentire i duplicati, abilita questa funzione in Impostazioni → Libreria Musicale → Playlist → Duplicati in una Playlist → Abilita.
+Per impostazione predefinita, puoi aggiungere un singolo brano a una playlist solo una volta. Se vuoi consentire i duplicati, abilita questa funzione in Impostazioni → Libreria → Playlist → Duplicati in una Playlist → Abilita.
 
 ## Importare una Playlist
 
@@ -56,10 +56,10 @@ L'app analizza il file playlist, crea un elenco di tracce e individua quei file 
 
 Quando apri una playlist, appare la schermata Dettaglio Playlist. Troverai un pulsante **"..."** nell'angolo in alto a destra con le opzioni della playlist, e tre pulsanti sotto l'artwork: Cerca, Continua Riproduzione, Riproduci Tutto e Mescola Tutto. C'è anche una casella di controllo Modalità Offline per attivare la sincronizzazione offline dell'intera playlist.
 
-- **Continua Riproduzione** — ripristina l'ultima posizione di riproduzione salvata per questa playlist.
-- **Cerca** — esegue una ricerca all'interno della playlist corrente.
-- **Riproduci Tutto** — aggiunge tutte le tracce della playlist corrente alla coda del lettore.
-- **Mescola Tutto** — come **Riproduci Tutto**, ma mescola le tracce prima di aggiungerle alla coda del lettore audio.
+- **Continuare la riproduzione** — ripristina l'ultima posizione di riproduzione salvata per questa playlist.
+- **Cercare** — esegue una ricerca all'interno della playlist corrente.
+- **Riprodurre tutto** — aggiunge tutte le tracce della playlist corrente alla coda del lettore.
+- **Riprodurre tutto in ordine casuale** — come **Riprodurre tutto**, ma mescola le tracce prima di aggiungerle alla coda del lettore audio.
 - **Modalità Offline** — scarica tutte le tracce di questa playlist nei file locali. I nuovi elementi aggiunti alla playlist vengono scaricati automaticamente.
 
 {{< cards cols="1">}}
@@ -70,16 +70,16 @@ Quando apri una playlist, appare la schermata Dettaglio Playlist. Troverai un pu
 
 Puoi accedere alle azioni per una playlist toccando il pulsante **"..."** vicino al titolo della playlist. Azioni disponibili:
 
-- **Riproduci Tutto** — aggiunge le tracce della playlist a una nuova coda del lettore.
-- **Riproduci Successivo** — aggiunge le tracce della playlist in cima alla coda del lettore esistente.
-- **Riproduci Dopo** — aggiunge le tracce della playlist in fondo alla coda del lettore esistente.
-- **Modifica Immagine** — cambia l'artwork della playlist.
-- **Abilita Modalità Offline** — attiva la modalità offline per la playlist. Sia le tracce esistenti che quelle nuove vengono scaricate automaticamente. Leggi di più sulla modalità offline [qui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Esporta Lista Brani** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
-- **Aggiungi all'Archivio** — archivia questa playlist (incluso il file m3u, la copertina e tutte le tracce) in un unico ZIP. Funzione Premium.
-- **Aggiungi Brani** — aggiunge altri brani alla playlist corrente.
-- **Rinomina** — rinomina la playlist.
-- **Elimina Playlist** — elimina la playlist dalla libreria musicale. **Questa azione non può essere annullata.**
+- **Riprodurre tutto** — aggiunge le tracce della playlist a una nuova coda del lettore.
+- **Riprodurre dopo** — aggiunge le tracce della playlist in cima alla coda del lettore esistente.
+- **Riprodurre più tardi** — aggiunge le tracce della playlist in fondo alla coda del lettore esistente.
+- **Modificare immagine** — cambia l'artwork della playlist.
+- **Abilitare la modalità offline** — attiva la modalità offline per la playlist. Sia le tracce esistenti che quelle nuove vengono scaricate automaticamente. Leggi di più sulla modalità offline [qui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+- **Esportare elenco** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
+- **Aggiungere all'archivio** — archivia questa playlist (incluso il file m3u, la copertina e tutte le tracce) in un unico ZIP. Funzione Premium.
+- **Aggiungere canzoni** — aggiunge altri brani alla playlist corrente.
+- **Rinominare** — rinomina la playlist.
+- **Eliminare playlist** — elimina la playlist dalla libreria musicale. **Questa azione non può essere annullata.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Altre Azioni per una Playlist nella Schermata Principale Playlist" image="/docs/guide/flacbox/img/more-actions-for-playlist-in-playlists-main-screen.webp" >}}
@@ -90,24 +90,24 @@ Puoi accedere alle azioni per una playlist toccando il pulsante **"..."** vicino
 Puoi accedere alle azioni per una playlist toccando il pulsante **"..."** nell'angolo in alto a destra. Azioni disponibili:
 
 - **Seleziona** — attiva la modalità di selezione tracce, utile per eliminare più tracce dalla playlist o cambiare il loro ordine.
-- **Riproduci Successivo** — aggiunge le tracce della playlist in cima alla coda del lettore esistente.
-- **Riproduci Dopo** — aggiunge le tracce della playlist in fondo alla coda del lettore esistente.
-- **Aggiungi Brani** — aggiunge nuovi brani alla playlist.
-- **Riordina Brani** — cambia manualmente l'ordine dei brani nella playlist usando il trascinamento.
-- **Rinomina** — rinomina la playlist corrente.
-- **Modifica Immagine** — cambia l'artwork dell'album per la playlist corrente.
-- **Esporta Lista Brani** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
-- **Aggiungi all'Archivio** — ZIP della playlist corrente incluse tutte le tracce e il file m3u.
-- **Ordina** — cambia l'ordine delle tracce nella playlist. Le opzioni di ordinamento includono **Titolo Brano, Numero Brano, Album, Artista, Album Artist, Genere, Compositore, Valutazione, Anno, Beats per Minuto, Durata, Nome File, Data Modifica File, Data Creazione File,** e **Manuale**. L'opzione di ordinamento **Manuale** consente il riordino manuale dei brani tramite trascinamento.
-- **Cerca** — cerca un brano specifico all'interno della playlist corrente.
+- **Riprodurre dopo** — aggiunge le tracce della playlist in cima alla coda del lettore esistente.
+- **Riprodurre più tardi** — aggiunge le tracce della playlist in fondo alla coda del lettore esistente.
+- **Aggiungere canzoni** — aggiunge nuovi brani alla playlist.
+- **Cambiare l'ordine delle canzoni** — cambia manualmente l'ordine dei brani nella playlist usando il trascinamento.
+- **Rinominare** — rinomina la playlist corrente.
+- **Modificare immagine** — cambia l'artwork dell'album per la playlist corrente.
+- **Esportare elenco** — esporta questa playlist in **M3U / M3U8 / CSV / TXT**.
+- **Aggiungere all'archivio** — ZIP della playlist corrente incluse tutte le tracce e il file m3u.
+- **Ordinare** — cambia l'ordine delle tracce nella playlist. Le opzioni di ordinamento includono **Titolo della traccia, Numero del brano, Album, Artista, Album Artist, Genere, Compositore, Valutazione, Anno, Beats per Minuto, Durata, Nome File, Data Modifica File, Data Creazione File,** e **Manuale**. L'opzione di ordinamento **Manuale** consente il riordino manuale dei brani tramite trascinamento.
+- **Cercare** — cerca un brano specifico all'interno della playlist corrente.
 - **Griglia / Lista** — cambia la presentazione del layout dello schermo.
-- **Elimina Playlist** — elimina la playlist dalla libreria musicale. Questa azione non elimina le tracce dal tuo storage, ma **non può essere annullata**.
+- **Eliminare playlist** — elimina la playlist dalla libreria musicale. Questa azione non elimina le tracce dal tuo storage, ma **non può essere annullata**.
 
 ## Modifica dell'Ordine dei Brani in una Playlist
 
-Per cambiare l'ordine dei brani in una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Seleziona** per entrare in modalità di selezione. Usa il controllo di riordino e i gesti di trascinamento vicino a ogni traccia per spostarle su o giù. Toccare il controllo di riordino sposta la traccia in cima all'elenco. Per uscire dalla modalità di selezione e applicare le modifiche, tocca **Fine**.
+Per cambiare l'ordine dei brani in una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Seleziona** per entrare in modalità di selezione. Usa il controllo di riordino e i gesti di trascinamento vicino a ogni traccia per spostarle su o giù. Toccare il controllo di riordino sposta la traccia in cima all'elenco. Per uscire dalla modalità di selezione e applicare le modifiche, tocca **Fatto**.
 
-Per un flusso di lavoro ancora più semplice su playlist lunghe, scegli Altre Azioni → Riordina Brani per entrare in modalità dedicata di riordino tramite trascinamento.
+Per un flusso di lavoro ancora più semplice su playlist lunghe, scegli Altre azioni → Cambiare l'ordine delle canzoni per entrare in modalità dedicata di riordino tramite trascinamento.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Riordina Brani in una Playlist" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -115,15 +115,15 @@ Per un flusso di lavoro ancora più semplice su playlist lunghe, scegli Altre Az
 
 ## Modifica dell'Immagine di Copertina della Playlist
 
-Per cambiare l'immagine di copertina di una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Modifica Immagine**. Scegli un'immagine dalle fonti disponibili (Foto, File, cloud storage, o un artwork generato da una traccia nella playlist), poi conferma toccando **Fine**.
+Per cambiare l'immagine di copertina di una playlist, tocca il pulsante **"..."** nell'angolo in alto a destra e seleziona **Modificare immagine**. Scegli un'immagine dalle fonti disponibili (Foto, File, cloud storage, o un artwork generato da una traccia nella playlist), poi conferma toccando **Fatto**.
 
 ## Aggiungere Brani a una Playlist
 
-Apri la playlist e tocca il pulsante **"..."** nell'angolo in alto a destra, poi seleziona **Aggiungi Brani** per aprire un dialogo. Scegli le tracce che vuoi aggiungere e conferma toccando **Fine**.
+Apri la playlist e tocca il pulsante **"..."** nell'angolo in alto a destra, poi seleziona **Aggiungere canzoni** per aprire un dialogo. Scegli le tracce che vuoi aggiungere e conferma toccando **Fatto**.
 
 ## Eliminare più Brani da una Playlist
 
-Apri la playlist, tocca il pulsante **"..."** nell'angolo in alto a destra, e seleziona **Seleziona** per entrare in modalità di selezione. Scegli le tracce che vuoi eliminare e tocca **Elimina dalla Playlist** in fondo allo schermo. Conferma toccando **Fine**.
+Apri la playlist, tocca il pulsante **"..."** nell'angolo in alto a destra, e seleziona **Seleziona** per entrare in modalità di selezione. Scegli le tracce che vuoi eliminare e tocca **Eliminare dalla playlist** in fondo allo schermo. Conferma toccando **Fatto**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Modalità di Selezione nella Schermata Dettaglio Playlist" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -133,18 +133,18 @@ Apri la playlist, tocca il pulsante **"..."** nell'angolo in alto a destra, e se
 
 Ogni traccia in una playlist ha un elenco di azioni, accessibile toccando il pulsante **"..."**. Se non riesci a vedere tutte le azioni, scorri verso il basso per visualizzarle. Puoi eliminare la traccia dalla playlist, scaricarla, modificare i tag audio e altro.
 
-- **Riproduci Successivo** — aggiunge la traccia in cima alla coda del lettore.
-- **Riproduci Dopo** — aggiunge la traccia in fondo alla coda del lettore.
-- **Aggiungi a una Playlist** — aggiunge la traccia a un'altra playlist.
-- **Aggiungi ai Preferiti** — segna la traccia come preferita per un accesso rapido.
-- **Scarica** — rende la traccia disponibile offline.
+- **Riprodurre dopo** — aggiunge la traccia in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge la traccia in fondo alla coda del lettore.
+- **Aggiungere alla playlist** — aggiunge la traccia a un'altra playlist.
+- **Aggiungere ai preferiti** — segna la traccia come preferita per un accesso rapido.
+- **Scaricare** — rende la traccia disponibile offline.
 - **Modifica Tag Audio** — apre l'editor di tag integrato per modificare i metadati della traccia.
-- **Apri In** — esporta la traccia e la apre in un'altra app.
-- **Mostra nella Cartella** — mostra la cartella dove si trova il file audio.
+- **Aprire in** — esporta la traccia e la apre in un'altra app.
+- **Mostrare nella cartella** — mostra la cartella dove si trova il file audio.
 - **Mostra nel Finder** — per i file importati dal tuo Mac, mostra la cartella dove si trova il file audio sul tuo Mac.
-- **Elimina dalla Playlist** — elimina la traccia dalla playlist.
-- **Elimina dal Servizio Cloud** — elimina la traccia dalla playlist e dal servizio cloud associato. **Questa azione non può essere annullata.**
-- **Elimina dalla Libreria Musicale** — elimina la traccia dalla libreria musicale, lasciando il file nello storage intatto.
+- **Eliminare dalla playlist** — elimina la traccia dalla playlist.
+- **Eliminare dallo spazio di archiviazione cloud** — elimina la traccia dalla playlist e dal servizio cloud associato. **Questa azione non può essere annullata.**
+- **Eliminare dalla libreria** — elimina la traccia dalla libreria musicale, lasciando il file nello storage intatto.
 
 ## Accessibilità
 
@@ -153,7 +153,7 @@ Flacbox è completamente accessibile con la tecnologia **VoiceOver**, garantendo
 ### Regolare la Posizione di un Brano in una Playlist con VoiceOver
 
 1. Apri una playlist e tocca il pulsante **Altro**.
-2. Seleziona **Cambia Ordine Brani**. La vista passa in modalità modifica.
+2. Seleziona **Cambiare l'ordine delle canzoni**. La vista passa in modalità modifica.
 3. Tocca l'icona dell'indicatore di riordino vicino al titolo del brano per dargli focus.
 4. **Tocca due volte** rapidamente l'icona dell'indicatore di riordino. Al secondo tocco, non rilasciare il dito — tienilo finché non senti un suono che indica che la cella è pronta per essere spostata.
 5. Ora puoi spostare la cella nella sua nuova posizione.

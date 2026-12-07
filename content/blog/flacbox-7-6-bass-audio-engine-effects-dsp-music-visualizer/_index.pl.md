@@ -1,7 +1,7 @@
 ---
 title: "Flacbox 7.6: nowy silnik audio BASS, efekty, DSP i wizualizator muzyki na żywo"
 date: 2026-07-23T00:00:00+02:00
-description: "Flacbox 7.6 na iPhone'a, iPada i Maca dodaje profesjonalny silnik audio BASS do odtwarzania bezstratnego i hi-res, automatyczne wyrównywanie głośności oparte na percepcji głośności, studyjny zestaw jedenastu efektów (pogłos, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, kompresor, rotacja stereo, crossfeed), procesor DSP z 14 filtrami, pełnoekranowy wizualizator muzyki w czasie rzeczywistym, odtwarzanie muzyki trackerowej i MOD (MOD, XM, IT, S3M, MTM, UMX, MO3), odświeżony wygląd efektów i korektora oraz usprawnienia CarPlay."
+description: "Flacbox 7.6 na iPhone'a, iPada i Maca dodaje profesjonalny silnik audio BASS do odtwarzania bezstratnego i hi-res, automatyczne wyrównywanie głośności oparte na percepcji głośności, studyjny zestaw jedenastu efektów (reverb, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, compressor, rotacja stereo, crossfeed), procesor DSP z 14 filtrami, pełnoekranowy wizualizator muzyki w czasie rzeczywistym, odtwarzanie muzyki trackerowej i MOD (MOD, XM, IT, S3M, MTM, UMX, MO3), odświeżony wygląd efektów i korektora oraz usprawnienia CarPlay."
 keywords: ["Flacbox 7.6", "aktualizacja Flacbox", "silnik audio BASS iPhone", "bezstratny odtwarzacz muzyki iOS", "odtwarzacz hi-res audio iPhone 2026", "odtwarzacz FLAC iPhone", "odtwarzacz DSD iOS", "odtwarzacz ALAC iPhone", "odtwarzacz APE iOS", "odtwarzacz MOD iPhone", "odtwarzacz muzyki trackerowej iOS", "odtwarzanie XM IT S3M na iPhone", "efekty audio w czasie rzeczywistym iOS", "pogłos delay chorus flanger phaser iPhone", "auto-wah distortion kompresor iOS", "crossfeed słuchawki iOS", "efekt audio rotacja stereo", "procesor DSP odtwarzacz muzyki iPhone", "parametryczny korektor filtry iOS", "bit crusher modulator kołowy iOS", "wizualizator muzyki iPhone", "wizualizator audio w czasie rzeczywistym iOS", "normalizacja głośności iPhone", "wyrównywanie głośności odtwarzacz muzyki", "kontrola wysokości i tempa iOS", "CarPlay odtwarzacz hi-res audio", "chmurowy odtwarzacz muzyki iOS 2026"]
 tags: ["Flacbox", "Flacbox 7.6", "Silnik audio BASS", "Efekty audio", "DSP", "Wizualizator muzyki", "Wyrównywanie głośności", "Normalizacja głośności", "Pogłos", "Delay", "Chorus", "Flanger", "Phaser", "Auto-Wah", "Distortion", "Kompresor", "Crossfeed", "Muzyka trackerowa", "MOD", "Korektor", "FLAC", "DSD", "ALAC", "APE", "CarPlay", "Hi-Res Audio", "Co nowego"]
 cascade:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**W skrócie:** [Flacbox 7.6](/products/flacbox) to nasza dotychczas największa aktualizacja odtwarzacza hi-res audio na iPhone'a, iPada i Maca, zbudowana wokół zupełnie nowego **silnika audio BASS™** do słuchania bezstratnego i w wysokiej rozdzielczości. Możesz wybrać silnik BASS™ jako alternatywny rdzeń odtwarzania, aby odblokować pełny łańcuch **efektów audio w czasie rzeczywistym**, **procesor DSP z 14 filtrami**, **pełnoekranowy wizualizator muzyki na żywo** oraz odtwarzanie klasycznej **muzyki trackerowej i MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). Aktualizacja dodaje także **automatyczne wyrównywanie głośności oparte na percepcji głośności**, **studyjny zestaw jedenastu efektów** (pogłos, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, kompresor, rotacja stereo i crossfeed), **odświeżony wygląd efektów i korektora** z nowoczesnymi suwakami w stylu szkła oraz **usprawnienia CarPlay**, w tym ustawienia DSP w samochodzie oraz dokładniejsze sterowanie na ekranie blokady, zegarku i w samochodzie. Pod maską: bardziej niezawodne podstawy strumieniowania, lepsza obsługa typów plików, szersza lokalizacja oraz wiele poprawek stabilności i wydajności.
+**W skrócie:** [Flacbox 7.6](/products/flacbox) to nasza dotychczas największa aktualizacja odtwarzacza hi-res audio na iPhone'a, iPada i Maca, zbudowana wokół zupełnie nowego **silnika audio BASS™** do słuchania bezstratnego i w wysokiej rozdzielczości. Możesz wybrać silnik BASS™ jako alternatywny rdzeń odtwarzania, aby odblokować pełny łańcuch **efektów audio w czasie rzeczywistym**, **procesor DSP z 14 filtrami**, **pełnoekranowy wizualizator muzyki na żywo** oraz odtwarzanie klasycznej **muzyki trackerowej i MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). Aktualizacja dodaje także **automatyczne wyrównywanie głośności oparte na percepcji głośności**, **studyjny zestaw jedenastu efektów** (reverb, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, compressor, rotacja stereo i crossfeed), **odświeżony wygląd efektów i korektora** z nowoczesnymi suwakami w stylu szkła oraz **usprawnienia CarPlay**, w tym ustawienia DSP w samochodzie oraz dokładniejsze sterowanie na ekranie blokady, zegarku i w samochodzie. Pod maską: bardziej niezawodne podstawy strumieniowania, lepsza obsługa typów plików, szersza lokalizacja oraz wiele poprawek stabilności i wydajności.
 
 ---
 
@@ -47,16 +47,16 @@ W przypadku Twoich **plików lokalnych Flacbox wstępnie skanuje Twoją bibliote
 
 Cztery presety obejmują najczęstsze przypadki:
 
-- **Łagodny** — delikatne wyrównywanie (cel −20 LUFS, do +6 dB wzmocnienia).
-- **Standardowy** — domyślny, głośność w stylu streamingowym (cel −16 LUFS, do +12 dB wzmocnienia dla cichych utworów).
-- **Mocny** — agresywne dopasowanie dla bardzo zróżnicowanych bibliotek (cel −14 LUFS, do +18 dB).
-- **Nocny** — cichszy i spójny do wieczornego słuchania na niskiej głośności (cel −23 LUFS).
+- **Light** — delikatne wyrównywanie (cel −20 LUFS, do +6 dB wzmocnienia).
+- **Standard** — domyślny, głośność w stylu streamingowym (cel −16 LUFS, do +12 dB wzmocnienia dla cichych utworów).
+- **Strong** — agresywne dopasowanie dla bardzo zróżnicowanych bibliotek (cel −14 LUFS, do +18 dB).
+- **Night** — cichszy i spójny do wieczornego słuchania na niskiej głośności (cel −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Nowy zestaw efektów audio
 
 Flacbox 7.6 dodaje zestaw **jedenastu efektów audio w czasie rzeczywistym**, które możesz zestawiać i dostrajać podczas odtwarzania muzyki. Każdy efekt działa na żywo wewnątrz silnika BASS™, więc obejmuje wszystko, czego słuchasz, bez ponownego kodowania plików. Każdy efekt ma **własny dedykowany ekran, bibliotekę presetów oraz natychmiastowe przełączanie wł./wył.**, więc możesz odsłuchać brzmienie jednym dotknięciem i równie szybko je wyłączyć.
 
-- **Pogłos** — dodaje wrażenie przestrzeni, od ciasnego pomieszczenia po dużą salę.
+- **Reverb** — dodaje wrażenie przestrzeni, od ciasnego pomieszczenia po dużą salę.
 - **Delay** — klasyczne echo z regulowanym czasem i sprzężeniem zwrotnym.
 - **Echo wielokrotne** — warstwowe, rytmiczne powtórzenia dla bogatszego echa niż pojedyncza linia delay.
 - **Chorus** — pogrubia i poszerza brzmienie, mieszając lekko rozstrojone kopie.
@@ -64,7 +64,7 @@ Flacbox 7.6 dodaje zestaw **jedenastu efektów audio w czasie rzeczywistym**, kt
 - **Phaser** — płynny, wirujący ruch w całym spektrum częstotliwości.
 - **Auto-wah** — filtr sterowany obwiednią, reagujący na dynamikę muzyki.
 - **Distortion** — od subtelnego ciepła i chropowatości po pełny charakter lo-fi.
-- **Kompresor** — wyrównuje głośne i ciche fragmenty, dając bardziej kontrolowane, wyeksponowane brzmienie.
+- **Compressor** — wyrównuje głośne i ciche fragmenty, dając bardziej kontrolowane, wyeksponowane brzmienie.
 - **Rotacja stereo** — przemieszcza dźwięk w polu stereo, tworząc przestrzenny, ruchomy obraz.
 - **Crossfeed** — miesza po trochu każdego kanału z drugim, dzięki czemu nagrania z ostrym panoramowaniem brzmią **bardziej naturalnie w słuchawkach**, bliżej temu, jak słyszysz prawdziwe głośniki w pomieszczeniu.
 
@@ -77,19 +77,19 @@ Dla słuchaczy, którzy chcą sięgnąć głębiej, Flacbox 7.6 wprowadza **proc
 14 filtrów DSP w czasie rzeczywistym to:
 
 1. **Gain** — regulacja poziomu dla łańcucha.
-2. **Filtr dolnoprzepustowy** — obcina wysokie częstotliwości powyżej wybranej częstotliwości.
-3. **Filtr górnoprzepustowy** — obcina niskie częstotliwości poniżej wybranej częstotliwości.
-4. **Filtr pasmowoprzepustowy** — zachowuje pasmo i usuwa resztę.
-5. **Filtr zaporowy (notch)** — chirurgicznie usuwa wąską, problematyczną częstotliwość.
-6. **Korektor typu peaking** — wzmacnia lub obniża pasmo w kształcie dzwonu.
-7. **Korektor typu low-shelf** — kształtuje wszystko poniżej częstotliwości (kontrola basu).
-8. **Korektor typu high-shelf** — kształtuje wszystko powyżej częstotliwości (kontrola sopranu).
-9. **Saturacja soft-clip** — delikatne, muzyczne ciepło i głośność.
+2. **Low-pass filter** (filtr dolnoprzepustowy) — obcina wysokie częstotliwości powyżej wybranej częstotliwości.
+3. **High-pass filter** (filtr górnoprzepustowy) — obcina niskie częstotliwości poniżej wybranej częstotliwości.
+4. **Band-pass filter** (filtr pasmowoprzepustowy) — zachowuje pasmo i usuwa resztę.
+5. **Notch filter** (filtr zaporowy) — chirurgicznie usuwa wąską, problematyczną częstotliwość.
+6. **Peaking EQ** — wzmacnia lub obniża pasmo w kształcie dzwonu.
+7. **Low-shelf EQ** — kształtuje wszystko poniżej częstotliwości (kontrola basu).
+8. **High-shelf EQ** — kształtuje wszystko powyżej częstotliwości (kontrola sopranu).
+9. **Soft-clip saturation** (saturacja) — delikatne, muzyczne ciepło i głośność.
 10. **Bit crusher** — celowe lo-fi, retro cyfrowy charakter.
 11. **Tremolo** — rytmiczna modulacja głośności.
 12. **Delay** — echo na poziomie DSP, które możesz umieścić w dowolnym miejscu łańcucha.
-13. **Modulator kołowy (ring modulator)** — metaliczne, dzwonkowe, eksperymentalne faktury.
-14. **Szerokość stereo** — zawężaj lub poszerzaj obraz stereo.
+13. **Ring modulator** (modulator kołowy) — metaliczne, dzwonkowe, eksperymentalne faktury.
+14. **Stereo width** (szerokość stereo) — zawężaj lub poszerzaj obraz stereo.
 
 Wraz z [10-pasmowym korektorem](#refreshed-design) i [zestawem efektów](#new-audio-effects-suite) procesor DSP zamienia Flacbox w prawdziwą **mobilną stację roboczą audio** dla Twojej biblioteki bezstratnej.
 
@@ -140,7 +140,7 @@ Dziękujemy za korzystanie z Flacbox. Twoja muzyka teraz świetnie brzmi i świe
 ## Najczęściej zadawane pytania
 
 {{% ls-details title="Co nowego w Flacbox 7.6?" closed="true" %}}
-Flacbox 7.6 dodaje nowy profesjonalny **silnik audio BASS™**, który możesz wybrać jako alternatywny rdzeń odtwarzania, **automatyczne wyrównywanie głośności oparte na percepcji głośności**, **studyjny zestaw jedenastu efektów** (pogłos, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, kompresor, rotacja stereo i crossfeed), **procesor DSP z 14 filtrami w czasie rzeczywistym**, **pełnoekranowy wizualizator muzyki w czasie rzeczywistym**, natywne odtwarzanie **muzyki trackerowej i MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3), **odświeżony wygląd efektów i korektora** oraz **usprawnienia CarPlay**. Zawiera też bardziej niezawodne podstawy strumieniowania, lepszą obsługę typów plików, szerszą lokalizację oraz wiele poprawek stabilności i wydajności.
+Flacbox 7.6 dodaje nowy profesjonalny **silnik audio BASS™**, który możesz wybrać jako alternatywny rdzeń odtwarzania, **automatyczne wyrównywanie głośności oparte na percepcji głośności**, **studyjny zestaw jedenastu efektów** (reverb, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, compressor, rotacja stereo i crossfeed), **procesor DSP z 14 filtrami w czasie rzeczywistym**, **pełnoekranowy wizualizator muzyki w czasie rzeczywistym**, natywne odtwarzanie **muzyki trackerowej i MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3), **odświeżony wygląd efektów i korektora** oraz **usprawnienia CarPlay**. Zawiera też bardziej niezawodne podstawy strumieniowania, lepszą obsługę typów plików, szerszą lokalizację oraz wiele poprawek stabilności i wydajności.
 {{% /ls-details %}}
 
 {{% ls-details title="Czym jest nowy silnik audio BASS™ w Flacbox?" closed="true" %}}
@@ -152,11 +152,11 @@ Flacbox pozostaje odtwarzaczem hi-res i bezstratnym, obsługując **FLAC, DSD, A
 {{% /ls-details %}}
 
 {{% ls-details title="Jak działa automatyczne wyrównywanie głośności w Flacbox?" closed="true" %}}
-Flacbox 7.6 wykorzystuje **pomiar głośności EBU R128** (standard ITU-R BS.1770), aby utrzymać utwory z różnych albumów na spójnym, postrzeganym poziomie głośności, dzięki czemu nie musisz regulować głośności między utworami. W przypadku **plików lokalnych Twoja biblioteka jest wstępnie skanowana**, więc odtwarzanie rozpoczyna się już wyrównane — nie ma opóźnienia, gdy aplikacja mierzy głośność po rozpoczęciu utworu. Dostępne są cztery presety — **Łagodny** (−20 LUFS), **Standardowy** (−16 LUFS), **Mocny** (−14 LUFS) i **Nocny** (−23 LUFS) — i działa to w mieszanych bibliotekach, składankach oraz sesjach odtwarzania losowego.
+Flacbox 7.6 wykorzystuje **pomiar głośności EBU R128** (standard ITU-R BS.1770), aby utrzymać utwory z różnych albumów na spójnym, postrzeganym poziomie głośności, dzięki czemu nie musisz regulować głośności między utworami. W przypadku **plików lokalnych Twoja biblioteka jest wstępnie skanowana**, więc odtwarzanie rozpoczyna się już wyrównane — nie ma opóźnienia, gdy aplikacja mierzy głośność po rozpoczęciu utworu. Dostępne są cztery presety — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) i **Night** (−23 LUFS) — i działa to w mieszanych bibliotekach, składankach oraz sesjach odtwarzania losowego.
 {{% /ls-details %}}
 
 {{% ls-details title="Jakie efekty audio są w Flacbox 7.6?" closed="true" %}}
-Jedenaście efektów w czasie rzeczywistym, które możesz zestawiać i dostrajać podczas odtwarzania muzyki: **pogłos, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, kompresor, rotacja stereo i crossfeed**. Każdy efekt ma **własny ekran, bibliotekę presetów oraz natychmiastowe przełączanie wł./wył.**, a Flacbox zapamiętuje Twoje ustawienia między sesjami. W szczególności crossfeed sprawia, że nagrania z ostrym panoramowaniem brzmią bardziej naturalnie w słuchawkach.
+Jedenaście efektów w czasie rzeczywistym, które możesz zestawiać i dostrajać podczas odtwarzania muzyki: **reverb, delay, echo wielokrotne, chorus, flanger, phaser, auto-wah, distortion, compressor, rotacja stereo i crossfeed**. Każdy efekt ma **własny ekran, bibliotekę presetów oraz natychmiastowe przełączanie wł./wył.**, a Flacbox zapamiętuje Twoje ustawienia między sesjami. W szczególności crossfeed sprawia, że nagrania z ostrym panoramowaniem brzmią bardziej naturalnie w słuchawkach.
 {{% /ls-details %}}
 
 {{% ls-details title="Czym jest procesor DSP i jakie filtry zawiera?" closed="true" %}}

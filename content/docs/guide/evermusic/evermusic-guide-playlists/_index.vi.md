@@ -14,7 +14,7 @@ readingTime: 6
 
 ## Tổng quan
 
-Phần Danh sách phát cung cấp cho bạn các công cụ để tổ chức các bài hát thành danh sách. Nó bao gồm chế độ xem nội dung hiển thị tất cả danh sách phát bạn đã tạo, nút «...» trong thanh điều hướng cung cấp các hành động liên quan đến danh sách phát, và thanh công cụ điều hướng với các nút «Tìm kiếm», «Phát tất cả» và «Phát ngẫu nhiên tất cả». Hơn nữa, mỗi danh sách phát riêng lẻ cũng có nút «...» gần tiêu đề danh sách phát, cung cấp nhiều hành động cụ thể cho danh sách phát đó.
+Phần Danh sách phát cung cấp cho bạn các công cụ để tổ chức các bài hát thành danh sách. Nó bao gồm chế độ xem nội dung hiển thị tất cả danh sách phát bạn đã tạo, nút «...» trong thanh điều hướng cung cấp các hành động liên quan đến danh sách phát, và thanh công cụ điều hướng với các nút «Tìm kiếm», «Phát tất cả» và «Xáo trộn tất cả». Hơn nữa, mỗi danh sách phát riêng lẻ cũng có nút «...» gần tiêu đề danh sách phát, cung cấp nhiều hành động cụ thể cho danh sách phát đó.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình Danh sách phát Evermusic" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-main.webp" >}}
@@ -35,7 +35,7 @@ Phần Danh sách phát cung cấp cho bạn các công cụ để tổ chức c
 - **Tệp trên iPhone/iPad/Mac này**: Tệp âm thanh nằm trong các thư mục khác trên thiết bị của bạn, bên ngoài ứng dụng.
 - **Kết nối**: Tệp trực tuyến được lưu trữ trong các dịch vụ lưu trữ đám mây đã kết nối.
 
-Theo mặc định, bạn chỉ có thể thêm một bài hát vào danh sách phát một lần. Để cho phép các bài hát trùng lặp trong danh sách phát, hãy bật tính năng này trong Cài đặt ứng dụng - Thư viện nhạc - Danh sách phát - Bản sao trong danh sách phát - Bật.
+Theo mặc định, bạn chỉ có thể thêm một bài hát vào danh sách phát một lần. Để cho phép các bài hát trùng lặp trong danh sách phát, hãy bật tính năng này trong Cài đặt ứng dụng - Thư viện - Danh sách phát - Trùng lặp trong danh sách phát - Bật.
 
 ## Nhập Danh sách phát
 
@@ -59,7 +59,7 @@ Hãy chọn bộ nhớ đám mây đã kết nối và mở thư mục chứa t�
 
 ## Màn hình Chi tiết Danh sách phát
 
-Khi bạn mở một danh sách phát, «Màn hình chi tiết danh sách phát» xuất hiện. Trên màn hình này, bạn sẽ thấy nút «...» ở góc trên bên phải với các tùy chọn danh sách phát và ba nút bên dưới hình ảnh bìa: «Tìm kiếm», «Tiếp tục phát lại», «Phát tất cả» và «Phát ngẫu nhiên tất cả». Ngoài ra còn có hộp kiểm «Chế độ ngoại tuyến».
+Khi bạn mở một danh sách phát, «Màn hình chi tiết danh sách phát» xuất hiện. Trên màn hình này, bạn sẽ thấy nút «...» ở góc trên bên phải với các tùy chọn danh sách phát và ba nút bên dưới hình ảnh bìa: «Tìm kiếm», «Tiếp tục phát lại», «Phát tất cả» và «Xáo trộn tất cả». Ngoài ra còn có hộp kiểm «Chế độ ngoại tuyến».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình Chi tiết Danh sách phát" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-detail-screen.webp" >}}
@@ -68,7 +68,7 @@ Khi bạn mở một danh sách phát, «Màn hình chi tiết danh sách phát�
 - **Tiếp tục phát lại**: Khôi phục vị trí phát lại cho danh sách phát này.
 - **Tìm kiếm**: Thực hiện tìm kiếm trong danh sách phát hiện tại.
 - **Phát tất cả**: Thêm tất cả bài hát từ danh sách phát hiện tại vào hàng đợi trình phát.
-- **Phát ngẫu nhiên tất cả**: Tương tự «Phát tất cả», nhưng xáo trộn các bài hát trước khi thêm chúng vào hàng đợi trình phát âm thanh.
+- **Xáo trộn tất cả**: Tương tự «Phát tất cả», nhưng xáo trộn các bài hát trước khi thêm chúng vào hàng đợi trình phát âm thanh.
 - **Chế độ ngoại tuyến**: Tải xuống tất cả bài hát từ danh sách phát này vào tệp cục bộ. Bất kỳ mục mới nào được thêm vào danh sách phát sẽ được tự động tải xuống.
 
 ## Thêm Hành động cho Danh sách phát trên Màn hình Danh sách phát
@@ -80,8 +80,8 @@ Bạn có thể truy cập các hành động cho một danh sách phát bằng 
 - **Phát sau:** Thêm bài hát của danh sách phát vào cuối hàng đợi trình phát hiện có.
 - **Chỉnh sửa hình ảnh:** Chỉnh sửa hình ảnh bìa của danh sách phát.
 - **Bật chế độ ngoại tuyến:** Bật chế độ ngoại tuyến cho danh sách phát. Trong trường hợp này, cả bài hát hiện có và mới sẽ được tải xuống tự động. Đọc thêm về chế độ ngoại tuyến [tại đây](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Xuất danh sách bài hát:** Bạn có thể xuất danh sách phát này sang các định dạng khác nhau như mô tả [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Thêm vào lưu trữ:** Bạn có thể lưu trữ danh sách phát này bao gồm tệp m3u, ảnh bìa và tất cả bài hát như mô tả [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Xuất danh sách:** Bạn có thể xuất danh sách phát này sang các định dạng khác nhau như mô tả [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Thêm vào kho lưu trữ:** Bạn có thể lưu trữ danh sách phát này bao gồm tệp m3u, ảnh bìa và tất cả bài hát như mô tả [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
 - **Thêm bài hát:** Thêm nhiều bài hát hơn vào danh sách phát hiện tại.
 - **Đổi tên:** Đổi tên danh sách phát.
 - **Xóa danh sách phát:** Xóa danh sách phát khỏi Thư viện nhạc. Xin lưu ý rằng hành động này không thể hoàn tác.
@@ -98,12 +98,12 @@ Bạn có thể truy cập các hành động cho một danh sách phát bằng 
 - **Phát tiếp theo:** Thêm bài hát của danh sách phát vào đầu hàng đợi trình phát hiện có.
 - **Phát sau:** Thêm bài hát của danh sách phát vào cuối hàng đợi trình phát hiện có.
 - **Thêm bài hát:** Thêm bài hát mới vào danh sách phát.
-- **Sắp xếp lại bài hát:** Thay đổi thứ tự bài hát trong danh sách phát theo cách thủ công bằng kéo và thả.
+- **Thay đổi thứ tự bài hát:** Thay đổi thứ tự bài hát trong danh sách phát theo cách thủ công bằng kéo và thả.
 - **Đổi tên:** Đổi tên danh sách phát hiện tại.
 - **Chỉnh sửa hình ảnh:** Chỉnh sửa ảnh bìa album cho danh sách phát hiện tại.
-- **Xuất danh sách bài hát:** Xuất danh sách phát này sang các định dạng khác nhau. Bạn có thể đọc thêm [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Thêm vào lưu trữ:** Nén danh sách phát hiện tại bao gồm tất cả bài hát và tệp m3u. Bạn có thể đọc thêm [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sắp xếp:** Thay đổi thứ tự bài hát trong danh sách phát. Các tùy chọn sắp xếp bao gồm «Tiêu đề bài hát», «Số bài hát», «Album», «Nghệ sĩ», «Nghệ sĩ album», «Thể loại», «Nhạc sĩ», «Đánh giá», «Năm», «Nhịp điệu mỗi phút», «Thời lượng», «Tên tệp», «Ngày chỉnh sửa tệp», «Ngày tạo tệp» và «Thủ công». Tùy chọn sắp xếp «Thủ công» cho phép sắp xếp lại bài hát theo cách thủ công bằng kéo và thả.
+- **Xuất danh sách:** Xuất danh sách phát này sang các định dạng khác nhau. Bạn có thể đọc thêm [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Thêm vào kho lưu trữ:** Nén danh sách phát hiện tại bao gồm tất cả bài hát và tệp m3u. Bạn có thể đọc thêm [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Sắp xếp:** Thay đổi thứ tự bài hát trong danh sách phát. Các tùy chọn sắp xếp bao gồm «Tiêu đề của bản nhạc», «Số thứ tự bản nhạc», «Album», «Nghệ sĩ», «Nghệ sĩ album», «Thể loại», «Nhạc sĩ», «Đánh giá», «Năm», «Nhịp điệu mỗi phút», «Thời lượng», «Tên tệp», «Ngày chỉnh sửa tệp», «Ngày tạo tệp» và «Thủ công». Tùy chọn sắp xếp «Thủ công» cho phép sắp xếp lại bài hát theo cách thủ công bằng kéo và thả.
 - **Tìm kiếm:** Tìm kiếm một bài hát cụ thể trong danh sách phát hiện tại.
 - **Lưới/Danh sách:** Thay đổi cách trình bày bố cục màn hình.
 - **Xóa danh sách phát:** Xóa danh sách phát khỏi Thư viện nhạc. Quan trọng là hành động này không xóa bài hát khỏi bộ nhớ của bạn và không thể hoàn tác.
@@ -143,15 +143,15 @@ Mỗi bài hát trong danh sách phát có danh sách hành động, có thể t
 - **Phát tiếp theo:** Thêm bài hát vào đầu hàng đợi trình phát.
 - **Phát sau:** Thêm bài hát vào cuối hàng đợi trình phát.
 - **Thêm vào danh sách phát:** Thêm bài hát vào một danh sách phát.
-- **Thêm vào yêu thích:** Đánh dấu bài hát là yêu thích để truy cập nhanh.
-- **Tải xuống:** Làm cho bài hát có thể sử dụng ngoại tuyến. Nó sẽ xuất hiện trong hàng đợi chuyển và tab «Tệp cục bộ» trong phần «Nhạc đã tải xuống» của Thư viện nhạc.
+- **Thêm vào danh sách yêu thích:** Đánh dấu bài hát là yêu thích để truy cập nhanh.
+- **Tải xuống:** Làm cho bài hát có thể sử dụng ngoại tuyến. Nó sẽ xuất hiện trong hàng đợi chuyển, tab «Tệp cục bộ» và phần «Tệp cục bộ» của Thư viện.
 - **Chỉnh sửa thẻ âm thanh:** Mở trình chỉnh sửa thẻ tích hợp để thay đổi siêu dữ liệu bài hát.
 - **Mở trong:** Xuất bài hát và mở nó trong ứng dụng khác.
 - **Hiển thị trong thư mục:** Hiển thị thư mục lưu tệp âm thanh.
 - **Hiển thị trong Finder:** Đối với các tệp được nhập từ Mac, hành động này hiển thị thư mục chứa tệp âm thanh trên máy tính Mac của bạn.
 - **Xóa khỏi danh sách phát:** Xóa bài hát khỏi danh sách phát.
-- **Xóa khỏi dịch vụ đám mây:** Xóa bài hát khỏi danh sách phát và dịch vụ đám mây liên quan. Xin lưu ý rằng hành động này không thể hoàn tác.
-- **Xóa khỏi thư viện nhạc:** Xóa bài hát khỏi thư viện nhạc, để nguyên tệp trên bộ nhớ.
+- **Xóa khỏi bộ nhớ đám mây:** Xóa bài hát khỏi danh sách phát và dịch vụ đám mây liên quan. Xin lưu ý rằng hành động này không thể hoàn tác.
+- **Xóa khỏi thư viện:** Xóa bài hát khỏi thư viện nhạc, để nguyên tệp trên bộ nhớ.
 
 ## Khả năng truy cập
 
@@ -160,7 +160,7 @@ Mỗi bài hát trong danh sách phát có danh sách hành động, có thể t
 Để điều chỉnh vị trí bài hát trong danh sách phát bằng VoiceOver:
 
 1. Mở danh sách phát và nhấn nút «Thêm».
-2. Chọn «Thay đổi Thứ tự Bài hát». Chế độ xem sẽ chuyển sang chế độ chỉnh sửa.
+2. Chọn «Thay đổi thứ tự bài hát». Chế độ xem sẽ chuyển sang chế độ chỉnh sửa.
 3. Nhấn biểu tượng chỉ báo sắp xếp lại gần tiêu đề bài hát để tập trung vào nó.
 4. Nhấn đúp nhanh vào biểu tượng chỉ báo sắp xếp lại. Ở lần nhấn thứ hai, đừng thả ngón tay — giữ cho đến khi bạn nghe thấy âm thanh cho biết ô đã sẵn sàng để di chuyển.
 5. Bây giờ, bạn có thể di chuyển ô sang vị trí mới.

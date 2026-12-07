@@ -2,10 +2,10 @@
 title: "Médialejátszó"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Ismerje meg, hogyan használhatja az Evervideo médialejátszóját iPhone-on, iPaden és Macon. Kép-a-képben, hardveres H.264 / HEVC dekódolás, hang- és videóegyenlítők, elsődleges és másodlagos feliratok, hang- és videósáv-kiválasztás, videó méretezés és forgatás, lejátszási sebesség, elalvásidőzítő, AirPlay 2, Google Chromecast, RTSP streamek és a kompakt, mindig látható lejátszó."
+description: "Ismerje meg, hogyan használhatja az Evervideo médialejátszóját iPhone-on, iPaden és Macon. Kép a képben, hardveres H.264 / HEVC dekódolás, hang- és videóegyenlítők, beágyazott és külső feliratok, hang- és videósáv-kiválasztás, videó méretezés és forgatás, lejátszási sebesség, elalvásidőzítő, AirPlay 2, Google Chromecast, RTSP streamek és a kompakt, mindig látható lejátszó."
 keywords: [
   "Evervideo lejátszó útmutató", "videólejátszó beállítások", "Evervideo egyenlítő",
-  "Kép-a-képben iPhone", "PiP videó iPad", "PiP videó Mac",
+  "Kép a képben iPhone", "PiP videó iPad", "PiP videó Mac",
   "AirPlay 2 videó", "Google Chromecast videó",
   "videófelirat iPhone", "külső SRT feliratok",
   "ASS SSA feliratlejátszó", "libass iOS",
@@ -54,16 +54,16 @@ A lejátszóképernyő alján Lejátszás, Szünet, Következő és Előző gomb
 
 Érintse meg az ismétlés gombot az ismétlési módok váltogatásához:
 
-- **Összes ismétlése** — a sor összes videóját ismételve lejátssza.
-- **Egy ismétlése** — csak az aktuális videót ismétli.
-- **Ismétlés leállítása** — szünetel, amikor az aktuális videó véget ér.
-- **Nincs ismétlés** — a sort egyszer lejátssza ismétlés nélkül.
+- **Ismétlés: Összes** — a sor összes videóját ismételve lejátssza.
+- **Ismétlés: Egy** — csak az aktuális videót ismétli.
+- **Ismétlés: Leállítás** — a lejátszás leáll, amikor a sor véget ér.
+- **Ismétlés: Deaktiválva** — a sorban lévő videók nem ismétlődnek.
 
 Használja a **Keverés** gombot a videók sorrendjének véletlenszerűsítéséhez.
 
-## Kép-a-képben (PiP)
+## Kép a képben (PiP)
 
-iPhone-on és iPaden az Evervideo teljes mértékben támogatja a Kép-a-képben (PiP) funkciót. Érintse meg a PiP ikont a lejátszóképernyőn, vagy egyszerűen húzza az Evervideót a háttérbe — a videó folytatódik egy lebegő ablakban minden más alkalmazás felett. Húzza a lebegő ablakot bármelyik sarokba; csippentsen az átméretezéshez; érintse meg egyszer az alapvető lejátszás / szünet / ugrás vezérlők megjelenítéséhez; érintse meg a kis kibontás gombot a teljes Evervideo visszatéréséhez.
+iPhone-on és iPaden az Evervideo teljes mértékben támogatja a Kép a képben (PiP) funkciót. Érintse meg a PiP ikont a lejátszóképernyőn, vagy egyszerűen húzza az Evervideót a háttérbe — a videó folytatódik egy lebegő ablakban minden más alkalmazás felett. Húzza a lebegő ablakot bármelyik sarokba; csippentsen az átméretezéshez; érintse meg egyszer az alapvető lejátszás / szünet / ugrás vezérlők megjelenítéséhez; érintse meg a kis kibontás gombot a teljes Evervideo visszatéréséhez.
 
 A PiP az Evervideo által lejátszott minden videoformátummal működik, beleértve a felhőről streamelt fájlokat és az RTSP streameket. A PiP a telefon zárolása közben is fut (az Auto-Lock beállításától függően).
 
@@ -85,30 +85,30 @@ Google Cast felhasználóknak a Cast ikon megjelenik a lejátszón. Érintse meg
 
 ## RTSP élő streamek
 
-Az Evervideo közvetlenül tud lejátszani RTSP forrásokat — IP kamerák, kaputelefon kamerák, IPTV streamek, közvetítési feedek és bármely más `rtsp://` URL. Adja hozzá a streamt RTSP kapcsolatként a Fájlok → Online linkek → Link hozzáadása menüpontban, majd érintse meg a megtekintés megkezdéséhez. Az RTSP streamek Kép-a-képben módban, a kompakt lejátszóban is működnek, és AirPlay 2-n és Chromecaston keresztül is leadhatók, mint egy normál videó.
+Az Evervideo közvetlenül tud lejátszani RTSP forrásokat — IP kamerák, kaputelefon kamerák, IPTV streamek, közvetítési feedek és bármely más `rtsp://` URL. Adja hozzá a streamt RTSP kapcsolatként a Fájlok → Online linkek → Link hozzáadása menüpontban, majd érintse meg a megtekintés megkezdéséhez. Az RTSP streamek Kép a képben módban, a kompakt lejátszóban is működnek, és AirPlay 2-n és Chromecaston keresztül is leadhatók, mint egy normál videó.
 
 ## Hangsáv-kiválasztás
 
-Több hangsávval rendelkező videókhoz (kommentár, alternatív szinkronizálás, rendező sávja) érintse meg a Több műveletek gombot a lejátszón, és válassza a Hangsáv lehetőséget — majd válassza ki a kívánt sávot. Ez elengedhetetlen idegen nyelvű filmekhez, BDMV / MKV fájlokhoz több szinkronizálással, valamint magyarázó sávokkal rendelkező oktatási tartalmakhoz.
+Több hangsávval rendelkező videókhoz (kommentár, alternatív szinkronizálás, rendező sávja) érintse meg a Hang- és videóbeállítások gombot a lejátszón, nyissa meg a Hang lapot, és válassza a Hangsáv lehetőséget — majd válassza ki a kívánt sávot. Ez elengedhetetlen idegen nyelvű filmekhez, BDMV / MKV fájlokhoz több szinkronizálással, valamint magyarázó sávokkal rendelkező oktatási tartalmakhoz.
 
 ## Videósáv-kiválasztás
 
-Egyes videófájlok több videóstreamet tartalmaznak (multi-szögű Blu-ray-k, alternatív verziók). Válassza a Videósáv lehetőséget a Több műveletek menüből, hogy lejátszás közben váltson közöttük.
+Egyes videófájlok több videóstreamet tartalmaznak (multi-szögű Blu-ray-k, alternatív verziók). Válassza a Videósáv lehetőséget a Hang- és videóbeállítások → Videó menüben, hogy lejátszás közben váltson közöttük.
 
 ## Feliratok — Belső és Külső
 
 Az Evervideo részletes irányítást biztosít a feliratok felett:
 
-- **Felirat sáv** — válasszon a fájlba beágyazott sávok közül.
-- **Külső feliratfájlok** — töltse be a `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlokat az eszközéről, iCloud Drive-ról vagy bármely csatlakoztatott felhőszolgáltatásból.
+- **Feliratsáv** — válasszon a fájlba beágyazott sávok közül.
+- **Feliratfájl** — töltse be a `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlokat az eszközéről, iCloud Drive-ról vagy bármely csatlakoztatott felhőszolgáltatásból.
 - **Libass renderelés** — fejlett ASS / SSA stílusozás (betűtípusok, színek, pozíciók, karaoke effektek) helyesen renderelve a beágyazott libass köszönhetően.
-- **Betűtípus-kiválasztás** — egyéni betűtípus az elsődleges feliratokhoz és külön a másodlagos feliratokhoz. Beépített betűtípusok és az eszközre telepített betűtípusok is elérhetők.
+- **Feliratok betűmérete** — válassza ki a feliratok megjelenítéséhez használt betűméretet.
 
-Mindezeket a Beállítások → Feliratok menüpontban konfigurálhatja lejátszás előtt, vagy a Több műveletek → Feliratok lehetőséget használhatja a lejátszóból menet közbeni váltáshoz.
+Mindezeket a Beállítások → Multimédiás lejátszó → Feliratok menüpontban konfigurálhatja lejátszás előtt, vagy a Hang- és videóbeállítások → Feliratok lehetőséget használhatja a lejátszóból menet közbeni váltáshoz.
 
 ## Hangegyenlítő
 
-Az Evervideo teljes hangegyenlítőt tartalmaz a videó hangsávok headfones, hangszórós vagy hi-fi beállítás szerint való hangolásához. Érintse meg az egyenlítő ikont a hangerő nézeten (vagy a Hangegyenlítő műveletet a lejátszó Több műveletek menüjében), kapcsolja be az egyenlítőt a jobb felső sarokban lévő kapcsolóval, majd válasszon egy előbeállítást vagy húzza a sávcsúszkákat saját előbeállítás készítéséhez. Az egyéni előbeállítások exportálhatók és importálhatók, így megoszthatja azokat eszközök között vagy biztonsági másolatot készíthet róluk.
+Az Evervideo teljes hangegyenlítőt tartalmaz a videó hangsávok headfones, hangszórós vagy hi-fi beállítás szerint való hangolásához. Érintse meg az egyenlítő ikont a hangerő nézeten (vagy a Hang- és videóbeállítások → Hang → Hangszínszabályzó lehetőséget), kapcsolja be az egyenlítőt a jobb felső sarokban lévő kapcsolóval, majd válasszon egy előbeállítást vagy húzza a sávcsúszkákat saját előbeállítás készítéséhez. Az egyéni előbeállítások exportálhatók és importálhatók, így megoszthatja azokat eszközök között vagy biztonsági másolatot készíthet róluk.
 
 ## Videóegyenlítő
 
@@ -122,22 +122,22 @@ A kép hangolásához az Evervideo egy dedikált videóegyenlítőt biztosít �
 
 Válassza ki, hogyan töltse be a videó a képernyőt:
 
-- **Illeszkedés** — megőrzi az eredeti képarányt; szükség esetén fekete sávok.
-- **Kitöltés** — kitölti a teljes képernyőt, szükség esetén levágva a videót.
-- **Nyújtás** — szükség esetén eltorzítva kinyújtja a videót a képernyő kitöltéséhez.
+- **Illesztés a képernyőhöz** — megőrzi az eredeti képarányt; szükség esetén fekete sávok.
+- **Képernyő kitöltése** — kitölti a teljes képernyőt, szükség esetén levágva a videót.
+- **Kitöltés nyújtással** — szükség esetén eltorzítva kinyújtja a videót a képernyő kitöltéséhez.
 - **Eredeti** — megtartja az natív felbontást 1:1 arányban.
 
 ## Videó forgatás
 
-Helytelen tájolással rögzített videókhoz válassza a **Több műveletek → Forgatás** lehetőséget, és válasszon **0°**, **90°**, **180°** vagy **270°** fokot a kép forgatásához anélkül, hogy elhagyná a lejátszót.
+Helytelen tájolással rögzített videókhoz válassza a **Hang- és videóbeállítások → Videó → Videó forgatási mód** lehetőséget, és válasszon **0°**, **90°**, **180°** vagy **270°** fokot a kép forgatásához anélkül, hogy elhagyná a lejátszót.
 
 ## Hardveres dekódolás (H.264 és HEVC)
 
-A Beállítások → Lejátszó → Videó menüpontban engedélyezheti / letilthatja a Hardveres dekódolás H.264 és Hardveres dekódolás H.265 (HEVC) funkciókat egymástól függetlenül. A hardveres dekódolás gyorsabb, kevesebb akkumulátort fogyaszt és kevésbé melegszik — de ritka esetekben (sérült fájlok, egzotikus profilok) előfordulhat, hogy le kell tiltania a hardveres dekódolást és vissza kell térnie a szoftveres FFmpeg dekódoláshoz. Az Evervideo lehetővé teszi ezt fájlonként a lejátszó Több műveletek menüjéből.
+Az Evervideo a támogatott eszközökön hardveresen dekódolja a H.264 és HEVC formátumot, minden mást pedig FFmpeg szoftveres dekódolással kezel. A hardveres dekódolás gyorsabb, kevesebb akkumulátort fogyaszt és kevésbé melegszik. Nincs beállítás az átkapcsolásához — az Evervideo a fájl és az eszköz alapján automatikusan választja ki a dekódert.
 
 ## VR 360°-os nézőpont
 
-Az Evervideo VR / 360°-os nézőpontot tartalmaz gömbös videofájlokhoz. Egy 360°-os videó lejátszásakor húzással körülnézhet, csippentéssel nagyíthat, és az Evervideo valós időben torzítja a renderelést.
+360°-os gömbvideók megtekintéséhez nyissa meg a lejátszón a **Hang- és videóbeállítások → Videó → Videó megjelenítési mód** menüt, és válassza a **VR mód** lehetőséget — az eszköz forgatása megváltoztatja a nézőszöget. A **VR Box mód** VR-headsethez osztja meg a képernyőt, a **Standard mód** pedig visszaállítja a hagyományos, sík nézetet. Ugyanez az opció a **Beállítások → Multimédiás lejátszó → Videó** menüben is elérhető.
 
 ## Lejátszási sebesség
 
@@ -157,7 +157,7 @@ A lejátszási sor megtekintéséhez érintse meg a sor gombot a lejátszón. A 
 
 ## Elalvásidőzítő
 
-Nyissa meg a Beállítások → Lejátszó → Elalvásidőzítő menüpontot, kapcsolja be, és válassza ki, mennyi ideig folytatódjon a lejátszás az automatikus leállítás előtt. Az Elalvásidőzítő gombot közvetlenül a fő lejátszóképernyőre is hozzáadhatja a Beállítások → Lejátszó → Személyre szabás → Fő képernyő műveletek menüpontban.
+Nyissa meg a Beállítások → Multimédiás lejátszó → Alvásidőzítő menüpontot, kapcsolja be, és válassza ki, mennyi ideig folytatódjon a lejátszás az automatikus leállítás előtt. Az Elalvásidőzítő gombot közvetlenül a fő lejátszóképernyőre is hozzáadhatja a Beállítások → Multimédiás lejátszó → Személyre szabás → Műveletek a főképernyőn menüpontban.
 
 ## Lejátszókönyvjelzők
 
@@ -165,7 +165,7 @@ Mentse el helyét hosszú videókban — előadások, video-hangoskönyvek, okta
 
 ## Több műveletek menü
 
-Érintse meg a **Több műveletek „..."** gombot a lejátszón további funkciók eléréséhez.
+Érintse meg a **További műveletek „..."** gombot a lejátszón további funkciók eléréséhez.
 
 - **Lejátszás folytatása** — a sor folytatása az utolsó pozícióból.
 - **Keresés** — adott videó keresése a sorban.
@@ -173,16 +173,11 @@ Mentse el helyét hosszú videókban — előadások, video-hangoskönyvek, okta
 - **Sebesség** — lejátszási sebesség beállítása.
 - **Legutóbbiak** — nemrégiben lejátszott videók.
 - **Kedvencek** — kedvencként jelölt videók.
-- **Hangegyenlítő** — a hangegyenlítő aktiválása.
-- **Videóegyenlítő** — a videóegyenlítő aktiválása.
-- **Hangsáv** — hangsugárzó kiválasztása.
-- **Videósáv** — videóstream kiválasztása.
-- **Feliratok** — elsődleges / másodlagos sáv, külső fájl, betűtípus.
-- **Forgatás** — kép forgatása 0° / 90° / 180° / 270°.
-- **Méretezési mód** — Illeszkedés / Kitöltés / Nyújtás / Eredeti.
-- **Kép-a-képben** — PiP mód megnyitása.
+- **Hangszínszabályzó** — a hangszínszabályzó aktiválása.
+- **Hang- és videóbeállítások** — alapértelmezés szerint egy gomb a fő lejátszóképernyőn (a További műveletek menübe kerül, ha eltávolítja a főképernyőről). A **Videó**, **Hang**, **Feliratok**, **Eszközök** és **Általános** lapjain találhatók a képbeállítások, a hang-, videó- és feliratsáv kiválasztása, a feliratfájl és a betűméret, a videó forgatási módja és a videóskálázási mód.
+- **Kép a képben aktiválása** — PiP mód megnyitása.
 - **AirPlay** / **Chromecast** — küldés eszközre.
-- **Elalvásidőzítő** — időzítő beállítása a lejátszás leállítására.
+- **Alvásidőzítő** — időzítő beállítása a lejátszás leállítására.
 - **Sor mentése lejátszási listaként** — az aktuális sor mentése új lejátszási listaként.
 - **Sor törlése** — a sor törlése és a lejátszás leállítása.
 - **Beállítások** — ugrás közvetlenül a lejátszóbeállításokhoz.
@@ -196,18 +191,18 @@ Mentse el helyét hosszú videókban — előadások, video-hangoskönyvek, okta
 
 A teljes lejátszóbeállítások fája a [Beállítások útmutatóban](/docs/guide/evervideo/evervideo-guide-settings/) van dokumentálva. A leggyakrabban használt szakaszok:
 
-- **Általános** — Ismétlési mód, Keverési mód, Lejátszó állapot mentése, Lejátszási pozíció mentése, Ugrási időintervallumok.
-- **Videó** — Hardveres dekódolás H.264 / HEVC, videóegyenlítő, méretezési mód, forgatás, megjelenítési mód, előnyben részesített FPS, előnyben részesített pixelformátum, VR nézőpont.
-- **Hang** — Hangegyenlítő, mintavételezési frekvencia, csatornák, IO puffer időtartama, vegyes mód.
-- **Feliratok** — Elsődleges / másodlagos sáv, külső fájl kiválasztása, betűtípus, másodlagos betűtípus.
+- **Általános** — Ismétlés, Keverés, Fájl betöltése, Lejátszási pozíció mentése, Lejátszási sor mentése.
+- **Videó** — Videósáv, képbeállítások, videóskálázási mód, videó forgatási mód, videó megjelenítési mód, preferált képkockák száma másodpercenként.
+- **Hang** — Hangszínszabályzó, mintavételezési frekvencia, csatornák, IO puffer időtartama, vegyes mód.
+- **Feliratok** — Feliratsáv, feliratfájl, feliratok betűmérete.
 - **Eszközök** (iOS) — AirPlay / Chromecast.
-- **Személyre szabás** — Lejátszó elrendezési stílus (Minimális / Alsó / Antik / Klasszikus), fő képernyő műveletek, zárolt képernyő vezérlők.
-- **Lejátszó gyorsítótár** — lemezgyorsítótár simább streameléshez.
+- **Személyre szabás** — Multimédiás lejátszó képernyőjének stílusa (Felső igazítású / Középre igazított / Alul igazított / Minimalista stílus), műveletek a főképernyőn, lejátszási vezérlők a lezárási képernyőn, ugrás előre / vissza.
+- **Lejátszási gyorsítótár** — lemezgyorsítótár simább streameléshez.
 - **Elalvásidőzítő** — automatikus leállítás.
 
 ## Akadálymentesítés
 
-Az Evervideo teljesen akadálymentes a VoiceOver segítségével. Minden komponensnek jól megtervezett felirata és leírása van. A VoiceOver aktiválásakor az alkalmazás Szöveges módra vált, így csak az értelmes elemek jelennek meg — javítva a navigációs sebességet és érthetőséget. A Szöveges módot a Beállítások → Akadálymentesítés → Szöveges mód menüpontban is aktiválhatja.
+Az Evervideo teljesen akadálymentes a VoiceOver segítségével. Minden komponensnek jól megtervezett felirata és leírása van. A VoiceOver aktiválásakor az alkalmazás Szöveges módra vált, így csak az értelmes elemek jelennek meg — javítva a navigációs sebességet és érthetőséget. A Szöveges módot a Beállítások → Kisegítő lehetőségek → Szöveges mód menüpontban is aktiválhatja.
 
 ### Csúszkák beállítása VoiceOver segítségével
 

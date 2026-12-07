@@ -204,7 +204,7 @@ Deze versie is geweldig voor gebruikers die de kernfuncties van Evertag willen u
 **Evertag Premium (Maandelijks, Jaarlijks of Levenslang)**  <br>
 Upgraden naar Premium verwijdert advertenties en ontgrendelt het volledige potentieel van Evertag. Je krijgt onbeperkte toegang tot alle functies: bewerk meer dan 120+ tags, batch bewerk meerdere bestanden, herstel codering en beheer onbeperkte favorieten. Je kunt onbeperkte cloudopslagdiensten verbinden, onbeperkte automatische tagzoekopdrachten uitvoeren en onbeperkt albumhoezen zoeken.<br><br>
 
-Premium-gebruikers krijgen ook toegang tot volledige personalisatie-instellingen, inclusief de mogelijkheid om het app-icoon en thema te wijzigen. Dit plan is ideaal voor muziekverzamelaars, DJ's of iedereen die grote muziekbibliotheken beheert op verschillende apparaten en cloudplatforms.<br><br>
+Premium-gebruikers krijgen ook toegang tot volledige personalisatie-instellingen, inclusief de mogelijkheid om het thema te wijzigen. Dit plan is ideaal voor muziekverzamelaars, DJ's of iedereen die grote muziekbibliotheken beheert op verschillende apparaten en cloudplatforms.<br><br>
 
 **Prijsopties**  <br>
 • Premium Maandelijks — $1.99/maand  <br>
@@ -229,7 +229,7 @@ Je kunt ook de verbonden cloudaccounts in de applicatie loskoppelen en het auth-
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bewerk ik metadata van lokaal gedownloade muziek op iPhone?" closed="true" %}}
-Na het installeren van de applicatie, open het scherm "Lokale Bestanden" en scroll naar beneden naar het gedeelte "Bestanden op deze iPhone".<br>
+Na het installeren van de applicatie, open het tabblad "Bestanden" en scroll naar beneden naar het gedeelte "Bestanden op deze iPhone".<br>
 Kies daar "Open bestanden..." als je meerdere audiobestanden moet selecteren of "Open map..." als je een muziekmap wilt kiezen.<br>
 De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd.<br>
 Navigeer naar je muziekmap, tik op "Open" om je selectie te bevestigen en de bestanden worden toegevoegd aan de tag editor.<br>
@@ -239,7 +239,7 @@ Deze bestanden worden direct bewerkt vanaf de geselecteerde locatie zonder te wo
 Vereenvoudig het proces door een map op je apparaat toe te voegen aan je snelle toegang sectie.<br>
 Op deze manier hoef je de stappen niet elke keer te herhalen wanneer je tags wilt bewerken voor bestanden in de muziekmap.<br>
 Open het scherm "Lokale bestanden".<br>
-Scroll naar beneden naar het gedeelte "Bestanden op dit apparaat" en tik op "Map verbinden".<br>
+Scroll naar beneden naar het gedeelte "Bestanden op dit apparaat" en tik op "Een map verbinden".<br>
 Selecteer een map op je apparaat en tik op "Open" om de selectie te bevestigen.<br>
 Je map wordt toegevoegd aan het gedeelte "Bestanden op deze iPhone" voor snelle toegang tot je audiobestanden.<br><br>
 {{% /ls-details %}}
@@ -263,7 +263,7 @@ Meer gedetailleerde tutorial beschikbaar hier:<br>
 {{% ls-details title="Hoe draag ik muziek over naar Evertag vanaf mijn computer?" closed="true" %}}
 Je kunt je computer of persoonlijke NAS verbinden via SMB, WebDAV. Als alternatief kun je iTunes Bestandsdeling gebruiken om muziek over te dragen.<br><br>
 
-Om een computer te verbinden via het **SMB** protocol, tik op "Verbind met cloudopslag" → SMB.<br>
+Om een computer te verbinden via het **SMB** protocol, tik op "Cloudopslag verbinden" → SMB.<br>
 Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-map-naam,<br>
 voer inloggegevens en wachtwoord in en tik op "Gereed".<br>
 Als je verbinding succesvol is, zie je de verbonden opslag in het gedeelte "Cloudopslag".<br><br>
@@ -279,7 +279,7 @@ Een volledige tutorial is hier beschikbaar:<br>
 
 **Wi-Fi Drive** is een populaire technologie waarmee je draadloos bestanden kunt overdragen van je computer naar een iOS-apparaat via een desktopbrowser.<br>
 Om deze functie te gebruiken moeten je apparaat en computer verbonden zijn met hetzelfde Wi-Fi-netwerk.<br>
-Open "Verbindingen" → "Computer" → "Verbind via Wi-Fi" en schakel de server in.<br>
+Open "Bestanden" → "Computer" → "Verbinden via Wi-Fi" en schakel de server in.<br>
 Open daarna een desktopbrowser en voer de URL in vanuit de applicatie.<br>
 Je kunt bestanden slepen en neerzetten van je computer naar de geopende webpagina en ze verschijnen op het apparaat.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Hoe download ik bestanden?" closed="true" %}}
 Voordat je audiobestanden kunt downloaden en audiotags kunt bewerken, moet je een cloudopslagdienst verbinden.<br>
-Open het scherm "Verbindingen" en voeg je cloudopslagprovider toe.<br>
+Open het tabblad "Bestanden" en voeg je cloudopslagprovider toe.<br>
 Eenmaal toegevoegd kun je beginnen met het downloaden van bestanden naar de app.<br><br>
 
 Om bestanden uit de cloud te downloaden:<br>
@@ -339,8 +339,8 @@ Wanneer je klaar bent met het bewerken van de metadata, tik op de knop "Opslaan"
 
 Als je een bestand bewerkt dat in de cloud is opgeslagen, geeft de app je verschillende opties voor het bijwerken van de metadata van het bestand. Dit gedrag kan worden aangepast in de instellingen:<br><br>
 
-• **Bevestigingsbericht tonen** – Wanneer ingeschakeld, zal de app je vragen met een bevestigingsbericht voordat het bestand in de cloud wordt bijgewerkt.<br>
-• **Metadata van bestand automatisch bijwerken** – Wanneer ingeschakeld, zal de app de wijzigingen direct na het opslaan toepassen op het cloudbestand.<br>
+• **Bevestigingsbericht weergeven** – Wanneer ingeschakeld, zal de app je vragen met een bevestigingsbericht voordat het bestand in de cloud wordt bijgewerkt.<br>
+• **Automatisch metadata van bestand bijwerken** – Wanneer ingeschakeld, zal de app de wijzigingen direct na het opslaan toepassen op het cloudbestand.<br>
 • **Metadata van bestand niet bijwerken** – Wanneer ingeschakeld, zal de app het bijwerken van de metadata van het cloudbestand overslaan na bewerking.<br><br>
 
 Je kunt deze opties vinden en aanpassen in de Evertag instellingen onder het gedeelte metadata-update voorkeuren.
@@ -348,7 +348,7 @@ Je kunt deze opties vinden en aanpassen in de Evertag instellingen onder het ged
 
 
 {{% ls-details title="Hoe voeg ik een nieuw account toe?" closed="true" %}}
-Om een clouddienst te verbinden, open het tabblad "Verbindingen" → selecteer het menu-item "Verbind met cloudopslag" → kies een cloudopslagdienst uit de lijst → voer je inloggegevens in en tik op "Gereed".<br><br>
+Om een clouddienst te verbinden, open het tabblad "Bestanden" → selecteer het menu-item "Cloudopslag verbinden" → kies een cloudopslagdienst uit de lijst → voer je inloggegevens in en tik op "Gereed".<br><br>
 
 Als je problemen ondervindt, controleer dan of je internetverbinding actief is en controleer je inloggegevens en wachtwoord nogmaals.<br><br>
 
@@ -363,7 +363,7 @@ Als je meerdere bestanden op je cloudopslag moet bewerken, activeer dan de selec
 Eenmaal geactiveerd verschijnen er selectievakjes naast elk bestand. Je kunt dan acties uitvoeren op individuele bestanden of meerdere bestanden selecteren om bulkacties toe te passen.<br><br>
 
 Beschikbare acties voor geselecteerde bestanden:<br>
-• <strong>Downloaden</strong> – Download een bestand of map van cloudopslag naar het gedeelte "Lokale Bestanden".<br>
+• <strong>Downloaden</strong> – Download een bestand of map van cloudopslag naar het gedeelte "Bestanden in deze applicatie".<br>
 • <strong>Verplaatsen</strong> – Verplaats een bestand of map naar een andere map binnen de cloudopslag.<br>
 • <strong>Hernoemen</strong> – Hernoem een bestand of map op de externe opslag.<br>
 • <strong>Verwijderen</strong> – Verwijder een bestand of map permanent van de cloudopslag.<br>
@@ -379,7 +379,7 @@ Met de "batchmodus" kun je meerdere bestanden tegelijk bewerken en gedeelde meta
 
 Om de batchmodus te activeren:<br>
 • Scroll naar de onderkant van het scherm.<br>
-• Tik op de knop "Meerdere bestanden tegelijkertijd bewerken".<br><br>
+• Tik op de knop "Bestanden gelijktijdig bewerken".<br><br>
 
 Deze modus is bijzonder handig wanneer je dezelfde albumnaam, artiest, genre of andere metadata-velden moet toepassen op meerdere audiobestanden.
 {{% /ls-details %}}

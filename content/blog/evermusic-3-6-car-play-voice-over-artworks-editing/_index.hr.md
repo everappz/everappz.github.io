@@ -35,7 +35,7 @@ Evermusic sada radi s Apple CarPlay. Pristupite svojim popisima za reprodukciju 
 Evermusic 3.6 uključuje potpunu podršku za VoiceOver za korisnike s oštećenjem vida:
 
 - Svi elementi korisničkog sučelja imaju opisne oznake i savjete za pristupačnost
-- Način rada **Simple User Interface** u **Settings > Accessibility** uklanja vizualni nered
+- **Tekstualni način** u **Postavke > Pristupačnost** uklanja vizualni nered
 - Glatka navigacija kroz cijelu aplikaciju
 
 To čini Evermusic jednim od rijetkih glazbenih playera trećih strana s temeljitom podrškom za VoiceOver na iOS-u.
@@ -44,7 +44,7 @@ To čini Evermusic jednim od rijetkih glazbenih playera trećih strana s temelji
 
 Reproducirajte Evermusic audio istovremeno s drugim aplikacijama.
 
-- Omogućite u **Settings → Audio Player → General → Audio Output Mode**
+- Omogućite u **Postavke > Audio reproduktor > Općenito > Način audio izlaza**
 - Korisno za miješanje glazbe s audio igrama, navigacijom ili DJ aplikacijama
 
 ## Automatski nastavak reprodukcije
@@ -54,7 +54,7 @@ Evermusic automatski sprema vašu poziciju slušanja. Kada ponovno otvorite apli
 - Vaš **red čekanja**, **trenutna pjesma** i **pozicija reprodukcije** se vraćaju
 - Idealno za audioknjige i podcaste
 
-Omogućite na: **Settings → Audio Player → General → Save Audio Player State**
+Omogućite na: **Postavke > Audio reproduktor > Općenito > Spremiti red za reprodukciju** za vraćanje reda čekanja i trenutne pjesme te **Spremiti poziciju reprodukcije** za pamćenje pozicije reprodukcije u svakoj datoteci
 
 ## Uređivanje naslovnica i oznaka
 
@@ -91,5 +91,5 @@ Da. Evermusic uključuje ugrađeni uređivač oznaka koji radi s FLAC, MP3 i AIF
 {{% /ls-details %}}
 
 {{% ls-details title="Pamti li Evermusic gdje sam prestao slušati?" closed="true" %}}
-Da. Kada je "Save Audio Player State" omogućen, Evermusic vraća vaš red čekanja, trenutnu pjesmu i točnu poziciju reprodukcije kada ponovno otvorite aplikaciju.
+Da. Kada je "Spremiti red za reprodukciju" omogućen, Evermusic vraća vaš red čekanja i trenutnu pjesmu kada ponovno otvorite aplikaciju. Uključite i "Spremiti poziciju reprodukcije" kako biste svaku datoteku nastavili točno od mjesta gdje ste stali.
 {{% /ls-details %}}

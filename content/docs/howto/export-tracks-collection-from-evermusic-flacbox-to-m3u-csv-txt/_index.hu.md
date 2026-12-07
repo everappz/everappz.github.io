@@ -17,11 +17,11 @@ A legutóbbiak, kedvencek, albumok és lejátszási listák exportálása az alk
 
 ## Formátum kiválasztása
 
-A legutóbbiak exportálásához nyissa meg a 'Zenetár' részt, és válassza a 'Legutóbbiak' menüpontot.
+A legutóbbiak exportálásához nyissa meg a 'Könyvtár' részt, és válassza a 'Legutóbbiak' menüpontot.
 
 ![zenetár](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-A következő képernyőn érintse meg a jobb felső sarokban lévő 'Továbbiak' gombot, és válassza a 'Dallista exportálása' lehetőséget.
+A következő képernyőn érintse meg a jobb felső sarokban lévő 'Továbbiak' gombot, és válassza a 'Lista exportálása' lehetőséget.
 
 ![legutóbbiak exportálása](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Például:
 
 ## M3U formátum
 
-Ezután végigvezetjük a lejátszási lista M3U formátumba történő exportálásán, amely a lejátszási lista fájlok de facto szabványa. A sikeres lejátszási lista exportálás fő előfeltétele, hogy a lejátszási lista összes fájljának ugyanazon a tárhelyen kell lennie, legyen az egy felhőszolgáltatás, mint a Google Drive, helyi fájlok, vagy az eszközén lévő fájlok. Az exportálási folyamat megkezdéséhez nyisson meg bármely lejátszási listát, és érintse meg a jobb felső sarokban lévő 'Továbbiak' gombot, majd válassza a 'Dallista exportálása' menüpontot.
+Ezután végigvezetjük a lejátszási lista M3U formátumba történő exportálásán, amely a lejátszási lista fájlok de facto szabványa. A sikeres lejátszási lista exportálás fő előfeltétele, hogy a lejátszási lista összes fájljának ugyanazon a tárhelyen kell lennie, legyen az egy felhőszolgáltatás, mint a Google Drive, helyi fájlok, vagy az eszközén lévő fájlok. Az exportálási folyamat megkezdéséhez nyisson meg bármely lejátszási listát, és érintse meg a jobb felső sarokban lévő 'Továbbiak' gombot, majd válassza a 'Lista exportálása' menüpontot.
 
 ![lejátszási lista képernyő](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-A következő képernyőn válassza az 'M3U' fájlformátumot, ahol két lehetőséget talál a 'Médiafájl hely típusa' beállításnál:
+A következő képernyőn válassza az 'M3U' fájlformátumot, ahol két lehetőséget talál a 'Multimédiás fájlok elérésiút-formátuma' beállításnál:
 
 ![exportálási fájlformátum kiválasztása képernyő](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ A kimeneti médiafájl URL valami ilyesmi lesz:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Miután kiválasztotta a 'Médiafájl hely típusa' beállítást, érintse meg az 'Exportálás' gombot. Az alkalmazás felkéri, hogy válasszon célmappát az M3U fájl exportálásához. Érintse meg a 'Kész' gombot a kiválasztás megerősítéséhez.
+Miután kiválasztotta a 'Multimédiás fájlok elérésiút-formátuma' beállítást, érintse meg az 'Exportálás' gombot. Az alkalmazás felkéri, hogy válasszon célmappát az M3U fájl exportálásához. Érintse meg a 'Kész' gombot a kiválasztás megerősítéséhez.
 
 ![mappa kiválasztása](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Erre koppintva megjelenik az exportált fájl az alkalmazásban.
 
 ![exportált m3u fájl a fájllistában](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Ha az előző lépésben a 'Relatív útvonal' lehetőséget választotta 'Médiafájl hely típusaként', a kimeneti fájl a következő formátumban lesz:
+Ha az előző lépésben a 'Relatív útvonal' lehetőséget választotta a 'Multimédiás fájlok elérésiút-formátuma' beállításnál, a kimeneti fájl a következő formátumban lesz:
 
 ```
 #EXTM3U

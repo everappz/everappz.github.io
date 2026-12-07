@@ -1,7 +1,7 @@
 ---
 title: "Evermusic 宣传视频：云音乐播放器"
 date: 2019-07-02
-description: "观看 Evermusic 官方宣传视频。了解 Evermusic 如何在 iPhone 和 iPad 上从云存储串流、下载和整理您的音乐。"
+description: "观看 Evermusic 官方宣传视频。了解 Evermusic 如何在 iPhone 和 iPad 上从云存储串流、下载和整理你的音乐。"
 keywords: ["Evermusic 宣传视频", "云音乐播放器 iPhone", "音乐应用视频", "Evermusic 应用演示", "云音乐 iOS", "Evermusic 功能", "音乐播放器 iPad", "从云端串流音乐"]
 tags: ["evermusic", "宣传", "视频", "ios", "音乐", "云端", "播放器", "移动应用"]
 cascade:
@@ -16,9 +16,9 @@ authors:
 
 ## Evermusic：iPhone 和 iPad 云音乐播放器
 
-**TL;DR：** Evermusic 让您直接在 iPhone 或 iPad 上从 12 多种云服务（Dropbox、Google Drive、OneDrive 等）串流和下载音乐。观看下方的官方宣传视频，了解应用的实际操作。
+**TL;DR：** Evermusic 让你直接在 iPhone 或 iPad 上从 12 多种云服务（Dropbox、Google Drive、OneDrive 等）串流和下载音乐。观看下方的官方宣传视频，了解应用的实际操作。
 
-Evermusic 是一款云音乐播放器，连接您的个人云存储并将其变成完整的音乐库。由 [**Ilya Agulov**](https://instagram.com/agulov_) 制作的官方宣传视频展示了核心体验：从云端串流、下载离线播放以及整理您的收藏。
+Evermusic 是一款云音乐播放器，连接你的个人云存储并将其变成完整的音乐库。由 [**Ilya Agulov**](https://instagram.com/agulov_) 制作的官方宣传视频展示了核心体验：从云端串流、下载离线播放以及整理你的收藏。
 
 ## 观看宣传视频
 
@@ -32,12 +32,12 @@ Evermusic 是一款云音乐播放器，连接您的个人云存储并将其变�
 - **内置均衡器** -- 使用预设或自定义设置微调音频
 - **CarPlay 和 AirPlay** -- 在 Apple 设备间无缝播放
 
-[从 App Store 免费下载 Evermusic](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198)，用您自己的云音乐库来试试。
+[从 App Store 免费下载 Evermusic](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198)，用你自己的云音乐库来试试。
 
 ## 常见问题
 
 {{% ls-details title="什么是 Evermusic？" closed="true" %}}
-Evermusic 是一款适用于 iPhone 和 iPad 的云音乐播放器。它连接到 Dropbox、Google Drive 和 OneDrive 等云存储服务，让您串流和下载自己的音乐文件。支持 FLAC、MP3、AAC、WAV 和其他音频格式。
+Evermusic 是一款适用于 iPhone 和 iPad 的云音乐播放器。它连接到 Dropbox、Google Drive 和 OneDrive 等云存储服务，让你串流和下载自己的音乐文件。支持 FLAC、MP3、AAC、WAV 和其他音频格式。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 可以免费下载吗？" closed="true" %}}

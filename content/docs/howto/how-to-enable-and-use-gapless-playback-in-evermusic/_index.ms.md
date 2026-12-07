@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Ringkasan:** Buka **Tetapan > Pemain audio > Main balik tanpa jeda** dan hidupkan suisnya. Selepas itu, lagu dimainkan tanpa jeda, klik, atau bunyi tik antaranya. Evermusic pra-menimbal dan menyahkod trek seterusnya sementara trek semasa masih dimainkan, kemudian menyerahkan antara sampel audio pada penimbal berterusan, jadi peralihannya benar-benar lancar. Ia adalah main balik tanpa jeda yang sebenar dan tepat pada peringkat sampel, bukan crossfade.
+**Ringkasan:** Buka **Tetapan > Pemain audio > Main balik tanpa sela** dan hidupkan suisnya. Selepas itu, lagu dimainkan tanpa jeda, klik, atau bunyi tik antaranya. Evermusic pra-menimbal dan menyahkod trek seterusnya sementara trek semasa masih dimainkan, kemudian menyerahkan antara sampel audio pada penimbal berterusan, jadi peralihannya benar-benar lancar. Ia adalah main balik tanpa jeda yang sebenar dan tepat pada peringkat sampel, bukan crossfade.
 
 ## Apakah Main Balik Tanpa Jeda?
 
@@ -31,8 +31,8 @@ Main balik tanpa jeda **dimatikan secara lalai**, jadi anda menghidupkannya seka
 1. Buka **Evermusic**.
 2. Pergi ke tab **Tetapan**.
 3. Ketik **Pemain audio**.
-4. Ketik **Main balik tanpa jeda**.
-5. Hidupkan suis **Main balik tanpa jeda**.
+4. Ketik **Main balik tanpa sela**.
+5. Hidupkan suis **Main balik tanpa sela**.
 
 Itu sahaja. Perubahan disimpan serta-merta dan digunakan pada segala yang anda mainkan seterusnya.
 

@@ -204,7 +204,7 @@ Bu sürüm, abonelik olmadan Evertag'ın temel özelliklerini denemek isteyen ku
 **Evertag Premium (Aylık, Yıllık veya Ömür Boyu)**  <br>
 Premium'a yükseltme, reklamları kaldırır ve Evertag'ın tam potansiyelini açar. Tüm özelliklere sınırsız erişim elde edersiniz: 120'den fazla etiketi düzenleyin, birden fazla dosyayı toplu düzenleyin, kodlamayı düzeltin ve sınırsız favoriyi yönetin. Sınırsız bulut depolama hizmeti bağlayabilir, sınırsız otomatik etiket araması yapabilir ve sınırsız albüm kapağı arayabilirsiniz.<br><br>
 
-Premium kullanıcılar ayrıca uygulama simgesini ve temasını değiştirme yeteneği dahil tam kişiselleştirme ayarlarına erişim kazanır. Bu plan, farklı cihazlar ve bulut platformları arasında büyük müzik kütüphanelerini yöneten müzik koleksiyoncuları, DJ'ler veya herkes için idealdir.<br><br>
+Premium kullanıcılar ayrıca temayı değiştirme yeteneği dahil tam kişiselleştirme ayarlarına erişim kazanır. Bu plan, farklı cihazlar ve bulut platformları arasında büyük müzik kütüphanelerini yöneten müzik koleksiyoncuları, DJ'ler veya herkes için idealdir.<br><br>
 
 **Fiyatlandırma Seçenekleri**  <br>
 • Aylık Premium — $1,99/ay  <br>
@@ -229,7 +229,7 @@ Ayrıca uygulamadaki bağlı bulut hesaplarının bağlantısını kesebilirsini
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'daki yerel olarak indirilen müzik dosyalarının meta verilerini nasıl düzenlerim?" closed="true" %}}
-Uygulamayı yükledikten sonra, "Yerel Dosyalar" ekranını açın ve "Bu iPhone'daki Dosyalar" bölümüne inin.<br>
+Uygulamayı yükledikten sonra, "Dosyalar" sekmesini açın ve "Bu iPhone'daki Dosyalar" bölümüne inin.<br>
 Oradan, birkaç ses dosyası seçmeniz gerekiyorsa "Dosyaları aç..." seçeneğini veya bir müzik klasörü seçmek istiyorsanız "Klasör aç..." seçeneğini tercih edin.<br>
 Uygulama klasörün içeriğini tarayacak ve bulunan tüm ses dosyaları seçilecektir.<br>
 Müzik klasörünüze gidin, seçiminizi onaylamak için "Aç" düğmesine dokunun ve dosyalar etiket düzenleyiciye eklenecektir.<br>
@@ -263,7 +263,7 @@ Daha ayrıntılı öğretici burada mevcuttur:<br>
 {{% ls-details title="Bilgisayarımdan Evertag'a müzik nasıl aktarılır?" closed="true" %}}
 Bilgisayarınızı veya kişisel NAS'ınızı SMB, WebDAV kullanarak bağlayabilirsiniz. Alternatif olarak, müzik aktarmak için iTunes Dosya Paylaşımını kullanın.<br><br>
 
-**SMB** protokolü kullanarak bir bilgisayar bağlamak için "Bulut depolamaya bağlan" → SMB'ye dokunun.<br>
+**SMB** protokolü kullanarak bir bilgisayar bağlamak için "Bulut depolama hizmeti bağla" → SMB'ye dokunun.<br>
 URL alanına smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatını kullanarak bilgisayar IP adresini ve paylaşılan klasör adını girin,<br>
 giriş bilgilerini ve şifreyi girin ve "Bitti" düğmesine dokunun.<br>
 Bağlantınız başarılı olursa, bağlı depolamayı "Bulut depolama" bölümünde göreceksiniz.<br><br>
@@ -279,7 +279,7 @@ Tam öğretici burada mevcuttur:<br>
 
 **Wi-Fi Drive**, masaüstü tarayıcısı kullanarak bilgisayarınızdan iOS cihazına kablosuz olarak dosya aktarmanıza olanak tanıyan popüler bir teknolojidir.<br>
 Bu özelliği kullanmak için cihazınız ve bilgisayarınız aynı Wi-Fi ağına bağlı olmalıdır.<br>
-"Bağlantılar" → "Bilgisayar" → "Wi-Fi ile bağlan" seçeneğini açın ve sunucuyu etkinleştirin.<br>
+"Dosyalar" → "Bilgisayar" → "Wi-Fi ile bağlan" seçeneğini açın ve sunucuyu etkinleştirin.<br>
 Ardından bir masaüstü tarayıcısı açın ve uygulamadaki URL'yi girin.<br>
 Bilgisayarınızdan açılan web sayfasına dosyaları sürükleyip bırakabilirsiniz ve bunlar cihazda görünecektir.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Dosyalar nasıl indirilir?" closed="true" %}}
 Ses dosyalarını indirip ses etiketlerini düzenleyebilmek için önce bir bulut depolama hizmetini bağlamanız gerekir.<br>
-"Bağlantılar" ekranını açın ve bulut depolama sağlayıcınızı ekleyin.<br>
+"Dosyalar" sekmesini açın ve bulut depolama sağlayıcınızı ekleyin.<br>
 Eklendikten sonra uygulamaya dosya indirmeye başlayabilirsiniz.<br><br>
 
 Buluttan dosya indirmek için:<br>
@@ -339,8 +339,8 @@ Meta verileri düzenlemeyi bitirdikten sonra, değişiklikleri seçilen dosyalar
 
 Bulutta depolanan bir dosyayı düzenliyorsanız, uygulama dosyanın meta verilerini güncellemek için birkaç seçenek sunar. Bu davranışlar ayarlarda özelleştirilebilir:<br><br>
 
-• **Onay mesajı göster** – Etkinleştirildiğinde, uygulama buluttaki dosyayı güncellemeden önce bir onay mesajı gösterir.<br>
-• **Dosyanın meta verilerini otomatik güncelle** – Etkinleştirildiğinde, uygulama kaydettikten hemen sonra değişiklikleri bulut dosyasına uygular.<br>
+• **Onay mesajını göster** – Etkinleştirildiğinde, uygulama buluttaki dosyayı güncellemeden önce bir onay mesajı gösterir.<br>
+• **Dosya meta verilerini otomatik olarak güncelle** – Etkinleştirildiğinde, uygulama kaydettikten hemen sonra değişiklikleri bulut dosyasına uygular.<br>
 • **Dosyanın meta verilerini güncelleme** – Etkinleştirildiğinde, uygulama düzenlemeden sonra bulut dosyasının meta verilerini güncellemeyi atlar.<br><br>
 
 Bu seçenekleri Evertag ayarlarında meta veri güncelleme tercihleri bölümünde bulabilir ve değiştirebilirsiniz.
@@ -348,7 +348,7 @@ Bu seçenekleri Evertag ayarlarında meta veri güncelleme tercihleri bölümün
 
 
 {{% ls-details title="Yeni hesap nasıl eklenir?" closed="true" %}}
-Bir bulut hizmetini bağlamak için "Bağlantılar" sekmesini açın → "Bulut depolamaya bağlan" menü öğesini seçin → listeden bir bulut depolama hizmeti seçin → kimlik bilgilerinizi girin ve "Bitti" düğmesine dokunun.<br><br>
+Bir bulut hizmetini bağlamak için "Dosyalar" sekmesini açın → "Bulut depolama hizmeti bağla" menü öğesini seçin → listeden bir bulut depolama hizmeti seçin → kimlik bilgilerinizi girin ve "Bitti" düğmesine dokunun.<br><br>
 
 Sorunlarla karşılaşırsanız, internet bağlantınızın aktif olduğundan emin olun ve giriş bilgilerinizi ve şifrenizi tekrar kontrol edin.<br><br>
 
@@ -363,7 +363,7 @@ Bulut depolamanızdaki birkaç dosyayı düzenlemeniz gerekiyorsa, sağ üst kö
 Etkinleştirildiğinde, her dosyanın yanında onay kutuları görünecektir. Ardından tek tek dosyalar üzerinde eylemler gerçekleştirebilir veya toplu eylemler uygulamak için birden fazla dosya seçebilirsiniz.<br><br>
 
 Seçili dosyalar için kullanılabilir eylemler:<br>
-• <strong>İndir</strong> – Bulut depolamadan "Yerel Dosyalar" bölümüne bir dosya veya klasör indirin.<br>
+• <strong>İndir</strong> – Bulut depolamadan "Bu uygulamadaki dosyalar" bölümüne bir dosya veya klasör indirin.<br>
 • <strong>Taşı</strong> – Bir dosya veya klasörü bulut depolama içindeki farklı bir klasöre taşıyın.<br>
 • <strong>Yeniden Adlandır</strong> – Uzak depolamadaki bir dosya veya klasörü yeniden adlandırın.<br>
 • <strong>Sil</strong> – Bulut depolamadan bir dosya veya klasörü kalıcı olarak silin.<br>
@@ -379,7 +379,7 @@ Tüm seçenekleri görüntülemek için yeterli alan yoksa, bir "Daha fazla eyle
 
 Toplu modu etkinleştirmek için:<br>
 • Ekranın en altına inin.<br>
-• "Birden fazla dosyayı aynı anda düzenle" düğmesine dokunun.<br><br>
+• "Dosyaları aynı anda düzenle" düğmesine dokunun.<br><br>
 
 Bu mod, birden fazla ses dosyasına aynı albüm adını, sanatçıyı, türü veya diğer meta veri alanlarını uygulamanız gerektiğinde özellikle kullanışlıdır.
 {{% /ls-details %}}

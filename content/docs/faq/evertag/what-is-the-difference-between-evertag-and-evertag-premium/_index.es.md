@@ -42,7 +42,7 @@ Una vez que actualices tu aplicación, verás la pantalla de estado Premium con 
 - Edición por lotes de múltiples archivos
 - Corrige problemas de codificación de caracteres
 - Conecta 1 servicio de almacenamiento en la nube
-- Agrega hasta 10 archivos favoritos
+- Añade hasta 10 archivos favoritos
 - 20 solicitudes automáticas de búsqueda de etiquetas/día
 - 20 búsquedas de portadas de álbum/día
 - Solo personalización básica
@@ -58,29 +58,21 @@ Una vez que actualices tu aplicación, verás la pantalla de estado Premium con 
 - Favoritos ilimitados
 - Búsquedas de etiquetas ilimitadas
 - Búsquedas de portadas de álbum ilimitadas
-- Personalización completa de la interfaz, incluido icono y tema
+- Personalización completa de la interfaz, incluidos los temas
 
 | Descripción de la Función                                                      | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------------------|--------------|-----------------|
 | Experiencia de edición sin anuncios                                            | No           | Sí              |
 | Editar etiquetas de audio estándar (título, artista, álbum, año, género)       | Sí           | Sí              |
-| Agregar, reemplazar o eliminar arte de portada de álbum incrustado             | Sí           | Sí              |
+| Añadir, reemplazar o eliminar arte de portada de álbum incrustado             | Sí           | Sí              |
 | Editar múltiples archivos a la vez en modo por lotes                           | Sí           | Sí              |
 | Corregir conjuntos de caracteres de etiquetas rotos o mal codificados          | Sí           | Sí              |
 | Número de servicios de almacenamiento en la nube que puedes conectar           | 1            | Ilimitado       |
 | Archivos que puedes marcar como favoritos                                      | 10           | Ilimitado       |
 | Búsquedas automáticas diarias de etiquetas de audio (MusicBrainz)             | 20           | Ilimitado       |
 | Búsquedas automáticas diarias de arte de portada de álbum                     | 20           | Ilimitado       |
-| Personalización completa (icono de app personalizado, temas, diseño)           | No           | Sí              |
+| Personalización completa (temas, diseño)           | No           | Sí              |
 
-
-## Prueba Premium gratis
-
-Puedes actualizar a la versión Premium de forma gratuita pero solo por tiempo limitado usando el menú 'Probar premium gratis'. Solo mira un anuncio o cuéntales a tus amigos sobre esta aplicación para obtener la versión Premium gratis.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## ¿Qué Elegir?
 

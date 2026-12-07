@@ -31,9 +31,9 @@ Evermusic to odtwarzacz muzyki na iOS i macOS, który łączy się z istniejąc�
 - **Obsługa formatów:** MP3, FLAC, WAV, AAC, M4A, AIFF, OGG, WMA
 - **Usługi chmurowe:** iCloud Drive, Dropbox, Google Drive, OneDrive, pCloud, Yandex.Disk i więcej
 - **Odtwarzanie offline:** Pobierz pliki z chmury do słuchania bez internetu
-- **Listy odtwarzania:** Organizuj według artysty, gatunku, nastroju lub albumu
+- **Playlisty:** Organizuj według artysty, gatunku, nastroju lub albumu
 - **Synchronizacja między urządzeniami:** Biblioteka synchronizuje się na iPhone, iPad i Mac
-- **Korektor:** 10-pasmowy konfigurowalny korektor
+- **Korektor dźwięku:** 10-pasmowy konfigurowalny korektor
 - **Cena:** Za darmo z opcjonalnymi funkcjami premium
 
 **Najlepszy dla:** Użytkowników, którzy przechowują własne pliki muzyczne w chmurze i chcą dedykowanego odtwarzacza z obsługą offline.

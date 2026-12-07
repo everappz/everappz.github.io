@@ -32,7 +32,7 @@ Vent til alle filer er fullstendig lastet opp til iCloud før du fortsetter.
 
 ![Tilkoblinger-seksjon](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Trykk på **Koble til en skytjeneste** og velg **iCloud Drive** fra listen over tilgjengelige skyservere.
+Trykk på **Koble til skylagring** og velg **iCloud Drive** fra listen over tilgjengelige skyservere.
 
 ![Koble til en skytjeneste](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -52,19 +52,19 @@ For å spille av lydfiler lagret i skyen, trykk ganske enkelt på en hvilken som
 
 ![Lydspiller](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Hvis du vil legge til filer i musikkbiblioteket og organisere spor etter Artist-, Album- eller Sjanger-tagger, åpne **Musikkbibliotek**-skjermen. Trykk på **Flere handlinger**-knappen øverst til høyre og velg **Innstillinger** for å få tilgang til musikkbibliotekets innstillinger.
+Hvis du vil legge til filer i musikkbiblioteket og organisere spor etter Artist-, Album- eller Sjanger-tagger, åpne **Bibliotek**-skjermen. Trykk på **Flere handlinger**-knappen øverst til høyre og velg **Innstillinger** for å få tilgang til bibliotekets innstillinger.
 
 ![Musikkbibliotekinnstillinger](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-På innstillingsskjermen for musikkbiblioteket er flere alternativer tilgjengelige. Fokuser nå på **Online musikksynkronisering**.
+På innstillingsskjermen for biblioteket er flere alternativer tilgjengelige. Fokuser nå på **Skanning av skylagring**.
 
 ![Online musikksynkronisering](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Trykk på **Online musikksynkronisering** for å gå til neste skjerm. Aktiver først denne funksjonen. På iPhone har du også muligheten til å velge nettverkstype for synkronisering: kun **Wi-Fi** eller **Wi-Fi og mobildata**.
+Trykk på **Skanning av skylagring** for å gå til neste skjerm. Aktiver først denne funksjonen med bryteren **Skanning av skylagring**. På iPhone har du også muligheten til å velge nettverkstype for synkronisering: kun **Wi-Fi** eller **Wi-Fi og mobildata**.
 
 ![Nettverkstype](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Trykk på **Synkroniserte online-mapper** for å starte mappevalg. Når du velger en mappe, vil appen skanne mappeinnholdet, og alle funne lydfiler vises i **Musikkbiblioteket**. Appen oppretter kun lenker til mediefilene dine på en skyserver.
+I seksjonen **Skymapper** trykker du **Velg …** for å starte mappevalg. Når du velger en mappe, vil appen skanne mappeinnholdet, og alle funne lydfiler vises i **Bibliotek**. Appen oppretter kun lenker til mediefilene dine på en skyserver.
 
 ![Synkroniserte online-mapper](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Trykk nå på den tilkoblede iCloud-serveren og velg musikkmappene. Trykk **Ferd
 
 Appen vil begynne å skanne de valgte mappene dine, og alle funne filer vises i musikkbiblioteket ditt. Du kan også sette et tidsintervall for å kontrollere hvor ofte appen skanner etter oppdateringer på skyserveren din.
 
-Med **Bakgrunnssynkronisering aktivert** fortsetter appen å skanne selv når den kjører i bakgrunnen. Vi anbefaler å aktivere denne funksjonen for å fremskynde prosessen; vær imidlertid oppmerksom på at hvis appen bruker for mye energi i bakgrunnen, kan iOS lukke den.
+Med **Bakgrunnsskanning** aktivert fortsetter appen å skanne selv når den kjører i bakgrunnen. Vi anbefaler å aktivere denne funksjonen for å fremskynde prosessen; vær imidlertid oppmerksom på at hvis appen bruker for mye energi i bakgrunnen, kan iOS lukke den.
 
-For raskere skanning, aktiver Bakgrunnssynkronisering og start lydavspilling, da avspilling av lyd i bakgrunnen forhindrer iOS/macOS-systemet fra å avlaste appen. Alternativt kan du holde appen åpen under synkroniseringsprosessen.
+For raskere skanning, aktiver Bakgrunnsskanning og start lydavspilling, da avspilling av lyd i bakgrunnen forhindrer iOS/macOS-systemet fra å avlaste appen. Alternativt kan du holde appen åpen under synkroniseringsprosessen.
 
-Trykk **Start synkronisering** for å begynne og se synkroniseringsfremdriften nederst på denne skjermen.
+Trykk **Start skanning** for å begynne og se synkroniseringsfremdriften nederst på denne skjermen.
 
 Det er alt for online synkronisering; la oss gå videre.
 
@@ -86,51 +86,52 @@ Det er alt for online synkronisering; la oss gå videre.
 
 En annen viktig prosess er metadatasynkronisering. Denne prosessen laster metadata for spor lagt til i musikkbiblioteket, slik at appen kan gruppere dem etter artist, album og sjanger ved hjelp av data fra metadata-tagger.
 
-For å konfigurere dette, gå til **Innstillinger for musikkbibliotek**-skjermen og trykk **Metadatalesing** for å oppdatere innstillingene.
+For å konfigurere dette, gå til innstillingsskjermen for **Bibliotek** og trykk **Skanning av metadata** for å oppdatere innstillingene.
 
 ![Metadatalesing](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Tilgjengelige moduser for metadataleser:**
+**Lesemodus:** I seksjonen **Lesemodus** kan du slå på hvilken som helst kombinasjon av disse tre alternativene:
 
-- **Deaktivert**: Metadataleseren deaktiveres, og filnavn vises i stedet for data fra lyd-tagger.
 - **Nåværende sang**: Appen leser metadata kun for sangen som spilles. Bruk dette alternativet hvis du har en treg nettverkstilkobling for å forhindre metadataleseren fra å sende mange forespørsler til skyserveren, noe som kan forårsake avspillingsavbrudd.
-- **Lydspillerkø**: Appen leser metadata for alle sanger i lydspillerkøen.
-- **Musikkbibliotek**: Appen leser metadata for alle sanger i musikkbiblioteket.
+- **Avspillingskø**: Appen leser metadata for alle sanger i lydspillerkøen.
+- **Bibliotek**: Appen leser metadata for alle sanger i musikkbiblioteket.
 
-**Metadatalesingshastighet**: Du kan justere hastigheten for metadatalesing for å laste data raskere, men vær oppmerksom på at dette kan bruke mer energi. Dette alternativet er kun tilgjengelig på Mac. Hvis du vil oppdatere musikkbibliotekets metadata raskere, vurder å bruke Mac-versjonen av appen, og bruk deretter funksjonen for sikkerhetskopiering/gjenoppretting i appinnstillingene for å overføre musikkbiblioteket fra skrivebordsversjonen til iOS-versjonen.
+Hvis alle tre alternativene er slått av, er metadataleseren deaktivert, og filnavn vises i stedet for data fra lyd-tagger.
+
+**Lesehastighet for metadata**: Du kan justere hastigheten for metadatalesing for å laste data raskere, men vær oppmerksom på at dette kan bruke mer energi. Dette alternativet er kun tilgjengelig på Mac. Hvis du vil oppdatere musikkbibliotekets metadata raskere, vurder å bruke Mac-versjonen av appen, og bruk deretter funksjonen for sikkerhetskopiering/gjenoppretting i appinnstillingene for å overføre musikkbiblioteket fra skrivebordsversjonen til iOS-versjonen.
 
 **Viktig**, metadataleseren oppdaterer kun metadata i musikkbiblioteket ditt og endrer ikke filer lagret i skykontoen eller lokal lagring. Hvis du ønsker å redigere metadata for lydfiler, kan du gjøre det med den innebygde taggeditoren, som kan aktiveres fra den tilsvarende handlingen i alternativmenyen.
 
-Når **Metadatalesing i bakgrunnen**-bryteren er på, arbeider metadataleseren i bakgrunnsmodus. Hvis appen imidlertid bruker mye energi under lydavspilling, kan iOS-systemet suspendere den. For å fremskynde metadatalesing, koble iOS-enheten til en lader, start lydavspilling for å holde appen aktiv i bakgrunnen, og aktiver metadatalesing i bakgrunnen. Eller du kan la appen stå åpen og sette **Skjerm alltid aktiv** i appens Innstillinger - Skjerm-meny (kun iOS). Dette vil deaktivere auto-lås-timeren og holde appen aktiv kontinuerlig.
+Når **Bakgrunnsskanning**-bryteren er på, arbeider metadataleseren i bakgrunnsmodus. Hvis appen imidlertid bruker mye energi under lydavspilling, kan iOS-systemet suspendere den. For å fremskynde metadatalesing, koble iOS-enheten til en lader, start lydavspilling for å holde appen aktiv i bakgrunnen, og aktiver metadatalesing i bakgrunnen. Eller du kan la appen stå åpen og slå på **Forhindre skjermlås** i appens meny **Innstillinger → Vindu**. Dette vil deaktivere auto-lås-timeren og holde appen aktiv kontinuerlig.
 
 **Viktig**, hvis du har en stor musikksamling, er det tilrådelig å bruke skrivebordsversjonen av appen for metadatasynkronisering. Du kan deretter bruke funksjonen for sikkerhetskopiering og gjenoppretting av data for å overføre det synkroniserte musikkbiblioteket fra skrivebordet, tilgjengelig i appinnstillingene.
 
-Når **Normaliser metadata-koding** er aktivert, vil appen automatisk normalisere metadata-kodingen for alle sanger i musikkbiblioteket. Dette fikser problemer med ødelagt koding (f.eks. fra redigering av filer på en Windows-PC) og forhindrer at feil informasjon vises mens et spor spilles av eller legges til i biblioteket.
+Når **Normaliser koding av metadata** er aktivert, vil appen automatisk normalisere metadata-kodingen for alle sanger i musikkbiblioteket. Dette fikser problemer med ødelagt koding (f.eks. fra redigering av filer på en Windows-PC) og forhindrer at feil informasjon vises mens et spor spilles av eller legges til i biblioteket.
 
-Handlingen **Laste inn metadata på nytt** vil flagge alle filer i musikkbiblioteket ditt som manglende metadata, og utløse metadataleseren til å oppdatere metadata for hver fil i biblioteket ditt.
+Handlingen **Last inn metadata på nytt** vil flagge alle filer i musikkbiblioteket ditt som manglende metadata, og utløse metadataleseren til å oppdatere metadata for hver fil i biblioteket ditt.
 
-Trykk **Start metadatalesing** for å starte metadataleseren. Fremdriften for operasjonen vises nedenfor.
+Trykk **Start metadataskanning** for å starte metadataleseren. Fremdriften for operasjonen vises nedenfor.
 
 ## Offline musikksynkronisering
 
 Hvis du senere bestemmer deg for å gjøre noen album tilgjengelige offline i appen, har du to alternativer:
 
-1. Bruk **Laste ned**-handlingen for å laste ned hele mappens innhold til enheten din.
+1. Bruk **Last ned**-handlingen for å laste ned hele mappens innhold til enheten din.
 2. Bruk den mer avanserte **Offline-modus**. Med Offline-modus vil appen periodisk sjekke skymappen for endringer, og hvis nye filer blir funnet, vil den automatisk laste ned de manglende til enheten din.
 
-For å aktivere offline-modus for en mappe, trykk **Flere handlinger**-knappen og velg **Aktivere offline-modus** menyvalget.
+For å aktivere offline-modus for en mappe, trykk **Flere handlinger**-knappen og velg **Aktiver offline-modus** menyvalget.
 
-![Aktivere offline-modus](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
+![Aktiver offline-modus](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-Appen legger den valgte mappen til i overføringskøen. Du kan sjekke køen i Innstillinger - Filbehandler - Overføringsoppgaver.
+Appen legger den valgte mappen til i overføringskøen. Du kan sjekke køen i Innstillinger - Filbehandler - Filoverføringsoppgaver.
 
 ![Overføringskø](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Alle nedlastede filer vises i seksjonen **Lokale filer - Offline-mapper**. Når du gjør endringer i online-mappen på skyserveren (som å legge til, fjerne eller oppdatere filer), vil appen sjekke for oppdateringer og synkronisere den lokale kopien av denne mappen på enheten din.
 
-La oss nå gå tilbake til **Innstillinger for musikkbibliotek** og åpne skjermen **Offline musikksynkronisering**.
+Åpne nå **Innstillinger > Filbehandler** og trykk **Synkroniserte offline-mapper** i seksjonen **Offline-mapper**.
 
-I seksjonen **Synkroniserte offline-mapper** kan du:
+På skjermen **Synkroniserte offline-mapper** kan du:
 
 - Manuelt starte offline-mappesynkronisering
 - Vise offline-mappen i dens overordnede mappe
@@ -138,9 +139,9 @@ I seksjonen **Synkroniserte offline-mapper** kan du:
 
 ![Synkroniserte offline-mapper](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Tidsintervall:** Du kan sette tidsintervallet for hvor ofte appen skal sjekke offline-mapper for endringer.
+**Synkroniseringsintervall:** I den samme skjermen **Innstillinger > Filbehandler** kan du sette tidsintervallet for hvor ofte appen skal sjekke offline-mapper for endringer.
 
-**Start skanning av lokale mapper:** Dette alternativet skanner alle lokale mapper i appens Dokumenter-katalog for å finne støttede lydfiler. Alle disse lokale filene legges sømløst til i musikkbiblioteket ditt. Merk at lokale filer lagret utenfor denne appen må legges til i musikkbiblioteket manuelt, da iOS/macOS-sikkerhetsbegrensninger forhindrer appen fra å få tilgang til filer utenfor appens Dokumenter-katalog.
+**Start skanning** (i **Innstillinger > Bibliotek > Skanning av lokal lagring**): Dette alternativet skanner alle lokale mapper i appens Dokumenter-katalog for å finne støttede lydfiler. Alle disse lokale filene legges sømløst til i musikkbiblioteket ditt. Merk at lokale filer lagret utenfor denne appen må legges til i musikkbiblioteket manuelt, da iOS/macOS-sikkerhetsbegrensninger forhindrer appen fra å få tilgang til filer utenfor appens Dokumenter-katalog.
 
 **Viktig:** Det er tilrådelig å periodisk starte offline musikksynkronisering for å holde musikkbiblioteket ditt oppdatert med lokale filer.
 
@@ -149,11 +150,11 @@ Det er alt for i dag! Vi håper denne guiden hjelper deg med å konfigurere synk
 ## FAQ
 
 {{% ls-details title="Kan jeg strømme iCloud-musikk uten å laste ned filer til iPhone?" closed="true" %}}
-Ja. Når du kobler til iCloud Drive i Evermusic eller Flacbox og bruker Online musikksynkronisering, oppretter appen lenker til skyfilene dine og strømmer dem på forespørsel. Filer lastes ikke ned med mindre du eksplisitt aktiverer Offline-modus.
+Ja. Når du kobler til iCloud Drive i Evermusic eller Flacbox og bruker Skanning av skylagring, oppretter appen lenker til skyfilene dine og strømmer dem på forespørsel. Filer lastes ikke ned med mindre du eksplisitt aktiverer Offline-modus.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor er iCloud-musikkimport treg i Flacbox eller Evermusic?" closed="true" %}}
-Treg import skyldes vanligvis metadatalesing på et stort bibliotek over en mobilforbindelse. Aktiver Bakgrunnssynkronisering, start lydavspilling for å holde appen aktiv, og vurder å bruke Mac-versjonen for den innledende synkroniseringen av store samlinger.
+Treg import skyldes vanligvis metadatalesing på et stort bibliotek over en mobilforbindelse. Aktiver Bakgrunnsskanning, start lydavspilling for å holde appen aktiv, og vurder å bruke Mac-versjonen for den innledende synkroniseringen av store samlinger.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer denne guiden med andre skytjenester enn iCloud?" closed="true" %}}
@@ -169,5 +170,5 @@ Nei. Metadataleseren oppdaterer kun visningsinformasjonen i musikkbiblioteket di
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan gjør jeg album tilgjengelige offline?" closed="true" %}}
-Bruk Offline-modus-funksjonen. Trykk **Flere handlinger** på en hvilken som helst skymappe og velg **Aktivere offline-modus**. Appen laster ned alle filer og holder dem automatisk synkronisert med skyversjonen.
+Bruk Offline-modus-funksjonen. Trykk **Flere handlinger** på en hvilken som helst skymappe og velg **Aktiver offline-modus**. Appen laster ned alle filer og holder dem automatisk synkronisert med skyversjonen.
 {{% /ls-details %}}

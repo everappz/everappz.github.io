@@ -57,11 +57,11 @@ Navigointipalkin vasemmassa yläkulmassa on 'Siirrot'-painike. Napauta sitä pä
   {{< ls-card title="" subtitle="Tiedostojen siirtojono" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-transfers.webp" >}}
 {{< /cards >}}
 
-## Pikakäyttö-osio
+## Nopea pääsy -osio
 
-Näytön yläosassa pikakäyttö-osio tarjoaa kätevät linkit viimeisimpiin ja suosikkitiedostoihisi ja -kansioihisi.
+Näytön yläosassa oleva Nopea pääsy -osio tarjoaa kätevät linkit viimeisimpiin ja suosikkitiedostoihisi ja -kansioihisi.
 
-## Äskettäin
+## Viimeisimmät
 
 Tässä osiossa näytetään kaikki äskettäin avatut tiedostot tai kansiot.
 
@@ -71,7 +71,7 @@ Tässä osiossa näytetään kaikki äskettäin avatut tiedostot tai kansiot.
 
 ## Suosikit
 
-Voit merkitä tiedostoja tai kansioita suosikeiksi ja käyttää niitä tässä osiossa. Lisäksi voit lisätä laitteellasi olevan kansion suosikkeihisi. Tee se avaamalla suosikit-osio, napauttamalla kolmea pistettä oikeassa yläkulmassa ja valitsemalla 'Lisää kansio'.
+Voit merkitä tiedostoja tai kansioita suosikeiksi ja käyttää niitä tässä osiossa. Lisäksi voit lisätä laitteellasi olevan kansion suosikkeihisi. Tee se avaamalla Suosikit-osio, napauttamalla oikean yläkulman kolmea pistettä ja valitsemalla Lisää kansio -valikkokohdan. Seuraa ohjeita lisätäksesi laitteesi kansion suosikkeihisi nopeaa käyttöä varten.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Suosikit — Lisää kansio laitteeltasi" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
@@ -81,10 +81,10 @@ Voit merkitä tiedostoja tai kansioita suosikeiksi ja käyttää niitä tässä 
 
 Navigointipalkin alla oleva ylätyökalupalkki tarjoaa useita toimintoja:
 
-- **Haku:** Suorita haku nykyisessä kansiossa.
+- **Etsi:** Suorita haku nykyisessä kansiossa.
 - **Jatka toistoa:** Jos sovelluksen asetuksissa on otettu käyttöön, tämä ominaisuus palauttaa äänentoisttimen jonon ja viimeisen mediaposition nykyiselle kansiolle.
 - **Toista kaikki:** Skannaa nykyinen kansio ja sen alikansiot ja lisää tiedostot soitinjonoon nykyisessä lajittelujärjestyksessä.
-- **Toista satunnaisessa järjestyksessä:** Samanlainen kuin 'Toista kaikki', mutta sekoittaa tiedostot ennen niiden lisäämistä äänentoistimen jonoon.
+- **Sekoita kaikki:** Samanlainen kuin 'Toista kaikki', mutta sekoittaa tiedostot ennen niiden lisäämistä äänentoistimen jonoon.
 
 Voit näyttää tai piilottaa ylätyökalupalkin alaspäin pyyhkäisyelkeellä.
 
@@ -123,63 +123,63 @@ Näyttää sovelluksen Asiakirjat-hakemistossa ja iCloud Drivessa tallennetut ti
 
 ## Tiedostot tällä iPhone/iPad/Mac-laitteella
 
-Näyttää laitteellasi olevat tiedostot eri sovelluksissa. Voit tuoda ne tähän sovellukseen järjestelmän tiedostovalitsimella. Aktivoi valitsin valitsemalla 'Avaa tiedostoja...' tiedostojen valitsemiseksi tai 'Avaa kansioita...' kansioiden valitsemiseksi. Yksityiskohtaiset ohjeet ovat saatavilla [täältä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Voit myös yhdistää laitteellasi olevan kansion 'Yhdistä kansio' -valikkokohdan avulla. Katkaistaksesi kansion, napauta 'Lisää toimintoja' ja valitse 'Irrottaa'.
+Näyttää tiedostot, jotka ovat laitteellasi mutta muissa sovelluksissa. Voit tuoda ne tähän sovellukseen järjestelmän tiedostovalitsimella. Avaa valitsin valitsemalla Avaa tiedostot... tiedostojen valitsemiseksi tai Avaa kansiot... kansioiden valitsemiseksi. Yksityiskohtaiset ohjeet iPhonelle tai Macille tallennetun paikallisen musiikin tuomisesta ovat saatavilla [täältä](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Voit myös yhdistää laitteellasi olevan kansion ja päästä nopeasti käsiksi sen sisältöön. Käytä Yhdistä kansio -valikkokohtaa ja valitse laitteellasi oleva kansio. Napauta Valmis, niin sovellus luo kansioon linkin luku- ja kirjoitusoikeuksin, ja voit hallita tiedostoja suoraan tästä sovelluksesta. Irrottaaksesi laitteesi kansion napauta Lisää toimintoja -painiketta ja valitse Katkaise yhteys.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tiedostot tällä iPhone / iPad / Mac -laitteella" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
 {{< /cards >}}
 
-## Tuo tiedostoja yhdistetyiltä USB-muistikorteita
+## Tuo tiedostoja yhdistetyiltä USB-muistitikuilta
 
-Yksityiskohtaiset ohjeet USB-muistikortin yhdistämiseen iPhoneen ovat saatavilla [täältä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Yksityiskohtaiset ohjeet USB-muistitikun yhdistämisestä iPhoneen sekä sillä olevan musiikin kuuntelemisesta ja tiedostojen hallinnasta ovat saatavilla [täältä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Lisää toimintoja
 
 Nykyisen avatun kansion lisätoimintovalikko sijaitsee oikeassa yläkulmassa ja tarjoaa pääsyn erilaisiin toimintoihin.
 
-- **Valita:** Siirry tiedostojen ja kansioiden valintamoodiin.
+- **Valitse:** Siirry tiedostojen ja kansioiden valintamoodiin.
 - **Uusi kansio:** Luo uusi kansio nykyiseen kansioon.
-- **Haku:** Aktivoi hakutoiminto tietyn tiedoston tai kansion löytämiseksi.
+- **Etsi:** Aktivoi hakutoiminto tietyn tiedoston tai kansion löytämiseksi.
 - **Lajittele:** Järjestä tiedostot nimen, koon, päivämäärän tai metatietojen mukaan.
 - **Lista/Ruudukko:** Muuta sisällön esitystä taulukosta ruudukkoksi.
 - **Ohje:** Avaa ohjeita.
 
 ## Valintamoodi
 
-Jos sinun täytyy muokata useita tiedostoja, aktivoi valintamoodi napauttamalla lisätoimintopainiketta '...' navigointipalkin oikeassa yläkulmassa ja valitsemalla sitten 'Valita'. Tämä näyttää valintaruudut jokaisen tiedoston lähellä. Valitse haluamasi tiedostot napauttamalla niiden valintaruutuja. Voit suorittaa seuraavat toiminnot valituille tiedostoille.
+Jos sinun täytyy muokata useita tiedostoja, aktivoi valintamoodi napauttamalla lisätoimintopainiketta '...' navigointipalkin oikeassa yläkulmassa ja valitsemalla sitten 'Valitse'. Tämä näyttää valintaruudut jokaisen tiedoston lähellä. Valitse haluamasi tiedostot napauttamalla niiden valintaruutuja. Voit suorittaa seuraavat toiminnot valituille tiedostoille.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Valintamoodin toiminnot paikallisille tiedostoille" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Toista seuraavana:** Lisää valitut tiedostot tai kansiot soitinjonon alkuun.
+- **Toista seuraavaksi:** Lisää valitut tiedostot tai kansiot soitinjonon alkuun.
 - **Toista myöhemmin:** Lisää valitut tiedostot tai kansiot soitinjonon loppuun.
-- **Lisää musiikkikirjastoon:** Sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
-- **Lisää soittolistaan:** Lisää valitut tiedostot tai kansiot soittolistaan.
+- **Lisää kirjastoon:** Sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
+- **Lisää soittolistalle:** Lisää valitut tiedostot tai kansiot soittolistaan.
 - **Kopioi:** Luo kopio valitusta tiedostosta tai kansiosta.
-- **Lataa:** Lataa valittu tiedosto tai kansio etätallennustilaan.
+- **Lähetä:** Lähetä valittu tiedosto tai kansio etätallennustilaan.
 - **Siirrä:** Siirrä valittu tiedosto tai kansio eri sijaintiin laitteella.
 - **Nimeä uudelleen:** Muuta valitun tiedoston tai kansion nimi.
-- **Poistaa:** Poista valittu tiedosto tai kansio laitteelta. Huomaa, että tämä toiminto on peruuttamaton.
+- **Poista:** Poista valittu tiedosto tai kansio laitteelta. Huomaa, että tämä toiminto on peruuttamaton.
 
 ## Asetusvalikko
 
-Jokaiselle tiedostolle tai kansiolle sovelluksessa on saatavilla useita toimintoja '...'-painiketta napauttamalla:
+Jokaiselle sovelluksen tiedostolle tai kansiolle on tarjolla useita toimintoja, jotka saat esiin napauttamalla Lisää-painiketta "...". Jos et näe kaikkia toimintoja, vieritä alaspäin nähdäksesi ne:
 
-- **Toista kaikki:** Korvaa soittimenjono valitun kansion kohteilla.
-- **Toista seuraavana:** Lisää tiedosto tai kansio soitinjonon alkuun.
-- **Toista myöhemmin:** Lisää tiedosto tai kansio soitinjonon loppuun.
-- **Lisää musiikkikirjastoon:** Sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
-- **Lisää soittolistaan:** Lisää tiedosto tai kansio soittolistaan.
+- **Toista kaikki:** Korvaa soittimen jono valitun kansion kohteilla.
+- **Toista seuraavaksi:** Lisää tiedosto tai kansio soittimen jonon alkuun.
+- **Toista myöhemmin:** Lisää tiedosto tai kansio soittimen jonon loppuun.
+- **Lisää kirjastoon:** Sisällytä valitut tiedostot tai kansiot musiikkikirjastoon.
+- **Lisää soittolistalle:** Lisää tiedosto tai kansio soittolistaan. Jos luot soittolistan kansiosta, soittolistan nimi määritetään automaattisesti.
 - **Lisää suosikkeihin:** Merkitse valitut tiedostot tai kansiot suosikeiksi.
-- **Muokata äänitunnisteita:** Avaa sisäänrakennettu tunnisteiden muokkain äänitunnisteiden muuttamiseksi.
+- **Muokkaa äänitunnisteita:** Avaa sisäänrakennettu tunnisteiden muokkain valitun tiedoston äänitunnisteiden muuttamiseksi.
 - **Nimeä uudelleen:** Muuta valitun tiedoston tai kansion nimeä.
-- **Siirrä:** Siirrä valittu tiedosto tai kansio eri sijaintiin laitteella.
+- **Siirrä:** Siirrä valittu tiedosto tai kansio toiseen sijaintiin laitteella.
 - **Kopioi:** Luo kopio valitusta tiedostosta tai kansiosta.
-- **Lataa:** Lataa valittu tiedosto tai kansio etätallennustilaan.
-- **Näytä Finderissa:** Macilta tuoduille tiedostoille tämä toiminto paljastaa hakemiston Finderissa.
+- **Lähetä:** Lähetä valittu tiedosto tai kansio etätallennustilaan.
+- **Näytä Finderissa:** Macilta tuoduille tiedostoille tämä toiminto näyttää Finderissa hakemiston, jossa tiedosto on.
 - **Avaa sovelluksessa:** Vie tiedosto toiseen sovellukseen.
-- **Poistaa:** Poista tiedosto tai kansio laitteelta. Tämä toiminto on peruuttamaton.
+- **Poista:** Poista tiedosto tai kansio laitteelta. Huomaa, että tämä toiminto on peruuttamaton, etkä voi palauttaa poistettuja tiedostoja.
 
 ## Offline-kansiot
 
@@ -187,82 +187,93 @@ Jokaiselle tiedostolle tai kansiolle sovelluksessa on saatavilla useita toiminto
   {{< ls-card title="" subtitle="Offline-kansion lisätoimintojen valikko" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-offline-folders.webp" >}}
 {{< /cards >}}
 
-Offline-tila on kätevä ominaisuus, jonka avulla voit kuunnella suosikkimusiikkiasi myös ilman internet-yhteyttä. Kun otat offline-tilan käyttöön mille tahansa albumille, artistille, soittolistalle, genrelle tai etäkansioon, kaikki kyseisen kokoelman tiedostot ladataan automaattisesti laitteellesi offline-toistoa varten. Voit käyttää näitä tiedostoja kätevästi sovelluksen 'Offline-kansiot' -osiosta.
+Offline-tila on kätevä ominaisuus, jonka avulla voit kuunnella suosikkimusiikkiasi silloinkin, kun et ole yhteydessä internetiin. Kun otat offline-tilan käyttöön millä tahansa albumilla, esittäjällä, soittolistalla, genrellä tai etäkansiolla, kaikki kokoelman tiedostot ladataan automaattisesti laitteellesi offline-toistoa varten. Löydät nämä tiedostot kätevästi sovelluksen Offline-kansiot-osiosta.
 
-Jos sinun täytyy synkronoida offline-kansio manuaalisesti pilvipalvelusta: Napauta kolmea pistettä sovelluksen oikeassa yläkulmassa ja valitse 'Synkronoida'.
+Vielä kätevämpää on, että kun lisäät etäpalvelimelle uusia tiedostoja kansioon, jonka olet merkinnyt offline-käyttöön, myös nämä uudet lisäykset ladataan automaattisesti laitteellesi. Näin sinulla on aina uusin musiikki valmiina offline-kuunteluun.
 
-Yksityiskohtaiset ohjeet offline-musiikin toistoon Evermusicissä & Flacboxissa ovat saatavilla [täältä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Jos haluat joskus synkronoida pilvipalvelusi offline-kansion manuaalisesti, toimi näin: napauta sovelluksen oikean yläkulman kolmea pistettä ja valitse Synkronoi. Näin voit päivittää offline-kokoelmasi pilvipalvelun uusimmilla kappaleilla silloin, kun sinulle sopii.
+
+Jos haluat mukauttaa kokemustasi vielä pidemmälle, voit säätää synkronoinnin aikakatkaisuasetuksia sovelluksen asetuksissa mieltymystesi mukaan. Näin hallitset täysin, milloin ja miten offline-kokoelmasi päivitetään, ja suosikkikappaleesi ovat aina saatavilla ilman internetyhteyttäkin.
+
+Yksityiskohtaiset ohjeet aiheesta Offline-musiikin toistaminen Evermusicissa ja Flacboxissa: lataus ja synkronointi pilvestä paikallisiin tiedostoihin ovat saatavilla [täältä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
 ## Tiedostonhallinnan asetukset
 
-Lähes jokainen Paikalliset tiedostot -näytön toiminta on konfiguroitavissa kohdassa **Asetukset → Tiedostonhallinta**.
+Lähes jokaista Paikalliset tiedostot -näytön toimintaa — verkon kaistanleveydestä latausten tallennuspaikkaan ja pikkukuvien välimuistiin — voi säätää kohdassa **Asetukset → Tiedostonhallinta**. Avaa se aina, kun haluat hienosäätää siirtonopeutta, säästää tallennustilaa tai rajoittaa sovelluksen pelkkään Wi-Fi-yhteyteen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tiedostonhallinnan asetusnäyttö" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
 {{< /cards >}}
 
-### Tiedostosiirrot (verkkotyyppi)
+Näytön kaikki vaihtoehdot on ryhmitelty selkeästi nimettyihin osioihin:
 
-Valitse, miten lataukset ja lataamiset saavat käyttää verkkoa:
+### Tiedostonsiirtojen verkkotyyppi
 
-- **Wi-Fi:** Siirrot toimivat vain Wi-Fi-verkkoon yhdistettynä.
-- **Wi-Fi ja matkapuhelindata:** Siirrot toimivat Wi-Fi:n kautta ja käyttävät matkapuhelindataa tarvittaessa.
+Valitse, miten lataukset ja lähetykset saavat käyttää verkkoa:
+
+- **Wi-Fi:** Siirrot suoritetaan vain, kun olet yhteydessä Wi-Fi-verkkoon. Käytä tätä, jos mobiililiittymäsi datamäärä on rajattu tai haluat mobiilidatan käytön pysyvän ennakoitavana.
+- **Wi-Fi ja mobiilidata:** Siirrot käyttävät Wi-Fi-yhteyttä, kun se on saatavilla, ja muuten mobiiliyhteyttä. Saattaa kuluttaa mobiilidataa.
 
 ### Rinnakkaisten tiedostosiirtojen raja
 
-Asettaa enimmäismäärän samanaikaisesti siirrettävistä tiedostoista.
+Asettaa samanaikaisesti siirrettävien tiedostojen enimmäismäärän. Oletusarvo on tasapainoinen; nosta sitä nopeuttaaksesi suurten kansioiden latauksia ja laske sitä heikoissa verkoissa tai vanhemmilla laitteilla pitääksesi siirrot vakaina. Suurempi arvo kuluttaa enemmän kaistanleveyttä, suoritinta ja akkua.
 
 ### Tiedostosiirtotehtävät
 
-Avaa live-siirtojono kaikilla käynnissä olevilla ja valmiilla lataustehtävillä.
+Avaa reaaliaikaisen siirtojonon — jokainen käynnissä oleva ja valmis lähetys- tai lataustehtävä edistymispalkkeineen, nopeuksineen ja tiloineen. Täällä voit keskeyttää, jatkaa ja peruuttaa yksittäisiä tehtäviä. Samaan jonoon pääsee myös Paikalliset tiedostot -näytön vasemman yläkulman pyörivien nuolten kuvakkeesta.
 
 ### Taustatalataukset
 
-Kun käytössä, lataukset jatkuvat, vaikka laittaisit Evermusicin taustalle.
+Kun tämä on käytössä, lataukset jatkuvat, vaikka siirtäisit Evermusicin taustalle tai lukitsisit laitteesi. Hyödyllinen suurille kirjastoille hitaissa verkoissa. Huomaa: jos toiminto kuluttaa huomattavasti energiaa, iOS voi keskeyttää sovelluksen akun säästämiseksi.
 
 ### Tallenna ladatut tiedostot kohteeseen
 
 Määritä pilvilatausten oletuskohde:
 
-- **Lataukset:** *(oletus)* Kaikki lataukset menevät **Paikalliset tiedostot → Lataukset** -kansioon.
-- **Kysy aina:** Evermusic pyytää sinua valitsemaan kohdekansion jokaisen latauksen yhteydessä.
-- **Mukautettu kansio:** Valitse tietty kansio kerran.
+- **Lataukset:** *(oletus)* Kaikki lataukset tallennetaan **Paikalliset tiedostot → Lataukset** -kansioon.
+- **Kysy aina:** Evermusic pyytää sinua valitsemaan kohdekansion jokaiselle lataukselle. Hyödyllinen, jos järjestät kirjastosi laitteella esittäjä- tai genrekansioihin.
+- **Mukautettu kansio:** Valitse tietty kansio kerran, niin jokainen lataus tallennetaan sinne, kunnes muutat asetusta.
 
 ### Synkronoidut offline-kansiot
 
-Näyttää jokaisen 'Käytettävissä offline-tilassa' -merkityn kansion.
+Näyttää jokaisen kansion, jonka olet merkinnyt Ota offline-tila käyttöön -toiminnolla, ja antaa sinun hallita niitä. Napauta kansiota käynnistääksesi synkronoinnin manuaalisesti, näyttääksesi sen sijainnin tai valitse **Poista offline-tila käytöstä** lopettaaksesi sen seuraamisen ja poistaaksesi paikallisen kopion. Lue lisää offline-tiloista [täältä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Aikaväli (offline-synkronointi)
+### Offline-kansioiden synkronointiväli
 
 Valitsee, kuinka usein sovellus tarkistaa offline-kansioista muutoksia:
 
 - **Välittömästi:** Offline-kansiot synkronoidaan aina kun avaat sovelluksen.
-- **15 / 30 / 60 minuuttia:** Säännöllisiä tarkistuksia sovelluksen ollessa aktiivisena.
-- **Manuaalisesti:** Synkronoidaan vain, kun napautat **Synkronoida**-toimintoa kansiossa.
+- **15 minuutista 1 vuoteen:** Säännöllisiä tarkistuksia sovelluksen ollessa aktiivisena.
 
-### Näytä täydet tiedostonimet
+Synkronoidaksesi kansion muulloin, napauta sen **Synkronoi**-toimintoa.
 
-Kun käytössä, tiedostonhallinta näyttää täydelliset tiedostonimet mukaan lukien laajennukset.
+### Näytä kaikki tiedostopäätteet
+
+Kun tämä on käytössä, tiedostonhallinta näyttää täydelliset tiedostonimet päätteineen (esim. `Song Title - Artist.flac`). Poista käytöstä piilottaaksesi päätteet ja näyttääksesi lyhyemmät, siistimmät nimet. Hyödyllinen, kun käsittelet eri ääniformaatteja tai muita kuin äänitiedostoja.
 
 ### Muokkaa online-tiedostoja
 
-Vaihtaa koko sovelluksen luku-kirjoitus- ja vain luku -tilan välillä yhdistetyille pilvipalveluille.
+Vaihtaa koko sovelluksen yhdistettyjen pilvitilien osalta luku- ja kirjoitustilan ja vain luku -tilan välillä. Kun **vain luku -tila** on käytössä, jokainen tuhoava toiminto (nimeä uudelleen, siirrä, poista, lähetä, muokkaa äänitunnisteita) piilotetaan verkkotiedostojen käyttöliittymästä — erinomainen turvaverkko, jos pelkäät vahingossa tapahtuvaa tietojen menetystä perheen jaetussa kirjastossa tai työn pilviasemassa. Paikalliset tiedostot pysyvät täysin muokattavina tästä asetuksesta riippumatta.
 
-### Kopioi tiedostot avattaessa
+### Kun avaat ulkoisia tiedostoja tässä sovelluksessa
 
-Ohjaa, mitä tapahtuu, kun avaat äänitiedostoja toisesta sovelluksesta:
+Määrittää, mitä tapahtuu, kun avaat äänitiedostoja toisesta sovelluksesta (esim. Tiedostot-apista, sähköpostin liitteistä, AirDropilla tai jakolaajennusten kautta):
 
-- **Kysy aina:** Evermusic kysyy joka kerta.
-- **Kopioi aina:** Tiedostot tuodaan Paikalliset tiedostot → Lataukset -osioon.
-- **Avaa paikallaan:** Tiedostot pysyvät alkuperäisessä sijainnissaan.
+- **Kopioi tiedostot aina avattaessa:** Tiedostot tuodaan Paikalliset tiedostot → Lataukset -osioon, ja niistä tulee pysyviä paikallisia kopioita.
+- **Älä kopioi tiedostoja avattaessa:** Tiedostot pysyvät alkuperäisessä sijainnissaan, ja Evermusic käyttää niitä viittauksen kautta. Linkki katoaa, jos lähdetiedosto poistetaan.
 
 ### Pikkukuvat tiedostoille
 
-Hallitsee välimuistiin tallennettuja pikkukuvia (albumin kansikuvat, esikatselut) tiedostojen vieressä.
+Hallitsee tiedostojen vieressä näytettäviä välimuistiin tallennettuja pikkukuvia (albumikuvat, ääniaaltomuodot, kuvien esikatselut):
 
-### Poista väliaikaiset tiedostot
+- **Lataa verkkotiedostojen pikkukuvat:** Valitse, haetaanko pikkukuvat pilvessä oleville tiedostoille. Poista käytöstä vähentääksesi datan käyttöä hitailla yhteyksillä.
+- **Verkkotyyppi tiedostojen pikkukuville:** Rajoita pikkukuvien lataus Wi-Fi-yhteyteen tai salli mobiilidata.
+- **Näytä kansiossa:** Näytä pikkukuvien välimuistikansio, jotta voit tarkastella, mitä siihen on tallennettu.
+- **Poista kaikki:** Tyhjennä kaikki välimuistissa olevat pikkukuvat vapauttaaksesi tallennustilaa. Sovellus luo pikkukuvat uudelleen, kun avaat kansioita uudelleen.
 
-Tyhjentää sovelluksen välimuistikansion (äänimuistipuskurit, kesken olevat lataukset, kuvien esikatselut).
+### Väliaikaiset tiedostot
+
+Tyhjentää sovelluksen välimuistikansion (äänipuskurit, keskeneräiset lataukset, kuvien esikatselut, puretut kansikuvat). Painike näyttää välimuistin nykyisen koon, joten tiedät, paljonko tilaa vapautuu. Turvallinen suorittaa milloin tahansa — Evermusic luo uudelleen kaiken tarvitsemansa seuraavalla toistokerralla.
 
 ## Personointi
 
@@ -270,4 +281,4 @@ Avaamalla sovelluksen Asetukset ja siirtymällä Personointiin voit määrittä�
 Käytettävissä olevat vaihtoehdot:
 
 - **Yksinkertainen valikko:** Näyttää sovelluksen Asiakirjat-hakemistossa sijaitsevat kansiot.
-- **Ryhmitelty valikko:** Näyttää näytön sisällön ryhmiteltynä kategorioittain.
+- **Ryhmitetty valikko:** Näyttää näytön sisällön ryhmiteltynä kategorioittain.

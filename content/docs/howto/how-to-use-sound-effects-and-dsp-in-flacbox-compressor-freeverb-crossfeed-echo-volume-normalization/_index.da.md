@@ -1,9 +1,9 @@
 ---
-title: "Sådan bruger du lydeffekter og DSP i Flacbox: Compressor, Freeverb, Crossfeed, Echo, Volume Normalization og mere"
+title: "Sådan bruger du lydeffekter og DSP i Flacbox: Compressor, Freeverb, Crossfeed, Echo, Lydstyrkenormalisering og mere"
 date: 2026-07-24
 description: "Den komplette guide til Flacbox-lyd på iPhone, iPad og Mac. Lær, hvordan BASS-motoren fungerer, hvilke ekstra formater den afspiller (herunder MOD- og tracker-musik og DSD), og præcis hvad hver effekt, hver skyder og hvert preset gør ved din lyd, plus den 10-bånds equalizer og den brugerdefinerede DSP-kæde."
 keywords: ["Flacbox lydeffekter", "Flacbox presets forklaret", "Flacbox BASS-motor", "BASS lydbibliotek iOS", "MOD-musikafspiller iPhone", "tracker-musikafspiller iOS", "afspil MOD XM IT S3M iPhone", "DSD-afspiller iOS", "FLAC-afspiller iPhone", "lossless musikafspiller iOS", "Flacbox equalizer-presets", "10-bånds equalizer iPhone", "lydstyrkenormalisering iPhone", "EBU R128 iOS", "loudness-normalisering musikafspiller", "crossfeed hovedtelefoner iOS", "bs2b crossfeed", "compressor-presets musikafspiller", "freeverb rumklang iOS", "echo delay musikafspiller", "DSP-kæde musikafspiller", "bass boost iPhone", "sådan tilføjer du effekter til musik Flacbox", "bedste equalizer-indstillinger iPhone"]
-tags: ["Flacbox", "Lydeffekter", "Sådan gør du", "BASS", "Equalizer", "Bass Boost", "Compressor", "Freeverb", "Crossfeed", "Echo", "Volume Normalization", "EBU R128", "MOD-musik", "Tracker-musik", "DSD", "FLAC", "DSP", "Hovedtelefoner", "Presets"]
+tags: ["Flacbox", "Lydeffekter", "Sådan gør du", "BASS", "Equalizer", "Bass Boost", "Compressor", "Freeverb", "Crossfeed", "Echo", "Lydstyrkenormalisering", "EBU R128", "MOD-musik", "Tracker-musik", "DSD", "FLAC", "DSP", "Hovedtelefoner", "Presets"]
 readingTime: 30
 ---
 
@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kort svar:** I Flacbox vælger du én **Afspilningsmotor** i **Indstillinger > Lydafspiller**: **Standard** (Apples systemmotor), **Universal** (FFmpeg-motoren) eller **Sound FX** (**BASS™-motoren**). Den motor, du vælger, bestemmer, hvilke filformater der afspilles, så valget betyder noget. **Sound FX**-motoren afspiller ekstra formater, som de fleste iPhone-apps springer over (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus og gammel **MOD- og tracker-musik** som MOD, XM, IT og S3M), og den er den eneste motor, der driver lydværktøjerne: en **10-bånds equalizer**, **Volume Normalization**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** og en byg-selv **DSP-kæde**. Så for at bruge effekterne i denne guide skal du først sætte din Afspilningsmotor til **Sound FX**. Hvert værktøj har færdiglavede **presets**. Åbn dem i **Indstillinger > Lydafspiller** (Lydeffekter, Lydequalizer, Signalbehandling), eller tryk på **⋯ (Mere)**-knappen på afspilleren og vælg **Lydeffekter**. Intet, du gør her, ændrer nogensinde dine filer.
+**Kort svar:** I Flacbox vælger du én **Afspilningsmotor** i **Indstillinger > Lydafspiller > Generelt**: **Standard** (Apples systemmotor), **Universel** (FFmpeg-motoren) eller **Lydeffekter** (**BASS™-motoren**). Den motor, du vælger, bestemmer, hvilke filformater der afspilles, så valget betyder noget. **Lydeffekter**-motoren afspiller ekstra formater, som de fleste iPhone-apps springer over (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus og gammel **MOD- og tracker-musik** som MOD, XM, IT og S3M), og den er den eneste motor, der driver lydeffekterne og DSP-kæden: **Lydstyrkenormalisering**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** og en byg-selv **DSP-kæde**. Så for at bruge effekterne i denne guide skal du først sætte din Afspilningsmotor til **Lydeffekter**. Den **10-bånds equalizer** fungerer med alle motorer. Hvert værktøj har færdiglavede **presets**. Åbn dem i **Indstillinger > Lydafspiller** (Lydeffekter, Lydequalizer, Signalbehandling), eller tryk på **⋯ (Mere)**-knappen på afspilleren og vælg **Lydeffekter**. Intet, du gør her, ændrer nogensinde dine filer.
 
 > Forklaringerne på skydere og presets nedenfor er de samme korte beskrivelser, som Flacbox viser dig inde i appen, blandet med lidt ekstra baggrund, så du får det fulde billede, før du trykker.
 
@@ -21,25 +21,25 @@ Hvert værktøj fungerer på samme måde:
 
 1. **Tænd for det.** Hver effekt har sin egen tænd/sluk-kontakt. De er alle slukket i starten. Du kan tænde for så mange, du vil, på samme tid.
 2. **Vælg et preset.** Et preset er en færdiglavet indstilling. Tryk på ét, og lyden ændrer sig med det samme. Denne guide angiver, hvad **hvert** preset gør.
-3. **Finjuster (valgfrit).** Åbn skyderne for at justere manuelt. I det øjeblik du flytter en skyder, viser effekten **Manual**, så du ved, at du har forladt preset'et. Hver skyder har en nulstillingsknap.
+3. **Finjuster (valgfrit).** Åbn skyderne for at justere manuelt. I det øjeblik du flytter en skyder, viser effekten **Manuel**, så du ved, at du har forladt preset'et. Hver skyder har en nulstillingsknap.
 
 Intet gemmes ind i dine filer. Dette er live-effekter. Sluk for en effekt, og din originale lyd kommer tilbage med det samme.
 
-## Vælg din afspilningsmotor (Sound FX har effekterne)
+## Vælg din afspilningsmotor (motoren Lydeffekter har effekterne)
 
-Flacbox blander ikke motorer sammen. Du vælger **én** i **Indstillinger > Lydafspiller > Afspilningsmotor**, og den motor, du vælger, bestemmer, hvilke filformater du kan afspille, og om effekterne er tilgængelige. Der er tre valg, vist i appen under disse præcise navne:
+Flacbox blander ikke motorer sammen. Du vælger **én** i **Indstillinger > Lydafspiller > Generelt > Afspilningsmotor**, og den motor, du vælger, bestemmer, hvilke filformater du kan afspille, og om effekterne er tilgængelige. Der er tre valg, vist i appen under disse præcise navne:
 
 1. **Standard.** Apples indbyggede systemmotor. Bruger hardware-afkodning for lavere batteriforbrug.
-2. **Universal.** FFmpeg-motoren, som åbner en meget bred vifte af formater.
-3. **Sound FX.** **BASS™-motoren**. Den afspiller lossless- og high-resolution-filer med fuld nøjagtighed, tilføjer modul-musik (tracker) og driver hver effekt, den 10-bånds equalizer og DSP-kæden i denne guide.
+2. **Universel.** FFmpeg-motoren, som åbner en meget bred vifte af formater.
+3. **Lydeffekter.** **BASS™-motoren**. Den afspiller lossless- og high-resolution-filer med fuld nøjagtighed, tilføjer modul-musik (tracker) og driver hver effekt og DSP-kæden i denne guide.
 
-Fordi hver motor understøtter sit eget sæt af formater, ændrer de filer, du kan afspille, sig med den motor, du vælger. Endnu vigtigere fungerer effekterne, equalizeren og DSP-kæden **kun** med **Sound FX**-motoren, så vælg den først, hvis du vil bruge dem.
+Fordi hver motor understøtter sit eget sæt af formater, ændrer de filer, du kan afspille, sig med den motor, du vælger. Endnu vigtigere fungerer effekterne og DSP-kæden **kun** med **Lydeffekter**-motoren, så vælg den først, hvis du vil bruge dem. Equalizeren fungerer med alle tre motorer.
 
-Sound FX er bygget på **BASS™**, et professionelt lydbibliotek fra Un4seen Developments. Du kan læse mere om det på dets hjemmeside på [un4seen.com](https://www.un4seen.com/).
+Motoren Lydeffekter er bygget på **BASS™**, et professionelt lydbibliotek fra Un4seen Developments. Du kan læse mere om det på dets hjemmeside på [un4seen.com](https://www.un4seen.com/).
 
-## Musikformater: Hvad Sound FX (BASS™)-motoren tilføjer (herunder MOD- og tracker-musik)
+## Musikformater: Hvad Lydeffekter (BASS™)-motoren tilføjer (herunder MOD- og tracker-musik)
 
-Med **Sound FX (BASS™)**-motoren valgt afspiller Flacbox specialistformaterne nedenfor oven i de dagligdags. Det mest specielle er **modul-musik**, også kaldet **tracker-musik**. En modulfil er ikke en normal optagelse. Den indeholder små instrumentlyde plus et «partitur», der siger, hvordan de skal spilles, og Flacbox genopbygger sangen live ud fra det partitur, sådan som disse filer var tænkt at skulle afspilles. Normale afspillere kan ikke dette.
+Med **Lydeffekter (BASS™)**-motoren valgt afspiller Flacbox specialistformaterne nedenfor oven i de dagligdags. Det mest specielle er **modul-musik**, også kaldet **tracker-musik**. En modulfil er ikke en normal optagelse. Den indeholder små instrumentlyde plus et «partitur», der siger, hvordan de skal spilles, og Flacbox genopbygger sangen live ud fra det partitur, sådan som disse filer var tænkt at skulle afspilles. Normale afspillere kan ikke dette.
 
 | Type musik | Formater | Godt at vide |
 |---|---|---|
@@ -49,25 +49,25 @@ Med **Sound FX (BASS™)**-motoren valgt afspiller Flacbox specialistformaterne 
 | **High-resolution DSD** | DSF, DFF | Afspilles på normal hardware ved hjælp af DSD over PCM. |
 | **Moderne lossy** | Opus, Ogg Vorbis, MP3 | De sædvanlige streaming- og downloadtyper. |
 
-Sound FX-motoren afspiller også de almindelige Apple-formater (AAC, ALAC, M4A, WAV, AIFF) og live-streams, så effekterne og equalizeren fungerer også på dem.
+Lydeffekter-motoren afspiller også de almindelige Apple-formater (AAC, ALAC, M4A, WAV, AIFF) og live-streams, så effekterne og equalizeren fungerer også på dem.
 
 **Hvorfor dette hjælper dig:** hvis du har en blanding af FLAC-albummer, DSD high-resolution-filer og en mappe med gamle MOD- eller XM-tracker-sange, afspiller Flacbox dem alle, og equalizeren og effekterne fungerer på hver enkelt af dem.
 
 ## De tre menuer, du vil bruge
 
-Flacbox holder sine lydværktøjer på tre steder, alle inde i lydafspillerens indstillinger. Sørg først for, at din **Afspilningsmotor** er sat til **Sound FX** (Indstillinger > Lydafspiller > Afspilningsmotor), fordi effekterne, equalizeren og DSP-kæden kun er tilgængelige med den motor.
+Flacbox holder sine lydværktøjer på tre steder, alle inde i lydafspillerens indstillinger. Sørg først for, at din **Afspilningsmotor** er sat til **Lydeffekter** (Indstillinger > Lydafspiller > Generelt > Afspilningsmotor), fordi effekterne og DSP-kæden kun er tilgængelige med den motor (equalizeren fungerer med alle motorer).
 
 - **Lydeffekter** (effektracket): åbn afspilleren, tryk på **⋯ (Mere)**, tryk på **Lydeffekter**. Eller gå til **Indstillinger > Lydafspiller > Lydeffekter**.
 - **Lydequalizer** (10 bånd og presets): **Indstillinger > Lydafspiller > Lydequalizer**.
 - **Signalbehandling** (din egen DSP-kæde): **Indstillinger > Lydafspiller > Signalbehandling**.
 
-Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstørrelsen** under **Indstillinger > Lydafspiller**.
+Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstørrelsen** under **Indstillinger > Lydafspiller > Generelt**.
 
 ## Den 10-bånds equalizer
 
 **Hvad den gør:** Ændrer musikkens tone, fra dyb bas til lys diskant. Dette er det bedste værktøj til en ren **bass boost** eller en lysere, klarere top. Tænk på den som ti lydstyrkeknapper, hver til en anden del af lyden. Hæv et bånd for at bringe den del frem, sænk det for at trække det tilbage. Små ændringer på et par dB lyder normalt bedst, og det fungerer på alt, du afspiller.
 
-**Hvordan den fungerer:** Ti skydere ved **32, 64, 125, 250, 500 Hz og 1, 2, 4, 8, 16 kHz**. Hver går fra **-12 dB (cut)** til **+12 dB (boost)**. Der er også en **Preamplifier** fra **-24 til +24 dB** til det samlede niveau. Du kan gemme dine egne presets og **eksportere eller importere** dem mellem enheder.
+**Hvordan den fungerer:** Ti skydere ved **32, 64, 125, 250, 500 Hz og 1, 2, 4, 8, 16 kHz**. Hver går fra **-12 dB (cut)** til **+12 dB (boost)**. Der er også en **Forforstærker** fra **-24 til +24 dB** til det samlede niveau. Du kan gemme dine egne presets og **eksportere eller importere** dem mellem enheder.
 
 **Hvad hvert indbygget preset gør (22 presets):**
 
@@ -96,9 +96,9 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 | **Spoken Word** | Løfter stemmeområdet og skærer den dybe bas. Gør tale klar. |
 | **Vocal Booster** | Skubber midten, hvor stemmer bor, skærer omkring dem. Vokal skiller sig ud. |
 
-**Tip til bas:** Start med **Bass Booster**, og hvis det lyder mudret, så træk Preamplifier ned 1 til 2 dB, så intet forvrænges.
+**Tip til bas:** Start med **Bass Booster**, og hvis det lyder mudret, så træk Forforstærker ned 1 til 2 dB, så intet forvrænges.
 
-## Volume Normalization (jævn lydstyrke)
+## Lydstyrkenormalisering (jævn lydstyrke)
 
 **Hvad den gør:** Nogle sange spiller højere end andre, så du bliver ved med at ændre lydstyrken. Dette får hver sang til at spille ved omtrent den samme lydstyrke af sig selv, så du ikke behøver. Den er perfekt til blandede afspilningslister, der mikser gamle og nye optagelser, forskellige albummer eller forskellige kilder, hvor et nummer kan være meget højere end det næste.
 
@@ -122,7 +122,7 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 
 ## Compressor (udjævn høje og stille dele)
 
-**Hvad den gør:** I én sang kan de stille dele være for bløde og de høje dele for høje. Dette bringer dem tættere sammen, så hele sangen er let at høre, selv i bilen eller på et støjende sted. Den skruer forsigtigt ned for de højeste øjeblikke og løfter de blødere, så du holder op med at strække dig efter lydstyrken under et enkelt nummer. Dette er forskelligt fra Volume Normalization: Compressor udjævner tingene **inde i** én sang, mens Volume Normalization matcher loudness **mellem** sange. De to fungerer godt sammen. Start med et preset, og åbn kun skyderne, hvis du vil have mere kontrol.
+**Hvad den gør:** I én sang kan de stille dele være for bløde og de høje dele for høje. Dette bringer dem tættere sammen, så hele sangen er let at høre, selv i bilen eller på et støjende sted. Den skruer forsigtigt ned for de højeste øjeblikke og løfter de blødere, så du holder op med at strække dig efter lydstyrken under et enkelt nummer. Dette er forskelligt fra Lydstyrkenormalisering: Compressor udjævner tingene **inde i** én sang, mens Lydstyrkenormalisering matcher loudness **mellem** sange. De to fungerer godt sammen. Start med et preset, og åbn kun skyderne, hvis du vil have mere kontrol.
 
 **Skydere:**
 
@@ -192,8 +192,8 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 
 | Preset | Hvad det gør |
 |---|---|
-| **Classic** | En balanceret, klassisk wah-sweep. Et godt udgangspunkt for funk og rock. |
-| **Slow** | En langsom, bred sweep, der driver blidt op og ned. Fantastisk til pads og lange toner. |
+| **Classic Wah** | En balanceret, klassisk wah-sweep. Et godt udgangspunkt for funk og rock. |
+| **Slow Sweep** | En langsom, bred sweep, der driver blidt op og ned. Fantastisk til pads og lange toner. |
 | **Funky** | En hurtig, punchy sweep med masser af bevægelse. Tilføjer rytmisk bid til guitarer og synths. |
 | **Deep** | En dyb, bred sweep, der starter fra en lav frekvens. Stor og dramatisk. |
 | **Subtle** | En blid, underspillet bevægelse. Tilføjer karakter uden at dominere lyden. |
@@ -267,7 +267,7 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 | **Room** | Et kort, naturligt ekko, som et lille rum. Tilføjer rum uden at udtvære lyden. |
 | **Tape** | Varme, mellemlange gentagelser, der falmer gradvist, som en gammel tape-delay. |
 | **Dub** | Lange, tunge gentagelser med stærk feedback. Stor, dubbet og rummelig. |
-| **Ping Pong** | Ekkoer springer mellem venstre og højre højttaler for en bred stereoeffekt. |
+| **Ping-Pong** | Ekkoer springer mellem venstre og højre højttaler for en bred stereoeffekt. |
 | **Long** | Langsomme, bredt spredte gentagelser, der ebber ud langt bag lyden. |
 
 ## Chorus (tykkere, bredere lyd)
@@ -292,7 +292,7 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 | **Ensemble** | Et fuldt, lagdelt glimt, der får et enkelt instrument til at lyde som flere. |
 | **Vibrato** | Fuldt våd med en hurtig rate, for et bævrende vibrato i stedet for en subtil chorus. |
 | **Wide** | Et langsomt, bredt glimt, der åbner stereobilledet op. Rummeligt og drømmende. |
-| **Twelve-String** | Et lyst, resonant glimt, der minder om en tolvstrenget guitar. |
+| **12-String** | Et lyst, resonant glimt, der minder om en tolvstrenget guitar. |
 
 ## Distortion (grus og kant)
 
@@ -318,7 +318,7 @@ Du kan også indstille **output-samplingsraten**, **kanalerne** og **bufferstør
 | **Fuzz** | En tyk, mættet fuzz. Tung og fuld af overtoner. |
 | **Metal** | En tæt, mellemtone-fokuseret high-gain-tone til aggressive, tunge lyde. |
 | **Screamer** | En mellemtone-boostet overdrive, der skærer igennem, som en tube screamer. |
-| **LoFi** | En knust, smalbånds-distortion til en gruset lo-fi-karakter. |
+| **Lo-Fi** | En knust, smalbånds-distortion til en gruset lo-fi-karakter. |
 
 ## Rotate (roterende stereo)
 
@@ -373,7 +373,7 @@ Ud over de færdiglavede effekter lader Flacbox dig bygge din egen kæde i **Ind
 
 **Rækkefølgen betyder noget**: et filter før en distortion lyder anderledes end det samme filter efter den. Du kan også pege hele kæden mod **Alle kanaler**, **Venstre kanal** eller **Højre kanal**.
 
-Nedenfor er hver blok, med appens egen tekst for hver skyder og hvert preset.
+Nedenfor er de mest brugte blokke, med appens egen tekst for hver skyder og hvert preset. Appen har nogle få flere blokke, end denne guide dækker.
 
 ### Gain (niveautrim)
 
@@ -447,14 +447,14 @@ Hæver eller sænker niveauet på ét punkt i kæden.
 
 | Preset | Hvad det gør |
 |---|---|
-| **Mains Hum 60** | Fjerner 60 Hz elektrisk brummen (nordamerikansk netstrøm). Et neutralt udgangspunkt. |
-| **Mains Hum 50** | Fjerner 50 Hz elektrisk brummen (europæisk og anden netstrøm). |
+| **Hum 60 Hz** | Fjerner 60 Hz elektrisk brummen (nordamerikansk netstrøm). Et neutralt udgangspunkt. |
+| **Hum 50 Hz** | Fjerner 50 Hz elektrisk brummen (europæisk og anden netstrøm). |
 | **Rumble** | Skærer en lavfrekvent rumlen eller resonans uden at tynde hele bunden ud. |
 | **Mud** | Skovler lav-mellemtone-mudder ud for en renere, klarere lyd. |
 | **Boxy** | Fjerner en kasseagtig mellemtone-honk. |
 | **Harsh** | Tæmmer en hård, gennemtrængende peak i de øvre mellemtoner. |
 
-### Peaking (parametrisk EQ-bånd)
+### Parametric EQ (Peaking-bånd)
 
 | Kontrol | Hvad den gør | Interval (standard) |
 |---|---|---|
@@ -528,12 +528,12 @@ Hæver eller sænker niveauet på ét punkt i kæden.
 | Kontrol | Hvad den gør | Interval (standard) |
 |---|---|---|
 | **Bit depth** | Indstiller, hvor mange bits der beskriver hver sample. Færre bits betyder grovere trin og mere kvantiseringsstøj, for en crunchy, gruset digital lyd. | 1 til 16 bits (16) |
-| **Sample rate** | Nedsampler lyden. Ved hundrede procent er raten urørt; sænk den for at holde hver sample længere, hvilket sløver diskanten og tilføjer en hård, aliaset kant. | 1 % til 100 % (100 %) |
+| **Samplingsfrekvens** | Nedsampler lyden. Ved hundrede procent er raten urørt; sænk den for at holde hver sample længere, hvilket sløver diskanten og tilføjer en hård, aliaset kant. | 1 % til 100 % (100 %) |
 
 | Preset | Hvad det gør |
 |---|---|
 | **Vintage** | Et subtilt fald i kvalitet, som en tidlig digital sampler. |
-| **LoFi** | Klassisk 8-bit, halv-rate lo-fi. Kornet og retro. |
+| **Lo-Fi** | Klassisk 8-bit, halv-rate lo-fi. Kornet og retro. |
 | **Crunch** | Kraftigere knusning med en hørbar crunchy kant. |
 | **Gritty** | Grov og gruset. Trinnene mellem niveauer er tydelige. |
 | **Destroy** | Ekstrem reduktion. Hård, brudt, næppe genkendelig. |
@@ -572,7 +572,7 @@ Hæver eller sænker niveauet på ét punkt i kæden.
 
 | Kontrol | Hvad den gør | Interval (standard) |
 |---|---|---|
-| **Time** | Indstiller mellemrummet før hvert ekko. Korte tider giver en tæt slapback; længere tider spreder gentagelserne længere fra hinanden. | 0,01 til 2 s (0,25) |
+| **Tid** | Indstiller mellemrummet før hvert ekko. Korte tider giver en tæt slapback; længere tider spreder gentagelserne længere fra hinanden. | 0,01 til 2 s (0,25) |
 | **Feedback** | Indstiller, hvor meget af hvert ekko der føres tilbage. Lave værdier giver en enkelt gentagelse; højere værdier bygger en lang, slæbende række af ekkoer. | 0 til 0,95 (0,4) |
 | **Mix** | Blander ekkoerne ind med originalen. Ved nul procent hører du kun det tørre signal; ved hundrede procent kun ekkoerne. | 0 % til 100 % (0 %) |
 
@@ -602,10 +602,10 @@ Hæver eller sænker niveauet på ét punkt i kæden.
 
 ## Sådan fungerer det hele under motorhjelmen (simpel version)
 
-- **Motorer:** du vælger én i Indstillinger > Lydafspiller > Afspilningsmotor: **Standard** (system), **Universal** (FFmpeg) eller **Sound FX** (**BASS™-motoren** fra [Un4seen Developments](https://www.un4seen.com/)). Den motor, du vælger, bestemmer, hvilke formater der afspilles, og effekterne, equalizeren og DSP-kæden kører kun i Sound FX-motoren.
+- **Motorer:** du vælger én i Indstillinger > Lydafspiller > Generelt > Afspilningsmotor: **Standard** (system), **Universel** (FFmpeg) eller **Lydeffekter** (**BASS™-motoren** fra [Un4seen Developments](https://www.un4seen.com/)). Den motor, du vælger, bestemmer, hvilke formater der afspilles, og effekterne og DSP-kæden kører kun i Lydeffekter-motoren. Equalizeren fungerer i alle motorer.
 - **Formater:** BASS™-motoren tilføjer FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus og modul-musik (tracker) oven i system- og FFmpeg-formaterne.
 - **Effekter:** equalizeren, compressoren og de fleste effekter bruger BASS™-effekt-add-ons. Freeverb er Freeverb-rumklangen. Chorus, Flanger og Distortion bruger klassiske DirectX-lignende effekter med deres egne kontroller.
-- **Volume Normalization:** en live **EBU R128**-loudness-niveaudeler (den loudness-standard, der bruges i broadcast og streaming).
+- **Lydstyrkenormalisering:** en live **EBU R128**-loudness-niveaudeler (den loudness-standard, der bruges i broadcast og streaming).
 - **Crossfeed:** **bs2b (Bauer)**-crossfeeden, kørt inde i BASS™-motoren.
 - **DSP-kæde:** dine brugerdefinerede blokke, anvendt i præcis den rækkefølge, du indstiller, på alle kanaler eller kun én side.
 - **Output:** du kan indstille samplingsraten, kanalantallet og bufferstørrelsen, så de matcher dit udstyr.
@@ -621,10 +621,10 @@ Fordi alt dette kører live, mens musikken spiller, gør effekterne:
 
 **Daglig lytning**
 
-- **Mere bas, rent:** Equalizer > Bass Booster, sænk derefter Preamplifier 1 til 2 dB. Eller tilføj en DSP Low Shelf på Bass Boost.
-- **Jævn lydstyrke på tværs af en blandet afspilningsliste:** Volume Normalization > Standard, plus Compressor > Soft.
-- **Blid samlet polering:** Compressor > Transparent, plus Volume Normalization > Light.
-- **Klarere vokal:** Equalizer > Vocal Booster, eller en DSP Peaking-blok på Vocal Boost.
+- **Mere bas, rent:** Equalizer > Bass Booster, sænk derefter Forforstærker 1 til 2 dB. Eller tilføj en DSP Low Shelf på Bass Boost.
+- **Jævn lydstyrke på tværs af en blandet afspilningsliste:** Lydstyrkenormalisering > Standard, plus Compressor > Soft.
+- **Blid samlet polering:** Compressor > Transparent, plus Lydstyrkenormalisering > Light.
+- **Klarere vokal:** Equalizer > Vocal Booster, eller en DSP Parametric EQ-blok på Vocal Boost.
 - **Fyldigere lyd på små telefonhøjttalere:** Equalizer > Small Speakers.
 
 **Hovedtelefoner**
@@ -636,29 +636,29 @@ Fordi alt dette kører live, mens musikken spiller, gør effekterne:
 
 **Stille tider og talt lyd**
 
-- **Natlig stille lytning:** Volume Normalization > Night, plus Compressor > Late Night.
+- **Natlig stille lytning:** Lydstyrkenormalisering > Night, plus Compressor > Late Night.
 - **Podcasts og lydbøger:** Compressor > Voice / Podcast, plus Equalizer > Spoken Word.
-- **Højeste, mest jævne lyd i en støjende bil:** Volume Normalization > Strong, plus Compressor > Heavy.
+- **Højeste, mest jævne lyd i en støjende bil:** Lydstyrkenormalisering > Strong, plus Compressor > Heavy.
 
 **Løsning af problemer**
 
-- **Tæm en hård, lys optagelse:** Equalizer > Treble Reducer, eller en DSP Peaking-blok på Tame Harsh.
-- **Fjern elektrisk brummen:** DSP-kæde > Notch > Mains Hum 60 (eller Mains Hum 50 i Europa).
+- **Tæm en hård, lys optagelse:** Equalizer > Treble Reducer, eller en DSP Parametric EQ-blok på Tame Harsh.
+- **Fjern elektrisk brummen:** DSP-kæde > Notch > Hum 60 Hz (eller Hum 50 Hz i Europa).
 - **Strammere, renere bas:** DSP High Pass > Tighten, for at skære den rungende bund.
-- **Mindre boom i et bastungt mix:** DSP Low Shelf > Trim Bass, eller Peaking > De-Boom.
+- **Mindre boom i et bastungt mix:** DSP Low Shelf > Trim Bass, eller Parametric EQ > De-Boom.
 
 **Kreativt og sjovt**
 
 - **Varm, rummelig fornemmelse:** Freeverb > Hall, holdt lavt.
 - **Drømmende, rummelige guitarer:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** DSP-kæde > Bit Crusher (LoFi) ind i Soft Clip (Warm).
+- **Retro lo-fi:** DSP-kæde > Bit Crusher (Lo-Fi) ind i Soft Clip (Warm).
 - **Funky bevægelse på elektroniske numre:** Auto Wah > Funky, eller Phaser > Fast.
 - **Klassisk jetfly-sweep:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Hvilken lydmotor bruger Flacbox?" closed="true" %}}
-Du vælger én Afspilningsmotor i Indstillinger > Lydafspiller: Standard (Apples systemmotor), Universal (FFmpeg-motoren) eller Sound FX (BASS™-motoren fra Un4seen Developments, un4seen.com). Den motor, du vælger, bestemmer, hvilke filformater der afspilles. Sound FX er den, der afspiller ekstra formater som FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus og MOD- eller tracker-musik, og den er den eneste motor, der leverer live-effekterne, den 10-bånds equalizer og DSP-kæden. For at bruge effekterne skal du sætte Afspilningsmotoren til Sound FX.
+Du vælger én Afspilningsmotor i Indstillinger > Lydafspiller > Generelt: Standard (Apples systemmotor), Universel (FFmpeg-motoren) eller Lydeffekter (BASS™-motoren fra Un4seen Developments, un4seen.com). Den motor, du vælger, bestemmer, hvilke filformater der afspilles. Motoren Lydeffekter er den, der afspiller ekstra formater som FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus og MOD- eller tracker-musik, og den er den eneste motor, der leverer live-effekterne og DSP-kæden. Den 10-bånds equalizer fungerer med alle motorer. For at bruge effekterne skal du sætte Afspilningsmotoren til Lydeffekter.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Flacbox afspille MOD, XM, IT og anden tracker- eller modul-musik?" closed="true" %}}
@@ -670,7 +670,7 @@ Ja. Flacbox afspiller DSD-filer (DSF og DFF) gennem BASS™-motoren ved hjælp a
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydeffekter har Flacbox?" closed="true" %}}
-En 10-bånds equalizer, Volume Normalization, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate og Crossfeed, plus en byg-selv DSP-kæde med filtre, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay og stereo width. Hver enkelt er separat og kan kombineres med de andre.
+En 10-bånds equalizer, Lydstyrkenormalisering, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate og Crossfeed, plus en byg-selv DSP-kæde med filtre, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay og stereo width. Hver enkelt er separat og kan kombineres med de andre.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er et preset?" closed="true" %}}
@@ -682,18 +682,18 @@ Et preset er en færdiglavet indstilling for en effekt. I stedet for selv at fly
 {{% /ls-details %}}
 
 {{% ls-details title="Hvor er equalizeren, og hvad er de bedste indstillinger?" closed="true" %}}
-Gå til Indstillinger > Lydafspiller > Lydequalizer. Den har 10 bånd fra 32 Hz til 16 kHz, hver fra -12 til +12 dB, plus en -24 til +24 dB Preamplifier og 22 presets. For mere bas, brug Bass Booster. For klarere stemmer, brug Vocal Booster eller Pop. For en lysere lyd, brug Treble Booster. Juster derefter enkelte bånd efter smag.
+Gå til Indstillinger > Lydafspiller > Lydequalizer. Den har 10 bånd fra 32 Hz til 16 kHz, hver fra -12 til +12 dB, plus en -24 til +24 dB Forforstærker og 22 presets. For mere bas, brug Bass Booster. For klarere stemmer, brug Vocal Booster eller Pop. For en lysere lyd, brug Treble Booster. Juster derefter enkelte bånd efter smag.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan booster jeg bassen i Flacbox?" closed="true" %}}
-To nemme måder. I Lydequalizer, vælg Bass Booster (eller hæv 32 Hz- og 64 Hz-båndene et par dB). Eller, i Signalbehandling, tilføj en Low Shelf-blok sat til Bass Boost. I begge tilfælde skal du sænke Preamplifier eller tilføje en Gain-blok 1 til 2 dB, så bassen forbliver ren og ikke forvrænges.
+To nemme måder. I Lydequalizer, vælg Bass Booster (eller hæv 32 Hz- og 64 Hz-båndene et par dB). Eller, i Signalbehandling, tilføj en Low Shelf-blok sat til Bass Boost. I begge tilfælde skal du sænke Forforstærker eller tilføje en Gain-blok 1 til 2 dB, så bassen forbliver ren og ikke forvrænges.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilket equalizer-preset er bedst til min musik?" closed="true" %}}
 Rock og Electronic tilføjer energi med stærk bund og diskant. Acoustic, Jazz og Classical forbliver varme og naturlige. Pop og Vocal Booster skubber stemmer frem. Bass Booster og Hip-Hop tilføjer vægt. Deep og Loudness lyder fyldigere ved lav lydstyrke. Start med den, der matcher din genre, og finjuster derefter.
 {{% /ls-details %}}
 
-{{% ls-details title="Hvad er Volume Normalization, og hvordan adskiller den sig fra ReplayGain?" closed="true" %}}
+{{% ls-details title="Hvad er Lydstyrkenormalisering, og hvordan adskiller den sig fra ReplayGain?" closed="true" %}}
 Den får hvert nummer til at spille ved omtrent den samme loudness. Den måler den reelle loudness ved hjælp af EBU R128-standarden (i LUFS, som streamingtjenester) og justerer hvert nummer mod dit mål, med en max-boost-grænse. I modsætning til ReplayGain behøver den ingen tags i dine filer og fungerer på enhver kilde, live, uden at ændre lyden. Presets: Light, Standard, Strong og Night.
 {{% /ls-details %}}
 
@@ -701,8 +701,8 @@ Den får hvert nummer til at spille ved omtrent den samme loudness. Den måler d
 Crossfeed blander lidt af de venstre og højre kanaler sammen, så hovedtelefoner føles mere som rigtige højttalere og mindre som om lyden sidder fast i dit hoved. Den er kun til hovedtelefoner, så sluk for den til højttalere. Flacbox bruger bs2b (Bauer)-metoden, med presets som Chu Moy og Jan Meier.
 {{% /ls-details %}}
 
-{{% ls-details title="Hvad er forskellen mellem Compressor og Volume Normalization?" closed="true" %}}
-Volume Normalization matcher loudness mellem forskellige sange. Compressor udjævner de høje og stille dele inde i en enkelt sang. De løser forskellige problemer og fungerer godt sammen, især i en bil eller på et støjende sted.
+{{% ls-details title="Hvad er forskellen mellem Compressor og Lydstyrkenormalisering?" closed="true" %}}
+Lydstyrkenormalisering matcher loudness mellem forskellige sange. Compressor udjævner de høje og stille dele inde i en enkelt sang. De løser forskellige problemer og fungerer godt sammen, især i en bil eller på et støjende sted.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er Signalbehandlings-kæden (DSP)?" closed="true" %}}
@@ -718,14 +718,14 @@ Nej. Alt anvendes live, mens musikken spiller. Dine filer ændres eller gemmes a
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg bruge mere end én effekt på samme tid?" closed="true" %}}
-Ja. Hver effekt har sin egen kontakt, og der er ingen hovedkontakt, så enhver kombination fungerer. For eksempel Volume Normalization plus Compressor for jævn lytning, eller Freeverb plus Crossfeed på hovedtelefoner, med equalizeren oven i.
+Ja. Hver effekt har sin egen kontakt, og der er ingen hovedkontakt, så enhver kombination fungerer. For eksempel Lydstyrkenormalisering plus Compressor for jævn lytning, eller Freeverb plus Crossfeed på hovedtelefoner, med equalizeren oven i.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor er effektkontrollerne nedtonet?" closed="true" %}}
 Effekten er slukket. Tænd for dens kontakt øverst i editoren for at bruge kontrollerne. Hver effekt er slukket som standard.
 {{% /ls-details %}}
 
-{{% ls-details title="Hvad betyder Manual-etiketten?" closed="true" %}}
+{{% ls-details title="Hvad betyder Manuel-etiketten?" closed="true" %}}
 Det betyder, at du flyttede en skyder væk fra et preset, så effekten nu bruger dine egne brugerdefinerede værdier i stedet for et navngivet preset. Hver skyder har en nulstillingsknap, og at vælge et preset igen erstatter dine manuelle værdier.
 {{% /ls-details %}}
 
@@ -738,11 +738,11 @@ Ja. Effekterne kører inde i BASS™-motoren, så de anvendes på lokale filer, 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg ændre lyd-output-kvaliteten?" closed="true" %}}
-Ja. I Indstillinger > Lydafspiller kan du indstille output-samplingsraten, antallet af kanaler og bufferstørrelsen, så de matcher dine hovedtelefoner, højttalere eller DAC.
+Ja. I Indstillinger > Lydafspiller > Generelt kan du indstille output-samplingsraten, antallet af kanaler og bufferstørrelsen, så de matcher dine hovedtelefoner, højttalere eller DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er en god startopsætning til hovedtelefoner?" closed="true" %}}
-Tænd for Volume Normalization (Standard), tilføj en let Compressor (Soft), vælg et equalizer-preset, du kan lide, og tænd for Crossfeed (Chu Moy eller Jan Meier). Lad rumklang, ekko og distortion være slukket, medmindre du ønsker en kreativ lyd.
+Tænd for Lydstyrkenormalisering (Standard), tilføj en let Compressor (Soft), vælg et equalizer-preset, du kan lide, og tænd for Crossfeed (Chu Moy eller Jan Meier). Lad rumklang, ekko og distortion være slukket, medmindre du ønsker en kreativ lyd.
 {{% /ls-details %}}
 
 ---

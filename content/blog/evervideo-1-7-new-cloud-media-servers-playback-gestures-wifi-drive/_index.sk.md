@@ -55,7 +55,7 @@ Toto je veľká vec pre fanúšikov samostatne hostovaného videa. Evervideo 1.7
 - **Jellyfin** — **úplne bezplatný a open-source** media server (komunitný fork Emby). Spravuje filmy, TV, hudbu, knihy a domáce video. Žiadne účty, žiadna telemetria, žiadne predplatné. Voľba č. 1 pre používateľov, ktorí chcú samostatne hostované streamovanie bez komerčných ústupkov.
 - **Emby** — **freemium** media server. Základný server je zadarmo; **Emby Premiere** je jednorazový alebo ročný nákup, ktorý odomyká mobilné aplikácie, offline synchronizáciu, Cinema Mode a ďalšie. Evervideo sa pripája k bezplatným aj Premiere knižniciam.
 
-Akýkoľvek server používate, Evervideo streamuje vašu celú knižnicu — filmy, seriály, domáce videá a vložené titulkové stopy — s video ekvalizérom, podporou 360°, Picture-in-Picture, AirPlay a Chromecast.
+Akýkoľvek server používate, Evervideo streamuje vašu celú knižnicu — filmy, seriály, domáce videá a vložené titulkové stopy — s video ekvalizérom, podporou 360°, režimu Obraz v obraze, AirPlay a Chromecast.
 
 ### Nové sieťové protokoly: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Sledovanie videí na celej obrazovke by malo byť bezproblémové. Evervideo 1.7
 
 ### Dvojité klepnutie — skok dopredu alebo dozadu
 
-Dvojitým klepnutím na **pravú stranu** obrazovky **preskočíte dopredu** o konfigurovateľný počet sekúnd. Dvojitým klepnutím na **ľavú stranu** **skočíte späť**. Interval môžete zmeniť (predvolene: 10 sekúnd) v **Nastavenia → Prehrávanie → Interval preskočenia gestom** — vyberte si čokoľvek od 5 sekúnd (pre jemné posúvanie) až po 60 sekúnd (na preskočenie úvodov).
+Dvojitým klepnutím na **pravú stranu** obrazovky **preskočíte dopredu** o konfigurovateľný počet sekúnd. Dvojitým klepnutím na **ľavú stranu** **skočíte späť**. Intervaly môžete zmeniť (predvolene: 10 sekúnd) v **Nastavenia → Multimediálny prehrávač → Personalizácia** v položkách **Preskočiť čas dopredu** a **Preskočiť čas späť** — vyberte si čokoľvek od 5 sekúnd (pre jemné posúvanie) až po 60 sekúnd (na preskočenie úvodov).
 
 Toto je gesto, ktoré používatelia YouTube a Netflix okamžite spoznajú, a teraz je natívne v Evervideo pre akékoľvek video, z akéhokoľvek zdroja.
 
@@ -184,7 +184,7 @@ Pri prehrávaní videa na celú obrazovku **dvojitým klepnutím na pravú stran
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem zmeniť interval preskočenia dvojitým klepnutím?" closed="true" %}}
-Áno. Prejdite na **Nastavenia → Prehrávanie → Interval preskočenia gestom** a vyberte hodnotu medzi 5 a 60 sekundami. Väčšina používateľov to ponecháva na 10 alebo 15 sekundách.
+Áno. Prejdite na **Nastavenia → Multimediálny prehrávač → Personalizácia** a nastavte **Preskočiť čas dopredu** a **Preskočiť čas späť** na hodnotu medzi 5 a 60 sekundami. Väčšina používateľov to ponecháva na 10 alebo 15 sekundách.
 {{% /ls-details %}}
 
 {{% ls-details title="Čo je Wi-Fi Drive v Evervideo?" closed="true" %}}

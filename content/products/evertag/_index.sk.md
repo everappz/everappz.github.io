@@ -182,7 +182,7 @@ Evertag je editor hudobných značiek pre iPhone a Mac vyvinutý spoločnosťou 
 {{% ls-details title="Čo je Evertag?" closed="true" %}}
 Evertag je výkonný editor hudobných metadát a správca obalov albumov navrhnutý pre iOS a macOS. Poskytuje nástroje na profesionálnu organizáciu vašej hudobnej zbierky, či už sú vaše súbory uložené lokálne alebo v cloude. S čistým rozhraním a pokročilými funkciami úprav Evertag uľahčuje opravu chýbajúcich tagov, pridávanie kvalitných obalov a zabezpečenie, že vaša hudobná knižnica vyzerá skvele a zostáva konzistentná.<br><br>
 
-Aplikácia podporuje široký rozsah populárnych audio formátov vrátane MP3, FLAC, WAV, M4A, WMA, OGG a mnohých ďalších. Umožňuje úpravu bežných tagov ako názov, interpret, album, žáner, rok, číslo stopy, ako aj rozšírených polí ako BPM, číslo disku, texty, MusicBrainz ID a ďalšie. Môžete pracovať s jedným súborom alebo prepnúť do hromadného režimu na úpravu viacerých stôp súčasne — ideálne pre organizáciu celých albumov alebo playlistov.<br><br>
+Aplikácia podporuje široký rozsah populárnych audio formátov vrátane MP3, FLAC, WAV, M4A, WMA, OGG a mnohých ďalších. Umožňuje úpravu bežných tagov ako názov, umelec, album, žáner, rok, číslo stopy, ako aj rozšírených polí ako BPM, číslo disku, text piesne, MusicBrainz ID a ďalšie. Môžete pracovať s jedným súborom alebo prepnúť do hromadného režimu na úpravu viacerých stôp súčasne — ideálne pre organizáciu celých albumov alebo playlistov.<br><br>
 
 Jednou z výnimočných funkcií Evertag je schopnosť stiahnuť chýbajúce obaly albumov priamo z internetu alebo vám umožniť pridať ich manuálne. Môžete tiež použiť editor textov na pridanie nesynchronizovaných textov k vašim piesňam, čím vylepšíte prehrávanie v kompatibilných prehrávačoch. Aplikácia podporuje úpravu na mieste, takže môžete meniť audio tagy bez nutnosti kopírovania alebo presúvania súborov.<br><br>
 
@@ -204,7 +204,7 @@ Táto verzia je skvelá pre používateľov, ktorí chcú vyskúšať základné
 **Evertag Premium (Mesačne, Ročne alebo Doživotne)**  <br>
 Upgrade na Premium odstráni reklamy a odomkne plný potenciál Evertag. Získate neobmedzený prístup ku všetkým funkciám: úprava viac ako 120+ tagov, hromadná úprava viacerých súborov, oprava kódovania a správa neobmedzených obľúbených. Môžete pripojiť neobmedzený počet cloudových úložísk, vykonávať neobmedzené automatické vyhľadávanie tagov a vyhľadávať neobmedzené obaly albumov.<br><br>
 
-Používatelia Premium majú tiež prístup k úplným nastaveniam personalizácie vrátane možnosti zmeniť ikonu aplikácie a tému. Tento plán je ideálny pre zberateľov hudby, DJ-ov alebo kohokoľvek, kto spravuje veľké hudobné knižnice na rôznych zariadeniach a cloudových platformách.<br><br>
+Používatelia Premium majú tiež prístup k úplným nastaveniam personalizácie vrátane možnosti zmeniť tému. Tento plán je ideálny pre zberateľov hudby, DJ-ov alebo kohokoľvek, kto spravuje veľké hudobné knižnice na rôznych zariadeniach a cloudových platformách.<br><br>
 
 **Cenové Možnosti**  <br>
 • Premium Mesačne — $1.99/mesiac  <br>
@@ -219,7 +219,7 @@ Každá prémiová možnosť zahŕňa rovnaký súbor funkcií, takže si môže
 Evertag používa iba oficiálne SDK a zabezpečené pripojenia na interakciu s pripojenými cloudovými službami. Vaše prihlasovacie meno a heslo nie sú prístupné pre aplikáciu. Všetky požiadavky z aplikácie na cloudovú službu sú šifrované.<br>
 Keď zadáte prihlasovacie údaje, aplikácia vám zobrazí oficiálnu autorizačnú stránku poskytovanú poskytovateľom cloudovej služby a celý proces autorizácie prebieha mimo aplikácie. Poskytovateľ cloudovej služby pošle autorizačný token aplikácii po úspešnej autorizácii a tento token sa používa na vykonávanie API volaní.<br><br>
 
-Autorizačný token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán interagovať s cloudovým úložiskom. Autorizačný token je uložený na vašom zariadení v zabezpečenom systémovom úložisku Keychain. Môžete stiahnuť súbory z pripojenej cloudovej služby do zariadenia a tieto súbory budú umiestnené v priečinku „Documents" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br>
+Autorizačný token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán interagovať s cloudovým úložiskom. Autorizačný token je uložený na vašom zariadení v zabezpečenom systémovom úložisku Keychain. Môžete stiahnuť súbory z pripojenej cloudovej služby do zariadenia a tieto súbory budú umiestnené v priečinku „Dokumenty" aplikácie. Tieto súbory môžete kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br>
 Aplikácia nezdieľa žiadne informácie z pripojeného cloudového účtu. Prístup k cloudovému účtu môžete kedykoľvek zrušiť otvorením stránky nastavení účtu vo webovom prehliadači.<br><br>
 
 Na zrušenie autorizačného tokenu sa prihláste do svojho účtu vo webovom prehliadači a prejdite na stránku nastavení. Tam nájdete všetky aplikácie tretích strán pripojené k vášmu cloudovému účtu a môžete odstrániť ktorúkoľvek z nich, ak už nechcete používať danú aplikáciu.<br><br>
@@ -229,7 +229,7 @@ Pripojené cloudové účty môžete tiež odpojiť v aplikácii a autorizačný
 {{% /ls-details %}}
 
 {{% ls-details title="Ako upraviť metadáta pre lokálne stiahnutú hudbu na iPhone?" closed="true" %}}
-Po nainštalovaní aplikácie otvorte obrazovku „Lokálne Súbory" a posuňte sa nadol do sekcie „Súbory na tomto iPhone".<br>
+Po nainštalovaní aplikácie otvorte kartu „Súbory" a posuňte sa nadol do sekcie „Súbory na tomto iPhone".<br>
 Odtiaľ vyberte „Otvoriť súbory...", ak potrebujete vybrať niekoľko audio súborov, alebo „Otvoriť priečinok...", ak chcete vybrať hudobný priečinok.<br>
 Aplikácia naskenuje obsah priečinka a všetky nájdené audio súbory budú vybrané.<br>
 Prejdite do hudobného priečinka, ťuknite na „Otvoriť" na potvrdenie výberu a súbory budú pridané do editora tagov.<br>
@@ -238,8 +238,8 @@ Tieto súbory budú upravované priamo z vybraného umiestnenia bez kopírovania
 **Pridanie Priečinka Zariadenia pre Rýchly Prístup**<br>
 Zjednodušte proces pridaním priečinka na vašom zariadení do sekcie rýchleho prístupu.<br>
 Takto nebudete musieť opakovať kroky zakaždým, keď chcete upraviť tagy pre súbory v hudobnom priečinku.<br>
-Otvorte obrazovku „Lokálne súbory".<br>
-Posuňte sa nadol do sekcie „Súbory na tomto zariadení" a ťuknite na „Pripojiť priečinok".<br>
+Otvorte obrazovku „Miestne súbory".<br>
+Posuňte sa nadol do sekcie „Súbory v tomto zariadení" a ťuknite na „Pripojiť priečinok".<br>
 Vyberte priečinok na vašom zariadení a ťuknite na „Otvoriť" na potvrdenie výberu.<br>
 Váš priečinok bude pridaný do sekcie „Súbory na tomto iPhone" pre rýchly prístup k audio súborom.<br><br>
 {{% /ls-details %}}
@@ -247,7 +247,7 @@ Váš priečinok bude pridaný do sekcie „Súbory na tomto iPhone" pre rýchly
 {{% ls-details title="Ako pridať texty piesní v Evertag?" closed="true" %}}
 Môžete pridať vložené texty k vašim stopám v aplikácii Evertag podľa týchto krokov:<br><br>
 * Začnite úpravu audio súboru ťuknutím naň.<br>
-* Ťuknite na „Zobraziť rozšírené tagy" na prepnutie editora tagov do pokročilého režimu.<br>
+* Ťuknite na „Zobraziť rozšírené značky" na prepnutie editora tagov do pokročilého režimu.<br>
 * Posuňte sa nadol do sekcie „Nesynchronizované texty" a ťuknite na textové pole.<br>
 * Ťuknite na položku menu „Pridať novú stránku".<br>
 * V sekcii „Jazyk" vyberte jazyk textu alebo nechajte prázdne pre použitie angličtiny predvolene.<br>
@@ -279,7 +279,7 @@ URL by mal byť vo formáte http://názov-servera alebo https://názov-servera, 
 
 **Wi-Fi Drive** je populárna technológia, ktorá vám umožňuje prenášať súbory z počítača na iOS zariadenie bezdrôtovo pomocou desktopového prehliadača.<br>
 Na použitie tejto funkcie musia byť vaše zariadenie a počítač pripojené k rovnakej Wi-Fi sieti.<br>
-Otvorte „Pripojenia" → „Počítač" → „Pripojiť cez Wi-Fi" a povoľte server.<br>
+Otvorte „Súbory" → „Počítač" → „Pripojiť pomocou Wi-Fi" a povoľte server.<br>
 Potom otvorte desktopový prehliadač a zadajte URL z aplikácie.<br>
 Môžete presunúť súbory z počítača na otvorenú webovú stránku a zobrazia sa na zariadení.<br><br>
 
@@ -313,13 +313,13 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Ako stiahnuť súbory?" closed="true" %}}
 Pred stiahnutím audio súborov a úpravou audio tagov musíte pripojiť cloudovú úložiskovú službu.<br>
-Otvorte obrazovku „Pripojenia" a pridajte poskytovateľa cloudového úložiska.<br>
+Otvorte kartu „Súbory" a pridajte poskytovateľa cloudového úložiska.<br>
 Po pridaní môžete začať sťahovať súbory do aplikácie.<br><br>
 
 Na stiahnutie súborov z cloudu:<br>
 – Otvorte pripojené cloudové úložisko.<br>
 – Prejdite do priečinka, ktorý chcete stiahnuť.<br>
-– Ťuknite na tlačidlo „Ďalšie akcie" („...") v pravom hornom rohu a vyberte položku menu „Vybrať".<br>
+– Ťuknite na tlačidlo „Viac akcií" („...") v pravom hornom rohu a vyberte položku menu „Vybrať".<br>
 – Vyberte súbory alebo priečinky, ktoré chcete stiahnuť, a ťuknite na akciu „Stiahnuť".<br>
 {{% /ls-details %}}
 
@@ -339,7 +339,7 @@ Po dokončení úpravy metadát ťuknite na tlačidlo „Uložiť" v pravom horn
 
 Ak upravujete súbor uložený v cloude, aplikácia vám ponúka niekoľko možností aktualizácie metadát súboru. Tieto správania je možné prispôsobiť v nastaveniach:<br><br>
 
-• **Zobraziť potvrdzovaciu správu** – Keď je povolené, aplikácia vás pred aktualizáciou súboru v cloude vyzve potvrdením.<br>
+• **Zobraziť potvrdzujúcu správu** – Keď je povolené, aplikácia vás pred aktualizáciou súboru v cloude vyzve potvrdením.<br>
 • **Automaticky aktualizovať metadáta súboru** – Keď je povolené, aplikácia použije zmeny na cloudový súbor hneď po uložení.<br>
 • **Neaktualizovať metadáta súboru** – Keď je povolené, aplikácia preskočí aktualizáciu metadát cloudového súboru po úprave.<br><br>
 
@@ -348,7 +348,7 @@ Tieto možnosti môžete nájsť a upraviť v nastaveniach Evertag v sekcii pref
 
 
 {{% ls-details title="Ako pridať nový účet?" closed="true" %}}
-Na pripojenie cloudovej služby otvorte záložku „Pripojenia" → vyberte položku menu „Pripojiť cloudové úložisko" → vyberte cloudovú službu zo zoznamu → zadajte prihlasovacie údaje a ťuknite na „Hotovo".<br><br>
+Na pripojenie cloudovej služby otvorte kartu „Súbory" → vyberte položku menu „Pripojiť cloudové úložisko" → vyberte cloudovú službu zo zoznamu → zadajte prihlasovacie údaje a ťuknite na „Hotovo".<br><br>
 
 Ak narazíte na problémy, uistite sa, že vaše internetové pripojenie je aktívne a dvakrát skontrolujte prihlasovacie meno a heslo.<br><br>
 
@@ -363,14 +363,14 @@ Ak potrebujete upraviť niekoľko súborov umiestnených v cloudovom úložisku,
 Po aktivácii sa vedľa každého súboru zobrazia zaškrtávacie políčka. Potom môžete vykonávať akcie s jednotlivými súbormi alebo vybrať viacero súborov na hromadné akcie.<br><br>
 
 Dostupné akcie pre vybrané súbory:<br>
-• <strong>Stiahnuť</strong> – Stiahnuť súbor alebo priečinok z cloudového úložiska do sekcie „Lokálne Súbory".<br>
+• <strong>Stiahnuť</strong> – Stiahnuť súbor alebo priečinok z cloudového úložiska do sekcie „Súbory v tejto aplikácii".<br>
 • <strong>Presunúť</strong> – Presunúť súbor alebo priečinok do iného priečinka v cloudovom úložisku.<br>
 • <strong>Premenovať</strong> – Premenovať súbor alebo priečinok na vzdialenom úložisku.<br>
-• <strong>Vymazať</strong> – Natrvalo vymazať súbor alebo priečinok z cloudového úložiska.<br>
+• <strong>Odstrániť</strong> – Natrvalo vymazať súbor alebo priečinok z cloudového úložiska.<br>
 • <strong>Zoradiť</strong> – Zoradiť súbory podľa názvu, veľkosti alebo dátumu úpravy.<br>
 • <strong>Mriežka/Zoznam</strong> – Prepínanie medzi tabuľkovým a miniatúrnym zobrazením.<br><br>
 
-Ak nie je dostatok miesta na zobrazenie všetkých možností, zobrazí sa tlačidlo „Ďalšie akcie". Ťuknite naň pre prístup k úplnému zoznamu dostupných akcií.
+Ak nie je dostatok miesta na zobrazenie všetkých možností, zobrazí sa tlačidlo „Viac akcií". Ťuknite naň pre prístup k úplnému zoznamu dostupných akcií.
 {{% /ls-details %}}
 
 
@@ -379,7 +379,7 @@ S „hromadným režimom" môžete upravovať viacero súborov naraz a rýchlo a
 
 Na aktiváciu hromadného režimu:<br>
 • Posuňte sa na koniec obrazovky.<br>
-• Ťuknite na tlačidlo „Upraviť niekoľko súborov súčasne".<br><br>
+• Ťuknite na tlačidlo „Upraviť súbory súčasne".<br><br>
 
 Tento režim je obzvlášť užitočný, keď potrebujete aplikovať rovnaký názov albumu, interpreta, žáner alebo iné polia metadát na viacero audio súborov.
 {{% /ls-details %}}

@@ -50,7 +50,7 @@ Anda bisa mengelola folder yang berada di tempat lain pada perangkat Anda, tidak
 2. Pilih folder di mana saja pada perangkat Anda.
 3. Folder itu muncul di bagian atas tab Dokumen dengan label **Terhubung**.
 
-Folder yang terhubung bersifat baca-tulis dan bisa dibagikan lewat jaringan seperti folder lainnya. Untuk menghapusnya, buka **Info** folder tersebut lalu pilih **Putuskan** - ini hanya memutuskan tautannya; folder dan file di dalamnya tetap ada di perangkat Anda.
+Folder yang terhubung bersifat baca-tulis dan bisa dibagikan lewat jaringan seperti folder lainnya. Untuk menghapusnya, buka menu tindakan lainnya (•••) folder tersebut lalu pilih **Putuskan Folder** - ini hanya memutuskan tautannya; folder dan file di dalamnya tetap ada di perangkat Anda.
 
 ## Memindai dokumen ke PDF
 
@@ -69,7 +69,7 @@ Everdisk menyertakan rangkaian **Alat PDF** bawaan untuk mengelola file PDF. Buk
 **Optimalkan**
 
 - **Kompres** - perkecil ukuran PDF. Everdisk menampilkan ukuran saat ini dan perkiraan ukuran hasil untuk tiap opsi. **Standar** mempertahankan teks tetap bisa dipilih dan hanya mengompres ulang gambar; **Tinggi**, **Sedang**, **Kecil**, dan **Terkecil** merender ulang halaman menjadi gambar pada resolusi lebih rendah (paling cocok untuk hasil pindaian dan foto, tetapi teks tidak lagi bisa dipilih).
-- **Pengenalan Teks (OCR)** - kenali teks di dalam PDF. Pilih **PDF yang Bisa Dicari** untuk menambahkan lapisan teks tersembunyi agar dokumen bisa dicari dan teksnya bisa dipilih (halaman tampak identik), atau **File Teks (.txt)** untuk menyimpan hanya teks yang dikenali di samping PDF.
+- **Pengenalan Teks (OCR)** - kenali teks di dalam PDF. Pilih **PDF yang Dapat Dicari** untuk menambahkan lapisan teks tersembunyi agar dokumen bisa dicari dan teksnya bisa dipilih (halaman tampak identik), atau **Berkas Teks (.txt)** untuk menyimpan hanya teks yang dikenali di samping PDF.
 - **Ratakan** - tanamkan anotasi dan isian kolom formulir ke dalam halaman agar tidak bisa lagi diedit. Ini juga memfinalkan tanda tangan, sorotan, dan stempel.
 
 **Keamanan**
@@ -87,7 +87,7 @@ Untuk menganotasi PDF (atau foto), cukup **ketuk** di tab Dokumen untuk membukan
 
 ## Memilih beberapa item sekaligus
 
-Aktifkan **mode pilihan** (Pilih) untuk mengelola banyak item bersamaan. Kotak centang muncul di sebelah tiap item, dan bilah di bagian bawah menawarkan **Pindahkan**, **Salin**, **Unggah**, **Arsipkan**, **Buka Di**, dan **Hapus** untuk semua yang Anda pilih. Gunakan **Pilih Semua** atau **Batalkan Semua Pilihan** untuk mempercepat prosesnya.
+Aktifkan **mode pilihan** (Pilih) untuk mengelola banyak item bersamaan. Kotak centang muncul di sebelah tiap item, dan bilah di bagian bawah menawarkan **Pindahkan**, **Salin**, **Unggah**, **Arsipkan**, **Buka Di**, dan **Hapus** untuk semua yang Anda pilih. Gunakan **Pilih Semua** atau **Batalkan Pilih Semua** untuk mempercepat prosesnya.
 
 ## Info file
 

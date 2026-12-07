@@ -20,13 +20,13 @@ Ekran, tek bir iCloud Drive hesabından birden fazla bulut ve NAS cihazına yay�
   {{< ls-card title="" subtitle="Evermusic Connections Screen" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-main.webp" >}}
 {{< /cards >}}
 
-## Bulut depolamaya bağlan
+## Bulut depolamaya bağlanın
 
 - Bağlantılar sekmesini açın.
-- Menüden Bulut depolamaya bağlan'ı seçin.
+- Menüden Bulut depolama hizmeti bağla'yı seçin.
 - Listeden bir bulut depolama hizmeti seçin.
 - Sağlayıcının resmi yetkilendirme sayfasında oturum açın (Evermusic şifrenizi asla görmez).
-- Tamamlandı'ya dokunun.
+- Bitti'ye dokunun.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Connect Cloud Storage Provider Picker" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -55,13 +55,13 @@ Auth-token, üçüncü taraf uygulamaların bulut depolamayla etkileşime girmes
 
 Uygulama, bağlı bulut hesabından herhangi bir bilgi paylaşmaz. Web tarayıcınızda hesap ayarları sayfasını açarak bulut hesabınıza erişimi istediğiniz zaman iptal edebilirsiniz.
 
-## Auth-token'ı reddet
+## Auth-token'ı reddedin
 
 Web tarayıcısında hesabınıza giriş yapın ve ayarlar sayfasına gidin. Orada bulut hesabınıza bağlı tüm üçüncü taraf uygulamaları bulabilir ve artık kullanmak istemiyorsanız bunlardan herhangi birini kaldırabilirsiniz. Ayrıntılı talimatlar [burada](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account) mevcuttur.
 
 Bağlı bulut hesaplarını uygulamada da bağlantısını kesebilirsiniz ve auth token de cihazınızdan kaldırılır. Uygulamayı cihazınızdan kaldırırsanız indirilen tüm veriler ve erişim tokenları da kaldırılır.
 
-## Bulut depolamayı bağlantısını kes veya yapılandırmayı değiştir
+## Bulut depolama bağlantısını kesin veya yapılandırmayı değiştirin
 
 - Bulut Depolama Seçeneklerine Erişin: İlk olarak, uygulamanın arayüzünde yönetmek istediğiniz bulut depolamayı bulun.
 - '...' Düğmesine Dokunun: Hizmet başlığının yanında '...' düğmesi göreceksiniz. Ek seçeneklere erişmek için ona dokunun.
@@ -73,17 +73,17 @@ Bağlı bulut hesaplarını uygulamada da bağlantısını kesebilirsiniz ve aut
   {{< ls-card title="" subtitle="Connected Cloud Storage More Actions Menu" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-storage-more-actions.webp" >}}
 {{< /cards >}}
 
-## Bilgisayara veya NAS'a bağlan
+## Bilgisayara veya NAS'a bağlanın
 
 Bilgisayarınızı, kişisel NAS'ınızı veya diğer ağ cihazlarını SMB, DLNA veya WebDAV protokolünü kullanarak da bağlayabilirsiniz.
 
-## SMB kullanarak bilgisayara bağlan
+## SMB kullanarak bilgisayara bağlanın
 
-- "Bulut depolamaya bağlan" → SMB'ye dokunun.
+- "Bulut depolama hizmeti bağla" → SMB'ye dokunun.
 - URL alanına smb://computer-ip-address/shared-folder-name formatını kullanarak bilgisayar IP adresini ve paylaşılan klasör adını girin
 - Protokol sürümünü seçin: Auto, SMB1, SMB2
 - Giriş adı ve şifreyi girin (gerekiyorsa)
-- "Tamamlandı"ya dokunun.
+- "Bitti"ye dokunun.
 
 Bağlantınız başarılıysa "Bulut depolama" bölümünde bağlı depolamayı göreceksiniz.  
 SMB kullanarak MAC veya PC'nizi nasıl bağlayacağınıza dair tam öğretici [burada](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/) mevcuttur.
@@ -92,7 +92,7 @@ SMB kullanarak MAC veya PC'nizi nasıl bağlayacağınıza dair tam öğretici [
   {{< ls-card title="" subtitle="SMB Connection Settings" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-smb-settings.webp" >}}
 {{< /cards >}}
 
-## WebDAV kullanarak NAS'a bağlan
+## WebDAV kullanarak NAS'a bağlanın
 
 URL alanı dışında tüm adımlar aynıdır.  
 URL, http://server-name formatında veya sunucu SSL destekliyorsa https://server-name formatında olmalıdır.
@@ -102,7 +102,7 @@ WebDAV protokolünü kullanarak NAS'ı nasıl bağlayacağınıza dair tam öğr
   {{< ls-card title="" subtitle="WebDAV Connection Settings" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-webdav-settings.webp" >}}
 {{< /cards >}}
 
-## DLNA kullanarak Bilgisayara veya NAS'a bağlan
+## DLNA kullanarak Bilgisayara veya NAS'a bağlanın
 
 DLNA protokolünü kullanarak Windows PC'nizde veya kişisel NAS'ınızda bulunan bir müzik kitaplığını paylaşabilir ve bu kitaplığa [burada](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone) açıklandığı gibi uygulamada erişebilirsiniz. DLNA popüler ve yaygın olarak kullanılan bir protokoldür, ancak yalnızca müzik çalmanıza veya indirmenize izin verir. Sunucuya dosya yükleyemez veya yeni klasörler oluşturamazsınız.
 
@@ -129,10 +129,10 @@ Wi-Fi Drive, bir masaüstü tarayıcısı aracılığıyla bilgisayarınızdan i
 Bu özelliği etkili bir şekilde kullanmak için cihazınızın ve bilgisayarınızın aynı Wi-Fi ağına bağlı olduğundan emin olun.  
 Wi-Fi Drive'ın nasıl kullanılacağına dair adım adım bir kılavuz aşağıdadır.
 
-## Wi-Fi Drive'ı Etkinleştir
+## Wi-Fi Drive'ı Etkinleştirin
 
 - Uygulamayı açın ve "Bağlantılar" sekmesine gidin.
-- Wi-Fi Drive ana ekranına erişmek için "Wi-Fi Üzerinden Bağlan"ı seçin.
+- Wi-Fi Drive ana ekranına erişmek için "Wi-Fi ile bağlan"ı seçin.
 - Wi-Fi Drive'ı etkinleştirmek için "Wi-Fi Drive'ı Başlat"a dokunun.
 
 ## Bilgisayarınızda Wi-Fi Drive'a Erişin
@@ -165,9 +165,9 @@ iTunes dosya paylaşımının nasıl kullanılacağına dair ayrıntılı talima
   {{< ls-card title="" subtitle="iTunes / Finder File Sharing on Mac" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-itunes-file-sharing.webp" >}}
 {{< /cards >}}
 
-## USB flash kart bağla
+## USB flash kart bağlayın
 
-Bir SD kartınız varsa, lightning kart okuyucu kullanarak bağlayabilirsiniz. Uygulama şu anda Apple Certified kart okuyucuları ve iXpand Flash Drive'ları desteklemektedir. iXpand Flash Drive'ınız varsa — lightning bağlantı noktasına takın ve uygulamayı açın. 'Harici cihaz bağlandı' mesajı ve cihaz bilgilerini göreceksiniz. Müzik klasörüne erişmek için flash sürücü simgesine dokunun ve çalmaya başlamak için herhangi bir ses dosyasına dokunun. iPhone'a USB flash kart bağlama ve üzerindeki müziği dinleme veya dosyaları yönetme hakkında ayrıntılı talimatlarımız [burada](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) mevcuttur.
+Bir SD kartınız varsa, lightning kart okuyucu kullanarak bağlayabilirsiniz. Uygulama şu anda Apple Certified kart okuyucuları ve iXpand Flash Drive'ları desteklemektedir. iXpand Flash Drive'ınız varsa — lightning bağlantı noktasına takın ve uygulamayı açın. 'Cihaz bağlandı' mesajı ve cihaz bilgilerini göreceksiniz. Müzik klasörüne erişmek için flash sürücü simgesine dokunun ve çalmaya başlamak için herhangi bir ses dosyasına dokunun. iPhone'a USB flash kart bağlama ve üzerindeki müziği dinleme veya dosyaları yönetme hakkında ayrıntılı talimatlarımız [burada](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) mevcuttur.
 
 ## Dosya Yöneticisi
 
@@ -178,7 +178,7 @@ Bir bulut depolama hizmeti bağladıktan sonra, mevcut tüm dosya ve klasörleri
 Gezinme çubuğunun altında uygun biçimde bulunan üst araç çubuğu, kolay erişim için birkaç kullanışlı eylem sunar. Bu araç çubuğunu basit bir aşağı kaydırma hareketiyle gösterebilir veya gizleyebilirsiniz. İşte mevcut eylemler:
 
 - **Ara**: Bu seçenek, belirli dosyaları veya klasörleri bulmayı kolaylaştırarak mevcut dizinde hızlı arama yapmanıza olanak tanır.
-- **Çalmayı Sürdür**: Uygulama ayarlarında etkinleştirilmişse, bu özellik mevcut klasör için ses oynatıcı kuyruğunu ve son medya konumunu geri yükler. Müzik kitaplığınızda kaldığınız yerden devam etmenin kullanışlı bir yoludur.
+- **Oynatmaya devam et**: Uygulama ayarlarında etkinleştirilmişse, bu özellik mevcut klasör için ses oynatıcı kuyruğunu ve son medya konumunu geri yükler. Müzik kitaplığınızda kaldığınız yerden devam etmenin kullanışlı bir yoludur.
 - **Tümünü Oynat**: Bu eylemi seçerek uygulama mevcut klasörü ve alt klasörlerini tarar, bulunan tüm ses dosyalarını yeni bir oynatıcı kuyruğuna ekler. Belirli bir dizindeki tüm müziği çalmak istediğinizde kullanışlıdır.
 - **Tümünü Karıştır**: "Tümünü Oynat"a benzer, ancak bu eylem mevcut klasörü ve alt klasörlerini tarar ancak dosyaları ses oynatıcı kuyruğuna eklemeden önce karıştırır. Müziğinizi biraz çeşitlilik için rastgele sırayla keyifle dinlemenin harika bir yoludur.
 
@@ -191,9 +191,9 @@ Gezinme çubuğunun altında uygun biçimde bulunan üst araç çubuğu, kolay e
 Uygulamada bir klasör açtığınızda, ekranın sağ üst köşesindeki "..." düğmesine dokunarak mevcut kullanışlı bir eylem seti bulacaksınız.  
 Bu eylemlerin dökümü şöyledir:
 
-- **Seçmek**: Dosya seçim modunu etkinleştirin. Bu mod, klasör içindeki bir veya daha fazla dosyayı seçmenizi sağlar, seçilen öğeler üzerinde eylem gerçekleştirmeyi kolaylaştırır.
+- **Seç**: Dosya seçim modunu etkinleştirin. Bu mod, klasör içindeki bir veya daha fazla dosyayı seçmenizi sağlar, seçilen öğeler üzerinde eylem gerçekleştirmeyi kolaylaştırır.
 - **Yeni Klasör**: Mevcut klasör içinde yeni bir klasör oluşturun. Bu özellik dosyalarınızı düzenlemenize ve kitaplığınızı iyi yapılandırılmış tutmanıza olanak tanır.
-- **Çevrimdışı modu etkinleştirmek**: Mevcut klasör için çevrimdışı modu açın. Çevrimdışı mod basit indirmenin ötesine geçer; klasörü değişiklikler için aktif olarak izler. Klasöre çevrimiçi yeni dosyalar eklerseniz, uygulama bu dosyaları otomatik olarak cihazınıza indirir. Bu, yerel kitaplığınızın sunucudaki değişikliklerle güncel kalmasını sağlar.
+- **Çevrimdışı modu etkinleştir**: Mevcut klasör için çevrimdışı modu açın. Çevrimdışı mod basit indirmenin ötesine geçer; klasörü değişiklikler için aktif olarak izler. Klasöre çevrimiçi yeni dosyalar eklerseniz, uygulama bu dosyaları otomatik olarak cihazınıza indirir. Bu, yerel kitaplığınızın sunucudaki değişikliklerle güncel kalmasını sağlar.
 - **Dosya Yükle**: Cihazınızdaki dosyaları çevrimiçi klasöre yükleyin. Bu eylem dosyaları buluta veya sunucuya aktarmanıza olanak tanır, her yerden erişilebilir yapar.
 - **Ara**: Mevcut klasörde belirli dosyaları arayın. Bu özellikle büyük bir koleksiyonda belirli öğeleri hızla bulmak için kullanışlıdır.
 - **Sırala**: Klasördeki dosyaları ad, boyut veya düzenleme tarihi gibi ölçütlere göre sıralayın. Varsayılan sıralama modu genellikle sunucudaki sıralama düzenini yansıtır, ancak tercihlerinize göre değiştirebilirsiniz.
@@ -207,7 +207,7 @@ Bu eylemlerin dökümü şöyledir:
 
 Evermusic'te bulut depolamada birden fazla dosyayı yönetmeniz gerektiğinde, eylemlerinizi kolaylaştırmak için seçim modunu kullanabilirsiniz. Etkili dosya yönetimi için şu adımları izleyin:
 
-- **Seçim Modunu Etkinleştir**: Uygulamayı cihazınızda açın ve bulut depolamanızı içeren bölüme gidin. Sağ üst köşede "..." (üç nokta) düğmesini bulun. Seçim modunu etkinleştirmek için üzerine dokunun ve "Seçmek" menü öğesini seçin.
+- **Seçim Modunu Etkinleştir**: Uygulamayı cihazınızda açın ve bulut depolamanızı içeren bölüme gidin. Sağ üst köşede "..." (üç nokta) düğmesini bulun. Seçim modunu etkinleştirmek için üzerine dokunun ve "Seç" menü öğesini seçin.
 - **Dosyaları Seçin**: Listede her dosya veya klasörün yanında onay kutuları görünecektir. Yanlarındaki onay kutularına dokunarak bir veya birden fazla dosya veya klasör seçin.
 - **Çeşitli Eylemler Gerçekleştirin**: Yönetmek istediğiniz dosya veya klasörleri seçtikten sonra, ihtiyaçlarınıza göre özelleştirilmiş çeşitli eylemlere erişebileceksiniz:
 
@@ -220,17 +220,17 @@ Evermusic'te bulut depolamada birden fazla dosyayı yönetmeniz gerektiğinde, e
 Dosyanın başlığının yanında "..." sembolünü (üç nokta) göreceksiniz — bu eylemler menüsüdür.  
 Mevcut eylemlerin listesini ortaya çıkarmak için ona dokunun:
 
-- **Sıradaki Çal**: Seçilen dosyayı oynatıcı kuyruğunuzun en üstüne eklemek için bu eylemi seçin, o anda çalan öğenin hemen ardından çalınmasını sağlar.
-- **Sonra Çal**: Bu seçeneği seçmek dosyayı oynatıcı kuyruğunuzun en altına ekler, mevcut kuyruktan sonra çalınmasını sağlar.
+- **Sıradaki olarak oynat**: Seçilen dosyayı oynatıcı kuyruğunuzun en üstüne eklemek için bu eylemi seçin, o anda çalan öğenin hemen ardından çalınmasını sağlar.
+- **Sonra oynat**: Bu seçeneği seçmek dosyayı oynatıcı kuyruğunuzun en altına ekler, mevcut kuyruktan sonra çalınmasını sağlar.
 - **Müzik Kitaplığına Ekle**: Bu eylem, dosyayı müzik kitaplığınıza dahil etmenize olanak tanır, sanatçı, albüm, tür veya besteciye göre kolayca erişilebilir ve düzenli hale getirir.
 - **Oynatma Listesine Ekle**: Dosyayı mevcut bir oynatma listesine eklemek veya yeni bir tane oluşturmak için bu eylemi kullanın.
-- **Ses etiketlerini düzenlemek**: Bu seçeneği seçerek Evermusic'in yerleşik etiket düzenleyicisine erişebilir, seçilen dosya için ses etiketlerini değiştirmenize olanak tanır. Dosya geçici olarak bir geçici dizine indirilir ve ardından değişiklikleri onayladıktan sonra depolama alanına yüklenir.
+- **Ses etiketlerini düzenle**: Bu seçeneği seçerek Evermusic'in yerleşik etiket düzenleyicisine erişebilir, seçilen dosya için ses etiketlerini değiştirmenize olanak tanır. Dosya geçici olarak bir geçici dizine indirilir ve ardından değişiklikleri onayladıktan sonra depolama alanına yüklenir.
 - **Favorilere Ekle**: Bu eylem dosyayı hızlı ve kolay erişim için favori dosyalar listenize ekler.
-- **İndirmek**: Dosyayı veya klasörü cihazınıza indirmek, çevrimdışı kullanım için erişilebilir kılmak için bu eylemi seçin.
+- **İndir**: Dosyayı veya klasörü cihazınıza indirmek, çevrimdışı kullanım için erişilebilir kılmak için bu eylemi seçin.
 - **Yeniden Adlandır**: Bu seçenek uzak depolamada doğrudan dosyayı yeniden adlandırmanıza olanak tanır, özelleştirilmiş dosya adlandırmasına izin verir.
 - **Taşı**: Dosyayı bulut depolamada farklı bir klasöre taşımak için bu eylemi seçin, düzenli bir dosya yapısını korumaya yardımcı olur.
 - **Şurada Aç**: Dosyayı başka bir uyumlu uygulamaya dışa aktarmak için bu eylemi kullanın. Dosya cihazınıza indirilir ve ardından daha fazla paylaşım veya etkileşim için Paylaş iletişim kutusu görünür.
-- **Silmek**: Dosyayı bulut depolamanızdan kalıcı olarak kaldırdığı için bu eylemle dikkatli olun. Bu silme işlemi geri alınamaz.
+- **Sil**: Dosyayı bulut depolamanızdan kalıcı olarak kaldırdığı için bu eylemle dikkatli olun. Bu silme işlemi geri alınamaz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="More Actions Menu for a Single File" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -243,22 +243,22 @@ Eylemler listesi mevcut ekran alanını aşarsa, ek seçeneklere erişmek için 
 Bulut depolamada her klasör için çeşitli eylemler mevcuttur. Bu seçeneklere erişmek için klasör başlığının yanında bulunan üç nokta "..." simgesine dokunun. Tüm eylemleri göremiyorsanız daha fazla seçenek ortaya çıkarmak için aşağı kaydırın. İşte mevcut eylemler:
 
 - **Tümünü Oynat**: Mevcut oynatıcı kuyruğunu seçilen klasördeki tüm öğelerle değiştirin.
-- **Sıradaki Çal**: Tüm klasörü oynatıcı kuyruğunun en üstüne, o anda çalan öğenin hemen ardından ekleyin.
-- **Sonra Çal**: Klasör içeriğini oynatıcı kuyruğunun en altına ekleyin.
+- **Sıradaki olarak oynat**: Tüm klasörü oynatıcı kuyruğunun en üstüne, o anda çalan öğenin hemen ardından ekleyin.
+- **Sonra oynat**: Klasör içeriğini oynatıcı kuyruğunun en altına ekleyin.
 - **Müzik Kitaplığına Ekle**: Bu eylem, klasörün içeriğini müzik kitaplığınıza sorunsuz bir şekilde dahil eder, sanatçı, albüm, tür veya besteciye göre kolayca erişilebilir ve düzenli hale getirir.
-- **Oynatma Listesine Ekle**: Tüm klasörü bir oynatma listesine dahil edebilirsiniz. Ayrıca yeni bir oynatma listesi oluşturma seçeneğiniz de var ve klasörün adı otomatik olarak atanacak.
+- **Çalma listesine ekle**: Tüm klasörü bir oynatma listesine dahil edebilirsiniz. Ayrıca yeni bir oynatma listesi oluşturma seçeneğiniz de var ve klasörün adı otomatik olarak atanacak.
 - **Favorilere Ekle**: Klasörü hızlı ve kolay erişim için favori dosyalar listenize eklemek için bu eylemi kullanın.
-- **Çevrimdışı modu etkinleştirmek**: Seçilen klasör için çevrimdışı modu etkinleştirerek, uygulama basit indirmenin ötesine geçer. Değişiklikleri sürekli tarar ve çevrimiçi klasöre yeni dosyalar eklenirse bunlar otomatik olarak uygulamaya indirilir.
-- **İndirmek**: Çevrimdışı erişim için klasörün tüm içeriğini cihazınıza indirin.
+- **Çevrimdışı modu etkinleştir**: Seçilen klasör için çevrimdışı modu etkinleştirerek, uygulama basit indirmenin ötesine geçer. Değişiklikleri sürekli tarar ve çevrimiçi klasöre yeni dosyalar eklenirse bunlar otomatik olarak uygulamaya indirilir.
+- **İndir**: Çevrimdışı erişim için klasörün tüm içeriğini cihazınıza indirin.
 - **Yeniden Adlandır**: Klasörü doğrudan uzak depolamada yeniden adlandırın.
 - **Taşı**: Klasörü bulut depolamada farklı bir konuma taşıyın.
-- **Silmek**: Klasörü ve içeriğini bulut depolamanızdan kalıcı olarak kaldırdığı için bu eylemle dikkatli olun. Bu eylem geri alınamaz.
+- **Sil**: Klasörü ve içeriğini bulut depolamanızdan kalıcı olarak kaldırdığı için bu eylemle dikkatli olun. Bu eylem geri alınamaz.
 
 
 ## Hızlı Erişim
 
 Hızlı Erişim bölümü ekranın en üstünde bulunur. Bağlı bulut hizmetlerinden favori ve son açılan dosyalarınıza hızlı erişim sağlar.
-Buluttan bir dosya veya klasör her açtığınızda "Son Açılanlar" listesine eklenir. Bu listeyi temizlemek için "Sonlar"ı açın, "Daha fazla eylem" düğmesine dokunun ve "Listeyi Sil"i seçin. Ayrıca dizin yapısını kazımadan onlara hızlıca erişmek için derin iç içe geçmiş klasörleri Favoriler olarak işaretleyebilirsiniz.
+Buluttan bir dosya veya klasör her açtığınızda "Son Kullanılanlar" listesine eklenir. Bu listeyi temizlemek için "Son Kullanılanlar"ı açın, "Daha fazla eylem" düğmesine dokunun ve "Listeyi Sil"i seçin. Ayrıca dizin yapısını kazımadan onlara hızlıca erişmek için derin iç içe geçmiş klasörleri Favoriler olarak işaretleyebilirsiniz.
 
 ## Diğer Hizmetler
 

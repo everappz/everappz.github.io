@@ -41,13 +41,13 @@ Evermusic on täysin ilmainen ja saatavilla sekä iPhonelle että iPadille, yhte
 
 ### Yhdistä Dropboxisi
 
-Kun Evermusic on asennettu, avaa **Yhteydet**-välilehti → **Yhdistä pilvipalvelu**, valitse **Dropbox** käytettävissä olevien pilvitilien luettelosta ja lisää tilisi. Voit valtuuttaa alkuperäisen sovelluksen tai verkkolomakkeen avulla käyttäjätunnuksella ja salasanalla. Tämä yhteys on turvallinen, eikä Evermusic pääse käsiksi tiliisi tai tietoihisi.
+Kun Evermusic on asennettu, avaa **Yhteydet**-välilehti → **Yhdistä pilvitallennus**, valitse **Dropbox** käytettävissä olevien pilvitilien luettelosta ja lisää tilisi. Voit valtuuttaa alkuperäisen sovelluksen tai verkkolomakkeen avulla käyttäjätunnuksella ja salasanalla. Tämä yhteys on turvallinen, eikä Evermusic pääse käsiksi tiliisi tai tietoihisi.
 
 ## Nauti musiikistasi
 
 ### Rajaton musiikkikirjasto
 
-Yhdistä rajaton määrä pilvitilejä. Evermusic skannaa yhdistetyt tallennustilat äänitiedostojen (MP3, WAV ja muut) varalta, ja kaikki löydetyt kappaleet näkyvät **Musiikkikirjasto**-välilehdellä. Napauta vain toistaaksesi.
+Yhdistä rajaton määrä pilvitilejä. Evermusic skannaa yhdistetyt tallennustilat äänitiedostojen (MP3, WAV ja muut) varalta, ja kaikki löydetyt kappaleet näkyvät **Kirjasto**-välilehdellä. Napauta vain toistaaksesi.
 
 ### Paranna kuuntelukokemustasi
 
@@ -57,7 +57,7 @@ Evermusic sisältää sisäänrakennetun 10-kaistaisen taajuuskorjaimen esiasetu
 
 ### Offline-käyttö
 
-Lataa suosikkikappaleesi offline-toistoa varten valitsemalla **Ladata** valikkovalikosta. Evermusic sisältää myös **soittimen välimuistin** — kaikki äskettäin toistetut tiedostot ovat käytettävissä offline-tilassa **Tiedostot**-osiosta. Offline-soittolistat ovat myös saatavilla; ota vain käyttöön **Saatavilla offline-tilassa** mille tahansa soittolistalle.
+Lataa suosikkikappaleesi offline-toistoa varten valitsemalla **Lataa** valikkovalikosta. Evermusic sisältää myös **soittimen välimuistin** — kaikki äskettäin toistetut tiedostot ovat käytettävissä offline-tilassa **Tiedostot**-osiosta. Offline-soittolistat ovat myös saatavilla; valitse vain **Ota offline-tila käyttöön** mille tahansa soittolistalle.
 
 ## Muokkaa äänitiedostoja kuin ammattilainen
 

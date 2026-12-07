@@ -16,15 +16,15 @@ readingTime: 5
 
 El scrobbling es una forma sencilla de guardar automáticamente detalles básicos como el título y el artista de la canción que estás reproduciendo en un servicio en línea. Más tarde, puedes revisar tu historial de escucha.
 
-[Last.fm](https://www.last.fm/home), impulsado por un sistema de recomendación musical llamado Audioscrobbler, ofrece este servicio de forma gratuita. Crea un perfil detallado de tu gusto musical registrando las pistas que escuchas, ya sea de estaciones de radio por internet, tu computadora o diversos dispositivos de música portátiles. Puedes visitar el sitio web más tarde para recibir recomendaciones de nuevos artistas o álbumes que coincidan con tu gusto musical.
+[Last.fm](https://www.last.fm/home), impulsado por un sistema de recomendación musical llamado Audioscrobbler, ofrece este servicio de forma gratuita. Crea un perfil detallado de tu gusto musical registrando las pistas que escuchas, ya sea de estaciones de radio por internet, tu ordenador o diversos dispositivos de música portátiles. Puedes visitar el sitio web más tarde para recibir recomendaciones de nuevos artistas o álbumes que coincidan con tu gusto musical.
 
 Puedes subir tu historial de escucha a [Last.fm](http://Last.fm) desde las aplicaciones Evermusic y Flacbox usando una herramienta gratuita, y te guiaremos a través del proceso.
 
-Abre la sección 'Biblioteca de música' de la aplicación y desplázate hasta la sección 'Acceso rápido'. Toca el elemento del menú 'Recientes'.
+Abre la sección 'Biblioteca' de la aplicación y desplázate hasta la sección 'Acceso rápido'. Toca el elemento del menú 'Recientes'.
 
 ![pantalla de la biblioteca de música](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-En la pantalla 'Recientes' toca el botón 'Más' en la esquina superior derecha para activar el menú 'Más acciones'. Toca el elemento del menú 'Exportar lista de canciones'.
+En la pantalla 'Recientes' toca el botón 'Más' en la esquina superior derecha para activar el menú 'Más acciones'. Toca el elemento del menú 'Exportar lista'.
 
 ![pantalla de recientes](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 
@@ -42,13 +42,13 @@ Para nuestra tarea, seleccionar CSV es el camino correcto. Usaremos este archivo
 
 ![pantalla de exportación completada](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_fb3fcd41b94b468c955283c9e64a5ccd~mv2.png)
 
-Después de completar la exportación, simplemente toca el botón 'Mostrar archivo', y la app revelará el archivo creado en tu carpeta de documentos. Luego, toca el botón 'Más acciones' junto al nombre del archivo y selecciona la opción 'Abrir en' del menú. Nuestro siguiente paso es copiar el archivo exportado a tu computadora de escritorio. Puedes hacerlo fácilmente seleccionando la opción AirDrop del menú 'Abrir en'.
+Después de completar la exportación, simplemente toca el botón 'Mostrar archivo', y la app revelará el archivo creado en tu carpeta de documentos. Luego, toca el botón 'Más acciones' junto al nombre del archivo y selecciona la opción 'Abrir en' del menú. Nuestro siguiente paso es copiar el archivo exportado a tu ordenador de escritorio. Puedes hacerlo fácilmente seleccionando la opción AirDrop del menú 'Abrir en'.
 
 ![más acciones para el archivo exportado](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_f536f740deec4cefbcd90fa5c2c3a492~mv2.png)
 
 A continuación, usaremos un cliente gratuito de código abierto de [Last.FM](http://Last.FM) que solo está disponible en la plataforma Windows. Este cliente te permite actualizar eficientemente tu historial de escucha en [Last.FM](http://Last.FM) usando el archivo CSV que acabamos de exportar.
 
-Ahora, si no estás usando actualmente una computadora con Windows, no te preocupes. Puedes acceder a este cliente instalando VirtualBox en tu Mac y usando el archivo de imagen oficial del entorno de desarrollo de Windows.
+Ahora, si no estás usando actualmente un ordenador con Windows, no te preocupes. Puedes acceder a este cliente instalando VirtualBox en tu Mac y usando el archivo de imagen oficial del entorno de desarrollo de Windows.
 
 Esto es lo que necesitas hacer:
 
@@ -56,7 +56,7 @@ Esto es lo que necesitas hacer:
 
 - Descarga e instala el entorno de desarrollo de Windows desde este enlace: [Entorno de desarrollo de Windows](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 
-En tu computadora con Windows (o la app VirtualBox con la imagen de desarrollo de Windows) descarga e instala [Last.fm-Scrubbler-WPF](https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF) - software gratuito de código abierto disponible en GitHub. Probamos la versión 1.28 que puedes descargar aquí: [https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF/releases/tag/B1.28](https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF/releases/tag/B1.28)
+En tu ordenador con Windows (o la app VirtualBox con la imagen de desarrollo de Windows) descarga e instala [Last.fm-Scrubbler-WPF](https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF) - software gratuito de código abierto disponible en GitHub. Probamos la versión 1.28 que puedes descargar aquí: [https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF/releases/tag/B1.28](https://github.com/SHOEGAZEssb/Last.fm-Scrubbler-WPF/releases/tag/B1.28)
 
 ![página de descarga de Last.fm-Scrubbler-WPF](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_5d6c84d8bdee485f897aa22586a57f55~mv2.png)
 
@@ -70,17 +70,17 @@ Ejecuta Last.fm-Scrubbler-WPF.exe
 
 ![Last.fm-Scrubbler-WPF](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_a6d8eb1310c34e19a51479af6687e010~mv2.png)
 
-En la pantalla principal de la aplicación, simplemente toca en 'No conectado', ubicado en la esquina inferior izquierda, para activar la pantalla 'Agregar cuenta'.
+En la pantalla principal de la aplicación, simplemente toca en 'No conectado', ubicado en la esquina inferior izquierda, para activar la pantalla 'Añadir cuenta'.
 
-![pantalla de agregar cuenta](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_131ab8d5992246e2b34e52e9524123e2~mv2.png)
+![pantalla de añadir cuenta](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_131ab8d5992246e2b34e52e9524123e2~mv2.png)
 
 Ingresa tus credenciales de inicio de sesión.
 
 ![pantalla de ingreso de credenciales](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_6886c14a62e5476f8119c7402d45ec0c~mv2.png)
 
-Toca el botón 'Iniciar sesión' para agregar tu cuenta.
+Toca el botón 'Iniciar sesión' para añadir tu cuenta.
 
-![Toca el botón Iniciar sesión para agregar tu cuenta.](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_df441de5f5724852bf19fdbfa8642db4~mv2.png)
+![Toca el botón Iniciar sesión para añadir tu cuenta.](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_df441de5f5724852bf19fdbfa8642db4~mv2.png)
 
 Abre la pestaña 'File Parse Scrobbler' para comenzar a importar el archivo CSV desde la app Evermusic.
 
@@ -122,7 +122,7 @@ Toca el botón 'Scrobble' para subir todos los cambios al servidor.
 
 ![Toca el botón Scrobble para subir todos los cambios al servidor.](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_5e1aeac472344d1899c8103b04922a7e~mv2.png)
 
-Anteriormente Last.fm-Scrubbler-WPF no tenía un límite diario de scrobbles. Esto ha cambiado ya que algunas personas usaron Scrubbler para hacer scrobble de tantas pistas que causó problemas en la página de Last.fm. El límite de scrobbling es actualmente de 2800 scrobbles por día. Cuando intentes hacer scrobble de más, recibirás un mensaje de error. Hay planes para agregar una 'cola de scrobbling', así que si necesitas hacer scrobble de más de 2800 pistas, se agregarán a una cola y se harán scrobble automáticamente después de un tiempo. Puedes verificar cuántos scrobbles te quedan en la vista de selección de usuario.
+Anteriormente Last.fm-Scrubbler-WPF no tenía un límite diario de scrobbles. Esto ha cambiado ya que algunas personas usaron Scrubbler para hacer scrobble de tantas pistas que causó problemas en la página de Last.fm. El límite de scrobbling es actualmente de 2800 scrobbles por día. Cuando intentes hacer scrobble de más, recibirás un mensaje de error. Hay planes para añadir una 'cola de scrobbling', así que si necesitas hacer scrobble de más de 2800 pistas, se añadirán a una cola y se harán scrobble automáticamente después de un tiempo. Puedes verificar cuántos scrobbles te quedan en la vista de selección de usuario.
 
 Una vez que todos los registros se hayan subido exitosamente al servidor, verás un mensaje en la parte inferior de la ventana de la app confirmando: 'Pistas seleccionadas scrobbleadas exitosamente.'
 
@@ -142,7 +142,7 @@ Sí. Tanto Evermusic como Flacbox ahora admiten scrobbling automático a Last.fm
 Usa el Modo de Importación en Last.fm-Scrubbler-WPF. Recalcula las marcas de tiempo desde el Tiempo de Finalización, permitiéndote hacer scrobble de las pistas independientemente de su fecha original.
 {{% /ls-details %}}
 
-{{% ls-details title="No tengo una computadora con Windows. ¿Puedo usar Last.fm-Scrubbler?" closed="true" %}}
+{{% ls-details title="No tengo un ordenador con Windows. ¿Puedo usar Last.fm-Scrubbler?" closed="true" %}}
 Sí. Instala VirtualBox en tu Mac y descarga la imagen gratuita del entorno de desarrollo de Windows de Microsoft. Ejecuta Last.fm-Scrubbler-WPF dentro de la máquina virtual.
 {{% /ls-details %}}
 

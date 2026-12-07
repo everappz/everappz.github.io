@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Ukratko:** Otvorite **Postavke > Audio player > Reprodukcija bez pauza** i uključite prekidač na **UKLJUČENO**. Od tada pjesme sviraju bez pauze, klika ili tiktaka između njih. Evermusic unaprijed pohranjuje u međuspremnik i dekodira sljedeću pjesmu dok trenutna još svira, a zatim predaje reprodukciju između audio uzoraka na neprekinutom međuspremniku, tako da je prijelaz uistinu besprijekoran. To je prava reprodukcija bez pauza, točna do razine uzorka, a ne pretapanje.
+**Ukratko:** Otvorite **Postavke > Audio reproduktor > Reprodukcija bez stanki** i uključite prekidač na **UKLJUČENO**. Od tada pjesme sviraju bez pauze, klika ili tiktaka između njih. Evermusic unaprijed pohranjuje u međuspremnik i dekodira sljedeću pjesmu dok trenutna još svira, a zatim predaje reprodukciju između audio uzoraka na neprekinutom međuspremniku, tako da je prijelaz uistinu besprijekoran. To je prava reprodukcija bez pauza, točna do razine uzorka, a ne pretapanje.
 
 ## Što je reprodukcija bez pauza?
 
@@ -30,9 +30,9 @@ Reprodukcija bez pauza **prema zadanim postavkama je isključena**, pa je uklju�
 
 1. Otvorite **Evermusic**.
 2. Idite na karticu **Postavke**.
-3. Dodirnite **Audio player**.
-4. Dodirnite **Reprodukcija bez pauza**.
-5. Uključite prekidač **Reprodukcija bez pauza** na **UKLJUČENO**.
+3. Dodirnite **Audio reproduktor**.
+4. Dodirnite **Reprodukcija bez stanki**.
+5. Uključite prekidač **Reprodukcija bez stanki** na **UKLJUČENO**.
 
 To je sve. Promjena se sprema odmah i primjenjuje na sve što sljedeće reproducirate.
 
@@ -74,7 +74,7 @@ Rezultat je da live album, ritmički usklađen DJ set ili koncept ploča sviraju
 ## Česta pitanja
 
 {{% ls-details title="Kako uključiti reprodukciju bez pauza u Evermusicu?" closed="true" %}}
-Otvorite Evermusic, idite na Postavke > Audio player > Reprodukcija bez pauza i uključite prekidač na UKLJUČENO. Prema zadanim postavkama je isključena. Nakon što je omogućite, primjenjuje se na sve što reproducirate i ostaje uključena dok je ne isključite.
+Otvorite Evermusic, idite na Postavke > Audio reproduktor > Reprodukcija bez stanki i uključite prekidač na UKLJUČENO. Prema zadanim postavkama je isključena. Nakon što je omogućite, primjenjuje se na sve što reproducirate i ostaje uključena dok je ne isključite.
 {{% /ls-details %}}
 
 {{% ls-details title="Je li Evermusicova reprodukcija bez pauza prava gapless ili samo pretapanje?" closed="true" %}}
@@ -82,7 +82,7 @@ To je prava reprodukcija bez pauza, točna do razine uzorka. Evermusic dekodira 
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto i dalje čujem pauzu između nekih pjesama?" closed="true" %}}
-Provjerite je li reprodukcija bez pauza UKLJUČENA u Postavke > Audio player > Reprodukcija bez pauza. Ako pauza i dalje postoji, možda je ugrađena u samu snimku (neke datoteke sadrže nekoliko sekundi stvarne tišine na početku ili kraju pjesme). Reprodukcija bez pauza uklanja pauzu koju bi player inače dodao između pjesama; ne može ukloniti tišinu koja je dio audio datoteke.
+Provjerite je li reprodukcija bez pauza UKLJUČENA u Postavke > Audio reproduktor > Reprodukcija bez stanki. Ako pauza i dalje postoji, možda je ugrađena u samu snimku (neke datoteke sadrže nekoliko sekundi stvarne tišine na početku ili kraju pjesme). Reprodukcija bez pauza uklanja pauzu koju bi player inače dodao između pjesama; ne može ukloniti tišinu koja je dio audio datoteke.
 {{% /ls-details %}}
 
 {{% ls-details title="Radi li reprodukcija bez pauza s FLAC-om i drugim bezgubitnim datotekama?" closed="true" %}}

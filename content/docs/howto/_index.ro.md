@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Instrucțiuni'
-description: 'Ghiduri pas cu pas și sfaturi pentru a te ajuta să configurezi, să folosești și să profiți la maximum de aplicațiile Everappz.'
+description: 'Ghiduri pas cu pas și sfaturi pentru a vă ajuta să configurați, să folosiți și să profitați la maximum de aplicațiile Everappz.'
 excludeSearch: true
 ---
 
@@ -10,8 +10,8 @@ excludeSearch: true
 
 Această secțiune oferă ghiduri practice, ușor de urmat pentru utilizarea aplicațiilor Everappz.
 
-Fie că te configurezi pentru prima dată sau cauți sfaturi despre funcții avansate, vei găsi răspunsurile aici.
+Fie că faceți configurarea pentru prima dată sau căutați sfaturi despre funcții avansate, veți găsi răspunsurile aici.
 
-Explorează tutorialele noastre pentru a rezolva probleme, a învăța trucuri noi și a profita la maximum de experiența cu aplicația.
+Explorați tutorialele noastre pentru a rezolva probleme, a învăța trucuri noi și a profita la maximum de experiența cu aplicația.
 
 {{< ls-posts-list path="/docs/howto" >}}

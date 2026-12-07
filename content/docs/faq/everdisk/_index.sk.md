@@ -24,11 +24,11 @@ Everdisk premení váš iPhone alebo iPad na bezdrôtový disk, ktorý zdieľa s
 {{% ls-details title="Čo je Everdisk?" closed="true" %}}
 Everdisk je aplikácia **bezdrôtového disku** pre iPhone a iPad. Premení vaše zariadenie na centrálu, ktorá zdieľa súbory, fotky, videá a hudbu, ktoré si vyberiete, s čímkoľvek vo vašej lokálnej sieti, a pripája sa aj k iným serverom, takže môžete prezerať a streamovať ich súbory.<br><br>
 
-Beží päť serverov naraz - **DLNA** pre TV, **HTTP** pre webové prehliadače, **WebDAV** pre Finder/Windows/Linux, **SMB** pre sieťový disk na Macu, Windowse a Linuxe s voliteľným šifrovaním a **FTP** pre súborové aplikácie - takže každé zariadenie sa pripojí spôsobom, ktorý mu vyhovuje. Nie sú tu žiadne účty a žiadny cloud: ťuknete na **Štart** a ste pripravení. Obsahuje tiež správcu súborov, prehrávač médií, fotogalériu, skenovanie dokumentov do PDF a zbalenie/rozbalenie.
+Beží päť serverov naraz - **DLNA** pre TV, **HTTP** pre webové prehliadače, **WebDAV** pre Finder/Windows/Linux, **SMB** pre sieťový disk na Macu, Windowse a Linuxe s voliteľným šifrovaním a **FTP** pre súborové aplikácie - takže každé zariadenie sa pripojí spôsobom, ktorý mu vyhovuje. Nie sú tu žiadne účty a žiadny cloud: ťuknete na **Spustiť** a ste pripravení. Obsahuje tiež správcu súborov, prehrávač médií, fotogalériu, skenovanie dokumentov do PDF a zbalenie/rozbalenie.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako Everdisk funguje?" closed="true" %}}
-Keď ťuknete na **Štart**, Everdisk premení vaše zariadenie na server vo vašej lokálnej sieti a začne zdieľať vami vybraný obsah. Päť rôznych spôsobov pripojenia beží naraz, takže rôzne zariadenia sa môžu pripojiť spôsobom, ktorý preferujú:<br><br>
+Keď ťuknete na **Spustiť**, Everdisk premení vaše zariadenie na server vo vašej lokálnej sieti a začne zdieľať vami vybraný obsah. Päť rôznych spôsobov pripojenia beží naraz, takže rôzne zariadenia sa môžu pripojiť spôsobom, ktorý preferujú:<br><br>
 
 - **DLNA** - smart TV a mediálne prehrávače nájdu vaše zariadenie automaticky a zobrazia vaše médiá s miniatúrami.<br>
 - **HTTP** - ktokoľvek otvorí odkaz vo webovom prehliadači na prezeranie a sťahovanie vašich súborov.<br>
@@ -44,22 +44,22 @@ Nie. Everdisk nepotrebuje žiadny účet ani pripojenie na internet. Funguje vý
 {{% /ls-details %}}
 
 {{% ls-details title="Ako začnem zdieľať?" closed="true" %}}
-Otvorte kartu **Zdieľanie**, ťuknite na **Čo zdieľať** a vyberte svoje súbory, fotky a/alebo hudbu, potom ťuknite na veľké tlačidlo **Štart**. Sekcia **Ako sa pripojiť** následne zobrazí presné adresy, ktoré ostatné zariadenia použijú na pripojenie. Ťuknutím na **Stop** dáte všetko opäť offline.
+Otvorte kartu **Zdieľanie**, ťuknite na **Čo zdieľať** a vyberte svoje súbory, fotky a/alebo hudbu, potom ťuknite na veľké tlačidlo **Spustiť**. Sekcia **Ako sa pripojiť** následne zobrazí presné adresy, ktoré ostatné zariadenia použijú na pripojenie. Ťuknutím na **Zastaviť** dáte všetko opäť offline.
 {{% /ls-details %}}
 
 {{% ls-details title="Čo môžem zdieľať?" closed="true" %}}
 Tri druhy obsahu v akejkoľvek kombinácii:<br><br>
 
 - **Súbory a priečinky** - priečinok Dokumenty v aplikácii (zdieľaný predvolene), plus akékoľvek priečinky alebo jednotlivé súbory, ktoré pridáte pomocou **Pridať priečinok** a **Pridať súbor**.<br>
-- **Fotky a videá** - celá vaša knižnica Fotky pomocou **Povoliť prístup k celej knižnici Fotky** alebo len vybrané položky pomocou **Pridať fotky**.<br>
-- **Hudba** - celá vaša knižnica Hudba pomocou **Povoliť prístup k celej knižnici Hudba** alebo vybrané skladby pomocou **Pridať skladby**.<br><br>
+- **Fotky a videá** - celá vaša knižnica Fotky pomocou **Povoliť prístup k celej knižnici fotiek** alebo len vybrané položky pomocou **Pridať fotky**.<br>
+- **Hudba** - celá vaša knižnica Hudba pomocou **Povoliť prístup k celej hudobnej knižnici** alebo vybrané skladby pomocou **Pridať skladby**.<br><br>
 
 Pred spustením zdieľania musíte vybrať aspoň jednu vec. Chránené (DRM) a len cloudové skladby sa nedajú zdieľať.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zdieľam fotky so svojím počítačom?" closed="true" %}}
-1. Na obrazovke **Zdieľanie** otvorte **Čo zdieľať → Fotky a videá** a zapnite **Povoliť prístup k celej knižnici Fotky** (alebo pridajte konkrétne fotky).<br>
-2. Ťuknite na **Štart**.<br>
+1. Na obrazovke **Zdieľanie** otvorte **Čo zdieľať → Fotky a videá** a zapnite **Povoliť prístup k celej knižnici fotiek** (alebo pridajte konkrétne fotky).<br>
+2. Ťuknite na **Spustiť**.<br>
 3. Na počítači buď otvorte adresu **Prehliadač** v akomkoľvek webovom prehliadači a stiahnite, alebo sa pripojte k adrese **Počítač (WebDAV)** z Finderu (Mac) alebo Prieskumníka súborov (Windows) a presuňte fotky.<br><br>
 
 Tip: pre najrýchlejší prenos ponechajte **Formát** fotiek na **Originál**.
@@ -67,7 +67,7 @@ Tip: pre najrýchlejší prenos ponechajte **Formát** fotiek na **Originál**.
 
 {{% ls-details title="Ako sledujem svoje videá alebo fotky na TV?" closed="true" %}}
 1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Televízor a mediálne centrum (DLNA)**.<br>
-2. Ťuknite na **Štart**.<br>
+2. Ťuknite na **Spustiť**.<br>
 3. Na TV otvorte jej zabudovaný prehrávač médií alebo aplikáciu mediálneho servera a vyberte svoje zariadenie podľa názvu zo zoznamu mediálnych serverov.<br>
 4. Prezerajte a prehrávajte. Náhľadové miniatúry sa zobrazia automaticky.<br><br>
 
@@ -75,23 +75,23 @@ Ak staršia TV neprehrá video, znížte kvalitu v **Nastavenia → Zdieľanie �
 {{% /ls-details %}}
 
 {{% ls-details title="Ako počúvam svoju hudbu?" closed="true" %}}
-Zapnite **Povoliť prístup k celej knižnici Hudba** (alebo pridajte skladby) v časti **Čo zdieľať** a potom **Štart**. Svoju hudbu potom môžete prehrávať z webového prehliadača iného zariadenia (je tu zabudovaný prehrávač s frontou, náhodným poradím a opakovaním), z DLNA TV alebo priamo v Everdisku pomocou režimu **Dokumenty → Hudba**. Hudba sa vždy zdieľa v originálnej kvalite.
+Zapnite **Povoliť prístup k celej hudobnej knižnici** (alebo pridajte skladby) v časti **Čo zdieľať** a potom **Spustiť**. Svoju hudbu potom môžete prehrávať z webového prehliadača iného zariadenia (je tu zabudovaný prehrávač s frontou, náhodným poradím a opakovaním), z DLNA TV alebo priamo v Everdisku pomocou režimu **Dokumenty → Hudba**. Hudba sa vždy zdieľa v originálnej kvalite.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako sledujem filmy vnútri Everdisku?" closed="true" %}}
-Ťuknite na akékoľvek video - vo svojich Dokumentoch, v pripojenom priečinku alebo na serveri na karte Zariadenia - a prehrá sa na **celú obrazovku** pomocou zabudovaného systémového prehrávača, so štandardnými ovládačmi vrátane **AirPlay**, **Picture in Picture** a **rýchlosti prehrávania**. Zvuk sa prehráva v **mini prehrávači**, ktorý zostáva v spodnej časti aplikácie s frontou, náhodným poradím a opakovaním.
+Ťuknite na akékoľvek video - vo svojich Dokumentoch, v pripojenom priečinku alebo na serveri na karte Zariadenia - a prehrá sa na **celú obrazovku** pomocou zabudovaného systémového prehrávača, so štandardnými ovládačmi vrátane **AirPlay**, **Obraz v obraze** a **rýchlosti prehrávania**. Zvuk sa prehráva v **mini prehrávači**, ktorý zostáva v spodnej časti aplikácie s frontou, náhodným poradím a opakovaním.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako otvorím svoje súbory vo webovom prehliadači?" closed="true" %}}
 1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Prehliadač (HTTP)**.<br>
-2. Ťuknite na **Štart** a skopírujte adresu **Prehliadač** (alebo zobrazte jej QR kód).<br>
+2. Ťuknite na **Spustiť** a skopírujte adresu **Prehliadač** (alebo zobrazte jej QR kód).<br>
 3. Na druhom zariadení otvorte akýkoľvek webový prehliadač a zadajte túto adresu.<br><br>
 
 Druhá osoba môže prezerať v mriežke alebo zozname, prezerať fotky v celoobrazovkovej galérii, prehrávať hudbu a sťahovať súbory - vrátane stiahnutia celého priečinka ako jedného súboru **Archive.zip**. Ak ste zapli **Úpravu súborov**, môže vám tiež nahrať súbory späť. Na jej strane netreba nič inštalovať.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako použijem svoje zariadenie ako sieťový disk vo Finderi?" closed="true" %}}
-1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Počítač (WebDAV)**, a potom **Štart**.<br>
+1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Počítač (WebDAV)**, a potom **Spustiť**.<br>
 2. Na Macu otvorte Finder a zvoľte **Prejsť → Pripojiť sa k serveru** (alebo stlačte **⌘K**).<br>
 3. Zadajte adresu **Počítač (WebDAV)** zobrazenú v Everdisku a kliknite na **Pripojiť**.<br>
 4. Zadajte svoje prihlásenie a heslo, ak ste ich nastavili; inak sa pripojte ako hosť.<br><br>
@@ -109,7 +109,7 @@ Zadajte prihlásenie a heslo, ak ste ich nastavili.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako sa pripojím cez SMB?" closed="true" %}}
-1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Počítač (pokročilé)** (pripojenie SMB), a potom **Štart**.<br>
+1. V **Nastavenia → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Počítač (pokročilé)** (pripojenie SMB), a potom **Spustiť**.<br>
 2. Skopírujte adresu **SMB** zobrazenú na obrazovke Zdieľanie - vyzerá ako `smb://192.168.1.20:4455/Share`.<br>
 3. Pripojte sa zo svojho počítača:<br>
 &nbsp;&nbsp;- **Mac:** vaše zariadenie sa objaví samostatne v **bočnom paneli Finderu** v časti **Locations** (Sieť) - stačí naň kliknúť. Ak sa chcete pripojiť ručne, zvoľte **Prejsť → Pripojiť sa k serveru** (**⌘K**) a zadajte adresu.<br>
@@ -132,7 +132,7 @@ Niekoľko požiadaviek:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje Everdisk bez Wi-Fi?" closed="true" %}}
-Áno, s **Macom** a káblom. Pripojte svoj iPhone alebo iPad k Macu, ťuknite na **Dôverovať**, ak sa opýta, a ťuknite na **Štart**. Na obrazovke Zdieľanie sa objaví adresa **Káblové pripojenie** končiaca na `.local`; pripojte sa k nej z Finderu (**⌘K**). Toto funguje úplne bez Wi-Fi - ideálne v lietadle, v hoteli alebo v zamknutej sieti - a je rýchlejšie a súkromnejšie ako Wi-Fi.
+Áno, s **Macom** a káblom. Pripojte svoj iPhone alebo iPad k Macu, ťuknite na **Dôverovať**, ak sa opýta, a ťuknite na **Spustiť**. Na obrazovke Zdieľanie sa objaví adresa **Pripojenie cez kábel** končiaca na `.local`; pripojte sa k nej z Finderu (**⌘K**). Toto funguje úplne bez Wi-Fi - ideálne v lietadle, v hoteli alebo v zamknutej sieti - a je rýchlejšie a súkromnejšie ako Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem použiť USB kábel s Windows PC alebo Androidom?" closed="true" %}}
@@ -160,7 +160,7 @@ Ktorýkoľvek z nich môžete zapnúť alebo vypnúť v **Nastavenia → Zdieľa
 {{% /ls-details %}}
 
 {{% ls-details title="Ako ochránim svoje súbory heslom?" closed="true" %}}
-Prejdite do **Nastavenia → Zdieľanie → Prístup** a nastavte **Prihlásenie** a **Heslo**. Pripojenia Prehliadač, Počítač, Počítač (pokročilé) a Iné aplikácie potom vyžiadajú tieto údaje. Ponechajte obe polia prázdne pre otvorený prístup.<br><br>
+Prejdite do **Nastavenia → Zdieľanie → Prístup** a nastavte **Prihlasovacie meno** a **Heslo**. Pripojenia Prehliadač, Počítač, Počítač (pokročilé) a Iné aplikácie potom vyžiadajú tieto údaje. Ponechajte obe polia prázdne pre otvorený prístup.<br><br>
 
 Poznámka: pripojenie **DLNA** (TV) sa nedá chrániť heslom, takže je počas svojej aktivity otvorené pre kohokoľvek v tej istej Wi-Fi. Ak chcete len chránené pripojenia, vypnite ho.
 {{% /ls-details %}}
@@ -170,11 +170,11 @@ Poznámka: pripojenie **DLNA** (TV) sa nedá chrániť heslom, takže je počas 
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zablokujem zariadenie, ktoré nepoznám?" closed="true" %}}
-Na obrazovke **Zdieľanie** nájdite zariadenie v časti **Kto je pripojený**, ťuknite na jeho tlačidlo viac akcií a zvoľte **Zablokovať toto zariadenie**. Zablokované zariadenia spravujte v **Nastavenia → Zdieľanie → Prístup → Zablokované zariadenia**, kde môžete jedno odblokovať alebo **Odblokovať všetky**.
+Na obrazovke **Zdieľanie** nájdite zariadenie v časti **Kto je pripojený**, ťuknite na jeho tlačidlo viac akcií a zvoľte **Blokovať toto zariadenie**. Blokované zariadenia spravujte v **Nastavenia → Zdieľanie → Prístup → Blokované zariadenia**, kde môžete jedno odblokovať alebo **Odblokovať všetky zariadenia**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ak niekto vymaže zdieľaný súbor, je preč navždy?" closed="true" %}}
-Nie predvolene. Vymazané súbory idú do obnoviteľného koša, takže ich môžete získať späť. Ak preferujete okamžité mazanie bez možnosti obnovy, zapnite **Trvalo mazať súbory** v **Nastavenia → Správca súborov → Mazanie súborov**.
+Nie predvolene. Vymazané súbory idú do obnoviteľného koša, takže ich môžete získať späť. Ak preferujete okamžité mazanie bez možnosti obnovy, zapnite **Trvalo mazať súbory** v **Nastavenia → Správca súborov → Odstraňovanie súborov**.
 {{% /ls-details %}}
 
 {{% ls-details title="Je Everdisk súkromný a bezpečný?" closed="true" %}}
@@ -194,7 +194,7 @@ Je to klientská strana Everdisku: **Pripojenia** uvádzajú servery, ktoré ste
 {{% /ls-details %}}
 
 {{% ls-details title="Ako stiahnem súbory zo servera do svojho zariadenia?" closed="true" %}}
-Otvorte server na karte **Zariadenia**, prejdite na to, čo chcete, a zvoľte **Stiahnuť** (vyberte viac položiek pre dávku). Sťahovania bežia na pozadí, objavia sa v **Prenosoch súborov** (vľavo hore na karte Dokumenty) a pristanú vo vašom priečinku **Dokumenty**.
+Otvorte server na karte **Zariadenia**, prejdite na to, čo chcete, a zvoľte **Stiahnuť** (vyberte viac položiek pre dávku). Sťahovania bežia na pozadí, objavia sa v **Prenosy súborov** (vľavo hore na karte Dokumenty) a pristanú vo vašom priečinku **Dokumenty**.
 {{% /ls-details %}}
 
 {{% ls-details title="Má Everdisk správcu súborov?" closed="true" %}}
@@ -202,7 +202,7 @@ Otvorte server na karte **Zariadenia**, prejdite na to, čo chcete, a zvoľte **
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zbalím (archivujem) súbory?" closed="true" %}}
-Na karte **Dokumenty** vyberte jednu alebo viac položiek a zvoľte **Archivovať**. Jedna položka sa zbalí samostatne; viacero položiek sa zlúči do jedného súboru **Archive.zip**. Vo webovom prehliadači môžete tiež stiahnuť celý priečinok alebo viacero vybraných položiek ako jeden zip.
+Na karte **Dokumenty** vyberte jednu alebo viac položiek a zvoľte **Archív**. Jedna položka sa zbalí samostatne; viacero položiek sa zlúči do jedného súboru **Archive.zip**. Vo webovom prehliadači môžete tiež stiahnuť celý priečinok alebo viacero vybraných položiek ako jeden zip.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako rozbalím archív?" closed="true" %}}
@@ -214,25 +214,25 @@ Na karte **Dokumenty** otvorte ponuku viac akcií (•••) a zvoľte **Skenov
 {{% /ls-details %}}
 
 {{% ls-details title="Aké nástroje pre PDF Everdisk obsahuje?" closed="true" %}}
-Everdisk má zabudovanú sadu **nástrojov pre PDF**. Otvorte ponuku **•••** akéhokoľvek PDF (alebo jeho obrazovku Info) na karte **Dokumenty** a ťuknite na **Nástroje pre PDF**. Sú rozdelené do troch oblastí:<br><br>
+Everdisk má zabudovanú sadu **Nástroje PDF**. Otvorte ponuku **•••** akéhokoľvek PDF (alebo jeho obrazovku Info) na karte **Dokumenty** a ťuknite na **Nástroje PDF**. Sú rozdelené do troch oblastí:<br><br>
 
-**Optimalizácia**<br>
-- **Kompresia** - zmenší PDF. Pre každú možnosť vidíte aktuálnu veľkosť a odhadovanú výslednú veľkosť pred uložením.<br>
+**Optimalizovať**<br>
+- **Komprimovať** - zmenší PDF. Pre každú možnosť vidíte aktuálnu veľkosť a odhadovanú výslednú veľkosť pred uložením.<br>
 - **Rozpoznávanie textu (OCR)** - premení naskenované PDF na **prehľadávateľné PDF** alebo exportuje len text do súboru **.txt**.<br>
-- **Zlúčenie** - vpáli anotácie a formulárové záznamy do strany, takže sa už nedajú upraviť.<br><br>
+- **Zlúčiť** - vpáli anotácie a formulárové záznamy do strany, takže sa už nedajú upraviť.<br><br>
 
 **Zabezpečenie**<br>
 - **Heslo** - nastaví, zmení alebo odstráni heslo potrebné na otvorenie PDF.<br>
-- **Oprávnenia** - skontroluje, čo PDF povoľuje (kopírovanie, tlač, komentovanie a ďalšie).<br><br>
+- **Povolenia** - skontroluje, čo PDF povoľuje (kopírovanie, tlač, komentovanie a ďalšie).<br><br>
 
 **Metadáta**<br>
-- **Úprava metadát** - zmení alebo vymaže názov, autora, predmet, kľúčové slová a ďalšie informácie o dokumente.<br><br>
+- **Upraviť metadáta** - zmení alebo vymaže názov, autora, predmet, kľúčové slová a ďalšie informácie o dokumente.<br><br>
 
 Nástroje pre PDF sú zahrnuté zadarmo. Ak je PDF chránené heslom, Everdisk sa pred použitím nástrojov opýta na jeho heslo.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako komprimujem PDF?" closed="true" %}}
-Otvorte ponuku **•••** daného PDF → **Nástroje pre PDF** → **Kompresia**. Everdisk zobrazí aktuálnu veľkosť súboru a odhadovanú veľkosť pre každú možnosť:<br><br>
+Otvorte ponuku **•••** daného PDF → **Nástroje PDF** → **Komprimovať**. Everdisk zobrazí aktuálnu veľkosť súboru a odhadovanú veľkosť pre každú možnosť:<br><br>
 
 - **Štandardná** ponechá text vybrateľný a znovu skomprimuje len obrázky.<br>
 - **Vysoká**, **Stredná**, **Malá** a **Najmenšia** znovu vykreslia strany ako obrázky v nižšom rozlíšení - najlepšie pre skeny a fotky, ale text už nebude vybrateľný.<br><br>
@@ -241,11 +241,11 @@ Otvorte ponuku **•••** daného PDF → **Nástroje pre PDF** → **Kompres
 {{% /ls-details %}}
 
 {{% ls-details title="Ako urobím naskenované PDF prehľadávateľným (OCR)?" closed="true" %}}
-Otvorte ponuku **•••** daného PDF → **Nástroje pre PDF** → **Rozpoznávanie textu**. Zvoľte **Prehľadávateľné PDF** na pridanie skrytej textovej vrstvy, aby ste mohli text hľadať a vyberať (strany vyzerajú úplne rovnako), alebo **Textový súbor (.txt)** na uloženie len rozpoznaného textu vedľa PDF. Veľké alebo naskenované súbory môžu chvíľu trvať.
+Otvorte ponuku **•••** daného PDF → **Nástroje PDF** → **Rozpoznávanie textu**. Zvoľte **Prehľadávateľné PDF** na pridanie skrytej textovej vrstvy, aby ste mohli text hľadať a vyberať (strany vyzerajú úplne rovnako), alebo **Textový súbor (.txt)** na uloženie len rozpoznaného textu vedľa PDF. Veľké alebo naskenované súbory môžu chvíľu trvať.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako ochránim súbor PDF heslom?" closed="true" %}}
-Otvorte ponuku **•••** daného PDF → **Nástroje pre PDF** → **Heslo**. Ak PDF ešte nie je chránené, zadajte nové heslo a potvrďte ho, aby ste ho nastavili. Ak už chránené je, zadajte aktuálne heslo na jeho **odstránenie** alebo **zmenu**. Uschovajte heslo na bezpečnom mieste - chránené PDF sa bez neho nedá otvoriť.<br><br>
+Otvorte ponuku **•••** daného PDF → **Nástroje PDF** → **Heslo**. Ak PDF ešte nie je chránené, zadajte nové heslo a potvrďte ho, aby ste ho nastavili. Ak už chránené je, zadajte aktuálne heslo na jeho **odstránenie** alebo **zmenu**. Uschovajte heslo na bezpečnom mieste - chránené PDF sa bez neho nedá otvoriť.<br><br>
 
 Toto chráni samotný **súbor** PDF, čo je niečo iné ako **prihlásenie a heslo**, ktoré chránia celú vašu reláciu zdieľania (pozrite otázky o zabezpečení vyššie).
 {{% /ls-details %}}
@@ -253,11 +253,11 @@ Toto chráni samotný **súbor** PDF, čo je niečo iné ako **prihlásenie a he
 {{% ls-details title="Môžem v Everdisku kresliť na PDF alebo ho podpísať?" closed="true" %}}
 Áno. Ťuknite na PDF (alebo fotku) na karte **Dokumenty** a otvorte ho v zabudovanom prehliadači, potom použite nástroje **Anotácie** na **kreslenie, zvýrazňovanie, pridávanie textu a tvarov a podpis** prstom. Vaše zmeny sa uložia priamo späť do súboru.<br><br>
 
-Ak chcete tieto značky urobiť trvalými, aby sa nedali neskôr upraviť, otvorte **••• → Nástroje pre PDF → Zlúčenie** daného PDF. Na pridanie hesla, spustenie OCR, kompresiu alebo úpravu informácií o dokumente použite ostatné **Nástroje pre PDF** (pozrite otázku vyššie).
+Ak chcete tieto značky urobiť trvalými, aby sa nedali neskôr upraviť, otvorte **••• → Nástroje PDF → Zlúčiť** daného PDF. Na pridanie hesla, spustenie OCR, kompresiu alebo úpravu informácií o dokumente použite ostatné **Nástroje PDF** (pozrite otázku vyššie).
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem pripojiť priečinok, ktorý je niekde inde na mojom zariadení?" closed="true" %}}
-Áno. Na karte **Dokumenty** otvorte ponuku ••• a zvoľte **Pripojiť priečinok**, potom vyberte akýkoľvek priečinok na svojom zariadení. Objaví sa hore s označením **Pripojený** a dá sa zdieľať po sieti ako každý iný priečinok. Použite **Odpojiť** z jeho obrazovky Info na jeho odpojenie - priečinok a súbory zostanú na vašom zariadení.
+Áno. Na karte **Dokumenty** otvorte ponuku ••• a zvoľte **Pripojiť priečinok**, potom vyberte akýkoľvek priečinok na svojom zariadení. Objaví sa hore s označením **Pripojené** a dá sa zdieľať po sieti ako každý iný priečinok. Použite **Odpojiť priečinok** z jeho ponuky ďalších akcií (•••) na jeho odpojenie - priečinok a súbory zostanú na vašom zariadení.
 {{% /ls-details %}}
 
 {{% ls-details title="Môžu mi ľudia nahrávať súbory späť do zariadenia?" closed="true" %}}
@@ -274,7 +274,7 @@ Ak je **Formát** fotiek alebo videí nastavený na **Najkompatibilnejší** ale
 - Zadajte adresu presne tak, ako je zobrazená na obrazovke Zdieľanie; cez Wi-Fi použite zobrazenú IP a cez kábel použite názov **`.local`** (nikdy `localhost`).<br>
 - Ak ste nastavili prihlásenie a heslo, zadajte ich na druhom zariadení.<br>
 - Skontrolujte, že povolenie **Lokálna sieť** je pre Everdisk povolené v aplikácii Nastavenia iOS.<br>
-- Uistite sa, že druhé zariadenie nie je v **Zablokovaných zariadeniach**.
+- Uistite sa, že druhé zariadenie nie je v **Blokovaných zariadeniach**.
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem zmeniť názov, ktorý moje zariadenie zobrazuje v sieti?" closed="true" %}}
@@ -282,13 +282,13 @@ Everdisk dá vášmu zariadeniu priateľský názov a avatar automaticky a môž
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem zmeniť porty pripojenia?" closed="true" %}}
-Predvolené hodnoty sú **HTTP 80**, **WebDAV 8080**, **SMB 4455** a **FTP 2121** (DLNA si vyberá port automaticky). Môžete si ich pozrieť zadarmo a nastavenie **vlastných portov** je Premium funkcia (**Pokročilé** v Nastavenia → Zdieľanie).
+Predvolené hodnoty sú **HTTP 80**, **WebDAV 8080**, **SMB 4455** a **FTP 2121** (DLNA si vyberá port automaticky). Môžete si ich pozrieť zadarmo a nastavenie **vlastných portov** je Premium funkcia (**Rozšírené** v Nastavenia → Zdieľanie).
 {{% /ls-details %}}
 
 {{% ls-details title="Je Everdisk zadarmo a čo pridáva Premium?" closed="true" %}}
 Everdisk je stiahnutie **zadarmo**. Môžete spustiť všetkých päť serverov, chrániť prístup heslom, zdieľať celú knižnicu Fotky a Hudba, používať správcu súborov, skenovať do PDF a pripájať sa k iným serverom. Verzia zadarmo zdieľa až **5 priečinkov** a ukladá až **10 serverových pripojení**.<br><br>
 
-Jednorazový nákup **Premium Lifetime** (nie predplatné) pridáva: **Neobmedzené priečinky**, **Neobmedzené pripojenia**, **Prevod fotiek a videí** (iná kvalita ako Originál), **Šifrovanie SMB** (SMB3/AES), **Vlastné porty**, **Automatické spustenie zdieľania** a **Prispôsobenie zariadenia**.
+Jednorazový nákup **Premium Lifetime** (nie predplatné) pridáva: **Neobmedzené priečinky**, **Neobmedzené pripojenia**, **Konverzia fotiek a videí** (iná kvalita ako Originál), **Pokročilá konfigurácia servera** (vlastné porty a šifrovanie SMB3/AES), **Automaticky spustiť zdieľanie** a **Prispôsobenie zariadenia**.
 {{% /ls-details %}}
 
 {{% ls-details title="Je Premium predplatné? Funguje na mojich ostatných zariadeniach?" closed="true" %}}

@@ -28,7 +28,7 @@ Dosyalar sekmesi, ekranınızda bu sırayla görünen net bölümlere ayrılmı�
 - **Bu Uygulamadaki Dosyalar** — Evervideo'nun korumalı Documents klasöründe bulunanlar.
 - **Bu iPhone / iPad / Mac'teki Dosyalar** — sistem dosya seçici aracılığıyla cihazınızın diğer yerlerindeki videolar.
 - **Bulut Depolama** — bağladığınız her bulut hesabı, NAS ve medya sunucusu.
-- **Mevcut Cihazlar** — yerel ağınızda Bonjour / mDNS ile otomatik olarak keşfedilen sunucular ve sürücüler.
+- **Yerel Ağ** — **Mevcut Cihazlar**, yerel ağınızda Bonjour / mDNS ile otomatik olarak keşfedilen sunucuları ve sürücüleri listeler.
 
 Dosyalar ekranının sağ üst köşesinde bir Aktarımlar düğmesi (dönen oklar simgesi) bulunur. Tüm kaynaklarınızdaki her indirmeyi ve yüklemeyi izlediğiniz Aktarım Kuyruğunu açmak için dokunun.
 
@@ -36,7 +36,7 @@ Dosyalar ekranının sağ üst köşesinde bir Aktarımlar düğmesi (dönen okl
   {{< ls-card title="" subtitle="Bağlı depolardaki Evervideo dosyaları" image="/docs/guide/evervideo/img/evervideo-files-connected-storages.webp" >}}
 {{< /cards >}}
 
-## Bulut Depolamaya Bağlan
+## Bulut Depolamaya Bağlanın
 
 Dosyalar sekmesinin Bulut Depolama bölümü, bağlı her hesabın, NAS'ın, medya sunucusunun ve akışın bulunduğu yerdir — yan yana, tek bir kaydırılabilir listede.
 
@@ -46,9 +46,9 @@ Dosyalar sekmesinin Bulut Depolama bölümü, bağlı her hesabın, NAS'ın, med
 
 - **Dosyalar** sekmesini açın.
 - **Bulut Depolama** bölümüne kaydırın.
-- Menüden **Bulut depolamaya bağlan** seçeneğine dokunun.
+- Menüden **Bulut depolama hizmeti bağla** seçeneğine dokunun.
 - Listeden bir bulut depolama hizmetini seçin.
-- Bulut sağlayıcısı tarafından sağlanan resmi yetkilendirme sayfasında kimlik bilgilerinizi girin, ardından **Tamamlandı** seçeneğine dokunun.
+- Bulut sağlayıcısı tarafından sağlanan resmi yetkilendirme sayfasında kimlik bilgilerinizi girin, ardından **Bitti** seçeneğine dokunun.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Bulut Depolama Hizmeti Bağlama" image="/docs/guide/evervideo/img/evervideo-connect-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Sorunlarla karşılaşırsanız internet bağlantınızı ve giriş / şifrenizi
 
 ## Desteklenen Bulut Depolama Hizmetleri, Medya Sunucuları ve Protokoller
 
-Evervideo, videolarınız için istisnai derecede geniş bir kaynak yelpazesini destekler. Aşağıdakilerin tümü tek bir Bulut depolamaya bağlan akışından çalışır.
+Evervideo, videolarınız için istisnai derecede geniş bir kaynak yelpazesini destekler. Aşağıdakilerin tümü tek bir Bulut depolama hizmeti bağla akışından çalışır.
 
 **Kişisel bulut depolama:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘)
 
@@ -70,9 +70,9 @@ Evervideo, videolarınız için istisnai derecede geniş bir kaynak yelpazesini 
 
 **S3 uyumlu nesne depolama:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve diğer S3-API uç noktaları.
 
-**Cihazdaki kütüphaneler:** Photos kütüphanesi (tüm videolar, ekran kayıtları, fotoğraf albümleri) ve Music uygulaması kütüphanesi (Albümler, Türler, Oynatma Listeleri) — her ikisi de Medya Kütüphanesi'nde görünür; bu yüzden hiçbir şey kopyalamanız gerekmez.
+**Cihazdaki kütüphaneler:** Fotoğraflar kütüphanesi (tüm videolar, ekran kayıtları, fotoğraf albümleri) ve iTunes kütüphanesi (Albümler, Türler, Oynatma Listeleri) — her ikisi de Kütüphane'de görünür; bu yüzden hiçbir şey kopyalamanız gerekmez.
 
-**Yerel ağ keşfi:** Mevcut Cihazlar bölümü Wi-Fi ağınızdaki her Bonjour / mDNS hizmetini otomatik olarak listeler — Plex, Jellyfin, Emby sunucuları, Synology, QNAP, bağlı sürücülerle AirPort router'lar, Apple Time Capsule — böylece IP adresi girmeden bağlanmak için dokunabilirsiniz.
+**Yerel ağ keşfi:** Yerel Ağ bölümündeki Mevcut Cihazlar, Wi-Fi ağınızdaki her Bonjour / mDNS hizmetini otomatik olarak listeler — Plex, Jellyfin, Emby sunucuları, Synology, QNAP, bağlı sürücülerle AirPort router'lar, Apple Time Capsule — böylece IP adresi girmeden bağlanmak için dokunabilirsiniz.
 
 Her bağlantı, OAuth tabanlı yetkilendirme ile hizmetin resmi SDK'sını veya açık protokolünü kullanır. Aynı hizmetin birden fazla hesabını bağlayabilirsiniz (örneğin, iki Google Drive hesabı veya hem Plex hem de Jellyfin sunucusu) ve bunları Bulut Depolama bölümünde yan yana görebilirsiniz.
 
@@ -86,13 +86,13 @@ Auth-token, üçüncü taraf uygulamaların adınıza bulut depolamayla etkileş
 
 Uygulama, bağlı bulut hesaplarınızdan herhangi bir bilgiyi Everappz, reklamverenler veya herhangi bir üçüncü tarafla paylaşmaz. Web tarayıcınızda hesap ayarları sayfasını açarak bulut hesabınıza erişimi istediğiniz zaman iptal edebilirsiniz.
 
-## Auth-Token'ı Reddet
+## Auth-Token'ı Reddedin
 
 Bir auth-token'ı iptal etmek için web tarayıcınızda bulut hesabınıza giriş yapın ve güvenlik veya bağlı uygulamalar sayfasına gidin. Orada bulut hesabınıza bağlı her üçüncü taraf uygulamayı bulabilir ve artık kullanmak istemediğiniz herhangi birini kaldırabilirsiniz. Google hesapları için ayrıntılı talimatlar [burada](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account) mevcuttur.
 
 Bulut hesabını uygulamanın içinden de bağlantısını kesebilirsiniz — bunu yaptığınızda, auth-token cihazınızdan hemen silinir. Uygulamayı cihazınızdan kaldırırsanız, tüm indirilen veriler ve erişim token'ları otomatik olarak onunla birlikte kaldırılır.
 
-## Bulut Depolama Bağlantısını Kes veya Yapılandırmayı Değiştir
+## Bulut Depolama Bağlantısını Kesin veya Yapılandırmayı Değiştirin
 
 - **Bulut depolama seçeneklerine erişin** — Dosyalar sekmesinin **Bulut Depolama** bölümünde bağlı hizmeti bulun.
 - **Hizmet başlığının yanındaki "..." düğmesine dokunun** ek seçenekleri açmak için:
@@ -106,11 +106,11 @@ SMB, WebDAV, FTP / FTPS, SFTP, NFS veya DLNA protokolünü kullanarak bilgisayar
 
 ### SMB Kullanarak Bilgisayara Bağlanın
 
-- **Bulut depolamaya bağlan → SMB** seçeneğine dokunun.
+- **Bulut depolama hizmeti bağla → SMB** seçeneğine dokunun.
 - Bilgisayarın IP adresini ve paylaşılan klasör adını `smb://computer-ip-address/shared-folder-name` biçiminde girin.
 - Protokol sürümünü seçin: **Auto**, **SMB1** veya **SMB2**.
 - Giriş bilgilerinizi ve parolanızı girin (gerekirse).
-- **Tamamlandı** seçeneğine dokunun.
+- **Bitti** seçeneğine dokunun.
 
 Bağlantı başarılıysa, paylaşım Bulut Depolama bölümünde görünür. SMB kullanarak Mac veya PC'nizi nasıl bağlayacağınıza dair tam bir öğretici [burada](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/) mevcuttur.
 
@@ -126,37 +126,37 @@ Windows PC veya NAS'ınızdaki bir medya kütüphanesini DLNA / UPnP protokolün
 
 ### FTP, FTPS veya SFTP Kullanarak Bağlanın
 
-Evervideo klasik dosya aktarım protokollerini de destekler. FTP veya FTPS üzerinden bir sunucuya bağlanmak için Bulut depolamaya bağlan → FTP seçeneğine dokunun, `ftp://server-name` (veya şifreli bağlantı için `ftps://server-name`) biçiminde ana bilgisayar URL'sini girin, giriş bilgilerinizi ve parolanızı sağlayın, ardından Tamamlandı seçeneğine dokunun. SFTP (SSH File Transfer Protocol) için bunun yerine SFTP'yi seçin ve parola ya da SSH anahtar çifti sağlayın.
+Evervideo klasik dosya aktarım protokollerini de destekler. FTP veya FTPS üzerinden bir sunucuya bağlanmak için Bulut depolama hizmeti bağla → FTP seçeneğine dokunun, `ftp://server-name` (veya şifreli bağlantı için `ftps://server-name`) biçiminde ana bilgisayar URL'sini girin, giriş bilgilerinizi ve parolanızı sağlayın, ardından Bitti seçeneğine dokunun. SFTP (SSH File Transfer Protocol) için bunun yerine SFTP'yi seçin ve parola ya da SSH anahtar çifti sağlayın.
 
 ### NFS Paylaşımına Bağlanın
 
-Evervideo, NFS (Network File System) desteği içerir — SMB yerine NFS üzerinden video kütüphanelerini açığa çıkarmayı tercih eden Linux ana bilgisayarlar, BSD sunucuları ve NAS cihazları için kullanışlıdır. Bulut depolamaya bağlan menüsünde NFS'yi seçin, sunucu adresini ve dışa aktarılan yolu girin ve Tamamlandı seçeneğine dokunun.
+Evervideo, NFS (Network File System) desteği içerir — SMB yerine NFS üzerinden video kütüphanelerini açığa çıkarmayı tercih eden Linux ana bilgisayarlar, BSD sunucuları ve NAS cihazları için kullanışlıdır. Bulut depolama hizmeti bağla menüsünde NFS'yi seçin, sunucu adresini ve dışa aktarılan yolu girin ve Bitti seçeneğine dokunun.
 
 ## Plex Media Server'a Bağlanın
 
-Evervideo, doğrudan bir Plex Media Server'a bağlanabilir ve Film, TV Dizisi ve Ev Videoları kütüphanelerinize göz atabilir. Bulut depolamaya bağlan → Plex seçeneğine dokunun, Plex hesabınızla oturum açın, bir sunucu seçin ve kütüphane bulut hizmetlerinizin yanında görünür. Aynı yerel ağdaki Plex sunucuları da Mevcut Cihazlar bölümünde otomatik olarak keşfedilir.
+Evervideo, doğrudan bir Plex Media Server'a bağlanabilir ve Film, TV Dizisi ve Ev Videoları kütüphanelerinize göz atabilir. Bulut depolama hizmeti bağla → Plex seçeneğine dokunun, Plex hesabınızla oturum açın, bir sunucu seçin ve kütüphane bulut hizmetlerinizin yanında görünür. Aynı yerel ağdaki Plex sunucuları da Yerel Ağ → Mevcut Cihazlar altında otomatik olarak keşfedilir.
 
 ## Jellyfin veya Emby Sunucusuna Bağlanın
 
-Hem Jellyfin (açık kaynak) hem de Emby (ticari) medya sunucuları Evervideo'da yerel olarak çalışır. Bulut depolamaya bağlan → Jellyfin veya Emby seçeneğine dokunun, sunucu URL'nizi (genellikle `http://server-ip:8096` gibi bir şey) ve kimlik bilgilerini girin ve kütüphaneniz akışa hazır.
+Hem Jellyfin (açık kaynak) hem de Emby (ticari) medya sunucuları Evervideo'da yerel olarak çalışır. Bulut depolama hizmeti bağla → Jellyfin veya Emby seçeneğine dokunun, sunucu URL'nizi (genellikle `http://server-ip:8096` gibi bir şey) ve kimlik bilgilerini girin ve kütüphaneniz akışa hazır.
 
 ## Subsonic veya Navidrome Sunucusuna Bağlanın
 
-Evervideo, Subsonic API'sini konuşur, yani Subsonic, Navidrome ve diğer tüm Subsonic uyumlu sunucularla — Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) ve Ampache dahil — çalışır. Bulut depolamaya bağlan → Subsonic seçeneğine dokunun, sunucu URL'sini ve kimlik bilgilerini girin ve kütüphane Bulut Depolama bölümünde görünür.
+Evervideo, Subsonic API'sini konuşur, yani Subsonic, Navidrome ve diğer tüm Subsonic uyumlu sunucularla — Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) ve Ampache dahil — çalışır. Bulut depolama hizmeti bağla → Subsonic seçeneğine dokunun, sunucu URL'sini ve kimlik bilgilerini girin ve kütüphane Bulut Depolama bölümünde görünür.
 
 ## RTSP Akışı Bağlayın (IP Kameraları, Canlı TV, IPTV)
 
-Evervideo'nun yerel RTSP desteği vardır, bu nedenle herhangi bir RTSP kaynağına yönlendirebilirsiniz — güvenlik kameraları, zil kameraları, IPTV sağlayıcıları, bebek monitörleri, yayın beslemeleri — ve Evervideo akışı canlı olarak çeker ve çözer. Çevrimiçi Bağlantılar → Bağlantı ekle seçeneğine dokunun, tam URL'yi (`rtsp://camera-ip:port/stream-path`) yapıştırın, gerekirse giriş bilgilerini ve parolayı sağlayın ve Tamamlandı seçeneğine dokunun.
+Evervideo'nun yerel RTSP desteği vardır, bu nedenle herhangi bir RTSP kaynağına yönlendirebilirsiniz — güvenlik kameraları, zil kameraları, IPTV sağlayıcıları, bebek monitörleri, yayın beslemeleri — ve Evervideo akışı canlı olarak çeker ve çözer. Çevrimiçi Bağlantılar → Bağlantı ekle seçeneğine dokunun, tam URL'yi (`rtsp://camera-ip:port/stream-path`) yapıştırın, gerekirse giriş bilgilerini ve parolayı sağlayın ve Bitti seçeneğine dokunun.
 
 ## S3 Uyumlu Nesne Depolamaya Bağlanın
 
-Bulut nesne depolaması kullanan kendi barındıranlar ve güçlü kullanıcılar için Evervideo, S3 uyumlu bir bağlayıcı içerir. Bulut depolamaya bağlan → S3 depolama seçeneğine dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve kova adını girin. Bu; AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve diğer S3-API uç noktalarıyla çalışır.
+Bulut nesne depolaması kullanan kendi barındıranlar ve güçlü kullanıcılar için Evervideo, S3 uyumlu bir bağlayıcı içerir. Bulut depolama hizmeti bağla → S3 depolama seçeneğine dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve kova adını girin. Bu; AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve diğer S3-API uç noktalarıyla çalışır.
 
 ## Mevcut Cihazlar
 
 Bu bölüm, yerel ağınızda Bonjour / mDNS keşfi aracılığıyla Evervideo'dan bağlanabileceğiniz her cihazı gösterir — Plex, Jellyfin, Emby sunucuları, Synology, QNAP, bağlı sürücülerle AirPort router'lar, Apple Time Capsule vb. Bağlantı kurmak için:
 
-- Dosyalar sekmesinde Mevcut Cihazlar bölümüne kaydırın.
+- Dosyalar sekmesinde Yerel Ağ bölümüne kaydırın ve Mevcut Cihazlar'a dokunun.
 - Bağlanmak istediğiniz cihaza dokunun.
 - Gerekirse bağlantıyı tamamlamak için giriş bilgilerinizi girin.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive, herhangi bir masaüstü tarayıcı, Finder veya File Explorer arac�
 
 ### Wi-Fi Drive'ı Etkinleştirin
 
-- Dosyalar sekmesinde, Wi-Fi Drive ana ekranını açmak için Bulut Depolama → Wi-Fi Üzerinden Bağlan seçeneğine kaydırın.
+- Dosyalar sekmesinde, Wi-Fi Drive ana ekranını açmak için Bilgisayar → Wi-Fi ile bağlan seçeneğine kaydırın.
 - (İsteğe bağlı) Gömülü web sunucusu için kullanıcı adı ve parola belirleyin.
 - Wi-Fi Drive'ı Başlat seçeneğine dokunun.
 
@@ -194,7 +194,7 @@ iTunes Dosya Paylaşımı (macOS Catalina ve sonrasında artık Finder Dosya Pay
 
 ## USB Flash Sürücü veya SD Kart Bağlayın
 
-Lightning-to-USB / USB-C adaptörü veya kart okuyucu aracılığıyla iPhone, iPad veya Mac'inize USB sürücüsü veya SD kart takın. Dosyalar → Bu iPhone'daki Dosyalar → Klasör Aç seçeneğini açın, sürücüye gidin ve bir video dosyası veya klasör seçin. Evervideo, dosyaları dahili depolamaya kopyalamadan doğrudan sürücüden oynatır — çok büyük 4K kütüphaneler için kullanışlıdır.
+Lightning-to-USB / USB-C adaptörü veya kart okuyucu aracılığıyla iPhone, iPad veya Mac'inize USB sürücüsü veya SD kart takın. Dosyalar → Bu iPhone'daki Dosyalar → Klasörleri aç... seçeneğini açın, sürücüye gidin ve bir video dosyası veya klasör seçin. Evervideo, dosyaları dahili depolamaya kopyalamadan doğrudan sürücüden oynatır — çok büyük 4K kütüphaneler için kullanışlıdır.
 
 ## Bağlı Depolarda Klasör Gezintisi
 
@@ -232,8 +232,8 @@ Documents klasörü, Bu Uygulamadaki Dosyalar içindeki her şeyin köküdür. A
 
 Bu bölüm, farklı uygulamalarda cihazınızda bulunan videoları gösterir. Bunları sistem dosya seçici kullanarak Evervideo'ya aktarabilirsiniz:
 
-- Belirli dosyaları seçmek için Dosyaları Aç… seçeneğine dokunun.
-- Tüm bir klasörü seçmek için Klasör Aç… seçeneğine dokunun.
+- Belirli dosyaları seçmek için Dosyaları aç... seçeneğine dokunun.
+- Tüm bir klasörü seçmek için Klasörleri aç... seçeneğine dokunun.
 
 Hiçbir şeyi kopyalamadan iCloud Drive veya bağlı USB sürücüsündeki bir klasörle çalışmak için — okuma / yazma erişimiyle cihazınızdaki bir klasöre bağlantı oluşturmak için Klasör Bağla seçeneğini de kullanabilirsiniz.
 
@@ -256,14 +256,14 @@ Gezinme çubuğunun altında bulunan üst araç çubuğu, aşağıya kaydırma h
 
 - **Ara** — geçerli klasörde veya bölümde arama yapın.
 - **Oynatmaya Devam Et** — ayarlarda etkinleştirilmişse, geçerli klasör için oynatıcı kuyruğunu ve son video konumunu geri yükler.
-- **Tümünü Oynat** — geçerli klasörü ve alt klasörlerini tara ve dosyaları oynatıcı kuyruğuna ekle.
+- **Tümünü Oynat** — geçerli klasörü ve alt klasörlerini tarar ve dosyaları oynatıcı kuyruğuna ekler.
 - **Tümünü Karıştır** — Tümünü Oynat gibi, ancak eklemeden önce karıştırır.
 
 ## Klasör Seçenekleri
 
 Bir klasör açtığınızda, bu eylemler için sağ üst köşedeki **"..." düğmesine** dokunun:
 
-- **Seçmek** — dosya seçim modunu etkinleştirin.
+- **Seç** — dosya seçim modunu etkinleştirin.
 - **Yeni Klasör** — geçerli klasörde yeni bir klasör oluşturun.
 - **Çevrimdışı Modu Etkinleştir** — geçerli klasör için çevrimdışı senkronizasyonu açın. Çevrimiçi olarak eklenen yeni dosyalar otomatik olarak indirilir.
 - **Dosyaları Yükle** — cihazınızdaki dosyaları çevrimiçi klasöre yükleyin.
@@ -273,7 +273,7 @@ Bir klasör açtığınızda, bu eylemler için sağ üst köşedeki **"..." dü
 
 ## Seçim Modu
 
-Sağ üst köşedeki **"..."** seçeneğine dokunun ve seçim moduna girmek için **Seçmek** seçeneğini seçin. Her dosya ve klasörün yanında onay kutuları görünür. Bir veya birkaç öğe seçmek için dokunun, ardından toplu eylemler gerçekleştirin: Sonra Oynat, Daha Sonra Oynat, Medya Kütüphanesine Ekle, Oynatma Listesine Ekle, Kopyala, Yükle, Taşı, Yeniden Adlandır veya Sil.
+Sağ üst köşedeki **"..."** seçeneğine dokunun ve seçim moduna girmek için **Seç** seçeneğini seçin. Her dosya ve klasörün yanında onay kutuları görünür. Bir veya birkaç öğe seçmek için dokunun, ardından toplu eylemler gerçekleştirin: Sıradaki olarak oynat, Sonra oynat, Kütüphaneye Ekle, Çalma Listesine Ekle, Kopyala, Yükle, Taşı, Yeniden Adlandır veya Sil.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo dosya yöneticisinde seçim modu" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -285,11 +285,10 @@ Bağlı bulut depolamayı salt okunur olarak değerlendirmeyi tercih ederseniz (
 
 Eylemler menüsünü açmak için bir dosyanın başlığının yanındaki **"..."** simgesine dokunun:
 
-- **Sonra Oynat** — dosyayı oynatıcı kuyruğunun en üstüne ekleyin.
-- **Daha Sonra Oynat** — dosyayı oynatıcı kuyruğunun en altına ekleyin.
-- **Medya Kütüphanesine Ekle** — dosyayı Album ve Türe göre düzenlenmiş medya kütüphanenize dahil edin.
-- **Oynatma Listesine Ekle** — dosyayı mevcut bir oynatma listesine ekleyin veya yeni bir tane oluşturun.
-- **Etiketleri Düzenle** — meta verileri değiştirmek için yerleşik etiket düzenleyicisini açın. Çevrimiçi dosyalar için dosya geçici olarak indirilir, düzenlenir ve onayladıktan sonra yeniden yüklenir.
+- **Sıradaki olarak oynat** — dosyayı oynatıcı kuyruğunun en üstüne ekleyin.
+- **Sonra oynat** — dosyayı oynatıcı kuyruğunun en altına ekleyin.
+- **Kütüphaneye Ekle** — dosyayı Album ve Türe göre düzenlenmiş medya kütüphanenize dahil edin.
+- **Çalma Listesine Ekle** — dosyayı mevcut bir oynatma listesine ekleyin veya yeni bir tane oluşturun.
 - **Favorilere Ekle** — hızlı erişim için dosyayı favoriler listesine ekleyin.
 - **İndir** — çevrimdışı kullanım için dosyayı veya klasörü cihazınıza indirin.
 - **Yeniden Adlandır** — dosyayı doğrudan uzak depolama üzerinde yeniden adlandırın.
@@ -303,9 +302,9 @@ Eylemler menüsünü açmak için bir dosyanın başlığının yanındaki **"..
 Bulut depolamanızdaki her klasör için, klasör başlığının yanındaki **"..."** simgesine dokunarak birçok eylem kullanılabilir.
 
 - **Tümünü Oynat** — geçerli oynatıcı kuyruğunu klasördeki her videoyla değiştirin.
-- **Sonra Oynat / Daha Sonra Oynat** — klasörün tamamını kuyruğa ekleyin.
-- **Medya Kütüphanesine Ekle** — klasörün içeriğini medya kütüphanenize dahil edin.
-- **Oynatma Listesine Ekle** — klasörün tamamını bir oynatma listesine ekleyin.
+- **Sıradaki olarak oynat / Sonra oynat** — klasörün tamamını kuyruğa ekleyin.
+- **Kütüphaneye Ekle** — klasörün içeriğini medya kütüphanenize dahil edin.
+- **Çalma Listesine Ekle** — klasörün tamamını bir oynatma listesine ekleyin.
 - **Favorilere Ekle** — klasörü favorilerinize ekleyin.
 - **Çevrimdışı Modu Etkinleştir** — basit bir indirmenin ötesinde, bu klasörü yeni dosyalar için sürekli izler ve çevrimiçi göründüklerinde otomatik olarak indirir.
 - **İndir** — çevrimdışı erişim için klasörün tüm içeriğini cihazınıza indirin.
@@ -321,7 +320,7 @@ Dosyalar sekmesinin sağ üst köşesinde bir **Aktarımlar** düğmesi (dönen 
   {{< ls-card title="" subtitle="Evervideo dosya aktarım kuyruğu" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Başarısız aktarımları duraklatabilir, devam ettirebilir, yeniden deneyebilir, belirli indirmelere öncelik vermek için öğeleri yeniden düzenleyebilir veya tek tek iptal edebilirsiniz. Ayrıca Ayarlar → Dosya Yöneticisi'nden aktarım kuyruğu hızını (maksimum paralel görevler), ağ türünü (yalnızca Wi-Fi veya Wi-Fi + Hücresel) ve arka plan aktarımlarını ayarlayabilirsiniz.
+Başarısız aktarımları duraklatabilir, devam ettirebilir, yeniden deneyebilir, belirli indirmelere öncelik vermek için öğeleri yeniden düzenleyebilir veya tek tek iptal edebilirsiniz. Ayrıca Ayarlar → Dosya Yöneticisi'nden aktarım kuyruğu hızını (maksimum paralel görevler), ağ türünü (yalnızca Wi-Fi veya Wi-Fi ve Hücresel Veri) ve arka plan aktarımlarını ayarlayabilirsiniz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo dosya aktarım kuyruğundaki eylemler" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Başarısız aktarımları duraklatabilir, devam ettirebilir, yeniden deneyebili
 
 Uzak sunucuya yeni dosyalar eklediğinizde, bunlar da otomatik olarak indirilir — bu nedenle çevrimdışı koleksiyonunuz hiçbir şey yapmadan güncel kalır. Manuel olarak yeniden senkronize etmek için çevrimdışı bir klasörün sağ üst köşesindeki üç noktaya dokunun ve Senkranize Et seçeneğini seçin.
 
-Senkronizasyon zaman aşımını Ayarlar → Dosya Yöneticisi → Senkrone edilmiş çevrimdışı klasörler → Zaman Aralığı seçeneğinden ayarlayabilirsiniz.
+Senkronizasyon zaman aşımını Ayarlar → Dosya Yöneticisi → Çevrimdışı klasörler için senkronizasyon aralığı seçeneğinden ayarlayabilirsiniz.
 
 Ayrıntılı talimatlar [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) mevcuttur.
-
-## Kişiselleştirme
-
-Ayarlar → Kişiselleştirme'de Dosyalar sekmesinin nasıl sunulacağını yapılandırabilirsiniz:
-
-- **Dosyalar Ekranı Stili** — Düz Menü (klasör listesini doğrudan gösterir) veya Gruplandırılmış Menü (içeriği kategoriye göre gruplar — Hızlı Erişim, Özel Klasörler, Bulut Depolama vb.).

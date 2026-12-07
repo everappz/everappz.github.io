@@ -21,19 +21,19 @@ authors:
 Ein neuer **Vollbild-Album-Cover-Stil** bietet einen sauberen, ablenkungsfreien Wiedergabebildschirm. Nur die wesentlichen Steuerelemente sind sichtbar, damit das Artwork im Mittelpunkt steht.
 
 > Aktivieren unter:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Einstellungen > Audioplayer > Personalisierung > Bildschirmstil des Audioplayers`
 
 ## Aliyun Drive (阿里云盘) Unterstützung
 
-Evermusic verbindet sich jetzt mit **Aliyun Drive**, einem der beliebtesten Cloud-Speicherdienste in China. Greifen Sie direkt in der App auf Ihre Musikdateien zu. Diese Ergänzung war eine häufige Nutzeranfrage.
+Evermusic verbindet sich jetzt mit **Aliyun Drive**, einem der beliebtesten Cloud-Speicherdienste in China. Greife direkt in der App auf deine Musikdateien zu. Diese Ergänzung war eine häufige Nutzeranfrage.
 
 ## Synology NAS über QuickConnect
 
-Verbinden Sie Ihr **Synology NAS** mit der **QuickConnectID** für den Fernzugriff ohne manuelle IP-Konfiguration oder VPNs. Streamen Sie Ihre NAS-Musikbibliothek von überall.
+Verbinde dein **Synology NAS** mit der **QuickConnectID** für den Fernzugriff ohne manuelle IP-Konfiguration oder VPNs. Streame deine NAS-Musikbibliothek von überall.
 
 ## Sechs neue Album-Cover-Scroll-Effekte
 
-Durchstöbern Sie Ihre Bibliothek mit neuen visuellen Stilen für Album-Cover:
+Durchstöbere deine Bibliothek mit neuen visuellen Stilen für Album-Cover:
 
 - MacDoc  
 - Linear  
@@ -43,18 +43,18 @@ Durchstöbern Sie Ihre Bibliothek mit neuen visuellen Stilen für Album-Cover:
 - CoverFlow
 
 > Anpassen unter:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Einstellungen > Audioplayer > Personalisierung > Albumcover-Scrollstil`
 
 ## Kompakte Listenzellen für kleine Bildschirme
 
-Steuern Sie das Layout der Listenzellen mit dem **Kompaktmodus**, reduziertem Abstand und **kleineren Symbolen**. Dies hilft, den sichtbaren Inhalt auf kleineren Geräten zu maximieren.
+Steuere das Layout der Listenzellen mit dem **Kompaktmodus**, reduziertem Abstand und **kleineren Symbolen**. Dies hilft, den sichtbaren Inhalt auf kleineren Geräten zu maximieren.
 
 > Anpassen unter:  
-> `Settings > Personalization > List Cells Style`
+> `Einstellungen > Personalisierung > Darstellung der Objekte in der Liste`
 
 ## Drag-and-Drop-Dateiverwaltung
 
-Verschieben und organisieren Sie Dateien direkt im Dateibrowser per **Drag and Drop**. Ordnen Sie Ihre Musiksammlung neu, ohne die App zu verlassen.
+Verschiebe und organisiere Dateien direkt im Dateibrowser per **Drag and Drop**. Ordne deine Musiksammlung neu, ohne die App zu verlassen.
 
 ## Schnelleres Laden von Album-Covern
 
@@ -64,8 +64,8 @@ Album-Artworks werden jetzt effizienter geladen in:
 - Album- und Track-Ansichten  
 - Cloud-gespeicherten Dateien mit eingebetteten Artworks
 
-> Aktivieren Sie die eingebettete Cover-Unterstützung für Cloud-Dateien unter:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> Aktiviere die eingebettete Cover-Unterstützung für Cloud-Dateien unter:  
+> `Einstellungen > Bibliothek > Albumcover > Albumcover für Online-Dateien laden`
 
 ## iTunes-Bibliothek-Cover-Fix
 
@@ -73,20 +73,20 @@ Ein langjähriger Fehler, bei dem **Album-Cover aus iTunes-Bibliotheken** nicht 
 
 ## Was dieses Update bedeutet
 
-Evermusic 6.8 konzentriert sich auf drei Bereiche: breitere Cloud-Kompatibilität (Aliyun Drive, Synology), tiefere Personalisierung (Player-Stile, Cover-Effekte, kompakte Layouts) und Leistungsverbesserungen (schnellere Artworks, Drag-and-Drop). Aktualisieren Sie jetzt und probieren Sie die neuen Funktionen aus.
+Evermusic 6.8 konzentriert sich auf drei Bereiche: breitere Cloud-Kompatibilität (Aliyun Drive, Synology), tiefere Personalisierung (Player-Stile, Cover-Effekte, kompakte Layouts) und Leistungsverbesserungen (schnellere Artworks, Drag-and-Drop). Aktualisiere jetzt und probiere die neuen Funktionen aus.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Wie verbinde ich Synology NAS mit Evermusic?" closed="true" %}}
-Gehen Sie zum Tab Verbindungen, wählen Sie Synology und geben Sie Ihre QuickConnectID ein. Evermusic verbindet sich direkt ohne IP-Adressen oder VPN-Einrichtung.
+Gehe zum Tab Verbindungen, wähle Synology und gib deine QuickConnectID ein. Evermusic verbindet sich direkt ohne IP-Adressen oder VPN-Einrichtung.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist Aliyun Drive kostenlos mit Evermusic nutzbar?" closed="true" %}}
-Ja. Wenn Sie ein Aliyun Drive Konto haben, können Sie es ohne zusätzliche Kosten mit Evermusic verbinden. Speicherlimits hängen von Ihrem Aliyun Drive Plan ab.
+Ja. Wenn du ein Aliyun Drive Konto hast, kannst du es ohne zusätzliche Kosten mit Evermusic verbinden. Speicherlimits hängen von deinem Aliyun Drive Plan ab.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich den Album-Cover-Scroll-Stil anpassen?" closed="true" %}}
-Ja. Gehen Sie zu Settings > Audio Player > Personalization > Album Covers Scrolling Style und wählen Sie aus sechs Optionen: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder oder CoverFlow.
+Ja. Gehe zu Einstellungen > Audioplayer > Personalisierung > Albumcover-Scrollstil und wähle einen Stil wie Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder oder Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Funktioniert der minimale Player-Bildschirm mit allen Geräten?" closed="true" %}}

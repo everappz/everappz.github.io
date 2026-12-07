@@ -1,18 +1,18 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: 'Evervideo FAQ: HD och 4K molnvideospelare för iPhone, iPad och Mac. Strömma och ladda ner videor från iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA och S3 — plus Plex, Jellyfin, Emby, Subsonic och Navidrome. Svar om MKV, HEVC, AV1, 360° / VR-video från Insta360 och GoPro Max, Picture-in-Picture, primära och sekundära undertexter (SRT, VTT, ASS, libass), ljud- och videoequalizer med förinställningar, RTSP IP-kameraströmmar, AirPlay 2, Chromecast, maskinvaruaccelererad H.264 / HEVC-avkodning, integration med Photos och Apple Music, offlineläge, säkerhetskopiering, Family Sharing och premiumplaner.'
+description: 'Evervideo FAQ: HD och 4K molnvideospelare för iPhone, iPad och Mac. Strömma och ladda ner videor från iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA och S3 — plus Plex, Jellyfin, Emby, Subsonic och Navidrome. Svar om MKV, HEVC, AV1, 360° / VR-video från Insta360 och GoPro Max, Bild-i-bild, inbäddade och externa undertexter (SRT, VTT, ASS, libass), ljud- och videoequalizer med förinställningar, RTSP IP-kameraströmmar, AirPlay 2, Chromecast, maskinvaruaccelererad H.264 / HEVC-avkodning, integration med Photos och Apple Music, offlineläge, säkerhetskopiering, Family Sharing och premiumplaner.'
 keywords: [
   "Evervideo FAQ", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "molnvideospelare", "HD-videospelare iOS", "4K-videospelare iPhone",
   "MKV-spelare iOS", "HEVC-spelare iPhone", "AV1-spelare iOS",
   "FFmpeg videospelare", "MP4-spelare Mac", "AVI-spelare iOS",
   "360-videospelare iPhone", "VR-videospelare iPhone", "Insta360 videospelare",
-  "Picture-in-Picture video iPhone", "PiP videospelare iPad",
+  "Bild-i-bild video iPhone", "PiP videospelare iPad",
   "RTSP-spelare iPhone", "IP-kameravisare", "DLNA-videospelare",
   "Plex-klient iPhone", "Jellyfin-klient iOS", "Emby-klient iPad",
   "Subsonic video", "Navidrome-klient", "videospelare med undertexter",
-  "SRT VTT ASS undertexter", "sekundära undertexter iPhone", "dubbla undertexter",
+  "SRT VTT ASS undertexter",
   "videoequalizer iOS", "videoequalizer förinställningar",
   "strömma video från Google Drive", "strömma video från Dropbox",
   "strömma video från OneDrive", "strömma video från iCloud Drive",
@@ -27,14 +27,14 @@ tags: ["evervideo", "faq", "videoströmning", "offlinespelare", "ios-videoapp", 
 
 <div class="hx:mt-6"></div>
 
-Evervideo är en HD och 4K **molnvideospelare** för **iPhone, iPad och Mac** som strömmar och laddar ner videor från iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP och alla WebDAV-, SMB-, NFS-, FTP / SFTP-, DLNA- eller S3-källor — plus självhostade medieservrar som **Plex, Jellyfin, Emby, Subsonic** och **Navidrome**, och live **RTSP**-strömmar från IP-kameror. Byggd på en anpassad **FFmpeg-baserad spelarmotor** med **maskinvaruaccelererad H.264 / HEVC-avkodning**, primära och sekundära undertextspår (SRT / VTT / ASS / libass), en videoequalizer med förinställningar, en ljudequalizer, **Picture-in-Picture**, **360° / VR-uppspelning** för Insta360- och GoPro Max-material, **AirPlay 2** och **Chromecast**-casting, och en alltid synlig kompakt spelare. Denna FAQ besvarar de frågor användare skickar oftast. För mer detaljerade genomgångar, se [Evervideo Användarguide](/docs/guide/evervideo/).
+Evervideo är en HD och 4K **molnvideospelare** för **iPhone, iPad och Mac** som strömmar och laddar ner videor från iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP och alla WebDAV-, SMB-, NFS-, FTP / SFTP-, DLNA- eller S3-källor — plus självhostade medieservrar som **Plex, Jellyfin, Emby, Subsonic** och **Navidrome**, och live **RTSP**-strömmar från IP-kameror. Byggd på en anpassad **FFmpeg-baserad spelarmotor** med **maskinvaruaccelererad H.264 / HEVC-avkodning**, inbäddade och externa undertexter (SRT / VTT / ASS / libass), en videoequalizer med förinställningar, en ljudequalizer, **Bild-i-bild**, **360° / VR-uppspelning** för Insta360- och GoPro Max-material, **AirPlay 2** och **Chromecast**-casting, och en alltid synlig kompakt spelare. Denna FAQ besvarar de frågor användare skickar oftast. För mer detaljerade genomgångar, se [Evervideo Användarguide](/docs/guide/evervideo/).
 
 <div class="hx:w-full">
 
 {{% ls-details title="Vad är Evervideo?" closed="true" %}}
 **Evervideo är en komplett HD och 4K molnvideospelare för iPhone, iPad och Mac** som förvandlar vilket molnlagringskonto, NAS eller medieserver som helst till ditt personliga videobibliotek med full kontroll över dina filer.<br><br>
 
-Byggd på en anpassad FFmpeg-baserad spelarmotor med maskinvaruaccelererad H.264- och HEVC-avkodning spelar Evervideo praktiskt taget alla moderna behållare och kodekar (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS och den långa raden av FFmpeg-format), stöder primära och sekundära undertexter, inkluderar en ljud- och videoequalizer, och fungerar i Picture-in-Picture-läge så att du kan fortsätta titta medan du använder andra appar.
+Byggd på en anpassad FFmpeg-baserad spelarmotor med maskinvaruaccelererad H.264- och HEVC-avkodning spelar Evervideo praktiskt taget alla moderna behållare och kodekar (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS och den långa raden av FFmpeg-format), stöder inbäddade och externa undertexter, inkluderar en ljud- och videoequalizer, och fungerar i bild-i-bild-läge så att du kan fortsätta titta medan du använder andra appar.
 {{% /ls-details %}}
 
 {{% ls-details title="Är Evervideo gratis? Vad är skillnaden mellan Gratis och Premium?" closed="true" %}}
@@ -83,17 +83,17 @@ Det här är ett av de viktigaste skälen till att folk installerar Evervideo is
 {{% ls-details title="Stöder Evervideo 4K och HDR-video?" closed="true" %}}
 **Ja — Evervideo spelar 4K (Ultra HD)-video och HDR-kodat innehåll** på varje enhet som har hårdvaran för att avkoda det. Moderna iPhones, iPads och Apple Silicon-Mac-datorer avkodar alla 4K H.264 och 4K HEVC i hårdvara, så uppspelningen är smidig och batterivänlig.<br><br>
 
-För bästa resultat vid molnströmmad 4K, öka **Förladdningstid** i **Inställningar → Spelare → Filladdning** så att bufferten kan hålla jämna steg med filer med hög bithastighet, och anslut till ett Wi-Fi-nätverk snarare än mobilt.
+För bästa resultat vid molnströmmad 4K, öka **Förladdningstid** i **Inställningar → Multimediaspelare → Allmänt → Läser in fil** så att bufferten kan hålla jämna steg med filer med hög bithastighet, och anslut till ett Wi-Fi-nätverk snarare än mobilt.
 {{% /ls-details %}}
 
 {{% ls-details title="Stöder Evervideo maskinvaruavkodning av H.264 och HEVC?" closed="true" %}}
 **Ja — Evervideo använder maskinvaruavkodare för H.264 (AVC) och H.265 (HEVC) som standard** på varje iPhone, iPad och Mac som stöder dem, vilket innebär smidigare uppspelning, lägre batteriförbrukning och lägre enhetstemperatur jämfört med ren programvaruavkodning.<br><br>
 
-Du kan aktivera/inaktivera maskinvaruavkodning oberoende för H.264 och HEVC i **Inställningar → Spelare → Video → Maskinvaruavkodning H.264 / H.265**. Om en specifik fil har kompatibilitetsproblem (skadade strömmar, exotiska profiler), inaktivera maskinvaruavkodning för den filen för att falla tillbaka till FFmpeg programvaruavkodning.
+Det finns ingen inställning för att växla det: Evervideo väljer maskinvaru- eller FFmpeg-programvaruavkodning automatiskt utifrån filen och enheten, så filer med exotiska profiler spelas ändå upp via FFmpeg.
 {{% /ls-details %}}
 
-{{% ls-details title="Stöder Evervideo Picture-in-Picture (PiP)?" closed="true" %}}
-**Ja — Evervideo har fullt stöd för Picture-in-Picture på iPhone och iPad.** När du trycker på PiP-ikonen i spelaren fortsätter videon att spelas i ett flytande fönster ovanför alla andra appar.<br><br>
+{{% ls-details title="Stöder Evervideo Bild-i-bild (PiP)?" closed="true" %}}
+**Ja — Evervideo har fullt stöd för Bild-i-bild på iPhone och iPad.** När du trycker på PiP-ikonen i spelaren fortsätter videon att spelas i ett flytande fönster ovanför alla andra appar.<br><br>
 
 Dra det flytande fönstret till valfritt hörn, nyp för att ändra storlek, tryck en gång för att visa grundläggande uppspelnings- / paus- / hoppkontroller, och tryck på den lilla expanderknappen för att återgå till Evervideo. PiP fungerar med **alla videoformat som Evervideo spelar**, inklusive molnströmmade filer och RTSP IP-kameraströmmar, och fortsätter att köra medan telefonen är låst.
 {{% /ls-details %}}
@@ -101,7 +101,7 @@ Dra det flytande fönstret till valfritt hörn, nyp för att ändra storlek, try
 {{% ls-details title="Har Evervideo ett YouTube-liknande spelargränssnitt för mina lokala videor?" closed="true" %}}
 **Ja — Evervideos standardlayout är byggd kring en YouTube-liknande upplevelse för dina egna videor: en kompakt videospelare permanent synlig längst upp på skärmen medan du bläddrar i ditt bibliotek nedan.**<br><br>
 
-Den **kompakta spelaren** finns kvar på skärmen på varje flik — Senaste, Favoriter, Mediebibliotek, Spellistor, Filer och Inställningar — så att du kan bläddra, söka, organisera och köa nästa video utan att någonsin avbryta uppspelningen. Tryck på den kompakta spelaren för att expandera den till helskärmsvy; svep nedåt för att komprimera den tillbaka till kompakt utan att stoppa videon. På macOS kan den kompakta spelaren lösgöras till ett separat **alltid-ovanpå flytande fönster** för verklig picture-in-picture-liknande multitasking på skrivbordet.<br><br>
+Den **kompakta spelaren** finns kvar på skärmen på varje flik — Senaste, Favoriter, Bibliotek, Spellistor, Filer och Inställningar — så att du kan bläddra, söka, organisera och köa nästa video utan att någonsin avbryta uppspelningen. Tryck på den kompakta spelaren för att expandera den till helskärmsvy; svep nedåt för att komprimera den tillbaka till kompakt utan att stoppa videon. På macOS kan den kompakta spelaren lösgöras till ett separat **alltid-ovanpå flytande fönster** för verklig bild-i-bild-liknande multitasking på skrivbordet.<br><br>
 
 Till skillnad från YouTube finns det inga annonser, inga algoritmiska rekommendationer, inga autouppspelningsuppmaningar och ingen spårning — du behåller full kontroll över ditt eget videobibliotek från iCloud, Google Drive, Dropbox, ditt NAS, Plex / Jellyfin / Emby eller var som helst annars.
 {{% /ls-details %}}
@@ -109,18 +109,18 @@ Till skillnad från YouTube finns det inga annonser, inga algoritmiska rekommend
 {{% ls-details title="Spelar Evervideo 360°-videor från Insta360 och andra 360-kameror?" closed="true" %}}
 **Ja — Evervideo spelar 360° / VR (sfäriska) videor direkt, utan förbehandling eller konvertering**, inklusive material från Insta360 (One X, X3, X4, ONE RS, GO 3), GoPro Max, Ricoh Theta, Samsung Gear 360, Vuze och alla andra ekvirektangulära 360°-källor.<br><br>
 
-Lägg bara 360°-videon i iCloud Drive, Google Drive, Dropbox, ditt NAS, eller spela den från iOS Photos-biblioteket — Evervideo känner igen det sfäriska formatet och växlar automatiskt till VR-viewport-rendering. Därifrån kan du:<br>
+Lägg bara 360°-videon i iCloud Drive, Google Drive, Dropbox, ditt NAS, eller spela den från iOS Photos-biblioteket — Evervideo spelar den direkt. Öppna **Ljud- och videoinställningar → Video → Videovisningsläge** i spelaren och välj **VR-läge**. Därifrån kan du:<br>
 
 - **Rotera din enhet** — luta och vrid fysiskt din iPhone eller iPad och videons viewport roterar i realtid för att titta runt scenen.<br>
 - **Dra med fingret** för att panorera i valfri riktning utan att flytta enheten.<br>
 - **Nyp för att zooma** in och ut ur den sfäriska vyn.<br>
-- Växla projektions- / visningslägen i spelarens Fler åtgärder-meny och använd ett VR-headsethölje för en fullt immersiv upplevelse.<br><br>
+- Välj **VR Box-läge** i samma inställning **Videovisningsläge** för att dela skärmen för ett VR-headsethölje, eller **Standardläge** för att återgå till den platta vyn.<br><br>
 
 Det betyder att ditt Insta360-material fungerar direkt på iPhone och iPad — inga extra appar, ingen transkodning, inget molnabonnemang krävs.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur använder jag videoequalizer och förinställningar?" closed="true" %}}
-**Öppna spelaren, tryck på Fler åtgärder → Videoequalizer, dra sedan reglagen för ljusstyrka, kontrast, mättnad och nyans — eller välj en förinställning.**<br><br>
+**Öppna spelaren, tryck på Ljud- och videoinställningar → Video → Videoequalizer, dra sedan reglagen för ljusstyrka, kontrast, mättnad och nyans — eller välj en förinställning.**<br><br>
 
 Evervideos **videoequalizer** är ett bildbehandlingsverktyg i realtid som körs inuti FFmpeg-renderingspipelinen:<br>
 
@@ -133,40 +133,40 @@ Du kan spara dina favoritinställningar som en **anpassad förinställning** och
 {{% /ls-details %}}
 
 {{% ls-details title="Hur roterar eller ändrar jag skalningsläge för en video?" closed="true" %}}
-**Tryck på Fler åtgärder i spelaren och välj Rotation (0° / 90° / 180° / 270°) eller Skalningsläge (Anpassa / Fyll / Sträck / Original).**<br><br>
+**Tryck på Ljud- och videoinställningar i spelaren, öppna fliken Video och välj Videorotationsläge (0° / 90° / 180° / 270°) eller Videoskalningsläge (Anpassa till skärm / Fyll skärm / Sträck ut för att fylla).**<br><br>
 
-**Rotation** är praktisk för videor inspelade sidlänges eller upp och ned — rotera bilden utan att lämna spelaren. **Skalningsläge** styr hur bilden fyller skärmen:<br>
+**Videorotationsläge** är praktiskt för videor inspelade sidlänges eller upp och ned — rotera bilden utan att lämna spelaren. **Videoskalningsläge** styr hur bilden fyller skärmen:<br>
 
-- **Anpassa** — bevara det ursprungliga bildförhållandet med svarta fält där det behövs.<br>
-- **Fyll** — fyll hela skärmen och beskär videon vid behov.<br>
-- **Sträck** — sträck ut för att fylla skärmen och deformera bilden.<br>
+- **Anpassa till skärm** — bevara det ursprungliga bildförhållandet med svarta fält där det behövs.<br>
+- **Fyll skärm** — fyll hela skärmen och beskär videon vid behov.<br>
+- **Sträck ut för att fylla** — sträck ut för att fylla skärmen och deformera bilden.<br>
 - **Original** — behåll den ursprungliga upplösningen vid 1:1.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur väljer jag ett annat ljudspår (dubbning, kommentar) i en video?" closed="true" %}}
-**Tryck på knappen Fler åtgärder ('...') i spelaren och välj Ljudspår — välj sedan det spår du vill ha från listan.**<br><br>
+**Tryck på knappen Ljud- och videoinställningar i spelaren, öppna fliken Ljud och välj Ljudspår — välj sedan det spår du vill ha från listan.**<br><br>
 
 För videor med flera ljudspår (alternativa språkdubbningar, regissörens kommentar, original- / livemixer) visar Evervideo varje inbäddat spår med dess språk och kodek. Detta fungerar för MKV, MP4, M2TS och alla andra behållare som exponerar flera ljudströmmar.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur lägger jag till eller ändrar undertexter i Evervideo?" closed="true" %}}
-**Tryck på knappen Fler åtgärder ('...') i spelaren och välj Undertexter — välj sedan ett inbäddat undertextspår, ladda en extern undertextfil eller ändra teckensnittet.**<br><br>
+**Tryck på knappen Ljud- och videoinställningar i spelaren och öppna fliken Undertexter — välj sedan ett inbäddat undertextspår, ladda en extern undertextfil eller ändra teckenstorleken.**<br><br>
 
-Evervideo listar automatiskt varje undertextspår som är inbäddat i en video. För att ladda en extern undertextfil, välj **Extern fil** och välj en `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-fil från din enhet, iCloud Drive eller någon ansluten molntjänst. Du kan även konfigurera standardbeteende för undertexter i **Inställningar → Spelare → Undertexter**.
+Evervideo listar automatiskt varje undertextspår som är inbäddat i en video. För att ladda en extern undertextfil, välj **Undertextfil** och välj en `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-fil från din enhet, iCloud Drive eller någon ansluten molntjänst. Du kan även konfigurera standardbeteende för undertexter i **Inställningar → Multimediaspelare → Undertexter**.
 {{% /ls-details %}}
 
 {{% ls-details title="Stöder Evervideo externa SRT-, VTT- och ASS-undertextfiler?" closed="true" %}}
 **Ja — Evervideo laddar externa undertextfiler i formaten SRT, VTT (WebVTT), ASS och SSA** från var som helst på din enhet eller valfri ansluten molntjänst.<br><br>
 
-ASS / SSA-filer med avancerad styling (anpassade teckensnitt, färger, positioner, karaokeeffekter) renderas korrekt tack vare det medföljande **libass**-biblioteket — perfekt för fanskolade anime, professionella textningsfiler och presentationer. Du kan också tilldela ett specifikt teckensnitt till undertexter i **Inställningar → Spelare → Undertexter → Teckensnitt**.
+ASS / SSA-filer med avancerad styling (anpassade teckensnitt, färger, positioner, karaokeeffekter) renderas korrekt tack vare det medföljande **libass**-biblioteket — perfekt för fanskolade anime, professionella textningsfiler och presentationer. Du kan också ställa in undertexternas teckenstorlek i **Inställningar → Multimediaspelare → Undertexter → Undertextens teckenstorlek**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur tar jag bort en video från Evervideo utan att ta bort den från min molnlagring?" closed="true" %}}
-**På en video, tryck på '...' → Ta bort från mediebibliotek — detta tar bort posten från din biblioteksdatabas men lämnar originalfilen orörd i molnlagringen, ditt NAS eller iOS Photos-biblioteket.**<br><br>
+**På en video, tryck på '...' → Ta bort från biblioteket — detta tar bort posten från din biblioteksdatabas men lämnar originalfilen orörd i molnlagringen, ditt NAS eller iOS Photos-biblioteket.**<br><br>
 
-Om du också vill ta bort filen från sin källa, välj **Ta bort från molntjänst** eller **Ta bort från lokala filer** istället. Dessa destruktiva åtgärder kan inte ångras, så var försiktig när du har flera videor markerade.<br><br>
+Om du också vill ta bort filen från sin källa, välj **Ta bort från molnlagring** eller **Ta bort från lokala filer** istället. Dessa destruktiva åtgärder kan inte ångras, så var försiktig när du har flera videor markerade.<br><br>
 
-För att ta bort en nedladdad kopia utan att röra något i molnet, öppna fliken **Filer**, hitta videon under **Filer i den här applikationen** eller **Offline mappar**, och använd **'...' → Ta bort**. Molnoriginalet stannar precis där det var — Evervideo tar bara bort den lokala kopian.
+För att ta bort en nedladdad kopia utan att röra något i molnet, öppna fliken **Filer**, hitta videon under **Filer i den här appen** eller **Offline-mappar**, och använd **'...' → Ta bort**. Molnoriginalet stannar precis där det var — Evervideo tar bara bort den lokala kopian.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur ändrar jag uppspelningshastighet i Evervideo?" closed="true" %}}
@@ -176,9 +176,9 @@ Du kan sakta ner innehåll för bild-för-bild-analys (0,25× / 0,5×) eller sna
 {{% /ls-details %}}
 
 {{% ls-details title="Hur ställer jag in en sovtimer i Evervideo?" closed="true" %}}
-**Öppna Inställningar → Spelare → Sovtimer, slå på den och välj hur länge du vill att uppspelningen ska fortsätta innan den automatiskt stoppas.**<br><br>
+**Öppna Inställningar → Multimediaspelare → Sovtimer, slå på den och välj hur länge du vill att uppspelningen ska fortsätta innan den automatiskt stoppas.**<br><br>
 
-Du kan också lägga till knappen **Sovtimer** direkt på huvudspelarskärmen via **Inställningar → Spelare → Personalisering → Huvudskärmsåtgärder**. Tryck på konfigurationsikonen för precist läge med minut-för-minut-granularitet — praktiskt för att somna framför en serie.
+Du kan också lägga till knappen **Sovtimer** direkt på huvudspelarskärmen via **Inställningar → Multimediaspelare → Personalisering → Åtgärder på huvudskärmen**. Tryck på konfigurationsikonen för precist läge med minut-för-minut-granularitet — praktiskt för att somna framför en serie.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur bokmärker jag en specifik position i en video?" closed="true" %}}
@@ -188,7 +188,7 @@ Bokmärken lagras per video och kvarstår mellan sessioner, vilket gör dem perf
 {{% /ls-details %}}
 
 {{% ls-details title="Hur kan jag återuppta en spellista från där jag slutade?" closed="true" %}}
-Se först till att 'Spara mediaspelarens tillstånd' är aktiverat i Inställningar > Mediaspelare > Allmänt. När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumbilden: 'Sök', 'Fortsätt uppspelning', 'Spela alla' och 'Blanda alla'. Tryck på 'Fortsätt uppspelning' för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.
+Se först till att 'Spara uppspelningskö' är aktiverat i Inställningar > Multimediaspelare > Allmänt. När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumbilden: 'Sök', 'Fortsätt uppspelningen', 'Spela allt' och 'Blanda allt'. Tryck på 'Fortsätt uppspelningen' för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur castar jag en video från Evervideo till Chromecast eller AirPlay?" closed="true" %}}
@@ -204,7 +204,7 @@ Om du vill ha en molnansluten app som stöder CarPlay, stöder våra musikappar 
 {{% /ls-details %}}
 
 {{% ls-details title="Vilka molntjänster stöder Evervideo?" closed="true" %}}
-**Evervideo ansluter till praktiskt taget alla populära molnlagringsleverantörer, självhostade medieservrar och fildelningsprotokoll — allt från en Anslut till molnlagring-skärm.**<br><br>
+**Evervideo ansluter till praktiskt taget alla populära molnlagringsleverantörer, självhostade medieservrar och fildelningsprotokoll — allt från skärmen Anslut en molnlagring.**<br><br>
 
 **Personlig molnlagring:** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -222,10 +222,10 @@ Premiumanvändare kan ansluta ett obegränsat antal tjänster; gratisversionen �
 {{% ls-details title="Stöder Evervideo Plex, Jellyfin, Emby, Subsonic och Navidrome?" closed="true" %}}
 **Ja — Evervideo ansluter naturligt till Plex Media Server, Jellyfin, Emby, Subsonic och Navidrome**, så du kan strömma ditt självhostade videobibliotek direkt utan att exponera den underliggande filresursen.<br><br>
 
-- **Plex Media Server** — tryck på **Filer → Anslut till molnlagring → Plex**, logga in med ditt Plex-konto och välj en server. Plex-servrar på samma lokala nätverk identifieras automatiskt i avsnittet **Tillgängliga enheter**.<br>
-- **Jellyfin** (öppen källkod) — tryck på **Filer → Anslut till molnlagring → Jellyfin**, ange din server-URL (något som `http://server-ip:8096`) och inloggningsuppgifter.<br>
-- **Emby** (kommersiell) — tryck på **Filer → Anslut till molnlagring → Emby** och ange server-URL och inloggning.<br>
-- **Subsonic och Subsonic-kompatibla servrar** — tryck på **Filer → Anslut till molnlagring → Subsonic**, ange server-URL och inloggningsuppgifter. Samma API-sökväg fungerar med **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** och **Ampache**.<br><br>
+- **Plex Media Server** — tryck på **Filer → Anslut en molnlagring → Plex**, logga in med ditt Plex-konto och välj en server. Plex-servrar på samma lokala nätverk identifieras automatiskt under **Lokalt nätverk → Tillgängliga enheter**.<br>
+- **Jellyfin** (öppen källkod) — tryck på **Filer → Anslut en molnlagring → Jellyfin**, ange din server-URL (något som `http://server-ip:8096`) och inloggningsuppgifter.<br>
+- **Emby** (kommersiell) — tryck på **Filer → Anslut en molnlagring → Emby** och ange server-URL och inloggning.<br>
+- **Subsonic och Subsonic-kompatibla servrar** — tryck på **Filer → Anslut en molnlagring → Subsonic**, ange server-URL och inloggningsuppgifter. Samma API-sökväg fungerar med **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** och **Ampache**.<br><br>
 
 När de är anslutna visas varje server bredvid dina molnkonton på fliken Filer. Du kan bläddra i filmer, TV-program, hemvideor, musik, spellistor och samlingar; ladda ner för offline-uppspelning; köa objekt i spelaren; och lägga till dem i ditt globala mediebibliotek — allt utan att lämna Evervideo.
 {{% /ls-details %}}
@@ -233,25 +233,25 @@ När de är anslutna visas varje server bredvid dina molnkonton på fliken Filer
 {{% ls-details title="Ansluter Evervideo via SMB, WebDAV, FTP / SFTP, NFS och DLNA?" closed="true" %}}
 **Ja — Evervideo stöder alla viktiga NAS- och fildelningsprotokoll: SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (lösenord eller autentisering med offentlig nyckel), NFS och DLNA / UPnP.**<br><br>
 
-Detta låter dig ansluta till nästan alla NAS-enheter (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), en Linux- / macOS- / Windows-filresurs, en självhostad Nextcloud / ownCloud-server, eller någon UPnP / DLNA-medieserver, allt från menyn **Filer → Anslut till molnlagring**.
+Detta låter dig ansluta till nästan alla NAS-enheter (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), en Linux- / macOS- / Windows-filresurs, en självhostad Nextcloud / ownCloud-server, eller någon UPnP / DLNA-medieserver, allt från menyn **Filer → Anslut en molnlagring**.
 {{% /ls-details %}}
 
 {{% ls-details title="Stöder Evervideo S3-kompatibel objektlagring?" closed="true" %}}
 **Ja — Evervideo innehåller en S3-kompatibel anslutning** som fungerar med **AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces** och alla andra tjänster som exponerar en S3-API-slutpunkt.<br><br>
 
-Tryck på **Filer → Anslut till molnlagring → S3-lagring**, ange sedan slutpunkts-URL, region, åtkomstnyckel, hemlig nyckel och bucket-namn. När den är ansluten beter sig bucket som vilket annat moln som helst — bläddra, strömma, ladda ner, köa och lägg till i ditt bibliotek.
+Tryck på **Filer → Anslut en molnlagring → S3-lagring**, ange sedan slutpunkts-URL, region, åtkomstnyckel, hemlig nyckel och bucket-namn. När den är ansluten beter sig bucket som vilket annat moln som helst — bläddra, strömma, ladda ner, köa och lägg till i ditt bibliotek.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag spela RTSP-strömmar (IP-kameror, IPTV) i Evervideo?" closed="true" %}}
 **Ja — Evervideo har inbyggt RTSP-stöd**, så du kan peka det på vilken `rtsp://`-URL som helst — säkerhetskameror, dörrklockkameror, babymonitorer, IPTV-leverantörer, sändningsflöden — och Evervideo hämtar och avkodar den live-strömmen.<br><br>
 
-Tryck på **Filer → Online-länkar → Lägg till länk**, klistra in den fullständiga URL:en (`rtsp://camera-ip:port/stream-path`), ange inloggning och lösenord om det krävs, och tryck på **Färdig**. RTSP-strömmar fungerar i Picture-in-Picture, den kompakta spelaren och castar via AirPlay 2 och Chromecast precis som en vanlig video.
+Tryck på **Filer → Online-länkar → Lägg till länk**, klistra in den fullständiga URL:en (`rtsp://camera-ip:port/stream-path`), ange inloggning och lösenord om det krävs, och tryck på **Klar**. RTSP-strömmar fungerar i Bild-i-bild, den kompakta spelaren och castar via AirPlay 2 och Chromecast precis som en vanlig video.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur överför jag video till Evervideo från min dator?" closed="true" %}}
 Du kan ansluta din dator eller personliga NAS med SMB-, WebDAV- eller DLNA-protokoll. Alternativt använd iTunes File Sharing för att överföra mediafiler.<br><br>
 
-För att ansluta en dator med SMB-protokollet tryck på 'Filer' 'Anslut till molnlagring' → SMB. Ange datorns IP-adress och namn på delad mapp i URL-fältet med formatet smb://dator-ip-adress/delad-mappnamn, ange inloggning och lösenord och tryck på 'Färdig'. Om din anslutning lyckas ser du ansluten lagring i avsnittet 'Molnlagring'.<br><br>
+För att ansluta en dator med SMB-protokollet tryck på 'Filer' 'Anslut en molnlagring' → SMB. Ange datorns IP-adress och namn på delad mapp i URL-fältet med formatet smb://dator-ip-adress/delad-mappnamn, ange inloggning och lösenord och tryck på 'Klar'. Om din anslutning lyckas ser du ansluten lagring i avsnittet 'Molnlagring'.<br><br>
 
 En fullständig handledning finns här:<br>
 [Överför dina filer från datorn till iPhone med SMB-protokollet](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -261,7 +261,7 @@ För WebDAV-protokollet är alla steg desamma förutom URL-fältet. URL ska vara
 En fullständig handledning finns här:<br>
 [Hur man ansluter NAS-lagring med WebDAV och lyssnar på musik på iPhone eller Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-Wi-Fi Drive är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en datorwebbläsare. För att använda den här funktionen måste din enhet och dator vara anslutna till samma Wi-Fi-nätverk. Öppna 'Filer' → 'Dator' → 'Anslut via Wi-Fi' och aktivera servern. Öppna sedan en datorwebbläsare och ange URL:en från applikationen. Du kan dra och släppa filer från din dator till den öppnade webbsidan och de visas på enheten.<br>
+Wi-Fi Drive är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en datorwebbläsare. För att använda den här funktionen måste din enhet och dator vara anslutna till samma Wi-Fi-nätverk. Öppna 'Filer' → 'Dator' → 'Anslut med Wi-Fi' och aktivera servern. Öppna sedan en datorwebbläsare och ange URL:en från applikationen. Du kan dra och släppa filer från din dator till den öppnade webbsidan och de visas på enheten.<br>
 Mer detaljerad handledning finns här:<br>
 [Hur man trådlöst överför filer från en dator till en iPhone med WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -276,7 +276,7 @@ Detaljerad instruktion finns här:<br>
 
 **Trådlös överföring med en datorwebbläsare**<br>
 1. Starta appen: Öppna Evervideo.<br>
-2. Anslut via Wi-Fi: Gå till Filer → 'Dator' → 'Anslut via Wi-Fi'.<br>
+2. Anslut via Wi-Fi: Gå till Filer → 'Dator' → 'Anslut med Wi-Fi'.<br>
 3. (Valfritt) Lägg till säkerhet: Ange ett användarnamn och lösenord om det behövs.<br>
 4. Starta Wi-Fi Drive: Tryck på 'Starta Wi-Fi Drive' och kopiera den angivna URL:en.<br>
 5. Öppna en webbläsare (Safari, Chrome, Opera, Firefox osv.) och ange URL:en.<br>
@@ -300,19 +300,19 @@ Obs: Se till att JavaScript är aktiverat och att du använder den senaste webbl
 {{% /ls-details %}}
 
 {{% ls-details title="Hur använder jag ett USB-minne eller SD-kort med Evervideo på iPhone?" closed="true" %}}
-**Anslut enheten till din iPhone, iPad eller Mac via Lightning-to-USB, USB-C eller en kortläsare, öppna sedan i Evervideo Filer → Filer på den här iPhone → Öppna mapp, navigera till enheten och välj videon.**<br><br>
+**Anslut enheten till din iPhone, iPad eller Mac via Lightning-to-USB, USB-C eller en kortläsare, öppna sedan i Evervideo Filer → Filer på den här iPhone → Öppna mapparna…, navigera till enheten och välj videon.**<br><br>
 
 Evervideo spelar filer direkt från enheten utan att kopiera dem till intern lagring — perfekt för mycket stora 4K- eller HDR-bibliotek. Fungerar med Apple-certifierade kortläsare.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur importerar jag videor från iOS Photos-biblioteket?" closed="true" %}}
-**Öppna fliken Mediebibliotek → Photos-bibliotek för att bläddra bland alla videor i din iOS Photos-app, organiserade efter Alla videor, Korta, Medellånga, Långa, Skärminspelningar och Fotoalbum.**<br><br>
+**Öppna fliken Bibliotek → Photos-bibliotek för att bläddra bland alla videor i din iOS Photos-app, organiserade efter Alla videor, Korta, Medellånga, Långa, Skärminspelningar och Fotoalbum.**<br><br>
 
-Du behöver inte kopiera något från Photos — Evervideo spelar dem på plats, med fullt undertextstöd, Picture-in-Picture, equalizern och Chromecast / AirPlay. Kamerainspelningar, AirDrop-klipp, iCloud-delade album och smarta album ingår alla.
+Du behöver inte kopiera något från Photos — Evervideo spelar dem på plats, med fullt undertextstöd, Bild-i-bild, equalizern och Chromecast / AirPlay. Kamerainspelningar, AirDrop-klipp, iCloud-delade album och smarta album ingår alla.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur söker jag efter en video, ett album eller genre i Evervideo?" closed="true" %}}
-**Tryck på förstoringsglaset i valfri lista — Mediebibliotek, Spellistor, Album, Genrer, Senaste, Favoriter eller inuti en mapp — och skriv ett namn för att filtrera resultaten direkt.**<br><br>
+**Tryck på förstoringsglaset i valfri lista — Bibliotek, Spellistor, Album, Genrer, Senaste, Favoriter eller inuti en mapp — och skriv ett namn för att filtrera resultaten direkt.**<br><br>
 
 Sökning är lokal och körs mot videobiblioteksdatabasen, så resultat visas medan du skriver även på långsamma nätverk. Du kan också söka inuti en specifik spellista, ett album eller en mapp för att hitta en enda video bland hundratals. Titlar, album, genrer, mappar och spellistor är alla sökbara.
 {{% /ls-details %}}
@@ -320,19 +320,19 @@ Sökning är lokal och körs mot videobiblioteksdatabasen, så resultat visas me
 {{% ls-details title="Hur visar jag nyligen sedda videor med uppspelningsframsteg?" closed="true" %}}
 **Öppna fliken Senaste (Evervideo öppnas här som standard) för att se alla videor du nyligen sett, var och en med en miniatyrbild och en framstegsindikator per fil så att du kan återuppta vilken som helst med ett tryck.**<br><br>
 
-Evervideo spårar uppspelningspositionen för varje video du tittar på, så även videor du inte explicit bokmärkt kan återupptas exakt där du slutade. Ändra hur många poster Senaste-listan behåller via **Inställningar → Mediebibliotek → Senaste → Ändra liststorlek**. Du kan också exportera listan till M3U, CSV eller TXT för att säkerhetskopiera din tittarhistorik, eller rensa den med **Ta bort lista** för en ny start.
+Evervideo spårar uppspelningspositionen för varje video du tittar på, så även videor du inte explicit bokmärkt kan återupptas exakt där du slutade. Ändra hur många poster Senaste-listan behåller via **Inställningar → Bibliotek → Senaste → Antal objekt i listan**. Du kan också exportera listan till M3U, CSV eller TXT för att säkerhetskopiera din tittarhistorik, eller rensa den med **Ta bort lista** för en ny start.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur lägger jag till en video i favoriter i Evervideo?" closed="true" %}}
-**Tryck på '...' på en video och välj Lägg till i favoriter — favoriter visas under Mediebibliotek → Favoriter och, valfritt, under Filer → Favoriter.**<br><br>
+**Tryck på '...' på en video och välj Lägg till i favoriter — favoriter visas under Bibliotek → Favoriter och, valfritt, under Filer → Favoriter.**<br><br>
 
-Aktivera **Simultanredigering** i **Inställningar → Mediebibliotek → Favoriter** för att spegla favoriter mellan mediebiblioteket och filavsnittet. Du kan också exportera favoritlistan till M3U, CSV eller TXT för säkerhetskopiering och nå favoriter från den dedikerade fliken **Favoriter** i det nedre flikfältet.
+Aktivera **Samtidig redigering** i **Inställningar → Bibliotek → Favoriter** för att spegla favoriter mellan biblioteket och filavsnittet. Du kan också exportera favoritlistan till M3U, CSV eller TXT för säkerhetskopiering och nå favoriter från den dedikerade fliken **Favoriter** i det nedre flikfältet.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur skapar jag en spellista i Evervideo?" closed="true" %}}
 - Öppna avsnittet Spellistor.<br>
 - Tryck på knappen '+' eller knappen '...' i det övre högra hörnet och välj 'Ny spellista'.<br>
-- Ange ett namn för spellistan och tryck på 'Spara'. Dialogrutan 'Lägg till mediafiler' visas.<br>
+- Ange ett namn för spellistan och tryck på 'Spara'. Dialogrutan 'Lägg till filer' visas.<br>
 - Välj de spår du vill lägga till i spellistan.<br><br>
 
 {{% /ls-details %}}
@@ -344,23 +344,23 @@ Evervideo tolkar spellistfilen, hittar varje refererad video i din lagring och s
 {{% /ls-details %}}
 
 {{% ls-details title="Hur spelar jag lokalt nedladdade videor på iPhone?" closed="true" %}}
-När du väl har installerat applikationen, öppna skärmen 'Filer' och scrolla ned till avsnittet 'Filer på den här iPhone'. Därifrån, välj 'Öppna filer...' om du behöver välja flera filer eller 'Öppna mapp...' om du vill välja en mediamapp. Appen skannar mappens innehåll och alla hittade mediafiler väljs. Navigera till din mediamapp, tryck på 'Öppna' för att bekräfta ditt val och filerna läggs till i spelarens kö. Dessa filer spelas direkt från den valda platsen utan att kopieras till applikationspaketet.<br><br>
+När du väl har installerat applikationen, öppna skärmen 'Filer' och scrolla ned till avsnittet 'Filer på den här iPhone'. Därifrån, välj 'Öppna filerna...' om du behöver välja flera filer eller 'Öppna mapparna...' om du vill välja en mediamapp. Appen skannar mappens innehåll och alla hittade mediafiler väljs. Navigera till din mediamapp, tryck på 'Öppna' för att bekräfta ditt val och filerna läggs till i spelarens kö. Dessa filer spelas direkt från den valda platsen utan att kopieras till applikationspaketet.<br><br>
 
 **Lägga till en mapp i favoriter för snabb åtkomst**<br>
 Förenkla processen genom att lägga till en mapp på din enhet i dina favoriter. På så sätt behöver du inte upprepa stegen varje gång du vill spela musik. Öppna skärmen 'Filer', scrolla till avsnittet 'Snabbåtkomst' och tryck på 'Favoriter' för att komma till skärmen 'Favoritfiler'. Tryck på knappen med fler åtgärder (tre punkter) i det övre högra hörnet och välj 'Lägg till mapp'. Navigera till din önskade mapp och tryck på 'Öppna' för att bekräfta. Din mapp läggs till i 'Favoritfiler' och ger snabb åtkomst till dina mediafiler.<br><br>
 
 **Importera lokala filer till biblioteket**<br>
-Om du föredrar att organisera dina lokala filer i ditt bibliotek, öppna skärmen 'Bibliotek', tryck på knappen med tre punkter i det övre högra hörnet och välj '+ Lägg till mediafiler'. Välj menyalternativet 'Filer på den här enheten' och tryck på 'Öppna filer...'. Välj filerna du vill lägga till och tryck på 'Öppna' för att bekräfta. Appen skannar de valda filerna och lägger till dem i ditt bibliotek, organiserade efter metadata.<br><br>
+Om du föredrar att organisera dina lokala filer i ditt bibliotek, öppna skärmen 'Bibliotek', tryck på knappen med tre punkter i det övre högra hörnet och välj '+ Lägg till multimediafiler'. Välj menyalternativet 'Filer på den här enheten' och tryck på 'Öppna filerna...'. Välj filerna du vill lägga till och tryck på 'Öppna' för att bekräfta. Appen skannar de valda filerna och lägger till dem i ditt bibliotek, organiserade efter metadata.<br><br>
 
 **Lägga till lokala filer i en spellista**<br>
-För att lägga till lokala filer i en spellista, öppna skärmen 'Spellistor' och tryck på mer-knappen i det övre högra hörnet. Välj '+ Ny spellista', ange ett namn för din nya spellista och på nästa skärm väljer du alternativet 'Filer på den här enheten' och trycker på 'Öppna filer...'. Välj mediafiler du vill lägga till och tryck på 'Öppna' för att bekräfta. Filerna läggs till i din spellista där du kan ändra spårordningen och utföra andra åtgärder med mer-knappen.<br><br>
+För att lägga till lokala filer i en spellista, öppna skärmen 'Spellistor' och tryck på mer-knappen i det övre högra hörnet. Välj '+ Ny spellista', ange ett namn för din nya spellista och på nästa skärm väljer du alternativet 'Filer på den här enheten' och trycker på 'Öppna filerna...'. Välj mediafiler du vill lägga till och tryck på 'Öppna' för att bekräfta. Filerna läggs till i din spellista där du kan ändra spårordningen och utföra andra åtgärder med mer-knappen.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur aktiverar jag offlineläge i Evervideo?" closed="true" %}}
-- Anslut till molnlagring:<br>
+- Anslut en molnlagring:<br>
  • Gå till fliken 'Filer'.<br>
- • Välj 'Anslut till molnlagring' och följ anvisningarna för att ansluta din önskade tjänst.<br><br>
+ • Välj 'Anslut en molnlagring' och följ anvisningarna för att ansluta din önskade tjänst.<br><br>
 
 - Navigera till mediafilersmapp:<br>
  • Öppna den anslutna molnlagringstjänsten och hitta din mediamapp.<br><br>
@@ -370,16 +370,16 @@ För att lägga till lokala filer i en spellista, öppna skärmen 'Spellistor' o
  • Välj 'Aktivera offline-läge'.<br><br>
 
 - Ladda ner innehåll:<br>
- • Den valda mappen och allt dess innehåll laddas ner till 'Filer' > 'Offline mappar'.<br><br>
+ • Den valda mappen och allt dess innehåll laddas ner till 'Filer' > 'Offline-mappar'.<br><br>
 
 - Automatiska uppdateringar:<br>
  • Appen skannar kontinuerligt efter ändringar. Nya filer som lagts till i onlinemappen laddas ner automatiskt.<br><br>
 
 - Konfigurera skanningsgräns:<br>
- • Gå till 'Inställningar' > 'Filhanterare' > 'Offline mappar' > 'Tidsintervall' för att ange skanningsfrekvens.<br><br>
+ • Gå till 'Inställningar' > 'Filhanterare' > 'Synkroniseringsintervall för offline-mappar' för att ange skanningsfrekvens.<br><br>
 
 - Manuell synkronisering:<br>
- • För att synka manuellt, gå till 'Inställningar' > 'Filhanterare' > 'Offline mappar' > 'Synkroniserade offline-mappar'.<br>
+ • För att synka manuellt, gå till 'Inställningar' > 'Filhanterare' > 'Offline-mappar' > 'Synkroniserade offline-mappar'.<br>
  • Tryck på 'Fler åtgärder' och välj 'Starta synkronisering'.<br><br>
 
 {{% /ls-details %}}
@@ -392,13 +392,13 @@ När du har lagt till den kan du ladda ner din video från molnet.<br><br>
 **Ladda ner video från molnet**<br>
 – Öppna ansluten molnlagring.<br>
 – Navigera till mappen du vill ladda ner.<br>
-– Tryck på knappen med fler åtgärder '...' i det övre högra hörnet och välj menyalternativet 'Välja'.<br>
+– Tryck på knappen med fler åtgärder '...' i det övre högra hörnet och välj menyalternativet 'Välj'.<br>
 – Välj filer du vill ladda ner och tryck på knappen 'Ladda ner'.<br><br>
 
 **Aktivera offlineläge för Artist/Spellista/Album**<br>
 – Öppna Artister/Album/Spellistor-skärmen<br>
 – Tryck i kryssrutan 'Offline-läge'<br>
-– Offline Artist/Album/Spellista visas i avsnittet 'Filer' -> 'Offline mappar'.<br><br>
+– Offline Artist/Album/Spellista visas i avsnittet 'Filer' -> 'Offline-mappar'.<br><br>
 
 Ett annat alternativ är att ladda ner videor från YouTube och importera dem till Evervideo, som beskrivs här:<br>
 [Hur man laddar ner musik från YouTube och lyssnar på offlinemusik på iPhone](/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/)<br><br>
@@ -408,13 +408,13 @@ Ett annat alternativ är att ladda ner videor från YouTube och importera dem ti
 {{% ls-details title="Kan jag använda Evervideo utan internetanslutning?" closed="true" %}}
 **Ja — när du väl har laddat ner videor eller aktiverat offlineläge för en mapp spelar Evervideo allt helt offline.**<br><br>
 
-Offlineinnehåll finns under **Filer → Filer i den här applikationen** och fortsätter att fungera i flygplansläge, på flyg och var som helst utan Wi-Fi eller mobildata. Moln-exklusiva videor (de du inte har laddat ner) är nedtonade tills du återfår en anslutning. För resor, aktivera **Offline-läge** för relevanta mappar eller ladda ner specifika videor innan du åker.
+Offlineinnehåll finns under **Filer → Filer i den här appen** och fortsätter att fungera i flygplansläge, på flyg och var som helst utan Wi-Fi eller mobildata. Moln-exklusiva videor (de du inte har laddat ner) är nedtonade tills du återfår en anslutning. För resor, aktivera **Offline-läge** för relevanta mappar eller ladda ner specifika videor innan du åker.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur aktiverar jag mörkt läge i Evervideo?" closed="true" %}}
 **Öppna Inställningar → Personalisering → Färgschema, välj sedan Mörkt, Ljust eller Standard (som följer ditt systems utseende).**<br><br>
 
-Du kan också välja alternativa appikoner i **Inställningar → Personalisering → Appikon** (Premium) och välja en suddig affisch som appbakgrund under **Bakgrundsstil**.
+Du kan också välja alternativa appikoner i **Inställningar → Personalisering → Appikon** (Premium).
 {{% /ls-details %}}
 
 {{% ls-details title="Hur ändrar jag språket för Evervideo-gränssnittet?" closed="true" %}}
@@ -432,7 +432,7 @@ Evervideo använder en fast 4-siffrig numerisk lösenkod. Lösenkoden förhindra
 {{% ls-details title="Hur aktiverar jag Evervideo-widgets på min iPhones hemskärm eller låsskärm?" closed="true" %}}
 **Aktivera widgetuppdateringar i Inställningar → Widgets, håll sedan länge ned på din hemskärm eller låsskärm, tryck på '+', sök 'Evervideo' och välj en widgetstorlek.**<br><br>
 
-Widgeten visar den aktuellt spelande videon med titel, affisch och grundläggande kontroller. Eftersom widgetuppdateringar använder en liten mängd energi är växeln **Aktivera widgets** avaktiverad som standard — slå på den bara om du aktivt använder widgets. Widgets fungerar på iPhones och iPads hemskärm och låsskärm, och på macOS i meddelandecentret.
+Widgeten visar den aktuellt spelande videon med titel, affisch och grundläggande kontroller. Eftersom widgetuppdateringar använder en liten mängd energi är växeln **Aktivera widgetar** avaktiverad som standard — slå på den bara om du aktivt använder widgets. Widgets fungerar på iPhones och iPads hemskärm och låsskärm, och på macOS i meddelandecentret.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur delar jag Evervideo Premium med min familj?" closed="true" %}}
@@ -454,9 +454,9 @@ Säkerhetskopian innehåller dina mediebiblioteksposter, spellistor, favoriter, 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur frigör jag lagringsutrymme som används av Evervideo?" closed="true" %}}
-**Öppna Inställningar → Filhanterare → Ta bort temporära filer och Inställningar → Mediebibliotek → Albumomslag → Ta bort alla för att rensa cacheminnen; använd fliken Filer för att ta bort nedladdade videor du inte längre behöver.**<br><br>
+**Öppna Inställningar → Filhanterare → Tillfälliga filer → Ta bort allt och Inställningar → Bibliotek → Albumomslag → Ta bort allt för att rensa cacheminnen; använd fliken Filer för att ta bort nedladdade videor du inte längre behöver.**<br><br>
 
-Du kan också ta bort enskilda offline-mappar i **Inställningar → Filhanterare → Synkroniserade offline-mappar → '...' → Inaktivera offline-läge**, vilket tar bort de lokala kopiorna. Videor som bara strömmas använder inget enhetsutrymme alls. Att rensa mappen **Spelarcache** under **Filer → Filer i den här applikationen** kan också frigöra flera gigabyte efter intensiv uppspelning av 4K-innehåll med hög bithastighet.
+Du kan också ta bort enskilda offline-mappar i **Inställningar → Filhanterare → Synkroniserade offline-mappar → '...' → Inaktivera offline-läge**, vilket tar bort de lokala kopiorna. Videor som bara strömmas använder inget enhetsutrymme alls. Att rensa mappen **Spelarcache** under **Filer → Filer i den här appen** kan också frigöra flera gigabyte efter intensiv uppspelning av 4K-innehåll med hög bithastighet.
 {{% /ls-details %}}
 
 {{% ls-details title="Varför buffrar eller hackar min molnvideo?" closed="true" %}}
@@ -464,9 +464,8 @@ Du kan också ta bort enskilda offline-mappar i **Inställningar → Filhanterar
 
 Några praktiska tips:<br>
 
-- **Öka bufferten** i **Inställningar → Spelare → Filladdning → Förladdningstid** för 4K- eller HEVC-innehåll med hög bithastighet.<br>
+- **Öka bufferten** i **Inställningar → Multimediaspelare → Allmänt → Läser in fil → Förladdningstid** för 4K- eller HEVC-innehåll med hög bithastighet.<br>
 - **Byt till Wi-Fi** om du är på mobilt nätverk, eller flytta dig närmre din router.<br>
-- **Aktivera maskinvaruavkodning** för H.264 och HEVC i **Inställningar → Spelare → Video** så att CPU:n inte är flaskhals.<br>
 - **Ladda ner filen för offline-uppspelning** om källan är långsammare än din tittarhastighet — stora 4K-filer kan lätt överstiga mobilbandbredden.<br>
 - **Omauktorisera ditt molnkonto** på fliken Filer om en anslutning har löpt ut.
 {{% /ls-details %}}

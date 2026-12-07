@@ -1,7 +1,7 @@
 ---
 title: "Ficheiros locais"
 date: 2020-01-01
-description: "Domine a secção de Ficheiros Locais no Evermusic. Aprenda a importar, editar, organizar e aceder a ficheiros offline usando unidades USB, iTunes / Finder File Sharing, Wi-Fi Drive e transferências da nuvem. Configure cada definição do gestor de ficheiros: tipo de rede, transferências paralelas, transferências em segundo plano, intervalos de sincronização de pastas offline, nomes de ficheiros completos, modo de edição de ficheiros online, comportamento de cópia ao abrir, cache de miniaturas e limpeza de ficheiros temporários."
+description: "Domine a secção de Ficheiros Locais no Evermusic. Aprenda a importar, editar, organizar e aceder a ficheiros offline através de unidades USB, iTunes / Finder File Sharing, Wi-Fi Drive e transferências da nuvem. Configure cada definição do gestor de ficheiros: tipo de rede, transferências paralelas, transferências em segundo plano, intervalos de sincronização de pastas offline, nomes de ficheiros completos, modo de edição de ficheiros online, comportamento de cópia ao abrir, cache de miniaturas e limpeza de ficheiros temporários."
 keywords: [
   "Evermusic", "ficheiros locais", "reprodução offline", "gestor de ficheiros",
   "pen USB", "Wi-Fi Drive", "iTunes File Sharing",
@@ -37,7 +37,7 @@ Importe facilmente ficheiros do seu dispositivo conforme descrito [aqui](/docs/h
 
 ## iTunes File Sharing
 
-Transfira ficheiros usando uma ligação por cabo conforme descrito [aqui](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder).
+Transfira ficheiros através de uma ligação por cabo conforme descrito [aqui](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="iTunes / Finder File Sharing" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-itunes-file-sharing.webp" >}}
@@ -86,9 +86,9 @@ A barra de ferramentas superior, localizada sob a barra de navegação, oferece 
 - **Pesquisar:** Realizar uma pesquisa na pasta atual.
 - **Continuar Reprodução:** Se estiver ativado nas definições da aplicação, esta funcionalidade restaura a fila do leitor de áudio e a última posição de media para a pasta atual, permitindo-lhe retomar onde parou na última reprodução.
 - **Reproduzir tudo:** Procurar na pasta atual e nas suas subpastas e adicionar ficheiros à fila do leitor com a ordem de classificação atual.
-- **Reproduzir Aleatoriamente:** Semelhante a "Reproduzir tudo", mas mistura os ficheiros antes de os adicionar à fila do leitor de áudio.
+- **Reproduzir tudo aleatoriamente:** Semelhante a "Reproduzir tudo", mas baralha os ficheiros antes de os adicionar à fila do leitor de áudio.
 
-Pode mostrar ou ocultar a barra de ferramentas superior usando um gesto de deslizar para baixo.
+Pode mostrar ou ocultar a barra de ferramentas superior com um gesto de deslizar para baixo.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barra de Ferramentas Superior para a Pasta Atual" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-top-toolbar.webp" >}}
@@ -98,13 +98,13 @@ Pode mostrar ou ocultar a barra de ferramentas superior usando um gesto de desli
 
 No ecrã "Ficheiros locais", encontrará várias pastas especiais.
 
-## Baixar
+## Transferências
 
 Todos os ficheiros transferidos do serviço de armazenamento na nuvem aparecerão aqui por predefinição. Pode personalizar este comportamento nas definições da aplicação.
 
 ## Leitor de áudio
 
-Esta é a pasta de cache do leitor de áudio. Por predefinição, o leitor de áudio transfere algumas músicas da fila para aplicar crossfade e otimizar a reprodução. Pode desativar o cache do leitor de áudio nas definições da aplicação ou simplesmente eliminar esta pasta em "Ficheiros locais".
+Esta é a pasta de cache do leitor de áudio. Por predefinição, o leitor de áudio transfere algumas músicas da fila para aplicar crossfade e otimizar a reprodução. Pode desativar a cache do leitor de áudio nas definições da aplicação ou simplesmente eliminar esta pasta em "Ficheiros locais".
 
 ## iCloud
 
@@ -112,8 +112,8 @@ Coloque ficheiros nesta pasta e serão sincronizados em todos os seus dispositiv
 
 ## Pastas offline
 
-Quando torna uma lista de reprodução, álbum, artista ou pasta online disponível para uso offline, todos esses ficheiros serão transferidos para esta pasta.  
-Se precisar de desativar o modo offline para itens específicos, pode usar o menu de mais ações ou eliminar a pasta correspondente localizada em "Pastas offline".
+Quando torna uma lista de reprodução, álbum, artista ou pasta online disponível para utilização offline, todos esses ficheiros serão transferidos para esta pasta.  
+Se precisar de desativar o modo offline para itens específicos, pode utilizar o menu de mais ações ou eliminar a pasta correspondente localizada em "Pastas offline".
 
 ## Duas Secções Distintas
 
@@ -125,7 +125,7 @@ Mostra ficheiros e pastas armazenados no diretório de Documentos da aplicação
 
 ## Ficheiros neste iPhone/iPad/Mac
 
-Mostra ficheiros localizados no seu dispositivo, mas em aplicações diferentes. Pode importá-los para esta aplicação usando o seletor de ficheiros do sistema. Para ativar o seletor, escolha "Abrir ficheiros..." para selecionar ficheiros ou "Abrir pastas..." para selecionar pastas. Instruções detalhadas sobre como importar música local armazenada no seu iPhone ou Mac estão disponíveis [aqui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Também pode ligar uma pasta localizada no seu dispositivo e ter acesso rápido ao conteúdo da pasta. Use o item de menu "Ligar uma pasta" e escolha uma pasta no seu dispositivo. Toque em "Concluído" e a aplicação criará uma ligação para essa pasta com acesso de leitura/escrita, podendo gerir ficheiros diretamente a partir desta aplicação. Para desligar uma pasta localizada no seu dispositivo, toque no botão "Mais ações" e escolha "Desconectar".
+Mostra ficheiros localizados no seu dispositivo, mas em aplicações diferentes. Pode importá-los para esta aplicação através do seletor de ficheiros do sistema. Para ativar o seletor, escolha "Abrir os ficheiros..." para selecionar ficheiros ou "Abrir as pastas..." para selecionar pastas. Instruções detalhadas sobre como importar música local armazenada no seu iPhone ou Mac estão disponíveis [aqui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Também pode ligar uma pasta localizada no seu dispositivo e ter acesso rápido ao conteúdo da pasta. Utilize o item de menu "Ligar uma pasta" e escolha uma pasta no seu dispositivo. Toque em "Concluído" e a aplicação criará uma ligação para essa pasta com acesso de leitura/escrita, podendo gerir ficheiros diretamente a partir desta aplicação. Para desligar uma pasta localizada no seu dispositivo, toque no botão "Mais ações" e escolha "Desligar".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ficheiros Neste iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -142,46 +142,46 @@ O menu de mais ações para a pasta atualmente aberta, localizado no canto super
 - **Selecionar:** Mudar para o modo de seleção de ficheiros e pastas.
 - **Nova Pasta:** Criar uma nova pasta dentro da pasta atual.
 - **Pesquisar:** Ativar a função de pesquisa para encontrar um ficheiro ou pasta específico.
-- **Ordenar:** Organizar ficheiros por nome, tamanho, data ou usando informações de metadados.
+- **Ordenar:** Organizar ficheiros por nome, tamanho, data ou com base nas informações de metadados.
 - **Lista/Grelha:** Alterar a apresentação do conteúdo de tabela para vista de grelha.
 - **Ajuda:** Aceder a instruções de ajuda.
 
 ## Modo de Seleção
 
-Se precisar de editar vários ficheiros, ative o modo de seleção tocando no botão de mais ações "..." na barra de navegação no canto superior direito e depois escolha o item de menu "Selecionar". Isto irá exibir caixas de verificação perto de cada ficheiro. Selecione os ficheiros desejados tocando nas suas caixas de verificação. Pode executar as seguintes ações nos ficheiros selecionados.
+Se precisar de editar vários ficheiros, ative o modo de seleção: toque no botão de mais ações "..." na barra de navegação no canto superior direito e depois escolha o item de menu "Selecionar". Isto irá apresentar caixas de verificação perto de cada ficheiro. Selecione os ficheiros desejados nas respetivas caixas de verificação. Pode executar as seguintes ações nos ficheiros selecionados.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ações do Modo de Seleção para Ficheiros Locais" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
 - **Reproduzir a seguir:** Adicionar ficheiros ou pastas selecionados ao topo da fila do leitor com a ordem de classificação atual.
-- **Reproduzir mais tarde:** Adicionar ficheiros ou pastas selecionados ao fundo da fila do leitor com a ordem de classificação atual.
-- **Adicionar à Biblioteca de Música:** Incluir ficheiros ou pastas selecionados na biblioteca de música.
-- **Adicionar a uma Lista de Reprodução:** Adicionar ficheiros ou pastas selecionados a uma lista de reprodução.
+- **Reproduzir depois:** Adicionar ficheiros ou pastas selecionados ao fundo da fila do leitor com a ordem de classificação atual.
+- **Adicionar à biblioteca:** Incluir ficheiros ou pastas selecionados na biblioteca de música.
+- **Adicionar à lista de reprodução:** Adicionar ficheiros ou pastas selecionados a uma lista de reprodução.
 - **Copiar:** Criar uma cópia do ficheiro ou pasta selecionado.
-- **Enviar:** Enviar o ficheiro ou pasta selecionado para armazenamento remoto.
+- **Carregar:** Carregar o ficheiro ou pasta selecionado para armazenamento remoto.
 - **Mover:** Realocar o ficheiro ou pasta selecionado para uma localização diferente no dispositivo.
 - **Renomear:** Alterar o nome do ficheiro ou pasta selecionado.
-- **Excluir:** Remover o ficheiro ou pasta selecionado do dispositivo. Note que esta ação é irreversível.
+- **Eliminar:** Remover o ficheiro ou pasta selecionado do dispositivo. Note que esta ação é irreversível.
 
 ## Menu de Opções
 
-Para cada ficheiro ou pasta na aplicação, estão disponíveis várias ações, acessíveis tocando no botão de mais "...". Se não vir todas as ações, deslize para baixo para as visualizar:
+Para cada ficheiro ou pasta na aplicação, estão disponíveis várias ações, acessíveis através do botão de mais "...". Se não vir todas as ações, deslize para baixo para as visualizar:
 
 - **Reproduzir tudo:** Substituir a fila do leitor com itens da pasta selecionada.
 - **Reproduzir a seguir:** Adicionar o ficheiro ou pasta ao topo da fila do leitor.
-- **Reproduzir mais tarde:** Adicionar o ficheiro ou pasta ao fundo da fila do leitor.
-- **Adicionar à Biblioteca de Música:** Incluir ficheiros ou pastas selecionados na biblioteca de música.
-- **Adicionar a uma Lista de Reprodução:** Adicionar o ficheiro ou pasta a uma lista de reprodução. Se criar uma lista de reprodução a partir de uma pasta, um nome de lista de reprodução será atribuído automaticamente.
+- **Reproduzir depois:** Adicionar o ficheiro ou pasta ao fundo da fila do leitor.
+- **Adicionar à biblioteca:** Incluir ficheiros ou pastas selecionados na biblioteca de música.
+- **Adicionar à lista de reprodução:** Adicionar o ficheiro ou pasta a uma lista de reprodução. Se criar uma lista de reprodução a partir de uma pasta, um nome de lista de reprodução será atribuído automaticamente.
 - **Adicionar aos Favoritos:** Marcar ficheiros ou pastas selecionados como favoritos.
-- **Editar Tags de Áudio:** Abrir o editor de tags integrado para alterar as tags de áudio do ficheiro selecionado.
+- **Editar etiquetas de áudio:** Abrir o editor de etiquetas integrado para alterar as etiquetas de áudio do ficheiro selecionado.
 - **Renomear:** Modificar o nome do ficheiro ou pasta selecionado.
 - **Mover:** Realocar o ficheiro ou pasta selecionado para uma localização diferente no dispositivo.
 - **Copiar:** Criar uma cópia do ficheiro ou pasta selecionado.
-- **Enviar:** Enviar o ficheiro ou pasta selecionado para armazenamento remoto.
+- **Carregar:** Carregar o ficheiro ou pasta selecionado para armazenamento remoto.
 - **Mostrar no Finder:** Para ficheiros importados do seu Mac, esta ação revela o diretório no Finder que contém o ficheiro.
 - **Abrir em:** Exportar o ficheiro para outra aplicação.
-- **Excluir:** Eliminar o ficheiro ou pasta do dispositivo. Note que esta ação é irreversível e não é possível restaurar ficheiros eliminados.
+- **Eliminar:** Eliminar o ficheiro ou pasta do dispositivo. Note que esta ação é irreversível e não é possível restaurar ficheiros eliminados.
 
 ## Pastas offline
 
@@ -191,7 +191,7 @@ Para cada ficheiro ou pasta na aplicação, estão disponíveis várias ações,
 
 O modo offline é uma funcionalidade útil que lhe permite aceder à sua música favorita mesmo quando não está ligado à internet. Quando ativa o modo offline para qualquer álbum, artista, lista de reprodução, género ou pasta remota, todos os ficheiros dessa coleção serão automaticamente transferidos para o seu dispositivo para reprodução offline. Pode aceder convenientemente a estes ficheiros na secção "Pastas Offline" da aplicação.
 
-O que é ainda mais conveniente é que quando adicionar novos ficheiros ao servidor remoto na pasta que marcou para uso offline, essas novas adições também serão automaticamente transferidas para o seu dispositivo. Garante que tem a música mais recente pronta para desfrutar offline.
+O que é ainda mais conveniente é que quando adicionar novos ficheiros ao servidor remoto na pasta que marcou para utilização offline, essas novas adições também serão automaticamente transferidas para o seu dispositivo. Garante que tem a música mais recente pronta para desfrutar offline.
 
 Se precisar de sincronizar manualmente uma pasta offline do seu serviço na nuvem, veja como pode fazê-lo: basta tocar nos três pontos localizados no canto superior direito da aplicação e selecionar a opção "Sincronizar". Isto permite-lhe atualizar a sua coleção offline com as faixas mais recentes do serviço na nuvem quando quiser.
 
@@ -201,7 +201,7 @@ Instruções detalhadas sobre como Reproduzir Música Offline no Evermusic e Fla
 
 ## Definições do Gestor de Ficheiros
 
-Quase todos os comportamentos do ecrã de Ficheiros Locais — desde a largura de banda de rede até onde ficam as transferências e como as miniaturas são colocadas em cache — são configuráveis em **Configurações → Gestor de ficheiros**. Abra-o sempre que quiser ajustar a velocidade de transferência, poupar espaço de armazenamento ou restringir a aplicação apenas a Wi-Fi.
+Quase todos os comportamentos do ecrã de Ficheiros Locais — desde a largura de banda de rede até onde ficam as transferências e como as miniaturas são colocadas em cache — são configuráveis em **Definições → Gestor de ficheiros**. Abra-o sempre que quiser ajustar a velocidade de transferência, poupar espaço de armazenamento ou restringir a aplicação apenas a Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ecrã de Definições do Gestor de Ficheiros" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,16 +209,16 @@ Quase todos os comportamentos do ecrã de Ficheiros Locais — desde a largura d
 
 O ecrã expõe todas as opções agrupadas em secções claramente identificadas:
 
-### Transferências de ficheiros (tipo de rede)
+### Tipo de rede para transferências de ficheiros
 
-Escolha como as transferências podem usar a rede:
+Escolha como as transferências podem utilizar a rede:
 
-- **Wi-Fi:** As transferências só funcionam quando está ligado a uma rede Wi-Fi. Use isto se estiver num plano celular limitado ou quiser um uso previsível de dados móveis.
-- **Wi-Fi e Dados Celulares:** As transferências funcionam por Wi-Fi quando disponível e recorrem à sua ligação celular caso contrário. Pode usar o seu plano de dados móveis.
+- **Wi-Fi:** As transferências só funcionam quando está ligado a uma rede Wi-Fi. Utilize esta opção se tiver um tarifário de dados móveis limitado ou quiser uma utilização previsível dos dados móveis.
+- **Wi-Fi e Dados Móveis:** As transferências funcionam por Wi-Fi quando disponível e, caso contrário, recorrem à sua ligação de dados móveis. Pode consumir o seu plano de dados móveis.
 
 ### Limite de transferência de ficheiros paralela
 
-Define o número máximo de ficheiros que podem ser transferidos simultaneamente. O valor predefinido é equilibrado; aumente-o para acelerar transferências de pastas grandes, diminua-o em redes fracas ou dispositivos mais antigos para manter as transferências estáveis. Um valor mais alto usa mais largura de banda, CPU e bateria.
+Define o número máximo de ficheiros que podem ser transferidos simultaneamente. O valor predefinido é equilibrado; aumente-o para acelerar transferências de pastas grandes, diminua-o em redes fracas ou dispositivos mais antigos para manter as transferências estáveis. Um valor mais alto utiliza mais largura de banda, CPU e bateria.
 
 ### Tarefas de transferência de ficheiros
 
@@ -232,54 +232,54 @@ Quando ativado, as transferências continuam mesmo depois de colocar o Evermusic
 
 Defina o seu destino predefinido para transferências da nuvem:
 
-- **Baixar:** *(predefinição)* Todas as transferências ficam na pasta **Ficheiros Locais → Baixar**.
+- **Transferências:** *(predefinição)* Todas as transferências ficam na pasta **Ficheiros Locais → Transferências**.
 - **Perguntar sempre:** O Evermusic pede-lhe para escolher a pasta de destino para cada transferência. Útil se organizar a sua biblioteca por pastas de artistas ou géneros no dispositivo.
 - **Pasta personalizada:** Escolha uma pasta específica uma vez e todas as transferências ficam lá até alterar a definição.
 
 ### Pastas offline sincronizadas
 
-Mostra todas as pastas que marcou como "Disponível offline" e permite geri-las. Toque numa pasta para acionar manualmente uma sincronização, mostrar a sua localização ou **Desativar o modo offline** para parar de monitorizá-la e remover a cópia local. Leia mais sobre modos offline [aqui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Mostra todas as pastas que marcou com "Ativar modo offline" e permite geri-las. Toque numa pasta para acionar manualmente uma sincronização, mostrar a sua localização ou **Desativar modo offline** para parar de monitorizá-la e remover a cópia local. Leia mais sobre modos offline [aqui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalo de tempo (sincronização offline)
+### Intervalo de sincronização de pastas offline
 
 Seleciona com que frequência a aplicação verifica as pastas offline para alterações:
 
 - **Imediatamente:** As pastas offline são sincronizadas sempre que abre a aplicação.
-- **15 / 30 / 60 minutos:** Verificações periódicas enquanto a aplicação está ativa.
-- **Manual:** Sincronizar apenas quando tocar na ação **Sincronizar** numa pasta.
+- **15 minutos a 1 ano:** Verificações periódicas enquanto a aplicação está ativa.
 
-### Mostrar nomes de ficheiros completos
+Para sincronizar uma pasta em qualquer outro momento, toque na ação **Sincronizar** na mesma.
 
-Quando ativado, o gestor de ficheiros exibe nomes de ficheiros completos incluindo extensões (ex. `Título da Música - Artista.flac`). Desative para ocultar extensões e mostrar nomes mais curtos e limpos. Útil ao trabalhar com formatos de áudio mistos ou ficheiros não áudio.
+### Mostrar todas as extensões de nome de ficheiro
+
+Quando ativado, o gestor de ficheiros apresenta nomes de ficheiros completos incluindo extensões (ex. `Título da Música - Artista.flac`). Desative para ocultar extensões e mostrar nomes mais curtos e limpos. Útil ao trabalhar com formatos de áudio mistos ou ficheiros não áudio.
 
 ### Editar ficheiros online
 
-Alterna toda a aplicação entre modo de leitura-escrita e modo só de leitura para contas na nuvem ligadas. Quando o **modo só de leitura** está ativado, todas as ações destrutivas (renomear, mover, eliminar, carregar, editar tags de áudio) estão ocultas da interface do utilizador para ficheiros online — uma ótima rede de segurança se estiver preocupado com perda acidental de dados numa biblioteca familiar partilhada ou unidade cloud de trabalho. Os ficheiros locais permanecem totalmente editáveis independentemente desta definição.
+Alterna toda a aplicação entre modo de leitura-escrita e modo só de leitura para contas na nuvem ligadas. Quando o **modo só de leitura** está ativado, todas as ações destrutivas (renomear, mover, eliminar, carregar, editar etiquetas de áudio) estão ocultas da interface do utilizador para ficheiros online — uma ótima rede de segurança se estiver preocupado com perda acidental de dados numa biblioteca familiar partilhada ou numa unidade na nuvem de trabalho. Os ficheiros locais permanecem totalmente editáveis independentemente desta definição.
 
-### Copiar ficheiros ao abrir
+### Ao abrir ficheiros externos nesta aplicação
 
 Controla o que acontece quando abre ficheiros de áudio de outra aplicação (ex. via aplicação Ficheiros, anexos de correio, AirDrop ou extensões de Partilha):
 
-- **Perguntar sempre:** O Evermusic pergunta sempre se deve copiar o ficheiro para a pasta de Documentos da aplicação ou abri-lo no local.
-- **Sempre copiar:** Os ficheiros são importados para a secção Ficheiros Locais → Baixar, tornando-se cópias locais permanentes.
-- **Abrir no local:** Os ficheiros ficam na localização original e o Evermusic acede-lhes por referência. A ligação desaparece se a fonte for removida.
+- **Copiar sempre os ficheiros ao abrir:** Os ficheiros são importados para a secção Ficheiros Locais → Transferências, tornando-se cópias locais permanentes.
+- **Não copiar ficheiros ao abrir:** Os ficheiros ficam na localização original e o Evermusic acede-lhes por referência. A ligação desaparece se a fonte for removida.
 
 ### Miniaturas de ficheiros
 
 Gere miniaturas em cache (capas de álbum, formas de onda de áudio, pré-visualizações de imagem) mostradas junto aos ficheiros:
 
-- **Carregar miniaturas para ficheiros online:** Alterne se as miniaturas são obtidas para ficheiros na nuvem. Desative para reduzir o uso de dados em ligações lentas.
-- **Tipo de rede (miniaturas):** Restringir o carregamento de miniaturas a Wi-Fi ou permitir dados celulares.
+- **Carregar miniaturas para ficheiros online:** Alterne se as miniaturas são obtidas para ficheiros na nuvem. Desative para reduzir a utilização de dados em ligações lentas.
+- **Tipo de rede para miniaturas de ficheiros:** Restringir o carregamento de miniaturas a Wi-Fi ou permitir dados móveis.
 - **Mostrar na pasta:** Revelar a pasta de cache de miniaturas para que possa inspecionar o que está armazenado.
 - **Eliminar tudo:** Limpar todas as miniaturas em cache para recuperar espaço de armazenamento. A aplicação irá regenerar miniaturas quando voltar a abrir pastas.
 
-### Eliminar ficheiros temporários
+### Ficheiros temporários
 
-Esvazia a pasta de cache da aplicação (buffers de áudio, transferências incompletas, pré-visualizações de imagens, capas descodificadas). O botão mostra o tamanho atual do cache para que saiba quanto irá recuperar. Seguro para executar a qualquer momento — o Evermusic regenera o que precisa na próxima reprodução.
+Esvazia a pasta de cache da aplicação (buffers de áudio, transferências incompletas, pré-visualizações de imagens, capas descodificadas). O botão mostra o tamanho atual da cache para que saiba quanto irá recuperar. Seguro para executar a qualquer momento — o Evermusic regenera o que precisa na próxima reprodução.
 
 ## Personalização
 
-Abrindo as **Configurações** da aplicação e indo a **Personalização**, pode configurar o estilo do ecrã de Ficheiros Locais.  
+Ao abrir as **Definições** da aplicação e aceder a **Personalização**, pode configurar o estilo do ecrã de Ficheiros Locais.  
 As opções disponíveis são:
 
 - **Menu simples:** Mostra pastas localizadas no diretório de Documentos da aplicação.

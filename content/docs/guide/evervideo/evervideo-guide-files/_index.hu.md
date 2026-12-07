@@ -28,7 +28,7 @@ A Fájlok lap világos részekre oszlik, amelyek ebben a sorrendben jelennek meg
 - **Fájlok ebben az alkalmazásban** — ami az Evervideo sandboxolt Dokumentumok mappájában él.
 - **Fájlok ezen az iPhone-on / iPaden / Macon** — az eszközén máshol lévő videók, amelyek a rendszer fájlválasztón keresztül érhetők el.
 - **Felhőtárhely** — minden csatlakoztatott felhőfiók, NAS és médiaserver.
-- **Elérhető eszközök** — Bonjour / mDNS által automatikusan felderített szerverek és meghajtók a helyi hálózaton.
+- **Helyi hálózat** — az **Elérhető eszközök** a Bonjour / mDNS által automatikusan felderített szerverek és meghajtók a helyi hálózaton.
 
 A Fájlok képernyő jobb felső sarkában található egy Átvitelek gomb (egy forgó nyilakból álló ikon). Érintse meg az Átviteli sor megnyitásához, ahol figyelemmel kísérhet minden letöltést és feltöltést az összes forrásból.
 
@@ -46,7 +46,7 @@ A Fájlok lap Felhőtárhely szakasza az a hely, ahol minden csatlakoztatott fi�
 
 - Nyissa meg a **Fájlok** lapot.
 - Görgessen a **Felhőtárhely** szakaszhoz.
-- Érintse meg a **Csatlakozás felhőtárhelyhez** lehetőséget a menüből.
+- Érintse meg a **Felhőtárhely csatlakoztatása** lehetőséget a menüből.
 - Válasszon egy felhőtároló-szolgáltatást a listából.
 - Adja meg hitelesítési adatait a felhőszolgáltató által megadott hivatalos jogosultságkezelési oldalon, majd érintse meg a **Kész** lehetőséget.
 
@@ -58,7 +58,7 @@ Ha bármilyen problémába ütközik, ellenőrizze internetkapcsolatát és beje
 
 ## Támogatott felhőtároló-szolgáltatások, médiaszerverek és protokollok
 
-Az Evervideo rendkívül széles forráskészletet támogat videóihoz. Minden alábbi egységes Csatlakozás felhőtárhelyhez folyamatból működik.
+Az Evervideo rendkívül széles forráskészletet támogat videóihoz. Minden alábbi egységes Felhőtárhely csatlakoztatása folyamatból működik.
 
 **Személyes felhőtárhely:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Az Evervideo rendkívül széles forráskészletet támogat videóihoz. Minden a
 
 **S3-kompatibilis objektumtároló:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces és bármely más S3-API végpont.
 
-**Eszközön lévő könyvtárak:** a Fotók könyvtár (összes videó, képernyőfelvételek, fotoalbumok) és a Music alkalmazás könyvtára (Albumok, Műfajok, Lejátszási listák) — mindkettő a Médiakönyvtárban jelenik meg, így nem kell semmit másolnia.
+**Eszközön lévő könyvtárak:** a Fotók könyvtár (összes videó, képernyőfelvételek, fotoalbumok) és az iTunes könyvtár (Albumok, Műfajok, Lejátszási listák) — mindkettő a Könyvtárban jelenik meg, így nem kell semmit másolnia.
 
-**Helyi hálózat felfedezése:** az Elérhető eszközök szakasz automatikusan felsorolja az összes Bonjour / mDNS szolgáltatást a Wi-Fi hálózaton — Plex, Jellyfin, Emby szerverek, Synology, QNAP, AirPort útválasztók csatolt meghajtókkal, Apple Time Capsule — így IP-cím beírása nélkül csatlakozhat.
+**Helyi hálózat felfedezése:** a Helyi hálózat szakasz Elérhető eszközök eleme automatikusan felsorolja az összes Bonjour / mDNS szolgáltatást a Wi-Fi hálózaton — Plex, Jellyfin, Emby szerverek, Synology, QNAP, AirPort útválasztók csatolt meghajtókkal, Apple Time Capsule — így IP-cím beírása nélkül csatlakozhat.
 
 Minden kapcsolat a szolgáltatás hivatalos SDK-ját vagy nyílt protokollját használja, ahol elérhető OAuth-alapú engedélyezéssel. Több fiókot csatlakoztathat ugyanahhoz a szolgáltatáshoz (például két Google Drive fiókot, vagy egyszerre Plex és Jellyfin szerverekat) és böngészheti őket egymás mellett a Felhőtárhely szakaszban.
 
@@ -106,9 +106,9 @@ Csatlakoztathatja számítógépét, személyes NAS-ját vagy más hálózati es
 
 ### Csatlakozás számítógéphez SMB-n keresztül
 
-- Érintse meg a **Csatlakozás felhőtárhelyhez → SMB** lehetőséget.
+- Érintse meg a **Felhőtárhely csatlakoztatása → SMB** lehetőséget.
 - Adja meg a számítógép IP-címét és a megosztott mappa nevét `smb://computer-ip-address/shared-folder-name` formátumban.
-- Válassza ki a protokollverziót: **Auto**, **SMB1** vagy **SMB2**.
+- Válassza ki a protokollverziót: **Automatikus**, **SMB1** vagy **SMB2**.
 - Adja meg bejelentkezési nevét és jelszavát (ha szükséges).
 - Érintse meg a **Kész** lehetőséget.
 
@@ -126,23 +126,23 @@ Osszon meg egy médiakönyvtárat a Windows PC-jén vagy NAS-án DLNA / UPnP pro
 
 ### Csatlakozás FTP, FTPS vagy SFTP protokollon
 
-Az Evervideo támogatja a klasszikus fájlátviteli protokollokat is. FTP vagy FTPS szerverre való csatlakozáshoz érintse meg a Csatlakozás felhőtárhelyhez → FTP lehetőséget, adja meg az állomás URL-jét `ftp://server-name` formátumban (vagy `ftps://server-name` titkosított kapcsolathoz), adja meg bejelentkezési nevét és jelszavát, majd érintse meg a Kész lehetőséget. Az SFTP (SSH fájlátviteli protokoll) esetén válassza az SFTP lehetőséget, és adjon meg jelszót vagy SSH kulcspárt.
+Az Evervideo támogatja a klasszikus fájlátviteli protokollokat is. FTP vagy FTPS szerverre való csatlakozáshoz érintse meg a Felhőtárhely csatlakoztatása → FTP lehetőséget, adja meg az állomás URL-jét `ftp://server-name` formátumban (vagy `ftps://server-name` titkosított kapcsolathoz), adja meg bejelentkezési nevét és jelszavát, majd érintse meg a Kész lehetőséget. Az SFTP (SSH fájlátviteli protokoll) esetén válassza az SFTP lehetőséget, és adjon meg jelszót vagy SSH kulcspárt.
 
 ### Csatlakozás NFS-megosztáshoz
 
-Az Evervideo NFS (hálózati fájlrendszer) támogatást is tartalmaz — hasznos Linux gazdagépekhez, BSD szerverekhez és NAS-eszközökhöz, amelyek inkább NFS-en keresztül teszik elérhetővé a videokönyvtárakat, mint SMB-n. Válassza az NFS-t a Csatlakozás felhőtárhelyhez menüben, adja meg a szerver címét és az exportált útvonalat, majd érintse meg a Kész lehetőséget.
+Az Evervideo NFS (hálózati fájlrendszer) támogatást is tartalmaz — hasznos Linux gazdagépekhez, BSD szerverekhez és NAS-eszközökhöz, amelyek inkább NFS-en keresztül teszik elérhetővé a videokönyvtárakat, mint SMB-n. Válassza az NFS-t a Felhőtárhely csatlakoztatása menüben, adja meg a szerver címét és az exportált útvonalat, majd érintse meg a Kész lehetőséget.
 
 ## Plex médiaserver csatlakoztatása
 
-Az Evervideo közvetlenül csatlakozhat egy Plex médiaserverhez, és böngészheti a Filmek, Tévésorozatok és Otthoni videók könyvtárait. Érintse meg a Csatlakozás felhőtárhelyhez → Plex lehetőséget, jelentkezzen be Plex-fiókjával, válasszon ki egy szervert, és a könyvtár megjelenik a felhőszolgáltatások mellett. Az ugyanazon helyi hálózaton lévő Plex-szerverek az Elérhető eszközök szakaszban is automatikusan felderíthetők.
+Az Evervideo közvetlenül csatlakozhat egy Plex médiaserverhez, és böngészheti a Filmek, Tévésorozatok és Otthoni videók könyvtárait. Érintse meg a Felhőtárhely csatlakoztatása → Plex lehetőséget, jelentkezzen be Plex-fiókjával, válasszon ki egy szervert, és a könyvtár megjelenik a felhőszolgáltatások mellett. Az ugyanazon helyi hálózaton lévő Plex-szerverek az Elérhető eszközök szakaszban is automatikusan felderíthetők.
 
 ## Jellyfin vagy Emby szerver csatlakoztatása
 
-Mind a Jellyfin (nyílt forráskódú) mind az Emby (kereskedelmi) médiaszerverek natívan működnek az Evervideóban. Érintse meg a Csatlakozás felhőtárhelyhez → Jellyfin vagy Emby lehetőséget, adja meg a szerver URL-jét (általában valami hasonló `http://server-ip:8096`) és hitelesítési adatait, és könyvtára készen áll a streamelésre.
+Mind a Jellyfin (nyílt forráskódú) mind az Emby (kereskedelmi) médiaszerverek natívan működnek az Evervideóban. Érintse meg a Felhőtárhely csatlakoztatása → Jellyfin vagy Emby lehetőséget, adja meg a szerver URL-jét (általában valami hasonló `http://server-ip:8096`) és hitelesítési adatait, és könyvtára készen áll a streamelésre.
 
 ## Subsonic vagy Navidrome szerver csatlakoztatása
 
-Az Evervideo a Subsonic API-t használja, ami azt jelenti, hogy működik a Subsonic-szal, a Navidrome-mal és minden más Subsonic-kompatibilis szerverrel — beleértve az Airsonicot, Funkwhale-t, Gonicot, Logitech Media Servert (LMS) és az Ampache-t. Érintse meg a Csatlakozás felhőtárhelyhez → Subsonic lehetőséget, adja meg a szerver URL-jét és hitelesítési adatait, és a könyvtár megjelenik a Felhőtárhely szakaszban.
+Az Evervideo a Subsonic API-t használja, ami azt jelenti, hogy működik a Subsonic-szal, a Navidrome-mal és minden más Subsonic-kompatibilis szerverrel — beleértve az Airsonicot, Funkwhale-t, Gonicot, Logitech Media Servert (LMS) és az Ampache-t. Érintse meg a Felhőtárhely csatlakoztatása → Subsonic lehetőséget, adja meg a szerver URL-jét és hitelesítési adatait, és a könyvtár megjelenik a Felhőtárhely szakaszban.
 
 ## RTSP stream csatlakoztatása (IP kamerák, élő TV, IPTV)
 
@@ -150,13 +150,13 @@ Az Evervideo natív RTSP-támogatással rendelkezik, így bármely RTSP forrásr
 
 ## Csatlakozás S3-kompatibilis objektumtárolóhoz
 
-Önhosztoló és profi felhasználóknak, akik felhőobjektum-tárolást használnak, az Evervideo S3-kompatibilis összekötőt tartalmaz. Érintse meg a Csatlakozás felhőtárhelyhez → S3 tároló lehetőséget, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és bucket nevet. Ez működik az AWS S3-mal, Backblaze B2-vel, Wasabi-val, Cloudflare R2-vel, MinIO-val, DigitalOcean Spaces-szel és bármely más S3-API végponttal.
+Önhosztoló és profi felhasználóknak, akik felhőobjektum-tárolást használnak, az Evervideo S3-kompatibilis összekötőt tartalmaz. Érintse meg a Felhőtárhely csatlakoztatása → S3 tároló lehetőséget, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és bucket nevet. Ez működik az AWS S3-mal, Backblaze B2-vel, Wasabi-val, Cloudflare R2-vel, MinIO-val, DigitalOcean Spaces-szel és bármely más S3-API végponttal.
 
 ## Elérhető eszközök
 
 Ez a szakasz megjeleníti a helyi hálózaton lévő összes eszközt, amelyhez Bonjour / mDNS felfedezés révén csatlakozhat az Evervideóból — Plex, Jellyfin, Emby szerverek, Synology, QNAP, AirPort útválasztók csatolt meghajtókkal, Apple Time Capsule stb. A kapcsolat létrehozásához:
 
-- Görgessen az Elérhető eszközök szakaszhoz a Fájlok lapban.
+- Görgessen a Fájlok lapon a Helyi hálózat szakaszhoz, és koppintson az Elérhető eszközök lehetőségre.
 - Érintse meg azt az eszközt, amelyhez csatlakozni kíván.
 - Ha szükséges, adja meg bejelentkezési adatait a kapcsolat befejezéséhez.
 
@@ -174,7 +174,7 @@ A Wi-Fi Drive lehetővé teszi fájlok vezeték nélküli átvitelét számító
 
 ### Wi-Fi Drive engedélyezése
 
-- A Fájlok lapon görgessen a Felhőtárhely → Csatlakozás Wi-Fi-n keresztül lehetőséghez a Wi-Fi Drive főképernyő megnyitásához.
+- A Fájlok lapon görgessen a Számítógép → Csatlakozás Wi-Fi-n keresztül lehetőséghez a Wi-Fi Drive főképernyő megnyitásához.
 - (Opcionális) Állítson be felhasználónevet és jelszót a beágyazott webszerver számára.
 - Érintse meg a Wi-Fi Drive indítása lehetőséget.
 
@@ -194,7 +194,7 @@ Az iTunes fájlmegosztás (macOS Catalina és újabb rendszereken Finder fájlme
 
 ## USB flash meghajtó vagy SD kártya csatlakoztatása
 
-Csatlakoztasson USB-meghajtót vagy SD-kártyát iPhone-jához, iPadjéhez vagy Macjéhez Lightning-USB / USB-C adapterrel vagy kártyaolvasóval. Nyissa meg a Fájlok → Fájlok ezen az iPhone-on → Mappa megnyitása lehetőséget, navigáljon a meghajtóhoz, és válasszon ki egy videófájlt vagy mappát. Az Evervideo közvetlenül a meghajtóról játssza le a fájlokat, anélkül, hogy azokat a belső tárolóba másolná — praktikus nagy 4K könyvtárakhoz.
+Csatlakoztasson USB-meghajtót vagy SD-kártyát iPhone-jához, iPadjéhez vagy Macjéhez Lightning-USB / USB-C adapterrel vagy kártyaolvasóval. Nyissa meg a Fájlok → Fájlok ezen az iPhone-on → Mappák megnyitása… lehetőséget, navigáljon a meghajtóhoz, és válasszon ki egy videófájlt vagy mappát. Az Evervideo közvetlenül a meghajtóról játssza le a fájlokat, anélkül, hogy azokat a belső tárolóba másolná — praktikus nagy 4K könyvtárakhoz.
 
 ## Mappaböngészés csatlakoztatott tárolókban
 
@@ -233,7 +233,7 @@ A Dokumentumok mappa a Fájlok ebben az alkalmazásban összes tartalmának gyö
 Ez a szakasz az eszközön, de különböző alkalmazásokban lévő videókat mutatja. Importálhatja őket az Evervideóba a rendszer fájlválasztóval:
 
 - Érintse meg a Fájlok megnyitása… lehetőséget adott fájlok kiválasztásához.
-- Érintse meg a Mappa megnyitása… lehetőséget egy teljes mappa kiválasztásához.
+- Érintse meg a Mappák megnyitása… lehetőséget egy teljes mappa kiválasztásához.
 
 Használhatja a Mappa csatlakoztatása lehetőséget is, hogy olvasási / írási hozzáféréssel rendelkező hivatkozást hozzon létre az eszközön lévő mappához — tökéletes iCloud Drive-on vagy csatlakoztatott USB-meghajtón lévő mappával való munkához, anélkül, hogy bármit másolna.
 
@@ -273,7 +273,7 @@ Amikor megnyit egy mappát, érintse meg a **„..."** gombot a jobb felső saro
 
 ## Kiválasztási mód
 
-Érintse meg a **„..."** gombot a jobb felső sarokban, és válassza a **Kiválasztás** lehetőséget a kiválasztási módba való belépéshez. Jelölőnégyzetek jelennek meg minden fájl és mappa mellett. Érintse meg egy vagy több elem kiválasztásához, majd végezzen kötegelt műveleteket: Következőnek lejátszás, Később lejátszás, Hozzáadás médiakönyvtárhoz, Hozzáadás lejátszási listához, Másolás, Feltöltés, Mozgatás, Átnevezés vagy Törlés.
+Érintse meg a **„..."** gombot a jobb felső sarokban, és válassza a **Kiválasztás** lehetőséget a kiválasztási módba való belépéshez. Jelölőnégyzetek jelennek meg minden fájl és mappa mellett. Érintse meg egy vagy több elem kiválasztásához, majd végezzen kötegelt műveleteket: Következő lejátszása, Lejátszás később, Hozzáadás a könyvtárhoz, Hozzáadás a lejátszási listához, Másolás, Feltöltés, Mozgatás, Átnevezés vagy Törlés.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo kiválasztási mód a fájlkezelőben" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -285,17 +285,16 @@ Ha a csatlakoztatott felhőtárhelyet csak olvashatóként kívánja kezelni (a 
 
 Érintse meg a **„..."** ikont egy fájlcím közelében a műveletek menü megjelenítéséhez:
 
-- **Következőnek lejátszás** — a fájl beillesztése a lejátszási sor tetejére.
-- **Később lejátszás** — a fájl hozzáfűzése a lejátszási sor aljára.
-- **Hozzáadás médiakönyvtárhoz** — a fájl beépítése a médiakönyvtárba, Album és Műfaj szerint rendezve.
-- **Hozzáadás lejátszási listához** — a fájl hozzáadása egy meglévő lejátszási listához vagy új létrehozása.
-- **Címkék szerkesztése** — a beépített címkeszerkesztő megnyitása a metaadatok módosításához. Online fájlok esetén a fájl ideiglenesen letöltődik, szerkesztve, majd megerősítés után újra feltöltve.
-- **Hozzáadás kedvencekhez** — a fájl hozzáadása a kedvencek listájához a gyors hozzáférés érdekében.
+- **Következő lejátszása** — a fájl beillesztése a lejátszási sor tetejére.
+- **Lejátszás később** — a fájl hozzáfűzése a lejátszási sor aljára.
+- **Hozzáadás a könyvtárhoz** — a fájl beépítése a médiakönyvtárba, Album és Műfaj szerint rendezve.
+- **Hozzáadás a lejátszási listához** — a fájl hozzáadása egy meglévő lejátszási listához vagy új létrehozása.
+- **Hozzáadás a kedvencekhez** — a fájl hozzáadása a kedvencek listájához a gyors hozzáférés érdekében.
 - **Letöltés** — a fájl vagy mappa letöltése az eszközre offline használathoz.
 - **Átnevezés** — a fájl átnevezése közvetlenül a remote tárolón.
 - **Mozgatás** — a fájl áthelyezése egy másik mappába a felhőtárhelyen belül.
-- **Hozzáadás archívumhoz** — a fájl becsomagolása egyetlen ZIP fájlba (Premium funkció).
-- **Megnyitás…-ban** — a fájl exportálása egy másik kompatibilis alkalmazásba a rendszer megosztási lapon keresztül.
+- **Hozzáadás az archívumhoz** — a fájl becsomagolása egyetlen ZIP fájlba (Premium funkció).
+- **Megnyitás itt:** — a fájl exportálása egy másik kompatibilis alkalmazásba a rendszer megosztási lapon keresztül.
 - **Törlés** — a fájl végleges eltávolítása. **Ez a művelet nem vonható vissza.**
 
 ## Mappa műveletek
@@ -303,14 +302,14 @@ Ha a csatlakoztatott felhőtárhelyet csak olvashatóként kívánja kezelni (a 
 A felhőtárhelyén lévő minden mappához számos művelet érhető el a mappa neve melletti **„..."** ikon megérintésével.
 
 - **Összes lejátszása** — az aktuális lejátszási sor cseréje a mappában lévő összes videóra.
-- **Következőnek lejátszás / Később lejátszás** — a teljes mappa hozzáadása a sorhoz.
-- **Hozzáadás médiakönyvtárhoz** — a mappa tartalmának beépítése a médiakönyvtárba.
-- **Hozzáadás lejátszási listához** — a teljes mappa hozzáadása egy lejátszási listához.
-- **Hozzáadás kedvencekhez** — a mappa hozzáadása a kedvencekhez.
+- **Következő lejátszása / Lejátszás később** — a teljes mappa hozzáadása a sorhoz.
+- **Hozzáadás a könyvtárhoz** — a mappa tartalmának beépítése a médiakönyvtárba.
+- **Hozzáadás a lejátszási listához** — a teljes mappa hozzáadása egy lejátszási listához.
+- **Hozzáadás a kedvencekhez** — a mappa hozzáadása a kedvencekhez.
 - **Offline mód engedélyezése** — az egyszerű letöltésen túl ez folyamatosan figyeli a mappát az új fájlok szempontjából, és automatikusan letölti azokat, amint megjelennek online.
 - **Letöltés** — a mappa összes tartalmának letöltése az eszközre offline hozzáféréshez.
 - **Átnevezés / Mozgatás** — a mappa átnevezése vagy áthelyezése a remote tárolón.
-- **Hozzáadás archívumhoz** — a mappa tartalmának ZIP fájlba csomagolása (Premium funkció).
+- **Hozzáadás az archívumhoz** — a mappa tartalmának ZIP fájlba csomagolása (Premium funkció).
 - **Törlés** — a mappa és tartalmának végleges eltávolítása. **Ez a művelet nem vonható vissza.**
 
 ## Átviteli sor
@@ -321,7 +320,7 @@ A Fájlok lap jobb felső sarkában található egy **Átvitelek** gomb (egy for
   {{< ls-card title="" subtitle="Evervideo fájlátviteli sor" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Szüneteltetheti, folytathatja, megismételheti a sikertelen átviteleket, átrendezheti az elemeket adott letöltések prioritásának meghatározásához, vagy egyenként törölheti azokat. Beállíthatja az átviteli sor sebességét (maximális párhuzamos feladatok), a hálózati típust (csak Wi-Fi vagy Wi-Fi + Mobiladat) és a háttérben történő átviteleket a Beállítások → Fájlkezelő menüpontban.
+Szüneteltetheti, folytathatja, megismételheti a sikertelen átviteleket, átrendezheti az elemeket adott letöltések prioritásának meghatározásához, vagy egyenként törölheti azokat. Beállíthatja az átviteli sor sebességét (maximális párhuzamos feladatok), a hálózati típust (csak Wi-Fi vagy Wi-Fi és mobil adat) és a háttérben történő átviteleket a Beállítások → Fájlkezelő menüpontban.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo műveletek a fájlátviteli soron" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Az offline mód egy hasznos funkció, amely lehetővé teszi kedvenc videóinak 
 
 Amikor új fájlokat ad hozzá a remote szerverhez, azok is automatikusan letöltődnek — így az offline gyűjtemény naprakész marad anélkül, hogy bármit kellene tennie. A manuális újraszinkronizáláshoz érintse meg a három pontot egy offline mappa jobb felső sarkában, és válassza a Szinkronizálás lehetőséget.
 
-Beállíthatja a szinkronizálási időközt a Beállítások → Fájlkezelő → Szinkronizált offline mappák → Időköz menüpontban.
+Beállíthatja a szinkronizálási időközt a Beállítások → Fájlkezelő → Offline mappák szinkronizálási időköze menüpontban.
 
 Részletes utasítások [itt](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) érhetők el.
-
-## Személyre szabás
-
-A Beállítások → Személyre szabás menüpontban konfigurálhatja a Fájlok lap megjelenítését:
-
-- **Fájlok képernyő stílusa** — Egyszerű menü (közvetlenül a mappalistát mutatja) vagy Csoportosított menü (tartalom csoportosítása kategóriák szerint — Gyors hozzáférés, Különleges mappák, Felhőtárhely stb.).

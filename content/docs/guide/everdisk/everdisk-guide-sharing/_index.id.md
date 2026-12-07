@@ -14,21 +14,21 @@ Tab **Berbagi** adalah jantung dari Everdisk. Di sinilah Anda mengubah iPhone at
 
 Di tengah layar Berbagi terdapat tombol bulat besar.
 
-- Ketuk **Mulai** untuk mengaktifkan semua server yang Anda nyalakan sekaligus. Tombol akan menampilkan **Memulai...**, lalu berubah menjadi **Berhenti** setelah berbagi aktif.
+- Ketuk **Mulai** untuk mengaktifkan semua server yang Anda nyalakan sekaligus. Tombol akan menampilkan **Memulai…**, lalu berubah menjadi **Berhenti** setelah berbagi aktif.
 - Ketuk **Berhenti** untuk mematikan semuanya kembali. Perangkat yang terhubung akan terputus.
 
 Selama berbagi berjalan, file, foto, dan musik pilihan Anda tersedia untuk perangkat mana pun di jaringan yang sama yang terhubung lewat salah satu dari lima metode di bawah ini.
 
-> Berbagi hanya berjalan selama aplikasi terbuka. Lihat **Biarkan aplikasi tetap terbuka** menjelang akhir halaman ini untuk memahami alasannya, dan cara menjaga transfer besar tetap berjalan.
+> Berbagi hanya berjalan selama aplikasi terbuka. Lihat **Biarkan aplikasi terbuka** menjelang akhir halaman ini untuk memahami alasannya, dan cara menjaga transfer besar tetap berjalan.
 
 ## Memilih apa yang dibagikan
 
 Sebelum mulai, ketuk header **Apa yang Dibagikan** untuk membuka tiga grup. Anda bisa membagikan kombinasi apa pun, dan Anda harus memilih setidaknya satu hal sebelum berbagi bisa dimulai.
 
-**File dan Folder**
+**Berkas dan Folder**
 
 - Folder **Dokumen** milik aplikasi Anda dibagikan secara default. Anda bisa berhenti membagikannya jika mau.
-- Ketuk **Tambah Folder** untuk membagikan folder dari mana saja di perangkat Anda, atau **Tambah File** untuk membagikan file satu per satu.
+- Ketuk **Tambah Folder** untuk membagikan folder dari mana saja di perangkat Anda, atau **Tambah Berkas** untuk membagikan file satu per satu.
 - Setiap item yang dibagikan memiliki tombol **Info** dan tombol **Berhenti Berbagi**.
 
 **Foto dan Video**
@@ -42,13 +42,13 @@ Sebelum mulai, ketuk header **Apa yang Dibagikan** untuk membuka tiga grup. Anda
 - Ketuk **Tambah Lagu** untuk membagikan hanya lagu tertentu.
 - Lagu yang terproteksi (DRM) atau tersimpan hanya di cloud tidak bisa dibagikan.
 
-Jika Anda mencoba memulai tanpa memilih apa pun, Everdisk menampilkan catatan **Tidak Ada yang Dibagikan**. Jika Anda mengubah apa yang dibagikan saat berbagi sedang berjalan, **Hentikan lalu Mulai lagi** untuk menerapkan perubahannya.
+Jika Anda mencoba memulai tanpa memilih apa pun, Everdisk menampilkan catatan **Tidak Ada yang Dibagikan**. Jika Anda mengubah apa yang dibagikan saat berbagi sedang berjalan, **Berhenti lalu Mulai lagi** untuk menerapkan perubahannya.
 
 ## Lima server
 
 Everdisk membagikan konten yang sama dalam lima cara sekaligus. Masing-masing dirancang untuk jenis perangkat yang berbeda, dan setiap server bisa dinyalakan atau dimatikan di **Pengaturan → Berbagi → Koneksi**. Secara default kelimanya aktif.
 
-- **TV & Pusat Media (DLNA)** - untuk smart TV dan media player. Perangkat ini menemukan perangkat Anda sendiri dan menampilkan foto, video, serta musik Anda, lengkap dengan thumbnail pratinjau.
+- **TV & Media Center (DLNA)** - untuk smart TV dan media player. Perangkat ini menemukan perangkat Anda sendiri dan menampilkan foto, video, serta musik Anda, lengkap dengan thumbnail pratinjau.
 - **Peramban (HTTP)** - untuk ponsel, tablet, atau komputer apa pun. Orang lain cukup membuka tautan di peramban web untuk menelusuri dan mengunduh file Anda. Tidak perlu instalasi apa pun.
 - **Komputer (WebDAV)** - untuk Mac, PC Windows, atau mesin Linux. Perangkat Anda muncul sebagai network drive biasa sehingga Anda bisa menyeret file ke dua arah.
 - **Komputer (Lanjutan) (SMB)** - network drive untuk Mac, Windows, dan Linux. Di Mac perangkat Anda muncul dengan sendirinya di bilah samping Finder; di Windows, buka lewat File Explorer dengan alamat `smb://`. Ini satu-satunya koneksi yang bisa Anda **enkripsi**, dengan enkripsi SMB3 (AES).
@@ -56,9 +56,9 @@ Everdisk membagikan konten yang sama dalam lima cara sekaligus. Masing-masing di
 
 Untuk petunjuk koneksi langkah demi langkah pada tiap jenis, lihat [Hubungkan Perangkat Anda](/docs/guide/everdisk/everdisk-guide-connect).
 
-## Cara Terhubung dan alamat koneksi
+## Cara Menghubungkan dan alamat koneksi
 
-Setelah Anda mengetuk Mulai, bagian **Cara Terhubung** menampilkan kartu untuk setiap server yang aktif beserta **alamat** persis yang perlu diketik di perangkat lain. Setiap alamat mudah disalin - ketuk untuk menyalin, gunakan tombol **Bagikan** untuk mengirimnya, atau ketuk tombol **info (ⓘ)** untuk petunjuk terperinci per-protokol.
+Setelah Anda mengetuk Mulai, bagian **Cara Menghubungkan** menampilkan kartu untuk setiap server yang aktif beserta **alamat** persis yang perlu diketik di perangkat lain. Setiap alamat mudah disalin - ketuk untuk menyalin, gunakan tombol **Bagikan** untuk mengirimnya, atau ketuk tombol **info (ⓘ)** untuk petunjuk terperinci per-protokol.
 
 - Kartu DLNA menampilkan alamat deskripsi perangkat yang berakhiran `/device-desc.xml` untuk pemutar yang membutuhkannya.
 - Saat perangkat Anda terhubung ke Mac dengan kabel, muncul alamat tambahan berlabel **Koneksi Kabel** yang memakai nama `.local` perangkat Anda.
@@ -82,7 +82,7 @@ Berbagi bisa berjalan dalam dua situasi:
 
 Jika Wi-Fi maupun kabel tidak tersedia, tombol **Mulai** dinonaktifkan dan muncul catatan **Tidak Ada Koneksi Wi-Fi**. Jika koneksi terputus saat berbagi, Everdisk otomatis menghentikan berbagi dan memberi tahu Anda. Ketuk tombol info pada catatan mana pun ini untuk penjelasan lengkap.
 
-## Biarkan aplikasi tetap terbuka
+## Biarkan aplikasi terbuka
 
 Karena iPhone atau iPad Anda bertindak sebagai server, **berbagi hanya bekerja selama Everdisk terbuka di layar**. Jika Anda menutup aplikasi atau mengunci perangkat dalam waktu lama, sistem bisa menjeda aplikasi dan berbagi pun berhenti.
 
@@ -92,7 +92,7 @@ Untuk transfer besar:
 - Hubungkan perangkat Anda ke sumber daya.
 - Atur **Kunci Otomatis** ke **Tidak Pernah** di aplikasi Pengaturan iOS selama Anda mentransfer.
 
-Anda bisa mengaktifkan **Beri tahu sebelum terputus** (di Pengaturan → Berbagi) agar Everdisk mengingatkan Anda untuk membuka kembali aplikasi sebelum sistem menangguhkannya. Ketuk tombol info pada banner **Biarkan aplikasi tetap terbuka** untuk detail lebih lanjut.
+Anda bisa mengaktifkan **Beri tahu sebelum terputus** (di Pengaturan → Berbagi) agar Everdisk mengingatkan Anda untuk membuka kembali aplikasi sebelum sistem menangguhkannya. Ketuk tombol info pada banner **Biarkan aplikasi terbuka** untuk detail lebih lanjut.
 
 ## Langkah selanjutnya
 

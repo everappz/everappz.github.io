@@ -72,7 +72,7 @@ Administrer hele lydsamlingen din direkte i appen:
 
 - Gi nytt navn, flytt, slett, last opp og last ned filer
 - Organiser mapper i enhver tilkoblet skylagring
-- Del filer med andre apper ved å bruke **Open In**
+- Del filer med andre apper ved å bruke **Åpne i**
 
 ### ID3-tag-editor
 

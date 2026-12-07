@@ -134,7 +134,7 @@ Pro přehrání staženého souboru `.m3u` na vašem zařízení Apple použijte
 
 ### 2. Importujte playlist
 
-Klepněte na **Add Playlist**, poté zvolte **Import Playlist**.
+Klepněte na tlačítko **plus (+)**, poté zvolte **Importovat playlist**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Klepněte na Import Playlist pro přidání staženého M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -164,7 +164,7 @@ Ve většině případů je playlist uložen ve vaší složce **Downloads**.
   {{< ls-card title="" subtitle="Vyberte složku Stažené" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/12.select-downloads-folder.webp" >}}
 {{< /cards >}}
 
-Klepněte na **Open** pro potvrzení výběru.
+Klepněte na **Otevřít** pro potvrzení výběru.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vaše složka Stažené je nyní připojena" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
@@ -174,7 +174,7 @@ Klepněte na **Open** pro potvrzení výběru.
 
 Jakmile je složka připojena, najděte a vyberte svůj soubor `.m3u`.
 
-Klepněte na **Done** pro potvrzení výběru.
+Klepněte na **Hotovo** pro potvrzení výběru.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vyberte soubor M3U playlistu ze složky" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

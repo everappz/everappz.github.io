@@ -1,27 +1,27 @@
 ---
 title: "Cómo reproducir archivos locales (archivos de iTunes) en mi iPhone"
 date: 2017-06-09
-description: "Aprende cómo transferir y reproducir tus archivos de música locales desde tu computadora al iPhone usando Compartir archivos de iTunes, WiFi Drive o SMB."
+description: "Aprende cómo transferir y reproducir tus archivos de música locales desde tu ordenador al iPhone usando Compartir archivos de iTunes, WiFi Drive o SMB."
 readingTime: 4
-tags: ["audio", "reproductor", "computadora", "archivos", "archivo", "pc", "mac", "compartir", "iPhone", "local", "usb", "transferir", "importar", "FLAC", "cable", "itunes", "mover", "copiar", "finder", "iTunes", "FileSharing", "MP3"]
+tags: ["audio", "reproductor", "ordenador", "archivos", "archivo", "pc", "mac", "compartir", "iPhone", "local", "usb", "transferir", "importar", "FLAC", "cable", "itunes", "mover", "copiar", "finder", "iTunes", "FileSharing", "MP3"]
 keywords: ["compartir archivos itunes", "reproducir música local", "transferir música a iphone", "copiar archivos a ios", "audio de mac a iphone", "archivos locales en iphone", "evermusic", "flacbox", "reproductor de música", "compartir archivos", "wifi drive", "streaming de música smb", "app de música iphone", "importar música a ios"]
 ---
 
 {{< ls-author-byline >}}
 
 
-**Resumen:** Transfiere música de tu computadora al iPhone usando uno de tres métodos: **Compartir archivos de iTunes/Finder** (cable USB), **[WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes)** (inalámbrico, sin cable), o **[SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)** (transmisión directa sin copiar). Luego reproduce con [Evermusic](/products/evermusic) o [Flacbox](/products/flacbox).
+**Resumen:** Transfiere música de tu ordenador al iPhone usando uno de tres métodos: **Compartir archivos de iTunes/Finder** (cable USB), **[WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes)** (inalámbrico, sin cable), o **[SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)** (transmisión directa sin copiar). Luego reproduce con [Evermusic](/products/evermusic) o [Flacbox](/products/flacbox).
 
-Gestionar tus archivos de música entre tu computadora y dispositivos iOS nunca ha sido más sencillo. Hemos descrito tres métodos fáciles: Compartir archivos de iTunes, WiFi Drive y protocolo SMB, para garantizar una transferencia de música fluida y una reproducción sin interrupciones.
+Gestionar tus archivos de música entre tu ordenador y dispositivos iOS nunca ha sido más sencillo. Hemos descrito tres métodos fáciles: Compartir archivos de iTunes, WiFi Drive y protocolo SMB, para garantizar una transferencia de música fluida y una reproducción sin interrupciones.
 
 ## Compartir archivos de iTunes
 
-Compartir archivos de iTunes te permite copiar archivos de audio sin esfuerzo entre tu computadora y tus apps iOS en tu iPhone, iPad o iPod touch. Este enfoque es perfecto para quienes desean disfrutar de sus álbumes, artistas y pistas favoritos de su Mac/PC en su dispositivo iOS.
+Compartir archivos de iTunes te permite copiar archivos de audio sin esfuerzo entre tu ordenador y tus apps iOS en tu iPhone, iPad o iPod touch. Este enfoque es perfecto para quienes desean disfrutar de sus álbumes, artistas y pistas favoritos de su Mac/PC en su dispositivo iOS.
 
 **Antes de comenzar**
 
-- Alternativamente, puedes usar [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes) para copiar o mover archivos de audio de forma inalámbrica entre tu computadora y apps como Evermusic y Flacbox. Simplemente asegúrate de que tu computadora y dispositivo iOS estén conectados a la misma red WiFi, y podrás transferir archivos fácilmente entre estas apps.
-- Otra tecnología a considerar es [SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/), que te permite transmitir música directamente desde tu computadora doméstica a tu dispositivo iOS, eliminando la necesidad de copiar archivos de audio.
+- Alternativamente, puedes usar [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes) para copiar o mover archivos de audio de forma inalámbrica entre tu ordenador y apps como Evermusic y Flacbox. Simplemente asegúrate de que tu ordenador y dispositivo iOS estén conectados a la misma red WiFi, y podrás transferir archivos fácilmente entre estas apps.
+- Otra tecnología a considerar es [SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/), que te permite transmitir música directamente desde tu ordenador doméstico a tu dispositivo iOS, eliminando la necesidad de copiar archivos de audio.
 
 ## macOS Catalina o posterior
 
@@ -36,7 +36,7 @@ Con macOS Catalina o una versión más reciente, puedes usar Finder para compart
 ### Cómo usar Finder para Compartir archivos de iTunes en macOS Catalina o posterior
 
 1. Abre una ventana de Finder.
-2. Conecta tu iPhone, iPad o iPod touch a tu computadora usando un cable USB.
+2. Conecta tu iPhone, iPad o iPod touch a tu ordenador usando un cable USB.
 3. Selecciona tu dispositivo en Finder.
 4. Haz clic en la pestaña "Archivos" para ver una lista de apps capaces de compartir archivos. Si no ves esta sección, significa que tu dispositivo no admite apps de compartición de archivos.
 5. Haz clic en el triángulo junto a una app para ver los archivos disponibles para compartir.
@@ -51,7 +51,7 @@ Con macOS Catalina o una versión más reciente, puedes usar Finder para compart
 #### Copiar archivos de tu dispositivo al Mac
 
 1. Selecciona los archivos que deseas copiar.
-2. Arrastra los archivos a una carpeta en tu computadora, y Finder realizará la operación de copia.
+2. Arrastra los archivos a una carpeta en tu ordenador, y Finder realizará la operación de copia.
 
 ## macOS anterior a Catalina
 
@@ -68,7 +68,7 @@ Si estás usando una versión anterior de macOS, puedes usar iTunes para compart
 ### Cómo usar Compartir archivos de iTunes para versiones de macOS anteriores a Catalina
 
 1. Abre iTunes en tu Mac o PC.
-2. Conecta tu iPhone o iPad a tu computadora mediante un cable USB lightning.
+2. Conecta tu iPhone o iPad a tu ordenador mediante un cable USB lightning.
 3. Haz clic en tu dispositivo iOS en iTunes.
 4. Navega a la sección "Apps" en la barra lateral izquierda.
 5. Desplázate hacia abajo hasta la sección "Compartir archivos" en la parte inferior de la página.
@@ -76,25 +76,25 @@ Si estás usando una versión anterior de macOS, puedes usar iTunes para compart
 
 ![compartir archivos itunes seleccionar app](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_5af90f153a0949e9914130b7c7c8fccc~mv2.png)
 
-#### Copiar archivos de tu computadora a la app   
+#### Copiar archivos de tu ordenador a la app   
 
 1. Abre iTunes y elige la app de la lista en la sección de Compartir archivos.
 2. Para copiar archivos a tu dispositivo, simplemente arrástralos y suéltalos desde una carpeta o ventana a la lista de "Documentos".
-3. Alternativamente, haz clic en "Agregar" en la lista de "Documentos" en iTunes, localiza los archivos de audio en tu computadora y haz clic en "Agregar". iTunes copiará estos archivos de música al directorio "Documentos" de la app elegida en tu dispositivo. Asegúrate de elegir archivos de audio compatibles con la app; consulta la guía del usuario para los formatos compatibles.
+3. Alternativamente, haz clic en "Añadir" en la lista de "Documentos" en iTunes, localiza los archivos de audio en tu ordenador y haz clic en "Añadir". iTunes copiará estos archivos de música al directorio "Documentos" de la app elegida en tu dispositivo. Asegúrate de elegir archivos de audio compatibles con la app; consulta la guía del usuario para los formatos compatibles.
 
 ![compartir archivos itunes mover archivos](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_3c8f3a4e03c8475ab183e33ff4c964ea~mv2.png)
 
-#### Copiar archivos de audio de una app iOS a tu computadora   
+#### Copiar archivos de audio de una app iOS a tu ordenador   
 
 1. Selecciona la app de la lista en la sección de Compartir archivos de iTunes.
-2. Para copiar archivos a tu computadora, arrástralos desde la lista de "Documentos" a una carpeta o ventana en tu computadora.
-3. Alternativamente, selecciona los archivos de audio que deseas copiar a tu computadora desde la lista de "Documentos", haz clic en "Guardar en" y elige la carpeta de destino en tu computadora.
+2. Para copiar archivos a tu ordenador, arrástralos desde la lista de "Documentos" a una carpeta o ventana en tu ordenador.
+3. Alternativamente, selecciona los archivos de audio que deseas copiar a tu ordenador desde la lista de "Documentos", haz clic en "Guardar en" y elige la carpeta de destino en tu ordenador.
 
-![Compartir archivos de iTunes: Copiar archivos de audio de una app iOS a tu computadora](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
+![Compartir archivos de iTunes: Copiar archivos de audio de una app iOS a tu ordenador](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
 
 ## Acceder a los archivos de audio compartidos   
 
-Una vez que hayas copiado exitosamente los archivos de tu computadora a tu dispositivo iOS, puedes reproducirlos con facilidad.
+Una vez que hayas copiado exitosamente los archivos de tu ordenador a tu dispositivo iOS, puedes reproducirlos con facilidad.
 
 - Abre la app que seleccionaste para Compartir archivos, como Evermusic o Flacbox.
 - Toca en la sección "Archivos locales" para ver la lista de archivos disponibles.
@@ -104,12 +104,12 @@ Una vez que hayas copiado exitosamente los archivos de tu computadora a tu dispo
 
 ## Eliminar archivos compartidos de tu dispositivo iOS   
 
-Para eliminar archivos de audio copiados de tu computadora a una app iOS usando Compartir archivos, sigue estos pasos:
+Para eliminar archivos de audio copiados de tu ordenador a una app iOS usando Compartir archivos, sigue estos pasos:
 
 #### Usando iTunes  
 
 1. Abre iTunes en tu Mac/PC.
-2. Conecta tu dispositivo iOS a tu computadora usando el cable USB.
+2. Conecta tu dispositivo iOS a tu ordenador usando el cable USB.
 3. Selecciona tu dispositivo en iTunes.
 4. Haz clic en "Apps" en la barra lateral izquierda y desplázate hacia abajo hasta la sección de Compartir archivos.
 5. Elige la app con el archivo que deseas eliminar, como Evermusic o Flacbox.
@@ -130,7 +130,7 @@ Para eliminar archivos de audio copiados de tu computadora a una app iOS usando 
 
 ## Consejo adicional   
 
-También puedes conectar tu computadora usando el protocolo SMB para transmitir música directamente desde tu MAC/PC a tu dispositivo iOS. Encuentra instrucciones detalladas aquí: [Cómo transmitir música desde MAC o PC al iPhone usando SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+También puedes conectar tu ordenador usando el protocolo SMB para transmitir música directamente desde tu MAC/PC a tu dispositivo iOS. Encuentra instrucciones detalladas aquí: [Cómo transmitir música desde MAC o PC al iPhone usando SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## FAQ
 
@@ -147,7 +147,7 @@ No. Apple reemplazó iTunes con Finder para la gestión de dispositivos a partir
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo transmitir música sin copiar archivos a mi iPhone?" closed="true" %}}
-Sí. Usa el protocolo SMB para transmitir música directamente desde tu Mac o PC. Esto ahorra almacenamiento del dispositivo y mantiene tu biblioteca en tu computadora.
+Sí. Usa el protocolo SMB para transmitir música directamente desde tu Mac o PC. Esto ahorra almacenamiento del dispositivo y mantiene tu biblioteca en tu ordenador.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué app debería usar -- Evermusic o Flacbox?" closed="true" %}}

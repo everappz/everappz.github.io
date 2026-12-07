@@ -43,7 +43,7 @@ Järjestä kirjastosi **M3U**- ja **CUE**-soittolistoilla. CUE-tuki on erityisen
 Hienosäädä kuuntelukokemustasi:
 
 - 10 säädettävää taajuuskaistaa
-- Lajikohtaiset esiasetukset (Rock, Jazz, Klassinen ja muut)
+- Lajikohtaiset esiasetukset (Rock, Jazz, Classical ja muut)
 - Manuaalinen säätö tarkalle äänenmuokkaukselle
 
 ### Offline-toisto

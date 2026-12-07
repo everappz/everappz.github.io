@@ -16,16 +16,16 @@ keywords: ["iTunes文件共享", "播放本地音乐", "传输音乐到iPhone", 
 
 ## iTunes File Sharing
 
-iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch上的iOS应用之间复制音频文件。这种方法非常适合想要在iOS设备上享受Mac/PC中喜爱的专辑、艺术家和曲目的用户。
+iTunes File Sharing让你可以轻松地在电脑和iPhone、iPad或iPod touch上的iOS应用之间复制音频文件。这种方法非常适合想要在iOS设备上享受Mac/PC中喜爱的专辑、艺术家和曲目的用户。
 
 **开始之前**
 
-- 您也可以使用 [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes) 在电脑和Evermusic、Flacbox等应用之间无线复制或移动音频文件。只需确保电脑和iOS设备连接到同一WiFi网络，即可轻松在这些应用之间传输文件。
-- 另一种值得考虑的技术是 [SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)，它允许您从家用电脑直接向iOS设备流媒体播放音乐，无需复制音频文件。
+- 你也可以使用 [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes) 在电脑和Evermusic、Flacbox等应用之间无线复制或移动音频文件。只需确保电脑和iOS设备连接到同一WiFi网络，即可轻松在这些应用之间传输文件。
+- 另一种值得考虑的技术是 [SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)，它允许你从家用电脑直接向iOS设备流媒体播放音乐，无需复制音频文件。
 
 ## macOS Catalina或更高版本
 
-使用macOS Catalina或更新版本，您可以使用Finder在iOS和iPadOS设备与Mac之间共享文件。
+使用macOS Catalina或更新版本，你可以使用Finder在iOS和iPadOS设备与Mac之间共享文件。
 
 **要求**  
 
@@ -37,8 +37,8 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 1. 打开Finder窗口。
 2. 使用USB数据线将iPhone、iPad或iPod touch连接到电脑。
-3. 在Finder中选择您的设备。
-4. 点击"文件"选项卡查看能够共享文件的应用列表。如果您看不到此部分，说明您的设备不支持文件共享应用。
+3. 在Finder中选择你的设备。
+4. 点击"文件"选项卡查看能够共享文件的应用列表。如果你看不到此部分，说明你的设备不支持文件共享应用。
 5. 点击应用旁边的三角形查看可共享的文件。
 
 ![How to Use Finder for File Sharing](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_ff2f6bb6f8674f598e0697e64594f707~mv2.png)
@@ -46,7 +46,7 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 #### 从Mac复制文件到设备
 
 1. 选择要复制的文件，确保它们与应用兼容。请参阅应用的用户指南了解支持的格式。
-2. 将文件拖放到设备上的应用图标。Finder将把文件复制到您的设备。
+2. 将文件拖放到设备上的应用图标。Finder将把文件复制到你的设备。
 
 #### 从设备复制文件到Mac
 
@@ -55,13 +55,13 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 ## macOS Catalina之前的版本
 
-如果您使用的是较旧的macOS版本，可以使用iTunes进行File Sharing。
+如果你使用的是较旧的macOS版本，可以使用iTunes进行File Sharing。
 
 **要求**  
 
-- 确保您拥有最新版本的iTunes。
-- 您的iPhone、iPad或iPod touch应运行最新的iOS版本。
-- 如果您使用的是Windows PC，请确保已更新到至少Windows 7。
+- 确保你拥有最新版本的iTunes。
+- 你的iPhone、iPad或iPod touch应运行最新的iOS版本。
+- 如果你使用的是Windows PC，请确保已更新到至少Windows 7。
 
 ![iTunes File Sharing](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_deca296b9fe34c50bec8717646da7b34~mv2.png)
 
@@ -69,7 +69,7 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 1. 在Mac或PC上打开iTunes。
 2. 通过USB lightning数据线将iPhone或iPad连接到电脑。
-3. 在iTunes中点击您的iOS设备。
+3. 在iTunes中点击你的iOS设备。
 4. 导航到左侧边栏中的"应用"部分。
 5. 向下滚动到页面底部的"File Sharing"部分。
 6. 选择应用以查看设备上可共享的文件。
@@ -94,9 +94,9 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 ## 访问共享的音频文件   
 
-成功将文件从电脑复制到iOS设备后，您可以轻松播放它们。
+成功将文件从电脑复制到iOS设备后，你可以轻松播放它们。
 
-- 打开您选择用于File Sharing的应用，如Evermusic或Flacbox。
+- 打开你选择用于File Sharing的应用，如Evermusic或Flacbox。
 - 点击"本地文件"部分查看可用文件列表。
 - 点击任意文件即可开始播放。
 
@@ -110,7 +110,7 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 1. 在Mac/PC上打开iTunes。
 2. 使用USB数据线将iOS设备连接到电脑。
-3. 在iTunes中选择您的设备。
+3. 在iTunes中选择你的设备。
 4. 点击左侧边栏中的"应用"，向下滚动到File Sharing部分。
 5. 选择包含要删除文件的应用，如Evermusic或Flacbox。
 6. 从"文档"列表中选择要删除的音频文件，然后按键盘上的"删除"键。
@@ -130,7 +130,7 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 
 ## 额外提示   
 
-您还可以使用SMB协议连接电脑，直接从MAC/PC向iOS设备流媒体播放音乐。在此查看详细说明：[如何使用SMB从MAC或PC向iPhone流媒体播放音乐](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)。
+你还可以使用SMB协议连接电脑，直接从MAC/PC向iOS设备流媒体播放音乐。在此查看详细说明：[如何使用SMB从MAC或PC向iPhone流媒体播放音乐](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)。
 
 ## FAQ
 
@@ -151,5 +151,5 @@ iTunes File Sharing让您可以轻松地在电脑和iPhone、iPad或iPod touch�
 {{% /ls-details %}}
 
 {{% ls-details title="我应该使用哪个应用——Evermusic还是Flacbox？" closed="true" %}}
-对于MP3、WAV和AAC等标准格式，使用Evermusic。如果您的音乐库包含FLAC、DSD或OGG等无损格式，选择Flacbox。
+对于MP3、WAV和AAC等标准格式，使用Evermusic。如果你的音乐库包含FLAC、DSD或OGG等无损格式，选择Flacbox。
 {{% /ls-details %}}

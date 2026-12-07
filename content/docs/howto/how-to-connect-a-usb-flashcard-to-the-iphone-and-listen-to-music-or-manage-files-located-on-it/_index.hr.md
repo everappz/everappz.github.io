@@ -22,7 +22,7 @@ ili spojiti vaš USB flash pogon koristeći [Apple Lightning to USB 3 Camera Ada
 
 ![Apple Lightning čitač kartica 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-U tom slučaju otvorite aplikaciju Evermusic, Flacbox ili Evertag i prijeđite na karticu "Lokalne datoteke". Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke..." za aktiviranje "Birača vanjskih datoteka".
+U tom slučaju otvorite aplikaciju Evermusic, Flacbox ili Evertag i prijeđite na karticu "Lokalne datoteke". Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke..." za aktiviranje "Birača vanjskih datoteka".
 
 ![Evermusic: Odjeljak datoteke na ovom iPhoneu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
@@ -54,9 +54,9 @@ Trenutno aplikacija podržava SanDisk Flash pogone s protokolima iXpand V1, iXpa
 
 ![Zaslon postavki iXpand flash pogona](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-Kad pronađete podržani iXpand Flash Drive, na primjer: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), umetnite ga u Lightning priključak i otvorite aplikaciju. Vidjet ćete poruku "Uređaj spojen" i informacije o uređaju.
+Kad pronađete podržani iXpand Flash Drive, na primjer: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), umetnite ga u Lightning priključak i otvorite aplikaciju. Vidjet ćete poruku "Uređaj povezan" i informacije o uređaju.
 
-Samo otvorite zaslon "Povezivanja" i pomaknite se do odjeljka "Povezani dodaci".
+Samo otvorite zaslon "Veze" i pomaknite se do odjeljka "Povezani dodaci".
 
 ![Evermusic: Povezani dodaci](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
 

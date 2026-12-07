@@ -8,7 +8,7 @@ keywords: ["FLAC oynatıcı iPhone", "kayıpsız müzik oynatıcı", "hi-res ses
 tags: ["FLAC oynatıcı", "Hi-Res ses", "çevrimdışı çalma", "bulut müzik", "DSD ses", "Mac uygulamaları", "iPhone uygulamaları", "USB ses iOS", "müzik dosya yöneticisi", "ses ekolayzır", "meta veri düzenleyici", "MP3 oynatıcı", "SMB oynatıcı", "Chromecast müzik", "CarPlay müzik oynatıcı", "çoklu format desteği", "müzik yayını", "ses kütüphanesi yöneticisi"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC çalma, Bulut yayını (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Ön ayarlı ses ekolayzır, Crossfade ve kesintisiz çalma, M3U çalma listesi içe/dışa aktarma, Şarkı sözleri görüntüleyici, Ses yer imleri, Apple CarPlay, AirPlay ve Chromecast, SMB/WebDAV/DLNA desteği, USB flash sürücü çalma, Last.fm scrobbling, Dahili etiket düzenleyici"
+features: "Hi-Res FLAC/DSD/APE/ALAC çalma, Bulut yayını (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Ön ayarlı ses ekolayzır, Kesintisiz çalma, M3U çalma listesi içe/dışa aktarma, Şarkı sözleri görüntüleyici, Ses yer imleri, Apple CarPlay, AirPlay ve Chromecast, SMB/WebDAV/DLNA desteği, USB flash sürücü çalma, Last.fm scrobbling, Dahili etiket düzenleyici"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Flacbox, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için hi-res ses çalarıdır. Dünya genelinde 1 milyondan fazla indirmeyle Flacbox, Apple cihazlarında format dönüştürmeye gerek kalmadan kayıpsız ve yüksek çözünürlüklü ses dosyalarını çalmak isteyen ses tutkunları ve müzik meraklıları için tasarlanmıştır. Uygulama, FLAC, DSD (DSD64, DSD128, DSD256), ALAC, APE, WAV, AIFF, OGG, OPUS, WMA, MKA, MP3, AAC ve daha fazlası dahil 120'den fazla ses formatını doğal olarak destekler. Flacbox, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box ve pCloud dahil 30'dan fazla bulut depolama hizmetine bağlanarak kullanıcıların hi-res müzik koleksiyonlarını doğrudan buluttan aktarmalarına veya çevrimdışı çalma için dosyaları indirmelerine olanak tanır. Temel özellikler arasında özelleştirilebilir hazır ayarlarla 10 bantlı ses ekolayzeri, geçişli ve kesintisiz çalma, perde ve hız kontrolü, bas güçlendirme, M3U çalma listesi içe ve dışa aktarma, şarkı sözü görüntüleme, ses yer imleri, yerleşik meta veri etiket düzenleyici, Apple CarPlay entegrasyonu, AirPlay ve Chromecast aktarımı ile Last.fm scrobbling bulunur. Uygulama, SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını, USB flash sürücüden çalmayı ve Wi-Fi dosya aktarımını destekler. Flacbox, App Store'da ücretsiz olarak indirilebilir ve aylık $4.99 abonelik, yıllık $19.99 abonelik veya $59.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır. Uygulama ilk olarak 2016 yılında yayımlanmış olup düzenli güncellemelerle aktif olarak bakımı yapılmaktadır.
+Flacbox, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için hi-res ses çalarıdır. Dünya genelinde 1 milyondan fazla indirmeyle Flacbox, Apple cihazlarında format dönüştürmeye gerek kalmadan kayıpsız ve yüksek çözünürlüklü ses dosyalarını çalmak isteyen ses tutkunları ve müzik meraklıları için tasarlanmıştır. Uygulama, FLAC, DSD (DSD64, DSD128, DSD256), ALAC, APE, WAV, AIFF, OGG, OPUS, WMA, MKA, MP3, AAC ve daha fazlası dahil 120'den fazla ses formatını doğal olarak destekler. Flacbox, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box ve pCloud dahil 30'dan fazla bulut depolama hizmetine bağlanarak kullanıcıların hi-res müzik koleksiyonlarını doğrudan buluttan aktarmalarına veya çevrimdışı çalma için dosyaları indirmelerine olanak tanır. Temel özellikler arasında özelleştirilebilir hazır ayarlarla 10 bantlı ses ekolayzırı, geçişli ve kesintisiz çalma, perde ve hız kontrolü, bas güçlendirme, M3U çalma listesi içe ve dışa aktarma, şarkı sözü görüntüleme, ses yer imleri, yerleşik meta veri etiket düzenleyici, Apple CarPlay entegrasyonu, AirPlay ve Chromecast aktarımı ile Last.fm scrobbling bulunur. Uygulama, SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını, USB flash sürücüden çalmayı ve Wi-Fi dosya aktarımını destekler. Flacbox, App Store'da ücretsiz olarak indirilebilir ve aylık $4.99 abonelik, yıllık $19.99 abonelik veya $59.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır. Uygulama ilk olarak 2016 yılında yayımlanmış olup düzenli güncellemelerle aktif olarak bakımı yapılmaktadır.
 {{% /ls-sr-only %}}
 
 
@@ -116,11 +116,11 @@ Tüm Özellikler
   {{< ls-feature-card title="Kayıpsız ve Hi-Res Ses" subtitle="FLAC, ALAC, WAV, AIFF, APE, WV ve DSF (DSD) gibi kayıpsız ve hi-res formatların yanı sıra MP3, AAC, OGG ve OPUS dosyalarını 384 kHz'e kadar örnekleme hızlarında çalın." icon="music-note" >}}
   {{< ls-feature-card title="Tracker ve MOD Müziği" subtitle="Çoğu oynatıcının açamadığı, chiptune ve demoscene dünyasından MOD, XM, IT ve S3M formatları dahil klasik tracker ve modül müziğini doğal olarak çalın." icon="table" >}}
 
-  {{< ls-feature-card title="Ses Motorları" subtitle="Üç çalma motorundan birini seçin: standart sistem motoru, çok yönlü FFmpeg motoru ve efektlerin, DSP ve görsellerin kilidini açan profesyonel BASS™ motoru." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Ses Motorları" subtitle="Üç çalma motorundan birini seçin: standart sistem motoru, çok yönlü FFmpeg motoru ve ses efektlerinin ve DSP'nin kilidini açan profesyonel BASS™ motoru." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Ses Efektleri" subtitle="Reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, bir kompresör ve doğal kulaklık crossfeed ile sesinizi gerçek zamanlı şekillendirin." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP Zinciri" subtitle="Profesyonel filtreler ve EQ bantları, saturation ve bir bit crusher ile tremolo ve stereo genişlik gibi yaratıcı işlemcilerden kendi gerçek zamanlı sinyal zincirinizi oluşturun." icon="chip" >}}
 
-  {{< ls-feature-card title="Ses Ekolayzırı" subtitle="Çok bantlı bir ekolayzır, hazır tür ön ayarları, manuel kontrol ve sessiz parçaları kırpmadan yükselten preamp gain ile sesinizi ince ayarlayın." icon="adjustments" >}}
+  {{< ls-feature-card title="Ses Ekolayzırı" subtitle="Çok bantlı bir ekolayzır, hazır tür ön ayarları, manuel kontrol ve sessiz parçaları kırpmadan yükselten ön amplifikatör kazancı ile sesinizi ince ayarlayın." icon="adjustments" >}}
   {{< ls-feature-card title="Müzik Görselleştirici" subtitle="Müziğinize canlı tepki veren tam ekran animasyonlu görselleri izleyin; geniş bir ön ayar kütüphanesinden seçin veya otomatik olarak dönmelerine izin verin." icon="sparkles" >}}
   {{< ls-feature-card title="Çalma Kontrolleri" subtitle="Perdeyi değiştirmeden çalma hızını ayarlayın, kuyruğunuzu ve konumunuzu kaydedip geri yükleyin, uyku zamanlayıcı, karıştırma, tekrar ve arka planda çalma kullanın." icon="play" >}}
 
@@ -178,7 +178,7 @@ Sezgisel Tasarım
     title="Ses Ekolayzır" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Daha iyi ses için ön ayarlar, bas güçlendirme ve preamp ile özel ekolayzır." 
+    subtitle="Daha iyi ses için ön ayarlar, bas güçlendirme ve ön amplifikatör ile özel ekolayzır." 
     icon="adjustments"
   >}}
 
@@ -317,19 +317,19 @@ Daha hızlı yükleme için tarama hızını ayarlayabilirsiniz, ancak bu enerji
 Meta veri okuyucu buluttaki veya yerel depolamadaki orijinal ses dosyalarınızı **değiştirmez**. Etiketleri düzenlemek istiyorsanız, dosyanın seçenekler menüsünden dahili etiket düzenleyiciyi kullanın.<br><br>
 
 Arka plan senkronizasyonu etkinleştirilmişse, meta veri okuyucu uygulama arka planda olsa bile çalışmaya devam eder, ancak çok fazla enerji tüketirse iOS'un bunu askıya alabileceğini unutmayın.<br>
-Büyük kütüphaneler için masaüstü sürümünde meta verileri senkronize etmeniz ve **veri yedekleme ve geri yükleme** özelliğini kullanarak mobil cihazınıza aktarmanız önerilir.<br><br>
+Büyük kütüphaneler için masaüstü sürümünde meta verileri senkronize etmeniz ve **yedekleme ve geri yükleme** özelliğini kullanarak mobil cihazınıza aktarmanız önerilir.<br><br>
 
 Kütüphaneniz genelinde tam bir meta veri yenilemesi zorlamak için **'Meta verileri yeniden yükle'** eylemini kullanın.<br><br>
 
-**Çevrimiçi Müzik Senkronizasyonu**<br>
+**Bulut depolama taraması**<br>
 Çevrimiçi senkronizasyon, bulut depolamadan kütüphanenize otomatik olarak müzik eklemenizi sağlar.<br>
-**Müzik Kütüphanesi Ayarları → Senkronizasyon klasörleri**'ne gidin, taranacak klasörleri seçin, uygulama desteklenen ses dosyalarını bulup ekleyecektir.<br><br>
+**Ayarlar → Kütüphane → Bulut depolama taraması → Bulut klasörleri**'ne gidin, taranacak klasörleri seçin, uygulama desteklenen ses dosyalarını bulup ekleyecektir.<br><br>
 
-Çevrimiçi senkronizasyon **yalnızca uygulama aktifken** çalışır, bu nedenle daha hızlı senkronizasyon için uygulamayı açık bırakın, güce bağlayın ve ayarlarda **"Her zaman aktif ekran"**'ı etkinleştirin.<br>
+Çevrimiçi senkronizasyon **yalnızca uygulama aktifken** çalışır, bu nedenle daha hızlı senkronizasyon için uygulamayı açık bırakın, güce bağlayın ve ayarlarda **"Ekran kilidini önle"** seçeneğini etkinleştirin.<br>
 Bunu masaüstünde de yapabilir ve ardından yedekleme ve geri yükleme kullanarak kütüphaneyi mobile aktarabilirsiniz.<br>
 Senkronizasyon sıklığı yapılandırılabilir (örneğin "hemen" her uygulama açılışında senkronizasyonu başlatır).
 
-**Çevrimdışı Müzik Senkronizasyonu**<br>  
+**Yerel depolama taraması**<br>  
 Bu, uygulamanın **Belgeler** dizinindeki tüm klasörleri tarar ve desteklenen yerel dosyaları müzik kütüphanesine ekler.<br>
 Uygulamanın sandbox'ı dışındaki dosyalar (iOS/macOS güvenliği nedeniyle) manuel olarak eklenmeli.<br>
 Kütüphaneyi yerel dosyalarınızla güncel tutmak için çevrimdışı senkronizasyonu periyodik olarak çalıştırın.<br><br>
@@ -358,14 +358,14 @@ Cihazınızın ana ekranındaki simgesine dokunarak Flacbox'ı başlatın.<br><b
 
 **Bulut Hizmetinizi Bağlayın**<br>
 • **Bağlantılar** sekmesini açın.<br>
-• Menüden **Bir bulut hizmeti bağla**'yı seçin.<br>
+• Menüden **Bulut depolama hizmeti bağla**'yı seçin.<br>
 • Listeden istediğiniz bulut hizmetini seçin.<br>
 • Kimlik bilgilerinizi girin ve **Bitti**'ye dokunun.<br><br>
 
 **Cihazınızdaki Dosyaları İçe Aktarın**<br>
 Cihazınızdan, harici USB flash sürücüden, kişisel bilgisayardan veya NAS'tan dosya aktarabilirsiniz.<br>
 • **Yerel dosyalar** sekmesini açın.<br>
-• **Bu cihazdaki dosyalar** menüsünden **Dosya aç...** veya **Klasör aç...**'a dokunun.<br>
+• **Bu cihazdaki dosyalar** menüsünden **Dosyaları aç...** veya **Klasörleri aç...** seçeneğine dokunun.<br>
 • Cihazınızda bulunan dosya veya klasörleri seçin.<br>
 • Dosyaları uygulamaya aktarmak için **Aç**'a dokunun.<br><br>
 
@@ -379,13 +379,13 @@ Flacbox'a müzik eklemek için iki seçeneğiniz var: manuel ekleme veya otomati
 • Parçaları çevrimdışı kullanılabilir yapmak için dahili indirme yöneticisini kullanın veya çevrimdışı modu etkinleştirin.<br><br>
 
 **Otomatik Senkronizasyon**<br>
-• **Müzik Kütüphanesi ayarları**'na gidin.<br>
-• Otomatik senkronizasyonu etkinleştirmek için **Senkronizasyon klasörleri**'ni seçin.<br>
+• **Kütüphane** ayarlarına gidin.<br>
+• Otomatik senkronizasyonu etkinleştirmek için **Bulut depolama taraması**'nı seçin.<br>
 • Uygulama seçilen klasörleri tarar, ses dosyalarını tanımlar ve kütüphanenize entegre eder.<br><br>
 
 **Müzik Kütüphanenizi Keşfedin**<br>
 • Kaynak türleri ve müzik etiketlerine göre düzenlenmiştir.<br>
-• Bölümler: Çevrimiçi müzik, Çevrimdışı müzik, Yerel dosyalar vb.<br>
+• Bölümler: Çevrimiçi dosyalar, Çevrimdışı müzik, Yerel dosyalar vb.<br>
 • Kategoriler: Şarkılar, Albümler, Sanatçılar, Türler, Besteciler.<br>
 • Parçaları hızla bulmak için **Ara**'yı kullanın.<br><br>
 
@@ -394,13 +394,13 @@ Flacbox'a müzik eklemek için iki seçeneğiniz var: manuel ekleme veya otomati
 • Meta veri senkronizasyonu, kişiselleştirme, albüm kapağı tercihleri, çalma listeleri, son çalınanlar ve favorileri ayarlayın.<br><br>
 
 **Müziğinizin Keyfini Çıkarın**<br>
-Müziğiniz düzenlendikten sonra, **Ara**, **Tümünü Çal**, **Karıştır** ve **Çalmaya Devam Et** gibi hızlı eylemler için üst araç çubuğunu kullanın.<br><br>
+Müziğiniz düzenlendikten sonra, **Ara**, **Tümünü Oynat**, **Tümünü karıştır** ve **Oynatmaya devam et** gibi hızlı eylemler için üst araç çubuğunu kullanın.<br><br>
 
 **Daha Fazla Bilgi Edinin**<br>
 Uygulama içi öğreticileri keşfedin veya şu kılavuzları ziyaret edin:<br><br>
 
 • [Flacbox Kılavuzu](/docs/guide/flacbox/flacbox-guide)<br>
-• [Dosyaları buluta yükle ve Flacbox'a bağla](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
+• [Dosyaları buluta yükleyin ve Flacbox'a bağlayın](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
 • [Sesli Kitap Dinle](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)<br>
 • [iPhone veya Mac'te Yerel Müzik Çal](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)<br>
 • [iCloud Drive'dan Çal](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>
@@ -453,7 +453,7 @@ Tam öğretici burada mevcuttur:<br>
 {{% ls-details title="Flacbox'ta çevrimdışı modu nasıl etkinleştiririm?" closed="true" %}}
 - Bir Bulut Hizmeti Bağlayın:<br>
  • "Bağlantılar" sekmesine gidin.<br>
- • "Bir bulut hizmeti bağla"yı seçin ve istediğiniz hizmeti bağlamak için talimatları izleyin.<br><br>
+ • "Bulut depolama hizmeti bağla"yı seçin ve istediğiniz hizmeti bağlamak için talimatları izleyin.<br><br>
 
 - Müzik Klasörüne Gidin:<br>
  • Bağlı bulut hizmetini açın ve müzik klasörünüzü bulun.<br><br>
@@ -469,26 +469,26 @@ Tam öğretici burada mevcuttur:<br>
  • Uygulama sürekli değişiklikleri tarayacaktır. Çevrimiçi klasöre eklenen yeni dosyalar otomatik olarak indirilecektir.<br><br>
 
 - Tarama Zaman Aşımını Yapılandırın:<br>
- • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Zaman aralığı"na gidin.<br><br>
+ • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler için senkronizasyon aralığı"na gidin.<br><br>
 
 - Manuel Senkronizasyon:<br>
- • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize edilmiş çevrimdışı klasörler"e gidin.<br>
+ • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize edilen çevrimdışı klasörler"e gidin.<br>
  • "Daha fazla eylem"e dokunun ve "Senkronizasyonu başlat"ı seçin.<br><br>
 
 [Devamını oku](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da yerel olarak indirilen müzik nasıl çalınır?" closed="true" %}}
-Uygulamayı yükledikten sonra, "Yerel Dosyalar" ekranını açın ve "Bu iPhone'daki Dosyalar" bölümüne kaydırın. Birkaç ses dosyası seçmeniz gerekiyorsa "Dosya aç..."ı veya bir müzik klasörü seçmek istiyorsanız "Klasör aç..."ı seçin. Uygulama klasörün içeriğini tarayacak ve bulunan tüm ses dosyaları seçilecektir. Müzik klasörünüze gidin, seçiminizi onaylamak için "Aç"a dokunun ve dosyalar oynatıcı kuyruğuna eklenecektir. Bu dosyalar, uygulama paketine kopyalanmadan doğrudan seçilen konumdan çalınacaktır.<br><br>
+Uygulamayı yükledikten sonra, "Yerel Dosyalar" ekranını açın ve "Bu iPhone'daki Dosyalar" bölümüne kaydırın. Birkaç ses dosyası seçmeniz gerekiyorsa "Dosyaları aç..." seçeneğini veya bir müzik klasörü seçmek istiyorsanız "Bir klasör aç..." seçeneğini seçin. Uygulama klasörün içeriğini tarayacak ve bulunan tüm ses dosyaları seçilecektir. Müzik klasörünüze gidin, seçiminizi onaylamak için "Aç"a dokunun ve dosyalar oynatıcı kuyruğuna eklenecektir. Bu dosyalar, uygulama paketine kopyalanmadan doğrudan seçilen konumdan çalınacaktır.<br><br>
 
 **Hızlı Erişim İçin Klasörü Favorilere Ekleme**<br>
 Cihazınızdaki bir klasörü favorilerinize ekleyerek işlemi basitleştirin. Bu sayede müzik dinlemek istediğiniz her seferde adımları tekrarlamanız gerekmez. "Yerel Dosyalar" ekranını açın, "Hızlı Erişim" bölümüne kaydırın ve "Favori Dosyalar" ekranına erişmek için "Favoriler"e dokunun. Sağ üst köşedeki daha fazla eylem düğmesine (üç nokta) dokunun ve "Klasör Ekle"yi seçin. İstediğiniz klasöre gidin ve onaylamak için "Aç"a dokunun. Klasörünüz "Favori Dosyalar"a eklenecek ve müziğinize hızlı erişim sağlanacaktır.<br><br>
 
 **Yerel Dosyaları Müzik Kütüphanesine Aktarma**<br>
-Yerel dosyalarınızı müzik kütüphanenizde düzenlemeyi tercih ediyorsanız, "Müzik Kütüphanesi" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+ Müzik Ekle"yi seçin. "Yerel Dosyalar" menü öğesini seçin, "Bu iPhone'daki Dosyalar" bölümüne kaydırın ve "Dosya Aç..."a dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için "Aç"a dokunun. Uygulama seçilen dosyaları tarayacak ve sanatçı, albüm ve tür gibi meta verilere göre düzenleyerek müzik kütüphanenize ekleyecektir.<br><br>
+Yerel dosyalarınızı müzik kütüphanenizde düzenlemeyi tercih ediyorsanız, "Kütüphane" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+ Müzik Ekle"yi seçin. "Yerel Dosyalar" menü öğesini seçin, "Bu iPhone'daki Dosyalar" bölümüne kaydırın ve "Dosyaları aç..." seçeneğine dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için "Aç"a dokunun. Uygulama seçilen dosyaları tarayacak ve sanatçı, albüm ve tür gibi meta verilere göre düzenleyerek müzik kütüphanenize ekleyecektir.<br><br>
 
 **Yerel Dosyaları Çalma Listesine Ekleme**<br>
-Yerel dosyaları çalma listesine eklemek için "Çalma Listeleri" ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. "+ Yeni Çalma Listesi"ni seçin, yeni çalma listeniz için bir ad girin ve sonraki ekranda "Yerel Dosyalar" seçeneğini belirleyin. "Bu iPhone'daki Dosyalar" bölümüne kaydırın ve "Dosya Aç..."a dokunun. Eklemek istediğiniz ses dosyalarını seçin ve onaylamak için "Aç"a dokunun. Dosyalar çalma listenize eklenecek, burada daha fazla düğmesini kullanarak şarkı sırasını değiştirebilir ve diğer işlemleri yapabilirsiniz.<br><br>
+Yerel dosyaları çalma listesine eklemek için "Çalma Listeleri" ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. "+ Yeni Çalma Listesi"ni seçin, yeni çalma listeniz için bir ad girin ve sonraki ekranda "Yerel Dosyalar" seçeneğini belirleyin. "Bu iPhone'daki Dosyalar" bölümüne kaydırın ve "Dosyaları aç..." seçeneğine dokunun. Eklemek istediğiniz ses dosyalarını seçin ve onaylamak için "Aç"a dokunun. Dosyalar çalma listenize eklenecek, burada daha fazla düğmesini kullanarak şarkı sırasını değiştirebilir ve diğer işlemleri yapabilirsiniz.<br><br>
 
 Bu basit adımlarla, iPhone ve Mac'inizin tüm potansiyelini yerel müzik koleksiyonunuzun keyfini çıkarmak için en iyi platformlar olarak ortaya çıkarabilirsiniz.<br><br>
 
@@ -496,7 +496,7 @@ Bu basit adımlarla, iPhone ve Mac'inizin tüm potansiyelini yerel müzik koleks
 {{% /ls-details %}}
 
 {{% ls-details title="Çalma listesini kaldığım yerden nasıl devam ettirebilirim?" closed="true" %}}
-Önce Ayarlar > Ses Oynatıcı > Genel'de "Ses Oynatıcı Durumunu Kaydet"in etkin olduğundan emin olun. Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem göreceksiniz: "Ara", "Çalmaya Devam Et", "Tümünü Çal" ve "Tümünü Karıştır". Son kaydedilen durumdan ve medya konumundan çalma listesini devam ettirmek için "Çalmaya Devam Et"e dokunun.
+Önce Ayarlar > Ses oynatıcı > Genel'de "Oynatma kuyruğunu kaydet" ve "Oynatma konumunu kaydet" seçeneklerinin etkin olduğundan emin olun. Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem göreceksiniz: "Ara", "Oynatmaya devam et", "Tümünü Oynat" ve "Tümünü karıştır". Son kaydedilen durumdan ve medya konumundan çalma listesini devam ettirmek için "Oynatmaya devam et"e dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta şarkı sözleri nasıl görüntülenir?" closed="true" %}}
@@ -504,7 +504,7 @@ Uygulamada parçalar için gömülü şarkı sözlerini **şu adımları izleyer
 1. Bir ses dosyasına dokunarak çalmaya başlayın.<br>
 2. Tam ekran ses oynatıcısını açın.<br>
 3. Daha fazla eylem menüsünü görmek için sağ üst köşedeki "Daha Fazla Eylem" düğmesine dokunun.<br>
-4. "Yorumları Görüntüle" menü öğesini seçin.<br>
+4. "Şarkı Sözleri" menü öğesini seçin.<br>
 5. Parça yorumları ekranında, sağa kaydırarak değiştirebileceğiniz üç mod vardır: Yorumlar, Gömülü Şarkı Sözleri ve LRC Dosyası.<br><br>
 
 **Modlar**:<br>
@@ -518,7 +518,7 @@ Uygulamada parçalar için gömülü şarkı sözlerini **şu adımları izleyer
 {{% ls-details title="Bilgisayarımdan Flacbox'a müzik nasıl aktarılır?" closed="true" %}}
 Bilgisayarınızı veya kişisel NAS'ınızı SMB, WebDAV veya DLNA protokolleri kullanarak bağlayabilirsiniz. Alternatif olarak müzik aktarmak için iTunes Dosya Paylaşımı kullanabilirsiniz.<br><br>
 
-SMB protokolü kullanarak bir bilgisayar bağlamak için "Bir bulut hizmeti bağla" → SMB'ye dokunun. URL alanına bilgisayar IP adresini ve paylaşılan klasör adını smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatında girin, giriş bilgilerini ve şifreyi girin ve "Bitti"ye dokunun. Bağlantınız başarılı olursa bağlı depolamayı "Bulut hizmetleri" bölümünde göreceksiniz.<br><br>
+SMB protokolü kullanarak bir bilgisayar bağlamak için "Bulut depolama hizmeti bağla" → SMB'ye dokunun. URL alanına bilgisayar IP adresini ve paylaşılan klasör adını smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatında girin, giriş bilgilerini ve şifreyi girin ve "Bitti"ye dokunun. Bağlantınız başarılı olursa bağlı depolamayı "Bulut depolama" bölümünde göreceksiniz.<br><br>
 
 Tam öğretici burada mevcuttur:<br>
 [SMB protokolü kullanarak dosyalarınızı bilgisayardan iPhone'a aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -576,11 +576,11 @@ Evet, Flacbox güçlü bir sesli kitap oynatıcı olarak kullanılabilir.<br><br
 • **Bulut dosyaları** için sesli kitaplarınıza uzaktan erişmek üzere Flacbox uygulaması içinde iCloud Drive, Google Drive, Dropbox ve diğer hizmetleri bağlayın.<br><br>
 
 **Çalma Özellikleri**<br>
-• **Müzik Kütüphanesi** veya **Yerel Dosyalar** aracılığıyla sesli kitaplarınıza gidin.<br>
+• **Kütüphane** veya **Yerel Dosyalar** aracılığıyla sesli kitaplarınıza gidin.<br>
 • Flacbox **çal, duraklat, atla** ve **ayarlanabilir çalma hızını** destekler.<br>
-• Hızlı gezinme için ayarlarda **Atlama Süresi** düğmelerini etkinleştirebilirsiniz.<br>
+• Hızlı gezinme için ayarlarda **İleri atla** ve **Geri atla** düğmelerini etkinleştirebilirsiniz.<br>
 • Yerinizi kaydetmek için **Ses yer imleri** oluşturun.<br>
-• Kaldığınız yerden devam etmek için **Çalmaya Devam Et** kullanın.<br><br>
+• Kaldığınız yerden devam etmek için **Oynatmaya devam et** seçeneğini kullanın.<br><br>
 
 **Düzenleme ve Çevrimdışı Erişim**<br>
 • Sesli kitapları **tür**, **yazar** veya **seri** bazında çalma listelerine düzenleyin.<br>
@@ -599,13 +599,13 @@ Flacbox, iPhone, iPad ve Mac'te sesli kitap severler için tam donanımlı bir �
 Evet, Flacbox **SMB**, **WebDAV** ve **DLNA** protokolleri kullanarak NAS bağlantılarını destekler.<br><br>
 
 **SMB protokolü kullanarak NAS bağlamak için:**<br>
-• **"Bir bulut hizmeti bağla" → SMB**'ye dokunun.<br>
+• **"Bulut depolama hizmeti bağla" → SMB**'ye dokunun.<br>
 • NAS sunucu IP adresini ve paylaşılan klasör adını şu formatta girin: `smb://ip-adresiniz/paylaşılan-klasör`<br>
 • Protokol sürümünü seçin: **Otomatik**, **SMB1** veya **SMB2**.<br>
 • Giriş bilgilerinizi ve şifrenizi girin (gerekiyorsa).<br>
 • **"Bitti"**'ye dokunun.<br><br>
 
-Bağlantı başarılıysa NAS'ınızı **Bulut hizmetleri** bölümünde göreceksiniz.<br>
+Bağlantı başarılıysa NAS'ınızı **Bulut depolama** bölümünde göreceksiniz.<br>
 [Tam öğreticiyi oku](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **WebDAV protokolü ile bağlanmak için:**<br>
@@ -632,14 +632,14 @@ Bağlantı başarılıysa NAS'ınızı **Bulut hizmetleri** bölümünde görece
 
 **Bulut Hizmetinizi Bağlayın**<br>
 • **Bağlantılar** sekmesini açın.<br>
-• Menüden **Bir bulut hizmeti bağla**'yı seçin.<br>
+• Menüden **Bulut depolama hizmeti bağla**'yı seçin.<br>
 • Listeden istediğiniz bulut hizmetini seçin.<br>
 • Kimlik bilgilerinizi girin ve **Bitti**'ye dokunun.<br><br>
 
 **Cihazınızdaki Dosyaları İçe Aktarın**<br>
 Cihazınızdan, USB flash sürücüden, bilgisayardan veya NAS'tan dosya aktarabilirsiniz.<br>
 • **Yerel dosyalar** sekmesini açın.<br>
-• **Bu cihazdaki dosyalar** menüsünden **Dosya aç...** veya **Klasör aç...**'a dokunun.<br>
+• **Bu cihazdaki dosyalar** menüsünden **Dosyaları aç...** veya **Klasörleri aç...** seçeneğine dokunun.<br>
 • Cihazınızdaki dosya veya klasörleri seçin.<br>
 • Dosyaları uygulamaya aktarmak için **Aç**'a dokunun.<br><br>
 
@@ -653,8 +653,8 @@ Müzik manuel olarak veya senkronizasyon klasörleri kullanarak otomatik olarak 
 • Parçaları çevrimdışı kullanılabilir yapmak için indirme yöneticisini kullanın veya **Çevrimdışı mod**'u etkinleştirin.<br><br>
 
 **Otomatik Senkronizasyon**<br>
-• **Müzik Kütüphanesi ayarları**'nı açın.<br>
-• Otomatik senkronizasyonu açmak için **Senkronizasyon klasörleri**'ni seçin.<br>
+• **Kütüphane** ayarlarını açın.<br>
+• Otomatik senkronizasyonu açmak için **Bulut depolama taraması**'nı seçin.<br>
 • Uygulama seçilen klasörleri tarar ve desteklenen ses dosyalarını kütüphanenize ekler.<br><br>
 
 **Müzik Kütüphanenizi Keşfedin**<br>
@@ -665,7 +665,7 @@ Müzik manuel olarak veya senkronizasyon klasörleri kullanarak otomatik olarak 
 **Daha Fazla Bilgi Edinin**<br>
 Daha fazla yardım için bu öğreticileri keşfedin:<br><br>
 
-• [Dosyaları buluta yükle ve Flacbox'a bağla](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
+• [Dosyaları buluta yükleyin ve Flacbox'a bağlayın](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
 • [iPhone, iPad veya Mac'te Sesli Kitap Dinle](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)<br>
 • [iPhone veya Mac'te Depolanan Yerel Müziği Çal](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)<br>
 • [iCloud Drive'dan Müzik Çal](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>

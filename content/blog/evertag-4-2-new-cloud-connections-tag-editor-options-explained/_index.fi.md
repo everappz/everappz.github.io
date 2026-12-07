@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tiivistelmä:** [Evertag 4.2](/products/evertag) on iso päivitys äänen tunnistemerkintäeditoriin iPhonelle, iPadille ja Macille. Korjasimme keskeiset tunnisteenmuokkausvirheet ja lisäsimme yli 6 uutta pilvi- ja palvelinyhteyttä — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** ja protokollat **FTP**, **SFTP** ja **NFS**. Wi-Fi Drive sai päivitetyn käyttöliittymän, monivalintatilan, fiksumman lähetysjonon ja nopeammat siirrot. Koko sovellus on viritetty **Liquid Glass** -suunnittelua varten. Tämä julkaisu pureutuu syvällisesti myös Evertagin tunnistemerkintäeditorin asetuksiin — selittäen **ID3v2.4 vs ID3v2.3**, **albumin kannen skaalauksen**, **tunnisteiden kahdennuksen**, **pilvilatausmuodot**, **ladatun tiedoston poiston** ja tarkalleen mitkä asetukset valita, jos valmistelet ääntä **Spotifyyn**, **Apple Musiciin**, **Plexiin**, **Jellyfiniin** tai johonkin muuhun suoratoistopalveluun.
+**Tiivistelmä:** [Evertag 4.2](/products/evertag) on iso päivitys äänen tunnistemerkintäeditoriin iPhonelle, iPadille ja Macille. Korjasimme keskeiset tunnisteenmuokkausvirheet ja lisäsimme yli 6 uutta pilvi- ja palvelinyhteyttä — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3** ja protokollat **FTP**, **SFTP** ja **NFS**. Wi-Fi Drive sai päivitetyn käyttöliittymän, monivalintatilan, fiksumman lähetysjonon ja nopeammat siirrot. Koko sovellus on viritetty **Liquid Glass** -suunnittelua varten. Tämä julkaisu pureutuu syvällisesti myös Evertagin tunnistemerkintäeditorin asetuksiin — selittäen **ID3v2.4 vs ID3v2.3**, **albumin kannen skaalauksen**, **Kopioi tunnisteet** -asetuksen, **pilvilatausmuodot**, **ladatun tiedoston poiston** ja tarkalleen mitkä asetukset valita, jos valmistelet ääntä **Spotifyyn**, **Apple Musiciin**, **Plexiin**, **Jellyfiniin** tai johonkin muuhun suoratoistopalveluun.
 
 ---
 
@@ -77,7 +77,7 @@ Tämä on osa, jota useimmat käyttäjät eivät koskaan lue — ja se osa, joka
 Kun tallennat albumin kannen äänitiedostoon, Evertag voi skaalata kuvan ennen upottamista. Käytettävissä olevat vaihtoehdot:
 
 - **Pieni** — pienin vaikutus tiedoston kokoon, alhaisempi kuvan laatu.
-- **Keskikokoinen** — tasapainoinen valinta useimmille käyttäjille.
+- **Keskitaso** — tasapainoinen valinta useimmille käyttäjille.
 - **Suuri** — korkea laatu, sopii suurinäyttöisille soittimille ja CarPlaylle.
 - **Erittäin suuri** — erittäin korkea laatu, huomattava tiedostokoon kasvu.
 - **Alkuperäinen (Pois käytöstä)** — upottaa kannen alkuperäisellä resoluutiolla. **Ei skaalausta lainkaan.**
@@ -86,7 +86,7 @@ Kun tallennat albumin kannen äänitiedostoon, Evertag voi skaalata kuvan ennen 
 
 - **Korkeampi laatu = isompi tiedosto.** 3 000 × 3 000 pikselin kansi voi lisätä useita megatavuja jokaiseen kappaleeseen. Kerrottuna koko albumiin levytilan kuluma kasvaa nopeasti.
 - **Jotkut soittimet eivät käsittele suuria upotettuja kuvia hyvin.** Vanhemmat laitteet, jotkin auton päälaitteet ja jotkut perinneversiot pöytäkoneen soittimista voivat juuttua yli ~1 500 px:n kansiin tai kieltäytyä näyttämästä niitä.
-- **Useimpiin pilvi- ja suoratoistotyönkulkuihin** **Keskikokoinen** tai **Suuri** on optimaalinen valinta. Käytä **Alkuperäistä** vain kun tarvitset arkistolaatua tai valmistelet tiedostoja luotettavalle soittimelle.
+- **Useimpiin pilvi- ja suoratoistotyönkulkuihin** **Keskitaso** tai **Suuri** on optimaalinen valinta. Käytä **Alkuperäistä** vain kun tarvitset arkistolaatua tai valmistelet tiedostoja luotettavalle soittimelle.
 
 > **Alkuperäinen**-kokovaihtoehto kuuluu Evertagin premium-personointipäivitykseen. Vakiokoot (Pieni/Keskikokoinen/Suuri/Erittäin suuri) ovat ilmaisia.
 
@@ -119,9 +119,9 @@ Tämä on yksittäinen tärkein asetus yhteensopivuudelle. ID3v2 on MP3-tiedosto
 
 > **Nyrkkisääntö:** jos tunnisteesi näkyvät oikein kaikkialla v2.4:llä, jätä se päälle. Jos jopa yksi tärkeä soitin näyttää vääriä merkkejä, tyhjää tai ei lue tunnisteita, kytke v2.4 pois ja tallenna uudelleen.
 
-#### Tunnisteiden kahdennus
+#### Kopioi tunnisteet
 
-Kun otat **Tunnisteiden kahdennuksen** käyttöön, Evertag kirjoittaa yhteiset metatietokentät (otsikko, esittäjä, albumi jne.) tiedoston **molempiin ID3v1- ja ID3v2-osioihin**. Tämä parantaa yhteensopivuutta hyvin vanhojen soittimien kanssa, jotka lukevat vain ID3v1:tä (alkuperäinen 128-tavun tunniste tiedoston lopussa).
+Kun otat **Kopioi tunnisteet** -asetuksen käyttöön, Evertag kirjoittaa yhteiset metatietokentät (otsikko, esittäjä, albumi jne.) tiedoston **molempiin ID3v1- ja ID3v2-osioihin**. Tämä parantaa yhteensopivuutta hyvin vanhojen soittimien kanssa, jotka lukevat vain ID3v1:tä (alkuperäinen 128-tavun tunniste tiedoston lopussa).
 
 - **Useimmat käyttäjät eivät tarvitse tätä.** Modernit soittimet lukevat ID3v2:n ensin.
 - **Ota se käyttöön vain, jos** käytät vintage-laitteistoa tai tiettyä ohjelmistoa, joka jättää ID3v2:n huomiotta.
@@ -146,8 +146,8 @@ Etätiedoston muokkaamiseksi Evertag lataa sen ensin laitteeseesi. Muokkauksen j
 Evertagin tunnistemerkintäeditorin etusivu voi näyttää tai piilottaa painikkeita yksittäisille toiminnoille. Aktivoi vain ne, joita todella käytät, jotta käyttöliittymä pysyy keskittyneenä:
 
 - **Etsi äänitunnisteet automaattisesti** — etsii puuttuvat metatiedot verkosta tiedoston äänisormenjäljen perusteella.
-- **Etsi äänitunnisteet manuaalisesti** — etsi otsikon/esittäjän mukaan, kun automaattinen haku epäonnistuu.
-- **Etsi albumin kansi** — etsii ja upottaa korkealaatuisia kansia.
+- **Äänitunnisteiden manuaalinen haku** — etsi otsikon/esittäjän mukaan, kun automaattinen haku epäonnistuu.
+- **Etsi albumin kansikuvaa** — etsii ja upottaa korkealaatuisia kansia.
 - **Tallenna albumin kansi** — vie upotetun kannen valokuvakirjastoosi tai tiedostoihisi.
 - **Normalisoi koodaus** — korjaa rikkoutuneet ei-latinalaiset tekstit, jotka johtuvat vanhoista koodauksista (erittäin hyödyllinen kyrillisille, kiinalaisille ja japanilaisille kappaleille, jotka on rippattu vanhalla ohjelmistolla).
 - **Poista äänitunnisteet** — poistaa kaikki tunnisteet tiedostosta. Hyödyllinen ennen puhdasta uudelleentaggausta.
@@ -170,7 +170,7 @@ Lyhyt vastaus: **suoratoistopalvelut eivät aina kunnioita paikallisia tunnistei
 
 - **ID3v2.4: ON** — Apple Music käsittelee UTF-8:aa oikein.
 - **Albumin kansi: Suuri** — Applen sovellukset esittävät isoja kansia hyvin; Alkuperäinen on liikaa.
-- **Tunnisteiden kahdennus: OFF** — ei tarvita.
+- **Kopioi tunnisteet: OFF** — ei tarvita.
 - Varmista, että **Album Artist** on täytetty oikein — Apple Music käyttää sitä ryhmittelyyn.
 
 ### Tiedostojen valmistelu Spotify Local Filesille
@@ -201,7 +201,7 @@ Nämä itse-isännöidyt mediapalvelimet ovat erittäin sietokykyisiä. Ne lukev
 
 - **ID3v2.4: OFF** (käytä ID3v2.3:a) — vanhemmat päälaitteet eivät usein tue v2.4:ää.
 - **Albumin kansi: Keskikokoinen** — monet autonäytöt jumiutuvat suuriin upotettuihin kansiin.
-- **Tunnisteiden kahdennus: ON** — vanhemmat autoradiot lukevat joskus vain ID3v1-varajärjestelmää.
+- **Kopioi tunnisteet: ON** — vanhemmat autoradiot lukevat joskus vain ID3v1-varajärjestelmää.
 
 ## Muut parannukset
 
@@ -242,15 +242,15 @@ Spotify näyttää enimmäkseen metatietoja omasta luettelostaan — paikallisia
 {{% /ls-details %}}
 
 {{% ls-details title="Minkä kokoisen albumin kannen valitsen Evertagissa?" closed="true" %}}
-Useimmille käyttäjille: **Suuri**. Näyttää hyvältä puhelimissa, iPadeissa, Maceissa ja moderneissa autonäytöissä paisuttamatta tiedostoja liikaa. Käytä **Keskikokoista**, jos kirjastosi on valtava ja haluat säästää levyä. Käytä **Alkuperäistä** (ei skaalausta) vain arkistomastereille tai kun todella tarvitset maksimilaadun — mutta huomaa, että jotkut vanhemmat soittimet kamppailevat erittäin suurten upotettujen kansien kanssa. **Alkuperäinen** kuuluu Evertagin premium-personointipäivitykseen.
+Useimmille käyttäjille: **Suuri**. Näyttää hyvältä puhelimissa, iPadeissa, Maceissa ja moderneissa autonäytöissä paisuttamatta tiedostoja liikaa. Käytä vaihtoehtoa **Keskitaso**, jos kirjastosi on valtava ja haluat säästää levyä. Käytä **Alkuperäistä** (ei skaalausta) vain arkistomastereille tai kun todella tarvitset maksimilaadun — mutta huomaa, että jotkut vanhemmat soittimet kamppailevat erittäin suurten upotettujen kansien kanssa. **Alkuperäinen** kuuluu Evertagin premium-personointipäivitykseen.
 {{% /ls-details %}}
 
 {{% ls-details title="Tekevätkö suuremmat albumin kannet tiedostoistani isompia?" closed="true" %}}
 Kyllä. 3 000 × 3 000 px:n kannen upottaminen voi lisätä useita megatavuja yhteen äänitiedostoon. 1 000 kappaleen kirjastossa se kasvaa gigatavuiksi. Jos tila on tiukalla, käytä Keskikokoista tai Suurta; jos suoratoistat NAS:lta, jossa koolla ei ole väliä, Erittäin suuri tai Alkuperäinen ovat hyviä.
 {{% /ls-details %}}
 
-{{% ls-details title="Mikä on Tunnisteiden kahdennus ja pitäisikö se ottaa käyttöön?" closed="true" %}}
-Tunnisteiden kahdennus kirjoittaa ydinmetadatan sekä ID3v1- (legacy 128-tavun) että ID3v2- (moderniin) osioon tiedostossa. Ota se käyttöön vain, jos kohdistat erittäin vanhoihin soittimiin tai laitteistoihin, jotka lukevat ID3v1:tä. Kaikkeen moderniin (älypuhelimet, tietokoneet, uudemmat autoradiot) jätä se pois.
+{{% ls-details title="Mikä on Kopioi tunnisteet -asetus ja pitäisikö se ottaa käyttöön?" closed="true" %}}
+Kopioi tunnisteet -asetus kirjoittaa ydinmetadatan sekä ID3v1- (legacy 128-tavun) että ID3v2- (moderniin) osioon tiedostossa. Ota se käyttöön vain, jos kohdistat erittäin vanhoihin soittimiin tai laitteistoihin, jotka lukevat ID3v1:tä. Kaikkeen moderniin (älypuhelimet, tietokoneet, uudemmat autoradiot) jätä se pois.
 {{% /ls-details %}}
 
 {{% ls-details title="Muokkaako Evertag tunnisteita suoraan pilvitiedostoissa?" closed="true" %}}

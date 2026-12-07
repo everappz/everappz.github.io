@@ -40,8 +40,8 @@ Flacbox è un download gratuito e funziona su iPhone, iPad e Mac.
 
 Scegli il modo più semplice per te:
 
-- **Wi-Fi Drive** — apri Connessioni, poi Computer, poi Connetti tramite Wi-Fi, e trascina i file da qualsiasi browser desktop. Consulta la [guida di Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
-- **Archivio cloud** — collega iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive e altri 20, poi riproduci in streaming direttamente dal cloud.
+- **Wi-Fi Drive** — apri Connessioni, poi Computer, poi Connettere utilizzando Wi-Fi, e trascina i file da qualsiasi browser desktop. Consulta la [guida di Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+- **Archiviazione cloud** — collega iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive e altri 20, poi riproduci in streaming direttamente dal cloud.
 - **NAS o computer** — connettiti tramite SMB, WebDAV, DLNA, FTP, SFTP o NFS (Synology, QNAP, WD My Cloud, Time Capsule o qualsiasi condivisione Samba). L'elenco completo è nella [guida alle Connessioni](/docs/guide/flacbox/flacbox-guide-connections).
 - **Chiavetta USB** — collega una SanDisk iXpand o qualsiasi lettore esterno e riproduci [direttamente dall'unità](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), senza importare.
 - **Condivisione file iTunes o Finder** — tramite un cavo Lightning o USB-C.
@@ -71,11 +71,11 @@ In totale fanno più di 120 formati, che coprono praticamente qualsiasi cosa in 
 
 ## Tre motori audio, incluso il motore BASS
 
-Puoi scegliere il motore di riproduzione in Impostazioni, poi Lettore audio, poi Codec audio:
+Puoi scegliere il motore di riproduzione in Impostazioni, poi Lettore audio, poi Generale, poi Motore di riproduzione:
 
-- **System Codec + FFmpeg** — massima compatibilità e stabilità.
-- **FFmpeg** — forza il percorso FFmpeg, che sblocca la correzione dell'intonazione e una frequenza di campionamento di uscita personalizzata.
-- **Motore BASS™** — il core di riproduzione professionale aggiunto in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Sblocca gli effetti audio in tempo reale, il processore DSP, il visualizzatore musicale, la riproduzione tracker e MOD e il ricampionamento di alta qualità. Aggiunge inoltre un controllo dell'intonazione indipendente (±60 semitoni) e un controllo del tempo (da 0.1× a 4×).
+- **Standard** — massima compatibilità e stabilità.
+- **Universale** — forza il percorso FFmpeg, che sblocca la correzione dell'intonazione e una frequenza di campionamento di uscita personalizzata.
+- **Effetti sonori** — il core di riproduzione professionale BASS™ aggiunto in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Sblocca gli effetti audio in tempo reale, il processore DSP, il visualizzatore musicale, la riproduzione tracker e MOD e il ricampionamento di alta qualità. Aggiunge inoltre un controllo dell'intonazione indipendente (±60 semitoni) e un controllo del tempo (da 0.1× a 4×).
 
 ## Equalizzatore a 10 bande, bass boost e preamplificatore
 
@@ -89,10 +89,10 @@ Flacbox include un equalizzatore grafico a 10 bande con preset in stile iPod com
 
 Quando il motore BASS è attivo, ottieni undici effetti in tempo reale che puoi sovrapporre e regolare mentre la musica suona. Nulla viene ricodificato, e disattivare un effetto riporta subito il suono originale:
 
-- **Riverbero** — da una piccola stanza a una cattedrale.
+- **Reverb** — da una piccola stanza a una cattedrale.
 - **Delay ed eco multi-tap** — da uno slapback secco a una lunga coda ambient.
 - **Crossfeed** — miscela i canali stereo così le cuffie suonano più come veri diffusori nei mix con panning estremo.
-- **Compressore** — uniforma le parti forti e deboli, ottimo per l'auto o la palestra.
+- **Compressor** — uniforma le parti forti e deboli, ottimo per l'auto o la palestra.
 - **Chorus, Flanger, Phaser, Auto-Wah, Distortion e Stereo Rotation** — effetti creativi di modulazione e carattere.
 
 Flacbox ha anche un livellamento automatico del volume basato sullo standard di loudness EBU R128 di qualità broadcast. Album e playlist casuali vengono riprodotti a un livello costante, così non devi sempre mettere mano al volume. Include i preset Light, Standard, Strong e Night.

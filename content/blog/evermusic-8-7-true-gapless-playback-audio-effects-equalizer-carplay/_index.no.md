@@ -40,11 +40,11 @@ Hver effekt leveres med et **kuratert bibliotek av forhåndsinnstillinger** for 
 
 ### Reverb
 
-Legger til en følelse av rom, fra et stramt rom til en katedral. Bygget på Apples `AVAudioUnitReverb` tilbyr den **13 rom-forhåndsinnstillinger** (Lite rom, Middels sal, Plate, Katedral og flere) pluss en **wet/dry-miks**-kontroll fra 0 til 100 % slik at du bestemmer hvor mye rom du vil legge til.
+Legger til en følelse av rom, fra et stramt rom til en katedral. Bygget på Apples `AVAudioUnitReverb` tilbyr den **13 rom-forhåndsinnstillinger** (Small Room, Medium Hall, Plate, Cathedral og flere) pluss en **wet/dry-miks**-kontroll fra 0 til 100 % slik at du bestemmer hvor mye rom du vil legge til.
 
 ### Delay (Ekko)
 
-Et klassisk ekko med **10 forhåndsinnstillinger** — Slapback, Tape-ekko, Dub, Ambient og andre. Du kan stille inn **delay-tiden** (opptil 2 sekunder), **feedback** (hvor mange gjentakelser), en **lavpass-cutoff** for å varme opp gjentakelsene, og **wet/dry-miksen**.
+Et klassisk ekko med **10 forhåndsinnstillinger** — Slapback, Tape Echo, Dub, Ambient og andre. Du kan stille inn **delay-tiden** (opptil 2 sekunder), **feedback** (hvor mange gjentakelser), en **lavpass-cutoff** for å varme opp gjentakelsene, og **wet/dry-miksen**.
 
 ### Distortion
 
@@ -52,7 +52,7 @@ Fra subtil grus til full lo-fi-ødeleggelse, drevet av `AVAudioUnitDistortion` m
 
 ### Compressor
 
-En dynamikkprosessor (Apples `AUDynamicsProcessor`) som jevner ut høye og stille passasjer. Den eksponerer det fulle profesjonelle kontrollsettet — **terskel, forhold/headroom, attack, release, ekspansjon og makeup-gain** — med **10 forhåndsinnstillinger** tilpasset virkelige situasjoner: Tale / Podkast, Sen kveld, Filmdialog, Strømmematch og Maksimal lydstyrke blant dem.
+En dynamikkprosessor (Apples `AUDynamicsProcessor`) som jevner ut høye og stille passasjer. Den eksponerer det fulle profesjonelle kontrollsettet — **terskel, forhold/headroom, attack, release, ekspansjon og makeup-gain** — med **10 forhåndsinnstillinger** tilpasset virkelige situasjoner: Voice / Podcast, Late Night, Movie Dialog, Streaming Match og Maximum Loudness blant dem.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ I motsetning til ReplayGain krever den **ingen** tagger i filene dine, og den en
 
 Fire forhåndsinnstillinger dekker de vanlige tilfellene:
 
-- **Lett** — mild jevning (mål −20 LUFS).
+- **Light** — mild jevning (mål −20 LUFS).
 - **Standard** — standarden, strømmestil-lydstyrke (mål −16 LUFS, opptil +12 dB løft for stille spor).
-- **Sterk** — aggressiv tilpasning for svært blandede biblioteker (mål −14 LUFS).
-- **Natt** — stillere og konsistent for kveldslytting på lavt volum (mål −23 LUFS).
+- **Strong** — aggressiv tilpasning for svært blandede biblioteker (mål −14 LUFS).
+- **Night** — stillere og konsistent for kveldslytting på lavt volum (mål −23 LUFS).
 
 Du trenger ikke lenger å strekke deg etter volumet mellom sanger.
 
@@ -146,7 +146,7 @@ Crossfeed blander en liten, filtrert mengde av hver stereokanal inn i den andre,
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan fungerer volumnormalisering i Evermusic?" closed="true" %}}
-Evermusic 8.7 måler hvert spors opplevde lydstyrke ved hjelp av EBU R128-standarden (ITU-R BS.1770) i sanntid og justerer forsiktig nivået mot et konsistent mål slik at spor ikke hopper i volum. Den krever ingen ReplayGain-tagger og endrer ikke filene dine. Fire forhåndsinnstillinger er tilgjengelige — Lett (−20 LUFS), Standard (−16 LUFS), Sterk (−14 LUFS) og Natt (−23 LUFS) — og normaliseringen nullstilles rent når du søker eller bytter spor.
+Evermusic 8.7 måler hvert spors opplevde lydstyrke ved hjelp av EBU R128-standarden (ITU-R BS.1770) i sanntid og justerer forsiktig nivået mot et konsistent mål slik at spor ikke hopper i volum. Den krever ingen ReplayGain-tagger og endrer ikke filene dine. Fire forhåndsinnstillinger er tilgjengelige — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) og Night (−23 LUFS) — og normaliseringen nullstilles rent når du søker eller bytter spor.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Evermusics volumnormalisering det samme som ReplayGain?" closed="true" %}}

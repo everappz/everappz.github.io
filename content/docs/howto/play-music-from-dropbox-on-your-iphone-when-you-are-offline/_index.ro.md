@@ -41,23 +41,23 @@ Evermusic este absolut gratuit și disponibil atât pentru iPhone, cât și pent
 
 ### Conectați Dropbox
 
-Odată ce Evermusic este instalat, deschideți fila **Conexiuni** → **Conectați un serviciu cloud**, selectați **Dropbox** din lista de conturi cloud disponibile și adăugați contul dvs. Puteți autoriza folosind aplicația nativă sau un formular web cu login și parolă. Această conexiune este securizată, iar Evermusic nu accesează contul sau datele dvs.
+Odată ce Evermusic este instalat, deschideți fila **Conexiuni** → **Conectare la un serviciu de stocare în cloud**, selectați **Dropbox** din lista de conturi cloud disponibile și adăugați contul dvs. Puteți autoriza folosind aplicația nativă sau un formular web cu login și parolă. Această conexiune este securizată, iar Evermusic nu accesează contul sau datele dvs.
 
 ## Bucurați-vă de muzică
 
 ### Bibliotecă muzicală nelimitată
 
-Conectați conturi cloud nelimitate. Evermusic scanează stocările conectate pentru fișiere audio (MP3, WAV și altele), iar toate piesele găsite apar în fila **Bibliotecă muzicală**. Atingeți pentru a reda.
+Conectați conturi cloud nelimitate. Evermusic scanează stocările conectate pentru fișiere audio (MP3, WAV și altele), iar toate piesele găsite apar în fila **Bibliotecă**. Atingeți pentru a reda.
 
 ### Îmbunătățiți experiența de ascultare
 
-Evermusic dispune de un egalizator integrat cu 10 benzi cu presetări, preamplificator și amplificator de bas. Fanii de cărți audio pot folosi **marcajele audio** și comenzile de **viteză de redare**. Există, de asemenea, un **cronometru de somn**, comenzi pe ecranul de blocare și suport de streaming pentru **Google Chromecast** și **Apple TV**.
+Evermusic dispune de un egalizator integrat cu 10 benzi cu presetări, preamplificator și amplificator de bas. Fanii de cărți audio pot folosi **marcajele audio** și comenzile de **viteză de redare**. Există, de asemenea, un **temporizator de somn**, comenzi pe ecranul de blocare și suport de streaming pentru **Google Chromecast** și **Apple TV**.
 
 ## Descărcați pentru redare offline
 
 ### Acces offline
 
-Descărcați piesele preferate pentru redare offline selectând **Descărcați** din meniul de opțiuni. Evermusic include și un **cache al playerului** — toate fișierele redate recent sunt accesibile offline din secțiunea **Fișiere**. Listele de redare offline sunt de asemenea disponibile; activați **Disponibil offline** pentru orice listă de redare.
+Descărcați piesele preferate pentru redare offline selectând **Descărcați** din meniul de opțiuni. Evermusic include și un **cache al playerului** — toate fișierele redate recent sunt accesibile offline din secțiunea **Fișiere**. Listele de redare offline sunt de asemenea disponibile; alegeți **Activare modul offline** pentru orice listă de redare.
 
 ## Editați fișierele audio ca un profesionist
 

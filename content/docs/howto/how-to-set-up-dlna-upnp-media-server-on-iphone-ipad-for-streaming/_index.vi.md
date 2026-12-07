@@ -37,7 +37,7 @@ Vào **Cài đặt**, rồi **Chia sẻ**, rồi **Kết nối**. Đảm bảo *
 
 ### Bước 3: Bắt đầu chia sẻ
 
-Trở lại thẻ **Chia sẻ**, chạm nút **Bắt đầu** lớn. Thiết bị của bạn giờ đã là một máy chủ media trên mạng Wi-Fi. Nó hiện ra với các thiết bị khác dưới cái tên thân thiện, chính là tên thiết bị hiển thị trong ứng dụng (kiểu như "Speedy-Hare" cho tới khi bạn đổi).
+Trở lại thẻ **Chia sẻ**, chạm nút **BẬT** lớn. Thiết bị của bạn giờ đã là một máy chủ media trên mạng Wi-Fi. Nó hiện ra với các thiết bị khác dưới cái tên thân thiện, chính là tên thiết bị hiển thị trong ứng dụng (kiểu như "Speedy-Hare" cho tới khi bạn đổi).
 
 Phát trực tuyến DLNA luôn để mở, nên không có mật khẩu nào phải nhập trên TV. Hãy giữ Everdisk mở trên màn hình trong lúc bạn xem, vì iOS sẽ tạm dừng các ứng dụng bị đẩy hẳn xuống nền.
 

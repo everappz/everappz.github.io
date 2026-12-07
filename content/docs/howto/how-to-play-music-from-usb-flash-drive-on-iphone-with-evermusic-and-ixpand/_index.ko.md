@@ -35,8 +35,8 @@ iPhone 또는 iPad의 저장 공간이 부족하신가요? Evermusic를 사용�
 ## iXpand Flash Drive 연결
 iXpand Flash Drive를 iPhone 또는 iPad의 라이트닝 포트에 연결하세요. 그런 다음 Evermusic 앱을 여세요.
 
-## 연결하기 탭으로 이동
-Evermusic에서 **연결하기** 탭으로 이동하세요. 화면 상단의 **연결된 액세서리** 섹션에서 연결된 플래시 드라이브를 확인할 수 있습니다.
+## 연결 탭으로 이동
+Evermusic에서 **연결** 탭으로 이동하세요. 화면 상단의 **연결된 액세서리** 섹션에서 연결된 플래시 드라이브를 확인할 수 있습니다.
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_d5d1bfc04a0f427eb84a85659d48cfd3~mv2.jpg" alt="Evermusic with iXpand Drive: Connect Screen" width="400" >}}
 

@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Résumé :** Evermusic et Flacbox prennent en charge l'importation de fichiers de listes de lecture M3U, M3U8 et CUE depuis le stockage cloud, les fichiers locaux de l'application ou votre appareil. Allez dans Listes de lecture > Plus > Importer une liste de lecture, sélectionnez une source, choisissez votre fichier, et l'application crée votre liste de lecture automatiquement.
+**Résumé :** Evermusic et Flacbox prennent en charge l'importation de fichiers de listes de lecture M3U, M3U8 et CUE depuis le stockage cloud, les fichiers locaux de l'application ou votre appareil. Allez dans Playlists > Plus > Importer la playlist, sélectionnez une source, choisissez votre fichier, et l'application crée votre liste de lecture automatiquement.
 
 M3U, qui signifie MP3 URL ou Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, est un format de fichier informatique utilisé pour les listes de lecture multimédia. L'une de ses utilisations principales est la création de fichiers de listes de lecture à entrée unique pointant vers des flux sur Internet. Ces fichiers offrent un accès pratique au contenu en streaming et sont couramment utilisés pour les téléchargements, les e-mails et l'écoute de la radio Internet.
 
@@ -20,7 +20,7 @@ De plus, les fichiers M3U peuvent inclure des commentaires préfixés par le car
 
 Dans nos applications Evermusic et Flacbox, nous avons implémenté la fonctionnalité d'importation de fichiers M3U, éliminant le besoin de création manuelle de listes de lecture. Ce guide vous accompagnera dans l'importation de vos listes de lecture depuis le stockage cloud, les fichiers locaux ou les fichiers de votre appareil directement dans l'application.
 
-Tout d'abord, accédez à la section 'Listes de lecture'. Ensuite, appuyez sur le bouton 'Plus' situé dans le coin supérieur droit. Dans le menu qui apparaît, sélectionnez l'option 'Importer une liste de lecture'.
+Tout d'abord, accédez à la section 'Playlists'. Ensuite, appuyez sur le bouton 'Plus' situé dans le coin supérieur droit. Dans le menu qui apparaît, sélectionnez l'option 'Importer la playlist'.
 
 ![action d'importation de liste de lecture](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -32,7 +32,7 @@ Sur l'écran suivant, choisissez l'emplacement du fichier. Les options prises en
 
 ![sélectionner l'emplacement du fichier](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Sélectionnons le stockage cloud connecté et ouvrons le dossier contenant le fichier de liste de lecture. Les extensions de fichiers de listes de lecture prises en charge comprennent M3U, M3U8 et CUE. Sélectionnez le fichier de liste de lecture et appuyez sur 'Fait' pour confirmer votre sélection.
+Sélectionnons le stockage cloud connecté et ouvrons le dossier contenant le fichier de liste de lecture. Les extensions de fichiers de listes de lecture prises en charge comprennent M3U, M3U8 et CUE. Sélectionnez le fichier de liste de lecture et appuyez sur 'OK' pour confirmer votre sélection.
 
 ![sélectionner le fichier M3U](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Cependant, si vous souhaitez importer une liste de lecture située sur votre app
 
 En raison des politiques de sécurité, l'application ne peut accéder qu'au fichier que vous sélectionnez via le sélecteur de fichiers système. Cependant, le fichier de liste de lecture peut inclure des liens vers d'autres fichiers multimédia sur votre appareil. Pour importer une liste de lecture depuis votre appareil, vous devez sélectionner un dossier contenant à la fois le fichier de liste de lecture et tous les fichiers multimédia liés. Dans ce cas, l'application scannera le dossier sélectionné, trouvera le fichier de liste de lecture, construira la liste des pistes et l'importera dans la bibliothèque musicale.
 
-De plus, vous pouvez importer plusieurs listes de lecture à la fois en appuyant sur le bouton "Plus d'actions" et en sélectionnant "Importer des listes de lecture depuis un dossier". L'application scannera alors le contenu du dossier, trouvera les fichiers de listes de lecture pris en charge et les importera dans la bibliothèque.
+De plus, vous pouvez importer plusieurs listes de lecture à la fois en appuyant sur le bouton "Plus d'actions", en sélectionnant "Importer la playlist" et en sélectionnant plusieurs fichiers de listes de lecture. L'application importera alors toutes les listes de lecture sélectionnées dans la bibliothèque.
 
 ## Questions fréquemment posées
 
@@ -97,7 +97,7 @@ Le fichier de liste de lecture doit contenir des chemins corrects vers vos fichi
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je importer plusieurs listes de lecture à la fois ?" closed="true" %}}
-Oui. Utilisez le bouton Plus d'actions et sélectionnez "Importer des listes de lecture depuis un dossier". L'application scanne le dossier pour tous les fichiers de listes de lecture pris en charge et les importe en une seule étape.
+Oui. Utilisez le bouton Plus d'actions, sélectionnez "Importer la playlist" et sélectionnez plusieurs fichiers de listes de lecture. L'application les importe tous en une seule étape.
 {{% /ls-details %}}
 
 {{% ls-details title="Dois-je créer les listes de lecture manuellement ?" closed="true" %}}

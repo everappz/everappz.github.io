@@ -27,12 +27,12 @@ Tidak seperti kebanyakan aplikasi media, Evervideo menggabungkan akun cloud, ber
 Baik Anda menggunakan iPhone, iPad, atau mode jendela kompak di Mac, semua fitur aplikasi dapat diakses dari bilah tab di bagian bawah layar. Di iPad dan Mac, menu yang sama tersedia di sidebar kiri sehingga Anda dapat menjaga lebih banyak layar untuk konten video.
 
 - **Terbaru** — Evervideo dibuka di sini secara default. Daftar setiap video yang baru saja Anda tonton, dengan thumbnail dan kemajuan pemutaran per file, sehingga Anda dapat melanjutkan salah satunya dengan satu ketuk.
-- **Favorit** — setiap video dan folder yang telah Anda tandai sebagai favorit, dengan Lebih banyak tindakan cepat pada setiap item.
-- **Perpustakaan Media** — perpustakaan media Anda, dikelompokkan berdasarkan Album, Genre, Daftar Putar, Terbaru, dan Favorit. Anda juga dapat menelusuri video dari perpustakaan Foto (Semua Video, Pendek, Sedang, Panjang, Rekaman Layar, dan Album Foto Anda) dan perpustakaan Music (Album, Genre, Daftar Putar).
+- **Favorit** — setiap video dan folder yang telah Anda tandai sebagai favorit, dengan Tindakan lainnya cepat pada setiap item.
+- **Perpustakaan** — perpustakaan media Anda, dikelompokkan berdasarkan Album, Genre, Daftar Putar, Terbaru, dan Favorit. Anda juga dapat menelusuri video dari perpustakaan Foto (Semua Video, Pendek, Sedang, Panjang, Rekaman Layar, dan Album Foto Anda) dan perpustakaan Music (Album, Genre, Daftar Putar).
 - **Daftar Putar** — kelola setiap daftar putar video di satu tempat: buat, ganti nama, edit seni sampul, susun ulang, aktifkan mode offline, impor file M3U / M3U8 / CUE, dan ekspor ke M3U / CSV / TXT.
-- **File** — manajer file all-in-one. Tab File menggabungkan apa yang sebagian besar aplikasi akan pisahkan menjadi 'Koneksi' dan 'File Lokal': penyimpanan cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk, dan banyak lagi), berbagi NAS melalui SMB / WebDAV / FTP / SFTP / NFS / DLNA, server media yang dihosting sendiri (Plex, Jellyfin, Emby, Subsonic, Navidrome), stream kamera IP RTSP, penyimpanan objek kompatibel S3, folder Dokumen Anda, file di iPhone / iPad / Mac ini, antrean transfer, dan bagian Perangkat yang Tersedia. Ikon Transfer berbentuk panah berputar di pojok kiri atas memberikan akses instan ke unduhan dan unggahan aktif.
-- **Pengaturan** — ubah pengaturan aplikasi: pemutar media (Picture-in-Picture, decoder perangkat keras, equalizer video, penskalaan video, rotasi), audio (equalizer, laju sampel, saluran, buffer IO), subtitle (trek primer / sekunder, font, file eksternal), perpustakaan media, manajer file, widget Layar Utama, personalisasi, bahasa, kode sandi, dan cadangan & pemulihan.
-- **Akses Cepat** — terletak di bagian atas layar File dan Perpustakaan Media untuk akses cepat ke terbaru dan favorit dalam setiap konteks.
+- **File** — manajer file all-in-one. Tab File menggabungkan apa yang sebagian besar aplikasi akan pisahkan menjadi 'Koneksi' dan 'File Lokal': penyimpanan cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk, dan banyak lagi), berbagi NAS melalui SMB / WebDAV / FTP / SFTP / NFS / DLNA, server media yang dihosting sendiri (Plex, Jellyfin, Emby, Subsonic, Navidrome), stream kamera IP RTSP, penyimpanan objek kompatibel S3, folder Dokumen Anda, file di iPhone / iPad / Mac ini, antrean transfer, dan bagian Perangkat yang tersedia. Ikon Transfer berbentuk panah berputar di pojok kiri atas memberikan akses instan ke unduhan dan unggahan aktif.
+- **Pengaturan** — ubah pengaturan aplikasi: pemutar multimedia (equalizer video, penskalaan video, rotasi, mode tampilan), audio (equalizer, laju sampel, saluran, buffer IO), subtitle (trek subtitle, file subtitle, ukuran font), perpustakaan media, manajer file, widget Layar Utama, personalisasi, bahasa, kode sandi, dan cadangan & pemulihan.
+- **Akses Cepat** — terletak di bagian atas layar File dan Perpustakaan untuk akses cepat ke terbaru dan favorit dalam setiap konteks.
 
 ## Pemutar Media Kompak
 
@@ -42,18 +42,18 @@ Ini berarti Anda dapat terus menonton video sambil menelusuri perpustakaan untuk
 
 Di macOS, pemutar kompak juga dapat dilepas sebagai jendela mini-player mengambang terpisah sehingga tetap di atas setiap aplikasi lain yang Anda gunakan — sempurna untuk tutorial, kuliah, atau menonton film sambil bekerja.
 
-## Picture-in-Picture (PiP)
+## Gambar-dalam-Gambar (PiP)
 
-Di iPhone dan iPad, Evervideo sepenuhnya mendukung Picture-in-Picture (PiP), jadi saat Anda beralih ke aplikasi lain, video terus diputar dalam jendela mengambang yang dapat dipindahkan. Ketuk ikon PiP pada pemutar layar penuh untuk masuk ke mode PiP secara manual; seret jendela mengambang ke sudut mana pun; cubit untuk mengubah ukuran; ketuk sekali untuk memunculkan kontrol dasar putar / jeda / lewati; dan ketuk tombol perluas kecil untuk kembali ke Evervideo penuh.
+Di iPhone dan iPad, Evervideo sepenuhnya mendukung Gambar-dalam-Gambar (PiP), jadi saat Anda beralih ke aplikasi lain, video terus diputar dalam jendela mengambang yang dapat dipindahkan. Ketuk ikon PiP pada pemutar layar penuh untuk masuk ke mode PiP secara manual; seret jendela mengambang ke sudut mana pun; cubit untuk mengubah ukuran; ketuk sekali untuk memunculkan kontrol dasar putar / jeda / lewati; dan ketuk tombol perluas kecil untuk kembali ke Evervideo penuh.
 
 PiP bekerja dengan semua format video yang diputar Evervideo, termasuk file yang di-streaming cloud dan stream RTSP, dan terus berjalan saat ponsel Anda terkunci.
 
-## Lebih banyak tindakan
+## Tindakan lainnya
 
-Hampir setiap item konten di layar memiliki tombol Lebih banyak tindakan (ikon tiga titik "⋯"). Ketuk untuk membuka menu yang sensitif konteks dengan setiap tindakan yang tersedia untuk item tersebut — putar berikutnya, putar nanti, tambahkan ke daftar putar, tambahkan ke favorit, edit tag, unduh, bagikan, ganti nama, pindahkan, dan sebagainya. Daftar panjang bergulir secara vertikal sehingga Anda dapat menjangkau tindakan yang kurang umum tanpa memenuhi UI utama.
+Hampir setiap item konten di layar memiliki tombol Tindakan lainnya (ikon tiga titik "⋯"). Ketuk untuk membuka menu yang sensitif konteks dengan setiap tindakan yang tersedia untuk item tersebut — putar berikutnya, putar nanti, tambahkan ke daftar putar, tambahkan ke favorit, unduh, bagikan, ganti nama, pindahkan, dan sebagainya. Daftar panjang bergulir secara vertikal sehingga Anda dapat menjangkau tindakan yang kurang umum tanpa memenuhi UI utama.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Menu Lebih banyak tindakan Favorit Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
+  {{< ls-card title="" subtitle="Menu Tindakan lainnya Favorit Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
 {{< /cards >}}
 
 ## Toolbar Atas
@@ -61,7 +61,7 @@ Hampir setiap item konten di layar memiliki tombol Lebih banyak tindakan (ikon t
 Toolbar atas, terletak tepat di bawah bilah navigasi, menyediakan akses cepat ke tindakan per layar yang paling umum. Anda dapat menampilkan atau menyembunyikannya dengan gerakan geser ke bawah sederhana.
 
 - **Cari** — mulai pencarian dalam layar saat ini (folder, daftar putar, album, genre, perpustakaan, atau antrean).
-- **Lanjutkan Pemutaran** — Evervideo dapat memulihkan status pemutar dan posisi terakhir untuk direktori, album, genre, atau daftar putar saat ini. Opsi ini muncul saat **Simpan Status Audio / Pemutar Media** diaktifkan di pengaturan.
+- **Lanjutkan Pemutaran** — Evervideo dapat memulihkan status pemutar dan posisi terakhir untuk direktori, album, genre, atau daftar putar saat ini. Opsi ini muncul saat **Simpan antrean pemutaran** diaktifkan di pengaturan.
 - **Putar Semua** — menambahkan setiap video dari halaman saat ini ke antrean pemutar, mempertahankan urutan sortir saat ini.
 - **Acak Semua** — menambahkan setiap video dari halaman saat ini ke antrean pemutar, diacak. Bagus untuk menemukan kembali album klip yang sudah lama terlupakan.
 
@@ -111,7 +111,7 @@ Evervideo sepenuhnya dapat diakses dengan **VoiceOver**: setiap komponen memilik
 ### Menyesuaikan Posisi Trek dalam Daftar Putar dengan VoiceOver
 
 1. Buka daftar putar dan ketuk tombol **Lainnya**.
-2. Pilih **Atur Ulang Lagu**. Daftar beralih ke mode pengeditan.
+2. Pilih **Ubah urutan file**. Daftar beralih ke mode pengeditan.
 3. Ketuk ikon indikator urutan ulang dekat judul trek untuk memberikan fokus.
 4. **Ketuk dua kali** indikator urutan ulang. Pada ketukan kedua, jangan lepaskan jari Anda — tahan hingga Anda mendengar suara yang menunjukkan sel siap dipindahkan.
 5. Anda sekarang dapat memindahkan sel ke posisi barunya.

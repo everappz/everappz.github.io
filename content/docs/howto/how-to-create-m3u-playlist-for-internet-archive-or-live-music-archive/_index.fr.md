@@ -134,7 +134,7 @@ Pour lire le fichier `.m3u` téléchargé sur votre appareil Apple, utilisez l'a
 
 ### 2. Importer la playlist
 
-Appuyez sur **Add Playlist**, puis choisissez **Import Playlist**.
+Appuyez sur le bouton **plus (+)**, puis choisissez **Importer la playlist**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Appuyez sur Import Playlist pour ajouter le M3U téléchargé" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Appuyez sur **Open** pour confirmer la sélection.
 
 Une fois le dossier connecté, trouvez et sélectionnez votre fichier `.m3u`.
 
-Appuyez sur **Done** pour confirmer la sélection.
+Appuyez sur **OK** pour confirmer la sélection.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Sélectionnez le fichier playlist M3U depuis le dossier" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

@@ -15,7 +15,7 @@ Everdisk houdt je bestanden op je eigen netwerk en geeft je eenvoudige knoppen o
 Standaard kan iedereen op hetzelfde netwerk die je adres heeft je gedeelde bestanden openen. Om een aanmelding te vereisen:
 
 1. Ga naar **Instellingen → Delen → Toegang**.
-2. Voer een **Login** en een **Wachtwoord** in.
+2. Voer een **Inlognaam** en een **Wachtwoord** in.
 3. Nu vragen de verbindingen **Browser (HTTP)**, **Computer (WebDAV)**, **Computer (geavanceerd) (SMB)** en **Andere apps en apparaten (FTP)** allemaal om die gegevens voordat ze je bestanden tonen.
 
 Laat beide velden leeg voor open toegang. Je wachtwoord wordt veilig opgeslagen in de sleutelhanger van het apparaat.
@@ -28,7 +28,7 @@ Een login en wachtwoord bepalen **wie** verbinding mag maken, maar de gegevens z
 
 Zo zet je het aan:
 
-1. Stel een **Login** en **Wachtwoord** in zoals hierboven - versleutelde verbindingen kunnen niet anoniem zijn.
+1. Stel een **Inlognaam** en **Wachtwoord** in zoals hierboven - versleutelde verbindingen kunnen niet anoniem zijn.
 2. Ga naar **Instellingen → Delen** en zet **SMB-versleuteling vereisen** aan.
 3. **Stop en Start** het delen opnieuw zodat de wijziging van kracht wordt.
 
@@ -48,15 +48,15 @@ Als je hem aanzet, verschijnt er een korte waarschuwing, omdat anderen hierdoor 
 Als je een apparaat ziet dat je niet herkent:
 
 1. Zoek het op het Delen-scherm onder **Wie is verbonden**.
-2. Tik op de knop Meer acties en kies **Dit apparaat blokkeren**.
+2. Tik op de knop Meer acties en kies **Blokkeer dit apparaat**.
 
-Geblokkeerde apparaten staan in **Instellingen → Delen → Toegang → Geblokkeerde apparaten**, waar je er een kunt **deblokkeren** of **Alles deblokkeren**. Het blokkeren volgt het apparaat, zelfs als zijn netwerkadres verandert (voor de verbindingen Browser, Computer en Tv).
+Geblokkeerde apparaten staan in **Instellingen → Delen → Toegang → Geblokkeerde apparaten**, waar je er een kunt **deblokkeren** of **Alle apparaten deblokkeren**. Het blokkeren volgt het apparaat, zelfs als zijn netwerkadres verandert (voor de verbindingen Browser, Computer en Tv).
 
 ## Prullenbak versus definitief verwijderen
 
 Wanneer een bestand wordt verwijderd - door jou in de bestandsbeheerder, of door een verbonden apparaat - gaat het normaal gesproken naar een herstelbare **prullenbak**, zodat je het terug kunt halen.
 
-Verwijder je bestanden liever meteen zonder herstel, zet dan **Bestanden definitief verwijderen** aan in **Instellingen → Bestandsbeheerder → Bestanden verwijderen**. Dit staat standaard uit. **Het geldt voor de bestandsbeheerder op het apparaat** en voor **verwijderingen via het netwerk**; het verandert niets aan hoe de systeem-fotobibliotheek of muziekbibliotheek met verwijderen omgaat.
+Verwijder je bestanden liever meteen zonder herstel, zet dan **Bestanden permanent verwijderen** aan in **Instellingen → Bestandsbeheerder → Bestanden verwijderen**. Dit staat standaard uit. **Het geldt voor de bestandsbeheerder op het apparaat** en voor **verwijderingen via het netwerk**; het verandert niets aan hoe de systeem-fotobibliotheek of muziekbibliotheek met verwijderen omgaat.
 
 ## Alles blijft lokaal
 

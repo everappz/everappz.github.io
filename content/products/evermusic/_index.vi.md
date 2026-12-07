@@ -391,7 +391,7 @@ Hiện tại, ứng dụng hỗ trợ các dịch vụ đám mây phổ biến n
 
 {{% ls-details title="Làm sao sử dụng bộ cân bằng?" closed="true" %}}
 - Mở Màn hình trình phát âm thanh.<br>
-- Nhấn vào biểu tượng "Bộ cân bằng" ở dưới cùng màn hình.<br>
+- Nhấn vào biểu tượng "Bộ cân bằng âm thanh" ở dưới cùng màn hình.<br>
 - Bật công tắc ở góc trên bên phải màn hình bộ cân bằng để kích hoạt.<br>
 - Chọn một trong các cài đặt sẵn (rock, pop, dance, disco..) hoặc thay đổi thanh trượt bộ cân bằng để tạo cài đặt riêng.<br><br>
 
@@ -402,13 +402,13 @@ Hướng dẫn đầy đủ có tại đây:<br>
 {{% ls-details title="Làm sao bật chế độ ngoại tuyến trong Evermusic?" closed="true" %}}
 - Kết nối dịch vụ đám mây:<br>
  • Vào tab "Kết nối".<br>
- • Chọn "Kết nối bộ nhớ đám mây" và làm theo hướng dẫn để kết nối dịch vụ mong muốn.<br><br>
+ • Chọn "Kết nối một dịch vụ lưu trữ đám mây" và làm theo hướng dẫn để kết nối dịch vụ mong muốn.<br><br>
 
 - Điều hướng đến thư mục nhạc:<br>
  • Mở bộ nhớ đám mây đã kết nối và tìm thư mục nhạc.<br><br>
 
 - Bật chế độ ngoại tuyến:<br>
- • Nhấn nút "Thao tác khác" bên cạnh tên thư mục.<br>
+ • Nhấn nút "Thêm hành động" bên cạnh tên thư mục.<br>
  • Chọn "Bật chế độ ngoại tuyến".<br><br>
  • Thư mục đã chọn và toàn bộ nội dung sẽ được tải xuống "Tệp cục bộ" > "Thư mục ngoại tuyến".<br><br>
 
@@ -416,18 +416,18 @@ Hướng dẫn đầy đủ có tại đây:<br>
  • Ứng dụng sẽ liên tục quét thay đổi. Tệp mới thêm vào thư mục trực tuyến sẽ được tải xuống tự động.<br><br>
 
 - Cấu hình thời gian quét:<br>
- • Vào "Cài đặt" > "Trình quản lý tệp" > "Thư mục ngoại tuyến" > "Khoảng thời gian" để đặt tần suất quét.<br><br>
+ • Vào "Cài đặt" > "Trình quản lý tệp" > "Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến" để đặt tần suất quét.<br><br>
 
 - Đồng bộ thủ công:<br>
- • Để đồng bộ thủ công, vào "Cài đặt" > "Trình quản lý tệp" > "Thư mục ngoại tuyến" > "Thư mục ngoại tuyến đã đồng bộ".<br>
- • Nhấn "Thao tác khác" và chọn "Bắt đầu đồng bộ".<br><br>
+ • Để đồng bộ thủ công, vào "Cài đặt" > "Trình quản lý tệp" > "Thư mục ngoại tuyến" > "Thư mục ngoại tuyến đã đồng bộ hóa".<br>
+ • Nhấn "Thêm hành động" và chọn "Bắt đầu đồng bộ hóa".<br><br>
 
 [Đọc thêm](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Cách phát nhạc đã tải xuống cục bộ trên iPhone?" closed="true" %}}
 Sau khi cài đặt ứng dụng, mở màn hình "Tệp cục bộ" và cuộn xuống phần "Tệp trên iPhone này".<br>
-Từ đó, chọn "Mở tệp..." nếu bạn cần chọn nhiều tệp âm thanh hoặc "Mở thư mục..." nếu bạn muốn chọn một thư mục nhạc.<br>
+Từ đó, chọn "Mở các tệp..." nếu bạn cần chọn nhiều tệp âm thanh hoặc "Mở một thư mục..." nếu bạn muốn chọn một thư mục nhạc.<br>
 Ứng dụng sẽ quét nội dung thư mục và tất cả tệp âm thanh tìm thấy sẽ được chọn.<br>
 Điều hướng đến thư mục nhạc, nhấn "Mở" để xác nhận lựa chọn và tệp sẽ được thêm vào hàng đợi trình phát.<br>
 Các tệp này sẽ được phát trực tiếp từ vị trí đã chọn mà không bị sao chép vào gói ứng dụng.<br><br>
@@ -441,15 +441,15 @@ Nhấn nút thao tác khác (ba chấm) ở góc trên bên phải và chọn "T
 Thư mục của bạn sẽ được thêm vào "Tệp yêu thích", cung cấp truy cập nhanh đến nhạc.<br><br>
 
 **Nhập tệp cục bộ vào Thư viện nhạc**<br>
-Nếu bạn muốn tổ chức tệp cục bộ trong thư viện nhạc, mở màn hình "Thư viện nhạc", nhấn nút ba chấm ở góc trên bên phải và chọn "+" (Thêm nhạc).<br>
-Chọn mục menu "Tệp cục bộ", cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở tệp...".<br>
+Nếu bạn muốn tổ chức tệp cục bộ trong thư viện nhạc, mở màn hình "Thư viện", nhấn nút ba chấm ở góc trên bên phải và chọn "+" (Thêm nhạc).<br>
+Chọn mục menu "Tệp cục bộ", cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở các tệp...".<br>
 Chọn tệp bạn muốn thêm và nhấn "Mở" để xác nhận.<br>
 Ứng dụng sẽ quét các tệp đã chọn và thêm vào thư viện nhạc, sắp xếp theo siêu dữ liệu như nghệ sĩ, album và thể loại.<br><br>
 
 **Thêm tệp cục bộ vào Danh sách phát**<br>
 Để thêm tệp cục bộ vào danh sách phát, mở màn hình "Danh sách phát" và nhấn nút thêm ở góc trên bên phải.<br>
 Chọn "+" (Danh sách phát mới), nhập tên cho danh sách phát mới và trên màn hình tiếp theo, chọn tùy chọn "Tệp cục bộ".<br>
-Cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở tệp...".<br>
+Cuộn xuống phần "Tệp trên iPhone này" và nhấn "Mở các tệp...".<br>
 Chọn tệp âm thanh bạn muốn thêm và nhấn "Mở" để xác nhận.<br>
 Tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bài hát và thực hiện các thao tác khác bằng nút thêm.<br><br>
 
@@ -459,18 +459,18 @@ Với các bước đơn giản này, bạn có thể khai thác toàn bộ ti�
 {{% /ls-details %}}
 
 {{% ls-details title="Làm sao tiếp tục danh sách phát từ nơi đã dừng?" closed="true" %}}
-Đầu tiên, đảm bảo "Lưu trạng thái trình phát" được bật trong Cài đặt > Trình phát âm thanh > Chung.<br>
-Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn hành động trên thanh công cụ phía trên dưới ảnh bìa album: "Tìm kiếm", "Tiếp tục phát", "Phát tất cả" và "Phát ngẫu nhiên".<br>
-Nhấn "Tiếp tục phát" để tiếp tục danh sách phát từ trạng thái và vị trí media đã lưu lần cuối.<br>
+Đầu tiên, đảm bảo "Lưu hàng đợi phát lại" và "Lưu vị trí phát lại" được bật trong Cài đặt > Trình phát âm thanh > Chung.<br>
+Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn hành động trên thanh công cụ phía trên dưới ảnh bìa album: "Tìm kiếm", "Tiếp tục phát lại", "Phát tất cả" và "Xáo trộn tất cả".<br>
+Nhấn "Tiếp tục phát lại" để tiếp tục danh sách phát từ trạng thái và vị trí media đã lưu lần cuối.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Cách xem lời bài hát trong Evermusic?" closed="true" %}}
 Bạn có thể xem lời bài hát nhúng cho các bài hát trong ứng dụng Evermusic theo các bước sau:<br>
 1. Bắt đầu phát tệp âm thanh bằng cách nhấn vào nó.<br>
 2. Mở trình phát âm thanh toàn màn hình.<br>
-3. Nhấn nút "Thao tác khác" ở góc trên bên phải để xem menu thao tác.<br>
-4. Chọn mục menu "Xem bình luận".<br>
-5. Trên màn hình bình luận bài hát, bạn có ba chế độ có thể chuyển đổi bằng cách vuốt sang phải: "Bình luận", "Lời bài hát nhúng" và "Tệp LRC".<br><br>
+3. Nhấn nút "Thêm hành động" ở góc trên bên phải để xem menu thao tác.<br>
+4. Chọn mục menu "Lời bài hát".<br>
+5. Trên màn hình bình luận bài hát, bạn có ba chế độ có thể chuyển đổi bằng cách vuốt sang phải: "Nhận xét", "Lời bài hát nhúng" và "Tệp LRC".<br><br>
 
 **Chế độ**:<br>
 1. "Chế độ bình luận": Hiển thị nội dung từ trường COMMENT của tệp âm thanh.<br>
@@ -483,10 +483,10 @@ Bạn có thể xem lời bài hát nhúng cho các bài hát trong ứng dụng
 {{% ls-details title="Làm sao chuyển nhạc từ máy tính sang Evermusic?" closed="true" %}}
 Bạn có thể kết nối máy tính hoặc NAS cá nhân bằng giao thức SMB, WebDAV hoặc DLNA. Ngoài ra, sử dụng iTunes File Sharing để chuyển nhạc.<br><br>
 
-Để kết nối máy tính bằng giao thức **SMB**, nhấn "Kết nối dịch vụ đám mây" → SMB.<br>
+Để kết nối máy tính bằng giao thức **SMB**, nhấn "Kết nối một dịch vụ lưu trữ đám mây" → SMB.<br>
 Nhập địa chỉ IP máy tính và tên thư mục chia sẻ trong trường URL theo định dạng smb://dia-chi-ip-may-tinh/ten-thu-muc-chia-se,<br>
 nhập tên đăng nhập và mật khẩu rồi nhấn "Xong".<br>
-Nếu kết nối thành công, bạn sẽ thấy bộ nhớ đã kết nối trong phần "Dịch vụ đám mây".<br><br>
+Nếu kết nối thành công, bạn sẽ thấy bộ nhớ đã kết nối trong phần "Lưu trữ đám mây".<br><br>
 
 Hướng dẫn đầy đủ có tại đây:<br>
 [Chuyển tệp từ máy tính sang iPhone bằng giao thức SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Hướng dẫn đầy đủ có tại đây:<br>
 
 **Wi-Fi Drive** là công nghệ phổ biến cho phép bạn chuyển tệp không dây từ máy tính sang thiết bị iOS bằng trình duyệt máy tính.<br>
 Để sử dụng tính năng này, thiết bị và máy tính phải kết nối cùng mạng Wi-Fi.<br>
-Mở "Kết nối" → "Máy tính" → "Kết nối qua Wi-Fi" và bật máy chủ.<br>
+Mở "Kết nối" → "Máy tính" → "Kết nối bằng Wi-Fi" và bật máy chủ.<br>
 Sau đó mở trình duyệt máy tính và nhập URL từ ứng dụng.<br>
 Bạn có thể kéo thả tệp từ máy tính vào trang web đã mở và chúng sẽ xuất hiện trên thiết bị.<br><br>
 
@@ -533,7 +533,7 @@ Sau khi thêm tài khoản mạng, bạn có thể tải nhạc từ đám mây.
 **Để bật chế độ ngoại tuyến cho Nghệ sĩ/Danh sách phát/Album/Thể loại**<br>
 – Mở màn hình Nghệ sĩ/Album/Danh sách phát/Thể loại<br>
 – Nhấn ô đánh dấu "Chế độ ngoại tuyến"<br>
-– Nghệ sĩ/Album/Danh sách phát/Thể loại ngoại tuyến sẽ xuất hiện trong phần "Nhạc ngoại tuyến" của thư viện nhạc<br><br>
+– Nghệ sĩ/Album/Danh sách phát/Thể loại ngoại tuyến sẽ xuất hiện trong phần "Tệp cục bộ" của thư viện<br><br>
 
 Hướng dẫn chi tiết về chế độ ngoại tuyến có tại đây:<br>
 [Phát nhạc ngoại tuyến trong Evermusic & Flacbox: Tải và đồng bộ từ đám mây sang tệp cục bộ](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

@@ -51,18 +51,18 @@ Otevřete kartu **Sdílení**, klepněte na **Co sdílet** a vyberte své soubor
 Tři druhy obsahu, v jakékoli kombinaci:<br><br>
 
 - **Soubory a složky** - složku Dokumenty aplikace (sdílenou ve výchozím nastavení) plus jakékoli složky nebo jednotlivé soubory, které přidáte pomocí **Přidat složku** a **Přidat soubor**.<br>
-- **Fotky a videa** - celou knihovnu Fotky pomocí **Povolit přístup k celé knihovně Fotky**, nebo jen vybrané položky pomocí **Přidat fotky**.<br>
-- **Hudba** - celou knihovnu Hudba pomocí **Povolit přístup k celé knihovně Hudba**, nebo vybrané skladby pomocí **Přidat skladby**.<br><br>
+- **Fotky a videa** - celou knihovnu Fotky pomocí **Povolit přístup k celé knihovně fotek**, nebo jen vybrané položky pomocí **Přidat fotky**.<br>
+- **Hudba** - celou knihovnu Hudba pomocí **Povolit přístup k celé hudební knihovně**, nebo vybrané skladby pomocí **Přidat skladby**.<br><br>
 
 Než může sdílení začít, musíte vybrat alespoň jednu věc. Chráněné (DRM) a jen cloudové skladby sdílet nelze.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak sdílím fotky se svým počítačem?" closed="true" %}}
-1. Na obrazovce **Sdílení** otevřete **Co sdílet → Fotky a videa** a zapněte **Povolit přístup k celé knihovně Fotky** (nebo přidejte konkrétní fotky).<br>
+1. Na obrazovce **Sdílení** otevřete **Co sdílet → Fotky a videa** a zapněte **Povolit přístup k celé knihovně fotek** (nebo přidejte konkrétní fotky).<br>
 2. Klepněte na **Spustit**.<br>
 3. Na počítači buď otevřete adresu **Prohlížeč** v libovolném webovém prohlížeči a stáhněte, nebo se připojte k adrese **Počítač (WebDAV)** z Finderu (Mac) nebo z Průzkumníka souborů (Windows) a fotky přetáhněte.<br><br>
 
-Tip: pro nejrychlejší přenos nechte **Formát** fotek na **Původní**.
+Tip: pro nejrychlejší přenos nechte **Formát** fotek na **Originál**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak sleduji svá videa nebo fotky na TV?" closed="true" %}}
@@ -75,11 +75,11 @@ Pokud starší TV video nepřehraje, snižte kvalitu v **Nastavení → Sdílen�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak si poslechnu svou hudbu?" closed="true" %}}
-Zapněte **Povolit přístup k celé knihovně Hudba** (nebo přidejte skladby) v části **Co sdílet**, pak klepněte na **Spustit**. Svou hudbu pak můžete přehrávat z webového prohlížeče jiného zařízení (je tu vestavěný přehrávač s frontou, náhodným přehráváním a opakováním), z DLNA TV, nebo přímo v Everdisku pomocí režimu **Dokumenty → Hudba**. Hudba se vždy sdílí v původní kvalitě.
+Zapněte **Povolit přístup k celé hudební knihovně** (nebo přidejte skladby) v části **Co sdílet**, pak klepněte na **Spustit**. Svou hudbu pak můžete přehrávat z webového prohlížeče jiného zařízení (je tu vestavěný přehrávač s frontou, náhodným přehráváním a opakováním), z DLNA TV, nebo přímo v Everdisku pomocí režimu **Dokumenty → Hudba**. Hudba se vždy sdílí v původní kvalitě.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak sleduji filmy přímo v Everdisku?" closed="true" %}}
-Klepněte na jakékoli video - ve svých Dokumentech, v připojené složce nebo na serveru na kartě Zařízení - a přehraje se na **celou obrazovku** pomocí vestavěného systémového přehrávače se standardním ovládáním včetně **AirPlay**, **Picture in Picture** a **rychlosti přehrávání**. Zvuk se přehrává v **mini přehrávači**, který zůstává u spodního okraje aplikace, s frontou, náhodným přehráváním a opakováním.
+Klepněte na jakékoli video - ve svých Dokumentech, v připojené složce nebo na serveru na kartě Zařízení - a přehraje se na **celou obrazovku** pomocí vestavěného systémového přehrávače se standardním ovládáním včetně **AirPlay**, **Obraz v obraze** a **rychlosti přehrávání**. Zvuk se přehrává v **mini přehrávači**, který zůstává u spodního okraje aplikace, s frontou, náhodným přehráváním a opakováním.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak otevřu své soubory ve webovém prohlížeči?" closed="true" %}}
@@ -132,7 +132,7 @@ Několik požadavků:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje Everdisk bez Wi-Fi?" closed="true" %}}
-Ano, s **Macem** a kabelem. Zapojte svůj iPhone nebo iPad do Macu, klepněte na **Důvěřovat**, pokud budete dotázáni, a klepněte na **Spustit**. Na obrazovce Sdílení se objeví adresa **Kabelové připojení** končící na `.local`; připojte se k ní z Finderu (**⌘K**). Funguje to i úplně bez Wi-Fi - skvělé v letadle, v hotelu nebo v zamčené síti - a je to rychlejší a soukromější než Wi-Fi.
+Ano, s **Macem** a kabelem. Zapojte svůj iPhone nebo iPad do Macu, klepněte na **Důvěřovat**, pokud budete dotázáni, a klepněte na **Spustit**. Na obrazovce Sdílení se objeví adresa **Připojení kabelem** končící na `.local`; připojte se k ní z Finderu (**⌘K**). Funguje to i úplně bez Wi-Fi - skvělé v letadle, v hotelu nebo v zamčené síti - a je to rychlejší a soukromější než Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu USB kabel použít s Windows PC nebo Androidem?" closed="true" %}}
@@ -170,7 +170,7 @@ Ano. To řídí přepínač **Úpravy souborů** v **Nastavení → Sdílení �
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zablokuji zařízení, které nepoznávám?" closed="true" %}}
-Na obrazovce **Sdílení** najděte zařízení v části **Kdo je připojen**, klepněte na jeho tlačítko dalších akcí a zvolte **Zablokovat toto zařízení**. Zablokovaná zařízení spravujte v **Nastavení → Sdílení → Přístup → Zablokovaná zařízení**, kde můžete jedno odblokovat nebo použít **Odblokovat vše**.
+Na obrazovce **Sdílení** najděte zařízení v části **Kdo je připojen**, klepněte na jeho tlačítko dalších akcí a zvolte **Zablokovat toto zařízení**. Zablokovaná zařízení spravujte v **Nastavení → Sdílení → Přístup → Zablokovaná zařízení**, kde můžete jedno odblokovat nebo použít **Odblokovat všechna zařízení**.
 {{% /ls-details %}}
 
 {{% ls-details title="Když někdo smaže sdílený soubor, je pryč navždy?" closed="true" %}}
@@ -214,10 +214,10 @@ Na kartě **Dokumenty** otevřete nabídku dalších akcí (•••) a zvolte 
 {{% /ls-details %}}
 
 {{% ls-details title="Jaké nástroje pro PDF Everdisk obsahuje?" closed="true" %}}
-Everdisk má vestavěnou sadu **nástrojů pro PDF**. Otevřete nabídku **•••** jakéhokoli PDF (nebo jeho obrazovku Informace) na kartě **Dokumenty** a klepněte na **Nástroje pro PDF**. Jsou rozdělené do tří oblastí:<br><br>
+Everdisk má vestavěnou sadu **Nástroje PDF**. Otevřete nabídku **•••** jakéhokoli PDF (nebo jeho obrazovku Informace) na kartě **Dokumenty** a klepněte na **Nástroje PDF**. Jsou rozdělené do tří oblastí:<br><br>
 
-**Optimalizace**<br>
-- **Komprese** - zmenší PDF. U každé možnosti vidíte aktuální velikost a odhadovanou výslednou velikost ještě před uložením.<br>
+**Optimalizovat**<br>
+- **Komprimovat** - zmenší PDF. U každé možnosti vidíte aktuální velikost a odhadovanou výslednou velikost ještě před uložením.<br>
 - **Rozpoznávání textu (OCR)** - promění naskenované PDF v **prohledávatelné PDF**, nebo exportuje jen text do souboru **.txt**.<br>
 - **Sloučit vrstvy** - zapíše anotace a záznamy formuláře přímo do stránky, aby už nešly upravit.<br><br>
 
@@ -232,7 +232,7 @@ Nástroje pro PDF jsou zdarma. Pokud je PDF chráněné heslem, Everdisk si o n�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zkomprimuji PDF?" closed="true" %}}
-Otevřete nabídku **•••** u PDF → **Nástroje pro PDF** → **Komprese**. Everdisk zobrazí aktuální velikost souboru a odhadovanou velikost u každé možnosti:<br><br>
+Otevřete nabídku **•••** u PDF → **Nástroje PDF** → **Komprimovat**. Everdisk zobrazí aktuální velikost souboru a odhadovanou velikost u každé možnosti:<br><br>
 
 - **Standardní** zachová text vybíratelný a znovu komprimuje jen obrázky.<br>
 - **Vysoká**, **Střední**, **Malá** a **Nejmenší** vykreslí stránky znovu jako obrázky v nižším rozlišení - nejlepší pro skeny a fotky, ale text už nebude vybíratelný.<br><br>
@@ -241,11 +241,11 @@ Klepněte na požadovanou možnost a Everdisk uloží menší PDF.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak udělám naskenované PDF prohledávatelné (OCR)?" closed="true" %}}
-Otevřete nabídku **•••** u PDF → **Nástroje pro PDF** → **Rozpoznávání textu**. Zvolte **Prohledávatelné PDF**, aby se přidala skrytá textová vrstva, díky které můžete text hledat a vybírat (stránky vypadají naprosto stejně), nebo **Textový soubor (.txt)**, aby se vedle PDF uložil jen rozpoznaný text. Velké nebo naskenované soubory to může chvíli trvat.
+Otevřete nabídku **•••** u PDF → **Nástroje PDF** → **Rozpoznávání textu**. Zvolte **Prohledávatelné PDF**, aby se přidala skrytá textová vrstva, díky které můžete text hledat a vybírat (stránky vypadají naprosto stejně), nebo **Textový soubor (.txt)**, aby se vedle PDF uložil jen rozpoznaný text. Velké nebo naskenované soubory to může chvíli trvat.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak ochráním PDF soubor heslem?" closed="true" %}}
-Otevřete nabídku **•••** u PDF → **Nástroje pro PDF** → **Heslo**. Pokud PDF ještě není chráněné, zadejte nové heslo a potvrďte jej, čímž jej nastavíte. Pokud už chráněné je, zadejte aktuální heslo, abyste jej **odebrali** nebo **změnili**. Heslo si uschovejte na bezpečném místě - chráněné PDF bez něj nelze otevřít.<br><br>
+Otevřete nabídku **•••** u PDF → **Nástroje PDF** → **Heslo**. Pokud PDF ještě není chráněné, zadejte nové heslo a potvrďte jej, čímž jej nastavíte. Pokud už chráněné je, zadejte aktuální heslo, abyste jej **odebrali** nebo **změnili**. Heslo si uschovejte na bezpečném místě - chráněné PDF bez něj nelze otevřít.<br><br>
 
 Toto chrání samotný **soubor** PDF, což se liší od **přihlašovacího jména a hesla**, která chrání celou vaši relaci sdílení (viz otázky o zabezpečení výše).
 {{% /ls-details %}}
@@ -253,11 +253,11 @@ Toto chrání samotný **soubor** PDF, což se liší od **přihlašovacího jm�
 {{% ls-details title="Můžu v Everdisku kreslit do PDF nebo ho podepsat?" closed="true" %}}
 Ano. Klepnutím na PDF (nebo fotku) na kartě **Dokumenty** ho otevřete ve vestavěném prohlížeči, pak pomocí nástrojů **Označení** můžete **kreslit, zvýrazňovat, přidávat text a tvary a podepisovat se** prstem. Vaše změny se uloží rovnou zpět do souboru.<br><br>
 
-Pokud chcete tyto značky natrvalo zafixovat, aby už nešly upravit, otevřete u PDF **••• → Nástroje pro PDF → Sloučit vrstvy**. K přidání hesla, spuštění OCR, kompresi nebo úpravě informací o dokumentu použijte ostatní **Nástroje pro PDF** (viz otázka výše).
+Pokud chcete tyto značky natrvalo zafixovat, aby už nešly upravit, otevřete u PDF **••• → Nástroje pro PDF → Sloučit vrstvy**. K přidání hesla, spuštění OCR, kompresi nebo úpravě informací o dokumentu použijte ostatní **Nástroje PDF** (viz otázka výše).
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu připojit složku, která je jinde na mém zařízení?" closed="true" %}}
-Ano. Na kartě **Dokumenty** otevřete nabídku ••• a zvolte **Připojit složku**, pak vyberte jakoukoli složku na svém zařízení. Objeví se nahoře se štítkem **Připojeno** a lze ji sdílet po síti jako každou jinou složku. Odkaz zrušíte pomocí **Odpojit** v jejích Informacích - složka i soubory zůstanou na vašem zařízení.
+Ano. Na kartě **Dokumenty** otevřete nabídku ••• a zvolte **Připojit složku**, pak vyberte jakoukoli složku na svém zařízení. Objeví se nahoře se štítkem **Připojeno** a lze ji sdílet po síti jako každou jinou složku. Odkaz zrušíte pomocí **Odpojit složku** v její nabídce dalších akcí (•••) - složka i soubory zůstanou na vašem zařízení.
 {{% /ls-details %}}
 
 {{% ls-details title="Můžou mi lidé nahrávat soubory zpět do zařízení?" closed="true" %}}
@@ -265,7 +265,7 @@ Ano, když jsou **Úpravy souborů** zapnuté. Ve webovém prohlížeči dostano
 {{% /ls-details %}}
 
 {{% ls-details title="Proč se fotka nebo video přenáší pomalu?" closed="true" %}}
-Pokud je **Formát** fotek nebo videí nastaven na **Nejkompatibilnější** nebo je **Kvalita** nižší než **Původní**, Everdisk každý soubor při sdílení převádí, což je pomalejší a spotřebovává více baterie. Pro nejrychlejší přenosy nastavte **Formát** a **Kvalitu** na **Původní** v **Nastavení → Sdílení** a na Nejkompatibilnější přepínejte jen tehdy, když konkrétní TV nebo prohlížeč soubor neumí otevřít.
+Pokud je **Formát** fotek nebo videí nastaven na **Nejkompatibilnější** nebo je **Kvalita** nižší než **Originál**, Everdisk každý soubor při sdílení převádí, což je pomalejší a spotřebovává více baterie. Pro nejrychlejší přenosy nastavte **Formát** a **Kvalitu** na **Originál** v **Nastavení → Sdílení** a na Nejkompatibilnější přepínejte jen tehdy, když konkrétní TV nebo prohlížeč soubor neumí otevřít.
 {{% /ls-details %}}
 
 {{% ls-details title="Zařízení se neobjevuje nebo se nepřipojí. Co mohu zkontrolovat?" closed="true" %}}
@@ -282,13 +282,13 @@ Everdisk dá vašemu zařízení přátelský název a avatar automaticky a mů�
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu změnit porty připojení?" closed="true" %}}
-Výchozí hodnoty jsou **HTTP 80**, **WebDAV 8080**, **SMB 4455** a **FTP 2121** (DLNA si port vybere automaticky). Prohlížet si je můžete zdarma, nastavení **vlastních portů** je Premium funkce (**Pokročilé** v Nastavení → Sdílení).
+Výchozí hodnoty jsou **HTTP 80**, **WebDAV 8080**, **SMB 4455** a **FTP 2121** (DLNA si port vybere automaticky). Prohlížet si je můžete zdarma, nastavení **vlastních portů** je Premium funkce (**Rozšířené** v Nastavení → Sdílení).
 {{% /ls-details %}}
 
 {{% ls-details title="Je Everdisk zdarma a co přidává Premium?" closed="true" %}}
 Everdisk si stáhnete **zdarma**. Můžete provozovat všech pět serverů, chránit přístup heslem, sdílet celou svou knihovnu Fotky a Hudba, používat správce souborů, skenovat do PDF a připojovat se k jiným serverům. Verze zdarma sdílí až **5 složek** a ukládá až **10 připojení k serverům**.<br><br>
 
-Jednorázový nákup **Premium Lifetime** (nejde o předplatné) přidává: **Neomezené složky**, **Neomezená připojení**, **Převod fotek a videí** (jiná kvalita než Původní), **Šifrování SMB** (SMB3/AES), **Vlastní porty**, **Automatické spuštění sdílení** a **Přizpůsobení zařízení**.
+Jednorázový nákup **Premium Lifetime** (nejde o předplatné) přidává: **Neomezený počet složek**, **Neomezená připojení**, **Převod fotek a videí** (jiná kvalita než Původní), **Pokročilá konfigurace serveru** (vlastní porty a šifrování SMB3/AES), **Automaticky spustit sdílení** a **Přizpůsobení zařízení**.
 {{% /ls-details %}}
 
 {{% ls-details title="Je Premium předplatné? Funguje na mých dalších zařízeních?" closed="true" %}}

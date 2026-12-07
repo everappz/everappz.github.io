@@ -29,7 +29,7 @@ Mở menu thêm hành động (•••) ở đầu một thư mục, hoặc me
 - **Di chuyển** - chuyển các mục sang một thư mục khác.
 - **Sao chép** - nhân bản các mục vào một thư mục khác.
 - **Tải lên** - gửi các mục tới một thiết bị bạn đang kết nối trong tab Thiết bị.
-- **Mở trong** - chuyển một tệp cho ứng dụng khác thông qua bảng chia sẻ của hệ thống.
+- **Mở bằng** - chuyển một tệp cho ứng dụng khác thông qua bảng chia sẻ của hệ thống.
 - **Xóa** - loại bỏ các mục. Theo mặc định, các mục đã xóa sẽ vào thùng rác có thể khôi phục; bạn có thể bật xóa ngay lập tức trong Cài đặt (xem [Truy cập & Quyền riêng tư](/docs/guide/everdisk/everdisk-guide-access)).
 - **Thông tin** - mở màn hình thông tin tệp (xem bên dưới).
 
@@ -50,7 +50,7 @@ Bạn có thể làm việc với những thư mục nằm ở nơi khác trên 
 2. Chọn một thư mục ở bất cứ đâu trên thiết bị của bạn.
 3. Nó sẽ xuất hiện ở đầu tab Tài liệu với nhãn **Đã kết nối**.
 
-Các thư mục đã kết nối có thể đọc và ghi, và có thể chia sẻ qua mạng như bất kỳ thư mục nào khác. Để gỡ một thư mục, mở **Thông tin** của nó và chọn **Ngắt kết nối** - thao tác này chỉ hủy liên kết; thư mục và các tệp của nó vẫn còn trên thiết bị của bạn.
+Các thư mục đã kết nối có thể đọc và ghi, và có thể chia sẻ qua mạng như bất kỳ thư mục nào khác. Để gỡ một thư mục, mở menu thêm hành động (•••) của nó và chọn **Ngắt kết nối thư mục** -  thao tác này chỉ hủy liên kết; thư mục và các tệp của nó vẫn còn trên thiết bị của bạn.
 
 ## Quét tài liệu thành PDF
 
@@ -60,7 +60,7 @@ Everdisk có thể biến tài liệu giấy thành các tệp PDF gọn gàng b
 2. Hướng camera vào một trang giấy. Everdisk tự tìm các cạnh, làm thẳng trang, và cho phép bạn chụp thêm nhiều trang.
 3. Khi bạn hoàn tất, tất cả các trang sẽ được lưu chung thành một tệp **PDF nhiều trang** duy nhất trong thư mục hiện tại.
 
-Việc quét cần một thiết bị có camera thật. Sau đó bạn có thể chia sẻ tệp PDF qua mạng, hoặc gửi nó tới ứng dụng khác bằng **Mở trong**.
+Việc quét cần một thiết bị có camera thật. Sau đó bạn có thể chia sẻ tệp PDF qua mạng, hoặc gửi nó tới ứng dụng khác bằng **Mở bằng**.
 
 ## Công cụ PDF
 
@@ -79,7 +79,7 @@ Everdisk bao gồm một bộ **Công cụ PDF** tích hợp để làm việc v
 
 **Siêu dữ liệu**
 
-- **Chỉnh sửa siêu dữ liệu** - thay đổi hoặc xóa tiêu đề, tác giả, chủ đề, người tạo, người sản xuất và từ khóa của tệp PDF, hoặc xóa toàn bộ siêu dữ liệu cùng một lúc. Ngày tạo và ngày sửa đổi được hiển thị để tham khảo.
+- **Sửa siêu dữ liệu** - thay đổi hoặc xóa tiêu đề, tác giả, chủ đề, người tạo, người sản xuất và từ khóa của tệp PDF, hoặc xóa toàn bộ siêu dữ liệu cùng một lúc. Ngày tạo và ngày sửa đổi được hiển thị để tham khảo.
 
 ## Đánh dấu và ký PDF cùng ảnh
 
@@ -87,7 +87,7 @@ Everdisk bao gồm một bộ **Công cụ PDF** tích hợp để làm việc v
 
 ## Chọn nhiều mục cùng lúc
 
-Bật **chế độ chọn** (Chọn) để thao tác trên nhiều mục cùng một lúc. Các ô đánh dấu sẽ xuất hiện bên cạnh mỗi mục, và một thanh ở dưới cùng cung cấp **Di chuyển**, **Sao chép**, **Tải lên**, **Đóng gói**, **Mở trong** và **Xóa** cho tất cả những gì bạn đã chọn. Dùng **Chọn tất cả** hoặc **Bỏ chọn tất cả** để làm nhanh hơn.
+Bật **chế độ chọn** (Chọn) để thao tác trên nhiều mục cùng một lúc. Các ô đánh dấu sẽ xuất hiện bên cạnh mỗi mục, và một thanh ở dưới cùng cung cấp **Di chuyển**, **Sao chép**, **Tải lên**, **Đóng gói**, **Mở bằng** và **Xóa** cho tất cả những gì bạn đã chọn. Dùng **Chọn tất cả** hoặc **Bỏ chọn tất cả** để làm nhanh hơn.
 
 ## Thông tin tệp
 
@@ -96,7 +96,7 @@ Màn hình **Thông tin** của bất kỳ tệp nào đều hiển thị:
 - Một bản xem trước.
 - **Vị trí** đầy đủ (đường dẫn) trên thiết bị của bạn.
 - Kích thước, ngày tạo và ngày sửa đổi, cùng các thuộc tính media chi tiết.
-- Đối với ảnh và video có dữ liệu vị trí, một **bản đồ có ghim** và một nút **Mở trong Bản đồ**.
+- Đối với ảnh và video có dữ liệu vị trí, một **bản đồ có ghim** và một nút **Mở trong Maps**.
 - Một nút **Chia sẻ**.
 
 ## Các bước tiếp theo

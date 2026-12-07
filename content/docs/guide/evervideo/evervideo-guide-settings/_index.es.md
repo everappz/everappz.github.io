@@ -2,12 +2,12 @@
 title: "Ajustes"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Explora cada ajuste en Evervideo — Reproductor multimedia (Imagen en imagen, decodificación por hardware H.264/HEVC, ecualizador de vídeo, escalado, rotación, puerto de vista VR), Audio (ecualizador, frecuencia de muestreo, canales, buffer IO, modo mixto), Subtítulos (primario/secundario, fuente, archivo externo, libass), Biblioteca multimedia, Gestor de archivos, Wi-Fi Drive, Widgets, Personalización, Idioma, Código de acceso, Copia de seguridad y restauración — para iPhone, iPad y Mac."
+description: "Explora cada ajuste en Evervideo — Reproductor multimedia (ecualizador de vídeo, escalado, rotación, modo de visualización, fotogramas por segundo), Audio (ecualizador, frecuencia de muestreo, canales, buffer IO, modo mixto), Subtítulos (pista de subtítulos, archivo de subtítulos, tamaño de fuente, libass), Biblioteca, Gestor de archivos, Wi-Fi Drive, Widgets, Personalización, Idioma, Código de acceso, Copia de seguridad y restauración — para iPhone, iPad y Mac."
 keywords: [
   "ajustes Evervideo", "configuración reproductor de vídeo", "actualización Premium Evervideo",
   "ajustes Imagen en imagen", "ajustes ecualizador de vídeo",
   "modo escalado de vídeo", "rotación de vídeo", "decodificador hardware iPhone",
-  "ajustes de subtítulos", "subtítulos secundarios iOS", "ajustes libass",
+  "ajustes de subtítulos", "ajustes libass",
   "archivo externo de subtítulos", "fuente de subtítulos",
   "ajustes ecualizador de audio", "frecuencia de muestreo de salida de audio",
   "canales de salida de audio", "duración del buffer IO", "modo mixto de audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-La pantalla de Ajustes es el centro de control de Evervideo. Desde aquí puedes actualizar a Premium, configurar los motores de vídeo y audio (códecs del sistema o FFmpeg), gestionar Imagen en imagen, configurar subtítulos (primarios, secundarios, libass, archivos externos, fuentes), organizar la biblioteca multimedia, configurar el gestor de archivos, activar widgets de la pantalla de inicio, hacer copias de seguridad de tus datos y acceder a ayuda e información legal. Las secciones están agrupadas bajo encabezados: Compras y actualizaciones, Preferencias de la app, Ayuda, Legal y privacidad.
+La pantalla de Ajustes es el centro de control de Evervideo. Desde aquí puedes actualizar a Premium, configurar los motores de vídeo y audio (códecs del sistema o FFmpeg), configurar subtítulos (pista de subtítulos, archivo de subtítulos, tamaño de fuente, libass), organizar la biblioteca, configurar el gestor de archivos, activar widgets de la pantalla de inicio, hacer copias de seguridad de tus datos y acceder a ayuda e información legal. Las secciones están agrupadas bajo encabezados: Compras y actualizaciones, Preferencias de la app, Ayuda, Comentarios y más, Legal y privacidad.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pantalla principal de Ajustes de Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ Para restaurar tu compra en un dispositivo nuevo, usa el menú **Compras → Res
   {{< ls-card title="" subtitle="Menú de Compras de Evervideo en Ajustes" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Probar Premium gratis
-
-Puedes actualizar a la versión Premium de forma gratuita, por tiempo limitado, usando este menú. Solo tienes que ver un anuncio o contarle a tus amigos sobre la app.
-
 ## Actualización de software
 
 Toca **Actualización de software** para comprobar si hay una versión más reciente de Evervideo disponible en el App Store.
@@ -66,7 +62,7 @@ Toca **Actualización de software** para comprobar si hay una versión más reci
 
 Este menú está disponible después de publicar una nueva versión. Muestra un resumen de los cambios y nuevas funciones de la actualización más reciente.
 
-## Reproductor
+## Reproductor multimedia
 
 Todo lo relacionado con la reproducción está aquí — audio, vídeo, subtítulos, dispositivos, personalización, caché y el temporizador de sueño.
 
@@ -74,29 +70,25 @@ Todo lo relacionado con la reproducción está aquí — audio, vídeo, subtítu
 
 Estos ajustes cubren los aspectos fundamentales del reproductor.
 
-- **Modo de repetición** — elige cómo se comporta el reproductor cuando termina un vídeo:
-  - **Repetir todo** — reproduce todos los vídeos de la cola de nuevo.
-  - **Repetir uno** — repite solo el vídeo actual.
-  - **Detener al repetir** — pausa cuando termina el vídeo actual.
-  - **Sin repetición** — reproduce la cola una vez sin repetir.
-- **Modo aleatorio** — aleatoriza el orden de los vídeos en la cola (**Activado** o **Desactivado**).
+- **Repetir** — elige cómo se comporta el reproductor cuando termina un vídeo:
+  - **Todo** — reproduce todos los vídeos de la cola de nuevo.
+  - **Uno** — repite solo el vídeo actual.
+  - **Detener** — la reproducción se detiene cuando termina la cola.
+  - **Desactivado** — ningún vídeo de la cola se repite.
+- **Aleatorio** — aleatoriza el orden de los vídeos en la cola (**Activado** o **Desactivado**).
 - **Guardar posición de reproducción** — guarda y restaura la posición de reproducción de los vídeos en tu biblioteca.
-- **Guardar estado del reproductor** — conserva el estado del reproductor antes de cerrar la app, para que puedas retomar donde lo dejaste.
+- **Guardar cola de reproducción** — guarda la cola de reproducción antes de cerrar la app; toca el botón de reproducción para restaurar la última cola guardada.
 
 ### Vídeo
 
 Configura cómo Evervideo decodifica y renderiza el vídeo.
 
-- **Decodificación hardware H.264** — activa/desactiva la decodificación AVC acelerada por hardware. Úsala cuando la duración de batería y el rendimiento térmico importan; desactívala para compatibilidad con perfiles exóticos.
-- **Decodificación hardware H.265 (HEVC)** — lo mismo para HEVC. Los iPhone, iPad y Mac modernos decodifican HEVC eficientemente.
-- **Formato de píxel preferido** — elige el formato de píxel que el reproductor presenta al renderizador (los valores predeterminados están ajustados para el dispositivo).
-- **FPS preferidos** — establece un FPS de reproducción objetivo. Útil para ajustar una frecuencia de actualización de monitor específica.
-- **Modo de escalado de vídeo** — Ajustar / Rellenar / Estirar / Original. Determina cómo la imagen llena el área de visualización.
-- **Modo de visualización de vídeo** (iOS / iPadOS) — cómo se presenta el vídeo en la vista del reproductor.
-- **Rotación de vídeo** — rota manualmente la imagen 0° / 90° / 180° / 270° (útil para vídeos grabados con orientación incorrecta).
+- **Pista de vídeo** — elige la secuencia de vídeo cuando un archivo tiene más de una.
+- **Fotogramas por segundo preferidos** — establece un FPS de reproducción objetivo. Útil para ajustar una frecuencia de actualización de monitor específica.
+- **Modo de escalado de vídeo** — Ajustar a la pantalla / Rellenar pantalla / Estirar para llenar. Determina cómo la imagen llena el área de visualización.
+- **Modo de visualización de vídeo** (iOS / iPadOS) — **Modo estándar**, **Modo VR** para vídeos de 360° (al girar el dispositivo cambia el ángulo de visión) o **Modo VR Box** para un visor de realidad virtual (pantalla dividida).
+- **Modo de rotación de vídeo** — rota manualmente la imagen 0° / 90° / 180° / 270° o voltéala (útil para vídeos grabados con orientación incorrecta).
 - **Ecualizador de vídeo** — ajusta brillo, contraste, saturación y tono con vista previa en tiempo real. Los presets personalizados pueden **exportarse e importarse**.
-- **Puerto de vista VR** (iOS / iPadOS) — para vídeos esféricos de 360°. Arrastra para mirar alrededor, pellizca para hacer zoom.
-- **Imagen en imagen (PiP)** (iOS / iPadOS) — activa el soporte PiP; la app cambiará a una ventana de reproductor flotante cuando envíes la app al fondo o toques el botón PiP.
 
 ### Audio
 
@@ -114,8 +106,8 @@ Configura la reproducción y la salida de audio.
 Evervideo incluye soporte completo de subtítulos.
 
 - **Pista de subtítulos** — elige entre las pistas de subtítulos incrustadas en el archivo.
-- **Archivo de subtítulos externo** — carga un archivo externo `.srt`, `.vtt`, `.ass` o `.ssa` desde tu dispositivo o cualquier servicio en la nube conectado.
-- **Fuente** — elige una fuente para la pista de subtítulos principal.
+- **Archivo de subtítulos** — carga un archivo externo `.srt`, `.vtt`, `.ass` o `.ssa` desde tu dispositivo o cualquier servicio en la nube conectado.
+- **Tamaño de fuente de subtítulos** — elige el tamaño de fuente con el que se muestran los subtítulos.
 
 ### Dispositivos (solo iOS/iPadOS)
 
@@ -123,16 +115,14 @@ Elige un dispositivo **AirPlay** o **Google Chromecast** para la salida de víde
 
 ### Personalización
 
-- **Estilo de diseño del reproductor** — Mínimo (predeterminado para Evervideo), Inferior, Antiguo, Clásico y más.
-- **Acciones de la pantalla principal** — elige qué botones aparecen en la pantalla principal del reproductor.
-- **Controles de la pantalla de bloqueo** — Saltar tiempo, Añadir marcador, Añadir a favoritos.
-- **Intervalos de tiempo de salto** — elige el intervalo de tiempo para los botones de salto (5 s, 10 s, 15 s, 30 s, etc.).
-- **Estilo de desplazamiento de portadas de álbumes** — estilo de desplazamiento preferido para las carátulas.
-- **Elementos adicionales** — Información de formato de audio, Control deslizante de volumen.
+- **Estilo de pantalla del reproductor multimedia** — Estilo alineado en la parte inferior (predeterminado para Evervideo), Estilo alineado en la parte superior, Estilo alineado al centro y Estilo minimalista.
+- **Acciones en la pantalla principal** — elige qué botones aparecen en la pantalla principal del reproductor.
+- **Controles de reproducción en la pantalla de bloqueo** — Saltar tiempo hacia adelante / hacia atrás, Añadir marcador, Añadir a favoritos y más.
+- **Saltar tiempo hacia adelante** / **Saltar tiempo hacia atrás** — elige el **Intervalo de tiempo** para los botones de salto (5 s, 10 s, 15 s, 30 s, etc.).
 
 ### Carga de archivos
 
-Configura cómo se transmiten los datos de vídeo desde la red.
+Configura cómo se transmiten los datos de vídeo desde la red. Esta sección se encuentra en **General**.
 
 - **Tipo de red** — solo Wi-Fi, o Wi-Fi + Datos móviles.
 - **Tiempo de precarga** — longitud del buffer para una reproducción más fluida en redes lentas.
@@ -146,15 +136,15 @@ Los vídeos en la cola del reproductor se descargan automáticamente para garant
 
 Activa un temporizador para detener automáticamente la reproducción después de un período especificado. Toca el icono de configuración para el **modo preciso** con granularidad minuto a minuto.
 
-## Biblioteca multimedia
+## Biblioteca
 
 Gestiona la sincronización automática, los metadatos, las portadas de álbumes, las listas de reproducción, los recientes y los favoritos.
 
-### Lectura de metadatos
+### Análisis de metadatos
 
-Cuando añades vídeos a la biblioteca, el lector de metadatos los escanea en segundo plano y los organiza por Álbum y Género. Puedes ajustar la velocidad de escaneo, desactivar el lector o activar un re-escaneo completo con **Recargar metadatos**. **Normalizar codificación de metadatos** corrige automáticamente codificaciones de caracteres rotas (común con archivos de PC con Windows).
+Cuando añades vídeos a la biblioteca, el lector de metadatos los escanea en segundo plano y los organiza por Álbum y Género. Puedes ajustar la velocidad de escaneo, desactivar el lector o activar un re-escaneo completo con **Recargar metadatos**. **Normalizar la codificación de metadatos** corrige automáticamente codificaciones de caracteres rotas (común con archivos de PC con Windows).
 
-### Sincronización en línea
+### Análisis del almacenamiento en la nube
 
 Añade automáticamente vídeos de los servicios en la nube y servidores multimedia conectados a tu biblioteca. Elige qué carpetas escanear, configura con qué frecuencia debe sincronizarse la app e inicia/detiene la sincronización manualmente. La sincronización en línea solo se ejecuta mientras la app está activa — para bibliotecas grandes, usa la versión de escritorio y luego transfiere la biblioteca sincronizada con **Copia de seguridad y restauración**.
 
@@ -164,15 +154,15 @@ Cuando marcas una carpeta de la nube como disponible sin conexión, aparece en *
 
 ### Personalización
 
-- **Estilo de pantalla de biblioteca multimedia** — Menú simple, Menú agrupado, Menú con pestañas.
-- Activa/desactiva la visualización de grandes portadas de álbumes en las pantallas de detalles.
+- **Estilo de pantalla de la biblioteca** — Menú simple o Menú con pestañas.
+- **Mostrar portadas de álbumes** — activa/desactiva la visualización de grandes portadas de álbumes en las pantallas de detalles.
 
 ### Portadas de álbumes
 
 - **Tipo de red** — Wi-Fi o Wi-Fi + Datos móviles.
 - **Cargar portadas de álbumes para archivos en línea** — obtiene la carátula incrustada de los archivos en la nube (usa datos adicionales).
 - **Buscar en la carpeta** — usa imágenes JPEG/PNG en la misma carpeta cuando un vídeo no tiene portada incrustada.
-- **Calidad de portada** — ajusta la resolución a la que se almacenan en caché las portadas.
+- **Calidad** — ajusta la resolución a la que se almacenan en caché las portadas.
 - **Mostrar en carpeta** / **Eliminar todo** — gestiona la caché de carátulas.
 
 ### Listas de reproducción
@@ -185,13 +175,13 @@ Gestiona la lista de vídeos reproducidos recientemente — cambia el tamaño, e
 
 ### Favoritos
 
-- **Edición simultánea** — sincroniza los favoritos entre la biblioteca multimedia y la sección de archivos.
+- **Edición simultánea** — sincroniza los favoritos entre la biblioteca y la sección de archivos.
 - **Eliminar lista** — borra la lista de favoritos.
-- **Exportar lista de canciones** — exporta los favoritos como M3U / CSV / TXT.
+- **Exportar lista** — exporta los favoritos como M3U / CSV / TXT.
 
-### Eliminar biblioteca multimedia
+### Eliminar biblioteca
 
-Borra la base de datos de la biblioteca multimedia. Tus archivos de vídeo y audio en el almacenamiento permanecen intactos.
+Borra la base de datos de la biblioteca. Tus archivos de vídeo y audio en el almacenamiento permanecen intactos.
 
 ## Código de acceso
 
@@ -201,18 +191,18 @@ Protege Evervideo con un **código de acceso numérico de 4 dígitos**. Cuando e
 
 Controla cómo se transfieren, almacenan y previsualizan los archivos.
 
-- **Transferencias de archivos** — preferencia de red (solo Wi-Fi o Wi-Fi + Datos móviles).
-- **Número máximo de tareas paralelas** — establece el número de hilos de descarga paralelos.
+- **Tipo de red para transferencias de archivos** — solo Wi-Fi o Wi-Fi y datos móviles.
+- **Límite de transferencia de archivos en paralelo** — establece el número de hilos de descarga paralelos.
 - **Tareas de transferencia de archivos** — ve las cargas y descargas actualmente activas.
 - **Transferencias en segundo plano** — permite descargas mientras la app está en segundo plano.
 - **Guardar archivos descargados en** — directorio de descargas predeterminado.
 - **Carpetas sin conexión sincronizadas** — gestiona las carpetas en modo sin conexión.
-- **Intervalo de tiempo** — con qué frecuencia se comprueban las carpetas sin conexión para detectar cambios.
-- **Mostrar nombres completos de archivos** — muestra extensiones en el gestor de archivos.
+- **Intervalo de sincronización de carpetas sin conexión** — con qué frecuencia se comprueban las carpetas sin conexión para detectar cambios.
+- **Mostrar todas las extensiones de nombre de archivo** — muestra extensiones en el gestor de archivos.
 - **Editar archivos en línea** — desactiva para cambiar al modo de solo lectura para los servicios en la nube conectados.
-- **Copiar archivos al abrir** — cómo manejar los archivos importados de otras apps.
-- **Miniaturas de archivos** — gestiona las miniaturas de archivos generadas.
-- **Eliminar archivos temporales** — limpia la carpeta de caché de la aplicación.
+- **Al abrir archivos externos en esta aplicación** — elige **Copiar siempre archivos al abrir** o **No copiar archivos al abrir**.
+- **Almacenamiento de miniaturas** — gestiona las miniaturas de archivos generadas.
+- **Archivos temporales** — toca **Eliminar todo** para limpiar la carpeta de caché de la aplicación.
 
 ## Wi-Fi Drive
 
@@ -230,21 +220,18 @@ Personaliza la interfaz de usuario según tus preferencias.
 
 - **Icono de la aplicación** — icono alternativo para la pantalla de inicio (Premium).
 - **Esquema de colores** — Oscuro, Claro o Predeterminado (sigue la apariencia del sistema).
-- **Estilo de fondo** — Portada de álbum difuminada o color sólido.
-- **Apariencia de los elementos en la lista** — ajuste automático de la altura de fila; muestra miniaturas más pequeñas.
-- **Límite de carga de contenido** — activa/desactiva la paginación.
-- **Estilo de pantalla de archivos** — Menú simple o Menú agrupado.
-- **Estilo de pantalla de biblioteca multimedia** — Simple / Agrupado / Menú con pestañas.
-- **Estilo de pantalla del reproductor** — Mínimo / Inferior / Antiguo / Clásico.
+- **Elementos por página** — activa/desactiva la paginación.
+- **Estilo de pantalla de la biblioteca** — se ha trasladado a **Biblioteca → Personalización** (Menú simple / Menú con pestañas).
+- **Estilo de pantalla del reproductor multimedia** — se ha trasladado a **Reproductor multimedia → Personalización** (Estilo alineado en la parte inferior / en la parte superior / al centro / Estilo minimalista).
 - **Estilo del menú contextual** — menú del sistema o estilo de hoja inferior.
 
 ## Ventana
 
-Disponible en Mac y Catalyst. Configura las preferencias relacionadas con la ventana, como el tamaño predeterminado y el comportamiento al iniciar.
+Configura las preferencias relacionadas con la ventana: abre una **Nueva ventana** en los dispositivos que admiten varias ventanas y (en iPhone y iPad) configura el **Bloqueo automático**.
 
-## Pantalla
+## Evitar el bloqueo de pantalla
 
-Elige si la pantalla debe permanecer activa mientras usas la aplicación.
+En **Ventana → Bloqueo automático** (iPhone y iPad), activa **Evitar el bloqueo de pantalla** para que la pantalla permanezca activa mientras usas la aplicación.
 
 ## Accesibilidad
 
@@ -280,7 +267,7 @@ Envía tus comentarios a nuestro equipo de soporte directamente desde la app, co
 
 Comparte Evervideo con tus amigos para difundir la palabra.
 
-## Descubrir más aplicaciones
+## Obtener más aplicaciones
 
 Explora otras aplicaciones de Everappz.
 
@@ -290,11 +277,7 @@ Lee los términos y condiciones antes de usar la aplicación.
 
 ## Política de privacidad
 
-Lee la política de privacidad para entender nuestras prácticas de manejo de datos.
-
-## Análisis y recopilación de datos
-
-Comprueba qué servicios están habilitados para análisis y recopilación de datos y desactiva los que no desees.
+Lee la política de privacidad para entender nuestras prácticas de tratamiento de datos.
 
 ## Avisos legales
 

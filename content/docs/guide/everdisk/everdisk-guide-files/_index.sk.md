@@ -10,7 +10,7 @@ readingTime: 10
 
 Karta **Dokumenty** je plnohodnotný správca súborov pre všetko na vašom zariadení. Práve tam pristávajú sťahovania, tam organizujete to, čo zdieľate, a tam komprimujete súbory, skenujete dokumenty a pripájate priečinky z iných častí vášho zariadenia.
 
-V hornej časti karty Dokumenty je prepínač s tromi režimami - **Dokumenty**, **Fotografie** a **Hudba**. Táto stránka sa venuje režimu **Dokumenty** (vaše súbory a priečinky). Fotografie a hudbe sa venuje časť [Fotografie, hudba a video](/docs/guide/everdisk/everdisk-guide-media).
+V hornej časti karty Dokumenty je prepínač s tromi režimami - **Dokumenty**, **Fotky** a **Hudba**. Táto stránka sa venuje režimu **Dokumenty** (vaše súbory a priečinky). Fotografie a hudbe sa venuje časť [Fotografie, hudba a video](/docs/guide/everdisk/everdisk-guide-media).
 
 ## Prehliadanie vašich súborov
 
@@ -30,8 +30,8 @@ Otvorte ponuku ďalších akcií (•••) v hornej časti priečinka alebo po
 - **Kopírovať** - skopírujte položky do iného priečinka.
 - **Nahrať** - odošlite položky do zariadenia, ku ktorému ste pripojení na karte Zariadenia.
 - **Otvoriť v** - odovzdajte súbor inej aplikácii cez systémový hárok zdieľania.
-- **Odstrániť** - odstráňte položky. Štandardne odstránené položky idú do obnoviteľného koša; okamžité mazanie môžete zapnúť v Nastaveniach (pozri [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access)).
-- **Informácie** - otvorte obrazovku s informáciami o súbore (pozri nižšie).
+- **Odstrániť** - odstráňte položky. Štandardne odstránené položky idú do obnoviteľného koša; okamžité mazanie môžete zapnúť v Nastaveniach (pozrite [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access)).
+- **Informácie** - otvorte obrazovku s informáciami o súbore (pozrite nižšie).
 
 ## Komprimovanie a rozbaľovanie (archivovanie a rozbaľovanie)
 
@@ -50,7 +50,7 @@ Môžete pracovať aj s priečinkami, ktoré sa nachádzajú inde na vašom zari
 2. Vyberte priečinok kdekoľvek na svojom zariadení.
 3. Objaví sa v hornej časti karty Dokumenty s označením **Pripojené**.
 
-Pripojené priečinky umožňujú čítanie i zápis a dajú sa zdieľať cez sieť ako každý iný priečinok. Ak chcete niektorý odstrániť, otvorte jeho **Informácie** a zvoľte **Odpojiť** - týmto sa iba zruší prepojenie; priečinok a jeho súbory zostanú na vašom zariadení.
+Pripojené priečinky umožňujú čítanie i zápis a dajú sa zdieľať cez sieť ako každý iný priečinok. Ak chcete niektorý odstrániť, otvorte jeho ponuku ďalších akcií (•••) a zvoľte **Odpojiť priečinok** - týmto sa iba zruší prepojenie; priečinok a jeho súbory zostanú na vašom zariadení.
 
 ## Skenovanie dokumentov do PDF
 
@@ -66,7 +66,7 @@ Skenovanie vyžaduje zariadenie so skutočným fotoaparátom. PDF potom môžete
 
 Everdisk obsahuje vstavaný balík **Nástroje PDF** na prácu so súbormi PDF. Otvorte ponuku ďalších akcií (•••) ktoréhokoľvek PDF - alebo jeho obrazovku **Informácie** - na karte Dokumenty a ťuknite na **Nástroje PDF**. Obrazovka zobrazuje náhľad PDF a počet strán a zoskupuje nástroje do troch oblastí. Ak je PDF chránené heslom, Everdisk si najprv vyžiada jeho heslo. Nástroje PDF sú zadarmo.
 
-**Optimalizácia**
+**Optimalizovať**
 
 - **Komprimovať** - zmenšite PDF. Everdisk pre každú možnosť zobrazuje aktuálnu veľkosť a odhadovanú výslednú veľkosť. **Štandardná** zachová text vybrateľný a znova komprimuje len obrázky; **Vysoká**, **Stredná**, **Malá** a **Najmenšia** znova vykreslia strany ako obrázky v nižšom rozlíšení (najvhodnejšie pre skeny a fotografie, ale text už nebude vybrateľný).
 - **Rozpoznávanie textu (OCR)** - rozpoznajte text v PDF. Zvoľte **Prehľadávateľné PDF**, aby sa pridala skrytá textová vrstva a v dokumente sa dalo vyhľadávať a text vyberať (strany vyzerajú rovnako), alebo **Textový súbor (.txt)**, aby sa vedľa PDF uložil len rozpoznaný text.
@@ -94,7 +94,7 @@ Zapnite **režim výberu** (Vybrať) a pracujte s viacerými položkami naraz. V
 Obrazovka **Informácie** ktoréhokoľvek súboru zobrazuje:
 
 - náhľad,
-- úplné **umiestnenie** (cestu) na vašom zariadení,
+- úplnú cestu na vašom zariadení (**Poloha**),
 - veľkosť, dátumy vytvorenia a úpravy a podrobné mediálne atribúty,
 - pri fotografiách a videách s údajmi o polohe **mapu so značkou** a tlačidlo **Otvoriť v Mapách**,
 - tlačidlo **Zdieľať**.
@@ -102,5 +102,5 @@ Obrazovka **Informácie** ktoréhokoľvek súboru zobrazuje:
 ## Ďalšie kroky
 
 - [Zdieľanie](/docs/guide/everdisk/everdisk-guide-sharing) - zdieľajte tieto súbory s ostatnými zariadeniami.
-- [Fotografie, hudba a video](/docs/guide/everdisk/everdisk-guide-media) - režimy Fotografie a Hudba a prehrávanie.
+- [Fotografie, hudba a video](/docs/guide/everdisk/everdisk-guide-media) - režimy Fotky a Hudba a prehrávanie.
 - [Nastavenia](/docs/guide/everdisk/everdisk-guide-settings) - kôš verzus trvalé mazanie, vyrovnávacia pamäť náhľadov.

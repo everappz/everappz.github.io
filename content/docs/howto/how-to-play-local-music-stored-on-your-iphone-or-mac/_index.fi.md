@@ -28,7 +28,7 @@ Aloittaaksesi matkasi paikallisen musiikin maailmaan iPhonellasi ja Macillasi, a
 
 ## Vaihe 2: Laitteellasi olevien paikallisten tiedostojen toistaminen
 
-Kun olet asentanut sovelluksen, avaa "Paikalliset tiedostot" -näyttö ja vieritä alas "Tiedostot tässä iPhonessa" -osioon. Valitse sieltä "Avaa tiedostoja...", jos sinun täytyy valita useita äänitiedostoja, tai "Avaa kansio...", jos haluat valita musiikkikansion. Sovellus skannaa kansion sisällön, ja kaikki löydetyt äänitiedostot valitaan.
+Kun olet asentanut sovelluksen, avaa "Paikalliset tiedostot" -näyttö ja vieritä alas "Tiedostot tässä iPhonessa" -osioon. Valitse sieltä "Avaa tiedostot...", jos sinun täytyy valita useita äänitiedostoja, tai "Avaa kansio...", jos haluat valita musiikkikansion. Sovellus skannaa kansion sisällön, ja kaikki löydetyt äänitiedostot valitaan.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,11 +40,11 @@ Siirry musiikkikansioosi ja napauta "Avaa" vahvistaaksesi nykyisen kansion valin
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Vaihtoehtoisesti, jos valitsit aluksi "Avaa tiedostoja...", valitse avattavat tiedostot ja napauta "Avaa" vahvistaaksesi valintasi.
+Vaihtoehtoisesti, jos valitsit aluksi "Avaa tiedostot...", valitse avattavat tiedostot ja napauta "Avaa" vahvistaaksesi valintasi.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-"Avaa"-painikkeen napauttamisen jälkeen näkyviin tulee koko näytön äänisoitin ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin. Jos haluat kopioida tiedostot sovellukseen joka kerta kun avaat ne, siirry kohtaan **Asetukset** - "Tiedostonhallinta" - "Kopioi tiedostot avattaessa" ja valitse "Kopioi tiedostot aina avattaessa".
+"Avaa"-painikkeen napauttamisen jälkeen näkyviin tulee koko näytön äänisoitin ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin. Jos haluat kopioida tiedostot sovellukseen joka kerta kun avaat ne, siirry kohtaan **Asetukset** - "Tiedostonhallinta" - "Kun avaat ulkoisia tiedostoja tässä sovelluksessa" ja valitse "Kopioi tiedostot aina avattaessa".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -74,11 +74,11 @@ Kansiosi lisätään "Suosikkitiedostoihin", mikä tarjoaa sinulle nopean pääs
 
 Jos haluat tehdä muutakin kuin vain toistaa äänitiedostoja iPhonellasi tai iPadillasi ja haluat järjestää ne musiikkikirjastoosi, noudata näitä ohjeita:
 
-1. Avaa "Musiikkikirjasto"-näyttö.
+1. Avaa "Kirjasto"-näyttö.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+ Lisää musiikkia".
+2. Napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+ Lisää tiedostoja".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Jos haluat tehdä muutakin kuin vain toistaa äänitiedostoja iPhonellasi tai iP
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Vieritä alas "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja..."
+4. Vieritä alas "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -112,7 +112,7 @@ Lisätäksesi laitteellasi olevia paikallisia tiedostoja soittolistaan, noudata 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Vieritä alas "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja..."
+6. Vieritä alas "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 

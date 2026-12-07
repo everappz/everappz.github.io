@@ -89,7 +89,7 @@ SMB, Mac, Windows ve Linux için, bu sistemlerde zaten bulunan dosya paylaşım�
 
 SMB, şifrelenebilen tek Everdisk bağlantısıdır. Her aktarımı **SMB3 şifrelemesiyle (AES)** korumak için:
 
-1. **Ayarlar → Paylaşım → Erişim**'de bir **Giriş** ve **Parola** ayarlayın - şifreli bağlantılar anonim olamaz.
+1. **Ayarlar → Paylaşım → Erişim**'de bir **Kullanıcı Adı** ve **Parola** ayarlayın - şifreli bağlantılar anonim olamaz.
 2. **Ayarlar → Paylaşım**'da **SMB şifrelemesi iste**'yi açın.
 3. Değişikliğin etkili olması için paylaşımı **Durdurup yeniden Başlatın**.
 

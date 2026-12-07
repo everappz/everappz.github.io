@@ -10,7 +10,7 @@ title: 'Dokumentáció'
 
 Ez a szakasz hasznos dokumentációt tartalmaz az összes Everappz alkalmazáshoz — beleértve a beállítási útmutatókat, a funkciók leírásait és a haladó tippeket.
 
-Ha új felhasználó vagy, vagy szeretnél többet megtudni, útmutatóink és GYIK-jaink remek kiindulópontot jelentenek.
+Ha új felhasználó, vagy szeretne többet megtudni, útmutatóink és GYIK-jaink remek kiindulópontot jelentenek.
 
 ## Kezdés
 
@@ -21,16 +21,16 @@ Ha új felhasználó vagy, vagy szeretnél többet megtudni, útmutatóink és G
 {{< /cards >}}
 
 - A **Felhasználói kézikönyv** segít telepíteni, konfigurálni és a legtöbbet kihozni alkalmazásainkból.
-- A **Gyakran ismételt kérdések** a leggyakoribb megkereséseinket fedik le, időt takarítva meg neked.
+- A **Gyakran ismételt kérdések** a leggyakoribb megkereséseinket fedik le, időt takarítva meg Önnek.
 - Az **Útmutatók** lépésről lépésre szóló utasításokat adnak konkrét feladatokhoz és funkciókhoz — tökéletesek gyors kereséshez vagy hibaelhárításhoz.
 
-## Segítséget keresel?
+## Segítséget keres?
 
-Ha kérdésedre nem találsz választ a dokumentációban, látogasd meg a [Támogatás](/support) oldalunkat, hogy közvetlenül kapcsolatba lépj velünk. Szívesen segítünk.
+Ha kérdésére nem talál választ a dokumentációban, látogasson el [Támogatás](/support) oldalunkra, hogy közvetlenül kapcsolatba lépjen velünk. Szívesen segítünk.
 
 ## Jogi információk
 
-A szolgáltatásainkhoz kapcsolódó jogi szabályzatok, adatkezelési gyakorlatok és felhasználói megállapodások megtekintéséhez tekintsd meg az alábbi jogi dokumentumokat:
+A szolgáltatásainkhoz kapcsolódó jogi szabályzatok, adatkezelési gyakorlatok és felhasználói megállapodások megtekintéséhez tekintse meg az alábbi jogi dokumentumokat:
 
 {{< cards >}}
   {{< ls-card icon="document-text" link="/legal" title="Jogi központ" >}}

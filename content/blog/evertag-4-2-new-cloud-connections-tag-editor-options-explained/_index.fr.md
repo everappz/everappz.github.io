@@ -119,9 +119,9 @@ C'est le réglage de compatibilité le plus important. ID3v2 est le format de m�
 
 > **Règle pratique :** si vos tags s'affichent correctement partout en v2.4, laissez activé. Si même un seul lecteur important affiche des caractères erronés, du vide ou ne lit pas les tags, désactivez v2.4 et réenregistrez.
 
-#### Tags dupliqués
+#### Dupliquer les balises
 
-Quand vous activez **Tags dupliqués**, Evertag écrit les champs de métadonnées courants (titre, artiste, album, etc.) dans **les sections ID3v1 et ID3v2** du fichier. Cela améliore la compatibilité avec les très vieux lecteurs qui ne lisent qu'ID3v1 (le tag d'origine de 128 octets en fin de fichier).
+Quand vous activez **Dupliquer les balises**, Evertag écrit les champs de métadonnées courants (titre, artiste, album, etc.) dans **les sections ID3v1 et ID3v2** du fichier. Cela améliore la compatibilité avec les très vieux lecteurs qui ne lisent qu'ID3v1 (le tag d'origine de 128 octets en fin de fichier).
 
 - **La plupart des utilisateurs n'en ont pas besoin.** Les lecteurs modernes lisent ID3v2 en premier.
 - **Activez-le seulement si** vous travaillez avec du matériel vintage ou un logiciel spécifique qui ignore ID3v2.
@@ -130,7 +130,7 @@ Quand vous activez **Tags dupliqués**, Evertag écrit les champs de métadonné
 
 Quand vous modifiez les tags d'un fichier stocké sur un cloud connecté (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP, etc.), Evertag doit renvoyer le fichier modifié. Vous contrôlez comment :
 
-- **Afficher un message de confirmation** *(par défaut, recommandé)* — Evertag demande avant l'envoi. Idéal pour les utilisateurs prudents et les bibliothèques partagées.
+- **Afficher le message de confirmation** *(par défaut, recommandé)* — Evertag demande avant l'envoi. Idéal pour les utilisateurs prudents et les bibliothèques partagées.
 - **Mettre à jour automatiquement les métadonnées du fichier** — envoie en silence après chaque édition. Idéal pour les utilisateurs solo avec des connexions rapides et fiables qui modifient beaucoup.
 - **Ne pas mettre à jour les métadonnées du fichier** — Evertag édite seulement la copie locale. Pratique pour prévisualiser sans propager au cloud.
 
@@ -145,9 +145,9 @@ Pour modifier un fichier distant, Evertag le télécharge d'abord sur l'appareil
 
 L'écran d'accueil de l'éditeur de tags d'Evertag peut afficher ou masquer des boutons pour des opérations spécifiques. Activez seulement ceux que vous utilisez réellement pour garder l'interface concentrée :
 
-- **Recherche automatique des tags audio** — trouve les métadonnées manquantes en ligne via l'empreinte audio du fichier.
-- **Recherche manuelle des tags audio** — recherchez par titre/artiste quand l'auto-recherche échoue.
-- **Rechercher la pochette** — trouve et incorpore une pochette de haute qualité.
+- **Rechercher automatiquement des balises audio** — trouve les métadonnées manquantes en ligne via l'empreinte audio du fichier.
+- **Recherche manuelle des balises audio** — recherchez par titre/artiste quand l'auto-recherche échoue.
+- **Rechercher la couverture d'album** — trouve et incorpore une pochette de haute qualité.
 - **Enregistrer la pochette** — exporte la pochette intégrée vers la photothèque ou les fichiers.
 - **Normaliser l'encodage** — corrige le texte non latin illisible causé par d'anciens encodages (très utile pour les pistes en cyrillique, chinois et japonais rippées avec un logiciel ancien).
 - **Supprimer les tags audio** — retire tous les tags d'un fichier. Utile avant un re-tagging propre.
@@ -170,7 +170,7 @@ Réponse courte : **les services de streaming n'honorent pas toujours vos tags l
 
 - **ID3v2.4 : ON** — Apple Music gère UTF-8 correctement.
 - **Pochette : Grande** — les apps Apple rendent bien les grandes pochettes ; Originale est excessif.
-- **Tags dupliqués : OFF** — pas nécessaire.
+- **Dupliquer les balises : OFF** — pas nécessaire.
 - Vérifiez que **Artiste de l'album** est bien rempli — Apple Music s'en sert pour le regroupement.
 
 ### Préparer des fichiers pour les Fichiers locaux de Spotify
@@ -201,7 +201,7 @@ Ces serveurs multimédias auto-hébergés sont très tolérants. Ils lisent v2.3
 
 - **ID3v2.4 : OFF** (utilisez ID3v2.3) — les vieilles unités ne supportent souvent pas v2.4.
 - **Pochette : Moyenne** — beaucoup d'écrans de voiture buttent sur les grandes pochettes intégrées.
-- **Tags dupliqués : ON** — les vieux autoradios ne lisent parfois que le repli ID3v1.
+- **Dupliquer les balises : ON** — les vieux autoradios ne lisent parfois que le repli ID3v1.
 
 ## Autres améliorations
 
@@ -249,12 +249,12 @@ Pour la plupart des utilisateurs : **Grande**. Elle rend très bien sur téléph
 Oui. Intégrer une pochette 3 000 × 3 000 px peut ajouter plusieurs mégaoctets à un fichier audio. Sur une bibliothèque de 1 000 morceaux, cela monte vite à plusieurs gigaoctets. Si l'espace est limité, utilisez Moyenne ou Grande ; si vous diffusez depuis un NAS où la taille n'a pas d'importance, Très grande ou Originale conviennent.
 {{% /ls-details %}}
 
-{{% ls-details title="Qu'est-ce que les tags dupliqués et faut-il les activer ?" closed="true" %}}
-Les tags dupliqués écrivent les métadonnées de base dans les sections ID3v1 (legacy 128 octets) et ID3v2 (moderne) du fichier. Activez-les uniquement si vous visez de très vieux lecteurs ou du matériel qui lit ID3v1. Pour tout ce qui est moderne (smartphones, ordinateurs, autoradios récents), laissez-les désactivés.
+{{% ls-details title="Qu'est-ce que « Dupliquer les balises » et faut-il l'activer ?" closed="true" %}}
+« Dupliquer les balises » écrit les métadonnées de base dans les sections ID3v1 (legacy 128 octets) et ID3v2 (moderne) du fichier. Activez-le uniquement si vous visez de très vieux lecteurs ou du matériel qui lit ID3v1. Pour tout ce qui est moderne (smartphones, ordinateurs, autoradios récents), laissez-le désactivé.
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag modifie-t-il les tags directement sur les fichiers cloud ?" closed="true" %}}
-Oui. Connectez-vous à votre cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) ou via FTP/SFTP/NFS, ouvrez un fichier et modifiez les tags comme s'il était local. Evertag télécharge le fichier, applique vos modifications et renvoie la version mise à jour. Vous pouvez choisir entre les modes « Toujours demander », « Auto-upload » ou « Ne pas uploader » dans les réglages.
+Oui. Connectez-vous à votre cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) ou via FTP/SFTP/NFS, ouvrez un fichier et modifiez les tags comme s'il était local. Evertag télécharge le fichier, applique vos modifications et renvoie la version mise à jour. Vous pouvez choisir entre les modes « Afficher le message de confirmation », « Mettre à jour automatiquement les métadonnées du fichier » ou « Ne pas mettre à jour les métadonnées du fichier » dans les réglages.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je modifier les tags FLAC sur iPhone avec Evertag ?" closed="true" %}}

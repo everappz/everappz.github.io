@@ -8,7 +8,7 @@ keywords: ["player video iPhone", "player video Mac", "player video 360", "playe
 tags: ["player video", "redare offline", "suport subtitrări", "transmitere iCloud", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "acces video USB", "aplicații iPhone", "aplicații Mac", "organizator media", "video 360", "playlisturi video", "partajare fișiere", "player video gratuit", "suport multi-format"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
 appStoreId: "6602897336"
-features: "Redare video HD în toate formatele (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), suport video la 360 de grade și VR, modul Picture-in-Picture, egalizator video și audio cu peste 50 de presetări, suport subtitrări, transmitere din cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA), descărcare offline, bibliotecă media cu playlisturi, AirPlay și Chromecast, suport SMB/WebDAV/DLNA, redare de pe unitate flash USB"
+features: "Redare video HD în toate formatele (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), suport video la 360 de grade și VR, modul Imagine în imagine, egalizator video și audio cu peste 50 de presetări, suport subtitrări, transmitere din cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA), descărcare offline, bibliotecă media cu playlisturi, AirPlay și Chromecast, suport SMB/WebDAV/DLNA, redare de pe unitate flash USB"
 screenshots:
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/1.png"
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/3.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo este un player video HD gratuit pentru iPhone și Mac, dezvoltat de Everappz, o companie de software spaniolă. Evervideo redă practic orice format video, inclusiv MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS și 3GP fără a necesita conversia formatelor. Aplicația oferă redare video la 360 de grade și VR, modul Picture-in-Picture, un egalizator video și audio cu peste 50 de presetări, suport pentru subtitrări în formatele SRT, SSA și ASS și control al vitezei de redare. Evervideo se conectează la servicii de stocare în cloud, inclusiv iCloud Drive, Google Drive, Dropbox, OneDrive și MEGA, permițând utilizatorilor să transmită în flux videoclipuri direct din cloud sau să le descarce pentru vizionare offline. Aplicația suportă, de asemenea, streamingul în rețeaua locală prin protocoalele SMB, WebDAV și DLNA, redarea de pe unități flash USB prin adaptoare Lightning sau USB-C și transferul de fișiere prin Wi-Fi de pe un computer. Caracteristicile suplimentare includ o bibliotecă media cu playlist-uri, difuzare prin AirPlay și Chromecast și un manager de fișiere integrat. Evervideo este disponibil ca descărcare gratuită pe App Store cu achiziții opționale în aplicație care includ un abonament lunar la $2.99, un abonament anual la $14.99 sau o achiziție unică pe viață la $29.99.
+Evervideo este un player video HD gratuit pentru iPhone și Mac, dezvoltat de Everappz, o companie de software spaniolă. Evervideo redă practic orice format video, inclusiv MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS și 3GP fără a necesita conversia formatelor. Aplicația oferă redare video la 360 de grade și VR, modul Imagine în imagine, un egalizator video și audio cu peste 50 de presetări, suport pentru subtitrări în formatele SRT, SSA și ASS și control al vitezei de redare. Evervideo se conectează la servicii de stocare în cloud, inclusiv iCloud Drive, Google Drive, Dropbox, OneDrive și MEGA, permițând utilizatorilor să transmită în flux videoclipuri direct din cloud sau să le descarce pentru vizionare offline. Aplicația suportă, de asemenea, streamingul în rețeaua locală prin protocoalele SMB, WebDAV și DLNA, redarea de pe unități flash USB prin adaptoare Lightning sau USB-C și transferul de fișiere prin Wi-Fi de pe un computer. Caracteristicile suplimentare includ o bibliotecă media cu playlist-uri, difuzare prin AirPlay și Chromecast și un manager de fișiere integrat. Evervideo este disponibil ca descărcare gratuită pe App Store cu achiziții opționale în aplicație care includ un abonament lunar la $2.99, un abonament anual la $14.99 sau o achiziție unică pe viață la $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -94,8 +94,8 @@ Evervideo
   >}}
 
   {{< ls-glass-feature-card
-    title="Picture-in-Picture"
-    subtitle=`Picture-in-Picture (PiP) vă permite să continuați vizionarea videoclipurilor într-o fereastră mică flotantă în timp ce folosiți alte aplicații, cu suport complet pentru toate formatele majore precum MKV, AVI, MP4 și MOV, tranziții video fără întreruperi în coadă, actualizări automate ale redării și subtitrări active întotdeauna vizibile.`
+    title="Imagine în imagine"
+    subtitle=`Imagine în imagine (PiP) vă permite să continuați vizionarea videoclipurilor într-o fereastră mică flotantă în timp ce folosiți alte aplicații, cu suport complet pentru toate formatele majore precum MKV, AVI, MP4 și MOV, tranziții video fără întreruperi în coadă, actualizări automate ale redării și subtitrări active întotdeauna vizibile.`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -136,11 +136,11 @@ Toate funcțiile
 
 {{< ls-feature-card title="Video la 360° și mod VR" subtitle="Vizionați videoclipuri la 360° și VR într-un mod distractiv și ușor. Mișcați telefonul pentru a privi în orice direcție sau puneți-l într-un set VR pentru a vă simți ca și cum ați fi în interiorul videoclipului." icon="video-camera">}}
 
-{{< ls-feature-card title="Picture-in-Picture" subtitle="Continuați vizionarea videoclipurilor într-o fereastră mică flotantă în timp ce folosiți alte aplicații. Controlați redarea și vedeți subtitrările în același timp – perfect pentru multitasking." icon="duplicate">}}
+{{< ls-feature-card title="Imagine în imagine" subtitle="Continuați vizionarea videoclipurilor într-o fereastră mică flotantă în timp ce folosiți alte aplicații. Controlați redarea și vedeți subtitrările în același timp – perfect pentru multitasking." icon="duplicate">}}
 
 {{< ls-feature-card title="Egalizator video și audio" subtitle="Personalizați modul în care arată și sună videoclipurile. Ajustați basul, tonalitatea, luminozitatea, gamma, saturația, contrastul și altele. Alegeți din peste 50 de presetări video și peste 20 de presetări audio sau creați-vă propriile presetări." icon="adjustments">}}
 
-{{< ls-feature-card title="Subtitrări" subtitle="Vizualizați subtitrările încorporate, selectați numărul pistei de subtitrări și bucurați-vă de suport complet pentru subtitrări chiar și în modul Picture-in-Picture." icon="annotation" >}}
+{{< ls-feature-card title="Subtitrări" subtitle="Vizualizați subtitrările încorporate, selectați numărul pistei de subtitrări și bucurați-vă de suport complet pentru subtitrări chiar și în modul Imagine în imagine." icon="annotation" >}}
 
 {{< ls-feature-card title="Redare directă din cloud" subtitle="Vizionați videoclipuri direct din stocarea cloud fără a utiliza spațiul dispozitivului. Suportă iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology Drive, pCloud și multe altele." icon="cloud">}}
 
@@ -316,14 +316,14 @@ Lansați Evervideo atingând pictograma pe ecranul principal al dispozitivului d
 
 **Conectați serviciul dvs. cloud**<br>
 • Deschideți fila **Fișiere**.<br>
-• Selectați **Conectare la stocare cloud** din meniu.<br>
+• Selectați **Conectare la un serviciu de stocare în cloud** din meniu.<br>
 • Alegeți serviciul de stocare cloud dorit din listă.<br>
 • Introduceți datele de autentificare și atingeți **Gata**.<br><br>
 
 **Importați fișierele de pe dispozitivul dvs.**<br>
 Puteți importa fișiere de pe dispozitiv, o unitate flash USB externă, un computer personal sau un NAS.<br>
 • Deschideți fila **Fișiere**.<br>
-• Atingeți **Deschideți fișierele...** sau **Deschideți folderele...** din meniul **Fișiere pe acest dispozitiv**.<br>
+• Atingeți **Deschideți fișierele...** sau **Deschideți folderele...** din meniul **Fișiere de pe acest dispozitiv**.<br>
 • Alegeți fișierele sau folderele de pe dispozitivul dvs.<br>
 • Atingeți **Deschideți** pentru a importa fișierele în aplicație.<br><br>
 
@@ -339,21 +339,21 @@ Aveți două opțiuni pentru a adăuga video în Evervideo: adăugare manuală s
 
 **Sincronizare automată**<br>
 • Mergeți la **Setări** -> **Bibliotecă**.<br>
-• Selectați **Sincronizare online** -> **Wi-Fi** -> **Foldere sincronizate online** pentru a activa sincronizarea automată.<br>
+• Selectați **Scanare a stocării în cloud** -> **Foldere selectate** pentru a activa sincronizarea automată.<br>
 • Aplicația scanează folderele selectate, identifică fișierele media și le integrează în biblioteca dvs.<br><br>
 
 **Explorați biblioteca video**<br>
 • Organizată pe tipuri de surse și etichete de metadate.<br>
 • Filtre: fișiere online, fișiere offline etc.<br>
 • Categorii: Toate videoclipurile, Albume, Artiști, Genuri etc.<br>
-• Folosiți **Căutare** pentru a găsi rapid piese media.<br><br>
+• Folosiți **Căutați** pentru a găsi rapid piese media.<br><br>
 
 **Personalizați setările**<br>
 • Atingeți butonul cu trei puncte pentru a accesa **Mai multe acțiuni** și **Setări**.<br>
 • Ajustați sincronizarea metadatelor, personalizarea, playlisturile, recentele și favoritele.<br><br>
 
 **Bucurați-vă de videoclipurile dvs.**<br>
-Odată ce videoclipurile sunt organizate, folosiți bara de instrumente de sus pentru acțiuni rapide precum **Căutare**, **Redare toate**, **Amestecare** și **Continuare redare**.<br><br>
+Odată ce videoclipurile sunt organizate, folosiți bara de instrumente de sus pentru acțiuni rapide precum **Căutați**, **Redare toate**, **Amestecați tot** și **Continuați redarea**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Odată ce videoclipurile sunt organizate, folosiți bara de instrumente de sus p
 Evervideo folosește doar SDK oficial și conexiuni securizate pentru a interacționa cu serviciile cloud conectate. Datele dvs. de autentificare nu sunt disponibile pentru aplicație. Toate cererile de la aplicație către serviciul cloud sunt criptate.<br>
 Când introduceți datele de autentificare, aplicația vă arată pagina oficială de autorizare furnizată de furnizorul serviciului cloud și întregul proces de autorizare se desfășoară în afara aplicației. Furnizorul serviciului cloud trimite un token de autorizare aplicației după autorizarea cu succes, iar acel token este folosit pentru a efectua apeluri API.<br><br>
 
-Tokenul de autorizare este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Tokenul de autorizare este stocat pe dispozitivul dvs. într-un spațiu de stocare securizat al sistemului numit Keychain. Puteți descărca fișierele din serviciul cloud conectat pe dispozitiv, iar acele fișiere vor fi plasate în directorul „Documents" al aplicației. Puteți elimina acele fișiere oricând folosind managerul de fișiere integrat.<br>
+Tokenul de autorizare este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Tokenul de autorizare este stocat pe dispozitivul dvs. într-un spațiu de stocare securizat al sistemului numit Keychain. Puteți descărca fișierele din serviciul cloud conectat pe dispozitiv, iar acele fișiere vor fi plasate în directorul „Documente" al aplicației. Puteți elimina acele fișiere oricând folosind managerul de fișiere integrat.<br>
 Aplicația nu partajează nicio informație din contul cloud conectat. Puteți revoca accesul la contul dvs. cloud oricând deschizând pagina de setări a contului în browserul web.<br><br>
 
 Pentru a respinge tokenul de autorizare, conectați-vă la contul dvs. în browserul web și navigați la pagina de setări. Acolo puteți găsi toate aplicațiile terțe conectate la contul dvs. cloud și le puteți elimina pe cele pe care nu mai doriți să le folosiți.<br><br>
@@ -373,7 +373,7 @@ De asemenea, puteți deconecta conturile cloud conectate în aplicație, iar tok
 {{% ls-details title="Cum creez un playlist în Evervideo?" closed="true" %}}
 - Deschideți secțiunea Playlisturi.<br>
 - Atingeți butonul „+" sau butonul „..." din colțul din dreapta sus și selectați „Playlist nou."<br>
-- Introduceți un nume pentru playlist și atingeți „Salvare." Va apărea dialogul „Adăugare fișiere media."<br>
+- Introduceți un nume pentru playlist și atingeți „Salvare." Va apărea dialogul „Adăugați fișiere."<br>
 - Selectați piesele pe care doriți să le adăugați în playlist.<br><br>
 
 {{% /ls-details %}}
@@ -386,14 +386,14 @@ De asemenea, puteți deconecta conturile cloud conectate în aplicație, iar tok
 {{% ls-details title="Cum activez modul offline în Evervideo?" closed="true" %}}
 - Conectare la stocare cloud:<br>
  • Mergeți la fila „Fișiere".<br>
- • Selectați „Conectare la stocare cloud" și urmați instrucțiunile pentru a conecta serviciul dorit.<br><br>
+ • Selectați „Conectare la un serviciu de stocare în cloud" și urmați instrucțiunile pentru a conecta serviciul dorit.<br><br>
 
 - Navigați la folderul cu fișiere media:<br>
  • Deschideți serviciul de stocare cloud conectat și găsiți folderul media.<br><br>
 
 - Activați modul offline:<br>
  • Atingeți butonul „Mai multe acțiuni" de lângă numele folderului.<br>
- • Alegeți „Activare mod offline."<br><br>
+ • Alegeți „Activare modul offline."<br><br>
 
 - Descărcați conținutul:<br>
  • Folderul selectat și tot conținutul său vor fi descărcate în „Fișiere" > „Foldere offline."<br><br>
@@ -402,43 +402,43 @@ De asemenea, puteți deconecta conturile cloud conectate în aplicație, iar tok
  • Aplicația va scana continuu pentru modificări. Fișierele noi adăugate în folderul online vor fi descărcate automat.<br><br>
 
 - Configurați intervalul de scanare:<br>
- • Mergeți la „Setări" > „Manager fișiere" > „Foldere offline" > „Interval de timp" pentru a seta frecvența de scanare.<br><br>
+ • Mergeți la „Setări" > „Gestionare fișiere" > „Interval de sincronizare pentru folderele offline" pentru a seta frecvența de scanare.<br><br>
 
 - Sincronizare manuală:<br>
- • Pentru sincronizare manuală, mergeți la „Setări" > „Manager fișiere" > „Foldere offline" > „Foldere offline sincronizate."<br>
- • Atingeți „Mai multe acțiuni" și selectați „Începere sincronizare."<br><br>
+ • Pentru sincronizare manuală, mergeți la „Setări" > „Gestionare fișiere" > „Foldere offline" > „Foldere offline sincronizate."<br>
+ • Atingeți „Mai multe acțiuni" și selectați „Pornire sincronizare."<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum redau videoclipuri descărcate local pe iPhone?" closed="true" %}}
-După ce ați instalat aplicația, deschideți ecranul „Fișiere" și derulați în jos la secțiunea „Fișiere pe acest iPhone". De acolo, alegeți „Deschideți fișierele..." dacă trebuie să selectați mai multe fișiere sau „Deschideți folderul..." dacă doriți să alegeți un folder media. Aplicația va scana conținutul folderului și toate fișierele media găsite vor fi selectate. Navigați la folderul media, atingeți „Deschideți" pentru a confirma selecția, iar fișierele vor fi adăugate în coada de redare. Aceste fișiere vor fi redate direct din locația selectată fără a fi copiate în pachetul aplicației.<br><br>
+După ce ați instalat aplicația, deschideți ecranul „Fișiere" și derulați în jos la secțiunea „Fișiere pe acest iPhone". De acolo, alegeți „Deschideți fișierele..." dacă trebuie să selectați mai multe fișiere sau „Deschideți folderele..." dacă doriți să alegeți un folder media. Aplicația va scana conținutul folderului și toate fișierele media găsite vor fi selectate. Navigați la folderul media, atingeți „Deschideți" pentru a confirma selecția, iar fișierele vor fi adăugate în coada de redare. Aceste fișiere vor fi redate direct din locația selectată fără a fi copiate în pachetul aplicației.<br><br>
 
 **Adăugarea unui folder la favorite pentru acces rapid**<br>
-Simplificați procesul adăugând un folder de pe dispozitivul dvs. la favorite. Astfel, nu va trebui să repetați pașii de fiecare dată când doriți să redați muzică. Deschideți ecranul „Fișiere", derulați la secțiunea „Acces rapid" și atingeți „Favorite" pentru a accesa ecranul „Fișiere favorite". Atingeți butonul de acțiuni suplimentare (trei puncte) din colțul din dreapta sus și selectați „Adăugare folder." Navigați la folderul dorit și atingeți „Deschideți" pentru a confirma. Folderul dvs. va fi adăugat la „Fișiere favorite", oferind acces rapid la fișierele dvs. media.<br><br>
+Simplificați procesul adăugând un folder de pe dispozitivul dvs. la favorite. Astfel, nu va trebui să repetați pașii de fiecare dată când doriți să redați muzică. Deschideți ecranul „Fișiere", derulați la secțiunea „Acces rapid" și atingeți „Favorite" pentru a accesa ecranul „Fișiere favorite". Atingeți butonul de acțiuni suplimentare (trei puncte) din colțul din dreapta sus și selectați „Adăugați folder." Navigați la folderul dorit și atingeți „Deschideți" pentru a confirma. Folderul dvs. va fi adăugat la „Fișiere favorite", oferind acces rapid la fișierele dvs. media.<br><br>
 
 **Importarea fișierelor locale în bibliotecă**<br>
-Dacă preferați să vă organizați fișierele locale în biblioteca dvs., deschideți ecranul „Bibliotecă", atingeți butonul cu trei puncte din colțul din dreapta sus și selectați „+ Adăugare fișiere media". Alegeți elementul de meniu „Fișiere pe acest dispozitiv" și atingeți „Deschideți fișierele...". Selectați fișierele pe care doriți să le adăugați și atingeți „Deschideți" pentru a confirma. Aplicația va scana fișierele selectate și le va adăuga în biblioteca dvs., organizându-le după metadate.<br><br>
+Dacă preferați să vă organizați fișierele locale în biblioteca dvs., deschideți ecranul „Bibliotecă", atingeți butonul cu trei puncte din colțul din dreapta sus și selectați „+ Adăugați fișiere multimedia". Alegeți elementul de meniu „Fișiere de pe acest dispozitiv" și atingeți „Deschideți fișierele...". Selectați fișierele pe care doriți să le adăugați și atingeți „Deschideți" pentru a confirma. Aplicația va scana fișierele selectate și le va adăuga în biblioteca dvs., organizându-le după metadate.<br><br>
 
 **Adăugarea fișierelor locale într-un playlist**<br>
-Pentru a adăuga fișiere locale într-un playlist, deschideți ecranul „Playlisturi" și atingeți butonul de acțiuni din colțul din dreapta sus. Selectați „+ Playlist nou," introduceți un nume pentru noul playlist, iar pe ecranul următor, selectați opțiunea „Fișiere pe acest dispozitiv" și atingeți „Deschideți fișierele...". Selectați fișierele media pe care doriți să le adăugați și atingeți „Deschideți" pentru a confirma. Fișierele vor fi adăugate în playlistul dvs., unde puteți schimba ordinea pieselor și efectua alte acțiuni folosind butonul de acțiuni.<br><br>
+Pentru a adăuga fișiere locale într-un playlist, deschideți ecranul „Playlisturi" și atingeți butonul de acțiuni din colțul din dreapta sus. Selectați „+ Playlist nou," introduceți un nume pentru noul playlist, iar pe ecranul următor, selectați opțiunea „Fișiere de pe acest dispozitiv" și atingeți „Deschideți fișierele...". Selectați fișierele media pe care doriți să le adăugați și atingeți „Deschideți" pentru a confirma. Fișierele vor fi adăugate în playlistul dvs., unde puteți schimba ordinea pieselor și efectua alte acțiuni folosind butonul de acțiuni.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum pot relua un playlist de unde am rămas?" closed="true" %}}
-Mai întâi, asigurați-vă că „Salvare stare player media" este activată în Setări > Player media > General. Când treceți la un alt playlist și reveniți, veți vedea patru acțiuni în bara de instrumente de sus, sub coperta albumului: „Căutare," „Continuare redare," „Redare toate" și „Amestecare toate." Atingeți „Continuare redare" pentru a relua playlistul de la ultima stare și poziție media salvată.
+Mai întâi, asigurați-vă că „Salvare coadă de redare" este activată în Setări > Player multimedia > General. Când treceți la un alt playlist și reveniți, veți vedea patru acțiuni în bara de instrumente de sus, sub coperta albumului: „Căutați," „Continuați redarea," „Redare toate" și „Amestecați tot." Atingeți „Continuați redarea" pentru a relua playlistul de la ultima stare și poziție media salvată.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum transfer video în Evervideo de pe computer?" closed="true" %}}
 Puteți conecta computerul sau NAS-ul personal folosind protocoalele SMB, WebDAV sau DLNA. Alternativ, folosiți iTunes File Sharing pentru a transfera fișiere media.<br><br>
 
-Pentru a conecta un computer folosind protocolul SMB, atingeți „Fișiere" „Conectare la stocare cloud" → SMB. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/nume-folder-partajat, introduceți datele de autentificare și atingeți „Gata". Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea „Stocare cloud".<br><br>
+Pentru a conecta un computer folosind protocolul SMB, atingeți „Fișiere" „Conectare la un serviciu de stocare în cloud" → SMB. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/nume-folder-partajat, introduceți datele de autentificare și atingeți „Gata". Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea „Stocare cloud".<br><br>
 
 Un tutorial complet este disponibil aici:<br>
 [Transferați fișierele de pe computer pe iPhone folosind protocolul SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Pentru protocolul WebDAV, toți pașii sunt identici, cu excepția câmpului URL. URL-ul trebuie să fie în formatul http://nume-server sau https://nume-server dacă serverul suportă SSL.<br><br>
 
-Wi-Fi Drive este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind un browser desktop. Pentru a folosi această funcție, dispozitivul și computerul dvs. trebuie să fie conectate la aceeași rețea Wi-Fi. Deschideți „Fișiere" → „Computer" → „Conectare prin Wi-Fi" și activați serverul. După aceasta, deschideți un browser desktop și introduceți URL-ul din aplicație. Puteți glisa și plasa fișiere de pe computer pe pagina web deschisă și acestea vor apărea pe dispozitiv.<br>
+Wi-Fi Drive este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind un browser desktop. Pentru a folosi această funcție, dispozitivul și computerul dvs. trebuie să fie conectate la aceeași rețea Wi-Fi. Deschideți „Fișiere" → „Calculator" → „Conectare prin Wi-Fi" și activați serverul. După aceasta, deschideți un browser desktop și introduceți URL-ul din aplicație. Puteți glisa și plasa fișiere de pe computer pe pagina web deschisă și acestea vor apărea pe dispozitiv.<br>
 Tutorial mai detaliat disponibil aici:<br>
 [Cum să transferați fișiere wireless de pe un computer pe un iPhone folosind WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -477,7 +477,7 @@ Această aplicație suportă **codecuri audio de sistem** implicite și **codecu
 Da, Evervideo suportă conexiuni NAS folosind protocoalele **SMB**, **WebDAV** și **DLNA**.<br><br>
 
 **Pentru a conecta un NAS folosind protocolul SMB:**<br>
-• Atingeți **Fișiere** -> **„Conectare la stocare cloud" → SMB**.<br>
+• Atingeți **Fișiere** -> **„Conectare la un serviciu de stocare în cloud" → SMB**.<br>
 • Introduceți adresa IP a serverului NAS și numele folderului partajat în acest format: `smb://adresa-ip/folder-partajat`<br>
 • Alegeți versiunea protocolului: **Auto**, **SMB1** sau **SMB2**.<br>
 • Introduceți datele de autentificare (dacă este necesar).<br>
@@ -502,7 +502,7 @@ Dacă conexiunea este reușită, veți vedea NAS-ul dvs. în secțiunea **Stocar
 
 **Transfer wireless folosind un browser desktop**<br>
 1. Lansați aplicația: Deschideți Evervideo.<br>
-2. Conectați-vă prin Wi-Fi: Mergeți la Fișiere → „Computer" → „Conectare prin Wi-Fi".<br>
+2. Conectați-vă prin Wi-Fi: Mergeți la Fișiere → „Calculator" → „Conectare prin Wi-Fi".<br>
 3. (Opțional) Adăugați securitate: Introduceți un nume de utilizator și o parolă dacă este necesar.<br>
 4. Porniți Wi-Fi Drive: Atingeți „Pornire Wi-Fi Drive" și copiați URL-ul furnizat.<br>
 5. Deschideți un browser (Safari, Chrome, Opera, Firefox etc.) și introduceți URL-ul.<br>
@@ -540,22 +540,22 @@ Notă: Asigurați-vă că JavaScript este activat și că folosiți cea mai rece
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Acest ghid te va ajuta să profiți la maximum de Evervideo pe iPhone, iPad sau Mac. Învață cum să transmiți videoclipuri din stocarea în cloud și NAS, să folosești modul Imagine în imagine, să gestionezi subtitrările și să reglezi egalizatoarele audio și video. Evervideo îți oferă control complet asupra întregii colecții video — din orice sursă — într-o singură aplicație ușor de folosit.
+  Acest ghid vă va ajuta să profitați la maximum de Evervideo pe iPhone, iPad sau Mac. Aflați cum să transmiteți videoclipuri din stocarea în cloud și NAS, să folosiți modul Imagine în imagine, să gestionați subtitrările și să reglați egalizatoarele audio și video. Evervideo vă oferă control complet asupra întregii colecții video — din orice sursă — într-o singură aplicație ușor de folosit.
   {{< /ls-info-paragraph >}}
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="location-marker" title="Navigare" subtitle="Învață cum să navighezi în Evervideo folosind bara de file pe iPhone sau meniul din stânga pe iPad și Mac, plus playerul video compact mereu vizibil pe ecran." link="/docs/guide/evervideo/evervideo-guide-navigation" >}}
+  {{< ls-feature-card icon="location-marker" title="Navigare" subtitle="Aflați cum să navigați în Evervideo folosind bara de file pe iPhone sau meniul din stânga pe iPad și Mac, plus playerul video compact mereu vizibil pe ecran." link="/docs/guide/evervideo/evervideo-guide-navigation" >}}
 
-  {{< ls-feature-card icon="folder" title="Fișiere" subtitle="Conectează conturi cloud, partajări NAS, servere media (Plex, Jellyfin, Emby, Subsonic, Navidrome), fluxuri RTSP și fișiere locale într-o singură filă unificată." link="/docs/guide/evervideo/evervideo-guide-files" >}}
+  {{< ls-feature-card icon="folder" title="Fișiere" subtitle="Conectați conturi cloud, partajări NAS, servere media (Plex, Jellyfin, Emby, Subsonic, Navidrome), fluxuri RTSP și fișiere locale într-o singură filă unificată." link="/docs/guide/evervideo/evervideo-guide-files" >}}
 
-  {{< ls-feature-card icon="library" title="Bibliotecă media" subtitle="Organizează și explorează videoclipurile și muzica după Albume, Genuri, Recente și Favorite — plus biblioteca Fotografii iOS și biblioteca Apple Music." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
+  {{< ls-feature-card icon="library" title="Bibliotecă media" subtitle="Organizați și explorați videoclipurile și muzica după Albume, Genuri, Recente și Favorite — plus biblioteca Fotografii iOS și biblioteca Apple Music." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Liste de redare" subtitle="Creează și aranjează liste de redare pentru videoclipuri, muzică, seriale sau cursuri și importă fișiere M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Liste de redare" subtitle="Creați și aranjați liste de redare pentru videoclipuri, muzică, seriale sau cursuri și importați fișiere M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Player media" subtitle="Controlează redarea, coada, Imagine în imagine, piesele audio și video, subtitrările primare și secundare și egalizatoarele audio și video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Player media" subtitle="Controlați redarea, coada, Imagine în imagine, piesele audio și video, subtitrările încorporate și externe și egalizatoarele audio și video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
-  {{< ls-feature-card icon="adjustments" title="Setări" subtitle="Personalizează aspectul, decodorul, egalizatoarele, subtitrările, widget-urile, limba, codul de acces, copia de siguranță și setările de performanță Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
+  {{< ls-feature-card icon="adjustments" title="Setări" subtitle="Personalizați aspectul, decodorul, egalizatoarele, subtitrările, widget-urile, limba, codul de acces, copia de siguranță și setările de performanță Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 
 {{< /cards >}}
 

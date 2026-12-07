@@ -77,7 +77,7 @@ Det här är delen som de flesta användare aldrig läser — och delen som avg�
 När du sparar albumomslaget i en ljudfil kan Evertag skala bilden innan den bäddas in. Tillgängliga alternativ:
 
 - **Liten** — minst påverkan på filstorlek, lägre bildkvalitet.
-- **Mellan** — balanserat val för de flesta användare.
+- **Medel** — balanserat val för de flesta användare.
 - **Stor** — hög kvalitet, lämplig för spelare med stora skärmar och CarPlay.
 - **Extra stor** — mycket hög kvalitet, märkbar ökning av filstorlek.
 - **Original (Inaktiverad)** — bäddar in omslaget i originalupplösning. **Ingen skalning.**
@@ -86,9 +86,9 @@ När du sparar albumomslaget i en ljudfil kan Evertag skala bilden innan den bä
 
 - **Högre kvalitet = större fil.** Ett 3 000 × 3 000 pixel omslag kan lägga till flera MB till varje låt. Multiplicera med ett helt album så ackumuleras diskbelastningen snabbt.
 - **Vissa spelare hanterar inte mycket stora inbäddade bilder bra.** Äldre enheter, vissa bil-headunits och en del äldre desktop-spelare kan fastna på omslag över ~1 500 px eller vägra visa dem.
-- **För de flesta moln- och strömningsarbetsflöden** är **Mellan** eller **Stor** den optimala punkten. Använd **Original** endast när du specifikt behöver arkivkvalitet eller förbereder filer för en spelare du litar på.
+- **För de flesta moln- och strömningsarbetsflöden** är **Medel** eller **Stor** den optimala punkten. Använd **Original** endast när du specifikt behöver arkivkvalitet eller förbereder filer för en spelare du litar på.
 
-> Storleksalternativet **Original** ingår i Evertags premium-personaliseringsuppgradering. Standardstorlekar (Liten/Mellan/Stor/Extra stor) är gratis.
+> Storleksalternativet **Original** ingår i Evertags premium-personaliseringsuppgradering. Standardstorlekar (Liten/Medel/Stor/Extra stor) är gratis.
 
 ### Taggsparalternativ: ID3v2.4 vs ID3v2.3
 
@@ -119,9 +119,9 @@ Detta är den enskilt viktigaste inställningen för kompatibilitet. ID3v2 är m
 
 > **Tumregel:** om dina taggar visas korrekt överallt med v2.4, lämna den på. Om även en viktig spelare visar fel tecken, blanka eller misslyckas att läsa taggar, slå AV v2.4 och spara om.
 
-#### Dubblera taggar
+#### Duplicera taggar
 
-När du aktiverar **Dubblera taggar** skriver Evertag gemensamma metadatafält (titel, artist, album osv.) i **både ID3v1- och ID3v2-sektionerna** av filen. Detta förbättrar kompatibilitet med mycket gamla spelare som endast läser ID3v1 (den ursprungliga 128-byte taggen i slutet av filen).
+När du aktiverar **Duplicera taggar** skriver Evertag gemensamma metadatafält (titel, artist, album osv.) i **både ID3v1- och ID3v2-sektionerna** av filen. Detta förbättrar kompatibilitet med mycket gamla spelare som endast läser ID3v1 (den ursprungliga 128-byte taggen i slutet av filen).
 
 - **De flesta användare behöver inte detta.** Moderna spelare läser ID3v2 först.
 - **Aktivera det endast om** du arbetar med vintage-hårdvara eller specifik mjukvara som ignorerar ID3v2.
@@ -146,7 +146,7 @@ För att redigera en fjärrfil laddar Evertag först ner den till din enhet. Eft
 Evertags taggredigerar-huvudskärm kan visa eller dölja knappar för enskilda åtgärder. Aktivera bara de du faktiskt använder för att hålla gränssnittet fokuserat:
 
 - **Sök ljudtaggar automatiskt** — hittar saknad metadata online baserat på filens ljudfingeravtryck.
-- **Sök ljudtaggar manuellt** — sök efter titel/artist när automatisk sökning misslyckas.
+- **Manuell sökning av ljudtaggar** — sök efter titel/artist när automatisk sökning misslyckas.
 - **Sök albumomslag** — hittar och bäddar in högkvalitativa omslag.
 - **Spara albumomslag** — exporterar det inbäddade omslaget till ditt fotobibliotek eller filer.
 - **Normalisera kodning** — fixar förvanskad icke-latinsk text orsakad av gamla kodningar (mycket användbart för kyrilliska, kinesiska och japanska spår rippade med äldre programvara).
@@ -170,15 +170,15 @@ Det korta svaret: **strömningstjänster respekterar inte alltid dina lokala tag
 
 - **ID3v2.4: ON** — Apple Music hanterar UTF-8 korrekt.
 - **Albumomslag: Stor** — Apples appar renderar stora omslag bra; Original är överdrivet.
-- **Dubblera taggar: OFF** — inte nödvändigt.
-- Se till att **Album Artist** är korrekt ifylld — Apple Music använder den för gruppering.
+- **Duplicera taggar: OFF** — inte nödvändigt.
+- Se till att **Albumartist** är korrekt ifylld — Apple Music använder den för gruppering.
 
 ### Förbereda filer för Spotify Local Files
 
 Spotify Local Files visar bara väl-taggade filer. Taggarna Spotify läser är begränsade.
 
 - **ID3v2.4: ON** i de flesta fall. Om ett spår inte visas korrekt i Spotify efter redigering, **prova att spara med ID3v2.4: OFF** (alltså som ID3v2.3) — Spotifys parser har historiskt varit konservativ gentemot v2.4.
-- **Albumomslag: Mellan eller Stor** — Spotify skalar ner det ändå.
+- **Albumomslag: Medel eller Stor** — Spotify skalar ner det ändå.
 - Fyll minst i **Titel**, **Artist**, **Album** och **Spårnummer**.
 
 ### Förbereda filer för distributörsuppladdning (DistroKid, TuneCore, CD Baby osv.)
@@ -195,13 +195,13 @@ Dessa självhostade mediaservrar är mycket toleranta. De läser både v2.3 och 
 
 - **ID3v2.4: ON** är okej.
 - **Albumomslag: Stor** eller **Extra stor** — dessa servrar levererar omslag till mobilklienter och CarPlay-skärmar, så kvaliteten är viktig.
-- **Album Artist** rekommenderas starkt — det är det Plex/Jellyfin använder för att gruppera album per artist korrekt.
+- **Albumartist** rekommenderas starkt — det är det Plex/Jellyfin använder för att gruppera album per artist korrekt.
 
 ### Förbereda filer för bilstereo och äldre hårdvara
 
 - **ID3v2.4: OFF** (använd ID3v2.3) — äldre headunits stödjer ofta inte v2.4.
-- **Albumomslag: Mellan** — många bildisplayer fastnar på stora inbäddade omslag.
-- **Dubblera taggar: ON** — äldre bilstereo läser ibland bara ID3v1-fallback.
+- **Albumomslag: Medel** — många bildisplayer fastnar på stora inbäddade omslag.
+- **Duplicera taggar: ON** — äldre bilstereo läser ibland bara ID3v1-fallback.
 
 ## Andra förbättringar
 
@@ -242,19 +242,19 @@ Spotify visar mestadels metadata från sin egen katalog — dina lokala taggar a
 {{% /ls-details %}}
 
 {{% ls-details title="Vilken albumomslagsstorlek ska jag välja i Evertag?" closed="true" %}}
-För de flesta användare: **Stor**. Det ser bra ut på telefoner, iPads, Macs och moderna bildisplayer utan att blåsa upp filerna för mycket. Använd **Mellan** om du har ett stort bibliotek och vill spara diskutrymme. Använd **Original** (ingen skalning) endast för arkivmastrar eller när du verkligen behöver maximal kvalitet — men var medveten om att vissa äldre spelare kämpar med mycket stora inbäddade omslag. **Original** är en del av Evertags premium-personaliseringsuppgradering.
+För de flesta användare: **Stor**. Det ser bra ut på telefoner, iPads, Macs och moderna bildisplayer utan att blåsa upp filerna för mycket. Använd **Medel** om du har ett stort bibliotek och vill spara diskutrymme. Använd **Original** (ingen skalning) endast för arkivmastrar eller när du verkligen behöver maximal kvalitet — men var medveten om att vissa äldre spelare kämpar med mycket stora inbäddade omslag. **Original** är en del av Evertags premium-personaliseringsuppgradering.
 {{% /ls-details %}}
 
 {{% ls-details title="Kommer större albumomslag göra mina filer större?" closed="true" %}}
-Ja. Att bädda in ett 3 000 × 3 000 px omslag kan lägga till flera megabyte till en enskild ljudfil. På ett bibliotek med 1 000 spår blir det gigabyte. Om lagringsutrymmet är knappt, använd Mellan eller Stor; om du strömmar från en NAS där storleken inte spelar roll är Extra stor eller Original okej.
+Ja. Att bädda in ett 3 000 × 3 000 px omslag kan lägga till flera megabyte till en enskild ljudfil. På ett bibliotek med 1 000 spår blir det gigabyte. Om lagringsutrymmet är knappt, använd Medel eller Stor; om du strömmar från en NAS där storleken inte spelar roll är Extra stor eller Original okej.
 {{% /ls-details %}}
 
-{{% ls-details title="Vad är Dubblera taggar och bör jag aktivera det?" closed="true" %}}
-Dubblera taggar skriver kärnmetadata till både ID3v1- (legacy 128-byte) och ID3v2-sektionerna (modern) av filen. Aktivera det bara om du siktar på mycket gamla spelare eller hårdvara som läser ID3v1. För allt modernt (smartphones, datorer, nyare bilstereo) lämna det av.
+{{% ls-details title="Vad är Duplicera taggar och bör jag aktivera det?" closed="true" %}}
+Duplicera taggar skriver kärnmetadata till både ID3v1- (legacy 128-byte) och ID3v2-sektionerna (modern) av filen. Aktivera det bara om du siktar på mycket gamla spelare eller hårdvara som läser ID3v1. För allt modernt (smartphones, datorer, nyare bilstereo) lämna det av.
 {{% /ls-details %}}
 
 {{% ls-details title="Redigerar Evertag taggar direkt på molnfiler?" closed="true" %}}
-Ja. Anslut till ditt moln (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, öppna en fil och redigera taggar som om den vore lokal. Evertag laddar ner filen, applicerar dina ändringar och laddar upp den uppdaterade versionen tillbaka. Du kan välja mellan lägena «Fråga alltid», «Auto-uppladdning» eller «Ladda inte upp» i inställningarna.
+Ja. Anslut till ditt moln (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 osv.) eller via FTP/SFTP/NFS, öppna en fil och redigera taggar som om den vore lokal. Evertag laddar ner filen, applicerar dina ändringar och laddar upp den uppdaterade versionen tillbaka. Du kan välja mellan lägena «Visa bekräftelsemeddelande», «Uppdatera filens metadata automatiskt» eller «Uppdatera inte filens metadata» i inställningarna.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag redigera FLAC-taggar på iPhone med Evertag?" closed="true" %}}

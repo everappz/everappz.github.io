@@ -28,18 +28,18 @@ Podržani su najpopularniji audio formati: mpeg, aifc, 3gp, avi, aif, latm, 3gpp
 
 ## Kontrole reprodukcije
 
-Na dnu zaslona reproduktora pronaći ćete kontrole reprodukcije. Tu su gumbi poput "Reproduciraj", "Pauziraj", "Sljedeća pjesma" i "Prethodna pjesma". Postoje i neke kontrole skrivene prema zadanim postavkama poput "Sljedećih 30 sek" i "Prethodnih 30 sek", koje se mogu omogućiti u postavkama aplikacije. Za brzo premotavanje naprijed ili natrag, koristite gest dodirivanja i držanja s gumbima Sljedeća/Prethodna pjesma. Kada želite skočiti na određeni dio pjesme, koristite klizač reprodukcije.
+Na dnu zaslona reproduktora pronaći ćete kontrole reprodukcije. Tu su gumbi poput "Reproduciraj", "Pauzirati", "Sljedeća pjesma" i "Prethodna pjesma". Postoje i neke kontrole skrivene prema zadanim postavkama poput "Preskočiti vrijeme unaprijed" i "Preskočiti vrijeme unatrag", koje se mogu omogućiti u postavkama aplikacije. Za brzo premotavanje naprijed ili natrag, koristite gest dodirivanja i držanja s gumbima Sljedeća/Prethodna pjesma. Kada želite skočiti na određeni dio pjesme, koristite klizač reprodukcije.
 
 ## Ponavljanje i miješanje
 
 Kada želite promijeniti način ponavljanja, jednostavan dodir na gumb ponavljanja obavit će posao. Imate nekoliko opcija:
 
-- "Repeat All" – za ponavljanje svih pjesama u redu reproduktora.
-- "Repeat One" – za ponavljanje samo trenutne pjesme.
-- "Repeat Stop" – za pauziranje reprodukcije kada trenutna pjesma završi.
-- "Repeat None" – za puštanje reda kroz reprodukciju bez ponavljanja.
+- "Ponoviti: Sve" – za ponavljanje svih pjesama u redu reproduktora.
+- "Ponoviti: Jedan" – za ponavljanje samo trenutne pjesme.
+- "Ponoviti: Zaustaviti" – za pauziranje reprodukcije kada trenutna pjesma završi.
+- "Ponoviti: Deaktivirano" – za puštanje reda kroz reprodukciju bez ponavljanja.
 
-Ako ste raspoloženi za nasumičnost, opcija "Shuffle" je vaš izbor. Miješa redosljed pjesama u redu, dajući vam svježe iskustvo slušanja svaki put. Lako možete prebacivati između "Shuffle off" i "Shuffle on".
+Ako ste raspoloženi za nasumičnost, opcija "Shuffle" je vaš izbor. Miješa redosljed pjesama u redu, dajući vam svježe iskustvo slušanja svaki put. Lako možete prebacivati između "Nasumično: Deaktivirano" i "Nasumično: Aktivirano".
 
 ## Kontrola glasnoće
 
@@ -66,7 +66,7 @@ S druge strane, ako preferirate AirPlay, potražite gumb AirPlay na dnu zaslona 
   {{< ls-card title="" subtitle="10-pojasni audio ekvilajzer" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic dolazi opremljen 10-pojasnim ekvilajzerom, s iPod-style postavkama, pojačalom i ručnim postavkama ekvilajzera. Za aktiviranje ekvilajzera, jednostavno dodirnite gumb "Ekvilajzer" na donjoj alatnoj traci i uključite kontrolu prekidača u gornjem desnom kutu. Možete odabrati iz niza unaprijed definiranih postavki ekvilajzera kao što su "Acoustic", "Bass Booster", "Classical" i više. Ako ste entuzijast zvuka, cijeniti ćete mogućnost finog podešavanja svakog frekvencijskog pojasa koristeći klizače. Slobodno kreirajte i spremite vlastite postavke audio ekvilajzera. Ako pjesma nije dovoljno glasna, možete i prilagoditi pojačanje prethodnog pojačala. Imamo detaljnije upute o korištenju ekvilajzera [ovdje](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic dolazi opremljen 10-pojasnim ekvilajzerom, s iPod-style postavkama, pojačalom i ručnim postavkama ekvilajzera. Za aktiviranje ekvilajzera, jednostavno dodirnite gumb "Ekvilizator zvuka" na donjoj alatnoj traci i uključite kontrolu prekidača u gornjem desnom kutu. Možete odabrati iz niza unaprijed definiranih postavki ekvilajzera kao što su "Acoustic", "Bass Booster", "Classical" i više. Ako ste entuzijast zvuka, cijeniti ćete mogućnost finog podešavanja svakog frekvencijskog pojasa koristeći klizače. Slobodno kreirajte i spremite vlastite postavke audio ekvilajzera. Ako pjesma nije dovoljno glasna, možete i prilagoditi pojačanje prethodnog pojačala. Imamo detaljnije upute o korištenju ekvilajzera [ovdje](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Alatna traka načina reproduktora
 
@@ -76,8 +76,8 @@ Evermusic dolazi opremljen 10-pojasnim ekvilajzerom, s iPod-style postavkama, po
 
 Za odabrane stilove zaslona reproduktora pronaći ćete alatnu traku načina reproduktora na vrhu zaslona reproduktora, odmah ispod navigacijske trake. Ova zgodna alatna traka sadrži tri gumba.
 
-- "Pretraži" – Idealno za brzo pronalaženje određene pjesme u redu reproduktora.
-- "Kontrola brzine reprodukcije" – Podesite brzinu reprodukcije od 0.02x do 3.00x. Savršeno za one koji uživaju u audioknjigama i predavanjima. Za povrat na zadane postavke brzine, jednostavno dodirnite "Normalna" brzina.
+- "Pretražiti" – Idealno za brzo pronalaženje određene pjesme u redu reproduktora.
+- "Kontrola brzine reprodukcije" – Podesite brzinu reprodukcije od 0.02x do 3.00x. Savršeno za one koji uživaju u audioknjigama i predavanjima. Za povrat na zadane postavke brzine, jednostavno dodirnite "Normalna brzina".
 
 ## Audio zabilješke
 
@@ -106,8 +106,8 @@ Za prikaz komentara pjesme i ugrađenih tekstova, kao i LRC datoteka, slijedite 
 1. Otvorite Postavke.
 2. Idite na Audio reproduktor.
 3. Odaberite Personalizacija.
-4. Dodirnite Gumbi na glavnom zaslonu.
-5. Omogućite Komentare.
+4. Dodirnite Radnje na glavnom zaslonu.
+5. Omogućite Tekst pjesme.
 
 Imamo potpune upute o prikazu tekstova [ovdje](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -119,44 +119,44 @@ Imamo potpune upute o prikazu tekstova [ovdje](/docs/howto/how-to-view-embedded-
 
 Svaka pjesma u redu audio reproduktora ima izbornik s više radnji, kojemu možete pristupiti dodirivanjem gumba s tri točke pored naslova pjesme. Dostupne radnje su:
 
-- **Reproduciraj sljedeće**: Dodaje pjesmu na vrh reda reproduktora.
-- **Dodaj na popis pjesama**: Dodaje pjesmu na popis pjesama, s opcijom kreiranja novog popisa.
-- **Dodaj u omiljene**: Označava pjesmu kao omiljenu za brz pristup.
+- **Reproducirati sljedeće**: Dodaje pjesmu na vrh reda reproduktora.
+- **Dodati na popis za reprodukciju**: Dodaje pjesmu na popis pjesama, s opcijom kreiranja novog popisa.
+- **Dodati u favorite**: Označava pjesmu kao omiljenu za brz pristup.
 - **Preuzeti**: Sprema pjesmu u lokalne datoteke, pojavljujući se na kartici 'Lokalne datoteke' i u odjeljku 'Offline glazba'.
 - **Urediti audio oznake**: Otvara ugrađeni uređivač audio oznaka za popravak nedostajućih metapodataka, modificirajući pjesmu na pohrani.
-- **Prikaži u mapi**: Otkriva mapu gdje je pohranjena audio datoteka.
+- **Prikazati u mapi**: Otkriva mapu gdje je pohranjena audio datoteka.
 - **Prikaži u Finderu**: Za datoteke uvezene s Maca, ova radnja otkriva mapu gdje se audio datoteka nalazi na Macu.
-- **Otvori u**: Izvozi audio datoteku u drugu aplikaciju.
-- **Izbriši iz reda**: Uklanja odabranu pjesmu iz reda audio reproduktora.
-- **Izbriši s oblak usluge**: Briše pjesmu iz glazbene biblioteke i pohrane u oblaku (napominjemo da je ova radnja nepovratna).
-- **Izbriši iz lokalnih datoteka**: Briše pjesmu iz glazbene biblioteke i lokalne pohrane (napominjemo da je ova radnja nepovratna).
-- **Izbriši iz glazbene biblioteke**: Briše pjesmu iz glazbene biblioteke, zadržavajući datoteku u pohrani.
+- **Otvoriti u**: Izvozi audio datoteku u drugu aplikaciju.
+- **Izbrisati iz reda za reprodukciju**: Uklanja odabranu pjesmu iz reda audio reproduktora.
+- **Izbrisati iz pohrane u oblaku**: Briše pjesmu iz glazbene biblioteke i pohrane u oblaku (napominjemo da je ova radnja nepovratna).
+- **Izbrisati iz lokalnih datoteka**: Briše pjesmu iz glazbene biblioteke i lokalne pohrane (napominjemo da je ova radnja nepovratna).
+- **Izbrisati iz biblioteke**: Briše pjesmu iz glazbene biblioteke, zadržavajući datoteku u pohrani.
 
 ## Dodatne radnje reproduktora
 
 Dodirnite gumb više radnji "..." na lijevoj strani naslova trenutno reproducirajuće pjesme za prikaz dodatnih radnji.
 
-- **Nastavi reprodukciju**: Nastavite od mjesta gdje ste stali, uključujući red i medijsku poziciju. Ovo je posebno korisno za audioknjige i može se aktivirati u postavkama aplikacije.
-- **Pretraži**: Brzo pronađite određenu pjesmu u redu audio reproduktora.
-- **Zabilješke**: Pregledajte popis kreiranih audio zabilješki.
-- **Komentari**: Pregledajte komentare pjesme i ugrađene tekstove, kao i LRC datoteke.
+- **Nastaviti reprodukciju**: Nastavite od mjesta gdje ste stali, uključujući red i medijsku poziciju. Ovo je posebno korisno za audioknjige i može se aktivirati u postavkama aplikacije.
+- **Pretražiti**: Brzo pronađite određenu pjesmu u redu audio reproduktora.
+- **Oznake**: Pregledajte popis kreiranih audio zabilješki.
+- **Tekst pjesme**: Pregledajte komentare pjesme i ugrađene tekstove, kao i LRC datoteke.
 - **Brzina**: Podesite brzinu reprodukcije prema ukusu.
-- **Nedavne**: Pristupite popisu nedavno reproduciranih pjesama.
-- **Omiljeni**: Pregledajte kolekciju označenih pjesama.
-- **Audio ekvilajzer**: Aktivirajte audio ekvilajzer.
-- **Tajmer za spavanje**: Postavite tajmer za zaustavljanje reprodukcije nakon određenog intervala. Odlično za trenutke kada se želite uspavati uz glazbu.
+- **Nedavno**: Pristupite popisu nedavno reproduciranih pjesama.
+- **Favoriti**: Pregledajte kolekciju označenih pjesama.
+- **Ekvilizator zvuka**: Aktivirajte audio ekvilajzer.
+- **Timer za spavanje**: Postavite tajmer za zaustavljanje reprodukcije nakon određenog intervala. Odlično za trenutke kada se želite uspavati uz glazbu.
 - **Spremi red u popis pjesama**: Omogućuje vam spremanje trenutnog reda audio reproduktora na popis pjesama.
 - **Izbriši red**: Ispraznite red reproduktora i zaustavite reprodukciju.
 - **Postavke**: Pristupite postavkama audio reproduktora.
 - **Pomoć**: Pronađite pomoć i smjernice.
 
-## Nedavne i omiljene
+## Nedavno i Favoriti
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Nedavno reproducirane pjesme iz reproduktora" image="/docs/guide/evermusic/evermusic-guide-player/img/player-recents.webp" >}}
 {{< /cards >}}
 
-Na zaslonu reproduktora možete pristupiti odjeljcima 'Nedavne' i 'Omiljeni' dodirivanjem gumba Više radnji '…' i odabirom odgovarajuće stavke izbornika. U oba odjeljka možete pretraživati pjesme, reproducirati sve pjesme, miješati sve pjesme, izvoziti popis i brisati popis. Imamo detaljne upute o izvozu popisa pjesama [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Na zaslonu reproduktora možete pristupiti odjeljcima 'Nedavno' i 'Favoriti' dodirivanjem gumba Više radnji '…' i odabirom odgovarajuće stavke izbornika. U oba odjeljka možete pretraživati pjesme, reproducirati sve pjesme, miješati sve pjesme, izvoziti popis i brisati popis. Imamo detaljne upute o izvozu popisa pjesama [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Prozor mini reproduktora (ekskluzivno za Mac)
 
@@ -189,30 +189,30 @@ Smješta opće postavke audio reproduktora za red reprodukcije, audio izlaz i sp
 **Dostupne opcije:**
 
 - **Način ponavljanja**: Promijenite način ponavljanja za određivanje ponašanja audio reproduktora kada pjesma završi reprodukciju. Imate nekoliko opcija:
-  - "Repeat All" – za ponavljanje svih pjesama u redu reproduktora.
-  - "Repeat One" – za ponavljanje samo trenutne pjesme.
-  - "Repeat Stop" – za pauziranje reprodukcije kada trenutna pjesma završi.
-  - "Repeat None" – za puštanje reda reprodukcije bez ponavljanja.
+  - "Ponoviti: Sve" – za ponavljanje svih pjesama u redu reproduktora.
+  - "Ponoviti: Jedan" – za ponavljanje samo trenutne pjesme.
+  - "Ponoviti: Zaustaviti" – za pauziranje reprodukcije kada trenutna pjesma završi.
+  - "Ponoviti: Deaktivirano" – za puštanje reda reprodukcije bez ponavljanja.
 
-- **Način miješanja**: Nasumično mijenjajte redosljed pjesama. Ova radnja mijenja redosljed pjesama u redu i pjesme se reproduciraju jedna po jedna s novim redoslijedom. Dostupne vrijednosti: "Shuffle off", "Shuffle on".
+- **Način miješanja**: Nasumično mijenjajte redosljed pjesama. Ova radnja mijenja redosljed pjesama u redu i pjesme se reproduciraju jedna po jedna s novim redoslijedom. Dostupne vrijednosti: "Nasumično: Deaktivirano", "Nasumično: Aktivirano".
 
-- **Audio procesor**: Moguće vrijednosti: AVFoundation i CoreAudio. Prema zadanim postavkama, koristi se AVFoundation audio procesor. Međutim, zbog poznatog problema s AVFoundation audio procesorom u iOS verzijama 17.0 do 17.6, značajka crossfade reprodukcije i audio ekvilajzer ne mogu se koristiti istovremeno. Za uživanje u crossfade reprodukciji i audio ekvilajzeru na iOS 17.0-17.6, prebacite se na CoreAudio audio procesor.
+- **Mehanizam reprodukcije**: Moguće vrijednosti: Standardno (AVFoundation) i Zvučni efekti (CoreAudio). Prema zadanim postavkama, koristi se mehanizam reprodukcije Standardno. Reprodukcija s pretapanjem, prostorni zvuk i algoritam za visinu tona rade samo s mehanizmom Standardno; reprodukcija bez stanki, audio efekti, ispravak tona te uzorkovna frekvencija i broj kanala audio izlaza rade samo s mehanizmom Zvučni efekti. Kada uključite reprodukciju s pretapanjem ili reprodukciju bez stanki, aplikacija se prebacuje na mehanizam koji je podržava. Ekvilizator zvuka radi s oba mehanizma, ali na iPhoneu i iPadu s iOS 17.0-17.6 ne može se koristiti zajedno s pretapanjem zbog poznatog problema iOS-a.
 
-- **Brzina uzorkovanja audio izlaza**: Ovo vam omogućuje postavljanje brzine uzorkovanja audio izlaza od 8KHz do 384KHz. Ova je značajka dostupna ako je odabran CoreAudio audio procesor.
+- **Uzorkovna frekvencija audio izlaza**: Ovo vam omogućuje postavljanje brzine uzorkovanja audio izlaza od 8KHz do 384KHz. Ova je značajka dostupna ako je odabran mehanizam reprodukcije Zvučni efekti.
 
-- **Broj kanala audio izlaza**: Ovo vam omogućuje postavljanje broja kanala audio izlaza. Moguće vrijednosti su MONO i STEREO. Ova je značajka dostupna ako je odabran CoreAudio audio procesor.
+- **Broj kanala audio izlaza**: Ovo vam omogućuje postavljanje broja kanala audio izlaza. Moguće vrijednosti su MONO i STEREO. Ova je značajka dostupna ako je odabran mehanizam reprodukcije Zvučni efekti.
 
-- **Algoritam visine tona**: Ovo vam omogućuje postavljanje algoritma visine tona koji će se primjenjivati za korekciju visine tona. Dostupne vrijednosti su 'Time Domain', 'Spectral' i 'Varispeed'. Korisno ako trebate povećati brzinu reprodukcije.
+- **Algoritam za visinu tona**: Ovo vam omogućuje postavljanje algoritma visine tona koji će se primjenjivati za korekciju visine tona. Dostupne vrijednosti su 'Time Domain', 'Spectral' i 'Varispeed'. Korisno ako trebate povećati brzinu reprodukcije.
 
-- **Prostorni zvuk**: Prostorni zvuk koristi psihoakustičke metode za stvaranje iskusnog audio iskustva. Moguće vrijednosti su: Deactivated, Mono and Stereo, Multichannel, Mono Stereo Multichannel.
+- **Prostorni zvuk**: Prostorni zvuk koristi psihoakustičke metode za stvaranje iskusnog audio iskustva. Moguće vrijednosti su: Deactivated, Mono and Stereo, Multichannel, Mono, stereo i višekanalni.
 
 - **Način audio izlaza**: (dostupno samo na iOS-u) omogućuje postavljanje miješanog načina audio izlaza kako bi se audio iz ove aplikacije miješao s drugim aplikacijama. [Upute su dostupne ovdje].
 
-- **Spremi poziciju reprodukcije**: Osigurava da aplikacija sprema i vraća poziciju reprodukcije za pjesme u glazbenoj biblioteci.
+- **Spremiti poziciju reprodukcije**: Osigurava da aplikacija sprema i vraća poziciju reprodukcije za pjesme u glazbenoj biblioteci.
 
-- **Spremi stanje audio reproduktora**: Sprema stanje audio reproduktora prije zatvaranja aplikacije.
+- **Spremiti red za reprodukciju**: Sprema red za reprodukciju prije zatvaranja aplikacije.
 
-Nakon što ste omogućili obje ove značajke, otvorite bilo koju mapu, album, izvođača ili žanr unutar Evermusicа. Vidjet ćete gumb 'Nastavi reprodukciju' na vrhu zaslona. Dodirnite za nastavak.
+Nakon što ste omogućili obje ove značajke, otvorite bilo koju mapu, album, izvođača ili žanr unutar Evermusicа. Vidjet ćete gumb 'Nastaviti reprodukciju' na vrhu zaslona. Dodirnite za nastavak.
 
 ### Personalizacija
 
@@ -221,16 +221,16 @@ Omogućuje prilagodbu izgleda zaslona audio reproduktora i konfiguriranje kontro
 - **Stil zaslona audio reproduktora**: Odaberite pozicioniranje komponenti na glavnom zaslonu audio reproduktora.
 - **Stil pomicanja omota albuma**: Odaberite preferirani stil pomicanja omota albuma.
 - **Dodatni elementi**: Omogućite 'Informacije o audio formatu' i 'Klizač audio glasnoće' za prikaz na zaslonu audio reproduktora.
-- **Radnje glavnog zaslona**: Odaberite vidljive gumbe poput Repeat, Shuffle, Sleep Timer, Chromecast, AirPlay, Bookmarks, Speed, Lyrics itd.
-- **Kontrole reprodukcije na zaključanom zaslonu**: Omogućite Skip Time, Add Bookmark, Add to Favorites i druge kontrole na zaključanom zaslonu.
+- **Radnje na glavnom zaslonu**: Odaberite vidljive gumbe poput Ponoviti, Nasumično, Timer za spavanje, Chromecast, AirPlay, Oznake, Brzina, Tekst pjesme itd.
+- **Kontrole reprodukcije na zaključanom zaslonu**: Omogućite Preskočiti vrijeme, Dodati oznaku, Dodati u favorite i druge kontrole na zaključanom zaslonu.
 - **Gumbi za preskakivanje vremena**: Odaberite vremenski interval za gumbe za preskakivanje.
 
 ### Učitavanje datoteka
 
 - **Vrsta mreže**: Odaberite između Wi-Fija ili Wi-Fija i mobilnih podataka.
-- **Vrijeme prethodnog učitavanja**: Postavite interval međuspremnika.
+- **Vrijeme predučitavanja**: Postavite interval međuspremnika.
 - **Koristi direktni URL**: Omogućite direktno strujanje ako je podržano.
-- **Optimiziraj učitavanje pjesama**: Poboljšajte stabilnost za AVFoundation audio procesor.
+- **Optimizirati učitavanje datoteka**: Poboljšajte stabilnost za mehanizam reprodukcije Standardno.
 
 ### Audio ekvilajzer
 
@@ -242,11 +242,11 @@ Ovo vam omogućuje podešavanje brzine reprodukcije audio reproduktora. Ako treb
 
 ### Crossfade reprodukcija
 
-Crossfade omogućuje besprijekoran tijek pjesama u kontinuiranoj mješavini. Sljedeća pjesma počinje s reprodukcijom nekoliko sekundi prije nego trenutna završi. Napominjemo da crossfade nije dostupan za AirPlay i Google Chromecast. Na ovom zaslonu možete odabrati trajanje istovremene reprodukcije trenutne i sljedeće pjesme. Ako imate problema s crossfade reprodukcijom i audio ekvilajzerom istovremeno, razmotrite promjenu audio procesora kao što je gore opisano.
+Crossfade omogućuje besprijekoran tijek pjesama u kontinuiranoj mješavini. Sljedeća pjesma počinje s reprodukcijom nekoliko sekundi prije nego trenutna završi. Napominjemo da crossfade nije dostupan za AirPlay i Google Chromecast. Na ovom zaslonu možete odabrati trajanje istovremene reprodukcije trenutne i sljedeće pjesme. Crossfade radi samo s mehanizmom reprodukcije Standardno, a na iOS 17.0-17.6 ne može se koristiti zajedno s ekvilizatorom zvuka.
 
 ### Gapless reprodukcija
 
-Gapless reprodukcija osigurava da se pjesme reproduciraju bez prekida ili tišine između njih. Savršena je za žanrove poput klasične glazbe, live snimki i konceptualnih albuma. Ako imate problema s gapless reprodukcijom, razmotrite promjenu audio procesora kao što je gore opisano.
+Gapless reprodukcija osigurava da se pjesme reproduciraju bez prekida ili tišine između njih. Savršena je za žanrove poput klasične glazbe, live snimki i konceptualnih albuma. Gapless reprodukcija radi samo s mehanizmom reprodukcije Zvučni efekti; njezino uključivanje prebacuje mehanizam na Zvučni efekti i isključuje crossfade.
 
 ### Predmemorija reprodukcije
 

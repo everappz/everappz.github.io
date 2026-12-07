@@ -44,7 +44,7 @@ Ikuti langkah-langkah ini untuk menyambungkan WD My Cloud Home anda ke Evermusic
    Leret melalui halaman pengenalan/tutorial sehingga anda sampai ke skrin persediaan terakhir.
 
 4. **Sambung ke Storan Awan**  
-   Buka **Sambungan**, ketik **Sambung ke Storan Awan**, ketik **WD My Cloud Home** dari senarai perkhidmatan storan awan yang tersedia.
+   Buka **Sambungan**, ketik **Sambungkan storan awan**, ketik **WD My Cloud Home** dari senarai perkhidmatan storan awan yang tersedia.
 
 5. **Masukkan Kelayakan Anda**  
    Log masuk menggunakan kelayakan yang anda buat semasa mendaftarkan peranti WD My Cloud Home anda di [home.mycloud.com](https://home.mycloud.com/).
@@ -55,7 +55,7 @@ Setelah selesai, WD My Cloud Home anda akan disambungkan ke Evermusic dan sedia 
 
 Evermusic menggunakan sambungan selamat dan API rasmi yang dibangunkan oleh jurutera Western Digital, memastikan keselamatan data dan komunikasi anda. Anda boleh mendengar muzik anda dalam talian terus dari peranti NAS anda di rumah atau memuat turun trek untuk main balik luar talian apabila anda tanpa sambungan internet.
 
-{{< figure src="/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home/21260c_0b0b905622354a3a8f9eeb5280af0325~mv2.jpg" alt="Evermusic + My Cloud Home: Muat Turun" width="400" >}}
+{{< figure src="/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home/21260c_0b0b905622354a3a8f9eeb5280af0325~mv2.jpg" alt="Evermusic + My Cloud Home: Muat turun" width="400" >}}
 
 Anda akan mempunyai kawalan penuh ke atas fail anda, keupayaan untuk mengedit tag, menukar kelajuan main balik, dan mengakses banyak ciri lain.
 
@@ -63,7 +63,7 @@ Anda akan mempunyai kawalan penuh ke atas fail anda, keupayaan untuk mengedit ta
 
 ## Cara Memainkan Muzik di iPhone dari WD MyCloud EX2 Ultra, WD MyCloud Mirror, atau Mana-mana Storan WD MyCloud Lain
 
-Apabila anda menambah sambungan dalam aplikasi melalui **Sambungan > Sambung Perkhidmatan Awan > My Cloud Home**, ia direka untuk menyokong peranti WD MyCloud Home secara rasmi.
+Apabila anda menambah sambungan dalam aplikasi melalui **Sambungan > Sambungkan storan awan > My Cloud Home**, ia direka untuk menyokong peranti WD MyCloud Home secara rasmi.
 
 Walau bagaimanapun, jika anda telah berjaya menyambungkan WD MyCloud EX2 Ultra, WD MyCloud Mirror, atau mana-mana Storan WD MyCloud lain, berikut adalah penyelesaian untuk membantu anda menggunakannya.
 
@@ -73,7 +73,7 @@ Sila gunakan pengurus fail Evermusic untuk memuat naik lagu anda ke folder ini. 
 
 **Langkah-langkah:** 
 
-1. **Sambung ke Storan WD MyCloud:** Pergi ke *Sambungan > Sambung Perkhidmatan Awan > My Cloud Home*.
+1. **Sambung ke Storan WD MyCloud:** Pergi ke *Sambungan > Sambungkan storan awan > My Cloud Home*.
 2. **Buat Folder:** Pada perkhidmatan awan yang disambungkan (hanya kelihatan dalam aplikasi).
 3. **Muat Naik Fail Muzik:** Muat naik fail audio tempatan anda dari peranti ke folder ini.
 4. **Padam Fail Tempatan:** Setelah dimuat naik, padamkan fail asal dari peranti anda jika perlu.

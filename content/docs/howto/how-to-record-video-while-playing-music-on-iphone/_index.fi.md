@@ -10,7 +10,7 @@ readingTime: 1
 {{< ls-author-byline >}}
 
 
-**Lyhyesti:** Aseta Evermusicin ääniulostulo tilaan "Sekamoodi", aloita kappaleen toisto ja avaa sitten Kamera-sovellus ja tallenna. Musiikki jatkaa sointia taustalla. Toimii TikTokin, Instagramin ja minkä tahansa kamerasovelluksen kanssa.
+**Lyhyesti:** Aseta Evermusicin ääniulostulo tilaan "Sekatila", aloita kappaleen toisto ja avaa sitten Kamera-sovellus ja tallenna. Musiikki jatkaa sointia taustalla. Toimii TikTokin, Instagramin ja minkä tahansa kamerasovelluksen kanssa.
 
 Kerroimme juuri pienen tempun, jonka avulla voit soittaa musiikkia taustalla samalla kun tallennat videota iPhonellasi. Tästä voi olla hyötyä seuraavan kerran, kun päätät luoda uuden hienon videon TikTokiin.
 
@@ -27,7 +27,7 @@ Lisää musiikkia käyttämällä [WiFi Drivea](/docs/howto/how-to-transfer-musi
 
 ## Vaihda äänen ulostulotila
 
-Avaa sovelluksen "Asetukset" - "Äänisoitin" - "Yleinen" - "Äänen ulostulotila" ja vaihda se tilaan "Sekamoodi".
+Avaa sovelluksen "Asetukset" - "Äänisoitin" - "Yleinen" - "Äänilähtötila" ja vaihda se tilaan "Sekatila".
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="Äänen ulostulotila - Seka" width="400" >}}
 
@@ -53,14 +53,14 @@ Musiikki soi iPhonen kaiuttimen kautta, joten mikrofoni poimii sen muiden ympär
 Kyllä. Kun Evermusic on asetettu Sekamoodiin ja kappale soi, musiikki jatkuu, kun avaat TikTokin, Instagramin tai minkä tahansa muun kamera- tai tallennussovelluksen.
 {{% /ls-details %}}
 
-{{% ls-details title="Mikä on Sekamoodi Evermusicissa?" closed="true" %}}
-Sekamoodi on äänen ulostulotila-asetus, joka sallii Evermusicin jakaa ääni-istunnon muiden sovellusten kanssa. Tämä estää musiikin pysähtymisen, kun toinen sovellus käyttää mikrofonia tai kameraa.
+{{% ls-details title="Mikä on Sekatila Evermusicissa?" closed="true" %}}
+Sekatila on äänen ulostulotila-asetus, joka sallii Evermusicin jakaa ääni-istunnon muiden sovellusten kanssa. Tämä estää musiikin pysähtymisen, kun toinen sovellus käyttää mikrofonia tai kameraa.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää Flacboxia Evermusicin sijaan tähän?" closed="true" %}}
-Kyllä. Flacbox tukee myös sekamoodin ääniulostuloa. Vaiheet ovat samat: ota Sekamoodi käyttöön Asetuksissa, aloita toisto ja avaa kamerasovellus.
+Kyllä. Flacbox tukee myös sekamoodin ääniulostuloa. Vaiheet ovat samat: ota Sekatila käyttöön Asetuksissa, aloita toisto ja avaa kamerasovellus.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko pelata peliä samalla kun Evermusicin musiikki soi taustalla?" closed="true" %}}
-Kyllä. Kun Sekamoodi on käytössä, Evermusicin musiikki jatkaa sointia, kun avaat minkä tahansa pelin tai sovelluksen. Sekä pelin ääni että musiikkisi soivat samanaikaisesti.
+Kyllä. Kun Sekatila on käytössä, Evermusicin musiikki jatkaa sointia, kun avaat minkä tahansa pelin tai sovelluksen. Sekä pelin ääni että musiikkisi soivat samanaikaisesti.
 {{% /ls-details %}}

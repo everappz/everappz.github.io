@@ -42,14 +42,6 @@ Once you upgrade your app, you will see the Premium status screen with details o
   {{< ls-card title="" subtitle="You Are Using Premium Screen" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Try Premium for Free
-
-Additionally, there's a limited-time opportunity to "**Try Premium for Free**". You can access this feature through the "Try Premium for Free" menu. By simply watching an advertisement or spreading the word about the app to your friends, you can unlock the Premium version for free during this promotional period. This provides you with a chance to experience the premium features without any financial commitment.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Try Premium For Free Screen" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Displays ads that may interrupt your viewing experience.

@@ -23,7 +23,7 @@ Uiteindelijk besloten we onze kennis en passie toe te passen op onze eigen proje
 - **Prestaties en kwaliteit.** We hechten veel waarde aan snelheid, stabiliteit en nuttige functies.
 - **Doelgerichte functies.** We gebruiken alleen beproefde technologieën en werkwijzen. We vermijden trendy of onnodige functies die alleen voor marketing bestaan. In plaats daarvan implementeren we alleen wat echt nuttig is — gebaseerd op klantwensen en praktijkgevallen.
 - **Toegankelijkheid is belangrijk.** We investeren aanzienlijke tijd en moeite om onze apps volledig toegankelijk te maken, inclusief volledige ondersteuning voor VoiceOver en schermlezernavigatie.
-- **Privacy eerst.** We respecteren uw privacy door u toe te staan alle analysetools vanuit onze apps uit te schakelen. We hanteren ook hoge beveiligingsnormen om ervoor te zorgen dat gevoelige gegevens veilig op uw apparaat worden opgeslagen — nooit op onze servers.
+- **Privacy eerst.** We respecteren je privacy door je toe te staan alle analysetools vanuit onze apps uit te schakelen. We hanteren ook hoge beveiligingsnormen om ervoor te zorgen dat gevoelige gegevens veilig op je apparaat worden opgeslagen — nooit op onze servers.
 
 ## Onze impact
 

@@ -25,8 +25,8 @@ Questa guida mostra come trasformare il tuo iPhone o iPad in un media server DLN
 
 Apri Everdisk e vai alla scheda **Condivisione**. Tocca **Cosa condividere** e scegli i tuoi contenuti:
 
-- Attiva **Consenti l'accesso a tutta la libreria Foto** per condividere ogni album, oppure tocca **Aggiungi foto** per sceglierne alcune.
-- Attiva **Consenti l'accesso a tutta la libreria Musica** per condividere i tuoi brani, oppure tocca **Aggiungi brani** per una selezione.
+- Attiva **Consenti l'accesso a tutta la libreria foto** per condividere ogni album, oppure tocca **Aggiungi foto** per sceglierne alcune.
+- Attiva **Consenti l'accesso a tutta la libreria musicale** per condividere i tuoi brani, oppure tocca **Aggiungi brani** per una selezione.
 - Aggiungi cartelle o file con **Aggiungi cartella** e **Aggiungi file**. La cartella Documenti dell'app è condivisa per impostazione predefinita.
 
 Devi selezionare almeno un elemento prima di poter avviare la condivisione.
@@ -37,7 +37,7 @@ Vai su **Impostazioni**, poi **Condivisione**, poi **Connessioni**. Assicurati c
 
 ### Passo 3: avvia la condivisione
 
-Torna alla scheda **Condivisione** e tocca il grande pulsante **Avvia**. Il tuo dispositivo è ora un media server sulla tua rete Wi-Fi. Compare agli altri dispositivi con il suo nome descrittivo, quello mostrato come nome del dispositivo nell'app (qualcosa come "Speedy-Hare" finché non lo cambi).
+Torna alla scheda **Condivisione** e tocca il grande pulsante **START**. Il tuo dispositivo è ora un media server sulla tua rete Wi-Fi. Compare agli altri dispositivi con il suo nome descrittivo, quello mostrato come nome del dispositivo nell'app (qualcosa come "Speedy-Hare" finché non lo cambi).
 
 Lo streaming DLNA è sempre aperto, quindi non c'è nessuna password da inserire sulla TV. Tieni Everdisk aperto sullo schermo mentre guardi, perché iOS mette in pausa le app spinte completamente in background.
 
@@ -152,7 +152,7 @@ Chromecast e Roku non fanno da lettori DLNA per impostazione predefinita, quindi
 {{% /ls-details %}}
 
 {{% ls-details title="Posso trasmettere musica, non solo video?" closed="true" %}}
-Sì. Attiva Consenti l'accesso a tutta la libreria Musica, oppure aggiungi brani specifici, poi avvia la condivisione. I tuoi brani compaiono su qualsiasi altoparlante DLNA, ricevitore AV o TV, con copertina e dettagli della traccia. La musica è sempre condivisa nella sua qualità originale.
+Sì. Attiva Consenti l'accesso a tutta la libreria musicale, oppure aggiungi brani specifici, poi avvia la condivisione. I tuoi brani compaiono su qualsiasi altoparlante DLNA, ricevitore AV o TV, con copertina e dettagli della traccia. La musica è sempre condivisa nella sua qualità originale.
 {{% /ls-details %}}
 
 {{% ls-details title="L'app deve restare aperta mentre guardo?" closed="true" %}}

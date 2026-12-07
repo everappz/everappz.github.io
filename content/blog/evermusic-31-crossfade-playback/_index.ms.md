@@ -30,7 +30,7 @@ Crossfade menghapuskan kesunyian antara trek dengan menggabungkan penghujung sat
 
 Anda boleh menetapkan tempoh crossfade dari **3 hingga 15 saat** atau mematikannya sepenuhnya.
 
-`Settings → Audio Player → Crossfade Playback`
+`Tetapan → Pemain audio → Main balik silang pudar`
 
 ### Pustaka Muzik yang Direka Semula
 
@@ -41,7 +41,7 @@ Antara muka pustaka muzik telah dibina semula untuk kelajuan dan kejelasan:
 - Isih mengikut Nama, Saiz, Nombor Trek, Album atau Artis
 - Laraskan **kelajuan pengimbasan metadata** untuk mengimbangi prestasi dan hayat bateri
 
-`Settings → Music Library → Metadata Reading`
+`Tetapan → Perpustakaan → Imbasan metadata`
 
 ### Sandaran dan Pemulihan Pustaka Muzik
 
@@ -51,14 +51,14 @@ Lindungi data muzik anda dengan sandaran satu ketukan:
 - Simpan satu fail arkib ke storan awan yang disambungkan
 - Pulihkan semuanya dengan satu ketukan pada mana-mana peranti
 
-`Settings → Backup & Restore`
+`Tetapan → Sandaran dan pemulihan`
 
 ### Baris Gilir Pemain Audio yang Dipertingkat
 
 Kawalan baris gilir baharu memberi anda lebih fleksibiliti:
 
-- **Play Next** — sisipkan lagu sejurus selepas trek semasa
-- **Play Later** — tambah lagu ke penghujung baris gilir
+- **Main seterusnya** — sisipkan lagu sejurus selepas trek semasa
+- **Main kemudian** — tambah lagu ke penghujung baris gilir
 - Susun semula atau alih keluar trek dengan isyarat mudah
 
 ### Integrasi Pustaka iPod
@@ -78,9 +78,9 @@ Edit kelayakan log masuk untuk mana-mana perkhidmatan awan yang disambungkan tan
 
 ### Editor Tag yang Dipertingkat
 
-**Audio Tags Editor** kini mengendalikan pembetulan metadata dengan lebih andal:
+**Editor tag audio** kini mengendalikan pembetulan metadata dengan lebih andal:
 
-- Gunakan tindakan **Identify** untuk mengimbas nama fail dan mengemas kini tag ID3 secara automatik
+- Gunakan tindakan **Cari tag audio secara automatik** untuk mengimbas nama fail dan mengemas kini tag ID3 secara automatik
 - Betulkan metadata yang rosak atau tambah maklumat album yang hilang secara pukal
 
 [Muat turun Evermusic dari App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) dan cuba ciri-ciri ini hari ini.
@@ -90,7 +90,7 @@ Edit kelayakan log masuk untuk mana-mana perkhidmatan awan yang disambungkan tan
 ## Soalan Lazim
 
 {{% ls-details title="Apakah main balik crossfade dalam Evermusic?" closed="true" %}}
-Main balik crossfade menggabungkan penghujung satu trek dengan permulaan trek seterusnya, mencipta peralihan yang lancar. Anda boleh menetapkan tempoh antara 3 dan 15 saat dalam Settings → Audio Player → Crossfade Playback.
+Main balik crossfade menggabungkan penghujung satu trek dengan permulaan trek seterusnya, mencipta peralihan yang lancar. Anda boleh menetapkan tempoh antara 3 dan 15 saat dalam Tetapan → Pemain audio → Main balik silang pudar.
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menyandarkan senarai main Evermusic ke storan awan?" closed="true" %}}
@@ -102,7 +102,7 @@ Ya. Anda boleh melayari pustaka iPod anda mengikut senarai main, album, artis da
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara membetulkan tag lagu yang salah dalam Evermusic?" closed="true" %}}
-Gunakan Editor Tag terbina dalam dan ketuk tindakan Identify. Evermusic mengimbas nama fail anda dan mengemas kini tag ID3 dengan metadata yang diperbetulkan secara automatik.
+Gunakan Editor Tag terbina dalam dan ketuk tindakan Cari tag audio secara automatik. Evermusic mengimbas nama fail anda dan mengemas kini tag ID3 dengan metadata yang diperbetulkan secara automatik.
 {{% /ls-details %}}
 
 {{% ls-details title="Perkhidmatan awan manakah yang disokong oleh Evermusic?" closed="true" %}}

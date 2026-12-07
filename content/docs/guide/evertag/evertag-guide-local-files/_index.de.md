@@ -1,7 +1,7 @@
 ---
 title: "Lokale Dateien"
 date: 2020-02-01
-description: "Erfahren Sie, wie Sie lokale Audiodateien mit Evertag verwalten. Importieren Sie Dateien aus Cloud-Speicher, USB-Laufwerken, iTunes oder Wi-Fi Drive und organisieren Sie sie mit dem integrierten Dateimanager für die Tag-Bearbeitung und den Offline-Zugriff."
+description: "Erfahre, wie du lokale Audiodateien mit Evertag verwaltest. Importiere Dateien aus Cloud-Speicher, USB-Laufwerken, iTunes oder Wi-Fi Drive und organisiere sie mit dem integrierten Dateimanager für die Tag-Bearbeitung und den Offline-Zugriff."
 keywords: [
   "Evertag lokale Dateien", "Audio-Tag-Editor offline", "Audio aus Cloud herunterladen iPhone",
   "Wi-Fi Drive Dateiübertragung", "iTunes File Sharing Audio", "Audio importieren iPhone",
@@ -13,9 +13,9 @@ readingTime: 6
 ---
 
 
-Der Abschnitt „Lokale Dateien" dient als Zentrale für die Verwaltung von Dateien im Ordner „Documents" der Anwendung sowie von Dateien, die von Ihrem Gerät hinzugefügt wurden und offline verfügbar sind.
+Der Abschnitt „Lokale Dateien" dient als Zentrale für die Verwaltung von Dateien im Ordner „Dokumente" der Anwendung sowie von Dateien, die von deinem Gerät hinzugefügt wurden und offline verfügbar sind.
 
-Dieser integrierte Dateimanager ermöglicht Ihnen die Bearbeitung von Dateien und bietet verschiedene Methoden zum Importieren von Audiodateien in die App. Dateien, die Sie zuletzt geöffnet haben, erscheinen automatisch auf der Registerkarte **Aktuell** und Elemente, die Sie mit einem Stern markieren, werden unter **Favoriten** angezeigt, sodass Sie direkt zu den Dateien springen können, mit denen Sie am häufigsten arbeiten, ohne zu diesem Bildschirm zurücknavigieren zu müssen.
+Dieser integrierte Dateimanager ermöglicht dir die Bearbeitung von Dateien und bietet verschiedene Methoden zum Importieren von Audiodateien in die App. Dateien, die du zuletzt geöffnet hast, erscheinen automatisch auf der Registerkarte **Zuletzt verwendet** und Elemente, die du mit einem Stern markierst, werden unter **Favoriten** angezeigt, sodass du direkt zu den Dateien springen kannst, mit denen du am häufigsten arbeitest, ohne zu diesem Bildschirm zurücknavigieren zu müssen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Downloads Screen" image="/docs/guide/evertag/img/downloads.webp" >}}
@@ -23,55 +23,55 @@ Dieser integrierte Dateimanager ermöglicht Ihnen die Bearbeitung von Dateien un
 
 ## Dateien aus Cloud-Speicher herunterladen
 
-Sie können Audiodateien zur App hinzufügen, indem Sie sie aus verbundenen Cloud-Speicherdiensten herunterladen, wie [hier](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag) beschrieben.
+Du kannst Audiodateien zur App hinzufügen, indem du sie aus verbundenen Cloud-Speicherdiensten herunterlädst, wie [hier](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag) beschrieben.
 
-## Dateien von Ihrem Gerät importieren
+## Dateien von deinem Gerät importieren
 
-Importieren Sie Dateien ganz einfach von Ihrem Gerät, wie [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) beschrieben, oder von einem angeschlossenen USB-Laufwerk, wie [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) beschrieben.
+Importiere Dateien ganz einfach von deinem Gerät, wie [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) beschrieben, oder von einem angeschlossenen USB-Laufwerk, wie [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) beschrieben.
 
 ## iTunes File Sharing
 
-Übertragen Sie Dateien über eine Kabelverbindung, wie [hier](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder) beschrieben.
+Übertrage Dateien über eine Kabelverbindung, wie [hier](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder) beschrieben.
 
 ## Wi-Fi Drive
 
-Übertragen Sie Dateien drahtlos, wie [hier](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) beschrieben.
+Übertrage Dateien drahtlos, wie [hier](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) beschrieben.
 
 ## Übertragungswarteschlange
 
-In der oberen linken Ecke der Navigationsleiste finden Sie eine Schaltfläche „Übertragungen". Tippen Sie darauf, um auf die Übertragungswarteschlange zuzugreifen, in der Sie alle Ihre Downloads und Uploads überwachen und verwalten können. Darüber hinaus haben Sie die Möglichkeit, die Geschwindigkeit der Übertragungswarteschlange und den Netzwerktyp in den App-Einstellungen anzupassen.
+Während Übertragungen laufen, findest du in der Navigationsleiste eine Schaltfläche „Dateiübertragungen" (du kannst auch **Einstellungen → Dateimanager → Dateiübertragungsaufgaben** öffnen). Tippe darauf, um auf die Übertragungswarteschlange zuzugreifen, in der du alle deine Downloads und Uploads überwachen und verwalten kannst. Darüber hinaus hast du die Möglichkeit, die Geschwindigkeit der Übertragungswarteschlange und den Netzwerktyp in den App-Einstellungen anzupassen.
 
 ## Obere Symbolleiste
 
 Die obere Symbolleiste, die sich unter der Navigationsleiste befindet, bietet mehrere Aktionen:
 
-- **Suche:** Führen Sie eine Suche im aktuellen Ordner durch.
+- **Suchen:** Führe eine Suche im aktuellen Ordner durch.
 
-Sie können die obere Symbolleiste mit einer Wischgeste nach unten ein- oder ausblenden.
+Du kannst die obere Symbolleiste mit einer Wischgeste nach unten ein- oder ausblenden.
 
 ## Spezielle Ordner
 
-Im Bildschirm „Lokale Dateien" finden Sie mehrere spezielle Ordner.
+Im Tab „Dateien" findest du mehrere spezielle Ordner.
 
 ## Downloads
 
-Alle Dateien, die aus einem Cloud-Speicherdienst heruntergeladen wurden, erscheinen hier standardmäßig. Sie können dieses Verhalten in den Anwendungseinstellungen anpassen.
+Alle Dateien, die aus einem Cloud-Speicherdienst heruntergeladen wurden, erscheinen hier standardmäßig. Du kannst dieses Verhalten in den Anwendungseinstellungen anpassen.
 
 ## iCloud
 
-Legen Sie Dateien in diesem Ordner ab, und sie werden auf allen Ihren Geräten synchronisiert, die mit demselben iCloud-Konto verbunden sind.
+Lege Dateien in diesem Ordner ab, und sie werden auf allen deinen Geräten synchronisiert, die mit demselben iCloud-Konto verbunden sind.
 
 ## Zwei Separate Abschnitte
 
-Der Bildschirm „Lokale Dateien" ist in zwei separate Abschnitte unterteilt.
+Die lokalen Dateien im Tab „Dateien" sind in zwei separate Abschnitte unterteilt.
 
 ## Dateien in dieser Anwendung
 
-Zeigt Dateien und Ordner an, die im Verzeichnis „Documents" der App und in iCloud Drive gespeichert sind.
+Zeigt Dateien und Ordner an, die im Verzeichnis „Dokumente" der App und in iCloud Drive gespeichert sind.
 
 ## Dateien auf diesem iPhone/iPad/Mac
 
-Zeigt Dateien an, die sich auf Ihrem Gerät befinden, aber in verschiedenen Anwendungen. Sie können sie mit der Systemdateiauswahl in diese Anwendung importieren. Um die Auswahl zu aktivieren, wählen Sie „Dateien öffnen..." um Dateien auszuwählen, oder „Ordner öffnen..." um Ordner auszuwählen. Detaillierte Anweisungen zum Importieren lokaler Musik, die auf Ihrem iPhone oder Mac gespeichert ist, sind [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) verfügbar. Sie können auch einen auf Ihrem Gerät befindlichen Ordner verbinden und schnell auf den Inhalt des Ordners zugreifen. Verwenden Sie den Menüpunkt „Ordner verbinden" und wählen Sie einen auf Ihrem Gerät befindlichen Ordner aus. Tippen Sie auf „Fertig," und die App erstellt einen Link zu diesem Ordner mit Lese-/Schreibzugriff, sodass Sie Dateien direkt aus dieser App verwalten können. Um einen auf Ihrem Gerät befindlichen Ordner zu trennen, tippen Sie auf die Schaltfläche „Weitere Aktionen" und wählen Sie „Trennen."
+Zeigt Dateien an, die sich auf deinem Gerät befinden, aber in verschiedenen Anwendungen. Du kannst sie mit der Systemdateiauswahl in diese Anwendung importieren. Um die Auswahl zu aktivieren, wähle „Dateien öffnen..." um Dateien auszuwählen, oder „Ordner öffnen..." um Ordner auszuwählen. Detaillierte Anweisungen zum Importieren lokaler Musik, die auf deinem iPhone oder Mac gespeichert ist, sind [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) verfügbar. Du kannst auch einen auf deinem Gerät befindlichen Ordner verbinden und schnell auf den Inhalt des Ordners zugreifen. Verwende den Menüpunkt „Ordner verbinden" und wähle einen auf deinem Gerät befindlichen Ordner aus. Tippe auf „Fertig," und die App erstellt einen Link zu diesem Ordner mit Lese-/Schreibzugriff, sodass du Dateien direkt aus dieser App verwalten kannst. Um einen auf deinem Gerät befindlichen Ordner zu trennen, tippe auf die Schaltfläche „Weitere Aktionen" und wähle „Ordner trennen".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -79,7 +79,7 @@ Zeigt Dateien an, die sich auf Ihrem Gerät befinden, aber in verschiedenen Anwe
 
 ## Dateien auf verbundenen USB-Flashkarten importieren
 
-Detaillierte Anweisungen zum Verbinden einer USB-Flashkarte mit Ihrem iPhone und zur Verwaltung der darauf befindlichen Dateien sind [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) verfügbar.
+Detaillierte Anweisungen zum Verbinden einer USB-Flashkarte mit deinem iPhone und zur Verwaltung der darauf befindlichen Dateien sind [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) verfügbar.
 
 ## Weitere Aktionen
 
@@ -89,34 +89,34 @@ Das Menü „Weitere Aktionen" für den aktuell geöffneten Ordner befindet sich
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Auswählen:** Wechseln Sie in den Auswahlmodus für Dateien und Ordner.
-- **Neuer Ordner:** Erstellen Sie einen neuen Ordner im aktuellen Ordner.
-- **Suche:** Aktivieren Sie die Suchfunktion, um eine bestimmte Datei oder einen bestimmten Ordner zu finden.
-- **Sortieren:** Organisieren Sie Dateien nach Name, Größe, Datum oder mithilfe von Metadateninformationen.
-- **Liste/Raster:** Ändern Sie die Inhaltsdarstellung von einer Tabelle in eine Rasteransicht.
-- **Hilfe:** Greifen Sie auf Hilfeanweisungen zu.
+- **Auswählen:** Wechsle in den Auswahlmodus für Dateien und Ordner.
+- **Neuer Ordner:** Erstelle einen neuen Ordner im aktuellen Ordner.
+- **Suchen:** Aktiviere die Suchfunktion, um eine bestimmte Datei oder einen bestimmten Ordner zu finden.
+- **Sortieren:** Organisiere Dateien nach Name, Größe, Datum oder mithilfe von Metadateninformationen.
+- **Liste/Raster:** Ändere die Inhaltsdarstellung von einer Tabelle in eine Rasteransicht.
+- **Hilfe:** Greife auf Hilfeanweisungen zu.
 
 ## Auswahlmodus
 
-Wenn Sie mehrere Dateien bearbeiten müssen, aktivieren Sie den Auswahlmodus, indem Sie auf die Schaltfläche „Weitere Aktionen" „..." in der Navigationsleiste in der oberen rechten Ecke tippen und dann den Menüpunkt „Auswählen" auswählen. Dadurch werden Kontrollkästchen neben jeder Datei angezeigt. Wählen Sie die gewünschten Dateien aus, indem Sie auf deren Kontrollkästchen tippen. Sie können folgende Aktionen mit den ausgewählten Dateien durchführen:
+Wenn du mehrere Dateien bearbeiten musst, aktiviere den Auswahlmodus, indem du auf die Schaltfläche „Weitere Aktionen" „..." in der Navigationsleiste in der oberen rechten Ecke tippst und dann den Menüpunkt „Auswählen" auswählst. Dadurch werden Kontrollkästchen neben jeder Datei angezeigt. Wähle die gewünschten Dateien aus, indem du auf deren Kontrollkästchen tippst. Du kannst folgende Aktionen mit den ausgewählten Dateien durchführen:
 
-- **Audio-Tags bearbeiten:** Bearbeiten Sie Audio-Tags für alle ausgewählten Dateien gleichzeitig (Stapelbearbeitung).
-- **Kopieren:** Erstellen Sie eine Kopie der ausgewählten Datei oder des ausgewählten Ordners.
-- **Hochladen:** Laden Sie die ausgewählte Datei oder den ausgewählten Ordner in den Remote-Speicher hoch.
-- **Verschieben:** Verschieben Sie die ausgewählte Datei oder den ausgewählten Ordner an einen anderen Speicherort auf dem Gerät.
-- **Umbenennen:** Ändern Sie den Namen der ausgewählten Datei oder des ausgewählten Ordners.
-- **Löschen:** Entfernen Sie die ausgewählte Datei oder den ausgewählten Ordner vom Gerät. Bitte beachten Sie, dass diese Aktion nicht rückgängig gemacht werden kann.
+- **Audio-Tags bearbeiten:** Bearbeite Audio-Tags für alle ausgewählten Dateien gleichzeitig (Stapelbearbeitung).
+- **Kopieren:** Erstelle eine Kopie der ausgewählten Datei oder des ausgewählten Ordners.
+- **Hochladen:** Lade die ausgewählte Datei oder den ausgewählten Ordner in den Remote-Speicher hoch.
+- **Verschieben:** Verschiebe die ausgewählte Datei oder den ausgewählten Ordner an einen anderen Speicherort auf dem Gerät.
+- **Umbenennen:** Ändere den Namen der ausgewählten Datei oder des ausgewählten Ordners.
+- **Löschen:** Entferne die ausgewählte Datei oder den ausgewählten Ordner vom Gerät. Bitte beachte, dass diese Aktion nicht rückgängig gemacht werden kann.
 
 ## Optionenmenü
 
-Für jede Datei oder jeden Ordner in der App stehen mehrere Aktionen zur Verfügung, die durch Tippen auf die Schaltfläche „Weitere Aktionen" „..." zugänglich sind. Wenn Sie nicht alle Aktionen sehen, scrollen Sie nach unten:
+Für jede Datei oder jeden Ordner in der App stehen mehrere Aktionen zur Verfügung, die durch Tippen auf die Schaltfläche „Weitere Aktionen" „..." zugänglich sind. Wenn du nicht alle Aktionen siehst, scrolle nach unten:
 
-- **Zu Favoriten hinzufügen:** Markieren Sie ausgewählte Dateien oder Ordner als Favoriten.
-- **Audio-Tags bearbeiten:** Öffnen Sie den integrierten Tag-Editor, um Audio-Tags für die ausgewählte Datei zu ändern.
-- **Umbenennen:** Ändern Sie den Namen der ausgewählten Datei oder des ausgewählten Ordners.
-- **Verschieben:** Verschieben Sie die ausgewählte Datei oder den ausgewählten Ordner an einen anderen Speicherort auf dem Gerät.
-- **Kopieren:** Erstellen Sie eine Kopie der ausgewählten Datei oder des ausgewählten Ordners.
-- **Hochladen:** Laden Sie die ausgewählte Datei oder den ausgewählten Ordner in den Remote-Speicher hoch.
-- **Im Finder anzeigen:** Für Dateien, die von Ihrem Mac importiert wurden, zeigt diese Aktion das Verzeichnis im Finder an, das die Datei enthält.
-- **Öffnen in:** Exportieren Sie die Datei in eine andere App.
-- **Löschen:** Löschen Sie die Datei oder den Ordner vom Gerät. **Bitte beachten Sie, dass diese Aktion nicht rückgängig gemacht werden kann** und Sie gelöschte Dateien nicht wiederherstellen können.
+- **Zu Favoriten hinzufügen:** Markiere ausgewählte Dateien oder Ordner als Favoriten.
+- **Audio-Tags bearbeiten:** Öffne den integrierten Tag-Editor, um Audio-Tags für die ausgewählte Datei zu ändern.
+- **Umbenennen:** Ändere den Namen der ausgewählten Datei oder des ausgewählten Ordners.
+- **Verschieben:** Verschiebe die ausgewählte Datei oder den ausgewählten Ordner an einen anderen Speicherort auf dem Gerät.
+- **Kopieren:** Erstelle eine Kopie der ausgewählten Datei oder des ausgewählten Ordners.
+- **Hochladen:** Lade die ausgewählte Datei oder den ausgewählten Ordner in den Remote-Speicher hoch.
+- **Im Finder anzeigen:** Für Dateien, die von deinem Mac importiert wurden, zeigt diese Aktion das Verzeichnis im Finder an, das die Datei enthält.
+- **Öffnen in:** Exportiere die Datei in eine andere App.
+- **Löschen:** Lösche die Datei oder den Ordner vom Gerät. **Bitte beachte, dass diese Aktion nicht rückgängig gemacht werden kann** und du gelöschte Dateien nicht wiederherstellen kannst.

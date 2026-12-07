@@ -24,7 +24,7 @@ Le Bluesound VAULT dispose d'un disque dur interne et fonctionne comme un stocka
 
    ![Applications Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Ouvrez l'écran "Connexions" et sélectionnez l'élément de menu "Connecter un service cloud".
+4. Ouvrez l'écran "Connexions" et sélectionnez l'élément de menu "Connecter un stockage cloud".
 
    ![Écran Connexions d'Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

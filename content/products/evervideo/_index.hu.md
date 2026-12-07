@@ -3,7 +3,7 @@ weight: 4
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo - HD videólejátszó iPhone-ra és Macre'
 layout: hextra-home
-description: "Töltse le a legjobb ingyenes videólejátszót iPhone-jára és Mac-jére. Nézzen 360°-os videókat, aktiváljon feliratokat, állítsa be a videó hangszínszabályzót, rendezze videóit lejátszási listákkal, töltse le offline megtekintéshez és streamelj az iCloudból."
+description: "Töltse le a legjobb ingyenes videólejátszót iPhone-jára és Mac-jére. Nézzen 360°-os videókat, aktiváljon feliratokat, állítsa be a videó hangszínszabályzót, rendezze videóit lejátszási listákkal, töltse le offline megtekintéshez, és streameljen az iCloudból."
 keywords: ["videólejátszó iPhone", "videólejátszó Mac", "360 videólejátszó", "offline videólejátszó iOS", "videók streamelése iCloudból", "felirat támogatás iOS", "videó hangszínszabályzó iPhone", "AirPlay videó alkalmazás", "Chromecast videólejátszó", "DLNA videó streaming", "SMB WebDAV videólejátszó", "USB videólejátszó iPhone", "videó lejátszási listák rendezése", "Mac videólejátszó feliratokkal", "iTunes fájlmegosztás videó alkalmazás", "ingyenes videó alkalmazás iOS", "médiakezelő videókhoz", "több formátumú videólejátszó"]
 tags: ["videólejátszó", "offline lejátszás", "felirat támogatás", "iCloud streaming", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "USB videó hozzáférés", "iPhone alkalmazások", "Mac alkalmazások", "médiaszervező", "360 videó", "videó lejátszási listák", "fájlmegosztás", "ingyenes videólejátszó", "több formátum támogatás"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Az Evervideo egy ingyenes HD videólejátszó iPhone-ra és Macre, amelyet az Everappz, egy spanyol szoftvercég fejlesztett. Az Evervideo gyakorlatilag minden videóformátumot lejátszik, beleértve az MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS és 3GP formátumokat formátumkonverzió nélkül. Az alkalmazás 360 fokos és VR videólejátszást, kép-a-képben módot, video- és audio-equalizert több mint 50 előbeállítással, felirattámogatást SRT, SSA és ASS formátumokhoz, valamint lejátszási sebesség szabályozást kínál. Az Evervideo felhőalapú tárolószolgáltatásokhoz csatlakozik, beleértve az iCloud Drive-ot, Google Drive-ot, Dropboxot, OneDrive-ot és MEGA-t, lehetővé téve a felhasználóknak, hogy videókat streameljenek közvetlenül a felhőből, vagy letöltsék azokat offline megtekintéshez. Az alkalmazás támogatja a helyi hálózati streaminget SMB, WebDAV és DLNA protokollokon keresztül, USB flash meghajtóról történő lejátszást Lightning vagy USB-C adaptereken keresztül, valamint Wi-Fi fájlátvitelt számítógépről. További funkciók közé tartozik a médiatár lejátszási listákkal, AirPlay és Chromecast casting, valamint beépített fájlkezelő. Az Evervideo ingyenesen letölthető az App Store-ból opcionális alkalmazáson belüli vásárlásokkal, amelyek havi előfizetést tartalmaznak $2.99-ért, éves előfizetést $14.99-ért, vagy egyszeri élethosszig tartó vásárlást $29.99-ért.
+Az Evervideo egy ingyenes HD videólejátszó iPhone-ra és Macre, amelyet az Everappz, egy spanyol szoftvercég fejlesztett. Az Evervideo gyakorlatilag minden videóformátumot lejátszik, beleértve az MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS és 3GP formátumokat formátumkonverzió nélkül. Az alkalmazás 360 fokos és VR videólejátszást, Kép a képben módot, video- és audio-equalizert több mint 50 előbeállítással, felirattámogatást SRT, SSA és ASS formátumokhoz, valamint lejátszási sebesség szabályozást kínál. Az Evervideo felhőalapú tárolószolgáltatásokhoz csatlakozik, beleértve az iCloud Drive-ot, Google Drive-ot, Dropboxot, OneDrive-ot és MEGA-t, lehetővé téve a felhasználóknak, hogy videókat streameljenek közvetlenül a felhőből, vagy letöltsék azokat offline megtekintéshez. Az alkalmazás támogatja a helyi hálózati streaminget SMB, WebDAV és DLNA protokollokon keresztül, USB flash meghajtóról történő lejátszást Lightning vagy USB-C adaptereken keresztül, valamint Wi-Fi fájlátvitelt számítógépről. További funkciók közé tartozik a médiatár lejátszási listákkal, AirPlay és Chromecast casting, valamint beépített fájlkezelő. Az Evervideo ingyenesen letölthető az App Store-ból opcionális alkalmazáson belüli vásárlásokkal, amelyek havi előfizetést tartalmaznak $2.99-ért, éves előfizetést $14.99-ért, vagy egyszeri élethosszig tartó vásárlást $29.99-ért.
 {{% /ls-sr-only %}}
 
 
@@ -54,7 +54,7 @@ Evervideo
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
 • Nézzen 360°-os és nagy felbontású videókat minden formátumban<br>
-• Streamelj az iCloudból, Google Drive-ból, Dropboxból, NAS-ról vagy számítógépéről<br>
+• Streameljen az iCloudból, Google Drive-ból, Dropboxból, NAS-ról vagy számítógépéről<br>
 • Töltsön le videókat offline megtekintéshez bárhol, bármikor<br>
 • Engedélyezze a feliratokat, használja a videó hangszínszabályzót és rendezze videóit lejátszási listákkal
 {{< /ls-hero-paragraph >}}
@@ -315,15 +315,15 @@ Töltse le és telepítse az Evervideo alkalmazást eszköze alkalmazásboltjáb
 Indítsa el az Evervideót az ikonjára koppintva eszköze kezdőképernyőjén.<br><br>
 
 **Csatlakoztassa felhőszolgáltatását**<br>
-• Nyissa meg a **Files** fület.<br>
-• Válassza a **Connect to cloud storage** lehetőséget a menüből.<br>
+• Nyissa meg a **Fájlok** fület.<br>
+• Válassza a **Felhőtárhely csatlakoztatása** lehetőséget a menüből.<br>
 • Válassza ki a kívánt felhőtárhely-szolgáltatást a listából.<br>
-• Adja meg hitelesítő adatait és koppintson a **Done** gombra.<br><br>
+• Adja meg hitelesítő adatait és koppintson a **Kész** gombra.<br><br>
 
 **Importáljon fájlokat az eszközéről**<br>
 Importálhat fájlokat eszközéről, külső USB flash meghajtóról, személyi számítógépről vagy NAS-ról.<br>
-• Nyissa meg a **Files** fület.<br>
-• Koppintson az **Open the files...** vagy **Open the folders...** lehetőségre a **Files on this device** menüben.<br>
+• Nyissa meg a **Fájlok** fület.<br>
+• Koppintson a **Fájlok megnyitása...** vagy **Mappák megnyitása...** lehetőségre az **Az eszközön található fájlok** menüben.<br>
 • Válassza ki az eszközén található fájlokat vagy mappákat.<br>
 • Koppintson az **Open** gombra a fájlok importálásához az alkalmazásba.<br><br>
 
@@ -331,29 +331,29 @@ Importálhat fájlokat eszközéről, külső USB flash meghajtóról, személyi
 Két lehetősége van videó hozzáadására az Evervideóhoz: kézi hozzáadás vagy automatikus szinkronizálás.<br><br>
 
 **Kézi hozzáadás**<br>
-• Nyissa meg a **Library** részt.<br>
-• Koppintson az **Add** vagy hasonló menüpontra.<br>
+• Nyissa meg a **Könyvtár** részt.<br>
+• Koppintson az **Hozzáadás** vagy hasonló menüpontra.<br>
 • Válasszon mappákat/fájlokat a csatlakoztatott felhőszolgáltatásokból vagy helyi fájlokból.<br>
 • Az Evervideo hivatkozásokat hoz létre a számokhoz, megőrizve az eredeti fájlok helyét.<br>
 • A számok offline elérhetővé tételéhez használja a beépített letöltéskezelőt vagy engedélyezze az offline módot.<br><br>
 
 **Automatikus szinkronizálás**<br>
-• Lépjen a **Settings** -> **Library** menüpontra.<br>
-• Válassza az **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** lehetőséget az automatikus szinkronizálás engedélyezéséhez.<br>
+• Lépjen a **Beállítások** -> **Könyvtár** menüpontra.<br>
+• Válassza a **Felhőtárhely vizsgálata** -> **Kiválasztott mappák** lehetőséget az automatikus szinkronizálás engedélyezéséhez.<br>
 • Az alkalmazás átvizsgálja a kiválasztott mappákat, azonosítja a médiafájlokat és integrálja őket a könyvtárába.<br><br>
 
 **Fedezze fel videótárát**<br>
 • Forrástípusok és metaadat-címkék szerint szervezve.<br>
 • Szűrők: online fájlok, offline fájlok stb.<br>
 • Kategóriák: Összes videó, Albumok, Előadók, Műfajok stb.<br>
-• Használja a **Search** funkciót médiaszámok gyors megtalálásához.<br><br>
+• Használja a **Keresés** funkciót médiaszámok gyors megtalálásához.<br><br>
 
 **Szabja testre beállításait**<br>
-• Koppintson a három pont gombra a **More actions** és **Settings** eléréséhez.<br>
+• Koppintson a három pont gombra a **További műveletek** és **Beállítások** eléréséhez.<br>
 • Állítsa be a metaadat-szinkronizálást, személyre szabást, lejátszási listákat, legutóbbiakat és kedvenceket.<br><br>
 
 **Élvezze videóit**<br>
-Miután videói rendezve vannak, használja a felső eszköztárat gyors műveletekhez, mint a **Search**, **Play All**, **Shuffle** és **Continue Playback**.<br><br>
+Miután videói rendezve vannak, használja a felső eszköztárat gyors műveletekhez, mint a **Keresés**, **Összes lejátszása**, **Összes keverése** és **Lejátszás folytatása**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Miután videói rendezve vannak, használja a felső eszköztárat gyors művele
 Az Evervideo kizárólag hivatalos SDK-t és biztonságos kapcsolatokat használ a csatlakoztatott felhőszolgáltatásokkal való kommunikációhoz. A bejelentkezési neve és jelszava nem érhető el az alkalmazás számára. Az alkalmazás és a felhőszolgáltatás közötti összes kérés titkosított.<br>
 Amikor megadja a bejelentkezési nevét és jelszavát, az alkalmazás a felhőszolgáltató által biztosított hivatalos engedélyezési oldalt mutatja, és a teljes engedélyezési folyamat az alkalmazáson kívül zajlik. A felhőszolgáltató sikeres engedélyezés után auth-tokent küld az alkalmazásnak, amelyet API-hívásokhoz használ.<br><br>
 
-Az auth-token egy digitális kulcs, amely lehetővé teszi harmadik féltől származó alkalmazások számára a felhőtárhellyel való kommunikációt. Az auth-token az eszközén, a Keychain nevű biztonságos rendszertárban tárolódik. Letölthet fájlokat a csatlakoztatott felhőszolgáltatásból az eszközére, és ezek a fájlok az alkalmazás "Documents" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.<br>
+Az auth-token egy digitális kulcs, amely lehetővé teszi harmadik féltől származó alkalmazások számára a felhőtárhellyel való kommunikációt. Az auth-token az eszközén, a Keychain nevű biztonságos rendszertárban tárolódik. Letölthet fájlokat a csatlakoztatott felhőszolgáltatásból az eszközére, és ezek a fájlok az alkalmazás "Dokumentumok" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.<br>
 Az alkalmazás nem oszt meg semmilyen információt a csatlakoztatott felhőfiókból. Bármikor visszavonhatja a felhőfiókjához való hozzáférést a fiókbeállítások oldal megnyitásával a webböngészőben.<br><br>
 
 Az auth-token elutasításához jelentkezzen be fiókjába a webböngészőben és navigáljon a beállítások oldalra. Ott megtalálja az összes harmadik féltől származó alkalmazást, amelyek csatlakoztatva vannak a felhőfiókjához, és eltávolíthatja bármelyiket, ha nem kívánja tovább használni az alkalmazást.<br><br>
@@ -372,8 +372,8 @@ A csatlakoztatott felhőfiókokat az alkalmazásban is leválaszthatja, és az a
 
 {{% ls-details title="Hogyan hozzak létre lejátszási listát az Evervideóban?" closed="true" %}}
 - Nyissa meg a Playlists részt.<br>
-- Koppintson a "+" gombra vagy a "..." gombra a jobb felső sarokban, és válassza a "New Playlist" lehetőséget.<br>
-- Adjon nevet a lejátszási listának és koppintson a "Save" gombra. Megjelenik az "Add Media Files" párbeszédablak.<br>
+- Koppintson a "+" gombra vagy a "..." gombra a jobb felső sarokban, és válassza a "Új lejátszási lista" lehetőséget.<br>
+- Adjon nevet a lejátszási listának és koppintson a "Mentés" gombra. Megjelenik a "Fájlok hozzáadása" párbeszédablak.<br>
 - Válassza ki a lejátszási listához hozzáadni kívánt számokat.<br><br>
 
 {{% /ls-details %}}
@@ -385,60 +385,60 @@ Jelenleg az alkalmazás a legnépszerűbb felhőszolgáltatásokat támogatja: i
 
 {{% ls-details title="Hogyan engedélyezzem az offline módot az Evervideóban?" closed="true" %}}
 - Csatlakozzon a felhőtárhelyhez:<br>
- • Lépjen a "Files" fülre.<br>
- • Válassza a "Connect to cloud storage" lehetőséget és kövesse az utasításokat a kívánt szolgáltatás csatlakoztatásához.<br><br>
+ • Lépjen a "Fájlok" fülre.<br>
+ • Válassza a "Felhőtárhely csatlakoztatása" lehetőséget és kövesse az utasításokat a kívánt szolgáltatás csatlakoztatásához.<br><br>
 
 - Navigáljon a médiafájlok mappájához:<br>
  • Nyissa meg a csatlakoztatott felhőszolgáltatást és keresse meg a médiamappáját.<br><br>
 
 - Engedélyezze az offline módot:<br>
- • Koppintson a "More actions" gombra a mappa neve mellett.<br>
- • Válassza az "Enable offline mode" lehetőséget.<br><br>
+ • Koppintson a "További műveletek" gombra a mappa neve mellett.<br>
+ • Válassza az "Offline mód engedélyezése" lehetőséget.<br><br>
 
 - Tartalom letöltése:<br>
- • A kiválasztott mappa és teljes tartalma letöltődik a "Files" > "Offline folders" helyre.<br><br>
+ • A kiválasztott mappa és teljes tartalma letöltődik a "Fájlok" > "Offline mappák" helyre.<br><br>
 
 - Automatikus frissítések:<br>
  • Az alkalmazás folyamatosan figyeli a változásokat. Az online mappához hozzáadott új fájlok automatikusan letöltődnek.<br><br>
 
 - Vizsgálati időköz beállítása:<br>
- • Lépjen a "Settings" > "File manager" > "Offline folders" > "Time interval" menüpontra a vizsgálati gyakoriság beállításához.<br><br>
+ • Lépjen a "Beállítások" > "Fájlkezelő" > "Offline mappák szinkronizálási időköze" menüpontra a vizsgálati gyakoriság beállításához.<br><br>
 
 - Kézi szinkronizálás:<br>
- • Kézi szinkronizáláshoz lépjen a "Settings" > "File manager" > "Offline folders" > "Synchronized offline folders" menüpontra.<br>
- • Koppintson a "More actions" gombra és válassza a "Start synchronization" lehetőséget.<br><br>
+ • Kézi szinkronizáláshoz lépjen a "Beállítások" > "Fájlkezelő" > "Offline mappák" > "Szinkronizált offline mappák" menüpontra.<br>
+ • Koppintson a "További műveletek" gombra és válassza a "Szinkronizálás indítása" lehetőséget.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan játsszam le a helyben letöltött videókat iPhone-on?" closed="true" %}}
-Miután telepítette az alkalmazást, nyissa meg a "Files" képernyőt és görgessen le a "Files on this iPhone" részhez. Válassza az "Open files..." lehetőséget, ha több fájlt szeretne kiválasztani, vagy az "Open folder..." lehetőséget, ha médiamappát szeretne kiválasztani. Az alkalmazás átvizsgálja a mappa tartalmát, és az összes talált médiafájl kiválasztásra kerül. Navigáljon a médiamappájához, koppintson az "Open" gombra a kiválasztás megerősítéséhez, és a fájlok hozzáadódnak a lejátszó sorához. Ezek a fájlok közvetlenül a kiválasztott helyről kerülnek lejátszásra, anélkül hogy az alkalmazáscsomagba másolnák őket.<br><br>
+Miután telepítette az alkalmazást, nyissa meg a "Fájlok" képernyőt és görgessen le a "Fájlok ezen: iPhone" részhez. Válassza a "Fájlok megnyitása..." lehetőséget, ha több fájlt szeretne kiválasztani, vagy a "Mappák megnyitása..." lehetőséget, ha médiamappát szeretne kiválasztani. Az alkalmazás átvizsgálja a mappa tartalmát, és az összes talált médiafájl kiválasztásra kerül. Navigáljon a médiamappájához, koppintson az "Open" gombra a kiválasztás megerősítéséhez, és a fájlok hozzáadódnak a lejátszó sorához. Ezek a fájlok közvetlenül a kiválasztott helyről kerülnek lejátszásra, anélkül hogy az alkalmazáscsomagba másolnák őket.<br><br>
 
 **Mappa hozzáadása a kedvencekhez a gyors hozzáférésért**<br>
-Egyszerűsítse a folyamatot az eszközén található mappa kedvencekhez adásával. Így nem kell minden alkalommal megismételnie a lépéseket, amikor zenét szeretne lejátszani. Nyissa meg a "Files" képernyőt, görgessen a "Quick Access" részhez, és koppintson a "Favorites" elemre a "Favorite Files" képernyő eléréséhez. Koppintson a további műveletek gombra (három pont) a jobb felső sarokban, és válassza az "Add Folder" lehetőséget. Navigáljon a kívánt mappához és koppintson az "Open" gombra a megerősítéshez. A mappa hozzáadódik a "Favorite Files" listához, gyors hozzáférést biztosítva médiafájljaihoz.<br><br>
+Egyszerűsítse a folyamatot az eszközén található mappa kedvencekhez adásával. Így nem kell minden alkalommal megismételnie a lépéseket, amikor zenét szeretne lejátszani. Nyissa meg a "Fájlok" képernyőt, görgessen a "Gyors hozzáférés" részhez, és koppintson a "Kedvencek" elemre a "Kedvenc fájlok" képernyő eléréséhez. Koppintson a további műveletek gombra (három pont) a jobb felső sarokban, és válassza az "Mappa hozzáadása" lehetőséget. Navigáljon a kívánt mappához és koppintson az "Open" gombra a megerősítéshez. A mappa hozzáadódik a "Kedvenc fájlok" listához, gyors hozzáférést biztosítva médiafájljaihoz.<br><br>
 
 **Helyi fájlok importálása a könyvtárba**<br>
-Ha inkább a könyvtárán belül szeretné rendezni helyi fájljait, nyissa meg a "Library" képernyőt, koppintson a három pont gombra a jobb felső sarokban, és válassza a "+ Add media files" lehetőséget. Válassza a "Files on this device" menüpontot, és koppintson az "Open Files..." gombra. Válassza ki a hozzáadni kívánt fájlokat és koppintson az "Open" gombra a megerősítéshez. Az alkalmazás átvizsgálja a kiválasztott fájlokat és hozzáadja őket a könyvtárához, metaadatok szerint rendezve.<br><br>
+Ha inkább a könyvtárán belül szeretné rendezni helyi fájljait, nyissa meg a "Könyvtár" képernyőt, koppintson a három pont gombra a jobb felső sarokban, és válassza a "+ Multimédiás fájlok hozzáadása" lehetőséget. Válassza az "Az eszközön található fájlok" menüpontot, és koppintson a "Fájlok megnyitása..." gombra. Válassza ki a hozzáadni kívánt fájlokat és koppintson az "Open" gombra a megerősítéshez. Az alkalmazás átvizsgálja a kiválasztott fájlokat és hozzáadja őket a könyvtárához, metaadatok szerint rendezve.<br><br>
 
 **Helyi fájlok hozzáadása lejátszási listához**<br>
-Helyi fájlok lejátszási listához adásához nyissa meg a "Playlists" képernyőt és koppintson a további gombra a jobb felső sarokban. Válassza a "+ New Playlist" lehetőséget, adjon nevet az új lejátszási listának, és a következő képernyőn válassza a "Files on this device" opciót, majd koppintson az "Open Files..." gombra. Válassza ki a hozzáadni kívánt médiafájlokat és koppintson az "Open" gombra a megerősítéshez. A fájlok hozzáadódnak a lejátszási listájához, ahol a további gomb segítségével átrendezheti a számokat és egyéb műveleteket végezhet.<br><br>
+Helyi fájlok lejátszási listához adásához nyissa meg a "Lejátszási listák" képernyőt és koppintson a további gombra a jobb felső sarokban. Válassza a "+ Új lejátszási lista" lehetőséget, adjon nevet az új lejátszási listának, és a következő képernyőn válassza az "Az eszközön található fájlok" opciót, majd koppintson a "Fájlok megnyitása..." gombra. Válassza ki a hozzáadni kívánt médiafájlokat és koppintson az "Open" gombra a megerősítéshez. A fájlok hozzáadódnak a lejátszási listájához, ahol a további gomb segítségével átrendezheti a számokat és egyéb műveleteket végezhet.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan folytathatok egy lejátszási listát onnan, ahol abbahagytam?" closed="true" %}}
-Először győződjön meg róla, hogy a "Save Media Player State" engedélyezve van a Settings > Media Player > General menüben. Amikor átvált egy másik lejátszási listára és visszatér, négy műveletet fog látni a felső eszköztáron az albumborító alatt: "Search," "Continue Playback," "Play All" és "Shuffle All." Koppintson a "Continue Playback" gombra a lejátszási lista folytatásához az utoljára mentett állapotból és médiapozícióból.
+Először győződjön meg róla, hogy a "Lejátszási sor mentése" engedélyezve van a Beállítások > Multimédiás lejátszó > Általános menüben. Amikor átvált egy másik lejátszási listára és visszatér, négy műveletet fog látni a felső eszköztáron az albumborító alatt: "Keresés," "Lejátszás folytatása," "Összes lejátszása" és "Összes keverése." Koppintson a "Lejátszás folytatása" gombra a lejátszási lista folytatásához az utoljára mentett állapotból és médiapozícióból.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan vigyem át a videót a számítógépemről az Evervideóba?" closed="true" %}}
 Csatlakoztathatja számítógépét vagy személyes NAS-át SMB, WebDAV vagy DLNA protokollok használatával. Alternatívaként használja az iTunes fájlmegosztást a médiafájlok átviteléhez.<br><br>
 
-Számítógép csatlakoztatásához SMB protokollal koppintson a "Files" "Connect to cloud storage" → SMB elemre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben smb://computer-ip-address/shared-folder-name formátumban, adja meg a bejelentkezési nevet és jelszót, majd koppintson a "Done" gombra. Ha a kapcsolat sikeres, a csatlakoztatott tárhely megjelenik a "Cloud storage" részben.<br><br>
+Számítógép csatlakoztatásához SMB protokollal koppintson a "Fájlok" "Felhőtárhely csatlakoztatása" → SMB elemre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben smb://computer-ip-address/shared-folder-name formátumban, adja meg a bejelentkezési nevet és jelszót, majd koppintson a "Kész" gombra. Ha a kapcsolat sikeres, a csatlakoztatott tárhely megjelenik a "Felhőtárhely" részben.<br><br>
 
 Teljes útmutató itt érhető el:<br>
 [Fájlok átvitele számítógépről iPhone-ra SMB protokoll használatával](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 WebDAV protokoll esetén az összes lépés ugyanaz, kivéve az URL mezőt. Az URL-nek http://server-name vagy https://server-name formátumúnak kell lennie, ha a szerver támogatja az SSL-t.<br><br>
 
-A Wi-Fi Drive egy népszerű technológia, amely lehetővé teszi fájlok vezeték nélküli átvitelét számítógépről iOS eszközre asztali böngésző segítségével. Ehhez a funkcióhoz az eszköznek és a számítógépnek ugyanahhoz a Wi-Fi hálózathoz kell csatlakoznia. Nyissa meg a "Files" → "Computer" → "Connect using Wi-Fi" menüpontot és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt és adja meg az alkalmazásból kapott URL-t. Húzza és ejtse a fájlokat a számítógépéről a megnyitott weboldalra, és azok megjelennek az eszközön.<br>
+A Wi-Fi Drive egy népszerű technológia, amely lehetővé teszi fájlok vezeték nélküli átvitelét számítógépről iOS eszközre asztali böngésző segítségével. Ehhez a funkcióhoz az eszköznek és a számítógépnek ugyanahhoz a Wi-Fi hálózathoz kell csatlakoznia. Nyissa meg a "Fájlok" → "Számítógép" → "Csatlakozás Wi-Fi-n keresztül" menüpontot és engedélyezze a szervert. Ezután nyisson meg egy asztali böngészőt és adja meg az alkalmazásból kapott URL-t. Húzza és ejtse a fájlokat a számítógépéről a megnyitott weboldalra, és azok megjelennek az eszközön.<br>
 Részletesebb útmutató itt érhető el:<br>
 [Hogyan vigyünk át fájlokat vezeték nélkül számítógépről iPhone-ra WiFi-Drive segítségével](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -451,19 +451,19 @@ Részletes útmutató itt érhető el:<br>
 
 {{% ls-details title="Hogyan töltsek le videót?" closed="true" %}}
 Mielőtt letölthetne videót és offline nézheti, csatlakoztatnia kell egy felhőtárhelyet.<br>
-Egyszerűen nyissa meg a "Files" képernyőt és csatlakoztassa felhőtárhelyét.<br>
+Egyszerűen nyissa meg a "Fájlok" képernyőt és csatlakoztassa felhőtárhelyét.<br>
 Miután hozzáadta, letöltheti videóját a felhőből.<br><br>
 
 **Videó letöltése a felhőből**<br>
 – Nyissa meg a csatlakoztatott felhőtárhelyet.<br>
 – Navigáljon a letölteni kívánt mappán belülre.<br>
-– Koppintson a további műveletek gombra "..." a jobb felső sarokban és válassza a "Select" menüpontot.<br>
-– Válassza ki a letölteni kívánt fájlokat és koppintson a "Download" gombra.<br><br>
+– Koppintson a további műveletek gombra "..." a jobb felső sarokban és válassza a "Kiválasztás" menüpontot.<br>
+– Válassza ki a letölteni kívánt fájlokat és koppintson a "Letöltés" gombra.<br><br>
 
 **Offline mód engedélyezése Előadó/Lejátszási lista/Album számára**<br>
-– Nyissa meg az Artists/Albums/Playlists képernyőt<br>
-– Koppintson az "Offline mode" jelölőnégyzetre<br>
-– Az offline Előadó/Album/Lejátszási lista megjelenik a "Files" -> "Offline folders" részben.<br><br>
+– Nyissa meg az Előadók/Albumok/Lejátszási listák képernyőt<br>
+– Koppintson az "Offline mód" jelölőnégyzetre<br>
+– Az offline Előadó/Album/Lejátszási lista megjelenik a "Fájlok" -> "Offline mappák" részben.<br><br>
 
 {{% /ls-details %}}
 
@@ -477,13 +477,13 @@ Ez az alkalmazás támogatja az alapértelmezett **rendszer audiokodekeket** és
 Igen, az Evervideo támogatja a NAS kapcsolatokat **SMB**, **WebDAV** és **DLNA** protokollok használatával.<br><br>
 
 **NAS csatlakoztatása SMB protokollal:**<br>
-• Koppintson a **Files** -> **"Connect to cloud storage" → SMB** elemre.<br>
+• Koppintson a **Fájlok** -> **"Felhőtárhely csatlakoztatása" → SMB** elemre.<br>
 • Adja meg a NAS szerver IP-címét és a megosztott mappa nevét ebben a formátumban: `smb://your-ip/shared-folder`<br>
-• Válassza ki a protokoll verziót: **Auto**, **SMB1** vagy **SMB2**.<br>
+• Válassza ki a protokoll verziót: **Automatikus**, **SMB1** vagy **SMB2**.<br>
 • Adja meg bejelentkezési nevét és jelszavát (ha szükséges).<br>
-• Koppintson a **"Done"** gombra.<br><br>
+• Koppintson a **"Kész"** gombra.<br><br>
 
-Ha a kapcsolat sikeres, NAS-a megjelenik a **Cloud storage** részben.<br><br>
+Ha a kapcsolat sikeres, NAS-a megjelenik a **Felhőtárhely** részben.<br><br>
 
 **Csatlakozás WebDAV protokollon keresztül:**<br>
 • A lépések ugyanazok, mint az SMB esetében, de használjon WebDAV URL-t, például `http://your-server-name` vagy `https://your-server-name` SSL használata esetén.<br><br>
@@ -502,12 +502,12 @@ Ha a kapcsolat sikeres, NAS-a megjelenik a **Cloud storage** részben.<br><br>
 
 **Vezeték nélküli átvitel asztali böngészővel**<br>
 1. Indítsa el az alkalmazást: Nyissa meg az Evervideót.<br>
-2. Csatlakozzon Wi-Fi-n keresztül: Lépjen a Files → "Computer" → "Connect via Wi-Fi" menüpontra.<br>
+2. Csatlakozzon Wi-Fi-n keresztül: Lépjen a Fájlok → "Számítógép" → "Csatlakozás Wi-Fi-n keresztül" menüpontra.<br>
 3. (Opcionális) Adjon hozzá biztonságot: Adjon meg felhasználónevet és jelszót, ha szükséges.<br>
-4. Indítsa el a Wi-Fi Drive-ot: Koppintson a "Start Wi-Fi Drive" gombra és másolja ki a megadott URL-t.<br>
+4. Indítsa el a Wi-Fi Drive-ot: Koppintson a "Wi-Fi Drive indítása" gombra és másolja ki a megadott URL-t.<br>
 5. Nyisson meg egy böngészőt (Safari, Chrome, Opera, Firefox stb.) és adja meg az URL-t.<br>
 6. Használja a beépített fájlkezelőt fájlok feltöltéséhez, letöltéséhez, átnevezéséhez vagy törléséhez. Közvetlenül húzhatja és ejtheti a fájlokat iPhone-jára.<br>
-7. Ha végzett, koppintson a "Stop Wi-Fi Drive" gombra iPhone-ján.<br><br>
+7. Ha végzett, koppintson a "Wi-Fi Drive leállítása" gombra iPhone-ján.<br><br>
 
 Megjegyzés: A legjobb teljesítmény érdekében győződjön meg róla, hogy a JavaScript engedélyezve van és a legújabb böngészőverziót használja.<br><br>
 
@@ -540,22 +540,22 @@ Megjegyzés: A legjobb teljesítmény érdekében győződjön meg róla, hogy a
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Ez az útmutató segít a legtöbbet kihozni az Evervideóból iPhone-on, iPaden vagy Mac-en. Tanuld meg, hogyan streamelhetsz videókat felhőtárhelyekről és NAS-ról, hogyan használhatod a Kép a képben módot, hogyan kezelheted a feliratokat, és hogyan állíthatod be az audio- és video-hangszínszabályzókat. Az Evervideo teljes kontrollt ad neked a teljes videógyűjteményed felett – bármilyen forrásból – egyetlen egyszerű alkalmazásban.
+  Ez az útmutató segít a legtöbbet kihozni az Evervideóból iPhone-on, iPaden vagy Mac-en. Ismerje meg, hogyan streamelhet videókat felhőtárhelyekről és NAS-ról, hogyan használhatja a Kép a képben módot, hogyan kezelheti a feliratokat, és hogyan állíthatja be az audio- és video-hangszínszabályzókat. Az Evervideo teljes kontrollt ad Önnek teljes videógyűjteménye felett – bármilyen forrásból – egyetlen egyszerű alkalmazásban.
   {{< /ls-info-paragraph >}}
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="location-marker" title="Navigáció" subtitle="Tanuld meg, hogyan navigálj az Evervideóban az iPhone fülsorával vagy az iPad és Mac bal oldali menüjével, valamint a kompakt, mindig látható videolejátszóval." link="/docs/guide/evervideo/evervideo-guide-navigation" >}}
+  {{< ls-feature-card icon="location-marker" title="Navigáció" subtitle="Ismerje meg, hogyan navigálhat az Evervideóban az iPhone fülsorával vagy az iPad és Mac bal oldali menüjével, valamint a kompakt, mindig látható videolejátszóval." link="/docs/guide/evervideo/evervideo-guide-navigation" >}}
 
-  {{< ls-feature-card icon="folder" title="Fájlok" subtitle="Csatlakoztass felhőfiókokat, NAS megosztásokat, médiakiszolgálókat (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP-streameket és helyi fájlokat egyetlen egyesített fülön." link="/docs/guide/evervideo/evervideo-guide-files" >}}
+  {{< ls-feature-card icon="folder" title="Fájlok" subtitle="Csatlakoztasson felhőfiókokat, NAS megosztásokat, médiakiszolgálókat (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP-streameket és helyi fájlokat egyetlen egyesített fülön." link="/docs/guide/evervideo/evervideo-guide-files" >}}
 
-  {{< ls-feature-card icon="library" title="Médiakönyvtár" subtitle="Rendezd és fedezd fel videóidat és zenédet albumok, műfajok, legutóbbiak és kedvencek szerint – beleértve az iOS Fotók könyvtárát és az Apple Music könyvtárát is." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
+  {{< ls-feature-card icon="library" title="Médiakönyvtár" subtitle="Rendezze és fedezze fel videóit és zenéjét albumok, műfajok, legutóbbiak és kedvencek szerint – beleértve az iOS Fotók könyvtárát és az Apple Music könyvtárát is." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Lejátszási listák" subtitle="Hozz létre és rendezz lejátszási listákat videókhoz, zenéhez, sorozatokhoz vagy kurzusokhoz, és importálj M3U / M3U8 / CUE fájlokat." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Lejátszási listák" subtitle="Hozzon létre és rendezzen lejátszási listákat videókhoz, zenéhez, sorozatokhoz vagy kurzusokhoz, és importáljon M3U / M3U8 / CUE fájlokat." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Médialejátszó" subtitle="Vezéreld a lejátszást, a sort, a Kép a képben módot, az audio- és videosávokat, az elsődleges és másodlagos feliratokat, valamint az audio- és video-hangszínszabályzókat." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Médialejátszó" subtitle="Vezérelje a lejátszást, a sort, a Kép a képben módot, az audio- és videosávokat, a beágyazott és külső feliratokat, valamint az audio- és video-hangszínszabályzókat." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
-  {{< ls-feature-card icon="adjustments" title="Beállítások" subtitle="Szabd személyre az Evervideo megjelenését, dekódolóját, hangszínszabályzóit, feliratait, widgetjeit, nyelvét, jelszavát, biztonsági mentését és teljesítménybeállításait." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
+  {{< ls-feature-card icon="adjustments" title="Beállítások" subtitle="Szabja személyre az Evervideo megjelenését, dekódolóját, hangszínszabályzóit, feliratait, widgetjeit, nyelvét, jelszavát, biztonsági mentését és teljesítménybeállításait." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 
 {{< /cards >}}
 

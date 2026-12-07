@@ -27,7 +27,7 @@ Mappen Dokumenter deles som standard, når du slår deling til, så alt, du gemm
 - **Ny mappe** - opret en mappe for at organisere dine filer.
 - **Omdøb** - skift navn på en fil eller mappe.
 - **Flyt** - flyt elementer til en anden mappe.
-- **Kopier** - kopier elementer til en anden mappe.
+- **Kopiér** - kopier elementer til en anden mappe.
 - **Upload** - send elementer til en enhed, du er forbundet til på fanen Enheder.
 - **Åbn i** - giv en fil videre til en anden app via systemets delingsark.
 - **Slet** - fjern elementer. Som standard havner slettede elementer i en papirkurv, hvorfra de kan gendannes; du kan slå øjeblikkelig sletning til i Indstillinger (se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access)).
@@ -46,11 +46,11 @@ Zip-pakning og udpakning viser en statuslinje, du kan annullere. Når den nye ma
 
 Du kan arbejde med mapper, der ligger andre steder på din enhed, ikke kun appens egen mappe Dokumenter.
 
-1. I mappen Dokumenter åbner du •••-menuen og vælger **Forbind mappe**.
+1. I mappen Dokumenter åbner du •••-menuen og vælger **Tilslut mappe**.
 2. Vælg en mappe hvor som helst på din enhed.
 3. Den vises øverst på fanen Dokumenter med mærket **Forbundet**.
 
-Forbundne mapper kan både læses og skrives til og kan deles over netværket som enhver anden mappe. For at fjerne en mappe åbner du dens **Info** og vælger **Frakobl** - det ophæver kun forbindelsen; mappen og dens filer bliver på din enhed.
+Forbundne mapper kan både læses og skrives til og kan deles over netværket som enhver anden mappe. For at fjerne en mappe åbner du dens menu med flere handlinger (•••) og vælger **Frakobl mappe** - det ophæver kun forbindelsen; mappen og dens filer bliver på din enhed.
 
 ## Scan dokumenter til PDF
 
@@ -66,9 +66,9 @@ Scanning kræver en enhed med et rigtigt kamera. Du kan derefter dele PDF-filen 
 
 Everdisk indeholder en indbygget pakke af **PDF-værktøjer** til at arbejde med PDF-filer. Åbn en hvilken som helst PDF-fils menu med flere handlinger (•••) - eller dens **Info**-skærm - på fanen Dokumenter, og tryk på **PDF-værktøjer**. Skærmen viser PDF-filens miniature og sidetal og samler værktøjerne i tre områder. Hvis PDF-filen er beskyttet med adgangskode, beder Everdisk først om dens adgangskode. PDF-værktøjerne er gratis.
 
-**Optimér**
+**Optimer**
 
-- **Komprimer** - gør PDF-filen mindre. Everdisk viser den aktuelle størrelse og en anslået resulterende størrelse for hver mulighed. **Standard** holder teksten markerbar og komprimerer kun billederne på ny; **Høj**, **Middel**, **Lille** og **Mindst** gengiver siderne som billeder i lavere opløsning (bedst til scanninger og fotos, men teksten kan ikke længere markeres).
+- **Komprimér** - gør PDF-filen mindre. Everdisk viser den aktuelle størrelse og en anslået resulterende størrelse for hver mulighed. **Standard** holder teksten markerbar og komprimerer kun billederne på ny; **Høj**, **Middel**, **Lille** og **Mindst** gengiver siderne som billeder i lavere opløsning (bedst til scanninger og fotos, men teksten kan ikke længere markeres).
 - **Tekstgenkendelse (OCR)** - genkend teksten i PDF-filen. Vælg **Søgbar PDF** for at tilføje et skjult tekstlag, så dokumentet kan søges i, og teksten kan markeres (siderne ser identiske ud), eller **Tekstfil (.txt)** for kun at gemme den genkendte tekst ved siden af PDF-filen.
 - **Fladgør** - brænd anmærkninger og indtastninger i formularfelter fast på siden, så de ikke længere kan redigeres. Det færdiggør også signaturer, fremhævninger og stempler.
 
@@ -87,7 +87,7 @@ For at anmærke en PDF-fil (eller et foto) skal du bare **trykke på den** på f
 
 ## Vælg flere elementer på én gang
 
-Slå **markeringstilstand** (Vælg) til for at handle på mange elementer samtidig. Der vises afkrydsningsfelter ved siden af hvert element, og en bjælke i bunden tilbyder **Flyt**, **Kopier**, **Upload**, **Arkivér**, **Åbn i** og **Slet** for alt, hvad du har valgt. Brug **Vælg alle** eller **Fravælg alle** for at gå hurtigere til værks.
+Slå **markeringstilstand** (Vælg) til for at handle på mange elementer samtidig. Der vises afkrydsningsfelter ved siden af hvert element, og en bjælke i bunden tilbyder **Flyt**, **Kopiér**, **Upload**, **Arkivér**, **Åbn i** og **Slet** for alt, hvad du har valgt. Brug **Vælg alle** eller **Fravælg alle** for at gå hurtigere til værks.
 
 ## Filinfo
 

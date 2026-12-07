@@ -85,7 +85,7 @@ Gerekli uygulamayı yüklediğinize göre, müzik akışı için iCloud Drive'ı
 **iOS için:**
 
 1. Uygulamayı açın ve „Bağlantılar" sekmesine gidin.
-2. „Bir bulut servisi bağla" seçeneğine dokunun.
+2. „Bulut depolama hizmeti bağla" seçeneğine dokunun.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="bir bulut servisi bağla" width="400" >}}
 
@@ -101,7 +101,7 @@ Gerekli uygulamayı yüklediğinize göre, müzik akışı için iCloud Drive'ı
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="icloud drive klasöründe dosya seçimi" width="400"  >}}
 
-6. Klasörü seçtikten sonra „Bulut Servisleri" bölümünde görünecektir.
+6. Klasörü seçtikten sonra „Bulut Depolama" bölümünde görünecektir.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="bağlantılar ekranında bağlı icloud drive klasörü" width="400"  >}}
 
@@ -116,7 +116,7 @@ Gerekli uygulamayı yüklediğinize göre, müzik akışı için iCloud Drive'ı
 **MacOS için:**
 
 1. Uygulamayı başlatın ve sol kenar çubuğunda „Tüm Bağlantılar"a tıklayın.
-2. Bir bulut servisi eklemeye başlamak için „Bir bulut servisi bağla"yı seçin.
+2. Bir bulut depolama eklemeye başlamak için „Bulut depolama hizmeti bağla"yı seçin.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="mac ekranında tüm bağlantılar menü öğesi" width="600"  >}}
 
@@ -136,7 +136,7 @@ Gerekli uygulamayı yüklediğinize göre, müzik akışı için iCloud Drive'ı
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="icloud drive klasöründe dosya seçimi" width="600"  >}}
 
-7. Seçilen klasör artık „Tüm Bağlantılar" ekranında „Bulut Servisleri" bölümünde görünecektir.
+7. Seçilen klasör artık „Tüm Bağlantılar" ekranında „Bulut Depolama" bölümünde görünecektir.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="bağlı icloud drive klasörüyle tüm bağlantılar ekranı" width="600"  >}}
 
@@ -144,7 +144,7 @@ Gerekli uygulamayı yüklediğinize göre, müzik akışı için iCloud Drive'ı
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_fd3f7b232d6042808cc01293e49fb104~mv2.webp" alt="icloud drive klasör içeriği" width="600"  >}}
 
-9. Tam ekran ses çaları açmak için sol kenar çubuğunda „Ses çalar"a dokunun.
+9. Tam ekran ses çaları açmak için sol kenar çubuğunda „Ses oynatıcı"ya dokunun.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_0e45427ecccd4ba79b290f78bbdc3fd6~mv2.webp" alt="mac'te tam ekran ses çalar" width="600"  >}}
 
@@ -152,11 +152,11 @@ Bu adımları izleyerek müziğinizi doğrudan iCloud Drive'dan dinleyebilir, do
 
 ## iCloud Drive'dan Müzik Kütüphanesine Şarkı Ekleme
 
-iCloud Drive'ınızdaki şarkıları „Müzik Kütüphanesi"ne de ekleyebilirsiniz ve uygulama parça meta verilerini okumayı tamamladıktan sonra tüm parçalar Sanatçı, Albüm, Tür ve Besteci'ye göre gruplandırılacaktır.
+iCloud Drive'ınızdaki şarkıları „Kütüphane"ye de ekleyebilirsiniz ve uygulama parça meta verilerini okumayı tamamladıktan sonra tüm parçalar Sanatçı, Albüm, Tür ve Besteci'ye göre gruplandırılacaktır.
 
-1. „Müzik Kütüphanesi"ne müzik eklemek için sol kenar çubuğunda „Tüm Müzik Kütüphanesi" menü öğesini seçin.
-2. „Müzik Kütüphanesi" ekranının sağ üst köşesindeki üç noktaya dokunun.
-3. Dosya seçiciyi açmak için „+ Müzik ekle" menü öğesini seçin.
+1. „Kütüphane"ye müzik eklemek için sol kenar çubuğunda „Tüm kütüphane" menü öğesini seçin.
+2. „Kütüphane" ekranının sağ üst köşesindeki üç noktaya dokunun.
+3. Dosya seçiciyi açmak için „+ Dosya ekle" menü öğesini seçin.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="kütüphaneye müzik ekleme" caption="Kütüphaneye müzik ekleme" width="600" >}}
 
@@ -179,7 +179,7 @@ iCloud dosyalarını bir çalma listesine ekleyebilir ve şarkı sırasını de�
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="çalma listesine şarkı ekleme" caption="Çalma listesine şarkı ekleme" width="600" >}}
 
-5. Sonraki ekranda çalma listesine eklemek istediğiniz dosyaları seçin ve seçimi onaylamak için „Tamamlandı" düğmesine dokunun.
+5. Sonraki ekranda çalma listesine eklemek istediğiniz dosyaları seçin ve seçimi onaylamak için „Bitti" düğmesine dokunun.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="çalma listesi için şarkı seçimi" caption="Çalma listesi için şarkı seçimi" width="600" >}}
 
@@ -187,15 +187,15 @@ iCloud dosyalarını bir çalma listesine ekleyebilir ve şarkı sırasını de�
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="icloud drive şarkıları eklenmiş çalma listesi" caption="iCloud Drive şarkıları eklenmiş çalma listesi" width="600" >}}
 
-Uygulama Ayarlar'da „Ses çalar durumunu kaydet" seçeneğini etkinleştirdiyseniz, çalma konumu uygulama açılışları arasında tüm klasörleriniz/albümleriniz/çalma listeleriniz için kaydedilecektir. Çalma konumunu geri yüklemek için bir çalma listesi açın ve „Çalmaya devam et" düğmesine dokunun.
+Uygulama Ayarlar'da „Oynatma kuyruğunu kaydet" seçeneğini etkinleştirdiyseniz, çalma konumu uygulama açılışları arasında tüm klasörleriniz/albümleriniz/çalma listeleriniz için kaydedilecektir. Çalma konumunu geri yüklemek için bir çalma listesi açın ve „Oynatmaya devam et" düğmesine dokunun.
 
-„Tümünü çal" — yeni bir ses çalar kuyruğu başlatır ve şarkılar ilk şarkıdan itibaren sırayla çalınır (karıştırma modu devre dışıysa).
+„Tümünü Oynat" — yeni bir ses çalar kuyruğu başlatır ve şarkılar ilk şarkıdan itibaren sırayla çalınır (karıştırma modu devre dışıysa).
 
 „Tümünü karıştır" — yeni bir ses çalar kuyruğu başlatır ve çalmaya başlamadan önce bu çalma listesindeki tüm şarkıları karıştırır.
 
 ## Akış Sorunlarını Giderme
 
-Bazen iCloud klasörünüzden müzik akışı yaparken sorunlarla karşılaşabilirsiniz. Bu durumda ses çalar önbelleğini etkinleştirmenizi öneriyoruz. Bu özellik, mevcut şarkı çalınırken bir sonraki şarkıyı önceden indirecek ve kesintisiz geçişler sağlayacaktır. Ses çalar önbelleğini etkinleştirmek için Ayarlar -> Ses Çalar -> Ses Çalar Önbelleği -> Etkinleştir yolunu izleyin. Eski parçaların silinmesi ve önbelleğin cihazınızdaki sınır dahilinde kalması için önbellek boyutunu da ayarlayabilirsiniz.
+Bazen iCloud klasörünüzden müzik akışı yaparken sorunlarla karşılaşabilirsiniz. Bu durumda ses çalar önbelleğini etkinleştirmenizi öneriyoruz. Bu özellik, mevcut şarkı çalınırken bir sonraki şarkıyı önceden indirecek ve kesintisiz geçişler sağlayacaktır. Ses çalar önbelleğini etkinleştirmek için Ayarlar -> Ses Oynatıcı -> Oynatma Önbelleği yolunu izleyin ve Oynatma Önbelleği'ni açın. Eski parçaların silinmesi ve önbelleğin cihazınızdaki sınır dahilinde kalması için önbellek boyutunu da ayarlayabilirsiniz.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="ayarlarda ses çalar önbelleğini etkinleştirme" caption="Ayarlarda ses çalar önbelleğini etkinleştirme" width="600" >}}
 

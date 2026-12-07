@@ -20,7 +20,7 @@ Ako ste novi korisnik ili želite saznati više, naši vodiči i često postavlj
   {{< ls-card icon="light-bulb" link="/docs/howto" title="Upute" >}}
 {{< /cards >}}
 
-- **Korisnički vodič** pomaže vam instalirati, konfigurirati i maksimalno iskoristiti naše aplikacije.
+- **Korisnički priručnik** pomaže vam instalirati, konfigurirati i maksimalno iskoristiti naše aplikacije.
 - **Često postavljana pitanja** pokrivaju najčešće upite koje primamo, štedite vam vrijeme.
 - **Upute** pružaju korak-po-korak upute za specifične zadatke i značajke — savršene za brzo pregledavanje ili rješavanje problema.
 

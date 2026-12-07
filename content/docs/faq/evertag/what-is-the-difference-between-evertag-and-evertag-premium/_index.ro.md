@@ -55,10 +55,10 @@ Odată ce vă actualizați aplicația, veți vedea ecranul de stare Premium cu d
 - Editare în lot a mai multor fișiere
 - Corectați problemele de codificare
 - Conexiuni nelimitate la stocare cloud
-- Preferințe nelimitate
+- Favorite nelimitate
 - Căutări nelimitate de etichete
 - Căutări nelimitate de coperți de album
-- Personalizare completă a interfeței, inclusiv pictogramă și temă
+- Personalizare completă a interfeței, inclusiv teme
 
 | Descriere funcționalitate                                                      | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Odată ce vă actualizați aplicația, veți vedea ecranul de stare Premium cu d
 | Fișiere pe care le puteți marca ca favorite                                    | 10           | Nelimitat       |
 | Căutări automate zilnice de etichete audio (MusicBrainz)                       | 20           | Nelimitat       |
 | Căutări automate zilnice de coperți de album                                   | 20           | Nelimitat       |
-| Personalizare completă (pictogramă aplicație personalizată, teme, aspect)      | Nu           | Da              |
+| Personalizare completă (teme, aspect)      | Nu           | Da              |
 
-
-## Încercați Premium gratuit
-
-Puteți face upgrade la versiunea Premium gratuit, dar pentru o perioadă limitată, folosind meniul 'Încercați premium gratuit'. Urmăriți o reclamă sau spuneți prietenilor despre această aplicație pentru a obține versiunea Premium gratuit.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Ce să Alegeți?
 

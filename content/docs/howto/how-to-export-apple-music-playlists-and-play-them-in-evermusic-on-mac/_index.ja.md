@@ -76,7 +76,7 @@ Mac App Storeからいずれかのアプリをダウンロードします：
   {{< ls-card title="" subtitle="Evermusicでプレイリストを開く" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-**追加**ボタンをタップし、**プレイリストをインポート**を選択します。
+**追加する**ボタンをタップし、**プレイリストをインポート**を選択します。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusicでプレイリストをインポート" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -141,7 +141,7 @@ EvermusicとFlacboxは高度なプレイリスト管理機能を提供してい�
 {{< /cards >}}
 
 **アーカイブに追加**を選択した後、アプリがプレイリストを処理する間しばらく待ちます。  
-アーカイブが完了すると、**成功アラート**が表示されます。**ファイルを表示**をタップして、新しく作成されたZIPアーカイブを表示させます。
+アーカイブが完了すると、**成功アラート**が表示されます。**ファイルを表示する**をタップして、新しく作成されたZIPアーカイブを表示させます。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="アーカイブ完了" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}

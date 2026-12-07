@@ -28,42 +28,42 @@ authors:
 - DJ 風格的播放清單
 - 連續背景收聽
 
-您可以將交叉淡入淡出時長設定為 **3 到 15 秒**，也可以完全關閉。
+你可以將交叉淡入淡出時長設定為 **3 到 15 秒**，也可以完全關閉。
 
-`Settings → Audio Player → Crossfade Playback`
+`設定 → 音訊播放器 → 交叉淡入淡出播放`
 
 ### 重新設計的音樂庫
 
 音樂庫介面已重建，更快速、更清晰：
 
 - 在更簡潔的佈局中瀏覽歌曲、藝人和專輯
-- 將新曲目上傳到雲端儲存後，點擊 **Synchronization** 按鈕重新整理
+- 將新曲目上傳到雲端儲存後，點擊 **同步** 按鈕重新整理
 - 按名稱、大小、曲目編號、專輯或藝人排序
 - 調整**中繼資料掃描速度**以平衡效能和電池續航
 
-`Settings → Music Library → Metadata Reading`
+`設定 → 資料庫 → 中繼資料掃描`
 
 ### 音樂庫備份和還原
 
-一鍵保護您的音樂資料：
+一鍵保護你的音樂資料：
 
 - 備份播放清單、歌曲中繼資料、封面和應用程式設定
 - 將單一封存檔案儲存到已連接的雲端儲存
 - 在任何裝置上一鍵還原所有內容
 
-`Settings → Backup & Restore`
+`設定 → 備份與還原`
 
 ### 增強的音訊播放器佇列
 
 新的佇列控制提供更大的彈性：
 
-- **Play Next** — 在目前曲目之後插入一首歌
-- **Play Later** — 將歌曲新增到佇列末尾
+- **下一首播放** — 在目前曲目之後插入一首歌
+- **稍後播放** — 將歌曲新增到佇列末尾
 - 透過簡單手勢重新排列或移除曲目
 
 ### iPod 音樂庫整合
 
-直接從 Evermusic 主畫面瀏覽您的 iPod 音樂庫。您可以將 iPod 曲目新增到播放佇列或將其複製到應用程式的 Files 部分。
+直接從 Evermusic 主畫面瀏覽你的 iPod 音樂庫。你可以將 iPod 曲目新增到播放佇列或將其複製到應用程式的 Files 部分。
 
 可用分類：
 
@@ -78,9 +78,9 @@ authors:
 
 ### 改進的標籤編輯器
 
-**Audio Tags Editor** 現在更可靠地處理中繼資料修正：
+**音訊標籤編輯器** 現在更可靠地處理中繼資料修正：
 
-- 使用 **Identify** 操作掃描檔案名稱並自動更新 ID3 標籤
+- 使用 **自動搜尋音訊標籤** 操作掃描檔案名稱並自動更新 ID3 標籤
 - 修復損壞的中繼資料或批次新增遺失的專輯資訊
 
 [從 App Store 下載 Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198)，立即試用這些功能。
@@ -90,19 +90,19 @@ authors:
 ## 常見問題
 
 {{% ls-details title="Evermusic 中的交叉淡入淡出播放是什麼？" closed="true" %}}
-交叉淡入淡出播放將一首曲目的結尾與下一首的開頭混合，創造無縫過渡。您可以在 Settings → Audio Player → Crossfade Playback 中將時長設定為 3 到 15 秒。
+交叉淡入淡出播放將一首曲目的結尾與下一首的開頭混合，創造無縫過渡。你可以在設定 → 音訊播放器 → 交叉淡入淡出播放中將時長設定為 3 到 15 秒。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以將 Evermusic 播放清單備份到雲端儲存嗎？" closed="true" %}}
-可以。Evermusic 3.1 允許您將整個音樂庫——包括播放清單、中繼資料、封面和設定——備份到任何已連接的雲端服務，儲存為單一檔案。
+可以。Evermusic 3.1 允許你將整個音樂庫——包括播放清單、中繼資料、封面和設定——備份到任何已連接的雲端服務，儲存為單一檔案。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 支援 iPod 音樂庫瀏覽嗎？" closed="true" %}}
-支援。您可以直接從 Evermusic 主畫面按播放清單、專輯、藝人和類型瀏覽 iPod 音樂庫，並將曲目新增到佇列。
+支援。你可以直接從 Evermusic 主畫面按播放清單、專輯、藝人和類型瀏覽 iPod 音樂庫，並將曲目新增到佇列。
 {{% /ls-details %}}
 
 {{% ls-details title="如何修復 Evermusic 中不正確的歌曲標籤？" closed="true" %}}
-使用內建的 Tags Editor 並點擊 Identify 操作。Evermusic 會掃描您的檔案名稱並自動用修正後的中繼資料更新 ID3 標籤。
+使用內建的 Tags Editor 並點擊「自動搜尋音訊標籤」操作。Evermusic 會掃描你的檔案名稱並自動用修正後的中繼資料更新 ID3 標籤。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 支援哪些雲端服務？" closed="true" %}}

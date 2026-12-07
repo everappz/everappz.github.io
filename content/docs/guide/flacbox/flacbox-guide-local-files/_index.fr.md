@@ -63,9 +63,9 @@ Vous pouvez marquer des fichiers ou des dossiers comme favoris et y accéder dan
 La barre d'outils supérieure, située sous la barre de navigation, propose plusieurs actions :
 
 - **Rechercher** — effectuer une recherche dans le dossier actuel.
-- **Reprendre la lecture** — si activée dans les paramètres de l'application, cette fonctionnalité restaure la file de l'audio player et la dernière position média pour le dossier actuel, vous permettant de reprendre là où vous vous étiez arrêté.
-- **Tout lire** — parcourir le dossier actuel et ses sous-dossiers, puis ajouter les fichiers à la file de l'audio player dans l'ordre de tri actuel.
-- **Tout mélanger** — similaire à Tout lire, mais mélange les fichiers avant de les ajouter à la file de l'audio player.
+- **Continuer la lecture** — si activée dans les paramètres de l'application, cette fonctionnalité restaure la file de l'audio player et la dernière position média pour le dossier actuel, vous permettant de reprendre là où vous vous étiez arrêté.
+- **Lire tout** — parcourir le dossier actuel et ses sous-dossiers, puis ajouter les fichiers à la file de l'audio player dans l'ordre de tri actuel.
+- **Tout lire en aléatoire** — similaire à Lire tout, mais mélange les fichiers avant de les ajouter à la file de l'audio player.
 
 Vous pouvez afficher ou masquer la barre d'outils supérieure avec un geste de balayage vers le bas.
 
@@ -77,9 +77,9 @@ Dans l'écran Fichiers locaux, vous rencontrerez plusieurs dossiers spéciaux qu
 
 Tous les fichiers téléchargés depuis un service de stockage en nuage apparaîtront ici par défaut. Vous pouvez personnaliser ce comportement dans Paramètres → Gestionnaire de fichiers → Enregistrer les fichiers téléchargés dans.
 
-## Audio Player
+## Mise en cache de la lecture
 
-Il s'agit du dossier de cache de l'audio player. Par défaut, l'audio player télécharge les prochaines chansons de la file de lecture pour appliquer le fondu enchaîné et optimiser la lecture. Vous pouvez désactiver le cache de l'audio player dans les paramètres de l'application ou simplement supprimer ce dossier des Fichiers locaux pour libérer de l'espace.
+Il s'agit du dossier de cache de l'audio player. Par défaut, l'audio player télécharge les prochaines chansons de la file de lecture pour optimiser la lecture. Vous pouvez désactiver le cache de l'audio player dans les paramètres de l'application ou simplement supprimer ce dossier des Fichiers locaux pour libérer de l'espace.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Affiche les fichiers et dossiers stockés dans le répertoire Documents de l'app
 
 ### Fichiers sur cet iPhone / iPad / Mac
 
-Affiche les fichiers situés sur votre appareil mais dans d'autres applications. Vous pouvez les importer dans cette application à l'aide du sélecteur de fichiers système. Pour activer le sélecteur, choisissez **Ouvrir des fichiers…** pour sélectionner des fichiers ou **Ouvrir des dossiers…** pour sélectionner des dossiers. Des instructions détaillées sur l'importation de musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Affiche les fichiers situés sur votre appareil mais dans d'autres applications. Vous pouvez les importer dans cette application à l'aide du sélecteur de fichiers système. Pour activer le sélecteur, choisissez **Ouvrir les fichiers…** pour sélectionner des fichiers ou **Ouvrir les dossiers…** pour sélectionner des dossiers. Des instructions détaillées sur l'importation de musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — Dossiers de l'appareil connecté" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide à son contenu. Utilisez l'élément de menu **Connecter un dossier** et choisissez un dossier situé sur votre appareil. Appuyez sur **Fait**, et l'application crée un lien vers ce dossier avec accès en lecture / écriture, vous permettant de gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton **Plus d'actions** et choisissez **Se déconnecter**.
+Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide à son contenu. Utilisez l'élément de menu **Connecter un dossier** et choisissez un dossier situé sur votre appareil. Appuyez sur **OK**, et l'application crée un lien vers ce dossier avec accès en lecture / écriture, vous permettant de gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton **Plus d'actions** et choisissez **Déconnecter le dossier**.
 
 ## Importer des fichiers depuis des clés USB connectées
 
@@ -128,10 +128,10 @@ Si vous devez modifier plusieurs fichiers, activez le mode de sélection en appu
 
 - **Lire ensuite** — ajouter les fichiers ou dossiers sélectionnés en haut de la file de l'audio player dans l'ordre de tri actuel.
 - **Lire plus tard** — ajouter les fichiers ou dossiers sélectionnés en bas de la file de l'audio player dans l'ordre de tri actuel.
-- **Ajouter à la bibliothèque musicale** — inclure les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
-- **Ajouter à une liste de lecture** — ajouter les fichiers ou dossiers sélectionnés à une liste de lecture.
+- **Ajouter à la bibliothèque** — inclure les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
+- **Ajouter à la playlist** — ajouter les fichiers ou dossiers sélectionnés à une liste de lecture.
 - **Copier** — créer une copie du fichier ou du dossier sélectionné.
-- **Téléverser** — téléverser le fichier ou le dossier sélectionné vers un stockage distant.
+- **Envoyer** — téléverser le fichier ou le dossier sélectionné vers un stockage distant.
 - **Déplacer** — déplacer le fichier ou le dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Renommer** — modifier le nom du fichier ou du dossier sélectionné.
 - **Supprimer** — supprimer le fichier ou le dossier sélectionné de l'appareil. **Cette action est irréversible.**
@@ -144,17 +144,17 @@ Si vous devez modifier plusieurs fichiers, activez le mode de sélection en appu
 
 Pour chaque fichier ou dossier de l'application, plusieurs actions sont disponibles en appuyant sur le bouton **Plus** **«&nbsp;...&nbsp;»**. Si vous ne voyez pas toutes les actions, faites défiler vers le bas pour les afficher :
 
-- **Tout lire** — remplacer la file de l'audio player par les éléments du dossier sélectionné.
+- **Lire tout** — remplacer la file de l'audio player par les éléments du dossier sélectionné.
 - **Lire ensuite** — ajouter le fichier ou le dossier en haut de la file de l'audio player.
 - **Lire plus tard** — ajouter le fichier ou le dossier en bas de la file de l'audio player.
-- **Ajouter à la bibliothèque musicale** — inclure les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
-- **Ajouter à une liste de lecture** — ajouter le fichier ou le dossier à une liste de lecture. Si vous créez une liste de lecture à partir d'un dossier, un nom lui sera automatiquement attribué.
+- **Ajouter à la bibliothèque** — inclure les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
+- **Ajouter à la playlist** — ajouter le fichier ou le dossier à une liste de lecture. Si vous créez une liste de lecture à partir d'un dossier, un nom lui sera automatiquement attribué.
 - **Ajouter aux favoris** — marquer les fichiers ou dossiers sélectionnés comme favoris.
 - **Modifier les balises audio** — ouvrir l'éditeur de balises intégré pour modifier les balises audio du fichier sélectionné.
 - **Renommer** — modifier le nom du fichier ou du dossier sélectionné.
 - **Déplacer** — déplacer le fichier ou le dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Copier** — créer une copie du fichier ou du dossier sélectionné.
-- **Téléverser** — téléverser le fichier ou le dossier sélectionné vers un stockage distant.
+- **Envoyer** — téléverser le fichier ou le dossier sélectionné vers un stockage distant.
 - **Ajouter à l'archive** — regrouper le fichier ou le dossier dans un seul fichier ZIP (fonctionnalité Premium).
 - **Afficher dans le Finder** — pour les fichiers importés depuis votre Mac, cette action révèle le répertoire dans le Finder contenant le fichier.
 - **Ouvrir dans** — exporter le fichier vers une autre application.

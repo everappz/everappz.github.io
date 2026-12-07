@@ -92,7 +92,7 @@ DLNA (Digital Living Network Alliance) es una herramienta potente que te permite
 
 ## Conclusión
 
-Con el servidor multimedia DLNA en Windows 10 y Evermusic en tu iPhone, puedes disfrutar de streaming de música fluido desde tu computadora a tu dispositivo móvil. ¡Adiós a las limitaciones de almacenamiento y bienvenida la música bajo demanda!
+Con el servidor multimedia DLNA en Windows 10 y Evermusic en tu iPhone, puedes disfrutar de streaming de música fluido desde tu ordenador a tu dispositivo móvil. ¡Adiós a las limitaciones de almacenamiento y bienvenida la música bajo demanda!
 
 ## Preguntas frecuentes
 

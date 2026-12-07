@@ -95,7 +95,7 @@ Evermusic 9.0 adds a customizable tab bar and sidebar you can reorder and edit, 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I customize the tab bar and sidebar in Evermusic?" closed="true" %}}
-Open the user interface settings, then choose which items appear in the tab bar and the sidebar and drag them into the order you want. You can add extra items so your favorite screens are one tap away, and you can collapse or expand the Connect, Local Files, Media Library, and Settings sections. The player and the core screens always stay available, so you can rearrange things freely without losing access to anything.
+Open Settings → Personalization, then choose which items appear in the tab bar and the sidebar and drag them into the order you want. You can add extra items so your favorite screens are one tap away, and you can collapse or expand the Connect, Local Files, Media Library, and Settings sections. The player and the core screens always stay available, so you can rearrange things freely without losing access to anything.
 {{% /ls-details %}}
 
 {{% ls-details title="What does minimize the tab bar on scroll do?" closed="true" %}}

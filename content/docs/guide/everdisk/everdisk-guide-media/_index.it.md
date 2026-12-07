@@ -12,7 +12,7 @@ Everdisk riproduce i tuoi contenuti multimediali sul dispositivo e condivide in 
 
 ## Condividere tutta la libreria di foto e musica
 
-Nella schermata [Condivisione](/docs/guide/everdisk/everdisk-guide-sharing), sotto **Cosa condividere**, puoi attivare **Consenti l'accesso a tutta la libreria Foto** e **Consenti l'accesso a tutta la libreria Musica**. Una volta avviata la condivisione, ogni album e brano diventa disponibile su tutti e cinque i server: su una TV, in un browser, su un'unità di rete (WebDAV o SMB) o in un'app per file. Puoi anche selezionare a mano solo determinate foto, video o brani con **Aggiungi foto** e **Aggiungi brani**.
+Nella schermata [Condivisione](/docs/guide/everdisk/everdisk-guide-sharing), sotto **Cosa condividere**, puoi attivare **Consenti l'accesso a tutta la libreria foto** e **Consenti l'accesso a tutta la libreria musicale**. Una volta avviata la condivisione, ogni album e brano diventa disponibile su tutti e cinque i server: su una TV, in un browser, su un'unità di rete (WebDAV o SMB) o in un'app per file. Puoi anche selezionare a mano solo determinate foto, video o brani con **Aggiungi foto** e **Aggiungi brani**.
 
 I brani protetti (DRM) e i brani archiviati solo nel cloud non possono essere condivisi.
 
@@ -20,9 +20,9 @@ I brani protetti (DRM) e i brani archiviati solo nel cloud non possono essere co
 
 Quando tocchi un file audio, dai tuoi Documenti, da una cartella collegata, dalla tua libreria Musica o da un server nella scheda Dispositivi, viene riprodotto nel **mini player** che rimane in fondo allo schermo mentre ti muovi nell'app.
 
-- La barra mostra la copertina, il titolo e il sottotitolo e i comandi **riproduci/pausa** e **successivo**.
+- La barra mostra la copertina, il titolo e il sottotitolo e i comandi **riproduci/pausa** e **Avanti**.
 - Tocca o scorri verso l'alto sulla barra per espanderla nel **lettore completo**; scorri verso il basso per ridurla di nuovo mentre l'audio continua a essere riprodotto.
-- **Tieni premuta** la barra per aprire la **coda**, dove puoi vedere tutti i brani, attivare la **Riproduzione casuale**, impostare la **Ripetizione** (disattivata, tutti o uno) o **Interrompere**.
+- **Tieni premuta** la barra e scegli **Mostra coda** per vedere tutti i brani, attivare **Casuale** e impostare la **Ripetizione** (disattivata, tutti o uno), oppure scegli **Interrompi coda** per interrompere la riproduzione.
 - La riproduzione appare anche sulla **schermata di blocco** e con i tasti multimediali, mostrando il titolo, l'artista e l'album reali.
 
 Toccando un file audio in una cartella si riproduce come coda tutto l'audio di quella cartella.

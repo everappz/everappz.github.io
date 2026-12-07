@@ -30,7 +30,7 @@ Crossfade eliminuje ticho mezi skladbami tím, že míchá konec jedné písně 
 
 Dobu crossfade můžete nastavit od **3 do 15 sekund** nebo jej zcela vypnout.
 
-`Settings → Audio Player → Crossfade Playback`
+`Nastavení → Audio přehrávač → Plynulé prolínání skladeb`
 
 ### Přepracovaná hudební knihovna
 
@@ -41,7 +41,7 @@ Rozhraní hudební knihovny bylo přestavěno pro rychlost a přehlednost:
 - Řazení podle názvu, velikosti, čísla skladby, alba nebo interpreta
 - Upravte **rychlost skenování metadat** pro vyvážení výkonu a výdrže baterie
 
-`Settings → Music Library → Metadata Reading`
+`Nastavení → Knihovna → Skenování metadat`
 
 ### Záloha a obnova hudební knihovny
 
@@ -51,13 +51,13 @@ Chraňte svá hudební data zálohováním jedním klepnutím:
 - Uloží jeden archivní soubor do připojeného cloudového úložiště
 - Obnovte vše jedním klepnutím na jakémkoli zařízení
 
-`Settings → Backup & Restore`
+`Nastavení → Zálohovat a obnovit`
 
 ### Vylepšená fronta zvukového přehrávače
 
 Nové ovládací prvky fronty vám dávají větší flexibilitu:
 
-- **Přehrát další** — vložení skladby hned za aktuální stopu
+- **Přehrát jako další** — vložení skladby hned za aktuální stopu
 - **Přehrát později** — přidání skladeb na konec fronty
 - Přeuspořádání nebo odebrání stop jednoduchými gesty
 
@@ -78,9 +78,9 @@ Upravte přihlašovací údaje pro jakoukoli připojenou cloudovou službu bez o
 
 ### Vylepšený editor tagů
 
-**Editor zvukových tagů** nyní zpracovává opravu metadat spolehlivěji:
+**Editor audio tagů** nyní zpracovává opravu metadat spolehlivěji:
 
-- Použijte akci **Identifikovat** ke skenování názvů souborů a automatické aktualizaci ID3 tagů
+- Použijte akci **Automaticky vyhledávat audio tagy** ke skenování názvů souborů a automatické aktualizaci ID3 tagů
 - Opravte poškozená metadata nebo hromadně přidejte chybějící informace o albu
 
 [Stáhněte si Evermusic z App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) a vyzkoušejte tyto funkce ještě dnes.
@@ -90,7 +90,7 @@ Upravte přihlašovací údaje pro jakoukoli připojenou cloudovou službu bez o
 ## Často kladené dotazy
 
 {{% ls-details title="Co je crossfade přehrávání v Evermusic?" closed="true" %}}
-Crossfade přehrávání míchá konec jedné stopy se začátkem další, čímž vytváří plynulé přechody. Dobu můžete nastavit mezi 3 a 15 sekundami v Settings → Audio Player → Crossfade Playback.
+Crossfade přehrávání míchá konec jedné stopy se začátkem další, čímž vytváří plynulé přechody. Dobu můžete nastavit mezi 3 a 15 sekundami v Nastavení → Audio přehrávač → Plynulé prolínání skladeb.
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu zálohovat playlisty Evermusic do cloudového úložiště?" closed="true" %}}
@@ -102,7 +102,7 @@ Ano. Můžete procházet knihovnu iPodu podle playlistů, alb, interpretů a ž�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak opravím nesprávné tagy skladeb v Evermusic?" closed="true" %}}
-Použijte vestavěný Editor tagů a klepněte na akci Identifikovat. Evermusic naskenuje názvy vašich souborů a automaticky aktualizuje ID3 tagy s opravenými metadaty.
+Použijte vestavěný Editor tagů a klepněte na akci Automaticky vyhledávat audio tagy. Evermusic naskenuje názvy vašich souborů a automaticky aktualizuje ID3 tagy s opravenými metadaty.
 {{% /ls-details %}}
 
 {{% ls-details title="Které cloudové služby Evermusic podporuje?" closed="true" %}}

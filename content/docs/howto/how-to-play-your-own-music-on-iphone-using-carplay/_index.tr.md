@@ -35,7 +35,7 @@ Bu uygulamalar, müzik kitaplığı üzerinde tam kontrol isteyen herkes için m
 - **Bağlantılar** sekmesini açın
 - Menüden "Bulut depolamaya bağlan" seçeneğini seçin
 - Listeden bulut depolama hizmetini seçin
-- Kimlik bilgilerinizi girin ve **Tamamlandı** düğmesine dokunun
+- Kimlik bilgilerinizi girin ve **Bitti** düğmesine dokunun
 
 Herhangi bir sorunla karşılaşırsanız, internet bağlantınızı ve kullanıcı adı/şifrenizi kontrol ettiğinizden emin olun.
 Uygulamanın Premium sürümünde sınırsız sayıda hizmet ekleyebilirsiniz.
@@ -108,7 +108,7 @@ Evermusic veya Flacbox uygulamalarımızı CarPlay modunda başlattığınızda,
 
 ## Kitaplık
 
-Evermusic'teki **Kitaplık** sekmesi, tüm müziğinizin düzenlendiği merkezi merkezdir. Kitaplığınıza parçalar ekledikten sonra — ister bulut depolamadan, ister yerel dosyalardan veya iTunes'dan — uygulama otomatik olarak meta verilerini okur ve **Albümler**, **Sanatçılar**, **Türler** gibi kategorilere düzgünce gruplar.
+Evermusic'teki **Kütüphane** sekmesi, tüm müziğinizin düzenlendiği merkezi merkezdir. Kitaplığınıza parçalar ekledikten sonra — ister bulut depolamadan, ister yerel dosyalardan veya iTunes'dan — uygulama otomatik olarak meta verilerini okur ve **Albümler**, **Sanatçılar**, **Türler** gibi kategorilere düzgünce gruplar.
 
 Bu ekran, favorilerinize, son çalınanlara, çalma listelerinize, yer imlerinize ve eklenen tüm parçalara hızlı erişim sağlar. Ayrıca son oturumunuzdan çalmaya devam edebilir, çalınmamış şarkıları görüntüleyebilir ve etiketlere veya kaynak türüne göre müziği keşfedebilirsiniz.
 
@@ -116,24 +116,26 @@ Bu ekran, favorilerinize, son çalınanlara, çalma listelerinize, yer imleriniz
 {{< ls-card title="" subtitle="Kitaplık" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-**Kitaplık** bölümü aşağıdaki kategorileri içerir:
+**Kütüphane** bölümü şu şekilde düzenlenmiştir:
 
-- **Çalmaya Devam Et** – Son çalma listenizi veya şarkı kuyruğunuzu devam ettirin
-- **Favoriler** – Yıldızla işaretlediğiniz parçalar
-- **Sonlar** – En son çaldığınız şarkılar
-- **Çalınmamış Şarkılar** – Eklediğiniz ancak henüz çalmadığınız parçalar
-- **Yer İmleri** – Uzun ses dosyalarında kaydedilmiş konumlar
-- **Çalma Listeleri** – Özel ve otomatik oluşturulan koleksiyonlarınız
-- **Şarkılar** – Başlığa göre gruplanmış tüm şarkılar
-- **Albümler** – Albüm adına göre gruplanmış
-- **Albüm Sanatçıları** – Albüm sanatçısı meta verisine göre gruplanmış
-- **Sanatçılar** – Sanatçı etiketine göre gruplanmış
-- **Türler** – Gömülü tür bilgisine dayalı
-- **Besteciler** – Besteci meta verisine göre düzenlenmiş
-- **Bu Uygulamadaki Dosyalar** – Uygulamada depolanan çevrimdışı dosyalar
-- **Bu iPhone'daki Dosyalar** – Dosyalar uygulamasından manuel olarak içe aktarılan parçalar
-- **iTunes Müzik** – iPod kitaplığınızdaki müzik (Apple Music hariç)
-- **Çevrimiçi Dosyalar** – Bulut hizmetlerinden doğrudan yayınlanan müzik
+- **Oynatmaya Devam Et** – **Oynatma Kuyruğunu Kaydet** etkinleştirildiğinde üstte gösterilir. Son çalma listenizi veya şarkı kuyruğunuzu devam ettirin
+- **Hızlı Erişim**:
+  - **Favoriler** – Yıldızla işaretlediğiniz parçalar
+  - **Son Kullanılanlar** – En son çaldığınız şarkılar
+  - **Çalınmamış Şarkılar** – Eklediğiniz ancak henüz çalmadığınız parçalar
+  - **Yer İmleri** – Uzun ses dosyalarında kaydedilmiş konumlar
+- **Kategoriler**:
+  - **Çalma Listeleri** – Özel ve otomatik oluşturulan koleksiyonlarınız
+  - **Şarkılar** – Başlığa göre gruplanmış tüm şarkılar
+  - **Albümler** – Albüm adına göre gruplanmış
+  - **Albüm Sanatçıları** – Albüm sanatçısı meta verisine göre gruplanmış
+  - **Sanatçılar** – Sanatçı etiketine göre gruplanmış
+  - **Türler** – Gömülü tür bilgisine dayalı
+  - **Besteciler** – Besteci meta verisine göre düzenlenmiş
+- **Konumlar**:
+  - **Yerel Dosyalar** – Uygulamada depolanan çevrimdışı dosyalar ve Dosyalar uygulamasından içe aktarılan parçalar; şarkılar, albümler, sanatçılar ve daha fazlasına göre gruplanır. Bunlara klasör olarak göz atmak için **Yerel Dosyalar** sekmesini kullanın (**Bu Uygulamadaki Dosyalar** ve **Bu iPhone'daki Dosyalar** bölümleri)
+  - **Çevrimiçi Dosyalar** – Bulut hizmetlerinden doğrudan yayınlanan müzik
+- **iTunes Müziği** – Konumlar'dan sonra gösterilir: iPod kitaplığınızdaki müzik (Apple Music hariç); şarkılar, albümler, sanatçılar ve daha fazlasına göre gruplanır
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albüm Görünümü" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Buradan Dropbox, Google Drive, OneDrive, MEGA, iCloud Drive gibi popüler bulut 
 
 **Bağlantılar** ekranı aşağıdaki bölümleri içerir:
 
-- **Favori Dosyalar** – Hızlı gezinme için favori olarak işaretlediğiniz klasörlere veya dosyalara hızlı erişim, özellikle CarPlay'de kullanışlıdır.
-- **Son Açılan Dosyalar** – Bağlı hizmetlerinizden eriştiğiniz en son dosyaları görüntüleyin.
-- **Bulut Depolamalar** – Tüm bağlı bulut hizmetlerinizi ve yerel ağ sürücülerinizi yönetin.
+- **Favoriler** (**Hızlı Erişim** içinde) – Hızlı gezinme için favori olarak işaretlediğiniz klasörlere veya dosyalara hızlı erişim, özellikle CarPlay'de kullanışlıdır.
+- **Son Kullanılanlar** (**Hızlı Erişim** içinde) – Bağlı hizmetlerinizden eriştiğiniz en son dosyaları görüntüleyin.
+- **Bulut Depolama** – Tüm bağlı bulut hizmetlerinizi ve yerel ağ sürücülerinizi yönetin.
 
-Ana Bağlantılar ekranındaki **"Bulut Depolamaya Bağlan"** seçeneğini kullanarak yeni bulut hizmetleri bağlayabilirsiniz. Bağlandıktan sonra, klasörlere gidebilir, müzik kitaplıklarına göz atabilir ve hatta hareket halindeyken parçaları yayınlayabilir veya indirebilirsiniz. Bir klasör derinlemesine iç içe geçmişse, daha sonra kolay erişim için **favori olarak işaretleyebilirsiniz** — özellikle hızlı gezinme isteyen CarPlay kullanıcıları için yararlıdır.
+Ana Bağlantılar ekranındaki **"Bulut Depolama Hizmeti Bağla"** seçeneğini kullanarak yeni bulut hizmetleri bağlayabilirsiniz. Bağlandıktan sonra, klasörlere gidebilir, müzik kitaplıklarına göz atabilir ve hatta hareket halindeyken parçaları yayınlayabilir veya indirebilirsiniz. Bir klasör derinlemesine iç içe geçmişse, daha sonra kolay erişim için **favori olarak işaretleyebilirsiniz** — özellikle hızlı gezinme isteyen CarPlay kullanıcıları için yararlıdır.
 
 Bilgisayarınızdan kablosuz veya USB ile müzik içe aktarmak için **Wi-Fi Drive** veya **iTunes Dosya Paylaşımı**'nı da kullanabilirsiniz. NAS cihazlarına, harici sürücülere ve yerel ağlara bağlantı desteği, müziğinizi nasıl depolayacağınız ve erişeceğiniz konusunda tam kontrol sağlar.
 
@@ -174,13 +176,13 @@ Bulut ve ağ kitaplıklarınızı bağlamanın ve yönetmenin tüm yolları hakk
 
 **Yerel Dosyalar** ekranı aşağıdaki ana bölümler halinde düzenlenmiştir:
 
-- **Favori Dosyalar** – Favori olarak işaretlediğiniz klasörlere veya dosyalara kısayollar. Özellikle CarPlay veya hızlı erişim için kullanışlıdır.
-- **Son Açılan Dosyalar** – Yerel depolamadan en son açtığınız parçalar ve klasörler.
+- **Favoriler** (**Hızlı Erişim** içinde) – Favori olarak işaretlediğiniz klasörlere veya dosyalara kısayollar. Özellikle CarPlay veya hızlı erişim için kullanışlıdır.
+- **Son Kullanılanlar** (**Hızlı Erişim** içinde) – Yerel depolamadan en son açtığınız parçalar ve klasörler.
 - **Belgeler** – Uygulamanın dahili Belgeler dizinindeki tüm dosyaları ve klasörleri gösterir. Bu, bulut indirmeleri, Wi-Fi Drive, iTunes Dosya Paylaşımı veya USB aktarımları yoluyla eklenen öğeleri içerir.
 - **Çevrimdışı Klasörler** – Çevrimdışı kullanım için işaretlediğiniz tüm klasörleri gösterir (örn. çevrimdışı çalma için indirilen bulut klasörleri, albümler, çalma listeleri veya sanatçı koleksiyonları).
 - **iCloud** – iCloud Drive aracılığıyla senkronize edilen içeriği gösterir, tüm cihazlarda erişim sağlar.
 - **Cihaz Klasörleri** – iPhone/iPad'inizdeki uygulamanın dışında bulunan klasörler. Bunlar, sistem dosya seçici veya klasör bağlantısı aracılığıyla manuel olarak eklenir.
-- **Ses Oynatıcı** – Crossfade ve performans optimizasyonu için kullanılan bir önbellek klasörü. Ayarlarda devre dışı bırakılabilir veya temizlenebilir.
+- **Oynatma Önbelleği** – Crossfade ve performans optimizasyonu için kullanılan bir önbellek klasörü. Ayarlarda devre dışı bırakılabilir veya temizlenebilir.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Yerel Dosyalarda Cihaz Klasörleri" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -196,17 +198,17 @@ Daha fazla bilgiyi tam [Yerel Dosyalar Kılavuzu](/docs/guide/evermusic/evermusi
 
 Bir klasörü açtığınızda, üst kısımda bir dizi kullanışlı eylem bulacaksınız:
 
-- **Tümünü Çal** – Geçerli klasördeki (ve alt klasörlerdeki) tüm ses dosyalarını oynatıcı kuyruğuna ekler.
+- **Tümünü Oynat** – Geçerli klasördeki (ve alt klasörlerdeki) tüm ses dosyalarını oynatıcı kuyruğuna ekler.
 - **Tümünü Karıştır** – Aynı dosyaları rastgele sırada ekler.
-- **Çalmaya Devam Et** – Uygulama ayarlarında etkinleştirildiyse, son kaydedilen konumdan çalmaya devam edin.
+- **Oynatmaya Devam Et** – Uygulama ayarlarında etkinleştirildiyse, son kaydedilen konumdan çalmaya devam edin.
 
-## İçerik Derinlik Sınırı
+## Gezinme Sınırı
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="İçerik Derinlik Sınırı" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Gezinme Sınırı" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-CarPlay kullanırken, özellikle müzik kitaplığınızda çok sayıda derinden iç içe geçmiş klasör varsa **"İçerik Derinlik Sınırı"** hatasıyla karşılaşabilirsiniz.
+CarPlay kullanırken, özellikle müzik kitaplığınızda çok sayıda derinden iç içe geçmiş klasör varsa **"Gezinme Sınırı"** uyarısıyla karşılaşabilirsiniz.
 Bu, CarPlay sisteminin kaç klasör seviyesi gösterebileceğini kısıtlayan sınırlamalarından kaynaklanır.
 
 **Nasıl Düzeltilir**
@@ -234,7 +236,7 @@ Herhangi bir ses dosyasına dokunduktan sonra, otomatik olarak **oynatıcı kuyr
 
 - Tam çalma kontrolleri (çal, duraklat, sonraki, önceki)
 - Parça başlığı, sanatçı ve albüm kapağı
-- **Tekrar**, **Karıştır** ve **Çalma Hızı** ayarı gibi çalma modları
+- **Tekrarla**, **Karıştır** ve **Çalma Hızı** ayarı gibi çalma modları
 
 Bu ekran, sürüş sırasında dinleme deneyiminizi güvenli ve verimli bir şekilde kontrol etmenizi sağlar.
 
@@ -247,12 +249,12 @@ Bu ekran, sürüş sırasında dinleme deneyiminizi güvenli ve verimli bir şek
 CarPlay arayüzündeki **Ayarlar** bölümü, sürüş sırasında uygulamanın nasıl davranacağını özelleştirmenize olanak tanır. Bu ayarlar performansı artırmaya, dikkat dağıtıcıları azaltmaya ve daha sorunsuz bir dinleme deneyimi sağlamaya yardımcı olur.
 
 - **Ekranı Yenile** – CarPlay kullanıcı arayüzünü manuel olarak yeniden yükleyin ve tüm içerik öğelerini güncelleyin.
-- **Genel** – Temel ses çalma ayarlarını yapılandırın:
+- **Oynatma** – Temel oynatma ayarlarını yapılandırın:
   - Tekrar Modu
   - Karıştırma Modu
-  - Ses Çıkış Modu
-  - Çalma Konumunu Kaydet
-  - Ses Oynatıcı Durumunu Kaydet
+  - Oynatma Konumunu Kaydet
+  - Oynatma Kuyruğunu Kaydet
+- **Ses** – Ses Çıkış Modu gibi ses ayarları ile aşağıda açıklanan Ses Ekolayzırı, Çapraz Geçişli Çalma ve Boşluksuz Çalma.
 
 - **Sıralama** – Dosyalar, müzik kitaplığı ve bağlantılar gibi CarPlay menülerinde içeriğin nasıl sıralandığını ayarlayın.
 
@@ -260,10 +262,10 @@ CarPlay arayüzündeki **Ayarlar** bölümü, sürüş sırasında uygulamanın 
 {{< ls-card title="" subtitle="Sıralama Seçenekleri Menüsü" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **İçerik Yükleme Sınırı** – Ekran başına kaç öğenin görüneceğini ayarlayın. Düşük sınırlar yükleme hızını artırır ve kaydırma çabasını azaltır.
+- **Sayfa Başına Öğe Sayısı** – Ekran başına kaç öğenin görüneceğini ayarlayın. Düşük sınırlar yükleme hızını artırır ve kaydırma çabasını azaltır.
 - **Resimleri Göster** – Albüm kapağını ve simgeleri açın/kapatın. Resimleri devre dışı bırakmak CarPlay performansını artırabilir.
-- **Bağlandığında Çalmayı Duraklat** – CarPlay bağlandığında ani yüksek ses çalmayı önlemek için sesi otomatik olarak duraklatır.
-- **Dosya Yükleme** – Bulut dosyalarını yüklerken hangi ağ türünün (yalnızca Wi-Fi veya Wi-Fi + Hücresel) kullanılacağını belirtin.
+- **Cihaz Bağlandığında Sürdür** – Bu seçenek CarPlay ekranında değil, uygulamada **Ayarlar → Ses Oynatıcı → Genel** altında bulunur. Ani yüksek sesle çalmayı önlemek için, CarPlay bağlandığında oynatmanın otomatik olarak başlamasını istemiyorsanız kapatın.
+- **Dosya yükleniyor** – Bulut dosyalarını yüklerken hangi ağ türünün (yalnızca Wi-Fi veya Wi-Fi + Hücresel) kullanılacağını belirtin.
 
 - **Ses Ekolayzırı**
 
@@ -277,18 +279,18 @@ Kişiselleştirilmiş bir ses deneyimi için dahili ses ekolayzırını etkinle�
 {{< ls-card title="" subtitle="Ekolayzır Ön Ayarları Listesi" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade Çalma**
+- **Çapraz Geçişli Çalma**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Crossfade Çalma" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Çapraz Geçişli Çalma" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 Bir parçanın bitişini bir sonrakinin başlangıcıyla üst üste bindirerek şarkılar arasında yumuşak geçişler oluşturun. Crossfade süresi özelleştirilebilir.
 
-- **Kesintisiz Çalma**
+- **Boşluksuz Çalma**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Kesintisiz Çalma" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Boşluksuz Çalma" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 Parçaları duraklamalar olmadan kesintisiz olarak çalın — canlı kayıtlar, DJ miksleri ve konsept albümler için idealdir.
@@ -334,7 +336,7 @@ Evet. Hem Evermusic hem de Flacbox, Google Drive, Dropbox, OneDrive, MEGA ve di�
 Hayır. Çevrimdışı çalma için bulut depolamadan müzik indirebilirsiniz. Dosyalar iPhone'unuzda yerel olarak depolandığında, herhangi bir internet bağlantısı olmadan CarPlay üzerinden çalarlar.
 {{% /ls-details %}}
 
-{{% ls-details title="CarPlay'de neden İçerik Derinlik Sınırı hatası görüyorum?" closed="true" %}}
+{{% ls-details title="CarPlay'de neden Gezinme Sınırı uyarısı görüyorum?" closed="true" %}}
 CarPlay, kaç klasör seviyesi gösterebileceğini kısıtlar. Müziğiniz derinden iç içe geçmiş klasörlerdeyse, CarPlay'deki Favoriler menüsünden doğrudan erişebilmek için bu klasörleri Favorilere ekleyin.
 {{% /ls-details %}}
 

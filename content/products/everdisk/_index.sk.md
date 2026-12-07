@@ -53,7 +53,7 @@ Premeňte svoj iPhone alebo iPad na bezdrôtový disk ktorý zdieľa súbory s <
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Ťuknite na Štart a zdieľajte piatimi spôsobmi naraz: DLNA, HTTP, WebDAV, SMB a FTP  
+• Ťuknite na Spustiť a zdieľajte piatimi spôsobmi naraz: DLNA, HTTP, WebDAV, SMB a FTP  
 • Streamujte fotky, videá a hudbu priamo do smart TV cez DLNA  
 • Pripojte zariadenie ako sieťový disk vo Finderi, Windowse alebo Linuxe - s voliteľným šifrovaním SMB  
 • Bez Wi-Fi? Presúvajte súbory cez USB kábel, rýchlejšie ako bezdrôtovo  
@@ -74,7 +74,7 @@ Premeňte svoj iPhone alebo iPad na bezdrôtový disk ktorý zdieľa súbory s <
 
   {{< ls-glass-feature-card
     title="Z vášho zariadenia sa stane disk"
-    subtitle="Ťuknite na Štart a váš iPhone alebo iPad sa zmení na bezdrôtový disk. Everdisk beží päť serverov naraz - DLNA, HTTP, WebDAV, SMB a FTP - takže smart TV, počítače, webové prehliadače aj súborové aplikácie sa každý pripojí spôsobom, ktorý mu vyhovuje. Bez účtov, bez cloudu a bez potreby inštalovať na druhej strane čokoľvek navyše."
+    subtitle="Ťuknite na Spustiť a váš iPhone alebo iPad sa zmení na bezdrôtový disk. Everdisk beží päť serverov naraz - DLNA, HTTP, WebDAV, SMB a FTP - takže smart TV, počítače, webové prehliadače aj súborové aplikácie sa každý pripojí spôsobom, ktorý mu vyhovuje. Bez účtov, bez cloudu a bez potreby inštalovať na druhej strane čokoľvek navyše."
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ Premeňte svoj iPhone alebo iPad na bezdrôtový disk ktorý zdieľa súbory s <
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Päť serverov naraz" subtitle="Ťuknite na Štart a zdieľajte svoje súbory piatimi spôsobmi naraz: DLNA pre TV a mediálne prehrávače, HTTP pre akýkoľvek webový prehliadač, WebDAV pre Finder, Windows a Linux, SMB pre sieťový disk na Macu, Windowse a Linuxe a FTP pre súborové aplikácie a pokročilých používateľov." icon="wifi" >}}
+  {{< ls-feature-card title="Päť serverov naraz" subtitle="Ťuknite na Spustiť a zdieľajte svoje súbory piatimi spôsobmi naraz: DLNA pre TV a mediálne prehrávače, HTTP pre akýkoľvek webový prehliadač, WebDAV pre Finder, Windows a Linux, SMB pre sieťový disk na Macu, Windowse a Linuxe a FTP pre súborové aplikácie a pokročilých používateľov." icon="wifi" >}}
 
   {{< ls-feature-card title="Streamovanie do smart TV" subtitle="Posielajte fotky, videá a hudbu priamo do smart TV a mediálnych prehrávačov cez DLNA. Vaša knižnica sa na TV objaví sama, s náhľadovými miniatúrami, pripravená pre veľkú obrazovku." icon="desktop-computer" >}}
 
@@ -222,7 +222,7 @@ Premeňte svoj iPhone alebo iPad na bezdrôtový disk ktorý zdieľa súbory s <
 
   {{< ls-feature-card title="Anotovanie a podpisovanie PDF" subtitle="Otvorte PDF alebo fotku a upravte ju priamo v aplikácii: kreslite, zvýrazňujte, pridávajte text a tvary a podpíšte sa prstom. Vaše zmeny sa uložia priamo späť do súboru." icon="pencil-alt" >}}
 
-  {{< ls-feature-card title="Nástroje pre PDF" subtitle="Kompletná sada nástrojov pre PDF priamo v aplikácii: kompresia súborov, rozpoznávanie textu (OCR) do prehľadávateľného PDF, nastavenie alebo odstránenie hesla na otvorenie, kontrola oprávnení, úprava metadát dokumentu a zlúčenie anotácií a formulárových polí." icon="document-report" >}}
+  {{< ls-feature-card title="Nástroje PDF" subtitle="Kompletná sada nástrojov PDF priamo v aplikácii: kompresia súborov, rozpoznávanie textu (OCR) do prehľadávateľného PDF, nastavenie alebo odstránenie hesla na otvorenie, kontrola oprávnení, úprava metadát dokumentu a zlúčenie anotácií a formulárových polí." icon="document-report" >}}
 
   {{< ls-feature-card title="Fotogaléria" subtitle="Skutočné náhľadové miniatúry na TV a v prehliadači, plus celoobrazovková fotogaléria s presúvaním a približovaním, takže vždy vidíte obrázok a nie len obyčajnú ikonu." icon="photograph" >}}
 
@@ -302,13 +302,13 @@ Premeňte svoj iPhone alebo iPad na bezdrôtový disk ktorý zdieľa súbory s <
 {{% ls-details title="Čo je Everdisk?" closed="true" %}}
 Everdisk premení váš iPhone alebo iPad na bezdrôtový disk a centrálu, ktorá sa pripája aj k vašim ostatným zariadeniam.<br>
 Svoje súbory, fotky, videá a hudbu môžete zdieľať s čímkoľvek vo vašej sieti, prezerať a streamovať z iných serverov a spravovať všetko priamo vo svojom zariadení.<br>
-Nie sú tu žiadne účty, žiadny cloud a na druhej strane netreba inštalovať žiadnu ďalšiu aplikáciu - stačí ťuknúť na Štart a ste pripravení.<br><br>
+Nie sú tu žiadne účty, žiadny cloud a na druhej strane netreba inštalovať žiadnu ďalšiu aplikáciu - stačí ťuknúť na Spustiť a ste pripravení.<br><br>
 
 Aplikácia beží päť serverov naraz, takže každé zariadenie sa pripojí spôsobom, ktorý mu vyhovuje: smart TV cez DLNA, počítače a webové prehliadače cez HTTP, Finder, Windows a Linux cez WebDAV, sieťový disk cez SMB (s voliteľným šifrovaním) a súborové aplikácie cez FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako Everdisk funguje?" closed="true" %}}
-Keď ťuknete na Štart, Everdisk začne zdieľať vami vybraný obsah a beží päť serverov naraz, aby sa rôzne zariadenia mohli pripojiť spôsobom, ktorý preferujú.<br><br>
+Keď ťuknete na Spustiť, Everdisk začne zdieľať vami vybraný obsah a beží päť serverov naraz, aby sa rôzne zariadenia mohli pripojiť spôsobom, ktorý preferujú.<br><br>
 
 - <strong>DLNA</strong> umožňuje smart TV a mediálnym prehrávačom automaticky nájsť vaše fotky, videá a hudbu a zobraziť ich s náhľadovými miniatúrami.<br>
 - <strong>HTTP</strong> dá komukoľvek jednoduchý odkaz, ktorý môže otvoriť vo webovom prehliadači na prezeranie, prehliadanie a sťahovanie vašich súborov, bez inštalácie.<br>
@@ -342,13 +342,13 @@ SMB je zároveň jediné pripojenie, ktoré môžete <strong>zašifrovať</stron
 {{% /ls-details %}}
 
 {{% ls-details title="Ako streamujem do svojej TV?" closed="true" %}}
-Uistite sa, že vaša TV alebo mediálny prehrávač a vaše zariadenie sú v tej istej Wi-Fi sieti, a potom v Everdisku ťuknite na Štart so zdieľanými fotkami, videami alebo hudbou.<br><br>
+Uistite sa, že vaša TV alebo mediálny prehrávač a vaše zariadenie sú v tej istej Wi-Fi sieti, a potom v Everdisku ťuknite na Spustiť so zdieľanými fotkami, videami alebo hudbou.<br><br>
 
 Vaše zariadenie sa v zozname mediálnych serverov na TV objaví samo, aj s náhľadovými miniatúrami. Otvorte ho na TV a užite si svoju knižnicu na veľkej obrazovke - bez káblov a bez ďalších aplikácií.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako otvorím svoje súbory vo webovom prehliadači?" closed="true" %}}
-Ťuknite na Štart a Everdisk vám dá jednoduchú webovú adresu pre server HTTP.<br><br>
+Ťuknite na Spustiť a Everdisk vám dá jednoduchú webovú adresu pre server HTTP.<br><br>
 
 Zdieľajte tento odkaz s kýmkoľvek v tej istej sieti. Otvorí ho v akomkoľvek webovom prehliadači a môže prezerať vaše súbory v prehľadnej mriežke alebo zozname, prezerať fotky v celoobrazovkovej galérii, prehrávať hudbu v zabudovanom prehrávači a čokoľvek stiahnuť. Na jeho strane netreba nič inštalovať, čo z toho robí najrýchlejší spôsob, ako odovzdať súbory inému telefónu alebo počítaču.
 {{% /ls-details %}}
@@ -370,13 +370,13 @@ Po pripojení môžete prezerať ich priečinky, streamovať zvuk a video, sťah
 
 PDF (alebo fotku) môžete tiež otvoriť a <strong>upraviť ju</strong> priamo v zabudovanom prehliadači - kresliť, zvýrazňovať, pridávať text a tvary a pridať podpis prstom - a vaše zmeny sa uložia späť do súboru.<br><br>
 
-Navyše Everdisk obsahuje kompletnú sadu <strong>nástrojov pre PDF</strong>, ktoré otvoríte z ponuky <strong>•••</strong> daného PDF v prehliadači súborov:<br>
-• <strong>Kompresia</strong> - zmenší PDF, s odhadovanou veľkosťou zobrazenou pred uložením.<br>
+Navyše Everdisk obsahuje kompletnú sadu <strong>nástrojov PDF</strong>, ktoré otvoríte z ponuky <strong>•••</strong> daného PDF v prehliadači súborov:<br>
+• <strong>Komprimovať</strong> - zmenší PDF, s odhadovanou veľkosťou zobrazenou pred uložením.<br>
 • <strong>Rozpoznávanie textu (OCR)</strong> - premení sken na prehľadávateľné PDF alebo exportuje text do súboru .txt.<br>
 • <strong>Heslo</strong> - nastaví, zmení alebo odstráni heslo potrebné na otvorenie PDF.<br>
-• <strong>Oprávnenia</strong> - skontroluje, čo PDF povoľuje (tlač, kopírovanie a ďalšie).<br>
-• <strong>Úprava metadát</strong> - zmení alebo vymaže názov, autora, kľúčové slová a ďalšie informácie o dokumente.<br>
-• <strong>Zlúčenie</strong> - vpáli anotácie a formulárové záznamy do strany, takže sa už nedajú zmeniť.
+• <strong>Povolenia</strong> - skontroluje, čo PDF povoľuje (tlač, kopírovanie a ďalšie).<br>
+• <strong>Upraviť metadáta</strong> - zmení alebo vymaže názov, autora, kľúčové slová a ďalšie informácie o dokumente.<br>
+• <strong>Zlúčiť</strong> - vpáli anotácie a formulárové záznamy do strany, takže sa už nedajú zmeniť.
 {{% /ls-details %}}
 
 {{% ls-details title="Je Everdisk súkromný a bezpečný?" closed="true" %}}
@@ -400,7 +400,7 @@ Zvuk sa prehráva z vašich lokálnych súborov, pripojených priečinkov, vaše
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem sledovať videá v aplikácii?" closed="true" %}}
-Áno. Ťuknite na video a prehrá sa na celú obrazovku. Everdisk používa zabudovaný systémový prehrávač videa, takže máte k dispozícii známe ovládače vrátane AirPlay, Picture in Picture a rýchlosti prehrávania.<br><br>
+Áno. Ťuknite na video a prehrá sa na celú obrazovku. Everdisk používa zabudovaný systémový prehrávač videa, takže máte k dispozícii známe ovládače vrátane AirPlay, Obraz v obraze a rýchlosti prehrávania.<br><br>
 
 Videá sa prehrávajú z vašich lokálnych súborov a pripojených priečinkov alebo sa streamujú priamo zo zariadenia, ku ktorému sa pripojíte na karte Zariadenia, takže nemusíte najprv sťahovať celý súbor.
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Vaše fotky zobrazujú skutočné náhľadové miniatúry aj na TV cez DLNA a vo
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="Zdieľanie" subtitle="Ťuknite na Štart, vyberte, čo chcete zdieľať, a spustite všetkých päť serverov naraz." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="Zdieľanie" subtitle="Ťuknite na Spustiť, vyberte, čo chcete zdieľať, a spustite všetkých päť serverov naraz." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="Pripojenie vašich zariadení" subtitle="Ako sa k vašim súborom pripojí TV, Mac alebo PC, prehliadač, iný telefón alebo USB kábel." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

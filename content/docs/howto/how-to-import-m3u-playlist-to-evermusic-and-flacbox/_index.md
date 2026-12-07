@@ -82,7 +82,7 @@ However, if you want to import a playlist located on your device using the syste
 
 Due to security policies, the application can only access the file you select using the system files picker. However, the playlist file may include links to other media files on your device. To import a playlist from your device, you must select a folder containing both the playlist file and all media files linked to it. In this case, the app will scan the selected folder, find the playlist file, build the tracks list, and import it to the music library.
 
-Additionally, you can import multiple playlists at once by tapping the "More Actions" button and selecting "Import Playlists from a Folder." The app will then scan the folder's content, find supported playlist files, and import them into the library.
+Additionally, you can import multiple playlists at once by tapping the "More Actions" button, selecting "Import playlist," and selecting several playlist files. The app will then import all selected playlists into the library.
 
 ## Frequently Asked Questions
 
@@ -99,7 +99,7 @@ The playlist file must contain correct paths to your media files, and those file
 {{% /ls-details %}}
 
 {{% ls-details title="Can I import multiple playlists at once?" closed="true" %}}
-Yes. Use the More Actions button and select "Import Playlists from a Folder." The app scans the folder for all supported playlist files and imports them in one step.
+Yes. Use the More Actions button, select "Import playlist," and select several playlist files. The app imports them all in one step.
 {{% /ls-details %}}
 
 {{% ls-details title="Do I need to manually create playlists?" closed="true" %}}

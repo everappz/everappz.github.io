@@ -2,7 +2,7 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: "Evervideo"
-description: "了解如何使用 Evervideo——适用于 iPhone、iPad 和 Mac 的全能云视频播放器。从 iCloud Drive、Google Drive、Dropbox、OneDrive、MEGA、Box、pCloud、Synology、QNAP、NAS、WebDAV、SMB、NFS、FTP / SFTP、DLNA 和 S3，以及 Plex、Jellyfin、Emby、Subsonic 和 Navidrome 播放和下载视频。支持画中画、主副字幕、音频和视频均衡器、RTSP IP 摄像头流、Chromecast、AirPlay 2、硬件 H.264 / HEVC 解码、Photos 与 Apple Music 资料库集成，以及常驻迷你播放器。"
+description: "了解如何使用 Evervideo——适用于 iPhone、iPad 和 Mac 的全能云视频播放器。从 iCloud Drive、Google Drive、Dropbox、OneDrive、MEGA、Box、pCloud、Synology、QNAP、NAS、WebDAV、SMB、NFS、FTP / SFTP、DLNA 和 S3，以及 Plex、Jellyfin、Emby、Subsonic 和 Navidrome 播放和下载视频。支持画中画、内嵌和外部字幕、音频和视频均衡器、RTSP IP 摄像头流、Chromecast、AirPlay 2、硬件 H.264 / HEVC 解码、Photos 与 Apple Music 资料库集成，以及常驻迷你播放器。"
 keywords: [
   "Evervideo 使用指南", "Evervideo 怎么用", "云视频播放器 iPhone", "视频播放器 Mac",
   "MKV 播放器 iOS", "FFmpeg 视频播放器", "HEVC 视频播放器 iPhone",
@@ -25,9 +25,9 @@ tags: ["evervideo", "使用指南", "视频播放器", "PiP", "字幕", "RTSP", 
 
 ### 欢迎使用 Evervideo 指南
 
-Evervideo 是适用于 iPhone、iPad 和 Mac 的全功能云媒体播放器，可将任何云存储账户、NAS 或媒体服务器变成您的个人媒体库，无需重新上传任何内容，同时完全掌控您的文件。
+Evervideo 是适用于 iPhone、iPad 和 Mac 的全功能云媒体播放器，可将任何云存储账户、NAS 或媒体服务器变成你的个人媒体库，无需重新上传任何内容，同时完全掌控你的文件。
 
-基于定制 FFmpeg 播放引擎，配备硬件加速 H.264 和 HEVC 解码，Evervideo 几乎可以播放所有现代容器和编解码器——MP4、MKV、AVI、MOV、FLV、WMV、WebM、TS、M2TS 以及众多 FFmpeg 格式——以完整质量播放，并通过智能缓冲在 Wi-Fi 或蜂窝网络上实现流畅串流。画中画功能让视频始终显示在所有其他应用之上，常驻迷你播放器让您在浏览资料库时持续观看，而 Chromecast 和 AirPlay 2 只需一触即可将播放投射到电视、HomePod 或音响系统。
+基于定制 FFmpeg 播放引擎，配备硬件加速 H.264 和 HEVC 解码，Evervideo 几乎可以播放所有现代容器和编解码器——MP4、MKV、AVI、MOV、FLV、WMV、WebM、TS、M2TS 以及众多 FFmpeg 格式——以完整质量播放，并通过智能缓冲在 Wi-Fi 或蜂窝网络上实现流畅串流。画中画功能让视频始终显示在所有其他应用之上，常驻迷你播放器让你在浏览资料库时持续观看，而 Chromecast 和 AirPlay 2 只需一触即可将播放投射到电视、HomePod 或音响系统。
 
 Evervideo 可连接到丰富的来源，全部来自一个应用：
 
@@ -40,16 +40,16 @@ Evervideo 可连接到丰富的来源，全部来自一个应用：
 
 ### 一个播放器，支持所有格式和编解码器
 
-大多数 iOS 应用止步于 MP4 / MOV 中的 H.264 / H.265，而 Evervideo 将 FFmpeg 与 Apple 系统编解码器捆绑在一起，让您可以播放系统无法识别的格式——MKV 容器、VP9、AV1、MPEG-2、OGG、Vorbis 等——并根据文件和设备自动在硬件 H.264 / HEVC 解码和软件解码之间切换。
+大多数 iOS 应用止步于 MP4 / MOV 中的 H.264 / H.265，而 Evervideo 将 FFmpeg 与 Apple 系统编解码器捆绑在一起，让你可以播放系统无法识别的格式——MKV 容器、VP9、AV1、MPEG-2、OGG、Vorbis 等——并根据文件和设备自动在硬件 H.264 / HEVC 解码和软件解码之间切换。
 
-您可以选择视频轨道（多流蓝光翻录）、音频轨道（评论轨道、备用配音）和字幕轨道。外部 SRT、VTT 和 ASS / SSA 字幕文件一键加载；得益于内置 libass，高级 ASS / SSA 样式可正确渲染。
+你可以选择视频轨道（多流蓝光翻录）、音频轨道（评论轨道、备用配音）和字幕轨道。外部 SRT、VTT 和 ASS / SSA 字幕文件一键加载；得益于内置 libass，高级 ASS / SSA 样式可正确渲染。
 
 ### 智能字幕
 
 - **字幕轨道选择**——非常适合语言学习。
 - **外部字幕文件**（`.srt`、`.vtt`、`.ass`、`.ssa`）可从设备任意位置或云端加载。
 - **libass** 提供完整风格化的 ASS / SSA 渲染。
-- **每轨道和全局字体选择**，用于字幕。
+- **字幕字体大小**选择。
 - **音频轨道选择**——选择配音、评论或导演剪辑轨道。
 - **视频轨道选择**，适用于多角度或多版本文件。
 
@@ -62,15 +62,15 @@ Evervideo 可连接到丰富的来源，全部来自一个应用：
 - **画中画（PiP）：** 在使用其他应用时继续观看。
 - **AirPlay 2：** 将视频投射到 Apple TV、HomePod 或任何支持 AirPlay 2 的音箱/电视。
 - **Google Chromecast：** 直接投射到 Chromecast 或支持 Cast 的电视。
-- **迷你播放器：** 常驻于每个屏幕顶部，让您在浏览资料库时不会丢失视频。
+- **迷你播放器：** 常驻于每个屏幕顶部，让你在浏览资料库时不会丢失视频。
 
 ### 隐私与安全
 
-Evervideo 使用每个云服务商的官方 SDK 和基于 OAuth 的登录，因此您的密码永远不会传到应用。访问令牌以加密形式存储在 iOS/macOS Keychain 中，每次传输均受 TLS 保护，从云账户撤销访问（或从设备删除 Evervideo）会立即删除所有内容。通过可选的 4 位数字密码保护您的资料库，增加额外的隐私层。
+Evervideo 使用每个云服务商的官方 SDK 和基于 OAuth 的登录，因此你的密码永远不会传到应用。访问令牌以加密形式存储在 iOS/macOS Keychain 中，每次传输均受 TLS 保护，从云账户撤销访问（或从设备删除 Evervideo）会立即删除所有内容。通过可选的 4 位数字密码保护你的资料库，增加额外的隐私层。
 
 ### Evervideo 入门
 
-本指南将带您了解 Evervideo 在 iPhone、iPad 和 Mac 上的每个部分——从连接云服务、浏览资料库、下载和传输文件、管理播放列表，到精细调整媒体播放器、均衡器、字幕和画中画。使用下方卡片直接跳转到您需要的部分。<br><br>
+本指南将带你了解 Evervideo 在 iPhone、iPad 和 Mac 上的每个部分——从连接云服务、浏览资料库、下载和传输文件、管理播放列表，到精细调整媒体播放器、均衡器、字幕和画中画。使用下方卡片直接跳转到你需要的部分。<br><br>
 
 {{< cards cols="2">}}
 

@@ -30,17 +30,17 @@ Pour ajouter des pistes manuellement, appuyez sur l'icône **Ajouter de la musiq
   {{< ls-card title="" subtitle="Flacbox — Ajouter des chansons à la bibliothèque musicale" image="/docs/guide/flacbox/img/library-add-songs.webp" >}}
 {{< /cards >}}
 
-Vous pouvez également glisser-déposer des fichiers dans la bibliothèque sur la version Mac, ou utiliser **Ouvrir des fichiers…** / **Ouvrir un dossier…** depuis le sélecteur de fichiers système sur iPhone et iPad.
+Vous pouvez également glisser-déposer des fichiers dans la bibliothèque sur la version Mac, ou utiliser **Ouvrir les fichiers…** / **Ouvrir un dossier…** depuis le sélecteur de fichiers système sur iPhone et iPad.
 
-## Reprendre la lecture
+## Continuer la lecture
 
-Restaurez la file de l'audio player depuis la dernière position enregistrée si cette fonctionnalité est activée dans les paramètres de l'application. Activez à la fois **Enregistrer l'état de l'audio player** et **Enregistrer la position de lecture** dans Paramètres → Audio Player → Général pour une expérience optimale. Une fois activé, un bouton **Reprendre la lecture** apparaît en haut de chaque écran de dossier, album, artiste, genre et liste de lecture — appuyez dessus pour revenir directement à la piste exacte et à la position où vous vous étiez arrêté.
+Restaurez la file de l'audio player depuis la dernière position enregistrée si cette fonctionnalité est activée dans les paramètres de l'application. Activez à la fois **Enregistrer la file d’attente de lecture** et **Enregistrer la position de lecture** dans Paramètres → Lecteur audio → Général pour une expérience optimale. Une fois activé, un bouton **Continuer la lecture** apparaît en haut de chaque écran de dossier, album, artiste, genre et liste de lecture — appuyez dessus pour revenir directement à la piste exacte et à la position où vous vous étiez arrêté.
 
 ## Emplacements
 
 Toutes les pistes de votre bibliothèque sont regroupées par type de source et balises musicales. Vous pouvez filtrer les chansons par emplacement en utilisant le bouton **Plus d'actions** dans le coin supérieur droit et en sélectionnant **Filtrer**.
 
-### Musique en ligne
+### Fichiers en ligne
 
 Cette section présente la musique de vos services de stockage en nuage connectés. Les pistes ici sont diffusées à la demande ; rien n'occupe le stockage local jusqu'à ce que vous téléchargiez explicitement ou activiez le mode hors ligne.
 
@@ -54,16 +54,16 @@ Cette catégorie inclut la musique importée dans l'application depuis votre app
 
 ## Catégories
 
-Lorsque vous ajoutez des pistes à votre bibliothèque musicale, l'application lit automatiquement leurs balises audio et les organise en catégories telles que Chansons, Chansons non lues, Albums, Artistes d'albums, Artistes, Genres et Compositeurs.
+Lorsque vous ajoutez des pistes à votre bibliothèque musicale, l'application lit automatiquement leurs balises audio et les organise en catégories telles que Chansons, Chansons non écoutées, Albums, Artistes de l'album, Artistes, Genres et Compositeurs.
 
 ## Regroupement par balises
 
-Ces catégories vous aident à organiser vos pistes par balises musicales. Lorsque vous ajoutez des pistes à la bibliothèque musicale, l'application lit leurs métadonnées et les regroupe par ces catégories. Si vous ne voyez pas tous vos albums, assurez-vous que l'application a analysé chaque piste. Vous pouvez vérifier la progression de l'analyse dans Paramètres → Bibliothèque musicale → Lecture des métadonnées → Nombre de fichiers traités dans la bibliothèque musicale. Pour les fichiers locaux, vous pouvez également relancer l'analyse des dossiers hors ligne dans Paramètres → Bibliothèque musicale → Synchronisation des dossiers hors ligne → Démarrer l'analyse des dossiers locaux. Une fois que le lecteur de métadonnées a terminé toutes les opérations, vous verrez les catégories suivantes dans votre bibliothèque musicale :
+Ces catégories vous aident à organiser vos pistes par balises musicales. Lorsque vous ajoutez des pistes à la bibliothèque musicale, l'application lit leurs métadonnées et les regroupe par ces catégories. Si vous ne voyez pas tous vos albums, assurez-vous que l'application a analysé chaque piste. Vous pouvez vérifier la progression de l'analyse dans Paramètres → Bibliothèque → Analyse des métadonnées → Fichiers traités dans la bibliothèque. Pour les fichiers locaux, vous pouvez également relancer l'analyse des dossiers hors ligne dans Paramètres → Bibliothèque → Analyser le stockage local → Analyser les dossiers locaux → Démarrer l’analyse. Une fois que le lecteur de métadonnées a terminé toutes les opérations, vous verrez les catégories suivantes dans votre bibliothèque musicale :
 
 - **Chansons** — toutes les chansons regroupées par la balise TRACK_TITLE. Vous pouvez vérifier l'ordre de tri dans le menu Plus d'actions dans le coin supérieur droit.
-- **Chansons non lues** — toutes les chansons qui n'ont jamais été lues.
+- **Chansons non écoutées** — toutes les chansons qui n'ont jamais été lues.
 - **Albums** — chansons regroupées par la balise ALBUM_NAME, en ignorant les balises d'artiste, d'artiste d'album et de compositeur. Si vous avez plusieurs albums avec le même nom mais des artistes différents, envisagez d'utiliser le tri Albums exclusifs décrit ci-dessous.
-- **Artistes d'albums** — chansons regroupées uniquement par la balise ALBUM_ARTIST_TAG. Utile pour séparer clairement les compilations et collaborations du travail en solo.
+- **Artistes de l'album** — chansons regroupées uniquement par la balise ALBUM_ARTIST_TAG. Utile pour séparer clairement les compilations et collaborations du travail en solo.
 - **Artistes** — chansons regroupées uniquement par la balise ARTIST_TAG.
 - **Genres** — chansons regroupées par la balise GENRE.
 - **Compositeurs** — chansons regroupées par la balise COMPOSER — inestimable pour les bibliothèques de musique classique où «&nbsp;compositeur&nbsp;» est le principal axe de navigation.
@@ -74,7 +74,7 @@ Vous pouvez marquer des chansons comme favorites sur l'écran de l'audio player 
 
 ## Récents
 
-Cette section affiche toutes les pistes récemment lues. Vous pouvez personnaliser le nombre d'éléments conservés dans la liste des récents dans Paramètres → Bibliothèque → Récents → Modifier la taille de la liste, et exporter la liste vers M3U / CSV / TXT pour sauvegarder votre historique d'écoute.
+Cette section affiche toutes les pistes récemment lues. Vous pouvez personnaliser le nombre d'éléments conservés dans la liste des récents dans Paramètres → Bibliothèque → Récents → Nombre d'éléments dans la liste, et exporter la liste vers M3U / CSV / TXT pour sauvegarder votre historique d'écoute.
 
 ## Signets
 
@@ -82,7 +82,7 @@ Vous pouvez créer des signets audio pendant qu'une chanson est en cours de lect
 
 ## Barre d'outils supérieure
 
-Située juste sous la barre de navigation, la barre d'outils supérieure propose plusieurs actions pratiques : Rechercher, Tout lire, Tout mélanger et Reprendre la lecture. Vous pouvez afficher ou masquer cette barre d'outils d'un simple geste de balayage vers le bas.
+Située juste sous la barre de navigation, la barre d'outils supérieure propose plusieurs actions pratiques : Rechercher, Lire tout, Tout lire en aléatoire et Continuer la lecture. Vous pouvez afficher ou masquer cette barre d'outils d'un simple geste de balayage vers le bas.
 
 ## Recherche
 
@@ -100,29 +100,29 @@ Chaque chanson de votre bibliothèque musicale dispose d'un menu avec plus d'act
 
 - **Lire ensuite** — ajoute la chanson en haut de la file de l'audio player.
 - **Lire plus tard** — ajoute la chanson en bas de la file de l'audio player.
-- **Ajouter à une liste de lecture** — ajoute la chanson à une liste de lecture.
+- **Ajouter à la playlist** — ajoute la chanson à une liste de lecture.
 - **Ajouter aux favoris** — marque la chanson comme favorite pour un accès rapide.
-- **Télécharger** — enregistre la chanson dans les fichiers locaux. Elle apparaît dans l'onglet **Fichiers locaux** et la section **Musique hors ligne**.
+- **Télécharger** — enregistre la chanson dans les fichiers locaux. Elle apparaît dans l'onglet **Fichiers locaux** et la section **Fichiers dans cette application**.
 - **Modifier les balises audio** — ouvre l'éditeur de balises audio intégré pour corriger les métadonnées manquantes ; notez que cela modifiera la chanson dans votre stockage.
 - **Afficher dans le dossier** — révèle le dossier où le fichier audio est stocké.
 - **Afficher dans le Finder** — pour les fichiers importés depuis votre Mac, cette action révèle le dossier où se trouve le fichier audio sur votre Mac.
 - **Ouvrir dans** — exporte le fichier audio vers une autre application.
-- **Supprimer du service cloud** — supprime le fichier de la bibliothèque musicale et du stockage cloud. **Cette action est irréversible.**
-- **Supprimer de la bibliothèque musicale** — supprime la chanson de votre bibliothèque musicale, mais le fichier reste dans le stockage. Si la synchronisation automatique est activée et que le fichier existe sur le stockage distant, il réapparaîtra dans votre bibliothèque après une opération de synchronisation.
+- **Supprimer du stockage cloud** — supprime le fichier de la bibliothèque musicale et du stockage cloud. **Cette action est irréversible.**
+- **Supprimer de la bibliothèque** — supprime la chanson de votre bibliothèque musicale, mais le fichier reste dans le stockage. Si la synchronisation automatique est activée et que le fichier existe sur le stockage distant, il réapparaîtra dans votre bibliothèque après une opération de synchronisation.
 
 ### Pour les collections de chansons
 
 Pour les collections de chansons telles que les Albums, Artistes, Genres ou Compositeurs, le menu options inclut les actions suivantes.
 
-- **Tout lire** — remplace la file de l'audio player par les chansons de la collection sélectionnée.
+- **Lire tout** — remplace la file de l'audio player par les chansons de la collection sélectionnée.
 - **Lire ensuite** — ajoute les chansons de cette collection en haut de la file de l'audio player.
 - **Lire plus tard** — ajoute les chansons de cette collection en bas de la file de l'audio player.
-- **Ajouter à une liste de lecture** — inclut les chansons de cette collection dans une liste de lecture, avec la possibilité d'en créer une nouvelle.
-- **Activer le mode hors ligne** — télécharge les chansons de cette collection dans les fichiers locaux. Les fichiers apparaissent dans l'onglet **Fichiers locaux** et la section **Musique hors ligne**. Si de nouveaux éléments sont ajoutés à la collection sur le serveur, ils seront téléchargés automatiquement.
+- **Ajouter à la playlist** — inclut les chansons de cette collection dans une liste de lecture, avec la possibilité d'en créer une nouvelle.
+- **Activer le mode hors ligne** — télécharge les chansons de cette collection dans les fichiers locaux. Les fichiers apparaissent dans l'onglet **Fichiers locaux** et la section **Fichiers dans cette application**. Si de nouveaux éléments sont ajoutés à la collection sur le serveur, ils seront téléchargés automatiquement.
 - **Modifier l'image** — modifier la pochette d'album pour la collection de chansons.
 - **Ajouter à l'archive** — regrouper toute la collection dans un seul fichier ZIP pour une sauvegarde ou un transfert facile (fonctionnalité Premium).
-- **Exporter la liste des chansons** — exporter la collection vers M3U, CSV ou TXT pour une utilisation dans d'autres lecteurs ou pour l'archivage.
-- **Supprimer de la bibliothèque musicale** — supprime la collection de chansons de votre bibliothèque musicale. Cette action ne supprime pas les fichiers réels du stockage. Si la synchronisation automatique est activée et que les fichiers existent sur le stockage distant, ils réapparaîtront dans votre bibliothèque après une opération de synchronisation.
+- **Exporter la liste** — exporter la collection vers M3U, CSV ou TXT pour une utilisation dans d'autres lecteurs ou pour l'archivage.
+- **Supprimer de la bibliothèque** — supprime la collection de chansons de votre bibliothèque musicale. Cette action ne supprime pas les fichiers réels du stockage. Si la synchronisation automatique est activée et que les fichiers existent sur le stockage distant, ils réapparaîtront dans votre bibliothèque après une opération de synchronisation.
 
 ## Mode de sélection
 
@@ -147,7 +147,7 @@ Cela est particulièrement utile pour nettoyer les compilations «&nbsp;Artistes
 
 Appuyez sur Plus d'actions → Paramètres pour configurer vos préférences de bibliothèque musicale.
 
-### Lecture des métadonnées
+### Analyse des métadonnées
 
 Lorsque vous ajoutez des pistes à la bibliothèque, le lecteur de métadonnées se met au travail. Ce processus en arrière-plan lit toutes les métadonnées de vos pistes et les organise par Artiste, Album, Genre et Compositeur. Vous pouvez ajuster la vitesse de lecture des métadonnées pour charger les données plus rapidement — sachez que la lecture plus rapide consomme plus d'énergie. Vous pouvez également désactiver entièrement le lecteur de métadonnées et afficher les noms de fichiers à la place des informations de balise.
 
@@ -157,34 +157,34 @@ Il est important de noter que le lecteur de métadonnées met uniquement à jour
 
 - **Désactivé** — le lecteur de métadonnées est désactivé et les noms de fichiers sont affichés à la place des données de balises audio.
 - **Chanson actuelle** — l'application lit les métadonnées uniquement pour la chanson en cours de lecture. Utilisez cette option si vous avez une connexion réseau lente pour éviter que le lecteur de métadonnées n'envoie de nombreuses requêtes au serveur cloud, ce qui pourrait provoquer des interruptions de lecture.
-- **File de lecture** — l'application lit les métadonnées pour toutes les chansons dans la file de l'audio player.
+- **File d'attente de lecture** — l'application lit les métadonnées pour toutes les chansons dans la file de l'audio player.
 - **Bibliothèque** — l'application lit les métadonnées pour toutes les chansons de la bibliothèque musicale.
 
-Lorsque le commutateur **Lecture des métadonnées en arrière-plan** est activé, le lecteur de métadonnées continue de fonctionner en mode arrière-plan. Notez que si l'application consomme beaucoup d'énergie pendant la lecture audio, le système d'exploitation iOS peut la suspendre.
+Lorsque le commutateur **Analyse en arrière-plan** est activé, le lecteur de métadonnées continue de fonctionner en mode arrière-plan. Notez que si l'application consomme beaucoup d'énergie pendant la lecture audio, le système d'exploitation iOS peut la suspendre.
 
-Ainsi, si vous disposez d'une grande collection de musique, il est conseillé d'utiliser la version de bureau de l'application pour la synchronisation des métadonnées. Vous pouvez ensuite utiliser la fonctionnalité de sauvegarde et restauration des données dans les paramètres de l'application pour transférer la bibliothèque synchronisée du bureau vers le mobile.
+Ainsi, si vous disposez d'une grande collection de musique, il est conseillé d'utiliser la version de bureau de l'application pour la synchronisation des métadonnées. Vous pouvez ensuite utiliser la fonctionnalité Sauvegarde et restauration dans les paramètres de l'application pour transférer la bibliothèque synchronisée du bureau vers le mobile.
 
 Lorsque l'option **Normaliser l'encodage des métadonnées** est activée, l'application normalise automatiquement l'encodage des métadonnées pour toutes les chansons de la bibliothèque musicale. Cela corrige les problèmes où l'encodage des balises audio est cassé (par exemple après avoir modifié des fichiers sur un PC Windows) et empêche l'affichage de caractères incorrects dans les informations de piste.
 
 L'action **Recharger les métadonnées** marque chaque fichier de votre bibliothèque musicale comme ayant des métadonnées manquantes, déclenchant ainsi le lecteur de métadonnées pour actualiser chaque enregistrement.
 
-Appuyez sur **Démarrer la lecture des métadonnées** pour déclencher le lecteur manuellement. La progression de l'opération s'affiche ci-dessous.
+Appuyez sur **Démarrer l’analyse des métadonnées** pour déclencher le lecteur manuellement. La progression de l'opération s'affiche ci-dessous.
 
-### Synchronisation en ligne
+### Analyse du stockage cloud
 
-La synchronisation automatique de musique en ligne vous permet d'ajouter automatiquement des pistes depuis les services cloud connectés à la bibliothèque musicale. Pour activer cette fonctionnalité, accédez aux Paramètres de la bibliothèque musicale et sélectionnez les dossiers de synchronisation.
+La synchronisation automatique de musique en ligne vous permet d'ajouter automatiquement des pistes depuis les services cloud connectés à la bibliothèque musicale. Pour activer cette fonctionnalité, accédez à Paramètres → Bibliothèque → Analyse du stockage cloud et sélectionnez **Dossiers cloud**.
 
-Avec cette option activée, l'application analyse tous les dossiers sélectionnés, identifie les fichiers audio pris en charge et les intègre de manière transparente dans votre bibliothèque. Vous pouvez démarrer ou arrêter la synchronisation en appuyant sur l'action de menu correspondante.
+Avec cette option activée, l'application analyse tous les dossiers sélectionnés, identifie les fichiers audio pris en charge et les intègre de manière transparente dans votre bibliothèque. Vous pouvez démarrer ou arrêter l'analyse en appuyant sur **Démarrer l’analyse** ou **Arrêter l’analyse**.
 
-La synchronisation de musique en ligne fonctionne exclusivement lorsque l'application est au premier plan, ce qui signifie que la synchronisation d'une grande bibliothèque peut prendre du temps. Pour accélérer le processus, laissez votre application ouverte, connectez-la à une source d'alimentation et activez Écran → Toujours actif dans les paramètres de l'application.
+La synchronisation de musique en ligne fonctionne exclusivement lorsque l'application est au premier plan, ce qui signifie que la synchronisation d'une grande bibliothèque peut prendre du temps. Pour accélérer le processus, laissez votre application ouverte, connectez-la à une source d'alimentation et activez Fenêtre → Empêcher le verrouillage de l’écran dans les paramètres de l'application.
 
 Vous pouvez également effectuer la synchronisation de musique en ligne sur la version de bureau de l'application et transférer la bibliothèque musicale vers la version iOS à l'aide de la fonctionnalité Sauvegarde et restauration.
 
-Vous pouvez également définir la fréquence de synchronisation de votre bibliothèque musicale en ligne. Si vous définissez l'intervalle sur Immédiatement, la synchronisation en ligne démarrera chaque fois que vous ouvrirez l'application.
+Vous pouvez également définir la fréquence d'analyse de vos dossiers cloud avec **Intervalle d’analyse**. Si vous définissez l'intervalle sur Immédiatement, la synchronisation en ligne démarrera chaque fois que vous ouvrirez l'application.
 
 ### Synchronisation hors ligne
 
-Ici, vous pouvez configurer la synchronisation de musique hors ligne.
+Les dossiers hors ligne synchronisés se configurent dans Paramètres → Gestionnaire de fichiers, et les dossiers locaux sont analysés dans Paramètres → Bibliothèque → Analyser le stockage local.
 
 #### Dossiers hors ligne synchronisés
 
@@ -192,13 +192,13 @@ Lorsque vous rendez un dossier cloud disponible hors ligne (via le menu Plus d'a
 
 Sur cet écran, vous pouvez démarrer manuellement la synchronisation des dossiers hors ligne, révéler le dossier hors ligne dans son dossier parent et désactiver le mode hors ligne pour le dossier. La désactivation du mode hors ligne supprime toutes les copies locales des fichiers de votre appareil.
 
-#### Intervalle de temps
+#### Intervalle de synchronisation des dossiers hors ligne
 
 Vous pouvez définir l'intervalle de temps pour la fréquence à laquelle l'application doit vérifier les modifications dans les dossiers hors ligne.
 
-#### Démarrer l'analyse des dossiers locaux
+#### Analyser les dossiers locaux
 
-Cette option analyse tous les dossiers locaux situés dans le répertoire Documents de l'application pour trouver les fichiers audio pris en charge. Tous ces fichiers locaux sont ajoutés de manière transparente à votre bibliothèque musicale. Les fichiers locaux situés sur votre appareil mais en dehors de cette application doivent être ajoutés manuellement à la bibliothèque musicale, car l'application n'a pas accès aux fichiers en dehors du répertoire Documents de l'application en raison des restrictions de sécurité iOS / macOS.
+Appuyez sur **Démarrer l’analyse** pour analyser tous les dossiers locaux situés dans le répertoire Documents de l'application pour trouver les fichiers audio pris en charge. Tous ces fichiers locaux sont ajoutés de manière transparente à votre bibliothèque musicale. Les fichiers locaux situés sur votre appareil mais en dehors de cette application doivent être ajoutés manuellement à la bibliothèque musicale, car l'application n'a pas accès aux fichiers en dehors du répertoire Documents de l'application en raison des restrictions de sécurité iOS / macOS.
 
 #### Important
 
@@ -206,22 +206,22 @@ Il est conseillé de lancer périodiquement la synchronisation de musique hors l
 
 ### Personnalisation
 
-Dans cette section, vous pouvez configurer le style de l'écran de la bibliothèque musicale selon vos préférences. Trois options sont disponibles : Menu simple, Menu groupé, Menu à onglets. Vous pouvez également activer ou désactiver l'affichage des pochettes d'album dans les écrans de détail d'album.
+Dans cette section, vous pouvez configurer le style de l'écran de la bibliothèque musicale selon vos préférences. Deux options sont disponibles : Menu simple et Menu à onglets. Vous pouvez également activer ou désactiver l'affichage des pochettes d'album dans les écrans de détail d'album.
 
 ### Pochettes d'album
 
 Ici, vous pouvez configurer la façon dont l'application charge et stocke les illustrations d'album.
 
 - **Type de réseau** — choisissez Wi-Fi ou Wi-Fi et données cellulaires pour les téléchargements de pochettes.
-- **Charger les pochettes pour les fichiers en ligne** — lorsque cette option est activée, les pochettes d'album intégrées sont chargées pour les fichiers stockés dans le stockage cloud. Cela peut utiliser des données réseau supplémentaires.
+- **Charger les couvertures d'album pour les fichiers en ligne** — lorsque cette option est activée, les pochettes d'album intégrées sont chargées pour les fichiers stockés dans le stockage cloud. Cela peut utiliser des données réseau supplémentaires.
 - **Rechercher dans le dossier** — lorsque cette option est activée, si une piste n'a pas de pochette intégrée, l'application recherche des images JPEG ou PNG dans le même dossier et les utilise comme illustration d'album.
-- **Qualité des pochettes** — choisissez la qualité des pochettes d'album stockées sur votre appareil.
+- **Qualité** — choisissez la qualité des pochettes d'album stockées sur votre appareil.
 - **Afficher dans le dossier** — ouvrir le dossier où les pochettes d'album sont mises en cache pour vous permettre de les gérer ou de les sauvegarder.
 - **Tout supprimer** — supprimer les pochettes d'album mises en cache pour libérer de l'espace de stockage et forcer l'application à les recharger à la demande.
 
 Par défaut, l'application vérifie la présence de pochettes d'album intégrées dans vos pistes et les affiche si elles sont disponibles. S'il n'y a pas d'illustrations d'album intégrées et que l'option **Rechercher dans le dossier** est activée, l'application vérifie le dossier parent pour des images JPEG ou PNG et les utilise comme illustration d'album pour toutes les pistes de ce dossier.
 
-### Listes de lecture
+### Playlists
 
 Vous pouvez activer l'option d'ajout de la même chanson à une liste de lecture deux fois. Par défaut, cette option est désactivée.
 
@@ -230,21 +230,21 @@ Vous pouvez activer l'option d'ajout de la même chanson à une liste de lecture
 Vous pouvez gérer votre liste de chansons récemment lues.
 
 - **Supprimer la liste** — supprimer toute la liste des chansons récemment lues.
-- **Modifier la taille de la liste** — définir le nombre d'éléments qui apparaissent dans la liste.
-- **Exporter la liste des chansons** — exporter votre liste de chansons récemment lues vers M3U, CSV ou TXT. Des instructions détaillées sont disponibles [ici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Nombre d'éléments dans la liste** — définir le nombre d'éléments qui apparaissent dans la liste.
+- **Exporter la liste** — exporter votre liste de chansons récemment lues vers M3U, CSV ou TXT. Des instructions détaillées sont disponibles [ici](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoris
 
 Vous pouvez gérer la liste de vos chansons favorites.
 
-- **Modification simultanée** — lorsque cette option est activée, l'ajout d'une chanson aux favoris l'ajoute à la fois dans la bibliothèque musicale et dans la section fichiers en même temps.
+- **Édition simultanée** — lorsque cette option est activée, l'ajout d'une chanson aux favoris l'ajoute à la fois dans la bibliothèque musicale et dans la section fichiers en même temps.
 - **Supprimer la liste** — supprimer toute la liste des chansons favorites.
-- **Exporter la liste des chansons** — comme pour les Récents, exporter la liste des favoris vers M3U, CSV ou TXT.
+- **Exporter la liste** — comme pour les Récents, exporter la liste des favoris vers M3U, CSV ou TXT.
 
 ### Supprimer la bibliothèque
 
 Cette action effacera la base de données de la bibliothèque musicale, mais laissera vos fichiers musicaux intacts dans le stockage.
 
-### Limite de chargement du contenu
+### Éléments par page
 
-Par défaut, l'application utilise la pagination pour réduire le temps de chargement du contenu et maintenir la réactivité des grandes bibliothèques. Cependant, vous pouvez désactiver cette option et permettre à l'application de charger toutes les données disponibles en une seule fois. Pour ce faire, ouvrez les paramètres de l'application, faites défiler jusqu'à Personnalisation → Limite de chargement du contenu et choisissez Désactivé.
+Par défaut, l'application utilise la pagination pour réduire le temps de chargement du contenu et maintenir la réactivité des grandes bibliothèques. Cependant, vous pouvez désactiver cette option et permettre à l'application de charger toutes les données disponibles en une seule fois. Pour ce faire, ouvrez les paramètres de l'application, faites défiler jusqu'à Personnalisation → Éléments par page et choisissez Tous les éléments.

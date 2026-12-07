@@ -68,11 +68,11 @@ Synology QuickConnect ID는 포트 포워딩과 같은 복잡한 네트워크 �
 
 [Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) 및 [Flacbox](https://apps.apple.com/us/app/flacbox-hi-res-music-player/id1097564256)는 iOS 및 macOS 장치용으로 설계된 음악 플레이어 앱으로, 각각 음악 라이브러리를 관리하고 즐기기 위한 고유한 기능과 성능을 제공합니다.
 
-1. Evermusic 또는 Flacbox 앱을 열고 **연결하기** 탭으로 이동합니다.
+1. Evermusic 또는 Flacbox 앱을 열고 **연결** 탭으로 이동합니다.
 
-![연결하기](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
+![연결](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. **클라우드 서비스 연결**을 선택하고 **Synology Drive**를 선택합니다.
+2. **클라우드 저장소 연결**을 선택하고 **Synology Drive**를 선택합니다.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -109,7 +109,7 @@ DSM 4.2부터 Synology는 보안을 강화하기 위해 **2단계 인증**을 �
 
 세션이 만료되면 앱을 수동으로 다시 인증해야 합니다. 재인증하려면:
 
-1. 앱에서 **연결하기** 탭으로 이동합니다.
+1. 앱에서 **연결** 탭으로 이동합니다.
 2. 서버 이름 옆의 **추가 작업** 버튼을 탭합니다.
 3. 메뉴에서 **설정**을 선택하여 새 인증 코드를 입력하고 재인증 프로세스를 완료합니다.
 
@@ -117,7 +117,7 @@ DSM 4.2부터 Synology는 보안을 강화하기 위해 **2단계 인증**을 �
 
 ## 6단계: 음악 탐색 및 재생
 
-1. 연결되면 장치가 **연결된 장치** 목록에 표시됩니다.
+1. 연결되면 서버가 **클라우드 저장소** 섹션에 표시됩니다.
 
 ![연결된 장치](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,9 +127,9 @@ DSM 4.2부터 Synology는 보안을 강화하기 위해 **2단계 인증**을 �
 
 ## 7단계: 연결된 클라우드 폴더를 음악 라이브러리에 추가
 
-1. 앱에서 **음악 라이브러리** 섹션을 엽니다.
-2. **음악 추가**를 선택하고 **연결하기**를 선택합니다.
-3. 연결된 NAS 서버를 선택하고 **Music** 폴더를 선택합니다. **완료됨**을 탭합니다.
+1. 앱에서 **라이브러리** 섹션을 엽니다.
+2. **추가 작업** 버튼을 탭하고 **파일 추가**를 선택한 다음 **연결**을 선택합니다.
+3. 연결된 NAS 서버를 선택하고 **Music** 폴더를 선택합니다. **완료**를 탭합니다.
 4. 앱이 음악 폴더를 스캔하고 지원되는 오디오 파일을 음악 라이브러리에 추가합니다. 메타데이터가 로드되고 트랙이 앨범, 아티스트 및 장르별로 그룹화됩니다.
 
 ## 결론

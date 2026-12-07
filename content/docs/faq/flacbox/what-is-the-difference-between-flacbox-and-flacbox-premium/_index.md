@@ -55,17 +55,6 @@ Once you upgrade your app, you will see the Premium status screen with details o
   width="600"
 >}}
 
-## Try Premium for Free
-
-Additionally, there's a limited-time opportunity to "**Try Premium for Free**". You can access this feature through the "Try Premium for Free" menu. By simply watching an advertisement or spreading the word about the app to your friends, you can unlock the Premium version for free during this promotional period. This provides you with a chance to experience the premium features without any financial commitment.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Contains ads, occasionally interrupting your music listening.

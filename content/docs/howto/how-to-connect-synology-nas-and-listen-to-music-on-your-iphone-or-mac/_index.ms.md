@@ -72,7 +72,7 @@ Synology QuickConnect ID ialah pengecam unik yang membolehkan anda mengakses Syn
 
 ![Sambungan](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Pilih **Sambungkan perkhidmatan awan** dan pilih **Synology Drive**.
+2. Pilih **Sambungkan storan awan** dan pilih **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Ini memastikan bahawa walaupun anda mengakses NAS anda dari rangkaian yang tidak
 
 ## Langkah 6: Navigasi dan Main Muzik
 
-1. Setelah disambungkan, peranti akan muncul dalam senarai **Peranti Bersambung**.
+1. Setelah disambungkan, pelayan akan muncul dalam bahagian **Storan awan**.
 
 ![Peranti Bersambung](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ Ini memastikan bahawa walaupun anda mengakses NAS anda dari rangkaian yang tidak
 
 ## Langkah 7: Tambah Folder Awan Bersambung ke Perpustakaan Muzik
 
-1. Buka bahagian **Perpustakaan Muzik** dalam aplikasi.
-2. Pilih **Tambah Muzik** dan pilih **Sambungan**.
+1. Buka bahagian **Perpustakaan** dalam aplikasi.
+2. Ketik butang **Lebih banyak tindakan**, pilih **Tambah fail** dan pilih **Sambungan**.
 3. Pilih pelayan NAS bersambung anda dan pilih folder **Music**. Ketik **Selesai**.
 4. Aplikasi akan mengimbas folder muzik dan menambah fail audio yang disokong ke perpustakaan muzik. Metadata akan dimuatkan, dan trek anda akan dikumpulkan mengikut album, artis dan genre.
 

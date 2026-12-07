@@ -1,12 +1,14 @@
 ---
 title: "Archivos locales"
 date: 2020-01-01
-description: "Domina la sección de Archivos locales en Evermusic. Aprende a importar, editar, organizar y acceder a archivos sin conexión usando unidades USB, uso compartido de archivos iTunes / Finder, Wi-Fi Drive y descargas de la nube. Configura cada ajuste del gestor de archivos desde el tipo de red y transferencias paralelas hasta descargas en segundo plano, intervalos de sincronización de carpetas offline, nombres de archivo completos, modo de edición de archivos en línea, comportamiento de copiar al abrir, caché de miniaturas y limpieza de archivos temporales."
+description: "Domina la sección de Archivos locales en Evermusic. Aprende a importar, editar, organizar y acceder a archivos sin conexión usando unidades USB, uso compartido de archivos iTunes / Finder, Wi-Fi Drive y descargas de la nube. Configura cada ajuste del gestor de archivos desde el tipo de red y transferencias paralelas hasta descargas en segundo plano, intervalos de sincronización de carpetas sin conexión, nombres de archivo completos, modo de edición de archivos en línea, comportamiento de copiar al abrir, caché de miniaturas y limpieza de archivos temporales."
 keywords: [
   "Evermusic", "archivos locales", "reproducción sin conexión", "gestor de archivos",
   "unidad flash USB", "Wi-Fi Drive", "uso compartido de archivos iTunes",
-  "edición de archivos de audio", "carpetas offline", "importar música iPhone",
-  "ajustes del gestor de archivos", "transferencias en segundo plano", "descargas paralelas"
+  "edición de archivos de audio", "carpetas sin conexión", "importar música iPhone",
+  "ajustes del gestor de archivos", "transferencias en segundo plano", "descargas paralelas",
+  "cola de transferencias", "guardar archivos descargados", "mostrar nombres de archivo completos",
+  "archivos en línea de solo lectura", "caché de miniaturas de archivos", "limpieza de archivos temporales"
 ]
 tags: ["evermusic", "guía", "archivos", "local"]
 readingTime: 8
@@ -51,7 +53,7 @@ Transfiere archivos de forma inalámbrica como se describe [aquí](/docs/howto/h
 
 ## Cola de Transferencias
 
-En la esquina superior izquierda de la barra de navegación, encontrarás un botón 'Transferencias'. Púlsalo para acceder a la cola de transferencias, donde puedes supervisar y gestionar todas tus descargas y subidas. Además, tienes la flexibilidad de ajustar la velocidad de la cola de transferencia y el tipo de red en los ajustes de la app.
+En la esquina superior izquierda de la barra de navegación, encontrarás un botón 'Transferencias'. Púlsalo para acceder a la cola de transferencias, donde puedes supervisar y gestionar todas tus descargas y subidas. Además, puedes ajustar la velocidad de la cola de transferencia y el tipo de red en los ajustes de la app.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Cola de Transferencias de Archivos" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-transfers.webp" >}}
@@ -59,7 +61,7 @@ En la esquina superior izquierda de la barra de navegación, encontrarás un bot
 
 ## Sección de Acceso Rápido
 
-En la parte superior de la pantalla, una sección de acceso rápido proporciona vínculos convenientes a tus archivos y carpetas recientes y favoritos.
+En la parte superior de la pantalla, una sección de acceso rápido ofrece enlaces prácticos a tus archivos y carpetas recientes y favoritos.
 
 ## Recientes
 
@@ -71,7 +73,7 @@ Esta sección muestra todos los archivos o carpetas abiertos recientemente.
 
 ## Favoritos
 
-Puedes marcar archivos o carpetas como favoritos y acceder a ellos en esta sección. Además, puedes añadir una carpeta ubicada en tu dispositivo a tus favoritos. Para hacerlo, abre la sección de favoritos, pulsa los tres puntos en la esquina superior derecha y elige el elemento de menú 'Añadir carpeta'.
+Puedes marcar archivos o carpetas como favoritos y acceder a ellos en esta sección. Además, puedes añadir una carpeta ubicada en tu dispositivo a tus favoritos. Para hacerlo, abre la sección de favoritos, pulsa los tres puntos en la esquina superior derecha y elige el elemento de menú 'Añadir carpeta'. Sigue las indicaciones para añadir una carpeta de tu dispositivo a tus favoritos y acceder a ella rápidamente.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Favoritos — Añadir Carpeta Desde Tu Dispositivo" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
@@ -82,9 +84,9 @@ Puedes marcar archivos o carpetas como favoritos y acceder a ellos en esta secci
 La barra de herramientas superior, ubicada bajo la barra de navegación, ofrece varias acciones:
 
 - **Buscar:** Realiza una búsqueda dentro de la carpeta actual.
-- **Continuar reproducción:** Si está habilitada en los ajustes de la aplicación, esta función restaura la cola del reproductor de audio y la última posición de medios para la carpeta actual.
+- **Continuar reproducción:** Si está habilitada en los ajustes de la aplicación, esta función restaura la cola del reproductor de audio y la última posición de reproducción para la carpeta actual, para que puedas continuar donde dejaste la última reproducción.
 - **Reproducir todo:** Escanea la carpeta actual y sus subcarpetas y añade archivos a la cola del reproductor con el orden de clasificación actual.
-- **Reproducción aleatoria:** Similar a 'Reproducir todo', pero mezcla los archivos antes de añadirlos a la cola del reproductor de audio.
+- **Reproducir todo en orden aleatorio:** Similar a 'Reproducir todo', pero mezcla los archivos antes de añadirlos a la cola del reproductor de audio.
 
 Puedes mostrar u ocultar la barra de herramientas superior con un gesto de deslizamiento hacia abajo.
 
@@ -123,7 +125,7 @@ Muestra archivos y carpetas almacenados en el directorio Documentos de la app y 
 
 ## Archivos en este iPhone/iPad/Mac
 
-Muestra archivos ubicados en tu dispositivo pero en diferentes aplicaciones. Puedes importarlos a esta aplicación usando el selector de archivos del sistema. Para activar el selector, elige 'Abrir archivos...' para seleccionar archivos o 'Abrir carpetas...' para seleccionar carpetas. Instrucciones detalladas disponibles [aquí](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). También puedes conectar una carpeta ubicada en tu dispositivo usando 'Conectar una carpeta'. Para desconectar, pulsa 'Más acciones' y elige 'Desconectar'.
+Muestra archivos ubicados en tu dispositivo pero en diferentes aplicaciones. Puedes importarlos a esta aplicación usando el selector de archivos del sistema. Para activar el selector, elige 'Abrir los archivos...' para seleccionar archivos o 'Abrir las carpetas...' para seleccionar carpetas. Tienes instrucciones detalladas sobre cómo importar música local guardada en tu iPhone o Mac [aquí](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). También puedes conectar una carpeta ubicada en tu dispositivo y acceder rápidamente a su contenido. Usa el elemento de menú 'Conectar una carpeta' y elige una carpeta de tu dispositivo. Toca 'Hecho' y la app creará un enlace a esa carpeta con acceso de lectura y escritura, para que puedas gestionar los archivos directamente desde esta app. Para desconectar una carpeta de tu dispositivo, toca el botón 'Más acciones' y elige 'Desconectar'.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Archivos en Este iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -131,7 +133,7 @@ Muestra archivos ubicados en tu dispositivo pero en diferentes aplicaciones. Pue
 
 ## Importar Archivos de Tarjetas Flash USB Conectadas
 
-Instrucciones detalladas sobre cómo conectar una tarjeta flash USB a tu iPhone están disponibles [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Tienes instrucciones detalladas sobre cómo conectar una tarjeta flash USB a tu iPhone y escuchar música o gestionar los archivos que contiene [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Más Acciones
 
@@ -152,10 +154,10 @@ Si necesitas editar varios archivos, activa el modo de selección pulsando el bo
   {{< ls-card title="" subtitle="Acciones del Modo de Selección para Archivos Locales" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Reproducir a continuación:** Añade archivos o carpetas seleccionados a la parte superior de la cola del reproductor.
-- **Reproducir después:** Añade archivos o carpetas seleccionados al final de la cola del reproductor.
-- **Añadir a la Biblioteca de Música:** Incluye archivos o carpetas seleccionados en la biblioteca de música.
-- **Añadir a una Lista de Reproducción:** Añade archivos o carpetas seleccionados a una lista de reproducción.
+- **Reproducir a continuación:** Añade los archivos o carpetas seleccionados al principio de la cola del reproductor con el orden actual.
+- **Reproducir más tarde:** Añade los archivos o carpetas seleccionados al final de la cola del reproductor con el orden actual.
+- **Añadir a la biblioteca:** Incluye archivos o carpetas seleccionados en la biblioteca de música.
+- **Añadir a la lista de reproducción:** Añade archivos o carpetas seleccionados a una lista de reproducción.
 - **Copiar:** Crea una copia del archivo o carpeta seleccionado.
 - **Subir:** Sube el archivo o carpeta seleccionado al almacenamiento remoto.
 - **Mover:** Reubica el archivo o carpeta seleccionado a una ubicación diferente en el dispositivo.
@@ -164,22 +166,22 @@ Si necesitas editar varios archivos, activa el modo de selección pulsando el bo
 
 ## Menú de Opciones
 
-Para cada archivo o carpeta en la app, hay varias acciones disponibles accesibles pulsando el botón '...':
+Para cada archivo o carpeta de la app hay varias acciones disponibles, a las que accedes tocando el botón '...'. Si no ves todas las acciones, desplázate hacia abajo para verlas:
 
 - **Reproducir todo:** Reemplaza la cola del reproductor con elementos de la carpeta seleccionada.
 - **Reproducir a continuación:** Añade el archivo o carpeta a la parte superior de la cola del reproductor.
-- **Reproducir después:** Añade el archivo o carpeta al final de la cola del reproductor.
-- **Añadir a la Biblioteca de Música:** Incluye archivos o carpetas seleccionados en la biblioteca de música.
-- **Añadir a una Lista de Reproducción:** Añade el archivo o carpeta a una lista de reproducción.
+- **Reproducir más tarde:** Añade el archivo o carpeta al final de la cola del reproductor.
+- **Añadir a la biblioteca:** Incluye archivos o carpetas seleccionados en la biblioteca de música.
+- **Añadir a la lista de reproducción:** Añade el archivo o carpeta a una lista de reproducción. Si creas una lista de reproducción a partir de una carpeta, se le asignará un nombre automáticamente.
 - **Añadir a Favoritos:** Marca archivos o carpetas seleccionados como favoritos.
-- **Editar etiquetas de audio:** Abre el editor de etiquetas integrado para cambiar etiquetas de audio.
+- **Editar etiquetas de audio:** Abre el editor de etiquetas integrado para cambiar las etiquetas de audio del archivo seleccionado.
 - **Renombrar:** Modifica el nombre del archivo o carpeta seleccionado.
-- **Mover:** Reubica el archivo o carpeta seleccionado en el dispositivo.
+- **Mover:** Reubica el archivo o carpeta seleccionado en otra ubicación del dispositivo.
 - **Copiar:** Crea una copia del archivo o carpeta seleccionado.
 - **Subir:** Sube el archivo o carpeta seleccionado al almacenamiento remoto.
-- **Mostrar en Finder:** Para archivos importados desde tu Mac, esta acción revela el directorio en Finder.
-- **Abrir con:** Exporta el archivo a otra app.
-- **Eliminar:** Elimina el archivo o carpeta del dispositivo. Esta acción es irreversible.
+- **Mostrar en Finder:** Para archivos importados desde tu Mac, esta acción muestra en Finder el directorio que contiene el archivo.
+- **Abrir en:** Exporta el archivo a otra app.
+- **Eliminar:** Elimina el archivo o carpeta del dispositivo. Ten en cuenta que esta acción es irreversible y no podrás restaurar los archivos eliminados.
 
 ## Carpetas sin conexión
 
@@ -189,80 +191,91 @@ Para cada archivo o carpeta en la app, hay varias acciones disponibles accesible
 
 El modo sin conexión es una función práctica que te permite acceder a tu música favorita incluso cuando no estás conectado a internet. Cuando activas el modo sin conexión para cualquier álbum, artista, lista de reproducción, género o carpeta remota, todos los archivos de esa colección se descargarán automáticamente a tu dispositivo para reproducción sin conexión. Puedes acceder convenientemente a estos archivos en la sección 'Carpetas sin conexión' de la app.
 
-Si alguna vez necesitas sincronizar una carpeta sin conexión manualmente: Simplemente pulsa los tres puntos ubicados en la esquina superior derecha de la app y selecciona la opción 'Sincronizar'.
+Y lo que es aún más práctico: cuando añades archivos nuevos en el servidor remoto a la carpeta que has marcado para uso sin conexión, esos archivos nuevos también se descargarán automáticamente a tu dispositivo. Así siempre tendrás la música más reciente lista para disfrutarla sin conexión.
 
-Instrucciones detalladas sobre cómo reproducir música sin conexión en Evermusic & Flacbox están disponibles [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Si alguna vez necesitas sincronizar manualmente una carpeta sin conexión desde tu servicio en la nube, puedes hacerlo así: simplemente toca los tres puntos de la esquina superior derecha de la app y selecciona la opción 'Sincronizar'. Así puedes actualizar tu colección sin conexión con las pistas más recientes del servicio en la nube cuando quieras.
+
+Si te gusta personalizar aún más tu experiencia, puedes ajustar el tiempo de sincronización en los ajustes de la aplicación según tus preferencias. De este modo, tienes control total sobre cuándo y cómo se actualiza tu colección sin conexión, y siempre tendrás tus canciones favoritas disponibles, incluso sin conexión a internet.
+
+Tienes instrucciones detalladas sobre cómo reproducir música sin conexión en Evermusic y Flacbox (descargar y sincronizar de la nube a Archivos locales) [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
 ## Ajustes del Gestor de Archivos
 
-Casi cada comportamiento de la pantalla de Archivos locales es configurable en **Ajustes → Gestor de archivos**.
+Casi todo el comportamiento de la pantalla Archivos locales, desde el ancho de banda de red hasta dónde se guardan las descargas o cómo se almacenan en caché las miniaturas, se puede configurar en **Ajustes → Gestor de archivos**. Ábrelo cuando quieras ajustar la velocidad de transferencia, ahorrar espacio de almacenamiento o limitar la app solo a Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pantalla de Ajustes del Gestor de Archivos" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
 {{< /cards >}}
 
-### Transferencias de archivos (tipo de red)
+La pantalla muestra todas las opciones agrupadas en secciones claramente identificadas:
+
+### Tipo de red para transferencias de archivos
 
 Elige cómo se permite que las descargas y subidas usen la red:
 
-- **Wi-Fi:** Las transferencias solo se ejecutan cuando estás conectado a una red Wi-Fi.
-- **Wi-Fi y Datos móviles:** Las transferencias se ejecutan por Wi-Fi y usan la conexión móvil si es necesario.
+- **Wi-Fi:** Las transferencias solo se ejecutan cuando estás conectado a una red Wi-Fi. Úsalo si tienes una tarifa móvil limitada o quieres un consumo de datos móviles predecible.
+- **Wi-Fi y datos móviles:** Las transferencias se ejecutan por Wi-Fi cuando está disponible y, si no, usan tu conexión móvil. Puede consumir datos de tu tarifa móvil.
 
 ### Límite de transferencias de archivos paralelas
 
-Establece el número máximo de archivos que se pueden transferir simultáneamente.
+Establece el número máximo de archivos que se pueden transferir simultáneamente. El valor predeterminado es equilibrado; súbelo para acelerar la descarga de carpetas grandes, o bájalo en redes débiles o dispositivos antiguos para que las transferencias sean estables. Un valor más alto consume más ancho de banda, CPU y batería.
 
 ### Tareas de transferencia de archivos
 
-Abre la cola de transferencias en vivo con todas las tareas de subida/descarga.
+Abre la cola de transferencias en tiempo real: todas las tareas de subida y descarga en curso y completadas, con barras de progreso, velocidades y estado. Aquí puedes pausar, reanudar y cancelar tareas individuales. También puedes acceder a la misma cola desde el icono de flechas giratorias de la esquina superior izquierda de la pantalla Archivos locales.
 
 ### Transferencias en segundo plano
 
-Cuando está habilitado, las descargas continúan incluso después de poner Evermusic en segundo plano.
+Cuando está activado, las descargas continúan aunque pongas Evermusic en segundo plano o bloquees el dispositivo. Es útil para bibliotecas grandes en redes lentas. Nota: si la operación consume mucha energía, iOS puede suspender la app para proteger la batería.
 
 ### Guardar archivos descargados en
 
 Define tu destino predeterminado para descargas de la nube:
 
 - **Descargas:** *(predeterminado)* Todas las descargas van a la carpeta **Archivos locales → Descargas**.
-- **Preguntar siempre:** Evermusic te pide que elijas la carpeta de destino para cada descarga.
-- **Carpeta personalizada:** Elige una carpeta específica una vez.
+- **Preguntar cada vez:** Evermusic te pide que elijas la carpeta de destino para cada descarga. Es útil si organizas tu biblioteca en carpetas por artista o género en el dispositivo.
+- **Carpeta personalizada:** Elige una carpeta concreta una sola vez y todas las descargas irán allí hasta que cambies el ajuste.
 
-### Carpetas offline sincronizadas
+### Carpetas sin conexión sincronizadas
 
-Muestra cada carpeta que has marcado como 'Disponible sin conexión'.
+Muestra todas las carpetas que has marcado con 'Activar modo sin conexión' y te permite gestionarlas. Toca una carpeta para sincronizarla manualmente, mostrar su ubicación o elegir **Desactivar modo sin conexión** para dejar de seguirla y eliminar la copia local. Más información sobre los modos sin conexión [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalo de tiempo (sincronización offline)
+### Intervalo de sincronización de carpetas sin conexión
 
-Selecciona con qué frecuencia la app comprueba las carpetas offline en busca de cambios:
+Selecciona con qué frecuencia la app comprueba las carpetas sin conexión en busca de cambios:
 
-- **Inmediatamente:** Las carpetas offline se sincronizan cada vez que abres la app.
-- **15 / 30 / 60 minutos:** Comprobaciones periódicas mientras la app está activa.
-- **Manual:** Sincronización solo cuando pulsas la acción **Sincronizar** en una carpeta.
+- **Inmediatamente:** Las carpetas sin conexión se sincronizan cada vez que abres la app.
+- **De 15 minutos a 1 año:** Comprobaciones periódicas mientras la app está activa.
 
-### Mostrar nombres de archivo completos
+Para sincronizar una carpeta en cualquier otro momento, toca la acción **Sincronizar** en ella.
 
-Cuando está habilitado, el gestor de archivos muestra nombres de archivo completos incluyendo extensiones.
+### Mostrar todas las extensiones de nombre de archivo
+
+Cuando está activado, el gestor de archivos muestra los nombres de archivo completos, incluidas las extensiones (p. ej., `Song Title - Artist.flac`). Desactívalo para ocultar las extensiones y mostrar nombres más cortos y limpios. Es útil cuando trabajas con formatos de audio variados o con archivos que no son de audio.
 
 ### Editar archivos en línea
 
-Alterna toda la app entre modo lectura-escritura y solo lectura para las cuentas en la nube conectadas.
+Cambia toda la app entre el modo de lectura y escritura y el modo de solo lectura para las cuentas en la nube conectadas. Cuando el **modo de solo lectura** está activado, todas las acciones destructivas (renombrar, mover, eliminar, subir, editar etiquetas de audio) se ocultan de la interfaz para los archivos en línea. Es una gran red de seguridad si te preocupa perder datos por accidente en una biblioteca familiar compartida o en una unidad en la nube del trabajo. Los archivos locales siguen siendo totalmente editables independientemente de este ajuste.
 
-### Copiar archivos al abrir
+### Al abrir archivos externos en esta aplicación
 
-Controla qué sucede cuando abres archivos de audio desde otra app:
+Controla qué sucede cuando abres archivos de audio desde otra app (p. ej., desde la app Archivos, adjuntos de Mail, AirDrop o extensiones de compartir):
 
-- **Preguntar siempre:** Evermusic pregunta cada vez.
-- **Copiar siempre:** Los archivos se importan a la sección Archivos locales → Descargas.
-- **Abrir en el lugar:** Los archivos permanecen en su ubicación original.
+- **Copiar siempre archivos al abrir:** Los archivos se importan a la sección Archivos locales → Descargas y se convierten en copias locales permanentes.
+- **No copiar archivos al abrir:** Los archivos permanecen en su ubicación original y Evermusic accede a ellos por referencia. El enlace desaparece si se elimina el original.
 
 ### Miniaturas para archivos
 
-Gestiona las miniaturas en caché (portadas de álbum, vistas previas) junto a los archivos.
+Gestiona las miniaturas en caché (portadas de álbum, formas de onda de audio, vistas previas de imágenes) que se muestran junto a los archivos:
 
-### Eliminar archivos temporales
+- **Cargar miniaturas para archivos en línea:** Activa o desactiva la descarga de miniaturas para los archivos en la nube. Desactívalo para reducir el consumo de datos en conexiones lentas.
+- **Tipo de red para miniaturas de archivos:** Limita la carga de miniaturas a Wi-Fi o permite los datos móviles.
+- **Mostrar en carpeta:** Muestra la carpeta de caché de miniaturas para que puedas ver qué hay almacenado.
+- **Eliminar todo:** Borra todas las miniaturas en caché para recuperar espacio de almacenamiento. La app volverá a generar las miniaturas cuando vuelvas a abrir las carpetas.
 
-Vacía la carpeta de caché de la aplicación (buffers de audio, descargas incompletas, vistas previas de imágenes).
+### Archivos temporales
+
+Vacía la carpeta de caché de la aplicación (búferes de audio, descargas incompletas, vistas previas de imágenes, portadas decodificadas). El botón muestra el tamaño actual de la caché para que sepas cuánto espacio recuperarás. Puedes hacerlo en cualquier momento: Evermusic vuelve a generar lo que necesite en la siguiente reproducción.
 
 ## Personalización
 

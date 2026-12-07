@@ -1,7 +1,7 @@
 ---
 title: "iOS Audio Streaming met AVAssetResourceLoader"
 date: 2015-06-20
-description: "Leer hoe u audio kunt streamen en cachen in iOS met AVAssetResourceLoaderDelegate en AVPlayer met aangepaste URL-schema's en schijfcaching."
+description: "Leer hoe je audio kunt streamen en cachen in iOS met AVAssetResourceLoaderDelegate en AVPlayer met aangepaste URL-schema's en schijfcaching."
 keywords: ["iOS audio streaming", "AVAssetResourceLoaderDelegate", "AVURLAsset", "AVPlayer tutorial", "AVFoundation audio", "AVAssetResourceLoadingRequest", "aangepaste audiospeler iOS", "cloud audio streaming iOS", "audio caching iOS", "Swift AVPlayer aangepast schema"]
 tags: ["streaming", "AVPlayer", "AVFoundation", "iOS", "AVAssetResourceLoader", "tutorial", "Objective-C", "audio caching"]
 cascade:
@@ -16,13 +16,13 @@ authors:
 
 ![](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/diagram.png)
 
-**Samenvatting:** Gebruik `AVAssetResourceLoaderDelegate` met een aangepast URL-schema om het laden van AVPlayer-bronnen te onderscheppen. Hiermee kunt u aangepaste autorisatieheaders toevoegen voor cloudservices, audio naar schijf cachen en streaminggedrag beheren -- alles zonder een lokale HTTP-proxy te schrijven. De volledige broncode staat op [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
+**Samenvatting:** Gebruik `AVAssetResourceLoaderDelegate` met een aangepast URL-schema om het laden van AVPlayer-bronnen te onderscheppen. Hiermee kun je aangepaste autorisatieheaders toevoegen voor cloudservices, audio naar schijf cachen en streaminggedrag beheren -- alles zonder een lokale HTTP-proxy te schrijven. De volledige broncode staat op [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
 
 ---
 
 ## Waarom AVPlayer een aangepaste bronlader nodig heeft
 
-`AVPlayer` speelt audio af van lokale bestanden en externe URL's. Voor de meeste cloudservices (Dropbox, Google Drive, Box) kunt u een directe download-URL doorgeven en werkt afspelen direct.
+`AVPlayer` speelt audio af van lokale bestanden en externe URL's. Voor de meeste cloudservices (Dropbox, Google Drive, Box) kun je een directe download-URL doorgeven en werkt afspelen direct.
 
 Sommige services zoals **Yandex.Disk** en **WebDAV** vereisen echter aangepaste autorisatieheaders bij GET-verzoeken. `AVPlayer` biedt geen ingebouwde manier om deze headers in te voegen.
 
@@ -30,11 +30,11 @@ De oplossing: gebruik de eigenschap `resourceLoader` van `AVURLAsset`. Deze API 
 
 ### Hoe het werkt
 
-`AVPlayer` gebruikt `resourceLoader` wanneer het het URL-schema niet herkent. Door `https://` te vervangen door een aangepast schema (bijv. `customscheme://`) dwingt u AVPlayer om alle laadopdrachten te delegeren naar uw app.
+`AVPlayer` gebruikt `resourceLoader` wanneer het het URL-schema niet herkent. Door `https://` te vervangen door een aangepast schema (bijv. `customscheme://`) dwing je AVPlayer om alle laadopdrachten te delegeren naar je app.
 
-U moet twee `AVAssetResourceLoaderDelegate`-methoden implementeren:
+Je moet twee `AVAssetResourceLoaderDelegate`-methoden implementeren:
 
-1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- wordt aangeroepen wanneer AVPlayer data nodig heeft. Sla de `AVAssetResourceLoadingRequest` op en start uw gegevenslaadbewerkng.
+1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- wordt aangeroepen wanneer AVPlayer data nodig heeft. Sla de `AVAssetResourceLoadingRequest` op en start je gegevenslaadbewerkng.
 2. **`resourceLoader:didCancelLoadingRequest:`** -- wordt aangeroepen wanneer een verzoek wordt geannuleerd of vervangen.
 
 ## Een aangepaste AVPlayer aanmaken
@@ -52,7 +52,7 @@ self.player = [AVPlayer playerWithPlayerItem:item];
 ```
 
 Deze code:
-- Definieert een URL met uw aangepaste schema
+- Definieert een URL met je aangepaste schema
 - Maakt een `AVURLAsset` aan met een delegate op de hoofdwachtrij
 - Bouwt een `AVPlayerItem` vanuit het asset
 - Initialiseert `AVPlayer`
@@ -141,7 +141,7 @@ Deze aanpak drijft de audiostreaming-engine in [Evermusic](https://apps.apple.co
 ## Veelgestelde vragen
 
 {{% ls-details title="Wanneer moet ik AVAssetResourceLoaderDelegate gebruiken in plaats van een directe URL?" closed="true" %}}
-Gebruik het wanneer de cloudservice aangepaste autorisatieheaders vereist, wanneer u schijfcaching nodig heeft voor gestreamde audio, of wanneer u gedetailleerde controle wilt over hoe gegevens worden geladen en gebufferd.
+Gebruik het wanneer de cloudservice aangepaste autorisatieheaders vereist, wanneer je schijfcaching nodig hebt voor gestreamde audio, of wanneer je gedetailleerde controle wilt over hoe gegevens worden geladen en gebufferd.
 {{% /ls-details %}}
 
 {{% ls-details title="Werkt deze aanpak met Swift?" closed="true" %}}
@@ -153,5 +153,5 @@ Ja. `AVAssetResourceLoaderDelegate` werkt met elk mediatype dat AVPlayer onderst
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunt dit achtergrond-audioweergave?" closed="true" %}}
-Ja, zolang u de achtergrondmodus "Audio, AirPlay en Picture in Picture" inschakelt in de mogelijkheden van uw app en uw `AVAudioSession` correct configureert.
+Ja, zolang je de achtergrondmodus "Audio, AirPlay en Picture in Picture" inschakelt in de mogelijkheden van je app en je `AVAudioSession` correct configureert.
 {{% /ls-details %}}

@@ -53,17 +53,6 @@ Setelah anda menaik taraf apl anda, anda akan melihat skrin status Premium denga
   width="600"
 >}}
 
-## Cuba Premium Percuma
-
-Selain itu, terdapat peluang masa terhad untuk "**Cuba Premium Percuma**". Anda boleh mengakses ciri ini melalui menu "Cuba Premium Percuma". Dengan hanya menonton iklan atau menyebarkan berita tentang apl kepada rakan-rakan anda, anda boleh membuka kunci versi Premium secara percuma semasa tempoh promosi ini. Ini memberi anda peluang untuk mengalami ciri premium tanpa sebarang komitmen kewangan.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Mengandungi iklan, kadang-kadang mengganggu pendengaran muzik anda.

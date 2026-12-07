@@ -21,7 +21,7 @@ authors:
 एक नया **फुलस्क्रीन एल्बम कवर स्टाइल** एक साफ, बिना ध्यान भटकाने वाली प्लेबैक स्क्रीन प्रदान करता है। केवल आवश्यक नियंत्रण दिखाई देते हैं, जिससे आर्टवर्क केंद्र में रहता है।
 
 > यहाँ सक्षम करें:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `सेटिंग्स > ऑडियो प्लेयर > वैयक्तिकरण > ऑडियो प्लेयर स्क्रीन शैली`
 
 ## Aliyun Drive (阿里云盘) सपोर्ट
 
@@ -43,14 +43,14 @@ Evermusic अब **Aliyun Drive** से कनेक्ट होता है,
 - CoverFlow
 
 > यहाँ समायोजित करें:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `सेटिंग्स > ऑडियो प्लेयर > वैयक्तिकरण > एल्बम कवर स्क्रॉलिंग शैली`
 
 ## छोटी स्क्रीन के लिए कॉम्पैक्ट लिस्ट सेल
 
 **कॉम्पैक्ट मोड**, कम स्पेसिंग और **छोटे आइकन** के साथ लिस्ट सेल के लेआउट को नियंत्रित करें। यह छोटे डिवाइस पर दिखाई देने वाली सामग्री को अधिकतम करने में मदद करता है।
 
 > यहाँ कस्टमाइज़ करें:  
-> `Settings > Personalization > List Cells Style`
+> `सेटिंग्स > वैयक्तिकरण > सूची में आइटम का रूप`
 
 ## ड्रैग-एंड-ड्रॉप फाइल मैनेजमेंट
 
@@ -65,7 +65,7 @@ Evermusic अब **Aliyun Drive** से कनेक्ट होता है,
 - एम्बेडेड आर्टवर्क वाली क्लाउड-स्टोर्ड फाइलें
 
 > क्लाउड फाइलों के लिए एम्बेडेड कवर सपोर्ट सक्षम करें:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `सेटिंग्स > लाइब्रेरी > एल्बम कवर > ऑनलाइन फ़ाइलों के लिए एल्बम कवर लोड करें`
 
 ## iTunes लाइब्रेरी कवर फिक्स
 
@@ -86,7 +86,7 @@ Evermusic 6.8 तीन क्षेत्रों पर केंद्रि
 {{% /ls-details %}}
 
 {{% ls-details title="क्या मैं एल्बम कवर स्क्रॉल स्टाइल को कस्टमाइज़ कर सकता हूँ?" closed="true" %}}
-हाँ। Settings > Audio Player > Personalization > Album Covers Scrolling Style पर जाएं और छह विकल्पों में से चुनें: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder या CoverFlow।
+हाँ। सेटिंग्स > ऑडियो प्लेयर > वैयक्तिकरण > एल्बम कवर स्क्रॉलिंग शैली पर जाएं और कोई शैली चुनें, जैसे Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder या Cover Flow।
 {{% /ls-details %}}
 
 {{% ls-details title="क्या मिनिमल प्लेयर स्क्रीन सभी डिवाइस के साथ काम करती है?" closed="true" %}}

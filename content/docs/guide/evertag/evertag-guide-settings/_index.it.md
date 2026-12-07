@@ -15,10 +15,10 @@ readingTime: 14
 In questa schermata puoi accedere alle impostazioni dell'applicazione e aggiornarla alla versione Premium. La radice delle Impostazioni è raggruppata nelle seguenti sezioni:
 
 - **Acquisti e aggiornamenti** — aggiorna a Premium, ripristina acquisti, visualizza aggiornamento software / "Novità"
-- **Preferenze app** — codice d'accesso, gestore file, editor tag audio, Wi-Fi Drive, personalizzazione, impostazioni finestra (iPad/Mac), lingua
-- **Feedback e altro** — valuta l'app, invia feedback, dì a un amico, abbonati, scopri altre app
-- **Guida** — Centro assistenza, Guida utente, Come fare, FAQ
-- **Legale e privacy** — Termini, Informativa sulla privacy, Note legali, Analisi e raccolta dati
+- **Preferenze dell'app** — editor dei tag audio, gestore file, Wi-Fi Drive, codice di accesso, personalizzazione, finestra (iPad/Mac), lingua
+- **Feedback e altro** — valuta l'app, invia feedback, condividere questa app, notizie e aggiornamenti, scopri altre app
+- **Aiuto** — Centro assistenza, Guida utente, Come fare, FAQ
+- **Note legali e privacy** — Termini, Informativa sulla privacy, Note legali, Analisi e raccolta dati
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Schermata Impostazioni di Evertag" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -36,15 +36,11 @@ Puoi leggere di più sugli acquisti e sulla versione Premium qui: [Qual è la di
 
 Tieni presente che gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac, usando iCloud per sincronizzare queste informazioni. Se hai la versione premium sul tuo dispositivo iOS, assicurati di avere installata la versione più recente e che iCloud sia abilitato. Avvia l'app su iOS e attendi un minuto per il caricamento delle informazioni di acquisto su iCloud.
 
-Puoi anche provare a premere il pulsante "Ripristina acquisti" nelle impostazioni dell'app. Dopodiché, installa la versione più recente dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione Internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto per il download delle informazioni di acquisto da iCloud. La versione premium dovrebbe attivarsi automaticamente sul tuo Mac.
+Puoi anche provare a premere il pulsante "Ripristinare acquisti" nelle impostazioni dell'app. Dopodiché, installa la versione più recente dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione Internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto per il download delle informazioni di acquisto da iCloud. La versione premium dovrebbe attivarsi automaticamente sul tuo Mac.
 
 ## Ripristina acquisti su un nuovo dispositivo
 
-Per ripristinare il tuo acquisto sul nuovo dispositivo, usa semplicemente il menu **Acquisti -> Ripristina acquisti**. Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, controlla se il dispositivo è connesso allo stesso account iTunes che è stato utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
-
-## Prova Premium gratuitamente 
-
-Puoi aggiornare alla versione Premium gratuitamente ma solo per un tempo limitato usando questo menu. Guarda semplicemente una pubblicità o parla ai tuoi amici di questa app per ottenere la versione Premium gratuitamente.
+Per ripristinare il tuo acquisto sul nuovo dispositivo, usa semplicemente il menu **Acquisti -> Ripristinare acquisti**. Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, controlla se il dispositivo è connesso allo stesso account iTunes che è stato utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
 
 ## Acquisti 
 
@@ -66,7 +62,7 @@ Il gestore file supporta l'accesso agli account di archiviazione cloud connessi 
   {{< ls-card title="" subtitle="Schermata Gestore file Impostazioni Evertag" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Trasferimenti file
+### Tipo di rete per i trasferimenti di file
 
 Scegli la tua preferenza di rete quando scarichi file sul dispositivo — solo Wi-Fi o Wi-Fi e dati cellulare.
 
@@ -86,17 +82,25 @@ Puoi abilitare i download anche quando l'app è in esecuzione in background. Tie
 
 Definisci la directory di download predefinita o scegli di ricevere una richiesta ogni volta per scegliere dove salvare i file.
 
-### Mostra nomi file completi
+### Mostrare tutte le estensioni dei nomi file
 
 Attiva questa opzione se devi visualizzare i nomi file completi, incluse le estensioni, nel gestore file.
 
-### Miniature per i file
+### Tipo di rete per le miniature dei file
 
-Scegli se le miniature per i file nell'archiviazione cloud vengono caricate (e se i dati cellulare sono consentiti), apri la cartella cache, o elimina le miniature memorizzate nella cache per liberare spazio di archiviazione.
+Scegli se le miniature per i file nell'archiviazione cloud vengono caricate solo tramite Wi-Fi o anche tramite dati cellulare.
 
-### Elimina file temporanei
+### Cache delle miniature
 
-Svuota la cartella cache dell'applicazione per recuperare spazio di archiviazione.
+Tocca **Mostrare nella cartella** per aprire la cartella in cui sono archiviate le miniature nella cache.
+
+### Archiviazione delle miniature
+
+Tocca **Eliminare tutto** per eliminare le miniature nella cache e liberare spazio di archiviazione.
+
+### File temporanei
+
+Tocca **Eliminare tutto** per svuotare la cartella cache dell'applicazione e recuperare spazio di archiviazione.
 
 ## Editor tag audio
 
@@ -113,7 +117,7 @@ Scegli il metodo di ridimensionamento (Piccolo / Medio / Grande / Extra grande) 
 ### Opzioni di salvataggio tag
 
 - **ID3v2.4** — Salva i tag nel formato ID3v2.4 quando possibile. Disabilita se i lettori più vecchi non leggono correttamente i tag e l'app tornerà a ID3v2.3.
-- **Tag duplicati** — Duplica i campi di metadati comuni in entrambe le sezioni tag del file per la compatibilità con i lettori più vecchi.
+- **Duplicare i tag** — Duplica i campi di metadati comuni in entrambe le sezioni tag del file per la compatibilità con i lettori più vecchi.
 
 ### Aggiorna file online
 
@@ -123,13 +127,13 @@ Controlla come l'app aggiorna i metadati per i file audio archiviati su un servi
 
 Decidi se la copia scaricata localmente di un file cloud viene eliminata automaticamente dopo aver finito di modificare, o mantenuta sul dispositivo per l'accesso offline.
 
-### Pulsanti schermata principale
+### Pulsanti sulla schermata principale
 
-Scegli quali azioni appaiono nella schermata principale dell'editor tag audio — Ricerca automatica tag audio, Ricerca manuale tag audio, Cerca copertina album, Salva copertina album, Normalizza codifica, Elimina tag audio — e se **Mostra tag estesi** e **Modifica file contemporaneamente** sono sempre attivi per impostazione predefinita.
+Scegli quali azioni appaiono nella schermata principale dell'editor tag audio — Ricerca automatica tag audio, Ricerca manuale tag audio, Cerca copertina album, Salva copertina album, Normalizza codifica, Elimina tag audio — e se **Mostrare tag estesi** e **Modificare file simultaneamente** sono sempre attivi per impostazione predefinita.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-In questa sezione puoi attivare la funzionalità WiFi Drive, che ti consente di trasferire file dal computer a questo dispositivo usando un browser web desktop. Abbiamo istruzioni dettagliate su come usare WiFi Drive [qui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+In questa sezione puoi attivare la funzionalità Wi-Fi Drive, che ti consente di trasferire file dal computer a questo dispositivo usando un browser web desktop. Abbiamo istruzioni dettagliate su come usare Wi-Fi Drive [qui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalizzazione
 
@@ -139,10 +143,6 @@ In questa sezione puoi personalizzare le impostazioni dell'interfaccia utente se
   {{< ls-card title="" subtitle="Schermata Personalizzazione Impostazioni Evertag" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Icona applicazione
-
-Scegli un'icona alternativa per la schermata Home / Dock dell'app, o mantieni quella predefinita. Alcune icone alternative fanno parte delle funzionalità di personalizzazione Premium.
-
 ### Schema colori
 
 Personalizza il tema dell'interfaccia utente e abilita la modalità scura qui. Quando è selezionata l'opzione predefinita, l'applicazione adatterà il suo schema di colori in base alle impostazioni di aspetto del dispositivo.
@@ -151,23 +151,11 @@ Personalizza il tema dell'interfaccia utente e abilita la modalità scura qui. Q
 
 Personalizza come vengono visualizzati gli elementi nell'elenco, il che è particolarmente utile per i dispositivi con schermi più piccoli. Puoi scegliere se l'app deve regolare automaticamente l'altezza in base al contenuto o mostrare icone più piccole nelle celle dell'elenco per fornire più spazio per il testo.
 
-### Limite di caricamento del contenuto
-
-Imposta il numero massimo di elementi che l'app carica per pagina in una cartella (100, 500, 1000, 5000 o nessun limite). La paginazione mantiene il caricamento delle cartelle veloce; disabilita il limite se preferisci caricare tutto in una volta.
-
-### Stile del menu principale (iPad e Mac)
-
-Su iPad e Mac, scegli tra un menu principale semplice o un menu espandibile e raggruppato nella barra laterale.
-
-### Stile della schermata file locali
-
-Scegli un layout semplice o raggruppato per la schermata File locali.
-
 ### Stile del menu contestuale
 
 Seleziona uno stile per il menu contestuale che appare quando tocchi il pulsante 'Altre azioni' — menu di sistema o il foglio inferiore personalizzato dell'app.
 
-## Impostazioni finestra (iPad e Mac)
+## Finestra (iPad e Mac)
 
 Su iPad e Mac, decidi se lo schermo deve rimanere attivo mentre usi l'applicazione, e configura altre opzioni a livello di finestra.
 

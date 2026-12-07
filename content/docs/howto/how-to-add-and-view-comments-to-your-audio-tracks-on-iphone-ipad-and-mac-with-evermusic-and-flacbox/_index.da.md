@@ -20,7 +20,7 @@ For at begynde at tilføje kommentarer skal du blot bruge den indbyggede lydtags
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Fra de tilgængelige muligheder skal du vælge menupunktet «Redigere lydtags».
+Fra de tilgængelige muligheder skal du vælge menupunktet «Rediger lydtags».
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Tag dine kommentarer til næste niveau ved at indsætte tidsmarkører. Ved at br
 Når du har udformet dine kommentarer og tilføjet tidsmarkører, anvender et simpelt tryk på «Gem» ændringerne problemfrit. Dine kommentarer er nu integreret i sporets metadata og klar til at forbedre din lytteoplevelse.
 
 ## Sådan viser du kommentarer
-Evermusic og Flacbox gør det nemt at få adgang til og nyde dine kommentarer, mens du lytter til musik. På afspillerskærmen skal du trykke på knappen med de tre prikker i øverste højre hjørne (i Modern stil) og vælge «Kommentarer» fra menuen. En fuldskærms «Kommentarer»-skærm vises, der præsenterer dine kommentarer på en visuelt tiltalende og organiseret måde.
+Evermusic og Flacbox gør det nemt at få adgang til og nyde dine kommentarer, mens du lytter til musik. På afspillerskærmen skal du trykke på knappen med de tre prikker i øverste højre hjørne (i Modern stil) og vælge «Sangtekster» fra menuen. En fuldskærms «Kommentarer»-skærm vises, der præsenterer dine kommentarer på en visuelt tiltalende og organiseret måde.
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Hvis du har tilføjet tidsindstillede kommentarer, kan du se, hvordan appen inte
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktivering af knappen «Kommentarer»
-For dem, der ofte bruger denne funktion, tilbyder Evermusic og Flacbox en mere bekvem måde at aktivere den på. På afspillerskærmen skal du trykke på knappen med de tre prikker øverst til højre og vælge «Indstillinger». På skærmen «Lydafspillerindstillinger» vælg «Personalisering».
+## Aktivering af knappen «Sangtekster»
+For dem, der ofte bruger denne funktion, tilbyder Evermusic og Flacbox en mere bekvem måde at aktivere den på. På afspillerskærmen skal du trykke på knappen med de tre prikker øverst til højre og vælge «Indstillinger». På skærmen «Indstillinger» vælg «Personalisering».
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Rul ned til sektionen «Knapper på hovedskærmen». Sæt et flueben ud for «Kommentarer» for problemfrit at integrere denne funktion på din hovedskærm.
+Rul ned til sektionen «Handlinger på hovedskærmen». Sæt et flueben ud for «Sangtekster» for problemfrit at integrere denne funktion på din hovedskærm.
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Skift mellem tilstande
-Nu, på afspillerskærmen, tryk på knappen «Visningstilstand» i bunden af skærmen ved siden af «Equalizer»-ikonet for at skifte mellem tilstandene «Lydafspillerkø», «Kommentarer» og «Artwork». Denne tilpasning tilføjer et ekstra lag af personalisering til din musikudforskning.
+Nu, på afspillerskærmen, tryk på knappen «Visningstilstand» i bunden af skærmen ved siden af «Equalizer»-ikonet for at skifte mellem tilstandene «Lydafspillerkø», «Sangtekster» og «Artwork». Denne tilpasning tilføjer et ekstra lag af personalisering til din musikudforskning.
 
 ![Billede](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

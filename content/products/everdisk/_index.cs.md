@@ -400,7 +400,7 @@ Zvuk se přehrává z vašich místních souborů, připojených složek, vaší
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu v aplikaci sledovat videa?" closed="true" %}}
-Ano. Klepněte na video a přehraje se na celou obrazovku. Everdisk používá vestavěný systémový přehrávač videa, takže máte k dispozici známé ovládání včetně AirPlay, Picture in Picture a rychlosti přehrávání.<br><br>
+Ano. Klepněte na video a přehraje se na celou obrazovku. Everdisk používá vestavěný systémový přehrávač videa, takže máte k dispozici známé ovládání včetně AirPlay, Obraz v obraze a rychlosti přehrávání.<br><br>
 
 Videa se přehrávají z vašich místních souborů a připojených složek, nebo se streamují přímo ze zařízení, ke kterému se připojíte na kartě Zařízení, takže nemusíte nejprve stahovat celý soubor.
 {{% /ls-details %}}

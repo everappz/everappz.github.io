@@ -18,7 +18,7 @@ Bagian File Lokal berfungsi sebagai hub untuk mengelola file yang terletak di fo
 Pengelola file bawaan ini memungkinkan Anda mengedit file dan menawarkan berbagai metode untuk mengimpor file audio ke dalam aplikasi. File yang baru saja Anda buka secara otomatis muncul di tab **Terbaru** dan item yang Anda tandai dengan bintang muncul di bawah **Favorit**, sehingga Anda dapat langsung menuju file yang paling sering Anda gunakan tanpa harus kembali ke layar ini.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Layar Unduh Evertag" image="/docs/guide/evertag/img/downloads.webp" >}}
+  {{< ls-card title="" subtitle="Layar Unduhan Evertag" image="/docs/guide/evertag/img/downloads.webp" >}}
 {{< /cards >}}
 
 ## Unduh file dari penyimpanan cloud
@@ -39,7 +39,7 @@ Transfer file secara nirkabel seperti yang dijelaskan [di sini](/docs/howto/how-
 
 ## Antrian Transfer
 
-Di sudut kiri atas bilah navigasi, Anda akan menemukan tombol 'Transfer'. Ketuk untuk mengakses antrian transfer, di mana Anda dapat memantau dan mengelola semua unduhan dan unggahan Anda. Selain itu, Anda memiliki fleksibilitas untuk menyesuaikan kecepatan antrian transfer dan jenis jaringan di pengaturan aplikasi.
+Saat transfer sedang berjalan, Anda akan menemukan tombol 'Transfer file' di bilah navigasi (Anda juga dapat membuka **Pengaturan → Pengelola file → Tugas transfer file**). Ketuk untuk mengakses antrian transfer, di mana Anda dapat memantau dan mengelola semua unduhan dan unggahan Anda. Selain itu, Anda memiliki fleksibilitas untuk menyesuaikan kecepatan antrian transfer dan jenis jaringan di pengaturan aplikasi.
 
 ## Toolbar Atas
 
@@ -51,9 +51,9 @@ Anda dapat menampilkan atau menyembunyikan toolbar atas menggunakan gerakan gese
 
 ## Folder Khusus
 
-Di dalam layar "File Lokal", Anda akan menemukan beberapa folder khusus.
+Di dalam tab "File", Anda akan menemukan beberapa folder khusus.
 
-## Unduh
+## Unduhan
 
 Semua file yang diunduh dari layanan penyimpanan cloud akan muncul di sini secara default. Anda dapat menyesuaikan perilaku ini di pengaturan aplikasi.
 
@@ -63,7 +63,7 @@ Tempatkan file di folder ini, dan file tersebut akan disinkronkan di semua peran
 
 ## Dua Bagian yang Berbeda
 
-Layar "File Lokal" diorganisasikan menjadi dua bagian yang berbeda.
+File lokal di tab "File" diorganisasikan menjadi dua bagian yang berbeda.
 
 ## File di Aplikasi Ini
 
@@ -71,7 +71,7 @@ Menampilkan file dan folder yang tersimpan di direktori Documents aplikasi dan i
 
 ## File di iPhone/iPad/Mac Ini
 
-Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke dalam aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih "Buka file..." untuk memilih file atau "Buka folder..." untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke konten folder tersebut. Gunakan item menu "Hubungkan folder" dan pilih folder yang terletak di perangkat Anda. Ketuk "Selesai," dan aplikasi akan membuat tautan ke folder tersebut dengan akses baca/tulis, memungkinkan Anda mengelola file langsung dari aplikasi ini. Untuk memutus koneksi folder yang terletak di perangkat Anda, ketuk tombol "Lebih banyak tindakan" dan pilih "Putuskan Koneksi."
+Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke dalam aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih "Buka file..." untuk memilih file atau "Buka folder..." untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke konten folder tersebut. Gunakan item menu "Hubungkan folder" dan pilih folder yang terletak di perangkat Anda. Ketuk "Selesai," dan aplikasi akan membuat tautan ke folder tersebut dengan akses baca/tulis, memungkinkan Anda mengelola file langsung dari aplikasi ini. Untuk memutus koneksi folder yang terletak di perangkat Anda, ketuk tombol "Tindakan lainnya" dan pilih "Putuskan folder."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Impor File dari Perangkat Saya" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -81,9 +81,9 @@ Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda
 
 Instruksi terperinci tentang cara menghubungkan kartu flash USB ke iPhone dan mengelola file yang ada tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
-## Lebih Banyak Tindakan
+## Tindakan lainnya
 
-Menu Lebih Banyak Tindakan untuk folder yang sedang dibuka terletak di sudut kanan atas dan menyediakan akses ke berbagai tindakan.
+Menu Tindakan lainnya untuk folder yang sedang dibuka terletak di sudut kanan atas dan menyediakan akses ke berbagai tindakan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Impor File dari Perangkat Saya" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
@@ -98,9 +98,9 @@ Menu Lebih Banyak Tindakan untuk folder yang sedang dibuka terletak di sudut kan
 
 ## Mode Pemilihan
 
-Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol Lebih Banyak Tindakan "..." di bilah navigasi di sudut kanan atas dan kemudian memilih item menu "Pilih". Ini akan menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centang mereka. Anda dapat melakukan tindakan berikut pada file yang dipilih:
+Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol Tindakan lainnya "..." di bilah navigasi di sudut kanan atas dan kemudian memilih item menu "Pilih". Ini akan menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centang mereka. Anda dapat melakukan tindakan berikut pada file yang dipilih:
 
-- **Mengedit tag audio:** Edit tag audio untuk semua file yang dipilih secara bersamaan (pengeditan batch).  
+- **Edit tag audio:** Edit tag audio untuk semua file yang dipilih secara bersamaan (pengeditan batch).  
 - **Salin:** Buat salinan file atau folder yang dipilih.  
 - **Unggah:** Unggah file atau folder yang dipilih ke penyimpanan jarak jauh.  
 - **Pindahkan:** Pindahkan file atau folder yang dipilih ke lokasi lain di perangkat.  
@@ -112,7 +112,7 @@ Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk 
 Untuk setiap file atau folder di aplikasi, beberapa tindakan tersedia, dapat diakses dengan mengetuk tombol Lebih "...". Jika Anda tidak melihat semua tindakan, gulir ke bawah untuk melihatnya:
 
 - **Tambahkan ke Favorit:** Tandai file atau folder yang dipilih sebagai favorit.  
-- **Mengedit tag audio:** Buka editor tag bawaan untuk mengubah tag audio file yang dipilih.  
+- **Edit tag audio:** Buka editor tag bawaan untuk mengubah tag audio file yang dipilih.  
 - **Ganti Nama:** Ubah nama file atau folder yang dipilih.  
 - **Pindahkan:** Pindahkan file atau folder yang dipilih ke lokasi lain di perangkat.  
 - **Salin:** Buat salinan file atau folder yang dipilih.  

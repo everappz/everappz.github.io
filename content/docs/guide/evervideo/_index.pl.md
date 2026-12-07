@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Dowiedz się, jak korzystać z Evervideo — kompleksowego odtwarzacza wideo w chmurze dla iPhone, iPad i Mac. Strumieniuj i pobieraj filmy z iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA i S3 — a także Plex, Jellyfin, Emby, Subsonic i Navidrome. Obraz w obrazie, napisy główne i drugorzędne, korektor audio i wideo, strumienie kamer RTSP, Chromecast, AirPlay 2, sprzętowe dekodowanie H.264 / HEVC, integracja z Zdjęciami i Apple Music oraz kompaktowy odtwarzacz zawsze na ekranie.'
+description: 'Dowiedz się, jak korzystać z Evervideo — kompleksowego odtwarzacza wideo w chmurze dla iPhone, iPad i Mac. Strumieniuj i pobieraj filmy z iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA i S3 — a także Plex, Jellyfin, Emby, Subsonic i Navidrome. Obraz w obrazie, napisy osadzone i zewnętrzne, korektor audio i wideo, strumienie kamer RTSP, Chromecast, AirPlay 2, sprzętowe dekodowanie H.264 / HEVC, integracja z Zdjęciami i Apple Music oraz kompaktowy odtwarzacz zawsze na ekranie.'
 keywords: [
   "poradnik Evervideo", "jak używać Evervideo", "odtwarzacz wideo w chmurze iPhone", "odtwarzacz wideo Mac",
   "odtwarzacz MKV iOS", "odtwarzacz wideo FFmpeg", "odtwarzacz HEVC iPhone",
   "obraz w obrazie iPhone", "odtwarzacz PiP iPad",
   "odtwarzacz RTSP iPhone", "przeglądarka kamer IP", "odtwarzacz DLNA wideo",
   "klient Plex iPhone", "klient Jellyfin iOS", "klient Emby iPad",
-  "odtwarzacz napisów iOS", "napisy SRT VTT ASS", "drugorzędne napisy iPhone",
+  "odtwarzacz napisów iOS", "napisy SRT VTT ASS",
   "korektor wideo iOS", "korektor audio do wideo", "zewnętrzny DAC wideo",
   "strumieniowanie wideo z Google Drive", "strumieniowanie wideo z Dropbox",
   "strumieniowanie wideo z OneDrive", "strumieniowanie wideo z iCloud Drive",
@@ -49,7 +49,7 @@ Możesz wybrać ścieżkę wideo (rips z Blu-ray z wieloma strumieniami), ście�
 - **Wybór ścieżki napisów** — idealny do nauki języków.
 - **Zewnętrzne pliki napisów** (`.srt`, `.vtt`, `.ass`, `.ssa`) ładowane z dowolnego miejsca na urządzeniu lub z chmury.
 - **libass** — w pełni stylizowane renderowanie ASS / SSA.
-- **Wybór czcionki dla każdej ścieżki i globalny** dla napisów.
+- Wybór **rozmiaru czcionki napisów**.
 - **Wybór ścieżki audio** — wybierz dubbing, komentarz lub ścieżkę reżysera.
 - **Wybór ścieżki wideo** — dla plików wielokątowych lub wielowersyjnych.
 
@@ -80,7 +80,7 @@ Ten poradnik przeprowadza Cię przez każdą część Evervideo na iPhone, iPad 
 
 {{< ls-card icon="collection" link="/docs/guide/evervideo/evervideo-guide-video-library" title="Biblioteka multimediów" subtitle="Przeglądaj według Albumów, Gatunków, Ostatnich, Ulubionych — a także biblioteki Zdjęć iOS i Apple Music." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Listy odtwarzania" subtitle="Twórz listy odtwarzania z chmury, plików lokalnych, Zdjęć lub biblioteki Muzyka, importuj M3U / M3U8 / CUE." >}}
+{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Playlisty" subtitle="Twórz listy odtwarzania z chmury, plików lokalnych, Zdjęć lub biblioteki Muzyka, importuj M3U / M3U8 / CUE." >}}
 
 {{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Odtwarzacz multimediów" subtitle="Obraz w obrazie, ścieżki audio i wideo, napisy, korektory audio i wideo, AirPlay, Chromecast." >}}
 

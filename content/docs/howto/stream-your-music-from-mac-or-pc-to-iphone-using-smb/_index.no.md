@@ -50,14 +50,14 @@ Drukner du i et hav av musikk på MAC-en eller PC-en din og vil nyte den problem
 ## Steg 2: Legg til datamaskinen din automatisk
 
 - Åpne nå Evermusic og gå til fanen "Tilkoblinger" ("Nettverk" hvis du bruker en eldre versjon av appen).
-- Hvis du ser datamaskinen din i seksjonen "Tilgjengelige enheter" ("Tilgjengelige delinger" hvis du bruker en eldre versjon av appen) og valgte "Alle: Kun lesing" i forrige steg, trykk bare på datamaskinen din, og den kobles til automatisk.
+- Hvis du ser datamaskinen din etter at du har trykket på "Tilgjengelige enheter" i seksjonen "Lokalt nettverk" ("Tilgjengelige delinger" hvis du bruker en eldre versjon av appen), og valgte "Alle: Kun lesing" i forrige steg, trykk bare på datamaskinen din, og den kobles til automatisk.
 - Hvis dette ikke skjer, kan du legge til datamaskinen din manuelt.
 
 ![Evermusic - SMB-støtte - Koble til konto skjerm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Steg 3: Legg til datamaskinen din manuelt
 
-- Trykk på "Koble til en skytjeneste" ("Legg til konto" hvis du bruker en eldre versjon av appen)
+- Trykk på "Koble til skylagring" ("Legg til konto" hvis du bruker en eldre versjon av appen)
 - Velg "SMB" fra listen over tilgjengelige servere på neste skjerm.
 - På "SMB"-innstillingsskjermen:
   - Skriv inn serverens URL med banen til den delte mappen. Du kan skrive inn servernavnet eller serverens IP. For eksempel:
@@ -73,7 +73,7 @@ Drukner du i et hav av musikk på MAC-en eller PC-en din og vil nyte den problem
 
 ![Evermusic - SMB-støtte - Skriv inn påloggingsinformasjon skjerm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Når du har koblet til SMB-kontoen din, vises den i seksjonen "Skytjenester" ("Kontoer"). Åpne den tilkoblede kontoen ved å trykke på den, naviger til musikkmappen og trykk på en lydfil for å starte avspilleren.
+Når du har koblet til SMB-kontoen din, vises den i seksjonen "Skylagring" ("Kontoer"). Åpne den tilkoblede kontoen ved å trykke på den, naviger til musikkmappen og trykk på en lydfil for å starte avspilleren.
 
 ![Evermusic - SMB-støtte - Åpne tilkoblet mappe skjerm](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Hvis du opplever problemer med å bla gjennom mapper eller spille av filer som i
 Som en midlertidig løsning kan du prøve å aktivere SMB 1 på serveren din og i appinnstillingene. Alternativt kan du koble til SMB-serveren din via systemets filåpningsmeny. Slik gjør du det:
 
 1. Naviger til "Lokale filer."
-2. Rull ned til seksjonen "Filer på denne enheten" og trykk "Åpne filer..." eller "Åpne mapper..."
+2. Rull ned til seksjonen "Filer på denne enheten" og trykk "Åpne filene..." eller "Åpne mappene..."
 3. Finn serveren din og velg filene eller mappene du trenger.
 4. Trykk "Åpne" for å bekrefte valget ditt.
 

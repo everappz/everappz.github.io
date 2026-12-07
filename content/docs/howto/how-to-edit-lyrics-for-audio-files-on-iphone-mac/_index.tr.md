@@ -32,7 +32,7 @@ Bir bulut depolama hizmeti bağlamak için:
 
 - **Bağlantılar**'a gidin
 
-- **Bulut Depolamaya Bağlan**'a dokunun
+- **Bulut Depolama Hizmeti Bağla**'ya dokunun
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bulut Depolamaya Bağlan" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -60,7 +60,7 @@ Dosyaları uygulamaya aktarmadan cihazınızda doğrudan depolanan dosyaların s
 
 - **"Yerel Dosyalar" bölümüne gidin**, ardından **"Bu Cihazdaki Dosyalar"**a kadar aşağı kaydırın
 
-- **"Klasör Bağla"**ya dokunun.
+- **"Bir Klasör Bağla"**ya dokunun.
 
 - Klasör seçicide, erişmek istediğiniz dizini seçin ve onaylamak için **"Aç"**a dokunun.
 
@@ -76,7 +76,7 @@ Dosyaları uygulamaya aktarmadan cihazınızda doğrudan depolanan dosyaların s
   
 - **Tüm cihaz klasörleri** menü öğesine dokunun
   
-- **Klasör Bağla**'ya dokunun
+- **Bir Klasör Bağla**'ya dokunun
 
 - Klasör seçicide, erişmek istediğiniz dizini seçin ve onaylamak için **"Aç"**a dokunun.
 
@@ -100,7 +100,7 @@ Evertag iki düzenleme modu sunar:
 
 - **Toplu mod**  
   - Birden fazla dosyayı aynı anda düzenleyin ve paylaşılan meta verileri uygulayın.  
-  - Etkinleştirmek için aşağı kaydırın ve **Birden fazla dosyayı aynı anda düzenle**'ye dokunun.
+  - Etkinleştirmek için aşağı kaydırın ve **Dosyaları aynı anda düzenle**'ye dokunun.
 
 ## Tek Dosya Modu
 
@@ -117,7 +117,7 @@ Tüm mevcut etiketlere erişmek için ekranın altına kaydırın ve **Genişlet
 Toplu düzenlemeye iki şekilde girebilirsiniz:
 
 1. **Dosya Yöneticisinden**  
-   - Sağ üstteki **Diğer eylemler** (•••) simgesine dokunun.  
+   - Sağ üstteki **Daha fazla eylem** (•••) simgesine dokunun.  
    - **Seç**'e dokunun, birden fazla dosya seçin, ardından **Ses etiketlerini düzenle**'ye dokunun.
 
 2. **Etiket Düzenleyiciden**  
@@ -125,24 +125,24 @@ Toplu düzenlemeye iki şekilde girebilirsiniz:
 
 Düzenlemeden sonra, değişiklikleri uygulamak için **Kaydet**'e dokunun.
 
-## Şarkı Sözlerini Düzenle
+## Şarkı Sözlerini Düzenleyin
 
 Evertag uygulamasını kullanarak ses dosyalarınıza gömülü **Senkronize Olmayan Şarkı Sözleri**ni nasıl ekleyeceğiniz veya güncelleyeceğiniz aşağıda açıklanmıştır.
 
-### "Senkronize Olmayan Şarkı Sözleri" Metin Alanına Dokunun
+### "Şarkı Sözleri" Metin Alanına Dokunun
 
-**Genişletilmiş Etiketler** modunda, aşağı kaydırın ve **Senkronize Olmayan Şarkı Sözleri** metin alanına dokunun.
+**Genişletilmiş Etiketler** modunda, aşağı kaydırın ve **Şarkı Sözleri** metin alanına dokunun.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Senkronize Olmayan Şarkı Sözleri Metin Alanı" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Şarkı Sözleri Metin Alanı" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > **ID3 etiketlerini** destekleyen ses dosyaları (`.mp3` veya `.wav` gibi) birden fazla dilde şarkı sözü eklemenize olanak tanır. ID3 etiketli bir dosyayı düzenliyorsanız, Evertag tam çok dilli desteği etkinleştirir.  
-> Diğer formatlar için (örn. FLAC, M4A) yalnızca tek bir şarkı sözü girişi desteklenir. **Senkronize Olmayan Şarkı Sözleri** alanına dokunduktan sonra şarkı sözü içeriğini ekleyebilir veya düzenleyebilirsiniz.
+> Diğer formatlar için (örn. FLAC, M4A) yalnızca tek bir şarkı sözü girişi desteklenir. **Şarkı Sözleri** alanına dokunduktan sonra şarkı sözü içeriğini ekleyebilir veya düzenleyebilirsiniz.
 
-### Yeni Sayfa Ekle (Yalnızca ID3 Etiketleri)
+### Yeni Sayfa Ekleyin (Yalnızca ID3 Etiketleri)
 
-ID3 etiketlerini düzenliyorsanız, sonraki ekranda **Yeni Sayfa Ekle** düğmesi görünecektir. Yeni bir şarkı sözü girişi eklemeye başlamak için dokunun.
+ID3 etiketlerini düzenliyorsanız, sonraki ekranda **Yeni sayfa ekle** düğmesi görünecektir. Yeni bir şarkı sözü girişi eklemeye başlamak için dokunun.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Yeni Şarkı Sözü Sayfası Ekle" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

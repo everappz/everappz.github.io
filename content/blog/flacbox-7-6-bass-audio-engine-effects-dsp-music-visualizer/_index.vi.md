@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tóm tắt:** [Flacbox 7.6](/products/flacbox) là bản cập nhật lớn nhất từ trước đến nay cho trình phát âm thanh hi-res trên iPhone, iPad và Mac, và nó được xây dựng xoay quanh một **bộ máy âm thanh BASS™** hoàn toàn mới dành cho việc nghe nhạc lossless và độ phân giải cao. Bạn có thể chọn bộ máy BASS™ làm lõi phát nhạc thay thế để mở khóa toàn bộ chuỗi **hiệu ứng âm thanh thời gian thực**, một **bộ xử lý DSP 14 bộ lọc**, một **trình trực quan hóa nhạc toàn màn hình trực tiếp**, và khả năng phát các bản **nhạc tracker và MOD** cổ điển (MOD, XM, IT, S3M, MTM, UMX, MO3). Bản cập nhật cũng bổ sung khả năng **tự động cân bằng âm lượng dựa trên độ vang**, một **bộ hiệu ứng studio mười một hiệu ứng** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, xoay stereo và crossfeed), một **thiết kế hiệu ứng và bộ chỉnh âm được làm mới** với các thanh trượt kiểu kính hiện đại, và các **cải tiến CarPlay** bao gồm cài đặt DSP ngay trên xe cùng các điều khiển màn hình khóa, đồng hồ và trên xe chính xác hơn. Bên trong: nền tảng phát trực tuyến đáng tin cậy hơn, xử lý loại tệp tốt hơn, bản địa hóa rộng hơn, và nhiều bản sửa lỗi về độ ổn định và hiệu năng.
+**Tóm tắt:** [Flacbox 7.6](/products/flacbox) là bản cập nhật lớn nhất từ trước đến nay cho trình phát âm thanh hi-res trên iPhone, iPad và Mac, và nó được xây dựng xoay quanh một **bộ máy âm thanh BASS™** hoàn toàn mới dành cho việc nghe nhạc lossless và độ phân giải cao. Bạn có thể chọn bộ máy BASS™ làm lõi phát nhạc thay thế để mở khóa toàn bộ chuỗi **hiệu ứng âm thanh thời gian thực**, một **bộ xử lý DSP 14 bộ lọc**, một **trình trực quan hóa nhạc toàn màn hình trực tiếp**, và khả năng phát các bản **nhạc tracker và MOD** cổ điển (MOD, XM, IT, S3M, MTM, UMX, MO3). Bản cập nhật cũng bổ sung khả năng **tự động cân bằng âm lượng dựa trên độ vang**, một **bộ hiệu ứng studio mười một hiệu ứng** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, xoay stereo và crossfeed), một **thiết kế hiệu ứng và bộ cân bằng được làm mới** với các thanh trượt kiểu kính hiện đại, và các **cải tiến CarPlay** bao gồm cài đặt DSP ngay trên xe cùng các điều khiển màn hình khóa, đồng hồ và trên xe chính xác hơn. Bên trong: nền tảng phát trực tuyến đáng tin cậy hơn, xử lý loại tệp tốt hơn, bản địa hóa rộng hơn, và nhiều bản sửa lỗi về độ ổn định và hiệu năng.
 
 ---
 
@@ -47,10 +47,10 @@ Bạn đã từng tạo một danh sách phát mà một album vang inh ỏi cò
 
 Bốn cài đặt sẵn bao quát các trường hợp phổ biến:
 
-- **Nhẹ** — cân bằng nhẹ nhàng (mục tiêu −20 LUFS, nâng lên tới +6 dB).
-- **Tiêu chuẩn** — mặc định, độ vang kiểu phát trực tuyến (mục tiêu −16 LUFS, nâng lên tới +12 dB cho các bản nhạc nhỏ).
-- **Mạnh** — cân chỉnh mạnh cho các thư viện rất hỗn hợp (mục tiêu −14 LUFS, lên tới +18 dB).
-- **Ban đêm** — nhỏ hơn và nhất quán cho việc nghe âm lượng thấp vào buổi tối (mục tiêu −23 LUFS).
+- **Light** — cân bằng nhẹ nhàng (mục tiêu −20 LUFS, nâng lên tới +6 dB).
+- **Standard** — mặc định, độ vang kiểu phát trực tuyến (mục tiêu −16 LUFS, nâng lên tới +12 dB cho các bản nhạc nhỏ).
+- **Strong** — cân chỉnh mạnh cho các thư viện rất hỗn hợp (mục tiêu −14 LUFS, lên tới +18 dB).
+- **Night** — nhỏ hơn và nhất quán cho việc nghe âm lượng thấp vào buổi tối (mục tiêu −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Bộ hiệu ứng âm thanh mới
 
@@ -65,7 +65,7 @@ Flacbox 7.6 bổ sung một bộ **mười một hiệu ứng âm thanh thời g
 - **Auto-wah** — bộ lọc quét được điều khiển bởi đường bao (envelope) phản ứng với động lực của âm nhạc.
 - **Distortion** — từ hơi ấm và gai góc tinh tế đến chất lo-fi trọn vẹn.
 - **Compressor** — làm đồng đều các đoạn to và nhỏ để có âm thanh có kiểm soát, nổi bật hơn.
-- **Xoay stereo** — di chuyển âm thanh quanh trường stereo để tạo hình ảnh âm thanh rộng rãi, chuyển động.
+- **Stereo rotation** (xoay stereo) — di chuyển âm thanh quanh trường stereo để tạo hình ảnh âm thanh rộng rãi, chuyển động.
 - **Crossfeed** — trộn một chút của mỗi kênh vào kênh còn lại để các bản thu phối lệch mạnh nghe **tự nhiên hơn trên tai nghe**, gần với cách bạn nghe loa thật trong phòng hơn.
 
 Điều chỉnh bất kỳ điều khiển nào và Flacbox sẽ ghi nhớ cài đặt của bạn, nên âm thanh của bạn quay lại đúng như khi bạn để lại.
@@ -77,21 +77,21 @@ Flacbox 7.6 bổ sung một bộ **mười một hiệu ứng âm thanh thời g
 14 bộ lọc DSP thời gian thực là:
 
 1. **Gain** — chỉnh mức cho chuỗi.
-2. **Bộ lọc thông thấp (Low-pass)** — cắt các tần số cao trên một tần số đã chọn.
-3. **Bộ lọc thông cao (High-pass)** — cắt các tần số thấp dưới một tần số đã chọn.
-4. **Bộ lọc thông dải (Band-pass)** — giữ một dải và loại bỏ phần còn lại.
-5. **Bộ lọc notch** — loại bỏ chính xác một tần số hẹp gây vấn đề.
+2. **Low-pass filter** (bộ lọc thông thấp) — cắt các tần số cao trên một tần số đã chọn.
+3. **High-pass filter** (bộ lọc thông cao) — cắt các tần số thấp dưới một tần số đã chọn.
+4. **Band-pass filter** (bộ lọc thông dải) — giữ một dải và loại bỏ phần còn lại.
+5. **Notch filter** (bộ lọc notch) — loại bỏ chính xác một tần số hẹp gây vấn đề.
 6. **Peaking EQ** — tăng hoặc cắt một dải hình chuông.
 7. **Low-shelf EQ** — định hình mọi thứ dưới một tần số (điều khiển âm trầm).
 8. **High-shelf EQ** — định hình mọi thứ trên một tần số (điều khiển âm bổng).
-9. **Bão hòa soft-clip** — độ ấm và độ vang nhẹ nhàng, êm tai.
+9. **Soft-clip saturation** (bão hòa soft-clip) — độ ấm và độ vang nhẹ nhàng, êm tai.
 10. **Bit crusher** — chất kỹ thuật số lo-fi, hoài cổ có chủ đích.
 11. **Tremolo** — điều biến âm lượng nhịp nhàng.
 12. **Delay** — một tiếng vang cấp DSP mà bạn có thể đặt ở bất kỳ đâu trong chuỗi.
 13. **Ring modulator** — kết cấu thử nghiệm kim loại, giống tiếng chuông.
-14. **Độ rộng stereo** — thu hẹp hoặc mở rộng hình ảnh stereo.
+14. **Stereo width** (độ rộng stereo) — thu hẹp hoặc mở rộng hình ảnh stereo.
 
-Kết hợp với [bộ chỉnh âm 10 dải](#refreshed-design) và [bộ hiệu ứng](#new-audio-effects-suite), bộ xử lý DSP biến Flacbox thành một **trạm làm việc âm thanh di động** thực thụ cho thư viện lossless của bạn.
+Kết hợp với [bộ cân bằng 10 dải](#refreshed-design) và [bộ hiệu ứng](#new-audio-effects-suite), bộ xử lý DSP biến Flacbox thành một **trạm làm việc âm thanh di động** thực thụ cho thư viện lossless của bạn.
 
 ## Trình trực quan hóa nhạc thời gian thực
 
@@ -103,7 +103,7 @@ Nó rất phù hợp cho một chiếc điện thoại hoặc iPad được dự
 
 Những phần của Flacbox mà bạn chạm vào nhiều nhất khi định hình âm thanh đã được thiết kế lại:
 
-- **Màn hình hiệu ứng âm thanh và bộ chỉnh âm được thiết kế lại** với **thanh trượt hiện đại** và **hình ảnh kiểu kính** phù hợp với iOS, iPadOS và macOS ngày nay.
+- **Màn hình hiệu ứng âm thanh và bộ cân bằng được thiết kế lại** với **thanh trượt hiện đại** và **hình ảnh kiểu kính** phù hợp với iOS, iPadOS và macOS ngày nay.
 - **Chế độ cài đặt sẵn được đơn giản hóa** để bạn có được âm thanh tuyệt vời nhanh chóng, mà không cần lục lọi qua từng điều khiển.
 - **Sắp xếp rõ ràng hơn về các bộ máy, hiệu ứng và DSP** — giờ đây dễ dàng nhận biết bạn đang dùng bộ máy phát nào và những bộ xử lý nào đang hoạt động.
 
@@ -127,7 +127,7 @@ Nghe nhạc khi di chuyển trở nên tốt hơn trong 7.6:
 Flacbox 7.6 được xây dựng xoay quanh một ý tưởng: **thư viện lossless của bạn xứng đáng có một trải nghiệm phát nhạc đẳng cấp chuyên nghiệp — và nó nên nhìn đẹp như khi nó vang lên.**
 
 1. **Một bộ máy chuyên nghiệp bạn có thể chọn.** Bộ máy âm thanh BASS™ mới nằm song song với bộ máy cổ điển, nên bạn có thể chuyển sang bộ công cụ audiophile đầy đủ bất cứ khi nào bạn muốn và giữ mọi thứ đơn giản khi bạn không cần.
-2. **Một phòng thu trong túi của bạn.** Mười một hiệu ứng thời gian thực, một bộ xử lý DSP 14 bộ lọc, một bộ chỉnh âm được thiết kế lại, và tự động cân bằng âm lượng cho bạn quyền kiểm soát thực sự đối với âm thanh của mình — không chỉ là một nút bật/tắt.
+2. **Một phòng thu trong túi của bạn.** Mười một hiệu ứng thời gian thực, một bộ xử lý DSP 14 bộ lọc, một bộ cân bằng được thiết kế lại, và tự động cân bằng âm lượng cho bạn quyền kiểm soát thực sự đối với âm thanh của mình — không chỉ là một nút bật/tắt.
 3. **Âm nhạc mới để khám phá.** Khả năng phát **tracker và MOD** nguyên bản mở ra hàng thập kỷ nhạc chiptune và demoscene mà hầu hết các trình phát iPhone đơn giản là không thể phát.
 4. **Nhìn thấy âm nhạc của bạn, ở mọi nơi.** Trình trực quan hóa thời gian thực hoạt động trên các bộ máy và thiết bị, với màn hình luôn sáng để màn trình diễn tiếp tục.
 
@@ -140,7 +140,7 @@ Cảm ơn bạn đã sử dụng Flacbox. Giờ đây âm nhạc của bạn ngh
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Có gì mới trong Flacbox 7.6?" closed="true" %}}
-Flacbox 7.6 bổ sung một **bộ máy âm thanh BASS™** chuyên nghiệp mới mà bạn có thể chọn làm lõi phát nhạc thay thế, **tự động cân bằng âm lượng dựa trên độ vang**, một **bộ hiệu ứng studio mười một hiệu ứng** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, xoay stereo và crossfeed), một **bộ xử lý DSP thời gian thực 14 bộ lọc**, một **trình trực quan hóa nhạc thời gian thực toàn màn hình**, khả năng phát **tracker và MOD** nguyên bản (MOD, XM, IT, S3M, MTM, UMX, MO3), một **thiết kế hiệu ứng và bộ chỉnh âm được làm mới**, và các **cải tiến CarPlay**. Nó cũng bao gồm một nền tảng phát trực tuyến đáng tin cậy hơn, xử lý loại tệp tốt hơn, bản địa hóa rộng hơn, và nhiều bản sửa lỗi về độ ổn định và hiệu năng.
+Flacbox 7.6 bổ sung một **bộ máy âm thanh BASS™** chuyên nghiệp mới mà bạn có thể chọn làm lõi phát nhạc thay thế, **tự động cân bằng âm lượng dựa trên độ vang**, một **bộ hiệu ứng studio mười một hiệu ứng** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, xoay stereo và crossfeed), một **bộ xử lý DSP thời gian thực 14 bộ lọc**, một **trình trực quan hóa nhạc thời gian thực toàn màn hình**, khả năng phát **tracker và MOD** nguyên bản (MOD, XM, IT, S3M, MTM, UMX, MO3), một **thiết kế hiệu ứng và bộ cân bằng được làm mới**, và các **cải tiến CarPlay**. Nó cũng bao gồm một nền tảng phát trực tuyến đáng tin cậy hơn, xử lý loại tệp tốt hơn, bản địa hóa rộng hơn, và nhiều bản sửa lỗi về độ ổn định và hiệu năng.
 {{% /ls-details %}}
 
 {{% ls-details title="Bộ máy âm thanh BASS™ mới trong Flacbox là gì?" closed="true" %}}
@@ -152,7 +152,7 @@ Flacbox vẫn là một trình phát hi-res và lossless, xử lý **FLAC, DSD, 
 {{% /ls-details %}}
 
 {{% ls-details title="Tự động cân bằng âm lượng trong Flacbox hoạt động như thế nào?" closed="true" %}}
-Flacbox 7.6 sử dụng **phép đo độ vang EBU R128** (chuẩn ITU-R BS.1770) để giữ các bản nhạc từ các album khác nhau ở một mức âm lượng cảm nhận nhất quán, nên bạn không phải điều chỉnh âm lượng giữa các bài hát. Đối với các **tệp cục bộ, thư viện của bạn được quét trước** để việc phát nhạc mở ra đã được cân bằng sẵn — không có độ trễ trong khi ứng dụng đo độ vang sau khi một bản nhạc bắt đầu. Có bốn cài đặt sẵn — **Nhẹ** (−20 LUFS), **Tiêu chuẩn** (−16 LUFS), **Mạnh** (−14 LUFS) và **Ban đêm** (−23 LUFS) — và nó hoạt động trên các thư viện hỗn hợp, các bản tổng hợp và các phiên phát ngẫu nhiên.
+Flacbox 7.6 sử dụng **phép đo độ vang EBU R128** (chuẩn ITU-R BS.1770) để giữ các bản nhạc từ các album khác nhau ở một mức âm lượng cảm nhận nhất quán, nên bạn không phải điều chỉnh âm lượng giữa các bài hát. Đối với các **tệp cục bộ, thư viện của bạn được quét trước** để việc phát nhạc mở ra đã được cân bằng sẵn — không có độ trễ trong khi ứng dụng đo độ vang sau khi một bản nhạc bắt đầu. Có bốn cài đặt sẵn — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) và **Night** (−23 LUFS) — và nó hoạt động trên các thư viện hỗn hợp, các bản tổng hợp và các phiên phát ngẫu nhiên.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 7.6 có những hiệu ứng âm thanh nào?" closed="true" %}}
@@ -179,8 +179,8 @@ Có. Khi bạn sử dụng bộ máy BASS™ mới, Flacbox 7.6 cung cấp **đi
 CarPlay giờ đây bao gồm **cài đặt DSP** để bạn có thể truy cập cấu hình của mình từ trên xe, **sửa hiển thị ảnh bìa album và Now Playing**, và các **điều khiển màn hình khóa, Apple Watch và trên xe chính xác hơn** luôn đồng bộ với việc phát nhạc. Kết hợp với nền tảng phát trực tuyến đáng tin cậy hơn, việc nghe thư viện lossless của bạn khi di chuyển trở nên mượt mà hơn.
 {{% /ls-details %}}
 
-{{% ls-details title="Các hiệu ứng, DSP và bộ chỉnh âm có hoạt động với phát trực tuyến đám mây không?" closed="true" %}}
-Có. Các hiệu ứng, bộ lọc DSP, bộ chỉnh âm và cân bằng âm lượng chạy theo thời gian thực bên trong bộ máy phát nhạc BASS™, nên chúng áp dụng cho mọi thứ Flacbox phát — **tệp cục bộ, ổ đĩa đám mây (iCloud Drive, Google Drive, Dropbox, OneDrive và nhiều hơn nữa), máy chủ media, và ổ chia sẻ mạng** — mà không mã hóa lại các tệp của bạn.
+{{% ls-details title="Các hiệu ứng, DSP và bộ cân bằng có hoạt động với phát trực tuyến đám mây không?" closed="true" %}}
+Có. Các hiệu ứng, bộ lọc DSP, bộ cân bằng và cân bằng âm lượng chạy theo thời gian thực bên trong bộ máy phát nhạc BASS™, nên chúng áp dụng cho mọi thứ Flacbox phát — **tệp cục bộ, ổ đĩa đám mây (iCloud Drive, Google Drive, Dropbox, OneDrive và nhiều hơn nữa), máy chủ media, và ổ chia sẻ mạng** — mà không mã hóa lại các tệp của bạn.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 7.6 có phải là bản cập nhật miễn phí không, và nó hỗ trợ những thiết bị nào?" closed="true" %}}

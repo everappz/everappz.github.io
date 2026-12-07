@@ -85,8 +85,8 @@ La barre d'outils supérieure, située sous la barre de navigation, offre plusie
 
 - **Rechercher :** effectuez une recherche dans le dossier actuel.
 - **Continuer la lecture :** si activée dans les paramètres de l'application, cette fonctionnalité restaure la file d'attente du lecteur audio et la dernière position multimédia pour le dossier actuel, vous permettant de reprendre là où vous en étiez.
-- **Tout lire :** analysez le dossier actuel et ses sous-dossiers et ajoutez les fichiers à la file d'attente du lecteur avec l'ordre de tri actuel.
-- **Lecture aléatoire :** similaire à « Tout lire », mais mélange les fichiers avant de les ajouter à la file d'attente du lecteur audio.
+- **Lire tout :** analysez le dossier actuel et ses sous-dossiers et ajoutez les fichiers à la file d'attente du lecteur avec l'ordre de tri actuel.
+- **Tout lire en aléatoire :** similaire à « Lire tout », mais mélange les fichiers avant de les ajouter à la file d'attente du lecteur audio.
 
 Vous pouvez afficher ou masquer la barre d'outils supérieure en utilisant un geste de glissement vers le bas.
 
@@ -125,7 +125,7 @@ Affiche les fichiers et dossiers stockés dans le répertoire Documents de l'app
 
 ## Fichiers sur cet iPhone/iPad/Mac
 
-Affiche les fichiers situés sur votre appareil mais dans différentes applications. Vous pouvez les importer dans cette application en utilisant le sélecteur de fichiers système. Pour activer le sélecteur, choisissez « Ouvrir les fichiers... » pour sélectionner des fichiers ou « Ouvrir les dossiers... » pour sélectionner des dossiers. Des instructions détaillées sur la façon d'importer la musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide au contenu du dossier. Utilisez l'élément de menu « Connecter un dossier » et choisissez un dossier situé sur votre appareil. Appuyez sur « Terminé » et l'application créera un lien vers ce dossier avec un accès en lecture/écriture et vous pourrez gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton « Plus d'actions » et choisissez « Déconnecter ».
+Affiche les fichiers situés sur votre appareil mais dans différentes applications. Vous pouvez les importer dans cette application en utilisant le sélecteur de fichiers système. Pour activer le sélecteur, choisissez « Ouvrir les fichiers... » pour sélectionner des fichiers ou « Ouvrir les dossiers... » pour sélectionner des dossiers. Des instructions détaillées sur la façon d'importer la musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide au contenu du dossier. Utilisez l'élément de menu « Connecter un dossier » et choisissez un dossier situé sur votre appareil. Appuyez sur « OK » et l'application créera un lien vers ce dossier avec un accès en lecture/écriture et vous pourrez gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton « Plus d'actions » et choisissez « Déconnecter ».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Fichiers sur cet iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -156,10 +156,10 @@ Si vous avez besoin de modifier plusieurs fichiers, activez le mode de sélectio
 
 - **Lire ensuite :** ajoutez les fichiers ou dossiers sélectionnés en haut de la file d'attente du lecteur avec l'ordre de tri actuel.
 - **Lire plus tard :** ajoutez les fichiers ou dossiers sélectionnés en bas de la file d'attente du lecteur avec l'ordre de tri actuel.
-- **Ajouter à la bibliothèque musicale :** incluez les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
-- **Ajouter à une playlist :** ajoutez les fichiers ou dossiers sélectionnés à une playlist.
+- **Ajouter à la bibliothèque :** incluez les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
+- **Ajouter à la playlist :** ajoutez les fichiers ou dossiers sélectionnés à une playlist.
 - **Copier :** créez une copie du fichier ou dossier sélectionné.
-- **Téléverser :** téléversez le fichier ou dossier sélectionné vers un stockage distant.
+- **Envoyer :** envoyez le fichier ou dossier sélectionné vers un stockage distant.
 - **Déplacer :** déplacez le fichier ou dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Renommer :** changez le nom du fichier ou dossier sélectionné.
 - **Supprimer :** supprimez le fichier ou dossier sélectionné de l'appareil. Veuillez noter que cette action est irréversible.
@@ -168,17 +168,17 @@ Si vous avez besoin de modifier plusieurs fichiers, activez le mode de sélectio
 
 Pour chaque fichier ou dossier dans l'application, plusieurs actions sont disponibles, accessibles en appuyant sur le bouton Plus « ... ». Si vous ne voyez pas toutes les actions, faites défiler vers le bas pour les afficher :
 
-- **Tout lire :** remplacez la file d'attente du lecteur par les éléments du dossier sélectionné.
+- **Lire tout :** remplacez la file d'attente du lecteur par les éléments du dossier sélectionné.
 - **Lire ensuite :** ajoutez le fichier ou dossier en haut de la file d'attente du lecteur.
 - **Lire plus tard :** ajoutez le fichier ou dossier en bas de la file d'attente du lecteur.
-- **Ajouter à la bibliothèque musicale :** incluez les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
-- **Ajouter à une playlist :** ajoutez le fichier ou dossier à une playlist. Si vous créez une playlist à partir d'un dossier, un nom de playlist lui sera automatiquement attribué.
+- **Ajouter à la bibliothèque :** incluez les fichiers ou dossiers sélectionnés dans la bibliothèque musicale.
+- **Ajouter à la playlist :** ajoutez le fichier ou dossier à une playlist. Si vous créez une playlist à partir d'un dossier, un nom de playlist lui sera automatiquement attribué.
 - **Ajouter aux favoris :** marquez les fichiers ou dossiers sélectionnés comme favoris.
 - **Modifier les balises audio :** ouvrez l'éditeur de tags intégré pour modifier les tags audio du fichier sélectionné.
 - **Renommer :** modifiez le nom du fichier ou dossier sélectionné.
 - **Déplacer :** déplacez le fichier ou dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Copier :** créez une copie du fichier ou dossier sélectionné.
-- **Téléverser :** téléversez le fichier ou dossier sélectionné vers un stockage distant.
+- **Envoyer :** envoyez le fichier ou dossier sélectionné vers un stockage distant.
 - **Afficher dans le Finder :** pour les fichiers importés depuis votre Mac, cette action révèle le répertoire dans le Finder contenant le fichier.
 - **Ouvrir dans :** exportez le fichier vers une autre application.
 - **Supprimer :** supprimez le fichier ou dossier de l'appareil. Veuillez noter que cette action est irréversible et vous ne pouvez pas restaurer les fichiers supprimés.
@@ -209,7 +209,7 @@ Presque tous les comportements de l'écran Fichiers locaux — de la bande passa
 
 L'écran expose chaque option regroupée en sections clairement étiquetées :
 
-### Transferts de fichiers (type de réseau)
+### Type de réseau pour les transferts de fichiers
 
 Choisissez comment les téléchargements et téléversements sont autorisés à utiliser le réseau :
 
@@ -233,22 +233,23 @@ Lorsqu'activé, les téléchargements continuent même après que vous ayez mis 
 Définissez votre destination par défaut pour les téléchargements cloud :
 
 - **Téléchargements :** *(par défaut)* tous les téléchargements atterrissent dans le dossier **Fichiers locaux → Téléchargements**.
-- **Toujours demander :** Evermusic vous invite à choisir le dossier de destination pour chaque téléchargement. Utile si vous organisez votre bibliothèque par dossiers d'artistes ou de genres sur l'appareil.
+- **Demander à chaque fois :** Evermusic vous invite à choisir le dossier de destination pour chaque téléchargement. Utile si vous organisez votre bibliothèque par dossiers d'artistes ou de genres sur l'appareil.
 - **Dossier personnalisé :** choisissez un dossier spécifique une fois et chaque téléchargement y atterrira jusqu'à ce que vous changiez le paramètre.
 
 ### Dossiers hors ligne synchronisés
 
-Affiche chaque dossier que vous avez marqué comme « Disponible hors ligne » et vous permet de les gérer. Appuyez sur un dossier pour déclencher manuellement une synchronisation, afficher son emplacement ou **Désactiver le mode hors ligne** pour arrêter de le surveiller et supprimer la copie locale. En savoir plus sur les modes hors ligne [ici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Affiche chaque dossier que vous avez marqué avec « Activer le mode hors ligne » et vous permet de les gérer. Appuyez sur un dossier pour déclencher manuellement une synchronisation, afficher son emplacement ou **Désactiver le mode hors ligne** pour arrêter de le surveiller et supprimer la copie locale. En savoir plus sur les modes hors ligne [ici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalle de temps (synchronisation hors ligne)
+### Intervalle de synchronisation des dossiers hors ligne
 
 Sélectionne la fréquence à laquelle l'application vérifie les modifications dans les dossiers hors ligne :
 
 - **Immédiatement :** les dossiers hors ligne sont synchronisés à chaque fois que vous ouvrez l'application.
-- **15 / 30 / 60 minutes :** vérifications périodiques pendant que l'application est active.
-- **Manuel :** synchronisation uniquement lorsque vous appuyez sur l'action **Synchroniser** sur un dossier.
+- **15 minutes à 1 an :** vérifications périodiques pendant que l'application est active.
 
-### Afficher les noms de fichiers complets
+Pour synchroniser un dossier à tout autre moment, appuyez sur l'action **Synchroniser** sur celui-ci.
+
+### Afficher toutes les extensions de nom de fichier
 
 Lorsqu'activé, le gestionnaire de fichiers affiche les noms de fichiers complets incluant les extensions (ex. `Titre de la chanson - Artiste.flac`). Désactivez pour masquer les extensions et afficher des noms plus courts et plus propres. Utile lorsque vous travaillez avec des formats audio mixtes ou des fichiers non audio.
 
@@ -256,24 +257,23 @@ Lorsqu'activé, le gestionnaire de fichiers affiche les noms de fichiers complet
 
 Bascule toute l'application entre les modes lecture-écriture et lecture seule pour les comptes cloud connectés. Lorsque le **mode lecture seule** est activé, chaque action destructive (renommer, déplacer, supprimer, téléverser, modifier les balises audio) est masquée de l'interface utilisateur pour les fichiers en ligne — un excellent filet de sécurité si vous craignez une perte accidentelle de données dans une bibliothèque familiale partagée ou un cloud de travail. Les fichiers locaux restent entièrement modifiables quel que soit ce paramètre.
 
-### Copier les fichiers lors de l'ouverture
+### Lors de l’ouverture de fichiers externes dans cette application
 
 Contrôle ce qui se passe lorsque vous ouvrez des fichiers audio depuis une autre application (ex. via l'application Fichiers, pièces jointes Mail, AirDrop ou extensions de partage) :
 
-- **Toujours demander :** Evermusic demande à chaque fois s'il faut copier le fichier dans le dossier Documents de l'application ou l'ouvrir en place.
-- **Toujours copier :** les fichiers sont importés dans la section Fichiers locaux → Téléchargements, devenant des copies locales permanentes.
-- **Ouvrir en place :** les fichiers restent à leur emplacement d'origine et Evermusic y accède par référence. Le lien disparaît si la source est supprimée.
+- **Toujours copier les fichiers lors de l'ouverture :** les fichiers sont importés dans la section Fichiers locaux → Téléchargements, devenant des copies locales permanentes.
+- **Ne pas copier les fichiers lors de l'ouverture :** les fichiers restent à leur emplacement d'origine et Evermusic y accède par référence. Le lien disparaît si la source est supprimée.
 
 ### Miniatures pour les fichiers
 
 Gère les miniatures mises en cache (pochettes d'album, formes d'onde audio, aperçus d'images) affichées à côté des fichiers :
 
 - **Charger les miniatures pour les fichiers en ligne :** activez ou désactivez la récupération des miniatures pour les fichiers dans le cloud. Désactivez pour réduire l'utilisation des données sur les connexions lentes.
-- **Type de réseau (miniatures) :** restreignez le chargement des miniatures au Wi-Fi ou autorisez les données cellulaires.
+- **Type de réseau pour les miniatures de fichiers :** restreignez le chargement des miniatures au Wi-Fi ou autorisez les données cellulaires.
 - **Afficher dans le dossier :** révélez le dossier de cache des miniatures pour inspecter ce qui est stocké.
-- **Tout supprimer :** effacez chaque miniature mise en cache pour récupérer de l'espace de stockage. L'application régénérera les miniatures au fur et à mesure que vous rouvrirez les dossiers.
+- **Supprimer tout :** effacez chaque miniature mise en cache pour récupérer de l'espace de stockage. L'application régénérera les miniatures au fur et à mesure que vous rouvrirez les dossiers.
 
-### Supprimer les fichiers temporaires
+### Fichiers temporaires
 
 Vide le dossier de cache de l'application (tampons audio, téléchargements partiellement terminés, aperçus d'images, pochettes décodées). Le bouton affiche la taille actuelle du cache pour que vous sachiez combien vous récupérerez. Sans danger à exécuter à tout moment — Evermusic régénère ce dont il a besoin lors de la prochaine lecture.
 

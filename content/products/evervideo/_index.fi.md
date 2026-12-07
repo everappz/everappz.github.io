@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo on ilmainen HD-videosoitin iPhonelle ja Macille, jonka on kehittänyt Everappz, espanjalainen ohjelmistoyritys. Evervideo toistaa lähes kaikkia videomuotoja, mukaan lukien MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS ja 3GP ilman formaattimuunnosta. Sovellus tarjoaa 360 asteen ja VR-videotoiston, Picture-in-Picture-tilan, video- ja äänitaajuuskorjaimen yli 50 esiasetuksella, tekstitystuen SRT-, SSA- ja ASS-muodoille sekä toistonopeuden säädön. Evervideo yhdistää pilvitallennuspalveluihin, mukaan lukien iCloud Drive, Google Drive, Dropbox, OneDrive ja MEGA, jolloin käyttäjät voivat suoratoistaa videoita suoraan pilvestä tai ladata ne offline-katselua varten. Sovellus tukee myös paikallisen verkon suoratoistoa SMB-, WebDAV- ja DLNA-protokollien kautta, USB-muistitikun toistoa Lightning- tai USB-C-sovittimilla ja Wi-Fi-tiedostonsiirtoa tietokoneelta. Lisäominaisuuksiin kuuluvat mediakirjasto soittolistoilla, AirPlay- ja Chromecast-suoratoisto sekä sisäänrakennettu tiedostonhallinta. Evervideo on saatavilla ilmaiseksi App Storesta valinnaisilla sovelluksen sisäisillä ostoilla, joihin kuuluvat kuukausitilaus hintaan $2.99, vuositilaus hintaan $14.99 tai kertaluonteinen elinikäinen osto hintaan $29.99.
+Evervideo on ilmainen HD-videosoitin iPhonelle ja Macille, jonka on kehittänyt Everappz, espanjalainen ohjelmistoyritys. Evervideo toistaa lähes kaikkia videomuotoja, mukaan lukien MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS ja 3GP ilman formaattimuunnosta. Sovellus tarjoaa 360 asteen ja VR-videotoiston, Kuva kuvassa -tilan, video- ja äänitaajuuskorjaimen yli 50 esiasetuksella, tekstitystuen SRT-, SSA- ja ASS-muodoille sekä toistonopeuden säädön. Evervideo yhdistää pilvitallennuspalveluihin, mukaan lukien iCloud Drive, Google Drive, Dropbox, OneDrive ja MEGA, jolloin käyttäjät voivat suoratoistaa videoita suoraan pilvestä tai ladata ne offline-katselua varten. Sovellus tukee myös paikallisen verkon suoratoistoa SMB-, WebDAV- ja DLNA-protokollien kautta, USB-muistitikun toistoa Lightning- tai USB-C-sovittimilla ja Wi-Fi-tiedostonsiirtoa tietokoneelta. Lisäominaisuuksiin kuuluvat mediakirjasto soittolistoilla, AirPlay- ja Chromecast-suoratoisto sekä sisäänrakennettu tiedostonhallinta. Evervideo on saatavilla ilmaiseksi App Storesta valinnaisilla sovelluksen sisäisillä ostoilla, joihin kuuluvat kuukausitilaus hintaan $2.99, vuositilaus hintaan $14.99 tai kertaluonteinen elinikäinen osto hintaan $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,14 +316,14 @@ Käynnistä Evervideo napauttamalla sen kuvaketta laitteesi aloitusnäytöllä.<
 
 **Yhdistä pilvipalvelusi**<br>
 • Avaa **Tiedostot**-välilehti.<br>
-• Valitse **Yhdistä pilvitallennustilaan** valikosta.<br>
+• Valitse **Yhdistä pilvitallennus** valikosta.<br>
 • Valitse haluamasi pilvitallennuspalvelu listasta.<br>
 • Syötä tunnistetietosi ja napauta **Valmis**.<br><br>
 
 **Tuo laitteellasi olevat tiedostot**<br>
 Voit tuoda tiedostoja laitteeltasi, ulkoiselta USB-muistitikulta, henkilökohtaiselta tietokoneelta tai NAS:sta.<br>
 • Avaa **Tiedostot**-välilehti.<br>
-• Napauta **Avaa tiedostot...** tai **Avaa kansiot...** **Tiedostot tässä laitteessa** -valikosta.<br>
+• Napauta **Avaa tiedostot...** tai **Avaa kansiot...** **Tämän laitteen tiedostot** -valikosta.<br>
 • Valitse tiedostoja tai kansioita laitteeltasi.<br>
 • Napauta **Avaa** tuodaksesi tiedostot sovellukseen.<br><br>
 
@@ -339,7 +339,7 @@ Sinulla on kaksi vaihtoehtoa videon lisäämiseen Evervideooon: manuaalinen lis�
 
 **Automaattinen synkronointi**<br>
 • Siirry **Asetukset** -> **Kirjasto**.<br>
-• Valitse **Online-synkronointi** -> **Wi-Fi** -> **Synkronoidut online-kansiot** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
+• Valitse **Pilvitallennuksen tarkistus** -> **Valitut kansiot** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
 • Sovellus skannaa valitut kansiot, tunnistaa mediatiedostot ja integroi ne kirjastoosi.<br><br>
 
 **Tutustu videokirjastoosi**<br>
@@ -353,7 +353,7 @@ Sinulla on kaksi vaihtoehtoa videon lisäämiseen Evervideooon: manuaalinen lis�
 • Säädä metatietojen synkronointia, mukauttamista, soittolistoja, viimeaikaisia ja suosikkeja.<br><br>
 
 **Nauti videostasi**<br>
-Kun videosi on järjestetty, käytä ylätyökalupalkkia pikatoimintoihin kuten **Haku**, **Toista kaikki**, **Satunnaistoisto** ja **Jatka toistoa**.<br><br>
+Kun videosi on järjestetty, käytä ylätyökalupalkkia pikatoimintoihin kuten **Haku**, **Toista kaikki**, **Sekoita kaikki** ja **Jatka toistoa**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Kun videosi on järjestetty, käytä ylätyökalupalkkia pikatoimintoihin kuten 
 Evervideo käyttää vain virallista SDK:ta ja suojattuja yhteyksiä yhdistettyjen pilvipalvelujen kanssa. Kirjautumistietosi ja salasanasi eivät ole sovelluksen saatavilla. Kaikki sovelluksen pyynnöt pilvipalveluun ovat salattuja.<br>
 Kun syötät kirjautumistiedot ja salasanan, sovellus näyttää pilvipalveluntarjoajan virallisen valtuutussivun ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Pilvipalveluntarjoaja lähettää valtuutustokenin sovellukseen onnistuneen valtuutuksen jälkeen ja tätä tokenia käytetään API-kutsuihin.<br><br>
 
-Valtuutustoken on digitaalinen avain, joka antaa kolmannen osapuolen sovelluksille mahdollisuuden olla vuorovaikutuksessa pilvitallennustilan kanssa. Valtuutustoken tallennetaan laitteeseesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteeseen ja nämä tiedostot sijoitetaan sovelluksen «Documents»-kansioon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br>
+Valtuutustoken on digitaalinen avain, joka antaa kolmannen osapuolen sovelluksille mahdollisuuden olla vuorovaikutuksessa pilvitallennustilan kanssa. Valtuutustoken tallennetaan laitteeseesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteeseen ja nämä tiedostot sijoitetaan sovelluksen «Asiakirjat»-kansioon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br>
 Sovellus ei jaa mitään tietoja yhdistetystä pilvitililtä. Voit peruuttaa pääsyn pilvitiiliisi milloin tahansa avaamalla tiliasetussivun selaimessasi.<br><br>
 
 Hylätäksesi valtuutustokenin, kirjaudu tiliisi selaimessa ja siirry asetussivulle. Sieltä löydät kaikki pilvitiiliisi yhdistetyt kolmannen osapuolen sovellukset ja voit poistaa ne, jos et enää halua käyttää kyseistä sovellusta.<br><br>
@@ -373,7 +373,7 @@ Voit myös katkaista yhdistetyt pilvitilit sovelluksessa ja valtuutustoken poist
 {{% ls-details title="Kuinka luon soittolistan Evervideoissa?" closed="true" %}}
 - Avaa Soittolistat-osio.<br>
 - Napauta «+»-painiketta tai «...»-painiketta oikeassa yläkulmassa ja valitse «Uusi soittolista».<br>
-- Syötä soittolistan nimi ja napauta «Tallenna». «Lisää mediatiedostoja» -ikkuna tulee näkyviin.<br>
+- Syötä soittolistan nimi ja napauta «Tallenna». «Lisää tiedostoja» -ikkuna tulee näkyviin.<br>
 - Valitse kappaleet, jotka haluat lisätä soittolistaan.<br><br>
 
 {{% /ls-details %}}
@@ -384,9 +384,9 @@ Tällä hetkellä sovellus tukee suosituimpia pilvipalveluita: iCloud Drive, Goo
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka otan offline-tilan käyttöön Evervideoissa?" closed="true" %}}
-- Yhdistä pilvitallennustilaan:<br>
+- Yhdistä pilvitallennus:<br>
  • Siirry «Tiedostot»-välilehteen.<br>
- • Valitse «Yhdistä pilvitallennustilaan» ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
+ • Valitse «Yhdistä pilvitallennus» ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
 
 - Siirry mediatiedostokansioon:<br>
  • Avaa yhdistetty pilvitallennuspalvelu ja etsi mediakansiosi.<br><br>
@@ -402,7 +402,7 @@ Tällä hetkellä sovellus tukee suosituimpia pilvipalveluita: iCloud Drive, Goo
  • Sovellus skannaa jatkuvasti muutoksia. Uudet online-kansioon lisätyt tiedostot ladataan automaattisesti.<br><br>
 
 - Määritä skannausaikaväli:<br>
- • Siirry «Asetukset» > «Tiedostonhallinta» > «Offline-kansiot» > «Aikaväli» asettaaksesi skannaustiheyden.<br><br>
+ • Siirry «Asetukset» > «Tiedostonhallinta» > «Offline-kansioiden synkronointiväli» asettaaksesi skannaustiheyden.<br><br>
 
 - Manuaalinen synkronointi:<br>
  • Synkronoidaksesi manuaalisesti, siirry «Asetukset» > «Tiedostonhallinta» > «Offline-kansiot» > «Synkronoidut offline-kansiot».<br>
@@ -411,34 +411,34 @@ Tällä hetkellä sovellus tukee suosituimpia pilvipalveluita: iCloud Drive, Goo
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka toistaa paikallisesti ladattuja videoita iPhonella?" closed="true" %}}
-Kun olet asentanut sovelluksen, avaa «Tiedostot»-näyttö ja vieritä alas «Tiedostot tässä iPhonessa» -osioon. Valitse sieltä «Avaa tiedostot...» jos sinun täytyy valita useita tiedostoja tai «Avaa kansio...» jos haluat valita mediakansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt mediatiedostot valitaan. Siirry mediakansioon, napauta «Avaa» vahvistaaksesi valintasi ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista ilman kopiointia sovelluspakettiin.<br><br>
+Kun olet asentanut sovelluksen, avaa «Tiedostot»-näyttö ja vieritä alas «Tiedostot tässä iPhonessa» -osioon. Valitse sieltä «Avaa tiedostot...» jos sinun täytyy valita useita tiedostoja tai «Avaa kansiot...» jos haluat valita mediakansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt mediatiedostot valitaan. Siirry mediakansioon, napauta «Avaa» vahvistaaksesi valintasi ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista ilman kopiointia sovelluspakettiin.<br><br>
 
 **Kansion lisääminen suosikkeihin nopeaa pääsyä varten**<br>
 Yksinkertaista prosessia lisäämällä laitteellasi oleva kansio suosikkeihin. Näin sinun ei tarvitse toistaa vaiheita joka kerta kun haluat toistaa musiikkia. Avaa «Tiedostot»-näyttö, vieritä «Nopea pääsy» -osioon ja napauta «Suosikit» päästäksesi «Suosikkitiedostot»-näyttöön. Napauta lisätoimintojen painiketta (kolme pistettä) oikeassa yläkulmassa ja valitse «Lisää kansio». Siirry haluamaasi kansioon ja napauta «Avaa» vahvistaaksesi. Kansiosi lisätään «Suosikkitiedostoihin», tarjoten nopean pääsyn mediatiedostoihisi.<br><br>
 
 **Paikallisten tiedostojen tuonti kirjastoon**<br>
-Jos haluat järjestää paikalliset tiedostosi kirjastossasi, avaa «Kirjasto»-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse «+ Lisää mediatiedostoja». Valitse «Tiedostot tässä laitteessa» -valikkokohde ja napauta «Avaa tiedostot...». Valitse lisättävät tiedostot ja napauta «Avaa» vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne kirjastoosi metatietojen mukaan järjestettynä.<br><br>
+Jos haluat järjestää paikalliset tiedostosi kirjastossasi, avaa «Kirjasto»-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse «+ Lisää mediatiedostoja». Valitse «Tämän laitteen tiedostot» -valikkokohde ja napauta «Avaa tiedostot...». Valitse lisättävät tiedostot ja napauta «Avaa» vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne kirjastoosi metatietojen mukaan järjestettynä.<br><br>
 
 **Paikallisten tiedostojen lisääminen soittolistaan**<br>
-Lisätäksesi paikallisia tiedostoja soittolistaan, avaa «Soittolistat»-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa. Valitse «+ Uusi soittolista», syötä nimi uudelle soittolistalle ja seuraavalla näytöllä valitse «Tiedostot tässä laitteessa» -vaihtoehto ja napauta «Avaa tiedostot...». Valitse lisättävät mediatiedostot ja napauta «Avaa» vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappaleiden järjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
+Lisätäksesi paikallisia tiedostoja soittolistaan, avaa «Soittolistat»-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa. Valitse «+ Uusi soittolista», syötä nimi uudelle soittolistalle ja seuraavalla näytöllä valitse «Tämän laitteen tiedostot» -vaihtoehto ja napauta «Avaa tiedostot...». Valitse lisättävät mediatiedostot ja napauta «Avaa» vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappaleiden järjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka voin jatkaa soittolistaa siitä, mihin jäin?" closed="true" %}}
-Varmista ensin, että «Tallenna mediasoittimen tila» on käytössä kohdassa Asetukset > Mediasoitin > Yleiset. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa ylätyökalupalkissa albumin kansikuvan alla: «Haku», «Jatka toistoa», «Toista kaikki» ja «Satunnaistoisto». Napauta «Jatka toistoa» jatkaaksesi soittolistaa viimeksi tallennetusta tilasta ja mediapaikasta.
+Varmista ensin, että «Tallenna toistojono» on käytössä kohdassa Asetukset > Multimediasoitin > Yleinen. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa ylätyökalupalkissa albumin kansikuvan alla: «Haku», «Jatka toistoa», «Toista kaikki» ja «Sekoita kaikki». Napauta «Jatka toistoa» jatkaaksesi soittolistaa viimeksi tallennetusta tilasta ja mediapaikasta.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka siirrän videoita Evervideooon tietokoneeltani?" closed="true" %}}
 Voit yhdistää tietokoneesi tai henkilökohtaisen NAS:si käyttäen SMB-, WebDAV- tai DLNA-protokollia. Vaihtoehtoisesti käytä iTunes-tiedostonjakoa mediatiedostojen siirtämiseen.<br><br>
 
-Yhdistääksesi tietokoneen SMB-protokollalla, napauta «Tiedostot» «Yhdistä pilvitallennustilaan» → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi, syötä käyttäjätunnus ja salasana ja napauta «Valmis». Jos yhteys onnistuu, näet yhdistetyn tallennustilan «Pilvitallennustila»-osiossa.<br><br>
+Yhdistääksesi tietokoneen SMB-protokollalla, napauta «Tiedostot» «Yhdistä pilvitallennus» → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi, syötä käyttäjätunnus ja salasana ja napauta «Valmis». Jos yhteys onnistuu, näet yhdistetyn tallennustilan «Pilvitallennustila»-osiossa.<br><br>
 
 Täydellinen opas saatavilla täällä:<br>
 [Siirrä tiedostosi tietokoneelta iPhoneen SMB-protokollalla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 WebDAV-protokollalle kaikki vaiheet ovat samat paitsi URL-kenttä. URL:n tulee olla muodossa http://palvelimen-nimi tai https://palvelimen-nimi jos palvelin tukee SSL:ää.<br><br>
 
-Wi-Fi Drive on suosittu teknologia, joka antaa sinun siirtää tiedostoja tietokoneeltasi iOS-laitteeseen langattomasti työpöytäselaimen avulla. Käyttääksesi tätä ominaisuutta, laitteesi ja tietokoneesi tulee olla yhdistettynä samaan Wi-Fi-verkkoon. Avaa «Tiedostot» → «Tietokone» → «Yhdistä Wi-Fin kautta» ja ota palvelin käyttöön. Avaa sitten työpöytäselain ja syötä sovelluksen URL. Voit vetää ja pudottaa tiedostoja tietokoneeltasi avatulle verkkosivulle ja ne ilmestyvät laitteeseen.<br>
+Wi-Fi Drive on suosittu teknologia, joka antaa sinun siirtää tiedostoja tietokoneeltasi iOS-laitteeseen langattomasti työpöytäselaimen avulla. Käyttääksesi tätä ominaisuutta, laitteesi ja tietokoneesi tulee olla yhdistettynä samaan Wi-Fi-verkkoon. Avaa «Tiedostot» → «Tietokone» → «Yhdistä Wi-Fillä» ja ota palvelin käyttöön. Avaa sitten työpöytäselain ja syötä sovelluksen URL. Voit vetää ja pudottaa tiedostoja tietokoneeltasi avatulle verkkosivulle ja ne ilmestyvät laitteeseen.<br>
 Yksityiskohtaisempi opas saatavilla täällä:<br>
 [Kuinka siirtää tiedostoja langattomasti tietokoneelta iPhoneen WiFi-Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -477,7 +477,7 @@ Tämä sovellus tukee oletusarvoisia **järjestelmän äänikoodekkeja** ja lis�
 Kyllä, Evervideo tukee NAS-yhteyksiä **SMB**-, **WebDAV**- ja **DLNA**-protokollilla.<br><br>
 
 **NAS:n yhdistäminen SMB-protokollalla:**<br>
-• Napauta **Tiedostot** -> **«Yhdistä pilvitallennustilaan» → SMB**.<br>
+• Napauta **Tiedostot** -> **«Yhdistä pilvitallennus» → SMB**.<br>
 • Syötä NAS-palvelimen IP-osoite ja jaetun kansion nimi tässä muodossa: `smb://ip-osoitteesi/jaettu-kansio`<br>
 • Valitse protokollaversio: **Auto**, **SMB1** tai **SMB2**.<br>
 • Syötä käyttäjätunnus ja salasana (tarvittaessa).<br>
@@ -553,7 +553,7 @@ Huomio: Varmista, että JavaScript on käytössä ja käytät uusinta selainvers
 
   {{< ls-feature-card icon="collection" title="Soittolistat" subtitle="Luo ja järjestä soittolistat videoille, musiikille, sarjoille tai kursseille ja tuo M3U / M3U8 / CUE -tiedostoja." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Mediasoitin" subtitle="Hallitse toistoa, jonoa, Kuva kuvassa -tilaa, ääni- ja videoraitoja, ensisijaisia ja toissijaisia tekstityksiä sekä äänen ja kuvan taajuuskorjaimia." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Mediasoitin" subtitle="Hallitse toistoa, jonoa, Kuva kuvassa -tilaa, ääni- ja videoraitoja, upotettuja ja ulkoisia tekstityksiä sekä äänen ja kuvan taajuuskorjaimia." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Asetukset" subtitle="Mukauta Evervideon ulkoasu, dekooderi, taajuuskorjaimet, tekstitykset, widgetit, kieli, pääsykoodi, varmuuskopiointi ja suorituskykyasetukset." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

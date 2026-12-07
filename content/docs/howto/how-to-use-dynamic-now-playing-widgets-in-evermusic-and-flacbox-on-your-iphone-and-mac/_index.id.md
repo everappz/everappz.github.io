@@ -51,7 +51,7 @@ Setelah menambahkannya, widget akan ditampilkan di layar beranda Anda, memungkin
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_8544d74b82984c87af127deb6197c5b8~mv2.png" width="400" >}}
 
-Ketuk tombol **Favorit** untuk menambahkan trek ke favorit Anda, atau gunakan tombol **Tandai Halaman** (tersedia di widget besar) untuk membuat penanda halaman audio.
+Ketuk tombol **Favorit** untuk menambahkan trek ke favorit Anda, atau gunakan tombol **Penanda** (tersedia di widget besar) untuk membuat penanda halaman audio.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_0ecaa9a53a494ed7aff75d8efc7a7627~mv2.png" width="400" >}}
 
@@ -61,7 +61,7 @@ Setiap kali Anda mengetuk tombol **Penanda Halaman Audio**, penanda halaman baru
 
 Untuk mengaktifkan kelanjutan pemutaran yang mulus:
 
-1. Di aplikasi, buka **Pengaturan > Pemutar Audio > Umum** dan aktifkan **Simpan Status Pemutar Audio**.  
+1. Di aplikasi, buka **Pengaturan > Pemutar Audio > Umum** dan aktifkan **Simpan antrean pemutaran**. Untuk juga melanjutkan setiap file dari titik tepat tempat Anda berhenti, aktifkan **Simpan posisi pemutaran**.  
 2. Dengan pengaturan ini diaktifkan, jika aplikasi ditutup atau dihapus dari memori, widget akan menampilkan tombol putar aktif. Mengetuknya akan membuka kembali aplikasi di latar belakang dan melanjutkan pemutaran dari posisi terakhir yang disimpan.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Pilih Kecil untuk putar/jeda dasar dan favorit. Pilih Sedang jika Anda ingin tom
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menggunakan widget untuk melanjutkan buku audio?" closed="true" %}}
-Ya. Aktifkan "Simpan Status Pemutar Audio" di Pengaturan, dan widget akan melanjutkan pemutaran dari posisi terakhir Anda bahkan setelah aplikasi ditutup.
+Ya. Aktifkan "Simpan antrean pemutaran" dan "Simpan posisi pemutaran" di Pengaturan > Pemutar audio > Umum, dan widget akan melanjutkan pemutaran dari posisi terakhir Anda bahkan setelah aplikasi ditutup.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah widget tersedia di iPad?" closed="true" %}}

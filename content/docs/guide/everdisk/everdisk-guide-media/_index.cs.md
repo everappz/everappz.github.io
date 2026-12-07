@@ -12,7 +12,7 @@ Everdisk přehrává vaše média na zařízení a sdílí celou vaši knihovnu 
 
 ## Sdílejte celou svou knihovnu fotek a hudby
 
-Na obrazovce [Sdílení](/docs/guide/everdisk/everdisk-guide-sharing) můžete v části **Co sdílet** zapnout **Povolit přístup k celé knihovně Fotek** a **Povolit přístup k celé hudební knihovně**. Jakmile sdílení začne, stane se každé album a skladba dostupným přes všech pět serverů - na televizi, v prohlížeči, na síťovém disku (WebDAV nebo SMB) nebo v souborové aplikaci. Pomocí **Přidat fotky** a **Přidat skladby** můžete také ručně vybrat jen určité fotky, videa nebo skladby.
+Na obrazovce [Sdílení](/docs/guide/everdisk/everdisk-guide-sharing) můžete v části **Co sdílet** zapnout **Povolit přístup k celé knihovně fotek** a **Povolit přístup k celé hudební knihovně**. Jakmile sdílení začne, stane se každé album a skladba dostupným přes všech pět serverů - na televizi, v prohlížeči, na síťovém disku (WebDAV nebo SMB) nebo v souborové aplikaci. Pomocí **Přidat fotky** a **Přidat skladby** můžete také ručně vybrat jen určité fotky, videa nebo skladby.
 
 Chráněné (DRM) písně a skladby uložené pouze v cloudu sdílet nelze.
 
@@ -22,14 +22,14 @@ Když klepnete na zvukový soubor - ze svých Dokumentů, z připojené složky,
 
 - Lišta zobrazuje obal, název a podtitulek a ovládací prvky **přehrát/pozastavit** a **další**.
 - Klepnutím nebo přejetím nahoru po liště ji rozbalíte do **plného přehrávače**; přejetím dolů ji zase zmenšíte, zatímco zvuk hraje dál.
-- **Klepnutím a podržením** lišty otevřete **frontu**, kde uvidíte všechny skladby, zapnete **Náhodné přehrávání**, nastavíte **Opakování** (vypnuto, vše nebo jedna), nebo zvolíte **Zastavit**.
+- **Klepněte a podržte** lištu a zvolte **Zobrazit frontu**, kde uvidíte všechny skladby, zapnete **Náhodně** a nastavíte **Opakovat** (vypnuto, vše nebo jedna), nebo zvolte **Zastavit frontu** pro zastavení přehrávání.
 - Přehrávání se objeví i na **zamykací obrazovce** a s mediálními klávesami a zobrazí skutečný název, interpreta a album.
 
 Klepnutí na jeden zvukový soubor ve složce přehraje jako frontu zvuk z celé složky.
 
 ## Sledování videa na celou obrazovku
 
-Klepnutím na video jej přehrajete **na celou obrazovku**. Everdisk používá vestavěný systémový přehrávač videa, takže získáte standardní ovládání včetně **AirPlay**, **Picture in Picture** a **rychlosti přehrávání**. Video se přehrává z místních souborů, připojených složek a serverů, ze kterých streamujete. Spuštění videa zastaví jakýkoli zvuk v mini přehrávači, aby se ty dva nepřekrývaly.
+Klepnutím na video jej přehrajete **na celou obrazovku**. Everdisk používá vestavěný systémový přehrávač videa, takže získáte standardní ovládání včetně **AirPlay**, **Obraz v obraze** a **rychlosti přehrávání**. Video se přehrává z místních souborů, připojených složek a serverů, ze kterých streamujete. Spuštění videa zastaví jakýkoli zvuk v mini přehrávači, aby se ty dva nepřekrývaly.
 
 ## Prohlížení fotek
 

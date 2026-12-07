@@ -20,11 +20,11 @@ Lo scrobbling è un modo semplice per salvare automaticamente dettagli di base c
 
 Puoi caricare la tua cronologia di ascolto su [Last.fm](http://Last.fm) dalle app Evermusic e Flacbox utilizzando uno strumento gratuito, e ti guideremo attraverso il processo.
 
-Apri la sezione 'Libreria musicale' dell'applicazione e scorri fino alla sezione 'Accesso rapido'. Tocca la voce di menu 'Recenti'.
+Apri la sezione 'Libreria' dell'applicazione e scorri fino alla sezione 'Accesso rapido'. Tocca la voce di menu 'Recenti'.
 
 ![schermata libreria musicale](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Nella schermata 'Recenti' tocca il pulsante 'Altro' nell'angolo in alto a destra per attivare il menu 'Altre azioni'. Tocca la voce di menu 'Esporta elenco brani'.
+Nella schermata 'Recenti' tocca il pulsante 'Altro' nell'angolo in alto a destra per attivare il menu 'Altre azioni'. Tocca la voce di menu 'Esportare elenco'.
 
 ![schermata recenti](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

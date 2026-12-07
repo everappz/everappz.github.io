@@ -53,17 +53,6 @@ Sobald du deine App upgegradest hast, siehst du den Premium-Statusbildschirm mit
   width="600"
 >}}
 
-## Premium kostenlos testen
-
-Zusätzlich gibt es eine zeitlich begrenzte Möglichkeit, „**Premium kostenlos zu testen**". Du kannst auf diese Funktion über das Menü „Premium kostenlos testen" zugreifen. Indem du einfach eine Werbung anschaust oder das Wort über die App an deine Freunde verbreitest, kannst du die Premium-Version während dieses Werbezeitraums kostenlos freischalten. Dies gibt dir die Möglichkeit, die Premium-Funktionen ohne finanzielle Verpflichtung zu erleben.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium kostenlos"
-  caption="Flacbox Premium kostenlos"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Enthält Werbung, die gelegentlich dein Musikhören unterbricht.

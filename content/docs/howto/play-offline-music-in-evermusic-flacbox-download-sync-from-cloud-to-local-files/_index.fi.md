@@ -32,7 +32,7 @@ Musiikkisovelluksemme tarjoavat kaksi ensisijaista tapaa tehdä musiikista saata
 
 3. **Lataa musiikki:**
    - Napauta kolmea pistettä kansion nimen vieressä avataksesi lisätoimintojen valikon.
-   - Valitse **Ladata**-vaihtoehto aloittaaksesi kansion lataamisen offline-toistoa varten.
+   - Valitse **Lataa**-vaihtoehto aloittaaksesi kansion lataamisen offline-toistoa varten.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
@@ -57,7 +57,7 @@ Musiikkisovelluksemme tarjoavat kaksi ensisijaista tapaa tehdä musiikista saata
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Manuaalinen synkronointi:**
-   - Synkronoi offline-kansiosi manuaalisesti valitsemalla **Synkronoida**-toiminto lisätoimintojen valikosta, johon pääset kolmen pisteen painikkeella.
+   - Synkronoi offline-kansiosi manuaalisesti valitsemalla **Synkronoi**-toiminto lisätoimintojen valikosta, johon pääset kolmen pisteen painikkeella.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -92,23 +92,23 @@ Musiikkisovelluksemme tarjoavat kaksi ensisijaista tapaa tehdä musiikista saata
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Musiikkikirjaston integrointi:**
-   - Kaikki ladatut tiedostot lisätään musiikkikirjastoon. Hallitse musiikkikirjaston asetuksia napauttamalla lisätoimintojen valikkoa musiikkikirjasto-osion oikeassa yläkulmassa ja valitsemalla **Asetukset**.
+   - Kaikki ladatut tiedostot lisätään musiikkikirjastoon. Hallitse musiikkikirjaston asetuksia napauttamalla lisätoimintojen valikkoa Kirjasto-osion oikeassa yläkulmassa ja valitsemalla **Asetukset**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Äänisoittimen välimuistin käyttö
 
-Viimeinen vaihtoehto pilvipalvelutiedostojen lataamiseen on äänisoittimen välimuistin käyttö. Näin se toimii: ota äänisoittimen välimuisti käyttöön sovelluksen asetuksissa (Äänisoitin > Äänisoittimen välimuisti).
+Viimeinen vaihtoehto pilvipalvelutiedostojen lataamiseen on äänisoittimen välimuistin käyttö. Näin se toimii: ota äänisoittimen välimuisti käyttöön sovelluksen asetuksissa (Äänisoitin > Toiston välimuisti).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Aseta välimuistin koko niin, että vanhat tiedostot poistetaan automaattisesti ja uudet tiedostot ladataan kansioon Paikalliset tiedostot > Äänisoitin. Kun aloitat musiikin toistamisen pilvestä, sovellus lataa automaattisesti seuraavan kappaleen jonossa etukäteen, varmistaen sujuvat siirtymät kappaleiden välillä.
+- Aseta välimuistin koko niin, että vanhat tiedostot poistetaan automaattisesti ja uudet tiedostot ladataan kansioon Paikalliset tiedostot > Toiston välimuisti. Kun aloitat musiikin toistamisen pilvestä, sovellus lataa automaattisesti seuraavan kappaleen jonossa etukäteen, varmistaen sujuvat siirtymät kappaleiden välillä.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Ota äänisoittimen välimuisti käyttöön:**
-   - Siirry kohtaan **Asetukset** - Äänisoitin - Äänisoittimen välimuisti ottaaksesi välimuistin käyttöön.
-   - Aseta välimuistin koko niin, että vanhat tiedostot poistetaan automaattisesti ja uudet tiedostot ladataan kansioon Paikalliset tiedostot - Äänisoitin.
+   - Siirry kohtaan **Asetukset** - Äänisoitin - Toiston välimuisti ottaaksesi välimuistin käyttöön.
+   - Aseta välimuistin koko niin, että vanhat tiedostot poistetaan automaattisesti ja uudet tiedostot ladataan kansioon Paikalliset tiedostot - Toiston välimuisti.
    - Toistettaessa musiikkia pilvestä sovellus lataa seuraavan kappaleen etukäteen sujuvien siirtymien varmistamiseksi.
 
 2. **Tarkista välimuistin sijainti:**

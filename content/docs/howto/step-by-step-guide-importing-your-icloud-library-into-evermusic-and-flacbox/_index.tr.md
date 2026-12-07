@@ -20,7 +20,7 @@ iCloud'da geniş müzik kütüphaneleri olan birçok kullanıcı için dosyalar�
 
 ## iCloud Kütüphanenizi Aktarın
 
-[iCloud.com](https://icloud.com)'u açarak ve kütüphanenizi düzenlemek için Music klasörleri oluşturarak başlayın. Bilgisayar kullanmak kolay, çünkü site sürükle ve bırak özelliğini destekler.
+[iCloud.com](https://icloud.com)'u açarak ve kütüphanenizi düzenlemek için Music klasörleri oluşturarak başlayın. Site sürükle ve bırak özelliğini desteklediği için bunu bilgisayardan yapmak kolaydır.
 
 ![iCloud Music Klasörü](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_141e817570c34e6a8c528b65a99a5ba4~mv2.png)
 
@@ -28,73 +28,147 @@ Devam etmeden önce tüm dosyaların iCloud'a tamamen yüklenmesini bekleyin.
 
 ![iCloud Yükleme](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_6f9f363bd64e4ca58190541fcc1ed28e~mv2.png)
 
-Uygulamayı açın ve **Bağlantılar** bölümüne gidin. **Bulut Hizmeti Bağla**'ya dokunun ve **iCloud Drive**'ı seçin. Sonraki ekranda **Klasör seç**'e dokunun. Sol panelde **iCloud Drive**'ı seçin, Music klasörüne gidin ve **Aç**'a dokunun.
+Uygulamayı açın ve **Bağlantılar** bölümüne gidin.
 
 ![Bağlantılar bölümü](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Bulut klasörünüz uygulamaya eklendikten sonra **Bağlantılar** bölümünde görünecektir. Bağlı bulut klasöründeki herhangi bir dosyaya dokunarak ses oynatıcıyı başlatın — uygulama dosyayı indirmeden yayınlayacaktır.
+**Bulut depolama hizmeti bağla**'ya dokunun ve kullanılabilir bulut sunucuları listesinden **iCloud Drive**'ı seçin.
+
+![Bulut hizmeti bağlama](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
+
+Sonraki ekranda sistem Dosyalar seçicisini açmak için **Bir klasör seçin**'e dokunun.
+
+![Bir klasör seçin](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ebeb7ebe890e4a9a876de22fbf445896~mv2.png)
+
+Buradaki en önemli adım, önce sol panelde **iCloud Drive**'ı seçmek, ardından önceki adımda oluşturduğunuz Music klasörüne gitmek ve onaylamak için **Aç**'a dokunmaktır. Music klasöründeki dosyaların bir bulut simgesi gösterdiğine dikkat edin. Bu simge, dosyaların iCloud sunucularında depolandığını ve cihazınıza indirilmediğini belirtir. Bu kurulum, müziği indirmeden doğrudan iCloud'dan yayınlamamızı sağlar.
+
+![iCloud Drive seçimi](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_944006734b3f43608c2deb24c56cd9d4~mv2.png)
+
+Bulut klasörünüz uygulamaya eklendikten sonra **Bağlantılar** bölümünde görünecektir. Klasör içeriğini görüntülemek ve alt klasörler ile dosyalar arasında gezinmek için ona dokunun. Bağlı iCloud Drive klasöründeki dosyaları yeniden adlandırmak, taşımak veya silmek için seçenekler menüsünü kullanın.
+
+![Bağlantılar](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_36f1e02d522b4140aa2ecc00e4068387~mv2.png)
+
+Bulutta depolanan ses dosyalarını çalmak için ses oynatıcıyı başlatmak üzere bağlı bulut klasöründeki herhangi bir dosyaya dokunmanız yeterlidir. Uygulama dosyayı cihazınıza indirmeden yayınlayacaktır.
 
 ![Ses oynatıcı](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Müzik kütüphanesine dosya eklemek için **Müzik kütüphanesi** ekranını açın. **Daha fazla eylem** düğmesine dokunun ve **Ayarlar**'ı seçin. **Çevrimiçi Müzik Senkronizasyonu**'na odaklanın. Bu özelliği etkinleştirin ve klasör seçimi için **Senkronize edilmiş çevrimiçi klasörler**'e dokunun. **Tamamlandı**'ya dokunarak onaylayın.
+Müzik kütüphanesine dosya eklemek ve parçaları Sanatçı, Albüm veya Tür etiketlerine göre düzenlemek istiyorsanız **Kütüphane** ekranını açın. Kütüphane ayarlarına erişmek için sağ üst köşedeki **Daha fazla eylem** düğmesine dokunun ve **Ayarlar**'ı seçin.
+
+![Müzik kütüphanesi ayarları](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
+
+Kütüphane ayarları ekranında birkaç seçenek bulunur. Şimdilik **Bulut depolama taraması**'na odaklanın.
 
 ![Çevrimiçi Müzik Senkronizasyonu](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-**Arka Plan Senkronizasyonu etkin** olduğunda uygulama arka planda bile taramaya devam eder. **Senkronizasyonu Başlat**'a dokunun.
+Sonraki ekrana geçmek için **Bulut depolama taraması**'na dokunun. Önce bu özelliği **Bulut depolama taraması** anahtarıyla etkinleştirin. iPhone'da senkronizasyon için ağ türünü de seçebilirsiniz: yalnızca **Wi-Fi** veya **Wi-Fi ve Hücresel Veri**.
+
+![Ağ türü](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
+
+Klasör seçimine başlamak için **Bulut klasörleri** bölümünde **Seç...**'e dokunun. Bir klasör seçtiğinizde uygulama klasör içeriğini tarar ve bulunan tüm ses dosyaları **Kütüphane**'de görünür. Uygulama yalnızca bir bulut sunucusunda bulunan medya dosyalarınıza bağlantılar oluşturur.
+
+![Senkronize edilen çevrimiçi klasörler](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
+
+Şimdilik bağlı iCloud sunucusuna dokunun ve müzik klasörlerini seçin. Seçiminizi onaylamak için **Bitti**'ye dokunun.
+
+![Müzik klasörlerini seçme](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_dc162bbb32764b359da4789fdb98294d~mv2.png)
+
+Uygulama seçtiğiniz klasörleri taramaya başlar ve bulunan tüm dosyalar müzik kütüphanenizde görünür. Uygulamanın bulut sunucunuzdaki güncellemeleri ne sıklıkla tarayacağını belirlemek için bir zaman aralığı da ayarlayabilirsiniz.
+
+**Arka planda tarama** etkin olduğunda uygulama arka planda çalışırken bile taramaya devam eder. İşlemi hızlandırmak için bu özelliği etkinleştirmenizi öneririz. Ancak uygulama arka planda çok fazla enerji tüketirse iOS'un onu kapatabileceğini unutmayın.
+
+Daha hızlı tarama için Arka planda taramayı etkinleştirin ve ses çalmayı başlatın, çünkü arka planda ses çalmak iOS/macOS sisteminin uygulamayı bellekten kaldırmasını önler. Alternatif olarak senkronizasyon işlemi boyunca uygulamayı açık tutabilirsiniz.
+
+Başlamak için **Taramayı başlat**'a dokunun ve senkronizasyon ilerlemesini bu ekranın alt kısmında izleyin.
+
+Çevrimiçi senkronizasyon için bu kadar. Şimdi devam edelim.
 
 ## Meta Veri Okuma
 
-**Müzik kütüphanesi Ayarları** ekranına gidin ve **Meta Veri Okuma**'ya dokunun.
+Bir diğer önemli işlem meta veri senkronizasyonudur. Bu işlem, müzik kütüphanesine eklenen parçaların meta verilerini yükler ve uygulamanın meta veri etiketlerindeki verileri kullanarak parçaları sanatçıya, albüme ve türe göre gruplamasını sağlar.
+
+Bunu yapılandırmak için **Kütüphane** ayarları ekranına gidin ve ayarları güncellemek için **Meta veri taraması**'na dokunun.
 
 ![Meta Veri Okuma](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Mevcut modlar:** Devre dışı, Mevcut Şarkı, Ses Oynatıcı Kuyruğu, Müzik Kütüphanesi.
+**Okuma modu:** **Okuma modu** bölümünde bu üç seçeneğin herhangi bir kombinasyonunu açın:
 
-**Önemli**, meta veri okuyucu yalnızca müzik kütüphanesindeki meta verileri günceller ve bulut hesabınızdaki veya yerel depolamadaki dosyaları değiştirmez.
+- **Mevcut şarkı**: Uygulama yalnızca o anda çalan şarkının meta verilerini okur. Ağ bağlantınız yavaşsa, meta veri okuyucunun bulut sunucusuna çok sayıda istek göndermesini ve bunun oynatma kesintilerine yol açmasını önlemek için bu seçeneği kullanın.
+- **Oynatma kuyruğu**: Uygulama, ses oynatıcı kuyruğundaki tüm şarkıların meta verilerini okur.
+- **Kütüphane**: Uygulama, müzik kütüphanesindeki tüm şarkıların meta verilerini okur.
 
-**Meta verileri yenilemek** eylemi, tüm dosyaları eksik meta veriye sahip olarak işaretleyecektir.
+Üç seçeneğin tümü kapalıysa meta veri okuyucu devre dışı kalır ve ses etiketlerindeki veriler yerine dosya adları gösterilir.
+
+**Meta veri okuma hızı**: Verileri daha hızlı yüklemek için meta veri okuma hızını ayarlayabilirsiniz, ancak bunun daha fazla enerji kullanabileceğini unutmayın. Bu seçenek yalnızca Mac'te kullanılabilir. Müzik kütüphanenizin meta verilerini daha hızlı güncellemek istiyorsanız uygulamanın Mac sürümünü kullanmayı düşünün, ardından müzik kütüphanesini masaüstü sürümünden iOS sürümüne aktarmak için uygulama ayarlarındaki veri yedekleme/geri yükleme özelliğini kullanın.
+
+**Önemli:** Meta veri okuyucu yalnızca müzik kütüphanenizdeki meta verileri günceller, bulut hesabınızda veya yerel depolamada saklanan dosyaları değiştirmez. Ses dosyalarının meta verilerini düzenlemek isterseniz bunu, seçenekler menüsündeki ilgili eylemden etkinleştirilebilen yerleşik etiket düzenleyicisiyle yapabilirsiniz.
+
+**Arka planda tarama** anahtarı açık olduğunda meta veri okuyucu arka plan modunda çalışır. Ancak uygulama ses çalma sırasında çok fazla enerji tüketirse iOS sistemi onu askıya alabilir. Meta veri okumayı hızlandırmak için iOS cihazınızı bir şarja bağlayın, uygulamayı arka planda etkin tutmak için ses çalmayı başlatın ve arka planda meta veri okumayı etkinleştirin. Ya da uygulamayı açık bırakıp uygulamanın **Ayarlar → Pencere** menüsünde **Ekran kilidini önle** seçeneğini açabilirsiniz. Bu, otomatik kilit zamanlayıcısını devre dışı bırakır ve uygulamayı sürekli etkin tutar.
+
+**Önemli:** Büyük bir müzik koleksiyonunuz varsa meta veri senkronizasyonu için uygulamanın masaüstü sürümünü kullanmanız önerilir. Ardından senkronize edilen müzik kütüphanesini masaüstünden aktarmak için uygulama ayarlarında bulunan veri yedekleme ve geri yükleme özelliğini kullanabilirsiniz.
+
+**Meta verilerin kodlamasını normalleştir** etkinleştirildiğinde uygulama, müzik kütüphanesindeki tüm şarkıların meta veri kodlamasını otomatik olarak normalleştirir. Bu, bozuk kodlama sorunlarını giderir (örneğin dosyaların bir Windows PC'de düzenlenmesinden kaynaklanan) ve bir parça çalarken veya kütüphaneye eklenirken yanlış bilgilerin görüntülenmesini önler.
+
+**Meta verileri yeniden yükle** eylemi, müzik kütüphanenizdeki tüm dosyaları meta verisi eksik olarak işaretler ve meta veri okuyucunun kütüphanenizdeki her dosyanın meta verilerini yenilemesini tetikler.
+
+Meta veri okuyucuyu başlatmak için **Meta veri taramasını başlat**'a dokunun. İşlemin ilerlemesi aşağıda görüntülenir.
 
 ## Çevrimdışı Müzik Senkronizasyonu
 
-Çevrimdışı erişim için iki seçenek:
+Daha sonra bazı albümleri uygulamada çevrimdışı kullanılabilir yapmaya karar verirseniz iki seçeneğiniz vardır:
 
-1. **İndirmek** eylemi ile klasör içeriğinin tamamını indirin.
-2. **Çevrimdışı Modu** — uygulama bulut klasörünü düzenli olarak kontrol eder ve yeni dosyaları otomatik olarak indirir.
+1. Klasör içeriğinin tamamını cihazınıza indirmek için **İndir** eylemini kullanın.
+2. Daha gelişmiş **Çevrimdışı mod**'u kullanın. Çevrimdışı modda uygulama, bulut klasörünü değişiklikler için düzenli olarak kontrol eder ve yeni dosyalar bulursa eksik olanları cihazınıza otomatik olarak indirir.
 
-**Daha fazla eylem**'e dokunun ve **Çevrimdışı modu etkinleştirmek**'i seçin.
+Bir klasör için çevrimdışı modu etkinleştirmek üzere **Daha fazla eylem** düğmesine dokunun ve **Çevrimdışı modu etkinleştir** menü öğesini seçin.
 
-![Çevrimdışı modu etkinleştirmek](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
+![Çevrimdışı modu etkinleştirme](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-İndirilen dosyalar **Yerel Dosyalar - Çevrimdışı klasörler** bölümünde görünür. **Senkrone edilmiş çevrimdışı klasörler** bölümünde çevrimdışı senkronizasyonu yönetebilirsiniz.
+Uygulama seçilen klasörü aktarım kuyruğuna ekler. Kuyruğu Ayarlar - Dosya yöneticisi - Dosya aktarım görevleri bölümünden kontrol edebilirsiniz.
 
-![Senkrone edilmiş çevrimdışı klasörler](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
+![Aktarım kuyruğu](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
-**Önemli:** Müzik kütüphanenizi güncel tutmak için düzenli olarak çevrimdışı müzik senkronizasyonu başlatmanız önerilir.
+İndirilen tüm dosyalar **Yerel dosyalar - Çevrimdışı klasörler** bölümünde görünür. Bulut sunucusundaki çevrimiçi klasörde değişiklik yaptığınızda (dosya ekleme, kaldırma veya güncelleme gibi) uygulama güncellemeleri kontrol eder ve bu klasörün cihazınızdaki yerel kopyasını senkronize eder.
+
+Şimdi **Ayarlar > Dosya yöneticisi**'ni açın ve **Çevrimdışı klasörler** bölümünde **Senkronize edilen çevrimdışı klasörler**'e dokunun.
+
+**Senkronize edilen çevrimdışı klasörler** ekranında şunları yapabilirsiniz:
+
+- Çevrimdışı klasör senkronizasyonunu elle başlatmak
+- Çevrimdışı klasörü bulunduğu klasörde göstermek
+- Bu klasör için çevrimdışı modu devre dışı bırakmak (bu, dosyaların tüm yerel kopyalarını cihazınızdan kaldırır)
+
+![Senkronize edilen çevrimdışı klasörler](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
+
+**Senkronizasyon aralığı:** Aynı **Ayarlar > Dosya yöneticisi** ekranında, uygulamanın çevrimdışı klasörleri değişiklikler için ne sıklıkla kontrol edeceğine dair zaman aralığını ayarlayabilirsiniz.
+
+**Taramayı başlat** (**Ayarlar > Kütüphane > Yerel depolama taraması** içinde): Bu seçenek, desteklenen ses dosyalarını bulmak için uygulamanın Documents dizininde bulunan tüm yerel klasörleri tarar. Bu yerel dosyaların tümü müzik kütüphanenize sorunsuz şekilde eklenir. iOS/macOS güvenlik kısıtlamaları uygulamanın Documents dizini dışındaki dosyalara erişmesini engellediğinden, bu uygulamanın dışında depolanan yerel dosyaların müzik kütüphanesine elle eklenmesi gerektiğini unutmayın.
+
+**Önemli:** Müzik kütüphanenizi yerel dosyalarınızla güncel tutmak için çevrimdışı müzik senkronizasyonunu düzenli olarak başlatmanız önerilir.
 
 Bugün için bu kadar! Bu kılavuzun bulut sunucunuz ile cihazınız arasındaki senkronizasyonu yapılandırmanıza yardımcı olacağını umuyoruz.
 
 ## SSS
 
 {{% ls-details title="iPhone'uma dosya indirmeden iCloud müzik yayınlayabilir miyim?" closed="true" %}}
-Evet. iCloud Drive'ı bağladığınızda ve Çevrimiçi Müzik Senkronizasyonunu kullandığınızda, uygulama bulut dosyalarınıza bağlantılar oluşturur ve talep üzerine yayınlar. Çevrimdışı Modu açıkça etkinleştirmediğiniz sürece dosyalar indirilmez.
+Evet. Evermusic veya Flacbox'ta iCloud Drive'ı bağladığınızda ve Bulut depolama taramasını kullandığınızda, uygulama bulut dosyalarınıza bağlantılar oluşturur ve onları talep üzerine yayınlar. Çevrimdışı modu açıkça etkinleştirmediğiniz sürece dosyalar indirilmez.
 {{% /ls-details %}}
 
-{{% ls-details title="iCloud müzik aktarımı neden yavaş?" closed="true" %}}
-Yavaş aktarım genellikle büyük bir kütüphanede mobil bağlantı üzerinden meta veri okumasından kaynaklanır. Arka Plan Senkronizasyonunu etkinleştirin ve Mac versiyonunu kullanmayı düşünün.
+{{% ls-details title="Flacbox veya Evermusic'te iCloud müzik aktarımı neden yavaş?" closed="true" %}}
+Yavaş aktarım genellikle büyük bir kütüphanede mobil bağlantı üzerinden yapılan meta veri okumasından kaynaklanır. Arka planda taramayı etkinleştirin, uygulamayı etkin tutmak için ses çalmayı başlatın ve büyük koleksiyonların ilk senkronizasyonu için Mac sürümünü kullanmayı düşünün.
 {{% /ls-details %}}
 
 {{% ls-details title="Bu kılavuz iCloud dışındaki bulut hizmetleriyle çalışır mı?" closed="true" %}}
-Evet. Aynı adımlar Google Drive, Dropbox, OneDrive, SMB, WebDAV ve desteklenen tüm diğer bulut hizmetleri için geçerlidir.
+Evet. Aynı adımlar Google Drive, Dropbox, OneDrive, SMB, WebDAV ve Evermusic ile Flacbox tarafından desteklenen diğer tüm bulut hizmetleri için geçerlidir.
 {{% /ls-details %}}
 
 {{% ls-details title="Müzik kütüphanemi Mac'ten iPhone'a nasıl aktarırım?" closed="true" %}}
-Uygulama ayarlarındaki veri yedekleme/geri yükleme özelliğini kullanın. Mac versiyonunda senkronize edin, yedek oluşturun ve iOS versiyonunda geri yükleyin.
+Uygulama ayarlarındaki veri yedekleme/geri yükleme özelliğini kullanın. Önce Mac sürümünde senkronizasyonu yapın ve meta verileri okuyun, bir yedek oluşturun, ardından bu yedeği iOS sürümünde geri yükleyin. Bu, iPhone'da büyük bir kütüphane kurmanın en hızlı yoludur.
 {{% /ls-details %}}
 
 {{% ls-details title="Meta veri okuyucu orijinal ses dosyalarımı değiştirir mi?" closed="true" %}}
-Hayır. Meta veri okuyucu yalnızca müzik kütüphanesindeki görüntüleme bilgilerini günceller. Dosya etiketlerini düzenlemek için yerleşik etiket düzenleyicisini kullanın.
+Hayır. Meta veri okuyucu yalnızca müzik kütüphanenizdeki görüntüleme bilgilerini günceller. Bulut hesabınızda veya cihazınızda depolanan dosyaları değiştirmez. Dosya etiketlerini düzenlemek için yerleşik etiket düzenleyicisini kullanın.
 {{% /ls-details %}}
 
 {{% ls-details title="Albümleri çevrimdışı nasıl kullanılabilir yaparım?" closed="true" %}}
-**Daha fazla eylem**'e dokunun ve **Çevrimdışı modu etkinleştirmek**'i seçin. Uygulama tüm dosyaları indirir ve bulut versiyonuyla otomatik olarak senkronize tutar.
+Çevrimdışı mod özelliğini kullanın. Herhangi bir bulut klasöründe Daha fazla eylem'e dokunun ve Çevrimdışı modu etkinleştir'i seçin. Uygulama tüm dosyaları indirir ve bulut sürümüyle otomatik olarak senkronize tutar.
 {{% /ls-details %}}

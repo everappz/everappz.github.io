@@ -40,7 +40,7 @@ Yüklemeniz tamamlandıktan sonra iPhone, iPad veya Mac'inizde Evermusic, Flacbo
 
 ### Adım 4.1: Bağlantıları Açın
 
-**Bağlantılar** sekmesini açın ve **Bir bulut hizmeti bağla** öğesine dokunun.
+**Bağlantılar** sekmesini açın ve **Bulut depolama hizmeti bağla** öğesine dokunun.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -105,7 +105,7 @@ Uygulama, bulut hesabınızdan herhangi bir bilgi paylaşmaz. Erişimi istediği
 Uygulamanın Bağlantılar sekmesinde bulut depolamayı bulun ve yanındaki **...** düğmesine dokunun. Şu seçenekleri göreceksiniz:<br>
 - **Yeniden Adlandır** -- bulut hizmetinin görünen adını değiştirin<br>
 - **Ayarlar** -- yapılandırmayı değiştirin veya belirteç süresi dolduysa yeniden yetkilendirin<br>
-- **Bağlantıyı Kesmek** -- bağlantıyı tamamen kaldırın. Bu, bu bulut hizmetindeki tüm şarkıları uygulamanın müzik kitaplığından kaldırır, ancak dosyalar sunucuda kalır
+- **Bağlantıyı kes** -- bağlantıyı tamamen kaldırın. Bu, bu bulut hizmetindeki tüm şarkıları uygulamanın müzik kitaplığından kaldırır, ancak dosyalar sunucuda kalır
 {{% /ls-details %}}
 
 {{% ls-details title="Uygulamanın bulut hesabıma erişimini nasıl iptal ederim?" closed="true" %}}

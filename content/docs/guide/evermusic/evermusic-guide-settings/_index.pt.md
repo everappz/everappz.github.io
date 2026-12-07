@@ -1,24 +1,24 @@
 ---
-title: "Configurações"
+title: "Definições"
 date: 2020-01-01
-description: "Explore todas as configurações no Evermusic, incluindo configuração de áudio, sincronização da biblioteca de música, pastas offline, metadados, personalização, acessibilidade, widgets, CarPlay e opções de backup."
+description: "Explore todas as definições do Evermusic, incluindo configuração de áudio, sincronização da biblioteca de música, pastas offline, metadados, personalização, acessibilidade, widgets, CarPlay e opções de cópia de segurança."
 keywords: [
-  "Evermusic", "configurações", "configurações de áudio", "sincronização da biblioteca de música",
+  "Evermusic", "definições", "definições de áudio", "sincronização da biblioteca de música",
   "pastas offline", "equalizador", "crossfade", "reprodução gapless",
-  "processador de áudio", "configurações de listas de reprodução", "atualização premium",
-  "restaurar compras", "gestor de ficheiros", "editor de tags", "WiFi drive",
-  "voiceover", "backup da aplicação", "acessibilidade", "localização",
+  "processador de áudio", "definições de listas de reprodução", "atualização premium",
+  "restaurar compras", "gestor de ficheiros", "editor de etiquetas", "WiFi drive",
+  "voiceover", "cópia de segurança da aplicação", "acessibilidade", "localização",
   "widgets", "CarPlay", "áudio espacial", "pitch de áudio"
 ]
-tags: ["evermusic", "guia", "configurações"]
+tags: ["evermusic", "guia", "definições"]
 readingTime: 16
 ---
 
 
-O ecrã de Configurações é o centro de controlo do Evermusic. A partir daqui pode atualizar para Premium, configurar o leitor de áudio, gerir a sua biblioteca de música, configurar o gestor de ficheiros, personalizar a interface, ativar widgets e CarPlay, fazer backup dos seus dados e aceder a ajuda e informações legais. As secções estão agrupadas sob cabeçalhos: **Compras e atualizações**, preferências da aplicação, **Ajuda** e **Legal e privacidade**.
+O ecrã de Definições é o centro de controlo do Evermusic. A partir daqui pode atualizar para Premium, configurar o leitor de áudio, gerir a sua biblioteca de música, configurar o gestor de ficheiros, personalizar a interface, ativar widgets e CarPlay, fazer cópias de segurança dos seus dados e aceder a ajuda e informações legais. As secções estão agrupadas sob cabeçalhos: **Compras e atualizações**, preferências da aplicação, **Ajuda** e **Informações legais e privacidade**.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Ecrã de Configurações do Evermusic" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
+  {{< ls-card title="" subtitle="Ecrã de Definições do Evermusic" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
 {{< /cards >}}
 
 ## Compras e Atualizações
@@ -35,24 +35,20 @@ Pode ler mais sobre compras e a versão Premium aqui: [Qual é a diferença entr
 
 O Evermusic é publicado na App Store sob dois ícones/cores diferentes:
 
-- **Evermusic Free (ícone azul)** está dividido em **duas aplicações App Store separadas com IDs de pacote diferentes** — uma para **iOS/iPadOS** e uma dedicada para **macOS** (binário Universal que funciona em **Apple Silicon e Intel Macs**). As compras Premium na aplicação são **partilhadas entre as aplicações azuis para iOS e Mac via iCloud** — compre Premium no iPhone e ativa automaticamente no Mac (e vice-versa), desde que ambos os dispositivos usem o mesmo Apple ID com iCloud ativado.
+- **Evermusic Free (ícone azul)** está dividido em **duas aplicações App Store separadas com IDs de pacote diferentes** — uma para **iOS/iPadOS** e uma dedicada para **macOS** (binário Universal que funciona em **Apple Silicon e Intel Macs**). As compras Premium na aplicação são **partilhadas entre as aplicações azuis para iOS e Mac via iCloud** — compre Premium no iPhone e ativa automaticamente no Mac (e vice-versa), desde que ambos os dispositivos utilizem o mesmo Apple ID com iCloud ativado.
 - **Evermusic Pro (ícone vermelho)** é uma **única aplicação App Store** com um **único ID de pacote** que funciona em **iPhone, iPad e Apple Silicon Macs (M1 e posteriores)**. Tem a **mesma funcionalidade que o Evermusic Free com um plano Premium ativado**. A aplicação vermelha **não suporta Intel Macs**, razão pela qual o seu preço é ligeiramente inferior ao da compra Premium equivalente na aplicação azul. O Evermusic Pro também **não recolhe quaisquer diagnósticos ou análises do utilizador** — as análises estão completamente desativadas na compilação, sem opção de adesão.
 
 Como os IDs de pacote diferem entre o azul e o vermelho, uma compra Premium na aplicação ativada na aplicação azul não desbloqueia a aplicação vermelha gratuitamente, e vice-versa. Se já usa a aplicação azul com Premium ativado, não há necessidade de instalar a aplicação vermelha — já tem tudo o que o Pro oferece.
 
 ### Partilhar Compras Entre iOS e Mac
 
-As compras vitalícias e subscrições são partilhadas entre iOS e Mac usando iCloud. Se já possui Premium no iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que as suas informações de compra sejam carregadas para o iCloud.
+As compras vitalícias e subscrições são partilhadas entre iOS e Mac através do iCloud. Se já possui Premium no iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que as suas informações de compra sejam carregadas para o iCloud.
 
-Também pode tocar em **Restaurar Compras** nas configurações da aplicação. Em seguida, instale a versão mais recente da aplicação a partir da App Store no Mac e inicie a aplicação. Certifique-se de que tem ligação à internet e está registado com a mesma conta iCloud e App Store em ambos os dispositivos. Aguarde um minuto para que a aplicação descarregue as informações de compra do iCloud. A versão Premium deve ativar-se automaticamente no Mac.
+Também pode tocar em **Restaurar Compras** nas definições da aplicação. Em seguida, instale a versão mais recente da aplicação a partir da App Store no Mac e inicie a aplicação. Certifique-se de que tem ligação à Internet e está registado com a mesma conta iCloud e App Store em ambos os dispositivos. Aguarde um minuto para que a aplicação transfira as informações de compra do iCloud. A versão Premium deve ativar-se automaticamente no Mac.
 
 ### Restaurar Compras num Novo Dispositivo
 
-Para restaurar a sua compra num novo dispositivo, use **Compras → Restaurar Compras**. Verá a lista das suas compras. Se algo estiver em falta, verifique se o dispositivo está ligado à mesma conta iTunes que foi usada para fazer as compras e que o iCloud está ativado.
-
-### Experimentar Premium Gratuitamente
-
-Pode atualizar para a versão Premium gratuitamente por tempo limitado usando este menu. Veja um anúncio curto ou partilhe a aplicação com amigos para desbloquear o Premium temporariamente.
+Para restaurar a sua compra num novo dispositivo, utilize **Compras → Restaurar Compras**. Verá a lista das suas compras. Se algo estiver em falta, verifique se o dispositivo está ligado à mesma conta iTunes que foi usada para fazer as compras e que o iCloud está ativado.
 
 ### Compras
 
@@ -62,44 +58,44 @@ Restaure compras anteriores a partir deste menu. Se encontrar erros de ativaçã
 
 Toque em **Atualização de Software** para verificar se uma versão mais recente do Evermusic está disponível. A aplicação comparará a sua versão instalada com a versão mais recente na App Store e informará se uma atualização é recomendada.
 
-### O Que Há de Novo
+### Novidades
 
 Este menu fica disponível depois de uma nova versão ser lançada. Mostra um resumo das alterações e novas funcionalidades incluídas na atualização mais recente.
 
-## Configurações do Leitor de Áudio
+## Definições do Leitor de Áudio
 
-Todas as configurações do leitor de áudio estão agrupadas aqui: equalizador, reprodução crossfade, cache do leitor de áudio, carregamento de músicas e muito mais. As configurações estão organizadas em sub-secções lógicas.
+Todas as definições do leitor de áudio estão agrupadas aqui: equalizador, reprodução crossfade, cache do leitor de áudio, carregamento de músicas e muito mais. As definições estão organizadas em sub-secções lógicas.
 
 ### Geral
 
-Esta sub-secção contém configurações gerais de fila de reprodução, saída de áudio e guardar estado.
+Esta sub-secção contém definições gerais de fila de reprodução, saída de áudio e guardar estado.
 
 #### Modo de Repetição
 
 Especifica o comportamento do leitor de áudio quando uma faixa termina a reprodução:
 
-- **Repetir Tudo** – faz loop de todas as faixas na fila do leitor.
-- **Repetir Uma** – repete apenas a faixa atual.
-- **Parar ao Repetir** – pausa a reprodução quando a faixa atual termina.
-- **Sem Repetição** – deixa a fila reproduzir sem repetir.
+- **Repetir: Todos** – faz loop de todas as faixas na fila do leitor.
+- **Repetir: Um** – repete apenas a faixa atual.
+- **Repetir: Parar** – pausa a reprodução quando a faixa atual termina.
+- **Repetir: Desativado** – deixa a fila reproduzir sem repetir.
 
 #### Modo Aleatório
 
-Reproduz as faixas numa ordem aleatória. Isto mistura a fila e reproduz as faixas uma a uma na nova ordem. Valores disponíveis: **Aleatório desligado** e **Aleatório ligado**.
+Reproduz as faixas numa ordem aleatória. Isto mistura a fila e reproduz as faixas uma a uma na nova ordem. Valores disponíveis: **Aleatório: Desativado** e **Aleatório: Ativado**.
 
-#### Processador de Áudio
+#### Motor de reprodução
 
-Valores possíveis: **AVFoundation** e **CoreAudio**. Por padrão, o AVFoundation é usado. Devido a um problema conhecido com o AVFoundation no iOS 17.0–17.6, a reprodução crossfade e o equalizador de áudio não podem ser usados ao mesmo tempo. Para usar crossfade e o equalizador nessas versões do iOS, mude para o processador de áudio CoreAudio.
+Valores possíveis: **Padrão** (AVFoundation) e **Efeitos sonoros** (CoreAudio). Por predefinição, é utilizado o motor Padrão. A reprodução com transição suave, o áudio espacial e o algoritmo de afinação de áudio funcionam apenas com o Padrão. A reprodução sem intervalos, os efeitos de áudio, a correção de afinação, a taxa de amostragem de saída de áudio e o número de canais de saída de áudio funcionam apenas com Efeitos sonoros. Quando ativa a transição suave ou a reprodução sem intervalos, a aplicação muda para o motor que a suporta. O equalizador de áudio funciona com ambos os motores, mas no iPhone e iPad com iOS 17.0–17.6 não pode ser usado em conjunto com a transição suave devido a um problema conhecido do iOS: ativar um desativa o outro.
 
-Se tiver problemas com a reprodução gapless usando AVFoundation, experimente também o CoreAudio. As únicas limitações do CoreAudio são a transmissão pela internet de algumas estações de rádio e certos formatos de áudio, já que não suporta todos os formatos de áudio do sistema (como M4A e alguns outros).
+As únicas limitações de Efeitos sonoros são a transmissão pela Internet de algumas estações de rádio e certos formatos de áudio, já que não suporta todos os formatos de áudio do sistema (como M4A e alguns outros).
 
 #### Taxa de Amostragem de Saída de Áudio
 
-Defina a taxa de amostragem de saída de áudio de 8 KHz a 384 KHz. Esta opção está disponível apenas quando o processador CoreAudio está selecionado.
+Defina a taxa de amostragem de saída de áudio de 8 KHz a 384 KHz. Esta opção está disponível apenas quando o motor de reprodução Efeitos sonoros está selecionado.
 
 #### Número de Canais de Saída de Áudio
 
-Defina o número de canais de saída de áudio — **MONO** ou **STEREO**. Esta opção está disponível apenas quando o processador CoreAudio está selecionado.
+Defina o número de canais de saída de áudio — **MONO** ou **ESTÉREO**. Esta opção está disponível apenas quando o motor de reprodução Efeitos sonoros está selecionado.
 
 #### Algoritmo de Pitch de Áudio
 
@@ -107,25 +103,25 @@ Escolha o algoritmo usado para correção de pitch. Os valores disponíveis são
 
 #### Áudio Espacial
 
-O áudio espacial usa métodos psicoacústicos para criar uma experiência de áudio mais imersiva em auriculares e arranjos de altifalantes suportados. Valores possíveis: **Desativado**, **Mono e Estéreo**, **Multicanal**, **Mono Estéreo Multicanal**.
+O áudio espacial usa métodos psicoacústicos para criar uma experiência de áudio mais imersiva em auriculares e arranjos de altifalantes suportados. Valores possíveis: **Desativado**, **Mono e Estéreo**, **Multicanal**, **Mono, estéreo e multicanal**.
 
 #### Modo de Saída de Áudio
 
-Disponível apenas em iOS. Permite ativar o modo misto para que o áudio desta aplicação se misture com outras aplicações. Pode encontrar instruções sobre como usar o modo misto [aqui](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
+Disponível apenas em iOS. Permite ativar o modo misto para que o áudio desta aplicação se misture com outras aplicações. Pode encontrar instruções sobre como utilizar o modo misto [aqui](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 
 #### Guardar Posição de Reprodução
 
 Garante que a aplicação guarda e restaura a posição de reprodução para as músicas na sua biblioteca de música.
 
-#### Guardar Estado do Leitor de Áudio
+#### Guardar fila de reprodução
 
-Guarda o estado do leitor de áudio antes de fechar a aplicação, facilitando a retoma de onde parou.
+Guarda a fila de reprodução antes de fechar a aplicação, facilitando a retoma de onde parou.
 
 Depois de ambas as funcionalidades estarem ativadas, abra qualquer pasta, álbum, artista ou género. Verá uma ação **Continuar Reprodução** no topo do ecrã, juntamente com a última música guardada e a posição de reprodução. Toque em **Continuar Reprodução** para restaurar. Para retomar a reprodução de um ficheiro individual, basta tocar nesse ficheiro.
 
 ### Personalização
 
-Personalize o aspeto do ecrã do leitor de áudio, escolha quais os controlos visíveis no leitor, ecrã de bloqueio e barra de estado, e configure os botões de saltar tempo.
+Personalize o aspeto do ecrã do leitor de áudio, escolha quais os controlos visíveis no leitor, ecrã bloqueado e barra de estado, e configure os botões de saltar tempo.
 
 #### Estilo do Ecrã do Leitor de Áudio
 
@@ -137,15 +133,15 @@ Escolha o estilo de deslocamento para capas de álbuns no ecrã do leitor de áu
 
 #### Elementos Adicionais
 
-Ative elementos extra no ecrã do leitor de áudio. **Informações do Formato de Áudio** exibe as informações técnicas da faixa em reprodução acima da capa; **Barra Deslizante de Volume de Áudio** mostra a barra deslizante de saída de áudio abaixo dos controlos de reprodução.
+Ative elementos extra no ecrã do leitor de áudio. **Informações do Formato de Áudio** apresenta as informações técnicas da faixa em reprodução acima da capa; **Barra Deslizante de Volume de Áudio** mostra a barra deslizante de saída de áudio abaixo dos controlos de reprodução.
 
-#### Ações no Ecrã Principal
+#### Ações no ecrã principal
 
-Configure quais botões estão visíveis no ecrã principal do leitor de áudio. As opções disponíveis incluem Modo de Repetição e Aleatório, Música Seguinte e Anterior, Saltar Tempo, Temporizador de Sono, Google Chromecast, AirPlay e Bluetooth, Equalizador de Áudio, Pesquisar, Marcadores, Velocidade, Adicionar Marcador, Adicionar aos Favoritos, Comentários e muito mais.
+Configure quais botões estão visíveis no ecrã principal do leitor de áudio. As opções disponíveis incluem Modo de Repetição e Aleatório, Faixa seguinte e Faixa anterior, Saltar Tempo, Temporizador de Suspensão, Google Chromecast, AirPlay e Bluetooth, Equalizador de Áudio, Pesquisar, Marcadores, Velocidade, Adicionar Marcador, Adicionar aos Favoritos, Letra e muito mais.
 
-#### Controlos de Reprodução no Ecrã de Bloqueio
+#### Controlos de Reprodução no Ecrã Bloqueado
 
-Escolha quais controlos extra estão ativados no ecrã de bloqueio. Valores possíveis: **Saltar Tempo**, **Adicionar Marcador** e **Adicionar aos Favoritos**.
+Escolha quais controlos extra estão ativados no ecrã bloqueado. Valores possíveis: **Saltar Tempo**, **Adicionar Marcador** e **Adicionar aos Favoritos**.
 
 #### Intervalos de Saltar Tempo
 
@@ -165,11 +161,11 @@ Quando ativado, um URL direto é usado para carregar a música se o servidor o s
 
 #### Otimizar Carregamento de Ficheiros
 
-Quando ativado, o sistema otimiza o carregamento de músicas para o processador de áudio AVFoundation, o que pode melhorar a estabilidade da reprodução. A aplicação usa a tecnologia descrita [aqui](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Quando ativado, o sistema otimiza o carregamento de músicas para o motor de reprodução Padrão, o que pode melhorar a estabilidade da reprodução. A aplicação usa a tecnologia descrita [aqui](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Equalizador de Áudio
 
-Configure o equalizador de áudio. Pode ler mais sobre predefinições e configurações de EQ [aqui](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Configure o equalizador de áudio. Pode ler mais sobre predefinições e definições de EQ [aqui](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Dispositivos
 
@@ -177,102 +173,98 @@ Ligue a um dispositivo AirPlay ou Google Chromecast (apenas iOS).
 
 ### Velocidade de Reprodução
 
-Ajuste a velocidade de reprodução do leitor de áudio. Para um controlo mais preciso, ative a barra deslizante de precisão tocando no ícone de configuração no canto superior direito.
+Ajuste a velocidade de reprodução do leitor de áudio. Para um controlo mais preciso, ative a barra deslizante de precisão com o ícone de configuração no canto superior direito.
 
 ### Reprodução Crossfade
 
-O Crossfade permite que as músicas fluam continuamente numa mistura contínua — a música seguinte começa a reproduzir alguns segundos antes de a atual terminar. O crossfade não está disponível para AirPlay e Google Chromecast. Neste ecrã, escolha quanto tempo a música atual e a seguinte reproduzem simultaneamente. Se tiver problemas com crossfade e o equalizador de áudio ao mesmo tempo, mude o processador de áudio conforme descrito acima.
+O Crossfade permite que as músicas fluam continuamente numa mistura contínua — a música seguinte começa a reproduzir alguns segundos antes de a atual terminar. O crossfade não está disponível para AirPlay e Google Chromecast. Neste ecrã, escolha quanto tempo a música atual e a seguinte reproduzem simultaneamente. A transição suave funciona apenas com o motor de reprodução Padrão e, no iOS 17.0–17.6, não pode ser usada em conjunto com o equalizador de áudio (consulte **Motor de reprodução** acima).
 
 ### Reprodução Gapless
 
-A reprodução gapless garante que as músicas reproduzem sem qualquer interrupção ou silêncio entre elas. É perfeita para música clássica, gravações ao vivo e álbuns conceituais. Se tiver problemas com a reprodução gapless, mude o processador de áudio conforme descrito acima.
+A reprodução gapless garante que as músicas reproduzem sem qualquer interrupção ou silêncio entre elas. É perfeita para música clássica, gravações ao vivo e álbuns conceituais. A reprodução sem intervalos funciona apenas com o motor de reprodução Efeitos sonoros. Ativá-la muda o motor para Efeitos sonoros e desativa a transição suave.
 
 ### Cache de Reprodução
 
-As músicas na fila do leitor de áudio são descarregadas automaticamente para reprodução suave. Se descarregar ficheiros de áudio manualmente, pode desativar esta opção para evitar duplicados. Pode também configurar o tamanho da cache do leitor de áudio aqui. Leia mais sobre o modo offline e cache de reprodução aqui: [Reproduzir Música Offline no Evermusic e Flacbox: Descarregar e Sincronizar da Nuvem para Ficheiros Locais](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+As músicas na fila do leitor de áudio são transferidas automaticamente para reprodução suave. Se transferir ficheiros de áudio manualmente, pode desativar esta opção para evitar duplicados. Pode também configurar o tamanho da cache do leitor de áudio aqui. Leia mais sobre o modo offline e cache de reprodução aqui: [Reproduzir Música Offline no Evermusic e Flacbox: Transferir e Sincronizar da Nuvem para Ficheiros Locais](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Temporizador de Sono
+### Temporizador de Suspensão
 
-Ative um temporizador para parar a reprodução após um tempo limite especificado. Para um controlo mais preciso, ative o modo de precisão tocando no ícone de configuração no canto superior direito.
+Ative um temporizador para parar a reprodução após um tempo limite especificado. Para um controlo mais preciso, ative o modo de precisão com o ícone de configuração no canto superior direito.
 
 ## Biblioteca
 
-As configurações da biblioteca de música — sincronização automática, leitura de metadados, carregamento de capas de álbuns, listas de reprodução, recentes e favoritos — estão aqui.
+As definições da biblioteca de música — sincronização automática, leitura de metadados, carregamento de capas de álbuns, listas de reprodução, recentes e favoritos — estão aqui.
 
-### Leitura de Metadados
+### Análise de metadados
 
-Quando adiciona faixas à biblioteca, o leitor de metadados processa-as em segundo plano e organiza-as por Artista, Álbum, Género e Compositor. Pode ajustar a velocidade de leitura dos metadados para carregar dados mais rapidamente (ao custo de mais bateria). Pode também desativar completamente o leitor de metadados e mostrar nomes de ficheiros em vez de informações de tags.
+Quando adiciona faixas à biblioteca, o leitor de metadados processa-as em segundo plano e organiza-as por Artista, Álbum, Género e Compositor. Pode ajustar a velocidade de leitura dos metadados para carregar dados mais rapidamente (ao custo de mais bateria). Pode também desativar completamente o leitor de metadados e mostrar nomes de ficheiros em vez de informações de etiquetas.
 
-O leitor de metadados apenas atualiza a base de dados da biblioteca de música; não altera os ficheiros armazenados na sua conta na nuvem ou armazenamento local. Se precisar de editar metadados de ficheiros de áudio, use o editor de tags incorporado através da ação correspondente no menu de opções.
+O leitor de metadados apenas atualiza a base de dados da biblioteca de música; não altera os ficheiros armazenados na sua conta na nuvem ou armazenamento local. Se precisar de editar metadados de ficheiros de áudio, utilize o editor de etiquetas incorporado através da ação correspondente no menu de opções.
 
-Quando **Leitura de Metadados em Segundo Plano** está ativada, o leitor continua a trabalhar em modo de segundo plano. Se a aplicação usar muita energia durante a reprodução, o iOS pode suspendê-la.
+Quando **Análise em segundo plano** está ativada, o leitor continua a trabalhar em modo de segundo plano. Se a aplicação usar muita energia durante a reprodução, o iOS pode suspendê-la.
 
-Se tiver uma grande coleção de música, é aconselhável realizar a sincronização de metadados na versão desktop da aplicação. Pode então transferir a biblioteca de música sincronizada para iOS usando a funcionalidade **Backup e Restauro**.
+Se tiver uma grande coleção de música, é aconselhável realizar a sincronização de metadados na versão para computador da aplicação. Pode então transferir a biblioteca de música sincronizada para iOS através da funcionalidade **Cópia de Segurança e Restauro**.
 
-Quando **Normalizar Codificação de Metadados** está ativado, a aplicação normaliza automaticamente a codificação dos metadados de todas as músicas. Isto corrige problemas onde a codificação de tags de áudio está danificada (por exemplo, após editar ficheiros num PC Windows) e evita que caracteres incorretos apareçam nas informações da faixa.
+Quando **Normalizar a codificação de metadados** está ativado, a aplicação normaliza automaticamente a codificação dos metadados de todas as músicas. Isto corrige problemas onde a codificação das etiquetas de áudio está danificada (por exemplo, após editar ficheiros num PC Windows) e evita que caracteres incorretos apareçam nas informações da faixa.
 
 **Recarregar metadados** marca todos os ficheiros na sua biblioteca de música como tendo metadados em falta, o que faz com que o leitor de metadados atualize cada registo.
 
-**Iniciar Leitura de Metadados** aciona o leitor de metadados manualmente. O progresso é mostrado abaixo da ação.
+**Iniciar análise de metadados** aciona o leitor de metadados manualmente. O progresso é mostrado abaixo da ação.
 
-### Sincronização Online
+### Análise do armazenamento na nuvem
 
-A sincronização automática de música online adiciona faixas de serviços na nuvem ligados à biblioteca de música automaticamente. Para a ativar, abra as configurações da biblioteca de música e selecione pastas de sincronização.
+A sincronização automática de música online adiciona faixas de serviços na nuvem ligados à biblioteca de música automaticamente. Para a ativar, abra **Análise do armazenamento na nuvem** nas definições da biblioteca e selecione **Pastas na nuvem**.
 
-Com esta opção ativada, a aplicação verifica as pastas selecionadas, identifica ficheiros de áudio suportados e adiciona-os à sua biblioteca. Inicie ou pare a sincronização com a ação de menu correspondente.
+Com esta opção ativada, a aplicação verifica as pastas selecionadas, identifica ficheiros de áudio suportados e adiciona-os à sua biblioteca. Inicie ou pare a sincronização com a ação **Iniciar análise** / **Parar análise**.
 
-A sincronização online funciona apenas quando a aplicação está em primeiro plano, pelo que sincronizar uma grande biblioteca pode demorar algum tempo. Para acelerar, mantenha a aplicação aberta, ligue a uma fonte de energia e ative **Ecrã → Sempre Ativo** nas configurações.
+A sincronização online funciona apenas quando a aplicação está em primeiro plano, pelo que sincronizar uma grande biblioteca pode demorar algum tempo. Para acelerar, mantenha a aplicação aberta, ligue a uma fonte de energia e ative **Janela → Impedir o bloqueio do ecrã** nas definições.
 
-Em alternativa, realize a sincronização online na versão desktop da aplicação e transfira a biblioteca de música para iOS usando **Backup e Restauro**.
+Em alternativa, realize a sincronização online na versão para computador da aplicação e transfira a biblioteca de música para iOS através de **Cópia de Segurança e Restauro**.
 
-Pode também escolher com que frequência a sincronização online é executada. Definir o intervalo para **Imediatamente** desencadeia uma sincronização sempre que abrir a aplicação.
+Pode também escolher com que frequência a sincronização online é executada com **Intervalo de análise**. Definir o intervalo para **Imediatamente** desencadeia uma sincronização sempre que abrir a aplicação.
 
-### Sincronização Offline
+### Análise do armazenamento local
 
-Configure a sincronização de música offline.
+Analise o armazenamento local, incluindo os ficheiros nesta aplicação e os ficheiros neste dispositivo, para adicionar ficheiros multimédia à sua biblioteca.
 
-#### Pastas Offline Sincronizadas
+#### Análise de pastas locais
 
-Quando marca uma pasta online no servidor na nuvem como disponível offline (usando o menu Mais Ações), ela aparece aqui. O conteúdo da pasta é descarregado para **Ficheiros Locais → Pastas Offline**. Quando a pasta online muda (ficheiros adicionados, removidos ou atualizados), a aplicação verifica as alterações e atualiza a cópia local no seu dispositivo.
+Toque em **Iniciar análise** para analisar todas as pastas locais no diretório Documentos da aplicação em busca de ficheiros de áudio suportados. Os ficheiros encontrados são adicionados automaticamente à biblioteca de música. Utilize **Intervalo de análise de pastas locais** para escolher com que frequência isto acontece; **Sempre que a aplicação for aberta** analisa a cada arranque. Os ficheiros localizados no seu dispositivo mas fora do diretório Documentos da aplicação não podem ser analisados a menos que ligue a respetiva pasta (ver abaixo), devido às restrições de segurança do iOS/macOS.
 
-Neste ecrã pode iniciar manualmente a sincronização da pasta offline, revelar a pasta offline na sua pasta envolvente e desativar o modo offline para a pasta. Desativar o modo offline remove todas as cópias locais de ficheiros do seu dispositivo.
+#### Análise de pastas externas
 
-#### Intervalo de Tempo
+Analisa as pastas do seu dispositivo que ligou à aplicação. Escolha quais as pastas ligadas que são analisadas em **Pastas externas** e com que frequência em **Intervalo de análise de pastas externas**.
 
-Escolha com que frequência a aplicação verifica pastas offline para modificações.
-
-#### Iniciar Análise de Pastas Locais
-
-Analise todas as pastas locais no diretório Documentos da aplicação em busca de ficheiros de áudio suportados. Os ficheiros encontrados são adicionados automaticamente à biblioteca de música. Os ficheiros localizados no seu dispositivo mas fora do diretório Documentos da aplicação devem ser adicionados à biblioteca de música manualmente, pois a aplicação não pode aceder a eles devido às restrições de segurança do iOS/macOS.
+As pastas offline (pastas na nuvem que disponibilizou offline) não fazem parte deste ecrã. Faça a sua gestão em **Gestor de ficheiros → Pastas offline sincronizadas** e defina com que frequência são verificadas em **Gestor de ficheiros → Intervalo de sincronização de pastas offline**.
 
 **Importante:** É aconselhável iniciar periodicamente a sincronização de música offline para manter a sua biblioteca de música atualizada com os seus ficheiros locais.
 
 ### Personalização
 
-Configure o estilo do ecrã da biblioteca de música. Três opções estão disponíveis: **Menu simples**, **Menu agrupado** e **Menu com separadores**. Pode também ativar ou desativar capas de álbuns no ecrã de detalhes do álbum.
+Configure o estilo do ecrã da biblioteca. Duas opções estão disponíveis: **Menu simples** e **Menu com separadores**. Pode também ativar ou desativar capas de álbuns no ecrã de detalhes do álbum.
 
 ### Capas de Álbuns
 
 Escolha como a aplicação carrega e armazena capas de álbuns.
 
-- **Tipo de rede** — escolha **Wi-Fi** ou **Wi-Fi e Dados Móveis** para descarregamentos de capas.
-- **Carregar Capas de Álbuns para Ficheiros Online** — quando ativado, as capas de álbuns incorporadas são carregadas para ficheiros armazenados no armazenamento na nuvem. Isto pode usar dados de rede adicionais.
+- **Tipo de rede** — escolha **Wi-Fi** ou **Wi-Fi e Dados Móveis** para transferências de capas.
+- **Carregar capas de álbuns de ficheiros online** — quando ativado, as capas de álbuns incorporadas são carregadas para ficheiros armazenados no armazenamento na nuvem. Isto pode usar dados de rede adicionais.
 - **Pesquisar na Pasta** — quando ativado, se uma faixa não tiver capa incorporada, a aplicação procura imagens JPEG ou PNG na mesma pasta e usa-as como capa do álbum.
-- **Qualidade da Capa** — selecione a qualidade das capas de álbuns armazenadas no seu dispositivo.
-- **Mostrar na Pasta** — abra a pasta onde as capas de álbuns estão em cache para que possa geri-las ou fazer backup.
+- **Qualidade** — selecione a qualidade das capas de álbuns armazenadas no seu dispositivo.
+- **Mostrar na Pasta** — abra a pasta onde as capas de álbuns estão em cache para que possa geri-las ou fazer cópias de segurança.
 - **Eliminar Tudo** — elimine capas de álbuns em cache para libertar armazenamento e forçar a aplicação a recarregá-las a pedido.
 
 ### Listas de Reprodução
 
-Ative a opção de adicionar a mesma música a uma lista de reprodução duas vezes. Por padrão, esta opção está desativada.
+Ative a opção de adicionar a mesma música a uma lista de reprodução duas vezes. Por predefinição, esta opção está desativada.
 
 ### Recentes
 
 Gira a sua lista de músicas reproduzidas recentemente.
 
 - **Eliminar Lista** — elimine a lista completa de músicas reproduzidas recentemente.
-- **Alterar Tamanho da Lista** — defina o número de itens que aparecem na lista.
-- **Exportar Lista de Músicas** — exporte a sua lista de músicas reproduzidas recentemente como M3U, CSV ou TXT. As instruções detalhadas estão disponíveis [aqui](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Número de itens na lista** — defina o número de itens que aparecem na lista.
+- **Exportar lista** — exporte a sua lista de músicas reproduzidas recentemente como M3U, CSV ou TXT. As instruções detalhadas estão disponíveis [aqui](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoritos
 
@@ -280,9 +272,9 @@ Gira a lista das suas músicas favoritas.
 
 - **Edição Simultânea** — quando ativado, adicionar uma música aos favoritos adiciona-a tanto na biblioteca de música como na secção de ficheiros simultaneamente.
 - **Eliminar Lista** — elimine a lista completa de músicas favoritas.
-- **Exportar Lista de Músicas** — tal como Recentes, exporte os favoritos como M3U, CSV ou TXT.
+- **Exportar lista** — tal como Recentes, exporte os favoritos como M3U, CSV ou TXT.
 
-### Eliminar Biblioteca de Música
+### Eliminar biblioteca
 
 Apague a base de dados da biblioteca de música. Os seus ficheiros de música no armazenamento ficam intactos.
 
@@ -294,35 +286,35 @@ Ativa o ecrã de proteção por palavra-passe se quiser proteger os dados da sua
 
 A secção Gestor de Ficheiros controla como os ficheiros são transferidos, armazenados e visualizados.
 
-### Transferências de Ficheiros
+### Tipo de rede para transferências de ficheiros
 
-Escolha a sua preferência de rede para descarregar ficheiros para o seu dispositivo.
+Escolha a sua preferência de rede para transferir ficheiros para o seu dispositivo.
 
-### Número Máximo de Tarefas Paralelas
+### Limite de transferências de ficheiros em paralelo
 
-Defina o número de threads de download paralelos. Um número maior acelera os downloads mas requer mais bateria.
+Defina o número de threads de transferência paralelas. Um número maior acelera as transferências mas requer mais bateria.
 
 ### Tarefas de Transferência de Ficheiros
 
-Mostra as tarefas de envio e descarregamento atualmente ativas.
+Mostra as tarefas de carregamento e transferência atualmente ativas.
 
 ### Transferências em Segundo Plano
 
-Permita downloads enquanto a aplicação está em segundo plano. Se as transferências em segundo plano consumirem muita energia, o iOS pode suspender a aplicação.
+Permita transferências enquanto a aplicação está em segundo plano. Se as transferências em segundo plano consumirem muita energia, o iOS pode suspender a aplicação.
 
-### Guardar Ficheiros Descarregados Em
+### Guardar Ficheiros Transferidos Em
 
-Escolha o diretório de downloads padrão, ou peça à aplicação que pergunte de cada vez.
+Escolha o diretório de transferências predefinido, ou peça à aplicação que pergunte de cada vez.
 
 ### Pastas Offline Sincronizadas
 
-Gira a sincronização offline para pastas selecionadas. Para ativar a sincronização offline, toque no botão de três pontos ao lado de uma pasta e selecione **Modo Disponível Offline**. Os novos ficheiros adicionados à pasta na nuvem são descarregados automaticamente para o seu dispositivo. Leia mais sobre modos offline [aqui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Gira a sincronização offline para pastas selecionadas. Para ativar a sincronização offline, toque no botão de três pontos ao lado de uma pasta e selecione **Ativar modo offline**. O conteúdo da pasta é transferido para **Ficheiros Locais → Pastas Offline**, e os novos ficheiros adicionados à pasta na nuvem são transferidos automaticamente para o seu dispositivo. Neste ecrã pode iniciar manualmente a sincronização da pasta offline, revelar a pasta offline na sua pasta envolvente e desativar o modo offline para a pasta. Desativar o modo offline remove todas as cópias locais de ficheiros do seu dispositivo. Leia mais sobre modos offline [aqui](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalo de Tempo
+### Intervalo de sincronização de pastas offline
 
 Escolha com que frequência as pastas offline são sincronizadas. **Imediatamente** desencadeia uma sincronização sempre que abrir a aplicação.
 
-### Mostrar Nomes Completos dos Ficheiros
+### Mostrar todas as extensões de nome de ficheiro
 
 Mostre nomes de ficheiros completos, incluindo extensões, no gestor de ficheiros.
 
@@ -330,71 +322,71 @@ Mostre nomes de ficheiros completos, incluindo extensões, no gestor de ficheiro
 
 Desative a edição de ficheiros online para mudar para modo só de leitura para serviços na nuvem ligados e prevenir eliminações acidentais. Esta ação remove operações de edição de ficheiros da interface de utilizador.
 
-### Copiar Ficheiros ao Abrir
+### Ao abrir ficheiros externos nesta aplicação
 
 Especifique como a aplicação lida com ficheiros importados de outras aplicações.
 
-### Miniaturas de Ficheiros
+### Armazenamento de miniaturas
 
 Gira e elimina miniaturas de ficheiros geradas para libertar espaço de armazenamento.
 
-### Eliminar Ficheiros Temporários
+### Ficheiros temporários
 
-Limpe a pasta de cache da aplicação para recuperar espaço de armazenamento.
+Toque em **Eliminar tudo** para limpar a pasta de cache da aplicação para recuperar espaço de armazenamento.
 
-## Editor de Tags de Áudio
+## Editor de Etiquetas de Áudio
 
-Configure o editor de tags de áudio incorporado.
+Configure o editor de etiquetas de áudio incorporado.
 
 ### Dimensionamento da Capa do Álbum
 
-Escolha o método de dimensionamento usado quando uma capa de álbum é guardada em tags de áudio.
+Escolha o método de dimensionamento usado quando uma capa de álbum é guardada nas etiquetas de áudio.
 
 ### Atualizar Ficheiros Online
 
 Quando ativado, a aplicação atualiza automaticamente os metadados de um ficheiro no servidor na nuvem após terminar a sua edição.
 
-### Eliminar Ficheiro Após Edição Online
+### Editar ficheiros online
 
-Escolha se a aplicação deve eliminar a cópia descarregada após terminar a edição de um ficheiro online num servidor na nuvem.
+Escolha se a aplicação deve eliminar a cópia transferida após terminar a edição de um ficheiro online num servidor na nuvem.
 
-### Botões do Ecrã Principal
+### Botões no ecrã principal
 
-Escolha quais botões estão visíveis no ecrã principal do editor de tags de áudio.
+Escolha quais botões estão visíveis no ecrã principal do editor de etiquetas de áudio.
 
 ## Widgets
 
-Ative widgets para que a aplicação atualize os dados de widgets durante a reprodução. As atualizações de widgets requerem energia adicional, portanto ative isto apenas se usar widgets no seu Ecrã Principal ou Ecrã de Bloqueio.
+Ative widgets para que a aplicação atualize os dados de widgets durante a reprodução. As atualizações de widgets requerem energia adicional, por isso ative isto apenas se utilizar widgets no seu Ecrã principal ou Ecrã bloqueado.
 
 Pode ler mais sobre os widgets do Evermusic no [Guia de Navegação](/docs/guide/evermusic/evermusic-guide-navigation/).
 
 ## CarPlay
 
-Altere as configurações do CarPlay aqui. Este menu também está disponível dentro da interface CarPlay para que possa ajustar a experiência enquanto conduz.
+Altere as definições do CarPlay aqui. Este menu também está disponível dentro da interface CarPlay para que possa ajustar a experiência enquanto conduz.
 
 ### Ordenar
 
 Configure opções de ordenação para todos os ecrãs CarPlay.
 
-### Limite de Carregamento de Conteúdo
+### Itens por página
 
 Escolha se a aplicação usa paginação no ecrã CarPlay. A paginação mantém os menus responsivos em dispositivos com memória limitada e grandes bibliotecas.
 
-### Cor do Gradiente dos Ícones do Menu
+### Esquema de cores
 
 Selecione o esquema de cores para o ecrã inicial do CarPlay.
 
 ### Mostrar Imagens
 
-Desative imagens no ecrã CarPlay para otimizar a velocidade de carregamento e reduzir o uso de memória em grandes bibliotecas.
+Desative imagens no ecrã CarPlay para otimizar a velocidade de carregamento e reduzir a utilização de memória em grandes bibliotecas.
 
-### Pausar Reprodução Quando Ligado
+### Retomar ao ligar um dispositivo
 
-Ative isto para evitar áudio alto repentino quando liga o seu dispositivo ao CarPlay.
+Esta opção encontra-se agora em **Leitor de áudio → Geral**. Está desativada por predefinição: se a reprodução foi pausada porque o CarPlay, os auscultadores ou outro dispositivo de áudio se desligou, não recomeça automaticamente quando o dispositivo se volta a ligar, o que evita áudio alto repentino. Ative-a se pretender que a reprodução seja retomada automaticamente.
 
 ## Wi-Fi Drive
 
-Ative o Wi-Fi Drive para transferir ficheiros de um computador para o seu dispositivo usando um browser web de ambiente de trabalho. As instruções detalhadas sobre como usar o Wi-Fi Drive estão disponíveis [aqui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Ative o Wi-Fi Drive para transferir ficheiros de um computador para o seu dispositivo através de um navegador web no computador. As instruções detalhadas sobre como utilizar o Wi-Fi Drive estão disponíveis [aqui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalização
 
@@ -406,7 +398,7 @@ Escolha um ícone de aplicação alternativo para o seu Ecrã Principal.
 
 ### Esquema de Cores
 
-Escolha o tema da interface de utilizador e ative o modo escuro. Quando **Padrão** está selecionado, a aplicação segue as configurações de aparência do sistema.
+Escolha o tema da interface de utilizador e ative o modo escuro. Quando **Padrão** está selecionado, a aplicação segue as definições de aparência do sistema.
 
 ### Estilo de Fundo
 
@@ -414,23 +406,23 @@ Modifique o estilo de fundo da aplicação. Atualmente a única opção é **Cap
 
 ### Aparência dos Itens na Lista
 
-Ajuste como os itens são exibidos nas listas. Útil em ecrãs pequenos — pode deixar a aplicação ajustar automaticamente a altura das linhas com base no conteúdo, ou mostrar ícones menores nas células da lista para dar mais espaço ao texto.
+Ajuste a forma como os itens são apresentados nas listas. Útil em ecrãs pequenos — pode deixar a aplicação ajustar automaticamente a altura das linhas com base no conteúdo, ou mostrar ícones mais pequenos nas células da lista para dar mais espaço ao texto.
 
-### Limite de Carregamento de Conteúdo
+### Itens por página
 
-Por padrão, a aplicação usa paginação para acelerar o carregamento de conteúdo. Pode desativar a paginação para carregar tudo de uma vez.
+Por predefinição, a aplicação utiliza paginação para acelerar o carregamento de conteúdo. Pode desativar a paginação para carregar tudo de uma vez.
 
 ### Estilo do Ecrã de Ficheiros Locais
 
 Altere o estilo de apresentação da secção **Ficheiros Locais**.
 
-### Estilo do Ecrã da Biblioteca de Música
+### Estilo do ecrã da biblioteca
 
-Personalize o aspeto do ecrã da **Biblioteca de Música**.
+Personalize o aspeto do ecrã da **Biblioteca** em **Biblioteca → Personalização**.
 
 ### Estilo do Ecrã do Leitor de Áudio
 
-Configure o aspeto do ecrã do **Leitor de Áudio**.
+Configure o aspeto do ecrã do **Leitor de Áudio** em **Leitor de áudio → Personalização**.
 
 ### Estilo do Menu Contextual
 
@@ -438,35 +430,35 @@ Escolha o estilo do menu contextual mostrado quando toca no botão Mais Ações.
 
 ## Janela
 
-Disponível no Mac e Catalyst. Configure as preferências relacionadas com a janela, como o tamanho padrão e o comportamento no início.
+Configure as preferências relacionadas com a janela. No iPad e no Mac, **Nova janela** abre uma janela adicional da aplicação para que possa trabalhar em várias vistas lado a lado. No iPhone e iPad, este ecrã também contém **Impedir o bloqueio do ecrã** (ver abaixo).
 
-## Ecrã
+## Impedir o bloqueio do ecrã
 
-Escolha se o ecrã deve ficar ativo enquanto está a usar a aplicação. Útil ao analisar grandes bibliotecas ou ao fazer trabalho prolongado de edição de tags.
+Encontra-se em **Janela** no iPhone e iPad. Escolha se o ecrã deve ficar ativo enquanto está a usar a aplicação. Útil ao analisar grandes bibliotecas ou ao fazer trabalho prolongado de edição de etiquetas.
 
 ## Acessibilidade
 
-Ative o **Modo de Texto** para ocultar todas as imagens na interface de utilizador. O Modo de Texto é ativado automaticamente quando o VoiceOver está ativo e também é útil para configurações muito pequenas ou apenas de texto.
+Ative o **Modo de Texto** para ocultar todas as imagens na interface de utilizador. O Modo de Texto é ativado automaticamente quando o VoiceOver está ativo e também é útil para ecrãs muito pequenos ou apenas de texto.
 
 ## Idioma
 
-Altere o idioma da aplicação e substitua o padrão do sistema. Atualmente a aplicação suporta as seguintes localizações: Afrikaans, Akan, Albanês, Amárico, Árabe, Arménio, Assamês, Aimará, Azerbaijanês, Bambara, Bengali, Basco, Bielorrusso, Bósnio, Búlgaro, Birmanês, Catalão, Cebuano, Chinês Simplificado, Chinês Tradicional, Corso, Croata, Checo, Dinamarquês, Divehi, Dogri, Neerlandês, Inglês, Esperanto, Estónio, Ewe, Filipino, Finlandês, Francês, Galego, Ganda, Georgiano, Alemão, Grego, Guarani, Gujarati, Crioulo Haitiano, Hausa, Havaiano, Hebraico, Hindi, Hmong, Húngaro, Islandês, Igbo, Iloko, Indonésio, Irlandês, Italiano, Japonês, Javanês, Canarês, Cazaque, Khmer, Kinyarwanda, Coreano, Krio, Curdo, Curdo Sorani, Quirguiz, Laociano, Latim, Letão, Lingala, Lituano, Luxemburguês, Macedônio, Maithili, Malgaxe, Malaio, Malaiala, Maltês, Māori, Marata, Mizo, Mongol, Nepalês, Soto do Norte, Norueguês Bokmål, Nianja, Odia, Oromo, Pastó, Persa, Polaco, Português, Punjabi, Romeno, Russo, Samoano, Sânscrito, Gaélico Escocês, Sérvio, Shona, Sindi, Cingalês, Eslovaco, Esloveno, Somali, Soto do Sul, Espanhol, Sundanês, Suaíli, Sueco, Tajique, Tâmil, Tatar, Telugu, Tailandês, Tsonga, Turco, Turcomano, Ucraniano, Urdu, Uigur, Uzbeque, Vietnamita, Galês, Xhosa, Iídiche, Ioruba, Zulu.
+Altere o idioma da aplicação e substitua a predefinição do sistema. Atualmente a aplicação suporta as seguintes localizações: Afrikaans, Akan, Albanês, Amárico, Árabe, Arménio, Assamês, Aimará, Azerbaijanês, Bambara, Bengali, Basco, Bielorrusso, Bósnio, Búlgaro, Birmanês, Catalão, Cebuano, Chinês Simplificado, Chinês Tradicional, Corso, Croata, Checo, Dinamarquês, Divehi, Dogri, Neerlandês, Inglês, Esperanto, Estónio, Ewe, Filipino, Finlandês, Francês, Galego, Ganda, Georgiano, Alemão, Grego, Guarani, Gujarati, Crioulo Haitiano, Hausa, Havaiano, Hebraico, Hindi, Hmong, Húngaro, Islandês, Igbo, Iloko, Indonésio, Irlandês, Italiano, Japonês, Javanês, Canarês, Cazaque, Khmer, Kinyarwanda, Coreano, Krio, Curdo, Curdo Sorani, Quirguiz, Laociano, Latim, Letão, Lingala, Lituano, Luxemburguês, Macedónio, Maithili, Malgaxe, Malaio, Malaiala, Maltês, Māori, Marata, Mizo, Mongol, Nepalês, Soto do Norte, Norueguês Bokmål, Nianja, Odia, Oromo, Pastó, Persa, Polaco, Português, Punjabi, Romeno, Russo, Samoano, Sânscrito, Gaélico Escocês, Sérvio, Shona, Sindi, Cingalês, Eslovaco, Esloveno, Somali, Soto do Sul, Espanhol, Sundanês, Suaíli, Sueco, Tajique, Tâmil, Tatar, Telugu, Tailandês, Tsonga, Turco, Turcomano, Ucraniano, Urdu, Uigur, Uzbeque, Vietnamita, Galês, Xhosa, Iídiche, Ioruba, Zulu.
 
-## Backup e Restauro
+## Cópia de segurança e restauro
 
-Faça backup de todos os dados da sua aplicação ou migre-os para outro dispositivo. Pode escolher o que incluir:
+Faça uma cópia de segurança de todos os dados da sua aplicação ou migre-os para outro dispositivo. Pode escolher o que incluir:
 
-- **Base de dados** — todas as faixas e listas de reprodução da sua biblioteca de música. As faixas offline não estão incluídas para manter o tamanho do backup gerível.
+- **Base de dados** — todas as faixas e listas de reprodução da sua biblioteca de música. As faixas offline não estão incluídas para manter o tamanho da cópia de segurança gerível.
 - **Capas de Álbuns** — todas as capas de álbuns em cache.
-- **Configurações** — todas as configurações da sua aplicação.
+- **Definições** — todas as definições da sua aplicação.
 
-Toque em **Fazer Backup dos Dados da Aplicação** para iniciar a operação de backup. Os dados da aplicação são escritos num único ficheiro que pode usar mais tarde para restaurar o estado da aplicação num novo dispositivo ou após reinstalar a aplicação.
+Toque em **Fazer Cópia de Segurança dos Dados da Aplicação** para iniciar a operação de cópia de segurança. Os dados da aplicação são escritos num único ficheiro que pode usar mais tarde para restaurar o estado da aplicação num novo dispositivo ou após reinstalar a aplicação.
 
-Para restaurar dados da aplicação num novo dispositivo, mova o ficheiro de backup para o novo dispositivo usando um serviço na nuvem ligado ou iCloud e abra-o no novo dispositivo.
+Para restaurar dados da aplicação num novo dispositivo, mova o ficheiro de cópia de segurança para o novo dispositivo através de um serviço na nuvem ligado ou do iCloud e abra-o no novo dispositivo.
 
 Temos um guia detalhado passo a passo aqui: [Como Transferir a Sua Biblioteca de Música Entre Dispositivos no Evermusic: Guia Passo a Passo](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Ajuda
+## Guia do utilizador
 
 Abra o guia da aplicação para obter assistência e orientação sobre como usar a aplicação eficazmente.
 
@@ -474,7 +466,7 @@ Abra o guia da aplicação para obter assistência e orientação sobre como usa
 
 Encontre respostas a perguntas comuns na secção de FAQ.
 
-## Enviar Comentários
+## Enviar Feedback
 
 Tem comentários ou precisa de assistência? Envie os seus comentários para a nossa equipa de suporte diretamente da aplicação.
 
@@ -482,7 +474,7 @@ Tem comentários ou precisa de assistência? Envie os seus comentários para a n
 
 Partilhe a aplicação com os seus amigos para ajudar a divulgá-la.
 
-## Descobrir Mais Aplicações
+## Obter mais aplicações
 
 Explore outras aplicações da Everappz.
 
@@ -492,13 +484,13 @@ Descreve os termos e condições para usar a aplicação. Por favor leia antes d
 
 ## Política de Privacidade
 
-Visite a página da política de privacidade para entender as nossas práticas de tratamento de dados. Por favor leia antes de usar a aplicação.
+Visite a página da política de privacidade para compreender as nossas práticas de tratamento de dados. Por favor leia antes de usar a aplicação.
 
-## Análises e Recolha de Dados
+## Análise e Recolha de Dados
 
 Verifique quais os serviços ativados para análises e recolha de dados e desative quaisquer que não queira.
 
-No **Evermusic Free (ícone azul)**, as análises e diagnósticos estão ativados por padrão para nos ajudar a melhorar a aplicação — pode desativá-los aqui a qualquer momento. **O Evermusic Pro (ícone vermelho) não inclui quaisquer análises ou diagnósticos** — a secção está vazia (ou oculta) porque nada é recolhido, e não há opção de adesão.
+No **Evermusic Free (ícone azul)**, as análises e diagnósticos estão ativados por predefinição para nos ajudar a melhorar a aplicação — pode desativá-los aqui a qualquer momento. **O Evermusic Pro (ícone vermelho) não inclui quaisquer análises ou diagnósticos** — a secção está vazia (ou oculta) porque nada é recolhido, e não há opção de adesão.
 
 ## Avisos Legais
 

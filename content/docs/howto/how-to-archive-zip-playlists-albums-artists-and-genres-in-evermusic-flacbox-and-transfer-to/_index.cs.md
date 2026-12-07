@@ -18,7 +18,7 @@ Tento komplexní průvodce vás provede procesem archivace (ZIP) seznamů sklade
 
 ### 1. Archivace seznamu skladeb
 
-**1. Otevřete sekci Seznamy skladeb:** Spusťte aplikaci a přejděte do sekce seznamů skladeb.
+**1. Otevřete sekci Playlisty:** Spusťte aplikaci a přejděte do sekce seznamů skladeb.
 
 **2. Vyberte seznam skladeb:** Zvolte seznam skladeb, který chcete archivovat.
 
@@ -41,7 +41,7 @@ Tento komplexní průvodce vás provede procesem archivace (ZIP) seznamů sklade
 
 ### 2. Sledování průběhu archivace
 
-- Otevřete sekci **Lokální soubory** a přejděte na **Přenosy souborů** pro sledování průběhu stahování souborů seznamu skladeb.
+- Otevřete sekci **Místní soubory** a přejděte na **Přenos souborů** pro sledování průběhu stahování souborů seznamu skladeb.
 
 ![Obrázek](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
@@ -78,8 +78,8 @@ Klepnutím na vygenerovaný soubor M3U můžete zobrazit všechny skladby seznam
 1. Přesuňte nebo nahrajte archiv na nové zařízení.
 2. Otevřete aplikaci na novém zařízení a najděte archiv v lokálním adresáři.
 3. Klepněte na archiv pro rozbalení jeho obsahu.
-4. Přejděte do sekce **Seznamy skladeb**:
-   - Klepněte na **Další akce** a vyberte **Importovat seznam skladeb ze souboru**.
+4. Přejděte do sekce **Playlisty**:
+   - Klepněte na **Další akce** a vyberte **Importovat playlist**.
 
 ![Obrázek](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

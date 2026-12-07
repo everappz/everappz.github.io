@@ -79,7 +79,7 @@ Oluşturulan M3U dosyasına dokunarak tüm çalma listesi parçalarını göreli
 2. Yeni cihazda uygulamayı açın ve arşivi yerel dizinde bulun.
 3. İçeriğini çıkarmak için arşive dokunun.
 4. **Çalma Listeleri** bölümüne gidin:
-   - **Daha fazla eylem**'e dokunun ve **Dosyadan Çalma Listesi İçe Aktar** seçeneğini seçin.
+   - **Daha fazla eylem**'e dokunun ve **Çalma listesi içe aktar** seçeneğini seçin.
 
 ![Görsel](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

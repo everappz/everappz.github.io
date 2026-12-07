@@ -1,6 +1,6 @@
 ---
-title: "So übertragen Sie Dateien vom Mac auf iPhone oder iPad mit Finder"
-description: "Schritt-für-Schritt-Anleitung zur Verwendung von Finder oder iTunes Dateifreigabe zum Übertragen von Musik, Dokumenten und anderen Dateien von Ihrem Mac oder PC auf iPhone oder iPad-Apps wie Evermusic, Flacbox oder Evertag."
+title: "So überträgst du Dateien vom Mac auf iPhone oder iPad mit Finder"
+description: "Schritt-für-Schritt-Anleitung zur Verwendung von Finder oder iTunes Dateifreigabe zum Übertragen von Musik, Dokumenten und anderen Dateien von deinem Mac oder PC auf iPhone oder iPad-Apps wie Evermusic, Flacbox oder Evertag."
 date: 2022-03-17
 tags: ["Computer", "Dateien", "Datei", "PC", "Mac", "Freigabe", "USB", "Übertragung", "Import", "Kabel", "iTunes", "Verschieben", "Kopieren", "Finder"]
 keywords: [
@@ -20,9 +20,9 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Kurzfassung:** Verbinden Sie Ihr iPhone oder iPad mit Ihrem Mac (oder PC) über ein USB-Kabel. Unter macOS Catalina und neuer verwenden Sie Finder. Unter älteren macOS-Versionen oder Windows verwenden Sie iTunes. Ziehen Sie Dateien in eine App wie Evermusic, Flacbox oder Evertag, um sie sofort zu übertragen.
+**Kurzfassung:** Verbinde dein iPhone oder iPad mit deinem Mac (oder PC) über ein USB-Kabel. Unter macOS Catalina und neuer verwendest du Finder. Unter älteren macOS-Versionen oder Windows verwendest du iTunes. Ziehe Dateien in eine App wie Evermusic, Flacbox oder Evertag, um sie sofort zu übertragen.
 
-Die iTunes Dateifreigabe bietet eine bequeme Möglichkeit, Dateien zwischen Ihrem Computer und iOS-Anwendungen auf Ihrem iPhone, iPad oder iPod touch zu übertragen. Ob Sie eine Sammlung von Lieblingsalben, Künstlern oder Titeln auf Ihrem Mac oder PC haben, Sie können diesen Inhalt einfach in Apps wie Evermusic, Flacbox oder Evertag kopieren.
+Die iTunes Dateifreigabe bietet eine bequeme Möglichkeit, Dateien zwischen deinem Computer und iOS-Anwendungen auf deinem iPhone, iPad oder iPod touch zu übertragen. Ob du eine Sammlung von Lieblingsalben, Künstlern oder Titeln auf deinem Mac oder PC hast, du kannst diesen Inhalt einfach in Apps wie Evermusic, Flacbox oder Evertag kopieren.
 
 Hier ist eine Schritt-für-Schritt-Anleitung zur Verwendung der iTunes Dateifreigabe.
 
@@ -34,21 +34,21 @@ Hier ist eine Schritt-für-Schritt-Anleitung zur Verwendung der iTunes Dateifrei
 - Eine iOS-App, die mit der Dateifreigabe kompatibel ist
 
 ### Schritte  
-1. Öffnen Sie ein Finder-Fenster auf Ihrem Mac.
-2. Verbinden Sie Ihr iOS-Gerät mit Ihrem Computer über ein USB-Kabel.
-3. Wählen Sie Ihr Gerät im Finder aus.
-4. Klicken Sie auf die Registerkarte "Dateien", um eine Liste der Apps anzuzeigen, die die Dateifreigabe unterstützen. Wenn Sie keinen Bereich "Dateien" sehen, bedeutet dies, dass Ihr Gerät keine Apps hat, die die Dateifreigabe unterstützen.
-5. Klicken Sie auf das Dreieck neben einer App, um die Dateien anzuzeigen, die Sie freigeben können.
+1. Öffne ein Finder-Fenster auf deinem Mac.
+2. Verbinde dein iOS-Gerät mit deinem Computer über ein USB-Kabel.
+3. Wähle dein Gerät im Finder aus.
+4. Klicke auf die Registerkarte "Dateien", um eine Liste der Apps anzuzeigen, die die Dateifreigabe unterstützen. Wenn du keinen Bereich "Dateien" siehst, bedeutet dies, dass dein Gerät keine Apps hat, die die Dateifreigabe unterstützen.
+5. Klicke auf das Dreieck neben einer App, um die Dateien anzuzeigen, die du freigeben kannst.
 
 ![MacOS Finder Window](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_ff2f6bb6f8674f598e0697e64594f707~mv2.png)
 
-### Dateien vom Mac auf Ihr iOS-Gerät kopieren  
-1. Wählen Sie die Dateien aus, die Sie kopieren möchten, und stellen Sie sicher, dass sie mit der App kompatibel sind (siehe Benutzerhandbuch der App für unterstützte Formate).
-2. Ziehen Sie die ausgewählten Dateien auf das App-Symbol auf Ihrem iOS-Gerät im Finder. Der Finder kopiert die Dateien auf Ihr Gerät.
+### Dateien vom Mac auf dein iOS-Gerät kopieren  
+1. Wähle die Dateien aus, die du kopieren möchtest, und stelle sicher, dass sie mit der App kompatibel sind (siehe Benutzerhandbuch der App für unterstützte Formate).
+2. Ziehe die ausgewählten Dateien auf das App-Symbol auf deinem iOS-Gerät im Finder. Der Finder kopiert die Dateien auf dein Gerät.
 
-### Dateien von Ihrem iOS-Gerät auf den Mac kopieren  
-1. Wählen Sie die Dateien aus, die Sie von Ihrem iOS-Gerät kopieren möchten.
-2. Ziehen Sie die ausgewählten Dateien in einen Ordner oder ein Fenster auf Ihrem Computer. Der Finder kopiert die Dateien auf Ihren Computer.
+### Dateien von deinem iOS-Gerät auf den Mac kopieren  
+1. Wähle die Dateien aus, die du von deinem iOS-Gerät kopieren möchtest.
+2. Ziehe die ausgewählten Dateien in einen Ordner oder ein Fenster auf deinem Computer. Der Finder kopiert die Dateien auf deinen Computer.
 
 ## Für macOS-Versionen vor Catalina
 
@@ -58,75 +58,75 @@ Hier ist eine Schritt-für-Schritt-Anleitung zur Verwendung der iTunes Dateifrei
 - Ein Windows-PC mit Windows 7 oder neuer (bei Verwendung von Windows)
 
 ### Schritte
-1. Öffnen Sie iTunes auf Ihrem Mac oder PC.
-2. Verbinden Sie Ihr iPhone oder iPad mit Ihrem Computer über ein USB Lightning-Kabel.
-3. Wählen Sie Ihr iOS-Gerät in iTunes aus.
+1. Öffne iTunes auf deinem Mac oder PC.
+2. Verbinde dein iPhone oder iPad mit deinem Computer über ein USB Lightning-Kabel.
+3. Wähle dein iOS-Gerät in iTunes aus.
 
 ![iTunes Window](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_deca296b9fe34c50bec8717646da7b34~mv2.png)
 
-4. Klicken Sie auf den Bereich Apps in der linken Seitenleiste.
-5. Scrollen Sie zum Bereich Dateifreigabe am unteren Rand der Seite.
-6. Wählen Sie die App aus, um zu sehen, welche Dateien auf Ihrem Gerät zur Freigabe verfügbar sind.
+4. Klicke auf den Bereich Apps in der linken Seitenleiste.
+5. Scrolle zum Bereich Dateifreigabe am unteren Rand der Seite.
+6. Wähle die App aus, um zu sehen, welche Dateien auf deinem Gerät zur Freigabe verfügbar sind.
 
 ![iTunes Window Apps Section](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_5af90f153a0949e9914130b7c7c8fccc~mv2.png)
 
-### Dateien von Ihrem Computer in die App kopieren  
-1. Klicken Sie in der linken Seitenleiste von iTunes auf den Bereich "Apps".
-2. Scrollen Sie nach unten zum Bereich "Dateifreigabe".
-3. Wählen Sie die App aus, um die verfügbaren Dateien zur Freigabe auf Ihrem Gerät zu sehen.
-4. Um Dateien auf Ihr Gerät zu kopieren, ziehen Sie sie aus einem Ordner oder Fenster in die Liste "Dokumente" in iTunes.
-5. Alternativ klicken Sie auf "Hinzufügen" in der Liste "Dokumente" in iTunes, suchen Sie die Audiodateien auf Ihrem Computer und klicken Sie auf "Hinzufügen". iTunes kopiert diese Musikdateien in das "Dokumente"-Verzeichnis der App auf Ihrem Gerät.
+### Dateien von deinem Computer in die App kopieren  
+1. Klicke in der linken Seitenleiste von iTunes auf den Bereich "Apps".
+2. Scrolle nach unten zum Bereich "Dateifreigabe".
+3. Wähle die App aus, um die verfügbaren Dateien zur Freigabe auf deinem Gerät zu sehen.
+4. Um Dateien auf dein Gerät zu kopieren, ziehe sie aus einem Ordner oder Fenster in die Liste "Dokumente" in iTunes.
+5. Alternativ klickst du auf "Hinzufügen" in der Liste "Dokumente" in iTunes, suchst die Audiodateien auf deinem Computer und klickst auf "Hinzufügen". iTunes kopiert diese Musikdateien in das "Dokumente"-Verzeichnis der App auf deinem Gerät.
 
 ![iTunes File Sharing Copy Files](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_3c8f3a4e03c8475ab183e33ff4c964ea~mv2.png)
 
-### Dateien von einer iOS-App auf Ihren Computer kopieren  
-1. Wählen Sie in iTunes die App aus der Liste im Bereich "Dateifreigabe" aus.
-2. Um Dateien auf Ihren Computer zu kopieren, ziehen Sie sie aus der Liste "Dokumente" in einen Ordner oder ein Fenster auf Ihrem Computer.
-3. Sie können auch die Audiodateien auswählen, die Sie auf Ihren Computer kopieren möchten, aus der Liste "Dokumente" und auf "Sichern unter" klicken. Suchen Sie den Ordner auf Ihrem Computer, in den Sie die Dateien kopieren möchten, und klicken Sie auf "Sichern unter".
+### Dateien von einer iOS-App auf deinen Computer kopieren  
+1. Wähle in iTunes die App aus der Liste im Bereich "Dateifreigabe" aus.
+2. Um Dateien auf deinen Computer zu kopieren, ziehe sie aus der Liste "Dokumente" in einen Ordner oder ein Fenster auf deinem Computer.
+3. Du kannst auch die Audiodateien, die du auf deinen Computer kopieren möchtest, in der Liste "Dokumente" auswählen und auf "Sichern unter" klicken. Suche den Ordner auf deinem Computer, in den du die Dateien kopieren möchtest, und klicke auf "Sichern unter".
 
 ![iTunes File Sharing Copy Files To Computer](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
 
 ## Freigegebene Dateien öffnen  
-Um Dateien abzuspielen, die von Ihrem Computer auf Ihr iOS-Gerät kopiert wurden, öffnen Sie die für die Dateifreigabe vorgesehene App (z. B. Evermusic oder Flacbox) und tippen Sie auf die Registerkarte "Lokale Dateien" und wählen Sie den Ordner "Dokumente". Sie sehen eine Liste der verfügbaren Dateien, die Sie abspielen können.
+Um Dateien abzuspielen, die von deinem Computer auf dein iOS-Gerät kopiert wurden, öffne die für die Dateifreigabe vorgesehene App (z. B. Evermusic oder Flacbox), tippe auf die Registerkarte "Lokale Dateien" und wähle den Ordner "Dokumente". Du siehst eine Liste der verfügbaren Dateien, die du abspielen kannst.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="Evermusic Files Section" width="400" >}}
 
-## Freigegebene Dateien von Ihrem iOS-Gerät löschen
+## Freigegebene Dateien von deinem iOS-Gerät löschen
 
 ### Mit iTunes  
-1. Öffnen Sie iTunes auf Ihrem Mac/PC.
-2. Verbinden Sie Ihr iOS-Gerät über USB mit dem Computer.
-3. Wählen Sie Ihr Gerät in iTunes aus.
-4. Klicken Sie auf "Apps" in der linken Seitenleiste und scrollen Sie zum Bereich "Dateifreigabe".
-5. Wählen Sie die App aus, die die Datei enthält, die Sie löschen möchten.
-6. Wählen Sie die Datei in der Liste "Dokumente" aus und drücken Sie die Entf-Taste auf Ihrer Tastatur.
-7. Bestätigen Sie die Löschung in iTunes.
+1. Öffne iTunes auf deinem Mac/PC.
+2. Verbinde dein iOS-Gerät über USB mit dem Computer.
+3. Wähle dein Gerät in iTunes aus.
+4. Klicke auf "Apps" in der linken Seitenleiste und scrolle zum Bereich "Dateifreigabe".
+5. Wähle die App aus, die die Datei enthält, die du löschen möchtest.
+6. Wähle die Datei in der Liste "Dokumente" aus und drücke die Entf-Taste auf deiner Tastatur.
+7. Bestätige die Löschung in iTunes.
 
 ![Deleting Shared Files from Your iOS Device with iTunes](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_1c6199eeac94435fa557b688c75c2fcd~mv2.png)
 
 ### Mit dem integrierten Dateimanager  
-1. Öffnen Sie den Bereich "Lokale Dateien".
-2. Tippen Sie auf die Schaltfläche "Weitere Aktionen" in der oberen rechten Ecke und wählen Sie "Auswählen" aus dem Menü.
-3. Wählen Sie die Dateien aus, die Sie löschen möchten.
-4. Tippen Sie auf die Aktion "Löschen" (wenn sie nicht sichtbar ist, tippen Sie auf das Menü "Weitere Aktionen").
-5. Bestätigen Sie die Löschung.
+1. Öffne den Bereich "Lokale Dateien".
+2. Tippe auf die Schaltfläche "Weitere Aktionen" in der oberen rechten Ecke und wähle "Auswählen" aus dem Menü.
+3. Wähle die Dateien aus, die du löschen möchtest.
+4. Tippe auf die Aktion "Löschen" (wenn sie nicht sichtbar ist, tippe auf das Menü "Weitere Aktionen").
+5. Bestätige die Löschung.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}
 
-Mit der iTunes Dateifreigabe können Sie Dateien zwischen Ihrem Computer und iOS-Apps einfach verwalten und Ihr Musik- und Dateifreigabe-Erlebnis verbessern.
+Mit der iTunes Dateifreigabe kannst du Dateien zwischen deinem Computer und iOS-Apps einfach verwalten und dein Musik- und Dateifreigabe-Erlebnis verbessern.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Benötige ich eine Internetverbindung, um Dateien über USB zu übertragen?" closed="true" %}}
-Nein. Die Dateifreigabe funktioniert ausschließlich über die USB-Kabelverbindung zwischen Ihrem Computer und Ihrem iOS-Gerät. Kein Internet erforderlich.
+Nein. Die Dateifreigabe funktioniert ausschließlich über die USB-Kabelverbindung zwischen deinem Computer und deinem iOS-Gerät. Kein Internet erforderlich.
 {{% /ls-details %}}
 
 {{% ls-details title="Welche Dateiformate kann ich an Evermusic oder Flacbox übertragen?" closed="true" %}}
-Beide Apps unterstützen eine breite Palette von Audioformaten, darunter MP3, FLAC, AAC, WAV, AIFF, OGG, WMA und mehr. Die vollständige Liste der unterstützten Formate finden Sie in der App-Dokumentation.
+Beide Apps unterstützen eine breite Palette von Audioformaten, darunter MP3, FLAC, AAC, WAV, AIFF, OGG, WMA und mehr. Die vollständige Liste der unterstützten Formate findest du in der App-Dokumentation.
 {{% /ls-details %}}
 
 {{% ls-details title="Warum sehe ich die Registerkarte Dateien nicht im Finder?" closed="true" %}}
-Die Registerkarte Dateien wird nur angezeigt, wenn auf Ihrem Gerät mindestens eine App installiert ist, die die Dateifreigabe unterstützt. Installieren Sie Evermusic, Flacbox oder Evertag und verbinden Sie dann Ihr Gerät erneut.
+Die Registerkarte Dateien wird nur angezeigt, wenn auf deinem Gerät mindestens eine App installiert ist, die die Dateifreigabe unterstützt. Installiere Evermusic, Flacbox oder Evertag und verbinde dann dein Gerät erneut.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Dateien drahtlos anstatt über ein USB-Kabel übertragen?" closed="true" %}}
@@ -138,5 +138,5 @@ Nein. Neue Dateien werden neben den vorhandenen hinzugefügt. Wenn bereits eine 
 {{% /ls-details %}}
 
 {{% ls-details title="Funktioniert diese Methode mit Windows-PCs?" closed="true" %}}
-Ja. Unter Windows verwenden Sie iTunes zum Übertragen von Dateien. Der Vorgang ist derselbe wie im iTunes-Abschnitt oben beschrieben. Installieren Sie iTunes aus dem Microsoft Store oder von der Apple-Website.
+Ja. Unter Windows verwendest du iTunes zum Übertragen von Dateien. Der Vorgang ist derselbe wie im iTunes-Abschnitt oben beschrieben. Installiere iTunes aus dem Microsoft Store oder von der Apple-Website.
 {{% /ls-details %}}

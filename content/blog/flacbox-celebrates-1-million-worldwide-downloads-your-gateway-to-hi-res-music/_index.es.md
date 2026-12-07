@@ -43,7 +43,7 @@ Organiza tu biblioteca con listas **M3U** y **CUE**. El soporte CUE es especialm
 Ajusta tu experiencia de escucha:
 
 - 10 bandas de frecuencia ajustables
-- Preajustes específicos por género (Rock, Jazz, Clásica y más)
+- Preajustes específicos por género (Rock, Jazz, Classical y más)
 - Control manual para un modelado de sonido preciso
 
 ### Reproducción sin conexión

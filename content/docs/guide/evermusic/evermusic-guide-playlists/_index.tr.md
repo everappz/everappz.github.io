@@ -35,7 +35,7 @@ Bu, yeni çalma listesine hangi parçaları ekleyeceğinizi seçebileceğiniz "�
 - **Bu iPhone/iPad/Mac'teki Dosyalar**: Uygulama dışında cihazınızdaki diğer klasörlerde bulunan ses dosyaları.
 - **Bağlantılar**: Bağlı bulut depolama hizmetlerinde depolanan çevrimiçi dosyalar.
 
-Varsayılan olarak, bir parçayı çalma listesine yalnızca bir kez ekleyebilirsiniz. Çalma listesinde yinelenen şarkılara izin vermek için bu özelliği uygulama ayarlarında etkinleştirin - Müzik kütüphanesi - Çalma listeleri - Çalma listesinde kopyalar - Etkinleştir.
+Varsayılan olarak, bir parçayı çalma listesine yalnızca bir kez ekleyebilirsiniz. Çalma listesinde yinelenen şarkılara izin vermek için bu özelliği uygulama ayarlarında etkinleştirin - Kütüphane - Çalma Listeleri - Çalma listesinde yinelenenler - Etkinleştir.
 
 ## Çalma Listesi İçe Aktarma
 
@@ -76,11 +76,11 @@ Bir çalma listesi açtığınızda "Çalma listesi detay ekranı" görünür. B
 Çalma listesi başlığının yakınındaki "..." düğmesine dokunarak bir çalma listesi için eylemlere erişebilirsiniz. Mevcut eylemler şunlardır:
 
 - **Tümünü oynat:** Çalma listesi parçalarını yeni oynatıcı kuyruğuna ekler.
-- **Sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun en üstüne ekler.
-- **Daha sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun altına ekler.
-- **Resmi düzenle:** Çalma listesinin kapak resmini düzenleyin.
+- **Sıradaki olarak oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun en üstüne ekler.
+- **Sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun altına ekler.
+- **Görüntüyü düzenle:** Çalma listesinin kapak resmini düzenleyin.
 - **Çevrimdışı modu etkinleştir:** Çalma listesi için çevrimdışı modu etkinleştirir. Bu senaryoda hem mevcut hem de yeni parçalar otomatik olarak indirilecektir. Çevrimdışı mod hakkında daha fazla bilgiyi [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) okuyabilirsiniz.
-- **Şarkı listesini dışa aktar:** Bu çalma listesini [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) açıklandığı gibi farklı formatlarda dışa aktarabilirsiniz.
+- **Listeyi dışa aktar:** Bu çalma listesini [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) açıklandığı gibi farklı formatlarda dışa aktarabilirsiniz.
 - **Arşive ekle:** Bu çalma listesini m3u dosyası, albüm kapağı ve tüm parçalar dahil olmak üzere [burada](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to) açıklandığı gibi arşivleyebilirsiniz.
 - **Şarkı ekle:** Geçerli çalma listesine daha fazla şarkı ekleyin.
 - **Yeniden adlandır:** Çalma listesini yeniden adlandırın.
@@ -95,15 +95,15 @@ Bir çalma listesi açtığınızda "Çalma listesi detay ekranı" görünür. B
 Sağ üst köşedeki "..." düğmesine dokunarak bir çalma listesi için eylemlere erişebilirsiniz. Mevcut eylemler şunlardır:
 
 - **Seç:** Parça seçim modunu etkinleştirir; çalma listesinden birden fazla parçayı silmek veya sıralarını değiştirmek için kullanışlıdır.
-- **Sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun en üstüne ekler.
-- **Daha sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun altına ekler.
+- **Sıradaki olarak oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun en üstüne ekler.
+- **Sonra oynat:** Çalma listesi parçalarını mevcut oynatıcı kuyruğunun altına ekler.
 - **Şarkı ekle:** Çalma listesine yeni şarkılar ekleyin.
-- **Şarkıları yeniden düzenle:** Sürükle ve bırak kullanarak çalma listesindeki şarkıların sırasını manuel olarak değiştirin.
+- **Şarkıların sırasını değiştir:** Sürükle ve bırak kullanarak çalma listesindeki şarkıların sırasını manuel olarak değiştirin.
 - **Yeniden adlandır:** Geçerli çalma listesini yeniden adlandırın.
-- **Resmi düzenle:** Geçerli çalma listesi için albüm kapak resmini düzenleyin.
-- **Şarkı listesini dışa aktar:** Bu çalma listesini farklı formatlarda dışa aktarın. Daha fazlasını [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) okuyabilirsiniz.
+- **Görüntüyü düzenle:** Geçerli çalma listesi için albüm kapak resmini düzenleyin.
+- **Listeyi dışa aktar:** Bu çalma listesini farklı formatlarda dışa aktarın. Daha fazlasını [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) okuyabilirsiniz.
 - **Arşive ekle:** Tüm parçalar ve m3u dosyası dahil olmak üzere geçerli çalma listesini sıkıştırın. Daha fazlasını [burada](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to) okuyabilirsiniz.
-- **Sırala:** Çalma listesindeki parçaların sırasını değiştirin. Sıralama seçenekleri şunları içerir: "Şarkı başlığı", "Şarkı numarası", "Albüm", "Sanatçı", "Albüm sanatçısı", "Tür", "Besteci", "Puan", "Yıl", "Dakikadaki vuruş sayısı", "Süre", "Dosya adı", "Dosya değiştirme tarihi", "Dosya oluşturma tarihi" ve "Manuel". "Manuel" sıralama seçeneği, sürükle ve bırak kullanarak şarkıların manuel olarak yeniden düzenlenmesine olanak tanır.
+- **Sırala:** Çalma listesindeki parçaların sırasını değiştirin. Sıralama seçenekleri şunları içerir: "Parça başlığı", "Parça numarası", "Albüm", "Sanatçı", "Albüm sanatçısı", "Tür", "Besteci", "Değerlendirme", "Yıl", "Dakikadaki vuruş sayısı", "Süre", "Dosya adı", "Dosya değiştirme tarihi", "Dosya oluşturma tarihi" ve "Manuel". "Manuel" sıralama seçeneği, sürükle ve bırak kullanarak şarkıların manuel olarak yeniden düzenlenmesine olanak tanır.
 - **Ara:** Geçerli çalma listesinde belirli bir şarkı arayın.
 - **Izgara/Liste:** Ekran düzeni sunumunu değiştirin.
 - **Çalma listesini sil:** Çalma listesini Müzik kütüphanesinden silin. Önemli olarak, bu eylem parçaları depolama alanınızdan silmez ve geri alınamaz.
@@ -118,7 +118,7 @@ Sağ üst köşedeki "..." düğmesine dokunarak bir çalma listesi için eyleml
 
 ## Çalma Listesi Kapak Resmini Değiştirme
 
-Çalma listesinin kapak resmini değiştirmek için sağ üst köşedeki "..." düğmesine dokunun ve "Resmi düzenle" seçeneğini seçin. Mevcut kaynaklardan bir resim seçin ve "Bitti"ye dokunarak değişiklikleri onaylayın.
+Çalma listesinin kapak resmini değiştirmek için sağ üst köşedeki "..." düğmesine dokunun ve "Görüntüyü düzenle" seçeneğini seçin. Mevcut kaynaklardan bir resim seçin ve "Bitti"ye dokunarak değişiklikleri onaylayın.
 
 ## Çalma Listesine Şarkı Ekleme
 
@@ -140,18 +140,18 @@ Bir çalma listesindeki her parçanın "..." düğmesine dokunarak erişilebilen
   {{< ls-card title="" subtitle="Çalma Listesinde Parça Seçenekleri Menüsü" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-track-options.webp" >}}
 {{< /cards >}}
 
-- **Sonra oynat:** Parçayı oynatıcı kuyruğunun en üstüne ekler.
-- **Daha sonra oynat:** Parçayı oynatıcı kuyruğunun altına ekler.
+- **Sıradaki olarak oynat:** Parçayı oynatıcı kuyruğunun en üstüne ekler.
+- **Sonra oynat:** Parçayı oynatıcı kuyruğunun altına ekler.
 - **Çalma listesine ekle:** Parçayı bir çalma listesine ekler.
 - **Favorilere ekle:** Hızlı erişim için parçayı favori olarak işaretler.
-- **İndir:** Parçayı çevrimdışı kullanılabilir hale getirir. Transfer kuyruğunda ve Müzik kütüphanesinin "İndirilen müzik" bölümündeki "Yerel Dosyalar" sekmesinde görünecektir.
+- **İndir:** Parçayı çevrimdışı kullanılabilir hale getirir. Transfer kuyruğunda, "Yerel Dosyalar" sekmesinde ve Kütüphanenin "Yerel dosyalar" bölümünde görünecektir.
 - **Ses etiketlerini düzenle:** Parça meta verilerini değiştirmek için yerleşik etiket düzenleyicisini açar.
 - **Şurada aç:** Parçayı dışa aktarır ve başka bir uygulamada açar.
 - **Klasörde göster:** Ses dosyasının bulunduğu klasörü gösterir.
 - **Finder'da göster:** Mac'inizden aktarılan dosyalar için bu eylem, ses dosyasının Mac bilgisayarınızda bulunduğu klasörü gösterir.
 - **Çalma listesinden sil:** Parçayı çalma listesinden siler.
-- **Bulut hizmetinden sil:** Parçayı çalma listesinden ve ilişkili bulut hizmetinden siler. Bu işlemin geri alınamayacağını lütfen unutmayın.
-- **Müzik kütüphanesinden sil:** Parçayı müzik kütüphanesinden siler ve depolama alanındaki dosyayı dokunulmadan bırakır.
+- **Bulut depolamadan sil:** Parçayı çalma listesinden ve ilişkili bulut hizmetinden siler. Bu işlemin geri alınamayacağını lütfen unutmayın.
+- **Kütüphaneden sil:** Parçayı müzik kütüphanesinden siler ve depolama alanındaki dosyayı dokunulmadan bırakır.
 
 ## Erişilebilirlik
 
@@ -160,7 +160,7 @@ Uygulamamız, her bileşenin iyi tasarlanmış bir etikete ve açıklamaya sahip
 VoiceOver ile çalma listesinde parça konumunu ayarlamak için:
 
 1. Bir çalma listesi açın ve "Daha Fazla" düğmesine dokunun.
-2. "Şarkı Sırasını Değiştir" öğesini seçin. Görünüm düzenleme moduna geçecektir.
+2. "Şarkıların Sırasını Değiştir" öğesini seçin. Görünüm düzenleme moduna geçecektir.
 3. Odak vermek için parça başlığının yanındaki yeniden sıralama göstergesi simgesine dokunun.
 4. Yeniden sıralama göstergesi simgesine hızlıca çift dokunun. İkinci dokunuşta parmağınızı bırakmayın — hücrenin taşınmaya hazır olduğunu belirten bir ses duyuncaya kadar tutun.
 5. Artık hücreyi yeni bir konuma taşıyabilirsiniz.

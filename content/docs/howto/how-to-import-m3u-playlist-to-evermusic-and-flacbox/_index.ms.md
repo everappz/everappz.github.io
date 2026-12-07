@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Ringkasan:** Evermusic dan Flacbox menyokong pengimportan fail senarai main M3U, M3U8 dan CUE dari storan awan, fail aplikasi tempatan atau peranti anda. Pergi ke Senarai Main > Lagi > Import Senarai Main, pilih sumber, pilih fail anda dan aplikasi akan membina senarai main anda secara automatik.
+**Ringkasan:** Evermusic dan Flacbox menyokong pengimportan fail senarai main M3U, M3U8 dan CUE dari storan awan, fail aplikasi tempatan atau peranti anda. Pergi ke Senarai main > Lagi > Import Senarai Main, pilih sumber, pilih fail anda dan aplikasi akan membina senarai main anda secara automatik.
 
 M3U, yang bermaksud MP3 URL atau Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, ialah format fail komputer yang digunakan untuk senarai main multimedia. Salah satu kegunaan utamanya ialah mencipta fail senarai main entri tunggal yang menunjuk ke strim di internet. Fail-fail ini menawarkan akses mudah kepada kandungan penstriman dan biasanya digunakan untuk muat turun, e-mel dan mendengar radio Internet.
 
@@ -20,7 +20,7 @@ Selain itu, fail M3U boleh mengandungi ulasan yang diawali dengan aksara "#". Da
 
 Dalam aplikasi kami Evermusic dan Flacbox, kami telah melaksanakan fungsi import fail M3U, menghapuskan keperluan untuk mencipta senarai main secara manual. Panduan ini akan membimbing anda melalui pengimportan senarai main anda dari storan awan, fail tempatan atau fail pada peranti anda terus ke dalam aplikasi.
 
-Pertama, navigasi ke bahagian 'Senarai Main'. Seterusnya, ketik butang 'Lagi' yang terletak di sudut kanan atas. Dari menu yang muncul, pilih pilihan 'Import senarai main'.
+Pertama, navigasi ke bahagian 'Senarai main'. Seterusnya, ketik butang 'Lagi' yang terletak di sudut kanan atas. Dari menu yang muncul, pilih pilihan 'Import senarai main'.
 
 ![tindakan import senarai main](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -80,7 +80,7 @@ Walau bagaimanapun, jika anda ingin mengimport senarai main yang terletak pada p
 
 Disebabkan dasar keselamatan, aplikasi hanya boleh mengakses fail yang anda pilih menggunakan pemilih fail sistem. Walau bagaimanapun, fail senarai main mungkin mengandungi pautan ke fail media lain pada peranti anda. Untuk mengimport senarai main dari peranti anda, anda mesti memilih folder yang mengandungi kedua-dua fail senarai main dan semua fail media yang dipautkan kepadanya. Dalam kes ini, aplikasi akan mengimbas folder yang dipilih, mencari fail senarai main, membina senarai trek dan mengimportnya ke pustaka muzik.
 
-Selain itu, anda boleh mengimport berbilang senarai main sekaligus dengan mengetik butang "Lebih banyak tindakan" dan memilih "Import Senarai Main dari Folder." Aplikasi kemudian akan mengimbas kandungan folder, mencari fail senarai main yang disokong dan mengimportnya ke pustaka.
+Selain itu, anda boleh mengimport berbilang senarai main sekaligus dengan mengetik butang "Lebih banyak tindakan", memilih "Import senarai main" dan memilih beberapa fail senarai main. Aplikasi kemudian akan mengimport semua senarai main yang dipilih ke pustaka.
 
 ## Soalan Lazim
 
@@ -97,7 +97,7 @@ Fail senarai main mesti mengandungi laluan yang betul ke fail media anda, dan fa
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya mengimport berbilang senarai main sekaligus?" closed="true" %}}
-Ya. Gunakan butang Lebih banyak tindakan dan pilih "Import Senarai Main dari Folder." Aplikasi mengimbas folder untuk semua fail senarai main yang disokong dan mengimportnya dalam satu langkah.
+Ya. Gunakan butang Lebih banyak tindakan, pilih "Import senarai main" dan pilih beberapa fail senarai main. Aplikasi mengimport kesemuanya dalam satu langkah.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah saya perlu mencipta senarai main secara manual?" closed="true" %}}

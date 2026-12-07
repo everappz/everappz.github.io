@@ -42,7 +42,7 @@ Once your upload is complete, open Evermusic, Flacbox, or Evertag on your iPhone
 
 ### Step 4.1: Open Connections
 
-Open the **Connections** tab and tap **Connect a cloud service**.
+Open the **Connections** tab and tap **Connect a cloud storage**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

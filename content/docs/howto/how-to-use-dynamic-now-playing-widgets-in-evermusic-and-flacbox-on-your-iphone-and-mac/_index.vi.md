@@ -51,7 +51,7 @@ Sau khi thêm, widget sẽ hiển thị trên màn hình chính, cho phép bạn
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_8544d74b82984c87af127deb6197c5b8~mv2.png" width="400" >}}
 
-Chạm nút **Yêu thích** để thêm bài hát vào yêu thích, hoặc sử dụng nút **Đánh dấu trang** (có sẵn trên widget lớn) để tạo đánh dấu âm thanh.
+Chạm nút **Yêu thích** để thêm bài hát vào yêu thích, hoặc sử dụng nút **Dấu trang** (có sẵn trên widget lớn) để tạo đánh dấu âm thanh.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_0ecaa9a53a494ed7aff75d8efc7a7627~mv2.png" width="400" >}}
 
@@ -61,7 +61,7 @@ Mỗi lần bạn chạm nút **Đánh Dấu Âm Thanh**, một đánh dấu m�
 
 Để kích hoạt tiếp tục phát liền mạch:
 
-1. Trong ứng dụng, đi tới **Cài đặt > Audio Player > Chung chung** và bật **Lưu Trạng Thái Trình Phát Âm Thanh**.  
+1. Trong ứng dụng, đi tới **Cài đặt > Trình phát âm thanh > Chung** và bật **Lưu hàng đợi phát lại**. Để tiếp tục phát từng tệp từ đúng vị trí bạn đã dừng, hãy bật thêm **Lưu vị trí phát lại**.  
 2. Với cài đặt này được bật, nếu ứng dụng bị đóng hoặc gỡ tải, widget sẽ hiển thị nút phát đang hoạt động. Chạm vào nó sẽ mở lại ứng dụng ở chế độ nền và tiếp tục phát từ vị trí đã lưu cuối cùng.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Chọn Nhỏ cho phát/tạm dừng cơ bản và yêu thích. Chọn Trung Bìn
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể sử dụng widget để tiếp tục sách nói không?" closed="true" %}}
-Có. Bật "Lưu Trạng Thái Trình Phát Âm Thanh" trong Cài đặt, và widget sẽ tiếp tục phát từ vị trí cuối cùng của bạn ngay cả sau khi ứng dụng đã bị đóng.
+Có. Bật "Lưu hàng đợi phát lại" và "Lưu vị trí phát lại" trong Cài đặt > Trình phát âm thanh > Chung, và widget sẽ tiếp tục phát từ vị trí cuối cùng của bạn ngay cả sau khi ứng dụng đã bị đóng.
 {{% /ls-details %}}
 
 {{% ls-details title="Widget có sẵn trên iPad không?" closed="true" %}}

@@ -128,7 +128,7 @@ Hvis du allerede bruker den blå appen med Premium aktivert, er det **ikke nødv
 
 Når du skriver inn pålogging og passord, viser applikasjonen **den offisielle autorisasjonssiden levert av skytjenesten** selv, og hele autorisasjonsprosessen skjer utenfor Evermusic. Skyleverandøren sender deretter en **auth-token** tilbake til appen etter vellykket autorisasjon, og den tokenen brukes til å gjøre alle påfølgende API-kall — Evermusic ser aldri de virkelige legitimasjonsdataene dine.<br><br>
 
-En auth-token er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring på vegne av deg. Tokenen lagres på enheten din i **Apples sikre systemlagring (Keychain)**, som er kryptert i ro og beskyttet av enhetens passode eller biometrisk lås. Du kan laste ned filer fra enhver tilkoblet skytjeneste til enheten din; disse filene plasseres i appens **Documents**-katalog, der du kan administrere eller fjerne dem når som helst ved hjelp av den innebygde filbehandleren.<br><br>
+En auth-token er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring på vegne av deg. Tokenen lagres på enheten din i **Apples sikre systemlagring (Keychain)**, som er kryptert i ro og beskyttet av enhetens passode eller biometrisk lås. Du kan laste ned filer fra enhver tilkoblet skytjeneste til enheten din; disse filene plasseres i appens **Dokumenter**-katalog, der du kan administrere eller fjerne dem når som helst ved hjelp av den innebygde filbehandleren.<br><br>
 
 Applikasjonen **deler ingen informasjon** fra de tilkoblede skykontoene dine med Everappz, annonsører eller noen tredjepart. Du kan tilbakekalle tilgang til skykontoen din når som helst ved å åpne kontoinnstillingssiden i nettleseren din. For å tilbakekalle en auth-token, logg inn på skykontoen din på nettet, naviger til siden for sikkerhet eller tilkoblede apper, og fjern oppføringen for Evermusic.<br><br>
 
@@ -164,7 +164,7 @@ Appen analyserer spillelistefilen, finner hvert referert spor i lagringen din og
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan eksporterer jeg en spilleliste til M3U, CSV eller TXT?" closed="true" %}}
-**Åpne spillelisten, trykk på '...'-menyen og velg 'Eksporter sangliste' — du kan lagre resultatet som M3U, M3U8, CSV eller TXT.**<br><br>
+**Åpne spillelisten, trykk på '...'-menyen og velg 'Eksporter liste' — du kan lagre resultatet som M3U, M3U8, CSV eller TXT.**<br><br>
 
 Samme handling er også tilgjengelig for album, artister, sjangre, Nylige-listen og Favoritter-listen. Bruk M3U for reimport til andre spillere, CSV for regneark og TXT for en enkel, menneskelig lesbar kopi.<br><br>
 
@@ -182,7 +182,7 @@ Hver tilkobling bruker **offisiell SDK eller åpen protokoll** for tjenesten, me
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kobler jeg en NAS til Evermusic via SMB?" closed="true" %}}
-**For å koble en NAS via SMB, trykk 'Koble til en skytjeneste' → SMB, skriv inn `smb://<ip-address>/<shared-folder>`, pålogging og passord, og trykk deretter Ferdig.**<br><br>
+**For å koble en NAS via SMB, trykk 'Koble til skylagring' → SMB, skriv inn `smb://<ip-address>/<shared-folder>`, pålogging og passord, og trykk deretter Ferdig.**<br><br>
 
 Både iPhone / iPad / Mac og NAS-en må være på samme lokale nettverk. Samme flyt fungerer for Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule og enhver annen enhet som eksponerer en SMB-deling — inkludert Windows og macOS-fildeling.<br><br>
 
@@ -190,7 +190,7 @@ Både iPhone / iPad / Mac og NAS-en må være på samme lokale nettverk. Samme f
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kobler jeg en WebDAV-server til Evermusic?" closed="true" %}}
-**For å koble en WebDAV-server, trykk 'Koble til en skytjeneste' → WebDAV, skriv inn URL-en i formen `http://server` eller `https://server`, pålogging og passord, og trykk deretter Ferdig.**<br><br>
+**For å koble en WebDAV-server, trykk 'Koble til skylagring' → WebDAV, skriv inn URL-en i formen `http://server` eller `https://server`, pålogging og passord, og trykk deretter Ferdig.**<br><br>
 
 Dette fungerer med Synology WebDAV Server, QNAP, Nextcloud, ownCloud og de fleste andre WebDAV-implementeringer. Bruk HTTPS når serveren din har et gyldig sertifikat for å holde trafikken kryptert.<br><br>
 
@@ -200,10 +200,10 @@ Dette fungerer med Synology WebDAV Server, QNAP, Nextcloud, ownCloud og de flest
 {{% ls-details title="Støtter Evermusic Plex, Jellyfin, Emby, Subsonic og Navidrome?" closed="true" %}}
 **Ja — Evermusic kobler seg naturlig til Plex Media Server, Jellyfin, Emby, Subsonic og Navidrome**, slik at du kan strømme det selvdriftede musikkbiblioteket ditt direkte fra noen av dem uten å eksponere den underliggende fildelingen.<br><br>
 
-- **Plex Media Server** — trykk **Koble til en skytjeneste → Plex**, logg inn med Plex-kontoen din og velg en server. Plex-servere på samme lokale nettverk oppdages også automatisk i delen **Tilgjengelige enheter**.<br>
-- **Jellyfin** (åpen kildekode) — trykk **Koble til en skytjeneste → Jellyfin**, skriv inn serverens URL (noe som `http://server-ip:8096`) og legitimasjon.<br>
-- **Emby** (kommersiell) — trykk **Koble til en skytjeneste → Emby** og skriv inn serverens URL og pålogging.<br>
-- **Subsonic og Subsonic-kompatible servere** — trykk **Koble til en skytjeneste → Subsonic**, skriv inn serverens URL og legitimasjon. Samme API-bane fungerer med **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** og **Ampache**.<br><br>
+- **Plex Media Server** — trykk **Koble til skylagring → Plex**, logg inn med Plex-kontoen din og velg en server. Plex-servere på samme lokale nettverk oppdages også automatisk i delen **Tilgjengelige enheter**.<br>
+- **Jellyfin** (åpen kildekode) — trykk **Koble til skylagring → Jellyfin**, skriv inn serverens URL (noe som `http://server-ip:8096`) og legitimasjon.<br>
+- **Emby** (kommersiell) — trykk **Koble til skylagring → Emby** og skriv inn serverens URL og pålogging.<br>
+- **Subsonic og Subsonic-kompatible servere** — trykk **Koble til skylagring → Subsonic**, skriv inn serverens URL og legitimasjon. Samme API-bane fungerer med **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** og **Ampache**.<br><br>
 
 Når tilkoblet, vises hver server ved siden av skykontoene dine i Tilkoblinger-skjermen. Du kan bla etter Artister, Album, Sjangre og Spillelister; laste ned spor for frakoblet avspilling; sette dem i kø i lydspilleren; og legge dem inn i Evermusics globale Musikkbibliotek slik at de vises i visningene dine for Artister / Album / Sjangre / Komponister — alt uten å forlate appen.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Når tilkoblet, vises hver server ved siden av skykontoene dine i Tilkoblinger-s
 {{% ls-details title="Hvordan overfører jeg musikk til Evermusic fra datamaskinen min?" closed="true" %}}
 **Du kan overføre musikk til Evermusic via SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive eller via iTunes / Finder-fildeling — enhver metode som eksponerer filene til enheten din fungerer.**<br><br>
 
-For å koble en datamaskin ved hjelp av **SMB**-protokollen, trykk **Koble til en skytjeneste → SMB**. Skriv inn datamaskinens IP-adresse og det delte mappenavnet i URL-feltet ved hjelp av formatet `smb://computer-ip-address/shared-folder-name`, skriv inn pålogging og passord, og trykk deretter **Ferdig**. Hvis tilkoblingen er vellykket, vil delingen vises i **Skytjenester**-delen av Tilkoblinger-skjermen.<br><br>
+For å koble en datamaskin ved hjelp av **SMB**-protokollen, trykk **Koble til skylagring → SMB**. Skriv inn datamaskinens IP-adresse og det delte mappenavnet i URL-feltet ved hjelp av formatet `smb://computer-ip-address/shared-folder-name`, skriv inn pålogging og passord, og trykk deretter **Ferdig**. Hvis tilkoblingen er vellykket, vil delingen vises i **Skylagring**-delen av Tilkoblinger-skjermen.<br><br>
 
 [Fullstendig opplæring: overfør filer fra datamaskinen til iPhone via SMB-protokollen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -256,13 +256,13 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 {{% ls-details title="Hvordan bruker jeg lydequalizer i Evermusic?" closed="true" %}}
 **Åpne lydspillerskjermen, trykk på equalizer-ikonet, slå på equalizeren og velg enten en forhåndsinnstilling eller flytt glidebrytere for å bygge din egen.**<br><br>
 
-- Åpne **Lydspiller**-skjermen ved å trykke på «Spiller nå»-linjen.<br>
-- Trykk på **Equalizer**-ikonet på den nedre verktøylinjen.<br>
+- Åpne **Lydavspiller**-skjermen ved å trykke på «Spiller nå»-linjen.<br>
+- Trykk på **Lydequalizer**-ikonet på den nedre verktøylinjen.<br>
 - Veksle bryteren øverst til høyre på equalizerskjermen for å aktivere den.<br>
-- Velg én av de tilgjengelige forhåndsinnstillingene — **Rock, Pop, Dans, Disco, Klassisk, Jazz, Hip-Hop** og mer — eller dra båndsglidebrytere for å bygge din egen forhåndsinnstilling.<br>
+- Velg én av de tilgjengelige forhåndsinnstillingene — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** og mer — eller dra båndsglidebrytere for å bygge din egen forhåndsinnstilling.<br>
 - Trykk **Lagre** for å lagre en egendefinert forhåndsinnstilling under et valgfritt navn.<br><br>
 
-Evermusic støtter en 10-bands equalizer med justerbar forsterkning per band og en mastervolumkontroll. Hvis du opplever kompatibilitetsproblemer med equalizer og crossfade sammen på iOS 17.0–17.6, bytt lydprosessoren til **CoreAudio** i **Innstillinger → Lydspiller → Generelt**. Equalizeren er også tilgjengelig på **CarPlay** og under **AirPlay / Chromecast**-avspilling.<br><br>
+Evermusic støtter en 10-bands equalizer med justerbar forsterkning per band og en mastervolumkontroll. På iPhone og iPad med iOS 17.0–17.6 kan equalizeren og crossfade ikke brukes samtidig på grunn av et kjent iOS-problem: når du slår på den ene, slås den andre av. Selve equalizeren fungerer med begge avspillingsmotorene (**Innstillinger → Lydavspiller → Generelt → Avspillingsmotor**). Equalizeren er også tilgjengelig på **CarPlay** og under **AirPlay / Chromecast**-avspilling.<br><br>
 
 [Fullstendig opplæring: bruke lydequalizer på iPhone, iPad, Mac med Evermusic og Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,56 +270,56 @@ Evermusic støtter en 10-bands equalizer med justerbar forsterkning per band og 
 {{% ls-details title="Støtter Evermusic gapless avspilling?" closed="true" %}}
 **Ja — Evermusic støtter ekte gapless avspilling**, ideelt for klassisk musikk, live-opptak, DJ-miks og konseptalbum.<br><br>
 
-Aktiver det i **Innstillinger → Lydspiller → Gapless avspilling**. Hvis du støter på problemer, bytt lydprosessoren til **CoreAudio** i **Innstillinger → Lydspiller → Generelt**, siden gapless oppfører seg forskjellig mellom AVFoundation- og CoreAudio-backends. Merk at gapless ikke kan brukes sammen med crossfade — velg det som passer best for albumet du lytter til.
+Aktiver det i **Innstillinger → Lydavspiller → Gapless avspilling**. Gapless avspilling fungerer bare med avspillingsmotoren **Lydeffekter** (**Innstillinger → Lydavspiller → Generelt**); når du slår på gapless, bytter appen automatisk til Lydeffekter. Merk at gapless ikke kan brukes sammen med crossfade — velg det som passer best for albumet du lytter til.
 {{% /ls-details %}}
 
 {{% ls-details title="Støtter Evermusic crossfade-avspilling?" closed="true" %}}
 **Ja — Evermusic støtter crossfade-avspilling** slik at neste spor begynner å blandes inn før det gjeldende avsluttes.<br><br>
 
-Åpne **Innstillinger → Lydspiller → Crossfade-avspilling** og velg hvor mange sekunders overlapp du vil ha. Crossfade er ikke tilgjengelig for AirPlay- eller Google Chromecast-utgang. Hvis crossfade og equalizeren ikke fungerer sammen på iOS 17.0–17.6, bytt lydprosessoren til **CoreAudio**.
+Åpne **Innstillinger → Lydavspiller → Kryssfading ved avspilling** og velg hvor mange sekunders overlapp du vil ha. Crossfade er ikke tilgjengelig for AirPlay- eller Google Chromecast-utgang. Crossfade fungerer bare med avspillingsmotoren **Standard**, så når du slår det på, bytter motoren til Standard. På iPhone og iPad med iOS 17.0–17.6 kan crossfade og equalizeren ikke brukes samtidig.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan endrer jeg avspillingshastigheten i Evermusic?" closed="true" %}}
 **Åpne lydspilleren, trykk på hastighetskontrollen og dra glidebryteren — eller bruk presisjonsglidebryteren for fine justeringer ned til 0,05×-trinn.**<br><br>
 
-Du kan også endre standardhastigheten i **Innstillinger → Lydspiller → Avspillingshastighet**. For høyere hastigheter, bytt **Lydtonealgoritme** til **Spectral** eller **Varispeed** for å velge lydprofilen du foretrekker.
+Du kan også endre standardhastigheten i **Innstillinger → Lydavspiller → Avspillingshastighet**. For høyere hastigheter, bytt **Algoritme for tonehøyde** til **Spectral** eller **Varispeed** for å velge lydprofilen du foretrekker.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan setter jeg en sovtimer i Evermusic?" closed="true" %}}
-**Åpne Innstillinger → Lydspiller → Sovtimer, slå den på og velg hvor lenge du vil at musikken skal spille før den stopper.**<br><br>
+**Åpne Innstillinger → Lydavspiller → Søvntimer, slå den på og velg hvor lenge du vil at musikken skal spille før den stopper.**<br><br>
 
-Du kan også aktivere **Sovtimer**-knappen direkte på lydspillerskjermen ved å legge den til via **Innstillinger → Lydspiller → Personalisering → Hovedskjermhandlinger**. Trykk på konfigurasjons-ikonet øverst til høyre på Sovtimer-skjermen for å aktivere presise minutt-for-minutt-justeringer.
+Du kan også aktivere **Søvntimer**-knappen direkte på lydspillerskjermen ved å legge den til via **Innstillinger → Lydavspiller → Personalisering → Handlinger på hovedskjermen**. Trykk på konfigurasjons-ikonet øverst til høyre på Søvntimer-skjermen for å aktivere presise minutt-for-minutt-justeringer.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg frakoblet modus i Evermusic?" closed="true" %}}
-**Koble til en skytjeneste, finn en musikkmappe, trykk 'Flere handlinger → Aktivere offline-modus' — mappen og eventuelle nye filer som legges til den, lastes automatisk ned til Lokale filer → Offline-mapper.**<br><br>
+**Koble til en skytjeneste, finn en musikkmappe, trykk 'Flere handlinger → Aktiver offline-modus' — mappen og eventuelle nye filer som legges til den, lastes automatisk ned til Lokale filer → Offline-mapper.**<br><br>
 
 - **Koble til en skytjeneste:** åpne **Tilkoblinger**, trykk **Koble til skylagring** og følg instruksjonene.<br>
 - **Naviger** til musikkمapen din.<br>
-- Trykk **'...'** ved siden av mappenavnet og velg **Aktivere offline-modus**.<br>
+- Trykk **'...'** ved siden av mappenavnet og velg **Aktiver offline-modus**.<br>
 - Mappen vises i **Lokale filer → Offline-mapper**.<br>
-- Konfigurer skannefrekvensen i **Innstillinger → Filbehandling → Offline-mapper → Tidsintervall**.<br>
+- Konfigurer skannefrekvensen i **Innstillinger → Filbehandler → Synkroniseringsintervall for offline-mapper**.<br>
 - For å synkronisere manuelt, åpne **Innstillinger → Filbehandling → Offline-mapper → Synkroniserte offline-mapper**, trykk **'...'** og velg **Start synkronisering**.<br><br>
 
 [Les mer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan laster jeg ned musikk fra skylagring i Evermusic?" closed="true" %}}
-**Åpne den tilkoblede skytjenesten, bla til en mappe, trykk '...' → Velge, velg filene, og trykk deretter Last ned — de lagres til Lokale filer for frakoblet avspilling.**<br><br>
+**Åpne den tilkoblede skytjenesten, bla til en mappe, trykk '...' → Velg, velg filene, og trykk deretter Last ned — de lagres til Lokale filer for frakoblet avspilling.**<br><br>
 
 Før du kan laste ned musikk og lytte frakoblet, må du koble til minst én skykonto. Åpne **Tilkoblinger**-skjermen og legg til kontoen din — når tilkoblet kan du laste ned hva som helst fra den tjenesten.<br><br>
 
 **For å laste ned musikk fra skyen:**<br>
 - Åpne den tilkoblede skytjenesten fra **Tilkoblinger**-skjermen.<br>
 - Naviger inne i mappen som inneholder musikken du vil laste ned.<br>
-- Trykk **'...'**-knappen øverst til høyre og velg **Velge**.<br>
+- Trykk **'...'**-knappen øverst til høyre og velg **Velg**.<br>
 - Velg filene du vil laste ned og trykk **Last ned**-knappen nederst på skjermen.<br>
 - Spor fremdrift i **Lokale filer → Overføringskø**.<br><br>
 
 **For å aktivere frakoblet modus for en artist, album, spilleliste eller sjanger:**<br>
 - Åpne **Artist / Album / Spilleliste / Sjanger**-skjermen.<br>
-- Trykk **Frakoblet modus**-avmerkingsboksen under omslaget.<br>
-- Den nedlastede samlingen vises i **Frakoblet musikk**-delen av musikkbiblioteket ditt, og nylig tillagte spor lastes ned automatisk.<br><br>
+- Trykk **Offline-modus**-avmerkingsboksen under omslaget.<br>
+- Den nedlastede samlingen vises i **Offline-musikk**-delen av musikkbiblioteket ditt, og nylig tillagte spor lastes ned automatisk.<br><br>
 
 Du kan konfigurere nedlastingshastighet, parallelle oppgaver, nettverkstype (kun Wi-Fi eller Wi-Fi + Mobildata) og bakgrunnsoverføringer i **Innstillinger → Filbehandling**.<br><br>
 
@@ -336,21 +336,21 @@ Frakoblet innhold ligger under **Lokale filer** og fortsetter å fungere i flymo
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan spiller jeg av musikk lagret lokalt på iPhone eller Mac?" closed="true" %}}
-**Åpne Lokale filer, bla til 'Filer på denne iPhone' (eller 'Filer på denne Mac'), trykk 'Åpne filer...' eller 'Åpne mappe...', og velg lydfilene eller mappen du vil spille av.**<br><br>
+**Åpne Lokale filer, bla til 'Filer på denne iPhone' (eller 'Filer på denne Mac'), trykk 'Åpne filene...' eller 'Åpne en mappe...', og velg lydfilene eller mappen du vil spille av.**<br><br>
 
 Appen skanner utvalget, legger filene til spillerkøen og spiller dem av direkte fra den opprinnelige plasseringen — ingen kopiering nødvendig.<br><br>
 
-**Legg til en mappe i favoritter for rask tilgang:** åpne **Lokale filer → Hurtigtilgang → Favoritter**, trykk **'...' → Legg til mappe** og velg mappen. Den vises i **Favorittfiler** slik at du ikke trenger å gjenta utvalget hver gang.<br><br>
+**Legg til en mappe i favoritter for rask tilgang:** åpne **Lokale filer → Rask tilgang → Favoritter**, trykk **'...' → Legg til mappe** og velg mappen. Den vises i **Favorittfiler** slik at du ikke trenger å gjenta utvalget hver gang.<br><br>
 
-**Importer lokale filer til musikkbiblioteket:** åpne **Musikkbibliotek**, trykk **'...' → +** (Legg til musikk), velg **Lokale filer → Filer på denne iPhone → Åpne filer...** og bekreft. Metadataleseren organiserer dem etter artist, album, sjanger og komponist.<br><br>
+**Importer lokale filer til musikkbiblioteket:** åpne **Bibliotek**, trykk **'...' → +** (Legg til musikk), velg **Lokale filer → Filer på denne iPhone → Åpne filene...** og bekreft. Metadataleseren organiserer dem etter artist, album, sjanger og komponist.<br><br>
 
-**Legg til lokale filer i en spilleliste:** åpne **Spillelister**, trykk **'...' → +** (Ny spilleliste), gi den et navn, og velg på **Legg til sanger**-skjermen **Lokale filer → Filer på denne iPhone → Åpne filer...**.<br><br>
+**Legg til lokale filer i en spilleliste:** åpne **Spillelister**, trykk **'...' → +** (Ny spilleliste), gi den et navn, og velg på **Legg til sanger**-skjermen **Lokale filer → Filer på denne iPhone → Åpne filene...**.<br><br>
 
 [Les mer](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan importerer jeg musikk fra iTunes eller Apple Music til Evermusic?" closed="true" %}}
-**Åpne Musikkbibliotek → iTunes-musikk for å bla gjennom det lokale Apple Music / iTunes-biblioteket ditt.**<br><br>
+**Åpne Bibliotek → iTunes-musikk for å bla gjennom det lokale Apple Music / iTunes-biblioteket ditt.**<br><br>
 
 DRM-beskyttede Apple Music-strømmespor kan ikke importeres på grunn av Apple-begrensninger; bare filer du eier (kjøpt fra iTunes Store, ripet fra CD-er eller lagt til fra din egen samling) kan kopieres. For å eksportere fulle samlinger til Lokale filer kreves Premium.<br><br>
 
@@ -358,20 +358,20 @@ DRM-beskyttede Apple Music-strømmespor kan ikke importeres på grunn av Apple-b
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg gjenoppta en spilleliste eller album fra der jeg slapp?" closed="true" %}}
-**Aktiver Lagre lydspillertilstand i Innstillinger → Lydspiller → Generelt, og trykk deretter Fortsett avspilling øverst på en spilleliste eller et album for å gjenoppta fra den nøyaktige siste posisjonen.**<br><br>
+**Aktiver Lagre avspillingskø i Innstillinger → Lydavspiller → Generelt, og trykk deretter Fortsett avspillingen øverst på en spilleliste eller et album for å gjenoppta fra den nøyaktige siste posisjonen.**<br><br>
 
-Sørg først for at **Lagre lydspillertilstand** er aktivert i **Innstillinger → Lydspiller → Generelt**. Du vil kanskje også slå på **Lagre avspillingsposisjon** slik at posisjonen inne i hvert enkelt spor også huskes. Med begge alternativene aktivert, når du bytter til en annen spilleliste, album, artist, sjanger eller mappe og deretter kommer tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: **Søk**, **Fortsett avspilling**, **Spill alle** og **Bland alle**.<br><br>
+Sørg først for at **Lagre avspillingskø** er aktivert i **Innstillinger → Lydavspiller → Generelt**. Du vil kanskje også slå på **Lagre avspillingsposisjon** slik at posisjonen inne i hvert enkelt spor også huskes. Med begge alternativene aktivert, når du bytter til en annen spilleliste, album, artist, sjanger eller mappe og deretter kommer tilbake, vil du se fire handlinger på den øverste verktøylinjen under albumomslaget: **Søk**, **Fortsett avspillingen**, **Spill av alt** og **Bland alle**.<br><br>
 
-Trykk **Fortsett avspilling** for å gjenoppta spillelisten fra den siste lagrede tilstanden og medieposisjonen. Hvis du vil gjenopprette avspilling for en individuell fil i stedet for en hel samling, trykk på den bestemte filen — den starter på det nøyaktige sekundet du stoppet, inkludert riktig plate-, spor- og kapitelposisjon for flerdisks album og lydbøker.
+Trykk **Fortsett avspillingen** for å gjenoppta spillelisten fra den siste lagrede tilstanden og medieposisjonen. Hvis du vil gjenopprette avspilling for en individuell fil i stedet for en hel samling, trykk på den bestemte filen — den starter på det nøyaktige sekundet du stoppet, inkludert riktig plate-, spor- og kapitelposisjon for flerdisks album og lydbøker.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser jeg på sangtekster i Evermusic?" closed="true" %}}
-**Åpne den fullstendige lydspilleren, trykk '...' → Vis kommentarer, og sveip for å bytte mellom Kommentarer, Innebygde sangtekster og LRC-fil-modus.**<br><br>
+**Åpne den fullstendige lydspilleren, trykk '...' → Tekst, og sveip for å bytte mellom Kommentarer, Innebygde sangtekster og LRC-fil-modus.**<br><br>
 
 1. Begynn å spille et spor.<br>
 2. Åpne den fullstendige lydspilleren.<br>
 3. Trykk **'...'** øverst til høyre.<br>
-4. Velg **Vis kommentarer**.<br>
+4. Velg **Tekst**.<br>
 5. Sveip til høyre for å bytte mellom **Kommentarer**, **Innebygde sangtekster** og **LRC-fil**-modus.<br><br>
 
 **Modi:**<br>
@@ -389,7 +389,7 @@ CarPlay-grensesnittet inkluderer dedikerte faner for **Bibliotek**, **Tilkobling
 
 For å bruke CarPlay, sørg for at Siri er aktivert på iPhone, og koble deretter iPhone til kjøretøyet via **USB eller trådløs CarPlay**. Når bilen viser CarPlay-startskjermen, trykk på Evermusic-ikonet for å starte appen.<br><br>
 
-Du kan finjustere CarPlay-opplevelsen i **Innstillinger → CarPlay** — angi sorteringsalternativer for alle CarPlay-lister, velg om du skal bruke paginering på CarPlay-skjermen, endre gradientfargen på menyikonene, aktivere eller deaktivere bilder for raskere lasting på store biblioteker, og slå på **Pause avspilling ved tilkobling** for å unngå plutselig høy lyd i det øyeblikket iPhone kobles til bilen.<br><br>
+Du kan finjustere CarPlay-opplevelsen i **Innstillinger → CarPlay** — angi sorteringsalternativer for alle CarPlay-lister, velg om du skal bruke paginering på CarPlay-skjermen, endre fargevalget, aktivere eller deaktivere bilder for raskere lasting på store biblioteker. For å unngå plutselig høy lyd i det øyeblikket iPhone kobles til bilen, la **Innstillinger → Lydavspiller → Generelt → Gjenoppta når en enhet kobles til** være av (standard), slik at avspillingen ikke gjenopptas automatisk.<br><br>
 
 [Les hele veiledningen](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,29 +397,29 @@ Du kan finjustere CarPlay-opplevelsen i **Innstillinger → CarPlay** — angi s
 {{% ls-details title="Hvordan caster jeg musikk fra Evermusic til Google Chromecast eller AirPlay?" closed="true" %}}
 **På iPhone eller iPad, åpne lydspilleren, trykk på AirPlay- eller Chromecast-ikonet og velg høyttaleren eller TV-en din fra listen.**<br><br>
 
-Både AirPlay og Google Chromecast støttes på iOS. Knappene kan legges til på hovedspillerskjermen via **Innstillinger → Lydspiller → Personalisering → Hovedskjermhandlinger**. Crossfade er ikke tilgjengelig ved strømming til AirPlay eller Chromecast. AirPlay fungerer også innebygd på macOS via systemkontrollene.
+Både AirPlay og Google Chromecast støttes på iOS. Knappene kan legges til på hovedspillerskjermen via **Innstillinger → Lydavspiller → Personalisering → Handlinger på hovedskjermen**. Crossfade er ikke tilgjengelig ved strømming til AirPlay eller Chromecast. AirPlay fungerer også innebygd på macOS via systemkontrollene.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg Evermusic-widgets på iPhone-startskjermen eller låseskjermen?" closed="true" %}}
 **Aktiver widget-oppdateringer i Innstillinger → Widgets, trykk og hold startskjermen eller låseskjermen, trykk '+', søk etter 'Evermusic' og velg en widgetstørrelse.**<br><br>
 
-Widgeten viser det spillende sporet med omslag og grunnleggende kontroller. Siden widget-oppdateringer bruker en liten mengde energi, er **Aktiver widgets**-bryteren av som standard — slå den bare på hvis du aktivt bruker widgets. Se [Navigasjonsveiledningen](/docs/guide/evermusic/evermusic-guide-navigation/) for mer om startskjerm- og låseskjermintegrering.
+Widgeten viser det spillende sporet med omslag og grunnleggende kontroller. Siden widget-oppdateringer bruker en liten mengde energi, er **Aktiver widgeter**-bryteren av som standard — slå den bare på hvis du aktivt bruker widgets. Se [Navigasjonsveiledningen](/docs/guide/evermusic/evermusic-guide-navigation/) for mer om startskjerm- og låseskjermintegrering.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer jeg MP3-tagger fra Evermusic?" closed="true" %}}
-**Trykk '...' på et spor og velg Redigere lydtagger for å åpne den innebygde tagredigereren — du kan endre tittel, artist, album, år, sjanger, sangtekster, albumomslag og mer.**<br><br>
+**Trykk '...' på et spor og velg Rediger lydtagger for å åpne den innebygde tagredigereren — du kan endre tittel, artist, album, år, sjanger, sangtekster, albumomslag og mer.**<br><br>
 
-Du kan finjustere redigereren i **Innstillinger → Lydtagredigerer** — inkludert albumomslag-skalering, om endringer skrives tilbake til skyfiler, og hvilke knapper som vises på redigererens hovedskjerm. For batchredigering av mange filer på én gang, installer ledsagersappen vår **Evertag**, designet spesifikt for tagredigering og biblioteksopprydding. [Lær mer om Evertag](/products/evertag/).
+Du kan finjustere redigereren i **Innstillinger → Lydtaggredigerer** — inkludert albumomslag-skalering, om endringer skrives tilbake til skyfiler, og hvilke knapper som vises på redigererens hovedskjerm. For batchredigering av mange filer på én gang, installer ledsagersappen vår **Evertag**, designet spesifikt for tagredigering og biblioteksopprydding. [Lær mer om Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan fikser jeg manglende albumomslag i Evermusic?" closed="true" %}}
 **Åpne Innstillinger → Bibliotek → Albumomslag, aktiver 'Last inn albumomslag for nettfiler' og 'Søk i mappen', og velg deretter høyere omslags­kvalitet om nødvendig — appen henter innebygd grafikk fra skyfilene dine og bruker JPEG / PNG-bilder lagret ved siden av lydfilene dine når det ikke finnes noe innebygd omslag.**<br><br>
 
-Du kan også velge albumomslagskvalitet og trykke **Slett alle** for å tømme omslags­bufferen og tvinge en oppdatering. For å erstatte et spesifikt omslag manuelt, trykk **'...' → Rediger bilde** på albumet, spillelisten eller sporet og velg et nytt bilde fra fotobiblioteket ditt, Filer-appen eller én av de tilkoblede skytjenestene dine. For dypere kontroll over grafikken lagret inne i selve lydfilen, bruk **Redigere lydtagger** eller ledsagersappen vår **Evertag**.
+Du kan også velge albumomslagskvalitet og trykke **Slett alle** for å tømme omslags­bufferen og tvinge en oppdatering. For å erstatte et spesifikt omslag manuelt, trykk **'...' → Rediger bilde** på albumet, spillelisten eller sporet og velg et nytt bilde fra fotobiblioteket ditt, Filer-appen eller én av de tilkoblede skytjenestene dine. For dypere kontroll over grafikken lagret inne i selve lydfilen, bruk **Rediger lydtagger** eller ledsagersappen vår **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan vurderer jeg sanger i Evermusic?" closed="true" %}}
-**Åpne lydspilleren eller '...'-menyen for et spor, velg Redigere lydtagger og sett deretter en vurdering fra 1 til 5 stjerner — vurderinger lagres i filens metadata og følger den på tvers av enheter.**<br><br>
+**Åpne lydspilleren eller '...'-menyen for et spor, velg Rediger lydtagger og sett deretter en vurdering fra 1 til 5 stjerner — vurderinger lagres i filens metadata og følger den på tvers av enheter.**<br><br>
 
 Du kan sortere album, spillelister og musikkbiblioteket etter vurdering, slik at høyt vurderte spor havner øverst. Vurderinger er også lesbare i andre tagredigerere og musikkspillere som støtter standard vurderingstag.
 {{% /ls-details %}}
@@ -433,13 +433,13 @@ Aktiver **Samtidig redigering** i **Innstillinger → Bibliotek → Favoritter**
 {{% ls-details title="Hvordan ser jeg nylig avspilte sanger?" closed="true" %}}
 **Åpne Musikkbibliotek → Nylige for å se en liste over hvert spor du nylig har spilt av; du kan slette listen eller eksportere den til M3U, CSV eller TXT.**<br><br>
 
-Endre hvor mange oppføringer listen beholder via **Innstillinger → Bibliotek → Nylige → Endre listestørrelse**. Bruk **Slett liste** for å tømme historikken hvis du vil ha en ny start, eller **Eksporter sangliste** for å beholde et arkiv av lyttehistorikken din.
+Endre hvor mange oppføringer listen beholder via **Innstillinger → Bibliotek → Nylige → Antall elementer i listen**. Bruk **Slett liste** for å tømme historikken hvis du vil ha en ny start, eller **Eksporter liste** for å beholde et arkiv av lyttehistorikken din.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan sletter jeg en sang fra Evermusic uten å slette den fra skylagringen?" closed="true" %}}
-**På et spor, trykk '...' → Slett fra Musikkbibliotek — dette fjerner sangen fra biblioteks­databasen din, men lar filen være urørt i skylagring og Lokale filer.**<br><br>
+**På et spor, trykk '...' → Slett fra biblioteket — dette fjerner sangen fra biblioteks­databasen din, men lar filen være urørt i skylagring og Lokale filer.**<br><br>
 
-For å fjerne filen fra skyen eller den lokale enheten, velg **Slett fra skytjeneste** eller **Slett fil** i stedet. Disse handlingene kan ikke angres, så vær forsiktig når du har flere filer valgt.
+For å fjerne filen fra skyen eller den lokale enheten, velg **Slett fra skylagring** eller **Slett fil** i stedet. Disse handlingene kan ikke angres, så vær forsiktig når du har flere filer valgt.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan sikkerhetskopierer og gjenoppretter jeg Evermusic musikkbiblioteket?" closed="true" %}}
@@ -463,27 +463,27 @@ Livslange kjøp i appen er ikke abonnementer og trenger ikke avbrytes. For refus
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan beskytter jeg Evermusic med en adgangskode?" closed="true" %}}
-**Åpne Innstillinger → Adgangskode, trykk Aktiver og velg en 4-sifret kode — du vil bli bedt om å skrive den inn hver gang appen starter.**<br><br>
+**Åpne Innstillinger → Kode, trykk Slå på kode og velg en 4-sifret kode — du vil bli bedt om å skrive den inn hver gang appen starter.**<br><br>
 
 Evermusic bruker en fast 4-sifret numerisk adgangskode. Adgangskoden hindrer alle med tilgang til enheten din i å åpne Evermusic og bla gjennom de tilkoblede skykontoene, nedlastede filene og biblioteket. Kombiner det med iOS Face ID / Touch ID på enheten for ekstra beskyttelse.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg mørk modus i Evermusic?" closed="true" %}}
-**Åpne Innstillinger → Personalisering → Fargevalg og velg deretter Mørk, Lys eller Standard (som følger systemutseendet ditt).**<br><br>
+**Åpne Innstillinger → Personalisering → Fargevalg og velg deretter Mørk, Lys eller Automatisk (som følger systemutseendet ditt).**<br><br>
 
 Du kan også velge alternative appikoner i **Innstillinger → Personalisering → Applikasjonikon** (Premium), og velge et uskarp albumomslag som appbakgrunn under **Bakgrunnsstil**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan frigjør jeg lagringsplass brukt av Evermusic?" closed="true" %}}
-**Åpne Innstillinger → Filbehandling → Slett midlertidige filer og Innstillinger → Bibliotek → Albumomslag → Slett alle for å tømme buffere; bruk Lokale filer for å slette nedlastet musikk du ikke lenger trenger.**<br><br>
+**Åpne Innstillinger → Filbehandler → Midlertidige filer → Slett alle og Innstillinger → Bibliotek → Albumomslag → Slett alle for å tømme buffere; bruk Lokale filer for å slette nedlastet musikk du ikke lenger trenger.**<br><br>
 
-Du kan også fjerne individuelle frakoblede mapper i **Innstillinger → Filbehandling → Synkroniserte offline-mapper → '...' → Deaktiver frakoblet modus**, som sletter de lokale kopiene. Kun-strømmings-innhold bruker ingen lagring i det hele tatt.
+Du kan også fjerne individuelle frakoblede mapper i **Innstillinger → Filbehandler → Synkroniserte offline-mapper → '...' → Deaktiver offline-modus**, som sletter de lokale kopiene. Kun-strømmings-innhold bruker ingen lagring i det hele tatt.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor synkroniseres ikke skymusikken min i Evermusic?" closed="true" %}}
-**De fleste synkroniseringsproblemer skyldes en utløpt auth-token, bakgrunning av appen eller ingen aktiv internettforbindelse — åpne Tilkoblinger, re-autoriser tjenesten, og kjør deretter synkronisering manuelt fra Innstillinger → Bibliotek → Online synkronisering.**<br><br>
+**De fleste synkroniseringsproblemer skyldes en utløpt auth-token, bakgrunning av appen eller ingen aktiv internettforbindelse — åpne Tilkoblinger, re-autoriser tjenesten, og kjør deretter synkronisering manuelt fra Innstillinger → Bibliotek → Skanning av skylagring.**<br><br>
 
-Online synkronisering kjører bare når appen er i forgrunnen, så synkronisering av et stort bibliotek kan ta en stund. For å fremskynde det, hold Evermusic åpen, koble enheten til strøm og aktiver **Innstillinger → Skjerm → Alltid aktiv**. For svært store biblioteker, kjør synkronisering på skrivebordsversjonen av appen og overfør resultatet til iOS ved hjelp av **Sikkerhetskopiering og gjenoppretting**.
+Online synkronisering kjører bare når appen er i forgrunnen, så synkronisering av et stort bibliotek kan ta en stund. For å fremskynde det, hold Evermusic åpen, koble enheten til strøm og aktiver **Innstillinger → Vindu → Forhindre skjermlås**. For svært store biblioteker, kjør synkronisering på skrivebordsversjonen av appen og overfør resultatet til iOS ved hjelp av **Sikkerhetskopiering og gjenoppretting**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kontakter jeg Evermusic-support?" closed="true" %}}
@@ -501,23 +501,23 @@ Søk er lokalt og fungerer fullstendig frakoblet mot biblioteksdatabasen din, sl
 {{% ls-details title="Kan jeg spille av lydbøker eller podkaster med Evermusic?" closed="true" %}}
 **Ja — Evermusic spiller av enhver lydbok- eller podkastfil lagringen din inneholder i et støttet format (MP3, M4A, M4B, AAC, WAV, AIFF og andre), med bokmerker, variabel avspillingshastighet og sovtimer for å lytte ved sengetid.**<br><br>
 
-Bruk **Bokmerker** for å markere interessante posisjoner, aktiver **Lagre avspillingsposisjon** i **Innstillinger → Lydspiller → Generelt** slik at appen husker hvor du stoppet, og legg til **Avspillingshastighet** på spillerens hovedskjerm for rask 1,25× / 1,5× / 2×-kontroll. Lange lydbokkapitler og `.m4b`-filer med kapitelmarkører støttes fullt ut.
+Bruk **Bokmerker** for å markere interessante posisjoner, aktiver **Lagre avspillingsposisjon** i **Innstillinger → Lydavspiller → Generelt** slik at appen husker hvor du stoppet, og legg til **Hastighet** på spillerens hovedskjerm for rask 1,25× / 1,5× / 2×-kontroll. Lange lydbokkapitler og `.m4b`-filer med kapitelmarkører støttes fullt ut.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan bokmerker jeg en bestemt posisjon i et spor eller en lydbok?" closed="true" %}}
 **Åpne lydspilleren og trykk Legg til bokmerke-knappen for å lagre gjeldende avspillingsposisjon — bokmerker vises i sporets '...'-meny under Bokmerker.**<br><br>
 
-Aktiver **Legg til bokmerke**-handlingen i **Innstillinger → Lydspiller → Personalisering → Hovedskjermhandlinger** for å plassere knappen direkte på spilleren. Bokmerker lagres per spor og vedvarer mellom øktene, noe som gjør dem ideelle for lydbøker, forelesninger og lange DJ-miks.
+Aktiver **Legg til bokmerke**-handlingen i **Innstillinger → Lydavspiller → Personalisering → Handlinger på hovedskjermen** for å plassere knappen direkte på spilleren. Bokmerker lagres per spor og vedvarer mellom øktene, noe som gjør dem ideelle for lydbøker, forelesninger og lange DJ-miks.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer Evermusic med Bluetooth-hodetelefoner, AirPods og eksterne DAC-er?" closed="true" %}}
 **Ja — Evermusic spiller av gjennom enhver lydutgang iPhone, iPad eller Mac kan bruke: innebygde høyttalere, kablede hodetelefoner, Bluetooth-enheter (AirPods, Beats, Sony, Bose osv.) og USB / Lightning DAC-er.**<br><br>
 
-For Hi-Res-utgang til en ekstern DAC, bytt lydprosessoren til **CoreAudio** i **Innstillinger → Lydspiller → Generelt** og velg passende **Lydutgangs-samplingsfrekvens** og antall kanaler. AirPods' stilkkontroller (spill/pause, neste/forrige) fungerer som forventet, og låseskjermkontrollene kan tilpasses i **Innstillinger → Lydspiller → Personalisering → Avspillingskontroller på låseskjermen**.
+For Hi-Res-utgang til en ekstern DAC, bytt avspillingsmotoren til **Lydeffekter** i **Innstillinger → Lydavspiller → Generelt** og velg passende **Samplingsfrekvens for lydutgang** og antall kanaler. AirPods' stilkkontroller (spill/pause, neste/forrige) fungerer som forventet, og låseskjermkontrollene kan tilpasses i **Innstillinger → Lydavspiller → Personalisering → Avspillingskontroller på låseskjermen**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan bruker jeg en USB-minnepinne eller SD-kort med Evermusic på iPhone eller iPad?" closed="true" %}}
-**Koble stasjonen til iPhone eller iPad via Lightning-til-USB eller USB-C-adapteren, og i Evermusic åpner du Lokale filer → Filer på denne iPhone → Åpne mappe, navigerer til stasjonen og velger musikkmappen.**<br><br>
+**Koble stasjonen til iPhone eller iPad via Lightning-til-USB eller USB-C-adapteren, og i Evermusic åpner du Lokale filer → Filer på denne iPhone → Åpne en mappe..., navigerer til stasjonen og velger musikkmappen.**<br><br>
 
 Appen spiller av filer direkte fra stasjonen uten å kopiere dem til intern lagring, noe som er nyttig for svært store tapsfrie biblioteker. Du kan også importere spor til musikkbiblioteket eller legge dem til spillelister på samme måte. Se de fullstendige trinnvise instruksjonene i [Slik kobler du USB-minnepinne til iPhone og lytter til musikk](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

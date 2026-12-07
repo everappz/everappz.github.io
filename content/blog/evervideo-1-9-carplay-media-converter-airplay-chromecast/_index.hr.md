@@ -39,7 +39,7 @@ Evervideo 1.9 donosi vašu video i audio zbirku u automobil. Povežite iPhone s 
 
 - **Medijska biblioteka** s vašim videozapisima, albumima, popisima pjesama, nedavno reproduciranim stavkama i omiljenima.
 - **Datoteke** na vašem iPhoneu, sa sličicama koje se pojavljuju čim se generiraju i istim obojenim ikonama datoteka koje poznajete iz aplikacije.
-- **Povezivanja**: pregledavajte pohranu u oblaku, NAS i medijske poslužitelje (Dropbox, Google Drive, OneDrive, iCloud Drive, Plex, Jellyfin, SMB, WebDAV i drugo) izravno iz automobila.
+- **Veze**: pregledavajte pohranu u oblaku, NAS i medijske poslužitelje (Dropbox, Google Drive, OneDrive, iCloud Drive, Plex, Jellyfin, SMB, WebDAV i drugo) izravno iz automobila.
 - **Biblioteka Fotografija i iTunesa**: reproducirajte videozapise i glazbu iz svoje biblioteke Fotografija i iTunes biblioteke.
 - **Postavke** u preglednom rasporedu pločica u dva stupca, kako biste mogli sigurno mijenjati opcije reprodukcije sa zaslona automobila.
 
@@ -230,9 +230,9 @@ Besplatna verzija sada je mnogo velikodušnija:
 
 | Značajka | Prije | Sada |
 | --- | --- | --- |
-| Popisi pjesama | 10 | **50** |
+| Popisi za reprodukciju | 10 | **50** |
 | Računi za pohranu u oblaku | 3 | **5** |
-| Omiljeni | 100 | **1.000** |
+| Favoriti | 100 | **1.000** |
 | Datoteke u redu za reprodukciju | 750 | **2.000** |
 | Arhivirane zbirke dnevno | 3 | **5** |
 | Pretvaranja medija dnevno | n/p | **50** |

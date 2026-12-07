@@ -19,11 +19,11 @@ Exporting your recents, favorites, albums, and playlists from the app to an exte
 
 ## Choose Format
 
-To export your recents open the 'Music library' section and select 'Recents' menu item.
+To export your recents open the 'Library' section and select 'Recents' menu item.
 
 ![music library](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-On the next screen tap 'More' button in the top right corner and choose 'Export songs list'.
+On the next screen tap 'More' button in the top right corner and choose 'Export list'.
 
 ![export recents](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -87,11 +87,11 @@ For example:
 
 ## M3U Format
 
-Next, we'll guide you through exporting your playlist to M3U format, which is the de facto standard for playlist files. The main precondition for successful playlist export is that all files in the playlist must be located on the same storage, whether it's in a cloud service like your Google Drive, local files, or files on your device. To begin the export process, open any playlist and tap the 'More' button in the top right corner, then choose the 'Export songs list' menu item.
+Next, we'll guide you through exporting your playlist to M3U format, which is the de facto standard for playlist files. The main precondition for successful playlist export is that all files in the playlist must be located on the same storage, whether it's in a cloud service like your Google Drive, local files, or files on your device. To begin the export process, open any playlist and tap the 'More' button in the top right corner, then choose the 'Export list' menu item.
 
 ![playlist screen](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-On the next screen, select the 'M3U' file format, where you'll encounter two options for 'Media file location type':
+On the next screen, select the 'M3U' file format, where you'll encounter two options for 'Multimedia file path format':
 
 ![select export file format screen](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -113,7 +113,7 @@ The output media file URL will be something like:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Once you've selected the 'Media file location type', tap 'Export'. The app will prompt you to choose a destination folder for exporting the M3U file. Tap 'Done' to confirm your selection.
+Once you've selected the 'Multimedia file path format', tap 'Export'. The app will prompt you to choose a destination folder for exporting the M3U file. Tap 'Done' to confirm your selection.
 
 ![select a folder](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -129,7 +129,7 @@ Tapping on this will reveal the exported file in the app.
 
 ![exported m3u file in files list](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-If you selected 'Relative path' as the 'Media file location type' in the previous step, the output file will be in the following format:
+If you selected 'Relative path' as the 'Multimedia file path format' in the previous step, the output file will be in the following format:
 
 ```
 #EXTM3U

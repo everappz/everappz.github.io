@@ -22,7 +22,7 @@ Evermusic es tu reproductor de música todo en uno, transmisor, descargador y ge
 
 ### Sube tu música
 
-Comienza registrándote e iniciando sesión en tu cuenta de Dropbox usando un navegador web de escritorio. Instala la aplicación de Dropbox en tu computadora y transfiere tus pistas de audio a la carpeta de Dropbox. Puede llevar algo de tiempo sincronizar todos tus datos con el servidor.
+Comienza registrándote e iniciando sesión en tu cuenta de Dropbox usando un navegador web de escritorio. Instala la aplicación de Dropbox en tu ordenador y transfiere tus pistas de audio a la carpeta de Dropbox. Puede llevar algo de tiempo sincronizar todos tus datos con el servidor.
 
 {{< figure src="/docs/howto/play-music-from-dropbox-on-your-iphone-when-you-are-offline/21260c_2aaf143c560b4cf2b318ea618d88a15e~mv2.png" width="600" >}}
 
@@ -41,23 +41,23 @@ Evermusic es completamente gratuito y está disponible tanto para iPhone como pa
 
 ### Conecta tu Dropbox
 
-Una vez instalado Evermusic, abre la pestaña **Conexiones** → **Conectar un servicio en la nube**, selecciona **Dropbox** de la lista de cuentas en la nube disponibles y añade tu cuenta. Puedes autorizar usando la aplicación nativa o un formulario web con usuario y contraseña. Esta conexión es segura, y Evermusic no accede a tu cuenta ni a tus datos.
+Una vez instalado Evermusic, abre la pestaña **Conexiones** → **Conectar un almacenamiento en la nube**, selecciona **Dropbox** de la lista de cuentas en la nube disponibles y añade tu cuenta. Puedes autorizar usando la aplicación nativa o un formulario web con usuario y contraseña. Esta conexión es segura, y Evermusic no accede a tu cuenta ni a tus datos.
 
 ## Disfruta tu música
 
 ### Biblioteca musical ilimitada
 
-Conecta cuentas en la nube ilimitadas. Evermusic escanea los almacenamientos conectados en busca de archivos de audio (MP3, WAV y más), y todas las pistas encontradas aparecen en la pestaña **Biblioteca musical**. Solo toca para reproducir.
+Conecta cuentas en la nube ilimitadas. Evermusic escanea los almacenamientos conectados en busca de archivos de audio (MP3, WAV y más), y todas las pistas encontradas aparecen en la pestaña **Biblioteca**. Solo toca para reproducir.
 
 ### Mejora tu experiencia de escucha
 
-Evermusic cuenta con un ecualizador integrado de 10 bandas con preajustes, preamplificador y potenciador de graves. Los aficionados a los audiolibros pueden usar **marcadores de audio** y controles de **velocidad de reproducción**. También hay un **temporizador de sueño**, controles en la pantalla de bloqueo y soporte de transmisión para **Google Chromecast** y **Apple TV**.
+Evermusic cuenta con un ecualizador integrado de 10 bandas con preajustes, preamplificador y potenciador de graves. Los aficionados a los audiolibros pueden usar **marcadores de audio** y controles de **velocidad de reproducción**. También hay un **temporizador de apagado**, controles en la pantalla de bloqueo y soporte de transmisión para **Google Chromecast** y **Apple TV**.
 
 ## Descarga para reproducción sin conexión
 
 ### Acceso sin conexión
 
-Descarga tus pistas favoritas para reproducción sin conexión seleccionando **Descargar** en el menú de opciones. Evermusic también incluye una **caché del reproductor** — todos los archivos reproducidos recientemente están accesibles sin conexión desde la sección **Archivos**. Las listas de reproducción sin conexión también están disponibles; solo activa **Disponible sin conexión** para cualquier lista de reproducción.
+Descarga tus pistas favoritas para reproducción sin conexión seleccionando **Descargar** en el menú de opciones. Evermusic también incluye una **caché del reproductor** — todos los archivos reproducidos recientemente están accesibles sin conexión desde la sección **Archivos**. Las listas de reproducción sin conexión también están disponibles; solo elige **Activar modo sin conexión** para cualquier lista de reproducción.
 
 ## Edita archivos de audio como un profesional
 

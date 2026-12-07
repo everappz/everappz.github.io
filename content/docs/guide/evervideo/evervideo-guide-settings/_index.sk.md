@@ -2,12 +2,12 @@
 title: "Nastavenia"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Preskúmajte každé nastavenie v aplikácii Evervideo — Prehrávač médií (obraz v obraze, hardvérové dekódovanie H.264 / HEVC, video ekvalizér, škálovanie, rotácia, VR zobrazenie), Audio (ekvalizér, vzorkovacia frekvencia, kanály, IO vyrovnávacia pamäť, zmiešaný režim), Titulky (primárne / sekundárne, písmo, externý súbor, libass), Mediálna knižnica, Správca súborov, Wi-Fi Drive, Widgety, Personalizácia, Jazyk, Prístupový kód, Zálohovanie a obnovenie — pre iPhone, iPad a Mac."
+description: "Preskúmajte každé nastavenie v aplikácii Evervideo — Multimediálny prehrávač (video ekvalizér, škálovanie, rotácia, režim zobrazenia, snímky za sekundu), Audio (ekvalizér, vzorkovacia frekvencia, kanály, IO vyrovnávacia pamäť, zmiešaný režim), Titulky (stopa titulkov, súbor titulkov, veľkosť písma, libass), Knižnica, Správca súborov, Wi-Fi Drive, Widgety, Personalizácia, Jazyk, Prístupový kód, Zálohovanie a obnovenie — pre iPhone, iPad a Mac."
 keywords: [
   "Nastavenia Evervideo", "konfigurácia video prehrávača", "Premium upgrade Evervideo",
   "nastavenia obrazu v obraze", "nastavenia video ekvalizéra",
   "režim škálovania videa", "rotácia videa", "hardvérový dekodér iPhone",
-  "nastavenia titulkov", "sekundárne titulky iOS", "nastavenia libass",
+  "nastavenia titulkov", "nastavenia libass",
   "externý súbor titulkov", "písmo titulkov",
   "nastavenia audio ekvalizéra", "vzorkovacia frekvencia audio výstupu",
   "audio výstupné kanály", "trvanie IO vyrovnávacej pamäte", "zmiešaný režim audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Obrazovka Nastavenia je centrom ovládania aplikácie Evervideo. Odtiaľto môžete upgradovať na Premium, konfigurovať video a audio motory (systémové kodeky alebo FFmpeg), spravovať obraz v obraze, nastaviť titulky (primárne, sekundárne, libass, externé súbory, písma), organizovať mediálnu knižnicu, nastaviť správcu súborov, povoliť widgety domovskej obrazovky, zálohovať dáta a pristupovať k pomoci a právnym informáciám. Sekcie sú zoskupené pod hlavičkami: Nákupy a aktualizácie, Predvoľby aplikácie, Pomoc, Právne a ochrana osobných údajov.
+Obrazovka Nastavenia je centrom ovládania aplikácie Evervideo. Odtiaľto môžete upgradovať na Premium, konfigurovať video a audio motory (systémové kodeky alebo FFmpeg), nastaviť titulky (stopa titulkov, súbor titulkov, veľkosť písma, libass), organizovať mediálnu knižnicu, nastaviť správcu súborov, povoliť widgety domovskej obrazovky, zálohovať dáta a pristupovať k pomoci a právnym informáciám. Sekcie sú zoskupené pod hlavičkami: Nákupy a aktualizácie, Nastavenia aplikácie, Pomoc, Spätná väzba a viac, Právne informácie a súkromie.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Hlavná obrazovka nastavení Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,9 +54,6 @@ Ak chcete obnoviť nákup na novom zariadení, použite ponuku **Nákupy → Obn
   {{< ls-card title="" subtitle="Evervideo Ponuka nákupov v nastaveniach" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Vyskúšajte Premium zadarmo
-
-Pomocou tejto ponuky môžete na obmedzený čas upgradovať na verziu Premium zadarmo. Stačí si pozrieť reklamu alebo povedať priateľom o aplikácii.
 
 ## Aktualizácia softvéru
 
@@ -66,7 +63,7 @@ Klepnutím na **Aktualizácia softvéru** skontrolujete, či je v App Store k di
 
 Táto ponuka je k dispozícii po vydaní novej verzie. Zobrazuje súhrn zmien a nových funkcií v najnovšej aktualizácii.
 
-## Prehrávač
+## Multimediálny prehrávač
 
 Všetko súvisiace s prehrávaním je tu — audio, video, titulky, zariadenia, personalizácia, vyrovnávacia pamäť a časovač spánku.
 
@@ -74,36 +71,32 @@ Všetko súvisiace s prehrávaním je tu — audio, video, titulky, zariadenia, 
 
 Tieto nastavenia pokrývajú základné aspekty prehrávača.
 
-- **Režim opakovania** — vyberte, ako sa prehrávač chová po skončení videa:
-  - **Opakovať všetko** — opakuje každé video vo fronte.
-  - **Opakovať jedno** — opakuje len aktuálne video.
-  - **Zastaviť pri opakovaní** — pozastaví sa, keď aktuálne video skončí.
-  - **Bez opakovania** — raz prehráva front bez opakovania.
-- **Režim náhodného prehrávania** — náhodne usporiadajte poradie videí vo vašom fronte (**Zapnuté** alebo **Vypnuté**).
+- **Opakovať** — vyberte, ako sa prehrávač chová po skončení videa:
+  - **Všetko** — opakuje každé video vo fronte.
+  - **Jeden** — opakuje len aktuálne video.
+  - **Zastaviť** — prehrávanie sa zastaví po skončení frontu.
+  - **Deaktivované** — žiadne videá vo fronte sa neopakujú.
+- **Zamiešať** — náhodne usporiadajte poradie videí vo vašom fronte (**Aktivované** alebo **Deaktivované**).
 - **Uložiť pozíciu prehrávania** — uloží a obnoví pozíciu prehrávania pre videá vo vašej knižnici.
-- **Uložiť stav prehrávača** — zachová stav prehrávača pred zatvorením aplikácie, aby ste mohli pokračovať od miesta, kde ste prestali.
+- **Uložiť front prehrávania** — uloží front prehrávania pred zatvorením aplikácie; klepnutím na tlačidlo prehrávania obnovíte posledný uložený front.
 
 ### Video
 
 Nakonfigurujte, ako Evervideo dekóduje a renderuje video.
 
-- **Hardvérové dekódovanie H.264** — zapnite / vypnite hardvérovo akcelerované AVC dekódovanie. Použite, keď záleží na výdrži batérie a tepelnom výkone; vypnite pre kompatibilitu s exotickými profilmi.
-- **Hardvérové dekódovanie H.265 (HEVC)** — to isté pre HEVC. Moderné iPhone, iPad a Mac dekódujú HEVC efektívne.
-- **Preferovaný formát pixelov** — vyberte formát pixelov, ktorý prehrávač prezentuje rendereру (predvolené hodnoty sú nastavené pre zariadenie).
-- **Preferované FPS** — nastavte cieľové FPS pre prehrávanie. Užitočné na prispôsobenie konkrétnej obnovovacej frekvencii monitora.
-- **Režim škálovania videa** — Prispôsobiť / Vyplniť / Natiahnuť / Originálne. Určuje, ako obrázok vypĺňa oblasť zobrazenia.
-- **Režim zobrazenia videa** (iOS / iPadOS) — spôsob prezentácie videa v zobrazení prehrávača.
-- **Rotácia videa** — manuálne otočte obrázok o 0° / 90° / 180° / 270° (užitočné pre videá nahraté v nesprávnej orientácii).
+- **Video stopa** — vyberte video stream, keď súbor obsahuje viac ako jeden.
+- **Preferované snímky za sekundu** — nastavte cieľové FPS pre prehrávanie. Užitočné na prispôsobenie konkrétnej obnovovacej frekvencii monitora.
+- **Režim škálovania videa** — Prispôsobiť obrazovke / Vyplniť obrazovku / Natiahnuť na vyplnenie. Určuje, ako obrázok vypĺňa oblasť zobrazenia.
+- **Režim zobrazenia videa** (iOS / iPadOS) — **Štandardný režim**, **Režim VR** pre 360° videá (otáčaním zariadenia meníte uhol pohľadu) alebo **Režim VR Box** pre VR headset (rozdelená obrazovka).
+- **Režim otáčania videa** — manuálne otočte obrázok o 0° / 90° / 180° / 270° alebo ho prevráťte (užitočné pre videá nahraté v nesprávnej orientácii).
 - **Video ekvalizér** — upravte jas, kontrast, sýtosť a odtieň s náhľadom v reálnom čase. Vlastné predvoľby môžu byť **exportované a importované**.
-- **VR zobrazenie** (iOS / iPadOS) — pre 360° sférické videá. Potiahnite na rozhliadnutie, štipnutím priblížte.
-- **Obraz v obraze (PiP)** (iOS / iPadOS) — povoľte podporu PiP; aplikácia prepne na plávajúce okno prehrávača, keď aplikáciu presuniete na pozadie alebo klepnete na tlačidlo PiP.
 
 ### Audio
 
 Nakonfigurujte prehrávanie a výstup zvuku.
 
 - **Zvuková stopa** — vyberte zvukový stream, keď video obsahuje viacero (komentár, dabing atď.).
-- **Audio ekvalizér** — 10-pásmový ekvalizér s predvoľbami a predzosilňovačom. Vlastné predvoľby môžu byť exportované / importované.
+- **Zvukový ekvalizér** — 10-pásmový ekvalizér s predvoľbami a predzosilňovačom. Vlastné predvoľby môžu byť exportované / importované.
 - **Vzorkovacia frekvencia audio výstupu** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Užitočné s externými DAC.
 - **Počet kanálov audio výstupu** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS a ďalšie.
 - **Preferovaná dĺžka IO vyrovnávacej pamäte audio výstupu** — typická hodnota pre prehrávanie hi-res s nízkou latenciou je okolo 5 ms (0,005 s). Nastavte pre vaše hardvérové vybavenie.
@@ -113,9 +106,9 @@ Nakonfigurujte prehrávanie a výstup zvuku.
 
 Evervideo zahŕňa komplexnú podporu titulkov.
 
-- **Titulková stopa** — vyberte z vložených titulkových stôp v súbore.
-- **Externý súbor titulkov** — načítajte externý súbor `.srt`, `.vtt`, `.ass` alebo `.ssa` zo zariadenia alebo akejkoľvek pripojenej cloudovej služby.
-- **Písmo** — vyberte písmo pre primárnu titulkovú stopu.
+- **Stopa titulkov** — vyberte z vložených titulkových stôp v súbore.
+- **Súbor titulkov** — načítajte externý súbor `.srt`, `.vtt`, `.ass` alebo `.ssa` zo zariadenia alebo akejkoľvek pripojenej cloudovej služby.
+- **Veľkosť písma titulkov** — vyberte veľkosť písma, ktorou sa zobrazujú titulky.
 
 ### Zariadenia (len iOS/iPadOS)
 
@@ -123,19 +116,17 @@ Vyberte zariadenie **AirPlay** alebo **Google Chromecast** pre video výstup.
 
 ### Personalizácia
 
-- **Štýl rozloženia prehrávača** — Minimalistický (predvolený pre Evervideo), Spodný, Antický, Klasický a ďalšie.
-- **Akcie hlavnej obrazovky** — vyberte, ktoré tlačidlá sa zobrazujú na hlavnej obrazovke prehrávača.
-- **Ovládacie prvky uzamknutej obrazovky** — Preskočiť čas, Pridať záložku, Pridať k obľúbeným.
-- **Intervaly preskočenia** — vyberte časový interval pre tlačidlá preskočenia (5 s, 10 s, 15 s, 30 s atď.).
-- **Štýl posúvania obalov albumov** — preferovaný štýl posúvania pre obrázky obalov.
-- **Ďalšie prvky** — Informácie o audio formáte, Posúvač hlasitosti.
+- **Štýl obrazovky multimediálneho prehrávača** — Štýl zarovnaný na spodok (predvolený pre Evervideo), Štýl s horným zarovnaním, Štýl so zarovnaním na stred a Minimalistický štýl.
+- **Akcie na hlavnej obrazovke** — vyberte, ktoré tlačidlá sa zobrazujú na hlavnej obrazovke prehrávača.
+- **Ovládanie prehrávania na uzamknutej obrazovke** — Preskočiť čas dopredu / späť, Pridať záložku, Pridať medzi obľúbené a ďalšie.
+- **Preskočiť čas dopredu** / **Preskočiť čas späť** — vyberte **Časový interval** pre tlačidlá preskočenia (5 s, 10 s, 15 s, 30 s atď.).
 
 ### Načítanie súborov
 
-Nakonfigurujte spôsob streamovania video dát zo siete.
+Nakonfigurujte spôsob streamovania video dát zo siete. Táto sekcia sa nachádza v časti **Všeobecné**.
 
 - **Typ siete** — len Wi-Fi alebo Wi-Fi + Mobilné dáta.
-- **Čas predčítania** — dĺžka vyrovnávacej pamäte pre plynulejšie prehrávanie na pomalých sieťach.
+- **Čas prednačítania** — dĺžka vyrovnávacej pamäte pre plynulejšie prehrávanie na pomalých sieťach.
 - **Použiť priamu URL** — ak je podporované, použite priamu URL pre rýchlejšie načítanie.
 
 ### Vyrovnávacia pamäť prehrávania
@@ -146,15 +137,15 @@ Videá v rade prehrávača sa automaticky sťahujú, aby sa zabezpečilo plynul�
 
 Aktivujte časovač na automatické zastavenie prehrávania po určenom čase. Klepnite na ikonu konfigurácie pre **presný režim** s granularitou minúta po minúte.
 
-## Mediálna knižnica
+## Knižnica
 
 Spravujte automatickú synchronizáciu, metadáta, obaly albumov, playlisty, nedávne a obľúbené.
 
-### Čítanie metadát
+### Skenovanie metadát
 
-Keď pridávate videá do knižnice, čítačka metadát ich skenuje na pozadí a organizuje ich podľa albumu a žánru. Môžete nastaviť rýchlosť skenovania, deaktivovať čítačku alebo spustiť úplné opätovné skenovanie pomocou **Znovu načítať metadáta**. **Normalizovať kódovanie metadát** automaticky opravuje poškodené kódovania znakov (bežné u súborov z počítačov so systémom Windows).
+Keď pridávate videá do knižnice, čítačka metadát ich skenuje na pozadí a organizuje ich podľa albumu a žánru. Môžete nastaviť rýchlosť skenovania, deaktivovať čítačku alebo spustiť úplné opätovné skenovanie pomocou **Znova načítať metadáta**. **Normalizovať kódovanie metadát** automaticky opravuje poškodené kódovania znakov (bežné u súborov z počítačov so systémom Windows).
 
-### Online synchronizácia
+### Skenovanie cloudového úložiska
 
 Automaticky pridávajte videá z pripojených cloudových služieb a mediálnych serverov do vašej knižnice. Vyberte priečinky na skenovanie, nakonfigurujte, ako často by mala aplikácia synchronizovať, a manuálne spustite / zastavte synchronizáciu. Online synchronizácia beží iba vtedy, keď je aplikácia aktívna — pre veľké knižnice použite desktopovú verziu a potom preneste synchronizovanú knižnicu pomocou **Zálohovanie a obnovenie**.
 
@@ -164,18 +155,18 @@ Keď označíte cloudový priečinok ako dostupný offline, zobrazí sa v **Súb
 
 ### Personalizácia
 
-- **Štýl obrazovky mediálnej knižnice** — Jednoduchá ponuka, Zoskupená ponuka, Záložková ponuka.
-- Prepínajte, či chcete zobrazovať veľké obaly albumov na obrazovkách podrobností.
+- **Štýl obrazovky knižnice** — Jednoduché menu alebo Ponuka s kartami.
+- **Zobraziť obaly albumov** — prepínajte, či chcete zobrazovať veľké obaly albumov na obrazovkách podrobností.
 
 ### Obaly albumov
 
 - **Typ siete** — Wi-Fi alebo Wi-Fi + Mobilné dáta.
 - **Načítať obaly albumov pre online súbory** — získajte vložené ilustrácie z cloudových súborov (používa extra dáta).
 - **Hľadať v priečinku** — použite obrázky JPEG / PNG v rovnakom priečinku, keď video nemá vložený obal.
-- **Kvalita obalu** — upravte rozlíšenie, v ktorom sa obaly ukladajú do vyrovnávacej pamäte.
-- **Zobraziť v priečinku** / **Vymazať všetko** — spravujte vyrovnávaciu pamäť ilustrácií.
+- **Kvalita** — upravte rozlíšenie, v ktorom sa obaly ukladajú do vyrovnávacej pamäte.
+- **Zobraziť v priečinku** / **Odstrániť všetko** — spravujte vyrovnávaciu pamäť ilustrácií.
 
-### Playlisty
+### Zoznamy skladieb
 
 Povoľte pridávanie rovnakého videa do playlistu dvakrát (predvolene vypnuté).
 
@@ -185,13 +176,13 @@ Spravujte zoznam nedávno prehraných videí — zmeňte veľkosť, odstráňte 
 
 ### Obľúbené
 
-- **Súčasná úprava** — zrkadlite obľúbené medzi mediálnou knižnicou a sekciou súborov.
-- **Vymazať zoznam** — vyčistite zoznam obľúbených.
-- **Exportovať zoznam skladieb** — exportujte obľúbené ako M3U / CSV / TXT.
+- **Súčasné úpravy** — zrkadlite obľúbené medzi knižnicou a sekciou súborov.
+- **Odstrániť zoznam** — vyčistite zoznam obľúbených.
+- **Exportovať zoznam** — exportujte obľúbené ako M3U / CSV / TXT.
 
-### Vymazať mediálnu knižnicu
+### Odstrániť knižnicu
 
-Vymažte databázu mediálnej knižnice. Vaše video a audio súbory v úložisku zostanú nedotknuté.
+Vymažte databázu knižnice. Vaše video a audio súbory v úložisku zostanú nedotknuté.
 
 ## Prístupový kód
 
@@ -201,18 +192,18 @@ Chráňte Evervideo **4-miestnym číselným prístupovým kódom**. Keď je pov
 
 Ovláda spôsob prenosu, ukladania a prehliadania súborov.
 
-- **Prenosy súborov** — predvoľba siete (len Wi-Fi alebo Wi-Fi + Mobilné dáta).
-- **Maximálny počet paralelných úloh** — nastavte počet paralelných vlákien sťahovania.
+- **Typ siete pre prenosy súborov** — len Wi-Fi alebo Wi-Fi a mobilné dáta.
+- **Limit paralelného prenosu súborov** — nastavte počet paralelných vlákien sťahovania.
 - **Úlohy prenosu súborov** — zobrazí aktuálne aktívne nahrávanie a sťahovanie.
 - **Prenosy na pozadí** — povoľte sťahovanie, keď je aplikácia na pozadí.
 - **Uložiť stiahnuté súbory do** — predvolený adresár pre sťahovanie.
 - **Synchronizované offline priečinky** — spravujte offline priečinky.
-- **Časový interval** — ako často sa kontrolujú offline priečinky na zmeny.
-- **Zobrazovať celé názvy súborov** — zobrazovať prípony v správcovi súborov.
-- **Upravovať online súbory** — deaktivujte na prepnutie do režimu iba na čítanie pre pripojené cloudové služby.
-- **Kopírovať súbory pri otváraní** — spôsob spracovania importovaných súborov z iných aplikácií.
-- **Náhľady pre súbory** — spravujte generované náhľady súborov.
-- **Vymazať dočasné súbory** — vyčistite priečinok vyrovnávacej pamäte aplikácie.
+- **Interval synchronizácie offline priečinkov** — ako často sa kontrolujú offline priečinky na zmeny.
+- **Zobraziť všetky prípony názvov súborov** — zobrazovať prípony v správcovi súborov.
+- **Upraviť online súbory** — deaktivujte na prepnutie do režimu iba na čítanie pre pripojené cloudové služby.
+- **Pri otvorení externých súborov v tejto aplikácii** — vyberte **Vždy kopírovať súbory pri otvorení** alebo **Nekopírovať súbory pri otváraní**.
+- **Úložisko miniatúr** — spravujte generované náhľady súborov.
+- **Dočasné súbory** — klepnutím na **Odstrániť všetko** vyčistite priečinok vyrovnávacej pamäte aplikácie.
 
 ## Wi-Fi Drive
 
@@ -230,23 +221,20 @@ Prispôsobte používateľské rozhranie podľa svojich preferencií.
 
 - **Ikona aplikácie** — alternatívna ikona domovskej obrazovky (Premium).
 - **Farebná schéma** — Tmavá, Svetlá alebo Predvolená (sleduje vzhľad systému).
-- **Štýl pozadia** — Rozmazaný obal albumu alebo plná farba.
-- **Vzhľad položiek v zozname** — automaticky nastavuje výšku riadka; zobrazuje menšie náhľady.
-- **Limit načítania obsahu** — zapnite / vypnite stránkovanie.
-- **Štýl obrazovky súborov** — Jednoduchá ponuka alebo Zoskupená ponuka.
-- **Štýl obrazovky mediálnej knižnice** — Jednoduchá / Zoskupená / Záložková ponuka.
-- **Štýl obrazovky prehrávača** — Minimalistický / Spodný / Antický / Klasický.
+- **Položiek na stránku** — zapnite / vypnite stránkovanie.
+- **Štýl obrazovky knižnice** — presunuté do **Knižnica → Personalizácia** (Jednoduché menu / Ponuka s kartami).
+- **Štýl obrazovky multimediálneho prehrávača** — presunuté do **Multimediálny prehrávač → Personalizácia** (Štýl zarovnaný na spodok / Štýl s horným zarovnaním / Štýl so zarovnaním na stred / Minimalistický štýl).
 - **Štýl kontextovej ponuky** — systémová ponuka alebo štýl dolného panela.
 
 ## Okno
 
-K dispozícii na Mac a Catalyst. Nakonfigurujte predvoľby súvisiace s oknom, ako sú predvolená veľkosť a správanie pri spustení.
+Nakonfigurujte predvoľby súvisiace s oknom: otvorte **Nové okno** na zariadeniach, ktoré podporujú viac okien, a (na iPhone a iPade) nastavte správanie **Automatické uzamknutie**.
 
-## Obrazovka
+## Zabrániť uzamknutiu obrazovky
 
-Vyberte, či má obrazovka zostať aktívna počas používania aplikácie.
+V **Okno → Automatické uzamknutie** (iPhone a iPad) zapnite **Zabrániť uzamknutiu obrazovky**, aby obrazovka zostala aktívna počas používania aplikácie.
 
-## Zjednodušenie ovládania
+## Prístupnosť
 
 Aktivujte **Textový režim** na skrytie obrázkov v používateľskom rozhraní. Textový režim sa aktivuje automaticky, keď je aktívny VoiceOver.
 
@@ -280,7 +268,7 @@ Pošlite spätnú väzbu nášmu tímu podpory priamo z aplikácie s automaticky
 
 Zdieľajte Evervideo so svojimi priateľmi.
 
-## Objaviť ďalšie aplikácie
+## Získať viac aplikácií
 
 Preskúmajte ďalšie aplikácie od Everappz.
 
@@ -292,9 +280,6 @@ Prečítajte si podmienky a ustanovenia pred použitím aplikácie.
 
 Prečítajte si zásady ochrany osobných údajov a pochopte naše postupy spracovania dát.
 
-## Analytika a zhromažďovanie dát
-
-Skontrolujte, ktoré služby sú povolené pre analytiku a zhromažďovanie dát, a deaktivujte tie, ktoré nechcete.
 
 ## Právne oznámenia
 

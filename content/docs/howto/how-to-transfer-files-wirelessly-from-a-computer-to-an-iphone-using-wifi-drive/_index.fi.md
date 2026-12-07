@@ -24,7 +24,7 @@ Voit katsoa video-oppaan käyttäjältä [**TECHGUYPH**](https://www.youtube.com
 
 1. Avaa jokin sovelluksistamme, kuten [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo).
 
-2. Käynnistä sovellus > siirry kohtaan "Yhteydet" > "Tietokone" > "Yhdistä Wi-Fin kautta".
+2. Käynnistä sovellus > siirry kohtaan "Yhteydet" > "Tietokone" > "Yhdistä Wi-Fillä".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Wi-Fi Drive -yhteysnäyttö" width="400" >}}
 

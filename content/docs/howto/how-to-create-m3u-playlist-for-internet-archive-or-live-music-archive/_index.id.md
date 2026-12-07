@@ -134,7 +134,7 @@ Untuk memutar file `.m3u` yang diunduh di perangkat Apple Anda, gunakan aplikasi
 
 ### 2. Impor Playlist
 
-Ketuk **Add Playlist**, lalu pilih **Import Playlist**.
+Ketuk tombol **plus (+)**, lalu pilih **Impor daftar putar**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ketuk Import Playlist untuk menambahkan M3U yang diunduh" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Ketuk **Open** untuk mengonfirmasi pilihan.
 
 Setelah folder terhubung, temukan dan pilih file `.m3u` Anda.
 
-Ketuk **Done** untuk mengonfirmasi pilihan.
+Ketuk **Selesai** untuk mengonfirmasi pilihan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pilih file playlist M3U dari folder" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

@@ -391,7 +391,7 @@ I øjeblikket understøtter applikationen de mest populære cloudtjenester: iClo
 
 {{% ls-details title="Hvordan bruger jeg equalizeren?" closed="true" %}}
 - Åbn lydafspillerens skærm.<br>
-- Tryk på "Equalizer"-ikonet nederst på skærmen.<br>
+- Tryk på "Lydequalizer"-ikonet nederst på skærmen.<br>
 - Tænd kontakten i øverste højre hjørne på equalizerskærmen for at aktivere equalizeren.<br>
 - Vælg en af de tilgængelige forudindstillinger (rock, pop, dance, disco..) eller juster equalizerskyderne for at bygge din egen forudindstilling.<br><br>
 
@@ -402,24 +402,24 @@ Fuld vejledning tilgængelig her:<br>
 {{% ls-details title="Hvordan aktiverer jeg offline tilstand i Evermusic?" closed="true" %}}
 - Tilslut en cloudtjeneste:<br>
  • Gå til fanen "Forbindelser".<br>
- • Vælg "Tilslut et cloudlager" og følg anvisningerne for at tilslutte den ønskede tjeneste.<br><br>
+ • Vælg "Opret forbindelse til en cloud-lagring" og følg anvisningerne for at tilslutte den ønskede tjeneste.<br><br>
 
 - Naviger til musikmappen:<br>
  • Åbn det tilsluttede cloudlager og find din musikmappe.<br><br>
 
 - Aktivér offline tilstand:<br>
  • Tryk på knappen "Flere handlinger" ved siden af mappenavnet.<br>
- • Vælg "Aktivér offline tilstand".<br><br>
- • Den valgte mappe og alt dens indhold downloades til "Lokale filer" > "Offline mapper".<br><br>
+ • Vælg "Aktivér offlinetilstand".<br><br>
+ • Den valgte mappe og alt dens indhold downloades til "Lokale filer" > "Offlinemapper".<br><br>
 
 - Automatiske opdateringer:<br>
  • Appen vil løbende scanne for ændringer. Nye filer tilføjet til onlinemappen downloades automatisk.<br><br>
 
 - Konfigurer scanningsinterval:<br>
- • Gå til "Indstillinger" > "Filadministrator" > "Offline mapper" > "Tidsinterval" for at indstille scanningsfrekvensen.<br><br>
+ • Gå til "Indstillinger" > "Filhåndtering" > "Synkroniseringsinterval for offlinemapper" for at indstille scanningsfrekvensen.<br><br>
 
 - Manuel synkronisering:<br>
- • For at synkronisere manuelt, gå til "Indstillinger" > "Filadministrator" > "Offline mapper" > "Synkroniserede offline mapper".<br>
+ • For at synkronisere manuelt, gå til "Indstillinger" > "Filhåndtering" > "Offlinemapper" > "Synkroniserede offlinemapper".<br>
  • Tryk på "Flere handlinger" og vælg "Start synkronisering".<br><br>
 
 [Læs mere](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -427,7 +427,7 @@ Fuld vejledning tilgængelig her:<br>
 
 {{% ls-details title="Hvordan afspiller man lokalt downloadet musik på iPhone?" closed="true" %}}
 Når du har installeret applikationen, skal du åbne skærmen "Lokale filer" og scrolle ned til sektionen "Filer på denne iPhone".<br>
-Derfra vælger du "Åbn filer...", hvis du skal vælge flere lydfiler, eller "Åbn mappe...", hvis du vil vælge en musikmappe.<br>
+Derfra vælger du "Åbn filerne...", hvis du skal vælge flere lydfiler, eller "Åbn en mappe...", hvis du vil vælge en musikmappe.<br>
 Appen scanner mappens indhold, og alle fundne lydfiler bliver valgt.<br>
 Naviger til din musikmappe, tryk "Åbn" for at bekræfte dit valg, og filerne tilføjes til afspillerkøen.<br>
 Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken.<br><br>
@@ -441,15 +441,15 @@ Naviger til den ønskede mappe og tryk "Åbn" for at bekræfte.<br>
 Din mappe tilføjes til "Favoritfiler" og giver hurtig adgang til din musik.<br><br>
 
 **Import af lokale filer til musikbiblioteket**<br>
-Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, skal du åbne skærmen "Musikbibliotek", trykke på tre-prikker-knappen i øverste højre hjørne og vælge "+" (Tilføj musik).<br>
-Vælg menupunktet "Lokale filer", scroll ned til sektionen "Filer på denne iPhone" og tryk "Åbn filer...".<br>
+Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, skal du åbne skærmen "Bibliotek", trykke på tre-prikker-knappen i øverste højre hjørne og vælge "+" (Tilføj musik).<br>
+Vælg menupunktet "Lokale filer", scroll ned til sektionen "Filer på denne iPhone" og tryk "Åbn filerne...".<br>
 Vælg de filer, du vil tilføje, og tryk "Åbn" for at bekræfte.<br>
 Appen scanner de valgte filer og tilføjer dem til dit musikbibliotek, organiseret efter metadata som kunstner, album og genre.<br><br>
 
 **Tilføjelse af lokale filer til en playliste**<br>
 For at tilføje lokale filer til en playliste skal du åbne skærmen "Playlister" og trykke på mere-knappen i øverste højre hjørne.<br>
 Vælg "+" (Ny playliste), indtast et navn til din nye playliste, og på næste skærm vælger du muligheden "Lokale filer".<br>
-Scroll ned til sektionen "Filer på denne iPhone" og tryk "Åbn filer...".<br>
+Scroll ned til sektionen "Filer på denne iPhone" og tryk "Åbn filerne...".<br>
 Vælg de lydfiler, du vil tilføje, og tryk "Åbn" for at bekræfte.<br>
 Filerne tilføjes til din playliste, hvor du kan ændre sangrækkefølgen og udføre andre handlinger ved hjælp af mere-knappen.<br><br>
 
@@ -459,7 +459,7 @@ Med disse enkle trin kan du låse op for det fulde potentiale af din iPhone og M
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan genoptager jeg en playliste fra, hvor jeg slap?" closed="true" %}}
-Først skal du sikre dig, at "Gem lydafspillertilstand" er aktiveret i Indstillinger > Lydafspiller > Generelt.<br>
+Først skal du sikre dig, at "Gem afspilningskø" og "Gem afspilningsposition" er aktiveret i Indstillinger > Lydafspiller > Generelt.<br>
 Når du skifter til en anden playliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumomslaget: "Søg", "Fortsæt afspilning", "Afspil alle" og "Bland alle".<br>
 Tryk "Fortsæt afspilning" for at genoptage playlisten fra den sidst gemte tilstand og medieposition.<br>
 {{% /ls-details %}}
@@ -469,7 +469,7 @@ Du kan se indlejrede sangtekster for numre i Evermusic-appen ved at følge disse
 1. Start afspilning af en lydfil ved at trykke på den.<br>
 2. Åbn fuldskærms-lydafspilleren.<br>
 3. Tryk på knappen "Flere handlinger" i øverste højre hjørne for at se menuen med flere handlinger.<br>
-4. Vælg menupunktet "Vis kommentarer".<br>
+4. Vælg menupunktet "Sangtekster".<br>
 5. På nummerkommentarskærmen har du tre tilstande, som du kan skifte mellem ved at swipe til højre: "Kommentarer", "Indlejrede sangtekster" og "LRC-fil".<br><br>
 
 **Tilstande**:<br>
@@ -483,10 +483,10 @@ Du kan se indlejrede sangtekster for numre i Evermusic-appen ved at følge disse
 {{% ls-details title="Hvordan overfører jeg musik til Evermusic fra min computer?" closed="true" %}}
 Du kan tilslutte din computer eller personlige NAS ved hjælp af SMB-, WebDAV- eller DLNA-protokoller. Alternativt kan du bruge iTunes fildeling til at overføre musik.<br><br>
 
-For at tilslutte en computer ved hjælp af **SMB**-protokollen tryk "Tilslut en cloudtjeneste" → SMB.<br>
+For at tilslutte en computer ved hjælp af **SMB**-protokollen tryk "Opret forbindelse til en cloud-lagring" → SMB.<br>
 Indtast computerens IP-adresse og delt mappenavn i URL-feltet med formatet smb://computer-ip-adresse/delt-mappenavn,<br>
 indtast brugernavn og adgangskode og tryk "Færdig".<br>
-Hvis forbindelsen lykkes, vil du se tilsluttet lager i sektionen "Cloudtjenester".<br><br>
+Hvis forbindelsen lykkes, vil du se tilsluttet lager i sektionen "Cloud-lagring".<br><br>
 
 En fuld vejledning er tilgængelig her:<br>
 [Overfør dine filer fra computeren til iPhone ved hjælp af SMB-protokollen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ En fuld vejledning er tilgængelig her:<br>
 
 **Wi-Fi Drive** er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst ved hjælp af en desktop-browser.<br>
 For at bruge denne funktion skal din enhed og computer være tilsluttet det samme Wi-Fi-netværk.<br>
-Åbn "Forbindelser" → "Computer" → "Tilslut via Wi-Fi" og aktivér serveren.<br>
+Åbn "Forbindelser" → "Computer" → "Opret forbindelse via Wi-Fi" og aktivér serveren.<br>
 Åbn derefter en desktop-browser og indtast URL'en fra applikationen.<br>
 Du kan trække og slippe filer fra din computer til den åbnede webside, og de vil vises på enheden.<br><br>
 
@@ -532,8 +532,8 @@ Når du har tilføjet en netværkskonto, kan du downloade din musik fra skyen.<b
 
 **For at aktivere offline tilstand for Kunstner/Playliste/Album/Genre**<br>
 – Åbn skærmen Kunstnere/Album/Playlister/Genrer<br>
-– Tryk på afkrydsningsfeltet "Offline tilstand"<br>
-– Offline Kunstner/Album/Playliste/Genre vises i sektionen "Offline musik" i musikbiblioteket<br><br>
+– Tryk på afkrydsningsfeltet "Offlinetilstand"<br>
+– Offline Kunstner/Album/Playliste/Genre vises i sektionen "Lokale filer" i biblioteket<br><br>
 
 Mere detaljeret instruktion om offline tilstand tilgængelig her:<br>
 [Afspil offline musik i Evermusic og Flacbox: Download og synkroniser fra cloud til lokale filer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

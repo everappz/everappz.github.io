@@ -32,7 +32,7 @@ Buka aplikasi dan navigasikan ke bagian **Koneksi**.
 
 ![Bagian Koneksi](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Ketuk **Hubungkan Layanan Cloud** dan pilih **iCloud Drive** dari daftar server cloud yang tersedia.
+Ketuk **Hubungkan penyimpanan cloud** dan pilih **iCloud Drive** dari daftar server cloud yang tersedia.
 
 ![Hubungkan Layanan Cloud](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -52,19 +52,19 @@ Untuk memutar file audio yang tersimpan di cloud, cukup ketuk file apa pun di fo
 
 ![Pemutar Audio](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Jika Anda ingin menambahkan file ke perpustakaan Musik dan mengatur trek berdasarkan tag Artis, Album, atau Genre, buka layar **Perpustakaan Musik**. Ketuk tombol **Lebih banyak tindakan** di sudut kanan atas dan pilih **Pengaturan** untuk mengakses pengaturan perpustakaan Musik.
+Jika Anda ingin menambahkan file ke perpustakaan Musik dan mengatur trek berdasarkan tag Artis, Album, atau Genre, buka layar **Perpustakaan**. Ketuk tombol **Tindakan lainnya** di sudut kanan atas dan pilih **Pengaturan** untuk mengakses pengaturan Perpustakaan.
 
 ![Pengaturan Perpustakaan Musik](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-Di layar pengaturan perpustakaan Musik, beberapa opsi tersedia. Untuk saat ini, fokus pada **Sinkronisasi Musik Online**.
+Di layar pengaturan Perpustakaan, beberapa opsi tersedia. Untuk saat ini, fokus pada **Pemindaian penyimpanan cloud**.
 
 ![Sinkronisasi Musik Online](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Ketuk **Sinkronisasi Musik Online** untuk melanjutkan ke layar berikutnya. Pertama, aktifkan fitur ini. Di iPhone, Anda juga memiliki opsi untuk memilih jenis jaringan untuk sinkronisasi: hanya **Wi-Fi** atau **Wi-Fi dan data seluler**.
+Ketuk **Pemindaian penyimpanan cloud** untuk melanjutkan ke layar berikutnya. Pertama, aktifkan fitur ini dengan sakelar **Pemindaian penyimpanan cloud**. Di iPhone, Anda juga memiliki opsi untuk memilih jenis jaringan untuk sinkronisasi: hanya **Wi-Fi** atau **Wi-Fi & Data Seluler**.
 
 ![Jenis Jaringan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Ketuk **Folder online yang disinkronkan** untuk memulai pemilihan folder. Ketika Anda memilih folder, aplikasi akan memindai konten folder, dan semua file audio yang ditemukan akan muncul di **Perpustakaan Musik**. Aplikasi hanya membuat tautan ke file media Anda yang terletak di server cloud.
+Di bagian **Folder cloud**, ketuk **Pilih...** untuk memulai pemilihan folder. Ketika Anda memilih folder, aplikasi akan memindai konten folder, dan semua file audio yang ditemukan akan muncul di **Perpustakaan**. Aplikasi hanya membuat tautan ke file media Anda yang terletak di server cloud.
 
 ![Folder Online yang Disinkronkan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Untuk saat ini, ketuk server iCloud yang terhubung dan pilih folder musik. Ketuk
 
 Aplikasi akan mulai memindai folder yang Anda pilih, dan semua file yang ditemukan akan muncul di perpustakaan musik Anda. Anda juga dapat mengatur interval waktu untuk mengontrol seberapa sering aplikasi memindai pembaruan di server cloud Anda.
 
-Dengan **Sinkronisasi Latar Belakang diaktifkan**, aplikasi terus memindai bahkan saat berjalan di latar belakang. Kami menyarankan mengaktifkan fitur ini untuk mempercepat proses; namun, perlu diingat bahwa jika aplikasi mengonsumsi terlalu banyak energi di latar belakang, iOS dapat menutupnya.
+Dengan **Pemindaian latar belakang** diaktifkan, aplikasi terus memindai bahkan saat berjalan di latar belakang. Kami menyarankan mengaktifkan fitur ini untuk mempercepat proses; namun, perlu diingat bahwa jika aplikasi mengonsumsi terlalu banyak energi di latar belakang, iOS dapat menutupnya.
 
-Untuk pemindaian yang lebih cepat, aktifkan Sinkronisasi Latar Belakang dan mulai pemutaran audio, karena memutar audio di latar belakang mencegah sistem iOS/macOS membongkar aplikasi. Atau, Anda dapat membiarkan aplikasi tetap terbuka selama proses sinkronisasi.
+Untuk pemindaian yang lebih cepat, aktifkan Pemindaian latar belakang dan mulai pemutaran audio, karena memutar audio di latar belakang mencegah sistem iOS/macOS membongkar aplikasi. Atau, Anda dapat membiarkan aplikasi tetap terbuka selama proses sinkronisasi.
 
-Ketuk **Mulai Sinkronisasi** untuk memulai dan lihat kemajuan sinkronisasi di bagian bawah layar ini.
+Ketuk **Mulai pemindaian** untuk memulai dan lihat kemajuan sinkronisasi di bagian bawah layar ini.
 
 Itu semua untuk sinkronisasi online; mari lanjutkan.
 
@@ -86,30 +86,31 @@ Itu semua untuk sinkronisasi online; mari lanjutkan.
 
 Proses penting lainnya adalah sinkronisasi metadata. Proses ini memuat metadata untuk trek yang ditambahkan ke perpustakaan musik, memungkinkan aplikasi mengelompokkannya berdasarkan artis, album, dan genre menggunakan data dari tag metadata.
 
-Untuk mengkonfigurasi ini, buka layar **Pengaturan Perpustakaan Musik** dan ketuk **Pembacaan Metadata** untuk memperbarui pengaturan.
+Untuk mengkonfigurasi ini, buka layar pengaturan **Perpustakaan** dan ketuk **Pemindaian metadata** untuk memperbarui pengaturan.
 
 ![Pembacaan Metadata](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Mode yang Tersedia untuk Pembaca Metadata:**
+**Mode membaca:** Di bagian **Mode membaca**, aktifkan kombinasi apa pun dari ketiga opsi berikut:
 
-- **Dinonaktifkan**: Pembaca metadata akan dinonaktifkan, dan nama file akan ditampilkan sebagai pengganti data dari tag audio.
 - **Lagu Saat Ini**: Aplikasi akan membaca metadata hanya untuk lagu yang sedang diputar. Gunakan opsi ini jika Anda memiliki koneksi jaringan yang lambat untuk mencegah pembaca metadata mengirim banyak permintaan ke server cloud, yang dapat menyebabkan gangguan pemutaran.
-- **Antrean Pemutar Audio**: Aplikasi akan membaca metadata untuk semua lagu dalam antrean pemutar audio.
-- **Perpustakaan Musik**: Aplikasi akan membaca metadata untuk semua lagu di perpustakaan musik.
+- **Antrean pemutaran**: Aplikasi akan membaca metadata untuk semua lagu dalam antrean pemutar audio.
+- **Perpustakaan**: Aplikasi akan membaca metadata untuk semua lagu di perpustakaan musik.
+
+Jika ketiga opsi dinonaktifkan, pembaca metadata dinonaktifkan, dan nama file akan ditampilkan sebagai pengganti data dari tag audio.
 
 **Kecepatan pembacaan metadata**: Anda dapat menyesuaikan kecepatan pembacaan metadata untuk memuat data lebih cepat, tetapi perhatikan bahwa ini mungkin menggunakan lebih banyak energi. Opsi ini hanya tersedia di Mac. Jika Anda ingin memperbarui metadata perpustakaan musik Anda lebih cepat, pertimbangkan untuk menggunakan versi Mac dari aplikasi, dan kemudian gunakan fitur pencadangan/pemulihan data di pengaturan aplikasi untuk mentransfer perpustakaan musik dari versi desktop ke versi iOS.
 
 **Penting**, pembaca metadata hanya memperbarui metadata di perpustakaan musik Anda dan tidak mengubah file yang disimpan di akun cloud atau penyimpanan lokal Anda. Jika Anda ingin mengedit metadata untuk file audio, Anda dapat melakukannya menggunakan editor tag bawaan, yang dapat diaktifkan dari tindakan yang sesuai di menu opsi.
 
-Ketika sakelar **Pembacaan metadata di latar belakang** aktif, pembaca metadata bekerja dalam mode latar belakang. Namun, jika aplikasi mengonsumsi banyak energi selama pemutaran audio, sistem iOS dapat menangguhkannya. Untuk mempercepat pembacaan metadata, hubungkan perangkat iOS Anda ke pengisi daya, mulai pemutaran audio untuk menjaga aplikasi tetap aktif di latar belakang, dan aktifkan pembacaan metadata di latar belakang. Atau, Anda dapat membiarkan aplikasi terbuka dan mengatur **Layar Selalu Aktif** di Pengaturan aplikasi - menu Layar (khusus iOS). Ini akan menonaktifkan timer kunci otomatis, menjaga aplikasi tetap aktif secara terus-menerus.
+Ketika sakelar **Pemindaian latar belakang** aktif, pembaca metadata bekerja dalam mode latar belakang. Namun, jika aplikasi mengonsumsi banyak energi selama pemutaran audio, sistem iOS dapat menangguhkannya. Untuk mempercepat pembacaan metadata, hubungkan perangkat iOS Anda ke pengisi daya, mulai pemutaran audio untuk menjaga aplikasi tetap aktif di latar belakang, dan aktifkan pembacaan metadata di latar belakang. Atau, Anda dapat membiarkan aplikasi terbuka dan mengaktifkan **Cegah kunci layar** di menu **Pengaturan → Jendela** aplikasi. Ini akan menonaktifkan timer kunci otomatis, menjaga aplikasi tetap aktif secara terus-menerus.
 
 **Penting**, jika Anda memiliki koleksi musik yang besar, disarankan untuk menggunakan versi desktop aplikasi untuk sinkronisasi metadata. Anda kemudian dapat menggunakan fitur pencadangan dan pemulihan data untuk mentransfer perpustakaan musik yang disinkronkan dari desktop, tersedia di pengaturan aplikasi.
 
-Ketika **Normalisasi encoding metadata** diaktifkan, aplikasi akan secara otomatis menormalisasi encoding metadata untuk semua lagu di perpustakaan musik. Ini memperbaiki masalah dengan encoding yang rusak (misalnya, dari mengedit file di PC Windows) dan mencegah informasi yang salah ditampilkan saat trek diputar atau ditambahkan ke perpustakaan.
+Ketika **Normalisasi pengodean metadata** diaktifkan, aplikasi akan secara otomatis menormalisasi encoding metadata untuk semua lagu di perpustakaan musik. Ini memperbaiki masalah dengan encoding yang rusak (misalnya, dari mengedit file di PC Windows) dan mencegah informasi yang salah ditampilkan saat trek diputar atau ditambahkan ke perpustakaan.
 
 Tindakan **Muat ulang metadata** akan menandai semua file di perpustakaan musik Anda sebagai memiliki metadata yang hilang, memicu pembaca metadata untuk menyegarkan metadata untuk setiap file di perpustakaan Anda.
 
-Ketuk **Mulai Pembacaan Metadata** untuk memulai pembaca metadata. Kemajuan operasi akan ditampilkan di bawah.
+Ketuk **Mulai pemindaian metadata** untuk memulai pembaca metadata. Kemajuan operasi akan ditampilkan di bawah.
 
 ## Sinkronisasi Musik Offline
 
@@ -118,19 +119,19 @@ Jika Anda memutuskan nanti untuk membuat beberapa album tersedia secara offline 
 1. Gunakan tindakan **Unduh** untuk mengunduh seluruh konten folder ke perangkat Anda.
 2. Gunakan **Mode Offline** yang lebih canggih. Dengan Mode Offline, aplikasi akan secara berkala memeriksa folder cloud untuk perubahan apa pun, dan jika file baru ditemukan, aplikasi akan mengunduh file yang hilang ke perangkat Anda secara otomatis.
 
-Untuk mengaktifkan mode offline untuk folder, ketuk tombol **Lebih banyak tindakan** dan pilih item menu **Mengaktifkan mode offline**.
+Untuk mengaktifkan mode offline untuk folder, ketuk tombol **Tindakan lainnya** dan pilih item menu **Aktifkan mode offline**.
 
-![Mengaktifkan mode offline](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
+![Aktifkan mode offline](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-Aplikasi akan menambahkan folder yang dipilih ke antrean transfer. Anda dapat memeriksa antrean di Pengaturan - Manajer File - Tugas Transfer.
+Aplikasi akan menambahkan folder yang dipilih ke antrean transfer. Anda dapat memeriksa antrean di Pengaturan - Pengelola file - Tugas transfer file.
 
 ![Antrean Transfer](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Semua file yang diunduh akan muncul di bagian **File Lokal - Folder offline**. Ketika Anda membuat perubahan pada folder online di server cloud (seperti menambahkan, menghapus, atau memperbarui file), aplikasi akan memeriksa pembaruan dan menyinkronkan salinan lokal folder ini di perangkat Anda.
 
-Sekarang, mari kembali ke **Pengaturan Perpustakaan Musik** dan buka layar **Sinkronisasi Musik Offline**.
+Sekarang, buka **Pengaturan > Pengelola file** dan ketuk **Folder offline yang disinkronkan** di bagian **Folder offline**.
 
-Di bagian **Folder offline yang disinkronkan**, Anda dapat:
+Di layar **Folder offline yang disinkronkan**, Anda dapat:
 
 - Memulai sinkronisasi folder offline secara manual
 - Menampilkan folder offline di folder induknya
@@ -138,9 +139,9 @@ Di bagian **Folder offline yang disinkronkan**, Anda dapat:
 
 ![Folder Offline yang Disinkronkan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Interval Waktu:** Anda dapat mengatur interval waktu seberapa sering aplikasi harus memeriksa folder offline untuk modifikasi.
+**Interval sinkronisasi:** Di layar **Pengaturan > Pengelola file** yang sama, Anda dapat mengatur interval waktu seberapa sering aplikasi harus memeriksa folder offline untuk modifikasi.
 
-**Mulai Pemindaian Folder Lokal:** Opsi ini memindai semua folder lokal yang terletak di direktori Documents aplikasi untuk menemukan file audio yang didukung. Semua file lokal ini ditambahkan dengan mulus ke perpustakaan musik Anda. Perhatikan bahwa file lokal yang disimpan di luar aplikasi ini harus ditambahkan ke perpustakaan musik secara manual, karena pembatasan keamanan iOS/macOS mencegah aplikasi mengakses file di luar direktori Documents aplikasi.
+**Mulai pemindaian** (di **Pengaturan > Perpustakaan > Pemindaian penyimpanan lokal**): Opsi ini memindai semua folder lokal yang terletak di direktori Documents aplikasi untuk menemukan file audio yang didukung. Semua file lokal ini ditambahkan dengan mulus ke perpustakaan musik Anda. Perhatikan bahwa file lokal yang disimpan di luar aplikasi ini harus ditambahkan ke perpustakaan musik secara manual, karena pembatasan keamanan iOS/macOS mencegah aplikasi mengakses file di luar direktori Documents aplikasi.
 
 **Penting:** Disarankan untuk secara berkala memulai sinkronisasi musik offline agar perpustakaan musik Anda tetap diperbarui dengan file lokal Anda.
 
@@ -149,11 +150,11 @@ Itu semua untuk hari ini! Kami berharap panduan ini membantu Anda mengkonfiguras
 ## FAQ
 
 {{% ls-details title="Bisakah saya melakukan streaming musik iCloud tanpa mengunduh file ke iPhone saya?" closed="true" %}}
-Ya. Ketika Anda menghubungkan iCloud Drive di Evermusic atau Flacbox dan menggunakan Sinkronisasi Musik Online, aplikasi membuat tautan ke file cloud Anda dan melakukan streaming sesuai permintaan. File tidak diunduh kecuali Anda secara eksplisit mengaktifkan Mode Offline.
+Ya. Ketika Anda menghubungkan iCloud Drive di Evermusic atau Flacbox dan menggunakan Pemindaian penyimpanan cloud, aplikasi membuat tautan ke file cloud Anda dan melakukan streaming sesuai permintaan. File tidak diunduh kecuali Anda secara eksplisit mengaktifkan Mode Offline.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa impor musik iCloud lambat di Flacbox atau Evermusic?" closed="true" %}}
-Impor lambat biasanya disebabkan oleh pembacaan metadata pada perpustakaan besar melalui koneksi seluler. Aktifkan Sinkronisasi Latar Belakang, mulai pemutaran audio untuk menjaga aplikasi tetap aktif, dan pertimbangkan menggunakan versi Mac untuk sinkronisasi awal koleksi besar.
+Impor lambat biasanya disebabkan oleh pembacaan metadata pada perpustakaan besar melalui koneksi seluler. Aktifkan Pemindaian latar belakang, mulai pemutaran audio untuk menjaga aplikasi tetap aktif, dan pertimbangkan menggunakan versi Mac untuk sinkronisasi awal koleksi besar.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah panduan ini berfungsi dengan layanan cloud selain iCloud?" closed="true" %}}
@@ -169,5 +170,5 @@ Tidak. Pembaca metadata hanya memperbarui informasi tampilan di perpustakaan mus
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara membuat album tersedia secara offline?" closed="true" %}}
-Gunakan fitur Mode Offline. Ketuk **Lebih banyak tindakan** pada folder cloud mana pun dan pilih **Mengaktifkan mode offline**. Aplikasi mengunduh semua file dan menjaganya tetap sinkron dengan versi cloud secara otomatis.
+Gunakan fitur Mode Offline. Ketuk **Tindakan lainnya** pada folder cloud mana pun dan pilih **Aktifkan mode offline**. Aplikasi mengunduh semua file dan menjaganya tetap sinkron dengan versi cloud secara otomatis.
 {{% /ls-details %}}

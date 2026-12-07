@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Özet:** [Everdisk](/products/everdisk), **iPhone veya iPad'inizi kablosuz bir sürücüye** ve diğer cihazlarınıza da bağlanan bir merkeze dönüştüren yeni uygulamamızdır. **Start** düğmesine dokunun ve Everdisk **aynı anda dört sunucu** çalıştırsın: akıllı TV'ler ve medya oynatıcıları için **DLNA**, herhangi bir web tarayıcısı için **HTTP**, Finder, Windows ve Linux için **WebDAV** ve dosya uygulamaları için **FTP**. Her cihaz sevdiği şekilde bağlanır. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşın, kablosuz olarak bir TV'ye akış yapın, cihazınızı ağ sürücüsü olarak bağlayın veya Wi-Fi olmadığında dosyaları bir **USB kablosu** üzerinden taşıyın. Everdisk ayrıca **DLNA, WebDAV, FTP ve SFTP** sunucularına dışarı doğru bağlanır, sıkıştırma ve açma özellikli yerleşik bir **dosya yöneticisine** sahiptir ve **belgeleri PDF olarak tarayabilir**, **PDF'leri işaretleyip imzalayabilir** ve eksiksiz bir **PDF araç takımı** çalıştırabilir. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Her şey yerel ağınızda kalır. Ücretsiz indirme, isteğe bağlı tek seferlik Premium Lifetime satın alma seçeneğiyle.
+**Özet:** [Everdisk](/products/everdisk), **iPhone veya iPad'inizi kablosuz bir sürücüye** ve diğer cihazlarınıza da bağlanan bir merkeze dönüştüren yeni uygulamamızdır. **Başlat** düğmesine dokunun ve Everdisk **aynı anda dört sunucu** çalıştırsın: akıllı TV'ler ve medya oynatıcıları için **DLNA**, herhangi bir web tarayıcısı için **HTTP**, Finder, Windows ve Linux için **WebDAV** ve dosya uygulamaları için **FTP**. Her cihaz sevdiği şekilde bağlanır. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşın, kablosuz olarak bir TV'ye akış yapın, cihazınızı ağ sürücüsü olarak bağlayın veya Wi-Fi olmadığında dosyaları bir **USB kablosu** üzerinden taşıyın. Everdisk ayrıca **DLNA, WebDAV, FTP ve SFTP** sunucularına dışarı doğru bağlanır, sıkıştırma ve açma özellikli yerleşik bir **dosya yöneticisine** sahiptir ve **belgeleri PDF olarak tarayabilir**, **PDF'leri işaretleyip imzalayabilir** ve eksiksiz bir **PDF araç takımı** çalıştırabilir. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Her şey yerel ağınızda kalır. Ücretsiz indirme, isteğe bağlı tek seferlik Premium Lifetime satın alma seçeneğiyle.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 Yeni bir uygulamayı sunmaktan mutluluk duyuyoruz: **[Everdisk](/products/everdisk)**.
 
-Everdisk, **iPhone veya iPad'inizi kablosuz bir sürücüye** ve diğer cihazlarınıza da bağlanan bir merkeze dönüştürür. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşın, diğer sunuculardan göz atın ve akış yapın ve her şeyi doğrudan cihazınızda yönetin. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Sadece Start düğmesine dokunun ve hazırsınız.
+Everdisk, **iPhone veya iPad'inizi kablosuz bir sürücüye** ve diğer cihazlarınıza da bağlanan bir merkeze dönüştürür. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşın, diğer sunuculardan göz atın ve akış yapın ve her şeyi doğrudan cihazınızda yönetin. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Sadece Başlat düğmesine dokunun ve hazırsınız.
 
 Fikir basit. Cebinizdeki telefon zaten fotoğraflarınızı, videolarınızı, müziğinizi ve belgelerinizi barındırıyor. Öyleyse bunları bir TV'ye, dizüstü bilgisayara veya başka bir telefona taşımak neden bir bulut hesabı, bir iTunes senkronizasyonu veya bir türlü bulamadığınız bir kablo gerektirsin ki? Everdisk bunların hepsini ortadan kaldırır. Cihazınızda zaten var olanı, zaten bağlı olduğunuz ağ üzerinden paylaşır.
 
@@ -37,13 +37,13 @@ Everdisk'in kalbi, **aynı anda dört sunucu** çalıştırmasıdır, böylece h
 - **WebDAV**, cihazınızın Mac Finder, Windows veya Linux'ta normal bir ağ sürücüsü olarak görünmesini sağlar, böylece dosyaları her iki yönde de sürükleyebilirsiniz.
 - **FTP**, dosya uygulamalarıyla ve klasik bir istemciyi sevenler gibi ileri düzey kullanıcılarla çalışır.
 
-**Start** düğmesine bir kez dokunun ve dördü de canlı. Bir akıllı TV, bir MacBook, bir tarayıcıdaki arkadaşınızın Android telefonu ve bir dosya uygulaması, aynı anda aynı cihaza bağlanabilir.
+**Başlat** düğmesine bir kez dokunun ve dördü de canlı. Bir akıllı TV, bir MacBook, bir tarayıcıdaki arkadaşınızın Android telefonu ve bir dosya uygulaması, aynı anda aynı cihaza bağlanabilir.
 
 ## TV'nizde izleyin
 
 Fotoğrafları, videoları ve müziği **DLNA üzerinden akıllı TV'lere ve medya oynatıcılara** doğrudan akış yapın. Kitaplığınız TV'de **önizleme küçük resimleriyle** kendiliğinden görünür, böylece onu büyük ekranda kablosuz ve ek uygulamalar olmadan keyifle izleyebilirsiniz.
 
-Cihazınızı ve TV'nizi aynı Wi-Fi ağına koyun, Start düğmesine dokunun ve telefonunuz TV'nin medya sunucuları listesinde görünsün. Onu açın ve fotoğraflarınızla videolarınız tam da büyük ekranda. Bir tatil albümünü göstermenin veya oturma odasında bir film oynatmanın kablosuz bir yolu.
+Cihazınızı ve TV'nizi aynı Wi-Fi ağına koyun, Başlat düğmesine dokunun ve telefonunuz TV'nin medya sunucuları listesinde görünsün. Onu açın ve fotoğraflarınızla videolarınız tam da büyük ekranda. Bir tatil albümünü göstermenin veya oturma odasında bir film oynatmanın kablosuz bir yolu.
 
 ## Herhangi bir web tarayıcısında açın
 
@@ -134,7 +134,7 @@ Uygulamayı beğendiyseniz, lütfen App Store'da bir puan bırakın. Gerçekten 
 ## Sıkça Sorulan Sorular
 
 {{% ls-details title="Everdisk nedir?" closed="true" %}}
-Everdisk, iPhone veya iPad'inizi kablosuz bir sürücüye ve diğer cihazlarınıza da bağlanan bir merkeze dönüştüren yeni bir uygulamadır. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşabilir, diğer sunuculardan göz atıp akış yapabilir ve her şeyi doğrudan cihazınızda yönetebilirsiniz. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Sadece Start düğmesine dokunun ve hazırsınız. Uygulama aynı anda dört sunucu çalıştırır: akıllı TV'ler ve medya oynatıcıları için DLNA, herhangi bir web tarayıcısı için HTTP, Finder, Windows ve Linux için WebDAV ve dosya uygulamaları ile ileri düzey kullanıcılar için FTP.
+Everdisk, iPhone veya iPad'inizi kablosuz bir sürücüye ve diğer cihazlarınıza da bağlanan bir merkeze dönüştüren yeni bir uygulamadır. Dosyalarınızı, fotoğraflarınızı, videolarınızı ve müziğinizi ağınızdaki her şeyle paylaşabilir, diğer sunuculardan göz atıp akış yapabilir ve her şeyi doğrudan cihazınızda yönetebilirsiniz. Hesap yok, bulut yok ve karşı tarafta yüklenecek ek uygulama yok. Sadece Başlat düğmesine dokunun ve hazırsınız. Uygulama aynı anda dört sunucu çalıştırır: akıllı TV'ler ve medya oynatıcıları için DLNA, herhangi bir web tarayıcısı için HTTP, Finder, Windows ve Linux için WebDAV ve dosya uygulamaları ile ileri düzey kullanıcılar için FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk ne kadar?" closed="true" %}}
@@ -146,7 +146,7 @@ Hayır. Bütün mesele bu. Diğer cihaz, zaten sahip olduğu araçları kullanar
 {{% /ls-details %}}
 
 {{% ls-details title="Fotoğrafları ve videoları TV'me nasıl akış yaparım?" closed="true" %}}
-TV'nizi veya medya oynatıcınızı ve cihazınızı aynı Wi-Fi ağına koyun, ardından fotoğraflarınız, videolarınız veya müziğiniz paylaşılmış halde Everdisk'te Start düğmesine dokunun. Cihazınız TV'nin medya sunucuları listesinde önizleme küçük resimleriyle kendiliğinden görünür. Onu TV'de açın ve kitaplığınızın keyfini büyük ekranda çıkarın. Kablo yok ve ek uygulama yok.
+TV'nizi veya medya oynatıcınızı ve cihazınızı aynı Wi-Fi ağına koyun, ardından fotoğraflarınız, videolarınız veya müziğiniz paylaşılmış halde Everdisk'te Başlat düğmesine dokunun. Cihazınız TV'nin medya sunucuları listesinde önizleme küçük resimleriyle kendiliğinden görünür. Onu TV'de açın ve kitaplığınızın keyfini büyük ekranda çıkarın. Kablo yok ve ek uygulama yok.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk'e Mac'imden veya PC'mden nasıl bağlanırım?" closed="true" %}}

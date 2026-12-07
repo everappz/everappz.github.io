@@ -24,11 +24,11 @@ Everdisk trasforma il tuo iPhone o iPad in un disco wireless che condivide file,
 {{% ls-details title="Cos'è Everdisk?" closed="true" %}}
 Everdisk è un'app **disco wireless** per iPhone e iPad. Trasforma il tuo dispositivo in un hub che condivide file, foto, video e musica a tua scelta con tutto ciò che è sulla tua rete locale, e si connette anche ad altri server così puoi sfogliare e riprodurre in streaming i loro file.<br><br>
 
-Fa girare cinque server contemporaneamente - **DLNA** per le TV, **HTTP** per i browser web, **WebDAV** per Finder/Windows/Linux, **SMB** per un disco di rete su Mac, Windows e Linux con cifratura opzionale, e **FTP** per le app di gestione file - così ogni dispositivo si connette come preferisce. Non ci sono account né cloud: tocchi **Avvia** e sei pronto. Include anche un gestore file, un lettore multimediale, una galleria foto, la scansione di documenti in PDF e comprimi/estrai.
+Fa girare cinque server contemporaneamente - **DLNA** per le TV, **HTTP** per i browser web, **WebDAV** per Finder/Windows/Linux, **SMB** per un disco di rete su Mac, Windows e Linux con cifratura opzionale, e **FTP** per le app di gestione file - così ogni dispositivo si connette come preferisce. Non ci sono account né cloud: tocchi **START** e sei pronto. Include anche un gestore file, un lettore multimediale, una galleria foto, la scansione di documenti in PDF e comprimi/estrai.
 {{% /ls-details %}}
 
 {{% ls-details title="Come funziona Everdisk?" closed="true" %}}
-Quando tocchi **Avvia**, Everdisk trasforma il tuo dispositivo in un server sulla tua rete locale e condivide i contenuti selezionati. Cinque diversi metodi di connessione funzionano contemporaneamente così dispositivi diversi possono connettersi nel modo che preferiscono:<br><br>
+Quando tocchi **START**, Everdisk trasforma il tuo dispositivo in un server sulla tua rete locale e condivide i contenuti selezionati. Cinque diversi metodi di connessione funzionano contemporaneamente così dispositivi diversi possono connettersi nel modo che preferiscono:<br><br>
 
 - **DLNA** - smart TV e lettori multimediali trovano automaticamente il tuo dispositivo e mostrano i tuoi contenuti con le miniature.<br>
 - **HTTP** - chiunque apre un link in un browser web per sfogliare e scaricare i tuoi file.<br>
@@ -44,22 +44,22 @@ No. Everdisk non richiede né account né connessione internet. Funziona interam
 {{% /ls-details %}}
 
 {{% ls-details title="Come inizio a condividere?" closed="true" %}}
-Apri la scheda **Condivisione**, tocca **Cosa condividere** e scegli i tuoi file, foto e/o musica, poi tocca il grande pulsante **Avvia**. La sezione **Come connettersi** mostra allora gli indirizzi esatti che gli altri dispositivi usano per connettersi. Tocca **Stop** per riportare tutto offline.
+Apri la scheda **Condivisione**, tocca **Cosa condividere** e scegli i tuoi file, foto e/o musica, poi tocca il grande pulsante **START**. La sezione **Come connettersi** mostra allora gli indirizzi esatti che gli altri dispositivi usano per connettersi. Tocca **STOP** per riportare tutto offline.
 {{% /ls-details %}}
 
 {{% ls-details title="Cosa posso condividere?" closed="true" %}}
 Tre tipi di contenuto, in qualsiasi combinazione:<br><br>
 
 - **File e cartelle** - la cartella Documenti dell'app (condivisa per impostazione predefinita), più tutte le cartelle o i singoli file che aggiungi con **Aggiungi cartella** e **Aggiungi file**.<br>
-- **Foto e video** - l'intera libreria Foto con **Consenti l'accesso a tutta la libreria Foto**, o solo gli elementi selezionati con **Aggiungi foto**.<br>
-- **Musica** - l'intera libreria Musica con **Consenti l'accesso a tutta la libreria Musica**, o i brani selezionati con **Aggiungi brani**.<br><br>
+- **Foto e video** - l'intera libreria Foto con **Consenti l'accesso a tutta la libreria foto**, o solo gli elementi selezionati con **Aggiungi foto**.<br>
+- **Musica** - l'intera libreria Musica con **Consenti l'accesso a tutta la libreria musicale**, o i brani selezionati con **Aggiungi brani**.<br><br>
 
 Devi selezionare almeno un elemento prima di poter avviare la condivisione. I brani protetti (DRM) e quelli disponibili solo nel cloud non possono essere condivisi.
 {{% /ls-details %}}
 
 {{% ls-details title="Come condivido le foto con il mio computer?" closed="true" %}}
-1. Nella schermata **Condivisione**, apri **Cosa condividere → Foto e video** e attiva **Consenti l'accesso a tutta la libreria Foto** (o aggiungi foto specifiche).<br>
-2. Tocca **Avvia**.<br>
+1. Nella schermata **Condivisione**, apri **Cosa condividere → Foto e video** e attiva **Consenti l'accesso a tutta la libreria foto** (o aggiungi foto specifiche).<br>
+2. Tocca **START**.<br>
 3. Sul computer, apri l'indirizzo **Browser** in qualsiasi browser web e scarica, oppure connettiti all'indirizzo **Computer (WebDAV)** da Finder (Mac) o Esplora file (Windows) e trascina le foto.<br><br>
 
 Suggerimento: mantieni il **Formato** delle foto su **Originale** per il trasferimento più veloce.
@@ -67,7 +67,7 @@ Suggerimento: mantieni il **Formato** delle foto su **Originale** per il trasfer
 
 {{% ls-details title="Come guardo i miei video o le mie foto su una TV?" closed="true" %}}
 1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **TV e Media Center (DLNA)** sia attivo.<br>
-2. Tocca **Avvia**.<br>
+2. Tocca **START**.<br>
 3. Sulla TV, apri il lettore multimediale integrato o l'app media server e scegli il tuo dispositivo dal suo nome nell'elenco dei media server.<br>
 4. Sfoglia e riproduci. Le miniature di anteprima compaiono automaticamente.<br><br>
 
@@ -75,7 +75,7 @@ Se una TV più vecchia non riproduce un video, abbassa la qualità in **Impostaz
 {{% /ls-details %}}
 
 {{% ls-details title="Come ascolto la mia musica?" closed="true" %}}
-Attiva **Consenti l'accesso a tutta la libreria Musica** (o aggiungi brani) sotto **Cosa condividere**, poi tocca **Avvia**. Puoi quindi ascoltare la tua musica dal browser web di un altro dispositivo (c'è un lettore integrato con coda, riproduzione casuale e ripetizione), da una TV DLNA, o in Everdisk stesso usando la modalità **Documenti → Musica**. La musica viene sempre condivisa nella sua qualità originale.
+Attiva **Consenti l'accesso a tutta la libreria musicale** (o aggiungi brani) sotto **Cosa condividere**, poi tocca **START**. Puoi quindi ascoltare la tua musica dal browser web di un altro dispositivo (c'è un lettore integrato con coda, riproduzione casuale e ripetizione), da una TV DLNA, o in Everdisk stesso usando la modalità **Documenti → Musica**. La musica viene sempre condivisa nella sua qualità originale.
 {{% /ls-details %}}
 
 {{% ls-details title="Come guardo i film dentro Everdisk?" closed="true" %}}
@@ -84,14 +84,14 @@ Tocca un video qualsiasi - nei tuoi Documenti, in una cartella collegata o in un
 
 {{% ls-details title="Come apro i miei file in un browser web?" closed="true" %}}
 1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **Browser (HTTP)** sia attivo.<br>
-2. Tocca **Avvia** e copia l'indirizzo **Browser** (o mostra il suo codice QR).<br>
+2. Tocca **START** e copia l'indirizzo **Browser** (o mostra il suo codice QR).<br>
 3. Sull'altro dispositivo, apri qualsiasi browser web e digita quell'indirizzo.<br><br>
 
 L'altra persona può sfogliare in griglia o elenco, vedere le foto in una galleria a schermo intero, ascoltare la musica e scaricare i file - compreso scaricare un'intera cartella come un unico **Archive.zip**. Se hai attivato **Modifica dei file**, può anche caricarti dei file. Non serve installare nulla dalla sua parte.
 {{% /ls-details %}}
 
 {{% ls-details title="Come uso il mio dispositivo come disco di rete in Finder?" closed="true" %}}
-1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **Computer (WebDAV)** sia attivo, poi tocca **Avvia**.<br>
+1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **Computer (WebDAV)** sia attivo, poi tocca **START**.<br>
 2. Sul Mac, apri Finder e scegli **Vai → Connessione al server** (o premi **⌘K**).<br>
 3. Inserisci l'indirizzo **Computer (WebDAV)** mostrato in Everdisk e fai clic su **Connetti**.<br>
 4. Inserisci login e password se ne hai impostati; altrimenti connettiti come ospite.<br><br>
@@ -109,7 +109,7 @@ Inserisci login e password se ne hai impostati.
 {{% /ls-details %}}
 
 {{% ls-details title="Come mi connetto via SMB?" closed="true" %}}
-1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **Computer (avanzate)** (la connessione SMB) sia attivo, poi tocca **Avvia**.<br>
+1. In **Impostazioni → Condivisione → Connessioni**, assicurati che **Computer (avanzate)** (la connessione SMB) sia attivo, poi tocca **START**.<br>
 2. Copia l'indirizzo **SMB** mostrato nella schermata Condivisione - assomiglia a `smb://192.168.1.20:4455/Share`.<br>
 3. Connettiti dal tuo computer:<br>
 &nbsp;&nbsp;- **Mac:** il tuo dispositivo compare da solo nella **barra laterale del Finder** sotto **Posizioni** (Rete) - basta fare clic. Per connetterti manualmente, scegli **Vai → Connessione al server** (**⌘K**) e inserisci l'indirizzo.<br>
@@ -132,7 +132,7 @@ La Cifratura SMB fa parte dell'acquisto **Premium Lifetime** una tantum.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk funziona senza Wi-Fi?" closed="true" %}}
-Sì, con un **Mac** e un cavo. Collega il tuo iPhone o iPad al Mac, tocca **Autorizza** se richiesto, e tocca **Avvia**. Sulla schermata Condivisione compare un indirizzo di **Connessione via cavo** che finisce in `.local`; connettiti a esso da Finder (**⌘K**). Funziona del tutto senza Wi-Fi - perfetto su un aereo, in hotel o su una rete bloccata - ed è più veloce e più privato del Wi-Fi.
+Sì, con un **Mac** e un cavo. Collega il tuo iPhone o iPad al Mac, tocca **Autorizza** se richiesto, e tocca **START**. Sulla schermata Condivisione compare un indirizzo di **Connessione via cavo** che finisce in `.local`; connettiti a esso da Finder (**⌘K**). Funziona del tutto senza Wi-Fi - perfetto su un aereo, in hotel o su una rete bloccata - ed è più veloce e più privato del Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso usare il cavo USB con un PC Windows o Android?" closed="true" %}}
@@ -140,7 +140,7 @@ No. La connessione via cavo funziona solo con un **Mac**. I PC Windows e i dispo
 {{% /ls-details %}}
 
 {{% ls-details title="Perché devo tenere l'app aperta mentre condivido?" closed="true" %}}
-Il tuo iPhone o iPad è il server, e iOS non permette alle app di mantenere in esecuzione un server di rete in background. Quindi la condivisione funziona solo mentre Everdisk è **aperta sullo schermo**. Per i trasferimenti lunghi, tieni l'app in primo piano, collegala all'alimentazione e imposta **Blocco automatico** su **Mai** nell'app Impostazioni di iOS. Puoi anche attivare **Avvisami prima di disconnettere** così Everdisk ti avvisa prima che il sistema la metta in pausa.
+Il tuo iPhone o iPad è il server, e iOS non permette alle app di mantenere in esecuzione un server di rete in background. Quindi la condivisione funziona solo mentre Everdisk è **aperta sullo schermo**. Per i trasferimenti lunghi, tieni l'app in primo piano, collegala all'alimentazione e imposta **Blocco automatico** su **Mai** nell'app Impostazioni di iOS. Puoi anche attivare **Avvisa prima di disconnettere** così Everdisk ti avvisa prima che il sistema la metta in pausa.
 {{% /ls-details %}}
 
 {{% ls-details title="Cosa è più veloce - il Wi-Fi o il cavo?" closed="true" %}}
@@ -170,7 +170,7 @@ Sì. Lo controlla l'interruttore **Modifica dei file** in **Impostazioni → Con
 {{% /ls-details %}}
 
 {{% ls-details title="Come blocco un dispositivo che non riconosco?" closed="true" %}}
-Nella schermata **Condivisione**, trova il dispositivo sotto **Chi è connesso**, tocca il suo pulsante altre azioni e scegli **Blocca questo dispositivo**. Gestisci i dispositivi bloccati in **Impostazioni → Condivisione → Accesso → Dispositivi bloccati**, dove puoi sbloccarne uno o scegliere **Sblocca tutti**.
+Nella schermata **Condivisione**, trova il dispositivo sotto **Chi è connesso**, tocca il suo pulsante altre azioni e scegli **Blocca questo dispositivo**. Gestisci i dispositivi bloccati in **Impostazioni → Condivisione → Accesso → Dispositivi bloccati**, dove puoi sbloccarne uno o scegliere **Sblocca tutti i dispositivi**.
 {{% /ls-details %}}
 
 {{% ls-details title="Se qualcuno elimina un file condiviso, è perso per sempre?" closed="true" %}}
@@ -219,7 +219,7 @@ Everdisk ha una suite integrata di **Strumenti PDF**. Apri il menu **•••**
 **Ottimizza**<br>
 - **Comprimi** - riduci le dimensioni di un PDF. Vedi la dimensione attuale e una dimensione stimata per ogni opzione prima di salvare.<br>
 - **Riconoscimento testo (OCR)** - trasforma un PDF scansionato in un **PDF ricercabile**, o esporta solo il testo in un file **.txt**.<br>
-- **Appiattisci** - fissa annotazioni e campi modulo nella pagina così non possono più essere modificati.<br><br>
+- **Unisci** - fissa annotazioni e campi modulo nella pagina così non possono più essere modificati.<br><br>
 
 **Sicurezza**<br>
 - **Password** - imposta, cambia o rimuovi la password necessaria per aprire il PDF.<br>
@@ -241,7 +241,7 @@ Tocca l'opzione che vuoi ed Everdisk salva il PDF più piccolo.
 {{% /ls-details %}}
 
 {{% ls-details title="Come rendo ricercabile un PDF scansionato (OCR)?" closed="true" %}}
-Apri il menu **•••** del PDF → **Strumenti PDF** → **Riconoscimento testo**. Scegli **PDF ricercabile** per aggiungere un livello di testo nascosto così puoi cercare e selezionare il testo (le pagine appaiono esattamente uguali), o **File di testo (.txt)** per salvare solo il testo riconosciuto accanto al PDF. I file grandi o scansionati possono richiedere un po' di tempo.
+Apri il menu **•••** del PDF → **Strumenti PDF** → **Riconoscimento del testo**. Scegli **PDF ricercabile** per aggiungere un livello di testo nascosto così puoi cercare e selezionare il testo (le pagine appaiono esattamente uguali), o **File di testo (.txt)** per salvare solo il testo riconosciuto accanto al PDF. I file grandi o scansionati possono richiedere un po' di tempo.
 {{% /ls-details %}}
 
 {{% ls-details title="Come proteggo un file PDF con una password?" closed="true" %}}
@@ -253,11 +253,11 @@ Questo protegge il **file** PDF stesso, cosa diversa dal **login e password** ch
 {{% ls-details title="Posso disegnare o firmare su un PDF in Everdisk?" closed="true" %}}
 Sì. Tocca un PDF (o una foto) nella scheda **Documenti** per aprirlo nel visualizzatore integrato, poi usa gli strumenti di **Annotazione** per **disegnare, evidenziare, aggiungere testo e forme e firmare** con il dito. Le tue modifiche vengono salvate direttamente nel file.<br><br>
 
-Se vuoi rendere quei segni permanenti così non possono più essere modificati, apri il menu **••• → Strumenti PDF → Appiattisci** del PDF. Per aggiungere una password, eseguire l'OCR, comprimere o modificare le informazioni del documento, usa gli altri **Strumenti PDF** (vedi la domanda qui sopra).
+Se vuoi rendere quei segni permanenti così non possono più essere modificati, apri il menu **••• → Strumenti PDF → Unisci** del PDF. Per aggiungere una password, eseguire l'OCR, comprimere o modificare le informazioni del documento, usa gli altri **Strumenti PDF** (vedi la domanda qui sopra).
 {{% /ls-details %}}
 
 {{% ls-details title="Posso collegare una cartella che si trova altrove sul mio dispositivo?" closed="true" %}}
-Sì. Nella scheda **Documenti**, apri il menu ••• e scegli **Collega cartella**, poi scegli una cartella qualsiasi sul tuo dispositivo. Compare in alto con l'etichetta **Collegata** e può essere condivisa in rete come qualsiasi altra cartella. Usa **Scollega** dalle sue Info per rimuoverla - la cartella e i file restano sul tuo dispositivo.
+Sì. Nella scheda **Documenti**, apri il menu ••• e scegli **Connetti cartella**, poi scegli una cartella qualsiasi sul tuo dispositivo. Compare in alto con l'etichetta **Connesso** e può essere condivisa in rete come qualsiasi altra cartella. Usa **Disconnetti cartella** dal suo menu altre azioni (•••) per rimuoverla - la cartella e i file restano sul tuo dispositivo.
 {{% /ls-details %}}
 
 {{% ls-details title="Le persone possono caricare file sul mio dispositivo?" closed="true" %}}
@@ -288,7 +288,7 @@ Le impostazioni predefinite sono **HTTP 80**, **WebDAV 8080**, **SMB 4455** e **
 {{% ls-details title="Everdisk è gratis, e cosa aggiunge Premium?" closed="true" %}}
 Everdisk si scarica **gratis**. Puoi far girare tutti e cinque i server, proteggere l'accesso con una password, condividere l'intera libreria Foto e Musica, usare il gestore file, scansionare in PDF e connetterti ad altri server. La versione gratuita condivide fino a **5 cartelle** e salva fino a **10 connessioni ai server**.<br><br>
 
-Un acquisto **Premium Lifetime** una tantum (non un abbonamento) aggiunge: **Cartelle illimitate**, **Connessioni illimitate**, **Conversione di foto e video** (qualità diversa da Originale), **Cifratura SMB** (SMB3/AES), **Porte personalizzate**, **Avvio automatico della condivisione** e **Personalizzazione del dispositivo**.
+Un acquisto **Premium Lifetime** una tantum (non un abbonamento) aggiunge: **Cartelle illimitate**, **Connessioni illimitate**, **Conversione foto e video** (qualità diversa da Originale), **Configurazione avanzata del server** (porte personalizzate e cifratura SMB3/AES), **Avvio automatico della condivisione** e **Personalizzazione del dispositivo**.
 {{% /ls-details %}}
 
 {{% ls-details title="Premium è un abbonamento? Funziona sui miei altri dispositivi?" closed="true" %}}

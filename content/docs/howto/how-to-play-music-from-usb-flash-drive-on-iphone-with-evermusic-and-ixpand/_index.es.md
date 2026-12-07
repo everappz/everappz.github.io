@@ -14,7 +14,7 @@ readingTime: 3
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_cbcf3bdd49c8493bbccf28e6922ea5fe~mv2.jpg" alt="Evermusic with iXpand Flash Drive" width="800" >}}
 
-¿Estás cansado de quedarte sin espacio en tu iPhone o iPad? Con Evermusic, puedes escuchar tu música sin esfuerzo directamente desde una unidad flash SanDisk iXpand y liberar valioso espacio de almacenamiento para fotos y otras aplicaciones esenciales. ¡Imagina ahorrar hasta 256 GB de espacio en tu iPhone! La unidad flash iXpand es un dispositivo compacto con un conector lightning en un extremo y un conector USB estándar en el otro. Puedes transferir archivos fácilmente entre tu computadora doméstica y tu iPhone.
+¿Estás cansado de quedarte sin espacio en tu iPhone o iPad? Con Evermusic, puedes escuchar tu música sin esfuerzo directamente desde una unidad flash SanDisk iXpand y liberar valioso espacio de almacenamiento para fotos y otras aplicaciones esenciales. ¡Imagina ahorrar hasta 256 GB de espacio en tu iPhone! La unidad flash iXpand es un dispositivo compacto con un conector lightning en un extremo y un conector USB estándar en el otro. Puedes transferir archivos fácilmente entre tu ordenador doméstico y tu iPhone.
 
 ## Verificar la unidad flash iXpand
 

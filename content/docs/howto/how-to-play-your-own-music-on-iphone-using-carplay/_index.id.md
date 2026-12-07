@@ -116,24 +116,26 @@ Layar ini memberi Anda akses cepat ke favorit, terbaru, daftar putar, tandai hal
 {{< ls-card title="" subtitle="Perpustakaan" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Bagian **Perpustakaan** berisi kategori berikut:
+Bagian **Perpustakaan** diatur sebagai berikut:
 
-- **Lanjutkan Pemutaran** – Lanjutkan daftar putar atau antrian lagu terakhir Anda
-- **Favorit** – Trek yang telah Anda tandai dengan bintang
-- **Terbaru** – Lagu yang baru saja Anda putar
-- **Lagu Belum Diputar** – Trek yang telah ditambahkan tetapi belum diputar
-- **Tandai Halaman** – Posisi tersimpan dalam file audio panjang
-- **Daftar Putar** – Koleksi kustom dan yang dibuat otomatis
-- **Lagu** – Semua lagu dikelompokkan berdasarkan judul
-- **Album** – Dikelompokkan berdasarkan nama album
-- **Artis Album** – Dikelompokkan berdasarkan metadata artis album
-- **Artis** – Dikelompokkan berdasarkan tag artis
-- **Genre** – Berdasarkan info genre yang disematkan
-- **Komposer** – Diatur berdasarkan metadata komposer
-- **File dalam Aplikasi Ini** – File offline yang disimpan dalam aplikasi
-- **File di iPhone Ini** – Trek yang diimpor secara manual dari aplikasi File
-- **Musik iTunes** – Musik dari perpustakaan iPod Anda (tidak termasuk Apple Music)
-- **File Online** – Musik yang di-streaming langsung dari layanan cloud
+- **Lanjutkan pemutaran** – Ditampilkan di bagian atas saat **Simpan antrean pemutaran** diaktifkan. Lanjutkan daftar putar atau antrian lagu terakhir Anda
+- **Akses cepat**:
+  - **Favorit** – Trek yang telah Anda tandai dengan bintang
+  - **Terbaru** – Lagu yang baru saja Anda putar
+  - **Lagu yang belum diputar** – Trek yang telah ditambahkan tetapi belum diputar
+  - **Penanda** – Posisi tersimpan dalam file audio panjang
+- **Kategori**:
+  - **Daftar Putar** – Koleksi kustom dan yang dibuat otomatis
+  - **Lagu** – Semua lagu dikelompokkan berdasarkan judul
+  - **Album** – Dikelompokkan berdasarkan nama album
+  - **Artis album** – Dikelompokkan berdasarkan metadata artis album
+  - **Artis** – Dikelompokkan berdasarkan tag artis
+  - **Genre** – Berdasarkan info genre yang disematkan
+  - **Komposer** – Diatur berdasarkan metadata komposer
+- **Lokasi**:
+  - **File lokal** – File offline yang disimpan dalam aplikasi dan trek yang diimpor dari aplikasi File, dikelompokkan berdasarkan lagu, album, artis, dan lainnya. Untuk menelusurinya sebagai folder, gunakan tab **File Lokal** (bagian **File dalam aplikasi ini** dan **File di iPhone Ini**)
+  - **File online** – Musik yang di-streaming langsung dari layanan cloud
+- **Musik iTunes** – Ditampilkan setelah Lokasi: musik dari perpustakaan iPod Anda (tidak termasuk Apple Music), dikelompokkan berdasarkan lagu, album, artis, dan lainnya
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tampilan Album" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Dari sini, Anda dapat terhubung ke platform cloud populer seperti Dropbox, Googl
 
 Layar **Koneksi** mencakup bagian berikut:
 
-- **File Favorit** – Akses cepat ke folder atau file yang telah ditandai sebagai favorit untuk navigasi cepat, sangat berguna di CarPlay.
-- **File yang Baru Dibuka** – Lihat file terbaru yang telah Anda akses dari layanan yang terhubung.
+- **Favorit** (di **Akses cepat**) – Akses cepat ke folder atau file yang telah ditandai sebagai favorit untuk navigasi cepat, sangat berguna di CarPlay.
+- **Terbaru** (di **Akses cepat**) – Lihat file terbaru yang telah Anda akses dari layanan yang terhubung.
 - **Penyimpanan Cloud** – Kelola semua layanan cloud dan drive jaringan lokal yang terhubung.
 
-Anda dapat menghubungkan layanan cloud baru menggunakan opsi **"Hubungkan ke Penyimpanan Cloud"** di layar Koneksi utama. Setelah terhubung, Anda dapat menavigasi folder, menelusuri perpustakaan musik, dan bahkan streaming atau mengunduh trek saat bepergian. Jika folder sangat dalam, Anda dapat **menandainya sebagai Favorit** untuk akses mudah nanti — sangat membantu bagi pengguna CarPlay yang menginginkan navigasi cepat.
+Anda dapat menghubungkan layanan cloud baru menggunakan opsi **"Hubungkan penyimpanan cloud"** di layar Koneksi utama. Setelah terhubung, Anda dapat menavigasi folder, menelusuri perpustakaan musik, dan bahkan streaming atau mengunduh trek saat bepergian. Jika folder sangat dalam, Anda dapat **menandainya sebagai Favorit** untuk akses mudah nanti — sangat membantu bagi pengguna CarPlay yang menginginkan navigasi cepat.
 
 Anda juga dapat menggunakan **Wi-Fi Drive** atau **Berbagi File iTunes** untuk mengimpor musik dari komputer secara nirkabel atau melalui USB. Dukungan untuk menghubungkan ke perangkat NAS, drive eksternal, dan jaringan lokal memberi Anda kontrol penuh atas cara Anda menyimpan dan mengakses musik.
 
@@ -174,13 +176,13 @@ Bagian **File Lokal** adalah pusat utama Anda untuk mengelola file audio yang di
 
 Layar **File Lokal** diatur ke dalam bagian-bagian utama berikut:
 
-- **File Favorit** – Pintasan ke folder atau file yang telah ditandai sebagai favorit. Sangat berguna untuk CarPlay atau akses cepat.
-- **File yang Baru Dibuka** – Trek dan folder yang baru-baru ini dibuka dari penyimpanan lokal.
+- **Favorit** (di **Akses cepat**) – Pintasan ke folder atau file yang telah ditandai sebagai favorit. Sangat berguna untuk CarPlay atau akses cepat.
+- **Terbaru** (di **Akses cepat**) – Trek dan folder yang baru-baru ini dibuka dari penyimpanan lokal.
 - **Dokumen** – Menampilkan semua file dan folder yang terletak di direktori Dokumen internal aplikasi. Termasuk item yang ditambahkan melalui unduhan cloud, Wi-Fi Drive, Berbagi File iTunes, atau transfer USB.
 - **Folder offline** – Menampilkan semua folder yang telah ditandai untuk penggunaan offline (misalnya folder cloud, album, daftar putar, atau koleksi artis yang diunduh untuk pemutaran offline).
 - **iCloud** – Menampilkan konten yang disinkronkan melalui iCloud Drive, memastikan akses di semua perangkat.
 - **Folder Perangkat** – Folder yang terletak di luar aplikasi di iPhone/iPad Anda. Ini ditambahkan secara manual melalui pemilih file sistem atau koneksi folder.
-- **Pemutar Audio** – Folder cache yang digunakan untuk crossfade dan optimisasi kinerja. Dapat dinonaktifkan atau dibersihkan di pengaturan.
+- **Cache pemutaran** – Folder cache yang digunakan untuk crossfade dan optimisasi kinerja. Dapat dinonaktifkan atau dibersihkan di pengaturan.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Folder Perangkat di File Lokal" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ Saat Anda membuka folder, Anda akan menemukan serangkaian tindakan berguna di ba
 - **Acak Semua** – Menambahkan file yang sama dalam urutan acak.
 - **Lanjutkan Pemutaran** – Lanjutkan pemutaran dari posisi terakhir yang disimpan jika diaktifkan di pengaturan aplikasi.
 
-## Batas Kedalaman Konten
+## Batas navigasi
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Batas Kedalaman Konten" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Batas navigasi" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Saat menggunakan CarPlay, Anda mungkin menemui kesalahan **"Batas Kedalaman Konten"** — terutama jika perpustakaan musik Anda memiliki banyak folder yang sangat bertingkat.
+Saat menggunakan CarPlay, Anda mungkin menemui peringatan **"Batas navigasi"** — terutama jika perpustakaan musik Anda memiliki banyak folder yang sangat bertingkat.
 Ini terjadi karena keterbatasan dalam sistem CarPlay, yang membatasi berapa banyak level folder yang dapat ditampilkan.
 
 **Cara Memperbaikinya**
@@ -247,12 +249,12 @@ Layar ini memungkinkan Anda tetap mengontrol pengalaman mendengarkan saat berken
 Bagian **Pengaturan** di antarmuka CarPlay memungkinkan Anda menyesuaikan bagaimana aplikasi berperilaku saat berkendara. Pengaturan ini membantu meningkatkan kinerja, mengurangi gangguan, dan memberikan pengalaman mendengarkan yang lebih lancar.
 
 - **Segarkan Layar** – Muat ulang UI CarPlay secara manual dan perbarui semua elemen konten.
-- **Umum** – Konfigurasi pengaturan pemutaran audio penting:
+- **Pemutaran** – Konfigurasi pengaturan pemutaran penting:
   - Mode Ulangi
   - Mode Acak
-  - Mode Output Audio
-  - Simpan Posisi Pemutaran
-  - Simpan Status Pemutar Audio
+  - Simpan posisi pemutaran
+  - Simpan antrean pemutaran
+- **Suara** – Pengaturan audio seperti Mode keluaran audio, bersama dengan Ekualiser audio, Pemutaran silang lembut, dan Pemutaran tanpa jeda yang dijelaskan di bawah.
 
 - **Urutkan** – Sesuaikan bagaimana konten diurutkan di menu CarPlay seperti file, perpustakaan musik, dan koneksi.
 
@@ -260,12 +262,12 @@ Bagian **Pengaturan** di antarmuka CarPlay memungkinkan Anda menyesuaikan bagaim
 {{< ls-card title="" subtitle="Menu Opsi Pengurutan" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Batas Pemuatan Konten** – Atur berapa banyak item yang harus muncul per layar. Batas yang lebih rendah meningkatkan kecepatan pemuatan dan mengurangi usaha scrolling.
+- **Item per halaman** – Atur berapa banyak item yang harus muncul per layar. Batas yang lebih rendah meningkatkan kecepatan pemuatan dan mengurangi usaha scrolling.
 - **Tampilkan Gambar** – Aktifkan/nonaktifkan artwork album dan ikon. Menonaktifkan gambar dapat meningkatkan kinerja CarPlay.
-- **Jeda Pemutaran Saat Terhubung** – Secara otomatis menjeda audio saat CarPlay terhubung untuk menghindari pemutaran keras yang tiba-tiba.
+- **Lanjutkan saat perangkat terhubung** – Opsi ini ada di aplikasi di bawah **Pengaturan → Pemutar audio → Umum**, bukan di layar CarPlay. Nonaktifkan jika Anda tidak ingin pemutaran dimulai secara otomatis saat CarPlay terhubung, untuk menghindari pemutaran keras yang tiba-tiba.
 - **Pemuatan File** – Tentukan jenis jaringan mana (Wi-Fi saja atau Wi-Fi + Seluler) yang harus digunakan saat memuat file cloud.
 
-- **Equalizer Audio**
+- **Ekualiser audio**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel Konfigurasi Equalizer" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Aktifkan equalizer audio bawaan, sesuaikan band frekuensi, dan pilih dari preset
 {{< ls-card title="" subtitle="Daftar Preset Equalizer" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Pemutaran Crossfade**
+- **Pemutaran silang lembut**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pemutaran Crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Aktifkan equalizer audio bawaan, sesuaikan band frekuensi, dan pilih dari preset
 
 Buat transisi yang mulus antar lagu dengan menumpangkan akhir satu trek dengan awal trek berikutnya. Durasi crossfade dapat disesuaikan.
 
-- **Pemutaran Gapless**
+- **Pemutaran tanpa jeda**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pemutaran Gapless" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ya. Baik Evermusic maupun Flacbox memungkinkan Anda terhubung ke layanan penyimp
 Tidak. Anda dapat mengunduh musik dari penyimpanan cloud untuk pemutaran offline. Setelah file disimpan secara lokal di iPhone Anda, file tersebut diputar melalui CarPlay tanpa koneksi internet apa pun.
 {{% /ls-details %}}
 
-{{% ls-details title="Mengapa saya melihat kesalahan Batas Kedalaman Konten di CarPlay?" closed="true" %}}
+{{% ls-details title="Mengapa saya melihat peringatan Batas navigasi di CarPlay?" closed="true" %}}
 CarPlay membatasi berapa banyak level folder yang dapat ditampilkan. Jika musik Anda berada di folder yang sangat bertingkat, tambahkan folder tersebut ke Favorit sehingga Anda dapat mengaksesnya langsung dari menu Favorit di CarPlay.
 {{% /ls-details %}}
 

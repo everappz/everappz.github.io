@@ -69,7 +69,7 @@ Usted tiene el control de su acceso. Si en algún momento desea revocar el acces
 
 Puede descargar cómodamente sus archivos personales de la cuenta de Google Drive conectada a su dispositivo, y estos archivos se colocarán en el directorio de Documentos de la App. Puede eliminar estos archivos en cualquier momento utilizando el gestor de archivos integrado en la aplicación. Nuestras aplicaciones no comparten ninguna información de su cuenta de Google.
 
-Nuestro uso y manejo de los datos obtenidos de las API de Google cumplen con la [Política de datos de usuario de los servicios de la API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado.
+Nuestro uso y tratamiento de los datos obtenidos de las API de Google cumplen con la [Política de datos de usuario de los servicios de la API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado.
 
 ## Anuncios móviles de Google
 
@@ -86,7 +86,7 @@ Algunas de nuestras aplicaciones utilizan Google Mobile Ads SDK para la monetiza
 
 ## Seguridad y confidencialidad de sus datos
 
-En EVERAPPZ SL, hemos adoptado todas las medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales que ha proporcionado. Estas medidas se toman para prevenir la alteración, pérdida o tratamiento no autorizado, según lo exige la ley, aunque la seguridad absoluta no existe. Asimismo, el personal de EVERAPPZ SL se compromete a manejar sus datos con el máximo cuidado y confidencialidad.
+En EVERAPPZ SL, hemos adoptado todas las medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales que ha proporcionado. Estas medidas se toman para prevenir la alteración, pérdida o tratamiento no autorizado, según lo exige la ley, aunque la seguridad absoluta no existe. Asimismo, el personal de EVERAPPZ SL se compromete a tratar sus datos con el máximo cuidado y confidencialidad.
 
 ## Notificación de cambios en la declaración de privacidad
 

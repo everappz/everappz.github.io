@@ -23,7 +23,7 @@ authors:
 - **Konwerter multimediów** - konwertuj filmy, wyodrębniaj dźwięk, twórz GIF-y i eksportuj filmy ze Zdjęć i iTunes.
 - **Wi-Fi Drive** - odtwarzacze wideo i muzyki bezpośrednio w przeglądarce komputera, a do tego galeria zdjęć, widok siatki i sortowanie.
 - **Miniatury podglądu** - zobacz klatkę podczas przewijania filmu.
-- **Wznawianie po połączeniu urządzenia** - odtwarzanie jest kontynuowane po ponownym połączeniu CarPlay lub słuchawek.
+- **Wznawiaj po połączeniu urządzenia** - odtwarzanie jest kontynuowane po ponownym połączeniu CarPlay lub słuchawek.
 - **Konfigurowalny pasek kart i pasek boczny** - wybierz elementy i ich kolejność na iPhonie, iPadzie i Macu.
 - **Bez reklam, bez trackerów** - koniec z reklamami i trackerami analitycznymi.
 
@@ -59,14 +59,14 @@ Wideo w CarPlay korzysta z **ustawień transkodowania AirPlay**, więc jedno mie
 
 - **Transkodowanie**: włącz, aby konwertować filmy, których samochód nie może odtworzyć. Gdy jest wyłączone, tylko pliki MP4, MOV i M4V otwierają się jako wideo, a inne filmy są odtwarzane jako dźwięk.
 - **Rozdzielczość wideo**: ekrany samochodowe są małe, więc 720p lub 480p często w zupełności wystarcza, a konwersja jest szybsza i mniej obciąża baterię.
-- **Ograniczyć do 30 fps** i **Przyspieszenie sprzętowe**: pozostaw obie opcje włączone, aby odtwarzanie było najpłynniejsze.
-- **Konwertować HDR na SDR**: włącz, jeśli filmy HDR wyglądają na ekranie samochodu zbyt ciemno lub blado.
+- **Ogranicz do 30 fps** i **Akceleracja sprzętowa**: pozostaw obie opcje włączone, aby odtwarzanie było najpłynniejsze.
+- **Konwertuj HDR na SDR**: włącz, jeśli filmy HDR wyglądają na ekranie samochodu zbyt ciemno lub blado.
 - **Jakość dźwięku**: przepływność AAC dla przekonwertowanego dźwięku, od 96 do 320 kbps.
-- **Transkodować wszystkie pliki**: konwertuj każde wideo, nawet obsługiwane, jeśli plik się zatrzymuje lub nie chce się odtworzyć.
+- **Transkoduj wszystkie pliki**: konwertuj każde wideo, nawet obsługiwane, jeśli plik się zatrzymuje lub nie chce się odtworzyć.
 
-### Wznawianie po połączeniu urządzenia
+### Wznawiaj po połączeniu urządzenia
 
-Zdarzyło Ci się wsiąść do samochodu, podłączyć CarPlay i nie słyszeć nic, dopóki nie nacisnąłeś Odtwórz? Nowa opcja **Wznawiać po połączeniu urządzenia** to naprawia. Gdy jest włączona, odtwarzanie jest automatycznie kontynuowane, gdy CarPlay, słuchawki lub inne urządzenie audio połączy się ponownie po rozłączeniu. Włącz ją w ustawieniach odtwarzacza.
+Zdarzyło Ci się wsiąść do samochodu, podłączyć CarPlay i nie słyszeć nic, dopóki nie nacisnąłeś Odtwórz? Nowa opcja **Wznawiaj po połączeniu urządzenia** to naprawia. Gdy jest włączona, odtwarzanie jest automatycznie kontynuowane, gdy CarPlay, słuchawki lub inne urządzenie audio połączy się ponownie po rozłączeniu. Włącz ją w ustawieniach odtwarzacza.
 
 ## AirPlay i Chromecast odtwarzają teraz niemal każde wideo
 
@@ -84,7 +84,7 @@ Evervideo ma wbudowany silnik transkodowania oparty na **FFmpeg**, zestawie narz
 
 ### Kilka dodatkowych szczegółów
 
-- **HDR do SDR.** Gdy opcja *Konwertować HDR na SDR* jest włączona, kolory HDR10 i HLG są mapowane tonalnie na standardowe kolory BT.709, dzięki czemu filmy HDR wyglądają prawidłowo na telewizorach bez HDR.
+- **HDR do SDR.** Gdy opcja *Konwertuj HDR na SDR* jest włączona, kolory HDR10 i HLG są mapowane tonalnie na standardowe kolory BT.709, dzięki czemu filmy HDR wyglądają prawidłowo na telewizorach bez HDR.
 - **Korektor wbudowany w strumień.** Apple TV lub Chromecast samodzielnie dekoduje strumień, więc efekty działające na telefonie nigdy by do niego nie dotarły. Gdy korektor audio lub wideo jest włączony, Evervideo dodaje Twoje ustawienia korektora do przekonwertowanego strumienia. Gdy przesuniesz suwak, strumień uruchamia się ponownie od bieżącej pozycji z nowymi ustawieniami.
 - **Wybór ścieżek wbudowany w strumień.** Przekonwertowany strumień zawiera jedną wybraną przez Ciebie ścieżkę audio i jedną ścieżkę wideo. Wybranie innej ścieżki uruchamia konwersję ponownie od bieżącej pozycji.
 - **AirPlay korzysta z odtwarzacza systemowego.** Gdy AirPlay jest aktywny, Evervideo odtwarza przez AVPlayer od Apple, który buforuje z wyprzedzeniem i synchronizuje głośniki AirPlay 2, oraz używa jednego odtwarzacza przez całą sesję, aby połączenie AirPlay nie zrywało się, gdy zaczyna się kolejny plik.
@@ -108,10 +108,10 @@ Każdy rodzaj przesyłania ma własne ustawienia transkodowania, więc możesz j
 
 - **Rozdzielczość wideo**: *Oryginał*, 1080p, 720p, 480p, 360p, 240p lub 160p. Wybierz niższą rozdzielczość, jeśli wideo zacina się w wolnej sieci. Niższe ustawienie przyspiesza też konwersję. *Oryginał* zachowuje rozdzielczość źródła i nigdy jej nie zwiększa.
 - **Jakość dźwięku**: przepływność AAC dla przekonwertowanego dźwięku, od 96 do 320 kbps (domyślnie 192 kbps). Wyższa brzmi bliżej oryginału, ale wymaga lepszego połączenia.
-- **Ograniczyć do 30 fps**: wideo 60 fps najtrudniej konwertować w czasie rzeczywistym. Ograniczenie do 30 fps mniej więcej o połowę zmniejsza nakład pracy i wymaganą przepustowość.
-- **Przyspieszenie sprzętowe**: wykorzystuje sprzęt wideo urządzenia, aby konwertować znacznie szybciej. Wyłącz je tylko wtedy, gdy wideo nie chce się odtworzyć.
-- **Konwertować HDR na SDR**: filmy HDR mogą na niektórych telewizorach wyglądać blado lub zbyt ciemno. Włącz tę opcję, aby mapować kolory HDR na standardowy zakres.
-- **Transkodować wszystkie pliki**: konwertuje każdy plik, nawet obsługiwany. Przydatne, gdy wideo się zatrzymuje lub nie chce się odtworzyć, na przykład wideo 4K na Chromecaście obsługującym tylko HD.
+- **Ogranicz do 30 fps**: wideo 60 fps najtrudniej konwertować w czasie rzeczywistym. Ograniczenie do 30 fps mniej więcej o połowę zmniejsza nakład pracy i wymaganą przepustowość.
+- **Akceleracja sprzętowa**: wykorzystuje sprzęt wideo urządzenia, aby konwertować znacznie szybciej. Wyłącz je tylko wtedy, gdy wideo nie chce się odtworzyć.
+- **Konwertuj HDR na SDR**: filmy HDR mogą na niektórych telewizorach wyglądać blado lub zbyt ciemno. Włącz tę opcję, aby mapować kolory HDR na standardowy zakres.
+- **Transkoduj wszystkie pliki**: konwertuje każdy plik, nawet obsługiwany. Przydatne, gdy wideo się zatrzymuje lub nie chce się odtworzyć, na przykład wideo 4K na Chromecaście obsługującym tylko HD.
 - **Pamięć podręczna transkodowania**: przekonwertowane części są zapisywane podczas przesyłania, więc ponowne odtworzenia i powtórki z nich korzystają. Możesz w każdej chwili wyczyścić pamięć podręczną, aby zwolnić miejsce.
 
 > **Wskazówka:** Transkodowanie odbywa się na Twoim urządzeniu podczas oglądania, więc zużywa więcej baterii i działa najlepiej przy silnym połączeniu Wi-Fi. Transkodowanie dotyczy plików zapisanych na urządzeniu i w bibliotece Zdjęć; filmy przesyłane strumieniowo z chmury i źródeł online są wysyłane do telewizora bez zmian.
@@ -126,7 +126,7 @@ Przeprojektowaliśmy też ekrany urządzeń AirPlay i Chromecast oraz dodaliśmy
 
 Evervideo 1.9 dodaje pełny **konwerter multimediów** wbudowany bezpośrednio w aplikację. Do tej pory zmiana formatu wideo, zmniejszenie go na potrzeby komunikatora czy zapisanie ścieżki dźwiękowej oznaczały instalację osobnej aplikacji do konwersji lub wysyłanie plików na stronę internetową. Teraz wszystko dzieje się na iPhonie, iPadzie lub Macu, bez wysyłania plików, bez znaków wodnych i bez czekania w kolejce online.
 
-Otwórz menu kontekstowe dowolnego pliku wideo lub audio i wybierz **Konwertować wideo**, **Konwertować dźwięk** lub **Wyodrębnić dźwięk**. Wybierz gotową konfigurację lub ustaw każdą opcję samodzielnie, wybierz ścieżkę audio, gdy plik ma ich więcej niż jedną, i stuknij **Konwertuj**. Konwersje działają w tle jako zadania: możesz dalej oglądać, przeglądać lub korzystać z innych aplikacji, śledzić postęp na liście zadań konwersji i znaleźć wyniki w nowym folderze **Przekonwertowane pliki**. Stamtąd możesz je odtwarzać, przenosić do folderu, wysyłać do chmury lub udostępniać w dowolnej aplikacji.
+Otwórz menu kontekstowe dowolnego pliku wideo lub audio i wybierz **Konwertuj wideo**, **Konwertuj audio** lub **Wyodrębnij dźwięk**. Wybierz gotową konfigurację lub ustaw każdą opcję samodzielnie, wybierz ścieżkę audio, gdy plik ma ich więcej niż jedną, i stuknij **Konwertuj**. Konwersje działają w tle jako zadania: możesz dalej oglądać, przeglądać lub korzystać z innych aplikacji, śledzić postęp na liście zadań konwersji i znaleźć wyniki w nowym folderze **Przekonwertowane pliki**. Stamtąd możesz je odtwarzać, przenosić do folderu, wysyłać do chmury lub udostępniać w dowolnej aplikacji.
 
 Konwerter jest oparty na **FFmpeg**, więc odczytuje praktycznie każdy format, który Evervideo potrafi odtworzyć: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS i wiele innych. Przy zapisie do MP4 i MOV korzysta z kodera wideo Apple w układzie Twojego urządzenia, dzięki czemu konwersja jest wielokrotnie szybsza niż kodowanie programowe i mniej obciąża baterię.
 
@@ -167,13 +167,13 @@ Wolisz ustawić wszystko samodzielnie? Konfiguracja niestandardowa daje pełną 
 - **Liczba klatek na sekundę**: oryginalna, 24, 30 lub 60 fps.
 - **Jakość**: Automatyczny, Wysoki, Średni lub Niski. *Automatyczny* dobiera rozsądną przepływność do rozdzielczości.
 - **Audio**: zachowaj oryginalną ścieżkę audio bez utraty jakości, zakoduj ją ponownie lub usuń całkowicie.
-- **Konwertować HDR na SDR**: mapuje kolory HDR na standardowe, dzięki czemu filmy HDR z nowego iPhone'a nie wyglądają blado ani zbyt ciemno na zwykłych ekranach.
-- **Przyspieszenie sprzętowe**: domyślnie włączone; wyłącz je tylko wtedy, gdy wideo nie chce się przekonwertować.
+- **Konwertuj HDR na SDR**: mapuje kolory HDR na standardowe, dzięki czemu filmy HDR z nowego iPhone'a nie wyglądają blado ani zbyt ciemno na zwykłych ekranach.
+- **Akceleracja sprzętowa**: domyślnie włączone; wyłącz je tylko wtedy, gdy wideo nie chce się przekonwertować.
 - **Okładka albumu**: pobierz kwadratową okładkę ze środkowej klatki wideo.
 
 ### Wyodrębnianie dźwięku z wideo
 
-**Wyodrębnić dźwięk** zapisuje ścieżkę dźwiękową dowolnego wideo jako osobny plik audio. Idealnie sprawdza się w przypadku:
+**Wyodrębnij dźwięk** zapisuje ścieżkę dźwiękową dowolnego wideo jako osobny plik audio. Idealnie sprawdza się w przypadku:
 
 - Nagrań koncertów i występów na żywo, których chcesz słuchać w samochodzie lub na spacerze.
 - Wykładów, prelekcji, wywiadów i kursów, których wolisz słuchać jak podcastu.
@@ -194,7 +194,7 @@ Te same ustawienia wstępne audio działają dla Twojej muzyki i plików audio. 
 
 ### Eksport ze Zdjęć i iTunes
 
-Filmy z **biblioteki Zdjęć** i **biblioteki iTunes / Apple Music** można teraz konwertować i eksportować do plików Evervideo. Zapisz wideo ze Zdjęć jako mniejszy plik MP4, aby je wysłać, zamień klip w zwolnionym tempie lub HDR w wersję, która odtwarza się wszędzie, albo zachowaj kopię teledysku jako zwykły plik, który możesz wysłać do chmury lub przenieść na komputer.
+Filmy z **biblioteki zdjęć** i **biblioteki iTunes / Apple Music** można teraz konwertować i eksportować do plików Evervideo. Zapisz wideo ze Zdjęć jako mniejszy plik MP4, aby je wysłać, zamień klip w zwolnionym tempie lub HDR w wersję, która odtwarza się wszędzie, albo zachowaj kopię teledysku jako zwykły plik, który możesz wysłać do chmury lub przenieść na komputer.
 
 ## Wi-Fi Drive: oglądaj i słuchaj w przeglądarce komputera
 
@@ -281,7 +281,7 @@ Evervideo 1.9 opiera się na trzech założeniach:
 
 Evervideo można pobrać za darmo, z opcjonalnymi ulepszeniami w aplikacji odblokowującymi zaawansowane funkcje.
 
-Dziękujemy za korzystanie z aplikacji! Wasze opinie pomagają nam ulepszać ją z każdą aktualizacją. Jeśli lubisz Evervideo, zostaw ocenę w App Store. Masz uwagi lub potrzebujesz pomocy? Napisz do nas na adres **support@everappz.com**. Czytamy każdą wiadomość.
+Dziękujemy za korzystanie z aplikacji! Twoje opinie pomagają nam ulepszać ją z każdą aktualizacją. Jeśli lubisz Evervideo, zostaw ocenę w App Store. Masz uwagi lub potrzebujesz pomocy? Napisz do nas na adres **support@everappz.com**. Czytamy każdą wiadomość.
 
 ## Często zadawane pytania
 
@@ -302,7 +302,7 @@ Otwórz plik MKV w Evervideo 1.9 i wybierz swoje Apple TV w menu AirPlay. AirPla
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego mój Chromecast odtwarza tylko dźwięk i jak wersja 1.9 to naprawia?" closed="true" %}}
-Wiele urządzeń Chromecast nie potrafi dekodować wideo HEVC (H.265), Dolby Vision, VP9 ani AV1, więc odtwarzają dźwięk bez obrazu. Przy włączonym transkodowaniu Evervideo 1.9 konwertuje te filmy do H.264 podczas przesyłania, więc otrzymujesz obraz i dźwięk. Jeśli wideo 4K nadal zacina się na Chromecaście HD, włącz **Transkodować wszystkie pliki** i wybierz niższą jakość wideo.
+Wiele urządzeń Chromecast nie potrafi dekodować wideo HEVC (H.265), Dolby Vision, VP9 ani AV1, więc odtwarzają dźwięk bez obrazu. Przy włączonym transkodowaniu Evervideo 1.9 konwertuje te filmy do H.264 podczas przesyłania, więc otrzymujesz obraz i dźwięk. Jeśli wideo 4K nadal zacina się na Chromecaście HD, włącz **Transkoduj wszystkie pliki** i wybierz niższą jakość wideo.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy transkodowanie działa dla filmów z chmury?" closed="true" %}}
@@ -318,7 +318,7 @@ Wideo: MP4, MOV, MKV, WebM, AVI, MPG i animowany GIF, z kodekami H.264, HEVC, VP
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wyodrębnić dźwięk z wideo na iPhonie?" closed="true" %}}
-Otwórz menu kontekstowe wideo w Evervideo i wybierz **Wyodrębnić dźwięk**. Wybierz format i jakość audio (na przykład MP3, AAC lub bezstratny FLAC), a ścieżka dźwiękowa zostanie zapisana jako plik audio w folderze Przekonwertowane pliki.
+Otwórz menu kontekstowe wideo w Evervideo i wybierz **Wyodrębnij dźwięk**. Wybierz format i jakość audio (na przykład MP3, AAC lub bezstratny FLAC), a ścieżka dźwiękowa zostanie zapisana jako plik audio w folderze Przekonwertowane pliki.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy konwerter multimediów jest darmowy?" closed="true" %}}

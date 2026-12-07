@@ -26,7 +26,7 @@ Para disfrutar de tus audiolibros en Evermusic, necesitas asegurarte de que sean
 
 ### Para audiolibros almacenados localmente:
 
-1. Conecta tu iPhone o iPad a tu computadora.
+1. Conecta tu iPhone o iPad a tu ordenador.
 2. Inicia iTunes (o Finder en macOS Catalina o posterior).
 3. Selecciona tu dispositivo dentro de iTunes o Finder.
 4. Navega a la sección "Evermusic".
@@ -44,7 +44,7 @@ Si tus audiolibros están almacenados en un servicio en la nube como iCloud Driv
 
 Con Evermusic en funcionamiento, es hora de empezar a escuchar tus audiolibros:
 
-1. Toca la pestaña "Biblioteca de música" o "Archivos locales" dentro de Evermusic.
+1. Toca la pestaña "Biblioteca" o "Archivos locales" dentro de Evermusic.
 2. Navega a la carpeta o ubicación donde están almacenados tus audiolibros.
 3. Explora tus archivos de audiolibros y selecciona el que quieras empezar a escuchar.
 
@@ -58,7 +58,7 @@ Evermusic ofrece controles de reproducción intuitivos para tus audiolibros:
 
 **Saltar adelante/atrás:** Usa los botones de salto para avanzar o retroceder dentro del audiolibro.
 
-**Botones de salto de tiempo:** También puedes activar los botones de salto de tiempo yendo a Ajustes > Reproductor de audio > Personalización > Botones en la pantalla principal > Salto de tiempo. Configura el intervalo de salto de tiempo en Ajustes > Reproductor de audio > Personalización > Botones de salto de tiempo > Intervalo de tiempo. Para habilitar el botón de salto de tiempo en la pantalla de bloqueo, ve a Ajustes > Reproductor de audio > Personalización > Botones en la pantalla de bloqueo > Salto de tiempo.
+**Botones de salto de tiempo:** También puedes activar los botones de salto de tiempo yendo a Ajustes > Reproductor de audio > Personalización > Acciones en la pantalla principal > Saltar tiempo hacia atrás / Saltar tiempo hacia adelante. Configura el intervalo de salto de tiempo en Ajustes > Reproductor de audio > Personalización > Saltar tiempo hacia atrás / Saltar tiempo hacia adelante > Intervalo de tiempo. Para habilitar el botón de salto de tiempo en la pantalla de bloqueo, ve a Ajustes > Reproductor de audio > Personalización > Controles de reproducción en la pantalla de bloqueo > Saltar tiempo hacia atrás / Saltar tiempo hacia adelante.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="pantalla de velocidad de reproducción" caption="Ajustar la velocidad de reproducción en Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic te permite controlar la velocidad de reproducción, permitiéndote esc
 
 ## Paso 6: Ajusta los controles de reproducción
 
-Evermusic te permite personalizar los controles de reproducción en la configuración de la aplicación. Ajustes > Reproductor de audio > Personalización > Botones en la pantalla principal y Ajustes > Reproductor de audio > Personalización > Botones en la pantalla de bloqueo
+Evermusic te permite personalizar los controles de reproducción en la configuración de la aplicación. Ajustes > Reproductor de audio > Personalización > Acciones en la pantalla principal y Ajustes > Reproductor de audio > Personalización > Controles de reproducción en la pantalla de bloqueo
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="pantalla de personalización del reproductor de audio" caption="Personalizar los botones de control de reproducción" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic también ofrece una práctica función de "Continuar reproducción", q
 Así es cómo hacerlo:
 
 1. Abre Evermusic y navega a la configuración yendo a "Reproductor de audio" > "General".
-2. Busca las opciones etiquetadas "Guardar posición de reproducción" y "Guardar estado del reproductor de audio".
+2. Busca las opciones etiquetadas "Guardar posición de reproducción" y "Guardar cola de reproducción".
 
 **Guardar posición de reproducción:** Esta opción guarda el progreso de reproducción de archivos individuales y muestra este progreso en la pantalla principal.
 
-**Guardar estado del reproductor de audio:** Esta opción guarda y restaura el estado del reproductor para carpetas, listas de reproducción, álbumes, artistas, géneros y compositores.
+**Guardar cola de reproducción:** Esta opción guarda tu cola de reproducción antes de cerrar la aplicación, para que puedas restaurar la última cola guardada más tarde tocando el botón de reproducción.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="pantalla de configuración del reproductor de audio" caption="Configuración para continuar reproducción" width="400" >}}
 
@@ -121,7 +121,7 @@ Para restaurar el progreso de reproducción del audiolibro, simplemente toca el 
 Para mayor comodidad y organización, considera crear listas de reproducción dentro de Evermusic para tus audiolibros. Puedes agrupar tus audiolibros por género, autor o serie. Así es cómo:
 
 1. Toca la pestaña "Listas de reproducción" dentro de Evermusic.
-2. Selecciona "Crear lista de reproducción" y dale un nombre (por ejemplo, "Audiolibros de misterio").
+2. Toca el botón más (+), selecciona "Nueva lista de reproducción" y dale un nombre (por ejemplo, "Audiolibros de misterio").
 3. Añade los archivos de audiolibros deseados a la lista de reproducción.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="pantalla de detalles de lista de reproducción" caption="Listas de reproducción de audiolibros para una organización fácil" width="400" >}}
@@ -164,7 +164,7 @@ Sí. Evermusic guarda los marcadores de audio en los metadatos del archivo, por 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Recuerda Evermusic dónde dejé de escuchar?" closed="true" %}}
-Sí. Habilita "Guardar posición de reproducción" y "Guardar estado del reproductor de audio" en Ajustes > Reproductor de audio > General. La aplicación guarda y restaura tu posición exacta entre sesiones.
+Sí. Habilita "Guardar posición de reproducción" y "Guardar cola de reproducción" en Ajustes > Reproductor de audio > General. La aplicación guarda y restaura tu posición exacta entre sesiones.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo ajustar la velocidad de reproducción de los audiolibros?" closed="true" %}}

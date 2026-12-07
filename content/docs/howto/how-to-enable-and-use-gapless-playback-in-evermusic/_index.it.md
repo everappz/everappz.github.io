@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**In breve:** apri **Impostazioni > Lettore audio > Riproduzione gapless** e attiva l'interruttore su **ON**. Da quel momento le canzoni vengono riprodotte senza pause, click o scatti tra l'una e l'altra. Evermusic pre-carica e decodifica il brano successivo mentre quello corrente è ancora in riproduzione, poi effettua il passaggio tra i campioni audio su un buffer continuo, così la transizione è davvero perfetta. È una vera riproduzione gapless accurata al campione, non un crossfade.
+**In breve:** apri **Impostazioni > Lettore audio > Riproduzione senza pause** e attiva l'interruttore su **ON**. Da quel momento le canzoni vengono riprodotte senza pause, click o scatti tra l'una e l'altra. Evermusic pre-carica e decodifica il brano successivo mentre quello corrente è ancora in riproduzione, poi effettua il passaggio tra i campioni audio su un buffer continuo, così la transizione è davvero perfetta. È una vera riproduzione gapless accurata al campione, non un crossfade.
 
 ## Che cos'è la riproduzione gapless?
 
@@ -31,8 +31,8 @@ La riproduzione gapless è **disattivata per impostazione predefinita**, quindi 
 1. Apri **Evermusic**.
 2. Vai alla scheda **Impostazioni**.
 3. Tocca **Lettore audio**.
-4. Tocca **Riproduzione gapless**.
-5. Attiva l'interruttore **Riproduzione gapless** su **ON**.
+4. Tocca **Riproduzione senza pause**.
+5. Attiva l'interruttore **Riproduzione senza pause** su **ON**.
 
 Ecco fatto. La modifica viene salvata immediatamente e si applica a tutto ciò che riproduci in seguito.
 
@@ -74,7 +74,7 @@ Il risultato è che un album live, un DJ set sincronizzato a tempo o un concept 
 ## Domande frequenti
 
 {{% ls-details title="Come attivo la riproduzione gapless in Evermusic?" closed="true" %}}
-Apri Evermusic, vai su Impostazioni > Lettore audio > Riproduzione gapless e attiva l'interruttore su ON. È disattivata per impostazione predefinita. Una volta attivata, si applica a tutto ciò che riproduci e resta attiva finché non la disattivi.
+Apri Evermusic, vai su Impostazioni > Lettore audio > Riproduzione senza pause e attiva l'interruttore su ON. È disattivata per impostazione predefinita. Una volta attivata, si applica a tutto ciò che riproduci e resta attiva finché non la disattivi.
 {{% /ls-details %}}
 
 {{% ls-details title="La riproduzione gapless di Evermusic è vero gapless o solo crossfade?" closed="true" %}}
@@ -82,7 +82,7 @@ Apri Evermusic, vai su Impostazioni > Lettore audio > Riproduzione gapless e att
 {{% /ls-details %}}
 
 {{% ls-details title="Perché sento ancora una pausa tra alcuni brani?" closed="true" %}}
-Assicurati che la riproduzione gapless sia attivata su ON in Impostazioni > Lettore audio > Riproduzione gapless. Se una pausa rimane, potrebbe essere incorporata nella registrazione stessa (alcuni file includono qualche secondo di vero silenzio all'inizio o alla fine di un brano). Il gapless elimina la pausa che il lettore aggiungerebbe normalmente tra i brani; non può eliminare il silenzio che fa parte del file audio.
+Assicurati che la riproduzione gapless sia attivata su ON in Impostazioni > Lettore audio > Riproduzione senza pause. Se una pausa rimane, potrebbe essere incorporata nella registrazione stessa (alcuni file includono qualche secondo di vero silenzio all'inizio o alla fine di un brano). Il gapless elimina la pausa che il lettore aggiungerebbe normalmente tra i brani; non può eliminare il silenzio che fa parte del file audio.
 {{% /ls-details %}}
 
 {{% ls-details title="La riproduzione gapless funziona con FLAC e altri file lossless?" closed="true" %}}

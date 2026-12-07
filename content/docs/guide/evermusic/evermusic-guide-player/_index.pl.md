@@ -28,18 +28,18 @@ Obsługiwane są najpopularniejsze formaty audio: mpeg, aifc, 3gp, avi, aif, lat
 
 ## Sterowanie odtwarzaniem
 
-W dolnej części ekranu odtwarzacza znajdziesz elementy sterowania odtwarzaniem. Obejmują one przyciski takie jak „Odtwórz", „Pauza", „Następny utwór" i „Poprzedni utwór". Są też domyślnie ukryte elementy sterowania, takie jak „Następne 30 sek" i „Poprzednie 30 sek", które można włączyć w ustawieniach aplikacji. Aby przewijać do przodu lub do tyłu, użyj gestu naciśnięcia i przytrzymania przycisków Następny/Poprzedni utwór. Gdy chcesz przejść do określonego fragmentu utworu, użyj suwaka odtwarzania.
+W dolnej części ekranu odtwarzacza znajdziesz elementy sterowania odtwarzaniem. Obejmują one przyciski takie jak „Odtwórz", „Wstrzymaj", „Następny utwór" i „Poprzedni utwór". Są też domyślnie ukryte elementy sterowania, takie jak „Przewiń czas do przodu" i „Przewiń czas wstecz", które można włączyć w ustawieniach aplikacji. Aby przewijać do przodu lub do tyłu, użyj gestu naciśnięcia i przytrzymania przycisków Następny/Poprzedni utwór. Gdy chcesz przejść do określonego fragmentu utworu, użyj suwaka odtwarzania.
 
 ## Powtarzanie i losowe odtwarzanie
 
 Gdy chcesz zmienić tryb powtarzania, wystarczy jedno dotknięcie przycisku powtarzania. Masz kilka opcji:
 
-- „Powtarzaj wszystko" – do zapętlania wszystkich utworów w kolejce odtwarzacza.
-- „Powtarzaj jeden" – do powtarzania tylko bieżącego utworu.
-- „Zatrzymaj po powtórzeniu" – aby wstrzymać odtwarzanie po zakończeniu bieżącego utworu.
-- „Bez powtarzania" – aby kolejka odtwarzała się bez powtórzeń.
+- „Powtarzaj: Wszystko" – do zapętlania wszystkich utworów w kolejce odtwarzacza.
+- „Powtarzaj: Jeden" – do powtarzania tylko bieżącego utworu.
+- „Powtarzaj: Zatrzymaj" – aby wstrzymać odtwarzanie po zakończeniu bieżącego utworu.
+- „Powtarzaj: Dezaktywowane" – aby kolejka odtwarzała się bez powtórzeń.
 
-Jeśli masz ochotę na losowość, opcja „Odtwarzaj losowo" jest właśnie dla Ciebie. Miesza kolejność utworów w kolejce, zapewniając Ci za każdym razem świeże doświadczenie słuchania. Możesz łatwo przełączać się między „Losowo wyłączone" i „Losowo włączone".
+Jeśli masz ochotę na losowość, opcja „Odtwarzaj losowo" jest właśnie dla Ciebie. Miesza kolejność utworów w kolejce, zapewniając Ci za każdym razem świeże doświadczenie słuchania. Możesz łatwo przełączać się między „Losowo: Dezaktywowane" i „Losowo: Aktywowano".
 
 ## Regulacja głośności
 
@@ -60,13 +60,13 @@ Dla osób korzystających z Google Cast — ikonę Google Cast znajdziesz w doln
 
 Z drugiej strony, jeśli wolisz AirPlay, poszukaj przycisku AirPlay w dolnej części ekranu odtwarzacza audio lub na ekranie Ustawień audio, dostępnego przez dotknięcie przycisku głośności w dolnej części ekranu. Szybkie dotknięcie pozwala wybrać dostępne urządzenie, na które chcesz przesyłać strumieniowo zawartość audio. Aplikacja obsługuje nawet technologię AirPlay2, umożliwiającą jednoczesne udostępnianie zawartości audio na wielu urządzeniach AirPlay.
 
-## Korektor audio
+## Korektor dźwięku
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="10-pasmowy korektor audio" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic jest wyposażony w 10-pasmowy korektor z presetami w stylu iPod, przedwzmacniaczem i ręcznymi ustawieniami korektora. Aby aktywować korektor, po prostu dotknij przycisku „Korektor" na dolnym pasku narzędzi i przestaw przełącznik w prawym górnym rogu. Możesz wybierać spośród wielu predefiniowanych presetów korektora, takich jak „Akustyczny", „Wzmocnienie basów", „Klasyczny" i innych. Jeśli jesteś entuzjastą dźwięku, docenisz możliwość precyzyjnego dostosowania każdego pasma częstotliwości za pomocą suwaków. Możesz tworzyć i zapisywać własne presety korektora audio. Jeśli utwór nie jest wystarczająco głośny, możesz również dostosować wzmocnienie przedwzmacniacza. Mamy bardziej szczegółowe instrukcje dotyczące używania korektora [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic jest wyposażony w 10-pasmowy korektor z presetami w stylu iPod, przedwzmacniaczem i ręcznymi ustawieniami korektora. Aby aktywować korektor, po prostu dotknij przycisku „Korektor dźwięku" na dolnym pasku narzędzi i przestaw przełącznik w prawym górnym rogu. Możesz wybierać spośród wielu predefiniowanych presetów korektora, takich jak „Acoustic", „Bass Booster", „Classical" i innych. Jeśli jesteś entuzjastą dźwięku, docenisz możliwość precyzyjnego dostosowania każdego pasma częstotliwości za pomocą suwaków. Możesz tworzyć i zapisywać własne presety korektora audio. Jeśli utwór nie jest wystarczająco głośny, możesz również dostosować wzmocnienie przedwzmacniacza. Mamy bardziej szczegółowe instrukcje dotyczące używania korektora [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Pasek narzędzi trybu odtwarzacza
 
@@ -77,7 +77,7 @@ Evermusic jest wyposażony w 10-pasmowy korektor z presetami w stylu iPod, przed
 W kilku wybranych stylach ekranu odtwarzacza znajdziesz pasek narzędzi trybu odtwarzacza u góry ekranu, tuż poniżej paska nawigacyjnego. Ten przydatny pasek narzędzi zawiera trzy przyciski.
 
 - „Szukaj" – Idealny do szybkiego znajdowania konkretnego utworu w kolejce odtwarzacza.
-- „Kontrola prędkości odtwarzania" – Dostosuj prędkość odtwarzania w zakresie od 0,02x do 3,00x. Idealne dla tych, którzy lubią słuchać audiobooków i wykładów. Aby przywrócić domyślne ustawienia prędkości, wystarczy dotknąć prędkości „Normalna".
+- „Kontrola prędkości odtwarzania" – Dostosuj prędkość odtwarzania w zakresie od 0,02x do 3,00x. Idealne dla tych, którzy lubią słuchać audiobooków i wykładów. Aby przywrócić domyślne ustawienia prędkości, wystarczy dotknąć „Normalna prędkość".
 
 ## Zakładki audio
 
@@ -106,8 +106,8 @@ Aby wyświetlić komentarze do ścieżki i osadzone teksty oraz pliki LRC, wykon
 1. Otwórz Ustawienia.
 2. Przejdź do Odtwarzacza audio.
 3. Wybierz Personalizacja.
-4. Dotknij Przyciski na ekranie głównym.
-5. Włącz Komentarze.
+4. Dotknij Akcje na głównym ekranie.
+5. Włącz Tekst piosenki.
 
 Mamy pełną instrukcję dotyczącą wyświetlania tekstów [tutaj](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -120,17 +120,17 @@ Mamy pełną instrukcję dotyczącą wyświetlania tekstów [tutaj](/docs/howto/
 Każdy utwór w kolejce odtwarzacza audio ma menu z dodatkowymi akcjami, do którego możesz uzyskać dostęp, dotykając przycisku z trzema kropkami obok tytułu utworu. Dostępne akcje to:
 
 - **Odtwórz jako następny**: Dodaje utwór na początek kolejki odtwarzacza.
-- **Dodaj do listy odtwarzania**: Dodaje utwór do listy odtwarzania, z opcją utworzenia nowej.
+- **Dodaj do playlisty**: Dodaje utwór do playlisty, z opcją utworzenia nowej.
 - **Dodaj do ulubionych**: Oznacza utwór jako ulubiony dla szybkiego dostępu.
-- **Pobierz**: Zapisuje utwór w plikach lokalnych, wyświetlając go w zakładce „Pliki lokalne" i sekcji „Muzyka offline".
-- **Edytować tagi audio**: Otwiera wbudowany edytor tagów audio do naprawy brakujących metadanych, modyfikując utwór w Twoim magazynie.
+- **Pobierz**: Zapisuje utwór w plikach lokalnych, wyświetlając go w zakładce „Pliki lokalne" i sekcji „Pliki lokalne" biblioteki.
+- **Edytuj tagi audio**: Otwiera wbudowany edytor tagów audio do naprawy brakujących metadanych, modyfikując utwór w Twoim magazynie.
 - **Pokaż w folderze**: Ujawnia folder, w którym przechowywany jest plik audio.
 - **Pokaż w Finderze**: Dla plików zaimportowanych z Mac ta akcja ujawnia folder, w którym plik audio jest zlokalizowany na Mac.
 - **Otwórz w**: Eksportuje plik audio do innej aplikacji.
 - **Usuń z kolejki**: Usuwa wybrany utwór z kolejki odtwarzacza audio.
-- **Usuń z usługi chmurowej**: Usuwa utwór zarówno z biblioteki muzyki, jak i z pamięci w chmurze (pamiętaj, że ta akcja jest nieodwracalna).
+- **Usuń z pamięci w chmurze**: Usuwa utwór zarówno z biblioteki muzyki, jak i z pamięci w chmurze (pamiętaj, że ta akcja jest nieodwracalna).
 - **Usuń z plików lokalnych**: Usuwa utwór zarówno z biblioteki muzyki, jak i z lokalnej pamięci (pamiętaj, że ta akcja jest nieodwracalna).
-- **Usuń z biblioteki muzyki**: Usuwa utwór z biblioteki muzyki, pozostawiając plik w pamięci.
+- **Usuń z biblioteki**: Usuwa utwór z biblioteki muzyki, pozostawiając plik w pamięci.
 
 ## Dodatkowe akcje odtwarzacza
 
@@ -139,12 +139,12 @@ Dotknij przycisku dodatkowych akcji „..." po lewej stronie tytułu aktualnie o
 - **Kontynuuj odtwarzanie**: Wznów od miejsca, w którym skończyłeś, łącznie z kolejką i pozycją mediów. Jest to szczególnie przydatne dla audiobooków i można je aktywować w ustawieniach aplikacji.
 - **Szukaj**: Szybko znajdź konkretny utwór w kolejce odtwarzacza audio.
 - **Zakładki**: Wyświetl listę utworzonych zakładek audio.
-- **Komentarze**: Wyświetl komentarze do ścieżki i osadzone teksty oraz pliki LRC.
+- **Tekst piosenki**: Wyświetl komentarze do ścieżki i osadzone teksty oraz pliki LRC.
 - **Prędkość**: Dostosuj prędkość odtwarzania do swoich preferencji.
 - **Ostatnie**: Uzyskaj dostęp do listy ostatnio odtwarzanych utworów.
 - **Ulubione**: Zobacz kolekcję ulubionych utworów.
-- **Korektor audio**: Aktywuj korektor audio.
-- **Timer uśpienia**: Ustaw timer, aby zatrzymać odtwarzanie po określonym czasie. Świetne na te chwile, gdy chcesz zasnąć przy muzyce.
+- **Korektor dźwięku**: Aktywuj korektor dźwięku.
+- **Timer snu**: Ustaw timer, aby zatrzymać odtwarzanie po określonym czasie. Świetne na te chwile, gdy chcesz zasnąć przy muzyce.
 - **Zapisz kolejkę jako listę odtwarzania**: Umożliwia zapisanie aktualnej kolejki odtwarzacza audio jako listę odtwarzania.
 - **Usuń kolejkę**: Wyczyść kolejkę odtwarzacza i zatrzymaj odtwarzanie.
 - **Ustawienia**: Uzyskaj dostęp do ustawień odtwarzacza audio.
@@ -189,28 +189,28 @@ Zawiera ogólne ustawienia odtwarzacza audio dotyczące kolejki odtwarzania, wyj
 **Dostępne opcje:**
 
 - **Tryb powtarzania**: zmień tryb powtarzania, aby określić zachowanie odtwarzacza audio po zakończeniu odtwarzania utworu. Masz kilka opcji:  
-  - „Powtarzaj wszystko" – do zapętlania wszystkich utworów w kolejce odtwarzacza.  
-  - „Powtarzaj jeden" – do powtarzania tylko bieżącego utworu.  
-  - „Zatrzymaj po powtórzeniu" – aby wstrzymać odtwarzanie po zakończeniu bieżącego utworu.  
-  - „Bez powtarzania" – aby kolejka odtwarzała się bez powtórzeń.
+  - „Powtarzaj: Wszystko" – do zapętlania wszystkich utworów w kolejce odtwarzacza.  
+  - „Powtarzaj: Jeden" – do powtarzania tylko bieżącego utworu.  
+  - „Powtarzaj: Zatrzymaj" – aby wstrzymać odtwarzanie po zakończeniu bieżącego utworu.  
+  - „Powtarzaj: Dezaktywowane" – aby kolejka odtwarzała się bez powtórzeń.
 
-- **Tryb losowy**: zmień kolejność utworów losowo. Ta akcja zmienia kolejność utworów w kolejce, a utwory są odtwarzane jeden po drugim w nowej kolejności. Dostępne wartości: „Losowo wyłączone", „Losowo włączone".
+- **Tryb losowy**: zmień kolejność utworów losowo. Ta akcja zmienia kolejność utworów w kolejce, a utwory są odtwarzane jeden po drugim w nowej kolejności. Dostępne wartości: „Losowo: Dezaktywowane", „Losowo: Aktywowano".
 
-- **Procesor audio**: Możliwe wartości: AVFoundation i CoreAudio. Domyślnie używany jest procesor audio AVFoundation. Jednak ze względu na znany problem z procesorem audio AVFoundation w wersjach iOS 17.0 do 17.6, funkcja odtwarzania crossfade i korektor audio nie mogą być używane jednocześnie. Aby korzystać jednocześnie z odtwarzania crossfade i korektora audio na iOS 17.0-17.6, przełącz się na procesor audio CoreAudio.
+- **Silnik odtwarzania**: Możliwe wartości: Standardowy (AVFoundation) i Efekty dźwiękowe (CoreAudio). Domyślnie używany jest silnik odtwarzania Standardowy. Odtwarzanie z przenikaniem, dźwięk przestrzenny i algorytm wysokości dźwięku działają tylko z silnikiem Standardowy; odtwarzanie bez przerw, efekty audio, korekcja wysokości dźwięku oraz częstotliwość próbkowania i liczba kanałów wyjścia audio działają tylko z silnikiem Efekty dźwiękowe. Po włączeniu odtwarzania z przenikaniem lub odtwarzania bez przerw aplikacja przełącza się na silnik, który je obsługuje. Korektor dźwięku działa z oboma silnikami, ale na iPhonie i iPadzie z iOS 17.0-17.6 nie można go używać razem z przenikaniem z powodu znanego problemu iOS.
 
-- **Częstotliwość próbkowania wyjścia audio**: Pozwala ustawić częstotliwość próbkowania wyjścia audio od 8 KHz do 384 KHz. Ta funkcja jest dostępna, jeśli wybrano procesor audio CoreAudio.
+- **Częstotliwość próbkowania wyjścia audio**: Pozwala ustawić częstotliwość próbkowania wyjścia audio od 8 KHz do 384 KHz. Ta funkcja jest dostępna, jeśli wybrano silnik odtwarzania Efekty dźwiękowe.
 
-- **Liczba kanałów wyjścia audio**: Pozwala ustawić liczbę kanałów wyjścia audio. Możliwe wartości to MONO i STEREO. Ta funkcja jest dostępna, jeśli wybrano procesor audio CoreAudio.
+- **Liczba kanałów wyjścia audio**: Pozwala ustawić liczbę kanałów wyjścia audio. Możliwe wartości to MONO i STEREO. Ta funkcja jest dostępna, jeśli wybrano silnik odtwarzania Efekty dźwiękowe.
 
 - **Algorytm wysokości dźwięku audio**: Pozwala ustawić algorytm wysokości dźwięku audio, który będzie stosowany do korekcji wysokości. Dostępne wartości to „Dziedzina czasu", „Spektralna" i „Varispeed". Przydatne, jeśli trzeba zwiększyć prędkość odtwarzania.
 
-- **Przestrzenny dźwięk**: Przestrzenny dźwięk używa metod psychoakustycznych do tworzenia bardziej immersyjnego doświadczenia audio. Możliwe wartości to: Dezaktywowany, Mono i Stereo, Wielokanałowy, Mono Stereo Wielokanałowy.
+- **Dźwięk przestrzenny**: Dźwięk przestrzenny używa metod psychoakustycznych do tworzenia bardziej immersyjnego doświadczenia audio. Możliwe wartości to: Dezaktywowane, Mono i stereo, Wielokanałowy, Mono, stereo i wielokanałowy.
 
 - **Tryb wyjścia audio**: (dostępny tylko na iOS) pozwala ustawić tryb mieszanego wyjścia audio, dzięki czemu dźwięk z tej aplikacji będzie mieszał się z innymi aplikacjami. [Instrukcje dostępne tutaj].
 
 - **Zapisz pozycję odtwarzania**: zapewnia, że aplikacja zapisuje i przywraca pozycję odtwarzania dla utworów w bibliotece muzyki.
 
-- **Zapisz stan odtwarzacza audio**: zapisuje stan odtwarzacza audio przed zamknięciem aplikacji.
+- **Zapisz kolejkę odtwarzania**: zapisuje kolejkę odtwarzania przed zamknięciem aplikacji.
 
 Po włączeniu obu tych funkcji otwórz dowolny folder, album, artystę lub gatunek w Evermusic. Zobaczysz przycisk „Kontynuuj odtwarzanie" u góry ekranu. Dotknij, aby wznowić.
 
@@ -221,8 +221,8 @@ Pozwala dostosować wygląd ekranu odtwarzacza audio i skonfigurować elementy s
 - **Styl ekranu odtwarzacza audio**: Wybierz rozmieszczenie komponentów na głównym ekranie odtwarzacza audio.
 - **Styl przewijania okładek albumów**: Wybierz preferowany styl przewijania okładek albumów.
 - **Dodatkowe elementy**: Włącz „Informacje o formacie audio" i „Suwak głośności audio", aby wyświetlać je na ekranie odtwarzacza audio.
-- **Akcje na ekranie głównym**: Wybierz widoczne przyciski, takie jak Powtarzaj, Losowo, Timer uśpienia, Chromecast, AirPlay, Zakładki, Prędkość, Teksty itp.
-- **Elementy sterowania odtwarzaniem na ekranie blokady**: Włącz Pomiń czas, Dodaj zakładkę, Dodaj do ulubionych i inne elementy sterowania na ekranie blokady.
+- **Akcje na głównym ekranie**: Wybierz widoczne przyciski, takie jak Powtarzaj, Losowo, Timer uśpienia, Chromecast, AirPlay, Zakładki, Prędkość, Teksty itp.
+- **Kontrolki odtwarzania na ekranie blokady**: Włącz Pomiń czas, Dodaj zakładkę, Dodaj do ulubionych i inne elementy sterowania na ekranie blokady.
 - **Przyciski pomijania czasu**: Wybierz przedział czasowy dla przycisków pomijania.
 
 ### Ładowanie plików
@@ -230,9 +230,9 @@ Pozwala dostosować wygląd ekranu odtwarzacza audio i skonfigurować elementy s
 - **Typ sieci**: Wybierz między Wi-Fi lub Wi-Fi i danymi komórkowymi.
 - **Czas wstępnego ładowania**: Ustaw czas buforowania.
 - **Użyj bezpośredniego URL**: Włącz bezpośrednie przesyłanie strumieniowe, jeśli jest obsługiwane.
-- **Optymalizuj ładowanie utworów**: Popraw stabilność dla procesora audio AVFoundation.
+- **Optymalizuj ładowanie plików**: Popraw stabilność dla silnika odtwarzania Standardowy.
 
-### Korektor audio
+### Korektor dźwięku
 
 Zmień konfigurację i presety korektora audio. Możesz przeczytać więcej [tutaj](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -242,11 +242,11 @@ Pozwala dostosować prędkość odtwarzania odtwarzacza audio. Jeśli potrzebuje
 
 ### Odtwarzanie crossfade
 
-Crossfade umożliwia płynne przejście między utworami w ciągłym miksie. Następny utwór zaczyna się kilka sekund przed zakończeniem bieżącego. Pamiętaj, że crossfade nie jest dostępny dla AirPlay i Google Chromecast. Na tym ekranie możesz wybrać czas trwania, przez który bieżący i następny utwór są odtwarzane jednocześnie. Jeśli masz problemy z jednoczesnym odtwarzaniem crossfade i korektorem audio, rozważ zmianę procesora audio jak opisano powyżej.
+Crossfade umożliwia płynne przejście między utworami w ciągłym miksie. Następny utwór zaczyna się kilka sekund przed zakończeniem bieżącego. Pamiętaj, że crossfade nie jest dostępny dla AirPlay i Google Chromecast. Na tym ekranie możesz wybrać czas trwania, przez który bieżący i następny utwór są odtwarzane jednocześnie. Przenikanie działa tylko z silnikiem odtwarzania Standardowy, a na iOS 17.0-17.6 nie można go używać razem z korektorem dźwięku.
 
 ### Odtwarzanie gapless
 
-Odtwarzanie gapless zapewnia, że utwory są odtwarzane bez żadnych przerw ani ciszy. Idealne dla gatunków takich jak muzyka klasyczna, nagrania na żywo i albumy koncepcyjne. Jeśli masz problemy z odtwarzaniem gapless, rozważ zmianę procesora audio jak opisano powyżej.
+Odtwarzanie gapless zapewnia, że utwory są odtwarzane bez żadnych przerw ani ciszy. Idealne dla gatunków takich jak muzyka klasyczna, nagrania na żywo i albumy koncepcyjne. Odtwarzanie bez przerw działa tylko z silnikiem odtwarzania Efekty dźwiękowe; jego włączenie przełącza silnik na Efekty dźwiękowe i wyłącza przenikanie.
 
 ### Pamięć podręczna odtwarzania
 

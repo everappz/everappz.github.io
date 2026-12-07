@@ -391,7 +391,7 @@ För närvarande stöder applikationen de mest populära molntjänsterna: iCloud
 
 {{% ls-details title="Hur kan jag använda equalizern?" closed="true" %}}
 - Öppna ljudspelarskärmen.<br>
-- Tryck på "Equalizer"-ikonen längst ner på skärmen.<br>
+- Tryck på "Ljudequalizer"-ikonen längst ner på skärmen.<br>
 - Slå på omkopplaren i övre högra hörnet på equalizerskärmen för att aktivera equalizern.<br>
 - Välj en av de tillgängliga förinställningarna (rock, pop, dance, disco..) eller ändra equalizerreglagen för att skapa din egen förinställning.<br><br>
 
@@ -416,7 +416,7 @@ Fullständig guide tillgänglig här:<br>
  • Appen skannar kontinuerligt efter ändringar. Nya filer som läggs till i onlinemappen laddas ner automatiskt.<br><br>
 
 - Konfigurera skanningsintervall:<br>
- • Gå till "Inställningar" > "Filhanterare" > "Offline-mappar" > "Tidsintervall" för att ställa in skanningsfrekvensen.<br><br>
+ • Gå till "Inställningar" > "Filhanterare" > "Synkroniseringsintervall för offline-mappar" för att ställa in skanningsfrekvensen.<br><br>
 
 - Manuell synkronisering:<br>
  • För att synkronisera manuellt, gå till "Inställningar" > "Filhanterare" > "Offline-mappar" > "Synkroniserade offline-mappar".<br>
@@ -427,7 +427,7 @@ Fullständig guide tillgänglig här:<br>
 
 {{% ls-details title="Hur spelar jag lokalt nedladdad musik på iPhone?" closed="true" %}}
 När du har installerat applikationen, öppna skärmen "Lokala filer" och scrolla ner till avsnittet "Filer på denna iPhone".<br>
-Därifrån väljer du "Öppna filer..." om du behöver välja flera ljudfiler eller "Öppna mapp..." om du vill välja en musikmapp.<br>
+Därifrån väljer du "Öppna filerna..." om du behöver välja flera ljudfiler eller "Öppna en mapp..." om du vill välja en musikmapp.<br>
 Appen skannar mappens innehåll och alla hittade ljudfiler kommer att väljas.<br>
 Navigera till din musikmapp, tryck på "Öppna" för att bekräfta ditt val, och filerna läggs till i spelarkön.<br>
 Dessa filer spelas direkt från den valda platsen utan att kopieras till appens paket.<br><br>
@@ -441,15 +441,15 @@ Navigera till önskad mapp och tryck på "Öppna" för att bekräfta.<br>
 Din mapp läggs till i "Favoritfiler" och ger snabb åtkomst till din musik.<br><br>
 
 **Importera lokala filer till musikbiblioteket**<br>
-Om du föredrar att organisera dina lokala filer i musikbiblioteket, öppna skärmen "Musikbibliotek", tryck på knappen med tre prickar i övre högra hörnet och välj "+" (Lägg till musik).<br>
-Välj menyalternativet "Lokala filer", scrolla till avsnittet "Filer på denna iPhone" och tryck på "Öppna filer...".<br>
+Om du föredrar att organisera dina lokala filer i musikbiblioteket, öppna skärmen "Bibliotek", tryck på knappen med tre prickar i övre högra hörnet och välj "+" (Lägg till musik).<br>
+Välj menyalternativet "Lokala filer", scrolla till avsnittet "Filer på denna iPhone" och tryck på "Öppna filerna...".<br>
 Välj filerna du vill lägga till och tryck på "Öppna" för att bekräfta.<br>
 Appen skannar de valda filerna och lägger till dem i ditt musikbibliotek, organiserade efter metadata som artist, album och genre.<br><br>
 
 **Lägga till lokala filer i en spellista**<br>
 För att lägga till lokala filer i en spellista, öppna skärmen "Spellistor" och tryck på mer-knappen i övre högra hörnet.<br>
 Välj "+" (Ny spellista), ange ett namn för din nya spellista och på nästa skärm välj alternativet "Lokala filer".<br>
-Scrolla till avsnittet "Filer på denna iPhone" och tryck på "Öppna filer...".<br>
+Scrolla till avsnittet "Filer på denna iPhone" och tryck på "Öppna filerna...".<br>
 Välj ljudfilerna du vill lägga till och tryck på "Öppna" för att bekräfta.<br>
 Filerna läggs till i din spellista, där du kan ändra låtordningen och utföra andra åtgärder med mer-knappen.<br><br>
 
@@ -459,9 +459,9 @@ Med dessa enkla steg kan du låsa upp hela potentialen hos din iPhone och Mac so
 {{% /ls-details %}}
 
 {{% ls-details title="Hur kan jag återuppta en spellista där jag slutade?" closed="true" %}}
-Se först till att "Spara ljudspelarens tillstånd" är aktiverat i Inställningar > Ljudspelare > Allmänt.<br>
-När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumomslaget: "Sök", "Fortsätt uppspelning", "Spela alla" och "Slumpa alla".<br>
-Tryck på "Fortsätt uppspelning" för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.<br>
+Se först till att "Spara uppspelningskö" och "Spara uppspelningsposition" är aktiverade i Inställningar > Ljudspelare > Allmänt.<br>
+När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumomslaget: "Sök", "Fortsätt uppspelningen", "Spela allt" och "Blanda allt".<br>
+Tryck på "Fortsätt uppspelningen" för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hur visar jag låttexter i Evermusic?" closed="true" %}}
@@ -469,7 +469,7 @@ Du kan visa inbäddade låttexter för spår i Evermusic-appen genom att följa 
 1. Börja spela en ljudfil genom att trycka på den.<br>
 2. Öppna fullskärmsljudspelaren.<br>
 3. Tryck på knappen "Fler åtgärder" i övre högra hörnet för att se menyn med åtgärder.<br>
-4. Välj menyalternativet "Visa kommentarer".<br>
+4. Välj menyalternativet "Låttext".<br>
 5. På skärmen med spårkommentarer har du tre lägen som du kan ändra genom att svepa till höger: "Kommentarer", "Inbäddade texter" och "LRC-fil".<br><br>
 
 **Lägen**:<br>
@@ -483,10 +483,10 @@ Du kan visa inbäddade låttexter för spår i Evermusic-appen genom att följa 
 {{% ls-details title="Hur överför jag musik till Evermusic från min dator?" closed="true" %}}
 Du kan ansluta din dator eller personliga NAS med protokollen SMB, WebDAV eller DLNA. Alternativt kan du använda iTunes File Sharing för att överföra musik.<br><br>
 
-För att ansluta en dator med **SMB**-protokollet, tryck på "Anslut en molntjänst" → SMB.<br>
+För att ansluta en dator med **SMB**-protokollet, tryck på "Anslut en molnlagring" → SMB.<br>
 Ange datorns IP-adress och delat mappnamn i URL-fältet med formatet smb://dator-ip-adress/delad-mappnamn,<br>
 ange användarnamn och lösenord och tryck på "Klar".<br>
-Om anslutningen lyckas ser du den anslutna lagringen i avsnittet "Molntjänster".<br><br>
+Om anslutningen lyckas ser du den anslutna lagringen i avsnittet "Molnlagring".<br><br>
 
 Fullständig guide tillgänglig här:<br>
 [Överför filer från datorn till iPhone med SMB-protokollet](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Fullständig guide tillgänglig här:<br>
 
 **Wi-Fi Drive** är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en skrivbordswebbläsare.<br>
 För att använda denna funktion bör din enhet och dator vara anslutna till samma Wi-Fi-nätverk.<br>
-Öppna "Anslutningar" → "Dator" → "Anslut via Wi-Fi" och aktivera servern.<br>
+Öppna "Anslutningar" → "Dator" → "Anslut med Wi-Fi" och aktivera servern.<br>
 Öppna sedan en skrivbordswebbläsare och ange URL:en från applikationen.<br>
 Du kan dra och släppa filer från din dator till den öppnade webbsidan och de visas på enheten.<br><br>
 

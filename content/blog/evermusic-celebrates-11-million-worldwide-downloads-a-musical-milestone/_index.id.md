@@ -59,7 +59,7 @@ Perpustakaan musik Anda tetap sinkron di iPhone, iPad, dan Mac. Unggah lagu ke D
 
 - **Editor Tag ID3** — edit judul lagu, artis, album, dan artwork langsung di aplikasi
 - **Favorit** — tandai trek untuk akses cepat
-- **Terkini** — kembali ke lagu yang baru diputar
+- **Terbaru** — kembali ke lagu yang baru diputar
 - **Lanjutkan Pemutaran** — lanjutkan tepat di mana Anda berhenti, ideal untuk buku audio dan podcast
 
 ## Untuk Siapa Evermusic?

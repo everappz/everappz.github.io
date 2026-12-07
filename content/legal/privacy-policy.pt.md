@@ -15,7 +15,7 @@ O proprietário do website e responsável pelo tratamento de dados é a EVERAPPZ
 
 Quando abre o nosso Website, o seu navegador transfere determinados dados para poder aceder ao Website: endereço IP, data e hora do pedido, tipo de navegador, sistema operativo, idioma e versão do software do navegador.
 
-Quando utiliza as nossas Apps, determinados dados são transmitidos pelo seu dispositivo móvel: o tipo do seu dispositivo (ex.: iPhone, iPad) e os seus parâmetros, o seu endereço IP, os períodos de tempo em que utiliza a App, e os eventos dentro da aplicação registados com o [Google Analytics](https://support.google.com/analytics/answer/11593727?hl=en) para nos dar a possibilidade de melhorar continuamente a App. Também recolhemos relatórios de falhas usando o [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics) para encontrar problemas nas nossas apps e realizar correções nas atualizações. O Google Analytics é uma ferramenta de software analítico que nos ajuda a melhorar os nossos Serviços fornecendo padrões estatísticos de utilização dos nossos produtos. Estas ferramentas não nos fornecem quaisquer dados pessoais adicionais sobre si ou o seu comportamento online.
+Quando utiliza as nossas Apps, determinados dados são transmitidos pelo seu dispositivo móvel: o tipo do seu dispositivo (ex.: iPhone, iPad) e os seus parâmetros, o seu endereço IP, os períodos de tempo em que utiliza a App, e os eventos dentro da aplicação registados com o [Google Analytics](https://support.google.com/analytics/answer/11593727?hl=en) para nos dar a possibilidade de melhorar continuamente a App. Também recolhemos relatórios de falhas utilizando o [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics) para encontrar problemas nas nossas apps e realizar correções nas atualizações. O Google Analytics é uma ferramenta de software analítico que nos ajuda a melhorar os nossos Serviços fornecendo padrões estatísticos de utilização dos nossos produtos. Estas ferramentas não nos fornecem quaisquer dados pessoais adicionais sobre si ou o seu comportamento online.
 
 ## Finalidade do Tratamento de Dados
 
@@ -61,13 +61,13 @@ Pode cancelar a subscrição dos nossos e-mails a qualquer momento seguindo o li
 
 ## Dados de Utilizador do Google
 
-Algumas das nossas aplicações têm a capacidade de se ligar à sua conta Google Drive, permitindo-lhe gerir ficheiros, editar tags de áudio para ficheiros multimédia e reproduzir conteúdo multimédia localizado na sua conta Google Drive.
+Algumas das nossas aplicações têm a capacidade de se ligar à sua conta Google Drive, permitindo-lhe gerir ficheiros, editar etiquetas de áudio para ficheiros multimédia e reproduzir conteúdo multimédia localizado na sua conta Google Drive.
 
 Depois de ligar a sua conta Google Drive à aplicação, esta utiliza um token de acesso OAuth e o [Google Drive SDK](https://developers.google.com/drive/api/guides/about-sdk) oficial para tratar os pedidos ao servidor Google Drive. Não armazenamos nenhuma das suas informações pessoais quando liga a sua conta Google Drive. Todas as suas informações pessoais e dados de ligação, incluindo o token de acesso, são armazenados de forma segura localmente no seu dispositivo no Keychain, um armazenamento seguro do sistema.
 
-Tem controlo sobre o seu acesso. Se alguma vez desejar revogar o acesso à sua conta Google Drive, pode fazê-lo a qualquer momento abrindo a página de definições da conta no seu navegador web. Siga os passos descritos aqui: [Como Desligar uma App de Terceiros da sua Conta Google](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account). Além disso, nas definições da aplicação, pode desligar a sua conta Google Drive, e todos os dados de ligação, incluindo o token de acesso, serão removidos do seu dispositivo.
+Tem controlo sobre o seu acesso. Se alguma vez desejar revogar o acesso à sua conta Google Drive, pode fazê-lo a qualquer momento na página de definições da conta no seu navegador web. Siga os passos descritos aqui: [Como Desligar uma App de Terceiros da sua Conta Google](/docs/howto/how-to-disconnect-third-party-app-from-your-google-account). Além disso, nas definições da aplicação, pode desligar a sua conta Google Drive, e todos os dados de ligação, incluindo o token de acesso, serão removidos do seu dispositivo.
 
-Pode descarregar convenientemente os seus ficheiros pessoais da conta Google Drive ligada para o seu dispositivo, e estes ficheiros serão colocados no diretório Documentos da App. Pode remover estes ficheiros a qualquer momento usando o gestor de ficheiros integrado na aplicação. As nossas aplicações não partilham qualquer informação da sua conta Google.
+Pode transferir convenientemente os seus ficheiros pessoais da conta Google Drive ligada para o seu dispositivo, e estes ficheiros serão colocados no diretório Documentos da App. Pode remover estes ficheiros a qualquer momento utilizando o gestor de ficheiros integrado na aplicação. As nossas aplicações não partilham qualquer informação da sua conta Google.
 
 A nossa utilização e tratamento de dados obtidos das APIs do Google estão em conformidade com a [Política de Dados de Utilizador dos Serviços da API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de Utilização Limitada.
 
@@ -78,11 +78,11 @@ Algumas das nossas aplicações utilizam o Google Mobile Ads SDK para monetizaç
 - Endereço IP, que pode ser utilizado para estimar a localização geral de um dispositivo.
 - Registos de falhas não relacionados com o utilizador, que podem ser utilizados para diagnosticar problemas e melhorar o SDK.
 - Informações de diagnóstico também podem ser utilizadas para fins de publicidade e análise.
-- Dados de desempenho associados ao utilizador, como tempo de lançamento da app, taxa de bloqueio ou consumo de energia, que podem ser utilizados para avaliar o comportamento do utilizador, compreender a eficácia das funcionalidades existentes do produto e planear novas funcionalidades.
+- Dados de desempenho associados ao utilizador, como tempo de arranque da app, taxa de falhas ou consumo de energia, que podem ser utilizados para avaliar o comportamento do utilizador, compreender a eficácia das funcionalidades existentes do produto e planear novas funcionalidades.
 - Dados de desempenho também podem ser utilizados para exibir anúncios, incluindo a partilha com outras entidades que exibem anúncios.
 - Um ID de dispositivo, como o identificador de publicidade do dispositivo ou outros identificadores de dispositivo vinculados à app, que podem ser utilizados para fins de publicidade e análise de terceiros.
 - Dados de publicidade, como os anúncios que o utilizador viu, podem ser utilizados para alimentar funcionalidades de análise e publicidade.
-- Outras interações utilizador-produto, como toques de lançamento de app e informações de interação, como visualizações de vídeo, podem ser utilizadas para melhorar o desempenho da publicidade.
+- Outras interações utilizador-produto, como toques de abertura da app e informações de interação, como visualizações de vídeo, podem ser utilizadas para melhorar o desempenho da publicidade.
 
 ## Segurança e Confidencialidade dos Seus Dados
 

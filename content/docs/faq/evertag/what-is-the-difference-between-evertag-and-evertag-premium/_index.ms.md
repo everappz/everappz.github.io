@@ -58,7 +58,7 @@ Setelah anda menaik taraf aplikasi, anda akan melihat skrin status Premium denga
 - Kegemaran tanpa had
 - Carian tag tanpa had
 - Carian sampul album tanpa had
-- Pemperibadian UI penuh, termasuk ikon dan tema
+- Pemperibadian UI penuh, termasuk tema
 
 | Penerangan Ciri                                                | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Setelah anda menaik taraf aplikasi, anda akan melihat skrin status Premium denga
 | Fail yang boleh anda tandakan sebagai kegemaran                | 10           | Tanpa had       |
 | Carian tag audio automatik harian (MusicBrainz)                | 20           | Tanpa had       |
 | Carian karya sampul album automatik harian                     | 20           | Tanpa had       |
-| Pemperibadian penuh (ikon aplikasi tersuai, tema, susun atur)  | Tidak        | Ya              |
+| Pemperibadian penuh (tema, susun atur)                         | Tidak        | Ya              |
 
-
-## Cuba Premium secara percuma
-
-Anda boleh naik taraf ke versi Premium secara percuma tetapi untuk masa terhad sahaja menggunakan menu "Cuba premium secara percuma". Hanya tonton iklan atau beritahu rakan-rakan tentang aplikasi ini untuk mendapatkan versi Premium secara percuma.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Apa yang Perlu Dipilih?
 

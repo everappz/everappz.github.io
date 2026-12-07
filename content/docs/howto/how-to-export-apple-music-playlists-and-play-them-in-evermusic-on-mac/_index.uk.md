@@ -134,10 +134,10 @@ Evermusic та Flacbox пропонують розширені функції к
 Одна з них — можливість архівувати плейлист у **ZIP-файл**, який включає файл плейлиста та всі треки.  
 Це робить перенесення плейлистів на інший пристрій швидким та надійним.
 
-Просто виберіть **Більше дій → Додати до архіву** з меню плейлиста.
+Просто виберіть **Інші дії → Додати до архіву** з меню плейлиста.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Відкрийте більше дій для плейлиста" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
+  {{< ls-card title="" subtitle="Відкрийте інші дії для плейлиста" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
 Після вибору **Додати до архіву** зачекайте мить, поки програма обробляє плейлист.  
@@ -153,10 +153,10 @@ Evermusic та Flacbox пропонують розширені функції к
   {{< ls-card title="" subtitle="Відкрийте папку експорту" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-Знайдіть щойно створений архів, натисніть кнопку **Більше дій** поруч і виберіть **Показати у Finder**.
+Знайдіть щойно створений архів, натисніть кнопку **Інші дії** поруч і виберіть **Показати у Finder**.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Використайте Більше дій для ZIP-файлу" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}
+  {{< ls-card title="" subtitle="Використайте Інші дії для ZIP-файлу" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}
 {{< /cards >}}
 
 Тепер ви побачите **реальне розташування ZIP-файлу** на вашому Mac.  

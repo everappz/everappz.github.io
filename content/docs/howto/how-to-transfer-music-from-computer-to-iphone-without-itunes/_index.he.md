@@ -23,9 +23,9 @@ Wi-Fi Drive הוא הפתרון האולטימטיבי להעברה חלקה ש�
 ## העברת קבצי שמע דרך דפדפן אינטרנט שולחני
 
 1. הפעילו את האפליקציה המועדפת עליכם, כגון Evermusic, Flacbox או Evertag במכשיר ה-iOS שלכם.
-2. נווטו אל "חיבורים" > "מחשב" > "התחבר באמצעות Wi-Fi" בתוך האפליקציה.
+2. נווטו אל "חיבורים" > "מחשב" > "לחבר באמצעות Wi-Fi" בתוך האפליקציה.
 3. לאבטחה נוספת, תוכלו להזין שם משתמש וסיסמה (אופציונלי).
-4. הקישו על "הפעל Wi-Fi Drive" כדי ליזום את החיבור.
+4. הקישו על "להתחיל Wi-Fi Drive" כדי ליזום את החיבור.
 
    ![Evermusic Wi-Fi Drive: Start](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg)
 
@@ -35,11 +35,11 @@ Wi-Fi Drive הוא הפתרון האולטימטיבי להעברה חלקה ש�
 
    ![Evermusic Wi-Fi Drive: Browser Screen](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_7c7af1b6788a4fab9a6a866f1bbcc1b9~mv2.png)
 
-8. לאחר שהחיבור נוצר, תופיע אפליקציית ניהול קבצים מבוססת אינטרנט. תוכלו לבצע פעולות נפוצות כמו העתקה, העברה, מחיקה, העלאה והורדה של קבצים מהמחשב לאחסון המקומי של המכשיר. השתמשו בגרור ושחרר או בלחצן ההעלאה כדי להעביר מוזיקה בצורה חלקה לאייפון.
+8. לאחר שהחיבור נוצר, תופיע אפליקציית ניהול קבצים מבוססת אינטרנט. תוכלו לבצע פעולות נפוצות כמו העתקה, העברה, מחיקה, העלאה והורדה של קבצים מהמחשב לאחסון המקומי של המכשיר. השתמשו בגרור ושחררו או בלחצן ההעלאה כדי להעביר מוזיקה בצורה חלקה לאייפון.
 
    ![Evermusic Wi-Fi Drive: File Manager](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_8699b90283c540cda6052b2480f1b99c~mv2.png)
 
-9. לסיום, הקישו על "עצור Wi-Fi Drive" באייפון כשסיימתם.
+9. לסיום, הקישו על "להפסיק Wi-Fi Drive" באייפון כשסיימתם.
 
 **הערה:** וודאו שאתם משתמשים בגרסה האחרונה של דפדפן שולחן העבודה שלכם, ושה-JavaScript מופעל כדי לפתור בעיות חיבור.
 
@@ -51,7 +51,7 @@ Wi-Fi Drive הוא הפתרון האולטימטיבי להעברה חלקה ש�
 
    ![Evermusic Wi-Fi Drive: Mac Connect To Server...](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_b8ba587ed13c44688127bfac0e733335~mv2.png)
 
-2. הזינו את כתובת ה-URL של השרת המסופקת באפליקציית ה-iOS (נמצאת מתחת לטקסט "הזינו כתובת URL זו באפליקציית WebDAV").
+2. הזינו את כתובת ה-URL של השרת המסופקת באפליקציית ה-iOS (נמצאת מתחת לטקסט "הזינו את כתובת ה-URL הזו באפליקציית WebDAV").
 
    ![Evermusic Wi-Fi Drive: Mac Enter Server Address](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_a50e06395c734fb290a209518782d8c0~mv2.png)
 
@@ -60,7 +60,7 @@ Wi-Fi Drive הוא הפתרון האולטימטיבי להעברה חלקה ש�
 
    ![Evermusic Wi-Fi Drive: Mac File Manager](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_e388c17010904e7c9d124803d44799a9~mv2.png)
 
-5. השתמשו בגרור ושחרר, פקודות העברה, שינוי שם ועוד כדי לנהל את הקבצים שלכם במכשיר ה-iOS.
+5. השתמשו בגרור ושחררו, פקודות העברה, שינוי שם ועוד כדי לנהל את הקבצים שלכם במכשיר ה-iOS.
 
 ### למשתמשי Windows
 
@@ -69,7 +69,7 @@ Wi-Fi Drive הוא הפתרון האולטימטיבי להעברה חלקה ש�
    ![Evermusic Wi-Fi Drive: Windows Add Connection](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_bb1eda9e49fa4f678f444299eaa20d94~mv2.png)
 
 2. בחרו "מפה כונן רשת" מהתפריט הנפתח.
-3. בשדה "תיקייה", הזינו את כתובת ה-URL של השרת המסופקת באפליקציית ה-iOS (נמצאת מתחת לטקסט "הזינו כתובת URL זו באפליקציית WebDAV").
+3. בשדה "תיקייה", הזינו את כתובת ה-URL של השרת המסופקת באפליקציית ה-iOS (נמצאת מתחת לטקסט "הזינו את כתובת ה-URL הזו באפליקציית WebDAV").
 4. בחרו אות כונן ולחצו על כפתור "סיום".
 
    ![Evermusic Wi-Fi Drive: Windows Map Network Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/21260c_e46eaf51c98e427abc4f1fad1969eee6~mv2.png)

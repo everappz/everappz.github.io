@@ -65,12 +65,12 @@ Kövesse ezeket a lépéseket a zökkenőmentes hozzáférés engedélyezéséhe
 
 *Ha a számítógépe megjelenik az "Elérhető eszközök" szakaszban:*
 
-Ha a számítógépe látható az "Elérhető eszközök" szakaszban, és az előző lépésben a "Mindenki: Csak olvasás" opciót választotta, egyszerűen koppintson a számítógépére, és automatikusan csatlakozik.
+Ha a számítógépe látható, miután a "Helyi hálózat" szakaszban az "Elérhető eszközök" elemre koppintott, és az előző lépésben a "Mindenki: Csak olvasás" opciót választotta, egyszerűen koppintson a számítógépére, és automatikusan csatlakozik.
 
 *Ha a számítógépe nem jelenik meg automatikusan:*
 
-1. Koppintson a "Felhőszolgáltatás csatlakoztatása" lehetőségre.
-2. Válassza az "SMB"-t a "Felhőszolgáltatás csatlakoztatása" képernyőn.
+1. Koppintson a "Felhőtárhely csatlakoztatása" lehetőségre.
+2. Válassza az "SMB"-t a "Felhőtárhely csatlakoztatása" képernyőn.
 
    
 {{< figure
@@ -98,7 +98,7 @@ Ha a számítógépe látható az "Elérhető eszközök" szakaszban, és az el�
   width="400"
 >}}
 
-6. Miután csatlakoztatta számítógépét az SMB protokoll segítségével, megjelenik a "Felhőszolgáltatások" szakaszban a "Kapcsolatok" képernyőn.
+6. Miután csatlakoztatta számítógépét az SMB protokoll segítségével, megjelenik a "Felhőtárhely" szakaszban a "Kapcsolatok" képernyőn.
 7. Nyissa meg a csatlakoztatott szolgáltatást, és navigáljon a kívánt mappához.
 
   {{< figure
@@ -126,7 +126,7 @@ Néha problémákba ütközhet speciális karaktereket tartalmazó mappákkal az
 
 2. **Rendszer fájlmegnyitó menü használata:**  
    • Navigáljon a "Helyi fájlok"-hoz.  
-   • Görgessen le a "Fájlok ezen az eszközön" szakaszhoz.  
+   • Görgessen le az "Az eszközön található fájlok" szakaszhoz.  
    • Koppintson a "Fájlok megnyitása..." vagy "Mappák megnyitása..." lehetőségre.  
    • Keresse meg a szerverét, és válassza ki a szükséges fájlokat vagy mappákat.  
    • Koppintson a "Megnyitás"-ra a választás megerősítéséhez.

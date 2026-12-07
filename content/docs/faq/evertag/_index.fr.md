@@ -75,7 +75,7 @@ Oui. Evertag utilise uniquement des **SDK officiels des fournisseurs cloud et de
 Le token d'authentification est stocké sur votre appareil dans le **Keychain** système sécurisé, jamais envoyé à nos serveurs. Les fichiers que vous téléchargez depuis un service cloud connecté sont placés dans le répertoire "Documents" de l'application, et vous pouvez les supprimer à tout moment depuis le gestionnaire de fichiers intégré.<br><br>
 
 Evertag ne partage aucune information de votre compte cloud connecté. Vous pouvez révoquer l'accès à tout moment :<br>
-• Dans Evertag — ouvrez le compte cloud, appuyez sur **…** et choisissez **Se déconnecter**. Le token d'authentification est supprimé de votre appareil.<br>
+• Dans Evertag — ouvrez le compte cloud, appuyez sur **…** et choisissez **Déconnecter**. Le token d'authentification est supprimé de votre appareil.<br>
 • Sur le site web du fournisseur cloud — connectez-vous, allez sur la page des applications tierces / applications connectées et supprimez Evertag de la liste.<br><br>
 
 Si vous supprimez Evertag de votre appareil, toutes les données téléchargées et les tokens d'accès sont supprimés avec lui.<br><br>
@@ -84,7 +84,7 @@ Si vous supprimez Evertag de votre appareil, toutes les données téléchargées
 {{% ls-details title="Evertag collecte-t-il ou partage-t-il mes données personnelles ?" closed="true" %}}
 L'application ne stocke rien de votre bibliothèque musicale sur nos serveurs ; tout ce que vous modifiez reste sur votre appareil ou dans votre propre compte cloud.<br><br>
 
-Evertag utilise un ensemble minimal de services pour l'analyse et le rapport de plantages (Firebase Analytics et Crashlytics) et affiche des publicités dans la version gratuite via AdMob. Vous pouvez consulter et désactiver ces services dans **Paramètres → Analyses et collecte de données**. La demande de transparence du suivi des applications d'Apple vous permet également de refuser le suivi la première fois que l'application démarre. Consultez notre [Politique de confidentialité](/legal/privacy-policy/) pour le détail complet.<br><br>
+Evertag utilise un ensemble minimal de services pour l'analyse et le rapport de plantages (Firebase Analytics et Crashlytics) et affiche des publicités dans la version gratuite via AdMob. Vous pouvez consulter et désactiver ces services dans **Paramètres → Analyse et collecte de données**. La demande de transparence du suivi des applications d'Apple vous permet également de refuser le suivi la première fois que l'application démarre. Consultez notre [Politique de confidentialité](/legal/privacy-policy/) pour le détail complet.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je protéger Evertag avec un code ou Face ID ?" closed="true" %}}
@@ -112,12 +112,12 @@ Consultez la référence [Correspondances des champs de tags](/docs/guide/everta
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag peut-il écrire des tags au format ID3v2.3 ou ID3v2.4 ?" closed="true" %}}
-Oui. Ouvrez **Paramètres → Éditeur de tags audio → Options d'enregistrement des tags** et activez ou désactivez **ID3v2.4**.<br><br>
+Oui. Ouvrez **Paramètres → Éditeur de balises audio → Options d'enregistrement des tags** et activez ou désactivez **ID3v2.4**.<br><br>
 
 • **ID3v2.4 activé** (par défaut) — standard moderne avec prise en charge complète UTF-8, cadres multi-valeurs et métadonnées enrichies. Idéal pour les lecteurs de bureau actuels, les gestionnaires de musique et la plupart des autoradios modernes.<br>
 • **ID3v2.4 désactivé** — enregistre les tags au format **ID3v2.3** plus largement pris en charge. Utilisez ceci si un ancien appareil, un autoradio ou un logiciel DJ affiche des tags vides après l'édition.<br><br>
 
-La même page de paramètres expose l'option **Dupliquer les tags**, qui écrit les métadonnées courantes dans les deux sections ID3 d'un fichier pour une compatibilité maximale avec les lecteurs anciens.<br><br>
+La même page de paramètres expose l'option **Dupliquer les balises**, qui écrit les métadonnées courantes dans les deux sections ID3 d'un fichier pour une compatibilité maximale avec les lecteurs anciens.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag peut-il corriger des caractères brouillés ou corrompus dans les tags audio (cyrillique, chinois, japonais, etc.) ?" closed="true" %}}
@@ -128,7 +128,7 @@ Pour l'utiliser :<br>
 2. Appuyez sur le bouton **Normaliser l'encodage** sous la pochette.<br>
 3. Enregistrez le fichier.<br><br>
 
-Si vous ne voyez pas le bouton, activez-le dans **Paramètres → Éditeur de tags audio → Boutons sur l'écran principal**. Les corrections d'encodage sont particulièrement utiles pour les bibliothèques initialement taguées sous Windows où les lecteurs de tags utilisent par défaut ANSI / CP-1251 / Shift-JIS au lieu d'UTF-8.<br><br>
+Si vous ne voyez pas le bouton, activez-le dans **Paramètres → Éditeur de balises audio → Boutons sur l'écran principal**. Les corrections d'encodage sont particulièrement utiles pour les bibliothèques initialement taguées sous Windows où les lecteurs de tags utilisent par défaut ANSI / CP-1251 / Shift-JIS au lieu d'UTF-8.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Quels services cloud sont pris en charge ?" closed="true" %}}
@@ -140,7 +140,7 @@ Vous pouvez également connecter n'importe quel NAS personnel, Apple Time Capsul
 {{% /ls-details %}}
 
 {{% ls-details title="Comment ajouter un nouveau compte cloud ?" closed="true" %}}
-Ouvrez l'onglet **Connexions** → appuyez sur **Se connecter au stockage cloud** → choisissez un fournisseur dans la liste (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, ou Baidu Pan) → connectez-vous sur la page officielle du fournisseur → appuyez sur **Fait**.<br><br>
+Ouvrez l'onglet **Fichiers** → appuyez sur **Connecter un stockage cloud** → choisissez un fournisseur dans la liste (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, ou Baidu Pan) → connectez-vous sur la page officielle du fournisseur → appuyez sur **OK**.<br><br>
 
 Si la connexion échoue, vérifiez votre connexion Internet et vos identifiants, et assurez-vous que l'authentification à deux facteurs est correctement configurée pour ce service. Dans la version **Premium**, vous pouvez ajouter un nombre illimité de comptes et épingler des dossiers profondément imbriqués dans la liste **Accès rapide** en haut de l'écran Connexions pour une navigation en un tap.<br><br>
 {{% /ls-details %}}
@@ -152,37 +152,37 @@ Lorsque vous appuyez sur un fichier distant :<br>
 1. Evertag le télécharge dans un dossier temporaire.<br>
 2. Vous modifiez les tags comme d'habitude.<br>
 3. Lors de l'**Enregistrement**, le fichier mis à jour est re-téléchargé au même emplacement dans le cloud.<br>
-4. La copie temporaire est supprimée (ou conservée, selon **Paramètres → Éditeur de tags audio → Modifier les fichiers en ligne**).<br><br>
+4. La copie temporaire est supprimée (ou conservée, selon **Paramètres → Éditeur de balises audio → Modifier des fichiers en ligne**).<br><br>
 
-Vous pouvez contrôler le comportement des sauvegardes dans **Paramètres → Éditeur de tags audio → Mettre à jour les fichiers en ligne** : demander avant chaque sauvegarde, toujours télécharger automatiquement, ou ignorer le téléchargement entièrement (modifications locales uniquement).<br><br>
+Vous pouvez contrôler le comportement des sauvegardes dans **Paramètres → Éditeur de balises audio → Mettre à jour les fichiers en ligne** : demander avant chaque sauvegarde, toujours télécharger automatiquement, ou ignorer le téléchargement entièrement (modifications locales uniquement).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je utiliser Evertag avec un NAS comme Synology, QNAP, Asustor ou Apple Time Capsule ?" closed="true" %}}
 Oui. Connectez n'importe quel NAS via **SMB** ou **WebDAV** — ce sont les deux protocoles que chaque grand fournisseur de NAS (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) prend en charge nativement.<br><br>
 
-• **SMB** — appuyez sur **Se connecter au stockage cloud → SMB**, entrez `smb://adresse-ip-nas/nom-dossier-partagé`, choisissez la version du protocole (Auto / SMB1 / SMB2), entrez login + mot de passe, appuyez sur **Fait**. Tutoriel complet : [Diffuser de la musique depuis Mac ou PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — appuyez sur **Connecter un stockage cloud → SMB**, entrez `smb://adresse-ip-nas/nom-dossier-partagé`, choisissez la version du protocole (Version automatique / SMB1 / SMB2), entrez login + mot de passe, appuyez sur **OK**. Tutoriel complet : [Diffuser de la musique depuis Mac ou PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — même procédure, mais entrez `http://nom-du-serveur` ou `https://nom-du-serveur` pour SSL. Tutoriel complet : [Connecter le stockage NAS via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — pris en charge comme intégration de première classe (distinct du WebDAV générique). Tutoriel complet : [Connecter un NAS Synology et écouter de la musique sur iPhone ou Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Les appareils diffusant sur le réseau local apparaissent également automatiquement dans la section **Appareils disponibles** de l'écran Connexions.<br><br>
+Les appareils diffusant sur le réseau local apparaissent également automatiquement sous **Appareils disponibles** dans la section **Réseau local** de l'onglet Fichiers.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Comment mettre à jour automatiquement les métadonnées d'un fichier sur un service cloud après modification ?" closed="true" %}}
-Le comportement d'enregistrement pour les fichiers cloud est contrôlé dans **Paramètres → Éditeur de tags audio → Mettre à jour les fichiers en ligne** avec trois options :<br><br>
+Le comportement d'enregistrement pour les fichiers cloud est contrôlé dans **Paramètres → Éditeur de balises audio → Mettre à jour les fichiers en ligne** avec trois options :<br><br>
 
-• **Afficher un message de confirmation** *(par défaut)* — l'application vous demande confirmation avant de re-télécharger le fichier modifié vers le cloud.<br>
+• **Afficher le message de confirmation** *(par défaut)* — l'application vous demande confirmation avant de re-télécharger le fichier modifié vers le cloud.<br>
 • **Mettre à jour automatiquement les métadonnées du fichier** — l'application re-télécharge silencieusement le fichier immédiatement après que vous appuyez sur **Enregistrer** dans l'éditeur de tags.<br>
 • **Ne pas mettre à jour les métadonnées du fichier** — l'application ignore entièrement le téléchargement ; vos modifications restent locales et la copie cloud n'est pas touchée.<br><br>
 
-Combinez cela avec **Paramètres → Éditeur de tags audio → Modifier les fichiers en ligne** pour décider si la copie téléchargée localement est supprimée (économise de l'espace) ou conservée (réouverture plus rapide) après chaque modification.<br><br>
+Combinez cela avec **Paramètres → Éditeur de balises audio → Modifier des fichiers en ligne** pour décider si la copie téléchargée localement est supprimée (économise de l'espace) ou conservée (réouverture plus rapide) après chaque modification.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Pourquoi mes modifications n'apparaissent-elles pas après avoir modifié un fichier cloud ?" closed="true" %}}
-Vérifiez d'abord que votre préférence **Mettre à jour les fichiers en ligne** n'est pas définie sur **Ne pas mettre à jour les métadonnées du fichier** — ce mode conserve les modifications localement et ne re-télécharge jamais vers le cloud. Ouvrez **Paramètres → Éditeur de tags audio → Mettre à jour les fichiers en ligne** et choisissez plutôt **Afficher un message de confirmation** ou **Mettre à jour automatiquement les métadonnées du fichier**.<br><br>
+Vérifiez d'abord que votre préférence **Mettre à jour les fichiers en ligne** n'est pas définie sur **Ne pas mettre à jour les métadonnées du fichier** — ce mode conserve les modifications localement et ne re-télécharge jamais vers le cloud. Ouvrez **Paramètres → Éditeur de balises audio → Mettre à jour les fichiers en ligne** et choisissez plutôt **Afficher le message de confirmation** ou **Mettre à jour automatiquement les métadonnées du fichier**.<br><br>
 
 Autres éléments à vérifier :<br>
 • Vous disposez des **droits d'écriture** pour le dossier cloud. Certains montages WebDAV / SMB partagés en lecture seule accepteront silencieusement le téléchargement mais l'ignoreront.<br>
-• Le fournisseur cloud ne vous a pas discrètement déconnecté — ouvrez le compte et re-authentifiez-vous depuis **Connexions → … → Paramètres**.<br>
+• Le fournisseur cloud ne vous a pas discrètement déconnecté — ouvrez le compte et re-authentifiez-vous depuis **Fichiers → … → Paramètres**.<br>
 • Le client de bureau ou web du service cloud est peut-être encore en train de synchroniser l'ancienne version. Attendez une minute et actualisez.<br>
 • Si vous utilisez **iCloud Drive**, le fichier est peut-être encore en cours de téléchargement depuis un autre appareil. Ouvrez le fichier dans l'application Fichiers iOS et confirmez que l'indicateur de synchronisation ne tourne plus.<br><br>
 
@@ -190,7 +190,7 @@ Toujours bloqué ? Utilisez **Paramètres → Envoyer des commentaires** avec le
 {{% /ls-details %}}
 
 {{% ls-details title="Comment télécharger des fichiers depuis le stockage cloud ?" closed="true" %}}
-Vous avez besoin d'au moins un compte cloud connecté — ouvrez l'écran **Connexions** et ajoutez un fournisseur.<br><br>
+Vous avez besoin d'au moins un compte cloud connecté — ouvrez l'onglet **Fichiers** et ajoutez un fournisseur.<br><br>
 
 Pour télécharger des fichiers ou des dossiers :<br>
 1. Ouvrez le service de stockage cloud connecté.<br>
@@ -198,7 +198,7 @@ Pour télécharger des fichiers ou des dossiers :<br>
 3. Appuyez sur le bouton **Plus d'actions** (`…`) en haut à droite et choisissez **Sélectionner**.<br>
 4. Cochez les fichiers ou dossiers dont vous avez besoin, puis appuyez sur **Télécharger**.<br><br>
 
-Les téléchargements arrivent dans le dossier **Fichiers locaux → Téléchargements** et apparaissent dans la **file d'attente de transfert** — ouvrez-la depuis l'icône de flèches tournantes en haut à gauche de l'écran Fichiers locaux. Vous pouvez modifier la destination par défaut dans **Paramètres → Gestionnaire de fichiers → Enregistrer les fichiers téléchargés dans** et activer/désactiver les transferts en arrière-plan depuis le même écran.<br><br>
+Les téléchargements arrivent dans le dossier **Fichiers → Téléchargements** et apparaissent dans la **file d'attente de transfert** — ouvrez-la depuis **Paramètres → Gestionnaire de fichiers → Tâches de transfert de fichiers**, ou depuis le bouton **Transferts de fichiers** qui apparaît dans la barre de navigation pendant les transferts. Vous pouvez modifier la destination par défaut dans **Paramètres → Gestionnaire de fichiers → Enregistrer les fichiers téléchargés dans** et activer/désactiver les transferts en arrière-plan depuis le même écran.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Comment gérer les fichiers dans un stockage réseau ?" closed="true" %}}
@@ -206,7 +206,7 @@ Ouvrez un dossier cloud, appuyez sur le bouton **…** en haut à droite et choi
 
 Actions disponibles sur la sélection :<br>
 • **Modifier les balises audio** — ouvrez un ou plusieurs fichiers dans l'[éditeur de tags](/docs/guide/evertag/evertag-guide-tag-editor/) (mode par lots pour la multi-sélection).<br>
-• **Télécharger** — copiez le(s) fichier(s) ou dossier dans la section **Fichiers locaux**.<br>
+• **Télécharger** — copiez le(s) fichier(s) ou dossier dans la section **Fichiers dans cette application**.<br>
 • **Déplacer** — déplacez l'élément vers un autre dossier dans le même compte cloud.<br>
 • **Renommer** — renommez le fichier ou dossier sur le serveur distant.<br>
 • **Supprimer** — supprimez définitivement le fichier ou dossier du cloud (irréversible).<br>
@@ -217,27 +217,27 @@ Si toutes les actions ne tiennent pas, la barre d'outils affiche un bouton de d�
 {{% /ls-details %}}
 
 {{% ls-details title="Comment modifier les métadonnées des fichiers musicaux stockés localement sur iPhone ou iPad ?" closed="true" %}}
-Ouvrez **Fichiers locaux** et faites défiler jusqu'à la section **Fichiers sur cet iPhone** (ou iPad / Mac).<br><br>
+Ouvrez l'onglet **Fichiers** et faites défiler jusqu'à la section **Fichiers sur cet iPhone** (ou iPad / Mac).<br><br>
 
 • Choisissez **Ouvrir des fichiers…** pour sélectionner un ou plusieurs fichiers audio n'importe où sur l'appareil, ou **Ouvrir un dossier…** pour choisir un dossier entier.<br>
 • Confirmez avec **Ouvrir** — les fichiers sont ajoutés à l'éditeur immédiatement, **modifiés en place**, et jamais copiés dans Evertag.<br><br>
 
 **Accès rapide à un dossier de l'appareil.** Évitez le sélecteur à chaque fois en ajoutant un dossier à la section :<br>
-1. Ouvrez **Fichiers locaux**.<br>
+1. Ouvrez l'onglet **Fichiers**.<br>
 2. Faites défiler jusqu'à **Fichiers sur cet appareil** et appuyez sur **Connecter un dossier**.<br>
 3. Choisissez le dossier de musique et appuyez sur **Ouvrir**.<br><br>
 
-Le dossier apparaît dans la liste **Fichiers sur cet iPhone** avec accès en lecture/écriture — idéal pour les bibliothèques musicales stockées sous l'application Fichiers système ou dans le dossier exposé d'une autre application. Pour le délier plus tard, appuyez sur **…** à côté du dossier et choisissez **Se déconnecter**. Tutoriel détaillé : [Lire de la musique locale stockée sur votre iPhone ou Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+Le dossier apparaît dans la liste **Fichiers sur cet iPhone** avec accès en lecture/écriture — idéal pour les bibliothèques musicales stockées sous l'application Fichiers système ou dans le dossier exposé d'une autre application. Pour le délier plus tard, appuyez sur **…** à côté du dossier et choisissez **Déconnecter**. Tutoriel détaillé : [Lire de la musique locale stockée sur votre iPhone ou Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Comment transférer de la musique vers Evertag depuis mon ordinateur ?" closed="true" %}}
 Vous pouvez connecter votre ordinateur ou NAS via **SMB**, **WebDAV**, **Wi-Fi Drive** ou **Partage de fichiers Finder** (Partage de fichiers iTunes sur macOS plus anciens).<br><br>
 
-**SMB** — appuyez sur **Se connecter au stockage cloud → SMB**, entrez `smb://adresse-ip-ordinateur/nom-dossier-partagé`, définissez les identifiants, appuyez sur **Fait**. Tutoriel complet : [Transférer des fichiers depuis un ordinateur vers iPhone via SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — appuyez sur **Connecter un stockage cloud → SMB**, entrez `smb://adresse-ip-ordinateur/nom-dossier-partagé`, définissez les identifiants, appuyez sur **OK**. Tutoriel complet : [Transférer des fichiers depuis un ordinateur vers iPhone via SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — même procédure avec `http://nom-du-serveur` (ou `https://` pour SSL). Tutoriel complet : [Connecter le stockage NAS via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — entièrement sans fil. Ouvrez **Connexions → Ordinateur → Se connecter via Wi-Fi** et démarrez le serveur, puis ouvrez l'URL affichée dans le navigateur de votre ordinateur et **faites glisser et déposez** les fichiers sur la page. Les deux appareils doivent partager le même réseau Wi-Fi. Tutoriel complet : [Transférer des fichiers sans fil via Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — entièrement sans fil. Ouvrez **Fichiers → Ordinateur → Se connecter en utilisant le Wi-Fi** et démarrez le serveur, puis ouvrez l'URL affichée dans le navigateur de votre ordinateur et **faites glisser et déposez** les fichiers sur la page. Les deux appareils doivent partager le même réseau Wi-Fi. Tutoriel complet : [Transférer des fichiers sans fil via Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Partage de fichiers Finder** (ou Partage de fichiers iTunes sur macOS / Windows plus anciens) — branchez votre iPhone/iPad sur l'ordinateur avec un câble, ouvrez **Finder → votre appareil → Fichiers → Evertag**, et faites glisser les fichiers vers le dossier partagé. Tutoriel complet : [Lire des fichiers iTunes locaux sur mon iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -260,7 +260,7 @@ Utilisez le **mode par lots** pour appliquer le même changement de métadonnée
 **Depuis l'éditeur de tags**<br>
 1. Ouvrez n'importe quel fichier du dossier.<br>
 2. Faites défiler jusqu'au bas de l'éditeur de tags.<br>
-3. Appuyez sur **Modifier les fichiers simultanément** — tous les fichiers audio du même dossier sont chargés ensemble.<br><br>
+3. Appuyez sur **Modifier des fichiers simultanément** — tous les fichiers audio du même dossier sont chargés ensemble.<br><br>
 
 Effectuez vos modifications une fois et appuyez sur **Enregistrer** — les nouvelles valeurs sont écrites dans chaque fichier sélectionné. Idéal pour corriger le nom d'album, l'artiste d'album, le genre, l'année ou les totaux de pistes sur un album entier.<br><br>
 {{% /ls-details %}}
@@ -273,23 +273,23 @@ Vous pouvez obtenir la nouvelle pochette depuis :<br>
 • **Fichiers locaux / Téléchargements** — n'importe quelle image déjà sur votre appareil.<br>
 • **Un compte cloud connecté** — pointez Evertag vers un JPG/PNG dans votre cloud.<br><br>
 
-Contrôlez la qualité de l'image enregistrée dans **Paramètres → Éditeur de tags audio → Mise à l'échelle de la pochette d'album** — Petite / Moyenne / Grande / Extra Grande, ou "Désactivé" (Premium) pour conserver la taille originale.<br><br>
+Contrôlez la qualité de l'image enregistrée dans **Paramètres → Éditeur de balises audio → Mise à l'échelle de la pochette d'album** — Petite / Moyenne / Grande / Extra Grande, ou "Désactivé" (Premium) pour conserver la taille originale.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Comment trouver automatiquement les pochettes d'album manquantes ?" closed="true" %}}
-Appuyez sur le bouton **Rechercher la pochette d'album** sous l'artwork dans l'éditeur de tags. Evertag utilise les métadonnées actuelles d'artiste et d'album de la piste pour rechercher la pochette correspondante en ligne.<br><br>
+Appuyez sur le bouton **Rechercher la couverture d'album** sous l'artwork dans l'éditeur de tags. Evertag utilise les métadonnées actuelles d'artiste et d'album de la piste pour rechercher la pochette correspondante en ligne.<br><br>
 
 Lorsque les résultats de recherche apparaissent, appuyez longuement sur l'image souhaitée et choisissez **Enregistrer dans Photos** dans le menu système. Revenez à Evertag, appuyez sur l'**icône appareil photo** sur l'artwork, choisissez **Bibliothèque de photos**, et sélectionnez l'image sauvegardée — la pochette est appliquée au fichier. Le bouton Enregistrer la pochette d'album (sous le même menu) vous permet également de sauvegarder la pochette actuelle dans le dossier Documents pour la réutiliser plus tard.<br><br>
 
-Si le bouton Rechercher la pochette d'album n'est pas visible, activez-le dans **Paramètres → Éditeur de tags audio → Boutons sur l'écran principal**.<br><br>
+Si le bouton Rechercher la couverture d'album n'est pas visible, activez-le dans **Paramètres → Éditeur de balises audio → Boutons sur l'écran principal**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag utilise-t-il MusicBrainz ?" closed="true" %}}
 Oui. La recherche automatique et manuelle de tags d'Evertag est alimentée par la base de données **MusicBrainz** — l'un des plus grands projets de métadonnées musicales ouvertes avec plus de 50 millions de pistes.<br><br>
 
 Deux flux sont disponibles depuis la barre d'outils inférieure de l'éditeur de tags :<br>
-• **Recherche automatique de tags audio** — recherche de la meilleure correspondance en utilisant les métadonnées existantes d'artiste / album / titre.<br>
-• **Recherche manuelle de tags audio** — choisissez l'album, la chanson et l'ensemble exact de champs à appliquer.<br><br>
+• **Rechercher automatiquement des balises audio** — recherche de la meilleure correspondance en utilisant les métadonnées existantes d'artiste / album / titre.<br>
+• **Recherche manuelle des balises audio** — choisissez l'album, la chanson et l'ensemble exact de champs à appliquer.<br><br>
 
 Vous pouvez également stocker directement les identifiants MusicBrainz : Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID, et plus encore (voir la référence [Correspondances des champs de tags](/docs/guide/evertag/evertag-tag-field-mappings/)). Ces IDs permettent à d'autres applications compatibles MusicBrainz (Picard, MusicBrainz Browser, Roon, Plex) de référencer vos pistes de manière fiable.<br><br>
 {{% /ls-details %}}
@@ -298,11 +298,11 @@ Vous pouvez également stocker directement les identifiants MusicBrainz : Album 
 Les paroles se trouvent dans l'**éditeur de tags étendu**. Voici le chemin rapide :<br><br>
 
 1. Appuyez sur un fichier pour ouvrir l'éditeur de tags.<br>
-2. Appuyez sur **Afficher les tags étendus** pour activer l'ensemble complet de champs.<br>
+2. Appuyez sur **Afficher les balises étendues** pour activer l'ensemble complet de champs.<br>
 3. Faites défiler jusqu'à la section **Paroles non synchronisées** et appuyez sur le champ.<br>
 4. Appuyez sur **Ajouter une nouvelle page** — chaque page de paroles a sa propre **Langue** et **Description**, donc une seule piste peut contenir plusieurs traductions.<br>
 5. Dans le champ **Texte**, collez des paroles brutes ou des **paroles au format LRC (horodatées)** — l'espace réservé montre un exemple.<br>
-6. Appuyez sur **Fait** sur chaque écran, puis sur **Enregistrer** pour écrire les paroles dans le fichier audio.<br><br>
+6. Appuyez sur **OK** sur chaque écran, puis sur **Enregistrer** pour écrire les paroles dans le fichier audio.<br><br>
 
 **Vous ne voulez pas les taper ?** L'éditeur de paroles dispose de **raccourcis de recherche** en un tap vers les bases de données de paroles les plus populaires — pré-remplies avec l'artiste et le titre de la piste actuelle :<br>
 • **Lrclib** — la source de référence pour les **paroles chronométrées (LRC)**.<br>
@@ -325,10 +325,10 @@ Pour des réponses en libre-service, consultez le [Guide utilisateur](/docs/guid
 La suppression de l'application depuis iOS, iPadOS ou macOS supprime **tous** les fichiers créés par Evertag, y compris les chansons téléchargées, les miniatures en cache, les pochettes d'album, les paramètres, le code d'accès et les tokens d'authentification pour les comptes cloud connectés.<br><br>
 
 Si vous préférez conserver l'application mais libérer de l'espace sans désinstaller :<br>
-• **Paramètres → Gestionnaire de fichiers → Miniatures des fichiers → Supprimer tout** — supprime les miniatures en cache.<br>
-• **Paramètres → Gestionnaire de fichiers → Supprimer les fichiers temporaires** — vide le dossier cache.<br>
-• Ouvrez **Fichiers locaux → Téléchargements** et supprimez les fichiers ou dossiers individuels dont vous n'avez plus besoin.<br>
-• Déconnectez les comptes cloud depuis l'écran **Connexions** pour supprimer leurs tokens d'authentification.<br><br>
+• **Paramètres → Gestionnaire de fichiers → Stockage des miniatures → Supprimer tout** — supprime les miniatures en cache.<br>
+• **Paramètres → Gestionnaire de fichiers → Fichiers temporaires → Supprimer tout** — vide le dossier cache.<br>
+• Ouvrez **Fichiers → Téléchargements** et supprimez les fichiers ou dossiers individuels dont vous n'avez plus besoin.<br>
+• Déconnectez les comptes cloud depuis l'onglet **Fichiers** pour supprimer leurs tokens d'authentification.<br><br>
 
 Les fichiers côté cloud ne sont jamais supprimés lors de la désinstallation d'Evertag — ils restent sur les serveurs du fournisseur cloud et sont accessibles depuis n'importe quel client web.<br><br>
 {{% /ls-details %}}

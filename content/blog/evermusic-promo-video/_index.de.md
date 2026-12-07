@@ -1,7 +1,7 @@
 ---
 title: "Evermusic Promo-Video: Cloud-Musikplayer"
 date: 2019-07-02
-description: "Sehen Sie das offizielle Evermusic Promo-Video. Erfahren Sie, wie Evermusic Ihre Musik aus Cloud-Speicher auf iPhone und iPad streamt, herunterlädt und organisiert."
+description: "Sieh dir das offizielle Evermusic Promo-Video an. Erfahre, wie Evermusic deine Musik aus Cloud-Speicher auf iPhone und iPad streamt, herunterlädt und organisiert."
 keywords: ["Evermusic Promo-Video", "Cloud-Musikplayer iPhone", "Musik-App-Video", "Evermusic App-Demo", "Cloud-Musik iOS", "Evermusic Funktionen", "Musikplayer iPad", "Musik aus Cloud streamen"]
 tags: ["Evermusic", "Promo", "Video", "iOS", "Musik", "Cloud", "Player", "Mobile App"]
 cascade:
@@ -16,28 +16,28 @@ authors:
 
 ## Evermusic: Der Cloud-Musikplayer für iPhone und iPad
 
-**Zusammenfassung:** Evermusic ermöglicht das Streamen und Herunterladen von Musik aus über 12 Cloud-Diensten (Dropbox, Google Drive, OneDrive und mehr) direkt auf Ihrem iPhone oder iPad. Sehen Sie sich das offizielle Promo-Video unten an, um die App in Aktion zu erleben.
+**Zusammenfassung:** Evermusic ermöglicht das Streamen und Herunterladen von Musik aus über 12 Cloud-Diensten (Dropbox, Google Drive, OneDrive und mehr) direkt auf deinem iPhone oder iPad. Sieh dir das offizielle Promo-Video unten an, um die App in Aktion zu erleben.
 
-Evermusic ist ein Cloud-Musikplayer, der sich mit Ihrem persönlichen Cloud-Speicher verbindet und ihn in eine vollständige Musikbibliothek verwandelt. Das offizielle Promo-Video, produziert von [**Ilya Agulov**](https://instagram.com/agulov_), zeigt das Kernerlebnis: Streaming aus der Cloud, Download für Offline-Wiedergabe und Organisation Ihrer Sammlung.
+Evermusic ist ein Cloud-Musikplayer, der sich mit deinem persönlichen Cloud-Speicher verbindet und ihn in eine vollständige Musikbibliothek verwandelt. Das offizielle Promo-Video, produziert von [**Ilya Agulov**](https://instagram.com/agulov_), zeigt das Kernerlebnis: Streaming aus der Cloud, Download für Offline-Wiedergabe und Organisation deiner Sammlung.
 
-## Sehen Sie das Promo-Video
+## Sieh dir das Promo-Video an
 
 {{< ls-youtubecard id="BwD0XLgdzEE" title="Evermusic Promo Video" >}}
 
 ## Hauptfunktionen im Video
 
 - **Multi-Cloud-Unterstützung** -- Verbindung mit Dropbox, Google Drive, OneDrive, MEGA und 8+ weiteren Diensten
-- **Offline-Wiedergabe** -- laden Sie Titel aus der Cloud herunter und hören Sie ohne Internet
+- **Offline-Wiedergabe** -- lade Titel aus der Cloud herunter und höre ohne Internet
 - **Musikbibliotheks-Manager** -- automatisches Metadaten-Scanning, Albumcover und organisiertes Browsen
-- **Integrierter Equalizer** -- optimieren Sie Ihren Klang mit Voreinstellungen oder individuellen Einstellungen
+- **Integrierter Equalizer** -- optimiere deinen Klang mit Voreinstellungen oder individuellen Einstellungen
 - **CarPlay und AirPlay** -- nahtlose Wiedergabe über Apple-Geräte hinweg
 
-[Laden Sie Evermusic kostenlos aus dem App Store herunter](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198) und probieren Sie es mit Ihrer eigenen Cloud-Musikbibliothek aus.
+[Lade Evermusic kostenlos aus dem App Store herunter](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198) und probiere es mit deiner eigenen Cloud-Musikbibliothek aus.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Was ist Evermusic?" closed="true" %}}
-Evermusic ist ein Cloud-Musikplayer für iPhone und iPad. Er verbindet sich mit Cloud-Speicherdiensten wie Dropbox, Google Drive und OneDrive und ermöglicht das Streamen und Herunterladen Ihrer eigenen Musikdateien. Er unterstützt FLAC, MP3, AAC, WAV und andere Audioformate.
+Evermusic ist ein Cloud-Musikplayer für iPhone und iPad. Er verbindet sich mit Cloud-Speicherdiensten wie Dropbox, Google Drive und OneDrive und ermöglicht das Streamen und Herunterladen deiner eigenen Musikdateien. Er unterstützt FLAC, MP3, AAC, WAV und andere Audioformate.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist Evermusic kostenlos herunterzuladen?" closed="true" %}}

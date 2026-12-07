@@ -400,7 +400,7 @@ Everdisk 內建完整的檔案管理，涵蓋你裝置上的一切。<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 App 裡看影片嗎？" closed="true" %}}
-可以。點一下影片就能全螢幕播放。Everdisk 使用內建的系統影片播放器，所以你會有熟悉的控制項，包括 AirPlay、Picture in Picture 和播放速度。<br><br>
+可以。點一下影片就能全螢幕播放。Everdisk 使用內建的系統影片播放器，所以你會有熟悉的控制項，包括 AirPlay、子母畫面和播放速度。<br><br>
 
 影片可以從你的本機檔案和連接的資料夾播放，或直接從你在「可用裝置」分頁連接的裝置串流，這樣你就不用先下載整個檔案。
 {{% /ls-details %}}

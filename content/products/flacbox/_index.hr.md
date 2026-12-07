@@ -8,7 +8,7 @@ keywords: ["FLAC player iPhone", "player za bezgubitnu glazbu", "hi-res audio pl
 tags: ["FLAC player", "Hi-Res audio", "offline reprodukcija", "glazba u oblaku", "DSD audio", "Mac aplikacije", "iPhone aplikacije", "USB audio iOS", "upravitelj glazbenih datoteka", "audio ekvilajzer", "uređivač metapodataka", "MP3 player", "SMB player", "Chromecast glazba", "CarPlay music player", "podrška za više formata", "streaming glazbe", "upravitelj audio biblioteke"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC reprodukcija, Streaming iz oblaka (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio ekvilajzer s postavkama, Crossfade i gapless reprodukcija, M3U uvoz/izvoz playlista, Preglednik tekstova pjesama, Audio oznake, Apple CarPlay, AirPlay i Chromecast, SMB/WebDAV/DLNA podrška, Reprodukcija s USB pogona, Last.fm scrobbling, Ugrađeni uređivač oznaka"
+features: "Hi-Res FLAC/DSD/APE/ALAC reprodukcija, Streaming iz oblaka (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio ekvilajzer s postavkama, Gapless reprodukcija, M3U uvoz/izvoz playlista, Preglednik tekstova pjesama, Audio oznake, Apple CarPlay, AirPlay i Chromecast, SMB/WebDAV/DLNA podrška, Reprodukcija s USB pogona, Last.fm scrobbling, Ugrađeni uređivač oznaka"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Sveobuhvatne značajke
   {{< ls-feature-card title="Bezgubitni i Hi-Res audio" subtitle="Reproducirajte bezgubitne i hi-res formate poput FLAC, ALAC, WAV, AIFF, APE, WV i DSF (DSD), uz MP3, AAC, OGG i OPUS, pri frekvencijama uzorkovanja do 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker i MOD glazba" subtitle="Nativno reproducirajte klasičnu tracker i module glazbu, uključujući formate MOD, XM, IT i S3M iz chiptune i demoscene svijeta koje većina playera ne može otvoriti." icon="table" >}}
 
-  {{< ls-feature-card title="Audio pogoni" subtitle="Odaberite između tri pogona za reprodukciju: standardni sistemski pogon, svestrani FFmpeg pogon i profesionalni BASS™ pogon koji otključava efekte, DSP i vizualizacije." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Audio pogoni" subtitle="Odaberite između tri pogona za reprodukciju: standardni sistemski pogon, svestrani FFmpeg pogon i profesionalni BASS™ pogon koji otključava audio efekte i DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Audio efekti" subtitle="Oblikujte svoj zvuk u stvarnom vremenu uz reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, kompresor i prirodni crossfeed za slušalice." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP lanac" subtitle="Izgradite vlastiti lanac obrade signala u stvarnom vremenu od profesionalnih filtara i EQ pojaseva, saturacije i bit crushera te kreativnih procesora poput tremola i stereo širine." icon="chip" >}}
 
@@ -317,26 +317,26 @@ Možete prilagoditi brzinu skeniranja za brže učitavanje, iako to može poveć
 Čitač metapodataka **ne mijenja** vaše originalne audio datoteke u oblaku ili lokalnoj pohrani. Ako želite urediti oznake, koristite ugrađeni uređivač oznaka iz izbornika opcija datoteke.<br><br>
 
 Ako je pozadinska sinkronizacija omogućena, čitač metapodataka nastavit će raditi čak i kada je aplikacija u pozadini, ali imajte na umu da iOS može suspendirati ako troši previše energije.<br>
-Za velike biblioteke, preporučuje se sinkronizacija metapodataka na desktop verziji i korištenje značajke **sigurnosne kopije i obnove podataka** za prijenos na mobilni uređaj.<br><br>
+Za velike biblioteke, preporučuje se sinkronizacija metapodataka na desktop verziji i korištenje značajke **sigurnosne kopije i obnove** za prijenos na mobilni uređaj.<br><br>
 
 Koristite akciju **'Ponovno učitaj metapodatke'** za prisilno potpuno osvježavanje metapodataka u cijeloj biblioteci.<br><br>
 
-**Sinkronizacija online glazbe**<br>
+**Skeniranje pohrane u oblaku**<br>
 Online sinkronizacija vam omogućuje automatsko dodavanje glazbe iz pohrane u oblaku u vašu biblioteku.<br>
-Idite na **Postavke glazbene biblioteke → Mape za sinkronizaciju**, odaberite mape za skeniranje i aplikacija će pronaći i dodati podržane audio datoteke.<br><br>
+Idite na **Postavke → Biblioteka → Skeniranje pohrane u oblaku → Mape u oblaku**, odaberite mape za skeniranje i aplikacija će pronaći i dodati podržane audio datoteke.<br><br>
 
-Online sinkronizacija radi **samo kada je aplikacija aktivna**, pa je najbolje ostaviti aplikaciju otvorenu, spojenu na napajanje i omogućiti **"Uvijek aktivan zaslon"** u postavkama za bržu sinkronizaciju.<br>
+Online sinkronizacija radi **samo kada je aplikacija aktivna**, pa je najbolje ostaviti aplikaciju otvorenu, spojenu na napajanje i omogućiti **"Spriječiti zaključavanje zaslona"** u postavkama za bržu sinkronizaciju.<br>
 To također možete učiniti na desktopu i zatim prenijeti biblioteku na mobilni pomoću sigurnosne kopije i obnove.<br>
 Učestalost sinkronizacije može se konfigurirati (npr. "odmah" pokreće sinkronizaciju svaki put kada se aplikacija otvori).
 
-**Sinkronizacija offline glazbe**<br>  
+**Skeniranje lokalne pohrane**<br>  
 Ovo skenira sve mape unutar direktorija **Dokumenti** aplikacije i dodaje podržane lokalne datoteke u glazbenu biblioteku.<br>
 Datoteke izvan aplikacijskog sandboxa (zbog iOS/macOS sigurnosti) moraju se dodati ručno.<br>
 Pokrenite offline sinkronizaciju povremeno kako bi biblioteka bila ažurna s vašim lokalnim datotekama.<br><br>
 
-**Offline mape**<br>  
+**Izvanmrežne mape**<br>  
 Omogućavanje offline načina za bilo koji album, izvođač, žanr, playlistu ili udaljenu mapu preuzima sve datoteke unutar te grupe za offline pristup.<br>
-Pohranjeni su u odjeljku **Offline mape**.<br><br>
+Pohranjeni su u odjeljku **Izvanmrežne mape**.<br><br>
 
 Nove datoteke dodane u istu udaljenu mapu automatski će se preuzeti.<br>
 Za **ručnu ponovnu sinkronizaciju**, dodirnite izbornik s tri točke i odaberite **"Sinkroniziraj"**.<br><br>
@@ -358,14 +358,14 @@ Pokrenite Flacbox dodirom na ikonu na početnom zaslonu uređaja.<br><br>
 
 **Povežite svoju uslugu u oblaku**<br>
 • Otvorite karticu **Veze**.<br>
-• Odaberite **Poveži uslugu u oblaku** iz izbornika.<br>
+• Odaberite **Povezati pohranu u oblaku** iz izbornika.<br>
 • Odaberite željenu uslugu u oblaku s popisa.<br>
 • Unesite svoje podatke i dodirnite **Gotovo**.<br><br>
 
 **Uvezite datoteke sa svog uređaja**<br>
 Možete uvesti datoteke s uređaja, vanjskog USB pogona, osobnog računala ili NAS-a.<br>
 • Otvorite karticu **Lokalne datoteke**.<br>
-• Dodirnite **Otvori datoteke...** ili **Otvori mape...** iz izbornika **Datoteke na ovom uređaju**.<br>
+• Dodirnite **Otvoriti datoteke...** ili **Otvoriti mape...** iz izbornika **Datoteke na ovom uređaju**.<br>
 • Odaberite datoteke ili mape na svom uređaju.<br>
 • Dodirnite **Otvori** za uvoz datoteka u aplikaciju.<br><br>
 
@@ -379,13 +379,13 @@ Imate dvije opcije za dodavanje glazbe u Flacbox: ručno dodavanje ili automatsk
 • Za dostupnost pjesama offline, koristite ugrađeni upravitelj preuzimanja ili omogućite offline način.<br><br>
 
 **Automatska sinkronizacija**<br>
-• Idite na **Postavke glazbene biblioteke**.<br>
-• Odaberite **Mape za sinkronizaciju** za omogućavanje automatske sinkronizacije.<br>
+• Idite na postavke odjeljka **Biblioteka**.<br>
+• Odaberite **Skeniranje pohrane u oblaku** za omogućavanje automatske sinkronizacije.<br>
 • Aplikacija skenira odabrane mape, identificira audio datoteke i integrira ih u vašu biblioteku.<br><br>
 
 **Istražite svoju glazbenu biblioteku**<br>
 • Organizirano po vrstama izvora i glazbenim oznakama.<br>
-• Odjeljci: Online glazba, Offline glazba, Lokalne datoteke itd.<br>
+• Odjeljci: Datoteke na mreži, Izvanmrežna glazba, Lokalne datoteke itd.<br>
 • Kategorije: Pjesme, Albumi, Izvođači, Žanrovi, Skladatelji.<br>
 • Koristite **Pretraživanje** za brzo pronalaženje pjesama.<br><br>
 
@@ -394,7 +394,7 @@ Imate dvije opcije za dodavanje glazbe u Flacbox: ručno dodavanje ili automatsk
 • Prilagodite sinkronizaciju metapodataka, personalizaciju, postavke omota albuma, playliste, nedavno i favorite.<br><br>
 
 **Uživajte u glazbi**<br>
-Kada je vaša glazba organizirana, koristite gornju alatnu traku za brze radnje poput **Pretraživanja**, **Reproduciraj sve**, **Nasumični odabir** i **Nastavi reprodukciju**.<br><br>
+Kada je vaša glazba organizirana, koristite gornju alatnu traku za brze radnje poput **Pretraživanja**, **Reproducirati sve**, **Sve nasumično** i **Nastaviti reprodukciju**.<br><br>
 
 **Saznajte više**<br>
 Istražite vodiče unutar aplikacije ili posjetite ove vodiče:<br><br>
@@ -428,7 +428,7 @@ Također možete odspojiti povezane račune u oblaku u aplikaciji i auth-token �
 {{% ls-details title="Kako napraviti playlistu u Flacboxu?" closed="true" %}}
 - Otvorite odjeljak Playliste.<br>
 - Dodirnite gumb "+" ili gumb "..." u gornjem desnom kutu i odaberite "Nova playlista."<br>
-- Unesite naziv playliste i dodirnite "Spremi." Pojavit će se dijaloški okvir "Dodaj pjesme."<br>
+- Unesite naziv playliste i dodirnite "Spremiti." Pojavit će se dijaloški okvir "Dodati pjesme."<br>
 - Odaberite pjesme koje želite dodati u playlistu.<br><br>
 
 [Saznajte više](/docs/guide/flacbox/flacbox-guide-playlists)
@@ -453,42 +453,42 @@ Potpuni vodič dostupan ovdje:<br>
 {{% ls-details title="Kako omogućiti offline način u Flacboxu?" closed="true" %}}
 - Povežite uslugu u oblaku:<br>
  • Idite na karticu "Veze".<br>
- • Odaberite "Poveži uslugu u oblaku" i slijedite upute za povezivanje željene usluge.<br><br>
+ • Odaberite "Povezati pohranu u oblaku" i slijedite upute za povezivanje željene usluge.<br><br>
 
 - Navigirajte do mape s glazbom:<br>
  • Otvorite povezanu uslugu u oblaku i pronađite svoju mapu s glazbom.<br><br>
 
 - Omogućite offline način:<br>
  • Dodirnite gumb "Više radnji" pored naziva mape.<br>
- • Odaberite "Omogući offline način."<br><br>
+ • Odaberite "Omogućiti izvanmrežni način rada."<br><br>
 
 - Preuzmite sadržaj:<br>
- • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Lokalne datoteke" > "Offline mape."<br><br>
+ • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Lokalne datoteke" > "Izvanmrežne mape."<br><br>
 
 - Automatska ažuriranja:<br>
  • Aplikacija će kontinuirano skenirati promjene. Nove datoteke dodane u online mapu automatski će se preuzeti.<br><br>
 
 - Konfigurirajte interval skeniranja:<br>
- • Idite na "Postavke" > "Upravitelj datoteka" > "Offline mape" > "Vremenski interval" za postavljanje učestalosti skeniranja.<br><br>
+ • Idite na "Postavke" > "Upravitelj datoteka" > "Interval sinkronizacije izvanmrežnih mapa" za postavljanje učestalosti skeniranja.<br><br>
 
 - Ručna sinkronizacija:<br>
- • Za ručnu sinkronizaciju idite na "Postavke" > "Upravitelj datoteka" > "Offline mape" > "Sinkronizirane offline mape."<br>
- • Dodirnite "Više radnji" i odaberite "Pokreni sinkronizaciju."<br><br>
+ • Za ručnu sinkronizaciju idite na "Postavke" > "Upravitelj datoteka" > "Izvanmrežne mape" > "Sinkronizirane izvanmrežne mape."<br>
+ • Dodirnite "Više radnji" i odaberite "Započeti sinkronizaciju."<br><br>
 
 [Saznajte više](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Kako reproducirati lokalno preuzetu glazbu na iPhoneu?" closed="true" %}}
-Nakon što instalirate aplikaciju, otvorite zaslon "Lokalne datoteke" i pomaknite se do odjeljka "Datoteke na ovom iPhoneu". Odatle odaberite "Otvori datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvori mapu..." ako želite odabrati mapu s glazbom. Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane. Navigirajte do mape s glazbom, dodirnite "Otvori" za potvrdu odabira i datoteke će biti dodane u red čekanja playera. Te datoteke reproducirat će se izravno s odabrane lokacije bez kopiranja u aplikacijski paket.<br><br>
+Nakon što instalirate aplikaciju, otvorite zaslon "Lokalne datoteke" i pomaknite se do odjeljka "Datoteke na ovom iPhoneu". Odatle odaberite "Otvoriti datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvoriti mapu..." ako želite odabrati mapu s glazbom. Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane. Navigirajte do mape s glazbom, dodirnite "Otvori" za potvrdu odabira i datoteke će biti dodane u red čekanja playera. Te datoteke reproducirat će se izravno s odabrane lokacije bez kopiranja u aplikacijski paket.<br><br>
 
 **Dodavanje mape u favorite za brzi pristup**<br>
-Pojednostavite proces dodavanjem mape na uređaju u favorite. Na taj način nećete morati ponavljati korake svaki put kad želite reproducirati glazbu. Otvorite zaslon "Lokalne datoteke", pomaknite se do odjeljka "Brzi pristup" i dodirnite "Favoriti" za pristup zaslonu "Omiljene datoteke". Dodirnite gumb za više radnji (tri točke) u gornjem desnom kutu i odaberite "Dodaj mapu." Navigirajte do željene mape i dodirnite "Otvori" za potvrdu. Vaša mapa bit će dodana u "Omiljene datoteke", pružajući brzi pristup vašoj glazbi.<br><br>
+Pojednostavite proces dodavanjem mape na uređaju u favorite. Na taj način nećete morati ponavljati korake svaki put kad želite reproducirati glazbu. Otvorite zaslon "Lokalne datoteke", pomaknite se do odjeljka "Brzi pristup" i dodirnite "Favoriti" za pristup zaslonu "Omiljene datoteke". Dodirnite gumb za više radnji (tri točke) u gornjem desnom kutu i odaberite "Dodati mapu." Navigirajte do željene mape i dodirnite "Otvori" za potvrdu. Vaša mapa bit će dodana u "Omiljene datoteke", pružajući brzi pristup vašoj glazbi.<br><br>
 
 **Uvoz lokalnih datoteka u glazbenu biblioteku**<br>
-Ako preferirate organizirati lokalne datoteke unutar glazbene biblioteke, otvorite zaslon "Glazbena biblioteka", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Dodaj glazbu." Odaberite stavku izbornika "Lokalne datoteke", pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke...". Odaberite datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Aplikacija će skenirati odabrane datoteke i dodati ih u glazbenu biblioteku, organizirajući ih po metapodacima poput izvođača, albuma i žanra.<br><br>
+Ako preferirate organizirati lokalne datoteke unutar glazbene biblioteke, otvorite zaslon "Biblioteka", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Dodaj glazbu." Odaberite stavku izbornika "Lokalne datoteke", pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke...". Odaberite datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Aplikacija će skenirati odabrane datoteke i dodati ih u glazbenu biblioteku, organizirajući ih po metapodacima poput izvođača, albuma i žanra.<br><br>
 
 **Dodavanje lokalnih datoteka u playlistu**<br>
-Za dodavanje lokalnih datoteka u playlistu, otvorite zaslon "Playliste" i dodirnite gumb za više u gornjem desnom kutu. Odaberite "+ Nova playlista," unesite naziv nove playliste i na sljedećem zaslonu odaberite opciju "Lokalne datoteke". Pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke...". Odaberite audio datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Datoteke će biti dodane u vašu playlistu, gdje možete mijenjati redoslijed pjesama i obavljati druge radnje pomoću gumba za više.<br><br>
+Za dodavanje lokalnih datoteka u playlistu, otvorite zaslon "Popisi za reprodukciju" i dodirnite gumb za više u gornjem desnom kutu. Odaberite "+ Nova playlista," unesite naziv nove playliste i na sljedećem zaslonu odaberite opciju "Lokalne datoteke". Pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke...". Odaberite audio datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Datoteke će biti dodane u vašu playlistu, gdje možete mijenjati redoslijed pjesama i obavljati druge radnje pomoću gumba za više.<br><br>
 
 Ovim jednostavnim koracima možete otključati puni potencijal svog iPhonea i Maca kao ultimativne platforme za uživanje u svojoj dragocjenoj lokalnoj glazbenoj kolekciji.<br><br>
 
@@ -496,7 +496,7 @@ Ovim jednostavnim koracima možete otključati puni potencijal svog iPhonea i Ma
 {{% /ls-details %}}
 
 {{% ls-details title="Kako mogu nastaviti playlistu od mjesta gdje sam stao?" closed="true" %}}
-Prvo provjerite je li "Spremi stanje audio playera" omogućeno u Postavke > Audio player > Općenito. Kada se prebacite na drugu playlistu i vratite se, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Pretraživanje," "Nastavi reprodukciju," "Reproduciraj sve" i "Nasumični odabir." Dodirnite "Nastavi reprodukciju" za nastavak playliste od posljednjeg spremljenog stanja i medijske pozicije.
+Prvo provjerite jesu li "Spremiti red za reprodukciju" i "Spremiti poziciju reprodukcije" omogućeni u Postavke > Audio reproduktor > Općenito. Kada se prebacite na drugu playlistu i vratite se, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Pretraživanje," "Nastaviti reprodukciju," "Reproducirati sve" i "Sve nasumično." Dodirnite "Nastaviti reprodukciju" za nastavak playliste od posljednjeg spremljenog stanja i medijske pozicije.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako pregledati tekstove pjesama u Flacboxu?" closed="true" %}}
@@ -504,7 +504,7 @@ Možete pregledati ugrađene tekstove pjesama u aplikaciji **slijedeći ove kora
 1. Počnite reproducirati audio datoteku dodirom na nju.<br>
 2. Otvorite audio player na cijelom zaslonu.<br>
 3. Dodirnite gumb "Više radnji" u gornjem desnom kutu za prikaz izbornika s više radnji.<br>
-4. Odaberite stavku izbornika "Prikaži komentare".<br>
+4. Odaberite stavku izbornika "Tekst pjesme".<br>
 5. Na zaslonu komentara pjesme imate tri načina koje možete mijenjati pomicanjem udesno: Komentari, Ugrađeni tekstovi i LRC datoteka.<br><br>
 
 **Načini**:<br>
@@ -518,14 +518,14 @@ Možete pregledati ugrađene tekstove pjesama u aplikaciji **slijedeći ove kora
 {{% ls-details title="Kako prenijeti glazbu u Flacbox s računala?" closed="true" %}}
 Možete spojiti računalo ili osobni NAS koristeći SMB, WebDAV ili DLNA protokole. Alternativno, koristite iTunes dijeljenje datoteka za prijenos glazbe.<br><br>
 
-Za povezivanje računala koristeći SMB protokol dodirnite "Poveži uslugu u oblaku" → SMB. Unesite IP adresu računala i naziv dijeljene mape u URL polje koristeći format smb://ip-adresa-računala/naziv-dijeljene-mape, unesite korisničko ime i lozinku i dodirnite "Gotovo". Ako je veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Usluge u oblaku".<br><br>
+Za povezivanje računala koristeći SMB protokol dodirnite "Povezati pohranu u oblaku" → SMB. Unesite IP adresu računala i naziv dijeljene mape u URL polje koristeći format smb://ip-adresa-računala/naziv-dijeljene-mape, unesite korisničko ime i lozinku i dodirnite "Gotovo". Ako je veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Pohrana u oblaku".<br><br>
 
 Potpuni vodič dostupan ovdje:<br>
 [Prenesite datoteke s računala na iPhone koristeći SMB protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Za WebDAV protokol, svi koraci su isti osim URL polja. URL treba biti u formatu http://naziv-servera ili https://naziv-servera ako server podržava SSL.<br><br>
 
-Wi-Fi Drive je popularna tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj pomoću desktop preglednika. Za korištenje ove značajke vaš uređaj i računalo trebaju biti spojeni na istu Wi-Fi mrežu. Otvorite "Veze" → "Računalo" → "Poveži putem Wi-Fi" i omogućite server. Nakon toga otvorite desktop preglednik i unesite URL iz aplikacije. Možete povući i ispustiti datoteke s računala na otvorenu web stranicu i pojavit će se na uređaju.<br>
+Wi-Fi Drive je popularna tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj pomoću desktop preglednika. Za korištenje ove značajke vaš uređaj i računalo trebaju biti spojeni na istu Wi-Fi mrežu. Otvorite "Veze" → "Računalo" → "Povezati se putem Wi-Fi-a" i omogućite server. Nakon toga otvorite desktop preglednik i unesite URL iz aplikacije. Možete povući i ispustiti datoteke s računala na otvorenu web stranicu i pojavit će se na uređaju.<br>
 Detaljniji vodič dostupan ovdje:<br>
 [Kako bežično prenijeti datoteke s računala na iPhone koristeći WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -546,16 +546,16 @@ Nakon što dodate mrežni račun, možete preuzeti glazbu iz oblaka.<br><br>
 **Za preuzimanje glazbe iz oblaka**<br>
 – Otvorite povezanu uslugu u oblaku.<br>
 – Navigirajte unutar mape koju želite preuzeti.<br>
-– Dodirnite gumb za više radnji "..." u gornjem desnom kutu i odaberite stavku izbornika "Odaberi".<br>
+– Dodirnite gumb za više radnji "..." u gornjem desnom kutu i odaberite stavku izbornika "Odabrati".<br>
 – Odaberite datoteke koje želite preuzeti i dodirnite gumb "Preuzmi".<br><br>
 
 **Za omogućavanje offline načina za Izvođača/Playlistu/Album/Žanr**<br>
 – Otvorite zaslon Izvođači/Albumi/Playliste/Žanrovi<br>
-– Dodirnite potvrdni okvir "Offline način"<br>
-– Offline Izvođač/Album/Playlista/Žanr pojavit će se u odjeljku "Offline glazba" glazbene biblioteke<br><br>
+– Dodirnite potvrdni okvir "Izvanmrežni način rada"<br>
+– Offline Izvođač/Album/Playlista/Žanr pojavit će se u odjeljku "Izvanmrežna glazba" glazbene biblioteke<br><br>
 
 Detaljnije upute o offline načinu dostupne ovdje:<br>
-[Reproduciraj offline glazbu u Evermusic i Flacbox: Preuzmi i sinkroniziraj iz oblaka u lokalne datoteke](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
+[Reproducirajte offline glazbu u Evermusic i Flacbox: Preuzmite i sinkronizirajte iz oblaka u lokalne datoteke](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
 
 Još jedna dostupna opcija je preuzimanje glazbe s usluga u oblaku i uvoz u Evermusic kako je opisano ovdje:<br>
 [Kako preuzeti glazbu s YouTubea i slušati offline glazbu na iPhoneu](/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone)
@@ -576,11 +576,11 @@ Da, Flacbox se može koristiti kao moćan player za audioknjige.<br><br>
 • Za **datoteke u oblaku**, povežite usluge poput iCloud Drive, Google Drive, Dropbox i druge unutar aplikacije Flacbox za daljinski pristup audioknjigama.<br><br>
 
 **Značajke reprodukcije**<br>
-• Navigirajte do audioknjiga putem **Glazbene biblioteke** ili **Lokalnih datoteka**.<br>
+• Navigirajte do audioknjiga putem **Biblioteke** ili **Lokalnih datoteka**.<br>
 • Flacbox podržava **reprodukciju, pauzu, preskakanje** i **podesive brzine reprodukcije**.<br>
-• Možete omogućiti gumbe **Vrijeme preskakanja** u postavkama za brzu navigaciju.<br>
+• Možete omogućiti gumbe **Preskočiti vrijeme unaprijed** i **Preskočiti vrijeme unatrag** u postavkama za brzu navigaciju.<br>
 • Stvarajte **Audio oznake** za spremanje svog mjesta.<br>
-• Koristite **Nastavi reprodukciju** za nastavak od mjesta gdje ste stali.<br><br>
+• Koristite **Nastaviti reprodukciju** za nastavak od mjesta gdje ste stali.<br><br>
 
 **Organizacija i offline pristup**<br>
 • Organizirajte audioknjige u playliste po **žanru**, **autoru** ili **serijalu**.<br>
@@ -599,13 +599,13 @@ Flacbox pruža potpuno opremljeno rješenje za ljubitelje audioknjiga na iPhoneu
 Da, Flacbox podržava NAS veze koristeći **SMB**, **WebDAV** i **DLNA** protokole.<br><br>
 
 **Za povezivanje NAS-a koristeći SMB protokol:**<br>
-• Dodirnite **"Poveži uslugu u oblaku" → SMB**.<br>
+• Dodirnite **"Povezati pohranu u oblaku" → SMB**.<br>
 • Unesite IP adresu NAS servera i naziv dijeljene mape u ovom formatu: `smb://vaš-ip/dijeljena-mapa`<br>
 • Odaberite verziju protokola: **Auto**, **SMB1** ili **SMB2**.<br>
 • Unesite korisničko ime i lozinku (ako je potrebno).<br>
 • Dodirnite **"Gotovo"**.<br><br>
 
-Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Usluge u oblaku**.<br>
+Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Pohrana u oblaku**.<br>
 [Pročitajte potpuni vodič](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Za povezivanje putem WebDAV protokola:**<br>
@@ -632,14 +632,14 @@ Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Usluge u oblaku**.<br>
 
 **Povežite svoju uslugu u oblaku**<br>
 • Otvorite karticu **Veze**.<br>
-• Odaberite **Poveži uslugu u oblaku** iz izbornika.<br>
+• Odaberite **Povezati pohranu u oblaku** iz izbornika.<br>
 • Odaberite željenu uslugu u oblaku s popisa.<br>
 • Unesite svoje podatke i dodirnite **Gotovo**.<br><br>
 
 **Uvezite datoteke sa svog uređaja**<br>
 Možete uvesti datoteke s uređaja, USB pogona, računala ili NAS-a.<br>
 • Otvorite karticu **Lokalne datoteke**.<br>
-• Dodirnite **Otvori datoteke...** ili **Otvori mape...** iz izbornika **Datoteke na ovom uređaju**.<br>
+• Dodirnite **Otvoriti datoteke...** ili **Otvoriti mape...** iz izbornika **Datoteke na ovom uređaju**.<br>
 • Odaberite datoteke ili mape na svom uređaju.<br>
 • Dodirnite **Otvori** za uvoz datoteka u aplikaciju.<br><br>
 
@@ -650,11 +650,11 @@ Možete dodati glazbu ručno ili automatski koristeći mape za sinkronizaciju.<b
 • Dodirnite stavku izbornika **Dodaj glazbu**.<br>
 • Odaberite mape ili datoteke iz povezanih usluga u oblaku ili s uređaja.<br>
 • Flacbox stvara veze na vaše pjesme bez kopiranja.<br>
-• Za dostupnost pjesama offline, koristite upravitelj preuzimanja ili omogućite **Offline način**.<br><br>
+• Za dostupnost pjesama offline, koristite upravitelj preuzimanja ili omogućite **Izvanmrežni način rada**.<br><br>
 
 **Automatska sinkronizacija**<br>
-• Otvorite **Postavke glazbene biblioteke**.<br>
-• Odaberite **Mape za sinkronizaciju** za uključivanje automatske sinkronizacije.<br>
+• Otvorite postavke odjeljka **Biblioteka**.<br>
+• Odaberite **Skeniranje pohrane u oblaku** za uključivanje automatske sinkronizacije.<br>
 • Aplikacija skenira odabrane mape i dodaje podržane audio datoteke u vašu biblioteku.<br><br>
 
 **Istražite svoju glazbenu biblioteku**<br>
@@ -681,7 +681,7 @@ Istražite ove vodiče za dodatnu pomoć:<br><br>
 
 **Bežični prijenos koristeći desktop preglednik**<br>
 1. Pokrenite aplikaciju: Otvorite Flacbox.<br>
-2. Povežite se putem Wi-Fi: Idite na "Veze" → "Računalo" → "Poveži putem Wi-Fi".<br>
+2. Povežite se putem Wi-Fi: Idite na "Veze" → "Računalo" → "Povezati se putem Wi-Fi-a".<br>
 3. (Opcionalno) Dodajte sigurnost: Unesite korisničko ime i lozinku ako je potrebno.<br>
 4. Pokrenite Wi-Fi Drive: Dodirnite "Pokreni Wi-Fi Drive" i kopirajte navedeni URL.<br>
 5. Otvorite preglednik (Safari, Chrome, Opera, Firefox itd.) i unesite URL.<br>

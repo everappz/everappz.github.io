@@ -44,7 +44,7 @@ Seguiu aquests passos per connectar el vostre WD My Cloud Home a Evermusic:
    Llisqueu per les pàgines d'introducció/tutorial fins que arribeu a la pantalla de configuració final.
 
 4. **Connectar a l'emmagatzematge al núvol**  
-   Obriu **Connexions**, toqueu **Connectar a l'emmagatzematge al núvol**, toqueu **WD My Cloud Home** de la llista de serveis d'emmagatzematge al núvol disponibles.
+   Obriu **Connexions**, toqueu **Connectar un emmagatzematge al núvol**, toqueu **WD My Cloud Home** de la llista de serveis d'emmagatzematge al núvol disponibles.
 
 5. **Introduir les credencials**  
    Inicieu sessió amb les credencials que vau crear en registrar el vostre dispositiu WD My Cloud Home a [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Tindreu control total sobre els vostres fitxers, la capacitat d'editar etiquetes
 
 ## Com reproduir música a l'iPhone des de WD MyCloud EX2 Ultra, WD MyCloud Mirror o qualsevol altre emmagatzematge WD MyCloud
 
-Quan afegiu una connexió a l'aplicació a través de **Connexions > Connectar un servei al núvol > My Cloud Home**, està dissenyat per suportar oficialment els dispositius WD MyCloud Home.
+Quan afegiu una connexió a l'aplicació a través de **Connexions > Connectar un emmagatzematge al núvol > My Cloud Home**, està dissenyat per suportar oficialment els dispositius WD MyCloud Home.
 
 No obstant això, si heu pogut connectar el vostre WD MyCloud EX2 Ultra, WD MyCloud Mirror o qualsevol altre emmagatzematge WD MyCloud, aquí teniu una solució alternativa per ajudar-vos a utilitzar-lo.
 
@@ -73,7 +73,7 @@ Si us plau, utilitzeu el gestor de fitxers d'Evermusic per pujar les vostres can
 
 **Passos:**
 
-1. **Connectar a l'emmagatzematge WD MyCloud:** Aneu a *Connexions > Connectar un servei al núvol > My Cloud Home*.
+1. **Connectar a l'emmagatzematge WD MyCloud:** Aneu a *Connexions > Connectar un emmagatzematge al núvol > My Cloud Home*.
 2. **Crear una carpeta:** A la connexió del servei al núvol (visible només a l'aplicació).
 3. **Pujar fitxers de música:** Pugeu els vostres fitxers d'àudio locals del vostre dispositiu a aquesta carpeta.
 4. **Eliminar fitxers locals:** Un cop pujats, elimineu els originals del vostre dispositiu si cal.

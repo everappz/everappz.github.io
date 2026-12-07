@@ -15,10 +15,10 @@ readingTime: 14
 Na ovom zaslonu možete pristupiti postavkama aplikacije i nadograditi je na Premium verziju. Korijen Postavki grupiran je u sljedeće odjeljke:
 
 - **Kupnje i ažuriranja** — nadogradite na Premium, obnovite kupnje, pregledajte softverska ažuriranja / "Što je novo"
-- **Preferencije aplikacije** — pristupni kod, upravitelj datoteka, uređivač audio oznaka, Wi-Fi Drive, personalizacija, postavke prozora (iPad/Mac), jezik
-- **Povratne informacije i više** — ocijenite aplikaciju, pošaljite povratne informacije, recite prijatelju, pretplatite se, otkrijte više aplikacija
+- **Postavke aplikacije** — uređivač audio oznaka, upravitelj datoteka, Wi-Fi Drive, pristupni kod, personalizacija, prozor (iPad/Mac), jezik
+- **Povratne informacije i više** — ocijenite aplikaciju, pošaljite povratne informacije, podijelite ovu aplikaciju, vijesti i ažuriranja, nabavite više aplikacija
 - **Pomoć** — Help Center, Korisnički vodič, Kako koristiti, FAQ
-- **Pravno i privatnost** — Uvjeti, Politika privatnosti, Pravne napomene, Analitika i prikupljanje podataka
+- **Pravne informacije i privatnost** — Uvjeti, Politika privatnosti, Pravne napomene, Analitika i prikupljanje podataka
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zaslon Postavki u Evertagu" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -36,15 +36,11 @@ Možete pročitati više o kupnjama i Premium verziji ovdje: [Koja je razlika iz
 
 Imajte na umu da se doživotne kupnje i pretplate dijele između iOS-a i Maca, koristeći iCloud za sinkronizaciju ovih informacija. Ako imate premium verziju na iOS uređaju, osigurajte da imate instaliranu najnoviju verziju i da je iCloud omogućen. Pokrenite aplikaciju na iOS-u i pričekajte minutu da se informacije o kupnji prenesu na iCloud.
 
-Možete i pokušati pritisnuti gumb "Obnovi kupnje" u postavkama aplikacije. Nakon toga, instalirajte najnoviju verziju aplikacije iz App Store-a na Macu i pokrenite aplikaciju. Osigurajte da imate internetsku vezu i da koristite isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija bi se trebala automatski aktivirati na Macu.
+Možete i pokušati pritisnuti gumb "Vratiti kupnje" u postavkama aplikacije. Nakon toga, instalirajte najnoviju verziju aplikacije iz App Store-a na Macu i pokrenite aplikaciju. Osigurajte da imate internetsku vezu i da koristite isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija bi se trebala automatski aktivirati na Macu.
 
 ## Obnova kupnji na novom uređaju
 
-Za obnovu kupnje na novom uređaju koristite izbornik **Kupnje → Obnovi kupnje**. Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za kupnje i uvjerite se da je iCloud omogućen.
-
-## Besplatno isprobajte Premium
-
-Možete nadograditi na Premium verziju besplatno, ali samo na ograničeno vrijeme koristeći ovaj izbornik. Samo pogledajte oglas ili recite prijateljima o ovoj aplikaciji za besplatno dobivanje Premium verzije.
+Za obnovu kupnje na novom uređaju koristite izbornik **Kupnje → Vratiti kupnje**. Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj spojen na isti iTunes račun koji je korišten za kupnje i uvjerite se da je iCloud omogućen.
 
 ## Kupnje
 
@@ -66,7 +62,7 @@ Upravitelj datoteka podržava pristup povezanim računima pohrane u oblaku i nud
   {{< ls-card title="" subtitle="Zaslon Upravitelja datoteka u Postavkama Evertaga" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Prijenosi datoteka
+### Vrsta mreže za prijenose datoteka
 
 Odaberite mrežnu preferenciju pri preuzimanju datoteka na uređaj — samo Wi-Fi ili Wi-Fi i mobilni podaci.
 
@@ -86,17 +82,25 @@ Možete omogućiti preuzimanja čak i kada aplikacija radi u pozadini. Imajte na
 
 Definirajte zadani direktorij za preuzimanja ili odaberite da vas se pita svaki put gdje da se spremi datoteke.
 
-### Prikaži pune nazive datoteka
+### Prikazati sve nastavke naziva datoteka
 
 Aktivirajte ovu opciju ako trebate vidjeti potpune nazive datoteka, uključujući ekstenzije, u upravitelju datoteka.
 
-### Minijature za datoteke
+### Vrsta mreže za minijature datoteka
 
-Odaberite učitavaju li se minijature za datoteke u pohrani u oblaku (i je li dozvoljena upotreba mobilnih podataka), otvorite mapu predmemorije ili izbrišite predmemoriranu minijaturu za oslobađanje prostora za pohranu.
+Odaberite učitavaju li se minijature za datoteke u pohrani u oblaku samo putem Wi-Fi-ja ili i putem mobilnih podataka.
 
-### Izbriši privremene datoteke
+### Predmemorija minijatura
 
-Očistite mapu predmemorije aplikacije za povrat prostora za pohranu.
+Tapnite **Prikazati u mapi** za otvaranje mape u kojoj su pohranjene predmemorirane minijature.
+
+### Pohrana minijatura
+
+Tapnite **Izbrisati sve** za brisanje predmemoriranih minijatura i oslobađanje prostora za pohranu.
+
+### Privremene datoteke
+
+Tapnite **Izbrisati sve** za čišćenje mape predmemorije aplikacije i povrat prostora za pohranu.
 
 ## Uređivač audio oznaka
 
@@ -113,7 +117,7 @@ Odaberite metodu skaliranja (Mali / Srednji / Veliki / Extra veliki) za naslovni
 ### Opcije pohrane oznaka
 
 - **ID3v2.4** — Pohranite oznake u formatu ID3v2.4 kada je to moguće. Onemogućite ako stariji playeri ne čitaju oznake ispravno i aplikacija će se vratiti na ID3v2.3.
-- **Duplicate oznake** — Duplicirajte uobičajena polja metapodataka u oba odjeljka oznaka datoteke radi kompatibilnosti sa starijim playerima.
+- **Duplicirati oznake** — Duplicirajte uobičajena polja metapodataka u oba odjeljka oznaka datoteke radi kompatibilnosti sa starijim playerima.
 
 ### Ažuriraj online datoteke
 
@@ -125,11 +129,11 @@ Odlučite briše li se lokalno preuzeta kopija datoteke iz oblaka automatski nak
 
 ### Gumbi na glavnom zaslonu
 
-Odaberite koje akcije se pojavljuju na glavnom zaslonu uređivača audio oznaka — Auto-pretraži audio oznake, Ručno pretraži audio oznake, Pretraži naslovnicu albuma, Spremi naslovnicu albuma, Normaliziraj kodiranje, Izbriši audio oznake — i jesu li **Prikaži proširene oznake** i **Uredi datoteke istovremeno** uvijek zadano uključeni.
+Odaberite koje akcije se pojavljuju na glavnom zaslonu uređivača audio oznaka — Auto-pretraži audio oznake, Ručno pretraži audio oznake, Pretraži naslovnicu albuma, Spremi naslovnicu albuma, Normaliziraj kodiranje, Izbriši audio oznake — i jesu li **Prikazati proširene oznake** i **Urediti datoteke istovremeno** uvijek zadano uključeni.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-U ovom odjeljku možete aktivirati funkciju WiFi Drive, koja vam omogućuje prijenos datoteka s računala na ovaj uređaj koristeći desktop web preglednik. Imamo detaljne upute za korištenje WiFi Drive-a [ovdje](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+U ovom odjeljku možete aktivirati funkciju Wi-Fi Drive, koja vam omogućuje prijenos datoteka s računala na ovaj uređaj koristeći desktop web preglednik. Imamo detaljne upute za korištenje Wi-Fi Drive-a [ovdje](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalizacija
 
@@ -139,10 +143,6 @@ U ovom odjeljku možete prilagoditi postavke korisničkog sučelja prema vlastit
   {{< ls-card title="" subtitle="Zaslon Personalizacije u Postavkama Evertaga" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Ikona aplikacije
-
-Odaberite alternativnu ikonu početnog zaslona / Docka za aplikaciju ili zadržite zadanu. Neke alternativne ikone dio su Premium funkcija personalizacije.
-
 ### Shema boja
 
 Prilagodite temu korisničkog sučelja i ovdje omogućite tamni način rada. Kada je odabrana zadana opcija, aplikacija će prilagoditi shemu boja na temelju postavki izgleda uređaja.
@@ -151,23 +151,11 @@ Prilagodite temu korisničkog sučelja i ovdje omogućite tamni način rada. Kad
 
 Prilagodite prikaz stavki u listi, što je posebno korisno za uređaje s manjim zaslonima. Možete odabrati da li aplikacija treba automatski prilagoditi visinu na temelju sadržaja ili prikazati manje ikone u ćelijama liste za pružanje više prostora za tekst.
 
-### Ograničenje učitavanja sadržaja
-
-Postavite maksimalni broj stavki koje aplikacija učitava po stranici u mapi (100, 500, 1000, 5000 ili bez ograničenja). Paginacija ubrzava učitavanje mapa; onemogućite ograničenje ako biste radije učitali sve odjednom.
-
-### Stil glavnog izbornika (iPad i Mac)
-
-Na iPadu i Macu, birajte između jednostavnog glavnog izbornika ili proširivog, grupiranog izbornika u bočnoj traci.
-
-### Stil zaslona lokalnih datoteka
-
-Odaberite jednostavni ili grupirani raspored za zaslon Lokalne datoteke.
-
 ### Stil kontekstnog izbornika
 
 Odaberite stil za kontekstni izbornik koji se pojavljuje kada tapnete gumb 'Više radnji' — sistemski izbornik ili prilagođeni donji list aplikacije.
 
-## Postavke prozora (iPad i Mac)
+## Prozor (iPad i Mac)
 
 Na iPadu i Macu, odlučite treba li zaslon ostati aktivan dok koristite aplikaciju i konfigurirajte ostale opcije na razini prozora.
 
@@ -191,7 +179,7 @@ Imate povratne informacije ili trebate pomoć? Pošaljite povratne informacije n
 
 Podijelite ovu aplikaciju s prijateljima i proširite vijest.
 
-## Otkrijte više aplikacija
+## Nabaviti više aplikacija
 
 Istražite naše ostale aplikacije i otkrijte više iz naše kolekcije.
 

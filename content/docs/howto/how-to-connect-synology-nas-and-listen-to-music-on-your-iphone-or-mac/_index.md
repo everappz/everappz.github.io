@@ -74,7 +74,7 @@ A Synology QuickConnect ID is a unique identifier that allows you to access your
 
 ![Connections](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Choose **Connect a cloud service** and select **Synology Drive**.
+2. Choose **Connect a cloud storage** and select **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -119,7 +119,7 @@ This ensures that even if you're accessing your NAS from an untrusted network, y
 
 ## Step 6: Navigate and Play Music
 
-1. Once connected, the device will appear in the **Connected Devices** list.
+1. Once connected, the server will appear in the **Cloud Storage** section.
 
 ![Connected Devices](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -129,8 +129,8 @@ This ensures that even if you're accessing your NAS from an untrusted network, y
 
 ## Step 7: Add Connected Cloud Folder to Music Library
 
-1. Open the **Music Library** section in the app.
-2. Choose **Add Music** and select **Connections**.
+1. Open the **Library** section in the app.
+2. Tap the **More Actions** button, choose **Add Files** and select **Connections**.
 3. Choose your connected NAS server and select the **Music** folder. Tap **Done**.
 4. The app will scan the music folder and add supported audio files to the music library. Metadata will be loaded, and your tracks will be grouped by album, artist, and genre.
 

@@ -44,7 +44,7 @@ Nej. Everdisk behöver inget konto och ingen internetanslutning. Den fungerar he
 {{% /ls-details %}}
 
 {{% ls-details title="Hur börjar jag dela?" closed="true" %}}
-Öppna fliken **Delning**, tryck på **Vad du vill dela** och välj dina filer, foton och/eller musik, och tryck sedan på den stora **Starta**-knappen. Avsnittet **Hur du ansluter** visar sedan de exakta adresser andra enheter använder för att ansluta. Tryck på **Stoppa** för att ta allt offline igen.
+Öppna fliken **Delning**, tryck på **Vad du vill dela** och välj dina filer, foton och/eller musik, och tryck sedan på den stora **Starta**-knappen. Avsnittet **Så ansluter du** visar sedan de exakta adresser andra enheter använder för att ansluta. Tryck på **Stopp** för att ta allt offline igen.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad kan jag dela?" closed="true" %}}
@@ -79,7 +79,7 @@ Slå på **Tillåt åtkomst till hela musikbiblioteket** (eller lägg till låta
 {{% /ls-details %}}
 
 {{% ls-details title="Hur tittar jag på filmer inuti Everdisk?" closed="true" %}}
-Tryck på en video - i dina Dokument, en ansluten mapp eller en server på fliken Enheter - så spelas den upp i **helskärm** med den inbyggda systemspelaren, med standardkontroller inklusive **AirPlay**, **Picture in Picture** och **uppspelningshastighet**. Ljud spelas upp i en **minispelare** som stannar längst ner i appen med kö, blandning och upprepning.
+Tryck på en video - i dina Dokument, en ansluten mapp eller en server på fliken Enheter - så spelas den upp i **helskärm** med den inbyggda systemspelaren, med standardkontroller inklusive **AirPlay**, **Bild-i-bild** och **uppspelningshastighet**. Ljud spelas upp i en **minispelare** som stannar längst ner i appen med kö, blandning och upprepning.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur öppnar jag mina filer i en webbläsare?" closed="true" %}}
@@ -170,11 +170,11 @@ Ja. Reglaget **Filredigering** i **Inställningar → Delning → Åtkomst** sty
 {{% /ls-details %}}
 
 {{% ls-details title="Hur blockerar jag en enhet jag inte känner igen?" closed="true" %}}
-På skärmen **Delning**, hitta enheten under **Vem är ansluten**, tryck på dess knapp för fler åtgärder och välj **Blockera den här enheten**. Hantera blockerade enheter i **Inställningar → Delning → Åtkomst → Blockerade enheter**, där du kan avblockera en eller **Avblockera alla**.
+På skärmen **Delning**, hitta enheten under **Vem är ansluten**, tryck på dess knapp för fler åtgärder och välj **Blockera den här enheten**. Hantera blockerade enheter i **Inställningar → Delning → Åtkomst → Blockerade enheter**, där du kan avblockera en eller **Avblockera alla enheter**.
 {{% /ls-details %}}
 
 {{% ls-details title="Om någon tar bort en delad fil, är den borta för alltid?" closed="true" %}}
-Inte som standard. Borttagna filer hamnar i en återställningsbar papperskorg så att du kan få tillbaka dem. Om du föredrar omedelbar borttagning utan återställning, slå på **Ta bort filer permanent** i **Inställningar → Filhanterare → Ta bort filer**.
+Inte som standard. Borttagna filer hamnar i en återställningsbar papperskorg så att du kan få tillbaka dem. Om du föredrar omedelbar borttagning utan återställning, slå på **Radera filer permanent** i **Inställningar → Filhanterare → Raderar filer**.
 {{% /ls-details %}}
 
 {{% ls-details title="Är Everdisk privat och säkert?" closed="true" %}}
@@ -219,7 +219,7 @@ Everdisk har en inbyggd svit med **PDF-verktyg**. Öppna en PDF:s **•••**-
 **Optimera**<br>
 - **Komprimera** - gör en PDF mindre. Du ser den aktuella storleken och en uppskattad resultatstorlek för varje alternativ innan du sparar.<br>
 - **Textigenkänning (OCR)** - gör en skannad PDF till en **sökbar PDF**, eller exportera bara texten till en **.txt**-fil.<br>
-- **Förenkla** - bränn in anteckningar och formulärfält på sidan så att de inte längre kan redigeras.<br><br>
+- **Platta till** - bränn in anteckningar och formulärfält på sidan så att de inte längre kan redigeras.<br><br>
 
 **Säkerhet**<br>
 - **Lösenord** - ange, ändra eller ta bort lösenordet som krävs för att öppna PDF:en.<br>
@@ -253,11 +253,11 @@ Detta skyddar själva PDF-**filen**, vilket skiljer sig från det **användarnam
 {{% ls-details title="Kan jag rita på eller signera en PDF i Everdisk?" closed="true" %}}
 Ja. Tryck på en PDF (eller ett foto) på fliken **Dokument** för att öppna den i den inbyggda visaren, och använd sedan **Markering**-verktygen för att **rita, markera, lägga till text och former och signera** med fingret. Dina ändringar sparas direkt tillbaka i filen.<br><br>
 
-Om du vill göra de markeringarna permanenta så att de inte kan redigeras senare, öppna PDF:ens **••• → PDF-verktyg → Förenkla**. För att lägga till ett lösenord, köra OCR, komprimera eller redigera dokumentinformationen, använd de andra **PDF-verktygen** (se frågan ovan).
+Om du vill göra de markeringarna permanenta så att de inte kan redigeras senare, öppna PDF:ens **••• → PDF-verktyg → Platta till**. För att lägga till ett lösenord, köra OCR, komprimera eller redigera dokumentinformationen, använd de andra **PDF-verktygen** (se frågan ovan).
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag ansluta en mapp som ligger någon annanstans på min enhet?" closed="true" %}}
-Ja. På fliken **Dokument**, öppna •••-menyn och välj **Anslut mapp**, och välj sedan valfri mapp på din enhet. Den visas högst upp med en **Ansluten**-etikett och kan delas över nätverket som vilken annan mapp som helst. Använd **Koppla bort** från dess Info för att länka bort den - mappen och filerna stannar på din enhet.
+Ja. På fliken **Dokument**, öppna •••-menyn och välj **Anslut mapp**, och välj sedan valfri mapp på din enhet. Den visas högst upp med en **Ansluten**-etikett och kan delas över nätverket som vilken annan mapp som helst. Använd **Koppla från mapp** från dess meny Fler åtgärder (•••) för att länka bort den - mappen och filerna stannar på din enhet.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan folk ladda upp filer tillbaka till min enhet?" closed="true" %}}
@@ -288,7 +288,7 @@ Standardvärdena är **HTTP 80**, **WebDAV 8080**, **SMB 4455** och **FTP 2121**
 {{% ls-details title="Är Everdisk gratis, och vad lägger Premium till?" closed="true" %}}
 Everdisk är gratis att ladda ner. Du kan köra alla fem servrar, skydda åtkomsten med ett lösenord, dela hela ditt foto- och musikbibliotek, använda filhanteraren, skanna till PDF och ansluta till andra servrar. Gratisversionen delar upp till **5 mappar** och sparar upp till **10 serveranslutningar**.<br><br>
 
-Ett **Premium Lifetime**-köp som du gör en enda gång (inte en prenumeration) lägger till: **Obegränsade mappar**, **Obegränsade anslutningar**, **Konvertering av foton och video** (annan kvalitet än Original), **SMB-kryptering** (SMB3/AES), **Anpassade portar**, **Automatisk start av delning** och **Anpassning av enheten**.
+Ett **Premium Lifetime**-köp som du gör en enda gång (inte en prenumeration) lägger till: **Obegränsat antal mappar**, **Obegränsade anslutningar**, **Foto- och videokonvertering** (annan kvalitet än Original), **Avancerad serverkonfiguration** (anpassade portar och SMB3/AES-kryptering), **Starta delning automatiskt** och **Anpassning av enhet**.
 {{% /ls-details %}}
 
 {{% ls-details title="Är Premium en prenumeration? Fungerar det på mina andra enheter?" closed="true" %}}

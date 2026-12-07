@@ -41,13 +41,13 @@ Evermusic hoàn toàn miễn phí và có sẵn cho cả iPhone và iPad, tươn
 
 ### Kết nối Dropbox của bạn
 
-Sau khi cài đặt Evermusic, mở tab **Kết nối** → **Kết nối dịch vụ đám mây**, chọn **Dropbox** từ danh sách tài khoản đám mây có sẵn và thêm tài khoản của bạn. Bạn có thể ủy quyền bằng ứng dụng gốc hoặc biểu mẫu web với tên đăng nhập và mật khẩu. Kết nối này an toàn và Evermusic không truy cập tài khoản hoặc dữ liệu của bạn.
+Sau khi cài đặt Evermusic, mở tab **Kết nối** → **Kết nối một dịch vụ lưu trữ đám mây**, chọn **Dropbox** từ danh sách tài khoản đám mây có sẵn và thêm tài khoản của bạn. Bạn có thể ủy quyền bằng ứng dụng gốc hoặc biểu mẫu web với tên đăng nhập và mật khẩu. Kết nối này an toàn và Evermusic không truy cập tài khoản hoặc dữ liệu của bạn.
 
 ## Thưởng thức nhạc của bạn
 
 ### Thư viện nhạc không giới hạn
 
-Kết nối không giới hạn tài khoản đám mây. Evermusic quét các bộ nhớ đã kết nối để tìm tệp âm thanh (MP3, WAV và nhiều hơn nữa), và tất cả các bản nhạc tìm được sẽ xuất hiện trong tab **Thư viện nhạc**. Chỉ cần chạm để phát.
+Kết nối không giới hạn tài khoản đám mây. Evermusic quét các bộ nhớ đã kết nối để tìm tệp âm thanh (MP3, WAV và nhiều hơn nữa), và tất cả các bản nhạc tìm được sẽ xuất hiện trong tab **Thư viện**. Chỉ cần chạm để phát.
 
 ### Nâng cao trải nghiệm nghe
 
@@ -57,7 +57,7 @@ Evermusic có bộ cân bằng âm thanh 10 dải tích hợp với các cài đ
 
 ### Truy cập ngoại tuyến
 
-Tải xuống các bản nhạc yêu thích để phát ngoại tuyến bằng cách chọn **Tải xuống** trong menu tùy chọn. Evermusic cũng bao gồm **bộ nhớ đệm trình phát** — tất cả các tệp phát gần đây có thể truy cập ngoại tuyến từ phần **Tệp**. Danh sách phát ngoại tuyến cũng có sẵn; chỉ cần bật **Có sẵn ngoại tuyến** cho bất kỳ danh sách phát nào.
+Tải xuống các bản nhạc yêu thích để phát ngoại tuyến bằng cách chọn **Tải xuống** trong menu tùy chọn. Evermusic cũng bao gồm **bộ nhớ đệm trình phát** — tất cả các tệp phát gần đây có thể truy cập ngoại tuyến từ phần **Tệp**. Danh sách phát ngoại tuyến cũng có sẵn; chỉ cần chọn **Bật chế độ ngoại tuyến** cho bất kỳ danh sách phát nào.
 
 ## Chỉnh sửa tệp âm thanh như chuyên gia
 

@@ -72,7 +72,7 @@ Synology QuickConnect ID là mã định danh duy nhất cho phép bạn truy c�
 
 ![Kết nối](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Chọn **Kết nối dịch vụ đám mây** và chọn **Synology Drive**.
+2. Chọn **Kết nối một dịch vụ lưu trữ đám mây** và chọn **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Xin lưu ý, khi phiên của bạn hết hạn, ứng dụng sẽ cần đượ
 
 ## Bước 6: Duyệt và phát nhạc
 
-1. Khi đã kết nối, thiết bị sẽ xuất hiện trong danh sách **Thiết bị đã kết nối**.
+1. Khi đã kết nối, máy chủ sẽ xuất hiện trong phần **Lưu trữ đám mây**.
 
 ![Thiết bị đã kết nối](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,9 +127,9 @@ Xin lưu ý, khi phiên của bạn hết hạn, ứng dụng sẽ cần đượ
 
 ## Bước 7: Thêm thư mục đám mây đã kết nối vào thư viện nhạc
 
-1. Mở phần **Thư viện nhạc** trong ứng dụng.
-2. Chọn **Thêm nhạc** và chọn **Kết nối**.
-3. Chọn máy chủ NAS đã kết nối và chọn thư mục **Music**. Nhấn **Hoàn tất**.
+1. Mở phần **Thư viện** trong ứng dụng.
+2. Nhấn nút **Thêm hành động**, chọn **Thêm tệp** và chọn **Kết nối**.
+3. Chọn máy chủ NAS đã kết nối và chọn thư mục **Music**. Nhấn **Xong**.
 4. Ứng dụng sẽ quét thư mục nhạc và thêm các tệp âm thanh được hỗ trợ vào thư viện nhạc. Siêu dữ liệu sẽ được tải và các bài hát của bạn sẽ được nhóm theo album, nghệ sĩ và thể loại.
 
 ## Kết luận

@@ -40,7 +40,7 @@ Setelah muat naik selesai, buka Evermusic, Flacbox, atau Evertag pada iPhone, iP
 
 ### Langkah 4.1: Buka Sambungan
 
-Buka tab **Sambungan** dan ketik **Sambung perkhidmatan awan**.
+Buka tab **Sambungan** dan ketik **Sambungkan storan awan**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

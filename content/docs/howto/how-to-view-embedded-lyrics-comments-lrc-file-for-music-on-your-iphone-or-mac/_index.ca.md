@@ -10,7 +10,7 @@ keywords: ["veure lletres incrustades iPhone", "Evermusic mostrar lletres", "fit
 {{< ls-author-byline >}}
 
 
-**Resum:** Evermusic per a iPhone i Mac mostra lletres incrustades, etiquetes de comentaris i fitxers .lrc externs per a qualsevol pista d'àudio. Obriu el reproductor, toqueu Més accions i seleccioneu Comentaris per veure les lletres en tres modes: Comentaris, Lletres incrustades i Fitxer LRC.
+**Resum:** Evermusic per a iPhone i Mac mostra lletres incrustades, etiquetes de comentaris i fitxers .lrc externs per a qualsevol pista d'àudio. Obriu el reproductor, toqueu Més accions i seleccioneu Lletres per veure les lletres en tres modes: Comentaris, Lletres incrustades i Fitxer LRC.
 
 Descobriu com veure fàcilment les lletres incrustades de la vostra música al vostre iPhone o Mac amb l'aplicació **Evermusic**. Ja sigui text, lletres, comentaris o fitxers LRC, aquesta guia us mostrarà pas a pas com accedir i gaudir de les lletres de les vostres cançons sense problemes.
 
@@ -25,10 +25,10 @@ Descobriu com veure fàcilment les lletres incrustades de la vostra música al v
 3. Toqueu el botó **Més accions** a la cantonada superior dreta.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Seleccioneu l'element del menú **Comentaris**.  
+4. Seleccioneu l'element del menú **Lletres**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. A la pantalla de **Comentaris de la pista**, llisqueu per canviar entre tres modes de visualització:
+5. A la pantalla de **Lletres**, llisqueu per canviar entre tres modes de visualització:
    - **Comentaris**
    - **Lletres incrustades**
    - **Fitxer LRC**
@@ -48,17 +48,17 @@ Descobriu com veure fàcilment les lletres incrustades de la vostra música al v
 
 ## Activar l'accés ràpid als comentaris des del reproductor d'àudio
 
-Podeu canviar entre les vistes **Caràtula**, **Cua** i **Comentaris** utilitzant el commutador de vista a la pantalla del reproductor d'àudio.
+Podeu canviar entre les vistes **Caràtula**, **Cua** i **Lletres** utilitzant el commutador de vista a la pantalla del reproductor d'àudio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Aneu a **Configuració > Reproductor d'àudio > Personalització**
-2. Desplaceu-vos fins a **Botons a la pantalla principal**
-3. Activeu l'element del menú **Comentaris**
+2. Desplaceu-vos fins a **Accions a la pantalla principal**
+3. Activeu l'element del menú **Lletres**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Torneu al reproductor principal i toqueu el **botó de cua d'àudio** diverses vegades per canviar les vistes i arribar a la pantalla de **Comentaris**.
+Torneu al reproductor principal i toqueu el **botó de cua d'àudio** diverses vegades per canviar les vistes i arribar a la pantalla de **Lletres**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Veure lletres incrustades, comentaris o fitxers `.lrc` sincronitzats a **Evermus
 ## Preguntes freqüents
 
 {{% ls-details title="Com puc veure les lletres incrustades al meu iPhone?" closed="true" %}}
-Obriu Evermusic, reproduïu una cançó, toqueu Més accions al reproductor a pantalla completa i seleccioneu Comentaris. Llisqueu fins a la pestanya Lletres incrustades per veure les lletres emmagatzemades a les etiquetes del fitxer d'àudio.
+Obriu Evermusic, reproduïu una cançó, toqueu Més accions al reproductor a pantalla completa i seleccioneu Lletres. Llisqueu fins a la pestanya Lletres incrustades per veure les lletres emmagatzemades a les etiquetes del fitxer d'àudio.
 {{% /ls-details %}}
 
 {{% ls-details title="Què és un fitxer LRC i com funciona?" closed="true" %}}

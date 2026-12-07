@@ -93,7 +93,7 @@ Evermusic 9.0 aggiunge una barra delle schede e una barra laterale personalizzab
 {{% /ls-details %}}
 
 {{% ls-details title="Come personalizzo la barra delle schede e la barra laterale in Evermusic?" closed="true" %}}
-Apri le impostazioni dell'interfaccia utente, quindi scegli quali elementi appaiono nella barra delle schede e nella barra laterale e trascinali nell'ordine che desideri. Puoi aggiungere elementi extra così le tue schermate preferite sono a un solo tocco di distanza, e puoi comprimere o espandere le sezioni Connessioni, File Locali, Media Library e Impostazioni. Il lettore e le schermate principali restano sempre disponibili, così puoi riorganizzare le cose liberamente senza perdere l'accesso a nulla.
+Apri Impostazioni → Personalizzazione, quindi scegli quali elementi appaiono nella barra delle schede e nella barra laterale e trascinali nell'ordine che desideri. Puoi aggiungere elementi extra così le tue schermate preferite sono a un solo tocco di distanza, e puoi comprimere o espandere le sezioni Connessioni, File Locali, Media Library e Impostazioni. Il lettore e le schermate principali restano sempre disponibili, così puoi riorganizzare le cose liberamente senza perdere l'accesso a nulla.
 {{% /ls-details %}}
 
 {{% ls-details title="Cosa fa la riduzione della barra delle schede durante lo scorrimento?" closed="true" %}}

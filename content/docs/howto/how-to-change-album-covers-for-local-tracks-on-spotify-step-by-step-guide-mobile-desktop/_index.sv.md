@@ -114,13 +114,13 @@ Med Evertag kan du hantera ljudmetadata för:
 Du kan redigera metadata direkt från mappar utan att importera filerna.
 
 #### iOS
-- Gå till **Lokala filer > Filer på denna enhet**
+- Gå till **Lokala filer > Filer på den här enheten**
 - Tryck på **Anslut en mapp**
 - I filväljaren, välj **Spotify-mappen** och tryck **Öppna**
 - När den lagts till, tryck på mappen för att se dess innehåll
 
 #### macOS / iPadOS
-- Bläddra till **Filer på denna enhet** i sidofältet
+- Bläddra till **Filer på den här enheten** i sidofältet
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Visa alla enhetsmappar i Evertag" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
 {{< /cards >}}
@@ -156,7 +156,7 @@ Evertag stöder två redigeringslägen:
 
 - **Batchläge**
   - Välj och redigera flera filer samtidigt
-  - Tryck på **Redigera flera filer samtidigt** längst ner på skärmen
+  - Tryck på **Redigera filer samtidigt** längst ner på skärmen
 
 ## Enskilt filläge: utökade taggar
 För att visa **över 120 ytterligare taggar**, bläddra till botten av taggredigerarskärmen och tryck **Visa utökade taggar**.
@@ -243,7 +243,7 @@ Tvinga Spotify-appen att stängas och öppna den igen. Spotify cachar metadata o
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag redigera taggar för flera filer samtidigt?" closed="true" %}}
-Ja. Evertag stöder batchredigering. Välj flera filer och tryck «Redigera flera filer samtidigt» för att uppdatera taggar och konstverk för alla valda låtar på en gång.
+Ja. Evertag stöder batchredigering. Välj flera filer och tryck «Redigera filer samtidigt» för att uppdatera taggar och konstverk för alla valda låtar på en gång.
 {{% /ls-details %}}
 
 {{% ls-details title="Måste jag kopiera filer till Spotify-mappen?" closed="true" %}}

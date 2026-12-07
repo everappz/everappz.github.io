@@ -134,7 +134,7 @@ To play the downloaded `.m3u` file on your Apple device, use the **Evermusic** a
 
 ### 2. Import the Playlist
 
-Tap **Add Playlist**, then choose **Import Playlist**.
+Tap the **plus (+)** button, then choose **Import Playlist**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tap Import Playlist to add the downloaded M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}

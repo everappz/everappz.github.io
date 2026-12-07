@@ -1,7 +1,7 @@
 ---
 title: "Cómo descargar música de YouTube y escuchar música sin conexión en iPhone"
 date: 2021-12-01
-description: "Aprende cómo convertir videos de YouTube a audio, descargar archivos de música y usar la app Evermusic para escuchar sin conexión en tu iPhone o Mac."
+description: "Aprende cómo convertir vídeos de YouTube a audio, descargar archivos de música y usar la app Evermusic para escuchar sin conexión en tu iPhone o Mac."
 keywords: ["descarga youtube", "música sin conexión iphone", "evermusic", "convertir youtube mp3", "reproductor de música youtube", "clipgrab", "descargar audio"]
 tags: ["música", "audio", "reproductor", "iphone", "reproducción", "sin conexión", "descarga", "youtube"]
 readingTime: 5
@@ -10,9 +10,9 @@ readingTime: 5
 {{< ls-author-byline >}}
 
 
-**Resumen:** Convierte videos de YouTube a MP3 usando un convertidor basado en navegador o la aplicación gratuita ClipGrab para escritorio. Luego importa los archivos de audio a Evermusic en tu iPhone o Mac para reproducción sin conexión -- no se requiere internet.
+**Resumen:** Convierte vídeos de YouTube a MP3 usando un convertidor basado en navegador o la aplicación gratuita ClipGrab para escritorio. Luego importa los archivos de audio a Evermusic en tu iPhone o Mac para reproducción sin conexión -- no se requiere internet.
 
-YouTube es una plataforma querida para transmitir videos, pero las conexiones a internet lentas o poco confiables pueden dificultar tu experiencia de escucha de música. En tales casos, descargar tus canciones favoritas para escuchar sin conexión se convierte en la opción preferida.
+YouTube es una plataforma querida para transmitir vídeos, pero las conexiones a internet lentas o poco confiables pueden dificultar tu experiencia de escucha de música. En tales casos, descargar tus canciones favoritas para escuchar sin conexión se convierte en la opción preferida.
 
 Evermusic, disponible para iPhone, iPad y Mac, no solo permite la reproducción de música sin conexión, sino que también te permite disfrutar de tus canciones favoritas de YouTube sin conexión a internet.
 
@@ -26,18 +26,18 @@ Para descargar música, conecta tu dispositivo a un router o punto de acceso con
 
 ¿Qué tal descargar canciones de YouTube? Aquí están los siguientes pasos:
 
-## Convertir un video de YouTube a MP3
+## Convertir un vídeo de YouTube a MP3
 
-Antes de escuchar canciones de YouTube en tu dispositivo, debes convertir el archivo de música de formato de video a formato de audio. Sin embargo, el proceso puede no ser tan sencillo como hacer clic en el botón "descargar" porque YouTube no tiene uno. En su lugar, puedes usar los servicios de un convertidor de YouTube a MP3.
+Antes de escuchar canciones de YouTube en tu dispositivo, debes convertir el archivo de música de formato de vídeo a formato de audio. Sin embargo, el proceso puede no ser tan sencillo como hacer clic en el botón "descargar" porque YouTube no tiene uno. En su lugar, puedes usar los servicios de un convertidor de YouTube a MP3.
 
 ### Paso 1: Copiar el enlace de YouTube
 
-Primero, ve al video de YouTube que quieres convertir a un archivo de audio. Abre YouTube en Safari, encuentra el video y mantén presionado el título del video para abrir el menú contextual. Selecciona la acción "Copiar" para copiar la URL del video al portapapeles. También puedes hacer clic en "Compartir" para copiar el enlace del video.
+Primero, ve al vídeo de YouTube que quieres convertir a un archivo de audio. Abre YouTube en Safari, encuentra el vídeo y mantén presionado el título del vídeo para abrir el menú contextual. Selecciona la acción "Copiar" para copiar la URL del vídeo al portapapeles. También puedes hacer clic en "Compartir" para copiar el enlace del vídeo.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_483d5b4e7bb2459280a1f3555bbf4a41~mv2.jpg"
-  alt="Copiar enlace de video de YouTube"
-  caption="Copiar enlace de video de YouTube"
+  alt="Copiar enlace de vídeo de YouTube"
+  caption="Copiar enlace de vídeo de YouTube"
   width="400"
 >}}
 
@@ -47,8 +47,8 @@ A continuación, ve a un sitio web convertidor de YouTube a MP3 y pega el enlace
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_200ac3cb05d24fbe82ca4139dffab17e~mv2.png"
-  alt="Descargar video de YouTube"
-  caption="Descargar video de YouTube"
+  alt="Descargar vídeo de YouTube"
+  caption="Descargar vídeo de YouTube"
   width="400"
 >}}
 
@@ -65,11 +65,11 @@ El archivo generalmente se convierte a formato MP3, aunque hay otros formatos de
 
 Al transferir archivos de un dispositivo Apple a otro, puedes usar la función AirDrop para compartir el archivo descargado con otros dispositivos.
 
-### Paso 4: Agregar el archivo MP3 a Evermusic
+### Paso 4: Añadir el archivo MP3 a Evermusic
 
 Si no tienes la app Evermusic, descárgala de la App Store. La app es gratuita y tiene varias funciones como reproductor en la nube, ecualizador, editor de etiquetas de audio y administrador de archivos.
 
-Una vez que hayas descargado el archivo en tu dispositivo, agrega la música a tu app. Evermusic tiene una función de administrador de archivos donde puedes almacenar y administrar tus archivos de música.
+Una vez que hayas descargado el archivo en tu dispositivo, añade la música a tu app. Evermusic tiene una función de administrador de archivos donde puedes almacenar y administrar tus archivos de música.
 
 Hay varias formas de importar archivos descargados a la app Evermusic. La primera es abrir la app Archivos y encontrar el archivo descargado en la carpeta "Descargas".
 
@@ -114,7 +114,7 @@ Evermusic también tiene un administrador de listas de reproducción para que pu
 
 ### Paso 6: Importar usando "Archivos locales" en Evermusic
 
-Otro caso es mucho más simple. Solo abre la pestaña "Archivos locales", navega a la sección "Archivos en este iPhone" y elige "Abrir archivos..." para abrir el diálogo de importación de archivos. Puedes seleccionar el archivo descargado en ese diálogo e importarlo a la app. Si tienes varios archivos descargados en tu iPhone, simplemente selecciona "Abrir carpeta..." y selecciona la carpeta "Descargas". En ese caso, todos los archivos de la carpeta "Descargas" se importarán a la app.
+Otro caso es mucho más simple. Solo abre la pestaña "Archivos locales", navega a la sección "Archivos en este iPhone" y elige "Abrir los archivos..." para abrir el diálogo de importación de archivos. Puedes seleccionar el archivo descargado en ese diálogo e importarlo a la app. Si tienes varios archivos descargados en tu iPhone, simplemente selecciona "Abrir una carpeta..." y selecciona la carpeta "Descargas". En ese caso, todos los archivos de la carpeta "Descargas" se importarán a la app.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"
@@ -130,7 +130,7 @@ Alternativamente, puedes usar una app gratuita llamada ClipGrab, disponible para
 Así es como usar ClipGrab:
 
 - **Instalar la app**: Descarga e instala ClipGrab desde [https://clipgrab.org](https://clipgrab.org).
-- **Buscar videos**: Abre la app, ve a la pestaña "Buscar" e ingresa tu texto de búsqueda para encontrar el video deseado. Toca el video para ir a la pestaña "Descargas".
+- **Buscar vídeos**: Abre la app, ve a la pestaña "Buscar" e ingresa tu texto de búsqueda para encontrar el vídeo deseado. Toca el vídeo para ir a la pestaña "Descargas".
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_1422bfb63d924db69729fd4d8eb8cdfa~mv2.png"
@@ -172,7 +172,7 @@ Así es como usar ClipGrab:
 
 Si enfrentas problemas de descarga usando ClipGrab, prueba los siguientes pasos:
 
-- **Eliminar biblioteca yt-dlp**: Elimina la biblioteca yt-dlp de tu computadora.
+- **Eliminar biblioteca yt-dlp**: Elimina la biblioteca yt-dlp de tu ordenador.
 - **Reiniciar ClipGrab**: Reinicia la app. Al iniciar, la app verificará la versión de la biblioteca y descargará la última versión del repositorio.
 
 {{< figure
@@ -195,17 +195,17 @@ Siguiendo estos pasos, puedes asegurar una descarga fluida y fácil acceso a tu 
 
 ## Entender los problemas de derechos de autor
 
-No hay problema con convertir videos de YouTube en archivos de audio. Sin embargo, un usuario responsable de internet debe entender el impacto de posibles infracciones de derechos de autor.
+No hay problema con convertir vídeos de YouTube en archivos de audio. Sin embargo, un usuario responsable de internet debe entender el impacto de posibles infracciones de derechos de autor.
 
-Las canciones y videos musicales son obras de arte y generalmente están protegidos por leyes internacionales de derechos de autor.
+Las canciones y vídeos musicales son obras de arte y generalmente están protegidos por leyes internacionales de derechos de autor.
 
 En otras palabras, todas las entidades involucradas en la producción y distribución de la canción, como el cantante, el productor y el estudio, ganan algo de las ventas de ese producto.
 
 Bajo la ley de derechos de autor, no puedes copiar, reproducir o revender un producto protegido sin permiso de esas entidades. Además, descargar un producto protegido por derechos de autor sin pagar por él es un delito.
 
-Los derechos de autor también protegen las canciones y videos de YouTube. Aunque puedes descargar canciones de YouTube, también debes entender los riesgos y costos.
+Los derechos de autor también protegen las canciones y vídeos de YouTube. Aunque puedes descargar canciones de YouTube, también debes entender los riesgos y costos.
 
-Sin embargo, si las disposiciones de derechos de autor te permiten descargar y usar el video de YouTube de la manera que prefieras, siéntete libre de hacerlo.
+Sin embargo, si las disposiciones de derechos de autor te permiten descargar y usar el vídeo de YouTube de la manera que prefieras, siéntete libre de hacerlo.
 
 Por ejemplo, hay música libre de regalías disponible en línea que puedes descargar para uso personal.
 
@@ -213,13 +213,13 @@ Por ejemplo, hay música libre de regalías disponible en línea que puedes desc
 
 Evermusic te permite reproducir canciones de YouTube incluso cuando estás sin conexión. Esta función te permite escuchar tu música favorita incluso cuando no estás conectado a internet.
 
-Solo sigue los pasos en este artículo, desde convertir el video a un archivo de audio, descargarlo y agregar el archivo a tu app.
+Solo sigue los pasos en este artículo, desde convertir el vídeo a un archivo de audio, descargarlo y añadir el archivo a tu app.
 
-Debes tener en cuenta que puede haber riesgos de derechos de autor al descargar videos de YouTube, a menos que disposiciones específicas te lo permitan.
+Debes tener en cuenta que puede haber riesgos de derechos de autor al descargar vídeos de YouTube, a menos que disposiciones específicas te lo permitan.
 
 Si no estás seguro de tus opciones, considera pedir más información a un experto en derechos de autor.
 
-P.D. También hay varios **tutoriales en video** disponibles en YouTube:
+P.D. También hay varios **tutoriales en vídeo** disponibles en YouTube:
 <br><br>
 {{< ls-youtubecard id="TlVpbRvAiwA" title="Descargar Música Gratis Para IOS" >}}
 <br><br>

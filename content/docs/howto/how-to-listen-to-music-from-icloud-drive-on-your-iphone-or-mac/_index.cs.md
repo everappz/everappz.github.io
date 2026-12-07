@@ -85,7 +85,7 @@ Nyní, když máte nainstalovanou potřebnou aplikaci, postupujte podle těchto 
 **Pro iOS:**
 
 1. Otevřete aplikaci a přejděte na záložku "Připojení".
-2. Klepněte na "Připojit cloudovou službu."
+2. Klepněte na "Připojit cloudové úložiště."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="připojit cloudovou službu" width="400" >}}
 
@@ -101,7 +101,7 @@ Nyní, když máte nainstalovanou potřebnou aplikaci, postupujte podle těchto 
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="výběr souborů ve složce iCloud Drive" width="400"  >}}
 
-6. Po výběru složky se zobrazí v sekci "Cloudové služby".
+6. Po výběru složky se zobrazí v sekci "Cloudové úložiště".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="připojená složka iCloud Drive na obrazovce připojení" width="400"  >}}
 
@@ -116,7 +116,7 @@ Nyní, když máte nainstalovanou potřebnou aplikaci, postupujte podle těchto 
 **Pro MacOS:**
 
 1. Spusťte aplikaci a klikněte na "Všechna připojení" v levém postranním panelu.
-2. Vyberte "Připojit cloudovou službu" pro zahájení přidávání cloudové služby.
+2. Vyberte "Připojit cloudové úložiště" pro zahájení přidávání cloudového úložiště.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="položka nabídky všechna připojení na obrazovce Macu" width="600"  >}}
 
@@ -136,7 +136,7 @@ Nyní, když máte nainstalovanou potřebnou aplikaci, postupujte podle těchto 
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="výběr souborů ve složce iCloud Drive" width="600"  >}}
 
-7. Vybraná složka se nyní zobrazí na obrazovce "Všechna připojení" v sekci "Cloudové služby".
+7. Vybraná složka se nyní zobrazí na obrazovce "Všechna připojení" v sekci "Cloudové úložiště".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="obrazovka všechna připojení s připojenou složkou iCloud Drive" width="600"  >}}
 
@@ -144,7 +144,7 @@ Nyní, když máte nainstalovanou potřebnou aplikaci, postupujte podle těchto 
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_fd3f7b232d6042808cc01293e49fb104~mv2.webp" alt="obsah složky iCloud Drive" width="600"  >}}
 
-9. Klepněte na "Zvukový přehrávač" v levém postranním panelu pro otevření zvukového přehrávače na celou obrazovku.
+9. Klepněte na "Audio přehrávač" v levém postranním panelu pro otevření zvukového přehrávače na celou obrazovku.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_0e45427ecccd4ba79b290f78bbdc3fd6~mv2.webp" alt="zvukový přehrávač na celou obrazovku na Macu" width="600"  >}}
 
@@ -152,11 +152,11 @@ Dodržením těchto kroků si budete moci užívat hudbu přímo z iCloud Drive 
 
 ## Přidání skladeb z iCloud Drive do Hudební knihovny
 
-Můžete také přidat skladby z iCloud Drive do "Hudební knihovny" a všechny stopy budou seskupeny podle Interpreta, Alba, Žánru a Skladatele poté, co aplikace dokončí čtení metadat stop.
+Můžete také přidat skladby z iCloud Drive do "Knihovny" a všechny stopy budou seskupeny podle Interpreta, Alba, Žánru a Skladatele poté, co aplikace dokončí čtení metadat stop.
 
-1. Pro přidání hudby do "Hudební knihovny" vyberte položku nabídky "Celá hudební knihovna" v levém postranním panelu.
-2. Klepněte na tři tečky v pravém horním rohu obrazovky "Hudební knihovny".
-3. Vyberte položku nabídky "+ Přidat hudbu" pro otevření výběru souborů.
+1. Pro přidání hudby do "Knihovny" vyberte položku nabídky "Celá knihovna" v levém postranním panelu.
+2. Klepněte na tři tečky v pravém horním rohu obrazovky "Knihovna".
+3. Vyberte položku nabídky "+ Přidat soubory" pro otevření výběru souborů.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="přidání hudby do knihovny" caption="Přidání hudby do knihovny" width="600" >}}
 
@@ -172,9 +172,9 @@ Můžete také přidat skladby z iCloud Drive do "Hudební knihovny" a všechny 
 
 Můžete také přidat soubory z iCloudu do seznamu skladeb a změnit pořadí skladeb.
 
-1. Klepněte na položku nabídky "Všechny seznamy skladeb" v levém postranním panelu.
-2. Na obrazovce "Všechny seznamy skladeb" klepněte na tlačítko tří teček v pravém horním rohu, vyberte položku nabídky "+ Nový seznam skladeb" a zadejte název nového seznamu skladeb.
-3. Poté uvidíte dialog "Přidat skladby".
+1. Klepněte na položku nabídky "Všechny playlisty" v levém postranním panelu.
+2. Na obrazovce "Všechny playlisty" klepněte na tlačítko tří teček v pravém horním rohu, vyberte položku nabídky "+ Nový playlist" a zadejte název nového seznamu skladeb.
+3. Poté uvidíte dialog "Přidat písně".
 4. Klepněte na položku nabídky "Připojení" a vyberte připojenou složku iCloud Drive.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="přidání skladeb do seznamu skladeb" caption="Přidání skladeb do seznamu skladeb" width="600" >}}
@@ -187,15 +187,15 @@ Můžete také přidat soubory z iCloudu do seznamu skladeb a změnit pořadí s
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="seznam skladeb s přidanými skladbami z iCloud Drive" caption="Seznam skladeb s přidanými skladbami z iCloud Drive" width="600" >}}
 
-Pokud jste povolili možnost "Uložit stav zvukového přehrávače" v Nastavení aplikace - pozice přehrávání bude uložena pro všechny vaše složky/alba/seznamy skladeb mezi spuštěními aplikace. Pro obnovení pozice přehrávání otevřete seznam skladeb a klepněte na tlačítko "Pokračovat v přehrávání".
+Pokud jste povolili možnost "Uložit frontu přehrávání" v Nastavení aplikace - pozice přehrávání bude uložena pro všechny vaše složky/alba/seznamy skladeb mezi spuštěními aplikace. Pro obnovení pozice přehrávání otevřete seznam skladeb a klepněte na tlačítko "Pokračovat v přehrávání".
 
 "Přehrát vše" - spustí novou frontu zvukového přehrávače a skladby budou přehrávány jedna po druhé od první skladby (pokud je režim náhodného přehrávání vypnut).
 
-"Zamíchat vše" - spustí novou frontu zvukového přehrávače a zamíchá všechny skladby z tohoto seznamu skladeb před zahájením přehrávání.
+"Vše náhodně" - spustí novou frontu zvukového přehrávače a zamíchá všechny skladby z tohoto seznamu skladeb před zahájením přehrávání.
 
 ## Řešení problémů se streamováním
 
-Někdy se můžete setkat s problémy při streamování hudby ze složky iCloud. V takovém případě doporučujeme povolit mezipaměť zvukového přehrávače. Tato funkce předem stáhne další skladbu, zatímco se přehrává aktuální, a zajistí plynulé přechody bez přerušení. Pro povolení mezipaměti zvukového přehrávače přejděte na Nastavení -> Zvukový přehrávač -> Mezipaměť zvukového přehrávače -> Povolit. Můžete také nastavit velikost mezipaměti, aby se staré stopy mazaly a mezipaměť zůstala v rámci limitu na vašem zařízení.
+Někdy se můžete setkat s problémy při streamování hudby ze složky iCloud. V takovém případě doporučujeme povolit mezipaměť zvukového přehrávače. Tato funkce předem stáhne další skladbu, zatímco se přehrává aktuální, a zajistí plynulé přechody bez přerušení. Pro povolení mezipaměti zvukového přehrávače přejděte na Nastavení -> Audio přehrávač -> Mezipaměť přehrávání a zapněte Mezipaměť přehrávání. Můžete také nastavit velikost mezipaměti, aby se staré stopy mazaly a mezipaměť zůstala v rámci limitu na vašem zařízení.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="povolení mezipaměti zvukového přehrávače v nastavení" caption="Povolení mezipaměti zvukového přehrávače v nastavení" width="600" >}}
 

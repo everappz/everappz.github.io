@@ -40,8 +40,8 @@ Flacbox ניתן להורדה בחינם ופועל באייפון, באייפד
 
 בחרו בדרך הנוחה ביותר עבורכם:
 
-- **Wi-Fi Drive** — פתחו את חיבורים, לאחר מכן מחשב, ואז התחבר באמצעות Wi-Fi, וגררו קבצים פנימה מכל דפדפן שולחני. עיינו ב-[מדריך Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
-- **אחסון ענן** — חברו את iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive ו-20 נוספים, ואז הזרימו ישירות מהענן.
+- **Wi-Fi Drive** — פתחו את חיבורים, לאחר מכן מחשב, ואז התחברו באמצעות Wi-Fi, וגררו קבצים פנימה מכל דפדפן שולחני. עיינו ב-[מדריך Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+- **אחסון בענן** — חברו את iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive ו-20 נוספים, ואז הזרימו ישירות מהענן.
 - **NAS או מחשב** — התחברו דרך SMB, WebDAV, DLNA, FTP, SFTP או NFS (Synology, QNAP, WD My Cloud, Time Capsule או כל שיתוף Samba). הרשימה המלאה נמצאת ב-[מדריך החיבורים](/docs/guide/flacbox/flacbox-guide-connections).
 - **כונן USB נייד** — חברו SanDisk iXpand או כל קורא חיצוני ונגנו [ישירות מהכונן](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), ללא ייבוא.
 - **שיתוף קבצים של iTunes או Finder** — דרך כבל Lightning או USB-C.
@@ -71,11 +71,11 @@ Flacbox בנוי עבור אנשים שאכפת להם מאיכות הצליל, 
 
 ## שלושה מנועי שמע, כולל מנוע BASS
 
-תוכלו לבחור את מנוע הניגון בהגדרות, לאחר מכן נגן שמע, ואז קודק שמע:
+תוכלו לבחור את מנוע ההשמעה בהגדרות, לאחר מכן נגן אודיו, ואז כללי, ואז מנוע ההשמעה:
 
-- **System Codec + FFmpeg** — תאימות ויציבות מרביות.
-- **FFmpeg** — מאלץ את נתיב FFmpeg, מה שפותח תיקון גובה צליל וקצב דגימת פלט מותאם אישית.
-- **מנוע BASS™** — ליבת הניגון המקצועית שנוספה ב-[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). הוא פותח את אפקטי השמע בזמן אמת, את מעבד ה-DSP, את הויזואלייזר המוזיקלי, ניגון tracker ו-MOD, ודגימה מחדש באיכות גבוהה. הוא גם מוסיף בקרת גובה צליל עצמאית (±60 semitones) ובקרת קצב (0.1× עד 4×).
+- **רגיל** — תאימות ויציבות מרביות.
+- **אוניברסלי** — מאלץ את נתיב FFmpeg, מה שפותח תיקון גובה צליל וקצב דגימת פלט מותאם אישית.
+- **אפקטים קוליים** — ליבת הניגון המקצועית BASS™ שנוספה ב-[Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). הוא פותח את אפקטי השמע בזמן אמת, את מעבד ה-DSP, את הויזואלייזר המוזיקלי, ניגון tracker ו-MOD, ודגימה מחדש באיכות גבוהה. הוא גם מוסיף בקרת גובה צליל עצמאית (±60 semitones) ובקרת קצב (0.1× עד 4×).
 
 ## אקולייזר 10 פסים, הגברת בס ופרה-אמפ
 
@@ -89,11 +89,11 @@ Flacbox כולל אקולייזר גרפי 10 פסים עם presets בסגנון
 
 כאשר מנוע BASS מופעל, אתם מקבלים אחד-עשר אפקטים בזמן אמת שתוכלו לערום ולכוונן בזמן שהמוזיקה מתנגנת. שום דבר אינו מקודד מחדש, וכיבוי אפקט מחזיר את הצליל המקורי מיד:
 
-- **רוורב** — מחדר קטן ועד קתדרלה.
-- **Delay והד multi-tap** — מ-slapback הדוק ועד זנב אמביינט ארוך.
+- **Reverb** — מחדר קטן ועד קתדרלה.
+- **Delay ו-multi-tap echo** — מ-slapback הדוק ועד זנב אמביינט ארוך.
 - **Crossfeed** — מערבב את ערוצי הסטריאו כך שאוזניות נשמעות יותר כמו רמקולים אמיתיים במיקסים עם פאן קיצוני.
-- **קומפרסור** — מאזן בין חלקים חזקים לשקטים, מה שמצוין לרכב או לחדר הכושר.
-- **Chorus, Flanger, Phaser, Auto-Wah, Distortion וסיבוב סטריאו** — אפקטי מודולציה ואופי יצירתיים.
+- **Compressor** — מאזן בין חלקים חזקים לשקטים, מה שמצוין לרכב או לחדר הכושר.
+- **Chorus, Flanger, Phaser, Auto-Wah, Distortion ו-Stereo Rotation** — אפקטי מודולציה ואופי יצירתיים.
 
 ל-Flacbox יש גם איזון ווליום אוטומטי המבוסס על תקן העוצמה EBU R128 ברמת שידור. אלבומים ורשימות השמעה בערבוב מתנגנים ברמה יציבה, כך שאינכם צריכים כל הזמן להושיט יד לווליום. הוא מגיע עם presets בשם Light, Standard, Strong ו-Night.
 

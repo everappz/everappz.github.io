@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Răspuns scurt:** [Evermusic](/products/evermusic) și [Flacbox](/products/flacbox) au ambele un **vizualizator muzical** pe tot ecranul care pictează vizualuri în mișcare, colorate, în ritmul muzicii dumneavoastră. Deschideți-l din playerul **Now Playing** (**⋯ Mai multe > Vizualizare**) sau din **Setări > Vizualizare**, apoi alegeți o presetare sau **Auto** și atingeți **Pornire vizualizare**. Pe ecranul vizualizatorului, atingeți o dată pentru a afișa sau ascunde controalele și folosiți săgețile **Anterior** și **Următor** pentru a schimba aspectul. Folosește binecunoscutul motor **Milkdrop (projectM)** cu **500 de presetări**, randează cu **OpenGL** și funcționează pe **iPhone, iPad și Mac**. Pașii sunt aceiași în ambele aplicații. Pașii compleți sunt mai jos.
+**Răspuns scurt:** [Evermusic](/products/evermusic) și [Flacbox](/products/flacbox) au ambele un **vizualizator muzical** pe tot ecranul care pictează vizualuri în mișcare, colorate, în ritmul muzicii dumneavoastră. Deschideți-l din playerul **Now Playing** (**⋯ Mai multe > Vizualizare**) sau din **Setări > Vizualizare**, apoi alegeți o presetare sau **Auto** și atingeți **Pornire vizualizare**. Pe ecranul vizualizatorului, atingeți o dată pentru a afișa sau ascunde controalele și folosiți săgețile **Anterior** și **Următorul** pentru a schimba aspectul. Folosește binecunoscutul motor **Milkdrop (projectM)** cu **500 de presetări**, randează cu **OpenGL** și funcționează pe **iPhone, iPad și Mac**. Pașii sunt aceiași în ambele aplicații. Pașii compleți sunt mai jos.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Vizualizator muzical: presetarea Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -63,7 +63,7 @@ Ecranul **rămâne activ** cât timp vizualizatorul este pornit, așa că nu se 
 
 Aveți două moduri ușoare de a schimba aspectul:
 
-1. **Manual.** Atingeți ecranul pentru a afișa controalele, apoi folosiți săgețile **Anterior** și **Următor** pentru a trece prin presetări una câte una. Titlul și contorul din partea de sus se actualizează pe măsură ce avansați, iar aplicația reține ultima presetare la care ați ajuns pentru data viitoare.
+1. **Manual.** Atingeți ecranul pentru a afișa controalele, apoi folosiți săgețile **Anterior** și **Următorul** pentru a trece prin presetări una câte una. Titlul și contorul din partea de sus se actualizează pe măsură ce avansați, iar aplicația reține ultima presetare la care ați ajuns pentru data viitoare.
 2. **Automat.** Porniți vizualizatorul în modul **Auto** (din selectorul de presetări). Aplicația trece apoi aleatoriu prin presetări pentru dumneavoastră, schimbând la fiecare **30 de secunde** cu un crossfade blând, astfel încât spectacolul continuă să se schimbe de la sine.
 
 ## iPhone, iPad și Mac

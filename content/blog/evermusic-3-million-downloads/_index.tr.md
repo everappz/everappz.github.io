@@ -72,7 +72,7 @@ Tüm ses koleksiyonunuzu doğrudan uygulamada yönetin:
 
 - Dosyaları yeniden adlandırın, taşıyın, silin, yükleyin ve indirin
 - Bağlı herhangi bir bulut depolamadaki klasörleri düzenleyin
-- **Open In** ile dosyaları diğer uygulamalarla paylaşın
+- **Şurada aç** ile dosyaları diğer uygulamalarla paylaşın
 
 ### ID3 Etiket Düzenleyici
 

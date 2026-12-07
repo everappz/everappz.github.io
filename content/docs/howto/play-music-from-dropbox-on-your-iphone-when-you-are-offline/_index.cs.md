@@ -41,23 +41,23 @@ Evermusic je zcela zdarma a dostupný pro iPhone i iPad, kompatibilní se zaří
 
 ### Připojte svůj Dropbox
 
-Po instalaci Evermusic otevřete záložku **Připojení** → **Připojit cloudovou službu**, vyberte **Dropbox** ze seznamu dostupných cloudových účtů a přidejte svůj účet. Autorizovat se můžete pomocí nativní aplikace nebo webového formuláře s přihlašovacím jménem a heslem. Toto připojení je bezpečné a Evermusic nepřistupuje k vašemu účtu ani datům.
+Po instalaci Evermusic otevřete záložku **Připojení** → **Připojit cloudové úložiště**, vyberte **Dropbox** ze seznamu dostupných cloudových účtů a přidejte svůj účet. Autorizovat se můžete pomocí nativní aplikace nebo webového formuláře s přihlašovacím jménem a heslem. Toto připojení je bezpečné a Evermusic nepřistupuje k vašemu účtu ani datům.
 
 ## Užijte si svou hudbu
 
 ### Neomezená hudební knihovna
 
-Připojte neomezený počet cloudových účtů. Evermusic prohledává připojená úložiště a hledá zvukové soubory (MP3, WAV a další) a všechny nalezené skladby se zobrazí na záložce **Hudební knihovna**. Stačí klepnout pro přehrání.
+Připojte neomezený počet cloudových účtů. Evermusic prohledává připojená úložiště a hledá zvukové soubory (MP3, WAV a další) a všechny nalezené skladby se zobrazí na záložce **Knihovna**. Stačí klepnout pro přehrání.
 
 ### Vylepšete svůj poslechový zážitek
 
-Evermusic obsahuje vestavěný 10pásmový ekvalizér s presety, předzesilovač a basový zesilovač. Fanoušci audioknih mohou využít **zvukové záložky** a ovládání **rychlosti přehrávání**. K dispozici je také **časovač vypnutí**, ovládání na zamykací obrazovce a podpora streamování na **Google Chromecast** a **Apple TV**.
+Evermusic obsahuje vestavěný 10pásmový ekvalizér s presety, předzesilovač a basový zesilovač. Fanoušci audioknih mohou využít **zvukové záložky** a ovládání **rychlosti přehrávání**. K dispozici je také **časovač spánku**, ovládání na zamykací obrazovce a podpora streamování na **Google Chromecast** a **Apple TV**.
 
 ## Stažení pro offline přehrávání
 
 ### Offline přístup
 
-Stáhněte si své oblíbené skladby pro offline přehrávání výběrem **Stáhnout** v nabídce možností. Evermusic také obsahuje **mezipaměť přehrávače** — všechny nedávno přehrané soubory jsou dostupné offline ze sekce **Soubory**. K dispozici jsou také offline playlisty; stačí zapnout **Dostupné offline** pro jakýkoli playlist.
+Stáhněte si své oblíbené skladby pro offline přehrávání výběrem **Stáhnout** v nabídce možností. Evermusic také obsahuje **mezipaměť přehrávače** — všechny nedávno přehrané soubory jsou dostupné offline ze sekce **Soubory**. K dispozici jsou také offline playlisty; stačí u jakéhokoli playlistu zvolit **Povolit offline režim**.
 
 ## Upravujte zvukové soubory jako profesionál
 

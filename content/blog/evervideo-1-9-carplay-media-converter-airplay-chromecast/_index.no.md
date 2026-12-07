@@ -23,7 +23,7 @@ authors:
 - **Mediekonverterer** - konverter videoer, pakk ut lyd, lag GIF-er og eksporter videoer fra Bilder og iTunes.
 - **Wi-Fi Drive** - video- og musikkspillere rett i nettleseren på datamaskinen, pluss et fotogalleri, rutenettvisning og sortering.
 - **Miniatyrforhåndsvisning** - se bildet mens du spoler gjennom en video.
-- **Gjenoppta ved tilkobling av en enhet** - avspillingen fortsetter når CarPlay eller hodetelefonene kobles til igjen.
+- **Gjenoppta når en enhet kobles til** - avspillingen fortsetter når CarPlay eller hodetelefonene kobles til igjen.
 - **Tilpassbar fanelinje og sidepanel** - velg elementene og rekkefølgen deres på iPhone, iPad og Mac.
 - **Ingen reklame, ingen sporere** - ingen reklame lenger og ingen analysesporere.
 
@@ -59,14 +59,14 @@ CarPlay-video bruker **transkodingsinnstillingene for AirPlay**, slik at ett ste
 
 - **Transkoding**: slå den på for å konvertere videoer bilen ikke kan spille av. Når den er av, åpnes bare MP4-, MOV- og M4V-filer som video, og andre videoer spilles av som lyd.
 - **Videooppløsning**: bilskjermer er små, så 720p eller 480p er ofte mer enn nok og gjør konverteringen raskere og skånsommere mot batteriet.
-- **Begrense til 30 fps** og **Maskinvareakselerasjon**: la begge være på for jevnest mulig avspilling.
-- **Konvertere HDR til SDR**: slå den på hvis HDR-videoer ser for mørke eller bleke ut på bilskjermen.
+- **Begrens til 30 fps** og **Maskinvareakselerasjon**: la begge være på for jevnest mulig avspilling.
+- **Konverter HDR til SDR**: slå den på hvis HDR-videoer ser for mørke eller bleke ut på bilskjermen.
 - **Lydkvalitet**: AAC-bithastigheten for konvertert lyd, fra 96 til 320 kbps.
-- **Transkode alle filer**: konverter alle videoer, også støttede, hvis en fil stopper eller ikke vil spilles av.
+- **Transkod alle filer**: konverter alle videoer, også støttede, hvis en fil stopper eller ikke vil spilles av.
 
 ### Gjenoppta ved tilkobling av en enhet
 
-Har du noen gang satt deg i bilen, koblet til CarPlay og ikke hørt noe før du trykket på Spill av? Det nye valget **Gjenoppta ved tilkobling av en enhet** løser det. Når det er på, fortsetter avspillingen automatisk når CarPlay, hodetelefoner eller en annen lydenhet kobles til igjen etter et brudd. Slå det på i spillerinnstillingene.
+Har du noen gang satt deg i bilen, koblet til CarPlay og ikke hørt noe før du trykket på Spill av? Det nye valget **Gjenoppta når en enhet kobles til** løser det. Når det er på, fortsetter avspillingen automatisk når CarPlay, hodetelefoner eller en annen lydenhet kobles til igjen etter et brudd. Slå det på i spillerinnstillingene.
 
 ## AirPlay og Chromecast spiller nå av nesten alle videoer
 
@@ -84,7 +84,7 @@ Evervideo har en innebygd transkodingsmotor basert på **FFmpeg**, den åpne med
 
 ### Noen flere detaljer
 
-- **HDR til SDR.** Med *Konvertere HDR til SDR* på blir HDR10- og HLG-farger tonemappet til standard BT.709-farger, slik at HDR-videoer ser riktige ut på TV-er uten HDR.
+- **HDR til SDR.** Med *Konverter HDR til SDR* på blir HDR10- og HLG-farger tonemappet til standard BT.709-farger, slik at HDR-videoer ser riktige ut på TV-er uten HDR.
 - **Equalizer bakt inn.** En Apple TV eller Chromecast dekoder strømmen selv, så effekter som kjører på telefonen din, ville aldri nådd frem. Mens lyd- eller videoequalizeren er på, legger Evervideo equalizerinnstillingene dine inn i den konverterte strømmen. Når du flytter en glidebryter, starter strømmen på nytt fra gjeldende posisjon med de nye innstillingene.
 - **Sporvalg bakt inn.** Den konverterte strømmen inneholder det ene lydsporet og det ene videosporet du har valgt. Velger du et annet spor, starter konverteringen på nytt fra gjeldende posisjon.
 - **AirPlay bruker systemspilleren.** Mens AirPlay er aktiv, spiller Evervideo av gjennom Apples AVPlayer, som bufrer fremover og holder AirPlay 2-høyttalere synkronisert, og beholder én spiller for hele økten slik at AirPlay-tilkoblingen holdes oppe når neste fil starter.
@@ -108,10 +108,10 @@ Hver castingtype har sine egne transkodingsinnstillinger, så du kan tilpasse de
 
 - **Videooppløsning**: *Original*, 1080p, 720p, 480p, 360p, 240p eller 160p. Velg en lavere oppløsning hvis videoen hakker på et tregt nettverk. En lavere innstilling konverterer også raskere. *Original* beholder kildeoppløsningen og skalerer aldri opp.
 - **Lydkvalitet**: AAC-bithastigheten for konvertert lyd, fra 96 til 320 kbps (192 kbps som standard). Høyere høres nærmere originalen ut, men krever en sterkere tilkobling.
-- **Begrense til 30 fps**: video i 60 fps er det vanskeligste å konvertere i sanntid. Å begrense til 30 fps halverer omtrent arbeidet og båndbredden.
+- **Begrens til 30 fps**: video i 60 fps er det vanskeligste å konvertere i sanntid. Å begrense til 30 fps halverer omtrent arbeidet og båndbredden.
 - **Maskinvareakselerasjon**: bruker videomaskinvaren i enheten til å konvertere mye raskere. Slå den av bare hvis en video ikke vil spilles av.
-- **Konvertere HDR til SDR**: HDR-videoer kan se bleke eller for mørke ut på enkelte TV-er. Slå dette på for å tilpasse HDR-farger til et standard fargeområde.
-- **Transkode alle filer**: konverterer alle filer, også støttede. Nyttig når en video stopper eller ikke vil spilles av, for eksempel en 4K-video på en Chromecast som bare støtter HD.
+- **Konverter HDR til SDR**: HDR-videoer kan se bleke eller for mørke ut på enkelte TV-er. Slå dette på for å tilpasse HDR-farger til et standard fargeområde.
+- **Transkod alle filer**: konverterer alle filer, også støttede. Nyttig når en video stopper eller ikke vil spilles av, for eksempel en 4K-video på en Chromecast som bare støtter HD.
 - **Transkodingsbuffer**: konverterte deler lagres under casting, slik at ny avspilling og repetisjon gjenbruker dem. Du kan tømme bufferen når som helst for å frigjøre plass.
 
 > **Tips:** Transkodingen kjører på enheten din mens du ser, så den bruker mer batteri og fungerer best over en sterk Wi-Fi-tilkobling. Transkoding gjelder filer som er lagret på enheten og i Bilder-biblioteket ditt; videoer som strømmes fra sky- og nettkilder, sendes til TV-en som de er.
@@ -126,7 +126,7 @@ Vi har også redesignet enhetsskjermene for AirPlay og Chromecast og lagt til ty
 
 Evervideo 1.9 legger til en fullverdig **mediekonverterer** bygget rett inn i appen. Til nå har det å endre formatet på en video, krympe den for en meldingsapp eller lagre lydsporet betydd at du måtte installere en egen konverteringsapp eller laste opp filene til et nettsted. Nå skjer alt på iPhonen, iPaden eller Macen din, uten opplasting, uten vannmerker og uten venting i en nettkø.
 
-Åpne kontekstmenyen til en video- eller lydfil og velg **Konvertere video**, **Konvertere lyd** eller **Pakke ut lyd**. Velg en ferdig konfigurasjon eller still inn hvert valg selv, velg lydsporet når en fil har mer enn ett, og trykk på **Konverter**. Konverteringer kjører i bakgrunnen som oppgaver: du kan fortsette å se, bla eller bruke andre apper mens de jobber, følge fremdriften i listen over konverteringsoppgaver og finne resultatene i den nye mappen **Konverterte filer**. Derfra kan du spille dem av, flytte dem til en mappe, laste dem opp til en sky eller dele dem med hvilken som helst app.
+Åpne kontekstmenyen til en video- eller lydfil og velg **Konvertere video**, **Konvertere lyd** eller **Trekk ut lyd**. Velg en ferdig konfigurasjon eller still inn hvert valg selv, velg lydsporet når en fil har mer enn ett, og trykk på **Konverter**. Konverteringer kjører i bakgrunnen som oppgaver: du kan fortsette å se, bla eller bruke andre apper mens de jobber, følge fremdriften i listen over konverteringsoppgaver og finne resultatene i den nye mappen **Konverterte filer**. Derfra kan du spille dem av, flytte dem til en mappe, laste dem opp til en sky eller dele dem med hvilken som helst app.
 
 Konvertereren er bygget på **FFmpeg**, så den leser praktisk talt alle formater Evervideo kan spille av: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS og mange flere. For MP4- og MOV-utdata bruker den Apples videokoder i enhetens brikke, noe som gjør konverteringen mange ganger raskere enn programvarekoding og skånsommere mot batteriet.
 
@@ -167,13 +167,13 @@ Vil du heller stille inn alt selv? Den egendefinerte konfigurasjonen gir deg ful
 - **Bildefrekvens**: original, 24, 30 eller 60 fps.
 - **Kvalitet**: Automatisk, Høy, Middels eller Lav. *Automatisk* velger en fornuftig bithastighet for oppløsningen.
 - **Lyd**: behold det originale lydsporet uten kvalitetstap, kod det på nytt eller fjern det helt.
-- **Konvertere HDR til SDR**: tilpasser HDR-farger til standardfarger, slik at HDR-videoer fra en nyere iPhone ikke ser bleke eller for mørke ut på vanlige skjermer.
+- **Konverter HDR til SDR**: tilpasser HDR-farger til standardfarger, slik at HDR-videoer fra en nyere iPhone ikke ser bleke eller for mørke ut på vanlige skjermer.
 - **Maskinvareakselerasjon**: på som standard; slå den av bare hvis en video ikke vil konverteres.
 - **Albumomslag**: ta et kvadratisk omslag fra midtbildet i videoen.
 
 ### Hent ut lyd fra video
 
-**Pakke ut lyd** lagrer lydsporet fra en hvilken som helst video som en egen lydfil. Det er perfekt for:
+**Trekk ut lyd** lagrer lydsporet fra en hvilken som helst video som en egen lydfil. Det er perfekt for:
 
 - Konsertopptak og liveopptredener du vil lytte til i bilen eller på tur.
 - Forelesninger, foredrag, intervjuer og kurs du heller vil lytte til som en podkast.
@@ -302,7 +302,7 @@ Bare i biler som støtter AirPlay-video på skjermen, med iOS 26.4 eller nyere. 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor spiller Chromecasten min bare av lyd, og hvordan løser 1.9 det?" closed="true" %}}
-Mange Chromecast-enheter kan ikke dekode HEVC- (H.265), Dolby Vision-, VP9- eller AV1-video, så de spiller av lyden uten bilde. Med transkoding slått på konverterer Evervideo 1.9 disse videoene til H.264 under casting, slik at du får bilde og lyd. Hvis en 4K-video fortsatt hakker på en HD-Chromecast, slår du på **Transkode alle filer** og velger en lavere videokvalitet.
+Mange Chromecast-enheter kan ikke dekode HEVC- (H.265), Dolby Vision-, VP9- eller AV1-video, så de spiller av lyden uten bilde. Med transkoding slått på konverterer Evervideo 1.9 disse videoene til H.264 under casting, slik at du får bilde og lyd. Hvis en 4K-video fortsatt hakker på en HD-Chromecast, slår du på **Transkod alle filer** og velger en lavere videokvalitet.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer transkoding for videoer fra skyen?" closed="true" %}}
@@ -318,7 +318,7 @@ Video: MP4, MOV, MKV, WebM, AVI, MPG og animert GIF, med kodekene H.264, HEVC, V
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan henter jeg ut lyd fra en video på iPhone?" closed="true" %}}
-Åpne kontekstmenyen til videoen i Evervideo og velg **Pakke ut lyd**. Velg lydformat og kvalitet (for eksempel MP3, AAC eller tapsfri FLAC), så lagres lydsporet som en lydfil i mappen Konverterte filer.
+Åpne kontekstmenyen til videoen i Evervideo og velg **Trekk ut lyd**. Velg lydformat og kvalitet (for eksempel MP3, AAC eller tapsfri FLAC), så lagres lydsporet som en lydfil i mappen Konverterte filer.
 {{% /ls-details %}}
 
 {{% ls-details title="Er mediekonvertereren gratis?" closed="true" %}}

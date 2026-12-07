@@ -24,7 +24,7 @@ Evermusic 3.6 帶來六項主要功能，專注於車載播放、無障礙和音
 
 ## Apple CarPlay 支援
 
-Evermusic 現在支援 Apple CarPlay。直接從汽車內建螢幕存取您的播放清單和專輯。
+Evermusic 現在支援 Apple CarPlay。直接從汽車內建螢幕存取你的播放清單和專輯。
 
 - 從車載螢幕瀏覽和播放音樂
 - 控制項設計確保駕駛時眼睛注視道路，安全使用
@@ -35,7 +35,7 @@ Evermusic 現在支援 Apple CarPlay。直接從汽車內建螢幕存取您的�
 Evermusic 3.6 為視障使用者提供完整的 VoiceOver 支援：
 
 - 所有介面元素都有描述性標籤和無障礙提示
-- **Settings > Accessibility** 中的 **Simple User Interface** 模式減少視覺干擾
+- **設定 > 輔助使用** 中的 **文字模式** 減少視覺干擾
 - 在整個應用程式中流暢導覽
 
 這使 Evermusic 成為 iOS 上少數具有完善 VoiceOver 支援的第三方音樂播放器之一。
@@ -44,17 +44,17 @@ Evermusic 3.6 為視障使用者提供完整的 VoiceOver 支援：
 
 同時播放 Evermusic 音訊和其他應用程式的聲音。
 
-- 在 **Settings > Audio Player > General > Audio Output Mode** 中啟用
+- 在 **設定 > 音訊播放器 > 一般 > 音訊輸出模式** 中啟用
 - 適用於將音樂與遊戲音訊、導航或 DJ 應用程式混合
 
 ## 自動恢復播放
 
-Evermusic 自動儲存您的聆聽位置。當您重新開啟應用程式時：
+Evermusic 自動儲存你的聆聽位置。當你重新開啟應用程式時：
 
-- 您的**佇列**、**目前曲目**和**播放位置**將被恢復
+- 你的**佇列**、**目前曲目**和**播放位置**將被恢復
 - 非常適合有聲書和 Podcast
 
-啟用位置：**Settings > Audio Player > General > Save Audio Player State**
+啟用位置：**設定 > 音訊播放器 > 一般 > 儲存播放佇列** 以恢復佇列和目前曲目，以及 **儲存播放位置** 以記住每個檔案的播放位置
 
 ## 封面和標籤編輯
 
@@ -70,7 +70,7 @@ Evermusic 自動儲存您的聆聽位置。當您重新開啟應用程式時：
 
 - 透過 iOS 原生 **Files** 應用程式瀏覽檔案
 - 一鍵將曲目匯入 Evermusic
-- 存取您的完整雲端音樂收藏
+- 存取你的完整雲端音樂收藏
 
 ## 取得更新
 
@@ -79,7 +79,7 @@ Evermusic 自動儲存您的聆聽位置。當您重新開啟應用程式時：
 ## FAQ
 
 {{% ls-details title="Evermusic 支援 CarPlay 嗎？" closed="true" %}}
-是的。從 3.6 版本開始，Evermusic 完全支援 Apple CarPlay。您可以從汽車內建螢幕瀏覽和播放音樂庫。
+是的。從 3.6 版本開始，Evermusic 完全支援 Apple CarPlay。你可以從汽車內建螢幕瀏覽和播放音樂庫。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 對盲人或低視力使用者是否無障礙？" closed="true" %}}
@@ -87,9 +87,9 @@ Evermusic 自動儲存您的聆聽位置。當您重新開啟應用程式時：
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 iPhone 上用 Evermusic 編輯 FLAC 標籤嗎？" closed="true" %}}
-可以。Evermusic 內建標籤編輯器，支援 FLAC、MP3 和 AIFF 檔案。您可以編輯標題、藝人、專輯和封面。
+可以。Evermusic 內建標籤編輯器，支援 FLAC、MP3 和 AIFF 檔案。你可以編輯標題、藝人、專輯和封面。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 會記住我上次聽到哪裡嗎？" closed="true" %}}
-會的。啟用「Save Audio Player State」後，Evermusic 會在您重新開啟應用程式時恢復佇列、目前曲目和精確的播放位置。
+會的。啟用「儲存播放佇列」後，Evermusic 會在你重新開啟應用程式時恢復佇列和目前曲目。同時開啟「儲存播放位置」，即可讓每個檔案從你停止的確切位置繼續播放。
 {{% /ls-details %}}

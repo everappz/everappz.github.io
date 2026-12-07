@@ -30,7 +30,7 @@ Le fondu enchaîné élimine le silence entre les pistes en mélangeant la fin d
 
 Vous pouvez régler la durée du fondu enchaîné de **3 à 15 secondes** ou le désactiver entièrement.
 
-`Settings → Audio Player → Crossfade Playback`
+`Paramètres → Lecteur audio → Lecture en fondu enchaîné`
 
 ### Bibliothèque musicale repensée
 
@@ -41,7 +41,7 @@ L'interface de la bibliothèque musicale a été reconstruite pour plus de rapid
 - Triez par nom, taille, numéro de piste, album ou artiste
 - Ajustez la **vitesse de lecture des métadonnées** pour équilibrer performance et autonomie de la batterie
 
-`Settings → Music Library → Metadata Reading`
+`Paramètres → Bibliothèque → Analyse des métadonnées`
 
 ### Sauvegarde et restauration de la bibliothèque musicale
 
@@ -51,7 +51,7 @@ Protégez vos données musicales avec une sauvegarde en un geste :
 - Enregistre un seul fichier d'archive vers votre stockage cloud connecté
 - Restaurez tout en un seul geste sur n'importe quel appareil
 
-`Settings → Backup & Restore`
+`Paramètres → Sauvegarde et restauration`
 
 ### File d'attente du lecteur audio améliorée
 
@@ -78,9 +78,9 @@ Modifiez les identifiants de connexion de n'importe quel service cloud connecté
 
 ### Éditeur de tags amélioré
 
-L'**éditeur de tags audio** gère désormais la correction des métadonnées de manière plus fiable :
+L'**Éditeur de balises audio** gère désormais la correction des métadonnées de manière plus fiable :
 
-- Utilisez l'action **Identifier** pour analyser les noms de fichiers et mettre à jour automatiquement les tags ID3
+- Utilisez l'action **Rechercher automatiquement des balises audio** pour analyser les noms de fichiers et mettre à jour automatiquement les tags ID3
 - Corrigez les métadonnées erronées ou ajoutez les informations d'album manquantes en masse
 
 [Téléchargez Evermusic depuis l'App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) et essayez ces fonctionnalités dès aujourd'hui.
@@ -90,7 +90,7 @@ L'**éditeur de tags audio** gère désormais la correction des métadonnées de
 ## Questions fréquemment posées
 
 {{% ls-details title="Qu'est-ce que le fondu enchaîné dans Evermusic ?" closed="true" %}}
-Le fondu enchaîné mélange la fin d'une piste avec le début de la suivante, créant des transitions fluides. Vous pouvez régler la durée entre 3 et 15 secondes dans Settings → Audio Player → Crossfade Playback.
+Le fondu enchaîné mélange la fin d'une piste avec le début de la suivante, créant des transitions fluides. Vous pouvez régler la durée entre 3 et 15 secondes dans Paramètres → Lecteur audio → Lecture en fondu enchaîné.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je sauvegarder mes playlists Evermusic vers le stockage cloud ?" closed="true" %}}
@@ -102,7 +102,7 @@ Oui. Vous pouvez parcourir votre bibliothèque iPod par playlists, albums, artis
 {{% /ls-details %}}
 
 {{% ls-details title="Comment corriger les tags de morceaux incorrects dans Evermusic ?" closed="true" %}}
-Utilisez l'éditeur de tags intégré et appuyez sur l'action Identifier. Evermusic analyse vos noms de fichiers et met à jour automatiquement les tags ID3 avec les métadonnées corrigées.
+Utilisez l'éditeur de tags intégré et appuyez sur l'action Rechercher automatiquement des balises audio. Evermusic analyse vos noms de fichiers et met à jour automatiquement les tags ID3 avec les métadonnées corrigées.
 {{% /ls-details %}}
 
 {{% ls-details title="Quels services cloud Evermusic prend-il en charge ?" closed="true" %}}

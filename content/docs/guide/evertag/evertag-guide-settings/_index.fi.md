@@ -14,11 +14,11 @@ readingTime: 14
 
 Tässä näytössä voit käyttää sovelluksen asetuksia ja päivittää sen Premium-versioon. Asetukset-juuritaso on ryhmitelty seuraaviin osioihin:
 
-- **Ostot ja päivitykset** — päivitys Premiumiin, ostojen palautus, ohjelmistopäivityksen / «Mitä uutta» katselu
-- **Sovelluksen asetukset** — pääsykoodi, tiedostonhallinta, äänitunnistemuokkain, Wi-Fi Drive, personointi, ikkunaasetukset (iPad/Mac), kieli
-- **Palaute ja lisää** — sovelluksen arviointi, palautteen lähettäminen, suosittelu ystävälle, tilaaminen, lisää sovelluksia
+- **Ostokset ja päivitykset** — päivitys Premiumiin, ostojen palautus, ohjelmistopäivityksen / «Mitä uutta» katselu
+- **Sovelluksen asetukset** — äänitunnisteiden muokkain, tiedostonhallinta, Wi-Fi Drive, pääsykoodi, personointi, ikkuna (iPad/Mac), kieli
+- **Palaute ja lisää** — sovelluksen arviointi, palautteen lähettäminen, jaa tämä sovellus, uutiset ja päivitykset, hanki lisää sovelluksia
 - **Ohje** — Ohje-keskus, Käyttöopas, Ohjeet, UKK
-- **Lakiasiat ja yksityisyys** — Käyttöehdot, Tietosuojakäytäntö, Lakihuomautukset, Analytiikka ja tiedonkeruu
+- **Oikeudelliset asiat ja tietosuoja** — Käyttöehdot, Tietosuojakäytäntö, Lakihuomautukset, Analytiikka ja tiedonkeruu
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Settings Screen" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -36,15 +36,11 @@ Voit lukea lisää ostoista ja Premium-versiosta täältä: [Mikä on ero Everta
 
 Muista, että elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloudia käyttäen tietojen synkronointiin. Jos sinulla on premium-versio iOS-laitteellasi, varmista, että sinulla on asennettuna uusin versio ja iCloud on käytössä. Käynnistä sovellus iOS:ssa ja odota minuutti, jotta ostotietosi latautuvat iCloudiin.
 
-Voit myös yrittää painaa «Palauta ostot» -painiketta sovelluksen asetuksissa. Sen jälkeen asenna sovelluksen uusin versio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macillasi kuin iOS-laitteellasi. Odota minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macillasi automaattisesti.
+Voit myös yrittää painaa «Palauta ostokset» -painiketta sovelluksen asetuksissa. Sen jälkeen asenna sovelluksen uusin versio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macillasi kuin iOS-laitteellasi. Odota minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macillasi automaattisesti.
 
 ## Ostojen palauttaminen uudella laitteella
 
-Palauttaaksesi ostoksen uudella laitteella, käytä vain **Ostot → Palauta ostot** -valikkoa. Näet luettelon ostoistasi. Jos et näe kaikkia ostoksiasi, tarkista, onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
-
-## Kokeile Premiumia ilmaiseksi
-
-Voit päivittää Premium-versioon ilmaiseksi, mutta vain rajoitetuksi ajaksi tätä valikkoa käyttämällä. Katso vain mainos tai kerro ystävillesi tästä sovelluksesta saadaksesi Premium-version ilmaiseksi.
+Palauttaaksesi ostoksen uudella laitteella, käytä vain **Ostokset → Palauta ostokset** -valikkoa. Näet luettelon ostoistasi. Jos et näe kaikkia ostoksiasi, tarkista, onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
 
 ## Ostot
 
@@ -66,7 +62,7 @@ Tiedostonhallinta tukee pääsyä yhdistettyihin pilvipalvelutileihin ja tarjoaa
   {{< ls-card title="" subtitle="Evertag Settings File Manager Screen" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Tiedostojen siirrot
+### Tiedostonsiirtojen verkkotyyppi
 
 Valitse verkkoasetuksesi, kun lataat tiedostoja laitteellesi — vain Wi-Fi tai Wi-Fi ja mobiilidata.
 
@@ -86,17 +82,25 @@ Voit ottaa käyttöön lataukset, vaikka sovellus toimii taustalla. Huomaathan, 
 
 Määrittele oletusarvoinen latauskansiosi tai valitse, että sinulta kysytään joka kerta, mihin tiedostot tallennetaan.
 
-### Näytä täydet tiedostonimet
+### Näytä kaikki tiedostopäätteet
 
 Aktivoi tämä vaihtoehto, jos sinun täytyy nähdä täydelliset tiedostonimet, mukaan lukien laajennukset, tiedostonhallinnassa.
 
-### Tiedostojen esikatselukuvat
+### Verkkotyyppi tiedostojen pikkukuville
 
-Valitse, ladataanko pilvipalveluun tallennettujen tiedostojen esikatselukuvat (ja sallitaanko mobiilidata), avaa välimuistikansio tai poista välimuistissa olevat esikatselukuvat tallennustilan vapauttamiseksi.
+Valitse, ladataanko pilvipalveluun tallennettujen tiedostojen esikatselukuvat vain Wi-Fin kautta vai myös mobiilidatalla.
 
-### Poista väliaikaiset tiedostot
+### Pikkukuvien välimuisti
 
-Tyhjennä sovelluksen välimuistikansio tallennustilan vapauttamiseksi.
+Napauta **Näytä kansiossa** avataksesi kansion, johon välimuistissa olevat esikatselukuvat on tallennettu.
+
+### Pikkukuvien tallennus
+
+Napauta **Poista kaikki** poistaaksesi välimuistissa olevat esikatselukuvat ja vapauttaaksesi tallennustilaa.
+
+### Väliaikaiset tiedostot
+
+Napauta **Poista kaikki** tyhjentääksesi sovelluksen välimuistikansion ja vapauttaaksesi tallennustilaa.
 
 ## Äänitunnistemuokkain
 
@@ -113,7 +117,7 @@ Valitse skaalausmenetelmä (Pieni / Keskikokoinen / Suuri / Erittäin suuri) alb
 ### Tunnisteiden tallennusasetukset
 
 - **ID3v2.4** — Tallenna tunnisteet ID3v2.4-muodossa mahdollisuuksien mukaan. Poista käytöstä, jos vanhemmat soittimet eivät lue tunnisteita oikein, jolloin sovellus käyttää ID3v2.3:a.
-- **Kopiotunnisteet** — Kopioi yleiset metatietokentät tiedoston molempiin tunnisteosuuksiin vanhempien soitinten yhteensopivuuden parantamiseksi.
+- **Kopioi tunnisteet** — Kopioi yleiset metatietokentät tiedoston molempiin tunnisteosuuksiin vanhempien soitinten yhteensopivuuden parantamiseksi.
 
 ### Päivitä online-tiedostot
 
@@ -123,13 +127,13 @@ Hallitse, miten sovellus päivittää yhdistettyyn pilvipalveluun tallennettujen
 
 Päätä, mitä pilvipalvelutiedostojen paikallisesti ladatuille kopioille tapahtuu muokkaamisen jälkeen: poista automaattisesti tai säilytä laitteellasi offline-käyttöä varten.
 
-### Päänaytön painikkeet
+### Painikkeet päänäytössä
 
 Valitse, mitkä toiminnot näkyvät äänitunnistemuokkaimen päänäytöllä (Automaattinen tunnisteiden haku, Manuaalinen tunnisteiden haku, Etsi albumin kansitaidetta, Tallenna albumin kansitaide, Normalisoi koodaus, Poista äänitunnisteet) ja ovatko **Näytä laajennetut tunnisteet** ja **Muokkaa tiedostoja samanaikaisesti** aina oletusarvoisesti päällä.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-Tässä osiossa voit aktivoida WiFi Drive -ominaisuuden, jonka avulla voit siirtää tiedostoja tietokoneeltasi tälle laitteelle työpöytäselaimen kautta. Meillä on yksityiskohtaiset ohjeet WiFi Driven käyttöön [täällä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Tässä osiossa voit aktivoida Wi-Fi Drive -ominaisuuden, jonka avulla voit siirtää tiedostoja tietokoneeltasi tälle laitteelle työpöytäselaimen kautta. Meillä on yksityiskohtaiset ohjeet Wi-Fi Driven käyttöön [täällä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personointi
 
@@ -139,10 +143,6 @@ Tässä osiossa voit mukauttaa käyttöliittymäasetuksia mieltymystesi mukaan.
   {{< ls-card title="" subtitle="Evertag Settings Personalization Screen" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Sovelluksen kuvake
-
-Valitse vaihtoehtoinen Koti-näytön/Dockin kuvake sovellukselle, tai pidä oletusarvo. Jotkin vaihtoehtoiset kuvakkeet ovat osa Premium-personointiin liittyviä ominaisuuksia.
-
 ### Värijärjestelmä
 
 Mukauta käyttöliittymän teemaa ja ota tumma tila käyttöön täällä. Kun oletusarvoinen asetus on valittu, sovellus mukauttaa värijärjestelmänsä laitteesi ulkonäköasetusten perusteella.
@@ -151,23 +151,11 @@ Mukauta käyttöliittymän teemaa ja ota tumma tila käyttöön täällä. Kun o
 
 Mukauta luettelossa olevien kohteiden näyttötapaa, mikä on erityisen hyödyllistä pienemmillä näytöillä varustetuille laitteille. Voit valita, pitäisikö sovelluksen säätää automaattisesti korkeutta sisällön perusteella vai näyttää pienempiä kuvakkeita luettelosoluissa tekstin enemmän tilan tarjoamiseksi.
 
-### Sisällön latausraja
-
-Aseta kohteiden enimmäismäärä, jonka sovellus lataa per sivu kansiossa (100, 500, 1000, 5000 tai ei rajaa). Sivutus pitää kansioiden latauksen nopeana; poista raja käytöstä, jos haluat ladata kaiken kerralla.
-
-### Päävalikon tyyli (iPad ja Mac)
-
-iPadilla ja Macilla valitse yksinkertaisen päävalikon tai laajennettavan ryhmitellyn valikon väliltä sivupalkissa.
-
-### Paikallisten tiedostojen näytön tyyli
-
-Valitse yksinkertainen tai ryhmitelty asettelu Paikalliset tiedostot -näytölle.
-
 ### Kontekstivalikon tyyli
 
 Valitse tyyli kontekstivalikolta, joka näkyy, kun napautat «Lisää toimintoja» -painiketta — järjestelmävalikko tai sovelluksen mukautettu alapaneeli.
 
-## Ikkunaasetukset (iPad ja Mac)
+## Ikkuna (iPad ja Mac)
 
 iPadilla ja Macilla päätä, pitäisikö näytön pysyä aktiivisena sovellusta käyttäessäsi, ja konfiguroi muut ikkunatason asetukset.
 
@@ -191,7 +179,7 @@ Onko sinulla palautetta tai tarvitsetko apua? Lähetä palautteesi tukitiimillem
 
 Jaa tämä sovellus ystävillesi ja levitä sanaa.
 
-## Tutustu lisää sovelluksiin
+## Hanki lisää sovelluksia
 
 Tutki muita sovelluksiamme ja löydä lisää kokoelmastamme.
 

@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic, yerel Müzik uygulamasına çok benzeyen sezgisel bir kullanıcı arayüzü sunar. Onu birçok popüler müzik uygulamasından ayıran şey, kullanıcılara ses dosyalarını düzenleme ve bunları bulut depolama alanına sorunsuzca aktarma ve buradan alma gücü veren yerleşik dosya yöneticisidir.
 
-Evermusic'in işlevselliği iki farklı bileşene ayrılmıştır: "Müzik Kütüphanesi" ve "Çalma Listeleri" sekmeleri aracılığıyla erişilebilen Müzik Kütüphanesi ve "Bağlantılar" ve "Yerel Dosyalar" sekmeleri altında bulunan Dosyalar bölümü.
+Evermusic'in işlevselliği iki farklı bileşene ayrılmıştır: "Kütüphane" ve "Çalma Listeleri" sekmeleri aracılığıyla erişilebilen Müzik Kütüphanesi ve "Bağlantılar" ve "Yerel Dosyalar" sekmeleri altında bulunan Dosyalar bölümü.
 
 ## Bölümler
 
@@ -40,7 +40,7 @@ Yerel dosyalar bölümü iki kategoriye ayrılmıştır: Uygulamadaki Dosyalar, 
 
 **Ayarlar:** Çapraz geçiş oynatma, müzik kütüphanesi senkronizasyonu, oynatıcı önbelleği, albüm resmi önbelleği, kullanıcı arayüzü ve yerelleştirme gibi popüler seçenekler dahil uygulama ayarlarını değiştirin.
 
-**Hızlı Erişim:** Favori ve son çalınan parçalarınıza ve dosyalarınıza sorunsuzca gidin. Mac ve iPad kullanıcıları için özel bir bölüm mevcutken, iPhone kullanıcıları bunları ekranın üst kısmındaki 'Yerel Dosyalar', 'Bağlantılar' ve 'Müzik Kütüphanesi' bölümlerinde rahatça bulabilir.
+**Hızlı Erişim:** Favori ve son çalınan parçalarınıza ve dosyalarınıza sorunsuzca gidin. Mac ve iPad kullanıcıları için özel bir bölüm mevcutken, iPhone kullanıcıları bunları ekranın üst kısmındaki 'Yerel Dosyalar', 'Bağlantılar' ve 'Kütüphane' bölümlerinde rahatça bulabilir.
 
 ## iPhone'da Mini Oynatıcı
 
@@ -106,7 +106,7 @@ Uygulamamız, her bileşenin iyi tasarlanmış bir etikete ve açıklamaya sahip
 ### VoiceOver ile bir çalma listesinde parça konumunu ayarlamak için
 
 1. Bir çalma listesi açın ve "Daha Fazla" düğmesine dokunun.
-2. "Şarkı Sırasını Değiştir" öğesini seçin. Görünüm düzenleme moduna geçecektir.
+2. "Şarkıların Sırasını Değiştir" öğesini seçin. Görünüm düzenleme moduna geçecektir.
 3. Odak vermek için parça başlığının yanındaki yeniden sıralama göstergesi simgesine dokunun.
 4. Yeniden sıralama göstergesi simgesine hızlıca çift dokunun. İkinci dokunuşta parmağınızı bırakmayın — hücrenin taşınmaya hazır olduğunu belirten bir ses duyuncaya kadar tutun.
 5. Artık hücreyi yeni bir konuma taşıyabilirsiniz.
@@ -119,7 +119,7 @@ Evermusic, her Apple platformunda uygulamanın temel bölümlerini gösteren dö
 
 - **Şimdi Oynatılıyor** — mevcut parça kapağı, başlık, sanatçı ve canlı oynatma kontrolleri (oynat/duraklat, sonraki, önceki). Kuyruk ilerledikçe gerçek zamanlı olarak güncellenir.
 - **Favoriler** — bir bakışta yıldız işaretli şarkılarınız. Oynatıcıda doğrudan açmak için bir girdiye dokunun.
-- **Sözler** — şu anda çalan parçanın sözleri (gömülü veya LRC), daha büyük boyutlarda satır satır kaydırma.
+- **Şarkı Sözleri** — şu anda çalan parçanın sözleri (gömülü veya LRC), daha büyük boyutlarda satır satır kaydırma.
 - **Son Çalınan** — tek dokunuşla devam ettirme ile en son çaldığınız şarkılara hızlı erişim.
 
 Dört widget'ın tamamı, Küçük, Orta ve Büyük boyutlarda mevcuttur, böylece ekranınıza uyan düzeni seçebilirsiniz.
@@ -187,21 +187,21 @@ CarPlay kullanıcı arayüzü, Apple'ın araba için ayarladığı bir düzende 
 - **Yerel Dosyalar** — uygulamanın Belgeler dizinindeki klasörler ve Çevrimdışı Klasörleriniz.
 - **Bağlantılar** — park halindeyken Google Drive, Dropbox, iCloud Drive, MEGA, Synology veya başka herhangi bir kaynaktan doğrudan bir şarkı seçebilmeniz için bağlı bulut hesaplarınız.
 
-Her parça, Evermusic'in tam ses motoruyla çalınır — **10 bantlı ekolayzer**, **çapraz geçiş**, **kesintisiz oynatma**, **mekansal ses** ve **oynatma hızı kontrolü** dahil — böylece arabada duyduğunuz müzik telefonunuzdakiyle aynı şekilde duyulur, ek kurulum gerektirmez.
+Her parça, Evermusic'in tam ses motoruyla çalınır — **10 bantlı ekolayzer**, **çapraz geçiş**, **boşluksuz çalma**, **uzamsal ses** ve **oynatma hızı kontrolü** dahil — böylece arabada duyduğunuz müzik telefonunuzdakiyle aynı şekilde duyulur, ek kurulum gerektirmez.
 
 ### Şimdi Oynatılıyor şablonu
 
-Standart CarPlay **Şimdi Oynatılıyor** şablonu, her sürücünün beklediği direksiyon dostu kontrolleri size sunar: büyük kapak, Oynat / Duraklat, Önceki / Sonraki, kaydırma çubuğu ve **Sıradaki** kuyruğu. Ayrıca, gözlerinizi yoldan ayırmadan parçaları yıldızlayabilmek için **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Kilit Ekranında Oynatma Kontrolleri** bölümünde Kilit Ekranı / CarPlay eylem seti için Yer İşareti Ekle ve Favorilere Ekle seçeneklerini de etkinleştirebilirsiniz.
+Standart CarPlay **Şimdi Oynatılıyor** şablonu, her sürücünün beklediği direksiyon dostu kontrolleri size sunar: büyük kapak, Oynat / Duraklat, Önceki / Sonraki, kaydırma çubuğu ve **Sıradaki** kuyruğu. Ayrıca, gözlerinizi yoldan ayırmadan parçaları yıldızlayabilmek için **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Kilit Ekranındaki Oynatma Kontrolleri** bölümünde Kilit Ekranı / CarPlay eylem seti için Yer İşareti Ekle ve Favorilere Ekle seçeneklerini de etkinleştirebilirsiniz.
 
 ### Güvenli sürüş ipuçları
 
 CarPlay, dikkatinizi yolda tutmak için tasarlanmıştır — ve Evermusic aynı ilkeleri izler. Güvende kalmak için şu alışkanlıkları kullanın:
 
 - **Çalma listelerini evde önceden oluşturun.** Yolda düzinelerce albüme göz atmak dikkati dağıtır. Önceden birkaç "sürüş" çalma listesi oluşturun ve tünellerde ve kırsal alanlarda hücre sinyali olmadan bile çalınması için her birinde **Çevrimdışı modu** etkinleştirin.
-- **"Bağlanıldığında oynatmayı duraklat"ı etkinleştirin** **Ayarlar → CarPlay → Bağlanıldığında oynatmayı duraklat** bölümünde. Bu, CarPlay bağlandığı anda Evermusic'i durdurur, böylece kulaklık seviyesinden ani bir yüksek sesle karşılaşmazsınız.
+- **"Cihaz bağlandığında sürdür" seçeneğini kapalı tutun** (**Ayarlar → Ses Oynatıcı → Genel**; varsayılan olarak kapalıdır). Böylece Evermusic, CarPlay bağlandığı anda oynatmayı otomatik olarak sürdürmez ve kulaklık seviyesinden ani bir yüksek sesle karşılaşmazsınız.
 - **Ses kontrolünü kullanın.** Direksiyonunuzdaki **ses komut** düğmesine basın veya *"Hey Siri, Evermusic'te sürüş çalma listemi çal"* deyin — Siri Intents desteği, ekrana dokunmadan oynatmayı başlatabileceğiniz, parçaları atlayabileceğiniz ve sesi ayarlayabileceğiniz anlamına gelir.
 - **CarPlay kontrol paneline bir Şimdi Oynatılıyor widget'ı sabitleyin** (yukarıdaki bölüme bakın), böylece duraklatmak veya atlamak için tam uygulamayı açmanıza gerek kalmaz — çoğu eylem kontrol panelinden tek dokunuşla erişilebilir.
-- **Meta veri okuyucu hızını düşürün**. Büyük bir kütüphaneyle mobil veri kullanıyorsanız, uygulamanın sürüş sırasında arka planda binlerce bulut isteği çekmemesi için **Ayarlar → Müzik Kütüphanesi → Meta Veri Okuma** seçeneğini **Mevcut Şarkı** olarak ayarlayın.
+- **Meta veri okuyucu hızını düşürün**. Büyük bir kütüphaneyle mobil veri kullanıyorsanız, uygulamanın sürüş sırasında arka planda binlerce bulut isteği çekmemesi için **Ayarlar → Kütüphane → Meta Veri Taraması → Okuma Modu** seçeneğini **Mevcut Şarkı** olarak ayarlayın.
 - **CarPlay'de görüntüleri devre dışı bırakın** kütüphaneniz çok büyük olduğunda. **Ayarlar → CarPlay → Görüntüleri Göster → Kapalı** seçeneği, listelerinizi daha yavaş ünitelerde hızlı tutar ve görsel karmaşıklığı azaltır.
 - **Sürüş sırasında Sözler widget'ını okumayın.** Kırmızı ışıkta veya yolcuyla güvenlidir, ancak aksi takdirde dikkatinizi yolda tutun ve bunun yerine dinleyin.
 

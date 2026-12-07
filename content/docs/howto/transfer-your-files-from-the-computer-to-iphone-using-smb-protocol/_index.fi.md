@@ -65,12 +65,12 @@ Seuraa näitä vaiheita mahdollistaaksesi saumattoman pääsyn tietokoneesi ja i
 
 *Jos tietokoneesi näkyy "Saatavilla olevat laitteet" -osiossa:*
 
-Jos tietokoneesi on näkyvissä "Saatavilla olevat laitteet" -osiossa ja valitsit "Kaikki: Vain luku" edellisessä vaiheessa, napauta yksinkertaisesti tietokonettasi ja se yhdistyy automaattisesti.
+Jos tietokoneesi on näkyvissä, kun napautat "Saatavilla olevat laitteet" "Paikallinen verkko" -osiossa, ja valitsit "Kaikki: Vain luku" edellisessä vaiheessa, napauta yksinkertaisesti tietokonettasi ja se yhdistyy automaattisesti.
 
 *Jos tietokoneesi ei näy automaattisesti:*
 
-1. Napauta "Yhdistä pilvipalvelu".
-2. Valitse "SMB" "Yhdistä pilvipalvelu" -ruudussa.
+1. Napauta "Yhdistä pilvitallennus".
+2. Valitse "SMB" "Yhdistä pilvitallennus" -ruudussa.
 
    
 {{< figure
@@ -98,7 +98,7 @@ Jos tietokoneesi on näkyvissä "Saatavilla olevat laitteet" -osiossa ja valitsi
   width="400"
 >}}
 
-6. Kun olet yhdistänyt tietokoneesi SMB-protokollalla, se näkyy "Pilvipalvelut"-osiossa "Yhteydet"-ruudussa.
+6. Kun olet yhdistänyt tietokoneesi SMB-protokollalla, se näkyy "Pilvitallennus"-osiossa "Yhteydet"-ruudussa.
 7. Avaa yhdistetty palvelu ja siirry haluttuun kansioon.
 
   {{< figure
@@ -126,8 +126,8 @@ Joskus saatat kohdata ongelmia kansioiden kanssa, jotka sisältävät erikoismer
 
 2. **Järjestelmän tiedostojen avausvalikon käyttö:**  
    • Siirry kohtaan "Paikalliset tiedostot".  
-   • Vieritä alas "Tiedostot tällä laitteella" -osioon.  
-   • Napauta "Avaa tiedostoja..." tai "Avaa kansioita...".  
+   • Vieritä alas "Tämän laitteen tiedostot" -osioon.  
+   • Napauta "Avaa tiedostot..." tai "Avaa kansiot...".  
    • Etsi palvelimesi ja valitse tarvitsemasi tiedostot tai kansiot.  
    • Napauta "Avaa" vahvistaaksesi valintasi.
 

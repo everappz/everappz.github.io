@@ -83,7 +83,7 @@ Scan papirdokumenter med dit kamera. Everdisk **finder kanterne af sig selv**, r
 
 Oveni det har Everdisk et komplet sæt **PDF-værktøjer**:
 
-- **Komprimer** formindsker en PDF, med en anslået størrelse vist, før du gemmer.
+- **Komprimér** formindsker en PDF, med en anslået størrelse vist, før du gemmer.
 - **Tekstgenkendelse (OCR)** gør en scanning til en søgbar PDF eller eksporterer teksten til en `.txt`-fil.
 - **Adgangskode** indstiller, ændrer eller fjerner den adgangskode, der kræves for at åbne en PDF.
 - **Tilladelser** viser, hvad PDF'en tillader (udskrivning, kopiering og mere).

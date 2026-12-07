@@ -28,11 +28,11 @@ Que vous utilisiez un iPhone, un iPad ou le mode fenêtre compact sur un Mac, to
 
 - **Récents** — Evervideo s'ouvre ici par défaut. Une liste de chaque vidéo récemment regardée, avec miniature et progression de lecture par fichier, pour reprendre l'une d'elles en un tap.
 - **Favoris** — chaque vidéo et dossier que vous avez marqué comme favori, avec des actions rapides sur chaque élément.
-- **Médiathèque** — votre médiathèque, regroupée par Albums, Genres, Listes de lecture, Récents et Favoris. Vous pouvez également parcourir les vidéos de la bibliothèque Photos (Toutes les vidéos, Courtes, Moyennes, Longues, Enregistrements d'écran, et vos Albums Photos) et la bibliothèque Musique (Albums, Genres, Listes de lecture).
-- **Listes de lecture** — gérez toutes vos listes de lecture vidéo en un seul endroit : créez, renommez, modifiez la couverture, réorganisez, activez le mode hors ligne, importez des fichiers M3U / M3U8 / CUE, et exportez vers M3U / CSV / TXT.
+- **Bibliothèque** — votre médiathèque, regroupée par Albums, Genres, Playlists, Récents et Favoris. Vous pouvez également parcourir les vidéos de la bibliothèque Photos (Toutes les vidéos, Courtes, Moyennes, Longues, Enregistrements d'écran, et vos Albums Photos) et la bibliothèque Musique (Albums, Genres, Playlists).
+- **Playlists** — gérez toutes vos listes de lecture vidéo en un seul endroit : créez, renommez, modifiez la couverture, réorganisez, activez le mode hors ligne, importez des fichiers M3U / M3U8 / CUE, et exportez vers M3U / CSV / TXT.
 - **Fichiers** — le gestionnaire de fichiers tout-en-un. L'onglet Fichiers combine ce que la plupart des applications sépareraient en « Connexions » et « Fichiers locaux » : stockage cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk, et bien d'autres), partages NAS via SMB / WebDAV / FTP / SFTP / NFS / DLNA, serveurs multimédias auto-hébergés (Plex, Jellyfin, Emby, Subsonic, Navidrome), flux RTSP de caméras IP, stockage objet compatible S3, votre dossier Documents, fichiers sur cet iPhone / iPad / Mac, la file des transferts, et la section Appareils disponibles. Une icône Transferts (flèches tournantes) dans le coin supérieur gauche donne un accès instantané aux téléchargements et envois actifs.
-- **Paramètres** — modifiez les paramètres de l'application : lecteur multimédia (Picture-in-Picture, décodeur matériel, égaliseur vidéo, mise à l'échelle vidéo, rotation), audio (égaliseur, taux d'échantillonnage, canaux, tampon IO), sous-titres (piste primaire / secondaire, police, fichier externe), médiathèque, gestionnaire de fichiers, widgets d'écran d'accueil, personnalisation, langue, code d'accès, et sauvegarde & restauration.
-- **Accès rapide** — situé en haut des écrans Fichiers et Médiathèque pour un accès rapide aux récents et favoris dans chaque contexte.
+- **Paramètres** — modifiez les paramètres de l'application : lecteur multimédia (égaliseur vidéo, mise à l'échelle vidéo, rotation, mode d'affichage), audio (égaliseur, taux d'échantillonnage, canaux, tampon IO), sous-titres (piste de sous-titres, fichier de sous-titres, taille de police), médiathèque, gestionnaire de fichiers, widgets d'écran d'accueil, personnalisation, langue, code d'accès, et sauvegarde & restauration.
+- **Accès rapide** — situé en haut des écrans Fichiers et Bibliothèque pour un accès rapide aux récents et favoris dans chaque contexte.
 
 ## Le lecteur multimédia compact
 
@@ -42,15 +42,15 @@ Cela signifie que vous pouvez continuer à regarder une vidéo tout en parcouran
 
 Sur macOS, le lecteur compact peut également être détaché en tant que fenêtre mini-lecteur flottante séparée qui reste au-dessus de toutes les autres applications que vous utilisez — parfait pour les tutoriels, les conférences ou avoir un film de côté pendant que vous travaillez.
 
-## Picture-in-Picture (PiP)
+## Image dans l'image (PiP)
 
-Sur iPhone et iPad, Evervideo prend entièrement en charge Picture-in-Picture (PiP), donc lorsque vous passez à une autre application, la vidéo continue de se lire dans une fenêtre flottante mobile. Appuyez sur l'icône PiP sur le lecteur plein écran pour entrer manuellement en mode PiP ; faites glisser la fenêtre flottante dans n'importe quel coin ; pincez pour redimensionner ; appuyez une fois pour afficher les contrôles de base lecture / pause / saut ; et appuyez sur le petit bouton d'agrandissement pour revenir à Evervideo complet.
+Sur iPhone et iPad, Evervideo prend entièrement en charge le mode Image dans l'image (PiP), donc lorsque vous passez à une autre application, la vidéo continue de se lire dans une fenêtre flottante mobile. Appuyez sur l'icône PiP sur le lecteur plein écran pour entrer manuellement en mode PiP ; faites glisser la fenêtre flottante dans n'importe quel coin ; pincez pour redimensionner ; appuyez une fois pour afficher les contrôles de base lecture / pause / saut ; et appuyez sur le petit bouton d'agrandissement pour revenir à Evervideo complet.
 
 PiP fonctionne avec tous les formats vidéo qu'Evervideo lit, y compris les fichiers diffusés depuis le cloud et les flux RTSP, et continue de fonctionner pendant que votre téléphone est verrouillé.
 
 ## Plus d'actions
 
-Pratiquement chaque élément de contenu à l'écran possède un bouton Plus d'actions (l'icône à trois points « ⋯ »). Appuyez dessus pour ouvrir un menu contextuel avec toutes les actions disponibles pour cet élément — lire ensuite, lire plus tard, ajouter à la liste de lecture, ajouter aux favoris, modifier les tags, télécharger, partager, renommer, déplacer, et bien plus. Les longues listes défilent verticalement pour que vous puissiez accéder aux actions moins courantes sans encombrer l'interface principale.
+Pratiquement chaque élément de contenu à l'écran possède un bouton Plus d'actions (l'icône à trois points « ⋯ »). Appuyez dessus pour ouvrir un menu contextuel avec toutes les actions disponibles pour cet élément — lire ensuite, lire plus tard, ajouter à la liste de lecture, ajouter aux favoris, télécharger, partager, renommer, déplacer, et bien plus. Les longues listes défilent verticalement pour que vous puissiez accéder aux actions moins courantes sans encombrer l'interface principale.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Plus d'actions des favoris Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -60,10 +60,10 @@ Pratiquement chaque élément de contenu à l'écran possède un bouton Plus d'a
 
 La barre d'outils supérieure, située juste en dessous de la barre de navigation, fournit un accès rapide aux actions les plus courantes par écran. Vous pouvez l'afficher ou la masquer avec un simple geste de balayage vers le bas.
 
-- **Recherche** — commencer une recherche dans l'écran actuel (dossier, liste de lecture, album, genre, bibliothèque ou file).
-- **Continuer la lecture** — Evervideo peut restaurer l'état du lecteur et la dernière position pour le répertoire, l'album, le genre ou la liste de lecture actuel. Cette option apparaît lorsque **Enregistrer l'état du lecteur** est activé dans les paramètres.
-- **Tout lire** — ajoute chaque vidéo de la page actuelle à la file du lecteur, en préservant l'ordre de tri actuel.
-- **Tout mélanger** — ajoute chaque vidéo de la page actuelle à la file du lecteur, mélangée. Idéal pour redécouvrir un long album oublié de clips.
+- **Rechercher** — commencer une recherche dans l'écran actuel (dossier, liste de lecture, album, genre, bibliothèque ou file).
+- **Continuer la lecture** — Evervideo peut restaurer l'état du lecteur et la dernière position pour le répertoire, l'album, le genre ou la liste de lecture actuel. Cette option apparaît lorsque **Enregistrer la file d’attente de lecture** est activé dans les paramètres.
+- **Lire tout** — ajoute chaque vidéo de la page actuelle à la file du lecteur, en préservant l'ordre de tri actuel.
+- **Tout lire en aléatoire** — ajoute chaque vidéo de la page actuelle à la file du lecteur, mélangée. Idéal pour redécouvrir un long album oublié de clips.
 
 ## Menu contextuel
 
@@ -111,7 +111,7 @@ Evervideo est entièrement accessible avec **VoiceOver** : chaque composant a un
 ### Ajuster la position de la piste dans une liste de lecture avec VoiceOver
 
 1. Ouvrez une liste de lecture et appuyez sur le bouton **Plus**.
-2. Sélectionnez **Réorganiser les chansons**. La liste passe en mode d'édition.
+2. Sélectionnez **Changer l'ordre des fichiers**. La liste passe en mode d'édition.
 3. Appuyez sur l'icône de réorganisation près du titre de la piste pour lui donner le focus.
 4. **Double-appuyez** sur l'indicateur de réorganisation. Au second tap, ne relâchez pas votre doigt — maintenez-le jusqu'à entendre un son indiquant que la cellule est prête à être déplacée.
 5. Vous pouvez maintenant déplacer la cellule vers sa nouvelle position.

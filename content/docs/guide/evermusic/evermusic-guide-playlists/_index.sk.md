@@ -1,5 +1,5 @@
 ---
-title: "Prehrávače"
+title: "Zoznamy skladieb"
 date: 2020-01-01
 description: "Naučte sa vytvárať, importovať, prispôsobovať a spravovať prehrávače v Evermusic. Obsahuje podrobné kroky na úpravu, zoradenie, offline režim a dostupnosť."
 keywords: [
@@ -22,20 +22,20 @@ Sekcia Prehrávače vám poskytuje nástroje na organizovanie vašich skladieb d
 
 ## Vytvorenie Prehrávača
 
-Ak chcete vytvoriť nový prehrávač, klepnite na tlačidlo "+" alebo tlačidlo "..." v pravom hornom rohu navigačnej lišty, vyberte "Nový prehrávač" a priraďte mu názov. Po pomenovaní klepnite na "Uložiť".
+Ak chcete vytvoriť nový prehrávač, klepnite na tlačidlo "+" alebo tlačidlo "..." v pravom hornom rohu navigačnej lišty, vyberte "Nový zoznam skladieb" a priraďte mu názov. Po pomenovaní klepnite na "Uložiť".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vytvorenie nového prehrávača" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-add-new.webp" >}}
 {{< /cards >}}
 
-Tým sa zobrazí dialóg "Pridať skladby", kde môžete vybrať, ktoré skladby pridať do nového prehrávača. Skladby sú kategorizované podľa typu zdroja a máte niekoľko možností:
+Tým sa zobrazí dialóg "Pridať piesne", kde môžete vybrať, ktoré skladby pridať do nového prehrávača. Skladby sú kategorizované podľa typu zdroja a máte niekoľko možností:
 
 - **Knižnica**: Skladby z hudobnej knižnice.
 - **Súbory v tejto aplikácii**: Zvukové súbory uložené v adresári Dokumenty aplikácie.
 - **Súbory na tomto iPhone/iPad/Mac**: Zvukové súbory umiestnené v iných priečinkoch na vašom zariadení, mimo aplikácie.
 - **Pripojenia**: Online súbory uložené v pripojených cloudových úložných službách.
 
-Štandardne môžete pridať skladbu do prehrávača iba raz. Ak chcete povoliť duplicitné skladby v prehrávači, povoľte túto funkciu v nastaveniach aplikácie - Hudobná knižnica - Prehrávače - Duplikáty v prehrávači - Povoliť.
+Štandardne môžete pridať skladbu do prehrávača iba raz. Ak chcete povoliť duplicitné skladby v prehrávači, povoľte túto funkciu v nastaveniach aplikácie - Knižnica - Zoznamy skladieb - Duplicitné položky v zozname skladieb - Povoliť.
 
 ## Import Prehrávača
 
@@ -76,15 +76,15 @@ Keď otvoríte prehrávač, zobrazí sa "Obrazovka detailu prehrávača". Na tej
 K akciám prehrávača môžete pristupovať klepnutím na tlačidlo "..." pri názve prehrávača. Tu sú dostupné akcie:
 
 - **Prehrať všetko:** Pridá skladby prehrávača do novej fronty prehrávača.
-- **Prehrať ďalej:** Pridá skladby prehrávača na vrchol existujúcej fronty prehrávača.
+- **Prehrať ako ďalšie:** Pridá skladby prehrávača na vrchol existujúcej fronty prehrávača.
 - **Prehrať neskôr:** Pridá skladby prehrávača na spodok existujúcej fronty prehrávača.
 - **Upraviť obrázok:** Upravte obrázok artwork prehrávača.
 - **Povoliť offline režim:** Povolí offline režim pre prehrávač. V tomto scenári sa budú automaticky sťahovať existujúce aj nové skladby. Viac si prečítajte o offline režime [tu](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Exportovať zoznam skladieb:** Tento prehrávač môžete exportovať do rôznych formátov ako je opísané [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Exportovať zoznam:** Tento prehrávač môžete exportovať do rôznych formátov ako je opísané [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Pridať do archívu:** Tento prehrávač môžete archivovať vrátane súboru m3u, obalu albumu a všetkých skladieb ako je opísané [tu](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Pridať skladby:** Pridajte ďalšie skladby do aktuálneho prehrávača.
+- **Pridať piesne:** Pridajte ďalšie skladby do aktuálneho prehrávača.
 - **Premenovať:** Premenujte prehrávač.
-- **Odstrániť prehrávač:** Odstráňte prehrávač z Hudobnej knižnice. Upozorňujeme, že túto akciu nemožno vrátiť späť.
+- **Odstrániť zoznam skladieb:** Odstráňte prehrávač z Hudobnej knižnice. Upozorňujeme, že túto akciu nemožno vrátiť späť.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ponuka Ďalšie akcie pre prehrávač" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-more-actions-for-separate-playlist.webp" >}}
@@ -95,18 +95,18 @@ K akciám prehrávača môžete pristupovať klepnutím na tlačidlo "..." pri n
 K akciám prehrávača môžete pristupovať klepnutím na tlačidlo "..." v pravom hornom rohu. Tu sú dostupné akcie:
 
 - **Vybrať:** Aktivuje režim výberu skladieb, užitočný na mazanie viacerých skladieb z prehrávača alebo zmenu ich poradia.
-- **Prehrať ďalej:** Pridá skladby prehrávača na vrchol existujúcej fronty prehrávača.
+- **Prehrať ako ďalšie:** Pridá skladby prehrávača na vrchol existujúcej fronty prehrávača.
 - **Prehrať neskôr:** Pridá skladby prehrávača na spodok existujúcej fronty prehrávača.
-- **Pridať skladby:** Pridajte nové skladby do prehrávača.
-- **Preusporiadať skladby:** Manuálne zmeňte poradie skladieb v prehrávači pomocou ťahania a ukladania.
+- **Pridať piesne:** Pridajte nové skladby do prehrávača.
+- **Zmeniť poradie skladieb:** Manuálne zmeňte poradie skladieb v prehrávači pomocou ťahania a ukladania.
 - **Premenovať:** Premenujte aktuálny prehrávač.
 - **Upraviť obrázok:** Upravte obrázok artwork albumu pre aktuálny prehrávač.
-- **Exportovať zoznam skladieb:** Exportujte tento prehrávač do rôznych formátov. Viac si môžete prečítať [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Exportovať zoznam:** Exportujte tento prehrávač do rôznych formátov. Viac si môžete prečítať [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Pridať do archívu:** Zabaľte aktuálny prehrávač vrátane všetkých skladieb a súboru m3u. Viac si môžete prečítať [tu](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Zoradiť:** Zmeňte poradie skladieb v prehrávači. Možnosti zoradenia zahŕňajú "Názov skladby", "Číslo skladby", "Album", "Interpret", "Interpret albumu", "Žáner", "Skladateľ", "Hodnotenie", "Rok", "Takty za minútu", "Trvanie", "Názov súboru", "Dátum úpravy súboru", "Dátum vytvorenia súboru" a "Manuálne". Možnosť zoradenia "Manuálne" umožňuje manuálne preusporiadanie skladieb pomocou ťahania a ukladania.
+- **Zoradiť:** Zmeňte poradie skladieb v prehrávači. Možnosti zoradenia zahŕňajú "Názov skladby", "Číslo skladby", "Album", "Umelec", "Interpret albumu", "Žáner", "Skladateľ", "Hodnotenie", "Rok", "Takty za minútu", "Trvanie", "Názov súboru", "Dátum úpravy súboru", "Dátum vytvorenia súboru" a "Manuálny". Možnosť zoradenia "Manuálny" umožňuje manuálne preusporiadanie skladieb pomocou ťahania a ukladania.
 - **Hľadať:** Vyhľadajte konkrétnu skladbu v aktuálnom prehrávači.
 - **Mriežka/Zoznam:** Zmeňte prezentáciu rozloženia obrazovky.
-- **Odstrániť prehrávač:** Odstráňte prehrávač z Hudobnej knižnice. Táto akcia dôležite nevymaže skladby z vášho úložiska a nemožno ju vrátiť späť.
+- **Odstrániť zoznam skladieb:** Odstráňte prehrávač z Hudobnej knižnice. Táto akcia dôležite nevymaže skladby z vášho úložiska a nemožno ju vrátiť späť.
 
 ## Zmena Poradia Skladieb v Prehrávači
 
@@ -122,11 +122,11 @@ Ak chcete zmeniť obrázok obalu prehrávača, klepnite na tlačidlo "..." v pra
 
 ## Pridávanie Skladieb do Prehrávača
 
-Otvorte prehrávač a klepnite na tlačidlo "..." v pravom hornom rohu, potom vyberte "Pridať skladby" na otvorenie dialógu. Vyberte skladby, ktoré chcete pridať, a potvrďte zmeny klepnutím na "Hotovo".
+Otvorte prehrávač a klepnite na tlačidlo "..." v pravom hornom rohu, potom vyberte "Pridať piesne" na otvorenie dialógu. Vyberte skladby, ktoré chcete pridať, a potvrďte zmeny klepnutím na "Hotovo".
 
 ## Mazanie Viacerých Skladieb z Prehrávača
 
-Otvorte prehrávač, klepnite na tlačidlo "..." v pravom hornom rohu a vyberte "Vybrať" na vstup do režimu výberu. Vyberte skladby, ktoré chcete odstrániť, a klepnite na tlačidlo "Odstrániť z prehrávača" v spodnej časti obrazovky. Potvrďte zmeny klepnutím na "Hotovo".
+Otvorte prehrávač, klepnite na tlačidlo "..." v pravom hornom rohu a vyberte "Vybrať" na vstup do režimu výberu. Vyberte skladby, ktoré chcete odstrániť, a klepnite na tlačidlo "Odstrániť zo zoznamu skladieb" v spodnej časti obrazovky. Potvrďte zmeny klepnutím na "Hotovo".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Režim výberu vo vnútri prehrávača" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-selection-mode-in-playlist-details-screen.webp" >}}
@@ -140,18 +140,18 @@ Každá skladba v prehrávači má zoznam akcií prístupných klepnutím na tla
   {{< ls-card title="" subtitle="Ponuka možností skladby v prehrávači" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-track-options.webp" >}}
 {{< /cards >}}
 
-- **Prehrať ďalej:** Pridá skladbu na vrchol fronty prehrávača.
+- **Prehrať ako ďalšie:** Pridá skladbu na vrchol fronty prehrávača.
 - **Prehrať neskôr:** Pridá skladbu na spodok fronty prehrávača.
-- **Pridať do prehrávača:** Pridá skladbu do prehrávača.
-- **Pridať k obľúbeným:** Označí skladbu ako obľúbenú pre rýchly prístup.
-- **Stiahnuť:** Sprístupní skladbu offline. Zobrazí sa vo fronte prenosu a na karte "Lokálne súbory" v sekcii "Stiahnutá hudba" Hudobnej knižnice.
-- **Upraviť zvukové tagy:** Otvorí vstavaný editor tagov na zmenu metadát skladby.
+- **Pridať do zoznamu skladieb:** Pridá skladbu do zoznamu skladieb.
+- **Pridať medzi obľúbené:** Označí skladbu ako obľúbenú pre rýchly prístup.
+- **Stiahnuť:** Sprístupní skladbu offline. Zobrazí sa vo fronte prenosu, na karte "Miestne súbory" a v sekcii "Miestne súbory" Knižnice.
+- **Upraviť audio značky:** Otvorí vstavaný editor tagov na zmenu metadát skladby.
 - **Otvoriť v:** Exportuje skladbu a otvorí ju v inej aplikácii.
 - **Zobraziť v priečinku:** Ukáže priečinok, kde sa nachádza zvukový súbor.
 - **Zobraziť vo Finderi:** Pre súbory importované z Macu táto akcia ukáže priečinok, kde sa zvukový súbor nachádza na vašom počítači Mac.
-- **Odstrániť z prehrávača:** Odstráni skladbu z prehrávača.
-- **Odstrániť z cloudovej služby:** Odstráni skladbu z prehrávača a príslušnej cloudovej služby. Upozorňujeme, že túto akciu nemožno vrátiť späť.
-- **Odstrániť z hudobnej knižnice:** Odstráni skladbu z hudobnej knižnice a súbor v úložisku zostane nedotknutý.
+- **Odstrániť zo zoznamu skladieb:** Odstráni skladbu z prehrávača.
+- **Odstrániť z cloudového úložiska:** Odstráni skladbu z prehrávača a príslušnej cloudovej služby. Upozorňujeme, že túto akciu nemožno vrátiť späť.
+- **Odstrániť z knižnice:** Odstráni skladbu z hudobnej knižnice a súbor v úložisku zostane nedotknutý.
 
 ## Dostupnosť
 
@@ -160,7 +160,7 @@ Naša aplikácia je plne prístupná s technológiou VoiceOver, čo zabezpečuje
 Na nastavovanie pozície skladby v prehrávači pomocou VoiceOver:
 
 1. Otvorte prehrávač a klepnite na tlačidlo "Viac".
-2. Vyberte "Zmeniť poradie skladieb." Zobrazenie sa prepne do režimu úprav.
+2. Vyberte "Zmeniť poradie skladieb". Zobrazenie sa prepne do režimu úprav.
 3. Klepnite na ikonu indikátora preusporiadania pri názve skladby, aby ste jej dali fokus.
 4. Rýchlo dvojito klepnite na ikonu indikátora preusporiadania. Pri druhom klepnutí neuvoľňujte prst — podržte ho, kým nebudete počuť zvuk signalizujúci, že bunka je pripravená na presun.
 5. Teraz môžete presunúť bunku na novú pozíciu.

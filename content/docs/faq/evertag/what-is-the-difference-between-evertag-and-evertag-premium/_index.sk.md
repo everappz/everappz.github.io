@@ -58,7 +58,7 @@ Po upgradovании aplikácie uvidíte obrazovku stavu Premium s podrobnosťami
 - Neobmedzené obľúbené
 - Neobmedzené vyhľadávania tagov
 - Neobmedzené vyhľadávania obalov albumov
-- Plná personalizácia UI, vrátane ikony a témy
+- Plná personalizácia UI, vrátane tém
 
 | Popis funkcie                                                      | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,7 @@ Po upgradovании aplikácie uvidíte obrazovku stavu Premium s podrobnosťami
 | Súbory, ktoré môžete označiť ako obľúbené                          | 10           | Neobmedzene     |
 | Denné automatické vyhľadávania audio tagov (MusicBrainz)           | 20           | Neobmedzene     |
 | Denné automatické vyhľadávania albumových obalov                   | 20           | Neobmedzene     |
-| Plná personalizácia (vlastná ikona aplikácie, témy, rozloženie)    | Nie          | Áno             |
-
-
-## Vyskúšajte Premium zadarmo
-
-Môžete upgradovať na verziu Premium zadarmo, ale iba po obmedzený čas pomocou menu 'Vyskúšať premium zadarmo'. Stačí pozrieť reklamu alebo povedať priateľom o tejto aplikácii a získajte verziu Premium zadarmo.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
+| Plná personalizácia (témy, rozloženie)                             | Nie          | Áno             |
 
 ## Čo si vybrať?
 

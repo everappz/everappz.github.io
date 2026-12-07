@@ -53,7 +53,7 @@ Pretvorite iPhone ili iPad u bežični disk koji dijeli datoteke sa <strong>svak
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Dodirnite Start i dijelite na pet načina odjednom: DLNA, HTTP, WebDAV, SMB i FTP  
+• Dodirnite Pokreni i dijelite na pet načina odjednom: DLNA, HTTP, WebDAV, SMB i FTP  
 • Strujajte fotografije, videozapise i glazbu izravno na pametne TV-e putem DLNA  
 • Povežite uređaj kao mrežni disk u Finderu, Windowsu ili Linuxu - uz neobvezno SMB šifriranje  
 • Nema Wi-Fi? Premještajte datoteke putem USB kabela, brže nego bežično  
@@ -74,7 +74,7 @@ Pretvorite iPhone ili iPad u bežični disk koji dijeli datoteke sa <strong>svak
 
   {{< ls-glass-feature-card
     title="Vaš uređaj postaje disk"
-    subtitle="Dodirnite Start i vaš iPhone ili iPad pretvara se u bežični disk. Everdisk istovremeno pokreće pet poslužitelja - DLNA, HTTP, WebDAV, SMB i FTP - pa se pametni TV-i, računala, web preglednici i aplikacije za datoteke povezuju na način koji im odgovara. Bez računa, bez oblaka i bez ičega dodatnog za instalirati na drugoj strani."
+    subtitle="Dodirnite Pokreni i vaš iPhone ili iPad pretvara se u bežični disk. Everdisk istovremeno pokreće pet poslužitelja - DLNA, HTTP, WebDAV, SMB i FTP - pa se pametni TV-i, računala, web preglednici i aplikacije za datoteke povezuju na način koji im odgovara. Bez računa, bez oblaka i bez ičega dodatnog za instalirati na drugoj strani."
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ Pretvorite iPhone ili iPad u bežični disk koji dijeli datoteke sa <strong>svak
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Pet poslužitelja odjednom" subtitle="Dodirnite Start i dijelite datoteke na pet načina istovremeno: DLNA za TV-e i medijske reproduktore, HTTP za bilo koji web preglednik, WebDAV za Finder, Windows i Linux, SMB za mrežni disk na Macu, Windowsu i Linuxu te FTP za aplikacije za datoteke i napredne korisnike." icon="wifi" >}}
+  {{< ls-feature-card title="Pet poslužitelja odjednom" subtitle="Dodirnite Pokreni i dijelite datoteke na pet načina istovremeno: DLNA za TV-e i medijske reproduktore, HTTP za bilo koji web preglednik, WebDAV za Finder, Windows i Linux, SMB za mrežni disk na Macu, Windowsu i Linuxu te FTP za aplikacije za datoteke i napredne korisnike." icon="wifi" >}}
 
   {{< ls-feature-card title="Strujanje na pametne TV-e" subtitle="Šaljite fotografije, videozapise i glazbu izravno na pametne TV-e i medijske reproduktore putem DLNA. Vaša se biblioteka sama pojavljuje na TV-u, s pregledom sličica, spremna za veliki ekran." icon="desktop-computer" >}}
 
@@ -302,13 +302,13 @@ Pretvorite iPhone ili iPad u bežični disk koji dijeli datoteke sa <strong>svak
 {{% ls-details title="Što je Everdisk?" closed="true" %}}
 Everdisk pretvara vaš iPhone ili iPad u bežični disk i središte koje se povezuje i s vašim drugim uređajima.<br>
 Možete dijeliti svoje datoteke, fotografije, videozapise i glazbu sa svime na vašoj mreži, pregledavati i strujati s drugih poslužitelja te upravljati svime izravno na uređaju.<br>
-Nema računa, nema oblaka i nema dodatne aplikacije za instalirati na drugoj strani - samo dodirnete Start i spremni ste.<br><br>
+Nema računa, nema oblaka i nema dodatne aplikacije za instalirati na drugoj strani - samo dodirnete Pokreni i spremni ste.<br><br>
 
 Aplikacija istovremeno pokreće pet poslužitelja, pa se svaki uređaj povezuje na način koji mu odgovara: pametni TV-i putem DLNA, računala i web preglednici putem HTTP, Finder, Windows i Linux putem WebDAV, mrežni disk putem SMB (uz neobvezno šifriranje) te aplikacije za datoteke putem FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako Everdisk radi?" closed="true" %}}
-Kada dodirnete Start, Everdisk počinje dijeliti sadržaj koji ste odabrali i pokreće pet poslužitelja odjednom kako bi se različiti uređaji mogli povezati na način koji im odgovara.<br><br>
+Kada dodirnete Pokreni, Everdisk počinje dijeliti sadržaj koji ste odabrali i pokreće pet poslužitelja odjednom kako bi se različiti uređaji mogli povezati na način koji im odgovara.<br><br>
 
 - <strong>DLNA</strong> omogućuje pametnim TV-ima i medijskim reproduktorima da automatski pronađu vaše fotografije, videozapise i glazbu te ih prikažu s pregledom sličica.<br>
 - <strong>HTTP</strong> daje svakome jednostavnu poveznicu koju može otvoriti u web pregledniku za pregledavanje, pregled i preuzimanje vaših datoteka, bez ičega za instalirati.<br>
@@ -342,13 +342,13 @@ SMB je ujedno i jedina veza koju možete <strong>šifrirati</strong>. Postavite 
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da strujam na svoj TV?" closed="true" %}}
-Provjerite jesu li vaš TV ili medijski reproduktor i vaš uređaj na istoj Wi-Fi mreži, a zatim dodirnite Start u Everdisku s podijeljenim fotografijama, videozapisima ili glazbom.<br><br>
+Provjerite jesu li vaš TV ili medijski reproduktor i vaš uređaj na istoj Wi-Fi mreži, a zatim dodirnite Pokreni u Everdisku s podijeljenim fotografijama, videozapisima ili glazbom.<br><br>
 
 Vaš će se uređaj sam pojaviti na popisu medijskih poslužitelja na TV-u, zajedno s pregledom sličica. Otvorite ga na TV-u i uživajte u svojoj biblioteci na velikom ekranu - bez kabela i dodatnih aplikacija.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da otvorim svoje datoteke u web pregledniku?" closed="true" %}}
-Dodirnite Start i Everdisk vam daje jednostavnu web adresu za HTTP poslužitelj.<br><br>
+Dodirnite Pokreni i Everdisk vam daje jednostavnu web adresu za HTTP poslužitelj.<br><br>
 
 Podijelite tu poveznicu s bilo kime na istoj mreži. Otvore je u bilo kojem web pregledniku kako bi pregledavali vaše datoteke u urednoj mreži ili popisu, gledali fotografije u galeriji preko cijelog zaslona, slušali glazbu u ugrađenom reproduktoru i preuzeli bilo što. Nema ničega za instalirati na njihovoj strani, što je čini najbržim načinom da predate datoteke drugom telefonu ili računalu.
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Vaše fotografije prikazuju i prave sličice pregleda na TV-u putem DLNA i u web
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="Dijeljenje" subtitle="Dodirnite Start, odaberite što dijeliti i pokrenite svih pet poslužitelja odjednom." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="Dijeljenje" subtitle="Dodirnite Pokreni, odaberite što dijeliti i pokrenite svih pet poslužitelja odjednom." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="Povežite svoje uređaje" subtitle="Kako se TV, Mac ili PC, preglednik, drugi telefon ili USB kabel povezuju s vašim datotekama." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

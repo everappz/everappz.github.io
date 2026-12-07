@@ -71,11 +71,11 @@ Eso suma más de 120 formatos en total, lo que cubre casi cualquier cosa en una 
 
 ## Tres motores de audio, incluido el motor BASS
 
-Puedes elegir el motor de reproducción en Ajustes, luego Reproductor de audio, luego Códec de audio:
+Puedes elegir el motor de reproducción en Ajustes, luego Reproductor de audio, luego General, luego Motor de reproducción:
 
-- **System Codec + FFmpeg** — máxima compatibilidad y estabilidad.
-- **FFmpeg** — fuerza la ruta de FFmpeg, que desbloquea la corrección de tono y una frecuencia de muestreo de salida personalizada.
-- **Motor BASS™** — el núcleo de reproducción profesional añadido en [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Desbloquea los efectos de audio en tiempo real, el procesador DSP, el visualizador de música, la reproducción de tracker y MOD, y el remuestreo de alta calidad. También añade control de tono independiente (±60 semitones) y control de tempo (0.1× a 4×).
+- **Estándar** — máxima compatibilidad y estabilidad.
+- **Universal** — fuerza la ruta de FFmpeg, que desbloquea la corrección de tono y una frecuencia de muestreo de salida personalizada.
+- **Efectos de sonido** — el núcleo de reproducción profesional BASS™ añadido en [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Desbloquea los efectos de audio en tiempo real, el procesador DSP, el visualizador de música, la reproducción de tracker y MOD, y el remuestreo de alta calidad. También añade control de tono independiente (±60 semitones) y control de tempo (0.1× a 4×).
 
 ## Ecualizador de 10 bandas, refuerzo de graves y preamplificador
 

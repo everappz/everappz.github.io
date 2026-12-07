@@ -1,7 +1,7 @@
 ---
 title: "Evermusic erreicht 3 Millionen Downloads: Funktionsübersicht"
 date: 2017-11-08
-description: "Evermusic hat 3 Millionen Downloads erreicht. Entdecken Sie Cloud-Musikstreaming, Offline-Wiedergabe, 10-Band-Equalizer, Hörbuch-Unterstützung, Dateimanager und ID3-Tag-Editor."
+description: "Evermusic hat 3 Millionen Downloads erreicht. Entdecke Cloud-Musikstreaming, Offline-Wiedergabe, 10-Band-Equalizer, Hörbuch-Unterstützung, Dateimanager und ID3-Tag-Editor."
 keywords: ["Evermusic Downloads", "iOS Musikplayer", "Cloud-Musik-App", "Offline-Musikplayer iPhone", "Musik-Downloader iOS", "Hörbuch-Player iPhone", "ID3-Tag-Editor iOS", "iPhone Dateimanager", "Musik-Equalizer-App", "bester Cloud-Musikplayer", "Musik vom NAS streamen iPhone"]
 tags: ["Evermusic", "Downloads", "Meilenstein", "Musik-Apps", "Cloud-Player", "Offline-Player", "Tag-Editor", "Equalizer", "Hörbücher", "Dateimanager"]
 cascade:
@@ -30,14 +30,14 @@ Das Feedback der Benutzer hat nahezu jede wichtige Aktualisierung mitgestaltet. 
 
 ### Persönliches Cloud-Streaming
 
-Erstellen Sie Ihren eigenen Cloud-Musikdienst, indem Sie alle Ihre Speicherquellen verbinden:
+Erstelle deinen eigenen Cloud-Musikdienst, indem du alle deine Speicherquellen verbindest:
 
 - Dropbox, Google Drive, OneDrive, Box, MEGA
 - Yandex.Disk, MyDrive, pCloud, HiDrive
 - SMB-Dateifreigaben, WebDAV-Server
 - Externe Wi-Fi-Laufwerke oder SD-Karten über Lightning-Lesegerät
 
-Streamen oder laden Sie Musik jederzeit herunter, ohne alles auf Ihrem Gerät zu speichern.
+Streame oder lade Musik jederzeit herunter, ohne alles auf deinem Gerät zu speichern.
 
 ### Hörbuch-Player mit Lesezeichen
 
@@ -52,7 +52,7 @@ Evermusic dient auch als Hörbuch-Player mit Funktionen für langes Hören:
 
 ### Offline-Downloads
 
-Laden Sie Musik aus Cloud- oder lokalem Speicher für die Offline-Nutzung herunter:
+Lade Musik aus Cloud- oder lokalem Speicher für die Offline-Nutzung herunter:
 
 - Album- oder Künstler-Download mit einem Tippen
 - Bis zu 20 parallele Download-Verbindungen
@@ -60,7 +60,7 @@ Laden Sie Musik aus Cloud- oder lokalem Speicher für die Offline-Nutzung herunt
 
 ### 10-Band-Equalizer mit Voreinstellungen
 
-Optimieren Sie Ihre Audioausgabe:
+Optimiere deine Audioausgabe:
 
 - 10-Band-EQ mit visuellen Reglern
 - Benutzerdefinierte und voreingestellte Profile
@@ -68,7 +68,7 @@ Optimieren Sie Ihre Audioausgabe:
 
 ### Integrierter Dateimanager
 
-Verwalten Sie Ihre gesamte Audiosammlung direkt in der App:
+Verwalte deine gesamte Audiosammlung direkt in der App:
 
 - Dateien umbenennen, verschieben, löschen, hochladen und herunterladen
 - Ordner in jedem verbundenen Cloud-Speicher organisieren
@@ -76,7 +76,7 @@ Verwalten Sie Ihre gesamte Audiosammlung direkt in der App:
 
 ### ID3-Tag-Editor
 
-Beheben Sie Metadaten-Probleme ohne die App zu verlassen:
+Behebe Metadaten-Probleme ohne die App zu verlassen:
 
 - Künstler, Album, Genre und Jahr bearbeiten oder automatisch vervollständigen
 - Automatisches Abrufen von Albumcovern
@@ -84,11 +84,11 @@ Beheben Sie Metadaten-Probleme ohne die App zu verlassen:
 
 ### Externer Speicher über SD-Karten
 
-Schaffen Sie Platz auf dem Gerät, indem Sie Musik extern speichern:
+Schaffe Platz auf dem Gerät, indem du Musik extern speicherst:
 
-- Verwenden Sie **Lightning SD/microSD-Lesegeräte** für den Zugriff auf Musik auf Karten
-- Streamen Sie direkt von der Karte über Evermusic
-- Halten Sie den Speicher Ihres iPhones oder iPads für andere Inhalte frei
+- Verwende **Lightning SD/microSD-Lesegeräte** für den Zugriff auf Musik auf Karten
+- Streame direkt von der Karte über Evermusic
+- Halte den Speicher deines iPhones oder iPads für andere Inhalte frei
 
 ## Evermusic herunterladen
 
@@ -103,7 +103,7 @@ Ja. Evermusic ist kostenlos herunterladbar, wobei die Kernfunktionen ohne Kosten
 {{% /ls-details %}}
 
 {{% ls-details title="Kann Evermusic Hörbücher abspielen?" closed="true" %}}
-Ja. Evermusic speichert Ihre Wiedergabeposition, unterstützt Lesezeichen, einstellbare Wiedergabegeschwindigkeit (0,5x bis 2,0x) und Schlaf-Timer — ideal für Hörbücher und Podcasts.
+Ja. Evermusic speichert deine Wiedergabeposition, unterstützt Lesezeichen, einstellbare Wiedergabegeschwindigkeit (0,5x bis 2,0x) und Schlaf-Timer — ideal für Hörbücher und Podcasts.
 {{% /ls-details %}}
 
 {{% ls-details title="Mit welchen Cloud-Diensten verbindet sich Evermusic?" closed="true" %}}
@@ -111,7 +111,7 @@ Dropbox, Google Drive, OneDrive, Box, MEGA, Yandex.Disk, MyDrive, pCloud, HiDriv
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich eine SD-Karte mit Evermusic verwenden?" closed="true" %}}
-Ja. Schließen Sie einen Lightning- oder USB-C-SD-Kartenleser an Ihr iPhone oder iPad an und streamen Sie Musik direkt von der Karte über Evermusic.
+Ja. Schließe einen Lightning- oder USB-C-SD-Kartenleser an dein iPhone oder iPad an und streame Musik direkt von der Karte über Evermusic.
 {{% /ls-details %}}
 
 {{% ls-details title="Funktioniert Evermusic auf dem Mac?" closed="true" %}}

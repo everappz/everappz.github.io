@@ -41,7 +41,7 @@ Tento komplexný sprievodca vás prevedie procesom archivácie (ZIP) zoznamov sk
 
 ### 2. Sledovanie priebehu archivácie
 
-- Otvorte sekciu **Lokálne súbory** a prejdite na **Prenosy súborov** na sledovanie priebehu sťahovania súborov zoznamu skladieb.
+- Otvorte sekciu **Miestne súbory** a prejdite na **Prenos súborov** na sledovanie priebehu sťahovania súborov zoznamu skladieb.
 
 ![Obrázok](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
@@ -78,8 +78,8 @@ Klepnutím na vygenerovaný súbor M3U môžete zobraziť všetky skladby zoznam
 1. Presuňte alebo nahrajte archív na nové zariadenie.
 2. Otvorte aplikáciu na novom zariadení a nájdite archív v lokálnom adresári.
 3. Klepnite na archív na rozbalenie jeho obsahu.
-4. Prejdite do sekcie **Prehrávače**:
-   - Klepnite na **Viac akcií** a vyberte **Importovať zoznam skladieb zo súboru**.
+4. Prejdite do sekcie **Zoznamy skladieb**:
+   - Klepnite na **Viac akcií** a vyberte **Importovať zoznam skladieb**.
 
 ![Obrázok](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

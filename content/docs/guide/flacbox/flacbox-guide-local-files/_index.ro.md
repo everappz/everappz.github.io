@@ -44,7 +44,7 @@ Transferați fișiere wireless folosind orice browser de desktop conform descrie
 
 ## Coada de Transferuri
 
-În colțul din stânga sus al barei de navigare, veți găsi un buton Transferuri. Atingeți-l pentru a accesa coada de transferuri, unde puteți monitoriza și gestiona fiecare descărcare și încărcare — pauză, reluare, reîncercare transferuri eșuate și vizualizare progres detaliat pe element. Puteți, de asemenea, să ajustați viteza cozii de transferuri (număr maxim de sarcini paralele) și tipul de rețea în Setări → Manager Fișiere.
+În colțul din stânga sus al barei de navigare, veți găsi un buton Transferuri. Atingeți-l pentru a accesa coada de transferuri, unde puteți monitoriza și gestiona fiecare descărcare și încărcare — pauză, reluare, reîncercare transferuri eșuate și vizualizare progres detaliat pe element. Puteți, de asemenea, să ajustați viteza cozii de transferuri (număr maxim de sarcini paralele) și tipul de rețea în Setări → Gestionare fișiere.
 
 ## Secțiunea Acces Rapid
 
@@ -54,18 +54,18 @@ Transferați fișiere wireless folosind orice browser de desktop conform descrie
 
 Această secțiune afișează fiecare fișier sau folder deschis recent, astfel încât să vă puteți întoarce la ultimul spațiu de lucru cu o singură atingere.
 
-## Preferințe
+## Favorite
 
-Puteți marca fișiere sau foldere ca preferite și le puteți accesa în această secțiune. Puteți, de asemenea, să adăugați un folder situat pe dispozitivul dvs. la preferințele dvs. Pentru aceasta, deschideți secțiunea Preferințe, atingeți cele trei puncte din colțul din dreapta sus și alegeți Adăugare Folder. Urmați instrucțiunile pentru a adăuga un folder de pe dispozitivul dvs. la preferințe pentru acces rapid.
+Puteți marca fișiere sau foldere ca preferite și le puteți accesa în această secțiune. Puteți, de asemenea, să adăugați un folder situat pe dispozitivul dvs. la preferințele dvs. Pentru aceasta, deschideți secțiunea Favorite, atingeți cele trei puncte din colțul din dreapta sus și alegeți Adăugare Folder. Urmați instrucțiunile pentru a adăuga un folder de pe dispozitivul dvs. la preferințe pentru acces rapid.
 
 ## Bara de Instrumente Superioară
 
 Bara de instrumente superioară, situată sub bara de navigare, oferă mai multe acțiuni:
 
-- **Căutare** — efectuați o căutare în folderul curent.
-- **Continuare Redare** — dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent, permițându-vă să reluați de unde ați rămas.
+- **Căutați** — efectuați o căutare în folderul curent.
+- **Continuați redarea** — dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent, permițându-vă să reluați de unde ați rămas.
 - **Redare Toate** — scanați folderul curent și subfolderele sale, apoi adăugați fișierele la coada playerului cu ordinea de sortare curentă.
-- **Amestecare Toate** — similar cu Redare Toate, dar amestecă fișierele înainte de a le adăuga la coada playerului audio.
+- **Amestecați tot** — similar cu Redare Toate, dar amestecă fișierele înainte de a le adăuga la coada playerului audio.
 
 Puteți afișa sau ascunde bara de instrumente superioară folosind un gest de glisare în jos.
 
@@ -75,11 +75,11 @@ Pe ecranul Fișiere Locale, veți întâlni mai multe foldere speciale pe care F
 
 ## Descărcări
 
-Toate fișierele descărcate de la un serviciu de stocare cloud vor apărea aici în mod implicit. Puteți personaliza acest comportament în Setări → Manager Fișiere → Salvare Fișiere Descărcate În.
+Toate fișierele descărcate de la un serviciu de stocare cloud vor apărea aici în mod implicit. Puteți personaliza acest comportament în Setări → Gestionare fișiere → Salvare Fișiere Descărcate În.
 
-## Player Audio
+## Cache de redare
 
-Acesta este folderul de cache al playerului audio. În mod implicit, playerul audio descarcă piesele viitoare din coada playerului pentru a aplica crossfade și a optimiza redarea. Puteți dezactiva cache-ul playerului audio în setările aplicației sau pur și simplu ștergeți acest folder din Fișiere Locale pentru a elibera spațiu.
+Acesta este folderul de cache al playerului audio. În mod implicit, playerul audio descarcă piesele viitoare din coada playerului pentru a optimiza redarea. Puteți dezactiva cache-ul playerului audio în setările aplicației sau pur și simplu ștergeți acest folder din Fișiere Locale pentru a elibera spațiu.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Afișează fișierele și folderele stocate în directorul Documente al aplicaț
 
 ### Fișiere pe Acest iPhone / iPad / Mac
 
-Afișează fișierele situate pe dispozitivul dvs. dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți **Deschidere Fișiere…** pentru a selecta fișiere sau **Deschidere Foldere…** pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Afișează fișierele situate pe dispozitivul dvs. dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți **Deschideți fișierele...** pentru a selecta fișiere sau **Deschideți folderele...** pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Foldere Dispozitiv Conectat" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Puteți, de asemenea, să conectați un folder situat pe dispozitivul dvs. și să aveți acces rapid la conținutul său. Folosiți elementul de meniu **Conectare Folder** și alegeți un folder situat pe dispozitivul dvs. Atingeți **Finalizat**, și aplicația creează un link la acel folder cu acces citire / scriere, permițându-vă să gestionați fișierele direct din această aplicație. Pentru a deconecta un folder situat pe dispozitivul dvs., atingeți butonul **Mai Multe Acțiuni** și alegeți **Deconectare**.
+Puteți, de asemenea, să conectați un folder situat pe dispozitivul dvs. și să aveți acces rapid la conținutul său. Folosiți elementul de meniu **Conectare Folder** și alegeți un folder situat pe dispozitivul dvs. Atingeți **OK**, și aplicația creează un link la acel folder cu acces citire / scriere, permițându-vă să gestionați fișierele direct din această aplicație. Pentru a deconecta un folder situat pe dispozitivul dvs., atingeți butonul **Mai Multe Acțiuni** și alegeți **Deconectare folder**.
 
 ## Importare Fișiere de pe Unități USB Flash Conectate
 
@@ -117,8 +117,8 @@ Meniul Mai Multe Acțiuni pentru folderul deschis în prezent este situat în co
 
 - **Selectați** — comutați la modul de selecție pentru fișiere și foldere.
 - **Folder Nou** — creați un folder nou în folderul curent.
-- **Căutare** — activați funcția de căutare pentru a găsi un fișier sau folder specific.
-- **Sortare** — organizați fișierele după nume, dimensiune, dată sau folosind informații de metadate.
+- **Căutați** — activați funcția de căutare pentru a găsi un fișier sau folder specific.
+- **Sortați** — organizați fișierele după nume, dimensiune, dată sau folosind informații de metadate.
 - **Listă / Grilă** — schimbați prezentarea conținutului dintr-o vizualizare tabel la o vizualizare grilă (sau invers).
 - **Ajutor** — accesați instrucțiunile de ajutor.
 
@@ -126,15 +126,15 @@ Meniul Mai Multe Acțiuni pentru folderul deschis în prezent este situat în co
 
 Dacă trebuie să editați mai multe fișiere, activați modul de selecție atingând butonul **Mai Multe Acțiuni** **„..."** din bara de navigare din colțul din dreapta sus și alegând elementul de meniu **Selectați**. Aceasta afișează casete de bifare lângă fiecare fișier. Selectați fișierele dorite atingând casetele lor de bifare. Puteți efectua următoarele acțiuni pe fișierele selectate:
 
-- **Redare Următoare** — adăugați fișierele sau folderele selectate în vârful cozii playerului cu ordinea de sortare curentă.
+- **Redare în continuare** — adăugați fișierele sau folderele selectate în vârful cozii playerului cu ordinea de sortare curentă.
 - **Redare Mai Târziu** — adăugați fișierele sau folderele selectate la sfârșitul cozii playerului cu ordinea de sortare curentă.
-- **Adăugare la Biblioteca Muzicală** — includeți fișierele sau folderele selectate în biblioteca muzicală.
-- **Adăugare la o Listă de Redare** — adăugați fișierele sau folderele selectate la o listă de redare.
+- **Adăugați în bibliotecă** — includeți fișierele sau folderele selectate în biblioteca muzicală.
+- **Adăugați la lista de redare** — adăugați fișierele sau folderele selectate la o listă de redare.
 - **Copiere** — creați o copie a fișierului sau folderului selectat.
 - **Încărcare** — încărcați fișierul sau folderul selectat în stocarea la distanță.
 - **Mutare** — mutați fișierul sau folderul selectat într-o locație diferită pe dispozitiv.
 - **Redenumire** — schimbați numele fișierului sau folderului selectat.
-- **Șterge** — eliminați fișierul sau folderul selectat de pe dispozitiv. **Această acțiune este ireversibilă.**
+- **Ștergeți** — eliminați fișierul sau folderul selectat de pe dispozitiv. **Această acțiune este ireversibilă.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Modul Selecție Fișiere Locale" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -145,20 +145,20 @@ Dacă trebuie să editați mai multe fișiere, activați modul de selecție atin
 Pentru fiecare fișier sau folder din aplicație, sunt disponibile mai multe acțiuni, accesibile atingând butonul **Mai Mult** **„..."**. Dacă nu vedeți toate acțiunile, derulați în jos pentru a le vedea:
 
 - **Redare Toate** — înlocuiți coada playerului cu elemente din folderul selectat.
-- **Redare Următoare** — adăugați fișierul sau folderul în vârful cozii playerului.
+- **Redare în continuare** — adăugați fișierul sau folderul în vârful cozii playerului.
 - **Redare Mai Târziu** — adăugați fișierul sau folderul la sfârșitul cozii playerului.
-- **Adăugare la Biblioteca Muzicală** — includeți fișierele sau folderele selectate în biblioteca muzicală.
-- **Adăugare la o Listă de Redare** — adăugați fișierul sau folderul la o listă de redare. Dacă creați o listă de redare dintr-un folder, va fi atribuit automat un nume listei de redare.
-- **Adăugare la Preferințe** — marcați fișierele sau folderele selectate ca preferate.
+- **Adăugați în bibliotecă** — includeți fișierele sau folderele selectate în biblioteca muzicală.
+- **Adăugați la lista de redare** — adăugați fișierul sau folderul la o listă de redare. Dacă creați o listă de redare dintr-un folder, va fi atribuit automat un nume listei de redare.
+- **Adăugați la favorite** — marcați fișierele sau folderele selectate ca preferate.
 - **Editați etichetele audio** — deschideți editorul de etichete integrat pentru a schimba etichetele audio ale fișierului selectat.
 - **Redenumire** — modificați numele fișierului sau folderului selectat.
 - **Mutare** — mutați fișierul sau folderul selectat într-o locație diferită pe dispozitiv.
 - **Copiere** — creați o copie a fișierului sau folderului selectat.
 - **Încărcare** — încărcați fișierul sau folderul selectat în stocarea la distanță.
-- **Adăugare la Arhivă** — grupați fișierul sau folderul într-un singur fișier ZIP (funcționalitate Premium).
+- **Adăugați la arhivă** — grupați fișierul sau folderul într-un singur fișier ZIP (funcționalitate Premium).
 - **Afișare în Finder** — pentru fișierele importate de pe Mac-ul dvs., această acțiune dezvăluie directorul din Finder care conține fișierul.
-- **Deschidere În** — exportați fișierul în altă aplicație.
-- **Șterge** — ștergeți fișierul sau folderul de pe dispozitiv. **Această acțiune este ireversibilă** și nu puteți restaura fișierele șterse.
+- **Deschideți în** — exportați fișierul în altă aplicație.
+- **Ștergeți** — ștergeți fișierul sau folderul de pe dispozitiv. **Această acțiune este ireversibilă** și nu puteți restaura fișierele șterse.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Mai Multe Acțiuni pentru un Fișier Local" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}

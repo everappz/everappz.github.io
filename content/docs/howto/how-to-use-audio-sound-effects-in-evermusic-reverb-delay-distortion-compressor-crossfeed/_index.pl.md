@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**W skrócie:** Evermusic zawiera sześć efektów audio działających w czasie rzeczywistym — **normalizacja głośności, kompresor, pogłos, crossfeed, opóźnienie i przester**. Otwórz je z **menu ⋯ (Więcej) > Efekty audio** w odtwarzaczu lub z **Ustawienia > Odtwarzacz audio > Efekty audio**. Dotknij efektu, włącz jego przełącznik (w prawym górnym rogu), wybierz **preset** i opcjonalnie otwórz **tryb zaawansowany**, aby precyzyjnie dostroić suwaki. Każdy efekt działa niezależnie i stosuje się w czasie rzeczywistym do wszystkiego, co odtwarzasz — plików lokalnych, strumieni z chmury i radia internetowego — bez ponownego kodowania.
+**W skrócie:** Evermusic zawiera sześć efektów audio działających w czasie rzeczywistym — **normalizacja głośności, Compressor, Reverb, Crossfeed, Delay i Distortion**. Otwórz je z **menu ⋯ (Więcej) > Efekty audio** w odtwarzaczu lub z **Ustawienia > Odtwarzacz audio > Efekty audio**. Dotknij efektu, włącz jego przełącznik (w prawym górnym rogu), wybierz **preset** i opcjonalnie otwórz **tryb zaawansowany**, aby precyzyjnie dostroić suwaki. Każdy efekt działa niezależnie i stosuje się w czasie rzeczywistym do wszystkiego, co odtwarzasz — plików lokalnych, strumieni z chmury i radia internetowego — bez ponownego kodowania.
 
 ## Czym są efekty audio Evermusic?
 
@@ -18,11 +18,11 @@ Efekty audio zmieniają charakter dźwięku w trakcie odtwarzania. Evermusic uru
 Jest sześć efektów, a każdy z nich jest **niezależny** — nie ma jednego głównego przełącznika, więc możesz uruchomić jeden, kilka lub wszystkie naraz:
 
 1. **Normalizacja głośności** — utrzymuje każdy utwór na spójnym poziomie głośności.
-2. **Kompresor** — wyrównuje głośne i ciche fragmenty w obrębie utworu.
-3. **Pogłos** — dodaje poczucie przestrzeni, od małego pokoju po katedrę.
+2. **Compressor** — wyrównuje głośne i ciche fragmenty w obrębie utworu.
+3. **Reverb** (pogłos) — dodaje poczucie przestrzeni, od małego pokoju po katedrę.
 4. **Crossfeed** — sprawia, że słuchawki brzmią bardziej jak prawdziwe głośniki.
-5. **Opóźnienie** — dodaje echo, od ciasnego odbicia po długi, ambientowy ogon.
-6. **Przester** — dodaje szorstkości i charakteru lo-fi, dla zabawy.
+5. **Delay** (opóźnienie) — dodaje echo, od ciasnego odbicia po długi, ambientowy ogon.
+6. **Distortion** (przester) — dodaje szorstkości i charakteru lo-fi, dla zabawy.
 
 Normalizacja głośności i kompresor dotyczą **spójności i przejrzystości**. Pogłos, opóźnienie i przester to **efekty kreatywne**. Crossfeed to narzędzie zapewniające **komfort przy słuchawkach**. Razem zamieniają Evermusic w małe studio w Twojej kieszeni.
 
@@ -42,7 +42,7 @@ Do ekranu Efekty audio można dotrzeć na dwa sposoby.
 2. Dotknij **Odtwarzacz audio**.
 3. Dotknij **Efekty audio**.
 
-Tak czy inaczej trafiasz na listę **Efekty audio**, która pokazuje wszystkie sześć efektów w tej kolejności: **normalizacja głośności, kompresor, pogłos, crossfeed, opóźnienie, przester**. Dotknij dowolnego, aby otworzyć jego edytor.
+Tak czy inaczej trafiasz na listę **Efekty audio**, która pokazuje wszystkie sześć efektów w tej kolejności: **Normalizacja głośności, Compressor, Reverb, Crossfeed, Delay, Distortion**. Dotknij dowolnego, aby otworzyć jego edytor.
 
 ## Jak działa edytor każdego efektu
 
@@ -59,74 +59,74 @@ Zmiany zapisują się automatycznie. Poniżej opisano, co robi każdy efekt i ja
 
 **Co robi:** Niektóre utwory są zmasterowane głośniej niż inne, więc ciągle sięgasz po regulację głośności. Normalizacja głośności mierzy rzeczywistą postrzeganą głośność każdego utworu i delikatnie wyrównuje ją do spójnego celu, tak aby wszystko grało mniej więcej na tym samym poziomie. Wykorzystuje standard głośności klasy nadawczej **EBU R128** (ITU-R BS.1770), działa w czasie rzeczywistym na dowolnym źródle i — w przeciwieństwie do ReplayGain — nie wymaga **żadnych znaczników głośności w plikach** i nigdy nie zmienia dźwięku.
 
-**Presety:** Lekki, Standardowy, Mocny i Nocny.
+**Presety:** Light, Standard, Strong i Night.
 
 **Sterowanie zaawansowane:**
 
-- **Docelowa głośność** — poziom głośności, do którego wyrównywany jest każdy utwór, wyrażony w LUFS. Wyższa wartość (na przykład −14 LUFS) sprawia, że wszystko gra ogólnie głośniej; niższa (−23 LUFS) jest cichsza i spokojniejsza.
-- **Maksymalne wzmocnienie** — ogranicza, jak bardzo cichy utwór może być wzmocniony, w dB. Wyższe wartości przybliżają ciche nagrania do celu.
+- **Target loudness** — poziom głośności, do którego wyrównywany jest każdy utwór, wyrażony w LUFS. Wyższa wartość (na przykład −14 LUFS) sprawia, że wszystko gra ogólnie głośniej; niższa (−23 LUFS) jest cichsza i spokojniejsza.
+- **Max boost** — ogranicza, jak bardzo cichy utwór może być wzmocniony, w dB. Wyższe wartości przybliżają ciche nagrania do celu.
 
-**Jak z tego korzystać:** Włącz i wybierz **Standardowy** dla głośności w stylu strumieniowania lub **Nocny** dla spójnego, cichego słuchania późnym wieczorem. Świetne dla playlist w trybie losowym, które mieszają stare i nowe nagrania.
+**Jak z tego korzystać:** Włącz i wybierz **Standard** dla głośności w stylu strumieniowania lub **Night** dla spójnego, cichego słuchania późnym wieczorem. Świetne dla playlist w trybie losowym, które mieszają stare i nowe nagrania.
 
-## Kompresor
+## Compressor
 
 **Co robi:** W obrębie jednego utworu ciche fragmenty mogą być zbyt miękkie, a głośne zbyt głośne. Kompresor przybliża je do siebie, tak aby cały utwór był łatwy do usłyszenia — w samochodzie, podczas biegu czy gdziekolwiek jest głośno. To pełny procesor dynamiki oparty na `AUDynamicsProcessor` firmy Apple.
 
-**Presety:** Przezroczysty, Miękki, Standardowy, Mocny, Głos / Podcast, Stare nagrania, Późna noc, Dialog filmowy, Dopasowanie do strumieniowania i Maksymalna głośność.
+**Presety:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match i Maximum Loudness.
 
 **Sterowanie zaawansowane (siedem suwaków):**
 
-- **Próg** — poziom, przy którym rozpoczyna się kompresja. Niższy bardziej ściska.
-- **Zapas** — przestrzeń powyżej progu, zanim włączy się twarde limitowanie.
-- **Współczynnik ekspansji** — jak mocno bardzo ciche dźwięki (jak szum tła) są ściągane w dół.
-- **Próg ekspansji** — poziom, poniżej którego rozpoczyna się to bramkowanie.
-- **Atak** — jak szybko efekt reaguje na nagły głośny szczyt.
-- **Zwolnienie** — jak szybko zwalnia po minięciu głośnego fragmentu.
-- **Wzmocnienie główne** — końcowe wyrównawcze wzmocnienie stosowane po przetwarzaniu.
+- **Threshold** — poziom, przy którym rozpoczyna się kompresja. Niższy bardziej ściska.
+- **Headroom** — przestrzeń powyżej progu, zanim włączy się twarde limitowanie.
+- **Expansion ratio** — jak mocno bardzo ciche dźwięki (jak szum tła) są ściągane w dół.
+- **Expansion threshold** — poziom, poniżej którego rozpoczyna się to bramkowanie.
+- **Attack** — jak szybko efekt reaguje na nagły głośny szczyt.
+- **Release** — jak szybko zwalnia po minięciu głośnego fragmentu.
+- **Master gain** — końcowe wyrównawcze wzmocnienie stosowane po przetwarzaniu.
 
-**Jak z tego korzystać:** Do większości słuchania włącz i wybierz **Standardowy**. Wybierz **Głos / Podcast** lub **Dialog filmowy** dla treści mówionych, **Późna noc** dla cichego słuchania lub **Maksymalna głośność** dla najgłośniejszego, najbardziej wyrównanego rezultatu.
+**Jak z tego korzystać:** Do większości słuchania włącz i wybierz **Standard**. Wybierz **Voice / Podcast** lub **Movie Dialog** dla treści mówionych, **Late Night** dla cichego słuchania lub **Maximum Loudness** dla najgłośniejszego, najbardziej wyrównanego rezultatu.
 
-## Pogłos
+## Reverb (pogłos)
 
 **Co robi:** Sprawia, że muzyka brzmi, jakby grała w prawdziwej przestrzeni, z naturalnym ogonem echa — od kameralnego pokoju po wielką salę czy katedrę. Zbudowany na `AVAudioUnitReverb` firmy Apple.
 
-**Presety (13):** Mały pokój, Średni pokój, Duży pokój, Średnia sala, Duża sala, Płyta, Średnia komora, Duża komora, Katedra oraz kilka wariantów sal i pokoi.
+**Presety (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral oraz kilka wariantów sal i pokoi.
 
 **Sterowanie zaawansowane:**
 
-- **Miks** — ile pogłosu domieszać, od 0% (suchy, oryginalny dźwięk) do 100% (pełne zanurzenie w wybranej przestrzeni).
+- **Mix** — ile pogłosu domieszać, od 0% (suchy, oryginalny dźwięk) do 100% (pełne zanurzenie w wybranej przestrzeni).
 
-**Jak z tego korzystać:** Włącz, wybierz przestrzeń (na przykład **Średnia sala** dla ciepłego, przestronnego brzmienia) i utrzymuj **Miks** na umiarkowanym poziomie — odrobina wystarcza na wiele. Używaj go, aby dodać powietrza nagraniom nagrywanym z bliska lub „suchym".
+**Jak z tego korzystać:** Włącz, wybierz przestrzeń (na przykład **Medium Hall** dla ciepłego, przestronnego brzmienia) i utrzymuj **Mix** na umiarkowanym poziomie — odrobina wystarcza na wiele. Używaj go, aby dodać powietrza nagraniom nagrywanym z bliska lub „suchym".
 
 ## Crossfeed
 
 **Co robi:** W słuchawkach lewy i prawy kanał pozostają całkowicie oddzielone, przez co muzyka może wydawać się uwięziona w głowie — zwłaszcza w mocno rozpanoramowanych starszych miksach stereo. Crossfeed miesza niewielką, przefiltrowaną część każdego kanału z drugim, tak jak Twoje uszy naturalnie słyszą głośniki w pomieszczeniu, dzięki czemu dźwięk wydaje się bardziej naturalny i mniej męczący przy długim słuchaniu. Zbudowany jest na znanym algorytmie **Bauer stereophonic-to-binaural (bs2b)**.
 
-**Presety (6):** Subtelny, Chu Moy, Mocny, Jan Meier, Jak z głośników i Vintage Stereo.
+**Presety (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like i Vintage Stereo.
 
 **Sterowanie zaawansowane:**
 
-- **Częstotliwość odcięcia** — od jakiego miejsca przenikanie między kanałami zaczyna słabnąć. Niższe wartości dają cieplejszy, wyraźniejszy efekt.
-- **Poziom domieszki** — ile jednego kanału przenika do drugiego. Wyższe wartości brzmią bardziej jak z głośników.
+- **Cutoff** — od jakiego miejsca przenikanie między kanałami zaczyna słabnąć. Niższe wartości dają cieplejszy, wyraźniejszy efekt.
+- **Feed level** — ile jednego kanału przenika do drugiego. Wyższe wartości brzmią bardziej jak z głośników.
 
 **Jak z tego korzystać:** To efekt do **słuchawek** — pozostaw go wyłączonym dla głośników. Włącz i wypróbuj **Chu Moy** lub **Jan Meier** (oba ulubione przez audiofilów) albo **Vintage Stereo** dla mocno rozpanoramowanych nagrań z lat 60. i 70.
 
-## Opóźnienie (echo)
+## Delay (opóźnienie, echo)
 
 **Co robi:** Powtarza dźwięk jak echo w górach. Odrobina sprawia, że muzyka brzmi pełniej; więcej pozostawia wyraźne, rytmiczne echo po każdej nucie. Zbudowany na `AVAudioUnitDelay` firmy Apple.
 
-**Presety (10):** Slapback, Doubler, Krótkie echo, Standardowy, Echo taśmowe, Jasne echo, Długie echo, Dub, Przestronny i Ambient.
+**Presety (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious i Ambient.
 
 **Sterowanie zaawansowane:**
 
-- **Czas opóźnienia** — pauza między oryginalnym dźwiękiem a jego echem. Krótki to ciasne odbicie; długi to wyraźne powtórzenie.
-- **Sprzężenie zwrotne** — ile razy echo się powtarza, zanim zaniknie.
-- **Barwa** — filtruje jasność z echa, dając cieplejszy, taśmowy dźwięk.
-- **Miks** — ile echa domieszać.
+- **Delay time** — pauza między oryginalnym dźwiękiem a jego echem. Krótki to ciasne odbicie; długi to wyraźne powtórzenie.
+- **Feedback** — ile razy echo się powtarza, zanim zaniknie.
+- **Tone** — filtruje jasność z echa, dając cieplejszy, taśmowy dźwięk.
+- **Mix** — ile echa domieszać.
 
-**Jak z tego korzystać:** Włącz i zacznij od **Slapback** lub **Echo taśmowe** dla subtelnej głębi albo **Ambient** i **Dub** dla długich, przestronnych ogonów.
+**Jak z tego korzystać:** Włącz i zacznij od **Slapback** lub **Tape Echo** dla subtelnej głębi albo **Ambient** i **Dub** dla długich, przestronnych ogonów.
 
-## Przester
+## Distortion (przester)
 
 **Co robi:** Sprawia, że muzyka brzmi szorstko i chropowato, jak zepsuty głośnik czy transmisja lo-fi. To efekt kreatywny, dla zabawy, a nie narzędzie wierności dźwięku, więc używaj go z umiarem. Zbudowany na `AVAudioUnitDistortion` firmy Apple.
 
@@ -134,10 +134,10 @@ Zmiany zapisują się automatycznie. Poniżej opisano, co robi każdy efekt i ja
 
 **Sterowanie zaawansowane:**
 
-- **Wzmocnienie wstępne** — jak mocno sygnał napędza przester. Wyżej znaczy bardziej agresywnie.
-- **Miks** — ile przesteru zmieszać z czystym dźwiękiem.
+- **Pre-gain** — jak mocno sygnał napędza przester. Wyżej znaczy bardziej agresywnie.
+- **Mix** — ile przesteru zmieszać z czystym dźwiękiem.
 
-**Jak z tego korzystać:** Włącz, wybierz preset charakterystyczny i utrzymuj **Miks** na niskim poziomie, chyba że chcesz mocno zniekształconego brzmienia. Zabawne przy utworach elektronicznych i eksperymentalnych.
+**Jak z tego korzystać:** Włącz, wybierz preset charakterystyczny i utrzymuj **Mix** na niskim poziomie, chyba że chcesz mocno zniekształconego brzmienia. Zabawne przy utworach elektronicznych i eksperymentalnych.
 
 ## Jak zbudowane są efekty
 
@@ -155,9 +155,9 @@ Działają też razem z **10-pasmowym korektorem graficznym** Evermusic i jego *
 ## Wskazówki
 
 - **Zacznij w trybie Prostym.** Najpierw wybierz preset; otwieraj tryb zaawansowany dopiero wtedy, gdy chcesz precyzyjnie dostroić.
-- **Mniej znaczy więcej** w przypadku pogłosu, opóźnienia i przesteru — utrzymuj Miks na umiarkowanym poziomie dla muzycznych rezultatów.
+- **Mniej znaczy więcej** w przypadku pogłosu, opóźnienia i przesteru — utrzymuj Mix na umiarkowanym poziomie dla muzycznych rezultatów.
 - **Crossfeed jest do słuchawek**, nie do głośników.
-- **Normalizacja głośności + kompresor** razem dają najbardziej spójny, łatwy do usłyszenia rezultat dla mieszanych playlist i słuchania w samochodzie.
+- **Normalizacja głośności + Compressor** razem dają najbardziej spójny, łatwy do usłyszenia rezultat dla mieszanych playlist i słuchania w samochodzie.
 - Każdy suwak ma przycisk **resetu**, jeśli chcesz przywrócić jego wartość domyślną.
 
 ## Najczęściej zadawane pytania
@@ -183,11 +183,11 @@ Crossfeed miesza niewielką, przefiltrowaną część każdego kanału stereo z 
 {{% /ls-details %}}
 
 {{% ls-details title="Czym jest normalizacja głośności i czym różni się od ReplayGain?" closed="true" %}}
-Normalizacja głośności utrzymuje każdy utwór na spójnym poziomie głośności, mierząc postrzeganą głośność standardem EBU R128 i wyrównując ją do celu. W przeciwieństwie do ReplayGain nie wymaga znaczników głośności w plikach i nie zmienia dźwięku — działa na żywo na dowolnym źródle, w tym strumieniach z chmury i radiu internetowym. Presety: Lekki, Standardowy, Mocny i Nocny.
+Normalizacja głośności utrzymuje każdy utwór na spójnym poziomie głośności, mierząc postrzeganą głośność standardem EBU R128 i wyrównując ją do celu. W przeciwieństwie do ReplayGain nie wymaga znaczników głośności w plikach i nie zmienia dźwięku — działa na żywo na dowolnym źródle, w tym strumieniach z chmury i radiu internetowym. Presety: Light, Standard, Strong i Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaka jest różnica między trybem Prostym a Zaawansowanym?" closed="true" %}}
-Tryb Prosty pokazuje listę presetów z prostymi opisami, więc możesz uzyskać dobre brzmienie jednym dotknięciem. Tryb Zaawansowany dodaje suwaki parametrów (na przykład Miks dla pogłosu lub siedem sterowań kompresora) do precyzyjnego dostrajania. Przełączaj się między nimi przyciskiem trybu w prawym górnym rogu każdego edytora efektu.
+Tryb Prosty pokazuje listę presetów z prostymi opisami, więc możesz uzyskać dobre brzmienie jednym dotknięciem. Tryb Zaawansowany dodaje suwaki parametrów (na przykład Mix dla efektu Reverb lub siedem sterowań efektu Compressor) do precyzyjnego dostrajania. Przełączaj się między nimi przyciskiem trybu w prawym górnym rogu każdego edytora efektu.
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego sterowanie efektem jest wyszarzone?" closed="true" %}}

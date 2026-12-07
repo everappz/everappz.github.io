@@ -59,7 +59,7 @@ Ancak Evermusic, iXpand Flash Drive'ınız için sadece bir dosya yöneticisi ve
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_ef2ef48b186146a9a426463c811c266a~mv2.jpg" alt="Evermusic: Audio Playlists For iXpand Drive" width="400" >}}
 
-## Cihaza Kopyala
+## Cihaza Kopyalayın
 Elbette, flash sürücünüzdeki ses dosyalarını iPhone belleğinize kopyalamak isterseniz, Evermusic bunu çok kolay hale getirir.
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_14fd014587804ea3bb5212192413c154~mv2.jpg" alt="Evermusic: Copy Files To iXpand Drive" width="400" >}}

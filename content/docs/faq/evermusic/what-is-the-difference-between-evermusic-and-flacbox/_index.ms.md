@@ -22,7 +22,7 @@ Evermusic dan Flacbox ialah dua pemain muzik termaju daripada Everappz untuk iPh
 | **Format disokong** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR dan banyak lagi | Segala-galanya yang dimainkan Evermusic, serta DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) dan semua format yang boleh dinyahkod FFmpeg (50+) |
 | **Muzik tracker / MOD** | Tidak | Ya: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Main balik gapless sebenar** | Ya | Tidak |
-| **Main balik crossfade** | Ya, boleh laras 1 hingga 30 saat | Tidak |
+| **Main balik silang pudar** | Ya, boleh laras 1 hingga 30 saat | Tidak |
 | **Audio spatial** | Ya | Tidak |
 | **Pic & tempo** | Algoritma masa-pic (domain masa, spektral, varispeed) | Pic dan tempo bebas melalui enjin BASS |
 | **Kesan audio masa nyata** | Reverb, Delay, Distortion, Compressor, Crossfeed, Penormalan volum | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Putaran stereo, Crossfeed, Penormalan volum |
@@ -93,7 +93,7 @@ Kedua-dua **Evermusic** dan **Flacbox** menyertakan penormalan volum berasaskan 
 
 ## Kawalan Output
 
-Kedua-dua aplikasi membolehkan anda memilih kadar sampel output tersuai, mengkonfigurasi saluran output, dan memilih mod output lalai atau campuran. Flacbox menambah tetapan tempoh penimbal IO pilihan untuk kawalan kependaman rendah yang lebih halus, selaras dengan fokus audiofilnya. Kedua-duanya menyertakan penyama grafik 10 jalur dengan pratetap, gain preamp, serta import dan eksport pratetap.
+Kedua-dua aplikasi membolehkan anda memilih kadar sampel output tersuai, mengkonfigurasi saluran output, dan memilih mod output lalai atau campuran. Flacbox menambah tetapan tempoh penimbal IO pilihan untuk kawalan kependaman rendah yang lebih halus, selaras dengan fokus audiofilnya. Kedua-duanya menyertakan penyama grafik 10 jalur dengan pratetap, gain prapenguat, serta import dan eksport pratetap.
 
 ## Sambungan (sama dalam kedua-dua aplikasi)
 

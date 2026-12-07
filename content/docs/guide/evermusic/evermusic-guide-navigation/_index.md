@@ -21,7 +21,7 @@ aliases:
 
 Evermusic offers an intuitive user interface that closely resembles the native Music app. What sets it apart from many popular music apps is its built-in file manager, giving users the power to edit audio files and seamlessly transfer them to and from cloud storage.
 
-Evermusic's functionality is thoughtfully divided into two distinct components: the Music Library, conveniently accessible through the "Music Library" and "Playlists" tabs, and the Files section, found under the "Connections" and "Local Files" tabs.
+Evermusic's functionality is thoughtfully divided into two distinct components: the Music Library, conveniently accessible through the "Library" and "Playlists" tabs, and the Files section, found under the "Connections" and "Local Files" tabs.
 
 ## Sections
 
@@ -43,7 +43,7 @@ The local files section is divided into two categories: Files in this applicatio
 
 **Settings:** Modify application settings, including popular options like crossfade playback, music library sync, player cache, album artwork cache, user interface, and localization.
 
-**Quick Access:** Seamlessly navigate to your favorite and recently played tracks and files. For Mac and iPad users, a dedicated section is available, while iPhone users can conveniently find them within the 'Local Files,' 'Connections,' and 'Music Library' sections located at the top of the screen.
+**Quick Access:** Seamlessly navigate to your favorite and recently played tracks and files. For Mac and iPad users, a dedicated section is available, while iPhone users can conveniently find them within the 'Local Files,' 'Connections,' and 'Library' sections located at the top of the screen.
 
 ## Mini Player on iPhone
 
@@ -109,7 +109,7 @@ Our app is fully accessible with VoiceOver technology, ensuring every component 
 ### For adjusting track position in a playlist with VoiceOver
 
 1. Open a playlist and tap the "More" button.
-2. Select "Change Songs Order." The view will switch to editing mode.
+2. Select "Change the Order of Songs." The view will switch to editing mode.
 3. Tap the reorder indicator icon near the track title to give it focus.
 4. Double-tap the reorder indicator icon quickly. On the second tap, do not release your finger—hold it until you hear a sound indicating the cell is ready to be moved.
 5. Now, you can move the cell to a new position.
@@ -201,10 +201,10 @@ The standard CarPlay **Now Playing** template gives you the steering-wheel-frien
 CarPlay is designed to keep your attention on the road — and Evermusic follows the same principles. Use these habits to stay safe:
 
 - **Pre-build playlists at home.** Browsing dozens of albums on the road is distracting. Make a few "drive" playlists in advance and enable **Offline mode** on each so they play even with no cell signal in tunnels and rural areas.
-- **Enable "Pause playback when connected"** in **Settings → CarPlay → Pause playback when connected**. This stops Evermusic the moment CarPlay attaches so you don't get a sudden volume blast from headphones-era levels.
+- **Keep "Resume when a device connects" off** in **Settings → Audio Player → General** (it is off by default). Evermusic then does not resume playback automatically the moment CarPlay attaches, so you don't get a sudden volume blast from headphones-era levels.
 - **Use voice control.** Press the **voice command** button on your steering wheel or say *"Hey Siri, play my Drive playlist in Evermusic"* — Siri Intents support means you can start playback, skip tracks, and adjust volume without touching the screen.
 - **Pin a Now Playing widget to the CarPlay dashboard** (see the section above) so you don't have to open the full app to pause or skip — most actions are one tap from the dashboard.
-- **Lower the metadata reader speed**. If you're on cellular data with a large library, set **Settings → Music Library → Metadata Reading** to **Current Song** so the app doesn't pull thousands of cloud requests in the background while you drive.
+- **Lower the metadata reader speed**. If you're on cellular data with a large library, set **Settings → Library → Metadata Scan → Reading Mode** to **Current Song** so the app doesn't pull thousands of cloud requests in the background while you drive.
 - **Disable images in CarPlay** when your library is huge. **Settings → CarPlay → Show images → Off** keeps the lists snappy on slower head units and reduces visual clutter.
 - **Don't read the Lyrics widget while driving.** It's safe at a red light or with a passenger, but otherwise keep your attention on the road and listen instead.
 

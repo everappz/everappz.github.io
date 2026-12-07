@@ -138,25 +138,25 @@ Możesz również odłączyć konto chmurowe wewnątrz samej aplikacji — gdy t
 {{% /ls-details %}}
 
 {{% ls-details title="Jak utworzyć playlistę w Evermusic?" closed="true" %}}
-**Aby utworzyć playlistę, otwórz zakładkę Listy odtwarzania, dotknij „+" lub menu „...", wybierz „Nowa playlista", nadaj jej nazwę i wybierz utwory, które chcesz dodać.**<br><br>
+**Aby utworzyć playlistę, otwórz zakładkę Playlisty, dotknij „+" lub menu „...", wybierz „Nowa playlista", nadaj jej nazwę i wybierz utwory, które chcesz dodać.**<br><br>
 
-- Otwórz sekcję **Listy odtwarzania** z głównej nawigacji.<br>
+- Otwórz sekcję **Playlisty** z głównej nawigacji.<br>
 - Dotknij **+** lub przycisku **„..."** w prawym górnym rogu i wybierz **Nowa playlista**.<br>
-- Wpisz nazwę playlisty i dotknij **Zapisz** — automatycznie pojawi się okno dialogowe **Dodaj piosenki**.<br>
+- Wpisz nazwę playlisty i dotknij **Zapisz** — automatycznie pojawi się okno dialogowe **Dodaj utwory**.<br>
 - Wybierz utwory z jednego z czterech źródeł:<br>
   - **Biblioteka** — utwory już zaimportowane do Twojej biblioteki muzycznej.<br>
   - **Pliki w tej aplikacji** — pliki audio zapisane w katalogu Dokumenty aplikacji.<br>
   - **Pliki na tym iPhone / iPad / Mac** — pliki audio zlokalizowane w innych folderach na Twoim urządzeniu, poza aplikacją.<br>
   - **Połączenia** — pliki online przechowywane w połączonych usługach chmurowych.<br>
-- Dotknij **Zrobione**, aby zapisać wybór.<br><br>
+- Dotknij **Gotowe**, aby zapisać wybór.<br><br>
 
-Domyślnie każdą piosenkę można dodać do playlisty tylko raz. Aby umożliwić duplikaty, włącz **Ustawienia → Biblioteka → Listy odtwarzania → Duplikaty w playliście → Włącz**. Możesz później zmieniać kolejność piosenek, zmieniać nazwę playlisty, edytować jej okładkę i eksportować ją do M3U, CSV lub TXT.<br><br>
+Domyślnie każdą piosenkę można dodać do playlisty tylko raz. Aby umożliwić duplikaty, włącz **Ustawienia → Biblioteka → Playlisty → Duplikaty w playliście → Włącz**. Możesz później zmieniać kolejność piosenek, zmieniać nazwę playlisty, edytować jej okładkę i eksportować ją do M3U, CSV lub TXT.<br><br>
 
 [Przeczytaj pełny przewodnik po playlistach](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zaimportować playlistę M3U do Evermusic?" closed="true" %}}
-**Aby zaimportować playlistę M3U, otwórz sekcję Listy odtwarzania, dotknij menu „...", wybierz „Importuj playlistę", a następnie wybierz plik .m3u, .m3u8 lub .cue z chmury lub urządzenia.**<br><br>
+**Aby zaimportować playlistę M3U, otwórz sekcję Playlisty, dotknij menu „...", wybierz „Importuj playlistę", a następnie wybierz plik .m3u, .m3u8 lub .cue z chmury lub urządzenia.**<br><br>
 
 Aplikacja analizuje plik playlisty, lokalizuje każdy wskazany utwór w pamięci masowej i tworzy prawdziwą playlistę w bibliotece muzycznej. Obsługiwane rozszerzenia plików to **M3U**, **M3U8** i **CUE**. Upewnij się, że ścieżki w pliku playlisty odpowiadają faktycznej lokalizacji plików audio w pamięci masowej.<br><br>
 
@@ -164,7 +164,7 @@ Aplikacja analizuje plik playlisty, lokalizuje każdy wskazany utwór w pamięci
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wyeksportować playlistę do M3U, CSV lub TXT?" closed="true" %}}
-**Otwórz playlistę, dotknij menu „...", i wybierz „Eksportuj listę piosenek" — możesz zapisać wynik jako M3U, M3U8, CSV lub TXT.**<br><br>
+**Otwórz playlistę, dotknij menu „...", i wybierz „Eksportuj listę" — możesz zapisać wynik jako M3U, M3U8, CSV lub TXT.**<br><br>
 
 Ta sama akcja jest również dostępna dla albumów, artystów, gatunków, listy Ostatnie i listy Ulubione. Użyj M3U do ponownego importu do innych odtwarzaczy, CSV do arkuszy kalkulacyjnych, a TXT do prostej, czytelnej dla człowieka kopii.<br><br>
 
@@ -182,7 +182,7 @@ Każde połączenie używa **oficjalnego SDK lub otwartego protokołu** usługi,
 {{% /ls-details %}}
 
 {{% ls-details title="Jak połączyć NAS z Evermusic przez SMB?" closed="true" %}}
-**Aby połączyć NAS przez SMB, dotknij „Połącz usługę chmurową" → SMB, wprowadź `smb://<adres-ip>/<folder-udostępniony>`, swój login i hasło, a następnie dotknij Zrobione.**<br><br>
+**Aby połączyć NAS przez SMB, dotknij „Połącz pamięć w chmurze" → SMB, wprowadź `smb://<adres-ip>/<folder-udostępniony>`, swój login i hasło, a następnie dotknij Gotowe.**<br><br>
 
 Zarówno iPhone / iPad / Mac, jak i NAS muszą być w tej samej sieci lokalnej. Ten sam przepływ działa dla Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule i każdego innego urządzenia udostępniającego SMB — w tym udostępniania plików Windows i macOS.<br><br>
 
@@ -190,7 +190,7 @@ Zarówno iPhone / iPad / Mac, jak i NAS muszą być w tej samej sieci lokalnej. 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak połączyć serwer WebDAV z Evermusic?" closed="true" %}}
-**Aby połączyć serwer WebDAV, dotknij „Połącz usługę chmurową" → WebDAV, wprowadź URL w postaci `http://serwer` lub `https://serwer`, swój login i hasło, a następnie dotknij Zrobione.**<br><br>
+**Aby połączyć serwer WebDAV, dotknij „Połącz pamięć w chmurze" → WebDAV, wprowadź URL w postaci `http://serwer` lub `https://serwer`, swój login i hasło, a następnie dotknij Gotowe.**<br><br>
 
 Działa to z Synology WebDAV Server, QNAP, Nextcloud, ownCloud i większością innych implementacji WebDAV. Używaj HTTPS, gdy serwer ma ważny certyfikat, aby ruch był szyfrowany.<br><br>
 
@@ -200,10 +200,10 @@ Działa to z Synology WebDAV Server, QNAP, Nextcloud, ownCloud i większością 
 {{% ls-details title="Czy Evermusic obsługuje Plex, Jellyfin, Emby, Subsonic i Navidrome?" closed="true" %}}
 **Tak — Evermusic łączy się natywnie z Plex Media Server, Jellyfin, Emby, Subsonic i Navidrome**, dzięki czemu możesz strumieniować swoją własnohostedowaną bibliotekę muzyczną bezpośrednio z dowolnego z nich bez ujawniania bazowego udziału plików.<br><br>
 
-- **Plex Media Server** — dotknij **Połącz usługę chmurową → Plex**, zaloguj się na swoje konto Plex i wybierz serwer. Serwery Plex w tej samej sieci lokalnej są również automatycznie wykrywane w sekcji **Dostępne urządzenia**.<br>
-- **Jellyfin** (open-source) — dotknij **Połącz usługę chmurową → Jellyfin**, wprowadź URL swojego serwera (np. `http://ip-serwera:8096`) i dane logowania.<br>
-- **Emby** (komercyjny) — dotknij **Połącz usługę chmurową → Emby** i wprowadź URL serwera i login.<br>
-- **Subsonic i serwery kompatybilne z Subsonic** — dotknij **Połącz usługę chmurową → Subsonic**, wprowadź URL serwera i dane logowania. Ta sama ścieżka API działa z **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** i **Ampache**.<br><br>
+- **Plex Media Server** — dotknij **Połącz pamięć w chmurze → Plex**, zaloguj się na swoje konto Plex i wybierz serwer. Serwery Plex w tej samej sieci lokalnej są również automatycznie wykrywane w sekcji **Dostępne urządzenia**.<br>
+- **Jellyfin** (open-source) — dotknij **Połącz pamięć w chmurze → Jellyfin**, wprowadź URL swojego serwera (np. `http://ip-serwera:8096`) i dane logowania.<br>
+- **Emby** (komercyjny) — dotknij **Połącz pamięć w chmurze → Emby** i wprowadź URL serwera i login.<br>
+- **Subsonic i serwery kompatybilne z Subsonic** — dotknij **Połącz pamięć w chmurze → Subsonic**, wprowadź URL serwera i dane logowania. Ta sama ścieżka API działa z **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** i **Ampache**.<br><br>
 
 Po połączeniu każdy serwer pojawia się obok kont chmurowych na ekranie Połączeń. Możesz przeglądać według Artystów, Albumów, Gatunków i Playlist; pobierać utwory do odtwarzania offline; kolejkować je w odtwarzaczu audio; i przeciągać je do globalnej Biblioteki Muzycznej Evermusic.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Po połączeniu każdy serwer pojawia się obok kont chmurowych na ekranie Poł�
 {{% ls-details title="Jak przesłać muzykę do Evermusic z komputera?" closed="true" %}}
 **Możesz przesyłać muzykę do Evermusic przez SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive lub przez iTunes / Finder File Sharing — każda metoda, która udostępnia pliki na Twoim urządzeniu, działa.**<br><br>
 
-Aby połączyć komputer za pomocą protokołu **SMB**, dotknij **Połącz usługę chmurową → SMB**. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL używając formatu `smb://adres-ip-komputera/nazwa-folderu`, wprowadź login i hasło, a następnie dotknij **Zrobione**. Jeśli połączenie jest udane, udział pojawi się w sekcji **Usługi chmurowe** ekranu Połączeń.<br><br>
+Aby połączyć komputer za pomocą protokołu **SMB**, dotknij **Połącz pamięć w chmurze → SMB**. Wprowadź adres IP komputera i nazwę folderu udostępnionego w polu URL używając formatu `smb://adres-ip-komputera/nazwa-folderu`, wprowadź login i hasło, a następnie dotknij **Gotowe**. Jeśli połączenie jest udane, udział pojawi się w sekcji **Pamięć w chmurze** ekranu Połączeń.<br><br>
 
 [Pełny samouczek: przesyłanie plików z komputera na iPhone za pomocą protokołu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ W przypadku **WebDAV** wszystkie kroki są takie same, z wyjątkiem pola URL —
 
 [Pełny samouczek: jak połączyć storage NAS za pomocą WebDAV i słuchać muzyki na iPhone lub Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** to popularna technologia umożliwiająca bezprzewodowe przesyłanie plików z komputera na urządzenie iOS za pomocą dowolnej przeglądarki desktopowej. Aby korzystać z tej funkcji, urządzenie i komputer powinny być w tej samej sieci Wi-Fi. Otwórz **Połączenia → Komputer → Połącz za pomocą Wi-Fi** i włącz serwer. Następnie otwórz przeglądarkę desktopową i wprowadź URL wyświetlony przez aplikację. Możesz przeciągać i upuszczać pliki z komputera na otwartą stronę internetową, a pojawią się one na urządzeniu niemal natychmiast.<br><br>
+**Wi-Fi Drive** to popularna technologia umożliwiająca bezprzewodowe przesyłanie plików z komputera na urządzenie iOS za pomocą dowolnej przeglądarki desktopowej. Aby korzystać z tej funkcji, urządzenie i komputer powinny być w tej samej sieci Wi-Fi. Otwórz **Połączenia → Komputer → Połącz przez Wi-Fi** i włącz serwer. Następnie otwórz przeglądarkę desktopową i wprowadź URL wyświetlony przez aplikację. Możesz przeciągać i upuszczać pliki z komputera na otwartą stronę internetową, a pojawią się one na urządzeniu niemal natychmiast.<br><br>
 
 [Bardziej szczegółowy samouczek: jak bezprzewodowo przesyłać pliki z komputera na iPhone za pomocą WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -257,12 +257,12 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 **Otwórz ekran odtwarzacza audio, dotknij ikony equalizera, włącz equalizer i wybierz preset lub przesuń suwaki, aby zbudować własny.**<br><br>
 
 - Otwórz ekran **Odtwarzacza audio**, dotykając paska aktualnie odtwarzanego utworu.<br>
-- Dotknij ikony **Equalizer** na dolnym pasku narzędzi.<br>
+- Dotknij ikony **Korektor dźwięku** na dolnym pasku narzędzi.<br>
 - Przełącz przełącznik w prawym górnym rogu ekranu equalizera, aby go aktywować.<br>
 - Wybierz jeden z dostępnych presetów — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** i inne — lub przeciągnij suwaki pasm, aby zbudować własny preset.<br>
 - Dotknij **Zapisz**, aby zachować własny preset pod dowolną nazwą.<br><br>
 
-Evermusic obsługuje 10-pasmowy equalizer z regulacją wzmocnienia dla każdego pasma i główną regulacją głośności. Jeśli napotykasz problemy ze zgodnością equalizera i crossfade razem na iOS 17.0–17.6, przełącz procesor audio na **CoreAudio** w **Ustawienia → Odtwarzacz audio → Ogólne**. Equalizer jest również dostępny na **CarPlay** i podczas odtwarzania **AirPlay / Chromecast** (z ograniczeniami tych ścieżek wyjściowych).<br><br>
+Evermusic obsługuje 10-pasmowy equalizer z regulacją wzmocnienia dla każdego pasma i główną regulacją głośności. Na iPhone i iPad z iOS 17.0–17.6 equalizera i crossfade nie można używać jednocześnie z powodu znanego problemu iOS: włączenie jednego wyłącza drugie. Sam equalizer działa z oboma silnikami odtwarzania (**Ustawienia → Odtwarzacz audio → Ogólne → Silnik odtwarzania**). Equalizer jest również dostępny na **CarPlay** i podczas odtwarzania **AirPlay / Chromecast** (z ograniczeniami tych ścieżek wyjściowych).<br><br>
 
 [Pełny samouczek: jak używać equalizera audio na iPhone, iPad, Mac z Evermusic i Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,19 +270,19 @@ Evermusic obsługuje 10-pasmowy equalizer z regulacją wzmocnienia dla każdego 
 {{% ls-details title="Czy Evermusic obsługuje odtwarzanie gapless?" closed="true" %}}
 **Tak — Evermusic obsługuje prawdziwe odtwarzanie gapless**, idealne dla muzyki klasycznej, nagrań na żywo, miksów DJ i albumów koncepcyjnych.<br><br>
 
-Włącz w **Ustawienia → Odtwarzacz audio → Odtwarzanie gapless**. Jeśli napotykasz problemy, przełącz procesor audio na **CoreAudio** w **Ustawienia → Odtwarzacz audio → Ogólne**, ponieważ gapless zachowuje się inaczej między backendami AVFoundation i CoreAudio. Pamiętaj, że gapless nie może być używane razem z crossfade — wybierz ten, który pasuje do albumu, którego słuchasz.
+Włącz w **Ustawienia → Odtwarzacz audio → Odtwarzanie bez przerw**. Odtwarzanie gapless działa tylko z silnikiem odtwarzania **Efekty dźwiękowe** (**Ustawienia → Odtwarzacz audio → Ogólne**); po włączeniu gapless aplikacja automatycznie przełącza się na Efekty dźwiękowe. Pamiętaj, że gapless nie może być używane razem z crossfade — wybierz ten, który pasuje do albumu, którego słuchasz.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evermusic obsługuje odtwarzanie crossfade?" closed="true" %}}
 **Tak — Evermusic obsługuje odtwarzanie crossfade**, dzięki czemu następny utwór zaczyna się wstawiać, zanim kończy się bieżący.<br><br>
 
-Otwórz **Ustawienia → Odtwarzacz audio → Odtwarzanie crossfade** i wybierz ile sekund nakładania chcesz. Crossfade nie jest dostępny dla wyjścia AirPlay lub Google Chromecast. Jeśli crossfade i equalizer nie działają razem na iOS 17.0–17.6, przełącz procesor audio na **CoreAudio**.
+Otwórz **Ustawienia → Odtwarzacz audio → Odtwarzanie z przenikaniem** i wybierz ile sekund nakładania chcesz. Crossfade nie jest dostępny dla wyjścia AirPlay lub Google Chromecast. Crossfade działa tylko z silnikiem odtwarzania **Standardowy**, więc jego włączenie przełącza silnik na Standardowy. Na iPhone i iPad z iOS 17.0–17.6 crossfade i equalizera nie można używać jednocześnie.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zmienić prędkość odtwarzania w Evermusic?" closed="true" %}}
 **Otwórz odtwarzacz audio, dotknij kontrolki prędkości i przeciągnij suwak — lub użyj precyzyjnego suwaka do drobnych regulacji w krokach co 0,05×.**<br><br>
 
-Możesz również zmienić domyślną prędkość w **Ustawienia → Odtwarzacz audio → Prędkość odtwarzania**. Dla wyższych prędkości przełącz **Algorytm pitch audio** na **Spectral** lub **Varispeed**, aby wybrać preferowany charakter dźwięku.
+Możesz również zmienić domyślną prędkość w **Ustawienia → Odtwarzacz audio → Prędkość odtwarzania**. Dla wyższych prędkości przełącz **Algorytm wysokości dźwięku** na **Spectral** lub **Varispeed**, aby wybrać preferowany charakter dźwięku.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak ustawić timer snu w Evermusic?" closed="true" %}}
@@ -294,11 +294,11 @@ Możesz również włączyć przycisk **Timer snu** bezpośrednio na ekranie odt
 {{% ls-details title="Jak włączyć tryb offline w Evermusic?" closed="true" %}}
 **Połącz usługę chmurową, znajdź folder muzyczny, dotknij „Więcej akcji → Włącz tryb offline" — folder i wszelkie nowe pliki dodane do niego są automatycznie pobierane do Plików lokalnych → Foldery offline.**<br><br>
 
-- **Połącz usługę chmurową:** otwórz **Połączenia**, dotknij **Połącz z chmurą** i postępuj zgodnie z instrukcjami.<br>
+- **Połącz usługę chmurową:** otwórz **Połączenia**, dotknij **Połącz pamięć w chmurze** i postępuj zgodnie z instrukcjami.<br>
 - **Przejdź** do folderu muzycznego.<br>
 - Dotknij **„..."** obok nazwy folderu i wybierz **Włącz tryb offline**.<br>
 - Folder pojawia się w **Pliki lokalne → Foldery offline**.<br>
-- Skonfiguruj częstotliwość skanowania w **Ustawienia → Menedżer plików → Foldery offline → Interwał czasu**.<br>
+- Skonfiguruj częstotliwość skanowania w **Ustawienia → Menedżer plików → Interwał synchronizacji folderów offline**.<br>
 - Aby zsynchronizować ręcznie, otwórz **Ustawienia → Menedżer plików → Foldery offline → Zsynchronizowane foldery offline**, dotknij **„..."** i wybierz **Rozpocznij synchronizację**.<br><br>
 
 [Przeczytaj więcej](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -312,7 +312,7 @@ Zanim będziesz mógł pobierać muzykę i słuchać offline, musisz połączyć
 **Aby pobrać muzykę z chmury:**<br>
 - Otwórz połączoną usługę chmurową z ekranu **Połączeń**.<br>
 - Przejdź do folderu zawierającego muzykę, którą chcesz pobrać.<br>
-- Dotknij przycisku **„..."** w prawym górnym rogu i wybierz **Wybrać**.<br>
+- Dotknij przycisku **„..."** w prawym górnym rogu i wybierz **Wybierz**.<br>
 - Wybierz pliki, które chcesz pobrać i dotknij przycisku **Pobierz** na dole ekranu.<br>
 - Śledź postęp w **Pliki lokalne → Kolejka transferów**.<br><br>
 
@@ -342,15 +342,15 @@ Aplikacja skanuje wybór, dodaje pliki do kolejki odtwarzacza i odtwarza je bezp
 
 **Dodaj folder do ulubionych dla szybkiego dostępu:** otwórz **Pliki lokalne → Szybki dostęp → Ulubione**, dotknij **„..." → Dodaj folder**, a następnie wybierz folder. Pojawia się w **Ulubione pliki**, więc nie musisz powtarzać wyboru za każdym razem.<br><br>
 
-**Importuj pliki lokalne do biblioteki muzycznej:** otwórz **Biblioteka muzyczna**, dotknij **„..." → +** (Dodaj muzykę), wybierz **Pliki lokalne → Pliki na tym iPhone → Otwórz pliki…** i potwierdź. Czytnik metadanych organizuje je według artysty, albumu, gatunku i kompozytora.<br><br>
+**Importuj pliki lokalne do biblioteki muzycznej:** otwórz **Biblioteka**, dotknij **„..." → +** (Dodaj muzykę), wybierz **Pliki lokalne → Pliki na tym iPhone → Otwórz pliki…** i potwierdź. Czytnik metadanych organizuje je według artysty, albumu, gatunku i kompozytora.<br><br>
 
-**Dodaj pliki lokalne do playlisty:** otwórz **Listy odtwarzania**, dotknij **„..." → +** (Nowa playlista), nadaj jej nazwę, a następnie na ekranie **Dodaj piosenki** wybierz **Pliki lokalne → Pliki na tym iPhone → Otwórz pliki…**.<br><br>
+**Dodaj pliki lokalne do playlisty:** otwórz **Playlisty**, dotknij **„..." → +** (Nowa playlista), nadaj jej nazwę, a następnie na ekranie **Dodaj utwory** wybierz **Pliki lokalne → Pliki na tym iPhone → Otwórz pliki…**.<br><br>
 
 [Przeczytaj więcej](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Jak importować muzykę z iTunes lub Apple Music do Evermusic?" closed="true" %}}
-**Otwórz Biblioteka muzyczna → Muzyka iTunes, aby przeglądać lokalną bibliotekę Apple Music / iTunes.**<br><br>
+**Otwórz Biblioteka → Muzyka iTunes, aby przeglądać lokalną bibliotekę Apple Music / iTunes.**<br><br>
 
 Chronione DRM utwory strumieniowane przez Apple Music nie mogą być importowane ze względu na ograniczenia Apple; można kopiować tylko pliki, które posiadasz (zakupione w iTunes Store, zgrywane z CD lub dodane z własnej kolekcji). Do eksportowania pełnych kolekcji do Plików lokalnych wymagane jest Premium.<br><br>
 
@@ -358,20 +358,20 @@ Chronione DRM utwory strumieniowane przez Apple Music nie mogą być importowane
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wznowić playlistę lub album od miejsca, w którym skończyłem?" closed="true" %}}
-**Włącz Zapisz stan odtwarzacza audio w Ustawienia → Odtwarzacz audio → Ogólne, a następnie dotknij Kontynuuj odtwarzanie na górze dowolnej playlisty lub albumu, aby wznowić od dokładnie ostatniej pozycji.**<br><br>
+**Włącz Zapisz kolejkę odtwarzania w Ustawienia → Odtwarzacz audio → Ogólne, a następnie dotknij Kontynuuj odtwarzanie na górze dowolnej playlisty lub albumu, aby wznowić od dokładnie ostatniej pozycji.**<br><br>
 
-Najpierw upewnij się, że **Zapisz stan odtwarzacza audio** jest włączone w **Ustawienia → Odtwarzacz audio → Ogólne**. Możesz również włączyć **Zapisz pozycję odtwarzania**, aby zapamiętywać pozycję w każdym indywidualnym utworze. Gdy oba opcje są włączone, po przełączeniu na inną playlistę, album, artystę, gatunek lub folder i powrocie, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: **Szukaj**, **Kontynuuj odtwarzanie**, **Odtwórz wszystko** i **Odtwórz losowo**.<br><br>
+Najpierw upewnij się, że **Zapisz kolejkę odtwarzania** jest włączone w **Ustawienia → Odtwarzacz audio → Ogólne**. Możesz również włączyć **Zapisz pozycję odtwarzania**, aby zapamiętywać pozycję w każdym indywidualnym utworze. Gdy oba opcje są włączone, po przełączeniu na inną playlistę, album, artystę, gatunek lub folder i powrocie, zobaczysz cztery akcje na górnym pasku narzędzi pod okładką albumu: **Szukaj**, **Kontynuuj odtwarzanie**, **Odtwórz wszystko** i **Odtwarzaj wszystko losowo**.<br><br>
 
 Dotknij **Kontynuuj odtwarzanie**, aby wznowić playlistę od ostatniego zapisanego stanu i pozycji mediów. Jeśli chcesz przywrócić odtwarzanie dla pojedynczego pliku, a nie całej kolekcji, dotknij konkretnego pliku — zacznie od dokładnej sekundy, w której zatrzymałeś, łącznie z właściwą płytą, ścieżką i pozycją rozdziału dla albumów wielopłytowych i audiobooków.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wyświetlać teksty piosenek w Evermusic?" closed="true" %}}
-**Otwórz pełnoekranowy odtwarzacz audio, dotknij „..." → Pokaż komentarze, a następnie przesuń, aby przełączać między trybami Komentarze, Wbudowane teksty i Plik LRC.**<br><br>
+**Otwórz pełnoekranowy odtwarzacz audio, dotknij „..." → Tekst piosenki, a następnie przesuń, aby przełączać między trybami Komentarze, Wbudowane teksty i Plik LRC.**<br><br>
 
 1. Zacznij odtwarzać utwór.<br>
 2. Otwórz pełnoekranowy odtwarzacz audio.<br>
 3. Dotknij **„..."** w prawym górnym rogu.<br>
-4. Wybierz **Pokaż komentarze**.<br>
+4. Wybierz **Tekst piosenki**.<br>
 5. Przesuń w prawo, aby przełączać między trybami **Komentarze**, **Wbudowane teksty** i **Plik LRC**.<br><br>
 
 **Tryby:**<br>
@@ -389,7 +389,7 @@ Interfejs CarPlay zawiera dedykowane zakładki dla **Biblioteki**, **Połączeń
 
 Aby korzystać z CarPlay, upewnij się, że Siri jest włączone na Twoim iPhone, a następnie podłącz iPhone do samochodu przez **USB lub bezprzewodowe CarPlay**. Gdy samochód wyświetli ekran główny CarPlay, dotknij ikony Evermusic, aby uruchomić aplikację.<br><br>
 
-Możesz dostroić doświadczenie CarPlay w **Ustawienia → CarPlay** — ustaw opcje sortowania dla wszystkich list CarPlay, wybierz czy używać paginacji na ekranie CarPlay, zmień kolor gradientu ikon menu, włącz lub wyłącz obrazy dla szybszego ładowania w dużych bibliotekach i włącz **Wstrzymaj odtwarzanie po połączeniu**, aby uniknąć nagłego głośnego dźwięku w momencie podłączenia iPhone do samochodu.<br><br>
+Możesz dostroić doświadczenie CarPlay w **Ustawienia → CarPlay** — ustaw opcje sortowania dla wszystkich list CarPlay, wybierz czy używać paginacji na ekranie CarPlay, zmień schemat kolorów, włącz lub wyłącz obrazy dla szybszego ładowania w dużych bibliotekach. Aby uniknąć nagłego głośnego dźwięku w momencie podłączenia iPhone do samochodu, pozostaw **Ustawienia → Odtwarzacz audio → Ogólne → Wznawiaj po połączeniu urządzenia** wyłączone (domyślnie), aby odtwarzanie nie wznawiało się automatycznie.<br><br>
 
 [Przeczytaj pełny przewodnik](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -407,7 +407,7 @@ Widżet pokazuje aktualnie odtwarzany utwór z okładką i podstawowymi kontrolk
 {{% /ls-details %}}
 
 {{% ls-details title="Jak edytować tagi MP3 w Evermusic?" closed="true" %}}
-**Dotknij „..." przy dowolnym utworze i wybierz Edytować tagi audio, aby otworzyć wbudowany edytor tagów — możesz zmienić tytuł, artystę, album, rok, gatunek, teksty, okładkę albumu i więcej.**<br><br>
+**Dotknij „..." przy dowolnym utworze i wybierz Edytuj tagi audio, aby otworzyć wbudowany edytor tagów — możesz zmienić tytuł, artystę, album, rok, gatunek, teksty, okładkę albumu i więcej.**<br><br>
 
 Możesz dostroić edytor w **Ustawienia → Edytor tagów audio** — w tym skalowanie okładki albumu, czy zmiany są zapisywane z powrotem do plików w chmurze i które przyciski pojawiają się na głównym ekranie edytora. Do wsadowej edycji wielu plików naraz, zainstaluj naszą aplikację towarzyszącą **Evertag**, zaprojektowaną specjalnie do edycji tagów i porządkowania biblioteki. [Dowiedz się więcej o Evertag](/products/evertag/).
 {{% /ls-details %}}
@@ -427,17 +427,17 @@ Możesz sortować albumy, playlisty i bibliotekę muzyczną według oceny, dzię
 {{% ls-details title="Jak dodać piosenkę do ulubionych w Evermusic?" closed="true" %}}
 **Dotknij „..." przy dowolnym utworze i wybierz Dodaj do ulubionych — ulubione pojawiają się w Biblioteka muzyczna → Ulubione i opcjonalnie w Pliki lokalne → Ulubione.**<br><br>
 
-Włącz **Jednoczesną edycję** w **Ustawienia → Biblioteka → Ulubione**, aby synchronizować ulubione między sekcją biblioteki muzycznej a sekcją plików. Wersja darmowa jest ograniczona do 100 ulubionych; Premium usuwa to ograniczenie. Możesz również eksportować listę ulubionych do M3U, CSV lub TXT jako kopię zapasową.
+Włącz **Edycja równoległa** w **Ustawienia → Biblioteka → Ulubione**, aby synchronizować ulubione między sekcją biblioteki muzycznej a sekcją plików. Wersja darmowa jest ograniczona do 100 ulubionych; Premium usuwa to ograniczenie. Możesz również eksportować listę ulubionych do M3U, CSV lub TXT jako kopię zapasową.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak wyświetlać ostatnio odtwarzane piosenki?" closed="true" %}}
 **Otwórz Biblioteka muzyczna → Ostatnie, aby zobaczyć listę każdego utworu, który ostatnio odtwarzałeś; możesz wyczyścić listę lub wyeksportować ją do M3U, CSV lub TXT.**<br><br>
 
-Zmień liczbę wpisów przechowywanych na liście przez **Ustawienia → Biblioteka → Ostatnie → Zmień rozmiar listy**. Użyj **Usuń listę**, aby wyczyścić historię jeśli chcesz zacząć od nowa, lub **Eksportuj listę piosenek**, aby zachować archiwum historii słuchania.
+Zmień liczbę wpisów przechowywanych na liście przez **Ustawienia → Biblioteka → Ostatnie → Liczba elementów na liście**. Użyj **Usuń listę**, aby wyczyścić historię jeśli chcesz zacząć od nowa, lub **Eksportuj listę**, aby zachować archiwum historii słuchania.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak usunąć piosenkę z Evermusic bez usuwania jej z chmury?" closed="true" %}}
-**Przy dowolnym utworze dotknij „..." → Usuń z biblioteki muzycznej — spowoduje to usunięcie piosenki z bazy danych biblioteki, ale pozostawia plik nienaruszony w chmurze i Plikach lokalnych.**<br><br>
+**Przy dowolnym utworze dotknij „..." → Usuń z biblioteki — spowoduje to usunięcie piosenki z bazy danych biblioteki, ale pozostawia plik nienaruszony w chmurze i Plikach lokalnych.**<br><br>
 
 Aby usunąć plik również z chmury lub urządzenia lokalnego, wybierz zamiast tego **Usuń z usługi chmurowej** lub **Usuń plik**. Tych działań nie można cofnąć, więc zachowaj ostrożność przy wielu wybranych plikach.
 {{% /ls-details %}}
@@ -463,7 +463,7 @@ Jednorazowe zakupy dożywotnie nie są subskrypcjami i nie wymagają anulowania.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak chronić Evermusic kodem dostępu?" closed="true" %}}
-**Otwórz Ustawienia → Kod dostępu, dotknij Włącz i wybierz 4-cyfrowy kod — będziesz proszony o jego wprowadzenie za każdym razem, gdy uruchamiasz aplikację.**<br><br>
+**Otwórz Ustawienia → Kod dostępu, dotknij Włącz kod dostępu i wybierz 4-cyfrowy kod — będziesz proszony o jego wprowadzenie za każdym razem, gdy uruchamiasz aplikację.**<br><br>
 
 Evermusic używa stałego 4-cyfrowego kodu numerycznego. Kod dostępu uniemożliwia każdemu z dostępem do Twojego urządzenia otworzenie Evermusic i przeglądanie połączonych kont chmurowych, pobranych plików i biblioteki. Połącz go z iOS Face ID / Touch ID na urządzeniu, aby zapewnić dodatkową ochronę.
 {{% /ls-details %}}
@@ -475,15 +475,15 @@ Możesz również wybrać alternatywne ikony aplikacji w **Ustawienia → Person
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zwolnić miejsce używane przez Evermusic?" closed="true" %}}
-**Otwórz Ustawienia → Menedżer plików → Usuń pliki tymczasowe i Ustawienia → Biblioteka → Okładki albumów → Usuń wszystko, aby wyczyścić pamięci podręczne; użyj Plików lokalnych, aby usunąć pobrane piosenki, których już nie potrzebujesz.**<br><br>
+**Otwórz Ustawienia → Menedżer plików → Pliki tymczasowe → Usuń wszystko i Ustawienia → Biblioteka → Okładki albumów → Usuń wszystko, aby wyczyścić pamięci podręczne; użyj Plików lokalnych, aby usunąć pobrane piosenki, których już nie potrzebujesz.**<br><br>
 
 Możesz również usuwać poszczególne foldery offline w **Ustawienia → Menedżer plików → Zsynchronizowane foldery offline → „..." → Wyłącz tryb offline**, co usuwa lokalne kopie. Treści tylko do strumieniowania w ogóle nie zajmują miejsca.
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego moja muzyka z chmury nie synchronizuje się w Evermusic?" closed="true" %}}
-**Większość problemów z synchronizacją jest spowodowana wygasłym tokenem autoryzacyjnym, działaniem aplikacji w tle lub brakiem aktywnego połączenia internetowego — otwórz Połączenia, ponownie autoryzuj usługę, a następnie uruchom synchronizację ręcznie z Ustawienia → Biblioteka → Synchronizacja online.**<br><br>
+**Większość problemów z synchronizacją jest spowodowana wygasłym tokenem autoryzacyjnym, działaniem aplikacji w tle lub brakiem aktywnego połączenia internetowego — otwórz Połączenia, ponownie autoryzuj usługę, a następnie uruchom synchronizację ręcznie z Ustawienia → Biblioteka → Skanowanie pamięci w chmurze.**<br><br>
 
-Synchronizacja online działa tylko wtedy, gdy aplikacja jest na pierwszym planie, więc synchronizacja dużej biblioteki może chwilę potrwać. Aby przyspieszyć, trzymaj Evermusic otwarte, podłącz urządzenie do zasilania i włącz **Ustawienia → Ekran → Zawsze aktywny**. W przypadku bardzo dużych bibliotek uruchom synchronizację na wersji desktopowej aplikacji i przenieś wynik na iOS używając **Kopii zapasowej i przywracania**.
+Synchronizacja online działa tylko wtedy, gdy aplikacja jest na pierwszym planie, więc synchronizacja dużej biblioteki może chwilę potrwać. Aby przyspieszyć, trzymaj Evermusic otwarte, podłącz urządzenie do zasilania i włącz **Ustawienia → Okno → Zapobiegaj blokadzie ekranu**. W przypadku bardzo dużych bibliotek uruchom synchronizację na wersji desktopowej aplikacji i przenieś wynik na iOS używając **Kopii zapasowej i przywracania**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak skontaktować się z pomocą techniczną Evermusic?" closed="true" %}}
@@ -501,7 +501,7 @@ Wyszukiwanie jest lokalne i działa w pełni offline na bazie danych biblioteki,
 {{% ls-details title="Czy mogę odtwarzać audiobooki lub podcasty w Evermusic?" closed="true" %}}
 **Tak — Evermusic odtwarza dowolny plik audiobooka lub podcastu zapisany w obsługiwanym formacie (MP3, M4A, M4B, AAC, WAV, AIFF i inne), z zakładkami, zmienną prędkością odtwarzania i timerem snu do słuchania przed snem.**<br><br>
 
-Użyj **Zakładek**, aby oznaczać interesujące pozycje, włącz **Zapisz pozycję odtwarzania** w **Ustawienia → Odtwarzacz audio → Ogólne**, aby aplikacja zapamiętywała gdzie przerwałeś, i dodaj **Prędkość odtwarzania** do głównego ekranu odtwarzacza dla szybkiej kontroli 1,25× / 1,5× / 2×. Długie rozdziały audiobooków i pliki `.m4b` ze znacznikami rozdziałów są w pełni obsługiwane.
+Użyj **Zakładek**, aby oznaczać interesujące pozycje, włącz **Zapisz pozycję odtwarzania** w **Ustawienia → Odtwarzacz audio → Ogólne**, aby aplikacja zapamiętywała gdzie przerwałeś, i dodaj **Prędkość** do głównego ekranu odtwarzacza dla szybkiej kontroli 1,25× / 1,5× / 2×. Długie rozdziały audiobooków i pliki `.m4b` ze znacznikami rozdziałów są w pełni obsługiwane.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zaznaczyć konkretną pozycję w utworze lub audiobooku?" closed="true" %}}
@@ -513,11 +513,11 @@ Włącz akcję **Dodaj zakładkę** w **Ustawienia → Odtwarzacz audio → Pers
 {{% ls-details title="Czy Evermusic działa ze słuchawkami Bluetooth, AirPods i zewnętrznymi DAC?" closed="true" %}}
 **Tak — Evermusic odtwarza przez każde wyjście audio, z którego może korzystać iPhone, iPad lub Mac: wbudowane głośniki, słuchawki przewodowe, urządzenia Bluetooth (AirPods, Beats, Sony, Bose itp.) i DAC USB / Lightning.**<br><br>
 
-Dla wyjścia Hi-Res do zewnętrznego DAC, przełącz procesor audio na **CoreAudio** w **Ustawienia → Odtwarzacz audio → Ogólne** i wybierz odpowiednią **Częstotliwość próbkowania wyjścia audio** i liczbę kanałów. Sterowanie łodygą AirPods (play/pauza, następny/poprzedni) działa zgodnie z oczekiwaniami, a kontrolki na ekranie blokady można dostosować w **Ustawienia → Odtwarzacz audio → Personalizacja → Kontrolki odtwarzania na ekranie blokady**.
+Dla wyjścia Hi-Res do zewnętrznego DAC, przełącz silnik odtwarzania na **Efekty dźwiękowe** w **Ustawienia → Odtwarzacz audio → Ogólne** i wybierz odpowiednią **Częstotliwość próbkowania wyjścia audio** i liczbę kanałów. Sterowanie łodygą AirPods (play/pauza, następny/poprzedni) działa zgodnie z oczekiwaniami, a kontrolki na ekranie blokady można dostosować w **Ustawienia → Odtwarzacz audio → Personalizacja → Kontrolki odtwarzania na ekranie blokady**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak używać pendrive'a USB lub karty SD z Evermusic na iPhone lub iPad?" closed="true" %}}
-**Podłącz dysk do iPhone lub iPad przez adapter Lightning-to-USB lub USB-C, a następnie w Evermusic otwórz Pliki lokalne → Pliki na tym iPhone → Otwórz folder, przejdź do dysku i wybierz folder muzyczny.**<br><br>
+**Podłącz dysk do iPhone lub iPad przez adapter Lightning-to-USB lub USB-C, a następnie w Evermusic otwórz Pliki lokalne → Pliki na tym iPhone → Otwórz folder…, przejdź do dysku i wybierz folder muzyczny.**<br><br>
 
 Aplikacja odtwarza pliki bezpośrednio z dysku bez kopiowania ich do wewnętrznej pamięci masowej, co jest przydatne w przypadku bardzo dużych bibliotek bezstratnych. Możesz również importować utwory do biblioteki muzycznej lub dodawać je do playlist w ten sam sposób. Zobacz pełne instrukcje krok po kroku w [Jak podłączyć pendrive USB do iPhone i słuchać muzyki](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

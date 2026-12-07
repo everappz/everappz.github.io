@@ -58,7 +58,7 @@ EvertagとEvertag Premiumは、同じ強力なタグ編集アプリの2つのバ
 - 無制限のお気に入り
 - 無制限のタグ検索
 - 無制限のアルバムカバー検索
-- アイコンやテーマを含む完全なUI パーソナライゼーション
+- テーマを含む完全なUI パーソナライゼーション
 
 | 機能の説明                                                         | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,7 @@ EvertagとEvertag Premiumは、同じ強力なタグ編集アプリの2つのバ
 | お気に入りとしてマークできるファイル                               | 10           | 無制限          |
 | 1日の自動オーディオタグ検索（MusicBrainz）                        | 20           | 無制限          |
 | 1日の自動アルバムカバーアートワーク検索                           | 20           | 無制限          |
-| 完全なパーソナライゼーション（カスタムアプリアイコン、テーマ、レイアウト） | いいえ  | はい            |
-
-
-## Premiumを無料で試す
-
-「Premiumを無料で試す」メニューを使用して、期間限定で無料でPremiumバージョンにアップグレードできます。広告を見るか、このアプリについて友人に話すだけで、Premiumバージョンを無料で手に入れられます。
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
+| 完全なパーソナライゼーション（テーマ、レイアウト） | いいえ  | はい            |
 
 ## 何を選ぶべきか？
 

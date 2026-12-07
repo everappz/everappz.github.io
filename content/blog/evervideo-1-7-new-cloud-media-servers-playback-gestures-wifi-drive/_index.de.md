@@ -55,7 +55,7 @@ Das ist der große Wurf für Fans selbst gehosteter Video-Lösungen. Evervideo 1
 - **Jellyfin** — **komplett kostenloser und Open-Source**-Medienserver (ein Community-Fork von Emby). Verwaltet Filme, TV, Musik, Bücher und Heimvideos. Keine Konten, keine Telemetrie, keine Abos. Die erste Wahl für Nutzer, die selbst gehostetes Streaming ohne kommerzielle Bindungen wollen.
 - **Emby** — **Freemium**-Medienserver. Der Kern-Server ist kostenlos; **Emby Premiere** ist ein einmaliger oder jährlicher Kauf, der mobile Apps, Offline-Sync, Cinema Mode und mehr freischaltet. Evervideo verbindet sich sowohl mit kostenlosen als auch mit Premiere-Bibliotheken.
 
-Welchen Server du auch betreibst, Evervideo streamt deine gesamte Bibliothek — Filme, Serien, Heimvideos und eingebettete Untertitelspuren — mit dem Video-Equalizer, 360°-Unterstützung, Picture-in-Picture, AirPlay und Chromecast.
+Welchen Server du auch betreibst, Evervideo streamt deine gesamte Bibliothek — Filme, Serien, Heimvideos und eingebettete Untertitelspuren — mit dem Video-Equalizer, 360°-Unterstützung, Bild-in-Bild, AirPlay und Chromecast.
 
 ### Neue Netzwerkprotokolle: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Das Schauen von Videos im Vollbildmodus sollte sich mühelos anfühlen. Evervide
 
 ### Doppeltipp — Vor- oder Zurückspulen
 
-Doppeltippe die **rechte Seite** des Bildschirms, um **um eine konfigurierbare Anzahl von Sekunden vorzuspulen**. Doppeltippe die **linke Seite**, um **zurückzuspringen**. Du kannst das Intervall (Standard: 10 Sekunden) unter **Einstellungen → Wiedergabe → Gesten-Sprungintervall** anpassen — wähle alles zwischen 5 Sekunden (für feines Spulen) und 60 Sekunden (zum Überspringen von Intros).
+Doppeltippe die **rechte Seite** des Bildschirms, um **um eine konfigurierbare Anzahl von Sekunden vorzuspulen**. Doppeltippe die **linke Seite**, um **zurückzuspringen**. Du kannst die Intervalle (Standard: 10 Sekunden) unter **Einstellungen → Multimedia-Player → Personalisierung** bei **Zeit vorspringen** und **Zeit zurückspringen** anpassen — wähle alles zwischen 5 Sekunden (für feines Spulen) und 60 Sekunden (zum Überspringen von Intros).
 
 Das ist die Geste, die YouTube- und Netflix-Nutzer sofort wiedererkennen, und sie ist jetzt nativ in Evervideo für jedes Video aus jeder Quelle verfügbar.
 
@@ -184,7 +184,7 @@ Bei der Vollbild-Videowiedergabe **doppeltippst du die rechte Seite**, um vorzus
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich das Sprungintervall des Doppeltipps ändern?" closed="true" %}}
-Ja. Gehe zu **Einstellungen → Wiedergabe → Gesten-Sprungintervall** und wähle einen Wert zwischen 5 und 60 Sekunden. Die meisten Nutzer behalten 10 oder 15 Sekunden bei.
+Ja. Gehe zu **Einstellungen → Multimedia-Player → Personalisierung** und stelle **Zeit vorspringen** und **Zeit zurückspringen** auf einen Wert zwischen 5 und 60 Sekunden. Die meisten Nutzer behalten 10 oder 15 Sekunden bei.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist Wi-Fi Drive in Evervideo?" closed="true" %}}

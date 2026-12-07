@@ -1,7 +1,7 @@
 ---
 title: "Az Evermusic elérte a 3 millió letöltést: funkciók áttekintése"
 date: 2017-11-08
-description: "Az Evermusic elérte a 3 millió letöltést. Fedezd fel a felhőzenei streaminget, az offline lejátszást, a 10 sávos EQ-t, a hangoskönyv-támogatást, a fájlkezelőt és az ID3 címkeszerkesztőt."
+description: "Az Evermusic elérte a 3 millió letöltést. Fedezze fel a felhőzenei streaminget, az offline lejátszást, a 10 sávos EQ-t, a hangoskönyv-támogatást, a fájlkezelőt és az ID3 címkeszerkesztőt."
 keywords: ["Evermusic letöltések", "iOS zenelejátszó", "felhőzenei alkalmazás", "offline zenelejátszó iPhone", "zeneletöltő iOS", "hangoskönyv-lejátszó iPhone", "ID3 címkeszerkesztő iOS", "iPhone fájlkezelő", "zenei hangszínszabályzó alkalmazás", "legjobb felhő zenelejátszó", "zene streamelése NAS-ról iPhone"]
 tags: ["Evermusic", "letöltések", "mérföldkő", "zenei alkalmazások", "felhőlejátszó", "offline lejátszó", "címkeszerkesztő", "hangszínszabályzó", "hangoskönyvek", "fájlkezelő"]
 cascade:
@@ -30,14 +30,14 @@ A felhasználói visszajelzések szinte minden nagyobb frissítést meghatározt
 
 ### Személyes felhő streaming
 
-Építsd fel saját felhőzenei szolgáltatásodat az összes tárolóforrásod csatlakoztatásával:
+Építse fel saját felhőzenei szolgáltatását az összes tárolóforrása csatlakoztatásával:
 
 - Dropbox, Google Drive, OneDrive, Box, MEGA
 - Yandex.Disk, MyDrive, pCloud, HiDrive
 - SMB fájlmegosztások, WebDAV szerverek
 - Külső Wi-Fi meghajtók vagy SD kártyák Lightning olvasón keresztül
 
-Streamelj vagy tölts le zenét bármikor anélkül, hogy mindent az eszközödön tárolnál.
+Streameljen vagy töltsön le zenét bármikor anélkül, hogy mindent az eszközén tárolna.
 
 ### Hangoskönyv-lejátszó könyvjelzőkkel
 
@@ -52,7 +52,7 @@ Az Evermusic hangoskönyv-lejátszóként is funkcionál, hosszú formátumú ha
 
 ### Offline letöltések
 
-Tölts le zenét felhőből vagy helyi tárolóból offline használatra:
+Töltsön le zenét felhőből vagy helyi tárolóból offline használatra:
 
 - Egykoppintásos album- vagy előadóletöltés
 - Akár 20 párhuzamos letöltési kapcsolat
@@ -60,7 +60,7 @@ Tölts le zenét felhőből vagy helyi tárolóból offline használatra:
 
 ### 10 sávos hangszínszabályzó előbeállításokkal
 
-Finomhangold a hangkimenetedet:
+Finomhangolja a hangkimenetét:
 
 - 10 sávos EQ vizuális vezérlőkkel
 - Egyéni és előbeállított profilok
@@ -68,15 +68,15 @@ Finomhangold a hangkimenetedet:
 
 ### Beépített fájlkezelő
 
-Kezeld a teljes hanggyűjteményedet közvetlenül az alkalmazásban:
+Kezelje a teljes hanggyűjteményét közvetlenül az alkalmazásban:
 
 - Fájlok átnevezése, áthelyezése, törlése, feltöltése és letöltése
 - Mappák rendezése bármely csatlakoztatott felhőtárolóban
-- Fájlok megosztása más alkalmazásokkal a **Megnyitás ezzel** használatával
+- Fájlok megosztása más alkalmazásokkal a **Megnyitás itt:** használatával
 
 ### ID3 címkeszerkesztő
 
-Javítsd ki a metaadat-problémákat az alkalmazás elhagyása nélkül:
+Javítsa ki a metaadat-problémákat az alkalmazás elhagyása nélkül:
 
 - Előadó, album, műfaj és év szerkesztése vagy automatikus kitöltése
 - Albumborítók automatikus lekérése
@@ -84,17 +84,17 @@ Javítsd ki a metaadat-problémákat az alkalmazás elhagyása nélkül:
 
 ### Külső tárolás SD kártyákon keresztül
 
-Szabadíts fel helyet az eszközön a zene külső tárolásával:
+Szabadítson fel helyet az eszközön a zene külső tárolásával:
 
-- Használj **Lightning SD/microSD olvasókat** a kártyákon lévő zene eléréséhez
-- Streamelj közvetlenül a kártyáról az Evermusic-on keresztül
-- Tartsd az iPhone vagy iPad tárhelyedet más tartalmak számára
+- Használjon **Lightning SD/microSD olvasókat** a kártyákon lévő zene eléréséhez
+- Streameljen közvetlenül a kártyáról az Evermusic-on keresztül
+- Tartsa meg iPhone vagy iPad tárhelyét más tartalmak számára
 
-## Töltsd le az Evermusic-ot
+## Töltse le az Evermusic-ot
 
 Az Evermusic ingyenes az App Store-ban opcionális prémium funkciókkal.
 
-[Töltsd le az Evermusic-ot](https://itunes.apple.com/us/app/evermusic-offline-music-player-cloud-streamer/id885367198?ls=1&mt=8)
+[Töltse le az Evermusic-ot](https://itunes.apple.com/us/app/evermusic-offline-music-player-cloud-streamer/id885367198?ls=1&mt=8)
 
 ## Gyakran ismételt kérdések
 
@@ -103,7 +103,7 @@ Igen. Az Evermusic ingyenesen letölthető, az alapfunkciók költségmentesen e
 {{% /ls-details %}}
 
 {{% ls-details title="Le tud játszani az Evermusic hangoskönyveket?" closed="true" %}}
-Igen. Az Evermusic menti a lejátszási pozíciódat, támogatja a könyvjelzőket, az állítható lejátszási sebességet (0,5x-től 2,0x-ig) és az alvásidőzítőket — így alkalmas hangoskönyvekre és podcastokra.
+Igen. Az Evermusic menti a lejátszási pozícióját, támogatja a könyvjelzőket, az állítható lejátszási sebességet (0,5x-től 2,0x-ig) és az alvásidőzítőket — így alkalmas hangoskönyvekre és podcastokra.
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen felhőszolgáltatásokhoz csatlakozik az Evermusic?" closed="true" %}}
@@ -111,7 +111,7 @@ Dropbox, Google Drive, OneDrive, Box, MEGA, Yandex.Disk, MyDrive, pCloud, HiDriv
 {{% /ls-details %}}
 
 {{% ls-details title="Használhatok SD kártyát az Evermusic-kal?" closed="true" %}}
-Igen. Csatlakoztass egy Lightning vagy USB-C SD kártya olvasót az iPhone-odhoz vagy iPadedhez, és streamelj zenét közvetlenül a kártyáról az Evermusic-on keresztül.
+Igen. Csatlakoztasson egy Lightning vagy USB-C SD kártya olvasót iPhone-jához vagy iPadjéhez, és streameljen zenét közvetlenül a kártyáról az Evermusic-on keresztül.
 {{% /ls-details %}}
 
 {{% ls-details title="Működik az Evermusic Macen?" closed="true" %}}

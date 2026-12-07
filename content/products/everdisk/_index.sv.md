@@ -400,7 +400,7 @@ Ljud spelas upp från dina lokala filer, anslutna mappar, ditt musikbibliotek oc
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag titta på videor i appen?" closed="true" %}}
-Ja. Tryck på en video för att spela upp den i helskärm. Everdisk använder systemets inbyggda videospelare, så du får de välbekanta kontrollerna, inklusive AirPlay, Picture in Picture och uppspelningshastighet.<br><br>
+Ja. Tryck på en video för att spela upp den i helskärm. Everdisk använder systemets inbyggda videospelare, så du får de välbekanta kontrollerna, inklusive AirPlay, Bild-i-bild och uppspelningshastighet.<br><br>
 
 Videor spelas upp från dina lokala filer och anslutna mappar, eller strömmas direkt från en enhet du ansluter till på fliken Enheter, så att du inte behöver ladda ner hela filen först.
 {{% /ls-details %}}

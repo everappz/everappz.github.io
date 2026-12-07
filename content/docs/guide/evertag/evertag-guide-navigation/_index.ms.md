@@ -21,21 +21,19 @@ Evertag menawarkan antara muka pengguna yang intuitif. Yang membezakannya dari b
 
 ## Bahagian
 
-Sama ada anda menggunakan iPhone, iPad, atau mod kompak pada Mac, semua ciri aplikasi boleh diakses dengan mudah melalui bar tab di bahagian bawah skrin. Untuk pengguna iPad dan Mac, menu yang sama boleh didapati di sebelah kiri skrin. Organisasi yang teliti ini mengkategorikan semua ciri aplikasi ke dalam bahagian yang mudah diakses, memastikan pengalaman yang mesra pengguna dan cekap.
+Pada iPhone (dan dalam mod kompak pada Mac), semua ciri aplikasi boleh diakses dengan mudah melalui bar tab di bahagian bawah skrin: **Terkini**, **Kegemaran**, **Penyunting**, **Fail** dan **Tetapan**. Pada iPad dan Mac, ciri yang sama terdapat dalam bar sisi di sebelah kiri skrin, dikumpulkan ke dalam **Akses cepat**, **Sambungan**, **Fail dalam aplikasi ini** dan **Fail pada iPad/Mac ini**, dan Tetapan dibuka dari butang Tetapan dalam bar sisi. Organisasi yang teliti ini mengkategorikan semua ciri aplikasi ke dalam bahagian yang mudah diakses, memastikan pengalaman yang mesra pengguna dan cekap.
 
-**Terkini:** Tab lalai yang dibuka apabila aplikasi dimulakan. Menyenaraikan fail audio yang baru-baru ini anda buka supaya anda boleh menyambung semula pengeditan di tempat anda berhenti.
+**Terkini:** Menyenaraikan fail audio yang baru-baru ini anda buka supaya anda boleh menyambung semula pengeditan di tempat anda berhenti. Pada iPad dan Mac, ini ialah skrin yang dibuka apabila aplikasi dimulakan.
 
 **Kegemaran:** Melompat dengan cepat ke fail dan folder yang telah anda tandakan sebagai kegemaran — termasuk folder awan yang tersarang dalam.
 
-**Sambungan:** Anda boleh dengan mudah menyambungkan perkhidmatan storan awan seperti iCloud Drive, Google Drive, MEGA, OneDrive, dan Dropbox, serta komputer dan NAS peribadi dari skrin ini. Bahagian atas skrin juga menunjukkan senarai **Akses pantas** dengan folder awan yang anda telah tambahkan ke kegemaran untuk akses satu ketukan.
+**Fail:** Satu tab untuk fail awan dan fail tempatan anda. Anda boleh dengan mudah menyambungkan perkhidmatan storan awan seperti iCloud Drive, Google Drive, MEGA, OneDrive, dan Dropbox, serta komputer dan NAS peribadi dari skrin ini (bahagian **Storan awan** dan **Rangkaian tempatan**). Bahagian atas skrin juga menunjukkan senarai **Akses cepat** dengan folder yang anda telah tambahkan ke kegemaran untuk akses satu ketukan. Di sini anda juga boleh mencari dan mengurus fail yang dimuat turun serta menyuntingnya menggunakan pelbagai tindakan pengurusan fail. Untuk mengakses baris gilir pemindahan, pergi ke **Tetapan → Pengurus Fail → Tugas pemindahan fail**; semasa pemindahan sedang berjalan, butang **Pemindahan fail** juga muncul dalam bar navigasi.
 
-**Fail Tempatan:** Cari dan urus fail yang dimuat turun dengan mudah, lengkap dengan kawalan ke atas baris gilir pemindahan. Anda boleh menyunting fail tempatan ini menggunakan pelbagai tindakan pengurusan fail. Untuk mengakses baris gilir pemindahan, ketik ikon anak panah berputar yang terdapat di sudut kiri atas skrin "Fail Tempatan".
+Fail tempatan dibahagikan kepada dua kategori: **Fail dalam aplikasi ini**, memaparkan fail tempatan dalam direktori Dokumen aplikasi, dan **Fail pada iPad/iPhone/Mac ini**, mendedahkan fail tempatan yang terletak pada peranti tetapi di luar direktori Dokumen aplikasi.
 
-Bahagian Fail Tempatan dibahagikan kepada dua kategori: **Fail dalam aplikasi ini**, memaparkan fail tempatan dalam direktori Dokumen aplikasi, dan **Fail pada iPad/iPhone/Mac ini**, mendedahkan fail tempatan yang terletak pada peranti tetapi di luar direktori Dokumen aplikasi.
+**Tetapan:** Ubah suai tetapan aplikasi, termasuk editor tag audio (penskalaan kulit album, ID3v2.4 / tag duplikat, butang pada skrin utama), pengurus fail, Wi-Fi Drive, kod laluan, personalisasi (tema, item bar tab, ketumpatan senarai, gaya menu konteks), tetapan tetingkap (iPad/Mac), dan bahasa.
 
-**Tetapan:** Ubah suai tetapan aplikasi, termasuk pengurus fail, keutamaan penyunting tag audio (penskalaan kulit album, ID3v2.4 / tag duplikat, butang skrin utama), Wi-Fi Drive, personalisasi (ikon aplikasi, tema, ketumpatan senarai, gaya menu konteks), bahasa, kod laluan, kebolehcapaian, dan tetapan tetingkap (iPad/Mac).
-
-**Penyunting Tag:** Penyunting tag dibuka apabila anda mengetik fail atau memilih pilihan "Edit tag audio" dari menu. Pada iPad dan Mac penyunting tag disajikan sebagai bahagian butiran dari paparan pisah utama, jadi ia kekal di sebelah kanan semasa anda menavigasi fail di sebelah kiri.
+**Penyunting:** Tab penyunting tag. Pada iPhone, ia ialah tab yang dibuka apabila aplikasi dimulakan, dan penyunting tag juga dibuka apabila anda mengetik fail atau memilih pilihan "Edit tag audio" dari menu. Pada iPad dan Mac penyunting tag disajikan sebagai bahagian butiran dari paparan pisah utama, jadi ia kekal di sebelah kanan semasa anda menavigasi fail di sebelah kiri.
 
 ## Lebih banyak tindakan
 
@@ -71,7 +69,7 @@ Senarai tepat bergantung pada item, tetapi anda biasanya akan melihat tindakan s
 
 - **Edit tag audio** — buka fail dalam penyunting tag terbina dalam.
 - **Tambah ke Kegemaran** — semat fail atau folder ke tab Kegemaran.
-- **Muat Turun** — dapatkan fail atau folder awan untuk kegunaan luar talian; muat turun muncul dalam baris gilir pemindahan.
+- **Muat turun** — dapatkan fail atau folder awan untuk kegunaan luar talian; muat turun muncul dalam baris gilir pemindahan.
 - **Muat Naik** — tolak fail atau folder tempatan ke perkhidmatan awan yang disambungkan.
 - **Namakan semula / Alih / Salin** — urus fail pada storan asalnya.
 - **Buka Dalam** — eksport fail ke aplikasi lain melalui helaian kongsi sistem.

@@ -12,7 +12,7 @@ keywords: ["Widget Evermusic", "Widget Flacbox", "Widget Acum se redă iOS", "wi
 
 **Pe scurt:** Evermusic și Flacbox oferă widgeturi interactive Acum se redă pe iOS 17+ și macOS 14 Sonoma+. Puteți controla redarea, sări peste piese, adăuga la preferințe și crea marcaje audio direct de pe ecranul principal al iPhone-ului sau desktopul Mac-ului — fără a deschide aplicația.
 
-În cea mai recentă actualizare pentru **Evermusic** și **Flacbox**, suntem încântați să prezentăm **Widgeturile Dinamice Acum se Redă** pentru iOS și Mac. Aceste widgeturi vă permit să controlați redarea direct de pe ecranul principal sau desktop, oferindu-vă acces rapid la comenzi precum Redare, Pauză, Oprire, Piesa Următoare, Piesa Anterioară, Salt Înainte, Salt Înapoi, Adăugare la Preferințe și chiar Creare Marcaje Audio pentru piese specifice.
+În cea mai recentă actualizare pentru **Evermusic** și **Flacbox**, suntem încântați să prezentăm **Widgeturile Dinamice Acum se Redă** pentru iOS și Mac. Aceste widgeturi vă permit să controlați redarea direct de pe ecranul principal sau desktop, oferindu-vă acces rapid la comenzi precum Redare, Pauză, Oprire, Piesa Următoare, Piesa Anterioară, Salt Înainte, Salt Înapoi, Adăugați la favorite și chiar Creare Marcaje Audio pentru piese specifice.
 
 ## Cerințe pentru Widgeturile Dinamice
 
@@ -51,7 +51,7 @@ După adăugare, widgetul va fi afișat pe ecranul principal, permițându-vă s
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_8544d74b82984c87af127deb6197c5b8~mv2.png" width="400" >}}
 
-Atingeți butonul **Preferințe** pentru a adăuga piese la preferințe, sau utilizați butonul **Marcaje** (disponibil pe widgetul mare) pentru a crea marcaje audio.
+Atingeți butonul **Favorite** pentru a adăuga piese la preferințe, sau utilizați butonul **Marcaje** (disponibil pe widgetul mare) pentru a crea marcaje audio.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_0ecaa9a53a494ed7aff75d8efc7a7627~mv2.png" width="400" >}}
 
@@ -61,7 +61,7 @@ De fiecare dată când atingeți butonul **Marcaj Audio**, un nou marcaj este cr
 
 Pentru a activa continuarea fără întreruperi a redării:
 
-1. În aplicație, mergeți la **Setări > Audio Player > General** și activați **Salvare Stare Player Audio**.  
+1. În aplicație, mergeți la **Setări > Player audio > General** și activați **Salvare coadă de redare**. Pentru a relua fiecare fișier exact din punctul în care v-ați oprit, activați și **Salvați poziția de redare**.  
 2. Cu această setare activată, dacă aplicația este închisă sau descărcată, widgetul va afișa un buton de redare activ. Atingerea acestuia va redeschide aplicația în fundal și va relua redarea de la ultima poziție salvată.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Alegeți Mic pentru redare/pauză de bază și preferințe. Alegeți Mediu dacă
 {{% /ls-details %}}
 
 {{% ls-details title="Pot folosi widgetul pentru a relua o carte audio?" closed="true" %}}
-Da. Activați "Salvare Stare Player Audio" în Setări, iar widgetul va relua redarea de la ultima poziție chiar și după ce aplicația a fost închisă.
+Da. Activați "Salvare coadă de redare" și "Salvați poziția de redare" în Setări > Player audio > General, iar widgetul va relua redarea de la ultima poziție chiar și după ce aplicația a fost închisă.
 {{% /ls-details %}}
 
 {{% ls-details title="Sunt widgeturile disponibile pe iPad?" closed="true" %}}

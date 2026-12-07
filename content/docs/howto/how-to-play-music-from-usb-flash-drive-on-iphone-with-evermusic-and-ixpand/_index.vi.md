@@ -36,7 +36,7 @@ Nếu bạn có thiết bị được hỗ trợ:
 Cắm iXpand Flash Drive vào cổng lightning của iPhone hoặc iPad. Sau đó, mở ứng dụng Evermusic.
 
 ## Điều hướng đến tab Kết nối
-Trong Evermusic, đi đến tab **Kết nối**. Bạn sẽ thấy ổ flash được gắn ở đầu màn hình trong phần **Phụ kiện kết nối**.
+Trong Evermusic, đi đến tab **Kết nối**. Bạn sẽ thấy ổ flash được gắn ở đầu màn hình trong phần **Phụ kiện đã kết nối**.
 
 {{< figure src="/docs/howto/how-to-play-music-from-usb-flash-drive-on-iphone-with-evermusic-and-ixpand/21260c_d5d1bfc04a0f427eb84a85659d48cfd3~mv2.jpg" alt="Evermusic with iXpand Drive: Connect Screen" width="400" >}}
 

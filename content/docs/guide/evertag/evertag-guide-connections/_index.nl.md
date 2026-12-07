@@ -20,14 +20,14 @@ Op dit scherm kun je verschillende bronnen verbinden die je audiobestanden bevat
 
 ## Snelle toegang
 
-Bovenaan het scherm Verbindingen vind je een lijst **Snelle toegang**. Elke cloudmap die je aan favorieten toevoegt — ook als die diep genest is — verschijnt hier zodat je er direct naartoe kunt zonder elke keer door de bovenliggende mappen te hoeven navigeren.
+Bovenaan het tabblad Bestanden vind je een lijst **Snelle toegang**. Elke cloudmap die je aan favorieten toevoegt — ook als die diep genest is — verschijnt hier zodat je er direct naartoe kunt zonder elke keer door de bovenliggende mappen te hoeven navigeren.
 
 ## Verbinding maken met cloudopslag
 
-- Open het tabblad 'Verbindingen'  
-- Selecteer 'Verbinding maken met cloudopslag' in het menu  
+- Open het tabblad 'Bestanden' (gebruik op iPad en Mac het gedeelte Verbindingen van de zijbalk)  
+- Selecteer 'Cloudopslag verbinden' in het menu  
 - Kies een cloudopslagservice uit de lijst  
-- Voer je inloggegevens in en tik op 'Voltooid.'
+- Voer je inloggegevens in en tik op 'Gereed.'
 
 Als je problemen ondervindt, controleer dan je internetverbinding en gebruikersnaam/wachtwoord.  
 In de Premium-versie van de app kun je een onbeperkt aantal services toevoegen.
@@ -66,11 +66,11 @@ Je kunt ook je computer, persoonlijke NAS of andere netwerkapparaten verbinden v
 
 ## Verbinding maken met computer via SMB
 
-- Tik op "Verbinding maken met cloudopslag" → SMB.  
+- Tik op "Cloudopslag verbinden" → SMB.  
 - Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-map-naam  
-- Kies protocolversie: Automatisch, SMB1, SMB2  
+- Kies protocolversie: Automatische versie, SMB1, SMB2  
 - Voer gebruikersnaam en wachtwoord in (indien vereist)  
-- Tik op "Voltooid."
+- Tik op "Gereed."
 
 Als de verbinding succesvol is, zie je de verbonden opslag in de sectie "Cloudopslag".  
 Een volledige handleiding over het verbinden van je Mac of PC via SMB is [hier](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/) beschikbaar.
@@ -86,7 +86,7 @@ Een volledige handleiding over het verbinden van NAS via het WebDAV-protocol is 
 Dit gedeelte toont alle apparaten in je lokale netwerk waarmee je verbinding kunt maken via de applicatie.  
 Volg deze stappen om verbinding te maken met een apparaat:
 
-- Open de app en ga naar het gedeelte "Beschikbare apparaten".  
+- Open de app, ga naar het tabblad "Bestanden" en tik op "Beschikbare apparaten" in het gedeelte "Lokaal netwerk".  
 - Tik op het apparaat waarmee je verbinding wilt maken in de lijst.  
 - Voer indien nodig je inloggegevens in om de verbinding te voltooien.
 
@@ -98,8 +98,8 @@ Hier is een stapsgewijze handleiding voor het gebruik van Wi-Fi Drive.
 
 ## Wi-Fi Drive inschakelen
 
-- Open de applicatie en ga naar het tabblad "Verbindingen".  
-- Selecteer "Verbinden via Wi-Fi" voor toegang tot het Wi-Fi Drive-hoofdscherm.  
+- Open de applicatie en ga naar het tabblad "Bestanden".  
+- Selecteer "Verbinden via Wi-Fi" in het gedeelte "Computer" (of tik op de Wi-Fi-knop linksboven) voor toegang tot het Wi-Fi Drive-hoofdscherm.  
 - Tik op "Wi-Fi Drive starten" om Wi-Fi Drive in te schakelen.
 
 ## Wi-Fi Drive openen op je computer
@@ -126,11 +126,11 @@ Gedetailleerde instructies voor het gebruik van iTunes File Sharing zijn [hier](
 
 ## Een USB-flashkaart verbinden
 
-Als je een SD-kaart of USB-stick hebt, kun je deze verbinden via een Lightning- of USB-C-kaartlezer op iPhone/iPad, of rechtstreeks in een Mac stoppen. De app ondersteunt momenteel Apple-gecertificeerde kaartlezers. We hebben gedetailleerde instructies voor het verbinden van een USB-flashkaart met je iPhone of iPad en het beheren van bestanden erop, beschikbaar [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Verbonden schijven verschijnen in het gedeelte **Externe accessoires** van het scherm Verbindingen.
+Als je een SD-kaart of USB-stick hebt, kun je deze verbinden via een Lightning- of USB-C-kaartlezer op iPhone/iPad, of rechtstreeks in een Mac stoppen. De app ondersteunt momenteel Apple-gecertificeerde kaartlezers. We hebben gedetailleerde instructies voor het verbinden van een USB-flashkaart met je iPhone of iPad en het beheren van bestanden erop, beschikbaar [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Om de inhoud van de schijf te openen, gebruik je "Bestanden openen...", "Mappen openen..." of "Een map verbinden" in het gedeelte **Bestanden op deze iPhone/iPad/Mac** van het tabblad Bestanden.
 
 ## Bestandsbeheerder
 
-Zodra je een cloudopslagservice hebt verbonden, tik je op het pictogram om alle beschikbare bestanden en mappen te bekijken. Je kunt de ingebouwde bestandsbeheerder gebruiken om met deze bestanden te werken — downloaden, hernoemen, verplaatsen en meer. Wanneer je een download start, verschijnt het bestand in de overdrachtsrij. Om de overdrachtsrij te bekijken, ga je naar het tabblad "Lokale bestanden" en tik je op de draaiende pijlen in de linkerbovenhoek. Alle gedownloade bestanden en mappen zijn beschikbaar in het gedeelte "Lokale bestanden".
+Zodra je een cloudopslagservice hebt verbonden, tik je op het pictogram om alle beschikbare bestanden en mappen te bekijken. Je kunt de ingebouwde bestandsbeheerder gebruiken om met deze bestanden te werken — downloaden, hernoemen, verplaatsen en meer. Wanneer je een download start, verschijnt het bestand in de overdrachtsrij. Om de overdrachtsrij te bekijken, ga je naar "Instellingen" → "Bestandsbeheerder" → "Bestandsoverdrachtstaken", of tik je op de knop "Bestandsoverdrachten" die in de navigatiebalk verschijnt terwijl er overdrachten lopen. Alle gedownloade bestanden en mappen zijn beschikbaar in het gedeelte "Bestanden in deze applicatie" van het tabblad "Bestanden".
 
 ## Bovenste werkbalk
 
@@ -171,7 +171,7 @@ Wanneer je meerdere bestanden in je cloudopslag in deze app wilt beheren, kun je
 Naast de bestandstitel zie je een beletselteken "..." (drie punten) – dit is het actiemenu.  
 Tik erop om een lijst met beschikbare acties te onthullen:
 
-- **Audio-tags bewerken**: Door deze optie te selecteren, krijg je toegang tot de ingebouwde taggeditor, waarmee je audiotags voor het gekozen bestand kunt wijzigen. Het bestand wordt tijdelijk gedownload naar een tijdelijke map en daarna geüpload naar de opslag nadat je de wijzigingen bevestigt.  
+- **Audiotags bewerken**: Door deze optie te selecteren, krijg je toegang tot de ingebouwde taggeditor, waarmee je audiotags voor het gekozen bestand kunt wijzigen. Het bestand wordt tijdelijk gedownload naar een tijdelijke map en daarna geüpload naar de opslag nadat je de wijzigingen bevestigt.  
 - **Toevoegen aan Favorieten**: Met deze actie voeg je het bestand toe aan je lijst met favoriete bestanden voor snelle en gemakkelijke toegang.  
 - **Downloaden**: Kies deze actie om het bestand of de map naar je apparaat te downloaden, zodat het beschikbaar is voor offline gebruik.  
 - **Hernoemen**: Met deze optie kun je het bestand rechtstreeks op de externe opslag hernoemen voor aangepaste bestandsnaamgeving.  

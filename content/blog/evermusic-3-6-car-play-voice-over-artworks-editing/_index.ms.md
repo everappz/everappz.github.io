@@ -35,7 +35,7 @@ Evermusic kini berfungsi dengan Apple CarPlay. Akses senarai main dan album anda
 Evermusic 3.6 termasuk sokongan VoiceOver lengkap untuk pengguna dengan masalah penglihatan:
 
 - Semua elemen UI mempunyai label deskriptif dan petunjuk kebolehcapaian
-- Mod **Simple User Interface** dalam **Settings > Accessibility** mengurangkan kekacauan visual
+- **Mod Teks** dalam **Tetapan > Aksesibiliti** mengurangkan kekacauan visual
 - Navigasi lancar di seluruh aplikasi
 
 Ini menjadikan Evermusic salah satu daripada beberapa pemain muzik pihak ketiga dengan sokongan VoiceOver menyeluruh di iOS.
@@ -44,7 +44,7 @@ Ini menjadikan Evermusic salah satu daripada beberapa pemain muzik pihak ketiga 
 
 Mainkan audio Evermusic bersama aplikasi lain secara serentak.
 
-- Aktifkan dalam **Settings > Audio Player > General > Audio Output Mode**
+- Aktifkan dalam **Tetapan > Pemain audio > Umum > Mod output audio**
 - Berguna untuk mencampurkan muzik dengan audio permainan, navigasi atau aplikasi DJ
 
 ## Sambung Semula Main Balik Automatik
@@ -54,7 +54,7 @@ Evermusic menyimpan kedudukan pendengaran anda secara automatik. Apabila anda me
 - **Baris gilir**, **trek semasa** dan **kedudukan main balik** anda dipulihkan
 - Ideal untuk buku audio dan podcast
 
-Aktifkan di: **Settings > Audio Player > General > Save Audio Player State**
+Aktifkan di: **Tetapan > Pemain audio > Umum > Simpan baris gilir main balik** untuk memulihkan baris gilir dan trek semasa anda, dan **Simpan kedudukan main balik** untuk mengingati kedudukan main balik dalam setiap fail
 
 ## Penyuntingan Karya Seni dan Tag
 
@@ -91,5 +91,5 @@ Ya. Evermusic termasuk editor tag terbina dalam yang berfungsi dengan fail FLAC,
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Evermusic mengingati di mana saya berhenti mendengar?" closed="true" %}}
-Ya. Apabila "Save Audio Player State" diaktifkan, Evermusic memulihkan baris gilir, trek semasa dan kedudukan main balik tepat anda apabila anda membuka semula aplikasi.
+Ya. Apabila "Simpan baris gilir main balik" diaktifkan, Evermusic memulihkan baris gilir dan trek semasa anda apabila anda membuka semula aplikasi. Hidupkan juga "Simpan kedudukan main balik" untuk meneruskan setiap fail pada kedudukan tepat anda berhenti.
 {{% /ls-details %}}

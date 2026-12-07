@@ -3,12 +3,12 @@ weight: 2
 date: '2025-06-12T17:00:00+00:00'
 title: 'Flacbox - Hi-Res Audioplayer für iPhone und Mac'
 layout: hextra-home
-description: "Spielen und laden Sie FLAC-, DSD-, APE-, ALAC-Dateien auf Ihrem iPhone. Hören Sie Ihre Musik direkt aus dem Cloud-Speicher oder Computer mit Equalizer."
+description: "Spiele und lade FLAC-, DSD-, APE-, ALAC-Dateien auf deinem iPhone. Höre deine Musik direkt aus dem Cloud-Speicher oder Computer mit Equalizer."
 keywords: ["FLAC-Player iPhone", "verlustfreier Musikplayer", "Hi-Res Audioplayer", "DSD-Player iOS", "ALAC-Player iPhone", "Offline-Musikplayer iOS", "Cloud-Musikplayer", "Musik von NAS streamen", "FLAC auf iPhone abspielen", "iPhone-Musikplayer mit Tags", "Mac-Musikplayer", "Musik herunterladen iPhone", "Audio-Equalizer iOS", "USB-Musikplayer iPhone", "Multi-Cloud-Musikplayer", "SMB WebDAV DLNA-Player", "iTunes-Dateifreigabe-App", "AirPlay- und Chromecast-Unterstützung"]
 tags: ["FLAC-Player", "Hi-Res Audio", "Offline-Wiedergabe", "Cloud-Musik", "DSD-Audio", "Mac-Apps", "iPhone-Apps", "USB-Audio iOS", "Musikdateimanager", "Audio-Equalizer", "Metadaten-Editor", "MP3-Player", "SMB-Player", "Chromecast-Musik", "CarPlay-Musikplayer", "Multiformatunterstützung", "Musikstreaming", "Audiobibliothek-Manager"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC-Wiedergabe, Cloud-Streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio-Equalizer mit Voreinstellungen, Crossfade und lückenlose Wiedergabe, M3U-Playlist Import/Export, Textanzeige, Audio-Lesezeichen, Apple CarPlay, AirPlay und Chromecast, SMB/WebDAV/DLNA-Unterstützung, USB-Stick-Wiedergabe, Last.fm-Scrobbling, Integrierter Tag-Editor"
+features: "Hi-Res FLAC/DSD/APE/ALAC-Wiedergabe, Cloud-Streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio-Equalizer mit Voreinstellungen, lückenlose Wiedergabe, M3U-Playlist Import/Export, Textanzeige, Audio-Lesezeichen, Apple CarPlay, AirPlay und Chromecast, SMB/WebDAV/DLNA-Unterstützung, USB-Stick-Wiedergabe, Last.fm-Scrobbling, Integrierter Tag-Editor"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -51,9 +51,9 @@ Flacbox
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Spielen Sie FLAC, ALAC, APE, DSD und mehr in verlustfreier Qualität  
-• Laden Sie Musik herunter und hören Sie offline mit voller Kontrolle  
-• Streamen Sie von Google Drive, Dropbox, NAS oder Computer   
+• Spiele FLAC, ALAC, APE, DSD und mehr in verlustfreier Qualität  
+• Lade Musik herunter und höre offline mit voller Kontrolle  
+• Streame von Google Drive, Dropbox, NAS oder Computer   
 {{< /ls-hero-paragraph >}}
 </div>
 
@@ -71,27 +71,27 @@ Flacbox
 
   {{< ls-glass-feature-card
     title="Verlustfreie Musik streamen"
-    subtitle=`Genießen Sie verlustfreie Musik auf iPhone, iPad und Mac ohne Abonnements.<br><br>
-Verbinden Sie Ihren Cloud-Speicher, um FLAC, ALAC, MKA und mehr kostenlos zu streamen. Übertragen Sie einfach auf Chromecast- und AirPlay-Geräte.<br><br>
-Erstellen Sie Ihre Musikbibliothek, organisieren Sie Titel nach Album, Künstler und Genre. Verbessern Sie den Sound mit integriertem Equalizer, Tonhöhen-/Geschwindigkeitssteuerung und Bassverstärkung.`
+    subtitle=`Genieße verlustfreie Musik auf iPhone, iPad und Mac ohne Abonnements.<br><br>
+Verbinde deinen Cloud-Speicher, um FLAC, ALAC, MKA und mehr kostenlos zu streamen. Übertrage einfach auf Chromecast- und AirPlay-Geräte.<br><br>
+Erstelle deine Musikbibliothek, organisiere Titel nach Album, Künstler und Genre. Verbessere den Sound mit integriertem Equalizer, Tonhöhen-/Geschwindigkeitssteuerung und Bassverstärkung.`
     icon="status-online"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
 
   {{< ls-glass-feature-card
     title="Hi-Res Audio abspielen"
-    subtitle=`Genießen Sie Studioqualität mit Unterstützung für über 120 Audioformate, darunter FLAC, ALAC, WAV, AIFF und DSD.<br><br>
+    subtitle=`Genieße Studioqualität mit Unterstützung für über 120 Audioformate, darunter FLAC, ALAC, WAV, AIFF und DSD.<br><br>
 Flacbox spielt auch MP3, AAC, OGG, APE, MOD, MKA und erweiterte Container wie MKV, MP4 und MOV.<br><br>
-Mit breiter Codec-Kompatibilität ist Ihre gesamte Sammlung zugänglich – keine Konvertierung erforderlich.`
+Mit breiter Codec-Kompatibilität ist deine gesamte Sammlung zugänglich – keine Konvertierung erforderlich.`
     icon="volume-up"
     style="background: radial-gradient(circle at 50% 80%, rgba(236,72,153,0.15), transparent);"
   >}}
 
   {{< ls-glass-feature-card
     title="Herunterladen & offline hören"
-    subtitle=`Bleiben Sie mit Ihrer Musik verbunden, auch wenn Sie offline sind.<br><br>
-Laden Sie komplette Alben, Genres, Playlists und Titel auf Ihr Gerät herunter. Verwenden Sie Wi-Fi Drive oder iTunes-Dateifreigabe, um Audio von Mac oder PC zu übertragen.<br><br>
-Streamen Sie von USB-Sticks oder Netzwerkspeicher (NAS) und genießen Sie Ihre gesamte Musikbibliothek ohne Internetzugang.`
+    subtitle=`Bleib mit deiner Musik verbunden, auch wenn du offline bist.<br><br>
+Lade komplette Alben, Genres, Playlists und Titel auf dein Gerät herunter. Verwende Wi-Fi Drive oder iTunes-Dateifreigabe, um Audio von Mac oder PC zu übertragen.<br><br>
+Streame von USB-Sticks oder Netzwerkspeicher (NAS) und genieße deine gesamte Musikbibliothek ohne Internetzugang.`
     icon="download"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}
@@ -112,41 +112,41 @@ Umfassende Funktionen
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Audioqualität" subtitle="Genießen Sie High-Fidelity-Ausgabe mit Abtastraten von 8 kHz bis 384 kHz, Standard- oder Mix-Ausgabemodi und Unterstützung für 1 to 7 audio channels." icon="volume-up" >}}
-  {{< ls-feature-card title="Verlustfreies & Hi-Res Audio" subtitle="Spielen Sie verlustfreie und Hi-Res-Formate wie FLAC, ALAC, WAV, AIFF, APE, WV und DSF (DSD) sowie MP3, AAC, OGG und OPUS mit Abtastraten bis zu 384 kHz." icon="music-note" >}}
-  {{< ls-feature-card title="Tracker- & MOD-Musik" subtitle="Spielen Sie klassische Tracker- und Modul-Musik nativ ab, darunter MOD, XM, IT und S3M aus der Chiptune- und Demoszene, die die meisten Player nicht öffnen können." icon="table" >}}
+  {{< ls-feature-card title="Audioqualität" subtitle="Genieße High-Fidelity-Ausgabe mit Abtastraten von 8 kHz bis 384 kHz, Standard- oder Mix-Ausgabemodi und Unterstützung für 1 to 7 audio channels." icon="volume-up" >}}
+  {{< ls-feature-card title="Verlustfreies & Hi-Res Audio" subtitle="Spiele verlustfreie und Hi-Res-Formate wie FLAC, ALAC, WAV, AIFF, APE, WV und DSF (DSD) sowie MP3, AAC, OGG und OPUS mit Abtastraten bis zu 384 kHz." icon="music-note" >}}
+  {{< ls-feature-card title="Tracker- & MOD-Musik" subtitle="Spiele klassische Tracker- und Modul-Musik nativ ab, darunter MOD, XM, IT und S3M aus der Chiptune- und Demoszene, die die meisten Player nicht öffnen können." icon="table" >}}
 
-  {{< ls-feature-card title="Audio-Engines" subtitle="Wählen Sie aus drei Wiedergabe-Engines: der Standard-Systemengine, einer vielseitigen FFmpeg-Engine und der professionellen BASS™-Engine, die Effekte, DSP und Visualisierungen freischaltet." icon="switch-horizontal" >}}
-  {{< ls-feature-card title="Audioeffekte" subtitle="Formen Sie Ihren Klang in Echtzeit mit Hall, Delay, Echo, Chorus, Flanger, Phaser, Auto-Wah, Verzerrung, einem Kompressor und natürlichem Kopfhörer-Crossfeed." icon="lightning-bolt" >}}
-  {{< ls-feature-card title="DSP-Kette" subtitle="Bauen Sie Ihre eigene Echtzeit-Signalkette aus professionellen Filtern und EQ-Bändern, Sättigung und einem Bit Crusher sowie kreativen Prozessoren wie Tremolo und Stereobreite." icon="chip" >}}
+  {{< ls-feature-card title="Audio-Engines" subtitle="Wähle aus drei Wiedergabe-Engines: der Standard-Systemengine, einer vielseitigen FFmpeg-Engine und der professionellen BASS™-Engine, die Audioeffekte und DSP freischaltet." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Audioeffekte" subtitle="Forme deinen Klang in Echtzeit mit Hall, Delay, Echo, Chorus, Flanger, Phaser, Auto-Wah, Verzerrung, einem Kompressor und natürlichem Kopfhörer-Crossfeed." icon="lightning-bolt" >}}
+  {{< ls-feature-card title="DSP-Kette" subtitle="Baue deine eigene Echtzeit-Signalkette aus professionellen Filtern und EQ-Bändern, Sättigung und einem Bit Crusher sowie kreativen Prozessoren wie Tremolo und Stereobreite." icon="chip" >}}
 
-  {{< ls-feature-card title="Audio-Equalizer" subtitle="Feinabstimmung Ihres Klangs mit einem Multiband-Equalizer, fertigen Genre-Voreinstellungen, manueller Steuerung und Vorverstärkung, um leise Titel ohne Clipping anzuheben." icon="adjustments" >}}
-  {{< ls-feature-card title="Musik-Visualizer" subtitle="Sehen Sie animierte Vollbild-Visualisierungen, die live auf Ihre Musik reagieren – wählen Sie aus einer großen Voreinstellungsbibliothek oder lassen Sie sie automatisch wechseln." icon="sparkles" >}}
-  {{< ls-feature-card title="Wiedergabesteuerung" subtitle="Passen Sie die Wiedergabegeschwindigkeit ohne Tonhöhenänderung an, speichern und stellen Sie Warteschlange und Position wieder her und nutzen Sie Schlaftimer, Zufallswiedergabe, Wiederholung und Hintergrundwiedergabe." icon="play" >}}
+  {{< ls-feature-card title="Audio-Equalizer" subtitle="Feinabstimmung deines Klangs mit einem Multiband-Equalizer, fertigen Genre-Voreinstellungen, manueller Steuerung und Vorverstärkung, um leise Titel ohne Clipping anzuheben." icon="adjustments" >}}
+  {{< ls-feature-card title="Musik-Visualizer" subtitle="Sieh dir animierte Vollbild-Visualisierungen an, die live auf deine Musik reagieren – wähle aus einer großen Voreinstellungsbibliothek oder lass sie automatisch wechseln." icon="sparkles" >}}
+  {{< ls-feature-card title="Wiedergabesteuerung" subtitle="Passe die Wiedergabegeschwindigkeit ohne Tonhöhenänderung an, speichere Warteschlange und Position und stelle sie wieder her und nutze Schlaftimer, Zufallswiedergabe, Wiederholung und Hintergrundwiedergabe." icon="play" >}}
 
-  {{< ls-feature-card title="Cloud-Streaming" subtitle="Streamen Sie direkt von iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA und pCloud sowie datenschutzorientierten Clouds wie Internxt und Proton Drive." icon="cloud" >}}
-  {{< ls-feature-card title="Medienserver" subtitle="Verbinden Sie Ihre persönlichen Medienserver, darunter Plex, Subsonic, Navidrome, Jellyfin und Emby, um Ihre gesamte Musikbibliothek zu öffnen und zu streamen." icon="server" >}}
-  {{< ls-feature-card title="Computer & NAS" subtitle="Verbinden Sie einen Computer oder ein NAS über SMB, WebDAV, DLNA, FTP, SFTP oder NFS, mit nativer Unterstützung für QNAP, Synology, Nextcloud und WD My Cloud Home." icon="desktop-computer" >}}
+  {{< ls-feature-card title="Cloud-Streaming" subtitle="Streame direkt von iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA und pCloud sowie datenschutzorientierten Clouds wie Internxt und Proton Drive." icon="cloud" >}}
+  {{< ls-feature-card title="Medienserver" subtitle="Verbinde deine persönlichen Medienserver, darunter Plex, Subsonic, Navidrome, Jellyfin und Emby, um deine gesamte Musikbibliothek zu öffnen und zu streamen." icon="server" >}}
+  {{< ls-feature-card title="Computer & NAS" subtitle="Verbinde einen Computer oder ein NAS über SMB, WebDAV, DLNA, FTP, SFTP oder NFS, mit nativer Unterstützung für QNAP, Synology, Nextcloud und WD My Cloud Home." icon="desktop-computer" >}}
 
-  {{< ls-feature-card title="USB-Speicherkarten" subtitle="Spielen Sie Musik direkt von SD-Karten und USB-Sticks über externe Lesegeräte wie den SanDisk iXpand ab – ohne Importieren oder Synchronisieren." icon="inbox" >}}
-  {{< ls-feature-card title="AirPlay & Chromecast" subtitle="Senden Sie Ihre Musik drahtlos an Apple TV, HomePod, smarte Lautsprecher und mehr mit integrierter Unterstützung für AirPlay, AirPlay 2 und Google Chromecast." icon="device-mobile" >}}
-  {{< ls-feature-card title="Apple CarPlay" subtitle="Fahren und hören Sie sicher mit einer einfachen, dedizierten Apple CarPlay-Oberfläche zum Auswählen und Steuern von Musik aus Cloud-, lokalen und Offline-Quellen." icon="map" >}}
+  {{< ls-feature-card title="USB-Speicherkarten" subtitle="Spiele Musik direkt von SD-Karten und USB-Sticks über externe Lesegeräte wie den SanDisk iXpand ab – ohne Importieren oder Synchronisieren." icon="inbox" >}}
+  {{< ls-feature-card title="AirPlay & Chromecast" subtitle="Sende deine Musik drahtlos an Apple TV, HomePod, smarte Lautsprecher und mehr mit integrierter Unterstützung für AirPlay, AirPlay 2 und Google Chromecast." icon="device-mobile" >}}
+  {{< ls-feature-card title="Apple CarPlay" subtitle="Fahre und höre sicher mit einer einfachen, dedizierten Apple CarPlay-Oberfläche zum Auswählen und Steuern von Musik aus Cloud-, lokalen und Offline-Quellen." icon="map" >}}
 
-  {{< ls-feature-card title="Offline hören" subtitle="Laden Sie Songs, Alben und ganze Künstler herunter, um ohne Internet zu hören, oder aktivieren Sie den Audio-Cache, um zuletzt gespielte Titel automatisch zu speichern." icon="download" >}}
-  {{< ls-feature-card title="Automatische Synchronisierung" subtitle="Halten Sie Ihre Bibliothek automatisch zwischen Ihrem Cloud-Speicher und lokalen Ordnern synchron, sodass neu hinzugefügte Dateien ohne manuellen Aufwand erscheinen." icon="refresh" >}}
-  {{< ls-feature-card title="Medienbibliothek" subtitle="Fügen Sie Ihre Musik hinzu und organisieren Sie sie automatisch nach Album, Künstler, Album-Künstler, Genre und Komponist anhand der in Ihren Dateien eingebetteten Tags." icon="library" >}}
+  {{< ls-feature-card title="Offline hören" subtitle="Lade Songs, Alben und ganze Künstler herunter, um ohne Internet zu hören, oder aktiviere den Audio-Cache, um zuletzt gespielte Titel automatisch zu speichern." icon="download" >}}
+  {{< ls-feature-card title="Automatische Synchronisierung" subtitle="Halte deine Bibliothek automatisch zwischen deinem Cloud-Speicher und lokalen Ordnern synchron, sodass neu hinzugefügte Dateien ohne manuellen Aufwand erscheinen." icon="refresh" >}}
+  {{< ls-feature-card title="Medienbibliothek" subtitle="Füge deine Musik hinzu und organisiere sie automatisch nach Album, Künstler, Album-Künstler, Genre und Komponist anhand der in deinen Dateien eingebetteten Tags." icon="library" >}}
 
-  {{< ls-feature-card title="Benutzerdefinierte Playlists" subtitle="Erstellen, bearbeiten und sortieren Sie Ihre eigenen Playlists, machen Sie sie offline verfügbar und importieren oder exportieren Sie sie in den Formaten M3U, M3U8 und CUE." icon="collection" >}}
-  {{< ls-feature-card title="Dateimanager" subtitle="Verwalten Sie Ihre Musik mit dem integrierten Dateimanager und erledigen Sie alltägliche Vorgänge wie Kopieren, Verschieben, Umbenennen und Löschen, um Ordnung zu halten." icon="folder" >}}
-  {{< ls-feature-card title="ID3-Tag-Editor" subtitle="Korrigieren Sie falsche oder fehlende Metadaten mit dem integrierten ID3-Tag-Editor und aktualisieren Sie Titel, Künstler, Album, Genre und mehr mit wenigen Fingertipps." icon="pencil-alt" >}}
+  {{< ls-feature-card title="Benutzerdefinierte Playlists" subtitle="Erstelle, bearbeite und sortiere deine eigenen Playlists, mach sie offline verfügbar und importiere oder exportiere sie in den Formaten M3U, M3U8 und CUE." icon="collection" >}}
+  {{< ls-feature-card title="Dateimanager" subtitle="Verwalte deine Musik mit dem integrierten Dateimanager und erledige alltägliche Vorgänge wie Kopieren, Verschieben, Umbenennen und Löschen, um Ordnung zu halten." icon="folder" >}}
+  {{< ls-feature-card title="ID3-Tag-Editor" subtitle="Korrigiere falsche oder fehlende Metadaten mit dem integrierten ID3-Tag-Editor und aktualisiere Titel, Künstler, Album, Genre und mehr mit wenigen Fingertipps." icon="pencil-alt" >}}
 
-  {{< ls-feature-card title="Erweiterte Suche" subtitle="Finden Sie schnell jeden Song, Künstler oder jedes Album in Ihrer gesamten Sammlung mit einer intelligenten, schnellen Suche für sehr große Musikbibliotheken." icon="search" >}}
-  {{< ls-feature-card title="Schnellzugriff" subtitle="Springen Sie mit Recently Played, Favorites und Bookmarks direkt zurück zu dem, was zählt, sodass Ihre Lieblingstitel immer nur einen Fingertipp entfernt sind." icon="clock" >}}
-  {{< ls-feature-card title="Texte & Kommentare" subtitle="Zeigen Sie zeitgesteuerte Texte und Songnotizen in jedem Titel während der Wiedergabe an und fügen Sie das Lyrics-Widget zu Ihrem Home Screen für schnellen Überblick hinzu." icon="annotation" >}}
+  {{< ls-feature-card title="Erweiterte Suche" subtitle="Finde schnell jeden Song, Künstler oder jedes Album in deiner gesamten Sammlung mit einer intelligenten, schnellen Suche für sehr große Musikbibliotheken." icon="search" >}}
+  {{< ls-feature-card title="Schnellzugriff" subtitle="Spring mit Recently Played, Favorites und Bookmarks direkt zurück zu dem, was zählt, sodass deine Lieblingstitel immer nur einen Fingertipp entfernt sind." icon="clock" >}}
+  {{< ls-feature-card title="Texte & Kommentare" subtitle="Zeige zeitgesteuerte Texte und Songnotizen in jedem Titel während der Wiedergabe an und füge das Lyrics-Widget zu deinem Home Screen für schnellen Überblick hinzu." icon="annotation" >}}
 
-  {{< ls-feature-card title="Widgets" subtitle="Fügen Sie Home Screen-Widgets hinzu, die Ihre Wiedergabe-Warteschlange anzeigen und Sie genau dort weitermachen lassen, wo Sie zuletzt aufgehört haben." icon="view-grid" >}}
-  {{< ls-feature-card title="Hörbuch-Unterstützung" subtitle="Hören Sie Hörbücher mit Lesezeichen, Schlaftimer, einstellbarer Geschwindigkeit und Wiedergabefortsetzung, die genau dort ansetzt, wo Sie zuletzt gestoppt haben." icon="book-open" >}}
-  {{< ls-feature-card title="Last.fm-Integration" subtitle="Verbinden Sie Ihr Last.fm-Konto, um Titel zu scrobbeln, Ihre Hörstatistiken zu verfolgen und mit der Zeit personalisierte Musikempfehlungen zu erhalten." icon="chart-bar" >}}
+  {{< ls-feature-card title="Widgets" subtitle="Füge Home Screen-Widgets hinzu, die deine Wiedergabe-Warteschlange anzeigen und dich genau dort weitermachen lassen, wo du zuletzt aufgehört hast." icon="view-grid" >}}
+  {{< ls-feature-card title="Hörbuch-Unterstützung" subtitle="Höre Hörbücher mit Lesezeichen, Schlaftimer, einstellbarer Geschwindigkeit und Wiedergabefortsetzung, die genau dort ansetzt, wo du zuletzt gestoppt hast." icon="book-open" >}}
+  {{< ls-feature-card title="Last.fm-Integration" subtitle="Verbinde dein Last.fm-Konto, um Titel zu scrobbeln, deine Hörstatistiken zu verfolgen und mit der Zeit personalisierte Musikempfehlungen zu erhalten." icon="chart-bar" >}}
 
 {{< /cards >}}
 
@@ -187,7 +187,7 @@ Intuitives Design
     title="Playlist-Manager" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Erstellen Sie Playlists, ändern Sie die Reihenfolge, exportieren Sie in M3U oder ZIP zur Sicherung oder Weitergabe." 
+    subtitle="Erstelle Playlists, ändere die Reihenfolge, exportiere in M3U oder ZIP zur Sicherung oder Weitergabe." 
     icon="collection"
   >}}
 
@@ -196,7 +196,7 @@ Intuitives Design
     title="Medienbibliothek" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Organisieren Sie Songs nach Album, Künstler oder Genre mit Audio-Tags und Metadaten." 
+    subtitle="Organisiere Songs nach Album, Künstler oder Genre mit Audio-Tags und Metadaten." 
     icon="library"
   >}}
 
@@ -205,7 +205,7 @@ Intuitives Design
     title="Cloud-Speicher" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Streamen Sie Musik von Google Drive, Dropbox, OneDrive und anderen Cloud-Diensten." 
+    subtitle="Streame Musik von Google Drive, Dropbox, OneDrive und anderen Cloud-Diensten." 
     icon="cloud"
   >}}
 
@@ -214,7 +214,7 @@ Intuitives Design
     title="iCloud Drive" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Speichern Sie verlustfreie Musik in iCloud und streamen Sie sie direkt ohne Download." 
+    subtitle="Speichere verlustfreie Musik in iCloud und streame sie direkt ohne Download." 
     icon="wifi"
   >}}
 
@@ -248,7 +248,7 @@ Intuitives Design
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center">
   {{< ls-info-paragraph border="true" >}}
-   <strong>Familienfreigabe</strong>: Alle Käufe und Abonnements unterstützen die Familienfreigabe, sodass Sie den Premium-Zugang mit Ihrer Familie teilen können.<br><strong>Universeller Zugang</strong>: Lebenslange und Abonnementpläne werden über iCloud-Synchronisierung zwischen iOS- und Mac-Geräten geteilt.<br><strong>Preise</strong>: Die Preise werden in US-Dollar für die USA angezeigt. Der endgültige Preis kann je nach Region variieren.  
+   <strong>Familienfreigabe</strong>: Alle Käufe und Abonnements unterstützen die Familienfreigabe, sodass du den Premium-Zugang mit deiner Familie teilen kannst.<br><strong>Universeller Zugang</strong>: Lebenslange und Abonnementpläne werden über iCloud-Synchronisierung zwischen iOS- und Mac-Geräten geteilt.<br><strong>Preise</strong>: Die Preise werden in US-Dollar für die USA angezeigt. Der endgültige Preis kann je nach Region variieren.  
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -269,12 +269,12 @@ Intuitives Design
 <div class="hx:w-full">
 
 {{% ls-details title="Wie funktioniert Flacbox?" closed="true" %}}
-Flacbox ist ein Hi-Res-Musikplayer, mit dem Sie Audiotitel wie normale Dateien verwalten können.<br>
-Sie können Ihre gesamte Musiksammlung in Cloud-Dienste wie Dropbox, Google Drive oder ein persönliches NAS hochladen und Musik direkt aus der Cloud mit voller Kontrolle abspielen.<br><br>
-Keine iTunes-Synchronisierung erforderlich – laden Sie einfach von Ihrem PC oder Mac hoch, wie Sie es mit jeder Datei tun.<br>
-Um offline zu hören, verwenden Sie den integrierten Download-Manager, um Musik auf Ihrem Gerät zu speichern.<br><br>
+Flacbox ist ein Hi-Res-Musikplayer, mit dem du Audiotitel wie normale Dateien verwalten kannst.<br>
+Du kannst deine gesamte Musiksammlung in Cloud-Dienste wie Dropbox, Google Drive oder ein persönliches NAS hochladen und Musik direkt aus der Cloud mit voller Kontrolle abspielen.<br><br>
+Keine iTunes-Synchronisierung erforderlich – lade einfach von deinem PC oder Mac hoch, wie du es mit jeder Datei tust.<br>
+Um offline zu hören, verwende den integrierten Download-Manager, um Musik auf deinem Gerät zu speichern.<br><br>
 
-Erkunden Sie unsere Anleitungen für weitere Details:<br>
+Erkunde unsere Anleitungen für weitere Details:<br>
 - [Flacbox-Anleitung](/docs/guide/flacbox/flacbox-guide)<br>
 - [Wie man Musik von iCloud Drive auf iPhone oder Mac abspielt.](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>
 - [Wie man den DLNA-Medienserver unter Windows 10 aktiviert und Musik auf dem iPhone abspielt.](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br>
@@ -286,13 +286,13 @@ Erkunden Sie unsere Anleitungen für weitere Details:<br>
 
 {{% ls-details title="Ist Flacbox kostenlos?" closed="true" %}}
 Flacbox ist kostenlos nutzbar mit einigen Einschränkungen, die durch ein Upgrade auf die Premium-Version aufgehoben werden können.<br>
-Sie können zwischen einem einmaligen lebenslangen Kauf oder zwei Abonnementoptionen (monatlich oder jährlich) wählen. Die Preise können je nach Region variieren.<br><br>
+Du kannst zwischen einem einmaligen lebenslangen Kauf oder zwei Abonnementoptionen (monatlich oder jährlich) wählen. Die Preise können je nach Region variieren.<br><br>
 
-Familienfreigabe ist für alle Pläne aktiviert, sodass Sie die Premium-Version mit Ihren Familienmitgliedern teilen können.<br><br>
+Familienfreigabe ist für alle Pläne aktiviert, sodass du die Premium-Version mit deinen Familienmitgliedern teilen kannst.<br><br>
 
-Premium-Käufe und Abonnements werden über iCloud zwischen iOS und Mac geteilt. Um Ihren Kauf zu synchronisieren, stellen Sie sicher, dass iCloud aktiviert ist, öffnen Sie die App auf Ihrem iOS-Gerät und warten Sie eine Minute, bis die Synchronisierung abgeschlossen ist.<br><br>
+Premium-Käufe und Abonnements werden über iCloud zwischen iOS und Mac geteilt. Um deinen Kauf zu synchronisieren, stelle sicher, dass iCloud aktiviert ist, öffne die App auf deinem iOS-Gerät und warte eine Minute, bis die Synchronisierung abgeschlossen ist.<br><br>
 
-[Lesen Sie mehr über die Unterschiede zwischen Flacbox und Flacbox Premium](/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/)
+[Lies mehr über die Unterschiede zwischen Flacbox und Flacbox Premium](/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/)
 {{% /ls-details %}}
 
 
@@ -302,46 +302,46 @@ Es verwendet eine benutzerdefinierte Audio-Engine, um nahezu alle Formate zu ver
 
 **Evermusic** hingegen unterstützt Standard-Audioformate und enthält erweiterte Funktionen wie Crossfade-Wiedergabe, lückenlose Wiedergabe, Audio-Equalizer, Wiedergabegeschwindigkeitssteuerung und mehr.<br><br>
 
-Wenn Sie hauptsächlich MP3, ALAC oder FLAC verwenden, ist **Evermusic** möglicherweise die bessere Wahl für seine Wiedergabefunktionen.<br>
-Wenn Sie eine breite Kompatibilität mit verschiedenen Audiodateitypen benötigen, ist **Flacbox** die richtige Wahl.<br><br>
+Wenn du hauptsächlich MP3, ALAC oder FLAC verwendest, ist **Evermusic** möglicherweise die bessere Wahl für seine Wiedergabefunktionen.<br>
+Wenn du eine breite Kompatibilität mit verschiedenen Audiodateitypen benötigst, ist **Flacbox** die richtige Wahl.<br><br>
 
-[Erfahren Sie mehr über die Unterschiede zwischen Flacbox und Evermusic](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-flacbox/)
+[Erfahre mehr über die Unterschiede zwischen Flacbox und Evermusic](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-flacbox/)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie synchronisiere ich Flacbox?" closed="true" %}}
 
 **Metadaten-Synchronisierung**  
-Wenn Sie Titel zu Ihrer Bibliothek hinzufügen, scannt ein Hintergrund-Metadatenleser Ihre Dateien und organisiert sie nach Künstler, Album, Genre und Komponist.<br>
-Sie können die Scan-Geschwindigkeit für schnelleres Laden anpassen, obwohl dies den Energieverbrauch erhöhen kann. Sie können es auch vollständig deaktivieren, um nur Dateinamen anstelle von Tags anzuzeigen.<br><br>
+Wenn du Titel zu deiner Bibliothek hinzufügst, scannt ein Hintergrund-Metadatenleser deine Dateien und organisiert sie nach Künstler, Album, Genre und Komponist.<br>
+Du kannst die Scan-Geschwindigkeit für schnelleres Laden anpassen, obwohl dies den Energieverbrauch erhöhen kann. Du kannst ihn auch vollständig deaktivieren, um nur Dateinamen anstelle von Tags anzuzeigen.<br><br>
 
-Der Metadatenleser **ändert nicht** Ihre ursprünglichen Audiodateien in der Cloud oder im lokalen Speicher. Wenn Sie Tags bearbeiten möchten, verwenden Sie den integrierten Tag-Editor aus dem Optionsmenü der Datei.<br><br>
+Der Metadatenleser **ändert nicht** deine ursprünglichen Audiodateien in der Cloud oder im lokalen Speicher. Wenn du Tags bearbeiten möchtest, verwende den integrierten Tag-Editor aus dem Optionsmenü der Datei.<br><br>
 
-Wenn die Hintergrundsynchronisierung aktiviert ist, läuft der Metadatenleser auch weiter, wenn die App im Hintergrund ist. Beachten Sie jedoch, dass iOS sie möglicherweise aussetzt, wenn sie zu viel Energie verbraucht.<br>
-Für große Bibliotheken wird empfohlen, Metadaten auf der Desktop-Version zu synchronisieren und die Funktion **Datensicherung und -wiederherstellung** zu verwenden, um sie auf Ihr Mobilgerät zu übertragen.<br><br>
+Wenn die Hintergrundsynchronisierung aktiviert ist, läuft der Metadatenleser auch weiter, wenn die App im Hintergrund ist. Beachte jedoch, dass iOS sie möglicherweise aussetzt, wenn sie zu viel Energie verbraucht.<br>
+Für große Bibliotheken wird empfohlen, Metadaten auf der Desktop-Version zu synchronisieren und die Funktion **Sichern und Wiederherstellen** zu verwenden, um sie auf dein Mobilgerät zu übertragen.<br><br>
 
-Verwenden Sie die Aktion **„Metadaten neu laden"**, um eine vollständige Metadatenaktualisierung in Ihrer Bibliothek zu erzwingen.<br><br>
+Verwende die Aktion **„Metadaten neu laden"**, um eine vollständige Metadatenaktualisierung in deiner Bibliothek zu erzwingen.<br><br>
 
-**Online-Musik-Synchronisierung**<br>
-Die Online-Synchronisierung ermöglicht es Ihnen, Musik aus dem Cloud-Speicher automatisch zu Ihrer Bibliothek hinzuzufügen.<br>
-Gehen Sie zu **Musikbibliothek-Einstellungen → Synchronisierungsordner**, wählen Sie die zu scannenden Ordner aus, und die App findet und fügt unterstützte Audiodateien hinzu.<br><br>
+**Cloud-Speicher-Scan**<br>
+Die Online-Synchronisierung ermöglicht es dir, Musik aus dem Cloud-Speicher automatisch zu deiner Bibliothek hinzuzufügen.<br>
+Gehe zu **Einstellungen → Bibliothek → Cloud-Speicher-Scan → Cloud-Ordner**, wähle die zu scannenden Ordner aus, und die App findet und fügt unterstützte Audiodateien hinzu.<br><br>
 
-Die Online-Synchronisierung funktioniert **nur, wenn die App aktiv ist**, daher ist es am besten, die App geöffnet zu lassen, an die Stromversorgung anzuschließen und **„Immer aktiver Bildschirm"** in den Einstellungen für schnellere Synchronisierung zu aktivieren.<br>
-Sie können dies auch auf dem Desktop tun und dann die Bibliothek mit Sicherung und Wiederherstellung auf das Mobilgerät übertragen.<br>
+Die Online-Synchronisierung funktioniert **nur, wenn die App aktiv ist**, daher ist es am besten, die App geöffnet zu lassen, an die Stromversorgung anzuschließen und **„Bildschirmsperre verhindern"** in den Einstellungen für schnellere Synchronisierung zu aktivieren.<br>
+Du kannst dies auch auf dem Desktop tun und dann die Bibliothek mit „Sichern und Wiederherstellen" auf das Mobilgerät übertragen.<br>
 Die Synchronisierungshäufigkeit kann konfiguriert werden (z. B. „sofort" startet die Synchronisierung jedes Mal, wenn die App geöffnet wird).
 
-**Offline-Musik-Synchronisierung**<br>  
+**Lokalen Speicher scannen**<br>  
 Dies scannt alle Ordner im **Dokumente**-Verzeichnis der App und fügt unterstützte lokale Dateien zur Musikbibliothek hinzu.<br>
 Dateien außerhalb der Sandbox der App (aufgrund der iOS/macOS-Sicherheit) müssen manuell hinzugefügt werden.<br>
-Führen Sie die Offline-Synchronisierung regelmäßig durch, um die Bibliothek mit Ihren lokalen Dateien aktuell zu halten.<br><br>
+Führe die Offline-Synchronisierung regelmäßig durch, um die Bibliothek mit deinen lokalen Dateien aktuell zu halten.<br><br>
 
 **Offline-Ordner**<br>  
 Die Aktivierung des Offline-Modus für ein Album, einen Künstler, ein Genre, eine Playlist oder einen Remote-Ordner lädt alle Dateien dieser Gruppe für den Offline-Zugriff herunter.<br>
 Sie werden im Abschnitt **Offline-Ordner** gespeichert.<br><br>
 
 Neue Dateien, die dem gleichen Remote-Ordner hinzugefügt werden, werden automatisch heruntergeladen.<br>
-Um **manuell zu synchronisieren**, tippen Sie auf das Dreipunktmenü und wählen Sie **„Synchronisieren"**.<br><br>
+Um **manuell zu synchronisieren**, tippe auf das Dreipunktmenü und wähle **„Synchronisieren"**.<br><br>
 
-Sie können auch **Synchronisierungs-Timeout-Intervalle** in den Einstellungen anpassen, um mehr Kontrolle über das Synchronisierungsverhalten zu haben und sicherzustellen, dass Ihre Offline-Musik aktuell bleibt.<br><br>
+Du kannst auch **Synchronisierungs-Timeout-Intervalle** in den Einstellungen anpassen, um mehr Kontrolle über das Synchronisierungsverhalten zu haben und sicherzustellen, dass deine Offline-Musik aktuell bleibt.<br><br>
 
 [Weiterlesen](/docs/guide/flacbox/flacbox-guide-music-library)
 
@@ -351,53 +351,53 @@ Sie können auch **Synchronisierungs-Timeout-Intervalle** in den Einstellungen a
 {{% ls-details title="Wie verwende ich Flacbox?" closed="true" %}}
 
 **Flacbox installieren**<br>
-Laden Sie die Flacbox-App aus dem App Store Ihres Geräts herunter und installieren Sie sie. Sie ist für iOS- und Mac-Geräte verfügbar.<br><br>
+Lade die Flacbox-App aus dem App Store deines Geräts herunter und installiere sie. Sie ist für iOS- und Mac-Geräte verfügbar.<br><br>
 
 **Die App öffnen**<br>
-Starten Sie Flacbox, indem Sie auf das Symbol auf dem Startbildschirm Ihres Geräts tippen.<br><br>
+Starte Flacbox, indem du auf das Symbol auf dem Startbildschirm deines Geräts tippst.<br><br>
 
-**Ihren Cloud-Dienst verbinden**<br>
-• Öffnen Sie die Registerkarte **Verbindungen**.<br>
-• Wählen Sie **Cloud-Dienst verbinden** aus dem Menü.<br>
-• Wählen Sie den gewünschten Cloud-Dienst aus der Liste.<br>
-• Geben Sie Ihre Anmeldedaten ein und tippen Sie auf **Fertig**.<br><br>
+**Deinen Cloud-Dienst verbinden**<br>
+• Öffne die Registerkarte **Verbindungen**.<br>
+• Wähle **Cloud-Speicher verbinden** aus dem Menü.<br>
+• Wähle den gewünschten Cloud-Dienst aus der Liste.<br>
+• Gib deine Anmeldedaten ein und tippe auf **Fertig**.<br><br>
 
-**Dateien von Ihrem Gerät importieren**<br>
-Sie können Dateien von Ihrem Gerät, einem externen USB-Stick, einem Computer oder einem NAS importieren.<br>
-• Öffnen Sie die Registerkarte **Lokale Dateien**.<br>
-• Tippen Sie auf **Dateien öffnen...** oder **Ordner öffnen...** im Menü **Dateien auf diesem Gerät**.<br>
-• Wählen Sie Dateien oder Ordner auf Ihrem Gerät.<br>
-• Tippen Sie auf **Öffnen**, um Dateien in die App zu importieren.<br><br>
+**Dateien von deinem Gerät importieren**<br>
+Du kannst Dateien von deinem Gerät, einem externen USB-Stick, einem Computer oder einem NAS importieren.<br>
+• Öffne die Registerkarte **Lokale Dateien**.<br>
+• Tippe auf **Dateien öffnen...** oder **Ordner öffnen...** im Menü **Dateien auf diesem Gerät**.<br>
+• Wähle Dateien oder Ordner auf deinem Gerät.<br>
+• Tippe auf **Öffnen**, um Dateien in die App zu importieren.<br><br>
 
-**Ihre Musik hinzufügen**<br>
-Sie haben zwei Möglichkeiten, Musik zu Flacbox hinzuzufügen: manuelles Hinzufügen oder automatische Synchronisierung.<br><br>
+**Deine Musik hinzufügen**<br>
+Du hast zwei Möglichkeiten, Musik zu Flacbox hinzuzufügen: manuelles Hinzufügen oder automatische Synchronisierung.<br><br>
 
 **Manuelles Hinzufügen**<br>
-• Tippen Sie auf **Musik hinzufügen** oder einen ähnlichen Menüpunkt.<br>
-• Wählen Sie Ordner/Dateien aus verbundenen Cloud-Diensten oder lokalen Dateien.<br>
-• Flacbox erstellt Links zu Ihren Titeln und behält die ursprünglichen Dateispeicherorte bei.<br>
-• Um Titel offline verfügbar zu machen, verwenden Sie den integrierten Download-Manager oder aktivieren Sie den Offline-Modus.<br><br>
+• Tippe auf **Musik hinzufügen** oder einen ähnlichen Menüpunkt.<br>
+• Wähle Ordner/Dateien aus verbundenen Cloud-Diensten oder lokalen Dateien.<br>
+• Flacbox erstellt Links zu deinen Titeln und behält die ursprünglichen Dateispeicherorte bei.<br>
+• Um Titel offline verfügbar zu machen, verwende den integrierten Download-Manager oder aktiviere den Offline-Modus.<br><br>
 
 **Automatische Synchronisierung**<br>
-• Gehen Sie zu **Musikbibliothek-Einstellungen**.<br>
-• Wählen Sie **Synchronisierungsordner**, um die automatische Synchronisierung zu aktivieren.<br>
-• Die App scannt ausgewählte Ordner, identifiziert Audiodateien und integriert sie in Ihre Bibliothek.<br><br>
+• Gehe zu den Einstellungen unter **Bibliothek**.<br>
+• Wähle **Cloud-Speicher-Scan**, um die automatische Synchronisierung zu aktivieren.<br>
+• Die App scannt ausgewählte Ordner, identifiziert Audiodateien und integriert sie in deine Bibliothek.<br><br>
 
-**Ihre Musikbibliothek erkunden**<br>
+**Deine Musikbibliothek erkunden**<br>
 • Organisiert nach Quellentypen und Musik-Tags.<br>
-• Abschnitte: Online-Musik, Offline-Musik, Lokale Dateien usw.<br>
+• Abschnitte: Online-Dateien, Offline-Musik, Lokale Dateien usw.<br>
 • Kategorien: Songs, Alben, Künstler, Genres, Komponisten.<br>
-• Verwenden Sie **Suche**, um Titel schnell zu finden.<br><br>
+• Verwende **Suche**, um Titel schnell zu finden.<br><br>
 
-**Ihre Einstellungen anpassen**<br>
-• Tippen Sie auf die Dreipunkttaste, um auf **Mehr Aktionen** und **Einstellungen** zuzugreifen.<br>
-• Passen Sie Metadaten-Synchronisierung, Personalisierung, Albumcover-Einstellungen, Playlists, Zuletzt gehört und Favoriten an.<br><br>
+**Deine Einstellungen anpassen**<br>
+• Tippe auf die Dreipunkttaste, um auf **Mehr Aktionen** und **Einstellungen** zuzugreifen.<br>
+• Passe Metadaten-Synchronisierung, Personalisierung, Albumcover-Einstellungen, Playlists, Zuletzt gehört und Favoriten an.<br><br>
 
-**Ihre Musik genießen**<br>
-Sobald Ihre Musik organisiert ist, verwenden Sie die obere Symbolleiste für Schnellaktionen wie **Suche**, **Alle abspielen**, **Zufallswiedergabe** und **Wiedergabe fortsetzen**.<br><br>
+**Deine Musik genießen**<br>
+Sobald deine Musik organisiert ist, verwende die obere Symbolleiste für Schnellaktionen wie **Suche**, **Alle wiedergeben**, **Alle zufällig wiedergeben** und **Wiedergabe fortsetzen**.<br><br>
 
 **Mehr erfahren**<br>
-Erkunden Sie In-App-Tutorials oder besuchen Sie diese Anleitungen:<br><br>
+Erkunde In-App-Tutorials oder besuche diese Anleitungen:<br><br>
 
 • [Flacbox-Anleitung](/docs/guide/flacbox/flacbox-guide)<br>
 • [Dateien in die Cloud hochladen und mit Flacbox verbinden](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
@@ -412,24 +412,24 @@ Erkunden Sie In-App-Tutorials oder besuchen Sie diese Anleitungen:<br><br>
 
 
 {{% ls-details title="Ist Flacbox sicher?" closed="true" %}}
-Flacbox verwendet nur offizielle SDK und sichere Verbindungen, um mit verbundenen Cloud-Diensten zu interagieren. Ihre Anmeldedaten und Ihr Passwort sind für die Anwendung nicht zugänglich. Alle Anfragen von der Anwendung an den Cloud-Dienst sind verschlüsselt.<br>
-Wenn Sie Benutzername und Passwort eingeben, zeigt Ihnen die Anwendung die offizielle Autorisierungsseite, die vom Cloud-Dienstanbieter bereitgestellt wird, und der gesamte Autorisierungsprozess findet außerhalb der Anwendung statt. Der Cloud-Dienstanbieter sendet nach erfolgreicher Autorisierung ein Auth-Token an die Anwendung, das für API-Aufrufe verwendet wird.<br><br>
+Flacbox verwendet nur offizielle SDK und sichere Verbindungen, um mit verbundenen Cloud-Diensten zu interagieren. Deine Anmeldedaten und dein Passwort sind für die Anwendung nicht zugänglich. Alle Anfragen von der Anwendung an den Cloud-Dienst sind verschlüsselt.<br>
+Wenn du Benutzername und Passwort eingibst, zeigt dir die Anwendung die offizielle Autorisierungsseite, die vom Cloud-Dienstanbieter bereitgestellt wird, und der gesamte Autorisierungsprozess findet außerhalb der Anwendung statt. Der Cloud-Dienstanbieter sendet nach erfolgreicher Autorisierung ein Auth-Token an die Anwendung, das für API-Aufrufe verwendet wird.<br><br>
 
-Auth-Token ist ein digitaler Schlüssel, der Drittanbieter-Anwendungen die Interaktion mit Cloud-Speicher ermöglicht. Das Auth-Token wird auf Ihrem Gerät in einem sicheren Systemspeicher namens Keychain gespeichert. Sie können Ihre Dateien vom verbundenen Cloud-Dienst auf das Gerät herunterladen, und diese Dateien werden im „Dokumente"-Verzeichnis der App abgelegt. Sie können diese Dateien jederzeit mit dem integrierten Dateimanager entfernen.<br>
-Die Anwendung teilt keine Informationen aus dem verbundenen Cloud-Konto. Sie können den Zugriff auf Ihr Cloud-Konto jederzeit widerrufen, indem Sie die Kontoeinstellungsseite in Ihrem Webbrowser öffnen.<br><br>
+Auth-Token ist ein digitaler Schlüssel, der Drittanbieter-Anwendungen die Interaktion mit Cloud-Speicher ermöglicht. Das Auth-Token wird auf deinem Gerät in einem sicheren Systemspeicher namens Keychain gespeichert. Du kannst deine Dateien vom verbundenen Cloud-Dienst auf das Gerät herunterladen, und diese Dateien werden im „Dokumente"-Verzeichnis der App abgelegt. Du kannst diese Dateien jederzeit mit dem integrierten Dateimanager entfernen.<br>
+Die Anwendung teilt keine Informationen aus dem verbundenen Cloud-Konto. Du kannst den Zugriff auf dein Cloud-Konto jederzeit widerrufen, indem du die Kontoeinstellungsseite in deinem Webbrowser öffnest.<br><br>
 
-Um das Auth-Token abzulehnen, melden Sie sich in Ihrem Webbrowser bei Ihrem Konto an und navigieren Sie zur Einstellungsseite. Dort finden Sie alle Drittanbieter-Apps, die mit Ihrem Cloud-Konto verbunden sind, und können sie entfernen, wenn Sie diese Anwendung nicht mehr verwenden möchten.<br><br>
+Um das Auth-Token abzulehnen, melde dich in deinem Webbrowser bei deinem Konto an und navigiere zur Einstellungsseite. Dort findest du alle Drittanbieter-Apps, die mit deinem Cloud-Konto verbunden sind, und kannst sie entfernen, wenn du diese Anwendung nicht mehr verwenden möchten.<br><br>
 
-Sie können auch die verbundenen Cloud-Konten in der Anwendung trennen, und das Auth-Token wird ebenfalls von Ihrem Gerät entfernt. Wenn Sie die Anwendung von Ihrem Gerät entfernen, werden auch alle heruntergeladenen Daten und Zugriffstoken entfernt.<br><br>
+Du kannst auch die verbundenen Cloud-Konten in der Anwendung trennen, und das Auth-Token wird ebenfalls von deinem Gerät entfernt. Wenn du die Anwendung von deinem Gerät entfernst, werden auch alle heruntergeladenen Daten und Zugriffstoken entfernt.<br><br>
 
 [Weiterlesen](/docs/guide/flacbox/flacbox-guide-connections)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie erstelle ich eine Playlist in Flacbox?" closed="true" %}}
-- Öffnen Sie den Playlists-Bereich.<br>
-- Tippen Sie auf die „+"-Taste oder die „..."-Taste oben rechts und wählen Sie „Neue Playlist".<br>
-- Geben Sie einen Namen für die Playlist ein und tippen Sie auf „Speichern". Der Dialog „Songs hinzufügen" wird angezeigt.<br>
-- Wählen Sie die Titel aus, die Sie der Playlist hinzufügen möchten.<br><br>
+- Öffne den Playlists-Bereich.<br>
+- Tippe auf die „+"-Taste oder die „..."-Taste oben rechts und wähle „Neue Playlist".<br>
+- Gib einen Namen für die Playlist ein und tippe auf „Speichern". Der Dialog „Lieder hinzufügen" wird angezeigt.<br>
+- Wähle die Titel aus, die du der Playlist hinzufügen möchtest.<br><br>
 
 [Weiterlesen](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
@@ -441,10 +441,10 @@ Derzeit unterstützt die Anwendung die beliebtesten Cloud-Dienste: iCloud Drive,
 {{% /ls-details %}}
 
 {{% ls-details title="Wie kann ich den Equalizer verwenden?" closed="true" %}}
-- Öffnen Sie den Audioplayer-Bildschirm.<br>
-- Tippen Sie auf das „Equalizer"-Symbol am unteren Bildschirmrand.<br>
-- Schalten Sie den Schalter oben rechts auf dem Equalizer-Bildschirm ein, um den Equalizer zu aktivieren.<br>
-- Wählen Sie eine der verfügbaren Voreinstellungen (Rock, Pop, Dance, Disco...) oder passen Sie die Equalizer-Regler an, um Ihre eigene Voreinstellung zu erstellen.<br><br>
+- Öffne den Audioplayer-Bildschirm.<br>
+- Tippe auf das „Equalizer"-Symbol am unteren Bildschirmrand.<br>
+- Schalte den Schalter oben rechts auf dem Equalizer-Bildschirm ein, um den Equalizer zu aktivieren.<br>
+- Wähle eine der verfügbaren Voreinstellungen (Rock, Pop, Dance, Disco...) oder passe die Equalizer-Regler an, um deine eigene Voreinstellung zu erstellen.<br><br>
 
 Vollständiges Tutorial hier verfügbar:<br>
 [Wie man den Audio-Equalizer auf iPhone, iPad, Mac mit Evermusic und Flacbox verwendet](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
@@ -452,15 +452,15 @@ Vollständiges Tutorial hier verfügbar:<br>
 
 {{% ls-details title="Wie aktiviere ich den Offline-Modus in Flacbox?" closed="true" %}}
 - Cloud-Dienst verbinden:<br>
- • Gehen Sie zur Registerkarte „Verbindungen".<br>
- • Wählen Sie „Cloud-Dienst verbinden" und folgen Sie den Anweisungen, um den gewünschten Dienst zu verbinden.<br><br>
+ • Gehe zur Registerkarte „Verbindungen".<br>
+ • Wähle „Cloud-Speicher verbinden" und folge den Anweisungen, um den gewünschten Dienst zu verbinden.<br><br>
 
 - Zum Musikordner navigieren:<br>
- • Öffnen Sie den verbundenen Cloud-Dienst und finden Sie Ihren Musikordner.<br><br>
+ • Öffne den verbundenen Cloud-Dienst und finde deinen Musikordner.<br><br>
 
 - Offline-Modus aktivieren:<br>
- • Tippen Sie auf die Taste „Mehr Aktionen" neben dem Ordnernamen.<br>
- • Wählen Sie „Offline-Modus aktivieren".<br><br>
+ • Tippe auf die Taste „Mehr Aktionen" neben dem Ordnernamen.<br>
+ • Wähle „Offline-Modus aktivieren".<br><br>
 
 - Inhalte herunterladen:<br>
  • Der ausgewählte Ordner und alle seine Inhalte werden unter „Lokale Dateien" > „Offline-Ordner" heruntergeladen.<br><br>
@@ -469,89 +469,89 @@ Vollständiges Tutorial hier verfügbar:<br>
  • Die App scannt kontinuierlich nach Änderungen. Neue Dateien, die dem Online-Ordner hinzugefügt werden, werden automatisch heruntergeladen.<br><br>
 
 - Scan-Timeout konfigurieren:<br>
- • Gehen Sie zu „Einstellungen" > „Dateimanager" > „Offline-Ordner" > „Zeitintervall", um die Scan-Häufigkeit festzulegen.<br><br>
+ • Gehe zu „Einstellungen" > „Dateimanager" > „Synchronisierungsintervall für Offline-Ordner", um die Scan-Häufigkeit festzulegen.<br><br>
 
 - Manuelle Synchronisierung:<br>
- • Um manuell zu synchronisieren, gehen Sie zu „Einstellungen" > „Dateimanager" > „Offline-Ordner" > „Synchronisierte Offline-Ordner".<br>
- • Tippen Sie auf „Mehr Aktionen" und wählen Sie „Synchronisierung starten".<br><br>
+ • Um manuell zu synchronisieren, gehe zu „Einstellungen" > „Dateimanager" > „Offline-Ordner" > „Synchronisierte Offline-Ordner".<br>
+ • Tippe auf „Mehr Aktionen" und wähle „Synchronisierung starten".<br><br>
 
 [Weiterlesen](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie spiele ich lokal heruntergeladene Musik auf dem iPhone?" closed="true" %}}
-Sobald Sie die Anwendung installiert haben, öffnen Sie den Bildschirm „Lokale Dateien" und scrollen Sie nach unten zum Abschnitt „Dateien auf diesem iPhone". Wählen Sie dort „Dateien öffnen...", wenn Sie mehrere Audiodateien auswählen müssen, oder „Ordner öffnen...", wenn Sie einen Musikordner auswählen möchten. Die App scannt den Ordnerinhalt, und alle gefundenen Audiodateien werden ausgewählt. Navigieren Sie zu Ihrem Musikordner, tippen Sie auf „Öffnen", um Ihre Auswahl zu bestätigen, und die Dateien werden der Player-Warteschlange hinzugefügt. Diese Dateien werden direkt vom ausgewählten Speicherort abgespielt, ohne in das Anwendungspaket kopiert zu werden.<br><br>
+Sobald du die Anwendung installiert hast, öffne den Bildschirm „Lokale Dateien" und scrolle nach unten zum Abschnitt „Dateien auf diesem iPhone". Wähle dort „Dateien öffnen...", wenn du mehrere Audiodateien auswählen musst, oder „Ordner öffnen...", wenn du einen Musikordner auswählen möchtest. Die App scannt den Ordnerinhalt, und alle gefundenen Audiodateien werden ausgewählt. Navigiere zu deinem Musikordner, tippe auf „Öffnen", um deine Auswahl zu bestätigen, und die Dateien werden der Player-Warteschlange hinzugefügt. Diese Dateien werden direkt vom ausgewählten Speicherort abgespielt, ohne in das Anwendungspaket kopiert zu werden.<br><br>
 
 **Einen Ordner zu den Favoriten hinzufügen für schnellen Zugriff**<br>
-Vereinfachen Sie den Vorgang, indem Sie einen Ordner auf Ihrem Gerät zu Ihren Favoriten hinzufügen. So müssen Sie die Schritte nicht jedes Mal wiederholen, wenn Sie Musik abspielen möchten. Öffnen Sie den Bildschirm „Lokale Dateien", scrollen Sie zum Abschnitt „Schnellzugriff" und tippen Sie auf „Favoriten", um den Bildschirm „Favoritendateien" zu öffnen. Tippen Sie auf die Mehr-Aktionen-Taste (drei Punkte) oben rechts und wählen Sie „Ordner hinzufügen". Navigieren Sie zum gewünschten Ordner und tippen Sie auf „Öffnen" zur Bestätigung. Ihr Ordner wird zu „Favoritendateien" hinzugefügt und bietet schnellen Zugriff auf Ihre Musik.<br><br>
+Vereinfache den Vorgang, indem du einen Ordner auf deinem Gerät zu deinen Favoriten hinzufügst. So musst du die Schritte nicht jedes Mal wiederholen, wenn du Musik abspielen möchtest. Öffne den Bildschirm „Lokale Dateien", scrolle zum Abschnitt „Schneller Zugriff" und tippe auf „Favoriten", um den Bildschirm „Lieblingsdateien" zu öffnen. Tippe auf die Mehr-Aktionen-Taste (drei Punkte) oben rechts und wähle „Ordner hinzufügen". Navigiere zum gewünschten Ordner und tippe zur Bestätigung auf „Öffnen". Dein Ordner wird zu „Lieblingsdateien" hinzugefügt und bietet schnellen Zugriff auf deine Musik.<br><br>
 
 **Lokale Dateien in die Musikbibliothek importieren**<br>
-Wenn Sie es vorziehen, Ihre lokalen Dateien in Ihrer Musikbibliothek zu organisieren, öffnen Sie den Bildschirm „Musikbibliothek", tippen Sie auf die Dreipunkttaste oben rechts und wählen Sie „+ Musik hinzufügen". Wählen Sie den Menüpunkt „Lokale Dateien", scrollen Sie nach unten zum Abschnitt „Dateien auf diesem iPhone" und tippen Sie auf „Dateien öffnen...". Wählen Sie die Dateien aus, die Sie hinzufügen möchten, und tippen Sie auf „Öffnen" zur Bestätigung. Die App scannt die ausgewählten Dateien und fügt sie Ihrer Musikbibliothek hinzu, organisiert nach Metadaten wie Künstler, Album und Genre.<br><br>
+Wenn du es vorziehst, deine lokalen Dateien in deiner Musikbibliothek zu organisieren, öffne den Bildschirm „Bibliothek", tippe auf die Dreipunkttaste oben rechts und wähle „+ Musik hinzufügen". Wähle den Menüpunkt „Lokale Dateien", scrolle nach unten zum Abschnitt „Dateien auf diesem iPhone" und tippe auf „Dateien öffnen...". Wähle die Dateien aus, die du hinzufügen möchtest, und tippe zur Bestätigung auf „Öffnen". Die App scannt die ausgewählten Dateien und fügt sie deiner Musikbibliothek hinzu, organisiert nach Metadaten wie Künstler, Album und Genre.<br><br>
 
 **Lokale Dateien zu einer Playlist hinzufügen**<br>
-Um lokale Dateien zu einer Playlist hinzuzufügen, öffnen Sie den Bildschirm „Playlists" und tippen Sie auf die Mehr-Taste oben rechts. Wählen Sie „+ Neue Playlist", geben Sie einen Namen für Ihre neue Playlist ein und wählen Sie auf dem nächsten Bildschirm die Option „Lokale Dateien". Scrollen Sie nach unten zum Abschnitt „Dateien auf diesem iPhone" und tippen Sie auf „Dateien öffnen...". Wählen Sie die Audiodateien aus, die Sie hinzufügen möchten, und tippen Sie auf „Öffnen" zur Bestätigung. Die Dateien werden Ihrer Playlist hinzugefügt, wo Sie die Reihenfolge der Songs ändern und andere Aktionen über die Mehr-Taste ausführen können.<br><br>
+Um lokale Dateien zu einer Playlist hinzuzufügen, öffne den Bildschirm „Wiedergabelisten" und tippe auf die Mehr-Taste oben rechts. Wähle „+ Neue Playlist", gib einen Namen für deine neue Playlist ein und wähle auf dem nächsten Bildschirm die Option „Lokale Dateien". Scrolle nach unten zum Abschnitt „Dateien auf diesem iPhone" und tippe auf „Dateien öffnen...". Wähle die Audiodateien aus, die du hinzufügen möchtest, und tippe zur Bestätigung auf „Öffnen". Die Dateien werden deiner Playlist hinzugefügt, wo du die Reihenfolge der Songs ändern und andere Aktionen über die Mehr-Taste ausführen kannst.<br><br>
 
-Mit diesen einfachen Schritten können Sie das volle Potenzial Ihres iPhones und Macs als ultimative Plattformen zum Genießen Ihrer geschätzten lokalen Musiksammlung freischalten.<br><br>
+Mit diesen einfachen Schritten kannst du das volle Potenzial deines iPhones und Macs als ultimative Plattformen zum Genießen deiner geschätzten lokalen Musiksammlung freischalten.<br><br>
 
 [Weiterlesen](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie kann ich eine Playlist dort fortsetzen, wo ich aufgehört habe?" closed="true" %}}
-Stellen Sie zunächst sicher, dass „Audioplayer-Status speichern" in Einstellungen > Audioplayer > Allgemein aktiviert ist. Wenn Sie zu einer anderen Playlist wechseln und zurückkehren, sehen Sie vier Aktionen in der oberen Symbolleiste unter dem Albumcover: „Suche", „Wiedergabe fortsetzen", „Alle abspielen" und „Zufallswiedergabe". Tippen Sie auf „Wiedergabe fortsetzen", um die Playlist vom letzten gespeicherten Status und der Medienposition fortzusetzen.
+Stelle zunächst sicher, dass „Warteschlange speichern" und „Wiedergabeposition speichern" in Einstellungen > Audioplayer > Allgemein aktiviert sind. Wenn du zu einer anderen Playlist wechselst und zurückkehrst, siehst du vier Aktionen in der oberen Symbolleiste unter dem Albumcover: „Suche", „Wiedergabe fortsetzen", „Alle wiedergeben" und „Alle zufällig wiedergeben". Tippe auf „Wiedergabe fortsetzen", um die Playlist vom letzten gespeicherten Status und der Medienposition fortzusetzen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie zeige ich Songtexte in Flacbox an?" closed="true" %}}
-Sie können eingebettete Texte für Titel in der App anzeigen, indem Sie **diesen Schritten folgen**:<br>
-1. Starten Sie die Wiedergabe einer Audiodatei, indem Sie darauf tippen.<br>
-2. Öffnen Sie den Vollbild-Audioplayer.<br>
-3. Tippen Sie auf die Taste „Mehr Aktionen" oben rechts, um das Menü für weitere Aktionen anzuzeigen.<br>
-4. Wählen Sie den Menüpunkt „Kommentare anzeigen".<br>
-5. Auf dem Titelkommentar-Bildschirm haben Sie drei Modi, die Sie durch Wischen nach rechts wechseln können: Kommentare, Eingebettete Texte und LRC-Datei.<br><br>
+Du kannst eingebettete Texte für Titel in der App anzeigen, indem du **diesen Schritten folgst**:<br>
+1. Starte die Wiedergabe einer Audiodatei, indem du darauf tippst.<br>
+2. Öffne den Vollbild-Audioplayer.<br>
+3. Tippe auf die Taste „Mehr Aktionen" oben rechts, um das Menü für weitere Aktionen anzuzeigen.<br>
+4. Wähle den Menüpunkt „Liedtexte".<br>
+5. Auf dem Titelkommentar-Bildschirm hast du drei Modi, die du durch Wischen nach rechts wechseln kannst: Kommentare, Eingebettete Texte und LRC-Datei.<br><br>
 
 **Modi**:<br>
-1. Kommentarmodus: Zeigt den Inhalt aus dem COMMENT-Feld Ihrer Audiodatei an.<br>
-2. Textmodus: Zeigt die eingebetteten Texte aus Ihrer Audiodatei an. Wenn Ihre Audiodatei Texte in den Tags hat, werden sie hier angezeigt. Dieser Modus unterstützt auch zeitgesteuerten Text im LRC-Format. Um den Text-Tag zu bearbeiten, verwenden Sie einen externen Audio-Tag-Editor wie Evertag. Sie können LRC-Format-Texte kostenlos auf Websites wie Lyricsify finden. Kopieren Sie die benötigten Texte in Ihre Tags und speichern Sie sie, um sie später auf diesem Bildschirm anzuzeigen.<br>
-3. LRC-Datei-Modus: Anstatt Audiodateien zu bearbeiten, können Sie eine LRC-Datei im selben Ordner wie die ursprüngliche Audiodatei platzieren. Beide Dateien sollten denselben Namen, aber unterschiedliche Erweiterungen haben. Wenn Sie zur dritten Seite auf dem Kommentarbildschirm wischen, sucht die App nach der LRC-Datei im selben Verzeichnis und zeigt deren Inhalt an.<br><br>
+1. Kommentarmodus: Zeigt den Inhalt aus dem COMMENT-Feld deiner Audiodatei an.<br>
+2. Textmodus: Zeigt die eingebetteten Texte aus deiner Audiodatei an. Wenn deine Audiodatei Texte in den Tags hat, werden sie hier angezeigt. Dieser Modus unterstützt auch zeitgesteuerten Text im LRC-Format. Um den Text-Tag zu bearbeiten, verwende einen externen Audio-Tag-Editor wie Evertag. Du kannst LRC-Format-Texte kostenlos auf Websites wie Lyricsify finden. Kopiere die benötigten Texte in deine Tags und speichere sie, um sie später auf diesem Bildschirm anzuzeigen.<br>
+3. LRC-Datei-Modus: Anstatt Audiodateien zu bearbeiten, kannst du eine LRC-Datei im selben Ordner wie die ursprüngliche Audiodatei platzieren. Beide Dateien sollten denselben Namen, aber unterschiedliche Erweiterungen haben. Wenn du zur dritten Seite auf dem Kommentarbildschirm wischst, sucht die App nach der LRC-Datei im selben Verzeichnis und zeigt deren Inhalt an.<br><br>
 
 [Weiterlesen](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie übertrage ich Musik von meinem Computer zu Flacbox?" closed="true" %}}
-Sie können Ihren Computer oder persönliches NAS über SMB-, WebDAV- oder DLNA-Protokolle verbinden. Alternativ verwenden Sie iTunes-Dateifreigabe, um Musik zu übertragen.<br><br>
+Du kannst deinen Computer oder dein persönliches NAS über SMB-, WebDAV- oder DLNA-Protokolle verbinden. Alternativ verwendest du die iTunes-Dateifreigabe, um Musik zu übertragen.<br><br>
 
-Um einen Computer über das SMB-Protokoll zu verbinden, tippen Sie auf „Cloud-Dienst verbinden" → SMB. Geben Sie die IP-Adresse des Computers und den Namen des freigegebenen Ordners im URL-Feld im Format smb://computer-ip-adresse/freigegebener-ordnername ein, geben Sie Benutzername und Passwort ein und tippen Sie auf „Fertig". Bei erfolgreicher Verbindung sehen Sie den verbundenen Speicher im Abschnitt „Cloud-Dienste".<br><br>
+Um einen Computer über das SMB-Protokoll zu verbinden, tippe auf „Cloud-Speicher verbinden" → SMB. Gib die IP-Adresse des Computers und den Namen des freigegebenen Ordners im URL-Feld im Format smb://computer-ip-adresse/freigegebener-ordnername ein, gib Benutzername und Passwort ein und tippe auf „Fertig". Bei erfolgreicher Verbindung siehst du den verbundenen Speicher im Abschnitt „Cloud-Speicher".<br><br>
 
 Ein vollständiges Tutorial ist hier verfügbar:<br>
-[Übertragen Sie Ihre Dateien vom Computer auf das iPhone mit dem SMB-Protokoll](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+[Übertrage deine Dateien vom Computer auf das iPhone mit dem SMB-Protokoll](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Für das WebDAV-Protokoll sind alle Schritte gleich, außer dem URL-Feld. Die URL sollte im Format http://servername oder https://servername sein, wenn der Server SSL unterstützt.<br><br>
 
-Wi-Fi Drive ist eine beliebte Technologie, mit der Sie Dateien drahtlos von Ihrem Computer auf ein iOS-Gerät über einen Desktop-Browser übertragen können. Um diese Funktion zu nutzen, müssen Ihr Gerät und Computer mit demselben Wi-Fi-Netzwerk verbunden sein. Öffnen Sie „Verbindungen" → „Computer" → „Über Wi-Fi verbinden" und aktivieren Sie den Server. Öffnen Sie dann einen Desktop-Browser und geben Sie die URL aus der Anwendung ein. Sie können Dateien per Drag-and-Drop vom Computer auf die geöffnete Webseite ziehen, und sie erscheinen auf dem Gerät.<br>
+Wi-Fi Drive ist eine beliebte Technologie, mit der du Dateien drahtlos von deinem Computer auf ein iOS-Gerät über einen Desktop-Browser übertragen kannst. Um diese Funktion zu nutzen, müssen dein Gerät und Computer mit demselben Wi-Fi-Netzwerk verbunden sein. Öffne „Verbindungen" → „Computer" → „Über Wi-Fi verbinden" und aktiviere den Server. Öffne dann einen Desktop-Browser und gib die URL aus der Anwendung ein. Du kannst Dateien per Drag-and-Drop vom Computer auf die geöffnete Webseite ziehen, und sie erscheinen auf dem Gerät.<br>
 Detaillierteres Tutorial hier verfügbar:<br>
 [Wie man Dateien drahtlos von einem Computer auf ein iPhone mit WiFi-Drive überträgt](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
-iTunes-Dateifreigabe ist eine weitere Technologie, mit der Sie Dateien vom Computer auf das Gerät mit iTunes und Lightning-Kabel übertragen können. Verbinden Sie einfach das Gerät mit dem Computer über ein Kabel und starten Sie iTunes. Öffnen Sie iTunes → „Anwendungsbereich" → und finden Sie Evermusic. Tippen Sie auf das App-Symbol, um den freigegebenen Ordner zu sehen. Kopieren Sie Dateien vom Computer in den freigegebenen Ordner auf dem Gerät.<br><br>
+iTunes-Dateifreigabe ist eine weitere Technologie, mit der du Dateien vom Computer auf das Gerät mit iTunes und Lightning-Kabel übertragen kannst. Verbinde einfach das Gerät mit dem Computer über ein Kabel und starte iTunes. Öffne iTunes → „Anwendungsbereich" → und finde Evermusic. Tippe auf das App-Symbol, um den freigegebenen Ordner zu sehen. Kopiere Dateien vom Computer in den freigegebenen Ordner auf dem Gerät.<br><br>
 
 Detaillierte Anleitung hier verfügbar:<br>
 [Wie man lokale Dateien (iTunes-Dateien) auf dem iPhone abspielt](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
 
-DLNA Sie können auch einen DLNA-Medienserver einrichten und Ihre Musik von einem Windows-PC streamen, wie hier beschrieben:<br>
+DLNA Du kannst auch einen DLNA-Medienserver einrichten und deine Musik von einem Windows-PC streamen, wie hier beschrieben:<br>
 [Wie man den DLNA-Medienserver unter Windows 10 aktiviert und Musik auf dem iPhone abspielt](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)
 {{% /ls-details %}}
 
 {{% ls-details title="Wie lade ich Musik herunter?" closed="true" %}}
-Bevor Sie Musik herunterladen und offline hören können, müssen Sie ein Netzwerkkonto verbinden.<br>
-Öffnen Sie einfach den Bildschirm „Verbindungen" und fügen Sie Ihr Konto hinzu.<br>
-Sobald Sie ein Netzwerkkonto hinzugefügt haben, können Sie Ihre Musik aus der Cloud herunterladen.<br><br>
+Bevor du Musik herunterladen und offline hören kannst, musst du ein Netzwerkkonto verbinden.<br>
+Öffne einfach den Bildschirm „Verbindungen" und füge dein Konto hinzu.<br>
+Sobald du ein Netzwerkkonto hinzugefügt hast, kannst du deine Musik aus der Cloud herunterladen.<br><br>
 
 **Um Musik aus der Cloud herunterzuladen**<br>
-– Öffnen Sie den verbundenen Cloud-Dienst.<br>
-– Navigieren Sie in den Ordner, den Sie herunterladen möchten.<br>
-– Tippen Sie auf die Mehr-Aktionen-Taste „..." oben rechts und wählen Sie den Menüpunkt „Auswählen".<br>
-– Wählen Sie die Dateien aus, die Sie herunterladen möchten, und tippen Sie auf die „Herunterladen"-Taste.<br><br>
+– Öffne den verbundenen Cloud-Dienst.<br>
+– Navigiere in den Ordner, den du herunterladen möchtest.<br>
+– Tippe auf die Mehr-Aktionen-Taste „..." oben rechts und wähle den Menüpunkt „Auswählen".<br>
+– Wähle die Dateien aus, die du herunterladen möchtest, und tippe auf die „Herunterladen"-Taste.<br><br>
 
 **Um den Offline-Modus für Künstler/Playlist/Album/Genre zu aktivieren**<br>
-– Öffnen Sie den Bildschirm Künstler/Alben/Playlists/Genre<br>
-– Tippen Sie auf das Kontrollkästchen „Offline-Modus"<br>
+– Öffne den Bildschirm Künstler/Alben/Playlists/Genre<br>
+– Tippe auf das Kontrollkästchen „Offline-Modus"<br>
 – Offline-Künstler/Album/Playlist/Genre erscheint im Abschnitt „Offline-Musik" der Musikbibliothek<br><br>
 
 Detailliertere Anleitung zum Offline-Modus hier verfügbar:<br>
@@ -571,20 +571,20 @@ Diese App unterstützt Standard-**System-Audio-Codecs** und zusätzliche **ffmpe
 
 Ja, Flacbox kann als leistungsstarker Hörbuchplayer verwendet werden.<br><br>
 
-**So fügen Sie Hörbücher hinzu**<br>
-• Für **lokale Dateien** verbinden Sie Ihr iPhone oder iPad mit Ihrem Computer, öffnen Sie iTunes (oder Finder auf macOS Catalina oder neuer) und ziehen Sie Ihre Hörbuchdateien in den Abschnitt „Flacbox".<br>
-• Für **Cloud-Dateien** verbinden Sie Dienste wie iCloud Drive, Google Drive, Dropbox und andere in der Flacbox-App, um auf Ihre Hörbücher aus der Ferne zuzugreifen.<br><br>
+**So fügst du Hörbücher hinzu**<br>
+• Für **lokale Dateien** verbindest du dein iPhone oder iPad mit deinem Computer, öffnest iTunes (oder Finder auf macOS Catalina oder neuer) und ziehst deine Hörbuchdateien in den Abschnitt „Flacbox".<br>
+• Für **Cloud-Dateien** verbindest du Dienste wie iCloud Drive, Google Drive, Dropbox und andere in der Flacbox-App, um auf deine Hörbücher aus der Ferne zuzugreifen.<br><br>
 
 **Wiedergabefunktionen**<br>
-• Navigieren Sie zu Ihren Hörbüchern über **Musikbibliothek** oder **Lokale Dateien**.<br>
+• Navigiere zu deinen Hörbüchern über **Bibliothek** oder **Lokale Dateien**.<br>
 • Flacbox unterstützt **Abspielen, Pause, Überspringen** und **einstellbare Wiedergabegeschwindigkeit**.<br>
-• Sie können **Sprungzeit**-Tasten in den Einstellungen für schnelle Navigation aktivieren.<br>
-• Erstellen Sie **Audio-Lesezeichen**, um Ihre Stelle zu speichern.<br>
-• Verwenden Sie **Wiedergabe fortsetzen**, um dort weiterzumachen, wo Sie aufgehört haben.<br><br>
+• Du kannst die Tasten **Zeit vorspringen** und **Zeit zurückspringen** in den Einstellungen für schnelle Navigation aktivieren.<br>
+• Erstelle **Audio-Lesezeichen**, um deine Stelle zu speichern.<br>
+• Verwende **Wiedergabe fortsetzen**, um dort weiterzumachen, wo du aufgehört hast.<br><br>
 
 **Organisation und Offline-Zugriff**<br>
-• Organisieren Sie Hörbücher in Playlists nach **Genre**, **Autor** oder **Serie**.<br>
-• Laden Sie Hörbücher für das **Offline-Hören** herunter, perfekt für Reisen oder eingeschränkte Konnektivität.<br><br>
+• Organisiere Hörbücher in Playlists nach **Genre**, **Autor** oder **Serie**.<br>
+• Lade Hörbücher für das **Offline-Hören** herunter, perfekt für Reisen oder eingeschränkte Konnektivität.<br><br>
 
 Flacbox bietet eine umfassende Lösung für Hörbuchliebhaber auf iPhone, iPad und Mac.<br><br>
 
@@ -599,29 +599,29 @@ Flacbox bietet eine umfassende Lösung für Hörbuchliebhaber auf iPhone, iPad u
 Ja, Flacbox unterstützt NAS-Verbindungen über **SMB**-, **WebDAV**- und **DLNA**-Protokolle.<br><br>
 
 **Um ein NAS über das SMB-Protokoll zu verbinden:**<br>
-• Tippen Sie auf **„Cloud-Dienst verbinden" → SMB**.<br>
-• Geben Sie die IP-Adresse des NAS-Servers und den Namen des freigegebenen Ordners in diesem Format ein: `smb://ihre-ip/freigegebener-ordner`<br>
-• Wählen Sie die Protokollversion: **Auto**, **SMB1** oder **SMB2**.<br>
-• Geben Sie Benutzername und Passwort ein (falls erforderlich).<br>
-• Tippen Sie auf **„Fertig"**.<br><br>
+• Tippe auf **„Cloud-Speicher verbinden" → SMB**.<br>
+• Gib die IP-Adresse des NAS-Servers und den Namen des freigegebenen Ordners in diesem Format ein: `smb://deine-ip/freigegebener-ordner`<br>
+• Wähle die Protokollversion: **Automatisch**, **SMB1** oder **SMB2**.<br>
+• Gib Benutzername und Passwort ein (falls erforderlich).<br>
+• Tippe auf **„Fertig"**.<br><br>
 
-Bei erfolgreicher Verbindung sehen Sie Ihr NAS im Abschnitt **Cloud-Dienste**.<br>
+Bei erfolgreicher Verbindung siehst du dein NAS im Abschnitt **Cloud-Speicher**.<br>
 [Vollständiges Tutorial lesen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Um über das WebDAV-Protokoll zu verbinden:**<br>
-• Die Schritte sind die gleichen wie bei SMB, aber verwenden Sie eine WebDAV-URL wie `http://ihr-servername` oder `https://ihr-servername` bei Verwendung von SSL.<br><br>
+• Die Schritte sind die gleichen wie bei SMB, aber verwende eine WebDAV-URL wie `http://dein-servername` oder `https://dein-servername` bei Verwendung von SSL.<br><br>
 
 **Um über DLNA zu streamen:**<br>
-• Sie können von einem Windows-PC streamen, indem Sie dessen DLNA-Medienserver aktivieren.<br>
+• Du kannst von einem Windows-PC streamen, indem du dessen DLNA-Medienserver aktivierst.<br>
 [DLNA-Einrichtungsanleitung lesen](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br><br>
 
 **Abschnitt „Verfügbare Geräte":**<br>
-• Zeigt alle erkennbaren NAS-Geräte in Ihrem lokalen Netzwerk an.<br>
-• Tippen Sie auf einen Gerätenamen, um eine Verbindung herzustellen, und geben Sie dann bei Bedarf Anmeldedaten ein.<br><br>
+• Zeigt alle erkennbaren NAS-Geräte in deinem lokalen Netzwerk an.<br>
+• Tippe auf einen Gerätenamen, um eine Verbindung herzustellen, und gib dann bei Bedarf Anmeldedaten ein.<br><br>
 
 **Nützliche Links:**<br>
 • [Wie man Musik auf dem iPhone von WD My Cloud Home abspielt](/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home)<br>
-• [Streamen Sie Ihre Musik von MAC oder PC auf das iPhone mit SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br>
+• [Streame deine Musik von MAC oder PC auf das iPhone mit SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br>
 • [Bluesound Vault Speicher verbinden](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag)<br>
 • [NAS-Speicher über WebDAV verbinden](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)
 
@@ -630,40 +630,40 @@ Bei erfolgreicher Verbindung sehen Sie Ihr NAS im Abschnitt **Cloud-Dienste**.<b
 
 {{% ls-details title="Wie importiere ich Musik in Flacbox?" closed="true" %}}
 
-**Ihren Cloud-Dienst verbinden**<br>
-• Öffnen Sie die Registerkarte **Verbindungen**.<br>
-• Wählen Sie **Cloud-Dienst verbinden** aus dem Menü.<br>
-• Wählen Sie den gewünschten Cloud-Dienst aus der Liste.<br>
-• Geben Sie Ihre Anmeldedaten ein und tippen Sie auf **Fertig**.<br><br>
+**Deinen Cloud-Dienst verbinden**<br>
+• Öffne die Registerkarte **Verbindungen**.<br>
+• Wähle **Cloud-Speicher verbinden** aus dem Menü.<br>
+• Wähle den gewünschten Cloud-Dienst aus der Liste.<br>
+• Gib deine Anmeldedaten ein und tippe auf **Fertig**.<br><br>
 
-**Dateien von Ihrem Gerät importieren**<br>
-Sie können Dateien von Ihrem Gerät, einem USB-Stick, einem Computer oder einem NAS importieren.<br>
-• Öffnen Sie die Registerkarte **Lokale Dateien**.<br>
-• Tippen Sie auf **Dateien öffnen...** oder **Ordner öffnen...** im Menü **Dateien auf diesem Gerät**.<br>
-• Wählen Sie Dateien oder Ordner auf Ihrem Gerät.<br>
-• Tippen Sie auf **Öffnen**, um Dateien in die App zu importieren.<br><br>
+**Dateien von deinem Gerät importieren**<br>
+Du kannst Dateien von deinem Gerät, einem USB-Stick, einem Computer oder einem NAS importieren.<br>
+• Öffne die Registerkarte **Lokale Dateien**.<br>
+• Tippe auf **Dateien öffnen...** oder **Ordner öffnen...** im Menü **Dateien auf diesem Gerät**.<br>
+• Wähle Dateien oder Ordner auf deinem Gerät.<br>
+• Tippe auf **Öffnen**, um Dateien in die App zu importieren.<br><br>
 
-**Ihre Musik hinzufügen**<br>
-Sie können Musik manuell oder automatisch über Synchronisierungsordner hinzufügen.<br><br>
+**Deine Musik hinzufügen**<br>
+Du kannst Musik manuell oder automatisch über Synchronisierungsordner hinzufügen.<br><br>
 
 **Manuelles Hinzufügen**<br>
-• Tippen Sie auf den Menüpunkt **Musik hinzufügen**.<br>
-• Wählen Sie Ordner oder Dateien aus verbundenen Cloud-Diensten oder Ihrem Gerät.<br>
-• Flacbox erstellt Links zu Ihren Titeln, ohne sie zu kopieren.<br>
-• Um Titel offline verfügbar zu machen, verwenden Sie den Download-Manager oder aktivieren Sie den **Offline-Modus**.<br><br>
+• Tippe auf den Menüpunkt **Musik hinzufügen**.<br>
+• Wähle Ordner oder Dateien aus verbundenen Cloud-Diensten oder deinem Gerät.<br>
+• Flacbox erstellt Links zu deinen Titeln, ohne sie zu kopieren.<br>
+• Um Titel offline verfügbar zu machen, verwende den Download-Manager oder aktiviere den **Offline-Modus**.<br><br>
 
 **Automatische Synchronisierung**<br>
-• Öffnen Sie **Musikbibliothek-Einstellungen**.<br>
-• Wählen Sie **Synchronisierungsordner**, um die automatische Synchronisierung zu aktivieren.<br>
-• Die App scannt ausgewählte Ordner und fügt unterstützte Audiodateien zu Ihrer Bibliothek hinzu.<br><br>
+• Öffne die Einstellungen unter **Bibliothek**.<br>
+• Wähle **Cloud-Speicher-Scan**, um die automatische Synchronisierung zu aktivieren.<br>
+• Die App scannt ausgewählte Ordner und fügt unterstützte Audiodateien zu deiner Bibliothek hinzu.<br><br>
 
-**Ihre Musikbibliothek erkunden**<br>
-• Ihre Bibliothek ist nach Quelle organisiert (Online, Offline, Lokal).<br>
-• Durchsuchen Sie nach Songs, Alben, Künstlern, Genres und Komponisten.<br>
-• Verwenden Sie die Suchleiste, um jeden Song schnell zu finden.<br><br>
+**Deine Musikbibliothek erkunden**<br>
+• Deine Bibliothek ist nach Quelle organisiert (Online, Offline, Lokal).<br>
+• Durchsuche nach Songs, Alben, Künstlern, Genres und Komponisten.<br>
+• Verwende die Suchleiste, um jeden Song schnell zu finden.<br><br>
 
 **Mehr erfahren**<br>
-Erkunden Sie diese Tutorials für weitere Hilfe:<br><br>
+Erkunde diese Tutorials für weitere Hilfe:<br><br>
 
 • [Dateien in die Cloud hochladen und mit Flacbox verbinden](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
 • [Hörbücher auf iPhone, iPad oder Mac hören](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic)<br>
@@ -680,36 +680,36 @@ Erkunden Sie diese Tutorials für weitere Hilfe:<br><br>
 {{% ls-details title="Wie verwende ich die Wi-Fi Drive-Funktion in Flacbox?" closed="true" %}}
 
 **Drahtlose Übertragung mit einem Desktop-Browser**<br>
-1. Starten Sie die App: Öffnen Sie Flacbox.<br>
-2. Über Wi-Fi verbinden: Gehen Sie zu „Verbindungen" → „Computer" → „Über Wi-Fi verbinden".<br>
-3. (Optional) Sicherheit hinzufügen: Geben Sie bei Bedarf einen Benutzernamen und ein Passwort ein.<br>
-4. Wi-Fi Drive starten: Tippen Sie auf „Wi-Fi Drive starten" und kopieren Sie die bereitgestellte URL.<br>
-5. Öffnen Sie einen Browser (Safari, Chrome, Opera, Firefox usw.) und geben Sie die URL ein.<br>
-6. Verwenden Sie den integrierten Dateimanager zum Hochladen, Herunterladen, Umbenennen oder Löschen von Dateien. Sie können Dateien direkt per Drag-and-Drop auf Ihr iPhone ziehen.<br>
-7. Wenn Sie fertig sind, tippen Sie auf „Wi-Fi Drive stoppen" auf Ihrem iPhone.<br><br>
+1. Starte die App: Öffne Flacbox.<br>
+2. Über Wi-Fi verbinden: Gehe zu „Verbindungen" → „Computer" → „Über Wi-Fi verbinden".<br>
+3. (Optional) Sicherheit hinzufügen: Gib bei Bedarf einen Benutzernamen und ein Passwort ein.<br>
+4. Wi-Fi Drive starten: Tippe auf „Wi-Fi Drive starten" und kopiere die bereitgestellte URL.<br>
+5. Öffne einen Browser (Safari, Chrome, Opera, Firefox usw.) und gib die URL ein.<br>
+6. Verwende den integrierten Dateimanager zum Hochladen, Herunterladen, Umbenennen oder Löschen von Dateien. Du kannst Dateien direkt per Drag-and-Drop auf dein iPhone ziehen.<br>
+7. Wenn du fertig bist, tippe auf „Wi-Fi Drive stoppen" auf deinem iPhone.<br><br>
 
-Hinweis: Stellen Sie sicher, dass JavaScript aktiviert ist und Sie die neueste Browserversion für die beste Leistung verwenden.<br><br>
+Hinweis: Stelle sicher, dass JavaScript aktiviert ist und du die neueste Browserversion für die beste Leistung verwendest.<br><br>
 
 **Dateien mit Mac Finder übertragen**<br>
-1. Klicken Sie im Finder auf „Gehe zu" → „Mit Server verbinden…".<br>
-2. Geben Sie die Server-URL ein, die in der Flacbox-App angezeigt wird.<br>
-3. Klicken Sie auf „Verbinden" und verwalten Sie Dateien auf Ihrem iPhone wie jedes Netzlaufwerk.<br><br>
+1. Klicke im Finder auf „Gehe zu" → „Mit Server verbinden…".<br>
+2. Gib die Server-URL ein, die in der Flacbox-App angezeigt wird.<br>
+3. Klicke auf „Verbinden" und verwalte Dateien auf deinem iPhone wie jedes Netzlaufwerk.<br><br>
 
 **Dateien mit Windows-Datei-Explorer übertragen**<br>
-1. Klicken Sie mit der rechten Maustaste auf „Dieser PC" → „Netzlaufwerk zuordnen…".<br>
-2. Geben Sie die Server-URL aus der Flacbox-App im Feld „Ordner" ein.<br>
-3. Wählen Sie einen Laufwerksbuchstaben, klicken Sie auf „Fertig stellen" und durchsuchen Sie die Dateien Ihres iPhones direkt.<br><br>
+1. Klicke mit der rechten Maustaste auf „Dieser PC" → „Netzlaufwerk zuordnen…".<br>
+2. Gib die Server-URL aus der Flacbox-App im Feld „Ordner" ein.<br>
+3. Wähle einen Laufwerksbuchstaben, klicke auf „Fertig stellen" und durchsuche die Dateien deines iPhones direkt.<br><br>
 
 [Weiterlesen](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
 
 {{% /ls-details %}}
 
 {{% ls-details title="Unterstützt Flacbox Apple CarPlay?" closed="true" %}}
-Ja, **Flacbox unterstützt Apple CarPlay vollständig**. Sie können Ihre Musikbibliothek durchsuchen, lokale oder Offline-Dateien abspielen, sich mit Cloud-Speicher verbinden und die Wiedergabe direkt über den Infotainment-Bildschirm Ihres Autos steuern.
+Ja, **Flacbox unterstützt Apple CarPlay vollständig**. Du kannst deine Musikbibliothek durchsuchen, lokale oder Offline-Dateien abspielen, dich mit Cloud-Speicher verbinden und die Wiedergabe direkt über den Infotainment-Bildschirm deines Autos steuern.
 
-Die CarPlay-Oberfläche enthält dedizierte Registerkarten für **Bibliothek**, **Verbindungen**, **Lokale Dateien** und **Einstellungen**, die Ihnen volle Kontrolle über Ihre Musik unterwegs geben. Wiedergabesteuerung, Zufallswiedergabe, Wiederholung und Warteschlangenverwaltung sind ebenfalls verfügbar.
+Die CarPlay-Oberfläche enthält dedizierte Registerkarten für **Bibliothek**, **Verbindungen**, **Lokale Dateien** und **Einstellungen**, die dir volle Kontrolle über deine Musik unterwegs geben. Wiedergabesteuerung, Zufallswiedergabe, Wiederholung und Warteschlangenverwaltung sind ebenfalls verfügbar.
 
-Um CarPlay zu verwenden, stellen Sie sicher, dass Siri aktiviert ist und Ihr iPhone über USB oder drahtlos verbunden ist.
+Um CarPlay zu verwenden, stelle sicher, dass Siri aktiviert ist und dein iPhone über USB oder drahtlos verbunden ist.
 
 [Vollständige Anleitung lesen](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -729,25 +729,25 @@ Um CarPlay zu verwenden, stellen Sie sicher, dass Siri aktiviert ist und Ihr iPh
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Dieses Handbuch hilft Ihnen, das Beste aus Flacbox auf Ihrem iPhone, iPad oder Mac herauszuholen. Erfahren Sie, wie Sie hochauflösende Musik aus der Cloud streamen, Ihre Bibliothek organisieren, Hörbücher verwalten und Musik zwischen Geräten übertragen.
+  Dieses Handbuch hilft dir, das Beste aus Flacbox auf deinem iPhone, iPad oder Mac herauszuholen. Erfahre, wie du hochauflösende Musik aus der Cloud streamst, deine Bibliothek organisierst, Hörbücher verwaltest und Musik zwischen Geräten überträgst.
   {{< /ls-info-paragraph >}}
 </div>
 
 {{< cards >}}
 
-{{< ls-feature-card icon="map" link="/docs/guide/flacbox/flacbox-guide-navigation" title="Navigation" subtitle="Verwenden Sie die Tab-Leiste auf dem iPhone oder das linke Menü auf iPad und Mac." >}}
+{{< ls-feature-card icon="map" link="/docs/guide/flacbox/flacbox-guide-navigation" title="Navigation" subtitle="Verwende die Tab-Leiste auf dem iPhone oder das linke Menü auf iPad und Mac." >}}
 
-{{< ls-feature-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="Verbindungen" subtitle="Verbinden Sie Dropbox, Google Drive, iCloud oder Ihr NAS." >}}
+{{< ls-feature-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="Verbindungen" subtitle="Verbinde Dropbox, Google Drive, iCloud oder dein NAS." >}}
 
-{{< ls-feature-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Musikbibliothek" subtitle="Verwalten und suchen Sie Titel nach Künstler, Album oder Genre." >}}
+{{< ls-feature-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Musikbibliothek" subtitle="Verwalte und suche Titel nach Künstler, Album oder Genre." >}}
 
-{{< ls-feature-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlists" subtitle="Erstellen und organisieren Sie Playlists für jede Stimmung oder Gelegenheit." >}}
+{{< ls-feature-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlists" subtitle="Erstelle und organisiere Playlists für jede Stimmung oder Gelegenheit." >}}
 
-{{< ls-feature-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Lokale Dateien" subtitle="Bearbeiten und spielen Sie Offline-Musik mit dem integrierten Dateimanager." >}}
+{{< ls-feature-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Lokale Dateien" subtitle="Bearbeite und spiele Offline-Musik mit dem integrierten Dateimanager." >}}
 
-{{< ls-feature-card icon="play" link="/docs/guide/flacbox/flacbox-guide-player" title="Audioplayer" subtitle="Steuern Sie die Wiedergabe, passen Sie die Geschwindigkeit an, setzen Sie Lesezeichen und mehr." >}}
+{{< ls-feature-card icon="play" link="/docs/guide/flacbox/flacbox-guide-player" title="Audioplayer" subtitle="Steuere die Wiedergabe, passe die Geschwindigkeit an, setze Lesezeichen und mehr." >}}
 
-{{< ls-feature-card icon="adjustments" link="/docs/guide/flacbox/flacbox-guide-settings" title="Einstellungen" subtitle="Passen Sie Equalizer, Erscheinungsbild und App-Verhalten an." >}}
+{{< ls-feature-card icon="adjustments" link="/docs/guide/flacbox/flacbox-guide-settings" title="Einstellungen" subtitle="Passe Equalizer, Erscheinungsbild und App-Verhalten an." >}}
 
 {{< /cards >}}
 

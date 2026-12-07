@@ -14,7 +14,7 @@ Högst upp på fliken Dokument finns en växlare med tre lägen - **Dokument**, 
 
 ## Bläddra bland dina filer
 
-- Växla mellan **list**- och **rutnätsvy** (ikoner).
+- Växla mellan vyerna **Lista** och rutnät (ikoner).
 - **Sortera** efter namn, datum eller storlek.
 - Varje fil visar en **miniatyr** där det är möjligt - foton, videobilder, PDF-förstasidor, musikomslag och textförhandsvisningar.
 
@@ -30,7 +30,7 @@ Dokument-mappen delas som standard när du slår på delning, så allt du sparar
 - **Kopiera** - duplicera objekt till en annan mapp.
 - **Ladda upp** - skicka objekt till en enhet du är ansluten till på fliken Enheter.
 - **Öppna i** - lämna över en fil till en annan app via systemets delningsmeny.
-- **Ta bort** - ta bort objekt. Som standard hamnar borttagna objekt i en återställningsbar papperskorg; du kan slå på omedelbar borttagning i Inställningar (se [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access)).
+- **Radera** - ta bort objekt. Som standard hamnar borttagna objekt i en återställningsbar papperskorg; du kan slå på omedelbar borttagning i Inställningar (se [Åtkomst och integritet](/docs/guide/everdisk/everdisk-guide-access)).
 - **Info** - öppna skärmen med filinformation (se nedan).
 
 ## Zippa och packa upp (arkivera och packa upp)
@@ -50,7 +50,7 @@ Du kan arbeta med mappar som finns på andra platser på din enhet, inte bara ap
 2. Välj en mapp var som helst på din enhet.
 3. Den visas högst upp på fliken Dokument med etiketten **Ansluten**.
 
-Anslutna mappar är läs- och skrivbara och kan delas över nätverket som vilken annan mapp som helst. För att ta bort en, öppna dess **Info** och välj **Koppla bort** - detta bara avlänkar den; mappen och dess filer stannar kvar på din enhet.
+Anslutna mappar är läs- och skrivbara och kan delas över nätverket som vilken annan mapp som helst. För att ta bort en, öppna dess meny Fler åtgärder (•••) och välj **Koppla från mapp** - detta bara avlänkar den; mappen och dess filer stannar kvar på din enhet.
 
 ## Skanna dokument till PDF
 
@@ -70,7 +70,7 @@ Everdisk innehåller en inbyggd **PDF-verktyg**-svit för att arbeta med PDF-fil
 
 - **Komprimera** - gör PDF-filen mindre. Everdisk visar den aktuella storleken och en uppskattad resultatstorlek för varje alternativ. **Standard** behåller texten markeringsbar och komprimerar bara om bilderna; **Hög**, **Medel**, **Liten** och **Minst** renderar om sidorna som bilder i lägre upplösning (bäst för skanningar och foton, men texten är inte längre markeringsbar).
 - **Textigenkänning (OCR)** - känn igen texten i PDF-filen. Välj **Sökbar PDF** för att lägga till ett dolt textlager så att dokumentet kan sökas och dess text markeras (sidorna ser identiska ut), eller **Textfil (.txt)** för att spara bara den igenkända texten bredvid PDF-filen.
-- **Plattgör** - bränn in anteckningar och formulärfältsposter i sidan så att de inte längre kan redigeras. Detta slutför även signaturer, markeringar och stämplar.
+- **Platta till** - bränn in anteckningar och formulärfältsposter i sidan så att de inte längre kan redigeras. Detta slutför även signaturer, markeringar och stämplar.
 
 **Säkerhet**
 
@@ -83,11 +83,11 @@ Everdisk innehåller en inbyggd **PDF-verktyg**-svit för att arbeta med PDF-fil
 
 ## Markera och signera PDF-filer och foton
 
-För att kommentera en PDF (eller ett foto), tryck bara på den på fliken Dokument för att öppna den i den inbyggda visaren, och öppna sedan **Markering**-verktygen. Du kan **rita, markera, lägga till text och former och lägga till en signatur** med fingret, och dina ändringar sparas tillbaka till filen. Om du senare vill låsa de markeringarna så att de inte kan redigeras, kör **PDF-verktyg → Plattgör** på filen.
+För att kommentera en PDF (eller ett foto), tryck bara på den på fliken Dokument för att öppna den i den inbyggda visaren, och öppna sedan **Markering**-verktygen. Du kan **rita, markera, lägga till text och former och lägga till en signatur** med fingret, och dina ändringar sparas tillbaka till filen. Om du senare vill låsa de markeringarna så att de inte kan redigeras, kör **PDF-verktyg → Platta till** på filen.
 
 ## Välj flera objekt samtidigt
 
-Slå på **urvalsläge** (Välja) för att agera på många objekt tillsammans. Kryssrutor visas bredvid varje objekt, och en rad längst ner erbjuder **Flytta**, **Kopiera**, **Ladda upp**, **Arkivera**, **Öppna i** och **Ta bort** för allt du har valt. Använd **Markera alla** eller **Avmarkera alla** för att gå snabbare.
+Slå på **urvalsläge** (Välj) för att agera på många objekt tillsammans. Kryssrutor visas bredvid varje objekt, och en rad längst ner erbjuder **Flytta**, **Kopiera**, **Ladda upp**, **Arkivera**, **Öppna i** och **Radera** för allt du har valt. Använd **Markera alla** eller **Avmarkera alla** för att gå snabbare.
 
 ## Filinformation
 

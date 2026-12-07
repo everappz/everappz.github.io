@@ -22,14 +22,14 @@ Evermusic ve Flacbox, Everappz'ın iPhone, iPad ve Mac için sunduğu iki geliş
 | **Desteklenen biçimler** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR ve daha fazlası | Evermusic'in çaldığı her şey, ayrıca DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) ve FFmpeg ile kod çözülebilen tüm biçimler (50+) |
 | **Tracker / MOD müzik** | Hayır | Evet: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Gerçek boşluksuz oynatma** | Evet | Hayır |
-| **Çapraz geçişli oynatma** | Evet, 1 ila 30 saniye arasında ayarlanabilir | Hayır |
+| **Çapraz geçişli çalma** | Evet, 1 ila 30 saniye arasında ayarlanabilir | Hayır |
 | **Uzamsal ses** | Evet | Hayır |
 | **Perde ve tempo** | Zaman-perde algoritmaları (zaman alanı, spektral, varispeed) | BASS motoru aracılığıyla bağımsız perde ve tempo |
-| **Gerçek zamanlı ses efektleri** | Yankı, Gecikme, Bozulma, Kompresör, Crossfeed, Ses seviyesi normalizasyonu | Yankı (Freeverb), Çok vuruşlu eko, Koro, Flanger, Phaser, Auto-Wah, Bozulma, Kompresör, Stereo döndürme, Crossfeed, Ses seviyesi normalizasyonu |
-| **DSP zinciri** | Yok | 14 yeniden sıralanabilir filtre: Kazanç, Alçak geçiren, Yüksek geçiren, Bant geçiren, Çentik, Peaking, Alçak-shelf, Yüksek-shelf, Yumuşak kırpma doygunluğu, Bit crusher, Tremolo, Gecikme, Halka modülatörü, Stereo genişlik |
+| **Gerçek zamanlı ses efektleri** | Reverb, Delay, Distortion, Compressor, Crossfeed, Ses düzeyini normalleştirme | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Ses düzeyini normalleştirme |
+| **DSP zinciri** | Yok | 14 yeniden sıralanabilir filtre: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Müzik görselleştirici** | Evet | Evet |
-| **Ses seviyesi normalizasyonu (EBU R128)** | Evet | Evet |
-| **10 bantlı ekolayzer + hazır ayar içe/dışa aktarma** | Evet | Evet |
+| **Ses düzeyini normalleştirme (EBU R128)** | Evet | Evet |
+| **10 bantlı ekolayzır + hazır ayar içe/dışa aktarma** | Evet | Evet |
 | **Çıkış örnekleme hızı, kanallar, karma mod** | Evet | Evet, ayrıca tercih edilen bir IO buffer süresi ayarı |
 | **Oynatma hızı denetimi** | Evet | Evet |
 | **Bulut depolama** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud ve daha fazlası | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud ve daha fazlası |
@@ -41,7 +41,7 @@ Evermusic ve Flacbox, Everappz'ın iPhone, iPad ve Mac için sunduğu iki geliş
 
 ## Oynatma Motorları
 
-**Evermusic**, müziğinizi tamamen Apple'ın yerel ses yığını üzerinden çalar: oynatma için AVPlayer ve gerçek zamanlı işleme için Core Audio. Efektlerini, ekolayzerini, boşluksuz geçişini ve uzamsal sesini çalıştıran şey Core Audio'dur. Üçüncü taraf kod çözücü kullanmaz.
+**Evermusic**, müziğinizi tamamen Apple'ın yerel ses yığını üzerinden çalar: oynatma için AVPlayer ve gerçek zamanlı işleme için Core Audio. Efektlerini, ekolayzırını, boşluksuz geçişini ve uzamsal sesini çalıştıran şey Core Audio'dur. Üçüncü taraf kod çözücü kullanmaz.
 
 **Flacbox**, Apple sistem çalarını korur ve audiophile'lar için iki motor daha ekler: doğrudan geniş biçim kod çözme için FFmpeg ve seçilebilir profesyonel bir BASS™ ses motoru. BASS motoruna geçtiğinizde; gerçek zamanlı efekt seti, 14 filtreli DSP zinciri, yüksek kaliteli yeniden örnekleme, bağımsız perde ve tempo ve tracker/MOD oynatma dahil tüm audiophile araç setinin kilidini açarsınız. Seçilecek üç motora sahip olmak, yalnızca Flacbox'a özgü bir yetenektir.
 
@@ -67,13 +67,13 @@ Evermusic ve Flacbox, Everappz'ın iPhone, iPad ve Mac için sunduğu iki geliş
 
 Her iki uygulama da bulut akışları ve internet radyosu dahil çaldığınız her şey üzerinde efektleri yeniden kodlama yapmadan gerçek zamanlı olarak işler.
 
-**Evermusic**, Core Audio üzerine kurulu 6 efektle gelir: Yankı, Gecikme, Bozulma, Kompresör, Crossfeed ve Ses seviyesi normalizasyonu.
+**Evermusic**, Core Audio üzerine kurulu 6 efektle gelir: Reverb, Delay, Distortion, Compressor, Crossfeed ve Ses düzeyini normalleştirme.
 
-**Flacbox**, çoğu BASS™ motorunda çalışan ve derinlemesine efekt başına parametre denetimine sahip 11 efektle gelir: Yankı (Freeverb), Çok vuruşlu eko, Koro, Flanger, Phaser, Auto-Wah, Bozulma, Kompresör, Stereo döndürme, Crossfeed ve Ses seviyesi normalizasyonu. Sesinizi şekillendirmeyi seviyorsanız, Flacbox daha geniş ve daha yetenekli bir efekt setine sahiptir.
+**Flacbox**, çoğu BASS™ motorunda çalışan ve derinlemesine efekt başına parametre denetimine sahip 11 efektle gelir: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed ve Ses düzeyini normalleştirme. Sesinizi şekillendirmeyi seviyorsanız, Flacbox daha geniş ve daha yetenekli bir efekt setine sahiptir.
 
 ## DSP Zinciri
 
-**Flacbox**, ekleyebileceğiniz, kaldırabileceğiniz ve yeniden sıralayabileceğiniz 14 gerçek zamanlı filtreden oluşan, kendi kendinize oluşturduğunuz bir DSP zinciri içerir: Kazanç, Alçak geçiren, Yüksek geçiren, Bant geçiren, Çentik, Peaking, Alçak-shelf, Yüksek-shelf, Yumuşak kırpma doygunluğu, Bit crusher, Tremolo, Gecikme, Halka modülatörü ve Stereo genişlik. Bir odayı düzeltmek, sert bir kaydı yumuşatmak veya tamamen özel bir ton tasarlamak için kullanın.
+**Flacbox**, ekleyebileceğiniz, kaldırabileceğiniz ve yeniden sıralayabileceğiniz 14 gerçek zamanlı filtreden oluşan, kendi kendinize oluşturduğunuz bir DSP zinciri içerir: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator ve Stereo width. Bir odayı düzeltmek, sert bir kaydı yumuşatmak veya tamamen özel bir ton tasarlamak için kullanın.
 
 **Evermusic**, bir DSP zinciri içermez. Bu, yalnızca Flacbox'a özgü, audiophile odaklı bir özelliktir.
 
@@ -81,7 +81,7 @@ Her iki uygulama da bulut akışları ve internet radyosu dahil çaldığınız 
 
 Her iki uygulama da sesinize canlı olarak tepki veren, seçebileceğiniz veya döngüye bırakabileceğiniz geniş bir hazır ayar kütüphanesine sahip, gerçek zamanlı ve tam ekran bir müzik görselleştirici içerir. iPhone, iPad ve Mac'te çalışır.
 
-## Ses Seviyesi Normalizasyonu
+## Ses Düzeyini Normalleştirme
 
 Hem **Evermusic** hem de **Flacbox**, EBU R128 (ITU-R BS.1770) standardını kullanarak ses yüksekliğine dayalı ses seviyesi normalizasyonu içerir. ReplayGain'in aksine hiçbir etiket gerektirmez ve dosyalarınızı değiştirmez; böylece bulut akışlarında ve internet radyosunda bile parçaları tutarlı bir ses seviyesinde tutar.
 
@@ -93,7 +93,7 @@ Hem **Evermusic** hem de **Flacbox**, EBU R128 (ITU-R BS.1770) standardını kul
 
 ## Çıkış Denetimi
 
-Her iki uygulama da özel bir çıkış örnekleme hızı seçmenize, çıkış kanallarını yapılandırmanıza ve varsayılan veya karma çıkış modlarını seçmenize olanak tanır. Flacbox, audiophile odağına uygun olarak daha ince düşük gecikme denetimi için tercih edilen bir IO buffer süresi ayarı ekler. Her ikisi de hazır ayarlar, preamp kazancı ve hazır ayar içe/dışa aktarma özelliklerine sahip 10 bantlı grafik ekolayzer içerir.
+Her iki uygulama da özel bir çıkış örnekleme hızı seçmenize, çıkış kanallarını yapılandırmanıza ve varsayılan veya karma çıkış modlarını seçmenize olanak tanır. Flacbox, audiophile odağına uygun olarak daha ince düşük gecikme denetimi için tercih edilen bir IO buffer süresi ayarı ekler. Her ikisi de hazır ayarlar, preamp kazancı ve hazır ayar içe/dışa aktarma özelliklerine sahip 10 bantlı grafik ekolayzır içerir.
 
 ## Bağlantılar (her iki uygulamada da aynı)
 
@@ -150,7 +150,7 @@ Flacbox. Her iki uygulama da FLAC çalar, ancak Flacbox yüksek çözünürlük 
 {{% /ls-details %}}
 
 {{% ls-details title="Hangi uygulamada daha fazla ses efekti ve bir DSP zinciri var?" closed="true" %}}
-Flacbox. Evermusic'te 6 efekt vardır (Yankı, Gecikme, Bozulma, Kompresör, Crossfeed ve Ses seviyesi normalizasyonu). Flacbox'ta 11 efekt (Koro, Flanger, Phaser, Auto-Wah, Stereo döndürme ve Çok vuruşlu eko eklenerek) ve kendi kendinize oluşturduğunuz 14 filtreli bir DSP zinciri vardır. DSP zinciri Flacbox'a özeldir.
+Flacbox. Evermusic'te 6 efekt vardır (Reverb, Delay, Distortion, Compressor, Crossfeed ve Ses düzeyini normalleştirme). Flacbox'ta 11 efekt (Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation ve Multi-tap echo eklenerek) ve kendi kendinize oluşturduğunuz 14 filtreli bir DSP zinciri vardır. DSP zinciri Flacbox'a özeldir.
 {{% /ls-details %}}
 
 {{% ls-details title="Her iki uygulama da aynı bulut hizmetlerini, medya sunucularını ve CarPlay'i destekliyor mu?" closed="true" %}}

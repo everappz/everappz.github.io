@@ -8,7 +8,7 @@ keywords: ["FLAC speler iPhone", "lossless muziekspeler", "hi-res audiospeler", 
 tags: ["FLAC speler", "Hi-Res audio", "offline afspelen", "cloud muziek", "DSD audio", "Mac apps", "iPhone apps", "USB audio iOS", "muziekbestandsbeheer", "audio equalizer", "metadata-editor", "MP3 speler", "SMB speler", "Chromecast muziek", "CarPlay muziekspeler", "multi-formaat ondersteuning", "muziek streamen", "audiobibliotheekbeheer"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC afspelen, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio-equalizer met presets, Crossfade en naadloos afspelen, M3U afspeellijst importeren/exporteren, Songteksten weergeven, Audio bladwijzers, Apple CarPlay, AirPlay en Chromecast, SMB/WebDAV/DLNA ondersteuning, USB-stick afspelen, Last.fm scrobbling, Ingebouwde tag-editor"
+features: "Hi-Res FLAC/DSD/APE/ALAC afspelen, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio-equalizer met presets, Naadloos afspelen, M3U afspeellijst importeren/exporteren, Songteksten weergeven, Audio bladwijzers, Apple CarPlay, AirPlay en Chromecast, SMB/WebDAV/DLNA ondersteuning, USB-stick afspelen, Last.fm scrobbling, Ingebouwde tag-editor"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Alles-in-één Functies
   {{< ls-feature-card title="Lossless en Hi-Res Audio" subtitle="Speel lossless en hi-res formaten zoals FLAC, ALAC, WAV, AIFF, APE, WV en DSF (DSD) af, plus MP3, AAC, OGG en OPUS, met sample rates tot 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker- en MOD-muziek" subtitle="Speel klassieke tracker- en modulemuziek native af, waaronder MOD, XM, IT en S3M formaten uit de chiptune- en demoscene die de meeste spelers niet kunnen openen." icon="table" >}}
 
-  {{< ls-feature-card title="Audio-engines" subtitle="Kies uit drie afspeel-engines: de standaard systeem-engine, een veelzijdige FFmpeg-engine en de professionele BASS™-engine die effecten, DSP en visuals ontgrendelt." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Audio-engines" subtitle="Kies uit drie afspeel-engines: de standaard systeem-engine, een veelzijdige FFmpeg-engine en de professionele BASS™-engine die audio-effecten en DSP ontgrendelt." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Audio-effecten" subtitle="Vorm je geluid in realtime met reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, een compressor en natuurlijke koptelefoon-crossfeed." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP-keten" subtitle="Bouw je eigen realtime signaalketen op uit professionele filters en EQ-banden, saturatie en een bit crusher, plus creatieve processors zoals tremolo en stereobreedte." icon="chip" >}}
 
@@ -317,19 +317,19 @@ Je kunt de scansnelheid aanpassen voor sneller laden, hoewel dit het energieverb
 De metadatalezer **wijzigt niet** je originele audiobestanden in de cloud of lokale opslag. Als je tags wilt bewerken, gebruik dan de ingebouwde tags-editor vanuit het optiemenu van het bestand.<br><br>
 
 Als achtergrond-synchronisatie is ingeschakeld, blijft de metadatalezer draaien zelfs wanneer de app op de achtergrond staat, maar houd er rekening mee dat iOS het kan onderbreken als het te veel energie verbruikt.<br>
-Voor grote bibliotheken wordt aanbevolen om metadata op de desktopversie te synchroniseren en de **gegevensback-up & herstel** functie te gebruiken om het naar je mobiele apparaat over te zetten.<br><br>
+Voor grote bibliotheken wordt aanbevolen om metadata op de desktopversie te synchroniseren en de functie **Back-up en herstel** te gebruiken om het naar je mobiele apparaat over te zetten.<br><br>
 
 Gebruik de **'Metadata opnieuw laden'** actie om een volledige metadata-verversing in je bibliotheek te forceren.<br><br>
 
-**Online Muziek Synchronisatie**<br>
+**Cloudopslag scannen**<br>
 Online synchronisatie laat je automatisch muziek uit cloudopslag aan je bibliotheek toevoegen.<br>
-Ga naar **Muziekbibliotheek Instellingen → Synchronisatiemappen**, selecteer de mappen om te scannen, en de app vindt en voegt ondersteunde audiobestanden toe.<br><br>
+Ga naar **Instellingen → Bibliotheek → Cloudopslag scannen → Cloudmappen**, selecteer de mappen om te scannen, en de app vindt en voegt ondersteunde audiobestanden toe.<br><br>
 
-Online synchronisatie werkt **alleen wanneer de app actief is**, dus het is het beste om de app open te laten, aangesloten op stroom, en **"Altijd actief scherm"** in de instellingen in te schakelen voor snellere synchronisatie.<br>
-Je kunt dit ook op de desktop doen en vervolgens de bibliotheek naar mobiel overzetten met back-up & herstel.<br>
+Online synchronisatie werkt **alleen wanneer de app actief is**, dus het is het beste om de app open te laten, aangesloten op stroom, en **"Schermvergrendeling voorkomen"** in de instellingen in te schakelen voor snellere synchronisatie.<br>
+Je kunt dit ook op de desktop doen en vervolgens de bibliotheek naar mobiel overzetten met back-up en herstel.<br>
 De synchronisatiefrequentie kan worden geconfigureerd (bijv. "onmiddellijk" start de synchronisatie telkens wanneer de app wordt geopend).
 
-**Offline Muziek Synchronisatie**<br>  
+**Lokale opslag scannen**<br>  
 Dit scant alle mappen in de **Documenten**-map van de app en voegt ondersteunde lokale bestanden toe aan de muziekbibliotheek.<br>
 Bestanden buiten de sandbox van de app (vanwege iOS/macOS-beveiliging) moeten handmatig worden toegevoegd.<br>
 Voer offline synchronisatie periodiek uit om de bibliotheek up-to-date te houden met je lokale bestanden.<br><br>
@@ -358,7 +358,7 @@ Start Flacbox door op het pictogram op het startscherm van je apparaat te tikken
 
 **Verbind Je Clouddienst**<br>
 • Open het tabblad **Verbindingen**.<br>
-• Selecteer **Verbind een clouddienst** in het menu.<br>
+• Selecteer **Cloudopslag verbinden** in het menu.<br>
 • Kies de gewenste clouddienst uit de lijst.<br>
 • Voer je inloggegevens in en tik op **Gereed**.<br><br>
 
@@ -379,13 +379,13 @@ Je hebt twee opties om muziek aan Flacbox toe te voegen: handmatig toevoegen of 
 • Om tracks offline beschikbaar te maken, gebruik de ingebouwde downloadmanager of schakel offline modus in.<br><br>
 
 **Automatische Synchronisatie**<br>
-• Ga naar de **Muziekbibliotheek instellingen**.<br>
-• Selecteer **Synchronisatiemappen** om automatische synchronisatie in te schakelen.<br>
+• Ga naar de **Bibliotheek**-instellingen.<br>
+• Selecteer **Cloudopslag scannen** om automatische synchronisatie in te schakelen.<br>
 • De app scant geselecteerde mappen, identificeert audiobestanden en integreert ze in je bibliotheek.<br><br>
 
 **Verken Je Muziekbibliotheek**<br>
 • Georganiseerd op brontypen en muziektags.<br>
-• Secties: Online muziek, Offline muziek, Lokale bestanden, enz.<br>
+• Secties: Online bestanden, Offline muziek, Lokale bestanden, enz.<br>
 • Categorieën: Nummers, Albums, Artiesten, Genres, Componisten.<br>
 • Gebruik **Zoeken** om tracks snel te vinden.<br><br>
 
@@ -394,7 +394,7 @@ Je hebt twee opties om muziek aan Flacbox toe te voegen: handmatig toevoegen of 
 • Pas metadata-synchronisatie, personalisatie, albumhoesvoorkeuren, afspeellijsten, recent en favorieten aan.<br><br>
 
 **Geniet van Je Muziek**<br>
-Zodra je muziek is georganiseerd, gebruik de bovenste werkbalk voor snelle acties zoals **Zoeken**, **Alles Afspelen**, **Shuffle** en **Afspelen Hervatten**.<br><br>
+Zodra je muziek is georganiseerd, gebruik de bovenste werkbalk voor snelle acties zoals **Zoeken**, **Alles Afspelen**, **Alles shufflen** en **Afspelen voortzetten**.<br><br>
 
 **Meer Informatie**<br>
 Bekijk in-app tutorials of bezoek deze handleidingen:<br><br>
@@ -441,7 +441,7 @@ Momenteel ondersteunt de applicatie de meest populaire clouddiensten: iCloud Dri
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe kan ik een equalizer gebruiken?" closed="true" %}}
-- Open het Audio Player Scherm.<br>
+- Open het Audiospeler-scherm.<br>
 - Tik op het "Equalizer" pictogram onderaan het scherm.<br>
 - Zet de schakelaar in de rechterbovenhoek van het equalizerscherm aan om de equalizer te activeren.<br>
 - Selecteer een van de beschikbare presets (rock, pop, dance, disco..) of verplaats de equalizerregelaars om je eigen preset te maken.<br><br>
@@ -453,14 +453,14 @@ Volledige handleiding beschikbaar hier:<br>
 {{% ls-details title="Hoe schakel ik offline modus in Flacbox in?" closed="true" %}}
 - Verbind een Clouddienst:<br>
  • Ga naar het tabblad "Verbindingen".<br>
- • Selecteer "Verbind een clouddienst" en volg de aanwijzingen om de gewenste dienst te verbinden.<br><br>
+ • Selecteer "Cloudopslag verbinden" en volg de aanwijzingen om de gewenste dienst te verbinden.<br><br>
 
 - Navigeer naar Muziekmap:<br>
  • Open de verbonden clouddienst en zoek je muziekmap.<br><br>
 
 - Schakel Offline Modus In:<br>
  • Tik op de knop "Meer acties" naast de mapnaam.<br>
- • Kies "Offline modus inschakelen."<br><br>
+ • Kies "Offline-modus inschakelen."<br><br>
 
 - Download Inhoud:<br>
  • De geselecteerde map en alle inhoud wordt gedownload naar "Lokale bestanden" > "Offline mappen."<br><br>
@@ -469,7 +469,7 @@ Volledige handleiding beschikbaar hier:<br>
  • De app scant voortdurend op wijzigingen. Nieuwe bestanden die aan de online map worden toegevoegd, worden automatisch gedownload.<br><br>
 
 - Configureer Scanfrequentie:<br>
- • Ga naar "Instellingen" > "Bestandsbeheerder" > "Offline mappen" > "Tijdsinterval" om de scanfrequentie in te stellen.<br><br>
+ • Ga naar "Instellingen" > "Bestandsbeheerder" > "Synchronisatie-interval voor offline mappen" om de scanfrequentie in te stellen.<br><br>
 
 - Handmatige Synchronisatie:<br>
  • Om handmatig te synchroniseren, ga naar "Instellingen" > "Bestandsbeheerder" > "Offline mappen" > "Gesynchroniseerde offline mappen."<br>
@@ -479,16 +479,16 @@ Volledige handleiding beschikbaar hier:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe speel ik lokaal gedownloade muziek af op iPhone?" closed="true" %}}
-Zodra je de applicatie hebt geïnstalleerd, open het scherm "Lokale Bestanden" en scroll naar beneden naar de sectie "Bestanden op deze iPhone". Kies daar "Bestanden openen..." als je meerdere audiobestanden wilt selecteren of "Map openen..." als je een muziekmap wilt kiezen. De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd. Navigeer naar je muziekmap, tik op "Open" om je selectie te bevestigen, en de bestanden worden aan de afspeelwachtrij toegevoegd. Deze bestanden worden rechtstreeks afgespeeld vanaf de geselecteerde locatie zonder naar de applicatiebundel te worden gekopieerd.<br><br>
+Zodra je de applicatie hebt geïnstalleerd, open het scherm "Lokale Bestanden" en scroll naar beneden naar de sectie "Bestanden op deze iPhone". Kies daar "Bestanden openen..." als je meerdere audiobestanden wilt selecteren of "Een map openen..." als je een muziekmap wilt kiezen. De app scant de inhoud van de map en alle gevonden audiobestanden worden geselecteerd. Navigeer naar je muziekmap, tik op "Open" om je selectie te bevestigen, en de bestanden worden aan de afspeelwachtrij toegevoegd. Deze bestanden worden rechtstreeks afgespeeld vanaf de geselecteerde locatie zonder naar de applicatiebundel te worden gekopieerd.<br><br>
 
 **Een Map Toevoegen aan Favorieten voor Snelle Toegang**<br>
 Vereenvoudig het proces door een map op je apparaat aan je favorieten toe te voegen. Zo hoef je de stappen niet elke keer te herhalen wanneer je muziek wilt afspelen. Open het scherm "Lokale Bestanden", scroll naar de sectie "Snelle Toegang" en tik op "Favorieten" om het scherm "Favoriete Bestanden" te openen. Tik op de knop meer acties (drie puntjes) in de rechterbovenhoek en selecteer "Map Toevoegen." Navigeer naar de gewenste map en tik op "Open" om te bevestigen. Je map wordt toegevoegd aan "Favoriete Bestanden", waardoor je snel toegang hebt tot je muziek.<br><br>
 
 **Lokale Bestanden Importeren in de Muziekbibliotheek**<br>
-Als je je lokale bestanden liever organiseert binnen je muziekbibliotheek, open het scherm "Muziekbibliotheek", tik op de knop met drie puntjes in de rechterbovenhoek en selecteer "+ Muziek Toevoegen." Kies het menu-item "Lokale Bestanden", scroll naar beneden naar de sectie "Bestanden op deze iPhone" en tik op "Bestanden Openen...". Selecteer de bestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je muziekbibliotheek, georganiseerd op metadata zoals artiest, album en genre.<br><br>
+Als je je lokale bestanden liever organiseert binnen je muziekbibliotheek, open het scherm "Bibliotheek", tik op de knop met drie puntjes in de rechterbovenhoek en selecteer "+ Muziek Toevoegen." Kies het menu-item "Lokale Bestanden", scroll naar beneden naar de sectie "Bestanden op deze iPhone" en tik op "Bestanden openen...". Selecteer de bestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je muziekbibliotheek, georganiseerd op metadata zoals artiest, album en genre.<br><br>
 
 **Lokale Bestanden Toevoegen aan een Afspeellijst**<br>
-Om lokale bestanden aan een afspeellijst toe te voegen, open het scherm "Afspeellijsten" en tik op de meer-knop in de rechterbovenhoek. Selecteer "+ Nieuwe Afspeellijst", voer een naam in voor je nieuwe afspeellijst, en selecteer op het volgende scherm de optie "Lokale Bestanden". Scroll naar beneden naar de sectie "Bestanden op deze iPhone" en tik op "Bestanden Openen...". Selecteer de audiobestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De bestanden worden aan je afspeellijst toegevoegd, waar je de volgorde kunt wijzigen en andere acties kunt uitvoeren met de meer-knop.<br><br>
+Om lokale bestanden aan een afspeellijst toe te voegen, open het scherm "Afspeellijsten" en tik op de meer-knop in de rechterbovenhoek. Selecteer "+ Nieuwe Afspeellijst", voer een naam in voor je nieuwe afspeellijst, en selecteer op het volgende scherm de optie "Lokale Bestanden". Scroll naar beneden naar de sectie "Bestanden op deze iPhone" en tik op "Bestanden openen...". Selecteer de audiobestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De bestanden worden aan je afspeellijst toegevoegd, waar je de volgorde kunt wijzigen en andere acties kunt uitvoeren met de meer-knop.<br><br>
 
 Met deze eenvoudige stappen kun je het volledige potentieel van je iPhone en Mac ontgrendelen als het ultieme platform om te genieten van je gekoesterde lokale muziekcollectie.<br><br>
 
@@ -496,7 +496,7 @@ Met deze eenvoudige stappen kun je het volledige potentieel van je iPhone en Mac
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe kan ik een afspeellijst hervatten waar ik was gebleven?" closed="true" %}}
-Zorg er eerst voor dat "Audiospeler Status Opslaan" is ingeschakeld in Instellingen > Audiospeler > Algemeen. Wanneer je naar een andere afspeellijst schakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder de albumhoes: "Zoeken", "Afspelen Hervatten", "Alles Afspelen" en "Alles Shuffelen." Tik op "Afspelen Hervatten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.
+Zorg er eerst voor dat "Afspeelwachtrij opslaan" en "Afspeelpositie opslaan" zijn ingeschakeld in Instellingen > Audiospeler > Algemeen. Wanneer je naar een andere afspeellijst schakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder de albumhoes: "Zoeken", "Afspelen voortzetten", "Alles Afspelen" en "Alles shufflen." Tik op "Afspelen voortzetten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bekijk ik songteksten in Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Je kunt ingebedde songteksten voor tracks in de app bekijken door **deze stappen
 1. Start het afspelen van een audiobestand door erop te tikken.<br>
 2. Open de audiospeler op volledig scherm.<br>
 3. Tik op de knop "Meer Acties" in de rechterbovenhoek om het menu meer acties te zien.<br>
-4. Selecteer het menu-item "Opmerkingen Bekijken".<br>
+4. Selecteer het menu-item "Songteksten".<br>
 5. Op het scherm met trackopmerkingen heb je drie modi die je kunt wijzigen door naar rechts te scrollen: Opmerkingen, Ingebedde Songteksten en LRC-bestand.<br><br>
 
 **Modi**:<br>
@@ -518,7 +518,7 @@ Je kunt ingebedde songteksten voor tracks in de app bekijken door **deze stappen
 {{% ls-details title="Hoe zet ik muziek over naar Flacbox vanaf mijn computer?" closed="true" %}}
 Je kunt je computer of persoonlijke NAS verbinden via SMB-, WebDAV- of DLNA-protocollen. Als alternatief kun je iTunes Bestandsdeling gebruiken om muziek over te zetten.<br><br>
 
-Om een computer te verbinden via SMB-protocol, tik op "Verbind een clouddienst" → SMB. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-mapnaam, voer inlog en wachtwoord in en tik op "Gereed". Als je verbinding succesvol is, zie je de verbonden opslag in de sectie "Clouddiensten".<br><br>
+Om een computer te verbinden via SMB-protocol, tik op "Cloudopslag verbinden" → SMB. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-mapnaam, voer inlog en wachtwoord in en tik op "Gereed". Als je verbinding succesvol is, zie je de verbonden opslag in de sectie "Cloudopslag".<br><br>
 
 Een volledige handleiding is hier beschikbaar:<br>
 [Zet je bestanden over van de computer naar iPhone via SMB-protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -551,7 +551,7 @@ Zodra je een netwerkaccount hebt toegevoegd, kun je je muziek downloaden vanuit 
 
 **Om offline modus in te schakelen voor Artiest/Afspeellijst/Album/Genre**<br>
 – Open het Artiesten/Albums/Afspeellijsten/Genre Scherm<br>
-– Tik op het selectievakje "Offline modus"<br>
+– Tik op het selectievakje "Offline-modus"<br>
 – Offline Artiest/Album/Afspeellijst/Genre verschijnt in de sectie "Offline muziek" van de muziekbibliotheek<br><br>
 
 Meer gedetailleerde instructie over offline modus hier beschikbaar:<br>
@@ -576,11 +576,11 @@ Ja, Flacbox kan worden gebruikt als een krachtige luisterboekenspeler.<br><br>
 • Voor **cloudbestanden**, verbind diensten zoals iCloud Drive, Google Drive, Dropbox en anderen binnen de Flacbox-app om op afstand toegang te krijgen tot je luisterboeken.<br><br>
 
 **Afspeelfuncties**<br>
-• Navigeer naar je luisterboeken via **Muziekbibliotheek** of **Lokale Bestanden**.<br>
+• Navigeer naar je luisterboeken via **Bibliotheek** of **Lokale Bestanden**.<br>
 • Flacbox ondersteunt **afspelen, pauzeren, overslaan** en **instelbare afspeelsnelheid**.<br>
-• Je kunt **Overslaan Tijd**-knoppen inschakelen in de instellingen voor snelle navigatie.<br>
+• Je kunt de knoppen **Vooruit springen** en **Achteruit springen** inschakelen in de instellingen voor snelle navigatie.<br>
 • Maak **Audio bladwijzers** om je plek op te slaan.<br>
-• Gebruik **Afspelen Hervatten** om verder te gaan waar je was gebleven.<br><br>
+• Gebruik **Afspelen voortzetten** om verder te gaan waar je was gebleven.<br><br>
 
 **Organisatie en Offline Toegang**<br>
 • Organiseer luisterboeken in afspeellijsten op **genre**, **auteur** of **serie**.<br>
@@ -599,13 +599,13 @@ Flacbox biedt een volledige oplossing voor luisterboekenliefhebbers op iPhone, i
 Ja, Flacbox ondersteunt NAS-verbindingen via **SMB**-, **WebDAV**- en **DLNA**-protocollen.<br><br>
 
 **Om een NAS te verbinden via SMB-protocol:**<br>
-• Tik op **"Verbind een clouddienst" → SMB**.<br>
+• Tik op **"Cloudopslag verbinden" → SMB**.<br>
 • Voer het IP-adres van de NAS-server en de naam van de gedeelde map in dit formaat in: `smb://jouw-ip/gedeelde-map`<br>
-• Kies de protocolversie: **Auto**, **SMB1** of **SMB2**.<br>
+• Kies de protocolversie: **Automatisch**, **SMB1** of **SMB2**.<br>
 • Voer je inlog en wachtwoord in (indien nodig).<br>
 • Tik op **"Gereed"**.<br><br>
 
-Als de verbinding succesvol is, zie je je NAS in de sectie **Clouddiensten**.<br>
+Als de verbinding succesvol is, zie je je NAS in de sectie **Cloudopslag**.<br>
 [Lees de volledige handleiding](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Om te verbinden via WebDAV-protocol:**<br>
@@ -632,7 +632,7 @@ Als de verbinding succesvol is, zie je je NAS in de sectie **Clouddiensten**.<br
 
 **Verbind Je Clouddienst**<br>
 • Open het tabblad **Verbindingen**.<br>
-• Selecteer **Verbind een clouddienst** in het menu.<br>
+• Selecteer **Cloudopslag verbinden** in het menu.<br>
 • Kies de gewenste clouddienst uit de lijst.<br>
 • Voer je inloggegevens in en tik op **Gereed**.<br><br>
 
@@ -650,11 +650,11 @@ Je kunt muziek handmatig toevoegen of automatisch met synchronisatiemappen.<br><
 • Tik op het menu-item **Muziek toevoegen**.<br>
 • Selecteer mappen of bestanden van verbonden clouddiensten of je apparaat.<br>
 • Flacbox maakt links naar je tracks zonder ze te kopiëren.<br>
-• Om tracks offline beschikbaar te maken, gebruik de downloadmanager of schakel **Offline modus** in.<br><br>
+• Om tracks offline beschikbaar te maken, gebruik de downloadmanager of schakel **Offline-modus** in.<br><br>
 
 **Automatische Synchronisatie**<br>
-• Open **Muziekbibliotheek instellingen**.<br>
-• Selecteer **Synchronisatiemappen** om automatisch synchroniseren in te schakelen.<br>
+• Open de **Bibliotheek**-instellingen.<br>
+• Selecteer **Cloudopslag scannen** om automatisch synchroniseren in te schakelen.<br>
 • De app scant geselecteerde mappen en voegt ondersteunde audiobestanden toe aan je bibliotheek.<br><br>
 
 **Verken Je Muziekbibliotheek**<br>

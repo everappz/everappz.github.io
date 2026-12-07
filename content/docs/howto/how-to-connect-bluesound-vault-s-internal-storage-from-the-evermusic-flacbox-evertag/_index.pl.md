@@ -24,7 +24,7 @@ Bluesound VAULT posiada wewnętrzny dysk twardy i działa jako sieciowa pamięć
 
    ![Aplikacje Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Otwórz ekran "Połączenia" i wybierz pozycję menu "Podłącz usługę chmurową".
+4. Otwórz ekran "Połączenia" i wybierz pozycję menu "Połącz pamięć w chmurze".
 
    ![Ekran Połączenia Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

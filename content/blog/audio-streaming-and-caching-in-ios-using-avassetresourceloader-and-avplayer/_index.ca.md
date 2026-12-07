@@ -1,7 +1,7 @@
 ---
 title: "Streaming d'àudio en iOS amb AVAssetResourceLoader"
 date: 2015-06-20
-description: "Aprèn a fer streaming i emmagatzemar en memòria cau àudio en iOS utilitzant AVAssetResourceLoaderDelegate i AVPlayer amb esquemes d'URL personalitzats i memòria cau en disc."
+description: "Apreneu a fer streaming i emmagatzemar en memòria cau àudio en iOS utilitzant AVAssetResourceLoaderDelegate i AVPlayer amb esquemes d'URL personalitzats i memòria cau en disc."
 keywords: ["streaming d'àudio iOS", "AVAssetResourceLoaderDelegate", "AVURLAsset", "tutorial AVPlayer", "àudio AVFoundation", "AVAssetResourceLoadingRequest", "reproductor d'àudio personalitzat iOS", "streaming d'àudio al núvol iOS", "memòria cau d'àudio iOS", "Swift AVPlayer esquema personalitzat"]
 tags: ["streaming", "AVPlayer", "AVFoundation", "iOS", "AVAssetResourceLoader", "tutorial", "Objective-C", "audio caching"]
 cascade:
@@ -16,30 +16,30 @@ authors:
 
 ![](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/diagram.png)
 
-**Resum:** Utilitza `AVAssetResourceLoaderDelegate` amb un esquema d'URL personalitzat per interceptar la càrrega de recursos d'AVPlayer. Això et permet afegir capçaleres d'autorització personalitzades per a serveis al núvol, emmagatzemar àudio en memòria cau al disc i controlar el comportament del streaming -- tot sense escriure un proxy HTTP local. El codi font complet és a [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
+**Resum:** Utilitzeu `AVAssetResourceLoaderDelegate` amb un esquema d'URL personalitzat per interceptar la càrrega de recursos d'AVPlayer. Això us permet afegir capçaleres d'autorització personalitzades per a serveis al núvol, emmagatzemar àudio en memòria cau al disc i controlar el comportament del streaming -- tot sense escriure un proxy HTTP local. El codi font complet és a [GitHub](http://github.com/leshkoapps/AVAssetResourceLoader).
 
 ---
 
 ## Per què AVPlayer necessita un carregador de recursos personalitzat
 
-`AVPlayer` reprodueix àudio de fitxers locals i URL remotes. Per a la majoria de serveis al núvol (Dropbox, Google Drive, Box), pots passar una URL de descàrrega directa i la reproducció funciona de manera immediata.
+`AVPlayer` reprodueix àudio de fitxers locals i URL remotes. Per a la majoria de serveis al núvol (Dropbox, Google Drive, Box), podeu passar una URL de descàrrega directa i la reproducció funciona de manera immediata.
 
 No obstant, alguns serveis com **Yandex.Disk** i **WebDAV** requereixen capçaleres d'autorització personalitzades en les sol·licituds GET. `AVPlayer` no proporciona cap manera integrada d'injectar aquestes capçaleres.
 
-La solució: utilitza la propietat `resourceLoader` de `AVURLAsset`. Aquesta API intercepta les sol·licituds de càrrega de recursos, actuant com un proxy HTTP local sense la complexitat habitual.
+La solució: utilitzeu la propietat `resourceLoader` de `AVURLAsset`. Aquesta API intercepta les sol·licituds de càrrega de recursos, actuant com un proxy HTTP local sense la complexitat habitual.
 
 ### Com funciona
 
-`AVPlayer` utilitza `resourceLoader` quan no reconeix l'esquema d'URL. Substituint `https://` per un esquema personalitzat (p. ex., `customscheme://`), forces AVPlayer a delegar tota la càrrega a la teva aplicació.
+`AVPlayer` utilitza `resourceLoader` quan no reconeix l'esquema d'URL. Substituint `https://` per un esquema personalitzat (p. ex., `customscheme://`), forceu AVPlayer a delegar tota la càrrega a la vostra aplicació.
 
-Has d'implementar dos mètodes de `AVAssetResourceLoaderDelegate`:
+Heu d'implementar dos mètodes de `AVAssetResourceLoaderDelegate`:
 
-1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- s'invoca quan AVPlayer necessita dades. Desa `AVAssetResourceLoadingRequest` i inicia la teva operació de càrrega de dades.
+1. **`resourceLoader:shouldWaitForLoadingOfRequestedResource:`** -- s'invoca quan AVPlayer necessita dades. Deseu `AVAssetResourceLoadingRequest` i inicieu la vostra operació de càrrega de dades.
 2. **`resourceLoader:didCancelLoadingRequest:`** -- s'invoca quan una sol·licitud es cancel·la o se substitueix.
 
 ## Com crear un AVPlayer personalitzat
 
-Configura un AVPlayer amb un esquema d'URL personalitzat:
+Configureu un AVPlayer amb un esquema d'URL personalitzat:
 
 ```objc
 NSURL *url = [NSURL URLWithString:@"customscheme://host/audio.mp3"];
@@ -52,14 +52,14 @@ self.player = [AVPlayer playerWithPlayerItem:item];
 ```
 
 Aquest codi:
-- Defineix una URL amb el teu esquema personalitzat
-- Crea un `AVURLAsset` amb un delegat a la cua principal
+- Definiu una URL amb el vostre esquema personalitzat
+- Creeu un `AVURLAsset` amb un delegat a la cua principal
 - Construeix un `AVPlayerItem` a partir de l'asset
-- Inicialitza `AVPlayer`
+- Inicialitzeu `AVPlayer`
 
 ## Implementació del delegat del carregador de recursos
 
-Crea una classe anomenada `LSFilePlayerResourceLoader` per gestionar la recuperació de dades del servidor i passar-les de tornada a `AVURLAsset`. Emmagatzema les instàncies del carregador en un diccionari indexat per l'URL del recurs.
+Creeu una classe anomenada `LSFilePlayerResourceLoader` per gestionar la recuperació de dades del servidor i passar-les de tornada a `AVURLAsset`. Emmagatzemeu les instàncies del carregador en un diccionari indexat per l'URL del recurs.
 
 ```objc
 - (BOOL)resourceLoader:(AVAssetResourceLoader *)resourceLoader shouldWaitForLoadingOfRequestedResource:(AVAssetResourceLoadingRequest *)loadingRequest {
@@ -141,7 +141,7 @@ Aquest enfocament impulsa el motor de streaming d'àudio d'[Evermusic](https://a
 ## Preguntes freqüents
 
 {{% ls-details title="Quan hauria d'utilitzar AVAssetResourceLoaderDelegate en lloc d'una URL directa?" closed="true" %}}
-Utilitza'l quan el servei al núvol requereixi capçaleres d'autorització personalitzades, quan necessitis memòria cau en disc per a l'àudio en streaming, o quan vulguis un control detallat sobre com es carreguen i s'emmagatzemen en buffer les dades.
+Utilitzeu-lo quan el servei al núvol requereixi capçaleres d'autorització personalitzades, quan necessiteu memòria cau en disc per a l'àudio en streaming, o quan vulgueu un control detallat sobre com es carreguen i s'emmagatzemen en buffer les dades.
 {{% /ls-details %}}
 
 {{% ls-details title="Aquest enfocament funciona amb Swift?" closed="true" %}}
@@ -153,5 +153,5 @@ Sí. `AVAssetResourceLoaderDelegate` funciona amb qualsevol tipus de mitjans que
 {{% /ls-details %}}
 
 {{% ls-details title="Admet la reproducció d'àudio en segon pla?" closed="true" %}}
-Sí, sempre que activis el mode de segon pla "Audio, AirPlay, and Picture in Picture" en les capacitats de la teva aplicació i configuris correctament el teu `AVAudioSession`.
+Sí, sempre que activeu el mode de segon pla "Audio, AirPlay, and Picture in Picture" en les capacitats de la vostra aplicació i configureu correctament el vostre `AVAudioSession`.
 {{% /ls-details %}}

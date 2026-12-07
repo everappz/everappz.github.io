@@ -116,24 +116,26 @@ Ez a képernyő gyors hozzáférést biztosít kedvenceihez, legutóbbiakhoz, le
 {{< ls-card title="" subtitle="Könyvtár" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-A **Könyvtár** rész a következő kategóriákat tartalmazza:
+A **Könyvtár** rész felépítése a következő:
 
-- **Lejátszás folytatása** – Folytassa az utolsó lejátszási listáját vagy dalsorát
-- **Kedvencek** – Csillaggal megjelölt számok
-- **Legutóbbiak** – Nemrég lejátszott dalai
-- **Le nem játszott dalok** – Hozzáadott, de még nem lejátszott számok
-- **Könyvjelzők** – Mentett pozíciók hosszú hangfájlokban
-- **Lejátszási listák** – Egyéni és automatikusan generált gyűjteményei
-- **Dalok** – Minden dal cím szerint csoportosítva
-- **Albumok** – Albumnév szerint csoportosítva
-- **Albumelőadók** – Albumelőadó metaadat szerint csoportosítva
-- **Előadók** – Előadó címke szerint csoportosítva
-- **Műfajok** – Beágyazott műfajinformáció alapján
-- **Zeneszerzők** – Zeneszerző metaadat szerint rendezve
-- **Fájlok ebben az alkalmazásban** – Az alkalmazásban tárolt offline fájlok
-- **Fájlok ezen az iPhone-on** – Manuálisan importált számok a Fájlok alkalmazásból
-- **iTunes zene** – Zene az iPod könyvtárából (az Apple Music kivételével)
-- **Online fájlok** – Közvetlenül felhőszolgáltatásokból streamelt zene
+- **Lejátszás folytatása** – A tetején jelenik meg, ha a **Lejátszási sor mentése** engedélyezve van. Folytassa az utolsó lejátszási listáját vagy dalsorát
+- **Gyors hozzáférés**:
+  - **Kedvencek** – Csillaggal megjelölt számok
+  - **Legutóbbiak** – Nemrég lejátszott dalai
+  - **Lejátszatlan dalok** – Hozzáadott, de még nem lejátszott számok
+  - **Könyvjelzők** – Mentett pozíciók hosszú hangfájlokban
+- **Kategóriák**:
+  - **Lejátszási listák** – Egyéni és automatikusan generált gyűjteményei
+  - **Dalok** – Minden dal cím szerint csoportosítva
+  - **Albumok** – Albumnév szerint csoportosítva
+  - **Albumelőadók** – Albumelőadó metaadat szerint csoportosítva
+  - **Előadók** – Előadó címke szerint csoportosítva
+  - **Műfajok** – Beágyazott műfajinformáció alapján
+  - **Zeneszerzők** – Zeneszerző metaadat szerint rendezve
+- **Helyek**:
+  - **Helyi fájlok** – Az alkalmazásban tárolt offline fájlok és a Fájlok alkalmazásból importált számok, dalok, albumok, előadók és egyebek szerint csoportosítva. Mappaként való böngészésükhöz használja a **Helyi fájlok** lapot (**Fájlok ebben az alkalmazásban** és **Fájlok ezen az iPhone-on** szakasz)
+  - **Online fájlok** – Közvetlenül felhőszolgáltatásokból streamelt zene
+- **iTunes zene** – A Helyek után jelenik meg: zene az iPod könyvtárából (az Apple Music kivételével), dalok, albumok, előadók és egyebek szerint csoportosítva
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Album nézet" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Innen csatlakozhat népszerű felhőplatformokhoz, mint a Dropbox, Google Drive,
 
 A **Kapcsolatok** képernyő a következő részeket tartalmazza:
 
-- **Kedvenc fájlok** – Gyors hozzáférés a kedvencként megjelölt mappákhoz vagy fájlokhoz a gyors navigáció érdekében, különösen hasznos CarPlay-ben.
-- **Nemrég megnyitott fájlok** – Tekintse meg a legutóbb elért fájlokat a csatlakoztatott szolgáltatásokból.
-- **Felhőtárolók** – Kezelje az összes csatlakoztatott felhőszolgáltatását és helyi hálózati meghajtóját.
+- **Kedvencek** (a **Gyors hozzáférés** részben) – Gyors hozzáférés a kedvencként megjelölt mappákhoz vagy fájlokhoz a gyors navigáció érdekében, különösen hasznos CarPlay-ben.
+- **Legutóbbiak** (a **Gyors hozzáférés** részben) – Tekintse meg a legutóbb elért fájlokat a csatlakoztatott szolgáltatásokból.
+- **Felhőtárhely** – Kezelje az összes csatlakoztatott felhőszolgáltatását és helyi hálózati meghajtóját.
 
-Új felhőszolgáltatásokat csatlakoztathat a **"Csatlakozás felhőtárolóhoz"** opcióval a fő Kapcsolatok képernyőn. Csatlakozás után navigálhat mappákban, böngészhet zenei könyvtárakban, és akár streamelhet vagy letölthet számokat menet közben. Ha egy mappa mélyen be van ágyazva, **megjelölheti Kedvencként** a későbbi könnyű hozzáférés érdekében — különösen hasznos CarPlay felhasználók számára, akik gyors navigációt szeretnének.
+Új felhőszolgáltatásokat csatlakoztathat a **"Felhőtárhely csatlakoztatása"** opcióval a fő Kapcsolatok képernyőn. Csatlakozás után navigálhat mappákban, böngészhet zenei könyvtárakban, és akár streamelhet vagy letölthet számokat menet közben. Ha egy mappa mélyen be van ágyazva, **megjelölheti Kedvencként** a későbbi könnyű hozzáférés érdekében — különösen hasznos CarPlay felhasználók számára, akik gyors navigációt szeretnének.
 
 Használhatja a **Wi-Fi Drive**-ot vagy az **iTunes fájlmegosztást** is zene importálásához számítógépéről vezeték nélkül vagy USB-n keresztül. A NAS eszközökhöz, külső meghajtókhoz és helyi hálózatokhoz való csatlakozás támogatása teljes kontrollt biztosít a zene tárolása és elérése felett.
 
@@ -174,13 +176,13 @@ A **Helyi fájlok** rész az Ön központi helye az eszközén vagy az Evermusic
 
 A **Helyi fájlok** képernyő a következő fő részekre van osztva:
 
-- **Kedvenc fájlok** – Parancsikonok a kedvencként megjelölt mappákhoz vagy fájlokhoz. Különösen hasznos CarPlay-hez vagy gyors hozzáféréshez.
-- **Nemrég megnyitott fájlok** – Nemrég megnyitott számok és mappák a helyi tárhelyről.
+- **Kedvencek** (a **Gyors hozzáférés** részben) – Parancsikonok a kedvencként megjelölt mappákhoz vagy fájlokhoz. Különösen hasznos CarPlay-hez vagy gyors hozzáféréshez.
+- **Legutóbbiak** (a **Gyors hozzáférés** részben) – Nemrég megnyitott számok és mappák a helyi tárhelyről.
 - **Dokumentumok** – Megjeleníti az alkalmazás belső Dokumentumok könyvtárában található összes fájlt és mappát. Tartalmazza a felhőletöltéseken, Wi-Fi Drive-on, iTunes fájlmegosztáson vagy USB átvitelen keresztül hozzáadott elemeket.
 - **Offline mappák** – Megjeleníti az összes offline használatra megjelölt mappát (pl. felhőmappák, albumok, lejátszási listák vagy offline lejátszásra letöltött előadói gyűjtemények).
 - **iCloud** – Megjeleníti az iCloud Drive-on keresztül szinkronizált tartalmat, biztosítva a hozzáférést az összes eszközön.
 - **Eszközmappák** – Az iPhone/iPad-en az alkalmazáson kívül található mappák. Ezeket manuálisan adják hozzá a rendszerfájl-választón vagy mappakapcsolaton keresztül.
-- **Hanglejátszó** – A crossfade és teljesítményoptimalizáláshoz használt gyorsítótármappa. A beállításokban letiltható vagy törölhető.
+- **Lejátszási gyorsítótár** – A crossfade és teljesítményoptimalizáláshoz használt gyorsítótármappa. A beállításokban letiltható vagy törölhető.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Eszközmappák a Helyi fájlokban" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ Amikor megnyit egy mappát, a tetején hasznos műveletek készletét találja:
 - **Összes keverése** – Ugyanazokat a fájlokat véletlenszerű sorrendben adja hozzá.
 - **Lejátszás folytatása** – Lejátszás folytatása az utolsó mentett pozíciótól, ha engedélyezve van az alkalmazás beállításaiban.
 
-## Tartalom mélységi korlát
+## Navigációs korlát
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tartalom mélységi korlát" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigációs korlát" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-CarPlay használatakor előfordulhat a **"Tartalom mélységi korlát"** hiba — különösen, ha zenei könyvtárában sok mélyen beágyazott mappa van.
+CarPlay használatakor előfordulhat a **"Navigációs korlát"** figyelmeztetés — különösen, ha zenei könyvtárában sok mélyen beágyazott mappa van.
 Ez a CarPlay rendszer korlátai miatt történik, amely korlátozza, hány mappaszintet tud megjeleníteni.
 
 **Hogyan javítsa ki**
@@ -247,12 +249,12 @@ Ez a képernyő lehetővé teszi, hogy vezetés közben kézben tartsa a hallgat
 A CarPlay felület **Beállítások** része lehetővé teszi az alkalmazás viselkedésének testreszabását vezetés közben. Ezek a beállítások segítenek a teljesítmény javításában, a zavaró tényezők csökkentésében és a simább hallgatási élmény biztosításában.
 
 - **Képernyő frissítése** – Manuálisan töltse újra a CarPlay felületet és frissítse az összes tartalomelemet.
-- **Általános** – Konfigurálja az alapvető hanglejátszási beállításokat:
+- **Lejátszás** – Konfigurálja az alapvető lejátszási beállításokat:
   - Ismétlési mód
   - Keverési mód
-  - Hangkimeneti mód
   - Lejátszási pozíció mentése
-  - Hanglejátszó állapotának mentése
+  - Lejátszási sor mentése
+- **Hangzás** – Hangbeállítások, például a Hangkimeneti mód, valamint az alább leírt Hangszínszabályzó, Átúsztatott lejátszás és Szünetmentes lejátszás.
 
 - **Rendezés** – Állítsa be, hogyan legyen a tartalom rendezve a CarPlay menükben, mint a fájlok, zenei könyvtár és kapcsolatok.
 
@@ -260,12 +262,12 @@ A CarPlay felület **Beállítások** része lehetővé teszi az alkalmazás vis
 {{< ls-card title="" subtitle="Rendezési opciók menü" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Tartalom betöltési korlát** – Állítsa be, hány elem jelenjen meg képernyőnként. Az alacsonyabb korlátok javítják a betöltési sebességet és csökkentik a görgetési erőfeszítést.
+- **Elemek száma oldalanként** – Állítsa be, hány elem jelenjen meg képernyőnként. Az alacsonyabb korlátok javítják a betöltési sebességet és csökkentik a görgetési erőfeszítést.
 - **Képek megjelenítése** – Albumborítók és ikonok ki-/bekapcsolása. A képek letiltása javíthatja a CarPlay teljesítményét.
-- **Lejátszás szüneteltetése csatlakozáskor** – Automatikusan szünetelteti a hangot, amikor a CarPlay csatlakozik, a hirtelen hangos lejátszás elkerülése érdekében.
-- **Fájlok betöltése** – Határozza meg, melyik hálózattípust (csak Wi-Fi vagy Wi-Fi + mobiladat) használja felhőfájlok betöltésekor.
+- **Folytatás eszköz csatlakoztatásakor** – Ez az opció az alkalmazásban, a **Beállítások → Hanglejátszó → Általános** menüben található, nem a CarPlay képernyőn. Kapcsolja ki, ha nem szeretné, hogy a lejátszás automatikusan elinduljon, amikor a CarPlay csatlakozik, így elkerülheti a hirtelen hangos lejátszást.
+- **Fájl betöltése** – Határozza meg, melyik hálózattípust (csak Wi-Fi vagy Wi-Fi + mobiladat) használja felhőfájlok betöltésekor.
 
-- **Hangekvalizátor**
+- **Hangszínszabályzó**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ekvalizátor konfigurációs panel" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Engedélyezze a beépített hangekvalizátort, állítsa be a frekvenciasávokat
 {{< ls-card title="" subtitle="Ekvalizátor előbeállítások listája" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade lejátszás**
+- **Átúsztatott lejátszás**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade lejátszás" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Igen. Mind az Evermusic, mind a Flacbox lehetővé teszi a csatlakozást felhőt
 Nem. Letölthet zenét a felhőtárolóból offline lejátszáshoz. Miután a fájlok helyileg vannak tárolva az iPhone-ján, CarPlay-en keresztül játszhatók le internetkapcsolat nélkül.
 {{% /ls-details %}}
 
-{{% ls-details title="Miért jelenik meg a Tartalom mélységi korlát hiba CarPlay-en?" closed="true" %}}
+{{% ls-details title="Miért jelenik meg a Navigációs korlát figyelmeztetés CarPlay-en?" closed="true" %}}
 A CarPlay korlátozza, hány mappaszintet tud megjeleníteni. Ha a zenéje mélyen beágyazott mappákban van, adja hozzá ezeket a mappákat a Kedvencekhez, hogy közvetlenül a Kedvencek menüből érhesse el őket a CarPlay-ben.
 {{% /ls-details %}}
 

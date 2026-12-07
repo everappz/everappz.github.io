@@ -8,7 +8,7 @@ readingTime: 11
 ---
 
 
-Kad dodirnete **Start** na zaslonu [Dijeljenje](/docs/guide/everdisk/everdisk-guide-sharing), drugi se uređaji mogu povezati s vašim datotekama na pet različitih načina. Odaberite način koji odgovara uređaju koji želite koristiti. U svakom slučaju, točna **adresa** koja vam je potrebna prikazana je u odjeljku **Kako se povezati** na zaslonu Dijeljenje.
+Kad dodirnete **Pokreni** na zaslonu [Dijeljenje](/docs/guide/everdisk/everdisk-guide-sharing), drugi se uređaji mogu povezati s vašim datotekama na pet različitih načina. Odaberite način koji odgovara uređaju koji želite koristiti. U svakom slučaju, točna **adresa** koja vam je potrebna prikazana je u odjeljku **Kako se povezati** na zaslonu Dijeljenje.
 
 > Oba uređaja moraju biti na **istoj Wi-Fi mreži** - ili, za Mac, povezana **USB kabelom** (pogledajte posljednji odjeljak).
 
@@ -16,8 +16,8 @@ Kad dodirnete **Start** na zaslonu [Dijeljenje](/docs/guide/everdisk/everdisk-gu
 
 Ovo koristite za prikaz fotografija, videozapisa i glazbe na pametnom TV-u ili medijskom uređaju.
 
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **TV i medijski centar** uključen (uključen je prema zadanim postavkama).
-2. Na zaslonu Dijeljenje dodirnite **Start**.
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **TV i medijski centar** uključen (uključen je prema zadanim postavkama).
+2. Na zaslonu Dijeljenje dodirnite **Pokreni**.
 3. Na TV-u otvorite njegov ugrađeni medijski reproduktor ili aplikaciju medijskog poslužitelja (može se zvati Media Player, SmartShare, AllShare ili slično).
 4. Vaš se uređaj pojavljuje na popisu medijskih poslužitelja pod svojim nazivom (na primjer "Speedy-Hare"). Odaberite ga.
 5. Pregledavajte svoje dijeljene fotografije, videozapise i glazbu te započnite reprodukciju. Sličice za pregled pojavljuju se automatski.
@@ -31,8 +31,8 @@ Napomene:
 
 Ovo koristite za predaju datoteka bilo kome tko ima web preglednik - bez aplikacije za instalaciju.
 
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Preglednik** uključen.
-2. Dodirnite **Start**.
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Preglednik** uključen.
+2. Dodirnite **Pokreni**.
 3. Na zaslonu Dijeljenje kopirajte adresu za **Preglednik** (ili prikažite njezin QR kod).
 4. Na drugom telefonu, tabletu ili računalu otvorite bilo koji web preglednik (Safari, Chrome, Edge, Firefox) i upišite tu adresu.
 5. Otvara se stranica s vašim dijeljenim datotekama.
@@ -52,8 +52,8 @@ Ovo koristite da bi se vaš uređaj pojavio kao običan disk na Macu, Windows PC
 
 **Na Macu (Finder)**
 
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Računalo** uključeno.
-2. Dodirnite **Start** i zabilježite adresu za **Računalo (WebDAV)**.
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Računalo** uključeno.
+2. Dodirnite **Pokreni** i zabilježite adresu za **Računalo (WebDAV)**.
 3. U Finderu odaberite **Idi → Poveži se s poslužiteljem** (ili pritisnite **⌘K**).
 4. Upišite WebDAV adresu točno kako je prikazana i kliknite **Poveži se**.
 5. Unesite prijavu i lozinku ako ste ih postavili, u suprotnom se povežite kao gost.
@@ -76,8 +76,8 @@ Hoće li veza biti samo za čitanje ili dvosmjerna, ovisi o postavci **Uređivan
 
 SMB je mrežni disk za Mac, Windows i Linux, izgrađen na dijeljenju datoteka koje već postoji u tim sustavima, pa se vaš uređaj pojavljuje kao običan mrežni disk - i to je jedina veza koju možete šifrirati.
 
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Računalo (napredno)** (SMB veza) uključeno.
-2. Dodirnite **Start** i zabilježite adresu za **SMB**, koja izgleda ovako `smb://192.168.1.20:4455/Share`.
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Računalo (napredno)** (SMB veza) uključeno.
+2. Dodirnite **Pokreni** i zabilježite adresu za **SMB**, koja izgleda ovako `smb://192.168.1.20:4455/Share`.
 3. Povežite se sa svog računala:
    - **Mac:** vaš se uređaj sam pojavljuje u **bočnoj traci Findera** pod **Lokacije** (Mreža) - samo ga kliknite i prijavite se. Za ručno povezivanje odaberite **Idi → Poveži se s poslužiteljem** (**⌘K**) i unesite adresu.
    - **Windows:** otvorite **File Explorer**, desnom tipkom miša kliknite **Ovo računalo** i odaberite **Mapiraj mrežni disk**, a zatim unesite `\\<address>\Share` koristeći naziv računala i naziv dijeljenja sa zaslona Dijeljenje (ili upišite `smb://` adresu u adresnu traku).
@@ -99,8 +99,8 @@ Vaš klijent mora podržavati SMB3 - Finder na modernom Macu ili **Windows 10 i 
 
 Ovo koristite za aplikacije za upravljanje datotekama i prijenos koje koriste FTP (na primjer FileZilla ili Cyberduck na računalu).
 
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Ostale aplikacije i uređaji** uključeno.
-2. Dodirnite **Start** i zabilježite **FTP** adresu.
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Druge aplikacije i uređaji** uključeno.
+2. Dodirnite **Pokreni** i zabilježite **FTP** adresu.
 3. U svojoj FTP aplikaciji dodajte novu vezu koristeći tu adresu.
 4. Unesite prijavu i lozinku ako ste ih postavili ili ih ostavite prazne za anonimni pristup.
 
@@ -110,7 +110,7 @@ Ovo koristite kada nema Wi-Fi mreže ili kada želite najbrži i najprivatniji p
 
 1. Priključite iPhone ili iPad na Mac uobičajenim kabelom za punjenje.
 2. Ako se na uređaju to od vas zatraži, dodirnite **Vjeruj ovom računalu**.
-3. U Everdisku dodirnite **Start**. Pojavljuje se napomena **Dostupna brza veza**, a zaslon Dijeljenje prikazuje dodatnu adresu s oznakom **Kabelska veza** koja završava na `.local`.
+3. U Everdisku dodirnite **Pokreni**. Pojavljuje se napomena **Dostupna brza veza**, a zaslon Dijeljenje prikazuje dodatnu adresu s oznakom **Kabelska veza** koja završava na `.local`.
 4. Na Macu otvorite Finder → **Idi → Poveži se s poslužiteljem** (**⌘K**) i unesite tu `.local` adresu (radi i za vezu Preglednik i za vezu Računalo).
 5. Vaš se uređaj otvara preko kabela - brže od Wi-Fi mreže, a podaci nikad ne dolaze do usmjerivača ni interneta.
 

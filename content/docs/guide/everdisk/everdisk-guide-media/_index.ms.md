@@ -1,7 +1,7 @@
 ---
 title: "Foto, Muzik & Video"
 date: 2026-08-20
-description: "Kongsikan seluruh pustaka foto dan muzik anda menerusi rangkaian dengan Everdisk, dan mainkan media pada peranti anda: pemain mini audio dengan baris gilir, kocok dan ulang, video skrin penuh dengan AirPlay dan gambar dalam gambar, galeri foto, serta cara tetapan kualiti asal lawan serasi mempengaruhi kelajuan."
+description: "Kongsikan seluruh pustaka foto dan muzik anda menerusi rangkaian dengan Everdisk, dan mainkan media pada peranti anda: pemain mini audio dengan baris gilir, kocok dan ulang, video skrin penuh dengan AirPlay dan Gambar dalam Gambar, galeri foto, serta cara tetapan kualiti asal lawan serasi mempengaruhi kelajuan."
 keywords: ["kongsi foto menerusi rangkaian", "kongsi pustaka muzik iPhone", "dengar muzik Everdisk", "tonton video iPhone", "baris gilir pemain mini audio", "pemain video skrin penuh", "galeri foto leret zum", "kualiti asal lawan serasi", "video AirPlay"]
 tags: ["everdisk", "panduan", "media", "foto", "muzik", "video"]
 readingTime: 8
@@ -12,7 +12,7 @@ Everdisk memainkan media anda pada peranti dan mengongsi seluruh pustaka foto da
 
 ## Kongsi seluruh pustaka foto dan muzik anda
 
-Pada skrin [Perkongsian](/docs/guide/everdisk/everdisk-guide-sharing), di bawah **Apa yang Hendak Dikongsi**, anda boleh menghidupkan **Benarkan akses kepada seluruh Pustaka Foto** dan **Benarkan akses kepada seluruh Pustaka Muzik**. Sebaik sahaja perkongsian bermula, setiap album dan lagu menjadi tersedia menerusi kelima-lima pelayan - pada TV, dalam pelayar, pada pemacu rangkaian (WebDAV atau SMB), atau dalam aplikasi fail. Anda juga boleh memilih sendiri hanya foto, video atau lagu tertentu dengan **Tambah Foto** dan **Tambah Lagu**.
+Pada skrin [Perkongsian](/docs/guide/everdisk/everdisk-guide-sharing), di bawah **Apa untuk Dikongsi**, anda boleh menghidupkan **Benarkan akses ke semua Pustaka Foto** dan **Benarkan akses ke semua Pustaka Muzik**. Sebaik sahaja perkongsian bermula, setiap album dan lagu menjadi tersedia menerusi kelima-lima pelayan - pada TV, dalam pelayar, pada pemacu rangkaian (WebDAV atau SMB), atau dalam aplikasi fail. Anda juga boleh memilih sendiri hanya foto, video atau lagu tertentu dengan **Tambah Foto** dan **Tambah Lagu**.
 
 Lagu yang dilindungi (DRM) dan lagu yang disimpan hanya dalam awan tidak boleh dikongsi.
 
@@ -22,14 +22,14 @@ Apabila anda mengetik fail audio - daripada Dokumen anda, folder yang bersambung
 
 - Bar itu menunjukkan seni album, tajuk dan subtajuk, serta kawalan **main/jeda** dan **seterusnya**.
 - Ketik atau leret ke atas pada bar untuk mengembang ke **pemain penuh**; leret ke bawah untuk mengecilkannya semula sementara audio terus dimainkan.
-- **Ketik dan tahan** bar untuk membuka **baris gilir**, tempat anda boleh melihat semua lagu, menghidupkan **Kocok**, menetapkan **Ulang** (mati, semua atau satu), atau **Henti**.
+- **Ketik dan tahan** bar dan pilih **Tunjukkan Baris Gilir** untuk melihat semua lagu, menghidupkan **Rawak** dan menetapkan **Ulang** (mati, semua atau satu), atau pilih **Hentikan Baris Gilir** untuk menghentikan main balik.
 - Main balik juga muncul pada **skrin kunci** dan dengan kekunci media, memaparkan tajuk, artis dan album yang sebenar.
 
 Mengetik satu fail audio dalam folder akan memainkan seluruh audio folder itu sebagai baris gilir.
 
 ## Tonton video skrin penuh
 
-Ketik video untuk memainkannya **skrin penuh**. Everdisk menggunakan pemain video sistem terbina dalam, jadi anda mendapat kawalan standard, termasuk **AirPlay**, **Picture in Picture** dan **kelajuan main balik**. Video dimainkan daripada fail tempatan, folder yang bersambung dan pelayan yang anda strim. Memulakan video akan menghentikan sebarang audio dalam pemain mini supaya kedua-duanya tidak bertindih.
+Ketik video untuk memainkannya **skrin penuh**. Everdisk menggunakan pemain video sistem terbina dalam, jadi anda mendapat kawalan standard, termasuk **AirPlay**, **Gambar dalam Gambar** dan **kelajuan main balik**. Video dimainkan daripada fail tempatan, folder yang bersambung dan pelayan yang anda strim. Memulakan video akan menghentikan sebarang audio dalam pemain mini supaya kedua-duanya tidak bertindih.
 
 ## Lihat foto
 

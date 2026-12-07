@@ -31,7 +31,7 @@ Evermusic je prehrávač hudby pre iOS a macOS, ktorý sa pripája k vášmu exi
 - **Podpora formátov:** MP3, FLAC, WAV, AAC, M4A, AIFF, OGG, WMA
 - **Cloudové služby:** iCloud Drive, Dropbox, Google Drive, OneDrive, pCloud, Yandex.Disk a ďalšie
 - **Offline prehrávanie:** Stiahnite si cloudové súbory na počúvanie bez internetu
-- **Playlisty:** Organizujte podľa interpreta, žánru, nálady alebo albumu
+- **Zoznamy skladieb:** Organizujte podľa interpreta, žánru, nálady alebo albumu
 - **Synchronizácia medzi zariadeniami:** Knižnica sa synchronizuje medzi iPhone, iPad a Mac
 - **Ekvalizér:** 10-pásmový prispôsobiteľný ekvalizér
 - **Cena:** Zadarmo s voliteľnými prémiovými funkciami

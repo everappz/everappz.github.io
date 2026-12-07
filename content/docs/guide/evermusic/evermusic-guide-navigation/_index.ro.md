@@ -1,12 +1,12 @@
 ---
 title: "Navigare"
 date: 2020-01-01
-description: "Descoperiți cum să navigați în Evermusic pe iPhone, iPad și Mac. Aflați despre bara de file, bara laterală stângă, mini playerul, meniurile contextuale, bara de instrumente superioară, accesibilitatea cu VoiceOver, widgeturile pentru Ecranul de blocare și Ecranul principal (Acum se redă, Preferințe, Versuri, Redate recent), cum să adăugați widgeturi Evermusic la tabloul de bord CarPlay și cum să utilizați interfața CarPlay dedicată în siguranță în timp ce conduceți."
+description: "Descoperiți cum să navigați în Evermusic pe iPhone, iPad și Mac. Aflați despre bara de file, bara laterală stângă, mini playerul, meniurile contextuale, bara de instrumente superioară, accesibilitatea cu VoiceOver, widgeturile pentru Ecranul de blocare și Ecranul principal (Acum se redă, Favorite, Versuri, Redate recent), cum să adăugați widgeturi Evermusic la tabloul de bord CarPlay și cum să utilizați interfața CarPlay dedicată în siguranță în timp ce conduceți."
 keywords: [
   "Evermusic", "navigare", "VoiceOver", "mini player",
   "bară de file", "bară laterală stângă", "player audio Mac", "meniu contextual",
   "interfață aplicație muzică", "accesibilitate audio",
-  "widgeturi Evermusic", "widget Acum se redă", "widget Preferințe", "widget Versuri", "widget Redate recent",
+  "widgeturi Evermusic", "widget Acum se redă", "widget Favorite", "widget Versuri", "widget Redate recent",
   "widget ecran principal iPhone", "widget ecran de blocare", "widget iPad", "widget Mac",
   "widget CarPlay", "aplicație muzică CarPlay", "condus în siguranță CarPlay",
   "Apple CarPlay Evermusic"
@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic oferă o interfață de utilizator intuitivă care seamănă îndeaproape cu aplicația nativă Muzică. Ceea ce îl diferențiază de multe aplicații de muzică populare este managerul de fișiere integrat, oferind utilizatorilor posibilitatea de a edita fișiere audio și de a le transfera fără probleme între dispozitiv și stocarea în cloud.
 
-Funcționalitatea Evermusic este împărțită atent în două componente distincte: Biblioteca de muzică, accesibilă convenabil prin filele „Biblioteca de muzică" și „Liste de redare", și secțiunea Fișiere, disponibilă sub filele „Conexiuni" și „Fișiere locale".
+Funcționalitatea Evermusic este împărțită atent în două componente distincte: Biblioteca de muzică, accesibilă convenabil prin filele „Bibliotecă" și „Liste de redare", și secțiunea Fișiere, disponibilă sub filele „Conexiuni" și „Fișiere locale".
 
 ## Secțiuni
 
@@ -40,7 +40,7 @@ Secțiunea de fișiere locale este împărțită în două categorii: Fișiere �
 
 **Setări:** Modificați setările aplicației, inclusiv opțiunile populare precum redarea cu crossfade, sincronizarea bibliotecii de muzică, memoria cache a playerului, memoria cache pentru coperțile albumelor, interfața de utilizator și localizarea.
 
-**Acces rapid:** Navigați fără probleme la melodiile și fișierele preferate și redate recent. Pentru utilizatorii de Mac și iPad, există o secțiune dedicată, în timp ce utilizatorii de iPhone le pot găsi convenabil în secțiunile „Fișiere locale", „Conexiuni" și „Biblioteca de muzică" situate în partea superioară a ecranului.
+**Acces rapid:** Navigați fără probleme la melodiile și fișierele preferate și redate recent. Pentru utilizatorii de Mac și iPad, există o secțiune dedicată, în timp ce utilizatorii de iPhone le pot găsi convenabil în secțiunile „Fișiere locale", „Conexiuni" și „Bibliotecă" situate în partea superioară a ecranului.
 
 ## Mini player pe iPhone
 
@@ -72,9 +72,9 @@ Bara de instrumente superioară, situată convenabil chiar sub bara de navigare,
 Puteți afișa sau ascunde cu ușurință această bară de instrumente printr-un gest simplu de glisare în jos. Iată o listă a acțiunilor.
 
 - **Căutare:** Inițiați o căutare în contextul curent.
-- **Continuare redare:** Evermusic oferă o funcție perfectă de „Continuare redare", concepută pentru a restabili fără efort starea playerului audio pentru directorul, albumul, artistul sau lista de redare curentă din ultima poziție salvată. Această funcționalitate este disponibilă dacă este activată în setările aplicației.
-- **Redă tot:** Adăugați cu ușurință toate piesele de pe pagina curentă în coada playerului audio, menținând ordinea de sortare curentă.
-- **Redă aleatoriu:** Adăugați toate piesele de pe pagina curentă în coada playerului audio, amestecând înainte de adăugare pentru o experiență de ascultare plăcută.
+- **Continuați redarea:** Evermusic oferă o funcție perfectă de „Continuați redarea", concepută pentru a restabili fără efort starea playerului audio pentru directorul, albumul, artistul sau lista de redare curentă din ultima poziție salvată. Această funcționalitate este disponibilă dacă este activată în setările aplicației.
+- **Redare toate:** Adăugați cu ușurință toate piesele de pe pagina curentă în coada playerului audio, menținând ordinea de sortare curentă.
+- **Amestecați tot:** Adăugați toate piesele de pe pagina curentă în coada playerului audio, amestecând înainte de adăugare pentru o experiență de ascultare plăcută.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bara de instrumente superioară cu Căutare, Redă tot și Redă aleatoriu" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -118,7 +118,7 @@ Celelalte componente funcționează conform așteptărilor, utilizând tiparele 
 Evermusic include patru widgeturi pentru Ecranul principal / Ecranul de blocare care evidențiază părți cheie ale aplicației pe toate platformele Apple — nu este nevoie să deschideți Evermusic pentru a vedea sau controla redarea:
 
 - **Acum se redă** — artwork-ul piesei curente, titlul, artistul și comenzile de redare în timp real (redare/pauză, următor, anterior). Se actualizează în timp real pe măsură ce coada avansează.
-- **Preferințe** — melodiile dvs. cu stea dintr-o privire. Atingeți o intrare pentru a o deschide direct în player.
+- **Favorite** — melodiile dvs. cu stea dintr-o privire. Atingeți o intrare pentru a o deschide direct în player.
 - **Versuri** — versurile piesei aflate în redare (încorporate sau LRC), derulând linie cu linie în dimensiuni mai mari.
 - **Redate recent** — acces rapid la melodiile pe care le-ați redat cel mai recent, cu reluare la o singură atingere.
 
@@ -133,7 +133,7 @@ Toate cele patru widgeturi sunt disponibile în dimensiunile Mic, Mediu și Mare
 1. Atingeți și mențineți apăsată orice zonă goală de pe Ecranul principal până când pictogramele încep să se agite.
 2. Atingeți butonul **+** (Editare) din colțul din stânga sus, apoi atingeți **Adăugare widget**.
 3. Căutați **Evermusic** (sau **Evermusic Pro**) și atingeți.
-4. Glisați la stânga/dreapta pentru a alege între Acum se redă, Preferințe, Versuri sau Redate recent, apoi alegeți o dimensiune (Mic / Mediu / Mare).
+4. Glisați la stânga/dreapta pentru a alege între Acum se redă, Favorite, Versuri sau Redate recent, apoi alegeți o dimensiune (Mic / Mediu / Mare).
 5. Atingeți **Adăugare widget**, poziționați-l unde doriți și atingeți **Finalizat**.
 
 ### Adăugați un widget pe iPhone (Ecran de blocare)
@@ -149,7 +149,7 @@ iPad-ul suportă atât widgeturi în Vizualizare Today, cât și widgeturi pentr
 1. Atingeți și mențineți apăsat Ecranul principal până când pictogramele se agită.
 2. Atingeți **+** în colțul superior → căutați **Evermusic** → alegeți un widget și o dimensiune → **Adăugare widget**.
 
-Pe iPadOS 15+ puteți stivui și mai multe widgeturi Evermusic pe verticală pentru a glisa între Acum se redă, Preferințe și Redate recent în același spațiu.
+Pe iPadOS 15+ puteți stivui și mai multe widgeturi Evermusic pe verticală pentru a glisa între Acum se redă, Favorite și Redate recent în același spațiu.
 
 ### Adăugați un widget pe Mac
 
@@ -165,7 +165,7 @@ Pe iPadOS 15+ puteți stivui și mai multe widgeturi Evermusic pe verticală pen
 2. Conectați iPhone-ul la mașina dvs. prin USB sau CarPlay wireless.
 3. Pe ecranul CarPlay, atingeți pictograma **Tablou de bord** (grila cu patru dale) din colțul din stânga jos.
 4. Atingeți și mențineți apăsată oricare dintre dalele tabloului de bord pentru a intra în modul de editare, apoi atingeți **+** pe dala pe care doriți să o schimbați.
-5. Alegeți **Evermusic** din lista de widgeturi CarPlay disponibile și alegeți Acum se redă, Preferințe, Versuri sau Redate recent.
+5. Alegeți **Evermusic** din lista de widgeturi CarPlay disponibile și alegeți Acum se redă, Favorite, Versuri sau Redate recent.
 6. Atingeți **Finalizat** — widgetul rămâne fixat pe tabloul de bord pentru fiecare sesiune CarPlay viitoare.
 
 Widgetul CarPlay se actualizează live pe măsură ce muzica dvs. se schimbă și este prietenos cu degetele mari, astfel încât să nu fie nevoie să priviți în jos la ecranul mașinii în timp ce conduceți.
@@ -182,26 +182,26 @@ Evermusic include o interfață **Apple CarPlay** complet funcțională (numai i
 
 Interfața CarPlay oglindește cele mai utilizate părți ale bibliotecii dvs. într-un layout pe care Apple l-a optimizat pentru mașină. Din meniul principal puteți naviga:
 
-- **Bibliotecă** — Melodii, Albume, Artiști de album, Artiști, Genuri, Compozitori, Redate recent, Preferințe.
+- **Bibliotecă** — Melodii, Albume, Artiști de album, Artiști, Genuri, Compozitori, Redate recent, Favorite.
 - **Liste de redare** — fiecare listă de redare pe care ați creat-o sau importat-o (inclusiv listele de redare sincronizate offline).
 - **Fișiere locale** — foldere din directorul Documente al aplicației și Folderele dvs. offline.
 - **Conexiuni** — conturile dvs. cloud conectate, astfel încât să puteți alege o melodie direct din Google Drive, Dropbox, iCloud Drive, MEGA, Synology sau orice altă sursă în timp ce sunteți parcat.
 
-Fiecare piesă se redă prin motorul audio complet al Evermusic — inclusiv **ecualizatorul de 10 benzi**, **crossfade**, **redare gapless**, **audio spațial** și **control viteză redare** — astfel încât muzica pe care o auziți în mașină sună la fel ca pe telefon, fără configurare suplimentară.
+Fiecare piesă se redă prin motorul audio complet al Evermusic — inclusiv **ecualizatorul de 10 benzi**, **crossfade**, **redare fără pauze**, **audio spațial** și **control viteză redare** — astfel încât muzica pe care o auziți în mașină sună la fel ca pe telefon, fără configurare suplimentară.
 
 ### Șablonul Acum se redă
 
-Șablonul standard CarPlay **Acum se redă** vă oferă comenzile prietenoase cu volanul pe care le așteaptă fiecare șofer: artwork mare, Redare / Pauză, Anterior / Următor, bară glisantă și o coadă **Urmează**. De asemenea, puteți activa Adăugare marcaj și Adăugare la Preferințe pentru setul de acțiuni al Ecranului de blocare / CarPlay în **Setări → Player audio → Personalizare → Comenzi de redare pe ecranul de blocare**, astfel încât să puteți marca piesele fără să vă îndepărtați ochii de la drum.
+Șablonul standard CarPlay **Acum se redă** vă oferă comenzile prietenoase cu volanul pe care le așteaptă fiecare șofer: artwork mare, Redare / Pauză, Anterior / Următor, bară glisantă și o coadă **Urmează**. De asemenea, puteți activa Adăugare marcaj și Adăugați la favorite pentru setul de acțiuni al Ecranului de blocare / CarPlay în **Setări → Player audio → Personalizare → Controale de redare pe ecranul de blocare**, astfel încât să puteți marca piesele fără să vă îndepărtați ochii de la drum.
 
 ### Sfaturi pentru condus în siguranță
 
 CarPlay este conceput pentru a vă menține atenția pe drum — iar Evermusic urmează aceleași principii. Folosiți aceste obiceiuri pentru a rămâne în siguranță:
 
-- **Creați liste de redare acasă.** Navigarea prin zeci de albume pe drum este distrăgătoare. Faceți câteva liste de redare de „condus" din timp și activați **Modul offline** pe fiecare, astfel încât să se redea chiar și fără semnal în tuneluri și zone rurale.
-- **Activați „Pauză redare la conectare"** în **Setări → CarPlay → Pauză redare la conectare**. Aceasta oprește Evermusic în momentul în care CarPlay se atașează, astfel încât să nu primiți un volum brusc ridicat de la niveluri specifice căștilor.
+- **Creați liste de redare acasă.** Navigarea prin zeci de albume pe drum este distrăgătoare. Faceți câteva liste de redare de „condus" din timp și activați **Mod offline** pe fiecare, astfel încât să se redea chiar și fără semnal în tuneluri și zone rurale.
+- **Lăsați „Reluare la conectarea unui dispozitiv" dezactivat** în **Setări → Player audio → General** (este dezactivat implicit). Astfel, Evermusic nu reia automat redarea în momentul în care CarPlay se atașează, astfel încât să nu primiți un volum brusc ridicat de la niveluri specifice căștilor.
 - **Folosiți controlul vocal.** Apăsați butonul de **comandă vocală** de pe volan sau spuneți *„Hey Siri, redă lista mea de Condus în Evermusic"* — suportul Siri Intents înseamnă că puteți porni redarea, sări piesele și ajusta volumul fără a atinge ecranul.
 - **Fixați un widget Acum se redă pe tabloul de bord CarPlay** (vedeți secțiunea de mai sus), astfel încât să nu fie nevoie să deschideți aplicația completă pentru a face pauză sau a sări — majoritatea acțiunilor sunt la o singură atingere de tabloul de bord.
-- **Reduceți viteza cititorului de metadate.** Dacă sunteți pe date mobile cu o bibliotecă mare, setați **Setări → Biblioteca de muzică → Citire metadate** la **Melodia curentă**, astfel încât aplicația să nu facă mii de cereri cloud în fundal în timp ce conduceți.
+- **Reduceți viteza cititorului de metadate.** Dacă sunteți pe date mobile cu o bibliotecă mare, setați **Setări → Bibliotecă → Scanare metadate → Mod de citire** la **Melodie curentă**, astfel încât aplicația să nu facă mii de cereri cloud în fundal în timp ce conduceți.
 - **Dezactivați imaginile în CarPlay** când biblioteca dvs. este mare. **Setări → CarPlay → Afișare imagini → Dezactivat** menține listele rapide pe unitățile head unit mai lente și reduce aglomerarea vizuală.
 - **Nu citiți widgetul Versuri în timp ce conduceți.** Este sigur la un semafor roșu sau cu un pasager, dar altfel mențineți-vă atenția pe drum și ascultați în loc să citiți.
 

@@ -27,7 +27,7 @@ authors:
 
 ## 在幾秒鐘內取得 App Store 資料
 
-**簡短版本:** [AppLookup.pro](https://applookup.pro) 是一款免費工具,可擷取任何 iOS、iPadOS、macOS 或 tvOS App 的公開資料。您可以取得標題、描述、新功能、版本、價格、評分、App 圖示、截圖、支援的裝置以及原始 iTunes API 回應。每個欄位都有一鍵複製按鈕。開啟網站,貼上 App Store 連結或輸入 App 名稱,資料就到手了。
+**簡短版本:** [AppLookup.pro](https://applookup.pro) 是一款免費工具,可擷取任何 iOS、iPadOS、macOS 或 tvOS App 的公開資料。你可以取得標題、描述、新功能、版本、價格、評分、App 圖示、截圖、支援的裝置以及原始 iTunes API 回應。每個欄位都有一鍵複製按鈕。開啟網站,貼上 App Store 連結或輸入 App 名稱,資料就到手了。
 
 適用於:
 
@@ -35,13 +35,13 @@ authors:
 - **競品追蹤。** 跨市場查看版本更新、評分與價格。
 - **素材下載。** 在一個 ZIP 中儲存官方 App 圖示與全尺寸截圖。
 - **在地化檢查。** 在 40 多個 App Store 國家/地區比較描述、新功能與截圖。
-- **API 測試。** 將原始 iTunes Search API JSON 直接複製到您的程式碼或 Postman 中。
+- **API 測試。** 將原始 iTunes Search API JSON 直接複製到你的程式碼或 Postman 中。
 
 ## 什麼是 AppLookup.pro?
 
-[AppLookup.pro](https://applookup.pro) 是一款免費、基於瀏覽器的 App Store 查詢工具。它完全在您的裝置上執行。所有結果均直接來自 Apple 官方的 [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html)。無爬取。無需註冊。無追蹤。
+[AppLookup.pro](https://applookup.pro) 是一款免費、基於瀏覽器的 App Store 查詢工具。它完全在你的裝置上執行。所有結果均直接來自 Apple 官方的 [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html)。無爬取。無需註冊。無追蹤。
 
-### 您能取得的內容
+### 你能取得的內容
 
 - **依 App 名稱或 App Store URL 搜尋。** 輸入時自動完成會顯示即時結果。
 - **40 多個國家/地區店面。** 在美國、英國、日本、德國、法國、巴西等之間切換。
@@ -57,7 +57,7 @@ authors:
 
 開啟 [applookup.pro](https://applookup.pro) 並開始輸入 App 名稱。輸入時自動完成會顯示即時的 App Store 結果。
 
-您也可以貼上 App Store 直接連結,例如 `https://apps.apple.com/us/app/instagram/id389801252`,或者只貼上 App ID。工具會為您擷取 ID。它也能處理 Google 重新導向 URL。
+你也可以貼上 App Store 直接連結,例如 `https://apps.apple.com/us/app/instagram/id389801252`,或者只貼上 App ID。工具會為你擷取 ID。它也能處理 Google 重新導向 URL。
 
 ![在 AppLookup.pro 中輸入 App 名稱或 App Store URL](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/1-app-store-lookup-enter-app-name.webp)
 
@@ -68,7 +68,7 @@ authors:
 捲動至 **App Icon** 區段。Apple 傳回的每個圖示尺寸都會顯示為一張卡片。每張卡片都有:
 
 - **Direct Link。** 在新分頁中開啟全尺寸圖片。
-- **Download。** 將檔案儲存到您的電腦。
+- **Download。** 將檔案儲存到你的電腦。
 
 使用 **Download All Icons (ZIP)** 在一個壓縮檔中取得所有圖示尺寸。截圖也是如此:每個平台區段都有自己的 **Download All (ZIP)** 按鈕。
 
@@ -76,11 +76,11 @@ authors:
 
 ### 步驟 3. 閱讀 App 詳細資訊並複製任何欄位
 
-捲動至 **App Details**。您會看到 Bundle ID、版本、價格、檔案大小、最低 OS、發行日期、最後更新日期、內容分級、類型、類型 ID、語言、銷售者、藝術家 ID 與曲目 ID。
+捲動至 **App Details**。你會看到 Bundle ID、版本、價格、檔案大小、最低 OS、發行日期、最後更新日期、內容分級、類型、類型 ID、語言、銷售者、藝術家 ID 與曲目 ID。
 
-點選任何卡片上的 **Copy** 按鈕。值會進入您的剪貼簿,按鈕會顯示綠色的「Copied」勾號。
+點選任何卡片上的 **Copy** 按鈕。值會進入你的剪貼簿,按鈕會顯示綠色的「Copied」勾號。
 
-**Description**、**What's New** 與 **Supported Devices** 也是如此。這些區段可以捲動,因此您可以在不失去位置的情況下閱讀全文,Copy 按鈕會將整個欄位放入剪貼簿。
+**Description**、**What's New** 與 **Supported Devices** 也是如此。這些區段可以捲動,因此你可以在不失去位置的情況下閱讀全文,Copy 按鈕會將整個欄位放入剪貼簿。
 
 ![查看完整 App Store 詳情並一鍵複製任何欄位](/blog/how-to-fetch-app-store-metadata-icons-and-screenshots/3-app-store-lookup-view-app-details.webp)
 
@@ -121,13 +121,13 @@ App Store 中繼資料因國家/地區而異。同一個 App 在不同市場通�
 
 ## 隱私與免責聲明
 
-AppLookup.pro 在您的瀏覽器中執行。無登入。無追蹤。不會在伺服器上記錄您查詢的 App。請求會從您的瀏覽器直接傳送到 Apple 的 [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html)。
+AppLookup.pro 在你的瀏覽器中執行。無登入。無追蹤。不會在伺服器上記錄你查詢的 App。請求會從你的瀏覽器直接傳送到 Apple 的 [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html)。
 
 本工具 **僅用於教育與研究目的**。所有資料均從 Apple 官方公開 API 擷取,仍屬於 Apple Inc. 與所列 App 發行者所有。本工具的使用受 [Apple 媒體服務條款及條件](https://www.apple.com/legal/internet-services/terms/site.html) 約束。請尊重 Apple 的速率限制,不要重新散布受版權保護的素材。
 
 ## 立即試用
 
-您不需要 API 金鑰、開發者帳號或付費方案即可檢視 App Store 資料。開啟 [applookup.pro](https://applookup.pro),貼上任何 App Store URL,幾秒內您就會取得中繼資料、圖示與原始 JSON。
+你不需要 API 金鑰、開發者帳號或付費方案即可檢視 App Store 資料。開啟 [applookup.pro](https://applookup.pro),貼上任何 App Store URL,幾秒內你就會取得中繼資料、圖示與原始 JSON。
 
 ## 開放原始碼
 
@@ -142,7 +142,7 @@ AppLookup.pro 是開放原始碼專案。歡迎回報錯誤、新增國家/地�
 ## 常見問題
 
 {{% ls-details title="AppLookup.pro 真的免費嗎?" closed="true" %}}
-是的。AppLookup.pro 100% 免費且開放原始碼。它在您的瀏覽器中執行。除了 Apple 自己的 iTunes Search API 限制之外,沒有註冊、付費等級或使用上限。
+是的。AppLookup.pro 100% 免費且開放原始碼。它在你的瀏覽器中執行。除了 Apple 自己的 iTunes Search API 限制之外,沒有註冊、付費等級或使用上限。
 {{% /ls-details %}}
 
 {{% ls-details title="資料從哪裡來?" closed="true" %}}
@@ -178,9 +178,9 @@ AppLookup.pro 是開放原始碼專案。歡迎回報錯誤、新增國家/地�
 {{% /ls-details %}}
 
 {{% ls-details title="把 App Store URL 貼到工具中安全嗎?" closed="true" %}}
-是的。URL 會在您的瀏覽器中解析。唯一的對外網路呼叫是對 Apple iTunes Search API 的查詢。
+是的。URL 會在你的瀏覽器中解析。唯一的對外網路呼叫是對 Apple iTunes Search API 的查詢。
 {{% /ls-details %}}
 
 {{% ls-details title="AppLookup.pro 與 AppKeywords.pro 之間有什麼差別?" closed="true" %}}
-[AppLookup.pro](https://applookup.pro) 用於讀取任何已發布 App 的 App Store 中繼資料: 競品研究、素材下載、在地化檢查。[AppKeywords.pro](https://appkeywords.pro) 用於為您自己的 App 撰寫 App Store 中繼資料: 標題、副標題與關鍵字最佳化,並支援 Fastlane。這兩款工具搭配使用效果很好。
+[AppLookup.pro](https://applookup.pro) 用於讀取任何已發布 App 的 App Store 中繼資料: 競品研究、素材下載、在地化檢查。[AppKeywords.pro](https://appkeywords.pro) 用於為你自己的 App 撰寫 App Store 中繼資料: 標題、副標題與關鍵字最佳化,並支援 Fastlane。這兩款工具搭配使用效果很好。
 {{% /ls-details %}}

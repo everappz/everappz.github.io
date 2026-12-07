@@ -80,15 +80,15 @@ Gdy zapisujesz okładkę albumu wewnątrz pliku audio, Evertag może przeskalowa
 - **Średnia** — wyważony wybór dla większości użytkowników.
 - **Duża** — wysoka jakość, odpowiednia dla odtwarzaczy z dużymi ekranami i CarPlay.
 - **Ekstra duża** — bardzo wysoka jakość, zauważalny wzrost rozmiaru pliku.
-- **Oryginalna (Wyłączone)** — osadza okładkę w oryginalnej rozdzielczości. **Brak skalowania.**
+- **Oryginał (Dezaktywowane)** — osadza okładkę w oryginalnej rozdzielczości. **Brak skalowania.**
 
 **Dlaczego to ma znaczenie:**
 
 - **Wyższa jakość = większy plik.** Okładka 3000 × 3000 pikseli może dodać kilka MB do każdego utworu. Pomnożone przez cały album sumuje się szybko.
 - **Niektóre odtwarzacze źle radzą sobie z bardzo dużymi osadzonymi obrazami.** Starsze urządzenia, niektóre samochodowe panele i część odtwarzaczy desktopowych może zacinać się na okładkach powyżej ~1500 px lub odmówić ich wyświetlenia.
-- **Dla większości przepływów chmurowych i streamingowych** **Średnia** lub **Duża** to złoty środek. **Oryginalna** używaj tylko, gdy potrzebujesz jakości archiwalnej lub przygotowujesz pliki dla odtwarzacza, któremu ufasz.
+- **Dla większości przepływów chmurowych i streamingowych** **Średnia** lub **Duża** to złoty środek. Opcji **Oryginał** używaj tylko, gdy potrzebujesz jakości archiwalnej lub przygotowujesz pliki dla odtwarzacza, któremu ufasz.
 
-> Opcja **Oryginalna** jest częścią ulepszenia premium personalizacji w Evertag. Standardowe rozmiary (Mała/Średnia/Duża/Ekstra duża) są darmowe.
+> Opcja **Oryginał** jest częścią ulepszenia premium personalizacji w Evertag. Standardowe rozmiary (Mała/Średnia/Duża/Ekstra duża) są darmowe.
 
 ### Opcje zapisu tagów: ID3v2.4 vs ID3v2.3
 
@@ -119,9 +119,9 @@ To pojedyncze najważniejsze ustawienie kompatybilności. ID3v2 to format metada
 
 > **Praktyczna zasada:** jeśli twoje tagi wyświetlają się poprawnie wszędzie z v2.4, zostaw włączone. Jeśli choćby jeden ważny odtwarzacz pokazuje błędne znaki, puste pola lub nie czyta tagów, wyłącz v2.4 i zapisz ponownie.
 
-#### Duplikaty tagów
+#### Duplikuj tagi
 
-Gdy włączasz **Duplikaty tagów**, Evertag zapisuje wspólne pola metadanych (tytuł, wykonawca, album itd.) w **obu sekcjach ID3v1 i ID3v2** pliku. Poprawia kompatybilność z bardzo starymi odtwarzaczami, które czytają tylko ID3v1 (oryginalny tag 128 bajtów na końcu pliku).
+Gdy włączasz **Duplikuj tagi**, Evertag zapisuje wspólne pola metadanych (tytuł, wykonawca, album itd.) w **obu sekcjach ID3v1 i ID3v2** pliku. Poprawia kompatybilność z bardzo starymi odtwarzaczami, które czytają tylko ID3v1 (oryginalny tag 128 bajtów na końcu pliku).
 
 - **Większość użytkowników tego nie potrzebuje.** Nowoczesne odtwarzacze najpierw czytają ID3v2.
 - **Włącz tylko, jeśli** masz do czynienia ze sprzętem vintage lub specyficznym oprogramowaniem ignorującym ID3v2.
@@ -130,7 +130,7 @@ Gdy włączasz **Duplikaty tagów**, Evertag zapisuje wspólne pola metadanych (
 
 Gdy edytujesz tagi w pliku przechowywanym w podłączonej chmurze (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP itd.), Evertag musi wysłać zmodyfikowany plik z powrotem. Ty kontrolujesz, jak:
 
-- **Pokaż komunikat potwierdzenia** *(domyślne, zalecane)* — Evertag pyta przed wysłaniem. Najlepsze dla ostrożnych użytkowników i bibliotek współdzielonych.
+- **Wyświetl komunikat potwierdzenia** *(domyślne, zalecane)* — Evertag pyta przed wysłaniem. Najlepsze dla ostrożnych użytkowników i bibliotek współdzielonych.
 - **Automatycznie aktualizuj metadane pliku** — wysyła po cichu po każdej edycji. Najlepsze dla samodzielnych użytkowników z szybkimi, niezawodnymi łączami, którzy dużo edytują.
 - **Nie aktualizuj metadanych pliku** — Evertag edytuje tylko kopię lokalną. Przydatne, by podejrzeć zmiany bez wysyłania ich do chmury.
 
@@ -138,7 +138,7 @@ Gdy edytujesz tagi w pliku przechowywanym w podłączonej chmurze (Google Drive,
 
 By edytować zdalny plik, Evertag najpierw pobiera go na urządzenie. Po edycji wybierasz, co dzieje się z tą lokalną kopią:
 
-- **Zawsze usuń pobrany plik** — Evertag usuwa plik tymczasowy po edycji. **Zalecane**, jeśli masz mało miejsca lub pracujesz na cudzych plikach.
+- **Zawsze usuwaj pobrany plik** — Evertag usuwa plik tymczasowy po edycji. **Zalecane**, jeśli masz mało miejsca lub pracujesz na cudzych plikach.
 - **Nie usuwaj pobranego pliku** — zachowuje edytowany plik na urządzeniu. Przydatne, gdy chcesz mieć kopię offline i zaktualizowaną kopię w chmurze.
 
 ### Przyciski na ekranie głównym
@@ -147,7 +147,7 @@ Ekran główny edytora tagów Evertag może pokazywać lub ukrywać przyciski po
 
 - **Automatyczne wyszukiwanie tagów audio** — znajduje brakujące metadane online na podstawie odcisku audio pliku.
 - **Ręczne wyszukiwanie tagów audio** — szukaj po tytule/wykonawcy, gdy auto-wyszukiwanie zawodzi.
-- **Szukaj okładki albumu** — znajduje i osadza wysokiej jakości okładki.
+- **Wyszukaj okładkę albumu** — znajduje i osadza wysokiej jakości okładki.
 - **Zapisz okładkę albumu** — eksportuje osadzoną okładkę do biblioteki zdjęć lub plików.
 - **Normalizuj kodowanie** — naprawia uszkodzony tekst niełaciński spowodowany starymi kodowaniami (bardzo przydatne dla cyrylicy, chińskiego i japońskiego z plików zgranych starym oprogramowaniem).
 - **Usuń tagi audio** — usuwa wszystkie tagi z pliku. Przydatne przed świeżym tagowaniem.
@@ -170,7 +170,7 @@ Krótka odpowiedź: **serwisy streamingowe nie zawsze respektują twoje lokalne 
 
 - **ID3v2.4: WŁ.** — Apple Music dobrze obsługuje UTF-8.
 - **Okładka albumu: Duża** — aplikacje Apple dobrze pokazują duże okładki; Oryginalna jest przesadą.
-- **Duplikaty tagów: WYŁ.** — niepotrzebne.
+- **Duplikuj tagi: WYŁ.** — niepotrzebne.
 - Upewnij się, że **Album artist** jest wypełniony poprawnie — Apple Music używa go do grupowania.
 
 ### Przygotowanie plików dla Plików lokalnych Spotify
@@ -179,7 +179,7 @@ Pliki lokalne Spotify pokazują tylko dobrze otagowane pliki. Tagi czytane przez
 
 - **ID3v2.4: WŁ.** w większości przypadków. Jeśli utwór nie wyświetla się poprawnie w Spotify po edycji, **spróbuj zapisać z ID3v2.4 WYŁ.** (czyli jako ID3v2.3) — parser Spotify był historycznie zachowawczy wobec v2.4.
 - **Okładka albumu: Średnia lub Duża** — Spotify i tak ją skaluje.
-- Wypełnij co najmniej **Tytuł**, **Wykonawca**, **Album** i **Numer utworu**.
+- Wypełnij co najmniej **Tytuł**, **Artysta**, **Album** i **Numer utworu**.
 
 ### Przygotowanie plików dla wgrań dystrybutora (DistroKid, TuneCore, CD Baby itd.)
 
@@ -201,7 +201,7 @@ Te samodzielnie hostowane serwery multimedialne są bardzo tolerancyjne. Czytaj�
 
 - **ID3v2.4: WYŁ.** (użyj ID3v2.3) — starsze jednostki główne często nie obsługują v2.4.
 - **Okładka albumu: Średnia** — wiele wyświetlaczy samochodowych ma problem z dużymi osadzonymi okładkami.
-- **Duplikaty tagów: WŁ.** — starsze radia samochodowe czasami czytają tylko fallback ID3v1.
+- **Duplikuj tagi: WŁ.** — starsze radia samochodowe czasami czytają tylko fallback ID3v1.
 
 ## Inne ulepszenia
 
@@ -242,7 +242,7 @@ Spotify w większości pokazuje metadane z własnego katalogu — twoje lokalne 
 {{% /ls-details %}}
 
 {{% ls-details title="Jaki rozmiar okładki wybrać w Evertag?" closed="true" %}}
-Dla większości użytkowników: **Duża**. Wygląda świetnie na telefonach, iPadach, Macach i nowoczesnych wyświetlaczach samochodowych, nie zwiększając zbyt mocno rozmiaru plików. Używaj **Średniej**, jeśli masz ogromną bibliotekę i chcesz oszczędzać dysk. Używaj **Oryginalnej** (bez skalowania) tylko do masterów archiwalnych lub gdy naprawdę potrzebujesz maksymalnej jakości — pamiętaj, że niektóre starsze odtwarzacze mają trudność z bardzo dużymi osadzonymi okładkami. **Oryginalna** jest częścią ulepszenia premium personalizacji w Evertag.
+Dla większości użytkowników: **Duża**. Wygląda świetnie na telefonach, iPadach, Macach i nowoczesnych wyświetlaczach samochodowych, nie zwiększając zbyt mocno rozmiaru plików. Używaj **Średniej**, jeśli masz ogromną bibliotekę i chcesz oszczędzać dysk. Używaj opcji **Oryginał** (bez skalowania) tylko do masterów archiwalnych lub gdy naprawdę potrzebujesz maksymalnej jakości — pamiętaj, że niektóre starsze odtwarzacze mają trudność z bardzo dużymi osadzonymi okładkami. **Oryginalna** jest częścią ulepszenia premium personalizacji w Evertag.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy większe okładki sprawią, że moje pliki będą większe?" closed="true" %}}

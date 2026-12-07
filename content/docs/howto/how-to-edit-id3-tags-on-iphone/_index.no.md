@@ -60,7 +60,7 @@ Vent mens filen lastes ned til hurtigbufferen og redigeringsskjermen vises.
 
 ## Rediger tagger  
 
-På 'Tag-editor'-skjermen endrer du metadatafelt som Tittel, Artist, Album, År, Kommentar, Spornummer, Sjanger.   
+På 'Lydtaggredigerer'-skjermen endrer du metadatafelt som Tittel, Artist, Album, År, Kommentar, Spornummer, Sjanger.   
 
 Når du er ferdig med å redigere, trykk på 'Lagre'-knappen for å lagre endringene dine.
 
@@ -139,7 +139,7 @@ Appen bruker MusicBrainz-databasen — en av de mest omfattende tagdatabasene �
 
 ### Søk albumkunstverk
 
-Bruk metadata til å søke på nettet etter riktig albumkunstverk. Når det er funnet, lagre bildet i **Bilder** ved hjelp av systemkontekstmenyen. Gå deretter tilbake til tag-editoren, trykk på Kamera-ikonet, gå til **Fotobibliotek** og velg det lagrede bildet. Appen setter det som omslag for lydfilen din. Du kan justere hvordan omslagsbilder skaleres i appens innstillinger.
+Bruk metadata til å søke på nettet etter riktig albumkunstverk. Når det er funnet, lagre bildet i **Bilder** ved hjelp av systemkontekstmenyen. Gå deretter tilbake til tag-editoren, trykk på Kamera-ikonet, gå til **Bilder-bibliotek** og velg det lagrede bildet. Appen setter det som omslag for lydfilen din. Du kan justere hvordan omslagsbilder skaleres i appens innstillinger.
 
 ### Normaliser koding
 
@@ -151,7 +151,7 @@ Tøm alle metadatafelt for en fil. Nyttig når du starter fra bunnen av. Trykk p
 
 ## Tag-editor-innstillinger
 
-Naviger til **Innstillinger → Tag-editor** for å tilpasse oppførselen.
+Naviger til **Innstillinger → Lydtaggredigerer** for å tilpasse oppførselen.
 
 ### Albumomslag-skalering
 

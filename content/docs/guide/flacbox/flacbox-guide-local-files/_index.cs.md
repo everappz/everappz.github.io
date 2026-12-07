@@ -62,7 +62,7 @@ Soubory nebo složky můžete označit jako oblíbené a přistupovat k nim v t�
 
 Horní panel nástrojů umístěný pod navigační lištou nabízí několik akcí:
 
-- **Hledat** — proveďte vyhledávání v aktuální složce.
+- **Vyhledat** — proveďte vyhledávání v aktuální složce.
 - **Pokračovat v přehrávání** — pokud je povoleno v nastavení aplikace, tato funkce obnoví frontu přehrávače a poslední pozici médií pro aktuální složku, což vám umožní pokračovat tam, kde jste skončili.
 - **Přehrát vše** — prohledá aktuální složku a její podsložky a přidá soubory do fronty přehrávače v aktuálním pořadí řazení.
 - **Přehrát vše náhodně** — podobně jako Přehrát vše, ale před přidáním do fronty přehrávače soubory zamíchá.
@@ -77,9 +77,9 @@ Na obrazovce Místní soubory narazíte na několik speciálních složek, kter�
 
 Zde se ve výchozím nastavení zobrazí všechny soubory stažené z cloudové úložné služby. Toto chování lze přizpůsobit v Nastavení → Správce souborů → Ukládat stažené soubory do.
 
-## Přehrávač zvuku
+## Mezipaměť přehrávání
 
-Toto je složka mezipaměti přehrávače zvuku. Ve výchozím nastavení přehrávač stahuje nadcházející skladby ve frontě, aby mohl použít crossfade a optimalizovat přehrávání. Mezipaměť přehrávače můžete zakázat v nastavení aplikace nebo jednoduše tuto složku odstranit z Místních souborů pro uvolnění místa.
+Toto je složka mezipaměti přehrávače zvuku. Ve výchozím nastavení přehrávač stahuje nadcházející skladby ve frontě, aby optimalizoval přehrávání. Mezipaměť přehrávače můžete zakázat v nastavení aplikace nebo jednoduše tuto složku odstranit z Místních souborů pro uvolnění místa.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Zobrazuje soubory a složky uložené v adresáři Documents aplikace a na iClou
 
 ### Soubory na Tomto iPhone / iPad / Mac
 
-Zobrazuje soubory umístěné na vašem zařízení, ale v jiných aplikacích. Můžete je importovat do této aplikace pomocí systémového výběru souborů. Chcete-li aktivovat výběr, zvolte **Otevřít soubory…** pro výběr souborů nebo **Otevřít složky…** pro výběr složek. Podrobné pokyny k importu místní hudby uložené na iPhonu nebo Macu jsou k dispozici [zde](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Zobrazuje soubory umístěné na vašem zařízení, ale v jiných aplikacích. Můžete je importovat do této aplikace pomocí systémového výběru souborů. Chcete-li aktivovat výběr, zvolte **Otevřít soubory...** pro výběr souborů nebo **Otevřít složky...** pro výběr složek. Podrobné pokyny k importu místní hudby uložené na iPhonu nebo Macu jsou k dispozici [zde](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Složky připojeného zařízení ve Flacboxu" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Také můžete připojit složku umístěnou ve vašem zařízení a mít rychlý přístup k jejímu obsahu. Použijte položku nabídky **Připojit složku** a zvolte složku na svém zařízení. Klepněte na **Hotovo** a aplikace vytvoří odkaz na tuto složku s přístupem pro čtení / zápis, což vám umožní spravovat soubory přímo z této aplikace. Chcete-li odpojit složku umístěnou ve vašem zařízení, klepněte na tlačítko **Další akce** a zvolte **Odpojit**.
+Také můžete připojit složku umístěnou ve vašem zařízení a mít rychlý přístup k jejímu obsahu. Použijte položku nabídky **Připojit složku** a zvolte složku na svém zařízení. Klepněte na **Hotovo** a aplikace vytvoří odkaz na tuto složku s přístupem pro čtení / zápis, což vám umožní spravovat soubory přímo z této aplikace. Chcete-li odpojit složku umístěnou ve vašem zařízení, klepněte na tlačítko **Další akce** a zvolte **Odpojit složku**.
 
 ## Import Souborů Umístěných na Připojených USB Flash Discích
 
@@ -117,7 +117,7 @@ Nabídka Další akce pro aktuálně otevřenou složku se nachází v pravém h
 
 - **Vybrat** — přepnout do režimu výběru souborů a složek.
 - **Nová složka** — vytvořit novou složku v aktuální složce.
-- **Hledat** — aktivovat funkci vyhledávání pro nalezení konkrétního souboru nebo složky.
+- **Vyhledat** — aktivovat funkci vyhledávání pro nalezení konkrétního souboru nebo složky.
 - **Seřadit** — organizovat soubory podle názvu, velikosti, data nebo pomocí informací z metadat.
 - **Seznam / Mřížka** — změnit prezentaci obsahu z tabulkového zobrazení na zobrazení mřížky (nebo naopak).
 - **Nápověda** — přístup k nápovědě.
@@ -128,8 +128,8 @@ Pokud potřebujete upravit několik souborů, aktivujte režim výběru klepnut�
 
 - **Přehrát jako další** — přidat vybrané soubory nebo složky na vrchol fronty přehrávače v aktuálním pořadí řazení.
 - **Přehrát později** — přidat vybrané soubory nebo složky na konec fronty přehrávače v aktuálním pořadí řazení.
-- **Přidat do hudební knihovny** — zahrnout vybrané soubory nebo složky do hudební knihovny.
-- **Přidat do seznamu skladeb** — přidat vybrané soubory nebo složky do seznamu skladeb.
+- **Přidat do knihovny** — zahrnout vybrané soubory nebo složky do hudební knihovny.
+- **Přidat do playlistu** — přidat vybrané soubory nebo složky do seznamu skladeb.
 - **Kopírovat** — vytvořit kopii vybraného souboru nebo složky.
 - **Nahrát** — nahrát vybraný soubor nebo složku na vzdálené úložiště.
 - **Přesunout** — přemístit vybraný soubor nebo složku na jiné místo v zařízení.
@@ -147,9 +147,9 @@ Pro každý soubor nebo složku v aplikaci je k dispozici několik akcí příst
 - **Přehrát vše** — nahradí frontu přehrávače položkami z vybrané složky.
 - **Přehrát jako další** — přidá soubor nebo složku na vrchol fronty přehrávače.
 - **Přehrát později** — přidá soubor nebo složku na konec fronty přehrávače.
-- **Přidat do hudební knihovny** — zahrne vybrané soubory nebo složky do hudební knihovny.
-- **Přidat do seznamu skladeb** — přidá soubor nebo složku do seznamu skladeb. Při vytváření seznamu ze složky bude automaticky přiřazen název.
-- **Přidat do oblíbených** — označit vybrané soubory nebo složky jako oblíbené.
+- **Přidat do knihovny** — zahrne vybrané soubory nebo složky do hudební knihovny.
+- **Přidat do playlistu** — přidá soubor nebo složku do seznamu skladeb. Při vytváření seznamu ze složky bude automaticky přiřazen název.
+- **Přidat k oblíbeným** — označit vybrané soubory nebo složky jako oblíbené.
 - **Upravit audio tagy** — otevře vestavěný editor tagů pro změnu zvukových tagů vybraného souboru.
 - **Přejmenovat** — upraví název vybraného souboru nebo složky.
 - **Přesunout** — přemístí vybraný soubor nebo složku na jiné místo v zařízení.
@@ -182,4 +182,4 @@ Otevřením nastavení aplikace a přechodem na Personalizace → Styl obrazovky
 Dostupné možnosti jsou:
 
 - **Jednoduchá nabídka** — přímo zobrazuje složky umístěné v adresáři Documents aplikace.
-- **Seskupená nabídka** — zobrazuje obsah obrazovky seskupený podle kategorií (Rychlý přístup, Speciální složky, Soubory v této aplikaci, Soubory na tomto zařízení atd.) pro přehlednější přehled.
+- **Seskupené menu** — zobrazuje obsah obrazovky seskupený podle kategorií (Rychlý přístup, Speciální složky, Soubory v této aplikaci, Soubory na tomto zařízení atd.) pro přehlednější přehled.

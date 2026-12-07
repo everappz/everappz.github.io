@@ -182,7 +182,7 @@ Evertag er en musik-tag-editor til iPhone og Mac, udviklet af Everappz, en spans
 {{% ls-details title="Hvad er Evertag?" closed="true" %}}
 Evertag er en kraftfuld musikmetadataeditor og albumcovermanager designet til iOS og macOS. Den giver dig værktøjerne til at organisere din musiksamling som en professionel, uanset om dine filer er gemt lokalt eller i skyen. Med en ren grænseflade og avancerede redigeringsfunktioner gør Evertag det nemt at rette manglende tags, tilføje albumcovers i høj kvalitet og sikre, at dit musikbibliotek ser fantastisk ud og forbliver konsistent.<br><br>
 
-Appen understøtter et bredt udvalg af populære lydformater, herunder MP3, FLAC, WAV, M4A, WMA, OGG og mange flere. Den lader dig redigere almindelige tags som titel, kunstner, album, genre, år, spornummer, og også udvidede felter som BPM, disknummer, tekster, MusicBrainz-ID'er og mere. Du kan arbejde med én fil ad gangen eller skifte til massetilstand for at redigere flere numre samtidigt — perfekt til at organisere hele albums eller playlister.<br><br>
+Appen understøtter et bredt udvalg af populære lydformater, herunder MP3, FLAC, WAV, M4A, WMA, OGG og mange flere. Den lader dig redigere almindelige tags som titel, kunstner, album, genre, år, spornummer, og også udvidede felter som BPM, disknummer, tekster, MusicBrainz-ID'er og mere. Du kan arbejde med én fil ad gangen eller skifte til batchtilstand for at redigere flere numre samtidigt — perfekt til at organisere hele albums eller playlister.<br><br>
 
 En af de fremtrædende funktioner i Evertag er dens evne til at hente manglende albumcovers direkte fra internettet eller lade dig tilføje dine egne manuelt. Du kan også bruge tekstredaktøren til at tilføje usynkroniserede tekster til dine sange, hvilket forbedrer afspilning i kompatible afspillere. Appen understøtter redigering på stedet, så du kan ændre lydtags uden at skulle kopiere eller flytte dine filer.<br><br>
 
@@ -204,7 +204,7 @@ Denne version er ideel for brugere, der vil prøve Evertags kernefunktioner uden
 **Evertag Premium (månedligt, årligt eller livstid)**  <br>
 Opgradering til Premium fjerner annoncer og låser op for det fulde potentiale i Evertag. Du får ubegrænset adgang til alle funktioner: rediger over 120+ tags, masseredigering af flere filer, ret kodning og administrer ubegrænsede favoritter. Du kan forbinde ubegrænsede cloudlagringstjenester, udføre ubegrænsede automatiske tagsøgninger og søge efter ubegrænsede albumcovers.<br><br>
 
-Premium-brugere får også adgang til fulde personaliseringsindstillinger, herunder muligheden for at ændre appikon og tema. Denne plan er ideel for musiksamlere, DJ'er eller alle, der administrerer store musikbiblioteker på tværs af forskellige enheder og cloudplatforme.<br><br>
+Premium-brugere får også adgang til fulde personaliseringsindstillinger, herunder muligheden for at ændre temaet. Denne plan er ideel for musiksamlere, DJ'er eller alle, der administrerer store musikbiblioteker på tværs af forskellige enheder og cloudplatforme.<br><br>
 
 **Prismuligheder**  <br>
 • Premium månedligt — $1.99/måned  <br>
@@ -229,7 +229,7 @@ Du kan også frakoble de tilsluttede cloudkonti i applikationen, og auth-token v
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer man metadata for filer i lokalt downloadet musik på iPhone?" closed="true" %}}
-Når du har installeret applikationen, skal du åbne skærmen «Lokale filer» og scrolle ned til sektionen «Filer på denne iPhone».<br>
+Når du har installeret applikationen, skal du åbne fanen «Filer» og scrolle ned til sektionen «Filer på denne iPhone».<br>
 Derfra vælger du «Åbn filer...», hvis du skal vælge flere lydfiler, eller «Åbn mappe...», hvis du vil vælge en musikmappe.<br>
 Appen scanner mappens indhold, og alle fundne lydfiler bliver valgt.<br>
 Navigér til din musikmappe, tryk «Åbn» for at bekræfte dit valg, og filerne bliver tilføjet til tageditor.<br>
@@ -239,7 +239,7 @@ Disse filer redigeres direkte fra den valgte placering uden at blive kopieret ti
 Forenkl processen ved at tilføje en mappe på din enhed til din hurtigadgangssektion.<br>
 På denne måde behøver du ikke gentage trinnene hver gang, du vil redigere tags for filerne i musikmappen.<br>
 Åbn skærmen «Lokale filer».<br>
-Scroll ned til sektionen «Filer på denne enhed» og tryk «Tilslut en mappe».<br>
+Scroll ned til sektionen «Filer på denne enhed» og tryk «Forbind en mappe».<br>
 Vælg en mappe på din enhed og tryk «Åbn» for at bekræfte valget.<br>
 Din mappe tilføjes til sektionen «Filer på denne iPhone», hvilket giver hurtig adgang til dine lydfiler.<br><br>
 {{% /ls-details %}}
@@ -263,7 +263,7 @@ Mere detaljeret vejledning tilgængelig her:<br>
 {{% ls-details title="Hvordan overfører jeg musik til Evertag fra min computer?" closed="true" %}}
 Du kan tilslutte din computer eller personlige NAS ved hjælp af SMB, WebDAV. Alternativt kan du bruge iTunes-fildeling til at overføre musik.<br><br>
 
-For at tilslutte en computer med **SMB**-protokollen, tryk «Tilslut til cloudlagring» → SMB.<br>
+For at tilslutte en computer med **SMB**-protokollen, tryk «Opret forbindelse til en cloud-lagring» → SMB.<br>
 Indtast computerens IP-adresse og det delte mappenavn i URL-feltet med formatet smb://computer-ip-adresse/delt-mappenavn,<br>
 indtast login og adgangskode og tryk «Færdig».<br>
 Hvis forbindelsen er vellykket, vil du se tilsluttet lagring i sektionen «Cloudlagring».<br><br>
@@ -279,7 +279,7 @@ En komplet vejledning tilgængelig her:<br>
 
 **Wi-Fi Drive** er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst via en desktopbrowser.<br>
 For at bruge denne funktion skal din enhed og computer være forbundet til det samme Wi-Fi-netværk.<br>
-Åbn «Forbindelser» → «Computer» → «Tilslut via Wi-Fi» og aktiver serveren.<br>
+Åbn «Filer» → «Computer» → «Opret forbindelse via Wi-Fi» og aktiver serveren.<br>
 Derefter åbner du en desktopbrowser og indtaster URL'en fra applikationen.<br>
 Du kan trække og slippe filer fra din computer til den åbne webside, og de vil vises på enheden.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Hvordan downloader man filer?" closed="true" %}}
 Før du kan downloade lydfiler og redigere lydtags, skal du tilslutte en cloudlagringstjeneste.<br>
-Åbn skærmen «Forbindelser» og tilføj din cloudlagringsudbyder.<br>
+Åbn fanen «Filer» og tilføj din cloudlagringsudbyder.<br>
 Når den er tilføjet, kan du begynde at downloade filer til appen.<br><br>
 
 For at downloade filer fra skyen:<br>
@@ -348,7 +348,7 @@ Du kan finde og ændre disse muligheder i Evertag-indstillingerne under sektione
 
 
 {{% ls-details title="Hvordan tilføjer man en ny konto?" closed="true" %}}
-For at tilslutte en cloudtjeneste, åbn fanen «Forbindelser» → vælg menupunktet «Tilslut til cloudlagring» → vælg en cloudlagringstjeneste fra listen → indtast dine legitimationsoplysninger og tryk «Færdig».<br><br>
+For at tilslutte en cloudtjeneste, åbn fanen «Filer» → vælg menupunktet «Opret forbindelse til en cloud-lagring» → vælg en cloudlagringstjeneste fra listen → indtast dine legitimationsoplysninger og tryk «Færdig».<br><br>
 
 Hvis du oplever problemer, skal du sikre dig, at din internetforbindelse er aktiv, og dobbelttjekke dit login og din adgangskode.<br><br>
 
@@ -363,7 +363,7 @@ Hvis du har brug for at redigere flere filer i din cloudlagring, skal du aktiver
 Når den er aktiveret, vises afkrydsningsfelter ved siden af hver fil. Du kan derefter udføre handlinger på individuelle filer eller vælge flere filer for at anvende massehandlinger.<br><br>
 
 Tilgængelige handlinger for valgte filer:<br>
-• <strong>Download</strong> – Download en fil eller mappe fra cloudlagring til sektionen «Lokale filer».<br>
+• <strong>Download</strong> – Download en fil eller mappe fra cloudlagring til sektionen «Filer i denne app».<br>
 • <strong>Flyt</strong> – Flyt en fil eller mappe til en anden mappe i cloudlagringen.<br>
 • <strong>Omdøb</strong> – Omdøb en fil eller mappe i fjernlagringen.<br>
 • <strong>Slet</strong> – Slet permanent en fil eller mappe fra cloudlagringen.<br>
@@ -375,11 +375,11 @@ Hvis der ikke er plads nok til at vise alle muligheder, vises en knap «Flere ha
 
 
 {{% ls-details title="Hvordan redigerer man flere filer som én fil?" closed="true" %}}
-Med «massetilstand» kan du redigere flere filer på én gang og anvende delte metadataændringer hurtigt og effektivt.<br><br>
+Med «Batchtilstand» kan du redigere flere filer på én gang og anvende delte metadataændringer hurtigt og effektivt.<br><br>
 
-For at aktivere massetilstand:<br>
+For at aktivere batchtilstand:<br>
 • Scroll til bunden af skærmen.<br>
-• Tryk på knappen «Rediger flere filer samtidigt».<br><br>
+• Tryk på knappen «Rediger filer samtidigt».<br><br>
 
 Denne tilstand er særligt nyttig, når du har brug for at anvende det samme albumnavn, kunstner, genre eller andre metadatafelter på tværs af flere lydfiler.
 {{% /ls-details %}}

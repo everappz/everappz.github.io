@@ -35,7 +35,7 @@ Các ứng dụng này hoàn hảo cho bất kỳ ai muốn kiểm soát hoàn t
 - Mở tab **Kết nối**
 - Chọn "Kết nối với bộ nhớ đám mây" từ menu
 - Chọn dịch vụ bộ nhớ đám mây từ danh sách
-- Nhập thông tin đăng nhập của bạn và nhấn **Hoàn tất**
+- Nhập thông tin đăng nhập của bạn và nhấn **Xong**
 
 Nếu bạn gặp bất kỳ vấn đề nào, hãy kiểm tra kết nối internet và tên đăng nhập/mật khẩu.
 Trong phiên bản Premium của ứng dụng, bạn có thể thêm không giới hạn số lượng dịch vụ.
@@ -116,24 +116,26 @@ Màn hình này cung cấp quyền truy cập nhanh vào yêu thích, gần đâ
 {{< ls-card title="" subtitle="Thư viện" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Phần **Thư viện** chứa các danh mục sau:
+Phần **Thư viện** được tổ chức như sau:
 
-- **Tiếp tục phát** – Tiếp tục danh sách phát hoặc hàng đợi bài hát cuối cùng
-- **Yêu thích** – Các bài hát bạn đã đánh dấu sao
-- **Gần đây** – Các bài hát bạn phát gần đây
-- **Bài hát chưa phát** – Các bài hát bạn đã thêm nhưng chưa phát
-- **Đánh dấu trang** – Vị trí đã lưu trong các tệp âm thanh dài
-- **Danh sách phát** – Các bộ sưu tập tùy chỉnh và tự động tạo
-- **Bài hát** – Tất cả bài hát được nhóm theo tiêu đề
-- **Album** – Nhóm theo tên album
-- **Nghệ sĩ album** – Nhóm theo siêu dữ liệu nghệ sĩ album
-- **Nghệ sĩ** – Nhóm theo thẻ nghệ sĩ
-- **Thể loại** – Dựa trên thông tin thể loại được nhúng
-- **Nhạc sĩ sáng tác** – Sắp xếp theo siêu dữ liệu nhạc sĩ
-- **Tệp trong ứng dụng này** – Tệp ngoại tuyến được lưu trong ứng dụng
-- **Tệp trên iPhone này** – Các bài hát được nhập thủ công từ ứng dụng Tệp
-- **Nhạc iTunes** – Nhạc từ thư viện iPod (không bao gồm Apple Music)
-- **Tệp trực tuyến** – Nhạc được phát trực tiếp từ dịch vụ đám mây
+- **Tiếp tục phát lại** – Hiển thị ở đầu khi **Lưu hàng đợi phát lại** được bật. Tiếp tục danh sách phát hoặc hàng đợi bài hát cuối cùng
+- **Truy cập nhanh**:
+  - **Yêu thích** – Các bài hát bạn đã đánh dấu sao
+  - **Gần đây** – Các bài hát bạn phát gần đây
+  - **Bài hát chưa phát** – Các bài hát bạn đã thêm nhưng chưa phát
+  - **Dấu trang** – Vị trí đã lưu trong các tệp âm thanh dài
+- **Danh mục**:
+  - **Danh sách phát** – Các bộ sưu tập tùy chỉnh và tự động tạo
+  - **Bài hát** – Tất cả bài hát được nhóm theo tiêu đề
+  - **Album** – Nhóm theo tên album
+  - **Nghệ sĩ album** – Nhóm theo siêu dữ liệu nghệ sĩ album
+  - **Nghệ sĩ** – Nhóm theo thẻ nghệ sĩ
+  - **Thể loại** – Dựa trên thông tin thể loại được nhúng
+  - **Nhà soạn nhạc** – Sắp xếp theo siêu dữ liệu nhà soạn nhạc
+- **Vị trí**:
+  - **Tệp cục bộ** – Tệp ngoại tuyến được lưu trong ứng dụng và các bài hát được nhập từ ứng dụng Tệp, được nhóm theo bài hát, album, nghệ sĩ và nhiều hơn nữa. Để duyệt chúng dưới dạng thư mục, hãy dùng tab **Tệp cục bộ** (các phần **Tệp trong ứng dụng này** và **Tệp trên iPhone này**)
+  - **Tệp trực tuyến** – Nhạc được phát trực tiếp từ dịch vụ đám mây
+- **Nhạc iTunes** – Hiển thị sau Vị trí: nhạc từ thư viện iPod (không bao gồm Apple Music), được nhóm theo bài hát, album, nghệ sĩ và nhiều hơn nữa
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Chế độ xem Album" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Từ đây, bạn có thể kết nối với các nền tảng đám mây phổ
 
 Màn hình **Kết nối** bao gồm các phần sau:
 
-- **Tệp yêu thích** – Truy cập nhanh các thư mục hoặc tệp bạn đã đánh dấu yêu thích để điều hướng nhanh, đặc biệt hữu ích trong CarPlay.
-- **Tệp mở gần đây** – Xem các tệp gần đây nhất bạn đã truy cập từ dịch vụ đã kết nối.
-- **Bộ nhớ đám mây** – Quản lý tất cả dịch vụ đám mây và ổ đĩa mạng cục bộ đã kết nối.
+- **Yêu thích** (trong **Truy cập nhanh**) – Truy cập nhanh các thư mục hoặc tệp bạn đã đánh dấu yêu thích để điều hướng nhanh, đặc biệt hữu ích trong CarPlay.
+- **Gần đây** (trong **Truy cập nhanh**) – Xem các tệp gần đây nhất bạn đã truy cập từ dịch vụ đã kết nối.
+- **Lưu trữ đám mây** – Quản lý tất cả dịch vụ đám mây và ổ đĩa mạng cục bộ đã kết nối.
 
-Bạn có thể kết nối dịch vụ đám mây mới bằng tùy chọn **"Kết nối với bộ nhớ đám mây"** trên màn hình Kết nối chính. Khi đã kết nối, bạn có thể điều hướng vào thư mục, duyệt thư viện nhạc và thậm chí phát trực tuyến hoặc tải xuống bài hát. Nếu thư mục nằm sâu, bạn có thể **đánh dấu là yêu thích** để dễ truy cập sau — đặc biệt hữu ích cho người dùng CarPlay muốn điều hướng nhanh.
+Bạn có thể kết nối dịch vụ đám mây mới bằng tùy chọn **"Kết nối một dịch vụ lưu trữ đám mây"** trên màn hình Kết nối chính. Khi đã kết nối, bạn có thể điều hướng vào thư mục, duyệt thư viện nhạc và thậm chí phát trực tuyến hoặc tải xuống bài hát. Nếu thư mục nằm sâu, bạn có thể **đánh dấu là yêu thích** để dễ truy cập sau — đặc biệt hữu ích cho người dùng CarPlay muốn điều hướng nhanh.
 
 Bạn cũng có thể sử dụng **Wi-Fi Drive** hoặc **Chia sẻ tệp iTunes** để nhập nhạc từ máy tính không dây hoặc qua USB. Hỗ trợ kết nối với thiết bị NAS, ổ đĩa ngoài và mạng cục bộ giúp bạn kiểm soát hoàn toàn cách lưu trữ và truy cập nhạc.
 
@@ -174,13 +176,13 @@ Phần **Tệp cục bộ** là trung tâm quản lý các tệp âm thanh đư�
 
 Màn hình **Tệp cục bộ** được tổ chức thành các phần chính sau:
 
-- **Tệp yêu thích** – Lối tắt đến các thư mục hoặc tệp bạn đã đánh dấu yêu thích. Đặc biệt hữu ích cho CarPlay hoặc truy cập nhanh.
-- **Tệp mở gần đây** – Các bài hát và thư mục bạn đã mở gần đây từ bộ nhớ cục bộ.
+- **Yêu thích** (trong **Truy cập nhanh**) – Lối tắt đến các thư mục hoặc tệp bạn đã đánh dấu yêu thích. Đặc biệt hữu ích cho CarPlay hoặc truy cập nhanh.
+- **Gần đây** (trong **Truy cập nhanh**) – Các bài hát và thư mục bạn đã mở gần đây từ bộ nhớ cục bộ.
 - **Tài liệu** – Hiển thị tất cả tệp và thư mục trong thư mục Tài liệu nội bộ của ứng dụng. Bao gồm các mục được thêm qua tải xuống từ đám mây, Wi-Fi Drive, Chia sẻ tệp iTunes hoặc chuyển USB.
 - **Thư mục ngoại tuyến** – Hiển thị tất cả thư mục bạn đã đánh dấu để sử dụng ngoại tuyến (ví dụ: thư mục đám mây, album, danh sách phát hoặc bộ sưu tập nghệ sĩ đã tải để phát ngoại tuyến).
 - **iCloud** – Hiển thị nội dung được đồng bộ qua iCloud Drive, đảm bảo truy cập trên tất cả thiết bị.
 - **Thư mục thiết bị** – Thư mục nằm bên ngoài ứng dụng trên iPhone/iPad. Được thêm thủ công qua trình chọn tệp hệ thống hoặc kết nối thư mục.
-- **Trình phát âm thanh** – Thư mục bộ nhớ đệm được sử dụng cho crossfade và tối ưu hóa hiệu suất. Có thể tắt hoặc xóa trong cài đặt.
+- **Bộ nhớ đệm phát lại** – Thư mục bộ nhớ đệm được sử dụng cho crossfade và tối ưu hóa hiệu suất. Có thể tắt hoặc xóa trong cài đặt.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Thư mục thiết bị trong Tệp cục bộ" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -197,16 +199,16 @@ Bạn có thể tìm hiểu thêm trong [Hướng dẫn Tệp cục bộ](/docs/
 Khi bạn mở một thư mục, bạn sẽ thấy một bộ thao tác tiện dụng ở phía trên:
 
 - **Phát tất cả** – Thêm tất cả tệp âm thanh trong thư mục hiện tại (và thư mục con) vào hàng đợi trình phát.
-- **Trộn tất cả** – Thêm các tệp tương tự theo thứ tự ngẫu nhiên.
-- **Tiếp tục phát** – Tiếp tục phát từ vị trí đã lưu cuối cùng nếu được bật trong cài đặt ứng dụng.
+- **Xáo trộn tất cả** –  Thêm các tệp tương tự theo thứ tự ngẫu nhiên.
+- **Tiếp tục phát lại** – Tiếp tục phát từ vị trí đã lưu cuối cùng nếu được bật trong cài đặt ứng dụng.
 
-## Giới hạn độ sâu nội dung
+## Giới hạn điều hướng
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Giới hạn độ sâu nội dung" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Giới hạn điều hướng" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Khi sử dụng CarPlay, bạn có thể gặp lỗi **"Giới hạn độ sâu nội dung"** — đặc biệt nếu thư viện nhạc có nhiều thư mục lồng nhau sâu.
+Khi sử dụng CarPlay, bạn có thể gặp cảnh báo **"Giới hạn điều hướng"** —  đặc biệt nếu thư viện nhạc có nhiều thư mục lồng nhau sâu.
 Điều này xảy ra do giới hạn của hệ thống CarPlay, hạn chế số cấp thư mục có thể hiển thị.
 
 **Cách khắc phục**
@@ -234,7 +236,7 @@ Màn hình **Đang phát** bao gồm:
 
 - Điều khiển phát đầy đủ (phát, tạm dừng, tiếp theo, trước đó)
 - Tiêu đề bài hát, nghệ sĩ và ảnh bìa album
-- Các chế độ phát như **Lặp lại**, **Trộn** và điều chỉnh **Tốc độ phát**
+- Các chế độ phát như **Lặp lại**, **Xáo trộn** và điều chỉnh **Tốc độ phát**
 
 Màn hình này cho phép bạn kiểm soát trải nghiệm nghe khi lái xe — an toàn và hiệu quả.
 
@@ -247,12 +249,12 @@ Màn hình này cho phép bạn kiểm soát trải nghiệm nghe khi lái xe �
 Phần **Cài đặt** trong giao diện CarPlay cho phép bạn tùy chỉnh cách ứng dụng hoạt động khi lái xe. Các cài đặt này giúp nâng cao hiệu suất, giảm phân tâm và mang lại trải nghiệm nghe mượt mà hơn.
 
 - **Làm mới màn hình** – Tải lại giao diện CarPlay thủ công và cập nhật tất cả các thành phần nội dung.
-- **Chung chung** – Cấu hình cài đặt phát âm thanh thiết yếu:
+- **Phát lại** – Cấu hình cài đặt phát lại thiết yếu:
   - Chế độ lặp lại
   - Chế độ trộn
-  - Chế độ đầu ra âm thanh
-  - Lưu vị trí phát
-  - Lưu trạng thái trình phát âm thanh
+  - Lưu vị trí phát lại
+  - Lưu hàng đợi phát lại
+- **Âm thanh** – Các cài đặt âm thanh như Chế độ đầu ra âm thanh, cùng với Bộ cân bằng âm thanh, Phát chồng mờ dần và Phát liên tục không ngắt quãng được mô tả bên dưới.
 
 - **Sắp xếp** – Điều chỉnh cách nội dung được sắp xếp trong menu CarPlay như tệp, thư viện nhạc và kết nối.
 
@@ -260,10 +262,10 @@ Phần **Cài đặt** trong giao diện CarPlay cho phép bạn tùy chỉnh c�
 {{< ls-card title="" subtitle="Menu tùy chọn sắp xếp" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Giới hạn tải nội dung** – Đặt số lượng mục hiển thị trên mỗi màn hình. Giới hạn thấp hơn cải thiện tốc độ tải và giảm cuộn.
+- **Số mục trên mỗi trang** –  Đặt số lượng mục hiển thị trên mỗi màn hình. Giới hạn thấp hơn cải thiện tốc độ tải và giảm cuộn.
 - **Hiển thị hình ảnh** – Bật/tắt ảnh bìa album và biểu tượng. Tắt hình ảnh có thể cải thiện hiệu suất CarPlay.
-- **Tạm dừng phát khi kết nối** – Tự động tạm dừng âm thanh khi CarPlay kết nối để tránh phát âm lượng lớn đột ngột.
-- **Tải tệp** – Chỉ định loại mạng (chỉ Wi-Fi hoặc Wi-Fi + Di động) được sử dụng khi tải tệp đám mây.
+- **Tiếp tục khi thiết bị kết nối** – Tùy chọn này nằm trong ứng dụng ở **Cài đặt → Trình phát âm thanh → Chung**, không phải trên màn hình CarPlay. Hãy tắt nó nếu bạn không muốn việc phát tự động bắt đầu khi CarPlay kết nối, để tránh phát âm lượng lớn đột ngột.
+- **Đang tải tệp** – Chỉ định loại mạng (chỉ Wi-Fi hoặc Wi-Fi + Di động) được sử dụng khi tải tệp đám mây.
 
 - **Bộ cân bằng âm thanh**
 
@@ -277,7 +279,7 @@ Bật bộ cân bằng âm thanh tích hợp, điều chỉnh các dải tần s
 {{< ls-card title="" subtitle="Danh sách cài đặt sẵn bộ cân bằng" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Phát Crossfade**
+- **Phát chồng mờ dần**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Phát Crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Bật bộ cân bằng âm thanh tích hợp, điều chỉnh các dải tần s
 
 Tạo chuyển tiếp mượt mà giữa các bài hát bằng cách chồng phần kết thúc của một bài với phần bắt đầu của bài tiếp theo. Thời lượng crossfade có thể tùy chỉnh.
 
-- **Phát Gapless**
+- **Phát liên tục không ngắt quãng**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Phát Gapless" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Có. Cả Evermusic và Flacbox đều cho phép bạn kết nối với các d�
 Không. Bạn có thể tải nhạc từ bộ nhớ đám mây để phát ngoại tuyến. Khi tệp đã được lưu cục bộ trên iPhone, chúng phát qua CarPlay mà không cần kết nối internet.
 {{% /ls-details %}}
 
-{{% ls-details title="Tại sao tôi thấy lỗi Giới hạn độ sâu nội dung trên CarPlay?" closed="true" %}}
+{{% ls-details title="Tại sao tôi thấy cảnh báo Giới hạn điều hướng trên CarPlay?" closed="true" %}}
 CarPlay giới hạn số cấp thư mục có thể hiển thị. Nếu nhạc của bạn nằm trong các thư mục lồng nhau sâu, hãy thêm các thư mục đó vào Yêu thích để bạn có thể truy cập trực tiếp từ menu Yêu thích trong CarPlay.
 {{% /ls-details %}}
 

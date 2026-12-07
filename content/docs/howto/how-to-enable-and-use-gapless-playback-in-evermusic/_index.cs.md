@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Ve zkratce:** Otevřete **Nastavení > Zvukový přehrávač > Přehrávání bez mezer** a přepněte přepínač na **ZAPNUTO**. Od té chvíle se skladby přehrávají bez pauzy, lupnutí nebo cvaknutí mezi sebou. Evermusic předem vyrovná do vyrovnávací paměti a dekóduje následující skladbu, zatímco ta aktuální ještě hraje, a poté předá řízení mezi zvukovými vzorky na souvislé vyrovnávací paměti, takže přechod je skutečně plynulý. Jde o skutečné přehrávání bez mezer přesné na úrovni vzorku, nikoli o prolínání.
+**Ve zkratce:** Otevřete **Nastavení > Audio přehrávač > Přehrávání bez mezer** a přepněte přepínač na **ZAPNUTO**. Od té chvíle se skladby přehrávají bez pauzy, lupnutí nebo cvaknutí mezi sebou. Evermusic předem vyrovná do vyrovnávací paměti a dekóduje následující skladbu, zatímco ta aktuální ještě hraje, a poté předá řízení mezi zvukovými vzorky na souvislé vyrovnávací paměti, takže přechod je skutečně plynulý. Jde o skutečné přehrávání bez mezer přesné na úrovni vzorku, nikoli o prolínání.
 
 ## Co je přehrávání bez mezer?
 
@@ -30,7 +30,7 @@ Přehrávání bez mezer je **ve výchozím nastavení vypnuté**, takže ho jed
 
 1. Otevřete **Evermusic**.
 2. Přejděte na kartu **Nastavení**.
-3. Klepněte na **Zvukový přehrávač**.
+3. Klepněte na **Audio přehrávač**.
 4. Klepněte na **Přehrávání bez mezer**.
 5. Přepněte přepínač **Přehrávání bez mezer** na **ZAPNUTO**.
 

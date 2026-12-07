@@ -1,7 +1,7 @@
 ---
 title: "Comment activer et utiliser la lecture sans blanc (gapless) dans Evermusic"
 date: 2026-07-05
-description: "Activez la vraie lecture sans blanc (gapless) dans Evermusic pour iPhone, iPad et Mac. Découvrez comment l'activer dans les Réglages, comment l'utiliser avec les albums et les listes de lecture, comment elle fonctionne en coulisses et pourquoi il s'agit d'une véritable lecture gapless précise à l'échantillon près, et non d'un fondu enchaîné."
+description: "Activez la vraie lecture sans blanc (gapless) dans Evermusic pour iPhone, iPad et Mac. Découvrez comment l'activer dans les Paramètres, comment l'utiliser avec les albums et les listes de lecture, comment elle fonctionne en coulisses et pourquoi il s'agit d'une véritable lecture gapless précise à l'échantillon près, et non d'un fondu enchaîné."
 keywords: ["lecture sans blanc iPhone", "comment activer la lecture gapless Evermusic", "vraie lecture sans blanc iOS", "lecteur de musique gapless iPhone", "lecture gapless contre fondu enchaîné", "aucun blanc entre les morceaux iPhone", "lecteur FLAC gapless iOS", "lecture d'album live iPhone", "album concept gapless", "mix DJ gapless iOS", "Evermusic gapless", "transition fluide entre morceaux lecteur de musique"]
 tags: ["Evermusic", "Lecture sans blanc", "Guide pratique", "Audio", "Lecture", "Fondu enchaîné", "FLAC", "Albums", "Listes de lecture"]
 readingTime: 4
@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**En bref :** Ouvrez **Réglages > Lecteur audio > Lecture sans blanc** et mettez l'interrupteur sur **ACTIVÉ**. Dès lors, les morceaux s'enchaînent sans pause, sans clic ni craquement. Evermusic met en mémoire tampon et décode le morceau suivant pendant que le morceau en cours joue encore, puis effectue le relais entre les échantillons audio sur un tampon continu, de sorte que la transition est parfaitement fluide. Il s'agit d'une véritable lecture sans blanc, précise à l'échantillon près, et non d'un fondu enchaîné.
+**En bref :** Ouvrez **Paramètres > Lecteur audio > Lecture sans blanc** et mettez l'interrupteur sur **ACTIVÉ**. Dès lors, les morceaux s'enchaînent sans pause, sans clic ni craquement. Evermusic met en mémoire tampon et décode le morceau suivant pendant que le morceau en cours joue encore, puis effectue le relais entre les échantillons audio sur un tampon continu, de sorte que la transition est parfaitement fluide. Il s'agit d'une véritable lecture sans blanc, précise à l'échantillon près, et non d'un fondu enchaîné.
 
 ## Qu'est-ce que la lecture sans blanc ?
 
@@ -29,7 +29,7 @@ Sans lecture sans blanc, ces albums sont interrompus par un minuscule blanc à c
 La lecture sans blanc est **désactivée par défaut** : vous l'activez une fois et elle reste active.
 
 1. Ouvrez **Evermusic**.
-2. Allez dans l'onglet **Réglages**.
+2. Allez dans l'onglet **Paramètres**.
 3. Touchez **Lecteur audio**.
 4. Touchez **Lecture sans blanc**.
 5. Mettez l'interrupteur **Lecture sans blanc** sur **ACTIVÉ**.
@@ -74,7 +74,7 @@ Résultat : un album live, un set DJ calé en rythme ou un disque concept se jou
 ## FAQ
 
 {{% ls-details title="Comment activer la lecture sans blanc dans Evermusic ?" closed="true" %}}
-Ouvrez Evermusic, allez dans Réglages > Lecteur audio > Lecture sans blanc et mettez l'interrupteur sur ACTIVÉ. Elle est désactivée par défaut. Une fois activée, elle s'applique à tout ce que vous lisez et reste active jusqu'à ce que vous la désactiviez.
+Ouvrez Evermusic, allez dans Paramètres > Lecteur audio > Lecture sans blanc et mettez l'interrupteur sur ACTIVÉ. Elle est désactivée par défaut. Une fois activée, elle s'applique à tout ce que vous lisez et reste active jusqu'à ce que vous la désactiviez.
 {{% /ls-details %}}
 
 {{% ls-details title="La lecture sans blanc d'Evermusic est-elle un vrai gapless ou juste un fondu enchaîné ?" closed="true" %}}
@@ -82,7 +82,7 @@ C'est une véritable lecture sans blanc, précise à l'échantillon près. Everm
 {{% /ls-details %}}
 
 {{% ls-details title="Pourquoi est-ce que j'entends encore un blanc entre certains morceaux ?" closed="true" %}}
-Assurez-vous que la lecture sans blanc est ACTIVÉE dans Réglages > Lecteur audio > Lecture sans blanc. S'il reste un blanc, il est peut-être intégré à l'enregistrement lui-même (certains fichiers comportent quelques secondes de véritable silence au début ou à la fin d'un morceau). Le gapless supprime le blanc que le lecteur ajouterait normalement entre les morceaux ; il ne peut pas supprimer un silence qui fait partie du fichier audio.
+Assurez-vous que la lecture sans blanc est ACTIVÉE dans Paramètres > Lecteur audio > Lecture sans blanc. S'il reste un blanc, il est peut-être intégré à l'enregistrement lui-même (certains fichiers comportent quelques secondes de véritable silence au début ou à la fin d'un morceau). Le gapless supprime le blanc que le lecteur ajouterait normalement entre les morceaux ; il ne peut pas supprimer un silence qui fait partie du fichier audio.
 {{% /ls-details %}}
 
 {{% ls-details title="La lecture sans blanc fonctionne-t-elle avec les fichiers FLAC et autres formats sans perte ?" closed="true" %}}

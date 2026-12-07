@@ -31,9 +31,9 @@ Evermusic adalah pemutar musik untuk iOS dan macOS yang terhubung ke penyimpanan
 - **Dukungan format:** MP3, FLAC, WAV, AAC, M4A, AIFF, OGG, WMA
 - **Layanan cloud:** iCloud Drive, Dropbox, Google Drive, OneDrive, pCloud, Yandex.Disk, dan lainnya
 - **Pemutaran offline:** Unduh file cloud untuk mendengarkan tanpa internet
-- **Playlist:** Atur berdasarkan artis, genre, suasana hati, atau album
+- **Daftar Putar:** Atur berdasarkan artis, genre, suasana hati, atau album
 - **Sinkronisasi lintas perangkat:** Pustaka disinkronkan di iPhone, iPad, dan Mac
-- **Equalizer:** Equalizer 10 band yang dapat disesuaikan
+- **Ekualiser:** Equalizer 10 band yang dapat disesuaikan
 - **Harga:** Gratis dengan fitur premium opsional
 
 **Terbaik untuk:** Pengguna yang menyimpan file musik mereka sendiri di penyimpanan cloud dan menginginkan pemutar khusus dengan dukungan offline.

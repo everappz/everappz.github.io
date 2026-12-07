@@ -119,9 +119,9 @@ Toto je nejdůležitější jediné nastavení pro kompatibilitu. ID3v2 je form�
 
 > **Praktické pravidlo:** pokud se vaše tagy zobrazují všude správně s v2.4, nechte ji zapnutou. Pokud i jediný důležitý přehrávač zobrazuje špatné znaky, prázdné nebo nečte tagy, vypněte v2.4 a uložte znovu.
 
-#### Duplikování tagů
+#### Duplikovat tagy
 
-Když zapnete **Duplikování tagů**, Evertag zapíše společná pole metadat (název, interpret, album atd.) **do obou sekcí ID3v1 a ID3v2** souboru. To zlepšuje kompatibilitu s velmi starými přehrávači, které čtou pouze ID3v1 (původní 128bajtový tag na konci souboru).
+Když zapnete **Duplikovat tagy**, Evertag zapíše společná pole metadat (název, interpret, album atd.) **do obou sekcí ID3v1 a ID3v2** souboru. To zlepšuje kompatibilitu s velmi starými přehrávači, které čtou pouze ID3v1 (původní 128bajtový tag na konci souboru).
 
 - **Většina uživatelů to nepotřebuje.** Moderní přehrávače čtou ID3v2 jako první.
 - **Zapněte to pouze tehdy**, pokud pracujete s vintage hardwarem nebo specifickým softwarem, který ID3v2 ignoruje.
@@ -145,8 +145,8 @@ Pro úpravu vzdáleného souboru ho Evertag nejprve stáhne do zařízení. Po �
 
 Hlavní obrazovka editoru tagů Evertag může zobrazit nebo skrýt tlačítka pro jednotlivé operace. Aktivujte pouze ta, která skutečně používáte, abyste rozhraní udrželi soustředěné:
 
-- **Automaticky vyhledat zvukové tagy** — najde chybějící metadata online podle zvukového otisku souboru.
-- **Ručně vyhledat zvukové tagy** — hledejte podle názvu/interpreta, když automatické hledání selže.
+- **Automaticky vyhledávat audio tagy** — najde chybějící metadata online podle zvukového otisku souboru.
+- **Ruční vyhledávání audio tagů** — hledejte podle názvu/interpreta, když automatické hledání selže.
 - **Hledat obal alba** — najde a vloží kvalitní obaly.
 - **Uložit obal alba** — exportuje vložený obal do fotoknihovny nebo souborů.
 - **Normalizovat kódování** — opravuje nelatinkový text rozházený starým kódováním (velmi užitečné pro cyrilské, čínské a japonské skladby ripnuté starším softwarem).
@@ -156,7 +156,7 @@ Hlavní obrazovka editoru tagů Evertag může zobrazit nebo skrýt tlačítka p
 
 Zapněte to pro zobrazení celé sady polí metadat nad rámec základního název/interpret/album/rok — včetně BPM, dirigenta, původního interpreta, nálady, copyrightu, kodéru, komentářů, textů a dalších. Funkce pro pokročilé uživatele; většina běžných ji nepotřebuje.
 
-### Upravovat soubory současně
+### Upravit soubory současně
 
 Když je zapnuto, Evertag vám umožní upravit metadata u **více vybraných souborů najednou** — nastavte stejného album artist, rok nebo žánr pro celé album v jediné operaci. Nejrychlejší způsob, jak srovnat velkou neuspořádanou knihovnu.
 
@@ -170,7 +170,7 @@ Krátká odpověď: **streamovací služby ne vždy respektují vaše místní t
 
 - **ID3v2.4: ON** — Apple Music správně zachází s UTF-8.
 - **Obal alba: Velký** — aplikace Apple zobrazují velké obaly dobře; Originál je přehnaný.
-- **Duplikování tagů: OFF** — není potřeba.
+- **Duplikovat tagy: OFF** — není potřeba.
 - Ujistěte se, že **Album Artist** je správně vyplněný — Apple Music ho používá ke seskupení.
 
 ### Příprava souborů pro Spotify Local Files
@@ -179,7 +179,7 @@ Spotify Local Files zobrazuje pouze dobře otagované soubory. Tagy, které Spot
 
 - **ID3v2.4: ON** ve většině případů. Pokud se skladba po úpravě v Spotify nezobrazí správně, **zkuste uložit s ID3v2.4: OFF** (tedy jako ID3v2.3) — parser Spotify byl historicky konzervativní vůči v2.4.
 - **Obal alba: Střední nebo Velký** — Spotify obal stejně zmenšuje.
-- Vyplňte minimálně **Název**, **Interpreta**, **Album** a **Číslo skladby**.
+- Vyplňte minimálně **Název**, **Umělec**, **Album** a **Číslo skladby**.
 
 ### Příprava souborů pro nahrávání distributorem (DistroKid, TuneCore, CD Baby atd.)
 
@@ -201,7 +201,7 @@ Tyto vlastní mediální servery jsou velmi tolerantní. Čtou v2.3 i v2.4 čist
 
 - **ID3v2.4: OFF** (použijte ID3v2.3) — starší jednotky často nepodporují v2.4.
 - **Obal alba: Střední** — mnohé autodisplaye se na velkých vložených obalech zaseknou.
-- **Duplikování tagů: ON** — starší autorádia někdy čtou pouze záložní ID3v1.
+- **Duplikovat tagy: ON** — starší autorádia někdy čtou pouze záložní ID3v1.
 
 ## Další vylepšení
 
@@ -254,7 +254,7 @@ Duplikování tagů zapisuje základní metadata do obou sekcí ID3v1 (legacy 12
 {{% /ls-details %}}
 
 {{% ls-details title="Upravuje Evertag tagy přímo v cloudových souborech?" closed="true" %}}
-Ano. Připojte se ke svému cloudu (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 atd.) nebo přes FTP/SFTP/NFS, otevřete soubor a upravujte tagy, jako by byl místní. Evertag stáhne soubor, aplikuje vaše úpravy a aktualizovanou verzi nahraje zpět. V nastavení můžete zvolit režimy «Vždy se ptát», «Auto-upload» nebo «Nenahrávat».
+Ano. Připojte se ke svému cloudu (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 atd.) nebo přes FTP/SFTP/NFS, otevřete soubor a upravujte tagy, jako by byl místní. Evertag stáhne soubor, aplikuje vaše úpravy a aktualizovanou verzi nahraje zpět. V nastavení můžete zvolit režimy «Zobrazit potvrzovací zprávu», «Automaticky aktualizovat metadata souboru» nebo «Neaktualizovat metadata souboru».
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu na iPhonu upravovat FLAC tagy v Evertagu?" closed="true" %}}
@@ -266,7 +266,7 @@ Otevřete Evertag, přejděte do Připojení, vyberte SFTP a zadejte název host
 {{% /ls-details %}}
 
 {{% ls-details title="Můžu upravovat tagy u více souborů najednou?" closed="true" %}}
-Ano. Aktivujte v nastavení **Upravovat soubory současně**. Vyberte více souborů, otevřete editor tagů a jakékoli pole, které změníte, se aplikuje na všechny vybrané soubory. Nejrychlejší způsob, jak nastavit stejného album artist, rok nebo žánr napříč celým albem.
+Ano. Aktivujte v nastavení **Upravit soubory současně**. Vyberte více souborů, otevřete editor tagů a jakékoli pole, které změníte, se aplikuje na všechny vybrané soubory. Nejrychlejší způsob, jak nastavit stejného album artist, rok nebo žánr napříč celým albem.
 {{% /ls-details %}}
 
 {{% ls-details title="Je aktualizace na Evertag 4.2 zdarma?" closed="true" %}}

@@ -38,14 +38,14 @@ readingTime: 3
 
 ![バックアップ完了](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_cc751d3e710941479102d286d0504a80~mv2.png)
 
-**ファイルを表示**をタップして、**ドキュメント**ディレクトリ内のバックアップファイルを表示します。バックアップファイルは通常、**Backup**フォルダに保存されます。
+**ファイルを表示する**をタップして、**ドキュメント**ディレクトリ内のバックアップファイルを表示します。バックアップファイルは通常、**Backup**フォルダに保存されます。
 
 ![バックアップファイルを表示](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_d857f23f0ad94ae8851f93baed15aeb1~mv2.png)
 
 ## ステップ2：Wi-Fi Driveサーバーを起動する
 
 1. アプリの**接続**セクションに移動します。
-2. **Wi-Fiで接続**まで下にスクロールしてタップします。
+2. **Wi-Fiを使用して接続する**まで下にスクロールしてタップします。
 
 ![Wi-Fiで接続](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -108,7 +108,7 @@ readingTime: 3
 
 1. 2台目のデバイスで、**ローカルファイル**セクション（またはiPad/Macの**ダウンロード**タブ）に移動します。
 
-2. 左上隅の**転送アクティビティ**ボタンをタップして、転送キューを監視します。
+2. 左上隅の**ファイル転送**ボタンをタップして、転送キューを監視します。
 
 ![転送を監視](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ readingTime: 3
 
 ![復元完了](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-**プレイリスト**または**音楽ライブラリ**セクションを確認して復元を検証します。
+**プレイリスト**または**ライブラリ**セクションを確認して復元を検証します。
 
 ![復元を検証](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ readingTime: 3
 
 1. 最良の結果を得るために、ライブラリを再インデックスしてすべてのファイルが正常に検出されたことを確認します。
 
-2. **設定 > 音楽ライブラリ > オフライン音楽同期**に移動し、**ローカルフォルダスキャンを開始**を選択します。
+2. **設定 > ライブラリ > ローカルストレージのスキャン**に移動し、**スキャンを開始する**を選択します。
 
 これらのステップに従うことで、音楽ライブラリ、プレイリスト、設定を別のデバイスに正常に転送できます。問題が発生した場合は、遠慮なくサポートにお問い合わせください。
 

@@ -28,11 +28,11 @@ Ať už používáte iPhone, iPad nebo kompaktní okenní režim na Macu, všech
 
 - **Nedávné** — Evervideo se zde otevírá ve výchozím nastavení. Seznam každého videa, které jste nedávno sledovali, s náhledem a průběhem sledování na soubor, takže se k libovolnému vrátíte jedním klepnutím.
 - **Oblíbené** — každé video a složka, které jste označili jako oblíbené, s rychlými Dalšími akcemi u každé položky.
-- **Knihovna médií** — vaše knihovna médií, seskupená podle Alb, Žánrů, Seznamů skladeb, Nedávných a Oblíbených. Videa z knihovny Fotek (Všechna videa, Krátká, Střední, Dlouhá, Záznamy obrazovky a Fotoalba) a knihovny Hudby (Alba, Žánry, Seznamy skladeb) lze také procházet.
-- **Seznamy skladeb** — spravujte každý video playlist na jednom místě: vytvářejte, přejmenovávejte, upravujte přebalové umění, přeuspořádávejte, povolujte offline režim, importujte soubory M3U/M3U8/CUE a exportujte do M3U/CSV/TXT.
+- **Knihovna** — vaše knihovna médií, seskupená podle Alb, Žánrů, Playlistů, Nedávných a Oblíbených. Videa z knihovny Fotek (Všechna videa, Krátká, Střední, Dlouhá, Záznamy obrazovky a Fotoalba) a knihovny Hudby (Alba, Žánry, Seznamy skladeb) lze také procházet.
+- **Playlisty** — spravujte každý video playlist na jednom místě: vytvářejte, přejmenovávejte, upravujte přebalové umění, přeuspořádávejte, povolujte offline režim, importujte soubory M3U/M3U8/CUE a exportujte do M3U/CSV/TXT.
 - **Soubory** — správce souborů vše v jednom. Záložka Soubory kombinuje to, co by většina aplikací rozdělila na 'Připojení' a 'Místní soubory': cloudové úložiště (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk a mnoho dalšího), sdílené složky NAS přes SMB/WebDAV/FTP/SFTP/NFS/DLNA, lokálně hostované mediální servery (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP streamy IP kamer, objektové úložiště kompatibilní s S3, složku Dokumenty, soubory v tomto iPhone/iPad/Mac, frontu přenosů a sekci Dostupná zařízení. Ikona Přenosy s točícími se šipkami v levém horním rohu poskytuje okamžitý přístup k aktivním stahováním a nahrávání.
-- **Nastavení** — změňte nastavení aplikace: přehrávač médií (Picture-in-Picture, hardwarový dekodér, video ekvalizér, video škálování, rotace), zvuk (ekvalizér, vzorkovací frekvence, kanály, IO buffer), titulky (primární/sekundární stopa, písmo, externí soubor), knihovna médií, správce souborů, widgety plochy, personalizace, jazyk, přístupový kód a záloha a obnovení.
-- **Rychlý přístup** — nachází se v horní části obrazovek Soubory a Knihovna médií pro rychlý přístup k nedávným a oblíbeným v každém kontextu.
+- **Nastavení** — změňte nastavení aplikace: multimediální přehrávač (video ekvalizér, video škálování, rotace, režim zobrazení), zvuk (ekvalizér, vzorkovací frekvence, kanály, IO buffer), titulky (titulková stopa, soubor titulků, velikost písma), knihovna médií, správce souborů, widgety plochy, personalizace, jazyk, přístupový kód a záloha a obnovení.
+- **Rychlý přístup** — nachází se v horní části obrazovek Soubory a Knihovna pro rychlý přístup k nedávným a oblíbeným v každém kontextu.
 
 ## Kompaktní přehrávač médií
 
@@ -42,15 +42,15 @@ To znamená, že můžete sledovat video, zatímco procházíte knihovnu pro nal
 
 Na macOS lze kompaktní přehrávač také odpojit jako samostatné plovoucí mini přehrávač okno, které zůstane nad každou jinou aplikací, kterou používáte — ideální pro tutoriály, přednášky nebo mít film po straně při práci.
 
-## Picture-in-Picture (PiP)
+## Obraz v obraze (PiP)
 
-Na iPhone a iPad Evervideo plně podporuje Picture-in-Picture (PiP), takže když přepnete na jinou aplikaci, video se nadále přehrává v pohyblivém plovoucím okně. Klepnutím na ikonu PiP na přehrávači na celou obrazovku vstoupíte ručně do režimu PiP; přetáhněte plovoucí okno do libovolného rohu; přiblíženým gestem změňte velikost; jedním klepnutím zobrazte základní ovládání přehrávání/pauzy/přeskočení; a klepnutím na malé tlačítko Rozbalit se vraťte do celé aplikace Evervideo.
+Na iPhone a iPad Evervideo plně podporuje režim Obraz v obraze (PiP), takže když přepnete na jinou aplikaci, video se nadále přehrává v pohyblivém plovoucím okně. Klepnutím na ikonu PiP na přehrávači na celou obrazovku vstoupíte ručně do režimu PiP; přetáhněte plovoucí okno do libovolného rohu; přiblíženým gestem změňte velikost; jedním klepnutím zobrazte základní ovládání přehrávání/pauzy/přeskočení; a klepnutím na malé tlačítko Rozbalit se vraťte do celé aplikace Evervideo.
 
 PiP funguje se všemi formáty videa, které Evervideo přehrává, včetně souborů streamovaných z cloudu a RTSP streamů, a pokračuje v běhu, zatímco je telefon zamčen.
 
 ## Další akce
 
-Prakticky každá položka obsahu na obrazovce má tlačítko Další akce (ikona tří teček "⋯"). Klepnutím otevřete kontextově citlivé menu se všemi dostupnými akcemi pro danou položku — přehrát jako další, přehrát později, přidat do playlistu, přidat do oblíbených, upravit tagy, stáhnout, sdílet, přejmenovat, přesunout atd. Dlouhé seznamy se posunují svisle, takže se dostanete na méně běžné akce bez přeplnění hlavního uživatelského rozhraní.
+Prakticky každá položka obsahu na obrazovce má tlačítko Další akce (ikona tří teček "⋯"). Klepnutím otevřete kontextově citlivé menu se všemi dostupnými akcemi pro danou položku — přehrát jako další, přehrát později, přidat do playlistu, přidat do oblíbených, stáhnout, sdílet, přejmenovat, přesunout atd. Dlouhé seznamy se posunují svisle, takže se dostanete na méně běžné akce bez přeplnění hlavního uživatelského rozhraní.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Nabídka Další akce pro Oblíbené v Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -60,10 +60,10 @@ Prakticky každá položka obsahu na obrazovce má tlačítko Další akce (ikon
 
 Horní panel nástrojů, umístěný těsně pod navigační lištou, poskytuje rychlý přístup k nejběžnějším akcím pro každou obrazovku. Gestem přejetí dolů ho lze zobrazit nebo skrýt.
 
-- **Hledat** — spustí vyhledávání v aktuální obrazovce (složka, playlist, album, žánr, knihovna nebo fronta).
-- **Pokračovat v přehrávání** — Evervideo může obnovit stav přehrávače a poslední pozici pro aktuální adresář, album, žánr nebo playlist. Tato možnost se zobrazí, když je povolena možnost **Uložit stav přehrávání** v nastavení.
+- **Vyhledat** — spustí vyhledávání v aktuální obrazovce (složka, playlist, album, žánr, knihovna nebo fronta).
+- **Pokračovat v přehrávání** — Evervideo může obnovit stav přehrávače a poslední pozici pro aktuální adresář, album, žánr nebo playlist. Tato možnost se zobrazí, když je povolena možnost **Uložit frontu přehrávání** v nastavení.
 - **Přehrát vše** — přidá všechna videa z aktuální stránky do fronty přehrávače, zachovávaje aktuální pořadí řazení.
-- **Přehrát náhodně** — přidá všechna videa z aktuální stránky do fronty přehrávače, zamíchané. Skvělé pro znovuobjevení dávno zapomenutého alba klipů.
+- **Vše náhodně** — přidá všechna videa z aktuální stránky do fronty přehrávače, zamíchané. Skvělé pro znovuobjevení dávno zapomenutého alba klipů.
 
 ## Kontextová nabídka
 
@@ -111,7 +111,7 @@ Evervideo je plně přístupné s **VoiceOver**: každá komponenta má popisný
 ### Úprava pozice stopy v playlistu s VoiceOver
 
 1. Otevřete playlist a klepněte na tlačítko **Více**.
-2. Vyberte **Přeuspořádat skladby**. Seznam přepne do režimu úprav.
+2. Vyberte **Změnit pořadí souborů**. Seznam přepne do režimu úprav.
 3. Klepněte na ikonu indikátoru přeuspořádání u názvu stopy pro zaměření.
 4. **Dvojitě klepněte** na indikátor přeuspořádání. Při druhém klepnutí neuvolňujte prst — podržte ho, dokud neuslyšíte zvuk signalizující, že je buňka připravena k přesunutí.
 5. Nyní lze buňku přesunout na novou pozici.

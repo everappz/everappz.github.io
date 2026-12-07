@@ -60,7 +60,7 @@ Počkejte, až se soubor stáhne do mezipaměti a zobrazí se obrazovka úprav.
 
 ## Úprava tagů  
 
-Na obrazovce "Editor tagů" upravte pole metadat jako Název, Interpret, Album, Rok, Komentář, Číslo stopy, Žánr.   
+Na obrazovce "Editor audio tagů" upravte pole metadat jako Název, Interpret, Album, Rok, Komentář, Číslo stopy, Žánr.   
 
 Po dokončení úprav klepněte na tlačítko "Uložit" pro uložení změn.
 
@@ -80,7 +80,7 @@ Když zavřete editor tagů, aplikace automaticky nahraje upravený audio soubor
 
 Můžete upravovat audio tagy souborů uložených **přímo na vašem zařízení** — bez jejich importu do aplikace.
 
-- **Přejděte do sekce "Místní soubory"**, poté přejděte dolů na **"Soubory na tomto zařízení."**
+- **Přejděte do sekce "Místní soubory"**, poté přejděte dolů na **"Soubory v tomto zařízení."**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Soubory na tomto zařízení" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
@@ -139,7 +139,7 @@ Aplikace používá databázi MusicBrainz — jednu z nejkomplexnějších datab
 
 ### Vyhledávání obalu alba
 
-Použijte metadata k vyhledání správného obalu alba na webu. Po nalezení uložte obrázek do **Fotek** pomocí systémové kontextové nabídky. Poté se vraťte do editoru tagů, klepněte na ikonu fotoaparátu, přejděte do **Knihovny fotografií** a vyberte uložený obrázek. Aplikace ho nastaví jako obal vašeho audio souboru. Způsob škálování obalů můžete upravit v nastavení aplikace.
+Použijte metadata k vyhledání správného obalu alba na webu. Po nalezení uložte obrázek do **Fotek** pomocí systémové kontextové nabídky. Poté se vraťte do editoru tagů, klepněte na ikonu fotoaparátu, přejděte do **Knihovna Fotek** a vyberte uložený obrázek. Aplikace ho nastaví jako obal vašeho audio souboru. Způsob škálování obalů můžete upravit v nastavení aplikace.
 
 ### Normalizace kódování
 
@@ -151,7 +151,7 @@ Vymazat všechna pole metadat souboru. Užitečné, když začínáte od nuly. K
 
 ## Nastavení editoru tagů
 
-Přejděte do **Nastavení → Editor tagů** pro přizpůsobení chování.
+Přejděte do **Nastavení → Editor audio tagů** pro přizpůsobení chování.
 
 ### Škálování obalu alba
 

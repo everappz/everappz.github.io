@@ -111,7 +111,7 @@ Dacă vă întrebați și despre aplicația **Evermusic Pro cu pictogramă roși
 **Diferențe cheie:**<br>
 - **Compatibilitate Mac.** Aplicația Mac albastră este Universal și funcționează pe **Apple Silicon și Intel Macs**. Aplicația roșie este **doar pentru Apple Silicon (M1, M2, M3, M4, M5 și ulterior)** — fără suport Intel Mac.<br>
 - **Preț.** Deoarece Evermusic Pro (roșu) omite compilarea pentru Intel Mac, prețul său din App Store este **ușor mai mic** decât achiziția Premium echivalentă din aplicația albastră.<br>
-- **Confidențialitate / analize.** Evermusic Pro (roșu) **nu colectează niciun diagnostic sau analize ale utilizatorului** — analizele sunt complet dezactivate în compilare, fără opțiune de activare. Evermusic Free albastru utilizează setările implicite de analize standard, pe care le puteți dezactiva oricând în **Setări → Analize și colectare date**.<br>
+- **Confidențialitate / analize.** Evermusic Pro (roșu) **nu colectează niciun diagnostic sau analize ale utilizatorului** — analizele sunt complet dezactivate în compilare, fără opțiune de activare. Evermusic Free albastru utilizează setările implicite de analize standard, pe care le puteți dezactiva oricând în **Setări → Analiza și colectarea datelor**.<br>
 - **Achiziție cross-app.** ID-urile de pachet diferă între albastru și roșu, astfel o achiziție Premium activată în aplicația albastră **nu deblochează aplicația roșie gratuit**, și invers. Sincronizarea achizițiilor funcționează **în cadrul aceleiași culori** — iOS albastru ↔ Mac albastru via iCloud, sau roșu automat pe toate dispozitivele sale acceptate.<br><br>
 
 **Pe care ar trebui să îl aleg?**<br>
@@ -142,15 +142,15 @@ Puteți, de asemenea, deconecta contul cloud în interiorul aplicației — cân
 
 - Deschideți secțiunea **Liste de redare** din navigarea principală.<br>
 - Atingeți **+** sau butonul **'...'** din colțul din dreapta sus și selectați **Listă de redare nouă**.<br>
-- Introduceți un nume pentru lista de redare și atingeți **Salvați** — dialogul **Adăugare melodii** apare automat.<br>
+- Introduceți un nume pentru lista de redare și atingeți **Salvați** — dialogul **Adăugați melodii** apare automat.<br>
 - Alegeți melodii din una dintre cele patru surse:<br>
   - **Bibliotecă** — melodii deja importate în biblioteca dvs. muzicală.<br>
-  - **Fișiere în această aplicație** — fișiere audio stocate în directorul Documente al aplicației.<br>
+  - **Fișiere din această aplicație** — fișiere audio stocate în directorul Documente al aplicației.<br>
   - **Fișiere pe acest iPhone / iPad / Mac** — fișiere audio situate în alte foldere pe dispozitivul dvs., în afara aplicației.<br>
   - **Conexiuni** — fișiere online stocate în servicii de stocare cloud conectate.<br>
-- Atingeți **Finalizat** pentru a salva selecția.<br><br>
+- Atingeți **OK** pentru a salva selecția.<br><br>
 
-În mod implicit, fiecare melodie poate fi adăugată la o listă de redare o singură dată. Pentru a permite melodii duplicate, activați **Setări → Bibliotecă → Liste de redare → Duplicate într-o listă de redare → Activare**. Puteți schimba ulterior ordinea melodiilor, redenumi lista de redare, edita imaginea copertei și o exportați în M3U, CSV sau TXT.<br><br>
+În mod implicit, fiecare melodie poate fi adăugată la o listă de redare o singură dată. Pentru a permite melodii duplicate, activați **Setări → Bibliotecă → Liste de redare → Dubluri într-o listă de redare → Activare**. Puteți schimba ulterior ordinea melodiilor, redenumi lista de redare, edita imaginea copertei și o exportați în M3U, CSV sau TXT.<br><br>
 
 [Citiți ghidul complet al Listelor de redare](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
@@ -164,9 +164,9 @@ Aplicația analizează fișierul listei de redare, localizează fiecare melodie 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum export o listă de redare în M3U, CSV sau TXT?" closed="true" %}}
-**Deschideți lista de redare, atingeți meniul '...', și alegeți 'Exportare listă melodii' — puteți salva rezultatul ca M3U, M3U8, CSV sau TXT.**<br><br>
+**Deschideți lista de redare, atingeți meniul '...', și alegeți 'Exportare listă' — puteți salva rezultatul ca M3U, M3U8, CSV sau TXT.**<br><br>
 
-Aceeași acțiune este disponibilă și pentru albume, artiști, genuri, lista Recente și lista Preferințe. Utilizați M3U pentru reimportarea în alți playere, CSV pentru foi de calcul și TXT pentru o copie simplă, lizibilă de om.<br><br>
+Aceeași acțiune este disponibilă și pentru albume, artiști, genuri, lista Recente și lista Favorite. Utilizați M3U pentru reimportarea în alți playere, CSV pentru foi de calcul și TXT pentru o copie simplă, lizibilă de om.<br><br>
 
 [Citiți ghidul complet](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)
 {{% /ls-details %}}
@@ -182,7 +182,7 @@ Fiecare conexiune utilizează **SDK-ul oficial sau protocolul deschis** al servi
 {{% /ls-details %}}
 
 {{% ls-details title="Cum conectez un NAS la Evermusic prin SMB?" closed="true" %}}
-**Pentru a conecta un NAS prin SMB, atingeți 'Conectare serviciu cloud' → SMB, introduceți `smb://<adresa-ip>/<folder-partajat>`, numele de utilizator și parola, apoi atingeți Finalizat.**<br><br>
+**Pentru a conecta un NAS prin SMB, atingeți 'Conectare la un serviciu de stocare în cloud' → SMB, introduceți `smb://<adresa-ip>/<folder-partajat>`, numele de utilizator și parola, apoi atingeți OK.**<br><br>
 
 Atât iPhone / iPad / Mac cât și NAS-ul trebuie să fie în aceeași rețea locală. Același flux funcționează pentru Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule și orice alt dispozitiv care expune o partajare SMB — inclusiv partajarea fișierelor Windows și macOS.<br><br>
 
@@ -190,7 +190,7 @@ Atât iPhone / iPad / Mac cât și NAS-ul trebuie să fie în aceeași rețea lo
 {{% /ls-details %}}
 
 {{% ls-details title="Cum conectez un server WebDAV la Evermusic?" closed="true" %}}
-**Pentru a conecta un server WebDAV, atingeți 'Conectare serviciu cloud' → WebDAV, introduceți URL-ul în forma `http://server` sau `https://server`, numele de utilizator și parola, apoi atingeți Finalizat.**<br><br>
+**Pentru a conecta un server WebDAV, atingeți 'Conectare la un serviciu de stocare în cloud' → WebDAV, introduceți URL-ul în forma `http://server` sau `https://server`, numele de utilizator și parola, apoi atingeți OK.**<br><br>
 
 Funcționează cu Synology WebDAV Server, QNAP, Nextcloud, ownCloud și majoritatea celorlalte implementări WebDAV. Utilizați HTTPS când serverul dvs. are un certificat valid pentru a menține traficul criptat.<br><br>
 
@@ -200,10 +200,10 @@ Funcționează cu Synology WebDAV Server, QNAP, Nextcloud, ownCloud și majorita
 {{% ls-details title="Evermusic acceptă Plex, Jellyfin, Emby, Subsonic și Navidrome?" closed="true" %}}
 **Da — Evermusic se conectează nativ la Plex Media Server, Jellyfin, Emby, Subsonic și Navidrome**, astfel încât puteți reda în flux biblioteca muzicală auto-găzduită direct din oricare dintre ele fără a expune partajarea de fișiere de bază.<br><br>
 
-- **Plex Media Server** — atingeți **Conectare serviciu cloud → Plex**, autentificați-vă cu contul Plex și alegeți un server. Serverele Plex din aceeași rețea locală sunt, de asemenea, auto-descoperite în secțiunea **Dispozitive disponibile**.<br>
-- **Jellyfin** (open-source) — atingeți **Conectare serviciu cloud → Jellyfin**, introduceți URL-ul serverului (ceva de genul `http://ip-server:8096`) și acreditările.<br>
-- **Emby** (comercial) — atingeți **Conectare serviciu cloud → Emby** și introduceți URL-ul serverului și autentificarea.<br>
-- **Subsonic și servere compatibile Subsonic** — atingeți **Conectare serviciu cloud → Subsonic**, introduceți URL-ul serverului și acreditările. Același API funcționează cu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** și **Ampache**.<br><br>
+- **Plex Media Server** — atingeți **Conectare la un serviciu de stocare în cloud → Plex**, autentificați-vă cu contul Plex și alegeți un server. Serverele Plex din aceeași rețea locală sunt, de asemenea, auto-descoperite în secțiunea **Dispozitive disponibile**.<br>
+- **Jellyfin** (open-source) — atingeți **Conectare la un serviciu de stocare în cloud → Jellyfin**, introduceți URL-ul serverului (ceva de genul `http://ip-server:8096`) și acreditările.<br>
+- **Emby** (comercial) — atingeți **Conectare la un serviciu de stocare în cloud → Emby** și introduceți URL-ul serverului și autentificarea.<br>
+- **Subsonic și servere compatibile Subsonic** — atingeți **Conectare la un serviciu de stocare în cloud → Subsonic**, introduceți URL-ul serverului și acreditările. Același API funcționează cu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** și **Ampache**.<br><br>
 
 Odată conectat, fiecare server apare alături de conturile dvs. cloud în ecranul Conexiuni. Puteți naviga după Artiști, Albume, Genuri și Liste de redare; descărca melodii pentru redare offline; le pune în coadă în playerul audio; și le trage în Biblioteca muzicală globală a Evermusic.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Odată conectat, fiecare server apare alături de conturile dvs. cloud în ecran
 {{% ls-details title="Cum transfer muzică în Evermusic de pe computerul meu?" closed="true" %}}
 **Puteți transfera muzică în Evermusic prin SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive sau prin iTunes / Finder File Sharing — orice metodă care expune fișierele dispozitivului dvs. funcționează.**<br><br>
 
-Pentru a conecta un computer folosind protocolul **SMB**, atingeți **Conectare serviciu cloud → SMB**. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul `smb://adresa-ip-computer/nume-folder-partajat`, introduceți autentificarea și parola, apoi atingeți **Finalizat**. Dacă conexiunea reușește, partajarea va apărea în secțiunea **Servicii cloud** a ecranului Conexiuni.<br><br>
+Pentru a conecta un computer folosind protocolul **SMB**, atingeți **Conectare la un serviciu de stocare în cloud → SMB**. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul `smb://adresa-ip-computer/nume-folder-partajat`, introduceți autentificarea și parola, apoi atingeți **OK**. Dacă conexiunea reușește, partajarea va apărea în secțiunea **Stocare în cloud** a ecranului Conexiuni.<br><br>
 
 [Tutorial complet: transferați fișierele de pe computer pe iPhone folosind protocolul SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Pentru **WebDAV**, toți pașii sunt aceiași, cu excepția câmpului URL — ut
 
 [Tutorial complet: cum să conectați stocarea NAS folosind WebDAV și să ascultați muzică pe iPhone sau Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS fără fir utilizând orice browser web desktop. Pentru a utiliza această funcție, dispozitivul și computerul trebuie să fie în aceeași rețea Wi-Fi. Deschideți **Conexiuni → Computer → Conectare prin Wi-Fi** și activați serverul. Apoi deschideți un browser desktop și introduceți URL-ul afișat de aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și vor apărea pe dispozitivul dvs. aproape imediat.<br><br>
+**Wi-Fi Drive** este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS fără fir utilizând orice browser web desktop. Pentru a utiliza această funcție, dispozitivul și computerul trebuie să fie în aceeași rețea Wi-Fi. Deschideți **Conexiuni → Calculator → Conectare prin Wi-Fi** și activați serverul. Apoi deschideți un browser desktop și introduceți URL-ul afișat de aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și vor apărea pe dispozitivul dvs. aproape imediat.<br><br>
 
 [Tutorial mai detaliat: cum să transferați fișiere fără fir de la un computer la un iPhone folosind WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -257,12 +257,12 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 **Deschideți ecranul playerului audio, atingeți pictograma egalizatorului, activați egalizatorul și fie alegeți un preset, fie mutați cursoarele pentru a vă construi propriul.**<br><br>
 
 - Deschideți ecranul **Playerului audio** atingând bara de redare curentă.<br>
-- Atingeți pictograma **Egalizator** de pe bara de instrumente inferioară.<br>
+- Atingeți pictograma **Egalizator audio** de pe bara de instrumente inferioară.<br>
 - Comutați butonul din colțul din dreapta sus al ecranului egalizatorului pentru a-l activa.<br>
 - Selectați unul dintre preseturile disponibile — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** și altele — sau trageți cursoarele benzii pentru a vă construi propriul preset.<br>
 - Atingeți **Salvați** pentru a stoca un preset personalizat sub orice nume doriți.<br><br>
 
-Evermusic acceptă un egalizator cu 10 benzi cu câștig reglabil per bandă și un control al volumului principal. Dacă întâmpinați probleme de compatibilitate cu egalizatorul și crossfade-ul împreună pe iOS 17.0–17.6, comutați procesorul audio la **CoreAudio** în **Setări → Player audio → General**. Egalizatorul este disponibil și pe **CarPlay** și în timpul redării **AirPlay / Chromecast** (cu limitările acelor căi de ieșire).<br><br>
+Evermusic acceptă un egalizator cu 10 benzi cu câștig reglabil per bandă și un control al volumului principal. Pe iPhone și iPad cu iOS 17.0–17.6, egalizatorul și crossfade-ul nu pot fi utilizate în același timp din cauza unei probleme cunoscute a iOS: activarea unuia îl dezactivează pe celălalt. Egalizatorul în sine funcționează cu ambele motoare de redare (**Setări → Player audio → General → Motor de redare**). Egalizatorul este disponibil și pe **CarPlay** și în timpul redării **AirPlay / Chromecast** (cu limitările acelor căi de ieșire).<br><br>
 
 [Tutorial complet: cum să utilizați egalizatorul audio pe iPhone, iPad, Mac cu Evermusic și Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,25 +270,25 @@ Evermusic acceptă un egalizator cu 10 benzi cu câștig reglabil per bandă și
 {{% ls-details title="Evermusic acceptă redarea gapless?" closed="true" %}}
 **Da — Evermusic acceptă redarea gapless adevărată**, ideală pentru muzică clasică, înregistrări live, mixuri DJ și albume conceptuale.<br><br>
 
-Activați în **Setări → Player audio → Redare gapless**. Dacă întâmpinați probleme, comutați procesorul audio la **CoreAudio** în **Setări → Player audio → General**, deoarece gapless se comportă diferit între backend-urile AVFoundation și CoreAudio. Rețineți că gapless nu poate fi utilizat împreună cu crossfade — alegeți oricare se potrivește albumului pe care îl ascultați.
+Activați în **Setări → Player audio → Redare fără pauze**. Redarea fără pauze funcționează doar cu motorul de redare **Efecte sonore** (**Setări → Player audio → General**); când o activați, aplicația comută automat la Efecte sonore. Rețineți că gapless nu poate fi utilizat împreună cu crossfade — alegeți oricare se potrivește albumului pe care îl ascultați.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic acceptă redarea crossfade?" closed="true" %}}
 **Da — Evermusic acceptă redarea crossfade** astfel încât melodia următoare începe să se suprapună înainte ca cea curentă să se termine.<br><br>
 
-Deschideți **Setări → Player audio → Redare crossfade** și alegeți câte secunde de suprapunere doriți. Crossfade nu este disponibil pentru ieșirea AirPlay sau Google Chromecast. Dacă crossfade-ul și egalizatorul nu funcționează împreună pe iOS 17.0–17.6, comutați procesorul audio la **CoreAudio**.
+Deschideți **Setări → Player audio → Redare cu estompare încrucișată** și alegeți câte secunde de suprapunere doriți. Crossfade nu este disponibil pentru ieșirea AirPlay sau Google Chromecast. Crossfade funcționează doar cu motorul de redare **Standard**, așa că activarea lui comută motorul la Standard. Pe iPhone și iPad cu iOS 17.0–17.6, crossfade-ul și egalizatorul nu pot fi utilizate în același timp.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum schimb viteza de redare în Evermusic?" closed="true" %}}
 **Deschideți playerul audio, atingeți controlul vitezei și trageți cursorul — sau utilizați cursorul precis pentru ajustări fine în pași de 0,05×.**<br><br>
 
-Puteți, de asemenea, schimba viteza implicită în **Setări → Player audio → Viteză de redare**. Pentru viteze mai mari, comutați **Algoritmul de ton audio** la **Spectral** sau **Varispeed** pentru a alege caracterul sonor preferat.
+Puteți, de asemenea, schimba viteza implicită în **Setări → Player audio → Viteză de redare**. Pentru viteze mai mari, comutați **Algoritm de modificare a înălțimii tonului** la **Spectral** sau **Varispeed** pentru a alege caracterul sonor preferat.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum setez un cronometru de somn în Evermusic?" closed="true" %}}
 **Deschideți Setări → Player audio → Cronometru de somn, activați-l și alegeți cât timp doriți să cânte muzica înainte de oprire.**<br><br>
 
-Puteți, de asemenea, activa butonul **Cronometru de somn** direct pe ecranul playerului audio adăugându-l prin **Setări → Player audio → Personalizare → Acțiuni ecran principal**. Atingeți pictograma de configurare din colțul din dreapta sus al ecranului Cronometru de somn pentru a activa ajustări precise minut cu minut.
+Puteți, de asemenea, activa butonul **Temporizator de somn** direct pe ecranul playerului audio adăugându-l prin **Setări → Player audio → Personalizare → Acțiuni pe ecranul principal**. Atingeți pictograma de configurare din colțul din dreapta sus al ecranului Cronometru de somn pentru a activa ajustări precise minut cu minut.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum activez modul offline în Evermusic?" closed="true" %}}
@@ -298,8 +298,8 @@ Puteți, de asemenea, activa butonul **Cronometru de somn** direct pe ecranul pl
 - **Navigați** la folderul de muzică.<br>
 - Atingeți **'...'** lângă numele folderului și alegeți **Activare modul offline**.<br>
 - Folderul apare în **Fișiere locale → Foldere offline**.<br>
-- Configurați frecvența de scanare în **Setări → Manager fișiere → Foldere offline → Interval de timp**.<br>
-- Pentru a sincroniza manual, deschideți **Setări → Manager fișiere → Foldere offline → Foldere offline sincronizate**, atingeți **'...'** și selectați **Pornire sincronizare**.<br><br>
+- Configurați frecvența de scanare în **Setări → Gestionare fișiere → Interval de sincronizare pentru folderele offline**.<br>
+- Pentru a sincroniza manual, deschideți **Setări → Gestionare fișiere → Foldere offline → Foldere offline sincronizate**, atingeți **'...'** și selectați **Pornire sincronizare**.<br><br>
 
 [Citiți mai mult](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -321,7 +321,7 @@ Puteți, de asemenea, activa butonul **Cronometru de somn** direct pe ecranul pl
 - Atingeți caseta de selectare **Mod offline** de sub copertă.<br>
 - Colecția descărcată apare în secțiunea **Muzică offline** a bibliotecii muzicale, iar orice melodii nou adăugate sunt descărcate automat.<br><br>
 
-Puteți configura viteza de descărcare, sarcinile paralele, tipul de rețea (doar Wi-Fi sau Wi-Fi + Date mobile) și transferurile în fundal în **Setări → Manager fișiere**.<br><br>
+Puteți configura viteza de descărcare, sarcinile paralele, tipul de rețea (doar Wi-Fi sau Wi-Fi + Date mobile) și transferurile în fundal în **Setări → Gestionare fișiere**.<br><br>
 
 [Citiți ghidul pentru modul offline](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
 
@@ -336,21 +336,21 @@ Conținutul offline se află în **Fișiere locale** și continuă să funcțion
 {{% /ls-details %}}
 
 {{% ls-details title="Cum redau muzică stocată local pe iPhone sau Mac?" closed="true" %}}
-**Deschideți Fișiere locale, derulați până la 'Fișiere pe acest iPhone' (sau 'Fișiere pe acest Mac'), atingeți 'Deschidere fișiere...' sau 'Deschidere folder...' și alegeți fișierele audio sau folderul pe care doriți să le redați.**<br><br>
+**Deschideți Fișiere locale, derulați până la 'Fișiere pe acest iPhone' (sau 'Fișiere pe acest Mac'), atingeți 'Deschideți fișierele...' sau 'Deschideți un folder...' și alegeți fișierele audio sau folderul pe care doriți să le redați.**<br><br>
 
 Aplicația scanează selecția, adaugă fișierele la coada playerului și le redă direct din locația lor originală — fără a fi necesară copierea.<br><br>
 
-**Adăugați un folder la favorite pentru acces rapid:** deschideți **Fișiere locale → Acces rapid → Preferințe**, atingeți **'...' → Adăugare folder**, apoi alegeți folderul. Acesta apare în **Fișiere favorite** astfel încât să nu trebuiască să repetați selecția de fiecare dată.<br><br>
+**Adăugați un folder la favorite pentru acces rapid:** deschideți **Fișiere locale → Acces rapid → Favorite**, atingeți **'...' → Adăugați folder**, apoi alegeți folderul. Acesta apare în **Fișiere favorite** astfel încât să nu trebuiască să repetați selecția de fiecare dată.<br><br>
 
-**Importați fișiere locale în biblioteca muzicală:** deschideți **Bibliotecă muzicală**, atingeți **'...' → +** (Adăugare muzică), alegeți **Fișiere locale → Fișiere pe acest iPhone → Deschidere fișiere...** și confirmați. Cititorul de metadate le organizează după artist, album, gen și compozitor.<br><br>
+**Importați fișiere locale în biblioteca muzicală:** deschideți **Bibliotecă**, atingeți **'...' → +** (Adăugare muzică), alegeți **Fișiere locale → Fișiere pe acest iPhone → Deschideți fișierele...** și confirmați. Cititorul de metadate le organizează după artist, album, gen și compozitor.<br><br>
 
-**Adăugați fișiere locale la o listă de redare:** deschideți **Liste de redare**, atingeți **'...' → +** (Listă de redare nouă), denumiți-o, apoi pe ecranul **Adăugare melodii** alegeți **Fișiere locale → Fișiere pe acest iPhone → Deschidere fișiere...**.<br><br>
+**Adăugați fișiere locale la o listă de redare:** deschideți **Liste de redare**, atingeți **'...' → +** (Listă de redare nouă), denumiți-o, apoi pe ecranul **Adăugați melodii** alegeți **Fișiere locale → Fișiere pe acest iPhone → Deschideți fișierele...**.<br><br>
 
 [Citiți mai mult](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Cum import muzică din iTunes sau Apple Music în Evermusic?" closed="true" %}}
-**Deschideți Bibliotecă muzicală → Muzică iTunes pentru a naviga în biblioteca locală Apple Music / iTunes.**<br><br>
+**Deschideți Bibliotecă → Muzică iTunes pentru a naviga în biblioteca locală Apple Music / iTunes.**<br><br>
 
 Melodiile transmise în flux de Apple Music protejate prin DRM nu pot fi importate din cauza restricțiilor Apple; pot fi copiate doar fișierele pe care le dețineți (cumpărate din iTunes Store, copiate de pe CD-uri sau adăugate din propria colecție). Pentru a exporta colecții complete în Fișiere locale, este necesar Premium.<br><br>
 
@@ -358,20 +358,20 @@ Melodiile transmise în flux de Apple Music protejate prin DRM nu pot fi importa
 {{% /ls-details %}}
 
 {{% ls-details title="Cum reiau o listă de redare sau un album de unde am rămas?" closed="true" %}}
-**Activați Salvare stare player audio în Setări → Player audio → General, apoi atingeți Continuare redare din partea de sus a oricărei liste de redare sau album pentru a relua din poziția exactă unde ați rămas.**<br><br>
+**Activați Salvare coadă de redare în Setări → Player audio → General, apoi atingeți Continuați redarea din partea de sus a oricărei liste de redare sau album pentru a relua din poziția exactă unde ați rămas.**<br><br>
 
-Mai întâi, asigurați-vă că **Salvare stare player audio** este activat în **Setări → Player audio → General**. Poate doriți, de asemenea, să activați **Salvare poziție de redare** astfel încât poziția în fiecare melodie individuală să fie reținută. Cu ambele opțiuni activate, când treceți la o altă listă de redare, album, artist, gen sau folder și reveniți, veți vedea patru acțiuni pe bara de instrumente superioară sub coperta albumului: **Căutare**, **Continuare redare**, **Redare toate** și **Redare aleatorie**.<br><br>
+Mai întâi, asigurați-vă că **Salvare coadă de redare** este activat în **Setări → Player audio → General**. Poate doriți, de asemenea, să activați **Salvați poziția de redare** astfel încât poziția în fiecare melodie individuală să fie reținută. Cu ambele opțiuni activate, când treceți la o altă listă de redare, album, artist, gen sau folder și reveniți, veți vedea patru acțiuni pe bara de instrumente superioară sub coperta albumului: **Căutați**, **Continuați redarea**, **Redare toate** și **Amestecați tot**.<br><br>
 
-Atingeți **Continuare redare** pentru a relua lista de redare din ultima stare salvată și poziția media. Dacă doriți să restaurați redarea pentru un fișier individual mai degrabă decât o întreagă colecție, atingeți acel fișier specific — va începe la secunda exactă unde ați oprit, inclusiv discul, melodia și poziția capitolului corecte pentru albume multi-disc și cărți audio.
+Atingeți **Continuați redarea** pentru a relua lista de redare din ultima stare salvată și poziția media. Dacă doriți să restaurați redarea pentru un fișier individual mai degrabă decât o întreagă colecție, atingeți acel fișier specific — va începe la secunda exactă unde ați oprit, inclusiv discul, melodia și poziția capitolului corecte pentru albume multi-disc și cărți audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum vizualizez versuri în Evermusic?" closed="true" %}}
-**Deschideți playerul audio pe ecran complet, atingeți '...' → Vizualizare comentarii, apoi glisați pentru a comuta între modurile Comentarii, Versuri integrate și Fișier LRC.**<br><br>
+**Deschideți playerul audio pe ecran complet, atingeți '...' → Versuri, apoi glisați pentru a comuta între modurile Comentarii, Versuri integrate și Fișier LRC.**<br><br>
 
 1. Porniți redarea unei melodii.<br>
 2. Deschideți playerul audio pe ecran complet.<br>
 3. Atingeți **'...'** din colțul din dreapta sus.<br>
-4. Alegeți **Vizualizare comentarii**.<br>
+4. Alegeți **Versuri**.<br>
 5. Glisați la dreapta pentru a comuta între modurile **Comentarii**, **Versuri integrate** și **Fișier LRC**.<br><br>
 
 **Moduri:**<br>
@@ -385,11 +385,11 @@ Atingeți **Continuare redare** pentru a relua lista de redare din ultima stare 
 {{% ls-details title="Evermusic acceptă Apple CarPlay?" closed="true" %}}
 **Da — Evermusic acceptă complet Apple CarPlay.** Puteți naviga în biblioteca muzicală, reda fișiere locale sau offline, vă conecta la stocarea cloud și controla redarea direct de pe ecranul de infotainment al mașinii.<br><br>
 
-Interfața CarPlay include file dedicate pentru **Bibliotecă**, **Conexiuni**, **Fișiere locale** și **Setări**, oferindu-vă control deplin asupra muzicii în drum. Comenzile de redare — redare / pauză, următoarea / anterioara, **aleatoriu**, **repetare**, gestionarea cozii și **egalizatorul audio** — sunt disponibile direct de pe ecranul CarPlay, astfel încât să nu fie nevoie să atingeți telefonul în timp ce conduceți.<br><br>
+Interfața CarPlay include file dedicate pentru **Bibliotecă**, **Conexiuni**, **Fișiere locale** și **Setări**, oferindu-vă control deplin asupra muzicii în drum. Comenzile de redare — redare / pauză, următoarea / anterioara, **amestecare**, **repetare**, gestionarea cozii și **egalizatorul audio** — sunt disponibile direct de pe ecranul CarPlay, astfel încât să nu fie nevoie să atingeți telefonul în timp ce conduceți.<br><br>
 
 Pentru a utiliza CarPlay, asigurați-vă că Siri este activat pe iPhone, apoi conectați iPhone-ul la vehicul prin **USB sau CarPlay wireless**. Odată ce mașina afișează ecranul principal CarPlay, atingeți pictograma Evermusic pentru a lansa aplicația.<br><br>
 
-Puteți regla fin experiența CarPlay în **Setări → CarPlay** — setați opțiuni de sortare pentru toate listele CarPlay, alegeți dacă să utilizați paginarea pe ecranul CarPlay, schimbați culoarea gradientului pictogramelor meniului, activați sau dezactivați imaginile pentru încărcare mai rapidă pe biblioteci mari și activați **Pauză redare la conectare** pentru a evita sunetul puternic brusc în momentul în care iPhone-ul se conectează la mașină.<br><br>
+Puteți regla fin experiența CarPlay în **Setări → CarPlay** — setați opțiuni de sortare pentru toate listele CarPlay, alegeți dacă să utilizați paginarea pe ecranul CarPlay, schimbați schema de culori, activați sau dezactivați imaginile pentru încărcare mai rapidă pe biblioteci mari. Pentru a evita sunetul puternic brusc în momentul în care iPhone-ul se conectează la mașină, lăsați **Setări → Player audio → General → Reluare la conectarea unui dispozitiv** dezactivat (implicit), astfel încât redarea să nu se reia automat.<br><br>
 
 [Citiți ghidul complet](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,13 +397,13 @@ Puteți regla fin experiența CarPlay în **Setări → CarPlay** — setați op
 {{% ls-details title="Cum transmit muzică din Evermusic pe Google Chromecast sau AirPlay?" closed="true" %}}
 **Pe iPhone sau iPad, deschideți playerul audio, atingeți pictograma AirPlay sau Chromecast și alegeți difuzorul sau televizorul din listă.**<br><br>
 
-Atât AirPlay cât și Google Chromecast sunt acceptate pe iOS. Butoanele pot fi adăugate pe ecranul principal al playerului prin **Setări → Player audio → Personalizare → Acțiuni ecran principal**. Crossfade nu este disponibil la transmiterea în flux pe AirPlay sau Chromecast. AirPlay funcționează, de asemenea, nativ pe macOS prin controalele sistemului.
+Atât AirPlay cât și Google Chromecast sunt acceptate pe iOS. Butoanele pot fi adăugate pe ecranul principal al playerului prin **Setări → Player audio → Personalizare → Acțiuni pe ecranul principal**. Crossfade nu este disponibil la transmiterea în flux pe AirPlay sau Chromecast. AirPlay funcționează, de asemenea, nativ pe macOS prin controalele sistemului.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum activez widget-urile Evermusic pe ecranul principal sau ecranul de blocare al iPhone-ului?" closed="true" %}}
 **Activați actualizările widget-urilor în Setări → Widget-uri, apoi apăsați lung pe ecranul principal sau ecranul de blocare, atingeți '+', căutați 'Evermusic' și alegeți o dimensiune de widget.**<br><br>
 
-Widget-ul afișează melodia redată în prezent cu coperta și comenzile de bază. Deoarece actualizările widget-urilor utilizează o cantitate mică de energie, butonul **Activare widget-uri** este dezactivat implicit — activați-l doar dacă utilizați activ widget-urile. Consultați [ghidul de navigare](/docs/guide/evermusic/evermusic-guide-navigation/) pentru mai multe informații despre integrarea cu ecranul principal și ecranul de blocare.
+Widget-ul afișează melodia redată în prezent cu coperta și comenzile de bază. Deoarece actualizările widget-urilor utilizează o cantitate mică de energie, butonul **Activare widgeturi** este dezactivat implicit — activați-l doar dacă utilizați activ widget-urile. Consultați [ghidul de navigare](/docs/guide/evermusic/evermusic-guide-navigation/) pentru mai multe informații despre integrarea cu ecranul principal și ecranul de blocare.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum editez etichetele MP3 în Evermusic?" closed="true" %}}
@@ -415,7 +415,7 @@ Puteți regla fin editorul în **Setări → Editor etichete audio** — inclusi
 {{% ls-details title="Cum remediez copertele de album lipsă în Evermusic?" closed="true" %}}
 **Deschideți Setări → Bibliotecă → Coperte album, activați 'Încărcare coperte album pentru fișiere online' și 'Căutare în folder', apoi alegeți o calitate mai mare a copertei dacă este necesar — aplicația va extrage arta integrată din fișierele dvs. cloud și va utiliza imagini JPEG / PNG stocate lângă fișierele audio când nu există copertă integrată.**<br><br>
 
-Puteți, de asemenea, alege calitatea copertei albumului și atingeți **Ștergere toate** pentru a șterge memoria cache a copertelor și a forța o reîmprospătare. Pentru a înlocui manual o copertă specifică, atingeți **'...' → Editare imagine** pe album, lista de redare sau melodie și alegeți o nouă imagine din fototeca dvs., aplicația Fișiere sau unul dintre serviciile cloud conectate. Pentru un control mai profund asupra artei stocate în interiorul fișierului audio în sine, utilizați **Editați etichetele audio** sau aplicația noastră companion **Evertag**.
+Puteți, de asemenea, alege calitatea copertei albumului și atingeți **Ștergeți tot** pentru a șterge memoria cache a copertelor și a forța o reîmprospătare. Pentru a înlocui manual o copertă specifică, atingeți **'...' → Editare imagine** pe album, lista de redare sau melodie și alegeți o nouă imagine din fototeca dvs., aplicația Fișiere sau unul dintre serviciile cloud conectate. Pentru un control mai profund asupra artei stocate în interiorul fișierului audio în sine, utilizați **Editați etichetele audio** sau aplicația noastră companion **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum evaluez melodii în Evermusic?" closed="true" %}}
@@ -425,25 +425,25 @@ Puteți sorta albume, liste de redare și biblioteca muzicală după evaluare, a
 {{% /ls-details %}}
 
 {{% ls-details title="Cum adaug o melodie la favorite în Evermusic?" closed="true" %}}
-**Atingeți '...' pe orice melodie și alegeți Adăugare la Preferințe — preferințele apar în Bibliotecă muzicală → Preferințe și, opțional, în Fișiere locale → Preferințe.**<br><br>
+**Atingeți '...' pe orice melodie și alegeți Adăugați la favorite — preferințele apar în Bibliotecă muzicală → Favorite și, opțional, în Fișiere locale → Favorite.**<br><br>
 
-Activați **Editare simultană** în **Setări → Bibliotecă → Preferințe** pentru a oglindi preferințele între biblioteca muzicală și secțiunea fișiere. Versiunea gratuită este limitată la 100 de favorite; Premium elimină limita. Puteți, de asemenea, exporta lista de favorite în M3U, CSV sau TXT pentru copie de rezervă.
+Activați **Editare simultană** în **Setări → Bibliotecă → Favorite** pentru a oglindi preferințele între biblioteca muzicală și secțiunea fișiere. Versiunea gratuită este limitată la 100 de favorite; Premium elimină limita. Puteți, de asemenea, exporta lista de favorite în M3U, CSV sau TXT pentru copie de rezervă.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum vizualizez melodiile redate recent?" closed="true" %}}
 **Deschideți Bibliotecă muzicală → Recente pentru a vedea o listă a fiecărei melodii pe care ați redat-o recent; puteți șterge lista sau o puteți exporta în M3U, CSV sau TXT.**<br><br>
 
-Schimbați numărul de intrări pe care lista le păstrează prin **Setări → Bibliotecă → Recente → Modificare dimensiune listă**. Utilizați **Ștergere listă** pentru a șterge istoricul dacă doriți un nou început sau **Exportare listă melodii** pentru a păstra o arhivă a istoricului de ascultare.
+Schimbați numărul de intrări pe care lista le păstrează prin **Setări → Bibliotecă → Recente → Numărul de articole din listă**. Utilizați **Ștergere listă** pentru a șterge istoricul dacă doriți un nou început sau **Exportare listă** pentru a păstra o arhivă a istoricului de ascultare.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum șterg o melodie din Evermusic fără a o șterge din stocarea cloud?" closed="true" %}}
-**Pe orice melodie, atingeți '...' → Ștergere din biblioteca muzicală — aceasta elimină melodia din baza de date a bibliotecii dvs., dar lasă fișierul neatins în stocarea cloud și în Fișierele locale.**<br><br>
+**Pe orice melodie, atingeți '...' → Ștergeți din bibliotecă — aceasta elimină melodia din baza de date a bibliotecii dvs., dar lasă fișierul neatins în stocarea cloud și în Fișierele locale.**<br><br>
 
-Pentru a elimina și fișierul din cloud sau dispozitivul local, alegeți în schimb **Ștergere din serviciul cloud** sau **Ștergere fișier**. Aceste acțiuni nu pot fi anulate, deci fiți atent când aveți mai multe fișiere selectate.
+Pentru a elimina și fișierul din cloud sau dispozitivul local, alegeți în schimb **Ștergeți din stocarea în cloud** sau **Ștergere fișier**. Aceste acțiuni nu pot fi anulate, deci fiți atent când aveți mai multe fișiere selectate.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum fac o copie de rezervă și restaurez biblioteca muzicală din Evermusic?" closed="true" %}}
-**Deschideți Setări → Copie de rezervă și restaurare, selectați ce să includeți (Bază de date, Coperte album, Setări), atingeți 'Copiere de rezervă date aplicație' și salvați fișierul de copie de rezervă — deschideți-l pe alt dispozitiv pentru a restaura.**<br><br>
+**Deschideți Setări → Backup și restaurare, selectați ce să includeți (Bază de date, Coperți de album, Setări), atingeți 'Copiere de rezervă date aplicație' și salvați fișierul de copie de rezervă — deschideți-l pe alt dispozitiv pentru a restaura.**<br><br>
 
 Copia de rezervă conține intrările bibliotecii muzicale, listele de redare, evaluările, preferințele, setările și memoria cache a copertelor de album. Nu include fișierele audio descărcate offline, pentru a menține dimensiunea fișierului gestionabilă. Mutați fișierul de copie de rezervă pe noul dispozitiv via iCloud Drive, AirDrop sau orice serviciu cloud conectat, apoi deschideți-l în Evermusic pentru a aplica.<br><br>
 
@@ -463,7 +463,7 @@ Achizițiile unice pe viață nu sunt abonamente și nu trebuie anulate. Pentru 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum protejez Evermusic cu un cod de acces?" closed="true" %}}
-**Deschideți Setări → Cod de acces, atingeți Activare și alegeți un cod de 4 cifre — vi se va solicita să îl introduceți de fiecare dată când aplicația pornește.**<br><br>
+**Deschideți Setări → Cod de acces, atingeți Activare cod de acces și alegeți un cod de 4 cifre — vi se va solicita să îl introduceți de fiecare dată când aplicația pornește.**<br><br>
 
 Evermusic utilizează un cod numeric fix de 4 cifre. Codul de acces împiedică oricine cu acces la dispozitivul dvs. să deschidă Evermusic și să navigheze conturile dvs. cloud conectate, fișierele descărcate și biblioteca. Combinați-l cu iOS Face ID / Touch ID pe dispozitiv pentru protecție suplimentară.
 {{% /ls-details %}}
@@ -471,19 +471,19 @@ Evermusic utilizează un cod numeric fix de 4 cifre. Codul de acces împiedică 
 {{% ls-details title="Cum activez modul întunecat în Evermusic?" closed="true" %}}
 **Deschideți Setări → Personalizare → Schemă de culori, apoi alegeți Întunecat, Luminos sau Implicit (care urmează aspectul sistemului).**<br><br>
 
-Puteți, de asemenea, alege pictograme alternative ale aplicației în **Setări → Personalizare → Pictogramă aplicație** (Premium) și alegeți o copertă de album neclară ca fundal al aplicației sub **Stil fundal**.
+Puteți, de asemenea, alege pictograme alternative ale aplicației în **Setări → Personalizare → Pictogramă aplicație** (Premium) și alegeți o copertă de album neclară ca fundal al aplicației sub **Stil de fundal**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum eliberez spațiul de stocare utilizat de Evermusic?" closed="true" %}}
-**Deschideți Setări → Manager fișiere → Ștergere fișiere temporare și Setări → Bibliotecă → Coperte album → Ștergere toate pentru a șterge memoriile cache; utilizați Fișierele locale pentru a șterge muzica descărcată de care nu mai aveți nevoie.**<br><br>
+**Deschideți Setări → Gestionare fișiere → Fișiere temporare → Ștergeți tot și Setări → Bibliotecă → Coperți de album → Ștergeți tot pentru a șterge memoriile cache; utilizați Fișierele locale pentru a șterge muzica descărcată de care nu mai aveți nevoie.**<br><br>
 
-Puteți, de asemenea, elimina foldere offline individuale în **Setări → Manager fișiere → Foldere offline sincronizate → '...' → Dezactivare mod offline**, care șterge copiile locale. Conținutul doar în flux nu utilizează stocare deloc.
+Puteți, de asemenea, elimina foldere offline individuale în **Setări → Gestionare fișiere → Foldere offline sincronizate → '...' → Dezactivare mod offline**, care șterge copiile locale. Conținutul doar în flux nu utilizează stocare deloc.
 {{% /ls-details %}}
 
 {{% ls-details title="De ce nu se sincronizează muzica din cloud în Evermusic?" closed="true" %}}
-**Majoritatea problemelor de sincronizare sunt cauzate de un token de autentificare expirat, aplicație în fundal sau fără conexiune activă la internet — deschideți Conexiuni, reautorizați serviciul, apoi rulați sincronizarea manual din Setări → Bibliotecă → Sincronizare online.**<br><br>
+**Majoritatea problemelor de sincronizare sunt cauzate de un token de autentificare expirat, aplicație în fundal sau fără conexiune activă la internet — deschideți Conexiuni, reautorizați serviciul, apoi rulați sincronizarea manual din Setări → Bibliotecă → Scanare a stocării în cloud.**<br><br>
 
-Sincronizarea online rulează numai când aplicația este în prim plan, deci sincronizarea unei biblioteci mari poate dura ceva timp. Pentru a accelera, păstrați Evermusic deschis, conectați dispozitivul la alimentare și activați **Setări → Ecran → Mereu activ**. Pentru biblioteci foarte mari, rulați sincronizarea pe versiunea desktop a aplicației și transferați rezultatul pe iOS utilizând **Copie de rezervă și restaurare**.
+Sincronizarea online rulează numai când aplicația este în prim plan, deci sincronizarea unei biblioteci mari poate dura ceva timp. Pentru a accelera, păstrați Evermusic deschis, conectați dispozitivul la alimentare și activați **Setări → Fereastră → Prevenire blocare ecran**. Pentru biblioteci foarte mari, rulați sincronizarea pe versiunea desktop a aplicației și transferați rezultatul pe iOS utilizând **Backup și restaurare**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum contactez suportul Evermusic?" closed="true" %}}
@@ -501,23 +501,23 @@ Căutarea este locală și funcționează complet offline față de baza de date
 {{% ls-details title="Pot reda cărți audio sau podcasturi cu Evermusic?" closed="true" %}}
 **Da — Evermusic redă orice fișier de carte audio sau podcast din stocarea dvs. într-un format acceptat (MP3, M4A, M4B, AAC, WAV, AIFF și altele), cu marcaje, viteză variabilă de redare și un cronometru de somn pentru ascultarea la culcare.**<br><br>
 
-Utilizați **Marcaje** pentru a marca poziții interesante, activați **Salvare poziție de redare** în **Setări → Player audio → General** astfel că aplicația să rețină unde ați oprit și adăugați **Viteză de redare** pe ecranul principal al playerului pentru control rapid de 1,25× / 1,5× / 2×. Capitolele lungi ale cărților audio și fișierele `.m4b` cu markere de capitole sunt acceptate complet.
+Utilizați **Marcaje** pentru a marca poziții interesante, activați **Salvați poziția de redare** în **Setări → Player audio → General** astfel că aplicația să rețină unde ați oprit și adăugați **Viteză** pe ecranul principal al playerului pentru control rapid de 1,25× / 1,5× / 2×. Capitolele lungi ale cărților audio și fișierele `.m4b` cu markere de capitole sunt acceptate complet.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum marchez o poziție specifică într-o melodie sau carte audio?" closed="true" %}}
 **Deschideți playerul audio și atingeți butonul Adăugare marcaj pentru a salva poziția curentă de redare — marcajele apar în meniul '...' al melodiei sub Marcaje.**<br><br>
 
-Activați acțiunea **Adăugare marcaj** în **Setări → Player audio → Personalizare → Acțiuni ecran principal** pentru a pune butonul direct pe player. Marcajele sunt stocate per-melodie și persistă între sesiuni, ceea ce le face ideale pentru cărți audio, prelegeri și mixuri DJ lungi.
+Activați acțiunea **Adăugare marcaj** în **Setări → Player audio → Personalizare → Acțiuni pe ecranul principal** pentru a pune butonul direct pe player. Marcajele sunt stocate per-melodie și persistă între sesiuni, ceea ce le face ideale pentru cărți audio, prelegeri și mixuri DJ lungi.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic funcționează cu căști Bluetooth, AirPods și DAC-uri externe?" closed="true" %}}
 **Da — Evermusic redă prin orice ieșire audio pe care iPhone-ul, iPad-ul sau Mac-ul dvs. o poate utiliza: difuzoare integrate, căști cu fir, dispozitive Bluetooth (AirPods, Beats, Sony, Bose etc.) și DAC-uri USB / Lightning.**<br><br>
 
-Pentru ieșire Hi-Res la un DAC extern, comutați procesorul audio la **CoreAudio** în **Setări → Player audio → General** și alegeți **Rata de eșantionare a ieșirii audio** și numărul de canale corespunzătoare. Comenzile de pe tija AirPods (redare/pauză, urmă/anterioară) funcționează conform așteptărilor, iar comenzile de pe ecranul de blocare pot fi personalizate în **Setări → Player audio → Personalizare → Comenzi de redare pe ecranul de blocare**.
+Pentru ieșire Hi-Res la un DAC extern, comutați motorul de redare la **Efecte sonore** în **Setări → Player audio → General** și alegeți **Rata de eșantionare a ieșirii audio** și numărul de canale corespunzătoare. Comenzile de pe tija AirPods (redare/pauză, urmă/anterioară) funcționează conform așteptărilor, iar comenzile de pe ecranul de blocare pot fi personalizate în **Setări → Player audio → Personalizare → Controale de redare pe ecranul de blocare**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum folosesc un stick USB sau card SD cu Evermusic pe iPhone sau iPad?" closed="true" %}}
-**Conectați unitatea la iPhone sau iPad prin adaptorul Lightning-la-USB sau USB-C, apoi în Evermusic deschideți Fișiere locale → Fișiere pe acest iPhone → Deschidere folder, navigați la unitate și alegeți folderul de muzică.**<br><br>
+**Conectați unitatea la iPhone sau iPad prin adaptorul Lightning-la-USB sau USB-C, apoi în Evermusic deschideți Fișiere locale → Fișiere pe acest iPhone → Deschideți un folder..., navigați la unitate și alegeți folderul de muzică.**<br><br>
 
 Aplicația redă fișierele direct de pe unitate fără a le copia în stocarea internă, ceea ce este util pentru biblioteci lossless foarte mari. Puteți, de asemenea, importa melodii în biblioteca muzicală sau le adăuga la liste de redare în același mod. Consultați instrucțiunile complete pas cu pas în [Cum să conectați un stick USB la iPhone și să ascultați muzică](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

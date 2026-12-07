@@ -1,7 +1,7 @@
 ---
 title: "A Flacbox elérte az 1 millió letöltést: Hi-Res hangzás"
 date: 2023-09-06
-description: "A Flacbox elérte az 1 millió globális letöltést. Fedezd fel a funkciókat, amelyek a legjobb hi-res audio lejátszóvá teszik iPhone-ra, iPadre és Macre — FLAC, DSD, APE, hangszínszabályzó és offline lejátszás."
+description: "A Flacbox elérte az 1 millió globális letöltést. Fedezze fel a funkciókat, amelyek a legjobb hi-res audio lejátszóvá teszik iPhone-ra, iPadre és Macre — FLAC, DSD, APE, hangszínszabályzó és offline lejátszás."
 keywords: ["Flacbox zenelejátszó", "hi-res audio iOS", "veszteségmentes zenei alkalmazás", "DSD FLAC APE lejátszó", "offline FLAC zene", "Flacbox letöltési mérföldkő", "kiváló minőségű audio iPhone", "Everappz audio alkalmazások", "CUE lejátszási lista lejátszó", "1 millió letöltés", "legjobb FLAC lejátszó iOS", "hi-res zenelejátszó Mac"]
 tags: ["Flacbox", "veszteségmentes", "hi-res audio", "zenelejátszó", "audio", "mérföldkő", "iOS alkalmazások", "Újdonságok"]
 cascade:
@@ -18,13 +18,13 @@ authors:
 
 A **Flacbox** hivatalosan átlépte az **1 millió letöltést** világszerte. Ez a mérföldkő egy növekvő közösséget tükröz, amelynek tagjai értékelik a nagy felbontású, veszteségmentes hangzást iOS-en és Macen.
 
-Köszönet minden felhasználónak, aki visszajelzést küldött, hibákat jelentett és funkciókat javasolt. Hozzájárulásaitok közvetlenül alakítják a Flacbox fejlődését.
+Köszönet minden felhasználónak, aki visszajelzést küldött, hibákat jelentett és funkciókat javasolt. Hozzájárulásaik közvetlenül alakítják a Flacbox fejlődését.
 
 ## Mi teszi a Flacboxot a legjobb Hi-Res lejátszóvá
 
 ### Veszteségmentes audio formátum támogatás
 
-A Flacbox pontosan úgy játssza le a zenédet, ahogy felvették. Támogatott formátumok:
+A Flacbox pontosan úgy játssza le az Ön zenéjét, ahogy felvették. Támogatott formátumok:
 
 - **FLAC** — a legnépszerűbb veszteségmentes formátum
 - **ALAC** — az Apple veszteségmentes kodekje
@@ -36,23 +36,23 @@ A Flacbox pontosan úgy játssza le a zenédet, ahogy felvették. Támogatott fo
 
 ### M3U és CUE lejátszási lista támogatás
 
-Szervezd könyvtáradat **M3U** és **CUE** lejátszási listákkal. A CUE támogatás különösen hasznos teljes album ripek megfelelő szám szerinti felosztásával történő lejátszásához.
+Rendszerezze könyvtárát **M3U** és **CUE** lejátszási listákkal. A CUE támogatás különösen hasznos teljes album ripek megfelelő szám szerinti felosztásával történő lejátszásához.
 
 ### Beépített 10 sávos hangszínszabályzó
 
-Finomhangold a hallgatási élményt:
+Finomhangolja a hallgatási élményt:
 
 - 10 állítható frekvenciasáv
-- Műfajspecifikus előbeállítások (Rock, Jazz, Klasszikus és több)
+- Műfajspecifikus előbeállítások (Rock, Jazz, Classical és több)
 - Kézi vezérlés a precíz hangformáláshoz
 
 ### Offline lejátszás
 
-Tölts le számokat, albumokat vagy teljes mappákat offline hallgatáshoz. Zenéd elérhető marad repülés, ingázás és kapcsolat nélküli területeken is.
+Töltsön le számokat, albumokat vagy teljes mappákat offline hallgatáshoz. Zenéje elérhető marad repülés, ingázás és kapcsolat nélküli területeken is.
 
 ### Eszközök közötti szinkronizálás (iPhone, iPad, Mac)
 
-Könyvtárad, lejátszási listáid és lejátszási előzményeid szinkronban maradnak minden Apple eszközön. Kezdj egy dalt az iPhone-odon és folytasd a Maceden.
+Könyvtára, lejátszási listái és lejátszási előzményei szinkronban maradnak minden Apple eszközön. Kezdjen el egy dalt az iPhone-ján, és folytassa a Macén.
 
 ## Mit segítettek a felhasználók építeni
 
@@ -72,7 +72,7 @@ A következő fejlesztések fókuszai:
 - Intelligens fájlszervezés
 - Audiofil minőségű hangkimeneti lehetőségek
 
-[Töltsd le a Flacboxot az App Store-ból](https://apps.apple.com/us/app/flacbox-flac-player-equalizer/id1097564256) és tapasztald meg a hi-res hangzást iPhone-odon, iPadeden vagy Maceden.
+[Töltse le a Flacboxot az App Store-ból](https://apps.apple.com/us/app/flacbox-flac-player-equalizer/id1097564256), és tapasztalja meg a hi-res hangzást iPhone-ján, iPadjén vagy Macén.
 
 ---
 
@@ -87,7 +87,7 @@ Igen. A Flacbox 10 sávos hangszínszabályzót tartalmaz műfaj előbeállítá
 {{% /ls-details %}}
 
 {{% ls-details title="Hallgathatok zenét offline a Flacbox-szal?" closed="true" %}}
-Igen. Tölts le fájlokat felhőtárhelyről vagy vidd át közvetlenül az alkalmazásba offline lejátszáshoz internetkapcsolat nélkül.
+Igen. Töltsön le fájlokat felhőtárhelyről, vagy vigye át közvetlenül az alkalmazásba offline lejátszáshoz internetkapcsolat nélkül.
 {{% /ls-details %}}
 
 {{% ls-details title="Működik a Flacbox Macen?" closed="true" %}}

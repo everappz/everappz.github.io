@@ -85,7 +85,7 @@ A Wi-Fi Drive-val véget értek az iTunes-szal való küzdelem napjai. Élvezze 
 ## Gyakran ismételt kérdések
 
 {{% ls-details title="Milyen audioformátumokat vihetek át a Wi-Fi Drive-val?" closed="true" %}}
-A Wi-Fi Drive bármilyen fájltípust átvísz. Az Evermusic és a Flacbox támogatja az MP3, FLAC, AAC, WAV, AIFF, OGG, WMA és számos más audioformátum lejátszását.
+A Wi-Fi Drive bármilyen fájltípust átvisz. Az Evermusic és a Flacbox támogatja az MP3, FLAC, AAC, WAV, AIFF, OGG, WMA és számos más audioformátum lejátszását.
 {{% /ls-details %}}
 
 {{% ls-details title="Szükségem van iTunesra ahhoz, hogy zenét tegyek az iPhone-omra?" closed="true" %}}

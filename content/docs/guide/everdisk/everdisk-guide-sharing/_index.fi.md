@@ -1,101 +1,101 @@
 ---
 title: "Jakaminen"
 date: 2026-08-20
-description: "Opi, miten jakaminen toimii Everdiskissa: napauta Aloita ja muuta iPhone tai iPad langattomaksi asemaksi, valitse mita jaat (tiedostot, kansiot, kuvat ja musiikki), pyorita viitta palvelinta (DLNA, HTTP, WebDAV, SMB, FTP), salaa SMB-yhteys SMB3-salauksella (AES), lue yhteysosoitteet, nae kuka on yhdistettyna ja pida jakaminen kaynnissa Wi-Fin tai USB-kaapelin kautta."
-keywords: ["Everdisk jakaminen", "langaton asema iPhone", "aloita jakaminen", "jaa tiedostoja iPhone", "jaa kuvia verkossa", "DLNA HTTP WebDAV FTP", "mita jaetaan", "miten yhdistetaan", "pida sovellus auki", "Wi-Fi tai USB-kaapeli jakaminen"]
+description: "Opi, miten jakaminen toimii Everdiskissä: napauta KÄYNNISTÄ ja muuta iPhone tai iPad langattomaksi asemaksi, valitse mitä jaat (tiedostot, kansiot, kuvat ja musiikki), pyöritä viittä palvelinta (DLNA, HTTP, WebDAV, SMB, FTP), salaa SMB-yhteys SMB3-salauksella (AES), lue yhteysosoitteet, näe kuka on yhdistettynä ja pidä jakaminen käynnissä Wi-Fin tai USB-kaapelin kautta."
+keywords: ["Everdisk jakaminen", "langaton asema iPhone", "aloita jakaminen", "jaa tiedostoja iPhone", "jaa kuvia verkossa", "DLNA HTTP WebDAV FTP", "mitä jaetaan", "miten yhdistetään", "pidä sovellus auki", "Wi-Fi tai USB-kaapeli jakaminen"]
 tags: ["everdisk", "guide", "sharing"]
 readingTime: 9
 ---
 
 
-**Jakaminen**-valilehti on Everdiskin sydan. Sielta muutat iPhonen tai iPadin langattomaksi asemaksi, valitset tarkalleen mita haluat jakaa ja saat osoitteet, joilla muut laitteet yhdistyvat. Tama on ensimmainen valilehti, jonka naet sovelluksen avatessasi.
+**Jakaminen**-välilehti on Everdiskin sydän. Sieltä muutat iPhonen tai iPadin langattomaksi asemaksi, valitset tarkalleen mitä haluat jakaa ja saat osoitteet, joilla muut laitteet yhdistyvät. Tämä on ensimmäinen välilehti, jonka näet sovelluksen avatessasi.
 
 ## Aloita ja lopeta jakaminen
 
-Jakaminen-nayton keskella on suuri pyorea painike.
+Jakaminen-näytön keskellä on suuri pyöreä painike.
 
-- Napauta **Aloita**, niin kaikki kaytossa olevat palvelimesi tulevat verkkoon yhta aikaa. Painikkeessa lukee **Kaynnistetaan...** ja sen jalkeen **Lopeta**, kun jakaminen on kaynnissa.
-- Napauta **Lopeta**, niin kaikki poistuu jalleen verkosta. Yhdistetyt laitteet katkaistaan.
+- Napauta **KÄYNNISTÄ**, niin kaikki käytössä olevat palvelimesi tulevat verkkoon yhtä aikaa. Painikkeessa lukee **KÄYNNISTETÄÄN…** ja sen jälkeen **PYSÄYTÄ**, kun jakaminen on käynnissä.
+- Napauta **PYSÄYTÄ**, niin kaikki poistuu jälleen verkosta. Yhdistetyt laitteet katkaistaan.
 
-Jakamisen ollessa kaynnissa valitsemasi tiedostot, kuvat ja musiikki ovat kaikkien samassa verkossa olevien laitteiden kaytettavissa, kun ne yhdistyvat jollakin alla olevista viidesta tavasta.
+Jakamisen ollessa käynnissä valitsemasi tiedostot, kuvat ja musiikki ovat kaikkien samassa verkossa olevien laitteiden käytettävissä, kun ne yhdistyvät jollakin alla olevista viidestä tavasta.
 
-> Jakaminen toimii vain sovelluksen ollessa auki. Katso **Pida sovellus auki** taman sivun lopusta selitys sille, miksi nain on ja miten pidat suuret siirrot kaynnissa.
+> Jakaminen toimii vain sovelluksen ollessa auki. Katso **Pidä sovellus auki** tämän sivun lopusta selitys sille, miksi näin on ja miten pidät suuret siirrot käynnissä.
 
-## Valitse mita jaat
+## Valitse mitä jaat
 
-Ennen aloittamista napauta **Mita jaetaan** -otsikkoa avataksesi kolme ryhmaa. Voit jakaa niita missa tahansa yhdistelmassa, ja sinun on valittava vahintaan yksi asia ennen kuin jakaminen voi alkaa.
+Ennen aloittamista napauta **Mitä jaetaan** -otsikkoa avataksesi kolme ryhmää. Voit jakaa niitä missä tahansa yhdistelmässä, ja sinun on valittava vähintään yksi asia ennen kuin jakaminen voi alkaa.
 
 **Tiedostot ja kansiot**
 
-- Sovelluksesi oma **Asiakirjat**-kansio jaetaan oletuksena. Voit halutessasi lopettaa sen jakamisen.
-- Napauta **Lisaa kansio** jakaaksesi kansion mista tahansa laitteeltasi, tai **Lisaa tiedosto** jakaaksesi yksittaisia tiedostoja.
+- Sovelluksesi oma **Dokumentit**-kansio jaetaan oletuksena. Voit halutessasi lopettaa sen jakamisen.
+- Napauta **Lisää kansio** jakaaksesi kansion mistä tahansa laitteeltasi, tai **Lisää tiedosto** jakaaksesi yksittäisiä tiedostoja.
 - Jokaisella jaetulla kohteella on **Tiedot**-painike ja **Lopeta jakaminen** -painike.
 
 **Kuvat ja videot**
 
-- Ota kayttoon **Salli paasy koko kuvakirjastoon** jakaaksesi koko kuva- ja videokirjastosi, tai
-- Napauta **Lisaa kuvia** ja poimi kasin vain ne kuvat ja videot, jotka haluat jakaa.
+- Ota käyttöön **Salli pääsy koko kuvakirjastoon** jakaaksesi koko kuva- ja videokirjastosi, tai
+- Napauta **Lisää kuvia** ja poimi käsin vain ne kuvat ja videot, jotka haluat jakaa.
 
 **Musiikki**
 
-- Ota kayttoon **Salli paasy koko musiikkikirjastoon** jakaaksesi koko musiikkikirjastosi, tai
-- Napauta **Lisaa kappaleita** jakaaksesi vain valitut kappaleet.
+- Ota käyttöön **Salli pääsy koko musiikkikirjastoon** jakaaksesi koko musiikkikirjastosi, tai
+- Napauta **Lisää kappaleita** jakaaksesi vain valitut kappaleet.
 - Suojattuja (DRM) tai vain pilveen tallennettuja kappaleita ei voi jakaa.
 
-Jos yritat aloittaa ilman mitaan valittua, Everdisk nayttaa **Ei mitaan jaettavaa** -huomautuksen. Jos muutat jaettavaa jakamisen ollessa kaynnissa, **lopeta ja aloita uudelleen** ottaaksesi muutoksen kayttoon.
+Jos yrität aloittaa ilman mitään valittua, Everdisk näyttää **Ei mitään jaettavaa** -huomautuksen. Jos muutat jaettavaa jakamisen ollessa käynnissä, napauta **PYSÄYTÄ** ja sitten uudelleen **KÄYNNISTÄ** ottaaksesi muutoksen käyttöön.
 
 ## Viisi palvelinta
 
-Everdisk jakaa saman sisallon viidella tavalla yhta aikaa. Jokainen niista on suunniteltu erilaiselle laitteelle, ja jokaisen voi kytkea paalle tai pois kohdassa **Asetukset -> Jakaminen -> Yhteydet**. Oletuksena kaikki viisi ovat paalla.
+Everdisk jakaa saman sisällön viidellä tavalla yhtä aikaa. Jokainen niistä on suunniteltu erilaiselle laitteelle, ja jokaisen voi kytkeä päälle tai pois kohdassa **Asetukset -> Jakaminen -> Yhteydet**. Oletuksena kaikki viisi ovat päällä.
 
-- **TV ja mediakeskus (DLNA)** - alytelevisioille ja mediasoittimille. Ne loytavat laitteesi itse ja nayttavat kuvasi, videosi ja musiikkisi esikatselukuvien kera.
-- **Selain (HTTP)** - mille tahansa puhelimelle, tabletille tai tietokoneelle. Toinen henkilo avaa linkin verkkoselaimessa selatakseen ja ladatakseen tiedostojasi. Mitaan ei tarvitse asentaa.
-- **Tietokone (WebDAV)** - Macille, Windows-PC:lle tai Linux-koneelle. Laitteesi nakyy tavallisena verkkoasemana, joten voit vetaa tiedostoja molempiin suuntiin.
-- **Tietokone (lisaasetukset) (SMB)** - verkkoasema Macille, Windowsille ja Linuxille. Macilla se nakyy omana kohteenaan Finderin sivupalkissa; Windowsissa avaat sen Resurssienhallinnassa `smb://`-osoitteella. Se on ainoa yhteys, jonka voit **salata**, SMB3-salauksella (AES).
-- **Muut sovellukset ja laitteet (FTP)** - tiedostosovelluksille ja tehokayttajille, jotka puhuvat FTP:ta.
+- **Televisio ja mediakeskus (DLNA)** - älytelevisioille ja mediasoittimille. Ne löytävät laitteesi itse ja näyttävät kuvasi, videosi ja musiikkisi esikatselukuvien kera.
+- **Selain (HTTP)** - mille tahansa puhelimelle, tabletille tai tietokoneelle. Toinen henkilö avaa linkin verkkoselaimessa selatakseen ja ladatakseen tiedostojasi. Mitään ei tarvitse asentaa.
+- **Tietokone (WebDAV)** - Macille, Windows-PC:lle tai Linux-koneelle. Laitteesi näkyy tavallisena verkkoasemana, joten voit vetää tiedostoja molempiin suuntiin.
+- **Tietokone (lisäasetukset) (SMB)** - verkkoasema Macille, Windowsille ja Linuxille. Macilla se näkyy omana kohteenaan Finderin sivupalkissa; Windowsissa avaat sen Resurssienhallinnassa `smb://`-osoitteella. Se on ainoa yhteys, jonka voit **salata**, SMB3-salauksella (AES).
+- **Muut sovellukset ja laitteet (FTP)** - tiedostosovelluksille ja tehokäyttäjille, jotka puhuvat FTP:tä.
 
-Vaiheittaiset yhteysohjeet jokaiselle tyypille loydat sivulta [Yhdista laitteesi](/docs/guide/everdisk/everdisk-guide-connect).
+Vaiheittaiset yhteysohjeet jokaiselle tyypille löydät sivulta [Yhdistä laitteesi](/docs/guide/everdisk/everdisk-guide-connect).
 
-## Miten yhdistetaan ja yhteysosoitteet
+## Miten yhdistetään ja yhteysosoitteet
 
-Kun napautat Aloita, **Miten yhdistetaan** -osio nayttaa kortin jokaiselle aktiiviselle palvelimelle ja tarkan **osoitteen**, joka syotetaan toiseen laitteeseen. Jokainen osoite on helppo kopioida - napauta sita kopioidaksesi, kayta **Jaa**-painiketta lahettaaksesi sen tai napauta **tiedot (ⓘ)** -painiketta saadaksesi yksityiskohtaiset, protokollakohtaiset ohjeet.
+Kun napautat KÄYNNISTÄ, **Miten yhdistät** -osio näyttää kortin jokaiselle aktiiviselle palvelimelle ja tarkan **osoitteen**, joka syötetään toiseen laitteeseen. Jokainen osoite on helppo kopioida - napauta sitä kopioidaksesi, käytä **Jaa**-painiketta lähettääksesi sen tai napauta **tiedot (ⓘ)** -painiketta saadaksesi yksityiskohtaiset, protokollakohtaiset ohjeet.
 
-- DLNA-kortti nayttaa laitteen kuvausosoitteen, joka paattyy muotoon `/device-desc.xml` niita soittimia varten, jotka sita pyytavat.
-- Kun laitteesi on kytketty Maciin kaapelilla, esiin tulee lisaosoite **Kaapeliyhteys**-merkinnalla, joka kayttaa laitteesi `.local`-nimea.
+- DLNA-kortti näyttää laitteen kuvausosoitteen, joka päättyy muotoon `/device-desc.xml` niitä soittimia varten, jotka sitä pyytävät.
+- Kun laitteesi on kytketty Maciin kaapelilla, esiin tulee lisäosoite **Kaapeliyhteys**-merkinnällä, joka käyttää laitteesi `.local`-nimeä.
 
-Voit myos avata osoitteen **QR-koodina**, jotta toisen laitteen kamera paasee suoraan siihen.
+Voit myös avata osoitteen **QR-koodina**, jotta toisen laitteen kamera pääsee suoraan siihen.
 
-## Kuka on yhdistettyna
+## Yhdistetyt laitteet
 
-**Kuka on yhdistettyna** -osio listaa reaaliajassa laitteet, jotka ovat parhaillaan yhdistettyna sinuun. Napauta lisaa toimintoja -painiketta minka tahansa laitteen vieressa ja valitse **Esta tama laite**, jos et tunnista sita. Estettyja laitteita hallitaan kohdassa [Kaytto ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access).
+**Yhdistetyt laitteet** -osio listaa reaaliajassa laitteet, jotka ovat parhaillaan yhdistettynä sinuun. Napauta lisätoiminnot-painiketta minkä tahansa laitteen vieressä ja valitse **Estä tämä laite**, jos et tunnista sitä. Estettyjä laitteita hallitaan kohdassa [Käyttö ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Laitteesi nimi ja avatar
 
-Jokaisella laitteella on ystavallinen nimi (kuten "Speedy-Hare") ja varillinen avatar. Tama on nimi, jonka TV, tietokone tai muu sovellus nayttaa laitteellesi verkossa, joten se on helppo erottaa. Voit luoda nimen ja avatarin uudelleen ilmaiseksi tai asettaa mukautetun nimen, kuvakkeen tai valokuva-avatarin Premiumilla. Katso [Asetukset](/docs/guide/everdisk/everdisk-guide-settings).
+Jokaisella laitteella on ystävällinen nimi (kuten "Speedy-Hare") ja värillinen avatar. Tämä on nimi, jonka TV, tietokone tai muu sovellus näyttää laitteellesi verkossa, joten se on helppo erottaa. Voit luoda nimen ja avatarin uudelleen ilmaiseksi tai asettaa mukautetun nimen, kuvakkeen tai valokuva-avatarin Premiumilla. Katso [Asetukset](/docs/guide/everdisk/everdisk-guide-settings).
 
 ## Jakaminen Wi-Fin tai USB-kaapelin kautta
 
 Jakaminen voi toimia kahdessa tilanteessa:
 
 - **Wi-Fin kautta** - laitteesi ja muut laitteet ovat samassa Wi-Fi-verkossa.
-- **USB-kaapelin kautta** - laitteesi on kytketty **Maciin** kaapelilla, vaikka Wi-Fia ei olisi lainkaan. Tama on nopeampaa kuin Wi-Fi ja toimii edelleen lentokoneessa, hotellissa tai lukitussa verkossa.
+- **USB-kaapelin kautta** - laitteesi on kytketty **Maciin** kaapelilla, vaikka Wi-Fiä ei olisi lainkaan. Tämä on nopeampaa kuin Wi-Fi ja toimii edelleen lentokoneessa, hotellissa tai lukitussa verkossa.
 
-Jos kaytettavissa ei ole Wi-Fia eika kaapelia, **Aloita**-painike on pois kaytosta ja esiin tulee **Ei Wi-Fi-yhteytta** -huomautus. Jos yhteys katkeaa jakamisen aikana, Everdisk lopettaa jakamisen automaattisesti ja ilmoittaa siita. Napauta minka tahansa naista huomautuksista tiedot-painiketta saadaksesi taydellisen selityksen.
+Jos käytettävissä ei ole Wi-Fiä eikä kaapelia, **KÄYNNISTÄ**-painike on pois käytöstä ja esiin tulee **Ei Wi-Fi-yhteyttä** -huomautus. Jos yhteys katkeaa jakamisen aikana, Everdisk lopettaa jakamisen automaattisesti ja ilmoittaa siitä. Napauta minkä tahansa näistä huomautuksista tiedot-painiketta saadaksesi täydellisen selityksen.
 
-## Pida sovellus auki
+## Pidä sovellus auki
 
-Koska iPhone tai iPad toimii palvelimena, **jakaminen toimii vain, kun Everdisk on auki naytolla**. Jos suljet sovelluksen tai lukitset laitteen pitkaksi aikaa, jarjestelma voi keskeyttaa sovelluksen ja jakaminen loppuu.
+Koska iPhone tai iPad toimii palvelimena, **jakaminen toimii vain, kun Everdisk on auki näytöllä**. Jos suljet sovelluksen tai lukitset laitteen pitkäksi aikaa, järjestelmä voi keskeyttää sovelluksen ja jakaminen loppuu.
 
 Suuria siirtoja varten:
 
-- Pida Everdisk auki ja etualalla.
-- Kytke laitteesi virtalahteeseen.
+- Pidä Everdisk auki ja etualalla.
+- Kytke laitteesi virtalähteeseen.
 - Aseta **Automaattilukitus** arvoon **Ei koskaan** iOS-asetuksissa siirron ajaksi.
 
-Voit ottaa kayttoon **Ilmoita ennen yhteyden katkaisua** (kohdassa Asetukset -> Jakaminen), jotta Everdisk muistuttaa avaamaan sovelluksen uudelleen ennen kuin jarjestelma keskeyttaa sen. Napauta tiedot-painiketta **Pida sovellus auki** -bannerissa saadaksesi lisatietoja.
+Voit ottaa käyttöön **Ilmoita ennen yhteyden katkaisua** (kohdassa Asetukset -> Jakaminen), jotta Everdisk muistuttaa avaamaan sovelluksen uudelleen ennen kuin järjestelmä keskeyttää sen. Napauta tiedot-painiketta **Pidä sovellus auki** -bannerissa saadaksesi lisätietoja.
 
 ## Seuraavat vaiheet
 
-- [Yhdista laitteesi](/docs/guide/everdisk/everdisk-guide-connect) - yhdista TV, tietokone, selain, puhelin tai USB-kaapeli.
-- [Kaytto ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access) - lisaa salasana ja hallitse muokkausta.
-- [Asetukset](/docs/guide/everdisk/everdisk-guide-settings) - kytke palvelimet paalle tai pois ja saada laatua.
+- [Yhdistä laitteesi](/docs/guide/everdisk/everdisk-guide-connect) - yhdistä TV, tietokone, selain, puhelin tai USB-kaapeli.
+- [Käyttö ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access) - lisää salasana ja hallitse muokkausta.
+- [Asetukset](/docs/guide/everdisk/everdisk-guide-settings) - kytke palvelimet päälle tai pois ja säädä laatua.

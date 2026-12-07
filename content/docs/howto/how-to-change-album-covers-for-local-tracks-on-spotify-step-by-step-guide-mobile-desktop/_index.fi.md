@@ -136,14 +136,14 @@ Voit muokata metatietoja suoraan kansioista tuomatta tiedostoja.
 
 #### iOS
 
-- Siirry kohtaan **Paikalliset tiedostot > Tiedostot tässä laitteessa**
+- Siirry kohtaan **Paikalliset tiedostot > Tämän laitteen tiedostot**
 - Napauta **Yhdistä kansio**
 - Valitse tiedostovalitsimessa **Spotify-kansio** ja napauta **Avaa**
 - Kun kansio on lisätty, napauta sitä nähdäksesi sen sisällön
 
 #### macOS / iPadOS
 
-- Vieritä kohtaan **Tiedostot tässä laitteessa** sivupalkissa
+- Vieritä kohtaan **Tämän laitteen tiedostot** sivupalkissa
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Näytä kaikki laitteen kansiot Evertagissa" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
@@ -186,7 +186,7 @@ Evertag tukee kahta muokkaustilaa:
 
 - **Erätila**
   - Valitse ja muokkaa useita tiedostoja kerralla
-  - Napauta **Muokkaa useita tiedostoja samanaikaisesti** näytön alareunassa
+  - Napauta **Muokkaa tiedostoja samanaikaisesti** näytön alareunassa
 
 ## Yksittäisen tiedoston tila: laajennetut tunnisteet
 
@@ -282,7 +282,7 @@ Pakota Spotify-sovellus sulkeutumaan ja avaa se uudelleen. Spotify tallentaa met
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko muokata useiden tiedostojen tunnisteita kerralla?" closed="true" %}}
-Kyllä. Evertag tukee erämuokkausta. Valitse useita tiedostoja ja napauta «Muokkaa useita tiedostoja samanaikaisesti» päivittääksesi kaikkien valittujen kappaleiden tunnisteet ja kansikuvat kerralla.
+Kyllä. Evertag tukee erämuokkausta. Valitse useita tiedostoja ja napauta «Muokkaa tiedostoja samanaikaisesti» päivittääksesi kaikkien valittujen kappaleiden tunnisteet ja kansikuvat kerralla.
 {{% /ls-details %}}
 
 {{% ls-details title="Pitääkö minun kopioida tiedostot Spotify-kansioon?" closed="true" %}}

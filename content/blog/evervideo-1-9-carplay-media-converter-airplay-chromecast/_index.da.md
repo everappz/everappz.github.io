@@ -23,7 +23,7 @@ authors:
 - **Mediekonverter** - konverter videoer, udtræk lyd, lav GIF'er, og eksporter videoer fra Fotos og iTunes.
 - **Wi-Fi Drive** - video- og musikafspillere direkte i din computers browser, plus et fotogalleri, gittervisning og sortering.
 - **Miniaturevisninger** - se billedet, mens du spoler gennem en video.
-- **Genoptage ved tilslutning af en enhed** - afspilningen fortsætter, når CarPlay eller hovedtelefoner tilsluttes igen.
+- **Genoptag, når en enhed tilsluttes** - afspilningen fortsætter, når CarPlay eller hovedtelefoner tilsluttes igen.
 - **Tilpasselig fanebjælke og sidebjælke** - vælg elementerne og deres rækkefølge på iPhone, iPad og Mac.
 - **Ingen reklamer, ingen sporing** - slut med reklamer og ingen analysesporing.
 
@@ -59,14 +59,14 @@ CarPlay-video bruger **AirPlay-indstillingerne for transkodning**, så ét sted 
 
 - **Transkodning**: slå det til for at konvertere videoer, som bilen ikke kan afspille. Når det er slået fra, åbnes kun MP4-, MOV- og M4V-filer som video, og andre videoer afspilles som lyd.
 - **Videoopløsning**: skærme i biler er små, så 720p eller 480p er ofte rigeligt og gør konverteringen hurtigere og mere skånsom for batteriet.
-- **Begrænse til 30 fps** og **Hardwareacceleration**: lad begge være slået til for den mest jævne afspilning.
-- **Konvertere HDR til SDR**: slå det til, hvis HDR-videoer ser for mørke eller udvaskede ud på bilens skærm.
+- **Begræns til 30 fps** og **Hardwareacceleration**: lad begge være slået til for den mest jævne afspilning.
+- **Konvertér HDR til SDR**: slå det til, hvis HDR-videoer ser for mørke eller udvaskede ud på bilens skærm.
 - **Lydkvalitet**: AAC-bithastigheden for konverteret lyd, fra 96 til 320 kbps.
-- **Transkode alle filer**: konverterer alle videoer, også understøttede, hvis en fil stopper eller ikke vil afspilles.
+- **Transkod alle filer**: konverterer alle videoer, også understøttede, hvis en fil stopper eller ikke vil afspilles.
 
-### Genoptag ved tilslutning af en enhed
+### Genoptag, når en enhed tilsluttes
 
-Har du nogensinde sat dig ind i bilen, forbundet CarPlay og ikke hørt noget, før du trykkede på Afspil? Den nye indstilling **Genoptage ved tilslutning af en enhed** løser det. Når den er slået til, fortsætter afspilningen automatisk, når CarPlay, hovedtelefoner eller en anden lydenhed tilsluttes igen efter en afbrydelse. Slå den til i afspillerens indstillinger.
+Har du nogensinde sat dig ind i bilen, forbundet CarPlay og ikke hørt noget, før du trykkede på Afspil? Den nye indstilling **Genoptag, når en enhed tilsluttes** løser det. Når den er slået til, fortsætter afspilningen automatisk, når CarPlay, hovedtelefoner eller en anden lydenhed tilsluttes igen efter en afbrydelse. Slå den til i afspillerens indstillinger.
 
 ## AirPlay og Chromecast afspiller nu næsten enhver video
 
@@ -84,7 +84,7 @@ Evervideo har en indbygget transkodningsmotor baseret på **FFmpeg**, den open s
 
 ### Et par detaljer mere
 
-- **HDR til SDR.** Med *Konvertere HDR til SDR* slået til tonemappes HDR10- og HLG-farver til standardfarver i BT.709, så HDR-videoer ser rigtige ud på tv uden HDR.
+- **HDR til SDR.** Med *Konvertér HDR til SDR* slået til tonemappes HDR10- og HLG-farver til standardfarver i BT.709, så HDR-videoer ser rigtige ud på tv uden HDR.
 - **Equalizer bagt ind.** Et Apple TV eller en Chromecast afkoder selv streamen, så effekter, der kører på din telefon, ville aldrig nå frem. Mens lyd- eller videoequalizeren er slået til, lægger Evervideo dine equalizerindstillinger ind i den konverterede stream. Når du flytter en skyder, genstarter streamen fra den aktuelle position med de nye indstillinger.
 - **Valg af spor bagt ind.** Den konverterede stream indeholder det ene lydspor og det ene videospor, du har valgt. Vælger du et andet spor, genstarter konverteringen fra den aktuelle position.
 - **AirPlay bruger systemafspilleren.** Mens AirPlay er aktiv, afspiller Evervideo via Apples AVPlayer, som buffer forud og holder AirPlay 2-højttalere synkroniseret, og beholder én afspiller i hele sessionen, så AirPlay-forbindelsen forbliver aktiv, når den næste fil starter.
@@ -108,10 +108,10 @@ Hver type casting har sine egne indstillinger for transkodning, så du kan tilpa
 
 - **Videoopløsning**: *Original*, 1080p, 720p, 480p, 360p, 240p eller 160p. Vælg en lavere opløsning, hvis videoen hakker på et langsomt netværk. En lavere indstilling konverterer også hurtigere. *Original* beholder kildens opløsning og opskalerer aldrig.
 - **Lydkvalitet**: AAC-bithastigheden for konverteret lyd, fra 96 til 320 kbps (192 kbps som standard). Højere lyder tættere på originalen, men kræver en stærkere forbindelse.
-- **Begrænse til 30 fps**: video i 60 fps er det sværeste at konvertere i realtid. En begrænsning til 30 fps halverer omtrent arbejdet og båndbredden.
+- **Begræns til 30 fps**: video i 60 fps er det sværeste at konvertere i realtid. En begrænsning til 30 fps halverer omtrent arbejdet og båndbredden.
 - **Hardwareacceleration**: bruger din enheds videohardware til at konvertere meget hurtigere. Slå det kun fra, hvis en video ikke vil afspilles.
-- **Konvertere HDR til SDR**: HDR-videoer kan se udvaskede eller for mørke ud på nogle tv. Slå dette til for at mappe HDR-farver til et standardområde.
-- **Transkode alle filer**: konverterer alle filer, også understøttede. Nyttigt, når en video stopper eller ikke vil afspilles, for eksempel en 4K-video på en Chromecast, der kun understøtter HD.
+- **Konvertér HDR til SDR**: HDR-videoer kan se udvaskede eller for mørke ud på nogle tv. Slå dette til for at mappe HDR-farver til et standardområde.
+- **Transkod alle filer**: konverterer alle filer, også understøttede. Nyttigt, når en video stopper eller ikke vil afspilles, for eksempel en 4K-video på en Chromecast, der kun understøtter HD.
 - **Transkodningscache**: konverterede dele gemmes under casting, så genafspilninger genbruger dem. Du kan til enhver tid rydde cachen for at frigøre plads.
 
 > **Tip:** Transkodning kører på din enhed, mens du ser, så den bruger mere batteri og fungerer bedst over en stærk Wi-Fi-forbindelse. Transkodning gælder filer, der er gemt på din enhed og i dit Fotos-bibliotek; videoer, der streames fra skyen og onlinekilder, sendes til tv'et, som de er.
@@ -167,7 +167,7 @@ Foretrækker du at indstille det hele selv? Den tilpassede konfiguration giver d
 - **Billedhastighed**: original, 24, 30 eller 60 fps.
 - **Kvalitet**: Automatisk, Høj, Mellem eller Lav. *Automatisk* vælger en fornuftig bithastighed til opløsningen.
 - **Lyd**: behold det originale lydspor uden tab af kvalitet, genkod det, eller fjern det helt.
-- **Konvertere HDR til SDR**: mapper HDR-farver til standardfarver, så HDR-videoer fra en nyere iPhone ikke ser udvaskede eller for mørke ud på almindelige skærme.
+- **Konvertér HDR til SDR**: mapper HDR-farver til standardfarver, så HDR-videoer fra en nyere iPhone ikke ser udvaskede eller for mørke ud på almindelige skærme.
 - **Hardwareacceleration**: slået til som standard; slå det kun fra, hvis en video ikke kan konverteres.
 - **Albumomslag**: lav et kvadratisk omslag ud fra det midterste billede i videoen.
 
@@ -186,7 +186,7 @@ Hvis videoen har mere end ét lydspor, for eksempel flere sprog eller et komment
 - **Høj kvalitet**: MP3 320 eller 192 kbps, AAC 256 kbps, Opus 160 kbps eller Ogg Vorbis 192 kbps. Fremragende lyd ved en meget mindre størrelse end tabsfri.
 - **Mindre filer**: MP3 128 kbps, AAC 128 kbps eller Opus 96 kbps for at spare lagerplads.
 
-I de tilpassede lydindstillinger kan du også vælge MP2, vælge **konstant eller variabel bithastighed**, konvertere til **mono eller stereo**, ændre **samplingfrekvensen**, justere **lydstyrken** (over 100 procent for at gøre en svag optagelse kraftigere) og indlejre et **omslagsbillede taget fra det midterste billede i videoen**, så den udtrukne sang viser et billede i enhver musikafspiller.
+I de tilpassede lydindstillinger kan du også vælge MP2, vælge **konstant eller variabel bithastighed**, konvertere til **mono eller stereo**, ændre **samplingsfrekvensen**, justere **lydstyrken** (over 100 procent for at gøre en svag optagelse kraftigere) og indlejre et **omslagsbillede taget fra det midterste billede i videoen**, så den udtrukne sang viser et billede i enhver musikafspiller.
 
 ### Konverter lyd
 
@@ -302,7 +302,7 @@ Kun i biler, der understøtter AirPlay-video på deres skærm, med iOS 26.4 elle
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor afspiller min Chromecast kun lyd, og hvordan løser 1.9 det?" closed="true" %}}
-Mange Chromecast-enheder kan ikke afkode HEVC- (H.265), Dolby Vision-, VP9- eller AV1-video, så de afspiller lyden uden billede. Med transkodning slået til konverterer Evervideo 1.9 disse videoer til H.264 under casting, så du får billede og lyd. Hvis en 4K-video stadig hakker på en HD-Chromecast, så slå **Transkode alle filer** til, og vælg en lavere videokvalitet.
+Mange Chromecast-enheder kan ikke afkode HEVC- (H.265), Dolby Vision-, VP9- eller AV1-video, så de afspiller lyden uden billede. Med transkodning slået til konverterer Evervideo 1.9 disse videoer til H.264 under casting, så du får billede og lyd. Hvis en 4K-video stadig hakker på en HD-Chromecast, så slå **Transkod alle filer** til, og vælg en lavere videokvalitet.
 {{% /ls-details %}}
 
 {{% ls-details title="Virker transkodning for videoer fra skyen?" closed="true" %}}

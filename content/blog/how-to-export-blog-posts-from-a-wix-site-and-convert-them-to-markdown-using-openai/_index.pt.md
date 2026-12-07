@@ -1,7 +1,7 @@
 ---
-title: "Exportar Posts do Blog Wix para Markdown com OpenAI"
+title: "Exportar Artigos do Blog Wix para Markdown com OpenAI"
 date: 2025-06-24
-description: "Automatize a exportação do blog Wix usando Python, Selenium e OpenAI. Extraia conteúdo dinâmico, baixe imagens e converta HTML para Markdown limpo para Hugo ou Jekyll."
+description: "Automatize a exportação do blog Wix com Python, Selenium e OpenAI. Extraia conteúdo dinâmico, transfira imagens e converta HTML em Markdown limpo para Hugo ou Jekyll."
 keywords: ["exportação blog Wix", "converter HTML para markdown", "conversão markdown OpenAI", "wix para markdown", "migração blog SEO", "migração wix para hugo", "scraper beautifulsoup", "renderização HTML selenium", "automação API OpenAI", "migrar wix para site estático", "scraper blog wix python"]
 tags: ["wix", "markdown", "migração de blog", "openai", "scraping", "beautifulsoup", "selenium", "automação", "SEO", "tutorial"]
 cascade:
@@ -14,21 +14,21 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Por Que Exportar Posts do Blog do Wix?
+## Porquê Exportar Artigos do Blog do Wix?
 
-**Resumo:** Este guia mostra como exportar posts do blog Wix para Markdown usando três scripts Python: um executor de configuração, um scraper baseado em Selenium e um conversor HTML-para-Markdown alimentado por OpenAI. O resultado são arquivos Markdown limpos e portáveis prontos para Hugo, Jekyll ou qualquer gerador de sites estáticos.
+**Resumo:** Este guia mostra como exportar artigos do blog Wix para Markdown com três scripts Python: um executor de configuração, um scraper baseado em Selenium e um conversor de HTML para Markdown com tecnologia OpenAI. O resultado são ficheiros Markdown limpos e portáteis, prontos para Hugo, Jekyll ou qualquer gerador de sites estáticos.
 
-Wix não oferece exportação nativa de blog para Markdown. Se você está migrando para um gerador de sites estáticos como Hugo ou Jekyll, precisa raspar as páginas renderizadas, extrair o conteúdo e convertê-lo. Este tutorial automatiza todo o processo usando **Python, Selenium, BeautifulSoup** e **API GPT da OpenAI**.
+O Wix não oferece exportação nativa do blog para Markdown. Se está a migrar para um gerador de sites estáticos como Hugo ou Jekyll, precisa de extrair as páginas renderizadas, obter o conteúdo e convertê-lo. Este tutorial automatiza todo o processo com **Python, Selenium, BeautifulSoup** e a **API GPT da OpenAI**.
 
-O pipeline usa três scripts:
+O pipeline utiliza três scripts:
 
 - `fetch_blog_posts.sh` — configura o ambiente e executa o pipeline
-- `parse_blog_sitemap.py` — renderiza páginas com Selenium, extrai conteúdo, baixa imagens
+- `parse_blog_sitemap.py` — renderiza páginas com Selenium, extrai conteúdo, transfere imagens
 - `generate_md.py` — converte HTML para Markdown via OpenAI
 
 ## Passo 1: Configurar o Ambiente
 
-Crie `fetch_blog_posts.sh` para lidar com verificações do Python, configuração do ambiente virtual, instalação de dependências e execução do pipeline.
+Crie `fetch_blog_posts.sh` para tratar das verificações do Python, da configuração do ambiente virtual, da instalação de dependências e da execução do pipeline.
 
 ```bash
 #!/bin/bash
@@ -65,18 +65,18 @@ python3 parse_blog_sitemap.py
 deactivate
 ```
 
-## Passo 2: Raspar e Extrair Conteúdo do Blog
+## Passo 2: Extrair o Conteúdo do Blog
 
 `parse_blog_sitemap.py` faz o trabalho pesado:
 
-1. Busca o XML do sitemap para descobrir todas as URLs dos posts do blog
+1. Obtém o XML do sitemap para descobrir todos os URLs dos artigos do blog
 2. Renderiza cada página com **Selenium** (necessário porque o conteúdo do Wix é carregado dinamicamente)
 3. Extrai o `<div id="content-wrapper">` para isolar o conteúdo do artigo
-4. Baixa todas as imagens localmente e atualiza os atributos `src`
-5. Salva o HTML limpo como `_index.html`
+4. Transfere todas as imagens localmente e atualiza os atributos `src`
+5. Guarda o HTML limpo como `_index.html`
 6. Chama o conversor Markdown
 
-**Por que Selenium em vez de requests?** Wix renderiza conteúdo com JavaScript. Uma simples requisição HTTP retorna uma casca de página vazia. Selenium executa um navegador Chrome headless para obter o HTML completamente renderizado.
+**Porquê Selenium em vez de requests?** O Wix renderiza o conteúdo com JavaScript. Um simples pedido HTTP devolve uma estrutura de página vazia. O Selenium executa um navegador Chrome headless para obter o HTML completamente renderizado.
 
 ```python
 #!/usr/bin/env python3
@@ -200,7 +200,7 @@ if __name__ == "__main__":
 
 ## Passo 3: Converter HTML para Markdown com OpenAI
 
-`generate_md.py` lê cada arquivo `_index.html`, envia o conteúdo para a API Chat da OpenAI e escreve o Markdown resultante.
+`generate_md.py` lê cada ficheiro `_index.html`, envia o conteúdo para a API Chat da OpenAI e escreve o Markdown resultante.
 
 ```python
 #!/usr/bin/env python3
@@ -300,7 +300,7 @@ if __name__ == "__main__":
 
 ## Estrutura de Pastas de Saída
 
-Após executar o pipeline, cada post do blog recebe sua própria pasta:
+Após executar o pipeline, cada artigo do blog recebe a sua própria pasta:
 
 ```
 downloads/
@@ -311,9 +311,9 @@ downloads/
     image2.png
 ```
 
-## Configuração da Chave API OpenAI
+## Configuração da Chave da API OpenAI
 
-Salve sua chave API em um arquivo chamado `OPENAI_API_KEY.TXT` no diretório do script:
+Guarde a sua chave da API num ficheiro chamado `OPENAI_API_KEY.TXT` no diretório do script:
 
 ```text
 sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -325,11 +325,11 @@ sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 bash fetch_blog_posts.sh
 ```
 
-Este único comando configura o ambiente, raspa todos os posts do blog do sitemap, baixa imagens e converte tudo para Markdown.
+Este único comando configura o ambiente, extrai todos os artigos do blog a partir do sitemap, transfere as imagens e converte tudo para Markdown.
 
 ## Contribua para o Projeto
 
-O projeto é open source. Relatórios de bugs, sugestões de recursos e pull requests são bem-vindos.
+O projeto é open source. Relatórios de erros, sugestões de funcionalidades e pull requests são bem-vindos.
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://github.com/everappz/wix-blog-export" title="Projeto no GitHub" icon="github" tag="open source" >}}
@@ -339,24 +339,24 @@ O projeto é open source. Relatórios de bugs, sugestões de recursos e pull req
 
 ## Perguntas Frequentes
 
-{{% ls-details title="Por que não posso usar `requests` para raspar posts do blog Wix?" closed="true" %}}
-Wix renderiza conteúdo dinamicamente com JavaScript. Uma requisição HTTP padrão retorna uma casca de página vazia. Selenium executa um navegador headless para obter o HTML completamente renderizado.
+{{% ls-details title="Porque é que não posso usar `requests` para extrair artigos do blog Wix?" closed="true" %}}
+O Wix renderiza o conteúdo dinamicamente com JavaScript. Um pedido HTTP normal devolve uma estrutura de página vazia. O Selenium executa um navegador headless para obter o HTML completamente renderizado.
 {{% /ls-details %}}
 
-{{% ls-details title="Isso funciona com qualquer blog Wix?" closed="true" %}}
-Sim. O scraper lê o XML do sitemap do blog e processa cada URL. Você só precisa atualizar a variável `SITEMAP_URL` em `parse_blog_sitemap.py` para apontar para o sitemap do seu site.
+{{% ls-details title="Isto funciona com qualquer blog Wix?" closed="true" %}}
+Sim. O scraper lê o XML do sitemap do blog e processa cada URL. Só precisa de atualizar a variável `SITEMAP_URL` em `parse_blog_sitemap.py` para apontar para o sitemap do seu site.
 {{% /ls-details %}}
 
-{{% ls-details title="Qual modelo OpenAI isso usa?" closed="true" %}}
-O script usa GPT-4o por padrão. Você pode alterar a variável `API_MODEL` em `generate_md.py` para usar um modelo diferente.
+{{% ls-details title="Que modelo OpenAI é utilizado?" closed="true" %}}
+O script utiliza o GPT-4o por predefinição. Pode alterar a variável `API_MODEL` em `generate_md.py` para utilizar um modelo diferente.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso usar isso para migrar do Wix para Hugo?" closed="true" %}}
-Sim. A saída é Markdown padrão com caminhos de imagem locais, que funciona diretamente com Hugo, Jekyll, Astro e outros geradores de sites estáticos. Adicione front matter aos arquivos `_index.md` gerados para completar a migração.
+{{% ls-details title="Posso usar isto para migrar do Wix para o Hugo?" closed="true" %}}
+Sim. O resultado é Markdown padrão com caminhos de imagem locais, que funciona diretamente com Hugo, Jekyll, Astro e outros geradores de sites estáticos. Adicione front matter aos ficheiros `_index.md` gerados para concluir a migração.
 {{% /ls-details %}}
 
-{{% ls-details title="Quanto custa a API OpenAI para isso?" closed="true" %}}
-O custo depende do número e comprimento dos seus posts do blog. Um blog típico com 50 posts de comprimento moderado custa alguns dólares em uso da API com GPT-4o.
+{{% ls-details title="Quanto custa a API OpenAI para isto?" closed="true" %}}
+O custo depende do número e da extensão dos seus artigos do blog. Um blog típico com 50 artigos de extensão moderada custa alguns dólares em utilização da API com o GPT-4o.
 {{% /ls-details %}}
 
 {{% ls-details title="Esta ferramenta é open source?" closed="true" %}}

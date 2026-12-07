@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tóm tắt:** [Evertag 4.2](/products/evertag) là một bản cập nhật lớn cho trình chỉnh sửa thẻ âm thanh trên iPhone, iPad và Mac. Chúng tôi đã xử lý các lỗi quan trọng trong chỉnh sửa thẻ và bổ sung hơn 6 kết nối đám mây và máy chủ mới — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3**, cùng các giao thức **FTP**, **SFTP** và **NFS**. Wi-Fi Drive được làm mới giao diện, có chế độ chọn nhiều, hàng đợi tải lên thông minh hơn và truyền nhanh hơn. Toàn bộ ứng dụng được tinh chỉnh cho thiết kế **Liquid Glass**. Bài viết này cũng đi sâu vào các cài đặt của trình chỉnh sửa thẻ Evertag — giải thích **ID3v2.4 vs ID3v2.3**, **co giãn ảnh bìa album**, **sao chép thẻ**, **các chế độ tải lên đám mây**, **xóa tệp đã tải xuống** và chính xác những tùy chọn nào cần chọn nếu bạn đang chuẩn bị âm thanh cho **Spotify**, **Apple Music**, **Plex**, **Jellyfin** hay bất kỳ dịch vụ phát trực tuyến nào khác.
+**Tóm tắt:** [Evertag 4.2](/products/evertag) là một bản cập nhật lớn cho trình chỉnh sửa thẻ âm thanh trên iPhone, iPad và Mac. Chúng tôi đã xử lý các lỗi quan trọng trong chỉnh sửa thẻ và bổ sung hơn 6 kết nối đám mây và máy chủ mới — **Internxt**, **Proton Drive**, **QNAP**, **Nextcloud**, **Amazon S3**, cùng các giao thức **FTP**, **SFTP** và **NFS**. Wi-Fi Drive được làm mới giao diện, có chế độ chọn nhiều, hàng đợi tải lên thông minh hơn và truyền nhanh hơn. Toàn bộ ứng dụng được tinh chỉnh cho thiết kế **Liquid Glass**. Bài viết này cũng đi sâu vào các cài đặt của trình chỉnh sửa thẻ Evertag — giải thích **ID3v2.4 vs ID3v2.3**, **co giãn ảnh bìa album**, **nhân bản thẻ**, **các chế độ tải lên đám mây**, **xóa tệp đã tải xuống** và chính xác những tùy chọn nào cần chọn nếu bạn đang chuẩn bị âm thanh cho **Spotify**, **Apple Music**, **Plex**, **Jellyfin** hay bất kỳ dịch vụ phát trực tuyến nào khác.
 
 ---
 
@@ -86,9 +86,9 @@ Khi bạn lưu ảnh bìa album vào tệp âm thanh, Evertag có thể thu nh�
 
 - **Chất lượng cao hơn = tệp lớn hơn.** Một ảnh bìa 3.000 × 3.000 pixel có thể thêm vài MB cho mỗi bản. Nhân với một album, dung lượng đĩa tăng nhanh.
 - **Một số trình phát xử lý kém các hình ảnh nhúng rất lớn.** Thiết bị cũ, một số đầu phát ô tô và một số trình phát máy tính cũ có thể nghẹn với ảnh bìa trên ~1.500 px hoặc từ chối hiển thị.
-- **Với hầu hết các quy trình đám mây và phát trực tuyến**, **Trung bình** hoặc **Lớn** là điểm hợp lý. Chỉ dùng **Gốc** khi bạn thật sự cần chất lượng lưu trữ hoặc đang chuẩn bị tệp cho một trình phát mà bạn tin tưởng.
+- **Với hầu hết các quy trình đám mây và phát trực tuyến**, **Trung bình** hoặc **Lớn** là điểm hợp lý. Chỉ dùng **Bản gốc** khi bạn thật sự cần chất lượng lưu trữ hoặc đang chuẩn bị tệp cho một trình phát mà bạn tin tưởng.
 
-> Tùy chọn kích thước **Gốc** thuộc bản nâng cấp tùy chỉnh cao cấp của Evertag. Các kích thước tiêu chuẩn (Nhỏ/Trung bình/Lớn/Rất lớn) đều miễn phí.
+> Tùy chọn kích thước **Bản gốc** thuộc bản nâng cấp tùy chỉnh cao cấp của Evertag. Các kích thước tiêu chuẩn (Nhỏ/Trung bình/Lớn/Rất lớn) đều miễn phí.
 
 ### Tùy chọn lưu thẻ: ID3v2.4 vs ID3v2.3
 
@@ -119,9 +119,9 @@ Khi bạn lưu ảnh bìa album vào tệp âm thanh, Evertag có thể thu nh�
 
 > **Quy tắc kinh nghiệm:** nếu thẻ của bạn hiển thị đúng ở mọi nơi với v2.4, hãy bật. Nếu chỉ một trình phát quan trọng hiển thị ký tự sai, trống hoặc không đọc được thẻ, tắt v2.4 và lưu lại.
 
-#### Sao chép thẻ
+#### Nhân bản thẻ
 
-Khi bạn bật **Sao chép thẻ**, Evertag ghi các trường metadata chung (tiêu đề, nghệ sĩ, album, v.v.) vào **cả phần ID3v1 và ID3v2** của tệp. Điều này cải thiện khả năng tương thích với các trình phát rất cũ chỉ đọc ID3v1 (thẻ 128 byte gốc ở cuối tệp).
+Khi bạn bật **Nhân bản thẻ**, Evertag ghi các trường metadata chung (tiêu đề, nghệ sĩ, album, v.v.) vào **cả phần ID3v1 và ID3v2** của tệp. Điều này cải thiện khả năng tương thích với các trình phát rất cũ chỉ đọc ID3v1 (thẻ 128 byte gốc ở cuối tệp).
 
 - **Hầu hết người dùng không cần.** Trình phát hiện đại đọc ID3v2 trước.
 - **Chỉ bật nếu** bạn đang xử lý phần cứng cổ điển hoặc phần mềm cụ thể bỏ qua ID3v2.
@@ -131,23 +131,23 @@ Khi bạn bật **Sao chép thẻ**, Evertag ghi các trường metadata chung (
 Khi bạn chỉnh sửa thẻ trên một tệp được lưu trên đám mây đã kết nối (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP, v.v.), Evertag phải tải tệp đã chỉnh sửa lên lại. Bạn kiểm soát cách thực hiện:
 
 - **Hiển thị thông báo xác nhận** *(mặc định, khuyến nghị)* — Evertag hỏi trước khi tải lên. Tốt nhất cho người dùng cẩn thận và thư viện chia sẻ.
-- **Tự động cập nhật metadata của tệp** — tải lên im lặng sau mỗi lần chỉnh sửa. Tốt nhất cho người dùng đơn lẻ với kết nối nhanh, tin cậy và chỉnh sửa nhiều.
-- **Không cập nhật metadata của tệp** — Evertag chỉ chỉnh sửa bản sao cục bộ. Hữu ích để xem trước thay đổi mà không đẩy lên đám mây.
+- **Tự động cập nhật siêu dữ liệu của tệp** —  tải lên im lặng sau mỗi lần chỉnh sửa. Tốt nhất cho người dùng đơn lẻ với kết nối nhanh, tin cậy và chỉnh sửa nhiều.
+- **Không cập nhật siêu dữ liệu của tệp** —  Evertag chỉ chỉnh sửa bản sao cục bộ. Hữu ích để xem trước thay đổi mà không đẩy lên đám mây.
 
 ### Chỉnh sửa tệp trực tuyến: dọn dẹp tệp cục bộ
 
 Để chỉnh sửa tệp ở xa, Evertag tải nó về thiết bị trước. Sau khi chỉnh sửa, bạn chọn điều gì xảy ra với bản sao cục bộ đó:
 
-- **Luôn xóa tệp đã tải về** — Evertag xóa tệp tạm thời sau khi chỉnh sửa. **Khuyến nghị** nếu bạn thiếu dung lượng hoặc làm việc với tệp của người khác.
-- **Không xóa tệp đã tải về** — giữ tệp đã chỉnh sửa trên thiết bị. Hữu ích khi bạn muốn cả bản sao ngoại tuyến lẫn bản sao đám mây đã cập nhật.
+- **Luôn xóa tệp đã tải xuống** —  Evertag xóa tệp tạm thời sau khi chỉnh sửa. **Khuyến nghị** nếu bạn thiếu dung lượng hoặc làm việc với tệp của người khác.
+- **Không xóa tệp đã tải xuống** —  giữ tệp đã chỉnh sửa trên thiết bị. Hữu ích khi bạn muốn cả bản sao ngoại tuyến lẫn bản sao đám mây đã cập nhật.
 
 ### Nút trên màn hình chính
 
 Màn hình chính của trình chỉnh sửa thẻ Evertag có thể hiện hoặc ẩn các nút cho từng thao tác. Chỉ bật những nút bạn thực sự sử dụng để giao diện được tập trung:
 
 - **Tự động tìm thẻ âm thanh** — tìm metadata còn thiếu trực tuyến dựa trên dấu vân tay âm thanh của tệp.
-- **Tìm thẻ âm thanh thủ công** — tìm theo tiêu đề/nghệ sĩ khi tìm tự động sai.
-- **Tìm ảnh bìa album** — tìm và nhúng ảnh bìa chất lượng cao.
+- **Tìm kiếm thẻ âm thanh thủ công** —  tìm theo tiêu đề/nghệ sĩ khi tìm tự động sai.
+- **Tìm kiếm hình ảnh bìa album** —  tìm và nhúng ảnh bìa chất lượng cao.
 - **Lưu ảnh bìa album** — xuất ảnh bìa được nhúng vào thư viện ảnh hoặc tệp của bạn.
 - **Chuẩn hóa mã hóa** — sửa văn bản không phải Latin bị lỗi do mã hóa cũ (rất hữu ích cho các bản nhạc Cyrillic, Trung, Nhật được rip bởi phần mềm cũ).
 - **Xóa thẻ âm thanh** — xóa toàn bộ thẻ khỏi tệp. Hữu ích trước khi gắn thẻ lại sạch sẽ.
@@ -170,8 +170,8 @@ Câu trả lời ngắn: **các dịch vụ phát trực tuyến không phải l
 
 - **ID3v2.4: ON** — Apple Music xử lý UTF-8 đúng đắn.
 - **Ảnh bìa album: Lớn** — các ứng dụng của Apple hiển thị ảnh bìa lớn rất tốt; Gốc là quá mức.
-- **Sao chép thẻ: OFF** — không cần.
-- Đảm bảo **Album Artist** được điền đúng — Apple Music dùng để nhóm.
+- **Nhân bản thẻ: OFF** — không cần.
+- Đảm bảo **Nghệ sĩ album** được điền đúng — Apple Music dùng để nhóm.
 
 ### Chuẩn bị tệp cho Spotify Local Files
 
@@ -195,13 +195,13 @@ Các máy chủ media tự host này rất khoan dung. Chúng đọc cả v2.3 v
 
 - **ID3v2.4: ON** đều ổn.
 - **Ảnh bìa album: Lớn** hoặc **Rất lớn** — các máy chủ này phục vụ ảnh bìa cho các client di động và màn hình CarPlay, nên chất lượng quan trọng.
-- **Album Artist** được khuyến nghị mạnh — đó là điều Plex/Jellyfin dùng để nhóm album theo nghệ sĩ chính xác.
+- **Nghệ sĩ album** được khuyến nghị mạnh — đó là điều Plex/Jellyfin dùng để nhóm album theo nghệ sĩ chính xác.
 
 ### Chuẩn bị tệp cho dàn âm thanh ô tô và phần cứng cũ hơn
 
 - **ID3v2.4: OFF** (dùng ID3v2.3) — đầu phát cũ thường không hỗ trợ v2.4.
 - **Ảnh bìa album: Trung bình** — nhiều màn hình ô tô bị nghẹn với ảnh bìa nhúng lớn.
-- **Sao chép thẻ: ON** — dàn âm thanh ô tô cũ đôi khi chỉ đọc dự phòng ID3v1.
+- **Nhân bản thẻ: ON** — dàn âm thanh ô tô cũ đôi khi chỉ đọc dự phòng ID3v1.
 
 ## Cải tiến khác
 
@@ -242,7 +242,7 @@ Spotify chủ yếu hiển thị metadata từ danh mục riêng của họ — 
 {{% /ls-details %}}
 
 {{% ls-details title="Trong Evertag nên chọn kích thước ảnh bìa album nào?" closed="true" %}}
-Với hầu hết người dùng: **Lớn**. Trông tuyệt trên điện thoại, iPad, Mac và màn hình ô tô hiện đại mà không làm phình các tệp quá nhiều. Dùng **Trung bình** nếu thư viện rất lớn và bạn muốn tiết kiệm dung lượng. Chỉ dùng **Gốc** (không co giãn) cho master lưu trữ hoặc khi bạn thật sự cần chất lượng tối đa — nhưng lưu ý rằng một số trình phát cũ có thể gặp khó khăn với ảnh bìa nhúng rất lớn. **Gốc** thuộc bản nâng cấp tùy chỉnh cao cấp của Evertag.
+Với hầu hết người dùng: **Lớn**. Trông tuyệt trên điện thoại, iPad, Mac và màn hình ô tô hiện đại mà không làm phình các tệp quá nhiều. Dùng **Trung bình** nếu thư viện rất lớn và bạn muốn tiết kiệm dung lượng. Chỉ dùng **Bản gốc** (không co giãn) cho master lưu trữ hoặc khi bạn thật sự cần chất lượng tối đa — nhưng lưu ý rằng một số trình phát cũ có thể gặp khó khăn với ảnh bìa nhúng rất lớn. **Gốc** thuộc bản nâng cấp tùy chỉnh cao cấp của Evertag.
 {{% /ls-details %}}
 
 {{% ls-details title="Ảnh bìa lớn hơn có làm tệp của tôi to hơn không?" closed="true" %}}
@@ -250,11 +250,11 @@ Có. Nhúng ảnh bìa 3.000 × 3.000 px có thể thêm vài megabyte cho một
 {{% /ls-details %}}
 
 {{% ls-details title="Sao chép thẻ là gì và có nên bật không?" closed="true" %}}
-Sao chép thẻ ghi metadata cốt lõi vào cả ID3v1 (di sản 128 byte) và ID3v2 (hiện đại) của tệp. Chỉ bật nếu bạn nhắm tới các trình phát rất cũ hoặc phần cứng đọc ID3v1. Với mọi thiết bị hiện đại (smartphone, máy tính, dàn âm thanh ô tô đời mới), hãy để tắt.
+Nhân bản thẻ ghi metadata cốt lõi vào cả ID3v1 (di sản 128 byte) và ID3v2 (hiện đại) của tệp. Chỉ bật nếu bạn nhắm tới các trình phát rất cũ hoặc phần cứng đọc ID3v1. Với mọi thiết bị hiện đại (smartphone, máy tính, dàn âm thanh ô tô đời mới), hãy để tắt.
 {{% /ls-details %}}
 
 {{% ls-details title="Evertag có chỉnh sửa thẻ trực tiếp trên tệp đám mây không?" closed="true" %}}
-Có. Kết nối tới đám mây của bạn (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, v.v.) hoặc qua FTP/SFTP/NFS, mở một tệp và chỉnh sửa thẻ như thể nó là cục bộ. Evertag tải tệp về, áp dụng các chỉnh sửa của bạn, rồi tải bản đã cập nhật lên lại. Bạn có thể chọn giữa các chế độ «Luôn hỏi», «Tự động tải lên» hoặc «Không tải lên» trong cài đặt.
+Có. Kết nối tới đám mây của bạn (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, v.v.) hoặc qua FTP/SFTP/NFS, mở một tệp và chỉnh sửa thẻ như thể nó là cục bộ. Evertag tải tệp về, áp dụng các chỉnh sửa của bạn, rồi tải bản đã cập nhật lên lại. Bạn có thể chọn giữa «Hiển thị thông báo xác nhận», «Tự động cập nhật siêu dữ liệu của tệp» hoặc «Không cập nhật siêu dữ liệu của tệp» trong cài đặt.
 {{% /ls-details %}}
 
 {{% ls-details title="Có thể chỉnh sửa thẻ FLAC trên iPhone bằng Evertag không?" closed="true" %}}
@@ -266,7 +266,7 @@ Mở Evertag, vào Connections, chọn SFTP và nhập tên máy chủ hoặc IP
 {{% /ls-details %}}
 
 {{% ls-details title="Có thể chỉnh sửa thẻ cùng lúc trên nhiều tệp không?" closed="true" %}}
-Có. Bật **Chỉnh sửa tệp đồng thời** trong cài đặt. Chọn nhiều tệp, mở trình chỉnh sửa thẻ và bất kỳ trường nào bạn thay đổi sẽ áp dụng cho tất cả các tệp đã chọn. Đây là cách nhanh nhất để đặt cùng một album artist, năm hoặc thể loại cho toàn bộ album.
+Có. Bật **Chỉnh sửa tệp cùng lúc** trong cài đặt. Chọn nhiều tệp, mở trình chỉnh sửa thẻ và bất kỳ trường nào bạn thay đổi sẽ áp dụng cho tất cả các tệp đã chọn. Đây là cách nhanh nhất để đặt cùng một album artist, năm hoặc thể loại cho toàn bộ album.
 {{% /ls-details %}}
 
 {{% ls-details title="Cập nhật lên Evertag 4.2 có miễn phí không?" closed="true" %}}

@@ -65,12 +65,12 @@ Wykonaj te kroki, aby umożliwić płynny dostęp między komputerem a urządzen
 
 *Jeśli Twój komputer pojawia się w sekcji "Dostępne urządzenia":*
 
-Jeśli Twój komputer jest widoczny w sekcji "Dostępne urządzenia" i wybrałeś "Wszyscy: Tylko odczyt" w poprzednim kroku, po prostu dotknij swojego komputera, a połączy się automatycznie.
+Jeśli Twój komputer jest widoczny po dotknięciu "Dostępne urządzenia" w sekcji "Sieć lokalna" i wybrałeś "Wszyscy: Tylko odczyt" w poprzednim kroku, po prostu dotknij swojego komputera, a połączy się automatycznie.
 
 *Jeśli Twój komputer nie pojawia się automatycznie:*
 
-1. Dotknij "Połącz usługę w chmurze".
-2. Wybierz "SMB" na ekranie "Połącz usługę w chmurze".
+1. Dotknij "Połącz pamięć w chmurze".
+2. Wybierz "SMB" na ekranie "Połącz pamięć w chmurze".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Jeśli Twój komputer jest widoczny w sekcji "Dostępne urządzenia" i wybrałe�
   width="400"
 >}}
 
-6. Po podłączeniu komputera za pomocą protokołu SMB pojawi się on w sekcji "Usługi w chmurze" na ekranie "Połączenia".
+6. Po podłączeniu komputera za pomocą protokołu SMB pojawi się on w sekcji "Pamięć w chmurze" na ekranie "Połączenia".
 7. Otwórz podłączoną usługę i przejdź do żądanego folderu.
 
   {{< figure

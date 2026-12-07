@@ -10,7 +10,7 @@ keywords: ["beágyazott dalszövegek megtekintése iPhone", "Evermusic dalszöve
 {{< ls-author-byline >}}
 
 
-**Röviden:** Az Evermusic iPhone-ra és Macre megjeleníti a beágyazott dalszövegeket, megjegyzés tageket és külső .lrc fájlokat bármely hangsávhoz. Nyissa meg a lejátszót, koppintson a **További műveletek** gombra, majd válassza a **Megjegyzések** lehetőséget a dalszövegek megtekintéséhez három módban: Megjegyzések, Beágyazott dalszövegek és LRC fájl.
+**Röviden:** Az Evermusic iPhone-ra és Macre megjeleníti a beágyazott dalszövegeket, megjegyzés tageket és külső .lrc fájlokat bármely hangsávhoz. Nyissa meg a lejátszót, koppintson a **További műveletek** gombra, majd válassza a **Dalszövegek** lehetőséget a dalszövegek megtekintéséhez három módban: Megjegyzések, Beágyazott dalszövegek és LRC fájl.
 
 Fedezze fel, hogyan tekintheti meg egyszerűen a beágyazott dalszövegeket zenéjéhez iPhone-on vagy Macen az **Evermusic** alkalmazás segítségével. Legyen szó szövegről, dalszövegekről, megjegyzésekről vagy LRC fájlokról, ez az útmutató lépésről lépésre megmutatja, hogyan érheti el és élvezheti dalszövegeit zökkenőmentesen.
 
@@ -25,10 +25,10 @@ Fedezze fel, hogyan tekintheti meg egyszerűen a beágyazott dalszövegeket zen�
 3. Koppintson a **További műveletek** gombra a jobb felső sarokban.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Válassza a **Megjegyzések** menüpontot.  
+4. Válassza a **Dalszövegek** menüpontot.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. A **Szám megjegyzései** képernyőn húzza az ujját a három megjelenítési mód közötti váltáshoz:
+5. A **Dalszövegek** képernyőn húzza az ujját a három megjelenítési mód közötti váltáshoz:
    - **Megjegyzések**
    - **Beágyazott dalszövegek**
    - **LRC fájl**
@@ -48,17 +48,17 @@ Fedezze fel, hogyan tekintheti meg egyszerűen a beágyazott dalszövegeket zen�
 
 ## Gyors megjegyzés-hozzáférés engedélyezése az audiolejátszóból
 
-Válthat a **Borítókép**, **Várólista** és **Megjegyzések** nézetek között a nézet váltó gombbal az audiolejátszó képernyőjén.
+Válthat a **Borítókép**, **Várólista** és **Dalszövegek** nézetek között a nézet váltó gombbal az audiolejátszó képernyőjén.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
-1. Lépjen a **Beállítások > Audiolejátszó > Személyre szabás** menüpontra
-2. Görgessen a **Gombok a főképernyőn** részhez
-3. Engedélyezze a **Megjegyzések** menüpontot
+1. Lépjen a **Beállítások > Hanglejátszó > Személyre szabás** menüpontra
+2. Görgessen a **Műveletek a főképernyőn** részhez
+3. Engedélyezze a **Dalszövegek** menüpontot
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Térjen vissza a fő lejátszóhoz, és koppintson többször az **audió várólista gombra** a nézetek közötti váltáshoz és a **Megjegyzések** képernyő eléréséhez.
+Térjen vissza a fő lejátszóhoz, és koppintson többször az **audió várólista gombra** a nézetek közötti váltáshoz és a **Dalszövegek** képernyő eléréséhez.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ A beágyazott dalszövegek, megjegyzések vagy szinkronizált `.lrc` fájlok meg
 ## GYIK
 
 {{% ls-details title="Hogyan tekinthetem meg a beágyazott dalszövegeket az iPhone-omon?" closed="true" %}}
-Nyissa meg az Evermusicot, játsszon le egy dalt, koppintson a További műveletek gombra a teljes képernyős lejátszóban, és válassza a Megjegyzések lehetőséget. Húzza az ujját a Beágyazott dalszövegek fülre a hangfájl tagjeiben tárolt dalszövegek megtekintéséhez.
+Nyissa meg az Evermusicot, játsszon le egy dalt, koppintson a További műveletek gombra a teljes képernyős lejátszóban, és válassza a Dalszövegek lehetőséget. Húzza az ujját a Beágyazott dalszövegek fülre a hangfájl tagjeiben tárolt dalszövegek megtekintéséhez.
 {{% /ls-details %}}
 
 {{% ls-details title="Mi az LRC fájl és hogyan működik?" closed="true" %}}

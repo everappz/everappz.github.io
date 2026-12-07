@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Flacbox'
-description: "Flacbox SSS: iPhone, iPad ve Mac için FFmpeg aracılığıyla FLAC, DSD, ALAC, WMA, OGG, OPUS, APE desteği olan yüksek çözünürlüklü müzik oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, DLNA bağlantıları. Hi-Res ses, örnekleme hızı, perde düzeltme, çok kanallı çıkış, ekolayzer, CarPlay, widget'lar, AirPlay 2, Chromecast, çevrimdışı mod, M3U içe/dışa aktarma, ses yer imleri, sesli kitaplar, Wi-Fi Drive, USB DAC, yedekleme ve Premium planlar hakkında yanıtlar."
+description: "Flacbox SSS: iPhone, iPad ve Mac için FFmpeg aracılığıyla FLAC, DSD, ALAC, WMA, OGG, OPUS, APE desteği olan yüksek çözünürlüklü müzik oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, DLNA bağlantıları. Hi-Res ses, örnekleme hızı, perde düzeltme, çok kanallı çıkış, ekolayzır, CarPlay, widget'lar, AirPlay 2, Chromecast, çevrimdışı mod, M3U içe/dışa aktarma, ses yer imleri, sesli kitaplar, Wi-Fi Drive, USB DAC, yedekleme ve Premium planlar hakkında yanıtlar."
 keywords: [
   "Flacbox SSS", "Flacbox uygulaması", "yüksek çözünürlüklü müzik oynatıcı", "FLAC oynatıcı iPhone",
   "DSD oynatıcı iOS", "ALAC Mac oynatıcı", "FFmpeg müzik oynatıcı iOS", "kayıpsız müzik oynatıcı",
@@ -11,7 +11,7 @@ keywords: [
   "harici USB DAC iPhone", "Hi-Res ses iPhone", "24-bit 96 kHz iOS", "sesli kitap oynatıcı iPhone",
   "ses yer imleri iOS", "M3U aktarma iPhone", "M3U dışa aktarma", "ses etiketi düzenleyici",
   "Last.fm scrobbling", "Flacbox Premium", "Family Sharing müzik uygulaması",
-  "perde düzeltme müzik uygulaması", "oynatma hızı", "ses ekolayzer",
+  "perde düzeltme müzik uygulaması", "oynatma hızı", "ses ekolayzır",
   "Apple Music alternatifi", "iTunes dosya paylaşımı"
 ]
 tags: ["sss", "flacbox", "destek", "FLAC", "DSD", "hi-res", "FFmpeg", "CarPlay"]
@@ -52,7 +52,7 @@ Daha fazla ayrıntı için nasıl yapılır kılavuzlarımızı inceleyin:<br>
 
 **Flacbox**, tüm standart iOS ses formatlarını ve iPhone'da yerel olarak desteklenmeyen **WMA, OGG, OPUS, APE, DSD, DSF, DFF, TTA, MPC, WV** gibi birçok ek formatı desteklemek üzere geliştirilmiştir. Hemen hemen her formatı işlemek için özel bir ses motoru (sistem kodekleri + FFmpeg) kullanır ve **ayarlanabilir ses çıkış örnekleme hızı (44.1 – 96 kHz), çok kanallı çıkış (Mono → 5.1 → SDDS), IO tampon ayarı ve perde düzeltme (-1000 ile +1000 arası)** gibi audiofil seviyesinde özellikler sunar.<br><br>
 
-**Evermusic**, standart Apple ses formatlarını destekler ve **crossfade oynatma, gapless oynatma, mekansal ses, ses ekolayzer, oynatma hızı kontrolü** ve daha geniş bulut akışı araçları gibi tüketici dostu özellikler içerir. Ağırlıklı olarak MP3, AAC, ALAC veya FLAC kullanıyor ve crossfade, gapless veya mekansal ses istiyorsanız **Evermusic** daha iyi bir seçenek olabilir. Daha geniş bir ses formatı yelpazesiyle — özellikle DSD veya WMA — uyumluluk gerekiyorsa ve ses çıkış zinciri üzerinde ince kontrol istiyorsanız **Flacbox** doğru tercihtir.<br><br>
+**Evermusic**, standart Apple ses formatlarını destekler ve **crossfade oynatma, gapless oynatma, mekansal ses, ses ekolayzır, oynatma hızı kontrolü** ve daha geniş bulut akışı araçları gibi tüketici dostu özellikler içerir. Ağırlıklı olarak MP3, AAC, ALAC veya FLAC kullanıyor ve crossfade, gapless veya mekansal ses istiyorsanız **Evermusic** daha iyi bir seçenek olabilir. Daha geniş bir ses formatı yelpazesiyle — özellikle DSD veya WMA — uyumluluk gerekiyorsa ve ses çıkış zinciri üzerinde ince kontrol istiyorsanız **Flacbox** doğru tercihtir.<br><br>
 
 [Farklar hakkında daha fazla bilgi edinin](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-flacbox/)
 {{% /ls-details %}}
@@ -77,15 +77,15 @@ Ayrıca bulut hesabının bağlantısını uygulamanın içinden de kesebilirsin
 - **Çalma Listeleri** bölümünü açın.<br>
 - Sağ üst köşedeki **+** düğmesine veya **"..."** düğmesine dokunun ve **Yeni Çalma Listesi'ni** seçin.<br>
 - Oynatma listesi için bir ad girin ve **Kaydet'e** dokunun. **Şarkı Ekle** iletişim kutusu görünür.<br>
-- Oynatma listesine eklemek istediğiniz parçaları seçin, ardından **Tamamlandı'ya** dokunun.<br><br>
+- Oynatma listesine eklemek istediğiniz parçaları seçin, ardından **Bitti'ye** dokunun.<br><br>
 
-Varsayılan olarak, her şarkı bir oynatma listesine yalnızca bir kez eklenebilir. Yinelenen şarkılara izin vermek için **Ayarlar → Music Library → Çalma Listeleri → Çalma Listesinde Yinelemeler → Etkinleştir'i** etkinleştirin. Daha sonra şarkı sırasını değiştirebilir, oynatma listesini yeniden adlandırabilir, kapak görselini düzenleyebilir, ZIP olarak arşivleyebilir ve M3U, CSV veya TXT olarak dışa aktarabilirsiniz.<br><br>
+Varsayılan olarak, her şarkı bir oynatma listesine yalnızca bir kez eklenebilir. Yinelenen şarkılara izin vermek için **Ayarlar → Kütüphane → Çalma Listeleri → Çalma Listesinde Yinelenenler**'i etkinleştirin. Daha sonra şarkı sırasını değiştirebilir, oynatma listesini yeniden adlandırabilir, kapak görselini düzenleyebilir, ZIP olarak arşivleyebilir ve M3U, CSV veya TXT olarak dışa aktarabilirsiniz.<br><br>
 
 [Daha fazla bilgi edinin](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox hangi bulut hizmetlerini, medya sunucularını ve protokolleri destekler?" closed="true" %}}
-**Flacbox, neredeyse her popüler bulut depolama hizmetini, kendi kendine barındırılan medya sunucusunu, dosya paylaşım protokolünü ve S3 uyumlu nesne deposunu — hepsini tek bir Bulut depolamaya bağlan ekranından — destekler.**<br><br>
+**Flacbox, neredeyse her popüler bulut depolama hizmetini, kendi kendine barındırılan medya sunucusunu, dosya paylaşım protokolünü ve S3 uyumlu nesne deposunu — hepsini tek bir Bulut depolama hizmeti bağla ekranından — destekler.**<br><br>
 
 **Kişisel bulut depolama:** iCloud Drive · Google Drive · Dropbox · OneDrive (Kişisel ve İş) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘)<br><br>
 
@@ -102,35 +102,35 @@ Her bağlantı, desteklendiği durumlarda OAuth tabanlı yetkilendirme ile hizme
 [Daha fazla bilgi edinin](/docs/guide/flacbox/flacbox-guide-connections)
 {{% /ls-details %}}
 
-{{% ls-details title="Flacbox'ta ses ekolayzer nasıl kullanılır?" closed="true" %}}
-**Ses oynatıcı ekranını açın, Ekolayzer simgesine dokunun, ekolayzerı açın ve bir ön ayar seçin veya kendi ayarınızı oluşturmak için kaydırıcıları hareket ettirin.**<br><br>
+{{% ls-details title="Flacbox'ta ses ekolayzır nasıl kullanılır?" closed="true" %}}
+**Ses oynatıcı ekranını açın, Ekolayzır simgesine dokunun, ekolayzırı açın ve bir ön ayar seçin veya kendi ayarınızı oluşturmak için kaydırıcıları hareket ettirin.**<br><br>
 
 - **Ses Oynatıcı** ekranını açın.<br>
-- Ekranın altındaki **Ekolayzer** simgesine dokunun.<br>
-- Etkinleştirmek için ekolayzer ekranının sağ üst köşesindeki anahtarı değiştirin.<br>
+- Ekranın altındaki **Ekolayzır** simgesine dokunun.<br>
+- Etkinleştirmek için ekolayzır ekranının sağ üst köşesindeki anahtarı değiştirin.<br>
 - Mevcut ön ayarlardan birini seçin (Rock, Pop, Dance, Disco, Classical, Jazz, Acoustic, Bass Booster ve daha fazlası) veya kendi ön ayarınızı oluşturmak için bant kaydırıcılarını sürükleyin.<br>
 - Genel kazanç eklemek veya azaltmak için **ön amplifikatörü** kullanın. Özel ön ayarınızı herhangi bir ad altında kaydetmek için **Kaydet'e** dokunun.<br><br>
 
-Flacbox **10 bantlı ekolayzer** kullanır ve EQ, AirPlay, Chromecast ve CarPlay oynatma sırasında da kullanılabilir. Tam bir öğretici burada mevcuttur:<br>
-[Evermusic ve Flacbox ile iPhone, iPad, Mac'te ses ekolayzer nasıl kullanılır](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
+Flacbox **10 bantlı ekolayzır** kullanır ve EQ, AirPlay, Chromecast ve CarPlay oynatma sırasında da kullanılabilir. Tam bir öğretici burada mevcuttur:<br>
+[Evermusic ve Flacbox ile iPhone, iPad, Mac'te ses ekolayzır nasıl kullanılır](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta çevrimdışı mod nasıl etkinleştirilir?" closed="true" %}}
-**Bir bulut hizmeti bağlayın, bir müzik klasörü bulun, 'Daha fazla eylem → Çevrimdışı modu etkinleştirmek' öğesine dokunun — klasör ve ona eklenen tüm yeni dosyalar otomatik olarak Yerel Dosyalar → Çevrimdışı klasörler'e indirilir.**<br><br>
+**Bir bulut hizmeti bağlayın, bir müzik klasörü bulun, 'Daha fazla eylem → Çevrimdışı modu etkinleştir' öğesine dokunun — klasör ve ona eklenen tüm yeni dosyalar otomatik olarak Yerel Dosyalar → Çevrimdışı klasörler'e indirilir.**<br><br>
 
-- **Bir bulut hizmeti bağlayın:** **Bağlantılar** sekmesini açın. **Bir bulut hizmeti bağla'yı** seçin ve yönergeleri izleyin.<br>
+- **Bir bulut hizmeti bağlayın:** **Bağlantılar** sekmesini açın. **Bulut depolama hizmeti bağla**'yı seçin ve yönergeleri izleyin.<br>
 - **Müzik klasörüne gidin:** bağlı bulut hizmetini açın ve müzik klasörünüzü bulun.<br>
-- **Çevrimdışı modu etkinleştirin:** klasör adının yanındaki **"..."** düğmesine dokunun ve **Çevrimdışı modu etkinleştirmek'i** seçin.<br>
+- **Çevrimdışı modu etkinleştirin:** klasör adının yanındaki **"..."** düğmesine dokunun ve **Çevrimdışı modu etkinleştir'i** seçin.<br>
 - **İçeriği indirin:** seçilen klasör ve tüm içerikleri **Yerel Dosyalar → Çevrimdışı klasörler'e** indirilecektir.<br>
 - **Otomatik güncellemeler:** uygulama sürekli olarak değişiklikleri tarar. Çevrimiçi klasöre eklenen yeni dosyalar otomatik olarak indirilir.<br>
-- **Tarama zaman aşımını yapılandırın:** tarama sıklığını ayarlamak için **Ayarlar → Dosya Yöneticisi → Çevrimdışı klasörler → Zaman Aralığı'na** gidin.<br>
-- **Manuel senkronizasyon:** manuel olarak senkronize etmek için **Ayarlar → Dosya Yöneticisi → Çevrimdışı klasörler → Senkrone edilmiş çevrimdışı klasörler'e** gidin. **"..."** öğesine dokunun ve **Senkronizasyonu Başlat'ı** seçin.<br><br>
+- **Tarama zaman aşımını yapılandırın:** tarama sıklığını ayarlamak için **Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler için Senkronizasyon Aralığı**'na gidin.<br>
+- **Manuel senkronizasyon:** manuel olarak senkronize etmek için **Ayarlar → Dosya Yöneticisi → Çevrimdışı klasörler → Senkronize edilen çevrimdışı klasörler'e** gidin. **"..."** öğesine dokunun ve **Senkronizasyonu Başlat'ı** seçin.<br><br>
 
 [Daha fazla bilgi edinin](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da yerel olarak indirilen müzik nasıl oynatılır?" closed="true" %}}
-**Yerel Dosyalar'ı açın, 'Bu iPhone'daki Dosyalar'a gidin, 'Dosyaları Aç...' veya 'Klasörü Aç...' öğesine dokunun ve oynatmak istediğiniz ses dosyalarını veya klasörü seçin.**<br><br>
+**Yerel Dosyalar'ı açın, 'Bu iPhone'daki Dosyalar'a gidin, 'Dosyaları aç...' veya 'Bir klasör aç...' öğesine dokunun ve oynatmak istediğiniz ses dosyalarını veya klasörü seçin.**<br><br>
 
 Uygulama, klasörün içeriğini tarar, bulunan ses dosyalarını oynatıcı kuyruğuna ekler ve bunları uygulama paketine hiçbir şey kopyalamadan orijinal konumlarından doğrudan oynatır.<br><br>
 
@@ -138,27 +138,27 @@ Uygulama, klasörün içeriğini tarar, bulunan ses dosyalarını oynatıcı kuy
 **Yerel Dosyalar** ekranını açın, **Hızlı Erişim'e** gidin ve **Favoriler'e** dokunarak **Favori Dosyalar** ekranına erişin. Sağ üst köşedeki daha fazla eylem düğmesine **"..."** dokunun ve **Klasör Ekle'yi** seçin. İstediğiniz klasöre gidin ve onaylamak için **Aç'a** dokunun. Klasörünüz **Favori Dosyalar'a** eklenerek adımları tekrarlamadan müziğinize hızlı erişim sağlar.<br><br>
 
 **Yerel Dosyaları Müzik Kitaplığına Aktarma**<br>
-Yerel dosyalarınızı müzik kitaplığınızda düzenlemeyi tercih ediyorsanız, **Müzik Kitaplığı** ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve **+ Müzik Ekle'yi** seçin. **Yerel Dosyalar** menü öğesini seçin, **Bu iPhone'daki Dosyalar** bölümüne aşağı kaydırın ve **Dosyaları Aç...'** a dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için **Aç'a** dokunun. Uygulama seçilen dosyaları tarar ve sanatçı, albüm ve tür gibi meta verilere göre düzenleyerek müzik kitaplığınıza ekler.<br><br>
+Yerel dosyalarınızı müzik kitaplığınızda düzenlemeyi tercih ediyorsanız, **Kütüphane** ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve **+ Müzik Ekle'yi** seçin. **Yerel Dosyalar** menü öğesini seçin, **Bu iPhone'daki Dosyalar** bölümüne aşağı kaydırın ve **Dosyaları aç...**'ya dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için **Aç'a** dokunun. Uygulama seçilen dosyaları tarar ve sanatçı, albüm ve tür gibi meta verilere göre düzenleyerek müzik kitaplığınıza ekler.<br><br>
 
 **Yerel Dosyaları Oynatma Listesine Ekleme**<br>
-Yerel dosyaları bir oynatma listesine eklemek için **Çalma Listeleri** ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. **+ Yeni Çalma Listesi'ni** seçin, yeni oynatma listeniz için bir ad girin ve sonraki ekranda **Yerel Dosyalar** seçeneğini seçin. **Bu iPhone'daki Dosyalar** bölümüne aşağı kaydırın ve **Dosyaları Aç...'** a dokunun. Eklemek istediğiniz ses dosyalarını seçin ve onaylamak için **Aç'a** dokunun. Dosyalar, daha fazla düğmesini kullanarak şarkı sırasını değiştirebileceğiniz ve diğer işlemleri gerçekleştirebileceğiniz oynatma listenize eklenir.<br><br>
+Yerel dosyaları bir oynatma listesine eklemek için **Çalma Listeleri** ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. **+ Yeni Çalma Listesi'ni** seçin, yeni oynatma listeniz için bir ad girin ve sonraki ekranda **Yerel Dosyalar** seçeneğini seçin. **Bu iPhone'daki Dosyalar** bölümüne aşağı kaydırın ve **Dosyaları aç...**'ya dokunun. Eklemek istediğiniz ses dosyalarını seçin ve onaylamak için **Aç'a** dokunun. Dosyalar, daha fazla düğmesini kullanarak şarkı sırasını değiştirebileceğiniz ve diğer işlemleri gerçekleştirebileceğiniz oynatma listenize eklenir.<br><br>
 
 [Daha fazla bilgi edinin](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Oynatma listesini kaldığım yerden nasıl devam ettirebilirim?" closed="true" %}}
-**Ayarlar → Ses Oynatıcı → Genel'de Ses Oynatıcı Durumunu Kaydet'i etkinleştirin, ardından tam son konumdan devam etmek için herhangi bir oynatma listesinin, albümün, sanatçının veya klasörün üst kısmındaki Oynatmaya Devam Et'e dokunun.**<br><br>
+**Ayarlar → Ses Oynatıcı → Genel'de Oynatma Kuyruğunu Kaydet'i etkinleştirin, ardından tam son konumdan devam etmek için herhangi bir oynatma listesinin, albümün, sanatçının veya klasörün üst kısmındaki Oynatmaya Devam Et'e dokunun.**<br><br>
 
 Başka bir oynatma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört işlem göreceksiniz: **Ara, Oynatmaya Devam Et, Tümünü Oynat** ve **Tümünü Karıştır**. Oynatma listesini son kaydedilen durumdan ve medya konumundan devam ettirmek için **Oynatmaya Devam Et'e** dokunun. Sesli kitaplar ve uzun miksler için kullanışlı olan, her bir parça içindeki konumu hatırlamak için **Oynatma Konumunu Kaydet'i** de etkinleştirebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta şarkı sözleri nasıl görüntülenir?" closed="true" %}}
-**Tam ekran ses oynatıcısını açın, '...' → Yorumları Görüntüle'ye dokunun, ardından Yorumlar, Gömülü Sözler ve LRC Dosyası modları arasında geçiş yapmak için kaydırın.**<br><br>
+**Tam ekran ses oynatıcısını açın, '...' → Şarkı Sözleri'ne dokunun, ardından Yorumlar, Gömülü Sözler ve LRC Dosyası modları arasında geçiş yapmak için kaydırın.**<br><br>
 
 1. Bir parça oynatmaya başlayın.<br>
 2. Tam ekran ses oynatıcısını açın.<br>
 3. Sağ üst köşedeki **Daha fazla eylem** düğmesine dokunun.<br>
-4. **Yorumları Görüntüle'yi** seçin.<br>
+4. **Şarkı Sözleri**'ni seçin.<br>
 5. **Yorumlar**, **Gömülü Sözler** ve **LRC Dosyası** modları arasında geçiş yapmak için sağa kaydırın.<br><br>
 
 **Modlar:**<br>
@@ -172,7 +172,7 @@ Başka bir oynatma listesine geçip geri döndüğünüzde, albüm kapağının 
 {{% ls-details title="Bilgisayarımdan Flacbox'a müzik nasıl aktarılır?" closed="true" %}}
 **SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive veya iTunes / Finder Dosya Paylaşımı aracılığıyla Flacbox'a müzik aktarabilirsiniz — dosyaları cihazınıza maruz bırakan herhangi bir yöntem çalışır.**<br><br>
 
-**SMB** protokolünü kullanarak bir bilgisayar bağlamak için **Bir bulut hizmeti bağla → SMB'ye** dokunun. URL alanına bilgisayarın IP adresini ve paylaşılan klasör adını `smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı` biçiminde girin, giriş adınızı ve şifrenizi girin, ardından **Tamamlandı'ya** dokunun. Bağlantı başarılıysa, paylaşım Bağlantılar ekranının **Bulut Hizmetleri** bölümünde görünür.<br><br>
+**SMB** protokolünü kullanarak bir bilgisayar bağlamak için **Bulut depolama hizmeti bağla → SMB**'ye dokunun. URL alanına bilgisayarın IP adresini ve paylaşılan klasör adını `smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı` biçiminde girin, giriş adınızı ve şifrenizi girin, ardından **Bitti'ye** dokunun. Bağlantı başarılıysa, paylaşım Bağlantılar ekranının **Bulut Depolama** bölümünde görünür.<br><br>
 
 [Tam öğretici: SMB protokolünü kullanarak bilgisayarınızdan iPhone'a dosya aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -193,16 +193,16 @@ Başka bir oynatma listesine geçip geri döndüğünüzde, albüm kapağının 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta bulut depolamadan müzik nasıl indirilir?" closed="true" %}}
-**Bağlı bulut hizmetini açın, bir klasöre gidin, '...' → Seçmek'e dokunun, dosyaları seçin, ardından İndirmek'e dokunun — çevrimdışı oynatma için Yerel Dosyalar'a kaydedilirler.**<br><br>
+**Bağlı bulut hizmetini açın, bir klasöre gidin, '...' → Seç'e dokunun, dosyaları seçin, ardından İndir'e dokunun — çevrimdışı oynatma için Yerel Dosyalar'a kaydedilirler.**<br><br>
 
 Müzik indirip çevrimdışı dinleyebilmek için en az bir bulut hesabı bağlamanız gerekir. **Bağlantılar** ekranını açın ve hesabınızı ekleyin.<br><br>
 
 **Buluttan müzik indirmek için:**<br>
 - Bağlı bulut hizmetini açın.<br>
 - İndirmek istediğiniz müziği içeren klasörün içine gidin.<br>
-- Sağ üst köşedeki **"..."** düğmesine dokunun ve **Seçmek'i** seçin.<br>
-- İndirmek istediğiniz dosyaları seçin ve ekranın alt kısmındaki **İndirmek** düğmesine dokunun.<br>
-- **Yerel Dosyalar → Aktarım Kuyruğu'nda** ilerlemeyi takip edin.<br><br>
+- Sağ üst köşedeki **"..."** düğmesine dokunun ve **Seç'i** seçin.<br>
+- İndirmek istediğiniz dosyaları seçin ve ekranın alt kısmındaki **İndir** düğmesine dokunun.<br>
+- **Yerel Dosyalar → Dosya Aktarımları**'nda ilerlemeyi takip edin.<br><br>
 
 **Bir sanatçı, albüm, oynatma listesi veya tür için çevrimdışı modu etkinleştirmek için:**<br>
 - **Sanatçı / Albüm / Çalma Listesi / Tür** ekranını açın.<br>
@@ -228,9 +228,9 @@ Desteklenen dosya uzantılarının tam listesi:<br><br>
 - **Bulut dosyaları** için sesli kitaplarınıza uzaktan erişmek üzere Flacbox uygulamasının içinden iCloud Drive, Google Drive, Dropbox ve diğer hizmetleri bağlayın.<br><br>
 
 **Oynatma Özellikleri**<br>
-- **Müzik Kitaplığı** veya **Yerel Dosyalar** aracılığıyla sesli kitaplarınıza gidin.<br>
+- **Kütüphane** veya **Yerel Dosyalar** aracılığıyla sesli kitaplarınıza gidin.<br>
 - Flacbox, **oynat, duraklat, atla** ve **ayarlanabilir oynatma hızını** destekler.<br>
-- 15, 30, 60 veya başka herhangi bir aralıkla hızlı gezinme için ayarlarda **Zamanı Atla** düğmelerini etkinleştirin.<br>
+- 15, 30, 60 veya başka herhangi bir aralıkla hızlı gezinme için ayarlarda **İleri atla** ve **Geri atla** düğmelerini etkinleştirin.<br>
 - Yerinizi kaydetmek için **Ses Yer İmleri** oluşturun — bölümler veya favori pasajlar için mükemmel.<br>
 - Uygulamayı kapattıktan sonra bile kaldığınız yerden devam etmek için **Oynatmaya Devam Et'i** kullanın.<br><br>
 
@@ -247,13 +247,13 @@ Flacbox, iPhone, iPad ve Mac'teki sesli kitap severlere eksiksiz bir çözüm su
 **Evet — Flacbox, SMB, WebDAV, FTP / FTPS, SFTP, NFS ve DLNA / UPnP protokollerini kullanarak NAS bağlantılarını destekler; bu da Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** ve bu standart protokollerden birini sunan diğer NAS'larla çalıştığı anlamına gelir.<br><br>
 
 **SMB protokolünü kullanarak NAS bağlamak için:**<br>
-- **Bir bulut hizmeti bağla → SMB'ye** dokunun.<br>
+- **Bulut depolama hizmeti bağla → SMB**'ye dokunun.<br>
 - NAS sunucusu IP adresini ve paylaşılan klasör adını `smb://ip-adresiniz/paylaşılan-klasör` biçiminde girin.<br>
 - Protokol sürümünü seçin: **Otomatik**, **SMB1** veya **SMB2**.<br>
 - Giriş adınızı ve şifrenizi girin (gerekiyorsa).<br>
-- **Tamamlandı'ya** dokunun.<br><br>
+- **Bitti'ye** dokunun.<br><br>
 
-Bağlantı başarılıysa, **Bulut Hizmetleri** bölümünde NAS'ınızı görürsünüz.<br>
+Bağlantı başarılıysa, **Bulut Depolama** bölümünde NAS'ınızı görürsünüz.<br>
 [Tam öğreticiyi okuyun](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **WebDAV protokolü aracılığıyla bağlanmak için:**<br>
@@ -277,10 +277,10 @@ Bağlantı başarılıysa, **Bulut Hizmetleri** bölümünde NAS'ınızı görü
 {{% ls-details title="Flacbox Plex, Jellyfin, Emby, Subsonic ve Navidrome'u destekler mi?" closed="true" %}}
 **Evet — Flacbox, Plex Media Server, Jellyfin, Emby, Subsonic ve Navidrome'a yerel olarak bağlanır**, böylece temel dosya paylaşımını asla açığa çıkarmadan kendi kendine barındırılan müzik kitaplığınızı akışla dinleyebilirsiniz.<br><br>
 
-- **Plex Media Server** — **Bulut depolamaya bağlan → Plex'e** dokunun, Plex hesabınızla giriş yapın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları **Mevcut Cihazlar'da** da otomatik olarak keşfedilir.<br>
-- **Jellyfin** (açık kaynak) — **Bulut depolamaya bağlan → Jellyfin'e** dokunun, sunucu URL'nizi (`http://sunucu-ip:8096` gibi) ve kimlik bilgilerinizi girin.<br>
-- **Emby** — **Bulut depolamaya bağlan → Emby'ye** dokunun, ardından sunucu URL'sini ve girişi girin.<br>
-- **Subsonic ve Subsonic uyumlu sunucular** — **Bulut depolamaya bağlan → Subsonic'e** dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Bu, orijinal **Subsonic** sunucusunun yanı sıra **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile çalışır — Subsonic API'sini konuşan her şeyle.<br><br>
+- **Plex Media Server** — **Bulut depolama hizmeti bağla → Plex'e** dokunun, Plex hesabınızla giriş yapın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları **Mevcut Cihazlar'da** da otomatik olarak keşfedilir.<br>
+- **Jellyfin** (açık kaynak) — **Bulut depolama hizmeti bağla → Jellyfin'e** dokunun, sunucu URL'nizi (`http://sunucu-ip:8096` gibi) ve kimlik bilgilerinizi girin.<br>
+- **Emby** — **Bulut depolama hizmeti bağla → Emby'ye** dokunun, ardından sunucu URL'sini ve girişi girin.<br>
+- **Subsonic ve Subsonic uyumlu sunucular** — **Bulut depolama hizmeti bağla → Subsonic'e** dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Bu, orijinal **Subsonic** sunucusunun yanı sıra **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile çalışır — Subsonic API'sini konuşan her şeyle.<br><br>
 
 Bağlandıktan sonra sunucu, Bağlantılar ekranında bulut hesaplarınızın yanında görünür. Sanatçılara, Albümlere, Türlere, Çalma Listelerine ve sunucunun kendi klasör düzenine göre göz atabilir, çevrimdışı oynatma için parçaları indirebilir, ses oynatıcısında kuyruğa alabilir ve hatta küresel Sanatçılar / Albümler / Türler / Besteciler görünümlerinizde görünmeleri için Flacbox'ın müzik kitaplığına ekleyebilirsiniz.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Bağlandıktan sonra sunucu, Bağlantılar ekranında bulut hesaplarınızın ya
 {{% ls-details title="Flacbox FTP, FTPS, SFTP ve NFS'i destekler mi?" closed="true" %}}
 **Evet — Flacbox, klasik Unix dosya aktarım protokollerini destekler: FTP, FTPS, SFTP (SSH Dosya Aktarım Protokolü) ve NFS.**<br><br>
 
-- **FTP / FTPS** — **Bulut depolamaya bağlan → FTP'ye** dokunun, ana bilgisayar URL'sini `ftp://sunucu-adı` biçiminde girin (veya şifreli bağlantı için `ftps://sunucu-adı`), giriş adınızı ve şifrenizi sağlayın, ardından **Tamamlandı'ya** dokunun.<br>
-- **SFTP** — **Bulut depolamaya bağlan → SFTP'ye** dokunun, sunucu adresini girin ve bir parola veya SSH anahtar çiftiyle kimlik doğrulaması yapın. SFTP, NAS cihazları, Linux ana bilgisayarları ve `sshd` çalıştıran herhangi bir sunucuyla çalışır.<br>
-- **NFS (Ağ Dosya Sistemi)** — **Bulut depolamaya bağlan → NFS'ye** dokunun ve sunucu adresini ve dışa aktarılan yolu girin. Linux ana bilgisayarları, BSD sunucuları ve SMB yerine NFS'yi tercih eden NAS cihazları için kullanışlıdır.<br><br>
+- **FTP / FTPS** — **Bulut depolama hizmeti bağla → FTP'ye** dokunun, ana bilgisayar URL'sini `ftp://sunucu-adı` biçiminde girin (veya şifreli bağlantı için `ftps://sunucu-adı`), giriş adınızı ve şifrenizi sağlayın, ardından **Bitti'ye** dokunun.<br>
+- **SFTP** — **Bulut depolama hizmeti bağla → SFTP'ye** dokunun, sunucu adresini girin ve bir parola veya SSH anahtar çiftiyle kimlik doğrulaması yapın. SFTP, NAS cihazları, Linux ana bilgisayarları ve `sshd` çalıştıran herhangi bir sunucuyla çalışır.<br>
+- **NFS (Ağ Dosya Sistemi)** — **Bulut depolama hizmeti bağla → NFS'ye** dokunun ve sunucu adresini ve dışa aktarılan yolu girin. Linux ana bilgisayarları, BSD sunucuları ve SMB yerine NFS'yi tercih eden NAS cihazları için kullanışlıdır.<br><br>
 
 Bu, Flacbox'ın da yerel olarak desteklediği **SMB (SMB1, SMB2, Otomatik), WebDAV (HTTP / HTTPS)** ve **DLNA / UPnP'ye** ek olarak gelir.
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ Bu, Flacbox'ın da yerel olarak desteklediği **SMB (SMB1, SMB2, Otomatik), WebD
 {{% ls-details title="Flacbox S3 uyumlu nesne depolamayı (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2) destekler mi?" closed="true" %}}
 **Evet — Flacbox, AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve S3-API uç noktasunu açığa çıkaran diğer hizmetlerle çalışan S3 uyumlu bir konektör içerir.**<br><br>
 
-**Bulut depolamaya bağlan → S3 depolama'ya** dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve depo adını girin. Bağlandıktan sonra depo, diğer bulut hizmetlerinizin yanında görünür — tam olarak aynı şekilde göz atabilir, akış yapabilir, indirebilir, senkronize edebilir ve müzik kitaplığınıza parça ekleyebilirsiniz.
+**Bulut depolama hizmeti bağla → S3 depolama'ya** dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve depo adını girin. Bağlandıktan sonra depo, diğer bulut hizmetlerinizin yanında görünür — tam olarak aynı şekilde göz atabilir, akış yapabilir, indirebilir, senkronize edebilir ve müzik kitaplığınıza parça ekleyebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox Apple CarPlay'i destekler mi?" closed="true" %}}
@@ -306,7 +306,7 @@ Bu, Flacbox'ın da yerel olarak desteklediği **SMB (SMB1, SMB2, Otomatik), WebD
 
 Telefonunuzu elinize almadan bulut depolamadan akış yapabilir, çevrimdışı parçalar oynatabilir, karıştırma, tekrarlama, kuyruk yönetimi ve hatta **ses ekölayzer** kontrolünü yapabilirsiniz. CarPlay kullanmak için iPhone'unuzda Siri'nin etkin olduğundan emin olun, ardından **USB veya kablosuz CarPlay** aracılığıyla aracınıza bağlayın.<br><br>
 
-CarPlay deneyimini **Ayarlar → CarPlay'de** ince ayar yapın — sıralama seçenekleri, içerik yükleme limiti (sayfalandırma), menü simgeleri gradyan rengi, büyük kitaplıklarda daha hızlı yükleme için görüntülerin gösterilip gösterilmeyeceği ve ani yüksek sesi önlemek için **Bağlandığında Oynatmayı Durdur**.<br><br>
+CarPlay deneyimini **Ayarlar → CarPlay'de** ince ayar yapın — sıralama seçenekleri, sayfa başına öğe sayısı (sayfalandırma), renk şeması ve büyük kitaplıklarda daha hızlı yükleme için görüntülerin gösterilip gösterilmeyeceği.<br><br>
 
 [Tam kılavuzu okuyun](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -341,23 +341,23 @@ Not: En iyi performans için JavaScript'in etkinleştirildiğinden ve en son tar
 {{% ls-details title="Flacbox iPhone'da FLAC oynatır mı?" closed="true" %}}
 **Evet — Flacbox, gömülü albüm kapağı, sözler ve meta veri desteğiyle birlikte çok yüksek çözünürlüklü dosyalar dahil olmak üzere iPhone, iPad ve Mac'te FLAC kayıpsız sesi yerel olarak oynatır.**<br><br>
 
-FLAC dosyaları, dönüştürme veya dönüştürme işlemi olmadan bağlı bulut depolamadan doğrudan akışla oynatılır veya yerel olarak oynatılır. Çok yüksek çözünürlüklü dosyalarda en iyi sonuçlar için **Ses Codec'i** **Sistem Codec + FFmpeg** olarak ayarlanmış halde bırakın veya örnekleme hızını ve perde düzeltmeyi de ayarlayabilmek için **Ayarlar → Ses Oynatıcı → Genel'den FFmpeg'i** seçin.
+FLAC dosyaları, dönüştürme veya dönüştürme işlemi olmadan bağlı bulut depolamadan doğrudan akışla oynatılır veya yerel olarak oynatılır. Çok yüksek çözünürlüklü dosyalarda en iyi sonuçlar için **Oynatma Altyapısı**'nı **Standart** olarak bırakın veya örnekleme hızını ve perde düzeltmeyi de ayarlayabilmek için **Ayarlar → Ses Oynatıcı → Genel**'den **Evrensel** (FFmpeg) seçeneğini belirleyin.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox DSD, DSF ve DFF dosyalarını oynatır mı?" closed="true" %}}
 **Evet — Flacbox, birlikte gelen FFmpeg motoru aracılığıyla DSD ailesi formatlarını (DSF, DFF) oynatır.** Çoğu tüketici DAC'ı Lightning / USB-C aracılığıyla yerel DSD'yi kabul etmez, bu nedenle DSD çıkıştan önce gerçek zamanlı olarak PCM'e decode edilir.<br><br>
 
-DSD ile en iyi sonuçlar için **Ayarlar → Ses Oynatıcı → Genel'de** **Ses Codec'ini** **FFmpeg'e** değiştirin ve DAC'ınıza uyan **88,2 kHz** veya **96 kHz** **Ses Çıkış Örnekleme Hızını** seçin. Tam şeffaf decode için Flacbox'ı bir USB veya Lightning DAC ile eşleştirin.
+DSD ile en iyi sonuçlar için **Ayarlar → Ses Oynatıcı → Genel**'de **Oynatma Altyapısı**'nı **Evrensel** olarak değiştirin ve DAC'ınıza uyan **88,2 kHz** veya **96 kHz** **Ses Çıkışı Örnekleme Hızı**'nı seçin. Tam şeffaf decode için Flacbox'ı bir USB veya Lightning DAC ile eşleştirin.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox Hi-Res sesi (24-bit / 96 kHz) destekler mi?" closed="true" %}}
-**Evet — Flacbox, 44,1, 48, 64, 88,2 ve 96 kHz yapılandırılabilir çıkış örnekleme hızlarıyla FFmpeg motoru aracılığıyla Hi-Res ses oynatmayı destekler.**<br><br>
+**Evet — Flacbox, 8 kHz ile 384 kHz arasında (44,1, 48, 88,2, 96, 176,4, 192, 352,8 ve 384 kHz dahil) yapılandırılabilir çıkış örnekleme hızlarıyla FFmpeg motoru aracılığıyla Hi-Res ses oynatmayı destekler.**<br><br>
 
-**Ayarlar → Ses Oynatıcı → Genel'de** **Ses Codec'ini** **FFmpeg'e** değiştirin, ardından tercih ettiğiniz **Ses Çıkış Örnekleme Hızını** ve kanal sayısını seçin. iPhone, iPad veya Mac'inizden bit mükemmel çıkış almak için uyumlu bir **harici DAC veya USB / Lightning ses arayüzü** ile eşleştirin.
+**Ayarlar → Ses Oynatıcı → Genel**'de **Oynatma Altyapısı**'nı **Evrensel** olarak değiştirin, ardından tercih ettiğiniz **Ses Çıkışı Örnekleme Hızı**'nı ve kanal sayısını seçin. iPhone, iPad veya Mac'inizden bit mükemmel çıkış almak için uyumlu bir **harici DAC veya USB / Lightning ses arayüzü** ile eşleştirin.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox ile harici USB DAC nasıl kullanılır?" closed="true" %}}
-**USB DAC'ınızı iPhone, iPad veya Mac'e (Lightning-to-USB, USB-C veya doğrudan bağlantı aracılığıyla) takın, ardından Ayarlar → Ses Oynatıcı → Genel'de FFmpeg codec'ine geçin ve DAC'ınızın beklediği örnekleme hızını ve kanal sayısını seçin.**<br><br>
+**USB DAC'ınızı iPhone, iPad veya Mac'e (Lightning-to-USB, USB-C veya doğrudan bağlantı aracılığıyla) takın, ardından Ayarlar → Ses Oynatıcı → Genel'de oynatma altyapısını Evrensel olarak değiştirin ve DAC'ınızın beklediği örnekleme hızını ve kanal sayısını seçin.**<br><br>
 
 Birçok audiofil DAC, **Stereo** çıkışıyla **88,2 kHz** veya **96 kHz** tercih eder. Düşük gecikme için **Ses Çıkış Tercih Edilen IO Tampon Süresini** yaklaşık **5 ms (0,005 s)** değerine düşürün, ardından bozulma duyarsanız biraz artırın. Flacbox, AudioQuest, iFi, Chord, FiiO, Topping ve diğerlerinden ürünler dahil olmak üzere çoğu class-compliant USB DAC ve Lightning DAC ile çalışır.
 {{% /ls-details %}}
@@ -369,15 +369,15 @@ Dönüştürme gerekmez: dosyaları iCloud Drive, Dropbox, Google Drive veya NAS
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox çok kanallı veya 5.1 surround çıkışı destekler mi?" closed="true" %}}
-**Evet — Flacbox, Ayarlar → Ses Oynatıcı → Genel → Ses Çıkış Kanal Sayısı'nda (FFmpeg codec gereklidir) Mono, Stereo, Center/Sol/Sağ, Center/Sol/Sağ/Surround, ITU BS.775-1, 5.1 Surround ve SDDS seçeneklerinden birini seçmenize olanak tanır.**<br><br>
+**Evet — Flacbox, Ayarlar → Ses Oynatıcı → Genel → Ses Çıkışı Kanal Sayısı'nda (Evrensel oynatma altyapısı gereklidir) Mono, Stereo, Center/Sol/Sağ, Center/Sol/Sağ/Surround, ITU BS.775-1, 5.1 Surround ve SDDS seçeneklerinden birini seçmenize olanak tanır.**<br><br>
 
 Bu, harici çok kanallı DAC'lar ve AV alıcılarıyla kullanışlıdır. Çoğu kullanıcı, belirli çok kanallı donanımları bağlı olmadıkça **Stereo'ya** bağlı kalmalıdır; çünkü iPhone'un yerleşik hoparlörleri ve çoğu kulaklık yalnızca stereodur.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox perde düzeltmeyi destekler mi?" closed="true" %}}
-**Evet — Flacbox, Ayarlar → Ses Oynatıcı → Perde Düzeltme'de yapılandırılabilir, -1000 ile +1000 sent arasında geniş bir aralıkta perde düzeltme sunar.**<br><br>
+**Evet — Flacbox, Ayarlar → Ses Oynatıcı → Ton Düzeltme'de yapılandırılabilir, -1000 ile +1000 sent arasında geniş bir aralıkta perde düzeltme sunar.**<br><br>
 
-Daha ince ayarlar için **Hassas Mod'u** kullanın (sağ üst köşedeki yapılandırma simgesine dokunun). Perde düzeltme, **FFmpeg** codec yolunda mevcuttur, bu nedenle erişmek için **Ayarlar → Ses Oynatıcı → Genel → Ses Codec'i** altında **FFmpeg'i** seçtiğinizden emin olun.
+Daha ince ayarlar için **Hassas Mod'u** kullanın (sağ üst köşedeki yapılandırma simgesine dokunun). Perde düzeltme, **Evrensel** ve **Ses Efektleri** oynatma altyapılarıyla kullanılabilir; bu nedenle erişmek için **Ayarlar → Ses Oynatıcı → Genel → Oynatma Altyapısı** altında bunlardan birini seçtiğinizden emin olun.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'a M3U, M3U8 veya CUE oynatma listesi nasıl içe aktarılır?" closed="true" %}}
@@ -389,7 +389,7 @@ Uygulama oynatma listesi dosyasını ayrıştırır, depolamanızda başvurulan 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'tan oynatma listesi M3U, CSV veya TXT olarak nasıl dışa aktarılır?" closed="true" %}}
-**Oynatma listesini açın, '...' menüsüne dokunun ve 'Şarkı Listesini Dışa Aktar'ı seçin — sonucu M3U, M3U8, CSV veya TXT olarak kaydedebilirsiniz.**<br><br>
+**Oynatma listesini açın, '...' menüsüne dokunun ve 'Listeyi Dışa Aktar'ı seçin — sonucu M3U, M3U8, CSV veya TXT olarak kaydedebilirsiniz.**<br><br>
 
 Aynı işlem albümler, sanatçılar, türler, Son Çalınanlar listesi ve Favoriler listesi için de mevcuttur. Diğer oynatıcılara yeniden aktarmak için M3U, elektronik tablolar için CSV ve basit, insan tarafından okunabilir bir kopya için TXT kullanın.<br><br>
 
@@ -399,35 +399,35 @@ Aynı işlem albümler, sanatçılar, türler, Son Çalınanlar listesi ve Favor
 {{% ls-details title="Flacbox'tan Google Chromecast veya AirPlay'e müzik nasıl aktarılır?" closed="true" %}}
 **Ses oynatıcısını açın, AirPlay veya Chromecast simgesine dokunun ve listeden hoparlörünüzü, TV'nizi veya AV alıcınızı seçin.**<br><br>
 
-Hem **AirPlay 2** hem de **Google Chromecast**, iOS'ta desteklenir — düğmeler **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana Ekran İşlemleri** aracılığıyla ana oynatıcı ekranına eklenebilir. Bazı yüksek çözünürlüklü formatların Chromecast oynatması için dönüştürülmesi gerekebilir. AirPlay 2 aynı zamanda aynı anda birden fazla HomePod veya Apple TV'de oynatmanıza da olanak tanır.
+Hem **AirPlay 2** hem de **Google Chromecast**, iOS'ta desteklenir — düğmeler **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler** aracılığıyla ana oynatıcı ekranına eklenebilir. Bazı yüksek çözünürlüklü formatların Chromecast oynatması için dönüştürülmesi gerekebilir. AirPlay 2 aynı zamanda aynı anda birden fazla HomePod veya Apple TV'de oynatmanıza da olanak tanır.
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone Giriş Ekranı veya Kilit Ekranında Flacbox widget'ları nasıl etkinleştirilir?" closed="true" %}}
 **Ayarlar → Widget'lar'da widget güncellemelerini etkinleştirin, ardından Giriş Ekranınıza veya Kilit Ekranınıza uzun basın, '+' simgesine dokunun, 'Flacbox'ı arayın ve bir widget boyutu seçin.**<br><br>
 
-Widget, kapak ve temel bilgilerle birlikte o anda oynatılan parçayı gösterir. Widget yenilemeleri az miktarda enerji kullandığından **Widget'ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca aktif olarak widget kullanıyorsanız açın. Widget'lar iPhone ve iPad Giriş Ekranı ve Kilit Ekranı'nda ve ayrıca macOS Bildirim Merkezi'nde çalışır.
+Widget, kapak ve temel bilgilerle birlikte o anda oynatılan parçayı gösterir. Widget yenilemeleri az miktarda enerji kullandığından **Widget’ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca aktif olarak widget kullanıyorsanız açın. Widget'lar iPhone ve iPad Giriş Ekranı ve Kilit Ekranı'nda ve ayrıca macOS Bildirim Merkezi'nde çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'tan MP3 etiketleri nasıl düzenlenir?" closed="true" %}}
-**Herhangi bir parçada '...' öğesine dokunun ve yerleşik etiket düzenleyicisini açmak için Ses etiketlerini düzenlemek'i seçin — başlık, sanatçı, albüm, yıl, tür, sözler, albüm kapağı ve daha fazlasını değiştirebilirsiniz.**<br><br>
+**Herhangi bir parçada '...' öğesine dokunun ve yerleşik etiket düzenleyicisini açmak için Ses etiketlerini düzenle'i seçin — başlık, sanatçı, albüm, yıl, tür, sözler, albüm kapağı ve daha fazlasını değiştirebilirsiniz.**<br><br>
 
-Çevrimiçi dosyalar için Flacbox, parçayı geçici olarak indirir, düzenlemenize olanak tanır ve ardından bulut hizmetine yeniden yükler. Bu davranışı **Ayarlar → Ses Etiket Düzenleyici'de** yapılandırabilirsiniz — albüm kapağı ölçeklendirme, değişikliklerin bulut dosyalarına otomatik olarak yazılıp yazılmayacağı ve düzenleyicinin ana ekranında hangi düğmelerin görüneceği dahil. Aynı anda birçok dosyada daha derin toplu düzenleme için yardımcı uygulamamız **Evertag'ı** yükleyin. [Evertag hakkında daha fazla bilgi edinin](/products/evertag/).
+Çevrimiçi dosyalar için Flacbox, parçayı geçici olarak indirir, düzenlemenize olanak tanır ve ardından bulut hizmetine yeniden yükler. Bu davranışı **Ayarlar → Ses Etiketleri Düzenleyici**'de yapılandırabilirsiniz — albüm kapağı ölçeklendirme, değişikliklerin bulut dosyalarına otomatik olarak yazılıp yazılmayacağı ve düzenleyicinin ana ekranında hangi düğmelerin görüneceği dahil. Aynı anda birçok dosyada daha derin toplu düzenleme için yardımcı uygulamamız **Evertag'ı** yükleyin. [Evertag hakkında daha fazla bilgi edinin](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta eksik albüm kapakları nasıl düzeltilir?" closed="true" %}}
-**Ayarlar → Kitaplık → Albüm Kapakları'nı açın, 'Çevrimiçi Dosyalar için Albüm Kapaklarını Yükle' ve 'Klasörde Ara'yı etkinleştirin, ardından gerekirse Kapak Kalitesini artırın — uygulama, gömülü kapak olmadığında bulut dosyalarınızdan gömülü sanat eserlerini çekecek ve ses dosyalarınızın yanında depolanan JPEG / PNG görsellerini kullanacaktır.**<br><br>
+**Ayarlar → Kütüphane → Albüm Kapakları'nı açın, 'Çevrimiçi Dosyalar için Albüm Kapaklarını Yükle' ve 'Klasörde Ara'yı etkinleştirin, ardından gerekirse Kaliteyi artırın — uygulama, gömülü kapak olmadığında bulut dosyalarınızdan gömülü sanat eserlerini çekecek ve ses dosyalarınızın yanında depolanan JPEG / PNG görsellerini kullanacaktır.**<br><br>
 
-Kapak önbelleğini temizlemek ve yeniden yüklemeye zorlamak için **Tümünü Sil'e** de dokunabilirsiniz. Belirli bir kapağı manuel olarak değiştirmek için albüm, oynatma listesi veya parçada **"..." → Görsel Düzenle'ye** dokunun ve fotoğraf kitaplığınızdan, Dosyalar uygulamasından veya bağlı bulut hizmetlerinizden birinden yeni bir görsel seçin. Ses dosyasının içinde depolanan sanat eserim üzerinde daha derin kontrol için **Ses Etiketlerini Düzenle'yi** veya yardımcı uygulamamız **Evertag'ı** kullanın.
+Kapak önbelleğini temizlemek ve yeniden yüklemeye zorlamak için **Tümünü Sil'e** de dokunabilirsiniz. Belirli bir kapağı manuel olarak değiştirmek için albüm, oynatma listesi veya parçada **"..." → Görüntüyü Düzenle**'ye dokunun ve fotoğraf kitaplığınızdan, Dosyalar uygulamasından veya bağlı bulut hizmetlerinizden birinden yeni bir görsel seçin. Ses dosyasının içinde depolanan sanat eserim üzerinde daha derin kontrol için **Ses Etiketlerini Düzenle'yi** veya yardımcı uygulamamız **Evertag'ı** kullanın.
 {{% /ls-details %}}
 
 {{% ls-details title="Bulut depolamamdan silmeden Flacbox'tan şarkı nasıl silinir?" closed="true" %}}
-**Herhangi bir parçada '...' → Müzik Kitaplığından Sil'e dokunun — bu, şarkıyı kitaplık veritabanınızdan kaldırır ancak dosyayı bulut depolama ve Yerel Dosyalar'da dokunulmadan bırakır.**<br><br>
+**Herhangi bir parçada '...' → Kütüphaneden Sil'e dokunun — bu, şarkıyı kitaplık veritabanınızdan kaldırır ancak dosyayı bulut depolama ve Yerel Dosyalar'da dokunulmadan bırakır.**<br><br>
 
-Dosyayı buluttan veya yerel cihazdan da kaldırmak için bunun yerine **Bulut Hizmetinden Sil** veya **Yerel Dosyalardan Sil'i** seçin. Bu yıkıcı işlemler geri alınamaz, bu nedenle birden fazla dosya seçiliyken dikkatli olun.
+Dosyayı buluttan veya yerel cihazdan da kaldırmak için bunun yerine **Bulut Depolamadan Sil** veya **Yerel Dosyalardan Sil**'i seçin. Bu yıkıcı işlemler geri alınamaz, bu nedenle birden fazla dosya seçiliyken dikkatli olun.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox müzik kitaplığı nasıl yedeklenir ve geri yüklenir?" closed="true" %}}
-**Ayarlar → Yedekle ve Geri Yükle'yi açın, nelerin dahil edileceğini seçin (Veritabanı, Albüm Kapakları, Ayarlar), 'Uygulama Verilerini Yedekle'ye dokunun ve yedek dosyasını kaydedin — geri yüklemek için başka bir cihazda açın.**<br><br>
+**Ayarlar → Yedekleme ve Geri Yükleme'yi açın, nelerin dahil edileceğini seçin (Veritabanı, Albüm Kapakları, Ayarlar), 'Uygulama Verilerini Yedekle'ye dokunun ve yedek dosyasını kaydedin — geri yüklemek için başka bir cihazda açın.**<br><br>
 
 Yedek, müzik kitaplığı girişlerinizi, oynatma listelerinizi, derecelendirmelerinizi, favorilerinizi, ayarlarınızı ve albüm kapağı önbelleğinizi içerir. Dosya boyutunu yönetilebilir tutmak için çevrimdışı indirilen ses dosyalarını içermez. Yedek dosyasını iCloud Drive, AirDrop veya herhangi bir bağlı bulut hizmeti aracılığıyla yeni cihaza taşıyın, ardından uygulamak için Flacbox'ta açın.<br><br>
 
@@ -447,15 +447,15 @@ iOS / macOS **Ayarlar → Aile'de** Family Sharing'i kurun, ardından her aile �
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox parola ile nasıl korunur?" closed="true" %}}
-**Ayarlar → Parola'yı açın, Etkinleştir'e dokunun ve 4 haneli bir kod seçin — uygulama her başlatıldığında girmeniz istenecektir.**<br><br>
+**Ayarlar → Şifre'yi açın, Şifreyi Aç'a dokunun ve 4 haneli bir kod seçin — uygulama her başlatıldığında girmeniz istenecektir.**<br><br>
 
 Flacbox sabit 4 haneli sayısal parola kullanır. Parola, cihazınıza erişimi olan herhangi birinin Flacbox'ı açıp bağlı bulut hesaplarınıza, indirilen dosyalarınıza ve kitaplığınıza göz atmasını engeller. Ekstra koruma için cihazdaki iOS Face ID / Touch ID ile birleştirin.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta karanlık mod nasıl etkinleştirilir?" closed="true" %}}
-**Ayarlar → Kişiselleştirme → Renk Şeması'nı açın, ardından Koyu, Açık veya Varsayılan'ı seçin (sistem görünümünüzü takip eder).**<br><br>
+**Ayarlar → Kişiselleştirme → Renk Şeması'nı açın, ardından Koyu, Açık veya Otomatik'i seçin (sistem görünümünüzü takip eder).**<br><br>
 
-**Ayarlar → Kişiselleştirme → Uygulama Simgesi'nde** (Premium) alternatif uygulama simgeleri de seçebilir ve **Arka Plan Stili** altında uygulama arka planı olarak bulanık bir albüm kapağı seçebilirsiniz.
+Ayrıca **Ayarlar → Kişiselleştirme → Arka Plan Stili**'nde uygulama arka planı olarak bulanık bir albüm kapağı seçebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta oynatma hızı nasıl değiştirilir?" closed="true" %}}
@@ -467,7 +467,7 @@ Varsayılan hızı **Ayarlar → Ses Oynatıcı → Oynatma Hızı'nda** da değ
 {{% ls-details title="Flacbox'ta uyku zamanlayıcısı nasıl ayarlanır?" closed="true" %}}
 **Ayarlar → Ses Oynatıcı → Uyku Zamanlayıcısı'nı açın, açın ve müziğin durmadan önce ne kadar süre çalmasını istediğinizi seçin.**<br><br>
 
-**Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana Ekran İşlemleri** aracılığıyla ekleyerek **Uyku Zamanlayıcısı** düğmesini doğrudan ses oynatıcı ekranında da etkinleştirebilirsiniz. Hassas dakika dakika ayarları etkinleştirmek için Uyku Zamanlayıcısı ekranının sağ üst köşesindeki yapılandırma simgesine dokunun.
+**Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler** aracılığıyla ekleyerek **Uyku Zamanlayıcısı** düğmesini doğrudan ses oynatıcı ekranında da etkinleştirebilirsiniz. Hassas dakika dakika ayarları etkinleştirmek için Uyku Zamanlayıcısı ekranının sağ üst köşesindeki yapılandırma simgesine dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'u internet bağlantısı olmadan kullanabilir miyim?" closed="true" %}}
@@ -479,7 +479,7 @@ Varsayılan hızı **Ayarlar → Ses Oynatıcı → Oynatma Hızı'nda** da değ
 {{% ls-details title="Flacbox Last.fm'e scrobble yapar mı?" closed="true" %}}
 **Evet — Flacbox, Last.fm scrobbling'i destekler, böylece oynadığınız her parça otomatik olarak Last.fm profilinize kaydedilir.**<br><br>
 
-Last.fm hesabınızı **Bağlantılar → Diğer Hizmetler** bölümünden bağlayın. Bağlandıktan sonra tüm oynatma istatistikleri arka planda Last.fm'e gönderilir. Ardından dinleme eğilimlerini, haftalık en iyi sanatçıları ve kişiselleştirilmiş önerileri görmek için Last.fm profilinizi ziyaret edebilirsiniz.<br><br>
+Last.fm hesabınızı **Ayarlar → Last.fm** bölümünden bağlayın. Bağlandıktan sonra tüm oynatma istatistikleri arka planda Last.fm'e gönderilir. Ardından dinleme eğilimlerini, haftalık en iyi sanatçıları ve kişiselleştirilmiş önerileri görmek için Last.fm profilinizi ziyaret edebilirsiniz.<br><br>
 
 [Tam kurulum kılavuzunu okuyun](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Uygulama, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Portekizce, 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta şarkı, albüm veya sanatçı nasıl aranır?" closed="true" %}}
-**Herhangi bir listede — Müzik Kitaplığı, Çalma Listeleri, Albümler, Sanatçılar, Türler veya bir klasörün içinde — büyüteç simgesine dokunun ve sonuçları anında filtrelemek için bir ad yazın.**<br><br>
+**Herhangi bir listede — Kütüphane, Çalma Listeleri, Albümler, Sanatçılar, Türler veya bir klasörün içinde — büyüteç simgesine dokunun ve sonuçları anında filtrelemek için bir ad yazın.**<br><br>
 
 Arama yereldir ve kitaplık veritabanınıza karşı tamamen çevrimdışı çalışır, böylece yavaş ağlarda bile yazarken sonuçlar görünür. Yüzlerce parça arasında tek bir parça bulmak için belirli bir oynatma listesinde, albümde veya klasörde de arama yapabilirsiniz. Parçalar, albümler, sanatçılar, türler, besteciler ve klasörler aranabilir.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Arama yereldir ve kitaplık veritabanınıza karşı tamamen çevrimdışı çal
 {{% ls-details title="Flacbox Bluetooth kulaklıklar, AirPods ve harici DAC'larla çalışır mı?" closed="true" %}}
 **Evet — Flacbox, iPhone, iPad veya Mac'inizin kullanabileceği herhangi bir ses çıkışı aracılığıyla oynatır: yerleşik hoparlörler, kablolu kulaklıklar, Bluetooth cihazları (AirPods, Beats, Sony, Bose vb.) ve USB / Lightning DAC'lar.**<br><br>
 
-Harici bir DAC'a Hi-Res çıkış için **Ayarlar → Ses Oynatıcı → Genel'de** ses codec'ini **FFmpeg'e** değiştirin ve uygun **Ses Çıkış Örnekleme Hızını** ve kanal sayısını seçin. AirPods'un sap kontrolleri (oynat / duraklat, sonraki / önceki) beklendiği gibi çalışır ve kilit ekranı kontrolleri **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Kilit Ekranındaki Oynatma Kontrolleri'nde** özelleştirilebilir.
+Harici bir DAC'a Hi-Res çıkış için **Ayarlar → Ses Oynatıcı → Genel**'de oynatma altyapısını **Evrensel** olarak değiştirin ve uygun **Ses Çıkışı Örnekleme Hızı**'nı ve kanal sayısını seçin. AirPods'un sap kontrolleri (oynat / duraklat, sonraki / önceki) beklendiği gibi çalışır ve kilit ekranı kontrolleri **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Kilit Ekranındaki Oynatma Kontrolleri'nde** özelleştirilebilir.
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone veya iPad'de Flacbox ile USB flash sürücü veya SD kart nasıl kullanılır?" closed="true" %}}
-**Sürücüyü Lightning-to-USB veya USB-C adaptörü aracılığıyla iPhone veya iPad'inize takın, ardından Flacbox'ta Yerel Dosyalar → Bu iPhone'daki Dosyalar → Klasörü Aç'ı açın, sürücüye gidin ve müzik klasörünü seçin.**<br><br>
+**Sürücüyü Lightning-to-USB veya USB-C adaptörü aracılığıyla iPhone veya iPad'inize takın, ardından Flacbox'ta Yerel Dosyalar → Bu iPhone'daki Dosyalar → Bir klasör aç...'ı açın, sürücüye gidin ve müzik klasörünü seçin.**<br><br>
 
 Flacbox, dosyaları dahili depolamaya kopyalamadan doğrudan sürücüden oynatır; bu, çok büyük kayıpsız kitaplıklar için kullanışlıdır. Aynı şekilde kitaplığa parça aktarabilir veya oynatma listelerine ekleyebilirsiniz. Uygulama, **Apple Sertifikalı kart okuyucularını** ve **iXpand Flash Sürücüleri** destekler — iXpand için Lightning portuna takın ve sürücü Bağlantılar ekranında otomatik olarak görünür. [iPhone'a USB flash sürücü nasıl bağlanır ve müzik nasıl dinlenir](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) bölümündeki tam adım adım talimatlara bakın.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta bulut müziğim neden senkronize olmuyor?" closed="true" %}}
-**Senkronizasyon sorunlarının çoğu süresi dolmuş bir auth token, arka planda çalışan uygulama veya etkin internet bağlantısı olmamasından kaynaklanır — Bağlantılar'ı açın, hizmeti yeniden yetkilendirin ve ardından Ayarlar → Kitaplık → Çevrimiçi Senkronizasyon'dan senkronizasyonu manuel olarak çalıştırın.**<br><br>
+**Senkronizasyon sorunlarının çoğu süresi dolmuş bir auth token, arka planda çalışan uygulama veya etkin internet bağlantısı olmamasından kaynaklanır — Bağlantılar'ı açın, hizmeti yeniden yetkilendirin ve ardından Ayarlar → Kütüphane → Bulut Depolama Taraması'ndan senkronizasyonu manuel olarak çalıştırın.**<br><br>
 
-Çevrimiçi senkronizasyon yalnızca uygulama ön plandayken çalışır, bu nedenle büyük bir kitaplığın senkronizasyonu biraz zaman alabilir. Hızlandırmak için Flacbox'ı açık tutun, cihazınızı güce bağlayın ve **Ayarlar → Ekran → Her Zaman Etkin'i** etkinleştirin. Çok büyük kitaplıklar için masaüstü uygulama sürümünde senkronizasyonu çalıştırın ve sonucu **Yedekle ve Geri Yükle** kullanarak iOS'a aktarın.
+Çevrimiçi senkronizasyon yalnızca uygulama ön plandayken çalışır, bu nedenle büyük bir kitaplığın senkronizasyonu biraz zaman alabilir. Hızlandırmak için Flacbox'ı açık tutun, cihazınızı güce bağlayın ve **Ayarlar → Pencere → Ekran Kilidini Önle**'yi etkinleştirin. Çok büyük kitaplıklar için masaüstü uygulama sürümünde senkronizasyonu çalıştırın ve sonucu **Yedekleme ve Geri Yükleme** kullanarak iOS'a aktarın.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox desteğiyle nasıl iletişime geçilir?" closed="true" %}}

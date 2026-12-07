@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic offre un'interfaccia utente intuitiva che ricorda da vicino l'app Musica nativa. Ciò che la distingue da molte app musicali popolari è il file manager integrato, che offre agli utenti la possibilità di modificare i file audio e trasferirli da e verso l'archiviazione cloud in modo fluido.
 
-Le funzionalità di Evermusic sono divise in due componenti distinti: la Libreria Musicale, accessibile tramite le schede "Libreria Musicale" e "Playlist", e la sezione File, disponibile nelle schede "Connessioni" e "File Locali".
+Le funzionalità di Evermusic sono divise in due componenti distinti: la Libreria Musicale, accessibile tramite le schede "Libreria" e "Playlist", e la sezione File, disponibile nelle schede "Connessioni" e "File Locali".
 
 ## Sezioni
 
@@ -40,7 +40,7 @@ La sezione file locali è divisa in due categorie: File in questa applicazione, 
 
 **Impostazioni:** Modifica le impostazioni dell'applicazione, incluse opzioni popolari come la riproduzione crossfade, la sincronizzazione della libreria musicale, la cache del lettore, la cache delle copertine degli album, l'interfaccia utente e la localizzazione.
 
-**Accesso Rapido:** Naviga facilmente verso i tuoi brani e file preferiti e riprodotti di recente. Per gli utenti Mac e iPad è disponibile una sezione dedicata, mentre gli utenti iPhone possono trovarli comodamente nelle sezioni 'File Locali', 'Connessioni' e 'Libreria Musicale' nella parte superiore della schermata.
+**Accesso Rapido:** Naviga facilmente verso i tuoi brani e file preferiti e riprodotti di recente. Per gli utenti Mac e iPad è disponibile una sezione dedicata, mentre gli utenti iPhone possono trovarli comodamente nelle sezioni 'File Locali', 'Connessioni' e 'Libreria' nella parte superiore della schermata.
 
 ## Mini Player su iPhone
 
@@ -71,10 +71,10 @@ Praticamente ogni elemento di contenuto nella schermata ha un pulsante "Altre Az
 La barra degli strumenti superiore, posizionata comodamente appena sotto la barra di navigazione, fornisce accesso rapido a diverse azioni utili.  
 Puoi mostrare o nascondere facilmente questa barra degli strumenti con un semplice gesto di scorrimento verso il basso. Ecco un elenco delle azioni.
 
-- **Cerca:** Inizia una ricerca nel contesto corrente.
-- **Continua Riproduzione:** Evermusic offre una funzione 'Continua Riproduzione' fluida, progettata per ripristinare facilmente lo stato del lettore audio per la directory, l'album, l'artista o la playlist corrente dall'ultima posizione salvata. Questa funzionalità è disponibile se abilitata nelle impostazioni dell'applicazione.
-- **Riproduci Tutto:** Aggiungi facilmente tutti i brani dalla pagina corrente alla coda del lettore audio, mantenendo l'ordine di ordinamento corrente.
-- **Mescola Tutto:** Aggiungi tutti i brani dalla pagina corrente alla coda del lettore audio, mescolandoli prima di aggiungerli per un'esperienza di ascolto piacevole.
+- **Cercare:** Inizia una ricerca nel contesto corrente.
+- **Continuare la riproduzione:** Evermusic offre una funzione 'Continuare la riproduzione' fluida, progettata per ripristinare facilmente lo stato del lettore audio per la directory, l'album, l'artista o la playlist corrente dall'ultima posizione salvata. Questa funzionalità è disponibile se abilitata nelle impostazioni dell'applicazione.
+- **Riprodurre tutto:** Aggiungi facilmente tutti i brani dalla pagina corrente alla coda del lettore audio, mantenendo l'ordine di ordinamento corrente.
+- **Riprodurre tutto in ordine casuale:** Aggiungi tutti i brani dalla pagina corrente alla coda del lettore audio, mescolandoli prima di aggiungerli per un'esperienza di ascolto piacevole.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barra degli strumenti superiore con Cerca, Riproduci Tutto e Mescola Tutto" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ La nostra app è completamente accessibile con la tecnologia VoiceOver, garanten
 ### Per regolare la posizione del brano in una playlist con VoiceOver
 
 1. Apri una playlist e tocca il pulsante "Altro".
-2. Seleziona "Cambia ordine canzoni". La visualizzazione passerà alla modalità di modifica.
+2. Seleziona "Cambiare l'ordine delle canzoni". La visualizzazione passerà alla modalità di modifica.
 3. Tocca l'icona dell'indicatore di riordinamento vicino al titolo del brano per dargli il focus.
 4. Tocca rapidamente due volte l'icona dell'indicatore di riordinamento. Al secondo tocco, non rilasciare il dito — tienilo fino a quando non senti un suono che indica che la cella è pronta per essere spostata.
 5. Ora puoi spostare la cella in una nuova posizione.
@@ -187,22 +187,22 @@ L'interfaccia CarPlay rispecchia le parti più usate della tua libreria in un la
 - **File Locali** — cartelle nella directory Documents dell'app e le tue Cartelle Offline.
 - **Connessioni** — i tuoi account cloud connessi così puoi scegliere una canzone direttamente da Google Drive, Dropbox, iCloud Drive, MEGA, Synology o qualsiasi altra fonte mentre sei parcheggiato.
 
-Ogni brano viene riprodotto attraverso il motore audio completo di Evermusic — inclusi l'**equalizzatore a 10 bande**, **crossfade**, **riproduzione gapless**, **audio spaziale** e **controllo della velocità di riproduzione** — così la musica che senti in auto suona uguale a quella sul telefono, senza configurazione aggiuntiva.
+Ogni brano viene riprodotto attraverso il motore audio completo di Evermusic — inclusi l'**equalizzatore a 10 bande**, **crossfade**, **riproduzione senza pause**, **audio spaziale** e **controllo della velocità di riproduzione** — così la musica che senti in auto suona uguale a quella sul telefono, senza configurazione aggiuntiva.
 
 ### Template Now Playing
 
-Il template CarPlay **Now Playing** standard ti fornisce i controlli adatti al volante che ogni conducente si aspetta: copertina grande, Riproduci / Pausa, Precedente / Successivo, scrubber e una coda **Up Next**. Puoi anche abilitare Aggiungi Segnalibro e Aggiungi ai Preferiti per il set di azioni della schermata di blocco / CarPlay in **Impostazioni → Lettore Audio → Personalizzazione → Controlli di Riproduzione nella Schermata di Blocco** così puoi mettere stelle ai brani senza distogliere lo sguardo dalla strada.
+Il template CarPlay **Now Playing** standard ti fornisce i controlli adatti al volante che ogni conducente si aspetta: copertina grande, Riproduci / Pausa, Precedente / Successivo, scrubber e una coda **Up Next**. Puoi anche abilitare Aggiungi Segnalibro e Aggiungi ai Preferiti per il set di azioni della schermata di blocco / CarPlay in **Impostazioni → Lettore audio → Personalizzazione → Controlli di riproduzione sulla schermata di blocco** così puoi mettere stelle ai brani senza distogliere lo sguardo dalla strada.
 
 ### Consigli per la guida sicura
 
 CarPlay è progettato per mantenere la tua attenzione sulla strada — e Evermusic segue gli stessi principi. Usa queste abitudini per stare al sicuro:
 
 - **Prepara le playlist a casa.** Sfogliare dozzine di album durante la guida è distraente. Crea alcune playlist "guida" in anticipo e abilita la **Modalità Offline** su ciascuna in modo che si riproducano anche senza segnale cellulare in tunnel e zone rurali.
-- **Abilita "Metti in pausa la riproduzione quando connesso"** in **Impostazioni → CarPlay → Metti in pausa la riproduzione quando connesso**. Questo ferma Evermusic nel momento in cui CarPlay si connette in modo da non ricevere un improvviso volume elevato dal livello delle cuffie.
+- **Lascia disattivato "Riprendere alla connessione di un dispositivo"** in **Impostazioni → Lettore audio → Generale** (è disattivato per impostazione predefinita). In questo modo Evermusic non riprende automaticamente la riproduzione nel momento in cui CarPlay si connette, così non ricevi un improvviso volume elevato dal livello delle cuffie.
 - **Usa il controllo vocale.** Premi il pulsante del **comando vocale** sul volante o dì *"Ehi Siri, riproduci la mia playlist Guida in Evermusic"* — il supporto Siri Intents significa che puoi avviare la riproduzione, saltare brani e regolare il volume senza toccare lo schermo.
 - **Blocca un widget Now Playing al pannello CarPlay** (vedi la sezione precedente) così non devi aprire l'app completa per mettere in pausa o saltare — la maggior parte delle azioni è a un tocco dal pannello.
-- **Abbassa la velocità del lettore di metadati**. Se sei su dati cellulari con una libreria grande, imposta **Impostazioni → Libreria Musicale → Lettura Metadati** su **Canzone Corrente** così l'app non effettua migliaia di richieste cloud in background mentre guidi.
-- **Disabilita le immagini in CarPlay** quando la tua libreria è enorme. **Impostazioni → CarPlay → Mostra immagini → Off** mantiene gli elenchi reattivi su unità head più lente e riduce il disordine visivo.
+- **Abbassa la velocità del lettore di metadati**. Se sei su dati cellulari con una libreria grande, imposta **Impostazioni → Libreria → Scansione dei metadati → Modalità di lettura** su **Canzone attuale** così l'app non effettua migliaia di richieste cloud in background mentre guidi.
+- **Disabilita le immagini in CarPlay** quando la tua libreria è enorme. **Impostazioni → CarPlay → Mostra immagini → Disattivato** mantiene gli elenchi reattivi su unità head più lente e riduce il disordine visivo.
 - **Non leggere il widget Testi durante la guida.** È sicuro a un semaforo rosso o con un passeggero, ma altrimenti mantieni la tua attenzione sulla strada e ascolta invece.
 
 Se qualcosa sembra strano durante la guida, la soluzione più sicura è sempre accostare e usare direttamente l'iPhone — non armeggiare con l'unità head a tutta velocità.

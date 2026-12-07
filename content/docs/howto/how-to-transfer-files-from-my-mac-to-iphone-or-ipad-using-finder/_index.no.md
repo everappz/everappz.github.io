@@ -106,9 +106,9 @@ For å spille av filer som er kopiert fra datamaskinen til iOS-enheten, åpner d
 
 ### Med den innebygde filbehandleren  
 1. Åpne seksjonen "Lokale filer".
-2. Trykk på knappen "Flere handlinger" øverst til høyre og velg "Velge" fra menyen.
+2. Trykk på knappen "Flere handlinger" øverst til høyre og velg "Velg" fra menyen.
 3. Velg filene du vil slette.
-4. Trykk på handlingen "Slette" (hvis den ikke er synlig, trykk på menyen "Flere handlinger").
+4. Trykk på handlingen "Slett" (hvis den ikke er synlig, trykk på menyen "Flere handlinger").
 5. Bekreft slettingen.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

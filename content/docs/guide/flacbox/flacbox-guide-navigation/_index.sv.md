@@ -17,18 +17,18 @@ readingTime: 5
 
 Flacbox erbjuder ett intuitivt användargränssnitt som liknar den ursprungliga Musik-appen, men lägger till en riktig inbyggd filhanterare så att du kan redigera ljudfiler, organisera dem i mappar och sömlöst flytta dem till och från molnlagring och din enhet — utan att lämna appen.
 
-Flacbox funktionalitet är genomtänkt uppdelad i två logiska halvor: Musikbiblioteket, tillgängligt via flikarna Musikbibliotek och Spellistor, och filsektionen, tillgänglig via flikarna Anslutningar och Lokala filer. Musikbiblioteket behandlar spår som metadatamedvetna medieobjekt (med artist / album / genre / kompositörhierarkier), medan filsektionen ger dig fullständig fil-och-mapp-kontroll över de råa ljudfilerna bakom dessa objekt.
+Flacbox funktionalitet är genomtänkt uppdelad i två logiska halvor: Musikbiblioteket, tillgängligt via flikarna Bibliotek och Spellistor, och filsektionen, tillgänglig via flikarna Anslutningar och Lokala filer. Musikbiblioteket behandlar spår som metadatamedvetna medieobjekt (med artist / album / genre / kompositörhierarkier), medan filsektionen ger dig fullständig fil-och-mapp-kontroll över de råa ljudfilerna bakom dessa objekt.
 
 ## Avsnitt
 
 Oavsett om du använder en iPhone, iPad eller fönsterläget på en Mac är alla appfunktioner nåbara från flikfältet längst ned på skärmen. På iPad och Mac är samma meny tillgänglig i den vänstra sidopanelen så att du kan använda mer av skärmen för innehåll. Den här genomtänkta organisationen kategoriserar varje funktion i tydligt namngivna avsnitt, vilket säkerställer en användarvänlig upplevelse oavsett om du bläddrar i ett bibliotek med 50 eller 50 000 spår.
 
 - **Anslutningar** — anslut molnlagringstjänster som Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive och många fler, plus din egen dator eller NAS via SMB, WebDAV eller DLNA.
-- **Musikbibliotek** — visar snyggt alla spår i ditt bibliotek, grupperade efter Artist, Albumartist, Album, Genre, Kompositör, Låtar och Ospelat låtar, plus dedikerade avsnitt för Senaste, Favoriter och Bokmärken. Du kan lägga till låtar manuellt eller låta dem visas automatiskt via onlinesync.
+- **Bibliotek** — visar snyggt alla spår i ditt bibliotek, grupperade efter Artist, Albumartist, Album, Genre, Kompositör, Låtar och Ospelat låtar, plus dedikerade avsnitt för Senaste, Favoriter och Bokmärken. Du kan lägga till låtar manuellt eller låta dem visas automatiskt via onlinesync.
 - **Spellistor** — hantera alla dina spellistor på ett ställe: skapa, byt namn, redigera omslagskonst, ordna om låtar, aktivera offline-läge, importera M3U / M3U8 / CUE-filer, exportera till M3U / CSV / TXT och lägg till låtar i spelarkön.
 - **Lokala filer** — hitta och hantera nedladdade filer, med fullständig kontroll över överföringskön. För att öppna överföringskön, tryck på ikonen med snurrande pilar i det övre vänstra hörnet av skärmen Lokala filer. Skärmen Lokala filer är uppdelad i Filer i den här applikationen (appens sandlåda Documents-katalog) och Filer på den här iPhone / iPad / Mac (andra mappar på din enhet, nåbara via Apples systemfilväljare).
 - **Inställningar** — ändra appinställningar, inklusive ljudmotor och kodekar, equalizer, musikbibliotekssynkronisering, filöverföringar, albumomslagscache, hemskärmswidgetar, CarPlay, användargränssnitt, språk, lösenkod och säkerhetskopiering och återställning.
-- **Snabbåtkomst** — hoppa till dina favorit- och nyligen spelade spår och filer. På Mac och iPad har Snabbåtkomst sin egen dedikerade sektion; på iPhone hittar du den längst upp på skärmarna Lokala filer, Anslutningar och Musikbibliotek.
+- **Snabbåtkomst** — hoppa till dina favorit- och nyligen spelade spår och filer. På Mac och iPad har Snabbåtkomst sin egen dedikerade sektion; på iPhone hittar du den längst upp på skärmarna Lokala filer, Anslutningar och Bibliotek.
 
 ## Minispelaren på iPhone
 
@@ -53,9 +53,9 @@ Praktiskt taget varje innehållsobjekt på skärmen har en knapp **Fler åtgärd
 Det övre verktygsfältet, placerat precis under navigeringsfältet, ger snabb åtkomst till de vanligaste åtgärderna per skärm. Du kan visa eller dölja det med en enkel svep-ned-gest.
 
 - **Sök** — starta en sökning på den aktuella skärmen (mapp, spellista, album, artist, genre, bibliotek eller kö).
-- **Fortsätt uppspelning** — Flacbox kan återställa ljudspelarens tillstånd för den aktuella katalogen, albumet, artisten eller spellistan från den senast sparade positionen. Det här alternativet visas bara om Spara ljudspelartillstånd är aktiverat i Inställningar → Ljudspelaren → Allmänt.
-- **Spela alla** — lägger till varje spår från den aktuella sidan i spelarkön och bevarar den aktuella sorteringsordningen.
-- **Blanda alla** — lägger till varje spår från den aktuella sidan i spelarkön, blandat. Bra för att återupptäcka ett gammalt album eller en stor artistkatalog.
+- **Fortsätt uppspelningen** — Flacbox kan återställa ljudspelarens tillstånd för den aktuella katalogen, albumet, artisten eller spellistan från den senast sparade positionen. Det här alternativet visas bara om Spara uppspelningskö är aktiverat i Inställningar → Ljudspelare → Allmänt.
+- **Spela allt** — lägger till varje spår från den aktuella sidan i spelarkön och bevarar den aktuella sorteringsordningen.
+- **Blanda allt** — lägger till varje spår från den aktuella sidan i spelarkön, blandat. Bra för att återupptäcka ett gammalt album eller en stor artistkatalog.
 
 ## Snabbmeny
 
@@ -84,7 +84,7 @@ Widgeten visar det aktuella omslaget, spårtiteln och artisten, och låter dig t
 
 Flacbox stöder fullt ut Apple CarPlay, med ett strömlinjeformat gränssnitt designat för säker användning i bilen. Anslut din iPhone via Lightning- / USB-C-kabel eller trådlös CarPlay, och Flacbox-ikonen visas på din CarPlay-hemskärm. CarPlay-gränssnittet inkluderar dedikerade flikar för Bibliotek, Anslutningar, Lokala filer och Inställningar, så du har full kontroll över hela din musiksamling — moln, offline eller lokalt — utan att plocka upp telefonen.
 
-Du kan finjustera CarPlay-layouten i Inställningar → CarPlay — sorteringsalternativ, sidnumrering, menyikoners gradientfärg, om albumkonst visas och ett alternativ för att automatiskt pausa uppspelning när du ansluter till CarPlay (praktiskt för att undvika plötsligt högt ljud).
+Du kan finjustera CarPlay-layouten i Inställningar → CarPlay — sorteringsalternativ, sidnumrering, färgschema, om albumkonst visas och ett alternativ för att automatiskt pausa uppspelning när du ansluter till CarPlay (praktiskt för att undvika plötsligt högt ljud).
 
 ## Tillgänglighet
 
@@ -98,7 +98,7 @@ Flacbox är fullt tillgängligt med **VoiceOver**: varje komponent har en beskri
 ### Justera spårposition i en spellista med VoiceOver
 
 1. Öppna en spellista och tryck på knappen **Fler**.
-2. Välj **Ändra låtordning**. Listan växlar till redigeringsläge.
+2. Välj **Ändra ordningen på låtar**. Listan växlar till redigeringsläge.
 3. Tryck på ikonen för ordningsomkoppling nära spårtiteln för att ge den fokus.
 4. **Dubbeltryck** på ordningsomkopplaren. Vid det andra trycket, släpp inte fingret — håll det tills du hör ett ljud som indikerar att cellen är redo att flyttas.
 5. Du kan nu flytta cellen till sin nya position.

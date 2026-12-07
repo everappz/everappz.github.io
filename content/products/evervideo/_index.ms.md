@@ -8,7 +8,7 @@ keywords: ["pemain video iPhone", "pemain video Mac", "pemain video 360", "pemai
 tags: ["pemain video", "main balik luar talian", "sokongan sarikata", "penstriman iCloud", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "akses video USB", "aplikasi iPhone", "aplikasi Mac", "pengatur media", "video 360", "senarai main video", "perkongsian fail", "pemain video percuma", "sokongan pelbagai format"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
 appStoreId: "6602897336"
-features: "Main balik video HD dalam semua format (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), sokongan video 360 darjah dan VR, mod Gambar-dalam-Gambar, Penyama video dan audio dengan 50+ pratetap, Sokongan sarikata, Penstriman awan (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Muat turun luar talian, Perpustakaan media dengan senarai main, AirPlay dan Chromecast, sokongan SMB/WebDAV/DLNA, Main balik pemacu kilat USB"
+features: "Main balik video HD dalam semua format (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), sokongan video 360 darjah dan VR, mod Gambar dalam Gambar, Penyama video dan audio dengan 50+ pratetap, Sokongan sarikata, Penstriman awan (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Muat turun luar talian, Perpustakaan media dengan senarai main, AirPlay dan Chromecast, sokongan SMB/WebDAV/DLNA, Main balik pemacu kilat USB"
 screenshots:
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/1.png"
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/3.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo ialah pemain video HD percuma untuk iPhone dan Mac yang dibangunkan oleh Everappz, sebuah syarikat perisian Sepanyol. Evervideo memainkan hampir semua format video termasuk MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS dan 3GP tanpa memerlukan penukaran format. Aplikasi ini menawarkan main balik video 360 darjah dan VR, mod Picture-in-Picture, penyama video dan audio dengan lebih 50 pratetap, sokongan sari kata untuk format SRT, SSA dan ASS, serta kawalan kelajuan main balik. Evervideo bersambung ke perkhidmatan storan awan termasuk iCloud Drive, Google Drive, Dropbox, OneDrive dan MEGA, membolehkan pengguna menstrim video terus dari awan atau memuat turunnya untuk tontonan luar talian. Aplikasi ini juga menyokong penstriman rangkaian tempatan melalui protokol SMB, WebDAV dan DLNA, main balik dari pemacu kilat USB melalui penyesuai Lightning atau USB-C, dan pemindahan fail melalui Wi-Fi dari komputer. Ciri-ciri tambahan termasuk perpustakaan media dengan senarai main, siaran AirPlay dan Chromecast, serta pengurus fail terbina dalam. Evervideo boleh dimuat turun secara percuma di App Store dengan pembelian dalam aplikasi pilihan termasuk langganan bulanan pada harga $2.99, langganan tahunan pada harga $14.99, atau pembelian sekali seumur hidup pada harga $29.99.
+Evervideo ialah pemain video HD percuma untuk iPhone dan Mac yang dibangunkan oleh Everappz, sebuah syarikat perisian Sepanyol. Evervideo memainkan hampir semua format video termasuk MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS dan 3GP tanpa memerlukan penukaran format. Aplikasi ini menawarkan main balik video 360 darjah dan VR, mod Gambar dalam Gambar, penyama video dan audio dengan lebih 50 pratetap, sokongan sari kata untuk format SRT, SSA dan ASS, serta kawalan kelajuan main balik. Evervideo bersambung ke perkhidmatan storan awan termasuk iCloud Drive, Google Drive, Dropbox, OneDrive dan MEGA, membolehkan pengguna menstrim video terus dari awan atau memuat turunnya untuk tontonan luar talian. Aplikasi ini juga menyokong penstriman rangkaian tempatan melalui protokol SMB, WebDAV dan DLNA, main balik dari pemacu kilat USB melalui penyesuai Lightning atau USB-C, dan pemindahan fail melalui Wi-Fi dari komputer. Ciri-ciri tambahan termasuk perpustakaan media dengan senarai main, siaran AirPlay dan Chromecast, serta pengurus fail terbina dalam. Evervideo boleh dimuat turun secara percuma di App Store dengan pembelian dalam aplikasi pilihan termasuk langganan bulanan pada harga $2.99, langganan tahunan pada harga $14.99, atau pembelian sekali seumur hidup pada harga $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -94,8 +94,8 @@ Evervideo
   >}}
 
   {{< ls-glass-feature-card
-    title="Gambar-dalam-Gambar"
-    subtitle=`Gambar-dalam-Gambar (PiP) membolehkan anda terus menonton video dalam tetingkap terapung kecil sambil menggunakan aplikasi lain, dengan sokongan penuh untuk semua format utama seperti MKV, AVI, MP4, dan MOV, peralihan video lancar dalam giliran, kemas kini main balik automatik, dan sarikata aktif sentiasa kelihatan.`
+    title="Gambar dalam Gambar"
+    subtitle=`Gambar dalam Gambar (PiP) membolehkan anda terus menonton video dalam tetingkap terapung kecil sambil menggunakan aplikasi lain, dengan sokongan penuh untuk semua format utama seperti MKV, AVI, MP4, dan MOV, peralihan video lancar dalam giliran, kemas kini main balik automatik, dan sarikata aktif sentiasa kelihatan.`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -136,11 +136,11 @@ Semua Ciri
 
 {{< ls-feature-card title="Video 360° & Mod VR" subtitle="Tonton video 360° dan VR dengan cara yang menyeronokkan dan mudah. Gerakkan telefon anda untuk melihat ke mana-mana arah, atau letakkan dalam set kepala VR untuk berasa seperti anda berada di dalam video." icon="video-camera">}}
 
-{{< ls-feature-card title="Gambar-dalam-Gambar" subtitle="Teruskan menonton video dalam tetingkap terapung kecil sambil menggunakan aplikasi lain. Kawal main balik dan lihat sarikata pada masa yang sama – sempurna untuk pelbagai tugas." icon="duplicate">}}
+{{< ls-feature-card title="Gambar dalam Gambar" subtitle="Teruskan menonton video dalam tetingkap terapung kecil sambil menggunakan aplikasi lain. Kawal main balik dan lihat sarikata pada masa yang sama – sempurna untuk pelbagai tugas." icon="duplicate">}}
 
 {{< ls-feature-card title="Penyama Video & Audio" subtitle="Sesuaikan cara video anda kelihatan dan berbunyi. Laraskan bes, pic, kecerahan, gamma, ketepuan, kontras, dan banyak lagi. Pilih dari 50+ pratetap video dan 20+ pratetap audio, atau cipta sendiri." icon="adjustments">}}
 
-{{< ls-feature-card title="Sarikata" subtitle="Lihat sarikata terbenam, pilih nombor trek sarikata, dan nikmati sokongan sarikata penuh walaupun dalam mod Gambar-dalam-Gambar." icon="annotation" >}}
+{{< ls-feature-card title="Sarikata" subtitle="Lihat sarikata terbenam, pilih nombor trek sarikata, dan nikmati sokongan sarikata penuh walaupun dalam mod Gambar dalam Gambar." icon="annotation" >}}
 
 {{< ls-feature-card title="Main Terus dari Awan" subtitle="Tonton video terus dari storan awan anda tanpa menggunakan ruang peranti. Menyokong iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology Drive, pCloud, dan banyak lagi." icon="cloud">}}
 
@@ -316,7 +316,7 @@ Lancarkan Evervideo dengan mengetuk ikonnya pada skrin utama peranti anda.<br><b
 
 **Sambungkan Perkhidmatan Awan Anda**<br>
 • Buka tab **Fail**.<br>
-• Pilih **Sambung ke storan awan** dari menu.<br>
+• Pilih **Sambungkan storan awan** dari menu.<br>
 • Pilih perkhidmatan storan awan yang dikehendaki dari senarai.<br>
 • Masukkan kelayakan anda dan ketuk **Selesai**.<br><br>
 
@@ -339,7 +339,7 @@ Anda mempunyai dua pilihan untuk menambah video ke Evervideo: penambahan manual 
 
 **Penyegerakan Automatik**<br>
 • Pergi ke **Tetapan** -> **Perpustakaan**.<br>
-• Pilih **Penyegerakan dalam talian** -> **Wi-Fi** -> **Folder dalam talian yang disegerakkan** untuk mengaktifkan penyegerakan automatik.<br>
+• Pilih **Imbasan storan awan** -> **Folder yang dipilih** untuk mengaktifkan penyegerakan automatik.<br>
 • Aplikasi mengimbas folder yang dipilih, mengenal pasti fail media, dan mengintegrasikannya ke dalam perpustakaan anda.<br><br>
 
 **Terokai Perpustakaan Video Anda**<br>
@@ -349,11 +349,11 @@ Anda mempunyai dua pilihan untuk menambah video ke Evervideo: penambahan manual 
 • Gunakan **Carian** untuk mencari trek media dengan cepat.<br><br>
 
 **Sesuaikan Tetapan Anda**<br>
-• Ketuk butang tiga titik untuk mengakses **Lagi tindakan** dan **Tetapan**.<br>
+• Ketuk butang tiga titik untuk mengakses **Lebih banyak tindakan** dan **Tetapan**.<br>
 • Laraskan penyegerakan metadata, pemperibadian, senarai main, terkini, dan kegemaran.<br><br>
 
 **Nikmati Video Anda**<br>
-Setelah video anda disusun, gunakan bar alat atas untuk tindakan pantas seperti **Carian**, **Main Semua**, **Kocok**, dan **Sambung Main Balik**.<br><br>
+Setelah video anda disusun, gunakan bar alat atas untuk tindakan pantas seperti **Carian**, **Main Semua**, **Main semua secara rawak**, dan **Teruskan main balik**.<br><br>
 
 {{% /ls-details %}}
 
@@ -371,9 +371,9 @@ Anda juga boleh memutuskan sambungan akaun awan yang disambungkan dalam aplikasi
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya membuat senarai main di Evervideo?" closed="true" %}}
-- Buka bahagian Senarai Main.<br>
+- Buka bahagian Senarai main.<br>
 - Ketuk butang "+" atau butang "..." di penjuru kanan atas dan pilih "Senarai Main Baharu."<br>
-- Masukkan nama untuk senarai main dan ketuk "Simpan." Dialog "Tambah Fail Media" akan muncul.<br>
+- Masukkan nama untuk senarai main dan ketuk "Simpan." Dialog "Tambah fail" akan muncul.<br>
 - Pilih trek yang ingin anda tambahkan ke senarai main.<br><br>
 
 {{% /ls-details %}}
@@ -386,13 +386,13 @@ Pada masa ini, aplikasi menyokong perkhidmatan awan yang paling popular: iCloud 
 {{% ls-details title="Bagaimana saya mengaktifkan mod luar talian dalam Evervideo?" closed="true" %}}
 - Sambung ke Storan Awan:<br>
  • Pergi ke tab "Fail".<br>
- • Pilih "Sambung ke storan awan" dan ikut arahan untuk menyambungkan perkhidmatan yang dikehendaki.<br><br>
+ • Pilih "Sambungkan storan awan" dan ikut arahan untuk menyambungkan perkhidmatan yang dikehendaki.<br><br>
 
 - Navigasi ke Folder Fail Media:<br>
  • Buka perkhidmatan storan awan yang disambungkan dan cari folder media anda.<br><br>
 
 - Aktifkan Mod Luar Talian:<br>
- • Ketuk butang "Lagi tindakan" di sebelah nama folder.<br>
+ • Ketuk butang "Lebih banyak tindakan" di sebelah nama folder.<br>
  • Pilih "Aktifkan mod luar talian."<br><br>
 
 - Muat Turun Kandungan:<br>
@@ -402,11 +402,11 @@ Pada masa ini, aplikasi menyokong perkhidmatan awan yang paling popular: iCloud 
  • Aplikasi akan sentiasa mengimbas perubahan. Fail baharu yang ditambahkan ke folder dalam talian akan dimuat turun secara automatik.<br><br>
 
 - Konfigurasikan Tempoh Masa Imbasan:<br>
- • Pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Selang masa" untuk menetapkan kekerapan imbasan.<br><br>
+ • Pergi ke "Tetapan" > "Pengurus Fail" > "Selang penyegerakan folder luar talian" untuk menetapkan kekerapan imbasan.<br><br>
 
 - Penyegerakan Manual:<br>
- • Untuk menyegerakkan secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang disegerakkan."<br>
- • Ketuk "Lagi tindakan" dan pilih "Mula penyegerakan."<br><br>
+ • Untuk menyegerakkan secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang diselaraskan."<br>
+ • Ketuk "Lebih banyak tindakan" dan pilih "Mulakan penyegerakan."<br><br>
 
 {{% /ls-details %}}
 
@@ -414,31 +414,31 @@ Pada masa ini, aplikasi menyokong perkhidmatan awan yang paling popular: iCloud 
 Setelah anda memasang aplikasi, buka skrin "Fail" dan tatal ke bawah ke bahagian "Fail pada iPhone ini". Dari situ, pilih "Buka fail..." jika anda perlu memilih beberapa fail atau "Buka folder..." jika anda ingin memilih folder media. Aplikasi akan mengimbas kandungan folder, dan semua fail media yang ditemui akan dipilih. Navigasi ke folder media anda, ketuk "Buka" untuk mengesahkan pilihan anda, dan fail akan ditambahkan ke giliran pemain. Fail ini akan dimainkan terus dari lokasi yang dipilih tanpa disalin ke pakej aplikasi.<br><br>
 
 **Menambah Folder ke Kegemaran untuk Akses Pantas**<br>
-Permudahkan proses dengan menambah folder yang terletak pada peranti anda ke kegemaran anda. Dengan cara ini, anda tidak perlu mengulangi langkah-langkah setiap kali anda ingin memainkan muzik. Buka skrin "Fail", tatal ke bahagian "Akses Pantas", dan ketuk "Kegemaran" untuk mengakses skrin "Fail Kegemaran". Ketuk butang lagi tindakan (tiga titik) di penjuru kanan atas dan pilih "Tambah Folder." Navigasi ke folder yang dikehendaki dan ketuk "Buka" untuk mengesahkan. Folder anda akan ditambahkan ke "Fail Kegemaran", memberikan akses pantas ke fail media anda.<br><br>
+Permudahkan proses dengan menambah folder yang terletak pada peranti anda ke kegemaran anda. Dengan cara ini, anda tidak perlu mengulangi langkah-langkah setiap kali anda ingin memainkan muzik. Buka skrin "Fail", tatal ke bahagian "Akses cepat", dan ketuk "Kegemaran" untuk mengakses skrin "Fail Kegemaran". Ketuk butang lagi tindakan (tiga titik) di penjuru kanan atas dan pilih "Tambah Folder." Navigasi ke folder yang dikehendaki dan ketuk "Buka" untuk mengesahkan. Folder anda akan ditambahkan ke "Fail Kegemaran", memberikan akses pantas ke fail media anda.<br><br>
 
 **Mengimport Fail Tempatan ke Perpustakaan**<br>
-Jika anda lebih suka menyusun fail tempatan anda dalam perpustakaan anda, buka skrin "Perpustakaan", ketuk butang tiga titik di penjuru kanan atas, dan pilih "+ Tambah fail media". Pilih item menu "Fail pada peranti ini", dan ketuk "Buka Fail...". Pilih fail yang ingin anda tambahkan dan ketuk "Buka" untuk mengesahkan. Aplikasi akan mengimbas fail yang dipilih dan menambahkannya ke perpustakaan anda, menyusunnya mengikut metadata.<br><br>
+Jika anda lebih suka menyusun fail tempatan anda dalam perpustakaan anda, buka skrin "Perpustakaan", ketuk butang tiga titik di penjuru kanan atas, dan pilih "+ Tambah fail multimedia". Pilih item menu "Fail pada peranti ini", dan ketuk "Buka fail...". Pilih fail yang ingin anda tambahkan dan ketuk "Buka" untuk mengesahkan. Aplikasi akan mengimbas fail yang dipilih dan menambahkannya ke perpustakaan anda, menyusunnya mengikut metadata.<br><br>
 
 **Menambah Fail Tempatan ke Senarai Main**<br>
-Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai Main" dan ketuk butang lagi di penjuru kanan atas. Pilih "+ Senarai Main Baharu," masukkan nama untuk senarai main baharu anda, dan pada skrin seterusnya, pilih pilihan "Fail pada peranti ini" dan ketuk "Buka Fail...". Pilih fail media yang ingin anda tambahkan dan ketuk "Buka" untuk mengesahkan. Fail akan ditambahkan ke senarai main anda, di mana anda boleh menukar susunan trek dan melakukan tindakan lain menggunakan butang lagi.<br><br>
+Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai main" dan ketuk butang lagi di penjuru kanan atas. Pilih "+ Senarai Main Baharu," masukkan nama untuk senarai main baharu anda, dan pada skrin seterusnya, pilih pilihan "Fail pada peranti ini" dan ketuk "Buka fail...". Pilih fail media yang ingin anda tambahkan dan ketuk "Buka" untuk mengesahkan. Fail akan ditambahkan ke senarai main anda, di mana anda boleh menukar susunan trek dan melakukan tindakan lain menggunakan butang lagi.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya menyambung semula senarai main dari tempat saya berhenti?" closed="true" %}}
-Pertama, pastikan "Simpan Keadaan Pemain Media" diaktifkan dalam Tetapan > Pemain Media > Umum. Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah karya seni album: "Carian," "Sambung Main Balik," "Main Semua," dan "Kocok Semua." Ketuk "Sambung Main Balik" untuk menyambung semula senarai main dari keadaan terakhir yang disimpan dan kedudukan media.
+Pertama, pastikan "Simpan baris gilir main balik" diaktifkan dalam Tetapan > Pemain multimedia > Umum. Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah karya seni album: "Carian," "Teruskan main balik," "Main Semua," dan "Main semua secara rawak." Ketuk "Teruskan main balik" untuk menyambung semula senarai main dari keadaan terakhir yang disimpan dan kedudukan media.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya memindahkan video ke Evervideo dari komputer saya?" closed="true" %}}
 Anda boleh menyambungkan komputer atau NAS peribadi anda menggunakan protokol SMB, WebDAV, atau DLNA. Sebagai alternatif, gunakan Perkongsian Fail iTunes untuk memindahkan fail media.<br><br>
 
-Untuk menyambungkan komputer menggunakan protokol SMB ketuk "Fail" "Sambung ke storan awan" → SMB. Masukkan alamat IP komputer dan nama folder kongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-kongsi, masukkan log masuk dan kata laluan dan ketuk "Selesai". Jika sambungan anda berjaya, anda akan melihat storan yang disambungkan dalam bahagian "Storan awan".<br><br>
+Untuk menyambungkan komputer menggunakan protokol SMB ketuk "Fail" "Sambungkan storan awan" → SMB. Masukkan alamat IP komputer dan nama folder kongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-kongsi, masukkan log masuk dan kata laluan dan ketuk "Selesai". Jika sambungan anda berjaya, anda akan melihat storan yang disambungkan dalam bahagian "Storan awan".<br><br>
 
 Tutorial penuh tersedia di sini:<br>
 [Pindahkan fail anda dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Untuk protokol WebDAV, semua langkah adalah sama kecuali medan URL. URL hendaklah dalam format http://nama-pelayan atau https://nama-pelayan jika pelayan menyokong SSL.<br><br>
 
-Wi-Fi Drive ialah teknologi popular yang membolehkan anda memindahkan fail dari komputer ke peranti iOS secara wayarles menggunakan pelayar desktop. Untuk menggunakan ciri ini, peranti dan komputer anda hendaklah disambungkan ke rangkaian Wi-Fi yang sama. Buka "Fail" → "Komputer" → "Sambung melalui Wi-Fi" dan aktifkan pelayan. Selepas ini buka pelayar desktop dan masukkan URL dari aplikasi. Anda boleh seret dan lepas fail dari komputer anda ke halaman web yang dibuka dan ia akan muncul pada peranti.<br>
+Wi-Fi Drive ialah teknologi popular yang membolehkan anda memindahkan fail dari komputer ke peranti iOS secara wayarles menggunakan pelayar desktop. Untuk menggunakan ciri ini, peranti dan komputer anda hendaklah disambungkan ke rangkaian Wi-Fi yang sama. Buka "Fail" → "Komputer" → "Sambung menggunakan Wi-Fi" dan aktifkan pelayan. Selepas ini buka pelayar desktop dan masukkan URL dari aplikasi. Anda boleh seret dan lepas fail dari komputer anda ke halaman web yang dibuka dan ia akan muncul pada peranti.<br>
 Tutorial lebih terperinci tersedia di sini:<br>
 [Cara memindahkan fail tanpa wayar dari komputer ke iPhone menggunakan WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -458,10 +458,10 @@ Setelah anda menambahkannya, anda boleh memuat turun video anda dari awan.<br><b
 – Buka storan awan yang disambungkan.<br>
 – Navigasi ke dalam folder yang ingin anda muat turun.<br>
 – Ketuk pada butang lagi tindakan "..." di penjuru kanan atas dan pilih item menu "Pilih".<br>
-– Pilih fail yang ingin anda muat turun dan ketuk pada butang "Muat Turun".<br><br>
+– Pilih fail yang ingin anda muat turun dan ketuk pada butang "Muat turun".<br><br>
 
 **Untuk mengaktifkan mod luar talian untuk Artis/Senarai Main/Album**<br>
-– Buka Skrin Artis/Album/Senarai Main<br>
+– Buka Skrin Artis/Album/Senarai main<br>
 – Ketuk kotak semak "Mod luar talian"<br>
 – Artis/Album/Senarai Main Luar Talian akan muncul dalam bahagian "Fail" -> "Folder luar talian".<br><br>
 
@@ -477,7 +477,7 @@ Aplikasi ini menyokong **kodek audio sistem** lalai dan **kodek perisian ffmpeg*
 Ya, Evervideo menyokong sambungan NAS menggunakan protokol **SMB**, **WebDAV**, dan **DLNA**.<br><br>
 
 **Untuk menyambungkan NAS menggunakan protokol SMB:**<br>
-• Ketuk **Fail** -> **"Sambung ke storan awan" → SMB**.<br>
+• Ketuk **Fail** -> **"Sambungkan storan awan" → SMB**.<br>
 • Masukkan alamat IP pelayan NAS dan nama folder kongsi dalam format ini: `smb://your-ip/shared-folder`<br>
 • Pilih versi protokol: **Auto**, **SMB1**, atau **SMB2**.<br>
 • Masukkan log masuk dan kata laluan anda (jika diperlukan).<br>
@@ -502,7 +502,7 @@ Jika sambungan berjaya, anda akan melihat NAS anda dalam bahagian **Storan awan*
 
 **Pemindahan tanpa wayar menggunakan pelayar desktop**<br>
 1. Lancarkan aplikasi: Buka Evervideo.<br>
-2. Sambung melalui Wi-Fi: Pergi ke Fail → "Komputer" → "Sambung melalui Wi-Fi".<br>
+2. Sambung melalui Wi-Fi: Pergi ke Fail → "Komputer" → "Sambung menggunakan Wi-Fi".<br>
 3. (Pilihan) Tambah keselamatan: Masukkan nama pengguna dan kata laluan jika diperlukan.<br>
 4. Mulakan Wi-Fi Drive: Ketuk "Mulakan Wi-Fi Drive" dan salin URL yang disediakan.<br>
 5. Buka pelayar (Safari, Chrome, Opera, Firefox, dll.) dan masukkan URL.<br>
@@ -551,9 +551,9 @@ Nota: Pastikan JavaScript diaktifkan dan anda menggunakan versi pelayar terkini 
 
   {{< ls-feature-card icon="library" title="Pustaka Media" subtitle="Susun dan terokai video serta muzik anda mengikut Album, Genre, Terkini dan Kegemaran — termasuk pustaka Foto iOS dan pustaka Apple Music." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Senarai Main" subtitle="Cipta dan susun senarai main untuk video, muzik, siri atau kursus dan import fail M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Senarai main" subtitle="Cipta dan susun senarai main untuk video, muzik, siri atau kursus dan import fail M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Pemain Media" subtitle="Kawal main balik, baris gilir, Gambar dalam Gambar, trek audio dan video, sari kata utama dan sekunder serta penyama audio dan video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Pemain Media" subtitle="Kawal main balik, baris gilir, Gambar dalam Gambar, trek audio dan video, sari kata terbenam dan luaran serta penyama audio dan video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Tetapan" subtitle="Sesuaikan rupa, penyahkod, penyama, sari kata, widget, bahasa, kod laluan, sandaran dan tetapan prestasi Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

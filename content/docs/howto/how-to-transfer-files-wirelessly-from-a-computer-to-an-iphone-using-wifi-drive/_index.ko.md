@@ -24,7 +24,7 @@ Wi-Fi 드라이브는 iTunes 없이 컴퓨터에서 iPhone 또는 iPad로 파일
 
 1. [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo)와 같은 앱을 엽니다.
 
-2. 앱을 실행하고 "연결하기" > "컴퓨터" > "Wi-Fi를 사용하여 연결"로 이동합니다.
+2. 앱을 실행하고 "연결" > "컴퓨터" > "Wi-Fi로 연결"로 이동합니다.
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Wi-Fi Drive Connect Screen" width="400" >}}
 

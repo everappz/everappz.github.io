@@ -77,7 +77,7 @@ Dit is het deel dat de meeste gebruikers nooit lezen — en het deel dat bepaalt
 Wanneer je albumhoes opslaat in een audiobestand, kan Evertag de afbeelding verkleinen voor het inbedden. De beschikbare opties zijn:
 
 - **Klein** — kleinste impact op bestandsgrootte, lagere beeldkwaliteit.
-- **Middel** — uitgebalanceerde keuze voor de meeste gebruikers.
+- **Gemiddeld** — uitgebalanceerde keuze voor de meeste gebruikers.
 - **Groot** — hoge kwaliteit, geschikt voor afspelers met grote schermen en CarPlay.
 - **Extra groot** — zeer hoge kwaliteit, merkbare toename van bestandsgrootte.
 - **Origineel (Uitgeschakeld)** — bedt de hoes in op de oorspronkelijke resolutie. **Geen schaling.**
@@ -86,7 +86,7 @@ Wanneer je albumhoes opslaat in een audiobestand, kan Evertag de afbeelding verk
 
 - **Hogere kwaliteit = grotere bestanden.** Een hoes van 3.000 × 3.000 pixels kan meerdere MB toevoegen aan elk nummer. Vermenigvuldigd met een heel album loopt de schijfimpact snel op.
 - **Sommige afspelers gaan slecht om met heel grote ingebedde afbeeldingen.** Oudere apparaten, bepaalde auto-headunits en sommige legacy desktop-afspelers kunnen vastlopen bij hoezen boven ~1.500 px of weigeren ze te tonen.
-- **Voor de meeste cloud- en streaming-workflows** is **Middel** of **Groot** de sweet spot. Gebruik **Origineel** alleen als je archiefkwaliteit nodig hebt of bestanden voorbereidt voor een afspeler die je vertrouwt.
+- **Voor de meeste cloud- en streaming-workflows** is **Gemiddeld** of **Groot** de sweet spot. Gebruik **Origineel** alleen als je archiefkwaliteit nodig hebt of bestanden voorbereidt voor een afspeler die je vertrouwt.
 
 > De **Origineel**-grootte maakt deel uit van Evertags premium personalisatie-upgrade. Standaardgroottes (Klein/Middel/Groot/Extra groot) zijn gratis.
 
@@ -130,24 +130,24 @@ Wanneer je **Dubbele tags** inschakelt, schrijft Evertag gemeenschappelijke meta
 
 Wanneer je tags bewerkt op een bestand dat is opgeslagen op een verbonden cloud (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP enz.), moet Evertag het gewijzigde bestand terug uploaden. Jij bepaalt hoe:
 
-- **Bevestigingsmelding tonen** *(standaard, aanbevolen)* — Evertag vraagt vóór het uploaden. Het beste voor voorzichtige gebruikers en gedeelde bibliotheken.
-- **Metadata van bestand automatisch bijwerken** — uploadt geluidloos na elke bewerking. Het beste voor solo-gebruikers met snelle, betrouwbare verbindingen die veel bewerken.
+- **Bevestigingsbericht weergeven** *(standaard, aanbevolen)* — Evertag vraagt vóór het uploaden. Het beste voor voorzichtige gebruikers en gedeelde bibliotheken.
+- **Automatisch metadata van bestand bijwerken** — uploadt geluidloos na elke bewerking. Het beste voor solo-gebruikers met snelle, betrouwbare verbindingen die veel bewerken.
 - **Metadata van bestand niet bijwerken** — Evertag bewerkt alleen de lokale kopie. Handig om wijzigingen te bekijken zonder ze door te zetten naar de cloud.
 
 ### Online bestanden bewerken: lokale bestandsopruiming
 
 Om een extern bestand te bewerken, downloadt Evertag het eerst naar je apparaat. Na het bewerken kies je wat er met die lokale kopie gebeurt:
 
-- **Gedownload bestand altijd verwijderen** — Evertag verwijdert het tijdelijke bestand na het bewerken. **Aanbevolen** als je krap zit qua opslag of werkt aan andermans bestanden.
+- **Altijd gedownloade bestanden verwijderen** — Evertag verwijdert het tijdelijke bestand na het bewerken. **Aanbevolen** als je krap zit qua opslag of werkt aan andermans bestanden.
 - **Gedownload bestand niet verwijderen** — houdt het bewerkte bestand op je apparaat. Handig als je zowel een offline kopie als een bijgewerkte cloud-kopie wilt.
 
 ### Knoppen op het hoofdscherm
 
 Het hoofdscherm van Evertags tag-editor kan knoppen voor afzonderlijke handelingen tonen of verbergen. Activeer alleen de knoppen die je echt gebruikt om de UI gefocust te houden:
 
-- **Audio-tags automatisch zoeken** — vindt ontbrekende metadata online op basis van de audio-vingerafdruk van het bestand.
-- **Audio-tags handmatig zoeken** — zoek op titel/artiest wanneer automatisch zoeken faalt.
-- **Albumhoes zoeken** — vindt en bedt hoogwaardige hoezen in.
+- **Automatisch audiotags zoeken** — vindt ontbrekende metadata online op basis van de audio-vingerafdruk van het bestand.
+- **Handmatig zoeken naar audiotags** — zoek op titel/artiest wanneer automatisch zoeken faalt.
+- **Albumhoezen zoeken** — vindt en bedt hoogwaardige hoezen in.
 - **Albumhoes opslaan** — exporteert de ingebedde hoes naar je foto- of bestandsbibliotheek.
 - **Codering normaliseren** — herstelt vervormde niet-Latijnse tekst veroorzaakt door oude coderingen (handig voor cyrillische, Chinese en Japanse tracks die met legacy-software zijn geript).
 - **Audio-tags verwijderen** — verwijdert alle tags uit een bestand. Handig vóór een schone hertaggening.
@@ -242,7 +242,7 @@ Spotify toont vooral metadata uit zijn eigen catalogus — je lokale tags worden
 {{% /ls-details %}}
 
 {{% ls-details title="Welke albumhoesgrootte moet ik kiezen in Evertag?" closed="true" %}}
-Voor de meeste gebruikers: **Groot**. Het ziet er prima uit op telefoons, iPads, Macs en moderne autodisplays zonder de bestanden te veel op te blazen. Gebruik **Middel** als je een enorme bibliotheek hebt en schijfruimte wilt sparen. Gebruik **Origineel** (geen schaling) alleen voor archiefmasters of wanneer je echt maximale kwaliteit nodig hebt — let op dat sommige oudere afspelers moeite hebben met zeer grote ingebedde hoezen. **Origineel** maakt deel uit van Evertags premium personalisatie-upgrade.
+Voor de meeste gebruikers: **Groot**. Het ziet er prima uit op telefoons, iPads, Macs en moderne autodisplays zonder de bestanden te veel op te blazen. Gebruik **Gemiddeld** als je een enorme bibliotheek hebt en schijfruimte wilt sparen. Gebruik **Origineel** (geen schaling) alleen voor archiefmasters of wanneer je echt maximale kwaliteit nodig hebt — let op dat sommige oudere afspelers moeite hebben met zeer grote ingebedde hoezen. **Origineel** maakt deel uit van Evertags premium personalisatie-upgrade.
 {{% /ls-details %}}
 
 {{% ls-details title="Worden mijn bestanden groter door grotere albumhoezen?" closed="true" %}}
@@ -254,7 +254,7 @@ Dubbele tags schrijven de kernmetadata in zowel de ID3v1- (legacy 128-byte) als 
 {{% /ls-details %}}
 
 {{% ls-details title="Bewerkt Evertag tags rechtstreeks op cloudbestanden?" closed="true" %}}
-Ja. Verbind met je cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 enz.) of via FTP/SFTP/NFS, open een bestand en bewerk tags alsof het lokaal is. Evertag downloadt het bestand, past je wijzigingen toe en uploadt de bijgewerkte versie terug. Je kunt in de instellingen kiezen tussen «Altijd vragen», «Auto-upload» of «Niet uploaden».
+Ja. Verbind met je cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 enz.) of via FTP/SFTP/NFS, open een bestand en bewerk tags alsof het lokaal is. Evertag downloadt het bestand, past je wijzigingen toe en uploadt de bijgewerkte versie terug. Je kunt in de instellingen kiezen tussen «Bevestigingsbericht weergeven», «Automatisch metadata van bestand bijwerken» of «Metadata van bestand niet bijwerken».
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik FLAC-tags op iPhone bewerken met Evertag?" closed="true" %}}
@@ -266,7 +266,7 @@ Open Evertag, ga naar Verbindingen, kies SFTP en voer de hostnaam of IP van je s
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik tags op meerdere bestanden tegelijk bewerken?" closed="true" %}}
-Ja. Schakel **Bestanden tegelijk bewerken** in de instellingen in. Selecteer meerdere bestanden, open de tag-editor en elk veld dat je wijzigt wordt toegepast op alle geselecteerde bestanden. Het is de snelste manier om dezelfde album-artiest, jaar of genre op een heel album in te stellen.
+Ja. Schakel **Bestanden gelijktijdig bewerken** in de instellingen in. Selecteer meerdere bestanden, open de tag-editor en elk veld dat je wijzigt wordt toegepast op alle geselecteerde bestanden. Het is de snelste manier om dezelfde album-artiest, jaar of genre op een heel album in te stellen.
 {{% /ls-details %}}
 
 {{% ls-details title="Is bijwerken naar Evertag 4.2 gratis?" closed="true" %}}

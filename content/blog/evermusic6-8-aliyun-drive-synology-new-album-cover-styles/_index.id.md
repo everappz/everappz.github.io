@@ -21,7 +21,7 @@ authors:
 **Gaya sampul album layar penuh** baru memberikan layar pemutaran yang bersih dan bebas gangguan. Hanya kontrol penting yang terlihat, membiarkan artwork menjadi pusat perhatian.
 
 > Aktifkan di:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Pengaturan > Pemutar audio > Personalisasi > Gaya layar pemutar audio`
 
 ## Dukungan Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Jelajahi perpustakaan Anda dengan gaya visual baru untuk sampul album:
 - CoverFlow
 
 > Sesuaikan di:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Pengaturan > Pemutar audio > Personalisasi > Gaya gulir sampul album`
 
 ## Sel Daftar Kompak untuk Layar Kecil
 
 Kontrol tata letak sel daftar dengan **mode kompak**, jarak yang dikurangi, dan **ikon lebih kecil**. Ini membantu memaksimalkan konten yang terlihat di perangkat yang lebih kecil.
 
 > Sesuaikan di:  
-> `Settings > Personalization > List Cells Style`
+> `Pengaturan > Personalisasi > Tampilan item dalam daftar`
 
 ## Manajemen File Seret dan Lepas
 
@@ -65,7 +65,7 @@ Artwork album sekarang dimuat lebih efisien di:
 - File yang disimpan di cloud dengan artwork tertanam
 
 > Aktifkan dukungan sampul tertanam untuk file cloud di:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Pengaturan > Perpustakaan > Sampul album > Muat sampul album untuk file online`
 
 ## Perbaikan Sampul Perpustakaan iTunes
 
@@ -86,7 +86,7 @@ Ya. Jika Anda memiliki akun Aliyun Drive, Anda dapat menghubungkannya ke Evermus
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menyesuaikan gaya gulir sampul album?" closed="true" %}}
-Ya. Buka Settings > Audio Player > Personalization > Album Covers Scrolling Style dan pilih dari enam opsi: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder, atau CoverFlow.
+Ya. Buka Pengaturan > Pemutar audio > Personalisasi > Gaya gulir sampul album dan pilih gaya seperti Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder, atau Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah layar pemutar minimal berfungsi di semua perangkat?" closed="true" %}}

@@ -8,43 +8,43 @@ readingTime: 12
 ---
 
 
-Fila **Setări** grupează totul în trei zone principale - **Partajare**, **Rețea** și **Manager de fișiere** - plus Premium, feedback și linkuri legale. Această pagină explică fiecare setare și valoarea ei implicită.
+Fila **Setări** grupează totul în cinci zone - **Partajare**, **Rețea**, **Manager de fișiere**, **Vizualizatoare** și **Aspect** - plus Premium, notificări, ajutor, feedback și linkuri legale. Această pagină explică în detaliu setările Partajare, Rețea și Manager de fișiere; **Vizualizatoare** alege ce vizualizator deschide fișierele PDF, Word, foi de calcul, prezentări și OpenDocument, iar **Aspect** setează modul luminos/întunecat și culoarea de accent. Această pagină explică fiecare setare și valoarea ei implicită.
 
 ## Premium
 
-În partea de sus a Setărilor vezi statusul tău Premium sau un buton **Deblochează toate funcțiile**. Everdisk se folosește gratuit, cu câteva limite; o achiziție **Premium Lifetime**, o singură dată, le elimină. Vezi [Premium](#premium-lifetime) la finalul acestei pagini.
+În partea de sus a Setărilor vedeți statusul dvs. Premium sau un buton **Treci la Premium**. Everdisk se folosește gratuit, cu câteva limite; o achiziție **Premium Lifetime**, o singură dată, le elimină. Consultați [Premium](#premium-lifetime) la finalul acestei pagini.
 
 ## Setări de partajare
 
 ### General
 
-- **Pornește automat partajarea dispozitivului** - pornește partajarea imediat ce deschizi aplicația. *(Premium.)*
-- **Partajează folderul Documente** - partajează folderul Documente propriu al aplicației. Activat în mod implicit.
-- **Notifică înainte de deconectare** - îți amintește să redeschizi aplicația înainte ca sistemul să o suspende în fundal. Dezactivat în mod implicit; cere permisiunea pentru notificări prima dată.
+- **Pornește automat partajarea dispozitivului** - pornește partajarea imediat ce deschideți aplicația. *(Premium.)*
+- **Partajează dosarul Documente** - partajează folderul Documente propriu al aplicației. Activat în mod implicit.
+- **Anunță înainte de deconectare** - vă amintește să redeschideți aplicația înainte ca sistemul să o suspende în fundal. Dezactivat în mod implicit; cere permisiunea pentru notificări prima dată.
 
 ### Profilul dispozitivului
 
-- **Numele dispozitivului** - numele pe care celelalte dispozitive îl văd pentru tine în rețea. Apasă ca să îl editezi. *(Premium.)*
-- **Avatarul dispozitivului** - pictograma și culoarea de fundal pentru dispozitivul tău. Poți alege o pictogramă, un gradient de fundal sau **poți alege un avatar din Fotografii**. *(Premium.)*
+- **Numele dispozitivului** - numele pe care celelalte dispozitive îl văd pentru dvs. în rețea. Apăsați ca să îl editați. *(Premium.)*
+- **Avatarul dispozitivului** - pictograma și culoarea de fundal pentru dispozitivul dvs. Puteți alege o pictogramă, un gradient de fundal sau puteți folosi **Alege avatar din Fotografii**. *(Premium.)*
 - **Regenerează numele și avatarul** și **Regenerează avatarul** - obține un nume și/sau un avatar nou, aleatoriu. *(Gratuit.)*
 
 ### Acces
 
 - **Utilizator** și **Parolă** - impune o autentificare pentru conexiunile Browser, Computer și Alte aplicații.
 - **Editarea fișierelor** - permite dispozitivelor conectate să încarce, să redenumească și să șteargă. Activat în mod implicit.
-- **Dispozitive blocate** - gestionează dispozitivele pe care le-ai blocat.
+- **Dispozitive blocate** - gestionează dispozitivele pe care le-ați blocat.
 
-Vezi [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access) pentru detalii.
+Consultați [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access) pentru detalii.
 
 ### Conexiuni
 
-Activează sau dezactivează fiecare server. Toate cele cinci sunt activate în mod implicit, iar fiecare are un buton info (ⓘ) cu instrucțiuni de conectare:
+Activați sau dezactivați fiecare server. Toate cele cinci sunt activate în mod implicit, iar fiecare are un buton info (ⓘ) cu instrucțiuni de conectare:
 
-- **TV și Media Center** (DLNA)
+- **TV și centru media** (DLNA)
 - **Browser** (HTTP)
 - **Computer** (WebDAV)
-- **Computer (avansat)** (SMB) - un disc de rețea pentru Mac, Windows și Linux; pe un Mac apare de la sine în bara laterală Finder. Singura conexiune care poate fi criptată.
 - **Alte aplicații și dispozitive** (FTP)
+- **Computer (avansat)** (SMB) - un disc de rețea pentru Mac, Windows și Linux; pe un Mac apare de la sine în bara laterală Finder. Singura conexiune care poate fi criptată.
 
 ### Fotografii
 
@@ -58,7 +58,7 @@ Orice altceva în afară de Original convertește fotografiile în timp ce sunt 
 - **Format** - Original sau Cel mai compatibil (H.264 MP4).
 - **Calitate** - Original, Ridicată, Medie sau Scăzută.
 
-Aceeași idee ca la Fotografii: Originalul este cel mai rapid, iar conversia este Premium. Scade calitatea dacă un TV mai vechi nu poate reda un videoclip.
+Aceeași idee ca la Fotografii: Originalul este cel mai rapid, iar conversia este Premium. Scădeți calitatea dacă un TV mai vechi nu poate reda un videoclip.
 
 ### Avansat
 
@@ -66,43 +66,45 @@ Aceeași idee ca la Fotografii: Originalul este cel mai rapid, iar conversia est
 
 ### Criptare SMB
 
-- **Solicită criptare SMB** - criptează fiecare transfer SMB cu **criptare SMB3 (AES)**, astfel încât nimeni altcineva din rețea să nu-ți poată citi fișierele. Dezactivat în mod implicit. Are nevoie de un **utilizator și o parolă** setate mai sus (conexiunile criptate nu pot fi anonime) și de un client care acceptă SMB3, precum Finder-ul de pe un Mac modern sau Windows 10 și versiunile ulterioare. Modificările intră în vigoare data următoare când pornești partajarea. *(Premium.)*
+- **Solicită criptare SMB** - criptează fiecare transfer SMB cu **criptare SMB3 (AES)**, astfel încât nimeni altcineva din rețea să nu vă poată citi fișierele. Dezactivat în mod implicit. Are nevoie de un **utilizator și o parolă** setate mai sus (conexiunile criptate nu pot fi anonime) și de un client care acceptă SMB3, precum Finder-ul de pe un Mac modern sau Windows 10 și versiunile ulterioare. Modificările intră în vigoare data următoare când porniți partajarea. *(Premium.)*
 
 ### Miniaturi DLNA
 
 - **Afișează miniaturile** - publică imagini de previzualizare pentru televizoare. Activat în mod implicit (gratuit).
-- Alege ce dimensiuni să publici: **Mică (160px)**, **Medie (640px)**, **Mare (1024px)**, **Foarte mare (4096px)**.
+- Alegeți ce dimensiuni să publicați: **Mic (160 px)**, **Mediu (640 px)**, **Mare (1024 px)**, **Foarte mare (4096 px)**.
 
 ## Setări de rețea
 
 - **Transferuri de fișiere** - folosește doar **Wi-Fi** sau **Wi-Fi și date mobile** pentru descărcări și încărcări. Implicit Wi-Fi.
-- **Limita de transferuri paralele** - câte transferuri rulează deodată. Implicit 5.
-- **Transferuri în fundal** - menține transferurile în desfășurare în timp ce folosești alte ecrane. Activat în mod implicit.
+- **Limită transferuri paralele** - câte transferuri rulează deodată. Implicit 5.
+- **Transferuri în fundal** - menține transferurile în desfășurare în timp ce folosiți alte ecrane. Activat în mod implicit.
 - **Miniaturi pentru fișiere** - dacă miniaturile pentru fișierele de pe alte dispozitive să fie preluate doar prin Wi-Fi sau și prin date mobile. Implicit Wi-Fi.
 
 ## Setări ale managerului de fișiere
 
-- **Șterge permanent fișierele** - șterge imediat, fără coș de gunoi. Dezactivat în mod implicit. Vezi [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access).
-- **Resetează toate mesajele de notificare** - readu bannerele cu sfaturi pe care le-ai închis.
-- **Cache de miniaturi** - vezi cât spațiu ocupă miniaturile din cache și alege **Golește cache-ul de miniaturi**.
+- **Șterge definitiv fișierele** - șterge imediat, fără coș de gunoi. Dezactivat în mod implicit. Consultați [Acces și confidențialitate](/docs/guide/everdisk/everdisk-guide-access).
+- **Memorie cache pentru miniaturi** - vedeți cât spațiu ocupă miniaturile din cache și alegeți **Golește memoria cache pentru miniaturi**.
+
+## Notificări
+
+- **Resetează toate mesajele de notificare** - readuce bannerele cu sfaturi pe care le-ați închis. O găsiți pe ecranul principal Setări, la **Notificări**.
 
 ## Feedback și aspecte legale
 
-În partea de jos poți **Evalua această aplicație**, **Trimite feedback**, **Obține mai multe aplicații** și poți deschide **Termenii și condițiile** și **Politica de confidențialitate**.
+În partea de jos puteți folosi **Evaluează această aplicație**, **Trimite feedback**, **Descoperă mai multe aplicații** și puteți deschide **Termeni și condiții** și **Politica de confidențialitate**.
 
 ## Premium Lifetime
 
 Everdisk se folosește gratuit. O singură achiziție **Premium Lifetime** - o plată unică, nu un abonament - deblochează:
 
-- **Foldere nelimitate** - partajează mai mult de 5 foldere.
-- **Conexiuni nelimitate** - salvează mai mult de 10 servere în fila Dispozitive.
-- **Conversie foto și video** - partajează în orice calitate diferită de Original.
-- **Criptare SMB** - protejează transferurile SMB cu criptare SMB3 (AES).
-- **Porturi personalizate** - setează-ți propriile porturi HTTP, WebDAV, SMB și FTP.
-- **Pornire automată a partajării** - pornește partajarea automat când deschizi aplicația.
-- **Personalizarea dispozitivului** - un nume de dispozitiv, o pictogramă de avatar, un gradient de fundal sau un avatar din fotografii personalizate.
+- **Foldere nelimitate** - partajați mai mult de 5 foldere.
+- **Conexiuni nelimitate** - salvați mai mult de 10 servere în fila Dispozitive.
+- **Conversia pozelor și a videoclipurilor** - partajați în orice calitate diferită de Original.
+- **Configurare avansată a serverului** - setați-vă propriile porturi HTTP, WebDAV, SMB și FTP și solicitați criptarea SMB3 (AES) pentru transferurile SMB.
+- **Pornire automată a partajării** - pornește partajarea automat când deschideți aplicația.
+- **Personalizare dispozitiv** - un nume de dispozitiv, o pictogramă de avatar, un gradient de fundal sau un avatar din fotografii personalizate.
 
-Premium este legat de Apple ID-ul tău. Folosește **Restaurează achizițiile** ca să îl deblochezi pe celelalte dispozitive ale tale autentificate cu același Apple ID.
+Premium este legat de Apple ID-ul dvs. Folosiți **Restabilește achizițiile** ca să îl deblocați pe celelalte dispozitive ale dvs. autentificate cu același Apple ID.
 
 ## Pașii următori
 

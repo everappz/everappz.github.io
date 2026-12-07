@@ -39,7 +39,7 @@ Taajuuskorjaimen aktivointi ja mukauttaminen sovelluksissamme on helppoa:
 1. Avaa **Äänisoitin**-näyttö Evermusic- tai Flacbox-sovelluksessa.  
 2. Napauta **taajuuskorjaimen kuvaketta** näytön alareunassa.  
 3. Käännä kytkin yläreunasta aktivoidaksesi taajuuskorjaimen.  
-   (Vaihtoehtoisesti siirry kohtaan **Asetukset > Äänisoitin > Äänitaajuuskorjain**)
+   (Vaihtoehtoisesti siirry kohtaan **Asetukset > Äänisoitin > Äänentaajuuskorjain**)
 
 4. Valitse esiasetusvaihtoehdoista ponnahdusvalikosta.
 

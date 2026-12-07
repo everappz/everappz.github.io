@@ -79,7 +79,7 @@ Napauttamalla luotua M3U-tiedostoa voit tarkastella kaikkia soittolistan kappale
 2. Avaa sovellus uudella laitteella ja etsi arkisto paikallisesta hakemistosta.
 3. Napauta arkistoa purkaaksesi sen sisällön.
 4. Siirry **Soittolistat**-osioon:
-   - Napauta **Lisää toimintoja** ja valitse **Tuo soittolista tiedostosta**.
+   - Napauta **Lisää toimintoja** ja valitse **Tuo soittolista**.
 
 ![Kuva](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

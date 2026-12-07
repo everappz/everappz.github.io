@@ -33,7 +33,7 @@ Idite na **Postavke**, zatim **Dijeljenje**, pa **Veze** i uključite **Računal
 
 ### Korak 3: Pokrenite dijeljenje i zabilježite adresu
 
-Vratite se na karticu **Dijeljenje** i dodirnite **Start**. Odjeljak **Kako se povezati** prikazuje WebDAV adresu. Izgleda ovako:
+Vratite se na karticu **Dijeljenje** i dodirnite **Pokreni**. Odjeljak **Kako se povezati** prikazuje WebDAV adresu. Izgleda ovako:
 
 ```
 http://192.168.1.20:8080

@@ -35,7 +35,7 @@ Eerst moet je je bestanden aan de app toevoegen. Er zijn verschillende manieren 
 - Open het tabblad '**Verbindingen**'
 - Selecteer 'Verbinden met cloudopslag' in het menu
 - Kies een cloudopslagdienst uit de lijst
-- Voer je inloggegevens in en tik op '**Voltooid**.'
+- Voer je inloggegevens in en tik op '**Gereed**.'
 
 Als je problemen ondervindt, controleer dan je internetverbinding en login/wachtwoord.  
 In de Premium-versie van de app kun je een onbeperkt aantal diensten toevoegen.
@@ -116,24 +116,26 @@ Dit scherm geeft je snel toegang tot je favorieten, recente nummers, afspeellijs
 {{< ls-card title="" subtitle="Bibliotheek" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-De sectie **Bibliotheek** bevat de volgende categorieën:
+De sectie **Bibliotheek** is als volgt ingedeeld:
 
-- **Afspelen hervatten** – Hervat je laatste afspeellijst of wachtrij  
-- **Favorieten** – Nummers die je met een ster hebt gemarkeerd  
-- **Recenties** – Je recent afgespeelde nummers  
-- **Onbeluisterde nummers** – Nummers die je hebt toegevoegd maar nog niet hebt afgespeeld  
-- **Bladwijzers** – Opgeslagen posities in lange audiobestanden  
-- **Afspeellijsten** – Je aangepaste en automatisch gegenereerde collecties  
-- **Nummers** – Alle nummers gegroepeerd op titel  
-- **Albums** – Gegroepeerd op albumnaam  
-- **Albumartiesten** – Gegroepeerd op albumartiest-metadata  
-- **Artiesten** – Gegroepeerd op artiesttag  
-- **Genres** – Gebaseerd op ingebedde genre-informatie  
-- **Componisten** – Georganiseerd op componist-metadata  
-- **Bestanden in deze applicatie** – Offline bestanden opgeslagen in de app  
-- **Bestanden op deze iPhone** – Handmatig geïmporteerde nummers uit de Bestanden-app  
-- **iTunes Muziek** – Muziek uit je iPod-bibliotheek (exclusief Apple Music)  
-- **Online bestanden** – Muziek rechtstreeks gestreamd vanuit clouddiensten
+- **Afspelen voortzetten** – Wordt bovenaan getoond wanneer **Afspeelwachtrij opslaan** is ingeschakeld. Hervat je laatste afspeellijst of wachtrij
+- **Snelle toegang**:
+  - **Favorieten** – Nummers die je met een ster hebt gemarkeerd
+  - **Recent** – Je recent afgespeelde nummers
+  - **Niet-afgespeelde nummers** – Nummers die je hebt toegevoegd maar nog niet hebt afgespeeld
+  - **Bladwijzers** – Opgeslagen posities in lange audiobestanden
+- **Categorieën**:
+  - **Afspeellijsten** – Je aangepaste en automatisch gegenereerde collecties
+  - **Nummers** – Alle nummers gegroepeerd op titel
+  - **Albums** – Gegroepeerd op albumnaam
+  - **Albumartiesten** – Gegroepeerd op albumartiest-metadata
+  - **Artiesten** – Gegroepeerd op artiesttag
+  - **Genres** – Gebaseerd op ingebedde genre-informatie
+  - **Componisten** – Georganiseerd op componist-metadata
+- **Locaties**:
+  - **Lokale bestanden** – Offline bestanden opgeslagen in de app en nummers geïmporteerd uit de Bestanden-app, gegroepeerd op nummers, albums, artiesten en meer. Om ze als mappen te doorbladeren, gebruik je het tabblad **Lokale bestanden** (secties **Bestanden in deze applicatie** en **Bestanden op deze iPhone**)
+  - **Online bestanden** – Muziek rechtstreeks gestreamd vanuit clouddiensten
+- **iTunes-muziek** – Wordt na Locaties getoond: muziek uit je iPod-bibliotheek (exclusief Apple Music), gegroepeerd op nummers, albums, artiesten en meer
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albums weergave" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Vanaf hier kun je verbinding maken met populaire cloudplatforms zoals Dropbox, G
 
 Het scherm **Verbindingen** bevat de volgende secties:
 
-- **Favoriete bestanden** – Snel toegang tot mappen of bestanden die je als favoriet hebt gemarkeerd voor snelle navigatie, vooral handig in CarPlay.
-- **Recent geopende bestanden** – Bekijk de meest recente bestanden die je hebt geopend vanuit je verbonden diensten.
+- **Favorieten** (in **Snelle toegang**) – Snel toegang tot mappen of bestanden die je als favoriet hebt gemarkeerd voor snelle navigatie, vooral handig in CarPlay.
+- **Recent** (in **Snelle toegang**) – Bekijk de meest recente bestanden die je hebt geopend vanuit je verbonden diensten.
 - **Cloudopslag** – Beheer al je verbonden clouddiensten en lokale netwerkschijven.
 
-Je kunt nieuwe clouddiensten verbinden met de optie **"Verbinden met cloudopslag"** op het hoofdscherm Verbindingen. Eenmaal verbonden kun je door mappen navigeren, muziekbibliotheken bladeren en zelfs nummers streamen of downloaden onderweg. Als een map diep genest is, kun je deze **als Favoriet markeren** voor gemakkelijke toegang later — bijzonder handig voor CarPlay-gebruikers die snelle navigatie willen.
+Je kunt nieuwe clouddiensten verbinden met de optie **"Cloudopslag verbinden"** op het hoofdscherm Verbindingen. Eenmaal verbonden kun je door mappen navigeren, muziekbibliotheken bladeren en zelfs nummers streamen of downloaden onderweg. Als een map diep genest is, kun je deze **als Favoriet markeren** voor gemakkelijke toegang later — bijzonder handig voor CarPlay-gebruikers die snelle navigatie willen.
 
 Je kunt ook **Wi-Fi Drive** of **iTunes Bestanden delen** gebruiken om muziek van je computer te importeren, draadloos of via USB. Ondersteuning voor het verbinden met NAS-apparaten, externe schijven en lokale netwerken geeft je volledige controle over hoe je je muziek opslaat en opent.
 
@@ -174,13 +176,13 @@ De sectie **Lokale bestanden** is je centrale punt voor het beheren van audiobes
 
 Het scherm **Lokale bestanden** is georganiseerd in de volgende belangrijke secties:
 
-- **Favoriete bestanden** – Snelkoppelingen naar mappen of bestanden die je als favoriet hebt gemarkeerd. Vooral handig voor CarPlay of snelle toegang.
-- **Recent geopende bestanden** – Nummers en mappen die je recent hebt geopend vanuit lokale opslag.
+- **Favorieten** (in **Snelle toegang**) – Snelkoppelingen naar mappen of bestanden die je als favoriet hebt gemarkeerd. Vooral handig voor CarPlay of snelle toegang.
+- **Recent** (in **Snelle toegang**) – Nummers en mappen die je recent hebt geopend vanuit lokale opslag.
 - **Documenten** – Toont alle bestanden en mappen in de interne Documenten-map van de app. Dit omvat items toegevoegd via clouddownloads, Wi-Fi Drive, iTunes Bestanden delen of USB-overdrachten.
 - **Offline mappen** – Toont alle mappen die je hebt gemarkeerd voor offline gebruik (bijv. cloudmappen, albums, afspeellijsten of artiestencollecties gedownload voor offline afspelen).
 - **iCloud** – Toont inhoud gesynchroniseerd via iCloud Drive, zodat je toegang hebt op al je apparaten.
 - **Apparaatmappen** – Mappen die zich buiten de app bevinden op je iPhone/iPad. Deze worden handmatig toegevoegd via de systeembestandskiezer of mapverbinding.
-- **Audiospeler** – Een cachemap die wordt gebruikt voor crossfade en prestatie-optimalisatie. Kan worden uitgeschakeld of gewist in de instellingen.
+- **Afspeelcache** – Een cachemap die wordt gebruikt voor crossfade en prestatie-optimalisatie. Kan worden uitgeschakeld of gewist in de instellingen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Apparaatmappen in Lokale bestanden" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -198,15 +200,15 @@ Wanneer je een map opent, vind je bovenaan een reeks handige acties:
 
 - **Alles afspelen** – Voegt alle audiobestanden in de huidige map (en submappen) toe aan de afspeelwachtrij.
 - **Alles shufflen** – Voegt dezelfde bestanden toe in willekeurige volgorde.
-- **Afspelen hervatten** – Hervat het afspelen vanaf de laatst opgeslagen positie als dit is ingeschakeld in de app-instellingen.
+- **Afspelen voortzetten** – Hervat het afspelen vanaf de laatst opgeslagen positie als dit is ingeschakeld in de app-instellingen.
 
-## Inhoudsdieptelimiet
+## Navigatielimiet
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Inhoudsdieptelimiet" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigatielimiet" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Bij het gebruik van CarPlay kun je een **"Inhoudsdieptelimiet"**-fout tegenkomen — vooral als je muziekbibliotheek veel diep geneste mappen heeft.  
+Bij het gebruik van CarPlay kun je een **"Navigatielimiet"**-melding tegenkomen — vooral als je muziekbibliotheek veel diep geneste mappen heeft.  
 Dit komt door beperkingen in het CarPlay-systeem, dat beperkt hoeveel mapniveaus het kan weergeven.
 
 **Hoe dit op te lossen**
@@ -247,12 +249,12 @@ Dit scherm stelt je in staat om de controle te houden over je luisterervaring ti
 De sectie **Instellingen** in de CarPlay-interface stelt je in staat om aan te passen hoe de app zich gedraagt tijdens het rijden. Deze instellingen helpen de prestaties te verbeteren, afleidingen te verminderen en een soepelere luisterervaring te bieden.
 
 - **Scherm vernieuwen** – Herlaad de CarPlay-interface handmatig en werk alle inhoudselementen bij.
-- **Algemeen** – Configureer essentiële audio-afspeelinstellingen:
+- **Afspelen** – Configureer essentiële afspeelinstellingen:
   - Herhaalmodus
   - Shufflemodus
-  - Audio-uitvoermodus
   - Afspeelpositie opslaan
-  - Audiospelerstatus opslaan
+  - Afspeelwachtrij opslaan
+- **Geluid** – Audio-instellingen zoals Audio-uitvoermodus, samen met de Audio-equalizer, Afspelen met crossfade en Naadloze weergave die hieronder worden beschreven.
 
 - **Sorteren** – Pas aan hoe inhoud wordt gesorteerd in CarPlay-menu's zoals bestanden, muziekbibliotheek en verbindingen.
 
@@ -260,10 +262,10 @@ De sectie **Instellingen** in de CarPlay-interface stelt je in staat om aan te p
 {{< ls-card title="" subtitle="Sorteeropties Menu" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Inhoud laadlimiet** – Stel in hoeveel items per scherm moeten verschijnen. Lagere limieten verbeteren de laadsnelheid en verminderen de scrollmoeite.
+- **Items per pagina** – Stel in hoeveel items per scherm moeten verschijnen. Lagere limieten verbeteren de laadsnelheid en verminderen de scrollmoeite.
 - **Afbeeldingen tonen** – Schakel albumhoezen en pictogrammen in/uit. Het uitschakelen van afbeeldingen kan de CarPlay-prestaties verbeteren.
-- **Afspelen pauzeren bij verbinding** – Pauzeert audio automatisch wanneer CarPlay verbinding maakt om plotseling luid afspelen te voorkomen.
-- **Bestanden laden** – Geef aan welk netwerktype (alleen Wi-Fi of Wi-Fi + mobiel) moet worden gebruikt bij het laden van cloudbestanden.
+- **Hervatten wanneer een apparaat verbinding maakt** – Deze optie staat in de app onder **Instellingen → Audiospeler → Algemeen**, niet op het CarPlay-scherm. Schakel haar uit als je niet wilt dat het afspelen automatisch start wanneer CarPlay verbinding maakt, om plotseling luid afspelen te voorkomen.
+- **Bestand laden** – Geef aan welk netwerktype (alleen Wi-Fi of Wi-Fi + mobiel) moet worden gebruikt bij het laden van cloudbestanden.
 
 - **Audio-equalizer**
 
@@ -277,7 +279,7 @@ Schakel de ingebouwde audio-equalizer in, pas frequentiebanden aan en kies uit v
 {{< ls-card title="" subtitle="Equalizer presets lijst" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade afspelen**
+- **Afspelen met crossfade**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade afspelen" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Schakel de ingebouwde audio-equalizer in, pas frequentiebanden aan en kies uit v
 
 Creëer vloeiende overgangen tussen nummers door het einde van het ene nummer te laten overlappen met het begin van het volgende. De crossfade-duur kan worden aangepast.
 
-- **Naadloos afspelen**
+- **Naadloze weergave**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Naadloos afspelen" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ja. Zowel Evermusic als Flacbox laten je verbinding maken met cloudopslagdienste
 Nee. Je kunt muziek downloaden vanuit cloudopslag voor offline afspelen. Zodra bestanden lokaal op je iPhone zijn opgeslagen, worden ze afgespeeld via CarPlay zonder internetverbinding.
 {{% /ls-details %}}
 
-{{% ls-details title="Waarom zie ik een Inhoudsdieptelimiet-fout op CarPlay?" closed="true" %}}
+{{% ls-details title="Waarom zie ik een Navigatielimiet-melding op CarPlay?" closed="true" %}}
 CarPlay beperkt hoeveel mapniveaus het kan weergeven. Als je muziek in diep geneste mappen staat, voeg die mappen dan toe aan Favorieten zodat je ze direct kunt openen vanuit het menu Favorieten in CarPlay.
 {{% /ls-details %}}
 

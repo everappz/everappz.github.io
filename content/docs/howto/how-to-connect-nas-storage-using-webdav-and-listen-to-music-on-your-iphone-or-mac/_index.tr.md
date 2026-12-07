@@ -54,11 +54,11 @@ Bu kılavuzda, en popüler NAS sunucularından biri olan Synology NAS'ta WebDAV 
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic'te Bağlantılar Sekmesi" width="600" >}}
 
-2. Otomatik bağlantı için **Mevcut cihazlar** bölümünde Synology NAS'ınızı bulun ve bağlanmak için dokunun.
+2. Otomatik bağlantı için **Yerel ağ** bölümünde **Mevcut cihazlar**'a dokunun, Synology NAS'ınızı bulun ve bağlanmak için dokunun.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Mevcut Cihazlar Listesi" width="600" >}}
 
-3. Manuel bağlantı için **Bulut hizmetine bağlan**'ı seçin ve **WebDAV**'ı seçin. Sunucu adresini şu formatta girin: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (örn. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Manuel bağlantı için **Bulut depolama hizmeti bağla**'yı seçin ve **WebDAV**'ı seçin. Sunucu adresini şu formatta girin: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (örn. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Manuel WebDAV Yapılandırması" width="600" >}}
 
@@ -66,7 +66,7 @@ Bu kılavuzda, en popüler NAS sunucularından biri olan Synology NAS'ta WebDAV 
 
 ## Adım 6: Gezinme ve Müzik Çalma
 
-1. Bağlandıktan sonra cihaz **Bağlı aksesuarlar** listesinde görünecektir.
+1. Bağlandıktan sonra sunucu **Bulut Depolama** bölümünde görünecektir.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Evermusic'te Bağlı Cihazlar" width="600" >}}
 
@@ -76,9 +76,9 @@ Bu kılavuzda, en popüler NAS sunucularından biri olan Synology NAS'ta WebDAV 
 
 ## Adım 7: Bağlı Bulut Klasörünü Müzik Kitaplığına Ekleme
 
-1. Uygulamada **Müzik Kitaplığı** bölümünü açın.
-2. **Müzik Ekle**'yi seçin ve **Bağlantılar**'ı seçin.
-3. Bağlı NAS sunucunuzu seçin ve **Müzik** klasörünü seçin. **Tamamlandı**'ya dokunun.
+1. Uygulamada **Kütüphane** bölümünü açın.
+2. **Daha Fazla Eylem** düğmesine dokunun, **Dosya Ekle**'yi seçin ve **Bağlantılar**'ı seçin.
+3. Bağlı NAS sunucunuzu seçin ve **Müzik** klasörünü seçin. **Bitti**'ye dokunun.
 4. Uygulama müzik klasörünü tarayacak ve desteklenen ses dosyalarını müzik kitaplığına ekleyecektir. Meta veriler yüklenecek ve parçalarınız albüm, sanatçı ve türe göre gruplandırılacaktır.
 
 ## Sonuç

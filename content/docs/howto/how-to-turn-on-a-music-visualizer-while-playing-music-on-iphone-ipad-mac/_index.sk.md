@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Krátka odpoveď:** [Evermusic](/products/evermusic) aj [Flacbox](/products/flacbox) majú celoobrazovkový **hudobný vizualizér**, ktorý maľuje pohyblivé, farebné vizuály v čase s vašou hudbou. Otvorte ho z prehrávača **Práve hrá** (**⋯ Viac > Vizualizácia**) alebo z **Nastavenia > Vizualizácia**, potom vyberte preset alebo **Auto** a ťuknite na **Spustiť vizualizáciu**. Na obrazovke vizualizéra ťuknite raz na zobrazenie alebo skrytie ovládania a použite šípky **Predchádzajúci** a **Ďalší** na zmenu vzhľadu. Používa dobre známy engine **Milkdrop (projectM)** s **500 presetmi**, vykresľuje s **OpenGL** a funguje na **iPhone, iPade a Macu**. Kroky sú v oboch aplikáciách rovnaké. Úplné kroky sú nižšie.
+**Krátka odpoveď:** [Evermusic](/products/evermusic) aj [Flacbox](/products/flacbox) majú celoobrazovkový **hudobný vizualizér**, ktorý maľuje pohyblivé, farebné vizuály v čase s vašou hudbou. Otvorte ho z prehrávača **Práve hrá** (**⋯ Viac > Vizualizácia**) alebo z **Nastavenia > Vizualizácia**, potom vyberte preset alebo **Auto** a ťuknite na **Spustiť vizualizáciu**. Na obrazovke vizualizéra ťuknite raz na zobrazenie alebo skrytie ovládania a použite šípky **Predchádzajúce** a **Ďalej** na zmenu vzhľadu. Používa dobre známy engine **Milkdrop (projectM)** s **500 presetmi**, vykresľuje s **OpenGL** a funguje na **iPhone, iPade a Macu**. Kroky sú v oboch aplikáciách rovnaké. Úplné kroky sú nižšie.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hudobný vizualizér: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,10 +42,10 @@ Tak či onak sa dostanete na **výber presetu**.
 
 Výber presetu je jednoduchý zoznam, kde si zvolíte, ako sa vizualizér spustí:
 
-- **Auto** sedí na vrchu zoznamu. Vyberte ho, aby ste nechali aplikáciu prechádzať presetmi samu, meniac na nový každých **30 sekúnd** s plynulým **prelínaním**. Toto je najjednoduchší spôsob, ako si užiť show bez toho, aby ste sa niečoho dotkli.
+- **Automaticky** sedí na vrchu zoznamu. Vyberte ho, aby ste nechali aplikáciu prechádzať presetmi samu, meniac na nový každých **30 sekúnd** s plynulým **prelínaním**. Toto je najjednoduchší spôsob, ako si užiť show bez toho, aby ste sa niečoho dotkli.
 - **Akýkoľvek pomenovaný preset** (zoznam je zoradený podľa názvu) spustí vizualizér na tom presnom vzhľade. Preset, ktorý ste použili naposledy, je zapamätaný a zvýraznený, takže sa dá ľahko znovu nájsť.
 
-Keď urobíte svoju voľbu, ťuknite na **Spustiť vizualizáciu** a celoobrazovková show sa začne. Ako to aplikácia hovorí: *„Vyberte preset, ktorým chcete začať, alebo použite režim Auto, ktorý prechádza presetmi a prepína každých 30 sekúnd s plynulým prelínaním.“*
+Keď urobíte svoju voľbu, ťuknite na **Spustiť vizualizáciu** a celoobrazovková show sa začne. Ako to aplikácia hovorí: *„Vyberte predvoľbu, s ktorou chcete začať, alebo použite režim Auto, ktorý náhodne prepína medzi predvoľbami a mení ich každých 30 sekúnd s plynulým prelínaním.“*
 
 ## Ovládanie na obrazovke vizualizéra
 
@@ -63,8 +63,8 @@ Obrazovka tiež **zostáva rozsvietená**, kým je vizualizér zapnutý, takže 
 
 Máte dva jednoduché spôsoby, ako zmeniť vzhľad:
 
-1. **Ručne.** Ťuknite na obrazovku, aby ste zobrazili ovládanie, potom použite šípky **Predchádzajúci** a **Ďalší** na prechádzanie presetmi po jednom. Názov a počítadlo hore sa aktualizujú, ako postupujete, a aplikácia si zapamätá posledný preset, na ktorom ste skončili, na nabudúce.
-2. **Automaticky.** Spustite vizualizér v režime **Auto** (z výberu presetu). Aplikácia potom prechádza presetmi za vás, prepínajúc každých **30 sekúnd** s jemným prelínaním, takže show sa mení sama od seba.
+1. **Ručne.** Ťuknite na obrazovku, aby ste zobrazili ovládanie, potom použite šípky **Predchádzajúce** a **Ďalej** na prechádzanie presetmi po jednom. Názov a počítadlo hore sa aktualizujú, ako postupujete, a aplikácia si zapamätá posledný preset, na ktorom ste skončili, na nabudúce.
+2. **Automaticky.** Spustite vizualizér v režime **Automaticky** (z výberu presetu). Aplikácia potom prechádza presetmi za vás, prepínajúc každých **30 sekúnd** s jemným prelínaním, takže show sa mení sama od seba.
 
 ## iPhone, iPad a Mac
 
@@ -86,7 +86,7 @@ Tak či onak vizuály reagujú na presný zvuk, ktorý prehrávate, či už je t
 ## Časté otázky
 
 {{% ls-details title="Ako zapnem vizualizér v Evermusic alebo Flacboxe?" closed="true" %}}
-Otvorte prehrávač Práve hrá, ťuknite na tlačidlo ⋯ (Viac) a zvoľte Vizualizácia. Môžete ho tiež otvoriť z Nastavenia > Vizualizácia. Potom vyberte preset (alebo Auto) a ťuknite na Spustiť vizualizáciu. Kroky sú v oboch aplikáciách rovnaké.
+Otvorte prehrávač Práve hrá, ťuknite na tlačidlo ⋯ (Viac) a zvoľte Vizualizácia. Môžete ho tiež otvoriť z Nastavenia > Vizualizácia. Potom vyberte preset (alebo Automaticky) a ťuknite na Spustiť vizualizáciu. Kroky sú v oboch aplikáciách rovnaké.
 {{% /ls-details %}}
 
 {{% ls-details title="Na čom je vizualizér založený?" closed="true" %}}

@@ -10,7 +10,7 @@ title: 'Dokumentation'
 
 Dieser Bereich enthält hilfreiche Dokumentation für alle Everappz-Apps — einschließlich Einrichtungsanleitungen, Funktionsbeschreibungen und fortgeschrittenen Tipps.
 
-Wenn Sie neu sind oder mehr erfahren möchten, sind unsere Anleitungen und FAQs ein guter Ausgangspunkt.
+Wenn du neu bist oder mehr erfahren möchtest, sind unsere Anleitungen und FAQs ein guter Ausgangspunkt.
 
 ## Erste Schritte
 
@@ -20,17 +20,17 @@ Wenn Sie neu sind oder mehr erfahren möchten, sind unsere Anleitungen und FAQs 
   {{< ls-card icon="light-bulb" link="/docs/howto" title="Anleitungen" >}}
 {{< /cards >}}
 
-- Das **Benutzerhandbuch** hilft Ihnen beim Installieren, Konfigurieren und optimalen Nutzen unserer Apps.
-- Die **Häufig gestellten Fragen** decken die häufigsten Anfragen ab, die wir erhalten, und sparen Ihnen Zeit.
+- Das **Benutzerhandbuch** hilft dir beim Installieren, Konfigurieren und optimalen Nutzen unserer Apps.
+- Die **Häufig gestellten Fragen** decken die häufigsten Anfragen ab, die wir erhalten, und sparen dir Zeit.
 - Die **Anleitungen** bieten Schritt-für-Schritt-Anweisungen für bestimmte Aufgaben und Funktionen — ideal zum schnellen Nachschlagen oder zur Fehlerbehebung.
 
-## Suchen Sie Hilfe?
+## Suchst du Hilfe?
 
-Wenn Ihre Frage in der Dokumentation nicht beantwortet wird, besuchen Sie bitte unsere [Support](/support)-Seite, um direkt mit uns Kontakt aufzunehmen. Wir helfen Ihnen gerne.
+Wenn deine Frage in der Dokumentation nicht beantwortet wird, besuche bitte unsere [Support](/support)-Seite, um direkt mit uns Kontakt aufzunehmen. Wir helfen dir gerne.
 
 ## Rechtliche Informationen
 
-Für rechtliche Richtlinien, Datenschutzpraktiken und Nutzervereinbarungen zu unseren Diensten lesen Sie die nachstehenden rechtlichen Dokumente:
+Für rechtliche Richtlinien, Datenschutzpraktiken und Nutzervereinbarungen zu unseren Diensten lies die nachstehenden rechtlichen Dokumente:
 
 {{< cards >}}
   {{< ls-card icon="document-text" link="/legal" title="Rechtszentrum" >}}

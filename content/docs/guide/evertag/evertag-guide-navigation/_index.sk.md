@@ -21,21 +21,19 @@ Evertag ponúka intuitívne používateľské rozhranie. To, čo ho odlišuje od
 
 ## Sekcie
 
-Či už používate iPhone, iPad alebo kompaktný režim na Mac, všetky funkcie aplikácie sú ľahko dostupné cez tab bar v dolnej časti obrazovky. Pre používateľov iPad a Mac je rovnaká ponuka na ľavej strane obrazovky. Toto premyslené usporiadanie kategorizuje všetky funkcie aplikácie do ľahko dostupných sekcií, čím zabezpečuje užívateľsky príjemný a efektívny zážitok.
+Na iPhone (a v kompaktnom režime na Macu) sú všetky funkcie aplikácie ľahko dostupné cez tab bar v dolnej časti obrazovky: **Nedávne**, **Obľúbené**, **Editor**, **Súbory** a **Nastavenia**. Na iPade a Macu sú rovnaké funkcie v bočnom paneli na ľavej strane obrazovky, zoskupené do sekcií **Rýchly prístup**, **Pripojenia**, **Súbory v tejto aplikácii** a **Súbory na tomto iPade/Maci**, a Nastavenia sa otvárajú tlačidlom Nastavenia v bočnom paneli. Toto premyslené usporiadanie kategorizuje všetky funkcie aplikácie do ľahko dostupných sekcií, čím zabezpečuje užívateľsky príjemný a efektívny zážitok.
 
-**Nedávne:** Predvolená záložka, ktorá sa otvorí pri spustení aplikácie. Zobrazuje zoznam vašich nedávno otvorených audio súborov, aby ste mohli pokračovať v úprave tam, kde ste prestali.
+**Nedávne:** Zobrazuje zoznam vašich nedávno otvorených audio súborov, aby ste mohli pokračovať v úprave tam, kde ste prestali. Na iPade a Macu je to obrazovka, ktorá sa otvorí pri spustení aplikácie.
 
 **Obľúbené:** Rýchly preskok na súbory a priečinky, ktoré ste označili ako obľúbené — vrátane hlboko zanorených cloudových priečinkov.
 
-**Pripojenia:** Z tejto obrazovky môžete bez námahy pripojiť cloudové úložné služby, ako sú iCloud Drive, Google Drive, MEGA, OneDrive a Dropbox, ako aj váš počítač a osobný NAS. Vrchná časť obrazovky tiež zobrazuje zoznam **Rýchleho prístupu** s cloudovými priečinkami, ktoré ste pridali do obľúbených pre prístup jedným klepnutím.
+**Súbory:** Jedna karta pre vaše cloudové aj lokálne súbory. Z tejto obrazovky môžete bez námahy pripojiť cloudové úložné služby, ako sú iCloud Drive, Google Drive, MEGA, OneDrive a Dropbox, ako aj váš počítač a osobný NAS (sekcie **Cloudové úložisko** a **Lokálna sieť**). Vrchná časť obrazovky tiež zobrazuje zoznam **Rýchly prístup** s priečinkami, ktoré ste pridali do obľúbených pre prístup jedným klepnutím. Tu tiež môžete vyhľadávať a spravovať stiahnuté súbory a upravovať ich pomocou rady akcií správy súborov. Pre prístup k frontu prenosov prejdite do **Nastavenia → Správca súborov → Úlohy prenosu súborov**; počas prebiehajúcich prenosov sa v navigačnej lište zobrazí aj tlačidlo **Prenos súborov**.
 
-**Lokálne súbory:** Bez námahy vyhľadávajte a spravujte stiahnuté súbory s kontrolou nad frontom prenosov. Tieto lokálne súbory môžete upravovať pomocou rady akcií správy súborov. Pre prístup k frontu prenosov klepnite na ikonu rotujúcich šípok v ľavom hornom rohu obrazovky "Lokálne súbory."
+Lokálne súbory sú rozdelené do dvoch kategórií: **Súbory v tejto aplikácii**, zobrazujúce lokálne súbory v adresári Dokumenty aplikácie, a **Súbory na tomto iPade/iPhone/Maci**, odkrývajúce lokálne súbory umiestnené na zariadení, ale mimo adresára Dokumenty aplikácie.
 
-Sekcia Lokálne súbory je rozdelená do dvoch kategórií: **Súbory v tejto aplikácii**, zobrazujúce lokálne súbory v adresári Dokumenty aplikácie, a **Súbory na tomto iPade/iPhone/Maci**, odkrývajúce lokálne súbory umiestnené na zariadení, ale mimo adresára Dokumenty aplikácie.
+**Nastavenia:** Upraviť nastavenia aplikácie, vrátane editora audio značiek (škálovanie obálok albumov, ID3v2.4 / duplicitné tagy, tlačidlá na hlavnej obrazovke), správcu súborov, Wi-Fi Drive, prístupového kódu, personalizácie (téma, položky panela kariet, hustota zoznamu, štýl kontextovej ponuky), nastavenia okna (iPad/Mac) a jazyka.
 
-**Nastavenia:** Upraviť nastavenia aplikácie, vrátane správcu súborov, preferencií editora tagov (škálovanie obálok albumov, ID3v2.4 / duplicitné tagy, tlačidlá na hlavnej obrazovke), Wi-Fi Drive, personalizácie (ikona aplikácie, téma, hustota zoznamu, štýl kontextovej ponuky), jazyk, prístupový kód, dostupnosť a nastavenia okna (iPad/Mac).
-
-**Editor tagov:** Editor tagov sa otvorí, keď klepnete na súbor alebo zvolíte možnosť "Upraviť audio tagy" z ponuky. Na iPade a Mac je editor tagov prezentovaný ako detailná strana hlavného rozdeleného zobrazenia, takže zostáva vpravo, kým navigujete súbory vľavo.
+**Editor:** Karta editora tagov. Na iPhone je to karta, ktorá sa otvorí pri spustení aplikácie, a editor tagov sa otvorí aj vtedy, keď klepnete na súbor alebo zvolíte možnosť "Upraviť audio značky" z ponuky. Na iPade a Mac je editor tagov prezentovaný ako detailná strana hlavného rozdeleného zobrazenia, takže zostáva vpravo, kým navigujete súbory vľavo.
 
 ## Viac akcií
 
@@ -69,14 +67,14 @@ Rovnaké gesto funguje aj na titulnom pruhu priečinka v pravom hornom rohu obra
 
 Presný zoznam závisí od položky, ale zvyčajne uvidíte akcie ako:
 
-- **Upraviť audio tagy** — otvoriť súbor vo vstavanom editore tagov.
-- **Pridať do obľúbených** — pripnúť súbor alebo priečinok do záložky Obľúbené.
+- **Upraviť audio značky** — otvoriť súbor vo vstavanom editore tagov.
+- **Pridať medzi obľúbené** — pripnúť súbor alebo priečinok do záložky Obľúbené.
 - **Stiahnuť** — načítať cloudový súbor alebo priečinok na offline použitie; stiahnutia sa zobrazia vo fronte prenosov.
 - **Nahrať** — odoslať lokálny súbor alebo priečinok do prepojenej cloudovej služby.
 - **Premenovať / Presunúť / Kopírovať** — spravovať súbor v jeho pôvodnom úložisku.
 - **Otvoriť v** — exportovať súbor do inej aplikácie cez systémový hárok zdieľania.
 - **Zobraziť vo Finderi** *(Mac a "Súbory na tomto Mac")* — odhaliť súbor vo Finderi.
-- **Vymazať** — odstrániť súbor z jeho aktuálneho umiestnenia. Táto akcia je nezvratná.
+- **Odstrániť** — odstrániť súbor z jeho aktuálneho umiestnenia. Táto akcia je nezvratná.
 
 Ak zoznam akcií pretečie obrazovku, posuňte sa vo vnútri ponuky, aby ste zobrazili zvyšok.
 

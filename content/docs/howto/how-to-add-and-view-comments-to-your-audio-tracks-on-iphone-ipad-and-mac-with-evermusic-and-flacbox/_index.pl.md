@@ -20,7 +20,7 @@ Aby rozpocząć dodawanie komentarzy, po prostu użyj wbudowanego edytora tagów
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Z dostępnych opcji wybierz element menu «Edytować tagi audio».
+Z dostępnych opcji wybierz element menu «Edytuj tagi audio».
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Przenieś swoje komentarze na wyższy poziom, wstawiając znaczniki czasu. Używ
 Po stworzeniu komentarzy i dodaniu znaczników czasu, proste dotknięcie «Zapisz» płynnie zastosuje zmiany. Twoje komentarze są teraz zintegrowane z metadanymi ścieżki, gotowe do ulepszenia twojego doświadczenia słuchania.
 
 ## Jak przeglądać komentarze
-Evermusic i Flacbox umożliwiają łatwy dostęp do komentarzy i czerpanie z nich przyjemności podczas słuchania muzyki. Na ekranie odtwarzacza dotknij przycisku z trzema kropkami w prawym górnym rogu (w stylu Modern) i wybierz «Komentarze» z menu. Pojawia się pełnoekranowy ekran «Komentarze», prezentujący twoje komentarze w wizualnie atrakcyjny i uporządkowany sposób.
+Evermusic i Flacbox umożliwiają łatwy dostęp do komentarzy i czerpanie z nich przyjemności podczas słuchania muzyki. Na ekranie odtwarzacza dotknij przycisku z trzema kropkami w prawym górnym rogu (w stylu Modern) i wybierz «Tekst piosenki» z menu. Pojawia się pełnoekranowy ekran «Komentarze», prezentujący twoje komentarze w wizualnie atrakcyjny i uporządkowany sposób.
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Jeśli dodałeś komentarze ze znacznikami czasu, obserwuj, jak aplikacja inteli
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktywacja przycisku «Komentarze»
-Dla tych, którzy często korzystają z tej funkcji, Evermusic i Flacbox oferują wygodniejszy sposób jej aktywacji. Na ekranie odtwarzacza dotknij przycisku z trzema kropkami w prawym górnym rogu i wybierz «Ustawienia». Na ekranie «Ustawienia odtwarzacza audio» wybierz «Personalizacja».
+## Aktywacja przycisku «Tekst piosenki»
+Dla tych, którzy często korzystają z tej funkcji, Evermusic i Flacbox oferują wygodniejszy sposób jej aktywacji. Na ekranie odtwarzacza dotknij przycisku z trzema kropkami w prawym górnym rogu i wybierz «Ustawienia». Na ekranie «Ustawienia» wybierz «Personalizacja».
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Przewiń w dół do sekcji «Przyciski na ekranie głównym». Zaznacz pole wyboru obok «Komentarze», aby płynnie zintegrować tę funkcję z ekranem głównym.
+Przewiń w dół do sekcji «Akcje na głównym ekranie». Zaznacz pole wyboru obok «Tekst piosenki», aby płynnie zintegrować tę funkcję z ekranem głównym.
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Przełączanie między trybami
-Teraz na ekranie odtwarzacza dotknij przycisku «Tryb widoku» na dole ekranu obok ikony «Korektor» aby przełączać się między trybami «Kolejka odtwarzacza audio», «Komentarze» i «Okładka». Ta personalizacja dodaje dodatkową warstwę do eksploracji muzyki.
+Teraz na ekranie odtwarzacza dotknij przycisku «Tryb widoku» na dole ekranu obok ikony «Korektor» aby przełączać się między trybami «Kolejka odtwarzacza audio», «Tekst piosenki» i «Okładka». Ta personalizacja dodaje dodatkową warstwę do eksploracji muzyki.
 
 ![Obraz](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

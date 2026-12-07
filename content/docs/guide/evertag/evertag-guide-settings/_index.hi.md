@@ -14,9 +14,9 @@ readingTime: 14
 
 इस स्क्रीन पर, आप एप्लिकेशन सेटिंग्स एक्सेस कर सकते हैं और इसे Premium संस्करण में अपग्रेड कर सकते हैं। Settings root निम्नलिखित अनुभागों में समूहीकृत है:
 
-- **खरीदारी और अपडेट** — Premium में अपग्रेड करें, खरीदारी पुनर्स्थापित करें, सॉफ़्टवेयर अपडेट / "नया क्या है" देखें
-- **ऐप प्राथमिकताएँ** — पासकोड, फ़ाइल मैनेजर, ऑडियो टैग एडिटर, Wi-Fi Drive, व्यक्तिगतकरण, विंडो सेटिंग्स (iPad/Mac), भाषा
-- **फ़ीडबैक और अधिक** — ऐप रेट करें, फ़ीडबैक भेजें, किसी मित्र को बताएँ, सदस्यता लें, अधिक ऐप खोजें
+- **खरीदारी और अपडेट्स** — Premium में अपग्रेड करें, खरीदारी पुनर्स्थापित करें, सॉफ़्टवेयर अपडेट / "नया क्या है" देखें
+- **ऐप प्राथमिकताएँ** — ऑडियो टैग संपादक, फ़ाइल प्रबंधक, Wi-Fi Drive, पासकोड, व्यक्तिगतकरण, विंडो (iPad/Mac), भाषा
+- **प्रतिक्रिया और अधिक** — ऐप रेट करें, प्रतिक्रिया भेजें, इस ऐप को साझा करें, समाचार और अपडेट्स, अधिक ऐप्स प्राप्त करें
 - **सहायता** — Help Center, User Guide, How To, FAQ
 - **कानूनी और गोपनीयता** — Terms, Privacy Policy, Legal Notices, Analytics और डेटा संग्रह
 
@@ -36,15 +36,11 @@ readingTime: 14
 
 कृपया ध्यान रखें कि lifetime purchases और subscriptions iOS और Mac के बीच साझा होते हैं, इस जानकारी को sync करने के लिए iCloud का उपयोग करते हुए। यदि आपके iOS डिवाइस पर premium संस्करण है, तो कृपया सुनिश्चित करें कि आपने latest version इंस्टॉल किया हुआ है और iCloud सक्षम है। iOS पर ऐप शुरू करें और अपनी खरीदारी की जानकारी iCloud पर upload होने के लिए एक मिनट प्रतीक्षा करें।
 
-आप ऐप सेटिंग्स में "Restore Purchases" बटन दबाने का भी प्रयास कर सकते हैं। उसके बाद, अपने Mac पर App Store से latest app version इंस्टॉल करें और ऐप शुरू करें। सुनिश्चित करें कि आपके पास internet connection है और आप अपने Mac पर उसी iCloud और App Store account का उपयोग कर रहे हैं जो आपने अपने iOS डिवाइस पर उपयोग किया था। iCloud से खरीदारी की जानकारी download होने के लिए एक मिनट प्रतीक्षा करें। premium संस्करण आपके Mac पर स्वचालित रूप से activate हो जाना चाहिए।
+आप ऐप सेटिंग्स में "खरीदारी पुनर्स्थापित करें" बटन दबाने का भी प्रयास कर सकते हैं। उसके बाद, अपने Mac पर App Store से latest app version इंस्टॉल करें और ऐप शुरू करें। सुनिश्चित करें कि आपके पास internet connection है और आप अपने Mac पर उसी iCloud और App Store account का उपयोग कर रहे हैं जो आपने अपने iOS डिवाइस पर उपयोग किया था। iCloud से खरीदारी की जानकारी download होने के लिए एक मिनट प्रतीक्षा करें। premium संस्करण आपके Mac पर स्वचालित रूप से activate हो जाना चाहिए।
 
 ## नए डिवाइस पर खरीदारी पुनर्स्थापित करें
 
 नए डिवाइस पर अपनी खरीदारी पुनर्स्थापित करने के लिए बस **खरीदारी → खरीदारी पुनर्स्थापित करें** मेनू का उपयोग करें। आपको अपनी खरीदारी की सूची दिखाई देगी। यदि आपको सभी खरीदारी दिखाई नहीं देती हैं, तो जाँचें कि डिवाइस उसी iTunes account से जुड़ा है जो खरीदारी करने के लिए उपयोग किया गया था, और सुनिश्चित करें कि iCloud सक्षम है।
-
-## मुफ़्त में Premium आज़माएँ
-
-आप इस मेनू का उपयोग करके सीमित समय के लिए Premium संस्करण में मुफ़्त अपग्रेड कर सकते हैं। Premium संस्करण मुफ़्त में पाने के लिए बस एक advertisement देखें या अपने दोस्तों को इस ऐप के बारे में बताएँ।
 
 ## खरीदारी
 
@@ -66,7 +62,7 @@ readingTime: 14
   {{< ls-card title="" subtitle="Evertag सेटिंग्स फ़ाइल मैनेजर स्क्रीन" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### फ़ाइल ट्रांसफर
+### फ़ाइल स्थानांतरण के लिए नेटवर्क प्रकार
 
 अपने डिवाइस पर फ़ाइलें download करते समय अपनी नेटवर्क प्राथमिकता चुनें — केवल Wi-Fi या Wi-Fi और Cellular Data।
 
@@ -86,17 +82,25 @@ readingTime: 14
 
 अपनी डिफ़ॉल्ट downloads directory परिभाषित करें या हर बार फ़ाइलें कहाँ सेव करनी हैं चुनने के लिए prompt करने का विकल्प चुनें।
 
-### पूर्ण फ़ाइलनाम दिखाएँ
+### सभी फ़ाइलनाम एक्सटेंशन दिखाएँ
 
 यदि आपको फ़ाइल मैनेजर में extensions सहित पूर्ण फ़ाइलनाम देखने की ज़रूरत है तो यह विकल्प सक्रिय करें।
 
-### फ़ाइलों के लिए thumbnails
+### फ़ाइल थंबनेल के लिए नेटवर्क प्रकार
 
-चुनें कि cloud storage में फ़ाइलों के thumbnails लोड किए जाएँ या नहीं (और क्या cellular data की अनुमति है), cache folder खोलें, या storage space खाली करने के लिए cached thumbnails हटाएँ।
+चुनें कि cloud storage में फ़ाइलों के thumbnails केवल Wi-Fi पर लोड किए जाएँ या cellular data पर भी।
 
-### अस्थायी फ़ाइलें हटाएँ
+### थंबनेल कैश
 
-storage space पुनः प्राप्त करने के लिए एप्लिकेशन का cache folder साफ़ करें।
+cached thumbnails जिस folder में संग्रहीत हैं उसे खोलने के लिए **फ़ोल्डर में दिखाएँ** टैप करें।
+
+### थंबनेल संग्रहण
+
+cached thumbnails हटाने और storage space खाली करने के लिए **सभी हटाएँ** टैप करें।
+
+### अस्थायी फ़ाइलें
+
+एप्लिकेशन का cache folder साफ़ करने और storage space पुनः प्राप्त करने के लिए **सभी हटाएँ** टैप करें।
 
 ## ऑडियो टैग एडिटर
 
@@ -113,7 +117,7 @@ storage space पुनः प्राप्त करने के लिए �
 ### टैग सेविंग विकल्प
 
 - **ID3v2.4** — जब संभव हो ID3v2.4 format में टैग सेव करें। यदि पुराने players टैग सही से नहीं पढ़ते तो disable करें और ऐप ID3v2.3 पर वापस आ जाएगा।
-- **Duplicate tags** — पुराने players के साथ compatibility के लिए फ़ाइल के दोनों tag sections में सामान्य metadata fields duplicate करें।
+- **डुप्लिकेट टैग** — पुराने players के साथ compatibility के लिए फ़ाइल के दोनों tag sections में सामान्य metadata fields duplicate करें।
 
 ### ऑनलाइन फ़ाइलें अपडेट करें
 
@@ -123,25 +127,21 @@ storage space पुनः प्राप्त करने के लिए �
 
 तय करें कि संपादन समाप्त करने के बाद cloud file की locally downloaded copy स्वचालित रूप से हटाई जाए या ऑफलाइन पहुँच के लिए आपके डिवाइस पर रखी जाए।
 
-### मुख्य स्क्रीन बटन
+### मुख्य स्क्रीन पर बटन
 
-ऑडियो टैग एडिटर की मुख्य स्क्रीन पर कौन-सी actions दिखाई दें चुनें — Auto-search audio tags, Manual search audio tags, Search album artwork, Save album artwork, Normalize encoding, Delete audio tags — और क्या **Show extended tags** और **Edit files simultaneously** डिफ़ॉल्ट रूप से हमेशा on रहें।
+ऑडियो टैग एडिटर की मुख्य स्क्रीन पर कौन-सी actions दिखाई दें चुनें — Auto-search audio tags, Manual search audio tags, Search album artwork, Save album artwork, Normalize encoding, Delete audio tags — और क्या **विस्तारित टैग दिखाएँ** और **फ़ाइलों को एक साथ संपादित करें** डिफ़ॉल्ट रूप से हमेशा on रहें।
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-इस अनुभाग में, आप WiFi Drive feature सक्रिय कर सकते हैं, जो आपको desktop web browser का उपयोग करके अपने computer से इस डिवाइस पर फ़ाइलें transfer करने की अनुमति देता है। WiFi Drive का उपयोग करने के विस्तृत निर्देश [यहाँ](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) उपलब्ध हैं।
+इस अनुभाग में, आप Wi-Fi Drive feature सक्रिय कर सकते हैं, जो आपको desktop web browser का उपयोग करके अपने computer से इस डिवाइस पर फ़ाइलें transfer करने की अनुमति देता है। Wi-Fi Drive का उपयोग करने के विस्तृत निर्देश [यहाँ](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) उपलब्ध हैं।
 
-## व्यक्तिगतकरण
+## वैयक्तिकरण
 
 इस अनुभाग में, आप अपनी प्राथमिकताओं के अनुसार user interface सेटिंग्स कस्टमाइज़ कर सकते हैं।
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag सेटिंग्स व्यक्तिगतकरण स्क्रीन" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
+  {{< ls-card title="" subtitle="Evertag सेटिंग्स वैयक्तिकरण स्क्रीन" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
-
-### एप्लिकेशन आइकन
-
-ऐप के लिए alternate Home Screen / Dock icon चुनें, या default रखें। कुछ alternate icons Premium personalization features का हिस्सा हैं।
 
 ### रंग योजना
 
@@ -151,23 +151,11 @@ storage space पुनः प्राप्त करने के लिए �
 
 सूची में items कैसे प्रदर्शित हों कस्टमाइज़ करें, जो छोटी स्क्रीन वाले डिवाइस के लिए विशेष रूप से उपयोगी है। आप चुन सकते हैं कि ऐप content के आधार पर ऊँचाई स्वचालित रूप से समायोजित करे या text के लिए अधिक space प्रदान करने के लिए list cells में smaller icons दिखाए।
 
-### सामग्री लोडिंग सीमा
-
-एक folder में ऐप प्रति page load होने वाले items की अधिकतम संख्या सेट करें (100, 500, 1000, 5000, या कोई सीमा नहीं)। Pagination folder loading को तेज़ रखती है; यदि आप सब कुछ एक बार में load करना चाहते हैं तो सीमा disable करें।
-
-### मुख्य मेनू style (iPad और Mac)
-
-iPad और Mac पर, sidebar में plain main menu या expandable, grouped menu के बीच चुनें।
-
-### स्थानीय फ़ाइलें स्क्रीन style
-
-Local Files स्क्रीन के लिए plain या grouped layout चुनें।
-
 ### Context menu style
 
-उस context menu के लिए style चुनें जो 'More Actions' बटन टैप करने पर दिखाई देता है — system menu या ऐप का custom bottom sheet।
+उस context menu के लिए style चुनें जो 'अधिक क्रियाएँ' बटन टैप करने पर दिखाई देता है — system menu या ऐप का custom bottom sheet।
 
-## विंडो सेटिंग्स (iPad और Mac)
+## विंडो (iPad और Mac)
 
 iPad और Mac पर, तय करें कि एप्लिकेशन का उपयोग करते समय स्क्रीन active रहे या नहीं, और अन्य window-level विकल्प कॉन्फ़िगर करें।
 
@@ -191,7 +179,7 @@ FAQ अनुभाग में सामान्य प्रश्नों 
 
 यह एप्लिकेशन अपने दोस्तों के साथ साझा करें।
 
-## अधिक ऐप खोजें
+## अधिक ऐप्स प्राप्त करें
 
 हमारे अन्य ऐप एक्सप्लोर करें और हमारे collection में और अधिक खोजें।
 

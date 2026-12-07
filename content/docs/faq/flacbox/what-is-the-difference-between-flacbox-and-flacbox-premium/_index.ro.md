@@ -53,17 +53,6 @@ Odată ce faceți upgrade aplicației, veți vedea ecranul de stare Premium cu d
   width="600"
 >}}
 
-## Încercați Premium Gratuit
-
-În plus, există o oportunitate limitată în timp de a „**Încerca Premium Gratuit**". Puteți accesa această funcție prin meniul „Încercați Premium Gratuit". Vizionând pur și simplu o reclamă sau răspândind vestea despre aplicație prietenilor, puteți debloca versiunea Premium gratuit în această perioadă promoțională. Aceasta vă oferă șansa de a experimenta funcțiile premium fără nicio angajare financiară.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Conține reclame, întrerupând ocazional ascultarea muzicii.

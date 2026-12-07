@@ -44,7 +44,7 @@ Sesli kitaplarınız iCloud Drive, Google Drive veya Dropbox gibi bir bulut hizm
 
 Evermusic çalışır durumdayken, sesli kitaplarınızı dinlemeye başlama zamanı:
 
-1. Evermusic'te "Müzik Kütüphanesi" veya "Yerel Dosyalar" sekmesine dokunun.
+1. Evermusic'te "Kütüphane" veya "Yerel Dosyalar" sekmesine dokunun.
 2. Sesli kitaplarınızın depolandığı klasöre veya konuma gidin.
 3. Sesli kitap dosyalarınıza göz atın ve dinlemeye başlamak istediğinizi seçin.
 
@@ -58,7 +58,7 @@ Evermusic, sesli kitaplarınız için sezgisel oynatma kontrolleri sunar:
 
 **İleri/Geri Atla:** Sesli kitapta ileri veya geri gitmek için atlama düğmelerini kullanın.
 
-**Atlama zamanı düğmeleri:** Ayarlar > Ses Oynatıcı > Kişiselleştirme > Ana Ekrandaki Düğmeler > Atlama Zamanı yolunu izleyerek atlama zamanı düğmelerini de etkinleştirebilirsiniz. Atlama zamanı aralığını Ayarlar > Ses Oynatıcı > Kişiselleştirme > Atlama Zamanı Düğmeleri > Zaman Aralığı bölümünde yapılandırın. Kilit ekranında atlama zamanı düğmesini etkinleştirmek için Ayarlar > Ses Oynatıcı > Kişiselleştirme > Kilit Ekranındaki Düğmeler > Atlama Zamanı yolunu izleyin.
+**Atlama zamanı düğmeleri:** Ayarlar > Ses Oynatıcı > Kişiselleştirme > Ana ekrandaki işlemler > Geri atla / İleri atla yolunu izleyerek atlama zamanı düğmelerini de etkinleştirebilirsiniz. Atlama zamanı aralığını Ayarlar > Ses Oynatıcı > Kişiselleştirme > Geri atla / İleri atla > Zaman Aralığı bölümünde yapılandırın. Kilit ekranında atlama zamanı düğmesini etkinleştirmek için Ayarlar > Ses Oynatıcı > Kişiselleştirme > Kilit Ekranındaki Oynatma Kontrolleri > Geri atla / İleri atla yolunu izleyin.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="oynatma hızı ekranı" caption="Evermusic'te oynatma hızını ayarlayın" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic, oynatma hızını kontrol etmenize olanak tanır, böylece tercih ett
 
 ## Adım 6: Oynatma Kontrollerini Ayarlayın
 
-Evermusic, uygulama ayarlarında oynatma kontrollerini özelleştirmenize olanak tanır. Ayarlar > Ses Oynatıcı > Kişiselleştirme > Ana Ekrandaki Düğmeler ve Ayarlar > Ses Oynatıcı > Kişiselleştirme > Kilit Ekranındaki Düğmeler
+Evermusic, uygulama ayarlarında oynatma kontrollerini özelleştirmenize olanak tanır. Ayarlar > Ses Oynatıcı > Kişiselleştirme > Ana ekrandaki işlemler ve Ayarlar > Ses Oynatıcı > Kişiselleştirme > Kilit Ekranındaki Oynatma Kontrolleri
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="ses oynatıcı kişiselleştirme ekranı" caption="Oynatma kontrol düğmelerini özelleştirin" width="400" >}}
 
@@ -87,26 +87,26 @@ Evermusic'te ses yer imleri oluşturmak için:
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="ses yer imleri ekranı" caption="Ses yer imlerini yönetin ve görüntüleyin" width="400" >}}
 
-4. Bir sonraki ekranda, yer iminize bir başlık atayabilir ve ses parçasında yer iminin yerleştirileceği belirli zamanı seçebilirsiniz. Ayrıntıları doldurduktan sonra yer iminizi kaydetmek için "Tamamlandı" düğmesine dokunun.
+4. Bir sonraki ekranda, yer iminize bir başlık atayabilir ve ses parçasında yer iminin yerleştirileceği belirli zamanı seçebilirsiniz. Ayrıntıları doldurduktan sonra yer iminizi kaydetmek için "Bitti" düğmesine dokunun.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="yer imi düzenleme ekranı" caption="Yer imi başlığını ve konumunu ayarlayın" width="400" >}}
 
-5. Oluşturduğunuz yer imlerini düzenlemeniz veya yönetmeniz gerekirse, sağ üst köşedeki "Düzenle" düğmesine dokunun. Buradan yer imlerinizi gerektiği gibi silebilir veya yeniden düzenleyebilirsiniz. Değişikliklerinizi yaptıktan sonra uygulamak için "Tamamlandı" düğmesine dokunun.
+5. Oluşturduğunuz yer imlerini düzenlemeniz veya yönetmeniz gerekirse, sağ üst köşedeki "Düzenle" düğmesine dokunun. Buradan yer imlerinizi gerektiği gibi silebilir veya yeniden düzenleyebilirsiniz. Değişikliklerinizi yaptıktan sonra uygulamak için "Bitti" düğmesine dokunun.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="yer imlerini taşıma ekranı" caption="Yer imlerini düzenleyin ve yeniden sıralayın" width="400" >}}
 
-## Adım 8: Oynatmaya Devam Et
+## Adım 8: Oynatmaya Devam Edin
 
 Evermusic ayrıca uygulama açılışları arasında dinleme ilerlemenizi kaydeden kullanışlı bir "Oynatmaya Devam Et" özelliği sunar. Bu özellik, tek bir dokunuşla kaldığınız yerden kolayca devam etmenizi sağlar. Bu özelliği kullanmadan önce uygulama ayarlarında etkinleştirildiğinden emin olun.
 
 İşte nasıl yapılır:
 
 1. Evermusic'i açın ve "Ses Oynatıcı" > "Genel" yolunu izleyerek ayarlara gidin.
-2. "Oynatma Konumunu Kaydet" ve "Ses Oynatıcı Durumunu Kaydet" seçeneklerini bulun.
+2. "Oynatma Konumunu Kaydet" ve "Oynatma Kuyruğunu Kaydet" seçeneklerini bulun.
 
 **Oynatma Konumunu Kaydet:** Bu seçenek, bireysel dosyalar için oynatma ilerlemesini kaydeder ve bu ilerlemeyi ana ekranda görüntüler.
 
-**Ses Oynatıcı Durumunu Kaydet:** Bu seçenek, klasörler, çalma listeleri, albümler, sanatçılar, türler ve besteciler için oynatıcı durumunu kaydeder ve geri yükler.
+**Oynatma Kuyruğunu Kaydet:** Bu seçenek, uygulamayı kapatmadan önce oynatma kuyruğunuzu kaydeder; böylece daha sonra oynat düğmesine dokunarak son kaydedilen kuyruğu geri yükleyebilirsiniz.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="ses oynatıcı ayarları ekranı" caption="Oynatmaya devam et ayarları" width="400" >}}
 
@@ -121,7 +121,7 @@ Sesli kitap oynatma ilerlemesini geri yüklemek için "Oynatmaya Devam Et" düğ
 Ek kolaylık ve düzen için Evermusic'te sesli kitaplarınız için çalma listeleri oluşturmayı düşünün. Sesli kitaplarınızı türe, yazara veya seriye göre gruplayabilirsiniz. İşte nasıl:
 
 1. Evermusic'te "Çalma Listeleri" sekmesine dokunun.
-2. "Çalma Listesi Oluştur" seçeneğini seçin ve bir ad verin (örneğin, "Gizem Sesli Kitapları").
+2. Artı (+) düğmesine dokunun, "Yeni Çalma Listesi"ni seçin ve bir ad verin (örneğin, "Gizem Sesli Kitapları").
 3. İstediğiniz sesli kitap dosyalarını çalma listesine ekleyin.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="çalma listesi detay ekranı" caption="Kolay düzenleme için sesli kitap çalma listeleri" width="400" >}}
@@ -164,7 +164,7 @@ Evet. Evermusic ses yer imlerini dosyanın meta verilerinde kaydeder, bu nedenle
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic dinlemeyi bıraktığım yeri hatırlar mı?" closed="true" %}}
-Evet. Ayarlar > Ses Oynatıcı > Genel bölümünde "Oynatma Konumunu Kaydet" ve "Ses Oynatıcı Durumunu Kaydet" seçeneklerini etkinleştirin. Uygulama, oturumlar arasında tam konumunuzu kaydeder ve geri yükler.
+Evet. Ayarlar > Ses Oynatıcı > Genel bölümünde "Oynatma Konumunu Kaydet" ve "Oynatma Kuyruğunu Kaydet" seçeneklerini etkinleştirin. Uygulama, oturumlar arasında tam konumunuzu kaydeder ve geri yükler.
 {{% /ls-details %}}
 
 {{% ls-details title="Sesli kitap oynatma hızını ayarlayabilir miyim?" closed="true" %}}

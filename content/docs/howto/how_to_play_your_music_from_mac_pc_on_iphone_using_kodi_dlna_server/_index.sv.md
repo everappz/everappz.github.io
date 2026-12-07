@@ -192,7 +192,7 @@ Du kan också aktivera **Last.fm-scrobbling** här. Uppspelningsstatistik sparas
 
 Både **Evermusic** och **Flacbox** låter dig lägga till musik i ditt bibliotek och organisera det efter **metadatataggar** som artister, album, genrer och kompositörer.
 
-För att börja, öppna sektionen **Musikbibliotek**. Scrolla ner till **Verktyg och inställningar** och tryck **Lägg till musik**.
+För att börja, öppna sektionen **Bibliotek**. Tryck på knappen **Fler åtgärder** i det övre högra hörnet och välj **Lägg till filer**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic musikbibliotek" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -210,7 +210,7 @@ Hitta **Kodi DLNA-servern** i Anslutningar och tryck för att se mappar och file
 {{< ls-card title="" subtitle="Välj DLNA-server för musikimport" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Välj mapparna eller filerna du vill lägga till och tryck **Färdig**.
+Välj mapparna eller filerna du vill lägga till och tryck **Klar**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Välj musikmapp att lägga till" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -250,7 +250,7 @@ Välj sedan en källa att lägga till låtar från — här väljer vi **Bibliot
 {{< ls-card title="" subtitle="Lägg till låtar i ny spellista" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Välj de låtar du vill ha och tryck **Färdig** för att lägga till dem.
+Välj de låtar du vill ha och tryck **Klar** för att lägga till dem.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lägg till musik från biblioteket till spellistan" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

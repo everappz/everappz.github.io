@@ -51,26 +51,26 @@ Velg plasseringen, åpne mappen som inneholder spillelistefilen, velg deretter .
 
 ## Spillelistedetaljskjerm
 
-Når du åpner en spilleliste, vises Spillelistedetaljskjermen. Du finner en **"..."**-knapp øverst til høyre med spillelistealternativer, og tre knapper under omslagsbildet: **Søk**, **Fortsett avspilling**, **Spill alle** og **Bland alle**. Det er også en **Offline modus**-avmerkingsboks for å veksle fullstendig offline-synkronisering av spillelisten.
+Når du åpner en spilleliste, vises Spillelistedetaljskjermen. Du finner en **"..."**-knapp øverst til høyre med spillelistealternativer, og tre knapper under omslagsbildet: **Søk**, **Fortsett avspillingen**, **Spill av alt** og **Bland alle**. Det er også en **Offline modus**-avmerkingsboks for å veksle fullstendig offline-synkronisering av spillelisten.
 
-- **Fortsett avspilling** — gjenopprett den siste lagrede avspillingsposisjonen for denne spillelisten.
+- **Fortsett avspillingen** — gjenopprett den siste lagrede avspillingsposisjonen for denne spillelisten.
 - **Søk** — utfør et søk innen den gjeldende spillelisten.
-- **Spill alle** — legg til alle videoer fra den gjeldende spillelisten i avspillingskøen.
-- **Bland alle** — som **Spill alle**, men bland videoene før de legges til avspillingskøen.
+- **Spill av alt** — legg til alle videoer fra den gjeldende spillelisten i avspillingskøen.
+- **Bland alle** — som **Spill av alt**, men bland videoene før de legges til avspillingskøen.
 - **Offline modus** — last ned alle videoer fra denne spillelisten til lokale filer. Alle nye elementer som legges til i spillelisten, lastes også ned automatisk.
 
 ## Flere handlinger for en spilleliste på Spillelisteskjermen
 
 Du kan få tilgang til handlinger for en spilleliste ved å trykke på **"..."**-knappen nær spillelistetittelen. Tilgjengelige handlinger:
 
-- **Spill alle** — legger til spillelistevideoer i en ny avspillingskø.
-- **Spill neste** — legger til spillelistevideoer øverst i den eksisterende avspillingskøen.
-- **Spill senere** — legger til spillelistevideoer nederst i den eksisterende avspillingskøen.
+- **Spill av alt** — legger til spillelistevideoer i en ny avspillingskø.
+- **Spill av neste** — legger til spillelistevideoer øverst i den eksisterende avspillingskøen.
+- **Spill av senere** — legger til spillelistevideoer nederst i den eksisterende avspillingskøen.
 - **Rediger bilde** — endre spillelistens coverkunst.
-- **Aktivere offline-modus** — slå på offline modus for spillelisten. Både eksisterende og nye videoer lastes ned automatisk.
-- **Eksporter sangliste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT**.
+- **Aktiver offline-modus** — slå på offline modus for spillelisten. Både eksisterende og nye videoer lastes ned automatisk.
+- **Eksporter liste** — eksporter denne spillelisten til **M3U / M3U8 / CSV / TXT**.
 - **Legg til i arkiv** — arkiver denne spillelisten (inkludert m3u-fil, omslagsbilde og alle videoer) til en enkelt ZIP (Premium).
-- **Legg til videoer** — legg til flere videoer i den gjeldende spillelisten.
+- **Legg til filer** — legg til flere videoer i den gjeldende spillelisten.
 - **Gi nytt navn** — gi spillelisten nytt navn.
 - **Slett spilleliste** — slett spillelisten fra mediebiblioteket. **Denne handlingen kan ikke angres.**
 
@@ -78,13 +78,13 @@ Du kan få tilgang til handlinger for en spilleliste ved å trykke på **"..."**
 
 Du kan få tilgang til handlinger ved å trykke på **"..."**-knappen øverst til høyre på Spillelistedetaljskjermen. Tilgjengelige handlinger:
 
-- **Velge** — aktiver videovalg-modus, nyttig for å slette flere videoer eller endre rekkefølgen.
+- **Velg** — aktiver videovalg-modus, nyttig for å slette flere videoer eller endre rekkefølgen.
 - **Spill neste / Spill senere** — legg til spillelistevideoer i køen.
-- **Legg til videoer** — legg til nye videoer i spillelisten.
-- **Endre rekkefølge på videoer** — endre manuelt rekkefølgen på videoer ved hjelp av dra og slipp.
+- **Legg til filer** — legg til nye videoer i spillelisten.
+- **Endre rekkefølgen på filer** — endre manuelt rekkefølgen på videoer ved hjelp av dra og slipp.
 - **Gi nytt navn** — gi gjeldende spilleliste nytt navn.
 - **Rediger bilde** — endre omslagskunst.
-- **Eksporter sangliste** — eksporter spillelisten til M3U / CSV / TXT.
+- **Eksporter liste** — eksporter spillelisten til M3U / CSV / TXT.
 - **Legg til i arkiv** — pakk den gjeldende spillelisten inkludert alle videoer og m3u-fil som ZIP (Premium).
 - **Sorter** — endre rekkefølgen på videoer i spillelisten. Sorteringsalternativer inkluderer **Tittel, Album, Sjanger, Vurdering, År, Varighet, Filnavn, Dato fil endret, Dato fil opprettet** og **Manuell**.
 - **Søk** — søk etter en bestemt video i den gjeldende spillelisten.
@@ -93,7 +93,7 @@ Du kan få tilgang til handlinger ved å trykke på **"..."**-knappen øverst ti
 
 ## Endre rekkefølge på filer i en spilleliste
 
-For å endre rekkefølgen på videoer i en spilleliste, trykk på **"..."**-knappen øverst til høyre og velg **Velge** for å gå inn i valg-modus. Bruk omordningskontrollen og dra-og-slipp-bevegelsene nær hver video for å flytte dem opp eller ned. Å trykke på omordningskontrollen flytter videoen til toppen av listen. For å avslutte valg-modus og bruke endringer, trykk **Ferdig**.
+For å endre rekkefølgen på videoer i en spilleliste, trykk på **"..."**-knappen øverst til høyre og velg **Velg** for å gå inn i valg-modus. Bruk omordningskontrollen og dra-og-slipp-bevegelsene nær hver video for å flytte dem opp eller ned. Å trykke på omordningskontrollen flytter videoen til toppen av listen. For å avslutte valg-modus og bruke endringer, trykk **Ferdig**.
 
 ## Endre omslagsbildet for spillelisten
 
@@ -101,28 +101,27 @@ For å endre omslagsbildet for en spilleliste, trykk på **"..."**-knappen øver
 
 ## Legge til videoer i en spilleliste
 
-Åpne spillelisten og trykk på **"..."**-knappen øverst til høyre, velg deretter **Legg til videoer** for å åpne en dialog. Velg videoene du vil legge til og bekreft ved å trykke **Ferdig**.
+Åpne spillelisten og trykk på **"..."**-knappen øverst til høyre, velg deretter **Legg til filer** for å åpne en dialog. Velg videoene du vil legge til og bekreft ved å trykke **Ferdig**.
 
 ## Slette flere videoer fra en spilleliste
 
-Åpne spillelisten, trykk på **"..."**-knappen øverst til høyre, og velg **Velge** for å gå inn i valg-modus. Velg videoene du vil slette og trykk **Slett fra spilleliste** nederst på skjermen. Bekreft ved å trykke **Ferdig**.
+Åpne spillelisten, trykk på **"..."**-knappen øverst til høyre, og velg **Velg** for å gå inn i valg-modus. Velg videoene du vil slette og trykk **Fjern fra spilleliste** nederst på skjermen. Bekreft ved å trykke **Ferdig**.
 
 ## Videoalternativer
 
 Hver video i en spilleliste har en liste med handlinger, tilgjengelig ved å trykke på **"..."**-knappen. Hvis du ikke kan se alle handlinger, scroll ned for å se dem. Du kan slette videoen fra spillelisten, laste den ned, redigere metadata og mer.
 
-- **Spill neste** — legger til videoen øverst i avspillingskøen.
-- **Spill senere** — legger til videoen nederst i avspillingskøen.
+- **Spill av neste** — legger til videoen øverst i avspillingskøen.
+- **Spill av senere** — legger til videoen nederst i avspillingskøen.
 - **Legg til i spilleliste** — legger til videoen i en annen spilleliste.
 - **Legg til i favoritter** — markerer videoen som favoritt.
-- **Laste ned** — gjør videoen tilgjengelig offline.
-- **Rediger tagger** — åpner den innebygde taggeditoren for å endre metadata.
+- **Last ned** — gjør videoen tilgjengelig offline.
 - **Åpne i** — eksporterer videoen og åpner den i en annen app.
 - **Vis i mappe** — avslører mappen der filen befinner seg.
 - **Vis i Finder** — for filer importert fra Mac-en din avslører dette mappen på Mac-en din.
-- **Slett fra spilleliste** — fjerner videoen fra spillelisten.
-- **Slett fra skytjeneste** — sletter videoen fra spillelisten og skytjenesten. **Ikke reversibel.**
-- **Slett fra mediebibliotek** — sletter videoen fra biblioteket, og lar filen i lagringen være urørt.
+- **Fjern fra spilleliste** — fjerner videoen fra spillelisten.
+- **Slett fra skylagring** — sletter videoen fra spillelisten og skytjenesten. **Ikke reversibel.**
+- **Slett fra biblioteket** — sletter videoen fra biblioteket, og lar filen i lagringen være urørt.
 
 ## Tilgjengelighet
 
@@ -131,7 +130,7 @@ Evervideo er fullt tilgjengelig med **VoiceOver**. Hvert komponent har et godt d
 ### Justere videoposisjon i en spilleliste med VoiceOver
 
 1. Åpne en spilleliste og trykk på **Mer**-knappen.
-2. Velg **Endre rekkefølge på videoer**. Visningen bytter til redigeringsmodus.
+2. Velg **Endre rekkefølgen på filer**. Visningen bytter til redigeringsmodus.
 3. Trykk på omordningsindikatorikonet nær videoens tittel for å gi det fokus.
 4. **Dobbelttrykk** raskt på omordningsindikatorikonet. Ikke slipp fingeren på det andre trykket — hold til du hører en lyd som indikerer at cellen er klar til å flyttes.
 5. Flytt cellen til sin nye posisjon.

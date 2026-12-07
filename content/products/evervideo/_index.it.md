@@ -8,7 +8,7 @@ keywords: ["lettore video iPhone", "lettore video Mac", "lettore video 360", "le
 tags: ["lettore video", "riproduzione offline", "supporto sottotitoli", "streaming iCloud", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "accesso video USB", "app iPhone", "app Mac", "organizzatore multimediale", "video 360", "playlist video", "condivisione file", "lettore video gratuito", "supporto multi-formato"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
 appStoreId: "6602897336"
-features: "Riproduzione video HD in tutti i formati (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), Supporto video a 360 gradi e VR, Modalità Picture-in-Picture, Equalizzatore video e audio con oltre 50 preset, Supporto sottotitoli, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Download offline, Libreria multimediale con playlist, AirPlay e Chromecast, Supporto SMB/WebDAV/DLNA, Riproduzione da chiavetta USB"
+features: "Riproduzione video HD in tutti i formati (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), Supporto video a 360 gradi e VR, Modalità Picture in Picture, Equalizzatore video e audio con oltre 50 preset, Supporto sottotitoli, Streaming cloud (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Download offline, Libreria multimediale con playlist, AirPlay e Chromecast, Supporto SMB/WebDAV/DLNA, Riproduzione da chiavetta USB"
 screenshots:
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/1.png"
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/3.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo è un lettore video HD gratuito per iPhone e Mac sviluppato da Everappz, un'azienda di software spagnola. Evervideo riproduce praticamente qualsiasi formato video, tra cui MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS e 3GP senza richiedere la conversione dei formati. L'app offre riproduzione video a 360 gradi e in realtà virtuale, modalità Picture-in-Picture, un equalizzatore video e audio con oltre 50 preset, supporto per i sottotitoli nei formati SRT, SSA e ASS e controllo della velocità di riproduzione. Evervideo si connette ai servizi di archiviazione cloud tra cui iCloud Drive, Google Drive, Dropbox, OneDrive e MEGA, consentendo agli utenti di riprodurre video in streaming direttamente dal cloud o di scaricarli per la visione offline. L'app supporta anche lo streaming su rete locale tramite i protocolli SMB, WebDAV e DLNA, la riproduzione da unità flash USB tramite adattatori Lightning o USB-C e il trasferimento file tramite Wi-Fi da un computer. Le funzionalità aggiuntive includono una libreria multimediale con playlist, casting AirPlay e Chromecast e un file manager integrato. Evervideo è disponibile come download gratuito sull'App Store con acquisti in-app opzionali che includono un abbonamento mensile a $2.99, un abbonamento annuale a $14.99 o un acquisto una tantum a vita a $29.99.
+Evervideo è un lettore video HD gratuito per iPhone e Mac sviluppato da Everappz, un'azienda di software spagnola. Evervideo riproduce praticamente qualsiasi formato video, tra cui MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS e 3GP senza richiedere la conversione dei formati. L'app offre riproduzione video a 360 gradi e in realtà virtuale, modalità Picture in Picture, un equalizzatore video e audio con oltre 50 preset, supporto per i sottotitoli nei formati SRT, SSA e ASS e controllo della velocità di riproduzione. Evervideo si connette ai servizi di archiviazione cloud tra cui iCloud Drive, Google Drive, Dropbox, OneDrive e MEGA, consentendo agli utenti di riprodurre video in streaming direttamente dal cloud o di scaricarli per la visione offline. L'app supporta anche lo streaming su rete locale tramite i protocolli SMB, WebDAV e DLNA, la riproduzione da unità flash USB tramite adattatori Lightning o USB-C e il trasferimento file tramite Wi-Fi da un computer. Le funzionalità aggiuntive includono una libreria multimediale con playlist, casting AirPlay e Chromecast e un file manager integrato. Evervideo è disponibile come download gratuito sull'App Store con acquisti in-app opzionali che includono un abbonamento mensile a $2.99, un abbonamento annuale a $14.99 o un acquisto una tantum a vita a $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -94,8 +94,8 @@ Evervideo
   >}}
 
   {{< ls-glass-feature-card
-    title="Picture-in-Picture"
-    subtitle=`Picture-in-Picture (PiP) ti permette di continuare a guardare i video in una piccola finestra mobile mentre usi altre app, con supporto completo per tutti i principali formati come MKV, AVI, MP4 e MOV, transizioni video fluide nella coda, aggiornamenti automatici della riproduzione e sottotitoli attivi sempre visibili.`
+    title="Picture in Picture"
+    subtitle=`Picture in Picture (PiP) ti permette di continuare a guardare i video in una piccola finestra mobile mentre usi altre app, con supporto completo per tutti i principali formati come MKV, AVI, MP4 e MOV, transizioni video fluide nella coda, aggiornamenti automatici della riproduzione e sottotitoli attivi sempre visibili.`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -136,11 +136,11 @@ Tutte le funzionalità
 
 {{< ls-feature-card title="Video 360° e modalità VR" subtitle="Guarda video a 360° e VR in modo divertente e semplice. Muovi il telefono per guardare in qualsiasi direzione, oppure inseriscilo in un visore VR per sentirti dentro il video." icon="video-camera">}}
 
-{{< ls-feature-card title="Picture-in-Picture" subtitle="Continua a guardare i video in una piccola finestra mobile mentre usi altre app. Controlla la riproduzione e vedi i sottotitoli allo stesso tempo – perfetto per il multitasking." icon="duplicate">}}
+{{< ls-feature-card title="Picture in Picture" subtitle="Continua a guardare i video in una piccola finestra mobile mentre usi altre app. Controlla la riproduzione e vedi i sottotitoli allo stesso tempo – perfetto per il multitasking." icon="duplicate">}}
 
 {{< ls-feature-card title="Equalizzatore video e audio" subtitle="Personalizza l'aspetto e il suono dei tuoi video. Regola bassi, tonalità, luminosità, gamma, saturazione, contrasto e altro. Scegli tra oltre 50 preset video e oltre 20 preset audio, oppure creane di propri." icon="adjustments">}}
 
-{{< ls-feature-card title="Sottotitoli" subtitle="Visualizza i sottotitoli incorporati, seleziona il numero della traccia dei sottotitoli e goditi il supporto completo dei sottotitoli anche in modalità Picture-in-Picture." icon="annotation" >}}
+{{< ls-feature-card title="Sottotitoli" subtitle="Visualizza i sottotitoli incorporati, seleziona il numero della traccia dei sottotitoli e goditi il supporto completo dei sottotitoli anche in modalità Picture in Picture." icon="annotation" >}}
 
 {{< ls-feature-card title="Riproduci direttamente dal cloud" subtitle="Guarda i video direttamente dal tuo cloud storage senza utilizzare spazio sul dispositivo. Supporta iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology Drive, pCloud e altri." icon="cloud">}}
 
@@ -216,7 +216,7 @@ Design intuitivo
 
   {{< ls-design-feature-card 
     image="/products/evervideo/screenshots/2880x1800/7.png"  
-    title="Cloud storage" 
+    title="Archiviazione cloud" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Riproduci video in streaming direttamente da iCloud, Google Drive, Dropbox, OneDrive, MEGA e altri." 
@@ -315,15 +315,15 @@ Scarica e installa l'app Evervideo dall'app store del tuo dispositivo. È dispon
 Avvia Evervideo toccando la sua icona nella schermata principale del tuo dispositivo.<br><br>
 
 **Collega il tuo servizio cloud**<br>
-• Apri la scheda **Files**.<br>
-• Seleziona **Connect to cloud storage** dal menu.<br>
+• Apri la scheda **File**.<br>
+• Seleziona **Connettere un'archiviazione cloud** dal menu.<br>
 • Scegli il servizio di cloud storage desiderato dall'elenco.<br>
-• Inserisci le tue credenziali e tocca **Done**.<br><br>
+• Inserisci le tue credenziali e tocca **Fatto**.<br><br>
 
 **Importa file dal tuo dispositivo**<br>
 Puoi importare file dal tuo dispositivo, da una chiavetta USB esterna, da un computer personale o da un NAS.<br>
-• Apri la scheda **Files**.<br>
-• Tocca **Open the files...** o **Open the folders...** dal menu **Files on this device**.<br>
+• Apri la scheda **File**.<br>
+• Tocca **Aprire i file...** o **Aprire le cartelle...** dal menu **File su questo dispositivo**.<br>
 • Scegli file o cartelle sul tuo dispositivo.<br>
 • Tocca **Open** per importare i file nell'app.<br><br>
 
@@ -331,29 +331,29 @@ Puoi importare file dal tuo dispositivo, da una chiavetta USB esterna, da un com
 Hai due opzioni per aggiungere video a Evervideo: aggiunta manuale o sincronizzazione automatica.<br><br>
 
 **Aggiunta manuale**<br>
-• Apri la sezione **Library**.<br>
-• Tocca **Add** o una voce di menu simile.<br>
+• Apri la sezione **Libreria**.<br>
+• Tocca **Aggiungere** o una voce di menu simile.<br>
 • Seleziona cartelle/file dai servizi cloud collegati o dai file locali.<br>
 • Evervideo crea collegamenti alle tue tracce, preservando le posizioni originali dei file.<br>
 • Per rendere le tracce disponibili offline, usa il download manager integrato o abilita la modalità offline.<br><br>
 
 **Sincronizzazione automatica**<br>
-• Vai su **Settings** -> **Library**.<br>
-• Seleziona **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** per abilitare la sincronizzazione automatica.<br>
+• Vai su **Impostazioni** -> **Libreria**.<br>
+• Seleziona **Scansione dell'archiviazione cloud** -> **Cartelle selezionate** per abilitare la sincronizzazione automatica.<br>
 • L'app scansiona le cartelle selezionate, identifica i file multimediali e li integra nella tua libreria.<br><br>
 
 **Esplora la tua libreria video**<br>
 • Organizzata per tipi di sorgente e tag dei metadati.<br>
 • Filtri: file online, file offline, ecc.<br>
 • Categorie: Tutti i video, Album, Artisti, Generi, ecc.<br>
-• Usa **Search** per trovare rapidamente le tracce multimediali.<br><br>
+• Usa **Cercare** per trovare rapidamente le tracce multimediali.<br><br>
 
 **Personalizza le tue impostazioni**<br>
-• Tocca il pulsante con i tre puntini per accedere a **More actions** e **Settings**.<br>
+• Tocca il pulsante con i tre puntini per accedere a **Altre azioni** e **Impostazioni**.<br>
 • Regola la sincronizzazione dei metadati, la personalizzazione, le playlist, i recenti e i preferiti.<br><br>
 
 **Goditi i tuoi video**<br>
-Una volta che i tuoi video sono organizzati, usa la barra degli strumenti superiore per azioni rapide come **Search**, **Play All**, **Shuffle** e **Continue Playback**.<br><br>
+Una volta che i tuoi video sono organizzati, usa la barra degli strumenti superiore per azioni rapide come **Cercare**, **Riprodurre tutto**, **Riprodurre tutto in ordine casuale** e **Continuare la riproduzione**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Una volta che i tuoi video sono organizzati, usa la barra degli strumenti superi
 Evervideo utilizza solo SDK ufficiali e connessioni sicure per interagire con i servizi cloud collegati. Il tuo login e la tua password non sono accessibili all'applicazione. Tutte le richieste dall'applicazione al servizio cloud sono crittografate.<br>
 Quando inserisci login e password, l'applicazione ti mostra la pagina di autorizzazione ufficiale fornita dal provider del servizio cloud e tutto il processo di autorizzazione avviene al di fuori dell'applicazione. Il provider del servizio cloud invia un auth-token all'applicazione dopo l'autorizzazione riuscita e quel token viene utilizzato per effettuare chiamate API.<br><br>
 
-L'auth-token è una chiave digitale che consente alle applicazioni di terze parti di interagire con il cloud storage. L'auth-token è memorizzato sul tuo dispositivo in un archivio di sistema sicuro chiamato Keychain. Puoi scaricare i tuoi file dal servizio cloud collegato sul dispositivo e quei file saranno posizionati nella directory "Documents" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il gestore file integrato.<br>
+L'auth-token è una chiave digitale che consente alle applicazioni di terze parti di interagire con il cloud storage. L'auth-token è memorizzato sul tuo dispositivo in un archivio di sistema sicuro chiamato Keychain. Puoi scaricare i tuoi file dal servizio cloud collegato sul dispositivo e quei file saranno posizionati nella directory "Documenti" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il gestore file integrato.<br>
 L'applicazione non condivide alcuna informazione dall'account cloud collegato. Puoi revocare l'accesso al tuo account cloud in qualsiasi momento aprendo la pagina delle impostazioni dell'account nel tuo browser web.<br><br>
 
 Per rifiutare l'auth-token, accedi al tuo account nel browser web e vai alla pagina delle impostazioni. Lì puoi trovare tutte le app di terze parti collegate al tuo account cloud e rimuovere quelle che non desideri più utilizzare.<br><br>
@@ -372,8 +372,8 @@ Puoi anche disconnettere gli account cloud collegati nell'applicazione e l'auth-
 
 {{% ls-details title="Come creo una playlist su Evervideo?" closed="true" %}}
 - Apri la sezione Playlists.<br>
-- Tocca il pulsante "+" o il pulsante "..." nell'angolo in alto a destra e seleziona "New Playlist."<br>
-- Inserisci un nome per la playlist e tocca "Save." Apparirà la finestra "Add Media Files".<br>
+- Tocca il pulsante "+" o il pulsante "..." nell'angolo in alto a destra e seleziona "Nuova playlist".<br>
+- Inserisci un nome per la playlist e tocca "Salvare". Apparirà la finestra "Aggiungere file".<br>
 - Seleziona le tracce che vuoi aggiungere alla playlist.<br><br>
 
 {{% /ls-details %}}
@@ -385,60 +385,60 @@ Attualmente, l'applicazione supporta i servizi cloud più popolari: iCloud Drive
 
 {{% ls-details title="Come abilito la modalità offline in Evervideo?" closed="true" %}}
 - Collegati al Cloud Storage:<br>
- • Vai alla scheda "Files".<br>
- • Seleziona "Connect to cloud storage" e segui le istruzioni per collegare il servizio desiderato.<br><br>
+ • Vai alla scheda "File".<br>
+ • Seleziona "Connettere un'archiviazione cloud" e segui le istruzioni per collegare il servizio desiderato.<br><br>
 
 - Naviga alla cartella dei file multimediali:<br>
  • Apri il servizio cloud collegato e trova la tua cartella multimediale.<br><br>
 
 - Abilita la modalità offline:<br>
- • Tocca il pulsante "More actions" accanto al nome della cartella.<br>
- • Scegli "Enable offline mode."<br><br>
+ • Tocca il pulsante "Altre azioni" accanto al nome della cartella.<br>
+ • Scegli "Abilitare la modalità offline".<br><br>
 
 - Scarica il contenuto:<br>
- • La cartella selezionata e tutto il suo contenuto verranno scaricati in "Files" > "Offline folders."<br><br>
+ • La cartella selezionata e tutto il suo contenuto verranno scaricati in "File" > "Cartelle offline."<br><br>
 
 - Aggiornamenti automatici:<br>
  • L'app scansionerà continuamente le modifiche. I nuovi file aggiunti alla cartella online verranno scaricati automaticamente.<br><br>
 
 - Configura l'intervallo di scansione:<br>
- • Vai su "Settings" > "File manager" > "Offline folders" > "Time interval" per impostare la frequenza di scansione.<br><br>
+ • Vai su "Impostazioni" > "Gestore file" > "Intervallo di sincronizzazione delle cartelle offline" per impostare la frequenza di scansione.<br><br>
 
 - Sincronizzazione manuale:<br>
- • Per sincronizzare manualmente, vai su "Settings" > "File manager" > "Offline folders" > "Synchronized offline folders."<br>
- • Tocca "More actions" e seleziona "Start synchronization."<br><br>
+ • Per sincronizzare manualmente, vai su "Impostazioni" > "Gestore file" > "Cartelle offline" > "Cartelle offline sincronizzate."<br>
+ • Tocca "Altre azioni" e seleziona "Iniziare sincronizzazione".<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Come riprodurre video scaricati localmente su iPhone?" closed="true" %}}
-Dopo aver installato l'applicazione, apri la schermata "Files" e scorri fino alla sezione "Files on this iPhone". Da lì, scegli "Open files..." se devi selezionare diversi file o "Open folder..." se vuoi scegliere una cartella multimediale. L'app scansionerà il contenuto della cartella e tutti i file multimediali trovati saranno selezionati. Naviga alla tua cartella multimediale, tocca "Open" per confermare la selezione e i file verranno aggiunti alla coda del lettore. Questi file verranno riprodotti direttamente dalla posizione selezionata senza essere copiati nel bundle dell'applicazione.<br><br>
+Dopo aver installato l'applicazione, apri la schermata "File" e scorri fino alla sezione "File su questo iPhone". Da lì, scegli "Aprire i file..." se devi selezionare diversi file o "Aprire le cartelle..." se vuoi scegliere una cartella multimediale. L'app scansionerà il contenuto della cartella e tutti i file multimediali trovati saranno selezionati. Naviga alla tua cartella multimediale, tocca "Open" per confermare la selezione e i file verranno aggiunti alla coda del lettore. Questi file verranno riprodotti direttamente dalla posizione selezionata senza essere copiati nel bundle dell'applicazione.<br><br>
 
 **Aggiungere una cartella ai preferiti per l'accesso rapido**<br>
-Semplifica il processo aggiungendo una cartella sul tuo dispositivo ai preferiti. In questo modo, non dovrai ripetere i passaggi ogni volta che vuoi riprodurre musica. Apri la schermata "Files", scorri fino alla sezione "Quick Access" e tocca "Favorites" per accedere alla schermata "Favorite Files". Tocca il pulsante altre azioni (tre puntini) nell'angolo in alto a destra e seleziona "Add Folder." Naviga alla cartella desiderata e tocca "Open" per confermare. La tua cartella verrà aggiunta a "Favorite Files", fornendo accesso rapido ai tuoi file multimediali.<br><br>
+Semplifica il processo aggiungendo una cartella sul tuo dispositivo ai preferiti. In questo modo, non dovrai ripetere i passaggi ogni volta che vuoi riprodurre musica. Apri la schermata "File", scorri fino alla sezione "Accesso rapido" e tocca "Preferiti" per accedere alla schermata "File preferiti". Tocca il pulsante altre azioni (tre puntini) nell'angolo in alto a destra e seleziona "Aggiungere cartella." Naviga alla cartella desiderata e tocca "Open" per confermare. La tua cartella verrà aggiunta a "File preferiti", fornendo accesso rapido ai tuoi file multimediali.<br><br>
 
 **Importare file locali nella libreria**<br>
-Se preferisci organizzare i tuoi file locali nella libreria, apri la schermata "Library", tocca il pulsante con tre puntini nell'angolo in alto a destra e seleziona "+ Add media files". Scegli la voce di menu "Files on this device" e tocca "Open Files...". Seleziona i file che vuoi aggiungere e tocca "Open" per confermare. L'app scansionerà i file selezionati e li aggiungerà alla tua libreria, organizzandoli per metadati.<br><br>
+Se preferisci organizzare i tuoi file locali nella libreria, apri la schermata "Libreria", tocca il pulsante con tre puntini nell'angolo in alto a destra e seleziona "+ Aggiungere file multimediali". Scegli la voce di menu "File su questo dispositivo" e tocca "Aprire i file...". Seleziona i file che vuoi aggiungere e tocca "Open" per confermare. L'app scansionerà i file selezionati e li aggiungerà alla tua libreria, organizzandoli per metadati.<br><br>
 
 **Aggiungere file locali a una playlist**<br>
-Per aggiungere file locali a una playlist, apri la schermata "Playlists" e tocca il pulsante altro nell'angolo in alto a destra. Seleziona "+ New Playlist," inserisci un nome per la nuova playlist e nella schermata successiva, seleziona l'opzione "Files on this device" e tocca "Open Files...". Seleziona i file multimediali che vuoi aggiungere e tocca "Open" per confermare. I file verranno aggiunti alla tua playlist, dove puoi cambiare l'ordine delle tracce ed eseguire altre azioni usando il pulsante altro.<br><br>
+Per aggiungere file locali a una playlist, apri la schermata "Playlist" e tocca il pulsante altro nell'angolo in alto a destra. Seleziona "+ Nuova playlist", inserisci un nome per la nuova playlist e nella schermata successiva, seleziona l'opzione "File su questo dispositivo" e tocca "Aprire i file...". Seleziona i file multimediali che vuoi aggiungere e tocca "Open" per confermare. I file verranno aggiunti alla tua playlist, dove puoi cambiare l'ordine delle tracce ed eseguire altre azioni usando il pulsante altro.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Come posso riprendere una playlist da dove l'avevo interrotta?" closed="true" %}}
-Prima di tutto, assicurati che "Save Media Player State" sia abilitato in Settings > Media Player > General. Quando passi a un'altra playlist e torni indietro, vedrai quattro azioni sulla barra degli strumenti superiore sotto la copertina dell'album: "Search," "Continue Playback," "Play All" e "Shuffle All." Tocca "Continue Playback" per riprendere la playlist dall'ultimo stato salvato e dalla posizione multimediale.
+Prima di tutto, assicurati che "Salvare la coda di riproduzione" sia abilitato in Impostazioni > Lettore multimediale > Generale. Quando passi a un'altra playlist e torni indietro, vedrai quattro azioni sulla barra degli strumenti superiore sotto la copertina dell'album: "Cercare," "Continuare la riproduzione," "Riprodurre tutto" e "Riprodurre tutto in ordine casuale." Tocca "Continuare la riproduzione" per riprendere la playlist dall'ultimo stato salvato e dalla posizione multimediale.
 {{% /ls-details %}}
 
 {{% ls-details title="Come trasferisco video su Evervideo dal mio computer?" closed="true" %}}
 Puoi collegare il tuo computer o NAS personale usando i protocolli SMB, WebDAV o DLNA. In alternativa, usa iTunes File Sharing per trasferire i file multimediali.<br><br>
 
-Per collegare un computer usando il protocollo SMB, tocca "Files" "Connect to cloud storage" → SMB. Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato smb://computer-ip-address/shared-folder-name, inserisci login e password e tocca "Done". Se la connessione ha successo, vedrai lo storage collegato nella sezione "Cloud storage".<br><br>
+Per collegare un computer usando il protocollo SMB, tocca "File" "Connettere un'archiviazione cloud" → SMB. Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato smb://computer-ip-address/shared-folder-name, inserisci login e password e tocca "Fatto". Se la connessione ha successo, vedrai lo storage collegato nella sezione "Archiviazione cloud".<br><br>
 
 Un tutorial completo è disponibile qui:<br>
 [Trasferisci i tuoi file dal computer all'iPhone usando il protocollo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Per il protocollo WebDAV, tutti i passaggi sono gli stessi tranne il campo URL. L'URL dovrebbe essere nel formato http://server-name o https://server-name se il server supporta SSL.<br><br>
 
-Wi-Fi Drive è una tecnologia popolare che ti permette di trasferire file dal computer a un dispositivo iOS in modalità wireless usando un browser desktop. Per usare questa funzione, il tuo dispositivo e il computer devono essere collegati alla stessa rete Wi-Fi. Apri "Files" → "Computer" → "Connect using Wi-Fi" e abilita il server. Poi apri un browser desktop e inserisci l'URL dall'applicazione. Puoi trascinare file dal tuo computer alla pagina web aperta e appariranno sul dispositivo.<br>
+Wi-Fi Drive è una tecnologia popolare che ti permette di trasferire file dal computer a un dispositivo iOS in modalità wireless usando un browser desktop. Per usare questa funzione, il tuo dispositivo e il computer devono essere collegati alla stessa rete Wi-Fi. Apri "File" → "Computer" → "Connettere utilizzando Wi-Fi" e abilita il server. Poi apri un browser desktop e inserisci l'URL dall'applicazione. Puoi trascinare file dal tuo computer alla pagina web aperta e appariranno sul dispositivo.<br>
 Un tutorial più dettagliato è disponibile qui:<br>
 [Come trasferire file in modalità wireless da un computer a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -451,19 +451,19 @@ Istruzioni dettagliate disponibili qui:<br>
 
 {{% ls-details title="Come scaricare video?" closed="true" %}}
 Prima di poter scaricare video e guardarli offline, devi collegare un cloud storage.<br>
-Basta aprire la schermata "Files" e collegare il tuo cloud storage.<br>
+Basta aprire la schermata "File" e collegare il tuo cloud storage.<br>
 Una volta aggiunto, puoi scaricare i tuoi video dal cloud.<br><br>
 
 **Per scaricare video dal cloud**<br>
 – Apri il cloud storage collegato.<br>
 – Naviga dentro la cartella che vuoi scaricare.<br>
-– Tocca il pulsante altre azioni "..." nell'angolo in alto a destra e scegli la voce di menu "Select".<br>
-– Seleziona i file che vuoi scaricare e tocca il pulsante "Download".<br><br>
+– Tocca il pulsante altre azioni "..." nell'angolo in alto a destra e scegli la voce di menu "Selezionare".<br>
+– Seleziona i file che vuoi scaricare e tocca il pulsante "Scaricare".<br><br>
 
 **Per abilitare la modalità offline per Artista/Playlist/Album**<br>
 – Apri la schermata Artists/Albums/Playlists<br>
-– Tocca la casella "Offline mode"<br>
-– L'Artista/Album/Playlist offline apparirà nella sezione "Files" -> "Offline folders".<br><br>
+– Tocca la casella "Modalità offline"<br>
+– L'Artista/Album/Playlist offline apparirà nella sezione "File" -> "Cartelle offline".<br><br>
 
 {{% /ls-details %}}
 
@@ -477,13 +477,13 @@ Questa app supporta i **codec audio di sistema** predefiniti e i **codec softwar
 Sì, Evervideo supporta le connessioni NAS usando i protocolli **SMB**, **WebDAV** e **DLNA**.<br><br>
 
 **Per collegare un NAS usando il protocollo SMB:**<br>
-• Tocca **Files** -> **"Connect to cloud storage" → SMB**.<br>
+• Tocca **File** -> **"Connettere un'archiviazione cloud" → SMB**.<br>
 • Inserisci l'indirizzo IP del server NAS e il nome della cartella condivisa in questo formato: `smb://your-ip/shared-folder`<br>
-• Scegli la versione del protocollo: **Auto**, **SMB1** o **SMB2**.<br>
+• Scegli la versione del protocollo: **Automatico**, **SMB1** o **SMB2**.<br>
 • Inserisci login e password (se richiesti).<br>
-• Tocca **"Done"**.<br><br>
+• Tocca **"Fatto"**.<br><br>
 
-Se la connessione ha successo, vedrai il tuo NAS nella sezione **Cloud storage**.<br><br>
+Se la connessione ha successo, vedrai il tuo NAS nella sezione **Archiviazione cloud**.<br><br>
 
 **Per collegare tramite protocollo WebDAV:**<br>
 • I passaggi sono gli stessi di SMB, ma usa un URL WebDAV come `http://your-server-name` o `https://your-server-name` se usi SSL.<br><br>
@@ -540,7 +540,7 @@ Nota: Assicurati che JavaScript sia abilitato e di usare l'ultima versione del b
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Questa guida ti aiuterà a sfruttare al meglio Evervideo su iPhone, iPad o Mac. Impara come trasmettere video da archivi cloud e NAS, usare la modalità Picture-in-Picture, gestire i sottotitoli e regolare gli equalizzatori audio e video. Evervideo ti offre il controllo completo della tua intera collezione video, da qualsiasi sorgente, in un'unica app semplice.
+  Questa guida ti aiuterà a sfruttare al meglio Evervideo su iPhone, iPad o Mac. Impara come trasmettere video da archivi cloud e NAS, usare la modalità Picture in Picture, gestire i sottotitoli e regolare gli equalizzatori audio e video. Evervideo ti offre il controllo completo della tua intera collezione video, da qualsiasi sorgente, in un'unica app semplice.
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -553,7 +553,7 @@ Nota: Assicurati che JavaScript sia abilitato e di usare l'ultima versione del b
 
   {{< ls-feature-card icon="collection" title="Playlist" subtitle="Crea e organizza playlist per video, musica, serie o corsi e importa file M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Lettore multimediale" subtitle="Controlla riproduzione, coda, Picture-in-Picture, tracce audio e video, sottotitoli primari e secondari ed equalizzatori audio e video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Lettore multimediale" subtitle="Controlla riproduzione, coda, Picture in Picture, tracce audio e video, sottotitoli incorporati ed esterni ed equalizzatori audio e video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Impostazioni" subtitle="Personalizza aspetto, decodificatore, equalizzatori, sottotitoli, widget, lingua, codice di accesso, backup e impostazioni di prestazione di Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

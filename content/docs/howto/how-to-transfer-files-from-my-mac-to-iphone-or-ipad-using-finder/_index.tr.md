@@ -106,9 +106,9 @@ Bilgisayarınızdan iOS cihazınıza kopyalanan dosyaları çalmak için Dosya P
 
 ### Yerleşik dosya yöneticisi ile  
 1. "Yerel Dosyalar" bölümünü açın.
-2. Sağ üst köşedeki "Daha fazla eylem" düğmesine dokunun ve menüden "Seçmek"i seçin.
+2. Sağ üst köşedeki "Daha fazla eylem" düğmesine dokunun ve menüden "Seç"i seçin.
 3. Silmek istediğiniz dosyaları seçin.
-4. "Silmek" eylemine dokunun (görünmüyorsa "Daha fazla eylem" menüsüne dokunun).
+4. "Sil" eylemine dokunun (görünmüyorsa "Daha fazla eylem" menüsüne dokunun).
 5. Silme işlemini onaylayın.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Kratki odgovor:** [Evermusic](/products/evermusic) i [Flacbox](/products/flacbox) oba imaju **glazbeni vizualizator** preko cijelog zaslona koji slika pokretne, šarene vizuale u ritmu vaše glazbe. Otvorite ga iz **Now Playing** reproduktora (**⋯ Više > Vizualizacija**) ili iz **Postavke > Vizualizacija**, zatim odaberite preset ili **Auto** i dodirnite **Pokreni vizualizaciju**. Na zaslonu vizualizatora, dodirnite jednom da prikažete ili sakrijete kontrole i koristite strelice **Prethodni** i **Sljedeći** za promjenu izgleda. Koristi dobro poznati **Milkdrop (projectM)** motor s **500 preseta**, prikazuje s **OpenGL** i radi na **iPhoneu, iPadu i Macu**. Koraci su isti u obje aplikacije. Potpuni koraci su u nastavku.
+**Kratki odgovor:** [Evermusic](/products/evermusic) i [Flacbox](/products/flacbox) oba imaju **glazbeni vizualizator** preko cijelog zaslona koji slika pokretne, šarene vizuale u ritmu vaše glazbe. Otvorite ga iz **Now Playing** reproduktora (**⋯ Više > Vizualizacija**) ili iz **Postavke > Vizualizacija**, zatim odaberite preset ili **Auto** i dodirnite **Pokrenuti vizualizaciju**. Na zaslonu vizualizatora, dodirnite jednom da prikažete ili sakrijete kontrole i koristite strelice **Prethodni** i **Sljedeći** za promjenu izgleda. Koristi dobro poznati **Milkdrop (projectM)** motor s **500 preseta**, prikazuje s **OpenGL** i radi na **iPhoneu, iPadu i Macu**. Koraci su isti u obje aplikacije. Potpuni koraci su u nastavku.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Glazbeni vizualizator: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -45,7 +45,7 @@ Birač preseta je jednostavan popis gdje birate kako vizualizator započinje:
 - **Auto** sjedi na vrhu popisa. Odaberite ga da pustite aplikaciju da sama miješa presete, mijenjajući na novi svakih **30 sekundi** s glatkim **crossfadeom**. Ovo je najlakši način da uživate u predstavi bez diranja ičega.
 - **Bilo koji imenovani preset** (popis je sortiran po nazivu) pokreće vizualizator na tom točnom izgledu. Preset koji ste zadnji koristili pamti se i ističe, pa ga je lako ponovno pronaći.
 
-Nakon što napravite izbor, dodirnite **Pokreni vizualizaciju** i predstava preko cijelog zaslona počinje. Kako aplikacija kaže: *«Odaberite preset da započnete s njim, ili koristite Auto način rada koji miješa presete, prebacujući svakih 30 sekundi s glatkim crossfadeom.»*
+Nakon što napravite izbor, dodirnite **Pokrenuti vizualizaciju** i predstava preko cijelog zaslona počinje. Kako aplikacija kaže: *«Odaberite preset da započnete s njim, ili koristite Auto način rada koji miješa presete, prebacujući svakih 30 sekundi s glatkim crossfadeom.»*
 
 ## Kontrole na zaslonu vizualizatora
 
@@ -63,7 +63,7 @@ Zaslon također **ostaje budan** dok je vizualizator uključen, tako da se neće
 
 Imate dva laka načina da promijenite izgled:
 
-1. **Ručno.** Dodirnite zaslon da prikažete kontrole, zatim koristite strelice **Prethodni** i **Sljedeći** da se krećete kroz presete jedan po jedan. Naslov i brojač na vrhu ažuriraju se kako idete, a aplikacija pamti zadnji preset na kojem ste stali za sljedeći put.
+1. **Ručno.** Dodirnite zaslon da prikažete kontrole, zatim koristite strelice **Prethodno** i **Sljedeće** da se krećete kroz presete jedan po jedan. Naslov i brojač na vrhu ažuriraju se kako idete, a aplikacija pamti zadnji preset na kojem ste stali za sljedeći put.
 2. **Automatski.** Pokrenite vizualizator u **Auto** načinu rada (iz birača preseta). Aplikacija zatim za vas miješa presete, prebacujući svakih **30 sekundi** s nježnim crossfadeom, tako da se predstava stalno mijenja sama.
 
 ## iPhone, iPad i Mac

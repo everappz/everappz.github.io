@@ -1,5 +1,5 @@
 ---
-title: "Kuinka käyttää äänitehosteita ja DSP:tä Flacboxissa: kompressori, Freeverb, ristisyöttö, kaiku, äänenvoimakkuuden normalisointi ja paljon muuta"
+title: "Kuinka käyttää äänitehosteita ja DSP:tä Flacboxissa: Compressor, Freeverb, Crossfeed, Echo, äänenvoimakkuuden normalisointi ja paljon muuta"
 date: 2026-07-24
 description: "Täydellinen opas Flacboxin äänentoistoon iPhonella, iPadilla ja Macilla. Opi, miten BASS-moottori toimii, mitä lisäformaatteja se toistaa (mukaan lukien MOD- ja trackermusiikki sekä DSD) ja mitä tarkalleen jokainen tehoste, jokainen liukusäädin ja jokainen esiasetus tekee äänellesi, sekä 10-kaistainen taajuuskorjain ja mukautettu DSP-ketju."
 keywords: ["Flacbox äänitehosteet", "Flacbox esiasetukset selitettynä", "Flacbox BASS-moottori", "BASS-äänikirjasto iOS", "MOD-musiikkisoitin iPhone", "trackermusiikkisoitin iOS", "toista MOD XM IT S3M iPhone", "DSD-soitin iOS", "FLAC-soitin iPhone", "häviötön musiikkisoitin iOS", "Flacbox taajuuskorjaimen esiasetukset", "10-kaistainen taajuuskorjain iPhone", "äänenvoimakkuuden normalisointi iPhone", "EBU R128 iOS", "äänekkyyden normalisointi musiikkisoitin", "ristisyöttö kuulokkeet iOS", "bs2b ristisyöttö", "kompressorin esiasetukset musiikkisoitin", "freeverb kaiku iOS", "kaiku viive musiikkisoitin", "DSP-ketju musiikkisoitin", "basson korostus iPhone", "kuinka lisätä tehosteita musiikkiin Flacbox", "parhaat taajuuskorjaimen asetukset iPhone"]
@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Lyhyt vastaus:** Flacboxissa valitset yhden **toistomoottorin** kohdasta **Asetukset > Äänisoitin**: **Standard** (Applen järjestelmämoottori), **Universal** (FFmpeg-moottori) tai **Sound FX** (**BASS™-moottori**). Valitsemasi moottori määrää, mitkä tiedostomuodot toistuvat, joten valinnalla on väliä. **Sound FX** -moottori toistaa lisäformaatteja, jotka useimmat iPhone-sovellukset ohittavat (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus sekä vanha **MOD- ja trackermusiikki** kuten MOD, XM, IT ja S3M), ja se on ainoa moottori, joka käyttää äänityökaluja: **10-kaistainen taajuuskorjain**, **äänenvoimakkuuden normalisointi**, **kompressori**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **kaiku**, **Chorus**, **säröytys**, **kierto**, **ristisyöttö** ja itse rakennettava **DSP-ketju**. Jotta voisit siis käyttää tämän oppaan tehosteita, aseta toistomoottoriksi ensin **Sound FX**. Jokaisella työkalulla on valmiit **esiasetukset**. Avaa ne kohdasta **Asetukset > Äänisoitin** (Äänitehosteet, Äänen taajuuskorjain, Signaalinkäsittely), tai napauta soittimen **⋯ (Lisää)** -painiketta ja valitse **Äänitehosteet**. Mikään täällä tekemäsi ei koskaan muuta tiedostojasi.
+**Lyhyt vastaus:** Flacboxissa valitset yhden **toistomoottorin** kohdasta **Asetukset > Äänisoitin > Yleinen**: **Vakio** (Applen järjestelmämoottori), **Yleinen** (FFmpeg-moottori) tai **Äänitehosteet** (**BASS™-moottori**). Valitsemasi moottori määrää, mitkä tiedostomuodot toistuvat, joten valinnalla on väliä. **Äänitehosteet** -moottori toistaa lisäformaatteja, jotka useimmat iPhone-sovellukset ohittavat (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus sekä vanha **MOD- ja trackermusiikki** kuten MOD, XM, IT ja S3M), ja se on ainoa moottori, joka käyttää äänitehosteita ja DSP-ketjua: **Äänenvoimakkuuden normalisointi**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** ja itse rakennettava **DSP-ketju**. Jotta voisit siis käyttää tämän oppaan tehosteita, aseta toistomoottoriksi ensin **Äänitehosteet**. **10-kaistainen taajuuskorjain** toimii kaikilla moottoreilla. Jokaisella työkalulla on valmiit **esiasetukset**. Avaa ne kohdasta **Asetukset > Äänisoitin** (Äänitehosteet, Äänentaajuuskorjain, Signaalinkäsittely), tai napauta soittimen **⋯ (Lisää)** -painiketta ja valitse **Äänitehosteet**. Mikään täällä tekemäsi ei koskaan muuta tiedostojasi.
 
 > Alla olevat liukusäätimien ja esiasetusten selitykset ovat samat lyhyet kuvaukset, jotka Flacbox näyttää sinulle sovelluksen sisällä, täydennettynä pienellä lisätaustalla, jotta saat kokonaiskuvan ennen napautusta.
 
@@ -21,25 +21,25 @@ Jokainen työkalu toimii samalla tavalla:
 
 1. **Kytke se päälle.** Jokaisella tehosteella on oma päälle/pois-kytkin. Ne ovat kaikki alussa pois päältä. Voit kytkeä päälle niin monta kuin haluat samanaikaisesti.
 2. **Valitse esiasetus.** Esiasetus on valmis asetus. Napauta yhtä, ja ääni muuttuu heti. Tässä oppaassa luetellaan, mitä **jokainen** esiasetus tekee.
-3. **Hienosäädä (valinnainen).** Avaa liukusäätimet säätääksesi käsin. Sillä hetkellä kun liikutat liukusäädintä, tehoste näyttää **Manual**, jotta tiedät poistuneesi esiasetuksesta. Jokaisella liukusäätimellä on nollauspainike.
+3. **Hienosäädä (valinnainen).** Avaa liukusäätimet säätääksesi käsin. Sillä hetkellä kun liikutat liukusäädintä, tehoste näyttää **Manuaalinen**, jotta tiedät poistuneesi esiasetuksesta. Jokaisella liukusäätimellä on nollauspainike.
 
 Mitään ei tallenneta tiedostoihisi. Nämä ovat reaaliaikaisia tehosteita. Kytke tehoste pois päältä, ja alkuperäinen äänesi palaa heti.
 
-## Valitse toistomoottori (Sound FX sisältää tehosteet)
+## Valitse toistomoottori (Äänitehosteet-moottori sisältää tehosteet)
 
-Flacbox ei sekoita moottoreita keskenään. Valitset **yhden** kohdasta **Asetukset > Äänisoitin > Toistomoottori**, ja valitsemasi moottori määrää, mitkä tiedostomuodot voit toistaa ja ovatko tehosteet käytettävissä. Vaihtoehtoja on kolme, ja ne näkyvät sovelluksessa näillä tarkoilla nimillä:
+Flacbox ei sekoita moottoreita keskenään. Valitset **yhden** kohdasta **Asetukset > Äänisoitin > Yleinen > Toistomoottori**, ja valitsemasi moottori määrää, mitkä tiedostomuodot voit toistaa ja ovatko tehosteet käytettävissä. Vaihtoehtoja on kolme, ja ne näkyvät sovelluksessa näillä tarkoilla nimillä:
 
-1. **Standard.** Applen sisäänrakennettu järjestelmämoottori. Käyttää laitteistopurkua alhaisempaan akun kulutukseen.
-2. **Universal.** FFmpeg-moottori, joka avaa erittäin laajan valikoiman formaatteja.
-3. **Sound FX.** **BASS™-moottori**. Se toistaa häviöttömät ja korkearesoluutioiset tiedostot täydellä tarkkuudella, lisää moduuli- (tracker-) musiikin ja käyttää tämän oppaan jokaista tehostetta, 10-kaistaista taajuuskorjainta ja DSP-ketjua.
+1. **Vakio.** Applen sisäänrakennettu järjestelmämoottori. Käyttää laitteistopurkua alhaisempaan akun kulutukseen.
+2. **Yleinen.** FFmpeg-moottori, joka avaa erittäin laajan valikoiman formaatteja.
+3. **Äänitehosteet.** **BASS™-moottori**. Se toistaa häviöttömät ja korkearesoluutioiset tiedostot täydellä tarkkuudella, lisää moduuli- (tracker-) musiikin ja käyttää tämän oppaan jokaista tehostetta ja DSP-ketjua.
 
-Koska jokainen moottori tukee omaa formaattijoukkoaan, toistettavissa olevat tiedostot vaihtelevat valitsemasi moottorin mukaan. Vielä tärkeämpää on, että tehosteet, taajuuskorjain ja DSP-ketju toimivat **vain** **Sound FX** -moottorilla, joten valitse se ensin, jos haluat käyttää niitä.
+Koska jokainen moottori tukee omaa formaattijoukkoaan, toistettavissa olevat tiedostot vaihtelevat valitsemasi moottorin mukaan. Vielä tärkeämpää on, että tehosteet ja DSP-ketju toimivat **vain** **Äänitehosteet** -moottorilla, joten valitse se ensin, jos haluat käyttää niitä. Taajuuskorjain toimii kaikilla kolmella moottorilla.
 
-Sound FX perustuu **BASS™**-kirjastoon, ammattitason äänikirjastoon Un4seen Developmentsilta. Voit lukea siitä lisää sen kotisivulta osoitteessa [un4seen.com](https://www.un4seen.com/).
+Äänitehosteet-moottori perustuu **BASS™**-kirjastoon, ammattitason äänikirjastoon Un4seen Developmentsilta. Voit lukea siitä lisää sen kotisivulta osoitteessa [un4seen.com](https://www.un4seen.com/).
 
-## Musiikkiformaatit: mitä Sound FX (BASS™) -moottori lisää (mukaan lukien MOD- ja trackermusiikki)
+## Musiikkiformaatit: mitä Äänitehosteet (BASS™) -moottori lisää (mukaan lukien MOD- ja trackermusiikki)
 
-Kun **Sound FX (BASS™)** -moottori on valittuna, Flacbox toistaa alla olevat erikoisformaatit tavallisten päälle. Kaikkein erikoisin on **moduulimusiikki**, jota kutsutaan myös **trackermusiikiksi**. Moduulitiedosto ei ole tavallinen nauhoitus. Se sisältää pieniä soitinääniä sekä «partituurin», joka kertoo, miten niitä soitetaan, ja Flacbox rakentaa kappaleen uudelleen reaaliajassa tuosta partituurista, sillä tavalla kuin nämä tiedostot oli tarkoitettu toistettaviksi. Tavalliset soittimet eivät osaa tätä.
+Kun **Äänitehosteet (BASS™)** -moottori on valittuna, Flacbox toistaa alla olevat erikoisformaatit tavallisten päälle. Kaikkein erikoisin on **moduulimusiikki**, jota kutsutaan myös **trackermusiikiksi**. Moduulitiedosto ei ole tavallinen nauhoitus. Se sisältää pieniä soitinääniä sekä «partituurin», joka kertoo, miten niitä soitetaan, ja Flacbox rakentaa kappaleen uudelleen reaaliajassa tuosta partituurista, sillä tavalla kuin nämä tiedostot oli tarkoitettu toistettaviksi. Tavalliset soittimet eivät osaa tätä.
 
 | Musiikin tyyppi | Formaatit | Hyvä tietää |
 |---|---|---|
@@ -49,19 +49,19 @@ Kun **Sound FX (BASS™)** -moottori on valittuna, Flacbox toistaa alla olevat e
 | **Korkearesoluutioinen DSD** | DSF, DFF | Toistuu tavallisella laitteistolla käyttäen DSD over PCM -menetelmää. |
 | **Moderni häviöllinen** | Opus, Ogg Vorbis, MP3 | Tavalliset suoratoisto- ja lataustyypit. |
 
-Sound FX -moottori toistaa myös yleiset Apple-formaatit (AAC, ALAC, M4A, WAV, AIFF) ja suoratoistot, joten tehosteet ja taajuuskorjain toimivat myös niissä.
+Äänitehosteet-moottori toistaa myös yleiset Apple-formaatit (AAC, ALAC, M4A, WAV, AIFF) ja suoratoistot, joten tehosteet ja taajuuskorjain toimivat myös niissä.
 
 **Miksi tästä on hyötyä sinulle:** jos sinulla on sekoitus FLAC-albumeja, korkearesoluutioisia DSD-tiedostoja ja kansiollinen vanhoja MOD- tai XM-trackerkappaleita, Flacbox toistaa ne kaikki, ja taajuuskorjain sekä tehosteet toimivat jokaisessa niistä.
 
 ## Kolme valikkoa, joita käytät
 
-Flacbox pitää äänityökalunsa kolmessa paikassa, kaikki äänisoittimen asetusten sisällä. Varmista ensin, että **toistomoottoriksi** on asetettu **Sound FX** (Asetukset > Äänisoitin > Toistomoottori), koska tehosteet, taajuuskorjain ja DSP-ketju ovat käytettävissä vain tuolla moottorilla.
+Flacbox pitää äänityökalunsa kolmessa paikassa, kaikki äänisoittimen asetusten sisällä. Varmista ensin, että **toistomoottoriksi** on asetettu **Äänitehosteet** (Asetukset > Äänisoitin > Yleinen > Toistomoottori), koska tehosteet ja DSP-ketju ovat käytettävissä vain tuolla moottorilla (taajuuskorjain toimii millä tahansa moottorilla).
 
 - **Äänitehosteet** (tehostetelakka): avaa soitin, napauta **⋯ (Lisää)**, napauta **Äänitehosteet**. Tai mene kohtaan **Asetukset > Äänisoitin > Äänitehosteet**.
-- **Äänen taajuuskorjain** (10 kaistaa ja esiasetukset): **Asetukset > Äänisoitin > Äänen taajuuskorjain**.
+- **Äänentaajuuskorjain** (10 kaistaa ja esiasetukset): **Asetukset > Äänisoitin > Äänentaajuuskorjain**.
 - **Signaalinkäsittely** (oma DSP-ketjusi): **Asetukset > Äänisoitin > Signaalinkäsittely**.
 
-Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskurin koon** kohdassa **Asetukset > Äänisoitin**.
+Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskurin koon** kohdassa **Asetukset > Äänisoitin > Yleinen**.
 
 ## 10-kaistainen taajuuskorjain
 
@@ -120,7 +120,7 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Strong** | Aggressiivinen sovitus, joka työntää hiljaisia kappaleita ylös lujasti. Paras sekakirjastoille, joissa on suuria tasoeroja. |
 | **Night** | Hiljaisempi kokonaistavoite, joka silti nostaa pehmeitä kohtia, jotta myöhäisillan kuuntelu pysyy tasaisena ja matalana. |
 
-## Kompressori (tasoita kovat ja hiljaiset osat)
+## Compressor (tasoita kovat ja hiljaiset osat)
 
 **Mitä se tekee:** Yhdessä kappaleessa hiljaiset osat voivat olla liian pehmeitä ja kovat osat liian kovia. Tämä tuo ne lähemmäs toisiaan, joten koko kappale on helppo kuulla, jopa autossa tai meluisassa paikassa. Se kääntää lempeästi kovimmat hetket alas ja nostaa pehmeämmät, joten et enää tavoittele äänenvoimakkuutta yhden kappaleen aikana. Tämä eroaa äänenvoimakkuuden normalisoinnista: kompressori tasoittaa asioita **yhden** kappaleen **sisällä**, kun taas äänenvoimakkuuden normalisointi sovittaa äänekkyyttä kappaleiden **välillä**. Nämä kaksi toimivat hyvin yhdessä. Aloita esiasetuksesta ja avaa liukusäätimet vain, jos haluat lisää hallintaa.
 
@@ -192,8 +192,8 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 
 | Esiasetus | Mitä se tekee |
 |---|---|
-| **Classic** | Tasapainoinen, klassinen wah-pyyhkäisy. Hyvä lähtökohta funkille ja rockille. |
-| **Slow** | Hidas, leveä pyyhkäisy, joka ajautuu lempeästi ylös ja alas. Loistava padeille ja pitkille nuoteille. |
+| **Classic Wah** | Tasapainoinen, klassinen wah-pyyhkäisy. Hyvä lähtökohta funkille ja rockille. |
+| **Slow Sweep** | Hidas, leveä pyyhkäisy, joka ajautuu lempeästi ylös ja alas. Loistava padeille ja pitkille nuoteille. |
 | **Funky** | Nopea, napakka pyyhkäisy runsaalla liikkeellä. Lisää rytmistä puraisua kitaroihin ja syntetisaattoreihin. |
 | **Deep** | Syvä, leveä pyyhkäisy, joka alkaa matalasta taajuudesta. Suuri ja dramaattinen. |
 | **Subtle** | Lempeä, huomaamaton liike. Lisää luonnetta hallitsematta ääntä. |
@@ -247,7 +247,7 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Fast** | Nopea, kimalteleva pyyhkäisy runsaalla liikkeellä ja energialla. |
 | **Wide** | Hidas, leveä pyyhkäisy pitkällä viiveellä. Rehevä ja tilava. |
 
-## Kaiku (toistot)
+## Echo (toistot)
 
 **Mitä se tekee:** Toistaa äänen häipyvinä kaikuina tilan ja syvyyden tunnun luomiseksi. Valitse esiasetus tai aseta itse märkä sekoitus, takaisinkytkentä ja viive. Se on kuin huutaisit kanjonissa: ääni palaa kerran tai useammin lyhyen tauon jälkeen. Yksittäinen lyhyt toisto lisää täyteläisyyttä ja retrotunnun, kun taas pidemmät toistot suuremmalla takaisinkytkennällä luovat tilavia, laahaavia häntiä. Ping Pong -esiasetus pomppauttaa toistoja vasemman ja oikean korvasi välillä, mikä on hauskaa kuulokkeilla. Pidä märkä sekoitus maltillisena, jotta kaiut tukevat musiikkia peittämisen sijaan.
 
@@ -267,7 +267,7 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Room** | Lyhyt, luonnollinen kaiku, kuin pieni huone. Lisää tilaa tahraamatta ääntä. |
 | **Tape** | Lämpimät, keskipitkät toistot, jotka häipyvät vähitellen, kuin vanha nauhaviive. |
 | **Dub** | Pitkät, raskaat toistot vahvalla takaisinkytkennällä. Suuri, dub-henkinen ja tilava. |
-| **Ping Pong** | Kaiut pomppaavat vasemman ja oikean kaiuttimen välillä leveään stereotehosteeseen. |
+| **Ping-Pong** | Kaiut pomppaavat vasemman ja oikean kaiuttimen välillä leveään stereotehosteeseen. |
 | **Long** | Hitaat, väljästi sijoitetut toistot, jotka laahaavat kauas äänen taakse. |
 
 ## Chorus (paksumpi, leveämpi ääni)
@@ -292,9 +292,9 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Ensemble** | Täysi, kerrostunut kimallus, joka saa yhden soittimen kuulostamaan usealta. |
 | **Vibrato** | Täysin märkä nopealla tahdilla, huojuvaan vibratoon hienovaraisen choruksen sijaan. |
 | **Wide** | Hidas, leveä kimallus, joka avaa stereokuvan. Tilava ja unenomainen. |
-| **Twelve-String** | Kirkas, resonoiva kimallus, joka muistuttaa kaksitoistakielistä kitaraa. |
+| **12-String** | Kirkas, resonoiva kimallus, joka muistuttaa kaksitoistakielistä kitaraa. |
 
-## Säröytys (rosoa ja särmää)
+## Distortion (rosoa ja särmää)
 
 **Mitä se tekee:** Lisää rosoa ja särmää ylikuormittamalla ääntä. Valitse esiasetus tai aseta itse ajo, lähtö ja sävy. Se karhentaa ääntä tarkoituksella, lämpimästä, rosoisesta särmästä rikkinäiseen, fuzz-sävyyn. Se on luova, hauskuuden vuoksi tehty tehoste eikä tapa parantaa laatua, joten käytä sitä pieninä määrinä. Se on hauska elektronisissa, rock- ja kokeellisissa kappaleissa. Laske lähtöä (Output), jos raskas esiasetus tulee liian kovaksi.
 
@@ -318,9 +318,9 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Fuzz** | Paksu, kylläinen fuzz. Raskas ja täynnä yläsäveliä. |
 | **Metal** | Tiukka, keskialueeseen keskittyvä korkean vahvistuksen sävy aggressiivisiin, raskaisiin ääniin. |
 | **Screamer** | Keskialueeseen korostettu overdrive, joka lävistää, kuin putkiscreamer. |
-| **LoFi** | Murskattu, kapeakaistainen säröytys rosoiseen lo-fi-luonteeseen. |
+| **Lo-Fi** | Murskattu, kapeakaistainen säröytys rosoiseen lo-fi-luonteeseen. |
 
-## Kierto (pyörivä stereo)
+## Rotate (pyörivä stereo)
 
 **Mitä se tekee:** Pyörittää ääntä stereokentän ympäri pyörivään, pyörteilevään tehosteeseen. Valitse esiasetus tai aseta itse nopeus. Se liikuttaa ääntä hitaasti vasemman ja oikean kanavasi ympäri, hieman kuin pyörivä kaiutin, mikä lisää pyörteilevän, hypnoottisen tunnun. Hitaat asetukset ovat lempeitä ja leveitä, kun taas nopeat asetukset ovat huimaavia ja ilmeisiä. Se on stereotehoste, joten se on huomattavin kuulokkeilla tai hyvin sijoitetuilla kaiuttimilla.
 
@@ -341,13 +341,13 @@ Voit myös asettaa **lähdön näytteenottotaajuuden**, **kanavat** ja **puskuri
 | **Reverse** | Keskinopea pyöriminen vastakkaiseen suuntaan. |
 | **Whirl** | Erittäin nopea pyöre. Voimakas ja hämmentävä. |
 
-## Ristisyöttö (luonnollinen ääni kuulokkeilla)
+## Crossfeed (luonnollinen ääni kuulokkeilla)
 
 Kaiuttimilla kumpikin korvasi kuulee sekä vasemman että oikean kaiuttimen, vain hieman eri aikoina ja voimakkuuksilla. Kuulokkeilla tuo luonnollinen sekoittuminen on poissa: vasen korvasi kuulee vain vasemman kanavan ja oikea korvasi vain oikean. Tämä «superstereo» voi saada musiikin tuntumaan siltä, kuin se olisi jakautunut pääsi sisään, ja kovasti panoroidut nauhoitukset, joissa soitin istuu kokonaan yhdellä puolella, voivat tuntua epäluonnollisilta tai väsyttäviltä pitkillä kuunteluilla.
 
-Ristisyöttö korjaa tämän sekoittamalla pienen, suodatetun määrän kutakin kanavaa toiseen, pienellä viiveellä ja lempeällä korkeiden taajuuksien vaimennuksella. Tämä on lähellä sitä, miten ääni oikeista kaiuttimista saavuttaa molemmat korvasi, mukaan lukien tapa, jolla pääsi hieman varjostaa kauempaa korvaa. Tuloksena on luonnollisempi, kaiuttimenkaltainen kuva, joka istuu hieman edessäsi pääsi sisällä olemisen sijaan, ja se vähentää kuunteluväsymystä pitkillä istunnoilla. Flacbox käyttää tunnettua **bs2b (Bauer stereophonic-to-binaural)** -menetelmää, arvostettua avoimen lähdekoodin ristisyöttöä, jota monet audiofiilisoittimet käyttävät. Voit lukea algoritmista [bs2b-projektisivulta](https://bs2b.sourceforge.net/).
+Crossfeed korjaa tämän sekoittamalla pienen, suodatetun määrän kutakin kanavaa toiseen, pienellä viiveellä ja lempeällä korkeiden taajuuksien vaimennuksella. Tämä on lähellä sitä, miten ääni oikeista kaiuttimista saavuttaa molemmat korvasi, mukaan lukien tapa, jolla pääsi hieman varjostaa kauempaa korvaa. Tuloksena on luonnollisempi, kaiuttimenkaltainen kuva, joka istuu hieman edessäsi pääsi sisällä olemisen sijaan, ja se vähentää kuunteluväsymystä pitkillä istunnoilla. Flacbox käyttää tunnettua **bs2b (Bauer stereophonic-to-binaural)** -menetelmää, arvostettua avoimen lähdekoodin crossfeediä, jota monet audiofiilisoittimet käyttävät. Voit lukea algoritmista [bs2b-projektisivulta](https://bs2b.sourceforge.net/).
 
-**Cutoff** hallitsee, kuinka lämpimältä sekoitus kuulostaa, ja **Feed level** hallitsee, kuinka vahva se on. Esiasetukset kattavat klassiset bs2b-tasot, tuskin havaittavasta kosketuksesta lujaan, kaiuttimenkaltaiseen sekoitukseen. Ristisyöttö on kuulokkeiden tehoste, joten jätä se pois päältä, kun kuuntelet kaiuttimilla.
+**Cutoff** hallitsee, kuinka lämpimältä sekoitus kuulostaa, ja **Feed level** hallitsee, kuinka vahva se on. Esiasetukset kattavat klassiset bs2b-tasot, tuskin havaittavasta kosketuksesta lujaan, kaiuttimenkaltaiseen sekoitukseen. Crossfeed on kuulokkeiden tehoste, joten jätä se pois päältä, kun kuuntelet kaiuttimilla.
 
 **Liukusäätimet:**
 
@@ -360,12 +360,12 @@ Ristisyöttö korjaa tämän sekoittamalla pienen, suodatetun määrän kutakin 
 
 | Esiasetus | Mitä se tekee |
 |---|---|
-| **Subtle** | Tuskin havaittava ristisyöttö rentoon kuunteluun. Pehmentää kovasti panoroitua stereoa muuttamatta sävytasapainoa. |
+| **Subtle** | Tuskin havaittava crossfeed rentoon kuunteluun. Pehmentää kovasti panoroitua stereoa muuttamatta sävytasapainoa. |
 | **Chu Moy** | Klassinen yleiskäyttöinen oletus. Tasapainoinen ja kevyesti lämmin, se toimii lähes millä tahansa materiaalilla. Aloita tästä. |
 | **Strong** | Vahvempi vuoto kovemmin panoroiduille miksauksille. Ilmeisempi stereon kaventuminen. |
 | **Jan Meier** | Suosittu kuulokeharrastajien keskuudessa. Leveämpi syöttö, kaiuttimenkaltaisempi esitys, pieni basson nosto. |
 | **Speaker-like** | Viritetty luonnollisimpaan kaiutintyyliseen toistoon kuulokkeilla. |
-| **Vintage Stereo** | Aggressiivinen ristisyöttö, joka on viritetty 1960- ja 1970-lukujen miksauksille kovasti panoroiduilla rummuilla ja lauluäänillä. |
+| **Vintage Stereo** | Aggressiivinen crossfeed, joka on viritetty 1960- ja 1970-lukujen miksauksille kovasti panoroiduilla rummuilla ja lauluäänillä. |
 
 ## Signaalinkäsittely: rakenna oma DSP-ketjusi
 
@@ -373,7 +373,7 @@ Valmiiden tehosteiden lisäksi Flacbox antaa sinun rakentaa oman ketjusi kohdass
 
 **Järjestyksellä on väliä**: suodatin ennen säröytystä kuulostaa erilaiselta kuin sama suodatin sen jälkeen. Voit myös kohdistaa koko ketjun kohteeseen **Kaikki kanavat**, **Vasen kanava** tai **Oikea kanava**.
 
-Alla on jokainen lohko sovelluksen omalla tekstillä kutakin liukusäädintä ja kutakin esiasetusta varten.
+Alla ovat käytetyimmät lohkot sovelluksen omalla tekstillä kutakin liukusäädintä ja kutakin esiasetusta varten. Sovelluksessa on muutama lohko enemmän kuin tässä oppaassa käsitellään.
 
 ### Gain (tason säätö)
 
@@ -447,14 +447,14 @@ Nostaa tai laskee tasoa yhdessä kohdassa ketjua.
 
 | Esiasetus | Mitä se tekee |
 |---|---|
-| **Mains Hum 60** | Poistaa 60 Hz:n sähköhuminan (Pohjois-Amerikan verkkovirta). Neutraali lähtökohta. |
-| **Mains Hum 50** | Poistaa 50 Hz:n sähköhuminan (Euroopan ja muun verkkovirta). |
+| **Hum 60 Hz** | Poistaa 60 Hz:n sähköhuminan (Pohjois-Amerikan verkkovirta). Neutraali lähtökohta. |
+| **Hum 50 Hz** | Poistaa 50 Hz:n sähköhuminan (Euroopan ja muun verkkovirta). |
 | **Rumble** | Leikkaa matalataajuisen jyrinän tai resonanssin ohentamatta koko pohjaa. |
 | **Mud** | Kaivaa ala-keskialueen samennuksen puhtaampaan, selkeämpään ääneen. |
 | **Boxy** | Poistaa laatikkomaisen keskialueen töräyksen. |
 | **Harsh** | Kesyttää karkean, lävistävän piikin ylä-keskitaajuuksissa. |
 
-### Peaking (parametrinen EQ-kaista)
+### Parametric EQ (peaking-kaista)
 
 | Säädin | Mitä se tekee | Alue (oletus) |
 |---|---|---|
@@ -528,12 +528,12 @@ Nostaa tai laskee tasoa yhdessä kohdassa ketjua.
 | Säädin | Mitä se tekee | Alue (oletus) |
 |---|---|---|
 | **Bit depth** | Asettaa, kuinka monta bittiä kuvaa kutakin näytettä. Vähemmän bittejä tarkoittaa karkeampia askeleita ja enemmän kvantisointikohinaa, rouskuvaan, rosoiseen digitaaliseen ääneen. | 1 – 16 bittiä (16) |
-| **Sample rate** | Alinäytteistää äänen. Sadalla prosentilla taajuus on koskematon; laske sitä pitääksesi kutakin näytettä pidempään, tylsistäen diskantteja ja lisäten karkean, laskostuneen särmän. | 1% – 100% (100%) |
+| **Näytteenottotaajuus** | Alinäytteistää äänen. Sadalla prosentilla taajuus on koskematon; laske sitä pitääksesi kutakin näytettä pidempään, tylsistäen diskantteja ja lisäten karkean, laskostuneen särmän. | 1% – 100% (100%) |
 
 | Esiasetus | Mitä se tekee |
 |---|---|
 | **Vintage** | Hienovarainen laadun pudotus, kuin varhainen digitaalinen sampleri. |
-| **LoFi** | Klassinen 8-bittinen, puolinopeuksinen lo-fi. Rakeinen ja retro. |
+| **Lo-Fi** | Klassinen 8-bittinen, puolinopeuksinen lo-fi. Rakeinen ja retro. |
 | **Crunch** | Raskaampi murskaus kuuluvalla rouskuvalla särmällä. |
 | **Gritty** | Karkea ja rosoinen. Tasojen väliset askeleet ovat ilmeisiä. |
 | **Destroy** | Äärimmäinen vähennys. Karkea, rikkinäinen, tuskin tunnistettava. |
@@ -572,7 +572,7 @@ Nostaa tai laskee tasoa yhdessä kohdassa ketjua.
 
 | Säädin | Mitä se tekee | Alue (oletus) |
 |---|---|---|
-| **Time** | Asettaa tauon ennen kutakin kaikua. Lyhyet ajat antavat tiiviin slapbackin; pidemmät ajat välittävät toistot kauemmas toisistaan. | 0.01 – 2 s (0.25) |
+| **Aika** | Asettaa tauon ennen kutakin kaikua. Lyhyet ajat antavat tiiviin slapbackin; pidemmät ajat välittävät toistot kauemmas toisistaan. | 0.01 – 2 s (0.25) |
 | **Feedback** | Asettaa, kuinka paljon kutakin kaikua kytketään takaisin. Matalat arvot antavat yksittäisen toiston; korkeammat arvot rakentavat pitkän, laahaavan kaikusarjan. | 0 – 0.95 (0.4) |
 | **Mix** | Sekoittaa kaiut alkuperäiseen. Nollalla prosentilla kuulet vain kuivan signaalin; sadalla prosentilla vain kaiut. | 0% – 100% (0%) |
 
@@ -602,11 +602,11 @@ Nostaa tai laskee tasoa yhdessä kohdassa ketjua.
 
 ## Kuinka kaikki toimii konepellin alla (yksinkertainen versio)
 
-- **Moottorit:** valitset yhden kohdasta Asetukset > Äänisoitin > Toistomoottori: **Standard** (järjestelmä), **Universal** (FFmpeg) tai **Sound FX** (**BASS™-moottori** [Un4seen Developmentsilta](https://www.un4seen.com/)). Valitsemasi moottori määrää, mitkä formaatit toistuvat, ja tehosteet, taajuuskorjain sekä DSP-ketju toimivat vain Sound FX -moottorissa.
+- **Moottorit:** valitset yhden kohdasta Asetukset > Äänisoitin > Yleinen > Toistomoottori: **Vakio** (järjestelmä), **Yleinen** (FFmpeg) tai **Äänitehosteet** (**BASS™-moottori** [Un4seen Developmentsilta](https://www.un4seen.com/)). Valitsemasi moottori määrää, mitkä formaatit toistuvat, ja tehosteet sekä DSP-ketju toimivat vain Äänitehosteet -moottorissa. Taajuuskorjain toimii kaikissa moottoreissa.
 - **Formaatit:** BASS™-moottori lisää FLAC:n, DSD:n, WavPackin, APE:n, Musepackin, TrueAudion, Opuksen ja moduuli- (tracker-) musiikin järjestelmä- ja FFmpeg-formaattien päälle.
-- **Tehosteet:** taajuuskorjain, kompressori ja useimmat tehosteet käyttävät BASS™-tehostelisäosia. Freeverb on Freeverb-kaiku. Chorus, Flanger ja säröytys käyttävät klassisia DirectX-tyylisiä tehosteita omine säätimineen.
+- **Tehosteet:** taajuuskorjain, kompressori ja useimmat tehosteet käyttävät BASS™-tehostelisäosia. Freeverb on Freeverb-kaiku. Chorus, Flanger ja Distortion käyttävät klassisia DirectX-tyylisiä tehosteita omine säätimineen.
 - **Äänenvoimakkuuden normalisointi:** reaaliaikainen **EBU R128** -äänekkyyden tasaaja (lähetys- ja suoratoistokäytössä käytetty äänekkyysstandardi).
-- **Ristisyöttö:** **bs2b (Bauer)** -ristisyöttö, ajettuna BASS™-moottorin sisällä.
+- **Crossfeed:** **bs2b (Bauer)** -crossfeed, ajettuna BASS™-moottorin sisällä.
 - **DSP-ketju:** mukautetut lohkosi, sovellettuna tarkalleen asettamassasi järjestyksessä, kaikilla kanavilla tai vain yhdellä puolella.
 - **Lähtö:** voit asettaa näytteenottotaajuuden, kanavamäärän ja puskurin koon vastaamaan laitteitasi.
 
@@ -622,43 +622,43 @@ Koska kaikki tämä ajetaan reaaliajassa musiikin soidessa, tehosteet:
 **Jokapäiväinen kuuntelu**
 
 - **Enemmän bassoa, puhtaasti:** Taajuuskorjain > Bass Booster, ja laske sitten esivahvistinta 1–2 dB. Tai lisää DSP Low Shelf Bass Boostilla.
-- **Tasainen äänenvoimakkuus sekasoittolistalla:** Äänenvoimakkuuden normalisointi > Standard, plus Kompressori > Soft.
-- **Lempeä yleiskiillotus:** Kompressori > Transparent, plus Äänenvoimakkuuden normalisointi > Light.
-- **Selkeämmät lauluäänet:** Taajuuskorjain > Vocal Booster, tai DSP Peaking -lohko Vocal Boostilla.
+- **Tasainen äänenvoimakkuus sekasoittolistalla:** Äänenvoimakkuuden normalisointi > Standard, plus Compressor > Soft.
+- **Lempeä yleiskiillotus:** Compressor > Transparent, plus Äänenvoimakkuuden normalisointi > Light.
+- **Selkeämmät lauluäänet:** Taajuuskorjain > Vocal Booster, tai DSP Parametric EQ -lohko Vocal Boostilla.
 - **Täyteläisempi ääni pienillä puhelimen kaiuttimilla:** Taajuuskorjain > Small Speakers.
 
 **Kuulokkeet**
 
-- **Miellyttävämpi, vähemmän väsyttävä kuulokkeilla:** Ristisyöttö > Chu Moy tai Jan Meier.
-- **Leveämpi ääni kuulokkeilla:** DSP Stereo Width > Wide, plus Ristisyöttö > Chu Moy.
-- **Korjaa kovasti panoroidut 1960- ja 1970-lukujen levyt:** Ristisyöttö > Vintage Stereo.
-- **Hieman ilmaa ja tilaa:** Freeverb > Ambience, pidettynä matalana, plus Ristisyöttö > Subtle.
+- **Miellyttävämpi, vähemmän väsyttävä kuulokkeilla:** Crossfeed > Chu Moy tai Jan Meier.
+- **Leveämpi ääni kuulokkeilla:** DSP Stereo Width > Wide, plus Crossfeed > Chu Moy.
+- **Korjaa kovasti panoroidut 1960- ja 1970-lukujen levyt:** Crossfeed > Vintage Stereo.
+- **Hieman ilmaa ja tilaa:** Freeverb > Ambience, pidettynä matalana, plus Crossfeed > Subtle.
 
 **Hiljaiset hetket ja puheääni**
 
-- **Myöhäisillan hiljainen kuuntelu:** Äänenvoimakkuuden normalisointi > Night, plus Kompressori > Late Night.
-- **Podcastit ja äänikirjat:** Kompressori > Voice / Podcast, plus Taajuuskorjain > Spoken Word.
-- **Kovin, tasaisin ääni meluisassa autossa:** Äänenvoimakkuuden normalisointi > Strong, plus Kompressori > Heavy.
+- **Myöhäisillan hiljainen kuuntelu:** Äänenvoimakkuuden normalisointi > Night, plus Compressor > Late Night.
+- **Podcastit ja äänikirjat:** Compressor > Voice / Podcast, plus Taajuuskorjain > Spoken Word.
+- **Kovin, tasaisin ääni meluisassa autossa:** Äänenvoimakkuuden normalisointi > Strong, plus Compressor > Heavy.
 
 **Ongelmien korjaaminen**
 
-- **Kesytä karkea, kirkas nauhoitus:** Taajuuskorjain > Treble Reducer, tai DSP Peaking -lohko Tame Harshilla.
-- **Poista sähköhumina:** DSP-ketju > Notch > Mains Hum 60 (tai Mains Hum 50 Euroopassa).
+- **Kesytä karkea, kirkas nauhoitus:** Taajuuskorjain > Treble Reducer, tai DSP Parametric EQ -lohko Tame Harshilla.
+- **Poista sähköhumina:** DSP-ketju > Notch > Hum 60 Hz (tai Hum 50 Hz Euroopassa).
 - **Tiukempi, puhtaampi basso:** DSP High Pass > Tighten, leikataksesi jyrisevän matalan pään.
-- **Vähemmän jyrinää bassopainotteisessa miksauksessa:** DSP Low Shelf > Trim Bass, tai Peaking > De-Boom.
+- **Vähemmän jyrinää bassopainotteisessa miksauksessa:** DSP Low Shelf > Trim Bass, tai Parametric EQ > De-Boom.
 
 **Luova ja hauska**
 
 - **Lämmin, tilava tuntu:** Freeverb > Hall, pidettynä matalana.
-- **Unenomaiset, tilavat kitarat:** Chorus > Wide, plus Kaiku > Long.
-- **Retro lo-fi:** DSP-ketju > Bit Crusher (LoFi) Soft Clipiin (Warm).
+- **Unenomaiset, tilavat kitarat:** Chorus > Wide, plus Echo > Long.
+- **Retro lo-fi:** DSP-ketju > Bit Crusher (Lo-Fi) Soft Clipiin (Warm).
 - **Funkahtavaa liikettä elektronisiin kappaleisiin:** Auto Wah > Funky, tai Phaser > Fast.
 - **Klassinen suihkukoneen pyyhkäisy:** Flanger > Jet.
 
 ## UKK
 
 {{% ls-details title="Mitä äänimoottoria Flacbox käyttää?" closed="true" %}}
-Valitset yhden toistomoottorin kohdasta Asetukset > Äänisoitin: Standard (Applen järjestelmämoottori), Universal (FFmpeg-moottori) tai Sound FX (BASS™-moottori Un4seen Developmentsilta, un4seen.com). Valitsemasi moottori määrää, mitkä tiedostomuodot toistuvat. Sound FX on se, joka toistaa lisäformaatteja kuten FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus sekä MOD- tai trackermusiikkia, ja se on ainoa moottori, joka tarjoaa reaaliaikaiset tehosteet, 10-kaistaisen taajuuskorjaimen ja DSP-ketjun. Käyttääksesi tehosteita, aseta toistomoottoriksi Sound FX.
+Valitset yhden toistomoottorin kohdasta Asetukset > Äänisoitin > Yleinen: Vakio (Applen järjestelmämoottori), Yleinen (FFmpeg-moottori) tai Äänitehosteet (BASS™-moottori Un4seen Developmentsilta, un4seen.com). Valitsemasi moottori määrää, mitkä tiedostomuodot toistuvat. Äänitehosteet on se, joka toistaa lisäformaatteja kuten FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus sekä MOD- tai trackermusiikkia, ja se on ainoa moottori, joka tarjoaa reaaliaikaiset tehosteet ja DSP-ketjun. 10-kaistainen taajuuskorjain toimii kaikilla moottoreilla. Käyttääksesi tehosteita, aseta toistomoottoriksi Äänitehosteet.
 {{% /ls-details %}}
 
 {{% ls-details title="Voiko Flacbox toistaa MOD-, XM-, IT- ja muuta tracker- tai moduulimusiikkia?" closed="true" %}}
@@ -670,11 +670,11 @@ Kyllä. Flacbox toistaa DSD-tiedostoja (DSF ja DFF) BASS™-moottorin kautta kä
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä äänitehosteita Flacboxissa on?" closed="true" %}}
-10-kaistainen taajuuskorjain, äänenvoimakkuuden normalisointi, kompressori, Freeverb, Auto Wah, Phaser, Flanger, kaiku, Chorus, säröytys, kierto ja ristisyöttö, sekä itse rakennettava DSP-ketju suodattimilla, hyllyillä, vahvistuksella, soft clipillä, bit crusherilla, ring modulatorilla, tremololla, viiveellä ja stereoleveydellä. Jokainen on erillinen ja voidaan yhdistää muihin.
+10-kaistainen taajuuskorjain, äänenvoimakkuuden normalisointi, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate ja Crossfeed, sekä itse rakennettava DSP-ketju suodattimilla, hyllyillä, vahvistuksella, soft clipillä, bit crusherilla, ring modulatorilla, tremololla, viiveellä ja stereoleveydellä. Jokainen on erillinen ja voidaan yhdistää muihin.
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä on esiasetus?" closed="true" %}}
-Esiasetus on valmis asetus tehosteelle. Sen sijaan, että liikuttaisit liukusäätimiä itse, napautat esiasetusta ja ääni muuttuu vastaamaan. Jokaisella Flacboxin tehosteella on useita esiasetuksia, ja tässä oppaassa luetellaan, mitä kukin tekee. Jos liikutat liukusäädintä esiasetuksen valinnan jälkeen, tehoste näyttää «Manual» kertoakseen, että se käyttää nyt omia arvojasi.
+Esiasetus on valmis asetus tehosteelle. Sen sijaan, että liikuttaisit liukusäätimiä itse, napautat esiasetusta ja ääni muuttuu vastaamaan. Jokaisella Flacboxin tehosteella on useita esiasetuksia, ja tässä oppaassa luetellaan, mitä kukin tekee. Jos liikutat liukusäädintä esiasetuksen valinnan jälkeen, tehoste näyttää «Manuaalinen» kertoakseen, että se käyttää nyt omia arvojasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka avaan äänitehosteet Flacboxissa?" closed="true" %}}
@@ -682,7 +682,7 @@ Avaa Nyt soi -soitin, napauta ⋯ (Lisää) -painiketta ja valitse Äänitehoste
 {{% /ls-details %}}
 
 {{% ls-details title="Missä taajuuskorjain on, ja mitkä ovat parhaat asetukset?" closed="true" %}}
-Mene kohtaan Asetukset > Äänisoitin > Äänen taajuuskorjain. Siinä on 10 kaistaa 32 Hz:stä 16 kHz:iin, jokainen väliltä -12 ja +12 dB, sekä -24 – +24 dB esivahvistin ja 22 esiasetusta. Enemmän bassoa: käytä Bass Boosteria. Selkeämmät äänet: käytä Vocal Boosteria tai Popia. Kirkkaampi ääni: käytä Treble Boosteria. Säädä sitten yksittäisiä kaistoja maun mukaan.
+Mene kohtaan Asetukset > Äänisoitin > Äänentaajuuskorjain. Siinä on 10 kaistaa 32 Hz:stä 16 kHz:iin, jokainen väliltä -12 ja +12 dB, sekä -24 – +24 dB esivahvistin ja 22 esiasetusta. Enemmän bassoa: käytä Bass Boosteria. Selkeämmät äänet: käytä Vocal Boosteria tai Popia. Kirkkaampi ääni: käytä Treble Boosteria. Säädä sitten yksittäisiä kaistoja maun mukaan.
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka korostan bassoa Flacboxissa?" closed="true" %}}
@@ -697,8 +697,8 @@ Rock ja Electronic lisäävät energiaa vahvoilla matalilla ja diskanteilla. Aco
 Se saa jokaisen kappaleen soimaan suunnilleen samalla äänekkyydellä. Se mittaa todellisen äänekkyyden käyttäen EBU R128 -standardia (LUFS-yksikössä, kuten suoratoistopalvelut) ja säätää jokaisen kappaleen kohti tavoitettasi max-boost-rajalla. Toisin kuin ReplayGain, se ei tarvitse tunnisteita tiedostoihisi ja toimii missä tahansa lähteessä, reaaliajassa, muuttamatta ääntä. Esiasetukset: Light, Standard, Strong ja Night.
 {{% /ls-details %}}
 
-{{% ls-details title="Mikä on ristisyöttö, ja pitäisikö minun käyttää sitä?" closed="true" %}}
-Ristisyöttö sekoittaa hieman vasenta ja oikeaa kanavaa yhteen, jotta kuulokkeet tuntuvat enemmän oikeilta kaiuttimilta ja vähemmän siltä, että ääni on jumissa pääsi sisällä. Se on vain kuulokkeille, joten kytke se pois kaiuttimilta. Flacbox käyttää bs2b (Bauer) -menetelmää esiasetuksilla kuten Chu Moy ja Jan Meier.
+{{% ls-details title="Mikä on Crossfeed, ja pitäisikö minun käyttää sitä?" closed="true" %}}
+Crossfeed sekoittaa hieman vasenta ja oikeaa kanavaa yhteen, jotta kuulokkeet tuntuvat enemmän oikeilta kaiuttimilta ja vähemmän siltä, että ääni on jumissa pääsi sisällä. Se on vain kuulokkeille, joten kytke se pois kaiuttimilta. Flacbox käyttää bs2b (Bauer) -menetelmää esiasetuksilla kuten Chu Moy ja Jan Meier.
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä on kompressorin ja äänenvoimakkuuden normalisoinnin ero?" closed="true" %}}
@@ -718,14 +718,14 @@ Ei. Kaikki sovelletaan reaaliajassa musiikin soidessa. Tiedostojasi ei koskaan m
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää useampaa kuin yhtä tehostetta samanaikaisesti?" closed="true" %}}
-Kyllä. Jokaisella tehosteella on oma kytkin eikä pääkytkintä ole, joten mikä tahansa yhdistelmä toimii. Esimerkiksi äänenvoimakkuuden normalisointi plus kompressori tasaiseen kuunteluun, tai Freeverb plus ristisyöttö kuulokkeilla, taajuuskorjain päällä.
+Kyllä. Jokaisella tehosteella on oma kytkin eikä pääkytkintä ole, joten mikä tahansa yhdistelmä toimii. Esimerkiksi äänenvoimakkuuden normalisointi plus Compressor tasaiseen kuunteluun, tai Freeverb plus Crossfeed kuulokkeilla, taajuuskorjain päällä.
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi tehosteen säätimet ovat harmaana?" closed="true" %}}
 Tehoste on kytketty pois päältä. Kytke sen kytkin päälle muokkaimen yläreunassa käyttääksesi säätimiä. Jokainen tehoste on oletuksena pois päältä.
 {{% /ls-details %}}
 
-{{% ls-details title="Mitä Manual-merkintä tarkoittaa?" closed="true" %}}
+{{% ls-details title="Mitä Manuaalinen-merkintä tarkoittaa?" closed="true" %}}
 Se tarkoittaa, että liikutit liukusäädintä pois esiasetuksesta, joten tehoste käyttää nyt omia mukautettuja arvojasi nimetyn esiasetuksen sijaan. Jokaisella liukusäätimellä on nollauspainike, ja esiasetuksen valitseminen uudelleen korvaa manuaaliset arvosi.
 {{% /ls-details %}}
 
@@ -738,13 +738,13 @@ Kyllä. Tehosteet ajetaan BASS™-moottorin sisällä, joten ne pätevät paikal
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko muuttaa äänen lähtölaatua?" closed="true" %}}
-Kyllä. Kohdassa Asetukset > Äänisoitin voit asettaa lähdön näytteenottotaajuuden, kanavien määrän ja puskurin koon vastaamaan kuulokkeitasi, kaiuttimiasi tai DAC:tasi.
+Kyllä. Kohdassa Asetukset > Äänisoitin > Yleinen voit asettaa lähdön näytteenottotaajuuden, kanavien määrän ja puskurin koon vastaamaan kuulokkeitasi, kaiuttimiasi tai DAC:tasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä on hyvä aloitusasetus kuulokkeille?" closed="true" %}}
-Kytke päälle äänenvoimakkuuden normalisointi (Standard), lisää kevyt kompressori (Soft), valitse pitämäsi taajuuskorjaimen esiasetus ja kytke päälle ristisyöttö (Chu Moy tai Jan Meier). Jätä kaiku, kaiku ja säröytys pois päältä, ellet halua luovaa ääntä.
+Kytke päälle äänenvoimakkuuden normalisointi (Standard), lisää kevyt Compressor (Soft), valitse pitämäsi taajuuskorjaimen esiasetus ja kytke päälle Crossfeed (Chu Moy tai Jan Meier). Jätä kaiku (Freeverb), Echo ja Distortion pois päältä, ellet halua luovaa ääntä.
 {{% /ls-details %}}
 
 ---
 
-*BASS on Un4seen Developments Ltd:n tavaramerkki. Katso [un4seen.com](https://www.un4seen.com/). Ristisyöttö käyttää bs2b (Bauer stereophonic-to-binaural) -algoritmia; katso [bs2b-projektisivu](https://bs2b.sourceforge.net/).*
+*BASS on Un4seen Developments Ltd:n tavaramerkki. Katso [un4seen.com](https://www.un4seen.com/). Crossfeed käyttää bs2b (Bauer stereophonic-to-binaural) -algoritmia; katso [bs2b-projektisivu](https://bs2b.sourceforge.net/).*

@@ -15,7 +15,7 @@ readingTime: 16
 ---
 
 
-Ayarlar ekranı Evermusic'in kontrol merkezidir. Buradan Premium'a yükseltebilir, ses oynatıcıyı yapılandırabilir, müzik kütüphanenizi yönetebilir, dosya yöneticisini kurabilir, arayüzü özelleştirebilir, widget'ları ve CarPlay'i etkinleştirebilir, verilerinizi yedekleyebilir ve yardım ile yasal bilgilere erişebilirsiniz. Bölümler şu başlıklar altında gruplandırılmıştır: **Satın almalar ve güncellemeler**, uygulama tercihleri, **Yardım** ve **Yasal ve gizlilik**.
+Ayarlar ekranı Evermusic'in kontrol merkezidir. Buradan Premium'a yükseltebilir, ses oynatıcıyı yapılandırabilir, müzik kütüphanenizi yönetebilir, dosya yöneticisini kurabilir, arayüzü özelleştirebilir, widget'ları ve CarPlay'i etkinleştirebilir, verilerinizi yedekleyebilir ve yardım ile yasal bilgilere erişebilirsiniz. Bölümler şu başlıklar altında gruplandırılmıştır: **Satın almalar ve güncellemeler**, uygulama tercihleri, **Yardım** ve **Yasal bilgiler ve gizlilik**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic Ayarlar Ekranı" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
@@ -44,15 +44,11 @@ Paket kimlikleri mavi ve kırmızı arasında farklı olduğundan, mavi uygulama
 
 Ömür boyu satın almalar ve abonelikler, iCloud kullanılarak iOS ve Mac arasında paylaşılır. iOS'ta zaten Premium'a sahipseniz, en son sürümün yüklü olduğundan ve iCloud'un etkin olduğundan emin olun. iOS'ta uygulamayı başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Uygulama ayarlarında **Satın Almaları Geri Yükle** seçeneğine de dokunabilirsiniz. Ardından Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve her iki cihazda da aynı iCloud ve App Store hesabıyla oturum açtığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
+Uygulama ayarlarında **Satın Alımları Geri Yükle** seçeneğine de dokunabilirsiniz. Ardından Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve her iki cihazda da aynı iCloud ve App Store hesabıyla oturum açtığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
 
 ### Yeni Bir Cihazda Satın Almaları Geri Yükleme
 
-Yeni bir cihazda satın alımınızı geri yüklemek için **Satın Almalar → Satın Almaları Geri Yükle** seçeneğini kullanın. Satın almalarınızın listesini göreceksiniz. Herhangi bir şey eksikse, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olduğunu ve iCloud'un etkin olduğunu doğrulayın.
-
-### Premium'u Ücretsiz Deneyin
-
-Bu menüyü kullanarak sınırlı bir süre için Premium sürüme ücretsiz yükseltebilirsiniz. Premium'u geçici olarak açmak için kısa bir reklam izleyin veya uygulamayı arkadaşlarınızla paylaşın.
+Yeni bir cihazda satın alımınızı geri yüklemek için **Satın Almalar → Satın Alımları Geri Yükle** seçeneğini kullanın. Satın almalarınızın listesini göreceksiniz. Herhangi bir şey eksikse, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olduğunu ve iCloud'un etkin olduğunu doğrulayın.
 
 ### Satın Almalar
 
@@ -78,28 +74,28 @@ Bu alt bölüm, genel oynatma kuyruğu, ses çıkışı ve durum kaydetme ayarla
 
 Bir parça oynatmayı bitirdiğinde ses oynatıcının davranışını belirtir:
 
-- **Tümünü Tekrarla** – oynatıcı kuyruğunuzdaki tüm parçaları döngüye alır.
-- **Birini Tekrarla** – yalnızca mevcut parçayı tekrarlar.
-- **Tekrarda Durdur** – mevcut parça bittiğinde oynatmayı duraklatır.
-- **Tekrar Yok** – kuyruğunuzun tekrar etmeden oynatılmasını sağlar.
+- **Tekrarla: Tümü** – oynatıcı kuyruğunuzdaki tüm parçaları döngüye alır.
+- **Tekrarla: Bir** – yalnızca mevcut parçayı tekrarlar.
+- **Tekrarla: Durdur** – mevcut parça bittiğinde oynatmayı duraklatır.
+- **Tekrarla: Devre Dışı Bırakıldı** – kuyruğunuzun tekrar etmeden oynatılmasını sağlar.
 
 #### Karıştırma Modu
 
-Parçaları rastgele sırada oynatır. Bu, kuyruğu gerçekten karıştırır ve parçaları yeni sırayla tek tek oynatır. Kullanılabilir değerler: **Karıştırma kapalı** ve **Karıştırma açık**.
+Parçaları rastgele sırada oynatır. Bu, kuyruğu gerçekten karıştırır ve parçaları yeni sırayla tek tek oynatır. Kullanılabilir değerler: **Karıştır: Devre Dışı Bırakıldı** ve **Karıştır: Etkinleştirildi**.
 
-#### Ses İşlemcisi
+#### Oynatma Altyapısı
 
-Olası değerler: **AVFoundation** ve **CoreAudio**. Varsayılan olarak AVFoundation kullanılır. iOS 17.0–17.6'da AVFoundation ile ilgili bilinen bir sorun nedeniyle, crossfade oynatma ve ses ekolayzerı aynı anda kullanılamaz. Bu iOS sürümlerinde hem crossfade hem de ekolayzerı kullanmak için CoreAudio ses işlemcisine geçin.
+Olası değerler: **Standart** (AVFoundation) ve **Ses Efektleri** (CoreAudio). Varsayılan olarak Standart altyapı kullanılır. Crossfade oynatma, uzamsal ses ve ses tonu algoritması yalnızca Standart ile çalışır. Boşluksuz çalma, ses efektleri, perde düzeltme ile ses çıkış örnekleme hızı ve kanal sayısı yalnızca Ses Efektleri ile çalışır. Crossfade veya boşluksuz çalmayı açtığınızda uygulama, bunu destekleyen altyapıya geçer. Ses ekolayzırı her iki altyapıyla da çalışır; ancak iOS 17.0–17.6 yüklü iPhone ve iPad'de, bilinen bir iOS sorunu nedeniyle crossfade ile birlikte kullanılamaz: birini açmak diğerini kapatır.
 
-AVFoundation kullanırken kesintisiz oynatmayla ilgili sorunlar yaşarsanız, CoreAudio'yu da deneyin. CoreAudio'nun tek sınırlamaları, her sistem ses formatını desteklemediğinden (M4A ve birkaç diğer gibi) bazı radyo istasyonlarının ve belirli ses formatlarının internet akışıdır.
+Ses Efektleri'nin tek sınırlamaları, her sistem ses formatını desteklemediğinden (M4A ve birkaç diğer gibi) bazı radyo istasyonlarının ve belirli ses formatlarının internet akışıdır.
 
 #### Ses Çıkış Örnekleme Hızı
 
-Ses çıkış örnekleme hızını 8 KHz'den 384 KHz'e kadar ayarlayın. Bu seçenek yalnızca CoreAudio işlemcisi seçildiğinde kullanılabilir.
+Ses çıkış örnekleme hızını 8 KHz'den 384 KHz'e kadar ayarlayın. Bu seçenek yalnızca Ses Efektleri oynatma altyapısı seçildiğinde kullanılabilir.
 
 #### Ses Çıkış Kanal Sayısı
 
-Ses çıkış kanal sayısını ayarlayın — **MONO** veya **STEREO**. Bu seçenek yalnızca CoreAudio işlemcisi seçildiğinde kullanılabilir.
+Ses çıkış kanal sayısını ayarlayın — **MONO** veya **STEREO**. Bu seçenek yalnızca Ses Efektleri oynatma altyapısı seçildiğinde kullanılabilir.
 
 #### Ses Perdesi Algoritması
 
@@ -107,7 +103,7 @@ Perde düzeltme için kullanılan algoritmayı seçin. Kullanılabilir değerler
 
 #### Uzamsal Ses
 
-Uzamsal ses, desteklenen kulaklıklar ve hoparlör düzenlemelerinde daha sürükleyici bir ses deneyimi yaratmak için psikoak stik yöntemler kullanır. Olası değerler: **Devre Dışı**, **Mono ve Stereo**, **Çok Kanallı**, **Mono Stereo Çok Kanallı**.
+Uzamsal ses, desteklenen kulaklıklar ve hoparlör düzenlemelerinde daha sürükleyici bir ses deneyimi yaratmak için psikoak stik yöntemler kullanır. Olası değerler: **Devre Dışı Bırakıldı**, **Mono ve Stereo**, **Çok Kanallı**, **Mono, stereo ve çok kanallı**.
 
 #### Ses Çıkış Modu
 
@@ -117,9 +113,9 @@ Yalnızca iOS'ta kullanılabilir. Bu uygulamadan gelen sesin diğer uygulamalarl
 
 Uygulamanın müzik kütüphanenizdeki şarkılar için oynatma konumunu kaydedip geri yüklemesini sağlar.
 
-#### Ses Oynatıcı Durumunu Kaydet
+#### Oynatma Kuyruğunu Kaydet
 
-Uygulamayı kapatmadan önce ses oynatıcı durumunu kaydeder, böylece kaldığınız yerden kolayca devam edebilirsiniz.
+Uygulamayı kapatmadan önce oynatma kuyruğunu kaydeder, böylece kaldığınız yerden kolayca devam edebilirsiniz.
 
 Bu özelliklerin her ikisi de etkinleştirildiğinde, herhangi bir klasör, albüm, sanatçı veya tür açın. Ekranın üstünde son kaydedilen şarkı ve oynatma konumuyla birlikte **Oynatmaya Devam Et** işlemini göreceksiniz. Geri yüklemek için **Oynatmaya Devam Et** seçeneğine dokunun. Tek bir dosya için oynatmayı sürdürmek üzere o dosyaya dokunun.
 
@@ -139,9 +135,9 @@ Ses oynatıcı ekranındaki albüm kapakları için kaydırma stilini seçin.
 
 Ses oynatıcı ekranında ek öğeleri etkinleştirin. **Ses Formatı Bilgisi**, şu an çalınan parçanın teknik bilgilerini kapak resminin üzerinde gösterir; **Ses Seviyesi Kaydırıcısı**, oynatma kontrollerinin altında ses çıkış kaydırıcısını gösterir.
 
-#### Ana Ekran İşlemleri
+#### Ana ekrandaki işlemler
 
-Ana ses oynatıcı ekranında hangi düğmelerin görüneceğini yapılandırın. Kullanılabilir seçenekler şunlardır: Tekrar ve Karıştırma Modu, Sonraki ve Önceki Şarkı, Atlama Süresi, Uyku Zamanlayıcısı, Google Chromecast, AirPlay ve Bluetooth, Ses Ekolayzerı, Arama, Yer İşaretleri, Hız, Yer İşareti Ekle, Favorilere Ekle, Yorumlar ve daha fazlası.
+Ana ses oynatıcı ekranında hangi düğmelerin görüneceğini yapılandırın. Kullanılabilir seçenekler şunlardır: Tekrar ve Karıştırma Modu, Sonraki Parça ve Önceki Parça, Atlama Süresi, Uyku Zamanlayıcısı, Google Chromecast, AirPlay ve Bluetooth, Ses Ekolayzırı, Arama, Yer İşaretleri, Hız, Yer İşareti Ekle, Favorilere Ekle, Şarkı Sözleri ve daha fazlası.
 
 #### Kilit Ekranındaki Oynatma Kontrolleri
 
@@ -165,11 +161,11 @@ Etkinleştirildiğinde, sunucu destekliyorsa şarkıyı yüklemek için doğruda
 
 #### Dosya Yüklemeyi Optimize Et
 
-Etkinleştirildiğinde, sistem AVFoundation ses işlemcisi için şarkı yüklemeyi optimize eder; bu, oynatma kararlılığını artırabilir. Uygulama [burada](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) açıklanan teknolojiyi kullanır.
+Etkinleştirildiğinde, sistem Standart oynatma altyapısı için şarkı yüklemeyi optimize eder; bu, oynatma kararlılığını artırabilir. Uygulama [burada](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) açıklanan teknolojiyi kullanır.
 
-### Ses Ekolayzerı
+### Ses Ekolayzırı
 
-Ses ekolayzerını yapılandırın. Ön ayarlar ve EQ yapılandırmaları hakkında daha fazla bilgiyi [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) okuyabilirsiniz.
+Ses ekolayzırını yapılandırın. Ön ayarlar ve EQ yapılandırmaları hakkında daha fazla bilgiyi [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) okuyabilirsiniz.
 
 ### Cihazlar
 
@@ -181,11 +177,11 @@ Ses oynatıcı oynatma hızını ayarlayın. Daha hassas kontrol için, sağ üs
 
 ### Crossfade Oynatma
 
-Crossfade, şarkıların kesintisiz bir karışımda akmasını sağlar — bir sonraki şarkı, mevcut şarkı bitmeden birkaç saniye önce çalmaya başlar. Crossfade, AirPlay ve Google Chromecast için kullanılamaz. Bu ekranda, mevcut ve bir sonraki şarkının eş zamanlı olarak ne kadar süre çalacağını seçin. Crossfade ve ses ekolayzerını aynı anda kullanırken sorun yaşarsanız, yukarıda açıklandığı gibi ses işlemcisini değiştirin.
+Crossfade, şarkıların kesintisiz bir karışımda akmasını sağlar — bir sonraki şarkı, mevcut şarkı bitmeden birkaç saniye önce çalmaya başlar. Crossfade, AirPlay ve Google Chromecast için kullanılamaz. Bu ekranda, mevcut ve bir sonraki şarkının eş zamanlı olarak ne kadar süre çalacağını seçin. Crossfade yalnızca Standart oynatma altyapısıyla çalışır ve iOS 17.0–17.6'da ses ekolayzırıyla birlikte kullanılamaz (yukarıdaki **Oynatma altyapısı** bölümüne bakın).
 
-### Kesintisiz Oynatma
+### Boşluksuz Çalma
 
-Kesintisiz oynatma, şarkıların arasında herhangi bir kesinti veya sessizlik olmadan çalmasını sağlar. Klasik müzik, canlı kayıtlar ve konsept albümler için mükemmeldir. Kesintisiz oynatmayla ilgili sorun yaşıyorsanız, yukarıda açıklandığı gibi ses işlemcisini değiştirin.
+Boşluksuz çalma, şarkıların arasında herhangi bir kesinti veya sessizlik olmadan çalmasını sağlar. Klasik müzik, canlı kayıtlar ve konsept albümler için mükemmeldir. Boşluksuz çalma yalnızca Ses Efektleri oynatma altyapısıyla çalışır. Açıldığında altyapı Ses Efektleri'ne geçer ve crossfade kapanır.
 
 ### Oynatma Önbelleği
 
@@ -199,57 +195,53 @@ Belirli bir zaman aşımından sonra oynatmayı durdurmak için bir zamanlayıc�
 
 Müzik kütüphanesi ayarları — otomatik senkronizasyon, meta veri okuma, albüm kapağı yükleme, oynatma listeleri, son oynatılanlar ve favoriler — burada yer alır.
 
-### Meta Veri Okuma
+### Meta Veri Taraması
 
 Kütüphaneye parça eklediğinizde, meta veri okuyucu onları arka planda işler ve Sanatçı, Albüm, Tür ve Besteci'ye göre düzenler. Meta verinin ne kadar hızlı okunacağını ayarlayabilirsiniz (daha fazla pil kullanımı karşılığında daha hızlı veri yükleme). Meta veri okuyucuyu tamamen devre dışı bırakabilir ve etiket bilgisi yerine dosya adlarını gösterebilirsiniz.
 
 Meta veri okuyucu yalnızca müzik kütüphanesi veritabanını günceller; bulut hesabınızda veya yerel depolamada saklanan dosyaları değiştirmez. Ses dosyası meta verilerini düzenlemeniz gerekiyorsa, seçenekler menüsündeki ilgili işlem aracılığıyla yerleşik etiket düzenleyiciyi kullanın.
 
-**Arka Planda Meta Veri Okuma** açık olduğunda, okuyucu arka planda çalışmaya devam eder. Uygulama oynatma sırasında çok fazla enerji kullanırsa, iOS uygulamayı askıya alabilir.
+**Arka Planda Tarama** açık olduğunda, okuyucu arka planda çalışmaya devam eder. Uygulama oynatma sırasında çok fazla enerji kullanırsa, iOS uygulamayı askıya alabilir.
 
 Büyük bir müzik koleksiyonunuz varsa, meta veri senkronizasyonunu uygulamanın masaüstü sürümünde gerçekleştirmeniz önerilir. Ardından **Yedekleme ve Geri Yükleme** özelliğini kullanarak senkronize edilmiş müzik kütüphanesini iOS'a aktarabilirsiniz.
 
-**Meta Veri Kodlamasını Normalize Et** etkinleştirildiğinde, uygulama tüm şarkıların meta veri kodlamasını otomatik olarak normalize eder. Bu, ses etiketi kodlamasının bozuk olduğu durumlarda (örneğin Windows PC'de dosya düzenlendikten sonra) sorunları giderir ve parça bilgilerinde yanlış karakterlerin görünmesini önler.
+**Meta Verilerin Kodlamasını Normalleştir** etkinleştirildiğinde, uygulama tüm şarkıların meta veri kodlamasını otomatik olarak normalize eder. Bu, ses etiketi kodlamasının bozuk olduğu durumlarda (örneğin Windows PC'de dosya düzenlendikten sonra) sorunları giderir ve parça bilgilerinde yanlış karakterlerin görünmesini önler.
 
 **Meta Verileri Yeniden Yükle**, müzik kütüphanenizdeki her dosyayı eksik meta veri olarak işaretler ve meta veri okuyucunun her kaydı yenilemesine neden olur.
 
-**Meta Veri Okumayı Başlat**, meta veri okuyucuyu manuel olarak tetikler. İlerleme, işlemin altında gösterilir.
+**Meta Veri Taramasını Başlat**, meta veri okuyucuyu manuel olarak tetikler. İlerleme, işlemin altında gösterilir.
 
-### Çevrimiçi Senkronizasyon
+### Bulut Depolama Taraması
 
-Otomatik çevrimiçi müzik senkronizasyonu, bağlı bulut hizmetlerinden parçaları müzik kütüphanesine otomatik olarak ekler. Etkinleştirmek için müzik kütüphanesi ayarlarını açın ve senkronizasyon klasörlerini seçin.
+Otomatik çevrimiçi müzik senkronizasyonu, bağlı bulut hizmetlerinden parçaları müzik kütüphanesine otomatik olarak ekler. Etkinleştirmek için kütüphane ayarlarında **Bulut Depolama Taraması**'nı açın ve **Bulut Klasörleri**'ni seçin.
 
-Bu seçenek etkinleştirildiğinde, uygulama seçilen klasörleri tarar, desteklenen ses dosyalarını tanımlar ve bunları kütüphanenize ekler. İlgili menü işlemiyle senkronizasyonu başlatın veya durdurun.
+Bu seçenek etkinleştirildiğinde, uygulama seçilen klasörleri tarar, desteklenen ses dosyalarını tanımlar ve bunları kütüphanenize ekler. Senkronizasyonu **Taramayı Başlat** / **Taramayı Durdur** işlemiyle başlatın veya durdurun.
 
-Çevrimiçi senkronizasyon yalnızca uygulama ön planda olduğunda çalışır, bu nedenle büyük bir kütüphaneyi senkronize etmek biraz zaman alabilir. İşleri hızlandırmak için uygulamayı açık tutun, bir güç kaynağına bağlanın ve ayarlarda **Ekran → Her Zaman Etkin** seçeneğini etkinleştirin.
+Çevrimiçi senkronizasyon yalnızca uygulama ön planda olduğunda çalışır, bu nedenle büyük bir kütüphaneyi senkronize etmek biraz zaman alabilir. İşleri hızlandırmak için uygulamayı açık tutun, bir güç kaynağına bağlanın ve ayarlarda **Pencere → Ekran Kilidini Önle** seçeneğini etkinleştirin.
 
 Alternatif olarak, uygulamanın masaüstü sürümünde çevrimiçi senkronizasyonu gerçekleştirin ve **Yedekleme ve Geri Yükleme** kullanarak müzik kütüphanesini iOS'a aktarın.
 
-Ayrıca çevrimiçi senkronizasyonun ne sıklıkla çalışacağını da seçebilirsiniz. Aralığı **Hemen** olarak ayarlamak, uygulamayı her açtığınızda bir senkronizasyon tetikler.
+Ayrıca çevrimiçi senkronizasyonun ne sıklıkla çalışacağını **Tarama Aralığı** ile de seçebilirsiniz. Aralığı **Hemen** olarak ayarlamak, uygulamayı her açtığınızda bir senkronizasyon tetikler.
 
-### Çevrimdışı Senkronizasyon
+### Yerel Depolama Taraması
 
-Çevrimdışı müzik senkronizasyonunu yapılandırın.
+Medya dosyalarını kütüphanenize eklemek için bu uygulamadaki dosyalar ve bu cihazdaki dosyalar dahil yerel depolamayı tarayın.
 
-#### Senkronize Edilmiş Çevrimdışı Klasörler
+#### Yerel Klasör Taraması
 
-Bulut sunucunuzdaki çevrimiçi bir klasörü çevrimdışı kullanılabilir olarak işaretlediğinizde (Daha Fazla İşlem menüsünü kullanarak), burada görünür. Klasör içeriği **Yerel Dosyalar → Çevrimdışı Klasörler** konumuna indirilir. Çevrimiçi klasör değiştiğinde (dosyalar eklendi, kaldırıldı veya güncellendi), uygulama değişiklikleri kontrol eder ve cihazınızdaki yerel kopyayı günceller.
+Desteklenen ses dosyaları için uygulama Belgeler dizinindeki tüm yerel klasörleri taramak üzere **Taramayı Başlat**'a dokunun. Bulunan dosyalar müzik kütüphanesine otomatik olarak eklenir. Bunun ne sıklıkla yapılacağını seçmek için **Yerel Klasörleri Tarama Aralığı**'nı kullanın; **Uygulama Her Açıldığında** seçeneği her başlatmada tarar. Cihazınızda bulunan ancak uygulama Belgeler dizininin dışındaki dosyalar, iOS/macOS güvenlik kısıtlamaları nedeniyle klasörlerini bağlamadığınız sürece (aşağıya bakın) taranamaz.
 
-Bu ekranda, çevrimdışı klasör senkronizasyonunu manuel olarak başlatabilir, çevrimdışı klasörü içerdiği klasörde gösterebilir ve klasör için çevrimdışı modu devre dışı bırakabilirsiniz. Çevrimdışı modu devre dışı bırakmak, cihazınızdaki dosyaların tüm yerel kopyalarını kaldırır.
+#### Harici Klasör Taraması
 
-#### Zaman Aralığı
+Cihazınızda uygulamaya bağladığınız klasörleri tarar. Hangi bağlı klasörlerin taranacağını **Harici Klasörler** altında, ne sıklıkla taranacağını ise **Harici Klasörleri Tarama Aralığı** altında seçin.
 
-Uygulamanın çevrimdışı klasörlerdeki değişiklikleri ne sıklıkla kontrol edeceğini seçin.
-
-#### Yerel Klasör Taramasını Başlat
-
-Desteklenen ses dosyaları için uygulama Belgeler dizinindeki tüm yerel klasörleri tarayın. Bulunan dosyalar müzik kütüphanesine otomatik olarak eklenir. Cihazınızda bulunan ancak uygulama Belgeler dizininin dışındaki dosyalar, iOS/macOS güvenlik kısıtlamaları nedeniyle uygulama bunlara erişemeyeceğinden müzik kütüphanesine manuel olarak eklenmelidir.
+Çevrimdışı klasörler (çevrimdışı kullanılabilir hale getirdiğiniz bulut klasörleri) bu ekranın parçası değildir. Bunları **Dosya Yöneticisi → Senkronize Edilen Çevrimdışı Klasörler** bölümünde yönetin ve ne sıklıkla kontrol edileceklerini **Dosya Yöneticisi → Çevrimdışı Klasörler için Senkronizasyon Aralığı** bölümünde ayarlayın.
 
 **Önemli:** Müzik kütüphanenizi yerel dosyalarınızla güncel tutmak için çevrimdışı müzik senkronizasyonunu periyodik olarak başlatmanız önerilir.
 
 ### Kişiselleştirme
 
-Müzik kütüphanesi ekran stilini yapılandırın. Üç seçenek mevcuttur: **Düz menü**, **Gruplandırılmış menü** ve **Sekmeli menü**. Albüm ayrıntıları ekranında albüm kapaklarını da etkinleştirebilir veya devre dışı bırakabilirsiniz.
+Kütüphane ekran stilini yapılandırın. İki seçenek mevcuttur: **Düz menü** ve **Sekmeli menü**. Albüm ayrıntıları ekranında albüm kapaklarını da etkinleştirebilir veya devre dışı bırakabilirsiniz.
 
 ### Albüm Kapakları
 
@@ -258,7 +250,7 @@ Uygulamanın albüm kapak resimlerini nasıl yükleyip sakladığını seçin.
 - **Ağ türü** — kapak indirmeleri için **Wi-Fi** veya **Wi-Fi ve Hücresel Veri** seçin.
 - **Çevrimiçi Dosyalar için Albüm Kapaklarını Yükle** — etkinleştirildiğinde, bulut depolamada saklanan dosyalar için gömülü albüm kapakları yüklenir. Bu, ek ağ verisi kullanabilir.
 - **Klasörde Ara** — etkinleştirildiğinde, bir parçanın gömülü kapağı yoksa uygulama aynı klasördeki JPEG veya PNG görüntüleri arar ve bunları albüm kapağı olarak kullanır.
-- **Kapak Kalitesi** — cihazınızda saklanan albüm kapaklarının kalitesini seçin.
+- **Kalite** — cihazınızda saklanan albüm kapaklarının kalitesini seçin.
 - **Klasörde Göster** — albüm kapaklarının önbelleğe alındığı klasörü açın, böylece onları yönetebilir veya yedekleyebilirsiniz.
 - **Tümünü Sil** — depolamayı boşaltmak ve uygulamayı talep üzerine yeniden yüklemeye zorlamak için önbelleğe alınan albüm kapaklarını silin.
 
@@ -271,18 +263,18 @@ Aynı şarkıyı bir oynatma listesine iki kez ekleme seçeneğini etkinleştiri
 Son çalınan şarkılar listenizi yönetin.
 
 - **Listeyi Sil** — son çalınan şarkıların tüm listesini silin.
-- **Liste Boyutunu Değiştir** — listede görünen öğe sayısını ayarlayın.
-- **Şarkı Listesini Dışa Aktar** — son çalınan şarkılar listenizi M3U, CSV veya TXT olarak dışa aktarın. Ayrıntılı talimatlar [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) mevcuttur.
+- **Listede Bulunan Öğe Sayısı** — listede görünen öğe sayısını ayarlayın.
+- **Listeyi Dışa Aktar** — son çalınan şarkılar listenizi M3U, CSV veya TXT olarak dışa aktarın. Ayrıntılı talimatlar [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) mevcuttur.
 
 ### Favoriler
 
 Favori şarkılar listenizi yönetin.
 
-- **Eş Zamanlı Düzenleme** — etkinleştirildiğinde, bir şarkıyı favorilere eklemek onu hem müzik kütüphanesine hem de dosyalar bölümüne aynı anda ekler.
+- **Eşzamanlı Düzenleme** — etkinleştirildiğinde, bir şarkıyı favorilere eklemek onu hem müzik kütüphanesine hem de dosyalar bölümüne aynı anda ekler.
 - **Listeyi Sil** — favori şarkıların tüm listesini silin.
-- **Şarkı Listesini Dışa Aktar** — Son Oynatılanlar gibi, favorileri M3U, CSV veya TXT olarak dışa aktarın.
+- **Listeyi Dışa Aktar** — Son Oynatılanlar gibi, favorileri M3U, CSV veya TXT olarak dışa aktarın.
 
-### Müzik Kütüphanesini Sil
+### Kütüphaneyi Sil
 
 Müzik kütüphanesi veritabanını silin. Depolamadaki müzik dosyalarınıza dokunulmaz.
 
@@ -294,11 +286,11 @@ Uygulama verilerinizi korumak istiyorsanız şifre koruma ekranını etkinleşti
 
 Dosya Yöneticisi bölümü, dosyaların nasıl aktarıldığını, depolandığını ve önizlendiğini kontrol eder.
 
-### Dosya Aktarımları
+### Dosya Aktarımları için Ağ Türü
 
 Dosyaları cihazınıza indirmek için ağ tercihinizi seçin.
 
-### Maksimum Paralel Görev Sayısı
+### Paralel Dosya Aktarımı Sınırı
 
 Paralel indirme iş parçacığı sayısını ayarlayın. Daha yüksek bir sayı indirmeleri hızlandırır ancak daha fazla pil gerektirir.
 
@@ -314,15 +306,15 @@ Uygulama arka plandayken indirmelere izin verin. Arka plan aktarımları çok fa
 
 Varsayılan indirmeler dizinini seçin veya uygulamanın her seferinde sormasını sağlayın.
 
-### Senkronize Edilmiş Çevrimdışı Klasörler
+### Senkronize Edilen Çevrimdışı Klasörler
 
-Seçili klasörler için çevrimdışı senkronizasyonu yönetin. Çevrimdışı senkronizasyonu etkinleştirmek için bir klasörün yanındaki üç nokta düğmesine dokunun ve **Çevrimdışı Kullanılabilir Modu** seçin. Bulut klasörüne eklenen yeni dosyalar cihazınıza otomatik olarak indirilir. Çevrimdışı modlar hakkında daha fazla bilgiyi [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) okuyun.
+Seçili klasörler için çevrimdışı senkronizasyonu yönetin. Çevrimdışı senkronizasyonu etkinleştirmek için bir klasörün yanındaki üç nokta düğmesine dokunun ve **Çevrimdışı Modu Etkinleştir**'i seçin. Klasör içeriği **Yerel Dosyalar → Çevrimdışı Klasörler** konumuna indirilir ve bulut klasörüne eklenen yeni dosyalar cihazınıza otomatik olarak indirilir. Bu ekranda çevrimdışı klasör senkronizasyonunu manuel olarak başlatabilir, çevrimdışı klasörü içerdiği klasörde gösterebilir ve klasör için çevrimdışı modu devre dışı bırakabilirsiniz. Çevrimdışı modu devre dışı bırakmak, cihazınızdaki dosyaların tüm yerel kopyalarını kaldırır. Çevrimdışı modlar hakkında daha fazla bilgiyi [burada](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) okuyun.
 
-### Zaman Aralığı
+### Çevrimdışı Klasörler için Senkronizasyon Aralığı
 
 Çevrimdışı klasörlerin ne sıklıkla senkronize edileceğini seçin. **Hemen**, uygulamayı her açtığınızda bir senkronizasyon tetikler.
 
-### Tam Dosya Adlarını Göster
+### Tüm Dosya Adı Uzantılarını Göster
 
 Dosya yöneticisinde uzantılar dahil tam dosya adlarını gösterin.
 
@@ -330,17 +322,17 @@ Dosya yöneticisinde uzantılar dahil tam dosya adlarını gösterin.
 
 Bağlı bulut hizmetleri için salt okunur moda geçmek ve yanlışlıkla silmeleri önlemek için çevrimiçi dosya düzenlemeyi devre dışı bırakın. Bu işlem, dosya düzenleme işlemlerini kullanıcı arayüzünden kaldırır.
 
-### Açarken Dosyaları Kopyala
+### Bu Uygulamada Harici Dosyaları Açtığınızda
 
 Uygulamanın diğer uygulamalardan içe aktarılan dosyaları nasıl işleyeceğini belirtin.
 
-### Dosyalar için Küçük Resimler
+### Küçük Resim Depolama
 
 Depolama alanını boşaltmak için oluşturulan dosya küçük resimlerini yönetin ve silin.
 
-### Geçici Dosyaları Sil
+### Geçici Dosyalar
 
-Depolama alanını geri kazanmak için uygulamanın önbellek klasörünü temizleyin.
+Depolama alanını geri kazanmak üzere uygulamanın önbellek klasörünü temizlemek için **Tümünü Sil**'e dokunun.
 
 ## Ses Etiket Düzenleyici
 
@@ -354,11 +346,11 @@ Bir albüm kapağı ses etiketlerine kaydedilirken kullanılan ölçeklendirme y
 
 Etkinleştirildiğinde, uygulama düzenlemeyi bitirdikten sonra bulut sunucusundaki dosyanın meta verilerini otomatik olarak günceller.
 
-### Çevrimiçi Düzenledikten Sonra Dosyayı Sil
+### Çevrimiçi Dosyaları Düzenle
 
 Uygulamanın, bulut sunucusundaki çevrimiçi bir dosyanın düzenlenmesini bitirdikten sonra indirilen kopyayı silip silmeyeceğini seçin.
 
-### Ana Ekran Düğmeleri
+### Ana Ekrandaki Düğmeler
 
 Ses etiket düzenleyicisinin ana ekranında hangi düğmelerin görüneceğini seçin.
 
@@ -376,11 +368,11 @@ CarPlay ayarlarını buradan değiştirin. Bu menü ayrıca CarPlay arayüzünü
 
 Tüm CarPlay ekranları için sıralama seçeneklerini yapılandırın.
 
-### İçerik Yükleme Limiti
+### Sayfa Başına Öğe Sayısı
 
 Uygulamanın CarPlay ekranında sayfalama kullanıp kullanmadığını seçin. Sayfalama, sınırlı bellekli cihazlarda ve büyük kütüphanelerde menülerin duyarlı kalmasını sağlar.
 
-### Menü Simgeleri Gradyan Rengi
+### Renk Şeması
 
 CarPlay ana ekranı için renk şemasını seçin.
 
@@ -388,9 +380,9 @@ CarPlay ana ekranı için renk şemasını seçin.
 
 Büyük kütüphanelerde yükleme hızını optimize etmek ve bellek kullanımını azaltmak için CarPlay ekranındaki görüntüleri devre dışı bırakın.
 
-### Bağlanırken Oynatmayı Durdur
+### Cihaz Bağlandığında Sürdür
 
-Cihazınızı CarPlay'e bağladığınızda ani yüksek ses çıkmasını önlemek için bunu etkinleştirin.
+Bu seçenek artık **Ses Oynatıcı → Genel** bölümündedir. Varsayılan olarak kapalıdır: oynatma CarPlay, kulaklık veya başka bir ses cihazının bağlantısı kesildiği için duraklatıldıysa, cihaz bağlandığında otomatik olarak yeniden başlamaz; bu da ani yüksek sesi önler. Oynatmanın otomatik olarak sürdürülmesini istiyorsanız bunu açın.
 
 ## Wi-Fi Sürücüsü
 
@@ -416,7 +408,7 @@ Uygulamanın arka plan stilini değiştirin. Şu anda tek seçenek, şu anda ça
 
 Öğelerin listelerde nasıl görüntüleneceğini ayarlayın. Küçük ekranlarda kullanışlıdır — uygulamanın içeriğe göre satır yüksekliğini otomatik olarak ayarlamasına izin verebilir veya metne daha fazla alan vermek için liste hücrelerinde daha küçük simgeler gösterebilirsiniz.
 
-### İçerik Yükleme Limiti
+### Sayfa Başına Öğe Sayısı
 
 Varsayılan olarak uygulama içerik yüklemeyi hızlandırmak için sayfalama kullanır. Her şeyi aynı anda yüklemek için sayfalamanın devre dışı bırakabilirsiniz.
 
@@ -424,13 +416,13 @@ Varsayılan olarak uygulama içerik yüklemeyi hızlandırmak için sayfalama ku
 
 **Yerel Dosyalar** bölümünün sunum stilini değiştirin.
 
-### Müzik Kütüphanesi Ekran Stili
+### Kütüphane Ekran Stili
 
-**Müzik Kütüphanesi** ekranının görünümünü özelleştirin.
+**Kütüphane** ekranının görünümünü **Kütüphane → Kişiselleştirme** bölümünden özelleştirin.
 
 ### Ses Oynatıcı Ekran Stili
 
-**Ses Oynatıcı** ekranının görünümünü yapılandırın.
+**Ses Oynatıcı** ekranının görünümünü **Ses Oynatıcı → Kişiselleştirme** bölümünden yapılandırın.
 
 ### Bağlam Menüsü Stili
 
@@ -438,11 +430,11 @@ Daha Fazla İşlem düğmesine dokunduğunuzda gösterilen bağlam menüsünün 
 
 ## Pencere
 
-Mac ve Catalyst'te kullanılabilir. Varsayılan boyut ve başlangıçtaki davranış gibi pencereyle ilgili tercihleri yapılandırın.
+Pencereyle ilgili tercihleri yapılandırın. iPad ve Mac'te **Yeni Pencere**, birden fazla görünümde yan yana çalışabilmeniz için ek bir uygulama penceresi açar. iPhone ve iPad'de bu ekran ayrıca **Ekran Kilidini Önle** seçeneğini de içerir (aşağıya bakın).
 
-## Ekran
+## Ekran Kilidini Önle
 
-Uygulamayı kullanırken ekranın etkin kalıp kalmaması gerektiğini seçin. Büyük kütüphaneler taranırken veya uzun süreli etiket düzenleme çalışmaları yapılırken kullanışlıdır.
+iPhone ve iPad'de **Pencere** altında bulunur. Uygulamayı kullanırken ekranın etkin kalıp kalmaması gerektiğini seçin. Büyük kütüphaneler taranırken veya uzun süreli etiket düzenleme çalışmaları yapılırken kullanışlıdır.
 
 ## Erişilebilirlik
 
@@ -466,7 +458,7 @@ Yeni bir cihazda uygulama verilerini geri yüklemek için, yedek dosyasını ba�
 
 Burada ayrıntılı adım adım bir kılavuzumuz var: [Evermusic'te Müzik Kütüphanenizi Cihazlar Arasında Nasıl Aktarırsınız: Adım Adım Kılavuz](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Yardım
+## Kullanıcı Kılavuzu
 
 Uygulamayı etkili bir şekilde kullanma konusunda yardım ve rehberlik için uygulama kılavuzunu açın.
 
@@ -482,7 +474,7 @@ Geri bildiriminiz mi var veya yardıma mı ihtiyacınız var? Geri bildiriminizi
 
 Uygulamayı arkadaşlarınızla paylaşarak tanıtmaya yardımcı olun.
 
-## Daha Fazla Uygulama Keşfet
+## Daha Fazla Uygulama Edinin
 
 Everappz'ın diğer uygulamalarını keşfedin.
 

@@ -44,21 +44,21 @@ Nee. Everdisk heeft geen account en geen internetverbinding nodig. Het werkt vol
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe begin ik met delen?" closed="true" %}}
-Open het tabblad **Delen**, tik op **Wat delen** en kies je bestanden, foto's en/of muziek, en tik dan op de grote knop **Start**. In het gedeelte **Hoe verbinden** verschijnen dan de exacte adressen die andere apparaten gebruiken om te verbinden. Tik op **Stop** om alles weer offline te halen.
+Open het tabblad **Delen**, tik op **Wat te delen** en kies je bestanden, foto's en/of muziek, en tik dan op de grote knop **Start**. In het gedeelte **Hoe verbinden** verschijnen dan de exacte adressen die andere apparaten gebruiken om te verbinden. Tik op **Stop** om alles weer offline te halen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat kan ik delen?" closed="true" %}}
 Drie soorten inhoud, in elke combinatie:<br><br>
 
 - **Bestanden en mappen** - de Documenten-map van de app (standaard gedeeld), plus mappen of losse bestanden die je toevoegt met **Map toevoegen** en **Bestand toevoegen**.<br>
-- **Foto's en video's** - je hele fotobibliotheek met **Toegang tot hele fotobibliotheek toestaan**, of alleen geselecteerde items met **Foto's toevoegen**.<br>
-- **Muziek** - je hele muziekbibliotheek met **Toegang tot hele muziekbibliotheek toestaan**, of geselecteerde nummers met **Nummers toevoegen**.<br><br>
+- **Foto's en video's** - je hele fotobibliotheek met **Toegang tot volledige fotobibliotheek toestaan**, of alleen geselecteerde items met **Foto's toevoegen**.<br>
+- **Muziek** - je hele muziekbibliotheek met **Toegang tot volledige muziekbibliotheek toestaan**, of geselecteerde nummers met **Nummers toevoegen**.<br><br>
 
 Je moet minstens één ding selecteren voordat het delen kan beginnen. Beveiligde (DRM) en alleen-in-de-cloud-nummers kunnen niet worden gedeeld.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe deel ik foto's met mijn computer?" closed="true" %}}
-1. Op het scherm **Delen** open je **Wat delen -> Foto's en video's** en zet je **Toegang tot hele fotobibliotheek toestaan** aan (of voeg specifieke foto's toe).<br>
+1. Op het scherm **Delen** open je **Wat te delen -> Foto's en video's** en zet je **Toegang tot volledige fotobibliotheek toestaan** aan (of voeg specifieke foto's toe).<br>
 2. Tik op **Start**.<br>
 3. Op de computer open je ofwel het **Browser**-adres in een webbrowser en download je, of verbind je met het adres **Computer (WebDAV)** vanuit Finder (Mac) of Verkenner (Windows) en sleep je de foto's over.<br><br>
 
@@ -75,11 +75,11 @@ Als een oudere tv een video niet afspeelt, verlaag je de kwaliteit in **Instelli
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe luister ik naar mijn muziek?" closed="true" %}}
-Zet **Toegang tot hele muziekbibliotheek toestaan** aan (of voeg nummers toe) onder **Wat delen**, en tik dan op **Start**. Je kunt je muziek daarna afspelen vanuit de webbrowser van een ander apparaat (er is een ingebouwde speler met een wachtrij, shuffle en herhalen), vanaf een DLNA-tv, of in Everdisk zelf via de modus **Documenten -> Muziek**. Muziek wordt altijd gedeeld in zijn originele kwaliteit.
+Zet **Toegang tot volledige muziekbibliotheek toestaan** aan (of voeg nummers toe) onder **Wat te delen**, en tik dan op **Start**. Je kunt je muziek daarna afspelen vanuit de webbrowser van een ander apparaat (er is een ingebouwde speler met een wachtrij, shuffle en herhalen), vanaf een DLNA-tv, of in Everdisk zelf via de modus **Documenten -> Muziek**. Muziek wordt altijd gedeeld in zijn originele kwaliteit.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bekijk ik films in Everdisk?" closed="true" %}}
-Tik op een video - in je Documenten, een gekoppelde map of een server op het tabblad Apparaten - en die speelt **schermvullend** via de ingebouwde systeemspeler, met standaardbediening waaronder **AirPlay**, **Picture in Picture** en **afspeelsnelheid**. Audio speelt in een **miniplayer** die onder in de app blijft met een wachtrij, shuffle en herhalen.
+Tik op een video - in je Documenten, een gekoppelde map of een server op het tabblad Apparaten - en die speelt **schermvullend** via de ingebouwde systeemspeler, met standaardbediening waaronder **AirPlay**, **Beeld-in-beeld** en **afspeelsnelheid**. Audio speelt in een **miniplayer** die onder in de app blijft met een wachtrij, shuffle en herhalen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe open ik mijn bestanden in een webbrowser?" closed="true" %}}
@@ -140,7 +140,7 @@ Nee. De kabelverbinding werkt alleen met een **Mac**. Windows-pc's en Android-ap
 {{% /ls-details %}}
 
 {{% ls-details title="Waarom moet ik de app open houden tijdens het delen?" closed="true" %}}
-Je iPhone of iPad is de server, en iOS staat apps niet toe om een netwerkserver op de achtergrond te laten draaien. Delen werkt daarom alleen terwijl Everdisk **op het scherm open staat**. Houd voor lange overdrachten de app op de voorgrond, sluit hem aan op stroom, en zet **Automatisch slot** op **Nooit** in de iOS-Instellingen-app. Je kunt ook **Waarschuwen voor het verbreken van de verbinding** aanzetten zodat Everdisk je waarschuwt voordat het systeem hem pauzeert.
+Je iPhone of iPad is de server, en iOS staat apps niet toe om een netwerkserver op de achtergrond te laten draaien. Delen werkt daarom alleen terwijl Everdisk **op het scherm open staat**. Houd voor lange overdrachten de app op de voorgrond, sluit hem aan op stroom, en zet **Automatisch slot** op **Nooit** in de iOS-Instellingen-app. Je kunt ook **Melden voor het verbreken** aanzetten zodat Everdisk je waarschuwt voordat het systeem hem pauzeert.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is sneller - Wi-Fi of de kabel?" closed="true" %}}
@@ -160,7 +160,7 @@ Je kunt ze allemaal aan- of uitzetten in **Instellingen -> Delen -> Verbindingen
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe beveilig ik mijn bestanden met een wachtwoord?" closed="true" %}}
-Ga naar **Instellingen -> Delen -> Toegang** en stel een **Login** en **Wachtwoord** in. De verbindingen Browser, Computer, Computer (geavanceerd) en Andere apps vragen dan om die gegevens. Laat beide leeg voor open toegang.<br><br>
+Ga naar **Instellingen -> Delen -> Toegang** en stel een **Inlognaam** en **Wachtwoord** in. De verbindingen Browser, Computer, Computer (geavanceerd) en Andere apps vragen dan om die gegevens. Laat beide leeg voor open toegang.<br><br>
 
 Let op: de **DLNA**-verbinding (tv) kan niet met een wachtwoord worden beveiligd, dus die staat open voor iedereen op hetzelfde Wi-Fi terwijl hij aan staat. Zet hem uit als je alleen beveiligde verbindingen wilt.
 {{% /ls-details %}}
@@ -170,7 +170,7 @@ Ja. De schakelaar **Bestanden bewerken** in **Instellingen -> Delen -> Toegang**
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe blokkeer ik een apparaat dat ik niet herken?" closed="true" %}}
-Zoek op het scherm **Delen** het apparaat onder **Wie is verbonden**, tik op de knop voor meer acties en kies **Dit apparaat blokkeren**. Beheer geblokkeerde apparaten in **Instellingen -> Delen -> Toegang -> Geblokkeerde apparaten**, waar je er een kunt deblokkeren of **Alles deblokkeren** kunt kiezen.
+Zoek op het scherm **Delen** het apparaat onder **Wie is verbonden**, tik op de knop voor meer acties en kies **Blokkeer dit apparaat**. Beheer geblokkeerde apparaten in **Instellingen -> Delen -> Toegang -> Geblokkeerde apparaten**, waar je er een kunt deblokkeren of **Alle apparaten deblokkeren** kunt kiezen.
 {{% /ls-details %}}
 
 {{% ls-details title="Als iemand een gedeeld bestand verwijdert, is het dan voorgoed weg?" closed="true" %}}
@@ -214,7 +214,7 @@ Open op het tabblad **Documenten** het menu voor meer acties (•••) en kies
 {{% /ls-details %}}
 
 {{% ls-details title="Welke PDF-tools bevat Everdisk?" closed="true" %}}
-Everdisk heeft een ingebouwde suite met **PDF-tools**. Open het **•••**-menu van een PDF (of het Info-scherm ervan) op het tabblad **Documenten** en tik op **PDF-tools**. Het is opgedeeld in drie onderdelen:<br><br>
+Everdisk heeft een ingebouwde suite met **PDF-gereedschap**. Open het **•••**-menu van een PDF (of het Info-scherm ervan) op het tabblad **Documenten** en tik op **PDF-gereedschap**. Het is opgedeeld in drie onderdelen:<br><br>
 
 **Optimaliseren**<br>
 - **Comprimeren** - maak een PDF kleiner. Je ziet de huidige grootte en een geschatte resultaatgrootte voor elke optie voordat je opslaat.<br>
@@ -225,14 +225,14 @@ Everdisk heeft een ingebouwde suite met **PDF-tools**. Open het **•••**-me
 - **Wachtwoord** - stel het wachtwoord in, wijzig het of verwijder het dat nodig is om de PDF te openen.<br>
 - **Machtigingen** - bekijk wat de PDF toestaat (kopiëren, afdrukken, van opmerkingen voorzien en meer).<br><br>
 
-**Metadata**<br>
-- **Metadata bewerken** - wijzig of wis de titel, auteur, onderwerp, trefwoorden en andere documentinfo.<br><br>
+**Metagegevens**<br>
+- **Metagegevens bewerken** - wijzig of wis de titel, auteur, onderwerp, trefwoorden en andere documentinfo.<br><br>
 
-PDF-tools zijn gratis inbegrepen. Als een PDF met een wachtwoord is beveiligd, vraagt Everdisk om het wachtwoord voordat je de tools kunt gebruiken.
+PDF-gereedschap is gratis inbegrepen. Als een PDF met een wachtwoord is beveiligd, vraagt Everdisk om het wachtwoord voordat je de tools kunt gebruiken.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe comprimeer ik een PDF?" closed="true" %}}
-Open het **•••**-menu van de PDF -> **PDF-tools** -> **Comprimeren**. Everdisk toont de huidige bestandsgrootte en een geschatte grootte voor elke optie:<br><br>
+Open het **•••**-menu van de PDF -> **PDF-gereedschap** -> **Comprimeren**. Everdisk toont de huidige bestandsgrootte en een geschatte grootte voor elke optie:<br><br>
 
 - **Standaard** houdt de tekst selecteerbaar en hercomprimeert alleen de afbeeldingen.<br>
 - **Hoog**, **Gemiddeld**, **Klein** en **Kleinst** renderen de pagina's opnieuw als afbeeldingen op een lagere resolutie - het beste voor scans en foto's, maar de tekst is dan niet meer selecteerbaar.<br><br>
@@ -241,11 +241,11 @@ Tik op de gewenste optie en Everdisk slaat de kleinere PDF op.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe maak ik een gescande PDF doorzoekbaar (OCR)?" closed="true" %}}
-Open het **•••**-menu van de PDF -> **PDF-tools** -> **Tekstherkenning**. Kies **Doorzoekbare PDF** om een verborgen tekstlaag toe te voegen zodat je de tekst kunt zoeken en selecteren (de pagina's zien er precies hetzelfde uit), of **Tekstbestand (.txt)** om alleen de herkende tekst naast de PDF op te slaan. Grote of gescande bestanden kunnen even duren.
+Open het **•••**-menu van de PDF -> **PDF-gereedschap** -> **Tekstherkenning**. Kies **Doorzoekbare PDF** om een verborgen tekstlaag toe te voegen zodat je de tekst kunt zoeken en selecteren (de pagina's zien er precies hetzelfde uit), of **Tekstbestand (.txt)** om alleen de herkende tekst naast de PDF op te slaan. Grote of gescande bestanden kunnen even duren.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe beveilig ik een PDF-bestand met een wachtwoord?" closed="true" %}}
-Open het **•••**-menu van de PDF -> **PDF-tools** -> **Wachtwoord**. Als de PDF nog niet is beveiligd, voer je een nieuw wachtwoord in en bevestig je het om het in te stellen. Als hij al is beveiligd, voer je het huidige wachtwoord in om het te **verwijderen** of te **wijzigen**. Bewaar het wachtwoord op een veilige plek - een beveiligde PDF kan er niet zonder worden geopend.<br><br>
+Open het **•••**-menu van de PDF -> **PDF-gereedschap** -> **Wachtwoord**. Als de PDF nog niet is beveiligd, voer je een nieuw wachtwoord in en bevestig je het om het in te stellen. Als hij al is beveiligd, voer je het huidige wachtwoord in om het te **verwijderen** of te **wijzigen**. Bewaar het wachtwoord op een veilige plek - een beveiligde PDF kan er niet zonder worden geopend.<br><br>
 
 Dit beveiligt het PDF-**bestand** zelf, wat iets anders is dan de **login en het wachtwoord** die je hele deelsessie beveiligen (zie de beveiligingsvragen hierboven).
 {{% /ls-details %}}
@@ -253,11 +253,11 @@ Dit beveiligt het PDF-**bestand** zelf, wat iets anders is dan de **login en het
 {{% ls-details title="Kan ik in Everdisk op een PDF tekenen of hem ondertekenen?" closed="true" %}}
 Ja. Tik op een PDF (of een foto) op het tabblad **Documenten** om hem in de ingebouwde viewer te openen, en gebruik dan de tools voor **Aantekeningen** om te **tekenen, markeren, tekst en vormen toe te voegen, en te ondertekenen** met je vinger. Je wijzigingen worden direct in het bestand opgeslagen.<br><br>
 
-Wil je die markeringen permanent maken zodat ze later niet meer kunnen worden bewerkt, open dan het **••• -> PDF-tools -> Samenvoegen**-menu van de PDF. Om een wachtwoord toe te voegen, OCR uit te voeren, te comprimeren of de documentinfo te bewerken, gebruik je de andere **PDF-tools** (zie de vraag hierboven).
+Wil je die markeringen permanent maken zodat ze later niet meer kunnen worden bewerkt, open dan het **••• -> PDF-gereedschap -> Samenvoegen**-menu van de PDF. Om een wachtwoord toe te voegen, OCR uit te voeren, te comprimeren of de documentinfo te bewerken, gebruik je de andere **PDF-gereedschap**-functies (zie de vraag hierboven).
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik een map koppelen die ergens anders op mijn apparaat staat?" closed="true" %}}
-Ja. Open op het tabblad **Documenten** het •••-menu en kies **Map koppelen**, en kies dan een willekeurige map op je apparaat. Die verschijnt bovenaan met het label **Gekoppeld** en kan net als elke andere map via het netwerk worden gedeeld. Gebruik **Ontkoppelen** vanuit de Info om hem los te koppelen - de map en bestanden blijven op je apparaat.
+Ja. Open op het tabblad **Documenten** het •••-menu en kies **Map verbinden**, en kies dan een willekeurige map op je apparaat. Die verschijnt bovenaan met het label **Verbonden** en kan net als elke andere map via het netwerk worden gedeeld. Gebruik **Map ontkoppelen** vanuit het menu Meer acties (•••) om hem los te koppelen - de map en bestanden blijven op je apparaat.
 {{% /ls-details %}}
 
 {{% ls-details title="Kunnen mensen bestanden naar mijn apparaat uploaden?" closed="true" %}}
@@ -288,11 +288,11 @@ De standaardwaarden zijn **HTTP 80**, **WebDAV 8080**, **SMB 4455** en **FTP 212
 {{% ls-details title="Is Everdisk gratis, en wat voegt Premium toe?" closed="true" %}}
 Everdisk is **gratis** te downloaden. Je kunt alle vijf de servers draaien, de toegang met een wachtwoord beschermen, je hele foto- en muziekbibliotheek delen, het bestandsbeheer gebruiken, scannen naar PDF en met andere servers verbinden. De gratis versie deelt tot **5 mappen** en bewaart tot **10 serververbindingen**.<br><br>
 
-Een eenmalige **Premium Lifetime**-aankoop (geen abonnement) voegt toe: **Onbeperkt mappen**, **Onbeperkt verbindingen**, **Foto- en videoconversie** (andere kwaliteit dan Origineel), **SMB-versleuteling** (SMB3/AES), **Aangepaste poorten**, **Delen automatisch starten**, en **Apparaataanpassing**.
+Een eenmalige **Premium Lifetime**-aankoop (geen abonnement) voegt toe: **Onbeperkt aantal mappen**, **Onbeperkte verbindingen**, **Foto- en videoconversie** (andere kwaliteit dan Origineel), **Geavanceerde serverconfiguratie** (aangepaste poorten en SMB3/AES-versleuteling), **Delen automatisch starten**, en **Apparaataanpassing**.
 {{% /ls-details %}}
 
 {{% ls-details title="Is Premium een abonnement? Werkt het op mijn andere apparaten?" closed="true" %}}
-Premium is een **eenmalige aankoop**, geen abonnement - je betaalt één keer en het verlengt nooit. Het is gekoppeld aan je Apple ID, dus je kunt **Aankopen herstellen** gebruiken om het te ontgrendelen op je andere apparaten die met dezelfde Apple ID zijn aangemeld.
+Premium is een **eenmalige aankoop**, geen abonnement - je betaalt één keer en het verlengt nooit. Het is gekoppeld aan je Apple ID, dus je kunt **Herstel aankopen** gebruiken om het te ontgrendelen op je andere apparaten die met dezelfde Apple ID zijn aangemeld.
 {{% /ls-details %}}
 
 </div>

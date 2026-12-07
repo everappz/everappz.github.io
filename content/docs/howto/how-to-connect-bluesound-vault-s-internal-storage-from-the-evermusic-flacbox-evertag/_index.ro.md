@@ -24,7 +24,7 @@ Bluesound VAULT are un hard disk intern și funcționează ca un dispozitiv de s
 
    ![Aplicații Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Deschideți ecranul "Conexiuni" și selectați elementul de meniu "Conectare serviciu cloud".
+4. Deschideți ecranul "Conexiuni" și selectați elementul de meniu "Conectare la un serviciu de stocare în cloud".
 
    ![Ecranul Conexiuni Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

@@ -1,5 +1,5 @@
 ---
-title: "Cum să transmiți muzică din iCloud Drive pe iPhone sau Mac"
+title: "Cum să transmiteți muzică din iCloud Drive pe iPhone sau Mac"
 date: 2024-01-29
 description: "Aflați cum să transmiteți muzică direct din iCloud Drive folosind Evermusic sau Flacbox pe iPhone și Mac fără a descărca fișiere local."
 keywords: ["icloud drive", "evermusic", "flacbox", "transmitere muzică", "iphone", "mac", "streaming cloud", "player muzică"]
@@ -85,7 +85,7 @@ Acum că aveți aplicația necesară instalată, urmați acești pași pentru a 
 **Pentru iOS:**
 
 1. Deschideți aplicația și navigați la fila "Conexiuni".
-2. Atingeți "Conectare serviciu cloud."
+2. Atingeți "Conectare la un serviciu de stocare în cloud."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="conectare serviciu cloud" width="400" >}}
 
@@ -101,7 +101,7 @@ Acum că aveți aplicația necesară instalată, urmați acești pași pentru a 
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="selectați fișierele din folderul iCloud Drive" width="400"  >}}
 
-6. După ce ați selectat folderul, acesta va apărea în secțiunea "Servicii cloud".
+6. După ce ați selectat folderul, acesta va apărea în secțiunea "Stocare în cloud".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="folder iCloud Drive conectat în ecranul de conexiuni" width="400"  >}}
 
@@ -116,7 +116,7 @@ Acum că aveți aplicația necesară instalată, urmați acești pași pentru a 
 **Pentru MacOS:**
 
 1. Lansați aplicația și faceți clic pe "Toate Conexiunile" din bara laterală stângă.
-2. Selectați "Conectare serviciu cloud" pentru a începe adăugarea unui serviciu cloud.
+2. Selectați "Conectare la un serviciu de stocare în cloud" pentru a începe adăugarea unui serviciu cloud.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="element de meniu toate conexiunile pe ecranul Mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Acum că aveți aplicația necesară instalată, urmați acești pași pentru a 
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="alegeți fișiere din folderul iCloud Drive" width="600"  >}}
 
-7. Folderul selectat va apărea acum în ecranul "Toate Conexiunile" în secțiunea "Servicii cloud".
+7. Folderul selectat va apărea acum în ecranul "Toate Conexiunile" în secțiunea "Stocare în cloud".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="ecranul toate conexiunile cu folder iCloud Drive conectat" width="600"  >}}
 
@@ -152,11 +152,11 @@ Urmând acești pași, veți putea să vă bucurați de muzica direct din iCloud
 
 ## Adăugarea melodiilor din iCloud Drive la Biblioteca muzicală
 
-De asemenea, puteți adăuga melodii din iCloud Drive la "Biblioteca muzicală" și toate piesele vor fi grupate după Artist, Album, Gen și Compozitor după ce aplicația termină citirea metadatelor pieselor.
+De asemenea, puteți adăuga melodii din iCloud Drive la "Bibliotecă" și toate piesele vor fi grupate după Artist, Album, Gen și Compozitor după ce aplicația termină citirea metadatelor pieselor.
 
-1. Pentru a adăuga muzică la "Biblioteca muzicală", selectați elementul de meniu "Toată Biblioteca muzicală" din bara laterală stângă.
-2. Atingeți cele trei puncte din colțul din dreapta sus al ecranului "Biblioteca muzicală".
-3. Selectați elementul de meniu "+ Adăugare muzică" pentru a deschide selectorul de fișiere.
+1. Pentru a adăuga muzică la "Bibliotecă", selectați elementul de meniu "Toată biblioteca" din bara laterală stângă.
+2. Atingeți cele trei puncte din colțul din dreapta sus al ecranului "Bibliotecă".
+3. Selectați elementul de meniu "+ Adăugați fișiere" pentru a deschide selectorul de fișiere.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="adăugare muzică la bibliotecă" caption="Adăugare muzică la bibliotecă" width="600" >}}
 
@@ -174,12 +174,12 @@ De asemenea, puteți adăuga fișiere iCloud la o listă de redare și schimba o
 
 1. Pentru aceasta atingeți elementul de meniu "Toate Listele de redare" din bara laterală stângă.
 2. Pe ecranul "Toate Listele de redare" atingeți butonul cu trei puncte din colțul din dreapta sus, alegeți elementul de meniu "+ Listă de redare nouă" și introduceți un nume pentru noua listă de redare.
-3. După aceasta, veți vedea dialogul "Adăugare melodii".
+3. După aceasta, veți vedea dialogul "Adăugați melodii".
 4. Atingeți elementul de meniu "Conexiuni" și selectați folderul iCloud Drive conectat.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="adăugare melodii la o listă de redare" caption="Adăugare melodii la o listă de redare" width="600" >}}
 
-5. Pe următorul ecran selectați fișierele pe care doriți să le adăugați la o listă de redare și atingeți butonul "Finalizat" pentru a confirma selecția.
+5. Pe următorul ecran selectați fișierele pe care doriți să le adăugați la o listă de redare și atingeți butonul "OK" pentru a confirma selecția.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="selectare melodii pentru o listă de redare" caption="Selectare melodii pentru o listă de redare" width="600" >}}
 
@@ -187,15 +187,15 @@ De asemenea, puteți adăuga fișiere iCloud la o listă de redare și schimba o
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="listă de redare cu melodii iCloud Drive adăugate" caption="Listă de redare cu melodii iCloud Drive adăugate" width="600" >}}
 
-Dacă ați activat opțiunea "Salvare stare player audio" în Setări aplicație - poziția de redare va fi salvată pentru toate folderele/albumele/listele de redare între lansările aplicației. Pentru a restaura poziția de redare, deschideți o listă de redare și atingeți butonul "Continuare redare".
+Dacă ați activat opțiunea "Salvare coadă de redare" în Setări aplicație - poziția de redare va fi salvată pentru toate folderele/albumele/listele de redare între lansările aplicației. Pentru a restaura poziția de redare, deschideți o listă de redare și atingeți butonul "Continuați redarea".
 
 "Redare toate" - începeți o nouă coadă de player audio și melodiile vor fi redate una câte una de la prima melodie (dacă modul aleatoriu este dezactivat).
 
-"Amestecare toate" - începeți o nouă coadă de player audio și amestecați toate melodiile din această listă de redare înainte de a începe redarea.
+"Amestecați tot" - începeți o nouă coadă de player audio și amestecați toate melodiile din această listă de redare înainte de a începe redarea.
 
 ## Remedierea problemelor de transmitere
 
-Uneori, puteți întâmpina probleme la transmiterea muzicii din folderul iCloud. În acest caz, vă recomandăm să activați memoria cache a playerului audio. Această funcție va pre-descărca următoarea melodie în timp ce cea curentă este redată, asigurând tranziții line fără întreruperi. Pentru a activa memoria cache a playerului audio, mergeți la Setări -> Player Audio -> Cache Player Audio -> Activare. De asemenea, puteți seta dimensiunea cache-ului astfel încât piesele vechi să fie șterse, menținând cache-ul în limita dispozitivului dvs.
+Uneori, puteți întâmpina probleme la transmiterea muzicii din folderul iCloud. În acest caz, vă recomandăm să activați memoria cache a playerului audio. Această funcție va pre-descărca următoarea melodie în timp ce cea curentă este redată, asigurând tranziții line fără întreruperi. Pentru a activa memoria cache a playerului audio, mergeți la Setări -> Player audio -> Cache de redare și activați Cache de redare. De asemenea, puteți seta dimensiunea cache-ului astfel încât piesele vechi să fie șterse, menținând cache-ul în limita dispozitivului dvs.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="activare cache player audio în setări" caption="Activare cache player audio în setări" width="600" >}}
 

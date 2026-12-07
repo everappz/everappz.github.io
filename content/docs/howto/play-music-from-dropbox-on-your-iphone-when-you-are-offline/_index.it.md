@@ -41,23 +41,23 @@ Evermusic è assolutamente gratuito e disponibile sia per iPhone che per iPad, c
 
 ### Collega il tuo Dropbox
 
-Una volta installato Evermusic, apri la scheda **Connessioni** → **Collega un servizio cloud**, seleziona **Dropbox** dall'elenco degli account cloud disponibili e aggiungi il tuo account. Puoi autorizzare tramite l'app nativa o un modulo web con nome utente e password. Questa connessione è sicura e Evermusic non accede al tuo account o ai tuoi dati.
+Una volta installato Evermusic, apri la scheda **Connessioni** → **Connettere un'archiviazione cloud**, seleziona **Dropbox** dall'elenco degli account cloud disponibili e aggiungi il tuo account. Puoi autorizzare tramite l'app nativa o un modulo web con nome utente e password. Questa connessione è sicura e Evermusic non accede al tuo account o ai tuoi dati.
 
 ## Goditi la tua musica
 
 ### Libreria musicale illimitata
 
-Collega account cloud illimitati. Evermusic scansiona gli archivi collegati alla ricerca di file audio (MP3, WAV e altro), e tutti i brani trovati appaiono nella scheda **Libreria musicale**. Basta toccare per riprodurre.
+Collega account cloud illimitati. Evermusic scansiona gli archivi collegati alla ricerca di file audio (MP3, WAV e altro), e tutti i brani trovati appaiono nella scheda **Libreria**. Basta toccare per riprodurre.
 
 ### Migliora la tua esperienza d'ascolto
 
-Evermusic dispone di un equalizzatore a 10 bande integrato con preset, preamplificatore e bass booster. Gli appassionati di audiolibri possono utilizzare i **segnalibri audio** e i controlli della **velocità di riproduzione**. C'è anche un **timer per il sonno**, controlli sulla schermata di blocco e supporto per lo streaming su **Google Chromecast** e **Apple TV**.
+Evermusic dispone di un equalizzatore a 10 bande integrato con preset, preamplificatore e bass booster. Gli appassionati di audiolibri possono utilizzare i **segnalibri audio** e i controlli della **velocità di riproduzione**. C'è anche un **Timer di sospensione**, controlli sulla schermata di blocco e supporto per lo streaming su **Google Chromecast** e **Apple TV**.
 
 ## Scarica per la riproduzione offline
 
 ### Accesso offline
 
-Scarica i tuoi brani preferiti per la riproduzione offline selezionando **Scaricare** nel menu delle opzioni. Evermusic include anche una **cache del lettore** — tutti i file riprodotti di recente sono accessibili offline dalla sezione **File**. Sono disponibili anche playlist offline; basta attivare **Disponibile offline** per qualsiasi playlist.
+Scarica i tuoi brani preferiti per la riproduzione offline selezionando **Scaricare** nel menu delle opzioni. Evermusic include anche una **cache del lettore** — tutti i file riprodotti di recente sono accessibili offline dalla sezione **File**. Sono disponibili anche playlist offline; basta scegliere **Abilitare la modalità offline** per qualsiasi playlist.
 
 ## Modifica i file audio come un professionista
 

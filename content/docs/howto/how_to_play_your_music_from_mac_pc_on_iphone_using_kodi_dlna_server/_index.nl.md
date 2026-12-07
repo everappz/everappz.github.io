@@ -15,7 +15,12 @@ readingTime: 5
 
 Als je een **Mac, Windows PC, Linux-machine of NAS-apparaat** hebt, kun je het eenvoudig omtoveren tot een **persoonlijke muziekserver** thuis met [Kodi](https://kodi.tv/), een gratis en open-source mediaplatform. Met Kodi's ingebouwde **DLNA/UPnP-server** kun je je hele muziekbibliotheek streamen naar elke DLNA-compatibele client — inclusief je iPhone of iPad.
 
-In deze handleiding laten we je stap voor stap zien hoe je: - Kodi installeert op je Mac of PC - Je muziekmappen instelt voor delen - De DLNA-muziekserver inschakelt - Toegang krijgt tot die muziek met de **Evermusic**- of **Flacbox**-app voor iOS
+In deze handleiding laten we je stap voor stap zien hoe je:
+
+- Kodi installeert op je Mac of PC
+- Je muziekmappen instelt voor delen
+- De DLNA-muziekserver inschakelt
+- Toegang krijgt tot die muziek met de **Evermusic**- of **Flacbox**-app voor iOS
 
 Deze setup is 100% gratis — geen abonnementen, alleen je eigen muziek gestreamd via je Wi-Fi-netwerk. Of je nu je grote MP3-collectie wilt organiseren, FLAC wilt luisteren via Wi-Fi, of gewoon wilt genieten van je lokale muziek zonder te synchroniseren via iTunes, deze setup is perfect voor jou.
 
@@ -180,7 +185,7 @@ Je kunt hier ook **Last.fm-scrobbling** inschakelen. Afspeelstatistieken worden 
 
 Zowel **Evermusic** als **Flacbox** laten je muziek toevoegen aan je bibliotheek en organiseren op **metadatatags** zoals artiesten, albums, genres en componisten.
 
-Open om te beginnen het gedeelte **Muziekbibliotheek**. Scroll naar beneden naar **Hulpmiddelen en voorkeuren** en tik op **Muziek toevoegen**.
+Open om te beginnen het gedeelte **Bibliotheek**. Tik op de knop **Meer acties** in de rechterbovenhoek en kies **Bestanden toevoegen**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic-muziekbibliotheek" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -198,7 +203,7 @@ Zoek de **Kodi DLNA-server** in de Verbindingen en tik om mappen en bestanden te
 {{< ls-card title="" subtitle="DLNA-server selecteren voor muziekimport" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Kies de mappen of bestanden die je wilt toevoegen en tik op **Voltooid**.
+Kies de mappen of bestanden die je wilt toevoegen en tik op **Gereed**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Muziekmap selecteren om toe te voegen" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -236,7 +241,7 @@ Kies vervolgens een bron om nummers van toe te voegen — hier selecteren we de 
 {{< ls-card title="" subtitle="Nummers toevoegen aan nieuwe afspeellijst" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Selecteer de gewenste nummers en tik op **Voltooid** om ze toe te voegen.
+Selecteer de gewenste nummers en tik op **Gereed** om ze toe te voegen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Muziek uit bibliotheek toevoegen aan afspeellijst" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}
@@ -254,7 +259,12 @@ Standaard zijn nummers beschikbaar voor streaming. Om offline te luisteren, scha
 {{< ls-card title="" subtitle="Offline-modus ingeschakeld voor afspeellijst" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-Tik op de knop **Meer acties** om extra opties te verkennen. Je kunt: - De afspeellijst archiveren - De albumhoes wijzigen - Nummers herschikken - En meer handige functies
+Tik op de knop **Meer acties** om extra opties te verkennen. Je kunt:
+
+- De afspeellijst archiveren
+- De albumhoes wijzigen
+- Nummers herschikken
+- En meer handige functies
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Meer afspeellijstacties beschikbaar" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/38_evermusic_more_actions_for_playlist.webp" >}}

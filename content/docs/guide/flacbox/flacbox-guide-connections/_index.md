@@ -28,7 +28,7 @@ On this screen, you can connect every source that holds your music. You can inte
 ## Connect to Cloud Storage
 
 - Open the **Connections** tab.
-- Select **Connect to cloud storage** from the menu.
+- Select **Connect a cloud storage** from the menu.
 - Choose a cloud storage service from the list.
 - Enter your credentials on the official authorization page provided by the cloud provider, then tap **Done**.
 
@@ -40,7 +40,7 @@ If you encounter any issues, check your internet connection and your login / pas
 
 ## Supported Cloud Storage Services, Media Servers, and Protocols
 
-Flacbox supports an exceptionally wide range of sources for your music. Everything below works from a single **Connect to cloud storage** screen.
+Flacbox supports an exceptionally wide range of sources for your music. Everything below works from a single **Connect a cloud storage** screen.
 
 **Personal cloud storage:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -84,7 +84,7 @@ You can also connect your computer, personal NAS, or other network devices using
 
 ## Connect to a Computer Using SMB
 
-- Tap **Connect to cloud storage → SMB**.
+- Tap **Connect a cloud storage → SMB**.
 - Enter the computer’s IP address and shared folder name in the URL field using the format `smb://computer-ip-address/shared-folder-name`.
 - Choose the protocol version: **Auto**, **SMB1**, or **SMB2**.
 - Enter your login and password (if required).
@@ -104,27 +104,27 @@ You can also share a music library located on your Windows PC or personal NAS us
 
 ## Connect to a NAS or Server Using FTP, FTPS, or SFTP
 
-Flacbox also supports the classic file-transfer protocols. To connect a server over FTP or FTPS, tap **Connect to cloud storage → FTP**, enter the host URL in the form `ftp://server-name` (or `ftps://server-name` for an encrypted connection), provide your login and password, then tap **Done**. For **SFTP** (SSH File Transfer Protocol), choose **SFTP** instead and supply either a password or an SSH key pair. Both work with NAS devices, Linux hosts, and any server that has an FTP / FTPS / SSH daemon.
+Flacbox also supports the classic file-transfer protocols. To connect a server over FTP or FTPS, tap **Connect a cloud storage → FTP**, enter the host URL in the form `ftp://server-name` (or `ftps://server-name` for an encrypted connection), provide your login and password, then tap **Done**. For **SFTP** (SSH File Transfer Protocol), choose **SFTP** instead and supply either a password or an SSH key pair. Both work with NAS devices, Linux hosts, and any server that has an FTP / FTPS / SSH daemon.
 
 ## Connect to an NFS Share
 
-Flacbox includes **NFS** (Network File System) support — handy for Linux hosts, BSD servers, and NAS devices that prefer to expose music libraries over NFS instead of SMB. Pick **NFS** in the **Connect to cloud storage** menu, enter the server address and exported path, and tap **Done**.
+Flacbox includes **NFS** (Network File System) support — handy for Linux hosts, BSD servers, and NAS devices that prefer to expose music libraries over NFS instead of SMB. Pick **NFS** in the **Connect a cloud storage** menu, enter the server address and exported path, and tap **Done**.
 
 ## Connect a Plex Media Server
 
-Flacbox can connect directly to a Plex Media Server and browse your music library by Artists, Albums, Genres, and Playlists. Tap **Connect to cloud storage → Plex**, sign in with your Plex account, pick a server, and the library appears alongside your cloud services. Plex servers on the same local network are also discovered automatically in the **Available Devices** section.
+Flacbox can connect directly to a Plex Media Server and browse your music library by Artists, Albums, Genres, and Playlists. Tap **Connect a cloud storage → Plex**, sign in with your Plex account, pick a server, and the library appears alongside your cloud services. Plex servers on the same local network are also discovered automatically in the **Available Devices** section.
 
 ## Connect a Jellyfin or Emby Server
 
-Both **Jellyfin** (open-source) and **Emby** (commercial) media servers work natively in Flacbox. Tap **Connect to cloud storage → Jellyfin** or **Emby**, enter your server URL (something like `http://server-ip:8096`) and credentials, and your music library is ready to stream. As with Plex, libraries on the local network are listed automatically in **Available Devices**.
+Both **Jellyfin** (open-source) and **Emby** (commercial) media servers work natively in Flacbox. Tap **Connect a cloud storage → Jellyfin** or **Emby**, enter your server URL (something like `http://server-ip:8096`) and credentials, and your music library is ready to stream. As with Plex, libraries on the local network are listed automatically in **Available Devices**.
 
 ## Connect a Subsonic or Navidrome Server
 
-Flacbox speaks the Subsonic API, which means it works with **Subsonic** itself, **Navidrome**, and every other Subsonic-compatible server — including Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tap **Connect to cloud storage → Subsonic**, enter the server URL and credentials, and the library appears in the Connections screen. This is the easiest way to give Flacbox access to a self-hosted music collection without exposing the underlying file share.
+Flacbox speaks the Subsonic API, which means it works with **Subsonic** itself, **Navidrome**, and every other Subsonic-compatible server — including Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tap **Connect a cloud storage → Subsonic**, enter the server URL and credentials, and the library appears in the Connections screen. This is the easiest way to give Flacbox access to a self-hosted music collection without exposing the underlying file share.
 
 ## Connect to S3-Compatible Object Storage
 
-For self-hosters and audiophiles using cloud object storage, Flacbox includes an S3-compatible connector. Tap **Connect to cloud storage → S3 storage**, then enter the endpoint URL, region, access key, secret key, and bucket name. This works with AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, and any other service that exposes an S3-API endpoint.
+For self-hosters and audiophiles using cloud object storage, Flacbox includes an S3-compatible connector. Tap **Connect a cloud storage → S3 storage**, then enter the endpoint URL, region, access key, secret key, and bucket name. This works with AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, and any other service that exposes an S3-API endpoint.
 
 ## Available Devices
 
@@ -147,7 +147,7 @@ Wi-Fi Drive is a convenient technology that enables wireless file transfers from
 ### Enable Wi-Fi Drive
 
 - Open the application and go to the **Connections** tab.
-- Select **Connect via Wi-Fi** to access the Wi-Fi Drive main screen.
+- Select **Connect using Wi-Fi** to access the Wi-Fi Drive main screen.
 - (Optional) Set a username and password for the embedded web server to protect access.
 - Tap **Start Wi-Fi Drive** to enable Wi-Fi Drive.
 
@@ -216,7 +216,7 @@ When you need to manage multiple files in your cloud storage, use **Selection Mo
 
 - **Activate Selection Mode** — tap the **"..."** button in the top-right corner and choose **Select**.
 - **Choose Files** — checkboxes appear next to every file and folder. Tap to select one or several items.
-- **Perform Actions** — once you’ve selected the files or folders, you’ll have access to Play Next, Play Later, Add to Music Library, Add to a Playlist, Copy, Upload, Move, Rename, and Delete.
+- **Perform Actions** — once you’ve selected the files or folders, you’ll have access to Play Next, Play Later, Add to Library, Add to Playlist, Copy, Upload, Move, Rename, and Delete.
 
 If you’d rather treat connected cloud storage as read-only (to prevent accidental deletions), enable Settings → File Manager → Edit Online Files → Off to hide all destructive operations from the UI.
 
@@ -226,8 +226,8 @@ Tap the **"..."** icon near a file’s title to reveal its actions menu:
 
 - **Play Next** — insert the file at the top of the player queue, so it plays right after the current track.
 - **Play Later** — append the file to the bottom of the player queue.
-- **Add to Music Library** — incorporate the file into your music library, organized by artist, album, genre, or composer.
-- **Add to a Playlist** — add the file to an existing playlist or create a new one.
+- **Add to Library** — incorporate the file into your music library, organized by artist, album, genre, or composer.
+- **Add to Playlist** — add the file to an existing playlist or create a new one.
 - **Edit Audio Tags** — open the built-in tag editor to modify metadata. For online files, the track is temporarily downloaded, edited, and then re-uploaded after you confirm.
 - **Add to Favorites** — add the file to your favorites list for quick access.
 - **Download** — download the file or folder to your device for offline use.
@@ -249,14 +249,14 @@ For each folder in your cloud storage, you have a wide variety of actions availa
 - **Play All** — replace the current player queue with every item in the selected folder.
 - **Play Next** — add the entire folder to the top of the player queue.
 - **Play Later** — append the folder contents to the bottom of the player queue.
-- **Add to Music Library** — incorporate the folder’s content into your music library.
+- **Add to Library** — incorporate the folder’s content into your music library.
 - **Add to Playlist** — add the entire folder to a playlist. You also have the option to create a new playlist; its name is auto-populated from the folder name.
 - **Add to Favorites** — add the folder to your favorites for quick access.
 - **Enable Offline Mode** — beyond a simple download, this continuously monitors the folder for new files and auto-downloads them as they appear online.
 - **Download** — download all contents of the folder to your device for offline access.
 - **Rename** — rename the folder directly on the remote storage.
 - **Move** — relocate the folder to a different location within your cloud storage.
-- **Archive (ZIP)** — bundle the folder contents into a single ZIP file (Premium feature).
+- **Add to Archive** — bundle the folder contents into a single ZIP file (Premium feature).
 - **Delete** — permanently remove the folder and its contents from your cloud storage. **This action cannot be undone.**
 
 ## Quick Access

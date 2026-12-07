@@ -150,7 +150,7 @@ Evermusic이 **WebDAV**, **SMB**, **DLNA**, **Dropbox**, **Google Drive**, **One
 Evermusic 8.6은 세 가지 아이디어를 중심으로 만들어졌습니다.
 
 1. **어디에 보관하든, 당신의 음악.** 라이브러리가 iCloud Drive, Proton Drive나 Internxt 같은 프라이버시 중심 클라우드, Plex나 Jellyfin과 같은 미디어 서버, 집의 NAS, 또는 Navidrome을 실행하는 Raspberry Pi 어디에 있든 Evermusic은 네이티브로 연결되어 어디서나 동일한 재생 경험을 제공합니다.
-2. **자동차에서 더 좋아진다.** CarPlay는 많은 사용자가 가장 자주 보는 화면이며, 다시 만든 경험은 그 점을 반영합니다.
+2. **자동차에서 더 좋아진 경험.** CarPlay는 많은 사용자가 가장 자주 보는 화면이며, 다시 만든 경험은 그 점을 반영합니다.
 3. **홈 화면의 가사.** 새로운 동기화 가사 위젯은 누구도 제대로 해내지 못한 무언가를 사용자의 메인 한눈 화면에 가져옵니다.
 
 ## Evermusic 8.6 받기
@@ -186,7 +186,7 @@ Evermusic 8.6은 완전히 새로 디자인된 CarPlay 경험, 10개 이상의 �
 {{% /ls-details %}}
 
 {{% ls-details title="SFTP를 사용해 Evermusic을 사용자 정의 서버에 어떻게 연결하나요?" closed="true" %}}
-Evermusic을 열고 연결하기 탭으로 이동해 SFTP를 선택한 다음 서버의 호스트 이름이나 IP, 포트(보통 22), 사용자 이름, 그리고 비밀번호 또는 SSH 개인 키를 입력하세요. Evermusic이 원격 폴더를 탐색하고 엔드 투 엔드 암호화로 오디오 파일을 직접 스트리밍합니다.
+Evermusic을 열고 연결 탭으로 이동해 SFTP를 선택한 다음 서버의 호스트 이름이나 IP, 포트(보통 22), 사용자 이름, 그리고 비밀번호 또는 SSH 개인 키를 입력하세요. Evermusic이 원격 폴더를 탐색하고 엔드 투 엔드 암호화로 오디오 파일을 직접 스트리밍합니다.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic은 Internxt와 Proton Drive를 지원하나요?" closed="true" %}}

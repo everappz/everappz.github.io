@@ -377,7 +377,7 @@ Puoi anche disconnettere gli account cloud collegati nell'applicazione e l'auth-
 {{% ls-details title="Come creo una playlist su Evermusic?" closed="true" %}}
 - Apri la sezione Playlist.<br>
 - Tocca il pulsante "+" o il pulsante "..." nell'angolo in alto a destra e seleziona "Nuova Playlist."<br>
-- Inserisci un nome per la playlist e tocca "Salva." Apparirà il dialogo "Aggiungi Brani".<br>
+- Inserisci un nome per la playlist e tocca "Salva." Apparirà il dialogo "Aggiungere canzoni".<br>
 - Seleziona i brani che vuoi aggiungere alla playlist.<br><br>
 
 [Scopri di più](/docs/guide/evermusic/evermusic-guide-playlists/)
@@ -391,7 +391,7 @@ Attualmente, l'applicazione supporta i servizi cloud più popolari: iCloud Drive
 
 {{% ls-details title="Come posso usare l'equalizzatore?" closed="true" %}}
 - Apri la schermata del Lettore Audio.<br>
-- Tocca l'icona "Equalizzatore" nella parte inferiore dello schermo.<br>
+- Tocca l'icona "Equalizzatore audio" nella parte inferiore dello schermo.<br>
 - Attiva l'interruttore nell'angolo in alto a destra della schermata equalizzatore per attivarlo.<br>
 - Seleziona uno dei preset disponibili (rock, pop, dance, disco..) o modifica i cursori dell'equalizzatore per creare il tuo preset personale.<br><br>
 
@@ -402,7 +402,7 @@ Tutorial completo disponibile qui:<br>
 {{% ls-details title="Come abilito la modalità offline in Evermusic?" closed="true" %}}
 - Collega un servizio cloud:<br>
  • Vai alla scheda "Connessioni".<br>
- • Seleziona "Collega un cloud storage" e segui le istruzioni per collegare il servizio desiderato.<br><br>
+ • Seleziona "Connettere un'archiviazione cloud" e segui le istruzioni per collegare il servizio desiderato.<br><br>
 
 - Naviga alla cartella musicale:<br>
  • Apri il cloud storage collegato e trova la tua cartella musicale.<br><br>
@@ -416,18 +416,18 @@ Tutorial completo disponibile qui:<br>
  • L'app scansionerà continuamente le modifiche. I nuovi file aggiunti alla cartella online verranno scaricati automaticamente.<br><br>
 
 - Configura l'intervallo di scansione:<br>
- • Vai in "Impostazioni" > "Gestore file" > "Cartelle offline" > "Intervallo di tempo" per impostare la frequenza di scansione.<br><br>
+ • Vai in "Impostazioni" > "Gestore file" > "Intervallo di sincronizzazione delle cartelle offline" per impostare la frequenza di scansione.<br><br>
 
 - Sincronizzazione manuale:<br>
  • Per sincronizzare manualmente, vai in "Impostazioni" > "Gestore file" > "Cartelle offline" > "Cartelle offline sincronizzate."<br>
- • Tocca "Altre azioni" e seleziona "Avvia sincronizzazione."<br><br>
+ • Tocca "Altre azioni" e seleziona "Iniziare sincronizzazione."<br><br>
 
 [Scopri di più](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Come riprodurre musica scaricata localmente su iPhone?" closed="true" %}}
 Una volta installata l'applicazione, apri la schermata "File Locali" e scorri fino alla sezione "File su questo iPhone".<br>
-Da lì, scegli "Apri file..." se devi selezionare diversi file audio o "Apri cartella..." se vuoi scegliere una cartella musicale.<br>
+Da lì, scegli "Aprire i file..." se devi selezionare diversi file audio o "Aprire una cartella..." se vuoi scegliere una cartella musicale.<br>
 L'app scansionerà il contenuto della cartella e tutti i file audio trovati verranno selezionati.<br>
 Naviga alla tua cartella musicale, tocca "Apri" per confermare la selezione e i file verranno aggiunti alla coda del lettore.<br>
 Questi file verranno riprodotti direttamente dalla posizione selezionata senza essere copiati nel bundle dell'applicazione.<br><br>
@@ -436,20 +436,20 @@ Questi file verranno riprodotti direttamente dalla posizione selezionata senza e
 Semplifica il processo aggiungendo una cartella sul dispositivo ai preferiti.<br>
 In questo modo, non dovrai ripetere i passaggi ogni volta che vuoi riprodurre musica.<br>
 Apri la schermata "File Locali", scorri alla sezione "Accesso Rapido" e tocca "Preferiti" per accedere alla schermata "File Preferiti".<br>
-Tocca il pulsante altre azioni (tre puntini) nell'angolo in alto a destra e seleziona "Aggiungi Cartella."<br>
+Tocca il pulsante altre azioni (tre puntini) nell'angolo in alto a destra e seleziona "Aggiungere cartella."<br>
 Naviga alla cartella desiderata e tocca "Apri" per confermare.<br>
 La cartella verrà aggiunta ai "File Preferiti", fornendo accesso rapido alla tua musica.<br><br>
 
 **Importare file locali nella libreria musicale**<br>
-Se preferisci organizzare i file locali nella libreria musicale, apri la schermata "Libreria Musicale", tocca il pulsante tre puntini nell'angolo in alto a destra e seleziona "+" (Aggiungi Musica).<br>
-Scegli la voce di menu "File Locali", scorri fino alla sezione "File su questo iPhone" e tocca "Apri File...".<br>
+Se preferisci organizzare i file locali nella libreria musicale, apri la schermata "Libreria", tocca il pulsante tre puntini nell'angolo in alto a destra e seleziona "+" (Aggiungi Musica).<br>
+Scegli la voce di menu "File Locali", scorri fino alla sezione "File su questo iPhone" e tocca "Aprire i file...".<br>
 Seleziona i file da aggiungere e tocca "Apri" per confermare.<br>
 L'app scansionerà i file selezionati e li aggiungerà alla libreria musicale, organizzandoli per metadati come artista, album e genere.<br><br>
 
 **Aggiungere file locali a una playlist**<br>
 Per aggiungere file locali a una playlist, apri la schermata "Playlist" e tocca il pulsante altro nell'angolo in alto a destra.<br>
 Seleziona "+" (Nuova Playlist), inserisci un nome per la nuova playlist e nella schermata successiva seleziona l'opzione "File Locali".<br>
-Scorri fino alla sezione "File su questo iPhone" e tocca "Apri File...".<br>
+Scorri fino alla sezione "File su questo iPhone" e tocca "Aprire i file...".<br>
 Seleziona i file audio da aggiungere e tocca "Apri" per confermare.<br>
 I file verranno aggiunti alla playlist, dove potrai cambiare l'ordine dei brani e eseguire altre azioni usando il pulsante altro.<br><br>
 
@@ -459,9 +459,9 @@ Con questi semplici passaggi, puoi sfruttare tutto il potenziale del tuo iPhone 
 {{% /ls-details %}}
 
 {{% ls-details title="Come posso riprendere una playlist da dove l'avevo lasciata?" closed="true" %}}
-Per prima cosa, assicurati che "Salva stato lettore audio" sia abilitato in Impostazioni > Lettore Audio > Generale.<br>
-Quando passi a un'altra playlist e torni, vedrai quattro azioni sulla barra degli strumenti superiore sotto la copertina dell'album: "Cerca", "Continua Riproduzione", "Riproduci Tutto" e "Riproduci Casuale".<br>
-Tocca "Continua Riproduzione" per riprendere la playlist dall'ultimo stato e posizione media salvati.<br>
+Per prima cosa, assicurati che "Salvare la coda di riproduzione" e "Salvare la posizione di riproduzione" siano abilitati in Impostazioni > Lettore Audio > Generale.<br>
+Quando passi a un'altra playlist e torni, vedrai quattro azioni sulla barra degli strumenti superiore sotto la copertina dell'album: "Cercare", "Continuare la riproduzione", "Riprodurre tutto" e "Riprodurre tutto in ordine casuale".<br>
+Tocca "Continuare la riproduzione" per riprendere la playlist dall'ultimo stato e posizione media salvati.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Come visualizzare i testi delle canzoni in Evermusic?" closed="true" %}}
@@ -469,7 +469,7 @@ Puoi visualizzare i testi incorporati per i brani nell'app Evermusic seguendo qu
 1. Inizia a riprodurre un file audio toccandolo.<br>
 2. Apri il lettore audio a schermo intero.<br>
 3. Tocca il pulsante "Altre Azioni" nell'angolo in alto a destra per vedere il menu delle azioni.<br>
-4. Seleziona la voce "Visualizza Commenti".<br>
+4. Seleziona la voce "Testi".<br>
 5. Nella schermata commenti del brano, hai tre modalità che puoi cambiare scorrendo a destra: "Commenti", "Testi Incorporati" e "File LRC".<br><br>
 
 **Modalità**:<br>
@@ -483,10 +483,10 @@ Puoi visualizzare i testi incorporati per i brani nell'app Evermusic seguendo qu
 {{% ls-details title="Come trasferisco musica su Evermusic dal mio computer?" closed="true" %}}
 Puoi collegare il computer o il NAS personale usando protocolli SMB, WebDAV o DLNA. In alternativa, usa iTunes File Sharing per trasferire la musica.<br><br>
 
-Per collegare un computer usando il protocollo **SMB**, tocca "Collega un servizio cloud" → SMB.<br>
+Per collegare un computer usando il protocollo **SMB**, tocca "Connettere un'archiviazione cloud" → SMB.<br>
 Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato smb://indirizzo-ip-computer/nome-cartella-condivisa,<br>
-inserisci login e password e tocca "Fine".<br>
-Se la connessione è riuscita, vedrai lo storage collegato nella sezione "Servizi cloud".<br><br>
+inserisci login e password e tocca "Fatto".<br>
+Se la connessione è riuscita, vedrai lo storage collegato nella sezione "Archiviazione cloud".<br><br>
 
 Tutorial completo disponibile qui:<br>
 [Trasferisci i file dal computer all'iPhone usando il protocollo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Tutorial completo disponibile qui:<br>
 
 **Wi-Fi Drive** è una tecnologia popolare che permette di trasferire file dal computer al dispositivo iOS in modalità wireless usando un browser desktop.<br>
 Per usare questa funzione, dispositivo e computer devono essere collegati alla stessa rete Wi-Fi.<br>
-Apri "Connessioni" → "Computer" → "Connetti tramite Wi-Fi" e abilita il server.<br>
+Apri "Connessioni" → "Computer" → "Connettere utilizzando Wi-Fi" e abilita il server.<br>
 Dopo, apri un browser desktop e inserisci l'URL dall'applicazione.<br>
 Puoi trascinare i file dal computer alla pagina web aperta e appariranno sul dispositivo.<br><br>
 
@@ -533,7 +533,7 @@ Una volta aggiunto un account di rete, puoi scaricare la musica dal cloud.<br><b
 **Per abilitare la modalità offline per Artista/Playlist/Album/Genere**<br>
 – Apri la schermata Artisti/Album/Playlist/Genere<br>
 – Tocca la casella "Modalità offline"<br>
-– L'Artista/Album/Playlist/Genere offline apparirà nella sezione "Musica offline" della libreria musicale<br><br>
+– L'Artista/Album/Playlist/Genere offline apparirà nella sezione "File locali" della libreria<br><br>
 
 Istruzioni più dettagliate sulla modalità offline disponibili qui:<br>
 [Riproduci musica offline in Evermusic e Flacbox: Scarica e sincronizza dal cloud ai file locali](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

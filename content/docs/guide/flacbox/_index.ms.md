@@ -1,7 +1,7 @@
 ---
 date: 2020-01-01
 title: 'Flacbox'
-description: 'Ketahui cara menggunakan Flacbox — pemain muzik awan hi-res FLAC, DSD, ALAC dan berkuasa FFmpeg untuk iPhone, iPad, dan Mac. Sambungkan iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, dan DLNA. Strim dan muat turun audio resolusi tinggi, edit metadata, dengar buku audio, scrobble ke Last.fm, gunakan Apple CarPlay dan widget Skrin Utama, dan sesuaikan equalizer 10-band.'
+description: 'Ketahui cara menggunakan Flacbox — pemain muzik awan hi-res FLAC, DSD, ALAC dan berkuasa FFmpeg untuk iPhone, iPad, dan Mac. Sambungkan iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, dan DLNA. Strim dan muat turun audio resolusi tinggi, edit metadata, dengar buku audio, scrobble ke Last.fm, gunakan Apple CarPlay dan widget Skrin Utama, dan sesuaikan penyama 10-band.'
 keywords: [
   "panduan pengguna Flacbox", "cara menggunakan Flacbox", "pemain muzik hi-res iPhone", "pemain FLAC iPhone",
   "pemain DSD iOS", "pemain ALAC Mac", "aplikasi muzik lossless", "pemain muzik awan iPhone",
@@ -39,7 +39,7 @@ Flacbox mempunyai penampan pintar untuk penstriman yang lancar dan pengurus muat
 
 ### Perpustakaan Muzik yang Dianjurkan Secara Automatik
 
-Apabila anda mengimport trek audio, Flacbox mengimbas metadata mereka dan menganjurkannya ke dalam Perpustakaan Muzik yang kemas — dikumpulkan mengikut Lagu, Lagu Belum Dimainkan, Album, Artis Album, Artis, Genre, dan Penggubah. Gunakan carian terbina dalam untuk mencari apa-apa dalam beberapa saat, tapis mengikut sumber (awan dalam talian / luar talian / peranti), dan pilih antara susun letak perpustakaan Biasa / Berkumpulan / Bertab. Untuk perpustakaan dengan kompilasi 'pelbagai artis' yang bercampur, Flacbox menyediakan paparan Semua Album / Album Eksklusif / Album Solo yang berdedikasi untuk menampilkan hasil yang betul tanpa gangguan.
+Apabila anda mengimport trek audio, Flacbox mengimbas metadata mereka dan menganjurkannya ke dalam Perpustakaan Muzik yang kemas — dikumpulkan mengikut Lagu, Lagu Belum Dimainkan, Album, Artis Album, Artis, Genre, dan Penggubah. Gunakan carian terbina dalam untuk mencari apa-apa dalam beberapa saat, tapis mengikut sumber (awan dalam talian / luar talian / peranti), dan pilih antara susun letak perpustakaan Biasa / Bertab. Untuk perpustakaan dengan kompilasi 'pelbagai artis' yang bercampur, Flacbox menyediakan paparan Semua Album / Album Eksklusif / Album Solo yang berdedikasi untuk menampilkan hasil yang betul tanpa gangguan.
 
 ### Betulkan Metadata dan Tag Muzik Anda
 
@@ -49,9 +49,9 @@ Jika anda menemui tag yang rosak atau pengekodan yang tidak kemas (masalah biasa
 
 Pindahkan muzik antara komputer anda dan iPhone atau iPad anda dengan mana-mana alat ini: SMB, WebDAV, DLNA, Wi-Fi Drive (seret dan lepas dalam mana-mana pelayar desktop), iTunes / Finder File Sharing melalui kabel Lightning atau USB-C, pemacu kilat USB, atau iXpand Flash Drive. Ada Apple Time Capsule, WD My Cloud, Synology, QNAP, atau NAS lain yang mendedahkan SMB / WebDAV / DLNA / FTP / SFTP? Sambungkan sekali dan strim keseluruhan perpustakaan anda tanpa mengambil sebarang storan peranti.
 
-### Sesuaikan Bunyi Anda dengan Equalizer
+### Sesuaikan Bunyi Anda dengan Penyama
 
-Flacbox merangkumi equalizer 10-band dengan pratetap gaya iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz, dan banyak lagi), preamplifier, dan kemampuan untuk menyimpan pratetap anda sendiri. Sama ada anda menala untuk sepasang IEM audiofil, HomePod mini, atau stereo kereta, anda boleh membentuk bunyi dengan tepat seperti yang anda suka.
+Flacbox merangkumi penyama 10-band dengan pratetap gaya iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz, dan banyak lagi), prapenguat, dan kemampuan untuk menyimpan pratetap anda sendiri. Sama ada anda menala untuk sepasang IEM audiofil, HomePod mini, atau stereo kereta, anda boleh membentuk bunyi dengan tepat seperti yang anda suka.
 
 ### Mesra Buku Audio
 
@@ -67,7 +67,7 @@ Flacbox hanya menggunakan SDK rasmi dan log masuk berasaskan OAuth dari setiap p
 
 ### Memulakan dengan Flacbox
 
-Panduan ini membawa anda melalui setiap bahagian Flacbox pada iPhone, iPad, dan Mac — dari menyambungkan perkhidmatan awan, menganjurkan perpustakaan anda, memindahkan fail, dan mengurus senarai main, hingga menala equalizer dan mengkonfigurasi enjin audio. Gunakan kad di bawah untuk melompat terus ke bahagian yang anda perlukan.
+Panduan ini membawa anda melalui setiap bahagian Flacbox pada iPhone, iPad, dan Mac — dari menyambungkan perkhidmatan awan, menganjurkan perpustakaan anda, memindahkan fail, dan mengurus senarai main, hingga menala penyama dan mengkonfigurasi enjin audio. Gunakan kad di bawah untuk melompat terus ke bahagian yang anda perlukan.
 
 {{< cards cols="2">}}
 
@@ -77,11 +77,11 @@ Panduan ini membawa anda melalui setiap bahagian Flacbox pada iPhone, iPad, dan 
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Perpustakaan Muzik" subtitle="Lagu, Album, Artis, Genre, Penggubah — segerak, cari, edit metadata." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Senarai Main" subtitle="Bina, import M3U / M3U8 / CUE, susun semula, dan eksport ke M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Senarai main" subtitle="Bina, import M3U / M3U8 / CUE, susun semula, dan eksport ke M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Fail Tempatan" subtitle="Muzik luar talian, pemacu USB, Wi-Fi Drive, pengurus fail, folder luar talian." >}}
 
-{{< ls-card icon="play" link="/docs/guide/flacbox/flacbox-guide-player" title="Pemain Audio" subtitle="Keluaran hi-res, equalizer, pic, penanda buku, AirPlay, Chromecast, kelajuan, pemasa tidur." >}}
+{{< ls-card icon="play" link="/docs/guide/flacbox/flacbox-guide-player" title="Pemain Audio" subtitle="Keluaran hi-res, penyama, pic, penanda buku, AirPlay, Chromecast, kelajuan, pemasa tidur." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/flacbox/flacbox-guide-settings" title="Tetapan" subtitle="Enjin audio, perpustakaan, pengurus fail, CarPlay, widget, personalisasi, bahasa, sandaran." >}}
 

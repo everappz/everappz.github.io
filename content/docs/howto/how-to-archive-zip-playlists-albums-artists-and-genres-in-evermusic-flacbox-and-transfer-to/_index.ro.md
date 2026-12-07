@@ -48,7 +48,7 @@ Acest ghid complet vă va ghida prin procesul de arhivare (ZIP) a listelor de re
 - Odată ce arhivarea este completă, va apărea o **Alertă informativă**.  
   Puteți:
   - Închide alerta.
-  - Selecta **Afișare fișier** pentru a localiza arhiva în aplicație.
+  - Selecta **Afișați fișierul** pentru a localiza arhiva în aplicație.
 
 ![Imagine](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -79,7 +79,7 @@ Atingând fișierul M3U generat, puteți vizualiza toate pistele listei de redar
 2. Deschideți aplicația pe dispozitivul nou și localizați arhiva în directorul local.
 3. Atingeți arhiva pentru a dezarhiva conținutul.
 4. Navigați la secțiunea **Liste de redare**:
-   - Atingeți **Mai multe acțiuni** și selectați **Importare listă de redare din fișier**.
+   - Atingeți **Mai multe acțiuni** și selectați **Importați lista de redare**.
 
 ![Imagine](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

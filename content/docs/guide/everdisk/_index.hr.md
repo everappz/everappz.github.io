@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk pretvara vaš iPhone ili iPad u **bežični disk** i u čvorište koje se povezuje i s vašim ostalim uređajima. Dijelite datoteke, fotografije, videozapise i glazbu koje sami odaberete, a do njih može doći sve što se nalazi na vašoj lokalnoj mreži - pametni TV, Mac ili PC, web preglednik ili drugi telefon. Nema računa, nema oblaka i ništa dodatno ne treba instalirati na drugoj strani. Samo dodirnete **Start** i spremni ste.
+Everdisk pretvara vaš iPhone ili iPad u **bežični disk** i u čvorište koje se povezuje i s vašim ostalim uređajima. Dijelite datoteke, fotografije, videozapise i glazbu koje sami odaberete, a do njih može doći sve što se nalazi na vašoj lokalnoj mreži - pametni TV, Mac ili PC, web preglednik ili drugi telefon. Nema računa, nema oblaka i ništa dodatno ne treba instalirati na drugoj strani. Samo dodirnete **Pokreni** i spremni ste.
 
 Aplikacija istovremeno pokreće **pet poslužitelja**, pa se svaki uređaj povezuje na način koji mu odgovara:
 
@@ -28,7 +28,7 @@ Ovaj vodič objašnjava svaki dio aplikacije korak po korak. Odaberite odjeljak 
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Dijeljenje" subtitle="Dodirnite Start, odaberite što želite dijeliti i pokrenite svih pet poslužitelja odjednom. Upoznajte zaslon Dijeljenje od početka do kraja." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Dijeljenje" subtitle="Dodirnite Pokreni, odaberite što želite dijeliti i pokrenite svih pet poslužitelja odjednom. Upoznajte zaslon Dijeljenje od početka do kraja." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Povežite svoje uređaje" subtitle="Kako se TV, Mac ili PC, web preglednik, drugi telefon ili USB kabel povezuju s vašim dijeljenim datotekama." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

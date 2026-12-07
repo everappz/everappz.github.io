@@ -1,9 +1,9 @@
 ---
-title: "Evermusic 6.8: Aliyun Drive, Synology, Novos Estilos de UI"
+title: "Evermusic 6.8: Aliyun Drive, Synology, novos estilos de interface"
 date: 2024-09-17
-description: "Evermusic 6.8 adiciona suporte a Aliyun Drive e Synology NAS, novos efeitos de rolagem de capas de álbum, tela de reprodutor mínima, gerenciamento de arquivos arrastar e soltar e carregamento mais rápido de artes."
-keywords: ["atualização Evermusic", "reprodutor de música Aliyun Drive", "música Synology NAS", "reprodutor de música em nuvem iOS", "reprodutor de áudio iOS", "estilos de capa de álbum", "navegador de arquivos arrastar e soltar", "Evermusic 6.8", "reprodutor FLAC iOS", "reprodutor de música QuickConnect", "streaming de música NAS iPhone"]
-tags: ["Evermusic", "Aliyun Drive", "Synology", "Capas de Álbum", "Música em Nuvem", "App de Música iOS", "Novidades"]
+description: "O Evermusic 6.8 adiciona suporte para Aliyun Drive e Synology NAS, novos efeitos de deslocamento de capas de álbum, ecrã de leitor minimalista, gestão de ficheiros por arrastar e largar e carregamento mais rápido de capas."
+keywords: ["atualização Evermusic", "leitor de música Aliyun Drive", "música Synology NAS", "leitor de música na nuvem iOS", "leitor de áudio iOS", "estilos de capa de álbum", "navegador de ficheiros arrastar e largar", "Evermusic 6.8", "leitor FLAC iOS", "leitor de música QuickConnect", "streaming de música NAS iPhone"]
+tags: ["Evermusic", "Aliyun Drive", "Synology", "Capas de álbum", "Música na nuvem", "App de música iOS", "Novidades"]
 cascade:
   type: docs
 authors:
@@ -14,26 +14,26 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Resumo:** Evermusic 6.8 adiciona integração com Aliyun Drive e Synology NAS (com QuickConnect), seis novos efeitos de rolagem de capas de álbum, um reprodutor minimalista em tela cheia, gerenciamento de arquivos arrastar e soltar e carregamento mais rápido de artes de álbum. Disponível agora para iOS e macOS.
+**Resumo:** O Evermusic 6.8 adiciona integração com o Aliyun Drive e o Synology NAS (com QuickConnect), seis novos efeitos de deslocamento de capas de álbum, um leitor minimalista em ecrã inteiro, gestão de ficheiros por arrastar e largar e carregamento mais rápido das capas de álbum. Já disponível para iOS e macOS.
 
-## Reprodutor Minimalista em Tela Cheia
+## Leitor minimalista em ecrã inteiro
 
-Um novo **estilo de capa de álbum em tela cheia** oferece uma tela de reprodução limpa e sem distrações. Apenas controles essenciais são visíveis, deixando a arte em destaque.
+Um novo **estilo de capa de álbum em ecrã inteiro** oferece um ecrã de reprodução limpo e sem distrações. Apenas os controlos essenciais ficam visíveis, deixando a capa em destaque.
 
 > Ativar em:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Definições > Leitor de áudio > Personalização > Estilo do ecrã do leitor de áudio`
 
-## Suporte a Aliyun Drive (阿里云盘)
+## Suporte para Aliyun Drive (阿里云盘)
 
-Evermusic agora se conecta ao **Aliyun Drive**, um dos serviços de armazenamento em nuvem mais populares da China. Acesse seus arquivos de música diretamente pelo aplicativo. Esta adição foi um pedido frequente dos usuários.
+O Evermusic liga-se agora ao **Aliyun Drive**, um dos serviços de armazenamento na nuvem mais populares da China. Aceda aos seus ficheiros de música diretamente a partir da aplicação. Esta adição era um pedido frequente dos utilizadores.
 
 ## Synology NAS via QuickConnect
 
-Conecte seu **Synology NAS** usando **QuickConnectID** para acesso remoto sem configuração manual de IP ou VPNs. Transmita sua biblioteca de música do NAS de qualquer lugar.
+Ligue o seu **Synology NAS** através do **QuickConnectID** para acesso remoto sem configuração manual de IP ou VPN. Transmita a sua biblioteca de música do NAS a partir de qualquer lugar.
 
-## Seis Novos Efeitos de Rolagem de Capas de Álbum
+## Seis novos efeitos de deslocamento de capas de álbum
 
-Navegue pela sua biblioteca com novos estilos visuais para capas de álbum:
+Navegue pela sua biblioteca com novos estilos visuais para as capas de álbum:
 
 - MacDoc  
 - Linear  
@@ -43,52 +43,52 @@ Navegue pela sua biblioteca com novos estilos visuais para capas de álbum:
 - CoverFlow
 
 > Ajustar em:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Definições > Leitor de áudio > Personalização > Estilo de deslocamento das capas de álbuns`
 
-## Células de Lista Compactas para Telas Pequenas
+## Células de lista compactas para ecrãs pequenos
 
-Controle o layout das células da lista com **modo compacto**, espaçamento reduzido e **ícones menores**. Isso ajuda a maximizar o conteúdo visível em dispositivos menores.
+Controle o esquema das células da lista com o **modo compacto**, espaçamento reduzido e **ícones mais pequenos**. Isto ajuda a maximizar o conteúdo visível em dispositivos mais pequenos.
 
 > Personalizar em:  
-> `Settings > Personalization > List Cells Style`
+> `Definições > Personalização > Aparência dos itens na lista`
 
-## Gerenciamento de Arquivos Arrastar e Soltar
+## Gestão de ficheiros por arrastar e largar
 
-Mova e organize arquivos diretamente no navegador de arquivos usando **arrastar e soltar**. Reorganize sua coleção de músicas sem sair do aplicativo.
+Mova e organize ficheiros diretamente no navegador de ficheiros através de **arrastar e largar**. Reorganize a sua coleção de músicas sem sair da aplicação.
 
-## Carregamento Mais Rápido de Capas de Álbum
+## Carregamento mais rápido das capas de álbum
 
-As artes de álbum agora carregam de forma mais eficiente em:
+As capas de álbum carregam agora de forma mais eficiente em:
 
-- Visualizações de gênero  
-- Visualizações de álbuns e faixas  
-- Arquivos armazenados na nuvem com artes incorporadas
+- Vistas de género  
+- Vistas de álbuns e faixas  
+- Ficheiros armazenados na nuvem com capas incorporadas
 
-> Ativar suporte a capas incorporadas para arquivos na nuvem em:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> Ative o suporte para capas incorporadas em ficheiros na nuvem em:  
+> `Definições > Biblioteca > Capas de álbuns > Carregar capas de álbuns de ficheiros online`
 
-## Correção de Capas da Biblioteca iTunes
+## Correção das capas da biblioteca do iTunes
 
-Um bug antigo em que **capas de álbum de bibliotecas iTunes** não eram exibidas foi resolvido. As artes para faixas do iTunes agora aparecem corretamente.
+Foi resolvido um erro antigo em que as **capas de álbum das bibliotecas do iTunes** não eram apresentadas. As capas das faixas do iTunes aparecem agora corretamente.
 
-## O Que Esta Atualização Significa
+## O que esta atualização significa
 
-Evermusic 6.8 foca em três áreas: compatibilidade mais ampla com nuvem (Aliyun Drive, Synology), personalização mais profunda (estilos do reprodutor, efeitos de capas, layouts compactos) e melhorias de desempenho (artes mais rápidas, arrastar e soltar). Atualize agora e experimente os novos recursos.
+O Evermusic 6.8 centra-se em três áreas: compatibilidade mais ampla com a nuvem (Aliyun Drive, Synology), personalização mais profunda (estilos do leitor, efeitos de capas, esquemas compactos) e melhorias de desempenho (capas mais rápidas, arrastar e largar). Atualize agora e experimente as novas funcionalidades.
 
-## Perguntas Frequentes
+## Perguntas frequentes
 
-{{% ls-details title="Como conecto o Synology NAS ao Evermusic?" closed="true" %}}
-Vá para a aba Conexões, selecione Synology e insira seu QuickConnectID. Evermusic se conecta diretamente sem necessidade de endereços IP ou configuração de VPN.
+{{% ls-details title="Como ligo o Synology NAS ao Evermusic?" closed="true" %}}
+Aceda ao separador Ligações, selecione Synology e introduza o seu QuickConnectID. O Evermusic liga-se diretamente, sem necessidade de endereços IP ou configuração de VPN.
 {{% /ls-details %}}
 
-{{% ls-details title="O Aliyun Drive é gratuito para usar com Evermusic?" closed="true" %}}
-Sim. Se você tem uma conta Aliyun Drive, pode conectá-la ao Evermusic sem custo adicional. Os limites de armazenamento dependem do seu plano Aliyun Drive.
+{{% ls-details title="O Aliyun Drive é gratuito para utilizar com o Evermusic?" closed="true" %}}
+Sim. Se tiver uma conta Aliyun Drive, pode ligá-la ao Evermusic sem custos adicionais. Os limites de armazenamento dependem do seu plano Aliyun Drive.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso personalizar o estilo de rolagem das capas de álbum?" closed="true" %}}
-Sim. Vá para Settings > Audio Player > Personalization > Album Covers Scrolling Style e escolha entre seis opções: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder ou CoverFlow.
+{{% ls-details title="Posso personalizar o estilo de deslocamento das capas de álbum?" closed="true" %}}
+Sim. Aceda a Definições > Leitor de áudio > Personalização > Estilo de deslocamento das capas de álbuns e escolha um estilo como Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder ou Cover Flow.
 {{% /ls-details %}}
 
-{{% ls-details title="A tela do reprodutor mínimo funciona com todos os dispositivos?" closed="true" %}}
-Sim. O estilo de capa de álbum em tela cheia está disponível em todos os iPhones, iPads e Macs compatíveis executando Evermusic 6.8 ou posterior.
+{{% ls-details title="O ecrã do leitor minimalista funciona em todos os dispositivos?" closed="true" %}}
+Sim. O estilo de capa de álbum em ecrã inteiro está disponível em todos os iPhones, iPads e Macs compatíveis com o Evermusic 6.8 ou posterior.
 {{% /ls-details %}}

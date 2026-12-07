@@ -22,7 +22,7 @@ o conectar tu memoria USB usando el [Apple Lightning to USB 3 Camera Adapter](ht
 
 ![Lector de tarjetas Apple Lightning 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-En este caso, abre la aplicación Evermusic, Flacbox o Evertag y navega a la pestaña "Archivos locales". Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir archivos..." para activar el "Selector de archivos externos".
+En este caso, abre la aplicación Evermusic, Flacbox o Evertag y navega a la pestaña "Archivos locales". Desplázate hacia abajo hasta la sección "Archivos en este iPhone" y toca "Abrir los archivos..." para activar el "Selector de archivos externos".
 
 ![Evermusic: Sección de archivos en este iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
@@ -66,7 +66,7 @@ Toca el icono del accesorio conectado para abrirlo y obtener la lista de archivo
 
 Una vez que abras cualquier carpeta con música, verás todos los archivos de audio disponibles. Solo toca cualquier archivo para iniciar la reproducción. Puedes activar un ecualizador en la pantalla del reproductor o transmitir contenido de audio a AirPlay (Sonos, Apple TV) o un dispositivo Google Chromecast.
 
-Puedes usar el gestor de archivos integrado para COPIAR, MOVER, RENOMBRAR, ELIMINAR tus archivos. También puedes agregar archivos de audio a la biblioteca de música en las aplicaciones Evermusic o Flacbox. Y por supuesto, puedes copiar archivos de audio de la memoria flash a la memoria de tu iPhone.
+Puedes usar el gestor de archivos integrado para COPIAR, MOVER, RENOMBRAR, ELIMINAR tus archivos. También puedes añadir archivos de audio a la biblioteca de música en las aplicaciones Evermusic o Flacbox. Y por supuesto, puedes copiar archivos de audio de la memoria flash a la memoria de tu iPhone.
 
 ¡Disfruta de la libertad de acceder y gestionar tu música sin esfuerzo con estos simples pasos, y di adiós a las limitaciones de almacenamiento!
 

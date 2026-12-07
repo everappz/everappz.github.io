@@ -48,9 +48,9 @@ Zapnutí zobrazí krátké varování, protože umožňuje ostatním lidem měni
 Pokud uvidíte zařízení, které nepoznáváte:
 
 1. Na obrazovce Sdílení jej najděte pod **Kdo je připojen**.
-2. Klepněte na jeho tlačítko dalších akcí a zvolte **Blokovat toto zařízení**.
+2. Klepněte na jeho tlačítko dalších akcí a zvolte **Zablokovat toto zařízení**.
 
-Blokovaná zařízení jsou uvedena v **Nastavení → Sdílení → Přístup → Blokovaná zařízení**, kde můžete některé **odblokovat** nebo zvolit **Odblokovat vše**. Blokování sleduje zařízení, i když se jeho síťová adresa změní (pro připojení Prohlížeč, Počítač a TV).
+Blokovaná zařízení jsou uvedena v **Nastavení → Sdílení → Přístup → Zablokovaná zařízení**, kde můžete některé **odblokovat** nebo zvolit **Odblokovat všechna zařízení**. Blokování sleduje zařízení, i když se jeho síťová adresa změní (pro připojení Prohlížeč, Počítač a TV).
 
 ## Koš vs. trvalé smazání
 

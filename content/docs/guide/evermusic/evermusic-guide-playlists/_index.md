@@ -38,7 +38,7 @@ This prompts the "Add songs" dialog, where you can choose which tracks to add to
 - **Files on This iPhone/iPad/Mac**: Audio files located in other folders on your device, outside the app.
 - **Connections**: Online files stored in connected cloud storage services.
 
-By default, you can add a track to a playlist only once. To allow duplicated songs in a playlist, enable this feature in the app Settings - Music library - Playlists - Duplicates in a playlist - Enable.
+By default, you can add a track to a playlist only once. To allow duplicated songs in a playlist, enable this feature in the app Settings - Library - Playlists - Duplicates in a playlist - Enable.
 
 ## Import Playlist
 
@@ -83,7 +83,7 @@ You can access actions for a playlist by tapping the "..." button near the playl
 - **Play later:** Adds playlist tracks to the bottom of the existing player queue.
 - **Edit image:** Edit the playlist's artwork image.
 - **Enable offline mode:** Enables offline mode for the playlist. In this scenario, both existing and new tracks will be downloaded automatically. Read more about offline mode [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Export songs list:** You can export this playlist to different formats as described [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Export list:** You can export this playlist to different formats as described [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Add to archive:** You can archive this playlist including m3u file, album cover, and all tracks as described [here](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
 - **Add songs:** Add more songs to the current playlist.
 - **Rename:** Rename the playlist.
@@ -101,12 +101,12 @@ You can access actions for a playlist by tapping the "..." button in the top rig
 - **Play next:** Adds playlist tracks to the top of the existing player queue.
 - **Play later:** Adds playlist tracks to the bottom of the existing player queue.
 - **Add songs:** Add new songs to the playlist.
-- **Rearrange songs:** Manually change the order of songs in the playlist using drag-and-drop.
+- **Change the order of songs:** Manually change the order of songs in the playlist using drag-and-drop.
 - **Rename:** Rename the current playlist.
 - **Edit image:** Edit the album artwork for the current playlist.
-- **Export songs list:** Export this playlist to different formats. You can read more [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Export list:** Export this playlist to different formats. You can read more [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Add to archive:** Zip current playlist including all tracks and m3u file. You can read more [here](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sort:** Change the order of tracks in the playlist. Sorting options include "Song title," "Song number," "Album," "Artist," "Album artist," "Genre," "Composer," "Rating," "Year," "Beats per minute," "Duration," "File name," "File modification date," "File creation date," and "Manual." The "Manual" sort option allows manual reordering of songs using drag-and-drop.
+- **Sort:** Change the order of tracks in the playlist. Sorting options include "Title of the track," "Number of the track," "Album," "Artist," "Album artist," "Genre," "Composer," "Rating," "Year," "Beats per minute," "Duration," "File name," "File modification date," "File creation date," and "Manual." The "Manual" sort option allows manual reordering of songs using drag-and-drop.
 - **Search:** Search for a specific song within the current playlist.
 - **Grid/List:** Change the screen layout presentation.
 - **Delete playlist:** Delete the playlist from the Music library. Importantly, this action does not delete tracks from your storage, and it cannot be undone.
@@ -145,16 +145,16 @@ Each track in a playlist has a list of actions, accessible by tapping the "..." 
 
 - **Play next:** Adds the track to the top of the player queue.
 - **Play later:** Appends the track to the bottom of the player queue.
-- **Add to a playlist:** Adds the track to a playlist.
+- **Add to playlist:** Adds the track to a playlist.
 - **Add to favorites:** Marks the track as a favorite for quick access.
-- **Download:** Makes the track available offline. It will appear in the transfer queue and the "Local Files" tab in the "Downloaded music" section of the Music library.
+- **Download:** Makes the track available offline. It will appear in the transfer queue, the "Local Files" tab, and the "Local files" section of the Library.
 - **Edit audio tags:** Opens the built-in tags editor for changing track metadata.
 - **Open in:** Exports the track and opens it in another app.
 - **Show in folder:** Reveals the folder where the audio file is located.
 - **Show in Finder:** For files imported from your Mac, this action reveals the folder where the audio file is located on your Mac computer.
 - **Delete from playlist:** Deletes the track from the playlist.
-- **Delete from cloud service:** Deletes the track from the playlist and the associated cloud service. Please note that this action cannot be undone.
-- **Delete from music library:** Deletes the track from the music library, leaving the file on storage untouched.
+- **Delete from cloud storage:** Deletes the track from the playlist and the associated cloud service. Please note that this action cannot be undone.
+- **Delete from library:** Deletes the track from the music library, leaving the file on storage untouched.
 
 ## Accessibility
 
@@ -163,7 +163,7 @@ Our app is fully accessible with VoiceOver technology, ensuring every component 
 For adjusting track position in a playlist with VoiceOver:
 
 1. Open a playlist and tap the "More" button.
-2. Select "Change Songs Order." The view will switch to editing mode.
+2. Select "Change the Order of Songs." The view will switch to editing mode.
 3. Tap the reorder indicator icon near the track title to give it focus.
 4. Double-tap the reorder indicator icon quickly. On the second tap, do not release your finger—hold it until you hear a sound indicating the cell is ready to be moved.
 5. Now, you can move the cell to a new position.

@@ -59,72 +59,72 @@ Perubahan disimpan secara automatik. Di bawah ialah apa yang dilakukan setiap ke
 
 **Apa yang dilakukannya:** Sesetengah lagu dimaster lebih kuat daripada yang lain, jadi anda terus mencapai kawalan kelantangan. Penormalan Kelantangan mengukur kelantangan tanggapan sebenar setiap trek dan meratakannya dengan lembut ke arah sasaran yang konsisten, supaya segalanya dimainkan pada kelantangan yang lebih kurang sama. Ia menggunakan standard kelantangan gred penyiaran **EBU R128** (ITU-R BS.1770), berfungsi dalam masa nyata pada mana-mana sumber, dan — tidak seperti ReplayGain — **tidak memerlukan tag kelantangan dalam fail anda** dan tidak pernah mengubah audio.
 
-**Pratetap:** Ringan, Standard, Kuat, dan Malam.
+**Pratetap:** Light, Standard, Strong, dan Night.
 
 **Kawalan lanjutan:**
 
-- **Kelantangan sasaran** — kelantangan yang setiap trek diratakan ke arahnya, dipaparkan dalam LUFS. Lebih tinggi (contohnya, −14 LUFS) membuatkan segalanya dimainkan lebih kuat secara keseluruhan; lebih rendah (−23 LUFS) lebih perlahan dan lebih tenang.
-- **Rangsangan maksimum** — mengehadkan sejauh mana trek perlahan boleh diperkuatkan, dalam dB. Nilai yang lebih tinggi membawa rakaman lembut lebih dekat ke sasaran.
+- **Target loudness** — kelantangan yang setiap trek diratakan ke arahnya, dipaparkan dalam LUFS. Lebih tinggi (contohnya, −14 LUFS) membuatkan segalanya dimainkan lebih kuat secara keseluruhan; lebih rendah (−23 LUFS) lebih perlahan dan lebih tenang.
+- **Max boost** — mengehadkan sejauh mana trek perlahan boleh diperkuatkan, dalam dB. Nilai yang lebih tinggi membawa rakaman lembut lebih dekat ke sasaran.
 
-**Cara menggunakannya:** Hidupkannya dan pilih **Standard** untuk kelantangan gaya penstriman, atau **Malam** untuk pendengaran lewat petang yang konsisten dan perlahan. Bagus untuk senarai main dirombak yang mencampur rakaman lama dan baru.
+**Cara menggunakannya:** Hidupkannya dan pilih **Standard** untuk kelantangan gaya penstriman, atau **Night** untuk pendengaran lewat petang yang konsisten dan perlahan. Bagus untuk senarai main dirombak yang mencampur rakaman lama dan baru.
 
 ## Compressor
 
 **Apa yang dilakukannya:** Dalam satu lagu, bahagian perlahan boleh terlalu lembut dan bahagian kuat terlalu kuat. Compressor menariknya lebih rapat supaya seluruh trek mudah didengar — di dalam kereta, semasa berlari, atau di mana-mana yang bising. Ia adalah pemproses dinamik penuh yang dibina atas `AUDynamicsProcessor` Apple.
 
-**Pratetap:** Telus, Lembut, Standard, Berat, Suara / Podcast, Rakaman Lama, Lewat Malam, Dialog Filem, Padanan Penstriman, dan Kelantangan Maksimum.
+**Pratetap:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match, dan Maximum Loudness.
 
 **Kawalan lanjutan (tujuh peluncur):**
 
-- **Ambang** — aras di mana pemampatan bermula. Lebih rendah memampatkan lebih banyak.
-- **Ruang kepala** — ruang di atas ambang sebelum pengehadan keras terlibat.
-- **Nisbah pengembangan** — sekuat mana bunyi yang sangat perlahan (seperti bunyi latar) ditarik ke bawah.
-- **Ambang pengembangan** — aras di mana pintu gating itu bermula di bawahnya.
-- **Serangan** — sepantas mana kesan bertindak balas kepada puncak kuat yang tiba-tiba.
-- **Pelepasan** — sepantas mana ia melepaskan selepas bahagian kuat berlalu.
-- **Gain induk** — rangsangan gantian akhir yang digunakan selepas pemprosesan.
+- **Threshold** — aras di mana pemampatan bermula. Lebih rendah memampatkan lebih banyak.
+- **Headroom** — ruang di atas ambang sebelum pengehadan keras terlibat.
+- **Expansion ratio** — sekuat mana bunyi yang sangat perlahan (seperti bunyi latar) ditarik ke bawah.
+- **Expansion threshold** — aras di mana pintu gating itu bermula di bawahnya.
+- **Attack** — sepantas mana kesan bertindak balas kepada puncak kuat yang tiba-tiba.
+- **Release** — sepantas mana ia melepaskan selepas bahagian kuat berlalu.
+- **Master gain** — rangsangan gantian akhir yang digunakan selepas pemprosesan.
 
-**Cara menggunakannya:** Untuk kebanyakan pendengaran, hidupkannya dan pilih **Standard**. Pilih **Suara / Podcast** atau **Dialog Filem** untuk kandungan pertuturan, **Lewat Malam** untuk pendengaran perlahan, atau **Kelantangan Maksimum** untuk hasil yang paling kuat dan paling rata.
+**Cara menggunakannya:** Untuk kebanyakan pendengaran, hidupkannya dan pilih **Standard**. Pilih **Voice / Podcast** atau **Movie Dialog** untuk kandungan pertuturan, **Late Night** untuk pendengaran perlahan, atau **Maximum Loudness** untuk hasil yang paling kuat dan paling rata.
 
 ## Reverb
 
 **Apa yang dilakukannya:** Membuatkan muzik berbunyi seperti dimainkan dalam ruang sebenar, dengan ekor gema semula jadi — dari bilik intim hingga dewan besar atau katedral. Dibina atas `AVAudioUnitReverb` Apple.
 
-**Pratetap (13):** Bilik Kecil, Bilik Sederhana, Bilik Besar, Dewan Sederhana, Dewan Besar, Plate, Bilik Kebal Sederhana, Bilik Kebal Besar, Katedral, dan beberapa variasi dewan dan bilik.
+**Pratetap (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral, dan beberapa variasi dewan dan bilik.
 
 **Kawalan lanjutan:**
 
-- **Campuran** — berapa banyak reverb hendak diadun, dari 0% (kering, bunyi asal) hingga 100% (sepenuhnya ke dalam ruang yang dipilih).
+- **Mix** — berapa banyak reverb hendak diadun, dari 0% (kering, bunyi asal) hingga 100% (sepenuhnya ke dalam ruang yang dipilih).
 
-**Cara menggunakannya:** Hidupkannya, pilih satu ruang (contohnya, **Dewan Sederhana** untuk rasa hangat dan lapang), dan kekalkan **Campuran** sederhana — sedikit sudah memadai. Gunakannya untuk menambah udara pada rakaman mikrofon dekat atau "kering".
+**Cara menggunakannya:** Hidupkannya, pilih satu ruang (contohnya, **Medium Hall** untuk rasa hangat dan lapang), dan kekalkan **Mix** sederhana — sedikit sudah memadai. Gunakannya untuk menambah udara pada rakaman mikrofon dekat atau "kering".
 
 ## Crossfeed
 
 **Apa yang dilakukannya:** Pada fon kepala, saluran kiri dan kanan kekal terpisah sepenuhnya, yang boleh membuatkan muzik terasa terperangkap di dalam kepala anda — terutamanya pada campuran stereo lama yang dipanning keras. Crossfeed mengadun sedikit jumlah tersaring setiap saluran ke saluran satu lagi, sebagaimana telinga anda secara semula jadi mendengar pembesar suara dalam bilik, supaya bunyi terasa lebih semula jadi dan kurang meletihkan pada pendengaran panjang. Ia dibina atas algoritma **Bauer stereophonic-to-binaural (bs2b)** yang terkenal.
 
-**Pratetap (6):** Halus, Chu Moy, Kuat, Jan Meier, Seperti Pembesar Suara, dan Stereo Vintaj.
+**Pratetap (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like, dan Vintage Stereo.
 
 **Kawalan lanjutan:**
 
-- **Pemotong (cutoff)** — di mana lelehan antara saluran mula menurun. Nilai yang lebih rendah memberikan kesan yang lebih hangat dan lebih ketara.
-- **Aras suapan** — berapa banyak satu saluran meleleh ke saluran lain. Nilai yang lebih tinggi berbunyi lebih seperti pembesar suara.
+- **Cutoff** — di mana lelehan antara saluran mula menurun. Nilai yang lebih rendah memberikan kesan yang lebih hangat dan lebih ketara.
+- **Feed level** — berapa banyak satu saluran meleleh ke saluran lain. Nilai yang lebih tinggi berbunyi lebih seperti pembesar suara.
 
-**Cara menggunakannya:** Ini ialah kesan **fon kepala** — biarkan ia dimatikan untuk pembesar suara. Hidupkannya dan cuba **Chu Moy** atau **Jan Meier** (kedua-duanya kegemaran audiophile), atau **Stereo Vintaj** untuk rakaman 1960-an dan 1970-an yang dipanning keras.
+**Cara menggunakannya:** Ini ialah kesan **fon kepala** — biarkan ia dimatikan untuk pembesar suara. Hidupkannya dan cuba **Chu Moy** atau **Jan Meier** (kedua-duanya kegemaran audiophile), atau **Vintage Stereo** untuk rakaman 1960-an dan 1970-an yang dipanning keras.
 
 ## Delay (Gema)
 
 **Apa yang dilakukannya:** Mengulang bunyi seperti gema di pergunungan. Sedikit membuatkan muzik terasa lebih penuh; lebih banyak meninggalkan gema berirama yang jelas selepas setiap nota. Dibina atas `AVAudioUnitDelay` Apple.
 
-**Pratetap (10):** Slapback, Doubler, Gema Pendek, Standard, Gema Pita, Gema Terang, Gema Panjang, Dub, Lapang, dan Ambien.
+**Pratetap (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious, dan Ambient.
 
 **Kawalan lanjutan:**
 
-- **Masa delay** — jeda antara bunyi asal dan gemanya. Pendek ialah slap ketat; panjang ialah ulangan yang jelas.
-- **Maklum balas** — berapa kali gema berulang sebelum pudar.
-- **Nada** — menapis kecerahan daripada gema untuk bunyi yang lebih hangat dan seperti pita.
-- **Campuran** — berapa banyak gema hendak diadun.
+- **Delay time** (masa delay) — jeda antara bunyi asal dan gemanya. Pendek ialah slap ketat; panjang ialah ulangan yang jelas.
+- **Feedback** — berapa kali gema berulang sebelum pudar.
+- **Tone** — menapis kecerahan daripada gema untuk bunyi yang lebih hangat dan seperti pita.
+- **Mix** — berapa banyak gema hendak diadun.
 
-**Cara menggunakannya:** Hidupkannya dan mulakan dengan **Slapback** atau **Gema Pita** untuk kedalaman halus, atau **Ambien** dan **Dub** untuk ekor yang panjang dan lapang.
+**Cara menggunakannya:** Hidupkannya dan mulakan dengan **Slapback** atau **Tape Echo** untuk kedalaman halus, atau **Ambient** dan **Dub** untuk ekor yang panjang dan lapang.
 
 ## Distortion
 
@@ -134,10 +134,10 @@ Perubahan disimpan secara automatik. Di bawah ialah apa yang dilakukan setiap ke
 
 **Kawalan lanjutan:**
 
-- **Pra-gain** — sekuat mana isyarat memacu distortion. Lebih tinggi lebih agresif.
-- **Campuran** — berapa banyak distortion hendak diadun dengan bunyi bersih.
+- **Pre-gain** — sekuat mana isyarat memacu distortion. Lebih tinggi lebih agresif.
+- **Mix** — berapa banyak distortion hendak diadun dengan bunyi bersih.
 
-**Cara menggunakannya:** Hidupkannya, pilih satu pratetap watak, dan kekalkan **Campuran** rendah melainkan anda mahu bunyi yang rosak teruk. Menyeronokkan pada trek elektronik dan eksperimental.
+**Cara menggunakannya:** Hidupkannya, pilih satu pratetap watak, dan kekalkan **Mix** rendah melainkan anda mahu bunyi yang rosak teruk. Menyeronokkan pada trek elektronik dan eksperimental.
 
 ## Bagaimana Kesan Ini Dibina
 
@@ -155,7 +155,7 @@ Ia juga berfungsi bersama **penyama grafik 10 jalur** Evermusic dan **main balik
 ## Petua
 
 - **Mulakan dalam mod Mudah.** Pilih satu pratetap dahulu; buka mod Lanjutan hanya apabila anda mahu menala halus.
-- **Kurang lebih baik** untuk Reverb, Delay, dan Distortion — kekalkan Campuran sederhana untuk hasil yang muzikal.
+- **Kurang lebih baik** untuk Reverb, Delay, dan Distortion — kekalkan Mix sederhana untuk hasil yang muzikal.
 - **Crossfeed adalah untuk fon kepala**, bukan pembesar suara.
 - **Penormalan Kelantangan + Compressor** bersama memberikan hasil yang paling konsisten dan mudah didengar untuk senarai main bercampur dan pendengaran dalam kereta.
 - Setiap peluncur mempunyai butang **set semula** jika anda mahu kembali ke lalainya.
@@ -183,11 +183,11 @@ Crossfeed mengadun sedikit jumlah tersaring setiap saluran stereo ke saluran sat
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Penormalan Kelantangan dan bagaimana ia berbeza daripada ReplayGain?" closed="true" %}}
-Penormalan Kelantangan mengekalkan setiap trek pada kelantangan yang konsisten dengan mengukur kelantangan tanggapan menggunakan standard EBU R128 dan meratakan ke arah sasaran. Tidak seperti ReplayGain, ia tidak memerlukan tag kelantangan dalam fail anda dan tidak mengubah audio — ia berfungsi secara langsung pada mana-mana sumber, termasuk strim awan dan radio internet. Pratetap: Ringan, Standard, Kuat, dan Malam.
+Penormalan Kelantangan mengekalkan setiap trek pada kelantangan yang konsisten dengan mengukur kelantangan tanggapan menggunakan standard EBU R128 dan meratakan ke arah sasaran. Tidak seperti ReplayGain, ia tidak memerlukan tag kelantangan dalam fail anda dan tidak mengubah audio — ia berfungsi secara langsung pada mana-mana sumber, termasuk strim awan dan radio internet. Pratetap: Light, Standard, Strong, dan Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah perbezaan antara mod Mudah dan Lanjutan?" closed="true" %}}
-Mod Mudah menunjukkan senarai pratetap dengan penerangan biasa, supaya anda boleh mendapatkan bunyi yang baik dengan satu ketikan. Mod Lanjutan menambah peluncur parameter (contohnya, Campuran untuk Reverb, atau tujuh kawalan Compressor) untuk penalaan halus yang tepat. Togol antara keduanya dengan butang mod di kanan atas setiap editor kesan.
+Mod Mudah menunjukkan senarai pratetap dengan penerangan biasa, supaya anda boleh mendapatkan bunyi yang baik dengan satu ketikan. Mod Lanjutan menambah peluncur parameter (contohnya, Mix untuk Reverb, atau tujuh kawalan Compressor) untuk penalaan halus yang tepat. Togol antara keduanya dengan butang mod di kanan atas setiap editor kesan.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa kawalan kesan kelihatan kelabu?" closed="true" %}}

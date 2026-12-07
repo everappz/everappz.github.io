@@ -219,7 +219,7 @@ Evermusic je besplatan offline glazbeni reproduktor za iPhone i Mac koji je razv
 
   {{< ls-feature-card title="Crossfade Reprodukcija" subtitle="Neka glazba neprekidno teče uz crossfade, gdje svaka nova pjesma nježno započinje prije nego što trenutna završi, za besprijekornu, neprekinutu reprodukciju bez tihih pauza." icon="switch-horizontal" >}}
 
-  {{< ls-feature-card title="Audio Efekti" subtitle="Oblikujte svoj zvuk pomoću ugrađenih audio efekata. Uključite normalizaciju glasnoće kako bi svaka pjesma bila jednake glasnoće te po želji dodajte reverb, delay, distorziju i prostorni zvuk." icon="chip" >}}
+  {{< ls-feature-card title="Audio efekti" subtitle="Oblikujte svoj zvuk pomoću ugrađenih audio efekata. Uključite normalizaciju glasnoće kako bi svaka pjesma bila jednake glasnoće te po želji dodajte reverb, delay, distorziju i prostorni zvuk." icon="chip" >}}
 
   {{< ls-feature-card title="Glazbeni Vizualizator" subtitle="Gledajte animirane vizuale preko cijelog zaslona koji reagiraju uživo na vašu glazbu u stvarnom vremenu. Odaberite iz velike knjižnice postavki ili ih pustite da se automatski izmjenjuju dok slušate." icon="sparkles" >}}
 
@@ -364,7 +364,7 @@ Doživotne kupnje i pretplate dijele se između iOS-a i Maca, koristeći iCloud 
 Evermusic koristi samo službeni SDK i sigurne veze za interakciju s povezanim cloud uslugama. Vaše korisničko ime i lozinka nisu dostupni aplikaciji. Svi zahtjevi iz aplikacije prema cloud usluzi su šifrirani.<br>
 Kada unesete korisničko ime i lozinku, aplikacija vam prikazuje službenu stranicu za autorizaciju koju pruža pružatelj cloud usluge i cijeli proces autorizacije odvija se izvan aplikacije. Pružatelj cloud usluge šalje auth-token aplikaciji nakon uspješne autorizacije i taj token se koristi za API pozive.<br><br>
 
-Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s pohranom u oblaku. Auth-token je pohranjen na vašem uređaju u sigurnoj pohrani sustava pod nazivom Keychain. Možete preuzeti svoje datoteke s povezane cloud usluge na uređaj i te datoteke bit će smještene u direktorij "Documents" aplikacije. Te datoteke možete ukloniti u bilo kojem trenutku koristeći ugrađeni upravitelj datoteka.<br>
+Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s pohranom u oblaku. Auth-token je pohranjen na vašem uređaju u sigurnoj pohrani sustava pod nazivom Keychain. Možete preuzeti svoje datoteke s povezane cloud usluge na uređaj i te datoteke bit će smještene u direktorij "Dokumenti" aplikacije. Te datoteke možete ukloniti u bilo kojem trenutku koristeći ugrađeni upravitelj datoteka.<br>
 Aplikacija ne dijeli nikakve informacije s povezanog cloud računa. Možete opozvati pristup svom cloud računu u bilo kojem trenutku otvaranjem stranice postavki računa u web pregledniku.<br><br>
 
 Za opoziv auth-tokena prijavite se na svoj račun u web pregledniku i navigirajte na stranicu postavki. Tamo možete pronaći sve aplikacije trećih strana koje su povezane s vašim cloud računom i ukloniti bilo koju od njih.<br><br>
@@ -377,7 +377,7 @@ Također možete odspojiti povezane cloud račune u aplikaciji i auth-token će 
 {{% ls-details title="Kako stvoriti popis za reprodukciju u Evermusicu?" closed="true" %}}
 - Otvorite odjeljak Popisi za reprodukciju.<br>
 - Dodirnite gumb "+" ili gumb "..." u gornjem desnom kutu i odaberite "Novi popis za reprodukciju".<br>
-- Unesite naziv za popis za reprodukciju i dodirnite "Spremi". Pojavit će se dijaloški okvir "Dodaj pjesme".<br>
+- Unesite naziv za popis za reprodukciju i dodirnite "Spremiti". Pojavit će se dijaloški okvir "Dodati pjesme".<br>
 - Odaberite pjesme koje želite dodati u popis za reprodukciju.<br><br>
 
 [Pročitajte više](/docs/guide/evermusic/evermusic-guide-playlists/)
@@ -391,7 +391,7 @@ Trenutno aplikacija podržava najpopularnije cloud usluge: iCloud Drive, Google 
 
 {{% ls-details title="Kako mogu koristiti ekvilajzer?" closed="true" %}}
 - Otvorite zaslon Audio playera.<br>
-- Dodirnite ikonu "Ekvilajzer" na dnu zaslona.<br>
+- Dodirnite ikonu "Ekvilizator zvuka" na dnu zaslona.<br>
 - Uključite prekidač u gornjem desnom kutu zaslona ekvilajzera za aktivaciju.<br>
 - Odaberite jednu od dostupnih postavki (rock, pop, dance, disco..) ili promijenite klizače ekvilajzera za izradu vlastite postavke.<br><br>
 
@@ -402,32 +402,32 @@ Potpuni vodič dostupan ovdje:<br>
 {{% ls-details title="Kako omogućiti offline način u Evermusicu?" closed="true" %}}
 - Povežite Cloud uslugu:<br>
  • Idite na karticu "Veze".<br>
- • Odaberite "Poveži pohranu u oblaku" i slijedite upute za povezivanje željene usluge.<br><br>
+ • Odaberite "Povezati pohranu u oblaku" i slijedite upute za povezivanje željene usluge.<br><br>
 
 - Navigirajte do mape s glazbom:<br>
  • Otvorite povezanu pohranu u oblaku i pronađite svoju mapu s glazbom.<br><br>
 
 - Omogućite offline način:<br>
  • Dodirnite gumb "Više radnji" pored naziva mape.<br>
- • Odaberite "Omogući offline način".<br><br>
- • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Lokalne datoteke" > "Offline mape".<br><br>
+ • Odaberite "Omogućiti izvanmrežni način rada".<br><br>
+ • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Lokalne datoteke" > "Izvanmrežne mape".<br><br>
 
 - Automatska ažuriranja:<br>
  • Aplikacija će kontinuirano skenirati promjene. Nove datoteke dodane u online mapu automatski će se preuzeti.<br><br>
 
 - Konfigurirajte interval skeniranja:<br>
- • Idite na "Postavke" > "Upravitelj datoteka" > "Offline mape" > "Vremenski interval" za postavljanje frekvencije skeniranja.<br><br>
+ • Idite na "Postavke" > "Upravitelj datoteka" > "Interval sinkronizacije izvanmrežnih mapa" za postavljanje frekvencije skeniranja.<br><br>
 
 - Ručna sinkronizacija:<br>
- • Za ručnu sinkronizaciju idite na "Postavke" > "Upravitelj datoteka" > "Offline mape" > "Sinkronizirane offline mape".<br>
- • Dodirnite "Više radnji" i odaberite "Pokreni sinkronizaciju".<br><br>
+ • Za ručnu sinkronizaciju idite na "Postavke" > "Upravitelj datoteka" > "Izvanmrežne mape" > "Sinkronizirane izvanmrežne mape".<br>
+ • Dodirnite "Više radnji" i odaberite "Započeti sinkronizaciju".<br><br>
 
 [Pročitajte više](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Kako reproducirati lokalno preuzetu glazbu na iPhoneu?" closed="true" %}}
 Nakon instaliranja aplikacije, otvorite zaslon "Lokalne datoteke" i pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu".<br>
-Odatle odaberite "Otvori datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvori mapu..." ako želite odabrati mapu s glazbom.<br>
+Odatle odaberite "Otvoriti datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvoriti mapu..." ako želite odabrati mapu s glazbom.<br>
 Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane.<br>
 Navigirajte do svoje mape s glazbom, dodirnite "Otvori" za potvrdu odabira i datoteke će biti dodane u red čekanja playera.<br><br>
 
@@ -435,18 +435,18 @@ Navigirajte do svoje mape s glazbom, dodirnite "Otvori" za potvrdu odabira i dat
 Pojednostavite proces dodavanjem mape na uređaju u favorite.<br>
 Na taj način nećete morati ponavljati korake svaki put kad želite reproducirati glazbu.<br>
 Otvorite zaslon "Lokalne datoteke", pomaknite se do odjeljka "Brzi pristup" i dodirnite "Favoriti" za pristup zaslonu "Omiljene datoteke".<br>
-Dodirnite gumb više radnji (tri točke) u gornjem desnom kutu i odaberite "Dodaj mapu".<br>
+Dodirnite gumb više radnji (tri točke) u gornjem desnom kutu i odaberite "Dodati mapu".<br>
 Navigirajte do željene mape i dodirnite "Otvori" za potvrdu.<br><br>
 
 **Uvoz lokalnih datoteka u glazbenu biblioteku**<br>
-Ako preferirate organizirati lokalne datoteke unutar glazbene biblioteke, otvorite zaslon "Glazbena biblioteka", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+" (Dodaj glazbu).<br>
-Odaberite stavku izbornika "Lokalne datoteke", pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke...".<br>
+Ako preferirate organizirati lokalne datoteke unutar glazbene biblioteke, otvorite zaslon "Biblioteka", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+" (Dodaj glazbu).<br>
+Odaberite stavku izbornika "Lokalne datoteke", pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke...".<br>
 Odaberite datoteke koje želite dodati i dodirnite "Otvori" za potvrdu.<br><br>
 
 **Dodavanje lokalnih datoteka u popis za reprodukciju**<br>
 Za dodavanje lokalnih datoteka u popis za reprodukciju, otvorite zaslon "Popisi za reprodukciju" i dodirnite gumb više u gornjem desnom kutu.<br>
 Odaberite "+" (Novi popis za reprodukciju), unesite naziv za novi popis za reprodukciju i na sljedećem zaslonu odaberite opciju "Lokalne datoteke".<br>
-Pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke...".<br>
+Pomaknite se do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke...".<br>
 Odaberite audio datoteke koje želite dodati i dodirnite "Otvori" za potvrdu.<br><br>
 
 S ovim jednostavnim koracima možete otključati puni potencijal svog iPhonea i Maca kao ultimativnih platformi za uživanje u svojoj dragocjenoj lokalnoj glazbenoj zbirci.<br><br>
@@ -455,9 +455,9 @@ S ovim jednostavnim koracima možete otključati puni potencijal svog iPhonea i 
 {{% /ls-details %}}
 
 {{% ls-details title="Kako mogu nastaviti popis za reprodukciju od mjesta gdje sam stao?" closed="true" %}}
-Prvo provjerite je li "Spremi stanje audio playera" omogućeno u Postavke > Audio player > Općenito.<br>
-Kada se prebacite na drugi popis za reprodukciju i vratite, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Pretraži", "Nastavi reprodukciju", "Reproduciraj sve" i "Nasumično sve".<br>
-Dodirnite "Nastavi reprodukciju" za nastavak popisa za reprodukciju od zadnjeg spremljenog stanja i pozicije medija.<br>
+Prvo provjerite jesu li "Spremiti red za reprodukciju" i "Spremiti poziciju reprodukcije" omogućeni u Postavke > Audio reproduktor > Općenito.<br>
+Kada se prebacite na drugi popis za reprodukciju i vratite, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Pretražiti", "Nastaviti reprodukciju", "Reproducirati sve" i "Sve nasumično".<br>
+Dodirnite "Nastaviti reprodukciju" za nastavak popisa za reprodukciju od zadnjeg spremljenog stanja i pozicije medija.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kako vidjeti tekstove pjesama u Evermusicu?" closed="true" %}}
@@ -465,7 +465,7 @@ Možete vidjeti ugrađene tekstove pjesama u Evermusic aplikaciji slijedeći ove
 1. Pokrenite reprodukciju audio datoteke dodirivanjem na nju.<br>
 2. Otvorite audio player na cijelom zaslonu.<br>
 3. Dodirnite gumb "Više radnji" u gornjem desnom kutu za prikaz izbornika.<br>
-4. Odaberite stavku izbornika "Prikaži komentare".<br>
+4. Odaberite stavku izbornika "Tekst pjesme".<br>
 5. Na zaslonu komentara pjesme imate tri načina koje možete mijenjati pomicanjem udesno: "Komentari", "Ugrađeni tekstovi" i "LRC datoteka".<br><br>
 
 **Načini**:<br>
@@ -479,9 +479,10 @@ Možete vidjeti ugrađene tekstove pjesama u Evermusic aplikaciji slijedeći ove
 {{% ls-details title="Kako prenijeti glazbu u Evermusic s računala?" closed="true" %}}
 Možete povezati svoje računalo ili osobni NAS koristeći SMB, WebDAV ili DLNA protokole. Alternativno, koristite iTunes File Sharing za prijenos glazbe.<br><br>
 
-Za povezivanje računala koristeći **SMB** protokol dodirnite "Poveži cloud uslugu" → SMB.<br>
+Za povezivanje računala koristeći **SMB** protokol dodirnite "Povezati pohranu u oblaku" → SMB.<br>
 Unesite IP adresu računala i naziv dijeljene mape u URL polje koristeći format smb://computer-ip-address/shared-folder-name,<br>
-unesite korisničko ime i lozinku i dodirnite "Gotovo".<br><br>
+unesite korisničko ime i lozinku i dodirnite "Gotovo".<br>
+Ako je veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Pohrana u oblaku".<br><br>
 
 Potpuni vodič dostupan ovdje:<br>
 [Prenesite datoteke s računala na iPhone koristeći SMB protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -494,7 +495,7 @@ Potpuni vodič dostupan ovdje:<br>
 
 **Wi-Fi Drive** je popularna tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj koristeći desktop preglednik.<br>
 Za korištenje ove značajke vaš uređaj i računalo trebaju biti povezani na istu Wi-Fi mrežu.<br>
-Otvorite "Veze" → "Računalo" → "Poveži putem Wi-Fi-ja" i omogućite server.<br><br>
+Otvorite "Veze" → "Računalo" → "Povezati se putem Wi-Fi-a" i omogućite server.<br><br>
 
 Detaljniji vodič dostupan ovdje:<br>
 [Kako bežično prenijeti datoteke s računala na iPhone koristeći WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
@@ -518,13 +519,13 @@ Nakon dodavanja mrežnog računa možete preuzeti glazbu iz oblaka.<br><br>
 **Za preuzimanje glazbe iz oblaka**<br>
 – Otvorite povezanu cloud uslugu.<br>
 – Navigirajte unutar mape koju želite preuzeti.<br>
-– Dodirnite gumb više radnji "..." u gornjem desnom kutu i odaberite "Odaberi".<br>
+– Dodirnite gumb više radnji "..." u gornjem desnom kutu i odaberite "Odabrati".<br>
 – Odaberite datoteke koje želite preuzeti i dodirnite gumb "Preuzmi".<br><br>
 
 **Za omogućavanje offline načina za izvođača/popis za reprodukciju/album/žanr**<br>
 – Otvorite zaslon Izvođači/Albumi/Popisi za reprodukciju/Žanrovi<br>
 – Dodirnite potvrdni okvir "Offline način"<br>
-– Offline izvođač/album/popis za reprodukciju/žanr pojavit će se u odjeljku "Offline glazba" glazbene biblioteke<br><br>
+– Offline izvođač/album/popis za reprodukciju/žanr pojavit će se u odjeljku "Lokalne datoteke" biblioteke<br><br>
 
 Detaljnije upute o offline načinu dostupne ovdje:<br>
 [Reproducirajte offline glazbu u Evermusicu i Flacboxu: Preuzmite i sinkronizirajte iz oblaka u lokalne datoteke](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

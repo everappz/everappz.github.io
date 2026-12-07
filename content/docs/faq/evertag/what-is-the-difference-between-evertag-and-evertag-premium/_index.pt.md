@@ -24,9 +24,9 @@ A versão gratuita da aplicação oferece uma compra única vitalícia e duas op
 
 ## Partilha de Compras Entre iOS e Mac
 
-As compras vitalícias e subscrições são partilhadas entre iOS e Mac, usando o iCloud para sincronizar esta informação. Se tem a versão Premium no seu dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para a informação de compra ser carregada para o iCloud.
+As compras vitalícias e subscrições são partilhadas entre iOS e Mac, utilizando o iCloud para sincronizar esta informação. Se tem a versão Premium no seu dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para a informação de compra ser carregada para o iCloud.
 
-Também pode tentar premir o botão "Restaurar Compras" nas definições da aplicação. Depois, instale a versão mais recente da aplicação da App Store no seu Mac e inicie a aplicação. Certifique-se de que tem uma ligação à internet e que está a usar a mesma conta iCloud e App Store no Mac que usou no seu dispositivo iOS. Aguarde um minuto para a aplicação transferir a informação de compra do iCloud. A versão Premium deverá ativar no seu Mac automaticamente.
+Também pode tentar premir o botão "Restaurar compras" nas Definições da aplicação. Depois, instale a versão mais recente da aplicação da App Store no seu Mac e inicie a aplicação. Certifique-se de que tem uma ligação à internet e que está a usar a mesma conta iCloud e App Store no Mac que usou no seu dispositivo iOS. Aguarde um minuto para a aplicação transferir a informação de compra do iCloud. A versão Premium deverá ser ativada automaticamente no seu Mac.
 
 ## Restaurar Compras
 
@@ -58,7 +58,7 @@ Uma vez que atualize a sua aplicação, verá o ecrã de estado Premium com deta
 - Favoritos ilimitados
 - Pesquisas de tags ilimitadas
 - Pesquisas de capas de álbum ilimitadas
-- Personalização total da interface, incluindo ícone e tema
+- Personalização total da interface, incluindo temas
 
 | Descrição da Funcionalidade                                                  | Evertag Free | Evertag Premium |
 |------------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Uma vez que atualize a sua aplicação, verá o ecrã de estado Premium com deta
 | Ficheiros que pode marcar como favoritos                                     | 10           | Ilimitado       |
 | Pesquisas automáticas diárias de tags de áudio (MusicBrainz)                 | 20           | Ilimitado       |
 | Pesquisas automáticas diárias de capas de álbum                              | 20           | Ilimitado       |
-| Personalização total (ícone de aplicação personalizado, temas, layout)       | Não          | Sim             |
+| Personalização total (temas, layout)                                         | Não          | Sim             |
 
-
-## Experimente o Premium gratuitamente
-
-Pode atualizar para a versão Premium gratuitamente, mas apenas por tempo limitado, usando o menu "Experimentar o premium gratuitamente". Basta ver um anúncio ou contar aos seus amigos sobre esta aplicação para obter a versão Premium gratuitamente.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## O Que Escolher?
 

@@ -35,7 +35,7 @@ Najpierw musisz dodać pliki do aplikacji. Istnieje kilka sposobów, aby to zrob
 - Otwórz zakładkę '**Połączenia**'
 - Wybierz 'Połącz z chmurą' z menu
 - Wybierz usługę chmury z listy
-- Wprowadź swoje dane logowania i dotknij '**Zrobione**.'
+- Wprowadź swoje dane logowania i dotknij '**Gotowe**.'
 
 Jeśli napotkasz problemy, sprawdź połączenie internetowe i login/hasło.  
 W wersji Premium aplikacji możesz dodać nieograniczoną liczbę usług.
@@ -108,7 +108,7 @@ Po uruchomieniu naszych aplikacji Evermusic lub Flacbox w trybie CarPlay zobaczy
 
 ## Biblioteka
 
-Zakładka **Biblioteka** w Evermusic to centralne miejsce, gdzie cała Twoja muzyka jest zorganizowana. Po dodaniu utworów do biblioteki — czy to z chmury, plików lokalnych, czy iTunes — aplikacja automatycznie odczytuje ich metadane i starannie grupuje je w kategorie, takie jak **Albumy**, **Wykonawcy**, **Gatunki** i inne.
+Zakładka **Biblioteka** w Evermusic to centralne miejsce, gdzie cała Twoja muzyka jest zorganizowana. Po dodaniu utworów do biblioteki — czy to z chmury, plików lokalnych, czy iTunes — aplikacja automatycznie odczytuje ich metadane i starannie grupuje je w kategorie, takie jak **Albumy**, **Artyści**, **Gatunki** i inne.
 
 Ten ekran zapewnia szybki dostęp do ulubionych, ostatnich, list odtwarzania, zakładek i wszystkich dodanych utworów. Możesz także kontynuować odtwarzanie z ostatniej sesji, przeglądać nieodtworzone utwory i eksplorować muzykę według tagów lub typu źródła.
 
@@ -116,24 +116,26 @@ Ten ekran zapewnia szybki dostęp do ulubionych, ostatnich, list odtwarzania, za
 {{< ls-card title="" subtitle="Biblioteka" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Sekcja **Biblioteka** zawiera następujące kategorie:
+Sekcja **Biblioteka** jest zorganizowana następująco:
 
-- **Kontynuuj odtwarzanie** – Wznów ostatnią listę odtwarzania lub kolejkę utworów  
-- **Ulubione** – Utwory oznaczone gwiazdką  
-- **Ostatnie** – Ostatnio odtwarzane utwory  
-- **Nieodtworzone utwory** – Utwory dodane, ale jeszcze nieodtworzone  
-- **Zakładki** – Zapisane pozycje w długich plikach audio  
-- **Listy odtwarzania** – Twoje własne i automatycznie generowane kolekcje  
-- **Utwory** – Wszystkie utwory pogrupowane według tytułu  
-- **Albumy** – Pogrupowane według nazwy albumu  
-- **Wykonawcy albumów** – Pogrupowane według metadanych wykonawcy albumu  
-- **Wykonawcy** – Pogrupowane według tagu wykonawcy  
-- **Gatunki** – Na podstawie osadzonych informacji o gatunku  
-- **Kompozytorzy** – Uporządkowane według metadanych kompozytora  
-- **Pliki w tej aplikacji** – Pliki offline przechowywane w aplikacji  
-- **Pliki na tym iPhonie** – Ręcznie zaimportowane utwory z aplikacji Pliki  
-- **Muzyka iTunes** – Muzyka z biblioteki iPod (z wyłączeniem Apple Music)  
-- **Pliki online** – Muzyka strumieniowana bezpośrednio z usług chmury
+- **Kontynuuj odtwarzanie** – Wyświetlane na górze, gdy włączona jest opcja **Zapisz kolejkę odtwarzania**. Wznów ostatnią listę odtwarzania lub kolejkę utworów
+- **Szybki dostęp**:
+  - **Ulubione** – Utwory oznaczone gwiazdką
+  - **Ostatnie** – Ostatnio odtwarzane utwory
+  - **Nieodtworzone utwory** – Utwory dodane, ale jeszcze nieodtworzone
+  - **Zakładki** – Zapisane pozycje w długich plikach audio
+- **Kategorie**:
+  - **Playlisty** – Twoje własne i automatycznie generowane kolekcje
+  - **Utwory** – Wszystkie utwory pogrupowane według tytułu
+  - **Albumy** – Pogrupowane według nazwy albumu
+  - **Artyści albumów** – Pogrupowane według metadanych artysty albumu
+  - **Artyści** – Pogrupowane według tagu artysty
+  - **Gatunki** – Na podstawie osadzonych informacji o gatunku
+  - **Kompozytorzy** – Uporządkowane według metadanych kompozytora
+- **Lokalizacje**:
+  - **Pliki lokalne** – Pliki offline przechowywane w aplikacji i utwory zaimportowane z aplikacji Pliki, pogrupowane według utworów, albumów, artystów i nie tylko. Aby przeglądać je jako foldery, użyj zakładki **Pliki lokalne** (sekcje **Pliki w tej aplikacji** i **Pliki na tym iPhonie**)
+  - **Pliki online** – Muzyka strumieniowana bezpośrednio z usług chmury
+- **Muzyka iTunes** – Wyświetlana po Lokalizacjach: muzyka z biblioteki iPod (z wyłączeniem Apple Music), pogrupowana według utworów, albumów, artystów i nie tylko
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Widok albumów" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Stąd możesz połączyć się z popularnymi platformami chmurowymi, takimi jak 
 
 Ekran **Połączenia** zawiera następujące sekcje:
 
-- **Ulubione pliki** – Szybki dostęp do folderów lub plików oznaczonych jako ulubione, szczególnie przydatne w CarPlay.
-- **Ostatnio otwierane pliki** – Wyświetl ostatnie pliki otwarte z połączonych usług.
-- **Chmury** – Zarządzaj wszystkimi połączonymi usługami chmurowymi i lokalnymi dyskami sieciowymi.
+- **Ulubione** (w **Szybki dostęp**) – Szybki dostęp do folderów lub plików oznaczonych jako ulubione, szczególnie przydatne w CarPlay.
+- **Ostatnie** (w **Szybki dostęp**) – Wyświetl ostatnie pliki otwarte z połączonych usług.
+- **Pamięć w chmurze** – Zarządzaj wszystkimi połączonymi usługami chmurowymi i lokalnymi dyskami sieciowymi.
 
-Możesz połączyć nowe usługi chmury, korzystając z opcji **"Połącz z chmurą"** na głównym ekranie Połączeń. Po połączeniu możesz nawigować po folderach, przeglądać biblioteki muzyczne, a nawet strumieniować lub pobierać utwory w podróży. Jeśli folder jest głęboko zagnieżdżony, możesz **oznaczyć go jako Ulubiony** dla łatwego dostępu później — szczególnie przydatne dla użytkowników CarPlay, którzy chcą szybkiej nawigacji.
+Możesz połączyć nowe usługi chmury, korzystając z opcji **"Połącz pamięć w chmurze"** na głównym ekranie Połączeń. Po połączeniu możesz nawigować po folderach, przeglądać biblioteki muzyczne, a nawet strumieniować lub pobierać utwory w podróży. Jeśli folder jest głęboko zagnieżdżony, możesz **oznaczyć go jako Ulubiony** dla łatwego dostępu później — szczególnie przydatne dla użytkowników CarPlay, którzy chcą szybkiej nawigacji.
 
 Możesz także użyć **Wi-Fi Drive** lub **Udostępniania plików iTunes**, aby importować muzykę z komputera bezprzewodowo lub przez USB. Obsługa łączenia z urządzeniami NAS, dyskami zewnętrznymi i sieciami lokalnymi daje Ci pełną kontrolę nad sposobem przechowywania i uzyskiwania dostępu do muzyki.
 
@@ -174,13 +176,13 @@ Sekcja **Pliki lokalne** to Twoje centralne miejsce do zarządzania plikami audi
 
 Ekran **Pliki lokalne** jest zorganizowany w następujące kluczowe sekcje:
 
-- **Ulubione pliki** – Skróty do folderów lub plików oznaczonych jako ulubione. Szczególnie przydatne dla CarPlay lub szybkiego dostępu.
-- **Ostatnio otwierane pliki** – Utwory i foldery ostatnio otwierane z pamięci lokalnej.
+- **Ulubione** (w **Szybki dostęp**) – Skróty do folderów lub plików oznaczonych jako ulubione. Szczególnie przydatne dla CarPlay lub szybkiego dostępu.
+- **Ostatnie** (w **Szybki dostęp**) – Utwory i foldery ostatnio otwierane z pamięci lokalnej.
 - **Dokumenty** – Wyświetla wszystkie pliki i foldery w wewnętrznym katalogu Dokumenty aplikacji. Obejmuje elementy dodane przez pobieranie z chmury, Wi-Fi Drive, Udostępnianie plików iTunes lub transfery USB.
 - **Foldery offline** – Wyświetla wszystkie foldery oznaczone do użytku offline (np. foldery chmury, albumy, listy odtwarzania lub kolekcje wykonawców pobrane do odtwarzania offline).
 - **iCloud** – Wyświetla zawartość zsynchronizowaną przez iCloud Drive, zapewniając dostęp na wszystkich urządzeniach.
 - **Foldery urządzenia** – Foldery znajdujące się poza aplikacją na iPhonie/iPadzie. Są dodawane ręcznie przez systemowy selektor plików lub połączenie z folderem.
-- **Odtwarzacz audio** – Folder pamięci podręcznej używany do crossfade i optymalizacji wydajności. Można go wyłączyć lub wyczyścić w ustawieniach.
+- **Pamięć podręczna odtwarzania** – Folder pamięci podręcznej używany do crossfade i optymalizacji wydajności. Można go wyłączyć lub wyczyścić w ustawieniach.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Foldery urządzenia w Plikach lokalnych" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -197,16 +199,16 @@ Więcej informacji znajdziesz w pełnym [Przewodniku po plikach lokalnych](/docs
 Po otwarciu folderu znajdziesz na górze zestaw przydatnych akcji:
 
 - **Odtwórz wszystko** – Dodaje wszystkie pliki audio w bieżącym folderze (i podfolderach) do kolejki odtwarzacza.
-- **Losuj wszystko** – Dodaje te same pliki w losowej kolejności.
+- **Odtwarzaj wszystko losowo** – Dodaje te same pliki w losowej kolejności.
 - **Kontynuuj odtwarzanie** – Wznów odtwarzanie od ostatniej zapisanej pozycji, jeśli jest włączone w ustawieniach aplikacji.
 
-## Limit głębokości zawartości
+## Limit nawigacji
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Limit głębokości zawartości" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Limit nawigacji" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Podczas korzystania z CarPlay możesz napotkać błąd **"Limit głębokości zawartości"** — zwłaszcza jeśli Twoja biblioteka muzyczna ma wiele głęboko zagnieżdżonych folderów.  
+Podczas korzystania z CarPlay możesz napotkać alert **"Limit nawigacji"** — zwłaszcza jeśli Twoja biblioteka muzyczna ma wiele głęboko zagnieżdżonych folderów.  
 Dzieje się tak z powodu ograniczeń systemu CarPlay, który ogranicza liczbę poziomów folderów, które może wyświetlić.
 
 **Jak to naprawić**
@@ -234,7 +236,7 @@ Ekran **Teraz odtwarzane** zawiera:
 
 - Pełne kontrolki odtwarzania (odtwarzaj, pauza, następny, poprzedni)  
 - Tytuł utworu, wykonawca i okładka albumu  
-- Tryby odtwarzania, takie jak **Powtarzanie**, **Losowanie** i regulacja **Prędkości odtwarzania**
+- Tryby odtwarzania, takie jak **Powtarzaj**, **Losowo** i regulacja **Prędkości odtwarzania**
 
 Ten ekran pozwala zachować kontrolę nad doświadczeniem słuchania podczas jazdy — bezpiecznie i efektywnie.
 
@@ -247,23 +249,23 @@ Ten ekran pozwala zachować kontrolę nad doświadczeniem słuchania podczas jaz
 Sekcja **Ustawienia** w interfejsie CarPlay pozwala dostosować zachowanie aplikacji podczas jazdy. Te ustawienia pomagają poprawić wydajność, zmniejszyć rozproszenie uwagi i zapewnić płynniejsze wrażenia ze słuchania.
 
 - **Odśwież ekran** – Ręcznie przeładuj interfejs CarPlay i zaktualizuj wszystkie elementy zawartości.
-- **Ogólne** – Skonfiguruj podstawowe ustawienia odtwarzania audio:
+- **Odtwarzanie** – Skonfiguruj podstawowe ustawienia odtwarzania:
   - Tryb powtarzania
   - Tryb losowania
-  - Tryb wyjścia audio
   - Zapisz pozycję odtwarzania
-  - Zapisz stan odtwarzacza audio
+  - Zapisz kolejkę odtwarzania
+- **Dźwięk** – Ustawienia audio, takie jak Tryb wyjścia audio, a także Korektor dźwięku, Odtwarzanie z przenikaniem i Odtwarzanie bez przerw opisane poniżej.
 
-- **Sortowanie** – Dostosuj sposób sortowania zawartości w menu CarPlay, takich jak pliki, biblioteka muzyczna i połączenia.
+- **Sortuj** – Dostosuj sposób sortowania zawartości w menu CarPlay, takich jak pliki, biblioteka muzyczna i połączenia.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Menu opcji sortowania" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Limit ładowania zawartości** – Ustaw liczbę elementów wyświetlanych na ekranie. Niższe limity poprawiają szybkość ładowania i zmniejszają potrzebę przewijania.
+- **Liczba elementów na stronę** – Ustaw liczbę elementów wyświetlanych na ekranie. Niższe limity poprawiają szybkość ładowania i zmniejszają potrzebę przewijania.
 - **Pokaż obrazy** – Włącz/wyłącz okładki albumów i ikony. Wyłączenie obrazów może poprawić wydajność CarPlay.
-- **Pauza odtwarzania po połączeniu** – Automatycznie wstrzymuje dźwięk po połączeniu CarPlay, aby uniknąć nagłego głośnego odtwarzania.
-- **Ładowanie plików** – Określ typ sieci (tylko Wi-Fi lub Wi-Fi + dane komórkowe), który ma być używany podczas ładowania plików z chmury.
+- **Wznawiaj po połączeniu urządzenia** – Ta opcja znajduje się w aplikacji w **Ustawienia → Odtwarzacz audio → Ogólne**, a nie na ekranie CarPlay. Wyłącz ją, jeśli nie chcesz, aby odtwarzanie rozpoczynało się automatycznie po połączeniu CarPlay, aby uniknąć nagłego głośnego odtwarzania.
+- **Ładowanie pliku** – Określ typ sieci (tylko Wi-Fi lub Wi-Fi + dane komórkowe), który ma być używany podczas ładowania plików z chmury.
 
 - **Korektor dźwięku**
 
@@ -277,18 +279,18 @@ Włącz wbudowany korektor dźwięku, dostosuj pasma częstotliwości i wybierz 
 {{< ls-card title="" subtitle="Lista presetów korektora" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Odtwarzanie z crossfade**
+- **Odtwarzanie z przenikaniem**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Odtwarzanie z crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Odtwarzanie z przenikaniem" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 Twórz płynne przejścia między utworami, nakładając koniec jednego utworu na początek następnego. Czas crossfade można dostosować.
 
-- **Odtwarzanie bezprzerwowe**
+- **Odtwarzanie bez przerw**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Odtwarzanie bezprzerwowe" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Odtwarzanie bez przerw" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 Odtwarzaj utwory płynnie, bez przerw — idealne do nagrań live, miksów DJ-skich i albumów koncepcyjnych.
@@ -334,7 +336,7 @@ Tak. Zarówno Evermusic, jak i Flacbox pozwalają łączyć się z usługami chm
 Nie. Możesz pobrać muzykę z chmury do odtwarzania offline. Gdy pliki są przechowywane lokalnie na iPhonie, są odtwarzane przez CarPlay bez połączenia z internetem.
 {{% /ls-details %}}
 
-{{% ls-details title="Dlaczego widzę błąd Limit głębokości zawartości na CarPlay?" closed="true" %}}
+{{% ls-details title="Dlaczego widzę alert Limit nawigacji na CarPlay?" closed="true" %}}
 CarPlay ogranicza liczbę poziomów folderów, które może wyświetlić. Jeśli Twoja muzyka znajduje się w głęboko zagnieżdżonych folderach, dodaj te foldery do Ulubionych, aby mieć do nich bezpośredni dostęp z menu Ulubione w CarPlay.
 {{% /ls-details %}}
 

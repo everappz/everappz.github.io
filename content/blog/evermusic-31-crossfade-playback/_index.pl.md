@@ -30,7 +30,7 @@ Crossfade eliminuje ciszę między utworami, mieszając koniec jednego utworu z 
 
 Możesz ustawić czas trwania crossfade od **3 do 15 sekund** lub całkowicie go wyłączyć.
 
-`Settings → Audio Player → Crossfade Playback`
+`Ustawienia → Odtwarzacz audio → Odtwarzanie z przenikaniem`
 
 ### Przeprojektowana biblioteka muzyczna
 
@@ -41,7 +41,7 @@ Interfejs biblioteki muzycznej został przebudowany pod kątem szybkości i prze
 - Sortuj według nazwy, rozmiaru, numeru utworu, albumu lub wykonawcy
 - Dostosuj **szybkość skanowania metadanych**, aby zrównoważyć wydajność i żywotność baterii
 
-`Settings → Music Library → Metadata Reading`
+`Ustawienia → Biblioteka → Skanowanie metadanych`
 
 ### Kopia zapasowa i przywracanie biblioteki muzycznej
 
@@ -51,14 +51,14 @@ Chroń swoje dane muzyczne za pomocą kopii zapasowej jednym dotknięciem:
 - Zapisz jeden plik archiwum w podłączonej chmurze
 - Przywróć wszystko jednym dotknięciem na dowolnym urządzeniu
 
-`Settings → Backup & Restore`
+`Ustawienia → Kopia zapasowa i przywracanie`
 
 ### Ulepszona kolejka odtwarzacza audio
 
 Nowe kontrole kolejki dają większą elastyczność:
 
-- **Play Next** — wstaw utwór tuż po bieżącym
-- **Play Later** — dodaj utwory na koniec kolejki
+- **Odtwórz jako następny** — wstaw utwór tuż po bieżącym
+- **Odtwórz później** — dodaj utwory na koniec kolejki
 - Zmieniaj kolejność lub usuwaj utwory prostymi gestami
 
 ### Integracja z biblioteką iPod
@@ -78,9 +78,9 @@ Edytuj dane logowania do dowolnej podłączonej usługi chmurowej bez usuwania i
 
 ### Ulepszony edytor tagów
 
-**Audio Tags Editor** teraz obsługuje korektę metadanych bardziej niezawodnie:
+**Edytor tagów audio** teraz obsługuje korektę metadanych bardziej niezawodnie:
 
-- Użyj akcji **Identify**, aby zeskanować nazwy plików i automatycznie zaktualizować tagi ID3
+- Użyj akcji **Automatyczne wyszukiwanie tagów audio**, aby zeskanować nazwy plików i automatycznie zaktualizować tagi ID3
 - Napraw uszkodzone metadane lub dodaj brakujące informacje o albumach hurtowo
 
 [Pobierz Evermusic z App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) i wypróbuj te funkcje już dziś.
@@ -90,7 +90,7 @@ Edytuj dane logowania do dowolnej podłączonej usługi chmurowej bez usuwania i
 ## Najczęściej zadawane pytania
 
 {{% ls-details title="Czym jest odtwarzanie crossfade w Evermusic?" closed="true" %}}
-Odtwarzanie crossfade miesza koniec jednego utworu z początkiem następnego, tworząc płynne przejścia. Możesz ustawić czas trwania od 3 do 15 sekund w Settings → Audio Player → Crossfade Playback.
+Odtwarzanie crossfade miesza koniec jednego utworu z początkiem następnego, tworząc płynne przejścia. Możesz ustawić czas trwania od 3 do 15 sekund w Ustawienia → Odtwarzacz audio → Odtwarzanie z przenikaniem.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę wykonać kopię zapasową playlist Evermusic do chmury?" closed="true" %}}
@@ -102,7 +102,7 @@ Tak. Możesz przeglądać swoją bibliotekę iPod według playlist, albumów, wy
 {{% /ls-details %}}
 
 {{% ls-details title="Jak naprawić nieprawidłowe tagi utworów w Evermusic?" closed="true" %}}
-Użyj wbudowanego edytora tagów i dotknij akcji Identify. Evermusic skanuje nazwy plików i automatycznie aktualizuje tagi ID3 poprawionymi metadanymi.
+Użyj wbudowanego edytora tagów i dotknij akcji Automatyczne wyszukiwanie tagów audio. Evermusic skanuje nazwy plików i automatycznie aktualizuje tagi ID3 poprawionymi metadanymi.
 {{% /ls-details %}}
 
 {{% ls-details title="Jakie usługi chmurowe obsługuje Evermusic?" closed="true" %}}

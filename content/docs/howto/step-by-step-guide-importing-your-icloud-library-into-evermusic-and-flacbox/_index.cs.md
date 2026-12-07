@@ -32,11 +32,11 @@ Otevřete aplikaci a přejděte do sekce **Připojení**.
 
 ![Sekce Připojení](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Klepněte na **Připojit cloudovou službu** a vyberte **iCloud Drive** ze seznamu dostupných cloudových serverů.
+Klepněte na **Připojit cloudové úložiště** a vyberte **iCloud Drive** ze seznamu dostupných cloudových serverů.
 
 ![Připojit cloudovou službu](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
-Na další obrazovce klepněte na **Vybrat složku** pro otevření systémového výběru souborů.
+Na další obrazovce klepněte na **Vyberte složku** pro otevření systémového výběru souborů.
 
 ![Vybrat složku](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ebeb7ebe890e4a9a876de22fbf445896~mv2.png)
 
@@ -52,19 +52,19 @@ Pro přehrávání audio souborů uložených v cloudu jednoduše klepněte na l
 
 ![Audio přehrávač](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Pokud chcete přidat soubory do hudební knihovny a organizovat skladby podle tagů Interpret, Album nebo Žánr, otevřete obrazovku **Hudební knihovna**. Klepněte na tlačítko **Další akce** v pravém horním rohu a vyberte **Nastavení** pro přístup k nastavení hudební knihovny.
+Pokud chcete přidat soubory do hudební knihovny a organizovat skladby podle tagů Interpret, Album nebo Žánr, otevřete obrazovku **Knihovna**. Klepněte na tlačítko **Další akce** v pravém horním rohu a vyberte **Nastavení** pro přístup k nastavení knihovny.
 
 ![Nastavení hudební knihovny](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-Na obrazovce nastavení hudební knihovny je k dispozici několik možností. Prozatím se zaměřte na **Online synchronizaci hudby**.
+Na obrazovce nastavení knihovny je k dispozici několik možností. Prozatím se zaměřte na **Skenování cloudového úložiště**.
 
 ![Online synchronizace hudby](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Klepněte na **Online synchronizace hudby** pro přechod na další obrazovku. Nejprve aktivujte tuto funkci. Na iPhone máte také možnost zvolit typ sítě pro synchronizaci: pouze **Wi-Fi** nebo **Wi-Fi a mobilní data**.
+Klepněte na **Skenování cloudového úložiště** pro přechod na další obrazovku. Nejprve aktivujte tuto funkci přepínačem **Skenování cloudového úložiště**. Na iPhone máte také možnost zvolit typ sítě pro synchronizaci: pouze **Wi-Fi** nebo **Wi-Fi a mobilní data**.
 
 ![Typ sítě](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Klepněte na **Synchronizované online složky** pro zahájení výběru složek. Když vyberete složku, aplikace naskenuje obsah složky a všechny nalezené audio soubory se zobrazí v **Hudební knihovně**. Aplikace vytváří pouze odkazy na vaše mediální soubory umístěné na cloudovém serveru.
+V sekci **Cloudové složky** klepněte na **Vybrat...** pro zahájení výběru složek. Když vyberete složku, aplikace naskenuje obsah složky a všechny nalezené audio soubory se zobrazí v **Knihovně**. Aplikace vytváří pouze odkazy na vaše mediální soubory umístěné na cloudovém serveru.
 
 ![Synchronizované online složky](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Prozatím klepněte na připojený server iCloud a vyberte hudební složky. Kle
 
 Aplikace začne skenovat vybrané složky a všechny nalezené soubory se zobrazí ve vaší hudební knihovně. Můžete také nastavit časový interval pro řízení frekvence skenování aplikace pro aktualizace na cloudovém serveru.
 
-S povolenou **Synchronizací na pozadí** aplikace pokračuje ve skenování i při běhu na pozadí. Doporučujeme tuto funkci povolit pro urychlení procesu; mějte však na paměti, že pokud aplikace spotřebuje příliš energie na pozadí, iOS ji může ukončit.
+S povolenou volbou **Skenování na pozadí** aplikace pokračuje ve skenování i při běhu na pozadí. Doporučujeme tuto funkci povolit pro urychlení procesu; mějte však na paměti, že pokud aplikace spotřebuje příliš energie na pozadí, iOS ji může ukončit.
 
-Pro rychlejší skenování povolte synchronizaci na pozadí a spusťte přehrávání zvuku, protože přehrávání zvuku na pozadí brání systému iOS/macOS v uvolnění aplikace. Alternativně můžete aplikaci nechat otevřenou během procesu synchronizace.
+Pro rychlejší skenování povolte Skenování na pozadí a spusťte přehrávání zvuku, protože přehrávání zvuku na pozadí brání systému iOS/macOS v uvolnění aplikace. Alternativně můžete aplikaci nechat otevřenou během procesu synchronizace.
 
-Klepněte na **Zahájit synchronizaci** pro začátek a sledujte průběh synchronizace ve spodní části této obrazovky.
+Klepněte na **Spustit skenování** pro začátek a sledujte průběh synchronizace ve spodní části této obrazovky.
 
 To je vše k online synchronizaci; pojďme dál.
 
@@ -86,51 +86,52 @@ To je vše k online synchronizaci; pojďme dál.
 
 Dalším důležitým procesem je synchronizace metadat. Tento proces načte metadata pro skladby přidané do hudební knihovny, což aplikaci umožní seskupit je podle interpreta, alba a žánru pomocí dat z tagů metadat.
 
-Pro konfiguraci přejděte na obrazovku **Nastavení hudební knihovny** a klepněte na **Čtení metadat** pro aktualizaci nastavení.
+Pro konfiguraci přejděte na obrazovku nastavení **Knihovna** a klepněte na **Skenování metadat** pro aktualizaci nastavení.
 
 ![Čtení metadat](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Dostupné režimy čtečky metadat:**
+**Režim čtení:** V sekci **Režim čtení** zapněte libovolnou kombinaci těchto tří možností:
 
-- **Deaktivováno**: Čtečka metadat bude deaktivována a místo dat z audio tagů se zobrazí názvy souborů.
-- **Aktuální skladba**: Aplikace bude číst metadata pouze pro aktuálně přehrávanou skladbu. Tuto možnost použijte, pokud máte pomalé síťové připojení, abyste zabránili čtečce metadat odesílat mnoho požadavků na cloudový server, což může způsobit přerušení přehrávání.
-- **Fronta audio přehrávače**: Aplikace bude číst metadata pro všechny skladby ve frontě audio přehrávače.
-- **Hudební knihovna**: Aplikace bude číst metadata pro všechny skladby v hudební knihovně.
+- **Aktuální píseň**: Aplikace bude číst metadata pouze pro aktuálně přehrávanou skladbu. Tuto možnost použijte, pokud máte pomalé síťové připojení, abyste zabránili čtečce metadat odesílat mnoho požadavků na cloudový server, což může způsobit přerušení přehrávání.
+- **Fronta přehrávání**: Aplikace bude číst metadata pro všechny skladby ve frontě audio přehrávače.
+- **Knihovna**: Aplikace bude číst metadata pro všechny skladby v hudební knihovně.
+
+Pokud jsou všechny tři možnosti vypnuté, čtečka metadat je deaktivována a místo dat z audio tagů se zobrazí názvy souborů.
 
 **Rychlost čtení metadat**: Můžete upravit rychlost čtení metadat pro rychlejší načítání dat, ale mějte na paměti, že to může spotřebovat více energie. Tato možnost je dostupná pouze na Macu. Pokud chcete rychleji aktualizovat metadata hudební knihovny, zvažte použití verze aplikace pro Mac a poté použijte funkci zálohy/obnovení dat v nastavení aplikace pro přenos hudební knihovny z desktopové verze do verze pro iOS.
 
 **Důležité**, čtečka metadat pouze aktualizuje metadata ve vaší hudební knihovně a nemění soubory uložené ve vašem cloudovém účtu nebo místním úložišti. Pokud chcete upravit metadata audio souborů, můžete tak učinit pomocí vestavěného editoru tagů, který lze aktivovat z příslušné akce v nabídce možností.
 
-Když je přepínač **Čtení metadat na pozadí** zapnutý, čtečka metadat pracuje v režimu na pozadí. Pokud však aplikace spotřebuje hodně energie během přehrávání zvuku, systém iOS ji může pozastavit. Pro urychlení čtení metadat připojte své iOS zařízení k nabíječce, spusťte přehrávání zvuku, aby aplikace zůstala aktivní na pozadí, a povolte čtení metadat na pozadí. Nebo můžete nechat aplikaci otevřenou a nastavit **Obrazovka vždy aktivní** v Nastavení aplikace - nabídka Obrazovka (pouze iOS). Tím se deaktivuje časovač automatického zamknutí, takže aplikace zůstane nepřetržitě aktivní.
+Když je přepínač **Skenování na pozadí** zapnutý, čtečka metadat pracuje v režimu na pozadí. Pokud však aplikace spotřebuje hodně energie během přehrávání zvuku, systém iOS ji může pozastavit. Pro urychlení čtení metadat připojte své iOS zařízení k nabíječce, spusťte přehrávání zvuku, aby aplikace zůstala aktivní na pozadí, a povolte čtení metadat na pozadí. Nebo můžete nechat aplikaci otevřenou a zapnout **Zabránit uzamčení obrazovky** v nabídce aplikace **Nastavení → Okno**. Tím se deaktivuje časovač automatického zamknutí, takže aplikace zůstane nepřetržitě aktivní.
 
 **Důležité**, pokud máte velkou hudební sbírku, je vhodné použít desktopovou verzi aplikace pro synchronizaci metadat. Poté můžete použít funkci zálohy a obnovení dat pro přenos synchronizované hudební knihovny z desktopu, dostupnou v nastavení aplikace.
 
-Když je povolena **Normalizace kódování metadat**, aplikace automaticky normalizuje kódování metadat pro všechny skladby v hudební knihovně. To opravuje problémy s poškozeným kódováním (např. z úpravy souborů na počítači s Windows) a zabraňuje zobrazení nesprávných informací během přehrávání nebo přidání skladby do knihovny.
+Když je povoleno **Normalizovat kódování metadat**, aplikace automaticky normalizuje kódování metadat pro všechny skladby v hudební knihovně. To opravuje problémy s poškozeným kódováním (např. z úpravy souborů na počítači s Windows) a zabraňuje zobrazení nesprávných informací během přehrávání nebo přidání skladby do knihovny.
 
-Akce **Načíst metadata** označí všechny soubory ve vaší hudební knihovně jako s chybějícími metadaty, čímž spustí čtečku metadat pro obnovení metadat pro každý soubor ve vaší knihovně.
+Akce **Znovu načíst metadata** označí všechny soubory ve vaší hudební knihovně jako s chybějícími metadaty, čímž spustí čtečku metadat pro obnovení metadat pro každý soubor ve vaší knihovně.
 
-Klepněte na **Zahájit čtení metadat** pro spuštění čtečky metadat. Průběh operace se zobrazí níže.
+Klepněte na **Spustit skenování metadat** pro spuštění čtečky metadat. Průběh operace se zobrazí níže.
 
 ## Offline synchronizace hudby
 
 Pokud se později rozhodnete zpřístupnit některá alba offline v aplikaci, máte dvě možnosti:
 
 1. Použijte akci **Stáhnout** pro stažení celého obsahu složky do vašeho zařízení.
-2. Použijte pokročilejší **Offline režim**. S offline režimem bude aplikace pravidelně kontrolovat cloudovou složku na jakékoli změny, a pokud budou nalezeny nové soubory, automaticky stáhne chybějící do vašeho zařízení.
+2. Použijte pokročilejší **Režim offline**. S offline režimem bude aplikace pravidelně kontrolovat cloudovou složku na jakékoli změny, a pokud budou nalezeny nové soubory, automaticky stáhne chybějící do vašeho zařízení.
 
 Pro aktivaci offline režimu pro složku klepněte na tlačítko **Další akce** a zvolte položku nabídky **Povolit offline režim**.
 
 ![Povolit offline režim](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-Aplikace přidá vybranou složku do fronty přenosů. Frontu můžete zkontrolovat v Nastavení - Správce souborů - Úlohy přenosu.
+Aplikace přidá vybranou složku do fronty přenosů. Frontu můžete zkontrolovat v Nastavení - Správce souborů - Úlohy přenosu souborů.
 
 ![Fronta přenosů](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Všechny stažené soubory se zobrazí v sekci **Místní soubory - Offline složky**. Když provedete změny v online složce na cloudovém serveru (jako je přidání, odebrání nebo aktualizace souborů), aplikace zkontroluje aktualizace a synchronizuje místní kopii této složky na vašem zařízení.
 
-Nyní se vraťme do **Nastavení hudební knihovny** a otevřeme obrazovku **Offline synchronizace hudby**.
+Nyní otevřete **Nastavení > Správce souborů** a v sekci **Offline složky** klepněte na **Synchronizované offline složky**.
 
-V sekci **Synchronizované offline složky** můžete:
+Na obrazovce **Synchronizované offline složky** můžete:
 
 - Ručně spustit synchronizaci offline složek
 - Zobrazit offline složku v její nadřazené složce
@@ -138,9 +139,9 @@ V sekci **Synchronizované offline složky** můžete:
 
 ![Synchronizované offline složky](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Časový interval:** Můžete nastavit časový interval pro frekvenci kontrol offline složek na modifikace.
+**Interval synchronizace:** Na stejné obrazovce **Nastavení > Správce souborů** můžete nastavit časový interval pro frekvenci kontrol offline složek na modifikace.
 
-**Zahájit skenování místních složek:** Tato možnost naskenuje všechny místní složky umístěné v adresáři Dokumenty aplikace pro nalezení podporovaných audio souborů. Všechny tyto místní soubory jsou bezproblémově přidány do vaší hudební knihovny. Všimněte si, že místní soubory uložené mimo tuto aplikaci musí být do hudební knihovny přidány ručně, protože bezpečnostní omezení iOS/macOS brání aplikaci v přístupu k souborům mimo adresář Dokumenty aplikace.
+**Spustit skenování** (v **Nastavení > Knihovna > Skenování místního úložiště**): Tato možnost naskenuje všechny místní složky umístěné v adresáři Dokumenty aplikace pro nalezení podporovaných audio souborů. Všechny tyto místní soubory jsou bezproblémově přidány do vaší hudební knihovny. Všimněte si, že místní soubory uložené mimo tuto aplikaci musí být do hudební knihovny přidány ručně, protože bezpečnostní omezení iOS/macOS brání aplikaci v přístupu k souborům mimo adresář Dokumenty aplikace.
 
 **Důležité:** Je vhodné pravidelně spouštět offline synchronizaci hudby, aby vaše hudební knihovna zůstala aktuální s vašimi místními soubory.
 
@@ -149,11 +150,11 @@ To je pro dnešek vše! Doufáme, že vám tento průvodce pomůže nakonfigurov
 ## Často kladené dotazy
 
 {{% ls-details title="Mohu streamovat hudbu z iCloud bez stahování souborů do mého iPhone?" closed="true" %}}
-Ano. Když připojíte iCloud Drive v Evermusic nebo Flacbox a použijete Online synchronizaci hudby, aplikace vytvoří odkazy na vaše cloudové soubory a streamuje je na požádání. Soubory se nestahují, pokud explicitně nepovolíte Offline režim.
+Ano. Když připojíte iCloud Drive v Evermusic nebo Flacbox a použijete Skenování cloudového úložiště, aplikace vytvoří odkazy na vaše cloudové soubory a streamuje je na požádání. Soubory se nestahují, pokud explicitně nepovolíte Offline režim.
 {{% /ls-details %}}
 
 {{% ls-details title="Proč je import hudby z iCloud v Flacbox nebo Evermusic pomalý?" closed="true" %}}
-Pomalý import je obvykle způsoben čtením metadat velké knihovny přes mobilní připojení. Povolte synchronizaci na pozadí, spusťte přehrávání zvuku, aby aplikace zůstala aktivní, a zvažte použití verze pro Mac pro počáteční synchronizaci velkých sbírek.
+Pomalý import je obvykle způsoben čtením metadat velké knihovny přes mobilní připojení. Povolte Skenování na pozadí, spusťte přehrávání zvuku, aby aplikace zůstala aktivní, a zvažte použití verze pro Mac pro počáteční synchronizaci velkých sbírek.
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje tento průvodce s jinými cloudovými službami než iCloud?" closed="true" %}}

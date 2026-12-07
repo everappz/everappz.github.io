@@ -28,18 +28,18 @@ De mest populære lydformater er understøttet: mpeg, aifc, 3gp, avi, aif, latm,
 
 ## Afspilningskontroller
 
-Nederst på afspillerskærmen finder du afspilningskontroller. Disse inkluderer knapper som "Afspil", "Pause", "Næste spor" og "Forrige spor". Der er endda nogle kontroller, der som standard er skjulte, som "Næste 30 sek" og "Forrige 30 sek", der kan aktiveres i appindstillingerne. For at spole frem eller tilbage skal du bruge en tryk-og-hold-gestus med knapperne Næste/Forrige spor. Når du vil hoppe til en bestemt del af sporet, skal du bruge afspilningsglideren.
+Nederst på afspillerskærmen finder du afspilningskontroller. Disse inkluderer knapper som "Afspil", "Pause", "Næste nummer" og "Forrige nummer". Der er endda nogle kontroller, der som standard er skjulte, som "Spring tid frem" og "Spring tid tilbage", der kan aktiveres i appindstillingerne. For at spole frem eller tilbage skal du bruge en tryk-og-hold-gestus med knapperne Næste/Forrige spor. Når du vil hoppe til en bestemt del af sporet, skal du bruge afspilningsglideren.
 
 ## Gentagelse og bland
 
 Når du vil ændre gentagelsestilstand, vil et simpelt tryk på gentagelsesknappen gøre susen. Du har flere muligheder:
 
-- "Gentag alle" – til at loope alle spor i din afspillerkø.
-- "Gentag én" – til kun at gentage det aktuelle spor.
-- "Stop ved slut" – til at pause afspilning, når det aktuelle spor slutter.
-- "Ingen gentagelse" – til at lade din kø afspille igennem uden at gentage.
+- "Gentag: Alle" – til at loope alle spor i din afspillerkø.
+- "Gentag: En" – til kun at gentage det aktuelle spor.
+- "Gentag: Stop" – til at pause afspilning, når det aktuelle spor slutter.
+- "Gentag: Deaktiveret" – til at lade din kø afspille igennem uden at gentage.
 
-Hvis du er i humør til lidt tilfældighed, er "Bland"-indstillingen din go-to. Den blander rækkefølgen af dine spor i køen og giver dig en frisk lytteoplevelse hver gang. Du kan nemt skifte mellem "Bland fra" og "Bland til".
+Hvis du er i humør til lidt tilfældighed, er "Bland"-indstillingen din go-to. Den blander rækkefølgen af dine spor i køen og giver dig en frisk lytteoplevelse hver gang. Du kan nemt skifte mellem "Bland: Deaktiveret" og "Bland: Aktiveret".
 
 ## Lydstyrkeregulering
 
@@ -66,7 +66,7 @@ På den anden side, hvis du foretrækker AirPlay, skal du kigge efter AirPlay-kn
   {{< ls-card title="" subtitle="10-bånds lydequalizer" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic leveres med en 10-bånds equalizer komplet med iPod-stil forudindstillinger, en forforstærker og manuelle equalizer-indstillinger. For at aktivere equalizeren skal du blot trykke på "Equalizer"-knappen på den nederste værktøjslinje og skifte til afbryderkontrollen øverst til højre. Du kan vælge fra en række foruddefinerede equalizer-forudindstillinger som "Acoustic", "Bass Booster", "Classical" og mere. Hvis du er en lydbegejstring, vil du sætte pris på muligheden for at finjustere hvert frekvensband ved hjælp af glidere. Du kan oprette og gemme dine egne lydequalizer-forudindstillinger. Hvis et spor ikke er højt nok, kan du også justere forforstærkerstyringen. Vi har mere detaljerede instruktioner om, hvordan du bruger equalizeren [her](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic leveres med en 10-bånds equalizer komplet med iPod-stil forudindstillinger, en forforstærker og manuelle equalizer-indstillinger. For at aktivere equalizeren skal du blot trykke på "Lydequalizer"-knappen på den nederste værktøjslinje og skifte til afbryderkontrollen øverst til højre. Du kan vælge fra en række foruddefinerede equalizer-forudindstillinger som "Acoustic", "Bass Booster", "Classical" og mere. Hvis du er en lydbegejstring, vil du sætte pris på muligheden for at finjustere hvert frekvensband ved hjælp af glidere. Du kan oprette og gemme dine egne lydequalizer-forudindstillinger. Hvis et spor ikke er højt nok, kan du også justere forforstærkerstyringen. Vi har mere detaljerede instruktioner om, hvordan du bruger equalizeren [her](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Afspillertilstands-værktøjslinje
 
@@ -77,7 +77,7 @@ Evermusic leveres med en 10-bånds equalizer komplet med iPod-stil forudindstill
 For et udvalgt par afspillerskærm-stilarter finder du en afspillertilstands-værktøjslinje øverst på afspillerskærmen, lige under navigationslinjen. Denne praktiske værktøjslinje indeholder tre knapper.
 
 - "Søg" – Ideel til hurtigt at finde et bestemt spor i din afspillerkø.
-- "Afspilningshastighedsstyring" – Juster din afspilningshastighed fra 0,02x til 3,00x. Perfekt til dem, der nyder lydbøger og forelæsninger. For at vende tilbage til standardhastighed skal du blot trykke på "Normal" hastighed.
+- "Afspilningshastighedsstyring" – Juster din afspilningshastighed fra 0,02x til 3,00x. Perfekt til dem, der nyder lydbøger og forelæsninger. For at vende tilbage til standardhastighed skal du blot trykke på "Normal hastighed".
 
 ## Lydbogmærker
 
@@ -106,8 +106,8 @@ For at se sporkommentarer og indlejrede tekster samt LRC-filer skal du følge di
 1. Åbn Indstillinger.
 2. Gå til Lydafspiller.
 3. Vælg Personalisering.
-4. Tryk på Knapper på startskærmen.
-5. Aktivér Kommentarer.
+4. Tryk på Handlinger på hovedskærmen.
+5. Aktivér Sangtekster.
 
 Vi har en komplet instruktion om, hvordan du ser tekster [her](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -120,17 +120,17 @@ Vi har en komplet instruktion om, hvordan du ser tekster [her](/docs/howto/how-t
 Hver sang i din lydafspillerkø har en menu med Flere handlinger, som du kan få adgang til ved at trykke på knappen med tre prikker nær sangtitlen. De tilgængelige handlinger er:
 
 - **Afspil næste**: Tilføjer sangen øverst i afspillerkøen.
-- **Tilføj til afspilningsliste**: Tilføjer sangen til en afspilningsliste med mulighed for at oprette en ny afspilningsliste.
+- **Tilføj til playliste**: Tilføjer sangen til en afspilningsliste med mulighed for at oprette en ny afspilningsliste.
 - **Tilføj til favoritter**: Markerer sangen som en favorit for hurtig adgang.
-- **Downloade**: Gemmer sangen til lokale filer og vises på fanen "Lokale filer" og i sektionen "Offline musik".
-- **Redigere lydtags**: Åbner den indbyggede lydtageditor for at rette manglende metadata og ændrer sangen i dit lager.
+- **Download**: Gemmer sangen til lokale filer og vises på fanen "Lokale filer" og i sektionen "Lokale filer" i biblioteket.
+- **Rediger lydtags**: Åbner den indbyggede lydtageditor for at rette manglende metadata og ændrer sangen i dit lager.
 - **Vis i mappe**: Afslører den mappe, hvor lydfilen er gemt.
 - **Vis i Finder**: For filer importeret fra din Mac afslører denne handling den mappe, hvor lydfilen er placeret på din Mac.
 - **Åbn i**: Eksporterer lydfilen til en anden app.
-- **Slet fra kø**: Fjerner den valgte sang fra lydafspillerkøen.
-- **Slette fra cloud-tjenesten**: Sletter sangen fra både musikbiblioteket og cloud-lagring (bemærk, at denne handling er irreversibel).
+- **Fjern fra kø**: Fjerner den valgte sang fra lydafspillerkøen.
+- **Slet fra cloud-lagring**: Sletter sangen fra både musikbiblioteket og cloud-lagring (bemærk, at denne handling er irreversibel).
 - **Slet fra lokale filer**: Sletter sangen fra både musikbiblioteket og lokal lagring (bemærk, at denne handling er irreversibel).
-- **Slette fra musikbibliotek**: Sletter sangen fra dit musikbibliotek og bevarer filen i lageret.
+- **Slet fra biblioteket**: Sletter sangen fra dit musikbibliotek og bevarer filen i lageret.
 
 ## Yderligere afspillerhandlinger
 
@@ -139,7 +139,7 @@ Tryk på knappen med Flere handlinger "..." på venstre side af den aktuelt afsp
 - **Fortsæt afspilning**: Genoptag fra, hvor du slap, inklusive kø og medieposition. Dette er særlig nyttigt til lydbøger og kan aktiveres i appindstillingerne.
 - **Søg**: Find hurtigt et bestemt spor i din lydafspillerkø.
 - **Bogmærker**: Se din liste over oprettede lydbogmærker.
-- **Kommentarer**: Se sporkommentarer og indlejrede tekster samt LRC-filer.
+- **Sangtekster**: Se sporkommentarer og indlejrede tekster samt LRC-filer.
 - **Hastighed**: Juster afspilningshastigheden efter din smag.
 - **Seneste**: Få adgang til en liste over senest afspillede sange.
 - **Favoritter**: Se din samling af yndlingssange.
@@ -189,28 +189,28 @@ Indeholder generelle lydafspillerindstillinger for afspilningskø, lydoutput og 
 **Tilgængelige muligheder:**
 
 - **Gentagelsestilstand**: skift gentagelsestilstand for at angive lydafspillerens adfærd, når sporet afslutter afspilning. Du har flere muligheder:
-  - "Gentag alle" – til at loope alle spor i din afspillerkø.
-  - "Gentag én" – til kun at gentage det aktuelle spor.
-  - "Stop ved slut" – til at pause afspilning, når det aktuelle spor slutter.
-  - "Ingen gentagelse" – til at lade din kø afspille igennem uden at gentage.
+  - "Gentag: Alle" – til at loope alle spor i din afspillerkø.
+  - "Gentag: En" – til kun at gentage det aktuelle spor.
+  - "Gentag: Stop" – til at pause afspilning, når det aktuelle spor slutter.
+  - "Gentag: Deaktiveret" – til at lade din kø afspille igennem uden at gentage.
 
-- **Bland-tilstand**: skift sporrækkefølge tilfældigt. Denne handling ændrer sporrækkefølge i køen, og spor afspilles ét ad gangen i den nye rækkefølge. Tilgængelige værdier: "Bland fra", "Bland til".
+- **Bland-tilstand**: skift sporrækkefølge tilfældigt. Denne handling ændrer sporrækkefølge i køen, og spor afspilles ét ad gangen i den nye rækkefølge. Tilgængelige værdier: "Bland: Deaktiveret", "Bland: Aktiveret".
 
-- **Lydprocessor**: Mulige værdier: AVFoundation og CoreAudio. Som standard bruges AVFoundation lydprocessoren. Men på grund af et kendt problem med AVFoundation lydprocessoren i iOS-versioner 17.0 til 17.6 kan crossfade-afspilningsfunktionen og lydequalizer ikke bruges samtidigt. For at nyde både crossfade-afspilning og lydequalizer på iOS 17.0-17.6 skal du skifte til CoreAudio lydprocessoren.
+- **Afspilningsmotor**: Mulige værdier: Standard (AVFoundation) og Lydeffekter (CoreAudio). Som standard bruges afspilningsmotoren Standard. Overblændet afspilning, rumlig lyd og algoritmen for tonehøjde fungerer kun med Standard; afspilning uden pauser, lydeffekter, tonehøjdekorrektion samt samplingsfrekvens og antal kanaler for lydudgang fungerer kun med Lydeffekter. Når du slår overblændet afspilning eller afspilning uden pauser til, skifter appen til den motor, der understøtter funktionen. Lydequalizeren fungerer med begge motorer, men på iPhone og iPad med iOS 17.0-17.6 kan den ikke bruges sammen med overblænding på grund af et kendt iOS-problem.
 
-- **Lydoutput-samplingshastighed**: Dette lader dig indstille lydoutput-samplingshastighed fra 8 KHz til 384 KHz. Denne funktion er tilgængelig, hvis CoreAudio lydprocessoren er valgt.
+- **Samplingsfrekvens for lydudgang**: Dette lader dig indstille samplingsfrekvensen for lydudgang fra 8 KHz til 384 KHz. Denne funktion er tilgængelig, hvis afspilningsmotoren Lydeffekter er valgt.
 
-- **Antal lydoutput-kanaler**: Dette lader dig indstille antallet af lydoutput-kanaler. Mulige værdier er MONO og STEREO. Denne funktion er tilgængelig, hvis CoreAudio lydprocessoren er valgt.
+- **Antal kanaler for lydudgang**: Dette lader dig indstille antallet af kanaler for lydudgang. Mulige værdier er MONO og STEREO. Denne funktion er tilgængelig, hvis afspilningsmotoren Lydeffekter er valgt.
 
-- **Lydtonehøjdealgoritme**: Dette lader dig indstille lydtonehøjdealgoritmen, der vil blive anvendt til tonehøjdekorrektion. Tilgængelige værdier er "Tidsdomæne", "Spektral" og "Varispeed". Nyttigt, hvis du har brug for at øge afspilningshastighed.
+- **Algoritme for tonehøjde**: Dette lader dig indstille algoritmen for tonehøjde, der vil blive anvendt til tonehøjdekorrektion. Tilgængelige værdier er "Tidsdomæne", "Spektral" og "Varispeed". Nyttigt, hvis du har brug for at øge afspilningshastighed.
 
-- **Rumlig lyd**: Rumlig lyd bruger psykoakustiske metoder til at skabe en mere fordybende lydoplevelse. Mulige værdier er: Deaktiveret, Mono og Stereo, Flerkanal, Mono Stereo Flerkanal.
+- **Rumlig lyd**: Rumlig lyd bruger psykoakustiske metoder til at skabe en mere fordybende lydoplevelse. Mulige værdier er: Deaktiveret, Mono og Stereo, Flerkanal, Mono, stereo og multikanal.
 
-- **Lydoutput-tilstand**: (kun tilgængeligt på iOS) lader dig indstille blandet lydoutput-tilstand, så lyd fra denne applikation blandes med andre applikationer. [Instruktioner tilgængelige her].
+- **Lydudgangstilstand**: (kun tilgængeligt på iOS) lader dig indstille blandet lydoutput-tilstand, så lyd fra denne applikation blandes med andre applikationer. [Instruktioner tilgængelige her].
 
 - **Gem afspilningsposition**: sikrer, at applikationen gemmer og gendanner afspilningsposition for sange i dit musikbibliotek.
 
-- **Gem lydafspillertilstand**: gemmer din lydafspillertilstand inden lukning af applikationen.
+- **Gem afspilningskø**: gemmer din afspilningskø inden lukning af applikationen.
 
 Når du har aktiveret begge disse funktioner, skal du åbne en mappe, album, kunstner eller genre i Evermusic. Du vil bemærke en "Fortsæt afspilning"-knap øverst på skærmen. Tryk for at genoptage.
 
@@ -218,19 +218,19 @@ Når du har aktiveret begge disse funktioner, skal du åbne en mappe, album, kun
 
 Giver dig mulighed for at tilpasse udseendet af lydafspillerskærmen og konfigurere spring-tid-kontroller.
 
-- **Lydafspillerskærmstil**: Vælg placering af komponenter på lydafspillerens startskærm.
+- **Skærmstil for lydafspiller**: Vælg placering af komponenter på lydafspillerens startskærm.
 - **Albumomslag-scrollingsstil**: Vælg den foretrukne albumomslag-scrollingsstil.
 - **Yderligere elementer**: Aktivér "Lydformatinfo" og "Lydstyrkeglider" for at vise dem på lydafspillerskærmen.
-- **Startskærmhandlinger**: Vælg synlige knapper som Gentag, Bland, Søvntimer, Chromecast, AirPlay, Bogmærker, Hastighed, Tekster osv.
+- **Handlinger på hovedskærmen**: Vælg synlige knapper som Gentag, Bland, Søvntimer, Chromecast, AirPlay, Bogmærker, Hastighed, Sangtekster osv.
 - **Afspilningskontroller på låseskærmen**: Aktivér Spring tid, Tilføj bogmærke, Tilføj til favoritter og andre kontroller på låseskærmen.
 - **Spring-tid-knapper**: Vælg tidsintervallet for spring-knapper.
 
 ### Filindlæsning
 
 - **Netværkstype**: Vælg mellem Wi-Fi eller Wi-Fi og mobildata.
-- **Forudindlæsningstid**: Indstil bufferingsinterval.
+- **Forudlæsningstid**: Indstil bufferingsinterval.
 - **Brug direkte URL**: Aktivér direkte streaming, hvis det understøttes.
-- **Optimer sangindlæsning**: Forbedre stabilitet for AVFoundation lydprocessoren.
+- **Optimer filindlæsning**: Forbedre stabilitet for afspilningsmotoren Standard.
 
 ### Lydequalizer
 
@@ -242,11 +242,11 @@ Dette lader dig justere lydafspillerens afspilningshastighed. Hvis du har brug f
 
 ### Crossfade-afspilning
 
-Crossfade giver sange mulighed for at flyde problemfrit i et kontinuerligt mix. Den næste sang begynder at spille et par sekunder, inden den aktuelle slutter. Bemærk, at crossfade ikke er tilgængeligt for AirPlay og Google Chromecast. På denne skærm kan du vælge varigheden, når den aktuelle sang og næste sang afspilles samtidigt. Hvis du oplever problemer med crossfade-afspilning og lydequalizer samtidigt, kan du overveje at ændre lydprocessoren som beskrevet ovenfor.
+Crossfade giver sange mulighed for at flyde problemfrit i et kontinuerligt mix. Den næste sang begynder at spille et par sekunder, inden den aktuelle slutter. Bemærk, at crossfade ikke er tilgængeligt for AirPlay og Google Chromecast. På denne skærm kan du vælge varigheden, når den aktuelle sang og næste sang afspilles samtidigt. Crossfade fungerer kun med afspilningsmotoren Standard, og på iOS 17.0-17.6 kan den ikke bruges sammen med lydequalizeren.
 
 ### Gapless afspilning
 
-Gapless afspilning sikrer, at sange afspilles uden afbrydelser eller stilhed imellem. Det er perfekt til genrer som klassisk musik, liveoptagelser og konceptalbums. Hvis du har problemer med gapless afspilning, kan du overveje at ændre lydprocessoren som beskrevet ovenfor.
+Gapless afspilning sikrer, at sange afspilles uden afbrydelser eller stilhed imellem. Det er perfekt til genrer som klassisk musik, liveoptagelser og konceptalbums. Afspilning uden pauser fungerer kun med afspilningsmotoren Lydeffekter; når du slår den til, skifter motoren til Lydeffekter, og crossfade slås fra.
 
 ### Afspilningscache
 

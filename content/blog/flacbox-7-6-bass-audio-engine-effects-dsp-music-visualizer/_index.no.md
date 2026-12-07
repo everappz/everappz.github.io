@@ -47,24 +47,24 @@ For dine **lokale filer forhåndsskanner Flacbox biblioteket ditt** slik at avsp
 
 Fire forhåndsinnstillinger dekker de vanlige tilfellene:
 
-- **Lett** — mild utjevning (mål −20 LUFS, opptil +6 dB løft).
+- **Light** — mild utjevning (mål −20 LUFS, opptil +6 dB løft).
 - **Standard** — standardvalget, strømmelignende loudness (mål −16 LUFS, opptil +12 dB løft for stille spor).
-- **Sterk** — aggressiv tilpasning for svært blandede biblioteker (mål −14 LUFS, opptil +18 dB).
-- **Natt** — roligere og konsistent for lytting med lavt volum om kvelden (mål −23 LUFS).
+- **Strong** — aggressiv tilpasning for svært blandede biblioteker (mål −14 LUFS, opptil +18 dB).
+- **Night** — roligere og konsistent for lytting med lavt volum om kvelden (mål −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Ny effektpakke for lyd
 
 Flacbox 7.6 legger til en pakke med **elleve sanntids lydeffekter** som du kan stable og justere mens musikken spiller. Hver effekt kjører i sanntid inne i BASS™-motoren, så den brukes på alt du lytter til uten å re-kode filene dine. Hver effekt har **sin egen dedikerte skjerm, et bibliotek med forhåndsinnstillinger og en øyeblikkelig av/på-bryter**, slik at du kan prøvelytte en lyd med ett trykk og slå den av like raskt.
 
-- **Romklang** — legg til en følelse av rom, fra et stramt rom til en stor sal.
+- **Reverb** — legg til en følelse av rom, fra et stramt rom til en stor sal.
 - **Delay** — et klassisk ekko med justerbar tid og feedback.
 - **Multi-tap-ekko** — lagdelte, rytmiske gjentakelser for et rikere ekko enn en enkelt delay-linje.
 - **Chorus** — gjør en lyd tykkere og bredere ved å blande inn litt detunede kopier.
 - **Flanger** — det feiende, jetfly-«whoosh»-et laget av et modulert kort delay.
 - **Phaser** — en jevn, virvlende bevegelse på tvers av frekvensspekteret.
 - **Auto-wah** — et envelope-styrt filtersveip som reagerer på musikkens dynamikk.
-- **Forvrengning** — fra subtil varme og grus til full lo-fi-karakter.
-- **Kompressor** — jevner ut høye og stille passasjer for en mer kontrollert, fremtredende lyd.
+- **Distortion** — fra subtil varme og grus til full lo-fi-karakter.
+- **Compressor** — jevner ut høye og stille passasjer for en mer kontrollert, fremtredende lyd.
 - **Stereorotasjon** — flytter lyden rundt i stereofeltet for et romslig, bevegelig bilde.
 - **Crossfeed** — blander litt av hver kanal inn i den andre slik at hardt panorerte opptak høres **mer naturlige ut på hodetelefoner**, nærmere hvordan du hører ekte høyttalere i et rom.
 
@@ -88,8 +88,8 @@ De 14 sanntids DSP-filtrene er:
 10. **Bit crusher** — bevisst lo-fi, retro digital karakter.
 11. **Tremolo** — rytmisk volummodulasjon.
 12. **Delay** — et ekko på DSP-nivå som du kan plassere hvor som helst i kjeden.
-13. **Ringmodulator** — metalliske, klokkelignende, eksperimentelle teksturer.
-14. **Stereobredde** — smalne eller utvid stereobildet.
+13. **Ring modulator** — metalliske, klokkelignende, eksperimentelle teksturer.
+14. **Stereo width** — smalne eller utvid stereobildet.
 
 Sammen med [10-bånds equalizeren](#refreshed-design) og [effektpakken](#new-audio-effects-suite) gjør DSP-prosessoren Flacbox til en ekte **mobil lydarbeidsstasjon** for ditt tapsfrie bibliotek.
 
@@ -152,7 +152,7 @@ Flacbox forblir en hi-res- og tapsfri spiller, og håndterer **FLAC, DSD, APE, A
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan fungerer automatisk lydstyrkeutjevning i Flacbox?" closed="true" %}}
-Flacbox 7.6 bruker **EBU R128-loudness-måling** (ITU-R BS.1770-standarden) for å holde spor fra forskjellige album på et konsistent opplevd volum, slik at du ikke trenger å justere volumet mellom sanger. For **lokale filer forhåndsskannes biblioteket ditt** slik at avspillingen starter allerede utjevnet — det er ingen forsinkelse mens appen måler loudness etter at et spor har startet. Fire forhåndsinnstillinger er tilgjengelige — **Lett** (−20 LUFS), **Standard** (−16 LUFS), **Sterk** (−14 LUFS) og **Natt** (−23 LUFS) — og den fungerer på tvers av blandede biblioteker, samlealbum og shuffle-økter.
+Flacbox 7.6 bruker **EBU R128-loudness-måling** (ITU-R BS.1770-standarden) for å holde spor fra forskjellige album på et konsistent opplevd volum, slik at du ikke trenger å justere volumet mellom sanger. For **lokale filer forhåndsskannes biblioteket ditt** slik at avspillingen starter allerede utjevnet — det er ingen forsinkelse mens appen måler loudness etter at et spor har startet. Fire forhåndsinnstillinger er tilgjengelige — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) og **Night** (−23 LUFS) — og den fungerer på tvers av blandede biblioteker, samlealbum og shuffle-økter.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydeffekter finnes i Flacbox 7.6?" closed="true" %}}

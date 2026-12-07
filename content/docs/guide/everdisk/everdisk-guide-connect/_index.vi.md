@@ -8,7 +8,7 @@ readingTime: 11
 ---
 
 
-Sau khi bạn chạm **Bắt đầu** trên màn hình [Chia sẻ](/docs/guide/everdisk/everdisk-guide-sharing), những thiết bị khác có thể kết nối tới tệp của bạn theo năm cách khác nhau. Hãy chọn phương thức phù hợp với thiết bị bạn muốn dùng. Trong mọi trường hợp, **địa chỉ** chính xác mà bạn cần đều được hiển thị trong phần **Cách kết nối** của màn hình Chia sẻ.
+Sau khi bạn chạm **BẬT** trên màn hình [Chia sẻ](/docs/guide/everdisk/everdisk-guide-sharing), những thiết bị khác có thể kết nối tới tệp của bạn theo năm cách khác nhau. Hãy chọn phương thức phù hợp với thiết bị bạn muốn dùng. Trong mọi trường hợp, **địa chỉ** chính xác mà bạn cần đều được hiển thị trong phần **Cách kết nối** của màn hình Chia sẻ.
 
 > Cả hai thiết bị phải nằm trên **cùng một mạng Wi-Fi** - hoặc, đối với máy Mac, được kết nối bằng **cáp USB** (xem phần cuối).
 
@@ -16,8 +16,8 @@ Sau khi bạn chạm **Bắt đầu** trên màn hình [Chia sẻ](/docs/guide/e
 
 Dùng cách này để hiển thị ảnh, video và nhạc trên một TV thông minh hay trình phát media.
 
-1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **TV & Trung tâm giải trí** đang bật (mặc định là bật).
-2. Trên màn hình Chia sẻ, chạm **Bắt đầu**.
+1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **TV và trung tâm media** đang bật (mặc định là bật).
+2. Trên màn hình Chia sẻ, chạm **BẬT**.
 3. Trên TV, mở trình phát media tích hợp hoặc ứng dụng máy chủ media của nó (có thể được gọi là Media Player, SmartShare, AllShare, hay tương tự).
 4. Thiết bị của bạn sẽ xuất hiện trong danh sách các máy chủ media theo tên của nó (ví dụ "Speedy-Hare"). Hãy chọn nó.
 5. Duyệt ảnh, video và nhạc đã chia sẻ của bạn rồi bắt đầu phát. Hình thu nhỏ xem trước sẽ tự động hiện ra.
@@ -32,7 +32,7 @@ Lưu ý:
 Dùng cách này để chuyển tệp cho bất cứ ai có trình duyệt web - không cần cài ứng dụng nào.
 
 1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **Trình duyệt** đang bật.
-2. Chạm **Bắt đầu**.
+2. Chạm **BẬT**.
 3. Trên màn hình Chia sẻ, sao chép địa chỉ **Trình duyệt** (hoặc hiển thị mã QR của nó).
 4. Trên điện thoại, máy tính bảng hay máy tính bên kia, mở bất kỳ trình duyệt web nào (Safari, Chrome, Edge, Firefox) và nhập địa chỉ đó.
 5. Trang sẽ mở ra cùng các tệp bạn đã chia sẻ.
@@ -43,7 +43,7 @@ Trong trình duyệt, người kia có thể:
 - Xem **hình thu nhỏ** thật cho ảnh, video, PDF và ảnh bìa nhạc.
 - Mở một tấm ảnh thành **thư viện** toàn màn hình với thao tác vuốt, chụm để thu phóng và trình chiếu.
 - Nghe nhạc trong **trình phát** tích hợp với hàng đợi, phát ngẫu nhiên và lặp lại.
-- **Tải** bất kỳ tệp nào, hoặc tải cả một thư mục (hay nhiều mục đã chọn) thành một tệp **Archive.zip** duy nhất.
+- **Tải xuống** bất kỳ tệp nào, hoặc tải cả một thư mục (hay nhiều mục đã chọn) thành một tệp **Archive.zip** duy nhất.
 - **Tải lên** tệp trở lại thiết bị của bạn - chỉ khi bạn đã bật **Chỉnh sửa tệp** (xem [Truy cập & Quyền riêng tư](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Dùng như một ổ đĩa mạng (WebDAV)
@@ -53,7 +53,7 @@ Dùng cách này để làm cho thiết bị của bạn hiện ra như một �
 **Trên máy Mac (Finder)**
 
 1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **Máy tính** đang bật.
-2. Chạm **Bắt đầu** và ghi lại địa chỉ **Máy tính (WebDAV)**.
+2. Chạm **BẬT** và ghi lại địa chỉ **Máy tính (WebDAV)**.
 3. Trong Finder, chọn **Đi → Kết nối tới máy chủ** (hoặc nhấn **⌘K**).
 4. Nhập địa chỉ WebDAV đúng như hiển thị rồi nhấp **Kết nối**.
 5. Nhập tên đăng nhập và mật khẩu nếu bạn đã đặt, nếu không thì kết nối với tư cách khách.
@@ -77,7 +77,7 @@ Kết nối chỉ đọc hay hai chiều tùy thuộc vào cài đặt **Chỉnh
 SMB là một ổ đĩa mạng cho Mac, Windows và Linux, dựa trên tính năng chia sẻ tệp sẵn có trong các hệ thống đó, nên thiết bị của bạn hiện ra như một ổ đĩa mạng thông thường - và đây là kết nối duy nhất bạn có thể mã hóa.
 
 1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **Máy tính (Nâng cao)** (kết nối SMB) đang bật.
-2. Chạm **Bắt đầu** và ghi lại địa chỉ **SMB**, trông giống `smb://192.168.1.20:4455/Share`.
+2. Chạm **BẬT** và ghi lại địa chỉ **SMB**, trông giống `smb://192.168.1.20:4455/Share`.
 3. Kết nối từ máy tính của bạn:
    - **Mac:** thiết bị của bạn tự hiện lên trong **thanh bên Finder** dưới mục **Vị trí** (Mạng) - chỉ cần bấm vào nó rồi đăng nhập. Để kết nối bằng tay, chọn **Đi → Kết nối tới máy chủ** (**⌘K**) và nhập địa chỉ.
    - **Windows:** mở **File Explorer**, nhấp chuột phải vào **This PC** và chọn **Ánh xạ ổ đĩa mạng**, rồi nhập `\\<address>\Share` dùng tên máy chủ và tên thư mục chia sẻ từ màn hình Chia sẻ (hoặc gõ địa chỉ `smb://` vào thanh địa chỉ).
@@ -91,7 +91,7 @@ SMB là kết nối Everdisk duy nhất có thể mã hóa. Để bảo vệ m�
 
 1. Trong **Cài đặt → Chia sẻ → Truy cập**, đặt **Tên đăng nhập** và **Mật khẩu** - kết nối có mã hóa không thể ẩn danh.
 2. Trong **Cài đặt → Chia sẻ**, bật **Yêu cầu mã hóa SMB**.
-3. **Dừng rồi Bắt đầu** chia sẻ lại để thay đổi có hiệu lực.
+3. **DỪNG** rồi **BẬT** chia sẻ lại để thay đổi có hiệu lực.
 
 Máy khách của bạn phải hỗ trợ SMB3 - Finder trên một chiếc Mac hiện đại, hoặc **Windows 10 trở lên**. Mã hóa SMB là một tính năng Premium.
 
@@ -99,8 +99,8 @@ Máy khách của bạn phải hỗ trợ SMB3 - Finder trên một chiếc Mac 
 
 Dùng cách này cho các ứng dụng quản lý và truyền tệp quen dùng FTP (ví dụ FileZilla hay Cyberduck trên máy tính).
 
-1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **Ứng dụng & Thiết bị khác** đang bật.
-2. Chạm **Bắt đầu** và ghi lại địa chỉ **FTP**.
+1. Trong **Cài đặt → Chia sẻ → Kết nối**, đảm bảo **Ứng dụng và thiết bị khác** đang bật.
+2. Chạm **BẬT** và ghi lại địa chỉ **FTP**.
 3. Trong ứng dụng FTP của bạn, thêm một kết nối mới bằng địa chỉ đó.
 4. Nhập tên đăng nhập và mật khẩu nếu bạn đã đặt, hoặc để trống chúng để truy cập ẩn danh.
 
@@ -110,7 +110,7 @@ Dùng cách này khi không có Wi-Fi, hoặc khi bạn muốn truyền tệp nh
 
 1. Cắm iPhone hoặc iPad của bạn vào máy Mac bằng cáp sạc thông thường.
 2. Nếu được hỏi trên thiết bị, hãy chạm **Tin cậy máy tính này**.
-3. Trong Everdisk, chạm **Bắt đầu**. Một ghi chú **Có sẵn kết nối nhanh** sẽ xuất hiện và màn hình Chia sẻ hiển thị một địa chỉ bổ sung với huy hiệu **Kết nối bằng cáp** kết thúc bằng `.local`.
+3. Trong Everdisk, chạm **BẬT**. Một ghi chú **Có kết nối nhanh** sẽ xuất hiện và màn hình Chia sẻ hiển thị một địa chỉ bổ sung với huy hiệu **Kết nối bằng cáp** kết thúc bằng `.local`.
 4. Trên máy Mac, mở Finder → **Đi → Kết nối tới máy chủ** (**⌘K**) và nhập địa chỉ `.local` đó (nó hoạt động cho cả kết nối Trình duyệt lẫn Máy tính).
 5. Thiết bị của bạn sẽ mở ra qua cáp - nhanh hơn Wi-Fi, và dữ liệu không bao giờ chạm tới bộ định tuyến hay internet.
 

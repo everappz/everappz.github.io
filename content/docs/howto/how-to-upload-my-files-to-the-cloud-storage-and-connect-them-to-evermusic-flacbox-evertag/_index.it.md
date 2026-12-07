@@ -40,7 +40,7 @@ Una volta completato il caricamento, apri Evermusic, Flacbox o Evertag sul tuo i
 
 ### Passaggio 4.1: Apri Connessioni
 
-Apri la scheda **Connessioni** e tocca **Collega un servizio cloud**.
+Apri la scheda **Connessioni** e tocca **Connettere un'archiviazione cloud**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

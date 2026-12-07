@@ -106,9 +106,9 @@ iTunes 파일 공유는 컴퓨터와 iPhone, iPad 또는 iPod touch의 iOS 애�
 
 ### 내장 파일 관리자 사용  
 1. "로컬 파일" 섹션을 여세요.
-2. 오른쪽 상단의 "추가 작업" 버튼을 탭하고 메뉴에서 "선택하다"를 선택하세요.
+2. 오른쪽 상단의 "추가 작업" 버튼을 탭하고 메뉴에서 "선택"을 선택하세요.
 3. 삭제할 파일을 선택하세요.
-4. "삭제하기" 작업을 탭하세요(보이지 않으면 "추가 작업" 메뉴를 탭하세요).
+4. "삭제" 작업을 탭하세요(보이지 않으면 "추가 작업" 메뉴를 탭하세요).
 5. 삭제를 확인하세요.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

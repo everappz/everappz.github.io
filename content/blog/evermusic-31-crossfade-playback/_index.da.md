@@ -30,7 +30,7 @@ Crossfade eliminerer stilhed mellem numre ved at blande slutningen af en sang in
 
 Du kan indstille crossfade-varigheden fra **3 til 15 sekunder** eller slå det helt fra.
 
-`Settings → Audio Player → Crossfade Playback`
+`Indstillinger → Lydafspiller → Overblændet afspilning`
 
 ### Redesignet musikbibliotek
 
@@ -41,7 +41,7 @@ Musikbibliotekgrænsefladen er genopbygget for hastighed og klarhed:
 - Sorter efter Navn, Størrelse, Spornummer, Album eller Kunstner
 - Juster **metadatascanningshastighed** for at balancere ydeevne og batterilevetid
 
-`Settings → Music Library → Metadata Reading`
+`Indstillinger → Bibliotek → Scanning af metadata`
 
 ### Backup og gendannelse af musikbibliotek
 
@@ -51,7 +51,7 @@ Beskyt dine musikdata med backup med ét tryk:
 - Gemmer en enkelt arkivfil til din tilsluttede cloud-lagring
 - Gendan alt med ét tryk på enhver enhed
 
-`Settings → Backup & Restore`
+`Indstillinger → Sikkerhedskopiering og gendannelse`
 
 ### Forbedret lydafspillerkø
 
@@ -78,9 +78,9 @@ Rediger loginoplysninger for enhver tilsluttet cloud-tjeneste uden at fjerne og 
 
 ### Forbedret tag-editor
 
-**Lyd-tag-editoren** håndterer nu metadatakorrektion mere pålideligt:
+**Lydtagseditor** håndterer nu metadatakorrektion mere pålideligt:
 
-- Brug **Identificer**-handlingen til at scanne filnavne og opdatere ID3-tags automatisk
+- Brug handlingen **Automatisk søgning af lydtags** til at scanne filnavne og opdatere ID3-tags automatisk
 - Ret ødelagt metadata eller tilføj manglende albuminformation i bulk
 
 [Download Evermusic fra App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) og prøv disse funktioner i dag.
@@ -90,7 +90,7 @@ Rediger loginoplysninger for enhver tilsluttet cloud-tjeneste uden at fjerne og 
 ## Ofte stillede spørgsmål
 
 {{% ls-details title="Hvad er crossfade-afspilning i Evermusic?" closed="true" %}}
-Crossfade-afspilning blander slutningen af et nummer ind i begyndelsen af det næste, hvilket skaber problemfri overgange. Du kan indstille varigheden mellem 3 og 15 sekunder i Settings → Audio Player → Crossfade Playback.
+Crossfade-afspilning blander slutningen af et nummer ind i begyndelsen af det næste, hvilket skaber problemfri overgange. Du kan indstille varigheden mellem 3 og 15 sekunder i Indstillinger → Lydafspiller → Overblændet afspilning.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg sikkerhedskopiere mine Evermusic-playlister til cloud-lagring?" closed="true" %}}
@@ -102,7 +102,7 @@ Ja. Du kan gennemse dit iPod-bibliotek efter playlister, albums, kunstnere og ge
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan retter jeg forkerte sangtags i Evermusic?" closed="true" %}}
-Brug den indbyggede Tag-editor og tryk på Identificer-handlingen. Evermusic scanner dine filnavne og opdaterer ID3-tags med korrigeret metadata automatisk.
+Brug den indbyggede Tag-editor og tryk på handlingen Automatisk søgning af lydtags. Evermusic scanner dine filnavne og opdaterer ID3-tags med korrigeret metadata automatisk.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke cloud-tjenester understøtter Evermusic?" closed="true" %}}

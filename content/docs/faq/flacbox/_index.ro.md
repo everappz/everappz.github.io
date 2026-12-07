@@ -62,7 +62,7 @@ Puteți alege între o **achiziție unică pe viață** sau **două opțiuni de 
 
 Când introduceți login-ul și parola, aplicația vă afișează pagina oficială de autorizare furnizată de furnizorul serviciului cloud, iar întregul proces de autorizare are loc în afara Flacbox. Furnizorul cloud trimite apoi un **auth-token** aplicației după autorizarea cu succes, iar acel token este folosit pentru a efectua apeluri API.<br><br>
 
-Un auth-token este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Token-ul este stocat pe dispozitivul dvs. în **stocarea securizată a sistemului Apple (Keychain)**, care este criptată în repaus și protejată de codul de acces al dispozitivului sau blocarea biometrică. Fișierele descărcate sunt stocate în directorul **Documents** al aplicației; le puteți elimina oricând folosind managerul de fișiere integrat.<br><br>
+Un auth-token este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Token-ul este stocat pe dispozitivul dvs. în **stocarea securizată a sistemului Apple (Keychain)**, care este criptată în repaus și protejată de codul de acces al dispozitivului sau blocarea biometrică. Fișierele descărcate sunt stocate în directorul **Documente** al aplicației; le puteți elimina oricând folosind managerul de fișiere integrat.<br><br>
 
 Aplicația **nu partajează nicio informație** din conturile cloud conectate cu Everappz, agenții de publicitate sau orice terț. Puteți revoca accesul la contul cloud oricând deschizând pagina de setări cont în browserul web. Pentru a revoca un auth-token, autentificați-vă în contul cloud pe web, navigați la pagina de securitate sau aplicații conectate și eliminați intrarea pentru Flacbox.<br><br>
 
@@ -76,16 +76,16 @@ Puteți, de asemenea, deconecta contul cloud în interiorul aplicației — cân
 
 - Deschideți secțiunea **Liste de redare**.<br>
 - Atingeți butonul **+** sau butonul **'...'** din colțul din dreapta sus și selectați **Listă de redare nouă**.<br>
-- Introduceți un nume pentru lista de redare și atingeți **Salvați**. Apare caseta de dialog **Adăugare melodii**.<br>
-- Selectați piesele pe care doriți să le adăugați la lista de redare, apoi atingeți **Finalizat**.<br><br>
+- Introduceți un nume pentru lista de redare și atingeți **Salvați**. Apare caseta de dialog **Adăugați melodii**.<br>
+- Selectați piesele pe care doriți să le adăugați la lista de redare, apoi atingeți **OK**.<br><br>
 
-Implicit, fiecare melodie poate fi adăugată la o listă de redare o singură dată. Pentru a permite melodii duplicate, activați **Setări → Bibliotecă muzicală → Liste de redare → Duplicate într-o listă de redare → Activare**. Puteți ulterior schimba ordinea melodiilor, redenumi lista de redare, edita imaginea de copertă, o arhiva ca ZIP și o exporta în M3U, CSV sau TXT.<br><br>
+Implicit, fiecare melodie poate fi adăugată la o listă de redare o singură dată. Pentru a permite melodii duplicate, activați **Setări → Bibliotecă → Liste de redare → Dubluri într-o listă de redare**. Puteți ulterior schimba ordinea melodiilor, redenumi lista de redare, edita imaginea de copertă, o arhiva ca ZIP și o exporta în M3U, CSV sau TXT.<br><br>
 
 [Citiți mai multe](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Ce servicii cloud, servere media și protocoale suportă Flacbox?" closed="true" %}}
-**Flacbox suportă practic fiecare serviciu popular de stocare cloud, server media auto-găzduit, protocol de partajare fișiere și stocare de obiecte compatibilă S3 — totul dintr-un singur ecran Conectare la stocarea cloud.**<br><br>
+**Flacbox suportă practic fiecare serviciu popular de stocare cloud, server media auto-găzduit, protocol de partajare fișiere și stocare de obiecte compatibilă S3 — totul dintr-un singur ecran Conectare la un serviciu de stocare în cloud.**<br><br>
 
 **Stocare cloud personală:** iCloud Drive · Google Drive · Dropbox · OneDrive (Personal și Business) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -118,47 +118,47 @@ Flacbox folosește un **egalizator cu 10 benzi**, iar EQ este disponibil și în
 {{% ls-details title="Cum activez modul offline în Flacbox?" closed="true" %}}
 **Conectați un serviciu cloud, găsiți un folder de muzică, atingeți 'Mai multe acțiuni → Activare modul offline' — folderul și orice fișiere noi adăugate la acesta sunt descărcate automat în Fișiere locale → Foldere offline.**<br><br>
 
-- **Conectați un serviciu cloud:** deschideți fila **Conexiuni**. Selectați **Conectați un serviciu cloud** și urmați instrucțiunile.<br>
+- **Conectați un serviciu cloud:** deschideți fila **Conexiuni**. Selectați **Conectare la un serviciu de stocare în cloud** și urmați instrucțiunile.<br>
 - **Navigați la folderul de muzică:** deschideți serviciul cloud conectat și găsiți folderul de muzică.<br>
 - **Activați modul offline:** atingeți butonul **'...'** de lângă numele folderului și alegeți **Activare modul offline**.<br>
 - **Descărcați conținut:** folderul selectat și tot conținutul său vor fi descărcate în **Fișiere locale → Foldere offline**.<br>
 - **Actualizări automate:** aplicația scanează continuu pentru modificări. Fișierele noi adăugate în folderul online sunt descărcate automat.<br>
-- **Configurare timeout scanare:** accesați **Setări → Manager fișiere → Foldere offline → Interval de timp** pentru a seta frecvența de scanare.<br>
+- **Configurare timeout scanare:** accesați **Setări → Gestionare fișiere → Interval de sincronizare pentru folderele offline** pentru a seta frecvența de scanare.<br>
 - **Sincronizare manuală:** pentru a sincroniza manual, accesați **Setări → Manager fișiere → Foldere offline → Foldere offline sincronizate**. Atingeți **'...'** și selectați **Pornire sincronizare**.<br><br>
 
 [Citiți mai multe](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Cum redau muzică descărcată local pe iPhone?" closed="true" %}}
-**Deschideți Fișiere locale, derulați la 'Fișiere pe acest iPhone', atingeți 'Deschidere fișiere…' sau 'Deschidere folder…' și alegeți fișierele audio sau folderul pe care doriți să le redați.**<br><br>
+**Deschideți Fișiere locale, derulați la 'Fișiere pe acest iPhone', atingeți 'Deschideți fișierele...' sau 'Deschideți un folder...' și alegeți fișierele audio sau folderul pe care doriți să le redați.**<br><br>
 
 Aplicația scanează conținutul folderului, adaugă fișierele audio găsite la coada playerului și le redă direct din locația originală fără a copia nimic în pachetul aplicației.<br><br>
 
-**Adăugarea unui folder la Preferințe pentru acces rapid**<br>
-Deschideți ecranul **Fișiere locale**, derulați la **Acces rapid** și atingeți **Preferințe** pentru a accesa ecranul **Fișiere favorite**. Atingeți butonul mai multe acțiuni **'...'** din colțul din dreapta sus și selectați **Adăugare folder**. Navigați la folderul dorit și atingeți **Deschidere** pentru a confirma. Folderul dvs. va fi adăugat la **Fișiere favorite**, oferindu-vă acces rapid la muzica dvs. fără a repeta pașii.<br><br>
+**Adăugarea unui folder la Favorite pentru acces rapid**<br>
+Deschideți ecranul **Fișiere locale**, derulați la **Acces rapid** și atingeți **Favorite** pentru a accesa ecranul **Fișiere favorite**. Atingeți butonul mai multe acțiuni **'...'** din colțul din dreapta sus și selectați **Adăugați folder**. Navigați la folderul dorit și atingeți **Deschidere** pentru a confirma. Folderul dvs. va fi adăugat la **Fișiere favorite**, oferindu-vă acces rapid la muzica dvs. fără a repeta pașii.<br><br>
 
 **Importarea fișierelor locale în Biblioteca muzicală**<br>
-Dacă preferați să vă organizați fișierele locale în biblioteca muzicală, deschideți ecranul **Bibliotecă muzicală**, atingeți butonul cu trei puncte din colțul din dreapta sus și selectați **+ Adăugare muzică**. Alegeți elementul de meniu **Fișiere locale**, derulați în jos la secțiunea **Fișiere pe acest iPhone** și atingeți **Deschidere fișiere…**. Selectați fișierele pe care doriți să le adăugați și atingeți **Deschidere** pentru a confirma. Aplicația scanează fișierele selectate și le adaugă în biblioteca muzicală, organizându-le după metadate precum artist, album și gen.<br><br>
+Dacă preferați să vă organizați fișierele locale în biblioteca muzicală, deschideți ecranul **Bibliotecă**, atingeți butonul cu trei puncte din colțul din dreapta sus și selectați **+ Adăugare muzică**. Alegeți elementul de meniu **Fișiere locale**, derulați în jos la secțiunea **Fișiere pe acest iPhone** și atingeți **Deschideți fișierele...**. Selectați fișierele pe care doriți să le adăugați și atingeți **Deschidere** pentru a confirma. Aplicația scanează fișierele selectate și le adaugă în biblioteca muzicală, organizându-le după metadate precum artist, album și gen.<br><br>
 
 **Adăugarea fișierelor locale la o listă de redare**<br>
-Pentru a adăuga fișiere locale la o listă de redare, deschideți ecranul **Liste de redare** și atingeți butonul mai mult din colțul din dreapta sus. Selectați **+ Listă de redare nouă**, introduceți un nume pentru noua listă de redare și pe ecranul următor, selectați opțiunea **Fișiere locale**. Derulați în jos la secțiunea **Fișiere pe acest iPhone** și atingeți **Deschidere fișiere…**. Selectați fișierele audio pe care doriți să le adăugați și atingeți **Deschidere** pentru a confirma. Fișierele vor fi adăugate la lista de redare, unde puteți schimba ordinea melodiilor și efectua alte acțiuni folosind butonul mai mult.<br><br>
+Pentru a adăuga fișiere locale la o listă de redare, deschideți ecranul **Liste de redare** și atingeți butonul mai mult din colțul din dreapta sus. Selectați **+ Listă de redare nouă**, introduceți un nume pentru noua listă de redare și pe ecranul următor, selectați opțiunea **Fișiere locale**. Derulați în jos la secțiunea **Fișiere pe acest iPhone** și atingeți **Deschideți fișierele...**. Selectați fișierele audio pe care doriți să le adăugați și atingeți **Deschidere** pentru a confirma. Fișierele vor fi adăugate la lista de redare, unde puteți schimba ordinea melodiilor și efectua alte acțiuni folosind butonul mai mult.<br><br>
 
 [Citiți mai multe](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Cum pot relua o listă de redare de unde am rămas?" closed="true" %}}
-**Activați Salvare stare player audio în Setări → Player audio → General, apoi atingeți Continuare redare în partea de sus a oricărei liste de redare, album, artist sau folder pentru a relua de la poziția exactă.**<br><br>
+**Activați Salvare coadă de redare în Setări → Player audio → General, apoi atingeți Continuați redarea în partea de sus a oricărei liste de redare, album, artist sau folder pentru a relua de la poziția exactă.**<br><br>
 
-Când treceți la o altă listă de redare și reveniți, veți vedea patru acțiuni în bara de instrumente superioară sub coperta albumului: **Căutare, Continuare redare, Redare toate** și **Redare aleatorie**. Atingeți **Continuare redare** pentru a relua lista de redare din ultima stare salvată și poziție media. Puteți, de asemenea, activa **Salvare poziție redare** pentru a memora poziția din fiecare pistă individuală — util pentru cărți audio și mixuri lungi.
+Când treceți la o altă listă de redare și reveniți, veți vedea patru acțiuni în bara de instrumente superioară sub coperta albumului: **Căutați, Continuați redarea, Redare toate** și **Amestecați tot**. Atingeți **Continuați redarea** pentru a relua lista de redare din ultima stare salvată și poziție media. Puteți, de asemenea, activa **Salvați poziția de redare** pentru a memora poziția din fiecare pistă individuală — util pentru cărți audio și mixuri lungi.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum văd versurile melodiilor în Flacbox?" closed="true" %}}
-**Deschideți playerul audio pe ecran complet, atingeți '...' → Vizualizare comentarii, apoi glisați pentru a comuta între modurile Comentarii, Versuri integrate și Fișier LRC.**<br><br>
+**Deschideți playerul audio pe ecran complet, atingeți '...' → Versuri, apoi glisați pentru a comuta între modurile Comentarii, Versuri integrate și Fișier LRC.**<br><br>
 
 1. Începeți redarea unei piese.<br>
 2. Deschideți playerul audio pe ecran complet.<br>
 3. Atingeți butonul **Mai multe acțiuni** din colțul din dreapta sus.<br>
-4. Alegeți **Vizualizare comentarii**.<br>
+4. Alegeți **Versuri**.<br>
 5. Glisați la dreapta pentru a comuta între modurile **Comentarii**, **Versuri integrate** și **Fișier LRC**.<br><br>
 
 **Moduri:**<br>
@@ -172,7 +172,7 @@ Când treceți la o altă listă de redare și reveniți, veți vedea patru acț
 {{% ls-details title="Cum transfer muzică în Flacbox de pe computer?" closed="true" %}}
 **Puteți transfera muzică în Flacbox prin SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive sau prin iTunes / Finder File Sharing — orice metodă care expune fișierele dispozitivului dvs. funcționează.**<br><br>
 
-Pentru a conecta un computer folosind protocolul **SMB**, atingeți **Conectați un serviciu cloud → SMB**. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul `smb://computer-ip-address/shared-folder-name`, introduceți login-ul și parola, apoi atingeți **Finalizat**. Dacă conexiunea reușește, partajarea va apărea în secțiunea **Servicii cloud** a ecranului Conexiuni.<br><br>
+Pentru a conecta un computer folosind protocolul **SMB**, atingeți **Conectare la un serviciu de stocare în cloud → SMB**. Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul `smb://computer-ip-address/shared-folder-name`, introduceți login-ul și parola, apoi atingeți **OK**. Dacă conexiunea reușește, partajarea va apărea în secțiunea **Stocare în cloud** a ecranului Conexiuni.<br><br>
 
 [Tutorial complet: transferați fișierele de pe computer pe iPhone folosind protocolul SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -180,7 +180,7 @@ Pentru **WebDAV**, toți pașii sunt aceiași, cu excepția câmpului URL — ut
 
 [Tutorial complet: cum să conectați stocarea NAS folosind WebDAV și să ascultați muzică pe iPhone sau Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-**Wi-Fi Drive** este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind orice browser web de pe desktop. Pentru a folosi această funcție, dispozitivul și computerul dvs. trebuie să fie în aceeași rețea Wi-Fi. Deschideți **Conexiuni → Computer → Conectare prin Wi-Fi** și activați serverul. Apoi deschideți un browser de desktop și introduceți URL-ul afișat de aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și acestea vor apărea pe dispozitivul dvs. aproape imediat.<br><br>
+**Wi-Fi Drive** este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind orice browser web de pe desktop. Pentru a folosi această funcție, dispozitivul și computerul dvs. trebuie să fie în aceeași rețea Wi-Fi. Deschideți **Conexiuni → Calculator → Conectare prin Wi-Fi** și activați serverul. Apoi deschideți un browser de desktop și introduceți URL-ul afișat de aplicație. Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și acestea vor apărea pe dispozitivul dvs. aproape imediat.<br><br>
 
 [Tutorial mai detaliat: cum să transferați fișiere wireless de pe computer pe iPhone folosind WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -202,7 +202,7 @@ Cu **DLNA** puteți, de asemenea, configura un server media DLNA și transmite m
 - Navigați în folderul care conține muzica pe care doriți să o descărcați.<br>
 - Atingeți butonul **'...'** din colțul din dreapta sus și alegeți **Selectați**.<br>
 - Selectați fișierele pe care doriți să le descărcați și atingeți butonul **Descărcați** din partea de jos a ecranului.<br>
-- Urmăriți progresul în **Fișiere locale → Coadă de transfer**.<br><br>
+- Urmăriți progresul în **Fișiere locale → Transferuri de fișiere**.<br><br>
 
 **Pentru a activa modul offline pentru un artist, album, listă de redare sau gen:**<br>
 - Deschideți ecranul **Artist / Album / Listă de redare / Gen**.<br>
@@ -228,9 +228,9 @@ Iată lista completă a extensiilor de fișiere suportate:<br><br>
 - Pentru **fișiere cloud**, conectați servicii precum iCloud Drive, Google Drive, Dropbox și altele din aplicația Flacbox pentru a accesa cărțile audio de la distanță.<br><br>
 
 **Funcții de redare**<br>
-- Navigați la cărțile audio prin **Biblioteca muzicală** sau **Fișiere locale**.<br>
+- Navigați la cărțile audio prin **Bibliotecă** sau **Fișiere locale**.<br>
 - Flacbox suportă **redare, pauză, salt** și **viteză de redare reglabilă**.<br>
-- Activați butoanele **Salt timp** în setări pentru navigare rapidă cu 15, 30, 60 sau orice alt interval.<br>
+- Activați butoanele **Salt înainte în timp** și **Salt înapoi în timp** în setări pentru navigare rapidă cu 15, 30, 60 sau orice alt interval.<br>
 - Creați **Marcaje audio** pentru a vă salva locul — perfect pentru capitole sau pasaje favorite.<br>
 - Folosiți **Continuare redare** pentru a relua de unde ați rămas, chiar și după închiderea aplicației.<br><br>
 
@@ -247,11 +247,11 @@ Flacbox oferă o soluție completă pentru iubitorii de cărți audio pe iPhone,
 **Da — Flacbox suportă conexiuni NAS folosind protocoalele SMB, WebDAV, FTP / FTPS, SFTP, NFS și DLNA / UPnP, ceea ce înseamnă că funcționează cu Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** și orice alt NAS care expune unul dintre acele protocoale standard.<br><br>
 
 **Pentru a conecta un NAS folosind protocolul SMB:**<br>
-- Atingeți **Conectați un serviciu cloud → SMB**.<br>
+- Atingeți **Conectare la un serviciu de stocare în cloud → SMB**.<br>
 - Introduceți adresa IP a serverului NAS și numele folderului partajat în formatul `smb://your-ip/shared-folder`.<br>
 - Alegeți versiunea protocolului: **Auto**, **SMB1** sau **SMB2**.<br>
 - Introduceți login-ul și parola (dacă este necesar).<br>
-- Atingeți **Finalizat**.<br><br>
+- Atingeți **OK**.<br><br>
 
 Dacă conexiunea reușește, veți vedea NAS-ul în secțiunea **Servicii cloud**.<br>
 [Citiți tutorialul complet](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
@@ -277,10 +277,10 @@ Dacă conexiunea reușește, veți vedea NAS-ul în secțiunea **Servicii cloud*
 {{% ls-details title="Flacbox suportă Plex, Jellyfin, Emby, Subsonic și Navidrome?" closed="true" %}}
 **Da — Flacbox se conectează nativ la Plex Media Server, Jellyfin, Emby, Subsonic și Navidrome**, astfel încât puteți transmite biblioteca muzicală auto-găzduită fără a expune partajarea de fișiere subiacentă.<br><br>
 
-- **Plex Media Server** — atingeți **Conectați la stocarea cloud → Plex**, conectați-vă cu contul Plex și alegeți un server. Serverele Plex din aceeași rețea locală sunt, de asemenea, descoperite automat în **Dispozitive disponibile**.<br>
-- **Jellyfin** (open-source) — atingeți **Conectați la stocarea cloud → Jellyfin**, introduceți URL-ul serverului (ceva de genul `http://server-ip:8096`) și credențialele.<br>
-- **Emby** — atingeți **Conectați la stocarea cloud → Emby**, apoi introduceți URL-ul serverului și login-ul.<br>
-- **Subsonic și servere compatibile Subsonic** — atingeți **Conectați la stocarea cloud → Subsonic**, introduceți URL-ul serverului și credențialele. Funcționează cu serverul original **Subsonic**, precum și cu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** și **Ampache** — orice vorbește API-ul Subsonic.<br><br>
+- **Plex Media Server** — atingeți **Conectare la un serviciu de stocare în cloud → Plex**, conectați-vă cu contul Plex și alegeți un server. Serverele Plex din aceeași rețea locală sunt, de asemenea, descoperite automat în **Dispozitive disponibile**.<br>
+- **Jellyfin** (open-source) — atingeți **Conectare la un serviciu de stocare în cloud → Jellyfin**, introduceți URL-ul serverului (ceva de genul `http://server-ip:8096`) și credențialele.<br>
+- **Emby** — atingeți **Conectare la un serviciu de stocare în cloud → Emby**, apoi introduceți URL-ul serverului și login-ul.<br>
+- **Subsonic și servere compatibile Subsonic** — atingeți **Conectare la un serviciu de stocare în cloud → Subsonic**, introduceți URL-ul serverului și credențialele. Funcționează cu serverul original **Subsonic**, precum și cu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** și **Ampache** — orice vorbește API-ul Subsonic.<br><br>
 
 Odată conectat, serverul apare alături de conturile cloud în ecranul Conexiuni. Puteți naviga după Artiști, Albume, Genuri, Liste de redare și aspectul de folder al serverului, descărca piese pentru redare offline, le puneți în coadă în playerul audio și chiar le integrați în biblioteca muzicală Flacbox astfel încât să apară în vizualizările globale Artiști / Albume / Genuri / Compozitori.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Odată conectat, serverul apare alături de conturile cloud în ecranul Conexiun
 {{% ls-details title="Flacbox suportă FTP, FTPS, SFTP și NFS?" closed="true" %}}
 **Da — Flacbox suportă protocoalele clasice de transfer de fișiere Unix: FTP, FTPS, SFTP (SSH File Transfer Protocol) și NFS.**<br><br>
 
-- **FTP / FTPS** — atingeți **Conectați la stocarea cloud → FTP**, introduceți URL-ul gazdei în forma `ftp://server-name` (sau `ftps://server-name` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți **Finalizat**.<br>
-- **SFTP** — atingeți **Conectați la stocarea cloud → SFTP**, introduceți adresa serverului și autentificați-vă cu o parolă sau o pereche de chei SSH. SFTP funcționează cu dispozitive NAS, gazde Linux și orice server care rulează `sshd`.<br>
-- **NFS (Network File System)** — atingeți **Conectați la stocarea cloud → NFS** și introduceți adresa serverului și calea exportată. La îndemână pentru gazde Linux, servere BSD și dispozitive NAS care preferă NFS față de SMB.<br><br>
+- **FTP / FTPS** — atingeți **Conectare la un serviciu de stocare în cloud → FTP**, introduceți URL-ul gazdei în forma `ftp://server-name` (sau `ftps://server-name` pentru o conexiune criptată), furnizați login-ul și parola, apoi atingeți **OK**.<br>
+- **SFTP** — atingeți **Conectare la un serviciu de stocare în cloud → SFTP**, introduceți adresa serverului și autentificați-vă cu o parolă sau o pereche de chei SSH. SFTP funcționează cu dispozitive NAS, gazde Linux și orice server care rulează `sshd`.<br>
+- **NFS (Network File System)** — atingeți **Conectare la un serviciu de stocare în cloud → NFS** și introduceți adresa serverului și calea exportată. La îndemână pentru gazde Linux, servere BSD și dispozitive NAS care preferă NFS față de SMB.<br><br>
 
 Aceasta este pe lângă **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** și **DLNA / UPnP**, pe care Flacbox le suportă, de asemenea, nativ.
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ Aceasta este pe lângă **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** și **
 {{% ls-details title="Flacbox suportă stocarea de obiecte compatibilă S3 (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Da — Flacbox include un conector compatibil S3 care funcționează cu AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces și orice alt serviciu care expune un punct final S3-API.**<br><br>
 
-Atingeți **Conectați la stocarea cloud → Stocare S3**, apoi introduceți URL-ul punctului final, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Odată conectat, bucket-ul apare alături de celelalte servicii cloud — puteți naviga, transmite, descărca, sincroniza și adăuga piese la biblioteca muzicală exact în același mod.
+Atingeți **Conectare la un serviciu de stocare în cloud → Stocare S3**, apoi introduceți URL-ul punctului final, regiunea, cheia de acces, cheia secretă și numele bucket-ului. Odată conectat, bucket-ul apare alături de celelalte servicii cloud — puteți naviga, transmite, descărca, sincroniza și adăuga piese la biblioteca muzicală exact în același mod.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox suportă Apple CarPlay?" closed="true" %}}
@@ -306,7 +306,7 @@ Atingeți **Conectați la stocarea cloud → Stocare S3**, apoi introduceți URL
 
 Puteți transmite din stocarea cloud, reda piese offline, controla redarea aleatorie, repetarea, gestionarea cozii și chiar **egalizatorul audio** fără a ridica telefonul. Pentru a folosi CarPlay, asigurați-vă că Siri este activat pe iPhone-ul dvs., apoi conectați-l la vehicul prin **USB sau CarPlay wireless**.<br><br>
 
-Reglați fin experiența CarPlay în **Setări → CarPlay** — opțiuni de sortare, limita de încărcare a conținutului (paginare), culoarea gradientului pictogramelor din meniu, dacă imaginile sunt afișate pentru încărcare mai rapidă pe biblioteci mari și **Pauză redare la conectare** pentru a evita audio puternic brusc.<br><br>
+Reglați fin experiența CarPlay în **Setări → CarPlay** — opțiuni de sortare, elemente pe pagină (paginare), schema de culori și dacă imaginile sunt afișate pentru încărcare mai rapidă pe biblioteci mari.<br><br>
 
 [Citiți ghidul complet](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -316,7 +316,7 @@ Reglați fin experiența CarPlay în **Setări → CarPlay** — opțiuni de sor
 
 **Transfer wireless folosind un browser de desktop**<br>
 1. Lansați aplicația: deschideți Flacbox.<br>
-2. Conectați prin Wi-Fi: accesați **Conexiuni → Computer → Conectare prin Wi-Fi**.<br>
+2. Conectați prin Wi-Fi: accesați **Conexiuni → Calculator → Conectare prin Wi-Fi**.<br>
 3. (Opțional) Adăugați securitate: introduceți un nume de utilizator și o parolă dacă este necesar.<br>
 4. Porniți Wi-Fi Drive: atingeți **Pornire Wi-Fi Drive** și copiați URL-ul furnizat.<br>
 5. Deschideți un browser (Safari, Chrome, Opera, Firefox, etc.) și introduceți URL-ul.<br>
@@ -341,23 +341,23 @@ Notă: Asigurați-vă că JavaScript este activat și că folosiți cea mai rece
 {{% ls-details title="Flacbox redă FLAC pe iPhone?" closed="true" %}}
 **Da — Flacbox redă audio lossless FLAC nativ pe iPhone, iPad și Mac**, inclusiv fișiere de rezoluție foarte înaltă, cu suport complet pentru coperta albumului integrată, versuri și metadate.<br><br>
 
-Fișierele FLAC sunt transmise direct din stocarea cloud conectată sau redate local fără conversie sau transcodare. Pentru cele mai bune rezultate cu fișierele de rezoluție foarte înaltă, lăsați **Codecul audio** setat la **Codec sistem + FFmpeg** sau alegeți **FFmpeg** în **Setări → Player audio → General** pentru a putea, de asemenea, regla rata de eșantionare și corecția de ton.
+Fișierele FLAC sunt transmise direct din stocarea cloud conectată sau redate local fără conversie sau transcodare. Pentru cele mai bune rezultate cu fișierele de rezoluție foarte înaltă, lăsați **Motor de redare** setat la **Standard** sau alegeți **Universal** (FFmpeg) în **Setări → Player audio → General** pentru a putea, de asemenea, regla rata de eșantionare și corecția de ton.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox redă fișiere DSD, DSF și DFF?" closed="true" %}}
 **Da — Flacbox redă formate din familia DSD (DSF, DFF) prin motorul FFmpeg integrat.** Majoritatea DAC-urilor de consum nu acceptă DSD nativ prin Lightning / USB-C, astfel DSD este decodat la PCM în timp real înainte de ieșire.<br><br>
 
-Pentru cele mai bune rezultate cu DSD, comutați **Codecul audio** la **FFmpeg** în **Setări → Player audio → General** și alegeți o **Rată de eșantionare de ieșire audio** de **88,2 kHz** sau **96 kHz** care corespunde DAC-ului dvs. Asociați Flacbox cu un DAC USB sau Lightning pentru decodare complet transparentă.
+Pentru cele mai bune rezultate cu DSD, comutați **Motor de redare** la **Universal** în **Setări → Player audio → General** și alegeți o **Rata de eșantionare a ieșirii audio** de **88,2 kHz** sau **96 kHz** care corespunde DAC-ului dvs. Asociați Flacbox cu un DAC USB sau Lightning pentru decodare complet transparentă.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox suportă audio Hi-Res (24-bit / 96 kHz)?" closed="true" %}}
-**Da — Flacbox suportă redarea audio Hi-Res prin motorul FFmpeg, cu rate de eșantionare de ieșire configurabile de 44,1, 48, 64, 88,2 și 96 kHz.**<br><br>
+**Da — Flacbox suportă redarea audio Hi-Res prin motorul FFmpeg, cu rate de eșantionare de ieșire configurabile de la 8 kHz la 384 kHz (inclusiv 44,1, 48, 88,2, 96, 176,4, 192, 352,8 și 384 kHz).**<br><br>
 
-În **Setări → Player audio → General**, comutați **Codecul audio** la **FFmpeg**, apoi alegeți **Rata de eșantionare de ieșire audio** preferată și numărul de canale. Asociați aceasta cu un **DAC extern sau interfață audio USB / Lightning** compatibil pentru a obține ieșire bit-perfect de pe iPhone, iPad sau Mac.
+În **Setări → Player audio → General**, comutați **Motor de redare** la **Universal**, apoi alegeți **Rata de eșantionare a ieșirii audio** preferată și numărul de canale. Asociați aceasta cu un **DAC extern sau interfață audio USB / Lightning** compatibil pentru a obține ieșire bit-perfect de pe iPhone, iPad sau Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum folosesc un USB DAC extern cu Flacbox?" closed="true" %}}
-**Conectați USB DAC-ul la iPhone, iPad sau Mac (prin Lightning-to-USB, USB-C sau direct), apoi în Setări → Player audio → General comutați la codecul FFmpeg și alegeți rata de eșantionare și numărul de canale pe care DAC-ul dvs. le așteaptă.**<br><br>
+**Conectați USB DAC-ul la iPhone, iPad sau Mac (prin Lightning-to-USB, USB-C sau direct), apoi în Setări → Player audio → General comutați motorul de redare la Universal și alegeți rata de eșantionare și numărul de canale pe care DAC-ul dvs. le așteaptă.**<br><br>
 
 Mulți DAC-uri audiofili preferă **88,2 kHz** sau **96 kHz** cu ieșire **Stereo**. Reduceți **Durata preferată a bufferului IO de ieșire audio** la aproximativ **5 ms (0,005 s)** pentru latență mică, apoi creșteți ușor dacă auziți defecte. Flacbox funcționează cu majoritatea DAC-urilor USB conforme cu clasa și DAC-urilor Lightning, inclusiv oferte de la AudioQuest, iFi, Chord, FiiO, Topping și altele.
 {{% /ls-details %}}
@@ -369,15 +369,15 @@ Nu este necesară nicio conversie: puneți fișierele în iCloud Drive, Dropbox,
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox suportă ieșire multicanal sau surround 5.1?" closed="true" %}}
-**Da — Flacbox vă permite să alegeți Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround și SDDS** în **Setări → Player audio → General → Număr de canale de ieșire audio** (necesită codec FFmpeg).<br><br>
+**Da — Flacbox vă permite să alegeți Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround și SDDS** în **Setări → Player audio → General → Numărul de canale de ieșire audio** (necesită motorul de redare Universal).<br><br>
 
 Aceasta este utilă cu DAC-uri multicanal externe și receptoare AV. Majoritatea utilizatorilor ar trebui să rămână la **Stereo**, cu excepția cazului în care au hardware multicanal specific conectat, deoarece difuzoarele integrate ale iPhone-ului și majoritatea căștilor sunt doar stereo.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox suportă corecția de ton?" closed="true" %}}
-**Da — Flacbox oferă corecție de ton într-un interval larg de la -1000 la +1000 cenți**, configurabilă în **Setări → Player audio → Corecție de ton**.<br><br>
+**Da — Flacbox oferă corecție de ton într-un interval larg de la -1000 la +1000 cenți**, configurabilă în **Setări → Player audio → Corectare a tonalității**.<br><br>
 
-Folosiți **Modul precis** (atingeți pictograma de configurare din colțul din dreapta sus) pentru ajustări mai fine. Corecția de ton este disponibilă în calea codecului **FFmpeg**, deci asigurați-vă că ați selectat **FFmpeg** în **Setări → Player audio → General → Codec audio** pentru a o accesa.
+Folosiți **Modul precis** (atingeți pictograma de configurare din colțul din dreapta sus) pentru ajustări mai fine. Corecția de ton este disponibilă cu motoarele de redare **Universal** și **Efecte sonore**, deci asigurați-vă că ați selectat unul dintre ele în **Setări → Player audio → General → Motor de redare** pentru a o accesa.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum import o listă de redare M3U, M3U8 sau CUE în Flacbox?" closed="true" %}}
@@ -389,9 +389,9 @@ Aplicația analizează fișierul de listă de redare, localizează fiecare pist�
 {{% /ls-details %}}
 
 {{% ls-details title="Cum export o listă de redare din Flacbox în M3U, CSV sau TXT?" closed="true" %}}
-**Deschideți lista de redare, atingeți meniul '...' și alegeți 'Export listă melodii' — puteți salva rezultatul ca M3U, M3U8, CSV sau TXT.**<br><br>
+**Deschideți lista de redare, atingeți meniul '...' și alegeți 'Exportare listă' — puteți salva rezultatul ca M3U, M3U8, CSV sau TXT.**<br><br>
 
-Aceeași acțiune este disponibilă și pentru albume, artiști, genuri, lista Recente și lista Preferințe. Folosiți M3U pentru re-importarea în alte playere, CSV pentru foi de calcul și TXT pentru o copie simplă, lizibilă de om.<br><br>
+Aceeași acțiune este disponibilă și pentru albume, artiști, genuri, lista Recente și lista Favorite. Folosiți M3U pentru re-importarea în alte playere, CSV pentru foi de calcul și TXT pentru o copie simplă, lizibilă de om.<br><br>
 
 [Citiți ghidul complet](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)
 {{% /ls-details %}}
@@ -405,25 +405,25 @@ Atât **AirPlay 2** cât și **Google Chromecast** sunt suportate pe iOS — but
 {{% ls-details title="Cum activez widget-urile Flacbox pe ecranul de start sau ecranul de blocare al iPhone-ului?" closed="true" %}}
 **Activați actualizările widget-urilor în Setări → Widget-uri, apoi apăsați lung pe ecranul de start sau ecranul de blocare, atingeți '+', căutați 'Flacbox' și alegeți o dimensiune de widget.**<br><br>
 
-Widget-ul afișează piesa curentă cu coperta și informații de bază. Deoarece actualizările widget-urilor folosesc o cantitate mică de energie, comutatorul **Activare widget-uri** este dezactivat implicit — activați-l numai dacă utilizați activ widget-urile. Widget-urile funcționează pe ecranul de start și ecranul de blocare iPhone și iPad, și, de asemenea, în Centrul de notificări macOS.
+Widget-ul afișează piesa curentă cu coperta și informații de bază. Deoarece actualizările widget-urilor folosesc o cantitate mică de energie, comutatorul **Activare widgeturi** este dezactivat implicit — activați-l numai dacă utilizați activ widget-urile. Widget-urile funcționează pe ecranul de start și ecranul de blocare iPhone și iPad, și, de asemenea, în Centrul de notificări macOS.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum editez etichetele MP3 din Flacbox?" closed="true" %}}
 **Atingeți '...' pe orice pistă și alegeți Editați etichetele audio pentru a deschide editorul de etichete integrat — puteți schimba titlul, artistul, albumul, anul, genul, versurile, coperta albumului și altele.**<br><br>
 
-Pentru fișierele online, Flacbox descarcă temporar pista, vă permite să editați și apoi o re-încarcă pe serviciul cloud. Puteți configura acest comportament în **Setări → Editor etichete audio** — inclusiv scalarea copertei albumului, dacă modificările sunt scrise înapoi la fișierele cloud automat și ce butoane apar pe ecranul principal al editorului. Pentru editare în lot mai profundă a multor fișiere simultan, instalați aplicația noastră companion **Evertag**. [Aflați mai multe despre Evertag](/products/evertag/).
+Pentru fișierele online, Flacbox descarcă temporar pista, vă permite să editați și apoi o re-încarcă pe serviciul cloud. Puteți configura acest comportament în **Setări → Editor de etichete audio** — inclusiv scalarea copertei albumului, dacă modificările sunt scrise înapoi la fișierele cloud automat și ce butoane apar pe ecranul principal al editorului. Pentru editare în lot mai profundă a multor fișiere simultan, instalați aplicația noastră companion **Evertag**. [Aflați mai multe despre Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Cum repar copertele de album lipsă în Flacbox?" closed="true" %}}
-**Deschideți Setări → Bibliotecă → Coperți album, activați 'Încărcare coperți album pentru fișiere online' și 'Căutare în folder', apoi măriți Calitatea copertei dacă este necesar — aplicația va prelua arta integrată din fișierele cloud și va folosi imagini JPEG / PNG stocate alături de fișierele audio când nu există copertă integrată.**<br><br>
+**Deschideți Setări → Bibliotecă → Coperți album, activați 'Încărcare coperți album pentru fișiere online' și 'Căutare în folder', apoi măriți Calitate dacă este necesar — aplicația va prelua arta integrată din fișierele cloud și va folosi imagini JPEG / PNG stocate alături de fișierele audio când nu există copertă integrată.**<br><br>
 
-Puteți, de asemenea, atinge **Ștergere toate** pentru a curăța memoria cache a copertelor și a forța o reîmprospătare. Pentru a înlocui manual o copertă specifică, atingeți **'...' → Editare imagine** pe album, listă de redare sau pistă și alegeți o nouă imagine din biblioteca de fotografii, aplicația Fișiere sau unul dintre serviciile cloud conectate. Pentru un control mai profund al artei stocate în interiorul fișierului audio, folosiți **Editați etichetele audio** sau aplicația noastră companion **Evertag**.
+Puteți, de asemenea, atinge **Ștergeți tot** pentru a curăța memoria cache a copertelor și a forța o reîmprospătare. Pentru a înlocui manual o copertă specifică, atingeți **'...' → Editare imagine** pe album, listă de redare sau pistă și alegeți o nouă imagine din biblioteca de fotografii, aplicația Fișiere sau unul dintre serviciile cloud conectate. Pentru un control mai profund al artei stocate în interiorul fișierului audio, folosiți **Editați etichetele audio** sau aplicația noastră companion **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum șterg o melodie din Flacbox fără a o șterge din stocarea cloud?" closed="true" %}}
-**Pe orice pistă, atingeți '...' → Ștergere din biblioteca muzicală — aceasta elimină melodia din baza de date a bibliotecii, dar lasă fișierul neatins în stocarea cloud și Fișierele locale.**<br><br>
+**Pe orice pistă, atingeți '...' → Ștergeți din bibliotecă — aceasta elimină melodia din baza de date a bibliotecii, dar lasă fișierul neatins în stocarea cloud și Fișierele locale.**<br><br>
 
-Pentru a elimina, de asemenea, fișierul din cloud sau dispozitivul local, alegeți în schimb **Ștergere din serviciul cloud** sau **Ștergere din fișierele locale**. Aceste acțiuni distructive nu pot fi anulate, deci fiți atenți când aveți mai multe fișiere selectate.
+Pentru a elimina, de asemenea, fișierul din cloud sau dispozitivul local, alegeți în schimb **Ștergeți din stocarea în cloud** sau **Ștergeți din fișierele locale**. Aceste acțiuni distructive nu pot fi anulate, deci fiți atenți când aveți mai multe fișiere selectate.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum fac backup și restaurez biblioteca muzicală Flacbox?" closed="true" %}}
@@ -447,15 +447,15 @@ Achizițiile unice pe viață nu sunt abonamente și nu trebuie anulate. Pentru 
 {{% /ls-details %}}
 
 {{% ls-details title="Cum protejez Flacbox cu un cod de acces?" closed="true" %}}
-**Deschideți Setări → Cod de acces, atingeți Activare și alegeți un cod de 4 cifre — vi se va cere să îl introduceți de fiecare dată când se lansează aplicația.**<br><br>
+**Deschideți Setări → Cod de acces, atingeți Activare cod de acces și alegeți un cod de 4 cifre — vi se va cere să îl introduceți de fiecare dată când se lansează aplicația.**<br><br>
 
 Flacbox folosește un cod numeric fix de 4 cifre. Codul de acces împiedică orice persoană care are acces la dispozitivul dvs. să deschidă Flacbox și să navigheze prin conturile cloud conectate, fișierele descărcate și biblioteca. Combinați-l cu iOS Face ID / Touch ID pe dispozitiv pentru protecție suplimentară.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum activez modul întunecat în Flacbox?" closed="true" %}}
-**Deschideți Setări → Personalizare → Schemă culori, apoi alegeți Întunecat, Luminos sau Implicit (care urmează aspectul sistemului).**<br><br>
+**Deschideți Setări → Personalizare → Schemă culori, apoi alegeți Întunecat, Luminos sau Automat (care urmează aspectul sistemului).**<br><br>
 
-Puteți, de asemenea, alege pictograme alternative ale aplicației în **Setări → Personalizare → Pictogramă aplicație** (Premium) și alegeți o copertă de album neclară ca fundal al aplicației în **Stil fundal**.
+Puteți, de asemenea, alege o copertă de album neclară ca fundal al aplicației în **Setări → Personalizare → Stil de fundal**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum schimb viteza de redare în Flacbox?" closed="true" %}}
@@ -467,7 +467,7 @@ Puteți, de asemenea, schimba viteza implicită în **Setări → Player audio �
 {{% ls-details title="Cum setez un cronometru de somn în Flacbox?" closed="true" %}}
 **Deschideți Setări → Player audio → Cronometru de somn, activați-l și alegeți cât timp doriți să cânte muzica înainte de a se opri.**<br><br>
 
-Puteți, de asemenea, activa butonul **Cronometru de somn** direct pe ecranul playerului audio adăugându-l prin **Setări → Player audio → Personalizare → Acțiuni ecran principal**. Atingeți pictograma de configurare din colțul din dreapta sus al ecranului Cronometru de somn pentru a activa ajustări precise minut cu minut.
+Puteți, de asemenea, activa butonul **Temporizator de somn** direct pe ecranul playerului audio adăugându-l prin **Setări → Player audio → Personalizare → Acțiuni pe ecranul principal**. Atingeți pictograma de configurare din colțul din dreapta sus al ecranului Cronometru de somn pentru a activa ajustări precise minut cu minut.
 {{% /ls-details %}}
 
 {{% ls-details title="Pot folosi Flacbox fără conexiune la internet?" closed="true" %}}
@@ -479,7 +479,7 @@ Conținutul offline se află în **Fișiere locale** și continuă să funcțion
 {{% ls-details title="Flacbox face scrobbling pe Last.fm?" closed="true" %}}
 **Da — Flacbox suportă scrobbling-ul Last.fm, astfel încât fiecare piesă pe care o redați este înregistrată automat în profilul dvs. Last.fm.**<br><br>
 
-Conectați contul Last.fm din secțiunea **Conexiuni → Alte servicii**. Odată conectat, toate statisticile de redare sunt trimise la Last.fm în fundal. Puteți apoi vizita profilul Last.fm pentru a vedea tendințele de ascultare, artiștii de top săptămânali și recomandările personalizate.<br><br>
+Conectați contul Last.fm în **Setări → Last.fm**. Odată conectat, toate statisticile de redare sunt trimise la Last.fm în fundal. Puteți apoi vizita profilul Last.fm pentru a vedea tendințele de ascultare, artiștii de top săptămânali și recomandările personalizate.<br><br>
 
 [Citiți ghidul complet de configurare](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Aplicația suportă localizări inclusiv engleză, franceză, germană, spaniol�
 {{% /ls-details %}}
 
 {{% ls-details title="Cum caut o melodie, un album sau un artist în Flacbox?" closed="true" %}}
-**Atingeți pictograma lupă din orice listă — Bibliotecă muzicală, Liste de redare, Albume, Artiști, Genuri sau în interiorul unui folder — și tastați un nume pentru a filtra rezultatele instantaneu.**<br><br>
+**Atingeți pictograma lupă din orice listă — Bibliotecă, Liste de redare, Albume, Artiști, Genuri sau în interiorul unui folder — și tastați un nume pentru a filtra rezultatele instantaneu.**<br><br>
 
 Căutarea este locală și funcționează complet offline față de baza de date a bibliotecii, deci rezultatele apar pe măsură ce tastați chiar și pe rețele lente. Puteți, de asemenea, căuta în interiorul unei liste de redare, album sau folder specific pentru a găsi o singură pistă printre sute. Pistele, albumele, artiștii, genurile, compozitorii și folderele sunt toate căutabile.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Căutarea este locală și funcționează complet offline față de baza de date
 {{% ls-details title="Flacbox funcționează cu căști Bluetooth, AirPods și DAC-uri externe?" closed="true" %}}
 **Da — Flacbox redă prin orice ieșire audio pe care iPhone-ul, iPad-ul sau Mac-ul dvs. o poate folosi: difuzoare integrate, căști cu fir, dispozitive Bluetooth (AirPods, Beats, Sony, Bose, etc.) și DAC-uri USB / Lightning.**<br><br>
 
-Pentru ieșire Hi-Res la un DAC extern, comutați codecul audio la **FFmpeg** în **Setări → Player audio → General** și alegeți **Rata de eșantionare de ieșire audio** corespunzătoare și numărul de canale. Comenzile de pe tijă ale AirPods (redare / pauză, următor / anterior) funcționează conform așteptărilor, iar comenzile ecranului de blocare pot fi personalizate în **Setări → Player audio → Personalizare → Comenzi de redare pe ecranul de blocare**.
+Pentru ieșire Hi-Res la un DAC extern, comutați motorul de redare la **Universal** în **Setări → Player audio → General** și alegeți **Rata de eșantionare a ieșirii audio** corespunzătoare și numărul de canale. Comenzile de pe tijă ale AirPods (redare / pauză, următor / anterior) funcționează conform așteptărilor, iar comenzile ecranului de blocare pot fi personalizate în **Setări → Player audio → Personalizare → Controale de redare pe ecranul de blocare**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum folosesc un flash USB sau card SD cu Flacbox pe iPhone sau iPad?" closed="true" %}}
-**Conectați unitatea la iPhone sau iPad prin adaptorul Lightning-to-USB sau USB-C, apoi în Flacbox deschideți Fișiere locale → Fișiere pe acest iPhone → Deschidere folder, navigați la unitate și alegeți folderul de muzică.**<br><br>
+**Conectați unitatea la iPhone sau iPad prin adaptorul Lightning-to-USB sau USB-C, apoi în Flacbox deschideți Fișiere locale → Fișiere pe acest iPhone → Deschideți un folder..., navigați la unitate și alegeți folderul de muzică.**<br><br>
 
 Flacbox redă fișierele direct de pe unitate fără a le copia în stocarea internă, ceea ce este util pentru biblioteci lossless foarte mari. Puteți, de asemenea, importa piese în biblioteca muzicală sau le adăuga la liste de redare în același mod. Aplicația suportă **cititoare de card certificate Apple** și **Flash Drive-uri iXpand** — pentru iXpand, introduceți-l în portul Lightning și unitatea apare automat în ecranul Conexiuni. Consultați instrucțiunile complete pas cu pas în [Cum să conectați un flash USB la iPhone și să ascultați muzică](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="De ce muzica mea din cloud nu se sincronizează în Flacbox?" closed="true" %}}
-**Majoritatea problemelor de sincronizare sunt cauzate de un token de autentificare expirat, aplicația rulând în fundal sau fără conexiune activă la internet — deschideți Conexiuni, re-autorizați serviciul, apoi rulați sincronizarea manual din Setări → Bibliotecă → Sincronizare online.**<br><br>
+**Majoritatea problemelor de sincronizare sunt cauzate de un token de autentificare expirat, aplicația rulând în fundal sau fără conexiune activă la internet — deschideți Conexiuni, re-autorizați serviciul, apoi rulați sincronizarea manual din Setări → Bibliotecă → Scanare a stocării în cloud.**<br><br>
 
-Sincronizarea online rulează numai când aplicația este în prim-plan, astfel că sincronizarea unei biblioteci mari poate dura ceva timp. Pentru a accelera, păstrați Flacbox deschis, conectați dispozitivul la curent și activați **Setări → Ecran → Mereu activ**. Pentru biblioteci foarte mari, rulați sincronizarea pe versiunea desktop a aplicației și transferați rezultatul pe iOS folosind **Backup și restaurare**.
+Sincronizarea online rulează numai când aplicația este în prim-plan, astfel că sincronizarea unei biblioteci mari poate dura ceva timp. Pentru a accelera, păstrați Flacbox deschis, conectați dispozitivul la curent și activați **Setări → Fereastră → Prevenire blocare ecran**. Pentru biblioteci foarte mari, rulați sincronizarea pe versiunea desktop a aplicației și transferați rezultatul pe iOS folosind **Backup și restaurare**.
 {{% /ls-details %}}
 
 {{% ls-details title="Cum contactez suportul Flacbox?" closed="true" %}}

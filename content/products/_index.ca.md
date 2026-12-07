@@ -4,7 +4,7 @@ title: 'Productes'
 # toc: false
 seo:
   title: 'Productes | Aplicacions iOS i Mac per a música i vídeo – Everappz'
-description: "Explora les aplicacions d'Everappz per a iPhone i Mac: reprodueix FLAC, DSD, APE i ALAC, transmet des de l'emmagatzematge al núvol o NAS, descarrega música i vídeos, edita etiquetes i personalitza la reproducció amb eines d'equalitzador i llistes de reproducció."
+description: "Exploreu les aplicacions d'Everappz per a iPhone i Mac: reproduïu FLAC, DSD, APE i ALAC, transmeteu des de l'emmagatzematge al núvol o NAS, descarregueu música i vídeos, editeu etiquetes i personalitzeu la reproducció amb eines d'equalitzador i llistes de reproducció."
 keywords: [
   "reproductor FLAC iPhone", "reproductor d'àudio DSD iOS", "reproductor ALAC Mac", "reproductor de música sense connexió iPhone", 
   "aplicació d'àudio d'alta resolució iOS", "reproductor de música sense pèrdua", "transmetre música des de NAS", "reproductor de música al núvol", 
@@ -26,7 +26,7 @@ tags: [
 
 <div class="hx:mb-6 hx:text-center">
 {{< ls-hero-paragraph >}}
-Descobreix la gamma completa d'aplicacions d'Everappz dissenyades per millorar la teva experiència multimèdia.  
+Descobriu la gamma completa d'aplicacions d'Everappz dissenyades per millorar la vostra experiència multimèdia.  
 Cada producte ofereix funcions potents i una integració perfecta amb iOS i macOS.  
 {{< /ls-hero-paragraph >}}
 </div>

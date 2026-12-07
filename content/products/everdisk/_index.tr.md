@@ -400,7 +400,7 @@ Ses; yerel dosyalarınızdan, bağlı klasörlerden, Müzik kitaplığınızdan 
 {{% /ls-details %}}
 
 {{% ls-details title="Uygulamada video izleyebilir miyim?" closed="true" %}}
-Evet. Tam ekran oynatmak için bir videoya dokunun. Everdisk yerleşik sistem video oynatıcısını kullanır; böylece AirPlay, Picture in Picture ve oynatma hızı dahil tanıdık denetimlere sahip olursunuz.<br><br>
+Evet. Tam ekran oynatmak için bir videoya dokunun. Everdisk yerleşik sistem video oynatıcısını kullanır; böylece AirPlay, Resim İçinde Resim ve oynatma hızı dahil tanıdık denetimlere sahip olursunuz.<br><br>
 
 Videolar yerel dosyalarınızdan ve bağlı klasörlerden oynatılır ya da Cihazlar sekmesinde bağlandığınız bir cihazdan doğrudan yayınlanır; böylece tüm dosyayı önce indirmek zorunda kalmazsınız.
 {{% /ls-details %}}

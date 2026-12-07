@@ -23,7 +23,7 @@ Ecco due modi semplici per trasferire i tuoi file audio in modalità wireless.
 ## Trasferire file audio tramite browser web desktop
 
 1. Avvia la tua app preferita, come Evermusic, Flacbox o Evertag sul tuo dispositivo iOS.
-2. Naviga su "Connessioni" > "Computer" > "Connetti tramite Wi-Fi" all'interno dell'app.
+2. Naviga su "Connessioni" > "Computer" > "Connettere utilizzando Wi-Fi" all'interno dell'app.
 3. Per maggiore sicurezza, puoi inserire un nome utente e una password (opzionale).
 4. Tocca "Avvia Wi-Fi Drive" per avviare la connessione.
 

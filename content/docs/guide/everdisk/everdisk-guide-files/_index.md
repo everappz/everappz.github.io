@@ -57,7 +57,7 @@ You can work with folders that live elsewhere on your device, not just the app's
 2. Pick a folder anywhere on your device.
 3. It appears at the top of the Documents tab with a **Connected** label.
 
-Connected folders are read-write and can be shared over the network like any other folder. To remove one, open its **Info** and choose **Disconnect** - this only unlinks it; the folder and its files stay on your device.
+Connected folders are read-write and can be shared over the network like any other folder. To remove one, open its more-actions (•••) menu and choose **Disconnect Folder** - this only unlinks it; the folder and its files stay on your device.
 
 ## Scan documents to PDF
 

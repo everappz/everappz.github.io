@@ -23,7 +23,7 @@ Evo dva jednostavna načina za bežični prijenos vaših audio datoteka.
 ## Prijenos audio datoteka putem web preglednika na računalu
 
 1. Pokrenite svoju omiljenu aplikaciju, kao što je Evermusic, Flacbox ili Evertag na svom iOS uređaju.
-2. Navigirajte do "Povezivanja" > "Računalo" > "Poveži putem Wi-Fi" unutar aplikacije.
+2. Navigirajte do "Veze" > "Računalo" > "Povezati se putem Wi-Fi-a" unutar aplikacije.
 3. Za dodatnu sigurnost možete unijeti korisničko ime i lozinku (neobavezno).
 4. Dodirnite "Pokreni Wi-Fi Drive" za pokretanje veze.
 

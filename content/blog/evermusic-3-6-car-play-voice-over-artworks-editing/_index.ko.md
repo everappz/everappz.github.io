@@ -35,7 +35,7 @@ Evermusic이 이제 Apple CarPlay와 호환됩니다. 자동차의 내장 디스
 Evermusic 3.6은 시각 장애가 있는 사용자를 위한 완전한 VoiceOver 지원을 포함합니다:
 
 - 모든 UI 요소에 설명 레이블과 접근성 힌트가 있습니다
-- **Settings > Accessibility**의 **Simple User Interface** 모드로 시각적 복잡성을 줄입니다
+- **설정 > 접근성**의 **텍스트 모드**로 시각적 복잡성을 줄입니다
 - 앱 전체에서 부드러운 탐색이 가능합니다
 
 이로써 Evermusic은 iOS에서 철저한 VoiceOver 지원을 갖춘 몇 안 되는 서드파티 음악 플레이어 중 하나가 되었습니다.
@@ -44,7 +44,7 @@ Evermusic 3.6은 시각 장애가 있는 사용자를 위한 완전한 VoiceOver
 
 Evermusic 오디오를 다른 앱과 동시에 재생하세요.
 
-- **Settings > Audio Player > General > Audio Output Mode**에서 활성화
+- **설정 > 오디오 플레이어 > 일반 > 오디오 출력 모드**에서 활성화
 - 게임 오디오, 내비게이션 또는 DJ 앱과 음악을 믹싱할 때 유용
 
 ## 자동 재생 재개
@@ -54,7 +54,7 @@ Evermusic은 자동으로 재생 위치를 저장합니다. 앱을 다시 열면
 - **대기열**, **현재 트랙**, **재생 위치**가 복원됩니다
 - 오디오북과 팟캐스트에 이상적입니다
 
-활성화 위치: **Settings > Audio Player > General > Save Audio Player State**
+활성화 위치: **설정 > 오디오 플레이어 > 일반 > 재생 대기열 저장**(대기열과 현재 트랙 복원) 및 **재생 위치 저장**(각 파일의 재생 위치 기억)
 
 ## 아트워크 및 태그 편집
 
@@ -91,5 +91,5 @@ App Store에서 [Evermusic을 다운로드](https://apps.apple.com/app/evermusic
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic이 듣던 위치를 기억하나요?" closed="true" %}}
-네. "Save Audio Player State"가 활성화되면 Evermusic은 앱을 다시 열 때 대기열, 현재 트랙, 정확한 재생 위치를 복원합니다.
+네. "재생 대기열 저장"이 활성화되면 Evermusic은 앱을 다시 열 때 대기열과 현재 트랙을 복원합니다. "재생 위치 저장"도 켜면 각 파일을 멈춘 정확한 위치에서 재개할 수 있습니다.
 {{% /ls-details %}}

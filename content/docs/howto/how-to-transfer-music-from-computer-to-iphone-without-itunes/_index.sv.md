@@ -23,7 +23,7 @@ Här är två enkla sätt att överföra dina ljudfiler trådlöst.
 ## Överföra ljudfiler via webbläsare på skrivbordet
 
 1. Starta din föredragna app, som Evermusic, Flacbox eller Evertag på din iOS-enhet.
-2. Navigera till "Anslutningar" > "Dator" > "Anslut via Wi-Fi" i appen.
+2. Navigera till "Anslutningar" > "Dator" > "Anslut med Wi-Fi" i appen.
 3. För extra säkerhet kan du ange ett användarnamn och lösenord (valfritt).
 4. Tryck på "Starta Wi-Fi Drive" för att initiera anslutningen.
 

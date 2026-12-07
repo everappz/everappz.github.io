@@ -134,7 +134,7 @@ Om het gedownloade `.m3u`-bestand op je Apple-apparaat af te spelen, gebruik je 
 
 ### 2. Importeer de afspeellijst
 
-Tik op **Add Playlist** en kies vervolgens **Import Playlist**.
+Tik op de knop **plus (+)** en kies vervolgens **Afspeellijst importeren**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tik op Import Playlist om de gedownloade M3U toe te voegen" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Tik op **Open** om de selectie te bevestigen.
 
 Zodra de map is verbonden, zoek en selecteer je `.m3u`-bestand.
 
-Tik op **Done** om de selectie te bevestigen.
+Tik op **Gereed** om de selectie te bevestigen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Selecteer het M3U-afspeellijstbestand uit de map" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

@@ -20,11 +20,11 @@ Scrobblanje je jednostavan način automatskog spremanja osnovnih detalja poput n
 
 Možete prenijeti svoju povijest slušanja na [Last.fm](http://Last.fm) iz aplikacija Evermusic i Flacbox koristeći besplatni alat, a mi ćemo vas provesti kroz postupak.
 
-Otvorite odjeljak 'Glazbena knjižnica' aplikacije i pomaknite se do odjeljka 'Brzi pristup'. Dodirnite stavku izbornika 'Nedavne'.
+Otvorite odjeljak 'Biblioteka' aplikacije i pomaknite se do odjeljka 'Brzi pristup'. Dodirnite stavku izbornika 'Nedavno'.
 
 ![zaslon glazbene knjižnice](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Na zaslonu 'Nedavne' dodirnite gumb 'Više' u gornjem desnom kutu kako biste aktivirali izbornik 'Više radnji'. Dodirnite stavku izbornika 'Izvezi popis pjesama'.
+Na zaslonu 'Nedavno' dodirnite gumb 'Više' u gornjem desnom kutu kako biste aktivirali izbornik 'Više radnji'. Dodirnite stavku izbornika 'Izvesti popis'.
 
 ![zaslon nedavnih](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 
@@ -52,7 +52,7 @@ Sada, ako trenutno ne koristite Windows računalo, ne brinite. Možete pristupit
 
 Evo što trebate učiniti:
 
-- Instalirajte VirtualBox s sljedećeg linka: [Preuzmi VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+- Instalirajte VirtualBox s sljedećeg linka: [Preuzmite VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 - Preuzmite i instalirajte Windows razvojno okruženje s ovog linka: [Windows razvojno okruženje](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 

@@ -150,13 +150,13 @@ Kodi अब आपके लोकल Wi-Fi नेटवर्क पर DLNA �
 
 ## DLNA स्रोत जोड़ें
 
-iOS ऐप डाउनलोड करने के बाद, **सभी संपर्क** सेक्शन खोलें।
+iOS ऐप डाउनलोड करने के बाद, **सभी कनेक्शन** सेक्शन खोलें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic ऐप का मुख्य साइडबार" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
 {{< /cards >}}
 
-नीचे स्क्रॉल करें और DLNA सर्वर खोजने के लिए **लोकल नेटवर्क - उपलब्ध उपकरण** पर टैप करें।
+नीचे स्क्रॉल करें और DLNA सर्वर खोजने के लिए **लोकल नेटवर्क - उपलब्ध डिवाइस** पर टैप करें।
 इस सेक्शन में, आप अपने लोकल नेटवर्क पर सभी उपलब्ध डिवाइस देखेंगे। आपका **Kodi DLNA सर्वर** यहां दिखाई देना चाहिए। कनेक्ट करने के लिए Kodi सर्वर पर टैप करें।
 
 {{< cards cols="1">}}
@@ -181,37 +181,37 @@ Evermusic Kodi के माध्यम से शेयर किए गए �
 {{< ls-card title="" subtitle="Evermusic में MP3 फाइल चल रही है" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-**संपर्क** सेक्शन पर वापस जाएं। जोड़ा गया DLNA सर्वर अब यहां दिखाई देगा। किसी भी समय फिर से कनेक्ट करने के लिए इसके आइकन पर टैप करें। आप इसी स्क्रीन से उन्हीं चरणों का उपयोग करके अन्य क्लाउड सेवाओं को भी कनेक्ट कर सकते हैं।
+**कनेक्शन** सेक्शन पर वापस जाएं। जोड़ा गया DLNA सर्वर अब यहां दिखाई देगा। किसी भी समय फिर से कनेक्ट करने के लिए इसके आइकन पर टैप करें। आप इसी स्क्रीन से उन्हीं चरणों का उपयोग करके अन्य क्लाउड सेवाओं को भी कनेक्ट कर सकते हैं।
 
 आप यहां **Last.fm स्क्रॉबलिंग** भी सक्षम कर सकते हैं। प्लेबैक सांख्यिकी आपके Last.fm खाते में सहेजी जाएंगी, जो बाद में व्यक्तिगत संगीत अनुशंसाएं प्रदान करेंगी।
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Evermusic में संपर्क" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
+{{< ls-card title="" subtitle="Evermusic में कनेक्शन" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
 {{< /cards >}}
 
 ## म्यूजिक लाइब्रेरी बनाएं
 
 **Evermusic** और **Flacbox** दोनों आपको अपनी लाइब्रेरी में संगीत जोड़ने और इसे कलाकारों, एल्बम, शैलियों और संगीतकारों जैसे **मेटाडेटा टैग** द्वारा व्यवस्थित करने देते हैं।
 
-शुरू करने के लिए, **म्यूजिक लाइब्रेरी** सेक्शन खोलें। **टूल्स और प्राथमिकताएं** तक नीचे स्क्रॉल करें और **म्यूजिक जोड़ें** पर टैप करें।
+शुरू करने के लिए, **लाइब्रेरी** सेक्शन खोलें। ऊपर दाएं कोने में **अधिक क्रियाएँ** बटन टैप करें और **फ़ाइलें जोड़ें** चुनें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic म्यूजिक लाइब्रेरी" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
 {{< /cards >}}
 
-संगीत स्रोत चुनें — इस मामले में, **संपर्क** चुनें।
+संगीत स्रोत चुनें — इस मामले में, **कनेक्शन** चुनें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic में नया संगीत जोड़ें" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
 {{< /cards >}}
 
-संपर्क में **Kodi DLNA सर्वर** खोजें और फोल्डर और फाइलें देखने के लिए टैप करें।
+कनेक्शन में **Kodi DLNA सर्वर** खोजें और फोल्डर और फाइलें देखने के लिए टैप करें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="संगीत आयात के लिए DLNA सर्वर चुनें" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-जोड़ने के लिए फोल्डर या फाइलें चुनें और **पूर्ण करना** पर टैप करें।
+जोड़ने के लिए फोल्डर या फाइलें चुनें और **हो गया** पर टैप करें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="जोड़ने के लिए म्यूजिक फोल्डर चुनें" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -251,7 +251,7 @@ Evermusic Kodi के माध्यम से शेयर किए गए �
 {{< ls-card title="" subtitle="नई प्लेलिस्ट में गाने जोड़ें" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-अपने इच्छित गाने चुनें और उन्हें जोड़ने के लिए **पूर्ण करना** पर टैप करें।
+अपने इच्छित गाने चुनें और उन्हें जोड़ने के लिए **हो गया** पर टैप करें।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="लाइब्रेरी से प्लेलिस्ट में संगीत जोड़ें" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}
@@ -263,7 +263,7 @@ Evermusic Kodi के माध्यम से शेयर किए गए �
 {{< ls-card title="" subtitle="बनाई गई प्लेलिस्ट सूची में दिखाई गई" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/36_evermusic_created_playlist.webp" >}}
 {{< /cards >}}
 
-डिफ़ॉल्ट रूप से, गाने स्ट्रीमिंग के लिए उपलब्ध हैं। ऑफलाइन सुनने के लिए, **ऑफलाइन मोड** सक्षम करें — ऐप सभी प्लेलिस्ट ट्रैक डाउनलोड करेगा।
+डिफ़ॉल्ट रूप से, गाने स्ट्रीमिंग के लिए उपलब्ध हैं। ऑफलाइन सुनने के लिए, **ऑफ़लाइन मोड** सक्षम करें — ऐप सभी प्लेलिस्ट ट्रैक डाउनलोड करेगा।
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="प्लेलिस्ट के लिए ऑफलाइन मोड सक्षम" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
@@ -288,7 +288,7 @@ Evermusic Kodi के माध्यम से शेयर किए गए �
 - अपने **Kodi DLNA सर्वर** से सीधे MP3 या हाई-रेज FLAC स्ट्रीम करें  
 - मेटाडेटा (एल्बम, शैलियां, संगीतकार) द्वारा समूहीकृत व्यक्तिगत म्यूजिक लाइब्रेरी बनाएं  
 - **कस्टम प्लेलिस्ट** बनाएं और प्रबंधित करें  
-- चलते-फिरते सुनने के लिए **ऑफलाइन मोड** सक्षम करें  
+- चलते-फिरते सुनने के लिए **ऑफ़लाइन मोड** सक्षम करें  
 - **कई क्लाउड सेवाओं** और **लोकल नेटवर्क डिवाइसों** से कनेक्ट करें  
 - **Last.fm इंटीग्रेशन** के साथ अपनी सुनने की आदतों को ट्रैक करें
 

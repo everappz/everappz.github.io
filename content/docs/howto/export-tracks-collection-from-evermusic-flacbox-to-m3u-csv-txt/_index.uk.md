@@ -17,11 +17,11 @@ tags: ["evermusic", "recents", "favorites", "export", "m3u", "playlist", "csv", 
 
 ## Оберіть формат
 
-Щоб експортувати нещодавні, відкрийте розділ «Музична бібліотека» та виберіть пункт меню «Нещодавні».
+Щоб експортувати нещодавні, відкрийте розділ «Бібліотека» та виберіть пункт меню «Нещодавні».
 
 ![музична бібліотека](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-На наступному екрані натисніть кнопку «Більше» у верхньому правому куті та виберіть «Експортувати список пісень».
+На наступному екрані натисніть кнопку «Більше» у верхньому правому куті та виберіть «Експортувати список».
 
 ![експорт нещодавніх](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -89,7 +89,7 @@ The Everly Brothers,100 Greatest Feel Good,All I Have To Do Is Dream,2024-01-06 
 
 ![екран плейлиста](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-На наступному екрані виберіть формат файлу «M3U», де ви побачите два варіанти «Тип розташування медіафайлу»:
+На наступному екрані виберіть формат файлу «M3U», де ви побачите два варіанти «Формат шляху до мультимедійного файлу»:
 
 ![екран вибору формату файлу експорту](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ URL медіафайлу у вихідному файлі буде прибли�
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Після вибору «Тип розташування медіафайлу» натисніть «Експорт». Додаток запропонує вам обрати папку призначення для експорту M3U-файлу. Натисніть «Готово», щоб підтвердити вибір.
+Після вибору «Формат шляху до мультимедійного файлу» натисніть «Експорт». Додаток запропонує вам обрати папку призначення для експорту M3U-файлу. Натисніть «Готово», щоб підтвердити вибір.
 
 ![оберіть папку](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWS
 
 ![експортований m3u файл у списку файлів](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Якщо на попередньому кроці ви обрали «Відносний шлях» як «Тип розташування медіафайлу», вихідний файл буде у такому форматі:
+Якщо на попередньому кроці ви обрали «Відносний шлях» як «Формат шляху до мультимедійного файлу», вихідний файл буде у такому форматі:
 
 ```
 #EXTM3U

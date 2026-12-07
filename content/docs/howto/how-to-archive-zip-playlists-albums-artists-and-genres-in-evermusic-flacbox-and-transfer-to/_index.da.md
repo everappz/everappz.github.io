@@ -18,7 +18,7 @@ Denne omfattende guide fører dig gennem processen med at arkivere (ZIP) afspiln
 
 ### 1. Arkivering af en afspilningsliste
 
-**1. Åbn sektionen Afspilningslister:** Start appen og naviger til sektionen for afspilningslister.
+**1. Åbn sektionen Playlister:** Start appen og naviger til sektionen for afspilningslister.
 
 **2. Vælg en afspilningsliste:** Vælg den afspilningsliste, du vil arkivere.
 
@@ -78,8 +78,8 @@ Ved at trykke på den genererede M3U-fil kan du se alle afspilningslistens numre
 1. Flyt eller upload arkivet til den nye enhed.
 2. Åbn appen på den nye enhed og find arkivet i den lokale mappe.
 3. Tryk på arkivet for at pakke dets indhold ud.
-4. Naviger til sektionen **Afspilningslister**:
-   - Tryk på **Flere handlinger** og vælg **Importér afspilningsliste fra fil**.
+4. Naviger til sektionen **Playlister**:
+   - Tryk på **Flere handlinger** og vælg **Importér playliste**.
 
 ![Billede](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

@@ -60,7 +60,7 @@ Poczekaj, aż plik zostanie pobrany do pamięci podręcznej i pojawi się ekran 
 
 ## Edytuj tagi  
 
-Na ekranie "Edytor tagów" zmodyfikuj pola metadanych, takie jak Tytuł, Artysta, Album, Rok, Komentarz, Numer utworu, Gatunek.   
+Na ekranie "Edytor tagów audio" zmodyfikuj pola metadanych, takie jak Tytuł, Artysta, Album, Rok, Komentarz, Numer utworu, Gatunek.   
 
 Po zakończeniu edycji dotknij przycisku "Zapisz", aby zapisać zmiany.
 
@@ -151,7 +151,7 @@ Wyczyść wszystkie pola metadanych pliku. Przydatne przy rozpoczynaniu od zera.
 
 ## Ustawienia edytora tagów
 
-Przejdź do **Ustawienia → Edytor tagów**, aby dostosować zachowanie.
+Przejdź do **Ustawienia → Edytor tagów audio**, aby dostosować zachowanie.
 
 ### Skalowanie okładki albumu
 
@@ -161,7 +161,7 @@ Wybierz, jak okładki albumów powinny być skalowane przy zapisywaniu w plikach
 
 Możesz kontrolować, jak aplikacja aktualizuje metadane plików audio przechowywanych w usługach chmurowych:
 
-- **Pokaż komunikat potwierdzenia**  
+- **Wyświetl komunikat potwierdzenia**  
 Zapytaj przed zastosowaniem zmian metadanych do plików w chmurze.
 
 - **Automatycznie aktualizuj metadane pliku**  

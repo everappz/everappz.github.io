@@ -28,7 +28,7 @@ L'onglet Fichiers est divisé en sections claires qui apparaissent dans cet ordr
 - **Fichiers dans cette application** — ce qui se trouve dans le dossier Documents sandboxé d'Evervideo.
 - **Fichiers sur cet iPhone / iPad / Mac** — vidéos ailleurs sur votre appareil, accessibles via le sélecteur de fichiers système.
 - **Stockage cloud** — chaque compte cloud, NAS et serveur multimédia que vous avez connecté.
-- **Appareils disponibles** — serveurs et lecteurs découverts automatiquement par Bonjour / mDNS sur votre réseau local.
+- **Réseau local** — **Appareils disponibles** liste les serveurs et lecteurs découverts automatiquement par Bonjour / mDNS sur votre réseau local.
 
 Dans le coin supérieur droit de l'écran Fichiers se trouve un bouton Transferts (icône de flèches tournantes). Appuyez dessus pour ouvrir la File des transferts où vous surveillez chaque téléchargement et envoi sur toutes vos sources.
 
@@ -46,9 +46,9 @@ La section Stockage cloud de l'onglet Fichiers est l'endroit où vivent chaque c
 
 - Ouvrez l'onglet **Fichiers**.
 - Faites défiler jusqu'à la section **Stockage cloud**.
-- Appuyez sur **Se connecter au stockage cloud** dans le menu.
+- Appuyez sur **Connecter un stockage cloud** dans le menu.
 - Choisissez un service de stockage cloud dans la liste.
-- Entrez vos identifiants sur la page d'autorisation officielle fournie par le fournisseur cloud, puis appuyez sur **Fait**.
+- Entrez vos identifiants sur la page d'autorisation officielle fournie par le fournisseur cloud, puis appuyez sur **OK**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo — Connecter un service de stockage cloud" image="/docs/guide/evervideo/img/evervideo-connect-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Si vous rencontrez des problèmes, vérifiez votre connexion internet et vos ide
 
 ## Services de stockage cloud, serveurs multimédias et protocoles pris en charge
 
-Evervideo prend en charge une gamme exceptionnellement large de sources pour vos vidéos. Tout ce qui suit fonctionne depuis un seul flux Se connecter au stockage cloud.
+Evervideo prend en charge une gamme exceptionnellement large de sources pour vos vidéos. Tout ce qui suit fonctionne depuis un seul flux Connecter un stockage cloud.
 
 **Stockage cloud personnel :** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo prend en charge une gamme exceptionnellement large de sources pour vos
 
 **Stockage objet compatible S3 :** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, et tout autre endpoint S3-API.
 
-**Bibliothèques sur l'appareil :** la bibliothèque Photos (toutes les vidéos, enregistrements d'écran, albums photos) et la bibliothèque de l'app Musique (Albums, Genres, Listes de lecture) — les deux s'affichent dans la Médiathèque sans avoir à copier quoi que ce soit.
+**Bibliothèques sur l'appareil :** la bibliothèque Photos (toutes les vidéos, enregistrements d'écran, albums photos) et la bibliothèque iTunes (Albums, Genres, Playlists) — les deux s'affichent dans la Bibliothèque sans avoir à copier quoi que ce soit.
 
-**Découverte de réseau local :** la section Appareils disponibles liste automatiquement chaque service Bonjour / mDNS sur votre réseau Wi-Fi — serveurs Plex, Jellyfin, Emby, Synology, QNAP, routeurs AirPort avec lecteurs attachés, Apple Time Capsule — vous pouvez donc appuyer pour vous connecter sans saisir d'adresse IP.
+**Découverte de réseau local :** Appareils disponibles, dans la section Réseau local, liste automatiquement chaque service Bonjour / mDNS sur votre réseau Wi-Fi — serveurs Plex, Jellyfin, Emby, Synology, QNAP, routeurs AirPort avec lecteurs attachés, Apple Time Capsule — vous pouvez donc appuyer pour vous connecter sans saisir d'adresse IP.
 
 Chaque connexion utilise le SDK officiel ou le protocole ouvert du service, avec autorisation OAuth là où c'est pris en charge. Vous pouvez connecter plusieurs comptes du même service (par exemple, deux comptes Google Drive, ou à la fois un serveur Plex et un serveur Jellyfin) et les parcourir côte à côte dans la section Stockage cloud.
 
@@ -98,7 +98,7 @@ Vous pouvez également déconnecter le compte cloud dans l'application elle-mêm
 - **Appuyez sur le bouton « ... »** à côté du titre du service pour ouvrir des options supplémentaires :
   - **Renommer** — changer le nom du service cloud tel qu'il apparaît dans votre liste.
   - **Paramètres** — modifier la configuration ou les données d'authentification. Il peut arriver que vous deviez ré-autoriser le service cloud connecté si le token d'autorisation a expiré.
-  - **Se déconnecter** — couper complètement la connexion entre l'application et le service cloud. Cela supprime toutes les vidéos associées à ce service de votre médiathèque, mais les laisse intactes sur le serveur.
+  - **Déconnecter** — couper complètement la connexion entre l'application et le service cloud. Cela supprime toutes les vidéos associées à ce service de votre médiathèque, mais les laisse intactes sur le serveur.
 
 ## Se connecter à un ordinateur ou un NAS
 
@@ -106,11 +106,11 @@ Vous pouvez connecter votre ordinateur, NAS personnel ou autre périphérique r�
 
 ### Se connecter à un ordinateur via SMB
 
-- Appuyez sur **Se connecter au stockage cloud → SMB**.
+- Appuyez sur **Connecter un stockage cloud → SMB**.
 - Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé en utilisant le format `smb://adresse-ip-ordinateur/nom-dossier-partage`.
 - Choisissez la version du protocole : **Auto**, **SMB1**, ou **SMB2**.
 - Entrez votre identifiant et mot de passe (si requis).
-- Appuyez sur **Fait**.
+- Appuyez sur **OK**.
 
 Si la connexion est réussie, le partage apparaît dans la section Stockage cloud. Un tutoriel complet sur la connexion de votre Mac ou PC via SMB est disponible [ici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -126,37 +126,37 @@ Partagez une bibliothèque multimédia située sur votre PC Windows ou NAS en ut
 
 ### Se connecter via FTP, FTPS ou SFTP
 
-Evervideo prend également en charge les protocoles de transfert de fichiers classiques. Pour connecter un serveur via FTP ou FTPS, appuyez sur Se connecter au stockage cloud → FTP, entrez l'URL hôte au format `ftp://nom-serveur` (ou `ftps://nom-serveur` pour une connexion chiffrée), fournissez votre identifiant et mot de passe, puis appuyez sur Fait. Pour SFTP (SSH File Transfer Protocol), choisissez SFTP à la place et fournissez soit un mot de passe, soit une paire de clés SSH.
+Evervideo prend également en charge les protocoles de transfert de fichiers classiques. Pour connecter un serveur via FTP ou FTPS, appuyez sur Connecter un stockage cloud → FTP, entrez l'URL hôte au format `ftp://nom-serveur` (ou `ftps://nom-serveur` pour une connexion chiffrée), fournissez votre identifiant et mot de passe, puis appuyez sur OK. Pour SFTP (SSH File Transfer Protocol), choisissez SFTP à la place et fournissez soit un mot de passe, soit une paire de clés SSH.
 
 ### Se connecter à un partage NFS
 
-Evervideo inclut la prise en charge NFS (Network File System) — pratique pour les hôtes Linux, les serveurs BSD et les périphériques NAS qui préfèrent exposer les bibliothèques vidéo via NFS plutôt que SMB. Choisissez NFS dans le menu Se connecter au stockage cloud, entrez l'adresse du serveur et le chemin exporté, et appuyez sur Fait.
+Evervideo inclut la prise en charge NFS (Network File System) — pratique pour les hôtes Linux, les serveurs BSD et les périphériques NAS qui préfèrent exposer les bibliothèques vidéo via NFS plutôt que SMB. Choisissez NFS dans le menu Connecter un stockage cloud, entrez l'adresse du serveur et le chemin exporté, et appuyez sur OK.
 
 ## Connecter un serveur Plex Media
 
-Evervideo peut se connecter directement à un serveur Plex Media et parcourir vos bibliothèques Films, Séries TV et Vidéos personnelles. Appuyez sur Se connecter au stockage cloud → Plex, connectez-vous avec votre compte Plex, choisissez un serveur, et la bibliothèque apparaît aux côtés de vos services cloud. Les serveurs Plex sur le même réseau local sont également découverts automatiquement dans la section Appareils disponibles.
+Evervideo peut se connecter directement à un serveur Plex Media et parcourir vos bibliothèques Films, Séries TV et Vidéos personnelles. Appuyez sur Connecter un stockage cloud → Plex, connectez-vous avec votre compte Plex, choisissez un serveur, et la bibliothèque apparaît aux côtés de vos services cloud. Les serveurs Plex sur le même réseau local sont également découverts automatiquement sous Réseau local → Appareils disponibles.
 
 ## Connecter un serveur Jellyfin ou Emby
 
-Jellyfin (open-source) et Emby (commercial) fonctionnent nativement dans Evervideo. Appuyez sur Se connecter au stockage cloud → Jellyfin ou Emby, entrez l'URL de votre serveur (généralement quelque chose comme `http://ip-serveur:8096`) et vos identifiants, et votre bibliothèque est prête à être diffusée.
+Jellyfin (open-source) et Emby (commercial) fonctionnent nativement dans Evervideo. Appuyez sur Connecter un stockage cloud → Jellyfin ou Emby, entrez l'URL de votre serveur (généralement quelque chose comme `http://ip-serveur:8096`) et vos identifiants, et votre bibliothèque est prête à être diffusée.
 
 ## Connecter un serveur Subsonic ou Navidrome
 
-Evervideo parle l'API Subsonic, ce qui signifie qu'il fonctionne avec Subsonic lui-même, Navidrome, et tout autre serveur compatible Subsonic — y compris Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) et Ampache. Appuyez sur Se connecter au stockage cloud → Subsonic, entrez l'URL du serveur et les identifiants, et la bibliothèque apparaît dans la section Stockage cloud.
+Evervideo parle l'API Subsonic, ce qui signifie qu'il fonctionne avec Subsonic lui-même, Navidrome, et tout autre serveur compatible Subsonic — y compris Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) et Ampache. Appuyez sur Connecter un stockage cloud → Subsonic, entrez l'URL du serveur et les identifiants, et la bibliothèque apparaît dans la section Stockage cloud.
 
 ## Connecter un flux RTSP (caméras IP, TV en direct, IPTV)
 
-Evervideo dispose d'une prise en charge RTSP native, vous pouvez donc le pointer vers n'importe quelle source RTSP — caméras de sécurité, caméras de sonnette, fournisseurs IPTV, moniteurs bébé, flux de diffusion — et Evervideo tirera et décodera le flux en direct. Appuyez sur Liens en ligne → Ajouter un lien, collez l'URL complète (`rtsp://camera-ip:port/chemin-flux`), fournissez l'identifiant et le mot de passe si requis, et appuyez sur Fait.
+Evervideo dispose d'une prise en charge RTSP native, vous pouvez donc le pointer vers n'importe quelle source RTSP — caméras de sécurité, caméras de sonnette, fournisseurs IPTV, moniteurs bébé, flux de diffusion — et Evervideo tirera et décodera le flux en direct. Appuyez sur Liens en ligne → Ajouter un lien, collez l'URL complète (`rtsp://camera-ip:port/chemin-flux`), fournissez l'identifiant et le mot de passe si requis, et appuyez sur OK.
 
 ## Se connecter au stockage objet compatible S3
 
-Pour les auto-hébergeurs et les utilisateurs avancés utilisant le stockage objet cloud, Evervideo inclut un connecteur compatible S3. Appuyez sur Se connecter au stockage cloud → Stockage S3, puis entrez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du bucket. Cela fonctionne avec AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces et tout autre endpoint S3-API.
+Pour les auto-hébergeurs et les utilisateurs avancés utilisant le stockage objet cloud, Evervideo inclut un connecteur compatible S3. Appuyez sur Connecter un stockage cloud → Stockage S3, puis entrez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du bucket. Cela fonctionne avec AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces et tout autre endpoint S3-API.
 
 ## Appareils disponibles
 
 Cette section affiche chaque appareil sur votre réseau local auquel vous pouvez vous connecter depuis Evervideo via la découverte Bonjour / mDNS — serveurs Plex, Jellyfin, Emby, Synology, QNAP, routeurs AirPort avec lecteurs attachés, Apple Time Capsule, et ainsi de suite. Pour établir une connexion :
 
-- Faites défiler jusqu'à la section Appareils disponibles dans l'onglet Fichiers.
+- Faites défiler jusqu'à la section Réseau local dans l'onglet Fichiers et appuyez sur Appareils disponibles.
 - Appuyez sur l'appareil auquel vous souhaitez vous connecter.
 - Si nécessaire, entrez vos coordonnées pour compléter la connexion.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive vous permet de transférer des fichiers sans fil de votre ordinateur
 
 ### Activer Wi-Fi Drive
 
-- Dans l'onglet Fichiers, faites défiler jusqu'à Stockage cloud → Se connecter via Wi-Fi pour ouvrir l'écran principal de Wi-Fi Drive.
+- Dans l'onglet Fichiers, faites défiler jusqu'à Ordinateur → Se connecter en utilisant le Wi-Fi pour ouvrir l'écran principal de Wi-Fi Drive.
 - (Facultatif) Définissez un nom d'utilisateur et un mot de passe pour le serveur web intégré.
 - Appuyez sur Démarrer Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes File Sharing (maintenant Finder File Sharing sur macOS Catalina et versio
 
 ## Connecter un lecteur flash USB ou une carte SD
 
-Branchez un lecteur USB ou une carte SD dans votre iPhone, iPad ou Mac via l'adaptateur Lightning-USB / USB-C ou le lecteur de cartes. Ouvrez Fichiers → Fichiers sur cet iPhone → Ouvrir un dossier, naviguez jusqu'au lecteur, et choisissez un fichier vidéo ou un dossier. Evervideo lit les fichiers directement depuis le lecteur sans les copier dans le stockage interne — pratique pour les très grandes bibliothèques 4K.
+Branchez un lecteur USB ou une carte SD dans votre iPhone, iPad ou Mac via l'adaptateur Lightning-USB / USB-C ou le lecteur de cartes. Ouvrez Fichiers → Fichiers sur cet iPhone → Ouvrir les dossiers..., naviguez jusqu'au lecteur, et choisissez un fichier vidéo ou un dossier. Evervideo lit les fichiers directement depuis le lecteur sans les copier dans le stockage interne — pratique pour les très grandes bibliothèques 4K.
 
 ## Navigation dans les dossiers des stockages connectés
 
@@ -232,8 +232,8 @@ Le dossier Documents est la racine de tout ce qui se trouve dans Fichiers dans c
 
 Cette section affiche les vidéos situées sur votre appareil mais dans des applications différentes. Vous pouvez les importer dans Evervideo à l'aide du sélecteur de fichiers système :
 
-- Appuyez sur Ouvrir des fichiers… pour sélectionner des fichiers spécifiques.
-- Appuyez sur Ouvrir un dossier… pour sélectionner un dossier entier.
+- Appuyez sur Ouvrir les fichiers... pour sélectionner des fichiers spécifiques.
+- Appuyez sur Ouvrir les dossiers... pour sélectionner un dossier entier.
 
 Vous pouvez également utiliser Connecter un dossier pour créer un lien vers un dossier sur votre appareil avec un accès lecture / écriture — idéal pour travailler avec un dossier sur iCloud Drive ou un lecteur USB attaché sans rien copier.
 
@@ -256,8 +256,8 @@ La barre d'outils supérieure, située sous la barre de navigation, offre plusie
 
 - **Recherche** — effectuer une recherche dans le dossier ou la section actuel.
 - **Continuer la lecture** — si activé dans les paramètres, restaurer la file du lecteur et la dernière position vidéo pour le dossier actuel.
-- **Tout lire** — analyser le dossier actuel et ses sous-dossiers et ajouter des fichiers à la file du lecteur.
-- **Tout mélanger** — comme Tout lire, mais mélange avant d'ajouter.
+- **Lire tout** — analyser le dossier actuel et ses sous-dossiers et ajouter des fichiers à la file du lecteur.
+- **Tout lire en aléatoire** — comme Lire tout, mais mélange avant d'ajouter.
 
 ## Options de dossier
 
@@ -273,13 +273,13 @@ Lorsque vous ouvrez un dossier, appuyez sur le bouton **« ... »** dans le coin
 
 ## Mode sélection
 
-Appuyez sur **« ... »** dans le coin supérieur droit et choisissez **Sélectionner** pour entrer en mode sélection. Des cases à cocher apparaissent à côté de chaque fichier et dossier. Appuyez pour sélectionner un ou plusieurs éléments, puis effectuez des actions par lots : Lire ensuite, Lire plus tard, Ajouter à la médiathèque, Ajouter à une liste de lecture, Copier, Téléverser, Déplacer, Renommer ou Supprimer.
+Appuyez sur **« ... »** dans le coin supérieur droit et choisissez **Sélectionner** pour entrer en mode sélection. Des cases à cocher apparaissent à côté de chaque fichier et dossier. Appuyez pour sélectionner un ou plusieurs éléments, puis effectuez des actions par lots : Lire ensuite, Lire plus tard, Ajouter à la bibliothèque, Ajouter à la playlist, Copier, Téléverser, Déplacer, Renommer ou Supprimer.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo — Mode sélection dans le gestionnaire de fichiers" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Si vous préférez traiter le stockage cloud connecté en lecture seule (pour éviter les suppressions accidentelles), activez Paramètres → Gestionnaire de fichiers → Modifier les fichiers en ligne → Désactivé pour masquer toutes les opérations destructives de l'interface.
+Si vous préférez traiter le stockage cloud connecté en lecture seule (pour éviter les suppressions accidentelles), activez Paramètres → Gestionnaire de fichiers → Modifier des fichiers en ligne → Désactivé pour masquer toutes les opérations destructives de l'interface.
 
 ## Actions sur les fichiers
 
@@ -287,9 +287,8 @@ Appuyez sur l'icône **« ... »** près du titre d'un fichier pour révéler so
 
 - **Lire ensuite** — insérer le fichier en haut de la file du lecteur.
 - **Lire plus tard** — ajouter le fichier en bas de la file du lecteur.
-- **Ajouter à la médiathèque** — incorporer le fichier dans votre médiathèque, organisé par Album et Genre.
-- **Ajouter à une liste de lecture** — ajouter le fichier à une liste de lecture existante ou en créer une nouvelle.
-- **Modifier les tags** — ouvrir l'éditeur de tags intégré pour modifier les métadonnées. Pour les fichiers en ligne, le fichier est temporairement téléchargé, édité, puis ré-uploadé après confirmation.
+- **Ajouter à la bibliothèque** — incorporer le fichier dans votre médiathèque, organisé par Album et Genre.
+- **Ajouter à la playlist** — ajouter le fichier à une liste de lecture existante ou en créer une nouvelle.
 - **Ajouter aux favoris** — ajouter le fichier à votre liste de favoris pour un accès rapide.
 - **Télécharger** — télécharger le fichier ou le dossier sur votre appareil pour une utilisation hors ligne.
 - **Renommer** — renommer le fichier directement sur le stockage distant.
@@ -302,10 +301,10 @@ Appuyez sur l'icône **« ... »** près du titre d'un fichier pour révéler so
 
 Pour chaque dossier dans votre stockage cloud, vous avez de nombreuses actions disponibles en appuyant sur l'icône **« ... »** à côté du titre du dossier.
 
-- **Tout lire** — remplacer la file du lecteur actuel par chaque vidéo dans le dossier.
+- **Lire tout** — remplacer la file du lecteur actuel par chaque vidéo dans le dossier.
 - **Lire ensuite / Lire plus tard** — ajouter le dossier entier à la file.
-- **Ajouter à la médiathèque** — incorporer le contenu du dossier dans votre médiathèque.
-- **Ajouter à la liste de lecture** — ajouter le dossier entier à une liste de lecture.
+- **Ajouter à la bibliothèque** — incorporer le contenu du dossier dans votre médiathèque.
+- **Ajouter à la playlist** — ajouter le dossier entier à une liste de lecture.
 - **Ajouter aux favoris** — ajouter le dossier à vos favoris.
 - **Activer le mode hors ligne** — au-delà d'un simple téléchargement, cela surveille en permanence le dossier pour les nouveaux fichiers et les télécharge automatiquement à mesure qu'ils apparaissent en ligne.
 - **Télécharger** — télécharger tout le contenu du dossier sur votre appareil pour un accès hors ligne.
@@ -321,7 +320,7 @@ Dans le coin supérieur droit de l'onglet Fichiers se trouve un bouton **Transfe
   {{< ls-card title="" subtitle="Evervideo — File de transferts de fichiers" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Vous pouvez mettre en pause, reprendre, réessayer les transferts échoués, réorganiser les éléments pour prioriser des téléchargements spécifiques, ou les annuler individuellement. Vous pouvez également ajuster la vitesse de la file de transferts (tâches parallèles maximales), le type de réseau (Wi-Fi uniquement ou Wi-Fi + cellulaire) et les transferts en arrière-plan dans Paramètres → Gestionnaire de fichiers.
+Vous pouvez mettre en pause, reprendre, réessayer les transferts échoués, réorganiser les éléments pour prioriser des téléchargements spécifiques, ou les annuler individuellement. Vous pouvez également ajuster la vitesse de la file de transferts (tâches parallèles maximales), le type de réseau (Wi-Fi uniquement ou Wi-Fi et données cellulaires) et les transferts en arrière-plan dans Paramètres → Gestionnaire de fichiers.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo — Actions sur la file de transferts de fichiers" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Le mode hors ligne est une fonctionnalité pratique qui vous permet de regarder 
 
 Lorsque vous ajoutez de nouveaux fichiers au serveur distant, ils sont également automatiquement téléchargés — votre collection hors ligne reste donc à jour sans que vous ayez à faire quoi que ce soit. Pour resynchroniser manuellement, appuyez sur les trois points dans le coin supérieur droit d'un dossier hors ligne et sélectionnez Synchroniser.
 
-Vous pouvez ajuster le délai de synchronisation dans Paramètres → Gestionnaire de fichiers → Dossiers hors ligne synchronisés → Intervalle de temps.
+Vous pouvez ajuster le délai de synchronisation dans Paramètres → Gestionnaire de fichiers → Intervalle de synchronisation des dossiers hors ligne.
 
 Des instructions détaillées sont disponibles [ici](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personnalisation
-
-Dans Paramètres → Personnalisation, vous pouvez configurer comment l'onglet Fichiers est présenté :
-
-- **Style de l'écran Fichiers** — Menu simple (affiche directement la liste de dossiers) ou Menu groupé (regroupe le contenu par catégorie — Accès rapide, Dossiers spéciaux, Stockage cloud, etc.).

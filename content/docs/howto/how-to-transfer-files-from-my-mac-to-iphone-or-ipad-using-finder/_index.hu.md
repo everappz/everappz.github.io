@@ -108,7 +108,7 @@ A számítógépről az iOS-eszközre másolt fájlok lejátszásához nyissa me
 1. Nyissa meg a "Helyi fájlok" részt.
 2. Koppintson a "További műveletek" gombra a jobb felső sarokban, és válassza a "Kiválasztás" lehetőséget a menüből.
 3. Válassza ki a törölni kívánt fájlokat.
-4. Koppintson a "Törölni" műveletre (ha nem látható, koppintson a "További műveletek" menüre).
+4. Koppintson a "Törlés" műveletre (ha nem látható, koppintson a "További műveletek" menüre).
 5. Erősítse meg a törlést.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

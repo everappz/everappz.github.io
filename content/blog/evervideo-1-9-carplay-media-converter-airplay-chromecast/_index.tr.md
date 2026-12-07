@@ -126,7 +126,7 @@ Ayrıca AirPlay ve Chromecast cihaz ekranlarını yeniden tasarladık ve daha an
 
 Evervideo 1.9, doğrudan uygulamaya yerleşik tam bir **Medya Dönüştürücü** ekliyor. Şimdiye kadar bir videonun biçimini değiştirmek, mesajlaşma uygulaması için küçültmek veya ses kaydını kaydetmek, ayrı bir dönüştürücü uygulaması yüklemek ya da dosyalarınızı bir web sitesine yüklemek anlamına geliyordu. Artık her şey iPhone, iPad veya Mac'inizde gerçekleşiyor; yükleme yok, filigran yok, çevrimiçi kuyrukta bekleme yok.
 
-Herhangi bir video veya ses dosyasının bağlam menüsünü açın ve **Videoyu dönüştürme**, **Sesi dönüştürme** veya **Sesi ayıklama** seçeneğini belirleyin. Hazır bir yapılandırma seçin ya da her seçeneği kendiniz ayarlayın, dosyada birden fazla ses parçası varsa birini seçin ve **Dönüştür** düğmesine dokunun. Dönüştürmeler arka planda görev olarak çalışır: onlar çalışırken izlemeye, göz atmaya veya başka uygulamaları kullanmaya devam edebilir, ilerlemeyi dönüştürme görevleri listesinden takip edebilir ve sonuçları yeni **Dönüştürülen dosyalar** klasöründe bulabilirsiniz. Oradan dosyaları oynatabilir, bir klasöre taşıyabilir, bir buluta yükleyebilir veya herhangi bir uygulamayla paylaşabilirsiniz.
+Herhangi bir video veya ses dosyasının bağlam menüsünü açın ve **Videoyu dönüştürme**, **Sesi dönüştürme** veya **Sesi çıkar** seçeneğini belirleyin. Hazır bir yapılandırma seçin ya da her seçeneği kendiniz ayarlayın, dosyada birden fazla ses parçası varsa birini seçin ve **Dönüştür** düğmesine dokunun. Dönüştürmeler arka planda görev olarak çalışır: onlar çalışırken izlemeye, göz atmaya veya başka uygulamaları kullanmaya devam edebilir, ilerlemeyi dönüştürme görevleri listesinden takip edebilir ve sonuçları yeni **Dönüştürülen dosyalar** klasöründe bulabilirsiniz. Oradan dosyaları oynatabilir, bir klasöre taşıyabilir, bir buluta yükleyebilir veya herhangi bir uygulamayla paylaşabilirsiniz.
 
 Dönüştürücü **FFmpeg** üzerine kuruludur, bu yüzden Evervideo'nun oynatabildiği neredeyse her biçimi okur: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS ve çok daha fazlası. MP4 ve MOV çıktısı için cihazınızın çipindeki Apple video kodlayıcısını kullanır; bu da dönüştürmeyi yazılım kodlamasından kat kat hızlı ve pil için daha hafif hâle getirir.
 
@@ -173,7 +173,7 @@ Her şeyi kendiniz ayarlamayı mı tercih edersiniz? Özel yapılandırma size t
 
 ### Videodan Ses Ayıklama
 
-**Sesi ayıklama**, herhangi bir videonun ses kaydını ayrı bir ses dosyası olarak kaydeder. Şunlar için mükemmeldir:
+**Sesi çıkar**, herhangi bir videonun ses kaydını ayrı bir ses dosyası olarak kaydeder. Şunlar için mükemmeldir:
 
 - Arabada veya yürüyüşte dinlemek istediğiniz konser kayıtları ve canlı performanslar.
 - Podcast gibi dinlemeyi tercih edeceğiniz dersler, konuşmalar, röportajlar ve kurslar.
@@ -194,7 +194,7 @@ Aynı ses ön ayarları müzik ve ses dosyalarınız için de çalışır. Eski 
 
 ### Fotoğraflar ve iTunes'dan Dışa Aktarma
 
-**Fotoğraflar kitaplığınızdaki** ve **iTunes / Apple Music kitaplığınızdaki** videolar artık dönüştürülüp Evervideo dosyalarınıza aktarılabiliyor. Fotoğraflar'daki bir videoyu göndermek için daha küçük bir MP4 olarak kaydedin, ağır çekim veya HDR bir klibi her yerde oynatılan bir sürüme dönüştürün ya da bir müzik videosunun kopyasını buluta yükleyebileceğiniz veya bilgisayarınıza taşıyabileceğiniz normal bir dosya olarak saklayın.
+**Fotoğraflar kütüphanenizdeki** ve **iTunes / Apple Music kitaplığınızdaki** videolar artık dönüştürülüp Evervideo dosyalarınıza aktarılabiliyor. Fotoğraflar'daki bir videoyu göndermek için daha küçük bir MP4 olarak kaydedin, ağır çekim veya HDR bir klibi her yerde oynatılan bir sürüme dönüştürün ya da bir müzik videosunun kopyasını buluta yükleyebileceğiniz veya bilgisayarınıza taşıyabileceğiniz normal bir dosya olarak saklayın.
 
 ## Wi-Fi Drive: Bilgisayarınızın Tarayıcısında İzleyin ve Dinleyin
 
@@ -318,7 +318,7 @@ Video: H.264, HEVC, VP9, VP8, MPEG ve Motion JPEG codec'leriyle MP4, MOV, MKV, W
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da bir videodan sesi nasıl ayıklarım?" closed="true" %}}
-Evervideo'da videonun bağlam menüsünü açın ve **Sesi ayıklama** seçeneğini belirleyin. Ses biçimini ve kalitesini seçin (örneğin MP3, AAC veya kayıpsız FLAC); ses kaydı, Dönüştürülen dosyalar klasörüne bir ses dosyası olarak kaydedilir.
+Evervideo'da videonun bağlam menüsünü açın ve **Sesi çıkar** seçeneğini belirleyin. Ses biçimini ve kalitesini seçin (örneğin MP3, AAC veya kayıpsız FLAC); ses kaydı, Dönüştürülen dosyalar klasörüne bir ses dosyası olarak kaydedilir.
 {{% /ls-details %}}
 
 {{% ls-details title="Medya Dönüştürücü ücretsiz mi?" closed="true" %}}

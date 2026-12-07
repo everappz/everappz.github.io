@@ -45,7 +45,7 @@ Nhấn **Hiển thị tệp** để hiện tệp sao lưu trong thư mục **Tà
 ## Bước 2: Khởi động máy chủ Wi-Fi Drive
 
 1. Đi đến phần **Kết nối** trong ứng dụng.
-2. Cuộn xuống **Kết nối qua Wi-Fi** và nhấn vào.
+2. Cuộn xuống **Kết nối bằng Wi-Fi** và nhấn vào.
 
 ![Connect Using Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -89,7 +89,7 @@ Nhấn **Hiển thị tệp** để hiện tệp sao lưu trong thư mục **Tà
 
 2. Nhấn nút **Thêm hành động** (ba chấm) bên cạnh tệp sao lưu và chọn **Tải xuống**.
 
-3. Tạo thư mục **Backup** trên thiết bị thứ hai để lưu trữ các tệp đã tải xuống. Xác nhận lựa chọn bằng cách nhấn **Hoàn tất**.
+3. Tạo thư mục **Backup** trên thiết bị thứ hai để lưu trữ các tệp đã tải xuống. Xác nhận lựa chọn bằng cách nhấn **Xong**.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -108,7 +108,7 @@ Mục tiêu là chuyển tất cả tệp từ thiết bị đầu tiên sang th
 
 1. Trên thiết bị thứ hai, đi đến phần **Tệp cục bộ** (hoặc tab **Tải xuống** trên iPad/Mac).
 
-2. Nhấn nút **Hoạt động chuyển** ở góc trên bên trái để theo dõi hàng đợi chuyển.
+2. Nhấn nút **Chuyển tệp** ở góc trên bên trái để theo dõi hàng đợi chuyển.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Mục tiêu là chuyển tất cả tệp từ thiết bị đầu tiên sang th
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Kiểm tra các phần **Danh sách phát** hoặc **Thư viện nhạc** để xác minh việc khôi phục.
+Kiểm tra các phần **Danh sách phát** hoặc **Thư viện** để xác minh việc khôi phục.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Kiểm tra các phần **Danh sách phát** hoặc **Thư viện nhạc** để 
 
 1. Để có kết quả tốt nhất, hãy lập chỉ mục lại thư viện để đảm bảo tất cả tệp được phát hiện thành công.
 
-2. Đi đến **Cài đặt > Thư viện nhạc > Đồng bộ nhạc ngoại tuyến** và chọn **Bắt đầu quét thư mục cục bộ**.
+2. Đi đến **Cài đặt > Thư viện > Quét bộ nhớ cục bộ** và chọn **Bắt đầu quét**.
 
 Bằng cách làm theo các bước này, bạn sẽ chuyển thành công thư viện nhạc, danh sách phát và cài đặt sang thiết bị khác. Nếu gặp bất kỳ vấn đề nào, đừng ngần ngại liên hệ hỗ trợ.
 

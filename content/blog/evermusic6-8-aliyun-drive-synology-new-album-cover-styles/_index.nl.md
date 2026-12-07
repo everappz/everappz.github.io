@@ -21,19 +21,19 @@ authors:
 Een nieuwe **fullscreen albumcoverstijl** biedt een schoon, afleidingsvrij afspeelscherm. Alleen essentiële bedieningselementen zijn zichtbaar, zodat het artwork centraal staat.
 
 > Inschakelen onder:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Instellingen > Audiospeler > Personalisatie > Stijl van audiospelerscherm`
 
 ## Aliyun Drive (阿里云盘) Ondersteuning
 
-Evermusic maakt nu verbinding met **Aliyun Drive**, een van de populairste cloudopslagdiensten in China. Toegang tot uw muziekbestanden rechtstreeks vanuit de app. Deze toevoeging was een veelgevraagd gebruikersverzoek.
+Evermusic maakt nu verbinding met **Aliyun Drive**, een van de populairste cloudopslagdiensten in China. Toegang tot je muziekbestanden rechtstreeks vanuit de app. Deze toevoeging was een veelgevraagd gebruikersverzoek.
 
 ## Synology NAS via QuickConnect
 
-Verbind uw **Synology NAS** met **QuickConnectID** voor externe toegang zonder handmatige IP-configuratie of VPN's. Stream uw NAS-muziekbibliotheek van overal.
+Verbind je **Synology NAS** met **QuickConnectID** voor externe toegang zonder handmatige IP-configuratie of VPN's. Stream je NAS-muziekbibliotheek van overal.
 
 ## Zes Nieuwe Scrolleffecten voor Albumcovers
 
-Blader door uw bibliotheek met nieuwe visuele stijlen voor albumcovers:
+Blader door je bibliotheek met nieuwe visuele stijlen voor albumcovers:
 
 - MacDoc  
 - Linear  
@@ -43,18 +43,18 @@ Blader door uw bibliotheek met nieuwe visuele stijlen voor albumcovers:
 - CoverFlow
 
 > Aanpassen onder:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Instellingen > Audiospeler > Personalisatie > Scrollstijl van albumhoezen`
 
 ## Compacte Lijstcellen voor Kleine Schermen
 
 Beheer de lay-out van lijstcellen met **compacte modus**, verminderde tussenruimte en **kleinere pictogrammen**. Dit helpt de zichtbare inhoud op kleinere apparaten te maximaliseren.
 
 > Aanpassen onder:  
-> `Settings > Personalization > List Cells Style`
+> `Instellingen > Personalisatie > Uiterlijk van items in de lijst`
 
 ## Drag-and-drop Bestandsbeheer
 
-Verplaats en organiseer bestanden rechtstreeks in de bestandsbrowser met **drag and drop**. Herrangschik uw muziekcollectie zonder de app te verlaten.
+Verplaats en organiseer bestanden rechtstreeks in de bestandsbrowser met **drag and drop**. Herrangschik je muziekcollectie zonder de app te verlaten.
 
 ## Snellere Albumcoverlading
 
@@ -65,7 +65,7 @@ Albumartwork laadt nu efficiënter bij:
 - In de cloud opgeslagen bestanden met ingesloten artwork
 
 > Schakel ingebedde coverondersteuning voor cloudbestanden in onder:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Instellingen > Bibliotheek > Albumhoezen > Albumhoezen laden voor online bestanden`
 
 ## iTunes-bibliotheek Coverfix
 
@@ -78,15 +78,15 @@ Evermusic 6.8 richt zich op drie gebieden: bredere cloudcompatibiliteit (Aliyun 
 ## Veelgestelde Vragen
 
 {{% ls-details title="Hoe verbind ik Synology NAS met Evermusic?" closed="true" %}}
-Ga naar het tabblad Verbindingen, selecteer Synology en voer uw QuickConnectID in. Evermusic maakt rechtstreeks verbinding zonder dat IP-adressen of VPN-instellingen nodig zijn.
+Ga naar het tabblad Verbindingen, selecteer Synology en voer je QuickConnectID in. Evermusic maakt rechtstreeks verbinding zonder dat IP-adressen of VPN-instellingen nodig zijn.
 {{% /ls-details %}}
 
 {{% ls-details title="Is Aliyun Drive gratis te gebruiken met Evermusic?" closed="true" %}}
-Ja. Als u een Aliyun Drive-account hebt, kunt u deze zonder extra kosten verbinden met Evermusic. Opslaglimieten zijn afhankelijk van uw Aliyun Drive-abonnement.
+Ja. Als je een Aliyun Drive-account hebt, kun je deze zonder extra kosten verbinden met Evermusic. Opslaglimieten zijn afhankelijk van je Aliyun Drive-abonnement.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik de scrollstijl van albumcovers aanpassen?" closed="true" %}}
-Ja. Ga naar Settings > Audio Player > Personalization > Album Covers Scrolling Style en kies uit zes opties: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder of CoverFlow.
+Ja. Ga naar Instellingen > Audiospeler > Personalisatie > Scrollstijl van albumhoezen en kies een stijl zoals Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder of Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Werkt het minimale spelerscherm met alle apparaten?" closed="true" %}}

@@ -17,11 +17,11 @@ U ovom vodiču provest ćemo vas kroz prijenos cijele vaše glazbene knjižnice 
 ## Korak 1: Napravite sigurnosnu kopiju na prvom uređaju
 
 1. **Otvorite aplikaciju na prvom uređaju** (onom s vašom glazbenom knjižnicom, popisima pjesama i povezanim uslugama u oblaku).
-2. **Idite na Postavke** i odaberite opciju **Sigurnosno kopiranje i vraćanje**.
+2. **Idite na Postavke** i odaberite opciju **Sigurnosna kopija i obnova**.
 
 ![Sigurnosno kopiranje i vraćanje](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. Na zaslonu **Sigurnosno kopiranje i vraćanje** odaberite stavke koje želite uključiti u datoteku sigurnosne kopije:
+3. Na zaslonu **Sigurnosna kopija i obnova** odaberite stavke koje želite uključiti u datoteku sigurnosne kopije:
    - **Baza podataka** (uključuje vašu glazbenu knjižnicu i popise pjesama)
    - **Omoti albuma**
    - **Postavke**
@@ -38,16 +38,16 @@ Ove su opcije uključene prema zadanim postavkama.
 
 ![Sigurnosno kopiranje završeno](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_cc751d3e710941479102d286d0504a80~mv2.png)
 
-Dodirnite **Prikaži datoteku** za prikaz datoteke sigurnosne kopije u direktoriju **Dokumenti**. Datoteke sigurnosnih kopija obično se spremaju u mapu **Backup**.
+Dodirnite **Prikazati datoteku** za prikaz datoteke sigurnosne kopije u direktoriju **Dokumenti**. Datoteke sigurnosnih kopija obično se spremaju u mapu **Backup**.
 
 ![Prikaži datoteku sigurnosne kopije](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_d857f23f0ad94ae8851f93baed15aeb1~mv2.png)
 
 ## Korak 2: Pokrenite Wi-Fi Drive poslužitelj
 
-1. Idite na odjeljak **Povezivanja** u aplikaciji.
-2. Pomaknite se prema dolje do **Poveži putem Wi-Fija** i dodirnite ga.
+1. Idite na odjeljak **Veze** u aplikaciji.
+2. Pomaknite se prema dolje do **Povezati se putem Wi-Fi-a** i dodirnite ga.
 
-![Poveži putem Wi-Fija](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
+![Povežite putem Wi-Fija](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
 3. Na sljedećem zaslonu dodirnite **Pokreni Wi-Fi Drive**.
 
@@ -61,7 +61,7 @@ Dodirnite **Prikaži datoteku** za prikaz datoteke sigurnosne kopije u direktori
 
 1. Otvorite aplikaciju na drugom uređaju (gdje želite prenijeti knjižnicu).
 2. Provjerite jesu li oba uređaja povezana na istu Wi-Fi mrežu.
-3. Na drugom uređaju otvorite karticu **Povezivanja** i odaberite **Dostupni uređaji**.
+3. Na drugom uređaju otvorite karticu **Veze** i odaberite **Dostupni uređaji**.
 
 ![Dostupni uređaji](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_4d9abdd7dd80409caabfeca89535754d~mv2.png)
 
@@ -77,7 +77,7 @@ Dodirnite **Prikaži datoteku** za prikaz datoteke sigurnosne kopije u direktori
 
 - To osigurava da možete odabrati odredišnu mapu za svako preuzimanje.
 
-2. Vratite se na karticu **Povezivanja** i idite na povezani WebDAV poslužitelj.
+2. Vratite se na karticu **Veze** i idite na povezani WebDAV poslužitelj.
 
 ![Priprema za prijenos datoteka](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_fb325a9cc68d419389ee76cd19b821d5~mv2.png)
 
@@ -89,9 +89,9 @@ Dodirnite **Prikaži datoteku** za prikaz datoteke sigurnosne kopije u direktori
 
 2. Dodirnite gumb **Više radnji** (tri točke) pokraj datoteke sigurnosne kopije i odaberite **Preuzeti**.
 
-3. Napravite mapu **Backup** na drugom uređaju za pohranu preuzetih datoteka. Potvrdite svoj odabir dodirom na **Završeno**.
+3. Napravite mapu **Backup** na drugom uređaju za pohranu preuzetih datoteka. Potvrdite svoj odabir dodirom na **Gotovo**.
 
-![Preuzmi sigurnosnu kopiju](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
+![Preuzmite sigurnosnu kopiju](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
 4. Prenesite dodatne glazbene datoteke:
    - Provjerite mapu **Preuzimanja** ili druge relevantne mape na WebDAV poslužitelju.
@@ -108,7 +108,7 @@ Cilj je prenijeti sve datoteke s vašeg prvog uređaja na vaš trenutni uređaj,
 
 1. Na drugom uređaju idite na odjeljak **Lokalne datoteke** (ili karticu **Preuzimanja** na iPadu/Macu).
 
-2. Dodirnite gumb **Aktivnost prijenosa** u gornjem lijevom kutu za praćenje reda čekanja prijenosa.
+2. Dodirnite gumb **Prijenosi datoteka** u gornjem lijevom kutu za praćenje reda čekanja prijenosa.
 
 ![Praćenje prijenosa](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -118,7 +118,7 @@ Cilj je prenijeti sve datoteke s vašeg prvog uređaja na vaš trenutni uređaj,
 
 2. Dodirnite datoteku sigurnosne kopije i pojavit će se poruka za potvrdu.
 
-![Vrati sigurnosnu kopiju](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_480c20fc3d664307b135881d04444fb5~mv2.png)
+![Vratite sigurnosnu kopiju](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_480c20fc3d664307b135881d04444fb5~mv2.png)
 
 - **Napomena:** Vraćanje će zamijeniti sve trenutne podatke glazbene knjižnice, popise pjesama, postavke i omote albuma podacima iz sigurnosne kopije.
 
@@ -130,7 +130,7 @@ Cilj je prenijeti sve datoteke s vašeg prvog uređaja na vaš trenutni uređaj,
 
 ![Vraćanje završeno](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Provjerite odjeljke **Popisi pjesama** ili **Glazbena knjižnica** za potvrdu vraćanja.
+Provjerite odjeljke **Popisi za reprodukciju** ili **Biblioteka** za potvrdu vraćanja.
 
 ![Potvrda vraćanja](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Provjerite odjeljke **Popisi pjesama** ili **Glazbena knjižnica** za potvrdu vr
 
 1. Za najbolje rezultate, reindeksirajte svoju knjižnicu kako biste osigurali da su sve datoteke uspješno otkrivene.
 
-2. Idite na **Postavke > Glazbena knjižnica > Sinkronizacija offline glazbe** i odaberite **Pokreni skeniranje lokalnih mapa**.
+2. Idite na **Postavke > Biblioteka > Skeniranje lokalne pohrane** i odaberite **Pokrenuti skeniranje**.
 
 Slijedeći ove korake, uspješno ćete prenijeti svoju glazbenu knjižnicu, popise pjesama i postavke na drugi uređaj. Ako naiđete na bilo kakve probleme, ne oklijevajte se obratiti za podršku.
 

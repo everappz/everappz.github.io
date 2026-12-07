@@ -9,7 +9,7 @@ keywords: ["kako reproducirati lokalnu glazbu na iPhoneu", "reproduciranje glazb
 {{< ls-author-byline >}}
 
 
-**Sažetak:** Instalirajte [Evermusic](/products/evermusic) (MP3/WAV) ili [Flacbox](/products/flacbox) (FLAC/DSD), otvorite bilo koju lokalnu audio datoteku ili mapu i počnite reproducirati. Dodajte mape u **Omiljeni** za brzi pristup, uvezite pjesme u svoju glazbenu knjižnicu ili stvorite popise pjesama.
+**Sažetak:** Instalirajte [Evermusic](/products/evermusic) (MP3/WAV) ili [Flacbox](/products/flacbox) (FLAC/DSD), otvorite bilo koju lokalnu audio datoteku ili mapu i počnite reproducirati. Dodajte mape u **Favoriti** za brzi pristup, uvezite pjesme u svoju glazbenu knjižnicu ili stvorite popise pjesama.
 
 U digitalnom dobu, streaming servisi su promijenili način na koji slušamo glazbu, ali postoji nešto posebno u glazbi koju smo godinama skupljali na našim Macovima, PC-jevima ili vanjskim diskovima.   
 
@@ -28,7 +28,7 @@ Da biste započeli svoje putovanje u svijet lokalne glazbe na svom iPhoneu i Mac
 
 ## Korak 2: Reproduciranje lokalnih datoteka na vašem uređaju
 
-Nakon što ste instalirali aplikaciju, otvorite zaslon "Lokalne datoteke" i pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu". Odatle odaberite "Otvori datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvori mapu..." ako želite odabrati glazbenu mapu. Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane.
+Nakon što ste instalirali aplikaciju, otvorite zaslon "Lokalne datoteke" i pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu". Odatle odaberite "Otvoriti datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvoriti mapu..." ako želite odabrati glazbenu mapu. Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,21 +40,21 @@ Navigirajte do svoje glazbene mape i dodirnite "Otvori" za potvrdu odabira trenu
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternativno, ako ste na početku odabrali "Otvori datoteke...", odaberite datoteke koje želite otvoriti i dodirnite "Otvori" za potvrdu svog odabira.
+Alternativno, ako ste na početku odabrali "Otvoriti datoteke...", odaberite datoteke koje želite otvoriti i dodirnite "Otvori" za potvrdu svog odabira.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Nakon što dodirnete "Otvori", pojavit će se audio player na cijelom zaslonu, a datoteke će biti dodane u red čekanja playera. Ove datoteke će se reproducirati izravno s odabranog mjesta bez kopiranja u paket aplikacije. Ako preferirate kopiranje datoteka u aplikaciju svaki put kada ih otvorite, navigirajte na **Postavke** - "Upravitelj datoteka" - "Kopiraj datoteke pri otvaranju" i odaberite "Uvijek kopiraj datoteke pri otvaranju".
+Nakon što dodirnete "Otvori", pojavit će se audio player na cijelom zaslonu, a datoteke će biti dodane u red čekanja playera. Ove datoteke će se reproducirati izravno s odabranog mjesta bez kopiranja u paket aplikacije. Ako preferirate kopiranje datoteka u aplikaciju svaki put kada ih otvorite, navigirajte na **Postavke** - "Upravitelj datoteka" - "Prilikom otvaranja vanjskih datoteka u ovoj aplikaciji" i odaberite "Uvijek kopirati datoteke prilikom otvaranja".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
-## Korak 3: Dodavanje mape na vašem uređaju u Omiljene za brzi pristup
+## Korak 3: Dodavanje mape na vašem uređaju u Favorite za brzi pristup
 
-Možete pojednostaviti proces dodavanjem mape na vašem uređaju u svoje omiljene. Na ovaj način nećete morati ponavljati gore navedene korake svaki put kada želite reproducirati glazbu. Da biste to učinili, otvorite zaslon "Lokalne datoteke" i pomaknite se do odjeljka "Brzi pristup". Dodirnite **Omiljeni** za pristup zaslonu "Omiljene datoteke".
+Možete pojednostaviti proces dodavanjem mape na vašem uređaju u svoje omiljene. Na ovaj način nećete morati ponavljati gore navedene korake svaki put kada želite reproducirati glazbu. Da biste to učinili, otvorite zaslon "Lokalne datoteke" i pomaknite se do odjeljka "Brzi pristup". Dodirnite **Favoriti** za pristup zaslonu "Omiljene datoteke".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Dodirnite gumb **Više radnji** (prikazan s tri točke) u gornjem desnom kutu i odaberite stavku izbornika "Dodaj mapu".
+Dodirnite gumb **Više radnji** (prikazan s tri točke) u gornjem desnom kutu i odaberite stavku izbornika "Dodati mapu".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
@@ -74,11 +74,11 @@ Vaša mapa bit će dodana u "Omiljene datoteke", pružajući vam brzi pristup va
 
 Ako želite učiniti više od pukog reproduciranja audio datoteka na vašem iPhoneu ili iPadu i preferirate ih organizirati unutar svoje glazbene knjižnice, slijedite ove korake:
 
-1. Otvorite zaslon "Glazbena knjižnica".
+1. Otvorite zaslon "Biblioteka".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Dodaj glazbu".
+2. Dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Dodati datoteke".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Ako želite učiniti više od pukog reproduciranja audio datoteka na vašem iPho
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke..."
+4. Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -98,7 +98,7 @@ Ako želite učiniti više od pukog reproduciranja audio datoteka na vašem iPho
 
 Da biste dodali lokalne datoteke na svom uređaju u popis pjesama, slijedite ove korake:
 
-1. Otvorite zaslon **Popisi pjesama**.
+1. Otvorite zaslon **Popisi za reprodukciju**.
 2. Dodirnite gumb više u gornjem desnom kutu.
 3. Odaberite "+ Novi popis pjesama" iz izbornika.
 
@@ -112,7 +112,7 @@ Da biste dodali lokalne datoteke na svom uređaju u popis pjesama, slijedite ove
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvori datoteke..."
+6. Pomaknite se prema dolje do odjeljka "Datoteke na ovom iPhoneu" i dodirnite "Otvoriti datoteke..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic reproducira MP3, WAV, AAC, M4A i druge standardne formate. Flacbox dod
 {{% /ls-details %}}
 
 {{% ls-details title="Kopiraju li ove aplikacije datoteke u pohranu aplikacije?" closed="true" %}}
-Prema zadanim postavkama, datoteke se reproduciraju s izvornog mjesta bez kopiranja. Da biste promijenili ovo ponašanje, omogućite "Uvijek kopiraj datoteke pri otvaranju" u **Postavke** > Upravitelj datoteka.
+Prema zadanim postavkama, datoteke se reproduciraju s izvornog mjesta bez kopiranja. Da biste promijenili ovo ponašanje, omogućite "Uvijek kopirati datoteke prilikom otvaranja" u **Postavke** > Upravitelj datoteka.
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li organizirati lokalnu glazbu po izvođaču i albumu?" closed="true" %}}

@@ -2,12 +2,12 @@
 title: "Settings"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Explore every setting in Evervideo — Media Player (Picture-in-Picture, hardware H.264 / HEVC decoding, video equalizer, scaling, rotation, VR view-port), Audio (equalizer, sample rate, channels, IO buffer, mixed mode), Subtitles (primary / secondary, font, external file, libass), Media Library, File Manager, Wi-Fi Drive, Widgets, Personalization, Language, Passcode, Backup & Restore — for iPhone, iPad, and Mac."
+description: "Explore every setting in Evervideo — Multimedia Player (video equalizer, scaling, rotation, display mode, frames per second), Audio (equalizer, sample rate, channels, IO buffer, mixed mode), Subtitles (subtitle track, subtitle file, font size, libass), Library, File Manager, Wi-Fi Drive, Widgets, Personalization, Language, Passcode, Backup & Restore — for iPhone, iPad, and Mac."
 keywords: [
   "Evervideo settings", "video player configuration", "premium upgrade Evervideo",
   "Picture-in-Picture settings", "video equalizer settings",
   "video scaling mode", "video rotation", "hardware decoder iPhone",
-  "subtitle settings", "secondary subtitle iOS", "libass settings",
+  "subtitle settings", "libass settings",
   "external subtitle file", "subtitle font",
   "audio equalizer settings", "audio output sample rate",
   "audio output channels", "IO buffer duration", "mixed mode audio",
@@ -23,7 +23,7 @@ aliases:
 ---
 
 
-The Settings screen is the control center of Evervideo. From here you can upgrade to Premium, configure the video and audio engines (system codecs or FFmpeg), manage Picture-in-Picture, set up subtitles (primary, secondary, libass, external files, fonts), organize the media library, set up the file manager, enable Home Screen widgets, back up your data, and access help and legal information. Sections are grouped under headers: Purchases & Updates, App preferences, Help, Legal & Privacy.
+The Settings screen is the control center of Evervideo. From here you can upgrade to Premium, configure the video and audio engines (system codecs or FFmpeg), set up subtitles (subtitle track, subtitle file, font size, libass), organize the media library, set up the file manager, enable Home Screen widgets, back up your data, and access help and legal information. Sections are grouped under headers: Purchases & Updates, App preferences, Help, Feedback & More, Legal & Privacy.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Settings Main Screen" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -57,10 +57,6 @@ To restore your purchase on a new device, use the **Purchases → Restore Purcha
   {{< ls-card title="" subtitle="Evervideo Purchases Menu in Settings" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Try Premium for Free
-
-You can upgrade to the Premium version for free, for a limited time, using this menu. Just watch an advertisement or tell your friends about the app.
-
 ## Software Update
 
 Tap **Software Update** to check whether a newer version of Evervideo is available on the App Store.
@@ -69,7 +65,7 @@ Tap **Software Update** to check whether a newer version of Evervideo is availab
 
 This menu is available after a new version is released. It shows a summary of the changes and new features in the most recent update.
 
-## Player
+## Multimedia Player
 
 Everything related to playback lives here — audio, video, subtitles, devices, personalization, cache, and the sleep timer.
 
@@ -77,29 +73,25 @@ Everything related to playback lives here — audio, video, subtitles, devices, 
 
 These settings cover the fundamental aspects of the player.
 
-- **Repeat Mode** — choose how the player behaves when a video finishes:
-  - **Repeat All** — replays every video in your queue.
-  - **Repeat One** — repeats only the current video.
-  - **Repeat Stop** — pauses when the current video ends.
-  - **Repeat None** — plays the queue once through without repeating.
-- **Shuffle Mode** — randomize the order of videos in your queue (**On** or **Off**).
+- **Repeat** — choose how the player behaves when a video finishes:
+  - **All** — replays every video in your queue.
+  - **One** — repeats only the current video.
+  - **Stop** — playback stops when the queue finishes.
+  - **Deactivated** — no videos in the queue repeat.
+- **Shuffle** — randomize the order of videos in your queue (**Activated** or **Deactivated**).
 - **Save Playback Position** — saves and restores the playback position for videos in your library.
-- **Save Player State** — preserves the player's state before you close the app, so you can resume from where you left off.
+- **Save Playback Queue** — saves the playback queue before you close the app; tap the play button to restore your last saved queue.
 
 ### Video
 
 Configure how Evervideo decodes and renders video.
 
-- **Hardware Decode H.264** — turn on / off hardware-accelerated AVC decoding. Use when battery and thermal performance matter; turn off for compatibility with exotic profiles.
-- **Hardware Decode H.265 (HEVC)** — same for HEVC. Modern iPhones, iPads, and Macs decode HEVC efficiently.
-- **Preferred Pixel Format** — pick the pixel format the player presents to the renderer (defaults are tuned for the device).
-- **Preferred FPS** — set a target playback FPS. Useful for matching a specific monitor refresh rate.
-- **Video Scaling Mode** — Fit / Fill / Stretch / Original. Determines how the picture fills the display area.
-- **Video Display Mode** (iOS / iPadOS) — how the video is presented in the player view.
-- **Video Rotation** — manually rotate the picture 0° / 90° / 180° / 270° (helpful for videos recorded with the wrong orientation).
+- **Video Track** — pick the video stream when a file has more than one.
+- **Preferred Frames per Second** — set a target playback FPS. Useful for matching a specific monitor refresh rate.
+- **Video Scaling Mode** — Fit to Screen / Fill Screen / Stretch to Fill. Determines how the picture fills the display area.
+- **Video Display Mode** (iOS / iPadOS) — **Standard Mode**, **VR Mode** for 360° videos (rotating your device changes the viewing angle), or **VR Box Mode** for a VR headset (split screen).
+- **Video Rotation Mode** — manually rotate the picture 0° / 90° / 180° / 270° or flip it (helpful for videos recorded with the wrong orientation).
 - **Video Equalizer** — adjust brightness, contrast, saturation, and hue with a real-time preview. Custom presets can be **exported and imported**.
-- **VR View-Port** (iOS / iPadOS) — for 360° spherical videos. Drag to look around, pinch to zoom.
-- **Picture-in-Picture (PiP)** (iOS / iPadOS) — enable PiP support; the app will switch to a floating player window when you background the app or tap the PiP button.
 
 ### Audio
 
@@ -117,8 +109,8 @@ Configure audio playback and output.
 Evervideo includes comprehensive subtitle support.
 
 - **Subtitle Track** — pick from embedded subtitle tracks in the file.
-- **External Subtitle File** — load an external `.srt`, `.vtt`, `.ass`, or `.ssa` file from your device or any connected cloud service.
-- **Font** — pick a font for the primary subtitle track.
+- **Subtitle File** — load an external `.srt`, `.vtt`, `.ass`, or `.ssa` file from your device or any connected cloud service.
+- **Subtitle Font Size** — choose the font size used to display subtitles.
 
 ### Devices (iOS/iPadOS Only)
 
@@ -126,16 +118,14 @@ Pick an **AirPlay** or **Google Chromecast** device for video output.
 
 ### Personalization
 
-- **Player Layout Style** — Minimal (default for Evervideo), Bottom, Antique, Classical, and more.
-- **Main Screen Actions** — pick which buttons appear on the main player screen.
-- **Lock-Screen Controls** — Skip Time, Add Bookmark, Add to Favorites.
-- **Skip Time Intervals** — pick the time interval for skip buttons (5 s, 10 s, 15 s, 30 s, etc.).
-- **Album Covers Scrolling Style** — preferred scrolling style for cover art.
-- **Additional Elements** — Audio Format Info, Volume Slider.
+- **Multimedia Player Screen Style** — Bottom-Aligned Style (default for Evervideo), Top-Aligned Style, Center-Aligned Style, and Minimal Style.
+- **Actions on the Main Screen** — pick which buttons appear on the main player screen.
+- **Playback Controls on the Lock Screen** — Skip Time Forward / Backward, Add Bookmark, Add to Favorites, and more.
+- **Skip Time Forward** / **Skip Time Backward** — pick the **Time Interval** for skip buttons (5 s, 10 s, 15 s, 30 s, etc.).
 
 ### File Loading
 
-Configure how video data streams from the network.
+Configure how video data streams from the network. This section is located under **General**.
 
 - **Network Type** — Wi-Fi only, or Wi-Fi + Cellular.
 - **Preloading Time** — buffer length for smoother playback on slow networks.
@@ -149,15 +139,15 @@ Videos in the player queue are automatically downloaded to ensure smooth playbac
 
 Activate a timer to automatically stop playback after a specified period. Tap the configuration icon for **precise mode** with minute-by-minute granularity.
 
-## Media Library
+## Library
 
 Manage automatic sync, metadata, album covers, playlists, recents, and favorites.
 
-### Metadata Reading
+### Metadata Scan
 
-When you add videos to the library, the metadata reader scans them in the background and organizes them by Album and Genre. You can adjust scan speed, disable the reader, or trigger a full re-scan with **Reload Metadata**. **Normalize Metadata Encoding** automatically fixes broken character encodings (common with files from Windows PCs).
+When you add videos to the library, the metadata reader scans them in the background and organizes them by Album and Genre. You can adjust scan speed, disable the reader, or trigger a full re-scan with **Reload Metadata**. **Normalize Encoding of Metadata** automatically fixes broken character encodings (common with files from Windows PCs).
 
-### Online Synchronization
+### Cloud Storage Scan
 
 Automatically add videos from connected cloud services and media servers to your library. Pick which folders to scan, configure how often the app should sync, and start / stop synchronization manually. Online sync runs only while the app is active — for large libraries, use the desktop version and then transfer the synchronized library with **Backup & Restore**.
 
@@ -167,15 +157,15 @@ When you mark a cloud folder as available offline, it appears in **Files → Off
 
 ### Personalization
 
-- **Media Library Screen Style** — Plain Menu, Grouped Menu, Tabbed Menu.
-- Toggle whether to show large album covers in detail screens.
+- **Library Screen Style** — Plain Menu or Tabbed Menu.
+- **Show Album Covers** — toggle whether to show large album covers in detail screens.
 
 ### Album Covers
 
 - **Network Type** — Wi-Fi or Wi-Fi + Cellular.
 - **Load Album Covers for Online Files** — pull embedded artwork from cloud files (uses extra data).
 - **Search in the Folder** — use JPEG / PNG images in the same folder when a video has no embedded cover.
-- **Cover Quality** — adjust the resolution at which covers are cached.
+- **Quality** — adjust the resolution at which covers are cached.
 - **Show in Folder** / **Delete All** — manage the artwork cache.
 
 ### Playlists
@@ -188,13 +178,13 @@ Manage the recently played videos list — change the size, delete, or export as
 
 ### Favorites
 
-- **Simultaneous Editing** — mirror favorites between the media library and the files section.
+- **Simultaneous Editing** — mirror favorites between the library and the files section.
 - **Delete List** — clear the favorites list.
-- **Export Songs List** — export favorites as M3U / CSV / TXT.
+- **Export List** — export favorites as M3U / CSV / TXT.
 
-### Delete Media Library
+### Delete Library
 
-Erase the media library database. Your video and audio files on storage are left untouched.
+Erase the library database. Your video and audio files on storage are left untouched.
 
 ## Passcode
 
@@ -204,18 +194,18 @@ Protect Evervideo with a **4-digit numeric passcode**. When enabled, you'll be p
 
 Controls how files are transferred, stored, and previewed.
 
-- **File Transfers** — network preference (Wi-Fi only or Wi-Fi + Cellular).
-- **Maximum Number of Parallel Tasks** — set the number of parallel download threads.
+- **Network Type for File Transfers** — Wi-Fi only or Wi-Fi & Cellular Data.
+- **Parallel File Transfer Limit** — set the number of parallel download threads.
 - **File Transfer Tasks** — see currently active uploads and downloads.
 - **Background Transfers** — allow downloads while the app is in the background.
 - **Save Downloaded Files To** — default downloads directory.
 - **Synchronized Offline Folders** — manage offline-mode folders.
-- **Time Interval** — how often offline folders are checked for changes.
-- **Show Full Filenames** — show extensions in the file manager.
+- **Offline Folders Synchronization Interval** — how often offline folders are checked for changes.
+- **Show All Filename Extensions** — show extensions in the file manager.
 - **Edit Online Files** — disable to switch to read-only mode for connected cloud services.
-- **Copy Files When Opening** — how to handle imported files from other apps.
-- **Thumbnails for Files** — manage generated file thumbnails.
-- **Delete Temporary Files** — clear the application's cache folder.
+- **When You Open External Files in This App** — choose **Always Copy Files When Opening** or **Do Not Copy Files When Opening**.
+- **Thumbnail Storage** — manage generated file thumbnails.
+- **Temporary Files** — tap **Delete All** to clear the application's cache folder.
 
 ## Wi-Fi Drive
 
@@ -233,21 +223,18 @@ Customize the user interface to suit your preferences.
 
 - **Application Icon** — alternate Home Screen icon (Premium).
 - **Color Scheme** — Dark, Light, or Default (follows your system appearance).
-- **Background Style** — Blurred Album Cover or solid color.
-- **Appearance of Items in the List** — auto-adjust row height; show smaller thumbnails.
-- **Content Loading Limit** — turn pagination on / off.
-- **Files Screen Style** — Plain Menu or Grouped Menu.
-- **Media Library Screen Style** — Plain / Grouped / Tabbed Menu.
-- **Player Screen Style** — Minimal / Bottom / Antique / Classical.
+- **Items per Page** — turn pagination on / off.
+- **Library Screen Style** — moved to **Library → Personalization** (Plain / Tabbed Menu).
+- **Multimedia Player Screen Style** — moved to **Multimedia Player → Personalization** (Bottom-Aligned / Top-Aligned / Center-Aligned / Minimal Style).
 - **Context Menu Style** — system menu or bottom-sheet style.
 
 ## Window
 
-Available on Mac and Catalyst. Configure window-related preferences such as default size and behavior on launch.
+Configure window-related preferences: open a **New Window** on devices that support multiple windows, and (on iPhone and iPad) set **Auto-Lock** behavior.
 
-## Screen
+## Prevent Screen Lock
 
-Choose whether the screen should stay active while you are using the application.
+In **Window → Auto-Lock** (iPhone and iPad), turn on **Prevent Screen Lock** to keep the screen active while you are using the application.
 
 ## Accessibility
 
@@ -283,7 +270,7 @@ Send your feedback to our support team directly from the app, with diagnostic in
 
 Share Evervideo with your friends to spread the word.
 
-## Discover More Apps
+## Get More Apps
 
 Explore other apps from Everappz.
 
@@ -294,10 +281,6 @@ Read the terms and conditions before using the application.
 ## Privacy Policy
 
 Read the privacy policy to understand our data-handling practices.
-
-## Analytics and Data Collection
-
-Check which services are enabled for analytics and data collection and deactivate any you do not want.
 
 ## Legal Notices
 

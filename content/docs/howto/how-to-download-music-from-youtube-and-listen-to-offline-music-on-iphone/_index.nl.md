@@ -114,7 +114,7 @@ Evermusic heeft ook een afspeellijstbeheerder zodat je je nummers kunt groeperen
 
 ### Stap 6: Importeren via "Lokale bestanden" in Evermusic
 
-Een ander geval is veel eenvoudiger. Open gewoon het tabblad "Lokale bestanden", navigeer naar het gedeelte "Bestanden op deze iPhone" en kies "Bestanden openen..." om het bestandsimportdialoog te openen. Je kunt het gedownloade bestand in dat dialoog selecteren en importeren in de app. Als je meerdere bestanden op je iPhone hebt gedownload, selecteer dan gewoon "Map openen..." en selecteer de map "Downloads". In dat geval worden alle bestanden uit de map "Downloads" geïmporteerd in de app.
+Een ander geval is veel eenvoudiger. Open gewoon het tabblad "Lokale bestanden", navigeer naar het gedeelte "Bestanden op deze iPhone" en kies "Bestanden openen..." om het bestandsimportdialoog te openen. Je kunt het gedownloade bestand in dat dialoog selecteren en importeren in de app. Als je meerdere bestanden op je iPhone hebt gedownload, selecteer dan gewoon "Een map openen..." en selecteer de map "Downloads". In dat geval worden alle bestanden uit de map "Downloads" geïmporteerd in de app.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

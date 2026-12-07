@@ -1,7 +1,7 @@
 ---
 title: "Navigacija"
 date: 2020-02-01
-description: "Naučite kako navigirati sučeljem Evertaga na iPhoneu, iPadu i Macu. Ovaj vodič pokriva Lokalne datoteke, Upravitelj datoteka, Povezivanja, Uređivač oznaka, Postavke i značajke pristupačnosti kao što je VoiceOver."
+description: "Naučite kako navigirati sučeljem Evertaga na iPhoneu, iPadu i Macu. Ovaj vodič pokriva Lokalne datoteke, Upravitelj datoteka, Veze, Uređivač oznaka, Postavke i značajke pristupačnosti kao što je VoiceOver."
 keywords: [
   "Evertag navigacija", "sučelje uređivača oznaka", "upravitelj audio datoteka iOS", "uređivanje glazbenih metapodataka",
   "organizacija lokalnih audio datoteka", "upravitelj datoteka za oznake", "uređivač oznaka Mac iPhone",
@@ -21,21 +21,19 @@ Evertag nudi intuitivno korisničko sučelje. Ono što ga razlikuje od mnogih po
 
 ## Odjeljci
 
-Bez obzira koristite li iPhone, iPad ili Mac u kompaktnom načinu, sve funkcije aplikacije lako su dostupne putem trake kartica na dnu zaslona. Za korisnike iPada i Maca, isti izbornik može se naći na lijevoj strani zaslona. Ova promišljena organizacija kategorizira sve funkcije aplikacije u lako dostupne odjeljke, osiguravajući korisničko i učinkovito iskustvo.
+Na iPhoneu (i u kompaktnom načinu na Macu) sve funkcije aplikacije lako su dostupne putem trake kartica na dnu zaslona: **Nedavno**, **Favoriti**, **Uređivač**, **Datoteke** i **Postavke**. Na iPadu i Macu iste se funkcije nalaze na bočnoj traci na lijevoj strani zaslona, grupirane u **Brzi pristup**, **Veze**, **Datoteke u ovoj aplikaciji** i **Datoteke na ovom iPadu/Macu**, a Postavke se otvaraju gumbom Postavke na bočnoj traci. Ova promišljena organizacija kategorizira sve funkcije aplikacije u lako dostupne odjeljke, osiguravajući korisničko i učinkovito iskustvo.
 
-**Nedavne:** Zadana kartica koja se otvara pri pokretanju aplikacije. Navodi nedavno otvorene audio datoteke kako biste mogli nastaviti uređivanje tamo gdje ste stali.
+**Nedavno:** Navodi nedavno otvorene audio datoteke kako biste mogli nastaviti uređivanje tamo gdje ste stali. Na iPadu i Macu ovo je zaslon koji se otvara pri pokretanju aplikacije.
 
-**Omiljeni:** Brzo skočite na datoteke i mape koje ste označili kao omiljene — uključujući mape u oblaku zakopane duboko unutar hijerarhije.
+**Favoriti:** Brzo skočite na datoteke i mape koje ste označili kao omiljene — uključujući mape u oblaku zakopane duboko unutar hijerarhije.
 
-**Povezivanja:** S ovog zaslona možete lako se povezati s uslugama pohrane u oblaku kao što su iCloud Drive, Google Drive, MEGA, OneDrive i Dropbox, kao i s računalom i osobnim NAS-om. Na zaslonu se prikazuje i popis **Brzog pristupa** s mapama u oblaku dodanim u omiljene za pristup jednim tapkanjem na vrhu zaslona.
+**Datoteke:** Jedna kartica za vaše datoteke u oblaku i lokalne datoteke. S ovog zaslona možete lako se povezati s uslugama pohrane u oblaku kao što su iCloud Drive, Google Drive, MEGA, OneDrive i Dropbox, kao i s računalom i osobnim NAS-om (odjeljci **Pohrana u oblaku** i **Lokalna mreža**). Na vrhu zaslona prikazuje se i popis **Brzi pristup** s mapama dodanim u omiljene za pristup jednim tapkanjem. Ovdje također možete pronaći preuzete datoteke, upravljati njima i uređivati ih koristeći niz akcija upravljanja datotekama. Za pristup redu za prijenos idite na **Postavke → Upravitelj datoteka → Zadaci prijenosa datoteka**; dok su prijenosi u tijeku, na navigacijskoj traci pojavljuje se i gumb **Prijenosi datoteka**.
 
-**Lokalne datoteke:** Lako pronađite i upravljajte preuzetim datotekama s kontrolom nad redom za prijenos. Možete uređivati te lokalne datoteke koristeći niz akcija upravljanja datotekama. Za pristup redu za prijenos, tapnite ikonu rotirajućih strelica u gornjem lijevom kutu zaslona "Lokalne datoteke."
+Lokalne datoteke podijeljene su u dvije kategorije: **Datoteke u ovoj aplikaciji**, koje prikazuju lokalne datoteke u direktoriju Documents aplikacije, i **Datoteke na ovom iPadu/iPhoneu/Macu**, koje otkrivaju lokalne datoteke smještene na uređaju, ali izvan direktorija Documents aplikacije.
 
-Odjeljak Lokalne datoteke podijeljen je u dvije kategorije: **Datoteke u ovoj aplikaciji**, koje prikazuju lokalne datoteke u direktoriju Documents aplikacije, i **Datoteke na ovom iPadu/iPhoneu/Macu**, koje otkrivaju lokalne datoteke smještene na uređaju, ali izvan direktorija Documents aplikacije.
+**Postavke:** Izmijenite postavke aplikacije, uključujući uređivač audio oznaka (skaliranje naslovnice albuma, ID3v2.4 / duplicate oznake, gumbi na glavnom zaslonu), upravitelja datoteka, Wi-Fi Drive, pristupni kod, personalizaciju (tema, stavke trake kartica, gustoća liste, stil kontekstnog izbornika), postavke prozora (iPad/Mac) i jezik.
 
-**Postavke:** Izmijenite postavke aplikacije, uključujući upravitelja datoteka, preferencije uređivača oznaka (skaliranje naslovnice albuma, ID3v2.4 / duplicate oznake, gumbi na glavnom zaslonu), Wi-Fi Drive, personalizaciju (ikona aplikacije, tema, gustoća liste, stil kontekstnog izbornika), jezik, pristupni kod, pristupačnost i postavke prozora (iPad/Mac).
-
-**Uređivač oznaka:** Uređivač oznaka otvara se kada tapnete datoteku ili odaberete opciju "Uredi audio oznake" iz izbornika. Na iPadu i Macu, uređivač oznaka prikazan je kao strana s detaljima glavnog podijeljenog prikaza, tako da ostaje s desne strane dok navigirate datotekama s lijeve strane.
+**Uređivač:** Kartica uređivača oznaka. Na iPhoneu je to kartica koja se otvara pri pokretanju aplikacije, a uređivač oznaka otvara se i kada tapnete datoteku ili odaberete opciju "Urediti audio oznake" iz izbornika. Na iPadu i Macu, uređivač oznaka prikazan je kao strana s detaljima glavnog podijeljenog prikaza, tako da ostaje s desne strane dok navigirate datotekama s lijeve strane.
 
 ## Više radnji
 
@@ -50,11 +48,11 @@ Praktično svaka stavka sadržaja na zaslonu ima gumb "Više radnji". Tapnite ga
 Gornja alatna traka, zgodno smještena tik ispod navigacijske trake, pruža brzi pristup nekoliko korisnih akcija.
 Možete lako prikazati ili sakriti ovu alatnu traku jednostavnim potezom prema dolje. Evo liste akcija:
 
-- **Pretraži:** Pokrenite pretragu u trenutnom kontekstu.
+- **Pretražiti:** Pokrenite pretragu u trenutnom kontekstu.
 
 ## Kontekstni izbornik
 
-Svaka ćelija u Evertagu — lokalna datoteka, datoteka u oblaku, mapa, unos u Nedavnima/Omiljenima, pa čak i povezani račun u oblaku — ima priložen kontekstni izbornik. To je najbrži način za djelovanje na jednoj stavci bez ulaska u način odabira, i prikazuje svaku relevantnu akciju za vrstu stavke.
+Svaka ćelija u Evertagu — lokalna datoteka, datoteka u oblaku, mapa, unos u odjeljku Nedavno/Favoriti, pa čak i povezani račun u oblaku — ima priložen kontekstni izbornik. To je najbrži način za djelovanje na jednoj stavci bez ulaska u način odabira, i prikazuje svaku relevantnu akciju za vrstu stavke.
 
 ### Kako ga otvoriti
 
@@ -69,14 +67,14 @@ Isti gesta funkcionira i na samoj naslovnoj traci mape u gornjem desnom kutu zas
 
 Točan popis ovisi o stavci, ali obično ćete vidjeti akcije poput ovih:
 
-- **Uredi audio oznake** — Otvorite datoteku u ugrađenom uređivaču oznaka.
-- **Dodaj u omiljene** — Zakačite datoteku ili mapu u karticu Omiljeni.
+- **Urediti audio oznake** — Otvorite datoteku u ugrađenom uređivaču oznaka.
+- **Dodati u favorite** — Zakačite datoteku ili mapu u karticu Favoriti.
 - **Preuzmi** — Dohvatite datoteku ili mapu iz oblaka za korištenje bez interneta; preuzimanja se pojavljuju u redu za prijenos.
-- **Prenesi** — Gurnite lokalnu datoteku ili mapu na povezanu uslugu oblaka.
+- **Prenijeti** — Gurnite lokalnu datoteku ili mapu na povezanu uslugu oblaka.
 - **Preimenuj / Premjesti / Kopiraj** — Upravljajte datotekom na njezinom izvornom prostoru za pohranu.
-- **Otvori u** — Izvezite datoteku u drugu aplikaciju putem sistemskog lista za dijeljenje.
+- **Otvoriti u** — Izvezite datoteku u drugu aplikaciju putem sistemskog lista za dijeljenje.
 - **Prikaži u Finderu** *(Mac i "Datoteke na ovom Macu")* — Otkrijte datoteku u Finderu.
-- **Izbriši** — Uklonite datoteku s njezine trenutne lokacije. Ova akcija je nepovratna.
+- **Izbrisati** — Uklonite datoteku s njezine trenutne lokacije. Ova akcija je nepovratna.
 
 Ako lista akcija prelazi zaslon, pomičite se unutar izbornika kako biste otkrili ostatak.
 

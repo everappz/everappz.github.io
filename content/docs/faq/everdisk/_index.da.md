@@ -44,21 +44,21 @@ Nej. Everdisk kræver ingen konto og ingen internetforbindelse. Det virker helt 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan begynder jeg at dele?" closed="true" %}}
-Åbn fanen **Deling**, tryk på **Hvad skal deles** og vælg dine filer, billeder og/eller musik, og tryk derefter på den store **Start**-knap. Sektionen **Sådan forbinder du** viser derefter de nøjagtige adresser, andre enheder bruger til at forbinde. Tryk på **Stop** for at tage alt offline igen.
+Åbn fanen **Deling**, tryk på **Hvad skal deles** og vælg dine filer, billeder og/eller musik, og tryk derefter på den store **Start**-knap. Sektionen **Sådan opretter du forbindelse** viser derefter de nøjagtige adresser, andre enheder bruger til at forbinde. Tryk på **Stop** for at tage alt offline igen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad kan jeg dele?" closed="true" %}}
 Tre slags indhold, i enhver kombination:<br><br>
 
 - **Filer og mapper** - appens Dokumenter-mappe (delt som standard), plus alle mapper eller enkelte filer, du tilføjer med **Tilføj mappe** og **Tilføj fil**.<br>
-- **Billeder og videoer** - hele dit Billeder-bibliotek med **Tillad adgang til hele Billeder-biblioteket**, eller kun udvalgte emner med **Tilføj billeder**.<br>
-- **Musik** - hele dit Musik-bibliotek med **Tillad adgang til hele Musik-biblioteket**, eller udvalgte sange med **Tilføj numre**.<br><br>
+- **Billeder og videoer** - hele dit Billeder-bibliotek med **Tillad adgang til hele billedbiblioteket**, eller kun udvalgte emner med **Tilføj billeder**.<br>
+- **Musik** - hele dit Musik-bibliotek med **Tillad adgang til hele musikbiblioteket**, eller udvalgte sange med **Tilføj numre**.<br><br>
 
 Du skal vælge mindst én ting, før deling kan starte. Beskyttede (DRM) og kun-i-skyen-numre kan ikke deles.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan deler jeg billeder med min computer?" closed="true" %}}
-1. På skærmen **Deling** åbner du **Hvad skal deles → Billeder og videoer** og slår **Tillad adgang til hele Billeder-biblioteket** til (eller tilføjer bestemte billeder).<br>
+1. På skærmen **Deling** åbner du **Hvad skal deles → Billeder og videoer** og slår **Tillad adgang til hele billedbiblioteket** til (eller tilføjer bestemte billeder).<br>
 2. Tryk på **Start**.<br>
 3. På computeren åbner du enten **Browser**-adressen i enhver webbrowser og downloader, eller forbinder til **Computer (WebDAV)**-adressen fra Finder (Mac) eller Stifinder (Windows) og trækker billederne over.<br><br>
 
@@ -75,11 +75,11 @@ Hvis et ældre TV ikke kan afspille en video, kan du sænke kvaliteten under **I
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan lytter jeg til min musik?" closed="true" %}}
-Slå **Tillad adgang til hele Musik-biblioteket** til (eller tilføj numre) under **Hvad skal deles**, og tryk derefter på **Start**. Du kan så afspille din musik fra en anden enheds webbrowser (der er en indbygget afspiller med kø, bland og gentag), fra et DLNA-TV eller i Everdisk selv ved hjælp af **Dokumenter → Musik**-tilstanden. Musik deles altid i sin originale kvalitet.
+Slå **Tillad adgang til hele musikbiblioteket** til (eller tilføj numre) under **Hvad skal deles**, og tryk derefter på **Start**. Du kan så afspille din musik fra en anden enheds webbrowser (der er en indbygget afspiller med kø, bland og gentag), fra et DLNA-TV eller i Everdisk selv ved hjælp af **Dokumenter → Musik**-tilstanden. Musik deles altid i sin originale kvalitet.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser jeg film inde i Everdisk?" closed="true" %}}
-Tryk på en hvilken som helst video - i dine Dokumenter, en tilknyttet mappe eller en server på fanen Enheder - og den afspilles i **fuld skærm** med den indbyggede systemafspiller, med standardknapper inklusive **AirPlay**, **Picture in Picture** og **afspilningshastighed**. Lyd afspilles i en **miniafspiller**, der bliver nederst i appen med kø, bland og gentag.
+Tryk på en hvilken som helst video - i dine Dokumenter, en tilknyttet mappe eller en server på fanen Enheder - og den afspilles i **fuld skærm** med den indbyggede systemafspiller, med standardknapper inklusive **AirPlay**, **Billede-i-billede** og **afspilningshastighed**. Lyd afspilles i en **miniafspiller**, der bliver nederst i appen med kø, bland og gentag.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan åbner jeg mine filer i en webbrowser?" closed="true" %}}
@@ -140,7 +140,7 @@ Nej. Kabelforbindelsen virker kun med en **Mac**. Windows-pc'er og Android-enhed
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor skal jeg holde appen åben, mens jeg deler?" closed="true" %}}
-Din iPhone eller iPad er serveren, og iOS lader ikke apps holde en netværksserver kørende i baggrunden. Så deling virker kun, mens Everdisk er **åben på skærmen**. Ved lange overførsler bør du holde appen i forgrunden, slutte til strøm og indstille **Autolås** til **Aldrig** i iOS-indstillingerne. Du kan også slå **Underret før frakobling** til, så Everdisk minder dig om det, før systemet sætter den på pause.
+Din iPhone eller iPad er serveren, og iOS lader ikke apps holde en netværksserver kørende i baggrunden. Så deling virker kun, mens Everdisk er **åben på skærmen**. Ved lange overførsler bør du holde appen i forgrunden, slutte til strøm og indstille **Autolås** til **Aldrig** i iOS-indstillingerne. Du kan også slå **Giv besked før afbrydelse** til, så Everdisk minder dig om det, før systemet sætter den på pause.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er hurtigst - Wi-Fi eller kablet?" closed="true" %}}
@@ -170,11 +170,11 @@ Ja. Kontakten **Filredigering** under **Indstillinger → Deling → Adgang** st
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan blokerer jeg en enhed, jeg ikke genkender?" closed="true" %}}
-På skærmen **Deling** finder du enheden under **Hvem er forbundet**, trykker på dens knap for flere handlinger og vælger **Blokér denne enhed**. Administrer blokerede enheder under **Indstillinger → Deling → Adgang → Blokerede enheder**, hvor du kan fjerne blokeringen af én eller **Fjern blokering af alle**.
+På skærmen **Deling** finder du enheden under **Hvem er tilsluttet**, trykker på dens knap for flere handlinger og vælger **Bloker denne enhed**. Administrer blokerede enheder under **Indstillinger → Deling → Adgang → Blokerede enheder**, hvor du kan fjerne blokeringen af én eller **Ophæv blokering af alle enheder**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvis nogen sletter en delt fil, er den så væk for altid?" closed="true" %}}
-Ikke som standard. Slettede filer ryger i en papirkurv, hvorfra de kan gendannes, så du kan få dem tilbage. Hvis du foretrækker øjeblikkelig sletning uden gendannelse, kan du slå **Slet filer permanent** til under **Indstillinger → Filhåndtering → Sletning af filer**.
+Ikke som standard. Slettede filer ryger i en papirkurv, hvorfra de kan gendannes, så du kan få dem tilbage. Hvis du foretrækker øjeblikkelig sletning uden gendannelse, kan du slå **Slet filer permanent** til under **Indstillinger → Filhåndtering → Sletter filer**.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Everdisk privat og sikker?" closed="true" %}}
@@ -216,7 +216,7 @@ På fanen **Dokumenter** åbner du menuen for flere handlinger (•••) og v�
 {{% ls-details title="Hvilke PDF-værktøjer indeholder Everdisk?" closed="true" %}}
 Everdisk har en indbygget **PDF-værktøjer**-samling. Åbn en hvilken som helst PDF's **•••**-menu (eller dens Info-skærm) på fanen **Dokumenter** og tryk på **PDF-værktøjer**. Den er inddelt i tre områder:<br><br>
 
-**Optimér**<br>
+**Optimer**<br>
 - **Komprimér** - gør en PDF mindre. Du ser den aktuelle størrelse og en anslået resultatstørrelse for hver mulighed, før du gemmer.<br>
 - **Tekstgenkendelse (OCR)** - gør en scannet PDF til en **søgbar PDF**, eller eksporter blot teksten til en **.txt**-fil.<br>
 - **Fladgør** - brænd annoteringer og formularindtastninger ind på siden, så de ikke længere kan redigeres.<br><br>
@@ -235,7 +235,7 @@ PDF-værktøjer er inkluderet gratis. Hvis en PDF er adgangskodebeskyttet, beder
 Åbn PDF'ens **•••**-menu → **PDF-værktøjer** → **Komprimér**. Everdisk viser den aktuelle filstørrelse og en anslået størrelse for hver mulighed:<br><br>
 
 - **Standard** holder teksten valgbar og genkomprimerer kun billederne.<br>
-- **Høj**, **Medium**, **Lille** og **Mindst** gengiver siderne som billeder i en lavere opløsning - bedst til scanninger og fotos, men teksten er ikke længere valgbar.<br><br>
+- **Høj**, **Mellem**, **Lille** og **Mindst** gengiver siderne som billeder i en lavere opløsning - bedst til scanninger og fotos, men teksten er ikke længere valgbar.<br><br>
 
 Tryk på den mulighed, du ønsker, og Everdisk gemmer den mindre PDF.
 {{% /ls-details %}}
@@ -257,7 +257,7 @@ Hvis du vil gøre disse markeringer permanente, så de ikke kan redigeres senere
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg tilknytte en mappe, der er et andet sted på min enhed?" closed="true" %}}
-Ja. På fanen **Dokumenter** åbner du •••-menuen og vælger **Tilknyt mappe**, og derefter vælger du en hvilken som helst mappe på din enhed. Den vises øverst med en **Tilknyttet**-etiket og kan deles over netværket som enhver anden mappe. Brug **Frakobl** fra dens Info for at fjerne tilknytningen - mappen og filerne bliver på din enhed.
+Ja. På fanen **Dokumenter** åbner du •••-menuen og vælger **Tilslut mappe**, og derefter vælger du en hvilken som helst mappe på din enhed. Den vises øverst med en **Forbundet**-etiket og kan deles over netværket som enhver anden mappe. Brug **Frakobl mappe** fra dens menu for flere handlinger (•••) for at fjerne tilknytningen - mappen og filerne bliver på din enhed.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan folk uploade filer tilbage til min enhed?" closed="true" %}}
@@ -288,7 +288,7 @@ Standarderne er **HTTP 80**, **WebDAV 8080**, **SMB 4455** og **FTP 2121** (DLNA
 {{% ls-details title="Er Everdisk gratis, og hvad tilføjer Premium?" closed="true" %}}
 Everdisk er en **gratis** download. Du kan køre alle fem servere, beskytte adgangen med en adgangskode, dele hele dit Billeder- og Musik-bibliotek, bruge filhåndteringen, scanne til PDF og forbinde til andre servere. Gratis-versionen deler op til **5 mapper** og gemmer op til **10 serverforbindelser**.<br><br>
 
-Et engangskøb af **Premium Lifetime** (ikke et abonnement) tilføjer: **Ubegrænsede mapper**, **Ubegrænsede forbindelser**, **Billed- &amp; videokonvertering** (anden kvalitet end Original), **SMB-kryptering** (SMB3/AES), **Brugerdefinerede porte**, **Automatisk start af deling** og **Tilpasning af enhed**.
+Et engangskøb af **Premium Lifetime** (ikke et abonnement) tilføjer: **Ubegrænsede mapper**, **Ubegrænsede forbindelser**, **Konvertering af billeder og video** (anden kvalitet end Original), **Avanceret serverkonfiguration** (brugerdefinerede porte og SMB3/AES-kryptering), **Start deling automatisk** og **Tilpasning af enhed**.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Premium et abonnement? Virker det på mine andre enheder?" closed="true" %}}

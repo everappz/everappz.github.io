@@ -1,6 +1,6 @@
 ---
-title: "So zeigen Sie eingebettete Songtexte, Kommentare und LRC-Dateien für Musik auf Ihrem iPhone oder Mac an"
-description: "Erfahren Sie, wie Sie eingebettete Songtexte, Kommentare und synchronisierte LRC-Dateien für Ihre Songs mit der Evermusic-App auf iPhone oder Mac anzeigen können."
+title: "So zeigst du eingebettete Songtexte, Kommentare und LRC-Dateien für Musik auf deinem iPhone oder Mac an"
+description: "Erfahre, wie du eingebettete Songtexte, Kommentare und synchronisierte LRC-Dateien für deine Songs mit der Evermusic-App auf iPhone oder Mac anzeigen kannst."
 date: 2024-07-28
 readingTime: 2
 tags: ["Audio", "iPhone", "MP3", "Songtexte", "LRC", "eingebettet", "anzeigen", "Anzeige"]
@@ -10,25 +10,25 @@ keywords: ["eingebettete Songtexte iPhone anzeigen", "Evermusic Songtexte anzeig
 {{< ls-author-byline >}}
 
 
-**Zusammenfassung:** Evermusic für iPhone und Mac zeigt eingebettete Songtexte, Kommentar-Tags und externe .lrc-Dateien für jeden Audiotitel an. Öffnen Sie den Player, tippen Sie auf Weitere Aktionen und wählen Sie dann Kommentare, um Songtexte in drei Modi anzuzeigen: Kommentare, Eingebettete Songtexte und LRC-Datei.
+**Zusammenfassung:** Evermusic für iPhone und Mac zeigt eingebettete Songtexte, Kommentar-Tags und externe .lrc-Dateien für jeden Audiotitel an. Öffne den Player, tippe auf Weitere Aktionen und wähle dann Liedtexte, um Songtexte in drei Modi anzuzeigen: Kommentare, Eingebettete Songtexte und LRC-Datei.
 
-Entdecken Sie, wie Sie eingebettete Songtexte für Ihre Musik auf Ihrem iPhone oder Mac mit der **Evermusic**-App einfach anzeigen können. Ob Text, Songtexte, Kommentare oder LRC-Dateien – dieser Leitfaden zeigt Ihnen Schritt für Schritt, wie Sie auf Ihre Songtexte zugreifen und sie nahtlos genießen können.
+Entdecke, wie du eingebettete Songtexte für deine Musik auf deinem iPhone oder Mac mit der **Evermusic**-App einfach anzeigen kannst. Ob Text, Songtexte, Kommentare oder LRC-Dateien – dieser Leitfaden zeigt dir Schritt für Schritt, wie du auf deine Songtexte zugreifen und sie nahtlos genießen kannst.
 
 ## Songtexte und Kommentare in Evermusic anzeigen
 
-1. Beginnen Sie mit der Wiedergabe einer Audiodatei, indem Sie darauf tippen.  
+1. Beginne mit der Wiedergabe einer Audiodatei, indem du darauf tippst.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d2c304fccf1147c5aa25c6c739588d79~mv2.png" width="400" >}}
 
-2. Öffnen Sie den Vollbild-Audio-Player.  
+2. Öffne den Vollbild-Audio-Player.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_8d67c59984f2433d869fe9b8bb56c7be~mv2.png" width="400" >}}
 
-3. Tippen Sie auf die Schaltfläche **Weitere Aktionen** in der oberen rechten Ecke.  
+3. Tippe auf die Schaltfläche **Weitere Aktionen** in der oberen rechten Ecke.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Wählen Sie den Menüpunkt **Kommentare**.  
+4. Wähle den Menüpunkt **Liedtexte**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Auf dem Bildschirm **Titel-Kommentare** wischen Sie, um zwischen drei Anzeigemodi zu wechseln:
+5. Wische auf dem Bildschirm **Liedtexte**, um zwischen drei Anzeigemodi zu wechseln:
    - **Kommentare**
    - **Eingebettete Songtexte**
    - **LRC-Datei**
@@ -38,38 +38,38 @@ Entdecken Sie, wie Sie eingebettete Songtexte für Ihre Musik auf Ihrem iPhone o
 ## Die Anzeigemodi verstehen
 
 - **Kommentare-Modus**:  
-  Zeigt den Inhalt aus dem `COMMENT`-Feld Ihrer Audiodatei an.
+  Zeigt den Inhalt aus dem `COMMENT`-Feld deiner Audiodatei an.
 
 - **Songtexte-Modus**:  
-  Zeigt eingebettete Songtexte aus Tags an. Zeitgesteuerter Text im LRC-Format wird hier unterstützt. Um Songtexte zu bearbeiten, verwenden Sie einen Tag-Editor wie **Evertag**. Sie können LRC-Inhalte auch auf Websites wie *Lyricsify* finden, in Ihre Tag-Felder kopieren und auf diesem Bildschirm anzeigen.
+  Zeigt eingebettete Songtexte aus Tags an. Zeitgesteuerter Text im LRC-Format wird hier unterstützt. Um Songtexte zu bearbeiten, verwende einen Tag-Editor wie **Evertag**. Du kannst LRC-Inhalte auch auf Websites wie *Lyricsify* finden, in deine Tag-Felder kopieren und auf diesem Bildschirm anzeigen.
 
 - **LRC-Datei-Modus**:  
-  Anstatt die Audiodatei zu taggen, platzieren Sie eine `.lrc`-Datei mit dem **gleichen Dateinamen** im selben Ordner wie die Audiodatei. Die App erkennt und zeigt sie automatisch auf diesem Bildschirm an.
+  Anstatt die Audiodatei zu taggen, platziere eine `.lrc`-Datei mit dem **gleichen Dateinamen** im selben Ordner wie die Audiodatei. Die App erkennt und zeigt sie automatisch auf diesem Bildschirm an.
 
 ## Schnellzugriff auf Kommentare vom Audio-Player aktivieren
 
-Sie können zwischen den Ansichten **Artwork**, **Warteschlange** und **Kommentare** mit dem Ansichtsumschalter auf dem Audio-Player-Bildschirm wechseln.
+Du kannst zwischen den Ansichten **Artwork**, **Warteschlange** und **Liedtexte** mit dem Ansichtsumschalter auf dem Audio-Player-Bildschirm wechseln.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
-1. Gehen Sie zu **Einstellungen > Audio-Player > Personalisierung**
-2. Scrollen Sie zu **Schaltflächen auf dem Hauptbildschirm**
-3. Aktivieren Sie den Menüpunkt **Kommentare**
+1. Gehe zu **Einstellungen > Audioplayer > Personalisierung**
+2. Scrolle zu **Aktionen auf dem Hauptbildschirm**
+3. Aktiviere den Menüpunkt **Liedtexte**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Kehren Sie zum Hauptplayer zurück und tippen Sie mehrmals auf die **Audio-Warteschlangen-Schaltfläche**, um die Ansichten zu durchlaufen und den **Kommentare**-Bildschirm zu erreichen.
+Kehre zum Hauptplayer zurück und tippe mehrmals auf die **Audio-Warteschlangen-Schaltfläche**, um die Ansichten zu durchlaufen und den **Liedtexte**-Bildschirm zu erreichen.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
 ## Fazit
 
-Das Anzeigen von eingebetteten Songtexten, Kommentaren oder synchronisierten `.lrc`-Dateien in **Evermusic** ist mühelos. Ob Sie Tags bearbeiten oder externe Songtextdateien verwenden, die App macht es bequem, die Metadaten und Songtexte Ihrer Musik zu erkunden. Für verbesserte Kontrolle vergessen Sie nicht, die **Schnelle Kommentaransicht** für schnelleren Zugriff während des Hörens zu aktivieren.
+Das Anzeigen von eingebetteten Songtexten, Kommentaren oder synchronisierten `.lrc`-Dateien in **Evermusic** ist mühelos. Ob du Tags bearbeitest oder externe Songtextdateien verwendest, die App macht es bequem, die Metadaten und Songtexte deiner Musik zu erkunden. Für verbesserte Kontrolle vergiss nicht, die **Schnelle Kommentaransicht** für schnelleren Zugriff während des Hörens zu aktivieren.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Wie zeige ich eingebettete Songtexte auf meinem iPhone an?" closed="true" %}}
-Öffnen Sie Evermusic, spielen Sie einen Song ab, tippen Sie im Vollbild-Player auf Weitere Aktionen und wählen Sie Kommentare. Wischen Sie zur Registerkarte Eingebettete Songtexte, um die in den Tags der Audiodatei gespeicherten Songtexte zu sehen.
+Öffne Evermusic, spiele einen Song ab, tippe im Vollbild-Player auf Weitere Aktionen und wähle Liedtexte. Wische zur Registerkarte Eingebettete Songtexte, um die in den Tags der Audiodatei gespeicherten Songtexte zu sehen.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist eine LRC-Datei und wie funktioniert sie?" closed="true" %}}
@@ -77,7 +77,7 @@ Eine LRC-Datei ist eine Textdatei mit zeitgestempelten Songtexten. Wenn sie im s
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Songtexte zu meinen Musikdateien auf dem iPhone hinzufügen?" closed="true" %}}
-Ja. Verwenden Sie die Evertag-App, um ID3-Tags zu bearbeiten und eingebettete Songtexte direkt auf Ihrem iPhone hinzuzufügen oder zu aktualisieren. Sie können zeitgesteuerten Text im LRC-Format für synchronisierte Songtexte einfügen.
+Ja. Verwende die Evertag-App, um ID3-Tags zu bearbeiten und eingebettete Songtexte direkt auf deinem iPhone hinzuzufügen oder zu aktualisieren. Du kannst zeitgesteuerten Text im LRC-Format für synchronisierte Songtexte einfügen.
 {{% /ls-details %}}
 
 {{% ls-details title="Unterstützt Evermusic synchronisierte (zeitgesteuerte) Songtexte?" closed="true" %}}

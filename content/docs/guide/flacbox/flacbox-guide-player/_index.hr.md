@@ -1,5 +1,5 @@
 ---
-title: "Audio player"
+title: "Audio reproduktor"
 date: 2020-02-01
 description: "Naučite kako koristiti Flacbox audio player na iPhoneu, iPadu i Macu. Kontrolirajte reprodukciju, upravljajte redovima čekanja, konfigurirajte FFmpeg / sistemski audio motor, promijenite frekvenciju uzorkovanja, korekciju visine tona, trajanje IO međuspremnika, ekvilajzer, audio zabilješke, AirPlay 2, Google Cast, CarPlay, widgete i tipkovničke prečace za Mac."
 keywords: [
@@ -36,16 +36,16 @@ To pokriva gotovo sve moderne formaty s gubitkom i bez gubitka koje vjerojatno i
 
 ## Kontrole reprodukcije
 
-Pri dnu zaslona playera vidjet ćete gumbe za Reprodukciju, Pauzu, Sljedeći zapis i Prethodni zapis. Postoje i opcionalni gumbi Sljedećih 30 sek i Prethodnih 30 sek koje možete omogućiti u postavkama aplikacije (praktično za audioknjige). Možete brzo premotati naprijed ili unatrag zadržavanjem gumba Sljedeći / Prethodni. Za skok na određeni dio zapisa, povucite klizač reprodukcije.
+Pri dnu zaslona playera vidjet ćete gumbe za Reprodukciju, Pauzu, Sljedeći zapis i Prethodni zapis. Postoje i opcionalni gumbi Preskočiti vrijeme unaprijed i Preskočiti vrijeme unatrag koje možete omogućiti u postavkama aplikacije (praktično za audioknjige). Možete brzo premotati naprijed ili unatrag zadržavanjem gumba Sljedeći / Prethodni. Za skok na određeni dio zapisa, povucite klizač reprodukcije.
 
 ## Ponavljanje i nasumično
 
 Tapnite gumb za ponavljanje za prolazak kroz načine ponavljanja:
 
-- **Ponovi sve** — ponavlja sve zapise u redu čekanja.
-- **Ponovi jedan** — ponavlja samo trenutni zapis.
-- **Zaustavi ponavljanje** — pauzira kada trenutni zapis završi.
-- **Bez ponavljanja** — reproducira red čekanja jednom bez ponavljanja.
+- **Ponoviti: Sve** — ponavlja sve zapise u redu čekanja.
+- **Ponoviti: Jedan** — ponavlja samo trenutni zapis.
+- **Ponoviti: Zaustaviti** — pauzira kada trenutni zapis završi.
+- **Ponoviti: Deaktivirano** — reproducira red čekanja jednom bez ponavljanja.
 
 Koristite gumb **Nasumično** za nasumičan redoslijed zapisa u redu čekanja.
 
@@ -63,7 +63,7 @@ Za AirPlay, potražite gumb **AirPlay** pri dnu playera. Tapnite ga i odaberite 
 
 ## Audio ekvilajzer
 
-Flacbox uključuje **10-pojasni ekvilajzer** s iPod-style presetsima. Tapnite Ekvilajzer na prikazu glasnoće, zatim ga uključite u gornjem desnom kutu. Možete koristiti presetse poput Acoustic i Bass Booster, ili prilagoditi svaki frekvencijski pojas klizačima. Napravite vlastite presetse, spremite ih pod bilo kojim nazivom i pojačajte ukupnu glasnoću predpojačalom. Imamo detaljnije upute o tome kako koristiti audio ekvilajzer [ovdje](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox uključuje **10-pojasni ekvilajzer** s iPod-style presetsima. Tapnite Ekvilizator zvuka na prikazu glasnoće, zatim ga uključite u gornjem desnom kutu. Možete koristiti presetse poput Acoustic i Bass Booster, ili prilagoditi svaki frekvencijski pojas klizačima. Napravite vlastite presetse, spremite ih pod bilo kojim nazivom i pojačajte ukupnu glasnoću predpojačalom. Imamo detaljnije upute o tome kako koristiti audio ekvilajzer [ovdje](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ekvilajzer audio playera u Flacboxu" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -73,9 +73,9 @@ Flacbox uključuje **10-pojasni ekvilajzer** s iPod-style presetsima. Tapnite Ek
 
 Za neke stilove playera postoji namjenska alatna traka na vrhu playera na cijelom zaslonu. Ova alatna traka sadrži tri korisna gumba:
 
-- **Pretraži** — brzo pronađite određeni zapis u redu čekanja playera.
-- **Kontrola brzine reprodukcije** — podesite brzinu reprodukcije od 0,02× do 3,00×. Savršeno za audioknjige, podcastove i predavanja. Tapnite Normalno za povratak na zadanu brzinu.
-- **Audio zabilješke** — stvarajte više zabilješki po zapisu. Imamo potpune upute o tome kako koristiti zabilješke [ovdje](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Pretražiti** — brzo pronađite određeni zapis u redu čekanja playera.
+- **Brzina** — podesite brzinu reprodukcije od 0,02× do 3,00×. Savršeno za audioknjige, podcastove i predavanja. Tapnite Normalno za povratak na zadanu brzinu.
+- **Oznake** — stvarajte više zabilješki po zapisu. Imamo potpune upute o tome kako koristiti zabilješke [ovdje](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Red čekanja playera
 
@@ -90,10 +90,10 @@ Za pregled reda čekanja playera, tapnite gumb reda čekanja na desnoj strani tr
 Za pregled komentara zapisa i ugrađenih tekstova, kao i LRC datoteka, slijedite ove korake:
 
 1. Otvorite **Postavke**.
-2. Idite na **Audio player**.
+2. Idite na **Audio reproduktor**.
 3. Odaberite **Personalizacija**.
-4. Tapnite **Gumbi na glavnom zaslonu**.
-5. Omogućite **Komentari**.
+4. Tapnite **Radnje na glavnom zaslonu**.
+5. Omogućite **Tekst pjesme**.
 
 Nakon toga, tapnite gumb reda čekanja playera pri dnu zaslona nekoliko puta za prebacivanje iz prikaza omota / reda čekanja na prikaz komentara. Na zaslonu Komentara, povucite desno za prebacivanje između **Komentara**, **Ugrađenih tekstova** i **LRC datoteke**. Potpune upute dostupne su [ovdje](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -105,18 +105,18 @@ Nakon toga, tapnite gumb reda čekanja playera pri dnu zaslona nekoliko puta za 
 
 Svaka pjesma u redu čekanja audio playera ima izbornik s više radnji, kojima se pristupa tapnutjem na gumb s tri točkice pokraj naslova pjesme.
 
-- **Pusti sljedeće** — dodaje pjesmu na vrh reda čekanja playera.
-- **Dodaj u popis pjesama** — uključuje pjesmu u popis pjesama, s opcijom stvaranja novog.
-- **Dodaj u omiljene** — označava pjesmu kao omiljenu za brzi pristup.
-- **Preuzmi** — sprema pjesmu u lokalne datoteke, pojavljujući se na kartici **Lokalne datoteke** i u odjeljku **Offline glazba**.
-- **Uredi audio oznake** — otvara ugrađeni editor audio oznaka za ispravljanje nedostajućih metapodataka, modificirajući pjesmu na vašem serveru.
-- **Prikaži u mapi** — otkriva mapu u kojoj je pohranjena audio datoteka.
+- **Reproducirati sljedeće** — dodaje pjesmu na vrh reda čekanja playera.
+- **Dodati na popis za reprodukciju** — uključuje pjesmu u popis pjesama, s opcijom stvaranja novog.
+- **Dodati u favorite** — označava pjesmu kao omiljenu za brzi pristup.
+- **Preuzeti** — sprema pjesmu u lokalne datoteke, pojavljujući se na kartici **Lokalne datoteke** i u odjeljku **Datoteke u ovoj aplikaciji**.
+- **Urediti audio oznake** — otvara ugrađeni editor audio oznaka za ispravljanje nedostajućih metapodataka, modificirajući pjesmu na vašem serveru.
+- **Prikazati u mapi** — otkriva mapu u kojoj je pohranjena audio datoteka.
 - **Prikaži u Finderu** — za datoteke uvezene s Maca, ovo otkriva mapu u kojoj se audio datoteka nalazi na Macu.
-- **Otvori u** — izvozi audio datoteku u drugu aplikaciju.
-- **Izbriši iz reda čekanja** — uklanja odabranu pjesmu iz reda čekanja audio playera.
-- **Izbriši iz cloud usluge** — briše pjesmu i iz glazbene biblioteke i iz cloud pohrane. **Ova radnja je nepovratna.**
-- **Izbriši iz lokalnih datoteka** — briše pjesmu i iz glazbene biblioteke i iz lokalne pohrane. **Ova radnja je nepovratna.**
-- **Izbriši iz glazbene biblioteke** — briše pjesmu iz glazbene biblioteke, dok datoteka ostaje u pohrani.
+- **Otvoriti u** — izvozi audio datoteku u drugu aplikaciju.
+- **Izbrisati iz reda za reprodukciju** — uklanja odabranu pjesmu iz reda čekanja audio playera.
+- **Izbrisati iz pohrane u oblaku** — briše pjesmu i iz glazbene biblioteke i iz cloud pohrane. **Ova radnja je nepovratna.**
+- **Izbrisati iz lokalnih datoteka** — briše pjesmu i iz glazbene biblioteke i iz lokalne pohrane. **Ova radnja je nepovratna.**
+- **Izbrisati iz biblioteke** — briše pjesmu iz glazbene biblioteke, dok datoteka ostaje u pohrani.
 
 Iste opcije dostupne su za trenutno puštanu stavku u redu čekanja audio playera, kojima možete pristupiti tapnutjem na ikonu **Više radnji** pokraj naslova zapisa.
 
@@ -128,15 +128,15 @@ Iste opcije dostupne su za trenutno puštanu stavku u redu čekanja audio player
 
 Tapnite gumb **Više radnji** "..." na lijevoj strani naslova trenutno puštane pjesme za prikaz dodatnih radnji.
 
-- **Nastavi reprodukciju** — nastavite od mjesta gdje ste stali, uključujući red čekanja i poziciju medija. Posebno korisno za audioknjige. Aktivira se u postavkama aplikacije.
-- **Pretraži** — brzo pronađite određeni zapis u redu čekanja audio playera.
-- **Zabilješke** — pregledajte popis stvorenih audio zabilješki.
-- **Komentari** — pregledajte komentare zapisa i ugrađene tekstove, kao i LRC datoteke. Potpune upute [ovdje](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Nastaviti reprodukciju** — nastavite od mjesta gdje ste stali, uključujući red čekanja i poziciju medija. Posebno korisno za audioknjige. Aktivira se u postavkama aplikacije.
+- **Pretražiti** — brzo pronađite određeni zapis u redu čekanja audio playera.
+- **Oznake** — pregledajte popis stvorenih audio zabilješki.
+- **Tekst pjesme** — pregledajte komentare zapisa i ugrađene tekstove, kao i LRC datoteke. Potpune upute [ovdje](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Brzina** — podesite brzinu reprodukcije prema vašem ukusu.
-- **Nedavne** — pristupite popisu nedavno puštenih pjesama.
-- **Omiljeni** — pogledajte vašu kolekciju omiljenih pjesama.
-- **Audio ekvilajzer** — aktivirajte audio ekvilajzer.
-- **Tajmer spavanja** — postavite tajmer za zaustavljanje reprodukcije nakon određenog intervala. Odlično za trenutke kada se želite odmići uz glazbu.
+- **Nedavno** — pristupite popisu nedavno puštenih pjesama.
+- **Favoriti** — pogledajte vašu kolekciju omiljenih pjesama.
+- **Ekvilizator zvuka** — aktivirajte audio ekvilajzer.
+- **Timer za spavanje** — postavite tajmer za zaustavljanje reprodukcije nakon određenog intervala. Odlično za trenutke kada se želite odmići uz glazbu.
 - **Spremi red čekanja u popis pjesama** — spremite trenutni red čekanja audio playera kao novi popis pjesama.
 - **Izbriši red čekanja** — obrišite red čekanja playera i zaustavite reprodukciju.
 - **Postavke** — pristupite postavkama audio playera.
@@ -154,9 +154,9 @@ Za stvaranje nove zabilješke:
 
 - Počnite reproducirati željenu pjesmu.
 - Otvorite zaslon playera.
-- Tapnite gumb **Zabilješke** na alatnoj traci načina rada playera.
+- Tapnite gumb **Oznake** na alatnoj traci načina rada playera.
 - Odaberite **Dodaj zabilješku**.
-- Odaberite vrijeme zabilješke i tapnite **Završeno** u gornjem desnom kutu.
+- Odaberite vrijeme zabilješke i tapnite **Gotovo** u gornjem desnom kutu.
 
 Uređivanje zabilješki za trenutni zapis je lako: tapnite Uredi u gornjem desnom kutu za ulazak u način uređivanja. U ovom načinu rada možete prerasporediti zabilješke, brisati ih, prilagoditi vrijeme zabilješke i promijeniti naslove zabilješki. Detaljnije upute za audio zabilješke dostupne su [ovdje](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
@@ -164,13 +164,13 @@ Uređivanje zabilješki za trenutni zapis je lako: tapnite Uredi u gornjem desno
   {{< ls-card title="" subtitle="Zaslon audio zabilješki u Flacboxu" image="/docs/guide/flacbox/img/audio-bookmarks.webp" >}}
 {{< /cards >}}
 
-## Nedavne i omiljene
+## Nedavno i Favoriti
 
-Na zaslonu playera, tapnite tri točkice za pristup Nedavnima i Omiljenima. U oba odjeljka možete pretraživati pjesme, pustiti sve, reproducirati sve nasumično, izvesti popis i obrisati popis. Imamo detaljne upute o tome kako izvesti popise pjesama [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+Na zaslonu playera, tapnite tri točkice za pristup odjeljcima Nedavno i Favoriti. U oba odjeljka možete pretraživati pjesme, pustiti sve, reproducirati sve nasumično, izvesti popis i obrisati popis. Imamo detaljne upute o tome kako izvesti popise pjesama [ovdje](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ## Apple CarPlay (iPhone)
 
-Spojite iPhone na auto putem USB-a ili bežičnog Apple CarPlaya i Flacbox se pojavljuje na početnom zaslonu CarPlaya, spreman za sigurno puštanje glazbe tijekom vožnje. CarPlay sučelje uključuje namjenske kartice za Biblioteku, Povezivanja, Lokalne datoteke i Postavke, s kontrolama reprodukcije, nasumičnim odabirom, ponavljanjem, upravljanjem redom čekanja i audio ekvilajzerom, sve bez uzimanja telefona. Dalje konfigurirajte CarPlay iskustvo u Postavke → CarPlay — opcije sortiranja, paginacija, boja gradijenta ikona izbornika, učitavaju li se slike i opcija automatskog pauziranja reprodukcije pri spajanju CarPlaya.
+Spojite iPhone na auto putem USB-a ili bežičnog Apple CarPlaya i Flacbox se pojavljuje na početnom zaslonu CarPlaya, spreman za sigurno puštanje glazbe tijekom vožnje. CarPlay sučelje uključuje namjenske kartice za Biblioteku, Veze, Lokalne datoteke i Postavke, s kontrolama reprodukcije, nasumičnim odabirom, ponavljanjem, upravljanjem redom čekanja i audio ekvilajzerom, sve bez uzimanja telefona. Dalje konfigurirajte CarPlay iskustvo u Postavke → CarPlay — opcije sortiranja, paginacija, shema boja, učitavaju li se slike i opcija automatskog pauziranja reprodukcije pri spajanju CarPlaya.
 
 [Pročitajte potpuni CarPlay vodič](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox podržava iOS widgete početnog zaslona i zaslona zaključavanja kako bi
 
 ## Prozor mini playera (isključivo za Mac)
 
-Korisnici Maca mogu koristiti kompaktan, uvijek na vrhu mini player. Premjestite kursor na donji desni rub prozora Flacboxa, smanjite ga na najmanju veličinu i tapnite gumb skupljanja. Zadržite ga iznad svakog drugog prozora odabirom Prozor → Prikaži prozor uvijek na vrhu u traci izbornika — savršeno za vidljivost kontrola glazbe dok radite u drugoj aplikaciji.
+Korisnici Maca mogu koristiti kompaktan, uvijek na vrhu mini player. Premjestite kursor na donji desni rub prozora Flacboxa, smanjite ga na najmanju veličinu i tapnite gumb skupljanja. Zadržite ga iznad svakog drugog prozora odabirom Prozor → Prikazati prozore uvijek na vrhu u traci izbornika — savršeno za vidljivost kontrola glazbe dok radite u drugoj aplikaciji.
 
 ## Tipkovnički prečaci (isključivo za Mac)
 
@@ -198,34 +198,35 @@ Za pristup postavkama, tapnite gumb Više na zaslonu playera i odaberite Postavk
 
 Ove postavke pokrivaju temeljne aspekte audio playera, uključujući red čekanja za reprodukciju, audio izlaz i spremanje stanja playera.
 
-- **Način ponavljanja** — odaberite kako se audio player ponaša kada zapis završi:
-  - **Ponovi sve** — reproducira sve zapise u redu čekanja iznova.
-  - **Ponovi jedan** — ponavlja samo trenutni zapis.
-  - **Zaustavi ponavljanje** — pauzira reprodukciju kada trenutni zapis završi.
-  - **Bez ponavljanja** — dopušta redu čekanja da se reproducira jednom bez ponavljanja.
-- **Način nasumičnog odabira** — nasumičan redoslijed zapisa u redu čekanja. Možete ga postaviti na **Isključi nasumično** ili **Uključi nasumično**.
-- **Audio kodek** — odaberite audio motor za reprodukciju:
-  - **Sistemski kodek + FFmpeg** — daje prednost sistemskom audio kodeku gdje je moguće, poboljšavajući kompatibilnost i stabilnost. Korekcija visine tona i prilagodbe frekvencije uzorkovanja audio izlaza mogu biti ograničene u ovom načinu rada.
-  - **FFmpeg** — forsira FFmpeg kodek za sve audio datoteke, dopuštajući podešavanje korekcije visine tona i frekvencije uzorkovanja audio izlaza.
-- **Frekvencija uzorkovanja audio izlaza** — podesite frekvenciju uzorkovanja audio izlaza za optimizaciju kvalitete zvuka, posebno korisno s vanjskim DAC-om. Dostupne vrijednosti: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** i **96 kHz**.
+- **Ponoviti** — odaberite kako se audio player ponaša kada zapis završi:
+  - **Sve** — reproducira sve zapise u redu čekanja iznova.
+  - **Jedan** — ponavlja samo trenutni zapis.
+  - **Zaustaviti** — pauzira reprodukciju kada trenutni zapis završi.
+  - **Deaktivirano** — dopušta redu čekanja da se reproducira jednom bez ponavljanja.
+- **Nasumično** — nasumičan redoslijed zapisa u redu čekanja. Uključite prekidač (**Aktivirano**) ili ga isključite (**Deaktivirano**).
+- **Mehanizam reprodukcije** — odaberite audio motor za reprodukciju:
+  - **Standardno** — koristi ugrađeni sistemski dekoder (AVPlayer) s hardverskim ubrzanjem i manjom potrošnjom baterije. Korekcija visine tona i prilagodbe frekvencije uzorkovanja audio izlaza nisu dostupne s ovim motorom.
+  - **Univerzalno** — koristi FFmpeg za podršku širokog raspona medijskih formata, dopuštajući podešavanje korekcije visine tona i frekvencije uzorkovanja audio izlaza.
+  - **Zvučni efekti** — koristi BASS™ motor, dodajući audio efekte, digitalnu obradu signala, korekciju visine tona i napredne postavke reprodukcije.
+- **Uzorkovna frekvencija audio izlaza** — podesite frekvenciju uzorkovanja audio izlaza za optimizaciju kvalitete zvuka, posebno korisno s vanjskim DAC-om. Dostupne vrijednosti: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** i **384 kHz**.
 - **Broj kanala audio izlaza** — za višekanalne audio sustave s vanjskim DAC-om, navedite broj kanala: **Mono, Stereo, Centar / Lijevo / Desno, Centar / Lijevo / Desno / Surround, ITU BS.775-1, 5.1 Surround** i **SDDS**.
 - **Preferirano trajanje IO međuspremnika audio izlaza** — konfigurirajte trajanje međuspremnika ulaza / izlaza za audio reprodukciju. Tipična vrijednost za minimiziranje latencije pri reprodukciji visokokvalitetnog audija je oko **5 milisekundi (0,005 sekundi)**. Prihvatljiva veličina međuspremnika ovisi o vašem hardveru i softverskom okruženju, pa testirajte različita trajanja na ciljnom uređaju i odaberite ono koje best balansira nisku latenciju i reprodukciju bez smetnji.
 - **Način rada audio izlaza (samo iOS)** — konfigurirajte mješoviti način audio izlaza tako da se audio iz Flacboxa miješa s drugim aplikacijama. Detaljne upute su [ovdje](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
-- **Spremi poziciju reprodukcije** — osigurava da aplikacija sprema i obnavlja poziciju reprodukcije za pjesme u glazbenoj biblioteci.
-- **Spremi stanje audio playera** — čuva stanje audio playera prije zatvaranja aplikacije. Za nastavak reprodukcije, tapnite **Nastavi reprodukciju** na vrhu bilo koje mape, albuma, izvođača ili žanra kada ponovo otvorite aplikaciju. Reprodukciju za pojedinačne datoteke možete nastaviti i tapnutjem na određeni zapis.
+- **Spremiti poziciju reprodukcije** — osigurava da aplikacija sprema i obnavlja poziciju reprodukcije za pjesme u glazbenoj biblioteci.
+- **Spremiti red za reprodukciju** — sprema red za reprodukciju prije zatvaranja aplikacije. Za nastavak reprodukcije, tapnite **Nastaviti reprodukciju** na vrhu bilo koje mape, albuma, izvođača ili žanra kada ponovo otvorite aplikaciju. Reprodukciju za pojedinačne datoteke možete nastaviti i tapnutjem na određeni zapis.
 
-Nakon što ste omogućili i **Spremi poziciju reprodukcije** i **Spremi stanje audio playera**, otvorite bilo koju mapu, album, izvođača ili žanr i vidjet ćete gumb **Nastavi reprodukciju** na vrhu zaslona zajedno s posljednjim spremljenim zapisom i pozicijom. Tapnite ga za nastavak točno tamo gdje ste stali.
+Nakon što ste omogućili i **Spremiti poziciju reprodukcije** i **Spremiti red za reprodukciju**, otvorite bilo koju mapu, album, izvođača ili žanr i vidjet ćete gumb **Nastaviti reprodukciju** na vrhu zaslona zajedno s posljednjim spremljenim zapisom i pozicijom. Tapnite ga za nastavak točno tamo gdje ste stali.
 
 ### Personalizacija
 
 Personalizacija vam omogućuje prilagodbu izgleda zaslona audio playera, promjenu dostupnih kontrola na glavnom zaslonu, zaslonu zaključavanja i statusnoj traci, te konfiguraciju kontrola za preskakanje.
 
-- **Stil zaslona audio playera** — konfigurirajte pozicioniranje elemenata na zaslonu audio playera.
+- **Stil zaslona audio reproduktora** — konfigurirajte pozicioniranje elemenata na zaslonu audio playera.
 - **Stil pomicanja omova albuma** — konfigurirajte preferirani stil pomicanja za omove albuma.
 - **Dodatni elementi** — omogućite dodatne elemente na zaslonu audio playera. **Informacije o audio formatu** prikazuje audio informacije trenutno puštanog zapisa iznad omota; **Klizač audio glasnoće** prikazuje klizač audio izlaza ispod kontrola reprodukcije.
-- **Radnje na glavnom zaslonu** — konfigurirajte koji gumbi trebaju biti vidljivi na glavnom zaslonu audio playera prema zadanoj postavci: **Ponavljanje i nasumični način rada, Sljedeća i prethodna pjesma, Preskočiti Vrijeme, Tajmer spavanja, Google Chromecast, AirPlay i Bluetooth, Audio ekvilajzer, Pretraži, Zabilješke, Brzina, Dodaj zabilješku, Dodaj u omiljene, Komentari** i još mnogo toga.
-- **Kontrole reprodukcije na zaslonu zaključavanja** — odaberite koje se kontrole pojavljuju na zaslonu zaključavanja. Moguće vrijednosti: **Preskočiti Vrijeme, Dodaj zabilješku, Dodaj u omiljene**.
-- **Gumbi za preskakanje** — odaberite vremenski interval za gumbe **Preskočiti Vrijeme**.
+- **Radnje na glavnom zaslonu** — konfigurirajte koji gumbi trebaju biti vidljivi na glavnom zaslonu audio playera prema zadanoj postavci: **Ponavljanje i nasumični način rada, Sljedeća pjesma, Prethodna pjesma, Preskočiti vrijeme unatrag, Preskočiti vrijeme unaprijed, Tajmer spavanja, Google Chromecast, AirPlay i Bluetooth, Audio ekvilajzer, Pretraži, Oznake, Tekst pjesme, Brzina, Dodaj zabilješku, Dodaj u omiljene** i još mnogo toga.
+- **Kontrole reprodukcije na zaključanom zaslonu** — odaberite koje se kontrole pojavljuju na zaslonu zaključavanja. Moguće vrijednosti: **Preskočiti vrijeme unatrag, Preskočiti vrijeme unaprijed, Dodaj zabilješku, Dodaj u omiljene**.
+- **Preskočiti vrijeme unaprijed** / **Preskočiti vrijeme unatrag** — odaberite vremenski interval za svaki gumb za preskakanje.
 
 ### Učitavanje datoteka
 
@@ -248,7 +249,7 @@ Podesite brzinu reprodukcije audio playera od **0,02× do 3,00×**. Tapnite ikon
 
 ### Korekcija visine tona
 
-Promijenite postavke korekcije visine tona koristeći unaprijed definirane vrijednosti. Možete i prebaciti između unaprijed definiranih vrijednosti i preciznog načina rada tapnutjem na gumb u gornjem desnom kutu. Korekcija visine tona dostupna je na FFmpeg putu kodeka, s rasponom od **-1000 do +1000**.
+Promijenite postavke korekcije visine tona koristeći unaprijed definirane vrijednosti. Možete i prebaciti između unaprijed definiranih vrijednosti i preciznog načina rada tapnutjem na gumb u gornjem desnom kutu. Korekcija visine tona dostupna je s mehanizmima reprodukcije **Univerzalno** i **Zvučni efekti**, s rasponom od **-1000 do +1000**.
 
 ### Predmemorija reprodukcije
 

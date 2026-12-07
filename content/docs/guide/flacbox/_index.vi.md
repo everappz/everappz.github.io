@@ -31,43 +31,43 @@ Flacbox kết nối với danh sách nguồn phong phú — tất cả trong m�
 - **Lưu trữ đối tượng tương thích S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces và bất kỳ endpoint S3-API nào khác.
 - **Khám phá mạng nội bộ:** phần Thiết bị có sẵn tự động liệt kê mọi dịch vụ Bonjour / mDNS trên Wi-Fi — Plex, Jellyfin, Emby, Synology, QNAP, router AirPort có ổ đĩa đính kèm, Time Capsule — chỉ cần chạm để kết nối mà không cần nhập địa chỉ IP.
 
-Trong khi hầu hết ứng dụng nhạc chỉ dùng bộ mã âm thanh tích hợp của Apple, Flacbox tích hợp **FFmpeg** bên cạnh codec hệ thống để phát các định dạng iOS không hỗ trợ sẵn — WMA, OGG, OPUS, APE, DSD, DSF, DFF, TTA, MPC, WV, cùng MP3 / AAC / M4A / WAV / AIFF / ALAC / FLAC thông thường. Kết hợp với tốc độ lấy mẫu đầu ra có thể cấu hình (44.1 / 48 / 64 / 88.2 / 96 kHz), đầu ra đa kênh, điều chỉnh IO buffer và chỉnh cao độ, Flacbox mang lại cho audiophile sự kiểm soát mà hầu hết ứng dụng nhạc tiêu dùng không cung cấp.
+Trong khi hầu hết các ứng dụng nhạc chỉ dùng engine âm thanh tích hợp của Apple, Flacbox tích hợp **FFmpeg** cùng với các codec hệ thống để bạn có thể phát những định dạng iOS không hỗ trợ sẵn: WMA, OGG, OPUS, APE, DSD, DSF, DFF, TTA, MPC, WV, cùng nhóm MP3 / AAC / M4A / WAV / AIFF / ALAC / FLAC thông thường. Kết hợp với tần số lấy mẫu đầu ra có thể cấu hình (44.1 / 48 / 64 / 88.2 / 96 kHz), đầu ra đa kênh (Mono → 5.1 → SDDS → ITU BS.775-1), tinh chỉnh bộ đệm IO và hiệu chỉnh cao độ, Flacbox mang đến cho audiophile khả năng kiểm soát mà hầu hết các ứng dụng nhạc phổ thông không có.
 
 ### Tận hưởng phát trực tuyến mượt mà và phát ngoại tuyến
 
-Flacbox có bộ đệm thông minh cho phát trực tuyến mượt mà và trình quản lý tải xuống tích hợp để lưu toàn bộ Danh sách phát, Nghệ sĩ, Album, Thư mục hoặc các bản nhạc đơn lẻ vào thiết bị để dùng ngoại tuyến.
+Flacbox có bộ đệm thông minh cho phát trực tuyến mượt mà và trình quản lý tải xuống tích hợp để bạn có thể tải toàn bộ Danh sách phát, Nghệ sĩ, Album, Thư mục hoặc từng bản nhạc về thiết bị để dùng ngoại tuyến. Khi sắp hết dung lượng, bạn có thể xóa các tệp đã lưu bộ nhớ đệm chỉ với một lần chạm và tiếp tục phát trực tuyến từ đám mây. Chế độ ngoại tuyến cho thư mục, danh sách phát, album và nghệ sĩ cũng tự động đồng bộ các bản nhạc mới ngay khi chúng xuất hiện trên đám mây, nhờ vậy bộ sưu tập ngoại tuyến của bạn luôn được cập nhật.
 
 ### Thư viện nhạc được tổ chức tự động
 
-Khi nhập các bản nhạc, Flacbox quét siêu dữ liệu và sắp xếp vào Thư viện Nhạc — theo Bài hát, Bài chưa phát, Album, Nghệ sĩ Album, Nghệ sĩ, Thể loại và Nhạc sĩ.
+Khi bạn nhập các bản nhạc, Flacbox quét siêu dữ liệu và sắp xếp chúng vào một Thư viện nhạc gọn gàng, được nhóm theo Bài hát, Bài hát chưa phát, Album, Nghệ sĩ album, Nghệ sĩ, Thể loại và Nhà soạn nhạc. Dùng tính năng tìm kiếm tích hợp để tìm mọi thứ trong vài giây, lọc theo nguồn (đám mây trực tuyến / ngoại tuyến / thiết bị) và chọn giữa bố cục thư viện Đơn giản / Dạng tab. Với các thư viện có nhiều tuyển tập “nhiều nghệ sĩ”, Flacbox cung cấp các chế độ xem Tất cả album / Album độc quyền / Album solo riêng để hiển thị đúng kết quả mà không bị nhiễu.
 
 ### Sửa siêu dữ liệu và gắn thẻ nhạc
 
-Trình chỉnh sửa ID3 Tags tích hợp có thể sửa thẻ bị hỏng — thủ công hoặc tự động tra cứu MusicBrainz. Bạn cũng có thể chuẩn hóa mã hóa ký tự, tìm kiếm ảnh bìa album còn thiếu và tự động ghi thay đổi vào file gốc trên đám mây.
+Nếu bạn gặp thẻ bị hỏng hoặc mã hóa lộn xộn (một vấn đề thường gặp với các tệp được rip hoặc tệp cũ), trình chỉnh sửa thẻ ID3 tích hợp có thể làm sạch chúng, thủ công hoặc bằng tra cứu MusicBrainz tự động. Bạn cũng có thể chuẩn hóa mã hóa ký tự bị lỗi (rất hữu ích cho các thẻ tiếng Nga, tiếng Nhật hoặc tiếng Trung đến từ PC Windows), tìm ảnh bìa album còn thiếu và tự động ghi thay đổi trở lại tệp gốc trên đám mây. Để chỉnh sửa hàng loạt chuyên sâu hơn, hãy cài đặt ứng dụng đồng hành Evertag của chúng tôi.
 
 ### Dễ dàng chuyển từ Mac, PC hoặc NAS
 
-Di chuyển nhạc giữa máy tính và iPhone hoặc iPad bằng: SMB, WebDAV, DLNA, Wi-Fi Drive, iTunes / Finder File Sharing qua cáp Lightning hoặc USB-C, USB flash drive, hoặc iXpand Flash Drive.
+Chuyển nhạc giữa máy tính và iPhone hoặc iPad bằng bất kỳ công cụ nào sau đây: SMB, WebDAV, DLNA, Wi-Fi Drive (kéo và thả trong bất kỳ trình duyệt máy tính nào), iTunes / Finder File Sharing qua cáp Lightning hoặc USB-C, ổ USB flash hoặc ổ iXpand Flash Drive. Bạn có Apple Time Capsule, WD My Cloud, Synology, QNAP hoặc bất kỳ NAS nào hỗ trợ SMB / WebDAV / DLNA / FTP / SFTP? Hãy kết nối một lần và phát trực tuyến toàn bộ thư viện mà không chiếm dung lượng thiết bị.
 
 ### Tùy chỉnh âm thanh với Bộ chỉnh âm
 
-Flacbox có bộ chỉnh âm 10 dải với các preset theo phong cách iPod, bộ tiền khuếch đại và khả năng lưu preset của riêng bạn.
+Flacbox có bộ cân bằng 10 dải với các preset theo phong cách iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz và nhiều preset khác), bộ tiền khuếch đại và khả năng lưu preset của riêng bạn. Dù bạn đang tinh chỉnh cho một cặp tai nghe IEM audiophile, HomePod mini hay dàn âm thanh trên xe, bạn đều có thể định hình âm thanh đúng như ý muốn.
 
 ### Thân thiện với sách nói
 
-Flacbox là trình phát sách nói tuyệt vời — nhiều đánh dấu mỗi bản nhạc, tốc độ phát có thể điều chỉnh (0.02× đến 3.00×), tiếp tục phát từ đúng điểm dừng, nút bỏ qua thời gian có thể tùy chỉnh và bộ hẹn giờ ngủ. Các chương M4B và file dài được hỗ trợ đầy đủ.
+Flacbox là một trình phát sách nói tuyệt vời: nhiều dấu trang cho mỗi bản nhạc, tốc độ phát điều chỉnh chi tiết (0.02× đến 3.00×), tiếp tục phát lại để nghe tiếp đúng chỗ bạn đã dừng, các nút tua thời gian có thể tùy chỉnh và hẹn giờ ngủ giảm dần âm lượng nhẹ nhàng khi đến giờ đi ngủ. Các điểm đánh dấu chương M4B và tệp dài được hỗ trợ đầy đủ.
 
 ### Phát nhạc ở mọi nơi — kể cả trên xe và màn hình chính
 
-Phát nhạc lên Apple TV / HomePod qua AirPlay 2, gửi đến Google Chromecast và TV hỗ trợ Cast, và điều khiển mọi thứ khi lái xe với Apple CarPlay.
+Phát nhạc lên Apple TV / HomePod qua AirPlay 2, gửi đến loa Google Chromecast và TV hỗ trợ Cast, và mang mọi thứ theo trên đường với Apple CarPlay. Dùng widget trên Màn hình chính của iPhone và iPad để xem nhanh bản nhạc đang phát, và scrobble Last.fm để lưu giữ lịch sử nghe nhạc của bạn trên nhiều ứng dụng.
 
 ### Quyền riêng tư và bảo mật
 
-Flacbox chỉ sử dụng SDK chính thức và đăng nhập OAuth từ mỗi nhà cung cấp đám mây — mật khẩu của bạn không bao giờ đến ứng dụng. Token truy cập được mã hóa trong iOS Keychain, tất cả truyền tải được bảo vệ TLS.
+Flacbox chỉ sử dụng SDK chính thức và đăng nhập dựa trên OAuth của từng nhà cung cấp đám mây, mật khẩu của bạn không bao giờ đến được ứng dụng. Token truy cập được mã hóa trong iOS Keychain, mọi hoạt động truyền tải đều được bảo vệ bằng TLS, và việc thu hồi quyền truy cập trong tài khoản đám mây hoặc xóa Flacbox khỏi thiết bị sẽ xóa mọi thứ ngay lập tức. Bảo vệ thư viện bằng mật mã tùy chọn để tăng thêm một lớp riêng tư.
 
 ### Bắt đầu với Flacbox
 
-Hướng dẫn này dẫn bạn qua từng phần của Flacbox trên iPhone, iPad và Mac — từ kết nối dịch vụ đám mây, tổ chức thư viện, chuyển file và quản lý playlist, đến tinh chỉnh bộ chỉnh âm và cấu hình bộ máy âm thanh.
+Hướng dẫn này đưa bạn qua mọi phần của Flacbox trên iPhone, iPad và Mac, từ kết nối dịch vụ đám mây, sắp xếp thư viện, chuyển tệp và quản lý danh sách phát, đến tinh chỉnh bộ cân bằng và cấu hình engine âm thanh. Dùng các thẻ bên dưới để đi thẳng đến phần bạn cần.
 
 {{< cards cols="2">}}
 

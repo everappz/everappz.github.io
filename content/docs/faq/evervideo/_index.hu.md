@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: 'Evervideo GYIK: HD és 4K felhő videólejátszó iPhone-ra, iPadre és Macre. Videók streamelése és letöltése iCloud Drive-ról, Google Drive-ról, Dropboxból, OneDrive-ról, MEGA-ból, Boxból, pCloudból, Synologyból, QNAP-ból, NAS-ról, WebDAV-on, SMB-n, NFS-en, FTP/SFTP-n, DLNA-n és S3-on keresztül – valamint Plex, Jellyfin, Emby, Subsonic és Navidrome kiszolgálókról. Válaszok MKV, HEVC, AV1, 360°/VR videókkal (Insta360 és GoPro Max), Kép a képben, elsődleges és másodlagos feliratokkal (SRT, VTT, ASS, libass), video- és audio-equalizerrel, RTSP IP-kamerastreampekkel, AirPlay 2-vel, Chromecasttal, hardveres H.264/HEVC dekódolással, Fotók és Apple Music könyvtárintegráccióval, offline móddal, biztonsági mentéssel, Family Sharinggel és Prémium tervekkel kapcsolatban.'
+description: 'Evervideo GYIK: HD és 4K felhő videólejátszó iPhone-ra, iPadre és Macre. Videók streamelése és letöltése iCloud Drive-ról, Google Drive-ról, Dropboxból, OneDrive-ról, MEGA-ból, Boxból, pCloudból, Synologyból, QNAP-ból, NAS-ról, WebDAV-on, SMB-n, NFS-en, FTP/SFTP-n, DLNA-n és S3-on keresztül – valamint Plex, Jellyfin, Emby, Subsonic és Navidrome kiszolgálókról. Válaszok MKV, HEVC, AV1, 360°/VR videókkal (Insta360 és GoPro Max), Kép a képben, beágyazott és külső feliratokkal (SRT, VTT, ASS, libass), video- és audio-equalizerrel, RTSP IP-kamerastreampekkel, AirPlay 2-vel, Chromecasttal, hardveres H.264/HEVC dekódolással, Fotók és Apple Music könyvtárintegráccióval, offline móddal, biztonsági mentéssel, Family Sharinggel és Prémium tervekkel kapcsolatban.'
 keywords: [
   "Evervideo GYIK", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "felhő videólejátszó", "HD videólejátszó iOS", "4K videólejátszó iPhone",
@@ -12,7 +12,7 @@ keywords: [
   "RTSP lejátszó iPhone", "IP kamera néző", "DLNA videólejátszó",
   "Plex kliens iPhone", "Jellyfin kliens iOS", "Emby kliens iPad",
   "Subsonic videó", "Navidrome kliens", "videó felirat lejátszó",
-  "SRT VTT ASS feliratok", "másodlagos feliratok iPhone", "dupla feliratok",
+  "SRT VTT ASS feliratok",
   "video equalizer iOS", "video equalizer presetek",
   "videó streamelés Google Drive-ról", "videó streamelés Dropboxból",
   "videó streamelés OneDrive-ról", "videó streamelés iCloud Drive-ról",
@@ -27,20 +27,20 @@ tags: ["evervideo", "gyik", "videó streamelés", "offline lejátszó", "ios vid
 
 <div class="hx:mt-6"></div>
 
-Az Evervideo egy HD és 4K **felhő videólejátszó** **iPhone-ra, iPadre és Macre**, amely streameli és letölti a videókat iCloud Drive-ról, Google Drive-ról, Dropboxból, OneDrive-ról, MEGA-ból, Boxból, pCloudból, Yandex Diskről, Synologyból, QNAP-ból, valamint bármely WebDAV, SMB, NFS, FTP/SFTP, DLNA vagy S3 forrásból – ezen kívül önállóan üzemeltetett médiakiszolgálókról, mint a **Plex, Jellyfin, Emby, Subsonic** és **Navidrome**, és IP-kamerák élő **RTSP** adatfolyamaiból. Egyedi, **FFmpeg-alapú lejátszómotoron** és **hardveresen gyorsított H.264/HEVC dekódoláson** alapul, elsődleges és másodlagos feliratokat (SRT/VTT/ASS/libass), video-equalizert presetsekkel, audio-equalizert, **Kép a képben** funkciót, **360°/VR lejátszást** Insta360 és GoPro Max felvételekhez, **AirPlay 2** és **Chromecast** streamingot, és egy állandóan látható kompakt lejátszót kínál. Ez a GYIK a leggyakrabban feltett kérdésekre válaszol. Részletesebb útmutatókhoz lásd az [Evervideo felhasználói útmutatót](/docs/guide/evervideo/).
+Az Evervideo egy HD és 4K **felhő videólejátszó** **iPhone-ra, iPadre és Macre**, amely streameli és letölti a videókat iCloud Drive-ról, Google Drive-ról, Dropboxból, OneDrive-ról, MEGA-ból, Boxból, pCloudból, Yandex Diskről, Synologyból, QNAP-ból, valamint bármely WebDAV, SMB, NFS, FTP/SFTP, DLNA vagy S3 forrásból – ezen kívül önállóan üzemeltetett médiakiszolgálókról, mint a **Plex, Jellyfin, Emby, Subsonic** és **Navidrome**, és IP-kamerák élő **RTSP** adatfolyamaiból. Egyedi, **FFmpeg-alapú lejátszómotoron** és **hardveresen gyorsított H.264/HEVC dekódoláson** alapul, beágyazott és külső feliratokat (SRT/VTT/ASS/libass), video-equalizert presetsekkel, audio-equalizert, **Kép a képben** funkciót, **360°/VR lejátszást** Insta360 és GoPro Max felvételekhez, **AirPlay 2** és **Chromecast** streamingot, és egy állandóan látható kompakt lejátszót kínál. Ez a GYIK a leggyakrabban feltett kérdésekre válaszol. Részletesebb útmutatókhoz lásd az [Evervideo felhasználói útmutatót](/docs/guide/evervideo/).
 
 <div class="hx:w-full">
 
 {{% ls-details title="Mi az Evervideo?" closed="true" %}}
 **Az Evervideo egy teljes értékű HD és 4K felhő videólejátszó iPhone-ra, iPadre és Macre**, amely bármely felhőtárhely-fiókot, NAS-t vagy médiakiszolgálót személyes videókönyvtárrá alakít, teljes fájlkezeléssel.<br><br>
 
-Egyedi FFmpeg-alapú lejátszómotoron és hardveresen gyorsított H.264 és HEVC dekódoláson alapul, az Evervideo szinte minden modern tárolót és kodeket lejátssza (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS és az FFmpeg formátumok hosszú listája), támogatja az elsődleges és másodlagos feliratokat, tartalmaz audio- és video-equalizert, és Kép a képben módban is működik, így más alkalmazások használata közben is folytathatja a nézést.
+Egyedi FFmpeg-alapú lejátszómotoron és hardveresen gyorsított H.264 és HEVC dekódoláson alapul, az Evervideo szinte minden modern tárolót és kodeket lejátssza (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS és az FFmpeg formátumok hosszú listája), támogatja a beágyazott és külső feliratokat, tartalmaz audio- és video-equalizert, és Kép a képben módban is működik, így más alkalmazások használata közben is folytathatja a nézést.
 {{% /ls-details %}}
 
 {{% ls-details title="Ingyenes az Evervideo? Mi a különbség az Ingyenes és a Prémium között?" closed="true" %}}
 **Igen – az Evervideo ingyenesen letölthető és használható**, opcionális alkalmazáson belüli vásárlásokkal a korlátok eltávolításához és a teljes Prémium funkciókészlet feloldásához.<br><br>
 
-A Prémium elérhető **egyszeri élettartamú vásárlásként** vagy **havi illetve éves előfizetésként**, így kiválaszthatja az önnek legmegfelelőbb lehetőséget. Az árak országonként eltérhetnek. A **Family Sharing** minden terv esetén engedélyezett, így akár öt családtaggal megoszthatja a Prémiumot. Az élettartamú vásárlások és az előfizetések iOS és macOS között iCloudon keresztül szinkronizálódnak – telepítse a legújabb verziót minden eszközre, jelentkezzen be ugyanazzal az Apple ID-val, és várjon körülbelül egy percet a vásárlási adatok szinkronizálásáig.<br><br>
+A Prémium elérhető **egyszeri élettartamú vásárlásként** vagy **havi illetve éves előfizetésként**, így kiválaszthatja az Önnek legmegfelelőbb lehetőséget. Az árak országonként eltérhetnek. A **Family Sharing** minden terv esetén engedélyezett, így akár öt családtaggal megoszthatja a Prémiumot. Az élettartamú vásárlások és az előfizetések iOS és macOS között iCloudon keresztül szinkronizálódnak – telepítse a legújabb verziót minden eszközre, jelentkezzen be ugyanazzal az Apple ID-val, és várjon körülbelül egy percet a vásárlási adatok szinkronizálásáig.<br><br>
 
 Az **Evervideo Prémium** eltávolítja az ingyenes verzió összes korlátját: reklámtól mentes lejátszás, korlátlan lejátszási listák, korlátlan csatlakoztatott felhőszolgáltatások, korlátlan kedvencek, korlátlan offline letöltések, médiaközlemények archívuma (ZIP), és teljes személyre szabás (egyéni alkalmazásikon, témák, színséma).<br><br>
 
@@ -83,13 +83,13 @@ Ez az egyik fő oka, amiért az emberek az Evervideót választják az Apple ala
 {{% ls-details title="Támogatja az Evervideo a 4K és HDR videókat?" closed="true" %}}
 **Igen – az Evervideo 4K (Ultra HD) videókat és HDR-kódolt tartalmakat játszik le** minden olyan eszközön, amely rendelkezik a szükséges hardverrel a dekódoláshoz. A modern iPhone-ok, iPadek és Apple Silicon Macek hardveresen dekódolják a 4K H.264 és 4K HEVC tartalmat, így a lejátszás gördülékeny és akkumulátorkímélő.<br><br>
 
-A felhőn streamelt 4K tartalmakhoz a legjobb eredmény érdekében növelje az **Előtöltési időt** a **Beállítások → Lejátszó → Fájlbetöltés** menüpontban, hogy a puffer lépést tudjon tartani a nagy bitsebességű fájlokkal, és Wi-Fi hálózathoz csatlakozzon mobil adatátvitel helyett.
+A felhőn streamelt 4K tartalmakhoz a legjobb eredmény érdekében növelje az **Előzetes betöltési idő** értékét a **Beállítások → Multimédiás lejátszó → Általános → Fájl betöltése** menüpontban, hogy a puffer lépést tudjon tartani a nagy bitsebességű fájlokkal, és Wi-Fi hálózathoz csatlakozzon mobil adatátvitel helyett.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evervideo a hardveres H.264 és HEVC dekódolást?" closed="true" %}}
 **Igen – az Evervideo alapértelmezés szerint hardveres H.264 (AVC) és H.265 (HEVC) dekódereket használ** minden olyan iPhone-on, iPaden és Macon, amely támogatja azokat, ami gördülékenyebb lejátszást, kisebb akkumulátorhasználatot és alacsonyabb eszközhőmérsékletet jelent a szoftveres dekódoláshoz képest.<br><br>
 
-A hardveres dekódolást a H.264 és HEVC esetén külön-külön kapcsolhatja be vagy ki a **Beállítások → Lejátszó → Videó → Hardveres dekódolás H.264/H.265** menüpontban. Ha egy adott fájlnak kompatibilitási problémái vannak (sérült adatfolyamok, egzotikus profilok), tiltsa le a hardveres dekódolást az adott fájlhoz, hogy visszaessen az FFmpeg szoftveres dekódolásra.
+Nincs beállítás az átkapcsolásához: az Evervideo a fájl és az eszköz alapján automatikusan választja ki a hardveres vagy az FFmpeg szoftveres dekódolást, így az egzotikus profilú fájlok is lejátszhatók az FFmpeg segítségével.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evervideo a Kép a képben (PiP) funkciót?" closed="true" %}}
@@ -101,7 +101,7 @@ Húzza a lebegő ablakot bármelyik sarokba, csíptesse az ujjaival az átméret
 {{% ls-details title="Az Evervideónak van YouTube-stílusú lejátszói felülete a helyi videókhoz?" closed="true" %}}
 **Igen – az Evervideo alapértelmezett elrendezése egy YouTube-stílusú élményre épül a saját videóihoz: egy kompakt videólejátszó állandóan látható a képernyő tetején, miközben alatta böngészi a könyvtárát.**<br><br>
 
-A **kompakt lejátszó** minden fülön látható marad – Legutóbbiak, Kedvencek, Médiakönyvtár, Lejátszási listák, Fájlok és Beállítások –, így böngészhet, kereshet, rendszerezhet és sorba állíthatja a következő videót anélkül, hogy megszakítaná a lejátszást. Koppintson a kompakt lejátszóra a teljes képernyős nézetbe való bővítéshez; swipe lefelé a kompakt nézetbe való visszacsukáshoz a videó leállítása nélkül. macOS-en a kompakt lejátszó leválasztható egy külön **mindig legfelül lebegő ablakba** az igazi Kép a képben stílusú multitaskinghoz az asztalon.<br><br>
+A **kompakt lejátszó** minden fülön látható marad – Legutóbbiak, Kedvencek, Könyvtár, Lejátszási listák, Fájlok és Beállítások –, így böngészhet, kereshet, rendszerezhet és sorba állíthatja a következő videót anélkül, hogy megszakítaná a lejátszást. Koppintson a kompakt lejátszóra a teljes képernyős nézetbe való bővítéshez; csúsztasson lefelé a kompakt nézetbe való visszacsukáshoz a videó leállítása nélkül. macOS-en a kompakt lejátszó leválasztható egy külön **mindig legfelül lebegő ablakba** az igazi Kép a képben stílusú multitaskinghoz az asztalon.<br><br>
 
 A YouTube-tól eltérően nincsenek hirdetések, algoritmikus ajánlások, automatikus lejátszási felkérések és követés – teljes ellenőrzést tart fenn saját videókönyvtára felett, akár iCloudból, Google Drive-ról, Dropboxból, NAS-ról, Plex/Jellyfin/Embyből vagy bárhonnan máshonnan.
 {{% /ls-details %}}
@@ -109,64 +109,64 @@ A YouTube-tól eltérően nincsenek hirdetések, algoritmikus ajánlások, autom
 {{% ls-details title="Az Evervideo lejátssza a 360°-os videókat Insta360-ból és más 360-as kamerákból?" closed="true" %}}
 **Igen – az Evervideo közvetlenül lejátssza a 360°/VR (szférikus) videókat, előfeldolgozás vagy konvertálás nélkül**, beleértve az Insta360 (One X, X3, X4, ONE RS, GO 3), GoPro Max, Ricoh Theta, Samsung Gear 360, Vuze és bármely más ekvirektilineáris 360°-os forrásból származó felvételeket.<br><br>
 
-Egyszerűen helyezze a 360°-os videót az iCloud Drive-ra, Google Drive-ra, Dropboxba, NAS-ra, vagy játssza le az iOS Fotók könyvtárából – az Evervideo felismeri a szférikus formátumot és automatikusan VR-néző renderelésre vált. Ezután:<br>
+Egyszerűen helyezze a 360°-os videót az iCloud Drive-ra, Google Drive-ra, Dropboxba, NAS-ra, vagy játssza le az iOS Fotók könyvtárából – az Evervideo közvetlenül lejátssza. Nyissa meg a lejátszón a **Hang- és videóbeállítások → Videó → Videó megjelenítési mód** menüt, és válassza a **VR mód** lehetőséget. Ezután:<br>
 
 - **Forgassa az eszközt** – fizikailag döntse és forgassa iPhone-ját vagy iPadjét, és a videónézet valós időben forog, hogy körülnézzen a jelenetben.<br>
 - **Húzza az ujjával** az eszköz mozgatása nélkül bármilyen irányba pásztázáshoz.<br>
 - **Csípjen az ujjaival a nagyításhoz** és kicsinyítéshez a szférikus nézetben.<br>
-- Váltson vetítési/nézeti módot a lejátszó További műveletek menüjében, és használjon VR-fejhallgatót egy teljesen magával ragadó élményért.<br><br>
+- Ugyanebben a **Videó megjelenítési mód** beállításban válassza a **VR Box mód** lehetőséget a képernyő VR-headsethez való megosztásához, vagy a **Standard mód** lehetőséget a sík nézethez való visszatéréshez.<br><br>
 
 Ez azt jelenti, hogy az Insta360 felvételei azonnal működnek iPhone-on és iPaden – nincs szükség extra alkalmazásokra, átkódolásra vagy felhőelőfizetésre.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan használjam a video-equalizert és a presetseket?" closed="true" %}}
-**Nyissa meg a lejátszót, koppintson a További műveletek → Video-equalizer elemre, majd húzza a csúszkákat a fényerőhöz, kontraszthoz, telítettséghez és árnyalathoz – vagy válasszon egy presetet.**<br><br>
+**Nyissa meg a lejátszót, koppintson a Hang- és videóbeállítások → Videó → Képbeállítások elemre, majd húzza a csúszkákat a fényerőhöz, kontraszthoz, telítettséghez és árnyalathoz – vagy válasszon egy presetet.**<br><br>
 
-Az Evervideo **video-equalizere** egy valós idejű képbeállítási eszköz, amely az FFmpeg renderelési folyamatban fut:<br>
+Az Evervideo **Képbeállítások** funkciója egy valós idejű képbeállítási eszköz, amely az FFmpeg renderelési folyamatban fut:<br>
 
 - **Fényerő** – sötétítse egy sötétben készült jelenetet, vagy csökkentse az égett ki egy túlexponált felvételt.<br>
 - **Kontraszt** – adjon erőt a fakó tartalomhoz, vagy puhítson egy túl kontrasztos forrást.<br>
 - **Telítettség** – melegítse fel a halványított színeket, vagy szürkítse el a filmszerű megjelenéshez.<br>
 - **Árnyalat** – tolja el a színegyensúlyt a zöld vagy bíbor torzítás kijavításához.<br><br>
 
-Elmentheti kedvenc beállításait **egyéni presetként**, és egy koppintással újra alkalmazhatja bármely jövőbeli videóra. A presetek **exportálhatók és importálhatók** is, így megoszthatja azokat iPhone, iPad és Mac között, vagy biztonsági másolatot készíthet róluk. Kombinálja a video-equalizert az **audio-equalizerrel** (10 sávos EQ saját preset könyvtárral) a kép és hang teljes kontrolljához.
+Elmentheti kedvenc beállításait **egyéni presetként**, és egy koppintással újra alkalmazhatja bármely jövőbeli videóra. A presetek **exportálhatók és importálhatók** is, így megoszthatja azokat iPhone, iPad és Mac között, vagy biztonsági másolatot készíthet róluk. Kombinálja a képbeállításokat a **Hangszínszabályzóval** (10 sávos EQ saját preset könyvtárral) a kép és hang teljes kontrolljához.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan forgassam el vagy változtassam meg egy videó méretezési módját?" closed="true" %}}
-**Koppintson a További műveletek elemre a lejátszón és válassza a Forgatás (0°/90°/180°/270°) vagy Méretezési mód (Illeszkedés/Kitöltés/Nyújtás/Eredeti) lehetőséget.**<br><br>
+**Koppintson a lejátszón a Hang- és videóbeállítások elemre, nyissa meg a Videó lapot, és válassza a Videó forgatási mód (0°/90°/180°/270°) vagy a Videóskálázási mód (Illesztés a képernyőhöz/Képernyő kitöltése/Kitöltés nyújtással) lehetőséget.**<br><br>
 
-A **Forgatás** hasznos oldalra vagy fejjel lefelé rögzített videókhoz – forgassa a képet a lejátszó elhagyása nélkül. A **Méretezési mód** szabályozza, hogyan tölti ki a kép a képernyőt:<br>
+A **Videó forgatási mód** hasznos oldalra vagy fejjel lefelé rögzített videókhoz – forgassa a képet a lejátszó elhagyása nélkül. A **Videóskálázási mód** szabályozza, hogyan tölti ki a kép a képernyőt:<br>
 
-- **Illeszkedés** – tartsa meg az eredeti képarányt fekete sávokkal ahol szükséges.<br>
-- **Kitöltés** – töltse ki az egész képernyőt, szükség esetén kivágva a videót.<br>
-- **Nyújtás** – nyújtsa ki a képernyő kitöltéséhez, torzítva a képet.<br>
+- **Illesztés a képernyőhöz** – tartsa meg az eredeti képarányt fekete sávokkal ahol szükséges.<br>
+- **Képernyő kitöltése** – töltse ki az egész képernyőt, szükség esetén kivágva a videót.<br>
+- **Kitöltés nyújtással** – nyújtsa ki a képernyő kitöltéséhez, torzítva a képet.<br>
 - **Eredeti** – tartsa meg a natív felbontást 1:1 arányban.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan válasszak más audiosávot (szinkron, kommentár) egy videóban?" closed="true" %}}
-**Koppintson a lejátszón a További műveletek ("...") gombra és válassza az Audiosáv lehetőséget – majd válassza ki a kívánt sávot a listából.**<br><br>
+**Koppintson a lejátszón a Hang- és videóbeállítások gombra, nyissa meg a Hang lapot, és válassza a Hangsáv lehetőséget – majd válassza ki a kívánt sávot a listából.**<br><br>
 
 Több audiosávot tartalmazó videókhoz (alternatív nyelvi szinkron, rendezői kommentár, eredeti/élő mixek) az Evervideo minden beágyazott sávot megjelenít a nyelvével és kodekjével. Ez MKV, MP4, M2TS és bármely más tárolóhoz működik, amely több audiosávot tartalmaz.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan adjak hozzá vagy változtassak feliratot az Evervideóban?" closed="true" %}}
-**Koppintson a lejátszón a További műveletek ("...") gombra és válassza a Feliratok lehetőséget – majd válasszon beágyazott feliratot, töltsön be külső feliratfájlt, vagy változtassa meg a betűtípust.**<br><br>
+**Koppintson a lejátszón a Hang- és videóbeállítások gombra, és nyissa meg a Feliratok lapot – majd válasszon beágyazott feliratsávot, töltsön be külső feliratfájlt, vagy változtassa meg a betűméretet.**<br><br>
 
-Az Evervideo automatikusan listázza a videóba beágyazott minden feliratot. Külső feliratfájl betöltéséhez válassza a **Külső fájl** lehetőséget, és válasszon egy `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlt az eszközéről, iCloud Drive-ról vagy bármely csatlakoztatott felhőszolgáltatásból. Az alapértelmezett felirat viselkedését a **Beállítások → Lejátszó → Feliratok** menüpontban is beállíthatja.
+Az Evervideo automatikusan listázza a videóba beágyazott minden feliratot. Külső feliratfájl betöltéséhez válassza a **Feliratfájl** lehetőséget, és válasszon egy `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlt az eszközéről, iCloud Drive-ról vagy bármely csatlakoztatott felhőszolgáltatásból. Az alapértelmezett felirat viselkedését a **Beállítások → Multimédiás lejátszó → Feliratok** menüpontban is beállíthatja.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evervideo a külső SRT, VTT és ASS feliratfájlokat?" closed="true" %}}
 **Igen – az Evervideo SRT, VTT (WebVTT), ASS és SSA formátumú külső feliratfájlokat tölt be** az eszközén lévő vagy bármely csatlakoztatott felhőszolgáltatásban lévő bármely helyről.<br><br>
 
-A speciális stílusú (egyéni betűtípusok, színek, pozíciók, karaoke effektek) ASS/SSA fájlok helyesen renderelődnek a beépített **libass** könyvtárnak köszönhetően – tökéletes rajongói feliratú animékhez, professzionális feliratfájlokhoz és prezentációkhoz. Egy adott betűtípust is hozzárendelhet a feliratokhoz a **Beállítások → Lejátszó → Feliratok → Betűtípus** menüpontban.
+A speciális stílusú (egyéni betűtípusok, színek, pozíciók, karaoke effektek) ASS/SSA fájlok helyesen renderelődnek a beépített **libass** könyvtárnak köszönhetően – tökéletes rajongói feliratú animékhez, professzionális feliratfájlokhoz és prezentációkhoz. A feliratok betűméretét is beállíthatja a **Beállítások → Multimédiás lejátszó → Feliratok → Feliratok betűmérete** menüpontban.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan törölhetek egy videót az Evervideóból anélkül, hogy a felhőtárhelyről is törölném?" closed="true" %}}
-**Bármely videónál koppintson a "..." → Törlés a Médiakönyvtárból elemre – ez eltávolítja a bejegyzést a könyvtáradatbázisból, de az eredeti fájlt érintetlenül hagyja a felhőtárhelyen, a NAS-on vagy az iOS Fotók könyvtárában.**<br><br>
+**Bármely videónál koppintson a "..." → Törlés a könyvtárból elemre – ez eltávolítja a bejegyzést a könyvtáradatbázisból, de az eredeti fájlt érintetlenül hagyja a felhőtárhelyen, a NAS-on vagy az iOS Fotók könyvtárában.**<br><br>
 
-Ha a fájlt a forrásából is el szeretné távolítani, válassza a **Törlés a felhőszolgáltatásból** vagy a **Törlés a helyi fájlokból** lehetőséget. Ezek a visszavonhatatlan műveletek nem vonhatók vissza, ezért legyen óvatos, ha több videót választott ki.<br><br>
+Ha a fájlt a forrásából is el szeretné távolítani, válassza a **Törlés a felhőtárhelyről** vagy a **Törlés a helyi fájlokból** lehetőséget. Ezek a visszavonhatatlan műveletek nem vonhatók vissza, ezért legyen óvatos, ha több videót választott ki.<br><br>
 
-A letöltött másolat eltávolításához a felhőben lévő dolgok érintése nélkül nyissa meg a **Fájlok** fület, keresse meg a videót az **Alkalmazásfájlok** vagy az **Offline mappák** alatt, és használja a **"..." → Törlés** lehetőséget. A felhőbeli eredeti pontosan ott marad, ahol volt – az Evervideo csak a helyi másolatot távolítja el.
+A letöltött másolat eltávolításához a felhőben lévő dolgok érintése nélkül nyissa meg a **Fájlok** fület, keresse meg a videót a **Fájlok ebben az alkalmazásban** vagy az **Offline mappák** alatt, és használja a **"..." → Törlés** lehetőséget. A felhőbeli eredeti pontosan ott marad, ahol volt – az Evervideo csak a helyi másolatot távolítja el.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan változtassam meg a lejátszási sebességet az Evervideóban?" closed="true" %}}
@@ -176,9 +176,9 @@ Lelassíthatja a tartalmakat képkockánkénti elemzéshez (0,25×/0,5×) vagy f
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan állítsak be alvásidőzítőt az Evervideóban?" closed="true" %}}
-**Nyissa meg a Beállítások → Lejátszó → Alvásidőzítő menüpontot, kapcsolja be, és válassza meg, mennyi ideig folytatódjon a lejátszás az automatikus leállítás előtt.**<br><br>
+**Nyissa meg a Beállítások → Multimédiás lejátszó → Alvásidőzítő menüpontot, kapcsolja be, és válassza meg, mennyi ideig folytatódjon a lejátszás az automatikus leállítás előtt.**<br><br>
 
-Az **Alvásidőzítő** gombot közvetlenül a fő lejátszóképernyőre is hozzáadhatja a **Beállítások → Lejátszó → Személyre szabás → Főképernyő-műveletek** menüpontban. Koppintson a konfigurációs ikonra a percenkénti granularitású precíz módhoz – praktikus egy műsorba való elalváshoz.
+Az **Alvásidőzítő** gombot közvetlenül a fő lejátszóképernyőre is hozzáadhatja a **Beállítások → Multimédiás lejátszó → Személyre szabás → Műveletek a főképernyőn** menüpontban. Koppintson a konfigurációs ikonra a percenkénti granularitású precíz módhoz – praktikus egy műsorba való elalváshoz.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan könyvjelzőzzem meg egy videó adott pozícióját?" closed="true" %}}
@@ -188,7 +188,7 @@ A könyvjelzők videónként kerülnek tárolásra és a munkamenetek között i
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan folytathatom a lejátszási listát onnan, ahol abbahagytam?" closed="true" %}}
-Először győződjön meg arról, hogy a "Médialejátszó állapotának mentése" engedélyezve van a Beállítások > Médialejátszó > Általános menüpontban. Amikor átvált egy másik lejátszási listára és visszatér, négy műveletet láthat a felső eszköztáron az albumborító alatt: "Keresés", "Lejátszás folytatása", "Összes lejátszása" és "Összes véletlenszerű lejátszása". Koppintson a "Lejátszás folytatása" elemre a lejátszási lista folytatásához az utoljára mentett állapottól és médiahelytől.
+Először győződjön meg arról, hogy a "Lejátszási sor mentése" engedélyezve van a Beállítások > Multimédiás lejátszó > Általános menüpontban. Amikor átvált egy másik lejátszási listára és visszatér, négy műveletet láthat a felső eszköztáron az albumborító alatt: "Keresés", "Lejátszás folytatása", "Összes lejátszása" és "Összes keverése". Koppintson a "Lejátszás folytatása" elemre a lejátszási lista folytatásához az utoljára mentett állapottól és médiahelytől.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan stremeljem a videót az Evervideóból Chromecastra vagy AirPlayre?" closed="true" %}}
@@ -204,7 +204,7 @@ Ha felhőhöz csatlakoztatott alkalmazást szeretne, amely támogatja a CarPlayt
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen felhőszolgáltatásokat támogat az Evervideo?" closed="true" %}}
-**Az Evervideo szinte minden népszerű felhőtárhely-szolgáltatóhoz, önállóan üzemeltetett médiakiszolgálóhoz és fájlmegosztási protokollhoz csatlakozik – mind egyetlen Csatlakozás felhőtárhelyhez képernyőről.**<br><br>
+**Az Evervideo szinte minden népszerű felhőtárhely-szolgáltatóhoz, önállóan üzemeltetett médiakiszolgálóhoz és fájlmegosztási protokollhoz csatlakozik – mind egyetlen Felhőtárhely csatlakoztatása képernyőről.**<br><br>
 
 **Személyes felhőtárhely:** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -222,24 +222,24 @@ A Prémium felhasználók korlátlan számú szolgáltatást csatlakoztathatnak;
 {{% ls-details title="Támogatja az Evervideo a Plex, Jellyfin, Emby, Subsonic és Navidrome rendszereket?" closed="true" %}}
 **Igen – az Evervideo natívan csatlakozik a Plex Media Serverhez, Jellyfinhez, Embyhez, Subsonichoz és Navidromhoz**, így az önállóan üzemeltetett videókönyvtárát közvetlenül streamelheti anélkül, hogy felfedné a mögöttes fájlmegosztást.<br><br>
 
-- **Plex Media Server** – koppintson a **Fájlok → Csatlakozás felhőtárhelyhez → Plex** elemre, jelentkezzen be Plex-fiókjával, és válasszon kiszolgálót. Az ugyanazon helyi hálózaton lévő Plex kiszolgálók automatikusan is felfedezhetők az **Elérhető eszközök** szakaszban.<br>
-- **Jellyfin** (nyílt forrású) – koppintson a **Fájlok → Csatlakozás felhőtárhelyhez → Jellyfin** elemre, adja meg a kiszolgáló URL-jét (valami olyasmi, mint `http://server-ip:8096`) és a hitelesítési adatokat.<br>
-- **Emby** (kereskedelmi) – koppintson a **Fájlok → Csatlakozás felhőtárhelyhez → Emby** elemre és adja meg a kiszolgáló URL-jét és bejelentkezési adatait.<br>
-- **Subsonic és Subsonic-kompatibilis kiszolgálók** – koppintson a **Fájlok → Csatlakozás felhőtárhelyhez → Subsonic** elemre, adja meg a kiszolgáló URL-jét és hitelesítési adatait. Ugyanez az API útvonal működik a **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** esetén is.<br><br>
+- **Plex Media Server** – koppintson a **Fájlok → Felhőtárhely csatlakoztatása → Plex** elemre, jelentkezzen be Plex-fiókjával, és válasszon kiszolgálót. Az ugyanazon helyi hálózaton lévő Plex kiszolgálók automatikusan is felfedezhetők a **Helyi hálózat → Elérhető eszközök** alatt.<br>
+- **Jellyfin** (nyílt forrású) – koppintson a **Fájlok → Felhőtárhely csatlakoztatása → Jellyfin** elemre, adja meg a kiszolgáló URL-jét (valami olyasmi, mint `http://server-ip:8096`) és a hitelesítési adatokat.<br>
+- **Emby** (kereskedelmi) – koppintson a **Fájlok → Felhőtárhely csatlakoztatása → Emby** elemre és adja meg a kiszolgáló URL-jét és bejelentkezési adatait.<br>
+- **Subsonic és Subsonic-kompatibilis kiszolgálók** – koppintson a **Fájlok → Felhőtárhely csatlakoztatása → Subsonic** elemre, adja meg a kiszolgáló URL-jét és hitelesítési adatait. Ugyanez az API útvonal működik a **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** és **Ampache** esetén is.<br><br>
 
-A csatlakozás után minden kiszolgáló megjelenik a felhőfiókok mellett a Fájlok fülön. Böngészhet Filmek, TV-sorozatok, Otthoni videók, Zene, Lejátszási listák és gyűjtemények között; letöltheti offline lejátszáshoz; sorba állíthatja elemeket a lejátszóban; és hozzáadhatja őket a globális Médiakönyvtárhoz – mindezt az Evervideóból kilépés nélkül.
+A csatlakozás után minden kiszolgáló megjelenik a felhőfiókok mellett a Fájlok fülön. Böngészhet Filmek, TV-sorozatok, Otthoni videók, Zene, Lejátszási listák és gyűjtemények között; letöltheti offline lejátszáshoz; sorba állíthatja elemeket a lejátszóban; és hozzáadhatja őket a globális Könyvtárhoz – mindezt az Evervideóból kilépés nélkül.
 {{% /ls-details %}}
 
 {{% ls-details title="Az Evervideo csatlakozik SMB, WebDAV, FTP/SFTP, NFS és DLNA protokollokon?" closed="true" %}}
 **Igen – az Evervideo minden főbb NAS és fájlmegosztási protokollt támogat: SMB (SMB1, SMB2, Auto), WebDAV (HTTP/HTTPS), FTP/FTPS, SFTP (jelszó vagy nyilvános kulcsú hitelesítés), NFS és DLNA/UPnP.**<br><br>
 
-Ez lehetővé teszi, hogy szinte bármely NAS eszközhöz (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), Linux/macOS/Windows fájlmegosztáshoz, önállóan üzemeltetett Nextcloud/ownCloud kiszolgálóhoz vagy bármely UPnP/DLNA médiaszerverhez csatlakozzon, mind a **Fájlok → Csatlakozás felhőtárhelyhez** menüből.
+Ez lehetővé teszi, hogy szinte bármely NAS eszközhöz (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), Linux/macOS/Windows fájlmegosztáshoz, önállóan üzemeltetett Nextcloud/ownCloud kiszolgálóhoz vagy bármely UPnP/DLNA médiaszerverhez csatlakozzon, mind a **Fájlok → Felhőtárhely csatlakoztatása** menüből.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evervideo az S3-kompatibilis objektumtárhelyet?" closed="true" %}}
 **Igen – az Evervideo tartalmaz egy S3-kompatibilis csatlakozót**, amely működik az **AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces** és bármely más olyan szolgáltatással, amely S3-API végpontot tesz elérhetővé.<br><br>
 
-Koppintson a **Fájlok → Csatlakozás felhőtárhelyhez → S3 tárhely** elemre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. A csatlakozás után a tároló úgy viselkedik, mint bármely más felhő – böngészhet, stremelhet, letölthet, sorba állíthat és hozzáadhat a könyvtárához.
+Koppintson a **Fájlok → Felhőtárhely csatlakoztatása → S3 tárhely** elemre, majd adja meg a végpont URL-jét, régiót, hozzáférési kulcsot, titkos kulcsot és a tároló nevét. A csatlakozás után a tároló úgy viselkedik, mint bármely más felhő – böngészhet, stremelhet, letölthet, sorba állíthat és hozzáadhat a könyvtárához.
 {{% /ls-details %}}
 
 {{% ls-details title="Lejátszhatok RTSP streameket (IP kamerák, IPTV) az Evervideóban?" closed="true" %}}
@@ -251,7 +251,7 @@ Koppintson a **Fájlok → Online hivatkozások → Hivatkozás hozzáadása** e
 {{% ls-details title="Hogyan vigyem át a videókat az Evervideóba a számítógépemről?" closed="true" %}}
 Csatlakoztathatja a számítógépét vagy személyes NAS-át SMB, WebDAV vagy DLNA protokollokon keresztül. Alternatívaként az iTunes File Sharing segítségével is átviheti a médiafájlokat.<br><br>
 
-Számítógép SMB protokollon való csatlakoztatásához koppintson a "Fájlok" "Csatlakozás felhőtárhelyhez" → SMB elemre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben smb://számítógép-ip-cím/megosztott-mappa-név formátumban, adja meg a bejelentkezési nevet és jelszót, majd koppintson a "Kész" elemre. Ha a csatlakozás sikeres, a csatlakoztatott tárhelyet a "Felhőtárhely" szakaszban látja.<br><br>
+Számítógép SMB protokollon való csatlakoztatásához koppintson a "Fájlok" "Felhőtárhely csatlakoztatása" → SMB elemre. Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben smb://számítógép-ip-cím/megosztott-mappa-név formátumban, adja meg a bejelentkezési nevet és jelszót, majd koppintson a "Kész" elemre. Ha a csatlakozás sikeres, a csatlakoztatott tárhelyet a "Felhőtárhely" szakaszban látja.<br><br>
 
 Teljes oktatóanyag itt érhető el:<br>
 [Fájlok átvitele számítógépről iPhone-ra SMB protokollon keresztül](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -300,19 +300,19 @@ Megjegyzés: Győződjön meg arról, hogy a JavaScript engedélyezve van, és a
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan használhatok USB flash meghajtót vagy SD kártyát az Evervideóval iPhone-on?" closed="true" %}}
-**Csatlakoztassa a meghajtót iPhone-jához, iPadjéhez vagy Macjéhez Lightning-USB, USB-C vagy kártyaolvasón keresztül, majd az Evervideóban nyissa meg a Fájlok → Fájlok ezen az iPhone-on → Mappa megnyitása menüt, navigáljon a meghajtóhoz, és válassza ki a videót.**<br><br>
+**Csatlakoztassa a meghajtót iPhone-jához, iPadjéhez vagy Macjéhez Lightning-USB, USB-C vagy kártyaolvasón keresztül, majd az Evervideóban nyissa meg a Fájlok → Fájlok ezen az iPhone-on → Mappák megnyitása… menüt, navigáljon a meghajtóhoz, és válassza ki a videót.**<br><br>
 
 Az Evervideo közvetlenül a meghajtóról játssza le a fájlokat anélkül, hogy a belső tárhelyre másolná azokat – tökéletes nagyon nagy 4K vagy HDR könyvtárakhoz. Apple Certified kártyaolvasókkal működik.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan importálhatok videókat az iOS Fotók könyvtárából?" closed="true" %}}
-**Nyissa meg a Médiakönyvtár fület → Fotók könyvtár az iOS Fotók alkalmazásban lévő minden videó böngészéséhez, Összes videó, Rövid, Közepes, Hosszú, Képernyőfelvételek és Fotóalbumok szerint rendezve.**<br><br>
+**Nyissa meg a Könyvtár fület → Fotókönyvtár az iOS Fotók alkalmazásban lévő minden videó böngészéséhez, Összes videó, Rövid, Közepes, Hosszú, Képernyőfelvételek és Fotóalbumok szerint rendezve.**<br><br>
 
 Nem kell semmit másolni a Fotókból – az Evervideo a helyükön játssza le azokat, teljes felirat-támogatással, Kép a képben funkcióval, equalizerrel és Chromecast/AirPlay támogatással. A kamerával készített felvételek, AirDropon kapott klipek, iCloudon megosztott albumok és Smart Albumok mind beleszámítanak.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan kereshetek videót, albumot vagy műfajt az Evervideóban?" closed="true" %}}
-**Koppintson a nagyítólencse ikonra bármely listában – Médiakönyvtár, Lejátszási listák, Albumok, Műfajok, Legutóbbiak, Kedvencek, vagy egy mappán belül – és gépelje be a nevet az eredmények azonnali szűréséhez.**<br><br>
+**Koppintson a nagyítólencse ikonra bármely listában – Könyvtár, Lejátszási listák, Albumok, Műfajok, Legutóbbiak, Kedvencek, vagy egy mappán belül – és gépelje be a nevet az eredmények azonnali szűréséhez.**<br><br>
 
 A keresés helyi és a videókönyvtár adatbázisán fut, így az eredmények még lassú hálózatokon is megjelennek a gépelés közben. Egy adott lejátszási listán, albumon vagy mappán belül is kereshet, hogy egyetlen videót találjon több száz közül. Címek, albumok, műfajok, mappák és lejátszási listák mind kereshetők.
 {{% /ls-details %}}
@@ -320,19 +320,19 @@ A keresés helyi és a videókönyvtár adatbázisán fut, így az eredmények m
 {{% ls-details title="Hogyan tekinthetek meg nemrég megtekintett videókat a lejátszási folyamattal?" closed="true" %}}
 **Nyissa meg a Legutóbbiak fület (az Evervideo alapértelmezés szerint itt nyílik meg) az összes nemrég megtekintett videó megtekintéséhez, mindegyik egy miniatűrrel és egy fájlonkénti megtekintési folyamatjelzővel, hogy bármelyiket egyetlen koppintással folytathassa.**<br><br>
 
-Az Evervideo nyilvántartja minden megtekintett videó lejátszási helyzetét, így még az explicitly nem könyvjelzőzött videók is pontosan ott folytathatók, ahol abbahagyta. Módosíthatja, hogy a Legutóbbiak lista hány bejegyzést tartson meg a **Beállítások → Médiakönyvtár → Legutóbbiak → Lista méretének módosítása** menüpontban. A listát M3U, CSV vagy TXT formátumban is exportálhatja a megtekintési előzmények mentéséhez, vagy törölheti a **Lista törlése** funkcióval egy friss kezdéshez.
+Az Evervideo nyilvántartja minden megtekintett videó lejátszási helyzetét, így még az explicitly nem könyvjelzőzött videók is pontosan ott folytathatók, ahol abbahagyta. Módosíthatja, hogy a Legutóbbiak lista hány bejegyzést tartson meg a **Beállítások → Könyvtár → Legutóbbiak → A lista elemeinek száma** menüpontban. A listát M3U, CSV vagy TXT formátumban is exportálhatja a megtekintési előzmények mentéséhez, vagy törölheti a **Lista törlése** funkcióval egy friss kezdéshez.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan adhatok hozzá videót a kedvencekhez az Evervideóban?" closed="true" %}}
-**Koppintson bármely videónál a "..." elemre, és válassza a Hozzáadás a kedvencekhez lehetőséget – a kedvencek a Médiakönyvtár → Kedvencek alatt, opcionálisan a Fájlok → Kedvencek alatt jelennek meg.**<br><br>
+**Koppintson bármely videónál a "..." elemre, és válassza a Hozzáadás a kedvencekhez lehetőséget – a kedvencek a Könyvtár → Kedvencek alatt, opcionálisan a Fájlok → Kedvencek alatt jelennek meg.**<br><br>
 
-Engedélyezze az **Egyidejű szerkesztést** a **Beállítások → Médiakönyvtár → Kedvencek** menüpontban a kedvencek tükrözéséhez a médiakönyvtár és a fájlszekció között. A kedvencek listáját M3U, CSV vagy TXT formátumban is exportálhatja biztonsági mentéshez, és a kedvenceket az alsó fülsávon lévő dedikált **Kedvencek** fülről is elérheti.
+Engedélyezze a **Párhuzamos szerkesztés** lehetőséget a **Beállítások → Könyvtár → Kedvencek** menüpontban a kedvencek tükrözéséhez a könyvtár és a fájlszekció között. A kedvencek listáját M3U, CSV vagy TXT formátumban is exportálhatja biztonsági mentéshez, és a kedvenceket az alsó fülsávon lévő dedikált **Kedvencek** fülről is elérheti.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan hozzak létre lejátszási listát az Evervideóban?" closed="true" %}}
 - Nyissa meg a Lejátszási listák szakaszt.<br>
 - Koppintson a "+" gombra vagy a jobb felső sarokban lévő "..." gombra, és válassza az "Új lejátszási lista" lehetőséget.<br>
-- Adjon nevet a lejátszási listának, és koppintson a "Mentés" elemre. Megjelenik a "Médiafájlok hozzáadása" párbeszédablak.<br>
+- Adjon nevet a lejátszási listának, és koppintson a "Mentés" elemre. Megjelenik a "Fájlok hozzáadása" párbeszédablak.<br>
 - Válassza ki a lejátszási listához hozzáadni kívánt műsorszámokat.<br><br>
 
 {{% /ls-details %}}
@@ -344,23 +344,23 @@ Az Evervideo értelmezi a lejátszási lista fájlt, megkeresi a hivatkozott vid
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan játsszak le helyileg letöltött videókat iPhone-on?" closed="true" %}}
-Miután telepítette az alkalmazást, nyissa meg a "Fájlok" képernyőt, és görgessen le az "Fájlok ezen az iPhone-on" szakaszig. Onnan válassza a "Fájlok megnyitása..." lehetőséget, ha több fájlt kell kiválasztania, vagy az "Mappa megnyitása..." lehetőséget, ha egy médiakönyvtárat szeretne kiválasztani. Az alkalmazás beolvassa a mappa tartalmát, és az összes talált médiafájl ki lesz választva. Navigáljon a médiakönyvtárhoz, koppintson a "Megnyitás" elemre a kiválasztás megerősítéséhez, és a fájlok hozzáadódnak a lejátszósorhoz. Ezek a fájlok közvetlenül a kiválasztott helyről lesznek lejátszva, anélkül hogy az alkalmazáscsomagba másolnák azokat.<br><br>
+Miután telepítette az alkalmazást, nyissa meg a "Fájlok" képernyőt, és görgessen le az "Fájlok ezen az iPhone-on" szakaszig. Onnan válassza a "Fájlok megnyitása..." lehetőséget, ha több fájlt kell kiválasztania, vagy a "Mappák megnyitása..." lehetőséget, ha egy médiakönyvtárat szeretne kiválasztani. Az alkalmazás beolvassa a mappa tartalmát, és az összes talált médiafájl ki lesz választva. Navigáljon a médiakönyvtárhoz, koppintson a "Megnyitás" elemre a kiválasztás megerősítéséhez, és a fájlok hozzáadódnak a lejátszósorhoz. Ezek a fájlok közvetlenül a kiválasztott helyről lesznek lejátszva, anélkül hogy az alkalmazáscsomagba másolnák azokat.<br><br>
 
 **Mappa hozzáadása a kedvencekhez a gyors hozzáféréshez**<br>
 Egyszerűsítse a folyamatot azzal, hogy hozzáadja az eszközén lévő mappát a kedvencekhez. Így nem kell minden alkalommal megismételnie a lépéseket, amikor zenét szeretne lejátszani. Nyissa meg a "Fájlok" képernyőt, görgessen a "Gyorselérés" szakaszhoz, és koppintson a "Kedvencek" elemre a "Kedvenc fájlok" képernyő eléréséhez. Koppintson a jobb felső sarokban lévő további műveletek gombra (három pont), és válassza a "Mappa hozzáadása" lehetőséget. Navigáljon a kívánt mappához, és koppintson a "Megnyitás" elemre a megerősítéshez. A mappa hozzáadódik a "Kedvenc fájlokhoz", gyors hozzáférést biztosítva a médiafájljaihoz.<br><br>
 
 **Helyi fájlok importálása a könyvtárba**<br>
-Ha helyi fájljait a könyvtárában szeretné rendszerezni, nyissa meg a "Könyvtár" képernyőt, koppintson a jobb felső sarokban lévő hárompontos gombra, és válassza az "+ Médiafájlok hozzáadása" lehetőséget. Válassza az "Fájlok ezen az eszközön" menüelemet, és koppintson a "Fájlok megnyitása..." elemre. Válassza ki a hozzáadni kívánt fájlokat, és koppintson a "Megnyitás" elemre a megerősítéshez. Az alkalmazás beolvassa a kiválasztott fájlokat, és metaadatok szerint rendezve hozzáadja azokat a könyvtárához.<br><br>
+Ha helyi fájljait a könyvtárában szeretné rendszerezni, nyissa meg a "Könyvtár" képernyőt, koppintson a jobb felső sarokban lévő hárompontos gombra, és válassza a "+ Multimédiás fájlok hozzáadása" lehetőséget. Válassza az "Az eszközön található fájlok" menüelemet, és koppintson a "Fájlok megnyitása..." elemre. Válassza ki a hozzáadni kívánt fájlokat, és koppintson a "Megnyitás" elemre a megerősítéshez. Az alkalmazás beolvassa a kiválasztott fájlokat, és metaadatok szerint rendezve hozzáadja azokat a könyvtárához.<br><br>
 
 **Helyi fájlok hozzáadása lejátszási listához**<br>
-Helyi fájlok lejátszási listához való hozzáadásához nyissa meg a "Lejátszási listák" képernyőt, és koppintson a jobb felső sarokban lévő további gombra. Válassza az "+ Új lejátszási lista" lehetőséget, adjon nevet az új lejátszási listának, és a következő képernyőn válassza az "Fájlok ezen az eszközön" opciót, majd koppintson a "Fájlok megnyitása..." elemre. Válassza ki a hozzáadni kívánt médiafájlokat, és koppintson a "Megnyitás" elemre a megerősítéshez. A fájlok hozzáadódnak a lejátszási listájához, ahol módosíthatja a műsorszámok sorrendjét és egyéb műveleteket hajthat végre a további gomb segítségével.<br><br>
+Helyi fájlok lejátszási listához való hozzáadásához nyissa meg a "Lejátszási listák" képernyőt, és koppintson a jobb felső sarokban lévő további gombra. Válassza az "+ Új lejátszási lista" lehetőséget, adjon nevet az új lejátszási listának, és a következő képernyőn válassza az "Az eszközön található fájlok" opciót, majd koppintson a "Fájlok megnyitása..." elemre. Válassza ki a hozzáadni kívánt médiafájlokat, és koppintson a "Megnyitás" elemre a megerősítéshez. A fájlok hozzáadódnak a lejátszási listájához, ahol módosíthatja a műsorszámok sorrendjét és egyéb műveleteket hajthat végre a további gomb segítségével.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezzem az offline módot az Evervideóban?" closed="true" %}}
 - Csatlakozás a felhőtárhelyhez:<br>
  • Lépjen a "Fájlok" fülre.<br>
- • Válassza a "Csatlakozás felhőtárhelyhez" lehetőséget, és kövesse az utasításokat a kívánt szolgáltatáshoz való csatlakozáshoz.<br><br>
+ • Válassza a "Felhőtárhely csatlakoztatása" lehetőséget, és kövesse az utasításokat a kívánt szolgáltatáshoz való csatlakozáshoz.<br><br>
 
 - Navigálás a médiafájlok mappájába:<br>
  • Nyissa meg a csatlakoztatott felhőtárhely-szolgáltatást, és keresse meg a médiamappáját.<br><br>
@@ -376,7 +376,7 @@ Helyi fájlok lejátszási listához való hozzáadásához nyissa meg a "Leját
  • Az alkalmazás folyamatosan figyeli a változásokat. Az online mappába hozzáadott új fájlok automatikusan letöltődnek.<br><br>
 
 - Keresési időkorlát beállítása:<br>
- • Lépjen a "Beállítások" > "Fájlkezelő" > "Offline mappák" > "Időintervallum" menüpontba a keresési gyakoriság beállításához.<br><br>
+ • Lépjen a "Beállítások" > "Fájlkezelő" > "Offline mappák szinkronizálási időköze" menüpontba a keresési gyakoriság beállításához.<br><br>
 
 - Manuális szinkronizálás:<br>
  • A manuális szinkronizáláshoz lépjen a "Beállítások" > "Fájlkezelő" > "Offline mappák" > "Szinkronizált offline mappák" menüpontba.<br>
@@ -408,13 +408,13 @@ Egy másik lehetőség videók letöltése YouTube-ról és importálása az Eve
 {{% ls-details title="Használhatom az Evervideót internetkapcsolat nélkül?" closed="true" %}}
 **Igen – miután letöltötte a videókat vagy engedélyezte az offline módot egy mappához, az Evervideo mindent teljesen offline lejátssza.**<br><br>
 
-Az offline tartalom a **Fájlok → Alkalmazásfájlok** alatt található, és repülőgép módban, repülőutakon és bármely Wi-Fi vagy mobiladat nélküli helyen működik. A csak felhőben tévő videók (amelyeket nem töltött le) szürkén jelennek meg, amíg vissza nem áll a kapcsolat. Utazáshoz engedélyezze az **Offline módot** a vonatkozó mappáknál, vagy töltse le az adott videókat az indulás előtt.
+Az offline tartalom a **Fájlok → Fájlok ebben az alkalmazásban** alatt található, és repülőgép módban, repülőutakon és bármely Wi-Fi vagy mobiladat nélküli helyen működik. A csak felhőben tévő videók (amelyeket nem töltött le) szürkén jelennek meg, amíg vissza nem áll a kapcsolat. Utazáshoz engedélyezze az **Offline módot** a vonatkozó mappáknál, vagy töltse le az adott videókat az indulás előtt.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan engedélyezzem a sötét módot az Evervideóban?" closed="true" %}}
 **Nyissa meg a Beállítások → Személyre szabás → Színséma menüpontot, majd válassza a Sötét, Világos vagy Alapértelmezett (amely követi a rendszer megjelenési beállításait) lehetőséget.**<br><br>
 
-Alternatív alkalmazásikonokat is választhat a **Beállítások → Személyre szabás → Alkalmazásikon** menüpontban (Prémium), és a **Háttérstílus** alatt elmosott poszter háttérként is beállíthat egyet.
+Alternatív alkalmazásikonokat is választhat a **Beállítások → Személyre szabás → Alkalmazásikon** menüpontban (Prémium).
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan változtassam meg az Evervideo felületének nyelvét?" closed="true" %}}
@@ -454,9 +454,9 @@ A biztonsági mentés tartalmazza a médiakönyvtár bejegyzéseit, lejátszási
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szabadítsam fel az Evervideo által elfoglalt tárhelyet?" closed="true" %}}
-**Nyissa meg a Beállítások → Fájlkezelő → Ideiglenes fájlok törlése és Beállítások → Médiakönyvtár → Albumborítók → Összes törlése menüpontokat a gyorsítótárak kiürítéséhez; a Fájlok fül segítségével törölje a már nem szükséges letöltött videókat.**<br><br>
+**Nyissa meg a Beállítások → Fájlkezelő → Ideiglenes fájlok → Összes törlése és Beállítások → Könyvtár → Albumborítók → Összes törlése menüpontokat a gyorsítótárak kiürítéséhez; a Fájlok fül segítségével törölje a már nem szükséges letöltött videókat.**<br><br>
 
-Az egyéni offline mappákat is eltávolíthatja a **Beállítások → Fájlkezelő → Szinkronizált offline mappák → "..." → Offline mód letiltása** menüpontban, amely törli a helyi másolatokat. A csak streaming videók egyáltalán nem használnak eszköztárhelyet. A **Lejátszógyorsítótár** mappa törlése a **Fájlok → Alkalmazásfájlok** alatt szintén felszabadíthat több gigabájtot a nagy bitsebességű 4K tartalom intenzív lejátszása után.
+Az egyéni offline mappákat is eltávolíthatja a **Beállítások → Fájlkezelő → Szinkronizált offline mappák → "..." → Offline mód letiltása** menüpontban, amely törli a helyi másolatokat. A csak streaming videók egyáltalán nem használnak eszköztárhelyet. A **Lejátszógyorsítótár** mappa törlése a **Fájlok → Fájlok ebben az alkalmazásban** alatt szintén felszabadíthat több gigabájtot a nagy bitsebességű 4K tartalom intenzív lejátszása után.
 {{% /ls-details %}}
 
 {{% ls-details title="Miért puffer vagy akad a felhővideóm?" closed="true" %}}
@@ -464,7 +464,7 @@ Az egyéni offline mappákat is eltávolíthatja a **Beállítások → Fájlkez
 
 Néhány gyakorlati tipp:<br>
 
-- **Növelje a puffert** a **Beállítások → Lejátszó → Fájlbetöltés → Előtöltési idő** menüpontban nagy bitsebességű 4K vagy HEVC tartalmakhoz.<br>
+- **Növelje a puffert** a **Beállítások → Multimédiás lejátszó → Általános → Fájl betöltése → Előzetes betöltési idő** menüpontban nagy bitsebességű 4K vagy HEVC tartalmakhoz.<br>
 - **Váltson Wi-Fi-re**, ha mobilhálózaton van, vagy menjen közelebb a routerhez.<br>
 - **Engedélyezze a hardveres dekódolást** a H.264 és HEVC esetén a **Beállítások → Lejátszó → Videó** menüpontban, hogy a CPU ne legyen szűk keresztmetszet.<br>
 - **Töltse le a fájlt offline lejátszáshoz**, ha a forrás lassabb a nézési sebességénél – a nagy 4K fájlok könnyen meghaladhatják a mobil sávszélességet.<br>

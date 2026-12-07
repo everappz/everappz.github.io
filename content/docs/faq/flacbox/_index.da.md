@@ -62,7 +62,7 @@ Du kan vælge mellem et **engangskøb på livstid** eller **to abonnementsindsti
 
 Når du indtaster dit brugernavn og din adgangskode, viser applikationen dig den officielle autorisationsside leveret af cloud-tjenestens udbyder, og hele autorisationsprocessen foregår uden for Flacbox. Cloud-udbyderen sender derefter en **auth-token** til applikationen efter vellykket autorisation, og denne token bruges til at foretage API-kald.<br><br>
 
-En auth-token er en digital nøgle, der giver tredjepartsapplikationer mulighed for at interagere med cloud-lagring. Tokenen gemmes på din enhed i **Apples sikre systemlagring (Keychain)**, som er krypteret og beskyttet af din enheds adgangskode eller biometrisk lås. Downloadede filer gemmes i applikationens **Documents**-mappe; du kan fjerne dem til enhver tid ved hjælp af den indbyggede filhåndtering.<br><br>
+En auth-token er en digital nøgle, der giver tredjepartsapplikationer mulighed for at interagere med cloud-lagring. Tokenen gemmes på din enhed i **Apples sikre systemlagring (Keychain)**, som er krypteret og beskyttet af din enheds adgangskode eller biometrisk lås. Downloadede filer gemmes i applikationens **Dokumenter**-mappe; du kan fjerne dem til enhver tid ved hjælp af den indbyggede filhåndtering.<br><br>
 
 Applikationen **deler ingen oplysninger** fra forbundne cloud-konti med Everappz, annoncører eller nogen tredjepart. Du kan til enhver tid tilbagekalde adgang til din cloud-konto ved at åbne kontoindstillingssiden i din webbrowser. For at tilbagekalde en auth-token skal du logge ind på din cloud-konto på nettet, navigere til sikkerheds- eller forbundne apps-siden og fjerne posten for Flacbox.<br><br>
 
@@ -72,20 +72,20 @@ Du kan også afbryde cloud-kontoen inde i selve applikationen — når du gør d
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan opretter jeg en afspilningsliste i Flacbox?" closed="true" %}}
-**For at oprette en afspilningsliste skal du åbne fanen Afspilningslister, trykke på '+' eller '...'-menuen, vælge 'Ny afspilningsliste', give den et navn og derefter vælge de numre, der skal tilføjes fra Bibliotek, Filer i denne applikation, Filer på denne enhed eller Forbindelser.**<br><br>
+**For at oprette en afspilningsliste skal du åbne fanen Playlister, trykke på '+' eller '...'-menuen, vælge 'Ny playliste', give den et navn og derefter vælge de numre, der skal tilføjes fra Bibliotek, Filer i denne applikation, Filer på denne enhed eller Forbindelser.**<br><br>
 
-- Åbn sektionen **Afspilningslister**.<br>
-- Tryk på knappen **+** eller knappen **'...'** i øverste højre hjørne og vælg **Ny afspilningsliste**.<br>
+- Åbn sektionen **Playlister**.<br>
+- Tryk på knappen **+** eller knappen **'...'** i øverste højre hjørne og vælg **Ny playliste**.<br>
 - Indtast et navn til afspilningslisten og tryk på **Gem**. Dialogboksen **Tilføj sange** vises.<br>
 - Vælg de numre, du vil tilføje til afspilningslisten, og tryk på **Færdig**.<br><br>
 
-Som standard kan hvert nummer kun tilføjes til en afspilningsliste én gang. For at tillade duplikatsange skal du aktivere **Indstillinger → Musikbibliotek → Afspilningslister → Dubletter i en afspilningsliste → Aktiver**. Du kan senere ændre sangrækkefølge, omdøbe afspilningslisten, redigere dens omslagsbillede, arkivere den som ZIP og eksportere den til M3U, CSV eller TXT.<br><br>
+Som standard kan hvert nummer kun tilføjes til en afspilningsliste én gang. For at tillade duplikatsange skal du aktivere **Indstillinger → Bibliotek → Playlister → Duplikater i en playliste**. Du kan senere ændre sangrækkefølge, omdøbe afspilningslisten, redigere dens omslagsbillede, arkivere den som ZIP og eksportere den til M3U, CSV eller TXT.<br><br>
 
 [Læs mere](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke cloud-tjenester, medieservere og protokoller understøtter Flacbox?" closed="true" %}}
-**Flacbox understøtter praktisk talt alle populære cloud-lagringstjenester, selvhostede medieservere, fildeling-protokoller og S3-kompatible objektlagre — alt fra én forbindelsesside.**<br><br>
+**Flacbox understøtter praktisk talt alle populære cloud-lagringstjenester, selvhostede medieservere, fildeling-protokoller og S3-kompatible objektlagre — alt fra én skærm, Opret forbindelse til en cloud-lagring.**<br><br>
 
 **Personlig cloud-lagring:** iCloud Drive · Google Drive · Dropbox · OneDrive (Personlig og Erhverv) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -116,49 +116,49 @@ Flacbox bruger en **10-bånds equalizer**, og EQ er også tilgængelig under Air
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg offlinetilstand i Flacbox?" closed="true" %}}
-**Forbind en cloud-tjeneste, find en musikmappe, tryk på 'Flere handlinger → Aktivere offline-tilstand' — mappen og alle nye filer, der tilføjes til den, downloades automatisk til Lokale filer → Offline mapper.**<br><br>
+**Forbind en cloud-tjeneste, find en musikmappe, tryk på 'Flere handlinger → Aktivér offlinetilstand' — mappen og alle nye filer, der tilføjes til den, downloades automatisk til Lokale filer → Offlinemapper.**<br><br>
 
-- **Forbind en cloud-tjeneste:** åbn fanen **Forbindelser**. Vælg **Forbind en cloud-tjeneste** og følg vejledningerne.<br>
+- **Forbind en cloud-tjeneste:** åbn fanen **Forbindelser**. Vælg **Opret forbindelse til en cloud-lagring** og følg vejledningerne.<br>
 - **Naviger til musikmappen:** åbn den forbundne cloud-tjeneste og find din musikmappe.<br>
-- **Aktiver offlinetilstand:** tryk på knappen **'...'** ud for mappenavnet og vælg **Aktivere offline-tilstand**.<br>
-- **Download indhold:** den valgte mappe og alt dens indhold vil blive downloadet til **Lokale filer → Offline mapper**.<br>
+- **Aktiver offlinetilstand:** tryk på knappen **'...'** ud for mappenavnet og vælg **Aktivér offlinetilstand**.<br>
+- **Download indhold:** den valgte mappe og alt dens indhold vil blive downloadet til **Lokale filer → Offlinemapper**.<br>
 - **Automatiske opdateringer:** appen scanner løbende for ændringer. Nye filer, der tilføjes til online-mappen, downloades automatisk.<br>
-- **Konfigurer scanningstimeout:** gå til **Indstillinger → Filhåndtering → Offline mapper → Tidsinterval** for at indstille scanningsfrekvensen.<br>
-- **Manuel synkronisering:** for at synkronisere manuelt skal du gå til **Indstillinger → Filhåndtering → Offline mapper → Synkroniserede offline mapper**. Tryk på **'...'** og vælg **Start synkronisering**.<br><br>
+- **Konfigurer scanningstimeout:** gå til **Indstillinger → Filhåndtering → Synkroniseringsinterval for offlinemapper** for at indstille scanningsfrekvensen.<br>
+- **Manuel synkronisering:** for at synkronisere manuelt skal du gå til **Indstillinger → Filhåndtering → Offlinemapper → Synkroniserede offlinemapper**. Tryk på **'...'** og vælg **Start synkronisering**.<br><br>
 
 [Læs mere](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan afspiller jeg lokalt downloadet musik på iPhone?" closed="true" %}}
-**Åbn Lokale filer, rul til 'Filer på denne iPhone', tryk på 'Åbn filer…' eller 'Åbn mappe…' og vælg de lydfiler eller den mappe, du vil afspille.**<br><br>
+**Åbn Lokale filer, rul til 'Filer på denne iPhone', tryk på 'Åbn filerne…' eller 'Åbn en mappe…' og vælg de lydfiler eller den mappe, du vil afspille.**<br><br>
 
 Appen scanner mappens indhold, tilføjer fundne lydfiler til afspillerens kø og afspiller dem direkte fra deres originale placering uden at kopiere noget til applikationspakken.<br><br>
 
 **Tilføjelse af en mappe til Favoritter for hurtig adgang**<br>
-Åbn skærmen **Lokale filer**, rul til **Hurtig adgang** og tryk på **Favoritter** for at få adgang til skærmen **Foretrukne filer**. Tryk på knappen for flere handlinger **'...'** i øverste højre hjørne og vælg **Tilføj mappe**. Naviger til den ønskede mappe og tryk på **Åbn** for at bekræfte. Din mappe vil blive tilføjet til **Foretrukne filer**, hvilket giver dig hurtig adgang til din musik uden at gentage trinene.<br><br>
+Åbn skærmen **Lokale filer**, rul til **Hurtig adgang** og tryk på **Favoritter** for at få adgang til skærmen **Favoritfiler**. Tryk på knappen for flere handlinger **'...'** i øverste højre hjørne og vælg **Tilføj mappe**. Naviger til den ønskede mappe og tryk på **Åbn** for at bekræfte. Din mappe vil blive tilføjet til **Favoritfiler**, hvilket giver dig hurtig adgang til din musik uden at gentage trinene.<br><br>
 
 **Import af lokale filer til musikbiblioteket**<br>
-Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, skal du åbne skærmen **Musikbibliotek**, trykke på tre-prikker-knappen i øverste højre hjørne og vælge **+ Tilføj musik**. Vælg menupunktet **Lokale filer**, rul ned til sektionen **Filer på denne iPhone** og tryk på **Åbn filer…**. Vælg de filer, du vil tilføje, og tryk på **Åbn** for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit musikbibliotek, organiseret efter metadata som kunstner, album og genre.<br><br>
+Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, skal du åbne skærmen **Bibliotek**, trykke på tre-prikker-knappen i øverste højre hjørne og vælge **+ Tilføj musik**. Vælg menupunktet **Lokale filer**, rul ned til sektionen **Filer på denne iPhone** og tryk på **Åbn filerne…**. Vælg de filer, du vil tilføje, og tryk på **Åbn** for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit musikbibliotek, organiseret efter metadata som kunstner, album og genre.<br><br>
 
 **Tilføjelse af lokale filer til en afspilningsliste**<br>
-For at tilføje lokale filer til en afspilningsliste skal du åbne skærmen **Afspilningslister** og trykke på mere-knappen i øverste højre hjørne. Vælg **+ Ny afspilningsliste**, indtast et navn til din nye afspilningsliste, og på den næste skærm skal du vælge indstillingen **Lokale filer**. Rul ned til sektionen **Filer på denne iPhone** og tryk på **Åbn filer…**. Vælg de lydfiler, du vil tilføje, og tryk på **Åbn** for at bekræfte. Filerne vil blive tilføjet til din afspilningsliste, hvor du kan ændre sangrækkefølgen og udføre andre handlinger ved hjælp af mere-knappen.<br><br>
+For at tilføje lokale filer til en afspilningsliste skal du åbne skærmen **Playlister** og trykke på mere-knappen i øverste højre hjørne. Vælg **+ Ny afspilningsliste**, indtast et navn til din nye afspilningsliste, og på den næste skærm skal du vælge indstillingen **Lokale filer**. Rul ned til sektionen **Filer på denne iPhone** og tryk på **Åbn filerne…**. Vælg de lydfiler, du vil tilføje, og tryk på **Åbn** for at bekræfte. Filerne vil blive tilføjet til din afspilningsliste, hvor du kan ændre sangrækkefølgen og udføre andre handlinger ved hjælp af mere-knappen.<br><br>
 
 [Læs mere](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg genoptage en afspilningsliste fra hvor jeg slap?" closed="true" %}}
-**Aktiver 'Gem lydafspillertilstand' i Indstillinger → Lydafspiller → Generelt, og tryk derefter på 'Fortsæt afspilning' øverst på en afspilningsliste, album, kunstner eller mappe for at genoptage fra den præcise sidste position.**<br><br>
+**Aktiver 'Gem afspilningskø' i Indstillinger → Lydafspiller → Generelt, og tryk derefter på 'Fortsæt afspilning' øverst på en afspilningsliste, album, kunstner eller mappe for at genoptage fra den præcise sidste position.**<br><br>
 
 Når du skifter til en anden afspilningsliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumsomslaget: **Søg, Fortsæt afspilning, Afspil alle** og **Bland alle**. Tryk på **Fortsæt afspilning** for at genoptage afspilningslisten fra den sidst gemte tilstand og medieposition. Du kan også aktivere **Gem afspilningsposition** for at huske positionen inden for hvert enkelt nummer — praktisk til lydbøger og lange mixes.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser jeg sangtekster i Flacbox?" closed="true" %}}
-**Åbn den fuldskærms lydafspiller, tryk på '...' → Vis kommentarer, og stryg for at skifte mellem tilstande for Kommentarer, Indlejrede tekster og LRC-fil.**<br><br>
+**Åbn den fuldskærms lydafspiller, tryk på '...' → Sangtekster, og stryg for at skifte mellem tilstande for Kommentarer, Indlejrede tekster og LRC-fil.**<br><br>
 
 1. Start afspilning af et nummer.<br>
 2. Åbn den fuldskærms lydafspiller.<br>
 3. Tryk på knappen **Flere handlinger** i øverste højre hjørne.<br>
-4. Vælg **Vis kommentarer**.<br>
+4. Vælg **Sangtekster**.<br>
 5. Stryg til højre for at skifte mellem tilstande **Kommentarer**, **Indlejrede tekster** og **LRC-fil**.<br><br>
 
 **Tilstande:**<br>
@@ -172,7 +172,7 @@ Når du skifter til en anden afspilningsliste og vender tilbage, vil du se fire 
 {{% ls-details title="Hvordan overfører jeg musik til Flacbox fra min computer?" closed="true" %}}
 **Du kan overføre musik til Flacbox via SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive eller via iTunes / Finder-fildeling — enhver metode, der eksponerer filerne til din enhed, fungerer.**<br><br>
 
-For at forbinde en computer ved hjælp af **SMB**-protokollen skal du trykke på **Forbind en cloud-tjeneste → SMB**. Indtast computerens IP-adresse og den delte mappes navn i URL-feltet ved hjælp af formatet `smb://computer-ip-address/shared-folder-name`, indtast dit brugernavn og din adgangskode, og tryk derefter på **Færdig**. Hvis forbindelsen er vellykket, vises share'en i sektionen **Cloud-tjenester** på Forbindelser-skærmen.<br><br>
+For at forbinde en computer ved hjælp af **SMB**-protokollen skal du trykke på **Opret forbindelse til en cloud-lagring → SMB**. Indtast computerens IP-adresse og den delte mappes navn i URL-feltet ved hjælp af formatet `smb://computer-ip-address/shared-folder-name`, indtast dit brugernavn og din adgangskode, og tryk derefter på **Færdig**. Hvis forbindelsen er vellykket, vises share'en i sektionen **Cloud-lagring** på Forbindelser-skærmen.<br><br>
 
 [Komplet vejledning: overfør dine filer fra computeren til iPhone ved hjælp af SMB-protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -180,7 +180,7 @@ For **WebDAV** er alle trin de samme bortset fra URL-feltet — brug `http://ser
 
 [Komplet vejledning: sådan forbinder du NAS-lagring ved hjælp af WebDAV og lytter til musik på din iPhone eller Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-**Wi-Fi Drive** er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst ved hjælp af enhver desktop-webbrowser. For at bruge denne funktion skal din enhed og computer være på det samme Wi-Fi-netværk. Åbn **Forbindelser → Computer → Forbinde ved hjælp af Wi-Fi** og aktiver serveren. Åbn derefter en desktop-browser og indtast den URL, som appen viser. Du kan trække og slippe filer fra din computer til den åbne webside, og de vil vises på din enhed næsten øjeblikkeligt.<br><br>
+**Wi-Fi Drive** er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst ved hjælp af enhver desktop-webbrowser. For at bruge denne funktion skal din enhed og computer være på det samme Wi-Fi-netværk. Åbn **Forbindelser → Computer → Opret forbindelse via Wi-Fi** og aktiver serveren. Åbn derefter en desktop-browser og indtast den URL, som appen viser. Du kan trække og slippe filer fra din computer til den åbne webside, og de vil vises på din enhed næsten øjeblikkeligt.<br><br>
 
 [Mere detaljeret vejledning: sådan overfører du filer trådløst fra en computer til iPhone ved hjælp af WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -193,7 +193,7 @@ Med **DLNA** kan du også konfigurere en DLNA-medieserver og streame din musik f
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan downloader jeg musik fra cloud-lagring i Flacbox?" closed="true" %}}
-**Åbn den forbundne cloud-tjeneste, naviger til en mappe, tryk på '...' → Vælg, vælg filer og tryk på Downloade — de gemmes i Lokale filer til offline afspilning.**<br><br>
+**Åbn den forbundne cloud-tjeneste, naviger til en mappe, tryk på '...' → Vælg, vælg filer og tryk på Download — de gemmes i Lokale filer til offline afspilning.**<br><br>
 
 Inden du kan downloade musik og lytte offline, skal du forbinde mindst én cloud-konto. Åbn skærmen **Forbindelser** og tilføj din konto.<br><br>
 
@@ -201,13 +201,13 @@ Inden du kan downloade musik og lytte offline, skal du forbinde mindst én cloud
 - Åbn den forbundne cloud-tjeneste.<br>
 - Naviger ind i den mappe, der indeholder den musik, du vil downloade.<br>
 - Tryk på knappen **'...'** i øverste højre hjørne og vælg **Vælg**.<br>
-- Vælg de filer, du vil downloade, og tryk på knappen **Downloade** nederst på skærmen.<br>
-- Spor fremgangen i **Lokale filer → Overførsels-kø**.<br><br>
+- Vælg de filer, du vil downloade, og tryk på knappen **Download** nederst på skærmen.<br>
+- Spor fremgangen i **Lokale filer → Filoverførsler**.<br><br>
 
 **Sådan aktiverer du offlinetilstand for en kunstner, album, afspilningsliste eller genre:**<br>
 - Åbn skærmen **Kunstner / Album / Afspilningsliste / Genre**.<br>
 - Tryk på afkrydsningsfeltet **Offlinetilstand** under omslagskunsten.<br>
-- Den downloadede samling vises i sektionen **Offline musik** i dit musikbibliotek.<br><br>
+- Den downloadede samling vises i sektionen **Offlinemusik** i dit musikbibliotek.<br><br>
 
 [Læs offline-tilstandsvejledningen](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -228,9 +228,9 @@ Her er den komplette liste over understøttede filudvidelser:<br><br>
 - For **cloud-filer** skal du forbinde tjenester som iCloud Drive, Google Drive, Dropbox og andre inde i Flacbox-appen for at få adgang til dine lydbøger eksternt.<br><br>
 
 **Afspilningsfunktioner**<br>
-- Naviger til dine lydbøger via **Musikbibliotek** eller **Lokale filer**.<br>
+- Naviger til dine lydbøger via **Bibliotek** eller **Lokale filer**.<br>
 - Flacbox understøtter **afspilning, pause, spring** og **justerbar afspilningshastighed**.<br>
-- Aktiver knapper for **Spring tid** i indstillinger til hurtig navigation med 15, 30, 60 eller et andet interval.<br>
+- Aktiver knapperne **Spring tid frem** og **Spring tid tilbage** i indstillinger til hurtig navigation med 15, 30, 60 eller et andet interval.<br>
 - Opret **Lyd-bogmærker** for at gemme din plads — perfekt til kapitler eller yndlingspassager.<br>
 - Brug **Fortsæt afspilning** for at genoptage fra hvor du slap, selv efter at have lukket appen.<br><br>
 
@@ -247,13 +247,13 @@ Flacbox giver en fuldt udbygget løsning for lydbogsentusiaster på iPhone, iPad
 **Ja — Flacbox understøtter NAS-forbindelser ved hjælp af SMB, WebDAV, FTP / FTPS, SFTP, NFS og DLNA / UPnP-protokoller, hvilket betyder, at det fungerer med Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** og enhver anden NAS, der eksponerer en af disse standardprotokoller.<br><br>
 
 **Sådan forbinder du en NAS ved hjælp af SMB-protokol:**<br>
-- Tryk på **Forbind en cloud-tjeneste → SMB**.<br>
+- Tryk på **Opret forbindelse til en cloud-lagring → SMB**.<br>
 - Indtast NAS-serverens IP-adresse og delt mappenavn i formatet `smb://your-ip/shared-folder`.<br>
 - Vælg protokolversion: **Auto**, **SMB1** eller **SMB2**.<br>
 - Indtast dit brugernavn og din adgangskode (hvis det kræves).<br>
 - Tryk på **Færdig**.<br><br>
 
-Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-tjenester**.<br>
+Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-lagring**.<br>
 [Læs den komplette vejledning](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Sådan forbinder du via WebDAV-protokol:**<br>
@@ -277,20 +277,20 @@ Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-tjenester*
 {{% ls-details title="Understøtter Flacbox Plex, Jellyfin, Emby, Subsonic og Navidrome?" closed="true" %}}
 **Ja — Flacbox forbinder native til Plex Media Server, Jellyfin, Emby, Subsonic og Navidrome**, så du kan streame dit selvhostede musikbibliotek uden nogensinde at eksponere den underliggende fildeling.<br><br>
 
-- **Plex Media Server** — tryk på **Forbind til cloud-lagring → Plex**, log ind med din Plex-konto og vælg en server. Plex-servere på det samme lokale netværk opdages også automatisk i **Tilgængelige enheder**.<br>
-- **Jellyfin** (open-source) — tryk på **Forbind til cloud-lagring → Jellyfin**, indtast din server-URL (noget som `http://server-ip:8096`) og legitimationsoplysninger.<br>
-- **Emby** — tryk på **Forbind til cloud-lagring → Emby**, og indtast derefter server-URL og logon.<br>
-- **Subsonic og Subsonic-kompatible servere** — tryk på **Forbind til cloud-lagring → Subsonic**, indtast server-URL og legitimationsoplysninger. Dette fungerer med den originale **Subsonic**-server samt **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** og **Ampache** — alt hvad der taler Subsonic API.<br><br>
+- **Plex Media Server** — tryk på **Opret forbindelse til en cloud-lagring → Plex**, log ind med din Plex-konto og vælg en server. Plex-servere på det samme lokale netværk opdages også automatisk i **Tilgængelige enheder**.<br>
+- **Jellyfin** (open-source) — tryk på **Opret forbindelse til en cloud-lagring → Jellyfin**, indtast din server-URL (noget som `http://server-ip:8096`) og legitimationsoplysninger.<br>
+- **Emby** — tryk på **Opret forbindelse til en cloud-lagring → Emby**, og indtast derefter server-URL og logon.<br>
+- **Subsonic og Subsonic-kompatible servere** — tryk på **Opret forbindelse til en cloud-lagring → Subsonic**, indtast server-URL og legitimationsoplysninger. Dette fungerer med den originale **Subsonic**-server samt **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** og **Ampache** — alt hvad der taler Subsonic API.<br><br>
 
-Når forbindelsen er oprettet, vises serveren ved siden af dine cloud-konti på Forbindelser-skærmen. Du kan gennemse efter Kunstnere, Albums, Genrer, Afspilningslister og serverens eget mappeformat, downloade numre til offline afspilning, sætte dem i kø i lydafspilleren og endda trække dem ind i Flacbox's musikbibliotek, så de vises i dine globale Kunstnere / Albums / Genrer / Komponister-visninger.
+Når forbindelsen er oprettet, vises serveren ved siden af dine cloud-konti på Forbindelser-skærmen. Du kan gennemse efter Kunstnere, Albums, Genrer, Playlister og serverens eget mappeformat, downloade numre til offline afspilning, sætte dem i kø i lydafspilleren og endda trække dem ind i Flacbox's musikbibliotek, så de vises i dine globale Kunstnere / Albums / Genrer / Komponister-visninger.
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter Flacbox FTP, FTPS, SFTP og NFS?" closed="true" %}}
 **Ja — Flacbox understøtter de klassiske Unix-filoverførselsprotokol: FTP, FTPS, SFTP (SSH File Transfer Protocol) og NFS.**<br><br>
 
-- **FTP / FTPS** — tryk på **Forbind til cloud-lagring → FTP**, indtast vært-URL i formatet `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angiv dit brugernavn og adgangskode, og tryk derefter på **Færdig**.<br>
-- **SFTP** — tryk på **Forbind til cloud-lagring → SFTP**, indtast serveradressen og godkend med enten en adgangskode eller et SSH-nøglepar. SFTP fungerer med NAS-enheder, Linux-værter og enhver server, der kører `sshd`.<br>
-- **NFS (Network File System)** — tryk på **Forbind til cloud-lagring → NFS** og indtast serveradressen og den eksporterede sti. Praktisk til Linux-værter, BSD-servere og NAS-enheder, der foretrækker NFS frem for SMB.<br><br>
+- **FTP / FTPS** — tryk på **Opret forbindelse til en cloud-lagring → FTP**, indtast vært-URL i formatet `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angiv dit brugernavn og adgangskode, og tryk derefter på **Færdig**.<br>
+- **SFTP** — tryk på **Opret forbindelse til en cloud-lagring → SFTP**, indtast serveradressen og godkend med enten en adgangskode eller et SSH-nøglepar. SFTP fungerer med NAS-enheder, Linux-værter og enhver server, der kører `sshd`.<br>
+- **NFS (Network File System)** — tryk på **Opret forbindelse til en cloud-lagring → NFS** og indtast serveradressen og den eksporterede sti. Praktisk til Linux-værter, BSD-servere og NAS-enheder, der foretrækker NFS frem for SMB.<br><br>
 
 Dette er oven i **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** og **DLNA / UPnP**, som Flacbox også understøtter native.
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ Dette er oven i **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** og **DLNA / UP
 {{% ls-details title="Understøtter Flacbox S3-kompatibelt objektlager (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Ja — Flacbox inkluderer en S3-kompatibel connector, der fungerer med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og enhver anden tjeneste, der eksponerer et S3-API-endpoint.**<br><br>
 
-Tryk på **Forbind til cloud-lagring → S3-lagring**, og indtast derefter endpoint-URL, region, adgangsnøgle, hemmelig nøgle og bucket-navn. Når forbindelsen er oprettet, vises bucket'en ved siden af dine andre cloud-tjenester — du kan gennemse, streame, downloade, synkronisere og tilføje numre til dit musikbibliotek på præcis samme måde.
+Tryk på **Opret forbindelse til en cloud-lagring → S3-lagring**, og indtast derefter endpoint-URL, region, adgangsnøgle, hemmelig nøgle og bucket-navn. Når forbindelsen er oprettet, vises bucket'en ved siden af dine andre cloud-tjenester — du kan gennemse, streame, downloade, synkronisere og tilføje numre til dit musikbibliotek på præcis samme måde.
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter Flacbox Apple CarPlay?" closed="true" %}}
@@ -306,7 +306,7 @@ Tryk på **Forbind til cloud-lagring → S3-lagring**, og indtast derefter endpo
 
 Du kan streame fra cloud-lagring, afspille offline-numre, styre shuffle, gentagelse, kø-administration og endda **lyd-equalizeren** uden at tage din telefon. For at bruge CarPlay skal du sikre dig, at Siri er aktiveret på din iPhone, og derefter forbinde den til dit køretøj via **USB eller trådløs CarPlay**.<br><br>
 
-Finjuster CarPlay-oplevelsen i **Indstillinger → CarPlay** — sorteringsindstillinger, grænse for indholdsindlæsning (paginering), menuitems gradientfarve, om billeder vises til hurtigere indlæsning på store biblioteker og **Sæt afspilning på pause ved tilslutning** for at undgå pludselig høj lyd.<br><br>
+Finjuster CarPlay-oplevelsen i **Indstillinger → CarPlay** — sorteringsindstillinger, elementer pr. side (paginering), farveskema, og om billeder vises til hurtigere indlæsning på store biblioteker.<br><br>
 
 [Læs den komplette vejledning](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -316,7 +316,7 @@ Finjuster CarPlay-oplevelsen i **Indstillinger → CarPlay** — sorteringsindst
 
 **Trådløs overførsel ved hjælp af en desktop-browser**<br>
 1. Start appen: åbn Flacbox.<br>
-2. Forbind via Wi-Fi: gå til **Forbindelser → Computer → Forbinde ved hjælp af Wi-Fi**.<br>
+2. Forbind via Wi-Fi: gå til **Forbindelser → Computer → Opret forbindelse via Wi-Fi**.<br>
 3. (Valgfrit) Tilføj sikkerhed: indtast et brugernavn og en adgangskode, hvis det er nødvendigt.<br>
 4. Start Wi-Fi Drive: tryk på **Start Wi-Fi Drive** og kopier den angivne URL.<br>
 5. Åbn en browser (Safari, Chrome, Opera, Firefox osv.) og indtast URL'en.<br>
@@ -341,23 +341,23 @@ Bemærk: Sørg for, at JavaScript er aktiveret, og at du bruger den nyeste brows
 {{% ls-details title="Afspiller Flacbox FLAC på iPhone?" closed="true" %}}
 **Ja — Flacbox afspiller FLAC-tabsfri lyd native på iPhone, iPad og Mac**, herunder meget højopløsningsfiler med fuld understøttelse af indlejret albumomslag, tekster og metadata.<br><br>
 
-FLAC-filer streamer direkte fra forbundet cloud-lagring eller afspilles lokalt uden konvertering eller omkodning. For bedste resultater med meget højopløsningsfiler skal du lade **Lydkodec** være indstillet til **Systemkodek + FFmpeg** eller vælge **FFmpeg** i **Indstillinger → Lydafspiller → Generelt**, så du også kan justere samplingsrate og tonekorrektion.
+FLAC-filer streamer direkte fra forbundet cloud-lagring eller afspilles lokalt uden konvertering eller omkodning. For bedste resultater med meget højopløsningsfiler skal du lade **Afspilningsmotor** være indstillet til **Standard** eller vælge **Universel** (FFmpeg) i **Indstillinger → Lydafspiller → Generelt**, så du også kan justere samplingsrate og tonekorrektion.
 {{% /ls-details %}}
 
 {{% ls-details title="Afspiller Flacbox DSD-, DSF- og DFF-filer?" closed="true" %}}
 **Ja — Flacbox afspiller DSD-familieformater (DSF, DFF) via sin medfølgende FFmpeg-motor.** De fleste forbruger-DAC'er accepterer ikke native DSD via Lightning / USB-C, så DSD dekodes til PCM i realtid inden output.<br><br>
 
-For bedste resultater med DSD skal du skifte **Lydkodec** til **FFmpeg** i **Indstillinger → Lydafspiller → Generelt** og vælge en **Lyd-output-samplingsrate** på **88,2 kHz** eller **96 kHz**, der matcher din DAC. Par Flacbox med en USB- eller Lightning-DAC for fuldt transparent dekodning.
+For bedste resultater med DSD skal du skifte **Afspilningsmotor** til **Universel** i **Indstillinger → Lydafspiller → Generelt** og vælge en **Samplingsfrekvens for lydudgang** på **88,2 kHz** eller **96 kHz**, der matcher din DAC. Par Flacbox med en USB- eller Lightning-DAC for fuldt transparent dekodning.
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter Flacbox Hi-Res-lyd (24-bit / 96 kHz)?" closed="true" %}}
-**Ja — Flacbox understøtter Hi-Res lydafspilning via FFmpeg-motoren med konfigurerbare output-samplingsrater på 44,1, 48, 64, 88,2 og 96 kHz.**<br><br>
+**Ja — Flacbox understøtter Hi-Res lydafspilning via FFmpeg-motoren med konfigurerbare output-samplingsrater fra 8 kHz til 384 kHz (herunder 44,1, 48, 88,2, 96, 176,4, 192, 352,8 og 384 kHz).**<br><br>
 
-I **Indstillinger → Lydafspiller → Generelt** skal du skifte **Lydkodec** til **FFmpeg** og derefter vælge din foretrukne **Lyd-output-samplingsrate** og antal kanaler. Par dette med en kompatibel **ekstern DAC eller USB / Lightning-lydgrænseflade** for at få bit-perfekt output fra din iPhone, iPad eller Mac.
+I **Indstillinger → Lydafspiller → Generelt** skal du skifte **Afspilningsmotor** til **Universel** og derefter vælge din foretrukne **Samplingsfrekvens for lydudgang** og antal kanaler. Par dette med en kompatibel **ekstern DAC eller USB / Lightning-lydgrænseflade** for at få bit-perfekt output fra din iPhone, iPad eller Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan bruger jeg en ekstern USB DAC med Flacbox?" closed="true" %}}
-**Tilslut din USB DAC til iPhone, iPad eller Mac (via Lightning-til-USB, USB-C eller direkte), og skift derefter i Indstillinger → Lydafspiller → Generelt til FFmpeg-kodecen og vælg den samplingsrate og det kanalantal, som din DAC forventer.**<br><br>
+**Tilslut din USB DAC til iPhone, iPad eller Mac (via Lightning-til-USB, USB-C eller direkte), og skift derefter i Indstillinger → Lydafspiller → Generelt afspilningsmotoren til Universel og vælg den samplingsrate og det kanalantal, som din DAC forventer.**<br><br>
 
 Mange audiofil-DAC'er foretrækker **88,2 kHz** eller **96 kHz** med **Stereo**-output. Sænk den **Foretrukne lyd-output IO-buffertid** til ca. **5 ms (0,005 s)** for lav latens, og øg den derefter lidt, hvis du hører glitches. Flacbox fungerer med de fleste klasse-kompatible USB DAC'er og Lightning DAC'er, herunder tilbud fra AudioQuest, iFi, Chord, FiiO, Topping og andre.
 {{% /ls-details %}}
@@ -369,19 +369,19 @@ Ingen konvertering er nødvendig: læg filerne i iCloud Drive, Dropbox, Google D
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter Flacbox flerkanals- eller 5.1 surround-output?" closed="true" %}}
-**Ja — Flacbox lader dig vælge Mono, Stereo, Center/Venstre/Højre, Center/Venstre/Højre/Surround, ITU BS.775-1, 5.1 Surround og SDDS** i **Indstillinger → Lydafspiller → Generelt → Antal lyd-output-kanaler** (FFmpeg-kodec påkrævet).<br><br>
+**Ja — Flacbox lader dig vælge Mono, Stereo, Center/Venstre/Højre, Center/Venstre/Højre/Surround, ITU BS.775-1, 5.1 Surround og SDDS** i **Indstillinger → Lydafspiller → Generelt → Antal kanaler for lydudgang** (afspilningsmotoren Universel påkrævet).<br><br>
 
 Dette er nyttigt med eksterne flerkanals-DAC'er og AV-modtagere. De fleste brugere bør holde sig til **Stereo**, medmindre de har specifik flerkanals-hardware forbundet, da iPhones indbyggede højttalere og de fleste hovedtelefoner kun er stereo.
 {{% /ls-details %}}
 
 {{% ls-details title="Understøtter Flacbox tonekorrektion?" closed="true" %}}
-**Ja — Flacbox tilbyder tonekorrektion i et bredt område fra -1000 til +1000 cent**, konfigurerbar i **Indstillinger → Lydafspiller → Tonekorrektion**.<br><br>
+**Ja — Flacbox tilbyder tonekorrektion i et bredt område fra -1000 til +1000 cent**, konfigurerbar i **Indstillinger → Lydafspiller → Tonehøjdekorrektion**.<br><br>
 
-Brug **Præcis tilstand** (tryk på konfigurationsikonet i øverste højre hjørne) for finere justeringer. Tonekorrektion er tilgængelig i **FFmpeg**-kodec-stien, så sørg for, at du har valgt **FFmpeg** under **Indstillinger → Lydafspiller → Generelt → Lydkodec** for at få adgang til det.
+Brug **Præcis tilstand** (tryk på konfigurationsikonet i øverste højre hjørne) for finere justeringer. Tonekorrektion er tilgængelig med afspilningsmotorerne **Universel** og **Lydeffekter**, så sørg for, at du har valgt en af dem under **Indstillinger → Lydafspiller → Generelt → Afspilningsmotor** for at få adgang til det.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan importerer jeg en M3U-, M3U8- eller CUE-afspilningsliste til Flacbox?" closed="true" %}}
-**Åbn sektionen Afspilningslister, tryk på '...'-menuen, vælg 'Importer afspilningsliste' og vælg derefter .m3u-, .m3u8- eller .cue-filen fra dit cloud-lager eller din enhed.**<br><br>
+**Åbn sektionen Playlister, tryk på '...'-menuen, vælg 'Importer afspilningsliste' og vælg derefter .m3u-, .m3u8- eller .cue-filen fra dit cloud-lager eller din enhed.**<br><br>
 
 Appen analyserer afspilningslistefilen, lokaliserer hvert refereret nummer på dit lager og opretter en rigtig afspilningsliste i dit musikbibliotek. Understøttede filudvidelser er **M3U**, **M3U8** og **CUE**. Sørg for, at stierne inde i afspilningslistefilen matcher, hvor lydfilerne faktisk befinder sig på lageret.<br><br>
 
@@ -389,7 +389,7 @@ Appen analyserer afspilningslistefilen, lokaliserer hvert refereret nummer på d
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan eksporterer jeg en afspilningsliste fra Flacbox til M3U, CSV eller TXT?" closed="true" %}}
-**Åbn afspilningslisten, tryk på '...'-menuen og vælg 'Eksporter sangliste' — du kan gemme resultatet som M3U, M3U8, CSV eller TXT.**<br><br>
+**Åbn afspilningslisten, tryk på '...'-menuen og vælg 'Eksportér liste' — du kan gemme resultatet som M3U, M3U8, CSV eller TXT.**<br><br>
 
 Den samme handling er også tilgængelig for albums, kunstnere, genrer, Seneste-listen og Favoritter-listen. Brug M3U til genimport i andre afspillere, CSV til regneark og TXT til en simpel, menneskelæsbar kopi.<br><br>
 
@@ -399,31 +399,31 @@ Den samme handling er også tilgængelig for albums, kunstnere, genrer, Seneste-
 {{% ls-details title="Hvordan caster jeg musik fra Flacbox til Google Chromecast eller AirPlay?" closed="true" %}}
 **Åbn lydafspilleren, tryk på AirPlay- eller Chromecast-ikonet og vælg din højtaler, TV eller AV-modtager fra listen.**<br><br>
 
-Både **AirPlay 2** og **Google Chromecast** understøttes på iOS — knapperne kan tilføjes til den primære afspillerskærm via **Indstillinger → Lydafspiller → Personalisering → Handlinger på hovedskærm**. Nogle Hi-Res-formater skal muligvis transkodes til Chromecast-afspilning. AirPlay 2 lader dig også afspille til flere HomePods eller Apple TV'er på samme tid.
+Både **AirPlay 2** og **Google Chromecast** understøttes på iOS — knapperne kan tilføjes til den primære afspillerskærm via **Indstillinger → Lydafspiller → Personalisering → Handlinger på hovedskærmen**. Nogle Hi-Res-formater skal muligvis transkodes til Chromecast-afspilning. AirPlay 2 lader dig også afspille til flere HomePods eller Apple TV'er på samme tid.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg Flacbox-widgets på min iPhones startskærm eller låseskærm?" closed="true" %}}
 **Aktiver widget-opdateringer i Indstillinger → Widgets, og tryk derefter længe på din startskærm eller låseskærm, tryk på '+', søg efter 'Flacbox' og vælg en widgetstørrelse.**<br><br>
 
-Widgetten viser det aktuelt afspillende nummer med omslag og grundlæggende oplysninger. Fordi widget-opdateringer bruger en lille mængde energi, er kontakten **Aktiver widgets** som standard slukket — tænd den kun, hvis du aktivt bruger widgets. Widgets fungerer på iPhones og iPads startskærm og låseskærm og også i macOS Notifikationscenter.
+Widgetten viser det aktuelt afspillende nummer med omslag og grundlæggende oplysninger. Fordi widget-opdateringer bruger en lille mængde energi, er kontakten **Aktivér widgets** som standard slukket — tænd den kun, hvis du aktivt bruger widgets. Widgets fungerer på iPhones og iPads startskærm og låseskærm og også i macOS Notifikationscenter.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer jeg MP3-tags fra Flacbox?" closed="true" %}}
-**Tryk på '...' på et nummer og vælg Redigere lydtags for at åbne den indbyggede tag-editor — du kan ændre titel, kunstner, album, år, genre, tekster, albumomslag og mere.**<br><br>
+**Tryk på '...' på et nummer og vælg Rediger lydtags for at åbne den indbyggede tag-editor — du kan ændre titel, kunstner, album, år, genre, tekster, albumomslag og mere.**<br><br>
 
-For online filer downloader Flacbox midlertidigt nummeret, lader dig redigere det og uploader det derefter igen til cloud-tjenesten. Du kan konfigurere denne adfærd i **Indstillinger → Lyd-tag-editor** — herunder albumomslagskalering, om ændringer automatisk skrives tilbage til cloud-filer og hvilke knapper der vises på editorens primære skærm. For dybere batch-redigering af mange filer på én gang skal du installere vores ledsagende app **Evertag**. [Lær mere om Evertag](/products/evertag/).
+For online filer downloader Flacbox midlertidigt nummeret, lader dig redigere det og uploader det derefter igen til cloud-tjenesten. Du kan konfigurere denne adfærd i **Indstillinger → Lydtagseditor** — herunder albumomslagskalering, om ændringer automatisk skrives tilbage til cloud-filer og hvilke knapper der vises på editorens primære skærm. For dybere batch-redigering af mange filer på én gang skal du installere vores ledsagende app **Evertag**. [Lær mere om Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan retter jeg manglende albumomslag i Flacbox?" closed="true" %}}
-**Åbn Indstillinger → Bibliotek → Albumomslag, aktiver 'Indlæs albumomslag for online filer' og 'Søg i mappen', og bump derefter omslagskvaliteten op, hvis det er nødvendigt — appen vil hente indlejret kunst fra dine cloud-filer og bruge JPEG / PNG-billeder gemt ved siden af dine lydfiler, når der ikke er noget indlejret omslag.**<br><br>
+**Åbn Indstillinger → Bibliotek → Albumomslag, aktiver 'Indlæs albumomslag for online filer' og 'Søg i mappen', og øg derefter Kvalitet, hvis det er nødvendigt — appen vil hente indlejret kunst fra dine cloud-filer og bruge JPEG / PNG-billeder gemt ved siden af dine lydfiler, når der ikke er noget indlejret omslag.**<br><br>
 
-Du kan også trykke på **Slet alle** for at rydde omslags-cachen og tvinge en opdatering. For manuelt at erstatte et specifikt omslag skal du trykke på **'...' → Rediger billede** på albumet, afspilningslisten eller nummeret og vælge et nyt billede fra dit fotobibliotek, Filer-appen eller en af dine forbundne cloud-tjenester. For dybere kontrol over det kunstværk, der er gemt inde i selve lydfilen, skal du bruge **Redigere lydtags** eller vores ledsagende app **Evertag**.
+Du kan også trykke på **Slet alle** for at rydde omslags-cachen og tvinge en opdatering. For manuelt at erstatte et specifikt omslag skal du trykke på **'...' → Rediger billede** på albumet, afspilningslisten eller nummeret og vælge et nyt billede fra dit fotobibliotek, Filer-appen eller en af dine forbundne cloud-tjenester. For dybere kontrol over det kunstværk, der er gemt inde i selve lydfilen, skal du bruge **Rediger lydtags** eller vores ledsagende app **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan sletter jeg et nummer fra Flacbox uden at slette det fra min cloud-lagring?" closed="true" %}}
-**På et nummer skal du trykke på '...' → Slet fra musikbibliotek — dette fjerner nummeret fra din biblioteksdatabase, men efterlader filen uberørt i cloud-lagring og Lokale filer.**<br><br>
+**På et nummer skal du trykke på '...' → Slet fra biblioteket — dette fjerner nummeret fra din biblioteksdatabase, men efterlader filen uberørt i cloud-lagring og Lokale filer.**<br><br>
 
-For også at fjerne filen fra cloud eller lokale enheder skal du i stedet vælge **Slet fra cloud-tjeneste** eller **Slet fra lokale filer**. Disse destruktive handlinger kan ikke fortrydes, så vær forsigtig, når du har flere filer valgt.
+For også at fjerne filen fra cloud eller lokale enheder skal du i stedet vælge **Slet fra cloud-lagring** eller **Slet fra lokale filer**. Disse destruktive handlinger kan ikke fortrydes, så vær forsigtig, når du har flere filer valgt.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan sikkerhedskopierer og gendanner jeg mit Flacbox-musikbibliotek?" closed="true" %}}
@@ -447,15 +447,15 @@ Livstids-køb i appen er ikke abonnementer og behøver ikke at blive annulleret.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan beskytter jeg Flacbox med en adgangskode?" closed="true" %}}
-**Åbn Indstillinger → Adgangskode, tryk på Aktiver og vælg en 4-cifret kode — du bliver bedt om at indtaste den, hver gang appen startes.**<br><br>
+**Åbn Indstillinger → Kode, tryk på Slå kode til og vælg en 4-cifret kode — du bliver bedt om at indtaste den, hver gang appen startes.**<br><br>
 
 Flacbox bruger en fast 4-cifret numerisk adgangskode. Adgangskoden forhindrer alle med adgang til din enhed i at åbne Flacbox og gennemse dine forbundne cloud-konti, downloadede filer og bibliotek. Kombiner den med iOS Face ID / Touch ID på enheden for ekstra beskyttelse.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan aktiverer jeg mørk tilstand i Flacbox?" closed="true" %}}
-**Åbn Indstillinger → Personalisering → Farveskema og vælg derefter Mørk, Lys eller Standard (som følger din systemtilstand).**<br><br>
+**Åbn Indstillinger → Personalisering → Farveskema og vælg derefter Mørk, Lys eller Automatisk (som følger din systemtilstand).**<br><br>
 
-Du kan også vælge alternative app-ikoner i **Indstillinger → Personalisering → Applikationsikon** (Premium) og vælge et sløret albumomslag som appens baggrund under **Baggrundsstil**.
+Du kan også vælge et sløret albumomslag som appens baggrund i **Indstillinger → Personalisering → Baggrundsstil**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ændrer jeg afspilningshastighed i Flacbox?" closed="true" %}}
@@ -465,9 +465,9 @@ Du kan også ændre standardhastigheden i **Indstillinger → Lydafspiller → A
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan indstiller jeg et søvnur i Flacbox?" closed="true" %}}
-**Åbn Indstillinger → Lydafspiller → Søvnur, tænd det og vælg, hvor lang tid du vil have musik til at afspille, inden det stopper.**<br><br>
+**Åbn Indstillinger → Lydafspiller → Søvntimer, tænd det og vælg, hvor lang tid du vil have musik til at afspille, inden det stopper.**<br><br>
 
-Du kan også aktivere knappen **Søvnur** direkte på lydafspillerens skærm ved at tilføje den via **Indstillinger → Lydafspiller → Personalisering → Handlinger på hovedskærm**. Tryk på konfigurationsikonet i øverste højre hjørne af Søvnur-skærmen for at aktivere præcise minut-for-minut-justeringer.
+Du kan også aktivere knappen **Søvntimer** direkte på lydafspillerens skærm ved at tilføje den via **Indstillinger → Lydafspiller → Personalisering → Handlinger på hovedskærmen**. Tryk på konfigurationsikonet i øverste højre hjørne af Søvnur-skærmen for at aktivere præcise minut-for-minut-justeringer.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg bruge Flacbox uden internetforbindelse?" closed="true" %}}
@@ -479,7 +479,7 @@ Offline-indhold befinder sig under **Lokale filer** og fortsætter med at funger
 {{% ls-details title="Scrobbler Flacbox til Last.fm?" closed="true" %}}
 **Ja — Flacbox understøtter Last.fm-scrobbling, så hvert nummer du afspiller logges automatisk til din Last.fm-profil.**<br><br>
 
-Forbind din Last.fm-konto fra sektionen **Forbindelser → Andre tjenester**. Når forbindelsen er oprettet, sendes alle afspilningsstatistikker til Last.fm i baggrunden. Du kan derefter besøge din Last.fm-profil for at se lyttetendenser, ugentlige topkunstnere og personaliserede anbefalinger.<br><br>
+Forbind din Last.fm-konto i **Indstillinger → Last.fm**. Når forbindelsen er oprettet, sendes alle afspilningsstatistikker til Last.fm i baggrunden. Du kan derefter besøge din Last.fm-profil for at se lyttetendenser, ugentlige topkunstnere og personaliserede anbefalinger.<br><br>
 
 [Læs den komplette opsætningsvejledning](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Appen understøtter lokaliseringer herunder engelsk, fransk, tysk, spansk, itali
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan søger jeg efter et nummer, album eller kunstner i Flacbox?" closed="true" %}}
-**Tryk på forstørrelsesglassikonet på en vilkårlig liste — Musikbibliotek, Afspilningslister, Albums, Kunstnere, Genrer eller inde i en mappe — og skriv et navn for at filtrere resultater øjeblikkeligt.**<br><br>
+**Tryk på forstørrelsesglassikonet på en vilkårlig liste — Bibliotek, Playlister, Albums, Kunstnere, Genrer eller inde i en mappe — og skriv et navn for at filtrere resultater øjeblikkeligt.**<br><br>
 
 Søgning er lokal og fungerer fuldt offline mod din biblioteksdatabase, så resultater vises, mens du skriver, selv på langsomme netværk. Du kan også søge inden for en specifik afspilningsliste, album eller mappe for at finde et enkelt nummer blandt hundredvis. Numre, albums, kunstnere, genrer, komponister og mapper er alle søgbare.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Søgning er lokal og fungerer fuldt offline mod din biblioteksdatabase, så resu
 {{% ls-details title="Fungerer Flacbox med Bluetooth-hovedtelefoner, AirPods og eksterne DAC'er?" closed="true" %}}
 **Ja — Flacbox afspiller via ethvert lydoutput, som din iPhone, iPad eller Mac kan bruge: indbyggede højttalere, kablede hovedtelefoner, Bluetooth-enheder (AirPods, Beats, Sony, Bose osv.) og USB / Lightning DAC'er.**<br><br>
 
-For Hi-Res-output til en ekstern DAC skal du skifte lydkodecen til **FFmpeg** i **Indstillinger → Lydafspiller → Generelt** og vælge den passende **Lyd-output-samplingsrate** og antal kanaler. AirPods-stilkkontroller (afspil / pause, næste / forrige) fungerer som forventet, og låseskærmskontrollerne kan tilpasses i **Indstillinger → Lydafspiller → Personalisering → Afspilningskontroller på låseskærmen**.
+For Hi-Res-output til en ekstern DAC skal du skifte afspilningsmotoren til **Universel** i **Indstillinger → Lydafspiller → Generelt** og vælge den passende **Samplingsfrekvens for lydudgang** og antal kanaler. AirPods-stilkkontroller (afspil / pause, næste / forrige) fungerer som forventet, og låseskærmskontrollerne kan tilpasses i **Indstillinger → Lydafspiller → Personalisering → Afspilningskontroller på låseskærmen**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan bruger jeg et USB-flashdrev eller SD-kort med Flacbox på iPhone eller iPad?" closed="true" %}}
-**Tilslut drevet til din iPhone eller iPad via Lightning-til-USB- eller USB-C-adapteren, og åbn derefter i Flacbox Lokale filer → Filer på denne iPhone → Åbn mappe, naviger til drevet og vælg musikmappen.**<br><br>
+**Tilslut drevet til din iPhone eller iPad via Lightning-til-USB- eller USB-C-adapteren, og åbn derefter i Flacbox Lokale filer → Filer på denne iPhone → Åbn en mappe, naviger til drevet og vælg musikmappen.**<br><br>
 
 Flacbox afspiller filer direkte fra drevet uden at kopiere dem til intern lagring, hvilket er nyttigt til meget store tabsfri biblioteker. Du kan også importere numre til musikbiblioteket eller tilføje dem til afspilningslister på samme måde. Appen understøtter **Apple Certified-kortlæsere** og **iXpand Flash Drives** — for iXpand skal du indsætte det i Lightning-porten, og drevet vises automatisk på Forbindelser-skærmen. Se de komplette trin-for-trin-instruktioner i [Sådan forbinder du et USB-flashdrev til iPhone og lytter til musik](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor synkroniserer min cloud-musik ikke i Flacbox?" closed="true" %}}
-**De fleste synkroniseringsproblemer skyldes en udløbet auth-token, app-baggrundskørsel eller ingen aktiv internetforbindelse — åbn Forbindelser, genautoriser tjenesten og kør derefter synkronisering manuelt fra Indstillinger → Bibliotek → Online synkronisering.**<br><br>
+**De fleste synkroniseringsproblemer skyldes en udløbet auth-token, app-baggrundskørsel eller ingen aktiv internetforbindelse — åbn Forbindelser, genautoriser tjenesten og kør derefter synkronisering manuelt fra Indstillinger → Bibliotek → Scanning af cloud-lagring.**<br><br>
 
-Online synkronisering kører kun, når appen er i forgrunden, så synkronisering af et stort bibliotek kan tage et stykke tid. For at fremskynde det skal du holde Flacbox åben, tilslutte din enhed til strøm og aktivere **Indstillinger → Skærm → Altid aktiv**. For meget store biblioteker skal du køre synkronisering på desktop-versionen af appen og overføre resultatet til iOS ved hjælp af **Sikkerhedskopiering og gendannelse**.
+Online synkronisering kører kun, når appen er i forgrunden, så synkronisering af et stort bibliotek kan tage et stykke tid. For at fremskynde det skal du holde Flacbox åben, tilslutte din enhed til strøm og aktivere **Indstillinger → Vindue → Forhindr skærmlås**. For meget store biblioteker skal du køre synkronisering på desktop-versionen af appen og overføre resultatet til iOS ved hjælp af **Sikkerhedskopiering og gendannelse**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kontakter jeg Flacbox-support?" closed="true" %}}

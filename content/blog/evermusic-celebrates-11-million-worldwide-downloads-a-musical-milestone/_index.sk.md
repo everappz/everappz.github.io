@@ -59,7 +59,7 @@ Vaša hudobná knižnica zostáva synchronizovaná naprieč iPhone, iPad a Mac. 
 
 - **Editor ID3 tagov** -- upravujte názvy piesní, interpretov, albumy a obaly priamo v aplikácii
 - **Obľúbené** -- označte skladby hviezdičkou pre rýchly prístup
-- **Naposledy prehrané** -- vráťte sa k nedávno prehraným piesňam
+- **Nedávne** -- vráťte sa k nedávno prehraným piesňam
 - **Obnovenie prehrávania** -- pokračujte presne tam, kde ste skončili, ideálne pre audioknihy a podcasty
 
 ## Pre koho je Evermusic?

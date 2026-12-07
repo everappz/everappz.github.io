@@ -55,7 +55,7 @@ Ini adalah yang besar untuk penggemar video yang dihos sendiri. Evervideo 1.7 me
 - **Jellyfin** — media server **sepenuhnya gratis dan open-source** (fork komunitas dari Emby). Menangani film, TV, musik, buku, dan video rumah. Tanpa akun, tanpa telemetri, tanpa langganan. Pilihan utama untuk pengguna yang menginginkan streaming yang dihos sendiri tanpa ikatan komersial.
 - **Emby** — media server **freemium**. Server inti gratis; **Emby Premiere** adalah pembelian satu kali atau tahunan yang membuka aplikasi mobile, sinkronisasi offline, Cinema Mode, dan lainnya. Evervideo terhubung ke perpustakaan gratis maupun Premiere.
 
-Apa pun server yang Anda jalankan, Evervideo streaming seluruh perpustakaan Anda — film, acara, video rumah, dan track subtitle tertanam — dengan equalizer video, dukungan 360°, Picture-in-Picture, AirPlay, dan Chromecast.
+Apa pun server yang Anda jalankan, Evervideo streaming seluruh perpustakaan Anda — film, acara, video rumah, dan track subtitle tertanam — dengan equalizer video, dukungan 360°, Gambar-dalam-Gambar, AirPlay, dan Chromecast.
 
 ### Protokol jaringan baru: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Menonton video dalam mode layar penuh harus terasa mudah. Evervideo 1.7 memperke
 
 ### Ketuk ganda — lompat maju atau mundur
 
-Ketuk ganda **sisi kanan** layar untuk **melompat maju** sebanyak detik yang dapat dikonfigurasi. Ketuk ganda **sisi kiri** untuk **melompat mundur**. Anda dapat mengubah interval (default: 10 detik) di **Pengaturan → Pemutaran → Interval Lompat Gestur** — pilih apa pun dari 5 detik (untuk pencarian halus) hingga 60 detik (untuk melewati intro).
+Ketuk ganda **sisi kanan** layar untuk **melompat maju** sebanyak detik yang dapat dikonfigurasi. Ketuk ganda **sisi kiri** untuk **melompat mundur**. Anda dapat mengubah interval (default: 10 detik) di **Pengaturan → Pemutar multimedia → Personalisasi** pada **Lewati waktu ke depan** dan **Lewati waktu ke belakang** — pilih apa pun dari 5 detik (untuk pencarian halus) hingga 60 detik (untuk melewati intro).
 
 Ini adalah gestur yang akan langsung dikenali pengguna YouTube dan Netflix, dan kini native di Evervideo untuk video apa pun, dari sumber apa pun.
 
@@ -184,7 +184,7 @@ Saat pemutaran video layar penuh, **ketuk ganda sisi kanan** untuk melompat maju
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengubah interval lompat ketuk ganda?" closed="true" %}}
-Ya. Buka **Pengaturan → Pemutaran → Interval Lompat Gestur** dan pilih nilai antara 5 dan 60 detik. Sebagian besar pengguna mempertahankannya di 10 atau 15 detik.
+Ya. Buka **Pengaturan → Pemutar multimedia → Personalisasi**, lalu atur **Lewati waktu ke depan** dan **Lewati waktu ke belakang** ke nilai antara 5 dan 60 detik. Sebagian besar pengguna mempertahankannya di 10 atau 15 detik.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa itu Wi-Fi Drive di Evervideo?" closed="true" %}}

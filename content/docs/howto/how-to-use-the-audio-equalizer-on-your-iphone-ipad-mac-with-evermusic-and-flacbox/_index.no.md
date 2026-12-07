@@ -36,10 +36,10 @@ Appene våre har en kraftig 10-bånds equalizer som gir presis kontroll over spe
 
 Det er enkelt å aktivere og tilpasse equalizeren i appene våre:
 
-1. Åpne **Lydspiller**-skjermen i Evermusic eller Flacbox.  
+1. Åpne **Lydavspiller**-skjermen i Evermusic eller Flacbox.  
 2. Trykk på **equalizer-ikonet** nederst på skjermen.  
 3. Slå på bryteren øverst for å aktivere equalizeren.  
-   (Alternativt, gå til **Innstillinger > Lydspiller > Lydequalizer**)
+   (Alternativt, gå til **Innstillinger > Lydavspiller > Lydequalizer**)
 
 4. Velg blant utvalget av forhåndsinnstillinger i popup-menyen.
 

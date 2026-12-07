@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**En resumen:** [Flacbox 7.6](/products/flacbox) es nuestra mayor actualización hasta la fecha para el reproductor de audio de alta resolución para iPhone, iPad y Mac, y está construida en torno a un flamante **motor de audio BASS™** para escuchar música sin pérdidas y en alta resolución. Puedes seleccionar el motor BASS™ como núcleo de reproducción alternativo para desbloquear una cadena completa de **efectos de audio en tiempo real**, un **procesador DSP de 14 filtros**, un **visualizador de música en directo a pantalla completa** y la reproducción de la clásica **música tracker y MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). La actualización también añade **nivelación automática de volumen basada en la sonoridad**, un **conjunto de estudio con once efectos** (reverberación, delay, eco multitoma, chorus, flanger, phaser, auto-wah, distorsión, compresor, rotación estéreo y crossfeed), un **diseño renovado de efectos y ecualizador** con deslizadores modernos de estilo cristal, y **mejoras en CarPlay**, entre ellas los ajustes de DSP en el coche y controles más precisos en la pantalla de bloqueo, el reloj y el coche. Bajo el capó: una base de streaming más fiable, un mejor manejo de los tipos de archivo, una localización más amplia y numerosas correcciones de estabilidad y rendimiento.
+**En resumen:** [Flacbox 7.6](/products/flacbox) es nuestra mayor actualización hasta la fecha para el reproductor de audio de alta resolución para iPhone, iPad y Mac, y está construida en torno a un flamante **motor de audio BASS™** para escuchar música sin pérdidas y en alta resolución. Puedes seleccionar el motor BASS™ como núcleo de reproducción alternativo para desbloquear una cadena completa de **efectos de audio en tiempo real**, un **procesador DSP de 14 filtros**, un **visualizador de música en directo a pantalla completa** y la reproducción de la clásica **música tracker y MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3). La actualización también añade **nivelación automática de volumen basada en la sonoridad**, un **conjunto de estudio con once efectos** (reverberación, delay, eco multitoma, chorus, flanger, phaser, auto-wah, distorsión, compresor, rotación estéreo y crossfeed), un **diseño renovado de efectos y ecualizador** con deslizadores modernos de estilo cristal, y **mejoras en CarPlay**, entre ellas los ajustes de DSP en el coche y controles más precisos en la pantalla de bloqueo, el reloj y el coche. Bajo el capó: una base de streaming más fiable, una mejor gestión de los tipos de archivo, una localización más amplia y numerosas correcciones de estabilidad y rendimiento.
 
 ---
 
@@ -47,25 +47,25 @@ Para tus **archivos locales, Flacbox preanaliza tu biblioteca** para que la repr
 
 Cuatro ajustes preestablecidos cubren los casos habituales:
 
-- **Suave**: nivelación delicada (objetivo −20 LUFS, hasta +6 dB de realce).
-- **Estándar**: la opción predeterminada, con sonoridad de estilo streaming (objetivo −16 LUFS, hasta +12 dB de realce para pistas silenciosas).
-- **Fuerte**: igualación agresiva para bibliotecas muy variadas (objetivo −14 LUFS, hasta +18 dB).
-- **Nocturno**: más silencioso y constante para escuchar por la noche a bajo volumen (objetivo −23 LUFS).
+- **Light**: nivelación delicada (objetivo −20 LUFS, hasta +6 dB de realce).
+- **Standard**: la opción predeterminada, con sonoridad de estilo streaming (objetivo −16 LUFS, hasta +12 dB de realce para pistas silenciosas).
+- **Strong**: igualación agresiva para bibliotecas muy variadas (objetivo −14 LUFS, hasta +18 dB).
+- **Night**: más silencioso y constante para escuchar por la noche a bajo volumen (objetivo −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Nuevo conjunto de efectos de audio
 
 Flacbox 7.6 añade un conjunto de **once efectos de audio en tiempo real** que puedes apilar y ajustar mientras suena la música. Cada efecto se ejecuta en directo dentro del motor BASS™, de modo que se aplica a todo lo que escuchas sin recodificar tus archivos. Cada efecto tiene **su propia pantalla dedicada, una biblioteca de ajustes preestablecidos y un interruptor de encendido/apagado instantáneo**, para que puedas probar un sonido con un solo toque y desactivarlo con la misma rapidez.
 
-- **Reverberación**: aporta sensación de espacio, desde una sala pequeña hasta una gran sala de conciertos.
+- **Reverb**: aporta sensación de espacio, desde una sala pequeña hasta una gran sala de conciertos.
 - **Delay**: un eco clásico con tiempo y realimentación ajustables.
-- **Eco multitoma**: repeticiones rítmicas por capas para un eco más rico que una sola línea de delay.
+- **Multi-tap echo** (eco multitoma): repeticiones rítmicas por capas para un eco más rico que una sola línea de delay.
 - **Chorus**: engrosa y ensancha un sonido mezclando copias ligeramente desafinadas.
 - **Flanger**: el barrido característico tipo «whoosh» de avión a reacción, creado por un delay corto modulado.
 - **Phaser**: un movimiento suave y arremolinado a lo largo del espectro de frecuencias.
 - **Auto-wah**: un barrido de filtro guiado por la envolvente que reacciona a la dinámica de la música.
-- **Distorsión**: desde una calidez y aspereza sutiles hasta un carácter lo-fi total.
-- **Compresor**: equilibra los pasajes fuertes y suaves para un sonido más controlado y presente.
-- **Rotación estéreo**: desplaza el sonido por el campo estéreo para lograr una imagen amplia y en movimiento.
+- **Distortion**: desde una calidez y aspereza sutiles hasta un carácter lo-fi total.
+- **Compressor**: equilibra los pasajes fuertes y suaves para un sonido más controlado y presente.
+- **Stereo rotation** (rotación estéreo): desplaza el sonido por el campo estéreo para lograr una imagen amplia y en movimiento.
 - **Crossfeed**: mezcla un poco de cada canal en el otro para que las grabaciones con panoramización extrema suenen **más naturales con auriculares**, más cerca de cómo oyes unos altavoces reales en una habitación.
 
 Ajusta cualquier control y Flacbox recordará tu configuración, de modo que tu sonido vuelve exactamente como lo dejaste.
@@ -76,20 +76,20 @@ Para quienes quieran profundizar aún más, Flacbox 7.6 presenta un **procesador
 
 Los 14 filtros DSP en tiempo real son:
 
-1. **Ganancia**: ajuste de nivel para la cadena.
-2. **Filtro paso bajo**: recorta los agudos por encima de una frecuencia elegida.
-3. **Filtro paso alto**: recorta los graves por debajo de una frecuencia elegida.
-4. **Filtro paso banda**: conserva una banda y elimina el resto.
-5. **Filtro de rechazo de banda (notch)**: elimina de forma quirúrgica una frecuencia problemática estrecha.
-6. **EQ de campana (peaking)**: realza o atenúa una banda con forma de campana.
-7. **EQ de estante bajo (low-shelf)**: da forma a todo lo que hay por debajo de una frecuencia (control de graves).
-8. **EQ de estante alto (high-shelf)**: da forma a todo lo que hay por encima de una frecuencia (control de agudos).
-9. **Saturación de recorte suave (soft-clip)**: calidez y sonoridad musicales y delicadas.
+1. **Gain** (ganancia): ajuste de nivel para la cadena.
+2. **Low-pass filter** (filtro paso bajo): recorta los agudos por encima de una frecuencia elegida.
+3. **High-pass filter** (filtro paso alto): recorta los graves por debajo de una frecuencia elegida.
+4. **Band-pass filter** (filtro paso banda): conserva una banda y elimina el resto.
+5. **Notch filter** (filtro de rechazo de banda): elimina de forma quirúrgica una frecuencia problemática estrecha.
+6. **Peaking EQ** (EQ de campana): realza o atenúa una banda con forma de campana.
+7. **Low-shelf EQ** (EQ de estante bajo): da forma a todo lo que hay por debajo de una frecuencia (control de graves).
+8. **High-shelf EQ** (EQ de estante alto): da forma a todo lo que hay por encima de una frecuencia (control de agudos).
+9. **Soft-clip saturation** (saturación de recorte suave): calidez y sonoridad musicales y delicadas.
 10. **Bit crusher**: carácter digital lo-fi y retro intencionado.
-11. **Trémolo**: modulación rítmica del volumen.
+11. **Tremolo** (trémolo): modulación rítmica del volumen.
 12. **Delay**: un eco a nivel de DSP que puedes colocar en cualquier punto de la cadena.
-13. **Modulador en anillo (ring modulator)**: texturas metálicas, tipo campana y experimentales.
-14. **Anchura estéreo**: estrecha o ensancha la imagen estéreo.
+13. **Ring modulator** (modulador en anillo): texturas metálicas, tipo campana y experimentales.
+14. **Stereo width** (anchura estéreo): estrecha o ensancha la imagen estéreo.
 
 Junto con el [ecualizador de 10 bandas](#refreshed-design) y el [conjunto de efectos](#new-audio-effects-suite), el procesador DSP convierte a Flacbox en una auténtica **estación de trabajo de audio móvil** para tu biblioteca sin pérdidas.
 
@@ -118,7 +118,7 @@ Escuchar música en la carretera mejora en la 7.6:
 ## Otras mejoras
 
 - **Una base de streaming más fiable**: reproducción más estable desde unidades en la nube, servidores multimedia y recursos compartidos de red.
-- **Mejor manejo de los tipos de archivo**: reconocimiento y reproducción más fluidos en tu biblioteca de formatos mixtos.
+- **Mejor gestión de los tipos de archivo**: reconocimiento y reproducción más fluidos en tu biblioteca de formatos mixtos.
 - **Localización más amplia**: más partes de la app, en más idiomas.
 - **Numerosas correcciones de estabilidad y rendimiento**: basadas en tus correos electrónicos y reseñas de la App Store.
 
@@ -140,7 +140,7 @@ Gracias por usar Flacbox. Tu música ahora suena de maravilla y se ve de maravil
 ## Preguntas frecuentes
 
 {{% ls-details title="¿Qué novedades trae Flacbox 7.6?" closed="true" %}}
-Flacbox 7.6 añade un nuevo **motor de audio BASS™** profesional que puedes seleccionar como núcleo de reproducción alternativo, **nivelación automática de volumen basada en la sonoridad**, un **conjunto de estudio con once efectos** (reverberación, delay, eco multitoma, chorus, flanger, phaser, auto-wah, distorsión, compresor, rotación estéreo y crossfeed), un **procesador DSP de 14 filtros en tiempo real**, un **visualizador de música a pantalla completa en tiempo real**, la reproducción nativa de **música tracker y MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3), un **diseño renovado de efectos y ecualizador**, y **mejoras en CarPlay**. También incluye una base de streaming más fiable, un mejor manejo de los tipos de archivo, una localización más amplia y numerosas correcciones de estabilidad y rendimiento.
+Flacbox 7.6 añade un nuevo **motor de audio BASS™** profesional que puedes seleccionar como núcleo de reproducción alternativo, **nivelación automática de volumen basada en la sonoridad**, un **conjunto de estudio con once efectos** (reverberación, delay, eco multitoma, chorus, flanger, phaser, auto-wah, distorsión, compresor, rotación estéreo y crossfeed), un **procesador DSP de 14 filtros en tiempo real**, un **visualizador de música a pantalla completa en tiempo real**, la reproducción nativa de **música tracker y MOD** (MOD, XM, IT, S3M, MTM, UMX, MO3), un **diseño renovado de efectos y ecualizador**, y **mejoras en CarPlay**. También incluye una base de streaming más fiable, una mejor gestión de los tipos de archivo, una localización más amplia y numerosas correcciones de estabilidad y rendimiento.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es el nuevo motor de audio BASS™ de Flacbox?" closed="true" %}}
@@ -152,11 +152,11 @@ Flacbox sigue siendo un reproductor de alta resolución y sin pérdidas, y admit
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo funciona la nivelación automática de volumen en Flacbox?" closed="true" %}}
-Flacbox 7.6 utiliza la **medición de sonoridad EBU R128** (el estándar ITU-R BS.1770) para mantener las pistas de distintos álbumes a un volumen percibido constante, de modo que no tengas que ajustar el volumen entre canciones. Para los **archivos locales, tu biblioteca se preanaliza** para que la reproducción arranque ya nivelada: no hay retraso mientras la app mide la sonoridad después de que empiece una pista. Hay cuatro ajustes preestablecidos disponibles —**Suave** (−20 LUFS), **Estándar** (−16 LUFS), **Fuerte** (−14 LUFS) y **Nocturno** (−23 LUFS)— y funciona en bibliotecas mixtas, recopilatorios y sesiones aleatorias.
+Flacbox 7.6 utiliza la **medición de sonoridad EBU R128** (el estándar ITU-R BS.1770) para mantener las pistas de distintos álbumes a un volumen percibido constante, de modo que no tengas que ajustar el volumen entre canciones. Para los **archivos locales, tu biblioteca se preanaliza** para que la reproducción arranque ya nivelada: no hay retraso mientras la app mide la sonoridad después de que empiece una pista. Hay cuatro ajustes preestablecidos disponibles —**Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) y **Night** (−23 LUFS)— y funciona en bibliotecas mixtas, recopilatorios y sesiones aleatorias.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué efectos de audio hay en Flacbox 7.6?" closed="true" %}}
-Once efectos en tiempo real que puedes apilar y ajustar mientras suena la música: **reverberación, delay, eco multitoma, chorus, flanger, phaser, auto-wah, distorsión, compresor, rotación estéreo y crossfeed**. Cada efecto tiene **su propia pantalla, una biblioteca de ajustes preestablecidos y un interruptor de encendido/apagado instantáneo**, y Flacbox recuerda tu configuración entre sesiones. El crossfeed, en particular, hace que las grabaciones con panoramización extrema suenen más naturales con auriculares.
+Once efectos en tiempo real que puedes apilar y ajustar mientras suena la música: **Reverb, Delay, Multi-tap echo, Chorus, Flanger, Phaser, Auto-wah, Distortion, Compressor, Stereo rotation y Crossfeed**. Cada efecto tiene **su propia pantalla, una biblioteca de ajustes preestablecidos y un interruptor de encendido/apagado instantáneo**, y Flacbox recuerda tu configuración entre sesiones. El crossfeed, en particular, hace que las grabaciones con panoramización extrema suenen más naturales con auriculares.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es el procesador DSP y qué filtros incluye?" closed="true" %}}

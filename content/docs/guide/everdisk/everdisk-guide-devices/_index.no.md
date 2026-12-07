@@ -27,7 +27,7 @@ Trykk **Ny tilkobling** og velg typen server du vil nå:
 - **WebDAV** - koble til filservere, nettverkslagringsdisker og skydisker som støtter WebDAV. Les og skriv når serveren tillater det.
 - **FTP** - vanlig på rutere, nettverkslagringsdisker og webhotell. Standardporten er 21 (990 for sikker FTPS); du kan angi en egendefinert port i adressen, for eksempel `ftp://host:2121`. La brukernavnet og passordet stå tomme for anonym tilgang.
 - **SFTP** - koble til sikkert over SSH. Standardporten er 22; bruk en egendefinert port i adressen om nødvendig, for eksempel `sftp://host:2222`.
-- **SMB** - koble til Mac-er, Windows-PC-er, Linux-servere og nettverkslagring (NAS) som deler mapper over **SMB / CIFS**. Skriv inn en adresse som `smb://server-address/share-name/` (eksempler: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB legger til to valgfrie felt: et **Arbeidsgruppe**-navn og en **Protokollversjon** du kan la stå på **Automatisk** eller tvinge til **SMB1** eller **SMB2**. Hvis filer eller mapper med spesialtegn ikke vil åpnes, prøv å bytte versjonen til **SMB1**.
+- **SMB** - koble til Mac-er, Windows-PC-er, Linux-servere og nettverkslagring (NAS) som deler mapper over **SMB / CIFS**. Skriv inn en adresse som `smb://server-address/share-name/` (eksempler: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB legger til to valgfrie felt: et **Arbeidsgruppe**-navn og en **Protokollversjon** du kan la stå på **Automatisk versjon** eller tvinge til **SMB1** eller **SMB2**. Hvis filer eller mapper med spesialtegn ikke vil åpnes, prøv å bytte versjonen til **SMB1**.
 
 > Everdisk kobler bare til disse protokollene på lokalnettet og direkte adresserte protokollene. Den logger ikke inn på skykontoer som Google Drive eller Dropbox. En skydisk er kun tilgjengelig hvis den tjenesten tilbyr en **WebDAV**-adresse du kan skrive inn.
 
@@ -37,7 +37,7 @@ I tilkoblingsredigereren fyller du inn:
 
 - **Tittel** - et vennlig navn på tilkoblingen.
 - **URL / adresse** - serveradressen (eksempler vises for hver type).
-- **Brukernavn** og **Passord** - la begge stå tomme hvis serveren tillater anonym tilgang.
+- **Innlogging** og **Passord** - la begge stå tomme hvis serveren tillater anonym tilgang.
 
 For WebDAV kan du tillate ugyldige sertifikater hvis serveren din bruker et selvsignert sertifikat. Hvis identiteten til en sikker server ikke kan bekreftes, ber Everdisk deg om å bekrefte før den stoler på den.
 
@@ -48,7 +48,7 @@ Gratisbrukere kan lagre opptil **10** tilkoblinger. Premium fjerner grensen.
 Når du er tilkoblet, trykker du på serveren for å åpne den:
 
 - **Bla** i mappene i liste eller rutenett, sorter dem og se miniatyrer. DLNA-servere viser også musikkdetaljer og omslag.
-- **Stream** lyd og video. Lyd går til køen i minispilleren; video spilles av i fullskjerm. Spoling fungerer mens en fil streames.
+- **Strøm** lyd og video. Lyd går til køen i minispilleren; video spilles av i fullskjerm. Spoling fungerer mens en fil streames.
 - **Last ned** filer til enheten din. Velg flere om gangen for en samlet nedlasting. Nedlastinger vises i **Filoverføringer** og havner i **Dokumenter**-mappen din.
 - **Info** på et hvilket som helst element viser typen, størrelsen, datoen, banen og mediedetaljene.
 
@@ -58,7 +58,7 @@ På servere som tillater skriving - **WebDAV, FTP, SFTP og SMB** - kan du også 
 
 - **Ny mappe**
 - **Last opp filer** fra enheten din
-- **Gi nytt navn**, **Flytt** og **Slett** (ett element eller flere om gangen)
+- **Endre navn**, **Flytt** og **Slett** (ett element eller flere om gangen)
 
 **DLNA**-servere er skrivebeskyttet, så disse handlingene er ikke tilgjengelige der.
 

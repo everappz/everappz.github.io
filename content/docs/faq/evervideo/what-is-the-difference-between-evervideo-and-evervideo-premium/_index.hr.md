@@ -25,10 +25,10 @@ Besplatna verzija aplikacije nudi jednokratnu doživotnu kupnju unutar aplikacij
 ## Dijeljenje kupnji između iOS-a i Maca
 Doživotne kupnje i pretplate dijele se između iOS-a i Maca, koristeći iCloud za sinkronizaciju ovih informacija. Ako imate premium verziju na iOS uređaju, molimo provjerite imate li instaliranu najnoviju verziju i je li iCloud omogućen. Pokrenite aplikaciju na iOS-u i pričekajte minutu da se informacije o kupnji prebace na iCloud.
 
-Možete pokušati i pritisnuti gumb "Restore Purchases" u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Storea na Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
+Možete pokušati i pritisnuti gumb "Vratiti kupnje" u postavkama aplikacije. Nakon toga instalirajte najnoviju verziju aplikacije iz App Storea na Macu i pokrenite aplikaciju. Provjerite imate li internetsku vezu i koristite li isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
 
 ## Obnavljanje na novom iOS uređaju
-Za obnavljanje kupnje na novom uređaju jednostavno koristite izbornik "Restore purchases". Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnje i provjerite je li iCloud omogućen.
+Za obnavljanje kupnje na novom uređaju jednostavno koristite izbornik "Vratiti kupnje". Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnje i provjerite je li iCloud omogućen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zaslon obnovljene kupnje" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Nakon što nadogradite aplikaciju, vidjet ćete zaslon s Premium statusom s deta
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Koristite Premium zaslon" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Isprobajte Premium besplatno
-
-Dodatno, postoji ograničena vremenska prilika za "**Isprobaj Premium besplatno**". Ovoj značajci možete pristupiti putem izbornika "Isprobaj Premium besplatno". Jednostavnim gledanjem reklame ili širenjem vijesti o aplikaciji prijateljima, možete otključati Premium verziju besplatno tijekom ovog promotivnog razdoblja. To vam pruža priliku da iskusite premium značajke bez ikakvog financijskog obvezivanja.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Zaslon Isprobaj Premium besplatno" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Free

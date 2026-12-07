@@ -58,7 +58,7 @@ Zodra je de app upgradet, zie je het Premium-statusscherm met details van je hui
 - Onbeperkte favorieten
 - Onbeperkte tagzoekopdrachten
 - Onbeperkte albumhoes-zoekopdrachten
-- Volledige UI-aanpassing, inclusief pictogram en thema
+- Volledige UI-aanpassing, inclusief thema's
 
 | Functiebeschrijving                                             | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Zodra je de app upgradet, zie je het Premium-statusscherm met details van je hui
 | Bestanden die je als favoriet kunt markeren                    | 10           | Onbeperkt       |
 | Dagelijkse automatische audiotag-zoekopdrachten (MusicBrainz)  | 20           | Onbeperkt       |
 | Dagelijkse automatische albumhoes-zoekopdrachten               | 20           | Onbeperkt       |
-| Volledige aanpassing (aangepast app-pictogram, thema's, lay-out) | Nee        | Ja              |
+| Volledige aanpassing (thema's, lay-out) | Nee        | Ja              |
 
-
-## Premium gratis proberen
-
-Je kunt upgraden naar de Premium-versie voor gratis maar voor een beperkte tijd met behulp van het menu "Premium gratis proberen". Bekijk gewoon een advertentie of vertel je vrienden over deze app om de Premium-versie gratis te krijgen.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Wat te kiezen?
 

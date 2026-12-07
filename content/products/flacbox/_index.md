@@ -10,7 +10,7 @@ aliases:
   - /flacbox/
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC playback, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio equalizer with presets, Crossfade and gapless playback, M3U playlist import/export, Lyrics viewer, Audio bookmarks, Apple CarPlay, AirPlay and Chromecast, SMB/WebDAV/DLNA support, USB flash drive playback, Last.fm scrobbling, Built-in tag editor"
+features: "Hi-Res FLAC/DSD/APE/ALAC playback, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio equalizer with presets, Gapless playback, M3U playlist import/export, Lyrics viewer, Audio bookmarks, Apple CarPlay, AirPlay and Chromecast, SMB/WebDAV/DLNA support, USB flash drive playback, Last.fm scrobbling, Built-in tag editor"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -117,7 +117,7 @@ All-Inclusive Features
   {{< ls-feature-card title="Lossless & Hi-Res Audio" subtitle="Play lossless and hi-res formats like FLAC, ALAC, WAV, AIFF, APE, WV, and DSF (DSD), plus MP3, AAC, OGG, and OPUS, at sample rates up to 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker & MOD Music" subtitle="Play classic tracker and module music natively, including MOD, XM, IT, and S3M formats from the chiptune and demoscene scene that most players cannot open." icon="table" >}}
 
-  {{< ls-feature-card title="Audio Engines" subtitle="Choose from three playback engines: the standard system engine, a versatile FFmpeg engine, and the professional BASS™ engine that unlocks effects, DSP, and visuals." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Audio Engines" subtitle="Choose from three playback engines: the standard system engine, a versatile FFmpeg engine, and the professional BASS™ engine that unlocks audio effects and DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Audio Effects" subtitle="Shape your sound in real time with reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, a compressor, and natural headphone crossfeed." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP Chain" subtitle="Build your own real-time signal chain from professional filters and EQ bands, saturation and a bit crusher, plus creative processors like tremolo and stereo width." icon="chip" >}}
 
@@ -318,19 +318,19 @@ You can adjust the scan speed for faster loading, though it may increase energy 
 The metadata reader **does not modify** your original audio files in the cloud or local storage. If you want to edit tags, use the built-in tags editor from the file's options menu.<br><br>
 
 If background sync is enabled, the metadata reader will continue running even when the app is in the background, but keep in mind that iOS may suspend it if it consumes too much energy.<br>
-For large libraries, it’s recommended to sync metadata on the desktop version and use the **data backup & restore** feature to transfer it to your mobile device.<br><br>
+For large libraries, it’s recommended to sync metadata on the desktop version and use the **backup and restore** feature to transfer it to your mobile device.<br><br>
 
 Use the **'Reload metadata'** action to force a full metadata refresh across your library.<br><br>
 
-**Online Music Synchronization**<br>
+**Cloud Storage Scan**<br>
 Online sync lets you add music from cloud storage to your library automatically.<br>
-Go to **Music Library Settings → Sync folders**, select the folders to scan, and the app will find and add supported audio files.<br><br>
+Go to **Settings → Library → Cloud Storage Scan → Cloud Folders**, select the folders to scan, and the app will find and add supported audio files.<br><br>
 
-Online sync works **only when the app is active**, so it’s best to leave the app open, connected to power, and enable **"Always active screen"** in settings for faster syncing.<br>
-You can also do this on desktop and then transfer the library to mobile using backup & restore.<br>
+Online sync works **only when the app is active**, so it’s best to leave the app open, connected to power, and enable **"Prevent screen lock"** in settings for faster syncing.<br>
+You can also do this on desktop and then transfer the library to mobile using backup and restore.<br>
 Sync frequency can be configured (e.g. “immediately” starts sync each time the app opens).
 
-**Offline Music Synchronization**<br>  
+**Local Storage Scan**<br>  
 This scans all folders inside the app’s **Documents** directory and adds supported local files to the music library.<br>
 Files outside the app’s sandbox (due to iOS/macOS security) must be added manually.<br>
 Run offline sync periodically to keep the library up-to-date with your local files.<br><br>
@@ -359,14 +359,14 @@ Launch Flacbox by tapping its icon on your device’s home screen.<br><br>
 
 **Connect Your Cloud Service**<br>
 • Open the **Connections** tab.<br>
-• Select **Connect a cloud service** from the menu.<br>
+• Select **Connect a cloud storage** from the menu.<br>
 • Choose your desired cloud service from the list.<br>
 • Enter your credentials and tap **Done**.<br><br>
 
 **Import Files Located On Your Device**<br>
 You can import files from your device, an external USB flash drive, a personal computer, or a NAS.<br>
 • Open the **Local files** tab.<br>
-• Tap **Open files...** or **Open folders...** from the **Files on this device** menu.<br>
+• Tap **Open the files...** or **Open the folders...** from the **Files on this device** menu.<br>
 • Choose files or folders located on your device.<br>
 • Tap **Open** to import files to the app.<br><br>
 
@@ -380,13 +380,13 @@ You have two options to add music to Flacbox: manual addition or automatic synch
 • To make tracks available offline, use the built-in download manager or enable offline mode.<br><br>
 
 **Automatic Synchronization**<br>
-• Go to the **Music Library settings**.<br>
-• Select **Sync folders** to enable automatic synchronization.<br>
+• Go to the **Library** settings.<br>
+• Select **Cloud storage scan** to enable automatic synchronization.<br>
 • The app scans selected folders, identifies audio files, and integrates them into your library.<br><br>
 
 **Explore Your Music Library**<br>
 • Organized by source types and music tags.<br>
-• Sections: Online music, Offline music, Local files, etc.<br>
+• Sections: Online files, Offline music, Local files, etc.<br>
 • Categories: Songs, Albums, Artists, Genres, Composers.<br>
 • Use **Search** to find tracks quickly.<br><br>
 
@@ -395,7 +395,7 @@ You have two options to add music to Flacbox: manual addition or automatic synch
 • Adjust metadata sync, personalization, album cover preferences, playlists, recents, and favorites.<br><br>
 
 **Enjoy Your Music**<br>
-Once your music is organized, use the top toolbar for quick actions like **Search**, **Play All**, **Shuffle**, and **Continue Playback**.<br><br>
+Once your music is organized, use the top toolbar for quick actions like **Search**, **Play All**, **Shuffle All**, and **Continue Playback**.<br><br>
 
 **Learn More**<br>
 Explore in-app tutorials or visit these guides:<br><br>
@@ -454,7 +454,7 @@ Full tutorial available here:<br>
 {{% ls-details title="How do I enable offline mode in Flacbox?" closed="true" %}}
 - Connect a Cloud Service:<br>
  • Go to the “Connections” tab.<br>
- • Select “Connect a cloud service” and follow the prompts to connect your desired service.<br><br>
+ • Select “Connect a cloud storage” and follow the prompts to connect your desired service.<br><br>
 
 - Navigate to Music Folder:<br>
  • Open the connected cloud service and find your music folder.<br><br>
@@ -470,7 +470,7 @@ Full tutorial available here:<br>
  • The app will continuously scan for changes. New files added to the online folder will be automatically downloaded.<br><br>
 
 - Configure Scanning Timeout:<br>
- • Go to “Settings” > “File manager” > “Offline folders” > “Time interval” to set the scanning frequency.<br><br>
+ • Go to “Settings” > “File manager” > “Offline folders synchronization interval” to set the scanning frequency.<br><br>
 
 - Manual Synchronization:<br>
  • To sync manually, go to “Settings” > “File manager” > “Offline folders” > “Synchronized offline folders.”<br>
@@ -480,16 +480,16 @@ Full tutorial available here:<br>
 {{% /ls-details %}}
 
 {{% ls-details title="How to play locally Downloaded music on iPhone?" closed="true" %}}
-Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open files..." if you need to select several audio files or "Open folder..." if you want to pick a music folder. The app will scan the folder's content, and all found audio files will be selected. Navigate to your music folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
+Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open the files..." if you need to select several audio files or "Open a folder..." if you want to pick a music folder. The app will scan the folder's content, and all found audio files will be selected. Navigate to your music folder, tap "Open" to confirm your selection, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle.<br><br>
 
 **Adding a Folder to Favorites for Quick Access**<br>
 Simplify the process by adding a folder located on your device to your favorites. This way, you won't need to repeat the steps every time you want to play music. Open the "Local Files" screen, scroll to the "Quick Access" section, and tap "Favorites" to access the "Favorite Files" screen. Tap the more actions button (three dots) in the top right corner and select "Add Folder." Navigate to your desired folder and tap "Open" to confirm. Your folder will be added to "Favorite Files," providing quick access to your music.<br><br>
 
 **Importing Local Files to the Music Library**<br>
-If you prefer to organize your local files within your music library, open the "Music Library" screen, tap the three dots button at the top right corner, and select "+ Add Music." Choose the "Local Files" menu item, scroll down to the "Files on this iPhone" section, and tap "Open Files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your music library, organizing them by metadata such as artist, album, and genre.<br><br>
+If you prefer to organize your local files within your music library, open the "Library" screen, tap the three dots button at the top right corner, and select "+ Add Music." Choose the "Local Files" menu item, scroll down to the "Files on this iPhone" section, and tap "Open the Files...". Select the files you want to add and tap "Open" to confirm. The app will scan the selected files and add them to your music library, organizing them by metadata such as artist, album, and genre.<br><br>
 
 **Adding Local Files to a Playlist**<br>
-To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Local Files" option. Scroll down to the "Files on this iPhone" section and tap "Open Files...". Select the audio files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the song order and perform other actions using the more button.<br><br>
+To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner. Select "+ New Playlist," enter a name for your new playlist, and on the next screen, select the "Local Files" option. Scroll down to the "Files on this iPhone" section and tap "Open the Files...". Select the audio files you want to add and tap "Open" to confirm. The files will be added to your playlist, where you can change the song order and perform other actions using the more button.<br><br>
 
 With these simple steps, you can unlock the full potential of your iPhone and Mac as the ultimate platforms for enjoying your cherished local music collection.<br><br>
 
@@ -497,7 +497,7 @@ With these simple steps, you can unlock the full potential of your iPhone and Ma
 {{% /ls-details %}}
 
 {{% ls-details title="How can I resume a playlist from where I left off?" closed="true" %}}
-First, ensure "Save Audio Player State" is enabled in Settings > Audio Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
+First, ensure "Save Playback Queue" and "Save Playback Position" are enabled in Settings > Audio Player > General. When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All." Tap "Continue Playback" to resume the playlist from the last saved state and media position.
 {{% /ls-details %}}
 
 {{% ls-details title="How to view lyrics for songs in Flacbox?" closed="true" %}}
@@ -505,7 +505,7 @@ You can view embedded lyrics for tracks in the app by **following these steps**:
 1. Start playing an audio file by tapping on it.<br>
 2. Open the full-screen audio player.<br>
 3. Tap the “More Actions” button in the top right corner to see the more actions menu.<br>
-4. Select the “View Comments” menu item.<br>
+4. Select the “Lyrics” menu item.<br>
 5. On the track comments screen, you have three modes which you can change by scrolling to the right: Comments, Embedded Lyrics, and LRC File.<br><br>
 
 **Modes**:<br>
@@ -519,7 +519,7 @@ You can view embedded lyrics for tracks in the app by **following these steps**:
 {{% ls-details title="How do I transfer music to Flacbox from my computer?" closed="true" %}}
 You can connect your computer or personal NAS using SMB, WebDAV, or DLNA protocols. Alternatively, use iTunes File Sharing to transfer music.<br><br>
 
-To connect a computer using SMB protocol tap "Connect a cloud service" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud services" section.<br><br>
+To connect a computer using SMB protocol tap "Connect a cloud storage" → SMB. Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name, enter login and password and tap "Done". If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
 
 A full tutorial available here:<br>
 [Transfer your files from the computer to iPhone using SMB protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -577,9 +577,9 @@ Yes, Flacbox can be used as a powerful audiobook player.<br><br>
 • For **cloud files**, connect services like iCloud Drive, Google Drive, Dropbox, and others inside the Flacbox app to access your audiobooks remotely.<br><br>
 
 **Playback Features**<br>
-• Navigate to your audiobooks via **Music Library** or **Local Files**.<br>
+• Navigate to your audiobooks via **Library** or **Local Files**.<br>
 • Flacbox supports **play, pause, skip**, and **adjustable playback speed**.<br>
-• You can enable **Skip Time** buttons in settings for quick navigation.<br>
+• You can enable the **Skip Time Forward** and **Skip Time Backward** buttons in settings for quick navigation.<br>
 • Create **Audio bookmarks** to save your place.<br>
 • Use **Continue Playback** to resume from where you left off.<br><br>
 
@@ -600,13 +600,13 @@ Flacbox provides a full-featured solution for audiobook lovers on iPhone, iPad, 
 Yes, Flacbox supports NAS connections using **SMB**, **WebDAV**, and **DLNA** protocols.<br><br>
 
 **To connect a NAS using SMB protocol:**<br>
-• Tap **"Connect a cloud service" → SMB**.<br>
+• Tap **"Connect a cloud storage" → SMB**.<br>
 • Enter the NAS server IP address and shared folder name in this format: `smb://your-ip/shared-folder`<br>
 • Choose protocol version: **Auto**, **SMB1**, or **SMB2**.<br>
 • Enter your login and password (if required).<br>
 • Tap **"Done"**.<br><br>
 
-If the connection is successful, you’ll see your NAS in the **Cloud services** section.<br>
+If the connection is successful, you’ll see your NAS in the **Cloud storage** section.<br>
 [Read full tutorial](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **To connect via WebDAV protocol:**<br>
@@ -633,14 +633,14 @@ If the connection is successful, you’ll see your NAS in the **Cloud services**
 
 **Connect Your Cloud Service**<br>
 • Open the **Connections** tab.<br>
-• Select **Connect a cloud service** from the menu.<br>
+• Select **Connect a cloud storage** from the menu.<br>
 • Choose your desired cloud service from the list.<br>
 • Enter your credentials and tap **Done**.<br><br>
 
 **Import Files Located On Your Device**<br>
 You can import files from your device, a USB flash drive, a computer, or a NAS.<br>
 • Open the **Local files** tab.<br>
-• Tap **Open files...** or **Open folders...** from the **Files on this device** menu.<br>
+• Tap **Open the files...** or **Open the folders...** from the **Files on this device** menu.<br>
 • Choose files or folders located on your device.<br>
 • Tap **Open** to import files to the app.<br><br>
 
@@ -654,8 +654,8 @@ You can add music manually or automatically using sync folders.<br><br>
 • To make tracks available offline, use the download manager or enable **Offline mode**.<br><br>
 
 **Automatic Synchronization**<br>
-• Open **Music Library settings**.<br>
-• Select **Sync folders** to turn on automatic syncing.<br>
+• Open **Library** settings.<br>
+• Select **Cloud storage scan** to turn on automatic syncing.<br>
 • The app scans selected folders and adds supported audio files to your library.<br><br>
 
 **Explore Your Music Library**<br>

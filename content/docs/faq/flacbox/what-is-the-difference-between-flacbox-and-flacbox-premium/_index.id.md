@@ -53,17 +53,6 @@ Setelah Anda meningkatkan aplikasi, Anda akan melihat layar status Premium denga
   width="600"
 >}}
 
-## Coba Premium Gratis
-
-Selain itu, ada kesempatan terbatas waktu untuk "**Coba Premium Gratis**". Anda dapat mengakses fitur ini melalui menu "Coba Premium Gratis". Dengan menonton iklan atau menyebarkan berita tentang aplikasi kepada teman-teman Anda, Anda dapat membuka versi Premium secara gratis selama periode promosi ini. Ini memberi Anda kesempatan untuk merasakan fitur premium tanpa komitmen keuangan.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Berisi iklan, yang terkadang mengganggu mendengarkan musik Anda.

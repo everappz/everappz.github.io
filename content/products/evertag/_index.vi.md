@@ -204,7 +204,7 @@ Phiên bản này rất phù hợp cho người dùng muốn dùng thử các t�
 **Evertag Premium (Hàng tháng, Hàng năm hoặc Trọn đời)**  <br>
 Nâng cấp lên Premium sẽ xóa quảng cáo và mở khóa toàn bộ tiềm năng của Evertag. Bạn được truy cập không giới hạn tất cả tính năng: chỉnh sửa hơn 120+ thẻ, chỉnh sửa hàng loạt nhiều tệp, sửa mã hóa và quản lý yêu thích không giới hạn. Bạn có thể kết nối không giới hạn dịch vụ lưu trữ đám mây, thực hiện tìm kiếm thẻ tự động không giới hạn và tìm kiếm bìa album không giới hạn.<br><br>
 
-Người dùng Premium cũng có quyền truy cập cài đặt cá nhân hóa đầy đủ, bao gồm khả năng thay đổi biểu tượng ứng dụng và chủ đề. Gói này lý tưởng cho nhà sưu tập nhạc, DJ hoặc bất kỳ ai quản lý thư viện nhạc lớn trên các thiết bị và nền tảng đám mây khác nhau.<br><br>
+Người dùng Premium cũng có quyền truy cập cài đặt cá nhân hóa đầy đủ, bao gồm khả năng thay đổi chủ đề. Gói này lý tưởng cho nhà sưu tập nhạc, DJ hoặc bất kỳ ai quản lý thư viện nhạc lớn trên các thiết bị và nền tảng đám mây khác nhau.<br><br>
 
 **Tùy chọn giá**  <br>
 • Premium Hàng tháng — $1,99/tháng  <br>
@@ -229,7 +229,7 @@ Bạn cũng có thể ngắt kết nối các tài khoản đám mây đã kết
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để chỉnh sửa siêu dữ liệu cho nhạc đã tải xuống cục bộ trên iPhone?" closed="true" %}}
-Sau khi cài đặt ứng dụng, mở màn hình "Tệp cục bộ" và cuộn xuống phần "Tệp trên iPhone này".<br>
+Sau khi cài đặt ứng dụng, mở tab "Tệp" và cuộn xuống phần "Tệp trên iPhone này".<br>
 Từ đó, chọn "Mở tệp..." nếu bạn cần chọn nhiều tệp âm thanh hoặc "Mở thư mục..." nếu bạn muốn chọn thư mục nhạc.<br>
 Ứng dụng sẽ quét nội dung thư mục và tất cả tệp âm thanh tìm thấy sẽ được chọn.<br>
 Điều hướng đến thư mục nhạc, chạm "Mở" để xác nhận lựa chọn và các tệp sẽ được thêm vào trình chỉnh sửa thẻ.<br>
@@ -239,7 +239,7 @@ Các tệp này sẽ được chỉnh sửa trực tiếp từ vị trí đã ch
 Đơn giản hóa quy trình bằng cách thêm thư mục trên thiết bị vào phần truy cập nhanh.<br>
 Bằng cách này, bạn không cần lặp lại các bước mỗi khi muốn chỉnh sửa thẻ cho các tệp trong thư mục nhạc.<br>
 Mở màn hình "Tệp cục bộ".<br>
-Cuộn xuống phần "Tệp trên thiết bị này" và chạm "Kết nối thư mục".<br>
+Cuộn xuống phần "Tệp trên thiết bị này" và chạm "Kết nối một thư mục".<br>
 Chọn thư mục trên thiết bị và chạm "Mở" để xác nhận lựa chọn.<br>
 Thư mục của bạn sẽ được thêm vào phần "Tệp trên iPhone này" cung cấp truy cập nhanh đến các tệp âm thanh.<br><br>
 {{% /ls-details %}}
@@ -263,7 +263,7 @@ Hướng dẫn chi tiết hơn có tại đây:<br>
 {{% ls-details title="Làm thế nào để chuyển nhạc từ máy tính sang Evertag?" closed="true" %}}
 Bạn có thể kết nối máy tính hoặc NAS cá nhân bằng SMB, WebDAV. Ngoài ra, sử dụng iTunes File Sharing để chuyển nhạc.<br><br>
 
-Để kết nối máy tính bằng giao thức **SMB**, chạm "Kết nối lưu trữ đám mây" → SMB.<br>
+Để kết nối máy tính bằng giao thức **SMB**, chạm "Kết nối một dịch vụ lưu trữ đám mây" → SMB.<br>
 Nhập địa chỉ IP máy tính và tên thư mục chia sẻ vào trường URL theo định dạng smb://địa-chỉ-ip-máy-tính/tên-thư-mục-chia-sẻ,<br>
 nhập tên đăng nhập và mật khẩu rồi chạm "Xong".<br>
 Nếu kết nối thành công, bạn sẽ thấy bộ nhớ đã kết nối trong phần "Lưu trữ đám mây".<br><br>
@@ -279,7 +279,7 @@ Hướng dẫn đầy đủ có tại đây:<br>
 
 **Wi-Fi Drive** là công nghệ phổ biến cho phép bạn chuyển tệp từ máy tính sang thiết bị iOS không dây bằng trình duyệt máy tính.<br>
 Để sử dụng tính năng này, thiết bị và máy tính phải được kết nối cùng mạng Wi-Fi.<br>
-Mở "Kết nối" → "Máy tính" → "Kết nối qua Wi-Fi" và bật máy chủ.<br>
+Mở "Tệp" → "Máy tính" → "Kết nối bằng Wi-Fi" và bật máy chủ.<br>
 Sau đó mở trình duyệt máy tính và nhập URL từ ứng dụng.<br>
 Bạn có thể kéo và thả tệp từ máy tính vào trang web đã mở và chúng sẽ xuất hiện trên thiết bị.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Làm thế nào để tải tệp?" closed="true" %}}
 Trước khi bạn có thể tải xuống tệp âm thanh và chỉnh sửa thẻ âm thanh, bạn cần kết nối dịch vụ lưu trữ đám mây.<br>
-Mở màn hình "Kết nối" và thêm nhà cung cấp lưu trữ đám mây.<br>
+Mở tab "Tệp" và thêm nhà cung cấp lưu trữ đám mây.<br>
 Sau khi thêm, bạn có thể bắt đầu tải tệp vào ứng dụng.<br><br>
 
 Để tải tệp từ đám mây:<br>
@@ -340,15 +340,15 @@ Sau khi chỉnh sửa siêu dữ liệu xong, chạm nút "Lưu" ở góc trên 
 Nếu bạn đang chỉnh sửa tệp được lưu trữ trên đám mây, ứng dụng cung cấp một số tùy chọn để cập nhật siêu dữ liệu tệp. Các hành vi này có thể được tùy chỉnh trong cài đặt:<br><br>
 
 • **Hiển thị thông báo xác nhận** – Khi bật, ứng dụng sẽ nhắc bạn xác nhận trước khi cập nhật tệp trên đám mây.<br>
-• **Tự động cập nhật siêu dữ liệu tệp** – Khi bật, ứng dụng sẽ áp dụng thay đổi cho tệp đám mây ngay sau khi lưu.<br>
-• **Không cập nhật siêu dữ liệu tệp** – Khi bật, ứng dụng sẽ bỏ qua cập nhật siêu dữ liệu tệp đám mây sau khi chỉnh sửa.<br><br>
+• **Tự động cập nhật siêu dữ liệu của tệp** – Khi bật, ứng dụng sẽ áp dụng thay đổi cho tệp đám mây ngay sau khi lưu.<br>
+• **Không cập nhật siêu dữ liệu của tệp** – Khi bật, ứng dụng sẽ bỏ qua cập nhật siêu dữ liệu tệp đám mây sau khi chỉnh sửa.<br><br>
 
 Bạn có thể tìm và thay đổi các tùy chọn này trong cài đặt Evertag trong phần tùy chọn cập nhật siêu dữ liệu.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Làm thế nào để thêm tài khoản mới?" closed="true" %}}
-Để kết nối dịch vụ đám mây, mở tab "Kết nối" → chọn mục menu "Kết nối lưu trữ đám mây" → chọn dịch vụ lưu trữ đám mây từ danh sách → nhập thông tin đăng nhập và chạm "Xong".<br><br>
+Để kết nối dịch vụ đám mây, mở tab "Tệp" → chọn mục menu "Kết nối một dịch vụ lưu trữ đám mây" → chọn dịch vụ lưu trữ đám mây từ danh sách → nhập thông tin đăng nhập và chạm "Xong".<br><br>
 
 Nếu bạn gặp sự cố, hãy đảm bảo kết nối Internet đang hoạt động và kiểm tra lại tên đăng nhập và mật khẩu.<br><br>
 
@@ -363,7 +363,7 @@ Nếu bạn cần chỉnh sửa nhiều tệp trong bộ nhớ đám mây, hãy 
 Sau khi kích hoạt, các hộp kiểm sẽ xuất hiện bên cạnh mỗi tệp. Sau đó bạn có thể thực hiện hành động trên từng tệp riêng lẻ hoặc chọn nhiều tệp để áp dụng hành động hàng loạt.<br><br>
 
 Các hành động có sẵn cho tệp đã chọn:<br>
-• <strong>Tải xuống</strong> – Tải tệp hoặc thư mục từ bộ nhớ đám mây về phần "Tệp cục bộ".<br>
+• <strong>Tải xuống</strong> – Tải tệp hoặc thư mục từ bộ nhớ đám mây về phần "Tệp trong ứng dụng này".<br>
 • <strong>Di chuyển</strong> – Di chuyển tệp hoặc thư mục đến thư mục khác trong bộ nhớ đám mây.<br>
 • <strong>Đổi tên</strong> – Đổi tên tệp hoặc thư mục trên bộ nhớ từ xa.<br>
 • <strong>Xóa</strong> – Xóa vĩnh viễn tệp hoặc thư mục khỏi bộ nhớ đám mây.<br>
@@ -379,7 +379,7 @@ Với "chế độ hàng loạt", bạn có thể chỉnh sửa nhiều tệp c�
 
 Để kích hoạt chế độ hàng loạt:<br>
 • Cuộn xuống cuối màn hình.<br>
-• Chạm nút "Chỉnh sửa nhiều tệp đồng thời".<br><br>
+• Chạm nút "Chỉnh sửa tệp cùng lúc".<br><br>
 
 Chế độ này đặc biệt hữu ích khi bạn cần áp dụng cùng tên album, nghệ sĩ, thể loại hoặc các trường siêu dữ liệu khác cho nhiều tệp âm thanh.
 {{% /ls-details %}}

@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Kort samengevat:** [Flacbox 7.6](/products/flacbox) is onze grootste update tot nu toe voor de hi-res audiospeler op iPhone, iPad en Mac, en is opgebouwd rond een gloednieuwe **BASS™-audiomotor** voor lossless en high-resolution luisteren. Je kunt de BASS™-motor selecteren als alternatieve weergavekern om een volledige keten van **realtime audio-effecten**, een **DSP-processor met 14 filters**, een **live muziekvisualizer op volledig scherm** en de weergave van klassieke **tracker- en MOD-muziek** (MOD, XM, IT, S3M, MTM, UMX, MO3) te ontgrendelen. De update voegt daarnaast **automatische volumeniveaus op basis van luidheid** toe, een **studiopakket met elf effecten** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereorotatie en crossfeed), een **vernieuwd ontwerp voor effecten en equalizer** met moderne schuifregelaars in glasstijl, en **CarPlay-verbeteringen** waaronder DSP-instellingen in de auto en nauwkeurigere bedieningselementen op het vergrendelscherm, de watch en in de auto. Onder de motorkap: een betrouwbaardere streamingbasis, betere verwerking van bestandstypen, bredere lokalisatie en veel stabiliteits- en prestatieverbeteringen.
+**Kort samengevat:** [Flacbox 7.6](/products/flacbox) is onze grootste update tot nu toe voor de hi-res audiospeler op iPhone, iPad en Mac, en is opgebouwd rond een gloednieuwe **BASS™-audiomotor** voor lossless en high-resolution luisteren. Je kunt de BASS™-motor selecteren als alternatieve weergavekern om een volledige keten van **realtime audio-effecten**, een **DSP-processor met 14 filters**, een **live muziekvisualizer op volledig scherm** en de weergave van klassieke **tracker- en MOD-muziek** (MOD, XM, IT, S3M, MTM, UMX, MO3) te ontgrendelen. De update voegt daarnaast **automatische volumeniveaus op basis van luidheid** toe, een **studiopakket met elf effecten** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo rotation en crossfeed), een **vernieuwd ontwerp voor effecten en equalizer** met moderne schuifregelaars in glasstijl, en **CarPlay-verbeteringen** waaronder DSP-instellingen in de auto en nauwkeurigere bedieningselementen op het vergrendelscherm, de watch en in de auto. Onder de motorkap: een betrouwbaardere streamingbasis, betere verwerking van bestandstypen, bredere lokalisatie en veel stabiliteits- en prestatieverbeteringen.
 
 ---
 
@@ -47,10 +47,10 @@ Voor je **lokale bestanden scant Flacbox je bibliotheek vooraf** zodat de weerga
 
 Vier presets dekken de meest voorkomende situaties:
 
-- **Licht** — zachte niveauregeling (doel −20 LUFS, tot +6 dB versterking).
-- **Standaard** — de standaardinstelling, luidheid in streamingstijl (doel −16 LUFS, tot +12 dB versterking voor stille tracks).
-- **Sterk** — agressieve afstemming voor zeer gemengde bibliotheken (doel −14 LUFS, tot +18 dB).
-- **Nacht** — rustiger en consistent voor luisteren op laag volume in de avond (doel −23 LUFS).
+- **Light** — zachte niveauregeling (doel −20 LUFS, tot +6 dB versterking).
+- **Standard** — de standaardinstelling, luidheid in streamingstijl (doel −16 LUFS, tot +12 dB versterking voor stille tracks).
+- **Strong** — agressieve afstemming voor zeer gemengde bibliotheken (doel −14 LUFS, tot +18 dB).
+- **Night** — rustiger en consistent voor luisteren op laag volume in de avond (doel −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Nieuw audio-effectenpakket
 
@@ -65,7 +65,7 @@ Flacbox 7.6 voegt een pakket toe met **elf realtime audio-effecten** die je kunt
 - **Auto-wah** — een door de envelope aangestuurde filtersweep die reageert op de dynamiek van de muziek.
 - **Distortion** — van subtiele warmte en grit tot volledig lo-fi karakter.
 - **Compressor** — vlakt luide en zachte passages af voor een beheerster, meer voorop staand geluid.
-- **Stereorotatie** — beweegt het geluid door het stereobeeld voor een ruimtelijk, bewegend beeld.
+- **Stereo rotation** — beweegt het geluid door het stereobeeld voor een ruimtelijk, bewegend beeld.
 - **Crossfeed** — mengt een beetje van elk kanaal in het andere zodat opnamen met harde panning **natuurlijker klinken op een koptelefoon**, dichter bij hoe je echte luidsprekers in een ruimte hoort.
 
 Pas een willekeurige regeling aan en Flacbox onthoudt je instellingen, zodat je klank precies terugkomt zoals je die achterliet.
@@ -77,19 +77,19 @@ Voor luisteraars die dieper willen gaan, introduceert Flacbox 7.6 een **realtime
 De 14 realtime DSP-filters zijn:
 
 1. **Gain** — niveaubijstelling voor de keten.
-2. **Laagdoorlaatfilter** — snijdt de hoge tonen boven een gekozen frequentie weg.
-3. **Hoogdoorlaatfilter** — snijdt de lage tonen onder een gekozen frequentie weg.
-4. **Banddoorlaatfilter** — houdt een band vast en verwijdert de rest.
-5. **Notch-filter** — verwijdert chirurgisch een smalle probleemfrequentie.
-6. **Peaking-EQ** — versterk of verzwak een klokvormige band.
-7. **Low-shelf-EQ** — vorm alles onder een frequentie (basregeling).
-8. **High-shelf-EQ** — vorm alles boven een frequentie (hoge-tonenregeling).
-9. **Soft-clip-verzadiging** — zachte, muzikale warmte en luidheid.
+2. **Low-pass filter** — snijdt de hoge tonen boven een gekozen frequentie weg.
+3. **High-pass filter** — snijdt de lage tonen onder een gekozen frequentie weg.
+4. **Band-pass filter** — houdt een band vast en verwijdert de rest.
+5. **Notch filter** — verwijdert chirurgisch een smalle probleemfrequentie.
+6. **Peaking EQ** — versterk of verzwak een klokvormige band.
+7. **Low-shelf EQ** — vorm alles onder een frequentie (basregeling).
+8. **High-shelf EQ** — vorm alles boven een frequentie (hoge-tonenregeling).
+9. **Soft-clip saturation** — zachte, muzikale warmte en luidheid.
 10. **Bit crusher** — bewuste lo-fi, retro digitaal karakter.
 11. **Tremolo** — ritmische volumemodulatie.
 12. **Delay** — een echo op DSP-niveau die je overal in de keten kunt plaatsen.
 13. **Ring modulator** — metalige, klokachtige, experimentele texturen.
-14. **Stereobreedte** — versmal of verbreed het stereobeeld.
+14. **Stereo width** — versmal of verbreed het stereobeeld.
 
 Samen met de [10-bands equalizer](#refreshed-design) en het [effectenpakket](#new-audio-effects-suite) maakt de DSP-processor van Flacbox een echt **mobiel audiostation** voor je lossless bibliotheek.
 
@@ -140,7 +140,7 @@ Bedankt dat je Flacbox gebruikt. Je muziek klinkt nu geweldig en ziet er geweldi
 ## Veelgestelde vragen
 
 {{% ls-details title="Wat is er nieuw in Flacbox 7.6?" closed="true" %}}
-Flacbox 7.6 voegt een nieuwe professionele **BASS™-audiomotor** toe die je kunt selecteren als alternatieve weergavekern, **automatische volumeniveaus op basis van luidheid**, een **studiopakket met elf effecten** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereorotatie en crossfeed), een **realtime DSP-processor met 14 filters**, een **realtime muziekvisualizer op volledig scherm**, native weergave van **tracker- en MOD**-muziek (MOD, XM, IT, S3M, MTM, UMX, MO3), een **vernieuwd ontwerp voor effecten en equalizer**, en **CarPlay-verbeteringen**. Verder bevat de update een betrouwbaardere streamingbasis, betere verwerking van bestandstypen, bredere lokalisatie en veel stabiliteits- en prestatieverbeteringen.
+Flacbox 7.6 voegt een nieuwe professionele **BASS™-audiomotor** toe die je kunt selecteren als alternatieve weergavekern, **automatische volumeniveaus op basis van luidheid**, een **studiopakket met elf effecten** (reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo rotation en crossfeed), een **realtime DSP-processor met 14 filters**, een **realtime muziekvisualizer op volledig scherm**, native weergave van **tracker- en MOD**-muziek (MOD, XM, IT, S3M, MTM, UMX, MO3), een **vernieuwd ontwerp voor effecten en equalizer**, en **CarPlay-verbeteringen**. Verder bevat de update een betrouwbaardere streamingbasis, betere verwerking van bestandstypen, bredere lokalisatie en veel stabiliteits- en prestatieverbeteringen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is de nieuwe BASS™-audiomotor in Flacbox?" closed="true" %}}
@@ -152,11 +152,11 @@ Flacbox blijft een hi-res- en lossless speler die **FLAC, DSD, APE, ALAC, WAV, A
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe werken de automatische volumeniveaus in Flacbox?" closed="true" %}}
-Flacbox 7.6 gebruikt **EBU R128-luidheidsmeting** (de ITU-R BS.1770-standaard) om tracks van verschillende albums op een consistente waargenomen luidheid te houden, zodat je het volume niet tussen nummers hoeft aan te passen. Voor **lokale bestanden wordt je bibliotheek vooraf gescand** zodat de weergave meteen op niveau begint — er is geen vertraging terwijl de app de luidheid meet nadat een track is gestart. Er zijn vier presets beschikbaar — **Licht** (−20 LUFS), **Standaard** (−16 LUFS), **Sterk** (−14 LUFS) en **Nacht** (−23 LUFS) — en het werkt over gemengde bibliotheken, verzamelingen en shuffle-sessies.
+Flacbox 7.6 gebruikt **EBU R128-luidheidsmeting** (de ITU-R BS.1770-standaard) om tracks van verschillende albums op een consistente waargenomen luidheid te houden, zodat je het volume niet tussen nummers hoeft aan te passen. Voor **lokale bestanden wordt je bibliotheek vooraf gescand** zodat de weergave meteen op niveau begint — er is geen vertraging terwijl de app de luidheid meet nadat een track is gestart. Er zijn vier presets beschikbaar — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) en **Night** (−23 LUFS) — en het werkt over gemengde bibliotheken, verzamelingen en shuffle-sessies.
 {{% /ls-details %}}
 
 {{% ls-details title="Welke audio-effecten zitten er in Flacbox 7.6?" closed="true" %}}
-Elf realtime effecten die je kunt stapelen en afstellen terwijl de muziek speelt: **reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereorotatie en crossfeed**. Elk effect heeft **een eigen scherm, een bibliotheek met presets en een directe aan/uit-schakelaar**, en Flacbox onthoudt je instellingen tussen sessies. Vooral crossfeed zorgt dat opnamen met harde panning natuurlijker klinken op een koptelefoon.
+Elf realtime effecten die je kunt stapelen en afstellen terwijl de muziek speelt: **reverb, delay, multi-tap echo, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo rotation en crossfeed**. Elk effect heeft **een eigen scherm, een bibliotheek met presets en een directe aan/uit-schakelaar**, en Flacbox onthoudt je instellingen tussen sessies. Vooral crossfeed zorgt dat opnamen met harde panning natuurlijker klinken op een koptelefoon.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is de DSP-processor en welke filters bevat hij?" closed="true" %}}

@@ -40,14 +40,6 @@ Når du oppgraderer appen, vil du se Premium-statusskjermen med detaljer om de n
   {{< ls-card title="" subtitle="Skjerm for aktiv Premium-bruk" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Prøv Premium gratis
-
-I tillegg er det en tidsbegrenset mulighet til å '**Prøve Premium gratis**'. Du kan få tilgang til denne funksjonen gjennom menyen 'Prøv Premium gratis'. Ved å enkelt se på en reklame eller spre ordet om appen til vennene dine, kan du låse opp premiumversjonen gratis i løpet av denne kampanjeperioden. Dette gir deg en sjanse til å oppleve premiumfunksjonene uten noen finansiell forpliktelse.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Skjerm for prøving av Premium gratis" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Viser annonser som kan forstyrre seeropplevelsen din.

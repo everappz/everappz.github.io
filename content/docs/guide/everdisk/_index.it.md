@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk trasforma il tuo iPhone o iPad in un'**unità wireless** e in un hub che si collega anche agli altri tuoi dispositivi. Condividi i file, le foto, i video e la musica che scegli, e qualsiasi cosa sulla tua rete locale può raggiungerli: una smart TV, un Mac o PC, un browser web o un altro telefono. Nessun account, nessun cloud e niente da installare dall'altra parte. Basta toccare **Avvia** e sei pronto.
+Everdisk trasforma il tuo iPhone o iPad in un'**unità wireless** e in un hub che si collega anche agli altri tuoi dispositivi. Condividi i file, le foto, i video e la musica che scegli, e qualsiasi cosa sulla tua rete locale può raggiungerli: una smart TV, un Mac o PC, un browser web o un altro telefono. Nessun account, nessun cloud e niente da installare dall'altra parte. Basta toccare **START** e sei pronto.
 
 L'app esegue **cinque server contemporaneamente**, così ogni dispositivo si collega nel modo che preferisce:
 
@@ -28,7 +28,7 @@ Questa guida spiega ogni parte dell'app passo dopo passo. Scegli una sezione qui
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Condivisione" subtitle="Tocca Avvia, scegli cosa condividere ed esegui tutti e cinque i server insieme. Impara a usare la schermata Condivisione dall'inizio alla fine." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Condivisione" subtitle="Tocca START, scegli cosa condividere ed esegui tutti e cinque i server insieme. Impara a usare la schermata Condivisione dall'inizio alla fine." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Collega i tuoi dispositivi" subtitle="Come una TV, un Mac o PC, un browser web, un altro telefono o un cavo USB si collegano ai tuoi file condivisi." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

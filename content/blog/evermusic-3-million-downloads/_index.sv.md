@@ -72,7 +72,7 @@ Hantera hela din ljudsamling direkt i appen:
 
 - Byt namn, flytta, radera, ladda upp och ladda ner filer
 - Organisera mappar i valfri ansluten molnlagring
-- Dela filer med andra appar via **Open In**
+- Dela filer med andra appar via **Öppna i**
 
 ### ID3-taggredigerare
 

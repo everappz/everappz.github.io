@@ -44,7 +44,7 @@ Wykonaj te kroki, aby połączyć WD My Cloud Home z Evermusic:
    Przesuwaj strony wprowadzenia/samouczka, aż dotrzesz do ostatniego ekranu konfiguracji.
 
 4. **Połącz z pamięcią w chmurze**  
-   Otwórz **Połączenia**, dotknij **Połącz z pamięcią w chmurze**, dotknij **WD My Cloud Home** z listy dostępnych usług przechowywania w chmurze.
+   Otwórz **Połączenia**, dotknij **Połącz pamięć w chmurze**, dotknij **WD My Cloud Home** z listy dostępnych usług przechowywania w chmurze.
 
 5. **Wprowadź swoje dane logowania**  
    Zaloguj się danymi, które utworzyłeś podczas rejestracji urządzenia WD My Cloud Home na [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Będziesz mieć pełną kontrolę nad swoimi plikami, możliwość edycji tagów
 
 ## Jak odtwarzać muzykę na iPhonie z WD MyCloud EX2 Ultra, WD MyCloud Mirror lub innej pamięci WD MyCloud
 
-Gdy dodajesz połączenie w aplikacji przez **Połączenia > Połącz usługę chmury > My Cloud Home**, jest ono zaprojektowane do oficjalnego wspierania urządzeń WD MyCloud Home.
+Gdy dodajesz połączenie w aplikacji przez **Połączenia > Połącz pamięć w chmurze > My Cloud Home**, jest ono zaprojektowane do oficjalnego wspierania urządzeń WD MyCloud Home.
 
 Jeśli jednak udało Ci się połączyć WD MyCloud EX2 Ultra, WD MyCloud Mirror lub inną pamięć WD MyCloud, oto obejście, które pomoże Ci z niej korzystać.
 
@@ -73,7 +73,7 @@ Użyj menedżera plików Evermusic, aby przesłać swoje utwory do tego folderu.
 
 **Kroki:** 
 
-1. **Połącz z pamięcią WD MyCloud:** Przejdź do *Połączenia > Połącz usługę chmury > My Cloud Home*.
+1. **Połącz z pamięcią WD MyCloud:** Przejdź do *Połączenia > Połącz pamięć w chmurze > My Cloud Home*.
 2. **Utwórz folder:** Na połączonej usłudze chmury (widoczny tylko w aplikacji).
 3. **Prześlij pliki muzyczne:** Prześlij lokalne pliki audio z urządzenia do tego folderu.
 4. **Usuń pliki lokalne:** Po przesłaniu usuń oryginały z urządzenia, jeśli to konieczne.

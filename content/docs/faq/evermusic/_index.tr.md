@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evermusic'
-description: 'Evermusic SSS: iPhone, iPad ve Mac üzerinde iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, WebDAV, SMB, DLNA, NAS ve daha fazlasından müzik akışı ve indirme. FLAC, Hi-Res ses, ekolayzer, gapless ve crossfade oynatma, CarPlay, AirPlay, Chromecast, widget''lar, çevrimdışı mod, çalma listeleri, M3U içe/dışa aktarma, ses etiketi düzenleyici, yedekleme ve geri yükleme, Aile Paylaşımı, Evermusic Premium ve Evermusic Pro (kırmızı simge, varsayılan olarak analitiği kapalı yalnızca Apple Silicon) hakkında yanıtlar.'
+description: 'Evermusic SSS: iPhone, iPad ve Mac üzerinde iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, WebDAV, SMB, DLNA, NAS ve daha fazlasından müzik akışı ve indirme. FLAC, Hi-Res ses, ekolayzır, gapless ve crossfade oynatma, CarPlay, AirPlay, Chromecast, widget''lar, çevrimdışı mod, çalma listeleri, M3U içe/dışa aktarma, ses etiketi düzenleyici, yedekleme ve geri yükleme, Aile Paylaşımı, Evermusic Premium ve Evermusic Pro (kırmızı simge, varsayılan olarak analitiği kapalı yalnızca Apple Silicon) hakkında yanıtlar.'
 keywords: [
   "Evermusic SSS", "Evermusic iPhone", "Evermusic iPad", "Evermusic Mac",
   "Evermusic Pro", "Evermusic kırmızı simge", "Evermusic mavi simge", "Evermusic Apple Silicon",
@@ -9,7 +9,7 @@ keywords: [
   "OneDrive'dan müzik akışı", "iCloud Drive'dan müzik çalma", "NAS'tan müzik çalma",
   "FLAC çalar iPhone", "Hi-Res ses iPhone", "kayıpsız müzik iPhone",
   "çevrimdışı müzik iPhone", "iPhone'a müzik indirme", "iOS müzik çalar",
-  "ekolayzer iPhone uygulaması", "gapless oynatma iOS", "crossfade müzik çalar",
+  "ekolayzır iPhone uygulaması", "gapless oynatma iOS", "crossfade müzik çalar",
   "CarPlay müzik uygulaması", "Chromecast müzik iPhone", "AirPlay müzik uygulaması",
   "M3U çalma listesi iPhone", "M3U çalma listesi içe aktarma", "çalma listesi M3U dışa aktarma",
   "ses etiketi düzenleyici iPhone", "Evermusic Premium özellikleri", "Evermusic vs Flacbox",
@@ -29,11 +29,11 @@ Evermusic, iPhone, iPad ve Mac için iCloud Drive, Google Drive, Dropbox, OneDri
 {{% ls-details title="Evermusic nedir?" closed="true" %}}
 Evermusic, birden fazla bulut hizmetinden, NAS cihazlarından ve yerel depolamadan şarkıları akışa alıp indirmenize ve düzenlemenize olanak tanıyan iPhone, iPad ve Mac için bir **bulut müzik çalarıdır** — tek, birleşik bir kitaplıktan.<br><br>
 
-Çevrimdışı oynatmak için müzik indirebilir, çalma listeleri oluşturup yönetebilir ve dinleme deneyiminizi geliştirmek için yerleşik bir ekolayzer kullanabilirsiniz. Uygulama **Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk** ve çok daha fazlası gibi hizmetlerle çalışır; böylece tüm müziğinizi tek bir yerde tutabilir ve herhangi bir cihazdan erişebilirsiniz.<br><br>
+Çevrimdışı oynatmak için müzik indirebilir, çalma listeleri oluşturup yönetebilir ve dinleme deneyiminizi geliştirmek için yerleşik bir ekolayzır kullanabilirsiniz. Uygulama **Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk** ve çok daha fazlası gibi hizmetlerle çalışır; böylece tüm müziğinizi tek bir yerde tutabilir ve herhangi bir cihazdan erişebilirsiniz.<br><br>
 
 Evermusic çok çeşitli ses formatlarını destekler ve müzik kitaplığınızı **sanatçı, albüm, tür ve besteci**'ye göre düzenlemenize olanak tanır. Kitaplığınızı bulut depolama ve cihazınız arasında senkronize edebilirsiniz; böylece favori parçalarınız uçuşta veya uçak modunda bile her zaman erişilebilir olur.<br><br>
 
-**Gapless oynatma, crossfade, ses ekolayzer, sözler, widget'lar, Apple CarPlay, AirPlay ve Google Chromecast akışı** gibi özelliklerle Evermusic, müziğini bulutta veya kişisel bir NAS'ta tutan her iPhone, iPad veya Mac kullanıcısı için eksiksiz bir müzik çözümüdür.
+**Gapless oynatma, crossfade, ses ekolayzır, sözler, widget'lar, Apple CarPlay, AirPlay ve Google Chromecast akışı** gibi özelliklerle Evermusic, müziğini bulutta veya kişisel bir NAS'ta tutan her iPhone, iPad veya Mac kullanıcısı için eksiksiz bir müzik çözümüdür.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic nasıl çalışır?" closed="true" %}}
@@ -41,7 +41,7 @@ Evermusic çok çeşitli ses formatlarını destekler ve müzik kitaplığınız
 
 Uygulama birden fazla ses formatını destekler, bu sayede depoladığınız herhangi bir müzik dosyasını — MP3, FLAC, ALAC, AAC, WAV, AIFF veya diğer onlarca formattan biri olsun — kolayca oynatabilirsiniz. Bulut bağlantıları **resmi SDK'lar ve OAuth** akışlarını kullanır; böylece şifreniz uygulamaya ulaşmaz ve tüm aktarımlar şifrelenir.<br><br>
 
-Bulut entegrasyonuna ek olarak Evermusic, dinleme deneyiminizi geliştirmek için güçlü özellikler sunar. Çalma listeleri oluşturup yönetebilir, ses kalitesini ayarlamak için yerleşik ekolayzer kullanabilir ve **gapless** ve **crossfade** seçenekleriyle kesintisiz oynatmanın keyfini çıkarabilirsiniz. Uygulama ayrıca müziğinizi uyumlu herhangi bir hoparlörde, TV'de veya hi-fi sistemde çalmanızı sağlayan **Chromecast** ve **AirPlay** gibi cihazlara da akış yapar.<br><br>
+Bulut entegrasyonuna ek olarak Evermusic, dinleme deneyiminizi geliştirmek için güçlü özellikler sunar. Çalma listeleri oluşturup yönetebilir, ses kalitesini ayarlamak için yerleşik ekolayzır kullanabilir ve **gapless** ve **crossfade** seçenekleriyle kesintisiz oynatmanın keyfini çıkarabilirsiniz. Uygulama ayrıca müziğinizi uyumlu herhangi bir hoparlörde, TV'de veya hi-fi sistemde çalmanızı sağlayan **Chromecast** ve **AirPlay** gibi cihazlara da akış yapar.<br><br>
 
 Müzik kitaplığınızı **sanatçı, albüm, tür ve besteci**'ye göre düzenleyebilir ve bulut depolama ile cihazlarınız arasında senkronize tutabilirsiniz; böylece favori parçalarınıza her zaman erişebilirsiniz. Yerleşik bir meta veri okuyucu, parçaları arka planda tarar, etiketleri okur ve yeni dosyalar eklendiğinde otomatik olarak gruplandırır.<br><br>
 
@@ -63,7 +63,7 @@ Uygulama, tüm kısıtlamaları kaldırmak için **bir kerelik ömür boyu uygul
 
 Ömür boyu satın almalar ve abonelikler, bu bilgiyi senkronize etmek için iCloud kullanan **iOS ve Mac arasında paylaşılır**. iOS cihazınızda zaten Premium sürüme sahipseniz, en son sürümün yüklü olduğundan ve iCloud'un etkinleştirildiğinden emin olun. iOS'ta uygulamayı başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için yaklaşık bir dakika bekleyin, ardından aynı Apple ID ile oturum açmışken Mac sürümünü başlatın — Premium otomatik olarak etkinleşir.<br><br>
 
-Etkinleştirme otomatik gerçekleşmezse, App Store'dan satın alma kayıtlarını manuel olarak almak için **Ayarlar → Satın Almalar → Satın Almaları Geri Yükle**'yi açın.<br><br>
+Etkinleştirme otomatik gerçekleşmezse, App Store'dan satın alma kayıtlarını manuel olarak almak için **Ayarlar → Satın Almalar → Satın Alımları Geri Yükle**'yi açın.<br><br>
 
 [Daha fazla bilgi](/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/)
 {{% /ls-details %}}
@@ -144,13 +144,13 @@ Bulut hesabını uygulamanın kendisinden de bağlantısını kesebilirsiniz —
 - Sağ üst köşedeki **+** veya **'...'** düğmesine dokunun ve **Yeni Çalma Listesi**'ni seçin.<br>
 - Çalma listesi için bir ad girin ve **Kaydet**'e dokunun — **Şarkı Ekle** iletişim kutusu otomatik olarak görünür.<br>
 - Dört kaynaktan birinden parça seçin:<br>
-  - **Kitaplık** — müzik kitaplığınıza zaten aktarılmış parçalar.<br>
+  - **Kütüphane** — müzik kitaplığınıza zaten aktarılmış parçalar.<br>
   - **Bu Uygulamadaki Dosyalar** — uygulamanın Belgeler dizininde depolanan ses dosyaları.<br>
   - **Bu iPhone / iPad / Mac'teki Dosyalar** — cihazınızdaki diğer klasörlerde, uygulama dışında bulunan ses dosyaları.<br>
   - **Bağlantılar** — bağlı bulut depolama hizmetlerinde depolanan çevrimiçi dosyalar.<br>
 - Seçiminizi kaydetmek için **Bitti**'ye dokunun.<br><br>
 
-Varsayılan olarak, her şarkı bir çalma listesine yalnızca bir kez eklenebilir. Yinelenen şarkılara izin vermek için **Ayarlar → Kitaplık → Çalma Listeleri → Çalma Listesinde Tekrarlar → Etkinleştir**'i açın. Şarkı sırasını değiştirebilir, çalma listesini yeniden adlandırabilir, kapak görselini düzenleyebilir ve M3U, CSV veya TXT'ye dışa aktarabilirsiniz.<br><br>
+Varsayılan olarak, her şarkı bir çalma listesine yalnızca bir kez eklenebilir. Yinelenen şarkılara izin vermek için **Ayarlar → Kütüphane → Çalma Listeleri → Çalma Listesinde Yinelenenler**'i açın. Şarkı sırasını değiştirebilir, çalma listesini yeniden adlandırabilir, kapak görselini düzenleyebilir ve M3U, CSV veya TXT'ye dışa aktarabilirsiniz.<br><br>
 
 [Çalma listeleri kılavuzunu okuyun](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
@@ -182,7 +182,7 @@ Her bağlantı, desteklendiği yerde OAuth tabanlı yetkilendirme ile hizmetin *
 {{% /ls-details %}}
 
 {{% ls-details title="SMB üzerinden Evermusic'e NAS nasıl bağlanır?" closed="true" %}}
-**SMB üzerinden NAS bağlamak için 'Bulut hizmeti bağla' → SMB'ye dokunun, `smb://<ip-adresi>/<paylaşılan-klasör>` girin, kullanıcı adınızı ve şifrenizi girin, ardından Bitti'ye dokunun.**<br><br>
+**SMB üzerinden NAS bağlamak için 'Bulut depolama hizmeti bağla' → SMB'ye dokunun, `smb://<ip-adresi>/<paylaşılan-klasör>` girin, kullanıcı adınızı ve şifrenizi girin, ardından Bitti'ye dokunun.**<br><br>
 
 Hem iPhone / iPad / Mac'iniz hem de NAS aynı yerel ağda olmalıdır. Aynı akış Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule ve SMB paylaşımı sunan diğer tüm cihazlar için de geçerlidir — Windows ve macOS dosya paylaşımı dahil.<br><br>
 
@@ -190,7 +190,7 @@ Hem iPhone / iPad / Mac'iniz hem de NAS aynı yerel ağda olmalıdır. Aynı ak�
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'e WebDAV sunucusu nasıl bağlanır?" closed="true" %}}
-**Bir WebDAV sunucusu bağlamak için 'Bulut hizmeti bağla' → WebDAV'a dokunun, URL'yi `http://sunucu` veya `https://sunucu` biçiminde girin, kullanıcı adınızı ve şifrenizi girin, ardından Bitti'ye dokunun.**<br><br>
+**Bir WebDAV sunucusu bağlamak için 'Bulut depolama hizmeti bağla' → WebDAV'a dokunun, URL'yi `http://sunucu` veya `https://sunucu` biçiminde girin, kullanıcı adınızı ve şifrenizi girin, ardından Bitti'ye dokunun.**<br><br>
 
 Bu, Synology WebDAV Server, QNAP, Nextcloud, ownCloud ve diğer WebDAV uygulamalarının çoğuyla çalışır. Trafiği şifreli tutmak için sunucunuzun geçerli bir sertifikası varsa HTTPS kullanın.<br><br>
 
@@ -200,10 +200,10 @@ Bu, Synology WebDAV Server, QNAP, Nextcloud, ownCloud ve diğer WebDAV uygulamal
 {{% ls-details title="Evermusic Plex, Jellyfin, Emby, Subsonic ve Navidrome'u destekliyor mu?" closed="true" %}}
 **Evet — Evermusic doğal olarak Plex Media Server, Jellyfin, Emby, Subsonic ve Navidrome'a bağlanır**, böylece altta yatan dosya paylaşımını açığa çıkarmadan kendi barındırdığınız müzik kitaplığınızı doğrudan bunlardan herhangi birinden akışa alabilirsiniz.<br><br>
 
-- **Plex Media Server** — **Bulut hizmeti bağla → Plex**'e dokunun, Plex hesabınızla oturum açın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları ayrıca **Mevcut cihazlar** bölümünde otomatik olarak keşfedilir.<br>
-- **Jellyfin** (açık kaynak) — **Bulut hizmeti bağla → Jellyfin**'e dokunun, sunucu URL'nizi (örneğin `http://sunucu-ip:8096`) ve kimlik bilgilerini girin.<br>
-- **Emby** (ticari) — **Bulut hizmeti bağla → Emby**'ye dokunun ve sunucu URL'sini ve oturumu girin.<br>
-- **Subsonic ve Subsonic uyumlu sunucular** — **Bulut hizmeti bağla → Subsonic**'e dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Aynı API yolu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile de çalışır.<br><br>
+- **Plex Media Server** — **Bulut depolama hizmeti bağla → Plex**'e dokunun, Plex hesabınızla oturum açın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları ayrıca **Mevcut cihazlar** bölümünde otomatik olarak keşfedilir.<br>
+- **Jellyfin** (açık kaynak) — **Bulut depolama hizmeti bağla → Jellyfin**'e dokunun, sunucu URL'nizi (örneğin `http://sunucu-ip:8096`) ve kimlik bilgilerini girin.<br>
+- **Emby** (ticari) — **Bulut depolama hizmeti bağla → Emby**'ye dokunun ve sunucu URL'sini ve oturumu girin.<br>
+- **Subsonic ve Subsonic uyumlu sunucular** — **Bulut depolama hizmeti bağla → Subsonic**'e dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Aynı API yolu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile de çalışır.<br><br>
 
 Bağlandıktan sonra her sunucu, Bağlantılar ekranında bulut hesaplarınızın yanında görünür. Sanatçılar, Albümler, Türler ve Çalma Listeleri'ne göre göz atabilir; parçaları çevrimdışı oynatmak için indirebilir; ses çalarda kuyruğa alabilir ve Sanatçılar / Albümler / Türler / Besteciler görünümlerinizde gösterilmeleri için Evermusic'in global Müzik Kitaplığı'na çekebilirsiniz — her şey uygulamadan ayrılmadan.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Bağlandıktan sonra her sunucu, Bağlantılar ekranında bulut hesaplarınızı
 {{% ls-details title="Bilgisayardan Evermusic'e müzik nasıl aktarılır?" closed="true" %}}
 **Evermusic'e SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive veya iTunes / Finder Dosya Paylaşımı aracılığıyla müzik aktarabilirsiniz — dosyaları cihazınıza açığa çıkaran herhangi bir yöntem çalışır.**<br><br>
 
-**SMB** protokolü kullanarak bir bilgisayar bağlamak için **Bulut hizmeti bağla → SMB**'ye dokunun. Bilgisayarın IP adresini ve paylaşılan klasör adını URL alanına `smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı` biçiminde girin, kullanıcı adınızı ve şifrenizi girin, ardından **Bitti**'ye dokunun. Bağlantı başarılı olursa, paylaşım Bağlantılar ekranının **Bulut Hizmetleri** bölümünde görünür.<br><br>
+**SMB** protokolü kullanarak bir bilgisayar bağlamak için **Bulut depolama hizmeti bağla → SMB**'ye dokunun. Bilgisayarın IP adresini ve paylaşılan klasör adını URL alanına `smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı` biçiminde girin, kullanıcı adınızı ve şifrenizi girin, ardından **Bitti**'ye dokunun. Bağlantı başarılı olursa, paylaşım Bağlantılar ekranının **Bulut Depolama** bölümünde görünür.<br><br>
 
 [Kılavuzun tamamı: SMB protokolü kullanarak bilgisayardan iPhone'a dosya aktarma](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Bağlandıktan sonra her sunucu, Bağlantılar ekranında bulut hesaplarınızı
 
 [Kılavuzun tamamı: WebDAV kullanarak NAS depolama nasıl bağlanır ve iPhone veya Mac'te müzik nasıl dinlenir](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive**, herhangi bir masaüstü web tarayıcısını kullanarak bilgisayarınızdan iOS cihazına kablosuz dosya aktarmanıza olanak tanıyan popüler bir teknolojidir. Bu özelliği kullanmak için cihazınız ve bilgisayarınız aynı Wi-Fi ağında olmalıdır. **Bağlantılar → Bilgisayar → Wi-Fi Kullanarak Bağlan**'ı açın ve sunucuyu etkinleştirin. Ardından bir masaüstü tarayıcı açın ve uygulama tarafından gösterilen URL'yi girin. Dosyaları bilgisayarınızdan açık web sayfasına sürükleyip bırakabilirsiniz ve neredeyse anında cihazınızda görünürler.<br><br>
+**Wi-Fi Drive**, herhangi bir masaüstü web tarayıcısını kullanarak bilgisayarınızdan iOS cihazına kablosuz dosya aktarmanıza olanak tanıyan popüler bir teknolojidir. Bu özelliği kullanmak için cihazınız ve bilgisayarınız aynı Wi-Fi ağında olmalıdır. **Bağlantılar → Bilgisayar → Wi-Fi ile bağlan**'ı açın ve sunucuyu etkinleştirin. Ardından bir masaüstü tarayıcı açın ve uygulama tarafından gösterilen URL'yi girin. Dosyaları bilgisayarınızdan açık web sayfasına sürükleyip bırakabilirsiniz ve neredeyse anında cihazınızda görünürler.<br><br>
 
 [Daha ayrıntılı kılavuz: WiFi-Drive kullanarak bilgisayardan iPhone'a dosyaları kablosuz aktarma](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -253,42 +253,42 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 
 {{% /ls-details %}}
 
-{{% ls-details title="Evermusic'te ses ekolayzer nasıl kullanılır?" closed="true" %}}
-**Ses çalar ekranını açın, ekolayzer simgesine dokunun, ekolayzer'ı açın ve bir ön ayar seçin ya da kendi ön ayarınızı oluşturmak için kaydırıcıları taşıyın.**<br><br>
+{{% ls-details title="Evermusic'te ses ekolayzır nasıl kullanılır?" closed="true" %}}
+**Ses çalar ekranını açın, ekolayzır simgesine dokunun, ekolayzır'ı açın ve bir ön ayar seçin ya da kendi ön ayarınızı oluşturmak için kaydırıcıları taşıyın.**<br><br>
 
-- Çalan çubuğuna dokunarak **Ses Çalar** ekranını açın.<br>
-- Alt araç çubuğundaki **Ekolayzer** simgesine dokunun.<br>
-- Ekolayzer ekranının sağ üst köşesindeki anahtarı açık konuma getirin.<br>
+- Çalan çubuğuna dokunarak **Ses Oynatıcı** ekranını açın.<br>
+- Alt araç çubuğundaki **Ses Ekolayzırı** simgesine dokunun.<br>
+- Ekolayzır ekranının sağ üst köşesindeki anahtarı açık konuma getirin.<br>
 - Mevcut ön ayarlardan birini seçin — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** ve daha fazlası — veya kendi ön ayarınızı oluşturmak için bant kaydırıcılarını sürükleyin.<br>
 - Özel bir ön ayarı istediğiniz ad altında kaydetmek için **Kaydet**'e dokunun.<br><br>
 
-Evermusic, bant başına ayarlanabilir kazanç ve ana ses kontrolüyle 10 bantlı ekolayzer destekler. iOS 17.0–17.6'da ekolayzer ve crossfade'le birlikte uyumluluk sorunları yaşarsanız, **Ayarlar → Ses Çalar → Genel**'de ses işlemcisini **CoreAudio**'ya geçirin. Ekolayzer ayrıca **CarPlay**'de ve **AirPlay / Chromecast** oynatma sırasında da mevcuttur (bu çıkış yollarının sınırlamalarıyla birlikte).<br><br>
+Evermusic, bant başına ayarlanabilir kazanç ve ana ses kontrolüyle 10 bantlı ekolayzır destekler. iOS 17.0–17.6 yüklü iPhone ve iPad'de, bilinen bir iOS sorunu nedeniyle ekolayzır ve crossfade aynı anda kullanılamaz: birini açmak diğerini kapatır. Ekolayzırın kendisi her iki oynatma altyapısıyla da çalışır (**Ayarlar → Ses Oynatıcı → Genel → Oynatma Altyapısı**). Ekolayzır ayrıca **CarPlay**'de ve **AirPlay / Chromecast** oynatma sırasında da mevcuttur (bu çıkış yollarının sınırlamalarıyla birlikte).<br><br>
 
-[Kılavuzun tamamı: Evermusic ve Flacbox ile iPhone, iPad, Mac'te ses ekolayzer nasıl kullanılır](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
+[Kılavuzun tamamı: Evermusic ve Flacbox ile iPhone, iPad, Mac'te ses ekolayzır nasıl kullanılır](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic gapless oynatmayı destekliyor mu?" closed="true" %}}
 **Evet — Evermusic gerçek gapless oynatmayı destekler**; klasik müzik, canlı kayıtlar, DJ karışımları ve konsept albümler için idealdir.<br><br>
 
-**Ayarlar → Ses Çalar → Gapless Oynatma**'da etkinleştirin. Sorunla karşılaşırsanız, gapless AVFoundation ve CoreAudio arka uçları arasında farklı davrandığından **Ayarlar → Ses Çalar → Genel**'de ses işlemcisini **CoreAudio**'ya geçirin. Gapless'ın crossfade ile birlikte kullanılamayacağını unutmayın — dinlediğiniz albüme uyan birini seçin.
+**Ayarlar → Ses Oynatıcı → Boşluksuz Çalma**'da etkinleştirin. Boşluksuz çalma yalnızca **Ses Efektleri** oynatma altyapısıyla çalışır (**Ayarlar → Ses Oynatıcı → Genel**); boşluksuz çalmayı açtığınızda uygulama otomatik olarak Ses Efektleri'ne geçer. Gapless'ın crossfade ile birlikte kullanılamayacağını unutmayın — dinlediğiniz albüme uyan birini seçin.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic crossfade oynatmayı destekliyor mu?" closed="true" %}}
 **Evet — Evermusic crossfade oynatmayı destekler**, böylece bir sonraki parça mevcut bitmeden karışmaya başlar.<br><br>
 
-**Ayarlar → Ses Çalar → Crossfade Oynatma**'yı açın ve kaç saniyelik örtüşme istediğinizi seçin. AirPlay veya Google Chromecast çıkışı için Crossfade kullanılamaz. iOS 17.0–17.6'da crossfade ve ekolayzer birlikte çalışmıyorsa ses işlemcisini **CoreAudio**'ya geçirin.
+**Ayarlar → Ses Oynatıcı → Çapraz Geçişli Çalma**'yı açın ve kaç saniyelik örtüşme istediğinizi seçin. AirPlay veya Google Chromecast çıkışı için Crossfade kullanılamaz. Crossfade yalnızca **Standart** oynatma altyapısıyla çalışır; bu nedenle açıldığında altyapı Standart'a geçer. iOS 17.0–17.6 yüklü iPhone ve iPad'de crossfade ve ekolayzır aynı anda kullanılamaz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te oynatma hızı nasıl değiştirilir?" closed="true" %}}
 **Ses çaları açın, hız kontrolüne dokunun ve kaydırıcıyı sürükleyin — veya 0,05× adımlarla ince ayarlar için hassas kaydırıcıyı kullanın.**<br><br>
 
-Varsayılan hızı **Ayarlar → Ses Çalar → Oynatma Hızı**'nda da değiştirebilirsiniz. Daha yüksek hızlar için tercih ettiğiniz ses karakterini seçmek üzere **Ses Perdesi Algoritması**'nı **Spektral** veya **Varispeed**'e geçirin.
+Varsayılan hızı **Ayarlar → Ses Oynatıcı → Oynatma Hızı**'nda da değiştirebilirsiniz. Daha yüksek hızlar için tercih ettiğiniz ses karakterini seçmek üzere **Ses Tonu Algoritması**'nı **Spektral** veya **Varispeed**'e geçirin.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te uyku zamanlayıcısı nasıl ayarlanır?" closed="true" %}}
-**Ayarlar → Ses Çalar → Uyku Zamanlayıcısı'nı açın, açın ve müziğin durmadan önce ne kadar süre çalmasını istediğinizi seçin.**<br><br>
+**Ayarlar → Ses Oynatıcı → Uyku Zamanlayıcısı'nı açın, açın ve müziğin durmadan önce ne kadar süre çalmasını istediğinizi seçin.**<br><br>
 
-**Uyku Zamanlayıcısı** düğmesini **Ayarlar → Ses Çalar → Kişiselleştirme → Ana Ekran Eylemleri** aracılığıyla ekleyerek doğrudan ses çalar ekranında da etkinleştirebilirsiniz. Dakika dakika hassas ayarları etkinleştirmek için Uyku Zamanlayıcısı ekranının sağ üst köşesindeki yapılandırma simgesine dokunun.
+**Uyku Zamanlayıcısı** düğmesini **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler** aracılığıyla ekleyerek doğrudan ses çalar ekranında da etkinleştirebilirsiniz. Dakika dakika hassas ayarları etkinleştirmek için Uyku Zamanlayıcısı ekranının sağ üst köşesindeki yapılandırma simgesine dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te çevrimdışı mod nasıl etkinleştirilir?" closed="true" %}}
@@ -298,8 +298,8 @@ Varsayılan hızı **Ayarlar → Ses Çalar → Oynatma Hızı**'nda da değişt
 - Müzik klasörünüze **gidin**.<br>
 - Klasör adının yanındaki **'...'**'a dokunun ve **Çevrimdışı Modu Etkinleştir**'i seçin.<br>
 - Klasör **Yerel Dosyalar → Çevrimdışı Klasörler**'de görünür.<br>
-- **Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler → Zaman Aralığı**'nda tarama sıklığını yapılandırın.<br>
-- Manuel olarak senkronize etmek için **Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler → Senkrone edilmiş çevrimdışı klasörler**'i açın, **'...'**'a dokunun ve **Senkronizasyonu Başlat**'ı seçin.<br><br>
+- **Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler için Senkronizasyon Aralığı**'nda tarama sıklığını yapılandırın.<br>
+- Manuel olarak senkronize etmek için **Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler → Senkronize edilen çevrimdışı klasörler**'i açın, **'...'**'a dokunun ve **Senkronizasyonu Başlat**'ı seçin.<br><br>
 
 [Daha fazla bilgi](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -336,21 +336,21 @@ Mevcut başka bir seçenek de YouTube'dan müzik indirip Evermusic'e aktarmak, a
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone veya Mac'te yerel olarak depolanan müzik nasıl oynatılır?" closed="true" %}}
-**Yerel Dosyalar'ı açın, 'Bu iPhone'daki Dosyalar'a (veya 'Bu Mac'teki Dosyalar'a) gidin, 'Dosyaları Aç...' veya 'Klasörü Aç...'a dokunun ve oynatmak istediğiniz ses dosyalarını veya klasörü seçin.**<br><br>
+**Yerel Dosyalar'ı açın, 'Bu iPhone'daki Dosyalar'a (veya 'Bu Mac'teki Dosyalar'a) gidin, 'Dosyaları aç...' veya 'Bir klasör aç...'a dokunun ve oynatmak istediğiniz ses dosyalarını veya klasörü seçin.**<br><br>
 
 Uygulama seçimi tarar, dosyaları oynatıcı kuyruğuna ekler ve onları kopyalamaya gerek kalmadan doğrudan orijinal konumlarından oynatır.<br><br>
 
 **Hızlı erişim için bir klasörü favorilere ekleyin:** **Yerel Dosyalar → Hızlı Erişim → Favoriler**'i açın, **'...' → Klasör Ekle**'ye dokunun, ardından klasörü seçin. Her seferinde seçimi tekrarlamak zorunda kalmamanız için **Favori Dosyalar**'da görünür.<br><br>
 
-**Yerel dosyaları müzik kitaplığınıza aktarın:** **Müzik Kitaplığı**'nı açın, **'...' → +** (Müzik Ekle)'ye dokunun, **Yerel Dosyalar → Bu iPhone'daki Dosyalar → Dosyaları Aç...**'ı seçin ve onaylayın. Meta veri okuyucu bunları sanatçı, albüm, tür ve besteciye göre düzenler.<br><br>
+**Yerel dosyaları müzik kitaplığınıza aktarın:** **Kütüphane**'yi açın, **'...' → +** (Müzik Ekle)'ye dokunun, **Yerel Dosyalar → Bu iPhone'daki Dosyalar → Dosyaları aç...**'ı seçin ve onaylayın. Meta veri okuyucu bunları sanatçı, albüm, tür ve besteciye göre düzenler.<br><br>
 
-**Yerel dosyaları bir çalma listesine ekleyin:** **Çalma Listeleri**'ni açın, **'...' → +** (Yeni Çalma Listesi)'ne dokunun, adlandırın, ardından **Şarkı Ekle** ekranında **Yerel Dosyalar → Bu iPhone'daki Dosyalar → Dosyaları Aç...**'ı seçin.<br><br>
+**Yerel dosyaları bir çalma listesine ekleyin:** **Çalma Listeleri**'ni açın, **'...' → +** (Yeni Çalma Listesi)'ne dokunun, adlandırın, ardından **Şarkı Ekle** ekranında **Yerel Dosyalar → Bu iPhone'daki Dosyalar → Dosyaları aç...**'ı seçin.<br><br>
 
 [Daha fazla bilgi](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="iTunes veya Apple Music'ten Evermusic'e müzik nasıl aktarılır?" closed="true" %}}
-**Yerel Apple Music / iTunes kitaplığınıza göz atmak için Müzik Kitaplığı → iTunes Müzik'i açın.**<br><br>
+**Yerel Apple Music / iTunes kitaplığınıza göz atmak için Kütüphane → iTunes Müzik'i açın.**<br><br>
 
 DRM korumalı Apple Music akış parçaları, Apple kısıtlamaları nedeniyle içe aktarılamaz; yalnızca sahip olduğunuz dosyalar (iTunes Store'dan satın alınan, CD'den kopyalanan veya kendi koleksiyonunuzdan eklenen) kopyalanabilir. Yerel Dosyalar'a tam koleksiyon dışa aktarımı için Premium gereklidir.<br><br>
 
@@ -358,20 +358,20 @@ DRM korumalı Apple Music akış parçaları, Apple kısıtlamaları nedeniyle i
 {{% /ls-details %}}
 
 {{% ls-details title="Çalma listesi veya albümü kaldığım yerden nasıl devam ettiririm?" closed="true" %}}
-**Ayarlar → Ses Çalar → Genel'de Ses Çalar Durumunu Kaydet'i etkinleştirin, ardından herhangi bir çalma listesi veya albümün üstündeki Oynatmaya Devam Et'e dokunarak tam son konumdan devam edin.**<br><br>
+**Ayarlar → Ses Oynatıcı → Genel'de Oynatma Kuyruğunu Kaydet'i etkinleştirin, ardından herhangi bir çalma listesi veya albümün üstündeki Oynatmaya Devam Et'e dokunarak tam son konumdan devam edin.**<br><br>
 
-İlk önce **Ses Çalar Durumunu Kaydet**'in **Ayarlar → Ses Çalar → Genel**'de etkinleştirildiğinden emin olun. Ayrıca her tek parça içindeki konumun da hatırlanması için **Oynatma Konumunu Kaydet**'i açmak isteyebilirsiniz. Her iki seçenek de etkinleştirildiğinde, başka bir çalma listesine, albüme, sanatçıya, türe veya klasöre geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem görürsünüz: **Ara**, **Oynatmaya Devam Et**, **Tümünü Oynat** ve **Tümünü Karıştır**.<br><br>
+İlk önce **Oynatma Kuyruğunu Kaydet**'in **Ayarlar → Ses Oynatıcı → Genel**'de etkinleştirildiğinden emin olun. Ayrıca her tek parça içindeki konumun da hatırlanması için **Oynatma Konumunu Kaydet**'i açmak isteyebilirsiniz. Her iki seçenek de etkinleştirildiğinde, başka bir çalma listesine, albüme, sanatçıya, türe veya klasöre geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem görürsünüz: **Ara**, **Oynatmaya Devam Et**, **Tümünü Oynat** ve **Tümünü Karıştır**.<br><br>
 
 Çalma listesini en son kaydedilen durumdan ve medya konumundan devam ettirmek için **Oynatmaya Devam Et**'e dokunun. Tüm koleksiyon yerine tek bir dosya için oynatmayı geri yüklemek isterseniz, o dosyaya dokunun — çok diskli albümler ve sesli kitaplar için doğru disk, parça ve bölüm konumu dahil tam durduğunuz saniyeden başlayacaktır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te şarkı sözleri nasıl görüntülenir?" closed="true" %}}
-**Tam ekran ses çaları açın, '...' → Yorumları Görüntüle'ye dokunun, ardından Yorumlar, Gömülü Sözler ve LRC Dosyası modları arasında geçiş yapmak için kaydırın.**<br><br>
+**Tam ekran ses çaları açın, '...' → Şarkı Sözleri'ne dokunun, ardından Yorumlar, Gömülü Sözler ve LRC Dosyası modları arasında geçiş yapmak için kaydırın.**<br><br>
 
 1. Bir parça çalmaya başlayın.<br>
 2. Tam ekran ses çaları açın.<br>
 3. Sağ üst köşedeki **'...'**'e dokunun.<br>
-4. **Yorumları Görüntüle**'yi seçin.<br>
+4. **Şarkı Sözleri**'ni seçin.<br>
 5. **Yorumlar**, **Gömülü Sözler** ve **LRC Dosyası** modları arasında geçiş yapmak için sağa kaydırın.<br><br>
 
 **Modlar:**<br>
@@ -385,11 +385,11 @@ DRM korumalı Apple Music akış parçaları, Apple kısıtlamaları nedeniyle i
 {{% ls-details title="Evermusic Apple CarPlay'i destekliyor mu?" closed="true" %}}
 **Evet — Evermusic Apple CarPlay'i tam olarak destekler.** Müzik kitaplığınıza göz atabilir, yerel veya çevrimdışı dosyalar oynatabilir, bulut depolamaya bağlanabilir ve arabanızın bilgi-eğlence ekranından doğrudan oynatmayı kontrol edebilirsiniz.<br><br>
 
-CarPlay arayüzü **Kitaplık**, **Bağlantılar**, **Yerel Dosyalar** ve **Ayarlar** için özel sekmeler içerir; bu da yolda müziğiniz üzerinde tam kontrol sağlar. Oynatma kontrolleri — oynat / duraklat, sonraki / önceki, **karıştır**, **tekrar et**, kuyruk yönetimi ve **ses ekolayzer** — CarPlay ekranında doğrudan mevcuttur; böylece sürüş sırasında telefonunuza dokunmanıza gerek kalmaz.<br><br>
+CarPlay arayüzü **Kitaplık**, **Bağlantılar**, **Yerel Dosyalar** ve **Ayarlar** için özel sekmeler içerir; bu da yolda müziğiniz üzerinde tam kontrol sağlar. Oynatma kontrolleri — oynat / duraklat, sonraki / önceki, **karıştır**, **tekrar et**, kuyruk yönetimi ve **ses ekolayzır** — CarPlay ekranında doğrudan mevcuttur; böylece sürüş sırasında telefonunuza dokunmanıza gerek kalmaz.<br><br>
 
 CarPlay kullanmak için iPhone'unuzda Siri'nin etkinleştirildiğinden emin olun, ardından iPhone'u aracınıza **USB veya kablosuz CarPlay** aracılığıyla bağlayın. Araba CarPlay ana ekranını gösterdiğinde, uygulamayı başlatmak için Evermusic simgesine dokunun.<br><br>
 
-CarPlay deneyimini **Ayarlar → CarPlay**'de ince ayar yapabilirsiniz — tüm CarPlay listeleri için sıralama seçeneklerini belirleyin, CarPlay ekranında sayfalama kullanıp kullanmayacağınızı seçin, menü simgesi gradyan rengini değiştirin, büyük kitaplıklarda daha hızlı yükleme için görselleri etkinleştirin veya devre dışı bırakın ve iPhone'unuz arabaya bağlandığı anda ani yüksek sesi önlemek için **Bağlandığında Oynatmayı Duraklat**'ı açın.<br><br>
+CarPlay deneyimini **Ayarlar → CarPlay**'de ince ayar yapabilirsiniz — tüm CarPlay listeleri için sıralama seçeneklerini belirleyin, CarPlay ekranında sayfalama kullanıp kullanmayacağınızı seçin, renk şemasını değiştirin, büyük kitaplıklarda daha hızlı yükleme için görselleri etkinleştirin veya devre dışı bırakın. iPhone'unuz arabaya bağlandığı anda ani yüksek sesi önlemek için **Ayarlar → Ses Oynatıcı → Genel → Cihaz Bağlandığında Sürdür** seçeneğini kapalı tutun (varsayılan); böylece oynatma otomatik olarak sürdürülmez.<br><br>
 
 [Kılavuzun tamamını okuyun](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,13 +397,13 @@ CarPlay deneyimini **Ayarlar → CarPlay**'de ince ayar yapabilirsiniz — tüm 
 {{% ls-details title="Evermusic'ten Google Chromecast veya AirPlay'e müzik nasıl yayınlanır?" closed="true" %}}
 **iPhone veya iPad'de ses çaları açın, AirPlay veya Chromecast simgesine dokunun ve listeden hoparlörünüzü veya TV'nizi seçin.**<br><br>
 
-Hem AirPlay hem de Google Chromecast iOS'ta desteklenir. Düğmeler, **Ayarlar → Ses Çalar → Kişiselleştirme → Ana Ekran Eylemleri** aracılığıyla ana oynatıcı ekranına eklenebilir. AirPlay veya Chromecast'e akış yapılırken Crossfade kullanılamaz. AirPlay ayrıca sistem kontrolleri aracılığıyla macOS'ta yerel olarak da çalışır.
+Hem AirPlay hem de Google Chromecast iOS'ta desteklenir. Düğmeler, **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler** aracılığıyla ana oynatıcı ekranına eklenebilir. AirPlay veya Chromecast'e akış yapılırken Crossfade kullanılamaz. AirPlay ayrıca sistem kontrolleri aracılığıyla macOS'ta yerel olarak da çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone Ana Ekranımda veya Kilit Ekranımda Evermusic widget'ları nasıl etkinleştirilir?" closed="true" %}}
 **Ayarlar → Widget'larda widget güncellemelerini etkinleştirin, ardından Ana Ekranınıza veya Kilit Ekranınıza uzun basın, '+' düğmesine dokunun, 'Evermusic' arayın ve bir widget boyutu seçin.**<br><br>
 
-Widget, kapak resmi ve temel kontrollerle o an çalan parçayı gösterir. Widget yenilemeleri küçük miktarda enerji kullandığından **Widget'ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca aktif olarak widget kullanıyorsanız açın. Ana Ekran ve Kilit Ekranı entegrasyonu hakkında daha fazla bilgi için [Gezinme kılavuzu](/docs/guide/evermusic/evermusic-guide-navigation/)'na bakın.
+Widget, kapak resmi ve temel kontrollerle o an çalan parçayı gösterir. Widget yenilemeleri küçük miktarda enerji kullandığından **Widget’ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca aktif olarak widget kullanıyorsanız açın. Ana Ekran ve Kilit Ekranı entegrasyonu hakkında daha fazla bilgi için [Gezinme kılavuzu](/docs/guide/evermusic/evermusic-guide-navigation/)'na bakın.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'ten MP3 etiketleri nasıl düzenlenir?" closed="true" %}}
@@ -415,7 +415,7 @@ Düzenleyiciyi **Ayarlar → Ses Etiketleri Düzenleyici**'de ince ayar yapabili
 {{% ls-details title="Evermusic'te eksik albüm kapakları nasıl düzeltilir?" closed="true" %}}
 **Ayarlar → Kitaplık → Albüm Kapaklarını açın, 'Çevrimiçi Dosyalar için Albüm Kapaklarını Yükle' ve 'Klasörde Ara'yı etkinleştirin, ardından gerekirse daha yüksek kapak kalitesi seçin — uygulama, bulut dosyalarınızdan gömülü resim sanatını alır ve gömülü kapak olmadığında ses dosyalarınızın yanında depolanan JPEG / PNG görsellerini kullanır.**<br><br>
 
-Ayrıca albüm kapağı kalitesini seçebilir ve kapak önbelleğini temizleyip yenilemeyi zorlamak için **Tümünü Sil**'e dokunabilirsiniz. Belirli bir kapağı manuel olarak değiştirmek için albüm, çalma listesi veya parçada **'...' → Görseli Düzenle**'ye dokunun ve fotoğraf kitaplığınızdan, Dosyalar uygulamasından veya bağlı bulut hizmetlerinizden birinden yeni bir görsel seçin. Ses dosyasının kendisinde depolanan resim sanatı üzerinde daha derin kontrol için **Ses Etiketlerini Düzenle** veya yardımcı uygulamamız **Evertag**'i kullanın.
+Ayrıca albüm kapağı kalitesini seçebilir ve kapak önbelleğini temizleyip yenilemeyi zorlamak için **Tümünü Sil**'e dokunabilirsiniz. Belirli bir kapağı manuel olarak değiştirmek için albüm, çalma listesi veya parçada **'...' → Görüntüyü Düzenle**'ye dokunun ve fotoğraf kitaplığınızdan, Dosyalar uygulamasından veya bağlı bulut hizmetlerinizden birinden yeni bir görsel seçin. Ses dosyasının kendisinde depolanan resim sanatı üzerinde daha derin kontrol için **Ses Etiketlerini Düzenle** veya yardımcı uygulamamız **Evertag**'i kullanın.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te şarkılar nasıl derecelendirilir?" closed="true" %}}
@@ -433,11 +433,11 @@ Müzik kitaplığı ile dosyalar bölümü arasında favorileri yansıtmak için
 {{% ls-details title="Son çalınan şarkılar nasıl görüntülenir?" closed="true" %}}
 **Son çaldığınız her parçanın listesini görmek için Müzik Kitaplığı → Son Çalınanlar'ı açın; listeyi temizleyebilir veya M3U, CSV veya TXT olarak dışa aktarabilirsiniz.**<br><br>
 
-Listenin kaç giriş tuttuğunu **Ayarlar → Kitaplık → Son Çalınanlar → Liste Boyutunu Değiştir** aracılığıyla değiştirin. Yeni bir başlangıç istiyorsanız geçmişi temizlemek için **Listeyi Sil**'i veya dinleme geçmişinizin arşivini tutmak için **Şarkı Listesini Dışa Aktar**'ı kullanın.
+Listenin kaç giriş tuttuğunu **Ayarlar → Kütüphane → Son Kullanılanlar → Listede Bulunan Öğe Sayısı** aracılığıyla değiştirin. Yeni bir başlangıç istiyorsanız geçmişi temizlemek için **Listeyi Sil**'i veya dinleme geçmişinizin arşivini tutmak için **Listeyi Dışa Aktar**'ı kullanın.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'ten bulut depolamadan silmeden şarkı nasıl silinir?" closed="true" %}}
-**Herhangi bir parçada '...' → Müzik Kitaplığından Sil'e dokunun — bu, şarkıyı kitaplık veritabanınızdan kaldırır ancak dosyayı bulut depolama ve Yerel Dosyalar'da dokunulmadan bırakır.**<br><br>
+**Herhangi bir parçada '...' → Kütüphaneden Sil'e dokunun — bu, şarkıyı kitaplık veritabanınızdan kaldırır ancak dosyayı bulut depolama ve Yerel Dosyalar'da dokunulmadan bırakır.**<br><br>
 
 Dosyayı buluttan veya yerel cihazdan da kaldırmak için bunun yerine **Bulut Hizmetinden Sil** veya **Dosyayı Sil**'i seçin. Bu eylemler geri alınamaz, bu nedenle birden fazla dosya seçili olduğunda dikkatli olun.
 {{% /ls-details %}}
@@ -463,7 +463,7 @@ iOS / macOS **Ayarlar → Aile**'de Aile Paylaşımı'nı ayarlayın, ardından 
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic şifre ile nasıl korunur?" closed="true" %}}
-**Ayarlar → Şifre'yi açın, Etkinleştir'e dokunun ve 4 haneli bir kod seçin — uygulama her başlatıldığında bunu girmeniz istenecektir.**<br><br>
+**Ayarlar → Şifre'yi açın, Şifreyi Aç'a dokunun ve 4 haneli bir kod seçin — uygulama her başlatıldığında bunu girmeniz istenecektir.**<br><br>
 
 Evermusic sabit 4 haneli sayısal şifre kullanır. Şifre, cihazınıza erişimi olan herkesin Evermusic'i açmasını ve bağlı bulut hesaplarınıza, indirilen dosyalarınıza ve kitaplığınıza göz atmasını engeller. Ekstra koruma için cihazda iOS Face ID / Touch ID ile birleştirin.
 {{% /ls-details %}}
@@ -475,15 +475,15 @@ Evermusic sabit 4 haneli sayısal şifre kullanır. Şifre, cihazınıza erişim
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic tarafından kullanılan depolama alanı nasıl boşaltılır?" closed="true" %}}
-**Önbellekleri temizlemek için Ayarlar → Dosya Yöneticisi → Geçici Dosyaları Sil ve Ayarlar → Kitaplık → Albüm Kapakları → Tümünü Sil'i açın; artık ihtiyaç duymadığınız indirilen müziği silmek için Yerel Dosyalar'ı kullanın.**<br><br>
+**Önbellekleri temizlemek için Ayarlar → Dosya Yöneticisi → Geçici Dosyalar → Tümünü Sil ve Ayarlar → Kütüphane → Albüm Kapakları → Tümünü Sil'i açın; artık ihtiyaç duymadığınız indirilen müziği silmek için Yerel Dosyalar'ı kullanın.**<br><br>
 
-**Ayarlar → Dosya Yöneticisi → Senkrone edilmiş çevrimdışı klasörler → '...' → Çevrimdışı Modu Devre Dışı Bırak**'ta tek tek çevrimdışı klasörleri de kaldırabilirsiniz; bu, yerel kopyaları siler. Yalnızca akış içeriği hiç depolama kullanmaz.
+**Ayarlar → Dosya Yöneticisi → Senkronize edilen çevrimdışı klasörler → '...' → Çevrimdışı Modu Kapat**'ta tek tek çevrimdışı klasörleri de kaldırabilirsiniz; bu, yerel kopyaları siler. Yalnızca akış içeriği hiç depolama kullanmaz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te bulut müziğim neden senkronize olmuyor?" closed="true" %}}
-**Çoğu senkronizasyon sorunu süresi dolmuş bir auth token, uygulamanın arka planda çalışması veya aktif internet bağlantısının olmamasından kaynaklanır — Bağlantılar'ı açın, hizmeti yeniden yetkilendirin, ardından Ayarlar → Kitaplık → Çevrimiçi Senkronizasyon'dan senkronizasyonu manuel olarak çalıştırın.**<br><br>
+**Çoğu senkronizasyon sorunu süresi dolmuş bir auth token, uygulamanın arka planda çalışması veya aktif internet bağlantısının olmamasından kaynaklanır — Bağlantılar'ı açın, hizmeti yeniden yetkilendirin, ardından Ayarlar → Kütüphane → Bulut Depolama Taraması'ndan senkronizasyonu manuel olarak çalıştırın.**<br><br>
 
-Çevrimiçi senkronizasyon yalnızca uygulama ön planda olduğunda çalışır; bu nedenle büyük bir kitaplığı senkronize etmek biraz zaman alabilir. Hızlandırmak için Evermusic'i açık tutun, cihazı güce bağlayın ve **Ayarlar → Ekran → Her Zaman Aktif**'i etkinleştirin. Çok büyük kitaplıklar için uygulamanın masaüstü sürümünde senkronizasyonu çalıştırın ve sonucu **Yedekleme ve Geri Yükleme** kullanarak iOS'a aktarın.
+Çevrimiçi senkronizasyon yalnızca uygulama ön planda olduğunda çalışır; bu nedenle büyük bir kitaplığı senkronize etmek biraz zaman alabilir. Hızlandırmak için Evermusic'i açık tutun, cihazı güce bağlayın ve **Ayarlar → Pencere → Ekran Kilidini Önle**'yi etkinleştirin. Çok büyük kitaplıklar için uygulamanın masaüstü sürümünde senkronizasyonu çalıştırın ve sonucu **Yedekleme ve Geri Yükleme** kullanarak iOS'a aktarın.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic desteği ile nasıl iletişime geçilir?" closed="true" %}}
@@ -501,23 +501,23 @@ Arama yereldir ve kitaplık veritabanınıza karşı tamamen çevrimdışı çal
 {{% ls-details title="Evermusic ile sesli kitap veya podcast oynatabilir miyim?" closed="true" %}}
 **Evet — Evermusic, depolama alanınızın desteklenen biçimde (MP3, M4A, M4B, AAC, WAV, AIFF ve diğerleri) tuttuğu herhangi bir sesli kitap veya podcast dosyasını, yer imleri, değişken oynatma hızı ve yatmadan önce dinlemek için uyku zamanlayıcısıyla oynatır.**<br><br>
 
-İlginç konumları işaretlemek için **Yer İmleri**'ni kullanın, uygulamanın durduğunuz yeri hatırlaması için **Ayarlar → Ses Çalar → Genel**'de **Oynatma Konumunu Kaydet**'i etkinleştirin ve hızlı 1,25× / 1,5× / 2× kontrol için oynatıcının ana ekranına **Oynatma Hızı** ekleyin. Uzun sesli kitap bölümleri ve bölüm işaretçili `.m4b` dosyaları tam olarak desteklenir.
+İlginç konumları işaretlemek için **Yer İmleri**'ni kullanın, uygulamanın durduğunuz yeri hatırlaması için **Ayarlar → Ses Oynatıcı → Genel**'de **Oynatma Konumunu Kaydet**'i etkinleştirin ve hızlı 1,25× / 1,5× / 2× kontrol için oynatıcının ana ekranına **Hız** ekleyin. Uzun sesli kitap bölümleri ve bölüm işaretçili `.m4b` dosyaları tam olarak desteklenir.
 {{% /ls-details %}}
 
 {{% ls-details title="Bir parçada veya sesli kitapta belirli bir konum nasıl yer imine alınır?" closed="true" %}}
 **Ses çaları açın ve mevcut oynatma konumunu kaydetmek için Yer İmi Ekle düğmesine dokunun — yer imleri parçanın '...' menüsünde Yer İmleri altında görünür.**<br><br>
 
-Düğmeyi doğrudan oynatıcıya yerleştirmek için **Ayarlar → Ses Çalar → Kişiselleştirme → Ana Ekran Eylemleri**'nde **Yer İmi Ekle** eylemini etkinleştirin. Yer imleri parça başına depolanır ve oturumlar arasında devam eder; bu da onları sesli kitaplar, dersler ve uzun DJ karışımları için ideal kılar.
+Düğmeyi doğrudan oynatıcıya yerleştirmek için **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler**'nde **Yer İmi Ekle** eylemini etkinleştirin. Yer imleri parça başına depolanır ve oturumlar arasında devam eder; bu da onları sesli kitaplar, dersler ve uzun DJ karışımları için ideal kılar.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic Bluetooth kulaklıklar, AirPods ve harici DAC'larla çalışıyor mu?" closed="true" %}}
 **Evet — Evermusic, iPhone, iPad veya Mac'inizin kullanabileceği herhangi bir ses çıkışından çalar: dahili hoparlörler, kablolu kulaklıklar, Bluetooth cihazları (AirPods, Beats, Sony, Bose vb.) ve USB / Lightning DAC'lar.**<br><br>
 
-Harici bir DAC'a Hi-Res çıkış için **Ayarlar → Ses Çalar → Genel**'de ses işlemcisini **CoreAudio**'ya geçirin ve uygun **Ses Çıkış Örnekleme Hızı** ve kanal sayısını seçin. AirPods'un sap kontrolleri (oynat/duraklat, sonraki/önceki) beklendiği gibi çalışır ve kilit ekranı kontrolleri **Ayarlar → Ses Çalar → Kişiselleştirme → Kilit Ekranındaki Oynatma Kontrolleri**'nde özelleştirilebilir.
+Harici bir DAC'a Hi-Res çıkış için **Ayarlar → Ses Oynatıcı → Genel**'de oynatma altyapısını **Ses Efektleri** olarak değiştirin ve uygun **Ses Çıkışı Örnekleme Hızı**'nı ve kanal sayısını seçin. AirPods'un sap kontrolleri (oynat/duraklat, sonraki/önceki) beklendiği gibi çalışır ve kilit ekranı kontrolleri **Ayarlar → Ses Oynatıcı → Kişiselleştirme → Kilit Ekranındaki Oynatma Kontrolleri**'nde özelleştirilebilir.
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone veya iPad'de Evermusic ile USB flash sürücü veya SD kart nasıl kullanılır?" closed="true" %}}
-**Sürücüyü Lightning-USB veya USB-C adaptörü aracılığıyla iPhone veya iPad'e takın, ardından Evermusic'te Yerel Dosyalar → Bu iPhone'daki Dosyalar → Klasörü Aç'ı açın, sürücüye gidin ve müzik klasörünü seçin.**<br><br>
+**Sürücüyü Lightning-USB veya USB-C adaptörü aracılığıyla iPhone veya iPad'e takın, ardından Evermusic'te Yerel Dosyalar → Bu iPhone'daki Dosyalar → Bir klasör aç...'ı açın, sürücüye gidin ve müzik klasörünü seçin.**<br><br>
 
 Uygulama, dosyaları dahili depolama alanına kopyalamadan doğrudan sürücüden oynatır; bu, çok büyük kayıpsız kitaplıklar için kullanışlıdır. Aynı şekilde parçaları müzik kitaplığına aktarabilir veya çalma listelerine ekleyebilirsiniz. [iPhone'a USB flash sürücü bağlama ve müzik dinleme](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) kılavuzundaki adım adım talimatlara bakın.
 {{% /ls-details %}}

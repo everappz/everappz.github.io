@@ -25,7 +25,7 @@ På denne skærm kan du forbinde alle de kilder, der indeholder din musik. Du ka
 ## Opret Forbindelse til Cloud-lager
 
 - Åbn fanen **Forbindelser**.
-- Vælg **Opret forbindelse til cloud-lager** fra menuen.
+- Vælg **Opret forbindelse til en cloud-lagring** fra menuen.
 - Vælg en cloud-lagringstjeneste fra listen.
 - Indtast dine legitimationsoplysninger på den officielle autorisationsside fra cloud-udbyderen, og tryk derefter på **Færdig**.
 
@@ -37,7 +37,7 @@ Hvis du støder på problemer, skal du kontrollere din internetforbindelse og di
 
 ## Understøttede Cloud-lagringstjenester, Medieservere og Protokoller
 
-Flacbox understøtter en usædvanlig bred vifte af kilder til din musik. Alt herunder fungerer fra én **Opret forbindelse til cloud-lager**-skærm.
+Flacbox understøtter en usædvanlig bred vifte af kilder til din musik. Alt herunder fungerer fra én **Opret forbindelse til en cloud-lagring**-skærm.
 
 **Personlig cloud-lagring:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -73,7 +73,7 @@ Du kan også frakoble cloud-kontoen inde i selve applikationen — når du gør 
 - **Tryk på knappen "..."** ved siden af tjenestens titel for at åbne yderligere indstillinger:
   - **Omdøb** — skift navnet på cloud-tjenesten, som det vises på din liste.
   - **Indstillinger** — rediger konfigurationen eller godkendelsesdataene. Nogle gange skal du muligvis genautoriservicen, hvis autorisationstokenet er udløbet.
-  - **Frakoble** — afbryd fuldstændigt forbindelsen mellem appen og cloud-tjenesten. Dette fjerner alle sange tilknyttet den pågældende tjeneste fra appens musikbibliotek, men efterlader dem urørte på serveren.
+  - **Frakobl** — afbryd fuldstændigt forbindelsen mellem appen og cloud-tjenesten. Dette fjerner alle sange tilknyttet den pågældende tjeneste fra appens musikbibliotek, men efterlader dem urørte på serveren.
 
 ## Opret Forbindelse til en Computer eller NAS
 
@@ -81,7 +81,7 @@ Du kan også forbinde din computer, personlige NAS eller andre netværksenheder 
 
 ## Opret Forbindelse til en Computer via SMB
 
-- Tryk på **Opret forbindelse til cloud-lager → SMB**.
+- Tryk på **Opret forbindelse til en cloud-lagring → SMB**.
 - Indtast computerens IP-adresse og delt mappenavn i URL-feltet med formatet `smb://computer-ip-address/shared-folder-name`.
 - Vælg protokolversion: **Auto**, **SMB1** eller **SMB2**.
 - Indtast dit login og adgangskode (hvis påkrævet).
@@ -101,27 +101,27 @@ Du kan også dele et musikbibliotek på din Windows-pc eller personlige NAS ved 
 
 ## Opret Forbindelse til en NAS eller Server via FTP, FTPS eller SFTP
 
-Flacbox understøtter også de klassiske filoverførselsprotokoller. For at forbinde en server via FTP eller FTPS skal du trykke på **Opret forbindelse til cloud-lager → FTP**, indtaste host-URL'en i formatet `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angive dit login og adgangskode og derefter trykke på **Færdig**. For **SFTP** (SSH File Transfer Protocol) skal du vælge **SFTP** i stedet og angive enten en adgangskode eller et SSH-nøglepar. Begge fungerer med NAS-enheder, Linux-hosts og enhver server, der har en FTP / FTPS / SSH-daemon.
+Flacbox understøtter også de klassiske filoverførselsprotokoller. For at forbinde en server via FTP eller FTPS skal du trykke på **Opret forbindelse til en cloud-lagring → FTP**, indtaste host-URL'en i formatet `ftp://server-name` (eller `ftps://server-name` for en krypteret forbindelse), angive dit login og adgangskode og derefter trykke på **Færdig**. For **SFTP** (SSH File Transfer Protocol) skal du vælge **SFTP** i stedet og angive enten en adgangskode eller et SSH-nøglepar. Begge fungerer med NAS-enheder, Linux-hosts og enhver server, der har en FTP / FTPS / SSH-daemon.
 
 ## Opret Forbindelse til en NFS-deling
 
-Flacbox inkluderer **NFS**-support (Network File System) — praktisk til Linux-hosts, BSD-servere og NAS-enheder, der foretrækker at eksponere musikbiblioteker via NFS frem for SMB. Vælg **NFS** i menuen **Opret forbindelse til cloud-lager**, indtast serveradressen og den eksporterede sti, og tryk på **Færdig**.
+Flacbox inkluderer **NFS**-support (Network File System) — praktisk til Linux-hosts, BSD-servere og NAS-enheder, der foretrækker at eksponere musikbiblioteker via NFS frem for SMB. Vælg **NFS** i menuen **Opret forbindelse til en cloud-lagring**, indtast serveradressen og den eksporterede sti, og tryk på **Færdig**.
 
 ## Opret Forbindelse til en Plex Media Server
 
-Flacbox kan forbinde direkte til en Plex Media Server og gennemse dit musikbibliotek efter Kunstnere, Album, Genrer og Afspilningslister. Tryk på **Opret forbindelse til cloud-lager → Plex**, log ind med din Plex-konto, vælg en server, og biblioteket vises ved siden af dine cloud-tjenester. Plex-servere på det samme lokale netværk opdages også automatisk i sektionen **Tilgængelige enheder**.
+Flacbox kan forbinde direkte til en Plex Media Server og gennemse dit musikbibliotek efter Kunstnere, Album, Genrer og Playlister. Tryk på **Opret forbindelse til en cloud-lagring → Plex**, log ind med din Plex-konto, vælg en server, og biblioteket vises ved siden af dine cloud-tjenester. Plex-servere på det samme lokale netværk opdages også automatisk i sektionen **Tilgængelige enheder**.
 
 ## Opret Forbindelse til en Jellyfin- eller Emby-server
 
-Både **Jellyfin** (open-source) og **Emby** (kommercielt) medieservere fungerer naturligt i Flacbox. Tryk på **Opret forbindelse til cloud-lager → Jellyfin** eller **Emby**, indtast din server-URL (noget som `http://server-ip:8096`) og legitimationsoplysninger, og dit musikbibliotek er klar til at streame. Som med Plex vises biblioteker på det lokale netværk automatisk i **Tilgængelige enheder**.
+Både **Jellyfin** (open-source) og **Emby** (kommercielt) medieservere fungerer naturligt i Flacbox. Tryk på **Opret forbindelse til en cloud-lagring → Jellyfin** eller **Emby**, indtast din server-URL (noget som `http://server-ip:8096`) og legitimationsoplysninger, og dit musikbibliotek er klar til at streame. Som med Plex vises biblioteker på det lokale netværk automatisk i **Tilgængelige enheder**.
 
 ## Opret Forbindelse til en Subsonic- eller Navidrome-server
 
-Flacbox taler Subsonic API, hvilket betyder, at det fungerer med **Subsonic** selv, **Navidrome** og alle andre Subsonic-kompatible servere — herunder Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tryk på **Opret forbindelse til cloud-lager → Subsonic**, indtast server-URL'en og legitimationsoplysningerne, og biblioteket vises på Forbindelser-skærmen. Dette er den nemmeste måde at give Flacbox adgang til en selvhostet musiksamling uden at eksponere den underliggende fildeling.
+Flacbox taler Subsonic API, hvilket betyder, at det fungerer med **Subsonic** selv, **Navidrome** og alle andre Subsonic-kompatible servere — herunder Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tryk på **Opret forbindelse til en cloud-lagring → Subsonic**, indtast server-URL'en og legitimationsoplysningerne, og biblioteket vises på Forbindelser-skærmen. Dette er den nemmeste måde at give Flacbox adgang til en selvhostet musiksamling uden at eksponere den underliggende fildeling.
 
 ## Opret Forbindelse til S3-kompatibel Objektlagring
 
-Til selvhostere og audiofiler, der bruger cloud-objektlagring, inkluderer Flacbox en S3-kompatibel connector. Tryk på **Opret forbindelse til cloud-lager → S3-lager**, og indtast endpoint-URL'en, regionen, adgangsnøglen, den hemmelige nøgle og bucket-navnet. Dette fungerer med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og enhver anden tjeneste, der eksponerer et S3-API-endpoint.
+Til selvhostere og audiofiler, der bruger cloud-objektlagring, inkluderer Flacbox en S3-kompatibel connector. Tryk på **Opret forbindelse til en cloud-lagring → S3-lager**, og indtast endpoint-URL'en, regionen, adgangsnøglen, den hemmelige nøgle og bucket-navnet. Dette fungerer med AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og enhver anden tjeneste, der eksponerer et S3-API-endpoint.
 
 ## Tilgængelige Enheder
 
@@ -192,8 +192,8 @@ Den øverste værktøjslinje, der er placeret under navigationslinjen, tilbyder 
 
 - **Søg** — udfør en hurtig søgning i den aktuelle mappe, hvilket gør det nemt at finde specifikke filer eller mapper.
 - **Fortsæt afspilning** — hvis aktiveret i applikationsindstillingerne, gendanner dette afspillerens kø og den sidste medieposition for den aktuelle mappe. En praktisk måde at fortsætte, hvor du slap.
-- **Afspil alt** — scanner den aktuelle mappe og dens undermapper og tilføjer derefter alle fundne lydfiler til en ny afspiller-kø. Nyttigt, når du vil afspille alle spor i et bibliotek.
-- **Bland alt** — som Afspil alt, men blander filerne inden de tilføjes til afspiller-køen. Godt til at genopdage en gammel musikmappe.
+- **Afspil alle** — scanner den aktuelle mappe og dens undermapper og tilføjer derefter alle fundne lydfiler til en ny afspiller-kø. Nyttigt, når du vil afspille alle spor i et bibliotek.
+- **Bland alle** — som Afspil alle, men blander filerne inden de tilføjes til afspiller-køen. Godt til at genopdage en gammel musikmappe.
 
 ## Mappemuligheder
 
@@ -201,7 +201,7 @@ Når du åbner en mappe, finder du et praktisk sæt handlinger tilgængeligt ved
 
 - **Vælg** — aktivér filtilvalgstilstand. Dette lader dig vælge en eller flere filer i mappen og udføre handlinger på hele markeringen.
 - **Ny mappe** — opret en ny mappe i den aktuelle mappe. Godt til at holde dit bibliotek velstruktureret.
-- **Aktivere offline-tilstand** — slå offline-tilstand til for den aktuelle mappe. Offline-tilstand går ud over simpel download: det overvåger aktivt mappen for ændringer. Hvis du tilføjer nye filer online, vises de automatisk på din enhed.
+- **Aktivér offlinetilstand** — slå offline-tilstand til for den aktuelle mappe. Offline-tilstand går ud over simpel download: det overvåger aktivt mappen for ændringer. Hvis du tilføjer nye filer online, vises de automatisk på din enhed.
 - **Upload filer** — upload filer fra din enhed til onlinemappen. Dette gør dem tilgængelige overalt via den samme cloud-tjeneste.
 - **Søg** — søg efter specifikke filer i den aktuelle mappe.
 - **Sortér** — sortér filer efter navn, størrelse, ændringsdato eller efter metadata. Standard sorteringstilstand afspejler sorteringsrækkefølgen på serveren, men du kan ændre den efter dine præferencer.
@@ -213,9 +213,9 @@ Når du har brug for at administrere flere filer i dit cloud-lager, skal du brug
 
 - **Aktivér markeringstilstand** — tryk på knappen **"..."** i øverste højre hjørne og vælg **Vælg**.
 - **Vælg filer** — afkrydsningsfelter vises ved siden af alle filer og mapper. Tryk for at vælge et eller flere elementer.
-- **Udfør handlinger** — når du har valgt filerne eller mapperne, vil du have adgang til Afspil næste, Afspil senere, Føj til musikbibliotek, Føj til en afspilningsliste, Kopiér, Upload, Flyt, Omdøb og Slet.
+- **Udfør handlinger** — når du har valgt filerne eller mapperne, vil du have adgang til Afspil næste, Afspil senere, Tilføj til bibliotek, Tilføj til playliste, Kopiér, Upload, Flyt, Omdøb og Slet.
 
-Hvis du foretrækker at behandle tilsluttet cloud-lager som skrivebeskyttet (for at forhindre utilsigtede sletninger), skal du aktivere Indstillinger → Filmanager → Rediger online filer → Fra for at skjule alle destruktive handlinger fra brugergrænsefladen.
+Hvis du foretrækker at behandle tilsluttet cloud-lager som skrivebeskyttet (for at forhindre utilsigtede sletninger), skal du aktivere Indstillinger → Filhåndtering → Rediger onlinefiler → Fra for at skjule alle destruktive handlinger fra brugergrænsefladen.
 
 ## Filhandlinger
 
@@ -223,15 +223,15 @@ Tryk på ikonet **"..."** nær en fils titel for at afsløre dens handlingsmenu:
 
 - **Afspil næste** — indsætter filen øverst i afspillerkøen, så den afspilles lige efter det aktuelle spor.
 - **Afspil senere** — tilføjer filen til bunden af afspillerkøen.
-- **Føj til musikbibliotek** — inkorporerer filen i dit musikbibliotek, organiseret efter kunstner, album, genre eller komponist.
-- **Føj til en afspilningsliste** — tilføjer filen til en eksisterende afspilningsliste eller opretter en ny.
-- **Redigere lydtags** — åbner den indbyggede tags-editor til at ændre metadata. For online filer downloades sporet midlertidigt, redigeres og genuploadtes derefter, når du bekræfter.
-- **Føj til favoritter** — tilføjer filen til din favoritliste for hurtig adgang.
-- **Downloade** — downloader filen eller mappen til din enhed til offline brug.
+- **Tilføj til bibliotek** — inkorporerer filen i dit musikbibliotek, organiseret efter kunstner, album, genre eller komponist.
+- **Tilføj til playliste** — tilføjer filen til en eksisterende afspilningsliste eller opretter en ny.
+- **Rediger lydtags** — åbner den indbyggede tags-editor til at ændre metadata. For online filer downloades sporet midlertidigt, redigeres og genuploadtes derefter, når du bekræfter.
+- **Tilføj til favoritter** — tilføjer filen til din favoritliste for hurtig adgang.
+- **Download** — downloader filen eller mappen til din enhed til offline brug.
 - **Omdøb** — omdøber filen direkte på fjernlageret.
 - **Flyt** — flytter filen til en anden mappe i dit cloud-lager.
-- **Åbn med** — eksporterer filen til en anden kompatibel app. Filen downloades til din enhed, og derefter vises systemdelingsarket.
-- **Slette** — fjerner filen permanent fra dit cloud-lager. **Denne handling kan ikke fortrydes.**
+- **Åbn i** — eksporterer filen til en anden kompatibel app. Filen downloades til din enhed, og derefter vises systemdelingsarket.
+- **Slet** — fjerner filen permanent fra dit cloud-lager. **Denne handling kan ikke fortrydes.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Flere handlinger for en fil i tilsluttet cloud-lager" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -243,18 +243,18 @@ Hvis listen over handlinger overskrider det tilgængelige skærmplads, skal du b
 
 For hver mappe i dit cloud-lager har du en bred vifte af handlinger tilgængeligt ved at trykke på ikonet **"..."** ved siden af mappetitlen. Hvis du ikke kan se alle handlinger, skal du rulle ned for at afsløre mere.
 
-- **Afspil alt** — erstatter den aktuelle afspillerkø med hvert element i den valgte mappe.
+- **Afspil alle** — erstatter den aktuelle afspillerkø med hvert element i den valgte mappe.
 - **Afspil næste** — tilføjer hele mappen øverst i afspillerkøen.
 - **Afspil senere** — tilføjer mappeindholdet til bunden af afspillerkøen.
-- **Føj til musikbibliotek** — inkorporerer mappens indhold i dit musikbibliotek.
-- **Føj til afspilningsliste** — tilføjer hele mappen til en afspilningsliste. Du har også mulighed for at oprette en ny afspilningsliste; dens navn udfyldes automatisk fra mappenavnet.
-- **Føj til favoritter** — tilføjer mappen til dine favoritter for hurtig adgang.
-- **Aktivere offline-tilstand** — ud over en simpel download overvåger dette løbende mappen for nye filer og downloader dem automatisk, efterhånden som de vises online.
-- **Downloade** — downloader alt indhold i mappen til din enhed for offline adgang.
+- **Tilføj til bibliotek** — inkorporerer mappens indhold i dit musikbibliotek.
+- **Tilføj til playliste** — tilføjer hele mappen til en afspilningsliste. Du har også mulighed for at oprette en ny afspilningsliste; dens navn udfyldes automatisk fra mappenavnet.
+- **Tilføj til favoritter** — tilføjer mappen til dine favoritter for hurtig adgang.
+- **Aktivér offlinetilstand** — ud over en simpel download overvåger dette løbende mappen for nye filer og downloader dem automatisk, efterhånden som de vises online.
+- **Download** — downloader alt indhold i mappen til din enhed for offline adgang.
 - **Omdøb** — omdøber mappen direkte på fjernlageret.
 - **Flyt** — flytter mappen til en anden placering i dit cloud-lager.
-- **Arkiver (ZIP)** — pakker mappeindholdet ind i en enkelt ZIP-fil (Premium-funktion).
-- **Slette** — fjerner mappen og dens indhold permanent fra dit cloud-lager. **Denne handling kan ikke fortrydes.**
+- **Tilføj til arkiv** — pakker mappeindholdet ind i en enkelt ZIP-fil (Premium-funktion).
+- **Slet** — fjerner mappen og dens indhold permanent fra dit cloud-lager. **Denne handling kan ikke fortrydes.**
 
 ## Hurtig Adgang
 

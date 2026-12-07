@@ -182,7 +182,7 @@ Az Evertag egy zenei címke szerkesztő iPhone-ra és Macre, amelyet az Everappz
 {{% ls-details title="Mi az Evertag?" closed="true" %}}
 Az Evertag egy hatékony zenei metaadat-szerkesztő és album borítókép kezelő, amelyet iOS-re és macOS-re terveztek. Eszközöket biztosít zenei gyűjteménye profi szintű rendszerezéséhez, függetlenül attól, hogy fájljai helyben vagy a felhőben vannak tárolva. Letisztult felületével és fejlett szerkesztési funkcióival az Evertag megkönnyíti a hiányzó címkék javítását, kiváló minőségű borítóképek hozzáadását és zenei könyvtára egységes megjelenésének biztosítását.<br><br>
 
-Az alkalmazás a népszerű audió formátumok széles skáláját támogatja, beleértve az MP3, FLAC, WAV, M4A, WMA, OGG és sok más formátumot. Lehetővé teszi az általános címkék szerkesztését, mint például cím, előadó, album, műfaj, év, szám sorszáma, valamint a kiterjesztett mezők szerkesztését, mint BPM, lemezszám, dalszöveg, MusicBrainz azonosítók és további mezők. Dolgozhat egyetlen fájllal vagy átválthat kötegelt módba, hogy egyszerre több számot szerkeszthessen — tökéletes teljes albumok vagy lejátszási listák rendezéséhez.<br><br>
+Az alkalmazás a népszerű audió formátumok széles skáláját támogatja, beleértve az MP3, FLAC, WAV, M4A, WMA, OGG és sok más formátumot. Lehetővé teszi az általános címkék szerkesztését, mint például cím, előadó, album, műfaj, év, szám sorszáma, valamint a kiterjesztett mezők szerkesztését, mint BPM, lemezszám, dalszöveg, MusicBrainz azonosítók és további mezők. Dolgozhat egyetlen fájllal vagy átválthat a **Tömeges mód** használatára, hogy egyszerre több számot szerkeszthessen — tökéletes teljes albumok vagy lejátszási listák rendezéséhez.<br><br>
 
 Az Evertag egyik kiemelkedő funkciója a hiányzó borítóképek közvetlen internetes keresése vagy saját borítóképek manuális hozzáadása. A dalszöveg-szerkesztővel szinkronizálatlan dalszövegeket is hozzáadhat dalaihoz, javítva a lejátszást kompatibilis lejátszókban. Az alkalmazás támogatja a helyben történő szerkesztést, így módosíthatja az audió címkéket fájljai másolása vagy áthelyezése nélkül.<br><br>
 
@@ -204,7 +204,7 @@ Ez a verzió remek azoknak a felhasználóknak, akik előfizetés nélkül szere
 **Evertag Premium (havi, éves vagy élethosszig)**  <br>
 A Prémiumra való frissítés eltávolítja a hirdetéseket és feloldja az Evertag teljes potenciálját. Korlátlan hozzáférést kap minden funkcióhoz: 120+ címke szerkesztése, több fájl kötegelt szerkesztése, kódolás javítása és korlátlan kedvencek kezelése. Korlátlan számú felhőtárhely szolgáltatást csatlakoztathat, korlátlan automatikus címkekeresést végezhet és korlátlanul kereshet borítóképeket.<br><br>
 
-A Prémium felhasználók teljes személyre szabási beállításokhoz is hozzáférnek, beleértve az alkalmazás ikonjának és témájának megváltoztatását. Ez a terv ideális zenegyűjtők, DJ-k vagy bárki számára, aki nagy zenei könyvtárakat kezel különböző eszközökön és felhőplatformokon.<br><br>
+A Prémium felhasználók teljes személyre szabási beállításokhoz is hozzáférnek, beleértve a téma megváltoztatását. Ez a terv ideális zenegyűjtők, DJ-k vagy bárki számára, aki nagy zenei könyvtárakat kezel különböző eszközökön és felhőplatformokon.<br><br>
 
 **Árazási lehetőségek**  <br>
 • Prémium havi — $1.99/hó  <br>
@@ -219,7 +219,7 @@ Minden prémium lehetőség ugyanazt a funkciókészletet tartalmazza, így kiv�
 Az Evertag kizárólag hivatalos SDK-t és biztonságos kapcsolatokat használ a csatlakoztatott felhőszolgáltatásokkal való interakcióhoz. Bejelentkezési neve és jelszava nem érhető el az alkalmazás számára. Az alkalmazásból a felhőszolgáltatás felé irányuló összes kérés titkosított.<br>
 Amikor megadja bejelentkezési nevét és jelszavát, az alkalmazás a felhőszolgáltató által biztosított hivatalos engedélyezési oldalt jeleníti meg, és az egész engedélyezési folyamat az alkalmazáson kívül zajlik. A felhőszolgáltató sikeres engedélyezés után auth-tokent küld az alkalmazásnak, és ezt a tokent használja API-hívások végrehajtásához.<br><br>
 
-Az auth-token egy digitális kulcs, amely lehetővé teszi harmadik féltől származó alkalmazások számára a felhőtárhellyel való interakciót. Az auth-token az eszközén van tárolva egy Keychain nevű biztonságos rendszertárhelyen. Letöltheti fájljait a csatlakoztatott felhőszolgáltatásból az eszközre, és ezek a fájlok az alkalmazás "Documents" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.<br>
+Az auth-token egy digitális kulcs, amely lehetővé teszi harmadik féltől származó alkalmazások számára a felhőtárhellyel való interakciót. Az auth-token az eszközén van tárolva egy Keychain nevű biztonságos rendszertárhelyen. Letöltheti fájljait a csatlakoztatott felhőszolgáltatásból az eszközre, és ezek a fájlok az alkalmazás "Dokumentumok" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.<br>
 Az alkalmazás nem oszt meg semmilyen információt a csatlakoztatott felhőfiókból. Bármikor visszavonhatja a felhőfiókjához való hozzáférést a fiókbeállítások oldalának megnyitásával a böngészőjében.<br><br>
 
 Az auth-token elutasításához jelentkezzen be fiókjába a böngészőben és navigáljon a beállítások oldalra. Ott megtalálja az összes harmadik féltől származó alkalmazást, amely csatlakoztatva van a felhőfiókjához, és eltávolíthatja bármelyiket, ha már nem kívánja használni azt az alkalmazást.<br><br>
@@ -229,8 +229,8 @@ A csatlakoztatott felhőfiókokat az alkalmazásban is leválaszthatja, és az a
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan szerkesszem a helyileg letöltött zenék metaadatait iPhone-on?" closed="true" %}}
-Az alkalmazás telepítése után nyissa meg a "Local Files" képernyőt és görgessen le a "Files on this iPhone" szakaszhoz.<br>
-Onnan válassza az "Open files..." lehetőséget, ha több audió fájlt kell kiválasztania, vagy az "Open folder..." lehetőséget, ha egy zenei mappát szeretne kiválasztani.<br>
+Az alkalmazás telepítése után nyissa meg a "Fájlok" fület és görgessen le a "Fájlok ezen: iPhone" szakaszhoz.<br>
+Onnan válassza az "Fájlok megnyitása..." lehetőséget, ha több audió fájlt kell kiválasztania, vagy az "Mappa megnyitása..." lehetőséget, ha egy zenei mappát szeretne kiválasztani.<br>
 Az alkalmazás átvizsgálja a mappa tartalmát, és az összes talált audió fájl ki lesz választva.<br>
 Navigáljon a zenei mappájához, érintse meg az "Open" gombot a kiválasztás megerősítéséhez, és a fájlok hozzáadódnak a címkeszerkesztőhöz.<br>
 Ezek a fájlok közvetlenül a kiválasztott helyről lesznek szerkesztve, az alkalmazáscsomagba való másolás nélkül.<br><br>
@@ -238,22 +238,22 @@ Ezek a fájlok közvetlenül a kiválasztott helyről lesznek szerkesztve, az al
 **Eszközmappa hozzáadása a gyors hozzáféréshez**<br>
 Egyszerűsítse a folyamatot az eszközön található mappa hozzáadásával a gyors hozzáférés szakaszhoz.<br>
 Így nem kell minden alkalommal megismételnie a lépéseket, amikor a zenei mappában lévő fájlok címkéit szeretné szerkeszteni.<br>
-Nyissa meg a "Local files" képernyőt.<br>
-Görgessen le a "Files on this device" szakaszhoz és érintse meg a "Connect a folder" lehetőséget.<br>
+Nyissa meg a "Helyi fájlok" képernyőt.<br>
+Görgessen le az "Az eszközön található fájlok" szakaszhoz és érintse meg a "Mappa csatlakoztatása" lehetőséget.<br>
 Válasszon ki egy mappát az eszközén és érintse meg az "Open" gombot a kiválasztás megerősítéséhez.<br>
-Mappája hozzáadódik a "Files on this iPhone" szakaszhoz, gyors hozzáférést biztosítva audió fájljaihoz.<br><br>
+Mappája hozzáadódik a "Fájlok ezen: iPhone" szakaszhoz, gyors hozzáférést biztosítva audió fájljaihoz.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan adjak dalszöveget dalokhoz az Evertag-ben?" closed="true" %}}
 Az alábbi lépéseket követve adhat beágyazott dalszövegeket számaihoz az Evertag alkalmazásban:<br><br>
 * Kezdje el egy audió fájl szerkesztését az érintésével.<br>
-* Érintse meg a "Show extended tags" gombot a címkeszerkesztő haladó módba kapcsolásához.<br>
+* Érintse meg a "Kiterjesztett címkék megjelenítése" gombot a címkeszerkesztő haladó módba kapcsolásához.<br>
 * Görgessen le a "Lyrics unsynced" szakaszhoz és érintse meg a szövegmezőt.<br>
-* Érintse meg az "Add new page" menüpontot.<br>
-* A "Language" szakaszban válassza ki a dalszöveg nyelvét, vagy hagyja üresen az alapértelmezett angol használatához.<br>
-* A "Text" szakaszban adja meg dalszövegét egyszerű szövegben vagy LRC formátumban időkódokkal. Egy példa látható a képernyőn. LRC-formátumú dalszövegeket a [lyricsify.com](https://www.lyricsify.com/) oldalon is találhat<br>
-* Érintse meg a "Done" gombot a módosítások megerősítéséhez az aktuális képernyőn és a dalszöveg-szerkesztő képernyőn egyaránt.<br>
-* Zárja be a dalszöveg-szerkesztő képernyőt és érintse meg a "Save" gombot a módosítások alkalmazásához az aktuális fájlon.<br><br>
+* Érintse meg az "Új oldal hozzáadása" menüpontot.<br>
+* A "Nyelv" szakaszban válassza ki a dalszöveg nyelvét, vagy hagyja üresen az alapértelmezett angol használatához.<br>
+* A "Szöveg" szakaszban adja meg dalszövegét egyszerű szövegben vagy LRC formátumban időkódokkal. Egy példa látható a képernyőn. LRC-formátumú dalszövegeket a [lyricsify.com](https://www.lyricsify.com/) oldalon is találhat<br>
+* Érintse meg a "Kész" gombot a módosítások megerősítéséhez az aktuális képernyőn és a dalszöveg-szerkesztő képernyőn egyaránt.<br>
+* Zárja be a dalszöveg-szerkesztő képernyőt és érintse meg a "Mentés" gombot a módosítások alkalmazásához az aktuális fájlon.<br><br>
 
 Részletesebb útmutató itt érhető el:<br>
 [Hogyan szerkesszünk dalszövegeket audió fájlokhoz iPhone-on vagy MAC-en](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
@@ -263,10 +263,10 @@ Részletesebb útmutató itt érhető el:<br>
 {{% ls-details title="Hogyan vigyem át a zenét a számítógépemről az Evertag-be?" closed="true" %}}
 Csatlakoztathatja számítógépét vagy személyes NAS-át SMB, WebDAV használatával. Alternatívaként használja az iTunes File Sharing funkciót a zene átviteléhez.<br><br>
 
-**SMB** protokollal való csatlakozáshoz érintse meg a "Connect to cloud storage" → SMB lehetőséget.<br>
+**SMB** protokollal való csatlakozáshoz érintse meg a "Felhőtárhely csatlakoztatása" → SMB lehetőséget.<br>
 Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben smb://computer-ip-address/shared-folder-name formátumban,<br>
-adja meg a bejelentkezési nevet és jelszót, majd érintse meg a "Done" gombot.<br>
-Sikeres kapcsolat esetén a csatlakoztatott tárhely megjelenik a "Cloud storage" szakaszban.<br><br>
+adja meg a bejelentkezési nevet és jelszót, majd érintse meg a "Kész" gombot.<br>
+Sikeres kapcsolat esetén a csatlakoztatott tárhely megjelenik a "Felhőtárhely" szakaszban.<br><br>
 
 Teljes útmutató itt érhető el:<br>
 [Fájlok átvitele számítógépről iPhone-ra SMB protokoll használatával](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -279,7 +279,7 @@ Teljes útmutató itt érhető el:<br>
 
 **Wi-Fi Drive** egy népszerű technológia, amely lehetővé teszi fájlok vezeték nélküli átvitelét számítógépéről iOS eszközére asztali böngésző segítségével.<br>
 Ennek a funkciónak a használatához az eszköznek és a számítógépnek ugyanahhoz a Wi-Fi hálózathoz kell csatlakoznia.<br>
-Nyissa meg a "Connections" → "Computer" → "Connect via Wi-Fi" menüt és engedélyezze a szervert.<br>
+Nyissa meg a "Fájlok" → "Számítógép" → "Csatlakozás Wi-Fi-n keresztül" menüt és engedélyezze a szervert.<br>
 Ezután nyisson meg egy asztali böngészőt és adja meg az alkalmazásban látható URL-t.<br>
 Húzza a fájlokat a számítógépéről a megnyitott weboldalra, és azok megjelennek az eszközön.<br><br>
 
@@ -313,14 +313,14 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Hogyan töltsek le fájlokat?" closed="true" %}}
 Mielőtt audió fájlokat tölthetne le és szerkeszthetné az audió címkéket, csatlakoztatnia kell egy felhőtárhely szolgáltatást.<br>
-Nyissa meg a "Connections" képernyőt és adja hozzá felhőtárhely szolgáltatóját.<br>
+Nyissa meg a "Fájlok" fület és adja hozzá felhőtárhely szolgáltatóját.<br>
 A hozzáadás után megkezdheti a fájlok letöltését az alkalmazásba.<br><br>
 
 Fájlok letöltése a felhőből:<br>
 – Nyissa meg a csatlakoztatott felhőtárhely szolgáltatást.<br>
 – Navigáljon a letölteni kívánt mappához.<br>
-– Érintse meg a "More actions" gombot ("...") a jobb felső sarokban és válassza a "Select" menüpontot.<br>
-– Válassza ki a letölteni kívánt fájlokat vagy mappákat és érintse meg a "Download" műveletet.<br>
+– Érintse meg a "További műveletek" gombot ("...") a jobb felső sarokban és válassza a "Kiválasztás" menüpontot.<br>
+– Válassza ki a letölteni kívánt fájlokat vagy mappákat és érintse meg a "Letöltés" műveletet.<br>
 {{% /ls-details %}}
 
 
@@ -335,20 +335,20 @@ Az eszközén helyben tárolt audió fájlokat is szerkesztheti a helyben megnyi
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan frissítsem automatikusan a fájl metaadatait a felhőszolgáltatáson?" closed="true" %}}
-A metaadatok szerkesztésének befejezése után érintse meg a "Save" gombot a jobb felső sarokban a módosítások alkalmazásához a kiválasztott fájlokon.<br><br>
+A metaadatok szerkesztésének befejezése után érintse meg a "Mentés" gombot a jobb felső sarokban a módosítások alkalmazásához a kiválasztott fájlokon.<br><br>
 
 Ha felhőben tárolt fájlt szerkeszt, az alkalmazás több lehetőséget kínál a fájl metaadatainak frissítésére. Ezek a viselkedések a beállításokban testreszabhatók:<br><br>
 
 • **Megerősítő üzenet megjelenítése** – Ha engedélyezve van, az alkalmazás megerősítő üzenetet jelenít meg a felhőben lévő fájl frissítése előtt.<br>
 • **A fájl metaadatainak automatikus frissítése** – Ha engedélyezve van, az alkalmazás a mentés után azonnal alkalmazza a módosításokat a felhőfájlon.<br>
-• **A fájl metaadatainak frissítése mellőzése** – Ha engedélyezve van, az alkalmazás kihagyja a felhőfájl metaadatainak frissítését szerkesztés után.<br><br>
+• **Ne frissítse a fájl metaadatait** – Ha engedélyezve van, az alkalmazás kihagyja a felhőfájl metaadatainak frissítését szerkesztés után.<br><br>
 
 Ezeket a lehetőségeket az Evertag beállításaiban, a metaadat-frissítési beállítások szakaszban találhatja meg és módosíthatja.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Hogyan adjak hozzá új fiókot?" closed="true" %}}
-Felhőszolgáltatás csatlakoztatásához nyissa meg a "Connections" fület → válassza a "Connect to cloud storage" menüpontot → válasszon felhőtárhely szolgáltatást a listából → adja meg hitelesítő adatait és érintse meg a "Done" gombot.<br><br>
+Felhőszolgáltatás csatlakoztatásához nyissa meg a "Fájlok" fület → válassza a "Felhőtárhely csatlakoztatása" menüpontot → válasszon felhőtárhely szolgáltatást a listából → adja meg hitelesítő adatait és érintse meg a "Kész" gombot.<br><br>
 
 Ha problémákat tapasztal, győződjön meg róla, hogy internetkapcsolata aktív, és ellenőrizze bejelentkezési nevét és jelszavát.<br><br>
 
@@ -363,23 +363,23 @@ Ha több, a felhőtárhelyén található fájlt kell szerkesztenie, aktiválja 
 Aktiválás után jelölőnégyzetek jelennek meg minden fájl mellett. Ezután műveleteket hajthat végre egyedi fájlokon, vagy kiválaszthat több fájlt tömeges műveletek alkalmazásához.<br><br>
 
 Elérhető műveletek a kiválasztott fájlokhoz:<br>
-• <strong>Letöltés</strong> – Fájl vagy mappa letöltése a felhőtárhelyről a "Local Files" szakaszba.<br>
+• <strong>Letöltés</strong> – Fájl vagy mappa letöltése a felhőtárhelyről a "Fájlok ebben az alkalmazásban" szakaszba.<br>
 • <strong>Áthelyezés</strong> – Fájl vagy mappa áthelyezése másik mappába a felhőtárhelyen belül.<br>
 • <strong>Átnevezés</strong> – Fájl vagy mappa átnevezése a távoli tárhelyen.<br>
 • <strong>Törlés</strong> – Fájl vagy mappa végleges törlése a felhőtárhelyről.<br>
 • <strong>Rendezés</strong> – Fájlok rendezése név, méret vagy szerkesztés dátuma szerint.<br>
 • <strong>Rács/Lista</strong> – Váltás táblázatos és miniatűr nézet között.<br><br>
 
-Ha nincs elég hely az összes lehetőség megjelenítéséhez, megjelenik a "More actions" gomb. Érintse meg az elérhető műveletek teljes listájának eléréséhez.
+Ha nincs elég hely az összes lehetőség megjelenítéséhez, megjelenik a "További műveletek" gomb. Érintse meg az elérhető műveletek teljes listájának eléréséhez.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Hogyan szerkesszek több fájlt egyetlen fájlként?" closed="true" %}}
-A "kötegelt mód" segítségével egyszerre több fájlt szerkeszthet és gyorsan, hatékonyan alkalmazhat közös metaadat-módosításokat.<br><br>
+A "Tömeges mód" segítségével egyszerre több fájlt szerkeszthet és gyorsan, hatékonyan alkalmazhat közös metaadat-módosításokat.<br><br>
 
 A kötegelt mód aktiválásához:<br>
 • Görgessen a képernyő aljára.<br>
-• Érintse meg az "Edit several files simultaneously" gombot.<br><br>
+• Érintse meg a "Fájlok egyidejű szerkesztése" gombot.<br><br>
 
 Ez a mód különösen hasznos, ha ugyanazt az albumcímet, előadót, műfajt vagy más metaadat-mezőket kell alkalmaznia több audió fájlra.
 {{% /ls-details %}}

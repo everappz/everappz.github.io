@@ -32,7 +32,7 @@ Avaa sovellus ja siirry **Yhteydet**-osioon.
 
 ![Yhteydet-osio](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Napauta **Yhdistä pilvipalvelu** ja valitse **iCloud Drive** saatavilla olevien pilvipalvelimien luettelosta.
+Napauta **Yhdistä pilvitallennus** ja valitse **iCloud Drive** saatavilla olevien pilvipalvelimien luettelosta.
 
 ![Yhdistä pilvipalvelu](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -52,19 +52,19 @@ Toistaaksesi pilveen tallennettuja äänitiedostoja, napauta mitä tahansa tiedo
 
 ![Äänisoitin](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Jos haluat lisätä tiedostoja musiikkikirjastoon ja järjestää kappaleet Esittäjä-, Albumi- tai Genre-tunnisteiden mukaan, avaa **Musiikkikirjasto**-näyttö. Napauta **Lisää toimintoja** -painiketta oikeassa yläkulmassa ja valitse **Asetukset** päästäksesi musiikkikirjaston asetuksiin.
+Jos haluat lisätä tiedostoja musiikkikirjastoon ja järjestää kappaleet Esittäjä-, Albumi- tai Genre-tunnisteiden mukaan, avaa **Kirjasto**-näyttö. Napauta **Lisää toimintoja** -painiketta oikeassa yläkulmassa ja valitse **Asetukset** päästäksesi kirjaston asetuksiin.
 
 ![Musiikkikirjaston asetukset](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-Musiikkikirjaston asetusnäytöllä on useita vaihtoehtoja käytettävissä. Keskity nyt **Online-musiikkisynkronointiin**.
+Kirjaston asetusnäytöllä on useita vaihtoehtoja käytettävissä. Keskity nyt kohtaan **Pilvitallennuksen tarkistus**.
 
 ![Online-musiikkisynkronointi](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Napauta **Online-musiikkisynkronointi** siirtyäksesi seuraavalle näytölle. Aktivoi ensin tämä ominaisuus. iPhonessa voit myös valita verkkotyyppin synkronointia varten: vain **Wi-Fi** tai **Wi-Fi ja mobiilidata**.
+Napauta **Pilvitallennuksen tarkistus** siirtyäksesi seuraavalle näytölle. Aktivoi ensin tämä ominaisuus **Pilvitallennuksen tarkistus** -kytkimellä. iPhonessa voit myös valita verkkotyyppin synkronointia varten: vain **Wi-Fi** tai **Wi-Fi ja mobiilidata**.
 
 ![Verkkotyyppi](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Napauta **Synkronoidut online-kansiot** aloittaaksesi kansioiden valinnan. Kun valitset kansion, sovellus skannaa kansion sisällön, ja kaikki löydetyt äänitiedostot näkyvät **Musiikkikirjastossa**. Sovellus luo vain linkkejä pilvipalvelimella sijaitseviin mediatiedostoihisi.
+Napauta **Pilvikansiot**-osiossa **Valitse...** aloittaaksesi kansioiden valinnan. Kun valitset kansion, sovellus skannaa kansion sisällön, ja kaikki löydetyt äänitiedostot näkyvät **Kirjastossa**. Sovellus luo vain linkkejä pilvipalvelimella sijaitseviin mediatiedostoihisi.
 
 ![Synkronoidut online-kansiot](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Napauta nyt yhdistettyä iCloud-palvelinta ja valitse musiikkikansiot. Napauta *
 
 Sovellus alkaa skannata valittuja kansioitasi, ja kaikki löydetyt tiedostot näkyvät musiikkikirjastossasi. Voit myös asettaa aikavälin hallitaksesi, kuinka usein sovellus skannaa päivityksiä pilvipalvelimellasi.
 
-Kun **Taustasynkronointi on käytössä**, sovellus jatkaa skannausta myös taustalla toimiessaan. Suosittelemme tämän ominaisuuden käyttöönottoa prosessin nopeuttamiseksi; pidä kuitenkin mielessä, että jos sovellus kuluttaa liikaa energiaa taustalla, iOS saattaa sulkea sen.
+Kun **Taustaskannaus** on käytössä, sovellus jatkaa skannausta myös taustalla toimiessaan. Suosittelemme tämän ominaisuuden käyttöönottoa prosessin nopeuttamiseksi; pidä kuitenkin mielessä, että jos sovellus kuluttaa liikaa energiaa taustalla, iOS saattaa sulkea sen.
 
-Nopeampaa skannausta varten ota taustasynkronointi käyttöön ja aloita äänen toisto, sillä äänen toistaminen taustalla estää iOS/macOS-järjestelmää vapauttamasta sovellusta. Vaihtoehtoisesti voit pitää sovelluksen avoinna synkronointiprosessin aikana.
+Nopeampaa skannausta varten ota taustaskannaus käyttöön ja aloita äänen toisto, sillä äänen toistaminen taustalla estää iOS/macOS-järjestelmää vapauttamasta sovellusta. Vaihtoehtoisesti voit pitää sovelluksen avoinna synkronointiprosessin aikana.
 
-Napauta **Aloita synkronointi** aloittaaksesi ja nähdäksesi synkronoinnin edistymisen tämän näytön alareunassa.
+Napauta **Aloita skannaus** aloittaaksesi ja nähdäksesi synkronoinnin edistymisen tämän näytön alareunassa.
 
 Siinä kaikki online-synkronoinnista; jatketaan eteenpäin.
 
@@ -86,51 +86,52 @@ Siinä kaikki online-synkronoinnista; jatketaan eteenpäin.
 
 Toinen tärkeä prosessi on metatietojen synkronointi. Tämä prosessi lataa metatiedot musiikkikirjastoon lisätyille kappaleille, jolloin sovellus voi ryhmitellä ne esittäjän, albumin ja genren mukaan metatietotunnisteista saatavien tietojen avulla.
 
-Määrittääksesi tämän, siirry **Musiikkikirjaston asetukset** -näytölle ja napauta **Metatietojen lukeminen** päivittääksesi asetukset.
+Määrittääksesi tämän, siirry **Kirjasto**-asetusnäytölle ja napauta **Metatietojen tarkistus** päivittääksesi asetukset.
 
 ![Metatietojen lukeminen](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Metatietojen lukijan käytettävissä olevat tilat:**
+**Lukutila:** Ota **Lukutila**-osiossa käyttöön mikä tahansa yhdistelmä näistä kolmesta vaihtoehdosta:
 
-- **Deaktivoitu**: Metatietojen lukija deaktivoidaan, ja tiedostonimet näytetään äänitunnisteiden tietojen sijaan.
 - **Nykyinen kappale**: Sovellus lukee metatiedot vain parhaillaan toistettavalle kappaleelle. Käytä tätä vaihtoehtoa, jos sinulla on hidas verkkoyhteys, jotta metatietojen lukija ei lähetä monia pyyntöjä pilvipalvelimelle, mikä voi aiheuttaa toiston keskeytymistä.
-- **Äänisoittimen jono**: Sovellus lukee metatiedot kaikille äänisoittimen jonossa oleville kappaleille.
-- **Musiikkikirjasto**: Sovellus lukee metatiedot kaikille musiikkikirjaston kappaleille.
+- **Toistojono**: Sovellus lukee metatiedot kaikille äänisoittimen jonossa oleville kappaleille.
+- **Kirjasto**: Sovellus lukee metatiedot kaikille musiikkikirjaston kappaleille.
 
-**Metatietojen lukunopeus**: Voit säätää metatietojen lukunopeutta tietojen lataamiseksi nopeammin, mutta huomioi, että tämä voi käyttää enemmän energiaa. Tämä vaihtoehto on käytettävissä vain Macilla. Jos haluat päivittää musiikkikirjastosi metatiedot nopeammin, harkitse sovelluksen Mac-version käyttöä, ja käytä sitten sovelluksen asetusten varmuuskopiointi/palautus-ominaisuutta musiikkikirjaston siirtämiseksi työpöytäversiosta iOS-versioon.
+Jos kaikki kolme vaihtoehtoa ovat pois päältä, metatietojen lukija on poistettu käytöstä, ja tiedostonimet näytetään äänitunnisteiden tietojen sijaan.
+
+**Metatietojen lukemisnopeus**: Voit säätää metatietojen lukunopeutta tietojen lataamiseksi nopeammin, mutta huomioi, että tämä voi käyttää enemmän energiaa. Tämä vaihtoehto on käytettävissä vain Macilla. Jos haluat päivittää musiikkikirjastosi metatiedot nopeammin, harkitse sovelluksen Mac-version käyttöä, ja käytä sitten sovelluksen asetusten varmuuskopiointi/palautus-ominaisuutta musiikkikirjaston siirtämiseksi työpöytäversiosta iOS-versioon.
 
 **Tärkeää**, metatietojen lukija päivittää vain metatiedot musiikkikirjastossasi eikä muuta pilvitililläsi tai paikallisessa tallennustilassa olevia tiedostoja. Jos haluat muokata äänitiedostojen metatietoja, voit tehdä sen käyttämällä sisäänrakennettua tunnisteiden muokkaajaa, joka voidaan aktivoida vastaavasta toiminnosta asetusvalikossa.
 
-Kun **Metatietojen lukeminen taustalla** -kytkin on päällä, metatietojen lukija toimii taustatilassa. Jos sovellus kuitenkin kuluttaa paljon energiaa äänen toiston aikana, iOS-järjestelmä voi keskeyttää sen. Metatietojen lukemisen nopeuttamiseksi liitä iOS-laitteesi laturiin, aloita äänen toisto pitääksesi sovelluksen aktiivisena taustalla ja ota metatietojen lukeminen taustalla käyttöön. Tai voit jättää sovelluksen auki ja asettaa **Näyttö aina aktiiviseksi** sovelluksen Asetukset - Näyttö -valikossa (vain iOS). Tämä poistaa automaattisen lukituksen ajastimen käytöstä pitäen sovelluksen jatkuvasti aktiivisena.
+Kun **Taustaskannaus**-kytkin on päällä, metatietojen lukija toimii taustatilassa. Jos sovellus kuitenkin kuluttaa paljon energiaa äänen toiston aikana, iOS-järjestelmä voi keskeyttää sen. Metatietojen lukemisen nopeuttamiseksi liitä iOS-laitteesi laturiin, aloita äänen toisto pitääksesi sovelluksen aktiivisena taustalla ja ota metatietojen lukeminen taustalla käyttöön. Tai voit jättää sovelluksen auki ja ottaa käyttöön **Estä näytön lukitus** -asetuksen sovelluksen **Asetukset → Ikkuna** -valikossa. Tämä poistaa automaattisen lukituksen ajastimen käytöstä pitäen sovelluksen jatkuvasti aktiivisena.
 
 **Tärkeää**, jos sinulla on suuri musiikkikokoelma, on suositeltavaa käyttää sovelluksen työpöytäversiota metatietojen synkronointiin. Voit sitten käyttää tietojen varmuuskopiointi ja palautus -ominaisuutta synkronoidun musiikkikirjaston siirtämiseksi työpöydältä, saatavilla sovelluksen asetuksissa.
 
-Kun **Metatietojen koodauksen normalisointi** on käytössä, sovellus normalisoi automaattisesti metatietojen koodauksen kaikille musiikkikirjaston kappaleille. Tämä korjaa ongelmat rikkinäisen koodauksen kanssa (esim. tiedostojen muokkaamisesta Windows-tietokoneella) ja estää virheellisten tietojen näyttämisen kappaleen toiston tai kirjastoon lisäämisen aikana.
+Kun **Normalisoi metatietojen koodaus** on käytössä, sovellus normalisoi automaattisesti metatietojen koodauksen kaikille musiikkikirjaston kappaleille. Tämä korjaa ongelmat rikkinäisen koodauksen kanssa (esim. tiedostojen muokkaamisesta Windows-tietokoneella) ja estää virheellisten tietojen näyttämisen kappaleen toiston tai kirjastoon lisäämisen aikana.
 
-**Ladata metadata uudelleen** -toiminto merkitsee kaikki musiikkikirjastosi tiedostot puuttuviksi metatiedoiksi, jolloin metatietojen lukija päivittää metatiedot jokaiselle kirjastosi tiedostolle.
+**Lataa metatiedot uudelleen** -toiminto merkitsee kaikki musiikkikirjastosi tiedostot puuttuviksi metatiedoiksi, jolloin metatietojen lukija päivittää metatiedot jokaiselle kirjastosi tiedostolle.
 
-Napauta **Aloita metatietojen lukeminen** käynnistääksesi metatietojen lukijan. Toiminnan edistyminen näytetään alla.
+Napauta **Aloita metatietojen tarkistus** käynnistääksesi metatietojen lukijan. Toiminnan edistyminen näytetään alla.
 
 ## Offline-musiikkisynkronointi
 
 Jos päätät myöhemmin tehdä joistakin albumeista saatavilla offline-tilassa sovelluksessa, sinulla on kaksi vaihtoehtoa:
 
-1. Käytä **Ladata**-toimintoa ladataksesi koko kansion sisällön laitteellesi.
+1. Käytä **Lataa**-toimintoa ladataksesi koko kansion sisällön laitteellesi.
 2. Käytä edistyneempää **Offline-tilaa**. Offline-tilassa sovellus tarkistaa pilvikansion säännöllisesti muutosten varalta, ja jos uusia tiedostoja löytyy, se lataa puuttuvat laitteellesi automaattisesti.
 
 Aktivoidaksesi offline-tilan kansiolle napauta **Lisää toimintoja** -painiketta ja valitse **Ota offline-tila käyttöön** -valikkokohta.
 
 ![Ota offline-tila käyttöön](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-Sovellus lisää valitun kansion siirtojonoon. Voit tarkistaa jonon kohdasta Asetukset - Tiedostonhallinta - Siirtotehtävät.
+Sovellus lisää valitun kansion siirtojonoon. Voit tarkistaa jonon kohdasta Asetukset - Tiedostonhallinta - Tiedostonsiirtotehtävät.
 
 ![Siirtojono](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Kaikki ladatut tiedostot näkyvät **Paikalliset tiedostot - Offline-kansiot** -osiossa. Kun teet muutoksia online-kansioon pilvipalvelimella (kuten lisäät, poistat tai päivität tiedostoja), sovellus tarkistaa päivitykset ja synkronoi tämän kansion paikallisen kopion laitteellasi.
 
-Palataan nyt **Musiikkikirjaston asetuksiin** ja avataan **Offline-musiikkisynkronointi** -näyttö.
+Avaa nyt **Asetukset > Tiedostonhallinta** ja napauta **Synkronoidut offline-kansiot** **Offline-kansiot**-osiossa.
 
-**Synkronoidut offline-kansiot** -osiossa voit:
+**Synkronoidut offline-kansiot** -näytöllä voit:
 
 - Käynnistää manuaalisesti offline-kansion synkronoinnin
 - Näyttää offline-kansion sen sisältävässä kansiossa
@@ -138,9 +139,9 @@ Palataan nyt **Musiikkikirjaston asetuksiin** ja avataan **Offline-musiikkisynkr
 
 ![Synkronoidut offline-kansiot](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Aikaväli:** Voit asettaa aikavälin sille, kuinka usein sovelluksen tulisi tarkistaa offline-kansiot muutosten varalta.
+**Synkronointiväli:** Samalla **Asetukset > Tiedostonhallinta** -näytöllä voit asettaa aikavälin sille, kuinka usein sovelluksen tulisi tarkistaa offline-kansiot muutosten varalta.
 
-**Aloita paikallisten kansioiden skannaus:** Tämä vaihtoehto skannaa kaikki sovelluksen Documents-hakemistossa sijaitsevat paikalliset kansiot tuettujen äänitiedostojen löytämiseksi. Kaikki nämä paikalliset tiedostot lisätään saumattomasti musiikkikirjastoosi. Huomaa, että tämän sovelluksen ulkopuolelle tallennetut paikalliset tiedostot on lisättävä musiikkikirjastoon manuaalisesti, sillä iOS/macOS-turvarajoitukset estävät sovellusta käyttämästä tiedostoja sovelluksen Documents-hakemiston ulkopuolelta.
+**Aloita skannaus** (kohdassa **Asetukset > Kirjasto > Paikallisen tallennustilan tarkistaminen**): Tämä vaihtoehto skannaa kaikki sovelluksen Documents-hakemistossa sijaitsevat paikalliset kansiot tuettujen äänitiedostojen löytämiseksi. Kaikki nämä paikalliset tiedostot lisätään saumattomasti musiikkikirjastoosi. Huomaa, että tämän sovelluksen ulkopuolelle tallennetut paikalliset tiedostot on lisättävä musiikkikirjastoon manuaalisesti, sillä iOS/macOS-turvarajoitukset estävät sovellusta käyttämästä tiedostoja sovelluksen Documents-hakemiston ulkopuolelta.
 
 **Tärkeää:** On suositeltavaa käynnistää ajoittain offline-musiikkisynkronointi pitääksesi musiikkikirjastosi ajan tasalla paikallisten tiedostojesi kanssa.
 
@@ -149,11 +150,11 @@ Siinä kaikki tältä päivältä! Toivomme, että tämä opas auttaa sinua mä�
 ## UKK
 
 {{% ls-details title="Voinko suoratoistaa iCloud-musiikkia lataamatta tiedostoja iPhoneeni?" closed="true" %}}
-Kyllä. Kun yhdistät iCloud Driven Evermusic- tai Flacbox-sovelluksessa ja käytät Online-musiikkisynkronointia, sovellus luo linkkejä pilvitiedostoihisi ja suoratoistaa ne tarvittaessa. Tiedostoja ei ladata, ellei erikseen ota Offline-tilaa käyttöön.
+Kyllä. Kun yhdistät iCloud Driven Evermusic- tai Flacbox-sovelluksessa ja käytät Pilvitallennuksen tarkistusta, sovellus luo linkkejä pilvitiedostoihisi ja suoratoistaa ne tarvittaessa. Tiedostoja ei ladata, ellei erikseen ota Offline-tilaa käyttöön.
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi iCloud-musiikin tuonti on hidasta Flacbox- tai Evermusic-sovelluksessa?" closed="true" %}}
-Hidas tuonti johtuu yleensä suuren kirjaston metatietojen lukemisesta mobiiliyhteyden kautta. Ota taustasynkronointi käyttöön, aloita äänen toisto pitääksesi sovelluksen aktiivisena, ja harkitse Mac-version käyttöä suurten kokoelmien alkusynkronointiin.
+Hidas tuonti johtuu yleensä suuren kirjaston metatietojen lukemisesta mobiiliyhteyden kautta. Ota taustaskannaus käyttöön, aloita äänen toisto pitääksesi sovelluksen aktiivisena, ja harkitse Mac-version käyttöä suurten kokoelmien alkusynkronointiin.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko tämä opas muiden pilvipalveluiden kuin iCloudin kanssa?" closed="true" %}}

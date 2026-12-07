@@ -44,7 +44,7 @@ The music library interface has been rebuilt for speed and clarity:
 - Sort by Name, Size, Track Number, Album, or Artist
 - Adjust **metadata scanning speed** to balance performance and battery life
 
-`Settings → Music Library → Metadata Reading`
+`Settings → Library → Metadata Scan`
 
 ### Music Library Backup and Restore
 
@@ -54,7 +54,7 @@ Protect your music data with one-tap backup:
 - Saves a single archive file to your connected cloud storage
 - Restore everything with one tap on any device
 
-`Settings → Backup & Restore`
+`Settings → Backup and Restore`
 
 ### Enhanced Audio Player Queue
 
@@ -83,7 +83,7 @@ Edit login credentials for any connected cloud service without removing and re-a
 
 The **Audio Tags Editor** now handles metadata correction more reliably:
 
-- Use the **Identify** action to scan filenames and update ID3 tags automatically
+- Use the **Auto-search Audio Tags** action to scan filenames and update ID3 tags automatically
 - Fix broken metadata or add missing album information in bulk
 
 [Download Evermusic from the App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) and try these features today.
@@ -105,7 +105,7 @@ Yes. You can browse your iPod library by playlists, albums, artists, and genres 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I fix incorrect song tags in Evermusic?" closed="true" %}}
-Use the built-in Tags Editor and tap the Identify action. Evermusic scans your filenames and updates ID3 tags with corrected metadata automatically.
+Use the built-in Tags Editor and tap the Auto-search Audio Tags action. Evermusic scans your filenames and updates ID3 tags with corrected metadata automatically.
 {{% /ls-details %}}
 
 {{% ls-details title="Which cloud services does Evermusic support?" closed="true" %}}

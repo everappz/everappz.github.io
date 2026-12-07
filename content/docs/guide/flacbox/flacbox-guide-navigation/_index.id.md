@@ -17,86 +17,93 @@ readingTime: 5
 
 Flacbox menawarkan antarmuka pengguna yang intuitif yang sangat mirip dengan aplikasi Musik asli, tetapi menambahkan manajer file bawaan yang sesungguhnya sehingga Anda dapat mengedit file audio, mengaturnya ke dalam folder, dan memindahkannya dengan mulus ke dan dari cloud storage dan perangkat Anda — tanpa meninggalkan aplikasi.
 
-Fungsionalitas Flacbox terbagi secara cermat menjadi dua bagian logis: Perpustakaan Musik, yang diakses melalui tab Perpustakaan Musik dan Daftar Putar, dan bagian File, yang diakses melalui tab Koneksi dan File Lokal.
+
+Flacbox menawarkan antarmuka pengguna intuitif yang sangat mirip dengan aplikasi Musik bawaan, tetapi menambahkan pengelola file bawaan yang sesungguhnya sehingga Anda dapat mengedit file audio, mengaturnya ke dalam folder, dan memindahkannya dengan mulus ke dan dari penyimpanan cloud dan perangkat Anda tanpa meninggalkan aplikasi.
+
+Fungsionalitas Flacbox terbagi secara cermat menjadi dua bagian logis: Perpustakaan Musik, yang diakses melalui tab Perpustakaan dan Daftar Putar, dan bagian File, yang diakses melalui tab Koneksi dan File lokal. Perpustakaan Musik memperlakukan trek sebagai item media yang mengenali metadata (dengan hierarki artis / album / genre / komposer), sedangkan bagian File memberi Anda kendali penuh atas file dan folder untuk file audio mentah di balik item tersebut.
 
 ## Bagian
 
-Baik Anda menggunakan iPhone, iPad, atau mode jendela kompak di Mac, semua fitur aplikasi dapat dijangkau dari bilah tab di bagian bawah layar. Di iPad dan Mac, menu yang sama tersedia di sidebar kiri.
+Baik Anda menggunakan iPhone, iPad, atau mode jendela ringkas di Mac, semua fitur aplikasi dapat dijangkau dari bilah tab di bagian bawah layar. Di iPad dan Mac, menu yang sama tersedia di bilah samping kiri sehingga lebih banyak ruang layar tersisa untuk konten. Pengaturan yang cermat ini mengelompokkan setiap fitur ke dalam bagian dengan nama yang jelas, sehingga pengalaman tetap mudah digunakan, baik Anda menelusuri perpustakaan dengan 50 trek maupun 50.000 trek.
 
-- **Koneksi** — hubungkan layanan cloud storage seperti Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive, dan banyak lagi, ditambah komputer atau NAS Anda sendiri melalui SMB, WebDAV, atau DLNA.
-- **Perpustakaan Musik** — menampilkan setiap trek dalam perpustakaan Anda dengan rapi, dikelompokkan berdasarkan Artis, Album Artis, Album, Genre, Komposer, Lagu, dan Lagu yang Belum Diputar, ditambah bagian khusus untuk Terbaru, Favorit, dan Tandai Halaman.
-- **Daftar Putar** — kelola semua daftar putar Anda di satu tempat: buat, ganti nama, edit artwork, susun ulang lagu, aktifkan mode offline, impor M3U / M3U8 / CUE, ekspor ke M3U / CSV / TXT.
-- **File Lokal** — temukan dan kelola file yang diunduh, dengan kontrol penuh atas antrian transfer. Untuk membuka antrian transfer, ketuk ikon panah berputar di sudut kiri atas layar File Lokal.
-- **Pengaturan** — modifikasi pengaturan aplikasi, termasuk mesin audio dan codec, equalizer, sinkronisasi perpustakaan musik, transfer file, cache artwork album, widget Layar Utama, CarPlay, antarmuka pengguna, bahasa, kode sandi, dan backup & restore.
-- **Akses Cepat** — langsung ke trek dan file favorit dan yang baru diputar.
+- **Koneksi** — hubungkan layanan penyimpanan cloud seperti Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive, dan banyak lagi, ditambah komputer atau NAS Anda sendiri melalui SMB, WebDAV, atau DLNA.
+- **Perpustakaan** — menampilkan setiap trek di perpustakaan Anda dengan rapi, dikelompokkan berdasarkan Artis, Artis album, Album, Genre, Komposer, Lagu, dan Lagu yang belum diputar, ditambah bagian khusus untuk Terbaru, Favorit, dan Penanda. Anda dapat menambahkan lagu secara manual atau membiarkannya muncul secara otomatis melalui sinkronisasi online.
+- **Daftar Putar** — kelola semua daftar putar Anda di satu tempat: buat, ganti nama, edit sampul, ubah urutan lagu, aktifkan mode offline, impor file M3U / M3U8 / CUE, ekspor ke M3U / CSV / TXT, dan tambahkan lagu ke antrean pemutar.
+- **File lokal** — temukan dan kelola file yang diunduh, dengan kendali penuh atas antrean transfer. Untuk membuka antrean transfer, ketuk ikon panah berputar di sudut kiri atas layar File lokal. Layar File lokal dibagi menjadi File dalam aplikasi ini (direktori Dokumen aplikasi yang terisolasi) dan File di iPhone / iPad / Mac ini (folder lain di perangkat Anda, yang diakses melalui pemilih file sistem Apple).
+- **Pengaturan** — ubah pengaturan aplikasi, termasuk mesin audio dan codec, ekualiser, sinkronisasi perpustakaan musik, transfer file, cache sampul album, widget Layar Utama, CarPlay, antarmuka pengguna, bahasa, kode sandi, serta pencadangan dan pemulihan.
+- **Akses cepat** — langsung menuju trek dan file favorit serta yang baru diputar. Di Mac dan iPad, Akses cepat memiliki bagian tersendiri; di iPhone, Anda akan menemukannya di bagian atas layar File lokal, Koneksi, dan Perpustakaan.
 
-## Mini Player di iPhone
+## Pemutar Mini di iPhone
 
-Ketuk bilah mini player di bagian bawah layar iPhone untuk memperluasnya menjadi pemutar layar penuh, dan geser ke bawah untuk menutupnya lagi. Di iPad dan Mac, mini player berada di bagian atas jendela dan dapat disembunyikan saat Anda membuka pemutar layar penuh dari menu utama.
+Ketuk bilah pemutar mini di bagian bawah layar iPhone untuk memperluasnya menjadi pemutar layar penuh, dan geser ke bawah untuk menciutkannya lagi. Di iPad dan Mac, pemutar mini berada di bagian atas jendela dan dapat disembunyikan saat Anda membuka pemutar layar penuh dari menu utama. Pemutar mini menampilkan sampul, judul, artis, dan kontrol pemutaran dasar saat ini, sehingga Anda tidak perlu meninggalkan apa pun yang sedang Anda telusuri hanya untuk menjeda atau melewati trek.
 
-## Jendela Mini Player (Khusus Mac)
+## Jendela Pemutar Mini (Khusus Mac)
 
-Di macOS, Anda dapat mengecilkan Flacbox menjadi mini player kompak yang selalu berada di atas aplikasi lain.
+Di macOS, Anda dapat mengecilkan Flacbox menjadi pemutar mini ringkas yang selalu berada di atas dan mengambang di atas aplikasi lain, sangat cocok untuk menjaga trek yang sedang diputar tetap terlihat saat Anda bekerja.
 
-1. Pindahkan kursor ke tepi kanan bawah jendela Flacbox dan ubah ukurannya ke ukuran terkecil.
-2. Ketuk **tombol collapse** (panah ke bawah) untuk beralih ke jendela mini player.
-3. Untuk mempertahankannya di atas setiap aplikasi lain, pilih Jendela → Tampilkan Jendela Selalu di Atas dari bilah menu macOS.
+1. Pindahkan kursor ke tepi kanan bawah jendela Flacbox dan perkecil jendela ke ukuran terkecilnya.
+2. Ketuk **tombol ciutkan** (panah ke bawah) untuk beralih ke jendela pemutar mini.
+3. Agar tetap berada di atas semua aplikasi lain, pilih Jendela → Tampilkan Jendela Selalu di Atas dari bilah menu macOS.
 
-## Lebih Banyak Tindakan
+Ini sangat bagus untuk mendengarkan kuliah audio, podcast, atau buku audio sambil Anda membaca atau menulis: Flacbox tidak mengganggu, tetapi kontrol pemutaran selalu hanya berjarak satu klik.
 
-Hampir setiap item konten di layar memiliki tombol **Lebih banyak tindakan** (ikon tiga titik "⋯"). Ketuk untuk membuka menu konteks dengan setiap tindakan yang tersedia untuk item tersebut.
+## Tindakan lainnya
 
-## Toolbar Atas
+Hampir setiap item konten di layar memiliki tombol **Tindakan lainnya** (ikon tiga titik "⋯"). Ketuk tombol ini untuk membuka menu kontekstual dengan setiap tindakan yang tersedia untuk item tersebut: putar berikutnya, putar nanti, tambahkan ke perpustakaan atau daftar putar, edit tag, unduh, bagikan, ganti nama, pindahkan, dan sebagainya. Daftar yang panjang dapat digulir secara vertikal sehingga Anda dapat menjangkau tindakan yang jarang digunakan tanpa memenuhi antarmuka utama.
 
-Toolbar atas, yang terletak tepat di bawah bilah navigasi, menyediakan akses cepat ke tindakan paling umum per layar. Anda dapat menampilkan atau menyembunyikannya dengan gerakan geser ke bawah sederhana.
+## Bilah Alat Atas
 
-- **Cari** — mulai pencarian dalam layar saat ini.
-- **Lanjutkan Pemutaran** — Flacbox dapat memulihkan status pemutar audio untuk direktori, album, artis, atau daftar putar saat ini dari posisi yang terakhir disimpan.
-- **Putar Semua** — menambahkan setiap trek dari halaman saat ini ke antrian pemutar.
-- **Acak Semua** — menambahkan setiap trek dari halaman saat ini ke antrian pemutar, diacak.
+Bilah alat atas, yang terletak tepat di bawah bilah navigasi, menyediakan akses cepat ke tindakan paling umum di setiap layar. Anda dapat menampilkan atau menyembunyikannya dengan gerakan geser ke bawah yang sederhana.
+
+- **Cari** — mulai pencarian di layar saat ini (folder, daftar putar, album, artis, genre, perpustakaan, atau antrean).
+- **Lanjutkan pemutaran** — Flacbox dapat memulihkan status pemutar audio untuk direktori, album, artis, atau daftar putar saat ini dari posisi yang terakhir disimpan. Opsi ini hanya muncul jika Simpan antrean pemutaran diaktifkan di Pengaturan → Pemutar audio → Umum.
+- **Putar semua** — menambahkan setiap trek dari halaman saat ini ke antrean pemutar, dengan mempertahankan urutan pengurutan saat ini.
+- **Acak semua** — menambahkan setiap trek dari halaman saat ini ke antrean pemutar dalam urutan acak. Sangat cocok untuk menemukan kembali album lama atau katalog artis yang sangat besar.
 
 ## Menu Konteks
 
-Menu konteks menyediakan akses cepat ke opsi dan tindakan tambahan.
+Menu konteks menyediakan akses cepat ke opsi dan tindakan tambahan untuk interaksi yang mulus di semua perangkat.
 
 ### Menu Konteks di iOS / iPadOS
 
-Ketuk dan Tahan pada sel, mini player, atau pemutar kompak untuk memunculkan menu konteks. Anda dapat mengubah gaya presentasi menu konteks di Pengaturan → Personalisasi → Gaya Menu Konteks.
+Ketuk dan tahan sel, pemutar mini, atau pemutar ringkas untuk memunculkan menu konteks. Anda dapat mengubah gaya presentasi menu konteks di Pengaturan → Personalisasi → Gaya Menu Konteks.
 
 ### Menu Konteks di macOS
 
-Klik kanan pada sel, mini player, atau pemutar kompak untuk menampilkan menu konteks.
+Klik kanan pada sel, pemutar mini, atau pemutar ringkas untuk menampilkan menu konteks. Klik kanan juga berfungsi pada sampul album di pemutar layar penuh.
 
 ## Widget Layar Utama (iPhone & iPad)
 
-Flacbox mendukung widget Layar Utama dan Layar Kunci iOS.
+Flacbox mendukung widget Layar Utama dan Layar Kunci iOS sehingga Anda dapat melihat trek yang sedang diputar secara sekilas.
 
-1. Pastikan **Widget** diaktifkan di **Pengaturan → Widget → Aktifkan Widget**.
+1. Pastikan **Widget** diaktifkan di **Pengaturan → Widget → Aktifkan Widget** (pembaruan widget menggunakan sedikit energi, sehingga opsi ini nonaktif secara default).
 2. Tekan lama area kosong di **Layar Utama** atau **Layar Kunci** Anda.
 3. Ketuk tombol **+** di sudut atas dan cari **Flacbox**.
 4. Pilih ukuran widget dan ketuk **Tambahkan Widget**.
 
-Widget menampilkan artwork saat ini, judul trek, dan artis, dan memungkinkan Anda mengetuk langsung ke pemutar layar penuh. Widget juga berfungsi di **macOS** di Pusat Notifikasi.
+Widget menampilkan sampul, judul trek, dan artis saat ini, dan memungkinkan Anda mengetuk langsung ke pemutar layar penuh. Widget juga berfungsi di **macOS** pada Pusat Pemberitahuan.
 
 ## Apple CarPlay
 
-Flacbox sepenuhnya mendukung Apple CarPlay, dengan antarmuka yang disederhanakan yang dirancang untuk penggunaan aman di dalam mobil. Hubungkan iPhone Anda melalui kabel Lightning / USB-C atau CarPlay nirkabel, dan ikon Flacbox akan muncul di layar utama CarPlay. Antarmuka CarPlay mencakup tab khusus untuk Perpustakaan, Koneksi, File Lokal, dan Pengaturan.
+Flacbox sepenuhnya mendukung Apple CarPlay, dengan antarmuka ringkas yang dirancang untuk penggunaan yang aman di dalam mobil. Hubungkan iPhone Anda melalui kabel Lightning / USB-C atau CarPlay nirkabel, dan ikon Flacbox akan muncul di layar beranda CarPlay. Antarmuka CarPlay mencakup tab khusus untuk Perpustakaan, Koneksi, File lokal, dan Pengaturan, sehingga Anda memiliki kendali penuh atas seluruh koleksi musik Anda (cloud, offline, atau lokal) tanpa perlu mengambil ponsel.
 
-Anda dapat menyesuaikan tata letak CarPlay di Pengaturan → CarPlay.
+Anda dapat menyesuaikan tata letak CarPlay di Pengaturan → CarPlay: opsi pengurutan, penomoran halaman, skema warna, apakah sampul album ditampilkan, dan opsi untuk menjeda pemutaran secara otomatis begitu Anda terhubung ke CarPlay (berguna untuk menghindari suara keras yang tiba-tiba).
 
 ## Aksesibilitas
 
-Flacbox sepenuhnya dapat diakses dengan **VoiceOver**: setiap komponen memiliki label deskriptif dan petunjuk aksesibilitas yang masuk akal. Ketika VoiceOver aktif, aplikasi secara otomatis beralih ke **Mode Teks** — elemen dekoratif berat gambar disembunyikan dan hanya kontrol yang bermakna yang ditampilkan.
+Flacbox sepenuhnya dapat diakses dengan **VoiceOver**: setiap komponen memiliki label deskriptif dan petunjuk aksesibilitas yang masuk akal. Saat VoiceOver aktif, aplikasi secara otomatis beralih ke **Mode teks**: elemen dekoratif yang sarat gambar disembunyikan dan hanya kontrol yang bermakna yang ditampilkan, sehingga navigasi lebih cepat dan jelas bagi pengguna pembaca layar. Anda juga dapat mengaktifkan Mode teks secara manual di Pengaturan → Aksesibilitas → Mode teks.
 
-### Menyesuaikan Slider dengan VoiceOver
+### Menyesuaikan Penggeser dengan VoiceOver
 
-1. **Pilih slider** — geser kiri atau kanan sampai VoiceOver mengumumkannya.
-2. **Sesuaikan nilainya** — ketuk dua kali dan tahan slider, lalu seret ke atas atau ke bawah untuk mengubah nilai dengan cepat.
+1. **Pilih penggeser** — geser ke kiri atau kanan sampai VoiceOver mengumumkannya.
+2. **Sesuaikan nilainya** — ketuk dua kali dan tahan penggeser, lalu seret ke atas atau ke bawah untuk mengubah nilai dengan cepat. VoiceOver akan mengumumkan setiap nilai baru saat Anda menggesernya.
 
 ### Menyesuaikan Posisi Trek dalam Daftar Putar dengan VoiceOver
 
-1. Buka daftar putar dan ketuk tombol **Lebih**.
-2. Pilih **Ubah Urutan Lagu**. Daftar beralih ke mode pengeditan.
-3. Ketuk ikon indikator urutan di dekat judul trek untuk memberikan fokus.
-4. **Ketuk dua kali** indikator urutan. Pada ketukan kedua, jangan lepaskan jari — tahan sampai Anda mendengar suara yang menunjukkan sel siap dipindahkan.
-5. Anda sekarang dapat memindahkan sel ke posisi barunya.
+1. Buka daftar putar dan ketuk tombol **Lainnya**.
+2. Pilih **Ubah urutan lagu**. Daftar beralih ke mode pengeditan.
+3. Ketuk ikon indikator pengurutan di dekat judul trek untuk memberinya fokus.
+4. **Ketuk dua kali** indikator pengurutan. Pada ketukan kedua, jangan lepaskan jari Anda; tahan hingga Anda mendengar suara yang menandakan sel siap dipindahkan.
+5. Sekarang Anda dapat memindahkan sel ke posisi barunya.
+
+Komponen lainnya berfungsi seperti biasa, menggunakan pola VoiceOver bawaan sistem.

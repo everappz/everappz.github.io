@@ -28,7 +28,7 @@ Chcete-li začít svou cestu do světa lokální hudby na iPhonu a Macu, začně
 
 ## Krok 2: Přehrávání lokálních souborů umístěných na vašem zařízení
 
-Po instalaci aplikace otevřete obrazovku "Lokální soubory" a přejděte dolů do sekce "Soubory na tomto iPhonu". Odtud vyberte "Otevřít soubory...", pokud potřebujete vybrat několik zvukových souborů, nebo "Otevřít složku...", pokud chcete vybrat hudební složku. Aplikace prohledá obsah složky a všechny nalezené zvukové soubory budou vybrány.
+Po instalaci aplikace otevřete obrazovku "Místní soubory" a přejděte dolů do sekce "Soubory na tomto iPhonu". Odtud vyberte "Otevřít soubory...", pokud potřebujete vybrat několik zvukových souborů, nebo "Otevřít složku...", pokud chcete vybrat hudební složku. Aplikace prohledá obsah složky a všechny nalezené zvukové soubory budou vybrány.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -44,13 +44,13 @@ Alternativně, pokud jste zpočátku zvolili "Otevřít soubory...", vyberte sou
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Po klepnutí na "Otevřít" se zobrazí celoobrazovkový audio přehrávač a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace. Pokud dáváte přednost kopírování souborů do aplikace pokaždé, když je otevřete, přejděte do **Nastavení** - "Správce souborů" - "Kopírovat soubory při otevření" a vyberte "Vždy kopírovat soubory při otevření".
+Po klepnutí na "Otevřít" se zobrazí celoobrazovkový audio přehrávač a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace. Pokud dáváte přednost kopírování souborů do aplikace pokaždé, když je otevřete, přejděte do **Nastavení** - "Správce souborů" - "Při otevření externích souborů v této aplikaci" a vyberte "Vždy kopírovat soubory při otevírání".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## Krok 3: Přidání složky umístěné na vašem zařízení do Oblíbených pro rychlý přístup
 
-Proces můžete zjednodušit přidáním složky umístěné na vašem zařízení do oblíbených. Tímto způsobem nebudete muset opakovat výše uvedené kroky pokaždé, když budete chtít přehrávat hudbu. Chcete-li to provést, otevřete obrazovku "Lokální soubory" a přejděte do sekce "Rychlý přístup". Klepněte na **Oblíbené** pro přístup na obrazovku "Oblíbené soubory".
+Proces můžete zjednodušit přidáním složky umístěné na vašem zařízení do oblíbených. Tímto způsobem nebudete muset opakovat výše uvedené kroky pokaždé, když budete chtít přehrávat hudbu. Chcete-li to provést, otevřete obrazovku "Místní soubory" a přejděte do sekce "Rychlý přístup". Klepněte na **Oblíbené** pro přístup na obrazovku "Oblíbené soubory".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
@@ -74,15 +74,15 @@ Vaše složka bude přidána do "Oblíbených souborů", čímž získáte rychl
 
 Pokud chcete dělat více než jen přehrávat zvukové soubory umístěné na iPhonu nebo iPadu a raději je organizovat v rámci své hudební knihovny, postupujte podle těchto kroků:
 
-1. Otevřete obrazovku "Hudební knihovna".
+1. Otevřete obrazovku "Knihovna".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Klepněte na tlačítko se třemi tečkami v pravém horním rohu a vyberte "+ Přidat hudbu".
+2. Klepněte na tlačítko se třemi tečkami v pravém horním rohu a vyberte "+ Přidat soubory".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. Na další obrazovce vyberte položku nabídky "Lokální soubory".
+3. Na další obrazovce vyberte položku nabídky "Místní soubory".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
@@ -98,7 +98,7 @@ Pokud chcete dělat více než jen přehrávat zvukové soubory umístěné na i
 
 Chcete-li přidat lokální soubory umístěné na vašem zařízení do seznamu skladeb, postupujte podle těchto kroků:
 
-1. Otevřete obrazovku **Seznamy skladeb**.
+1. Otevřete obrazovku **Playlisty**.
 2. Klepněte na tlačítko více v pravém horním rohu.
 3. Z nabídky vyberte "+ Nový seznam skladeb".
 
@@ -108,7 +108,7 @@ Chcete-li přidat lokální soubory umístěné na vašem zařízení do seznamu
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. Na další obrazovce vyberte možnost "Lokální soubory".
+5. Na další obrazovce vyberte možnost "Místní soubory".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic přehrává MP3, WAV, AAC, M4A a další standardní formáty. Flacbox
 {{% /ls-details %}}
 
 {{% ls-details title="Kopírují tyto aplikace soubory do úložiště aplikace?" closed="true" %}}
-Ve výchozím nastavení se soubory přehrávají z jejich původního umístění bez kopírování. Chcete-li toto chování změnit, povolte "Vždy kopírovat soubory při otevření" v **Nastavení** > Správce souborů.
+Ve výchozím nastavení se soubory přehrávají z jejich původního umístění bez kopírování. Chcete-li toto chování změnit, povolte "Vždy kopírovat soubory při otevírání" v **Nastavení** > Správce souborů.
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu organizovat lokální hudbu podle interpreta a alba?" closed="true" %}}

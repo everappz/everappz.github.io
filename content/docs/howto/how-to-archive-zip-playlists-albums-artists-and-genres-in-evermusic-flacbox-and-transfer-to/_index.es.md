@@ -79,7 +79,7 @@ Al tocar el archivo M3U generado, puedes ver todas las pistas de la lista de rep
 2. Abre la app en el nuevo dispositivo y localiza el archivo en el directorio local.
 3. Toca el archivo para descomprimir su contenido.
 4. Navega a la sección **Listas de reproducción**:
-   - Toca **Más acciones** y selecciona **Importar lista de reproducción desde archivo**.
+   - Toca **Más acciones** y selecciona **Importar lista de reproducción**.
 
 ![Imagen](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
@@ -109,7 +109,7 @@ El archivo contiene todos los archivos de audio, un archivo de lista de reproduc
 {{% /ls-details %}}
 
 {{% ls-details title="Funciona el archivado con archivos en la nube?" closed="true" %}}
-Sí. La app descarga automáticamente todos los archivos almacenados en la nube antes de agregarlos al archivo. Puedes monitorear el progreso de descarga en la sección de transferencias de archivos.
+Sí. La app descarga automáticamente todos los archivos almacenados en la nube antes de añadirlos al archivo. Puedes monitorear el progreso de descarga en la sección de transferencias de archivos.
 {{% /ls-details %}}
 
 {{% ls-details title="Puedo archivar álbumes, artistas y géneros también?" closed="true" %}}

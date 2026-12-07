@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Kort fortalt:** Åbn **Indstillinger > Lydafspiller > Gapless-afspilning**, og sæt kontakten på **TIL**. Fra da af afspilles sange uden pause, klik eller tik imellem dem. Evermusic forbuffrer og afkoder det næste nummer, mens det aktuelle stadig spiller, og overdrager derefter mellem lydsamples på en sammenhængende buffer, så overgangen er helt problemfri. Det er ægte gapless-afspilning med sample-nøjagtighed, ikke crossfade.
+**Kort fortalt:** Åbn **Indstillinger > Lydafspiller > Afspilning uden pauser**, og sæt kontakten på **TIL**. Fra da af afspilles sange uden pause, klik eller tik imellem dem. Evermusic forbuffrer og afkoder det næste nummer, mens det aktuelle stadig spiller, og overdrager derefter mellem lydsamples på en sammenhængende buffer, så overgangen er helt problemfri. Det er ægte gapless-afspilning med sample-nøjagtighed, ikke crossfade.
 
 ## Hvad er gapless-afspilning?
 
@@ -31,8 +31,8 @@ Gapless-afspilning er **slået fra som standard**, så du slår det til én gang
 1. Åbn **Evermusic**.
 2. Gå til fanen **Indstillinger**.
 3. Tryk på **Lydafspiller**.
-4. Tryk på **Gapless-afspilning**.
-5. Sæt kontakten **Gapless-afspilning** på **TIL**.
+4. Tryk på **Afspilning uden pauser**.
+5. Sæt kontakten **Afspilning uden pauser** på **TIL**.
 
 Så er det gjort. Ændringen gemmes med det samme og gælder for alt, du afspiller herefter.
 
@@ -74,7 +74,7 @@ Resultatet er, at et livealbum, et beat-matchet DJ-sæt eller en konceptplade af
 ## Ofte stillede spørgsmål
 
 {{% ls-details title="Hvordan slår jeg gapless-afspilning til i Evermusic?" closed="true" %}}
-Åbn Evermusic, gå til Indstillinger > Lydafspiller > Gapless-afspilning, og sæt kontakten på TIL. Det er slået fra som standard. Når det er aktiveret, gælder det for alt, du afspiller, og bliver slået til, indtil du slår det fra.
+Åbn Evermusic, gå til Indstillinger > Lydafspiller > Afspilning uden pauser, og sæt kontakten på TIL. Det er slået fra som standard. Når det er aktiveret, gælder det for alt, du afspiller, og bliver slået til, indtil du slår det fra.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Evermusics gapless-afspilning ægte gapless eller bare crossfade?" closed="true" %}}
@@ -82,7 +82,7 @@ Det er ægte gapless-afspilning med sample-nøjagtighed. Evermusic afkoder og fo
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor hører jeg stadig et hul mellem nogle numre?" closed="true" %}}
-Sørg for, at gapless-afspilning er slået TIL under Indstillinger > Lydafspiller > Gapless-afspilning. Hvis der stadig er et hul, kan det være indbygget i selve optagelsen (nogle filer indeholder nogle få sekunders ægte stilhed i starten eller slutningen af et nummer). Gapless fjerner det hul, afspilleren normalt ville tilføje mellem numre; det kan ikke fjerne stilhed, der er en del af lydfilen.
+Sørg for, at gapless-afspilning er slået TIL under Indstillinger > Lydafspiller > Afspilning uden pauser. Hvis der stadig er et hul, kan det være indbygget i selve optagelsen (nogle filer indeholder nogle få sekunders ægte stilhed i starten eller slutningen af et nummer). Gapless fjerner det hul, afspilleren normalt ville tilføje mellem numre; det kan ikke fjerne stilhed, der er en del af lydfilen.
 {{% /ls-details %}}
 
 {{% ls-details title="Virker gapless-afspilning med FLAC og andre tabsfrie filer?" closed="true" %}}

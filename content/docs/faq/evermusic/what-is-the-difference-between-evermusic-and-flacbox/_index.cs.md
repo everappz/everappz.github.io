@@ -22,7 +22,7 @@ Evermusic a Flacbox jsou dva pokročilé hudební přehrávače od Everappz pro 
 | **Podporované formáty** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR a další | Vše, co přehrává Evermusic, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) a všechny formáty dekódovatelné přes FFmpeg (50+) |
 | **Tracker / MOD hudba** | Ne | Ano: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Skutečně bezešvé přehrávání** | Ano | Ne |
-| **Přehrávání s prolínáním** | Ano, nastavitelné 1 až 30 sekund | Ne |
+| **Plynulé prolínání skladeb** | Ano, nastavitelné 1 až 30 sekund | Ne |
 | **Prostorový zvuk** | Ano | Ne |
 | **Výška a tempo** | Algoritmy time-pitch (časová doména, spektrální, varispeed) | Nezávislá výška a tempo přes engine BASS |
 | **Audio efekty v reálném čase** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalizace hlasitosti | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalizace hlasitosti |

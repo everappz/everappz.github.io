@@ -70,13 +70,13 @@ Unduh salah satu aplikasi dari Mac App Store:
 
 {{< ls-app-details ids="1564384601, 1594027432" notes="false" >}}
 
-Buka **tab Playlist** di aplikasi.
+Buka **tab Daftar Putar** di aplikasi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Buka Playlist di Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Ketuk tombol **Tambah** dan pilih **Impor Playlist**.
+Ketuk tombol **Tambah** dan pilih **Impor daftar putar**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Impor playlist di Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}

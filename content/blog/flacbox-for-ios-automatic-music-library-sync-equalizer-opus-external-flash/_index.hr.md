@@ -24,10 +24,10 @@ authors:
 
 Više ne morate ručno osvježavati knjižnicu. Novi mehanizam sinkronizacije automatski skenira odabrane mape u oblaku i ažurira vašu glazbenu knjižnicu u stvarnom vremenu.
 
-- Omogućite putem: **Settings → Music Library → Automatic Sync**
-- Odaberite mape putem **Sync Folder → Change Settings**
-- Odaberite način sinkronizacije: samo Wi-Fi ili Wi-Fi + mobilni podaci
-- Omogućite **Background Sync** za automatska ažuriranja dok je player aktivan (povećava potrošnju baterije)
+- Omogućite putem: **Postavke → Biblioteka → Skeniranje pohrane u oblaku**
+- Odaberite mape putem **Mape u oblaku → Odabrati...**
+- Odaberite vrstu mreže: Wi-Fi ili Wi-Fi i mobilni podaci
+- Omogućite **Pozadinsko skeniranje** za automatska ažuriranja dok je player aktivan (povećava potrošnju baterije)
 
 Vaša glazbena kolekcija u oblaku ostaje ažurna bez ručne intervencije.
 
@@ -52,7 +52,7 @@ Reproducirajte glazbu izravno s SD ili microSD kartice spojene na vaš iPhone il
 - Koristite **Lightning na SD Card Camera Reader adapter**
 - Umetnite karticu i spojite na uređaj
 - Otvorite Flacbox -- automatski prepoznaje karticu
-- Pregledavajte i reproducirajte datoteke putem odjeljka **Services → PowerDrive**
+- Pregledavajte i reproducirajte datoteke putem odjeljka **Usluge → PowerDrive**
 
 Ovo je idealno za proširenje glazbene knjižnice bez korištenja pohrane uređaja.
 
@@ -77,7 +77,7 @@ Da. Spojite SD ili microSD karticu pomoću Lightning na SD Card Camera Reader ad
 {{% /ls-details %}}
 
 {{% ls-details title="Sinkronizira li se Flacbox automatski s pohranom u oblaku?" closed="true" %}}
-Da. Od verzije 1.6, Flacbox može automatski sinkronizirati vašu glazbenu knjižnicu iz mapa u oblaku. Omogućite automatsku sinkronizaciju u postavkama i odaberite mape koje želite pratiti.
+Da. Od verzije 1.6, Flacbox može automatski sinkronizirati vašu glazbenu knjižnicu iz mapa u oblaku. Omogućite Skeniranje pohrane u oblaku u Postavke → Biblioteka i odaberite mape koje želite pratiti.
 {{% /ls-details %}}
 
 {{% ls-details title="Je li ekvilajzer Flacboxa prilagodljiv?" closed="true" %}}

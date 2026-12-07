@@ -39,7 +39,7 @@ Aktivace a přizpůsobení ekvalizéru v našich aplikacích je velmi snadné:
 1. Otevřete obrazovku **Audio přehrávače** v Evermusic nebo Flacbox.  
 2. Klepněte na **ikonu ekvalizéru** v dolní části obrazovky.  
 3. Přepněte přepínač nahoře pro aktivaci ekvalizéru.  
-   (Alternativně přejděte na **Nastavení > Audio přehrávač > Audio ekvalizér**)
+   (Alternativně přejděte na **Nastavení > Audio přehrávač > Zvukový ekvalizér**)
 
 4. Vybírejte z nabídky možností předvoleb ve vyskakovací nabídce.
 

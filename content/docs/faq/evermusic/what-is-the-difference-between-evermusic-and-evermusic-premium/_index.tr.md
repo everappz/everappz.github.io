@@ -32,11 +32,11 @@ Uygulamanın ücretsiz sürümü, tüm kısıtlamaları kaldırmak ve Premium s�
 
  Ömür boyu satın almalar ve abonelikler, bu bilgileri senkronize etmek için iCloud kullanılarak iOS ve Mac arasında paylaşılır. iOS aygıtınızda Premium sürüm varsa, lütfen en son sürümün yüklü olduğundan ve iCloud'un etkin olduğundan emin olun. Uygulamayı iOS'ta başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Ayrıca uygulama Ayarlar'ında "Satın Almaları Geri Yükle" düğmesine basmayı deneyebilirsiniz. Ardından, Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve Mac'inizde iOS aygıtınızda kullandığınız aynı iCloud ve App Store hesabını kullandığınızdan emin olun. Uygulamanın satın alma bilgilerini iCloud'dan indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
+Ayrıca uygulama Ayarlar'ında "Satın Alımları Geri Yükle" düğmesine basmayı deneyebilirsiniz. Ardından, Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve Mac'inizde iOS aygıtınızda kullandığınız aynı iCloud ve App Store hesabını kullandığınızdan emin olun. Uygulamanın satın alma bilgilerini iCloud'dan indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
 
 ## Satın Almaları Geri Yükleme
 
-Satın almanızı yeni aygıtta geri yüklemek için yalnızca "Satın Almaları Geri Yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı göremiyorsanız, lütfen aygıtın satın almaları yapmak için kullanılan aynı iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
+Satın almanızı yeni aygıtta geri yüklemek için yalnızca "Satın Alımları Geri Yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı göremiyorsanız, lütfen aygıtın satın almaları yapmak için kullanılan aynı iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
 
 {{< figure
   src="/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/7.webp"
@@ -73,7 +73,7 @@ Mavi ile kırmızı arasındaki fark **App Store'da nasıl paketlendikleri**, he
 
 - **Mac uyumluluğu.** Mavi Evermusic Free Mac uygulaması Universal'dır ve **hem Apple Silicon hem de Intel Mac'leri** destekler. Kırmızı Evermusic Pro **yalnızca Apple Silicon'dur (M1 ve sonrası)** — Intel Mac'lere yüklenemez. Siz (veya Aile Paylaşımı grubunuzdaki herhangi biri) hâlâ bir Intel Mac kullanıyorsanız, Mac desteğinin kapsanması için mavi Evermusic Free + Premium'u seçin.
 - **Fiyat.** Evermusic Pro (kırmızı), Intel Mac derlemesini atladığından, App Store fiyatı mavi uygulamadaki eşdeğer Premium uygulama içi satın almadan **biraz daha düşüktür**.
-- **Gizlilik / analiz.** Evermusic Pro (kırmızı), **hiçbir kullanıcı tanılama verisi veya analizi hiçbir şekilde toplamaz** — analiz, derlemede tamamen devre dışı bırakılmıştır ve katılım seçeneği yoktur. Mavi Evermusic Free, standart analiz varsayılanlarını kullanır; bunları istediğiniz zaman **Ayarlar → Analiz ve Veri Toplama** altında kapatabilirsiniz.
+- **Gizlilik / analiz.** Evermusic Pro (kırmızı), **hiçbir kullanıcı tanılama verisi veya analizi hiçbir şekilde toplamaz** — analiz, derlemede tamamen devre dışı bırakılmıştır ve katılım seçeneği yoktur. Mavi Evermusic Free, standart analiz varsayılanlarını kullanır; bunları istediğiniz zaman **Ayarlar → Analitik ve Veri Toplama** altında kapatabilirsiniz.
 - **Uygulamalar arası satın alma.** Paket kimlikleri mavi ile kırmızı arasında farklıdır, bu nedenle mavi uygulamada etkinleştirilen bir Premium satın alma **kırmızı uygulamayı ücretsiz açmaz** ve tersi de geçerlidir. Satın alma senkronizasyonu **aynı renk içinde** çalışır — mavi iOS ↔ mavi Mac iCloud aracılığıyla veya kırmızı, desteklenen tüm aygıtlarında otomatik olarak.
 
 ### Hangisini seçmeliyim?

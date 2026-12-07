@@ -14,7 +14,7 @@ readingTime: 9
 
 Paylaşım ekranının ortasında büyük, yuvarlak bir düğme bulunur.
 
-- Etkin sunucularınızın tümünü aynı anda çevrimiçi getirmek için **Başlat**'a dokunun. Düğme önce **Başlatılıyor...**, paylaşım etkin olduğunda ise **Durdur** gösterir.
+- Etkin sunucularınızın tümünü aynı anda çevrimiçi getirmek için **Başlat**'a dokunun. Düğme önce **Başlatılıyor…**, paylaşım etkin olduğunda ise **Durdur** gösterir.
 - Her şeyi yeniden çevrimdışına almak için **Durdur**'a dokunun. Bağlı cihazların bağlantısı kesilir.
 
 Paylaşım çalışırken seçtiğiniz dosyalar, fotoğraflar ve müzik, aşağıdaki beş yöntemden birini kullanarak bağlanan, aynı ağdaki herhangi bir cihaz için erişilebilir olur.
@@ -23,7 +23,7 @@ Paylaşım çalışırken seçtiğiniz dosyalar, fotoğraflar ve müzik, aşağ�
 
 ## Ne paylaşacağınızı seçme
 
-Başlamadan önce, üç grubu açmak için **Ne Paylaşılır** başlığına dokunun. Bunların herhangi bir karışımını paylaşabilirsiniz; paylaşım başlamadan önce en az bir şey seçmeniz gerekir.
+Başlamadan önce, üç grubu açmak için **Ne Paylaşılacak** başlığına dokunun. Bunların herhangi bir karışımını paylaşabilirsiniz; paylaşım başlamadan önce en az bir şey seçmeniz gerekir.
 
 **Dosyalar ve Klasörler**
 
@@ -33,7 +33,7 @@ Başlamadan önce, üç grubu açmak için **Ne Paylaşılır** başlığına do
 
 **Fotoğraflar ve Videolar**
 
-- Tüm fotoğraf ve video kitaplığınızı paylaşmak için **Tüm Fotoğraf Kitaplığına erişime izin ver**i açın, ya da
+- Tüm fotoğraf ve video kitaplığınızı paylaşmak için **Tüm Fotoğraflar Kitaplığına erişime izin ver**'i açın, ya da
 - Yalnızca paylaşmak istediğiniz fotoğraf ve videoları elle seçmek için **Fotoğraf Ekle**'ye dokunun.
 
 **Müzik**

@@ -1,7 +1,7 @@
 ---
 title: "Evermusic"
 date: 2020-01-01
-description: "Evermusic — เครื่องเล่นเพลงคลาวด์และตัวจัดการไลบรารีที่ทรงพลังสำหรับ iPhone, iPad และ Mac สตรีมจาก Google Drive, Dropbox, iCloud, OneDrive, MEGA, Synology, pCloud, Plex, Jellyfin, Subsonic, Navidrome หรือ NAS ใดก็ได้ผ่าน SMB / WebDAV / FTP / SFTP แก้ไขแท็ก ID3 และ FLAC จัดระเบียบตามศิลปิน / อัลบั้ม / แนวเพลง เล่นออฟไลน์ ใช้อีควอไลเซอร์ 10 แบนด์ ครอสเฟด เกปเลส เสียงสเปเชียล ตั้งเวลานอน CarPlay, AirPlay 2, Google Cast, บุ๊คมาร์คเสียง, Last.fm scrobbling และวิดเจ็ตหน้าจอล็อค"
+description: "Evermusic — เครื่องเล่นเพลงคลาวด์และตัวจัดการไลบรารีที่ทรงพลังสำหรับ iPhone, iPad และ Mac สตรีมจาก Google Drive, Dropbox, iCloud, OneDrive, MEGA, Synology, pCloud, Plex, Jellyfin, Subsonic, Navidrome หรือ NAS ใดก็ได้ผ่าน SMB / WebDAV / FTP / SFTP แก้ไขแท็ก ID3 และ FLAC จัดระเบียบตามศิลปิน / อัลบั้ม / แนวเพลง เล่นออฟไลน์ ใช้อีควอไลเซอร์ 10 แบนด์ ครอสเฟด เกปเลส เสียงสเปเชียล ตั้งเวลานอน CarPlay, AirPlay 2, Google Cast, บุ๊กมาร์กเสียง, Last.fm scrobbling และวิดเจ็ตหน้าจอล็อค"
 keywords: [
   "Evermusic", "Evermusic Pro", "Evermusic iPhone", "Evermusic iPad", "Evermusic Mac",
   "เครื่องเล่นเพลงคลาวด์", "FLAC player iOS", "DSD player", "เสียงความละเอียดสูง iPhone",
@@ -12,7 +12,7 @@ keywords: [
   "NAS สตรีมเพลง", "SMB เครื่องเล่นเพลง iPhone", "WebDAV เครื่องเล่นเสียง",
   "FTP เครื่องเล่นเพลง iPhone", "SFTP เครื่องเล่นเพลง", "S3 เครื่องเล่นเพลง",
   "อีควอไลเซอร์ 10 แบนด์", "ครอสเฟดการเล่น", "เกปเลสการเล่น", "เสียงสเปเชียล",
-  "บุ๊คมาร์คหนังสือเสียง", "แอปเพลงออฟไลน์", "ไลบรารีเพลง iPhone", "โปรแกรมแก้ไขแท็ก ID3",
+  "บุ๊กมาร์กหนังสือเสียง", "แอปเพลงออฟไลน์", "ไลบรารีเพลง iPhone", "โปรแกรมแก้ไขแท็ก ID3",
   "นำเข้าเพลย์ลิสต์ M3U", "ส่งออกเพลย์ลิสต์ CSV TXT", "Apple CarPlay เครื่องเล่นเพลง",
   "AirPlay 2", "Google Cast Chromecast เพลง", "Last.fm scrobbling", "วิดเจ็ตหน้าจอล็อค"
 ]
@@ -33,7 +33,7 @@ Evermusic ให้คุณสร้างระบบสตรีมเพล�
 - **เซิร์ฟเวอร์ที่โฮสต์เองและไลบรารีมีเดีย:** Plex · Jellyfin · Emby · Subsonic (และทุกเซิร์ฟเวอร์ที่รองรับ Subsonic — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud (และ Owncloud ผ่าน shared API) · Synology Drive · QNAP
 - **NAS และโปรโตคอลแชร์ไฟล์:** SMB (SMB1, SMB2, Auto) · WebDAV (HTTP / HTTPS) · FTP / FTPS · SFTP (SSH File Transfer Protocol, รหัสผ่านหรือ public-key auth) · NFS · DLNA / UPnP (เล่นและดาวน์โหลด) รองรับ Apple Time Capsule, Synology, QNAP, WD My Cloud Home, Buffalo, Linux Samba / NFS / SSH host ใดก็ได้ หรือโฟลเดอร์แชร์บน Mac หรือ Windows PC
 - **Object storage ที่รองรับ S3:** AWS S3 · Backblaze B2 · Wasabi · Cloudflare R2 · MinIO · DigitalOcean Spaces · Linode Object Storage · IBM Cloud Object Storage · S3-API endpoint ใดก็ได้
-- **การค้นพบในเครือข่ายท้องถิ่น:** ส่วน อุปกรณ์ที่มีให้บริการ จะแสดงรายการอุปกรณ์ Bonjour / mDNS ทุกเครื่องใน Wi-Fi ของคุณโดยอัตโนมัติ — เซิร์ฟเวอร์ Plex, Jellyfin, Emby, Synology, QNAP, เราเตอร์ AirPort ที่มีไดรฟ์เชื่อมต่อ, Time Capsule — เพื่อให้คุณเชื่อมต่อได้ด้วยการแตะโดยไม่ต้องพิมพ์ IP
+- **การค้นพบในเครือข่ายท้องถิ่น:** ส่วน อุปกรณ์ที่พร้อมใช้งาน จะแสดงรายการอุปกรณ์ Bonjour / mDNS ทุกเครื่องใน Wi-Fi ของคุณโดยอัตโนมัติ — เซิร์ฟเวอร์ Plex, Jellyfin, Emby, Synology, QNAP, เราเตอร์ AirPort ที่มีไดรฟ์เชื่อมต่อ, Time Capsule — เพื่อให้คุณเชื่อมต่อได้ด้วยการแตะโดยไม่ต้องพิมพ์ IP
 - **อุปกรณ์และแหล่งภายนอก:** ไลบรารี iPod / Apple Music (เพลงที่ไม่มี DRM), ไฟล์ในแอป Files ของระบบ (แอปอื่นๆ, SSD ภายนอก, โฟลเดอร์ที่เมาต์), USB flash drive ผ่านเครื่องอ่านการ์ด Apple Certified และ iXpand Flash Drives, Wi-Fi Drive (ลากและวางในเบราว์เซอร์บนเดสก์ท็อป) และ iTunes / Finder File Sharing ผ่านสาย USB
 
 นั่นคือแหล่งที่มากกว่า 30 ประเภทในแอปเดียว เมื่อเพลงของคุณอยู่บนคลาวด์ คุณสามารถเล่นได้ทุกที่ทุกเวลา ด้วยไลบรารีเดียวกันบนทุกอุปกรณ์ ฟีเจอร์สำรองและกู้คืนข้อมูลช่วยให้คุณบันทึกภาพรวมของทั้งไลบรารีเป็นไฟล์เดียวและนำเข้าบน iPhone, iPad หรือ Mac เครื่องอื่นได้ในไม่กี่วินาที
@@ -60,7 +60,7 @@ Evermusic มีอีควอไลเซอร์เสียง 10 แบน
 
 ### เหมาะสำหรับหนังสือเสียง
 
-หากคุณฟังหนังสือเสียง พอดแคสต์ หรือการบรรยายที่บันทึกไว้ Evermusic เหมาะสมที่สุด คุณสามารถเพิ่มบุ๊คมาร์คหลายรายการต่อเพลง เล่นต่อจากตำแหน่งล่าสุดโดยอัตโนมัติ เปลี่ยนความเร็วการเล่นจาก 0.02× ถึง 3× (พร้อมโหมดตัวเลื่อนที่แม่นยำ), ตั้งตั้งเวลานอนด้วยช่วงเวลาที่กำหนดเอง และดูความคิดเห็น เนื้อเพลงที่ฝังไว้ และไฟล์ LRC บนหน้าจอเดียวกัน
+หากคุณฟังหนังสือเสียง พอดแคสต์ หรือการบรรยายที่บันทึกไว้ Evermusic เหมาะสมที่สุด คุณสามารถเพิ่มบุ๊กมาร์กหลายรายการต่อเพลง เล่นต่อจากตำแหน่งล่าสุดโดยอัตโนมัติ เปลี่ยนความเร็วการเล่นจาก 0.02× ถึง 3× (พร้อมโหมดตัวเลื่อนที่แม่นยำ), ตั้งตั้งเวลานอนด้วยช่วงเวลาที่กำหนดเอง และดูความคิดเห็น เนื้อเพลงที่ฝังไว้ และไฟล์ LRC บนหน้าจอเดียวกัน
 
 ### ใช้งานได้ทุกที่
 

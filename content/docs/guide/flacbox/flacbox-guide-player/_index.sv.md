@@ -36,16 +36,16 @@ Det täcker praktiskt taget alla moderna förstörande och förlustfria format s
 
 ## Uppspelningskontroller
 
-Längst ned på spelarskärmen hittar du knappar för Spela, Pausa, Nästa spår och Föregående spår. Det finns också valfria knappar som Nästa 30 sek och Föregående 30 sek som du kan aktivera i appinställningarna (praktiskt för ljudböcker). Du kan snabbspola framåt eller bakåt genom att hålla ned knapparna Nästa / Föregående. För att hoppa till en specifik del av ett spår, dra i uppspelningsreglaget.
+Längst ned på spelarskärmen hittar du knappar för Spela, Pausa, Nästa spår och Föregående spår. Det finns också valfria knappar som Hoppa framåt och Hoppa bakåt som du kan aktivera i appinställningarna (praktiskt för ljudböcker). Du kan snabbspola framåt eller bakåt genom att hålla ned knapparna Nästa / Föregående. För att hoppa till en specifik del av ett spår, dra i uppspelningsreglaget.
 
 ## Upprepa och blanda
 
 Tryck på upprepningsknappen för att cykla genom upprepningslägen:
 
-- **Upprepa alla** — loopar alla spår i din kö.
-- **Upprepa en** — upprepar bara det aktuella spåret.
-- **Upprepa stopp** — pausar när det aktuella spåret är slut.
-- **Upprepa ingen** — spelar kön en gång utan att upprepa.
+- **Upprepa: Alla** — loopar alla spår i din kö.
+- **Upprepa: En** — upprepar bara det aktuella spåret.
+- **Upprepa: Stoppa** — pausar när det aktuella spåret är slut.
+- **Upprepa: Avaktiverad** — spelar kön en gång utan att upprepa.
 
 Använd knappen **Blanda** för att randomisera ordningen på spår i kön.
 
@@ -63,7 +63,7 @@ För AirPlay, leta efter **AirPlay**-knappen längst ned på spelaren. Tryck på
 
 ## Audioequalizer
 
-Flacbox inkluderar en **10-bands equalizer** med iPod-liknande förinställningar. Tryck på Equalizer i volymvyn och aktivera den sedan i det övre högra hörnet. Du kan använda förinställningar som Acoustic och Bass Booster, eller justera varje frekvensbands med reglage. Gör dina egna förinställningar, spara dem under valfritt namn och öka den totala volymen med förförstärkaren. Vi har mer detaljerade instruktioner om hur du använder equalizern [här](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox inkluderar en **10-bands equalizer** med iPod-liknande förinställningar. Tryck på Ljudequalizer i volymvyn och aktivera den sedan i det övre högra hörnet. Du kan använda förinställningar som Acoustic och Bass Booster, eller justera varje frekvensbands med reglage. Gör dina egna förinställningar, spara dem under valfritt namn och öka den totala volymen med förförstärkaren. Vi har mer detaljerade instruktioner om hur du använder equalizern [här](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox ljudspelarequalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -74,8 +74,8 @@ Flacbox inkluderar en **10-bands equalizer** med iPod-liknande förinställninga
 För vissa spelarstiler finns det ett dedikerat verktygsfält längst upp i helskärmsspelaren. Det här verktygsfältet innehåller tre användbara knappar:
 
 - **Sök** — hitta snabbt ett specifikt spår i din spelarkö.
-- **Uppspelningshastighet** — justera uppspelningshastigheten från 0,02× till 3,00×. Perfekt för ljudböcker, poddar och föreläsningar. Tryck på Normal för att återgå till standardhastighet.
-- **Ljudbokmärken** — skapa flera bokmärken per spår. Vi har fullständiga instruktioner om hur du använder bokmärken [här](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Hastighet** — justera uppspelningshastigheten från 0,02× till 3,00×. Perfekt för ljudböcker, poddar och föreläsningar. Tryck på Normal för att återgå till standardhastighet.
+- **Bokmärken** — skapa flera bokmärken per spår. Vi har fullständiga instruktioner om hur du använder bokmärken [här](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Spelarkö
 
@@ -90,10 +90,10 @@ För att se din spelarkö, tryck på köknappen till höger om den aktuella låt
 För att visa spårkommentarer och inbyggda texter, samt LRC-filer, följ dessa steg:
 
 1. Öppna **Inställningar**.
-2. Gå till **Ljudspelaren**.
+2. Gå till **Ljudspelare**.
 3. Välj **Personalisering**.
-4. Tryck på **Knappar på huvudskärmen**.
-5. Aktivera **Kommentarer**.
+4. Tryck på **Åtgärder på huvudskärmen**.
+5. Aktivera **Låttext**.
 
 Tryck sedan på köknappen längst ned på skärmen flera gånger för att växla från omslags- / kövyn till kommentarsvyn. På skärmen Kommentarer, rulla åt höger för att växla mellan **Kommentarer**, **Inbyggda texter** och **LRC-filen**. Fullständiga instruktioner finns [här](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -105,18 +105,18 @@ Tryck sedan på köknappen längst ned på skärmen flera gånger för att växl
 
 Varje låt i ljudspelarens kö har en meny med fler åtgärder, nåbar genom att trycka på tre-punktsknappen nära låttiteln.
 
-- **Spela härnäst** — lägger till låten överst i spelarkön.
+- **Spela nästa** — lägger till låten överst i spelarkön.
 - **Lägg till i spellista** — inkluderar låten i en spellista, med möjlighet att skapa en ny.
 - **Lägg till i favoriter** — markerar låten som en favorit för snabb åtkomst.
-- **Ladda ner** — sparar låten till lokala filer och visas på fliken **Lokala filer** och i avsnittet **Offlinemusik**.
+- **Ladda ner** — sparar låten till lokala filer och visas på fliken **Lokala filer** och i avsnittet **Filer i den här appen**.
 - **Redigera ljudtaggar** — öppnar den inbyggda ljudtaggredigeraren för att fixa saknad metadata och ändrar låten på din lagring.
 - **Visa i mapp** — avslöjar mappen där ljudfilen är lagrad.
 - **Visa i Finder** — för filer importerade från din Mac avslöjar detta mappen där ljudfilen finns på din Mac.
 - **Öppna i** — exporterar ljudfilen till en annan app.
 - **Ta bort från kö** — tar bort den valda låten från ljudspelarens kö.
-- **Ta bort från molntjänst** — tar bort låten från både musikbiblioteket och molnlagringen. **Den här åtgärden är oåterkallelig.**
+- **Ta bort från molnlagring** — tar bort låten från både musikbiblioteket och molnlagringen. **Den här åtgärden är oåterkallelig.**
 - **Ta bort från lokala filer** — tar bort låten från både musikbiblioteket och lokal lagring. **Den här åtgärden är oåterkallelig.**
-- **Ta bort från musikbibliotek** — tar bort låten från ditt musikbibliotek, medan filen bevaras på lagringen.
+- **Ta bort från biblioteket** — tar bort låten från ditt musikbibliotek, medan filen bevaras på lagringen.
 
 Samma alternativ är tillgängliga för det nu spelande objektet i ljudspelarens kö, som du kan komma åt genom att trycka på ikonen **Fler åtgärder** nära spårtiteln.
 
@@ -128,14 +128,14 @@ Samma alternativ är tillgängliga för det nu spelande objektet i ljudspelarens
 
 Tryck på knappen **Fler åtgärder** "..." på vänster sida av den nu spelande låttiteln för att se ytterligare åtgärder.
 
-- **Fortsätt uppspelning** — återuppta från där du slutade, inklusive kö och medieposition. Särskilt användbart för ljudböcker. Aktiveras i appinställningarna.
+- **Fortsätt uppspelningen** — återuppta från där du slutade, inklusive kö och medieposition. Särskilt användbart för ljudböcker. Aktiveras i appinställningarna.
 - **Sök** — hitta snabbt ett specifikt spår i din ljudspelarkö.
 - **Bokmärken** — visa din lista med skapade ljudbokmärken.
-- **Kommentarer** — visa spårkommentarer och inbyggda texter, samt LRC-filer. Fullständiga instruktioner [här](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Låttext** — visa spårkommentarer och inbyggda texter, samt LRC-filer. Fullständiga instruktioner [här](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Hastighet** — justera uppspelningshastigheten efter dina önskemål.
 - **Senaste** — öppna en lista med nyligen spelade låtar.
 - **Favoriter** — se din samling med favoritmarkerade låtar.
-- **Audioequalizer** — aktivera audioequalizern.
+- **Ljudequalizer** — aktivera ljudequalizern.
 - **Sovtimer** — ange en timer för att stoppa uppspelningen efter ett angivet intervall. Bra för de stunder när du vill somna till din musik.
 - **Spara kö som spellista** — spara den aktuella ljudspelarens kö som en ny spellista.
 - **Ta bort kö** — rensa din spelarkö och stoppa uppspelningen.
@@ -156,7 +156,7 @@ Så här skapar du ett nytt bokmärke:
 - Öppna spelarskärmen.
 - Tryck på knappen **Bokmärken** i verktygsfältet för spelarläge.
 - Välj **Lägg till bokmärke**.
-- Välj bokmärkestid och tryck på **Färdig** i det övre högra hörnet.
+- Välj bokmärkestid och tryck på **Klar** i det övre högra hörnet.
 
 Redigering av bokmärken för det aktuella spåret är enkelt: tryck på Redigera i det övre högra hörnet för att gå in i redigeringsläge. I det här läget kan du ordna om bokmärken, ta bort dem, justera bokmärkestid och ändra bokmärkestitlar. Mer detaljerade instruktioner om ljudbokmärken finns [här](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
@@ -170,7 +170,7 @@ På spelarskärmen, tryck på tre punkter för att komma åt Senaste och Favorit
 
 ## Apple CarPlay (iPhone)
 
-Anslut din iPhone till din bil via USB eller trådlös Apple CarPlay och Flacbox visas på din CarPlay-hemskärm, redo att spela musik säkert under körning. CarPlay-gränssnittet inkluderar dedikerade flikar för Bibliotek, Anslutningar, Lokala filer och Inställningar, med uppspelningskontroller, blanda, upprepa, köhantering och audioequalizern — allt tillgängligt utan att plocka upp telefonen. Konfigurera CarPlay-upplevelsen ytterligare i Inställningar → CarPlay — sorteringsalternativ, sidnumrering, menyikoners gradientfärg, om bilder laddas och ett alternativ för att pausa uppspelning automatiskt när CarPlay ansluts.
+Anslut din iPhone till din bil via USB eller trådlös Apple CarPlay och Flacbox visas på din CarPlay-hemskärm, redo att spela musik säkert under körning. CarPlay-gränssnittet inkluderar dedikerade flikar för Bibliotek, Anslutningar, Lokala filer och Inställningar, med uppspelningskontroller, blanda, upprepa, köhantering och audioequalizern — allt tillgängligt utan att plocka upp telefonen. Konfigurera CarPlay-upplevelsen ytterligare i Inställningar → CarPlay — sorteringsalternativ, sidnumrering, färgschema, om bilder laddas och ett alternativ för att pausa uppspelning automatiskt när CarPlay ansluts.
 
 [Läs den fullständiga CarPlay-guiden](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -198,23 +198,24 @@ För att komma åt inställningar, tryck på Fler-knappen på spelarskärmen och
 
 Dessa inställningar täcker de grundläggande aspekterna av ljudspelaren, inklusive uppspelningskön, ljudutgången och sparandet av spelarens tillstånd.
 
-- **Upprepningsläge** — välj hur ljudspelaren beter sig när ett spår är klart:
-  - **Upprepa alla** — spelar om alla spår i din kö.
-  - **Upprepa en** — upprepar bara det aktuella spåret.
-  - **Upprepa stopp** — pausar uppspelning när det aktuella spåret är slut.
-  - **Upprepa ingen** — låter kön spela igenom utan att upprepa.
-- **Blandningsläge** — randomisera ordningen på spår i din kö. Du kan stänga av **Blandning** eller slå på **Blandning**.
-- **Ljudkodek** — välj den ljudmotor som används för uppspelning:
-  - **Systemkodek + FFmpeg** — prioriterar systemets ljudkodek där det är möjligt, vilket förbättrar kompatibilitet och stabilitet. Tonhöjdskorrigering och justering av samplingsfrekvensen för ljudutgången kan vara begränsade i det här läget.
-  - **FFmpeg** — tvingar FFmpeg-kodeken för alla ljudfiler, vilket låter dig justera tonhöjdskorrigering och samplingsfrekvensen för ljudutgången.
-- **Samplingsfrekvens för ljudutgång** — justera samplingsfrekvensen för ljudutgången för att optimera ljudkvaliteten, särskilt användbart med en extern DAC. Tillgängliga värden: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** och **96 kHz**.
+- **Upprepa** — välj hur ljudspelaren beter sig när ett spår är klart:
+  - **Alla** — spelar om alla spår i din kö.
+  - **En** — upprepar bara det aktuella spåret.
+  - **Stoppa** — pausar uppspelning när det aktuella spåret är slut.
+  - **Avaktiverad** — låter kön spela igenom utan att upprepa.
+- **Blanda** — randomisera ordningen på spår i din kö. Slå på (**Aktiverad**) eller av (**Avaktiverad**) reglaget.
+- **Uppspelningsmotor** — välj den ljudmotor som används för uppspelning:
+  - **Standard** — använder systemets inbyggda avkodare (AVPlayer) med hårdvaruacceleration och lägre batteriförbrukning. Tonhöjdskorrigering och justering av samplingsfrekvensen för ljudutgången är inte tillgängliga med den här motorn.
+  - **Universell** — använder FFmpeg för att stödja ett brett utbud av medieformat, vilket låter dig justera tonhöjdskorrigering och samplingsfrekvensen för ljudutgången.
+  - **Ljudeffekter** — använder BASS™-motorn och lägger till ljudeffekter, digital signalbehandling, tonhöjdskorrigering och avancerade uppspelningsinställningar.
+- **Ljudutgångens samplingsfrekvens** — justera samplingsfrekvensen för ljudutgången för att optimera ljudkvaliteten, särskilt användbart med en extern DAC. Tillgängliga värden: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** och **384 kHz**.
 - **Antal kanaler för ljudutgång** — för flerkanals ljudsystem med en extern DAC, ange antal kanaler: **Mono, Stereo, Center / Vänster / Höger, Center / Vänster / Höger / Surround, ITU BS.775-1, 5.1 Surround** och **SDDS**.
 - **Önskad IO-buffertduration för ljudutgång** — konfigurera in- / utbuffertdurationen för ljuduppspelning. Ett typiskt värde för att minimera latens vid uppspelning av högupplöst ljud är runt **5 millisekunder (0,005 sekunder)**. Den acceptabla buffertstorleken beror på din hårdvaru- och mjukvarumiljö, så testa olika durationer på din målenheten och välj den som bäst balanserar låg latens och störningsfri uppspelning.
 - **Ljudutgångsläge (endast iOS)** — konfigurera blandat ljudutgångsläge så att ljud från Flacbox blandas med andra applikationer. Detaljerade instruktioner finns [här](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Spara uppspelningsposition** — säkerställer att applikationen sparar och återställer uppspelningspositionen för låtar i ditt musikbibliotek.
-- **Spara ljudspelartillstånd** — bevarar ditt ljudspelartillstånd innan du stänger appen. För att fortsätta uppspelning, tryck på **Fortsätt uppspelning** längst upp i valfri mapp, album, artist eller genre när du öppnar appen igen. Du kan också återställa uppspelning för enskilda filer genom att trycka på det specifika spåret.
+- **Spara uppspelningskö** — sparar din uppspelningskö innan du stänger appen. För att fortsätta uppspelning, tryck på **Fortsätt uppspelningen** längst upp i valfri mapp, album, artist eller genre när du öppnar appen igen. Du kan också återställa uppspelning för enskilda filer genom att trycka på det specifika spåret.
 
-När du har aktiverat både **Spara uppspelningsposition** och **Spara ljudspelartillstånd**, öppna valfri mapp, album, artist eller genre och du ser en knapp **Fortsätt uppspelning** längst upp på skärmen tillsammans med det senast sparade spåret och positionen. Tryck på den för att återuppta precis där du slutade.
+När du har aktiverat både **Spara uppspelningsposition** och **Spara uppspelningskö**, öppna valfri mapp, album, artist eller genre och du ser en knapp **Fortsätt uppspelningen** längst upp på skärmen tillsammans med det senast sparade spåret och positionen. Tryck på den för att återuppta precis där du slutade.
 
 ### Personalisering
 
@@ -223,9 +224,9 @@ Personalisering låter dig anpassa utseendet på ljudspelarskärmen, ändra till
 - **Stil för ljudspelarskärmen** — konfigurera placeringen av element på ljudspelarskärmen.
 - **Rullningsstil för albumomslag** — konfigurera den föredragna rullningsstilen för albumomslag.
 - **Ytterligare element** — aktivera extra element på ljudspelarskärmen. **Ljudformatinfo** visar det nu spelande spårets ljudinfo ovanför omslaget; **Ljudvolymreglage** visar reglaget för ljudutgång under uppspelningskontrollerna.
-- **Åtgärder på huvudskärmen** — konfigurera vilka knappar som ska synas på den primära ljudspelarskärmen som standard: **Upprepnings- och blandningsläge, Nästa och föregående låt, Hoppa tid, Sovtimer, Google Chromecast, AirPlay och Bluetooth, Audioequalizer, Sök, Bokmärken, Hastighet, Lägg till bokmärke, Lägg till i favoriter, Kommentarer** och mer.
-- **Uppspelningskontroller på låsskärmen** — välj vilka kontroller som visas på låsskärmen. Möjliga värden: **Hoppa tid, Lägg till bokmärke, Lägg till i favoriter**.
-- **Hoppa-tid-knappar** — välj tidsintervallet för knapparna **Hoppa tid**.
+- **Åtgärder på huvudskärmen** — konfigurera vilka knappar som ska synas på den primära ljudspelarskärmen som standard: **Upprepnings- och blandningsläge, Nästa spår, Föregående spår, Hoppa bakåt, Hoppa framåt, Sovtimer, Google Chromecast, AirPlay och Bluetooth, Ljudequalizer, Sök, Bokmärken, Låttext, Hastighet, Lägg till bokmärke, Lägg till i favoriter** och mer.
+- **Uppspelningskontroller på låsskärmen** — välj vilka kontroller som visas på låsskärmen. Möjliga värden: **Hoppa bakåt, Hoppa framåt, Lägg till bokmärke, Lägg till i favoriter**.
+- **Hoppa framåt** / **Hoppa bakåt** — välj tidsintervallet för varje hoppknapp.
 
 ### Filladdning
 
@@ -248,7 +249,7 @@ Justera uppspelningshastigheten för ljudspelaren från **0,02× till 3,00×**. 
 
 ### Tonhöjdskorrigering
 
-Ändra inställningar för tonhöjdskorrigering med de fördefinierade värdena. Du kan också växla mellan fördefinierade värden och precist läge genom att trycka på knappen i det övre högra hörnet. Tonhöjdskorrigering är tillgänglig i FFmpeg-kodekvärdet, med ett intervall från **-1000 till +1000**.
+Ändra inställningar för tonhöjdskorrigering med de fördefinierade värdena. Du kan också växla mellan fördefinierade värden och precist läge genom att trycka på knappen i det övre högra hörnet. Tonhöjdskorrigering är tillgänglig med uppspelningsmotorerna **Universell** och **Ljudeffekter**, med ett intervall från **-1000 till +1000**.
 
 ### Uppspelningscache
 

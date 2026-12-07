@@ -117,7 +117,7 @@ Ya. Buka **Pengaturan → Editor tag audio → Opsi penyimpanan tag** dan aktifk
 • **ID3v2.4 aktif** (default) — standar modern dengan dukungan UTF-8 penuh, bingkai multi-nilai, dan metadata yang lebih kaya. Ideal untuk pemutar desktop saat ini, manajer musik, dan sebagian besar stereo mobil modern.<br>
 • **ID3v2.4 nonaktif** — menyimpan tag dalam format **ID3v2.3** yang lebih didukung secara luas. Gunakan ini jika perangkat lama, head unit mobil, atau perangkat lunak DJ menampilkan tag kosong setelah pengeditan.<br><br>
 
-Halaman pengaturan yang sama menampilkan opsi **Tag duplikat**, yang menulis metadata umum ke dalam kedua bagian ID3 dari sebuah file untuk kompatibilitas maksimal dengan pemutar lama.<br><br>
+Halaman pengaturan yang sama menampilkan opsi **Duplikatkan tag**, yang menulis metadata umum ke dalam kedua bagian ID3 dari sebuah file untuk kompatibilitas maksimal dengan pemutar lama.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah Evertag memperbaiki karakter yang rusak atau korup dalam tag audio (Sirilik, Cina, Jepang, dll.)?" closed="true" %}}
@@ -125,7 +125,7 @@ Ya. Evertag menyertakan **normalisator encoding** bawaan yang mengonversi teks y
 
 Untuk menggunakannya:<br>
 1. Buka file di editor tag.<br>
-2. Ketuk tombol **Normalisasi encoding** di bawah karya seni.<br>
+2. Ketuk tombol **Normalisasi pengodean** di bawah karya seni.<br>
 3. Simpan file.<br><br>
 
 Jika Anda tidak melihat tombolnya, aktifkan di **Pengaturan → Editor tag audio → Tombol di layar utama**. Perbaikan encoding sangat berguna untuk perpustakaan yang awalnya diberi tag di Windows di mana pembaca tag default ke ANSI / CP-1251 / Shift-JIS alih-alih UTF-8.<br><br>
@@ -140,7 +140,7 @@ Anda juga dapat menghubungkan NAS pribadi, Apple Time Capsule, atau komputer apa
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menambahkan akun cloud baru?" closed="true" %}}
-Buka tab **Koneksi** → ketuk **Hubungkan ke penyimpanan cloud** → pilih penyedia dari daftar (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, atau Baidu Pan) → masuk di halaman resmi penyedia → ketuk **Selesai**.<br><br>
+Buka tab **File** → ketuk **Hubungkan penyimpanan cloud** → pilih penyedia dari daftar (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, atau Baidu Pan) → masuk di halaman resmi penyedia → ketuk **Selesai**.<br><br>
 
 Jika koneksi gagal, periksa ulang koneksi internet dan kredensial Anda, dan pastikan autentikasi dua faktor disiapkan dengan benar untuk layanan tersebut. Di versi **Premium** Anda dapat menambahkan jumlah akun yang tidak terbatas dan menyematkan folder yang bersarang dalam ke daftar **Akses Cepat** di bagian atas layar Koneksi untuk penjelajahan satu ketuk.<br><br>
 {{% /ls-details %}}
@@ -160,11 +160,11 @@ Anda dapat mengontrol perilaku penyimpanan di bawah **Pengaturan → Editor tag 
 {{% ls-details title="Bisakah saya menggunakan Evertag dengan NAS seperti Synology, QNAP, Asustor, atau Apple Time Capsule?" closed="true" %}}
 Ya. Hubungkan NAS apa pun menggunakan **SMB** atau **WebDAV** — keduanya adalah protokol yang didukung oleh setiap vendor NAS utama (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) secara default.<br><br>
 
-• **SMB** — ketuk **Hubungkan ke penyimpanan cloud → SMB**, masukkan `smb://alamat-ip-nas/nama-folder-bersama`, pilih versi protokol (Auto / SMB1 / SMB2), masukkan login + kata sandi, ketuk **Selesai**. Tutorial lengkap: [Stream musik dari Mac atau PC melalui SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — ketuk **Hubungkan penyimpanan cloud → SMB**, masukkan `smb://alamat-ip-nas/nama-folder-bersama`, pilih versi protokol (Versi otomatis / SMB1 / SMB2), masukkan login + kata sandi, ketuk **Selesai**. Tutorial lengkap: [Stream musik dari Mac atau PC melalui SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — alur yang sama, tetapi masukkan `http://nama-server` atau `https://nama-server` untuk SSL. Tutorial lengkap: [Hubungkan penyimpanan NAS melalui WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — didukung sebagai integrasi kelas satu (terpisah dari WebDAV generik). Tutorial lengkap: [Hubungkan NAS Synology dan dengarkan musik di iPhone atau Mac Anda](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Perangkat yang menyiarkan di jaringan lokal juga muncul secara otomatis di bagian **Perangkat yang Tersedia** pada layar Koneksi.<br><br>
+Perangkat yang menyiarkan di jaringan lokal juga muncul secara otomatis di bawah **Perangkat yang tersedia** di bagian **Jaringan lokal** pada tab File.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara memperbarui metadata file secara otomatis di layanan cloud setelah mengedit?" closed="true" %}}
@@ -182,7 +182,7 @@ Pertama, periksa apakah preferensi **Perbarui file online** Anda tidak disetel k
 
 Hal lain yang perlu diverifikasi:<br>
 • Anda memiliki **izin tulis** untuk folder cloud. Beberapa mount WebDAV / SMB bersama / hanya-baca akan menerima pengunggahan secara diam-diam tetapi membuangnya.<br>
-• Penyedia cloud belum mengeluarkan Anda secara diam-diam — buka akun dan autentikasi ulang dari **Koneksi → … → Pengaturan**.<br>
+• Penyedia cloud belum mengeluarkan Anda secara diam-diam — buka akun dan autentikasi ulang dari **File → … → Pengaturan**.<br>
 • Klien desktop atau web layanan cloud mungkin masih menyinkronkan versi lama. Tunggu sebentar dan segarkan.<br>
 • Jika Anda menggunakan **iCloud Drive**, file mungkin masih diunggah dari perangkat lain. Buka file di aplikasi File iOS dan konfirmasi indikator sinkronisasi sudah tidak berputar.<br><br>
 
@@ -190,40 +190,40 @@ Masih macet? Gunakan **Pengaturan → Kirim Umpan Balik** dengan format file, la
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengunduh file dari penyimpanan cloud?" closed="true" %}}
-Anda memerlukan setidaknya satu akun cloud terhubung terlebih dahulu — buka layar **Koneksi** dan tambahkan penyedia.<br><br>
+Anda memerlukan setidaknya satu akun cloud terhubung terlebih dahulu — buka tab **File** dan tambahkan penyedia.<br><br>
 
 Untuk mengunduh file atau folder:<br>
 1. Buka layanan penyimpanan cloud yang terhubung.<br>
 2. Navigasi ke folder yang ingin Anda unduh.<br>
-3. Ketuk tombol **Lebih banyak tindakan** (`…`) di kanan atas dan pilih **Pilih**.<br>
+3. Ketuk tombol **Tindakan lainnya** (`…`) di kanan atas dan pilih **Pilih**.<br>
 4. Centang file atau folder yang Anda butuhkan, lalu ketuk **Unduh**.<br><br>
 
-Unduhan mendarat di folder **File Lokal → Unduh** dan muncul di **antrean transfer** — buka dari ikon panah berputar di kiri atas layar File Lokal. Anda dapat mengubah tujuan default dari **Pengaturan → Manajer file → Simpan file yang diunduh ke** dan mengalihkan transfer latar belakang dari layar yang sama.<br><br>
+Unduhan mendarat di folder **File → Unduhan** dan muncul di **antrean transfer** — buka dari **Pengaturan → Pengelola file → Tugas transfer file**, atau dari tombol **Transfer file** yang muncul di bilah navigasi saat transfer sedang berjalan. Anda dapat mengubah tujuan default dari **Pengaturan → Pengelola file → Simpan file yang diunduh ke** dan mengalihkan transfer latar belakang dari layar yang sama.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengelola file di penyimpanan jaringan?" closed="true" %}}
 Buka folder cloud, ketuk tombol **…** di kanan atas dan pilih **Pilih** untuk memasuki mode seleksi. Kotak centang muncul di sebelah setiap file dan folder sehingga Anda dapat memilih satu atau banyak item.<br><br>
 
 Tindakan yang tersedia pada seleksi:<br>
-• **Mengedit tag audio** — buka satu atau beberapa file di [editor tag](/docs/guide/evertag/evertag-guide-tag-editor/) (mode massal untuk multi-pilih).<br>
-• **Unduh** — salin file atau folder ke bagian **File Lokal**.<br>
+• **Edit tag audio** — buka satu atau beberapa file di [editor tag](/docs/guide/evertag/evertag-guide-tag-editor/) (mode massal untuk multi-pilih).<br>
+• **Unduh** — salin file atau folder ke bagian **File dalam aplikasi ini**.<br>
 • **Pindah** — pindahkan item ke folder lain di dalam akun cloud yang sama.<br>
 • **Ganti nama** — ganti nama file atau folder di server jarak jauh.<br>
 • **Hapus** — hapus permanen file atau folder dari cloud (tidak dapat dipulihkan).<br>
 • **Urutkan** — urutkan ulang berdasarkan nama, ukuran, atau tanggal diedit.<br>
 • **Grid / Daftar** — beralih antara tampilan tabel dan thumbnail.<br><br>
 
-Jika tidak ada ruang untuk setiap tindakan, toolbar menampilkan tombol overflow **Lebih banyak tindakan** — ketuk untuk melihat daftar lengkap.<br><br>
+Jika tidak ada ruang untuk setiap tindakan, toolbar menampilkan tombol overflow **Tindakan lainnya** — ketuk untuk melihat daftar lengkap.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengedit metadata untuk file musik yang tersimpan secara lokal di iPhone atau iPad?" closed="true" %}}
-Buka **File Lokal** dan gulir ke bagian **File di iPhone ini** (atau iPad / Mac).<br><br>
+Buka tab **File** dan gulir ke bagian **File di iPhone ini** (atau iPad / Mac).<br><br>
 
 • Pilih **Buka file…** untuk memilih satu atau lebih file audio di mana saja di perangkat, atau **Buka folder…** untuk memilih seluruh folder.<br>
 • Konfirmasi dengan **Buka** — file ditambahkan ke editor segera, **diedit di tempat**, dan tidak pernah disalin ke Evertag.<br><br>
 
 **Akses cepat ke folder perangkat.** Lewati picker setiap saat dengan menambahkan folder ke bagian:<br>
-1. Buka **File Lokal**.<br>
+1. Buka tab **File**.<br>
 2. Gulir ke **File di perangkat ini** dan ketuk **Hubungkan folder**.<br>
 3. Pilih folder musik dan ketuk **Buka**.<br><br>
 
@@ -233,11 +233,11 @@ Folder muncul di daftar **File di iPhone ini** dengan akses baca/tulis — ideal
 {{% ls-details title="Bagaimana cara mentransfer musik ke Evertag dari komputer saya?" closed="true" %}}
 Anda dapat menghubungkan komputer atau NAS menggunakan **SMB**, **WebDAV**, **Wi-Fi Drive**, atau **Finder File Sharing** (iTunes File Sharing di macOS yang lebih lama).<br><br>
 
-**SMB** — ketuk **Hubungkan ke penyimpanan cloud → SMB**, masukkan `smb://alamat-ip-komputer/nama-folder-bersama`, atur kredensial, ketuk **Selesai**. Tutorial lengkap: [Transfer file dari komputer ke iPhone menggunakan SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — ketuk **Hubungkan penyimpanan cloud → SMB**, masukkan `smb://alamat-ip-komputer/nama-folder-bersama`, atur kredensial, ketuk **Selesai**. Tutorial lengkap: [Transfer file dari komputer ke iPhone menggunakan SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — alur yang sama dengan `http://nama-server` (atau `https://` untuk SSL). Tutorial lengkap: [Hubungkan penyimpanan NAS melalui WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — sepenuhnya nirkabel. Buka **Koneksi → Komputer → Hubungkan melalui Wi-Fi** dan mulai server, lalu buka URL yang ditampilkan di browser komputer Anda dan **seret dan lepas** file ke halaman. Kedua perangkat perlu berbagi jaringan Wi-Fi yang sama. Tutorial lengkap: [Transfer file secara nirkabel menggunakan Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — sepenuhnya nirkabel. Buka **File → Komputer → Hubungkan menggunakan Wi-Fi** dan mulai server, lalu buka URL yang ditampilkan di browser komputer Anda dan **seret dan lepas** file ke halaman. Kedua perangkat perlu berbagi jaringan Wi-Fi yang sama. Tutorial lengkap: [Transfer file secara nirkabel menggunakan Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (atau iTunes File Sharing di macOS / Windows yang lebih lama) — colokkan iPhone/iPad Anda ke komputer dengan kabel, buka **Finder → perangkat Anda → File → Evertag**, dan seret file ke folder bersama. Tutorial lengkap: [Putar file iTunes lokal di iPhone saya](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -249,13 +249,13 @@ Fitur yang memang membutuhkan internet ditandai dengan jelas: pencarian otomatis
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengedit beberapa file sekaligus (mode massal)?" closed="true" %}}
-Gunakan **mode massal** untuk menerapkan perubahan metadata yang sama ke banyak trek sekaligus. Ada dua cara untuk memulainya:<br><br>
+Gunakan **mode batch** untuk menerapkan perubahan metadata yang sama ke banyak trek sekaligus. Ada dua cara untuk memulainya:<br><br>
 
 **Dari manajer file**<br>
 1. Buka folder yang berisi file.<br>
-2. Ketuk tombol **Lebih banyak tindakan** (`…`) → **Pilih**.<br>
+2. Ketuk tombol **Tindakan lainnya** (`…`) → **Pilih**.<br>
 3. Centang file yang ingin Anda edit.<br>
-4. Ketuk **Mengedit tag audio**.<br><br>
+4. Ketuk **Edit tag audio**.<br><br>
 
 **Dari editor tag**<br>
 1. Buka file mana saja dari folder.<br>
@@ -266,7 +266,7 @@ Buat perubahan Anda sekali dan ketuk **Simpan** — nilai baru ditulis ke setiap
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengubah sampul album di beberapa lagu sekaligus?" closed="true" %}}
-Aktifkan **mode massal** (lihat di atas), ketuk **ikon kamera** di karusel karya seni, dan pilih gambar baru — karya seni yang sama ditulis ke setiap file yang dipilih dalam satu penyimpanan.<br><br>
+Aktifkan **mode batch** (lihat di atas), ketuk **ikon kamera** di karusel karya seni, dan pilih gambar baru — karya seni yang sama ditulis ke setiap file yang dipilih dalam satu penyimpanan.<br><br>
 
 Anda dapat mengambil sampul baru dari:<br>
 • **Perpustakaan Foto** — berguna untuk sampul yang sudah Anda simpan atau pindai.<br>
@@ -325,10 +325,10 @@ Untuk jawaban layanan mandiri, periksa [Panduan Pengguna](/docs/guide/evertag/),
 Menghapus aplikasi dari iOS, iPadOS, atau macOS menghapus **semua** file yang dibuat Evertag, termasuk lagu yang diunduh, thumbnail yang di-cache, sampul album, pengaturan, kode sandi, dan token autentikasi untuk akun cloud yang terhubung.<br><br>
 
 Jika Anda lebih suka menyimpan aplikasi tetapi membebaskan ruang tanpa menghapus instalan:<br>
-• **Pengaturan → Manajer file → Thumbnail untuk file → Hapus semua** — menghapus thumbnail yang di-cache.<br>
-• **Pengaturan → Manajer file → Hapus file sementara** — menghapus folder cache.<br>
-• Buka **File Lokal → Unduhan** dan hapus file atau folder individual yang tidak Anda butuhkan lagi.<br>
-• Putuskan koneksi akun cloud dari layar **Koneksi** untuk menghapus token autentikasi mereka.<br><br>
+• **Pengaturan → Pengelola file → Penyimpanan thumbnail → Hapus semua** — menghapus thumbnail yang di-cache.<br>
+• **Pengaturan → Pengelola file → File sementara → Hapus semua** — menghapus folder cache.<br>
+• Buka **File → Unduhan** dan hapus file atau folder individual yang tidak Anda butuhkan lagi.<br>
+• Putuskan koneksi akun cloud dari tab **File** untuk menghapus token autentikasi mereka.<br><br>
 
 File sisi cloud tidak pernah dihapus dengan menghapus instalan Evertag — file tersebut tetap di server penyedia cloud dan dapat dikunjungi kembali dari klien web mana pun.<br><br>
 {{% /ls-details %}}

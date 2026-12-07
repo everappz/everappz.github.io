@@ -33,7 +33,7 @@ The Files tab is split into clear sections that appear in this order on your scr
 - **Files in This Application** — what lives in Evervideo's sandboxed Documents folder.
 - **Files on This iPhone / iPad / Mac** — videos elsewhere on your device, surfaced through the system file picker.
 - **Cloud Storage** — every cloud account, NAS, and media server you have connected.
-- **Available Devices** — Bonjour / mDNS auto-discovered servers and drives on your local network.
+- **Local Network** — **Available Devices** lists Bonjour / mDNS auto-discovered servers and drives on your local network.
 
 In the top-right corner of the Files screen is a Transfers button (a spinning-arrows icon). Tap it to open the Transfers Queue where you monitor every download and upload across all of your sources.
 
@@ -51,7 +51,7 @@ The Cloud Storage section of the Files tab is where every connected account, NAS
 
 - Open the **Files** tab.
 - Scroll to the **Cloud Storage** section.
-- Tap **Connect to cloud storage** from the menu.
+- Tap **Connect a cloud storage** from the menu.
 - Choose a cloud storage service from the list.
 - Enter your credentials on the official authorization page provided by the cloud provider, then tap **Done**.
 
@@ -63,7 +63,7 @@ If you encounter any issues, check your internet connection and your login / pas
 
 ## Supported Cloud Storage Services, Media Servers, and Protocols
 
-Evervideo supports an exceptionally wide range of sources for your videos. Everything below works from a single Connect to cloud storage flow.
+Evervideo supports an exceptionally wide range of sources for your videos. Everything below works from a single Connect a cloud storage flow.
 
 **Personal cloud storage:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -75,9 +75,9 @@ Evervideo supports an exceptionally wide range of sources for your videos. Every
 
 **S3-compatible object storage:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, and any other S3-API endpoint.
 
-**On-device libraries:** the Photos library (all videos, screen recordings, photo albums) and the Music app library (Albums, Genres, Playlists) — both surface inside the Media Library so you don't have to copy anything.
+**On-device libraries:** the Photos library (all videos, screen recordings, photo albums) and the iTunes library (Albums, Genres, Playlists) — both surface inside the Library so you don't have to copy anything.
 
-**Local-network discovery:** the Available Devices section auto-lists every Bonjour / mDNS service on your Wi-Fi network — Plex, Jellyfin, Emby servers, Synology, QNAP, AirPort routers with attached drives, Apple Time Capsule — so you can tap to connect without typing an IP address.
+**Local-network discovery:** Available Devices in the Local Network section auto-lists every Bonjour / mDNS service on your Wi-Fi network — Plex, Jellyfin, Emby servers, Synology, QNAP, AirPort routers with attached drives, Apple Time Capsule — so you can tap to connect without typing an IP address.
 
 Each connection uses the official SDK or open protocol of the service, with OAuth-based authorization where supported. You can connect multiple accounts of the same service (for example, two Google Drive accounts, or both a Plex and a Jellyfin server) and browse them side-by-side in the Cloud Storage section.
 
@@ -111,7 +111,7 @@ You can connect your computer, personal NAS, or other network device using the S
 
 ### Connect to a Computer Using SMB
 
-- Tap **Connect to cloud storage → SMB**.
+- Tap **Connect a cloud storage → SMB**.
 - Enter the computer's IP address and shared folder name using the format `smb://computer-ip-address/shared-folder-name`.
 - Choose the protocol version: **Auto**, **SMB1**, or **SMB2**.
 - Enter your login and password (if required).
@@ -131,23 +131,23 @@ Share a media library located on your Windows PC or NAS using the DLNA / UPnP pr
 
 ### Connect Using FTP, FTPS, or SFTP
 
-Evervideo also supports the classic file-transfer protocols. To connect a server over FTP or FTPS, tap Connect to cloud storage → FTP, enter the host URL in the form `ftp://server-name` (or `ftps://server-name` for an encrypted connection), provide your login and password, then tap Done. For SFTP (SSH File Transfer Protocol), choose SFTP instead and supply either a password or an SSH key pair.
+Evervideo also supports the classic file-transfer protocols. To connect a server over FTP or FTPS, tap Connect a cloud storage → FTP, enter the host URL in the form `ftp://server-name` (or `ftps://server-name` for an encrypted connection), provide your login and password, then tap Done. For SFTP (SSH File Transfer Protocol), choose SFTP instead and supply either a password or an SSH key pair.
 
 ### Connect to an NFS Share
 
-Evervideo includes NFS (Network File System) support — handy for Linux hosts, BSD servers, and NAS devices that prefer to expose video libraries over NFS instead of SMB. Pick NFS in the Connect to cloud storage menu, enter the server address and exported path, and tap Done.
+Evervideo includes NFS (Network File System) support — handy for Linux hosts, BSD servers, and NAS devices that prefer to expose video libraries over NFS instead of SMB. Pick NFS in the Connect a cloud storage menu, enter the server address and exported path, and tap Done.
 
 ## Connect a Plex Media Server
 
-Evervideo can connect directly to a Plex Media Server and browse your Movies, TV Shows, and Home Videos libraries. Tap Connect to cloud storage → Plex, sign in with your Plex account, pick a server, and the library appears alongside your cloud services. Plex servers on the same local network are also discovered automatically in the Available Devices section.
+Evervideo can connect directly to a Plex Media Server and browse your Movies, TV Shows, and Home Videos libraries. Tap Connect a cloud storage → Plex, sign in with your Plex account, pick a server, and the library appears alongside your cloud services. Plex servers on the same local network are also discovered automatically under Local Network → Available Devices.
 
 ## Connect a Jellyfin or Emby Server
 
-Both Jellyfin (open-source) and Emby (commercial) media servers work natively in Evervideo. Tap Connect to cloud storage → Jellyfin or Emby, enter your server URL (typically something like `http://server-ip:8096`) and credentials, and your library is ready to stream.
+Both Jellyfin (open-source) and Emby (commercial) media servers work natively in Evervideo. Tap Connect a cloud storage → Jellyfin or Emby, enter your server URL (typically something like `http://server-ip:8096`) and credentials, and your library is ready to stream.
 
 ## Connect a Subsonic or Navidrome Server
 
-Evervideo speaks the Subsonic API, which means it works with Subsonic itself, Navidrome, and every other Subsonic-compatible server — including Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), and Ampache. Tap Connect to cloud storage → Subsonic, enter the server URL and credentials, and the library appears in the Cloud Storage section.
+Evervideo speaks the Subsonic API, which means it works with Subsonic itself, Navidrome, and every other Subsonic-compatible server — including Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), and Ampache. Tap Connect a cloud storage → Subsonic, enter the server URL and credentials, and the library appears in the Cloud Storage section.
 
 ## Connect an RTSP Stream (IP Cameras, Live TV, IPTV)
 
@@ -155,13 +155,13 @@ Evervideo has native RTSP support, so you can point it at any RTSP source — se
 
 ## Connect to S3-Compatible Object Storage
 
-For self-hosters and power users using cloud object storage, Evervideo includes an S3-compatible connector. Tap Connect to cloud storage → S3 storage, then enter the endpoint URL, region, access key, secret key, and bucket name. This works with AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, and any other S3-API endpoint.
+For self-hosters and power users using cloud object storage, Evervideo includes an S3-compatible connector. Tap Connect a cloud storage → S3 storage, then enter the endpoint URL, region, access key, secret key, and bucket name. This works with AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, and any other S3-API endpoint.
 
 ## Available Devices
 
 This section displays every device on your local network that you can connect to from Evervideo via Bonjour / mDNS discovery — Plex, Jellyfin, Emby servers, Synology, QNAP, AirPort routers with attached drives, Apple Time Capsule, and so on. To establish a connection:
 
-- Scroll to the Available Devices section in the Files tab.
+- Scroll to the Local Network section in the Files tab and tap Available Devices.
 - Tap the device you want to connect to.
 - If needed, enter your login details to complete the connection.
 
@@ -179,7 +179,7 @@ Wi-Fi Drive lets you transfer files wirelessly from your computer to your iOS de
 
 ### Enable Wi-Fi Drive
 
-- In the Files tab, scroll to Cloud Storage → Connect via Wi-Fi to open the Wi-Fi Drive main screen.
+- In the Files tab, scroll to Computer → Connect Using Wi-Fi to open the Wi-Fi Drive main screen.
 - (Optional) Set a username and password for the embedded web server.
 - Tap Start Wi-Fi Drive.
 
@@ -199,7 +199,7 @@ iTunes File Sharing (now Finder File Sharing on macOS Catalina and later) lets y
 
 ## Connect a USB Flash Drive or SD Card
 
-Plug a USB drive or SD card into your iPhone, iPad, or Mac via the Lightning-to-USB / USB-C adapter or card reader. Open Files → Files on This iPhone → Open Folder, navigate to the drive, and pick a video file or folder. Evervideo plays files directly from the drive without copying them to internal storage — handy for very large 4K libraries.
+Plug a USB drive or SD card into your iPhone, iPad, or Mac via the Lightning-to-USB / USB-C adapter or card reader. Open Files → Files on This iPhone → Open the Folders…, navigate to the drive, and pick a video file or folder. Evervideo plays files directly from the drive without copying them to internal storage — handy for very large 4K libraries.
 
 ## Folder Browsing in Connected Storages
 
@@ -237,8 +237,8 @@ The Documents folder is the root of everything inside Files in This Application.
 
 This section shows videos located on your device but in different applications. You can import them into Evervideo using the system file picker:
 
-- Tap Open Files… to select specific files.
-- Tap Open Folder… to select a whole folder.
+- Tap Open the Files… to select specific files.
+- Tap Open the Folders… to select a whole folder.
 
 You can also use Connect a Folder to create a link to a folder on your device with read / write access — perfect for working with a folder on iCloud Drive or an attached USB drive without copying anything.
 
@@ -278,7 +278,7 @@ When you open a folder, tap the **"..."** button in the top-right corner for the
 
 ## Selection Mode
 
-Tap **"..."** in the top-right corner and choose **Select** to enter selection mode. Checkboxes appear next to every file and folder. Tap to select one or several items, then perform batch actions: Play Next, Play Later, Add to Media Library, Add to a Playlist, Copy, Upload, Move, Rename, or Delete.
+Tap **"..."** in the top-right corner and choose **Select** to enter selection mode. Checkboxes appear next to every file and folder. Tap to select one or several items, then perform batch actions: Play Next, Play Later, Add to Library, Add to Playlist, Copy, Upload, Move, Rename, or Delete.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Selection Mode in the File Manager" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -292,9 +292,8 @@ Tap the **"..."** icon near a file's title to reveal its actions menu:
 
 - **Play Next** — insert the file at the top of the player queue.
 - **Play Later** — append the file to the bottom of the player queue.
-- **Add to Media Library** — incorporate the file into your media library, organized by Album and Genre.
-- **Add to a Playlist** — add the file to an existing playlist or create a new one.
-- **Edit Tags** — open the built-in tag editor to modify metadata. For online files, the file is temporarily downloaded, edited, and then re-uploaded after you confirm.
+- **Add to Library** — incorporate the file into your media library, organized by Album and Genre.
+- **Add to Playlist** — add the file to an existing playlist or create a new one.
 - **Add to Favorites** — add the file to your favorites list for quick access.
 - **Download** — download the file or folder to your device for offline use.
 - **Rename** — rename the file directly on the remote storage.
@@ -309,7 +308,7 @@ For each folder in your cloud storage, you have many actions available by tappin
 
 - **Play All** — replace the current player queue with every video in the folder.
 - **Play Next / Play Later** — add the entire folder to the queue.
-- **Add to Media Library** — incorporate the folder's content into your media library.
+- **Add to Library** — incorporate the folder's content into your media library.
 - **Add to Playlist** — add the entire folder to a playlist.
 - **Add to Favorites** — add the folder to your favorites.
 - **Enable Offline Mode** — beyond a simple download, this continuously monitors the folder for new files and auto-downloads them as they appear online.
@@ -326,7 +325,7 @@ In the top-right corner of the Files tab is a **Transfers** button (a spinning-a
   {{< ls-card title="" subtitle="Evervideo File Transfers Queue" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-You can pause, resume, retry failed transfers, rearrange items to prioritize specific downloads, or cancel them individually. You can also adjust the transfer queue speed (maximum parallel tasks), network type (Wi-Fi only or Wi-Fi + Cellular), and background transfers in Settings → File Manager.
+You can pause, resume, retry failed transfers, rearrange items to prioritize specific downloads, or cancel them individually. You can also adjust the transfer queue speed (maximum parallel tasks), network type (Wi-Fi only or Wi-Fi & Cellular Data), and background transfers in Settings → File Manager.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Actions on the File Transfers Queue" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -338,12 +337,6 @@ Offline mode is a handy feature that lets you watch your favorite videos even wh
 
 When you add new files to the remote server, they're also automatically downloaded — so your offline collection stays current without you doing anything. To manually re-sync, tap the three dots in the top-right corner of an offline folder and select Synchronize.
 
-You can adjust the synchronization timeout in Settings → File Manager → Synchronized Offline Folders → Time Interval.
+You can adjust the synchronization timeout in Settings → File Manager → Offline Folders Synchronization Interval.
 
 Detailed instructions are available [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalization
-
-In Settings → Personalization you can configure how the Files tab is presented:
-
-- **Files Screen Style** — Plain Menu (shows the folder list directly) or Grouped Menu (groups content by category — Quick Access, Special Folders, Cloud Storage, etc.).

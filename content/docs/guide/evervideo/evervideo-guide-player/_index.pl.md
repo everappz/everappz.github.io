@@ -2,7 +2,7 @@
 title: "Odtwarzacz multimediów"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Dowiedz się, jak korzystać z odtwarzacza multimediów Evervideo na iPhone, iPad i Mac. Obraz w obrazie, sprzętowo przyspieszane dekodowanie H.264 / HEVC, korektory audio i wideo, napisy główne i drugorzędne, wybór ścieżek audio i wideo, skalowanie i obrót wideo, prędkość odtwarzania, timer uśpienia, AirPlay 2, Google Chromecast, strumienie RTSP i kompaktowy odtwarzacz zawsze na ekranie."
+description: "Dowiedz się, jak korzystać z odtwarzacza multimediów Evervideo na iPhone, iPad i Mac. Obraz w obrazie, sprzętowo przyspieszane dekodowanie H.264 / HEVC, korektory audio i wideo, napisy osadzone i zewnętrzne, wybór ścieżek audio i wideo, skalowanie i obrót wideo, prędkość odtwarzania, timer uśpienia, AirPlay 2, Google Chromecast, strumienie RTSP i kompaktowy odtwarzacz zawsze na ekranie."
 keywords: [
   "poradnik odtwarzacza Evervideo", "ustawienia odtwarzacza wideo", "korektor Evervideo",
   "obraz w obrazie iPhone", "wideo PiP iPad", "wideo PiP Mac",
@@ -54,12 +54,12 @@ Na dole ekranu odtwarzacza zobaczysz przyciski Odtwórz, Pauza, Następny i Popr
 
 Dotknij przycisku powtarzania, aby przechodzić między trybami:
 
-- **Powtarzaj wszystkie** — zapętla każde wideo w kolejce.
-- **Powtarzaj jedno** — powtarza tylko bieżące wideo.
-- **Zatrzymaj po zakończeniu** — wstrzymuje, gdy bieżące wideo się kończy.
-- **Nie powtarzaj** — odtwarza kolejkę raz bez powtarzania.
+- **Powtarzaj: Wszystko** — zapętla każde wideo w kolejce.
+- **Powtarzaj: Jeden** — powtarza tylko bieżące wideo.
+- **Powtarzaj: Zatrzymaj** — odtwarzanie zatrzymuje się po zakończeniu kolejki.
+- **Powtarzaj: Dezaktywowane** — żadne wideo w kolejce nie jest powtarzane.
 
-Użyj przycisku **Losuj**, aby losowo zmienić kolejność filmów w kolejce.
+Użyj przycisku **Losowo**, aby losowo zmienić kolejność filmów w kolejce.
 
 ## Obraz w obrazie (PiP)
 
@@ -89,26 +89,26 @@ Evervideo może bezpośrednio odtwarzać źródła RTSP — kamery IP, kamery wi
 
 ## Wybór ścieżki audio
 
-W przypadku filmów z wieloma ścieżkami audio (komentarz, alternatywny dubbing, ścieżka reżysera) dotknij przycisku Więcej akcji na odtwarzaczu i wybierz Ścieżka audio — następnie wybierz żądaną ścieżkę. Jest to niezbędne dla filmów obcojęzycznych, plików BDMV / MKV z wieloma dubbingami i materiałów instruktażowych ze ścieżkami komentarzy.
+W przypadku filmów z wieloma ścieżkami audio (komentarz, alternatywny dubbing, ścieżka reżysera) dotknij przycisku Ustawienia audio i wideo na odtwarzaczu, otwórz kartę Audio i wybierz Ścieżka audio — następnie wybierz żądaną ścieżkę. Jest to niezbędne dla filmów obcojęzycznych, plików BDMV / MKV z wieloma dubbingami i materiałów instruktażowych ze ścieżkami komentarzy.
 
 ## Wybór ścieżki wideo
 
-Niektóre pliki wideo zawierają wiele strumieni wideo (Blu-ray wielokątowe, alternatywne wersje). Wybierz Ścieżka wideo z menu Więcej akcji, aby przełączać się między nimi podczas odtwarzania.
+Niektóre pliki wideo zawierają wiele strumieni wideo (Blu-ray wielokątowe, alternatywne wersje). Wybierz Ścieżka wideo w Ustawienia audio i wideo → Wideo, aby przełączać się między nimi podczas odtwarzania.
 
 ## Napisy — wewnętrzne i zewnętrzne
 
 Evervideo daje precyzyjną kontrolę nad napisami:
 
 - **Ścieżka napisów** — wybierz spośród ścieżek osadzonych w pliku.
-- **Zewnętrzne pliki napisów** — załaduj pliki `.srt`, `.vtt`, `.ass` lub `.ssa` z urządzenia, iCloud Drive lub dowolnej podłączonej usługi w chmurze.
+- **Plik napisów** — załaduj pliki `.srt`, `.vtt`, `.ass` lub `.ssa` z urządzenia, iCloud Drive lub dowolnej podłączonej usługi w chmurze.
 - **Renderowanie Libass** — zaawansowane stylizacje ASS / SSA (czcionki, kolory, pozycje, efekty karaoke) są renderowane poprawnie dzięki dołączonej bibliotece libass.
-- **Wybór czcionki** — wybierz niestandardową czcionkę dla głównych napisów i osobną czcionkę dla drugorzędnych. Dostępne są dołączone czcionki oraz każda czcionka zainstalowana na urządzeniu.
+- **Rozmiar czcionki napisów** — wybierz rozmiar czcionki używanej do wyświetlania napisów.
 
-Wszystko to możesz skonfigurować w Ustawienia → Napisy przed odtwarzaniem lub użyć Więcej akcji → Napisy z odtwarzacza, aby zmienić w locie.
+Wszystko to możesz skonfigurować w Ustawienia → Odtwarzacz multimedialny → Napisy przed odtwarzaniem lub użyć Ustawienia audio i wideo → Napisy z odtwarzacza, aby zmienić w locie.
 
-## Korektor audio
+## Korektor dźwięku
 
-Evervideo zawiera pełny korektor audio do dostrojenia ścieżek dźwiękowych wideo dla słuchawek, głośników lub systemu hi-fi. Dotknij ikony korektora na głośności (lub akcji Korektor audio w menu Więcej akcji odtwarzacza), włącz korektor przełącznikiem w prawym górnym rogu i wybierz preset lub przeciągnij suwaki pasm, aby zbudować własny preset. Niestandardowe presety można eksportować i importować, aby udostępniać je między urządzeniami lub tworzyć kopie zapasowe.
+Evervideo zawiera pełny korektor audio do dostrojenia ścieżek dźwiękowych wideo dla słuchawek, głośników lub systemu hi-fi. Dotknij ikony korektora na głośności (lub Ustawienia audio i wideo → Audio → Korektor dźwięku), włącz korektor przełącznikiem w prawym górnym rogu i wybierz preset lub przeciągnij suwaki pasm, aby zbudować własny preset. Niestandardowe presety można eksportować i importować, aby udostępniać je między urządzeniami lub tworzyć kopie zapasowe.
 
 ## Korektor wideo
 
@@ -122,22 +122,22 @@ Do dostrajania obrazu Evervideo udostępnia dedykowany korektor wideo — regulu
 
 Wybierz sposób wypełniania ekranu przez wideo:
 
-- **Dopasuj** — zachowaj oryginalny współczynnik proporcji; czarne paski tam, gdzie potrzeba.
-- **Wypełnij** — wypełnij cały ekran, przycinając wideo w razie potrzeby.
-- **Rozciągnij** — rozciągnij wideo, aby wypełnić ekran, zniekształcając w razie potrzeby.
-- **Oryginalny** — zachowaj natywną rozdzielczość 1:1.
+- **Dopasuj do ekranu** — zachowaj oryginalny współczynnik proporcji; czarne paski tam, gdzie potrzeba.
+- **Wypełnij ekran** — wypełnij cały ekran, przycinając wideo w razie potrzeby.
+- **Rozciągnij, aby wypełnić** — rozciągnij wideo, aby wypełnić ekran, zniekształcając w razie potrzeby.
+- **Oryginał** — zachowaj natywną rozdzielczość 1:1.
 
 ## Obrót wideo
 
-W przypadku filmów nagranych w złej orientacji wybierz **Więcej akcji → Obrót** i wybierz **0°**, **90°**, **180°** lub **270°**, aby obrócić obraz bez opuszczania odtwarzacza.
+W przypadku filmów nagranych w złej orientacji wybierz **Ustawienia audio i wideo → Wideo → Tryb obrotu wideo** i wybierz **0°**, **90°**, **180°** lub **270°**, aby obrócić obraz bez opuszczania odtwarzacza.
 
 ## Dekodowanie sprzętowe (H.264 i HEVC)
 
-W Ustawienia → Odtwarzacz → Wideo możesz niezależnie włączyć / wyłączyć Sprzętowe dekodowanie H.264 i Sprzętowe dekodowanie H.265 (HEVC). Dekodowanie sprzętowe jest szybsze, zużywa mniej baterii i działa chłodniej — ale w rzadkich przypadkach (uszkodzone pliki, egzotyczne profile) może być konieczne wyłączenie sprzętowego dekodowania i przełączenie na programowe dekodowanie FFmpeg. Evervideo pozwala to zrobić dla każdego pliku z menu Więcej akcji odtwarzacza.
+Evervideo dekoduje H.264 i HEVC sprzętowo na obsługiwanych urządzeniach, a do wszystkiego innego używa programowego dekodowania FFmpeg. Dekodowanie sprzętowe jest szybsze, zużywa mniej baterii i działa chłodniej. Nie ma ustawienia do jego przełączania — Evervideo automatycznie wybiera dekoder na podstawie pliku i urządzenia.
 
 ## Viewport VR 360°
 
-Evervideo zawiera viewport VR / 360° do sferycznych plików wideo. Podczas odtwarzania wideo 360°, możesz przeciągać, aby rozglądać się, szczypać, aby powiększyć, a Evervideo wyrenderuje obraz w czasie rzeczywistym.
+Aby oglądać sferyczne filmy 360°, otwórz na odtwarzaczu **Ustawienia audio i wideo → Wideo → Tryb wyświetlania wideo** i wybierz **Tryb VR** — obracanie urządzenia zmienia kąt widzenia. Wybierz **Tryb VR Box**, aby podzielić ekran dla gogli VR, lub **Tryb standardowy**, aby wrócić do zwykłego płaskiego widoku. Ta sama opcja jest dostępna w **Ustawienia → Odtwarzacz multimedialny → Wideo**.
 
 ## Prędkość odtwarzania
 
@@ -157,7 +157,7 @@ Aby zobaczyć kolejkę odtwarzacza, dotknij przycisku kolejki na odtwarzaczu. Ka
 
 ## Timer uśpienia
 
-Otwórz Ustawienia → Odtwarzacz → Timer uśpienia, włącz go i wybierz, jak długo ma trwać odtwarzanie przed automatycznym zatrzymaniem. Możesz też dodać przycisk Timera uśpienia bezpośrednio do głównego ekranu odtwarzacza przez Ustawienia → Odtwarzacz → Personalizacja → Akcje głównego ekranu.
+Otwórz Ustawienia → Odtwarzacz multimedialny → Timer snu, włącz go i wybierz, jak długo ma trwać odtwarzanie przed automatycznym zatrzymaniem. Możesz też dodać przycisk Timer snu bezpośrednio do głównego ekranu odtwarzacza przez Ustawienia → Odtwarzacz multimedialny → Personalizacja → Akcje na głównym ekranie.
 
 ## Zakładki odtwarzacza
 
@@ -173,16 +173,11 @@ Dotknij przycisku **Więcej akcji „..."** na odtwarzaczu, aby uzyskać dostęp
 - **Prędkość** — dostosuj prędkość odtwarzania.
 - **Ostatnie** — ostatnio odtwarzane filmy.
 - **Ulubione** — ulubione filmy.
-- **Korektor audio** — aktywuj korektor audio.
-- **Korektor wideo** — aktywuj korektor wideo.
-- **Ścieżka audio** — wybierz strumień audio.
-- **Ścieżka wideo** — wybierz strumień wideo.
-- **Napisy** — ścieżka główna / drugorzędna, plik zewnętrzny, czcionka.
-- **Obrót** — obróć obraz 0° / 90° / 180° / 270°.
-- **Tryb skalowania** — Dopasuj / Wypełnij / Rozciągnij / Oryginalny.
-- **Obraz w obrazie** — wejdź w tryb PiP.
+- **Korektor dźwięku** — aktywuj korektor audio.
+- **Ustawienia audio i wideo** — domyślnie przycisk na głównym ekranie odtwarzacza (trafia do Więcej akcji, jeśli usuniesz go z głównego ekranu). Jego karty **Wideo**, **Audio**, **Napisy**, **Urządzenia** i **Ogólne** zawierają korektor obrazu, wybór ścieżki audio / wideo / napisów, plik napisów i rozmiar czcionki, tryb obrotu wideo oraz tryb skalowania wideo.
+- **Aktywuj tryb obrazu w obrazie** — wejdź w tryb PiP.
 - **AirPlay** / **Chromecast** — wyślij na urządzenie.
-- **Timer uśpienia** — ustaw timer do zatrzymania odtwarzania.
+- **Timer snu** — ustaw timer do zatrzymania odtwarzania.
 - **Zapisz kolejkę jako listę odtwarzania** — zapisz bieżącą kolejkę jako nową listę odtwarzania.
 - **Usuń kolejkę** — wyczyść kolejkę i zatrzymaj odtwarzanie.
 - **Ustawienia** — przejdź bezpośrednio do ustawień odtwarzacza.
@@ -196,14 +191,14 @@ Dotknij przycisku **Więcej akcji „..."** na odtwarzaczu, aby uzyskać dostęp
 
 Pełne drzewo ustawień odtwarzacza jest udokumentowane w [poradniku Ustawień](/docs/guide/evervideo/evervideo-guide-settings/). Najczęściej używane sekcje:
 
-- **Ogólne** — tryb powtarzania, tryb losowania, Zapisz stan odtwarzacza, Zapisz pozycję odtwarzania, interwały pomijania.
-- **Wideo** — sprzętowe dekodowanie H.264 / HEVC, korektor wideo, tryb skalowania, obrót, tryb wyświetlania, preferowana liczba klatek, preferowany format pikseli, viewport VR.
-- **Audio** — korektor audio, częstotliwość próbkowania, kanały, czas trwania bufora IO, tryb mieszany.
-- **Napisy** — ścieżka główna / drugorzędna, wybór pliku zewnętrznego, czcionka, drugorzędna czcionka.
+- **Ogólne** — Powtarzaj, Losowo, Ładowanie pliku, Zapisz pozycję odtwarzania, Zapisz kolejkę odtwarzania.
+- **Wideo** — Ścieżka wideo, Korektor obrazu, Tryb skalowania wideo, Tryb obrotu wideo, Tryb wyświetlania wideo, Preferowana liczba klatek na sekundę.
+- **Audio** — Korektor dźwięku, częstotliwość próbkowania, kanały, czas trwania bufora IO, tryb mieszany.
+- **Napisy** — Ścieżka napisów, Plik napisów, Rozmiar czcionki napisów.
 - **Urządzenia** (iOS) — AirPlay / Chromecast.
-- **Personalizacja** — styl układu odtwarzacza (Minimalny / Dolny / Antyczny / Klasyczny), akcje głównego ekranu, sterowanie ekranem blokady.
+- **Personalizacja** — Styl ekranu odtwarzacza multimedialnego (Styl wyrównany do góry / Styl wyśrodkowany / Styl wyrównany do dołu / Styl minimalistyczny), Akcje na głównym ekranie, Kontrolki odtwarzania na ekranie blokady, Przewiń czas do przodu / Przewiń czas wstecz.
 - **Pamięć podręczna odtwarzania** — pamięć podręczna dysku do płynniejszego strumieniowania.
-- **Timer uśpienia** — automatyczne zatrzymanie.
+- **Timer snu** — automatyczne zatrzymanie.
 
 ## Dostępność
 

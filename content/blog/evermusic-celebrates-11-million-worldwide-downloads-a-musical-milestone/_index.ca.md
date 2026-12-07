@@ -1,7 +1,7 @@
 ---
 title: "Evermusic arriba als 11 milions de descàrregues a tot el món"
 date: 2023-09-06
-description: "Evermusic arriba als 11 milions de descàrregues. Descobreix les funcions que l'han convertit en un dels millors reproductors de música al núvol: equalitzador, mode fora de línia, iCloud i molt més."
+description: "Evermusic arriba als 11 milions de descàrregues. Descobriu les funcions que l'han convertit en un dels millors reproductors de música al núvol: equalitzador, mode fora de línia, iCloud i molt més."
 keywords: ["Evermusic 11 milions de descàrregues", "millor reproductor de música al núvol iOS", "reproductor de música fora de línia iPhone", "reproducció de música iCloud Drive", "aplicació equalitzador de 10 bandes", "editor d'etiquetes ID3 iOS", "sincronització reproductor de música Mac iPhone", "reproductor FLAC iPhone"]
 tags: ["Evermusic", "fita", "música al núvol", "reproducció fora de línia", "iCloud Drive", "equalitzador", "reproductor de música iOS"]
 cascade:
@@ -24,7 +24,7 @@ Gràcies a cada oient que ens ha ajudat a arribar fins aquí. Els vostres coment
 
 ## Funcions clau que diferencien Evermusic
 
-### Equalitzador d'àudio de 10 bandes
+### Equalitzador d’àudio de 10 bandes
 
 Ajusteu el so amb precisió amb un equalitzador real de 10 bandes. Ajusteu greus, mitjans i aguts per adaptar-lo als vostres auriculars, altaveus o preferències personals.
 
@@ -58,7 +58,7 @@ La vostra biblioteca de música es manté sincronitzada entre iPhone, iPad i Mac
 ### Eines de gestió de la biblioteca de música
 
 - **Editor d'etiquetes ID3** -- editeu títols de cançons, artistes, àlbums i caràtules directament a l'aplicació
-- **Preferits** -- marqueu pistes amb estrella per a un accés ràpid
+- **Favorits** -- marqueu pistes amb estrella per a un accés ràpid
 - **Recents** -- torneu a les cançons reproduïdes recentment
 - **Reprendre reproducció** -- continueu exactament on ho vau deixar, ideal per a audiollibres i podcasts
 
@@ -66,7 +66,7 @@ La vostra biblioteca de música es manté sincronitzada entre iPhone, iPad i Mac
 
 Evermusic està dissenyat per a qualsevol persona que emmagatzema música al núvol o en emmagatzematge local. Tant si gestioneu grans biblioteques FLAC, creeu llistes de reproducció per a entrenaments o escolteu audiollibres, Evermusic ho gestiona tot a iPhone, iPad i Mac.
 
-[Descarregueu Evermusic](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) des de l'App Store i proveu-lo vós mateixos.
+[Descarregueu Evermusic](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) des de l'App Store i proveu-lo vosaltres mateixos.
 
 ## Preguntes freqüents
 

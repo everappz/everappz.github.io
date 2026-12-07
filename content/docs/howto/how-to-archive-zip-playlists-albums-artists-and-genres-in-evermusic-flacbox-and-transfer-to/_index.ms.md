@@ -18,7 +18,7 @@ Panduan lengkap ini akan membimbing anda melalui proses mengarkib (ZIP) senarai 
 
 ### 1. Mengarkib Senarai Main
 
-**1. Buka Bahagian Senarai Main:** Lancarkan aplikasi dan navigasi ke bahagian senarai main.
+**1. Buka Bahagian Senarai main:** Lancarkan aplikasi dan navigasi ke bahagian senarai main.
 
 **2. Pilih Senarai Main:** Pilih senarai main yang ingin anda arkibkan.
 
@@ -78,8 +78,8 @@ Dengan mengetik fail M3U yang dihasilkan, anda boleh melihat semua trek senarai 
 1. Pindahkan atau muat naik arkib ke peranti baharu.
 2. Buka aplikasi pada peranti baharu dan cari arkib dalam direktori tempatan.
 3. Ketik arkib untuk menyaharkib kandungannya.
-4. Navigasi ke bahagian **Senarai Main**:
-   - Ketik **Lebih banyak tindakan** dan pilih **Import Senarai Main dari Fail**.
+4. Navigasi ke bahagian **Senarai main**:
+   - Ketik **Lebih banyak tindakan** dan pilih **Import senarai main**.
 
 ![Imej](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

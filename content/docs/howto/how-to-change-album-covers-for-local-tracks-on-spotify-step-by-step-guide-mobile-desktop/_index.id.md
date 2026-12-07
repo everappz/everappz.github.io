@@ -186,11 +186,11 @@ Evertag mendukung dua mode pengeditan:
 
 - **Mode Batch**
   - Pilih dan edit beberapa file sekaligus
-  - Ketuk **Edit beberapa file secara bersamaan** di bagian bawah layar
+  - Ketuk **Edit file secara bersamaan** di bagian bawah layar
 
 ## Mode File Tunggal: Tag Diperluas
 
-Untuk mengungkapkan **lebih dari 120 tag tambahan**, gulir ke bagian bawah layar editor tag dan ketuk **Tampilkan Tag Diperluas**.
+Untuk mengungkapkan **lebih dari 120 tag tambahan**, gulir ke bagian bawah layar editor tag dan ketuk **Tampilkan tag yang diperluas**.
 
 Tag meliputi:
 - Tag MusicBrainz
@@ -203,7 +203,7 @@ Tag meliputi:
 
 Anda dapat memulai mode batch dari:
 
-1. **Manajer File**
+1. **Pengelola file**
    - Ketuk **Tindakan lainnya (•••)** > **Pilih file** > **Edit tag audio**
 
 2. **Editor Tag**
@@ -282,7 +282,7 @@ Paksa tutup aplikasi Spotify dan buka kembali. Spotify menyimpan metadata di cac
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengedit tag untuk beberapa file sekaligus?" closed="true" %}}
-Ya. Evertag mendukung pengeditan batch. Pilih beberapa file dan ketuk «Edit beberapa file secara bersamaan» untuk memperbarui tag dan artwork untuk semua trek yang dipilih sekaligus.
+Ya. Evertag mendukung pengeditan batch. Pilih beberapa file dan ketuk «Edit file secara bersamaan» untuk memperbarui tag dan artwork untuk semua trek yang dipilih sekaligus.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah saya perlu menyalin file ke folder Spotify?" closed="true" %}}

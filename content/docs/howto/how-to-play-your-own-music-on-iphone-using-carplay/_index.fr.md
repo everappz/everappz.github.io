@@ -35,7 +35,7 @@ Tout d'abord, vous devez ajouter vos fichiers à l'application. Il existe plusie
 - Ouvrez l'onglet « Connexions »
 - Sélectionnez « Se connecter au stockage cloud » dans le menu
 - Choisissez le service de stockage cloud dans la liste
-- Entrez vos identifiants et appuyez sur « Fait »
+- Entrez vos identifiants et appuyez sur « OK »
 
 Si vous rencontrez des problèmes, vérifiez votre connexion internet et votre identifiant/mot de passe.  
 Dans la version Premium de l'application, vous pouvez ajouter un nombre illimité de services.
@@ -116,24 +116,26 @@ Cet écran vous donne un accès rapide à vos favoris, récents, listes de lectu
 {{< ls-card title="" subtitle="Bibliothèque" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-La section **Bibliothèque** contient les catégories suivantes :
+La section **Bibliothèque** est organisée comme suit :
 
-- **Reprendre la lecture** – Reprenez votre dernière liste de lecture ou file d'attente de chansons  
-- **Favoris** – Pistes que vous avez marquées d'une étoile  
-- **Récents** – Vos chansons récemment écoutées  
-- **Chansons non écoutées** – Pistes que vous avez ajoutées mais pas encore écoutées  
-- **Signets** – Positions sauvegardées dans de longs fichiers audio  
-- **Listes de lecture** – Vos collections personnalisées et générées automatiquement  
-- **Chansons** – Toutes les chansons regroupées par titre  
-- **Albums** – Regroupés par nom d'album  
-- **Artistes de l'album** – Regroupés par métadonnées d'artiste de l'album  
-- **Artistes** – Regroupés par tag d'artiste  
-- **Genres** – Basés sur les informations de genre intégrées  
-- **Compositeurs** – Organisés par métadonnées de compositeur  
-- **Fichiers dans cette application** – Fichiers hors ligne stockés dans l'application  
-- **Fichiers sur cet iPhone** – Pistes importées manuellement depuis l'application Fichiers  
-- **Musique iTunes** – Musique de votre bibliothèque iPod (hors Apple Music)  
-- **Fichiers en ligne** – Musique diffusée directement depuis les services cloud
+- **Continuer la lecture** – Affiché en haut lorsque **Enregistrer la file d’attente de lecture** est activé. Reprenez votre dernière liste de lecture ou file d'attente de chansons
+- **Accès rapide** :
+  - **Favoris** – Pistes que vous avez marquées d'une étoile
+  - **Récents** – Vos chansons récemment écoutées
+  - **Chansons non écoutées** – Pistes que vous avez ajoutées mais pas encore écoutées
+  - **Signets** – Positions sauvegardées dans de longs fichiers audio
+- **Catégories** :
+  - **Playlists** – Vos collections personnalisées et générées automatiquement
+  - **Chansons** – Toutes les chansons regroupées par titre
+  - **Albums** – Regroupés par nom d'album
+  - **Artistes de l'album** – Regroupés par métadonnées d'artiste de l'album
+  - **Artistes** – Regroupés par tag d'artiste
+  - **Genres** – Basés sur les informations de genre intégrées
+  - **Compositeurs** – Organisés par métadonnées de compositeur
+- **Emplacements** :
+  - **Fichiers locaux** – Fichiers hors ligne stockés dans l'application et pistes importées depuis l'application Fichiers, regroupés par chansons, albums, artistes et plus. Pour les parcourir sous forme de dossiers, utilisez l'onglet **Fichiers locaux** (sections **Fichiers dans cette application** et **Fichiers sur cet iPhone**)
+  - **Fichiers en ligne** – Musique diffusée directement depuis les services cloud
+- **Musique iTunes** – Affiché après Emplacements : musique de votre bibliothèque iPod (hors Apple Music), regroupée par chansons, albums, artistes et plus
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Vue des albums" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Depuis ici, vous pouvez vous connecter à des plateformes cloud populaires comme
 
 L'écran **Connexions** comprend les sections suivantes :
 
-- **Fichiers favoris** – Accès rapide aux dossiers ou fichiers que vous avez marqués comme favoris pour une navigation rapide, particulièrement utile dans CarPlay.
-- **Fichiers récemment ouverts** – Consultez les fichiers les plus récents auxquels vous avez accédé depuis vos services connectés.
-- **Stockages cloud** – Gérez tous vos services cloud connectés et lecteurs réseau locaux.
+- **Favoris** (dans **Accès rapide**) – Accès rapide aux dossiers ou fichiers que vous avez marqués comme favoris pour une navigation rapide, particulièrement utile dans CarPlay.
+- **Récents** (dans **Accès rapide**) – Consultez les fichiers les plus récents auxquels vous avez accédé depuis vos services connectés.
+- **Stockage cloud** – Gérez tous vos services cloud connectés et lecteurs réseau locaux.
 
-Vous pouvez connecter de nouveaux services cloud en utilisant l'option **« Se connecter au stockage cloud »** sur l'écran principal des Connexions. Une fois connecté, vous pouvez naviguer dans les dossiers, parcourir les bibliothèques musicales et même diffuser ou télécharger des pistes en déplacement. Si un dossier est profondément imbriqué, vous pouvez le **marquer comme favori** pour un accès facile ultérieur — particulièrement utile pour les utilisateurs CarPlay qui veulent une navigation rapide.
+Vous pouvez connecter de nouveaux services cloud en utilisant l'option **« Connecter un stockage cloud »** sur l'écran principal des Connexions. Une fois connecté, vous pouvez naviguer dans les dossiers, parcourir les bibliothèques musicales et même diffuser ou télécharger des pistes en déplacement. Si un dossier est profondément imbriqué, vous pouvez le **marquer comme favori** pour un accès facile ultérieur — particulièrement utile pour les utilisateurs CarPlay qui veulent une navigation rapide.
 
 Vous pouvez également utiliser **Wi-Fi Drive** ou le **partage de fichiers iTunes** pour importer de la musique depuis votre ordinateur sans fil ou via USB. La prise en charge de la connexion aux appareils NAS, lecteurs externes et réseaux locaux vous donne un contrôle total sur la façon dont vous stockez et accédez à votre musique.
 
@@ -174,13 +176,13 @@ La section **Fichiers locaux** est votre centre pour gérer les fichiers audio s
 
 L'écran **Fichiers locaux** est organisé en sections clés suivantes :
 
-- **Fichiers favoris** – Raccourcis vers les dossiers ou fichiers que vous avez marqués comme favoris. Particulièrement utile pour CarPlay ou l'accès rapide.
-- **Fichiers récemment ouverts** – Pistes et dossiers que vous avez récemment ouverts depuis le stockage local.
+- **Favoris** (dans **Accès rapide**) – Raccourcis vers les dossiers ou fichiers que vous avez marqués comme favoris. Particulièrement utile pour CarPlay ou l'accès rapide.
+- **Récents** (dans **Accès rapide**) – Pistes et dossiers que vous avez récemment ouverts depuis le stockage local.
 - **Documents** – Affiche tous les fichiers et dossiers situés dans le répertoire Documents interne de l'application. Cela inclut les éléments ajoutés via les téléchargements cloud, Wi-Fi Drive, le partage de fichiers iTunes ou les transferts USB.
 - **Dossiers hors ligne** – Affiche tous les dossiers que vous avez marqués pour une utilisation hors ligne (par ex. dossiers cloud, albums, listes de lecture ou collections d'artistes téléchargés pour la lecture hors ligne).
 - **iCloud** – Affiche le contenu synchronisé via iCloud Drive, garantissant l'accès sur tous les appareils.
 - **Dossiers de l'appareil** – Dossiers situés en dehors de l'application sur votre iPhone/iPad. Ils sont ajoutés manuellement via le sélecteur de fichiers système ou la connexion de dossier.
-- **Lecteur audio** – Un dossier cache utilisé pour le fondu enchaîné et l'optimisation des performances. Peut être désactivé ou vidé dans les paramètres.
+- **Mise en cache de la lecture** – Un dossier cache utilisé pour le fondu enchaîné et l'optimisation des performances. Peut être désactivé ou vidé dans les paramètres.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dossiers de l'appareil dans les Fichiers locaux" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -196,17 +198,17 @@ Vous pouvez en savoir plus dans le guide complet des [fichiers locaux](/docs/gui
 
 Lorsque vous ouvrez un dossier, vous trouverez un ensemble d'actions pratiques en haut :
 
-- **Tout lire** – Ajoute tous les fichiers audio du dossier actuel (et sous-dossiers) à la file d'attente du lecteur.
-- **Tout mélanger** – Ajoute les mêmes fichiers dans un ordre aléatoire.
-- **Reprendre la lecture** – Reprenez la lecture depuis la dernière position sauvegardée si c'est activé dans les paramètres de l'application.
+- **Lire tout** – Ajoute tous les fichiers audio du dossier actuel (et sous-dossiers) à la file d'attente du lecteur.
+- **Tout lire en aléatoire** – Ajoute les mêmes fichiers dans un ordre aléatoire.
+- **Continuer la lecture** – Reprenez la lecture depuis la dernière position sauvegardée si c'est activé dans les paramètres de l'application.
 
-## Limite de profondeur de contenu
+## Limite de navigation
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Limite de profondeur de contenu" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Limite de navigation" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Lors de l'utilisation de CarPlay, vous pouvez rencontrer une erreur **« Limite de profondeur de contenu »** — surtout si votre bibliothèque musicale contient de nombreux dossiers profondément imbriqués.  
+Lors de l'utilisation de CarPlay, vous pouvez rencontrer une alerte **« Limite de navigation »** — surtout si votre bibliothèque musicale contient de nombreux dossiers profondément imbriqués.  
 Cela est dû aux limitations du système CarPlay, qui restreint le nombre de niveaux de dossiers qu'il peut afficher.
 
 **Comment résoudre le problème**
@@ -247,23 +249,23 @@ Cet écran vous permet de garder le contrôle de votre expérience d'écoute en 
 La section **Paramètres** dans l'interface CarPlay vous permet de personnaliser le comportement de l'application pendant la conduite. Ces paramètres aident à améliorer les performances, réduire les distractions et offrir une expérience d'écoute plus fluide.
 
 - **Actualiser l'écran** – Rechargez manuellement l'interface CarPlay et mettez à jour tous les éléments de contenu.
-- **Général** – Configurez les paramètres essentiels de lecture audio :
+- **Lecture** – Configurez les paramètres essentiels de lecture :
   - Mode de répétition
   - Mode de lecture aléatoire
-  - Mode de sortie audio
-  - Sauvegarder la position de lecture
-  - Sauvegarder l'état du lecteur audio
+  - Enregistrer la position de lecture
+  - Enregistrer la file d’attente de lecture
+- **Son** – Paramètres audio tels que le Mode de sortie audio, ainsi que l'Égaliseur audio, la Lecture en fondu enchaîné et la Lecture sans blanc décrits ci-dessous.
 
-- **Tri** – Ajustez la façon dont le contenu est trié dans les menus CarPlay comme les fichiers, la bibliothèque musicale et les connexions.
+- **Trier** – Ajustez la façon dont le contenu est trié dans les menus CarPlay comme les fichiers, la bibliothèque musicale et les connexions.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Menu des options de tri" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Limite de chargement de contenu** – Définissez le nombre d'éléments à afficher par écran. Des limites plus basses améliorent la vitesse de chargement et réduisent le défilement.
+- **Éléments par page** – Définissez le nombre d'éléments à afficher par écran. Des limites plus basses améliorent la vitesse de chargement et réduisent le défilement.
 - **Afficher les images** – Activez/désactivez les pochettes d'album et les icônes. Désactiver les images peut améliorer les performances CarPlay.
-- **Mettre en pause la lecture à la connexion** – Met automatiquement en pause l'audio lorsque CarPlay se connecte pour éviter une lecture soudaine à volume élevé.
-- **Chargement des fichiers** – Spécifiez quel type de réseau (Wi-Fi uniquement ou Wi-Fi + données cellulaires) doit être utilisé lors du chargement des fichiers cloud.
+- **Reprendre lors de la connexion d’un appareil** – Cette option se trouve dans l'application sous **Paramètres → Lecteur audio → Général**, et non sur l'écran CarPlay. Désactivez-la si vous ne voulez pas que la lecture démarre automatiquement lorsque CarPlay se connecte, pour éviter une lecture soudaine à volume élevé.
+- **Chargement du fichier** – Spécifiez quel type de réseau (Wi-Fi uniquement ou Wi-Fi + données cellulaires) doit être utilisé lors du chargement des fichiers cloud.
 
 - **Égaliseur audio**
 
@@ -285,7 +287,7 @@ Activez l'égaliseur audio intégré, ajustez les bandes de fréquences et séle
 
 Créez des transitions fluides entre les chansons en chevauchant la fin d'une piste avec le début de la suivante. La durée du fondu enchaîné peut être personnalisée.
 
-- **Lecture sans interruption**
+- **Lecture sans blanc**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lecture sans interruption" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Oui. Evermusic et Flacbox vous permettent de vous connecter à des services de s
 Non. Vous pouvez télécharger de la musique depuis le stockage cloud pour la lecture hors ligne. Une fois les fichiers stockés localement sur votre iPhone, ils sont lus via CarPlay sans aucune connexion internet.
 {{% /ls-details %}}
 
-{{% ls-details title="Pourquoi vois-je une erreur de Limite de profondeur de contenu sur CarPlay ?" closed="true" %}}
+{{% ls-details title="Pourquoi vois-je une alerte Limite de navigation sur CarPlay ?" closed="true" %}}
 CarPlay limite le nombre de niveaux de dossiers qu'il peut afficher. Si votre musique se trouve dans des dossiers profondément imbriqués, ajoutez ces dossiers aux Favoris afin de pouvoir y accéder directement depuis le menu Favoris dans CarPlay.
 {{% /ls-details %}}
 

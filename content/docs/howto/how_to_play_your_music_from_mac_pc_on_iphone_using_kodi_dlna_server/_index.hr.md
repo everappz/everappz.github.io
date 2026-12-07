@@ -90,7 +90,7 @@ Navigirajte do **Postavke medija → Knjižnica**. Omogućite **Ažuriraj knjiž
 Zatim idite na odjeljak **Glazba** i kliknite **Dodaj glazbu**.
 
 {{< cards cols="1">}}
-{{< ls-card subtitle="Dodaj glazbenu mapu" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/12_kodi_add_music_folder.webp" >}}
+{{< ls-card subtitle="Dodajte glazbenu mapu" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/12_kodi_add_music_folder.webp" >}}
 {{< /cards >}}
 
 Pregledajte i odaberite mapu u kojoj je pohranjena vaša glazba.
@@ -102,7 +102,7 @@ Pregledajte i odaberite mapu u kojoj je pohranjena vaša glazba.
 Dodajte izvor glazbe u Kodi.
 
 {{< cards cols="1">}}
-{{< ls-card subtitle="Dodaj izvor glazbe" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/14_kodi_music_source_added.webp" >}}
+{{< ls-card subtitle="Dodajte izvor glazbe" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/14_kodi_music_source_added.webp" >}}
 {{< /cards >}}
 
 Potvrdite i dopustite Kodiju da skenira vašu glazbenu knjižnicu.
@@ -126,7 +126,7 @@ Omogućite opciju: **Dijeli moje knjižnice**.
 Kodi sada djeluje kao DLNA poslužitelj na vašoj lokalnoj Wi-Fi mreži.
 
 {{< cards cols="1">}}
-{{< ls-card subtitle="Omogući DLNA u Kodiju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/21_kodi_enable_dlna_server.webp" >}}
+{{< ls-card subtitle="Omogućite DLNA u Kodiju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/21_kodi_enable_dlna_server.webp" >}}
 {{< /cards >}}
 
 ## Otvorite Kodi knjižnicu
@@ -150,7 +150,7 @@ Obje aplikacije dostupne su za **iOS** i **macOS**, i besplatne su za korištenj
 
 ## Dodajte DLNA izvor
 
-Nakon što ste preuzeli iOS aplikaciju, otvorite odjeljak **Sva Povezivanja**.
+Nakon što ste preuzeli iOS aplikaciju, otvorite odjeljak **Sve veze**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Glavni izbornik aplikacije Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
@@ -181,37 +181,37 @@ Dodirnite bilo koju audio datoteku za trenutno pokretanje streamanja.
 {{< ls-card title="" subtitle="MP3 datoteka se reproducira u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/24_evermusic_app_playing_mp3.webp" >}}
 {{< /cards >}}
 
-Vratite se na odjeljak **Povezivanja**. Dodani DLNA poslužitelj sada će se pojaviti ovdje. Dodirnite njegovu ikonu za ponovno povezivanje u bilo kojem trenutku. Također možete povezati druge usluge u oblaku s ovog zaslona koristeći iste korake.
+Vratite se na odjeljak **Veze**. Dodani DLNA poslužitelj sada će se pojaviti ovdje. Dodirnite njegovu ikonu za ponovno povezivanje u bilo kojem trenutku. Također možete povezati druge usluge u oblaku s ovog zaslona koristeći iste korake.
 
 Također možete omogućiti **Last.fm praćenje** ovdje. Statistike reprodukcije bit će spremljene na vaš Last.fm račun, pružajući personalizirane glazbene preporuke kasnije.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Povezivanja u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
+{{< ls-card title="" subtitle="Veze u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/25_evermusic_app_connections_with_dlna.webp" >}}
 {{< /cards >}}
 
 ## Izgradite glazbenu knjižnicu
 
 **Evermusic** i **Flacbox** omogućuju vam dodavanje glazbe u knjižnicu i organiziranje po **oznakama metapodataka** poput izvođača, albuma, žanrova i skladatelja.
 
-Za početak otvorite odjeljak **Glazbena knjižnica**. Pomaknite se prema dolje do **Alati i postavke** i dodirnite **Dodaj glazbu**.
+Za početak otvorite odjeljak **Biblioteka**. Dodirnite gumb **Više radnji** u gornjem desnom kutu i odaberite **Dodati datoteke**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic glazbena knjižnica" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
 {{< /cards >}}
 
-Odaberite izvor glazbe — u ovom slučaju odaberite **Povezivanja**.
+Odaberite izvor glazbe — u ovom slučaju odaberite **Veze**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Dodaj novu glazbu u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
+{{< ls-card title="" subtitle="Dodajte novu glazbu u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/27_evermusic_add_music.webp" >}}
 {{< /cards >}}
 
-Pronađite **Kodi DLNA poslužitelj** u Povezivanjima i dodirnite za prikaz mapa i datoteka.
+Pronađite **Kodi DLNA poslužitelj** u Vezama i dodirnite za prikaz mapa i datoteka.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Odaberite DLNA poslužitelj za uvoz glazbe" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Odaberite mape ili datoteke koje želite dodati i dodirnite **Završeno**.
+Odaberite mape ili datoteke koje želite dodati i dodirnite **Gotovo**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Odaberite glazbenu mapu za dodavanje" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -227,13 +227,13 @@ Aplikacija će skenirati odabrane datoteke i organizirati ih pomoću metapodatak
 
 Također možete stvoriti vlastite popise pjesama.
 
-Prvo otvorite karticu **Popisi pjesama**.
+Prvo otvorite karticu **Popisi za reprodukciju**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kartica popisa pjesama u Evermusicju" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Dodirnite gumb **plus (+)** i odaberite **Novi popis pjesama**.
+Dodirnite gumb **plus (+)** i odaberite **Novi popis za reprodukciju**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Stvorite novi popis pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
@@ -245,16 +245,16 @@ Unesite naziv za svoj popis pjesama i dodirnite **Spremiti**.
 {{< ls-card title="" subtitle="Unesite naziv popisa pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}
 {{< /cards >}}
 
-Zatim odaberite izvor za dodavanje pjesama — ovdje odabiremo **Knjižnicu**.
+Zatim odaberite izvor za dodavanje pjesama — ovdje odabiremo **Biblioteku**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dodajte pjesme u novi popis pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Odaberite željene pjesme i dodirnite **Završeno** za dodavanje.
+Odaberite željene pjesme i dodirnite **Gotovo** za dodavanje.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Dodaj glazbu iz knjižnice u popis pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}
+{{< ls-card title="" subtitle="Dodajte glazbu iz knjižnice u popis pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}
 {{< /cards >}}
 
 Vaše odabrane pjesme sada će se pojaviti u stvorenom popisu pjesama.
@@ -263,7 +263,7 @@ Vaše odabrane pjesme sada će se pojaviti u stvorenom popisu pjesama.
 {{< ls-card title="" subtitle="Stvoreni popis pjesama prikazan na popisu" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/36_evermusic_created_playlist.webp" >}}
 {{< /cards >}}
 
-Prema zadanim postavkama, pjesme su dostupne za streamanje. Za slušanje offline, omogućite **Offline način rada** — aplikacija će preuzeti sve pjesme popisa.
+Prema zadanim postavkama, pjesme su dostupne za streamanje. Za slušanje offline, omogućite **Izvanmrežni način rada** — aplikacija će preuzeti sve pjesme popisa.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Offline način rada omogućen za popis pjesama" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}

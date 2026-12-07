@@ -13,7 +13,7 @@ Evertag ondersteunt een breed scala aan audiotagvelden die worden gebruikt in po
 
 Deze referentiegids beschrijft elk tagveld, de interne naam in Evertag en hoe het wordt toegewezen aan verschillende metadatastandaarden.   
 
-Gebruik het om beter te begrijpen hoe Evertag taggegevens voor uw muziekbibliotheek organiseert en bewerkt.
+Gebruik het om beter te begrijpen hoe Evertag taggegevens voor je muziekbibliotheek organiseert en bewerkt.
 
 ## AcoustID: Vingerafdruk
 - **APE (ape)**: Acoustid Fingerprint, ACOUSTID_FINGERPRINT

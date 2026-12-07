@@ -32,10 +32,10 @@ Uygulamanın ücretsiz sürümü, tüm kısıtlamaları kaldırmak ve Premium s�
 ## iOS ve Mac Arasında Satın Almaları Paylaşma
 Ömür boyu satın almalar ve abonelikler, bu bilgileri senkronize etmek için iCloud kullanan iOS ve Mac arasında paylaşılır. iOS cihazınızda premium sürüme sahipseniz, lütfen en son sürümü yüklediğinizden ve iCloud'un etkin olduğundan emin olun. iOS'ta uygulamayı başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Uygulama ayarlarındaki "Satın Almaları Geri Yükle" düğmesine de bakmayı deneyebilirsiniz. Ardından Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız iCloud ve App Store hesabını Mac'inizde de kullandığınızdan emin olun. Uygulamanın satın alma bilgilerini iCloud'dan indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmeli.
+Uygulama ayarlarındaki "Satın Alımları Geri Yükle" düğmesine de bakmayı deneyebilirsiniz. Ardından Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız iCloud ve App Store hesabını Mac'inizde de kullandığınızdan emin olun. Uygulamanın satın alma bilgilerini iCloud'dan indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmeli.
 
 ## Yeni iOS Cihazda Geri Yükleme
-Satın alma işleminizi yeni cihazda geri yüklemek için "Satın Almaları Geri Yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı görmüyorsanız, lütfen cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
+Satın alma işleminizi yeni cihazda geri yüklemek için "Satın Alımları Geri Yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı görmüyorsanız, lütfen cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
 
 {{< figure
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-restore-purchases.webp"
@@ -50,17 +50,6 @@ Uygulamanızı yükselttiğinizde, mevcut satın almalarınızın ayrıntıları
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-you-are-using-premium.webp"
   alt="Flacbox You Are Using Premium"
   caption="Flacbox You Are Using Premium"
-  width="600"
->}}
-
-## Premium'u Ücretsiz Deneyin
-
-Ayrıca "**Premium'u Ücretsiz Dene**" için sınırlı süreli bir fırsat mevcuttur. Bu özelliğe "Premium'u Ücretsiz Dene" menüsü aracılığıyla erişebilirsiniz. Bir reklam izleyerek veya uygulamayı arkadaşlarınıza anlatarak, bu promosyon döneminde Premium sürümü ücretsiz olarak açabilirsiniz. Bu size herhangi bir finansal taahhüt olmaksızın premium özellikleri deneyimleme şansı verir.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
   width="600"
 >}}
 

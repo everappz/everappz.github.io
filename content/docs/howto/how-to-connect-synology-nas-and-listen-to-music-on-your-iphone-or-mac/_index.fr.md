@@ -72,7 +72,7 @@ Un identifiant QuickConnect Synology est un identifiant unique qui vous permet d
 
 ![Connexions](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Choisissez **Connecter un service cloud** et sélectionnez **Synology Drive**.
+2. Choisissez **Connecter un stockage cloud** et sélectionnez **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Cela garantit que même si vous accédez à votre NAS depuis un réseau non fiab
 
 ## Étape 6 : Naviguer et lire la musique
 
-1. Une fois connecté, l'appareil apparaîtra dans la liste des **Appareils connectés**.
+1. Une fois connecté, le serveur apparaîtra dans la section **Stockage cloud**.
 
 ![Appareils connectés](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,9 +127,9 @@ Cela garantit que même si vous accédez à votre NAS depuis un réseau non fiab
 
 ## Étape 7 : Ajouter le dossier cloud connecté à la bibliothèque musicale
 
-1. Ouvrez la section **Bibliothèque musicale** dans l'application.
-2. Choisissez **Ajouter de la musique** et sélectionnez **Connexions**.
-3. Choisissez votre serveur NAS connecté et sélectionnez le dossier **Musique**. Appuyez sur **Fait**.
+1. Ouvrez la section **Bibliothèque** dans l'application.
+2. Appuyez sur le bouton **Plus d'actions**, choisissez **Ajouter des fichiers** et sélectionnez **Connexions**.
+3. Choisissez votre serveur NAS connecté et sélectionnez le dossier **Musique**. Appuyez sur **OK**.
 4. L'application analysera le dossier de musique et ajoutera les fichiers audio pris en charge à la bibliothèque musicale. Les métadonnées seront chargées et vos pistes seront regroupées par album, artiste et genre.
 
 ## Conclusion

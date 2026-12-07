@@ -1,8 +1,8 @@
 ---
 title: "Everdisk"
 date: 2026-08-20
-description: "Guia do utilizador do Everdisk - transforme o seu iPhone ou iPad numa unidade sem fios. Saiba como partilhar ficheiros, fotografias, vídeos e música com qualquer dispositivo da sua rede através de DLNA, HTTP, WebDAV, SMB e FTP, encriptar a ligação SMB com SMB3 (AES), ligar-se a servidores DLNA/WebDAV/FTP/SFTP/SMB, usar o gestor de ficheiros, comprimir e extrair ficheiros, digitalizar documentos para PDF e manter tudo privado na sua rede local."
-keywords: ["Everdisk", "guia Everdisk", "guia do utilizador Everdisk", "unidade sem fios iPhone", "partilhar ficheiros iPhone", "partilhar fotografias pela rede", "transmitir para TV DLNA", "servidor WebDAV iPhone", "servidor FTP iPhone", "unidade de rede iPhone", "transferencia de ficheiros USB iPhone", "gestor de ficheiros iOS", "comprimir extrair iPhone", "digitalizar documentos para PDF", "ligar a NAS", "cliente SFTP iPhone"]
+description: "Guia do utilizador do Everdisk - transforme o seu iPhone ou iPad numa unidade sem fios. Saiba como partilhar ficheiros, fotografias, vídeos e música com qualquer dispositivo da sua rede através de DLNA, HTTP, WebDAV, SMB e FTP, encriptar a ligação SMB com SMB3 (AES), ligar-se a servidores DLNA/WebDAV/FTP/SFTP/SMB, utilizar o gestor de ficheiros, comprimir e extrair ficheiros, digitalizar documentos para PDF e manter tudo privado na sua rede local."
+keywords: ["Everdisk", "guia Everdisk", "guia do utilizador Everdisk", "unidade sem fios iPhone", "partilhar ficheiros iPhone", "partilhar fotografias pela rede", "transmitir para TV DLNA", "servidor WebDAV iPhone", "servidor FTP iPhone", "unidade de rede iPhone", "transferência de ficheiros USB iPhone", "gestor de ficheiros iOS", "comprimir extrair iPhone", "digitalizar documentos para PDF", "ligar a NAS", "cliente SFTP iPhone"]
 tags: ["everdisk", "guia"]
 readingTime: 4
 ---
@@ -22,7 +22,7 @@ O Everdisk também funciona ao contrário: liga-se a servidores **DLNA**, **WebD
 
 O Everdisk é uma transferência gratuita, com uma compra opcional Premium Vitalícia (paga uma única vez) que remove os limites gratuitos e desbloqueia as funcionalidades adicionais.
 
-### Começar a usar o Everdisk
+### Começar a utilizar o Everdisk
 
 Este guia explica cada parte da aplicação passo a passo. Escolha uma secção abaixo para saber como funciona a partilha, como se ligam os outros dispositivos, como aceder aos seus próprios servidores e como gerir, reproduzir e proteger os seus ficheiros.<br><br>
 

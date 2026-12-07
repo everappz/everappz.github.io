@@ -87,7 +87,7 @@ iTunes फ़ाइल शेयरिंग आपके कंप्यूट�
 ![iTunes File Sharing Copy Files To Computer](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
 
 ## शेयर की गई फ़ाइलें खोलना  
-अपने कंप्यूटर से iOS डिवाइस में कॉपी की गई फ़ाइलें चलाने के लिए, फ़ाइल शेयरिंग के लिए निर्दिष्ट ऐप (जैसे, Evermusic या Flacbox) खोलें और "लोकल फ़ाइलें" टैब पर टैप करें और "दस्तावेज़" फ़ोल्डर चुनें। आपको उपलब्ध फ़ाइलों की सूची दिखाई देगी जिन्हें आप चला सकते हैं।
+अपने कंप्यूटर से iOS डिवाइस में कॉपी की गई फ़ाइलें चलाने के लिए, फ़ाइल शेयरिंग के लिए निर्दिष्ट ऐप (जैसे, Evermusic या Flacbox) खोलें और "स्थानीय फ़ाइलें" टैब पर टैप करें और "दस्तावेज़" फ़ोल्डर चुनें। आपको उपलब्ध फ़ाइलों की सूची दिखाई देगी जिन्हें आप चला सकते हैं।
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="Evermusic Files Section" width="400" >}}
 
@@ -105,10 +105,10 @@ iTunes फ़ाइल शेयरिंग आपके कंप्यूट�
 ![Deleting Shared Files from Your iOS Device with iTunes](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_1c6199eeac94435fa557b688c75c2fcd~mv2.png)
 
 ### बिल्ट-इन फ़ाइल मैनेजर के साथ  
-1. "लोकल फ़ाइलें" सेक्शन खोलें।
+1. "स्थानीय फ़ाइलें" सेक्शन खोलें।
 2. ऊपरी दाएं कोने में "अधिक क्रियाएँ" बटन पर टैप करें और मेनू से "चुनें" चुनें।
 3. वे फ़ाइलें चुनें जिन्हें आप हटाना चाहते हैं।
-4. "हटाना" एक्शन पर टैप करें (यदि यह दिखाई नहीं दे रहा है, तो "अधिक क्रियाएँ" मेनू पर टैप करें)।
+4. "हटाएँ" एक्शन पर टैप करें (यदि यह दिखाई नहीं दे रहा है, तो "अधिक क्रियाएँ" मेनू पर टैप करें)।
 5. हटाने की पुष्टि करें।
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

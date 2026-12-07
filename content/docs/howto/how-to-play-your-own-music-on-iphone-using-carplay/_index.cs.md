@@ -100,7 +100,7 @@ Přenášejte soubory bezdrátově, jak je popsáno [zde](/docs/howto/how-to-tra
 
 ## Rozhraní aplikace v režimu CarPlay
 
-Po spuštění aplikací Evermusic nebo Flacbox v režimu CarPlay uvidíte hlavní rozhraní rozdělené do 4 hlavních záložek: Knihovna, Připojení, Lokální soubory, Nastavení. 
+Po spuštění aplikací Evermusic nebo Flacbox v režimu CarPlay uvidíte hlavní rozhraní rozdělené do 4 hlavních záložek: Knihovna, Připojení, Místní soubory, Nastavení. 
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hlavní nabídka CarPlay" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -108,7 +108,7 @@ Po spuštění aplikací Evermusic nebo Flacbox v režimu CarPlay uvidíte hlavn
 
 ## Knihovna
 
-Záložka **Knihovna** v Evermusic je centrálním místem, kde je veškerá vaše hudba uspořádána. Jakmile přidáte skladby do své knihovny — ať už z cloudového úložiště, lokálních souborů nebo iTunes — aplikace automaticky přečte jejich metadata a přehledně je seskupí do kategorií jako **Alba**, **Interpreti**, **Žánry** a další.
+Záložka **Knihovna** v Evermusic je centrálním místem, kde je veškerá vaše hudba uspořádána. Jakmile přidáte skladby do své knihovny — ať už z cloudového úložiště, lokálních souborů nebo iTunes — aplikace automaticky přečte jejich metadata a přehledně je seskupí do kategorií jako **Alba**, **Umělci**, **Žánry** a další.
 
 Tato obrazovka vám poskytuje rychlý přístup k oblíbeným, nedávným, seznamům skladeb, záložkám a všem přidaným skladbám. Můžete také pokračovat v přehrávání z poslední relace, zobrazit nepřehrané skladby a procházet hudbu podle tagů nebo typu zdroje.
 
@@ -116,24 +116,26 @@ Tato obrazovka vám poskytuje rychlý přístup k oblíbeným, nedávným, sezna
 {{< ls-card title="" subtitle="Knihovna" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Sekce **Knihovna** obsahuje následující kategorie:
+Sekce **Knihovna** je uspořádána takto:
 
-- **Pokračovat v přehrávání** – Obnovte poslední seznam skladeb nebo frontu skladeb  
-- **Oblíbené** – Skladby, které jste označili hvězdičkou  
-- **Nedávné** – Vaše nedávno přehrané skladby  
-- **Nepřehrané skladby** – Skladby, které jste přidali, ale ještě nepřehráli  
-- **Záložky** – Uložené pozice v dlouhých audio souborech  
-- **Seznamy skladeb** – Vaše vlastní a automaticky generované kolekce  
-- **Skladby** – Všechny skladby seskupené podle názvu  
-- **Alba** – Seskupené podle názvu alba  
-- **Interpreti alba** – Seskupené podle metadat interpreta alba  
-- **Interpreti** – Seskupené podle tagu interpreta  
-- **Žánry** – Na základě vložených informací o žánru  
-- **Skladatelé** – Uspořádané podle metadat skladatele  
-- **Soubory v této aplikaci** – Offline soubory uložené v aplikaci  
-- **Soubory na tomto iPhonu** – Ručně importované skladby z aplikace Soubory  
-- **iTunes hudba** – Hudba z vaší iPod knihovny (kromě Apple Music)  
-- **Online soubory** – Hudba streamovaná přímo z cloudových služeb
+- **Pokračovat v přehrávání** – Zobrazí se nahoře, když je povolena volba **Uložit frontu přehrávání**. Obnovte poslední seznam skladeb nebo frontu skladeb
+- **Rychlý přístup**:
+  - **Oblíbené** – Skladby, které jste označili hvězdičkou
+  - **Nedávné** – Vaše nedávno přehrané skladby
+  - **Nepřehrané písně** – Skladby, které jste přidali, ale ještě nepřehráli
+  - **Záložky** – Uložené pozice v dlouhých audio souborech
+- **Kategorie**:
+  - **Playlisty** – Vaše vlastní a automaticky generované kolekce
+  - **Písně** – Všechny skladby seskupené podle názvu
+  - **Alba** – Seskupené podle názvu alba
+  - **Umělci alba** – Seskupené podle metadat interpreta alba
+  - **Umělci** – Seskupené podle tagu interpreta
+  - **Žánry** – Na základě vložených informací o žánru
+  - **Skladatelé** – Uspořádané podle metadat skladatele
+- **Umístění**:
+  - **Místní soubory** – Offline soubory uložené v aplikaci a skladby importované z aplikace Soubory, seskupené podle písní, alb, umělců a dalších. Chcete-li je procházet jako složky, použijte záložku **Místní soubory** (sekce **Soubory v této aplikaci** a **Soubory na tomto iPhonu**)
+  - **Online soubory** – Hudba streamovaná přímo z cloudových služeb
+- **iTunes hudba** – Zobrazí se za Umístěním: hudba z vaší iPod knihovny (kromě Apple Music), seskupená podle písní, alb, umělců a dalších
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Zobrazení alb" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,33 +156,33 @@ Odtud se můžete připojit k populárním cloudovým platformám jako Dropbox, 
 
 Obrazovka **Připojení** obsahuje následující sekce:
 
-- **Oblíbené soubory** – Rychlý přístup ke složkám nebo souborům, které jste označili jako oblíbené pro rychlou navigaci, obzvláště užitečné v CarPlay.
-- **Nedávno otevřené soubory** – Zobrazení posledních souborů, ke kterým jste přistupovali z připojených služeb.
-- **Cloudová úložiště** – Správa všech připojených cloudových služeb a lokálních síťových disků.
+- **Oblíbené** (v sekci **Rychlý přístup**) – Rychlý přístup ke složkám nebo souborům, které jste označili jako oblíbené pro rychlou navigaci, obzvláště užitečné v CarPlay.
+- **Nedávné** (v sekci **Rychlý přístup**) – Zobrazení posledních souborů, ke kterým jste přistupovali z připojených služeb.
+- **Cloudové úložiště** – Správa všech připojených cloudových služeb a lokálních síťových disků.
 
-Nové cloudové služby můžete připojit pomocí možnosti **„Připojit ke cloudovému úložišti"** na hlavní obrazovce Připojení. Po připojení můžete procházet složky, prohlížet hudební knihovny a dokonce streamovat nebo stahovat skladby na cestách. Pokud je složka hluboko vnořená, můžete ji **označit jako oblíbenou** pro snadný přístup později — obzvláště užitečné pro uživatele CarPlay, kteří chtějí rychlou navigaci.
+Nové cloudové služby můžete připojit pomocí možnosti **„Připojit cloudové úložiště"** na hlavní obrazovce Připojení. Po připojení můžete procházet složky, prohlížet hudební knihovny a dokonce streamovat nebo stahovat skladby na cestách. Pokud je složka hluboko vnořená, můžete ji **označit jako oblíbenou** pro snadný přístup později — obzvláště užitečné pro uživatele CarPlay, kteří chtějí rychlou navigaci.
 
 Můžete také použít **Wi-Fi Drive** nebo **iTunes sdílení souborů** k importu hudby z počítače bezdrátově nebo přes USB. Podpora připojení k NAS zařízením, externím diskům a lokálním sítím vám dává plnou kontrolu nad tím, jak ukládáte a přistupujete ke své hudbě.
 
 Chcete-li se dozvědět více o všech způsobech připojení a správy cloudových a síťových knihoven, přečtěte si kompletního [průvodce připojeními](/docs/guide/evermusic/evermusic-guide-connections/).
 
-## Lokální soubory
+## Místní soubory
 
-Sekce **Lokální soubory** je vaším centrálním místem pro správu audio souborů uložených přímo na vašem zařízení nebo v adresáři **Dokumenty** aplikace Evermusic. Zahrnuje také offline soubory stažené z cloudového úložiště, soubory mezipaměti audio přehrávače a složky, které jste zpřístupnili pro offline přehrávání. Tato sekce zajišťuje, že si můžete užívat svou hudební knihovnu i bez internetového připojení.
+Sekce **Místní soubory** je vaším centrálním místem pro správu audio souborů uložených přímo na vašem zařízení nebo v adresáři **Dokumenty** aplikace Evermusic. Zahrnuje také offline soubory stažené z cloudového úložiště, soubory mezipaměti audio přehrávače a složky, které jste zpřístupnili pro offline přehrávání. Tato sekce zajišťuje, že si můžete užívat svou hudební knihovnu i bez internetového připojení.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lokální soubory" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Obrazovka **Lokální soubory** je uspořádána do následujících klíčových sekcí:
+Obrazovka **Místní soubory** je uspořádána do následujících klíčových sekcí:
 
-- **Oblíbené soubory** – Zástupci složek nebo souborů, které jste označili jako oblíbené. Obzvláště užitečné pro CarPlay nebo rychlý přístup.
-- **Nedávno otevřené soubory** – Skladby a složky, které jste nedávno otevřeli z lokálního úložiště.
+- **Oblíbené** (v sekci **Rychlý přístup**) – Zástupci složek nebo souborů, které jste označili jako oblíbené. Obzvláště užitečné pro CarPlay nebo rychlý přístup.
+- **Nedávné** (v sekci **Rychlý přístup**) – Skladby a složky, které jste nedávno otevřeli z lokálního úložiště.
 - **Dokumenty** – Zobrazuje všechny soubory a složky umístěné v interním adresáři Dokumenty aplikace. To zahrnuje položky přidané přes stahování z cloudu, Wi-Fi Drive, iTunes sdílení souborů nebo USB přenosy.
 - **Offline složky** – Zobrazuje všechny složky, které jste označili pro offline použití (např. cloudové složky, alba, seznamy skladeb nebo sbírky interpretů stažené pro offline přehrávání).
 - **iCloud** – Zobrazuje obsah synchronizovaný přes iCloud Drive, zajišťující přístup napříč všemi zařízeními.
 - **Složky zařízení** – Složky umístěné mimo aplikaci na vašem iPhonu/iPadu. Přidávají se ručně přes systémový výběr souborů nebo připojení složky.
-- **Audio přehrávač** – Složka mezipaměti používaná pro crossfade a optimalizaci výkonu. Lze ji zakázat nebo vymazat v nastavení.
+- **Mezipaměť přehrávání** – Složka mezipaměti používaná pro crossfade a optimalizaci výkonu. Lze ji zakázat nebo vymazat v nastavení.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Složky zařízení v Lokálních souborech" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -197,16 +199,16 @@ Více se dozvíte v kompletním [průvodci lokálními soubory](/docs/guide/ever
 Když otevřete složku, najdete nahoře sadu užitečných akcí:
 
 - **Přehrát vše** – Přidá všechny audio soubory v aktuální složce (a podsložkách) do fronty přehrávače.
-- **Zamíchat vše** – Přidá stejné soubory v náhodném pořadí.
+- **Vše náhodně** – Přidá stejné soubory v náhodném pořadí.
 - **Pokračovat v přehrávání** – Obnoví přehrávání od poslední uložené pozice, pokud je to povoleno v nastavení aplikace.
 
-## Limit hloubky obsahu
+## Limit navigace
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Limit hloubky obsahu" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Limit navigace" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Při používání CarPlay se můžete setkat s chybou **„Limit hloubky obsahu"** — zejména pokud má vaše hudební knihovna mnoho hluboko vnořených složek.  
+Při používání CarPlay se můžete setkat s upozorněním **„Limit navigace"** — zejména pokud má vaše hudební knihovna mnoho hluboko vnořených složek.  
 K tomu dochází kvůli omezením systému CarPlay, který omezuje počet úrovní složek, které může zobrazit.
 
 **Jak to vyřešit**
@@ -234,7 +236,7 @@ Obrazovka **Právě přehrávané** obsahuje:
 
 - Kompletní ovládání přehrávání (přehrát, pozastavit, další, předchozí)  
 - Název skladby, interpreta a obal alba  
-- Režimy přehrávání jako **Opakování**, **Zamíchání** a úprava **Rychlosti přehrávání**
+- Režimy přehrávání jako **Opakovat**, **Náhodně** a úprava **Rychlosti přehrávání**
 
 Tato obrazovka vám umožňuje mít kontrolu nad poslechem při řízení — bezpečně a efektivně.
 
@@ -247,25 +249,25 @@ Tato obrazovka vám umožňuje mít kontrolu nad poslechem při řízení — be
 Sekce **Nastavení** v rozhraní CarPlay vám umožňuje přizpůsobit chování aplikace při řízení. Tato nastavení pomáhají zlepšit výkon, snížit rozptýlení a poskytnout plynulejší poslechový zážitek.
 
 - **Obnovit obrazovku** – Ručně znovu načíst uživatelské rozhraní CarPlay a aktualizovat všechny prvky obsahu.
-- **Obecné** – Konfigurace základních nastavení přehrávání zvuku:
+- **Přehrávání** – Konfigurace základních nastavení přehrávání:
   - Režim opakování
   - Režim zamíchání
-  - Režim zvukového výstupu
   - Uložit pozici přehrávání
-  - Uložit stav audio přehrávače
+  - Uložit frontu přehrávání
+- **Zvuk** – Nastavení zvuku, jako je Režim výstupu zvuku, spolu se Zvukovým ekvalizérem, Plynulým prolínáním skladeb a Přehráváním bez mezer popsanými níže.
 
-- **Řazení** – Úprava způsobu řazení obsahu v nabídkách CarPlay, jako jsou soubory, hudební knihovna a připojení.
+- **Seřadit** – Úprava způsobu řazení obsahu v nabídkách CarPlay, jako jsou soubory, hudební knihovna a připojení.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Nabídka možností řazení" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Limit načítání obsahu** – Nastavte, kolik položek se má zobrazit na obrazovce. Nižší limity zlepšují rychlost načítání a snižují nutnost posouvání.
+- **Počet položek na stránku** – Nastavte, kolik položek se má zobrazit na obrazovce. Nižší limity zlepšují rychlost načítání a snižují nutnost posouvání.
 - **Zobrazit obrázky** – Přepínání obalů alb a ikon. Vypnutí obrázků může zlepšit výkon CarPlay.
-- **Pozastavit přehrávání při připojení** – Automaticky pozastaví zvuk při připojení CarPlay, aby se zabránilo náhlému hlasitému přehrávání.
-- **Načítání souborů** – Určete, jaký typ sítě (pouze Wi-Fi nebo Wi-Fi + mobilní data) se má použít při načítání cloudových souborů.
+- **Pokračovat při připojení zařízení** – Tato možnost se nachází v aplikaci v **Nastavení → Audio přehrávač → Obecné**, nikoli na obrazovce CarPlay. Vypněte ji, pokud nechcete, aby se přehrávání při připojení CarPlay automaticky spustilo, a předešli tak náhlému hlasitému přehrávání.
+- **Načítání souboru** – Určete, jaký typ sítě (pouze Wi-Fi nebo Wi-Fi + mobilní data) se má použít při načítání cloudových souborů.
 
-- **Audio ekvalizér**
+- **Zvukový ekvalizér**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel konfigurace ekvalizéru" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Povolte vestavěný audio ekvalizér, upravte frekvenční pásma a vyberte z p�
 {{< ls-card title="" subtitle="Seznam předvoleb ekvalizéru" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade přehrávání**
+- **Plynulé prolínání skladeb**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade přehrávání" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Povolte vestavěný audio ekvalizér, upravte frekvenční pásma a vyberte z p�
 
 Vytvářejte plynulé přechody mezi skladbami překrýváním konce jedné skladby se začátkem další. Délku crossfade lze přizpůsobit.
 
-- **Gapless přehrávání**
+- **Přehrávání bez mezer**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Gapless přehrávání" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ano. Evermusic i Flacbox vám umožňují připojit se ke službám cloudového 
 Ne. Hudbu si můžete stáhnout z cloudového úložiště pro offline přehrávání. Jakmile jsou soubory uloženy lokálně na vašem iPhonu, přehrávají se přes CarPlay bez jakéhokoliv internetového připojení.
 {{% /ls-details %}}
 
-{{% ls-details title="Proč vidím chybu Limit hloubky obsahu na CarPlay?" closed="true" %}}
+{{% ls-details title="Proč vidím upozornění Limit navigace na CarPlay?" closed="true" %}}
 CarPlay omezuje počet úrovní složek, které může zobrazit. Pokud je vaše hudba v hluboko vnořených složkách, přidejte tyto složky do Oblíbených, abyste k nim měli přímý přístup z nabídky Oblíbené v CarPlay.
 {{% /ls-details %}}
 

@@ -40,14 +40,6 @@ Une fois que vous avez mis à niveau votre application, vous verrez l'écran de 
   {{< ls-card title="" subtitle="Vous utilisez l'écran Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Essayez Premium gratuitement
-
-De plus, il y a une opportunité limitée dans le temps d'« **Essayer Premium gratuitement** ». Vous pouvez accéder à cette fonctionnalité via le menu « Essayer Premium gratuitement ». En regardant simplement une publicité ou en parlant de l'application à vos amis, vous pouvez débloquer la version Premium gratuitement pendant cette période promotionnelle. Cela vous donne la chance d'expérimenter les fonctionnalités premium sans aucun engagement financier.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Écran Essayer Premium gratuitement" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Gratuit
 
 - Affiche des publicités pouvant interrompre votre expérience de visionnage.

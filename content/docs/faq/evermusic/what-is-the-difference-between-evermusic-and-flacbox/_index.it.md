@@ -25,7 +25,7 @@ Evermusic e Flacbox sono due lettori musicali avanzati di Everappz per iPhone, i
 | **Riproduzione con dissolvenza incrociata** | Sì, regolabile da 1 a 30 secondi | No |
 | **Audio spaziale** | Sì | No |
 | **Tonalità e tempo** | Algoritmi time-pitch (dominio del tempo, spettrale, varispeed) | Tonalità e tempo indipendenti tramite il motore BASS |
-| **Effetti audio in tempo reale** | Riverbero, Delay, Distorsione, Compressore, Crossfeed, Normalizzazione del volume | Riverbero (Freeverb), Eco multi-tap, Chorus, Flanger, Phaser, Auto-Wah, Distorsione, Compressore, Rotazione stereo, Crossfeed, Normalizzazione del volume |
+| **Effetti audio in tempo reale** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalizzazione del volume | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalizzazione del volume |
 | **Catena DSP** | Nessuna | 14 filtri riordinabili: Gain, Passa-basso, Passa-alto, Passa-banda, Notch, Peaking, Low-shelf, High-shelf, Saturazione soft-clip, Bit crusher, Tremolo, Delay, Ring modulator, Ampiezza stereo |
 | **Visualizzatore musicale** | Sì | Sì |
 | **Normalizzazione del volume (EBU R128)** | Sì | Sì |
@@ -67,9 +67,9 @@ Evermusic e Flacbox sono due lettori musicali avanzati di Everappz per iPhone, i
 
 Entrambe le app elaborano gli effetti in tempo reale su qualsiasi cosa riproduci, inclusi gli stream cloud e le radio internet, senza ricodifica.
 
-**Evermusic** include 6 effetti, basati su Core Audio: Riverbero, Delay, Distorsione, Compressore, Crossfeed e Normalizzazione del volume.
+**Evermusic** include 6 effetti, basati su Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed e Normalizzazione del volume.
 
-**Flacbox** include 11 effetti, la maggior parte dei quali gira sul suo motore BASS™ con un controllo approfondito dei parametri per ogni effetto: Riverbero (Freeverb), un Eco multi-tap, Chorus, Flanger, Phaser, Auto-Wah, Distorsione, Compressore, Rotazione stereo, Crossfeed e Normalizzazione del volume. Se ti piace scolpire il tuo suono, Flacbox ha il rack di effetti più ampio e più capace.
+**Flacbox** include 11 effetti, la maggior parte dei quali gira sul suo motore BASS™ con un controllo approfondito dei parametri per ogni effetto: Reverb (Freeverb), un Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed e Normalizzazione del volume. Se ti piace scolpire il tuo suono, Flacbox ha il rack di effetti più ampio e più capace.
 
 ## Catena DSP
 
@@ -150,7 +150,7 @@ Flacbox. Entrambe le app riproducono FLAC, ma Flacbox è lo specialista dell'alt
 {{% /ls-details %}}
 
 {{% ls-details title="Quale app ha più effetti audio e una catena DSP?" closed="true" %}}
-Flacbox. Evermusic ha 6 effetti (Riverbero, Delay, Distorsione, Compressore, Crossfeed e Normalizzazione del volume). Flacbox ha 11 effetti (aggiungendo Chorus, Flanger, Phaser, Auto-Wah, Rotazione stereo e un Eco multi-tap) più una catena DSP personalizzabile a 14 filtri. La catena DSP è esclusiva di Flacbox.
+Flacbox. Evermusic ha 6 effetti (Reverb, Delay, Distortion, Compressor, Crossfeed e Normalizzazione del volume). Flacbox ha 11 effetti (aggiungendo Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation e un Multi-tap echo) più una catena DSP personalizzabile a 14 filtri. La catena DSP è esclusiva di Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Entrambe le app supportano gli stessi servizi cloud, media server e CarPlay?" closed="true" %}}

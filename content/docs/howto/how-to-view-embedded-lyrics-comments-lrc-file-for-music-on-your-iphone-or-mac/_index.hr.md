@@ -10,7 +10,7 @@ keywords: ["pregled ugrađenih tekstova iPhone", "Evermusic prikaži tekstove", 
 {{< ls-author-byline >}}
 
 
-**Ukratko:** Evermusic za iPhone i Mac prikazuje ugrađene tekstove, tagove komentara i vanjske .lrc datoteke za bilo koji audio zapis. Otvorite player, dodirnite **Više radnji**, zatim odaberite **Komentari** za prikaz tekstova u tri načina: Komentari, Ugrađeni tekstovi i LRC datoteka.
+**Ukratko:** Evermusic za iPhone i Mac prikazuje ugrađene tekstove, tagove komentara i vanjske .lrc datoteke za bilo koji audio zapis. Otvorite player, dodirnite **Više radnji**, zatim odaberite **Tekst pjesme** za prikaz tekstova u tri načina: Komentari, Ugrađeni tekstovi i LRC datoteka.
 
 Otkrijte kako jednostavno pregledati ugrađene tekstove za vašu glazbu na iPhoneu ili Macu koristeći aplikaciju **Evermusic**. Bilo da se radi o tekstu, tekstovima pjesama, komentarima ili LRC datotekama, ovaj vodič će vam korak po korak pokazati kako pristupiti i uživati u tekstovima vaših pjesama bez poteškoća.
 
@@ -25,10 +25,10 @@ Otkrijte kako jednostavno pregledati ugrađene tekstove za vašu glazbu na iPhon
 3. Dodirnite gumb **Više radnji** u gornjem desnom kutu.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Odaberite stavku izbornika **Komentari**.  
+4. Odaberite stavku izbornika **Tekst pjesme**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Na zaslonu **Komentari zapisa** prijeđite prstom za prebacivanje između tri načina prikaza:
+5. Na zaslonu **Tekst pjesme** prijeđite prstom za prebacivanje između tri načina prikaza:
    - **Komentari**
    - **Ugrađeni tekstovi**
    - **LRC datoteka**
@@ -48,17 +48,17 @@ Otkrijte kako jednostavno pregledati ugrađene tekstove za vašu glazbu na iPhon
 
 ## Omogućite brzi pristup komentarima iz audio playera
 
-Možete se prebacivati između prikaza **Omot**, **Red čekanja** i **Komentari** koristeći preklopnik prikaza na zaslonu audio playera.
+Možete se prebacivati između prikaza **Omot**, **Red čekanja** i **Tekst pjesme** koristeći preklopnik prikaza na zaslonu audio playera.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
-1. Idite na **Postavke > Audio player > Personalizacija**
-2. Pomaknite se do **Gumbi na glavnom zaslonu**
-3. Omogućite stavku izbornika **Komentari**
+1. Idite na **Postavke > Audio reproduktor > Personalizacija**
+2. Pomaknite se do **Radnje na glavnom zaslonu**
+3. Omogućite stavku izbornika **Tekst pjesme**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Vratite se na glavni player i dodirnite **gumb audio reda čekanja** nekoliko puta za prebacivanje prikaza i dolazak do zaslona **Komentari**.
+Vratite se na glavni player i dodirnite **gumb audio reda čekanja** nekoliko puta za prebacivanje prikaza i dolazak do zaslona **Tekst pjesme**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Pregledavanje ugrađenih tekstova, komentara ili sinkroniziranih `.lrc` datoteka
 ## Često postavljana pitanja
 
 {{% ls-details title="Kako pregledati ugrađene tekstove na svom iPhoneu?" closed="true" %}}
-Otvorite Evermusic, reproducirajte pjesmu, dodirnite Više radnji u playeru na cijelom zaslonu i odaberite Komentari. Prijeđite prstom na karticu Ugrađeni tekstovi da vidite tekstove pohranjene u tagovima audio datoteke.
+Otvorite Evermusic, reproducirajte pjesmu, dodirnite Više radnji u playeru na cijelom zaslonu i odaberite Tekst pjesme. Prijeđite prstom na karticu Ugrađeni tekstovi da vidite tekstove pohranjene u tagovima audio datoteke.
 {{% /ls-details %}}
 
 {{% ls-details title="Što je LRC datoteka i kako funkcionira?" closed="true" %}}

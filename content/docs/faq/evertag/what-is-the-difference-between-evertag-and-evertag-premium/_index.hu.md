@@ -58,7 +58,7 @@ Az alkalmazás frissítése után látni fogja a Premium státusz képernyőt az
 - Korlátlan kedvencek
 - Korlátlan tag keresések
 - Korlátlan albumborító-keresések
-- Teljes felhasználói felület személyre szabás, beleértve az ikont és a témát
+- Teljes felhasználói felület személyre szabás, beleértve a témákat
 
 | Funkció leírása                                                    | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Az alkalmazás frissítése után látni fogja a Premium státusz képernyőt az
 | Kedvencnek jelölhető fájlok                                        | 10           | Korlátlan       |
 | Napi automatikus audio tag keresések (MusicBrainz)                 | 20           | Korlátlan       |
 | Napi automatikus albumborító-keresések                             | 20           | Korlátlan       |
-| Teljes személyre szabás (egyéni alkalmazásikon, témák, elrendezés) | Nem          | Igen            |
+| Teljes személyre szabás (témák, elrendezés)                       | Nem          | Igen            |
 
-
-## Próbálja ki ingyen a Premiumot
-
-Korlátozott ideig ingyenesen frissíthet a Premium verzióra a "Próbálja ki ingyen a Premiumot" menü segítségével. Egyszerűen nézzen meg egy hirdetést, vagy meséljen barátainak erről az alkalmazásról, hogy ingyen megkapja a Premium verziót.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Mit válasszunk?
 

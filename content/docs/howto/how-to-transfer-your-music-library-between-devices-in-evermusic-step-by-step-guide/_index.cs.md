@@ -17,11 +17,11 @@ V tomto průvodci vás provedeme přenosem celé vaší hudební knihovny — v�
 ## Krok 1: Vytvoření zálohy na prvním zařízení
 
 1. **Otevřete aplikaci na prvním zařízení** (to, které obsahuje vaši hudební knihovnu, seznamy skladeb a připojené cloudové služby).
-2. **Přejděte do Nastavení** a vyberte možnost **Zálohování a obnovení**.
+2. **Přejděte do Nastavení** a vyberte možnost **Zálohovat a obnovit**.
 
 ![Zálohování a obnovení](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. Na obrazovce **Zálohování a obnovení** vyberte položky, které chcete zahrnout do zálohovacího souboru:
+3. Na obrazovce **Zálohovat a obnovit** vyberte položky, které chcete zahrnout do zálohovacího souboru:
    - **Databáze** (zahrnuje vaši hudební knihovnu a seznamy skladeb)
    - **Obaly alb**
    - **Nastavení**
@@ -45,7 +45,7 @@ Klepněte na **Zobrazit soubor** pro zobrazení zálohovacího souboru v adresá
 ## Krok 2: Spuštění serveru Wi-Fi Drive
 
 1. Přejděte do sekce **Připojení** v aplikaci.
-2. Posuňte se dolů na **Připojit přes Wi-Fi** a klepněte na něj.
+2. Posuňte se dolů na **Připojit pomocí Wi-Fi** a klepněte na něj.
 
 ![Připojit přes Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -94,7 +94,7 @@ Klepněte na **Zobrazit soubor** pro zobrazení zálohovacího souboru v adresá
 ![Stáhnout zálohu](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
 4. Přeneste další hudební soubory:
-   - Zkontrolujte složku **Stáhnout** nebo jiné relevantní složky na WebDAV serveru.
+   - Zkontrolujte složku **Stažené soubory** nebo jiné relevantní složky na WebDAV serveru.
 
 ![Přenos hudebních souborů](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
@@ -106,9 +106,9 @@ Cílem je přenést všechny soubory z vašeho prvního zařízení na vaše akt
 
 ## Krok 6: Sledování průběhu přenosu
 
-1. Na druhém zařízení přejděte do sekce **Lokální soubory** (nebo záložka **Stáhnout** na iPadu/Macu).
+1. Na druhém zařízení přejděte do sekce **Místní soubory** (nebo záložka **Stažené soubory** na iPadu/Macu).
 
-2. Klepněte na tlačítko **Aktivita přenosu** v levém horním rohu pro sledování fronty přenosů.
+2. Klepněte na tlačítko **Přenos souborů** v levém horním rohu pro sledování fronty přenosů.
 
 ![Sledování přenosu](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Cílem je přenést všechny soubory z vašeho prvního zařízení na vaše akt
 
 ![Obnovení dokončeno](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Zkontrolujte sekce **Seznamy skladeb** nebo **Hudební knihovna** pro ověření obnovení.
+Zkontrolujte sekce **Playlisty** nebo **Knihovna** pro ověření obnovení.
 
 ![Ověření obnovení](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Zkontrolujte sekce **Seznamy skladeb** nebo **Hudební knihovna** pro ověření
 
 1. Pro nejlepší výsledky přeindexujte svou knihovnu, abyste zajistili úspěšné rozpoznání všech souborů.
 
-2. Přejděte do **Nastavení > Hudební knihovna > Synchronizace offline hudby** a vyberte **Spustit skenování lokálních složek**.
+2. Přejděte do **Nastavení > Knihovna > Skenování místního úložiště** a vyberte **Spustit skenování**.
 
 Dodržením těchto kroků úspěšně přenesete svou hudební knihovnu, seznamy skladeb a nastavení na jiné zařízení. Pokud narazíte na jakékoli problémy, neváhejte se obrátit na podporu.
 

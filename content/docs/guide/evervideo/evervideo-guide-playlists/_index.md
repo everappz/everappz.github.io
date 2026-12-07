@@ -71,9 +71,9 @@ You can access actions for a playlist by tapping the **"..."** button near the p
 - **Play Later** — adds playlist videos to the bottom of the existing player queue.
 - **Edit Image** — change the playlist's cover artwork.
 - **Enable Offline Mode** — turn on offline mode for the playlist. Both existing and new videos are downloaded automatically.
-- **Export Songs List** — export this playlist to **M3U / M3U8 / CSV / TXT**.
+- **Export List** — export this playlist to **M3U / M3U8 / CSV / TXT**.
 - **Add to Archive** — archive this playlist (including m3u file, cover image, and all videos) into a single ZIP (Premium).
-- **Add Videos** — add more videos to the current playlist.
+- **Add Files** — add more videos to the current playlist.
 - **Rename** — rename the playlist.
 - **Delete Playlist** — delete the playlist from the media library. **This action cannot be undone.**
 
@@ -83,11 +83,11 @@ You can access actions by tapping the **"..."** button in the top-right corner o
 
 - **Select** — activate video-selection mode, useful for deleting multiple videos or changing their order.
 - **Play Next / Play Later** — add playlist videos to the queue.
-- **Add Videos** — add new videos to the playlist.
-- **Rearrange Videos** — manually change the order of videos using drag-and-drop.
+- **Add Files** — add new videos to the playlist.
+- **Change the Order of Files** — manually change the order of videos using drag-and-drop.
 - **Rename** — rename the current playlist.
 - **Edit Image** — change the cover artwork.
-- **Export Songs List** — export the playlist to M3U / CSV / TXT.
+- **Export List** — export the playlist to M3U / CSV / TXT.
 - **Add to Archive** — ZIP the current playlist including all videos and m3u file (Premium).
 - **Sort** — change the order of videos in the playlist. Sorting options include **Title, Album, Genre, Rating, Year, Duration, File Name, File Modification Date, File Creation Date,** and **Manual**.
 - **Search** — search for a specific video within the current playlist.
@@ -104,7 +104,7 @@ To change the cover image of a playlist, tap the **"..."** button in the top-rig
 
 ## Adding Videos to a Playlist
 
-Open the playlist and tap the **"..."** button in the top-right corner, then select **Add Videos** to open a dialog. Choose the videos you want to add and confirm by tapping **Done**.
+Open the playlist and tap the **"..."** button in the top-right corner, then select **Add Files** to open a dialog. Choose the videos you want to add and confirm by tapping **Done**.
 
 ## Deleting Multiple Videos from a Playlist
 
@@ -116,16 +116,15 @@ Each video in a playlist has a list of actions, accessible by tapping the **"...
 
 - **Play Next** — adds the video to the top of the player queue.
 - **Play Later** — appends the video to the bottom of the player queue.
-- **Add to a Playlist** — adds the video to another playlist.
+- **Add to Playlist** — adds the video to another playlist.
 - **Add to Favorites** — marks the video as a favorite.
 - **Download** — makes the video available offline.
-- **Edit Tags** — opens the built-in tag editor for changing metadata.
 - **Open In** — exports the video and opens it in another app.
 - **Show in Folder** — reveals the folder where the file is located.
 - **Show in Finder** — for files imported from your Mac, this reveals the folder on your Mac.
 - **Delete from Playlist** — removes the video from the playlist.
-- **Delete from Cloud Service** — deletes the video from the playlist and the cloud service. **Irreversible.**
-- **Delete from Media Library** — deletes the video from the library, leaving the file on storage untouched.
+- **Delete from Cloud Storage** — deletes the video from the playlist and the cloud service. **Irreversible.**
+- **Delete from Library** — deletes the video from the library, leaving the file on storage untouched.
 
 ## Accessibility
 
@@ -134,7 +133,7 @@ Evervideo is fully accessible with **VoiceOver**. Every component has a well-des
 ### Adjusting Video Position in a Playlist with VoiceOver
 
 1. Open a playlist and tap the **More** button.
-2. Select **Rearrange Videos**. The view switches into editing mode.
+2. Select **Change the Order of Files**. The view switches into editing mode.
 3. Tap the reorder indicator icon near the video title to give it focus.
 4. **Double-tap** the reorder indicator icon quickly. On the second tap, do not release your finger — hold it until you hear a sound indicating the cell is ready to be moved.
 5. Move the cell to its new position.

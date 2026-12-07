@@ -33,7 +33,7 @@ Evermusic ialah pemain muzik untuk iOS dan macOS yang bersambung ke storan awan 
 - **Main balik luar talian:** Muat turun fail awan untuk mendengar tanpa internet
 - **Senarai main:** Susun mengikut artis, genre, suasana atau album
 - **Segerak silang peranti:** Pustaka disegerakkan merentasi iPhone, iPad dan Mac
-- **Penyama:** Penyama 10 jalur yang boleh disesuaikan
+- **Penyama suara:** Penyama 10 jalur yang boleh disesuaikan
 - **Harga:** Percuma dengan ciri premium pilihan
 
 **Terbaik untuk:** Pengguna yang menyimpan fail muzik mereka sendiri dalam storan awan dan mahukan pemain khusus dengan sokongan luar talian.

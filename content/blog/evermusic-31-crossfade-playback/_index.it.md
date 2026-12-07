@@ -30,7 +30,7 @@ Il crossfade elimina il silenzio tra le tracce fondendo la fine di un brano con 
 
 Puoi impostare la durata del crossfade da **3 a 15 secondi** o disattivarlo completamente.
 
-`Settings → Audio Player → Crossfade Playback`
+`Impostazioni → Lettore audio → Riproduzione con dissolvenza incrociata`
 
 ### Libreria musicale ridisegnata
 
@@ -41,7 +41,7 @@ L'interfaccia della libreria musicale è stata ricostruita per velocità e chiar
 - Ordina per Nome, Dimensione, Numero traccia, Album o Artista
 - Regola la **velocità di scansione dei metadati** per bilanciare prestazioni e durata della batteria
 
-`Settings → Music Library → Metadata Reading`
+`Impostazioni → Libreria → Scansione dei metadati`
 
 ### Backup e ripristino della libreria musicale
 
@@ -51,14 +51,14 @@ Proteggi i tuoi dati musicali con un backup con un solo tocco:
 - Salva un singolo file di archivio nell'archiviazione cloud collegata
 - Ripristina tutto con un solo tocco su qualsiasi dispositivo
 
-`Settings → Backup & Restore`
+`Impostazioni → Backup e ripristino`
 
 ### Coda del lettore audio migliorata
 
 I nuovi controlli della coda offrono maggiore flessibilità:
 
-- **Riproduci dopo** — inserisci un brano subito dopo la traccia corrente
-- **Riproduci più tardi** — aggiungi brani alla fine della coda
+- **Riprodurre dopo** — inserisci un brano subito dopo la traccia corrente
+- **Riprodurre più tardi** — aggiungi brani alla fine della coda
 - Riordina o rimuovi tracce con gesti semplici
 
 ### Integrazione libreria iPod
@@ -78,9 +78,9 @@ Modifica le credenziali di accesso per qualsiasi servizio cloud collegato senza 
 
 ### Editor tag migliorato
 
-L'**Editor tag audio** ora gestisce la correzione dei metadati in modo più affidabile:
+L'**Editor dei tag audio** ora gestisce la correzione dei metadati in modo più affidabile:
 
-- Usa l'azione **Identifica** per scansionare i nomi dei file e aggiornare automaticamente i tag ID3
+- Usa l'azione **Ricerca automatica dei tag audio** per scansionare i nomi dei file e aggiornare automaticamente i tag ID3
 - Correggi metadati errati o aggiungi informazioni album mancanti in blocco
 
 [Scarica Evermusic dall'App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) e prova queste funzionalità oggi.
@@ -90,7 +90,7 @@ L'**Editor tag audio** ora gestisce la correzione dei metadati in modo più affi
 ## Domande frequenti
 
 {{% ls-details title="Cos'è la riproduzione crossfade in Evermusic?" closed="true" %}}
-La riproduzione crossfade fonde la fine di una traccia con l'inizio della successiva, creando transizioni senza interruzioni. Puoi impostare la durata tra 3 e 15 secondi in Settings → Audio Player → Crossfade Playback.
+La riproduzione crossfade fonde la fine di una traccia con l'inizio della successiva, creando transizioni senza interruzioni. Puoi impostare la durata tra 3 e 15 secondi in Impostazioni → Lettore audio → Riproduzione con dissolvenza incrociata.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso eseguire il backup delle playlist di Evermusic nell'archiviazione cloud?" closed="true" %}}
@@ -102,7 +102,7 @@ Sì. Puoi sfogliare la tua libreria iPod per playlist, album, artisti e generi d
 {{% /ls-details %}}
 
 {{% ls-details title="Come posso correggere i tag dei brani errati in Evermusic?" closed="true" %}}
-Usa l'Editor tag integrato e tocca l'azione Identifica. Evermusic scansiona i nomi dei tuoi file e aggiorna automaticamente i tag ID3 con metadati corretti.
+Usa l'Editor tag integrato e tocca l'azione Ricerca automatica dei tag audio. Evermusic scansiona i nomi dei tuoi file e aggiorna automaticamente i tag ID3 con metadati corretti.
 {{% /ls-details %}}
 
 {{% ls-details title="Quali servizi cloud supporta Evermusic?" closed="true" %}}

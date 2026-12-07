@@ -21,7 +21,7 @@ authors:
 Nový **styl obalu alba na celou obrazovku** poskytuje čistou obrazovku přehrávání bez rušivých prvků. Viditelné jsou pouze základní ovládací prvky, což umožňuje, aby obal alba byl v centru pozornosti.
 
 > Povolte v:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Nastavení > Audio přehrávač > Personalizace > Styl obrazovky přehrávače zvuku`
 
 ## Podpora Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Procházejte svou knihovnu s novými vizuálními styly pro obaly alb:
 - CoverFlow
 
 > Upravte v:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Nastavení > Audio přehrávač > Personalizace > Styl rolování obalů alb`
 
 ## Kompaktní buňky seznamu pro malé obrazovky
 
 Ovládejte rozložení buněk seznamu pomocí **kompaktního režimu**, zmenšeného rozestupu a **menších ikon**. To pomáhá maximalizovat viditelný obsah na menších zařízeních.
 
 > Přizpůsobte v:  
-> `Settings > Personalization > List Cells Style`
+> `Nastavení > Personalizace > Vzhled položek v seznamu`
 
 ## Správa souborů přetažením
 
@@ -65,7 +65,7 @@ Obaly alb se nyní načítají efektivněji v:
 - Cloudových souborech s vloženými obaly
 
 > Povolte podporu vložených obalů pro cloudové soubory v:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Nastavení > Knihovna > Obaly alb > Načíst obaly alb pro online soubory`
 
 ## Oprava obalů knihovny iTunes
 
@@ -86,7 +86,7 @@ Ano. Pokud máte účet Aliyun Drive, můžete ho připojit k Evermusic bez dal�
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu přizpůsobit styl posouvání obalů alb?" closed="true" %}}
-Ano. Přejděte do Settings > Audio Player > Personalization > Album Covers Scrolling Style a vyberte z šesti možností: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder nebo CoverFlow.
+Ano. Přejděte do Nastavení > Audio přehrávač > Personalizace > Styl rolování obalů alb a vyberte styl, například Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder nebo Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje minimální přehrávač se všemi zařízeními?" closed="true" %}}

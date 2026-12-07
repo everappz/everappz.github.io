@@ -2,12 +2,12 @@
 title: "Setări"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Explorați fiecare setare din Evervideo — Player Media (Picture-in-Picture, decodare H.264 / HEVC hardware, egalizator video, scalare, rotire, viewport VR), Audio (egalizator, rată eșantionare, canale, buffer IO, mod mixt), Subtitrări (primare / secundare, font, fișier extern, libass), Biblioteca Media, Manager Fișiere, Wi-Fi Drive, Widget-uri, Personalizare, Limbă, Cod Acces, Backup și Restaurare — pentru iPhone, iPad și Mac."
+description: "Explorați fiecare setare din Evervideo — Player multimedia (egalizator video, scalare, rotire, mod de afișare, cadre pe secundă), Audio (egalizator, rată eșantionare, canale, buffer IO, mod mixt), Subtitrări (pistă de subtitrări, fișier subtitrare, dimensiune font, libass), Bibliotecă, Manager Fișiere, Wi-Fi Drive, Widget-uri, Personalizare, Limbă, Cod Acces, Backup și Restaurare — pentru iPhone, iPad și Mac."
 keywords: [
   "setări Evervideo", "configurare player video", "upgrade Premium Evervideo",
   "setări picture-in-picture", "setări egalizator video",
   "mod scalare video", "rotire video", "decodor hardware iPhone",
-  "setări subtitrări", "subtitrări secundare iOS", "setări libass",
+  "setări subtitrări", "setări libass",
   "fișier subtitrări extern", "font subtitrări",
   "setări egalizator audio", "rată eșantionare ieșire audio",
   "canale ieșire audio", "durată buffer IO", "mod mixt audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Ecranul Setări este centrul de control al Evervideo. De aici puteți face upgrade la Premium, configura motoarele video și audio (codecuri de sistem sau FFmpeg), gestiona Picture-in-Picture, configura subtitrări (primare, secundare, libass, fișiere externe, fonturi), organiza biblioteca media, configura managerul de fișiere, activa widget-uri pe ecranul principal, face backup datelor și accesa ajutor și informații legale. Secțiunile sunt grupate sub anteturi: Achiziții și Actualizări, Preferințe aplicație, Ajutor, Legal și Confidențialitate.
+Ecranul Setări este centrul de control al Evervideo. De aici puteți face upgrade la Premium, configura motoarele video și audio (codecuri de sistem sau FFmpeg), configura subtitrări (pistă de subtitrări, fișier subtitrare, dimensiune font, libass), organiza biblioteca media, configura managerul de fișiere, activa widget-uri pe ecranul principal, face backup datelor și accesa ajutor și informații legale. Secțiunile sunt grupate sub anteturi: Achiziții și actualizări, Preferințe aplicație, Ajutor, Feedback și altele, Aspecte legale și confidențialitate.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ecranul Principal Setări Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ Pentru a restaura achiziția pe un dispozitiv nou, folosiți meniul **Achiziții
   {{< ls-card title="" subtitle="Meniul Achiziții în Setările Evervideo" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Încercați Premium Gratuit
-
-Puteți face upgrade la versiunea Premium gratuit, pentru o perioadă limitată, folosind acest meniu. Vizionați doar o reclamă sau spuneți prietenilor despre aplicație.
-
 ## Actualizare Software
 
 Atingeți **Actualizare Software** pentru a verifica dacă o versiune mai nouă a Evervideo este disponibilă pe App Store.
@@ -66,7 +62,7 @@ Atingeți **Actualizare Software** pentru a verifica dacă o versiune mai nouă 
 
 Acest meniu este disponibil după lansarea unei versiuni noi. Afișează un rezumat al modificărilor și noilor funcții din cea mai recentă actualizare.
 
-## Player
+## Player multimedia
 
 Tot ce este legat de redare se află aici — audio, video, subtitrări, dispozitive, personalizare, cache și temporizatorul de repaus.
 
@@ -74,29 +70,25 @@ Tot ce este legat de redare se află aici — audio, video, subtitrări, dispozi
 
 Aceste setări acoperă aspectele fundamentale ale playerului.
 
-- **Mod Repetare** — alegeți cum se comportă playerul când un videoclip se termină:
-  - **Repetare Toate** — repetă fiecare videoclip din coadă.
-  - **Repetare Unul** — repetă doar videoclipul curent.
-  - **Oprire la Final** — face pauză când videoclipul curent se termină.
-  - **Fără Repetare** — redă coada o singură dată fără a repeta.
-- **Mod Amestecare** — aleatoriza ordinea videoclipurilor din coadă (**Activat** sau **Dezactivat**).
-- **Salvare Poziție Redare** — salvează și restaurează poziția de redare pentru videoclipurile din bibliotecă.
-- **Salvare Stare Player** — păstrează starea playerului înainte de a închide aplicația, astfel puteți relua de unde ați lăsat.
+- **Repetare** — alegeți cum se comportă playerul când un videoclip se termină:
+  - **Toate** — repetă fiecare videoclip din coadă.
+  - **Unu** — repetă doar videoclipul curent.
+  - **Oprire** — redarea se oprește când coada se termină.
+  - **Dezactivat** — niciun videoclip din coadă nu se repetă.
+- **Amestecare** — aleatoriza ordinea videoclipurilor din coadă (**Activat** sau **Dezactivat**).
+- **Salvați poziția de redare** — salvează și restaurează poziția de redare pentru videoclipurile din bibliotecă.
+- **Salvare coadă de redare** — salvează coada de redare înainte de a închide aplicația; atingeți butonul de redare pentru a restaura ultima coadă salvată.
 
 ### Video
 
 Configurați cum Evervideo decodifică și randează video.
 
-- **Decodare Hardware H.264** — activați / dezactivați decodarea AVC accelerată hardware. Folosiți când performanța bateriei și temperatura contează; dezactivați pentru compatibilitate cu profiluri exotice.
-- **Decodare Hardware H.265 (HEVC)** — același lucru pentru HEVC. iPhone-urile, iPad-urile și Mac-urile moderne decodifică HEVC eficient.
-- **Format Pixeli Preferat** — alegeți formatul de pixeli pe care playerul îl prezintă renderizatorului (valorile implicite sunt ajustate pentru dispozitiv).
-- **FPS Preferat** — setați un FPS țintă de redare. Util pentru a se potrivi cu o rată de reîmprospătare specifică a monitorului.
-- **Mod Scalare Video** — Ajustare / Umplere / Întindere / Original. Determină cum imaginea umple zona de afișare.
-- **Mod Afișare Video** (iOS / iPadOS) — cum este prezentat videoclipul în vizualizarea playerului.
-- **Rotire Video** — rotiți manual imaginea 0° / 90° / 180° / 270° (util pentru videoclipuri înregistrate cu orientarea greșită).
+- **Pistă video** — alegeți fluxul video când un fișier are mai multe.
+- **Cadre pe secundă preferate** — setați un FPS țintă de redare. Util pentru a se potrivi cu o rată de reîmprospătare specifică a monitorului.
+- **Mod de scalare video** — Ajustare la ecran / Umple ecranul / Întindere pentru umplere. Determină cum imaginea umple zona de afișare.
+- **Mod de afișare video** (iOS / iPadOS) — **Mod standard**, **Mod VR** pentru videoclipuri 360° (rotirea dispozitivului schimbă unghiul de vizualizare) sau **Modul VR Box** pentru o cască VR (ecran împărțit).
+- **Mod de rotație video** — rotiți manual imaginea 0° / 90° / 180° / 270° sau oglindiți-o (util pentru videoclipuri înregistrate cu orientarea greșită).
 - **Egalizator Video** — reglați luminozitatea, contrastul, saturația și nuanța cu previzualizare în timp real. Preset-urile personalizate pot fi **exportate și importate**.
-- **Viewport VR** (iOS / iPadOS) — pentru videoclipuri sferice 360°. Trageți pentru a privi în jur, ciupiți pentru a mări.
-- **Picture-in-Picture (PiP)** (iOS / iPadOS) — activați suportul PiP; aplicația va comuta la o fereastră flotantă de player când trimiteți aplicația în fundal sau atingeți butonul PiP.
 
 ### Audio
 
@@ -104,18 +96,18 @@ Configurați redarea și ieșirea audio.
 
 - **Pistă Audio** — alegeți fluxul audio când un videoclip are mai multe (comentariu, dublaj etc.).
 - **Egalizator Audio** — EQ de 10 benzi cu preset-uri și preamplificator. Preset-urile personalizate pot fi exportate / importate.
-- **Rată Eșantionare Ieșire Audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Util cu DAC-uri externe.
-- **Număr Canale Ieșire Audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS și mai mult.
+- **Rata de eșantionare a ieșirii audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Util cu DAC-uri externe.
+- **Numărul de canale de ieșire audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS și mai mult.
 - **Durată Preferată Buffer IO Ieșire Audio** — valoarea tipică pentru redare hi-res cu latență scăzută este aproximativ 5 ms (0,005 s). Ajustați pentru hardware-ul dvs.
-- **Mod Ieșire Audio** (numai iOS) — modul mixt permite amestecarea audio Evervideo cu alte aplicații.
+- **Mod de ieșire audio** (numai iOS) — modul mixt permite amestecarea audio Evervideo cu alte aplicații.
 
 ### Subtitrări
 
 Evervideo include suport complet pentru subtitrări.
 
-- **Pistă Subtitrări** — alegeți dintre pistele de subtitrări încorporate în fișier.
-- **Fișier Subtitrări Extern** — încărcați un fișier extern `.srt`, `.vtt`, `.ass` sau `.ssa` de pe dispozitiv sau orice serviciu cloud conectat.
-- **Font** — alegeți un font pentru pista primară de subtitrări.
+- **Pistă de subtitrări** — alegeți dintre pistele de subtitrări încorporate în fișier.
+- **Fișier subtitrare** — încărcați un fișier extern `.srt`, `.vtt`, `.ass` sau `.ssa` de pe dispozitiv sau orice serviciu cloud conectat.
+- **Dimensiune font subtitrări** — alegeți dimensiunea fontului folosit pentru afișarea subtitrărilor.
 
 ### Dispozitive (Numai iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Alegeți un dispozitiv **AirPlay** sau **Google Chromecast** pentru ieșire vide
 
 ### Personalizare
 
-- **Stil Layout Player** — Minimal (implicit pentru Evervideo), Jos, Antic, Clasic și mai mult.
-- **Acțiuni Ecran Principal** — alegeți ce butoane apar pe ecranul principal al playerului.
-- **Controale Ecran de Blocare** — Omitere Timp, Adăugare Marcaj, Adăugare la Preferințe.
-- **Intervale Omitere Timp** — alegeți intervalul de timp pentru butoanele de omitere (5 s, 10 s, 15 s, 30 s etc.).
-- **Stil Derulare Coperte Album** — stilul preferat de derulare pentru coperte.
-- **Elemente Suplimentare** — Informații Format Audio, Cursor Volum.
+- **Stil ecran player multimedia** — Stil aliniat la bază (implicit pentru Evervideo), Stil aliniat sus, Stil aliniat la centru și Stil minimal.
+- **Acțiuni pe ecranul principal** — alegeți ce butoane apar pe ecranul principal al playerului.
+- **Controale de redare pe ecranul de blocare** — Salt înainte / înapoi în timp, Adăugare Marcaj, Adăugați la favorite și altele.
+- **Salt înainte în timp** / **Salt înapoi în timp** — alegeți **Interval de timp** pentru butoanele de salt (5 s, 10 s, 15 s, 30 s etc.).
 
 ### Încărcare Fișier
 
-Configurați cum datele video sunt transmise din rețea.
+Configurați cum datele video sunt transmise din rețea. Această secțiune se află în **General**.
 
-- **Tip Rețea** — numai Wi-Fi, sau Wi-Fi + Celular.
-- **Timp Pre-încărcare** — lungimea bufferului pentru o redare mai fluidă pe rețele lente.
+- **Tip de rețea** — numai Wi-Fi, sau Wi-Fi + Celular.
+- **Timp de preîncărcare** — lungimea bufferului pentru o redare mai fluidă pe rețele lente.
 - **Folosire URL Direct** — când este suportat, folosiți un URL direct pentru încărcare mai rapidă.
 
 ### Cache Redare
@@ -146,15 +136,15 @@ Videoclipurile din coada playerului sunt descărcate automat pentru a asigura o 
 
 Activați un temporizator pentru a opri automat redarea după o perioadă specificată. Atingeți pictograma de configurare pentru **modul precis** cu granularitate minut cu minut.
 
-## Biblioteca Media
+## Bibliotecă
 
 Gestionați sincronizarea automată, metadatele, copertele de album, listele de redare, recente și favorite.
 
-### Citire Metadate
+### Scanare metadate
 
-Când adăugați videoclipuri în bibliotecă, cititorul de metadate le scanează în fundal și le organizează după Album și Gen. Puteți ajusta viteza de scanare, dezactiva cititorul sau declanșa o re-scanare completă cu **Reîncărcare metadate**. **Normalizare Codificare Metadate** corectează automat codificările de caractere defecte (comune cu fișierele de pe PC-uri Windows).
+Când adăugați videoclipuri în bibliotecă, cititorul de metadate le scanează în fundal și le organizează după Album și Gen. Puteți ajusta viteza de scanare, dezactiva cititorul sau declanșa o re-scanare completă cu **Reîncărcare metadate**. **Normalizare codificare metadate** corectează automat codificările de caractere defecte (comune cu fișierele de pe PC-uri Windows).
 
-### Sincronizare Online
+### Scanare a stocării în cloud
 
 Adăugați automat videoclipuri din serviciile cloud conectate și serverele media în bibliotecă. Alegeți ce foldere să scaneze, configurați cât de des ar trebui să sincronizeze aplicația și porniți / opriți sincronizarea manual. Sincronizarea online funcționează numai cât timp aplicația este activă — pentru biblioteci mari, folosiți versiunea de desktop și transferați biblioteca sincronizată cu **Backup și Restaurare**.
 
@@ -164,16 +154,16 @@ Când marcați un folder cloud ca disponibil offline, acesta apare în **Fișier
 
 ### Personalizare
 
-- **Stil Ecran Bibliotecă Media** — Meniu Simplu, Meniu Grupat, Meniu cu File.
-- Comutați dacă să afișați coperte de album mari în ecranele de detaliu.
+- **Stil ecran bibliotecă** — Meniu simplu sau Meniu cu taburi.
+- **Afișați coperțile albumelor** — comutați dacă să afișați coperte de album mari în ecranele de detaliu.
 
 ### Coperte Album
 
-- **Tip Rețea** — Wi-Fi sau Wi-Fi + Celular.
-- **Încărcare Coperte Album pentru Fișiere Online** — extragere artă încorporată din fișierele cloud (folosește date suplimentare).
+- **Tip de rețea** — Wi-Fi sau Wi-Fi + Celular.
+- **Încărcați coperțile albumelor pentru fișierele online** — extragere artă încorporată din fișierele cloud (folosește date suplimentare).
 - **Căutare în Folder** — folosiți imagini JPEG / PNG din același folder când un videoclip nu are copertă încorporată.
-- **Calitate Copertă** — ajustați rezoluția la care copertele sunt stocate în cache.
-- **Afișare în Folder** / **Ștergere Toate** — gestionați cache-ul de artă.
+- **Calitate** — ajustați rezoluția la care copertele sunt stocate în cache.
+- **Afișați în folder** / **Ștergeți tot** — gestionați cache-ul de artă.
 
 ### Liste de redare
 
@@ -183,15 +173,15 @@ Activați adăugarea aceluiași videoclip de două ori într-o listă de redare 
 
 Gestionați lista de videoclipuri redate recent — schimbați dimensiunea, ștergeți sau exportați ca M3U / CSV / TXT.
 
-### Preferințe
+### Favorite
 
-- **Editare Simultană** — oglindire preferințe între biblioteca media și secțiunea de fișiere.
+- **Editare simultană** — oglindire preferințe între bibliotecă și secțiunea de fișiere.
 - **Ștergere Listă** — curățați lista de preferințe.
-- **Export Listă Melodii** — exportați preferințele ca M3U / CSV / TXT.
+- **Exportare listă** — exportați preferințele ca M3U / CSV / TXT.
 
-### Ștergere Bibliotecă Media
+### Ștergeți biblioteca
 
-Ștergeți baza de date a bibliotecii media. Fișierele video și audio din stocare rămân neatinse.
+Ștergeți baza de date a bibliotecii. Fișierele video și audio din stocare rămân neatinse.
 
 ## Cod de Acces
 
@@ -201,18 +191,18 @@ Protejați Evervideo cu un **cod PIN numeric de 4 cifre**. Când este activat, v
 
 Controlează cum sunt transferate, stocate și previzualizate fișierele.
 
-- **Transferuri Fișiere** — preferința de rețea (numai Wi-Fi sau Wi-Fi + Celular).
-- **Numărul Maxim de Sarcini Paralele** — setați numărul de fire paralele de descărcare.
-- **Sarcini Transfer Fișiere** — vedeți încărcările și descărcările active în prezent.
+- **Tip de rețea pentru transferurile de fișiere** — numai Wi-Fi sau Wi-Fi și date mobile.
+- **Limită transferuri paralele de fișiere** — setați numărul de fire paralele de descărcare.
+- **Sarcini de transfer de fișiere** — vedeți încărcările și descărcările active în prezent.
 - **Transferuri în Fundal** — permiteți descărcări când aplicația este în fundal.
 - **Salvare Fișiere Descărcate În** — directorul de descărcări implicit.
 - **Foldere offline sincronizate** — gestionați folderele în modul offline.
-- **Interval de Timp** — cât de des folderele offline sunt verificate pentru modificări.
-- **Afișare Nume Fișiere Complete** — afișați extensiile în managerul de fișiere.
+- **Interval de sincronizare pentru folderele offline** — cât de des folderele offline sunt verificate pentru modificări.
+- **Afișați toate extensiile numelor de fișiere** — afișați extensiile în managerul de fișiere.
 - **Editare Fișiere Online** — dezactivați pentru a trece în modul numai citire pentru serviciile cloud conectate.
-- **Copiere Fișiere la Deschidere** — cum să gestionați fișierele importate din alte aplicații.
-- **Miniaturi pentru Fișiere** — gestionați miniaturile de fișiere generate.
-- **Ștergere Fișiere Temporare** — curățați folderul de cache al aplicației.
+- **La deschiderea fișierelor externe în această aplicație** — alegeți **Copiați întotdeauna fișierele la deschidere** sau **Nu copiați fișierele la deschidere**.
+- **Stocare miniaturi** — gestionați miniaturile de fișiere generate.
+- **Fișiere temporare** — atingeți **Ștergeți tot** pentru a curăța folderul de cache al aplicației.
 
 ## Wi-Fi Drive
 
@@ -230,25 +220,22 @@ Personalizați interfața utilizatorului pentru a se potrivi preferințelor dvs.
 
 - **Pictogramă Aplicație** — pictogramă alternativă a Ecranului Principal (Premium).
 - **Schemă de Culori** — Întunecat, Luminos sau Implicit (urmează aspectul sistemului).
-- **Stil Fundal** — Copertă Album Neclară sau culoare solidă.
-- **Aspectul Elementelor din Listă** — ajustare automată a înălțimii rândului; afișare miniaturi mai mici.
-- **Limita de Încărcare a Conținutului** — activați / dezactivați paginarea.
-- **Stilul Ecranului Fișiere** — Meniu Simplu sau Meniu Grupat.
-- **Stilul Ecranului Bibliotecă Media** — Meniu Simplu / Grupat / cu File.
-- **Stilul Ecranului Player** — Minimal / Jos / Antic / Clasic.
+- **Elemente pe pagină** — activați / dezactivați paginarea.
+- **Stil ecran bibliotecă** — mutat în **Bibliotecă → Personalizare** (Meniu simplu / cu taburi).
+- **Stil ecran player multimedia** — mutat în **Player multimedia → Personalizare** (Stil aliniat la bază / aliniat sus / aliniat la centru / minimal).
 - **Stilul Meniului Contextual** — meniu sistem sau stil foaie inferioară.
 
 ## Fereastră
 
-Disponibil pe Mac și Catalyst. Configurați preferințele legate de fereastră, cum ar fi dimensiunea implicită și comportamentul la lansare.
+Configurați preferințele legate de fereastră: deschideți o **Fereastră nouă** pe dispozitivele care acceptă mai multe ferestre și (pe iPhone și iPad) setați comportamentul **Blocare automată**.
 
-## Ecran
+## Prevenire blocare ecran
 
-Alegeți dacă ecranul ar trebui să rămână activ în timp ce utilizați aplicația.
+În **Fereastră → Blocare automată** (iPhone și iPad), activați **Prevenire blocare ecran** pentru a menține ecranul activ în timp ce utilizați aplicația.
 
 ## Accesibilitate
 
-Activați **Modul Text** pentru a ascunde imaginile în interfața utilizatorului. Modul Text este activat automat când VoiceOver este activ.
+Activați **Mod text** pentru a ascunde imaginile în interfața utilizatorului. Modul Text este activat automat când VoiceOver este activ.
 
 ## Limbă
 
@@ -258,8 +245,8 @@ Schimbați limba aplicației și înlocuiți valoarea implicită a sistemului. M
 
 Faceți backup la toate datele aplicației sau migrați-le pe alt dispozitiv. Alegeți ce să includeți:
 
-- **Baza de Date** — intrările bibliotecii media, listele de redare, evaluările, preferințele, istoricul de vizionare. Fișierele offline nu sunt incluse pentru a menține dimensiunea fișierului gestionabilă.
-- **Coperte Album** — arta dvs. în cache.
+- **Bază de date** — intrările bibliotecii media, listele de redare, evaluările, preferințele, istoricul de vizionare. Fișierele offline nu sunt incluse pentru a menține dimensiunea fișierului gestionabilă.
+- **Coperți de album** — arta dvs. în cache.
 - **Setări** — setările aplicației dvs.
 
 Atingeți **Backup Date Aplicație** pentru a porni backup-ul. Pentru a restaura pe un dispozitiv nou, mutați fișierul de backup prin iCloud Drive, AirDrop sau orice serviciu cloud conectat și deschideți-l pe noul dispozitiv.
@@ -280,7 +267,7 @@ Trimiteți feedback-ul dvs. echipei de asistență direct din aplicație, cu inf
 
 Partajați Evervideo cu prietenii dvs. pentru a răspândi vestea.
 
-## Descoperiți Mai Multe Aplicații
+## Obțineți mai multe aplicații
 
 Explorați alte aplicații de la Everappz.
 
@@ -291,10 +278,6 @@ Citiți termenii și condițiile înainte de a utiliza aplicația.
 ## Politica de Confidențialitate
 
 Citiți politica de confidențialitate pentru a înțelege practicile noastre de gestionare a datelor.
-
-## Analiză și Colectare Date
-
-Verificați ce servicii sunt activate pentru analiză și colectare de date și dezactivați-le pe cele pe care nu le doriți.
 
 ## Notificări Legale
 

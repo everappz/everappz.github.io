@@ -62,7 +62,7 @@ Voit valita **kertaluonteisen elinikäisen oston** tai **kaksi tilausvaihtoehtoa
 
 Kun syötät käyttäjätunnuksesi ja salasanasi, sovellus näyttää sinulle pilvipalveluntarjoajan virallisen valtuutussivun, ja koko valtuutusprosessi tapahtuu Flacboxin ulkopuolella. Pilvipalveluntarjoaja lähettää sitten **auth-tokenin** sovellukselle onnistuneen valtuutuksen jälkeen, ja tätä tokenia käytetään API-kutsuihin.<br><br>
 
-Auth-token on digitaalinen avain, joka sallii kolmansien osapuolten sovellusten vuorovaikuttaa pilvitallennustilan kanssa. Token tallennetaan laitteellesi **Applen turvalliseen järjestelmätallennustilaan (Keychain)**, joka on salattu levossa ja suojattu laitteesi salakoodilla tai biometrisellä lukolla. Ladatut tiedostot tallennetaan sovelluksen **Dokumentit**-hakemistoon; voit poistaa ne milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br><br>
+Auth-token on digitaalinen avain, joka sallii kolmansien osapuolten sovellusten vuorovaikuttaa pilvitallennustilan kanssa. Token tallennetaan laitteellesi **Applen turvalliseen järjestelmätallennustilaan (Keychain)**, joka on salattu levossa ja suojattu laitteesi salakoodilla tai biometrisellä lukolla. Ladatut tiedostot tallennetaan sovelluksen **Asiakirjat**-hakemistoon; voit poistaa ne milloin tahansa sisäänrakennetun tiedostonhallinnan avulla.<br><br>
 
 Sovellus **ei jaa mitään tietoja** yhdistettyjen pilvipalvelutilien tiedoista Everappzille, mainostajille tai kolmansille osapuolille. Voit peruuttaa pääsyn pilvitiliisi milloin tahansa avaamalla tilin asetussivun verkkoselaimessasi. Peruuttaaksesi auth-tokenin, kirjaudu pilvitiliisi verkossa, siirry tietoturva- tai yhdistettyjen sovellusten sivulle ja poista Flacboxin merkintä.<br><br>
 
@@ -76,16 +76,16 @@ Voit myös katkaista pilvitilin yhteyden itse sovelluksen sisällä — kun teet
 
 - Avaa **Soittolistat**-osio.<br>
 - Napauta **+**-painiketta tai **«...»**-painiketta oikeassa yläkulmassa ja valitse **Uusi soittolista**.<br>
-- Syötä soittolistan nimi ja napauta **Tallentaa**. **Lisää kappaleita** -valintaikkuna ilmestyy.<br>
+- Syötä soittolistan nimi ja napauta **Tallenna**. **Lisää kappaleita** -valintaikkuna ilmestyy.<br>
 - Valitse kappaleet, jotka haluat lisätä soittolistaan, ja napauta sitten **Valmis**.<br><br>
 
-Oletusarvoisesti jokainen laulu voidaan lisätä soittolistaan vain kerran. Salliaksesi kaksoiskappaleet, ota käyttöön **Asetukset → Musiikkikirjasto → Soittolistat → Kaksoiskappaleet soittolistassa → Ota käyttöön**. Voit myöhemmin muuttaa kappalejärjestystä, nimetä soittolistan uudelleen, muokata sen kansikuvaa, arkistoida sen ZIP-tiedostona ja viedä sen M3U-, CSV- tai TXT-muotoon.<br><br>
+Oletusarvoisesti jokainen laulu voidaan lisätä soittolistaan vain kerran. Salliaksesi kaksoiskappaleet, ota käyttöön **Asetukset → Kirjasto → Soittolistat → Päällekkäiset kohteet soittolistassa**. Voit myöhemmin muuttaa kappalejärjestystä, nimetä soittolistan uudelleen, muokata sen kansikuvaa, arkistoida sen ZIP-tiedostona ja viedä sen M3U-, CSV- tai TXT-muotoon.<br><br>
 
 [Lue lisää](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä pilvipalveluja, mediapalvelimia ja protokollia Flacbox tukee?" closed="true" %}}
-**Flacbox tukee käytännöllisesti katsoen kaikkia suosittuja pilvitallennuspalveluja, itse isännöityjä mediapalvelimia, tiedostonjakoprotokollia ja S3-yhteensopivia objektitallennustiloja — kaikki yhdestä Yhdistä pilvitallennustilaan -näytöltä.**<br><br>
+**Flacbox tukee käytännöllisesti katsoen kaikkia suosittuja pilvitallennuspalveluja, itse isännöityjä mediapalvelimia, tiedostonjakoprotokollia ja S3-yhteensopivia objektitallennustiloja — kaikki yhdestä Yhdistä pilvitallennus -näytöltä.**<br><br>
 
 **Henkilökohtainen pilvitallennustila:** iCloud Drive · Google Drive · Dropbox · OneDrive (henkilökohtainen ja yritys) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -106,10 +106,10 @@ Jokainen yhteys käyttää palvelun **virallista SDK:ta tai avointa protokollaa*
 **Avaa äänisoittimen näyttö, napauta Ekvalisaattori-kuvaketta, kytke ekvalisaattori päälle ja valitse joko esiasetus tai liikuta liukusäätimiä luodaksesi oman.**<br><br>
 
 - Avaa **Äänisoitin**-näyttö.<br>
-- Napauta **Ekvalisaattori**-kuvaketta näytön alaosassa.<br>
+- Napauta **Taajuuskorjain**-kuvaketta näytön alaosassa.<br>
 - Kytke kytkin ekvalisaattorinäytön oikeassa yläkulmassa aktivoidaksesi sen.<br>
 - Valitse yksi käytettävissä olevista esiasetuksista (Rock, Pop, Dance, Disco, Classical, Jazz, Acoustic, Bass Booster ja lisää) tai vedä kaistaliukusäätimiä luodaksesi oman esiasetuksesi.<br>
-- Käytä **esivahvistinta** kokonaiskoristuksen lisäämiseen tai vähentämiseen. Napauta **Tallentaa** säilyttääksesi mukautetun esiasetuksesi millä tahansa nimellä.<br><br>
+- Käytä **esivahvistinta** kokonaiskoristuksen lisäämiseen tai vähentämiseen. Napauta **Tallenna** säilyttääksesi mukautetun esiasetuksesi millä tahansa nimellä.<br><br>
 
 Flacbox käyttää **10-kaistaekvalisaattoria**, ja EQ on saatavilla myös AirPlay-, Chromecast- ja CarPlay-toiston aikana. Meillä on täydellinen opas täällä:<br>
 [Ääniekvalisaattorin käyttö iPhonella, iPadilla, Macilla Evermusicin ja Flacboxin avulla](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
@@ -118,12 +118,12 @@ Flacbox käyttää **10-kaistaekvalisaattoria**, ja EQ on saatavilla myös AirPl
 {{% ls-details title="Miten otan offline-tilan käyttöön Flacboxissa?" closed="true" %}}
 **Yhdistä pilvipalvelu, etsi musiikkikansio, napauta «Lisää toimintoja → Ota offline-tila käyttöön» — kansio ja kaikki siihen lisätyt uudet tiedostot ladataan automaattisesti kohtaan Paikalliset tiedostot → Offline-kansiot.**<br><br>
 
-- **Pilvipalvelun yhdistäminen:** Avaa **Yhteydet**-välilehti. Valitse **Yhdistä pilvipalvelu** ja seuraa ohjeita.<br>
+- **Pilvipalvelun yhdistäminen:** Avaa **Yhteydet**-välilehti. Valitse **Yhdistä pilvitallennus** ja seuraa ohjeita.<br>
 - **Siirry musiikkikansioon:** Avaa yhdistetty pilvipalvelu ja etsi musiikkikansiosi.<br>
 - **Ota offline-tila käyttöön:** Napauta **«...»**-painiketta kansion nimen vieressä ja valitse **Ota offline-tila käyttöön**.<br>
 - **Lataa sisältö:** Valittu kansio ja kaikki sen sisältö ladataan kohtaan **Paikalliset tiedostot → Offline-kansiot**.<br>
 - **Automaattiset päivitykset:** Sovellus skannaa jatkuvasti muutoksia. Online-kansioon lisätyt uudet tiedostot ladataan automaattisesti.<br>
-- **Skannauksen aikakatkaisun määrittäminen:** Siirry kohtaan **Asetukset → Tiedostonhallinta → Offline-kansiot → Aikaväli** asettaaksesi skannaustaajuuden.<br>
+- **Skannauksen aikakatkaisun määrittäminen:** Siirry kohtaan **Asetukset → Tiedostonhallinta → Offline-kansioiden synkronointiväli** asettaaksesi skannaustaajuuden.<br>
 - **Manuaalinen synkronointi:** Synkronoidaksesi manuaalisesti, siirry kohtaan **Asetukset → Tiedostonhallinta → Offline-kansiot → Synkronoidut offline-kansiot**. Napauta **«...»** ja valitse **Aloita synkronointi**.<br><br>
 
 [Lue lisää](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -135,10 +135,10 @@ Flacbox käyttää **10-kaistaekvalisaattoria**, ja EQ on saatavilla myös AirPl
 Sovellus skannaa kansion sisällön, lisää löydetyt äänitiedostot soittimen jonoon ja toistaa ne suoraan alkuperäisestä sijainnistaan kopioimatta mitään sovelluspakettiin.<br><br>
 
 **Kansion lisääminen Suosikkeihin nopeaa pääsyä varten**<br>
-Avaa **Paikalliset tiedostot** -näyttö, vieritä kohtaan **Pikakäyttö** ja napauta **Suosikit** päästäksesi **Suosikkitiedostot**-näyttöön. Napauta lisätoimintojen painiketta **«...»** oikeassa yläkulmassa ja valitse **Lisää kansio**. Siirry haluamaasi kansioon ja napauta **Avaa** vahvistaaksesi. Kansiosi lisätään kohtaan **Suosikkitiedostot**, mikä antaa sinulle nopean pääsyn musiikkiisi toistamatta vaiheita.<br><br>
+Avaa **Paikalliset tiedostot** -näyttö, vieritä kohtaan **Nopea pääsy** ja napauta **Suosikit** päästäksesi **Suosikkitiedostot**-näyttöön. Napauta lisätoimintojen painiketta **«...»** oikeassa yläkulmassa ja valitse **Lisää kansio**. Siirry haluamaasi kansioon ja napauta **Avaa** vahvistaaksesi. Kansiosi lisätään kohtaan **Suosikkitiedostot**, mikä antaa sinulle nopean pääsyn musiikkiisi toistamatta vaiheita.<br><br>
 
 **Paikallisten tiedostojen tuominen musiikkikirjastoon**<br>
-Jos haluat mieluummin järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa **Musiikkikirjasto**-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse **+ Lisää musiikkia**. Valitse **Paikalliset tiedostot** -valikkokohta, vieritä alas **Tiedostot tässä iPhonessa** -osioon ja napauta **Avaa tiedostot…**. Valitse tiedostot, jotka haluat lisätä, ja napauta **Avaa** vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne musiikkikirjastoosi järjestäen ne metatietojen, kuten artistin, albumin ja genren mukaan.<br><br>
+Jos haluat mieluummin järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa **Kirjasto**-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse **+ Lisää musiikkia**. Valitse **Paikalliset tiedostot** -valikkokohta, vieritä alas **Tiedostot tässä iPhonessa** -osioon ja napauta **Avaa tiedostot…**. Valitse tiedostot, jotka haluat lisätä, ja napauta **Avaa** vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne musiikkikirjastoosi järjestäen ne metatietojen, kuten artistin, albumin ja genren mukaan.<br><br>
 
 **Paikallisten tiedostojen lisääminen soittolistaan**<br>
 Lisätäksesi paikallisia tiedostoja soittolistaan, avaa **Soittolistat**-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa. Valitse **+ Uusi soittolista**, syötä nimi uudelle soittolistallesi ja valitse seuraavalla näytöllä **Paikalliset tiedostot** -vaihtoehto. Vieritä alas **Tiedostot tässä iPhonessa** -osioon ja napauta **Avaa tiedostot…**. Valitse äänitiedostot, jotka haluat lisätä, ja napauta **Avaa** vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappalejärjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
@@ -147,18 +147,18 @@ Lisätäksesi paikallisia tiedostoja soittolistaan, avaa **Soittolistat**-näytt
 {{% /ls-details %}}
 
 {{% ls-details title="Miten voin jatkaa soittolistan toistoa siitä mihin jäin?" closed="true" %}}
-**Ota Tallenna äänisoittimen tila käyttöön kohdassa Asetukset → Äänisoitin → Yleinen, napauta sitten Jatka toistoa minkä tahansa soittolistan, albumin, artistin tai kansion yläosassa jatkaaksesi toistoa täsmälleen viimeisestä sijainnista.**<br><br>
+**Ota Tallenna toistojono käyttöön kohdassa Asetukset → Äänisoitin → Yleinen, napauta sitten Jatka toistoa minkä tahansa soittolistan, albumin, artistin tai kansion yläosassa jatkaaksesi toistoa täsmälleen viimeisestä sijainnista.**<br><br>
 
-Kun vaihdat toiseen soittolistaan ja palaat takaisin, näet neljä toimintoa yläreunan työkalupalkissa albumin kansikuvan alla: **Haku, Jatka toistoa, Toista kaikki** ja **Sekoita kaikki**. Napauta **Jatka toistoa** jatkaaksesi soittolistan toistoa viimeisestä tallennetusta tilasta ja mediasijainnista. Voit myös ottaa käyttöön **Tallenna toistosijanti** muistamaan sijaintia jokaisen yksittäisen kappaleen sisällä — kätevä äänikirjoille ja pitkille miksauksille.
+Kun vaihdat toiseen soittolistaan ja palaat takaisin, näet neljä toimintoa yläreunan työkalupalkissa albumin kansikuvan alla: **Haku, Jatka toistoa, Toista kaikki** ja **Sekoita kaikki**. Napauta **Jatka toistoa** jatkaaksesi soittolistan toistoa viimeisestä tallennetusta tilasta ja mediasijainnista. Voit myös ottaa käyttöön **Tallenna toistopaikka** muistamaan sijaintia jokaisen yksittäisen kappaleen sisällä — kätevä äänikirjoille ja pitkille miksauksille.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten tarkastelen kappaleiden sanoituksia Flacboxissa?" closed="true" %}}
-**Avaa koko näytön äänisoitin, napauta «...» → Näytä kommentit, ja sitten pyyhkäise vaihtaaksesi Kommentit-, Upotetut sanoitukset- ja LRC-tiedosto-tilojen välillä.**<br><br>
+**Avaa koko näytön äänisoitin, napauta «...» → Sanoitukset, ja sitten pyyhkäise vaihtaaksesi Kommentit-, Upotetut sanoitukset- ja LRC-tiedosto-tilojen välillä.**<br><br>
 
 1. Aloita kappaleen toisto.<br>
 2. Avaa koko näytön äänisoitin.<br>
 3. Napauta **Lisää toimintoja** -painiketta oikeassa yläkulmassa.<br>
-4. Valitse **Näytä kommentit**.<br>
+4. Valitse **Sanoitukset**.<br>
 5. Pyyhkäise oikealle vaihtaaksesi **Kommentit**-, **Upotetut sanoitukset**- ja **LRC-tiedosto**-tilojen välillä.<br><br>
 
 **Tilat:**<br>
@@ -172,7 +172,7 @@ Kun vaihdat toiseen soittolistaan ja palaat takaisin, näet neljä toimintoa yl�
 {{% ls-details title="Miten siirän musiikkia tietokoneelta Flacboxiin?" closed="true" %}}
 **Voit siirtää musiikkia Flacboxiin SMB:n, WebDAVin, FTP:n / SFTP:n, DLNAn, Wi-Fi Driven tai iTunes / Finder -tiedostonjaon kautta — mikä tahansa menetelmä, joka altistaa tiedostot laitteellesi, toimii.**<br><br>
 
-Yhdistääksesi tietokoneen **SMB**-protokollaa käyttäen, napauta **Yhdistä pilvipalvelu → SMB**. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa `smb://tietokoneen-ip-osoite/jaettu-kansion-nimi`, syötä käyttäjätunnuksesi ja salasanasi, napauta sitten **Valmis**. Jos yhteys on onnistunut, jako näkyy Yhteydet-näytön **Pilvipalvelut**-osiossa.<br><br>
+Yhdistääksesi tietokoneen **SMB**-protokollaa käyttäen, napauta **Yhdistä pilvitallennus → SMB**. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa `smb://tietokoneen-ip-osoite/jaettu-kansion-nimi`, syötä käyttäjätunnuksesi ja salasanasi, napauta sitten **Valmis**. Jos yhteys on onnistunut, jako näkyy Yhteydet-näytön **Pilvitallennus**-osiossa.<br><br>
 
 [Täydellinen opas: tiedostojen siirtäminen tietokoneelta iPhonelle SMB-protokollaa käyttäen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -193,16 +193,16 @@ Yhdistääksesi tietokoneen **SMB**-protokollaa käyttäen, napauta **Yhdistä p
 {{% /ls-details %}}
 
 {{% ls-details title="Miten lataan musiikkia pilvitallennustilasta Flacboxissa?" closed="true" %}}
-**Avaa yhdistetty pilvipalvelu, siirry kansioon, napauta «...» → Valita, valitse tiedostot ja napauta sitten Ladata — ne tallennetaan Paikalliset tiedostot -kohtaan offline-toistoa varten.**<br><br>
+**Avaa yhdistetty pilvipalvelu, siirry kansioon, napauta «...» → Valitse, valitse tiedostot ja napauta sitten Lataa — ne tallennetaan Paikalliset tiedostot -kohtaan offline-toistoa varten.**<br><br>
 
 Ennen kuin voit ladata musiikkia ja kuunnella offline-tilassa, sinun täytyy yhdistää vähintään yksi pilvitili. Avaa **Yhteydet**-näyttö ja lisää tilisi.<br><br>
 
 **Musiikin lataaminen pilvestä:**<br>
 - Avaa yhdistetty pilvipalvelu.<br>
 - Siirry kansioon, joka sisältää ladattavan musiikin.<br>
-- Napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valita**.<br>
-- Valitse tiedostot, jotka haluat ladata, ja napauta **Ladata**-painiketta näytön alaosassa.<br>
-- Seuraa edistymistä kohdassa **Paikalliset tiedostot → Siirtojono**.<br><br>
+- Napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valitse**.<br>
+- Valitse tiedostot, jotka haluat ladata, ja napauta **Lataa**-painiketta näytön alaosassa.<br>
+- Seuraa edistymistä kohdassa **Paikalliset tiedostot → Tiedostosiirrot**.<br><br>
 
 **Offline-tilan ottaminen käyttöön artistille, albumille, soittolistalle tai genrelle:**<br>
 - Avaa **Artisti / Albumi / Soittolista / Genre** -näyttö.<br>
@@ -228,9 +228,9 @@ Tässä on täydellinen luettelo tuetuista tiedostopäätteistä:<br><br>
 - **Pilvitiedostojen** osalta, yhdistä palveluja, kuten iCloud Drive, Google Drive, Dropbox ja muita, Flacbox-sovelluksessa äänikirjojesi etäkäyttöä varten.<br><br>
 
 **Toisto-ominaisuudet**<br>
-- Siirry äänikirjoihisi **Musiikkikirjaston** tai **Paikallisten tiedostojen** kautta.<br>
+- Siirry äänikirjoihisi kohdan **Kirjasto** tai **Paikallisten tiedostojen** kautta.<br>
 - Flacbox tukee **toistoa, taukoa, ohitusta** ja **säädettävää toistonopeutta**.<br>
-- Ota käyttöön **Ohitusaika**-painikkeet asetuksissa nopeaa navigointia varten 15, 30, 60 tai millä tahansa muulla välillä.<br>
+- Ota käyttöön **Siirry eteenpäin**- ja **Siirry taaksepäin** -painikkeet asetuksissa nopeaa navigointia varten 15, 30, 60 tai millä tahansa muulla välillä.<br>
 - Luo **Äänikirjanmerkit** tallentaaksesi paikkasi — täydellinen lukuihin tai suosikkikappaleisiin.<br>
 - Käytä **Jatka toistoa** jatkaaksesi siitä mihin jäit, jopa sovelluksen sulkemisen jälkeen.<br><br>
 
@@ -247,13 +247,13 @@ Flacbox tarjoaa täysimittaisen ratkaisun äänikirjaharrastajille iPhonella, iP
 **Kyllä — Flacbox tukee NAS-yhteyksiä käyttäen SMB-, WebDAV-, FTP / FTPS-, SFTP-, NFS- ja DLNA / UPnP-protokollia, mikä tarkoittaa, että se toimii Synologyn, QNAPIn, WD My Cloud Homen, Buffalon, Apple Time Capsulen** ja minkä tahansa muun NASin kanssa, joka altistaa jonkin niistä standardiprotokollista.<br><br>
 
 **Yhdistääksesi NASin SMB-protokollaa käyttäen:**<br>
-- Napauta **Yhdistä pilvipalvelu → SMB**.<br>
+- Napauta **Yhdistä pilvitallennus → SMB**.<br>
 - Syötä NAS-palvelimen IP-osoite ja jaetun kansion nimi muodossa `smb://ip-osoitteesi/jaettu-kansio`.<br>
-- Valitse protokollaversio: **Auto**, **SMB1** tai **SMB2**.<br>
+- Valitse protokollaversio: **Automaattinen**, **SMB1** tai **SMB2**.<br>
 - Syötä käyttäjätunnuksesi ja salasanasi (tarvittaessa).<br>
 - Napauta **Valmis**.<br><br>
 
-Jos yhteys on onnistunut, NASisi näkyy **Pilvipalvelut**-osiossa.<br>
+Jos yhteys on onnistunut, NASisi näkyy **Pilvitallennus**-osiossa.<br>
 [Lue täydellinen opas](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Yhdistääksesi WebDAV-protokollaa käyttäen:**<br>
@@ -277,10 +277,10 @@ Jos yhteys on onnistunut, NASisi näkyy **Pilvipalvelut**-osiossa.<br>
 {{% ls-details title="Tukeeko Flacbox Plexiä, Jellyfiniä, Embyä, Subsonicoa ja Navidromeä?" closed="true" %}}
 **Kyllä — Flacbox muodostaa yhteyden natiivisti Plex Media Serveriin, Jellyfiniin, Embyyn, Soniciin ja Navidromeeseen**, jotta voit suoratoistaa itse isännöimäsi musiikkikirjaston paljastamatta koskaan taustalla olevaa tiedostonjakoa.<br><br>
 
-- **Plex Media Server** — napauta **Yhdistä pilvitallennustilaan → Plex**, kirjaudu sisään Plex-tililläsi ja valitse palvelin. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti **Saatavilla olevat laitteet** -kohdassa.<br>
-- **Jellyfin** (avoimen lähdekoodin) — napauta **Yhdistä pilvitallennustilaan → Jellyfin**, syötä palvelimesi URL (jotain kuten `http://palvelin-ip:8096`) ja kirjautumistiedot.<br>
-- **Emby** — napauta **Yhdistä pilvitallennustilaan → Emby**, syötä sitten palvelimen URL ja kirjautumistiedot.<br>
-- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Yhdistä pilvitallennustilaan → Subsonic**, syötä palvelimen URL ja kirjautumistiedot. Tämä toimii alkuperäisen **Subsonic**-palvelimen sekä **Navidromen**, **Airsonicin**, **Funkwhalen**, **Gonicin**, **Logitech Media Serverin (LMS)** ja **Ampachen** kanssa — kaiken, joka puhuu Subsonic API:a.<br><br>
+- **Plex Media Server** — napauta **Yhdistä pilvitallennus → Plex**, kirjaudu sisään Plex-tililläsi ja valitse palvelin. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti **Saatavilla olevat laitteet** -kohdassa.<br>
+- **Jellyfin** (avoimen lähdekoodin) — napauta **Yhdistä pilvitallennus → Jellyfin**, syötä palvelimesi URL (jotain kuten `http://palvelin-ip:8096`) ja kirjautumistiedot.<br>
+- **Emby** — napauta **Yhdistä pilvitallennus → Emby**, syötä sitten palvelimen URL ja kirjautumistiedot.<br>
+- **Subsonic ja Subsonic-yhteensopivat palvelimet** — napauta **Yhdistä pilvitallennus → Subsonic**, syötä palvelimen URL ja kirjautumistiedot. Tämä toimii alkuperäisen **Subsonic**-palvelimen sekä **Navidromen**, **Airsonicin**, **Funkwhalen**, **Gonicin**, **Logitech Media Serverin (LMS)** ja **Ampachen** kanssa — kaiken, joka puhuu Subsonic API:a.<br><br>
 
 Yhdistettynä palvelin ilmestyy pilvitiliesi rinnalle Yhteydet-näytöllä. Voit selata artistien, albumien, genrejen, soittolistojen ja palvelimen oman kansiorakenteen mukaan, ladata kappaleita offline-toistoa varten, lisätä niitä jonoon äänisoittimeen ja jopa tuoda ne Flacboxin musiikkikirjastoon, jotta ne näkyvät globaaleissa Artistit / Albumit / Genret / Säveltäjät -näkymissä.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Yhdistettynä palvelin ilmestyy pilvitiliesi rinnalle Yhteydet-näytöllä. Voit
 {{% ls-details title="Tukeeko Flacbox FTP:tä, FTPS:ää, SFTP:tä ja NFS:ää?" closed="true" %}}
 **Kyllä — Flacbox tukee klassisia Unix-tiedostonsiirtoprotokollia: FTP, FTPS, SFTP (SSH File Transfer Protocol) ja NFS.**<br><br>
 
-- **FTP / FTPS** — napauta **Yhdistä pilvitallennustilaan → FTP**, syötä isäntä-URL muodossa `ftp://palvelimen-nimi` (tai `ftps://palvelimen-nimi` salatulle yhteydelle), anna käyttäjätunnuksesi ja salasanasi, napauta sitten **Valmis**.<br>
-- **SFTP** — napauta **Yhdistä pilvitallennustilaan → SFTP**, syötä palvelimen osoite ja todenna joko salasanalla tai SSH-avainparilla. SFTP toimii NAS-laitteiden, Linux-isäntien ja minkä tahansa `sshd`:tä käyttävän palvelimen kanssa.<br>
-- **NFS (Network File System)** — napauta **Yhdistä pilvitallennustilaan → NFS** ja syötä palvelimen osoite ja viedyn polun. Kätevä Linux-isännille, BSD-palvelimille ja NAS-laitteille, jotka suosivat NFS:ää SMB:n yli.<br><br>
+- **FTP / FTPS** — napauta **Yhdistä pilvitallennus → FTP**, syötä isäntä-URL muodossa `ftp://palvelimen-nimi` (tai `ftps://palvelimen-nimi` salatulle yhteydelle), anna käyttäjätunnuksesi ja salasanasi, napauta sitten **Valmis**.<br>
+- **SFTP** — napauta **Yhdistä pilvitallennus → SFTP**, syötä palvelimen osoite ja todenna joko salasanalla tai SSH-avainparilla. SFTP toimii NAS-laitteiden, Linux-isäntien ja minkä tahansa `sshd`:tä käyttävän palvelimen kanssa.<br>
+- **NFS (Network File System)** — napauta **Yhdistä pilvitallennus → NFS** ja syötä palvelimen osoite ja viedyn polun. Kätevä Linux-isännille, BSD-palvelimille ja NAS-laitteille, jotka suosivat NFS:ää SMB:n yli.<br><br>
 
 Tämä on lisäksi **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** ja **DLNA / UPnP**, joita Flacbox myös tukee natiivisti.
 {{% /ls-details %}}
@@ -298,15 +298,15 @@ Tämä on lisäksi **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** ja **DLNA /
 {{% ls-details title="Tukeeko Flacbox S3-yhteensopivaa objektitallennustilaa (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Kyllä — Flacbox sisältää S3-yhteensopivan liittimen, joka toimii AWS S3:n, Backblaze B2:n, Wasabin, Cloudflare R2:n, MinIO:n, DigitalOcean Spacesin ja minkä tahansa muun S3-API-päätepistettä altistavan palvelun kanssa.**<br><br>
 
-Napauta **Yhdistä pilvitallennustilaan → S3-tallennustila**, syötä sitten päätepisteen URL, alue, käyttöavain, salainen avain ja bucket-nimi. Yhdistettynä bucket ilmestyy muiden pilvipalvelujesi rinnalle — voit selata, suoratoistaa, ladata, synkronoida ja lisätä kappaleita musiikkikirjastoosi täsmälleen samalla tavalla.
+Napauta **Yhdistä pilvitallennus → S3-tallennustila**, syötä sitten päätepisteen URL, alue, käyttöavain, salainen avain ja bucket-nimi. Yhdistettynä bucket ilmestyy muiden pilvipalvelujesi rinnalle — voit selata, suoratoistaa, ladata, synkronoida ja lisätä kappaleita musiikkikirjastoosi täsmälleen samalla tavalla.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Flacbox Apple CarPlaytä?" closed="true" %}}
 **Kyllä — Flacbox tukee täysin Apple CarPlaytä**, omistettujen välilehtien avulla **Kirjasto**, **Yhteydet**, **Paikalliset tiedostot** ja **Asetukset**, jotta voit selata ja ohjata toistoa suoraan autosi viihdejärjestelmän näytöltä.<br><br>
 
-Voit suoratoistaa pilvitallennustilasta, toistaa offline-kappaleita, ohjata satunnaistoistoa, toistoa, jonon hallintaa ja jopa **ääniekvalisaattoria** ilman puhelimen ottamista käteen. Käyttääksesi CarPlaytä, varmista, että Siri on käytössä iPhonessasi, yhdistä se sitten ajoneuvoosiisi **USB:n tai langattoman CarPlayn** kautta.<br><br>
+Voit suoratoistaa pilvitallennustilasta, toistaa offline-kappaleita, ohjata satunnaistoistoa, toistoa, jonon hallintaa ja jopa **äänentaajuuskorjainta** ilman puhelimen ottamista käteen. Käyttääksesi CarPlaytä, varmista, että Siri on käytössä iPhonessasi, yhdistä se sitten ajoneuvoosiisi **USB:n tai langattoman CarPlayn** kautta.<br><br>
 
-Hienosäädä CarPlay-kokemusta kohdassa **Asetukset → CarPlay** — lajitteluvaihtoehdot, sisällön latausraja (sivutus), valikkokuvakkeiden liukuvärjäysväri, näytetäänkö kuvat nopeampaa latausta varten suurilla kirjastoilla, ja **Keskeytä toisto yhdistettäessä** äkillisen kovan äänen välttämiseksi.<br><br>
+Hienosäädä CarPlay-kokemusta kohdassa **Asetukset → CarPlay** — lajitteluvaihtoehdot, kohteita sivulla (sivutus), värimalli ja näytetäänkö kuvat nopeampaa latausta varten suurilla kirjastoilla.<br><br>
 
 [Lue täydellinen opas](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -316,7 +316,7 @@ Hienosäädä CarPlay-kokemusta kohdassa **Asetukset → CarPlay** — lajittelu
 
 **Langaton siirto pöytäselaimen avulla**<br>
 1. Käynnistä sovellus: avaa Flacbox.<br>
-2. Yhdistä Wi-Fin kautta: siirry kohtaan **Yhteydet → Tietokone → Yhdistä Wi-Fin avulla**.<br>
+2. Yhdistä Wi-Fin kautta: siirry kohtaan **Yhteydet → Tietokone → Yhdistä Wi-Fillä**.<br>
 3. (Valinnainen) Lisää suojaus: syötä käyttäjänimi ja salasana tarvittaessa.<br>
 4. Käynnistä Wi-Fi Drive: napauta **Käynnistä Wi-Fi Drive** ja kopioi annettu URL.<br>
 5. Avaa selain (Safari, Chrome, Opera, Firefox jne.) ja syötä URL.<br>
@@ -341,23 +341,23 @@ Huomio: Varmista, että JavaScript on käytössä ja käytät viimeisintä selai
 {{% ls-details title="Toistaako Flacbox FLACia iPhonella?" closed="true" %}}
 **Kyllä — Flacbox toistaa häviötöntä FLAC-ääntä natiivisti iPhonella, iPadilla ja Macilla**, mukaan lukien erittäin korkearesoluutioiset tiedostot, täydellä tuella upotetille albumin kansikuville, sanoituksille ja metatiedoille.<br><br>
 
-FLAC-tiedostot suoratoistetaan suoraan yhdistetystä pilvitallennustilasta tai toistetaan paikallisesti ilman muuntamista tai transkoodausta. Parhaiden tulosten saavuttamiseksi erittäin korkearesoluutioisten tiedostojen kanssa, jätä **Äänisäädekoodekki** asetukseen **Järjestelmäkoodekki + FFmpeg** tai valitse **FFmpeg** kohdassa **Asetukset → Äänisoitin → Yleinen**, jotta voit myös säätää näytteenottotaajuutta ja sävykorjausta.
+FLAC-tiedostot suoratoistetaan suoraan yhdistetystä pilvitallennustilasta tai toistetaan paikallisesti ilman muuntamista tai transkoodausta. Parhaiden tulosten saavuttamiseksi erittäin korkearesoluutioisten tiedostojen kanssa, jätä **Toistomoottori** asetukseen **Vakio** tai valitse **Yleinen** (FFmpeg) kohdassa **Asetukset → Äänisoitin → Yleinen**, jotta voit myös säätää näytteenottotaajuutta ja sävykorjausta.
 {{% /ls-details %}}
 
 {{% ls-details title="Toistaako Flacbox DSD-, DSF- ja DFF-tiedostoja?" closed="true" %}}
 **Kyllä — Flacbox toistaa DSD-perheen muotoja (DSF, DFF) integroidun FFmpeg-moottorinsa kautta.** Useimmat kuluttaja-DAC:it eivät hyväksy natiivi-DSD:tä Lightning / USB-C:n kautta, joten DSD dekoodataan PCM:ksi reaaliajassa ennen lähtöä.<br><br>
 
-Parhaiden tulosten saavuttamiseksi DSD:n kanssa, vaihda **Äänisäädekoodekki** kohtaan **FFmpeg** kohdassa **Asetukset → Äänisoitin → Yleinen** ja valitse **Äänilähdön näytteenottotaajuus** **88,2 kHz** tai **96 kHz**, joka vastaa DAC:iasi. Yhdistä Flacbox USB- tai Lightning-DAC:iin täysin läpinäkyvää dekoodausta varten.
+Parhaiden tulosten saavuttamiseksi DSD:n kanssa, vaihda **Toistomoottori** asetukseen **Yleinen** kohdassa **Asetukset → Äänisoitin → Yleinen** ja valitse **Äänilähdön näytteenottotaajuus** **88,2 kHz** tai **96 kHz**, joka vastaa DAC:iasi. Yhdistä Flacbox USB- tai Lightning-DAC:iin täysin läpinäkyvää dekoodausta varten.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Flacbox Hi-Res-ääntä (24-bittinen / 96 kHz)?" closed="true" %}}
-**Kyllä — Flacbox tukee Hi-Res-ääntoistoa FFmpeg-moottorin kautta, konfiguroitavilla lähtönäytteenottotaajuuksilla 44,1, 48, 64, 88,2 ja 96 kHz.**<br><br>
+**Kyllä — Flacbox tukee Hi-Res-ääntoistoa FFmpeg-moottorin kautta, konfiguroitavilla lähtönäytteenottotaajuuksilla 8 kHz:stä 384 kHz:iin (mukaan lukien 44,1, 48, 88,2, 96, 176,4, 192, 352,8 ja 384 kHz).**<br><br>
 
-Kohdassa **Asetukset → Äänisoitin → Yleinen**, vaihda **Äänisäädekoodekki** kohtaan **FFmpeg**, valitse sitten haluamasi **Äänilähdön näytteenottotaajuus** ja kanavien määrä. Yhdistä tämä yhteensopivan **ulkoisen DAC:in tai USB / Lightning -ääniliittymän** kanssa saadaksesi bitti-tarkan lähdön iPhonesta, iPadista tai Macistasi.
+Kohdassa **Asetukset → Äänisoitin → Yleinen**, vaihda **Toistomoottori** asetukseen **Yleinen**, valitse sitten haluamasi **Äänilähdön näytteenottotaajuus** ja kanavien määrä. Yhdistä tämä yhteensopivan **ulkoisen DAC:in tai USB / Lightning -ääniliittymän** kanssa saadaksesi bitti-tarkan lähdön iPhonesta, iPadista tai Macistasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten käytän ulkoista USB DAC:ia Flacboxin kanssa?" closed="true" %}}
-**Kytke USB DAC iPhoneen, iPadiin tai Maciin (Lightning-to-USB-, USB-C-adapterin tai suoraan kautta), napauta sitten kohdassa Asetukset → Äänisoitin → Yleinen FFmpeg-koodekki ja valitse DAC:isi odottama näytteenottotaajuus ja kanavien määrä.**<br><br>
+**Kytke USB DAC iPhoneen, iPadiin tai Maciin (Lightning-to-USB-, USB-C-adapterin tai suoraan kautta), napauta sitten kohdassa Asetukset → Äänisoitin → Yleinen toistomoottoriksi Yleinen ja valitse DAC:isi odottama näytteenottotaajuus ja kanavien määrä.**<br><br>
 
 Monet audiofiilit DAC:it suosivat **88,2 kHz** tai **96 kHz** **Stereo**-lähdöllä. Pienennä **Äänilähdön ensisijainen IO-puskurin kesto** noin **5 ms:iin (0,005 s)** pientä viivettä varten, lisää sitä sitten hieman, jos kuulet häiriöitä. Flacbox toimii useimpien luokkaan sopivien USB DAC:ien ja Lightning DAC:ien kanssa, mukaan lukien tuotteet AudioQuestilta, iFi:ltä, Chordilta, FiiOlta, Toppingilta ja muilta.
 {{% /ls-details %}}
@@ -369,15 +369,15 @@ Muuntamista ei tarvita: pudota tiedostot iCloud Driveen, Dropboxiin, Google Driv
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Flacbox monikanava- tai 5.1-surround-lähtöä?" closed="true" %}}
-**Kyllä — Flacbox mahdollistaa Mono-, Stereo-, Keski/Vasen/Oikea-, Keski/Vasen/Oikea/Surround-, ITU BS.775-1-, 5.1-Surround- ja SDDS-valinnan** kohdassa **Asetukset → Äänisoitin → Yleinen → Äänilähdön kanavien määrä** (FFmpeg-koodekki vaaditaan).<br><br>
+**Kyllä — Flacbox mahdollistaa Mono-, Stereo-, Keski/Vasen/Oikea-, Keski/Vasen/Oikea/Surround-, ITU BS.775-1-, 5.1-Surround- ja SDDS-valinnan** kohdassa **Asetukset → Äänisoitin → Yleinen → Äänilähdön kanavien määrä** (Yleinen-toistomoottori vaaditaan).<br><br>
 
 Tämä on hyödyllistä ulkoisten monikanavaisten DAC:ien ja AV-vastaanottimien kanssa. Useimpien käyttäjien tulee pysyä **Stereossa**, elleivät heillä ole erityistä monikanavaista laitteistoa yhdistettynä, koska iPhonen sisäänrakennetut kaiuttimet ja useimmat kuulokkeet ovat vain stereo.
 {{% /ls-details %}}
 
 {{% ls-details title="Tukeeko Flacbox sävykorjausta?" closed="true" %}}
-**Kyllä — Flacbox tarjoaa sävykorjauksen laajalla alueella -1000–+1000 senttiä**, konfiguroitavissa kohdassa **Asetukset → Äänisoitin → Sävykorjaus**.<br><br>
+**Kyllä — Flacbox tarjoaa sävykorjauksen laajalla alueella -1000–+1000 senttiä**, konfiguroitavissa kohdassa **Asetukset → Äänisoitin → Sävelkorkeuden korjaus**.<br><br>
 
-Käytä **Tarkkaa tilaa** (napauta konfigurointikuvaketta oikeassa yläkulmassa) hienommille säädöille. Sävykorjaus on käytettävissä **FFmpeg**-koodekkipolussa, joten varmista, että olet valinnut **FFmpeg** kohdassa **Asetukset → Äänisoitin → Yleinen → Äänisäädekoodekki** päästäksesi siihen.
+Käytä **Tarkkaa tilaa** (napauta konfigurointikuvaketta oikeassa yläkulmassa) hienommille säädöille. Sävykorjaus on käytettävissä toistomoottoreilla **Yleinen** ja **Äänitehosteet**, joten varmista, että olet valinnut jommankumman kohdassa **Asetukset → Äänisoitin → Yleinen → Toistomoottori** päästäksesi siihen.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten tuon M3U-, M3U8- tai CUE-soittolistan Flacboxiin?" closed="true" %}}
@@ -389,9 +389,9 @@ Sovellus jäsentää soittolistatiedoston, paikallistaa jokaisen viitatun kappal
 {{% /ls-details %}}
 
 {{% ls-details title="Miten vien soittolistan Flacboxista M3U-, CSV- tai TXT-muotoon?" closed="true" %}}
-**Avaa soittolista, napauta «...»-valikkoa ja valitse «Vie kappalelista» — voit tallentaa tuloksen M3U-, M3U8-, CSV- tai TXT-muodossa.**<br><br>
+**Avaa soittolista, napauta «...»-valikkoa ja valitse «Vie luettelo» — voit tallentaa tuloksen M3U-, M3U8-, CSV- tai TXT-muodossa.**<br><br>
 
-Sama toiminto on myös käytettävissä albumeille, artisteille, genreille, Äskettäin-listalle ja Suosikit-listalle. Käytä M3U:ta uudelleentuontiin muihin soittimiin, CSVtä laskentataulukoille ja TXTiä yksinkertaiseen, ihmisten luettavaan kopioon.<br><br>
+Sama toiminto on myös käytettävissä albumeille, artisteille, genreille, Viimeisimmät-listalle ja Suosikit-listalle. Käytä M3U:ta uudelleentuontiin muihin soittimiin, CSVtä laskentataulukoille ja TXTiä yksinkertaiseen, ihmisten luettavaan kopioon.<br><br>
 
 [Lue täydellinen opas](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)
 {{% /ls-details %}}
@@ -399,7 +399,7 @@ Sama toiminto on myös käytettävissä albumeille, artisteille, genreille, Äsk
 {{% ls-details title="Miten suoratoistan musiikkia Flacboxista Google Chromecastiin tai AirPlayhyn?" closed="true" %}}
 **Avaa äänisoitin, napauta AirPlay- tai Chromecast-kuvaketta ja valitse kaiutin, televisio tai AV-vastaanotin luettelosta.**<br><br>
 
-Sekä **AirPlay 2** että **Google Chromecast** ovat tuettuja iOS:ssa — painikkeet voidaan lisätä pääsoittimennäytölle kohdassa **Asetukset → Äänisoitin → Personointi → Päänäytön toiminnot**. Jotkut korkearesoluutioiset muodot saattavat tarvita transkoodausta Chromecast-toistoa varten. AirPlay 2 mahdollistaa myös toistamisen useille HomePodeille tai Apple TV:ille samanaikaisesti.
+Sekä **AirPlay 2** että **Google Chromecast** ovat tuettuja iOS:ssa — painikkeet voidaan lisätä pääsoittimennäytölle kohdassa **Asetukset → Äänisoitin → Personointi → Toiminnot päänäytössä**. Jotkut korkearesoluutioiset muodot saattavat tarvita transkoodausta Chromecast-toistoa varten. AirPlay 2 mahdollistaa myös toistamisen useille HomePodeille tai Apple TV:ille samanaikaisesti.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan Flacbox-widgetit käyttöön iPhoneni kotinäytöllä tai lukitusnäytöllä?" closed="true" %}}
@@ -409,21 +409,21 @@ Widget näyttää parhaillaan toistettavan kappaleen kansikuvan ja perustiedot. 
 {{% /ls-details %}}
 
 {{% ls-details title="Miten muokkaan MP3-tageja Flacboxissa?" closed="true" %}}
-**Napauta «...» millä tahansa kappaleella ja valitse Muokata äänitunnisteita avataksesi sisäänrakennetun tagieditorin — voit muuttaa otsikon, artistin, albumin, vuoden, genren, sanoitukset, albumin kansikuvan ja muuta.**<br><br>
+**Napauta «...» millä tahansa kappaleella ja valitse Muokkaa äänitunnisteita avataksesi sisäänrakennetun tagieditorin — voit muuttaa otsikon, artistin, albumin, vuoden, genren, sanoitukset, albumin kansikuvan ja muuta.**<br><br>
 
-Verkkotiedostoille Flacbox lataa kappaleen tilapäisesti, antaa sinun muokata ja lataa sen sitten takaisin pilvipalveluun. Voit määrittää tämän toiminnan kohdassa **Asetukset → Äänitunnisteiden editori** — mukaan lukien albumin kansikuvan skaalaus, kirjoitetaanko muutokset takaisin pilvitiedostoihin automaattisesti, ja mitkä painikkeet näkyvät editorin päänäytöllä. Syvällisempää erätoimintamuokkausta varten asenna seuralaissovelluksemme **Evertag**. [Lisätietoja Evertagista](/products/evertag/).
+Verkkotiedostoille Flacbox lataa kappaleen tilapäisesti, antaa sinun muokata ja lataa sen sitten takaisin pilvipalveluun. Voit määrittää tämän toiminnan kohdassa **Asetukset → Äänitunnisteiden muokkain** — mukaan lukien albumin kansikuvan skaalaus, kirjoitetaanko muutokset takaisin pilvitiedostoihin automaattisesti, ja mitkä painikkeet näkyvät editorin päänäytöllä. Syvällisempää erätoimintamuokkausta varten asenna seuralaissovelluksemme **Evertag**. [Lisätietoja Evertagista](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Miten korjaan puuttuvat albumin kansikuvat Flacboxissa?" closed="true" %}}
-**Avaa Asetukset → Kirjasto → Albumin kansikuvat, ota käyttöön «Lataa albumin kansikuvat verkkotiedostoille» ja «Etsi kansiosta», lisää sitten Kansikuvan laatu tarvittaessa — sovellus hakee upotetun kansikuvan pilvitiedostoistasi ja käyttää JPEG / PNG -kuvia, jotka on tallennettu äänitiedostojesi rinnalle, kun upotettua kansikuvaa ei ole.**<br><br>
+**Avaa Asetukset → Kirjasto → Albumin kansikuvat, ota käyttöön «Lataa albumin kansikuvat verkkotiedostoille» ja «Etsi kansiosta», lisää sitten Laatu tarvittaessa — sovellus hakee upotetun kansikuvan pilvitiedostoistasi ja käyttää JPEG / PNG -kuvia, jotka on tallennettu äänitiedostojesi rinnalle, kun upotettua kansikuvaa ei ole.**<br><br>
 
-Voit myös napauttaa **Poistaa kaikki** tyhjentääksesi kansikuvavaraston ja pakottaaksesi päivityksen. Korvataksesi tietyn kansikuvan manuaalisesti, napauta **«...» → Muokkaa kuvaa** albumissa, soittolistassa tai kappaleessa ja valitse uusi kuva valokuvakirjastostasi, Tiedostot-sovelluksesta tai yhdestä yhdistetystä pilvipalvelustasi. Syvämpää hallintaa äänitiedoston sisällä tallennettuun kansikuvaan varten, käytä **Muokata äänitunnisteita** tai seuralaissovellustamme **Evertag**.
+Voit myös napauttaa **Poista kaikki** tyhjentääksesi kansikuvavaraston ja pakottaaksesi päivityksen. Korvataksesi tietyn kansikuvan manuaalisesti, napauta **«...» → Muokkaa kuvaa** albumissa, soittolistassa tai kappaleessa ja valitse uusi kuva valokuvakirjastostasi, Tiedostot-sovelluksesta tai yhdestä yhdistetystä pilvipalvelustasi. Syvämpää hallintaa äänitiedoston sisällä tallennettuun kansikuvaan varten, käytä **Muokkaa äänitunnisteita** tai seuralaissovellustamme **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten poistan kappaleen Flacboxista poistamatta sitä pilvitallennustilasta?" closed="true" %}}
-**Missä tahansa kappaleessa, napauta «...» → Poista musiikkikirjastosta — tämä poistaa kappaleen kirjastotietokannastasi mutta jättää tiedoston koskemattomaksi pilvitallennustilassa ja Paikallisissa tiedostoissa.**<br><br>
+**Missä tahansa kappaleessa, napauta «...» → Poista kirjastosta — tämä poistaa kappaleen kirjastotietokannastasi mutta jättää tiedoston koskemattomaksi pilvitallennustilassa ja Paikallisissa tiedostoissa.**<br><br>
 
-Poistaaksesi tiedoston myös pilvestä tai paikalliselta laitteelta, valitse sen sijaan **Poista pilvipalvelusta** tai **Poista paikallisista tiedostoista**. Näitä tuhoavia toimintoja ei voi kumota, joten ole varovainen, kun sinulla on useita tiedostoja valittuna.
+Poistaaksesi tiedoston myös pilvestä tai paikalliselta laitteelta, valitse sen sijaan **Poista pilvitallennuksesta** tai **Poista paikallisista tiedostoista**. Näitä tuhoavia toimintoja ei voi kumota, joten ole varovainen, kun sinulla on useita tiedostoja valittuna.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten varmuuskopioin ja palautin Flacbox-musiikkikirjastoni?" closed="true" %}}
@@ -447,15 +447,15 @@ Kertaluonteiset sovelluksen sisäiset ostokset eivät ole tilauksia eikä niitä
 {{% /ls-details %}}
 
 {{% ls-details title="Miten suojaan Flacboxin salakoodilla?" closed="true" %}}
-**Avaa Asetukset → Salakoodi, napauta Ota käyttöön ja valitse 4-numeroinen koodi — sinulta kysytään se joka kerta, kun sovellus käynnistyy.**<br><br>
+**Avaa Asetukset → Pääsykoodi, napauta Laita pääsykoodi päälle ja valitse 4-numeroinen koodi — sinulta kysytään se joka kerta, kun sovellus käynnistyy.**<br><br>
 
 Flacbox käyttää kiinteää 4-numeroista numeerista salakoodia. Salakoodi estää ketä tahansa laitteellesi pääsevää avaamasta Flacboxia ja selaamasta yhdistettyjä pilvitilejäsi, ladattuja tiedostojasi ja kirjastoasi. Yhdistä se iOS Face ID:n / Touch ID:n kanssa laitteessa lisäsuojauksen saamiseksi.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan tumman tilan käyttöön Flacboxissa?" closed="true" %}}
-**Avaa Asetukset → Personointi → Värikaava ja valitse sitten Tumma, Vaalea tai Oletus (joka seuraa järjestelmän ulkoasua).**<br><br>
+**Avaa Asetukset → Personointi → Värikaava ja valitse sitten Tumma, Vaalea tai Automaattinen (joka seuraa järjestelmän ulkoasua).**<br><br>
 
-Voit myös valita vaihtoehtoisia sovelluskuvakkeita kohdassa **Asetukset → Personointi → Sovelluskuvake** (Premium) ja valita sumuisen albumin kansikuvan sovelluksen taustaksi kohdassa **Tausta-tyyli**.
+Voit myös valita sumuisen albumin kansikuvan sovelluksen taustaksi kohdassa **Asetukset → Personointi → Taustatyyli**.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten muutan toistonopeutta Flacboxissa?" closed="true" %}}
@@ -465,9 +465,9 @@ Voit myös muuttaa oletusnopeuden kohdassa **Asetukset → Äänisoitin → Tois
 {{% /ls-details %}}
 
 {{% ls-details title="Miten asetan unitaimerin Flacboxissa?" closed="true" %}}
-**Avaa Asetukset → Äänisoitin → Unitaimer, kytke se päälle ja valitse, kuinka kauan haluat musiikin soivan ennen pysähtymistä.**<br><br>
+**Avaa Asetukset → Äänisoitin → Uniajastin, kytke se päälle ja valitse, kuinka kauan haluat musiikin soivan ennen pysähtymistä.**<br><br>
 
-Voit myös ottaa käyttöön **Unitaimer**-painikkeen suoraan äänisoittimen näytöllä lisäämällä sen kohdassa **Asetukset → Äänisoitin → Personointi → Päänäytön toiminnot**. Napauta konfigurointikuvaketta Unitaimer-näytön oikeassa yläkulmassa ottaaksesi käyttöön tarkat minuutti-minuutilta -säädöt.
+Voit myös ottaa käyttöön **Uniajastin**-painikkeen suoraan äänisoittimen näytöllä lisäämällä sen kohdassa **Asetukset → Äänisoitin → Personointi → Toiminnot päänäytössä**. Napauta konfigurointikuvaketta Unitaimer-näytön oikeassa yläkulmassa ottaaksesi käyttöön tarkat minuutti-minuutilta -säädöt.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää Flacboxia ilman internet-yhteyttä?" closed="true" %}}
@@ -479,7 +479,7 @@ Offline-sisältö asuu **Paikalliset tiedostot** -kohdassa ja jatkaa toimimistaa
 {{% ls-details title="Skroblaauko Flacbox Last.fm:ään?" closed="true" %}}
 **Kyllä — Flacbox tukee Last.fm-skroblausta, joten jokainen toistamasi kappale kirjataan automaattisesti Last.fm-profiiliisi.**<br><br>
 
-Yhdistä Last.fm-tilisi **Yhteydet → Muut palvelut** -osiosta. Yhdistettynä kaikki toistostatistiikat lähetetään Last.fm:ään taustalla. Voit sitten vierailla Last.fm-profiilissasi nähdäksesi kuuntelutrendejä, viikoittaisia huippuartisteja ja personoituja suosituksia.<br><br>
+Yhdistä Last.fm-tilisi kohdassa **Asetukset → Last.fm**. Yhdistettynä kaikki toistostatistiikat lähetetään Last.fm:ään taustalla. Voit sitten vierailla Last.fm-profiilissasi nähdäksesi kuuntelutrendejä, viikoittaisia huippuartisteja ja personoituja suosituksia.<br><br>
 
 [Lue täydellinen asennusopas](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Sovellus tukee lokalisointeja, mukaan lukien englanti, ranska, saksa, espanja, i
 {{% /ls-details %}}
 
 {{% ls-details title="Miten etsin kappaletta, albumia tai artistia Flacboxissa?" closed="true" %}}
-**Napauta suurennuslasi-kuvaketta missä tahansa luettelossa — Musiikkikirjasto, Soittolistat, Albumit, Artistit, Genret tai kansion sisällä — ja kirjoita nimi suodattaaksesi tulokset välittömästi.**<br><br>
+**Napauta suurennuslasi-kuvaketta missä tahansa luettelossa — Kirjasto, Soittolistat, Albumit, Artistit, Genret tai kansion sisällä — ja kirjoita nimi suodattaaksesi tulokset välittömästi.**<br><br>
 
 Haku on paikallinen ja toimii täysin offline-tilassa kirjastotietokantaasi vastaan, joten tulokset ilmestyvät kirjoittaessasi jopa hitailla verkoilla. Voit myös hakea tietyn soittolistan, albumin tai kansion sisällä löytääksesi yksittäisen kappaleen satojen joukosta. Kappaleet, albumit, artistit, genret, säveltäjät ja kansiot ovat kaikki haettavissa.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Haku on paikallinen ja toimii täysin offline-tilassa kirjastotietokantaasi vast
 {{% ls-details title="Toimiiko Flacbox Bluetooth-kuulokkeiden, AirPodien ja ulkoisten DAC:ien kanssa?" closed="true" %}}
 **Kyllä — Flacbox toistaa minkä tahansa äänitulon kautta, jota iPhonesi, iPadisi tai Macisi voi käyttää: sisäänrakennetut kaiuttimet, johdolliset kuulokkeet, Bluetooth-laitteet (AirPodit, Beats, Sony, Bose jne.) ja USB / Lightning DAC:it.**<br><br>
 
-Hi-Res-lähtöä varten ulkoiselle DAC:ille, vaihda äänisäädekoodekki kohtaan **FFmpeg** kohdassa **Asetukset → Äänisoitin → Yleinen** ja valitse sopiva **Äänilähdön näytteenottotaajuus** ja kanavien määrä. AirPodien varren ohjaimet (toisto / tauko, seuraava / edellinen) toimivat odotetusti, ja lukitusnäytön ohjaimia voidaan mukauttaa kohdassa **Asetukset → Äänisoitin → Personointi → Toistoohjaimet lukitusnäytöllä**.
+Hi-Res-lähtöä varten ulkoiselle DAC:ille, vaihda toistomoottoriksi **Yleinen** kohdassa **Asetukset → Äänisoitin → Yleinen** ja valitse sopiva **Äänilähdön näytteenottotaajuus** ja kanavien määrä. AirPodien varren ohjaimet (toisto / tauko, seuraava / edellinen) toimivat odotetusti, ja lukitusnäytön ohjaimia voidaan mukauttaa kohdassa **Asetukset → Äänisoitin → Personointi → Toiston säätimet lukitusnäytöllä**.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten käytän USB-muistitikkua tai SD-korttia Flacboxin kanssa iPhonella tai iPadilla?" closed="true" %}}
-**Kytke asema iPhoneen tai iPadiin Lightning-to-USB- tai USB-C-adapterin kautta, avaa sitten Flacboxissa Paikalliset tiedostot → Tiedostot tässä iPhonessa → Avaa kansio, siirry asemaan ja valitse musiikkikansio.**<br><br>
+**Kytke asema iPhoneen tai iPadiin Lightning-to-USB- tai USB-C-adapterin kautta, avaa sitten Flacboxissa Paikalliset tiedostot → Tiedostot tässä iPhonessa → Avaa kansio…, siirry asemaan ja valitse musiikkikansio.**<br><br>
 
 Flacbox toistaa tiedostoja suoraan asemasta kopioimatta niitä sisäiseen tallennustilaan, mikä on hyödyllistä erittäin suurille häviöttömille kirjastoille. Voit myös tuoda kappaleita musiikkikirjastoon tai lisätä niitä soittolistoihin samalla tavalla. Sovellus tukee **Applen sertifioimia kortinlukijoita** ja **iXpand Flash Driveja** — iXpandille, aseta se Lightning-porttiin ja asema ilmestyy automaattisesti Yhteydet-näytölle. Katso täydelliset vaiheittaiset ohjeet kohdasta [USB-muistitikun liittäminen iPhoneen ja musiikin kuuntelu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi pilvimusiikkini ei synkronisoidu Flacboxissa?" closed="true" %}}
-**Useimmat synkronointiongelmat johtuvat vanhentuneesta auth-tokenista, sovelluksen tausta-ajosta tai aktiivisen internet-yhteyden puuttumisesta — avaa Yhteydet, valtuuta palvelu uudelleen ja suorita sitten synkronointi manuaalisesti kohdasta Asetukset → Kirjasto → Online-synkronointi.**<br><br>
+**Useimmat synkronointiongelmat johtuvat vanhentuneesta auth-tokenista, sovelluksen tausta-ajosta tai aktiivisen internet-yhteyden puuttumisesta — avaa Yhteydet, valtuuta palvelu uudelleen ja suorita sitten synkronointi manuaalisesti kohdasta Asetukset → Kirjasto → Pilvitallennuksen tarkistus.**<br><br>
 
-Online-synkronointi suoritetaan vain, kun sovellus on etualalla, joten suuren kirjaston synkronointi voi kestää hetken. Nopeuttaaksesi sitä, pidä Flacbox auki, liitä laitteesi virtalähteeseen ja ota käyttöön **Asetukset → Näyttö → Aina aktiivinen**. Erittäin suurille kirjastoille, suorita synkronointi sovelluksen työpöytäversiossa ja siirrä tulos iOS:iin käyttäen **Varmuuskopiointi ja palautus**.
+Online-synkronointi suoritetaan vain, kun sovellus on etualalla, joten suuren kirjaston synkronointi voi kestää hetken. Nopeuttaaksesi sitä, pidä Flacbox auki, liitä laitteesi virtalähteeseen ja ota käyttöön **Asetukset → Ikkuna → Estä näytön lukitus**. Erittäin suurille kirjastoille, suorita synkronointi sovelluksen työpöytäversiossa ja siirrä tulos iOS:iin käyttäen **Varmuuskopiointi ja palautus**.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten otan yhteyttä Flacbox-tukeen?" closed="true" %}}

@@ -46,7 +46,7 @@ As a workaround, you can use the **WebDAV** protocol, which is supported by pClo
 - **Username:** Your pCloud email address  
 - **Password:** Your pCloud account password  
 
-Open App → Connections → Connect to Cloud Storage → Choose **WebDAV** → Enter your credentials and server URL.
+Open App → Connections → Connect a Cloud Storage → Choose **WebDAV** → Enter your credentials and server URL.
 
 This method will let you connect to your pCloud storage and have access to your files without issues on older devices.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Yes, your privacy is our top priority.<br><br>
 - All data—music files, settings, cloud logins—stay on your device<br>
 - Login credentials are securely stored in **iOS Keychain**<br>
 - We only collect anonymous crash and usage reports<br>
-- You can opt out in **App Settings → Analytics**<br><br>
+- You can opt out in **App Settings → Analytics and Data Collection**<br><br>
 
 More info:<br>
 - [Privacy Policy](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ To share in-app purchases:<br>
 {{% ls-details title="How to speed up metadata and cloud sync?" closed="true" %}}
 To improve sync speed, enable background tasks:<br><br>
 
-- **Settings → Music Library → Metadata Reading → Metadata Reading in Background**<br>
-- **Settings → Music Library → Online Music Sync → Background Sync**<br><br>
+- **Settings → Library → Metadata Scan → Background Scan**<br>
+- **Settings → Library → Cloud Storage Scan → Background Scan**<br><br>
 
-Also, on macOS, increase metadata read speed via **Settings → Music Library**.<br>
+Also, on macOS, increase metadata read speed via **Settings → Library → Metadata Scan → Metadata Reading Speed**.<br>
 If the player is active (audio playing), iOS won’t suspend the app, enabling continuous sync.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ You can cancel your subscription from Apple’s official instructions:<br>
 
 {{% ls-details title="How can I connect and stream audio from WD MyCloud EX2 Ultra?" closed="true" %}}
 
-When you add a connection in the app via **Connections > Connect to Cloud Storage > My Cloud Home**, it’s officially designed to support **WD MyCloud Home** devices.<br>
+When you add a connection in the app via **Connections > Connect a Cloud Storage > My Cloud Home**, it’s officially designed to support **WD MyCloud Home** devices.<br>
 WD MyCloud EX2 Ultra uses restricted access for apps.<br><br>
 
 However, if you’ve successfully connected to a **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror**, or another **WD MyCloud** storage model, you can still use it with the following workaround:<br><br>
 
-1. Open **Connections → Connect to Cloud Storage → My Cloud Home**<br>
+1. Open **Connections → Connect a Cloud Storage → My Cloud Home**<br>
 2. Create a folder using built-in file manager<br>
 3. Upload music files into this folder<br>
 4. These will be stored in a "sandbox" accessible only by the app<br>
@@ -176,28 +176,28 @@ Here are the supported schemes:<br><br>
 
 {{% ls-details title="Music stops playing when app is in background — how to fix?" closed="true" %}}
 If the app crashes or pauses in background:<br>
-- Go to **Settings > Music Library > Online Music Sync > Background Sync → Disable**<br>
-- **Settings > Music Library > Metadata Reading > Metadata Reading in the Background → Disable**<br>
+- Go to **Settings > Library > Cloud Storage Scan > Background Scan → Disable**<br>
+- **Settings > Library > Metadata Scan > Background Scan → Disable**<br>
 - **Settings > File Manager > Background Transfers → Disable**
 {{% /ls-details %}}
 
 {{% ls-details title="Gapless playback not working — how to fix?" closed="true" %}}
 Gapless playback depends on iOS version and audio engine.<br>
 Try switching the audio engine:<br>
-- Go to **Settings → Audio Player → General → Audio Processor**<br>
-- Select **Core Audio** for better gapless support
+- Go to **Settings → Audio Player → General → Playback Engine**<br>
+- Select **Sound FX** — gapless playback works only with this engine
 {{% /ls-details %}}
 
 {{% ls-details title="Why does the app only show 100 items in a list?" closed="true" %}}
 The app uses pagination for performance.<br>
 To disable it:<br>
-- Go to **Settings → Personalization → Content Loading Limit → Deactivated**<br>
+- Go to **Settings → Personalization → Items per Page → All Items**<br>
 Now all items will load at once.
 {{% /ls-details %}}
 
 {{% ls-details title="Why are there strange characters in metadata?" closed="true" %}}
 Try enabling metadata normalization:<br>
-- **Settings → Music Library → Metadata Reading → Normalize Metadata Encoding**
+- **Settings → Library → Metadata Scan → Normalize Encoding of Metadata**
 {{% /ls-details %}}
 
 {{% ls-details title="Why can’t the app read folder names with special characters?" closed="true" %}}
@@ -206,7 +206,7 @@ This is a known issue with **SMB2 protocol**.<br><br>
 Try the following solutions:<br>
 - Enable **SMB1** on your server and in app settings<br>
 - Use the **system file picker**:<br>
-  - Go to **Local Files > Files on this Device > Open Files...**<br>
+  - Go to **Local Files > Files on this iPhone/iPad/Mac > Open the Files...**<br>
   - Select folders/files using Apple’s native menu<br><br>
 
 Alternatively, connect using **WebDAV** or **DLNA** if your NAS supports them.
@@ -219,7 +219,7 @@ Go to [https://www.icloud.com](https://www.icloud.com) in your browser, create a
 – **How do I manage iCloud storage?**  <br>
 You have two options:  <br>
 1. Use [https://www.icloud.com](https://www.icloud.com) in your browser to organize, upload, or delete files.<br>  
-2. In the app, after connecting to iCloud via **Connections → Connect to Cloud Storage → iCloud Drive**, use the built-in file manager to upload, download, rename folders, or delete files directly in your iCloud storage — without saving them to your device.<br>
+2. In the app, after connecting to iCloud via **Connections → Connect a Cloud Storage → iCloud Drive**, use the built-in file manager to upload, download, rename folders, or delete files directly in your iCloud storage — without saving them to your device.<br>
 
 ⚠️ Be careful when deleting files. The app permanently deletes them (they won’t go to the trash and can’t be recovered).<br>
 
@@ -237,7 +237,7 @@ You have several reliable options to move your music library from your Windows 1
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Wirelessly via Wi-Fi Drive**  <br>
-   Enable the **WiFi Drive** feature inside the app and upload your music through a browser on your computer.  
+   Enable the **Wi-Fi Drive** feature inside the app and upload your music through a browser on your computer.  
    Step-by-step instructions here:  
    [How to Transfer Music Files from a Computer to iPhone Without iTunes Using WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

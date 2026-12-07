@@ -23,7 +23,7 @@ authors:
 - **Konvertor médií** - konvertujte videá, extrahujte zvuk, vytvárajte GIFy a exportujte videá z Fotiek a iTunes.
 - **Wi-Fi Drive** - video a hudobný prehrávač priamo v prehliadači počítača, plus galéria fotiek, zobrazenie v mriežke a triedenie.
 - **Náhľady snímok** - pri posúvaní videom vidíte príslušnú snímku.
-- **Obnoviť po pripojení zariadenia** - prehrávanie pokračuje, keď sa CarPlay alebo slúchadlá znova pripoja.
+- **Pokračovať po pripojení zariadenia** - prehrávanie pokračuje, keď sa CarPlay alebo slúchadlá znova pripoja.
 - **Prispôsobiteľný panel kariet a bočný panel** - vyberte položky a ich poradie na iPhone, iPade a Macu.
 - **Žiadne reklamy, žiadne sledovače** - už žiadne reklamy ani analytické sledovače.
 
@@ -64,9 +64,9 @@ Video v CarPlay používa **nastavenia prekódovania pre AirPlay**, takže jedno
 - **Kvalita zvuku**: dátový tok AAC pre konvertovaný zvuk, od 96 do 320 kbps.
 - **Prekódovať všetky súbory**: konvertuje každé video, aj podporované, ak sa súbor zastaví alebo sa ho nepodarí prehrať.
 
-### Obnoviť po pripojení zariadenia
+### Pokračovať po pripojení zariadenia
 
-Stalo sa vám, že ste nasadli do auta, pripojili CarPlay a nič ste nepočuli, kým ste nestlačili Prehrať? Nová možnosť **Obnoviť po pripojení zariadenia** to rieši. Keď je zapnutá, prehrávanie automaticky pokračuje, keď sa CarPlay, slúchadlá alebo iné zvukové zariadenie po odpojení znova pripojí. Zapnete ju v nastaveniach prehrávača.
+Stalo sa vám, že ste nasadli do auta, pripojili CarPlay a nič ste nepočuli, kým ste nestlačili Prehrať? Nová možnosť **Pokračovať po pripojení zariadenia** to rieši. Keď je zapnutá, prehrávanie automaticky pokračuje, keď sa CarPlay, slúchadlá alebo iné zvukové zariadenie po odpojení znova pripojí. Zapnete ju v nastaveniach prehrávača.
 
 ## AirPlay a Chromecast teraz prehrajú takmer akékoľvek video
 
@@ -230,7 +230,7 @@ Bezplatná verzia je teraz oveľa štedrejšia:
 
 | Funkcia | Predtým | Teraz |
 | --- | --- | --- |
-| Playlisty | 10 | **50** |
+| Zoznamy skladieb | 10 | **50** |
 | Účty cloudových úložísk | 3 | **5** |
 | Obľúbené | 100 | **1 000** |
 | Súbory vo fronte prehrávania | 750 | **2 000** |

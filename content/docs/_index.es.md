@@ -30,7 +30,7 @@ Si tu pregunta no está respondida en la documentación, visita nuestra página 
 
 ## Información legal
 
-Para conocer las políticas legales, las prácticas de manejo de datos y los acuerdos de usuario relacionados con nuestros servicios, consulta los documentos legales a continuación:
+Para conocer las políticas legales, las prácticas de tratamiento de datos y los acuerdos de usuario relacionados con nuestros servicios, consulta los documentos legales a continuación:
 
 {{< cards >}}
   {{< ls-card icon="document-text" link="/legal" title="Centro legal" >}}

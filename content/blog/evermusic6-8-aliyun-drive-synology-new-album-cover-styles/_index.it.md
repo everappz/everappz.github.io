@@ -21,7 +21,7 @@ authors:
 Un nuovo **stile copertina album a schermo intero** offre una schermata di riproduzione pulita e senza distrazioni. Solo i controlli essenziali sono visibili, lasciando che l'artwork sia il protagonista.
 
 > Attivare in:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Impostazioni > Lettore audio > Personalizzazione > Stile della schermata del lettore audio`
 
 ## Supporto Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Esplora la tua libreria con nuovi stili visivi per le copertine album:
 - CoverFlow
 
 > Regolare in:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Impostazioni > Lettore audio > Personalizzazione > Stile di scorrimento delle copertine degli album`
 
 ## Celle di elenco compatte per schermi piccoli
 
 Controlla il layout delle celle di elenco con la **modalità compatta**, spaziatura ridotta e **icone più piccole**. Questo aiuta a massimizzare il contenuto visibile su dispositivi più piccoli.
 
 > Personalizzare in:  
-> `Settings > Personalization > List Cells Style`
+> `Impostazioni > Personalizzazione > Aspetto degli elementi nella lista`
 
 ## Gestione file drag-and-drop
 
@@ -65,7 +65,7 @@ Le copertine degli album si caricano ora più efficientemente in:
 - File archiviati nel cloud con copertine incorporate
 
 > Attivare il supporto copertine incorporate per file cloud in:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Impostazioni > Libreria > Copertine degli album > Caricare copertine degli album per file online`
 
 ## Correzione copertine libreria iTunes
 
@@ -86,7 +86,7 @@ Sì. Se hai un account Aliyun Drive, puoi collegarlo a Evermusic senza costi agg
 {{% /ls-details %}}
 
 {{% ls-details title="Posso personalizzare lo stile di scorrimento delle copertine album?" closed="true" %}}
-Sì. Vai in Settings > Audio Player > Personalization > Album Covers Scrolling Style e scegli tra sei opzioni: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder o CoverFlow.
+Sì. Vai in Settings > Audio Player > Personalization > Album Covers Scrolling Style e scegli uno stile come Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder o Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Lo schermo del lettore minimalista funziona con tutti i dispositivi?" closed="true" %}}

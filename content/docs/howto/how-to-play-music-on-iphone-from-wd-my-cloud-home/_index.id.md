@@ -44,7 +44,7 @@ Ikuti langkah-langkah ini untuk menghubungkan WD My Cloud Home Anda ke Evermusic
    Geser melalui halaman perkenalan/tutorial hingga Anda mencapai layar pengaturan terakhir.
 
 4. **Hubungkan ke Penyimpanan Cloud**  
-   Buka **Koneksi**, ketuk **Hubungkan ke Penyimpanan Cloud**, ketuk **WD My Cloud Home** dari daftar layanan penyimpanan cloud yang tersedia.
+   Buka **Koneksi**, ketuk **Hubungkan penyimpanan cloud**, ketuk **WD My Cloud Home** dari daftar layanan penyimpanan cloud yang tersedia.
 
 5. **Masukkan Kredensial Anda**  
    Masuk menggunakan kredensial yang Anda buat saat mendaftarkan perangkat WD My Cloud Home Anda di [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Anda akan memiliki kontrol penuh atas file Anda, kemampuan untuk mengedit tag, m
 
 ## Cara Memutar Musik di iPhone dari WD MyCloud EX2 Ultra, WD MyCloud Mirror, atau Penyimpanan WD MyCloud Lainnya
 
-Ketika Anda menambahkan koneksi di aplikasi melalui **Koneksi > Hubungkan Layanan Cloud > My Cloud Home**, ini dirancang untuk secara resmi mendukung perangkat WD MyCloud Home.
+Ketika Anda menambahkan koneksi di aplikasi melalui **Koneksi > Hubungkan penyimpanan cloud > My Cloud Home**, ini dirancang untuk secara resmi mendukung perangkat WD MyCloud Home.
 
 Namun, jika Anda berhasil menghubungkan WD MyCloud EX2 Ultra, WD MyCloud Mirror, atau penyimpanan WD MyCloud lainnya, berikut adalah solusi alternatif untuk membantu Anda menggunakannya.
 
@@ -73,7 +73,7 @@ Silakan gunakan pengelola file Evermusic untuk mengunggah lagu-lagu Anda ke fold
 
 **Langkah-langkah:**
 
-1. **Hubungkan ke Penyimpanan WD MyCloud:** Buka *Koneksi > Hubungkan Layanan Cloud > My Cloud Home*.
+1. **Hubungkan ke Penyimpanan WD MyCloud:** Buka *Koneksi > Hubungkan penyimpanan cloud > My Cloud Home*.
 2. **Buat Folder:** Di layanan cloud yang terhubung (hanya terlihat di aplikasi).
 3. **Unggah File Musik:** Unggah file audio lokal dari perangkat Anda ke folder ini.
 4. **Hapus File Lokal:** Setelah diunggah, hapus file asli dari perangkat Anda jika diperlukan.

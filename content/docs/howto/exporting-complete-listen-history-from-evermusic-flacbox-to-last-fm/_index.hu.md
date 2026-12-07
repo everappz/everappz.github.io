@@ -20,11 +20,11 @@ A [Last.fm](https://www.last.fm/home), amelyet az Audioscrobbler nevű zenei aj�
 
 Feltöltheti hallgatási előzményeit a [Last.fm](http://Last.fm)-re az Evermusic és Flacbox alkalmazásokból egy ingyenes eszközzel, és mi végigvezetjük a folyamaton.
 
-Nyissa meg az alkalmazás 'Zenekönyvtár' részét, és görgessen a 'Gyors hozzáférés' részhez. Koppintson a 'Legutóbbiak' menüpontra.
+Nyissa meg az alkalmazás 'Könyvtár' részét, és görgessen a 'Gyors hozzáférés' részhez. Koppintson a 'Legutóbbiak' menüpontra.
 
 ![zenekönyvtár képernyő](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-A 'Legutóbbiak' képernyőn koppintson a 'Több' gombra a jobb felső sarokban a 'További műveletek' menü aktiválásához. Koppintson a 'Dallista exportálása' menüpontra.
+A 'Legutóbbiak' képernyőn koppintson a 'Több' gombra a jobb felső sarokban a 'További műveletek' menü aktiválásához. Koppintson a 'Lista exportálása' menüpontra.
 
 ![legutóbbiak képernyő](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

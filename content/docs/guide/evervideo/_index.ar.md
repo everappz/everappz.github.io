@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'تعلم كيفية استخدام Evervideo — مشغل الفيديو السحابي الشامل لأجهزة iPhone وiPad وMac. بث الفيديو وتنزيله من iCloud Drive وGoogle Drive وDropbox وOneDrive وMEGA وBox وpCloud وSynology وQNAP وNAS وWebDAV وSMB وNFS وFTP/SFTP وDLNA وS3 — بالإضافة إلى Plex وJellyfin وEmby وSubsonic وNavidrome. صورة داخل صورة، ترجمات أساسية وثانوية، معادل صوت وفيديو، بث كاميرا IP عبر RTSP، Chromecast وAirPlay 2، فك تشفير H.264/HEVC بتسريع الأجهزة، تكامل مكتبة الصور وApple Music، ومشغل مدمج دائم الظهور.'
+description: 'تعلم كيفية استخدام Evervideo — مشغل الفيديو السحابي الشامل لأجهزة iPhone وiPad وMac. بث الفيديو وتنزيله من iCloud Drive وGoogle Drive وDropbox وOneDrive وMEGA وBox وpCloud وSynology وQNAP وNAS وWebDAV وSMB وNFS وFTP/SFTP وDLNA وS3 — بالإضافة إلى Plex وJellyfin وEmby وSubsonic وNavidrome. صورة داخل صورة، ترجمات مضمّنة وخارجية، معادل صوت وفيديو، بث كاميرا IP عبر RTSP، Chromecast وAirPlay 2، فك تشفير H.264/HEVC بتسريع الأجهزة، تكامل مكتبة الصور وApple Music، ومشغل مدمج دائم الظهور.'
 keywords: [
   "دليل Evervideo", "كيفية استخدام Evervideo", "مشغل فيديو سحابي iPhone", "مشغل فيديو Mac",
   "مشغل MKV iOS", "مشغل فيديو FFmpeg", "مشغل HEVC iPhone",
   "صورة داخل صورة iPhone", "مشغل PiP iPad",
   "مشغل RTSP iPhone", "عارض كاميرا IP", "مشغل DLNA",
   "عميل Plex iPhone", "عميل Jellyfin iOS", "عميل Emby iPad",
-  "مشغل ترجمات iOS", "ترجمات SRT VTT ASS", "ترجمات ثانوية iPhone",
+  "مشغل ترجمات iOS", "ترجمات SRT VTT ASS",
   "معادل فيديو iOS", "معادل صوت مشغل فيديو", "DAC خارجي فيديو",
   "بث فيديو من Google Drive", "بث فيديو من Dropbox",
   "بث فيديو من OneDrive", "بث فيديو من iCloud Drive",
@@ -49,7 +49,7 @@ Evervideo هو مشغل وسائط سحابي متكامل لأجهزة iPhone �
 - **اختيار مسار الترجمة** مثالي لتعلم اللغات.
 - **ملفات الترجمة الخارجية** (`.srt`، `.vtt`، `.ass`، `.ssa`) تُحمَّل من أي مكان على جهازك أو من السحابة.
 - **libass** للعرض الكامل بأسلوب ASS/SSA.
-- **اختيار الخط لكل مسار وبشكل عام** للترجمات.
+- اختيار **حجم خط الترجمة**.
 - **اختيار مسار الصوت** لاختيار الدبلجة أو التعليق أو مسار المخرج.
 - **اختيار مسار الفيديو** لملفات متعددة الزوايا أو الإصدارات.
 
@@ -78,7 +78,7 @@ Evervideo هو مشغل وسائط سحابي متكامل لأجهزة iPhone �
 
 {{< ls-card icon="folder" link="/docs/guide/evervideo/evervideo-guide-files" title="الملفات" subtitle="تبويب موحد للسحابة وNAS وتدفقات RTSP والملفات المحلية ومحركات USB وقائمة انتظار النقل." >}}
 
-{{< ls-card icon="collection" link="/docs/guide/evervideo/evervideo-guide-video-library" title="مكتبة الوسائط" subtitle="تصفح حسب الألبومات والأنواع والأخيرة والمفضلات — بالإضافة إلى مكتبة الصور iOS ومكتبة Apple Music." >}}
+{{< ls-card icon="collection" link="/docs/guide/evervideo/evervideo-guide-video-library" title="مكتبة الوسائط" subtitle="تصفح حسب الألبومات والأنواع والأخيرة والمفضلة — بالإضافة إلى مكتبة الصور iOS ومكتبة Apple Music." >}}
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="قوائم التشغيل" subtitle="أنشئ قوائم تشغيل من السحابة أو المحلية أو الصور أو مكتبة الموسيقى، واستورد M3U/M3U8/CUE." >}}
 

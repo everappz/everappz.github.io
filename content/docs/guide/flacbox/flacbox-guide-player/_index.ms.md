@@ -1,9 +1,9 @@
 ---
 title: "Pemain Audio"
 date: 2020-02-01
-description: "Ketahui cara menggunakan pemain audio Flacbox pada iPhone, iPad dan Mac. Kawal main balik, urus baris gilir, konfigurasikan enjin audio FFmpeg / sistem, tukar kadar sampel, pembetulan pic, tempoh penimbal IO, equalizer, penanda buku audio, AirPlay 2, Google Cast, CarPlay, widget dan pintasan papan kekunci Mac."
+description: "Ketahui cara menggunakan pemain audio Flacbox pada iPhone, iPad dan Mac. Kawal main balik, urus baris gilir, konfigurasikan enjin audio FFmpeg / sistem, tukar kadar sampel, pembetulan pic, tempoh penimbal IO, penyama, penanda buku audio, AirPlay 2, Google Cast, CarPlay, widget dan pintasan papan kekunci Mac."
 keywords: [
-  "panduan pemain Flacbox", "tetapan pemain audio", "equalizer Flacbox",
+  "panduan pemain Flacbox", "tetapan pemain audio", "penyama Flacbox",
   "penstriman muzik AirPlay", "muzik Google Cast", "penanda buku audio",
   "baris gilir main balik Flacbox", "ulang kocok Flacbox", "kawalan kelantangan Flacbox",
   "pemain mini macOS", "aplikasi muzik voiceover",
@@ -36,18 +36,18 @@ Ini merangkumi hampir setiap format lossy dan lossless moden yang mungkin ada da
 
 ## Kawalan Main Balik
 
-Di bahagian bawah skrin pemain, anda akan melihat butang untuk Main, Jeda, Trek Seterusnya dan Trek Sebelumnya. Terdapat juga butang pilihan seperti 30 saat Seterusnya dan 30 saat Sebelumnya yang boleh anda aktifkan dalam tetapan aplikasi (berguna untuk buku audio). Anda boleh maju cepat atau mundur dengan menahan butang Seterusnya / Sebelumnya. Untuk melompat ke bahagian tertentu dalam trek, seret slaid main balik.
+Di bahagian bawah skrin pemain, anda akan melihat butang untuk Main, Jeda, Trek Seterusnya dan Trek Sebelumnya. Terdapat juga butang pilihan seperti Langkau masa ke hadapan dan Langkau masa ke belakang yang boleh anda aktifkan dalam tetapan aplikasi (berguna untuk buku audio). Anda boleh maju cepat atau mundur dengan menahan butang Seterusnya / Sebelumnya. Untuk melompat ke bahagian tertentu dalam trek, seret slaid main balik.
 
 ## Ulang dan Kocok
 
 Ketik butang ulang untuk beralih melalui mod ulang:
 
-- **Ulang Semua** — gelung semua trek dalam baris gilir anda.
-- **Ulang Satu** — ulang hanya trek semasa.
-- **Ulang Berhenti** — jeda apabila trek semasa tamat.
-- **Tanpa Ulang** — mainkan baris gilir sekali tanpa mengulang.
+- **Ulang: Semua** — gelung semua trek dalam baris gilir anda.
+- **Ulang: Satu** — ulang hanya trek semasa.
+- **Ulang: Henti** — jeda apabila trek semasa tamat.
+- **Ulang: Dinyahaktifkan** — mainkan baris gilir sekali tanpa mengulang.
 
-Gunakan butang **Kocok** untuk mengacak susunan trek dalam baris gilir.
+Gunakan butang **Rawak** untuk mengacak susunan trek dalam baris gilir.
 
 ## Kawalan Kelantangan
 
@@ -61,12 +61,12 @@ Bagi pengguna Google Cast, ikon **Cast** muncul di bahagian bawah pemain. Ketikn
 
 Untuk AirPlay, cari butang **AirPlay** di bahagian bawah pemain. Ketiknya dan pilih peranti untuk penstriman. Flacbox menyokong **AirPlay 2**, jadi anda boleh memainkan ke beberapa HomePod, Apple TV atau pembesar suara serasi AirPlay 2 pada masa yang sama.
 
-## Equalizer Audio
+## Penyama audio
 
-Flacbox merangkumi **equalizer 10 jalur** dengan pratetap bergaya iPod. Ketik Equalizer pada paparan kelantangan, kemudian hidupkannya di sudut kanan atas. Anda boleh menggunakan pratetap seperti Akustik dan Penguat Bass, atau melaraskan setiap jalur frekuensi dengan slaid. Buat pratetap anda sendiri, simpannya dengan sebarang nama dan tingkatkan kelantangan keseluruhan dengan preamplifier. Kami mempunyai arahan lebih terperinci tentang cara menggunakan equalizer [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox merangkumi **penyama 10 jalur** dengan pratetap bergaya iPod. Ketik Penyama audio pada paparan kelantangan, kemudian hidupkannya di sudut kanan atas. Anda boleh menggunakan pratetap seperti Acoustic dan Bass Booster, atau melaraskan setiap jalur frekuensi dengan slaid. Buat pratetap anda sendiri, simpannya dengan sebarang nama dan tingkatkan kelantangan keseluruhan dengan prapenguat. Kami mempunyai arahan lebih terperinci tentang cara menggunakan penyama [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Equalizer Pemain Audio Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Penyama Pemain Audio Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Bar Alat Mod Pemain
@@ -74,8 +74,8 @@ Flacbox merangkumi **equalizer 10 jalur** dengan pratetap bergaya iPod. Ketik Eq
 Untuk sesetengah gaya pemain, terdapat bar alat khusus di bahagian atas pemain skrin penuh. Bar alat ini menempatkan tiga butang berguna:
 
 - **Cari** — cari trek tertentu dalam baris gilir pemain anda dengan cepat.
-- **Kawalan Kelajuan Main Balik** — laraskan kelajuan main balik dari 0.02× hingga 3.00×. Sesuai untuk buku audio, podcast dan kuliah. Ketik Normal untuk kembali ke kelajuan lalai.
-- **Penanda Buku Audio** — cipta beberapa penanda buku setiap trek. Kami mempunyai arahan penuh tentang cara menggunakan penanda buku [di sini](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Kelajuan** — laraskan kelajuan main balik dari 0.02× hingga 3.00×. Sesuai untuk buku audio, podcast dan kuliah. Ketik Normal untuk kembali ke kelajuan lalai.
+- **Penanda buku** — cipta beberapa penanda buku setiap trek. Kami mempunyai arahan penuh tentang cara menggunakan penanda buku [di sini](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Baris Gilir Pemain
 
@@ -92,8 +92,8 @@ Untuk melihat komen trek dan lirik terbenam, serta fail LRC, ikuti langkah-langk
 1. Buka **Tetapan**.
 2. Pergi ke **Pemain Audio**.
 3. Pilih **Personalisasi**.
-4. Ketik **Butang pada skrin utama**.
-5. Aktifkan **Komen**.
+4. Ketik **Tindakan pada skrin utama**.
+5. Aktifkan **Lirik**.
 
 Selepas ini, ketik butang baris gilir pemain di bahagian bawah skrin beberapa kali untuk beralih dari paparan karya seni / baris gilir ke paparan komen. Pada skrin Komen, tatal ke kanan untuk bertukar antara **Komen**, **Lirik Terbenam** dan **Fail LRC**. Arahan penuh tersedia [di sini](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -108,15 +108,15 @@ Setiap lagu dalam baris gilir pemain audio mempunyai menu dengan lebih banyak ti
 - **Main Seterusnya** — menambah lagu ke bahagian atas baris gilir pemain.
 - **Tambah ke Senarai Main** — memasukkan lagu dalam senarai main, dengan pilihan untuk membuat yang baru.
 - **Tambah ke Kegemaran** — menandakan lagu sebagai kegemaran untuk akses pantas.
-- **Muat Turun** — menyimpan lagu ke fail tempatan, muncul dalam tab **Fail Tempatan** dan bahagian **Muzik Luar Talian**.
+- **Muat turun** — menyimpan lagu ke fail tempatan, muncul dalam tab **Fail Tempatan** dan bahagian **Fail dalam aplikasi ini**.
 - **Edit Tag Audio** — membuka editor tag audio terbina dalam untuk membetulkan metadata yang hilang, mengubah suai lagu pada storan anda.
 - **Tunjuk dalam Folder** — mendedahkan folder tempat fail audio disimpan.
 - **Tunjuk dalam Finder** — untuk fail yang diimport dari Mac anda, ini mendedahkan folder tempat fail audio berada pada Mac anda.
 - **Buka Dalam** — mengeksport fail audio ke aplikasi lain.
 - **Padam dari Baris Gilir** — mengalih keluar lagu yang dipilih dari baris gilir pemain audio.
-- **Padam dari Perkhidmatan Awan** — memadam lagu dari kedua-dua pustaka muzik dan storan awan. **Tindakan ini tidak boleh dibatalkan.**
+- **Padam dari storan awan** — memadam lagu dari kedua-dua pustaka muzik dan storan awan. **Tindakan ini tidak boleh dibatalkan.**
 - **Padam dari Fail Tempatan** — memadam lagu dari kedua-dua pustaka muzik dan storan tempatan. **Tindakan ini tidak boleh dibatalkan.**
-- **Padam dari Pustaka Muzik** — memadam lagu dari pustaka muzik anda, sambil mengekalkan fail dalam storan.
+- **Padam dari perpustakaan** — memadam lagu dari pustaka muzik anda, sambil mengekalkan fail dalam storan.
 
 Pilihan yang sama tersedia untuk item yang sedang dimainkan dalam baris gilir pemain audio, yang boleh anda akses dengan mengetik ikon **Lebih Banyak Tindakan** berhampiran tajuk trek.
 
@@ -130,12 +130,12 @@ Ketik butang **Lebih Banyak Tindakan** "..." di sebelah kiri tajuk lagu yang sed
 
 - **Teruskan Main Balik** — sambung dari tempat anda berhenti, termasuk baris gilir dan kedudukan media. Sangat berguna untuk buku audio. Diaktifkan dalam tetapan aplikasi.
 - **Cari** — cari trek tertentu dalam baris gilir pemain audio anda dengan cepat.
-- **Penanda Buku** — lihat senarai penanda buku audio yang telah dibuat.
-- **Komen** — lihat komen trek dan lirik terbenam, serta fail LRC. Arahan penuh [di sini](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Penanda buku** — lihat senarai penanda buku audio yang telah dibuat.
+- **Lirik** — lihat komen trek dan lirik terbenam, serta fail LRC. Arahan penuh [di sini](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Kelajuan** — laraskan kelajuan main balik mengikut keinginan anda.
 - **Terkini** — akses senarai lagu yang baru-baru ini dimainkan.
 - **Kegemaran** — lihat koleksi lagu kegemaran anda.
-- **Equalizer Audio** — aktifkan equalizer audio.
+- **Penyama audio** — aktifkan penyama audio.
 - **Pemasa Tidur** — tetapkan pemasa untuk menghentikan main balik selepas selang waktu yang ditentukan. Sesuai untuk ketika anda ingin tertidur sambil mendengar muzik.
 - **Simpan Baris Gilir ke Senarai Main** — simpan baris gilir pemain audio semasa sebagai senarai main baru.
 - **Padam Baris Gilir** — kosongkan baris gilir pemain dan hentikan main balik.
@@ -154,7 +154,7 @@ Untuk membuat penanda buku baru:
 
 - Mula memainkan lagu yang dikehendaki.
 - Buka skrin pemain.
-- Ketik butang **Penanda Buku** pada bar alat mod pemain.
+- Ketik butang **Penanda buku** pada bar alat mod pemain.
 - Pilih **Tambah Penanda Buku**.
 - Pilih masa penanda buku dan ketik **Selesai** di sudut kanan atas.
 
@@ -170,7 +170,7 @@ Pada skrin pemain, ketik tiga titik untuk mengakses Terkini dan Kegemaran. Dalam
 
 ## Apple CarPlay (iPhone)
 
-Sambungkan iPhone anda ke kereta melalui USB atau Apple CarPlay wayarles dan Flacbox muncul pada skrin utama CarPlay anda, sedia untuk memainkan muzik dengan selamat semasa memandu. Antara muka CarPlay merangkumi tab khusus untuk Perpustakaan, Sambungan, Fail Tempatan dan Tetapan, dengan kawalan main balik, kocok, ulang, pengurusan baris gilir dan equalizer audio semua tersedia tanpa mengambil telefon anda. Konfigurasikan pengalaman CarPlay selanjutnya dalam Tetapan → CarPlay — pilihan pengisihan, penomoran halaman, warna kecerunan ikon menu, sama ada imej dimuatkan dan pilihan untuk menjeda main balik secara automatik apabila CarPlay disambungkan.
+Sambungkan iPhone anda ke kereta melalui USB atau Apple CarPlay wayarles dan Flacbox muncul pada skrin utama CarPlay anda, sedia untuk memainkan muzik dengan selamat semasa memandu. Antara muka CarPlay merangkumi tab khusus untuk Perpustakaan, Sambungan, Fail Tempatan dan Tetapan, dengan kawalan main balik, kocok, ulang, pengurusan baris gilir dan penyama audio semua tersedia tanpa mengambil telefon anda. Konfigurasikan pengalaman CarPlay selanjutnya dalam Tetapan → CarPlay — pilihan pengisihan, penomoran halaman, skema warna, sama ada imej dimuatkan dan pilihan untuk menjeda main balik secara automatik apabila CarPlay disambungkan.
 
 [Baca panduan CarPlay penuh](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox menyokong widget Skrin Utama iOS dan Skrin Kunci supaya anda boleh melih
 
 ## Tetingkap Pemain Mini (Eksklusif Mac)
 
-Pengguna Mac boleh menggunakan pemain mini yang padat dan sentiasa berada di atas. Gerakkan kursor ke tepi kanan bawah tetingkap Flacbox, ubah saiznya ke saiz terkecil dan ketik butang lipat. Kekalkannya di atas setiap tetingkap lain dengan memilih Tetingkap → Tunjukkan Tetingkap Sentiasa Di Atas dalam bar menu — sesuai untuk mengekalkan kawalan muzik kelihatan semasa anda bekerja dalam aplikasi lain.
+Pengguna Mac boleh menggunakan pemain mini yang padat dan sentiasa berada di atas. Gerakkan kursor ke tepi kanan bawah tetingkap Flacbox, ubah saiznya ke saiz terkecil dan ketik butang lipat. Kekalkannya di atas setiap tetingkap lain dengan memilih Tetingkap → Sentiasa Tunjukkan Tetingkap di Atas dalam bar menu — sesuai untuk mengekalkan kawalan muzik kelihatan semasa anda bekerja dalam aplikasi lain.
 
 ## Pintasan Papan Kekunci (Eksklusif Mac)
 
@@ -196,25 +196,26 @@ Untuk mengakses tetapan, ketik butang Lebih pada skrin pemain dan pilih Tetapan.
 
 ### Umum
 
-Tetapan ini merangkumi aspek asas pemain audio, termasuk baris gilir main balik, output audio dan menyimpan keadaan pemain.
+Tetapan ini merangkumi aspek asas pemain audio, termasuk baris gilir main balik, output audio serta menyimpan baris gilir main balik dan kedudukan main balik.
 
-- **Mod Ulang** — pilih cara pemain audio berkelakuan apabila trek selesai:
-  - **Ulang Semua** — mainkan semula semua trek dalam baris gilir anda.
-  - **Ulang Satu** — ulang hanya trek semasa.
-  - **Ulang Berhenti** — jeda main balik apabila trek semasa tamat.
-  - **Tanpa Ulang** — benarkan baris gilir anda dimainkan tanpa mengulang.
-- **Mod Kocok** — acak susunan trek dalam baris gilir anda. Anda boleh menghidupkan **Kocok Mati** atau **Kocok Hidup**.
-- **Kodek Audio** — pilih enjin audio yang digunakan untuk main balik:
-  - **Kodek Sistem + FFmpeg** — mengutamakan kodek audio sistem jika boleh, meningkatkan keserasian dan kestabilan. Pembetulan pic dan pelarasan kadar sampel output audio mungkin terhad dalam mod ini.
-  - **FFmpeg** — memaksa kodek FFmpeg untuk semua fail audio, membolehkan anda melaraskan pembetulan pic dan kadar sampel output audio.
-- **Kadar Sampel Output Audio** — laraskan kadar sampel output audio untuk mengoptimumkan kualiti bunyi, terutamanya berguna dengan DAC luaran. Nilai yang tersedia: **44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz** dan **96 kHz**.
+- **Ulang** — pilih cara pemain audio berkelakuan apabila trek selesai:
+  - **Semua** — mainkan semula semua trek dalam baris gilir anda.
+  - **Satu** — ulang hanya trek semasa.
+  - **Henti** — jeda main balik apabila trek semasa tamat.
+  - **Dinyahaktifkan** — benarkan baris gilir anda dimainkan tanpa mengulang.
+- **Rawak** — acak susunan trek dalam baris gilir anda. Hidupkan suis (**Diaktifkan**) atau matikannya (**Dinyahaktifkan**).
+- **Enjin main balik** — pilih enjin audio yang digunakan untuk main balik:
+  - **Piawai** — menggunakan penyahkod sistem terbina dalam (AVPlayer) dengan pecutan perkakasan dan penggunaan bateri yang lebih rendah. Pembetulan pic dan pelarasan kadar sampel output audio tidak tersedia dengan enjin ini.
+  - **Universal** — menggunakan FFmpeg untuk menyokong pelbagai format media, membolehkan anda melaraskan pembetulan pic dan kadar sampel output audio.
+  - **Kesan Bunyi** — menggunakan enjin BASS™, menambah kesan audio, pemprosesan isyarat digital, pembetulan pic dan tetapan main balik lanjutan.
+- **Kadar Sampel Output Audio** — laraskan kadar sampel output audio untuk mengoptimumkan kualiti bunyi, terutamanya berguna dengan DAC luaran. Nilai yang tersedia: **8 kHz, 11.025 kHz, 16 kHz, 22.05 kHz, 44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz, 96 kHz, 176.4 kHz, 192 kHz, 312 kHz, 352.8 kHz** dan **384 kHz**.
 - **Bilangan Saluran Output Audio** — untuk sistem audio berbilang saluran dengan DAC luaran, tentukan bilangan saluran: **Mono, Stereo, Tengah / Kiri / Kanan, Tengah / Kiri / Kanan / Surround, ITU BS.775-1, 5.1 Surround** dan **SDDS**.
 - **Tempoh Penimbal IO Pilihan Output Audio** — konfigurasikan tempoh penimbal input / output untuk main balik audio. Nilai tipikal untuk meminimumkan latensi semasa memainkan audio resolusi tinggi adalah sekitar **5 milisaat (0.005 saat)**. Saiz penimbal yang boleh diterima bergantung pada persekitaran perkakasan dan perisian anda, jadi uji tempoh yang berbeza pada peranti sasaran anda dan pilih yang terbaik mengimbangi latensi rendah dan main balik bebas gangguan.
 - **Mod Output Audio (iOS sahaja)** — konfigurasikan mod output audio campuran supaya audio dari Flacbox bergabung dengan aplikasi lain. Arahan terperinci tersedia [di sini](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Simpan Kedudukan Main Balik** — memastikan aplikasi menyimpan dan memulihkan kedudukan main balik untuk lagu dalam pustaka muzik anda.
-- **Simpan Keadaan Pemain Audio** — mengekalkan keadaan pemain audio sebelum anda menutup aplikasi. Untuk meneruskan main balik, ketik **Teruskan Main Balik** di bahagian atas mana-mana folder, album, artis atau genre apabila anda membuka semula aplikasi. Anda juga boleh memulihkan main balik untuk fail individu dengan mengetik trek tertentu.
+- **Simpan baris gilir main balik** — menyimpan baris gilir main balik anda sebelum anda menutup aplikasi. Untuk meneruskan main balik, ketik **Teruskan Main Balik** di bahagian atas mana-mana folder, album, artis atau genre apabila anda membuka semula aplikasi. Anda juga boleh memulihkan main balik untuk fail individu dengan mengetik trek tertentu.
 
-Setelah anda mengaktifkan kedua-dua **Simpan Kedudukan Main Balik** dan **Simpan Keadaan Pemain Audio**, buka mana-mana folder, album, artis atau genre dan anda akan melihat butang **Teruskan Main Balik** di bahagian atas skrin bersama trek dan kedudukan terakhir yang disimpan. Ketiknya untuk meneruskan tepat di mana anda berhenti.
+Setelah anda mengaktifkan kedua-dua **Simpan Kedudukan Main Balik** dan **Simpan baris gilir main balik**, buka mana-mana folder, album, artis atau genre dan anda akan melihat butang **Teruskan Main Balik** di bahagian atas skrin bersama trek dan kedudukan terakhir yang disimpan. Ketiknya untuk meneruskan tepat di mana anda berhenti.
 
 ### Personalisasi
 
@@ -223,20 +224,20 @@ Personalisasi membolehkan anda menyesuaikan rupa skrin pemain audio, menukar kaw
 - **Gaya Skrin Pemain Audio** — konfigurasikan kedudukan elemen pada skrin pemain audio.
 - **Gaya Tatal Karya Album** — konfigurasikan gaya tatal pilihan untuk karya album.
 - **Elemen Tambahan** — aktifkan elemen tambahan pada skrin pemain audio. **Maklumat Format Audio** menunjukkan maklumat audio trek yang sedang dimainkan di atas karya seni; **Slaid Kelantangan Audio** menunjukkan slaid output audio di bawah kawalan main balik.
-- **Tindakan Skrin Utama** — konfigurasikan butang mana yang harus kelihatan pada skrin pemain audio utama secara lalai: **Mod Ulang dan Kocok, Lagu Seterusnya dan Sebelumnya, Langkau Masa, Pemasa Tidur, Google Chromecast, AirPlay dan Bluetooth, Equalizer Audio, Cari, Penanda Buku, Kelajuan, Tambah Penanda Buku, Tambah ke Kegemaran, Komen** dan lain-lain.
-- **Kawalan Main Balik pada Skrin Kunci** — pilih kawalan yang muncul pada skrin kunci. Nilai yang mungkin: **Langkau Masa, Tambah Penanda Buku, Tambah ke Kegemaran**.
-- **Butang Langkau Masa** — pilih selang masa untuk butang **Langkau Masa**.
+- **Tindakan pada skrin utama** — konfigurasikan butang mana yang harus kelihatan pada skrin pemain audio utama secara lalai: **Mod Ulang dan Kocok, Lagu seterusnya, Lagu sebelumnya, Langkau masa ke belakang, Langkau masa ke hadapan, Pemasa Tidur, Google Chromecast, AirPlay dan Bluetooth, Penyama audio, Cari, Penanda buku, Lirik, Kelajuan, Tambah Penanda Buku, Tambah ke Kegemaran** dan lain-lain.
+- **Kawalan Main Balik pada Skrin Kunci** — pilih kawalan yang muncul pada skrin kunci. Nilai yang mungkin: **Langkau masa ke belakang, Langkau masa ke hadapan, Tambah Penanda Buku, Tambah ke Kegemaran**.
+- **Langkau masa ke hadapan** / **Langkau masa ke belakang** — pilih selang masa untuk setiap butang langkau masa.
 
 ### Pemuatan Fail
 
 Semasa proses pemuatan fail, anda boleh menukar jenis rangkaian yang digunakan untuk memuatkan lagu. Pilihan yang tersedia: **Wi-Fi**, **Wi-Fi & Data Selular**.
 
-- **Masa Pramuat** — tetapkan selang masa penimbal. Tingkatkan ini jika anda mempunyai sambungan rangkaian yang lemah.
+- **Masa pemuatan awal** — tetapkan selang masa penimbal. Tingkatkan ini jika anda mempunyai sambungan rangkaian yang lemah.
 - **Guna URL Terus** — apabila diaktifkan, URL terus digunakan untuk memuatkan lagu jika pelayan menyokongnya. Ini boleh mempercepatkan pemuatan lagu tetapi mungkin mempengaruhi kestabilan main balik.
 
-### Equalizer Audio
+### Penyama audio
 
-Sesuaikan tetapan equalizer audio. Anda boleh membaca lebih lanjut tentang mengkonfigurasikan equalizer audio [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Sesuaikan tetapan penyama audio. Anda boleh membaca lebih lanjut tentang mengkonfigurasikan penyama audio [di sini](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Kelajuan Main Balik
 
@@ -248,7 +249,7 @@ Laraskan kelajuan main balik pemain audio dari **0.02× hingga 3.00×**. Ketik i
 
 ### Pembetulan Pic
 
-Tukar tetapan pembetulan pic menggunakan nilai yang telah ditetapkan. Anda juga boleh bertukar antara nilai yang telah ditetapkan dan mod tepat dengan mengetik butang di sudut kanan atas. Pembetulan pic tersedia dalam laluan kodek FFmpeg, dengan julat dari **-1000 hingga +1000**.
+Tukar tetapan pembetulan pic menggunakan nilai yang telah ditetapkan. Anda juga boleh bertukar antara nilai yang telah ditetapkan dan mod tepat dengan mengetik butang di sudut kanan atas. Pembetulan pic tersedia dengan enjin main balik **Universal** dan **Kesan Bunyi**, dengan julat dari **-1000 hingga +1000**.
 
 ### Cache Main Balik
 
@@ -260,7 +261,7 @@ Aktifkan pemasa untuk menghentikan main balik secara automatik selepas tempoh ya
 
 ## Kebolehaksesan
 
-Flacbox boleh diakses sepenuhnya dengan **VoiceOver**. Setiap komponen mempunyai label dan penerangan yang direka dengan baik. Apabila VoiceOver aktif, aplikasi beralih ke **Mod Teks** supaya hanya elemen bermakna yang ditampilkan — meningkatkan kelajuan navigasi dan kejelasan. Anda juga boleh mengaktifkan Mod Teks dalam **Tetapan → Kebolehaksesan → Mod Teks**.
+Flacbox boleh diakses sepenuhnya dengan **VoiceOver**. Setiap komponen mempunyai label dan penerangan yang direka dengan baik. Apabila VoiceOver aktif, aplikasi beralih ke **Mod Teks** supaya hanya elemen bermakna yang ditampilkan — meningkatkan kelajuan navigasi dan kejelasan. Anda juga boleh mengaktifkan Mod Teks dalam **Tetapan → Aksesibiliti → Mod Teks**.
 
 ### Melaraskan Slaid dengan VoiceOver
 

@@ -33,7 +33,7 @@ Vai su **Impostazioni**, poi **Condivisione**, poi **Connessioni**, e attiva **C
 
 ### Passo 3: avvia la condivisione e annota l'indirizzo
 
-Torna alla scheda **Condivisione** e tocca **Avvia**. La sezione **Come collegarsi** mostra l'indirizzo WebDAV. Ha questo aspetto:
+Torna alla scheda **Condivisione** e tocca **START**. La sezione **Come connettersi** mostra l'indirizzo WebDAV. Ha questo aspetto:
 
 ```
 http://192.168.1.20:8080

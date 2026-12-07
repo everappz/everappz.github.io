@@ -22,7 +22,7 @@ Evermusic i Flacbox dva su napredna glazbena playera tvrtke Everappz za iPhone, 
 | **Podržani formati** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR i drugi | Sve što reproducira Evermusic, uz DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) i sve FFmpeg-dekodirajuće formate (50+) |
 | **Tracker / MOD glazba** | Ne | Da: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Prava besprekidna reprodukcija** | Da | Ne |
-| **Crossfade reprodukcija** | Da, podesivo od 1 do 30 sekundi | Ne |
+| **Reprodukcija s pretapanjem** | Da, podesivo od 1 do 30 sekundi | Ne |
 | **Prostorni zvuk** | Da | Ne |
 | **Visina tona i tempo** | Time-pitch algoritmi (vremenska domena, spektralni, varispeed) | Neovisna visina tona i tempo putem BASS pogona |
 | **Audio efekti u stvarnom vremenu** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalizacija glasnoće | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalizacija glasnoće |

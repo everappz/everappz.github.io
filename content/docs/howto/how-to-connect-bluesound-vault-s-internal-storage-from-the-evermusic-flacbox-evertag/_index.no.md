@@ -24,7 +24,7 @@ Bluesound VAULT har en intern harddisk og fungerer som en nettverkstilkoblet lag
 
    ![Everappz-applikasjoner](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Åpne skjermen "Tilkoblinger" og velg menyelementet "Koble til en skytjeneste".
+4. Åpne skjermen "Tilkoblinger" og velg menyelementet "Koble til skylagring".
 
    ![Evermusic Tilkoblinger-skjerm](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

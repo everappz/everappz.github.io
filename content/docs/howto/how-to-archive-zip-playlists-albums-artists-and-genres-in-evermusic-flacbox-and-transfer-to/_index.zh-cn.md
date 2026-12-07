@@ -12,7 +12,7 @@ readingTime: 2
 
 **摘要：** Evermusic 和 Flacbox 可以将任何播放列表、专辑、艺术家或流派归档为 ZIP 文件，其中包含 M3U 播放列表、专辑封面和所有音频文件。将 ZIP 传输到另一台设备，解压缩并导入 M3U 即可立即重建播放列表。
 
-本全面指南将引导您完成在 **Evermusic** 和 **Flacbox** 中归档（ZIP）播放列表、专辑、艺术家和流派并将其传输到另一台设备的过程。
+本全面指南将引导你完成在 **Evermusic** 和 **Flacbox** 中归档（ZIP）播放列表、专辑、艺术家和流派并将其传输到另一台设备的过程。
 
 ## 分步说明
 
@@ -20,7 +20,7 @@ readingTime: 2
 
 **1. 打开播放列表部分：** 启动应用并导航到播放列表部分。
 
-**2. 选择播放列表：** 选择您要归档的播放列表。
+**2. 选择播放列表：** 选择你要归档的播放列表。
 
 ![图片](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_fdea8fb2cbb9400babf3a192089127d6~mv2.png)
 
@@ -46,7 +46,7 @@ readingTime: 2
 ![图片](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
 - 归档完成后，将出现 **信息提醒**。  
-  您可以：
+  你可以：
   - 关闭提醒。
   - 选择 **显示文件** 以在应用中找到归档文件。
 
@@ -64,12 +64,12 @@ readingTime: 2
 ### 4. 使用已创建的归档
 
 - 点击归档上的 **更多操作** 以获取选项：
-  - **上传 / 复制：** 将归档传输到另一台设备或云存储。您还可以使用 Wi-Fi Drive 功能，如此处所述：[如何使用 WiFi-Drive 从计算机无线传输文件到 iPhone](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
-  - **在 Finder 中显示：** 在您的 Mac 上找到归档（仅限 Mac 用户）。
+  - **上传 / 复制：** 将归档传输到另一台设备或云存储。你还可以使用 Wi-Fi Drive 功能，如此处所述：[如何使用 WiFi-Drive 从计算机无线传输文件到 iPhone](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
+  - **在 Finder 中显示：** 在你的 Mac 上找到归档（仅限 Mac 用户）。
 
 ![图片](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_6a67e1837cfb4227a63bd1dd863c1fed~mv2.png)
 
-通过点击生成的 M3U 文件，您可以查看所有播放列表曲目及其相对路径，确保轻松导航和无缝的播放列表恢复。
+通过点击生成的 M3U 文件，你可以查看所有播放列表曲目及其相对路径，确保轻松导航和无缝的播放列表恢复。
 
 ![图片](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_23a2f7975dbf4df9a96aa58ad0d20636~mv2.png)
 
@@ -79,7 +79,7 @@ readingTime: 2
 2. 在新设备上打开应用并在本地目录中找到归档。
 3. 点击归档以解压其内容。
 4. 导航到 **播放列表** 部分：
-   - 点击 **更多操作** 并选择 **从文件导入播放列表**。
+   - 点击 **更多操作** 并选择 **导入播放列表**。
 
 ![图片](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
@@ -100,7 +100,7 @@ readingTime: 2
 
 ### 7. 总结
 
-按照本指南，您可以使用 Evermusic 或 Flacbox 高效地在设备之间归档和传输您的播放列表、专辑、艺术家或流派。此方法确保您的播放列表无论您走到哪里都保持完整且可访问。
+按照本指南，你可以使用 Evermusic 或 Flacbox 高效地在设备之间归档和传输你的播放列表、专辑、艺术家或流派。此方法确保你的播放列表无论你走到哪里都保持完整且可访问。
 
 ## 常见问题
 
@@ -109,7 +109,7 @@ readingTime: 2
 {{% /ls-details %}}
 
 {{% ls-details title="归档是否适用于云文件？" closed="true" %}}
-是的。应用会在将文件添加到归档之前自动下载所有云存储的文件。您可以在文件传输部分监控下载进度。
+是的。应用会在将文件添加到归档之前自动下载所有云存储的文件。你可以在文件传输部分监控下载进度。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以归档专辑、艺术家和流派吗？" closed="true" %}}
@@ -117,7 +117,7 @@ readingTime: 2
 {{% /ls-details %}}
 
 {{% ls-details title="如何将归档传输到另一台设备？" closed="true" %}}
-您可以将 ZIP 上传到云存储（Google Drive、Dropbox 等），使用 AirDrop，或通过 Evermusic 和 Flacbox 内置的 Wi-Fi Drive 功能无线传输。
+你可以将 ZIP 上传到云存储（Google Drive、Dropbox 等），使用 AirDrop，或通过 Evermusic 和 Flacbox 内置的 Wi-Fi Drive 功能无线传输。
 {{% /ls-details %}}
 
 {{% ls-details title="传输后播放列表结构是否会保留？" closed="true" %}}

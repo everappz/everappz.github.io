@@ -44,7 +44,7 @@ Atau, jika Anda memilih "Buka file..." pada awalnya, pilih file yang ingin Anda 
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Setelah mengetuk "Buka", pemutar audio layar penuh akan muncul, dan file akan ditambahkan ke antrean pemutar. File-file ini akan diputar langsung dari lokasi yang dipilih tanpa disalin ke bundel aplikasi. Jika Anda lebih suka menyalin file ke aplikasi setiap kali Anda membukanya, navigasi ke **Pengaturan** - "Manajer file" - "Salin file saat membuka" dan pilih "Selalu salin file saat membuka".
+Setelah mengetuk "Buka", pemutar audio layar penuh akan muncul, dan file akan ditambahkan ke antrean pemutar. File-file ini akan diputar langsung dari lokasi yang dipilih tanpa disalin ke bundel aplikasi. Jika Anda lebih suka menyalin file ke aplikasi setiap kali Anda membukanya, navigasi ke **Pengaturan** - "Pengelola file" - "Saat membuka file eksternal di aplikasi ini" dan pilih "Selalu salin file saat membuka".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -54,7 +54,7 @@ Anda dapat menyederhanakan prosesnya dengan menambahkan folder di perangkat Anda
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Ketuk tombol **Lebih banyak tindakan** (diwakili oleh tiga titik) di sudut kanan atas dan pilih item menu "Tambah folder".
+Ketuk tombol **Tindakan lainnya** (diwakili oleh tiga titik) di sudut kanan atas dan pilih item menu "Tambah folder".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
@@ -74,11 +74,11 @@ Folder Anda akan ditambahkan ke "File favorit", memberikan Anda akses cepat ke m
 
 Jika Anda ingin melakukan lebih dari sekadar memutar file audio di iPhone atau iPad dan lebih suka mengaturnya dalam Perpustakaan Musik Anda, ikuti langkah-langkah berikut:
 
-1. Buka layar "Perpustakaan Musik".
+1. Buka layar "Perpustakaan".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Ketuk tombol tiga titik di sudut kanan atas dan pilih "+ Tambah musik".
+2. Ketuk tombol tiga titik di sudut kanan atas dan pilih "+ Tambahkan file".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic memutar MP3, WAV, AAC, M4A, dan format standar lainnya. Flacbox menamb
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah aplikasi ini menyalin file ke penyimpanan aplikasi?" closed="true" %}}
-Secara default, file diputar dari lokasi aslinya tanpa disalin. Untuk mengubah perilaku ini, aktifkan "Selalu salin file saat membuka" di **Pengaturan** > Manajer file.
+Secara default, file diputar dari lokasi aslinya tanpa disalin. Untuk mengubah perilaku ini, aktifkan "Selalu salin file saat membuka" di **Pengaturan** > Pengelola file.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengatur musik lokal berdasarkan artis dan album?" closed="true" %}}

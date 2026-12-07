@@ -85,7 +85,7 @@ Bây giờ bạn đã cài đặt ứng dụng cần thiết, hãy làm theo cá
 **Cho iOS:**
 
 1. Mở ứng dụng và điều hướng đến tab „Kết nối".
-2. Chạm vào „Kết nối dịch vụ đám mây."
+2. Chạm vào „Kết nối một dịch vụ lưu trữ đám mây."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="kết nối dịch vụ đám mây" width="400" >}}
 
@@ -101,7 +101,7 @@ Bây giờ bạn đã cài đặt ứng dụng cần thiết, hãy làm theo cá
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="chọn file trong thư mục icloud drive" width="400"  >}}
 
-6. Sau khi chọn thư mục, nó sẽ xuất hiện trong phần „Dịch vụ đám mây".
+6. Sau khi chọn thư mục, nó sẽ xuất hiện trong phần „Lưu trữ đám mây".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="thư mục icloud drive đã kết nối trên màn hình kết nối" width="400"  >}}
 
@@ -115,8 +115,8 @@ Bây giờ bạn đã cài đặt ứng dụng cần thiết, hãy làm theo cá
 
 **Cho MacOS:**
 
-1. Khởi chạy ứng dụng và nhấp vào „Tất cả kết nối" ở thanh bên trái.
-2. Chọn „Kết nối dịch vụ đám mây" để bắt đầu thêm dịch vụ đám mây.
+1. Khởi chạy ứng dụng và nhấp vào „Tất cả các kết nối" ở thanh bên trái.
+2. Chọn „Kết nối một dịch vụ lưu trữ đám mây" để bắt đầu thêm dịch vụ đám mây.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="mục menu tất cả kết nối trên màn hình mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Bây giờ bạn đã cài đặt ứng dụng cần thiết, hãy làm theo cá
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="chọn file trong thư mục icloud drive" width="600"  >}}
 
-7. Thư mục đã chọn sẽ xuất hiện trên màn hình „Tất cả kết nối" trong phần „Dịch vụ đám mây".
+7. Thư mục đã chọn sẽ xuất hiện trên màn hình „Tất cả các kết nối" trong phần „Lưu trữ đám mây".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="màn hình tất cả kết nối với thư mục icloud drive đã kết nối" width="600"  >}}
 
@@ -152,11 +152,11 @@ Bằng cách làm theo các bước này, bạn sẽ có thể thưởng thức 
 
 ## Thêm bài hát từ iCloud Drive vào thư viện nhạc
 
-Bạn cũng có thể thêm bài hát từ iCloud Drive vào „Thư viện nhạc" và tất cả các bản nhạc sẽ được nhóm theo Nghệ sĩ, Album, Thể loại và Nhạc sĩ sau khi ứng dụng hoàn tất việc đọc metadata của bản nhạc.
+Bạn cũng có thể thêm bài hát từ iCloud Drive vào „Thư viện" và tất cả các bản nhạc sẽ được nhóm theo Nghệ sĩ, Album, Thể loại và Nhạc sĩ sau khi ứng dụng hoàn tất việc đọc metadata của bản nhạc.
 
-1. Để thêm nhạc vào „Thư viện nhạc", chọn mục menu „Toàn bộ thư viện nhạc" ở thanh bên trái.
-2. Chạm ba chấm ở góc trên bên phải của màn hình „Thư viện nhạc".
-3. Chọn mục menu „+ Thêm nhạc" để mở trình chọn file.
+1. Để thêm nhạc vào „Thư viện", chọn mục menu „Tất cả thư viện" ở thanh bên trái.
+2. Chạm ba chấm ở góc trên bên phải của màn hình „Thư viện".
+3. Chọn mục menu „+ Thêm tệp" để mở trình chọn file.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="thêm nhạc vào thư viện" caption="Thêm nhạc vào thư viện" width="600" >}}
 
@@ -179,7 +179,7 @@ Bạn cũng có thể thêm file iCloud vào danh sách phát và thay đổi th
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="thêm bài hát vào danh sách phát" caption="Thêm bài hát vào danh sách phát" width="600" >}}
 
-5. Trên màn hình tiếp theo, chọn các file bạn muốn thêm vào danh sách phát và chạm nút „Hoàn tất" để xác nhận lựa chọn.
+5. Trên màn hình tiếp theo, chọn các file bạn muốn thêm vào danh sách phát và chạm nút „Xong" để xác nhận lựa chọn.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="chọn bài hát cho danh sách phát" caption="Chọn bài hát cho danh sách phát" width="600" >}}
 
@@ -187,15 +187,15 @@ Bạn cũng có thể thêm file iCloud vào danh sách phát và thay đổi th
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="danh sách phát với các bài hát đã thêm từ icloud drive" caption="Danh sách phát với các bài hát đã thêm từ iCloud Drive" width="600" >}}
 
-Nếu bạn đã bật tùy chọn „Lưu trạng thái trình phát âm thanh" trong Cài đặt ứng dụng — vị trí phát sẽ được lưu cho tất cả các thư mục/album/danh sách phát giữa các lần khởi chạy ứng dụng. Để khôi phục vị trí phát, hãy mở danh sách phát và chạm nút „Tiếp tục phát".
+Nếu bạn đã bật tùy chọn „Lưu hàng đợi phát lại" trong Cài đặt ứng dụng — vị trí phát sẽ được lưu cho tất cả các thư mục/album/danh sách phát giữa các lần khởi chạy ứng dụng. Để khôi phục vị trí phát, hãy mở danh sách phát và chạm nút „Tiếp tục phát lại".
 
 „Phát tất cả" — bắt đầu hàng đợi trình phát mới và các bài hát sẽ được phát lần lượt từ bài đầu tiên (nếu chế độ phát ngẫu nhiên bị tắt).
 
-„Phát ngẫu nhiên tất cả" — bắt đầu hàng đợi trình phát mới và xáo trộn tất cả bài hát từ danh sách phát này trước khi bắt đầu phát.
+„Xáo trộn tất cả" — bắt đầu hàng đợi trình phát mới và xáo trộn tất cả bài hát từ danh sách phát này trước khi bắt đầu phát.
 
 ## Khắc phục sự cố phát trực tuyến
 
-Đôi khi bạn có thể gặp sự cố khi phát nhạc từ thư mục iCloud. Trong trường hợp này, chúng tôi khuyên bạn nên bật bộ nhớ đệm trình phát âm thanh. Tính năng này sẽ tải trước bài hát tiếp theo trong khi bài hiện tại đang phát, đảm bảo chuyển đổi mượt mà không bị gián đoạn. Để bật bộ nhớ đệm trình phát âm thanh, vào Cài đặt -> Trình phát âm thanh -> Bộ nhớ đệm trình phát âm thanh -> Bật. Bạn cũng có thể đặt kích thước bộ nhớ đệm để các bản nhạc cũ bị xóa, giữ bộ nhớ đệm trong giới hạn trên thiết bị.
+Đôi khi bạn có thể gặp sự cố khi phát nhạc từ thư mục iCloud. Trong trường hợp này, chúng tôi khuyên bạn nên bật bộ nhớ đệm trình phát âm thanh. Tính năng này sẽ tải trước bài hát tiếp theo trong khi bài hiện tại đang phát, đảm bảo chuyển đổi mượt mà không bị gián đoạn. Để bật bộ nhớ đệm trình phát âm thanh, vào Cài đặt -> Trình phát âm thanh -> Bộ nhớ đệm phát lại và bật Bộ nhớ đệm phát lại. Bạn cũng có thể đặt kích thước bộ nhớ đệm để các bản nhạc cũ bị xóa, giữ bộ nhớ đệm trong giới hạn trên thiết bị.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="bật bộ nhớ đệm trình phát âm thanh trong cài đặt" caption="Bật bộ nhớ đệm trình phát âm thanh trong cài đặt" width="600" >}}
 

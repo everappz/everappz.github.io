@@ -15,9 +15,9 @@ Everdisk yalnızca bir kablosuz sürücü değildir - aynı zamanda ağınızdak
 Cihazlar sekmesinin iki bölümü vardır:
 
 - **Bağlantılar** - halihazırda kaydettiğiniz sunucular.
-- **Mevcut cihazlar** - Everdisk'in yerel ağınızda otomatik olarak bulduğu sunucular.
+- **Kullanılabilir Cihazlar** - Everdisk'in yerel ağınızda otomatik olarak bulduğu sunucular.
 
-Everdisk'in halihazırda bulduğu bir şeye bağlanmak için, **Mevcut cihazlar**da ona dokunmanız yeterli. Bir sunucuyu elle eklemek için **artı (+)** düğmesine ya da **Yeni Bağlantı**ya dokunun.
+Everdisk'in halihazırda bulduğu bir şeye bağlanmak için, **Kullanılabilir Cihazlar**'da ona dokunmanız yeterli. Bir sunucuyu elle eklemek için **artı (+)** düğmesine ya da **Yeni Bağlantı**ya dokunun.
 
 ## Yeni bir bağlantı ekleyin
 
@@ -27,7 +27,7 @@ Everdisk'in halihazırda bulduğu bir şeye bağlanmak için, **Mevcut cihazlar*
 - **WebDAV** - WebDAV'ı destekleyen dosya sunucularına, ağ depolama sürücülerine ve bulut sürücülerine bağlanın. Sunucu izin verdiğinde okuyun ve yazın.
 - **FTP** - yönlendiricilerde, ağ depolama sürücülerinde ve web barındırmada yaygındır. Varsayılan port 21'dir (güvenli FTPS için 990); adreste özel bir port belirleyebilirsiniz, örneğin `ftp://host:2121`. Anonim erişim için giriş ve parolayı boş bırakın.
 - **SFTP** - SSH üzerinden güvenli şekilde bağlanın. Varsayılan port 22'dir; gerekirse adreste özel bir port kullanın, örneğin `sftp://host:2222`.
-- **SMB** - klasörleri **SMB / CIFS** üzerinden paylaşan Mac'lere, Windows PC'lere, Linux sunucularına ve ağ depolamaya (NAS) bağlanın. `smb://server-address/share-name/` gibi bir adres girin (örnekler: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB iki isteğe bağlı alan ekler: bir **Çalışma grubu** adı ve **Otomatik** olarak bırakabileceğiniz ya da **SMB1** veya **SMB2** olarak zorlayabileceğiniz bir **Protokol sürümü**. Özel karakterler içeren dosya veya klasörler açılmıyorsa, sürümü **SMB1** olarak değiştirmeyi deneyin.
+- **SMB** - klasörleri **SMB / CIFS** üzerinden paylaşan Mac'lere, Windows PC'lere, Linux sunucularına ve ağ depolamaya (NAS) bağlanın. `smb://server-address/share-name/` gibi bir adres girin (örnekler: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB iki isteğe bağlı alan ekler: bir **Çalışma grubu** adı ve **Otomatik sürüm** olarak bırakabileceğiniz ya da **SMB1** veya **SMB2** olarak zorlayabileceğiniz bir **Protokol sürümü**. Özel karakterler içeren dosya veya klasörler açılmıyorsa, sürümü **SMB1** olarak değiştirmeyi deneyin.
 
 > Everdisk yalnızca bu yerel ağ ve doğrudan adreslenen protokollere bağlanır. Google Drive ya da Dropbox gibi bulut hesaplarında oturum açmaz. Bir bulut sürücüsüne yalnızca o hizmet, yazabileceğiniz bir **WebDAV** adresi sunuyorsa erişilebilir.
 
@@ -37,7 +37,7 @@ Bağlantı düzenleyicisinde şunları doldurun:
 
 - **Başlık** - bağlantı için kolay bir ad.
 - **URL / adres** - sunucu adresi (her tür için örnekler gösterilir).
-- **Giriş** ve **Parola** - sunucu anonim erişime izin veriyorsa ikisini de boş bırakın.
+- **Kullanıcı Adı** ve **Parola** - sunucu anonim erişime izin veriyorsa ikisini de boş bırakın.
 
 WebDAV için, sunucunuz kendinden imzalı bir sertifika kullanıyorsa geçersiz sertifikalara izin verebilirsiniz. Güvenli bir sunucunun kimliği doğrulanamıyorsa, Everdisk ona güvenmeden önce onaylamanızı ister.
 
@@ -57,7 +57,7 @@ Bağlandıktan sonra, açmak için sunucuya dokunun:
 Yazmaya izin veren sunucularda - **WebDAV, FTP, SFTP ve SMB** - dosyaları da yönetebilirsiniz:
 
 - **Yeni Klasör**
-- Cihazınızdan **Dosya Yükle**
+- Cihazınızdan **Dosyaları Yükle**
 - **Yeniden Adlandır**, **Taşı** ve **Sil** (bir öğe ya da aynı anda birkaç öğe)
 
 **DLNA** sunucuları salt okunurdur; bu nedenle bu eylemler orada kullanılamaz.

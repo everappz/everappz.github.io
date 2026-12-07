@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic ponúka intuitívne používateľské rozhranie, ktoré sa podobá natívnej aplikácii Music. To, čo ho odlišuje od mnohých populárnych hudobných aplikácií, je vstavaný správca súborov, ktorý používateľom umožňuje upravovať zvukové súbory a bezproblémovo ich prenášať do a z cloudového úložiska.
 
-Funkčnosť Evermusic je premyslene rozdelená na dve odlišné zložky: Hudobnú knižnicu, pohodlne prístupnú prostredníctvom kariet "Hudobná knižnica" a "Prehrávače", a sekciu Súbory, ktorú nájdete pod kartami "Pripojenia" a "Lokálne súbory".
+Funkčnosť Evermusic je premyslene rozdelená na dve odlišné zložky: Hudobnú knižnicu, pohodlne prístupnú prostredníctvom kariet "Knižnica" a "Zoznamy skladieb", a sekciu Súbory, ktorú nájdete pod kartami "Pripojenia" a "Miestne súbory".
 
 ## Sekcie
 
@@ -30,17 +30,17 @@ Funkčnosť Evermusic je premyslene rozdelená na dve odlišné zložky: Hudobn�
 
 **Pripojenia:** Na tejto obrazovke môžete bez námahy pripojiť cloudové úložné služby ako Google Drive, MEGA, OneDrive a Dropbox, ako aj váš počítač a osobné NAS.
 
-**Prehrávače:** Spravujte tu všetky svoje prehrávače, kde môžete vytvárať, upravovať, odstraňovať, meniť poradie skladieb, povoliť offline režim a pridávať skladby do fronty prehrávača.
+**Zoznamy skladieb:** Spravujte tu všetky svoje zoznamy skladieb, kde môžete vytvárať, upravovať, odstraňovať, meniť poradie skladieb, povoliť offline režim a pridávať skladby do fronty prehrávača.
 
 **Knižnica:** Táto sekcia prehľadne zobrazuje všetky dostupné skladby, zoskupené podľa Interpreta, Žánru a Albumu. Skladby môžete do hudobnej knižnice pridávať manuálne alebo automaticky, pričom zahŕňa skladby iPod a stiahnutú hudbu.
 
-**Lokálne súbory:** Bez námahy vyhľadávajte a spravujte stiahnuté súbory vrátane kontroly nad frontou prenosu. Tieto lokálne súbory môžete upravovať pomocou rôznych akcií správy súborov. Ak chcete pristupovať k fronte prenosu, klepnite na ikonu točiacich sa šípok v ľavom hornom rohu obrazovky 'Lokálne súbory'.
+**Miestne súbory:** Bez námahy vyhľadávajte a spravujte stiahnuté súbory vrátane kontroly nad frontou prenosu. Tieto lokálne súbory môžete upravovať pomocou rôznych akcií správy súborov. Ak chcete pristupovať k fronte prenosu, klepnite na ikonu točiacich sa šípok v ľavom hornom rohu obrazovky 'Miestne súbory'.
 
 Sekcia lokálnych súborov je rozdelená na dve kategórie: Súbory v tejto aplikácii, zobrazujúce lokálne súbory v adresári Dokumenty aplikácie, a Súbory na tomto iPad/iPhone/Mac, odhaľujúce lokálne súbory umiestnené na zariadení, ale mimo adresára Dokumenty aplikácie.
 
 **Nastavenia:** Upravujte nastavenia aplikácie vrátane populárnych možností ako prehrávanie s prelínaním, synchronizácia hudobnej knižnice, vyrovnávacia pamäť prehrávača, vyrovnávacia pamäť grafiky albumov, používateľské rozhranie a lokalizácia.
 
-**Rýchly prístup:** Bezproblémovo navigujte na svoje obľúbené a nedávno prehrané skladby a súbory. Pre používateľov Macu a iPadu je k dispozícii dedikovaná sekcia, zatiaľ čo používatelia iPhone ich môžu pohodlne nájsť v sekciách 'Lokálne súbory', 'Pripojenia' a 'Hudobná knižnica' v hornej časti obrazovky.
+**Rýchly prístup:** Bezproblémovo navigujte na svoje obľúbené a nedávno prehrané skladby a súbory. Pre používateľov Macu a iPadu je k dispozícii dedikovaná sekcia, zatiaľ čo používatelia iPhone ich môžu pohodlne nájsť v sekciách 'Miestne súbory', 'Pripojenia' a 'Knižnica' v hornej časti obrazovky.
 
 ## Mini prehrávač na iPhone
 
@@ -106,7 +106,7 @@ Naša aplikácia je plne prístupná s technológiou VoiceOver, čo zabezpečuje
 ### Na nastavovanie pozície skladby v prehrávači pomocou VoiceOver
 
 1. Otvorte prehrávač a klepnite na tlačidlo "Viac".
-2. Vyberte "Zmeniť poradie skladieb." Zobrazenie sa prepne do režimu úprav.
+2. Vyberte "Zmeniť poradie skladieb". Zobrazenie sa prepne do režimu úprav.
 3. Klepnite na ikonu indikátora preusporiadania pri názve skladby, aby ste jej dali fokus.
 4. Rýchlo dvojito klepnite na ikonu indikátora preusporiadania. Pri druhom klepnutí neuvoľňujte prst — podržte ho, kým nebudete počuť zvuk signalizujúci, že bunka je pripravená na presun.
 5. Teraz môžete presunúť bunku na novú pozíciu.
@@ -119,7 +119,7 @@ Evermusic obsahuje štyri widgety pre domovskú obrazovku / zamknutú obrazovku,
 
 - **Teraz sa prehráva** — grafika aktuálnej skladby, názov, interpret a živé ovládacie prvky prehrávania (prehrať/pozastaviť, ďalší, predchádzajúci). Aktualizuje sa v reálnom čase pri postupe fronty.
 - **Obľúbené** — vaše obľúbené skladby na pohľad. Klepnutím na položku ju otvoríte priamo v prehrávači.
-- **Texty** — texty aktuálne prehrávanej skladby (vložené alebo LRC), rolovanie riadok po riadku vo väčších veľkostiach.
+- **Text piesne** — texty aktuálne prehrávanej skladby (vložené alebo LRC), rolovanie riadok po riadku vo väčších veľkostiach.
 - **Nedávno prehrané** — rýchly prístup k naposledy prehraným skladbám s obnovením jedným klepnutím.
 
 Všetky štyri widgety sú dostupné v malej, strednej a veľkej veľkosti, takže si môžete vybrať rozloženie, ktoré sa hodí na vašu obrazovku.
@@ -183,25 +183,25 @@ Evermusic obsahuje plne funkčné rozhranie **Apple CarPlay** (iba iOS) optimali
 Používateľské rozhranie CarPlay zrkadlí najpoužívanejšie časti vašej knižnice v rozložení, ktoré Apple navrhol pre auto. Z hlavnej ponuky môžete prechádzať:
 
 - **Knižnica** — Skladby, Albumy, Interpreti albumov, Interpreti, Žánre, Skladatelia, Nedávno prehrané, Obľúbené.
-- **Prehrávače** — každý prehrávač, ktorý ste vytvorili alebo importovali (vrátane offline synchronizovaných prehrávačov).
-- **Lokálne súbory** — priečinky v adresári Dokumenty aplikácie a vaše Offline priečinky.
+- **Zoznamy skladieb** — každý zoznam skladieb, ktorý ste vytvorili alebo importovali (vrátane offline synchronizovaných zoznamov skladieb).
+- **Miestne súbory** — priečinky v adresári Dokumenty aplikácie a vaše Offline priečinky.
 - **Pripojenia** — vaše pripojené cloudové účty, aby ste si mohli vybrať skladbu priamo z Google Drive, Dropbox, iCloud Drive, MEGA, Synology alebo akéhokoľvek iného zdroja počas parkovania.
 
-Každá skladba sa prehráva cez plný zvukový motor Evermusic — vrátane **10-pásmového ekvalizéra**, **prelínania**, **plynulého prehrávania**, **priestorového zvuku** a **ovládania rýchlosti prehrávania** — takže hudba, ktorú počujete v aute, znie rovnako ako na telefóne bez ďalšieho nastavenia.
+Každá skladba sa prehráva cez plný zvukový motor Evermusic — vrátane **10-pásmového ekvalizéra**, **prelínania**, **prehrávania bez medzier**, **priestorového zvuku** a **ovládania rýchlosti prehrávania** — takže hudba, ktorú počujete v aute, znie rovnako ako na telefóne bez ďalšieho nastavenia.
 
 ### Šablóna Teraz sa prehráva
 
-Štandardná šablóna CarPlay **Teraz sa prehráva** vám dáva ovládacie prvky priateľské k volantu, ktoré každý vodič očakáva: veľká grafika, Prehrať / Pozastaviť, Predchádzajúca / Nasledujúca, posuvník a fronta **Ďalej**. Môžete tiež povoliť Pridať záložku a Pridať do obľúbených pre sadu akcií zamknutej obrazovky / CarPlay v **Nastavenia → Audio prehrávač → Personalizácia → Ovládacie prvky prehrávania na zamknutej obrazovke**, aby ste mohli označovať skladby bez odvracania pohľadu od cesty.
+Štandardná šablóna CarPlay **Teraz sa prehráva** vám dáva ovládacie prvky priateľské k volantu, ktoré každý vodič očakáva: veľká grafika, Prehrať / Pozastaviť, Predchádzajúca / Nasledujúca, posuvník a fronta **Ďalej**. Môžete tiež povoliť Pridať záložku a Pridať do obľúbených pre sadu akcií zamknutej obrazovky / CarPlay v **Nastavenia → Audio prehrávač → Personalizácia → Ovládanie prehrávania na uzamknutej obrazovke**, aby ste mohli označovať skladby bez odvracania pohľadu od cesty.
 
 ### Tipy pre bezpečnú jazdu
 
 CarPlay je navrhnutý na udržanie vašej pozornosti na ceste — a Evermusic sa riadi rovnakými zásadami. Použite tieto návyky na bezpečnosť:
 
 - **Vopred si zostavte prehrávače doma.** Prechádzanie desiatkami albumov na ceste rozptyľuje. Vopred vytvorte niekoľko "jazdných" prehrávačov a povoľte na každom **Offline režim**, aby sa prehrávali aj bez signálu bunkovej siete v tuneloch a vidieckych oblastiach.
-- **Povoľte "Pozastaviť prehrávanie pri pripojení"** v **Nastavenia → CarPlay → Pozastaviť prehrávanie pri pripojení**. Toto zastaví Evermusic v momente pripojenia CarPlay, takže nedostanete náhle hlasné audio zo sluchadiel-éra úrovní.
+- **Nechajte "Pokračovať po pripojení zariadenia" vypnuté** v **Nastavenia → Audio prehrávač → Všeobecné** (predvolene je vypnuté). Evermusic potom v momente pripojenia CarPlay automaticky neobnoví prehrávanie, takže nedostanete náhle hlasné audio zo sluchadiel-éra úrovní.
 - **Používajte hlasové ovládanie.** Stlačte tlačidlo **hlasového príkazu** na volante alebo povedzte *"Hey Siri, prehrávaj môj jazdný prehrávač v Evermusic"* — podpora Siri Intents znamená, že môžete spustiť prehrávanie, preskočiť skladby a nastaviť hlasitosť bez dotyku obrazovky.
 - **Pripnite widget Teraz sa prehráva na palubný panel CarPlay** (pozrite sekciu vyššie), aby ste nemuseli otvárať celú aplikáciu na pozastavenie alebo preskočenie — väčšina akcií je jedno klepnutie od palubného panela.
-- **Znížte rýchlosť čítania metadát**. Ak ste na dátach mobilnej siete s veľkou knižnicou, nastavte **Nastavenia → Hudobná knižnica → Čítanie metadát** na **Aktuálna skladba**, aby aplikácia neposielala tisíce cloudových požiadaviek na pozadí počas jazdy.
+- **Znížte rýchlosť čítania metadát**. Ak ste na dátach mobilnej siete s veľkou knižnicou, nastavte **Nastavenia → Knižnica → Skenovanie metadát → Režim čítania** na **Aktuálna pieseň**, aby aplikácia neposielala tisíce cloudových požiadaviek na pozadí počas jazdy.
 - **Vypnite obrázky v CarPlay** keď je vaša knižnica obrovská. **Nastavenia → CarPlay → Zobraziť obrázky → Vypnuté** udržuje zoznamy rýchle na pomalších jednotkách a znižuje vizuálny neporiadok.
 - **Nečítajte widget Texty počas jazdy.** Je bezpečný na červenom svetle alebo so spolujazdcom, ale inak udržujte pozornosť na ceste a radšej počúvajte.
 

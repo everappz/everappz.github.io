@@ -79,11 +79,11 @@ Genom att trycka på den genererade M3U-filen kan du se alla spellistans spår t
 2. Öppna appen på den nya enheten och hitta arkivet i den lokala katalogen.
 3. Tryck på arkivet för att packa upp dess innehåll.
 4. Navigera till sektionen **Spellistor**:
-   - Tryck på **Fler åtgärder** och välj **Importera spellista från fil**.
+   - Tryck på **Fler åtgärder** och välj **Importera spellista**.
 
 ![Bild](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
-- Välj **Filer i denna applikation.**
+- Välj **Filer i den här appen.**
 
 ![Bild](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_bee3177d4a304c07baebc2e1f6a89025~mv2.png)
 

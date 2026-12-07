@@ -21,7 +21,7 @@ authors:
 En ny **fuldskærms album cover stil** giver en ren, distraktionsfri afspilningsskærm. Kun de vigtigste kontroller er synlige, så artworket kan stå i centrum.
 
 > Aktiver under:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Indstillinger > Lydafspiller > Personalisering > Skærmstil for lydafspiller`
 
 ## Aliyun Drive (阿里云盘) understøttelse
 
@@ -43,18 +43,18 @@ Gennemse dit bibliotek med nye visuelle stilarter for album covers:
 - CoverFlow
 
 > Juster under:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Indstillinger > Lydafspiller > Personalisering > Rullestil for albumcovers`
 
 ## Kompakte listeceller til små skærme
 
 Kontroller layoutet af listeceller med **kompakt tilstand**, reduceret afstand og **mindre ikoner**. Dette hjælper med at maksimere synligt indhold på mindre enheder.
 
 > Tilpas under:  
-> `Settings > Personalization > List Cells Style`
+> `Indstillinger > Personalisering > Udseende af elementer i listen`
 
 ## Drag-and-drop filhåndtering
 
-Flyt og organiser filer direkte i filbrowseren ved hjælp af **drag and drop**. Omarrangér din musiksamling uden at forlade appen.
+Flyt og organiser filer direkte i filbrowseren ved hjælp af **træk og slip**. Omarrangér din musiksamling uden at forlade appen.
 
 ## Hurtigere indlæsning af album covers
 
@@ -65,7 +65,7 @@ Album artwork indlæses nu mere effektivt på tværs af:
 - Cloud-lagrede filer med indlejret artwork
 
 > Aktiver indlejret cover-understøttelse for cloud-filer under:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Indstillinger > Bibliotek > Albumcovers > Indlæs albumcovers for onlinefiler`
 
 ## iTunes-bibliotek cover-fix
 
@@ -86,7 +86,7 @@ Ja. Hvis du har en Aliyun Drive konto, kan du forbinde den til Evermusic uden yd
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg tilpasse album cover scroll-stilen?" closed="true" %}}
-Ja. Gå til Settings > Audio Player > Personalization > Album Covers Scrolling Style og vælg mellem seks muligheder: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder eller CoverFlow.
+Ja. Gå til Indstillinger > Lydafspiller > Personalisering > Rullestil for albumcovers og vælg en stil såsom Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder eller Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerer den minimale afspillerskærm med alle enheder?" closed="true" %}}

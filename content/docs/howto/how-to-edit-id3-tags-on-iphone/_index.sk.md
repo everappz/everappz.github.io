@@ -50,9 +50,9 @@ Otvorte priečinok obsahujúci vaše audio súbory v pripojenom cloudovom účte
 {{< ls-card title="" subtitle="Ďalšie akcie" image="/docs/howto/how-to-edit-id3-tags-on-iphone/cloud_server_audio_more_actions.webp" >}}
 {{< /cards >}}
 
-## Zvoľte „Upraviť audio tagy"  
+## Zvoľte „Upraviť audio značky"  
 
-V rozbaľovacej ponuke vyberte „Upraviť audio tagy."
+V rozbaľovacej ponuke vyberte „Upraviť audio značky."
 
 ## Stiahnite a upravte  
 
@@ -60,7 +60,7 @@ Počkajte, kým sa súbor stiahne do vyrovnávacej pamäte a zobrazí sa obrazov
 
 ## Úprava tagov  
 
-Na obrazovke „Editor tagov" upravte polia metadát ako Názov, Interpret, Album, Rok, Komentár, Číslo stopy, Žáner.   
+Na obrazovke „Editor audio značiek" upravte polia metadát ako Názov, Interpret, Album, Rok, Komentár, Číslo stopy, Žáner.   
 
 Po dokončení úprav ťuknite na tlačidlo „Uložiť" na uloženie zmien.
 
@@ -80,7 +80,7 @@ Keď zatvoríte editor tagov, aplikácia automaticky nahrá upravený audio súb
 
 Môžete upravovať audio tagy súborov uložených **priamo na vašom zariadení** — bez ich importu do aplikácie.
 
-- **Prejdite do sekcie „Lokálne súbory"**, potom prejdite nadol na **„Súbory na tomto zariadení."**
+- **Prejdite do sekcie „Miestne súbory"**, potom prejdite nadol na **„Súbory v tomto zariadení".**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Súbory na tomto zariadení" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
@@ -100,7 +100,7 @@ Môžete upravovať audio tagy súborov uložených **priamo na vašom zariaden�
 {{< ls-card title="" subtitle="Obsah externého priečinka" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
 {{< /cards >}}
 
-- Rovnako ako pri cloudových súboroch ťuknite na tlačidlo **„Ďalšie akcie"** vedľa audio súboru a vyberte **„Upraviť audio tagy".**
+- Rovnako ako pri cloudových súboroch ťuknite na tlačidlo **„Viac akcií"** vedľa audio súboru a vyberte **„Upraviť audio značky".**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ďalšie akcie - Lokálny súbor" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
@@ -139,19 +139,19 @@ Aplikácia používa databázu MusicBrainz — jednu z najkomplexnejších datab
 
 ### Vyhľadávanie obalu albumu
 
-Použite metadáta na vyhľadanie správneho obalu albumu na webe. Po nájdení uložte obrázok do **Fotiek** pomocou systémovej kontextovej ponuky. Potom sa vráťte do editora tagov, ťuknite na ikonu fotoaparátu, prejdite do **Knižnice fotografií** a vyberte uložený obrázok. Aplikácia ho nastaví ako obal vášho audio súboru. Spôsob škálovania obalov môžete upraviť v nastaveniach aplikácie.
+Použite metadáta na vyhľadanie správneho obalu albumu na webe. Po nájdení uložte obrázok do **Fotiek** pomocou systémovej kontextovej ponuky. Potom sa vráťte do editora tagov, ťuknite na ikonu fotoaparátu, prejdite do časti **Knižnica Fotiek** a vyberte uložený obrázok. Aplikácia ho nastaví ako obal vášho audio súboru. Spôsob škálovania obalov môžete upraviť v nastaveniach aplikácie.
 
 ### Normalizácia kódovania
 
 Táto akcia normalizuje textové kódovanie všetkých tagov v metadátach audio súboru. Je obzvlášť užitočná, ak prechádzate z počítača so systémom Windows, kde môžu súbory používať rôzne kódovania, ktoré sa na Mac zobrazujú ako nečitateľné alebo skreslené znaky.
 
-### Vymazať audio tagy
+### Odstrániť audio značky
 
 Vymazať všetky polia metadát súboru. Užitočné pri začínaní od nuly. Ťuknite na **Uložiť** na potvrdenie.
 
 ## Nastavenia editora tagov
 
-Prejdite do **Nastavenia → Editor tagov** na prispôsobenie správania.
+Prejdite do **Nastavenia → Editor audio značiek** na prispôsobenie správania.
 
 ### Škálovanie obalu albumu
 
@@ -174,10 +174,10 @@ Preskočiť aktualizáciu cloudových súborov — zmeny sa použijú iba lokál
 
 Zvoľte, čo sa stane s lokálne stiahnutými kópiami cloudových súborov po úprave:
 
-- **Vždy vymazať stiahnutý súbor**  
+- **Vždy odstrániť stiahnutý súbor**  
   Odstrániť lokálnu kópiu po uložení zmien.
 
-- **Nevymazávať stiahnutý súbor**  
+- **Neodstraňovať stiahnutý súbor**  
   Ponechať stiahnutý súbor na zariadení po úprave.
 
 ### Tlačidlá hlavnej obrazovky

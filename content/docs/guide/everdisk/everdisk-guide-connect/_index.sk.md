@@ -8,16 +8,16 @@ readingTime: 11
 ---
 
 
-Keď na obrazovke [Zdieľanie](/docs/guide/everdisk/everdisk-guide-sharing) ťuknete na **Start**, ostatné zariadenia sa môžu k vašim súborom pripojiť piatimi rôznymi spôsobmi. Vyberte si metódu, ktorá zodpovedá zariadeniu, ktoré chcete použiť. V každom prípade sa presná **adresa**, ktorú potrebujete, zobrazuje v sekcii **Ako sa pripojiť** na obrazovke Zdieľanie.
+Keď na obrazovke [Zdieľanie](/docs/guide/everdisk/everdisk-guide-sharing) ťuknete na **Spustiť**, ostatné zariadenia sa môžu k vašim súborom pripojiť piatimi rôznymi spôsobmi. Vyberte si metódu, ktorá zodpovedá zariadeniu, ktoré chcete použiť. V každom prípade sa presná **adresa**, ktorú potrebujete, zobrazuje v sekcii **Ako sa pripojiť** na obrazovke Zdieľanie.
 
-> Obe zariadenia musia byť v **rovnakej sieti Wi-Fi** - alebo, v prípade Macu, pripojené **USB káblom** (pozri poslednú časť).
+> Obe zariadenia musia byť v **rovnakej sieti Wi-Fi** - alebo, v prípade Macu, pripojené **USB káblom** (pozrite poslednú časť).
 
 ## Sledovanie na TV (DLNA)
 
 Túto metódu použite na zobrazenie fotografií, videí a hudby na smart TV alebo mediálnom prehrávači.
 
 1. V **Nastaveniach → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Televízor a mediálne centrum** (štandardne je zapnuté).
-2. Na obrazovke Zdieľanie ťuknite na **Start**.
+2. Na obrazovke Zdieľanie ťuknite na **Spustiť**.
 3. Na svojej TV otvorte jej vstavaný mediálny prehrávač alebo aplikáciu mediálneho servera (môže sa volať Media Player, SmartShare, AllShare a podobne).
 4. Vaše zariadenie sa objaví v zozname mediálnych serverov pod svojím názvom (napríklad "Speedy-Hare"). Vyberte ho.
 5. Prehliadajte svoje zdieľané fotografie, videá a hudbu a spustite prehrávanie. Náhľady sa zobrazia automaticky.
@@ -32,7 +32,7 @@ Poznámky:
 Túto metódu použite, keď chcete súbory odovzdať komukoľvek s webovým prehliadačom - bez inštalácie akejkoľvek aplikácie.
 
 1. V **Nastaveniach → Zdieľanie → Pripojenia** sa uistite, že je zapnutý **Prehliadač**.
-2. Ťuknite na **Start**.
+2. Ťuknite na **Spustiť**.
 3. Na obrazovke Zdieľanie skopírujte adresu **Prehliadača** (alebo zobrazte jej QR kód).
 4. Na druhom telefóne, tablete alebo počítači otvorte akýkoľvek webový prehliadač (Safari, Chrome, Edge, Firefox) a zadajte túto adresu.
 5. Otvorí sa stránka s vašimi zdieľanými súbormi.
@@ -44,7 +44,7 @@ V prehliadači môže druhá osoba:
 - otvoriť fotografiu do celoobrazovkovej **galérie** s posúvaním, priblížením štipnutím a prezentáciou,
 - prehrávať hudbu vo vstavanom **prehrávači** s frontou, náhodným prehrávaním a opakovaním,
 - **stiahnuť** akýkoľvek súbor alebo stiahnuť celý priečinok (prípadne niekoľko vybraných položiek) ako jeden **Archive.zip**,
-- **nahrať** súbory späť do vášho zariadenia - len ak ste zapli **Úprava súborov** (pozri [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access)).
+- **nahrať** súbory späť do vášho zariadenia - len ak ste zapli **Úprava súborov** (pozrite [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Použitie ako sieťový disk (WebDAV)
 
@@ -53,19 +53,19 @@ Túto metódu použite, aby sa vaše zariadenie zobrazilo ako bežný disk na Ma
 **Na Macu (Finder)**
 
 1. V **Nastaveniach → Zdieľanie → Pripojenia** sa uistite, že je zapnutý **Počítač**.
-2. Ťuknite na **Start** a poznačte si adresu **Počítač (WebDAV)**.
+2. Ťuknite na **Spustiť** a poznačte si adresu **Počítač (WebDAV)**.
 3. Vo Finderi zvoľte **Prejsť → Pripojiť k serveru** (alebo stlačte **⌘K**).
 4. Zadajte adresu WebDAV presne tak, ako je zobrazená, a kliknite na **Pripojiť**.
 5. Ak ste nastavili prihlásenie a heslo, zadajte ich, inak sa pripojte ako hosť.
 6. Vaše zariadenie sa otvorí ako každý iný sieťový disk. Presúvajte súbory dnu i von.
 
-**Vo Windowse**
+**Na Windows**
 
 1. Otvorte **Prieskumník súborov**, kliknite pravým tlačidlom na **Tento počítač** a zvoľte **Pridať sieťové umiestnenie** (alebo priradiť sieťovú jednotku).
 2. Zadajte adresu WebDAV zobrazenú v Everdisku.
 3. Ak ste nastavili prihlásenie a heslo, zadajte ich.
 
-**V Linuxe**
+**Na Linuxe**
 
 1. Otvorte svojho správcu súborov a zvoľte **Pripojiť k serveru** (alebo použite `davs://` / `dav://`).
 2. Zadajte adresu WebDAV zobrazenú v Everdisku.
@@ -77,7 +77,7 @@ Túto metódu použite, aby sa vaše zariadenie zobrazilo ako bežný disk na Ma
 SMB je sieťový disk pre Mac, Windows a Linux, postavený na zdieľaní súborov, ktoré už tieto systémy majú, takže sa vaše zariadenie zobrazí ako bežný sieťový disk - a je to jediné pripojenie, ktoré môžete zašifrovať.
 
 1. V **Nastaveniach → Zdieľanie → Pripojenia** sa uistite, že je zapnuté **Počítač (pokročilé)** (pripojenie SMB).
-2. Ťuknite na **Start** a poznačte si adresu **SMB**, ktorá vyzerá ako `smb://192.168.1.20:4455/Share`.
+2. Ťuknite na **Spustiť** a poznačte si adresu **SMB**, ktorá vyzerá ako `smb://192.168.1.20:4455/Share`.
 3. Pripojte sa zo svojho počítača:
    - **Mac:** vaše zariadenie sa objaví samostatne v **bočnom paneli Finderu** v časti **Locations** (Sieť) - stačí naň kliknúť a prihlásiť sa. Ak sa chcete pripojiť ručne, zvoľte **Prejsť → Pripojiť k serveru** (**⌘K**) a zadajte adresu.
    - **Windows:** otvorte **Prieskumník súborov**, kliknite pravým tlačidlom na **Tento počítač** a zvoľte **Namapovať sieťový disk**, potom zadajte `\\<address>\Share` s použitím hostiteľa a názvu zdieľania z obrazovky Zdieľanie (alebo zadajte adresu `smb://` do adresného riadka).
@@ -100,7 +100,7 @@ Váš klient musí podporovať SMB3 - Finder na modernom Macu alebo **Windows 10
 Túto metódu použite pre správcov súborov a prenosové aplikácie, ktoré ovládajú FTP (napríklad FileZilla alebo Cyberduck na počítači).
 
 1. V **Nastaveniach → Zdieľanie → Pripojenia** sa uistite, že sú zapnuté **Ostatné aplikácie a zariadenia**.
-2. Ťuknite na **Start** a poznačte si adresu **FTP**.
+2. Ťuknite na **Spustiť** a poznačte si adresu **FTP**.
 3. Vo svojej FTP aplikácii pridajte nové pripojenie s touto adresou.
 4. Ak ste nastavili prihlásenie a heslo, zadajte ich, alebo ich nechajte prázdne pre anonymný prístup.
 
@@ -110,7 +110,7 @@ Túto metódu použite, keď nie je k dispozícii Wi-Fi alebo keď chcete najrý
 
 1. Pripojte svoj iPhone alebo iPad k Macu bežným nabíjacím káblom.
 2. Ak vás na zariadení požiada, ťuknite na **Dôverovať tomuto počítaču**.
-3. V Everdisku ťuknite na **Start**. Objaví sa poznámka **Dostupné rýchle pripojenie** a na obrazovke Zdieľanie sa zobrazí ďalšia adresa s odznakom **Pripojenie cez kábel**, ktorá končí na `.local`.
+3. V Everdisku ťuknite na **Spustiť**. Objaví sa poznámka **Dostupné rýchle pripojenie** a na obrazovke Zdieľanie sa zobrazí ďalšia adresa s odznakom **Pripojenie cez kábel**, ktorá končí na `.local`.
 4. Na Macu otvorte Finder → **Prejsť → Pripojiť k serveru** (**⌘K**) a zadajte túto adresu `.local` (funguje pre pripojenie cez Prehliadač aj cez Počítač).
 5. Vaše zariadenie sa otvorí cez kábel - rýchlejšie než cez Wi-Fi a dáta sa nikdy nedotknú smerovača ani internetu.
 

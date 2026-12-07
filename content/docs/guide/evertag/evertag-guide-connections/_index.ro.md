@@ -20,14 +20,14 @@ Pe acest ecran, puteți conecta diverse surse care conțin fișierele dvs. audio
 
 ## Acces rapid
 
-În partea de sus a ecranului Conexiuni veți găsi o listă de **Acces rapid**. Orice folder cloud pe care îl adăugați la preferințe — chiar și unul îngropat la mai multe niveluri adâncime — apare aici, astfel încât să puteți sări la el fără a naviga prin folderele superioare de fiecare dată.
+În partea de sus a filei Fișiere veți găsi o listă de **Acces rapid**. Orice folder cloud pe care îl adăugați la preferințe — chiar și unul îngropat la mai multe niveluri adâncime — apare aici, astfel încât să puteți sări la el fără a naviga prin folderele superioare de fiecare dată.
 
 ## Conectați la stocarea în cloud
 
-- Deschideți fila 'Conexiuni'  
-- Selectați 'Conectați la stocarea în cloud' din meniu  
+- Deschideți fila 'Fișiere' (pe iPad și Mac, folosiți secțiunea Conexiuni din bara laterală)  
+- Selectați 'Conectare la un serviciu de stocare în cloud' din meniu  
 - Alegeți un serviciu de stocare în cloud din listă  
-- Introduceți acreditările dvs. și apăsați 'Finalizat.'
+- Introduceți acreditările dvs. și apăsați 'OK.'
 
 Dacă întâmpinați probleme, verificați conexiunea la internet și login-ul/parola.  
 În versiunea Premium a aplicației, puteți adăuga un număr nelimitat de servicii.
@@ -66,11 +66,11 @@ Puteți, de asemenea, conecta computerul, NAS-ul personal sau alte dispozitive d
 
 ## Conectare la computer folosind SMB
 
-- Apăsați "Conectați la stocarea în cloud" → SMB.  
+- Apăsați "Conectare la un serviciu de stocare în cloud" → SMB.  
 - Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/nume-folder-partajat  
-- Alegeți versiunea protocolului: Auto, SMB1, SMB2  
+- Alegeți versiunea protocolului: Versiune automată, SMB1, SMB2  
 - Introduceți login și parolă (dacă este necesar)  
-- Apăsați "Finalizat."
+- Apăsați "OK."
 
 Dacă conexiunea dvs. este reușită, veți vedea stocarea conectată în secțiunea "Stocare în cloud."  
 Un tutorial complet despre cum să conectați Mac-ul sau PC-ul folosind SMB este disponibil [aici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -86,7 +86,7 @@ Un tutorial complet despre cum să conectați NAS folosind protocolul WebDAV est
 Această secțiune afișează toate dispozitivele din rețeaua dvs. locală la care vă puteți conecta prin aplicație.  
 Pentru a stabili o conexiune cu un dispozitiv, urmați acești pași:
 
-- Deschideți aplicația și mergeți la secțiunea "Dispozitive disponibile."  
+- Deschideți aplicația, mergeți la fila "Fișiere" și apăsați "Dispozitive disponibile" în secțiunea "Rețea locală."  
 - Apăsați dispozitivul la care doriți să vă conectați din listă.  
 - Dacă este necesar, introduceți datele dvs. de autentificare pentru a finaliza conexiunea.
 
@@ -98,8 +98,8 @@ Iată un ghid pas cu pas despre cum să utilizați Wi-Fi Drive.
 
 ## Activare Wi-Fi Drive
 
-- Deschideți aplicația și mergeți la fila "Conexiuni."  
-- Selectați "Conectare prin Wi-Fi" pentru a accesa ecranul principal al Wi-Fi Drive.  
+- Deschideți aplicația și mergeți la fila "Fișiere."  
+- Selectați "Conectare prin Wi-Fi" în secțiunea "Calculator" (sau apăsați butonul Wi-Fi din colțul din stânga sus) pentru a accesa ecranul principal al Wi-Fi Drive.  
 - Apăsați "Pornire Wi-Fi Drive" pentru a activa Wi-Fi Drive.
 
 ## Accesați Wi-Fi Drive pe Computer
@@ -126,11 +126,11 @@ Instrucțiuni detaliate despre cum să utilizați iTunes File Sharing sunt dispo
 
 ## Conectați o memorie USB
 
-Dacă aveți un card SD sau un stick USB, îl puteți conecta folosind un cititor de carduri Lightning sau USB-C pe iPhone/iPad sau îl puteți conecta direct la un Mac. Aplicația acceptă în prezent cititoare de carduri certificate de Apple. Avem instrucțiuni detaliate despre cum să conectați o memorie USB la iPhone sau iPad și să gestionați fișierele de pe aceasta, disponibile [aici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Unitățile conectate apar în secțiunea **Accesorii conectate** a ecranului Conexiuni.
+Dacă aveți un card SD sau un stick USB, îl puteți conecta folosind un cititor de carduri Lightning sau USB-C pe iPhone/iPad sau îl puteți conecta direct la un Mac. Aplicația acceptă în prezent cititoare de carduri certificate de Apple. Avem instrucțiuni detaliate despre cum să conectați o memorie USB la iPhone sau iPad și să gestionați fișierele de pe aceasta, disponibile [aici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Pentru a deschide conținutul unității, folosiți "Deschideți fișierele...", "Deschideți folderele..." sau "Conectare folder" în secțiunea **Fișiere pe acest iPhone/iPad/Mac** a filei Fișiere.
 
 ## Manager de Fișiere
 
-Odată ce ați conectat un serviciu de stocare în cloud, apăsați pictograma sa pentru a vedea toate fișierele și folderele disponibile. Puteți folosi managerul de fișiere integrat pentru a lucra cu aceste fișiere — descărcare, redenumire, mutare și altele. Când porniți o descărcare, fișierul va apărea în coada de transferuri. Pentru a vedea coada de transferuri, mergeți la fila "Fișiere locale" și apăsați săgețile care se rotesc din colțul din stânga sus. Toate fișierele și folderele descărcate sunt disponibile în secțiunea "Fișiere locale."
+Odată ce ați conectat un serviciu de stocare în cloud, apăsați pictograma sa pentru a vedea toate fișierele și folderele disponibile. Puteți folosi managerul de fișiere integrat pentru a lucra cu aceste fișiere — descărcare, redenumire, mutare și altele. Când porniți o descărcare, fișierul va apărea în coada de transferuri. Pentru a vedea coada de transferuri, mergeți la "Setări" → "Gestionare fișiere" → "Sarcini de transfer de fișiere" sau apăsați butonul "Transferuri de fișiere" care apare în bara de navigare cât timp transferurile rulează. Toate fișierele și folderele descărcate sunt disponibile în secțiunea "Fișiere din această aplicație" a filei "Fișiere".
 
 ## Bara de Instrumente Superioară
 
@@ -172,12 +172,12 @@ Lângă titlul fișierului, veți observa un simbol elipsă "..." (trei puncte) 
 Apăsați pe el pentru a dezvălui o listă de acțiuni disponibile:
 
 - **Editați etichetele audio**: selectând această opțiune, puteți accesa editorul de etichete integrat, permițându-vă să modificați etichetele audio ale fișierului ales. Fișierul va fi descărcat temporar într-un director temporar și apoi încărcat în stocare după ce confirmați modificările.  
-- **Adăugare la Preferințe**: această acțiune adaugă fișierul în lista dvs. de fișiere preferate pentru acces rapid și convenabil.  
+- **Adăugați la favorite**: această acțiune adaugă fișierul în lista dvs. de fișiere preferate pentru acces rapid și convenabil.  
 - **Descărcați**: alegeți această acțiune pentru a descărca fișierul sau folderul pe dispozitivul dvs., făcându-l accesibil pentru utilizare offline.  
 - **Redenumire**: această opțiune vă permite să redenumiți fișierul direct pe stocarea de la distanță, permițând denumirea personalizată a fișierelor.  
 - **Mutare**: optați pentru această acțiune pentru a muta fișierul într-un alt folder din stocarea dvs. cloud, ajutând la menținerea unei structuri organizate de fișiere.  
-- **Deschidere în**: folosiți această acțiune pentru a exporta fișierul într-o altă aplicație compatibilă. Fișierul va fi descărcat pe dispozitivul dvs. și apoi va apărea dialogul Partajare.  
-- **Șterge**: fiți precauți cu această acțiune, deoarece elimină permanent fișierul din stocarea dvs. cloud. **Această ștergere nu poate fi anulată**.
+- **Deschideți în**: folosiți această acțiune pentru a exporta fișierul într-o altă aplicație compatibilă. Fișierul va fi descărcat pe dispozitivul dvs. și apoi va apărea dialogul Partajare.  
+- **Ștergeți**: fiți precauți cu această acțiune, deoarece elimină permanent fișierul din stocarea dvs. cloud. **Această ștergere nu poate fi anulată**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag File Options" image="/docs/guide/evertag/img/cloud-storage-file-options.webp" >}}
@@ -189,11 +189,11 @@ Dacă lista de acțiuni depășește spațiul disponibil pe ecran, derulați pur
 
 Pentru fiecare folder din stocarea dvs. cloud, aveți diverse acțiuni disponibile. Pentru a accesa aceste opțiuni, apăsați pur și simplu pictograma elipsă "..." situată lângă titlul folderului. Dacă nu vedeți toate acțiunile, derulați în jos pentru a dezvălui mai multe opțiuni. Iată acțiunile disponibile:
 
-- **Adăugare la Preferințe**: folosiți această acțiune pentru a adăuga folderul în lista dvs. de fișiere preferate pentru acces rapid și convenabil.  
+- **Adăugați la favorite**: folosiți această acțiune pentru a adăuga folderul în lista dvs. de fișiere preferate pentru acces rapid și convenabil.  
 - **Descărcați**: descărcați tot conținutul folderului pe dispozitivul dvs. pentru acces offline.  
 - **Redenumire**: redenumiți folderul direct pe stocarea de la distanță.  
 - **Mutare**: mutați folderul într-o altă locație din stocarea dvs. cloud.  
-- **Șterge**: fiți precauți cu această acțiune, deoarece elimină permanent folderul și conținutul său din stocarea dvs. cloud. **Această acțiune nu poate fi anulată**.
+- **Ștergeți**: fiți precauți cu această acțiune, deoarece elimină permanent folderul și conținutul său din stocarea dvs. cloud. **Această acțiune nu poate fi anulată**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Folder Options" image="/docs/guide/evertag/img/cloud-storage-folder-options.webp" >}}

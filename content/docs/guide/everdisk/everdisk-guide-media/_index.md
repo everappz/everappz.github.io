@@ -28,7 +28,7 @@ When you tap an audio file - from your Documents, a connected folder, your Music
 
 - The bar shows artwork, the title and subtitle, and **play/pause** and **next** controls.
 - Tap or swipe up on the bar to expand to the **full player**; swipe down to shrink it again while audio keeps playing.
-- **Tap and hold** the bar to open the **queue**, where you can see all tracks, turn on **Shuffle**, set **Repeat** (off, all or one), or **Stop**.
+- **Tap and hold** the bar and choose **Show Queue** to see all tracks, turn on **Shuffle** and set **Repeat** (off, all or one), or choose **Stop Queue** to stop playback.
 - Playback also appears on the **lock screen** and with the media keys, showing the real title, artist and album.
 
 Tapping one audio file in a folder plays the whole folder's audio as a queue.

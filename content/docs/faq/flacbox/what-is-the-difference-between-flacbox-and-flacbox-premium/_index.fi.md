@@ -53,17 +53,6 @@ Kun olet päivittänyt sovelluksesi, näet Premium-tilanäytön nykyisten ostost
   width="600"
 >}}
 
-## Kokeile Premiumia ilmaiseksi
-
-Lisäksi on rajoitetun ajan mahdollisuus «**Kokeilla Premiumia ilmaiseksi**». Voit käyttää tätä ominaisuutta «Kokeile Premiumia ilmaiseksi» -valikon kautta. Katsomalla yksinkertaisesti mainoksen tai levittämällä sanaa sovelluksesta ystävillesi, voit avata Premium-version ilmaiseksi tämän kampanjajakson aikana. Tämä antaa sinulle mahdollisuuden kokea premium-ominaisuudet ilman taloudellisia sitoumuksia.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium ilmaiseksi"
-  caption="Flacbox Premium ilmaiseksi"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Sisältää mainoksia, jotka keskeyttävät ajoittain musiikin kuuntelusi.

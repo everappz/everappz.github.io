@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Taggeditorn** är Evertag-appens huvudskärm där du kan visa och redigera ljudfilsmetadata. Öppna den här skärmen genom att trycka på en fil från avsnittet **Lokala filer** eller från vilket som helst anslutet **molnlagringskonto**.
+**Taggeditorn** är Evertag-appens huvudskärm där du kan visa och redigera ljudfilsmetadata. På iPhone är det fliken **Redigerare**. Öppna den här skärmen genom att trycka på en fil från fliken **Filer** eller från vilket som helst anslutet **molnlagringskonto**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Taggeditorskärm" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag erbjuder två redigeringslägen:
 
 - **Batchläge**
   - Redigera flera filer på en gång och tillämpa delade metadata.
-  - För att aktivera, scrolla till botten och tryck på **Redigera filer simultant**.
+  - För att aktivera, scrolla till botten och tryck på **Redigera filer samtidigt**.
 
 ## Enkelfil-läge
 
@@ -35,7 +35,7 @@ Som standard öppnar appen taggeditorn i enkelfil-läge med endast de viktigaste
 
 **Spårtitel, Undertitel, Albumartist, Album, Artist, Kompositör, Utövare, Genre, Kommentar, Slag per minut, Podcast, Samling, Skivnummer, Spårnummer, Spårantal, Betyg, År**
 
-För att komma åt alla tillgängliga taggar, scrolla till botten av skärmen och tryck på alternativet **Visa utökade taggar**. Detta växlar editorn till utökat läge, vilket låter dig redigera över **120 metadatafält**, inklusive **MusicBrainz-taggar**, **Texter**, **Rådgivande betyg**, replay-gain-värden, sorteringsordningar, podcast-metadata och mer. Använd **Inställningar → Ljudtaggeditor → Knappar på huvudskärmen** för att permanent aktivera Visa utökade taggar så att det alltid är på.
+För att komma åt alla tillgängliga taggar, scrolla till botten av skärmen och tryck på alternativet **Visa utökade taggar**. Detta växlar editorn till utökat läge, vilket låter dig redigera över **120 metadatafält**, inklusive **MusicBrainz-taggar**, **Låttext**, **Rådgivande betyg**, replay-gain-värden, sorteringsordningar, podcast-metadata och mer. Använd **Inställningar → Redigerare för ljudtaggar → Knappar på huvudskärmen** för att permanent aktivera Visa utökade taggar så att det alltid är på.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Undre åtgärdspanel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,10 +47,10 @@ Du kan aktivera batchredigering på två sätt:
 
 1. **Från filhanteraren**
    - Tryck på **Fler åtgärder** (•••) i det övre högra hörnet.
-   - Tryck på **Välja**, välj flera filer och tryck sedan på **Redigera ljudtaggar**.
+   - Tryck på **Välj**, välj flera filer och tryck sedan på **Redigera ljudtaggar**.
 
 2. **Från taggeditorn**
-   - Öppna valfri fil, scrolla till botten och tryck på **Redigera filer simultant** för att ladda alla filer från samma mapp.
+   - Öppna valfri fil, scrolla till botten och tryck på **Redigera filer samtidigt** för att ladda alla filer från samma mapp.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Batchredigeringsläge" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -60,7 +60,7 @@ Efter redigering trycker du på **Spara** för att tillämpa ändringar.
 
 ## Redigera texter
 
-Den utökade editorn visar fältet **Texter**. Tryck på det för att öppna texterlistan — varje textinlägg har sitt eget språk och beskrivning, så ett enda spår kan lagra flera översättningar.
+Den utökade editorn visar fältet **Låttext**. Tryck på det för att öppna texterlistan — varje textinlägg har sitt eget språk och beskrivning, så ett enda spår kan lagra flera översättningar.
 
 Du behöver inte skriva texter från grunden. Editorn innehåller enkeltryckssökgenvägar till de mest populära textdatabaserna på webben, förifyllda med det aktuella spårets artist och titel:
 
@@ -159,19 +159,19 @@ När den hittats, spara bilden i dina **Foton** med hjälp av systemets kontextm
   {{< ls-card title="" subtitle="Lägg till bild i Foton" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Därefter återvänder du till taggeditorn, trycker på kameraikonen, går till **Fotobibliotek** och väljer den sparade bilden. Appen sätter den som omslag för din ljudfil.
+Därefter återvänder du till taggeditorn, trycker på kameraikonen, går till **Bildbibliotek** och väljer den sparade bilden. Appen sätter den som omslag för din ljudfil.
 
 Du kan justera hur omslagsbilder skalas i appens inställningar.
 
 ### Spara albumkonstverk
 
-Den här åtgärden sparar det aktuella albumkonstarverket i mappen **Dokument** så att du kan återanvända det senare.
+Den här åtgärden sparar det aktuella albumkonstverket som en bildfil i en mapp du väljer, så att du kan återanvända det senare.
 
 ### Normalisera kodning
 
 Den här åtgärden normaliserar textkodningen för alla taggar i ljudfilens metadata. Det är särskilt användbart om du byter från en Windows-PC, där filer kan använda olika kodningar som visas som oläsliga eller förvrängda tecken på en Mac.
 
-### Manuell taggsökning
+### Manuell sökning av ljudtaggar
 
 Sök manuellt efter albummetadata med hjälp av MusicBrainz-databasen.
 
@@ -193,7 +193,7 @@ Sök manuellt efter albummetadata med hjälp av MusicBrainz-databasen.
   {{< ls-card title="" subtitle="Välj ljudtaggar" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Tryck på **Färdig** för att tillämpa den valda metadatan på ditt spår.
+Tryck på **Klar** för att tillämpa den valda metadatan på ditt spår.
 
 ### Ta bort ljudtaggar
 
@@ -201,7 +201,7 @@ Rensa alla metadatafält för en fil. Användbart när man börjar från grunden
 
 ## Taggeditorsinställningar
 
-Navigera till **Inställningar → Ljudtaggeditor** för att anpassa beteendet.
+Navigera till **Inställningar → Redigerare för ljudtaggar** för att anpassa beteendet.
 
 ### Albumomslagsskalning
 
@@ -210,9 +210,9 @@ Välj hur albumomslag ska skalas när de sparas i ljudfiler. Du kan inaktivera s
 ### Alternativ för tagglagring
 
 - **ID3v2.4** — När aktiverat sparar appen taggar i ID3v2.4-format när möjligt. Inaktivera för att falla tillbaka till det mer brett stödda ID3v2.3 om dina ljudtaggar inte visas korrekt på äldre spelare eller enheter.
-- **Duplicerade taggar** — När aktiverat dupliceras vanliga metadatafält i båda taggsektionerna i filen. Detta förbättrar kompatibiliteten med äldre ljudspelare, men i de flesta fall krävs det inte.
+- **Duplicera taggar** — När aktiverat dupliceras vanliga metadatafält i båda taggsektionerna i filen. Detta förbättrar kompatibiliteten med äldre ljudspelare, men i de flesta fall krävs det inte.
 
-### Molnfilsmetadatauppdateringsalternativ
+### Uppdatera onlinefiler
 
 Du kan kontrollera hur appen uppdaterar metadata för ljudfiler lagrade i molntjänster:
 
@@ -229,12 +229,12 @@ Du kan kontrollera hur appen uppdaterar metadata för ljudfiler lagrade i molntj
 
 Välj vad som händer med lokalt nedladdade kopior av molnfiler efter redigering:
 
-- **Ta alltid bort den nedladdade filen**  
+- **Ta alltid bort nedladdad fil**  
   Ta bort den lokala kopian efter att du sparat ändringar.
 
-- **Ta inte bort den nedladdade filen**  
+- **Ta inte bort nedladdad fil**  
   Behåll den nedladdade filen på din enhet efter redigering.
 
 ### Knappar på huvudskärmen
 
-Anpassa vilka åtgärder som visas på taggeditorns huvudskärm (Autosök ljudtaggar, Manuell sökning ljudtaggar, Sök albumomslag, Spara albumomslag, Normalisera kodning, Ta bort ljudtaggar). Du kan också aktivera **Visa utökade taggar** och **Redigera filer simultant** så att editorn alltid öppnas i ditt föredragna läge.
+Anpassa vilka åtgärder som visas på taggeditorns huvudskärm (Autosök ljudtaggar, Manuell sökning ljudtaggar, Sök albumomslag, Spara albumomslag, Normalisera kodning, Ta bort ljudtaggar). Du kan också aktivera **Visa utökade taggar** och **Redigera filer samtidigt** så att editorn alltid öppnas i ditt föredragna läge.

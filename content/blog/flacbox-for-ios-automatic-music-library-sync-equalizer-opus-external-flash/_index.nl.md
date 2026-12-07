@@ -22,24 +22,24 @@ authors:
 
 ### Automatische Cloud Muziekbibliotheeksynchronisatie
 
-Geen handmatig vernieuwen van uw bibliotheek meer. De nieuwe synchronisatie-engine scant automatisch geselecteerde cloudmappen en werkt uw muziekbibliotheek in realtime bij.
+Geen handmatig vernieuwen van je bibliotheek meer. De nieuwe synchronisatie-engine scant automatisch geselecteerde cloudmappen en werkt je muziekbibliotheek in realtime bij.
 
-- Inschakelen via: **Settings → Music Library → Automatic Sync**
-- Mappen selecteren via **Sync Folder → Change Settings**
-- Synchronisatiemodus kiezen: alleen Wi-Fi of Wi-Fi + mobiel
-- **Background Sync** inschakelen voor automatische updates terwijl de speler actief is (verhoogt batterijgebruik)
+- Inschakelen via: **Instellingen → Bibliotheek → Cloudopslag scannen**
+- Mappen selecteren via **Cloudmappen → Selecteren...**
+- Netwerktype kiezen: Wi-Fi of Wi-Fi en mobiele data
+- **Achtergrondscan** inschakelen voor automatische updates terwijl de speler actief is (verhoogt batterijgebruik)
 
-Uw cloudmuziekcollectie blijft actueel zonder handmatige interventie.
+Je cloudmuziekcollectie blijft actueel zonder handmatige interventie.
 
 ### 10-bands Equalizer voor Aangepast Geluid
 
-Vorm uw audio met de ingebouwde **10-bands equalizer**, toegankelijk vanuit het spelerscherm of Instellingen.
+Vorm je audio met de ingebouwde **10-bands equalizer**, toegankelijk vanuit het spelerscherm of Instellingen.
 
 - Frequenties aanpassen tussen **-12 dB** en **+12 dB**
-- Gebruik ingebouwde presets of maak uw eigen aan
-- Preamplifier-vermogen fijnafstellen (wees voorzichtig om uw gehoor te beschermen)
+- Gebruik ingebouwde presets of maak je eigen aan
+- Preamplifier-vermogen fijnafstellen (wees voorzichtig om je gehoor te beschermen)
 
-Dit geeft u studio-niveau audiobediening op uw iPhone of iPad.
+Dit geeft je studio-niveau audiobediening op je iPhone of iPad.
 
 ### OPUS-bestandsformaatondersteuning
 
@@ -47,14 +47,14 @@ Flacbox speelt nu **OPUS**-bestanden naast FLAC, ALAC, MP3 en andere formaten. O
 
 ### Muziek Afspelen van Externe SD-kaarten
 
-Speel muziek rechtstreeks af van een SD- of microSD-kaart verbonden met uw iPhone of iPad:
+Speel muziek rechtstreeks af van een SD- of microSD-kaart verbonden met je iPhone of iPad:
 
 - Gebruik een **Lightning naar SD Card Camera Reader Adapter**
-- Steek de kaart in en verbind met uw apparaat
+- Steek de kaart in en verbind met je apparaat
 - Open Flacbox -- het herkent de kaart automatisch
-- Blader en speel bestanden via de sectie **Services → PowerDrive**
+- Blader en speel bestanden via de sectie **Diensten → PowerDrive**
 
-Dit is ideaal voor het uitbreiden van uw muziekbibliotheek zonder apparaatopslag te gebruiken.
+Dit is ideaal voor het uitbreiden van je muziekbibliotheek zonder apparaatopslag te gebruiken.
 
 ### FLAC-afspeelbugfix
 
@@ -64,7 +64,7 @@ Een **2-seconden sprong aan het einde van FLAC-bestanden** is volledig opgelost.
 
 Flacbox 1.6 is nu beschikbaar in de App Store. [Download Flacbox](https://itunes.apple.com/us/app/flacbox-flac-player-music/id1097564256?mt=8) en probeer deze functies vandaag nog.
 
-Heeft u feedback of functieverzoeken? Neem contact op -- we bouwen Flacbox op basis van wat onze gebruikers nodig hebben.
+Heb je feedback of functieverzoeken? Neem contact op -- we bouwen Flacbox op basis van wat onze gebruikers nodig hebben.
 
 ## Veelgestelde Vragen
 
@@ -73,13 +73,13 @@ Flacbox ondersteunt FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD en andere po
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik muziek afspelen van een SD-kaart op mijn iPhone?" closed="true" %}}
-Ja. Verbind een SD- of microSD-kaart met een Lightning naar SD Card Camera Reader Adapter. Flacbox detecteert de kaart automatisch en laat u bestanden rechtstreeks van externe opslag bladeren en afspelen.
+Ja. Verbind een SD- of microSD-kaart met een Lightning naar SD Card Camera Reader Adapter. Flacbox detecteert de kaart automatisch en laat je bestanden rechtstreeks van externe opslag bladeren en afspelen.
 {{% /ls-details %}}
 
 {{% ls-details title="Synchroniseert Flacbox automatisch met cloudopslag?" closed="true" %}}
-Ja. Vanaf versie 1.6 kan Flacbox automatisch uw muziekbibliotheek uit cloudmappen synchroniseren. Schakel Automatische synchronisatie in bij Instellingen en selecteer de mappen die u wilt monitoren.
+Ja. Vanaf versie 1.6 kan Flacbox automatisch je muziekbibliotheek uit cloudmappen synchroniseren. Schakel Cloudopslag scannen in bij Instellingen → Bibliotheek en selecteer de mappen die je wilt monitoren.
 {{% /ls-details %}}
 
 {{% ls-details title="Is de Flacbox-equalizer aanpasbaar?" closed="true" %}}
-Ja. De 10-bands equalizer laat u individuele frequentieniveaus aanpassen tussen -12 dB en +12 dB. U kunt ingebouwde presets gebruiken of uw eigen aangepaste instellingen opslaan.
+Ja. De 10-bands equalizer laat je individuele frequentieniveaus aanpassen tussen -12 dB en +12 dB. Je kunt ingebouwde presets gebruiken of je eigen aangepaste instellingen opslaan.
 {{% /ls-details %}}

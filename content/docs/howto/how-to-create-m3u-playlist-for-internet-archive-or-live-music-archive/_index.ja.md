@@ -134,7 +134,7 @@ M3Uプレイリストジェネレーターのウェブサイトにアクセス�
 
 ### 2. プレイリストをインポート
 
-**Add Playlist**をタップし、**Import Playlist**を選択します。
+**プラス（+）**ボタンをタップし、**プレイリストをインポートする**を選択します。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Import PlaylistをタップしてダウンロードしたM3Uを追加" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Evermusicは、フォルダレベルのアクセスを許可した場合にの�
 
 フォルダが接続されたら、`.m3u`ファイルを見つけて選択します。
 
-**Done**をタップして選択を確認します。
+**完了**をタップして選択を確認します。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="フォルダからM3Uプレイリストファイルを選択" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

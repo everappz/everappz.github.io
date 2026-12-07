@@ -1,7 +1,7 @@
 ---
 title: "Wix-Blogbeiträge zu Markdown exportieren mit OpenAI"
 date: 2025-06-24
-description: "Automatisieren Sie den Wix-Blog-Export mit Python, Selenium und OpenAI. Extrahieren Sie dynamische Inhalte, laden Sie Bilder herunter und konvertieren Sie HTML in sauberes Markdown für Hugo oder Jekyll."
+description: "Automatisiere den Wix-Blog-Export mit Python, Selenium und OpenAI. Extrahiere dynamische Inhalte, lade Bilder herunter und konvertiere HTML in sauberes Markdown für Hugo oder Jekyll."
 keywords: ["Wix Blog Export", "HTML zu Markdown konvertieren", "OpenAI Markdown-Konvertierung", "Wix zu Markdown", "SEO Blog-Migration", "Wix zu Hugo Migration", "BeautifulSoup Scraper", "Selenium HTML rendern", "OpenAI API Automatisierung", "Wix zu statischer Seite migrieren", "Wix Blog Scraper Python"]
 tags: ["wix", "markdown", "Blog-Migration", "openai", "Scraping", "beautifulsoup", "selenium", "Automatisierung", "SEO", "Anleitung"]
 cascade:
@@ -16,9 +16,9 @@ authors:
 
 ## Warum Blogbeiträge von Wix exportieren?
 
-**Zusammenfassung:** Diese Anleitung zeigt, wie Sie Wix-Blogbeiträge mit drei Python-Skripten zu Markdown exportieren: einem Setup-Runner, einem Selenium-basierten Scraper und einem OpenAI-gestützten HTML-zu-Markdown-Konverter. Das Ergebnis sind saubere, portable Markdown-Dateien, die für Hugo, Jekyll oder jeden anderen statischen Seitengenerator bereit sind.
+**Zusammenfassung:** Diese Anleitung zeigt, wie du Wix-Blogbeiträge mit drei Python-Skripten zu Markdown exportierst: einem Setup-Runner, einem Selenium-basierten Scraper und einem OpenAI-gestützten HTML-zu-Markdown-Konverter. Das Ergebnis sind saubere, portable Markdown-Dateien, die für Hugo, Jekyll oder jeden anderen statischen Seitengenerator bereit sind.
 
-Wix bietet keinen nativen Blog-Export in Markdown. Wenn Sie zu einem statischen Seitengenerator wie Hugo oder Jekyll migrieren, müssen Sie die gerenderten Seiten scrapen, den Inhalt extrahieren und konvertieren. Dieses Tutorial automatisiert den gesamten Prozess mit **Python, Selenium, BeautifulSoup** und **OpenAIs GPT API**.
+Wix bietet keinen nativen Blog-Export in Markdown. Wenn du zu einem statischen Seitengenerator wie Hugo oder Jekyll migrierst, musst du die gerenderten Seiten scrapen, den Inhalt extrahieren und konvertieren. Dieses Tutorial automatisiert den gesamten Prozess mit **Python, Selenium, BeautifulSoup** und **OpenAIs GPT API**.
 
 Die Pipeline verwendet drei Skripte:
 
@@ -28,7 +28,7 @@ Die Pipeline verwendet drei Skripte:
 
 ## Schritt 1: Umgebung einrichten
 
-Erstellen Sie `fetch_blog_posts.sh` für Python-Prüfung, Einrichtung der virtuellen Umgebung, Abhängigkeitsinstallation und Pipeline-Ausführung.
+Erstelle `fetch_blog_posts.sh` für Python-Prüfung, Einrichtung der virtuellen Umgebung, Abhängigkeitsinstallation und Pipeline-Ausführung.
 
 ```bash
 #!/bin/bash
@@ -203,7 +203,7 @@ downloads/
 
 ## OpenAI API-Schlüssel einrichten
 
-Speichern Sie Ihren API-Schlüssel in einer Datei namens `OPENAI_API_KEY.TXT` im Skriptverzeichnis:
+Speichere deinen API-Schlüssel in einer Datei namens `OPENAI_API_KEY.TXT` im Skriptverzeichnis:
 
 ```text
 sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -234,19 +234,19 @@ Wix rendert Inhalte dynamisch mit JavaScript. Eine Standard-HTTP-Anfrage gibt ei
 {{% /ls-details %}}
 
 {{% ls-details title="Funktioniert das mit jedem Wix-Blog?" closed="true" %}}
-Ja. Der Scraper liest die Blog-Sitemap-XML und verarbeitet jede URL. Sie müssen nur die Variable `SITEMAP_URL` in `parse_blog_sitemap.py` aktualisieren, damit sie auf die Sitemap Ihrer Website zeigt.
+Ja. Der Scraper liest die Blog-Sitemap-XML und verarbeitet jede URL. Du musst nur die Variable `SITEMAP_URL` in `parse_blog_sitemap.py` aktualisieren, damit sie auf die Sitemap deiner Website zeigt.
 {{% /ls-details %}}
 
 {{% ls-details title="Welches OpenAI-Modell wird verwendet?" closed="true" %}}
-Das Skript verwendet standardmäßig GPT-4o. Sie können die Variable `API_MODEL` in `generate_md.py` ändern, um ein anderes Modell zu verwenden.
+Das Skript verwendet standardmäßig GPT-4o. Du kannst die Variable `API_MODEL` in `generate_md.py` ändern, um ein anderes Modell zu verwenden.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich das für die Migration von Wix zu Hugo verwenden?" closed="true" %}}
-Ja. Die Ausgabe ist Standard-Markdown mit lokalen Bildpfaden, das direkt mit Hugo, Jekyll, Astro und anderen statischen Seitengeneratoren funktioniert. Fügen Sie Front Matter zu den generierten `_index.md`-Dateien hinzu, um die Migration abzuschließen.
+Ja. Die Ausgabe ist Standard-Markdown mit lokalen Bildpfaden, das direkt mit Hugo, Jekyll, Astro und anderen statischen Seitengeneratoren funktioniert. Füge Front Matter zu den generierten `_index.md`-Dateien hinzu, um die Migration abzuschließen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie viel kostet die OpenAI API dafür?" closed="true" %}}
-Die Kosten hängen von der Anzahl und Länge Ihrer Blogbeiträge ab. Ein typischer Blog mit 50 Beiträgen mittlerer Länge kostet einige Dollar an API-Nutzung mit GPT-4o.
+Die Kosten hängen von der Anzahl und Länge deiner Blogbeiträge ab. Ein typischer Blog mit 50 Beiträgen mittlerer Länge kostet einige Dollar an API-Nutzung mit GPT-4o.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist dieses Tool Open Source?" closed="true" %}}

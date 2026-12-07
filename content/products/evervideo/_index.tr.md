@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için ücretsiz bir HD video oynatıcısıdır. Evervideo, MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS ve 3GP dahil neredeyse tüm video formatlarını format dönüştürme gerektirmeden oynatır. Uygulama, 360 derece ve VR video oynatma, Picture-in-Picture modu, 50'den fazla hazır ayara sahip video ve ses ekolayzeri, SRT, SSA ve ASS formatlarında altyazı desteği ve oynatma hızı kontrolü sunar. Evervideo, iCloud Drive, Google Drive, Dropbox, OneDrive ve MEGA dahil bulut depolama hizmetlerine bağlanarak kullanıcıların videoları doğrudan buluttan aktarmalarına veya çevrimdışı izleme için indirmelerine olanak tanır. Uygulama ayrıca SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını, Lightning veya USB-C adaptörleriyle USB flash sürücüden oynatmayı ve bir bilgisayardan Wi-Fi dosya aktarımını destekler. Ek özellikler arasında çalma listeleri içeren medya kitaplığı, AirPlay ve Chromecast yayını ve yerleşik dosya yöneticisi bulunur. Evervideo, App Store'da ücretsiz olarak indirilebilir ve aylık $2.99 abonelik, yıllık $14.99 abonelik veya $29.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır.
+Evervideo, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için ücretsiz bir HD video oynatıcısıdır. Evervideo, MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS ve 3GP dahil neredeyse tüm video formatlarını format dönüştürme gerektirmeden oynatır. Uygulama, 360 derece ve VR video oynatma, Resim İçinde Resim modu, 50'den fazla hazır ayara sahip video ve ses ekolayzeri, SRT, SSA ve ASS formatlarında altyazı desteği ve oynatma hızı kontrolü sunar. Evervideo, iCloud Drive, Google Drive, Dropbox, OneDrive ve MEGA dahil bulut depolama hizmetlerine bağlanarak kullanıcıların videoları doğrudan buluttan aktarmalarına veya çevrimdışı izleme için indirmelerine olanak tanır. Uygulama ayrıca SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını, Lightning veya USB-C adaptörleriyle USB flash sürücüden oynatmayı ve bir bilgisayardan Wi-Fi dosya aktarımını destekler. Ek özellikler arasında çalma listeleri içeren medya kitaplığı, AirPlay ve Chromecast yayını ve yerleşik dosya yöneticisi bulunur. Evervideo, App Store'da ücretsiz olarak indirilebilir ve aylık $2.99 abonelik, yıllık $14.99 abonelik veya $29.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır.
 {{% /ls-sr-only %}}
 
 
@@ -316,7 +316,7 @@ Cihazınızın ana ekranında simgesine dokunarak Evervideo'yu başlatın.<br><b
 
 **Bulut Hizmetinizi Bağlayın**<br>
 • **Dosyalar** sekmesini açın.<br>
-• Menüden **Bulut depolamaya bağlan**'ı seçin.<br>
+• Menüden **Bulut depolama hizmeti bağla**'yı seçin.<br>
 • Listeden istediğiniz bulut depolama hizmetini seçin.<br>
 • Kimlik bilgilerinizi girin ve **Bitti**'ye dokunun.<br><br>
 
@@ -339,7 +339,7 @@ Evervideo'ya video eklemenin iki yolu vardır: manuel ekleme veya otomatik senkr
 
 **Otomatik Senkronizasyon**<br>
 • **Ayarlar** -> **Kütüphane**'ye gidin.<br>
-• Otomatik senkronizasyonu etkinleştirmek için **Çevrimiçi senkronizasyon** -> **Wi-Fi** -> **Senkronize çevrimiçi klasörler**'i seçin.<br>
+• Otomatik senkronizasyonu etkinleştirmek için **Bulut depolama taraması** -> **Seçili klasörler**'i seçin.<br>
 • Uygulama seçili klasörleri tarar, medya dosyalarını tanımlar ve bunları kütüphanenize entegre eder.<br><br>
 
 **Video Kütüphanenizi Keşfedin**<br>
@@ -349,11 +349,11 @@ Evervideo'ya video eklemenin iki yolu vardır: manuel ekleme veya otomatik senkr
 • Medya parçalarını hızlıca bulmak için **Arama**'yı kullanın.<br><br>
 
 **Ayarlarınızı Özelleştirin**<br>
-• **Daha fazla işlem** ve **Ayarlar**'a erişmek için üç nokta düğmesine dokunun.<br>
+• **Daha fazla eylem** ve **Ayarlar**'a erişmek için üç nokta düğmesine dokunun.<br>
 • Meta veri senkronizasyonu, kişiselleştirme, çalma listeleri, son oynatılanlar ve favorileri ayarlayın.<br><br>
 
 **Videolarınızın Keyfini Çıkarın**<br>
-Videolarınız düzenlendikten sonra, **Arama**, **Tümünü Oynat**, **Karıştır** ve **Oynatmaya Devam Et** gibi hızlı işlemler için üst araç çubuğunu kullanın.<br><br>
+Videolarınız düzenlendikten sonra, **Ara**, **Tümünü Oynat**, **Tümünü karıştır** ve **Oynatmaya devam et** gibi hızlı işlemler için üst araç çubuğunu kullanın.<br><br>
 
 {{% /ls-details %}}
 
@@ -373,7 +373,7 @@ Ayrıca uygulamada bağlı bulut hesaplarının bağlantısını kesebilirsiniz 
 {{% ls-details title="Evervideo'da çalma listesi nasıl oluşturulur?" closed="true" %}}
 - Çalma Listeleri bölümünü açın.<br>
 - Sağ üst köşedeki "+" düğmesine veya "..." düğmesine dokunun ve "Yeni Çalma Listesi"ni seçin.<br>
-- Çalma listesi için bir ad girin ve "Kaydet"e dokunun. "Medya Dosyaları Ekle" iletişim kutusu görünecektir.<br>
+- Çalma listesi için bir ad girin ve "Kaydet"e dokunun. "Dosya ekle" iletişim kutusu görünecektir.<br>
 - Çalma listesine eklemek istediğiniz parçaları seçin.<br><br>
 
 {{% /ls-details %}}
@@ -386,7 +386,7 @@ Ayrıca uygulamada bağlı bulut hesaplarının bağlantısını kesebilirsiniz 
 {{% ls-details title="Evervideo'da çevrimdışı modu nasıl etkinleştiririm?" closed="true" %}}
 - Bulut Depolamaya Bağlanın:<br>
  • "Dosyalar" sekmesine gidin.<br>
- • "Bulut depolamaya bağlan" seçeneğini seçin ve istediğiniz hizmeti bağlamak için talimatları izleyin.<br><br>
+ • "Bulut depolama hizmeti bağla" seçeneğini seçin ve istediğiniz hizmeti bağlamak için talimatları izleyin.<br><br>
 
 - Medya Dosyaları Klasörüne Gidin:<br>
  • Bağlı bulut depolama hizmetini açın ve medya klasörünüzü bulun.<br><br>
@@ -402,36 +402,36 @@ Ayrıca uygulamada bağlı bulut hesaplarının bağlantısını kesebilirsiniz 
  • Uygulama değişiklikleri sürekli olarak tarar. Çevrimiçi klasöre eklenen yeni dosyalar otomatik olarak indirilecektir.<br><br>
 
 - Tarama Zaman Aşımını Yapılandırın:<br>
- • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Zaman aralığı"na gidin.<br><br>
+ • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler için senkronizasyon aralığı"na gidin.<br><br>
 
 - Manuel Senkronizasyon:<br>
- • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize çevrimdışı klasörler"e gidin.<br>
- • "Daha fazla işlem"e dokunun ve "Senkronizasyonu başlat"ı seçin.<br><br>
+ • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize edilen çevrimdışı klasörler"e gidin.<br>
+ • "Daha fazla eylem"e dokunun ve "Senkronizasyonu başlat"ı seçin.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da yerel olarak indirilmiş videoları nasıl oynatırım?" closed="true" %}}
-Uygulamayı yükledikten sonra "Dosyalar" ekranını açın ve "Bu iPhone'daki dosyalar" bölümüne gidin. Birden fazla dosya seçmeniz gerekiyorsa "Dosyaları aç..." veya bir medya klasörü seçmek istiyorsanız "Klasörü aç..." seçeneğini belirleyin. Uygulama klasör içeriğini tarar ve bulunan tüm medya dosyaları seçilir. Medya klasörünüze gidin, seçiminizi onaylamak için "Aç"a dokunun ve dosyalar oynatıcı sırasına eklenecektir. Bu dosyalar uygulama paketine kopyalanmadan doğrudan seçilen konumdan oynatılacaktır.<br><br>
+Uygulamayı yükledikten sonra "Dosyalar" ekranını açın ve "Bu iPhone'daki dosyalar" bölümüne gidin. Birden fazla dosya seçmeniz gerekiyorsa "Dosyaları aç..." veya bir medya klasörü seçmek istiyorsanız "Klasörleri aç..." seçeneğini belirleyin. Uygulama klasör içeriğini tarar ve bulunan tüm medya dosyaları seçilir. Medya klasörünüze gidin, seçiminizi onaylamak için "Aç"a dokunun ve dosyalar oynatıcı sırasına eklenecektir. Bu dosyalar uygulama paketine kopyalanmadan doğrudan seçilen konumdan oynatılacaktır.<br><br>
 
 **Hızlı Erişim İçin Favorilere Klasör Ekleme**<br>
 Cihazınızdaki bir klasörü favorilerinize ekleyerek süreci basitleştirin. Bu şekilde, müzik çalmak istediğiniz her seferde adımları tekrarlamanız gerekmez. "Dosyalar" ekranını açın, "Hızlı Erişim" bölümüne gidin ve "Favoriler" ekranına erişmek için "Favoriler"e dokunun. Sağ üst köşedeki daha fazla işlem düğmesine (üç nokta) dokunun ve "Klasör Ekle"yi seçin. İstediğiniz klasöre gidin ve onaylamak için "Aç"a dokunun. Klasörünüz "Favori Dosyalar"a eklenerek medya dosyalarınıza hızlı erişim sağlayacaktır.<br><br>
 
 **Yerel Dosyaları Kütüphaneye Aktarma**<br>
-Yerel dosyalarınızı kütüphanenizde düzenlemeyi tercih ediyorsanız, "Kütüphane" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+ Medya dosyaları ekle" seçeneğini belirleyin. "Bu cihazdaki dosyalar" menü öğesini seçin ve "Dosyaları Aç..."a dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için "Aç"a dokunun. Uygulama seçilen dosyaları tarar ve meta verilerine göre düzenleyerek kütüphanenize ekler.<br><br>
+Yerel dosyalarınızı kütüphanenizde düzenlemeyi tercih ediyorsanız, "Kütüphane" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+ Multimedya dosyaları ekle" seçeneğini belirleyin. "Bu cihazdaki dosyalar" menü öğesini seçin ve "Dosyaları aç..." seçeneğine dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için "Aç"a dokunun. Uygulama seçilen dosyaları tarar ve meta verilerine göre düzenleyerek kütüphanenize ekler.<br><br>
 
 **Çalma Listesine Yerel Dosya Ekleme**<br>
-Bir çalma listesine yerel dosya eklemek için "Çalma Listeleri" ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. "+ Yeni Çalma Listesi"ni seçin, yeni çalma listeniz için bir ad girin ve sonraki ekranda "Bu cihazdaki dosyalar" seçeneğini seçip "Dosyaları Aç..."a dokunun. Eklemek istediğiniz medya dosyalarını seçin ve onaylamak için "Aç"a dokunun. Dosyalar çalma listenize eklenecektir; burada daha fazla düğmesini kullanarak parça sırasını değiştirebilir ve diğer işlemleri yapabilirsiniz.<br><br>
+Bir çalma listesine yerel dosya eklemek için "Çalma Listeleri" ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. "+ Yeni Çalma Listesi"ni seçin, yeni çalma listeniz için bir ad girin ve sonraki ekranda "Bu cihazdaki dosyalar" seçeneğini seçip "Dosyaları aç..." seçeneğine dokunun. Eklemek istediğiniz medya dosyalarını seçin ve onaylamak için "Aç"a dokunun. Dosyalar çalma listenize eklenecektir; burada daha fazla düğmesini kullanarak parça sırasını değiştirebilir ve diğer işlemleri yapabilirsiniz.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Bir çalma listesine kaldığım yerden nasıl devam edebilirim?" closed="true" %}}
-Öncelikle, Ayarlar > Medya Oynatıcı > Genel bölümünde "Medya Oynatıcı Durumunu Kaydet"in etkin olduğundan emin olun. Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört işlem göreceksiniz: "Ara", "Oynatmaya Devam Et", "Tümünü Oynat" ve "Tümünü Karıştır". Son kaydedilen durumdan ve medya konumundan çalma listesine devam etmek için "Oynatmaya Devam Et"e dokunun.
+Öncelikle, Ayarlar > Multimedya oynatıcı > Genel bölümünde "Oynatma kuyruğunu kaydet" seçeneğinin etkin olduğundan emin olun. Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört işlem göreceksiniz: "Ara", "Oynatmaya devam et", "Tümünü Oynat" ve "Tümünü karıştır". Son kaydedilen durumdan ve medya konumundan çalma listesine devam etmek için "Oynatmaya devam et"e dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Bilgisayarımdan Evervideo'ya video nasıl aktarırım?" closed="true" %}}
 Bilgisayarınızı veya kişisel NAS'ınızı SMB, WebDAV veya DLNA protokollerini kullanarak bağlayabilirsiniz. Alternatif olarak, medya dosyalarını aktarmak için iTunes Dosya Paylaşımı'nı kullanabilirsiniz.<br><br>
 
-SMB protokolünü kullanarak bir bilgisayar bağlamak için "Dosyalar" "Bulut depolamaya bağlan" → SMB'ye dokunun. smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatını kullanarak URL alanına bilgisayar IP adresini ve paylaşılan klasör adını girin, giriş bilgilerini ve parolayı girin ve "Bitti"ye dokunun. Bağlantınız başarılı olursa bağlı depolamayı "Bulut depolama" bölümünde göreceksiniz.<br><br>
+SMB protokolünü kullanarak bir bilgisayar bağlamak için "Dosyalar" "Bulut depolama hizmeti bağla" → SMB'ye dokunun. smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatını kullanarak URL alanına bilgisayar IP adresini ve paylaşılan klasör adını girin, giriş bilgilerini ve parolayı girin ve "Bitti"ye dokunun. Bağlantınız başarılı olursa bağlı depolamayı "Bulut depolama" bölümünde göreceksiniz.<br><br>
 
 Tam bir öğretici burada mevcuttur:<br>
 [SMB protokolünü kullanarak bilgisayardan iPhone'a dosya aktarma](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -477,7 +477,7 @@ Bu uygulama varsayılan **sistem ses kodeklerini** ve ek **ffmpeg yazılım kode
 Evet, Evervideo **SMB**, **WebDAV** ve **DLNA** protokollerini kullanarak NAS bağlantılarını destekler.<br><br>
 
 **SMB protokolünü kullanarak NAS bağlamak için:**<br>
-• **Dosyalar** -> **"Bulut depolamaya bağlan" → SMB**'ye dokunun.<br>
+• **Dosyalar** -> **"Bulut depolama hizmeti bağla" → SMB**'ye dokunun.<br>
 • NAS sunucu IP adresini ve paylaşılan klasör adını şu formatta girin: `smb://ip-adresiniz/paylaşılan-klasör`<br>
 • Protokol sürümünü seçin: **Otomatik**, **SMB1** veya **SMB2**.<br>
 • Giriş bilgilerinizi ve parolanızı girin (gerekiyorsa).<br>
@@ -553,7 +553,7 @@ Not: En iyi performans için JavaScript'in etkin olduğundan ve en son tarayıc�
 
   {{< ls-feature-card icon="collection" title="Çalma Listeleri" subtitle="Videolar, müzik, diziler veya kurslar için çalma listeleri oluşturun ve düzenleyin; M3U / M3U8 / CUE dosyalarını içe aktarın." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Medya Oynatıcı" subtitle="Oynatma, kuyruk, Resim İçinde Resim, ses ve video parçaları, birincil ve ikincil altyazılar ile ses ve video ekolayzırlarını kontrol edin." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Medya Oynatıcı" subtitle="Oynatma, kuyruk, Resim İçinde Resim, ses ve video parçaları, gömülü ve harici altyazılar ile ses ve video ekolayzırlarını kontrol edin." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Ayarlar" subtitle="Evervideo'nun görünümünü, kod çözücüsünü, ekolayzırlarını, altyazılarını, widget'larını, dilini, parolasını, yedeklemesini ve performans ayarlarını özelleştirin." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

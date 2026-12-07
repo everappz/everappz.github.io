@@ -79,7 +79,7 @@ readingTime: 2
 2. 새 기기에서 앱을 열고 로컬 디렉토리에서 아카이브를 찾습니다.
 3. 아카이브를 탭하여 내용을 압축 해제합니다.
 4. **재생 목록** 섹션으로 이동합니다:
-   - **추가 작업**을 탭하고 **파일에서 재생 목록 가져오기**를 선택합니다.
+   - **추가 작업**을 탭하고 **재생 목록 가져오기**를 선택합니다.
 
 ![이미지](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

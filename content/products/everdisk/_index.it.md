@@ -53,7 +53,7 @@ Trasforma iPhone o iPad in un disco wireless che condivide file con <strong>qual
 
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
-• Tocca Avvia e condividi in cinque modi insieme: DLNA, HTTP, WebDAV, SMB e FTP  
+• Tocca START e condividi in cinque modi insieme: DLNA, HTTP, WebDAV, SMB e FTP  
 • Invia foto, video e musica in streaming direttamente alle smart TV via DLNA  
 • Monta il tuo dispositivo come disco di rete in Finder, Windows o Linux - con cifratura SMB opzionale  
 • Niente Wi-Fi? Sposta i file con un cavo USB, più veloce del wireless  
@@ -74,7 +74,7 @@ Trasforma iPhone o iPad in un disco wireless che condivide file con <strong>qual
 
   {{< ls-glass-feature-card
     title="Il tuo dispositivo diventa un disco"
-    subtitle="Tocca Avvia e il tuo iPhone o iPad si trasforma in un disco wireless. Everdisk fa girare cinque server contemporaneamente - DLNA, HTTP, WebDAV, SMB e FTP - così smart TV, computer, browser web e app di gestione file si connettono ciascuno come preferisce. Senza account, senza cloud e senza dover installare nulla dall'altra parte."
+    subtitle="Tocca START e il tuo iPhone o iPad si trasforma in un disco wireless. Everdisk fa girare cinque server contemporaneamente - DLNA, HTTP, WebDAV, SMB e FTP - così smart TV, computer, browser web e app di gestione file si connettono ciascuno come preferisce. Senza account, senza cloud e senza dover installare nulla dall'altra parte."
     icon="server"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(34,197,94,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -200,7 +200,7 @@ Trasforma iPhone o iPad in un disco wireless che condivide file con <strong>qual
 
 {{< cards >}}
 
-  {{< ls-feature-card title="Cinque server insieme" subtitle="Tocca Avvia e condividi i tuoi file in cinque modi contemporaneamente: DLNA per TV e lettori multimediali, HTTP per qualsiasi browser web, WebDAV per Finder, Windows e Linux, SMB per un disco di rete su Mac, Windows e Linux, e FTP per app di gestione file e utenti esperti." icon="wifi" >}}
+  {{< ls-feature-card title="Cinque server insieme" subtitle="Tocca START e condividi i tuoi file in cinque modi contemporaneamente: DLNA per TV e lettori multimediali, HTTP per qualsiasi browser web, WebDAV per Finder, Windows e Linux, SMB per un disco di rete su Mac, Windows e Linux, e FTP per app di gestione file e utenti esperti." icon="wifi" >}}
 
   {{< ls-feature-card title="Streaming su smart TV" subtitle="Invia foto, video e musica direttamente alle smart TV e ai lettori multimediali via DLNA. La tua libreria compare da sola sulla TV, con le miniature di anteprima, pronta per il grande schermo." icon="desktop-computer" >}}
 
@@ -302,13 +302,13 @@ Trasforma iPhone o iPad in un disco wireless che condivide file con <strong>qual
 {{% ls-details title="Cos'è Everdisk?" closed="true" %}}
 Everdisk trasforma il tuo iPhone o iPad in un disco wireless e in un hub che si connette anche ai tuoi altri dispositivi.<br>
 Puoi condividere file, foto, video e musica con tutto ciò che è sulla tua rete, sfogliare e riprodurre in streaming da altri server, e gestire tutto direttamente sul tuo dispositivo.<br>
-Non ci sono account, né cloud, né app extra da installare dall'altra parte - basta toccare Avvia e sei pronto.<br><br>
+Non ci sono account, né cloud, né app extra da installare dall'altra parte - basta toccare START e sei pronto.<br><br>
 
 L'app fa girare cinque server contemporaneamente, così ogni dispositivo si connette come preferisce: smart TV via DLNA, computer e browser web via HTTP, Finder, Windows e Linux via WebDAV, un disco di rete via SMB (con cifratura opzionale), e app di gestione file via FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="Come funziona Everdisk?" closed="true" %}}
-Quando tocchi Avvia, Everdisk inizia a condividere i contenuti selezionati e fa girare cinque server contemporaneamente, così dispositivi diversi possono connettersi nel modo che preferiscono.<br><br>
+Quando tocchi START, Everdisk inizia a condividere i contenuti selezionati e fa girare cinque server contemporaneamente, così dispositivi diversi possono connettersi nel modo che preferiscono.<br><br>
 
 - <strong>DLNA</strong> permette a smart TV e lettori multimediali di trovare automaticamente le tue foto, i video e la musica e di mostrarli con le miniature di anteprima.<br>
 - <strong>HTTP</strong> offre a chiunque un semplice link da aprire in un browser web per sfogliare, vedere l'anteprima e scaricare i tuoi file, senza installare nulla.<br>
@@ -342,13 +342,13 @@ SMB è anche l'unica connessione che puoi <strong>cifrare</strong>. Imposta logi
 {{% /ls-details %}}
 
 {{% ls-details title="Come faccio streaming sulla mia TV?" closed="true" %}}
-Assicurati che la tua TV o il lettore multimediale e il tuo dispositivo siano sulla stessa rete Wi-Fi, poi tocca Avvia in Everdisk con le tue foto, i video o la musica condivisi.<br><br>
+Assicurati che la tua TV o il lettore multimediale e il tuo dispositivo siano sulla stessa rete Wi-Fi, poi tocca START in Everdisk con le tue foto, i video o la musica condivisi.<br><br>
 
 Il tuo dispositivo apparirà da solo nell'elenco dei media server sulla TV, completo di miniature di anteprima. Aprilo sulla TV e goditi la tua libreria sul grande schermo - senza cavi né app extra.
 {{% /ls-details %}}
 
 {{% ls-details title="Come apro i miei file in un browser web?" closed="true" %}}
-Tocca Avvia ed Everdisk ti fornisce un semplice indirizzo web per il server HTTP.<br><br>
+Tocca START ed Everdisk ti fornisce un semplice indirizzo web per il server HTTP.<br><br>
 
 Condividi quel link con chiunque sulla stessa rete. Lo apre in qualsiasi browser web per sfogliare i tuoi file in una griglia o in un elenco ordinati, vedere le foto in una galleria a schermo intero, ascoltare la musica nel lettore integrato e scaricare qualsiasi cosa. Non c'è nulla da installare dall'altra parte, il che lo rende il modo più rapido per passare file a un altro telefono o computer.
 {{% /ls-details %}}
@@ -430,7 +430,7 @@ Le tue foto mostrano anche vere miniature di anteprima su una TV via DLNA e in u
 </div>
 
 {{< cards >}}
-  {{< ls-feature-card icon="play" title="Condivisione" subtitle="Tocca Avvia, scegli cosa condividere e fai girare tutti e cinque i server insieme." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-feature-card icon="play" title="Condivisione" subtitle="Tocca START, scegli cosa condividere e fai girare tutti e cinque i server insieme." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-feature-card icon="desktop-computer" title="Connetti i tuoi dispositivi" subtitle="Come una TV, un Mac o PC, un browser, un altro telefono o un cavo USB si connettono ai tuoi file." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

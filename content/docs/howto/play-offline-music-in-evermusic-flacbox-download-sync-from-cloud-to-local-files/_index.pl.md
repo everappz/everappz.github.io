@@ -37,7 +37,7 @@ Nasze aplikacje muzyczne oferują dwie główne metody udostępniania muzyki off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
    - Folder zostanie pobrany do katalogu Dokumenty aplikacji.
-   - Aby sprawdzić postęp pobierania, przejdź do ekranu **Transfery plików**, stukając ikonę obracających się strzałek w lewym górnym rogu ekranu Pliki lokalne.
+   - Aby sprawdzić postęp pobierania, przejdź do ekranu **Transfer plików**, stukając ikonę obracających się strzałek w lewym górnym rogu ekranu Pliki lokalne.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
@@ -57,7 +57,7 @@ Nasze aplikacje muzyczne oferują dwie główne metody udostępniania muzyki off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Synchronizacja ręczna:**
-   - Ręcznie synchronizuj folder offline, wybierając akcję **Synchronizować** z menu dodatkowych akcji, dostępnego za pomocą przycisku z trzema kropkami.
+   - Ręcznie synchronizuj folder offline, wybierając akcję **Synchronizuj** z menu dodatkowych akcji, dostępnego za pomocą przycisku z trzema kropkami.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -92,23 +92,23 @@ Nasze aplikacje muzyczne oferują dwie główne metody udostępniania muzyki off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integracja z biblioteką muzyczną:**
-   - Wszystkie pobrane pliki są dodawane do biblioteki muzycznej. Zarządzaj ustawieniami biblioteki muzycznej, stukając menu dodatkowych akcji w prawym górnym rogu sekcji Biblioteka muzyczna i wybierając **Ustawienia**.
+   - Wszystkie pobrane pliki są dodawane do biblioteki muzycznej. Zarządzaj ustawieniami biblioteki muzycznej, stukając menu dodatkowych akcji w prawym górnym rogu sekcji Biblioteka i wybierając **Ustawienia**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Korzystanie z pamięci podręcznej odtwarzacza audio
 
-Ostatnią opcją pobierania plików z chmury jest użycie pamięci podręcznej odtwarzacza audio. Oto jak to działa: włącz pamięć podręczną odtwarzacza audio w ustawieniach aplikacji (Odtwarzacz audio > Pamięć podręczna odtwarzacza audio).
+Ostatnią opcją pobierania plików z chmury jest użycie pamięci podręcznej odtwarzacza audio. Oto jak to działa: włącz pamięć podręczną odtwarzacza audio w ustawieniach aplikacji (Odtwarzacz audio > Pamięć podręczna odtwarzania).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Ustaw rozmiar pamięci podręcznej, aby stare pliki były automatycznie usuwane, a nowe pliki pobierane do folderu Pliki lokalne > Odtwarzacz audio. Gdy zaczniesz odtwarzać muzykę z chmury, aplikacja automatycznie pobierze z wyprzedzeniem następny utwór w kolejce, zapewniając płynne przejścia między utworami.
+- Ustaw rozmiar pamięci podręcznej, aby stare pliki były automatycznie usuwane, a nowe pliki pobierane do folderu Pliki lokalne > Pamięć podręczna odtwarzania. Gdy zaczniesz odtwarzać muzykę z chmury, aplikacja automatycznie pobierze z wyprzedzeniem następny utwór w kolejce, zapewniając płynne przejścia między utworami.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Włącz pamięć podręczną odtwarzacza audio:**
-   - Przejdź do Ustawienia - Odtwarzacz audio - Pamięć podręczna odtwarzacza audio, aby włączyć pamięć podręczną.
-   - Ustaw rozmiar pamięci podręcznej, aby stare pliki były automatycznie usuwane, a nowe pliki pobierane do folderu Pliki lokalne - Odtwarzacz audio.
+   - Przejdź do Ustawienia - Odtwarzacz audio - Pamięć podręczna odtwarzania, aby włączyć pamięć podręczną.
+   - Ustaw rozmiar pamięci podręcznej, aby stare pliki były automatycznie usuwane, a nowe pliki pobierane do folderu Pliki lokalne - Pamięć podręczna odtwarzania.
    - Podczas odtwarzania muzyki z chmury aplikacja pobierze z wyprzedzeniem następny utwór, aby zapewnić płynne przejścia.
 
 2. **Sprawdź lokalizację pamięci podręcznej:**

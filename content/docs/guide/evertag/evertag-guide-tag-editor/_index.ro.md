@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Editorul de Etichete** este ecranul principal al aplicației Evertag unde puteți vizualiza și edita metadatele fișierelor audio. Deschideți acest ecran apăsând pe un fișier din secțiunea **Fișiere Locale** sau din orice cont de **stocare în cloud** conectat.
+**Editorul de Etichete** este ecranul principal al aplicației Evertag unde puteți vizualiza și edita metadatele fișierelor audio. Pe iPhone, acesta este fila **Editor**. Deschideți acest ecran apăsând pe un fișier din fila **Fișiere** sau din orice cont de **stocare în cloud** conectat.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,9 +25,9 @@ Evertag oferă două moduri de editare:
 - **Modul fișier unic**  
   - Navigați între fișiere prin glisare la stânga sau la dreapta pe caruselul de coperți.  
 
-- **Modul lot**  
+- **Mod de procesare în lot**  
   - Editați mai multe fișiere simultan și aplicați metadate comune.  
-  - Pentru activare, derulați în jos și apăsați **Editați mai multe fișiere simultan**.
+  - Pentru activare, derulați în jos și apăsați **Editare fișiere simultan**.
 
 ## Modul Fișier Unic
 
@@ -35,7 +35,7 @@ Evertag oferă două moduri de editare:
 
 **Titlu Piesă, Subtitlu, Artist Album, Album, Artist, Compozitor, Interpret, Gen, Comentariu, Bătăi Pe Minut, Podcast, Compilație, Număr Disc, Număr Piesă, Total Piese, Clasificare, An**
 
-Pentru a accesa toate etichetele disponibile, derulați în jos pe ecran și apăsați opțiunea **Afișați Etichete Extinse**. Aceasta va comuta editorul în modul extins, permițându-vă să editați peste **120 de câmpuri de metadate**, inclusiv **Etichete MusicBrainz**, **Versuri**, **Clasificări de Avertisment**, valori replay-gain, ordini de sortare, metadate podcast și altele. Utilizați **Setări → Editor etichete audio → Butoane pe ecranul principal** pentru a activa permanent Afișați Etichete Extinse astfel încât să fie întotdeauna activat.
+Pentru a accesa toate etichetele disponibile, derulați în jos pe ecran și apăsați opțiunea **Afișare etichete extinse**. Aceasta va comuta editorul în modul extins, permițându-vă să editați peste **120 de câmpuri de metadate**, inclusiv **Etichete MusicBrainz**, **Versuri**, **Clasificări de Avertisment**, valori replay-gain, ordini de sortare, metadate podcast și altele. Utilizați **Setări → Editor de etichete audio → Butoanele de pe ecranul principal** pentru a activa permanent Afișare etichete extinse astfel încât să fie întotdeauna activat.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bottom Actions Panel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -50,7 +50,7 @@ Puteți intra în editarea în lot în două moduri:
    - Apăsați **Selectați**, alegeți mai multe fișiere și apoi apăsați **Editați etichetele audio**.
 
 2. **Din Editorul de Etichete**  
-   - Deschideți orice fișier, derulați în jos și apăsați **Editați fișierele simultan** pentru a încărca toate fișierele din același folder.
+   - Deschideți orice fișier, derulați în jos și apăsați **Editare fișiere simultan** pentru a încărca toate fișierele din același folder.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Batch Editing Mode" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -89,11 +89,11 @@ Apoi lipiți sau tastați textul versurilor. Evertag suportă atât text simplu 
 
 ## Setați o Clasificare și Clasificare de Avertisment
 
-Editorul extins oferă un control de stele **Clasificare** alături de un control segmentat **Clasificare de Avertisment**.
+Editorul extins oferă un control de stele **Evaluare** alături de un control segmentat **Clasificare de Avertisment**.
 
 ### Clasificare cu Stele
 
-Utilizați câmpul **Clasificare** pentru a da unei piese un scor personal de la una la cinci stele. Valoarea este scrisă în câmpul standard de clasificare al fișierului (POPM pentru ID3, `rate` pentru MP4, `RATING` pentru Vorbis/APE, etc.), astfel că alte aplicații care citesc această etichetă — inclusiv aplicația Music, Plex, Roon și majoritatea editorelor de etichete de desktop — vor prelua imediat scorurile dvs.
+Utilizați câmpul **Evaluare** pentru a da unei piese un scor personal de la una la cinci stele. Valoarea este scrisă în câmpul standard de clasificare al fișierului (POPM pentru ID3, `rate` pentru MP4, `RATING` pentru Vorbis/APE, etc.), astfel că alte aplicații care citesc această etichetă — inclusiv aplicația Music, Plex, Roon și majoritatea editorelor de etichete de desktop — vor prelua imediat scorurile dvs.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Rating" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -145,7 +145,7 @@ Opțiuni de editare suplimentare sunt disponibile prin bara de instrumente de su
 Această acțiune activează motorul de căutare inteligent de etichete, care găsește și completează metadate complete pentru fișierul dvs. audio pe baza informațiilor existente.  
 Aplicația folosește baza de date MusicBrainz — una dintre cele mai cuprinzătoare baze de date de etichete — cu peste **50 de milioane** de piese.
 
-### Căutare Copertă Album
+### Căutați coperta albumului
 
 Folosiți metadate pentru a căuta pe web arta corectă a albumului.  
 
@@ -159,19 +159,19 @@ Odată găsită, salvați imaginea în **Fotografii** folosind meniul contextual
   {{< ls-card title="" subtitle="Add Image to Photos" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-După aceea, reveniți la editorul de etichete, apăsați pictograma Cameră, mergeți la **Biblioteca de Fotografii** și selectați imaginea salvată. Aplicația o va seta ca coperta fișierului dvs. audio.
+După aceea, reveniți la editorul de etichete, apăsați pictograma Cameră, mergeți la **Biblioteca Poze** și selectați imaginea salvată. Aplicația o va seta ca coperta fișierului dvs. audio.
 
 Puteți ajusta modul în care imaginile de copertă sunt scalate în setările aplicației.
 
 ### Salvare Artă Album
 
-Această acțiune salvează arta curentă a albumului în folderul **Documente**, astfel încât să o puteți reutiliza mai târziu.
+Această acțiune salvează arta curentă a albumului ca fișier imagine într-un folder pe care îl selectați, astfel încât să o puteți reutiliza mai târziu.
 
 ### Normalizare Codificare
 
 Această acțiune va normaliza codificarea textului tuturor etichetelor din metadatele fișierului audio. Este deosebit de utilă dacă faceți tranziția de la un PC cu Windows, unde fișierele pot folosi codificări diferite care apar ca caractere ilizibile sau corupte pe un Mac.
 
-### Căutare Manuală Etichete
+### Căutare manuală etichete audio
 
 Căutați manual metadate de album folosind baza de date MusicBrainz.  
 
@@ -193,7 +193,7 @@ Căutați manual metadate de album folosind baza de date MusicBrainz.
   {{< ls-card title="" subtitle="Select Audio Tags" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Apăsați **Finalizat** pentru a aplica metadatele selectate piesei dvs.
+Apăsați **OK** pentru a aplica metadatele selectate piesei dvs.
 
 ### Ștergere Etichete Audio
 
@@ -201,7 +201,7 @@ Apăsați **Finalizat** pentru a aplica metadatele selectate piesei dvs.
 
 ## Setări Editor de Etichete
 
-Navigați la **Setări → Editor etichete audio** pentru a personaliza comportamentul.
+Navigați la **Setări → Editor de etichete audio** pentru a personaliza comportamentul.
 
 ### Scalarea Copertei Albumului
 
@@ -212,11 +212,11 @@ Selectați modul în care coperțile de album ar trebui scalate când sunt salva
 - **ID3v2.4** — când este activat, aplicația salvează etichetele în format ID3v2.4 când este posibil. Dezactivați pentru a reveni la ID3v2.3 mai larg suportat dacă etichetele audio nu sunt afișate corect pe playere sau dispozitive mai vechi.
 - **Etichete duplicate** — când este activat, câmpurile de metadate comune sunt duplicate în ambele secțiuni de etichete ale fișierului. Aceasta îmbunătățește compatibilitatea cu playerele audio mai vechi, dar în majoritatea cazurilor nu este necesară.
 
-### Opțiuni de Actualizare Metadate Fișier Cloud
+### Actualizați fișierele online
 
 Puteți controla modul în care aplicația actualizează metadatele pentru fișierele audio stocate în servicii cloud:
 
-- **Afișare mesaj de confirmare**  
+- **Afișați mesaj de confirmare**  
   Cereți confirmare înainte de a aplica modificări de metadate la fișierele cloud.
 
 - **Actualizare automată a metadatelor fișierului**  
@@ -235,6 +235,6 @@ Alegeți ce se întâmplă cu copiile local descărcate ale fișierelor cloud du
 - **Nu ștergeți fișierul descărcat**  
   Păstrați fișierul descărcat pe dispozitivul dvs. după editare.
 
-### Butoanele Ecranului Principal
+### Butoanele de pe ecranul principal
 
-Personalizați ce acțiuni apar pe ecranul principal al editorului de etichete (Căutare automată etichete, Căutare manuală etichete, Căutare copertă album, Salvare artă album, Normalizare codificare, Ștergere etichete audio). Puteți, de asemenea, activa/dezactiva **Afișați etichete extinse** și **Editați fișierele simultan** astfel încât editorul să se deschidă întotdeauna în modul dvs. preferat.
+Personalizați ce acțiuni apar pe ecranul principal al editorului de etichete (Căutare automată etichete, Căutare manuală etichete, Căutare copertă album, Salvare artă album, Normalizare codificare, Ștergere etichete audio). Puteți, de asemenea, activa/dezactiva **Afișare etichete extinse** și **Editare fișiere simultan** astfel încât editorul să se deschidă întotdeauna în modul dvs. preferat.

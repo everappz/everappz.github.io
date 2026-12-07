@@ -10,7 +10,7 @@ keywords: ["ver letras incrustadas iPhone", "Evermusic mostrar letras", "archivo
 {{< ls-author-byline >}}
 
 
-**Resumen:** Evermusic para iPhone y Mac muestra letras incrustadas, etiquetas de comentarios y archivos .lrc externos para cualquier pista de audio. Abre el reproductor, toca Más acciones y luego selecciona Comentarios para ver letras en tres modos: Comentarios, Letras incrustadas y Archivo LRC.
+**Resumen:** Evermusic para iPhone y Mac muestra letras incrustadas, etiquetas de comentarios y archivos .lrc externos para cualquier pista de audio. Abre el reproductor, toca Más acciones y luego selecciona Letra para ver letras en tres modos: Comentarios, Letras incrustadas y Archivo LRC.
 
 Descubre cómo ver fácilmente las letras incrustadas de tu música en tu iPhone o Mac usando la app **Evermusic**. Ya sea texto, letras, comentarios o archivos LRC, esta guía te mostrará paso a paso cómo acceder y disfrutar de las letras de tus canciones sin problemas.
 
@@ -25,10 +25,10 @@ Descubre cómo ver fácilmente las letras incrustadas de tu música en tu iPhone
 3. Toca el botón **Más acciones** en la esquina superior derecha.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Selecciona el elemento del menú **Comentarios**.  
+4. Selecciona el elemento del menú **Letra**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. En la pantalla de **Comentarios de la pista**, desliza para cambiar entre tres modos de visualización:
+5. En la pantalla de **Letra**, desliza para cambiar entre tres modos de visualización:
    - **Comentarios**
    - **Letras incrustadas**
    - **Archivo LRC**
@@ -48,17 +48,17 @@ Descubre cómo ver fácilmente las letras incrustadas de tu música en tu iPhone
 
 ## Habilitar acceso rápido a comentarios desde el reproductor de audio
 
-Puedes cambiar entre las vistas **Portada**, **Cola** y **Comentarios** usando el interruptor de vista en la pantalla del reproductor de audio.
+Puedes cambiar entre las vistas **Portada**, **Cola** y **Letra** usando el interruptor de vista en la pantalla del reproductor de audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Ve a **Ajustes > Reproductor de audio > Personalización**
-2. Desplázate hasta **Botones en la pantalla principal**
-3. Habilita el elemento del menú **Comentarios**
+2. Desplázate hasta **Acciones en la pantalla principal**
+3. Habilita el elemento del menú **Letra**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Regresa al reproductor principal y toca el **botón de cola de audio** varias veces para recorrer las vistas y llegar a la pantalla de **Comentarios**.
+Vuelve al reproductor principal y toca el **botón de cola de audio** varias veces para recorrer las vistas y llegar a la pantalla de **Letra**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,15 +69,15 @@ Ver letras incrustadas, comentarios o archivos `.lrc` sincronizados en **Evermus
 ## Preguntas frecuentes
 
 {{% ls-details title="¿Cómo veo las letras incrustadas en mi iPhone?" closed="true" %}}
-Abre Evermusic, reproduce una canción, toca Más acciones en el reproductor a pantalla completa y selecciona Comentarios. Desliza a la pestaña Letras incrustadas para ver las letras almacenadas en las etiquetas del archivo de audio.
+Abre Evermusic, reproduce una canción, toca Más acciones en el reproductor a pantalla completa y selecciona Letra. Desliza a la pestaña Letras incrustadas para ver las letras almacenadas en las etiquetas del archivo de audio.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es un archivo LRC y cómo funciona?" closed="true" %}}
 Un archivo LRC es un archivo de texto que contiene letras de canciones con marcas de tiempo. Cuando se coloca en la misma carpeta que un archivo de audio con el mismo nombre de archivo, Evermusic lo lee y muestra letras sincronizadas que se desplazan durante la reproducción.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Puedo agregar letras a mis archivos de música en iPhone?" closed="true" %}}
-Sí. Usa la app Evertag para editar etiquetas ID3 y agregar o actualizar letras incrustadas directamente en tu iPhone. Puedes pegar texto temporizado en formato LRC para letras sincronizadas.
+{{% ls-details title="¿Puedo añadir letras a mis archivos de música en iPhone?" closed="true" %}}
+Sí. Usa la app Evertag para editar etiquetas ID3 y añadir o actualizar letras incrustadas directamente en tu iPhone. Puedes pegar texto temporizado en formato LRC para letras sincronizadas.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Evermusic soporta letras sincronizadas (temporizadas)?" closed="true" %}}

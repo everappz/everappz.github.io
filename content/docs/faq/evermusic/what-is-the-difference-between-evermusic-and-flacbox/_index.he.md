@@ -22,15 +22,15 @@ Evermusic ו-Flacbox הם שני נגני מוזיקה מתקדמים מבית E
 | **פורמטים נתמכים** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR ועוד | כל מה ש-Evermusic מנגן, בתוספת DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) וכל הפורמטים הניתנים לפענוח ב-FFmpeg (50+) |
 | **מוזיקת Tracker / MOD** | לא | כן: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **ניגון רציף אמיתי ללא הפסקות** | כן | לא |
-| **מעבר מדורג (crossfade)** | כן, ניתן להתאמה מ-1 עד 30 שניות | לא |
+| **השמעה במעבר הדרגתי (crossfade)** | כן, ניתן להתאמה מ-1 עד 30 שניות | לא |
 | **אודיו מרחבי** | כן | לא |
 | **גובה צליל וקצב** | אלגוריתמי time-pitch (מבוססי זמן, ספקטרליים, varispeed) | גובה צליל וקצב עצמאיים באמצעות מנוע BASS |
-| **אפקטים אודיו בזמן אמת** | Reverb, Delay, Distortion, Compressor, Crossfeed, נרמול עוצמה | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, נרמול עוצמה |
+| **אפקטים אודיו בזמן אמת** | Reverb, Delay, Distortion, Compressor, Crossfeed, נרמול עוצמת שמע | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, נרמול עוצמת שמע |
 | **שרשרת DSP** | אין | 14 מסננים הניתנים לסידור מחדש: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **ויזואלייזר מוזיקה** | כן | כן |
-| **נרמול עוצמה (EBU R128)** | כן | כן |
+| **נרמול עוצמת שמע (EBU R128)** | כן | כן |
 | **אקולייזר 10 פסים + ייבוא/ייצוא הגדרות מוכנות** | כן | כן |
-| **קצב דגימת פלט, ערוצים, מצב מעורב** | כן | כן, בתוספת הגדרת משך IO buffer מועדף |
+| **קצב דגימת פלט, ערוצים, מצב משולב** | כן | כן, בתוספת הגדרת משך IO buffer מועדף |
 | **בקרת מהירות ניגון** | כן | כן |
 | **אחסון בענן** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud ועוד | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud ועוד |
 | **שרתי מדיה** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
@@ -67,9 +67,9 @@ Evermusic ו-Flacbox הם שני נגני מוזיקה מתקדמים מבית E
 
 שני היישומים מעבדים אפקטים בזמן אמת על כל מה שאתם מנגנים, כולל שידורי ענן ורדיו אינטרנטי, ללא קידוד מחדש.
 
-**Evermusic** כולל 6 אפקטים, הבנויים על Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed ונרמול עוצמה.
+**Evermusic** כולל 6 אפקטים, הבנויים על Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed ונרמול עוצמת שמע.
 
-**Flacbox** כולל 11 אפקטים, רובם פועלים על מנוע BASS™ שלו עם שליטה מעמיקה בפרמטרים לכל אפקט: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed ונרמול עוצמה. אם אתם אוהבים לפסל את הצליל שלכם, ל-Flacbox יש את מדף האפקטים הגדול והמסוגל יותר.
+**Flacbox** כולל 11 אפקטים, רובם פועלים על מנוע BASS™ שלו עם שליטה מעמיקה בפרמטרים לכל אפקט: Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed ונרמול עוצמת שמע. אם אתם אוהבים לפסל את הצליל שלכם, ל-Flacbox יש את מדף האפקטים הגדול והמסוגל יותר.
 
 ## שרשרת DSP
 
@@ -81,9 +81,9 @@ Evermusic ו-Flacbox הם שני נגני מוזיקה מתקדמים מבית E
 
 שני היישומים כוללים ויזואלייזר מוזיקה במסך מלא ובזמן אמת המגיב בשידור חי לאודיו שלכם, עם ספרייה גדולה של הגדרות מוכנות שאותן ניתן לבחור או לתת להתחלף אוטומטית. הוא פועל ב-iPhone, iPad ו-Mac.
 
-## נרמול עוצמה
+## נרמול עוצמת שמע
 
-הן **Evermusic** והן **Flacbox** כוללים נרמול עוצמה מבוסס עוצמת קול באמצעות תקן EBU R128 (ITU-R BS.1770). בשונה מ-ReplayGain, הוא אינו זקוק לתגים ואינו משנה את הקבצים שלכם, כך שהוא שומר על רצועות בעוצמה עקבית גם בשידורי ענן וברדיו אינטרנטי.
+הן **Evermusic** והן **Flacbox** כוללים נרמול עוצמת שמע מבוסס עוצמת קול באמצעות תקן EBU R128 (ITU-R BS.1770). בשונה מ-ReplayGain, הוא אינו זקוק לתגים ואינו משנה את הקבצים שלכם, כך שהוא שומר על רצועות בעוצמה עקבית גם בשידורי ענן וברדיו אינטרנטי.
 
 ## גובה צליל, קצב ואודיו מרחבי
 
@@ -93,7 +93,7 @@ Evermusic ו-Flacbox הם שני נגני מוזיקה מתקדמים מבית E
 
 ## בקרת פלט
 
-שני היישומים מאפשרים לכם לבחור קצב דגימת פלט מותאם, להגדיר ערוצי פלט ולבחור מצבי פלט ברירת מחדל או מעורבים. Flacbox מוסיף הגדרת משך IO buffer מועדף לשליטה עדינה יותר בזמן השהיה נמוך, בהתאם למיקוד האודיופילי שלו. שניהם כוללים אקולייזר גרפי בן 10 פסים עם הגדרות מוכנות, הגברת preamp וייבוא וייצוא של הגדרות מוכנות.
+שני היישומים מאפשרים לכם לבחור קצב דגימת פלט מותאם, להגדיר ערוצי פלט ולבחור מצבי פלט ברירת מחדל או מעורבים. Flacbox מוסיף הגדרת משך IO buffer מועדף לשליטה עדינה יותר בזמן השהיה נמוך, בהתאם למיקוד האודיופילי שלו. שניהם כוללים אקולייזר גרפי בן 10 פסים עם הגדרות מוכנות, קדם-מגבר וייבוא וייצוא של הגדרות מוכנות.
 
 ## חיבורים (זהים בשני היישומים)
 
@@ -150,7 +150,7 @@ Flacbox. שני היישומים מנגנים FLAC, אך Flacbox הוא המומ
 {{% /ls-details %}}
 
 {{% ls-details title="לאיזה יישום יש יותר אפקטים אודיו ושרשרת DSP?" closed="true" %}}
-Flacbox. ל-Evermusic יש 6 אפקטים (Reverb, Delay, Distortion, Compressor, Crossfeed ונרמול עוצמה). ל-Flacbox יש 11 אפקטים (בתוספת Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation ו-Multi-tap echo) בתוספת שרשרת DSP לבנייה עצמית בת 14 מסננים. שרשרת ה-DSP בלעדית ל-Flacbox.
+Flacbox. ל-Evermusic יש 6 אפקטים (Reverb, Delay, Distortion, Compressor, Crossfeed ונרמול עוצמת שמע). ל-Flacbox יש 11 אפקטים (בתוספת Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation ו-Multi-tap echo) בתוספת שרשרת DSP לבנייה עצמית בת 14 מסננים. שרשרת ה-DSP בלעדית ל-Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="האם שני היישומים תומכים באותם שירותי ענן, שרתי מדיה ו-CarPlay?" closed="true" %}}

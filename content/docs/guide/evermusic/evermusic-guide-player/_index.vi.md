@@ -12,7 +12,7 @@ readingTime: 11
 ---
 
 
-Trình phát là màn hình ứng dụng chính nơi bạn có thể kiểm soát hàng đợi phát và các tính năng phát lại như bộ chỉnh âm, bộ hẹn giờ ngủ, dấu trang âm thanh và nhiều hơn nữa. Hãy xem xét kỹ hơn cách điều hướng và sử dụng các chức năng này.
+Trình phát là màn hình ứng dụng chính nơi bạn có thể kiểm soát hàng đợi phát và các tính năng phát lại như bộ cân bằng, bộ hẹn giờ ngủ, dấu trang âm thanh và nhiều hơn nữa. Hãy xem xét kỹ hơn cách điều hướng và sử dụng các chức năng này.
 
 ## Truy cập Trình phát
 
@@ -28,18 +28,18 @@ Các định dạng âm thanh phổ biến nhất được hỗ trợ: mpeg, aif
 
 ## Điều khiển phát lại
 
-Ở cuối màn hình trình phát, bạn sẽ tìm thấy các điều khiển phát lại. Chúng bao gồm các nút như «Phát», «Tạm dừng», «Bài tiếp theo» và «Bài trước». Còn có một số điều khiển bị ẩn theo mặc định như «Tiếp 30 giây» và «Trước 30 giây», có thể được bật trong cài đặt ứng dụng. Để tua nhanh hoặc tua lại, sử dụng cử chỉ nhấn và giữ với các nút Bài tiếp theo/Bài trước. Khi muốn chuyển đến một phần cụ thể của bài hát, hãy sử dụng thanh trượt phát lại.
+Ở cuối màn hình trình phát, bạn sẽ tìm thấy các điều khiển phát lại. Chúng bao gồm các nút như «Phát», «Tạm dừng», «Bản nhạc tiếp theo» và «Bản nhạc trước». Còn có một số điều khiển bị ẩn theo mặc định như «Tua tới» và «Tua lùi», có thể được bật trong cài đặt ứng dụng. Để tua nhanh hoặc tua lại, sử dụng cử chỉ nhấn và giữ với các nút Bài tiếp theo/Bài trước. Khi muốn chuyển đến một phần cụ thể của bài hát, hãy sử dụng thanh trượt phát lại.
 
 ## Lặp lại và Phát ngẫu nhiên
 
 Khi muốn thay đổi chế độ lặp lại, chỉ cần nhấn nút lặp lại. Bạn có một số tùy chọn:
 
-- «Lặp tất cả» — để lặp tất cả các bài trong hàng đợi trình phát.
-- «Lặp một» — để lặp lại chỉ bài hiện tại.
-- «Dừng lặp» — để tạm dừng phát lại khi bài hiện tại kết thúc.
-- «Không lặp» — để phát lại hàng đợi mà không lặp.
+- «Lặp lại: Tất cả» — để lặp tất cả các bài trong hàng đợi trình phát.
+- «Lặp lại: Một» — để lặp lại chỉ bài hiện tại.
+- «Lặp lại: Dừng» — để tạm dừng phát lại khi bài hiện tại kết thúc.
+- «Lặp lại: Đã vô hiệu hóa» — để phát lại hàng đợi mà không lặp.
 
-Nếu bạn muốn ngẫu nhiên, tùy chọn «Phát ngẫu nhiên» là lựa chọn của bạn. Nó xáo trộn thứ tự các bài trong hàng đợi, mang lại trải nghiệm nghe mới mẻ mỗi lần. Bạn có thể dễ dàng chuyển đổi giữa «Tắt phát ngẫu nhiên» và «Bật phát ngẫu nhiên».
+Nếu bạn muốn ngẫu nhiên, tùy chọn «Phát ngẫu nhiên» là lựa chọn của bạn. Nó xáo trộn thứ tự các bài trong hàng đợi, mang lại trải nghiệm nghe mới mẻ mỗi lần. Bạn có thể dễ dàng chuyển đổi giữa «Xáo trộn: Đã vô hiệu hóa» và «Xáo trộn: Đã kích hoạt».
 
 ## Điều chỉnh âm lượng
 
@@ -60,13 +60,13 @@ Tìm thanh trượt âm lượng trên màn hình Cài đặt âm thanh bằng c
 
 Mặt khác, nếu bạn thích AirPlay, hãy tìm nút AirPlay ở cuối màn hình trình phát âm thanh hoặc trên màn hình Cài đặt âm thanh, mà bạn có thể truy cập bằng cách nhấn nút âm lượng ở cuối màn hình. Nhấn nhanh vào đó cho phép bạn chọn thiết bị có sẵn để phát trực tuyến nội dung âm thanh. Ứng dụng thậm chí hỗ trợ công nghệ AirPlay2, cho phép bạn chia sẻ nội dung âm thanh trên nhiều thiết bị AirPlay cùng lúc.
 
-## Bộ chỉnh âm
+## Bộ cân bằng âm thanh
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Bộ chỉnh âm 10 dải" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Bộ cân bằng 10 dải" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic được tích hợp bộ chỉnh âm 10 dải, hoàn chỉnh với các cài đặt trước theo phong cách iPod, bộ khuếch đại trước và cài đặt bộ chỉnh âm thủ công. Để kích hoạt bộ chỉnh âm, chỉ cần nhấn nút «Bộ chỉnh âm» trên thanh công cụ phía dưới và bật công tắc ở góc trên bên phải. Bạn có thể chọn từ nhiều cài đặt trước bộ chỉnh âm được xác định trước như «Acoustic», «Bass Booster», «Classical» và nhiều hơn nữa. Nếu bạn là người yêu âm thanh, bạn sẽ đánh giá cao khả năng tinh chỉnh từng dải tần số bằng thanh trượt. Hãy thoải mái tạo và lưu các cài đặt trước bộ chỉnh âm của riêng bạn. Nếu một bài không đủ to, bạn cũng có thể điều chỉnh độ khuếch đại preamplifier. Chúng tôi có hướng dẫn chi tiết hơn về cách sử dụng bộ chỉnh âm [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic được tích hợp bộ cân bằng 10 dải, hoàn chỉnh với các cài đặt sẵn theo phong cách iPod, bộ tiền khuếch đại và cài đặt bộ cân bằng thủ công. Để kích hoạt bộ cân bằng, chỉ cần nhấn nút «Bộ cân bằng âm thanh» trên thanh công cụ phía dưới và bật công tắc ở góc trên bên phải. Bạn có thể chọn từ nhiều cài đặt trước bộ cân bằng được xác định trước như «Acoustic», «Bass Booster», «Classical» và nhiều hơn nữa. Nếu bạn là người yêu âm thanh, bạn sẽ đánh giá cao khả năng tinh chỉnh từng dải tần số bằng thanh trượt. Hãy thoải mái tạo và lưu các cài đặt trước bộ cân bằng của riêng bạn. Nếu một bài không đủ to, bạn cũng có thể điều chỉnh độ khuếch đại preamplifier. Chúng tôi có hướng dẫn chi tiết hơn về cách sử dụng bộ cân bằng [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Thanh công cụ chế độ trình phát
 
@@ -77,7 +77,7 @@ Evermusic được tích hợp bộ chỉnh âm 10 dải, hoàn chỉnh với c�
 Đối với một số kiểu màn hình trình phát, bạn sẽ thấy thanh công cụ chế độ trình phát ở đầu màn hình trình phát, ngay bên dưới thanh điều hướng. Thanh công cụ tiện dụng này chứa ba nút.
 
 - «Tìm kiếm» — lý tưởng để nhanh chóng tìm một bài cụ thể trong hàng đợi trình phát.
-- «Điều chỉnh tốc độ phát lại» — điều chỉnh tốc độ phát lại từ 0,02x đến 3,00x. Hoàn hảo cho những ai thích sách nói và bài giảng. Để trở về cài đặt tốc độ mặc định, chỉ cần nhấn tốc độ «Bình thường».
+- «Điều chỉnh tốc độ phát lại» — điều chỉnh tốc độ phát lại từ 0,02x đến 3,00x. Hoàn hảo cho những ai thích sách nói và bài giảng. Để trở về cài đặt tốc độ mặc định, chỉ cần nhấn «Tốc độ bình thường».
 
 ## Dấu trang âm thanh
 
@@ -106,8 +106,8 @@ Evermusic được tích hợp bộ chỉnh âm 10 dải, hoàn chỉnh với c�
 1. Mở **Cài đặt**.
 2. Chuyển đến **Trình phát âm thanh**.
 3. Chọn **Cá nhân hóa**.
-4. Nhấn **Nút trên màn hình chính**.
-5. Bật **Nhận xét**.
+4. Nhấn **Hành động trên màn hình chính**.
+5. Bật **Lời bài hát**.
 
 Chúng tôi có hướng dẫn đầy đủ về cách xem lời bài hát [tại đây](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -121,16 +121,16 @@ Mỗi bài trong hàng đợi trình phát âm thanh của bạn có menu với 
 
 - **Phát tiếp theo**: thêm bài vào đầu hàng đợi trình phát.
 - **Thêm vào danh sách phát**: thêm bài vào danh sách phát, với tùy chọn tạo danh sách phát mới.
-- **Thêm vào yêu thích**: đánh dấu bài là yêu thích để truy cập nhanh.
-- **Tải xuống**: lưu bài vào tệp cục bộ, xuất hiện trong tab «Tệp cục bộ» và phần «Nhạc ngoại tuyến».
+- **Thêm vào danh sách yêu thích**: đánh dấu bài là yêu thích để truy cập nhanh.
+- **Tải xuống**: lưu bài vào tệp cục bộ, xuất hiện trong tab «Tệp cục bộ» và phần «Tệp cục bộ» của thư viện.
 - **Chỉnh sửa thẻ âm thanh**: mở trình chỉnh sửa thẻ âm thanh tích hợp để sửa siêu dữ liệu bị thiếu, sửa đổi bài hát trên bộ lưu trữ của bạn.
 - **Hiển thị trong thư mục**: hiển thị thư mục lưu trữ tệp âm thanh.
 - **Hiển thị trong Finder**: đối với các tệp được nhập từ Mac, hành động này hiển thị thư mục chứa tệp âm thanh trên Mac của bạn.
 - **Mở trong**: xuất tệp âm thanh sang ứng dụng khác.
 - **Xóa khỏi hàng đợi**: xóa bài đã chọn khỏi hàng đợi trình phát âm thanh.
-- **Xóa khỏi dịch vụ đám mây**: xóa bài khỏi cả thư viện nhạc và bộ lưu trữ đám mây (xin lưu ý rằng hành động này không thể hoàn tác).
+- **Xóa khỏi bộ nhớ đám mây**: xóa bài khỏi cả thư viện nhạc và bộ lưu trữ đám mây (xin lưu ý rằng hành động này không thể hoàn tác).
 - **Xóa khỏi tệp cục bộ**: xóa bài khỏi cả thư viện nhạc và bộ lưu trữ cục bộ (xin lưu ý rằng hành động này không thể hoàn tác).
-- **Xóa khỏi thư viện nhạc**: xóa bài khỏi thư viện nhạc của bạn, trong khi vẫn giữ tệp trong bộ lưu trữ.
+- **Xóa khỏi thư viện**: xóa bài khỏi thư viện nhạc của bạn, trong khi vẫn giữ tệp trong bộ lưu trữ.
 
 ## Các hành động bổ sung của trình phát
 
@@ -139,11 +139,11 @@ Nhấn nút hành động thêm «...» ở bên trái tiêu đề bài đang ph
 - **Tiếp tục phát lại**: tiếp tục từ nơi bạn đã dừng, bao gồm hàng đợi và vị trí phương tiện. Điều này đặc biệt hữu ích cho sách nói và có thể được kích hoạt trong cài đặt ứng dụng.
 - **Tìm kiếm**: nhanh chóng tìm một bài cụ thể trong hàng đợi trình phát âm thanh.
 - **Dấu trang**: xem danh sách các dấu trang âm thanh bạn đã tạo.
-- **Nhận xét**: xem nhận xét về bài hát và lời bài hát nhúng, cũng như các tệp LRC.
+- **Lời bài hát**: xem nhận xét về bài hát và lời bài hát nhúng, cũng như các tệp LRC.
 - **Tốc độ**: điều chỉnh tốc độ phát lại theo ý thích.
 - **Gần đây**: truy cập danh sách các bài hát đã phát gần đây.
 - **Yêu thích**: xem bộ sưu tập các bài hát yêu thích của bạn.
-- **Bộ chỉnh âm**: kích hoạt bộ chỉnh âm.
+- **Bộ cân bằng âm thanh**: kích hoạt bộ cân bằng âm thanh.
 - **Bộ hẹn giờ ngủ**: đặt hẹn giờ để dừng phát lại sau một khoảng thời gian nhất định. Tuyệt vời cho những lúc bạn muốn ngủ thiếp đi với âm nhạc.
 - **Lưu hàng đợi vào danh sách phát**: cho phép bạn lưu hàng đợi trình phát âm thanh hiện tại vào danh sách phát.
 - **Xóa hàng đợi**: xóa hàng đợi trình phát và dừng phát lại.
@@ -189,28 +189,28 @@ Chứa các cài đặt chung về hàng đợi phát lại, đầu ra âm thanh
 **Các tùy chọn có sẵn:**
 
 - **Chế độ lặp lại**: thay đổi chế độ lặp lại để chỉ định hành vi trình phát âm thanh khi bài hát kết thúc phát lại. Bạn có một số tùy chọn:
-  - «Lặp tất cả» — để lặp tất cả các bài trong hàng đợi trình phát.
-  - «Lặp một» — để lặp lại chỉ bài hiện tại.
-  - «Dừng lặp» — để tạm dừng phát lại khi bài hiện tại kết thúc.
-  - «Không lặp» — để phát lại hàng đợi mà không lặp.
+  - «Lặp lại: Tất cả» — để lặp tất cả các bài trong hàng đợi trình phát.
+  - «Lặp lại: Một» — để lặp lại chỉ bài hiện tại.
+  - «Lặp lại: Dừng» — để tạm dừng phát lại khi bài hiện tại kết thúc.
+  - «Lặp lại: Đã vô hiệu hóa» — để phát lại hàng đợi mà không lặp.
 
-- **Chế độ phát ngẫu nhiên**: thay đổi thứ tự bài ngẫu nhiên. Hành động này thay đổi thứ tự bài trong hàng đợi và các bài được phát lần lượt theo thứ tự mới. Các giá trị có sẵn: «Tắt phát ngẫu nhiên», «Bật phát ngẫu nhiên».
+- **Chế độ phát ngẫu nhiên**: thay đổi thứ tự bài ngẫu nhiên. Hành động này thay đổi thứ tự bài trong hàng đợi và các bài được phát lần lượt theo thứ tự mới. Các giá trị có sẵn: «Xáo trộn: Đã vô hiệu hóa», «Xáo trộn: Đã kích hoạt».
 
-- **Bộ xử lý âm thanh**: Các giá trị có thể: AVFoundation và CoreAudio. Theo mặc định, bộ xử lý âm thanh AVFoundation được sử dụng. Tuy nhiên, do một vấn đề đã biết với bộ xử lý âm thanh AVFoundation trong các phiên bản iOS 17.0 đến 17.6, tính năng phát lại chuyển tiếp và bộ chỉnh âm không thể sử dụng đồng thời. Để tận hưởng cả phát lại chuyển tiếp và bộ chỉnh âm trên iOS 17.0-17.6, hãy chuyển sang bộ xử lý âm thanh CoreAudio.
+- **Bộ máy phát lại**: Các giá trị có thể: Tiêu chuẩn (AVFoundation) và Hiệu ứng âm thanh (CoreAudio). Theo mặc định, bộ máy phát lại Tiêu chuẩn được sử dụng. Phát chồng mờ dần, âm thanh không gian và thuật toán điều chỉnh cao độ chỉ hoạt động với Tiêu chuẩn; phát liên tục không ngắt quãng, hiệu ứng âm thanh, hiệu chỉnh cao độ, tần số mẫu đầu ra âm thanh và số kênh đầu ra âm thanh chỉ hoạt động với Hiệu ứng âm thanh. Khi bạn bật phát chồng mờ dần hoặc phát liên tục không ngắt quãng, ứng dụng sẽ chuyển sang bộ máy hỗ trợ tính năng đó. Bộ cân bằng âm thanh hoạt động với cả hai bộ máy, nhưng trên iPhone và iPad chạy iOS 17.0-17.6, nó không thể được sử dụng cùng với phát chồng mờ dần do một lỗi đã biết của iOS.
 
-- **Tần số lấy mẫu đầu ra âm thanh**: cho phép bạn đặt tần số lấy mẫu đầu ra âm thanh từ 8KHz đến 384KHz. Tính năng này có sẵn nếu bộ xử lý âm thanh CoreAudio được chọn.
+- **Tần số mẫu đầu ra âm thanh**: cho phép bạn đặt tần số mẫu đầu ra âm thanh từ 8KHz đến 384KHz. Tính năng này có sẵn nếu bộ máy phát lại Hiệu ứng âm thanh được chọn.
 
-- **Số kênh đầu ra âm thanh**: cho phép bạn đặt số kênh đầu ra âm thanh. Các giá trị có thể là MONO và STEREO. Tính năng này có sẵn nếu bộ xử lý âm thanh CoreAudio được chọn.
+- **Số kênh đầu ra âm thanh**: cho phép bạn đặt số kênh đầu ra âm thanh. Các giá trị có thể là MONO và STEREO. Tính năng này có sẵn nếu bộ máy phát lại Hiệu ứng âm thanh được chọn.
 
-- **Thuật toán cao độ âm thanh**: cho phép bạn đặt thuật toán cao độ âm thanh sẽ được áp dụng để hiệu chỉnh cao độ. Các giá trị có sẵn là «Miền thời gian», «Phổ» và «Varispeed». Hữu ích nếu bạn cần tăng tốc độ phát lại.
+- **Thuật toán điều chỉnh cao độ**: cho phép bạn đặt thuật toán cao độ âm thanh sẽ được áp dụng để hiệu chỉnh cao độ. Các giá trị có sẵn là «Miền thời gian», «Phổ» và «Varispeed». Hữu ích nếu bạn cần tăng tốc độ phát lại.
 
-- **Âm thanh không gian**: âm thanh không gian sử dụng các phương pháp tâm lý âm học để tạo ra trải nghiệm âm thanh sống động hơn. Các giá trị có thể: Đã tắt kích hoạt, Mono và Stereo, Đa kênh, Mono Stereo Đa kênh.
+- **Âm thanh không gian**: âm thanh không gian sử dụng các phương pháp tâm lý âm học để tạo ra trải nghiệm âm thanh sống động hơn. Các giá trị có thể: Đã vô hiệu hóa, Mono và Stereo, Đa kênh, Mono, stereo và đa kênh.
 
 - **Chế độ đầu ra âm thanh**: (chỉ có trên iOS) cho phép bạn đặt chế độ hỗn hợp đầu ra âm thanh để âm thanh từ ứng dụng này hòa trộn với các ứng dụng khác. [Hướng dẫn có sẵn tại đây].
 
 - **Lưu vị trí phát lại**: đảm bảo ứng dụng lưu và khôi phục vị trí phát lại cho các bài trong thư viện nhạc của bạn.
 
-- **Lưu trạng thái trình phát âm thanh**: lưu trạng thái trình phát âm thanh của bạn trước khi đóng ứng dụng.
+- **Lưu hàng đợi phát lại**: lưu hàng đợi phát lại của bạn trước khi đóng ứng dụng.
 
 Sau khi bật cả hai tính năng này, hãy mở bất kỳ thư mục, album, nghệ sĩ hoặc thể loại nào trong Evermusic. Bạn sẽ thấy nút «Tiếp tục phát lại» ở đầu màn hình. Nhấn để tiếp tục.
 
@@ -230,11 +230,11 @@ Cho phép bạn tùy chỉnh giao diện của màn hình trình phát âm thanh
 - **Loại mạng**: chọn giữa Wi-Fi hoặc Wi-Fi và Dữ liệu di động.
 - **Thời gian tải trước**: đặt khoảng thời gian đệm.
 - **Sử dụng URL trực tiếp**: bật phát trực tuyến trực tiếp nếu được hỗ trợ.
-- **Tối ưu hóa tải bài**: cải thiện độ ổn định cho bộ xử lý âm thanh AVFoundation.
+- **Tối ưu hóa tải tệp**: cải thiện độ ổn định cho bộ máy phát lại Tiêu chuẩn.
 
-### Bộ chỉnh âm
+### Bộ cân bằng âm thanh
 
-Thay đổi cấu hình và cài đặt trước cho bộ chỉnh âm. Bạn có thể đọc thêm [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Thay đổi cấu hình và cài đặt trước cho bộ cân bằng. Bạn có thể đọc thêm [tại đây](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Tốc độ phát lại
 
@@ -242,11 +242,11 @@ Cho phép bạn điều chỉnh tốc độ phát lại của trình phát âm t
 
 ### Phát lại chuyển tiếp
 
-Phát lại chuyển tiếp cho phép các bài hát chuyển đổi mượt mà trong một hỗn hợp liên tục. Bài tiếp theo bắt đầu phát vài giây trước khi bài hiện tại kết thúc. Xin lưu ý rằng phát lại chuyển tiếp không có sẵn cho AirPlay và Google Chromecast. Trên màn hình này, bạn có thể chọn thời lượng khi bài hiện tại và bài tiếp theo đang phát đồng thời. Nếu bạn gặp sự cố với phát lại chuyển tiếp và bộ chỉnh âm đồng thời, hãy xem xét thay đổi bộ xử lý âm thanh như mô tả ở trên.
+Phát lại chuyển tiếp cho phép các bài hát chuyển đổi mượt mà trong một hỗn hợp liên tục. Bài tiếp theo bắt đầu phát vài giây trước khi bài hiện tại kết thúc. Xin lưu ý rằng phát lại chuyển tiếp không có sẵn cho AirPlay và Google Chromecast. Trên màn hình này, bạn có thể chọn thời lượng khi bài hiện tại và bài tiếp theo đang phát đồng thời. Phát chồng mờ dần chỉ hoạt động với bộ máy phát lại Tiêu chuẩn, và trên iOS 17.0-17.6 nó không thể được sử dụng cùng với bộ cân bằng âm thanh.
 
 ### Phát lại liền mạch
 
-Phát lại liền mạch đảm bảo các bài hát phát mà không có bất kỳ gián đoạn hoặc im lặng nào ở giữa. Hoàn hảo cho các thể loại như nhạc cổ điển, bản thu âm trực tiếp và album khái niệm. Nếu bạn gặp sự cố với phát lại liền mạch, hãy xem xét thay đổi bộ xử lý âm thanh như mô tả ở trên.
+Phát lại liền mạch đảm bảo các bài hát phát mà không có bất kỳ gián đoạn hoặc im lặng nào ở giữa. Hoàn hảo cho các thể loại như nhạc cổ điển, bản thu âm trực tiếp và album khái niệm. Phát liên tục không ngắt quãng chỉ hoạt động với bộ máy phát lại Hiệu ứng âm thanh; bật tính năng này sẽ chuyển bộ máy sang Hiệu ứng âm thanh và tắt phát chồng mờ dần.
 
 ### Bộ nhớ đệm phát lại
 

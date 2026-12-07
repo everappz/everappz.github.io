@@ -23,10 +23,10 @@ Ekran jest podzielony na wyraźnie oznaczone sekcje, dzięki czemu obsługuje za
 ## Połącz z pamięcią w chmurze
 
 - Otwórz kartę Połączenia.
-- Wybierz Połącz z pamięcią w chmurze z menu.
+- Wybierz Połącz pamięć w chmurze z menu.
 - Wybierz usługę pamięci w chmurze z listy.
 - Zaloguj się na oficjalnej stronie autoryzacji dostawcy (Evermusic nigdy nie widzi Twojego hasła).
-- Dotknij Zrobione.
+- Dotknij Gotowe.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Wybór dostawcy pamięci w chmurze" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -79,11 +79,11 @@ Możesz również połączyć swój komputer, osobisty NAS lub inne urządzenia 
 
 ## Połącz z komputerem przez SMB
 
-- Dotknij „Połącz z pamięcią w chmurze" → SMB.
+- Dotknij „Połącz pamięć w chmurze" → SMB.
 - Wpisz adres IP komputera i nazwę folderu udostępnionego w polu URL, używając formatu smb://adres-ip-komputera/nazwa-folderu-udostępnionego
 - Wybierz wersję protokołu: Auto, SMB1, SMB2
 - Wpisz login i hasło (jeśli wymagane)
-- Dotknij „Zrobione".
+- Dotknij „Gotowe".
 
 Jeśli połączenie się powiedzie, zobaczysz połączone zasoby w sekcji „Pamięć w chmurze".  
 Pełny samouczek dotyczący łączenia komputera Mac lub PC przez SMB jest dostępny [tutaj](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -167,7 +167,7 @@ Szczegółowe instrukcje dotyczące korzystania z iTunes File Sharing są dostę
 
 ## Podłącz pendrive USB
 
-Jeśli masz kartę SD, możesz ją podłączyć za pomocą czytnika kart Lightning. Aplikacja obsługuje aktualnie certyfikowane przez Apple czytniki kart oraz iXpand Flash Drives. Jeśli masz iXpand Flash Drive — włóż go do portu Lightning i otwórz aplikację. Zobaczysz komunikat 'Podłączono urządzenie zewnętrzne' i informacje o urządzeniu. Wystarczy dotknąć ikony pendrive'a, aby uzyskać dostęp do folderu muzyki, i dotknąć dowolnego pliku audio, aby rozpocząć odtwarzanie. Mamy szczegółowe instrukcje dotyczące podłączania pendrive'a USB do iPhone i słuchania muzyki lub zarządzania plikami na nim, dostępne [tutaj](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Jeśli masz kartę SD, możesz ją podłączyć za pomocą czytnika kart Lightning. Aplikacja obsługuje aktualnie certyfikowane przez Apple czytniki kart oraz iXpand Flash Drives. Jeśli masz iXpand Flash Drive — włóż go do portu Lightning i otwórz aplikację. Zobaczysz komunikat 'Urządzenie połączone' i informacje o urządzeniu. Wystarczy dotknąć ikony pendrive'a, aby uzyskać dostęp do folderu muzyki, i dotknąć dowolnego pliku audio, aby rozpocząć odtwarzanie. Mamy szczegółowe instrukcje dotyczące podłączania pendrive'a USB do iPhone i słuchania muzyki lub zarządzania plikami na nim, dostępne [tutaj](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Menedżer plików
 
@@ -180,7 +180,7 @@ Górny pasek narzędzi, wygodnie umieszczony pod paskiem nawigacyjnym, oferuje k
 - **Szukaj**: ta opcja umożliwia szybkie wyszukiwanie w bieżącym katalogu, co ułatwia lokalizowanie określonych plików lub folderów.
 - **Kontynuuj odtwarzanie**: jeśli jest włączone w ustawieniach aplikacji, ta funkcja przywraca kolejkę odtwarzacza audio i ostatnią pozycję mediów dla bieżącego folderu. To wygodny sposób na powrót do miejsca, w którym skończyłeś słuchać.
 - **Odtwórz wszystko**: wybranie tej akcji spowoduje, że aplikacja przeskanuje bieżący folder i jego podfoldery, dodając wszystkie znalezione pliki audio do nowej kolejki odtwarzacza. Jest to przydatne, gdy chcesz odtwarzać całą muzykę w określonym katalogu.
-- **Odtwórz losowo**: podobnie jak „Odtwórz wszystko", ta akcja skanuje bieżący folder i jego podfoldery, ale miesza pliki przed dodaniem ich do kolejki odtwarzacza audio. To świetny sposób na słuchanie muzyki w losowej kolejności.
+- **Odtwarzaj wszystko losowo**: podobnie jak „Odtwórz wszystko", ta akcja skanuje bieżący folder i jego podfoldery, ale miesza pliki przed dodaniem ich do kolejki odtwarzacza audio. To świetny sposób na słuchanie muzyki w losowej kolejności.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Górny pasek narzędzi wewnątrz folderu w chmurze" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -191,9 +191,9 @@ Górny pasek narzędzi, wygodnie umieszczony pod paskiem nawigacyjnym, oferuje k
 Po otwarciu folderu w aplikacji znajdziesz przydatny zestaw akcji dostępnych po dotknięciu przycisku „..." w prawym górnym rogu ekranu.  
 Oto opis tych akcji:
 
-- **Wybrać**: aktywuj tryb wyboru pliku. Ten tryb umożliwia wybór jednego lub więcej plików w folderze, co ułatwia wykonywanie akcji na wybranych elementach.
+- **Wybierz**: aktywuj tryb wyboru pliku. Ten tryb umożliwia wybór jednego lub więcej plików w folderze, co ułatwia wykonywanie akcji na wybranych elementach.
 - **Nowy folder**: utwórz nowy folder w bieżącym folderze. Ta funkcja pozwala organizować pliki i utrzymywać bibliotekę w dobrej strukturze.
-- **Włączyć tryb offline**: włącz tryb offline dla bieżącego folderu. Tryb offline wykracza poza zwykłe pobieranie — aktywnie monitoruje folder pod kątem zmian. Jeśli dodasz nowe pliki do folderu online, aplikacja automatycznie pobierze te pliki na Twoje urządzenie. Dzięki temu lokalna biblioteka jest zawsze aktualna ze zmianami na serwerze.
+- **Włącz tryb offline**: włącz tryb offline dla bieżącego folderu. Tryb offline wykracza poza zwykłe pobieranie — aktywnie monitoruje folder pod kątem zmian. Jeśli dodasz nowe pliki do folderu online, aplikacja automatycznie pobierze te pliki na Twoje urządzenie. Dzięki temu lokalna biblioteka jest zawsze aktualna ze zmianami na serwerze.
 - **Prześlij pliki**: prześlij pliki z urządzenia do folderu online. Ta akcja pozwala przenosić pliki do chmury lub serwera, czyniąc je dostępnymi z dowolnego miejsca.
 - **Szukaj**: wyszukaj określone pliki w bieżącym folderze. Jest to szczególnie przydatne do szybkiego lokalizowania określonych elementów w dużej kolekcji.
 - **Sortuj**: sortuj pliki w folderze według kryteriów takich jak nazwa, rozmiar lub data edycji. Domyślny tryb sortowania zazwyczaj odzwierciedla kolejność sortowania na serwerze, ale możesz ją zmienić według własnych preferencji.
@@ -207,7 +207,7 @@ Oto opis tych akcji:
 
 Gdy potrzebujesz zarządzać wieloma plikami w pamięci w chmurze w Evermusic, możesz skorzystać z trybu wyboru, aby usprawnić swoje działania. Wykonaj następujące kroki, aby efektywnie zarządzać plikami:
 
-- **Aktywuj tryb wyboru**: otwórz aplikację na urządzeniu i przejdź do sekcji zawierającej pamięć w chmurze. Znajdź przycisk „..." (wielokropek) w prawym górnym rogu. Dotknij go i wybierz element menu „Wybrać", aby aktywować tryb wyboru.
+- **Aktywuj tryb wyboru**: otwórz aplikację na urządzeniu i przejdź do sekcji zawierającej pamięć w chmurze. Znajdź przycisk „..." (wielokropek) w prawym górnym rogu. Dotknij go i wybierz element menu „Wybierz", aby aktywować tryb wyboru.
 - **Wybierz pliki**: zauważysz pola wyboru pojawiające się obok każdego pliku lub folderu na liście. Wybierz jeden lub wiele plików albo folderów, dotykając pól wyboru obok nich.
 - **Wykonuj różne akcje**: po wybraniu plików lub folderów, którymi chcesz zarządzać, uzyskasz dostęp do kilku akcji dostosowanych do Twoich potrzeb.
 
@@ -220,11 +220,11 @@ Gdy potrzebujesz zarządzać wieloma plikami w pamięci w chmurze w Evermusic, m
 Obok tytułu pliku zauważysz symbol wielokropka „..." (trzy kropki) — to menu akcji.  
 Dotknij go, aby wyświetlić listę dostępnych akcji:
 
-- **Odtwórz następnie**: wybierz tę akcję, aby wstawić wybrany plik na górę kolejki odtwarzacza, zapewniając jego odtworzenie natychmiast po bieżącym elemencie.
+- **Odtwórz jako następny**: wybierz tę akcję, aby wstawić wybrany plik na górę kolejki odtwarzacza, zapewniając jego odtworzenie natychmiast po bieżącym elemencie.
 - **Odtwórz później**: wybranie tej opcji dodaje plik na dół kolejki odtwarzacza, zapewniając jego odtworzenie po istniejącej kolejce.
 - **Dodaj do biblioteki muzyki**: ta akcja pozwala włączyć plik do biblioteki muzyki, czyniąc go łatwo dostępnym i starannie zorganizowanym według artysty, albumu, gatunku lub kompozytora.
 - **Dodaj do listy odtwarzania**: użyj tej akcji, aby dodać plik do istniejącej listy odtwarzania lub utworzyć nową.
-- **Edytować tagi audio**: wybranie tej opcji umożliwia dostęp do wbudowanego edytora tagów Evermusic, pozwalając modyfikować tagi audio wybranego pliku. Plik zostanie tymczasowo pobrany do tymczasowego katalogu, a następnie przesłany z powrotem do pamięci po potwierdzeniu zmian.
+- **Edytuj tagi audio**: wybranie tej opcji umożliwia dostęp do wbudowanego edytora tagów Evermusic, pozwalając modyfikować tagi audio wybranego pliku. Plik zostanie tymczasowo pobrany do tymczasowego katalogu, a następnie przesłany z powrotem do pamięci po potwierdzeniu zmian.
 - **Dodaj do ulubionych**: ta akcja dodaje plik do listy ulubionych plików, zapewniając szybki i wygodny dostęp.
 - **Pobierz**: wybierz tę akcję, aby pobrać plik lub folder na urządzenie, czyniąc go dostępnym do użytku offline.
 - **Zmień nazwę**: ta opcja umożliwia zmianę nazwy pliku bezpośrednio na zdalnym magazynie, co pozwala na niestandardowe nazewnictwo plików.
@@ -243,12 +243,12 @@ Jeśli lista akcji przekracza dostępne miejsce na ekranie, po prostu przewiń w
 Dla każdego folderu w pamięci w chmurze dostępnych jest wiele akcji. Aby uzyskać do nich dostęp, dotknij ikony wielokropka „..." znajdującej się obok tytułu folderu. Jeśli nie widzisz wszystkich akcji, przewiń w dół, aby wyświetlić więcej opcji. Oto dostępne akcje:
 
 - **Odtwórz wszystko**: zastąp bieżącą kolejkę odtwarzacza wszystkimi elementami z wybranego folderu.
-- **Odtwórz następnie**: dodaj cały folder na górę kolejki odtwarzacza, tuż po bieżącym elemencie.
+- **Odtwórz jako następny**: dodaj cały folder na górę kolejki odtwarzacza, tuż po bieżącym elemencie.
 - **Odtwórz później**: dołącz zawartość folderu na dół kolejki odtwarzacza.
 - **Dodaj do biblioteki muzyki**: ta akcja płynnie włącza zawartość folderu do biblioteki muzyki, czyniąc ją łatwo dostępną i starannie zorganizowaną według artysty, albumu, gatunku lub kompozytora.
-- **Dodaj do listy odtwarzania**: możesz umieścić cały folder na liście odtwarzania. Masz też opcję utworzenia nowej listy odtwarzania, a nazwa folderu zostanie automatycznie przypisana.
+- **Dodaj do playlisty**: możesz umieścić cały folder na liście odtwarzania. Masz też opcję utworzenia nowej listy odtwarzania, a nazwa folderu zostanie automatycznie przypisana.
 - **Dodaj do ulubionych**: użyj tej akcji, aby dodać folder do listy ulubionych plików, zapewniając szybki i wygodny dostęp.
-- **Włączyć tryb offline**: włączając tryb offline dla wybranego folderu, aplikacja wykracza poza zwykłe pobieranie. Stale skanuje w poszukiwaniu zmian, a jeśli do folderu online zostaną dodane nowe pliki, zostaną one automatycznie pobrane do aplikacji.
+- **Włącz tryb offline**: włączając tryb offline dla wybranego folderu, aplikacja wykracza poza zwykłe pobieranie. Stale skanuje w poszukiwaniu zmian, a jeśli do folderu online zostaną dodane nowe pliki, zostaną one automatycznie pobrane do aplikacji.
 - **Pobierz**: pobierz całą zawartość folderu na urządzenie, aby uzyskać dostęp offline.
 - **Zmień nazwę**: zmień nazwę folderu bezpośrednio na zdalnym magazynie.
 - **Przenieś**: przenieś folder do innej lokalizacji w pamięci w chmurze.
@@ -258,7 +258,7 @@ Dla każdego folderu w pamięci w chmurze dostępnych jest wiele akcji. Aby uzys
 ## Szybki dostęp
 
 Sekcja Szybki Dostęp znajduje się u góry ekranu. Zapewnia szybki dostęp do ulubionych i ostatnio otwartych plików z połączonych usług w chmurze.
-Gdy otwierasz plik lub folder z chmury, jest on dodawany do listy „Ostatnio otwarte". Aby wyczyścić tę listę, otwórz „Ostatnie", dotknij przycisku „Więcej Akcji" i wybierz „Usuń listę". Możesz również oznaczać głęboko zagnieżdżone foldery jako Ulubione, aby uzyskiwać do nich szybki dostęp bez przeszukiwania struktury katalogów.
+Gdy otwierasz plik lub folder z chmury, jest on dodawany do listy „Ostatnie". Aby wyczyścić tę listę, otwórz „Ostatnie", dotknij przycisku „Więcej Akcji" i wybierz „Usuń listę". Możesz również oznaczać głęboko zagnieżdżone foldery jako Ulubione, aby uzyskiwać do nich szybki dostęp bez przeszukiwania struktury katalogów.
 
 ## Inne usługi
 

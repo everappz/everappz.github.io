@@ -35,7 +35,7 @@ Prejdite do **Nastavenia**, potom **Zdieľanie**, potom **Pripojenia** a zapnite
 
 ### Krok 3: Spustite zdieľanie a poznačte si adresu
 
-Vráťte sa na kartu **Zdieľanie** a ťuknite na **Štart**. Sekcia **How to Connect** teraz zobrazuje adresu SMB. Vyzerá takto:
+Vráťte sa na kartu **Zdieľanie** a ťuknite na **Spustiť**. Sekcia **Ako sa pripojiť** teraz zobrazuje adresu SMB. Vyzerá takto:
 
 ```
 smb://192.168.1.20:4455/Share

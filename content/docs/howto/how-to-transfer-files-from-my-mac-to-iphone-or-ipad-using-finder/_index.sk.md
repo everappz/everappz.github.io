@@ -87,7 +87,7 @@ Tu je podrobný návod na používanie zdieľania súborov iTunes.
 ![iTunes File Sharing Copy Files To Computer](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_18c02708dcc542489c2ec68842bc925b~mv2.png)
 
 ## Otváranie zdieľaných súborov  
-Na prehrávanie súborov skopírovaných z počítača na zariadenie iOS otvorte aplikáciu určenú na zdieľanie súborov (napr. Evermusic alebo Flacbox) a ťuknite na kartu „Lokálne súbory" a vyberte priečinok „Dokumenty". Zobrazí sa zoznam dostupných súborov, ktoré môžete prehrať.
+Na prehrávanie súborov skopírovaných z počítača na zariadenie iOS otvorte aplikáciu určenú na zdieľanie súborov (napr. Evermusic alebo Flacbox) a ťuknite na kartu „Miestne súbory" a vyberte priečinok „Dokumenty". Zobrazí sa zoznam dostupných súborov, ktoré môžete prehrať.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="Evermusic Files Section" width="400" >}}
 
@@ -105,10 +105,10 @@ Na prehrávanie súborov skopírovaných z počítača na zariadenie iOS otvorte
 ![Deleting Shared Files from Your iOS Device with iTunes](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_1c6199eeac94435fa557b688c75c2fcd~mv2.png)
 
 ### Pomocou vstavaného správcu súborov  
-1. Otvorte sekciu „Lokálne súbory".
+1. Otvorte sekciu „Miestne súbory".
 2. Ťuknite na tlačidlo „Viac akcií" v pravom hornom rohu a z ponuky vyberte „Vybrať".
 3. Vyberte súbory, ktoré chcete vymazať.
-4. Ťuknite na akciu „Vymazať" (ak nie je viditeľná, ťuknite na ponuku „Viac akcií").
+4. Ťuknite na akciu „Odstrániť" (ak nie je viditeľná, ťuknite na ponuku „Viac akcií").
 5. Potvrďte vymazanie.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

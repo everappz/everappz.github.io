@@ -14,35 +14,35 @@ Tab **Perkongsian** ialah nadi Everdisk. Di sinilah anda mengubah iPhone atau iP
 
 Di tengah-tengah skrin Perkongsian terdapat sebuah butang bulat yang besar.
 
-- Ketik **Mula** untuk membawa semua pelayan yang anda dayakan dalam talian sekali gus. Butang akan memaparkan **Sedang bermula...**, kemudian **Henti** sebaik sahaja perkongsian aktif.
-- Ketik **Henti** untuk menyahaktifkan semuanya semula. Peranti yang bersambung akan diputuskan.
+- Ketik **Mula** untuk membawa semua pelayan yang anda dayakan dalam talian sekali gus. Butang akan memaparkan **Memulakan…**, kemudian **Berhenti** sebaik sahaja perkongsian aktif.
+- Ketik **Berhenti** untuk menyahaktifkan semuanya semula. Peranti yang bersambung akan diputuskan.
 
 Semasa perkongsian berjalan, fail, foto dan muzik pilihan anda tersedia untuk mana-mana peranti pada rangkaian yang sama yang menyambung menggunakan salah satu daripada lima kaedah di bawah.
 
-> Perkongsian hanya berjalan selagi aplikasi terbuka. Lihat **Kekalkan aplikasi terbuka** menjelang penghujung halaman ini untuk mengetahui sebabnya, dan cara memastikan pemindahan besar terus berjalan.
+> Perkongsian hanya berjalan selagi aplikasi terbuka. Lihat **Biarkan aplikasi terbuka** menjelang penghujung halaman ini untuk mengetahui sebabnya, dan cara memastikan pemindahan besar terus berjalan.
 
 ## Pilih apa yang hendak dikongsi
 
-Sebelum anda mula, ketik tajuk **Apa yang Hendak Dikongsi** untuk membuka tiga kumpulan. Anda boleh mengongsi apa-apa gabungan daripadanya, dan anda mesti memilih sekurang-kurangnya satu perkara sebelum perkongsian boleh dimulakan.
+Sebelum anda mula, ketik tajuk **Apa untuk Dikongsi** untuk membuka tiga kumpulan. Anda boleh mengongsi apa-apa gabungan daripadanya, dan anda mesti memilih sekurang-kurangnya satu perkara sebelum perkongsian boleh dimulakan.
 
 **Fail dan Folder**
 
 - Folder **Dokumen** milik aplikasi anda dikongsi secara lalai. Anda boleh berhenti mengongsinya jika lebih suka begitu.
 - Ketik **Tambah Folder** untuk mengongsi folder dari mana-mana lokasi pada peranti anda, atau **Tambah Fail** untuk mengongsi fail secara individu.
-- Setiap item yang dikongsi mempunyai butang **Maklumat** dan butang **Berhenti Kongsi**.
+- Setiap item yang dikongsi mempunyai butang **Maklumat** dan butang **Berhenti Berkongsi**.
 
 **Foto dan Video**
 
-- Hidupkan **Benarkan akses kepada seluruh Pustaka Foto** untuk mengongsi seluruh pustaka foto dan video anda, atau
+- Hidupkan **Benarkan akses ke semua Pustaka Foto** untuk mengongsi seluruh pustaka foto dan video anda, atau
 - Ketik **Tambah Foto** untuk memilih sendiri hanya foto dan video yang ingin anda kongsi.
 
 **Muzik**
 
-- Hidupkan **Benarkan akses kepada seluruh Pustaka Muzik** untuk mengongsi seluruh pustaka muzik anda, atau
+- Hidupkan **Benarkan akses ke semua Pustaka Muzik** untuk mengongsi seluruh pustaka muzik anda, atau
 - Ketik **Tambah Lagu** untuk mengongsi hanya lagu terpilih.
 - Lagu yang dilindungi (DRM) atau yang disimpan hanya dalam awan tidak boleh dikongsi.
 
-Jika anda cuba memulakan tanpa apa-apa dipilih, Everdisk akan menunjukkan nota **Tiada untuk Dikongsi**. Jika anda menukar apa yang dikongsi semasa perkongsian sedang berjalan, **Henti dan Mula semula** untuk melaksanakan perubahan itu.
+Jika anda cuba memulakan tanpa apa-apa dipilih, Everdisk akan menunjukkan nota **Tiada Apa untuk Dikongsi**. Jika anda menukar apa yang dikongsi semasa perkongsian sedang berjalan, **Berhenti dan Mula** semula untuk melaksanakan perubahan itu.
 
 ## Lima pelayan
 
@@ -67,7 +67,7 @@ Anda juga boleh membuka alamat itu sebagai **kod QR** supaya kamera peranti lain
 
 ## Siapa yang bersambung
 
-Bahagian **Siapa yang Bersambung** menyenaraikan peranti yang sedang bersambung dengan anda secara masa nyata. Ketik butang lebih tindakan di sebelah mana-mana peranti untuk **Sekat peranti ini** jika anda tidak mengenalinya. Peranti yang disekat diuruskan dalam [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access).
+Bahagian **Siapa Bersambung** menyenaraikan peranti yang sedang bersambung dengan anda secara masa nyata. Ketik butang lebih tindakan di sebelah mana-mana peranti untuk **Sekat peranti ini** jika anda tidak mengenalinya. Peranti yang disekat diuruskan dalam [Akses & Privasi](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Nama dan avatar peranti anda
 
@@ -92,7 +92,7 @@ Untuk pemindahan besar:
 - Pasang peranti anda ke sumber kuasa.
 - Tetapkan **Kunci Auto** kepada **Tidak Sekali** dalam aplikasi Tetapan iOS semasa anda memindahkan fail.
 
-Anda boleh menghidupkan **Beritahu sebelum memutuskan sambungan** (dalam Tetapan -> Perkongsian) supaya Everdisk mengingatkan anda untuk membuka semula aplikasi sebelum sistem menggantungkannya. Ketik butang maklumat pada sepanduk **Kekalkan aplikasi terbuka** untuk butiran lanjut.
+Anda boleh menghidupkan **Beritahu sebelum terputus** (dalam Tetapan -> Perkongsian) supaya Everdisk mengingatkan anda untuk membuka semula aplikasi sebelum sistem menggantungkannya. Ketik butang maklumat pada sepanduk **Biarkan aplikasi terbuka** untuk butiran lanjut.
 
 ## Langkah seterusnya
 

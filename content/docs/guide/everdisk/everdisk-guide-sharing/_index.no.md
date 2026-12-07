@@ -14,7 +14,7 @@ readingTime: 9
 
 Midt på Deling-skjermen finner du en stor, rund knapp.
 
-- Trykk **Start** for å sette alle de aktiverte serverne dine på nett samtidig. Knappen viser **Starter...**, og deretter **Stopp** når delingen er i gang.
+- Trykk **Start** for å sette alle de aktiverte serverne dine på nett samtidig. Knappen viser **Starter…**, og deretter **Stopp** når delingen er i gang.
 - Trykk **Stopp** for å ta alt av nett igjen. Tilkoblede enheter blir koblet fra.
 
 Mens deling er i gang, er de valgte filene, bildene og musikken din tilgjengelig for enhver enhet på samme nettverk som kobler til med en av de fem metodene nedenfor.
@@ -23,7 +23,7 @@ Mens deling er i gang, er de valgte filene, bildene og musikken din tilgjengelig
 
 ## Velg hva du vil dele
 
-Før du starter, trykk på overskriften **Hva som skal deles** for å åpne tre grupper. Du kan dele en hvilken som helst kombinasjon av dem, og du må velge minst én ting før delingen kan starte.
+Før du starter, trykk på overskriften **Hva du skal dele** for å åpne tre grupper. Du kan dele en hvilken som helst kombinasjon av dem, og du må velge minst én ting før delingen kan starte.
 
 **Filer og mapper**
 
@@ -33,12 +33,12 @@ Før du starter, trykk på overskriften **Hva som skal deles** for å åpne tre 
 
 **Bilder og videoer**
 
-- Slå på **Tillat tilgang til hele bildebiblioteket** for å dele hele foto- og videobiblioteket ditt, eller
+- Slå på **Gi tilgang til hele bildebiblioteket** for å dele hele foto- og videobiblioteket ditt, eller
 - Trykk **Legg til bilder** for å plukke ut kun de bildene og videoene du vil dele.
 
 **Musikk**
 
-- Slå på **Tillat tilgang til hele musikkbiblioteket** for å dele hele musikkbiblioteket ditt, eller
+- Slå på **Gi tilgang til hele musikkbiblioteket** for å dele hele musikkbiblioteket ditt, eller
 - Trykk **Legg til spor** for å dele bare utvalgte sanger.
 - Spor som er beskyttet (DRM) eller kun lagret i skyen kan ikke deles.
 
@@ -67,7 +67,7 @@ Du kan også åpne adressen som en **QR-kode**, slik at kameraet på en annen en
 
 ## Hvem er tilkoblet
 
-Seksjonen **Hvem er tilkoblet** viser i sanntid enhetene som er koblet til deg akkurat nå. Trykk på flere handlinger-knappen ved siden av en enhet for å **Blokkere denne enheten** hvis du ikke kjenner den igjen. Blokkerte enheter administreres i [Tilgang og personvern](/docs/guide/everdisk/everdisk-guide-access).
+Seksjonen **Hvem er tilkoblet** viser i sanntid enhetene som er koblet til deg akkurat nå. Trykk på flere handlinger-knappen ved siden av en enhet for å velge **Blokker denne enheten** hvis du ikke kjenner den igjen. Blokkerte enheter administreres i [Tilgang og personvern](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Enhetsnavnet og avataren din
 

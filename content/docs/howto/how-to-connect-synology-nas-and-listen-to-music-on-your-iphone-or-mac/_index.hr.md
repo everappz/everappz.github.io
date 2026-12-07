@@ -36,7 +36,7 @@ U ovom vodiču pokazat ćemo vam kako povezati Synology NAS s aplikacijom Evermu
 
 2. Ili koristite web preglednik za posjet [find.synology.com](http://find.synology.com).
 
-![Pronađi Synology](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_5bfb1db8e04d4eddb8ff5238f8b214da~mv2.png)
+![Pronađite Synology](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_5bfb1db8e04d4eddb8ff5238f8b214da~mv2.png)
 
 3. Zabilježite IP adresu vašeg Synology NAS-a (npr. 192.168.18.137).
 
@@ -68,11 +68,11 @@ Synology QuickConnect ID jedinstven je identifikator koji vam omogućuje daljins
 
 [Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) i [Flacbox](https://apps.apple.com/us/app/flacbox-hi-res-music-player/id1097564256) su aplikacije za reprodukciju glazbe dizajnirane za iOS i macOS uređaje, svaka nudeći jedinstvene značajke i mogućnosti za upravljanje i uživanje u vašoj glazbenoj biblioteci.
 
-1. Otvorite aplikaciju Evermusic ili Flacbox i idite na karticu **Povezivanja**.
+1. Otvorite aplikaciju Evermusic ili Flacbox i idite na karticu **Veze**.
 
-![Povezivanja](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
+![Veze](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Odaberite **Poveži oblak uslugu** i odaberite **Synology Drive**.
+2. Odaberite **Povezati pohranu u oblaku** i odaberite **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -109,7 +109,7 @@ Počevši od DSM 4.2, Synology je uveo **verifikaciju u 2 koraka** za poboljšan
 
 Imajte na umu da nakon isteka sesije, aplikacija će morati biti ručno reautorizirana. Za reautorizaciju:
 
-1. Idite na karticu **Povezivanja** u aplikaciji.
+1. Idite na karticu **Veze** u aplikaciji.
 2. Dodirnite gumb **Više radnji** pokraj naziva poslužitelja.
 3. Odaberite **Postavke** iz izbornika za unos novog koda za autentifikaciju i dovršetak procesa reautorizacije.
 
@@ -117,7 +117,7 @@ To osigurava da čak i ako pristupate NAS-u s nepouzdane mreže, vaši podaci os
 
 ## Korak 6: Pregledavanje i reprodukcija glazbe
 
-1. Nakon povezivanja, uređaj će se pojaviti na popisu **Povezani uređaji**.
+1. Nakon povezivanja, poslužitelj će se pojaviti u odjeljku **Pohrana u oblaku**.
 
 ![Povezani uređaji](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,9 +127,9 @@ To osigurava da čak i ako pristupate NAS-u s nepouzdane mreže, vaši podaci os
 
 ## Korak 7: Dodajte povezanu oblak mapu u glazbenu biblioteku
 
-1. Otvorite odjeljak **Glazbena biblioteka** u aplikaciji.
-2. Odaberite **Dodaj glazbu** i odaberite **Povezivanja**.
-3. Odaberite povezani NAS poslužitelj i odaberite mapu **Glazba**. Dodirnite **Završeno**.
+1. Otvorite odjeljak **Biblioteka** u aplikaciji.
+2. Dodirnite gumb **Više radnji**, odaberite **Dodati datoteke** i odaberite **Veze**.
+3. Odaberite povezani NAS poslužitelj i odaberite mapu **Glazba**. Dodirnite **Gotovo**.
 4. Aplikacija će skenirati glazbenu mapu i dodati podržane audio datoteke u glazbenu biblioteku. Metapodaci će biti učitani, a vaše će se pjesme grupirati po albumu, izvođaču i žanru.
 
 ## Zaključak

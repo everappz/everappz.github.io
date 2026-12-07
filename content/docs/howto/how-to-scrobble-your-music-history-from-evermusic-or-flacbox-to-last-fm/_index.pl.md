@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Jak włączyć Last.fm w Evermusic lub Flacbox
 
-1. **Uruchom** Evermusic lub Flacbox, otwórz sekcję **Połączenia** (na iPhone / iPad) lub sekcję **All connections** na Mac.
-2. **Przewiń** do sekcji **Other Services** i stuknij **Last.fm**.
-3. **Wpisz** swoją nazwę użytkownika i hasło **Last.fm**, a następnie stuknij **Połączyć**. Bądź spokojny, aplikacja nie przechowuje Twojej nazwy użytkownika ani hasła; bezpiecznie zapisuje token dostępu w pęku kluczy urządzenia. Token ten jest używany do aktualizacji historii odsłuchiwania za pośrednictwem oficjalnego API Last.fm przez bezpieczne połączenie.
+1. **Uruchom** Evermusic lub Flacbox i otwórz **Ustawienia**.
+2. **Przewiń** do sekcji **Preferencje aplikacji** i stuknij **Last.fm**.
+3. **Wpisz** swoją nazwę użytkownika i hasło **Last.fm**, a następnie stuknij **Połącz**. Bądź spokojny, aplikacja nie przechowuje Twojej nazwy użytkownika ani hasła; bezpiecznie zapisuje token dostępu w pęku kluczy urządzenia. Token ten jest używany do aktualizacji historii odsłuchiwania za pośrednictwem oficjalnego API Last.fm przez bezpieczne połączenie.
 
 ![Jak włączyć Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Co się dzieje po połączeniu
 
-- Po połączeniu aplikacja wyświetli **ostatnie 10 scrobblowanych utworów** z Twojego profilu Last.fm.
+- Po połączeniu ekran Last.fm pokazuje **Połączono jako** wraz z Twoją nazwą użytkownika Last.fm i wyjaśnia, kiedy utwór jest scrobblowany: po zakończeniu odtwarzania, jeśli ma co najmniej 30 sekund długości, ma tytuł oraz zawiera informacje o wykonawcy lub albumie. Pokazuje też przycisk **Rozłącz**.
 - Zacznij odtwarzać dowolny utwór, a aplikacja **automatycznie zaktualizuje Twoją historię odsłuchiwania** na Last.fm.
 - **Scrobblowanie offline**: Jeśli jesteś offline, aplikacja przechowuje historię odtwarzania lokalnie i przesyła ją do Last.fm, gdy wrócisz online.
 
 ## Jak odłączyć Last.fm
 
-Możesz odłączyć swoje konto Last.fm w dowolnym momencie. Spowoduje to zatrzymanie aktualizacji historii odsłuchiwania i usunięcie tokena dostępu z urządzenia. Wystarczy stuknąć przycisk **Rozłączyć**.
+Możesz odłączyć swoje konto Last.fm w dowolnym momencie. Spowoduje to zatrzymanie aktualizacji historii odsłuchiwania i usunięcie tokena dostępu z urządzenia. Wystarczy stuknąć przycisk **Rozłącz**.
 
 ![Jak odłączyć Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Tak. Evermusic i Flacbox obsługują scrobblowanie Last.fm na iPhone, iPad i Mac
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zatrzymać scrobblowanie bez usuwania konta Last.fm?" closed="true" %}}
-Otwórz sekcję **Połączenia** w Evermusic lub Flacbox i stuknij **Rozłączyć** obok Last.fm. Spowoduje to usunięcie tokena dostępu i zatrzymanie scrobblowania, przy jednoczesnym zachowaniu konta i historii Last.fm.
+Otwórz sekcję **Połączenia** w Evermusic lub Flacbox i stuknij **Rozłącz** obok Last.fm. Spowoduje to usunięcie tokena dostępu i zatrzymanie scrobblowania, przy jednoczesnym zachowaniu konta i historii Last.fm.
 {{% /ls-details %}}

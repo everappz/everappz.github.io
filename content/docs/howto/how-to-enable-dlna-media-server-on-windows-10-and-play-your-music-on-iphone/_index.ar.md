@@ -86,7 +86,7 @@ DLNA (تحالف الشبكات الرقمية للمعيشة) هو أداة ق�
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_2f9ba14a07bb4b84b94b2613affeeafa~mv2.jpg" alt="مشغل الصوت" caption="تشغيل ملف صوتي من DLNA في Evermusic" width="500" >}}
 
-7. لتحسين تجربة الصوت، انقر على أيقونة 'المعادل' بالقرب من مؤشر مستوى الصوت في أسفل الشاشة لتفعيل معادل الصوت بنمط iPod مع مضخم أولي.
+7. لتحسين تجربة الصوت، انقر على أيقونة 'المعادل' بالقرب من مؤشر مستوى الصوت في أسفل الشاشة لتفعيل معادل الصوت بنمط iPod مع مضخم تمهيدي.
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_7184e2d07347462aa788052e25074ad2~mv2.jpg" alt="المعادل" caption="استخدم المعادل المدمج لتحسين التشغيل" width="500" >}}
 

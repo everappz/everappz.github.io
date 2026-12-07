@@ -20,7 +20,7 @@ For å begynne å legge til kommentarer, bruk ganske enkelt den innebygde lydtag
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Fra de tilgjengelige alternativene, velg menyelementet «Redigere lydtagger».
+Fra de tilgjengelige alternativene, velg menyelementet «Rediger lydtagger».
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Ta kommentarene dine til neste nivå ved å sette inn tidsmarkører. Ved å bruk
 Når du har laget kommentarene dine og lagt til tidsmarkører, bruker et enkelt trykk på «Lagre» endringene sømløst. Kommentarene dine er nå integrert i sporets metadata, klare til å forbedre lytteopplevelsen din.
 
 ## Hvordan vise kommentarer
-Evermusic og Flacbox gjør det enkelt å få tilgang til og nyte kommentarene dine mens du lytter til musikk. På avspillerskjermen trykker du på knappen med tre prikker i øvre høyre hjørne (i Modern stil) og velger «Kommentarer» fra menyen. En fullskjerm «Kommentarer»-skjerm vises, som presenterer kommentarene dine på en visuelt tiltalende og organisert måte.
+Evermusic og Flacbox gjør det enkelt å få tilgang til og nyte kommentarene dine mens du lytter til musikk. På avspillerskjermen trykker du på knappen med tre prikker i øvre høyre hjørne (i Modern stil) og velger «Tekst» fra menyen. En fullskjerm «Tekst»-skjerm vises, som presenterer kommentarene dine på en visuelt tiltalende og organisert måte.
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Hvis du har lagt til tidsbestemte kommentarer, se hvordan appen intelligent mark
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Aktivere knappen «Kommentarer»
-For de som ofte bruker denne funksjonen, tilbyr Evermusic og Flacbox en mer praktisk måte å aktivere den på. På avspillerskjermen trykker du på knappen med tre prikker øverst til høyre og velger «Innstillinger». På skjermen «Lydavspillerinnstillinger» velger du «Personalisering».
+## Aktivere knappen «Tekst»
+For de som ofte bruker denne funksjonen, tilbyr Evermusic og Flacbox en mer praktisk måte å aktivere den på. På avspillerskjermen trykker du på knappen med tre prikker øverst til høyre og velger «Innstillinger». På skjermen «Innstillinger» velger du «Personalisering».
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Bla ned til seksjonen «Knapper på hovedskjermen». Sett en avkrysning ved siden av «Kommentarer» for sømløst å integrere denne funksjonen på hovedskjermen din.
+Bla ned til seksjonen «Handlinger på hovedskjermen». Sett en avkrysning ved siden av «Tekst» for sømløst å integrere denne funksjonen på hovedskjermen din.
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Bytte mellom moduser
-Nå, på avspillerskjermen, trykk på knappen «Visningsmodus» nederst på skjermen ved siden av «Equalizer»-ikonet for å bytte mellom modusene «Lydavspillerkø», «Kommentarer» og «Omslag». Denne tilpasningen legger til et ekstra lag med personalisering til musikkutforskningen din.
+Nå, på avspillerskjermen, trykk på knappen «Visningsmodus» nederst på skjermen ved siden av «Equalizer»-ikonet for å bytte mellom modusene «Lydavspillerkø», «Tekst» og «Omslag». Denne tilpasningen legger til et ekstra lag med personalisering til musikkutforskningen din.
 
 ![Bilde](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

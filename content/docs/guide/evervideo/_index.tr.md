@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: "Evervideo'yu nasıl kullanacağınızı öğrenin — iPhone, iPad ve Mac için hepsi bir arada bulut video oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA ve S3'ten video akışı yapın ve indirin — ayrıca Plex, Jellyfin, Emby, Subsonic ve Navidrome. Picture-in-Picture, birincil ve ikincil altyazılar, ses ve video ekolayzerler, RTSP IP kamera akışları, Chromecast, AirPlay 2, donanım H.264 / HEVC kod çözme, Photos ve Apple Music entegrasyonu ve kompakt her zaman görünür oynatıcı."
+description: "Evervideo'yu nasıl kullanacağınızı öğrenin — iPhone, iPad ve Mac için hepsi bir arada bulut video oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA ve S3'ten video akışı yapın ve indirin — ayrıca Plex, Jellyfin, Emby, Subsonic ve Navidrome. Resim İçinde Resim, gömülü ve harici altyazılar, ses ve video ekolayzerler, RTSP IP kamera akışları, Chromecast, AirPlay 2, donanım H.264 / HEVC kod çözme, Photos ve Apple Music entegrasyonu ve kompakt her zaman görünür oynatıcı."
 keywords: [
   "Evervideo rehberi", "Evervideo nasıl kullanılır", "bulut video oynatıcı iPhone", "video oynatıcı Mac",
   "MKV oynatıcı iOS", "FFmpeg video oynatıcı", "HEVC video oynatıcı iPhone",
-  "Picture-in-Picture video iPhone", "PiP video oynatıcı iPad",
+  "Resim İçinde Resim video iPhone", "PiP video oynatıcı iPad",
   "RTSP oynatıcı iPhone", "IP kamera görüntüleyici", "DLNA video oynatıcı",
   "Plex istemci iPhone", "Jellyfin istemci iOS", "Emby istemci iPad",
-  "altyazı oynatıcı iOS", "SRT VTT ASS altyazılar", "ikincil altyazılar iPhone",
+  "altyazı oynatıcı iOS", "SRT VTT ASS altyazılar",
   "video ekolayzer iOS", "ses ekolayzer video oynatıcı", "harici DAC video",
   "Google Drive video akışı", "Dropbox video akışı",
   "OneDrive video akışı", "iCloud Drive video akışı",
@@ -27,7 +27,7 @@ tags: ["evervideo", "rehber", "video oynatıcı", "PiP", "altyazılar", "RTSP", 
 
 Evervideo, iPhone, iPad ve Mac için tam özellikli bir bulut medya oynatıcısıdır; herhangi bir bulut depolama hesabını, NAS'ı veya medya sunucusunu kişisel medya kütüphanenize dönüştürür — hiçbir şeyi yeniden yüklemenize gerek kalmadan ve dosyalarınız üzerinde tam kontrol sağlayarak.
 
-Donanım hızlandırmalı H.264 ve HEVC kod çözme ile özel FFmpeg tabanlı oynatıcı motoruna sahip Evervideo, pratik olarak her modern container ve codec'i oynatır — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ve uzun FFmpeg format listesi — tam kalitede, Wi-Fi veya hücresel üzerinden düzgün akış için akıllı tamponlama ile. Picture-in-Picture videonuzu diğer tüm uygulamaların üzerinde tutar, kompakt her zaman görünür oynatıcı kütüphanenize göz atarken izlemeye devam etmenizi sağlar ve Chromecast ile AirPlay 2, oynatmayı televizyonunuza, HomePod'unuza veya hoparlör kurulumunuza tek dokunuşla gönderir.
+Donanım hızlandırmalı H.264 ve HEVC kod çözme ile özel FFmpeg tabanlı oynatıcı motoruna sahip Evervideo, pratik olarak her modern container ve codec'i oynatır — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ve uzun FFmpeg format listesi — tam kalitede, Wi-Fi veya hücresel üzerinden düzgün akış için akıllı tamponlama ile. Resim İçinde Resim videonuzu diğer tüm uygulamaların üzerinde tutar, kompakt her zaman görünür oynatıcı kütüphanenize göz atarken izlemeye devam etmenizi sağlar ve Chromecast ile AirPlay 2, oynatmayı televizyonunuza, HomePod'unuza veya hoparlör kurulumunuza tek dokunuşla gönderir.
 
 Evervideo tek bir uygulamadan kayda değer geniş bir kaynak listesine bağlanır:
 
@@ -49,7 +49,7 @@ Video parçasını (çok akışlı Blu-ray kopyaları), ses parçasını (yorum 
 - **Altyazı parçası seçimi** — dil öğrenmek için mükemmel
 - **Harici altyazı dosyaları** (`.srt`, `.vtt`, `.ass`, `.ssa`) cihazınızda veya buluttan herhangi bir yerden yüklenir
 - **libass** tam stillendirilmiş ASS / SSA işleme için
-- **Parça başına ve genel yazı tipi seçimi** altyazılar için
+- **Altyazı yazı tipi boyutu** seçimi.
 - **Ses parçası seçimi** — dublajı, yorumu veya yönetmenin parçasını seçin
 - **Video parçası seçimi** çok açılı veya çok versiyonlu dosyalar için
 
@@ -57,9 +57,9 @@ Video parçasını (çok akışlı Blu-ray kopyaları), ses parçasını (yorum 
 
 İki ekolayzer yan yana: bas ve tiz ayarlamak için ses ekolayzer (özel ön ayarların içe / dışa aktarımıyla) ve parlaklık, kontrast, doygunluk ve ton ayarlamak için video ekolayzer (yine içe / dışa aktarımla). Her iki motor da audiophile kontrolleri sunar: ses çıkışı örnekleme hızı, kanal sayısı, IO tampon süresi ve karma mod — harici DAC ve ev sinema alıcıları olan kullanıcılar için.
 
-### Cast, AirPlay ve Picture-in-Picture
+### Cast, AirPlay ve Resim İçinde Resim
 
-- **Picture-in-Picture (PiP):** diğer uygulamaları kullanırken izlemeye devam edin
+- **Resim İçinde Resim (PiP):** diğer uygulamaları kullanırken izlemeye devam edin
 - **AirPlay 2:** videoyu Apple TV, HomePod veya herhangi bir AirPlay 2 hoparlörüne / TV'ye gönderin
 - **Google Chromecast:** doğrudan Chromecast veya Cast destekli TV'ye yayın yapın
 - **Kompakt oynatıcı:** kütüphanenize göz atarken videoyu kaybetmeden her ekranın üstünde kalıcı mini oynatıcı
@@ -70,7 +70,7 @@ Evervideo, parolanızın asla uygulamaya ulaşmaması için her bulut sağlayıc
 
 ### Evervideo ile Başlarken
 
-Bu rehber, iPhone, iPad ve Mac'te Evervideo'nun her bölümünü size anlatır — bulut hizmetlerini bağlamaktan, kütüphanenize göz atmaktan, dosyaları indirmek ve aktarmaktan, oynatma listelerini yönetmekten, medya oynatıcıyı, ekolayzerları, altyazıları ve Picture-in-Picture'ı ince ayarlamaya kadar. İhtiyacınız olan bölüme doğrudan atlamak için aşağıdaki kartları kullanın.<br><br>
+Bu rehber, iPhone, iPad ve Mac'te Evervideo'nun her bölümünü size anlatır — bulut hizmetlerini bağlamaktan, kütüphanenize göz atmaktan, dosyaları indirmek ve aktarmaktan, oynatma listelerini yönetmekten, medya oynatıcıyı, ekolayzerları, altyazıları ve Resim İçinde Resim'i ince ayarlamaya kadar. İhtiyacınız olan bölüme doğrudan atlamak için aşağıdaki kartları kullanın.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Bu rehber, iPhone, iPad ve Mac'te Evervideo'nun her bölümünü size anlatır �
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Oynatma Listeleri" subtitle="Bulut, yerel, Photos veya Music kütüphanesinden oynatma listeleri oluşturun, M3U / M3U8 / CUE içe aktarın." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medya Oynatıcı" subtitle="Picture-in-Picture, ses ve video parçaları, altyazılar, ses ve video ekolayzerler, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medya Oynatıcı" subtitle="Resim İçinde Resim, ses ve video parçaları, altyazılar, ses ve video ekolayzerler, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Ayarlar" subtitle="Ses motoru, video kod çözücü, altyazılar, kütüphane, dosya yöneticisi, widget'lar, kişiselleştirme, dil, yedekleme." >}}
 

@@ -20,7 +20,7 @@ El Reproductor es la pantalla principal de la aplicación donde puedes controlar
   {{< ls-card title="" subtitle="Pantalla del Reproductor de Audio de Evermusic" image="/docs/guide/evermusic/evermusic-guide-player/img/player-main.webp" >}}
 {{< /cards >}}
 
-Puedes acceder al reproductor a pantalla completa desde la vista del mini reproductor. En tu iPhone, encontrarás el mini reproductor sobre la barra de pestañas en la pantalla principal. En tu iPad o Mac, es accesible desde el menú izquierdo. Para plegar el mini reproductor, toca su ícono y desliza hacia abajo. Para ocultar completamente el reproductor a pantalla completa, simplemente toca el botón de cerrar ubicado en la esquina inferior derecha.
+Puedes acceder al reproductor a pantalla completa desde la vista del mini reproductor. En tu iPhone, encontrarás el mini reproductor sobre la barra de pestañas en la pantalla principal. En tu iPad o Mac, es accesible desde el menú izquierdo. Para plegar el mini reproductor, toca su icono y desliza hacia abajo. Para ocultar completamente el reproductor a pantalla completa, simplemente toca el botón de cerrar ubicado en la esquina inferior derecha.
 
 ## Formatos de Audio Compatibles
 
@@ -28,18 +28,18 @@ Se admiten los formatos de audio más populares: mpeg, aifc, 3gp, avi, aif, latm
 
 ## Controles de reproducción
 
-En la parte inferior de la pantalla del reproductor, encontrarás controles de reproducción. Estos incluyen botones como "Reproducir", "Pausar", "Pista siguiente" y "Pista anterior". Incluso hay algunos controles ocultos por defecto como "Siguientes 30 seg" y "Anteriores 30 seg", que se pueden activar en la configuración de la app. Para avanzar o retroceder rápidamente, usa un gesto de toca y mantén con los botones de Pista siguiente/anterior. Cuando quieras saltar a una parte específica de la pista, usa el control deslizante de reproducción.
+En la parte inferior de la pantalla del reproductor, encontrarás controles de reproducción. Estos incluyen botones como "Reproducir", "Pausar", "Siguiente pista" y "Pista anterior". Incluso hay algunos controles ocultos por defecto como "Saltar tiempo hacia adelante" y "Saltar tiempo hacia atrás", que se pueden activar en la configuración de la app. Para avanzar o retroceder rápidamente, usa un gesto de toca y mantén con los botones de Pista siguiente/anterior. Cuando quieras saltar a una parte específica de la pista, usa el control deslizante de reproducción.
 
 ## Repetir y Aleatorio
 
 Cuando quieras cambiar el modo de repetición, un simple toque en el botón de repetición hará el trabajo. Tienes varias opciones:
 
-- "Repetir todo" – para repetir todas las pistas en tu cola del reproductor.
-- "Repetir una" – para repetir solo la pista actual.
-- "Detener repetición" – para pausar la reproducción cuando termine la pista actual.
-- "Sin repetición" – para dejar que tu cola se reproduzca sin repetirse.
+- "Repetir: Todo" – para repetir todas las pistas en tu cola del reproductor.
+- "Repetir: Uno" – para repetir solo la pista actual.
+- "Repetir: Detener" – para pausar la reproducción cuando termine la pista actual.
+- "Repetir: Desactivado" – para dejar que tu cola se reproduzca sin repetirse.
 
-Si te apetece algo de aleatoriedad, la opción "Aleatorio" es tu mejor opción. Baraja el orden de tus pistas en la cola, dándote una experiencia de escucha fresca cada vez. Puedes cambiar fácilmente entre "Aleatorio desactivado" y "Aleatorio activado".
+Si te apetece algo de aleatoriedad, la opción "Aleatorio" es tu mejor opción. Baraja el orden de tus pistas en la cola, dándote una experiencia de escucha fresca cada vez. Puedes cambiar fácilmente entre "Aleatorio: Desactivado" y "Aleatorio: Activado".
 
 ## Control de volumen
 
@@ -47,14 +47,14 @@ Si te apetece algo de aleatoriedad, la opción "Aleatorio" es tu mejor opción. 
   {{< ls-card title="" subtitle="Control de Volumen con AirPlay y Google Cast" image="/docs/guide/evermusic/evermusic-guide-player/img/player-volume-control.webp" >}}
 {{< /cards >}}
 
-Encuentra el control deslizante de volumen en la pantalla de Configuración de audio tocando el ícono de sonido debajo de los controles de reproducción. Puedes cambiar el volumen usando este control deslizante o los botones de volumen estándar de tu dispositivo. Además, encontrarás algunos prácticos botones de transmisión:
+Encuentra el control deslizante de volumen en la pantalla de Configuración de audio tocando el icono de sonido debajo de los controles de reproducción. Puedes cambiar el volumen usando este control deslizante o los botones de volumen estándar de tu dispositivo. Además, encontrarás algunos prácticos botones de transmisión:
 
 - "Google Cast" te permite conectarte a dispositivos Google Chromecast.
 - "AirPlay" te permite conectarte con dispositivos que usan tecnología AirPlay.
 
 ## Google Cast
 
-Para quienes usan Google Cast, verás el ícono de Google Cast en la parte inferior de la pantalla del reproductor de audio o en la pantalla de Configuración de audio. Simplemente tócalo para revelar una lista de dispositivos disponibles. Selecciona el que deseas conectar y comienza a transmitir tu contenido de audio. Solo asegúrate de que tu dispositivo Google Cast y tu iPhone/iPad estén en la misma red Wi-Fi. Ten en cuenta que no todos los formatos de audio disponibles en la app son compatibles con los dispositivos Google Cast, por lo que algunas pistas pueden no ser transmisibles.
+Para quienes usan Google Cast, verás el icono de Google Cast en la parte inferior de la pantalla del reproductor de audio o en la pantalla de Configuración de audio. Simplemente tócalo para revelar una lista de dispositivos disponibles. Selecciona el que deseas conectar y comienza a transmitir tu contenido de audio. Solo asegúrate de que tu dispositivo Google Cast y tu iPhone/iPad estén en la misma red Wi-Fi. Ten en cuenta que no todos los formatos de audio disponibles en la app son compatibles con los dispositivos Google Cast, por lo que algunas pistas pueden no ser transmisibles.
 
 ## AirPlay
 
@@ -66,7 +66,7 @@ Por otro lado, si prefieres AirPlay, busca el botón de AirPlay en la parte infe
   {{< ls-card title="" subtitle="Ecualizador de Audio de 10 Bandas" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic viene equipado con un ecualizador de 10 bandas, con presets estilo iPod, un preamplificador y configuraciones manuales del ecualizador. Para activar el ecualizador, simplemente toca el botón "Ecualizador" en la barra de herramientas inferior y activa el control de interruptor en la esquina superior derecha. Puedes seleccionar entre una variedad de presets de ecualizador predefinidos como "Acústico", "Bass Booster", "Clásico" y más. Si eres un entusiasta del sonido, apreciarás la capacidad de ajustar finamente cada banda de frecuencia usando controles deslizantes. No dudes en crear y guardar tus propios presets de ecualizador de audio. Si una pista no es lo suficientemente fuerte, también puedes ajustar la ganancia del preamplificador. Tenemos instrucciones más detalladas sobre cómo usar el ecualizador [aquí](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic viene equipado con un ecualizador de 10 bandas, con presets estilo iPod, un preamplificador y configuraciones manuales del ecualizador. Para activar el ecualizador, simplemente toca el botón "Ecualizador de audio" en la barra de herramientas inferior y activa el control de interruptor en la esquina superior derecha. Puedes seleccionar entre una variedad de presets de ecualizador predefinidos como "Acoustic", "Bass Booster", "Classical" y más. Si eres un entusiasta del sonido, apreciarás la capacidad de ajustar finamente cada banda de frecuencia usando controles deslizantes. No dudes en crear y guardar tus propios presets de ecualizador de audio. Si una pista no es lo suficientemente fuerte, también puedes ajustar la ganancia del preamplificador. Tenemos instrucciones más detalladas sobre cómo usar el ecualizador [aquí](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Barra de Herramientas del Modo del Reproductor
 
@@ -77,7 +77,7 @@ Evermusic viene equipado con un ecualizador de 10 bandas, con presets estilo iPo
 Para algunos estilos de pantalla del reproductor encontrarás una barra de herramientas del modo del reproductor en la parte superior de la pantalla del reproductor, justo debajo de la barra de navegación. Esta práctica barra de herramientas alberga tres botones:
 
 - "Buscar" – Ideal para localizar rápidamente una pista específica en tu cola del reproductor.
-- "Control de velocidad de reproducción" – Ajusta tu velocidad de reproducción desde 0,02x hasta 3,00x. Perfecto para quienes disfrutan de audiolibros y conferencias. Para volver a la configuración de velocidad predeterminada, simplemente toca la velocidad "Normal".
+- "Control de velocidad de reproducción" – Ajusta tu velocidad de reproducción desde 0,02x hasta 3,00x. Perfecto para quienes disfrutan de audiolibros y conferencias. Para volver a la configuración de velocidad predeterminada, simplemente toca "Velocidad normal".
 
 ## Marcadores de audio
 
@@ -106,8 +106,8 @@ Para ver comentarios de pistas y letras incrustadas, así como archivos LRC, sig
 1. Abre Ajustes.
 2. Ve a Reproductor de audio.
 3. Selecciona Personalización.
-4. Toca Botones en la pantalla principal.
-5. Activa Comentarios.
+4. Toca Acciones en la pantalla principal.
+5. Activa Letra.
 
 Tenemos una instrucción completa sobre cómo ver letras [aquí](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -120,17 +120,17 @@ Tenemos una instrucción completa sobre cómo ver letras [aquí](/docs/howto/how
 Cada canción en tu cola del reproductor de audio tiene un menú con más acciones, al que puedes acceder tocando el botón de tres puntos cerca del título de la canción. Las acciones disponibles son:
 
 - **Reproducir a continuación**: Añade la canción a la parte superior de la cola del reproductor.
-- **Añadir a lista de reproducción**: Añade la canción a una lista de reproducción, con la opción de crear una nueva.
+- **Añadir a la lista de reproducción**: Añade la canción a una lista de reproducción, con la opción de crear una nueva.
 - **Añadir a favoritos**: Marca la canción como favorita para acceso rápido.
-- **Descargar**: Guarda la canción en archivos locales, apareciendo en la pestaña "Archivos locales" y en la sección "Música sin conexión".
+- **Descargar**: Guarda la canción en archivos locales, apareciendo en la pestaña "Archivos locales" y en la sección "Archivos locales" de la biblioteca.
 - **Editar etiquetas de audio**: Abre el editor de etiquetas de audio integrado para corregir metadatos faltantes, modificando la canción en tu almacenamiento.
 - **Mostrar en carpeta**: Revela la carpeta donde está almacenado el archivo de audio.
 - **Mostrar en Finder**: Para archivos importados desde tu Mac, esta acción revela la carpeta donde está ubicado el archivo de audio en tu Mac.
-- **Abrir con**: Exporta el archivo de audio a otra app.
+- **Abrir en**: Exporta el archivo de audio a otra app.
 - **Eliminar de la cola**: Elimina la canción seleccionada de la cola del reproductor de audio.
-- **Eliminar del servicio en la nube**: Elimina la canción tanto de la biblioteca de música como del almacenamiento en la nube (ten en cuenta que esta acción es irreversible).
+- **Eliminar de almacenamiento en la nube**: Elimina la canción tanto de la biblioteca de música como del almacenamiento en la nube (ten en cuenta que esta acción es irreversible).
 - **Eliminar de archivos locales**: Elimina la canción tanto de la biblioteca de música como del almacenamiento local (ten en cuenta que esta acción es irreversible).
-- **Eliminar de la biblioteca de música**: Elimina la canción de tu biblioteca de música, mientras el archivo permanece en el almacenamiento.
+- **Eliminar de la biblioteca**: Elimina la canción de tu biblioteca de música, mientras el archivo permanece en el almacenamiento.
 
 ## Acciones adicionales del reproductor
 
@@ -139,12 +139,12 @@ Toca el botón de más acciones "..." en el lado izquierdo del título de la can
 - **Continuar reproducción**: Reanuda desde donde lo dejaste, incluyendo la cola y la posición del medio. Esto es especialmente útil para audiolibros y se puede activar en la configuración de la app.
 - **Buscar**: Encuentra rápidamente una pista específica en tu cola del reproductor de audio.
 - **Marcadores**: Ver tu lista de marcadores de audio creados.
-- **Comentarios**: Ver comentarios de pistas y letras incrustadas, así como archivos LRC.
+- **Letra**: Ver comentarios de pistas y letras incrustadas, así como archivos LRC.
 - **Velocidad**: Ajusta la velocidad de reproducción a tu gusto.
 - **Recientes**: Accede a una lista de canciones reproducidas recientemente.
 - **Favoritos**: Ve tu colección de canciones marcadas como favoritas.
 - **Ecualizador de audio**: Activa el ecualizador de audio.
-- **Temporizador de sueño**: Establece un temporizador para detener la reproducción después de un intervalo especificado. Excelente para esos momentos en que quieres quedarte dormido con tu música.
+- **Temporizador de apagado**: Establece un temporizador para detener la reproducción después de un intervalo especificado. Excelente para esos momentos en que quieres quedarte dormido con tu música.
 - **Guardar cola como lista de reproducción**: Te permite guardar la cola actual del reproductor de audio como una lista de reproducción.
 - **Eliminar cola**: Borra tu cola del reproductor y detiene la reproducción.
 - **Ajustes**: Accede a la configuración del reproductor de audio.
@@ -189,28 +189,28 @@ Contiene configuraciones generales del reproductor de audio para la cola de repr
 **Opciones disponibles:**
 
 - **Modo de repetición**: cambia el modo de repetición para especificar el comportamiento del reproductor de audio cuando una pista termina la reproducción. Tienes varias opciones:  
-  - "Repetir todo" – para repetir todas las pistas en tu cola del reproductor.  
-  - "Repetir una" – para repetir solo la pista actual.  
-  - "Detener repetición" – para pausar la reproducción cuando termine la pista actual.  
-  - "Sin repetición" – para dejar que tu cola se reproduzca sin repetirse.
+  - "Repetir: Todo" – para repetir todas las pistas en tu cola del reproductor.  
+  - "Repetir: Uno" – para repetir solo la pista actual.  
+  - "Repetir: Detener" – para pausar la reproducción cuando termine la pista actual.  
+  - "Repetir: Desactivado" – para dejar que tu cola se reproduzca sin repetirse.
 
-- **Modo aleatorio**: cambia el orden de las pistas de forma aleatoria. Esta acción cambia el orden de las pistas en la cola y se reproducen una por una con el nuevo orden. Valores disponibles: "Aleatorio desactivado", "Aleatorio activado".
+- **Modo aleatorio**: cambia el orden de las pistas de forma aleatoria. Esta acción cambia el orden de las pistas en la cola y se reproducen una por una con el nuevo orden. Valores disponibles: "Aleatorio: Desactivado", "Aleatorio: Activado".
 
-- **Procesador de audio**: Valores posibles: AVFoundation y CoreAudio. Por defecto se usa el procesador de audio AVFoundation. Debido a un problema conocido con el procesador de audio AVFoundation en las versiones de iOS 17.0 a 17.6, la función de reproducción con crossfade y el ecualizador de audio no se pueden usar simultáneamente. Para disfrutar tanto de la reproducción con crossfade como del ecualizador de audio en iOS 17.0-17.6, cambia al procesador de audio CoreAudio.
+- **Motor de reproducción**: Valores posibles: Estándar (AVFoundation) y Efectos de sonido (CoreAudio). Por defecto se usa el motor de reproducción Estándar. La reproducción con fundido cruzado, el audio espacial y el algoritmo de tono de audio solo funcionan con Estándar; la reproducción sin pausas, los efectos de audio, la corrección de tono y la frecuencia de muestreo y el número de canales de salida de audio solo funcionan con Efectos de sonido. Cuando activas el crossfade o la reproducción sin pausas, la app cambia al motor que lo admite. El ecualizador de audio funciona con ambos motores, pero en iPhone y iPad con iOS 17.0-17.6 no se puede usar junto con el crossfade debido a un problema conocido de iOS.
 
-- **Frecuencia de muestreo de salida de audio**: Esto te permite establecer la frecuencia de muestreo de salida de audio de 8 KHz a 384 KHz. Esta función está disponible si se selecciona el procesador de audio CoreAudio.
+- **Frecuencia de muestreo de salida de audio**: Esto te permite establecer la frecuencia de muestreo de salida de audio de 8 KHz a 384 KHz. Esta función está disponible si se selecciona el motor de reproducción Efectos de sonido.
 
-- **Número de canales de salida de audio**: Esto te permite establecer el número de canales de salida de audio. Los valores posibles son MONO y STEREO. Esta función está disponible si se selecciona el procesador de audio CoreAudio.
+- **Número de canales de salida de audio**: Esto te permite establecer el número de canales de salida de audio. Los valores posibles son MONO y STEREO. Esta función está disponible si se selecciona el motor de reproducción Efectos de sonido.
 
 - **Algoritmo de tono de audio**: Esto te permite establecer el algoritmo de tono de audio que se aplicará para la corrección de tono. Los valores disponibles son "Dominio del tiempo", "Espectral" y "Varispeed". Útil si necesitas aumentar la velocidad de reproducción.
 
-- **Audio espacial**: El audio espacial utiliza métodos psicoacústicos para crear una experiencia de audio más inmersiva. Valores posibles: Desactivado, Mono y Estéreo, Multicanal, Mono Estéreo Multicanal.
+- **Audio espacial**: El audio espacial utiliza métodos psicoacústicos para crear una experiencia de audio más inmersiva. Valores posibles: Desactivado, Mono y Estéreo, Multicanal, Mono, estéreo y multicanal.
 
 - **Modo de salida de audio**: (disponible solo en iOS) te permite establecer el modo de salida mixta de audio para que el audio de esta aplicación se mezcle con otras aplicaciones. [Instrucciones disponibles aquí].
 
 - **Guardar posición de reproducción**: asegura que la aplicación guarda y restaura la posición de reproducción para las canciones en tu biblioteca de música.
 
-- **Guardar estado del reproductor de audio**: guarda el estado de tu reproductor de audio antes de cerrar la aplicación.
+- **Guardar cola de reproducción**: guarda tu cola de reproducción antes de cerrar la aplicación.
 
 Una vez que hayas activado ambas funciones, abre cualquier carpeta, álbum, artista o género en Evermusic. Verás un botón "Continuar reproducción" en la parte superior de la pantalla. Toca para reanudar.
 
@@ -221,7 +221,7 @@ Te permite personalizar el aspecto de la pantalla del reproductor de audio y con
 - **Estilo de pantalla del reproductor de audio**: Elige la posición de los componentes en la pantalla principal del reproductor de audio.
 - **Estilo de desplazamiento de portadas de álbum**: Selecciona el estilo de desplazamiento preferido para portadas de álbum.
 - **Elementos adicionales**: Activa "Información de formato de audio" y "Control deslizante de volumen de audio" para mostrarlos en la pantalla del reproductor de audio.
-- **Acciones de la pantalla principal**: Elige los botones visibles como Repetir, Aleatorio, Temporizador de sueño, Chromecast, AirPlay, Marcadores, Velocidad, Letras, etc.
+- **Acciones en la pantalla principal**: Elige los botones visibles como Repetir, Aleatorio, Temporizador de apagado, Chromecast, AirPlay, Marcadores, Velocidad, Letra, etc.
 - **Controles de reproducción en la pantalla de bloqueo**: Activa Saltar tiempo, Añadir marcador, Añadir a favoritos y otros controles en la pantalla de bloqueo.
 - **Botones de tiempo de salto**: Selecciona el intervalo de tiempo para los botones de salto.
 
@@ -230,7 +230,7 @@ Te permite personalizar el aspecto de la pantalla del reproductor de audio y con
 - **Tipo de red**: Elige entre Wi-Fi o Wi-Fi y Datos móviles.
 - **Tiempo de precarga**: Establece el intervalo de almacenamiento en búfer.
 - **Usar URL directa**: Activa la transmisión directa si se admite.
-- **Optimizar carga de canciones**: Mejora la estabilidad para el procesador de audio AVFoundation.
+- **Optimizar la carga de archivos**: Mejora la estabilidad para el motor de reproducción Estándar.
 
 ### Ecualizador de audio
 
@@ -238,15 +238,15 @@ Cambia la configuración y los presets para el ecualizador de audio. Puedes leer
 
 ### Velocidad de reproducción
 
-Esto te permite ajustar la velocidad de reproducción del reproductor de audio. Para ajustes más precisos, activa el control deslizante de precisión tocando el ícono de configuración en la esquina superior derecha.
+Esto te permite ajustar la velocidad de reproducción del reproductor de audio. Para ajustes más precisos, activa el control deslizante de precisión tocando el icono de configuración en la esquina superior derecha.
 
 ### Reproducción con crossfade
 
-El crossfade permite que las canciones fluyan sin problemas en una mezcla continua. La siguiente canción comienza a reproducirse unos segundos antes de que termine la actual. Ten en cuenta que el crossfade no está disponible para AirPlay y Google Chromecast. En esta pantalla, puedes seleccionar la duración durante la cual la canción actual y la siguiente se reproducen simultáneamente. Si experimentas problemas con la reproducción con crossfade y el ecualizador de audio simultáneamente, considera cambiar el procesador de audio como se describe arriba.
+El crossfade permite que las canciones fluyan sin problemas en una mezcla continua. La siguiente canción comienza a reproducirse unos segundos antes de que termine la actual. Ten en cuenta que el crossfade no está disponible para AirPlay y Google Chromecast. En esta pantalla, puedes seleccionar la duración durante la cual la canción actual y la siguiente se reproducen simultáneamente. El crossfade solo funciona con el motor de reproducción Estándar y, en iOS 17.0-17.6, no se puede usar junto con el ecualizador de audio.
 
 ### Reproducción sin interrupciones
 
-La reproducción sin interrupciones garantiza que las canciones se reproduzcan sin interrupciones ni silencios entre medias. Es perfecta para géneros como la música clásica, grabaciones en vivo y álbumes conceptuales. Si tienes problemas con la reproducción sin interrupciones, considera cambiar el procesador de audio como se describe arriba.
+La reproducción sin interrupciones garantiza que las canciones se reproduzcan sin interrupciones ni silencios entre medias. Es perfecta para géneros como la música clásica, grabaciones en vivo y álbumes conceptuales. La reproducción sin interrupciones solo funciona con el motor de reproducción Efectos de sonido; al activarla, el motor cambia a Efectos de sonido y se desactiva el crossfade.
 
 ### Caché de reproducción
 
@@ -254,7 +254,7 @@ Las canciones en la cola del reproductor de audio se descargan automáticamente 
 
 ### Temporizador de sueño
 
-Te permite activar un temporizador para detener la reproducción después de un tiempo de espera especificado. Para ajustes más precisos, activa el modo de precisión tocando el ícono de configuración en la esquina superior derecha.
+Te permite activar un temporizador para detener la reproducción después de un tiempo de espera especificado. Para ajustes más precisos, activa el modo de precisión tocando el icono de configuración en la esquina superior derecha.
 
 ### Accesibilidad
 
@@ -265,8 +265,8 @@ Para ajustar controles deslizantes con VoiceOver:
 2. Ajusta el valor: Toca dos veces y mantén el control deslizante, luego arrastra hacia arriba o abajo para ajustar el valor más rápidamente. VoiceOver anunciará el nuevo valor mientras lo ajustas.
 
 Para ajustar la posición de la pista en una lista con VoiceOver:
-1. Toca el ícono indicador de reordenación cerca del título de la pista para darle enfoque.
-2. Toca dos veces rápidamente el ícono indicador de reordenación. En el segundo toque, no sueltes el dedo — mantenlo hasta que escuches un sonido que indica que la celda está lista para moverse.
+1. Toca el icono indicador de reordenación cerca del título de la pista para darle enfoque.
+2. Toca dos veces rápidamente el icono indicador de reordenación. En el segundo toque, no sueltes el dedo — mantenlo hasta que escuches un sonido que indica que la celda está lista para moverse.
 3. Ahora puedes mover la celda a una nueva posición.
 
 Otros componentes funcionan como se espera, usando patrones de VoiceOver proporcionados por el sistema.

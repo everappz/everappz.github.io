@@ -47,10 +47,10 @@ Włączenie tej opcji wyświetla krótkie ostrzeżenie, ponieważ pozwala innym 
 
 Jeśli widzisz urządzenie, którego nie rozpoznajesz:
 
-1. Na ekranie Udostępniania znajdź je w sekcji **Kto jest podłączony**.
+1. Na ekranie Udostępniania znajdź je w sekcji **Kto jest połączony**.
 2. Dotknij jego przycisku Więcej akcji i wybierz **Zablokuj to urządzenie**.
 
-Zablokowane urządzenia są wymienione w **Ustawienia → Udostępnianie → Dostęp → Zablokowane urządzenia**, gdzie możesz **odblokować** jedno lub wybrać **Odblokuj wszystkie**. Blokada podąża za urządzeniem, nawet jeśli zmieni się jego adres sieciowy (dla połączeń Przeglądarka, Komputer i TV).
+Zablokowane urządzenia są wymienione w **Ustawienia → Udostępnianie → Dostęp → Zablokowane urządzenia**, gdzie możesz **odblokować** jedno lub wybrać **Odblokuj wszystkie urządzenia**. Blokada podąża za urządzeniem, nawet jeśli zmieni się jego adres sieciowy (dla połączeń Przeglądarka, Komputer i TV).
 
 ## Kosz kontra trwałe usuwanie
 

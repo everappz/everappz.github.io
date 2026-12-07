@@ -80,7 +80,7 @@ Ha azonban az eszközén található lejátszási listát szeretné importálni 
 
 Biztonsági házirendek miatt az alkalmazás csak ahhoz a fájlhoz férhet hozzá, amelyet a rendszer fájlválasztójával kiválaszt. A lejátszási lista fájl azonban tartalmazhat hivatkozásokat más médiafájlokra az eszközén. Az eszközéről történő lejátszási lista importáláshoz ki kell választania egy mappát, amely tartalmazza a lejátszási lista fájlt és az összes hozzá kapcsolódó médiafájlt. Ebben az esetben az alkalmazás átvizsgálja a kiválasztott mappát, megtalálja a lejátszási lista fájlt, felépíti a számsort és importálja a zenei könyvtárba.
 
-Ezenkívül egyszerre több lejátszási listát is importálhat a "További műveletek" gomb megérintésével és a "Lejátszási listák importálása mappából" kiválasztásával. Az alkalmazás ezután átvizsgálja a mappa tartalmát, megtalálja a támogatott lejátszási lista fájlokat és importálja őket a könyvtárba.
+Ezenkívül egyszerre több lejátszási listát is importálhat a "További műveletek" gomb megérintésével, a "Lejátszási lista importálása" kiválasztásával és több lejátszásilista-fájl kijelölésével. Az alkalmazás ezután az összes kijelölt lejátszási listát importálja a könyvtárba.
 
 ## Gyakran ismételt kérdések
 
@@ -97,7 +97,7 @@ A lejátszási lista fájlnak tartalmaznia kell a médiafájlok helyes elérési
 {{% /ls-details %}}
 
 {{% ls-details title="Importálhatok egyszerre több lejátszási listát?" closed="true" %}}
-Igen. Használja a További műveletek gombot és válassza a "Lejátszási listák importálása mappából" lehetőséget. Az alkalmazás átvizsgálja a mappát az összes támogatott lejátszási lista fájl után és egy lépésben importálja őket.
+Igen. Használja a További műveletek gombot, válassza a "Lejátszási lista importálása" lehetőséget, és jelöljön ki több lejátszásilista-fájlt. Az alkalmazás egy lépésben importálja mindet.
 {{% /ls-details %}}
 
 {{% ls-details title="Manuálisan kell létrehoznom a lejátszási listákat?" closed="true" %}}

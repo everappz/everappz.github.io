@@ -22,7 +22,7 @@ Kad dodirnete audio datoteku - iz svojih Dokumenata, povezane mape, glazbene bib
 
 - Traka prikazuje naslovnicu, naslov i podnaslov te kontrole **reprodukcija/pauza** i **sljedeće**.
 - Dodirnite ili prijeđite prstom prema gore po traci da biste je proširili u **puni reproduktor**; prijeđite prstom prema dolje da biste je ponovno smanjili dok se zvuk nastavlja reproducirati.
-- **Dodirnite i držite** traku da biste otvorili **red čekanja**, gdje možete vidjeti sve pjesme, uključiti **Nasumično**, postaviti **Ponavljanje** (isključeno, sve ili jedna) ili **Zaustaviti**.
+- **Dodirnite i držite** traku i odaberite **Prikaži red čekanja** da biste vidjeli sve pjesme, uključili **Nasumično** i postavili **Ponovi** (isključeno, sve ili jedna) ili odaberite **Zaustavi red čekanja** da biste zaustavili reprodukciju.
 - Reprodukcija se pojavljuje i na **zaslonu zaključavanja** te s medijskim tipkama, prikazujući stvarni naslov, izvođača i album.
 
 Dodirivanjem jedne audio datoteke u mapi reproducira se cijeli zvuk mape kao red čekanja.

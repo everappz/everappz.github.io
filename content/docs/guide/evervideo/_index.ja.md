@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Evervideoの使い方を学びましょう — iPhone、iPad、Mac向けのオールインワンクラウドビデオプレーヤーです。iCloud Drive、Google Drive、Dropbox、OneDrive、MEGA、Box、pCloud、Synology、QNAP、NAS、WebDAV、SMB、NFS、FTP / SFTP、DLNA、S3からビデオをストリーミングおよびダウンロードできます。さらにPlex、Jellyfin、Emby、Subsonic、Navidromeにも対応。ピクチャーインピクチャー、プライマリおよびセカンダリ字幕、オーディオ・ビデオイコライザー、RTSP IPカメラストリーム、Chromecast、AirPlay 2、ハードウェアH.264 / HEVCデコード、写真とApple Musicライブラリ統合、常時表示のコンパクトプレーヤーを搭載。'
+description: 'Evervideoの使い方を学びましょう — iPhone、iPad、Mac向けのオールインワンクラウドビデオプレーヤーです。iCloud Drive、Google Drive、Dropbox、OneDrive、MEGA、Box、pCloud、Synology、QNAP、NAS、WebDAV、SMB、NFS、FTP / SFTP、DLNA、S3からビデオをストリーミングおよびダウンロードできます。さらにPlex、Jellyfin、Emby、Subsonic、Navidromeにも対応。ピクチャ・イン・ピクチャ、埋め込み字幕と外部字幕、オーディオ・ビデオイコライザー、RTSP IPカメラストリーム、Chromecast、AirPlay 2、ハードウェアH.264 / HEVCデコード、写真とApple Musicライブラリ統合、常時表示のコンパクトプレーヤーを搭載。'
 keywords: [
   "Evervideoガイド", "Evervideoの使い方", "クラウドビデオプレーヤーiPhone", "ビデオプレーヤーMac",
   "MKVプレーヤーiOS", "FFmpegビデオプレーヤー", "HEVCビデオプレーヤーiPhone",
   "ピクチャーインピクチャービデオiPhone", "PiPビデオプレーヤーiPad",
   "RTSPプレーヤーiPhone", "IPカメラビューアー", "DLNAビデオプレーヤー",
   "PlexクライアントiPhone", "JellyfinクライアントiOS", "EmbyclアントiPad",
-  "字幕プレーヤーiOS", "SRT VTT ASS字幕", "セカンダリ字幕iPhone",
+  "字幕プレーヤーiOS", "SRT VTT ASS字幕",
   "ビデオイコライザーiOS", "オーディオイコライザービデオプレーヤー", "外部DACビデオ",
   "Google Driveからビデオストリーミング", "Dropboxからビデオストリーミング",
   "OneDriveからビデオストリーミング", "iCloud Driveからビデオストリーミング",
@@ -27,7 +27,7 @@ tags: ["evervideo", "ガイド", "ビデオプレーヤー", "PiP", "字幕", "R
 
 EvervideoはiPhone、iPad、Mac向けのフル機能クラウドメディアプレーヤーです。クラウドストレージアカウント、NAS、またはメディアサーバーを個人のメディアライブラリに変換します。ファイルを再アップロードする必要はなく、ファイルの完全な制御を維持できます。
 
-ハードウェアアクセラレートH.264およびHEVCデコードを備えたカスタムFFmpegベースのプレーヤーエンジンを搭載し、Evervideoはほぼすべての現代的なコンテナとコーデックを再生します — MP4、MKV、AVI、MOV、FLV、WMV、WebM、TS、M2TS、およびFFmpeg形式の多数のその他 — 最高品質で、Wi-Fiまたはセルラーを通じてスムーズなストリーミングのためのスマートバッファリングを備えています。ピクチャーインピクチャーはビデオを他のすべてのアプリの上に保持し、常時表示のコンパクトプレーヤーはライブラリを閲覧しながら視聴を続けられるようにします。ChromecastとAirPlay 2はワンタップでTV、HomePod、またはスピーカーに再生を送信します。
+ハードウェアアクセラレートH.264およびHEVCデコードを備えたカスタムFFmpegベースのプレーヤーエンジンを搭載し、Evervideoはほぼすべての現代的なコンテナとコーデックを再生します — MP4、MKV、AVI、MOV、FLV、WMV、WebM、TS、M2TS、およびFFmpeg形式の多数のその他 — 最高品質で、Wi-Fiまたはセルラーを通じてスムーズなストリーミングのためのスマートバッファリングを備えています。ピクチャ・イン・ピクチャはビデオを他のすべてのアプリの上に保持し、常時表示のコンパクトプレーヤーはライブラリを閲覧しながら視聴を続けられるようにします。ChromecastとAirPlay 2はワンタップでTV、HomePod、またはスピーカーに再生を送信します。
 
 Evervideoは1つのアプリから驚くほど幅広いソースリストに接続します：
 
@@ -49,7 +49,7 @@ Evervideoは1つのアプリから驚くほど幅広いソースリストに接�
 - **字幕トラック選択** — 語学学習に最適。
 - **外部字幕ファイル**（`.srt`、`.vtt`、`.ass`、`.ssa`）— デバイス上のどこからでも、またはクラウドから読み込み可能。
 - **libass** — 完全にスタイル化されたASS / SSAレンダリング用。
-- **トラックごとおよびグローバルフォント選択** — 字幕用。
+- **字幕フォントサイズ**の選択。
 - **オーディオトラック選択** — 吹き替え、コメンタリー、またはディレクターズトラックを選択。
 - **ビデオトラック選択** — マルチアングルまたはマルチバージョンファイル用。
 
@@ -57,9 +57,9 @@ Evervideoは1つのアプリから驚くほど幅広いソースリストに接�
 
 2つのイコライザーが並んでいます：バスとトレブルを調整するオーディオイコライザー（カスタムプリセットのインポート / エクスポート付き）、および輝度、コントラスト、彩度、色相を調整するビデオイコライザー（同じくインポート / エクスポート付き）。どちらのエンジンもオーディオ愛好家向けコントロールも備えています：オーディオ出力サンプルレート、チャンネル数、IOバッファ時間、混合モード — 外部DACとホームシアターレシーバーを持つユーザー向け。
 
-### キャスト、AirPlay、ピクチャーインピクチャー
+### キャスト、AirPlay、ピクチャ・イン・ピクチャ
 
-- **ピクチャーインピクチャー（PiP）：** 他のアプリを使いながら視聴を続ける。
+- **ピクチャ・イン・ピクチャ（PiP）：** 他のアプリを使いながら視聴を続ける。
 - **AirPlay 2：** Apple TV、HomePod、またはAirPlay 2対応スピーカー / TVにビデオを送信。
 - **Google Chromecast：** ChromecastまたはCast対応TVに直接キャスト。
 - **コンパクトプレーヤー：** すべての画面の上に表示される常設ミニプレーヤーで、ビデオを失わずにライブラリを閲覧できます。
@@ -70,7 +70,7 @@ Evervideoはすべてのクラウドプロバイダーから公式SDKとOAuthベ
 
 ### Evervideoを始める
 
-このガイドは、iPhone、iPad、MacでのEvervideoのすべての部分を順に説明します — クラウドサービスへの接続、ライブラリの閲覧、ファイルのダウンロードと転送、プレイリストの管理から、メディアプレーヤー、イコライザー、字幕、ピクチャーインピクチャーの微調整まで。以下のカードを使用して必要なセクションに直接ジャンプしてください。<br><br>
+このガイドは、iPhone、iPad、MacでのEvervideoのすべての部分を順に説明します — クラウドサービスへの接続、ライブラリの閲覧、ファイルのダウンロードと転送、プレイリストの管理から、メディアプレーヤー、イコライザー、字幕、ピクチャ・イン・ピクチャの微調整まで。以下のカードを使用して必要なセクションに直接ジャンプしてください。<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Evervideoはすべてのクラウドプロバイダーから公式SDKとOAuthベ
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="プレイリスト" subtitle="クラウド、ローカル、写真、またはMusicライブラリからプレイリストを作成し、M3U / M3U8 / CUEをインポート。" >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="メディアプレーヤー" subtitle="ピクチャーインピクチャー、オーディオ・ビデオトラック、字幕、オーディオ・ビデオイコライザー、AirPlay、Chromecast。" >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="メディアプレーヤー" subtitle="ピクチャ・イン・ピクチャ、オーディオ・ビデオトラック、字幕、オーディオ・ビデオイコライザー、AirPlay、Chromecast。" >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="設定" subtitle="オーディオエンジン、ビデオデコーダー、字幕、ライブラリ、ファイルマネージャー、ウィジェット、パーソナライズ、言語、バックアップ。" >}}
 

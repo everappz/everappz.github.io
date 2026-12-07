@@ -51,15 +51,15 @@ Partilhe uma **ligação** simples e a outra pessoa só tem de a abrir num naveg
 
 Esta é a forma mais rápida de entregar ficheiros a alguém noutra plataforma. Windows, um Chromebook, um telemóvel Android, um portátil antigo: se tiver um navegador, consegue obter os seus ficheiros.
 
-## Use-o como unidade de rede
+## Utilize-o como unidade de rede
 
 Ligue-se a partir do **Finder num Mac**, do **Windows** ou do **Linux** por WebDAV e o seu dispositivo aparece como um disco de rede normal. **Arraste e largue nos dois sentidos:** copie ficheiros do computador para o dispositivo ou traga-os de volta. Sem iTunes, sem cabos, sem conta na nuvem.
 
-É a forma limpa de mover uma pasta grande para o telemóvel ou de descarregar fotografias e vídeos do telemóvel para um portátil, usando as ferramentas que o computador já tem.
+É a forma limpa de mover uma pasta grande para o telemóvel ou de transferir fotografias e vídeos do telemóvel para um portátil, com as ferramentas que o computador já tem.
 
-## Sem Wi-Fi? Use o cabo
+## Sem Wi-Fi? Utilize o cabo
 
-Ligue o seu dispositivo a um **Mac com o mesmo cabo USB que usa para o carregar**. Os ficheiros passam diretamente pelo cabo, **mais rápido do que por Wi-Fi**, e continua a funcionar **num avião, num hotel ou em qualquer rede bloqueada** onde a partilha por Wi-Fi está impedida.
+Ligue o seu dispositivo a um **Mac com o mesmo cabo USB que utiliza para o carregar**. Os ficheiros passam diretamente pelo cabo, **mais rápido do que por Wi-Fi**, e continua a funcionar **num avião, num hotel ou em qualquer rede bloqueada** onde a partilha por Wi-Fi está impedida.
 
 A transferência por USB é a resposta para os momentos em que o Wi-Fi o deixa ficar mal: redes públicas que impedem os dispositivos de se verem, o Wi-Fi de convidados no trabalho ou simplesmente estar num avião. Ligue e a unidade está logo ali no Finder.
 
@@ -67,7 +67,7 @@ A transferência por USB é a resposta para os momentos em que o Wi-Fi o deixa f
 
 O Everdisk funciona também no sentido inverso. Encontre e ligue-se a servidores **DLNA, WebDAV, FTP e SFTP** na sua rede, incluindo caixas NAS e servidores multimédia. Navegue pelas pastas, transmita áudio e vídeo, transfira ficheiros e **crie pastas, carregue, renomeie, mova ou elimine** quando o servidor o permitir.
 
-Por isso, o Everdisk não é apenas uma unidade que partilha para o exterior. É também um cliente que usa para chegar ao restante armazenamento que já tem na sua rede.
+Por isso, o Everdisk não é apenas uma unidade que partilha para o exterior. É também um cliente que utiliza para chegar ao restante armazenamento que já tem na sua rede.
 
 ## Faça a gestão de tudo no seu dispositivo
 
@@ -87,8 +87,8 @@ Além disso, o Everdisk tem um conjunto completo de **ferramentas de PDF**:
 - O **Reconhecimento de texto (OCR)** transforma uma digitalização num PDF pesquisável ou exporta o texto para um ficheiro `.txt`.
 - A **Palavra-passe** define, altera ou remove a palavra-passe necessária para abrir um PDF.
 - As **Permissões** mostram o que o PDF permite (imprimir, copiar e mais).
-- A **Edição de metadados** altera ou limpa o título, o autor, as palavras-chave e outras informações do documento.
-- O **Achatamento** funde as anotações e os campos de formulário na página para que não possam ser alterados.
+- **Editar metadados** altera ou limpa o título, o autor, as palavras-chave e outras informações do documento.
+- **Achatar** funde as anotações e os campos de formulário na página para que não possam ser alterados.
 
 ## Reproduza na aplicação
 
@@ -100,7 +100,7 @@ Ative a sua **biblioteca completa de fotografias e música** e cada álbum e fai
 
 ## Envie ficheiros de volta
 
-Funciona nos dois sentidos. **Carregue fotografias e documentos de qualquer computador** diretamente para o seu dispositivo e adicione também pastas inteiras, tudo pela mesma ligação que já está a usar para partilhar.
+Funciona nos dois sentidos. **Carregue fotografias e documentos de qualquer computador** diretamente para o seu dispositivo e adicione também pastas inteiras, tudo pela mesma ligação que já está a utilizar para partilhar.
 
 ## Privado e seguro
 
@@ -138,11 +138,11 @@ O Everdisk é uma nova aplicação que transforma o seu iPhone ou iPad numa unid
 {{% /ls-details %}}
 
 {{% ls-details title="Quanto custa o Everdisk?" closed="true" %}}
-O Everdisk é uma transferência gratuita. Pode transformar o seu dispositivo numa unidade sem fios, partilhar os seus ficheiros de quatro formas, transmitir para uma TV, montar uma unidade de rede, transferir por USB, ligar-se a outros servidores, usar o gestor de ficheiros, digitalizar documentos e usar as ferramentas de PDF sem qualquer custo. Existe uma compra opcional e única Premium Lifetime, um único pagamento sem subscrição, que desbloqueia pastas partilhadas e ligações guardadas ilimitadas, conversão de fotografias e vídeos, portas personalizadas, início automático da partilha e personalização do dispositivo. Os preços podem variar consoante a região.
+O Everdisk é uma transferência gratuita. Pode transformar o seu dispositivo numa unidade sem fios, partilhar os seus ficheiros de quatro formas, transmitir para uma TV, montar uma unidade de rede, transferir por USB, ligar-se a outros servidores, utilizar o gestor de ficheiros, digitalizar documentos e utilizar as ferramentas de PDF sem qualquer custo. Existe uma compra opcional e única Premium Lifetime, um único pagamento sem subscrição, que desbloqueia pastas partilhadas e ligações guardadas ilimitadas, conversão de fotografias e vídeos, portas personalizadas, início automático da partilha e personalização do dispositivo. Os preços podem variar consoante a região.
 {{% /ls-details %}}
 
 {{% ls-details title="Preciso de instalar alguma coisa no outro dispositivo?" closed="true" %}}
-Não. É esse mesmo o objetivo. O outro dispositivo liga-se usando as ferramentas que já tem. Uma TV inteligente encontra sozinha a sua biblioteca por DLNA, qualquer computador ou telemóvel abre uma ligação num navegador web, e o Finder do Mac, o Windows e o Linux montam o seu dispositivo como uma unidade de rede por WebDAV. Nada para instalar do outro lado.
+Não. É esse mesmo o objetivo. O outro dispositivo liga-se através das ferramentas que já tem. Uma TV inteligente encontra sozinha a sua biblioteca por DLNA, qualquer computador ou telemóvel abre uma ligação num navegador web, e o Finder do Mac, o Windows e o Linux montam o seu dispositivo como uma unidade de rede por WebDAV. Nada para instalar do outro lado.
 {{% /ls-details %}}
 
 {{% ls-details title="Como transmito fotografias e vídeos para a minha TV?" closed="true" %}}
@@ -150,11 +150,11 @@ Coloque a sua TV ou leitor multimédia e o seu dispositivo na mesma rede Wi-Fi e
 {{% /ls-details %}}
 
 {{% ls-details title="Como ligo o Everdisk a partir do meu Mac ou PC?" closed="true" %}}
-O Everdisk faz o seu dispositivo aparecer como uma unidade de rede normal por WebDAV. Num Mac, abra o Finder e escolha Ir e depois Ligar ao servidor, e introduza o endereço WebDAV mostrado na aplicação. No Windows, mapeie uma unidade de rede usando o mesmo endereço. No Linux, ligue-se ao endereço WebDAV a partir do seu gestor de ficheiros. Depois de ligado, pode arrastar e largar nos dois sentidos. Se preferir não montar uma unidade, basta abrir a ligação HTTP em qualquer navegador web.
+O Everdisk faz o seu dispositivo aparecer como uma unidade de rede normal por WebDAV. Num Mac, abra o Finder e escolha Ir e depois Ligar ao servidor, e introduza o endereço WebDAV mostrado na aplicação. No Windows, mapeie uma unidade de rede com o mesmo endereço. No Linux, ligue-se ao endereço WebDAV a partir do seu gestor de ficheiros. Depois de ligado, pode arrastar e largar nos dois sentidos. Se preferir não montar uma unidade, basta abrir a ligação HTTP em qualquer navegador web.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso transferir ficheiros sem Wi-Fi?" closed="true" %}}
-Sim. Ligue o seu dispositivo a um Mac com o mesmo cabo USB que usa para o carregar e os ficheiros passam diretamente pelo cabo, mais rápido do que por Wi-Fi. Como não precisa de uma rede sem fios, isto continua a funcionar num avião, num hotel ou em qualquer rede bloqueada ou pública onde a partilha por Wi-Fi está impedida.
+Sim. Ligue o seu dispositivo a um Mac com o mesmo cabo USB que utiliza para o carregar e os ficheiros passam diretamente pelo cabo, mais rápido do que por Wi-Fi. Como não precisa de uma rede sem fios, isto continua a funcionar num avião, num hotel ou em qualquer rede bloqueada ou pública onde a partilha por Wi-Fi está impedida.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso enviar ficheiros de um iPhone para outro?" closed="true" %}}

@@ -17,11 +17,11 @@ Mengekspor terbaru, favorit, album, dan daftar putar Anda dari aplikasi ke file 
 
 ## Pilih Format
 
-Untuk mengekspor terbaru Anda, buka bagian 'Perpustakaan Musik' dan pilih item menu 'Terbaru'.
+Untuk mengekspor terbaru Anda, buka bagian 'Perpustakaan' dan pilih item menu 'Terbaru'.
 
 ![perpustakaan musik](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Di layar berikutnya, ketuk tombol 'Lainnya' di sudut kanan atas dan pilih 'Ekspor daftar lagu'.
+Di layar berikutnya, ketuk tombol 'Lainnya' di sudut kanan atas dan pilih 'Ekspor daftar'.
 
 ![ekspor terbaru](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Contohnya:
 
 ## Format M3U
 
-Selanjutnya, kami akan memandu Anda melalui ekspor daftar putar Anda ke format M3U, yang merupakan standar de facto untuk file daftar putar. Prasyarat utama untuk ekspor daftar putar yang berhasil adalah semua file dalam daftar putar harus berada di penyimpanan yang sama, baik itu layanan cloud seperti Google Drive Anda, file lokal, atau file di perangkat Anda. Untuk memulai proses ekspor, buka daftar putar mana pun dan ketuk tombol 'Lainnya' di sudut kanan atas, lalu pilih item menu 'Ekspor daftar lagu'.
+Selanjutnya, kami akan memandu Anda melalui ekspor daftar putar Anda ke format M3U, yang merupakan standar de facto untuk file daftar putar. Prasyarat utama untuk ekspor daftar putar yang berhasil adalah semua file dalam daftar putar harus berada di penyimpanan yang sama, baik itu layanan cloud seperti Google Drive Anda, file lokal, atau file di perangkat Anda. Untuk memulai proses ekspor, buka daftar putar mana pun dan ketuk tombol 'Lainnya' di sudut kanan atas, lalu pilih item menu 'Ekspor daftar'.
 
 ![layar daftar putar](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Di layar berikutnya, pilih format file 'M3U', di mana Anda akan menemukan dua opsi untuk 'Tipe lokasi file media':
+Di layar berikutnya, pilih format file 'M3U', di mana Anda akan menemukan dua opsi untuk 'Format jalur file multimedia':
 
 ![layar pilih format file ekspor](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ URL file media output akan terlihat seperti ini:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Setelah Anda memilih 'Tipe lokasi file media', ketuk 'Ekspor'. Aplikasi akan meminta Anda untuk memilih folder tujuan untuk mengekspor file M3U. Ketuk 'Selesai' untuk mengonfirmasi pilihan Anda.
+Setelah Anda memilih 'Format jalur file multimedia', ketuk 'Ekspor'. Aplikasi akan meminta Anda untuk memilih folder tujuan untuk mengekspor file M3U. Ketuk 'Selesai' untuk mengonfirmasi pilihan Anda.
 
 ![pilih folder](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Mengetuk ini akan menampilkan file yang diekspor di aplikasi.
 
 ![file m3u yang diekspor dalam daftar file](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Jika Anda memilih 'Jalur relatif' sebagai 'Tipe lokasi file media' di langkah sebelumnya, file output akan dalam format berikut:
+Jika Anda memilih 'Jalur relatif' sebagai 'Format jalur file multimedia' di langkah sebelumnya, file output akan dalam format berikut:
 
 ```
 #EXTM3U

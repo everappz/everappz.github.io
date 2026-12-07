@@ -16,7 +16,7 @@ readingTime: 2
 
 ## ¿Qué es un código promocional?
 
-Un código promocional es como un boleto dorado que te permite instalar una app de pago gratis o desbloquear compras dentro de la app sin gastar un centavo. Para obtener uno, simplemente contacta al desarrollador de la app. Así es cómo usarlo:
+Un código promocional es como un billete dorado que te permite instalar una app de pago gratis o desbloquear compras dentro de la app sin gastar un centavo. Para obtener uno, simplemente contacta al desarrollador de la app. Así es cómo usarlo:
 
 ## Cómo canjear un código promocional en iOS 11 o posterior
 

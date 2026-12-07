@@ -44,7 +44,7 @@ Transfer file secara nirkabel menggunakan browser desktop apa pun seperti yang d
 
 ## Antrian Transfer
 
-Di sudut kiri atas bilah navigasi, Anda akan menemukan tombol Transfer. Ketuk untuk mengakses antrian transfer, di mana Anda dapat memantau dan mengelola setiap unduhan dan unggahan — jeda, lanjutkan, coba ulang transfer yang gagal, dan lihat kemajuan terperinci per item. Anda juga dapat menyesuaikan kecepatan antrian transfer (tugas paralel maksimum) dan jenis jaringan di Pengaturan → Manajer File.
+Di sudut kiri atas bilah navigasi, Anda akan menemukan tombol Transfer. Ketuk untuk mengakses antrian transfer, di mana Anda dapat memantau dan mengelola setiap unduhan dan unggahan — jeda, lanjutkan, coba ulang transfer yang gagal, dan lihat kemajuan terperinci per item. Anda juga dapat menyesuaikan kecepatan antrian transfer (tugas paralel maksimum) dan jenis jaringan di Pengaturan → Pengelola file.
 
 ## Bagian Akses Cepat
 
@@ -73,13 +73,13 @@ Anda dapat menampilkan atau menyembunyikan toolbar atas menggunakan gerakan gese
 
 Di dalam layar File Lokal, Anda akan menemukan beberapa folder khusus yang digunakan Flacbox untuk mengatur konten.
 
-## Unduh
+## Unduhan
 
-Semua file yang diunduh dari layanan cloud storage akan muncul di sini secara default. Anda dapat menyesuaikan perilaku ini di Pengaturan → Manajer File → Simpan File yang Diunduh Ke.
+Semua file yang diunduh dari layanan cloud storage akan muncul di sini secara default. Anda dapat menyesuaikan perilaku ini di Pengaturan → Pengelola file → Simpan File yang Diunduh Ke.
 
-## Pemutar Audio
+## Cache Pemutaran
 
-Ini adalah folder cache pemutar audio. Secara default, pemutar audio mengunduh lagu-lagu berikutnya dalam antrian pemutar untuk menerapkan crossfade dan mengoptimalkan pemutaran. Anda dapat menonaktifkan cache pemutar audio di pengaturan aplikasi atau cukup hapus folder ini dari File Lokal untuk mengosongkan ruang.
+Ini adalah folder cache pemutar audio. Secara default, pemutar audio mengunduh lagu-lagu berikutnya dalam antrian pemutar untuk mengoptimalkan pemutaran. Anda dapat menonaktifkan cache pemutar audio di pengaturan aplikasi atau cukup hapus folder ini dari File Lokal untuk mengosongkan ruang.
 
 ## iCloud
 
@@ -87,7 +87,7 @@ Tempatkan file di folder ini, dan file tersebut akan disinkronkan di semua peran
 
 ## Folder Offline
 
-Ketika Anda membuat daftar putar, album, artis, atau folder online tersedia untuk penggunaan offline, semua file tersebut diunduh ke folder ini. Jika Anda perlu menonaktifkan mode offline untuk item tertentu, Anda dapat menggunakan menu Lebih banyak tindakan atau menghapus folder yang sesuai yang terletak di Folder Offline.
+Ketika Anda membuat daftar putar, album, artis, atau folder online tersedia untuk penggunaan offline, semua file tersebut diunduh ke folder ini. Jika Anda perlu menonaktifkan mode offline untuk item tertentu, Anda dapat menggunakan menu Tindakan lainnya atau menghapus folder yang sesuai yang terletak di Folder Offline.
 
 ## Dua Bagian yang Berbeda
 
@@ -99,21 +99,21 @@ Menampilkan file dan folder yang disimpan di direktori Dokumen aplikasi dan iClo
 
 ### File di iPhone / iPad / Mac Ini
 
-Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih **Buka File…** untuk memilih file atau **Buka Folder…** untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Menampilkan file yang terletak di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke aplikasi ini menggunakan pemilih file sistem. Untuk mengaktifkan pemilih, pilih **Buka file…** untuk memilih file atau **Buka folder…** untuk memilih folder. Instruksi terperinci tentang cara mengimpor musik lokal yang tersimpan di iPhone atau Mac Anda tersedia [di sini](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Folder Perangkat yang Terhubung" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke kontennya. Gunakan item menu **Hubungkan Folder** dan pilih folder yang terletak di perangkat Anda. Ketuk **Selesai**, dan aplikasi membuat tautan ke folder tersebut dengan akses baca / tulis, memungkinkan Anda mengelola file langsung dari aplikasi ini. Untuk memutuskan koneksi folder yang terletak di perangkat Anda, ketuk tombol **Lebih banyak tindakan** dan pilih **Putuskan Koneksi**.
+Anda juga dapat menghubungkan folder yang terletak di perangkat Anda dan memiliki akses cepat ke kontennya. Gunakan item menu **Hubungkan Folder** dan pilih folder yang terletak di perangkat Anda. Ketuk **Selesai**, dan aplikasi membuat tautan ke folder tersebut dengan akses baca / tulis, memungkinkan Anda mengelola file langsung dari aplikasi ini. Untuk memutuskan koneksi folder yang terletak di perangkat Anda, ketuk tombol **Tindakan lainnya** dan pilih **Putuskan folder**.
 
 ## Mengimpor File yang Terletak di Drive Flash USB yang Terhubung
 
 Instruksi terperinci tentang cara menghubungkan drive flash USB ke iPhone dan mendengarkan musik atau mengelola file yang ada di dalamnya tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
-## Lebih Banyak Tindakan
+## Tindakan lainnya
 
-Menu Lebih banyak tindakan untuk folder yang sedang dibuka terletak di sudut kanan atas dan menyediakan akses ke berbagai tindakan.
+Menu Tindakan lainnya untuk folder yang sedang dibuka terletak di sudut kanan atas dan menyediakan akses ke berbagai tindakan.
 
 - **Pilih** — beralih ke mode pemilihan untuk file dan folder.
 - **Folder Baru** — buat folder baru di dalam folder saat ini.
@@ -124,12 +124,12 @@ Menu Lebih banyak tindakan untuk folder yang sedang dibuka terletak di sudut kan
 
 ## Mode Pemilihan
 
-Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol **Lebih banyak tindakan** **"..."** pada bilah navigasi di sudut kanan atas dan memilih item menu **Pilih**. Ini menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centangnya. Anda dapat melakukan tindakan berikut pada file yang dipilih:
+Jika Anda perlu mengedit beberapa file, aktifkan mode pemilihan dengan mengetuk tombol **Tindakan lainnya** **"..."** pada bilah navigasi di sudut kanan atas dan memilih item menu **Pilih**. Ini menampilkan kotak centang di dekat setiap file. Pilih file yang diinginkan dengan mengetuk kotak centangnya. Anda dapat melakukan tindakan berikut pada file yang dipilih:
 
 - **Putar Berikutnya** — tambahkan file atau folder yang dipilih ke atas antrian pemutar dengan urutan sortir saat ini.
 - **Putar Nanti** — tambahkan file atau folder yang dipilih ke bagian bawah antrian pemutar.
-- **Tambah ke Perpustakaan Musik** — sertakan file atau folder yang dipilih dalam perpustakaan musik.
-- **Tambah ke Daftar Putar** — tambahkan file atau folder yang dipilih ke daftar putar.
+- **Tambahkan ke perpustakaan** — sertakan file atau folder yang dipilih dalam perpustakaan musik.
+- **Tambahkan ke daftar putar** — tambahkan file atau folder yang dipilih ke daftar putar.
 - **Salin** — buat salinan file atau folder yang dipilih.
 - **Unggah** — unggah file atau folder yang dipilih ke penyimpanan jarak jauh.
 - **Pindah** — pindahkan file atau folder yang dipilih ke lokasi yang berbeda di perangkat.
@@ -147,15 +147,15 @@ Untuk setiap file atau folder di aplikasi, beberapa tindakan tersedia, dapat dia
 - **Putar Semua** — ganti antrian pemutar dengan item dari folder yang dipilih.
 - **Putar Berikutnya** — tambahkan file atau folder ke atas antrian pemutar.
 - **Putar Nanti** — tambahkan file atau folder ke bagian bawah antrian pemutar.
-- **Tambah ke Perpustakaan Musik** — sertakan file atau folder yang dipilih dalam perpustakaan musik.
-- **Tambah ke Daftar Putar** — tambahkan file atau folder ke daftar putar.
-- **Tambah ke Favorit** — tandai file atau folder yang dipilih sebagai favorit.
-- **Mengedit tag audio** — buka editor tag bawaan untuk mengubah tag audio untuk file yang dipilih.
+- **Tambahkan ke perpustakaan** — sertakan file atau folder yang dipilih dalam perpustakaan musik.
+- **Tambahkan ke daftar putar** — tambahkan file atau folder ke daftar putar.
+- **Tambahkan ke favorit** — tandai file atau folder yang dipilih sebagai favorit.
+- **Edit tag audio** — buka editor tag bawaan untuk mengubah tag audio untuk file yang dipilih.
 - **Ganti Nama** — modifikasi nama file atau folder yang dipilih.
 - **Pindah** — pindahkan file atau folder yang dipilih ke lokasi yang berbeda di perangkat.
 - **Salin** — buat salinan file atau folder yang dipilih.
 - **Unggah** — unggah file atau folder yang dipilih ke penyimpanan jarak jauh.
-- **Tambah ke Arsip** — bundel file atau folder ke dalam satu file ZIP (fitur Premium).
+- **Tambahkan ke arsip** — bundel file atau folder ke dalam satu file ZIP (fitur Premium).
 - **Tampilkan di Finder** — untuk file yang diimpor dari Mac Anda, tindakan ini memperlihatkan direktori di Finder yang berisi file.
 - **Buka Di** — ekspor file ke aplikasi lain.
 - **Hapus** — hapus file atau folder dari perangkat. **Tindakan ini tidak dapat dibalik** dan Anda tidak dapat memulihkan file yang dihapus.
@@ -180,4 +180,4 @@ Dengan membuka pengaturan aplikasi dan pergi ke Personalisasi → Gaya Layar Fil
 Opsi yang tersedia:
 
 - **Menu Biasa** — menampilkan folder yang terletak di direktori Dokumen aplikasi secara langsung.
-- **Menu Dikelompokkan** — menampilkan konten layar yang dikelompokkan berdasarkan kategori (Akses Cepat, Folder Khusus, File di Aplikasi Ini, File di Perangkat Ini, dan sebagainya) untuk ikhtisar yang lebih rapi.
+- **Menu tergrup** — menampilkan konten layar yang dikelompokkan berdasarkan kategori (Akses Cepat, Folder Khusus, File di Aplikasi Ini, File di Perangkat Ini, dan sebagainya) untuk ikhtisar yang lebih rapi.

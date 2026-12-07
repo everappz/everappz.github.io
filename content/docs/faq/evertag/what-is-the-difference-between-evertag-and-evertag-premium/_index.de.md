@@ -58,7 +58,7 @@ Sobald du deine App aktualisierst, siehst du den Premium-Status-Bildschirm mit D
 - Unbegrenzte Favoriten
 - Unbegrenzte Tag-Suchen
 - Unbegrenzte Albumcover-Suchen
-- Vollständige UI-Personalisierung, einschließlich Icon und Theme
+- Vollständige UI-Personalisierung, einschließlich Themes
 
 | Funktionsbeschreibung                                                      | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Sobald du deine App aktualisierst, siehst du den Premium-Status-Bildschirm mit D
 | Dateien, die du als Favoriten markieren kannst                             | 10           | Unbegrenzt      |
 | Tägliche automatische Audio-Tag-Suchen (MusicBrainz)                      | 20           | Unbegrenzt      |
 | Tägliche automatische Albumcover-Suchen                                    | 20           | Unbegrenzt      |
-| Vollständige Personalisierung (benutzerdefiniertes App-Icon, Themes, Layout) | Nein       | Ja              |
+| Vollständige Personalisierung (Themes, Layout) | Nein       | Ja              |
 
-
-## Premium kostenlos ausprobieren
-
-Du kannst ein Upgrade auf die Premium-Version kostenlos, aber nur für eine begrenzte Zeit, über das Menü 'Premium kostenlos ausprobieren' durchführen. Schaue dir einfach eine Werbung an oder erzähle deinen Freunden von dieser App, um die Premium-Version kostenlos zu erhalten.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Was soll ich wählen?
 

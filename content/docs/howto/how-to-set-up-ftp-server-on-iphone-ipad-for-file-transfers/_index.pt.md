@@ -87,7 +87,7 @@ O Android não tem um navegador FTP de sistema, por isso use uma app:
 A app Ficheiros do iOS não inclui um cliente FTP, por isso use uma destas opções no segundo dispositivo:
 
 - **O próprio separador Dispositivos do Everdisk.** Abra o Everdisk, vá a **Dispositivos**, toque em **Nova ligação**, escolha **FTP** e introduza o endereço, por exemplo `ftp://192.168.1.20:2121`. Esta é a via mais simples.
-- **Uma app FTP dedicada** para iOS, usando o mesmo anfitrião, a porta 2121 e o início de sessão.
+- **Uma app FTP dedicada** para iOS, com o mesmo anfitrião, a porta 2121 e o início de sessão.
 
 ## Ligar outro equipamento: câmaras, TVs, routers e NAS
 
@@ -96,7 +96,7 @@ A app Ficheiros do iOS não inclui um cliente FTP, por isso use uma destas opç�
 - **Câmaras** que enviam fotografias por FTP podem enviá-las diretamente para o seu iPhone.
 - **Smart TVs, routers, caixas NAS e ferramentas de automação** que suportam FTP podem ligar-se da mesma forma.
 
-Aponte-os para o endereço Wi-Fi do seu iPhone, a porta **2121** e o seu início de sessão (ou Anónimo), usando o endereço mostrado no Everdisk.
+Aponte-os para o endereço Wi-Fi do seu iPhone, a porta **2121** e o seu início de sessão (ou Anónimo), com o endereço mostrado no Everdisk.
 
 ## Só de leitura ou de leitura e escrita
 
@@ -107,7 +107,7 @@ O interruptor **Edição de ficheiros** em Definições, Partilha, Acesso contro
 - **Ligar o FileZilla ao seu iPhone** e enviar um lote de ficheiros para o telemóvel de uma só vez.
 - **Deixar uma app ou dispositivo antigo que só fala FTP** aceder aos seus ficheiros quando nada mais se liga.
 - **Receber fotografias de uma câmara** que envia por FTP.
-- **Mover ficheiros entre um iPhone e um iPad** usando o separador Dispositivos do Everdisk no dispositivo que os recebe.
+- **Mover ficheiros entre um iPhone e um iPad** através do separador Dispositivos do Everdisk no dispositivo que os recebe.
 
 ## Algumas dicas
 
@@ -155,7 +155,7 @@ O seu iPhone é o servidor, e o iOS suspende as apps que ficam demasiado tempo e
 {{% /ls-details %}}
 
 {{% ls-details title="O Everdisk é gratuito?" closed="true" %}}
-Sim, o Everdisk é gratuito para transferir e o servidor FTP está incluído. Uma compra opcional Premium, feita uma única vez, adiciona extras como portas personalizadas e conversão de fotos e vídeos. Pode configurar o FTP e transferir ficheiros sem pagar.
+Sim, o Everdisk é gratuito para transferir e o servidor FTP está incluído. Uma compra opcional Premium, feita uma única vez, adiciona extras como portas personalizadas e conversão de fotografias e vídeos. Pode configurar o FTP e transferir ficheiros sem pagar.
 {{% /ls-details %}}
 
 Pronto para experimentar? [Transfira o Everdisk da App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) e ligue o seu primeiro cliente FTP em poucos minutos. Perguntas ou comentários? Envie-nos um email para **support@everappz.com**.

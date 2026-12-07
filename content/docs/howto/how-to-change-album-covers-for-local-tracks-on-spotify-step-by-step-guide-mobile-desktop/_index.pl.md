@@ -137,7 +137,7 @@ Możesz edytować metadane bezpośrednio z folderów bez importowania plików.
 #### iOS
 
 - Przejdź do **Pliki lokalne > Pliki na tym urządzeniu**
-- Dotknij **Podłącz folder**
+- Dotknij **Połącz folder**
 - W selektorze plików wybierz **folder Spotify** i dotknij **Otwórz**
 - Po dodaniu dotknij folderu, aby wyświetlić jego zawartość
 
@@ -150,7 +150,7 @@ Możesz edytować metadane bezpośrednio z folderów bez importowania plików.
 {{< /cards >}}
 
 - Dotknij **Wszystkie foldery urządzenia**
-- Dotknij **Podłącz folder**
+- Dotknij **Połącz folder**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Podłącz folder za pomocą selektora plików" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -186,11 +186,11 @@ Evertag obsługuje dwa tryby edycji:
 
 - **Tryb wsadowy**
   - Zaznacz i edytuj wiele plików jednocześnie
-  - Dotknij **Edytuj kilka plików jednocześnie** na dole ekranu
+  - Dotknij **Edytuj pliki jednocześnie** na dole ekranu
 
 ## Tryb pojedynczego pliku: tagi rozszerzone
 
-Aby wyświetlić **ponad 120 dodatkowych tagów**, przewiń na dół ekranu edytora tagów i dotknij **Pokaż tagi rozszerzone**.
+Aby wyświetlić **ponad 120 dodatkowych tagów**, przewiń na dół ekranu edytora tagów i dotknij **Wyświetl rozszerzone tagi**.
 
 Tagi obejmują:
 - Tagi MusicBrainz
@@ -282,7 +282,7 @@ Wymuś zamknięcie aplikacji Spotify i otwórz ją ponownie. Spotify buforuje me
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę edytować tagi dla wielu plików jednocześnie?" closed="true" %}}
-Tak. Evertag obsługuje edycję wsadową. Zaznacz wiele plików i dotknij «Edytuj kilka plików jednocześnie», aby zaktualizować tagi i okładki dla wszystkich zaznaczonych utworów naraz.
+Tak. Evertag obsługuje edycję wsadową. Zaznacz wiele plików i dotknij «Edytuj pliki jednocześnie», aby zaktualizować tagi i okładki dla wszystkich zaznaczonych utworów naraz.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy muszę kopiować pliki do folderu Spotify?" closed="true" %}}

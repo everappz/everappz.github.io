@@ -204,7 +204,7 @@ Questa versione è ideale per gli utenti che vogliono provare le funzionalità p
 **Evertag Premium (mensile, annuale o a vita)**  <br>
 L'aggiornamento a Premium rimuove la pubblicità e sblocca il pieno potenziale di Evertag. Ottieni accesso illimitato a tutte le funzionalità: modifica 120+ tag, modifica in blocco più file, correzione codifica e gestione preferiti illimitati. Puoi collegare servizi di archiviazione cloud illimitati, effettuare ricerche automatiche di tag illimitate e cercare copertine album illimitate.<br><br>
 
-Gli utenti Premium ottengono anche accesso alle impostazioni di personalizzazione complete, inclusa la possibilità di cambiare l'icona dell'app e il tema. Questo piano è ideale per collezionisti di musica, DJ o chiunque gestisca grandi librerie musicali su diversi dispositivi e piattaforme cloud.<br><br>
+Gli utenti Premium ottengono anche accesso alle impostazioni di personalizzazione complete, inclusa la possibilità di cambiare il tema. Questo piano è ideale per collezionisti di musica, DJ o chiunque gestisca grandi librerie musicali su diversi dispositivi e piattaforme cloud.<br><br>
 
 **Opzioni di prezzo**  <br>
 • Premium mensile — $1.99/mese  <br>
@@ -219,7 +219,7 @@ Ogni opzione premium include lo stesso set di funzionalità, così puoi sceglier
 Evertag utilizza solo SDK ufficiali e connessioni sicure per interagire con i servizi cloud collegati. Il tuo login e la tua password non sono accessibili all'applicazione. Tutte le richieste dall'applicazione al servizio cloud sono crittografate.<br>
 Quando inserisci login e password, l'applicazione ti mostra la pagina di autorizzazione ufficiale fornita dal provider del servizio cloud e tutto il processo di autorizzazione avviene al di fuori dell'applicazione. Il provider del servizio cloud invia un auth-token all'applicazione dopo l'autorizzazione riuscita e quel token viene utilizzato per effettuare chiamate API.<br><br>
 
-L'auth-token è una chiave digitale che permette alle applicazioni di terze parti di interagire con l'archiviazione cloud. L'auth-token è conservato sul tuo dispositivo in un archivio di sistema sicuro chiamato Keychain. Puoi scaricare i tuoi file dal servizio cloud collegato al dispositivo e quei file verranno posizionati nella directory "Documents" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il file manager integrato.<br>
+L'auth-token è una chiave digitale che permette alle applicazioni di terze parti di interagire con l'archiviazione cloud. L'auth-token è conservato sul tuo dispositivo in un archivio di sistema sicuro chiamato Keychain. Puoi scaricare i tuoi file dal servizio cloud collegato al dispositivo e quei file verranno posizionati nella directory "Documenti" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il file manager integrato.<br>
 L'applicazione non condivide alcuna informazione dall'account cloud collegato. Puoi revocare l'accesso al tuo account cloud in qualsiasi momento aprendo la pagina delle impostazioni dell'account nel tuo browser web.<br><br>
 
 Per revocare l'auth-token, accedi al tuo account nel browser web e naviga alla pagina delle impostazioni. Lì puoi trovare tutte le app di terze parti collegate al tuo account cloud e rimuovere qualsiasi di esse se non vuoi più usare quell'applicazione.<br><br>
@@ -229,7 +229,7 @@ Puoi anche scollegare gli account cloud collegati nell'applicazione e l'auth-tok
 {{% /ls-details %}}
 
 {{% ls-details title="Come modificare i metadati per la musica scaricata localmente su iPhone?" closed="true" %}}
-Una volta installata l'applicazione, apri la schermata "Local Files" e scorri verso il basso fino alla sezione "Files on this iPhone".<br>
+Una volta installata l'applicazione, apri la scheda "File" e scorri verso il basso fino alla sezione "Files on this iPhone".<br>
 Da lì, scegli "Open files..." se devi selezionare più file audio o "Open folder..." se vuoi selezionare una cartella musicale.<br>
 L'app scansionerà il contenuto della cartella e tutti i file audio trovati verranno selezionati.<br>
 Naviga alla tua cartella musicale, tocca "Open" per confermare la selezione e i file verranno aggiunti all'editor tag.<br>
@@ -238,8 +238,8 @@ Questi file verranno modificati direttamente dalla posizione selezionata senza e
 **Aggiungere una cartella del dispositivo per l'accesso rapido**<br>
 Semplifica il processo aggiungendo una cartella situata sul tuo dispositivo alla sezione di accesso rapido.<br>
 In questo modo, non dovrai ripetere i passaggi ogni volta che vuoi modificare i tag dei file nella cartella musicale.<br>
-Apri la schermata "Local files".<br>
-Scorri verso il basso fino alla sezione "Files on this device" e tocca "Connect a folder".<br>
+Apri la schermata "File locali".<br>
+Scorri verso il basso fino alla sezione "File su questo dispositivo" e tocca "Connettere una cartella".<br>
 Seleziona una cartella situata sul tuo dispositivo e tocca "Open" per confermare la selezione.<br>
 La tua cartella verrà aggiunta alla sezione "Files on this iPhone" fornendo accesso rapido ai tuoi file audio.<br><br>
 {{% /ls-details %}}
@@ -247,13 +247,13 @@ La tua cartella verrà aggiunta alla sezione "Files on this iPhone" fornendo acc
 {{% ls-details title="Come aggiungere testi ai brani in Evertag?" closed="true" %}}
 Puoi aggiungere testi incorporati alle tue tracce nell'app Evertag seguendo questi passaggi:<br><br>
 * Inizia a modificare un file audio toccandolo.<br>
-* Tocca "Show extended tags" per passare l'editor tag alla modalità avanzata.<br>
+* Tocca "Mostrare tag estesi" per passare l'editor tag alla modalità avanzata.<br>
 * Scorri verso il basso fino alla sezione "Lyrics unsynced" e tocca il campo di testo.<br>
 * Tocca la voce di menu "Add new page".<br>
-* Nella sezione "Language", seleziona la lingua del testo o lascia vuoto per usare l'inglese come predefinito.<br>
-* Nella sezione "Text", inserisci il testo in formato testo semplice o LRC con codici temporali. Un esempio è mostrato sullo schermo. Puoi anche trovare testi in formato LRC su [lyricsify.com](https://www.lyricsify.com/)<br>
-* Tocca "Done" per confermare le modifiche sia sulla schermata corrente che sulla schermata di modifica testi.<br>
-* Chiudi la schermata di modifica testi e tocca "Save" per applicare le modifiche al file corrente.<br><br>
+* Nella sezione "Lingua", seleziona la lingua del testo o lascia vuoto per usare l'inglese come predefinito.<br>
+* Nella sezione "Testo", inserisci il testo in formato testo semplice o LRC con codici temporali. Un esempio è mostrato sullo schermo. Puoi anche trovare testi in formato LRC su [lyricsify.com](https://www.lyricsify.com/)<br>
+* Tocca "Fatto" per confermare le modifiche sia sulla schermata corrente che sulla schermata di modifica testi.<br>
+* Chiudi la schermata di modifica testi e tocca "Salvare" per applicare le modifiche al file corrente.<br><br>
 
 Tutorial più dettagliato disponibile qui:<br>
 [Come modificare i testi per file audio su iPhone o MAC](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
@@ -263,10 +263,10 @@ Tutorial più dettagliato disponibile qui:<br>
 {{% ls-details title="Come trasferisco la musica dal computer a Evertag?" closed="true" %}}
 Puoi collegare il tuo computer o NAS personale usando SMB, WebDAV. In alternativa, usa iTunes File Sharing per trasferire la musica.<br><br>
 
-Per collegare un computer usando il protocollo **SMB**, tocca "Connect to cloud storage" → SMB.<br>
+Per collegare un computer usando il protocollo **SMB**, tocca "Connettere un'archiviazione cloud" → SMB.<br>
 Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato smb://computer-ip-address/shared-folder-name,<br>
-inserisci login e password e tocca "Done".<br>
-Se la connessione ha successo, vedrai l'archivio collegato nella sezione "Cloud storage".<br><br>
+inserisci login e password e tocca "Fatto".<br>
+Se la connessione ha successo, vedrai l'archivio collegato nella sezione "Archiviazione cloud".<br><br>
 
 Tutorial completo disponibile qui:<br>
 [Trasferisci i tuoi file dal computer all'iPhone usando il protocollo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -279,7 +279,7 @@ Tutorial completo disponibile qui:<br>
 
 **Wi-Fi Drive** è una tecnologia popolare che ti permette di trasferire file dal computer al dispositivo iOS in modalità wireless usando un browser desktop.<br>
 Per usare questa funzione, il dispositivo e il computer devono essere collegati alla stessa rete Wi-Fi.<br>
-Apri "Connections" → "Computer" → "Connect via Wi-Fi" e abilita il server.<br>
+Apri "File" → "Computer" → "Connettere utilizzando Wi-Fi" e abilita il server.<br>
 Successivamente, apri un browser desktop e inserisci l'URL dall'applicazione.<br>
 Puoi trascinare i file dal computer alla pagina web aperta e appariranno sul dispositivo.<br><br>
 
@@ -313,14 +313,14 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Come scaricare i file?" closed="true" %}}
 Prima di poter scaricare file audio e modificare tag audio, devi collegare un servizio di archiviazione cloud.<br>
-Apri la schermata "Connections" e aggiungi il tuo provider di archiviazione cloud.<br>
+Apri la scheda "File" e aggiungi il tuo provider di archiviazione cloud.<br>
 Una volta aggiunto, puoi iniziare a scaricare file nell'app.<br><br>
 
 Per scaricare file dal cloud:<br>
 – Apri il servizio di archiviazione cloud collegato.<br>
 – Naviga alla cartella che vuoi scaricare.<br>
-– Tocca il pulsante "More actions" ("...") nell'angolo in alto a destra e seleziona la voce di menu "Select".<br>
-– Scegli i file o le cartelle che vuoi scaricare e tocca l'azione "Download".<br>
+– Tocca il pulsante "Altre azioni" ("...") nell'angolo in alto a destra e seleziona la voce di menu "Selezionare".<br>
+– Scegli i file o le cartelle che vuoi scaricare e tocca l'azione "Scaricare".<br>
 {{% /ls-details %}}
 
 
@@ -335,11 +335,11 @@ Puoi anche modificare file audio archiviati localmente sul tuo dispositivo usand
 {{% /ls-details %}}
 
 {{% ls-details title="Come aggiornare automaticamente i metadati del file su un servizio cloud?" closed="true" %}}
-Una volta terminata la modifica dei metadati, tocca il pulsante "Save" nell'angolo in alto a destra per applicare le modifiche ai file selezionati.<br><br>
+Una volta terminata la modifica dei metadati, tocca il pulsante "Salvare" nell'angolo in alto a destra per applicare le modifiche ai file selezionati.<br><br>
 
 Se stai modificando un file archiviato nel cloud, l'app ti offre diverse opzioni per aggiornare i metadati del file. Questi comportamenti possono essere personalizzati nelle impostazioni:<br><br>
 
-• **Mostra messaggio di conferma** – Quando abilitato, l'app ti chiederà conferma prima di aggiornare il file nel cloud.<br>
+• **Mostrare messaggio di conferma** – Quando abilitato, l'app ti chiederà conferma prima di aggiornare il file nel cloud.<br>
 • **Aggiorna automaticamente i metadati del file** – Quando abilitato, l'app applicherà le modifiche al file cloud subito dopo il salvataggio.<br>
 • **Non aggiornare i metadati del file** – Quando abilitato, l'app salterà l'aggiornamento dei metadati del file cloud dopo la modifica.<br><br>
 
@@ -348,7 +348,7 @@ Puoi trovare e modificare queste opzioni nelle impostazioni di Evertag nella sez
 
 
 {{% ls-details title="Come aggiungere un nuovo account?" closed="true" %}}
-Per collegare un servizio cloud, apri la scheda "Connections" → seleziona la voce di menu "Connect to cloud storage" → scegli un servizio di archiviazione cloud dall'elenco → inserisci le tue credenziali e tocca "Done".<br><br>
+Per collegare un servizio cloud, apri la scheda "File" → seleziona la voce di menu "Connettere un'archiviazione cloud" → scegli un servizio di archiviazione cloud dall'elenco → inserisci le tue credenziali e tocca "Fatto".<br><br>
 
 Se riscontri problemi, assicurati che la tua connessione Internet sia attiva e ricontrolla login e password.<br><br>
 
@@ -363,14 +363,14 @@ Se devi modificare più file situati nella tua archiviazione cloud, attiva la mo
 Una volta attivata, appariranno caselle di controllo accanto a ciascun file. Puoi quindi eseguire azioni su singoli file o selezionare più file per applicare azioni in blocco.<br><br>
 
 Azioni disponibili per i file selezionati:<br>
-• <strong>Scarica</strong> – Scarica un file o una cartella dall'archiviazione cloud alla sezione "Local Files".<br>
+• <strong>Scarica</strong> – Scarica un file o una cartella dall'archiviazione cloud alla sezione "File in questa applicazione".<br>
 • <strong>Sposta</strong> – Sposta un file o una cartella in una cartella diversa nell'archiviazione cloud.<br>
 • <strong>Rinomina</strong> – Rinomina un file o una cartella nell'archiviazione remota.<br>
 • <strong>Elimina</strong> – Elimina permanentemente un file o una cartella dall'archiviazione cloud.<br>
 • <strong>Ordina</strong> – Ordina i file per nome, dimensione o data di modifica.<br>
 • <strong>Griglia/Elenco</strong> – Passa dalla vista tabella alla vista miniature.<br><br>
 
-Se non c'è abbastanza spazio per visualizzare tutte le opzioni, apparirà un pulsante "More actions". Toccalo per accedere all'elenco completo delle azioni disponibili.
+Se non c'è abbastanza spazio per visualizzare tutte le opzioni, apparirà un pulsante "Altre azioni". Toccalo per accedere all'elenco completo delle azioni disponibili.
 {{% /ls-details %}}
 
 
@@ -379,7 +379,7 @@ Con la "modalità batch", puoi modificare più file contemporaneamente e applica
 
 Per attivare la modalità batch:<br>
 • Scorri fino in fondo allo schermo.<br>
-• Tocca il pulsante "Edit several files simultaneously".<br><br>
+• Tocca il pulsante "Modificare file simultaneamente".<br><br>
 
 Questa modalità è particolarmente utile quando devi applicare lo stesso nome album, artista, genere o altri campi di metadati a più file audio.
 {{% /ls-details %}}

@@ -23,10 +23,10 @@ Ecranul este împărțit în secțiuni clar etichetate, astfel încât scalează
 ## Conectare la stocarea cloud
 
 - Deschideți fila Conexiuni.
-- Selectați Conectare la stocarea cloud din meniu.
+- Selectați Conectare la un serviciu de stocare în cloud din meniu.
 - Alegeți un serviciu de stocare cloud din listă.
 - Conectați-vă pe pagina oficială de autorizare a furnizorului (Evermusic nu vede niciodată parola dvs.).
-- Atingeți Finalizat.
+- Atingeți OK.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Selectorul furnizorului de stocare cloud" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -79,13 +79,13 @@ De asemenea, puteți conecta computerul, NAS-ul personal sau alte dispozitive de
 
 ## Conectare la calculator prin SMB
 
-- Atingeți "Conectare la stocarea cloud" → SMB.
+- Atingeți "Conectare la un serviciu de stocare în cloud" → SMB.
 - Introduceți adresa IP a calculatorului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-calculator/numele-folderului-partajat
 - Alegeți versiunea protocolului: Auto, SMB1, SMB2
 - Introduceți login-ul și parola (dacă este necesar)
-- Atingeți "Finalizat".
+- Atingeți "OK".
 
-Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea "Stocare cloud".  
+Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea "Stocare în cloud".  
 Un tutorial complet despre cum să conectați Mac-ul sau PC-ul dvs. folosind SMB este disponibil [aici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 {{< cards cols="1">}}
@@ -167,7 +167,7 @@ Instrucțiuni detaliate despre cum să utilizați iTunes File Sharing sunt dispo
 
 ## Conectarea unui card flash USB
 
-Dacă aveți un card SD, îl puteți conecta folosind un cititor de carduri lightning. Aplicația suportă în prezent cititoare de carduri certificate Apple și iXpand Flash Drives. Dacă aveți un iXpand Flash Drive — introduceți-l în portul lightning și deschideți aplicația. Veți vedea un mesaj 'Dispozitiv extern conectat' și informații despre dispozitiv. Pur și simplu atingeți pictograma flash drive-ului pentru a accesa folderul de muzică și atingeți orice fișier audio pentru a începe redarea. Avem instrucțiuni detaliate despre cum să conectați un card flash USB la iPhone și să ascultați muzică sau să gestionați fișierele aflate pe el, disponibile [aici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Dacă aveți un card SD, îl puteți conecta folosind un cititor de carduri lightning. Aplicația suportă în prezent cititoare de carduri certificate Apple și iXpand Flash Drives. Dacă aveți un iXpand Flash Drive — introduceți-l în portul lightning și deschideți aplicația. Veți vedea un mesaj 'Dispozitiv conectat' și informații despre dispozitiv. Pur și simplu atingeți pictograma flash drive-ului pentru a accesa folderul de muzică și atingeți orice fișier audio pentru a începe redarea. Avem instrucțiuni detaliate despre cum să conectați un card flash USB la iPhone și să ascultați muzică sau să gestionați fișierele aflate pe el, disponibile [aici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Manager de Fișiere
 
@@ -178,9 +178,9 @@ După ce ați conectat un serviciu de stocare cloud, atingeți pictograma acestu
 Bara de instrumente superioară, amplasată convenabil sub bara de navigare, oferă mai multe acțiuni utile pentru acces ușor. Puteți afișa sau ascunde această bară de instrumente folosind un simplu gest de glisare în jos. Iată acțiunile disponibile:
 
 - **Căutare**: această opțiune vă permite să efectuați o căutare rapidă în directorul curent, facilitând localizarea fișierelor sau folderelor specifice.
-- **Continuare Redare**: dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent. Este o modalitate convenabilă de a relua de unde ați rămas în biblioteca dvs. de muzică.
+- **Continuați redarea**: dacă este activat în setările aplicației, această funcție restaurează coada playerului audio și ultima poziție media pentru folderul curent. Este o modalitate convenabilă de a relua de unde ați rămas în biblioteca dvs. de muzică.
 - **Redare Toate**: selectând această acțiune, aplicația va scana folderul curent și subfolderele sale, adăugând toate fișierele audio găsite la o nouă coadă a playerului. Aceasta este utilă când doriți să redați toată muzica dintr-un anumit director.
-- **Amestecare Toate**: similar cu "Redare Toate", această acțiune scanează folderul curent și subfolderele sale, dar amestecă fișierele înainte de a le adăuga la coada playerului audio. Este o modalitate excelentă de a vă bucura de muzică într-o ordine aleatorie.
+- **Amestecați tot**: similar cu "Redare Toate", această acțiune scanează folderul curent și subfolderele sale, dar amestecă fișierele înainte de a le adăuga la coada playerului audio. Este o modalitate excelentă de a vă bucura de muzică într-o ordine aleatorie.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bara de Instrumente Superioară Dintr-un Folder Cloud" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -220,17 +220,17 @@ Când trebuie să gestionați mai multe fișiere în stocarea dvs. cloud pe Ever
 Lângă titlul fișierului, veți observa un simbol de puncte de suspensie "..." (trei puncte) — acesta servește ca meniu de acțiuni.  
 Atingeți-l pentru a dezvălui o listă de acțiuni disponibile:
 
-- **Redare Următoare**: optați pentru această acțiune pentru a insera fișierul ales în partea de sus a cozii playerului dvs., asigurând că se redă imediat după elementul care se redă în prezent.
+- **Redare în continuare**: optați pentru această acțiune pentru a insera fișierul ales în partea de sus a cozii playerului dvs., asigurând că se redă imediat după elementul care se redă în prezent.
 - **Redare Mai Târziu**: selectând această opțiune se adaugă fișierul în partea de jos a cozii playerului dvs., asigurând că se redă după coada existentă.
 - **Adăugare în Biblioteca de Muzică**: această acțiune vă permite să incorporați fișierul în biblioteca dvs. de muzică, făcându-l ușor accesibil și ordonat după artist, album, gen sau compozitor.
-- **Adăugare la o Listă de Redare**: folosiți această acțiune pentru a adăuga fișierul la o listă de redare existentă sau pentru a crea una nouă.
+- **Adăugați la lista de redare**: folosiți această acțiune pentru a adăuga fișierul la o listă de redare existentă sau pentru a crea una nouă.
 - **Editați etichetele audio**: selectând această opțiune, puteți accesa editorul de taguri integrat al Evermusic, permițându-vă să modificați tagurile audio pentru fișierul ales. Fișierul va fi temporar descărcat într-un director temporar și apoi încărcat în stocare după ce confirmați modificările.
-- **Adăugare la Preferințe**: această acțiune adaugă fișierul la lista dvs. de fișiere preferate pentru acces rapid și convenabil.
+- **Adăugați la favorite**: această acțiune adaugă fișierul la lista dvs. de fișiere preferate pentru acces rapid și convenabil.
 - **Descărcați**: alegeți această acțiune pentru a descărca fișierul sau folderul pe dispozitivul dvs., făcându-l accesibil pentru utilizare offline.
 - **Redenumire**: această opțiune vă permite să redenumiți fișierul direct pe stocarea de la distanță, permițând numirea personalizată a fișierelor.
 - **Mutare**: optați pentru această acțiune pentru a reloca fișierul într-un alt folder din stocarea dvs. cloud, ajutând la menținerea unei structuri organizate de fișiere.
-- **Deschide În**: folosiți această acțiune pentru a exporta fișierul în altă aplicație compatibilă. Fișierul va fi descărcat pe dispozitivul dvs. și apoi va apărea dialogul de Partajare.
-- **Șterge**: fiți precaut cu această acțiune, deoarece elimină permanent fișierul din stocarea dvs. cloud. Această ștergere nu poate fi anulată.
+- **Deschideți în**: folosiți această acțiune pentru a exporta fișierul în altă aplicație compatibilă. Fișierul va fi descărcat pe dispozitivul dvs. și apoi va apărea dialogul de Partajare.
+- **Ștergeți**: fiți precaut cu această acțiune, deoarece elimină permanent fișierul din stocarea dvs. cloud. Această ștergere nu poate fi anulată.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Meniu Mai multe acțiuni pentru un singur fișier" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -243,22 +243,22 @@ Dacă lista de acțiuni depășește spațiul disponibil pe ecran, defilați pur
 Pentru fiecare folder din stocarea dvs. cloud, aveți diverse acțiuni disponibile. Pentru a accesa aceste opțiuni, atingeți pur și simplu pictograma punctelor de suspensie "..." situată lângă titlul folderului. Dacă nu vedeți toate acțiunile, defilați în jos pentru a dezvălui mai multe opțiuni. Iată acțiunile disponibile:
 
 - **Redare Toate**: înlocuiți coada curentă a playerului cu toate elementele din folderul selectat.
-- **Redare Următoare**: adăugați întregul folder în partea de sus a cozii playerului, imediat după elementul care se redă în prezent.
+- **Redare în continuare**: adăugați întregul folder în partea de sus a cozii playerului, imediat după elementul care se redă în prezent.
 - **Redare Mai Târziu**: adăugați conținutul folderului în partea de jos a cozii playerului.
 - **Adăugare în Biblioteca de Muzică**: această acțiune integrează perfect conținutul folderului în biblioteca dvs. de muzică, făcându-l ușor accesibil și organizat după artist, album, gen sau compozitor.
-- **Adăugare la Listă de Redare**: puteți include întregul folder într-o listă de redare. Aveți și opțiunea de a crea o nouă listă de redare, iar numele folderului va fi atribuit automat.
-- **Adăugare la Preferințe**: folosiți această acțiune pentru a adăuga folderul la lista dvs. de fișiere preferate pentru acces rapid și convenabil.
+- **Adăugați la lista de redare**: puteți include întregul folder într-o listă de redare. Aveți și opțiunea de a crea o nouă listă de redare, iar numele folderului va fi atribuit automat.
+- **Adăugați la favorite**: folosiți această acțiune pentru a adăuga folderul la lista dvs. de fișiere preferate pentru acces rapid și convenabil.
 - **Activare modul offline**: activând modul offline pentru un folder selectat, aplicația depășește simpla descărcare. Scanează continuu modificările și, dacă fișiere noi sunt adăugate în folderul online, vor fi descărcate automat în aplicație.
 - **Descărcați**: descărcați tot conținutul folderului pe dispozitivul dvs. pentru acces offline.
 - **Redenumire**: redenumiți folderul direct pe stocarea de la distanță.
 - **Mutare**: relocați folderul într-o altă locație din stocarea dvs. cloud.
-- **Șterge**: fiți precaut cu această acțiune deoarece elimină permanent folderul și conținutul său din stocarea dvs. cloud. Această acțiune nu poate fi anulată.
+- **Ștergeți**: fiți precaut cu această acțiune deoarece elimină permanent folderul și conținutul său din stocarea dvs. cloud. Această acțiune nu poate fi anulată.
 
 
 ## Acces Rapid
 
 Secțiunea Acces Rapid este situată în partea de sus a ecranului. Vă oferă acces rapid la fișierele dvs. preferate și deschise recent din serviciile cloud conectate.
-Ori de câte ori deschideți un fișier sau folder din cloud, acesta este adăugat la lista "Deschise Recent". Pentru a șterge această listă, deschideți "Recente", atingeți butonul "Mai Multe Acțiuni" și alegeți "Ștergere Listă". De asemenea, puteți marca folderele profund imbricate ca Preferințe pentru a le accesa rapid fără a căuta prin structura de directoare.
+Ori de câte ori deschideți un fișier sau folder din cloud, acesta este adăugat la lista "Recente". Pentru a șterge această listă, deschideți "Recente", atingeți butonul "Mai Multe Acțiuni" și alegeți "Ștergere Listă". De asemenea, puteți marca folderele profund imbricate ca Favorite pentru a le accesa rapid fără a căuta prin structura de directoare.
 
 ## Alte Servicii
 

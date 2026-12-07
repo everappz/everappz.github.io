@@ -41,13 +41,13 @@ Evermusic je úplne zadarmo a dostupný pre iPhone aj iPad, kompatibilný so zar
 
 ### Pripojte Dropbox
 
-Po nainštalovaní Evermusic otvorte kartu **Pripojenia** → **Pripojiť cloudovú službu**, vyberte **Dropbox** zo zoznamu dostupných cloudových účtov a pridajte svoj účet. Autorizovať sa môžete pomocou natívnej aplikácie alebo webového formulára s prihlasovacím menom a heslom. Toto pripojenie je bezpečné a Evermusic nemá prístup k vášmu účtu ani údajom.
+Po nainštalovaní Evermusic otvorte kartu **Pripojenia** → **Pripojiť cloudové úložisko**, vyberte **Dropbox** zo zoznamu dostupných cloudových účtov a pridajte svoj účet. Autorizovať sa môžete pomocou natívnej aplikácie alebo webového formulára s prihlasovacím menom a heslom. Toto pripojenie je bezpečné a Evermusic nemá prístup k vášmu účtu ani údajom.
 
 ## Vychutnajte si hudbu
 
 ### Neobmedzená hudobná knižnica
 
-Pripojte neobmedzený počet cloudových účtov. Evermusic prehľadáva pripojené úložiská na audio súbory (MP3, WAV a ďalšie) a všetky nájdené skladby sa zobrazia na karte **Hudobná knižnica**. Stačí ťuknúť na prehranie.
+Pripojte neobmedzený počet cloudových účtov. Evermusic prehľadáva pripojené úložiská na audio súbory (MP3, WAV a ďalšie) a všetky nájdené skladby sa zobrazia na karte **Knižnica**. Stačí ťuknúť na prehranie.
 
 ### Vylepšite svoj zážitok z počúvania
 
@@ -57,7 +57,7 @@ Evermusic obsahuje vstavaný 10-pásmový ekvalizér s predvoľbami, predzosilň
 
 ### Offline prístup
 
-Stiahnite si obľúbené skladby na offline prehrávanie výberom **Stiahnuť** v ponuke možností. Evermusic tiež obsahuje **vyrovnávaciu pamäť prehrávača** — všetky nedávno prehrané súbory sú dostupné offline v sekcii **Súbory**. K dispozícii sú aj offline prehrávače; stačí povoliť **Dostupné offline** pre akýkoľvek prehrávač.
+Stiahnite si obľúbené skladby na offline prehrávanie výberom **Stiahnuť** v ponuke možností. Evermusic tiež obsahuje **vyrovnávaciu pamäť prehrávača** — všetky nedávno prehrané súbory sú dostupné offline v sekcii **Súbory**. K dispozícii sú aj offline prehrávače; stačí zvoliť **Povoliť offline režim** pre akýkoľvek prehrávač.
 
 ## Upravujte audio súbory ako profesionál
 

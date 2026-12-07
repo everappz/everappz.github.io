@@ -47,10 +47,10 @@ Za vaše **lokalne datoteke Flacbox unaprijed skenira biblioteku** pa se reprodu
 
 Četiri predloška pokrivaju uobičajene slučajeve:
 
-- **Blago** — nježno izjednačavanje (cilj −20 LUFS, do +6 dB pojačanja).
-- **Standardno** — zadana postavka, glasnoća u streaming stilu (cilj −16 LUFS, do +12 dB pojačanja za tihe pjesme).
-- **Snažno** — agresivno usklađivanje za vrlo miješane biblioteke (cilj −14 LUFS, do +18 dB).
-- **Noćno** — tiše i dosljedno za večernje slušanje pri niskoj glasnoći (cilj −23 LUFS).
+- **Light** — nježno izjednačavanje (cilj −20 LUFS, do +6 dB pojačanja).
+- **Standard** — zadana postavka, glasnoća u streaming stilu (cilj −16 LUFS, do +12 dB pojačanja za tihe pjesme).
+- **Strong** — agresivno usklađivanje za vrlo miješane biblioteke (cilj −14 LUFS, do +18 dB).
+- **Night** — tiše i dosljedno za večernje slušanje pri niskoj glasnoći (cilj −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Novi paket audio efekata
 
@@ -63,8 +63,8 @@ Flacbox 7.6 dodaje paket od **jedanaest audio efekata u stvarnom vremenu** koje 
 - **Flanger** — meko, „whoosh” zavijanje poput mlaznog aviona koje stvara modulirana kratka odgoda.
 - **Phaser** — glatko, kovitlavo kretanje kroz frekvencijski spektar.
 - **Auto-wah** — filtarsko pomicanje vođeno anvelopom koje reagira na dinamiku glazbe.
-- **Distorzija** — od suptilne topline i hrapavosti do potpunog lo-fi karaktera.
-- **Kompresor** — izjednačava glasne i tihe dionice za kontroliraniji, istaknutiji zvuk.
+- **Distortion** — od suptilne topline i hrapavosti do potpunog lo-fi karaktera.
+- **Compressor** — izjednačava glasne i tihe dionice za kontroliraniji, istaknutiji zvuk.
 - **Stereo rotacija** — pomiče zvuk kroz stereo polje za prostranu, pokretljivu sliku.
 - **Crossfeed** — miješa malo svakog kanala u onaj drugi kako bi snimke s naglašenim panoramiranjem zvučale **prirodnije na slušalicama**, bliže tome kako čujete prave zvučnike u prostoriji.
 
@@ -89,7 +89,7 @@ Za slušatelje koji žele zaći dublje, Flacbox 7.6 uvodi **DSP procesor u stvar
 11. **Tremolo** — ritmična modulacija glasnoće.
 12. **Delay** — jeka na DSP razini koju možete postaviti bilo gdje u lancu.
 13. **Ring modulator** — metalne, zvonolike, eksperimentalne teksture.
-14. **Stereo širina** — sužava ili proširuje stereo sliku.
+14. **Stereo width** — sužava ili proširuje stereo sliku.
 
 Zajedno s [10-pojasnim ekvilizatorom](#refreshed-design) i [paketom efekata](#new-audio-effects-suite), DSP procesor pretvara Flacbox u pravu **mobilnu audio radnu stanicu** za vašu lossless biblioteku.
 
@@ -152,7 +152,7 @@ Flacbox ostaje hi-res i lossless player, koji obrađuje **FLAC, DSD, APE, ALAC, 
 {{% /ls-details %}}
 
 {{% ls-details title="Kako automatsko izjednačavanje glasnoće radi u Flacboxu?" closed="true" %}}
-Flacbox 7.6 koristi **mjerenje loudnessa EBU R128** (standard ITU-R BS.1770) kako bi pjesme s različitih albuma zadržao na dosljednoj percipiranoj glasnoći, tako da ne morate podešavati glasnoću između pjesama. Za **lokalne datoteke vaša se biblioteka unaprijed skenira** pa se reprodukcija otvara već izjednačena — nema odgode dok aplikacija mjeri loudness nakon što pjesma počne. Dostupna su četiri predloška — **Blago** (−20 LUFS), **Standardno** (−16 LUFS), **Snažno** (−14 LUFS) i **Noćno** (−23 LUFS) — i radi kroz miješane biblioteke, kompilacije i nasumične sesije.
+Flacbox 7.6 koristi **mjerenje loudnessa EBU R128** (standard ITU-R BS.1770) kako bi pjesme s različitih albuma zadržao na dosljednoj percipiranoj glasnoći, tako da ne morate podešavati glasnoću između pjesama. Za **lokalne datoteke vaša se biblioteka unaprijed skenira** pa se reprodukcija otvara već izjednačena — nema odgode dok aplikacija mjeri loudness nakon što pjesma počne. Dostupna su četiri predloška — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) i **Night** (−23 LUFS) — i radi kroz miješane biblioteke, kompilacije i nasumične sesije.
 {{% /ls-details %}}
 
 {{% ls-details title="Koji su audio efekti u Flacboxu 7.6?" closed="true" %}}

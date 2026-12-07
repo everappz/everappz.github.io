@@ -72,7 +72,7 @@ Synology QuickConnect IDは、ポート転送などの複雑なネットワー�
 
 ![接続](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. **クラウドサービスを接続**を選択し、**Synology Drive**を選択します。
+2. **クラウドストレージを接続する**を選択し、**Synology Drive**を選択します。
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ DSM 4.2から、Synologyはセキュリティを強化するために**2段階�
 
 ## ステップ6：音楽を閲覧して再生する
 
-1. 接続すると、デバイスが**接続済みデバイス**リストに表示されます。
+1. 接続すると、サーバーが**クラウドストレージ**セクションに表示されます。
 
 ![接続済みデバイス](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ DSM 4.2から、Synologyはセキュリティを強化するために**2段階�
 
 ## ステップ7：接続済みクラウドフォルダを音楽ライブラリに追加する
 
-1. アプリの**音楽ライブラリ**セクションを開きます。
-2. **音楽を追加**を選択し、**接続**を選択します。
+1. アプリの**ライブラリ**セクションを開きます。
+2. **その他のアクション**ボタンをタップし、**ファイルを追加する**を選択して**接続**を選択します。
 3. 接続済みのNASサーバーを選択し、**ミュージック**フォルダを選択します。**完了**をタップします。
 4. アプリが音楽フォルダをスキャンし、サポートされているオーディオファイルを音楽ライブラリに追加します。メタデータが読み込まれ、トラックがアルバム、アーティスト、ジャンルごとにグループ化されます。
 

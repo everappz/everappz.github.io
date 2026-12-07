@@ -14,7 +14,7 @@ readingTime: 5
 ---
 
 
-The **Tag Editor** is the main screen of the Evertag app where you can view and edit audio file metadata. Open this screen by tapping a file from the **Local Files** section or from any connected **cloud storage** account.
+The **Tag Editor** is the main screen of the Evertag app where you can view and edit audio file metadata. On iPhone it is the **Editor** tab. Open this screen by tapping a file from the **Files** tab or from any connected **cloud storage** account.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -29,7 +29,7 @@ Evertag provides two editing modes:
 
 - **Batch mode**  
   - Edit multiple files at once and apply shared metadata.  
-  - To activate, scroll to the bottom and tap **Edit several files simultaneously**.
+  - To activate, scroll to the bottom and tap **Edit files simultaneously**.
 
 ## Single-File Mode
 
@@ -147,7 +147,7 @@ Extra editing options are available via the toolbar beneath the artwork view.
 This action activates the smart tag search engine, which finds and fills in complete metadata for your audio file based on the existing information.  
 The app uses the MusicBrainz database — one of the most comprehensive tag databases — with over **50 million** tracks.
 
-### Search Album Cover
+### Search Album Artwork
 
 Use metadata to search the web for the correct album artwork.  
 
@@ -167,13 +167,13 @@ You can adjust how cover images are scaled in the app’s settings.
 
 ### Save Album Artwork
 
-This action saves the current album artwork to the **Documents** folder, so you can reuse it later.
+This action saves the current album artwork as an image file to a folder you select, so you can reuse it later.
 
 ### Normalize Encoding
 
 This action will normalize the text encoding of all tags in the audio file’s metadata. It’s especially helpful if you're switching from a Windows PC, where files may use different encodings that appear as unreadable or garbled characters on a Mac.
 
-### Manual Tags Search
+### Manual Search Audio Tags
 
 Search for album metadata manually using the MusicBrainz database.  
 
@@ -214,7 +214,7 @@ Select how album covers should be scaled when saved into audio files. You can di
 - **ID3v2.4** — When enabled, the app saves tags in the ID3v2.4 format when possible. Disable to fall back to the more widely-supported ID3v2.3 if your audio tags aren't displayed correctly on older players or devices.
 - **Duplicate tags** — When enabled, common metadata fields are duplicated into both tag sections of the file. This improves compatibility with older audio players, but in most cases is not required.
 
-### Cloud File Metadata Update Options
+### Update Online Files
 
 You can control how the app updates metadata for audio files stored in cloud services:
 
@@ -237,6 +237,6 @@ Choose what happens to locally downloaded copies of cloud files after editing:
 - **Do not delete downloaded file**  
   Keep the downloaded file on your device after editing.
 
-### Main Screen Buttons
+### Buttons on the Main Screen
 
 Customize which actions appear on the main screen of the tag editor (Auto-search audio tags, Manual search audio tags, Search album artwork, Save album artwork, Normalize encoding, Delete audio tags). You can also toggle **Show extended tags** and **Edit files simultaneously** so the editor always opens in your preferred mode.

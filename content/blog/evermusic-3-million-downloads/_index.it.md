@@ -72,7 +72,7 @@ Gestisci l'intera collezione audio direttamente nell'app:
 
 - Rinomina, sposta, elimina, carica e scarica file
 - Organizza le cartelle all'interno di qualsiasi archiviazione cloud collegata
-- Condividi file con altre app usando **Apri in**
+- Condividi file con altre app usando **Aprire in**
 
 ### Editor tag ID3
 

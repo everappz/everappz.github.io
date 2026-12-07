@@ -82,7 +82,7 @@ readingTime: 3
 
 ### 3. הדביקו את ה-URL במחולל
 
-חזרו אל [archivetom3u.com](https://archivetom3u.com) והדביקו את ה-URL שהועתק בשדה הקלט.
+חזרו אל [archivetom3u.com](https://archivetom3u.com) והדביקו את ה-URL שהועתק בשדה הקלטו.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="הדביקו את כתובת ה-URL של הפריט במחולל M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/3.archive-to-m3u-paste-item-url.webp" >}}
@@ -134,7 +134,7 @@ readingTime: 3
 
 ### 2. ייבאו את רשימת ההשמעה
 
-לחצו על **Add Playlist**, ואז בחרו **Import Playlist**.
+לחצו על כפתור **הפלוס (+)**, ואז בחרו **ייבוא רשימת השמעה**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="לחצו על Import Playlist להוספת ה-M3U שהורד" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Evermusic יכולה לגשת לקבצים רק אם תאפשרו גישה בר�
 
 לאחר חיבור התיקייה, מצאו ובחרו את קובץ ה-`.m3u` שלכם.
 
-לחצו על **Done** לאישור הבחירה.
+לחצו על **סיום** לאישור הבחירה.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="בחרו את קובץ רשימת ההשמעה M3U מהתיקייה" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

@@ -40,7 +40,7 @@ När uppladdningen är klar öppnar du Evermusic, Flacbox eller Evertag på din 
 
 ### Steg 4.1: Öppna Anslutningar
 
-Öppna fliken **Anslutningar** och tryck på **Anslut en molntjänst**.
+Öppna fliken **Anslutningar** och tryck på **Anslut en molnlagring**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

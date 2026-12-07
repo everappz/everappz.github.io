@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Podsumowanie:** Evermusic i Flacbox obsługują import plików list odtwarzania M3U, M3U8 i CUE z pamięci w chmurze, lokalnych plików aplikacji lub urządzenia. Przejdź do Listy odtwarzania > Więcej > Importuj listę odtwarzania, wybierz źródło, wybierz plik, a aplikacja automatycznie utworzy listę odtwarzania.
+**Podsumowanie:** Evermusic i Flacbox obsługują import plików list odtwarzania M3U, M3U8 i CUE z pamięci w chmurze, lokalnych plików aplikacji lub urządzenia. Przejdź do Playlisty > Więcej > Importuj playlistę, wybierz źródło, wybierz plik, a aplikacja automatycznie utworzy listę odtwarzania.
 
 M3U, co oznacza MP3 URL lub Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, to format pliku komputerowego używany do multimedialnych list odtwarzania. Jednym z jego głównych zastosowań jest tworzenie plików list odtwarzania z pojedynczym wpisem wskazujących na strumienie w Internecie. Pliki te oferują wygodny dostęp do treści strumieniowych i są powszechnie używane do pobierania, wysyłania e-maili i słuchania radia internetowego.
 
@@ -20,7 +20,7 @@ Ponadto pliki M3U mogą zawierać komentarze poprzedzone znakiem "#". W rozszerz
 
 W naszych aplikacjach Evermusic i Flacbox zaimplementowaliśmy funkcjonalność importu plików M3U, eliminując potrzebę ręcznego tworzenia list odtwarzania. Ten przewodnik przeprowadzi Cię przez import list odtwarzania z pamięci w chmurze, plików lokalnych lub plików na urządzeniu bezpośrednio do aplikacji.
 
-Najpierw przejdź do sekcji 'Listy odtwarzania'. Następnie dotknij przycisku 'Więcej' w prawym górnym rogu. Z menu, które się pojawi, wybierz opcję 'Importuj listę odtwarzania'.
+Najpierw przejdź do sekcji 'Playlisty'. Następnie dotknij przycisku 'Więcej' w prawym górnym rogu. Z menu, które się pojawi, wybierz opcję 'Importuj playlistę'.
 
 ![akcja importu listy odtwarzania](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -32,7 +32,7 @@ Na następnym ekranie wybierz lokalizację pliku. Obsługiwane opcje to:
 
 ![wybierz lokalizację pliku](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Wybierzmy połączoną pamięć w chmurze i otwórzmy folder zawierający plik listy odtwarzania. Obsługiwane rozszerzenia plików list odtwarzania to M3U, M3U8 i CUE. Wybierz plik listy odtwarzania i dotknij 'Zrobione', aby potwierdzić wybór.
+Wybierzmy połączoną pamięć w chmurze i otwórzmy folder zawierający plik listy odtwarzania. Obsługiwane rozszerzenia plików list odtwarzania to M3U, M3U8 i CUE. Wybierz plik listy odtwarzania i dotknij 'Gotowe', aby potwierdzić wybór.
 
 ![wybierz plik M3U](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Jeśli jednak chcesz zaimportować listę odtwarzania znajdującą się na urzą
 
 Ze względu na polityki bezpieczeństwa aplikacja może uzyskać dostęp tylko do pliku wybranego za pomocą systemowego selektora plików. Jednak plik listy odtwarzania może zawierać linki do innych plików multimedialnych na urządzeniu. Aby zaimportować listę odtwarzania z urządzenia, musisz wybrać folder zawierający zarówno plik listy odtwarzania, jak i wszystkie powiązane pliki multimedialne. W takim przypadku aplikacja przeskanuje wybrany folder, znajdzie plik listy odtwarzania, zbuduje listę utworów i zaimportuje ją do biblioteki muzycznej.
 
-Dodatkowo możesz zaimportować wiele list odtwarzania jednocześnie, dotykając przycisku "Więcej akcji" i wybierając "Importuj listy odtwarzania z folderu". Aplikacja przeskanuje zawartość folderu, znajdzie obsługiwane pliki list odtwarzania i zaimportuje je do biblioteki.
+Dodatkowo możesz zaimportować wiele list odtwarzania jednocześnie, dotykając przycisku "Więcej akcji", wybierając "Importuj playlistę" i zaznaczając kilka plików list odtwarzania. Aplikacja zaimportuje wtedy wszystkie wybrane listy odtwarzania do biblioteki.
 
 ## Najczęściej zadawane pytania
 
@@ -97,7 +97,7 @@ Plik listy odtwarzania musi zawierać prawidłowe ścieżki do plików multimedi
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę zaimportować wiele list odtwarzania jednocześnie?" closed="true" %}}
-Tak. Użyj przycisku Więcej akcji i wybierz "Importuj listy odtwarzania z folderu". Aplikacja przeskanuje folder w poszukiwaniu wszystkich obsługiwanych plików list odtwarzania i zaimportuje je w jednym kroku.
+Tak. Użyj przycisku Więcej akcji, wybierz "Importuj playlistę" i zaznacz kilka plików list odtwarzania. Aplikacja zaimportuje je wszystkie w jednym kroku.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy muszę ręcznie tworzyć listy odtwarzania?" closed="true" %}}

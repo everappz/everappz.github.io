@@ -53,17 +53,6 @@ Flacbox는 일부 사용 제한이 있는 무료 버전과 인앱 구매를 통�
   width="600"
 >}}
 
-## 무료로 Premium 체험하기
-
-또한 **'무료로 Premium 체험하기'** 의 제한된 기회가 있습니다. '무료로 Premium 체험하기' 메뉴를 통해 이 기능에 접근할 수 있습니다. 광고를 시청하거나 앱을 친구들에게 알리는 것만으로 이 프로모션 기간 동안 무료로 Premium 버전을 잠금 해제할 수 있습니다. 이를 통해 재정적 부담 없이 프리미엄 기능을 경험할 기회를 제공합니다.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - 광고가 포함되어 음악 청취를 가끔 방해합니다.

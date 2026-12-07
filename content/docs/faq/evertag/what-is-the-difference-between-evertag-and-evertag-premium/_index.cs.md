@@ -58,7 +58,7 @@ Po upgradu aplikace se vám zobrazí obrazovka stavu Premium s podrobnostmi vaš
 - Neomezené oblíbené položky
 - Neomezená vyhledávání tagů
 - Neomezená vyhledávání obalů alb
-- Plné přizpůsobení uživatelského rozhraní, včetně ikony a motivu
+- Plné přizpůsobení uživatelského rozhraní, včetně motivů
 
 | Popis funkce | Evertag Free | Evertag Premium |
 |-------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Po upgradu aplikace se vám zobrazí obrazovka stavu Premium s podrobnostmi vaš
 | Soubory, které lze označit jako oblíbené | 10 | Neomezený |
 | Denní automatická vyhledávání audio tagů (MusicBrainz) | 20 | Neomezený |
 | Denní automatická vyhledávání obalů alb | 20 | Neomezený |
-| Plné přizpůsobení (vlastní ikona aplikace, motivy, rozvržení) | Ne | Ano |
+| Plné přizpůsobení (motivy, rozvržení) | Ne | Ano |
 
-
-## Vyzkoušejte Premium zdarma
-
-Verzi Premium si můžete upgradovat zdarma, ale pouze po omezenou dobu pomocí menu "Vyzkoušejte Premium zdarma". Stačí sledovat reklamu nebo říct přátelům o této aplikaci a získat verzi Premium zdarma.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Obrazovka vyzkoušení Premium zdarma v Evertagu" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Co si vybrat?
 

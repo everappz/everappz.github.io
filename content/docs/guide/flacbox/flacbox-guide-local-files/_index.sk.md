@@ -1,5 +1,5 @@
 ---
-title: "Lokálne súbory"
+title: "Miestne súbory"
 date: 2020-02-01
 description: "Naučte sa, ako spravovať offline hudbu pomocou Flacbox v sekcii Lokálne súbory na iPhone, iPad a Mac. Importujte súbory z cloudu, USB flash diskov, iTunes / Finder a Wi-Fi Drive. Spravujte sťahovania pomocou zabudovaného správcu súborov, konfigurujte prenosy a používajte offline priečinky na automatickú synchronizáciu."
 keywords: [
@@ -77,9 +77,9 @@ Na obrazovke Lokálne súbory nájdete niekoľko špeciálnych priečinkov, ktor
 
 Všetky súbory stiahnuté z cloudovej úložnej služby sa tu predvolene zobrazia. Toto správanie môžete prispôsobiť v Nastavenia → Správca súborov → Uložiť stiahnuté súbory do.
 
-## Audio prehrávač
+## Vyrovnávacia pamäť prehrávania
 
-Toto je priečinok cache audio prehrávača. Predvolene audio prehrávač sťahuje nadchádzajúce skladby vo fronte prehrávača, aby použil crossfade a optimalizoval prehrávanie. Cache audio prehrávača môžete vypnúť v nastaveniach aplikácie alebo jednoducho odstrániť tento priečinok z Lokálnych súborov na uvoľnenie miesta.
+Toto je priečinok cache audio prehrávača. Predvolene audio prehrávač sťahuje nadchádzajúce skladby vo fronte prehrávača, aby optimalizoval prehrávanie. Cache audio prehrávača môžete vypnúť v nastaveniach aplikácie alebo jednoducho odstrániť tento priečinok z Lokálnych súborov na uvoľnenie miesta.
 
 ## iCloud
 
@@ -105,7 +105,7 @@ Zobrazuje súbory nachádzajúce sa na vašom zariadení, ale v iných aplikáci
   {{< ls-card title="" subtitle="Flacbox — priečinky pripojeného zariadenia" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Môžete tiež pripojiť priečinok nachádzajúci sa na zariadení a mať rýchly prístup k jeho obsahu. Použite položku ponuky **Pripojiť priečinok** a vyberte priečinok nachádzajúci sa na zariadení. Klepnite na **Hotovo** a aplikácia vytvorí prepojenie na tento priečinok s prístupom na čítanie / zápis, čo vám umožní spravovať súbory priamo z tejto aplikácie. Ak chcete odpojiť priečinok nachádzajúci sa na zariadení, klepnite na tlačidlo **Viac akcií** a vyberte **Odpojiť**.
+Môžete tiež pripojiť priečinok nachádzajúci sa na zariadení a mať rýchly prístup k jeho obsahu. Použite položku ponuky **Pripojiť priečinok** a vyberte priečinok nachádzajúci sa na zariadení. Klepnite na **Hotovo** a aplikácia vytvorí prepojenie na tento priečinok s prístupom na čítanie / zápis, čo vám umožní spravovať súbory priamo z tejto aplikácie. Ak chcete odpojiť priečinok nachádzajúci sa na zariadení, klepnite na tlačidlo **Viac akcií** a vyberte **Odpojiť priečinok**.
 
 ## Import súborov z pripojených USB flash diskov
 
@@ -126,15 +126,15 @@ Ponuka Viac akcií pre aktuálne otvorený priečinok sa nachádza v pravom horn
 
 Ak potrebujete upraviť viac súborov, aktivujte režim výberu klepnutím na tlačidlo **Viac akcií** **„..."** na navigačnej lište v pravom hornom rohu a výberom položky ponuky **Vybrať**. Zobrazí sa zaškrtávacie políčko pri každom súbore. Vyberte požadované súbory klepnutím na ich zaškrtávacie políčka. Na vybraných súboroch môžete vykonať nasledujúce akcie:
 
-- **Prehrať ďalej** — pridá vybrané súbory alebo priečinky na začiatok fronty prehrávača s aktuálnym poradím zoradenia.
+- **Prehrať ako ďalšie** — pridá vybrané súbory alebo priečinky na začiatok fronty prehrávača s aktuálnym poradím zoradenia.
 - **Prehrať neskôr** — pridá vybrané súbory alebo priečinky na koniec fronty prehrávača s aktuálnym poradím zoradenia.
-- **Pridať do hudobnej knižnice** — zaradí vybrané súbory alebo priečinky do hudobnej knižnice.
-- **Pridať do prehrávača** — pridá vybrané súbory alebo priečinky do prehrávača.
+- **Pridať do knižnice** — zaradí vybrané súbory alebo priečinky do hudobnej knižnice.
+- **Pridať do zoznamu skladieb** — pridá vybrané súbory alebo priečinky do zoznamu skladieb.
 - **Kopírovať** — vytvorí kópiu vybraného súboru alebo priečinka.
 - **Nahrať** — nahrá vybraný súbor alebo priečinok na vzdialené úložisko.
 - **Presunúť** — premiestni vybraný súbor alebo priečinok na iné miesto na zariadení.
 - **Premenovať** — zmení názov vybraného súboru alebo priečinka.
-- **Vymazať** — odstráni vybraný súbor alebo priečinok zo zariadenia. **Táto akcia je nezvratná.**
+- **Odstrániť** — odstráni vybraný súbor alebo priečinok zo zariadenia. **Táto akcia je nezvratná.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — režim výberu v lokálnych súboroch" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -145,12 +145,12 @@ Ak potrebujete upraviť viac súborov, aktivujte režim výberu klepnutím na tl
 Pre každý súbor alebo priečinok v aplikácii je k dispozícii niekoľko akcií, dostupných klepnutím na tlačidlo **Viac** **„..."**. Ak nevidíte všetky akcie, posuňte nadol:
 
 - **Prehrať všetko** — nahradí frontu prehrávača položkami z vybraného priečinka.
-- **Prehrať ďalej** — pridá súbor alebo priečinok na začiatok fronty prehrávača.
+- **Prehrať ako ďalšie** — pridá súbor alebo priečinok na začiatok fronty prehrávača.
 - **Prehrať neskôr** — pridá súbor alebo priečinok na koniec fronty prehrávača.
-- **Pridať do hudobnej knižnice** — zaradí vybrané súbory alebo priečinky do hudobnej knižnice.
-- **Pridať do prehrávača** — pridá súbor alebo priečinok do prehrávača. Ak vytvoríte prehrávač z priečinka, názov prehrávača sa automaticky pridelí.
-- **Pridať k obľúbeným** — označí vybrané súbory alebo priečinky ako obľúbené.
-- **Upraviť audio tagy** — otvorí zabudovaný editor tagov na zmenu audio tagov pre vybraný súbor.
+- **Pridať do knižnice** — zaradí vybrané súbory alebo priečinky do hudobnej knižnice.
+- **Pridať do zoznamu skladieb** — pridá súbor alebo priečinok do zoznamu skladieb. Ak vytvoríte zoznam skladieb z priečinka, jeho názov sa automaticky pridelí.
+- **Pridať medzi obľúbené** — označí vybrané súbory alebo priečinky ako obľúbené.
+- **Upraviť audio značky** — otvorí zabudovaný editor tagov na zmenu audio tagov pre vybraný súbor.
 - **Premenovať** — zmení názov vybraného súboru alebo priečinka.
 - **Presunúť** — premiestni vybraný súbor alebo priečinok na iné miesto na zariadení.
 - **Kopírovať** — vytvorí kópiu vybraného súboru alebo priečinka.
@@ -158,7 +158,7 @@ Pre každý súbor alebo priečinok v aplikácii je k dispozícii niekoľko akci
 - **Pridať do archívu** — zabalí súbor alebo priečinok do jedného ZIP súboru (funkcia Premium).
 - **Zobraziť vo Finderi** — pre súbory importované z vášho Mac táto akcia odhalí adresár vo Finderi, ktorý obsahuje daný súbor.
 - **Otvoriť v** — exportuje súbor do inej aplikácie.
-- **Vymazať** — vymaže súbor alebo priečinok zo zariadenia. **Táto akcia je nezvratná** a vymazané súbory nie je možné obnoviť.
+- **Odstrániť** — vymaže súbor alebo priečinok zo zariadenia. **Táto akcia je nezvratná** a vymazané súbory nie je možné obnoviť.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — ďalšie akcie pre lokálny súbor" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
@@ -181,5 +181,5 @@ Podrobné pokyny na prehrávanie offline hudby vo Flacbox — vrátane sťahovan
 Otvorením nastavení aplikácie a prechodom do Personalizácia → Štýl obrazovky lokálnych súborov môžete konfigurovať prezentáciu Lokálnych súborov.
 Dostupné možnosti sú:
 
-- **Jednoduchá ponuka** — zobrazuje priečinky nachádzajúce sa v priečinku Dokumenty aplikácie priamo.
-- **Zoskupená ponuka** — zobrazuje obsah obrazovky zoskupený podľa kategórií (Rýchly prístup, Špeciálne priečinky, Súbory v tejto aplikácii, Súbory na tomto zariadení a podobne) pre prehľadnejší prehľad.
+- **Jednoduché menu** — zobrazuje priečinky nachádzajúce sa v priečinku Dokumenty aplikácie priamo.
+- **Zoskupené menu** — zobrazuje obsah obrazovky zoskupený podľa kategórií (Rýchly prístup, Špeciálne priečinky, Súbory v tejto aplikácii, Súbory v tomto zariadení a podobne) pre prehľadnejší prehľad.

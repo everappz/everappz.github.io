@@ -44,7 +44,7 @@ Postupujte podľa týchto krokov na pripojenie WD My Cloud Home k Evermusic:
    Prejdite cez úvodné/tutoriálové stránky, kým sa nedostanete na poslednú obrazovku nastavenia.
 
 4. **Pripojte sa ku cloudovému úložisku**  
-   Otvorte **Pripojenia**, klepnite na **Pripojiť ku cloudovému úložisku**, klepnite na **WD My Cloud Home** zo zoznamu dostupných cloudových úložných služieb.
+   Otvorte **Pripojenia**, klepnite na **Pripojiť cloudové úložisko**, klepnite na **WD My Cloud Home** zo zoznamu dostupných cloudových úložných služieb.
 
 5. **Zadajte svoje prihlasovacie údaje**  
    Prihláste sa pomocou prihlasovacích údajov, ktoré ste vytvorili pri registrácii zariadenia WD My Cloud Home na [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Budete mať plnú kontrolu nad súbormi, možnosť upravovať tagy, meniť rých
 
 ## Ako prehrávať hudbu na iPhone z WD MyCloud EX2 Ultra, WD MyCloud Mirror alebo akéhokoľvek iného úložiska WD MyCloud
 
-Keď pridáte pripojenie v aplikácii cez **Pripojenia > Pripojiť cloudovú službu > My Cloud Home**, je navrhnuté na oficiálnu podporu zariadení WD MyCloud Home.
+Keď pridáte pripojenie v aplikácii cez **Pripojenia > Pripojiť cloudové úložisko > My Cloud Home**, je navrhnuté na oficiálnu podporu zariadení WD MyCloud Home.
 
 Ak sa vám však podarilo pripojiť WD MyCloud EX2 Ultra, WD MyCloud Mirror alebo akékoľvek iné úložisko WD MyCloud, tu je obchádzka, ktorá vám pomôže ho používať.
 
@@ -73,7 +73,7 @@ Použite správcu súborov Evermusic na nahranie svojich skladieb do tohto prie�
 
 **Kroky:** 
 
-1. **Pripojte sa k úložisku WD MyCloud:** Prejdite na *Pripojenia > Pripojiť cloudovú službu > My Cloud Home*.
+1. **Pripojte sa k úložisku WD MyCloud:** Prejdite na *Pripojenia > Pripojiť cloudové úložisko > My Cloud Home*.
 2. **Vytvorte priečinok:** Na pripojenej cloudovej službe (viditeľný iba v aplikácii).
 3. **Nahrajte hudobné súbory:** Nahrajte lokálne zvukové súbory zo zariadenia do tohto priečinka.
 4. **Odstráňte lokálne súbory:** Po nahraní odstráňte originály zo zariadenia, ak je to potrebné.

@@ -61,7 +61,7 @@ Ogni volta che tocchi il pulsante **Segnalibro audio**, viene creato un nuovo se
 
 Per abilitare la continuazione fluida della riproduzione:
 
-1. Nell'app, vai su **Impostazioni > Lettore audio > Generale** e abilita **Salva stato del lettore audio**.  
+1. Nell'app, vai su **Impostazioni > Lettore audio > Generale** e abilita **Salvare la coda di riproduzione**. Per riprendere anche ogni file dal punto esatto in cui ti eri fermato, abilita **Salvare la posizione di riproduzione**.  
 2. Con questa impostazione abilitata, se l'app viene chiusa o scaricata, il widget mostrerà un pulsante di riproduzione attivo. Toccandolo riaprirà l'app in background e riprenderà la riproduzione dall'ultima posizione salvata.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Scegli Piccolo per riproduzione/pausa di base e preferiti. Scegli Medio se vuoi 
 {{% /ls-details %}}
 
 {{% ls-details title="Posso usare il widget per riprendere un audiolibro?" closed="true" %}}
-Sì. Abilita "Salva stato del lettore audio" nelle Impostazioni, e il widget riprenderà la riproduzione dalla tua ultima posizione anche dopo la chiusura dell'app.
+Sì. Abilita "Salvare la coda di riproduzione" e "Salvare la posizione di riproduzione" in Impostazioni > Lettore audio > Generale, e il widget riprenderà la riproduzione dalla tua ultima posizione anche dopo la chiusura dell'app.
 {{% /ls-details %}}
 
 {{% ls-details title="I widget sono disponibili su iPad?" closed="true" %}}

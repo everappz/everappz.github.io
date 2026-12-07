@@ -49,15 +49,15 @@ Utapate li se u moru glazbe na svom MAC-u ili PC-u i želite je uživati bez pro
 
 ## Korak 2: Dodajte svoje računalo automatski
 
-- Sada otvorite Evermusic i idite na karticu "Povezivanja" ("Mreža" ako koristite stariju verziju aplikacije).
-- Ako vidite svoje računalo u odjeljku "Dostupni uređaji" ("Dostupna dijeljenja" ako koristite stariju verziju aplikacije) i odabrali ste "Svi: Samo čitanje" u prethodnom koraku, jednostavno dodirnite svoje računalo i automatski će se povezati.
+- Sada otvorite Evermusic i idite na karticu "Veze" ("Mreža" ako koristite stariju verziju aplikacije).
+- Ako vidite svoje računalo nakon što dodirnete "Dostupni uređaji" u odjeljku "Lokalna mreža" ("Dostupna dijeljenja" ako koristite stariju verziju aplikacije) i odabrali ste "Svi: Samo čitanje" u prethodnom koraku, jednostavno dodirnite svoje računalo i automatski će se povezati.
 - Ako se to ne dogodi, možete dodati svoje računalo ručno.
 
 ![Evermusic - SMB podrška - Zaslon povezivanja računa](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Korak 3: Dodajte svoje računalo ručno
 
-- Dodirnite "Poveži cloud uslugu" ("Dodaj račun" ako koristite stariju verziju aplikacije)
+- Dodirnite "Povezati pohranu u oblaku" ("Dodaj račun" ako koristite stariju verziju aplikacije)
 - Odaberite "SMB" s popisa dostupnih poslužitelja na sljedećem zaslonu.
 - Na zaslonu postavki "SMB":
   - Unesite URL poslužitelja s putanjom dijeljene mape. Možete unijeti ime poslužitelja ili IP poslužitelja. Na primjer:
@@ -73,7 +73,7 @@ Utapate li se u moru glazbe na svom MAC-u ili PC-u i želite je uživati bez pro
 
 ![Evermusic - SMB podrška - Zaslon unosa vjerodajnica](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Nakon što povežete svoj SMB račun, pojavit će se u odjeljku "Cloud usluge" ("Računi"). Otvorite povezani račun dodirom na njega, navigirajte do glazbene mape i dodirnite bilo koju audio datoteku za pokretanje playera.
+Nakon što povežete svoj SMB račun, pojavit će se u odjeljku "Pohrana u oblaku" ("Računi"). Otvorite povezani račun dodirom na njega, navigirajte do glazbene mape i dodirnite bilo koju audio datoteku za pokretanje playera.
 
 ![Evermusic - SMB podrška - Zaslon otvaranja povezane mape](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Ako naiđete na probleme s pregledavanjem mapa ili reprodukcijom datoteka koje s
 Kao privremeno rješenje, pokušajte omogućiti SMB 1 na svom poslužitelju i u postavkama aplikacije. Alternativno, možete se povezati na svoj SMB poslužitelj koristeći izbornik za otvaranje datoteka sustava. Evo kako:
 
 1. Navigirajte do "Lokalne datoteke."
-2. Pomaknite se prema dolje do odjeljka "Datoteke na ovom uređaju" i dodirnite "Otvori datoteke..." ili "Otvori mape..."
+2. Pomaknite se prema dolje do odjeljka "Datoteke na ovom uređaju" i dodirnite "Otvoriti datoteke..." ili "Otvoriti mape..."
 3. Pronađite svoj poslužitelj i odaberite datoteke ili mape koje trebate.
 4. Dodirnite "Otvori" za potvrdu odabira.
 

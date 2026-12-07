@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Cara Mengaktifkan Last.fm di Evermusic atau Flacbox
 
-1. **Buka** Evermusic atau Flacbox, buka bagian **Koneksi** (di iPhone / iPad) atau bagian **Semua koneksi** di Mac.
-2. **Gulir** ke bagian **Layanan Lain** dan ketuk **Last.fm**.
-3. **Masukkan** nama pengguna dan kata sandi **Last.fm** Anda, lalu ketuk **Menghubungkan**. Jangan khawatir, aplikasi tidak menyimpan nama pengguna atau kata sandi Anda; aplikasi menyimpan token akses secara aman di keychain perangkat. Token ini digunakan untuk memperbarui riwayat mendengarkan Anda melalui API resmi Last.fm melalui koneksi yang aman.
+1. **Buka** Evermusic atau Flacbox dan buka **Pengaturan**.
+2. **Gulir** ke bagian **Preferensi aplikasi** dan ketuk **Last.fm**.
+3. **Masukkan** nama pengguna dan kata sandi **Last.fm** Anda, lalu ketuk **Hubungkan**. Jangan khawatir, aplikasi tidak menyimpan nama pengguna atau kata sandi Anda; aplikasi menyimpan token akses secara aman di keychain perangkat. Token ini digunakan untuk memperbarui riwayat mendengarkan Anda melalui API resmi Last.fm melalui koneksi yang aman.
 
 ![Cara Mengaktifkan Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Apa yang Terjadi Setelah Terhubung
 
-- Setelah terhubung, aplikasi akan menampilkan **10 lagu terakhir yang di-scrobble** dari profil Last.fm Anda.
+- Setelah terhubung, layar Last.fm menampilkan **Terhubung sebagai** dengan nama pengguna Last.fm Anda dan menjelaskan kapan sebuah trek di-scrobble: setelah selesai diputar, jika berdurasi minimal 30 detik, memiliki judul, dan memuat informasi artis atau album. Layar ini juga menampilkan tombol **Putuskan Koneksi**.
 - Mulai memutar lagu apa pun, dan aplikasi akan **secara otomatis memperbarui riwayat mendengarkan Anda** di Last.fm.
 - **Scrobbling Offline**: Jika Anda offline, aplikasi menyimpan riwayat pemutaran Anda secara lokal dan mengunggahnya ke Last.fm saat Anda kembali online.
 

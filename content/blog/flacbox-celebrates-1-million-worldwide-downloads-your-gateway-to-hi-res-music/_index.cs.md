@@ -43,7 +43,7 @@ Organizujte svou knihovnu pomocí playlistů **M3U** a **CUE**. Podpora CUE je o
 Vylaďte svůj poslechový zážitek:
 
 - 10 nastavitelných frekvenčních pásem
-- Předvolby specifické pro žánr (Rock, Jazz, Klasika a další)
+- Předvolby specifické pro žánr (Rock, Jazz, Classical a další)
 - Manuální ovládání pro přesné tvarování zvuku
 
 ### Offline přehrávání

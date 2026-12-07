@@ -41,23 +41,23 @@ Evermusic sepenuhnya gratis dan tersedia untuk iPhone dan iPad, kompatibel denga
 
 ### Hubungkan Dropbox Anda
 
-Setelah Evermusic terinstal, buka tab **Koneksi** → **Hubungkan layanan cloud**, pilih **Dropbox** dari daftar akun cloud yang tersedia, dan tambahkan akun Anda. Anda dapat mengotorisasi menggunakan aplikasi bawaan atau formulir web dengan nama pengguna dan kata sandi. Koneksi ini aman, dan Evermusic tidak mengakses akun atau data Anda.
+Setelah Evermusic terinstal, buka tab **Koneksi** → **Hubungkan penyimpanan cloud**, pilih **Dropbox** dari daftar akun cloud yang tersedia, dan tambahkan akun Anda. Anda dapat mengotorisasi menggunakan aplikasi bawaan atau formulir web dengan nama pengguna dan kata sandi. Koneksi ini aman, dan Evermusic tidak mengakses akun atau data Anda.
 
 ## Nikmati Musik Anda
 
 ### Perpustakaan Musik Tanpa Batas
 
-Hubungkan akun cloud tanpa batas. Evermusic memindai penyimpanan yang terhubung untuk file audio (MP3, WAV, dan lainnya), dan semua trek yang ditemukan muncul di tab **Perpustakaan Musik**. Cukup ketuk untuk memutar.
+Hubungkan akun cloud tanpa batas. Evermusic memindai penyimpanan yang terhubung untuk file audio (MP3, WAV, dan lainnya), dan semua trek yang ditemukan muncul di tab **Perpustakaan**. Cukup ketuk untuk memutar.
 
 ### Tingkatkan Pengalaman Mendengarkan Anda
 
-Evermusic dilengkapi equalizer 10-band bawaan dengan preset, preamplifier, dan bass booster. Penggemar buku audio dapat menggunakan **bookmark audio** dan kontrol **kecepatan pemutaran**. Ada juga **timer tidur**, kontrol layar kunci, dan dukungan streaming untuk **Google Chromecast** dan **Apple TV**.
+Evermusic dilengkapi equalizer 10-band bawaan dengan preset, preamplifier, dan bass booster. Penggemar buku audio dapat menggunakan **bookmark audio** dan kontrol **kecepatan pemutaran**. Ada juga **pengatur waktu tidur**, kontrol layar kunci, dan dukungan streaming untuk **Google Chromecast** dan **Apple TV**.
 
 ## Unduh untuk Pemutaran Offline
 
 ### Akses Offline
 
-Unduh trek favorit Anda untuk pemutaran offline dengan memilih **Unduh** di menu opsi. Evermusic juga menyertakan **cache pemutar** — semua file yang baru diputar dapat diakses secara offline dari bagian **File**. Daftar putar offline juga tersedia; cukup aktifkan **Tersedia Offline** untuk daftar putar mana pun.
+Unduh trek favorit Anda untuk pemutaran offline dengan memilih **Unduh** di menu opsi. Evermusic juga menyertakan **cache pemutar** — semua file yang baru diputar dapat diakses secara offline dari bagian **File**. Daftar putar offline juga tersedia; cukup pilih **Aktifkan mode offline** untuk daftar putar mana pun.
 
 ## Edit File Audio Seperti Profesional
 

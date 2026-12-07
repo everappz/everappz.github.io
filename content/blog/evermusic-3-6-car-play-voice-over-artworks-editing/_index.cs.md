@@ -35,7 +35,7 @@ Evermusic nyní funguje s Apple CarPlay. Přistupujte ke svým playlistům a alb
 Evermusic 3.6 zahrnuje kompletní podporu VoiceOver pro uživatele se zrakovým postižením:
 
 - Všechny prvky uživatelského rozhraní mají popisné štítky a nápovědy přístupnosti
-- Režim **Jednoduché uživatelské rozhraní** v **Nastavení > Přístupnost** odstraňuje vizuální nepořádek
+- **Textový režim** v **Nastavení > Přístupnost** odstraňuje vizuální nepořádek
 - Plynulá navigace v celé aplikaci
 
 To činí Evermusic jedním z mála hudebních přehrávačů třetích stran s důkladnou podporou VoiceOver na iOS.
@@ -44,7 +44,7 @@ To činí Evermusic jedním z mála hudebních přehrávačů třetích stran s 
 
 Přehrávejte zvuk z Evermusic současně s jinými aplikacemi.
 
-- Zapněte v **Nastavení > Zvukový přehrávač > Obecné > Režim zvukového výstupu**
+- Zapněte v **Nastavení > Audio přehrávač > Obecné > Režim výstupu zvuku**
 - Užitečné pro míchání hudby se zvukem her, navigace nebo DJ aplikací
 
 ## Automatické obnovení přehrávání
@@ -54,7 +54,7 @@ Evermusic automaticky ukládá vaši pozici poslechu. Když znovu otevřete apli
 - Vaše **fronta**, **aktuální skladba** a **pozice přehrávání** se obnoví
 - Ideální pro audioknihy a podcasty
 
-Zapněte v: **Nastavení > Zvukový přehrávač > Obecné > Uložit stav zvukového přehrávače**
+Zapněte v: **Nastavení > Audio přehrávač > Obecné > Uložit frontu přehrávání** pro obnovení fronty a aktuální skladby a **Uložit pozici přehrávání** pro zapamatování pozice přehrávání v každém souboru
 
 ## Úprava obalů a tagů
 
@@ -91,5 +91,5 @@ Ano. Evermusic zahrnuje vestavěný editor tagů, který funguje se soubory FLAC
 {{% /ls-details %}}
 
 {{% ls-details title="Pamatuje si Evermusic, kde jsem přestal poslouchat?" closed="true" %}}
-Ano. Když je zapnuto „Uložit stav zvukového přehrávače", Evermusic obnoví vaši frontu, aktuální skladbu a přesnou pozici přehrávání, když znovu otevřete aplikaci.
+Ano. Když je zapnuto „Uložit frontu přehrávání", Evermusic obnoví vaši frontu a aktuální skladbu, když znovu otevřete aplikaci. Zapněte také „Uložit pozici přehrávání", abyste každý soubor obnovili přesně na místě, kde jste přestali.
 {{% /ls-details %}}

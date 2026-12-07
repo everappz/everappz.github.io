@@ -27,7 +27,7 @@ Everdisk 不只是一台無線硬碟 - 它也是網路上其他裝置的用戶�
 - **WebDAV** - 連接到支援 WebDAV 的檔案伺服器、網路儲存硬碟和雲端硬碟。在伺服器允許時可讀寫。
 - **FTP** - 常見於路由器、網路儲存硬碟和網頁主機。預設連接埠是 21（安全 FTPS 為 990）；你可以在位址裡設定自訂連接埠，例如 `ftp://host:2121`。留空帳號和密碼即可進行匿名存取。
 - **SFTP** - 透過 SSH 安全連接。預設連接埠是 22；若有需要，可在位址裡使用自訂連接埠，例如 `sftp://host:2222`。
-- **SMB** - 連接到透過 **SMB / CIFS** 分享資料夾的 Mac、Windows PC、Linux 伺服器和網路儲存 (NAS)。輸入像 `smb://server-address/share-name/` 的位址（範例：`smb://local-server-name/share-name/folder-path`、`smb://192.168.1.105/share-name/folder-path`、`smb://remote-server.com`）。SMB 多了兩個選填欄位：**工作群組** 名稱，以及一個 **通訊協定版本**，你可以維持在 **自動**，或強制設為 **SMB1** 或 **SMB2**。如果含有特殊字元的檔案或資料夾打不開，就試著把版本切換成 **SMB1**。
+- **SMB** - 連接到透過 **SMB / CIFS** 分享資料夾的 Mac、Windows PC、Linux 伺服器和網路儲存 (NAS)。輸入像 `smb://server-address/share-name/` 的位址（範例：`smb://local-server-name/share-name/folder-path`、`smb://192.168.1.105/share-name/folder-path`、`smb://remote-server.com`）。SMB 多了兩個選填欄位：**工作群組** 名稱，以及一個 **通訊協定版本**，你可以維持在 **自動版本**，或強制設為 **SMB1** 或 **SMB2**。如果含有特殊字元的檔案或資料夾打不開，就試著把版本切換成 **SMB1**。
 
 > Everdisk 只連接這些本地網路和直接定址的通訊協定。它不會登入 Google Drive 或 Dropbox 這類雲端帳號。只有當該服務提供你能輸入的 **WebDAV** 位址時，雲端硬碟才可存取。
 

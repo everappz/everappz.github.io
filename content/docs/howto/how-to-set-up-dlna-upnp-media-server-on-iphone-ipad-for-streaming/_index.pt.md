@@ -2,8 +2,8 @@
 title: "Como configurar um servidor multimédia DLNA/UPnP no iPhone e iPad para streaming"
 description: "Transforme o seu iPhone ou iPad num servidor multimédia DLNA/UPnP com o Everdisk e faça streaming de fotografias, vídeos e música para uma smart TV, consola de jogos, VLC ou Kodi por Wi-Fi. Configuração completa e como ligar a partir de TVs Samsung, LG e Sony, Windows, Mac, Linux, Android e outro iPhone."
 date: 2026-09-19
-tags: ["everdisk", "dlna", "upnp", "servidor multimedia", "streaming", "smart tv", "iphone", "ipad", "wifi"]
-keywords: ["servidor DLNA iPhone", "servidor UPnP iPad", "como configurar DLNA no iPhone", "streaming para smart TV a partir do iPhone", "servidor multimedia DLNA iOS", "fazer streaming de videos para a TV sem cabo", "ver fotografias do iPhone na TV", "DLNA Samsung TV iPhone", "DLNA LG TV iPhone", "DLNA Sony Bravia iPhone", "VLC DLNA iPhone", "servidor multimedia Kodi DLNA", "servidor multimedia UPnP AV iOS", "streaming de musica para a TV a partir do iPhone", "aplicacao de servidor multimedia iPhone"]
+tags: ["everdisk", "dlna", "upnp", "servidor multimédia", "streaming", "smart tv", "iphone", "ipad", "wifi"]
+keywords: ["servidor DLNA iPhone", "servidor UPnP iPad", "como configurar DLNA no iPhone", "streaming para smart TV a partir do iPhone", "servidor multimédia DLNA iOS", "fazer streaming de vídeos para a TV sem cabo", "ver fotografias do iPhone na TV", "DLNA Samsung TV iPhone", "DLNA LG TV iPhone", "DLNA Sony Bravia iPhone", "VLC DLNA iPhone", "servidor multimédia Kodi DLNA", "servidor multimédia UPnP AV iOS", "streaming de música para a TV a partir do iPhone", "aplicação de servidor multimédia iPhone"]
 readingTime: 9
 ---
 
@@ -17,7 +17,7 @@ Este guia mostra como transformar o seu iPhone ou iPad num servidor multimédia 
 
 - Um iPhone ou iPad com o [Everdisk](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) instalado.
 - Uma TV, leitor ou computador na **mesma rede Wi-Fi** que o seu dispositivo.
-- As fotografias, vídeos ou música que quer reproduzir, já no seu iPhone (na app Fotos, na app Música ou na pasta Documentos do Everdisk).
+- As fotografias, vídeos ou música que quer reproduzir, já no seu iPhone (na app Fotografias, na app Música ou na pasta Documentos do Everdisk).
 
 ## Configurar o servidor DLNA no Everdisk
 
@@ -56,7 +56,7 @@ As miniaturas de pré-visualização aparecem automaticamente, para que possa en
 
 A maioria das TVs **Samsung, LG, Sony BRAVIA, Panasonic (firmware VIERA), Philips e Hisense** tem DLNA integrado e funciona logo. **As consolas PlayStation e Xbox e a maioria dos recetores AV** também.
 
-Algumas plataformas deixam-no de fora: **TVs Roku, Amazon Fire TV, Vizio SmartCast e o Google TV simples** sem uma app multimédia do fabricante. Se a sua TV for uma destas e não conseguir encontrar o seu dispositivo, é normalmente essa a razão. Nessas TVs, instale uma app de leitor DLNA como o VLC ou o Kodi, ou aceda aos seus ficheiros através de um navegador, usando o [guia de configuração de WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/).
+Algumas plataformas deixam-no de fora: **TVs Roku, Amazon Fire TV, Vizio SmartCast e o Google TV simples** sem uma app multimédia do fabricante. Se a sua TV for uma destas e não conseguir encontrar o seu dispositivo, é normalmente essa a razão. Nessas TVs, instale uma app de leitor DLNA como o VLC ou o Kodi, ou aceda aos seus ficheiros através de um navegador, através do [guia de configuração de WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/).
 
 Algumas marcas mantiveram o DLNA a funcionar mesmo depois de removerem o logótipo oficial de DLNA, por isso, se parecer que não existe, procure um dos nomes de leitor multimédia acima.
 
@@ -81,7 +81,7 @@ No Windows também pode abrir o **Windows Media Player**, expandir **Outras Bibl
 
 ## Reproduzir no Android
 
-Os telemóveis e tablets Android não têm um navegador DLNA de sistema, por isso use uma app:
+Os telemóveis e tablets Android não têm um navegador DLNA de sistema, por isso utilize uma app:
 
 - **VLC para Android**: abra o menu lateral, toque em **Rede local**, e o seu dispositivo aparece nos servidores UPnP.
 - **BubbleUPnP** ou uma app UPnP semelhante: o seu dispositivo aparece na lista de servidores, e estas apps também podem enviar a reprodução para uma TV.
@@ -96,7 +96,7 @@ Dois dispositivos, uma biblioteca. Digamos que as fotografias estão no seu iPho
 ## Reproduzir numa consola de jogos
 
 - **PlayStation 5 e 4**: abra a app **Media** (Galeria de Multimédia), e o seu dispositivo aparece como um servidor multimédia que pode navegar.
-- **Xbox**: use uma app de leitor multimédia que suporte DLNA, depois escolha o seu dispositivo na lista de servidores.
+- **Xbox**: utilize uma app de leitor multimédia que suporte DLNA, depois escolha o seu dispositivo na lista de servidores.
 
 ## Se o seu dispositivo não aparecer na lista
 
@@ -109,12 +109,12 @@ Se mesmo assim não aparecer, verifique três coisas: ambos os dispositivos est�
 O DLNA entrega o ficheiro à TV tal como está, e a TV tem de conseguir descodificá-lo. Se um clipe se recusar a reproduzir, o seu formato provavelmente não é suportado por essa TV. Duas soluções:
 
 - Abra **Definições**, depois **Partilha**, depois **Vídeos**, e reduza a **Qualidade**. O Everdisk converte então o vídeo para um formato mais compatível à medida que faz o streaming. (A conversão é uma funcionalidade Premium.)
-- Ou abra o mesmo ficheiro num navegador usando a ligação de navegador do Everdisk, que é mais tolerante quanto a formatos.
+- Ou abra o mesmo ficheiro num navegador através da ligação de navegador do Everdisk, que é mais tolerante quanto a formatos.
 
-## Formas reais de as pessoas usarem isto
+## Formas reais de as pessoas utilizarem isto
 
 - **Noite de cinema em família.** Os vídeos gravados no seu telemóvel reproduzem na TV da sala sem cabo nem Apple TV.
-- **Fotografias de férias no ecrã grande.** Abra a sua biblioteca de Fotos na TV e passe pela viagem com toda a gente na sala.
+- **Fotografias de férias no ecrã grande.** Abra a sua biblioteca de Fotografias na TV e passe pela viagem com toda a gente na sala.
 - **Música de fundo numa festa.** Aponte uma coluna DLNA ou um recetor AV para a sua biblioteca de Música e deixe-a a tocar.
 - **Ver numa TV de hotel** que tenha um leitor multimédia, assim que ambos os dispositivos estiverem na rede Wi-Fi do quarto.
 
@@ -123,12 +123,12 @@ O DLNA entrega o ficheiro à TV tal como está, e a TV tem de conseguir descodif
 - Mantenha o Everdisk aberto enquanto faz streaming. Se bloquear o telemóvel durante muito tempo, o iOS pode suspender a app e a reprodução para.
 - Ligue o telemóvel à corrente para sessões de filmes longas.
 - Para o streaming mais rápido, mantenha o **Formato** e a **Qualidade** em **Original** nas Definições, e só os reduza se uma TV específica tiver dificuldades com um ficheiro.
-- O DLNA é apenas streaming. Ninguém do lado da TV pode alterar ou eliminar os seus ficheiros. Para transferência de ficheiros nos dois sentidos, use antes o servidor [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) ou [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/).
+- O DLNA é apenas streaming. Ninguém do lado da TV pode alterar ou eliminar os seus ficheiros. Para transferência de ficheiros nos dois sentidos, utilize antes o servidor [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/) ou [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/).
 
 ## Perguntas frequentes
 
 {{% ls-details title="Qual é a diferença entre DLNA e UPnP?" closed="true" %}}
-Estão intimamente relacionados. O UPnP é a norma de rede subjacente, e o DLNA é o perfil multimédia construído sobre ela que as TVs e os leitores usam para partilhar e reproduzir fotografias, vídeos e música. No uso do dia a dia, as palavras são intermutáveis. Quando ativa TV e central de multimédia no Everdisk, o seu dispositivo torna-se um servidor multimédia DLNA/UPnP que qualquer cliente DLNA pode navegar.
+Estão intimamente relacionados. O UPnP é a norma de rede subjacente, e o DLNA é o perfil multimédia construído sobre ela que as TVs e os leitores utilizam para partilhar e reproduzir fotografias, vídeos e música. Na utilização do dia a dia, as palavras são intermutáveis. Quando ativa TV e central de multimédia no Everdisk, o seu dispositivo torna-se um servidor multimédia DLNA/UPnP que qualquer cliente DLNA pode navegar.
 {{% /ls-details %}}
 
 {{% ls-details title="Preciso de instalar alguma coisa na minha TV?" closed="true" %}}
@@ -136,11 +136,11 @@ Não. Se a sua TV suportar DLNA, já tem um leitor multimédia que consegue enco
 {{% /ls-details %}}
 
 {{% ls-details title="Porque é que o meu iPhone não aparece na TV?" closed="true" %}}
-Verifique se ambos os dispositivos estão na mesma rede Wi-Fi. As redes de convidados e algumas redes de escritório ou de hotel bloqueiam os dispositivos de se verem uns aos outros, o que impede o DLNA. Depois confirme que o Everdisk está aberto com a partilha iniciada, e que TV e central de multimédia está ativado em Definições, Partilha, Ligações. Se a TV mesmo assim não o encontrar, adicione o servidor manualmente usando o endereço de descrição do dispositivo que termina em /device-desc.xml.
+Verifique se ambos os dispositivos estão na mesma rede Wi-Fi. As redes de convidados e algumas redes de escritório ou de hotel bloqueiam os dispositivos de se verem uns aos outros, o que impede o DLNA. Depois confirme que o Everdisk está aberto com a partilha iniciada, e que TV e central de multimédia está ativado em Definições, Partilha, Ligações. Se a TV mesmo assim não o encontrar, adicione o servidor manualmente através do endereço de descrição do dispositivo que termina em /device-desc.xml.
 {{% /ls-details %}}
 
 {{% ls-details title="O streaming DLNA precisa de palavra-passe?" closed="true" %}}
-Não. O DLNA está sempre aberto a qualquer pessoa na mesma rede Wi-Fi enquanto estiver ativado, e é por isso que não há início de sessão do lado da TV. Isso não faz mal numa rede doméstica em que confia. Numa rede em que não confia, desative TV e central de multimédia quando terminar, ou use antes o servidor SMB com encriptação.
+Não. O DLNA está sempre aberto a qualquer pessoa na mesma rede Wi-Fi enquanto estiver ativado, e é por isso que não há início de sessão do lado da TV. Isso não faz mal numa rede doméstica em que confia. Numa rede em que não confia, desative TV e central de multimédia quando terminar, ou utilize antes o servidor SMB com encriptação.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso fazer streaming para um Chromecast ou Roku?" closed="true" %}}
@@ -164,7 +164,7 @@ Inicie a partilha no iPhone, depois abra o Everdisk no iPad e vá ao separador D
 {{% /ls-details %}}
 
 {{% ls-details title="O Everdisk é gratuito?" closed="true" %}}
-Sim, o Everdisk é gratuito para transferir e o servidor multimédia DLNA está incluído. Uma compra opcional Premium Vitalícia, feita uma única vez, adiciona extras como a conversão de fotos e vídeos para TVs mais antigas, portas personalizadas e mais. Pode configurar e usar o streaming DLNA sem pagar.
+Sim, o Everdisk é gratuito para transferir e o servidor multimédia DLNA está incluído. Uma compra opcional Premium Vitalícia, feita uma única vez, adiciona extras como a conversão de fotografias e vídeos para TVs mais antigas, portas personalizadas e mais. Pode configurar e utilizar o streaming DLNA sem pagar.
 {{% /ls-details %}}
 
-Pronto para experimentar? [Transfira o Everdisk da App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) e faça streaming do seu primeiro álbum para a TV em poucos minutos. Perguntas ou comentários? Envie-nos um email para **support@everappz.com**.
+Pronto para experimentar? [Transfira o Everdisk da App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) e faça streaming do seu primeiro álbum para a TV em poucos minutos. Perguntas ou comentários? Envie-nos um e-mail para **support@everappz.com**.

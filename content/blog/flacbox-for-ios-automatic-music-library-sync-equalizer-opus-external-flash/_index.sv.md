@@ -24,10 +24,10 @@ authors:
 
 Ingen mer manuell uppdatering av ditt bibliotek. Den nya synkmotorn skannar automatiskt valda molnmappar och uppdaterar ditt musikbibliotek i realtid.
 
-- Aktivera via: **Settings → Music Library → Automatic Sync**
-- Välj mappar via **Sync Folder → Change Settings**
-- Välj synkläge: Endast Wi-Fi eller Wi-Fi + mobilt
-- Aktivera **Background Sync** för automatiska uppdateringar medan spelaren är aktiv (ökar batterianvändningen)
+- Aktivera via: **Inställningar → Bibliotek → Genomsökning av molnlagring**
+- Välj mappar via **Molnmappar → Välj...**
+- Välj nätverkstyp: Wi-Fi eller Wi-Fi och mobildata
+- Aktivera **Bakgrundsskanning** för automatiska uppdateringar medan spelaren är aktiv (ökar batterianvändningen)
 
 Din molnmusiksamling hålls aktuell utan manuella åtgärder.
 
@@ -52,7 +52,7 @@ Spela musik direkt från ett SD- eller microSD-kort anslutet till din iPhone ell
 - Använd en **Lightning to SD Card Camera Reader Adapter**
 - Sätt i kortet och anslut till din enhet
 - Öppna Flacbox -- kortet känns igen automatiskt
-- Bläddra och spela filer via sektionen **Services → PowerDrive**
+- Bläddra och spela filer via sektionen **Tjänster → PowerDrive**
 
 Detta är idealiskt för att utöka ditt musikbibliotek utan att använda enhetens lagring.
 
@@ -77,7 +77,7 @@ Ja. Anslut ett SD- eller microSD-kort med en Lightning to SD Card Camera Reader 
 {{% /ls-details %}}
 
 {{% ls-details title="Synkroniserar Flacbox med molnlagring automatiskt?" closed="true" %}}
-Ja. Från och med version 1.6 kan Flacbox automatiskt synkronisera ditt musikbibliotek från molnmappar. Aktivera Automatisk synk i Inställningar och välj de mappar du vill övervaka.
+Ja. Från och med version 1.6 kan Flacbox automatiskt synkronisera ditt musikbibliotek från molnmappar. Aktivera Genomsökning av molnlagring i Inställningar → Bibliotek och välj de mappar du vill övervaka.
 {{% /ls-details %}}
 
 {{% ls-details title="Är Flacbox-equalizern anpassningsbar?" closed="true" %}}

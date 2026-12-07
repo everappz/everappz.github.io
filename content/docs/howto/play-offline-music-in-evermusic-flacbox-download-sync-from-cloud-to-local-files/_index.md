@@ -94,23 +94,23 @@ Our music apps offer two primary methods for making music available offline: sim
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Music Library Integration:**
-   - All downloaded files are added to the music library. Manage music library settings by tapping the more actions menu in the top right corner of the Music Library section and selecting **Settings**.
+   - All downloaded files are added to the music library. Manage music library settings by tapping the more actions menu in the top right corner of the Library section and selecting **Settings**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Using Audio Player Cache
 
-The last option for downloading cloud files is using the audio player cache. Here's how it works: enable the audio player cache in the app settings (Audio Player > Audio Player Cache).
+The last option for downloading cloud files is using the audio player cache. Here's how it works: enable the audio player cache in the app settings (Audio Player > Playback Cache).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Set the cache size so old files are automatically removed, and new files are downloaded to the Local Files > Audio Player folder. When you start playing music from the cloud, the app will automatically pre-download the next track in the queue, ensuring smooth transitions between tracks.
+- Set the cache size so old files are automatically removed, and new files are downloaded to the Local Files > Playback Cache folder. When you start playing music from the cloud, the app will automatically pre-download the next track in the queue, ensuring smooth transitions between tracks.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Enable Audio Player Cache:**
-   - Go to Settings - Audio Player - Audio Player Cache to enable the cache.
-   - Set the cache size so old files are automatically removed and new files are downloaded to Local Files - Audio Player folder.
+   - Go to Settings - Audio Player - Playback Cache to enable the cache.
+   - Set the cache size so old files are automatically removed and new files are downloaded to Local Files - Playback Cache folder.
    - When playing music from the cloud, the app will pre-download the next track to ensure smooth transitions.
 
 2. **Check Cache Location:**

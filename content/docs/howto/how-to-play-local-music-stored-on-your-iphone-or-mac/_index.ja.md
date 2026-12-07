@@ -28,7 +28,7 @@ iPhoneとMacでローカル音楽の世界への旅を始めるには、まずEv
 
 ## ステップ2：デバイス上のローカルファイルを再生する
 
-アプリケーションをインストールしたら、「ローカルファイル」画面を開き、「このiPhoneのファイル」セクションまで下にスクロールします。そこから、複数のオーディオファイルを選択する必要がある場合は「ファイルを開く...」を、音楽フォルダを選択したい場合は「フォルダを開く...」を選びます。アプリがフォルダの内容をスキャンし、見つかったすべてのオーディオファイルが選択されます。
+アプリケーションをインストールしたら、「ローカルファイル」画面を開き、「このiPhoneのファイル」セクションまで下にスクロールします。そこから、複数のオーディオファイルを選択する必要がある場合は「ファイルを開く...」を、音楽フォルダを選択したい場合は「フォルダーを開く...」を選びます。アプリがフォルダの内容をスキャンし、見つかったすべてのオーディオファイルが選択されます。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -44,17 +44,17 @@ iPhoneとMacでローカル音楽の世界への旅を始めるには、まずEv
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-「開く」をタップすると、フルスクリーンのオーディオプレーヤーが表示され、ファイルがプレーヤーのキューに追加されます。これらのファイルは、アプリケーションバンドルにコピーされることなく、選択した場所から直接再生されます。ファイルを開くたびにアプリケーションにコピーすることを希望する場合は、**設定** - 「ファイルマネージャー」 - 「ファイルを開く時にコピー」に移動し、「常にファイルを開く時にコピー」を選択します。
+「開く」をタップすると、フルスクリーンのオーディオプレーヤーが表示され、ファイルがプレーヤーのキューに追加されます。これらのファイルは、アプリケーションバンドルにコピーされることなく、選択した場所から直接再生されます。ファイルを開くたびにアプリケーションにコピーすることを希望する場合は、**設定** - 「ファイルマネージャー」 - 「このアプリで外部ファイルを開く場合」に移動し、「開くときに常にファイルをコピーする」を選択します。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## ステップ3：素早いアクセスのためにデバイス上のフォルダをお気に入りに追加する
 
-デバイス上のフォルダをお気に入りに追加することで、プロセスを簡略化できます。こうすることで、音楽を再生するたびに上記の手順を繰り返す必要がなくなります。これを行うには、「ローカルファイル」画面を開き、「クイックアクセス」セクションまでスクロールします。**お気に入り**をタップして「お気に入りファイル」画面にアクセスします。
+デバイス上のフォルダをお気に入りに追加することで、プロセスを簡略化できます。こうすることで、音楽を再生するたびに上記の手順を繰り返す必要がなくなります。これを行うには、「ローカルファイル」画面を開き、「クイックアクセス」セクションまでスクロールします。**お気に入り**をタップして「お気に入りのファイル」画面にアクセスします。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-右上隅の**その他のアクション**ボタン（3つの点で表示）をタップし、「フォルダを追加」メニュー項目を選択します。
+右上隅の**その他のアクション**ボタン（3つの点で表示）をタップし、「フォルダーを追加する」メニュー項目を選択します。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
@@ -66,7 +66,7 @@ iPhoneとMacでローカル音楽の世界への旅を始めるには、まずEv
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-フォルダが「お気に入りファイル」に追加され、音楽への素早いアクセスが提供されます。
+フォルダが「お気に入りのファイル」に追加され、音楽への素早いアクセスが提供されます。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
@@ -74,11 +74,11 @@ iPhoneとMacでローカル音楽の世界への旅を始めるには、まずEv
 
 iPhoneやiPad上のオーディオファイルを再生するだけでなく、ミュージックライブラリ内で整理したい場合は、以下の手順に従ってください：
 
-1. 「ミュージックライブラリ」画面を開きます。
+1. 「ライブラリ」画面を開きます。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. 右上隅の3つの点ボタンをタップし、「+ 音楽を追加」を選択します。
+2. 右上隅の3つの点ボタンをタップし、「+ ファイルを追加する」を選択します。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -135,7 +135,7 @@ EvermusicはMP3、WAV、AAC、M4Aなどの標準フォーマットを再生し�
 {{% /ls-details %}}
 
 {{% ls-details title="これらのアプリはファイルをアプリのストレージにコピーしますか？" closed="true" %}}
-デフォルトでは、ファイルはコピーされずに元の場所から再生されます。この動作を変更するには、**設定** > ファイルマネージャーで「常にファイルを開く時にコピー」を有効にしてください。
+デフォルトでは、ファイルはコピーされずに元の場所から再生されます。この動作を変更するには、**設定** > ファイルマネージャーで「開くときに常にファイルをコピーする」を有効にしてください。
 {{% /ls-details %}}
 
 {{% ls-details title="ローカル音楽をアーティストやアルバムで整理できますか？" closed="true" %}}

@@ -50,14 +50,14 @@ Vous vous noyez dans un océan de musique sur votre MAC ou PC et voulez en profi
 ## Étape 2 : Ajoutez votre ordinateur automatiquement
 
 - Maintenant, ouvrez Evermusic et allez dans l'onglet "Connexions" ("Réseau" si vous utilisez une ancienne version de l'application).
-- Si vous voyez votre ordinateur dans la section "Appareils disponibles" ("Partages disponibles" si vous utilisez une ancienne version de l'application) et avez sélectionné "Tout le monde : Lecture seule" à l'étape précédente, touchez simplement votre ordinateur et il se connectera automatiquement.
+- Si vous voyez votre ordinateur après avoir touché "Appareils disponibles" dans la section "Réseau local" ("Partages disponibles" si vous utilisez une ancienne version de l'application) et avez sélectionné "Tout le monde : Lecture seule" à l'étape précédente, touchez simplement votre ordinateur et il se connectera automatiquement.
 - Si cela ne se produit pas, vous pouvez ajouter votre ordinateur manuellement.
 
 ![Evermusic - Support SMB - Écran de connexion de compte](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Étape 3 : Ajoutez votre ordinateur manuellement
 
-- Touchez "Connecter un service cloud" ("Ajouter un compte" si vous utilisez une ancienne version de l'application)
+- Touchez "Connecter un stockage cloud" ("Ajouter un compte" si vous utilisez une ancienne version de l'application)
 - Sélectionnez "SMB" dans la liste des serveurs disponibles sur l'écran suivant.
 - Sur l'écran des paramètres "SMB" :
   - Entrez l'URL du serveur avec le chemin du dossier partagé. Vous pouvez entrer le nom du serveur ou l'IP du serveur. Par exemple :
@@ -73,7 +73,7 @@ Vous vous noyez dans un océan de musique sur votre MAC ou PC et voulez en profi
 
 ![Evermusic - Support SMB - Écran de saisie des identifiants](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Une fois votre compte SMB connecté, il apparaîtra dans la section "Services cloud" ("Comptes"). Ouvrez le compte connecté en le touchant, naviguez vers le dossier de musique et touchez n'importe quel fichier audio pour démarrer le lecteur.
+Une fois votre compte SMB connecté, il apparaîtra dans la section "Stockage cloud" ("Comptes"). Ouvrez le compte connecté en le touchant, naviguez vers le dossier de musique et touchez n'importe quel fichier audio pour démarrer le lecteur.
 
 ![Evermusic - Support SMB - Écran d'ouverture du dossier connecté](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Si vous rencontrez des problèmes pour parcourir les dossiers ou lire des fichie
 Comme solution temporaire, essayez d'activer SMB 1 sur votre serveur et dans les paramètres de l'application. Alternativement, vous pouvez vous connecter à votre serveur SMB en utilisant le menu d'ouverture de fichiers du système. Voici comment :
 
 1. Naviguez vers "Fichiers locaux."
-2. Faites défiler vers le bas jusqu'à la section "Fichiers sur cet appareil" et touchez "Ouvrir des fichiers..." ou "Ouvrir des dossiers..."
+2. Faites défiler vers le bas jusqu'à la section "Fichiers sur cet appareil" et touchez "Ouvrir les fichiers..." ou "Ouvrir les dossiers..."
 3. Localisez votre serveur et sélectionnez les fichiers ou dossiers dont vous avez besoin.
 4. Touchez "Ouvrir" pour confirmer votre sélection.
 

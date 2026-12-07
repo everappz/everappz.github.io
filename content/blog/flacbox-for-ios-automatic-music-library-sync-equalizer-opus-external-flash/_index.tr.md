@@ -24,10 +24,10 @@ authors:
 
 Artık kütüphanenizi manuel olarak yenilemenize gerek yok. Yeni senkronizasyon motoru seçili bulut klasörlerini otomatik olarak tarar ve müzik kütüphanenizi gerçek zamanlı olarak günceller.
 
-- Şuradan etkinleştirin: **Settings → Music Library → Automatic Sync**
-- Klasörleri şuradan seçin: **Sync Folder → Change Settings**
-- Senkronizasyon modunu seçin: Yalnızca Wi-Fi veya Wi-Fi + Hücresel
-- Çalar aktifken otomatik güncellemeler için **Background Sync**'i etkinleştirin (pil kullanımını artırır)
+- Şuradan etkinleştirin: **Ayarlar → Kütüphane → Bulut Depolama Taraması**
+- Klasörleri şuradan seçin: **Bulut Klasörleri → Seç...**
+- Ağ türünü seçin: Wi-Fi veya Wi-Fi ve Hücresel Veri
+- Çalar aktifken otomatik güncellemeler için **Arka Planda Tarama**'yı etkinleştirin (pil kullanımını artırır)
 
 Bulut müzik koleksiyonunuz manuel müdahale olmadan güncel kalır.
 
@@ -52,7 +52,7 @@ iPhone veya iPad'inize bağlı bir SD veya microSD karttan doğrudan müzik çal
 - **Lightning to SD Card Camera Reader Adapter** kullanın
 - Kartı takın ve cihazınıza bağlayın
 - Flacbox'ı açın -- kartı otomatik olarak tanır
-- **Services → PowerDrive** bölümünden dosyaları göz atın ve çalın
+- **Hizmetler → PowerDrive** bölümünden dosyaları göz atın ve çalın
 
 Bu, cihaz depolamasını kullanmadan müzik kütüphanenizi genişletmek için idealdir.
 
@@ -77,7 +77,7 @@ Evet. Lightning to SD Card Camera Reader Adapter kullanarak bir SD veya microSD 
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox bulut depolama ile otomatik senkronize oluyor mu?" closed="true" %}}
-Evet. Sürüm 1.6'dan itibaren Flacbox müzik kütüphanenizi bulut klasörlerinden otomatik olarak senkronize edebilir. Ayarlarda Otomatik Senkronizasyonu etkinleştirin ve izlemek istediğiniz klasörleri seçin.
+Evet. Sürüm 1.6'dan itibaren Flacbox müzik kütüphanenizi bulut klasörlerinden otomatik olarak senkronize edebilir. Ayarlar → Kütüphane'de Bulut Depolama Taraması'nı etkinleştirin ve izlemek istediğiniz klasörleri seçin.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox ekolayzırı özelleştirilebilir mi?" closed="true" %}}

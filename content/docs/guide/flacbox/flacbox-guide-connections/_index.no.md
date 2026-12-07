@@ -142,7 +142,7 @@ Wi-Fi Drive er en praktisk teknologi som muliggjør trådløs filoverføring fra
 ### Aktiver Wi-Fi Drive
 
 - Åpne applikasjonen og gå til **Tilkoblinger**-fanen.
-- Velg **Koble til via Wi-Fi** for å få tilgang til Wi-Fi Drive-hovedskjermen.
+- Velg **Koble til med Wi-Fi** for å få tilgang til Wi-Fi Drive-hovedskjermen.
 - (Valgfritt) Angi brukernavn og passord for den innebygde webserveren for å beskytte tilgangen.
 - Trykk på **Start Wi-Fi Drive** for å aktivere Wi-Fi Drive.
 
@@ -189,45 +189,45 @@ Etter at du har koblet til en skylagringstjeneste, trykk på ikonet for å se al
 Den øverste verktøylinjen, som er plassert under navigasjonslinjen, tilbyr flere nyttige handlinger for enkel tilgang. Du kan vise eller skjule den med en enkel sveip ned-bevegelse.
 
 - **Søk** — utfør et raskt søk i gjeldende katalog.
-- **Fortsett avspilling** — hvis aktivert i applikasjonsinnstillingene, gjenoppretter dette lydspillerkøen og den siste medieposisjonen for gjeldende mappe.
-- **Spill alle** — skanner gjeldende mappe og undermapper, legger deretter til alle lydfilene i en ny spillerkø.
-- **Shuffle alle** — som Spill alle, men stokker filene før de legges til lydspillerkøen.
+- **Fortsett avspillingen** — hvis aktivert i applikasjonsinnstillingene, gjenoppretter dette lydspillerkøen og den siste medieposisjonen for gjeldende mappe.
+- **Spill av alt** — skanner gjeldende mappe og undermapper, legger deretter til alle lydfilene i en ny spillerkø.
+- **Bland alle** — som Spill av alt, men stokker filene før de legges til lydspillerkøen.
 
 ## Mappealternativer
 
 Når du åpner en mappe, finner du et praktisk sett med handlinger ved å trykke på **"..."**-knappen øverst til høyre.
 
-- **Velge** — aktiver filvalg-modus.
+- **Velg** — aktiver filvalg-modus.
 - **Ny mappe** — opprett en ny mappe i gjeldende mappe.
-- **Aktivere offline-modus** — slå på offline-modus for gjeldende mappe.
+- **Aktiver offline-modus** — slå på offline-modus for gjeldende mappe.
 - **Last opp filer** — last opp filer fra enheten til online-mappen.
 - **Søk** — søk etter spesifikke filer i gjeldende mappe.
 - **Sorter** — sorter filer etter navn, størrelse, endringsdato eller etter metadata.
 - **Rutenett / Listevisning** — bytt mellom tabellvisning og miniatyrvisning.
 
-## Rediger Online Filer
+## Rediger nettbaserte filer
 
 Når du trenger å administrere flere filer i skylagringen din, bruk **Valgmodus** for å effektivisere handlingene dine:
 
-- **Aktiver Valgmodus** — trykk på **"..."**-knappen øverst til høyre og velg **Velge**.
+- **Aktiver Valgmodus** — trykk på **"..."**-knappen øverst til høyre og velg **Velg**.
 - **Velg Filer** — avmerkingsbokser vises ved siden av alle filer og mapper.
-- **Utfør Handlinger** — etter at du har valgt filene eller mappene, har du tilgang til Spill neste, Spill senere, Legg til i musikkbiblioteket, Legg til i en spilleliste, Kopier, Last opp, Flytt, Gi nytt navn og Slette.
+- **Utfør Handlinger** — etter at du har valgt filene eller mappene, har du tilgang til Spill av neste, Spill av senere, Legg til i bibliotek, Legg til i spilleliste, Kopier, Last opp, Flytt, Gi nytt navn og Slett.
 
 ## Filhandlinger
 
 Trykk på **"..."**-ikonet nær filens tittel for å åpne handlingsmenyen:
 
-- **Spill neste** — sett inn filen øverst i spillerkøen, slik at den spilles etter gjeldende spor.
-- **Spill senere** — legg til filen nederst i spillerkøen.
-- **Legg til i musikkbiblioteket** — inkluder filen i musikkbiblioteket ditt.
-- **Legg til i en spilleliste** — legg til filen i en eksisterende spilleliste eller opprett en ny.
-- **Redigere lydtagger** — åpne den innebygde taggredigeren for å endre metadata.
+- **Spill av neste** — sett inn filen øverst i spillerkøen, slik at den spilles etter gjeldende spor.
+- **Spill av senere** — legg til filen nederst i spillerkøen.
+- **Legg til i bibliotek** — inkluder filen i musikkbiblioteket ditt.
+- **Legg til i spilleliste** — legg til filen i en eksisterende spilleliste eller opprett en ny.
+- **Rediger lydtagger** — åpne den innebygde taggredigeren for å endre metadata.
 - **Legg til i favoritter** — legg til filen i favorittlisten din for rask tilgang.
-- **Laste ned** — last ned filen eller mappen til enheten din for offline bruk.
+- **Last ned** — last ned filen eller mappen til enheten din for offline bruk.
 - **Gi nytt navn** — gi filen nytt navn direkte på fjernlagringen.
 - **Flytt** — flytt filen til en annen mappe i skylagringen din.
 - **Åpne i** — eksporter filen til en annen kompatibel app.
-- **Slette** — fjern filen permanent fra skylagringen din. **Denne handlingen kan ikke angres.**
+- **Slett** — fjern filen permanent fra skylagringen din. **Denne handlingen kan ikke angres.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Flere handlinger for en fil i tilkoblet skylagring" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -237,25 +237,25 @@ Trykk på **"..."**-ikonet nær filens tittel for å åpne handlingsmenyen:
 
 For hver mappe i skylagringen din er et bredt utvalg av handlinger tilgjengelig ved å trykke på **"..."**-ikonet ved siden av mappenavnet.
 
-- **Spill alle** — erstatt gjeldende spillerkø med alle elementer i den valgte mappen.
-- **Spill neste** — legg til hele mappen øverst i spillerkøen.
-- **Spill senere** — legg til mappeinnholdet nederst i spillerkøen.
-- **Legg til i musikkbiblioteket** — inkluder mappens innhold i musikkbiblioteket ditt.
+- **Spill av alt** — erstatt gjeldende spillerkø med alle elementer i den valgte mappen.
+- **Spill av neste** — legg til hele mappen øverst i spillerkøen.
+- **Spill av senere** — legg til mappeinnholdet nederst i spillerkøen.
+- **Legg til i bibliotek** — inkluder mappens innhold i musikkbiblioteket ditt.
 - **Legg til i spilleliste** — legg til hele mappen i en spilleliste. Du har også muligheten til å opprette en ny spilleliste; navn fylles automatisk fra mappenavnet.
 - **Legg til i favoritter** — legg til mappen i favorittene dine for rask tilgang.
-- **Aktivere offline-modus** — utover en enkel nedlasting, overvåker dette mappen kontinuerlig for nye filer og laster dem ned automatisk når de vises online.
-- **Laste ned** — last ned alt innholdet i mappen til enheten din for offline tilgang.
+- **Aktiver offline-modus** — utover en enkel nedlasting, overvåker dette mappen kontinuerlig for nye filer og laster dem ned automatisk når de vises online.
+- **Last ned** — last ned alt innholdet i mappen til enheten din for offline tilgang.
 - **Gi nytt navn** — gi mappen nytt navn direkte på fjernlagringen.
 - **Flytt** — flytt mappen til en annen plassering i skylagringen din.
-- **Arkiv (ZIP)** — samle mappeinnholdet i én ZIP-fil (Premium-funksjon).
-- **Slette** — fjern mappen og innholdet permanent fra skylagringen din. **Denne handlingen kan ikke angres.**
+- **Legg til i arkiv** — samle mappeinnholdet i én ZIP-fil (Premium-funksjon).
+- **Slett** — fjern mappen og innholdet permanent fra skylagringen din. **Denne handlingen kan ikke angres.**
 
-## Hurtigtilgang
+## Rask tilgang
 
-Hurtigtilgang-seksjonen er plassert øverst på skjermen. Den gir deg rask tilgang til favoritt- og nylig åpnede filer fra tilkoblede skytjenester.
+«Rask tilgang»-seksjonen er plassert øverst på skjermen. Den gir deg rask tilgang til favoritt- og nylig åpnede filer fra tilkoblede skytjenester.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Flacbox Online lenker og Hurtigtilgang" image="/docs/guide/flacbox/img/online-links.webp" >}}
+  {{< ls-card title="" subtitle="Flacbox Online lenker og Rask tilgang" image="/docs/guide/flacbox/img/online-links.webp" >}}
 {{< /cards >}}
 
 ## Andre Tjenester

@@ -84,8 +84,8 @@ iCloud Drive에 현재 저장된 모든 파일과 폴더 목록이 표시됩니�
 
 **iOS의 경우:**
 
-1. 앱을 열고 "연결하기" 탭으로 이동하세요.
-2. "클라우드 서비스 연결"을 탭하세요.
+1. 앱을 열고 "연결" 탭으로 이동하세요.
+2. "클라우드 저장소 연결"을 탭하세요.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="클라우드 서비스 연결" width="400" >}}
 
@@ -101,9 +101,9 @@ iCloud Drive에 현재 저장된 모든 파일과 폴더 목록이 표시됩니�
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="iCloud Drive 폴더에서 파일 선택" width="400"  >}}
 
-6. 폴더를 선택하면 "클라우드 서비스" 섹션에 표시됩니다.
+6. 폴더를 선택하면 "클라우드 저장소" 섹션에 표시됩니다.
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="연결하기 화면에 연결된 iCloud Drive 폴더" width="400"  >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="연결 화면에 연결된 iCloud Drive 폴더" width="400"  >}}
 
 7. 추가된 폴더를 탭하여 콘텐츠에 접근하고 iCloud에서 직접 음악을 재생하세요. 앱은 기기에 다운로드하지 않고 iCloud 계정에서 직접 오디오 파일을 재생하여 저장 공간을 깨끗하게 유지합니다. 점 세 개 메뉴를 사용하여 필요한 파일을 다운로드할 수 있습니다. 지금은 오디오 파일을 탭하여 플레이어를 시작하세요.
 
@@ -115,10 +115,10 @@ iCloud Drive에 현재 저장된 모든 파일과 폴더 목록이 표시됩니�
 
 **MacOS의 경우:**
 
-1. 앱을 실행하고 왼쪽 사이드바에서 "모든 연결하기"를 클릭하세요.
-2. "클라우드 서비스 연결"을 선택하여 클라우드 서비스 추가를 시작하세요.
+1. 앱을 실행하고 왼쪽 사이드바에서 "모든 연결"을 클릭하세요.
+2. "클라우드 저장소 연결"을 선택하여 클라우드 저장소 추가를 시작하세요.
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Mac 화면의 모든 연결하기 메뉴 항목" width="600"  >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Mac 화면의 모든 연결 메뉴 항목" width="600"  >}}
 
 3. 옵션 목록에서 "iCloud Drive"를 선택하세요.
 
@@ -136,9 +136,9 @@ iCloud Drive에 현재 저장된 모든 파일과 폴더 목록이 표시됩니�
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="iCloud Drive 폴더에서 파일 선택" width="600"  >}}
 
-7. 선택한 폴더가 이제 "모든 연결하기" 화면의 "클라우드 서비스" 섹션에 표시됩니다.
+7. 선택한 폴더가 이제 "모든 연결" 화면의 "클라우드 저장소" 섹션에 표시됩니다.
 
-{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="연결된 iCloud Drive 폴더가 있는 모든 연결하기 화면" width="600"  >}}
+{{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="연결된 iCloud Drive 폴더가 있는 모든 연결 화면" width="600"  >}}
 
 8. 추가된 폴더를 탭하여 여세요. 오디오 파일을 탭하여 재생을 시작하세요.
 
@@ -152,15 +152,15 @@ iCloud Drive에 현재 저장된 모든 파일과 폴더 목록이 표시됩니�
 
 ## iCloud Drive의 노래를 음악 라이브러리에 추가
 
-iCloud Drive의 노래를 "음악 라이브러리"에 추가할 수도 있으며, 앱이 트랙 메타데이터 읽기를 완료하면 모든 트랙이 아티스트, 앨범, 장르 및 작곡가별로 그룹화됩니다.
+iCloud Drive의 노래를 "라이브러리"에 추가할 수도 있으며, 앱이 트랙 메타데이터 읽기를 완료하면 모든 트랙이 아티스트, 앨범, 장르 및 작곡가별로 그룹화됩니다.
 
-1. 음악을 "음악 라이브러리"에 추가하려면 왼쪽 사이드바에서 "전체 음악 라이브러리" 메뉴 항목을 선택하세요.
-2. "음악 라이브러리" 화면의 오른쪽 상단 모서리에 있는 점 세 개를 탭하세요.
-3. "+ 음악 추가" 메뉴 항목을 선택하여 파일 선택기를 여세요.
+1. 음악을 "라이브러리"에 추가하려면 왼쪽 사이드바에서 "전체 라이브러리" 메뉴 항목을 선택하세요.
+2. "라이브러리" 화면의 오른쪽 상단 모서리에 있는 점 세 개를 탭하세요.
+3. "+ 파일 추가" 메뉴 항목을 선택하여 파일 선택기를 여세요.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="라이브러리에 음악 추가" caption="라이브러리에 음악 추가" width="600" >}}
 
-4. 다음 화면에서 "연결하기"를 탭하고 연결된 iCloud Drive 폴더를 선택하세요.
+4. 다음 화면에서 "연결"을 탭하고 연결된 iCloud Drive 폴더를 선택하세요.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_a2e104591b1c4ef7b8e54c4ac6df2cdb~mv2.webp" alt="음악 위치 선택" caption="음악 위치 선택" width="600" >}}
 
@@ -175,11 +175,11 @@ iCloud 파일을 재생 목록에 추가하고 노래 순서를 변경할 수도
 1. 이를 위해 왼쪽 사이드바에서 "모든 재생 목록" 메뉴 항목을 탭하세요.
 2. "모든 재생 목록" 화면에서 오른쪽 상단 모서리의 점 세 개 버튼을 탭하고 "+ 새 재생 목록" 메뉴 항목을 선택한 다음 새 재생 목록의 이름을 입력하세요.
 3. 그 후 "노래 추가" 대화 상자가 표시됩니다.
-4. "연결하기" 메뉴 항목을 탭하고 연결된 iCloud Drive 폴더를 선택하세요.
+4. "연결" 메뉴 항목을 탭하고 연결된 iCloud Drive 폴더를 선택하세요.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="재생 목록에 노래 추가" caption="재생 목록에 노래 추가" width="600" >}}
 
-5. 다음 화면에서 재생 목록에 추가할 파일을 선택하고 "완료됨" 버튼을 탭하여 선택을 확인하세요.
+5. 다음 화면에서 재생 목록에 추가할 파일을 선택하고 "완료" 버튼을 탭하여 선택을 확인하세요.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="재생 목록을 위한 노래 선택" caption="재생 목록을 위한 노래 선택" width="600" >}}
 
@@ -187,7 +187,7 @@ iCloud 파일을 재생 목록에 추가하고 노래 순서를 변경할 수도
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="iCloud Drive 노래가 추가된 재생 목록" caption="iCloud Drive 노래가 추가된 재생 목록" width="600" >}}
 
-앱 설정에서 "오디오 플레이어 상태 저장" 옵션을 활성화한 경우, 앱 실행 사이에 모든 폴더/앨범/재생 목록의 재생 위치가 저장됩니다. 재생 위치를 복원하려면 재생 목록을 열고 "재생 계속" 버튼을 탭하세요.
+앱 설정에서 "재생 대기열 저장" 옵션을 활성화한 경우, 앱 실행 사이에 모든 폴더/앨범/재생 목록의 재생 위치가 저장됩니다. 재생 위치를 복원하려면 재생 목록을 열고 "재생 계속" 버튼을 탭하세요.
 
 "모두 재생" - 새로운 오디오 플레이어 대기열을 시작하고 (셔플 모드가 비활성화된 경우) 첫 번째 노래부터 하나씩 재생합니다.
 
@@ -195,7 +195,7 @@ iCloud 파일을 재생 목록에 추가하고 노래 순서를 변경할 수도
 
 ## 스트리밍 문제 해결
 
-때때로 iCloud 폴더에서 음악을 스트리밍할 때 문제가 발생할 수 있습니다. 이 경우 오디오 플레이어 캐시를 활성화하는 것을 권장합니다. 이 기능은 현재 곡이 재생되는 동안 다음 곡을 미리 다운로드하여 중단 없이 부드러운 전환을 보장합니다. 오디오 플레이어 캐시를 활성화하려면 설정 -> 오디오 플레이어 -> 오디오 플레이어 캐시 -> 활성화로 이동하세요. 기기의 캐시를 제한 내로 유지하기 위해 오래된 트랙이 삭제되도록 캐시 크기를 설정할 수도 있습니다.
+때때로 iCloud 폴더에서 음악을 스트리밍할 때 문제가 발생할 수 있습니다. 이 경우 오디오 플레이어 캐시를 활성화하는 것을 권장합니다. 이 기능은 현재 곡이 재생되는 동안 다음 곡을 미리 다운로드하여 중단 없이 부드러운 전환을 보장합니다. 오디오 플레이어 캐시를 활성화하려면 설정 -> 오디오 플레이어 -> 재생 캐시로 이동하여 재생 캐시를 켜세요. 기기의 캐시를 제한 내로 유지하기 위해 오래된 트랙이 삭제되도록 캐시 크기를 설정할 수도 있습니다.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="설정에서 오디오 플레이어 캐시 활성화" caption="설정에서 오디오 플레이어 캐시 활성화" width="600" >}}
 

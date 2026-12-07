@@ -21,19 +21,19 @@ authors:
 全新的**全屏专辑封面样式**提供干净、无干扰的播放界面。仅显示必要的控制按钮，让专辑封面成为焦点。
 
 > 在以下位置启用：  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `设置 > 音频播放器 > 个性化 > 音频播放器屏幕样式`
 
 ## Aliyun Drive（阿里云盘）支持
 
-Evermusic 现在可以连接 **Aliyun Drive**，这是中国最受欢迎的云存储服务之一。直接在应用内访问您的音乐文件。这是用户频繁请求的功能。
+Evermusic 现在可以连接 **Aliyun Drive**，这是中国最受欢迎的云存储服务之一。直接在应用内访问你的音乐文件。这是用户频繁请求的功能。
 
 ## 通过 QuickConnect 连接 Synology NAS
 
-使用 **QuickConnectID** 连接您的 **Synology NAS**，无需手动 IP 配置或 VPN 即可远程访问。从任何地方流式播放您的 NAS 音乐库。
+使用 **QuickConnectID** 连接你的 **Synology NAS**，无需手动 IP 配置或 VPN 即可远程访问。从任何地方流式播放你的 NAS 音乐库。
 
 ## 六种新的专辑封面滚动效果
 
-使用新的视觉样式浏览您的音乐库：
+使用新的视觉样式浏览你的音乐库：
 
 - MacDoc  
 - Linear  
@@ -43,18 +43,18 @@ Evermusic 现在可以连接 **Aliyun Drive**，这是中国最受欢迎的云�
 - CoverFlow
 
 > 在以下位置调整：  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `设置 > 音频播放器 > 个性化 > 专辑封面滚动样式`
 
 ## 小屏幕的紧凑列表单元格
 
 使用**紧凑模式**、缩小间距和**更小的图标**控制列表单元格布局。这有助于在较小的设备上最大化可见内容。
 
 > 在以下位置自定义：  
-> `Settings > Personalization > List Cells Style`
+> `设置 > 个性化 > 列表中项目的外观`
 
 ## 拖放文件管理
 
-使用**拖放**直接在文件浏览器中移动和整理文件。无需离开应用即可重新排列您的音乐收藏。
+使用**拖放**直接在文件浏览器中移动和整理文件。无需离开应用即可重新排列你的音乐收藏。
 
 ## 更快的专辑封面加载
 
@@ -65,7 +65,7 @@ Evermusic 现在可以连接 **Aliyun Drive**，这是中国最受欢迎的云�
 - 带有嵌入式封面的云文件
 
 > 在以下位置启用云文件嵌入式封面支持：  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `设置 > 资料库 > 专辑封面 > 加载在线文件的专辑封面`
 
 ## iTunes 资料库封面修复
 
@@ -78,15 +78,15 @@ Evermusic 6.8 专注于三个领域：更广泛的云兼容性（Aliyun Drive、
 ## 常见问题
 
 {{% ls-details title="如何将 Synology NAS 连接到 Evermusic？" closed="true" %}}
-转到"连接"选项卡，选择 Synology，然后输入您的 QuickConnectID。Evermusic 直接连接，无需 IP 地址或 VPN 设置。
+转到"连接"选项卡，选择 Synology，然后输入你的 QuickConnectID。Evermusic 直接连接，无需 IP 地址或 VPN 设置。
 {{% /ls-details %}}
 
 {{% ls-details title="Aliyun Drive 与 Evermusic 配合使用免费吗？" closed="true" %}}
-是的。如果您有 Aliyun Drive 帐户，可以免费连接到 Evermusic。存储限制取决于您的 Aliyun Drive 计划。
+是的。如果你有 Aliyun Drive 帐户，可以免费连接到 Evermusic。存储限制取决于你的 Aliyun Drive 计划。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以自定义专辑封面滚动样式吗？" closed="true" %}}
-可以。转到 Settings > Audio Player > Personalization > Album Covers Scrolling Style，从六个选项中选择：MacDoc、Linear、Rotary、Inverted Rotary、Cylinder 或 CoverFlow。
+可以。转到设置 > 音频播放器 > 个性化 > 专辑封面滚动样式，选择一种样式，例如 Mac Dock、Linear、Rotary、Inverted Rotary、Cylinder 或 Cover Flow。
 {{% /ls-details %}}
 
 {{% ls-details title="极简播放器界面在所有设备上都能使用吗？" closed="true" %}}

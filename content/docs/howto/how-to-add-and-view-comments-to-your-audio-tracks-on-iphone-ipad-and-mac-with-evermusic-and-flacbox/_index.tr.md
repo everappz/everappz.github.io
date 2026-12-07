@@ -20,7 +20,7 @@ Yorum eklemeye başlamak için yerleşik ses etiketleri düzenleyicisini kullanm
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Mevcut seçeneklerden «Ses etiketlerini düzenlemek» menü öğesini seçin.
+Mevcut seçeneklerden «Ses etiketlerini düzenle» menü öğesini seçin.
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -60,7 +60,7 @@ Zaman işaretçileri ekleyerek yorumlarınızı bir üst seviyeye taşıyın. [M
 Yorumlarınızı oluşturup zaman işaretçileri ekledikten sonra, «Kaydet» düğmesine basit bir dokunuş değişiklikleri sorunsuz bir şekilde uygular. Yorumlarınız artık parçanın meta verilerine entegre edilmiş olup dinleme deneyiminizi geliştirmeye hazırdır.
 
 ## Yorumları Görüntüleme
-Evermusic ve Flacbox, müzik dinlerken yorumlarınıza erişmeyi ve keyfini çıkarmayı kolaylaştırır. Oynatıcı ekranında, sağ üst köşedeki üç nokta düğmesine (Modern stilinde) dokunun ve menüden «Yorumlar» seçeneğini belirleyin. Tam ekran bir «Yorumlar» ekranı görünür ve yorumlarınızı görsel açıdan çekici ve düzenli bir şekilde sunar.
+Evermusic ve Flacbox, müzik dinlerken yorumlarınıza erişmeyi ve keyfini çıkarmayı kolaylaştırır. Oynatıcı ekranında, sağ üst köşedeki üç nokta düğmesine (Modern stilinde) dokunun ve menüden «Şarkı Sözleri» seçeneğini belirleyin. Tam ekran bir «Yorumlar» ekranı görünür ve yorumlarınızı görsel açıdan çekici ve düzenli bir şekilde sunar.
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Zamanlı yorumlar eklediyseniz, uygulamanın müzik çalmanızla senkronize olar
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## «Yorumlar» Düğmesini Etkinleştirme
-Bu özelliği sık kullananlar için Evermusic ve Flacbox daha uygun bir etkinleştirme yolu sunar. Oynatıcı ekranında, sağ üstteki üç nokta düğmesine dokunun ve «Ayarlar» seçeneğini belirleyin. «Ses oynatıcı ayarları» ekranında «Kişiselleştirme» seçeneğini belirleyin.
+## «Şarkı Sözleri» Düğmesini Etkinleştirme
+Bu özelliği sık kullananlar için Evermusic ve Flacbox daha uygun bir etkinleştirme yolu sunar. Oynatıcı ekranında, sağ üstteki üç nokta düğmesine dokunun ve «Ayarlar» seçeneğini belirleyin. «Ayarlar» ekranında «Kişiselleştirme» seçeneğini belirleyin.
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-«Ana ekrandaki düğmeler» bölümüne kaydırın. Bu özelliği ana ekranınıza sorunsuz bir şekilde entegre etmek için «Yorumlar» yanındaki onay kutusunu işaretleyin.
+«Ana ekrandaki işlemler» bölümüne kaydırın. Bu özelliği ana ekranınıza sorunsuz bir şekilde entegre etmek için «Şarkı Sözleri» yanındaki onay kutusunu işaretleyin.
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Modlar Arasında Geçiş
-Şimdi, oynatıcı ekranında, «Ekolayzer» simgesinin yanındaki ekranın altındaki «Görünüm modu» düğmesine dokunarak «Ses oynatıcı kuyruğu», «Yorumlar» ve «Kapak Resmi» modları arasında geçiş yapın. Bu özelleştirme, müzik keşfinize ekstra bir kişiselleştirme katmanı ekler.
+Şimdi, oynatıcı ekranında, «Ekolayzer» simgesinin yanındaki ekranın altındaki «Görünüm modu» düğmesine dokunarak «Ses oynatıcı kuyruğu», «Şarkı Sözleri» ve «Kapak Resmi» modları arasında geçiş yapın. Bu özelleştirme, müzik keşfinize ekstra bir kişiselleştirme katmanı ekler.
 
 ![Görsel](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

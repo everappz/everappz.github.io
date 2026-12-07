@@ -85,7 +85,7 @@ Maintenant que l'application nécessaire est installée, suivez ces étapes pour
 **Pour iOS :**
 
 1. Ouvrez l'application et naviguez vers l'onglet « Connexions ».
-2. Appuyez sur « Connecter un service cloud ».
+2. Appuyez sur « Connecter un stockage cloud ».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="connecter un service cloud" width="400" >}}
 
@@ -101,7 +101,7 @@ Maintenant que l'application nécessaire est installée, suivez ces étapes pour
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="sélectionner des fichiers dans le dossier iCloud Drive" width="400"  >}}
 
-6. Une fois le dossier sélectionné, il apparaîtra dans la section « Services cloud ».
+6. Une fois le dossier sélectionné, il apparaîtra dans la section « Stockage cloud ».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="dossier iCloud Drive connecté dans l'écran des connexions" width="400"  >}}
 
@@ -116,7 +116,7 @@ Maintenant que l'application nécessaire est installée, suivez ces étapes pour
 **Pour MacOS :**
 
 1. Lancez l'application et cliquez sur « Toutes les connexions » dans la barre latérale gauche.
-2. Sélectionnez « Connecter un service cloud » pour commencer à ajouter un service cloud.
+2. Sélectionnez « Connecter un stockage cloud » pour commencer à ajouter un stockage cloud.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="élément de menu toutes les connexions sur l'écran Mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Maintenant que l'application nécessaire est installée, suivez ces étapes pour
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="choisir des fichiers dans le dossier iCloud Drive" width="600"  >}}
 
-7. Le dossier sélectionné apparaîtra maintenant dans l'écran « Toutes les connexions » sous la section « Services cloud ».
+7. Le dossier sélectionné apparaîtra maintenant dans l'écran « Toutes les connexions » sous la section « Stockage cloud ».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="écran toutes les connexions avec le dossier iCloud Drive connecté" width="600"  >}}
 
@@ -152,11 +152,11 @@ En suivant ces étapes, vous pourrez profiter de votre musique directement depui
 
 ## Ajouter des chansons d'iCloud Drive à la bibliothèque musicale
 
-Vous pouvez également ajouter des chansons de votre iCloud Drive à la « Bibliothèque musicale » et toutes les pistes seront regroupées par Artiste, Album, Genre et Compositeur une fois que l'application aura terminé la lecture des métadonnées des pistes.
+Vous pouvez également ajouter des chansons de votre iCloud Drive à la « Bibliothèque » et toutes les pistes seront regroupées par Artiste, Album, Genre et Compositeur une fois que l'application aura terminé la lecture des métadonnées des pistes.
 
-1. Pour ajouter de la musique à votre « Bibliothèque musicale », sélectionnez l'élément de menu « Toute la bibliothèque musicale » dans la barre latérale gauche.
-2. Appuyez sur les trois points en haut à droite de l'écran « Bibliothèque musicale ».
-3. Sélectionnez l'élément de menu « + Ajouter de la musique » pour ouvrir le sélecteur de fichiers.
+1. Pour ajouter de la musique à votre « Bibliothèque », sélectionnez l'élément de menu « Toute la bibliothèque » dans la barre latérale gauche.
+2. Appuyez sur les trois points en haut à droite de l'écran « Bibliothèque ».
+3. Sélectionnez l'élément de menu « + Ajouter des fichiers » pour ouvrir le sélecteur de fichiers.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="ajouter de la musique à la bibliothèque" caption="Ajouter de la musique à la bibliothèque" width="600" >}}
 
@@ -172,14 +172,14 @@ Vous pouvez également ajouter des chansons de votre iCloud Drive à la « Bibli
 
 Vous pouvez également ajouter des fichiers iCloud à une liste de lecture et modifier l'ordre des chansons.
 
-1. Pour ce faire, appuyez sur l'élément de menu « Toutes les listes de lecture » dans la barre latérale gauche.
-2. Sur l'écran « Toutes les listes de lecture », appuyez sur le bouton à trois points en haut à droite et choisissez l'élément de menu « + Nouvelle liste de lecture » et entrez un nom pour la nouvelle liste de lecture.
+1. Pour ce faire, appuyez sur l'élément de menu « Toutes les playlists » dans la barre latérale gauche.
+2. Sur l'écran « Toutes les playlists », appuyez sur le bouton à trois points en haut à droite et choisissez l'élément de menu « + Nouvelle playlist » et entrez un nom pour la nouvelle liste de lecture.
 3. Après cela, vous verrez la boîte de dialogue « Ajouter des chansons ».
 4. Appuyez sur l'élément de menu « Connexions » et sélectionnez le dossier iCloud Drive connecté.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="ajouter des chansons à une liste de lecture" caption="Ajouter des chansons à une liste de lecture" width="600" >}}
 
-5. Sur l'écran suivant, sélectionnez les fichiers que vous souhaitez ajouter à une liste de lecture et appuyez sur le bouton « Fait » pour confirmer la sélection.
+5. Sur l'écran suivant, sélectionnez les fichiers que vous souhaitez ajouter à une liste de lecture et appuyez sur le bouton « OK » pour confirmer la sélection.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_361124a4c5d04b3e9077ad498900b645~mv2.webp" alt="sélectionner des chansons pour une liste de lecture" caption="Sélectionner des chansons pour une liste de lecture" width="600" >}}
 
@@ -187,15 +187,15 @@ Vous pouvez également ajouter des fichiers iCloud à une liste de lecture et mo
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="liste de lecture avec des chansons iCloud Drive ajoutées" caption="Liste de lecture avec des chansons iCloud Drive ajoutées" width="600" >}}
 
-Si vous avez activé l'option « Sauvegarder l'état du lecteur audio » dans les Paramètres de l'application, la position de lecture sera sauvegardée pour tous vos dossiers/albums/listes de lecture entre les lancements de l'application. Pour restaurer la position de lecture, ouvrez une liste de lecture et appuyez sur le bouton « Reprendre la lecture ».
+Si vous avez activé l'option « Enregistrer la file d’attente de lecture » dans les Paramètres de l'application, la position de lecture sera sauvegardée pour tous vos dossiers/albums/listes de lecture entre les lancements de l'application. Pour restaurer la position de lecture, ouvrez une liste de lecture et appuyez sur le bouton « Continuer la lecture ».
 
-« Tout lire » - démarre une nouvelle file d'attente du lecteur audio et les chansons seront lues une par une depuis la première chanson (si le mode aléatoire est désactivé).
+« Lire tout » - démarre une nouvelle file d'attente du lecteur audio et les chansons seront lues une par une depuis la première chanson (si le mode aléatoire est désactivé).
 
-« Tout mélanger » - démarre une nouvelle file d'attente du lecteur audio et mélange toutes les chansons de cette liste de lecture avant de commencer la lecture.
+« Tout lire en aléatoire » - démarre une nouvelle file d'attente du lecteur audio et mélange toutes les chansons de cette liste de lecture avant de commencer la lecture.
 
 ## Résolution des problèmes de diffusion
 
-Parfois, vous pourriez rencontrer des problèmes lors de la diffusion de musique depuis votre dossier iCloud. Dans ce cas, nous recommandons d'activer le cache du lecteur audio. Cette fonctionnalité pré-téléchargera la chanson suivante pendant que la chanson en cours est lue, assurant des transitions fluides sans interruptions. Pour activer le cache du lecteur audio, allez dans Paramètres -> Lecteur audio -> Cache du lecteur audio -> Activer. Vous pouvez également définir la taille du cache afin que les anciennes pistes soient supprimées, maintenant le cache dans la limite sur votre appareil.
+Parfois, vous pourriez rencontrer des problèmes lors de la diffusion de musique depuis votre dossier iCloud. Dans ce cas, nous recommandons d'activer le cache du lecteur audio. Cette fonctionnalité pré-téléchargera la chanson suivante pendant que la chanson en cours est lue, assurant des transitions fluides sans interruptions. Pour activer le cache du lecteur audio, allez dans Paramètres -> Lecteur audio -> Mise en cache de la lecture et activez Mise en cache de la lecture. Vous pouvez également définir la taille du cache afin que les anciennes pistes soient supprimées, maintenant le cache dans la limite sur votre appareil.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="activer le cache du lecteur audio dans les paramètres" caption="Activer le cache du lecteur audio dans les paramètres" width="600" >}}
 

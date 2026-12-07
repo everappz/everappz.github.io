@@ -74,7 +74,7 @@ Een promotiecode is als een gouden ticket waarmee je een betaalde app gratis kun
 
 ## Hoe gebruik je een promotiecode voor in-app aankopen
 
-Volg dezelfde stappen hierboven om de code in te wisselen. Open daarna de app en navigeer naar **Instellingen > Herstel aankopen** om de premiuminhoud te activeren.
+Volg dezelfde stappen hierboven om de code in te wisselen. Open daarna de app en navigeer naar **Instellingen > Aankopen herstellen** om de premiuminhoud te activeren.
 
 ## Hoe wissel je een promotiecode in op Mac
 
@@ -88,7 +88,7 @@ Volg dezelfde stappen hierboven om de code in te wisselen. Open daarna de app en
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Code inwisselen scherm op Mac" caption="Code inwisselen scherm op Mac" width="600" >}}
 
-4. Open de app en ga naar **Instellingen > Herstel aankopen** om premiumfuncties te ontgrendelen.
+4. Open de app en ga naar **Instellingen > Aankopen herstellen** om premiumfuncties te ontgrendelen.
 
 Geniet van je gratis app of in-app upgrade!
 

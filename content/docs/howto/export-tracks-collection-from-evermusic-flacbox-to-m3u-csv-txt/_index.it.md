@@ -17,11 +17,11 @@ Esportare i tuoi recenti, preferiti, album e playlist dall'app in un file estern
 
 ## Scegli il formato
 
-Per esportare i tuoi recenti, apri la sezione 'Libreria musicale' e seleziona la voce di menu 'Recenti'.
+Per esportare i tuoi recenti, apri la sezione 'Libreria' e seleziona la voce di menu 'Recenti'.
 
 ![libreria musicale](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Nella schermata successiva, tocca il pulsante 'Altro' nell'angolo in alto a destra e scegli 'Esporta elenco brani'.
+Nella schermata successiva, tocca il pulsante 'Altro' nell'angolo in alto a destra e scegli 'Esportare elenco'.
 
 ![esporta recenti](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Ad esempio:
 
 ## Formato M3U
 
-Successivamente, ti guideremo attraverso l'esportazione della tua playlist nel formato M3U, che è lo standard de facto per i file playlist. Il prerequisito principale per un'esportazione riuscita della playlist è che tutti i file nella playlist devono trovarsi nello stesso archivio, che si tratti di un servizio cloud come Google Drive, file locali o file sul tuo dispositivo. Per iniziare il processo di esportazione, apri qualsiasi playlist e tocca il pulsante 'Altro' nell'angolo in alto a destra, poi scegli la voce di menu 'Esporta elenco brani'.
+Successivamente, ti guideremo attraverso l'esportazione della tua playlist nel formato M3U, che è lo standard de facto per i file playlist. Il prerequisito principale per un'esportazione riuscita della playlist è che tutti i file nella playlist devono trovarsi nello stesso archivio, che si tratti di un servizio cloud come Google Drive, file locali o file sul tuo dispositivo. Per iniziare il processo di esportazione, apri qualsiasi playlist e tocca il pulsante 'Altro' nell'angolo in alto a destra, poi scegli la voce di menu 'Esportare elenco'.
 
 ![schermata playlist](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Nella schermata successiva, seleziona il formato file 'M3U', dove troverai due opzioni per il 'Tipo di posizione file multimediale':
+Nella schermata successiva, seleziona il formato file 'M3U', dove troverai due opzioni per il 'Formato del percorso del file multimediale':
 
 ![schermata selezione formato file di esportazione](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ L'URL del file multimediale di output sarà qualcosa del tipo:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Dopo aver selezionato il 'Tipo di posizione file multimediale', tocca 'Esporta'. L'app ti chiederà di scegliere una cartella di destinazione per l'esportazione del file M3U. Tocca 'Fatto' per confermare la tua selezione.
+Dopo aver selezionato il 'Formato del percorso del file multimediale', tocca 'Esporta'. L'app ti chiederà di scegliere una cartella di destinazione per l'esportazione del file M3U. Tocca 'Fatto' per confermare la tua selezione.
 
 ![seleziona una cartella](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Toccando questo verrà mostrato il file esportato nell'app.
 
 ![file m3u esportato nell'elenco file](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Se hai selezionato 'Percorso relativo' come 'Tipo di posizione file multimediale' nel passaggio precedente, il file di output sarà nel seguente formato:
+Se hai selezionato 'Percorso relativo' come 'Formato del percorso del file multimediale' nel passaggio precedente, il file di output sarà nel seguente formato:
 
 ```
 #EXTM3U

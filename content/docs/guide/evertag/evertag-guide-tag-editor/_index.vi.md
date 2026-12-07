@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Trình chỉnh sửa thẻ** là màn hình chính của ứng dụng Evertag nơi bạn có thể xem và chỉnh sửa siêu dữ liệu tệp âm thanh. Mở màn hình này bằng cách nhấn vào tệp từ phần **Tệp cục bộ** hoặc từ bất kỳ tài khoản **bộ nhớ đám mây** nào đã kết nối.
+**Trình chỉnh sửa thẻ** là màn hình chính của ứng dụng Evertag nơi bạn có thể xem và chỉnh sửa siêu dữ liệu tệp âm thanh. Trên iPhone, đó là tab **Trình chỉnh sửa**. Mở màn hình này bằng cách nhấn vào tệp từ tab **Tệp** hoặc từ bất kỳ tài khoản **lưu trữ đám mây** nào đã kết nối.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag cung cấp hai chế độ chỉnh sửa:
 
 - **Chế độ hàng loạt**  
   - Chỉnh sửa nhiều tệp cùng lúc và áp dụng siêu dữ liệu chung.  
-  - Để kích hoạt, cuộn xuống dưới và nhấn **Chỉnh sửa tệp đồng thời**.
+  - Để kích hoạt, cuộn xuống dưới và nhấn **Chỉnh sửa tệp cùng lúc**.
 
 ## Chế độ tệp đơn
 
@@ -50,7 +50,7 @@ Bạn có thể vào chỉnh sửa hàng loạt theo hai cách:
    - Nhấn **Chọn**, chọn nhiều tệp, sau đó nhấn **Chỉnh sửa thẻ âm thanh**.
 
 2. **Từ Trình chỉnh sửa thẻ**  
-   - Mở bất kỳ tệp nào, cuộn xuống dưới và nhấn **Chỉnh sửa tệp đồng thời** để tải tất cả tệp từ cùng một thư mục.
+   - Mở bất kỳ tệp nào, cuộn xuống dưới và nhấn **Chỉnh sửa tệp cùng lúc** để tải tất cả tệp từ cùng một thư mục.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Batch Editing Mode" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -89,11 +89,11 @@ Sau đó dán hoặc gõ văn bản lời bài hát. Evertag hỗ trợ cả vă
 
 ## Đặt xếp hạng và xếp hạng nội dung
 
-Trình chỉnh sửa mở rộng cung cấp điều khiển sao **Xếp hạng** cùng với điều khiển phân đoạn **Xếp hạng nội dung**.
+Trình chỉnh sửa mở rộng cung cấp điều khiển sao **Đánh giá** cùng với điều khiển phân đoạn **Xếp hạng nội dung**.
 
 ### Xếp hạng sao
 
-Sử dụng trường **Xếp hạng** để cho track điểm cá nhân từ một đến năm sao. Giá trị được ghi vào thẻ xếp hạng tiêu chuẩn của tệp (POPM cho ID3, `rate` cho MP4, `RATING` cho Vorbis/APE, v.v.), vì vậy các ứng dụng khác đọc thẻ này — bao gồm ứng dụng Nhạc, Plex, Roon và hầu hết các trình chỉnh sửa thẻ trên máy tính — sẽ nhận được điểm của bạn ngay lập tức.
+Sử dụng trường **Đánh giá** để cho track điểm cá nhân từ một đến năm sao. Giá trị được ghi vào thẻ xếp hạng tiêu chuẩn của tệp (POPM cho ID3, `rate` cho MP4, `RATING` cho Vorbis/APE, v.v.), vì vậy các ứng dụng khác đọc thẻ này — bao gồm ứng dụng Nhạc, Plex, Roon và hầu hết các trình chỉnh sửa thẻ trên máy tính — sẽ nhận được điểm của bạn ngay lập tức.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Rating" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -145,7 +145,7 @@ Các tùy chọn chỉnh sửa bổ sung có sẵn qua thanh công cụ bên dư
 Hành động này kích hoạt công cụ tìm kiếm thẻ thông minh, tìm và điền đầy đủ siêu dữ liệu cho tệp âm thanh của bạn dựa trên thông tin hiện có.  
 Ứng dụng sử dụng cơ sở dữ liệu MusicBrainz — một trong những cơ sở dữ liệu thẻ toàn diện nhất — với hơn **50 triệu** track.
 
-### Tìm kiếm ảnh bìa album
+### Tìm kiếm hình ảnh bìa album
 
 Sử dụng siêu dữ liệu để tìm kiếm ảnh bìa album đúng trên web.  
 
@@ -165,13 +165,13 @@ Bạn có thể điều chỉnh cách thu phóng ảnh bìa trong cài đặt �
 
 ### Lưu ảnh bìa album
 
-Hành động này lưu ảnh bìa album hiện tại vào thư mục **Tài liệu**, để bạn có thể tái sử dụng sau này.
+Hành động này lưu ảnh bìa album hiện tại dưới dạng tệp hình ảnh vào một thư mục bạn chọn, để bạn có thể tái sử dụng sau này.
 
 ### Chuẩn hóa mã hóa
 
 Hành động này sẽ chuẩn hóa mã hóa văn bản của tất cả các thẻ trong siêu dữ liệu tệp âm thanh. Đặc biệt hữu ích nếu bạn đang chuyển từ Windows PC, nơi các tệp có thể sử dụng các mã hóa khác nhau xuất hiện dưới dạng ký tự không đọc được hoặc bị lỗi trên Mac.
 
-### Tìm kiếm thẻ thủ công
+### Tìm kiếm thẻ âm thanh thủ công
 
 Tìm kiếm siêu dữ liệu album theo cách thủ công bằng cơ sở dữ liệu MusicBrainz.  
 
@@ -193,7 +193,7 @@ Tìm kiếm siêu dữ liệu album theo cách thủ công bằng cơ sở dữ 
   {{< ls-card title="" subtitle="Select Audio Tags" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Nhấn **Hoàn tất** để áp dụng siêu dữ liệu đã chọn cho track của bạn.
+Nhấn **Xong** để áp dụng siêu dữ liệu đã chọn cho track của bạn.
 
 ### Xóa thẻ âm thanh
 
@@ -210,19 +210,19 @@ Chọn cách thu phóng ảnh bìa album khi lưu vào tệp âm thanh. Bạn c�
 ### Tùy chọn lưu thẻ
 
 - **ID3v2.4** — Khi được bật, ứng dụng lưu thẻ ở định dạng ID3v2.4 khi có thể. Tắt để quay lại ID3v2.3 được hỗ trợ rộng rãi hơn nếu thẻ âm thanh của bạn không hiển thị đúng trên các trình phát hoặc thiết bị cũ hơn.
-- **Thẻ trùng lặp** — Khi được bật, các trường siêu dữ liệu thông thường được sao chép vào cả hai phần thẻ của tệp. Điều này cải thiện khả năng tương thích với các trình phát âm thanh cũ hơn, nhưng trong hầu hết các trường hợp không cần thiết.
+- **Nhân bản thẻ** — Khi được bật, các trường siêu dữ liệu thông thường được sao chép vào cả hai phần thẻ của tệp. Điều này cải thiện khả năng tương thích với các trình phát âm thanh cũ hơn, nhưng trong hầu hết các trường hợp không cần thiết.
 
-### Tùy chọn cập nhật siêu dữ liệu tệp đám mây
+### Cập nhật tệp trực tuyến
 
 Bạn có thể kiểm soát cách ứng dụng cập nhật siêu dữ liệu cho các tệp âm thanh được lưu trong dịch vụ đám mây:
 
 - **Hiển thị thông báo xác nhận**  
   Hỏi trước khi áp dụng thay đổi siêu dữ liệu cho tệp đám mây.
 
-- **Tự động cập nhật siêu dữ liệu tệp**  
+- **Tự động cập nhật siêu dữ liệu của tệp**  
   Lưu thay đổi siêu dữ liệu vào tệp đám mây tự động sau khi chỉnh sửa.
 
-- **Không cập nhật siêu dữ liệu tệp**  
+- **Không cập nhật siêu dữ liệu của tệp**  
   Bỏ qua cập nhật tệp đám mây — các thay đổi sẽ chỉ áp dụng cục bộ.
 
 ### Chỉnh sửa tệp trực tuyến
@@ -235,6 +235,6 @@ Chọn điều gì xảy ra với các bản sao đã tải xuống cục bộ c
 - **Không xóa tệp đã tải xuống**  
   Giữ tệp đã tải xuống trên thiết bị sau khi chỉnh sửa.
 
-### Nút màn hình chính
+### Nút trên màn hình chính
 
-Tùy chỉnh những hành động nào xuất hiện trên màn hình chính của trình chỉnh sửa thẻ (Tự động tìm thẻ âm thanh, Tìm thẻ âm thanh thủ công, Tìm kiếm ảnh bìa album, Lưu ảnh bìa album, Chuẩn hóa mã hóa, Xóa thẻ âm thanh). Bạn cũng có thể bật **Hiển thị thẻ mở rộng** và **Chỉnh sửa tệp đồng thời** để trình chỉnh sửa luôn mở ở chế độ bạn muốn.
+Tùy chỉnh những hành động nào xuất hiện trên màn hình chính của trình chỉnh sửa thẻ (Tự động tìm thẻ âm thanh, Tìm kiếm thẻ âm thanh thủ công, Tìm kiếm hình ảnh bìa album, Lưu ảnh bìa album, Chuẩn hóa mã hóa, Xóa thẻ âm thanh). Bạn cũng có thể bật **Hiển thị thẻ mở rộng** và **Chỉnh sửa tệp cùng lúc** để trình chỉnh sửa luôn mở ở chế độ bạn muốn.

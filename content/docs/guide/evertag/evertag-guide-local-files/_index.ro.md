@@ -15,7 +15,7 @@ readingTime: 6
 
 Secțiunea Fișiere Locale servește ca un centru pentru gestionarea fișierelor din folderul „Documente" al aplicației, precum și a fișierelor adăugate de pe dispozitivul dvs., care sunt disponibile offline.
 
-Acest manager de fișiere integrat vă permite să editați fișiere și oferă diverse metode pentru a importa fișiere audio în aplicație. Fișierele pe care le-ați deschis recent apar automat în fila **Recente**, iar elementele marcate cu o stea apar în **Preferințe** — astfel puteți sări direct la fișierele cu care lucrați cel mai mult fără a reveni la acest ecran.
+Acest manager de fișiere integrat vă permite să editați fișiere și oferă diverse metode pentru a importa fișiere audio în aplicație. Fișierele pe care le-ați deschis recent apar automat în fila **Recente**, iar elementele marcate cu o stea apar în **Favorite** — astfel puteți sări direct la fișierele cu care lucrați cel mai mult fără a reveni la acest ecran.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Downloads Screen" image="/docs/guide/evertag/img/downloads.webp" >}}
@@ -39,19 +39,19 @@ Transferați fișiere fără fir conform descrierii de [aici](/docs/howto/how-to
 
 ## Coada de Transferuri
 
-În colțul din stânga sus al barei de navigare, veți găsi un buton 'Transferuri'. Apăsați-l pentru a accesa coada de transferuri, unde puteți monitoriza și gestiona toate descărcările și încărcările dvs. În plus, aveți flexibilitatea de a ajusta viteza cozii de transferuri și tipul de rețea în setările aplicației.
+Cât timp transferurile rulează, veți găsi un buton 'Transferuri de fișiere' în bara de navigare (puteți, de asemenea, să mergeți la **Setări → Gestionare fișiere → Sarcini de transfer de fișiere**). Apăsați-l pentru a accesa coada de transferuri, unde puteți monitoriza și gestiona toate descărcările și încărcările dvs. În plus, aveți flexibilitatea de a ajusta viteza cozii de transferuri și tipul de rețea în setările aplicației.
 
 ## Bara de Instrumente Superioară
 
 Bara de instrumente superioară, situată sub bara de navigare, oferă mai multe acțiuni:
 
-- **Căutare:** Efectuați o căutare în folderul curent.  
+- **Căutați:** Efectuați o căutare în folderul curent.  
 
 Puteți arăta sau ascunde bara de instrumente superioară folosind un gest de glisare în jos.
 
 ## Foldere Speciale
 
-În ecranul „Fișiere Locale", veți întâlni mai multe foldere speciale.
+În fila „Fișiere", veți întâlni mai multe foldere speciale.
 
 ## Descărcări
 
@@ -63,7 +63,7 @@ Plasați fișiere în acest folder și se vor sincroniza pe toate dispozitivele 
 
 ## Două Secțiuni Distincte
 
-Ecranul „Fișiere Locale" este organizat în două secțiuni distincte.
+Fișierele locale din fila „Fișiere" sunt organizate în două secțiuni distincte.
 
 ## Fișiere în această Aplicație
 
@@ -71,7 +71,7 @@ Afișează fișierele și folderele stocate în directorul Documente al aplicaț
 
 ## Fișiere pe acest iPhone/iPad/Mac
 
-Afișează fișierele localizate pe dispozitivul dvs. dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți "Deschidere fișiere..." pentru a selecta fișiere sau "Deschidere foldere..." pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Puteți, de asemenea, conecta un folder localizat pe dispozitivul dvs. și să aveți acces rapid la conținutul folderului. Folosiți elementul de meniu "Conectare folder" și alegeți un folder localizat pe dispozitivul dvs. Apăsați "Finalizat" și aplicația va crea un link către acel folder cu acces citire/scriere, permițându-vă să gestionați fișierele direct din această aplicație. Pentru a deconecta un folder localizat pe dispozitivul dvs., apăsați butonul "Mai multe acțiuni" și alegeți "Deconectare."
+Afișează fișierele localizate pe dispozitivul dvs. dar în aplicații diferite. Le puteți importa în această aplicație folosind selectorul de fișiere al sistemului. Pentru a activa selectorul, alegeți "Deschideți fișierele..." pentru a selecta fișiere sau "Deschideți folderele..." pentru a selecta foldere. Instrucțiuni detaliate despre cum să importați muzica locală stocată pe iPhone sau Mac sunt disponibile [aici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Puteți, de asemenea, conecta un folder localizat pe dispozitivul dvs. și să aveți acces rapid la conținutul folderului. Folosiți elementul de meniu "Conectare folder" și alegeți un folder localizat pe dispozitivul dvs. Apăsați "OK" și aplicația va crea un link către acel folder cu acces citire/scriere, permițându-vă să gestionați fișierele direct din această aplicație. Pentru a deconecta un folder localizat pe dispozitivul dvs., apăsați butonul "Mai multe acțiuni" și alegeți "Deconectare folder."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -91,8 +91,8 @@ Meniul Mai multe acțiuni pentru folderul deschis în prezent este localizat în
 
 - **Selectați:** Treceți la modul de selectare a fișierelor și folderelor.  
 - **Folder Nou:** Creați un folder nou în folderul curent.  
-- **Căutare:** Activați funcția de căutare pentru a găsi un fișier sau folder specific.  
-- **Sortare:** Organizați fișierele după nume, dimensiune, dată sau informații de metadate.  
+- **Căutați:** Activați funcția de căutare pentru a găsi un fișier sau folder specific.  
+- **Sortați:** Organizați fișierele după nume, dimensiune, dată sau informații de metadate.  
 - **Listă/Grilă:** Schimbați prezentarea conținutului din tabel în vizualizare grilă.  
 - **Ajutor:** Accesați instrucțiunile de ajutor.
 
@@ -105,18 +105,18 @@ Dacă trebuie să editați mai multe fișiere, activați modul de selectare apă
 - **Încărcare:** Încărcați fișierul sau folderul selectat în stocarea de la distanță.  
 - **Mutare:** Mutați fișierul sau folderul selectat într-o locație diferită pe dispozitiv.  
 - **Redenumire:** Schimbați numele fișierului sau folderului selectat.  
-- **Șterge:** Eliminați fișierul sau folderul selectat de pe dispozitiv. Rețineți că această acțiune este ireversibilă.
+- **Ștergeți:** Eliminați fișierul sau folderul selectat de pe dispozitiv. Rețineți că această acțiune este ireversibilă.
 
 ## Meniul de Opțiuni
 
 Pentru fiecare fișier sau folder din aplicație, sunt disponibile mai multe acțiuni, accesibile apăsând butonul Mai mult "..." Dacă nu vedeți toate acțiunile, derulați în jos pentru a le vizualiza:
 
-- **Adăugare la Preferințe:** Marcați fișierele sau folderele selectate ca preferate.  
+- **Adăugați la favorite:** Marcați fișierele sau folderele selectate ca preferate.  
 - **Editați Etichetele Audio:** Deschideți editorul de etichete integrat pentru a schimba etichetele audio ale fișierului selectat.  
 - **Redenumire:** Modificați numele fișierului sau folderului selectat.  
 - **Mutare:** Mutați fișierul sau folderul selectat într-o locație diferită pe dispozitiv.  
 - **Copiere:** Creați o copie a fișierului sau folderului selectat.  
 - **Încărcare:** Încărcați fișierul sau folderul selectat în stocarea de la distanță.  
 - **Afișare în Finder:** Pentru fișierele importate de pe Mac, această acțiune dezvăluie directorul din Finder care conține fișierul.  
-- **Deschidere în:** Exportați fișierul în altă aplicație.  
-- **Șterge:** Ștergeți fișierul sau folderul de pe dispozitiv. **Rețineți că această acțiune este ireversibilă** și nu puteți restaura fișierele șterse.
+- **Deschideți în:** Exportați fișierul în altă aplicație.  
+- **Ștergeți:** Ștergeți fișierul sau folderul de pe dispozitiv. **Rețineți că această acțiune este ireversibilă** și nu puteți restaura fișierele șterse.

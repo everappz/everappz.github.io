@@ -40,7 +40,7 @@ Everdisk는 무료로 내려받을 수 있으며, 원한다면 한 번만 결제
 
   {{< ls-card icon="lock-closed" title="접근 및 개인정보 보호" subtitle="로그인과 비밀번호로 공유를 보호하고, 편집을 허용하거나 차단하고, 기기를 차단하며, 모든 것을 로컬에 유지하세요." link="/docs/guide/everdisk/everdisk-guide-access" >}}
 
-  {{< ls-card icon="adjustments" title="설정" subtitle="모든 설정을 설명합니다: 기기 프로필, 연결하기, 사진 및 동영상 품질, 포트, 전송 등." link="/docs/guide/everdisk/everdisk-guide-settings" >}}
+  {{< ls-card icon="adjustments" title="설정" subtitle="모든 설정을 설명합니다: 기기 프로필, 연결, 사진 및 동영상 품질, 포트, 전송 등." link="/docs/guide/everdisk/everdisk-guide-settings" >}}
 
   {{< ls-card icon="question-mark-circle" title="자주 묻는 질문" subtitle="가장 흔한 질문과 실제 상황에 대한 빠른 답변을 확인하세요." link="/docs/faq/everdisk" >}}
 {{< /cards >}}

@@ -106,7 +106,7 @@ För att spela filer som kopierats från din dator till din iOS-enhet, öppna ap
 
 ### Med den inbyggda filhanteraren  
 1. Öppna avsnittet "Lokala filer".
-2. Tryck på knappen "Fler åtgärder" i det övre högra hörnet och välj "Välja" från menyn.
+2. Tryck på knappen "Fler åtgärder" i det övre högra hörnet och välj "Välj" från menyn.
 3. Välj filerna du vill ta bort.
 4. Tryck på åtgärden "Ta bort" (om den inte syns, tryck på menyn "Fler åtgärder").
 5. Bekräfta borttagningen.

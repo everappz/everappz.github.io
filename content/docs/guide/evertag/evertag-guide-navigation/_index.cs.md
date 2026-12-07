@@ -21,21 +21,19 @@ Evertag nabízí intuitivní uživatelské rozhraní. Co jej odlišuje od mnoha 
 
 ## Sekce
 
-Ať už používáte iPhone, iPad nebo kompaktní režim na Macu, všechny funkce aplikace jsou snadno přístupné prostřednictvím panelu záložek v dolní části obrazovky. Pro uživatele iPad a Mac je stejná nabídka na levé straně obrazovky. Tato promyšlená organizace kategorizuje všechny funkce aplikace do snadno přístupných sekcí, čímž zajišťuje uživatelsky přívětivý a efektivní zážitek.
+Na iPhonu (a v kompaktním režimu na Macu) jsou všechny funkce aplikace snadno přístupné prostřednictvím panelu záložek v dolní části obrazovky: **Nedávné**, **Oblíbené**, **Editor**, **Soubory** a **Nastavení**. Na iPadu a Macu jsou stejné funkce v postranním panelu na levé straně obrazovky, seskupené do sekcí **Rychlý přístup**, **Připojení**, **Soubory v této aplikaci** a **Soubory na tomto iPad/Mac**, a Nastavení se otevírá tlačítkem Nastavení v postranním panelu. Tato promyšlená organizace kategorizuje všechny funkce aplikace do snadno přístupných sekcí, čímž zajišťuje uživatelsky přívětivý a efektivní zážitek.
 
-**Nedávné:** výchozí záložka, která se otevírá při spuštění aplikace. Zobrazuje naposledy otevřené audio soubory, takže můžete pokračovat v úpravách tam, kde jste skončili.
+**Nedávné:** zobrazuje naposledy otevřené audio soubory, takže můžete pokračovat v úpravách tam, kde jste skončili. Na iPadu a Macu je to obrazovka, která se otevře při spuštění aplikace.
 
 **Oblíbené:** rychle přejděte na soubory a složky, které jste označili jako oblíbené — včetně hluboce vnořených cloudových složek.
 
-**Připojení:** z této obrazovky můžete bez námahy připojit cloudové úložné služby jako iCloud Drive, Google Drive, MEGA, OneDrive a Dropbox, stejně jako váš počítač a osobní NAS. V horní části obrazovky se také zobrazuje seznam **Rychlý přístup** s cloudovými složkami, které jste přidali do oblíbených pro přístup jedním klepnutím.
+**Soubory:** jedna záložka pro vaše cloudové i místní soubory. Z této obrazovky můžete bez námahy připojit cloudové úložné služby jako iCloud Drive, Google Drive, MEGA, OneDrive a Dropbox, stejně jako váš počítač a osobní NAS (sekce **Cloudové úložiště** a **Místní síť**). V horní části obrazovky se také zobrazuje seznam **Rychlý přístup** se složkami, které jste přidali do oblíbených pro přístup jedním klepnutím. Zde také můžete vyhledávat a spravovat stažené soubory a upravovat je pomocí řady akcí správy souborů. Pro přístup k frontě přenosů přejděte do **Nastavení → Správce souborů → Úlohy přenosu souborů**; během probíhajících přenosů se v navigační liště zobrazí také tlačítko **Přenos souborů**.
 
-**Místní soubory:** snadno vyhledejte a spravujte stažené soubory s kontrolou nad frontou přenosů. Tyto místní soubory můžete upravovat pomocí řady akcí správy souborů. Pro přístup k frontě přenosů klepněte na ikonu rotujících šipek v levém horním rohu obrazovky "Místní soubory".
+Místní soubory jsou rozděleny do dvou kategorií: **Soubory v této aplikaci**, zobrazující místní soubory v adresáři Dokumenty aplikace, a **Soubory na tomto iPad/iPhone/Mac**, odhalující místní soubory umístěné v zařízení mimo adresář Dokumenty aplikace.
 
-Sekce Místní soubory je rozdělena do dvou kategorií: **Soubory v této aplikaci**, zobrazující místní soubory v adresáři Dokumenty aplikace, a **Soubory na tomto iPad/iPhone/Mac**, odhalující místní soubory umístěné v zařízení mimo adresář Dokumenty aplikace.
+**Nastavení:** upravte nastavení aplikace, včetně editoru audio tagů (škálování obalu alba, ID3v2.4 / duplicitní tagy, tlačítka na hlavní obrazovce), správce souborů, Wi-Fi Drive, hesla, personalizace (téma, položky panelu karet, hustota seznamu, styl kontextové nabídky), nastavení okna (iPad/Mac) a jazyka.
 
-**Nastavení:** upravte nastavení aplikace, včetně správce souborů, předvoleb editoru tagů (škálování obalu alba, ID3v2.4 / duplicitní tagy, tlačítka hlavní obrazovky), Wi-Fi Drive, personalizace (ikona aplikace, téma, hustota seznamu, styl kontextové nabídky), jazyk, heslo, přístupnost a nastavení okna (iPad/Mac).
-
-**Editor tagů:** editor tagů se otevírá při klepnutí na soubor nebo výběru možnosti "Upravit audio tagy" z nabídky. Na iPad a Mac je editor tagů prezentován jako detail strany hlavního rozděleného zobrazení, takže zůstává vpravo při procházení souborů vlevo.
+**Editor:** záložka editoru tagů. Na iPhonu je to záložka, která se otevře při spuštění aplikace, a editor tagů se také otevírá při klepnutí na soubor nebo výběru možnosti "Upravit audio tagy" z nabídky. Na iPad a Mac je editor tagů prezentován jako detail strany hlavního rozděleného zobrazení, takže zůstává vpravo při procházení souborů vlevo.
 
 ## Další akce
 
@@ -50,7 +48,7 @@ Prakticky každá položka obsahu na obrazovce má tlačítko "Další akce". Kl
 Horní panel nástrojů, pohodlně umístěný těsně pod navigační lištou, poskytuje rychlý přístup k několika užitečným akcím.  
 Tento panel nástrojů snadno zobrazíte nebo skryjete jednoduchým gestem přejetí dolů. Zde je seznam akcí:
 
-- **Hledat:** zahajte vyhledávání v aktuálním kontextu.
+- **Vyhledat:** zahajte vyhledávání v aktuálním kontextu.
 
 ## Kontextová nabídka
 
@@ -70,7 +68,7 @@ Stejné gesto funguje i na záhlaví složky v pravém horním rohu obrazovky �
 Přesný seznam závisí na položce, ale obvykle uvidíte akce jako:
 
 - **Upravit audio tagy** — otevřete soubor ve vestavěném editoru tagů.
-- **Přidat do oblíbených** — připněte soubor nebo složku na záložku Oblíbené.
+- **Přidat k oblíbeným** — připněte soubor nebo složku na záložku Oblíbené.
 - **Stáhnout** — stáhněte cloudový soubor nebo složku pro offline použití; stahování se zobrazují ve frontě přenosů.
 - **Nahrát** — odešlete místní soubor nebo složku do připojené cloudové služby.
 - **Přejmenovat / Přesunout / Kopírovat** — spravujte soubor v jeho původním úložišti.

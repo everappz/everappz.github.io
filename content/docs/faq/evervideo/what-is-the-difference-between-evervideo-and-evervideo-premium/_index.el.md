@@ -40,14 +40,6 @@ readingTime: 3
   {{< ls-card title="" subtitle="Οθόνη Χρήσης Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Δοκιμάστε Premium Δωρεάν
-
-Επιπλέον, υπάρχει μια περιορισμένης χρονικής διάρκειας ευκαιρία να '**Δοκιμάσετε Premium Δωρεάν**'. Μπορείτε να αποκτήσετε πρόσβαση σε αυτή τη λειτουργία μέσω του μενού 'Δοκιμάστε Premium Δωρεάν'. Απλά παρακολουθώντας μια διαφήμιση ή μοιράζοντας την εφαρμογή με τους φίλους σας, μπορείτε να ξεκλειδώσετε την Premium έκδοση δωρεάν κατά τη διάρκεια αυτής της προωθητικής περιόδου. Αυτό σάς δίνει την ευκαιρία να εμπειριστείτε τα premium χαρακτηριστικά χωρίς οικονομική δέσμευση.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Οθόνη Δοκιμής Premium Δωρεάν" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Εμφανίζει διαφημίσεις που μπορεί να διακόψουν την εμπειρία παρακολούθησης.

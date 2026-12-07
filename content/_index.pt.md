@@ -2,19 +2,19 @@
 date: '2025-06-12T17:00:00+00:00'
 title: 'Início'
 layout: hextra-home
-description: "Explore os aplicativos Everappz para iPhone e Mac: reproduza FLAC, DSD, APE e ALAC, transmita do armazenamento em nuvem ou NAS, baixe músicas e vídeos, edite tags e personalize a reprodução com ferramentas de equalização e playlists."
+description: "Explore as aplicações Everappz para iPhone e Mac: reproduza FLAC, DSD, APE e ALAC, transmita a partir do armazenamento na nuvem ou NAS, transfira músicas e vídeos, edite etiquetas e personalize a reprodução com ferramentas de equalização e listas de reprodução."
 keywords: [
-  "reprodutor FLAC iPhone", "reprodutor de áudio DSD iOS", "reprodutor ALAC Mac", "reprodutor de música offline iPhone", 
-  "app de áudio hi-res iOS", "reprodutor de música sem perdas", "transmitir música do NAS", "reprodutor de música na nuvem", 
-  "reprodutor de vídeo para iPhone", "reprodutor MP4 MKV Mac", "equalizador de áudio iOS", "editor de tags de metadados iPhone", 
-  "reprodutor de arquivos multi-nuvem", "app de compartilhamento iTunes", "app de música CarPlay", 
-  "suporte AirPlay e Chromecast", "organizador de música Mac", "gerenciador de playlists iOS"
+  "leitor FLAC iPhone", "leitor de áudio DSD iOS", "leitor ALAC Mac", "leitor de música offline iPhone", 
+  "app de áudio hi-res iOS", "leitor de música sem perdas", "transmitir música do NAS", "leitor de música na nuvem", 
+  "leitor de vídeo para iPhone", "leitor MP4 MKV Mac", "equalizador de áudio iOS", "editor de etiquetas de metadados iPhone", 
+  "leitor de ficheiros multinuvem", "app de partilha iTunes", "app de música CarPlay", 
+  "suporte AirPlay e Chromecast", "organizador de música Mac", "gestor de listas de reprodução iOS"
 ]
 tags: [
-  "reprodutor de áudio", "reprodutor de vídeo", "suporte FLAC", "reprodução offline", "transmissão na nuvem", 
-  "áudio hi-res", "áudio DSD", "apps para iPhone", "apps para Mac", "editor de tags de áudio", 
-  "organizador de biblioteca de mídia", "equalizador", "gerenciador de arquivos", "transmissão NAS", 
-  "Chromecast", "AirPlay", "CarPlay", "criação de playlists"
+  "leitor de áudio", "leitor de vídeo", "suporte FLAC", "reprodução offline", "transmissão na nuvem", 
+  "áudio hi-res", "áudio DSD", "apps para iPhone", "apps para Mac", "editor de etiquetas de áudio", 
+  "organizador de biblioteca multimédia", "equalizador", "gestor de ficheiros", "transmissão NAS", 
+  "Chromecast", "AirPlay", "CarPlay", "criação de listas de reprodução"
 ]
 headless: false
 ---
@@ -39,22 +39,22 @@ headless: false
 {{< hextra/feature-grid >}}
 
   {{< ls-glass-feature-card
-    title="Feito para você. Melhorado por você."
-    subtitle=`Lemos todas as avaliações e usamos seu feedback para melhorar cada atualização.`
+    title="Feito para si. Melhorado por si."
+    subtitle=`Lemos todas as avaliações e utilizamos o seu feedback para melhorar cada atualização.`
     icon="code"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
 
   {{< ls-glass-feature-card
     title="Desempenho com propósito."
-    subtitle=`Sem excesso. Apenas aplicativos limpos e estáveis com recursos que importam.`
+    subtitle=`Sem excessos. Apenas aplicações limpas e estáveis com funcionalidades que importam.`
     icon="presentation-chart-line"
     style="background: radial-gradient(circle at 50% 80%, rgba(236,72,153,0.15), transparent);"
   >}}
 
   {{< ls-glass-feature-card
     title="Privacidade. Acessibilidade. Simplicidade."
-    subtitle=`Fáceis de usar, totalmente acessíveis e desenvolvidos com sua privacidade em mente.`
+    subtitle=`Fáceis de utilizar, totalmente acessíveis e desenvolvidas a pensar na sua privacidade.`
     icon="shield-check"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}
@@ -72,7 +72,7 @@ headless: false
 <div class="hx:mt-12"></div>
 
 {{< ls-section-headline >}}
-Nossos produtos
+Os nossos produtos
 {{< /ls-section-headline >}}
 
 <div class="hx:mt-6"></div>
@@ -108,7 +108,7 @@ Nossos produtos
 <div class="hx:mt-6"></div>
 
 {{< ls-section-headline >}}
-Inscreva-se
+Subscreva
 {{< /ls-section-headline >}}
 
 <div class="hx:mt-6"></div>
@@ -116,9 +116,9 @@ Inscreva-se
 <div class="hx:w-full hx:text-center">
 
 {{< ls-hero-paragraph >}}
-Junte-se às pessoas que recebem as últimas notícias e ofertas exclusivas da equipe Everappz.  
-Não se esqueça de nos seguir nas redes sociais para as últimas notícias e atualizações sobre o aplicativo.  
-Ao se inscrever, você concorda com nossa [Política de Privacidade](/legal/privacy-policy) e aceita os [Termos e Condições](/legal/terms-and-conditions/).
+Junte-se às pessoas que recebem as últimas notícias e ofertas exclusivas da equipa Everappz.  
+Não se esqueça de nos seguir nas redes sociais para receber as últimas notícias e atualizações sobre a aplicação.  
+Ao subscrever, concorda com a nossa [Política de Privacidade](/legal/privacy-policy) e aceita os [Termos e Condições](/legal/terms-and-conditions/).
 {{< /ls-hero-paragraph >}}
 
 </div>
@@ -141,7 +141,7 @@ novalidate
 <!-- style from shortcodes/card -->
 <input
   type="email"
-  placeholder="Digite seu e-mail"
+  placeholder="Introduza o seu e-mail"
   value=""
   name="EMAIL"
   id="mce-EMAIL"
@@ -165,7 +165,7 @@ style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="
 <!-- style from hextra/hero-button -->
 <button type="submit"
 class="not-prose hx:font-bold hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-flex hx:items-center hx:gap-2 hx:bg-primary-600 hx:hover:bg-primary-700 hx:focus:outline-hidden hx:focus:ring-4 hx:focus:ring-primary-300 hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:dark:focus:ring-primary-800 hx:transition-all hx:ease-in hx:duration-200" 
-style="outline: none; box-shadow: none;">Inscreva-se</button>
+style="outline: none; box-shadow: none;">Subscrever</button>
 
 {{< /ls-rawhtml >}}
 

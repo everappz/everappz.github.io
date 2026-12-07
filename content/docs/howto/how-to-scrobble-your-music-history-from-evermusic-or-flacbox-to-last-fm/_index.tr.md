@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Evermusic veya Flacbox'ta Last.fm Nasıl Etkinleştirilir
 
-1. Evermusic veya Flacbox'u **başlatın**, **Bağlantılar** bölümünü (iPhone / iPad'de) veya Mac'te **All connections** bölümünü açın.
-2. **Other Services** bölümüne **kaydırın** ve **Last.fm**'e dokunun.
-3. **Last.fm** kullanıcı adınızı ve şifrenizi **girin**, ardından **Bağlanmak**'a dokunun. Emin olun, uygulama kullanıcı adınızı veya şifrenizi saklamaz; cihaz anahtarlığında güvenli bir erişim belirteci kaydeder. Bu belirteç, güvenli bir bağlantı üzerinden resmi Last.fm API'si aracılığıyla dinleme geçmişinizi güncellemek için kullanılır.
+1. Evermusic veya Flacbox'u **başlatın** ve **Ayarlar**'ı açın.
+2. **Uygulama tercihleri** bölümüne **kaydırın** ve **Last.fm**'e dokunun.
+3. **Last.fm** kullanıcı adınızı ve şifrenizi **girin**, ardından **Bağlan**'a dokunun. Emin olun, uygulama kullanıcı adınızı veya şifrenizi saklamaz; cihaz anahtarlığında güvenli bir erişim belirteci kaydeder. Bu belirteç, güvenli bir bağlantı üzerinden resmi Last.fm API'si aracılığıyla dinleme geçmişinizi güncellemek için kullanılır.
 
 ![Last.fm Nasıl Etkinleştirilir](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Bağlantıdan Sonra Ne Olur
 
-- Bağlandığınızda, uygulama Last.fm profilinizden **son scrobble edilen 10 parçayı** gösterecektir.
+- Bağlandığınızda, Last.fm ekranı Last.fm kullanıcı adınızla birlikte **Bağlanılan hesap** bilgisini gösterir ve bir parçanın ne zaman scrobble edildiğini açıklar: parça çalmayı tamamladıktan sonra, en az 30 saniye uzunluğundaysa, bir başlığa sahipse ve sanatçı veya albüm bilgisi içeriyorsa. Ayrıca **Bağlantıyı kes** düğmesini de gösterir.
 - Herhangi bir şarkıyı çalmaya başlayın, uygulama Last.fm'deki **dinleme geçmişinizi otomatik olarak güncelleyecektir**.
 - **Çevrimdışı Scrobbling**: Çevrimdışıysanız, uygulama çalma geçmişinizi yerel olarak saklar ve tekrar çevrimiçi olduğunuzda Last.fm'e yükler.
 
 ## Last.fm Bağlantısı Nasıl Kesilir
 
-Last.fm hesabınızın bağlantısını istediğiniz zaman kesebilirsiniz. Bu, uygulamanın dinleme geçmişinizi güncellemesini durduracak ve erişim belirtecini cihazınızdan kaldıracaktır. **Bağlantıyı Kesmek** düğmesine dokunmanız yeterlidir.
+Last.fm hesabınızın bağlantısını istediğiniz zaman kesebilirsiniz. Bu, uygulamanın dinleme geçmişinizi güncellemesini durduracak ve erişim belirtecini cihazınızdan kaldıracaktır. **Bağlantıyı kes** düğmesine dokunmanız yeterlidir.
 
 ![Last.fm Bağlantısı Nasıl Kesilir](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Evet. Evermusic ve Flacbox, iPhone, iPad ve Mac'te Last.fm scrobbling'i destekle
 {{% /ls-details %}}
 
 {{% ls-details title="Last.fm hesabımı silmeden scrobbling'i nasıl durdurabilirim?" closed="true" %}}
-Evermusic veya Flacbox'ta **Bağlantılar** bölümünü açın ve Last.fm'in yanındaki **Bağlantıyı Kesmek**'e dokunun. Bu, erişim belirtecini kaldırır ve Last.fm hesabınızı ve geçmişinizi korurken scrobbling'i durdurur.
+Evermusic veya Flacbox'ta **Bağlantılar** bölümünü açın ve Last.fm'in yanındaki **Bağlantıyı kes**'e dokunun. Bu, erişim belirtecini kaldırır ve Last.fm hesabınızı ve geçmişinizi korurken scrobbling'i durdurur.
 {{% /ls-details %}}

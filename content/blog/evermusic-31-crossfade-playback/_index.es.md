@@ -30,7 +30,7 @@ El crossfade elimina el silencio entre pistas mezclando el final de una canción
 
 Puedes configurar la duración del crossfade de **3 a 15 segundos** o desactivarlo completamente.
 
-`Settings → Audio Player → Crossfade Playback`
+`Ajustes → Reproductor de audio → Reproducción con fundido cruzado`
 
 ### Biblioteca de música rediseñada
 
@@ -41,7 +41,7 @@ La interfaz de la biblioteca de música se ha reconstruido para mayor velocidad 
 - Ordena por Nombre, Tamaño, Número de pista, Álbum o Artista
 - Ajusta la **velocidad de escaneo de metadatos** para equilibrar rendimiento y duración de la batería
 
-`Settings → Music Library → Metadata Reading`
+`Ajustes → Biblioteca → Análisis de metadatos`
 
 ### Copia de seguridad y restauración de la biblioteca de música
 
@@ -51,7 +51,7 @@ Protege tus datos musicales con copia de seguridad de un solo toque:
 - Guarda un único archivo de respaldo en tu almacenamiento en la nube conectado
 - Restaura todo con un solo toque en cualquier dispositivo
 
-`Settings → Backup & Restore`
+`Ajustes → Copia de seguridad y restauración`
 
 ### Cola del reproductor de audio mejorada
 
@@ -78,9 +78,9 @@ Edita las credenciales de inicio de sesión de cualquier servicio en la nube con
 
 ### Editor de etiquetas mejorado
 
-El **Editor de etiquetas de audio** ahora maneja la corrección de metadatos de forma más fiable:
+El **Editor de etiquetas de audio** ahora gestiona la corrección de metadatos de forma más fiable:
 
-- Usa la acción **Identificar** para escanear nombres de archivo y actualizar las etiquetas ID3 automáticamente
+- Usa la acción **Buscar automáticamente etiquetas de audio** para escanear nombres de archivo y actualizar las etiquetas ID3 automáticamente
 - Corrige metadatos dañados o añade información de álbum faltante en lote
 
 [Descarga Evermusic de la App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) y prueba estas funciones hoy.
@@ -90,7 +90,7 @@ El **Editor de etiquetas de audio** ahora maneja la corrección de metadatos de 
 ## Preguntas frecuentes
 
 {{% ls-details title="¿Qué es la reproducción con crossfade en Evermusic?" closed="true" %}}
-La reproducción con crossfade mezcla el final de una pista con el inicio de la siguiente, creando transiciones fluidas. Puedes configurar la duración entre 3 y 15 segundos en Settings → Audio Player → Crossfade Playback.
+La reproducción con crossfade mezcla el final de una pista con el inicio de la siguiente, creando transiciones fluidas. Puedes configurar la duración entre 3 y 15 segundos en Ajustes → Reproductor de audio → Reproducción con fundido cruzado.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo hacer copia de seguridad de mis listas de reproducción de Evermusic en el almacenamiento en la nube?" closed="true" %}}
@@ -102,7 +102,7 @@ Sí. Puedes explorar tu biblioteca iPod por listas de reproducción, álbumes, a
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo corrijo etiquetas de canciones incorrectas en Evermusic?" closed="true" %}}
-Usa el Editor de etiquetas integrado y toca la acción Identificar. Evermusic escanea los nombres de tus archivos y actualiza las etiquetas ID3 con metadatos corregidos automáticamente.
+Usa el Editor de etiquetas integrado y toca la acción Buscar automáticamente etiquetas de audio. Evermusic escanea los nombres de tus archivos y actualiza las etiquetas ID3 con metadatos corregidos automáticamente.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué servicios en la nube soporta Evermusic?" closed="true" %}}

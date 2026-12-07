@@ -121,9 +121,9 @@ Aby usunąć pliki audio skopiowane z komputera do aplikacji iOS za pomocą File
 #### Używanie wbudowanego menedżera plików  
 
 1. Otwórz sekcję "Pliki lokalne".
-2. Dotknij przycisku "Więcej akcji" w prawym górnym rogu i wybierz element menu "Wybrać".
+2. Dotknij przycisku "Więcej akcji" w prawym górnym rogu i wybierz element menu "Wybierz".
 3. Wybierz pliki, które chcesz usunąć.
-4. Dotknij akcji "Usunąć". Jeśli ta akcja nie jest od razu widoczna, dotknij menu "Więcej akcji".
+4. Dotknij akcji "Usuń". Jeśli ta akcja nie jest od razu widoczna, dotknij menu "Więcej akcji".
 5. Potwierdź usunięcie w wyskakującym komunikacie.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Select Files" width="400" >}}

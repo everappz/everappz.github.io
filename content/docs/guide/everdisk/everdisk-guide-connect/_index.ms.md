@@ -99,7 +99,7 @@ Klien anda mesti menyokong SMB3 - Finder pada Mac moden, atau **Windows 10 dan l
 
 Gunakan cara ini untuk aplikasi pengurus fail dan pemindahan yang menggunakan FTP (contohnya FileZilla atau Cyberduck pada komputer).
 
-1. Dalam **Tetapan -> Perkongsian -> Sambungan**, pastikan **Aplikasi & Peranti Lain** dihidupkan.
+1. Dalam **Tetapan -> Perkongsian -> Sambungan**, pastikan **Apl dan peranti lain** dihidupkan.
 2. Ketik **Mula** dan catatkan alamat **FTP**.
 3. Dalam aplikasi FTP anda, tambah sambungan baharu menggunakan alamat itu.
 4. Masukkan log masuk dan kata laluan jika anda menetapkannya, atau biarkan kosong untuk akses tanpa nama.

@@ -72,10 +72,10 @@ Abonnementer og livstidskøb deles mellem iOS og Mac (Mac Catalyst), og **Family
 {{% ls-details title="Er Evertag sikkert?" closed="true" %}}
 Ja. Evertag bruger kun **officielle cloud-udbyders SDK'er og krypterede forbindelser** til at få adgang til dine konti, og din adgangskode deles aldrig med appen. Når du tilslutter en cloud-tjeneste, vises den officielle autorisationsside fra cloud-udbyderen — hele loginprocessen sker uden for Evertag, og udbyderen returnerer et auth-token, som appen bruger til API-kald.<br><br>
 
-Auth-tokenet gemmes på din enhed i den sikre system-**Keychain**, sendes aldrig til vores servere. Filer du downloader fra en tilsluttet cloud-tjeneste placeres i appens "Documents"-mappe, og du kan fjerne dem til enhver tid fra den indbyggede filhåndtering.<br><br>
+Auth-tokenet gemmes på din enhed i den sikre system-**Keychain**, sendes aldrig til vores servere. Filer du downloader fra en tilsluttet cloud-tjeneste placeres i appens "Dokumenter"-mappe, og du kan fjerne dem til enhver tid fra den indbyggede filhåndtering.<br><br>
 
 Evertag deler ingen oplysninger fra din tilsluttede cloudkonto. Du kan tilbagekalde adgangen til enhver tid:<br>
-• Inden i Evertag — åbn cloudkontoen, tryk på **…** og vælg **Frakoble**. Auth-tokenet fjernes fra din enhed.<br>
+• Inden i Evertag — åbn cloudkontoen, tryk på **…** og vælg **Frakobl**. Auth-tokenet fjernes fra din enhed.<br>
 • På cloud-udbyderens hjemmeside — log ind, gå til siden for tredjeparts-apps / tilsluttede apps og fjern Evertag fra listen.<br><br>
 
 Hvis du sletter Evertag fra din enhed, fjernes alle downloadede data og adgangstokens med den.<br><br>
@@ -84,7 +84,7 @@ Hvis du sletter Evertag fra din enhed, fjernes alle downloadede data og adgangst
 {{% ls-details title="Indsamler eller deler Evertag mine personlige data?" closed="true" %}}
 Appen gemmer intet om dit musikbibliotek på vores servere; alt hvad du redigerer, forbliver på din enhed eller i din egen cloudkonto.<br><br>
 
-Evertag bruger et minimalt sæt tjenester til analyser og crashrapportering (Firebase Analytics og Crashlytics) og viser annoncer i gratisversionen via AdMob. Du kan gennemgå og slå disse tjenester fra i **Indstillinger → Analyser og dataindsamling**. Apples App Tracking Transparency-prompt lader dig også afvise sporing første gang appen starter. Se vores [Privatlivspolitik](/legal/privacy-policy/) for den fulde gennemgang.<br><br>
+Evertag bruger et minimalt sæt tjenester til analyser og crashrapportering (Firebase Analytics og Crashlytics) og viser annoncer i gratisversionen via AdMob. Du kan gennemgå og slå disse tjenester fra i **Indstillinger → Analyse og dataindsamling**. Apples App Tracking Transparency-prompt lader dig også afvise sporing første gang appen starter. Se vores [Privatlivspolitik](/legal/privacy-policy/) for den fulde gennemgang.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg beskytte Evertag med en adgangskode eller Face ID?" closed="true" %}}
@@ -112,12 +112,12 @@ Se referencen [Tag-feltkortlægninger](/docs/guide/evertag/evertag-tag-field-map
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Evertag skrive tags i ID3v2.3- eller ID3v2.4-format?" closed="true" %}}
-Ja. Åbn **Indstillinger → Lyd-tag-editor → Tag-lagringsindstillinger** og slå **ID3v2.4** til eller fra.<br><br>
+Ja. Åbn **Indstillinger → Lydtagseditor → Tag-lagringsindstillinger** og slå **ID3v2.4** til eller fra.<br><br>
 
 • **ID3v2.4 til** (standard) — moderne standard med fuld UTF-8-understøttelse, multi-value-frames og rigere metadata. Ideel til aktuelle desktop-afspillere, musikhåndteringer og de fleste moderne bilstereoanlæg.<br>
 • **ID3v2.4 fra** — gemmer tags i det mere bredt understøttede **ID3v2.3**-format. Brug dette, hvis en ældre enhed, bil-head unit eller DJ-software viser tomme tags efter redigering.<br><br>
 
-Den samme indstillingsside viser indstillingen **Duplikér tags**, som skriver fælles metadata ind i begge ID3-sektioner i en fil for maksimal kompatibilitet med ældre afspillere.<br><br>
+Den samme indstillingsside viser indstillingen **Duplikerede tags**, som skriver fælles metadata ind i begge ID3-sektioner i en fil for maksimal kompatibilitet med ældre afspillere.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Evertag rette forvanskede eller korrupte tegn i lyd-tags (kyrillisk, kinesisk, japansk osv.)?" closed="true" %}}
@@ -128,7 +128,7 @@ Sådan bruger du den:<br>
 2. Tryk på knappen **Normaliser kodning** under kunstværket.<br>
 3. Gem filen.<br><br>
 
-Hvis du ikke kan se knappen, aktiver den under **Indstillinger → Lyd-tag-editor → Knapper på hovedskærmen**. Kodningsfejlrettelser er særligt nyttige for biblioteker, der oprindeligt er tagget på Windows, hvor tag-læsere som standard bruger ANSI / CP-1251 / Shift-JIS i stedet for UTF-8.<br><br>
+Hvis du ikke kan se knappen, aktiver den under **Indstillinger → Lydtagseditor → Knapper på hovedskærmen**. Kodningsfejlrettelser er særligt nyttige for biblioteker, der oprindeligt er tagget på Windows, hvor tag-læsere som standard bruger ANSI / CP-1251 / Shift-JIS i stedet for UTF-8.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke cloud-tjenester understøttes?" closed="true" %}}
@@ -140,7 +140,7 @@ Du kan også tilslutte enhver personlig NAS, Apple Time Capsule eller computer, 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan tilføjer jeg en ny cloudkonto?" closed="true" %}}
-Åbn fanen **Forbindelser** → tryk på **Forbind til cloud-lagring** → vælg en udbyder fra listen (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru eller Baidu Pan) → log ind på udbyderens officielle side → tryk på **Færdig**.<br><br>
+Åbn fanen **Filer** → tryk på **Opret forbindelse til en cloud-lagring** → vælg en udbyder fra listen (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru eller Baidu Pan) → log ind på udbyderens officielle side → tryk på **Færdig**.<br><br>
 
 Hvis forbindelsen mislykkes, dobbelttjek din internetforbindelse og legitimationsoplysninger, og sørg for at to-faktor-godkendelse er korrekt konfigureret for den tjeneste. I **Premium**-versionen kan du tilføje et ubegrænset antal konti og fastgøre dybt indlejrede mapper til **Hurtig adgang**-listen øverst på Forbindelser-skærmen for gennemgang med ét tryk.<br><br>
 {{% /ls-details %}}
@@ -152,37 +152,37 @@ Når du trykker på en fjernfil:<br>
 1. Evertag downloader den til en midlertidig mappe.<br>
 2. Du redigerer tags som normalt.<br>
 3. Ved **Gem** genoploadtes den opdaterede fil til det samme sted i skyen.<br>
-4. Den midlertidige kopi fjernes (eller beholdes, afhængigt af **Indstillinger → Lyd-tag-editor → Rediger online filer**).<br><br>
+4. Den midlertidige kopi fjernes (eller beholdes, afhængigt af **Indstillinger → Lydtagseditor → Rediger onlinefiler**).<br><br>
 
-Du kan styre, hvordan gem-operationer fungerer under **Indstillinger → Lyd-tag-editor → Opdater online filer**: spørg inden hvert gem, upload altid automatisk eller spring upload over helt (kun lokale redigeringer).<br><br>
+Du kan styre, hvordan gem-operationer fungerer under **Indstillinger → Lydtagseditor → Opdater onlinefiler**: spørg inden hvert gem, upload altid automatisk eller spring upload over helt (kun lokale redigeringer).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg bruge Evertag med en NAS som Synology, QNAP, Asustor eller Apple Time Capsule?" closed="true" %}}
 Ja. Tilslut enhver NAS ved hjælp af **SMB** eller **WebDAV** — det er de to protokoller, som alle større NAS-leverandører (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) understøtter som standard.<br><br>
 
-• **SMB** — tryk på **Forbind til cloud-lagring → SMB**, indtast `smb://nas-ip-address/shared-folder-name`, vælg protokolversion (Auto / SMB1 / SMB2), indtast login + adgangskode, tryk på **Færdig**. Fuld vejledning: [Stream musik fra Mac eller PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — tryk på **Opret forbindelse til en cloud-lagring → SMB**, indtast `smb://nas-ip-address/shared-folder-name`, vælg protokolversion (Automatisk version / SMB1 / SMB2), indtast login + adgangskode, tryk på **Færdig**. Fuld vejledning: [Stream musik fra Mac eller PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — samme flow, men indtast `http://server-name` eller `https://server-name` til SSL. Fuld vejledning: [Tilslut NAS-lagring via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — understøttet som en førsteklasses integration (separat fra generisk WebDAV). Fuld vejledning: [Tilslut Synology NAS og lyt til musik på din iPhone eller Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Enheder, der sender på det lokale netværk, vises også automatisk i sektionen **Tilgængelige enheder** på Forbindelser-skærmen.<br><br>
+Enheder, der sender på det lokale netværk, vises også automatisk under **Tilgængelige enheder** i sektionen **Lokalt netværk** på fanen Filer.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan opdaterer jeg automatisk filmetadata på en cloud-tjeneste efter redigering?" closed="true" %}}
-Gem-adfærd for cloud-filer styres i **Indstillinger → Lyd-tag-editor → Opdater online filer** med tre muligheder:<br><br>
+Gem-adfærd for cloud-filer styres i **Indstillinger → Lydtagseditor → Opdater onlinefiler** med tre muligheder:<br><br>
 
-• **Vis bekræftelsesmeddelelse** *(standard)* — appen spørger dig, inden den genoploader den redigerede fil til skyen.<br>
+• **Vis bekræftelsesbesked** *(standard)* — appen spørger dig, inden den genoploader den redigerede fil til skyen.<br>
 • **Opdater filens metadata automatisk** — appen genuploads filen lydløst umiddelbart efter, du trykker på **Gem** i tag-editoren.<br>
 • **Opdater ikke filens metadata** — appen springer upload over helt; dine ændringer forbliver lokale, og cloud-kopien er urørt.<br><br>
 
-Par dette med **Indstillinger → Lyd-tag-editor → Rediger online filer** for at bestemme, om den lokalt downloadede kopi slettes (sparer plads) eller beholdes (hurtigere genåbning) efter hver redigering.<br><br>
+Par dette med **Indstillinger → Lydtagseditor → Rediger onlinefiler** for at bestemme, om den lokalt downloadede kopi slettes (sparer plads) eller beholdes (hurtigere genåbning) efter hver redigering.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor vises mine ændringer ikke efter redigering af en cloud-fil?" closed="true" %}}
-Tjek først, at din **Opdater online filer**-præference ikke er indstillet til **Opdater ikke filens metadata** — den tilstand beholder ændringer lokalt og uploader dem aldrig igen til skyen. Åbn **Indstillinger → Lyd-tag-editor → Opdater online filer** og vælg **Vis bekræftelsesmeddelelse** eller **Opdater filens metadata automatisk** i stedet.<br><br>
+Tjek først, at din **Opdater onlinefiler**-præference ikke er indstillet til **Opdater ikke filens metadata** — den tilstand beholder ændringer lokalt og uploader dem aldrig igen til skyen. Åbn **Indstillinger → Lydtagseditor → Opdater onlinefiler** og vælg **Vis bekræftelsesbesked** eller **Opdater filens metadata automatisk** i stedet.<br><br>
 
 Andre ting at verificere:<br>
 • Du har **skrivetilladelse** til cloud-mappen. Nogle delte / skrivebeskyttede WebDAV / SMB-monteringer accepterer upload lydløst, men kasserer den.<br>
-• Cloud-udbyderen har ikke stille logget dig ud — åbn kontoen og godkend igen fra **Forbindelser → … → Indstillinger**.<br>
+• Cloud-udbyderen har ikke stille logget dig ud — åbn kontoen og godkend igen fra **Filer → … → Indstillinger**.<br>
 • Desktop- eller webklienten til cloud-tjenesten synkroniserer måske stadig den gamle version. Vent et minut og opdater.<br>
 • Hvis du bruger **iCloud Drive**, uploader filen muligvis stadig fra en anden enhed. Åbn filen i iOS Filer-appen og bekræft, at synkroniseringsindikatoren ikke længere drejer.<br><br>
 
@@ -190,26 +190,26 @@ Stadig stuck? Brug **Indstillinger → Send feedback** med filformatet, cloud-tj
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan downloader jeg filer fra cloud-lagring?" closed="true" %}}
-Du skal have mindst én tilsluttet cloudkonto først — åbn skærmen **Forbindelser** og tilføj en udbyder.<br><br>
+Du skal have mindst én tilsluttet cloudkonto først — åbn fanen **Filer** og tilføj en udbyder.<br><br>
 
 Sådan downloader du filer eller mapper:<br>
 1. Åbn den tilsluttede cloud-lagringstjeneste.<br>
 2. Naviger til den mappe, du vil downloade.<br>
 3. Tryk på knappen **Flere handlinger** (`…`) øverst til højre og vælg **Vælg**.<br>
-4. Tjek de filer eller mapper, du har brug for, og tryk derefter på **Downloade**.<br><br>
+4. Tjek de filer eller mapper, du har brug for, og tryk derefter på **Download**.<br><br>
 
-Downloads lander i mappen **Lokale filer → Hente** og vises i **overførselskøen** — åbn den fra ikonet med snurrende pile øverst til venstre på skærmen Lokale filer. Du kan ændre standarddestinationen fra **Indstillinger → Filhåndtering → Gem downloadede filer til** og slå baggrundoverførsler til fra den samme skærm.<br><br>
+Downloads lander i mappen **Filer → Downloads** og vises i **overførselskøen** — åbn den fra **Indstillinger → Filhåndtering → Filoverførselsopgaver** eller fra knappen **Filoverførsler**, der vises i navigationslinjen, mens overførsler kører. Du kan ændre standarddestinationen fra **Indstillinger → Filhåndtering → Gem downloadede filer til** og slå baggrundoverførsler til fra den samme skærm.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan administrerer jeg filer i netværkslagring?" closed="true" %}}
 Åbn en cloud-mappe, tryk på knappen **…** øverst til højre og vælg **Vælg** for at gå ind i udvælgelsestilstand. Afkrydsningsfelter vises ved siden af hver fil og mappe, så du kan vælge én eller mange elementer.<br><br>
 
 Tilgængelige handlinger på udvalget:<br>
-• **Redigere lydtags** — åbn én eller flere filer i [tag-editoren](/docs/guide/evertag/evertag-guide-tag-editor/) (batchtilstand for flervalgsfunktion).<br>
-• **Downloade** — kopier fil(er) eller mappe til sektionen **Lokale filer**.<br>
+• **Rediger lydtags** — åbn én eller flere filer i [tag-editoren](/docs/guide/evertag/evertag-guide-tag-editor/) (batchtilstand for flervalgsfunktion).<br>
+• **Download** — kopier fil(er) eller mappe til sektionen **Filer i denne app**.<br>
 • **Flyt** — flyt elementet til en anden mappe inden for den samme cloudkonto.<br>
 • **Omdøb** — omdøb filen eller mappen på fjernserveren.<br>
-• **Slette** — fjern permanent filen eller mappen fra skyen (uigenkaldeligt).<br>
+• **Slet** — fjern permanent filen eller mappen fra skyen (uigenkaldeligt).<br>
 • **Sorter** — sorter efter navn, størrelse eller redigeringsdato.<br>
 • **Gitter / Liste** — skift mellem tabel- og miniaturevisning.<br><br>
 
@@ -217,27 +217,27 @@ Hvis der ikke er plads til alle handlinger, viser værktøjslinjen en overløbsk
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigerer jeg metadata for musikfiler gemt lokalt på iPhone eller iPad?" closed="true" %}}
-Åbn **Lokale filer** og rul til sektionen **Filer på denne iPhone** (eller iPad / Mac).<br><br>
+Åbn fanen **Filer** og rul til sektionen **Filer på denne iPhone** (eller iPad / Mac).<br><br>
 
 • Vælg **Åbn filer…** for at vælge én eller flere lydfiler hvor som helst på enheden, eller **Åbn mappe…** for at vælge en hel mappe.<br>
 • Bekræft med **Åbn** — filerne tilføjes til editoren med det samme, **redigeres på stedet** og kopieres aldrig ind i Evertag.<br><br>
 
 **Hurtig adgang til en enhedsmappe.** Spring vælgeren over hver gang ved at tilføje en mappe til sektionen:<br>
-1. Åbn **Lokale filer**.<br>
-2. Rul til **Filer på denne enhed** og tryk på **Forbinde en mappe**.<br>
+1. Åbn fanen **Filer**.<br>
+2. Rul til **Filer på denne enhed** og tryk på **Forbind en mappe**.<br>
 3. Vælg musikmappen og tryk på **Åbn**.<br><br>
 
-Mappen vises på listen **Filer på denne iPhone** med læse-/skriveadgang — ideel til musikbiblioteker gemt under system-Filer-appen eller i en anden apps eksponerede mappe. For at frakoble den senere skal du trykke på **…** ved siden af mappen og vælge **Frakoble**. Detaljeret vejledning: [Afspil lokal musik gemt på din iPhone eller Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+Mappen vises på listen **Filer på denne iPhone** med læse-/skriveadgang — ideel til musikbiblioteker gemt under system-Filer-appen eller i en anden apps eksponerede mappe. For at frakoble den senere skal du trykke på **…** ved siden af mappen og vælge **Frakobl**. Detaljeret vejledning: [Afspil lokal musik gemt på din iPhone eller Mac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan overfører jeg musik til Evertag fra min computer?" closed="true" %}}
 Du kan tilslutte din computer eller NAS ved hjælp af **SMB**, **WebDAV**, **Wi-Fi Drive** eller **Finder File Sharing** (iTunes File Sharing på ældre macOS).<br><br>
 
-**SMB** — tryk på **Forbind til cloud-lagring → SMB**, indtast `smb://computer-ip-address/shared-folder-name`, indstil legitimationsoplysninger, tryk på **Færdig**. Fuld vejledning: [Overfør filer fra en computer til iPhone ved hjælp af SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — tryk på **Opret forbindelse til en cloud-lagring → SMB**, indtast `smb://computer-ip-address/shared-folder-name`, indstil legitimationsoplysninger, tryk på **Færdig**. Fuld vejledning: [Overfør filer fra en computer til iPhone ved hjælp af SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — samme flow med `http://server-name` (eller `https://` til SSL). Fuld vejledning: [Tilslut NAS-lagring via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — fuldt trådløst. Åbn **Forbindelser → Computer → Forbinde via Wi-Fi** og start serveren, åbn derefter URL'en vist i din computers browser og **træk og slip** filer på siden. Begge enheder skal dele det samme Wi-Fi-netværk. Fuld vejledning: [Overfør filer trådløst ved hjælp af Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — fuldt trådløst. Åbn **Filer → Computer → Opret forbindelse via Wi-Fi** og start serveren, åbn derefter URL'en vist i din computers browser og **træk og slip** filer på siden. Begge enheder skal dele det samme Wi-Fi-netværk. Fuld vejledning: [Overfør filer trådløst ved hjælp af Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (eller iTunes File Sharing på ældre macOS / Windows) — tilslut din iPhone/iPad til computeren med et kabel, åbn **Finder → din enhed → Filer → Evertag** og træk filer til den delte mappe. Fuld vejledning: [Afspil lokale iTunes-filer på min iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -255,7 +255,7 @@ Brug **batchtilstand** til at anvende den samme metadataændring på mange spor 
 1. Åbn den mappe, der indeholder filerne.<br>
 2. Tryk på knappen **Flere handlinger** (`…`) → **Vælg**.<br>
 3. Tjek de filer, du vil redigere.<br>
-4. Tryk på **Redigere lydtags**.<br><br>
+4. Tryk på **Rediger lydtags**.<br><br>
 
 **Fra tag-editoren**<br>
 1. Åbn en hvilken som helst fil fra mappen.<br>
@@ -273,23 +273,23 @@ Du kan hente det nye omslag fra:<br>
 • **Lokale filer / Downloads** — ethvert billede, der allerede er på din enhed.<br>
 • **En tilsluttet cloudkonto** — peg Evertag på en JPG/PNG i din sky.<br><br>
 
-Kontroller den gemte billedkvalitet fra **Indstillinger → Lyd-tag-editor → Albumomslag-skalering** — Lille / Mellem / Stor / Ekstra stor eller "Deaktiveret" (Premium) for at beholde den originale størrelse.<br><br>
+Kontroller den gemte billedkvalitet fra **Indstillinger → Lydtagseditor → Albumomslag-skalering** — Lille / Mellem / Stor / Ekstra stor eller "Deaktiveret" (Premium) for at beholde den originale størrelse.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan finder jeg automatisk manglende albumomslag?" closed="true" %}}
-Tryk på knappen **Søg albumomslag** under kunstværket i tag-editoren. Evertag bruger sporets aktuelle kunstner- og albummetadata til at søge efter matchende albumkunst online.<br><br>
+Tryk på knappen **Søg efter albumcover** under kunstværket i tag-editoren. Evertag bruger sporets aktuelle kunstner- og albummetadata til at søge efter matchende albumkunst online.<br><br>
 
 Når søgeresultaterne vises, skal du langtrykke på det billede, du kan lide, og vælge **Gem til Fotos** i systemmenuen. Vend tilbage til Evertag, tryk på **kameraikonet** på kunstværket, vælg **Fotobibliotek** og vælg det gemte billede — omslagret anvendes på filen. Knappen Gem albumkunst (under den samme menu) lader dig også sikkerhedskopiere det aktuelle kunstværk til Dokumenter-mappen til senere brug.<br><br>
 
-Hvis knappen Søg albumomslag ikke er synlig, aktivér den under **Indstillinger → Lyd-tag-editor → Knapper på hovedskærmen**.<br><br>
+Hvis knappen Søg efter albumcover ikke er synlig, aktivér den under **Indstillinger → Lydtagseditor → Knapper på hovedskærmen**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bruger Evertag MusicBrainz?" closed="true" %}}
 Ja. Evertags automatiske og manuelle tag-søgning drives af **MusicBrainz**-databasen — et af de største åbne musikmetadata-projekter med mere end 50 millioner spor.<br><br>
 
 To flows er tilgængelige fra den nederste værktøjslinje i tag-editoren:<br>
-• **Auto-søg lyd-tags** — bedste match-søgning ved hjælp af eksisterende kunstner / album / titel-metadata.<br>
-• **Manuel søgning af lyd-tags** — vælg albummet, sangen og det præcise sæt felter, der skal anvendes.<br><br>
+• **Automatisk søgning af lydtags** — bedste match-søgning ved hjælp af eksisterende kunstner / album / titel-metadata.<br>
+• **Manuel søgning af lydtags** — vælg albummet, sangen og det præcise sæt felter, der skal anvendes.<br><br>
 
 Du kan også gemme MusicBrainz-identifikatorer direkte: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID og mere (se referencen [Tag-feltkortlægninger](/docs/guide/evertag/evertag-tag-field-mappings/)). Disse ID'er lader andre MusicBrainz-bevidste apps (Picard, MusicBrainz Browser, Roon, Plex) krydshenvise dine spor pålideligt.<br><br>
 {{% /ls-details %}}
@@ -325,10 +325,10 @@ For selvbetjeningssvar, tjek [Brugervejledningen](/docs/guide/evertag/), [Vejled
 Sletning af appen fra iOS, iPadOS eller macOS fjerner **alle** filer, som Evertag har oprettet, inklusive downloadede sange, cachede miniaturer, albumomslag, indstillinger, adgangskoden og auth-tokens til tilsluttede cloudkonti.<br><br>
 
 Hvis du hellere vil beholde appen, men frigøre plads uden at afinstallere:<br>
-• **Indstillinger → Filhåndtering → Miniaturer til filer → Slet alle** — sletter cachede miniaturer.<br>
-• **Indstillinger → Filhåndtering → Slet midlertidige filer** — rydder cache-mappen.<br>
-• Åbn **Lokale filer → Hente** og slet individuelle filer eller mapper, du ikke længere har brug for.<br>
-• Frakobl cloudkonti fra skærmen **Forbindelser** for at fjerne deres auth-tokens.<br><br>
+• **Indstillinger → Filhåndtering → Lagring af miniaturebilleder → Slet alle** — sletter cachede miniaturer.<br>
+• **Indstillinger → Filhåndtering → Midlertidige filer → Slet alle** — rydder cache-mappen.<br>
+• Åbn **Filer → Downloads** og slet individuelle filer eller mapper, du ikke længere har brug for.<br>
+• Frakobl cloudkonti fra fanen **Filer** for at fjerne deres auth-tokens.<br><br>
 
 Cloud-side-filer fjernes aldrig ved afinstallering af Evertag — de forbliver på cloud-udbyderens servere og kan tilgås fra enhver webklient.<br><br>
 {{% /ls-details %}}

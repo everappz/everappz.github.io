@@ -222,7 +222,7 @@ Maak van je iPhone of iPad een draadloze schijf die bestanden deelt met <strong>
 
   {{< ls-feature-card title="PDF's van aantekeningen voorzien &amp; ondertekenen" subtitle="Open een PDF of foto en voorzie hem meteen in de app van aantekeningen: tekenen, markeren, tekst en vormen toevoegen, en ondertekenen met je vinger. Je wijzigingen gaan direct terug in het bestand." icon="pencil-alt" >}}
 
-  {{< ls-feature-card title="PDF-tools" subtitle="Een volledige PDF-toolkit meteen ingebouwd: comprimeer bestanden, herken tekst (OCR) in een doorzoekbare PDF, stel een openingswachtwoord in of verwijder het, bekijk machtigingen, bewerk documentmetadata, en voeg aantekeningen en formuliervelden samen." icon="document-report" >}}
+  {{< ls-feature-card title="PDF-gereedschap" subtitle="Een volledige PDF-toolkit meteen ingebouwd: comprimeer bestanden, herken tekst (OCR) in een doorzoekbare PDF, stel een openingswachtwoord in of verwijder het, bekijk machtigingen, bewerk documentmetadata, en voeg aantekeningen en formuliervelden samen." icon="document-report" >}}
 
   {{< ls-feature-card title="Fotogalerij" subtitle="Echte voorbeeldminiaturen op tv's en in de browser, plus een schermvullende fotogalerij met vegen en zoomen, zodat je altijd de foto ziet en niet een kaal icoon." icon="photograph" >}}
 
@@ -370,7 +370,7 @@ Ja. Everdisk kan papieren documenten scannen met je camera - het vindt automatis
 
 Je kunt ook een PDF (of foto) openen en er meteen in de ingebouwde viewer <strong>aantekeningen op maken</strong> - tekenen, markeren, tekst en vormen toevoegen, en een handtekening met je vinger plaatsen - en je wijzigingen worden opgeslagen in het bestand.<br><br>
 
-Daarbovenop bevat Everdisk een volledige set <strong>PDF-tools</strong>, te openen vanuit het <strong>•••</strong>-menu van een PDF in de bestandsbrowser:<br>
+Daarbovenop bevat Everdisk een volledige set <strong>PDF-gereedschap</strong>, te openen vanuit het <strong>•••</strong>-menu van een PDF in de bestandsbrowser:<br>
 • <strong>Comprimeren</strong> - verklein een PDF, met een geschatte grootte die je ziet voordat je opslaat.<br>
 • <strong>Tekstherkenning (OCR)</strong> - maak van een scan een doorzoekbare PDF, of exporteer de tekst naar een .txt-bestand.<br>
 • <strong>Wachtwoord</strong> - stel het wachtwoord in, wijzig het of verwijder het dat nodig is om de PDF te openen.<br>
@@ -400,7 +400,7 @@ Audio speelt vanuit je lokale bestanden, gekoppelde mappen, je muziekbibliotheek
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik video's bekijken in de app?" closed="true" %}}
-Ja. Tik op een video om hem schermvullend af te spelen. Everdisk gebruikt de ingebouwde systeemvideospeler, dus je krijgt de vertrouwde bediening, waaronder AirPlay, Picture in Picture en afspeelsnelheid.<br><br>
+Ja. Tik op een video om hem schermvullend af te spelen. Everdisk gebruikt de ingebouwde systeemvideospeler, dus je krijgt de vertrouwde bediening, waaronder AirPlay, Beeld-in-beeld en afspeelsnelheid.<br><br>
 
 Video's spelen vanuit je lokale bestanden en gekoppelde mappen, of streamen rechtstreeks vanaf een apparaat waarmee je verbindt op het tabblad Apparaten, zodat je niet eerst het hele bestand hoeft te downloaden.
 {{% /ls-details %}}

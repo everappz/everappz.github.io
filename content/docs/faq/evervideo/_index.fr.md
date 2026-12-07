@@ -1,7 +1,7 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: "FAQ Evervideo : lecteur vidéo cloud HD et 4K pour iPhone, iPad et Mac. Diffusez et téléchargez des vidéos depuis iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA et S3 — ainsi que Plex, Jellyfin, Emby, Subsonic et Navidrome. Réponses sur MKV, HEVC, AV1, vidéo 360° / VR d'Insta360 et GoPro Max, Picture-in-Picture, sous-titres primaires et secondaires (SRT, VTT, ASS, libass), égaliseurs audio et vidéo avec préréglages, flux RTSP de caméras IP, AirPlay 2, Chromecast, décodage matériel H.264 / HEVC, intégration de la bibliothèque Photos et Apple Music, mode hors ligne, sauvegarde, partage familial et plans Premium."
+description: "FAQ Evervideo : lecteur vidéo cloud HD et 4K pour iPhone, iPad et Mac. Diffusez et téléchargez des vidéos depuis iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA et S3 — ainsi que Plex, Jellyfin, Emby, Subsonic et Navidrome. Réponses sur MKV, HEVC, AV1, vidéo 360° / VR d'Insta360 et GoPro Max, Image dans l'image, sous-titres intégrés et externes (SRT, VTT, ASS, libass), égaliseurs audio et vidéo avec préréglages, flux RTSP de caméras IP, AirPlay 2, Chromecast, décodage matériel H.264 / HEVC, intégration de la bibliothèque Photos et Apple Music, mode hors ligne, sauvegarde, partage familial et plans Premium."
 keywords: [
   "FAQ Evervideo", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "lecteur vidéo cloud", "lecteur vidéo HD iOS", "lecteur vidéo 4K iPhone",
@@ -12,7 +12,7 @@ keywords: [
   "lecteur RTSP iPhone", "visualiseur caméra IP", "lecteur vidéo DLNA",
   "client Plex iPhone", "client Jellyfin iOS", "client Emby iPad",
   "vidéo Subsonic", "client Navidrome", "lecteur vidéo sous-titres",
-  "sous-titres SRT VTT ASS", "sous-titres secondaires iPhone", "double sous-titres",
+  "sous-titres SRT VTT ASS",
   "égaliseur vidéo iOS", "préréglages égaliseur vidéo",
   "diffuser vidéo depuis Google Drive", "diffuser vidéo depuis Dropbox",
   "diffuser vidéo depuis OneDrive", "diffuser vidéo depuis iCloud Drive",
@@ -27,14 +27,14 @@ tags: ["evervideo", "faq", "streaming vidéo", "lecteur hors ligne", "applicatio
 
 <div class="hx:mt-6"></div>
 
-Evervideo est un **lecteur vidéo cloud** HD et 4K pour **iPhone, iPad et Mac** qui diffuse et télécharge des vidéos depuis iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP et toute source WebDAV, SMB, NFS, FTP / SFTP, DLNA ou S3 — ainsi que des serveurs multimédias auto-hébergés comme **Plex, Jellyfin, Emby, Subsonic** et **Navidrome**, et des flux **RTSP** en direct de caméras IP. Basé sur un **moteur de lecture FFmpeg personnalisé** avec **décodage matériel H.264 / HEVC accéléré**, pistes de sous-titres primaires et secondaires (SRT / VTT / ASS / libass), un égaliseur vidéo avec préréglages, un égaliseur audio, **Picture-in-Picture**, **lecture 360° / VR** pour les vidéos Insta360 et GoPro Max, diffusion **AirPlay 2** et **Chromecast**, et un lecteur compact toujours visible. Cette FAQ répond aux questions les plus fréquemment posées. Pour des guides plus détaillés, consultez le [Guide d'utilisation Evervideo](/docs/guide/evervideo/).
+Evervideo est un **lecteur vidéo cloud** HD et 4K pour **iPhone, iPad et Mac** qui diffuse et télécharge des vidéos depuis iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP et toute source WebDAV, SMB, NFS, FTP / SFTP, DLNA ou S3 — ainsi que des serveurs multimédias auto-hébergés comme **Plex, Jellyfin, Emby, Subsonic** et **Navidrome**, et des flux **RTSP** en direct de caméras IP. Basé sur un **moteur de lecture FFmpeg personnalisé** avec **décodage matériel H.264 / HEVC accéléré**, sous-titres intégrés et externes (SRT / VTT / ASS / libass), un égaliseur vidéo avec préréglages, un égaliseur audio, **Image dans l'image**, **lecture 360° / VR** pour les vidéos Insta360 et GoPro Max, diffusion **AirPlay 2** et **Chromecast**, et un lecteur compact toujours visible. Cette FAQ répond aux questions les plus fréquemment posées. Pour des guides plus détaillés, consultez le [Guide d'utilisation Evervideo](/docs/guide/evervideo/).
 
 <div class="hx:w-full">
 
 {{% ls-details title="Qu'est-ce qu'Evervideo ?" closed="true" %}}
 **Evervideo est un lecteur vidéo cloud HD et 4K complet pour iPhone, iPad et Mac** qui transforme tout compte de stockage cloud, NAS ou serveur multimédia en votre bibliothèque vidéo personnelle avec un contrôle total de vos fichiers.<br><br>
 
-Basé sur un moteur de lecture FFmpeg personnalisé avec décodage matériel H.264 et HEVC accéléré, Evervideo lit pratiquement tous les conteneurs et codecs modernes (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS et de nombreux formats FFmpeg), prend en charge les sous-titres primaires et secondaires, inclut un égaliseur audio et vidéo, et fonctionne en mode Picture-in-Picture pour que vous puissiez continuer à regarder tout en utilisant d'autres applications.
+Basé sur un moteur de lecture FFmpeg personnalisé avec décodage matériel H.264 et HEVC accéléré, Evervideo lit pratiquement tous les conteneurs et codecs modernes (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS et de nombreux formats FFmpeg), prend en charge les sous-titres intégrés et externes, inclut un égaliseur audio et vidéo, et fonctionne en mode Image dans l'image pour que vous puissiez continuer à regarder tout en utilisant d'autres applications.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo est-il gratuit ? Quelle est la différence entre la version gratuite et Premium ?" closed="true" %}}
@@ -83,17 +83,17 @@ C'est l'une des principales raisons pour lesquelles les utilisateurs installent 
 {{% ls-details title="Evervideo prend-il en charge la vidéo 4K et HDR ?" closed="true" %}}
 **Oui — Evervideo lit les vidéos 4K (Ultra HD) et le contenu encodé en HDR** sur tous les appareils disposant du matériel pour le décoder. Les iPhone, iPad et Mac Apple Silicon modernes décodent tous la vidéo 4K H.264 et 4K HEVC en matériel, la lecture est donc fluide et économe en batterie.<br><br>
 
-Pour de meilleurs résultats sur les vidéos 4K diffusées depuis le cloud, augmentez le **Temps de préchargement** dans **Paramètres → Lecteur → Chargement de fichiers** pour que le tampon puisse suivre les fichiers à débit élevé, et connectez-vous à un réseau Wi-Fi plutôt qu'au réseau cellulaire.
+Pour de meilleurs résultats sur les vidéos 4K diffusées depuis le cloud, augmentez le **Temps de préchargement** dans **Paramètres → Lecteur multimédia → Général → Chargement du fichier** pour que le tampon puisse suivre les fichiers à débit élevé, et connectez-vous à un réseau Wi-Fi plutôt qu'au réseau cellulaire.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo prend-il en charge le décodage matériel H.264 et HEVC ?" closed="true" %}}
 **Oui — Evervideo utilise par défaut les décodeurs matériels H.264 (AVC) et H.265 (HEVC)** sur chaque iPhone, iPad et Mac qui les prend en charge, ce qui permet une lecture plus fluide, une consommation de batterie réduite et une température de l'appareil plus basse par rapport au décodage purement logiciel.<br><br>
 
-Vous pouvez activer ou désactiver le décodage matériel indépendamment pour H.264 et HEVC dans **Paramètres → Lecteur → Vidéo → Décodage matériel H.264 / H.265**. Si un fichier spécifique présente des problèmes de compatibilité (flux corrompus, profils exotiques), désactivez le décodage matériel pour ce fichier afin de revenir au décodage logiciel FFmpeg.
+Aucun réglage ne permet de le changer : Evervideo choisit automatiquement le décodage matériel ou le décodage logiciel FFmpeg en fonction du fichier et de l'appareil, de sorte que les fichiers aux profils exotiques sont tout de même lus via FFmpeg.
 {{% /ls-details %}}
 
-{{% ls-details title="Evervideo prend-il en charge le mode Picture-in-Picture (PiP) ?" closed="true" %}}
-**Oui — Evervideo prend entièrement en charge le mode Picture-in-Picture sur iPhone et iPad.** Lorsque vous appuyez sur l'icône PiP du lecteur, la vidéo continue de se lire dans une fenêtre flottante au-dessus de toutes les autres applications.<br><br>
+{{% ls-details title="Evervideo prend-il en charge le mode Image dans l'image (PiP) ?" closed="true" %}}
+**Oui — Evervideo prend entièrement en charge le mode Image dans l'image sur iPhone et iPad.** Lorsque vous appuyez sur l'icône PiP du lecteur, la vidéo continue de se lire dans une fenêtre flottante au-dessus de toutes les autres applications.<br><br>
 
 Faites glisser la fenêtre flottante dans n'importe quel coin, pincez pour redimensionner, appuyez une fois pour afficher les commandes de base lecture / pause / saut, et appuyez sur le bouton d'expansion pour revenir à Evervideo. Le PiP fonctionne avec **tous les formats vidéo lus par Evervideo**, y compris les fichiers diffusés depuis le cloud et les flux RTSP de caméras IP, et continue de fonctionner même lorsque votre téléphone est verrouillé.
 {{% /ls-details %}}
@@ -101,7 +101,7 @@ Faites glisser la fenêtre flottante dans n'importe quel coin, pincez pour redim
 {{% ls-details title="Evervideo dispose-t-il d'une interface de lecteur style YouTube pour mes vidéos locales ?" closed="true" %}}
 **Oui — la mise en page par défaut d'Evervideo est conçue autour d'une expérience de style YouTube pour vos propres vidéos : un lecteur vidéo compact constamment visible en haut de l'écran pendant que vous parcourez votre bibliothèque en dessous.**<br><br>
 
-Le **lecteur compact** reste affiché sur tous les onglets — Récents, Favoris, Médiathèque, Listes de lecture, Fichiers et Paramètres — pour que vous puissiez parcourir, rechercher, organiser et mettre en file d'attente la prochaine vidéo sans jamais interrompre la lecture. Appuyez sur le lecteur compact pour l'agrandir en plein écran ; faites glisser vers le bas pour le réduire en mode compact sans arrêter la vidéo. Sur macOS, le lecteur compact peut se détacher en une **fenêtre flottante toujours au premier plan** pour un vrai multitâche de style picture-in-picture sur le bureau.<br><br>
+Le **lecteur compact** reste affiché sur tous les onglets — Récents, Favoris, Bibliothèque, Playlists, Fichiers et Paramètres — pour que vous puissiez parcourir, rechercher, organiser et mettre en file d'attente la prochaine vidéo sans jamais interrompre la lecture. Appuyez sur le lecteur compact pour l'agrandir en plein écran ; faites glisser vers le bas pour le réduire en mode compact sans arrêter la vidéo. Sur macOS, le lecteur compact peut se détacher en une **fenêtre flottante toujours au premier plan** pour un vrai multitâche de style picture-in-picture sur le bureau.<br><br>
 
 Contrairement à YouTube, il n'y a pas de publicités, pas de recommandations algorithmiques, pas de suggestions de lecture automatique et pas de suivi — vous gardez un contrôle total sur votre propre bibliothèque vidéo depuis iCloud, Google Drive, Dropbox, votre NAS, Plex / Jellyfin / Emby ou n'importe où ailleurs.
 {{% /ls-details %}}
@@ -109,18 +109,18 @@ Contrairement à YouTube, il n'y a pas de publicités, pas de recommandations al
 {{% ls-details title="Evervideo lit-il les vidéos 360° d'Insta360 et d'autres caméras 360 ?" closed="true" %}}
 **Oui — Evervideo lit les vidéos 360° / VR (sphériques) directement, sans pré-traitement ni conversion nécessaire**, y compris les vidéos d'Insta360 (One X, X3, X4, ONE RS, GO 3), GoPro Max, Ricoh Theta, Samsung Gear 360, Vuze et toute autre source équirectangulaire 360°.<br><br>
 
-Il suffit de déposer la vidéo 360° dans iCloud Drive, Google Drive, Dropbox, votre NAS, ou de la lire depuis la bibliothèque Photos iOS — Evervideo reconnaît le format sphérique et passe automatiquement en rendu VR-viewport. À partir de là, vous pouvez :<br>
+Il suffit de déposer la vidéo 360° dans iCloud Drive, Google Drive, Dropbox, votre NAS, ou de la lire depuis la bibliothèque Photos iOS — Evervideo la lit directement. Ouvrez **Paramètres audio et vidéo → Vidéo → Mode d'affichage vidéo** dans le lecteur et choisissez **Mode VR**. À partir de là, vous pouvez :<br>
 
 - **Faire pivoter votre appareil** — inclinez et tournez physiquement votre iPhone ou iPad et le viewport vidéo pivote en temps réel pour regarder autour de la scène.<br>
 - **Faire glisser avec votre doigt** pour faire une panoramique dans n'importe quelle direction sans bouger l'appareil.<br>
 - **Pincer pour zoomer** dans et hors de la vue sphérique.<br>
-- Changer le mode de projection / vue dans le menu Plus d'actions du lecteur, et utiliser un casque VR pour une expérience totalement immersive.<br><br>
+- Choisir **Mode VR Box** dans le même réglage **Mode d'affichage vidéo** pour diviser l'écran pour un casque VR, ou **Mode standard** pour revenir à la vue plane.<br><br>
 
 Cela signifie que vos vidéos Insta360 fonctionnent directement sur iPhone et iPad — pas d'applications supplémentaires, pas de transcodage, pas d'abonnement cloud requis.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment utiliser l'égaliseur vidéo et les préréglages ?" closed="true" %}}
-**Ouvrez le lecteur, appuyez sur Plus d'actions → Égaliseur vidéo, puis faites glisser les curseurs pour la luminosité, le contraste, la saturation et la teinte — ou choisissez un préréglage.**<br><br>
+**Ouvrez le lecteur, appuyez sur Paramètres audio et vidéo → Vidéo → Égaliseur vidéo, puis faites glisser les curseurs pour la luminosité, le contraste, la saturation et la teinte — ou choisissez un préréglage.**<br><br>
 
 L'**égaliseur vidéo** d'Evervideo est un outil de réglage de l'image en temps réel qui fonctionne dans le pipeline de rendu FFmpeg :<br>
 
@@ -133,38 +133,38 @@ Vous pouvez enregistrer vos paramètres préférés comme **préréglage personn
 {{% /ls-details %}}
 
 {{% ls-details title="Comment faire pivoter une vidéo ou changer le mode de mise à l'échelle ?" closed="true" %}}
-**Appuyez sur Plus d'actions dans le lecteur et choisissez Rotation (0° / 90° / 180° / 270°) ou Mode de mise à l'échelle (Ajuster / Remplir / Étirer / Original).**<br><br>
+**Appuyez sur Paramètres audio et vidéo dans le lecteur, ouvrez l'onglet Vidéo et choisissez Mode de rotation vidéo (0° / 90° / 180° / 270°) ou Mode de mise à l'échelle vidéo (Ajuster à l'écran / Remplir l'écran / Étirer pour remplir).**<br><br>
 
-La **rotation** est pratique pour les vidéos enregistrées de côté ou à l'envers — faites pivoter l'image sans quitter le lecteur. Le **mode de mise à l'échelle** contrôle la façon dont l'image remplit l'écran :<br>
+Le **Mode de rotation vidéo** est pratique pour les vidéos enregistrées de côté ou à l'envers — faites pivoter l'image sans quitter le lecteur. Le **Mode de mise à l'échelle vidéo** contrôle la façon dont l'image remplit l'écran :<br>
 
-- **Ajuster** — préserver le rapport d'aspect original avec des bandes noires si nécessaire.<br>
-- **Remplir** — remplir tout l'écran en recadrant la vidéo si nécessaire.<br>
-- **Étirer** — étirer pour remplir l'écran en déformant l'image.<br>
+- **Ajuster à l'écran** — préserver le rapport d'aspect original avec des bandes noires si nécessaire.<br>
+- **Remplir l'écran** — remplir tout l'écran en recadrant la vidéo si nécessaire.<br>
+- **Étirer pour remplir** — étirer pour remplir l'écran en déformant l'image.<br>
 - **Original** — conserver la résolution native à 1:1.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment choisir une piste audio différente (doublage, commentaire) dans une vidéo ?" closed="true" %}}
-**Appuyez sur le bouton Plus d'actions (« ... ») dans le lecteur et choisissez Piste audio — puis sélectionnez la piste souhaitée dans la liste.**<br><br>
+**Appuyez sur le bouton Paramètres audio et vidéo dans le lecteur, ouvrez l'onglet Audio et choisissez Piste audio — puis sélectionnez la piste souhaitée dans la liste.**<br><br>
 
 Pour les vidéos avec plusieurs pistes audio (doublages en langues alternatives, commentaires du réalisateur, mixages originaux / live), Evervideo affiche chaque piste intégrée avec sa langue et son codec. Cela fonctionne pour MKV, MP4, M2TS et tout autre conteneur qui expose plusieurs flux audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment ajouter ou changer les sous-titres dans Evervideo ?" closed="true" %}}
-**Appuyez sur le bouton Plus d'actions (« ... ») dans le lecteur et choisissez Sous-titres — puis sélectionnez une piste de sous-titres intégrée, chargez un fichier de sous-titres externe ou changez la police.**<br><br>
+**Appuyez sur le bouton Paramètres audio et vidéo dans le lecteur et ouvrez l'onglet Sous-titres — puis sélectionnez une piste de sous-titres intégrée, chargez un fichier de sous-titres externe ou changez la taille de police.**<br><br>
 
-Evervideo liste automatiquement chaque piste de sous-titres intégrée dans une vidéo. Pour charger un fichier de sous-titres externe, choisissez **Fichier externe** et sélectionnez un fichier `.srt`, `.vtt`, `.ass` ou `.ssa` depuis votre appareil, iCloud Drive ou tout service cloud connecté. Vous pouvez également configurer le comportement des sous-titres par défaut dans **Paramètres → Lecteur → Sous-titres**.
+Evervideo liste automatiquement chaque piste de sous-titres intégrée dans une vidéo. Pour charger un fichier de sous-titres externe, choisissez **Fichier de sous-titres** et sélectionnez un fichier `.srt`, `.vtt`, `.ass` ou `.ssa` depuis votre appareil, iCloud Drive ou tout service cloud connecté. Vous pouvez également configurer le comportement des sous-titres par défaut dans **Paramètres → Lecteur multimédia → Sous-titres**.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo prend-il en charge les fichiers de sous-titres externes SRT, VTT et ASS ?" closed="true" %}}
 **Oui — Evervideo charge des fichiers de sous-titres externes au format SRT, VTT (WebVTT), ASS et SSA** depuis n'importe quel endroit sur votre appareil ou tout service cloud connecté.<br><br>
 
-Les fichiers ASS / SSA avec un style avancé (polices personnalisées, couleurs, positions, effets karaoké) sont rendus correctement grâce à la bibliothèque **libass** intégrée — parfait pour les sous-titres d'anime fansubés, les fichiers de légendes professionnelles et les présentations. Vous pouvez également attribuer une police spécifique aux sous-titres dans **Paramètres → Lecteur → Sous-titres → Police**.
+Les fichiers ASS / SSA avec un style avancé (polices personnalisées, couleurs, positions, effets karaoké) sont rendus correctement grâce à la bibliothèque **libass** intégrée — parfait pour les sous-titres d'anime fansubés, les fichiers de légendes professionnelles et les présentations. Vous pouvez également définir la taille de police des sous-titres dans **Paramètres → Lecteur multimédia → Sous-titres → Taille de police des sous-titres**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment supprimer une vidéo d'Evervideo sans la supprimer de mon stockage cloud ?" closed="true" %}}
-**Sur n'importe quelle vidéo, appuyez sur « ... » → Supprimer de la médiathèque — cela supprime l'entrée de votre base de données de bibliothèque mais laisse le fichier original intact dans le stockage cloud, votre NAS ou la bibliothèque Photos iOS.**<br><br>
+**Sur n'importe quelle vidéo, appuyez sur « ... » → Supprimer de la bibliothèque — cela supprime l'entrée de votre base de données de bibliothèque mais laisse le fichier original intact dans le stockage cloud, votre NAS ou la bibliothèque Photos iOS.**<br><br>
 
-Si vous souhaitez également supprimer le fichier de sa source, choisissez **Supprimer du service cloud** ou **Supprimer des fichiers locaux** à la place. Ces actions destructives ne peuvent pas être annulées, alors soyez prudent lorsque vous avez plusieurs vidéos sélectionnées.<br><br>
+Si vous souhaitez également supprimer le fichier de sa source, choisissez **Supprimer du stockage cloud** ou **Supprimer des fichiers locaux** à la place. Ces actions destructives ne peuvent pas être annulées, alors soyez prudent lorsque vous avez plusieurs vidéos sélectionnées.<br><br>
 
 Pour supprimer une copie téléchargée sans toucher à quoi que ce soit dans le cloud, ouvrez l'onglet **Fichiers**, trouvez la vidéo sous **Fichiers dans cette application** ou **Dossiers hors ligne**, et utilisez **« ... » → Supprimer**. L'original cloud reste exactement là où il était — Evervideo supprime uniquement la copie locale.
 {{% /ls-details %}}
@@ -176,9 +176,9 @@ Vous pouvez ralentir le contenu pour une analyse image par image (0,25× / 0,5×
 {{% /ls-details %}}
 
 {{% ls-details title="Comment configurer un minuteur de sommeil dans Evervideo ?" closed="true" %}}
-**Ouvrez Paramètres → Lecteur → Minuteur de sommeil, activez-le et choisissez la durée de lecture avant l'arrêt automatique.**<br><br>
+**Ouvrez Paramètres → Lecteur multimédia → Minuteur de mise en veille, activez-le et choisissez la durée de lecture avant l'arrêt automatique.**<br><br>
 
-Vous pouvez également ajouter le bouton **Minuteur de sommeil** directement sur l'écran principal du lecteur via **Paramètres → Lecteur → Personnalisation → Actions de l'écran principal**. Appuyez sur l'icône de configuration pour le mode précis avec une granularité minute par minute — pratique pour s'endormir en regardant une émission.
+Vous pouvez également ajouter le bouton **Minuteur de mise en veille** directement sur l'écran principal du lecteur via **Paramètres → Lecteur multimédia → Personnalisation → Actions sur l'écran principal**. Appuyez sur l'icône de configuration pour le mode précis avec une granularité minute par minute — pratique pour s'endormir en regardant une émission.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment marquer une position spécifique dans une vidéo ?" closed="true" %}}
@@ -188,7 +188,7 @@ Les signets sont stockés par vidéo et persistent entre les sessions, ce qui le
 {{% /ls-details %}}
 
 {{% ls-details title="Comment reprendre une liste de lecture là où je l'ai laissée ?" closed="true" %}}
-Tout d'abord, assurez-vous que « Enregistrer l'état du lecteur multimédia » est activé dans Paramètres > Lecteur multimédia > Général. Lorsque vous passez à une autre liste de lecture et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : « Rechercher », « Continuer la lecture », « Tout lire » et « Tout mélanger ». Appuyez sur « Continuer la lecture » pour reprendre la liste de lecture depuis le dernier état enregistré et la position multimédia.
+Tout d'abord, assurez-vous que « Enregistrer la file d’attente de lecture » est activé dans Paramètres > Lecteur multimédia > Général. Lorsque vous passez à une autre liste de lecture et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : « Rechercher », « Continuer la lecture », « Lire tout » et « Tout lire en aléatoire ». Appuyez sur « Continuer la lecture » pour reprendre la liste de lecture depuis le dernier état enregistré et la position multimédia.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment diffuser une vidéo d'Evervideo vers Chromecast ou AirPlay ?" closed="true" %}}
@@ -204,7 +204,7 @@ Si vous souhaitez une application connectée au cloud qui prend en charge CarPla
 {{% /ls-details %}}
 
 {{% ls-details title="Quels services cloud Evervideo prend-il en charge ?" closed="true" %}}
-**Evervideo se connecte à pratiquement tous les fournisseurs de stockage cloud populaires, serveurs multimédias auto-hébergés et protocoles de partage de fichiers — depuis un seul écran de connexion au stockage cloud.**<br><br>
+**Evervideo se connecte à pratiquement tous les fournisseurs de stockage cloud populaires, serveurs multimédias auto-hébergés et protocoles de partage de fichiers — depuis un seul écran Connecter un stockage cloud.**<br><br>
 
 **Stockage cloud personnel :** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -222,36 +222,36 @@ Les utilisateurs Premium peuvent connecter un nombre illimité de services ; la 
 {{% ls-details title="Evervideo prend-il en charge Plex, Jellyfin, Emby, Subsonic et Navidrome ?" closed="true" %}}
 **Oui — Evervideo se connecte nativement à Plex Media Server, Jellyfin, Emby, Subsonic et Navidrome**, vous permettant de diffuser votre bibliothèque vidéo auto-hébergée directement sans exposer le partage de fichiers sous-jacent.<br><br>
 
-- **Plex Media Server** — appuyez sur **Fichiers → Connexions → Plex**, connectez-vous avec votre compte Plex et choisissez un serveur. Les serveurs Plex sur le même réseau local sont également auto-découverts dans la section **Appareils disponibles**.<br>
-- **Jellyfin** (open-source) — appuyez sur **Fichiers → Connexions → Jellyfin**, entrez l'URL de votre serveur (quelque chose comme `http://server-ip:8096`) et vos identifiants.<br>
-- **Emby** (commercial) — appuyez sur **Fichiers → Connexions → Emby** et entrez l'URL du serveur et les identifiants de connexion.<br>
-- **Subsonic et serveurs compatibles Subsonic** — appuyez sur **Fichiers → Connexions → Subsonic**, entrez l'URL du serveur et les identifiants. Le même chemin API fonctionne avec **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** et **Ampache**.<br><br>
+- **Plex Media Server** — appuyez sur **Fichiers → Connecter un stockage cloud → Plex**, connectez-vous avec votre compte Plex et choisissez un serveur. Les serveurs Plex sur le même réseau local sont également auto-découverts dans **Réseau local → Appareils disponibles**.<br>
+- **Jellyfin** (open-source) — appuyez sur **Fichiers → Connecter un stockage cloud → Jellyfin**, entrez l'URL de votre serveur (quelque chose comme `http://server-ip:8096`) et vos identifiants.<br>
+- **Emby** (commercial) — appuyez sur **Fichiers → Connecter un stockage cloud → Emby** et entrez l'URL du serveur et les identifiants de connexion.<br>
+- **Subsonic et serveurs compatibles Subsonic** — appuyez sur **Fichiers → Connecter un stockage cloud → Subsonic**, entrez l'URL du serveur et les identifiants. Le même chemin API fonctionne avec **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** et **Ampache**.<br><br>
 
-Une fois connecté, chaque serveur apparaît aux côtés de vos comptes cloud dans l'onglet Fichiers. Vous pouvez parcourir Films, Émissions TV, Vidéos personnelles, Musique, Listes de lecture et collections ; télécharger pour une lecture hors ligne ; mettre des éléments en file d'attente dans le lecteur ; et les intégrer à votre médiathèque globale — tout sans quitter Evervideo.
+Une fois connecté, chaque serveur apparaît aux côtés de vos comptes cloud dans l'onglet Fichiers. Vous pouvez parcourir Films, Émissions TV, Vidéos personnelles, Musique, Playlists et collections ; télécharger pour une lecture hors ligne ; mettre des éléments en file d'attente dans le lecteur ; et les intégrer à votre médiathèque globale — tout sans quitter Evervideo.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo se connecte-t-il via SMB, WebDAV, FTP / SFTP, NFS et DLNA ?" closed="true" %}}
 **Oui — Evervideo prend en charge tous les principaux protocoles NAS et de partage de fichiers : SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (authentification par mot de passe ou clé publique), NFS et DLNA / UPnP.**<br><br>
 
-Cela vous permet de vous connecter à presque n'importe quel périphérique NAS (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), un partage de fichiers Linux / macOS / Windows, un serveur Nextcloud / ownCloud auto-hébergé, ou tout serveur multimédia UPnP / DLNA, depuis le menu **Fichiers → Connexions**.
+Cela vous permet de vous connecter à presque n'importe quel périphérique NAS (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), un partage de fichiers Linux / macOS / Windows, un serveur Nextcloud / ownCloud auto-hébergé, ou tout serveur multimédia UPnP / DLNA, depuis le menu **Fichiers → Connecter un stockage cloud**.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo prend-il en charge le stockage objet compatible S3 ?" closed="true" %}}
 **Oui — Evervideo inclut un connecteur compatible S3** qui fonctionne avec **AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces** et tout autre service exposant un point de terminaison d'API S3.<br><br>
 
-Appuyez sur **Fichiers → Connexions → Stockage S3**, puis entrez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du compartiment. Une fois connecté, le compartiment se comporte comme n'importe quel autre cloud — parcourir, diffuser, télécharger, mettre en file d'attente et ajouter à votre bibliothèque.
+Appuyez sur **Fichiers → Connecter un stockage cloud → Stockage S3**, puis entrez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du compartiment. Une fois connecté, le compartiment se comporte comme n'importe quel autre cloud — parcourir, diffuser, télécharger, mettre en file d'attente et ajouter à votre bibliothèque.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je lire des flux RTSP (caméras IP, IPTV) dans Evervideo ?" closed="true" %}}
 **Oui — Evervideo dispose d'une prise en charge RTSP native**, vous permettant de pointer sur n'importe quelle URL `rtsp://` — caméras de sécurité, caméras de sonnette, moniteurs pour bébé, fournisseurs IPTV, flux de diffusion — et Evervideo récupérera et décodera le flux en direct.<br><br>
 
-Appuyez sur **Fichiers → Liens en ligne → Ajouter un lien**, collez l'URL complète (`rtsp://camera-ip:port/stream-path`), fournissez un identifiant et un mot de passe si nécessaire, et appuyez sur **Terminé**. Les flux RTSP fonctionnent en mode Picture-in-Picture, dans le lecteur compact, et ils se diffusent via AirPlay 2 et Chromecast comme une vidéo ordinaire.
+Appuyez sur **Fichiers → Liens en ligne → Ajouter un lien**, collez l'URL complète (`rtsp://camera-ip:port/stream-path`), fournissez un identifiant et un mot de passe si nécessaire, et appuyez sur **Terminé**. Les flux RTSP fonctionnent en mode Image dans l'image, dans le lecteur compact, et ils se diffusent via AirPlay 2 et Chromecast comme une vidéo ordinaire.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment transférer des vidéos vers Evervideo depuis mon ordinateur ?" closed="true" %}}
 Vous pouvez connecter votre ordinateur ou NAS personnel en utilisant les protocoles SMB, WebDAV ou DLNA. Vous pouvez également utiliser le partage de fichiers iTunes pour transférer des fichiers multimédias.<br><br>
 
-Pour connecter un ordinateur via le protocole SMB, appuyez sur « Fichiers » « Connexions » → SMB. Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partagé, entrez l'identifiant et le mot de passe et appuyez sur « Terminé ». Si votre connexion réussit, vous verrez le stockage connecté dans la section « Stockage cloud ».<br><br>
+Pour connecter un ordinateur via le protocole SMB, appuyez sur « Fichiers » « Connecter un stockage cloud » → SMB. Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partagé, entrez l'identifiant et le mot de passe et appuyez sur « Terminé ». Si votre connexion réussit, vous verrez le stockage connecté dans la section « Stockage cloud ».<br><br>
 
 Un tutoriel complet est disponible ici :<br>
 [Transférez vos fichiers depuis l'ordinateur vers iPhone en utilisant le protocole SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -261,7 +261,7 @@ Pour le protocole WebDAV, toutes les étapes sont les mêmes sauf pour le champ 
 Un tutoriel complet est disponible ici :<br>
 [Comment connecter un stockage NAS via WebDAV et écouter de la musique sur iPhone ou Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-Wi-Fi Drive est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant un navigateur de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi. Ouvrez « Fichiers » → « Ordinateur » → « Se connecter via Wi-Fi » et activez le serveur. Ensuite, ouvrez un navigateur de bureau et entrez l'URL de l'application. Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br>
+Wi-Fi Drive est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant un navigateur de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi. Ouvrez « Fichiers » → « Ordinateur » → « Se connecter en utilisant le Wi-Fi » et activez le serveur. Ensuite, ouvrez un navigateur de bureau et entrez l'URL de l'application. Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br>
 Un tutoriel plus détaillé est disponible ici :<br>
 [Comment transférer des fichiers sans fil d'un ordinateur vers un iPhone en utilisant Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -276,7 +276,7 @@ Des instructions détaillées sont disponibles ici :<br>
 
 **Transfert sans fil via un navigateur de bureau**<br>
 1. Lancez l'application : Ouvrez Evervideo.<br>
-2. Connectez-vous via Wi-Fi : Allez dans Fichiers → « Ordinateur » → « Se connecter via Wi-Fi ».<br>
+2. Connectez-vous via Wi-Fi : Allez dans Fichiers → « Ordinateur » → « Se connecter en utilisant le Wi-Fi ».<br>
 3. (Optionnel) Ajoutez une sécurité : Entrez un nom d'utilisateur et un mot de passe si nécessaire.<br>
 4. Démarrez Wi-Fi Drive : Appuyez sur « Démarrer Wi-Fi Drive » et copiez l'URL fournie.<br>
 5. Ouvrez un navigateur (Safari, Chrome, Opera, Firefox, etc.) et entrez l'URL.<br>
@@ -300,19 +300,19 @@ Remarque : Assurez-vous que JavaScript est activé et que vous utilisez la derni
 {{% /ls-details %}}
 
 {{% ls-details title="Comment utiliser une clé USB ou une carte SD avec Evervideo sur iPhone ?" closed="true" %}}
-**Branchez le lecteur sur votre iPhone, iPad ou Mac via Lightning-USB, USB-C ou un lecteur de carte, puis dans Evervideo ouvrez Fichiers → Fichiers sur cet iPhone → Ouvrir le dossier, naviguez vers le lecteur et choisissez la vidéo.**<br><br>
+**Branchez le lecteur sur votre iPhone, iPad ou Mac via Lightning-USB, USB-C ou un lecteur de carte, puis dans Evervideo ouvrez Fichiers → Fichiers sur cet iPhone → Ouvrir les dossiers..., naviguez vers le lecteur et choisissez la vidéo.**<br><br>
 
 Evervideo lit les fichiers directement depuis le lecteur sans les copier dans le stockage interne — parfait pour les très grandes bibliothèques 4K ou HDR. Fonctionne avec les lecteurs de carte certifiés Apple.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment importer des vidéos depuis la bibliothèque Photos iOS ?" closed="true" %}}
-**Ouvrez l'onglet Médiathèque → Bibliothèque Photos pour parcourir toutes les vidéos de votre application Photos iOS, organisées par Toutes les vidéos, Courtes, Moyennes, Longues, Enregistrements d'écran et Albums photos.**<br><br>
+**Ouvrez l'onglet Bibliothèque → Bibliothèque Photos pour parcourir toutes les vidéos de votre application Photos iOS, organisées par Toutes les vidéos, Courtes, Moyennes, Longues, Enregistrements d'écran et Albums photos.**<br><br>
 
-Vous n'avez pas besoin de copier quoi que ce soit depuis Photos — Evervideo les lit en place, avec prise en charge complète des sous-titres, Picture-in-Picture, l'égaliseur et Chromecast / AirPlay. Les enregistrements de caméra, les clips AirDrop, les albums partagés iCloud et les albums intelligents sont tous inclus.
+Vous n'avez pas besoin de copier quoi que ce soit depuis Photos — Evervideo les lit en place, avec prise en charge complète des sous-titres, du mode Image dans l'image, de l'égaliseur et de Chromecast / AirPlay. Les enregistrements de caméra, les clips AirDrop, les albums partagés iCloud et les albums intelligents sont tous inclus.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment rechercher une vidéo, un album ou un genre dans Evervideo ?" closed="true" %}}
-**Appuyez sur l'icône loupe dans n'importe quelle liste — Médiathèque, Listes de lecture, Albums, Genres, Récents, Favoris ou dans un dossier — et tapez un nom pour filtrer les résultats instantanément.**<br><br>
+**Appuyez sur l'icône loupe dans n'importe quelle liste — Bibliothèque, Playlists, Albums, Genres, Récents, Favoris ou dans un dossier — et tapez un nom pour filtrer les résultats instantanément.**<br><br>
 
 La recherche est locale et s'effectue dans la base de données de la bibliothèque vidéo, les résultats apparaissent donc au fur et à mesure que vous tapez, même sur les réseaux lents. Vous pouvez également rechercher dans une liste de lecture, un album ou un dossier spécifique pour trouver une seule vidéo parmi des centaines. Les titres, albums, genres, dossiers et listes de lecture sont tous consultables.
 {{% /ls-details %}}
@@ -320,31 +320,31 @@ La recherche est locale et s'effectue dans la base de données de la bibliothèq
 {{% ls-details title="Comment voir les vidéos récemment regardées avec la progression de lecture ?" closed="true" %}}
 **Ouvrez l'onglet Récents (Evervideo s'ouvre ici par défaut) pour voir toutes les vidéos que vous avez récemment regardées, chacune avec une miniature et une barre de progression de visionnage par fichier pour reprendre n'importe laquelle en un seul appui.**<br><br>
 
-Evervideo suit la position de lecture de chaque vidéo que vous regardez, de sorte que même les vidéos que vous n'avez pas explicitement marquées peuvent être reprises exactement là où vous vous êtes arrêté. Changez le nombre d'entrées que la liste Récents conserve via **Paramètres → Médiathèque → Récents → Modifier la taille de la liste**. Vous pouvez également exporter la liste en M3U, CSV ou TXT pour sauvegarder votre historique de visionnage, ou l'effacer avec **Supprimer la liste** pour repartir à zéro.
+Evervideo suit la position de lecture de chaque vidéo que vous regardez, de sorte que même les vidéos que vous n'avez pas explicitement marquées peuvent être reprises exactement là où vous vous êtes arrêté. Changez le nombre d'entrées que la liste Récents conserve via **Paramètres → Bibliothèque → Récents → Nombre d'éléments dans la liste**. Vous pouvez également exporter la liste en M3U, CSV ou TXT pour sauvegarder votre historique de visionnage, ou l'effacer avec **Supprimer la liste** pour repartir à zéro.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment ajouter une vidéo aux favoris dans Evervideo ?" closed="true" %}}
-**Appuyez sur « ... » sur n'importe quelle vidéo et choisissez Ajouter aux favoris — les favoris apparaissent sous Médiathèque → Favoris et, optionnellement, sous Fichiers → Favoris.**<br><br>
+**Appuyez sur « ... » sur n'importe quelle vidéo et choisissez Ajouter aux favoris — les favoris apparaissent sous Bibliothèque → Favoris et, optionnellement, sous Fichiers → Favoris.**<br><br>
 
-Activez la **modification simultanée** dans **Paramètres → Médiathèque → Favoris** pour synchroniser les favoris entre la médiathèque et la section fichiers. Vous pouvez également exporter la liste des favoris en M3U, CSV ou TXT pour la sauvegarde, et accéder aux favoris depuis l'onglet **Favoris** dédié dans la barre d'onglets inférieure.
+Activez l'**Édition simultanée** dans **Paramètres → Bibliothèque → Favoris** pour synchroniser les favoris entre la bibliothèque et la section fichiers. Vous pouvez également exporter la liste des favoris en M3U, CSV ou TXT pour la sauvegarde, et accéder aux favoris depuis l'onglet **Favoris** dédié dans la barre d'onglets inférieure.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment créer une liste de lecture dans Evervideo ?" closed="true" %}}
-- Ouvrez la section Listes de lecture.<br>
+- Ouvrez la section Playlists.<br>
 - Appuyez sur le bouton « + » ou le bouton « ... » dans le coin supérieur droit et sélectionnez « Nouvelle liste de lecture ».<br>
-- Entrez un nom pour la liste de lecture et appuyez sur « Enregistrer ». La boîte de dialogue « Ajouter des fichiers multimédias » apparaîtra.<br>
+- Entrez un nom pour la liste de lecture et appuyez sur « Enregistrer ». La boîte de dialogue « Ajouter des fichiers » apparaîtra.<br>
 - Sélectionnez les pistes que vous souhaitez ajouter à la liste de lecture.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment importer une liste de lecture M3U, M3U8 ou CUE dans Evervideo ?" closed="true" %}}
-**Ouvrez l'onglet Listes de lecture, appuyez sur le menu « ... », sélectionnez Importer une liste de lecture, puis choisissez le fichier .m3u, .m3u8 ou .cue depuis votre stockage cloud ou votre appareil.**<br><br>
+**Ouvrez l'onglet Playlists, appuyez sur le menu « ... », sélectionnez Importer une liste de lecture, puis choisissez le fichier .m3u, .m3u8 ou .cue depuis votre stockage cloud ou votre appareil.**<br><br>
 
 Evervideo analyse le fichier de liste de lecture, localise chaque vidéo référencée sur votre stockage et crée une vraie liste de lecture dans votre bibliothèque. Assurez-vous que les chemins à l'intérieur du fichier de liste de lecture correspondent à l'emplacement réel des fichiers vidéo.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment lire des vidéos téléchargées localement sur iPhone ?" closed="true" %}}
-Une fois l'application installée, ouvrez l'écran « Fichiers » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ». De là, choisissez « Ouvrir les fichiers... » si vous devez sélectionner plusieurs fichiers ou « Ouvrir le dossier... » si vous souhaitez choisir un dossier multimédia. L'application analysera le contenu du dossier et tous les fichiers multimédias trouvés seront sélectionnés. Accédez à votre dossier multimédia, appuyez sur « Ouvrir » pour confirmer votre sélection, et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application.<br><br>
+Une fois l'application installée, ouvrez l'écran « Fichiers » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ». De là, choisissez « Ouvrir les fichiers... » si vous devez sélectionner plusieurs fichiers ou « Ouvrir les dossiers... » si vous souhaitez choisir un dossier multimédia. L'application analysera le contenu du dossier et tous les fichiers multimédias trouvés seront sélectionnés. Accédez à votre dossier multimédia, appuyez sur « Ouvrir » pour confirmer votre sélection, et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application.<br><br>
 
 **Ajouter un dossier aux favoris pour un accès rapide**<br>
 Simplifiez le processus en ajoutant un dossier situé sur votre appareil à vos favoris. Ainsi, vous n'aurez pas besoin de répéter les étapes chaque fois que vous souhaitez lire de la musique. Ouvrez l'écran « Fichiers », faites défiler jusqu'à la section « Accès rapide » et appuyez sur « Favoris » pour accéder à l'écran « Fichiers favoris ». Appuyez sur le bouton Plus d'actions (trois points) dans le coin supérieur droit et sélectionnez « Ajouter un dossier ». Naviguez vers le dossier souhaité et appuyez sur « Ouvrir » pour confirmer. Votre dossier sera ajouté aux « Fichiers favoris », offrant un accès rapide à vos fichiers multimédias.<br><br>
@@ -353,14 +353,14 @@ Simplifiez le processus en ajoutant un dossier situé sur votre appareil à vos 
 Si vous préférez organiser vos fichiers locaux dans votre bibliothèque, ouvrez l'écran « Bibliothèque », appuyez sur le bouton trois points dans le coin supérieur droit et sélectionnez « + Ajouter des fichiers multimédias ». Choisissez l'élément de menu « Fichiers sur cet appareil » et appuyez sur « Ouvrir les fichiers... ». Sélectionnez les fichiers que vous souhaitez ajouter et appuyez sur « Ouvrir » pour confirmer. L'application analysera les fichiers sélectionnés et les ajoutera à votre bibliothèque en les organisant par métadonnées.<br><br>
 
 **Ajouter des fichiers locaux à une liste de lecture**<br>
-Pour ajouter des fichiers locaux à une liste de lecture, ouvrez l'écran « Listes de lecture » et appuyez sur le bouton Plus d'actions dans le coin supérieur droit. Sélectionnez « + Nouvelle liste de lecture », entrez un nom pour votre nouvelle liste de lecture et sur l'écran suivant, sélectionnez l'option « Fichiers sur cet appareil » et appuyez sur « Ouvrir les fichiers... ». Sélectionnez les fichiers multimédias que vous souhaitez ajouter et appuyez sur « Ouvrir » pour confirmer. Les fichiers seront ajoutés à votre liste de lecture, où vous pourrez changer l'ordre des pistes et effectuer d'autres actions à l'aide du bouton Plus d'actions.<br><br>
+Pour ajouter des fichiers locaux à une liste de lecture, ouvrez l'écran « Playlists » et appuyez sur le bouton Plus d'actions dans le coin supérieur droit. Sélectionnez « + Nouvelle liste de lecture », entrez un nom pour votre nouvelle liste de lecture et sur l'écran suivant, sélectionnez l'option « Fichiers sur cet appareil » et appuyez sur « Ouvrir les fichiers... ». Sélectionnez les fichiers multimédias que vous souhaitez ajouter et appuyez sur « Ouvrir » pour confirmer. Les fichiers seront ajoutés à votre liste de lecture, où vous pourrez changer l'ordre des pistes et effectuer d'autres actions à l'aide du bouton Plus d'actions.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment activer le mode hors ligne dans Evervideo ?" closed="true" %}}
 - Connectez-vous au stockage cloud :<br>
  • Allez dans l'onglet « Fichiers ».<br>
- • Sélectionnez « Connexions » et suivez les instructions pour connecter le service souhaité.<br><br>
+ • Sélectionnez « Connecter un stockage cloud » et suivez les instructions pour connecter le service souhaité.<br><br>
 
 - Accédez au dossier des fichiers multimédias :<br>
  • Ouvrez le service de stockage cloud connecté et trouvez votre dossier multimédia.<br><br>
@@ -376,7 +376,7 @@ Pour ajouter des fichiers locaux à une liste de lecture, ouvrez l'écran « Lis
  • L'application analysera continuellement les modifications. Les nouveaux fichiers ajoutés au dossier en ligne seront automatiquement téléchargés.<br><br>
 
 - Configurer le délai d'analyse :<br>
- • Allez dans « Paramètres » > « Gestionnaire de fichiers » > « Dossiers hors ligne » > « Intervalle de temps » pour définir la fréquence d'analyse.<br><br>
+ • Allez dans « Paramètres » > « Gestionnaire de fichiers » > « Intervalle de synchronisation des dossiers hors ligne » pour définir la fréquence d'analyse.<br><br>
 
 - Synchronisation manuelle :<br>
  • Pour synchroniser manuellement, allez dans « Paramètres » > « Gestionnaire de fichiers » > « Dossiers hors ligne » > « Dossiers hors ligne synchronisés ».<br>
@@ -396,7 +396,7 @@ Une fois ajouté, vous pouvez télécharger votre vidéo depuis le cloud.<br><br
 – Sélectionnez les fichiers que vous souhaitez télécharger et appuyez sur le bouton « Télécharger ».<br><br>
 
 **Pour activer le mode hors ligne pour un artiste/une liste de lecture/un album**<br>
-– Ouvrez l'écran Artistes/Albums/Listes de lecture<br>
+– Ouvrez l'écran Artistes/Albums/Playlists<br>
 – Cochez la case « Mode hors ligne »<br>
 – L'artiste/album/liste de lecture hors ligne apparaîtra dans la section « Fichiers » -> « Dossiers hors ligne ».<br><br>
 
@@ -414,7 +414,7 @@ Le contenu hors ligne se trouve sous **Fichiers → Fichiers dans cette applicat
 {{% ls-details title="Comment activer le mode sombre dans Evervideo ?" closed="true" %}}
 **Ouvrez Paramètres → Personnalisation → Schéma de couleurs, puis choisissez Sombre, Clair ou Par défaut (qui suit l'apparence de votre système).**<br><br>
 
-Vous pouvez également choisir des icônes d'application alternatives dans **Paramètres → Personnalisation → Icône de l'application** (Premium), et choisir une affiche floue comme arrière-plan de l'application sous **Style d'arrière-plan**.
+Vous pouvez également choisir des icônes d'application alternatives dans **Paramètres → Personnalisation → Icône de l'application** (Premium).
 {{% /ls-details %}}
 
 {{% ls-details title="Comment changer la langue de l'interface Evervideo ?" closed="true" %}}
@@ -454,7 +454,7 @@ La sauvegarde contient vos entrées de médiathèque, listes de lecture, favoris
 {{% /ls-details %}}
 
 {{% ls-details title="Comment libérer de l'espace de stockage utilisé par Evervideo ?" closed="true" %}}
-**Ouvrez Paramètres → Gestionnaire de fichiers → Supprimer les fichiers temporaires et Paramètres → Médiathèque → Pochettes d'albums → Tout supprimer pour effacer les caches ; utilisez l'onglet Fichiers pour supprimer les vidéos téléchargées dont vous n'avez plus besoin.**<br><br>
+**Ouvrez Paramètres → Gestionnaire de fichiers → Fichiers temporaires → Supprimer tout et Paramètres → Bibliothèque → Couvertures d'album → Supprimer tout pour effacer les caches ; utilisez l'onglet Fichiers pour supprimer les vidéos téléchargées dont vous n'avez plus besoin.**<br><br>
 
 Vous pouvez également supprimer des dossiers hors ligne individuels dans **Paramètres → Gestionnaire de fichiers → Dossiers hors ligne synchronisés → « ... » → Désactiver le mode hors ligne**, ce qui supprime les copies locales. Les vidéos en streaming uniquement n'utilisent pas du tout le stockage de l'appareil. L'effacement du dossier **Cache du lecteur** sous **Fichiers → Fichiers dans cette application** peut également libérer plusieurs gigaoctets après une lecture intensive de contenu 4K à débit élevé.
 {{% /ls-details %}}
@@ -464,9 +464,8 @@ Vous pouvez également supprimer des dossiers hors ligne individuels dans **Para
 
 Quelques conseils pratiques :<br>
 
-- **Augmentez le tampon** dans **Paramètres → Lecteur → Chargement de fichiers → Temps de préchargement** pour le contenu 4K ou HEVC à débit élevé.<br>
+- **Augmentez le tampon** dans **Paramètres → Lecteur multimédia → Général → Chargement du fichier → Temps de préchargement** pour le contenu 4K ou HEVC à débit élevé.<br>
 - **Passez au Wi-Fi** si vous êtes sur le réseau cellulaire, ou rapprochez-vous de votre routeur.<br>
-- **Activez le décodage matériel** pour H.264 et HEVC dans **Paramètres → Lecteur → Vidéo** pour que le CPU ne soit pas le goulot d'étranglement.<br>
 - **Téléchargez le fichier pour la lecture hors ligne** si la source est plus lente que votre vitesse de visionnage — les gros fichiers 4K peuvent facilement dépasser la bande passante cellulaire.<br>
 - **Réautorisez votre compte cloud** dans l'onglet Fichiers si une connexion a expiré.
 {{% /ls-details %}}

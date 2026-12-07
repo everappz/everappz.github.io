@@ -42,13 +42,13 @@ authors:
 
 **Evermusic** maakt verbinding met iCloud Drive, Google Drive, Dropbox, MEGA, OneDrive, Box, WebDAV, SMB en meer -- meer dan 12 cloudplatformen. Dit maakt het ideaal voor gebruikers met muziek verspreid over meerdere diensten.
 
-**VOX** richt zich op de eigen VOX Cloud. Het biedt audiostreaming van hoge kwaliteit, maar beperkt de flexibiliteit als u cloudopslag van derden gebruikt.
+**VOX** richt zich op de eigen VOX Cloud. Het biedt audiostreaming van hoge kwaliteit, maar beperkt de flexibiliteit als je cloudopslag van derden gebruikt.
 
 **Winnaar:** Evermusic
 
 ## Lokaal Bestandsbeheer
 
-Beide apps verwerken muziek die lokaal op uw apparaat is opgeslagen. Evermusic biedt schoon op mappen gebaseerd bladeren en organisatie. VOX staat lokale uploads rechtstreeks naar de cloud toe.
+Beide apps verwerken muziek die lokaal op je apparaat is opgeslagen. Evermusic biedt schoon op mappen gebaseerd bladeren en organisatie. VOX staat lokale uploads rechtstreeks naar de cloud toe.
 
 **Winnaar:** Evermusic
 
@@ -77,13 +77,13 @@ Evermusic biedt een eenvoudige, toegankelijke lay-out. VOX staat bekend om zijn 
 
 ## NAS- en DLNA-streaming
 
-Beide apps ondersteunen streaming van NAS- en DLNA-servers, waardoor u toegang hebt tot lokale netwerkmediabibliotheken.
+Beide apps ondersteunen streaming van NAS- en DLNA-servers, waardoor je toegang hebt tot lokale netwerkmediabibliotheken.
 
 **Winnaar:** Gelijkspel
 
 ## Wi-Fi Drive (Draadloze Bestandsoverdracht)
 
-Evermusic bevat een **Wi-Fi Drive**-modus waarmee u audiobestanden tussen apparaten kunt uploaden of downloaden via een webbrowser. Geen kabels nodig. VOX biedt deze functie niet.
+Evermusic bevat een **Wi-Fi Drive**-modus waarmee je audiobestanden tussen apparaten kunt uploaden of downloaden via een webbrowser. Geen kabels nodig. VOX biedt deze functie niet.
 
 **Winnaar:** Evermusic
 
@@ -101,9 +101,9 @@ Beide apps ondersteunen VoiceOver en andere iOS-toegankelijkheidsfuncties voor v
 - ID3-tagbewerking op het apparaat
 - Draadloze bestandsoverdracht vanaf een computer
 
-**VOX** is een redelijke keuze als u voornamelijk VOX Cloud gebruikt en de voorkeur geeft aan een minimalistische interface.
+**VOX** is een redelijke keuze als je voornamelijk VOX Cloud gebruikt en de voorkeur geeft aan een minimalistische interface.
 
-Voor de meeste iOS-gebruikers die hun eigen muziekcollectie beheren, biedt Evermusic meer functies en grotere flexibiliteit. [Download Evermusic gratis](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) en probeer het met uw bestaande cloudopslag.
+Voor de meeste iOS-gebruikers die hun eigen muziekcollectie beheren, biedt Evermusic meer functies en grotere flexibiliteit. [Download Evermusic gratis](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) en probeer het met je bestaande cloudopslag.
 
 ## Veelgestelde Vragen
 
@@ -120,5 +120,5 @@ Evermusic is aanzienlijk beter voor audioboeken. Het bevat afspeelsnelheidsregel
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik muziektags bewerken op iPhone met Evermusic?" closed="true" %}}
-Ja. Evermusic bevat een ingebouwde ID3-tageditor waarmee u tracktitels, artiestnamen, albuminformatie en andere metadata rechtstreeks op uw iPhone of iPad kunt corrigeren.
+Ja. Evermusic bevat een ingebouwde ID3-tageditor waarmee je tracktitels, artiestnamen, albuminformatie en andere metadata rechtstreeks op je iPhone of iPad kunt corrigeren.
 {{% /ls-details %}}

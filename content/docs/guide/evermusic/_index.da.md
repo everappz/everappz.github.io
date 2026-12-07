@@ -78,7 +78,7 @@ Denne guide hjælper dig med at få det fulde udbytte af Evermusic på din iPhon
 
   {{< ls-card icon="collection" title="Musikbibliotek" subtitle="Organiser og udforsk dine sange, albums og kunstnere i musikbiblioteket." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Afspilningslister" subtitle="Opret og organiser afspilningslister, der passer til dit humør eller din lejlighed." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Playlister" subtitle="Opret og organiser afspilningslister, der passer til dit humør eller din lejlighed." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Lokale filer" subtitle="Adgang til og administrer offline musik via sektionen Lokale filer." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

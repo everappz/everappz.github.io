@@ -36,7 +36,7 @@ Funguje to rovnako, či už je súbor vo vašom zariadení, v cloude alebo na me
 
 Evermusic 8.7 pridáva päť zvukových efektov v reálnom čase, ktoré môžete navrstviť na svoju hudbu. Každý z nich beží ako natívny uzol na spracovanie zvuku v prehrávacom engine, takže sa uplatňuje na všetko, čo prehrávate — lokálne súbory, cloudové streamy aj internetové rádio — bez prekódovania.
 
-Každý efekt sa dodáva s **kurátorovanou knižnicou predvolieb**, aby ste získali skvelý zvuk jedným ťuknutím, a Evermusic si **pamätá vaše presné nastavenia** medzi reláciami. Upravte ktorýkoľvek ovládací prvok a efekt sa prepne do stavu **Manuálne**, takže vždy viete, kedy ste sa odklonili od predvoľby.
+Každý efekt sa dodáva s **kurátorovanou knižnicou predvolieb**, aby ste získali skvelý zvuk jedným ťuknutím, a Evermusic si **pamätá vaše presné nastavenia** medzi reláciami. Upravte ktorýkoľvek ovládací prvok a efekt sa prepne do stavu **Manuálny**, takže vždy viete, kedy ste sa odklonili od predvoľby.
 
 ### Reverb
 
@@ -46,11 +46,11 @@ Pridáva pocit priestoru, od tesnej miestnosti po katedrálu. Postavený na Appl
 
 Klasické echo s **10 predvoľbami** — Slapback, Tape Echo, Dub, Ambient a ďalšie. Môžete nastaviť **čas oneskorenia** (až 2 sekundy), **feedback** (počet opakovaní), **low-pass cutoff** na zohriatie opakovaní a **mix wet/dry**.
 
-### Skreslenie
+### Distortion
 
 Od jemnej zrnitosti po plnú lo-fi deštrukciu, poháňané `AVAudioUnitDistortion` s **22 charakterovými predvoľbami** (Bit Brush, Cellphone Concert, Radio Tower a ďalšie), ovládaním jazdy **pre-gain** a mixom wet/dry, takže môžete efekt zmiešať späť do čistého signálu.
 
-### Kompresor
+### Compressor
 
 Dynamický procesor (Apple `AUDynamicsProcessor`), ktorý vyrovnáva hlasné a tiché pasáže. Sprístupňuje kompletnú profesionálnu sadu ovládacích prvkov — **threshold, ratio/headroom, attack, release, expansion a makeup gain** — s **10 predvoľbami** naladenými na reálne situácie: okrem iného Voice / Podcast, Late Night, Movie Dialog, Streaming Match a Maximum Loudness.
 
@@ -138,7 +138,7 @@ Evermusic 8.7 pridáva skutočné prehrávanie bez medzier, päť štúdiových 
 {{% /ls-details %}}
 
 {{% ls-details title="Aké zvukové efekty obsahuje Evermusic 8.7?" closed="true" %}}
-Päť efektov v reálnom čase: **reverb** (13 predvolieb miestností, mix wet/dry), **delay/echo** (10 predvolieb s časom oneskorenia, feedbackom, low-pass a mixom), **skreslenie** (22 charakterových predvolieb s pre-gain a mixom), **kompresor** (plnohodnotný dynamický procesor s thresholdom, ratiom, attackom, releasom, expansiou a makeup gainom, plus 10 predvolieb) a **crossfeed** (crossfeed pre slúchadlá Bauer bs2b s ovládaním úrovne a cutoffu a 6 predvoľbami). Každý efekt sa dodáva s kurátorovanými predvoľbami a vaše vlastné nastavenia sa pamätajú medzi reláciami.
+Päť efektov v reálnom čase: **Reverb** (13 predvolieb miestností, mix wet/dry), **Delay/Echo** (10 predvolieb s časom oneskorenia, feedbackom, low-pass a mixom), **Distortion** (22 charakterových predvolieb s pre-gain a mixom), **Compressor** (plnohodnotný dynamický procesor s thresholdom, ratiom, attackom, releasom, expansiou a makeup gainom, plus 10 predvolieb) a **Crossfeed** (crossfeed pre slúchadlá Bauer bs2b s ovládaním úrovne a cutoffu a 6 predvoľbami). Každý efekt sa dodáva s kurátorovanými predvoľbami a vaše vlastné nastavenia sa pamätajú medzi reláciami.
 {{% /ls-details %}}
 
 {{% ls-details title="Čo je crossfeed a prečo by som ho použil?" closed="true" %}}

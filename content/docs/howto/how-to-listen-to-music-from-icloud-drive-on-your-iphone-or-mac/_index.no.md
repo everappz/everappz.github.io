@@ -85,7 +85,7 @@ Nå som du har den nødvendige appen installert, følg disse trinnene for å set
 **For iOS:**
 
 1. Åpne appen og naviger til fanen "Tilkoblinger".
-2. Trykk på "Koble til en skytjeneste."
+2. Trykk på "Koble til skylagring."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="koble til en skytjeneste" width="400" >}}
 
@@ -101,7 +101,7 @@ Nå som du har den nødvendige appen installert, følg disse trinnene for å set
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="velg filer i iCloud Drive-mappe" width="400"  >}}
 
-6. Når du har valgt mappen, vil den vises i "Skytjenester"-delen.
+6. Når du har valgt mappen, vil den vises i "Skylagring"-delen.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="tilkoblet iCloud Drive-mappe i tilkoblingsskjermen" width="400"  >}}
 
@@ -116,7 +116,7 @@ Nå som du har den nødvendige appen installert, følg disse trinnene for å set
 **For MacOS:**
 
 1. Start appen og klikk på "Alle Tilkoblinger" i venstre sidefelt.
-2. Velg "Koble til en skytjeneste" for å begynne å legge til en skytjeneste.
+2. Velg "Koble til skylagring" for å begynne å legge til en skytjeneste.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="alle tilkoblinger-menyelement på Mac-skjerm" width="600"  >}}
 
@@ -136,7 +136,7 @@ Nå som du har den nødvendige appen installert, følg disse trinnene for å set
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="velg filer i iCloud Drive-mappe" width="600"  >}}
 
-7. Den valgte mappen vil nå vises i "Alle Tilkoblinger"-skjermen under "Skytjenester"-delen.
+7. Den valgte mappen vil nå vises i "Alle Tilkoblinger"-skjermen under "Skylagring"-delen.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="alle tilkoblinger-skjerm med tilkoblet iCloud Drive-mappe" width="600"  >}}
 
@@ -144,7 +144,7 @@ Nå som du har den nødvendige appen installert, følg disse trinnene for å set
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_fd3f7b232d6042808cc01293e49fb104~mv2.webp" alt="innhold i iCloud Drive-mappe" width="600"  >}}
 
-9. Trykk på "Lydspiller" i venstre sidefelt for å åpne fullskjerm lydspiller.
+9. Trykk på "Lydavspiller" i venstre sidefelt for å åpne fullskjerm lydspiller.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_0e45427ecccd4ba79b290f78bbdc3fd6~mv2.webp" alt="fullskjerm lydspiller på Mac" width="600"  >}}
 
@@ -152,11 +152,11 @@ Ved å følge disse trinnene vil du kunne nyte musikken din direkte fra iCloud D
 
 ## Legg til sanger fra iCloud Drive i musikkbiblioteket
 
-Du kan også legge til sanger fra iCloud Drive i "Musikkbiblioteket", og alle spor vil bli gruppert etter Artist, Album, Sjanger og Komponist etter at applikasjonen er ferdig med å lese spormetadata.
+Du kan også legge til sanger fra iCloud Drive i "Bibliotek", og alle spor vil bli gruppert etter Artist, Album, Sjanger og Komponist etter at applikasjonen er ferdig med å lese spormetadata.
 
-1. For å legge til musikk i "Musikkbiblioteket", velg menyelementet "Alt musikkbibliotek" i venstre sidefelt.
-2. Trykk på tre prikker øverst til høyre på "Musikkbibliotek"-skjermen.
-3. Velg menyelementet "+ Legg til musikk" for å åpne filvelgeren.
+1. For å legge til musikk i "Bibliotek", velg menyelementet "Hele biblioteket" i venstre sidefelt.
+2. Trykk på tre prikker øverst til høyre på "Bibliotek"-skjermen.
+3. Velg menyelementet "+ Legg til filer" for å åpne filvelgeren.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="legg til musikk i biblioteket" caption="Legg til musikk i biblioteket" width="600" >}}
 
@@ -187,15 +187,15 @@ Du kan også legge til iCloud-filer i en spilleliste og endre sangrekkefølgen.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="spilleliste med tillagte iCloud Drive-sanger" caption="Spilleliste med tillagte iCloud Drive-sanger" width="600" >}}
 
-Hvis du har aktivert "Lagre lydspillertilstand"-alternativet i applikasjonens Innstillinger - vil avspillingsposisjonen bli lagret for alle dine mapper/album/spillelister mellom appoppstarter. For å gjenopprette avspillingsposisjonen, åpne en spilleliste og trykk på "Fortsett avspilling"-knappen.
+Hvis du har aktivert "Lagre avspillingskø"-alternativet i applikasjonens Innstillinger - vil avspillingsposisjonen bli lagret for alle dine mapper/album/spillelister mellom appoppstarter. For å gjenopprette avspillingsposisjonen, åpne en spilleliste og trykk på "Fortsett avspillingen"-knappen.
 
-"Spill alle" - start en ny lydspillerkø og sanger vil bli spilt én etter én fra den første sangen (hvis tilfeldig rekkefølge er deaktivert).
+"Spill av alt" - start en ny lydspillerkø og sanger vil bli spilt én etter én fra den første sangen (hvis tilfeldig rekkefølge er deaktivert).
 
 "Tilfeldig alle" - start en ny lydspillerkø og bland alle sanger fra denne spillelisten før avspilling starter.
 
 ## Løse strømmingsproblemer
 
-Noen ganger kan du oppleve problemer når du strømmer musikk fra iCloud-mappen din. I dette tilfellet anbefaler vi å aktivere lydspillerbufferen. Denne funksjonen vil forhåndslaste ned neste sang mens den nåværende spilles, noe som sikrer jevne overganger uten avbrudd. For å aktivere lydspillerbufferen, gå til Innstillinger -> Lydspiller -> Lydspillerbuffer -> Aktiver. Du kan også angi bufferstørrelsen slik at gamle spor slettes og bufferen holdes innenfor grensen på enheten din.
+Noen ganger kan du oppleve problemer når du strømmer musikk fra iCloud-mappen din. I dette tilfellet anbefaler vi å aktivere lydspillerbufferen. Denne funksjonen vil forhåndslaste ned neste sang mens den nåværende spilles, noe som sikrer jevne overganger uten avbrudd. For å aktivere lydspillerbufferen, gå til Innstillinger -> Lydavspiller -> Avspillingsbuffer og slå på Avspillingsbuffer. Du kan også angi bufferstørrelsen slik at gamle spor slettes og bufferen holdes innenfor grensen på enheten din.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="aktiver lydspillerbuffer i innstillinger" caption="Aktiver lydspillerbuffer i innstillinger" width="600" >}}
 

@@ -40,7 +40,7 @@ Flacbox är gratis att ladda ner och körs på iPhone, iPad och Mac.
 
 Välj det sätt som är enklast för dig:
 
-- **Wi-Fi Drive** — öppna Anslutningar, sedan Dator, sedan Anslut via Wi-Fi, och dra in filer från vilken skrivbordsläsare som helst. Se [Wi-Fi Drive-guiden](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+- **Wi-Fi Drive** — öppna Anslutningar, sedan Dator, sedan Anslut med Wi-Fi, och dra in filer från vilken skrivbordsläsare som helst. Se [Wi-Fi Drive-guiden](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 - **Molnlagring** — anslut iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive och 20 till, och strömma sedan direkt från molnet.
 - **NAS eller dator** — anslut via SMB, WebDAV, DLNA, FTP, SFTP eller NFS (Synology, QNAP, WD My Cloud, Time Capsule eller vilken Samba-delning som helst). Hela listan finns i [Anslutningar-guiden](/docs/guide/flacbox/flacbox-guide-connections).
 - **USB-minne** — anslut en SanDisk iXpand eller vilken extern läsare som helst och spela [direkt från enheten](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), utan att importera.
@@ -71,11 +71,11 @@ Det är mer än 120 format totalt, vilket täcker i stort sett allt i en modern 
 
 ## Tre ljudmotorer, inklusive BASS-motorn
 
-Du kan välja uppspelningsmotor i Inställningar, sedan Ljudspelare, sedan Ljudcodec:
+Du kan välja uppspelningsmotor i Inställningar, sedan Ljudspelare, sedan Allmänt, sedan Uppspelningsmotor:
 
-- **System Codec + FFmpeg** — maximal kompatibilitet och stabilitet.
-- **FFmpeg** — tvingar FFmpeg-vägen, vilket låser upp tonhöjdskorrigering och en anpassad utgångssamplingsfrekvens.
-- **BASS™-motorn** — den professionella uppspelningskärnan som lades till i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser upp realtidsljudeffekterna, DSP-processorn, musikvisualiseraren, tracker- och MOD-uppspelning och högkvalitativ omsampling. Den lägger också till oberoende tonhöjdskontroll (±60 semitoner) och tempokontroll (0.1× till 4×).
+- **Standard** — maximal kompatibilitet och stabilitet.
+- **Universell** — tvingar FFmpeg-vägen, vilket låser upp tonhöjdskorrigering och en anpassad utgångssamplingsfrekvens.
+- **Ljudeffekter** — BASS™, den professionella uppspelningskärnan som lades till i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser upp realtidsljudeffekterna, DSP-processorn, musikvisualiseraren, tracker- och MOD-uppspelning och högkvalitativ omsampling. Den lägger också till oberoende tonhöjdskontroll (±60 semitoner) och tempokontroll (0.1× till 4×).
 
 ## 10-bands equalizer, basförstärkning och förförstärkare
 

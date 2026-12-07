@@ -186,7 +186,7 @@ Nếu video có nhiều track âm thanh, ví dụ nhiều ngôn ngữ hoặc tra
 - **Chất lượng cao**: MP3 320 hoặc 192 kbps, AAC 256 kbps, Opus 160 kbps hoặc Ogg Vorbis 192 kbps. Âm thanh tuyệt vời với kích thước nhỏ hơn nhiều so với định dạng không mất dữ liệu.
 - **Tệp nhỏ hơn**: MP3 128 kbps, AAC 128 kbps hoặc Opus 96 kbps, để tiết kiệm dung lượng lưu trữ.
 
-Trong cài đặt âm thanh tùy chỉnh, bạn cũng có thể chọn MP2, chọn **bitrate cố định hoặc thay đổi**, chuyển sang **mono hoặc stereo**, thay đổi **tần số lấy mẫu**, điều chỉnh **âm lượng** (trên 100 phần trăm để làm bản ghi nhỏ tiếng to hơn) và nhúng **ảnh bìa lấy từ khung hình giữa của video**, để bài hát đã trích xuất hiển thị hình ảnh trong mọi trình phát nhạc.
+Trong cài đặt âm thanh tùy chỉnh, bạn cũng có thể chọn MP2, chọn **bitrate cố định hoặc thay đổi**, chuyển sang **mono hoặc stereo**, thay đổi **tần số mẫu**, điều chỉnh **âm lượng** (trên 100 phần trăm để làm bản ghi nhỏ tiếng to hơn) và nhúng **ảnh bìa lấy từ khung hình giữa của video**, để bài hát đã trích xuất hiển thị hình ảnh trong mọi trình phát nhạc.
 
 ### Chuyển đổi âm thanh
 
@@ -202,7 +202,7 @@ Video trong **thư viện Ảnh** và **thư viện iTunes / Apple Music** của
 
 - **Trình phát video trong trình duyệt**: xem video lưu trên iPhone hoặc iPad bằng Safari, Chrome, Firefox hoặc Edge trên máy tính. Video ở định dạng trình duyệt không hỗ trợ được **chuyển đổi tức thời**, nên phát được trong mọi trình duyệt.
 - **Trình phát nhạc trong trình duyệt** với thông tin bài hát và ảnh bìa. Âm thanh mà trình duyệt không phát được cũng được chuyển đổi.
-- **Chọn track âm thanh và video** cùng **bộ chỉnh âm** trong trình phát trên trình duyệt.
+- **Chọn track âm thanh và video** cùng **bộ cân bằng** trong trình phát trên trình duyệt.
 - **Thư viện ảnh** để xem hình ảnh trên thiết bị của bạn.
 - **Chế độ lưới, sắp xếp và hình thu nhỏ của tệp** để tìm tệp nhanh hơn.
 - **Chọn nội dung chia sẻ**: thư mục tài liệu của ứng dụng luôn được chia sẻ, và bạn cũng có thể bật chia sẻ thư viện media.

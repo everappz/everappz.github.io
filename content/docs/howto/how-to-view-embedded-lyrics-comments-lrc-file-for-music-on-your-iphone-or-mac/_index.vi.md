@@ -10,7 +10,7 @@ keywords: ["xem lời bài hát nhúng iPhone", "Evermusic hiển thị lời b�
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic cho iPhone và Mac hiển thị lời bài hát nhúng, thẻ nhận xét và tệp .lrc bên ngoài cho bất kỳ bản nhạc nào. Mở trình phát, chạm **Thêm hành động**, sau đó chọn **Nhận xét** để xem lời bài hát trong ba chế độ: Nhận xét, Lời bài hát nhúng và Tệp LRC.
+**TL;DR:** Evermusic cho iPhone và Mac hiển thị lời bài hát nhúng, thẻ nhận xét và tệp .lrc bên ngoài cho bất kỳ bản nhạc nào. Mở trình phát, chạm **Thêm hành động**, sau đó chọn **Lời bài hát** để xem lời bài hát trong ba chế độ: Nhận xét, Lời bài hát nhúng và Tệp LRC.
 
 Khám phá cách dễ dàng xem lời bài hát nhúng cho nhạc của bạn trên iPhone hoặc Mac bằng ứng dụng **Evermusic**. Dù là văn bản, lời bài hát, nhận xét hay tệp LRC, hướng dẫn này sẽ chỉ cho bạn từng bước cách truy cập và thưởng thức lời bài hát một cách liền mạch.
 
@@ -25,10 +25,10 @@ Khám phá cách dễ dàng xem lời bài hát nhúng cho nhạc của bạn tr
 3. Chạm nút **Thêm hành động** ở góc trên bên phải.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Chọn mục menu **Nhận xét**.  
+4. Chọn mục menu **Lời bài hát**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Trên màn hình **Nhận xét bản nhạc**, vuốt để chuyển đổi giữa ba chế độ hiển thị:
+5. Trên màn hình **Lời bài hát**, vuốt để chuyển đổi giữa ba chế độ hiển thị:
    - **Nhận xét**
    - **Lời bài hát nhúng**
    - **Tệp LRC**
@@ -48,17 +48,17 @@ Khám phá cách dễ dàng xem lời bài hát nhúng cho nhạc của bạn tr
 
 ## Bật truy cập nhanh nhận xét từ trình phát âm thanh
 
-Bạn có thể chuyển đổi giữa các chế độ xem **Ảnh bìa**, **Hàng đợi** và **Nhận xét** bằng nút chuyển đổi chế độ xem trên màn hình trình phát âm thanh.
+Bạn có thể chuyển đổi giữa các chế độ xem **Ảnh bìa**, **Hàng đợi** và **Lời bài hát** bằng nút chuyển đổi chế độ xem trên màn hình trình phát âm thanh.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Đi tới **Cài đặt > Trình phát âm thanh > Cá nhân hóa**
-2. Cuộn đến **Nút trên màn hình chính**
-3. Bật mục menu **Nhận xét**
+2. Cuộn đến **Hành động trên màn hình chính**
+3. Bật mục menu **Lời bài hát**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Quay lại trình phát chính và chạm **nút hàng đợi âm thanh** nhiều lần để chuyển đổi chế độ xem và đến màn hình **Nhận xét**.
+Quay lại trình phát chính và chạm **nút hàng đợi âm thanh** nhiều lần để chuyển đổi chế độ xem và đến màn hình **Lời bài hát**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Xem lời bài hát nhúng, nhận xét hoặc tệp `.lrc` đồng bộ trong *
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Làm cách nào để xem lời bài hát nhúng trên iPhone?" closed="true" %}}
-Mở Evermusic, phát một bài hát, chạm Thêm hành động trong trình phát toàn màn hình và chọn Nhận xét. Vuốt đến tab Lời bài hát nhúng để xem lời bài hát được lưu trong thẻ của tệp âm thanh.
+Mở Evermusic, phát một bài hát, chạm Thêm hành động trong trình phát toàn màn hình và chọn Lời bài hát. Vuốt đến tab Lời bài hát nhúng để xem lời bài hát được lưu trong thẻ của tệp âm thanh.
 {{% /ls-details %}}
 
 {{% ls-details title="Tệp LRC là gì và hoạt động như thế nào?" closed="true" %}}

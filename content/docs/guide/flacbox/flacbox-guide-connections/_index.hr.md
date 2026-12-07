@@ -1,5 +1,5 @@
 ---
-title: "Povezivanja"
+title: "Veze"
 date: 2020-02-01
 description: "Naučite kako povezati cloud usluge i NAS uređaje s Flacboxom. Streamajte visokokvalitetnu glazbu s iCloud Drive, Dropbox, Google Drive, OneDrive, MEGA, Box, pCloud, Synology Drive, Yandex Disk i još mnogo toga. Koristite SMB, WebDAV, DLNA, FTP / SFTP, Wi-Fi Drive, iTunes / Finder File Sharing i USB flash diskove."
 keywords: [
@@ -19,15 +19,15 @@ readingTime: 12
 Na ovom zaslonu možete povezati svaki izvor koji sadrži vašu glazbu. Možete integrirati popularne cloud usluge poput Dropbox, Google Drive, iCloud Drive, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology Drive i još mnogo toga, kao i vaše Mac, PC ili NAS uređaje putem standardnih protokola. Bez obzira nalazi li se vaša kolekcija na streaming-prijatelskoj usluzi poput Dropboxa ili na osobnom NAS-u poput Synologyja, QNAP-a, Buffaloa, Apple Time Capsule ili WD My Cloud Home, Flacbox se povezuje sa svima njima s jednog zaslona.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Zaslon Povezivanja u Flacboxu" image="/docs/guide/flacbox/img/connections-main.webp" >}}
+  {{< ls-card title="" subtitle="Zaslon Veze u Flacboxu" image="/docs/guide/flacbox/img/connections-main.webp" >}}
 {{< /cards >}}
 
 ## Povezivanje s cloud pohranom
 
-- Otvorite karticu **Povezivanja**.
-- Odaberite **Poveži se s cloud pohranom** iz izbornika.
+- Otvorite karticu **Veze**.
+- Odaberite **Povezati pohranu u oblaku** iz izbornika.
 - Odaberite uslugu cloud pohrane s popisa.
-- Unesite svoje vjerodajnice na službenoj stranici za autorizaciju koju pruža davatelj cloud usluge, zatim tapnite **Završeno**.
+- Unesite svoje vjerodajnice na službenoj stranici za autorizaciju koju pruža davatelj cloud usluge, zatim tapnite **Gotovo**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Dodavanje cloud pohrane u Flacboxu" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Ako naiđete na probleme, provjerite internetsku vezu i svoje korisničko ime / 
 
 ## Podržane usluge cloud pohrane, medijski poslužitelji i protokoli
 
-Flacbox podržava iznimno širok raspon izvora za vašu glazbu. Sve u nastavku funkcionira s jednog zaslona **Poveži se s cloud pohranom**.
+Flacbox podržava iznimno širok raspon izvora za vašu glazbu. Sve u nastavku funkcionira s jednog zaslona **Povezati pohranu u oblaku**.
 
 **Osobna cloud pohrana:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -49,7 +49,7 @@ Flacbox podržava iznimno širok raspon izvora za vašu glazbu. Sve u nastavku f
 
 **Otkrivanje na lokalnoj mreži:** Odjeljak Dostupni uređaji automatski navodi svaku Bonjour / mDNS uslugu na vašoj Wi-Fi mreži, tako da možete tapnuti za povezivanje bez unošenja IP adrese.
 
-Svaka veza koristi **službeni SDK ili otvoreni protokol** usluge, s OAuth-temeljenom autorizacijom gdje je podržana. Možete povezati više računa iste usluge (na primjer, dva Google Drive računa, osobni Dropbox uz poslovni ili i Plex i Jellyfin poslužitelj) i pregledavati ih usporedo na zaslonu Povezivanja.
+Svaka veza koristi **službeni SDK ili otvoreni protokol** usluge, s OAuth-temeljenom autorizacijom gdje je podržana. Možete povezati više računa iste usluge (na primjer, dva Google Drive računa, osobni Dropbox uz poslovni ili i Plex i Jellyfin poslužitelj) i pregledavati ih usporedo na zaslonu Veze.
 
 ## Sigurnost i privatnost
 
@@ -69,11 +69,11 @@ Možete i prekinuti vezu s cloud računom unutar same aplikacije — kada to uč
 
 ## Prekid veze s cloud pohranom ili promjena konfiguracije
 
-- **Pristupite opcijama cloud pohrane** — pronađite povezanu uslugu na zaslonu **Povezivanja**.
+- **Pristupite opcijama cloud pohrane** — pronađite povezanu uslugu na zaslonu **Veze**.
 - **Tapnite gumb "..."** pored naziva usluge za otvaranje dodatnih opcija:
-  - **Preimenuj** — promijenite naziv cloud usluge kako se prikazuje na vašem popisu.
+  - **Preimenovati** — promijenite naziv cloud usluge kako se prikazuje na vašem popisu.
   - **Postavke** — izmijenite konfiguraciju ili podatke za autentifikaciju. Ponekad ćete možda trebati ponovo autorizirati povezanu cloud uslugu ako je autorizacijski token istekao.
-  - **Odspoji** — potpuno prekinite vezu između aplikacije i cloud usluge. To uklanja sve pjesme povezane s tom uslugom iz glazbene biblioteke aplikacije, ali ih ostavlja netaknutima na poslužitelju.
+  - **Odspojiti** — potpuno prekinite vezu između aplikacije i cloud usluge. To uklanja sve pjesme povezane s tom uslugom iz glazbene biblioteke aplikacije, ali ih ostavlja netaknutima na poslužitelju.
 
 ## Povezivanje s računalom ili NAS-om
 
@@ -81,13 +81,13 @@ Možete povezati i svoje računalo, osobni NAS ili druge mrežne uređaje korist
 
 ## Povezivanje s računalom pomoću SMB-a
 
-- Tapnite **Poveži se s cloud pohranom → SMB**.
+- Tapnite **Povezati pohranu u oblaku → SMB**.
 - Unesite IP adresu računala i naziv dijeljene mape u polje URL-a koristeći format `smb://ip-adresa-računala/naziv-dijeljene-mape`.
 - Odaberite verziju protokola: **Auto**, **SMB1** ili **SMB2**.
 - Unesite korisničko ime i lozinku (ako su potrebni).
-- Tapnite **Završeno**.
+- Tapnite **Gotovo**.
 
-Ako je veza uspješna, vidjet ćete povezanu pohranu u odjeljku **Cloud pohrana**. Potpuni vodič o tome kako povezati Mac ili PC putem SMB-a dostupan je [ovdje](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+Ako je veza uspješna, vidjet ćete povezanu pohranu u odjeljku **Pohrana u oblaku**. Potpuni vodič o tome kako povezati Mac ili PC putem SMB-a dostupan je [ovdje](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Povezivanje s NAS-om pomoću WebDAV-a
 
@@ -101,33 +101,33 @@ Također možete dijeliti glazbenu biblioteku smještenu na Windows PC-u ili oso
 
 ## Povezivanje s NAS-om ili poslužiteljem koristeći FTP, FTPS ili SFTP
 
-Flacbox podržava i klasične protokole za prijenos datoteka. Za povezivanje poslužitelja putem FTP-a ili FTPS-a, tapnite **Poveži se s cloud pohranom → FTP**, unesite URL hosta u obliku `ftp://naziv-poslužitelja` (ili `ftps://naziv-poslužitelja` za šifriranu vezu), navedite korisničko ime i lozinku, zatim tapnite **Završeno**. Za **SFTP** (SSH File Transfer Protocol), odaberite **SFTP** i navedite lozinku ili par SSH ključeva. Oboje rade s NAS uređajima, Linux hostovima i bilo kojim poslužiteljem koji ima FTP / FTPS / SSH daemon.
+Flacbox podržava i klasične protokole za prijenos datoteka. Za povezivanje poslužitelja putem FTP-a ili FTPS-a, tapnite **Povezati pohranu u oblaku → FTP**, unesite URL hosta u obliku `ftp://naziv-poslužitelja` (ili `ftps://naziv-poslužitelja` za šifriranu vezu), navedite korisničko ime i lozinku, zatim tapnite **Gotovo**. Za **SFTP** (SSH File Transfer Protocol), odaberite **SFTP** i navedite lozinku ili par SSH ključeva. Oboje rade s NAS uređajima, Linux hostovima i bilo kojim poslužiteljem koji ima FTP / FTPS / SSH daemon.
 
 ## Povezivanje NFS dijeljenja
 
-Flacbox uključuje podršku za **NFS** (Network File System) — praktično za Linux hostove, BSD poslužitelje i NAS uređaje koji preferiraju izlaganje glazbenih biblioteka putem NFS-a umjesto SMB-a. Odaberite **NFS** u izborniku **Poveži se s cloud pohranom**, unesite adresu poslužitelja i izvezenu putanju, zatim tapnite **Završeno**.
+Flacbox uključuje podršku za **NFS** (Network File System) — praktično za Linux hostove, BSD poslužitelje i NAS uređaje koji preferiraju izlaganje glazbenih biblioteka putem NFS-a umjesto SMB-a. Odaberite **NFS** u izborniku **Povezati pohranu u oblaku**, unesite adresu poslužitelja i izvezenu putanju, zatim tapnite **Gotovo**.
 
 ## Povezivanje Plex Media Servera
 
-Flacbox se može izravno povezati s Plex Media Serverom i pregledavati vašu glazbenu biblioteku po Izvođačima, Albumima, Žanrovima i Popisima pjesama. Tapnite **Poveži se s cloud pohranom → Plex**, prijavite se Plex računom, odaberite poslužitelj i biblioteka se pojavljuje uz vaše cloud usluge. Plex poslužitelji na istoj lokalnoj mreži također se automatski otkrivaju u odjeljku **Dostupni uređaji**.
+Flacbox se može izravno povezati s Plex Media Serverom i pregledavati vašu glazbenu biblioteku po Izvođačima, Albumima, Žanrovima i Popisima za reprodukciju. Tapnite **Povezati pohranu u oblaku → Plex**, prijavite se Plex računom, odaberite poslužitelj i biblioteka se pojavljuje uz vaše cloud usluge. Plex poslužitelji na istoj lokalnoj mreži također se automatski otkrivaju u odjeljku **Dostupni uređaji**.
 
 ## Povezivanje Jellyfin ili Emby poslužitelja
 
-I **Jellyfin** (open-source) i **Emby** (komercijalni) medijski poslužitelji rade nativno u Flacboxu. Tapnite **Poveži se s cloud pohranom → Jellyfin** ili **Emby**, unesite URL poslužitelja (nešto poput `http://ip-poslužitelja:8096`) i vjerodajnice, te je vaša glazbena biblioteka spremna za streaming. Kao i s Plexom, biblioteke na lokalnoj mreži automatski su navedene u **Dostupnim uređajima**.
+I **Jellyfin** (open-source) i **Emby** (komercijalni) medijski poslužitelji rade nativno u Flacboxu. Tapnite **Povezati pohranu u oblaku → Jellyfin** ili **Emby**, unesite URL poslužitelja (nešto poput `http://ip-poslužitelja:8096`) i vjerodajnice, te je vaša glazbena biblioteka spremna za streaming. Kao i s Plexom, biblioteke na lokalnoj mreži automatski su navedene u **Dostupnim uređajima**.
 
 ## Povezivanje Subsonic ili Navidrome poslužitelja
 
-Flacbox govori Subsonic API, što znači da radi sa samim **Subsonicvom**, **Navidromevom** i svakim drugim Subsonic-kompatibilnim poslužiteljem — uključujući Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tapnite **Poveži se s cloud pohranom → Subsonic**, unesite URL poslužitelja i vjerodajnice, te se biblioteka pojavljuje na zaslonu Povezivanja. Ovo je najlakši način da Flacboxu date pristup osobno hostiranoj glazbenoj kolekciji bez izlaganja temeljnog dijeljenja datoteka.
+Flacbox govori Subsonic API, što znači da radi sa samim **Subsonicvom**, **Navidromevom** i svakim drugim Subsonic-kompatibilnim poslužiteljem — uključujući Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tapnite **Povezati pohranu u oblaku → Subsonic**, unesite URL poslužitelja i vjerodajnice, te se biblioteka pojavljuje na zaslonu Veze. Ovo je najlakši način da Flacboxu date pristup osobno hostiranoj glazbenoj kolekciji bez izlaganja temeljnog dijeljenja datoteka.
 
 ## Povezivanje s S3-kompatibilnom pohranom objekata
 
-Za osobne hostere i audiofane koji koriste cloud pohranu objekata, Flacbox uključuje S3-kompatibilni konektor. Tapnite **Poveži se s cloud pohranom → S3 pohrana**, zatim unesite URL krajnje točke, regiju, ključ pristupa, tajni ključ i naziv bucketa. Ovo radi s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i bilo kojom drugom uslugom koja izlaže S3-API krajnju točku.
+Za osobne hostere i audiofane koji koriste cloud pohranu objekata, Flacbox uključuje S3-kompatibilni konektor. Tapnite **Povezati pohranu u oblaku → S3 pohrana**, zatim unesite URL krajnje točke, regiju, ključ pristupa, tajni ključ i naziv bucketa. Ovo radi s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i bilo kojom drugom uslugom koja izlaže S3-API krajnju točku.
 
 ## Dostupni uređaji
 
 Ovaj odjeljak prikazuje svaki uređaj na vašoj lokalnoj mreži na koji se možete spojiti iz Flacboxa putem Bonjour otkrivanja. Za uspostavljanje veze slijedite ove korake:
 
-- Otvorite aplikaciju i idite na odjeljak **Dostupni uređaji** u Povezivanjima.
+- Otvorite aplikaciju i idite na odjeljak **Dostupni uređaji** u Vezama.
 - Tapnite uređaj s kojim se želite spojiti.
 - Ako je potrebno, unesite podatke za prijavu kako biste dovršili vezu.
 
@@ -143,8 +143,8 @@ Wi-Fi Drive je praktična tehnologija koja omogućuje bežični prijenos datotek
 
 ### Omogućivanje Wi-Fi Drive-a
 
-- Otvorite aplikaciju i idite na karticu **Povezivanja**.
-- Odaberite **Poveži se putem Wi-Fi-ja** za pristup glavnom zaslonu Wi-Fi Drive-a.
+- Otvorite aplikaciju i idite na karticu **Veze**.
+- Odaberite **Povezati se putem Wi-Fi-a** za pristup glavnom zaslonu Wi-Fi Drive-a.
 - (Neobavezno) Postavite korisničko ime i lozinku za ugrađeni web poslužitelj radi zaštite pristupa.
 - Tapnite **Pokreni Wi-Fi Drive** za omogućivanje Wi-Fi Drive-a.
 
@@ -190,48 +190,48 @@ Nakon što ste spojili uslugu cloud pohrane, tapnite njezinu ikonu za pregled sv
 
 Gornja alatna traka, prikladna za smještaj ispod navigacijske trake, nudi nekoliko korisnih radnji za lak pristup. Možete je prikazati ili sakriti jednostavnim gestom povlačenja prema dolje.
 
-- **Pretraži** — brzo pretražite unutar trenutnog direktorija, što olakšava pronalaženje određenih datoteka ili mapa.
-- **Nastavi reprodukciju** — ako je omogućeno u postavkama aplikacije, ovo obnavlja red čekanja audio playera i posljednju medijsku poziciju za trenutnu mapu. Praktičan način za nastavak tamo gdje ste stali.
-- **Pusti sve** — skenira trenutnu mapu i njene podmape, zatim dodaje sve pronađene audio datoteke u novi red čekanja playera. Korisno kada želite pustiti svaki zapis u direktoriju.
+- **Pretražiti** — brzo pretražite unutar trenutnog direktorija, što olakšava pronalaženje određenih datoteka ili mapa.
+- **Nastaviti reprodukciju** — ako je omogućeno u postavkama aplikacije, ovo obnavlja red čekanja audio playera i posljednju medijsku poziciju za trenutnu mapu. Praktičan način za nastavak tamo gdje ste stali.
+- **Reproducirati sve** — skenira trenutnu mapu i njene podmape, zatim dodaje sve pronađene audio datoteke u novi red čekanja playera. Korisno kada želite pustiti svaki zapis u direktoriju.
 - **Reproduciraj sve nasumično** — kao Pusti sve, ali miješa datoteke prije dodavanja u red čekanja audio playera. Odlično za ponovnog otkrivanje stare mape s glazbom.
 
 ## Opcije mape
 
 Kada otvorite mapu, naći ćete praktičan skup radnji dostupnih tapnutjem na gumb **"..."** u gornjem desnom kutu.
 
-- **Odaberi** — aktivirajte način odabira datoteka. To vam omogućuje odabir jedne ili više datoteka unutar mape i izvođenje radnji nad cijelim odabirom.
+- **Odabrati** — aktivirajte način odabira datoteka. To vam omogućuje odabir jedne ili više datoteka unutar mape i izvođenje radnji nad cijelim odabirom.
 - **Nova mapa** — stvorite novu mapu unutar trenutne mape. Odlično za dobro strukturiranje biblioteke.
-- **Omogući offline način rada** — uključite offline način rada za trenutnu mapu. Offline način rada nadilazi jednostavno preuzimanje: aktivno prati mapu za promjenama. Ako dodate nove datoteke online, automatski će se pojaviti na vašem uređaju.
+- **Omogućiti izvanmrežni način rada** — uključite offline način rada za trenutnu mapu. Offline način rada nadilazi jednostavno preuzimanje: aktivno prati mapu za promjenama. Ako dodate nove datoteke online, automatski će se pojaviti na vašem uređaju.
 - **Prenesi datoteke** — prenesite datoteke s vašeg uređaja u online mapu. To ih čini dostupnima s bilo kojeg mjesta putem iste cloud usluge.
-- **Pretraži** — pretražite određene datoteke unutar trenutne mape.
-- **Sortiraj** — sortirajte datoteke po imenu, veličini, datumu izmjene ili prema metapodacima. Zadani način sortiranja odražava redoslijed sortiranja na poslužitelju, ali ga možete promijeniti prema svojim preferencijama.
+- **Pretražiti** — pretražite određene datoteke unutar trenutne mape.
+- **Sortirati** — sortirajte datoteke po imenu, veličini, datumu izmjene ili prema metapodacima. Zadani način sortiranja odražava redoslijed sortiranja na poslužitelju, ali ga možete promijeniti prema svojim preferencijama.
 - **Prikaz mreže / popisa** — prebacite se između prikaza tablice i prikaza minijatura. Prikaz tablice prikazuje kompaktan popis; prikaz minijatura prikazuje velike preglede ilustracija za brzu vizualnu identifikaciju.
 
 ## Uređivanje online datoteka
 
 Kada trebate upravljati s više datoteka u cloud pohrani, koristite **Način odabira** za pojednostavljivanje radnji:
 
-- **Aktivirajte način odabira** — tapnite gumb **"..."** u gornjem desnom kutu i odaberite **Odaberi**.
+- **Aktivirajte način odabira** — tapnite gumb **"..."** u gornjem desnom kutu i odaberite **Odabrati**.
 - **Odaberite datoteke** — pojavit će se potvrdni okviri pokraj svake datoteke i mape. Tapnite za odabir jedne ili više stavki.
-- **Izvedite radnje** — nakon odabira datoteka ili mapa, imat ćete pristup radnjama Pusti sljedeće, Pusti poslije, Dodaj u glazbenu biblioteku, Dodaj u popis pjesama, Kopiraj, Prenesi, Premjesti, Preimenuj i Izbriši.
+- **Izvedite radnje** — nakon odabira datoteka ili mapa, imat ćete pristup radnjama Pusti sljedeće, Pusti poslije, Dodati u biblioteku, Dodati na popis za reprodukciju, Kopiraj, Prenesi, Premjesti, Preimenuj i Izbriši.
 
-Ako želite tretirati povezanu cloud pohranu samo za čitanje (kako biste spriječili slučajno brisanje), omogućite Postavke → Upravitelj datoteka → Uredi online datoteke → Isključeno za skrivanje svih destruktivnih operacija iz sučelja.
+Ako želite tretirati povezanu cloud pohranu samo za čitanje (kako biste spriječili slučajno brisanje), omogućite Postavke → Upravitelj datoteka → Urediti datoteke na mreži → Isključeno za skrivanje svih destruktivnih operacija iz sučelja.
 
 ## Radnje s datotekama
 
 Tapnite ikonu **"..."** pored naslova datoteke za prikaz izbornika radnji:
 
-- **Pusti sljedeće** — umetnite datoteku na vrh reda čekanja playera, tako da se reproducira odmah nakon trenutnog zapisa.
-- **Pusti poslije** — dodajte datoteku na dno reda čekanja playera.
-- **Dodaj u glazbenu biblioteku** — uključite datoteku u glazbenu biblioteku, organiziranu po izvođaču, albumu, žanru ili skladatelju.
-- **Dodaj u popis pjesama** — dodajte datoteku u postojeći popis pjesama ili stvorite novi.
-- **Uredi audio oznake** — otvorite ugrađeni editor oznaka za izmjenu metapodataka. Za online datoteke, zapis se privremeno preuzima, uređuje, a zatim ponovo prenosi nakon potvrde.
-- **Dodaj u omiljene** — dodajte datoteku na popis omiljenih za brzi pristup.
+- **Reproducirati sljedeće** — umetnite datoteku na vrh reda čekanja playera, tako da se reproducira odmah nakon trenutnog zapisa.
+- **Reproducirati kasnije** — dodajte datoteku na dno reda čekanja playera.
+- **Dodati u biblioteku** — uključite datoteku u glazbenu biblioteku, organiziranu po izvođaču, albumu, žanru ili skladatelju.
+- **Dodati na popis za reprodukciju** — dodajte datoteku u postojeći popis pjesama ili stvorite novi.
+- **Urediti audio oznake** — otvorite ugrađeni editor oznaka za izmjenu metapodataka. Za online datoteke, zapis se privremeno preuzima, uređuje, a zatim ponovo prenosi nakon potvrde.
+- **Dodati u favorite** — dodajte datoteku na popis omiljenih za brzi pristup.
 - **Preuzmi** — preuzmite datoteku ili mapu na uređaj za offline korištenje.
-- **Preimenuj** — preimenujte datoteku izravno na udaljenom serveru.
-- **Premjesti** — premjestite datoteku u drugu mapu unutar cloud pohrane.
-- **Otvori u** — izvezite datoteku u drugu kompatibilnu aplikaciju. Datoteka se preuzima na uređaj, zatim se pojavljuje sistemski dijaloški okvir za dijeljenje.
-- **Izbriši** — trajno uklonite datoteku iz cloud pohrane. **Ova radnja se ne može poništiti.**
+- **Preimenovati** — preimenujte datoteku izravno na udaljenom serveru.
+- **Premjestiti** — premjestite datoteku u drugu mapu unutar cloud pohrane.
+- **Otvoriti u** — izvezite datoteku u drugu kompatibilnu aplikaciju. Datoteka se preuzima na uređaj, zatim se pojavljuje sistemski dijaloški okvir za dijeljenje.
+- **Izbrisati** — trajno uklonite datoteku iz cloud pohrane. **Ova radnja se ne može poništiti.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Više radnji za datoteku u povezanoj cloud pohrani u Flacboxu" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -243,22 +243,22 @@ Ako popis radnji prekoračuje dostupni prostor na zaslonu, jednostavno se pomakn
 
 Za svaku mapu u cloud pohrani, imate širok raspon dostupnih radnji tapnutjem na ikonu **"..."** pored naslova mape. Ako ne vidite sve radnje, pomaknite se prema dolje za prikaz više.
 
-- **Pusti sve** — zamijenite trenutni red čekanja playera svim stavkama iz odabrane mape.
-- **Pusti sljedeće** — dodajte cijelu mapu na vrh reda čekanja playera.
-- **Pusti poslije** — dodajte sadržaj mape na dno reda čekanja playera.
-- **Dodaj u glazbenu biblioteku** — uključite sadržaj mape u glazbenu biblioteku.
-- **Dodaj u popis pjesama** — dodajte cijelu mapu u popis pjesama. Imate mogućnost i stvaranja novog popisa pjesama; naziv se automatski dodjeljuje od naziva mape.
-- **Dodaj u omiljene** — dodajte mapu u omiljene za brzi pristup.
-- **Omogući offline način rada** — osim jednostavnog preuzimanja, kontinuirano prati mapu za novim datotekama i automatski ih preuzima čim se pojave online.
+- **Reproducirati sve** — zamijenite trenutni red čekanja playera svim stavkama iz odabrane mape.
+- **Reproducirati sljedeće** — dodajte cijelu mapu na vrh reda čekanja playera.
+- **Reproducirati kasnije** — dodajte sadržaj mape na dno reda čekanja playera.
+- **Dodati u biblioteku** — uključite sadržaj mape u glazbenu biblioteku.
+- **Dodati na popis za reprodukciju** — dodajte cijelu mapu u popis pjesama. Imate mogućnost i stvaranja novog popisa pjesama; naziv se automatski dodjeljuje od naziva mape.
+- **Dodati u favorite** — dodajte mapu u omiljene za brzi pristup.
+- **Omogućiti izvanmrežni način rada** — osim jednostavnog preuzimanja, kontinuirano prati mapu za novim datotekama i automatski ih preuzima čim se pojave online.
 - **Preuzmi** — preuzmite sav sadržaj mape na uređaj za offline pristup.
-- **Preimenuj** — preimenujte mapu izravno na udaljenom serveru.
-- **Premjesti** — premjestite mapu na drugu lokaciju unutar cloud pohrane.
-- **Arhiviraj (ZIP)** — spakirajte sadržaj mape u jednu ZIP datoteku (Premium funkcija).
-- **Izbriši** — trajno uklonite mapu i njezin sadržaj iz cloud pohrane. **Ova radnja se ne može poništiti.**
+- **Preimenovati** — preimenujte mapu izravno na udaljenom serveru.
+- **Premjestiti** — premjestite mapu na drugu lokaciju unutar cloud pohrane.
+- **Dodati u arhivu** — spakirajte sadržaj mape u jednu ZIP datoteku (Premium funkcija).
+- **Izbrisati** — trajno uklonite mapu i njezin sadržaj iz cloud pohrane. **Ova radnja se ne može poništiti.**
 
 ## Brzi pristup
 
-Odjeljak Brzi pristup nalazi se na vrhu zaslona. Daje vam brzi pristup vašim omiljenim i nedavno otvorenim datotekama iz povezanih cloud usluga. Kad god otvorite datoteku ili mapu iz clouda, dodaje se na popis Nedavno otvoreno. Za brisanje ovog popisa, otvorite Nedavne, tapnite gumb Više radnji i odaberite Izbriši popis. Također možete označiti duboko ugniježđene mape kao Omiljene za brzi pristup bez kopanja kroz strukturu direktorija.
+Odjeljak Brzi pristup nalazi se na vrhu zaslona. Daje vam brzi pristup vašim omiljenim i nedavno otvorenim datotekama iz povezanih cloud usluga. Kad god otvorite datoteku ili mapu iz clouda, dodaje se na popis Nedavno otvoreno. Za brisanje ovog popisa, otvorite Nedavno, tapnite gumb Više radnji i odaberite Izbriši popis. Također možete označiti duboko ugniježđene mape kao Favorite za brzi pristup bez kopanja kroz strukturu direktorija.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Online poveznice i brzi pristup u Flacboxu" image="/docs/guide/flacbox/img/online-links.webp" >}}

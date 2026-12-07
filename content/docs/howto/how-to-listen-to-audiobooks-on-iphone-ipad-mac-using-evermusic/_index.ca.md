@@ -44,7 +44,7 @@ Si els vostres audiolibres estan emmagatzemats en un servei al núvol com iCloud
 
 Amb Evermusic en funcionament, és hora de començar a escoltar els vostres audiolibres:
 
-1. Toqueu la pestanya "Biblioteca de música" o "Fitxers locals" dins d'Evermusic.
+1. Toqueu la pestanya "Biblioteca" o "Fitxers locals" dins d'Evermusic.
 2. Navegueu a la carpeta o ubicació on estan emmagatzemats els vostres audiolibres.
 3. Navegueu pels vostres fitxers d'audiolibres i seleccioneu el que voleu començar a escoltar.
 
@@ -58,7 +58,7 @@ Evermusic ofereix controls de reproducció intuïtius per als vostres audiolibre
 
 **Saltar endavant/enrere:** Utilitzeu els botons de salt per avançar o retrocedir dins de l'audiollibre.
 
-**Botons de salt de temps:** També podeu activar els botons de salt de temps anant a Configuració > Reproductor d'àudio > Personalització > Botons a la pantalla principal > Salt de temps. Configureu l'interval de salt de temps a Configuració > Reproductor d'àudio > Personalització > Botons de salt de temps > Interval de temps. Per activar el botó de salt de temps a la pantalla de bloqueig, aneu a Configuració > Reproductor d'àudio > Personalització > Botons a la pantalla de bloqueig > Salt de temps.
+**Botons de salt de temps:** També podeu activar els botons de salt de temps anant a Configuració > Reproductor d'àudio > Personalització > Accions a la pantalla principal > Saltar enrere en el temps / Saltar endavant en el temps. Configureu l'interval de salt de temps a Configuració > Reproductor d'àudio > Personalització > Saltar enrere en el temps / Saltar endavant en el temps > Interval de temps. Per activar el botó de salt de temps a la pantalla de bloqueig, aneu a Configuració > Reproductor d'àudio > Personalització > Controls de reproducció a la pantalla de bloqueig > Saltar enrere en el temps / Saltar endavant en el temps.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="pantalla de velocitat de reproducció" caption="Ajusteu la velocitat de reproducció a Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic us permet controlar la velocitat de reproducció, permetent-vos escolt
 
 ## Pas 6: Ajusteu els controls de reproducció
 
-Evermusic us permet personalitzar els controls de reproducció a la configuració de l'aplicació. Configuració > Reproductor d'àudio > Personalització > Botons a la pantalla principal i Configuració > Reproductor d'àudio > Personalització > Botons a la pantalla de bloqueig
+Evermusic us permet personalitzar els controls de reproducció a la configuració de l'aplicació. Configuració > Reproductor d'àudio > Personalització > Accions a la pantalla principal i Configuració > Reproductor d'àudio > Personalització > Controls de reproducció a la pantalla de bloqueig
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="pantalla de personalització del reproductor d'àudio" caption="Personalitzeu els botons de control de reproducció" width="400" >}}
 
@@ -97,22 +97,22 @@ A continuació us expliquem com crear marcadors d'àudio a Evermusic:
 
 ## Pas 8: Continuar la reproducció
 
-Evermusic també ofereix una pràctica funció de "Continuar la reproducció", que desa el vostre progrés d'escolta entre les execucions de l'aplicació. Aquesta funció us permet reprendre fàcilment des d'on ho vau deixar amb un sol toc. Abans d'utilitzar aquesta funció, assegureu-vos que estigui activada a la configuració de l'aplicació.
+Evermusic també ofereix una pràctica funció de "Continuar reproducció", que desa el vostre progrés d'escolta entre les execucions de l'aplicació. Aquesta funció us permet reprendre fàcilment des d'on ho vau deixar amb un sol toc. Abans d'utilitzar aquesta funció, assegureu-vos que estigui activada a la configuració de l'aplicació.
 
 A continuació us expliquem com fer-ho:
 
 1. Obriu Evermusic i navegueu a la configuració anant a "Reproductor d'àudio" > "General".
-2. Cerqueu les opcions etiquetades "Desar la posició de reproducció" i "Desar l'estat del reproductor d'àudio".
+2. Cerqueu les opcions etiquetades "Desar la posició de reproducció" i "Desar la cua de reproducció".
 
 **Desar la posició de reproducció:** Aquesta opció desa el progrés de reproducció per a fitxers individuals i mostra aquest progrés a la pantalla principal.
 
-**Desar l'estat del reproductor d'àudio:** Aquesta opció desa i restaura l'estat del reproductor per a carpetes, llistes de reproducció, àlbums, artistes, gèneres i compositors.
+**Desar la cua de reproducció:** Aquesta opció desa la cua de reproducció abans de tancar l'aplicació, de manera que més tard podeu restaurar l'última cua desada tocant el botó de reproducció.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="pantalla de configuració del reproductor d'àudio" caption="Configuració per a continuar la reproducció" width="400" >}}
 
-Un cop hàgiu activat ambdues funcions, obriu qualsevol carpeta dins d'Evermusic. Notareu un botó "Continuar la reproducció" a la part superior de la pantalla, juntament amb l'última posició de reproducció desada de la cançó.
+Un cop hàgiu activat ambdues funcions, obriu qualsevol carpeta dins d'Evermusic. Notareu un botó "Continuar reproducció" a la part superior de la pantalla, juntament amb l'última posició de reproducció desada de la cançó.
 
-Per restaurar el progrés de reproducció de l'audiollibre, simplement toqueu el botó "Continuar la reproducció". Si voleu restaurar la reproducció d'un fitxer individual, toqueu aquell fitxer específic.
+Per restaurar el progrés de reproducció de l'audiollibre, simplement toqueu el botó "Continuar reproducció". Si voleu restaurar la reproducció d'un fitxer individual, toqueu aquell fitxer específic.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="pantalla de progrés de reproducció del reproductor d'àudio" caption="Continuar la reproducció des de l'última posició" width="400" >}}
 
@@ -121,7 +121,7 @@ Per restaurar el progrés de reproducció de l'audiollibre, simplement toqueu el
 Per a més comoditat i organització, considereu crear llistes de reproducció dins d'Evermusic per als vostres audiolibres. Podeu agrupar els vostres audiolibres per gènere, autor o sèrie. A continuació us expliquem com:
 
 1. Toqueu la pestanya "Llistes de reproducció" dins d'Evermusic.
-2. Seleccioneu "Crear llista de reproducció" i doneu-li un nom (p. ex., "Audiolibres de misteri").
+2. Toqueu el botó més (+), seleccioneu "Nova llista de reproducció" i doneu-li un nom (p. ex., "Audiolibres de misteri").
 3. Afegiu els fitxers d'audiolibres desitjats a la llista de reproducció.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="pantalla de detalls de la llista de reproducció" caption="Llistes de reproducció d'audiolibres per a una organització fàcil" width="400" >}}
@@ -141,7 +141,7 @@ Aquesta guia completa us ha guiat expertament a través dels passos per integrar
 
 Amb Evermusic, podeu confiar que la vostra experiència amb audiolibres no només és còmoda sinó també altament adaptable a les vostres preferències. Tant si voleu marcar passatges memorables, personalitzar els controls de reproducció o reprendre fàcilment des d'on ho vau deixar, Evermusic us dóna suport.
 
-A més, la funció "Continuar la reproducció" assegura que mai perdeu el vostre lloc a la història, fins i tot durant els moments més ocupats. Un simple toc, i torneu al cor de la narrativa.
+A més, la funció "Continuar reproducció" assegura que mai perdeu el vostre lloc a la història, fins i tot durant els moments més ocupats. Un simple toc, i torneu al cor de la narrativa.
 
 No passeu per alt la comoditat afegida de crear llistes de reproducció d'audiolibres personalitzades, que us permeten categoritzar els vostres preferits per gènere, autor o sèrie. I quan esteu fora de línia, el suport robust d'Evermusic garanteix que els vostres audiolibres sempre estiguin al vostre abast.
 
@@ -164,7 +164,7 @@ Sí. Evermusic desa els marcadors d'àudio a les metadades del fitxer, de manera
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic recorda on vaig deixar d'escoltar?" closed="true" %}}
-Sí. Activeu "Desar la posició de reproducció" i "Desar l'estat del reproductor d'àudio" a Configuració > Reproductor d'àudio > General. L'aplicació desa i restaura la vostra posició exacta entre sessions.
+Sí. Activeu "Desar la posició de reproducció" i "Desar la cua de reproducció" a Configuració > Reproductor d'àudio > General. L'aplicació desa i restaura la vostra posició exacta entre sessions.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc ajustar la velocitat de reproducció dels audiolibres?" closed="true" %}}

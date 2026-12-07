@@ -134,7 +134,7 @@ M3U प्लेलिस्ट जनरेटर वेबसाइट पर 
 
 ### 2. प्लेलिस्ट इम्पोर्ट करें
 
-**Add Playlist** पर टैप करें, फिर **Import Playlist** चुनें।
+**प्लस (+)** बटन पर टैप करें, फिर **प्लेलिस्ट आयात करें** चुनें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="डाउनलोड किए गए M3U को जोड़ने के लिए Import Playlist पर टैप करें" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}

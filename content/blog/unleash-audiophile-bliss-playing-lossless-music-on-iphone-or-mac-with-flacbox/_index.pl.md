@@ -42,7 +42,7 @@ Po pobraniu z [App Store](https://apps.apple.com/us/app/flacbox-flac-player-musi
 
 - **iTunes File Sharing** — przeciągnij pliki z Finder na Mac
 - **Wi-Fi Drive** — prześlij z dowolnej przeglądarki w tej samej sieci
-- **Chmura** — połącz Google Drive, Dropbox, iCloud, WebDAV i więcej
+- **Pamięć w chmurze** — połącz Google Drive, Dropbox, iCloud, WebDAV i więcej
 - **Dyski zewnętrzne** — podłącz przez adapter Lightning lub USB-C
 
 Flacbox automatycznie skanuje metadane i organizuje bibliotekę według albumów, artystów i gatunków. Zapisuje utwory lokalnie do odtwarzania offline, więc biblioteka bezstratna działa bez połączenia z internetem.

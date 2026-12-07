@@ -127,7 +127,7 @@ Nyní se vraťte do aplikace Spotify. Klepněte na **Vaše knihovna > Lokální 
 Nyní, když jsou vaše soubory zkopírovány do lokální složky Spotify, možná budete chtít vyčistit jejich metadata a přidat správné obaly alb. K tomu použijte aplikaci **Evertag** — dostupnou na iPhone, iPad a Mac.
 
 S Evertag můžete spravovat audio metadata pro:
-- **Lokální soubory** (uložené na vašem zařízení)
+- **Místní soubory** (uložené na vašem zařízení)
 - **Cloudové soubory** (uložené na Google Drive, Dropbox atd.)
 
 ### Připojte lokální složku
@@ -136,14 +136,14 @@ Metadata můžete upravovat přímo ze složek bez importu souborů.
 
 #### iOS
 
-- Přejděte na **Lokální soubory > Soubory na tomto zařízení**
+- Přejděte na **Místní soubory > Soubory v tomto zařízení**
 - Klepněte na **Připojit složku**
 - Ve výběru souborů zvolte **složku Spotify** a klepněte na **Otevřít**
 - Po přidání klepněte na složku pro zobrazení jejího obsahu
 
 #### macOS / iPadOS
 
-- Přejděte na **Soubory na tomto zařízení** v postranním panelu
+- Přejděte na **Soubory v tomto zařízení** v postranním panelu
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Zobrazení všech složek zařízení v Evertag" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
@@ -184,9 +184,9 @@ Evertag podporuje dva režimy úprav:
   - Přejeďte doleva nebo doprava v karuselu obalů
   - Upravte základní tagy jako Název, Interpret, Album, Žánr, Rok atd.
 
-- **Dávkový režim**
+- **Režim dávkového zpracování**
   - Vyberte a upravte více souborů najednou
-  - Klepněte na **Upravit několik souborů současně** ve spodní části obrazovky
+  - Klepněte na **Upravit soubory současně** ve spodní části obrazovky
 
 ## Režim jednoho souboru: rozšířené tagy
 
@@ -282,7 +282,7 @@ Vynutě zavřete aplikaci Spotify a znovu ji otevřete. Spotify ukládá metadat
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu upravovat tagy pro více souborů najednou?" closed="true" %}}
-Ano. Evertag podporuje dávkové úpravy. Vyberte více souborů a klepněte na «Upravit několik souborů současně» pro aktualizaci tagů a obalů pro všechny vybrané skladby najednou.
+Ano. Evertag podporuje dávkové úpravy. Vyberte více souborů a klepněte na «Upravit soubory současně» pro aktualizaci tagů a obalů pro všechny vybrané skladby najednou.
 {{% /ls-details %}}
 
 {{% ls-details title="Musím kopírovat soubory do složky Spotify?" closed="true" %}}

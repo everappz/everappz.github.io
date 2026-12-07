@@ -26,7 +26,7 @@ tags: [
 
 <div class="hx:mb-6 hx:text-center">
 {{< ls-hero-paragraph >}}
-Ontdek het volledige aanbod van Everappz-applicaties, ontworpen om uw media-ervaring te verbeteren.  
+Ontdek het volledige aanbod van Everappz-applicaties, ontworpen om je media-ervaring te verbeteren.  
 Elk product biedt krachtige functies en naadloze integratie met iOS en macOS.  
 {{< /ls-hero-paragraph >}}
 </div>

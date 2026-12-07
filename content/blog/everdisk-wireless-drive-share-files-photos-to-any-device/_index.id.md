@@ -37,13 +37,13 @@ Inti dari Everdisk adalah ia menjalankan **empat server sekaligus**, sehingga se
 - **WebDAV** membuat perangkat Anda muncul sebagai drive jaringan biasa di Mac Finder, Windows, atau Linux, sehingga Anda dapat menyeret file dua arah.
 - **FTP** bekerja dengan aplikasi file dan pengguna mahir yang menyukai klien klasik.
 
-Ketuk **Start** sekali dan keempatnya aktif. Sebuah smart TV, MacBook, ponsel Android teman di browser, dan aplikasi file semuanya dapat terhubung ke perangkat yang sama pada waktu yang bersamaan.
+Ketuk **Mulai** sekali dan keempatnya aktif. Sebuah smart TV, MacBook, ponsel Android teman di browser, dan aplikasi file semuanya dapat terhubung ke perangkat yang sama pada waktu yang bersamaan.
 
 ## Tonton di TV Anda
 
 Streaming foto, video, dan musik langsung ke **smart TV dan pemutar media melalui DLNA**. Pustaka Anda muncul di TV dengan sendirinya, dengan **thumbnail pratinjau**, sehingga Anda dapat menikmatinya di layar besar tanpa kabel dan tanpa aplikasi tambahan.
 
-Letakkan perangkat Anda dan TV Anda di jaringan Wi-Fi yang sama, ketuk Start, dan ponsel Anda muncul di daftar server media TV. Buka dan foto serta video Anda langsung ada di layar besar. Cara tanpa kabel untuk menampilkan album liburan atau memutar film di ruang tamu.
+Letakkan perangkat Anda dan TV Anda di jaringan Wi-Fi yang sama, ketuk Mulai, dan ponsel Anda muncul di daftar server media TV. Buka dan foto serta video Anda langsung ada di layar besar. Cara tanpa kabel untuk menampilkan album liburan atau memutar film di ruang tamu.
 
 ## Buka di browser web apa pun
 
@@ -146,7 +146,7 @@ Tidak. Itulah intinya. Perangkat lain terhubung menggunakan alat yang sudah dimi
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara streaming foto dan video ke TV saya?" closed="true" %}}
-Letakkan TV atau pemutar media Anda dan perangkat Anda di jaringan Wi-Fi yang sama, lalu ketuk Start di Everdisk dengan foto, video, atau musik Anda dibagikan. Perangkat Anda muncul dengan sendirinya di daftar server media TV, dengan thumbnail pratinjau. Buka di TV dan nikmati pustaka Anda di layar besar. Tanpa kabel dan tanpa aplikasi tambahan.
+Letakkan TV atau pemutar media Anda dan perangkat Anda di jaringan Wi-Fi yang sama, lalu ketuk Mulai di Everdisk dengan foto, video, atau musik Anda dibagikan. Perangkat Anda muncul dengan sendirinya di daftar server media TV, dengan thumbnail pratinjau. Buka di TV dan nikmati pustaka Anda di layar besar. Tanpa kabel dan tanpa aplikasi tambahan.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menghubungkan Everdisk dari Mac atau PC saya?" closed="true" %}}

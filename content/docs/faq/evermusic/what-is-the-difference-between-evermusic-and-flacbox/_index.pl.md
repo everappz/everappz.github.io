@@ -22,18 +22,18 @@ Evermusic i Flacbox to dwa zaawansowane odtwarzacze muzyki od Everappz na iPhone
 | **Obsługiwane formaty** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR i inne | Wszystko, co odtwarza Evermusic, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) i wszystkie formaty dekodowalne przez FFmpeg (ponad 50) |
 | **Muzyka tracker / MOD** | Nie | Tak: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Prawdziwe odtwarzanie bez przerw** | Tak | Nie |
-| **Odtwarzanie z crossfade** | Tak, regulowane od 1 do 30 sekund | Nie |
+| **Odtwarzanie z przenikaniem** | Tak, regulowane od 1 do 30 sekund | Nie |
 | **Dźwięk przestrzenny** | Tak | Nie |
 | **Wysokość i tempo** | Algorytmy time-pitch (czasowe, spektralne, varispeed) | Niezależna wysokość i tempo dzięki silnikowi BASS |
-| **Efekty audio w czasie rzeczywistym** | Pogłos, Delay, Distortion, Kompresor, Crossfeed, Normalizacja głośności | Pogłos (Freeverb), Echo wielopunktowe, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Kompresor, Rotacja stereo, Crossfeed, Normalizacja głośności |
+| **Efekty audio w czasie rzeczywistym** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalizacja głośności | Reverb (Freeverb), Echo wielopunktowe, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Rotacja stereo, Crossfeed, Normalizacja głośności |
 | **Łańcuch DSP** | Brak | 14 filtrów z możliwością zmiany kolejności: Gain, Dolnoprzepustowy, Górnoprzepustowy, Pasmowoprzepustowy, Notch, Peaking, Low-shelf, High-shelf, Nasycenie soft-clip, Bit crusher, Tremolo, Delay, Modulator kołowy (ring), Szerokość stereo |
 | **Wizualizacja muzyki** | Tak | Tak |
 | **Normalizacja głośności (EBU R128)** | Tak | Tak |
 | **10-pasmowy korektor + import/eksport presetów** | Tak | Tak |
 | **Wyjściowa częstotliwość próbkowania, kanały, tryb mieszany** | Tak | Tak, plus ustawienie preferowanego czasu trwania bufora IO |
 | **Kontrola prędkości odtwarzania** | Tak | Tak |
-| **Magazyn w chmurze** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne |
-| **Serwery multimediów** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
+| **Pamięć w chmurze** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne |
+| **Serwery multimedialne** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
 | **Komputer i NAS** | SMB, WebDAV, DLNA, FTP, SFTP, NFS; natywnie QNAP, Synology Drive, Nextcloud, WD My Cloud Home | SMB, WebDAV, DLNA, FTP, SFTP, NFS; natywnie QNAP, Synology Drive, Nextcloud, WD My Cloud Home |
 | **USB, lokalnie i Wi-Fi** | Karty SD i pendrive'y USB (SanDisk iXpand), udostępnianie plików iTunes, transfer Wi-Fi | Karty SD i pendrive'y USB (SanDisk iXpand), udostępnianie plików iTunes, transfer Wi-Fi |
 | **Import biblioteki Apple Music / iTunes** | Tak | Nie |
@@ -67,9 +67,9 @@ Evermusic i Flacbox to dwa zaawansowane odtwarzacze muzyki od Everappz na iPhone
 
 Obie aplikacje przetwarzają efekty w czasie rzeczywistym dla wszystkiego, co odtwarzasz, w tym dla strumieni chmurowych i radia internetowego, bez ponownego kodowania.
 
-**Evermusic** oferuje 6 efektów zbudowanych na Core Audio: Pogłos, Delay, Distortion, Kompresor, Crossfeed oraz Normalizacja głośności.
+**Evermusic** oferuje 6 efektów zbudowanych na Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed oraz Normalizacja głośności.
 
-**Flacbox** oferuje 11 efektów, z których większość działa na jego silniku BASS™ z głęboką kontrolą parametrów każdego efektu: Pogłos (Freeverb), Echo wielopunktowe, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Kompresor, Rotacja stereo, Crossfeed oraz Normalizacja głośności. Jeśli lubisz rzeźbić swój dźwięk, Flacbox ma większy i bardziej rozbudowany zestaw efektów.
+**Flacbox** oferuje 11 efektów, z których większość działa na jego silniku BASS™ z głęboką kontrolą parametrów każdego efektu: Reverb (Freeverb), Echo wielopunktowe, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Rotacja stereo, Crossfeed oraz Normalizacja głośności. Jeśli lubisz rzeźbić swój dźwięk, Flacbox ma większy i bardziej rozbudowany zestaw efektów.
 
 ## Łańcuch DSP
 
@@ -99,8 +99,8 @@ Obie aplikacje pozwalają wybrać niestandardową wyjściową częstotliwość p
 
 Ponieważ Evermusic i Flacbox dzielą tę samą warstwę połączeń, poniższe działają identycznie w obu:
 
-- **Magazyn w chmurze:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne.
-- **Serwery multimediów:** Plex, Subsonic, Navidrome, Jellyfin i Emby.
+- **Pamięć w chmurze:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud i inne.
+- **Serwery multimedialne:** Plex, Subsonic, Navidrome, Jellyfin i Emby.
 - **Komputer i NAS:** SMB, WebDAV, DLNA, FTP, SFTP i NFS, z natywną obsługą QNAP, Synology Drive, Nextcloud i WD My Cloud Home.
 - **USB, lokalnie i Wi-Fi:** karty SD i pendrive'y USB poprzez czytniki takie jak SanDisk iXpand, udostępnianie plików iTunes oraz bezprzewodowy transfer Wi-Fi.
 - **Casting i samochody:** Apple CarPlay, AirPlay i Google Chromecast.
@@ -150,7 +150,7 @@ Flacbox. Obie aplikacje odtwarzają FLAC, ale Flacbox jest specjalistą od forma
 {{% /ls-details %}}
 
 {{% ls-details title="Która aplikacja ma więcej efektów audio i łańcuch DSP?" closed="true" %}}
-Flacbox. Evermusic ma 6 efektów (Pogłos, Delay, Distortion, Kompresor, Crossfeed oraz Normalizacja głośności). Flacbox ma 11 efektów (dodając Chorus, Flanger, Phaser, Auto-Wah, Rotację stereo oraz Echo wielopunktowe) plus samodzielnie budowany 14-filtrowy łańcuch DSP. Łańcuch DSP jest dostępny wyłącznie w Flacbox.
+Flacbox. Evermusic ma 6 efektów (Reverb, Delay, Distortion, Compressor, Crossfeed oraz Normalizacja głośności). Flacbox ma 11 efektów (dodając Chorus, Flanger, Phaser, Auto-Wah, Rotację stereo oraz Echo wielopunktowe) plus samodzielnie budowany 14-filtrowy łańcuch DSP. Łańcuch DSP jest dostępny wyłącznie w Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy obie aplikacje obsługują te same usługi chmurowe, serwery multimediów i CarPlay?" closed="true" %}}

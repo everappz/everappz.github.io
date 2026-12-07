@@ -2,12 +2,12 @@
 title: "Nastavení"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Prozkoumejte každé nastavení v Evervideo — Přehrávač médií (Picture-in-Picture, hardwarové dekódování H.264/HEVC, video ekvalizér, škálování, rotace, výřez VR), Zvuk (ekvalizér, vzorkovací frekvence, kanály, IO buffer, smíšený režim), Titulky (primární/sekundární, písmo, externí soubor, libass), Knihovna médií, Správce souborů, Wi-Fi Drive, Widgety, Personalizace, Jazyk, Přístupový kód, Záloha a obnovení — pro iPhone, iPad a Mac."
+description: "Prozkoumejte každé nastavení v Evervideo — Multimediální přehrávač (video ekvalizér, škálování, rotace, režim zobrazení, snímky za sekundu), Zvuk (ekvalizér, vzorkovací frekvence, kanály, IO buffer, smíšený režim), Titulky (titulková stopa, soubor titulků, velikost písma, libass), Knihovna, Správce souborů, Wi-Fi Drive, Widgety, Personalizace, Jazyk, Přístupový kód, Záloha a obnovení — pro iPhone, iPad a Mac."
 keywords: [
   "nastavení Evervideo", "konfigurace přehrávače videí", "upgrade Premium Evervideo",
   "nastavení Picture-in-Picture", "nastavení video ekvalizéru",
   "režim škálování videa", "rotace videa", "hardwarový dekodér iPhone",
-  "nastavení titulků", "sekundární titulky iOS", "nastavení libass",
+  "nastavení titulků", "nastavení libass",
   "externí soubor titulků", "písmo titulků",
   "nastavení zvukového ekvalizéru", "výstupní vzorkovací frekvence zvuku",
   "výstupní kanály zvuku", "trvání IO bufferu", "smíšený režim zvuku",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Obrazovka Nastavení je řídicím centrem Evervideo. Odtud lze upgradovat na Premium, konfigurovat video a zvukové stroje (systémové kodeky nebo FFmpeg), spravovat Picture-in-Picture, nastavit titulky (primární, sekundární, libass, externí soubory, písma), organizovat knihovnu médií, nastavit správce souborů, aktivovat widgety plochy, zálohovat data a přistupovat k nápovědě a právním informacím. Sekce jsou seskupeny pod záhlavími: Nákupy a aktualizace, Předvolby aplikace, Nápověda, Právní a soukromí.
+Obrazovka Nastavení je řídicím centrem Evervideo. Odtud lze upgradovat na Premium, konfigurovat video a zvukové stroje (systémové kodeky nebo FFmpeg), nastavit titulky (titulková stopa, soubor titulků, velikost písma, libass), organizovat knihovnu médií, nastavit správce souborů, aktivovat widgety plochy, zálohovat data a přistupovat k nápovědě a právním informacím. Sekce jsou seskupeny pod záhlavími: Nákupy a aktualizace, Předvolby aplikace, Nápověda, Zpětná vazba a další, Právní a soukromí.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Hlavní obrazovka Nastavení Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ Pro obnovení nákupu na novém zařízení použijte nabídku **Nákupy → Obn
   {{< ls-card title="" subtitle="Nabídka nákupů v nastavení Evervideo" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Vyzkoušejte Premium zdarma
-
-Pomocí této nabídky lze na omezenou dobu upgradovat na verzi Premium zdarma. Stačí se podívat na reklamu nebo říct přátelům o aplikaci.
-
 ## Aktualizace softwaru
 
 Klepněte na **Aktualizace softwaru** pro zjištění, zda je k dispozici novější verze Evervideo na App Store.
@@ -66,7 +62,7 @@ Klepněte na **Aktualizace softwaru** pro zjištění, zda je k dispozici nověj
 
 Tato nabídka je dostupná po vydání nové verze. Zobrazuje souhrn změn a nových funkcí v nejnovější aktualizaci.
 
-## Přehrávač
+## Multimediální přehrávač
 
 Vše relacionované s přehráváním je zde — zvuk, video, titulky, zařízení, personalizace, mezipaměť a časovač spánku.
 
@@ -74,29 +70,25 @@ Vše relacionované s přehráváním je zde — zvuk, video, titulky, zařízen
 
 Tato nastavení pokrývají základní aspekty přehrávače.
 
-- **Režim opakování** — vyberte, jak se přehrávač chová, když video skončí:
-  - **Opakovat vše** — přehraje všechna videa ve frontě znovu.
-  - **Opakovat jedno** — opakuje pouze aktuální video.
-  - **Zastavit při konci** — pozastaví, když aktuální video skončí.
-  - **Bez opakování** — přehraje frontu jednou bez opakování.
-- **Režim náhodného přehrávání** — náhodné pořadí videí ve frontě (**Zapnuto** nebo **Vypnuto**).
+- **Opakovat** — vyberte, jak se přehrávač chová, když video skončí:
+  - **Všechny** — přehraje všechna videa ve frontě znovu.
+  - **Jedna** — opakuje pouze aktuální video.
+  - **Zastavit** — přehrávání se zastaví po dokončení fronty.
+  - **Deaktivováno** — žádná videa ve frontě se neopakují.
+- **Náhodně** — náhodné pořadí videí ve frontě (**Aktivováno** nebo **Deaktivováno**).
 - **Uložit pozici přehrávání** — ukládá a obnovuje pozici přehrávání pro videa v knihovně.
-- **Uložit stav přehrávače** — zachovává stav přehrávače před zavřením aplikace, takže lze pokračovat od místa, kde jste skončili.
+- **Uložit frontu přehrávání** — uloží frontu přehrávání před zavřením aplikace; klepnutím na tlačítko přehrávání obnovíte naposledy uloženou frontu.
 
 ### Video
 
 Nastavte, jak Evervideo dekóduje a vykresluje video.
 
-- **Hardwarové dekódování H.264** — zapněte/vypněte hardwarově akcelerované AVC dekódování. Používejte, když záleží na výkonu baterie a tepelném výkonu; vypněte pro kompatibilitu s exotickými profily.
-- **Hardwarové dekódování H.265 (HEVC)** — totéž pro HEVC. Moderní iPhones, iPady a Macy efektivně dekódují HEVC.
-- **Preferovaný formát pixelů** — vyberte formát pixelů, který přehrávač prezentuje rendereru (výchozí hodnoty jsou nastaveny pro zařízení).
-- **Preferované FPS** — nastavte cílové FPS přehrávání. Užitečné pro sladění s konkrétní obnovovací frekvencí monitoru.
-- **Režim škálování videa** — Přizpůsobit/Vyplnit/Roztáhnout/Původní. Určuje, jak obraz zaplní zobrazovací oblast.
-- **Režim zobrazení videa** (iOS/iPadOS) — jak je video prezentováno v zobrazení přehrávače.
-- **Rotace videa** — ručně otočte obraz 0°/90°/180°/270° (užitečné pro videa zaznamenaná s nesprávnou orientací).
+- **Video stopa** — vyberte video stream, pokud soubor obsahuje více než jeden.
+- **Preferované snímky za sekundu** — nastavte cílové FPS přehrávání. Užitečné pro sladění s konkrétní obnovovací frekvencí monitoru.
+- **Režim škálování videa** — Přizpůsobit obrazovce/Vyplnit obrazovku/Natáhnout na vyplnění. Určuje, jak obraz zaplní zobrazovací oblast.
+- **Režim zobrazení videa** (iOS/iPadOS) — **Standardní režim**, **Režim VR** pro 360° videa (otáčením zařízení měníte úhel pohledu) nebo **Režim VR Box** pro VR headset (rozdělená obrazovka).
+- **Režim rotace videa** — ručně otočte obraz 0°/90°/180°/270° nebo jej převraťte (užitečné pro videa zaznamenaná s nesprávnou orientací).
 - **Video ekvalizér** — upravte jas, kontrast, sytost a odstín s náhledem v reálném čase. Vlastní předvolby lze **exportovat a importovat**.
-- **Výřez VR** (iOS/iPadOS) — pro 360° sférická videa. Táhnout pro rozhlédnutí, přiblíženým gestem přiblížit.
-- **Picture-in-Picture (PiP)** (iOS/iPadOS) — povolte podporu PiP; aplikace přepne na plovoucí okno přehrávače, když přesunete aplikaci do pozadí nebo klepnete na tlačítko PiP.
 
 ### Zvuk
 
@@ -104,18 +96,18 @@ Nastavte přehrávání zvuku a výstup.
 
 - **Zvuková stopa** — vyberte zvukový stream, když video má více (komentář, dabing atd.).
 - **Zvukový ekvalizér** — 10pásmový EQ s předvolbami a předzesilovačem. Vlastní předvolby lze exportovat/importovat.
-- **Výstupní vzorkovací frekvence zvuku** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Užitečné s externími DAC.
-- **Počet výstupních kanálů zvuku** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS a další.
+- **Vzorkovací frekvence audio výstupu** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Užitečné s externími DAC.
+- **Počet kanálů audio výstupu** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS a další.
 - **Preferovaná délka výstupního IO bufferu zvuku** — typická hodnota pro přehrávání s nízkým latencí a vysokým rozlišením je kolem 5 ms (0,005 s). Nastavte pro svůj hardware.
-- **Výstupní režim zvuku** (pouze iOS) — smíšený režim umožňuje mixování zvuku Evervideo s jinými aplikacemi.
+- **Režim výstupu zvuku** (pouze iOS) — smíšený režim umožňuje mixování zvuku Evervideo s jinými aplikacemi.
 
 ### Titulky
 
 Evervideo obsahuje komplexní podporu titulků.
 
 - **Titulková stopa** — vyberte z vložených titulkových stop v souboru.
-- **Externí soubor titulků** — načtěte externí soubor `.srt`, `.vtt`, `.ass` nebo `.ssa` ze zařízení nebo jakékoli připojené cloudové služby.
-- **Písmo** — vyberte písmo pro primární titulkovou stopu.
+- **Soubor titulků** — načtěte externí soubor `.srt`, `.vtt`, `.ass` nebo `.ssa` ze zařízení nebo jakékoli připojené cloudové služby.
+- **Velikost písma titulků** — zvolte velikost písma pro zobrazení titulků.
 
 ### Zařízení (pouze iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Vyberte zařízení **AirPlay** nebo **Google Chromecast** pro video výstup.
 
 ### Personalizace
 
-- **Styl rozvržení přehrávače** — Minimální (výchozí pro Evervideo), Spodní, Starožitný, Klasický a další.
-- **Akce hlavní obrazovky** — vyberte, která tlačítka se zobrazí na hlavní obrazovce přehrávače.
-- **Ovládání zamčené obrazovky** — Přeskočit čas, Přidat záložku, Přidat do oblíbených.
-- **Časové intervaly přeskočení** — vyberte časový interval pro tlačítka přeskočení (5 s, 10 s, 15 s, 30 s atd.).
-- **Styl posouvání přebalů alb** — preferovaný styl posouvání pro přebalové umění.
-- **Další prvky** — informace o zvukovém formátu, ovladač hlasitosti.
+- **Styl obrazovky multimediálního přehrávače** — Styl zarovnání na spodní část (výchozí pro Evervideo), Styl zarovnání nahoře, Styl se středovým zarovnáním a Minimalistický styl.
+- **Akce na hlavní obrazovce** — vyberte, která tlačítka se zobrazí na hlavní obrazovce přehrávače.
+- **Ovládání přehrávání na uzamčené obrazovce** — Přeskočit čas vpřed / zpět, Přidat záložku, Přidat k oblíbeným a další.
+- **Přeskočit čas vpřed** / **Přeskočit čas zpět** — vyberte **Časový interval** pro tlačítka přeskočení (5 s, 10 s, 15 s, 30 s atd.).
 
 ### Načítání souborů
 
-Nastavte, jak se video data streamují ze sítě.
+Nastavte, jak se video data streamují ze sítě. Tato sekce se nachází v části **Obecné**.
 
 - **Typ sítě** — pouze Wi-Fi nebo Wi-Fi + Mobilní data.
-- **Čas přednačítání** — délka vyrovnávací paměti pro plynulejší přehrávání na pomalých sítích.
+- **Doba přednačítání** — délka vyrovnávací paměti pro plynulejší přehrávání na pomalých sítích.
 - **Použít přímou URL** — při podpoře použijte přímou URL pro rychlejší načítání.
 
 ### Mezipaměť přehrávání
@@ -146,15 +136,15 @@ Videa ve frontě přehrávače jsou automaticky stahována pro zajištění plyn
 
 Aktivujte časovač pro automatické zastavení přehrávání po určeném časovém období. Klepněte na ikonu konfigurace pro **přesný režim** s přesností na minuty.
 
-## Knihovna médií
+## Knihovna
 
 Spravujte automatickou synchronizaci, metadata, přebaly alb, playlisty, nedávné a oblíbené.
 
-### Čtení metadat
+### Skenování metadat
 
-Když přidáváte videa do knihovny, čtečka metadat je prohledává na pozadí a organizuje je podle alba a žánru. Rychlost skenování lze upravit, čtečku deaktivovat nebo spustit úplné opětovné skenování pomocí **Načíst metadata**. **Normalizovat kódování metadat** automaticky opravuje poškozená kódování znaků (běžné u souborů z Windows PC).
+Když přidáváte videa do knihovny, čtečka metadat je prohledává na pozadí a organizuje je podle alba a žánru. Rychlost skenování lze upravit, čtečku deaktivovat nebo spustit úplné opětovné skenování pomocí **Znovu načíst metadata**. **Normalizovat kódování metadat** automaticky opravuje poškozená kódování znaků (běžné u souborů z Windows PC).
 
-### Online synchronizace
+### Skenování cloudového úložiště
 
 Automaticky přidávejte videa z připojených cloudových služeb a mediálních serverů do knihovny. Vyberte složky k prohledání, nastavte, jak často by se aplikace měla synchronizovat, a ručně spusťte/zastavte synchronizaci. Online synchronizace běží pouze, zatímco aplikace je aktivní — pro velké knihovny použijte verzi pro desktop a přeneste synchronizovanou knihovnu pomocí **Záloha a obnovení**.
 
@@ -164,18 +154,18 @@ Když označíte cloudovou složku jako dostupnou offline, zobrazí se v **Soubo
 
 ### Personalizace
 
-- **Styl obrazovky knihovny médií** — Jednoduchá nabídka, Seskupená nabídka, Nabídka se záložkami.
-- Přepněte, zda zobrazovat velké přebaly alb na obrazovkách detailů.
+- **Styl obrazovky knihovny** — Jednoduchá nabídka nebo Záložkové menu.
+- **Zobrazit obaly alb** — přepněte, zda zobrazovat velké přebaly alb na obrazovkách detailů.
 
-### Přebaly alb
+### Obaly alb
 
 - **Typ sítě** — Wi-Fi nebo Wi-Fi + Mobilní data.
-- **Načíst přebaly alb pro online soubory** — stáhněte vložené umělecké dílo z cloudových souborů (využívá dodatečná data).
+- **Načíst obaly alb pro online soubory** — stáhněte vložené umělecké dílo z cloudových souborů (využívá dodatečná data).
 - **Hledat ve složce** — použijte obrázky JPEG/PNG ve stejné složce, když video nemá vložený přebal.
-- **Kvalita přebalu** — nastavte rozlišení, v němž jsou přebaly ukládány do mezipaměti.
+- **Kvalita** — nastavte rozlišení, v němž jsou přebaly ukládány do mezipaměti.
 - **Zobrazit ve složce** / **Smazat vše** — spravujte mezipaměť uměleckých děl.
 
-### Seznamy skladeb
+### Playlisty
 
 Povolte přidávání stejného videa do playlistu dvakrát (výchozí vypnuto).
 
@@ -185,13 +175,13 @@ Spravujte seznam nedávno přehraných videí — změňte velikost, smažte neb
 
 ### Oblíbené
 
-- **Současná úprava** — zrcadlete oblíbené mezi knihovnou médií a sekcí souborů.
+- **Současné úpravy** — zrcadlete oblíbené mezi knihovnou a sekcí souborů.
 - **Smazat seznam** — vyčistěte seznam oblíbených.
-- **Exportovat seznam skladeb** — exportujte oblíbené jako M3U/CSV/TXT.
+- **Exportovat seznam** — exportujte oblíbené jako M3U/CSV/TXT.
 
-### Smazat knihovnu médií
+### Smazat knihovnu
 
-Vymažte databázi knihovny médií. Video a zvukové soubory v úložišti zůstanou nedotčeny.
+Vymažte databázi knihovny. Video a zvukové soubory v úložišti zůstanou nedotčeny.
 
 ## Přístupový kód
 
@@ -201,18 +191,18 @@ Chraňte Evervideo **4místným číselným přístupovým kódem**. Při aktiva
 
 Řídí způsob přenosu, ukládání a náhledu souborů.
 
-- **Přenosy souborů** — předvolba sítě (pouze Wi-Fi nebo Wi-Fi + Mobilní data).
-- **Maximální počet paralelních úloh** — nastavte počet paralelních vláken stahování.
+- **Typ sítě pro přenosy souborů** — pouze Wi-Fi nebo Wi-Fi a mobilní data.
+- **Limit paralelního přenosu souborů** — nastavte počet paralelních vláken stahování.
 - **Úlohy přenosu souborů** — zobrazit aktuálně aktivní nahrávání a stahování.
 - **Přenosy na pozadí** — umožněte stahování, zatímco je aplikace na pozadí.
 - **Uložit stažené soubory do** — výchozí adresář stahování.
 - **Synchronizované offline složky** — spravujte složky offline režimu.
-- **Časový interval** — jak často se offline složky kontrolují na změny.
-- **Zobrazit úplné názvy souborů** — zobrazit přípony ve správci souborů.
+- **Interval synchronizace offline složek** — jak často se offline složky kontrolují na změny.
+- **Zobrazit všechny přípony názvů souborů** — zobrazit přípony ve správci souborů.
 - **Upravit online soubory** — deaktivujte pro přepnutí do režimu pouze pro čtení pro připojené cloudové služby.
-- **Kopírovat soubory při otevírání** — jak zacházet s importovanými soubory z jiných aplikací.
-- **Miniatury pro soubory** — spravujte generované miniatury souborů.
-- **Smazat dočasné soubory** — vyčistěte složku mezipaměti aplikace.
+- **Při otevření externích souborů v této aplikaci** — zvolte **Vždy kopírovat soubory při otevírání** nebo **Nekopírovat soubory při otevření**.
+- **Úložiště miniatur** — spravujte generované miniatury souborů.
+- **Dočasné soubory** — klepnutím na **Smazat vše** vyčistíte složku mezipaměti aplikace.
 
 ## Wi-Fi Drive
 
@@ -230,21 +220,18 @@ Přizpůsobte uživatelské rozhraní svým preferencím.
 
 - **Ikona aplikace** — alternativní ikona plochy (Premium).
 - **Barevné schéma** — Tmavý, Světlý nebo Výchozí (sleduje vzhled systému).
-- **Styl pozadí** — rozmazaný přebal alba nebo pevná barva.
-- **Vzhled položek v seznamu** — automatické přizpůsobení výšky řádku; zobrazení menších miniatur.
-- **Limit načítání obsahu** — zapnutí/vypnutí stránkování.
-- **Styl obrazovky souborů** — Jednoduchá nabídka nebo Seskupená nabídka.
-- **Styl obrazovky knihovny médií** — Jednoduchá/Seskupená/Záložková nabídka.
-- **Styl obrazovky přehrávače** — Minimální/Spodní/Starožitný/Klasický.
+- **Počet položek na stránku** — zapnutí/vypnutí stránkování.
+- **Styl obrazovky knihovny** — přesunuto do **Knihovna → Personalizace** (Jednoduchá nabídka / Záložkové menu).
+- **Styl obrazovky multimediálního přehrávače** — přesunuto do **Multimediální přehrávač → Personalizace** (Styl zarovnání na spodní část / Styl zarovnání nahoře / Styl se středovým zarovnáním / Minimalistický styl).
 - **Styl kontextové nabídky** — systémová nabídka nebo styl spodního listu.
 
 ## Okno
 
-Dostupné na Mac a Catalyst. Nastavte předvolby související s oknem, jako je výchozí velikost a chování při spuštění.
+Nastavte předvolby související s oknem: na zařízeních, která podporují více oken, otevřete **Nové okno** a (na iPhonu a iPadu) nastavte chování **Automatické zamknutí**.
 
-## Obrazovka
+## Zabránit uzamčení obrazovky
 
-Vyberte, zda by obrazovka měla zůstat aktivní, zatímco aplikaci používáte.
+V **Okno → Automatické zamknutí** (iPhone a iPad) zapněte **Zabránit uzamčení obrazovky**, aby obrazovka zůstala aktivní, zatímco aplikaci používáte.
 
 ## Přístupnost
 
@@ -280,7 +267,7 @@ Odešlete zpětnou vazbu přímo z aplikace týmu podpory s automaticky přilož
 
 Sdílejte Evervideo s přáteli a šiřte o ní povědomí.
 
-## Objevit další aplikace
+## Získat více aplikací
 
 Prozkoumejte další aplikace od Everappz.
 
@@ -291,10 +278,6 @@ Přečtěte si podmínky a ujednání před používáním aplikace.
 ## Zásady ochrany soukromí
 
 Přečtěte si zásady ochrany soukromí a pochopte naše postupy zpracování dat.
-
-## Analytika a sběr dat
-
-Zkontrolujte, které služby jsou povoleny pro analytiku a sběr dat, a deaktivujte ty, které nechcete.
 
 ## Právní upozornění
 

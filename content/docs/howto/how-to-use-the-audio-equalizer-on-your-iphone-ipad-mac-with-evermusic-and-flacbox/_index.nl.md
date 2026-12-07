@@ -1,6 +1,6 @@
 ---
-title: "Hoe de audio-equalizer te gebruiken op uw iPhone, iPad of Mac met Evermusic en Flacbox"
-description: "Pas uw muziek aan met de 10-bands audio-equalizer in Evermusic en Flacbox. Leer hoe u frequentiebanden fijn kunt afstellen, presets kunt toepassen, volume kunt versterken en configuraties kunt beheren."
+title: "Hoe de audio-equalizer te gebruiken op je iPhone, iPad of Mac met Evermusic en Flacbox"
+description: "Pas je muziek aan met de 10-bands audio-equalizer in Evermusic en Flacbox. Leer hoe je frequentiebanden fijn kunt afstellen, presets kunt toepassen, volume kunt versterken en configuraties kunt beheren."
 date: 2022-03-18
 readingTime: 2
 tags: ["muziek", "audio", "equalizer", "10-bands", "versterking", "configuratie", "voorversterker", "genre"]
@@ -12,9 +12,9 @@ keywords: ["audio-equalizer iPhone", "Evermusic EQ-presets", "Flacbox 10-bands e
 
 **Samenvatting:** Evermusic en Flacbox bevatten een professionele 10-bands audio-equalizer met presets (Rock, Hip-Hop, Bass Booster en meer), aangepaste presetcreatie en een voorversterker voor volumeversterking. Beschikbaar op iPhone, iPad en Mac.
 
-Als het gaat om audiospelers, kan het vinden van de juiste equalizer het verschil maken in uw muziekluisterervaring. Onze audio-apps, **Evermusic** en **Flacbox**, onderscheiden zich als volledig uitgeruste spelers met een professionele 10-bands equalizer en een reeks opwindende functies.
+Als het gaat om audiospelers, kan het vinden van de juiste equalizer het verschil maken in je muziekluisterervaring. Onze audio-apps, **Evermusic** en **Flacbox**, onderscheiden zich als volledig uitgeruste spelers met een professionele 10-bands equalizer en een reeks opwindende functies.
 
-In een perfecte wereld, waar muziekbestanden en koptelefoons foutloos zijn, lijkt een equalizer misschien overbodig. Ons dagelijks leven omvat echter vaak minder dan ideale luisteromgevingen — woon-werkverkeer, sporten of wandelen door drukke stadsstraten. Deze situaties, gecombineerd met de beperkingen van standaard koptelefoons, vragen om de kracht van EQ-aanpassingen. Een equalizer laat u de frequentiebalans fijn afstellen, compenseren voor imperfecte koptelefoons of luidsprekers en aanpassen aan achtergrondgeluid. Of u nu bas en treble versterkt voor een feestsfeer of geluid fijn afstelt voor een DJ-sessie, onze equalizer biedt creatieve audioverbetering om uw luisterervaring te verbeteren.
+In een perfecte wereld, waar muziekbestanden en koptelefoons foutloos zijn, lijkt een equalizer misschien overbodig. Ons dagelijks leven omvat echter vaak minder dan ideale luisteromgevingen — woon-werkverkeer, sporten of wandelen door drukke stadsstraten. Deze situaties, gecombineerd met de beperkingen van standaard koptelefoons, vragen om de kracht van EQ-aanpassingen. Een equalizer laat je de frequentiebalans fijn afstellen, compenseren voor imperfecte koptelefoons of luidsprekers en aanpassen aan achtergrondgeluid. Of je nu bas en treble versterkt voor een feestsfeer of geluid fijn afstelt voor een DJ-sessie, onze equalizer biedt creatieve audioverbetering om je luisterervaring te verbeteren.
 
 ## Hoe werkt de equalizer in Evermusic en Flacbox?
 
@@ -26,11 +26,11 @@ Onze apps beschikken over een krachtige 10-bands equalizer, die nauwkeurige cont
 
 **Presets:** Kies uit een verscheidenheid aan vooraf gedefinieerde equalizerpresets, waaronder Acoustic, Bass Booster, Hip-Hop, Rock en meer.
 
-**Maak uw eigen presets:** Voelt u zich creatief? Maak en bewaar uw aangepaste equalizerpresets om te voldoen aan uw unieke voorkeuren of audioapparatuur.
+**Maak je eigen presets:** Voel je je creatief? Maak en bewaar je aangepaste equalizerpresets om te voldoen aan je unieke voorkeuren of audioapparatuur.
 
-**Voorversterkerwinst:** Als uw track te weinig volume heeft, gebruik dan de voorversterkerschuifregelaar om de output te versterken en geniet van een luider, helderder geluid.
+**Voorversterkerwinst:** Als je track te weinig volume heeft, gebruik dan de voorversterkerschuifregelaar om de output te versterken en geniet van een luider, helderder geluid.
 
-**Audioniveau-indicatoren:** Zodra het nummer speelt, kunt u de outputniveau-indicatoren controleren en de voorversterkerwinst dienovereenkomstig aanpassen.
+**Audioniveau-indicatoren:** Zodra het nummer speelt, kun je de outputniveau-indicatoren controleren en de voorversterkerwinst dienovereenkomstig aanpassen.
 
 ## De equalizer activeren in Evermusic en Flacbox
 
@@ -39,17 +39,17 @@ Het is eenvoudig om de equalizer in onze apps te activeren en aan te passen:
 1. Open het **Audiospeler**-scherm in Evermusic of Flacbox.  
 2. Tik op het **equalizerpictogram** onderaan het scherm.  
 3. Schakel de schakelaar bovenaan in om de equalizer te activeren.  
-   (U kunt ook naar **Instellingen > Audiospeler > Audio-equalizer** gaan)
+   (Je kunt ook naar **Instellingen > Audiospeler > Audio-equalizer** gaan)
 
 4. Kies uit de reeks presetopties in het pop-upmenu.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_165ec4812bde419cb824d130c581fd3f~mv2.png" width="400" >}}
 
-5. Stem uw geluid fijn af door de frequentieschuifregelaars omhoog of omlaag te slepen om het volume in decibel aan te passen.
+5. Stem je geluid fijn af door de frequentieschuifregelaars omhoog of omlaag te slepen om het volume in decibel aan te passen.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_bb5f312caf63466aac3e0d6cfd274d38~mv2.png" width="400" >}}
 
-6. Sla uw unieke equalizerconfiguratie op voor toekomstig luisteren.
+6. Sla je unieke equalizerconfiguratie op voor toekomstig luisteren.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
@@ -62,8 +62,8 @@ Het is eenvoudig om de equalizer in onze apps te activeren en aan te passen:
 Tik in de linkerbovenhoek van het equalizerscherm op de knop **Meer acties** (drie puntjes) om geavanceerde opties te openen:
 
 - **Configuratie importeren:** Laad een opgeslagen equalizerbestand.  
-- **Configuratie exporteren:** Sla uw presets op in een bestand.  
-- **Configuratie bewerken:** Sorteer en organiseer uw opgeslagen presets.  
+- **Configuratie exporteren:** Sla je presets op in een bestand.  
+- **Configuratie bewerken:** Sorteer en organiseer je opgeslagen presets.  
 - **Alle configuraties resetten:** Herstel standaardinstellingen en verwijder alle aangepaste presets.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_342cfe573a0b428285cc42a95dfaa6c6~mv2.png" width="400" >}}
@@ -97,11 +97,11 @@ Evermusic en Flacbox bevatten 22 ingebouwde presets. De 10 bands komen overeen m
 | Treble Reducer | 0 | 0 | 0 | 0 | 0 | -1.3 | -2.5 | -3.5 | -4.3 | -5.5 |
 | Vocal Booster | -1.5 | -3.0 | -3.0 | +1.5 | +3.8 | +3.8 | +3.0 | +1.5 | 0 | -1.5 |
 
-U kunt elke preset als uitgangspunt gebruiken en individuele banden naar smaak aanpassen. Gebruik de realtime niveau-indicatoren om de output te controleren en vervorming te voorkomen.
+Je kunt elke preset als uitgangspunt gebruiken en individuele banden naar smaak aanpassen. Gebruik de realtime niveau-indicatoren om de output te controleren en vervorming te voorkomen.
 
 ## Conclusie
 
-Verbeter uw muziekervaring, pas uw audio aan voor elk scenario en geniet van het perfecte geluid met de veelzijdige equalizer in Evermusic en Flacbox.
+Verbeter je muziekervaring, pas je audio aan voor elk scenario en geniet van het perfecte geluid met de veelzijdige equalizer in Evermusic en Flacbox.
 
 ## Veelgestelde vragen
 
@@ -110,11 +110,11 @@ Ja. De 10-bands EQ in Evermusic en Flacbox werkt met MP3, FLAC, AAC, WAV, ALAC, 
 {{% /ls-details %}}
 
 {{% ls-details title="Worden de EQ-instellingen op alle nummers toegepast?" closed="true" %}}
-Ja. Zodra u de equalizer activeert en een preset selecteert, wordt deze toegepast op alle weergave totdat u deze wijzigt of uitschakelt.
+Ja. Zodra je de equalizer activeert en een preset selecteert, wordt deze toegepast op alle weergave totdat je deze wijzigt of uitschakelt.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik meer dan één aangepaste preset maken?" closed="true" %}}
-Ja. U kunt meerdere aangepaste presets maken, opslaan en ertussen schakelen. Gebruik de exportfunctie om een back-up te maken.
+Ja. Je kunt meerdere aangepaste presets maken, opslaan en ertussen schakelen. Gebruik de exportfunctie om een back-up te maken.
 {{% /ls-details %}}
 
 {{% ls-details title="Veroorzaakt de voorversterker vervorming?" closed="true" %}}
@@ -126,5 +126,5 @@ Ja. Beide apps bevatten dezelfde 10-bands equalizer met presets, aangepaste pres
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik mijn EQ-presets met iemand anders delen?" closed="true" %}}
-Ja. Gebruik de optie Configuratie exporteren om uw presets in een bestand op te slaan en deel het vervolgens. De andere persoon kan het importeren met Configuratie importeren.
+Ja. Gebruik de optie Configuratie exporteren om je presets in een bestand op te slaan en deel het vervolgens. De andere persoon kan het importeren met Configuratie importeren.
 {{% /ls-details %}}

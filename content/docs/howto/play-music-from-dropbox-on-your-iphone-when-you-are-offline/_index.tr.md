@@ -41,13 +41,13 @@ Evermusic tamamen ücretsizdir ve hem iPhone hem de iPad için mevcuttur, iOS 8.
 
 ### Dropbox'unuzu Bağlayın
 
-Evermusic yüklendikten sonra **Bağlantılar** sekmesini açın → **Bulut hizmeti bağla** seçeneğini seçin, mevcut bulut hesapları listesinden **Dropbox**'u seçin ve hesabınızı ekleyin. Yerel uygulama veya kullanıcı adı ve şifre içeren bir web formu kullanarak yetkilendirme yapabilirsiniz. Bu bağlantı güvenlidir ve Evermusic hesabınıza veya verilerinize erişmez.
+Evermusic yüklendikten sonra **Bağlantılar** sekmesini açın → **Bulut depolama hizmeti bağla** seçeneğini seçin, mevcut bulut hesapları listesinden **Dropbox**'u seçin ve hesabınızı ekleyin. Yerel uygulama veya kullanıcı adı ve şifre içeren bir web formu kullanarak yetkilendirme yapabilirsiniz. Bu bağlantı güvenlidir ve Evermusic hesabınıza veya verilerinize erişmez.
 
 ## Müziğinizin Keyfini Çıkarın
 
 ### Sınırsız Müzik Kütüphanesi
 
-Sınırsız bulut hesabı bağlayın. Evermusic bağlı depolama alanlarını ses dosyaları (MP3, WAV ve daha fazlası) için tarar ve bulunan tüm parçalar **Müzik Kütüphanesi** sekmesinde görünür. Çalmak için dokunmanız yeterli.
+Sınırsız bulut hesabı bağlayın. Evermusic bağlı depolama alanlarını ses dosyaları (MP3, WAV ve daha fazlası) için tarar ve bulunan tüm parçalar **Kütüphane** sekmesinde görünür. Çalmak için dokunmanız yeterli.
 
 ### Dinleme Deneyiminizi İyileştirin
 
@@ -57,7 +57,7 @@ Evermusic, ön ayarlar, ön amplifikatör ve bas güçlendirici içeren yerleşi
 
 ### Çevrimdışı Erişim
 
-Seçenekler menüsünden **İndirmek** seçeneğini belirleyerek favori parçalarınızı çevrimdışı oynatma için indirin. Evermusic ayrıca bir **oynatıcı önbelleği** içerir — son çalınan tüm dosyalar **Dosyalar** bölümünden çevrimdışı erişilebilir. Çevrimdışı çalma listeleri de mevcuttur; herhangi bir çalma listesi için **Çevrimdışı Kullanılabilir** seçeneğini etkinleştirmeniz yeterlidir.
+Seçenekler menüsünden **İndir** seçeneğini belirleyerek favori parçalarınızı çevrimdışı oynatma için indirin. Evermusic ayrıca bir **oynatıcı önbelleği** içerir — son çalınan tüm dosyalar **Dosyalar** bölümünden çevrimdışı erişilebilir. Çevrimdışı çalma listeleri de mevcuttur; herhangi bir çalma listesi için **Çevrimdışı Modu Etkinleştir** seçeneğini seçmeniz yeterlidir.
 
 ## Ses Dosyalarını Profesyonel Gibi Düzenleyin
 

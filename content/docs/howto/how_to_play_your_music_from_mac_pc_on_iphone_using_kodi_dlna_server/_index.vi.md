@@ -149,7 +149,7 @@ Cả hai ứng dụng đều có sẵn cho **iOS** và **macOS**, và miễn ph�
 
 ## Thêm nguồn DLNA
 
-Sau khi tải xuống ứng dụng iOS, mở phần **Tất cả Kết nối**.
+Sau khi tải xuống ứng dụng iOS, mở phần **Tất cả các kết nối**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Thanh bên chính của ứng dụng Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/18_evermusic_app_main_sidebar.webp" >}}
@@ -192,7 +192,7 @@ Bạn cũng có thể bật **theo dõi Last.fm** ở đây. Thống kê phát s
 
 Cả **Evermusic** và **Flacbox** đều cho phép bạn thêm nhạc vào thư viện và sắp xếp theo **thẻ siêu dữ liệu** như nghệ sĩ, album, thể loại và nhà soạn nhạc.
 
-Để bắt đầu, mở phần **Thư viện Nhạc**. Cuộn xuống **Công cụ và tùy chọn** và nhấn **Thêm Nhạc**.
+Để bắt đầu, mở phần **Thư viện**. Nhấn nút **Thêm hành động** ở góc trên bên phải và chọn **Thêm tệp**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Thư viện nhạc Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -210,7 +210,7 @@ Tìm **máy chủ Kodi DLNA** trong Kết nối và nhấn để xem thư mục 
 {{< ls-card title="" subtitle="Chọn máy chủ DLNA để nhập nhạc" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Chọn thư mục hoặc tệp bạn muốn thêm và nhấn **Hoàn tất**.
+Chọn thư mục hoặc tệp bạn muốn thêm và nhấn **Xong**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Chọn thư mục nhạc để thêm" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -250,7 +250,7 @@ Tiếp theo, chọn nguồn để thêm bài hát — ở đây, chúng tôi ch�
 {{< ls-card title="" subtitle="Thêm bài hát vào danh sách phát mới" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Chọn bài hát bạn muốn và nhấn **Hoàn tất** để thêm.
+Chọn bài hát bạn muốn và nhấn **Xong** để thêm.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Thêm nhạc từ thư viện vào danh sách phát" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

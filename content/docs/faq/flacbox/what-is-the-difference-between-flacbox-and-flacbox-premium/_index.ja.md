@@ -53,17 +53,6 @@ Flacboxは特定の使用制限のある無料版と、アプリ内購入でア�
   width="600"
 >}}
 
-## Premiumを無料で試す
-
-さらに、「**Premiumを無料で試す**」の期間限定の機会があります。このメニューから「Premiumを無料で試す」にアクセスできます。広告を視聴したり、友達にアプリのことを広めたりするだけで、このプロモーション期間中にプレミアムバージョンを無料でアンロックできます。これにより、金銭的な負担なしにプレミアム機能を体験する機会が提供されます。
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - 音楽鑑賞を時々中断する広告が含まれています。

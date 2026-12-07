@@ -26,13 +26,13 @@ Na rozdiel od väčšiny mediálnych aplikácií Evervideo zlučuje vaše cloudo
 
 Bez ohľadu na to, či používate iPhone, iPad alebo kompaktný okenný režim na Macu, všetky funkcie aplikácie sú dostupné z panela kariet v dolnej časti obrazovky. Na iPad a Mac je rovnaké menu dostupné na ľavom bočnom paneli, takže môžete mať viac miesta na obsah videa.
 
-- **Nedávné** — Evervideo sa tu otvára predvolene. Zoznam každého videa, ktoré ste nedávno sledovali, s miniatúrou a priebehom sledovania pre každý súbor, takže môžete pokračovať v ktoromkoľvek z nich jedným klepnutím.
+- **Nedávne** — Evervideo sa tu otvára predvolene. Zoznam každého videa, ktoré ste nedávno sledovali, s miniatúrou a priebehom sledovania pre každý súbor, takže môžete pokračovať v ktoromkoľvek z nich jedným klepnutím.
 - **Obľúbené** — každé video a priečinok, ktoré ste označili ako obľúbené, s rýchlymi Ďalšími akciami pre každú položku.
-- **Mediálna knižnica** — vaša mediálna knižnica, zoskupená podľa albumov, žánrov, playlistov, posledných a obľúbených. Môžete tiež prehliadať videá z knižnice Photos (Všetky videá, Krátke, Stredné, Dlhé, Nahrávky obrazovky a vaše Fotoalbumy) a knižnice Music (Albumy, Žánre, Playlisty).
-- **Prehrávače** — spravujte každý video playlist na jednom mieste: vytvárajte, premenúvajte, upravujte obálky, preusporiadavajte, povolte offline režim, importujte súbory M3U / M3U8 / CUE a exportujte do M3U / CSV / TXT.
+- **Knižnica** — vaša mediálna knižnica, zoskupená podľa albumov, žánrov, playlistov, posledných a obľúbených. Môžete tiež prehliadať videá z knižnice Photos (Všetky videá, Krátke, Stredné, Dlhé, Nahrávky obrazovky a vaše Fotoalbumy) a knižnice Music (Albumy, Žánre, Playlisty).
+- **Zoznamy skladieb** — spravujte každý video playlist na jednom mieste: vytvárajte, premenúvajte, upravujte obálky, preusporiadavajte, povolte offline režim, importujte súbory M3U / M3U8 / CUE a exportujte do M3U / CSV / TXT.
 - **Súbory** — komplexný správca súborov. Karta Súbory kombinuje to, čo by väčšina aplikácií rozdelila na "Pripojenia" a "Miestne súbory": cloudové úložisko (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk a mnoho ďalších), NAS zdieľania cez SMB / WebDAV / FTP / SFTP / NFS / DLNA, lokálne mediálne servery (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP IP kamera streamy, S3-kompatibilné objektové úložisko, priečinok Documents, súbory na tomto iPhone / iPad / Mac, frontu prenosov a sekciu Dostupné zariadenia. Ikona Prenosy točiacich sa šípok v ľavom hornom rohu poskytuje okamžitý prístup k aktívnym stiahnutiam a nahrávaniam.
-- **Nastavenia** — zmeňte nastavenia aplikácie: mediálny prehrávač (Picture-in-Picture, hardvérový dekodér, video ekvalizér, škálovanie videa, rotácia), audio (ekvalizér, vzorkovacia frekvencia, kanály, IO buffer), titulky (primárna / sekundárna stopa, písmo, externý súbor), mediálna knižnica, správca súborov, widgety na úvodnej obrazovke, personalizácia, jazyk, prístupový kód a záloha a obnovenie.
-- **Rýchly prístup** — nachádza sa v hornej časti obrazoviek Súbory a Mediálna knižnica pre rýchly prístup k posledným a obľúbeným v každom kontexte.
+- **Nastavenia** — zmeňte nastavenia aplikácie: multimediálny prehrávač (video ekvalizér, škálovanie videa, rotácia, režim zobrazenia), audio (ekvalizér, vzorkovacia frekvencia, kanály, IO buffer), titulky (stopa titulkov, súbor titulkov, veľkosť písma), mediálna knižnica, správca súborov, widgety na úvodnej obrazovke, personalizácia, jazyk, prístupový kód a záloha a obnovenie.
+- **Rýchly prístup** — nachádza sa v hornej časti obrazoviek Súbory a Knižnica pre rýchly prístup k posledným a obľúbeným v každom kontexte.
 
 ## Kompaktný mediálny prehrávač
 
@@ -42,15 +42,15 @@ To znamená, že môžete pokračovať v sledovaní videa počas prehliadania kn
 
 Na macOS je možné kompaktný prehrávač odpojiť ako samostatné plávajúce mini prehrávač okno, ktoré zostáva nad každou inou aplikáciou, ktorú používate — ideálne pre návody, prednášky alebo mať film zboku pri práci.
 
-## Picture-in-Picture (PiP)
+## Obraz v obraze (PiP)
 
-Na iPhone a iPad Evervideo plne podporuje Picture-in-Picture (PiP), takže keď prepnete na inú aplikáciu, video pokračuje v prehrávaní v pohyblivom plávajúcom okne. Klepnutím na ikonu PiP na prehrávači na celú obrazovku manuálne vstúpite do režimu PiP; potiahnite plávajúce okno do ľubovoľného rohu; štipnite pre zmenu veľkosti; klepnite raz na zobrazenie základných ovládacích prvkov prehrávanie / pauza / preskočiť; a klepnite na malé tlačidlo rozbalenia na návrat do plného Evervideo.
+Na iPhone a iPad Evervideo plne podporuje režim Obraz v obraze (PiP), takže keď prepnete na inú aplikáciu, video pokračuje v prehrávaní v pohyblivom plávajúcom okne. Klepnutím na ikonu PiP na prehrávači na celú obrazovku manuálne vstúpite do režimu PiP; potiahnite plávajúce okno do ľubovoľného rohu; štipnite pre zmenu veľkosti; klepnite raz na zobrazenie základných ovládacích prvkov prehrávanie / pauza / preskočiť; a klepnite na malé tlačidlo rozbalenia na návrat do plného Evervideo.
 
 PiP funguje so všetkými formátmi videa, ktoré Evervideo prehráva, vrátane cloudových streamovaných súborov a RTSP streamov, a pokračuje v behu, keď je váš telefón uzamknutý.
 
 ## Viac akcií
 
-Prakticky každá položka obsahu na obrazovke má tlačidlo Viac akcií (ikona "⋯" tri bodky). Klepnutím naň otvoríte kontextovo citlivé menu so všetkými akciami dostupnými pre danú položku — prehrať ďalej, prehrať neskôr, pridať do playlistu, pridať k obľúbeným, upraviť tagy, stiahnuť, zdieľať, premenovať, presunúť a tak ďalej. Dlhé zoznamy sa posúvajú zvisle, takže môžete dosiahnuť menej bežné akcie bez preplnenia hlavného UI.
+Prakticky každá položka obsahu na obrazovke má tlačidlo Viac akcií (ikona "⋯" tri bodky). Klepnutím naň otvoríte kontextovo citlivé menu so všetkými akciami dostupnými pre danú položku — prehrať ďalej, prehrať neskôr, pridať do playlistu, pridať k obľúbeným, stiahnuť, zdieľať, premenovať, presunúť a tak ďalej. Dlhé zoznamy sa posúvajú zvisle, takže môžete dosiahnuť menej bežné akcie bez preplnenia hlavného UI.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Obľúbené menu Viac akcií" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,9 +61,9 @@ Prakticky každá položka obsahu na obrazovke má tlačidlo Viac akcií (ikona 
 Horný panel nástrojov, umiestnený tesne pod navigačnou lištou, poskytuje rýchly prístup k najbežnejším akciám na konkrétnej obrazovke. Môžete ho zobraziť alebo skryť jednoduchým gestom potiahnutia nadol.
 
 - **Hľadať** — spustite vyhľadávanie v aktuálnej obrazovke (priečinok, playlist, album, žáner, knižnica alebo fronta).
-- **Pokračovať v prehrávaní** — Evervideo môže obnoviť stav prehrávača a poslednú pozíciu pre aktuálny adresár, album, žáner alebo playlist. Táto možnosť sa zobrazí, keď je v nastaveniach povolená možnosť **Uložiť stav audio / mediálneho prehrávača**.
+- **Pokračovať v prehrávaní** — Evervideo môže obnoviť stav prehrávača a poslednú pozíciu pre aktuálny adresár, album, žáner alebo playlist. Táto možnosť sa zobrazí, keď je v nastaveniach povolená možnosť **Uložiť front prehrávania**.
 - **Prehrať všetko** — pridá každé video z aktuálnej stránky do fronty prehrávača, pričom zachová aktuálne poradie zoradenia.
-- **Prehrať náhodne** — pridá každé video z aktuálnej stránky do fronty prehrávača, náhodne. Skvelé na opätovné objavovanie dávno zabudnutého albumu klipov.
+- **Zamiešať všetko** — pridá každé video z aktuálnej stránky do fronty prehrávača, náhodne. Skvelé na opätovné objavovanie dávno zabudnutého albumu klipov.
 
 ## Kontextové menu
 
@@ -111,7 +111,7 @@ Evervideo je plne prístupné s **VoiceOver**: každá súčasť má opisný št
 ### Nastavenie pozície stopy v playliste s VoiceOver
 
 1. Otvorte playlist a klepnite na tlačidlo **Viac**.
-2. Vyberte **Usporiadať skladby**. Zoznam sa prepne do režimu úprav.
+2. Vyberte **Zmeniť poradie súborov**. Zoznam sa prepne do režimu úprav.
 3. Klepnite na ikonu indikátora usporiadania pri názve stopy, aby ste mu dali zameranie.
 4. **Dvakrát klepnite** na indikátor usporiadania. Pri druhom klepnutí neuvoľňujte prst — podržte ho, kým nebudete počuť zvuk, ktorý naznačuje, že bunka je pripravená na presun.
 5. Teraz môžete presunúť bunku na novú pozíciu.

@@ -54,7 +54,7 @@ readingTime: 2
 
 ![หน้าจอการตั้งค่าไดรฟ์ iXpand flash](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-เมื่อคุณพบ iXpand Flash Drive ที่รองรับ เช่น: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN) ให้เสียบเข้ากับพอร์ต Lightning และเปิดแอปพลิเคชัน คุณจะเห็นข้อความ "อุปกรณ์เชื่อมต่อแล้ว" และข้อมูลอุปกรณ์
+เมื่อคุณพบ iXpand Flash Drive ที่รองรับ เช่น: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN) ให้เสียบเข้ากับพอร์ต Lightning และเปิดแอปพลิเคชัน คุณจะเห็นข้อความ "เชื่อมต่ออุปกรณ์แล้ว" และข้อมูลอุปกรณ์
 
 เพียงเปิดหน้าจอ "การเชื่อมต่อ" และเลื่อนไปที่ส่วน "อุปกรณ์ที่เชื่อมต่อ"
 

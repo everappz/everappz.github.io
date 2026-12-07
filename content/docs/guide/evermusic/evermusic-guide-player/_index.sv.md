@@ -28,18 +28,18 @@ De mest populära ljudformaten stöds: mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4
 
 ## Uppspelningskontroller
 
-Längst ner på spelarskärmen hittar du uppspelningskontroller. Dessa inkluderar knappar som "Spela", "Pausa", "Nästa låt" och "Föregående låt". Det finns även några kontroller som är dolda som standard som "Nästa 30 sek" och "Föregående 30 sek", som kan aktiveras i appinställningarna. För att snabbspola framåt eller bakåt, använd ett tryck-och-håll-gester med knapparna Nästa/Föregående låt. När du vill hoppa till en specifik del av låten, använd uppspelningsskjutreglaget.
+Längst ner på spelarskärmen hittar du uppspelningskontroller. Dessa inkluderar knappar som "Spela", "Pausa", "Nästa spår" och "Föregående spår". Det finns även några kontroller som är dolda som standard som "Hoppa framåt" och "Hoppa bakåt", som kan aktiveras i appinställningarna. För att snabbspola framåt eller bakåt, använd ett tryck-och-håll-gester med knapparna Nästa/Föregående låt. När du vill hoppa till en specifik del av låten, använd uppspelningsskjutreglaget.
 
 ## Upprepa och Blanda
 
 När du vill ändra upprepningsläget löser ett enkelt tryck på upprepningsknappen det. Du har flera alternativ:
 
-- "Upprepa alla" – för att loopa alla låtar i din spelarkö.
-- "Upprepa en" – för att upprepa bara den aktuella låten.
-- "Stopp upprepning" – för att pausa uppspelning när den aktuella låten slutar.
-- "Upprepa inte" – för att låta din kö spela igenom utan att upprepa.
+- "Upprepa: Alla" – för att loopa alla låtar i din spelarkö.
+- "Upprepa: En" – för att upprepa bara den aktuella låten.
+- "Upprepa: Stoppa" – för att pausa uppspelning när den aktuella låten slutar.
+- "Upprepa: Avaktiverad" – för att låta din kö spela igenom utan att upprepa.
 
-Om du är i stämning för lite slumpmässighet är alternativet "Blanda" ditt val. Det blandar ordningen på dina låtar i kön och ger dig en ny lyssnarupplevelse varje gång. Du kan enkelt växla mellan "Blandning av" och "Blandning på".
+Om du är i stämning för lite slumpmässighet är alternativet "Blanda" ditt val. Det blandar ordningen på dina låtar i kön och ger dig en ny lyssnarupplevelse varje gång. Du kan enkelt växla mellan "Blanda: Avaktiverad" och "Blanda: Aktiverad".
 
 ## Volymkontroll
 
@@ -66,7 +66,7 @@ För de som använder Google Cast ser du Google Cast-ikonen längst ner på ljud
   {{< ls-card title="" subtitle="10-bands Ljud-Equalizer" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic levereras med en 10-bands equalizer, komplett med förinställningar i iPod-stil, en förförstärkare och manuella equalizerinställningar. För att aktivera equalizern trycker du helt enkelt på "Equalizer"-knappen i det nedre verktygsfältet och växlar strömkontrollknappen i det övre högra hörnet. Du kan välja bland ett antal fördefinierade equalizerförinställningar som "Akustisk", "Basförstärkare", "Klassisk" och mer. Om du är en ljudentusiast kommer du att uppskatta möjligheten att finjustera varje frekvensbands med skjutreglage. Skapa gärna och spara dina egna ljud-equalizerförinställningar. Om en låt inte är tillräckligt hög kan du också justera förförstärkarens förstärkning. Vi har mer detaljerade instruktioner om hur man använder equalizer [här](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic levereras med en 10-bands equalizer, komplett med förinställningar i iPod-stil, en förförstärkare och manuella equalizerinställningar. För att aktivera equalizern trycker du helt enkelt på knappen "Ljudequalizer" i det nedre verktygsfältet och växlar strömkontrollknappen i det övre högra hörnet. Du kan välja bland ett antal fördefinierade equalizerförinställningar som "Acoustic", "Bass Booster", "Classical" och mer. Om du är en ljudentusiast kommer du att uppskatta möjligheten att finjustera varje frekvensbands med skjutreglage. Skapa gärna och spara dina egna ljud-equalizerförinställningar. Om en låt inte är tillräckligt hög kan du också justera förförstärkarens förstärkning. Vi har mer detaljerade instruktioner om hur man använder equalizer [här](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Spelarläggets Verktygsfält
 
@@ -77,7 +77,7 @@ Evermusic levereras med en 10-bands equalizer, komplett med förinställningar i
 För ett fåtal spelarskärmstilar hittar du ett spelarlägeverktygsfält längst upp på spelarskärmen, precis under navigeringsfältet. Det här praktiska verktygsfältet innehåller tre knappar.
 
 - "Sök" – Idealisk för att snabbt hitta en specifik låt i din spelarkö.
-- "Uppspelningshastighetsreglage" – Justera din uppspelningshastighet var som helst från 0,02x till 3,00x. Perfekt för de som tycker om ljudböcker och föreläsningar. För att återgå till standardhastighetsinställningarna trycker du helt enkelt på "Normal" hastighet.
+- "Uppspelningshastighetsreglage" – Justera din uppspelningshastighet var som helst från 0,02x till 3,00x. Perfekt för de som tycker om ljudböcker och föreläsningar. För att återgå till standardhastighetsinställningarna trycker du helt enkelt på "Normal hastighet".
 
 ## Ljudbokmärken
 
@@ -104,10 +104,10 @@ För att komma åt din spelarkö trycker du helt enkelt på spelarköknappen i d
 För att visa spårkommentarer och inbäddade texter, samt LRC-filer, följ dessa steg:
 
 1. Öppna Inställningar.
-2. Gå till Ljudspelaren.
+2. Gå till Ljudspelare.
 3. Välj Personalisering.
-4. Tryck på Knappar på huvudskärmen.
-5. Aktivera Kommentarer.
+4. Tryck på Åtgärder på huvudskärmen.
+5. Aktivera Låttext.
 
 Vi har en fullständig instruktion om hur man visar texter [här](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -122,29 +122,29 @@ Varje låt i din ljudspelarkö har en meny med fler åtgärder, som du kan komma
 - **Spela nästa**: Lägger till låten överst i spelarköen.
 - **Lägg till i spellista**: Lägger till låten i en spellista, med möjlighet att skapa en ny spellista.
 - **Lägg till i favoriter**: Markerar låten som en favorit för snabb åtkomst.
-- **Ladda ner**: Sparar låten i lokala filer och visas på fliken 'Lokala filer' och i avsnittet 'Offlinemusik'.
+- **Ladda ner**: Sparar låten i lokala filer och visas på fliken 'Lokala filer' och i avsnittet 'Lokala filer' i biblioteket.
 - **Redigera ljudtaggar**: Öppnar den inbyggda redigeraren för ljudtaggar för att åtgärda saknade metadata och ändrar låten i ditt lagringsutrymme.
 - **Visa i mapp**: Visar mappen där ljudfilen är lagrad.
 - **Visa i Finder**: För filer importerade från din Mac visar den här åtgärden mappen där ljudfilen finns på din Mac.
 - **Öppna i**: Exporterar ljudfilen till en annan app.
 - **Ta bort från kö**: Tar bort den valda låten från ljudspelarköen.
-- **Ta bort från molntjänst**: Tar bort låten från både musikbiblioteket och molnlagringen (observera att den här åtgärden är oåterkallelig).
+- **Ta bort från molnlagring**: Tar bort låten från både musikbiblioteket och molnlagringen (observera att den här åtgärden är oåterkallelig).
 - **Ta bort från lokala filer**: Tar bort låten från både musikbiblioteket och lokal lagring (observera att den här åtgärden är oåterkallelig).
-- **Ta bort från musikbibliotek**: Tar bort låten från ditt musikbibliotek och behåller filen i lagring.
+- **Ta bort från biblioteket**: Tar bort låten från ditt musikbibliotek och behåller filen i lagring.
 
 ## Ytterligare Spelaråtgärder
 
 Tryck på mer-åtgärdsknappen "..." på vänster sida av den för tillfället spelande låttiteln för att se ytterligare åtgärder.
 
-- **Fortsätt uppspelning**: Fortsätt från där du slutade, inklusive kö och mediaposition. Detta är särskilt användbart för ljudböcker och kan aktiveras i appinställningarna.
+- **Fortsätt uppspelningen**: Fortsätt från där du slutade, inklusive kö och mediaposition. Detta är särskilt användbart för ljudböcker och kan aktiveras i appinställningarna.
 - **Sök**: Hitta snabbt en specifik låt i din ljudspelarkö.
 - **Bokmärken**: Visa din lista över skapade ljudbokmärken.
-- **Kommentarer**: Visa spårkommentarer och inbäddade texter, samt LRC-filer.
+- **Låttext**: Visa spårkommentarer och inbäddade texter, samt LRC-filer.
 - **Hastighet**: Justera uppspelningshastigheten efter dina önskemål.
 - **Senaste**: Kom åt en lista över nyligen spelade låtar.
 - **Favoriter**: Se din samling av favoriserade låtar.
-- **Ljud-Equalizer**: Aktivera ljud-equalizern.
-- **Sömnstimer**: Ställ in en timer för att stoppa uppspelning efter ett angivet intervall. Perfekt för de stunder när du vill somna till dina låtar.
+- **Ljudequalizer**: Aktivera ljudequalizern.
+- **Sovtimer**: Ställ in en timer för att stoppa uppspelning efter ett angivet intervall. Perfekt för de stunder när du vill somna till dina låtar.
 - **Spara kö till spellista**: Låter dig spara den aktuella ljudspelarköen till en spellista.
 - **Radera kö**: Rensa din spelarkö och stoppa uppspelning.
 - **Inställningar**: Kom åt inställningar för ljudspelaren.
@@ -189,30 +189,30 @@ Innehåller allmänna inställningar för ljudspelaren för uppspelningskö, lju
 **Tillgängliga alternativ:**
 
 - **Upprepningsläge**: ändra upprepningsläget för att specificera ljudspelarens beteende när spåret avslutade uppspelning. Du har flera alternativ:  
-  - "Upprepa alla" – för att loopa alla låtar i din spelarkö.  
-  - "Upprepa en" – för att upprepa bara den aktuella låten.  
-  - "Stopp upprepning" – för att pausa uppspelning när den aktuella låten slutar.  
-  - "Upprepa inte" – för att låta din kö spela igenom utan att upprepa.
+  - "Upprepa: Alla" – för att loopa alla låtar i din spelarkö.  
+  - "Upprepa: En" – för att upprepa bara den aktuella låten.  
+  - "Upprepa: Stoppa" – för att pausa uppspelning när den aktuella låten slutar.  
+  - "Upprepa: Avaktiverad" – för att låta din kö spela igenom utan att upprepa.
 
-- **Blandningsläge**: ändra låtordningen slumpmässigt. Denna åtgärd ändrar spårordningen i kön och spår spelas en efter en i den nya ordningen. Tillgängliga värden: "Blandning av", "Blandning på".
+- **Blandningsläge**: ändra låtordningen slumpmässigt. Denna åtgärd ändrar spårordningen i kön och spår spelas en efter en i den nya ordningen. Tillgängliga värden: "Blanda: Avaktiverad", "Blanda: Aktiverad".
 
-- **Ljudprocessor**: Möjliga värden: AVFoundation och CoreAudio. Som standard används AVFoundation-ljudprocessorn. Men på grund av ett känt problem med AVFoundation-ljudprocessorn i iOS-versionerna 17.0 till 17.6 kan crossfade-uppspelningsfunktionen och ljud-equalizern inte användas samtidigt. För att använda både crossfade-uppspelning och ljud-equalizern på iOS 17.0-17.6, byt till CoreAudio-ljudprocessorn.
+- **Uppspelningsmotor**: Möjliga värden: Standard (AVFoundation) och Ljudeffekter (CoreAudio). Som standard används uppspelningsmotorn Standard. Uppspelning med övertoning, rumsljud och tonhöjdsalgoritmen för ljud fungerar bara med Standard; sömlös uppspelning, ljudeffekter, tonhöjdskorrigering samt ljudutgångens samplingsfrekvens och antal kanaler fungerar bara med Ljudeffekter. När du slår på övertoning eller sömlös uppspelning byter appen till den motor som stöder funktionen. Ljudequalizern fungerar med båda motorerna, men på iPhone och iPad med iOS 17.0-17.6 kan den inte användas samtidigt med övertoning på grund av ett känt iOS-problem.
 
-- **Sampelfrekvens för ljudutgång**: Låter dig ställa in sampelfrekvensen för ljudutgången från 8KHz till 384KHz. Den här funktionen är tillgänglig om CoreAudio-ljudprocessorn är vald.
+- **Ljudutgångens samplingsfrekvens**: Låter dig ställa in samplingsfrekvensen för ljudutgången från 8KHz till 384KHz. Den här funktionen är tillgänglig om uppspelningsmotorn Ljudeffekter är vald.
 
-- **Antal kanaler för ljudutgång**: Låter dig ställa in antalet kanaler för ljudutgången. Möjliga värden är MONO och STEREO. Den här funktionen är tillgänglig om CoreAudio-ljudprocessorn är vald.
+- **Antal kanaler för ljudutgång**: Låter dig ställa in antalet kanaler för ljudutgången. Möjliga värden är MONO och STEREO. Den här funktionen är tillgänglig om uppspelningsmotorn Ljudeffekter är vald.
 
-- **Ljudtonhöjdsalgoritm**: Låter dig ställa in ljudtonhöjdsalgoritmen som kommer att tillämpas för tonhöjdskorrigering. Tillgängliga värden är 'Tidsdomänen', 'Spektral' och 'Varispeed'. Användbart om du behöver öka uppspelningshastigheten.
+- **Tonhöjdsalgoritm för ljud**: Låter dig ställa in ljudtonhöjdsalgoritmen som kommer att tillämpas för tonhöjdskorrigering. Tillgängliga värden är 'Tidsdomänen', 'Spektral' och 'Varispeed'. Användbart om du behöver öka uppspelningshastigheten.
 
-- **Rumsligt ljud**: Rumsligt ljud använder psykoakustiska metoder för att skapa en mer uppslukande ljudupplevelse. Möjliga värden är: Inaktiverad, Mono och Stereo, Flerkanalig, Mono Stereo Flerkanalig.
+- **Rumsljud**: Rumsljud använder psykoakustiska metoder för att skapa en mer uppslukande ljudupplevelse. Möjliga värden är: Avaktiverad, Mono och Stereo, Flerkanalig, Mono, stereo och multikanal.
 
 - **Ljudutgångsläge**: (tillgängligt på iOS enbart) låter dig ställa in blandat läge för ljudutgång så att ljud från denna applikation blandas med andra applikationer. [Instruktioner tillgängliga här].
 
 - **Spara uppspelningsposition**: säkerställer att applikationen sparar och återställer uppspelningspositionen för låtar i ditt musikbibliotek.
 
-- **Spara ljudspelartillstånd**: sparar ditt ljudspelartillstånd innan applikationen stängs.
+- **Spara uppspelningskö**: sparar din uppspelningskö innan applikationen stängs.
 
-När du väl har aktiverat båda dessa funktioner öppnar du valfri mapp, album, artist eller genre i Evermusic. Du märker en knapp för 'Fortsätt uppspelning' längst upp på skärmen. Tryck för att återuppta.
+När du väl har aktiverat båda dessa funktioner öppnar du valfri mapp, album, artist eller genre i Evermusic. Du märker en knapp för 'Fortsätt uppspelningen' längst upp på skärmen. Tryck för att återuppta.
 
 ### Personalisering
 
@@ -221,16 +221,16 @@ Låter dig anpassa utseendet på ljudspelarskärmen och konfigurera hoppidskontr
 - **Stil för Ljudspelarskärm**: Välj komponenternas position på ljudspelarens huvudskärm.
 - **Albumomslagets rullningsstil**: Välj den föredragna rullningsstilen för albumomslag.
 - **Ytterligare element**: Aktivera 'Ljudformatinfo' och 'Ljudvolymskjutreglage' för att visa dem på ljudspelarskärmen.
-- **Åtgärder på huvudskärmen**: Välj synliga knappar som Upprepa, Blanda, Sömnstimer, Chromecast, AirPlay, Bokmärken, Hastighet, Texter etc.
+- **Åtgärder på huvudskärmen**: Välj synliga knappar som Upprepa, Blanda, Sovtimer, Chromecast, AirPlay, Bokmärken, Hastighet, Texter etc.
 - **Uppspelningskontroller på låsskärmen**: Aktivera Hoppa tid, Lägg till bokmärke, Lägg till i favoriter och andra kontroller på låsskärmen.
 - **Hoppa tid-knappar**: Välj tidsintervallet för hoppa-knappar.
 
 ### Filladdning
 
 - **Nätverkstyp**: Välj mellan Wi-Fi eller Wi-Fi och Mobildata.
-- **Förinläsningstid**: Ställ in buffertintervallet.
+- **Förladdningstid**: Ställ in buffertintervallet.
 - **Använd direkt URL**: Aktivera direkt strömning om det stöds.
-- **Optimera låtladdning**: Förbättra stabilitet för AVFoundation-ljudprocessorn.
+- **Optimera filinläsning**: Förbättra stabilitet för uppspelningsmotorn Standard.
 
 ### Ljud-Equalizer
 
@@ -242,17 +242,17 @@ Låter dig justera uppspelningshastigheten för ljudspelaren. För mer exakt kon
 
 ### Crossfade-uppspelning
 
-Crossfade låter låtarna flöda sömlöst i en kontinuerlig mix. Nästa låt börjar spela några sekunder innan den nuvarande är klar. Observera att crossfade inte är tillgängligt för AirPlay och Google Chromecast. På den här skärmen kan du välja hur lång tid den nuvarande och nästa låt spelar samtidigt. Om du upplever problem med crossfade-uppspelning och ljud-equalizern samtidigt, överväg att ändra ljudprocessorn som beskrivs ovan.
+Crossfade låter låtarna flöda sömlöst i en kontinuerlig mix. Nästa låt börjar spela några sekunder innan den nuvarande är klar. Observera att crossfade inte är tillgängligt för AirPlay och Google Chromecast. På den här skärmen kan du välja hur lång tid den nuvarande och nästa låt spelar samtidigt. Crossfade fungerar bara med uppspelningsmotorn Standard, och på iOS 17.0-17.6 kan den inte användas tillsammans med ljudequalizern.
 
 ### Gapless-uppspelning
 
-Gapless-uppspelning säkerställer att låtar spelas utan avbrott eller tystnad däremellan. Det är perfekt för genrer som klassisk musik, liveinspelningar och konceptalbum. Om du har problem med gapless-uppspelning, överväg att ändra ljudprocessorn som beskrivs ovan.
+Gapless-uppspelning säkerställer att låtar spelas utan avbrott eller tystnad däremellan. Det är perfekt för genrer som klassisk musik, liveinspelningar och konceptalbum. Sömlös uppspelning fungerar bara med uppspelningsmotorn Ljudeffekter; om du slår på den byts motorn till Ljudeffekter och crossfade stängs av.
 
 ### Uppspelningscache
 
 Låtar i ljudspelarköen laddas ned automatiskt för smidig uppspelning. Om du laddar ned ljudfiler manuellt kan du inaktivera det här alternativet för att undvika dubbletter. Du kan också konfigurera storleken på ljudspelarcachen här.
 
-### Sömnstimer
+### Sovtimer
 
 Låter dig aktivera en timer för att stoppa uppspelning efter en angiven timeout. För mer exakt kontroll, aktivera precist läge genom att trycka på konfigurationsikonen i det övre högra hörnet.
 

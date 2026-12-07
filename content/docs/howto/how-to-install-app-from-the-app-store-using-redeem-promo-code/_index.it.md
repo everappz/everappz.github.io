@@ -74,7 +74,7 @@ Un codice promozionale è come un biglietto d'oro che ti permette di installare 
 
 ## Come usare un codice promozionale per acquisti in-app
 
-Segui gli stessi passaggi sopra per riscattare il codice. Dopodiché, apri l'app e vai su **Impostazioni > Ripristina acquisti** per attivare il contenuto premium.
+Segui gli stessi passaggi sopra per riscattare il codice. Dopodiché, apri l'app e vai su **Impostazioni > Ripristinare acquisti** per attivare il contenuto premium.
 
 ## Come riscattare un codice promozionale su Mac
 
@@ -88,7 +88,7 @@ Segui gli stessi passaggi sopra per riscattare il codice. Dopodiché, apri l'app
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Schermata riscatta codice su Mac" caption="Schermata riscatta codice su Mac" width="600" >}}
 
-4. Apri l'app e vai su **Impostazioni > Ripristina acquisti** per sbloccare le funzionalità premium.
+4. Apri l'app e vai su **Impostazioni > Ripristinare acquisti** per sbloccare le funzionalità premium.
 
 Goditi la tua app gratuita o l'aggiornamento in-app!
 

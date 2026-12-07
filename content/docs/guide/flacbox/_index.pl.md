@@ -39,7 +39,7 @@ Flacbox oferuje inteligentne buforowanie dla płynnego streamingu i wbudowany me
 
 ### Automatycznie zorganizowana biblioteka muzyczna
 
-Gdy importujesz utwory audio, Flacbox skanuje ich metadane i organizuje je w przejrzystą Bibliotekę muzyczną — pogrupowaną według Utworów, Nieodtwarzanych utworów, Albumów, Artystów albumów, Artystów, Gatunków i Kompozytorów. Używaj wbudowanego wyszukiwania, aby znaleźć cokolwiek w ciągu sekund, filtruj według źródła (online w chmurze / offline / urządzenie) i wybieraj między układami biblioteki Zwykły / Pogrupowany / Karta. W przypadku bibliotek ze mieszanymi kompilacjami „różnych artystów" Flacbox zapewnia dedykowane widoki Wszystkie albumy / Wyłączne albumy / Albumy solo, aby wyświetlić odpowiednie wyniki bez szumu.
+Gdy importujesz utwory audio, Flacbox skanuje ich metadane i organizuje je w przejrzystą Bibliotekę muzyczną — pogrupowaną według Utworów, Nieodtwarzanych utworów, Albumów, Artystów albumów, Artystów, Gatunków i Kompozytorów. Używaj wbudowanego wyszukiwania, aby znaleźć cokolwiek w ciągu sekund, filtruj według źródła (online w chmurze / offline / urządzenie) i wybieraj między układami biblioteki Proste menu / Menu zakładkowe. W przypadku bibliotek ze mieszanymi kompilacjami „różnych artystów" Flacbox zapewnia dedykowane widoki Wszystkie albumy / Wyłączne albumy / Albumy solo, aby wyświetlić odpowiednie wyniki bez szumu.
 
 ### Napraw metadane i otaguj swoją muzykę
 
@@ -77,7 +77,7 @@ Ten przewodnik przeprowadzi Cię przez każdą część Flacbox na iPhone, iPad 
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Biblioteka muzyczna" subtitle="Utwory, albumy, artyści, gatunki, kompozytorzy — synchronizacja, wyszukiwanie, edycja metadanych." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Listy odtwarzania" subtitle="Twórz, importuj M3U / M3U8 / CUE, zmieniaj kolejność i eksportuj do M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlisty" subtitle="Twórz, importuj M3U / M3U8 / CUE, zmieniaj kolejność i eksportuj do M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Pliki lokalne" subtitle="Muzyka offline, dyski USB, Wi-Fi Drive, menedżer plików, foldery offline." >}}
 

@@ -45,7 +45,7 @@ Si permites que otros usuarios autorizados (es decir, miembros de la familia) ac
 
 ## Tus Datos
 
-Es tu responsabilidad mantener los datos almacenados por ti en nuestro servicio y observar todos los términos, políticas y leyes aplicables en tu uso de estos Servicios con respecto a los datos que almacenes o manejes.
+Es tu responsabilidad mantener los datos almacenados por ti en nuestro servicio y observar todos los términos, políticas y leyes aplicables en tu uso de estos Servicios con respecto a los datos que almacenes o gestiones.
 
 No hacemos ninguna garantía de que no habrá pérdida de datos o de que los servicios estarán libres de errores. En caso de que decidas terminar tu uso de estos Servicios, eres completamente responsable de eliminar todos los datos de inmediato.
 

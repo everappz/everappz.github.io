@@ -22,7 +22,7 @@ eller tilslutte dit USB-flashkort ved hjælp af [Apple Lightning to USB 3 Camera
 
 ![Apple Lightning-kortlæser 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-I dette tilfælde skal du åbne Evermusic, Flacbox eller Evertag-appen og navigere til fanen "Lokale filer". Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filer..." for at aktivere "Ekstern filvælger".
+I dette tilfælde skal du åbne Evermusic, Flacbox eller Evertag-appen og navigere til fanen "Lokale filer". Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filerne..." for at aktivere "Ekstern filvælger".
 
 ![Evermusic: Sektionen filer på denne iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
@@ -56,9 +56,9 @@ I øjeblikket understøtter appen SanDisk Flash-drev med protokollerne iXpand V1
 
 Når du finder det understøttede iXpand Flash-drev, for eksempel: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), sæt det i Lightning-porten og åbn applikationen. Du vil se meddelelsen "Enhed tilsluttet" og enhedsinformation.
 
-Bare åbn skærmen "Forbindelser" og rul til sektionen "Forbundne tilbehør".
+Bare åbn skærmen "Forbindelser" og rul til sektionen "Tilsluttet tilbehør".
 
-![Evermusic: Forbundne tilbehør](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
+![Evermusic: Tilsluttet tilbehør](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_8416a9ee12dc42039a030948790a73e5~mv2.png)
 
 Tryk på det tilsluttede tilbehørs ikon for at åbne det og få listen over filer og mapper på USB-enheden. I nogle tilfælde kan andre apps bruge dit drev og sætte det i optaget tilstand. I dette tilfælde vil du se en advarselsmeddelelse. Intet alvorligt - bare luk alle andre apps, der bruger dit flashdrev, eller tag det ud og sæt det i igen.
 

@@ -54,11 +54,11 @@ In deze handleiding laten we je zien hoe je een WebDAV-verbinding instelt op een
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Tabblad Verbindingen in Evermusic" width="600" >}}
 
-2. Voor automatische verbinding, zoek je Synology NAS in de sectie **Beschikbare apparaten** en tik erop om verbinding te maken.
+2. Voor automatische verbinding, tik op **Beschikbare apparaten** in de sectie **Lokaal netwerk**, zoek je Synology NAS en tik erop om verbinding te maken.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Lijst met beschikbare apparaten" width="600" >}}
 
-3. Voor handmatige verbinding, kies **Verbind een cloudservice** en selecteer **WebDAV**. Voer het serveradres in het formaat in: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (bijv. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Voor handmatige verbinding, kies **Cloudopslag verbinden** en selecteer **WebDAV**. Voer het serveradres in het formaat in: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (bijv. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Handmatige WebDAV-configuratie" width="600" >}}
 
@@ -66,7 +66,7 @@ In deze handleiding laten we je zien hoe je een WebDAV-verbinding instelt op een
 
 ## Stap 6: Navigeren en muziek afspelen
 
-1. Na verbinding verschijnt het apparaat in de lijst **Verbonden accessoires**.
+1. Na verbinding verschijnt de server in de sectie **Cloudopslag**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Verbonden apparaten in Evermusic" width="600" >}}
 
@@ -76,9 +76,9 @@ In deze handleiding laten we je zien hoe je een WebDAV-verbinding instelt op een
 
 ## Stap 7: Verbonden cloudmap toevoegen aan muziekbibliotheek
 
-1. Open de sectie **Muziekbibliotheek** in de app.
-2. Kies **Muziek toevoegen** en selecteer **Verbindingen**.
-3. Kies je verbonden NAS-server en selecteer de map **Muziek**. Tik op **Voltooid**.
+1. Open de sectie **Bibliotheek** in de app.
+2. Tik op de knop **Meer acties**, kies **Bestanden toevoegen** en selecteer **Verbindingen**.
+3. Kies je verbonden NAS-server en selecteer de map **Muziek**. Tik op **Gereed**.
 4. De app scant de muziekmap en voegt ondersteunde audiobestanden toe aan de muziekbibliotheek. Metadata worden geladen en je nummers worden gegroepeerd op album, artiest en genre.
 
 ## Conclusie

@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Krátká odpověď:** Ve Flacboxu si zvolíte jeden **přehrávací engine** v **Nastavení > Audio přehrávač**: **Standard** (systémový engine Apple), **Universal** (engine FFmpeg) nebo **Sound FX** (**engine BASS™**). Engine, který zvolíte, rozhoduje o tom, které formáty souborů se přehrají, takže na volbě záleží. Engine **Sound FX** přehrává další formáty, které většina aplikací pro iPhone vynechává (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus a starou **hudbu MOD a tracker music** jako MOD, XM, IT a S3M), a je jediným enginem, který pohání zvukové nástroje: **10pásmový ekvalizér**, **normalizaci hlasitosti**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** a vlastní **DSP řetězec**. Chcete-li tedy používat efekty z tohoto průvodce, nastavte nejprve přehrávací engine na **Sound FX**. Každý nástroj má připravené **presety**. Otevřete je v **Nastavení > Audio přehrávač** (Audio efekty, Audio ekvalizér, Zpracování signálu), nebo klepněte na tlačítko **⋯ (Další akce)** v přehrávači a zvolte **Audio efekty**. Nic, co zde uděláte, nikdy nezmění vaše soubory.
+**Krátká odpověď:** Ve Flacboxu si zvolíte jeden **Přehrávací modul** v **Nastavení > Audio přehrávač > Obecné**: **Standardní** (systémový engine Apple), **Univerzální** (engine FFmpeg) nebo **Zvukové efekty** (**engine BASS™**). Engine, který zvolíte, rozhoduje o tom, které formáty souborů se přehrají, takže na volbě záleží. Engine **Zvukové efekty** přehrává další formáty, které většina aplikací pro iPhone vynechává (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus a starou **hudbu MOD a tracker music** jako MOD, XM, IT a S3M), a je jediným enginem, který pohání zvukové efekty a DSP řetězec: **normalizaci hlasitosti**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** a vlastní **DSP řetězec**. Chcete-li tedy používat efekty z tohoto průvodce, nastavte nejprve přehrávací modul na **Zvukové efekty**. **10pásmový ekvalizér** funguje s každým enginem. Každý nástroj má připravené **presety**. Otevřete je v **Nastavení > Audio přehrávač** (Zvukové efekty, Zvukový ekvalizér, Zpracování signálu), nebo klepněte na tlačítko **⋯ (Další akce)** v přehrávači a zvolte **Zvukové efekty**. Nic, co zde uděláte, nikdy nezmění vaše soubory.
 
 > Vysvětlení posuvníků a presetů níže jsou stejné krátké popisy, které Flacbox zobrazuje uvnitř aplikace, doplněné o trochu více souvislostí, abyste měli úplný přehled, než klepnete.
 
@@ -21,25 +21,25 @@ Každý nástroj funguje stejně:
 
 1. **Zapněte ho.** Každý efekt má vlastní vypínač. Zpočátku jsou všechny vypnuté. Můžete jich zapnout současně tolik, kolik chcete.
 2. **Vyberte preset.** Preset je připravené nastavení. Klepněte na některý a zvuk se okamžitě změní. Tento průvodce uvádí, co dělá **každý** preset.
-3. **Dolaďte (volitelně).** Otevřete posuvníky a upravte je ručně. Ve chvíli, kdy posuvníkem pohnete, efekt zobrazí **Manual**, takže víte, že jste preset opustili. Každý posuvník má tlačítko reset.
+3. **Dolaďte (volitelně).** Otevřete posuvníky a upravte je ručně. Ve chvíli, kdy posuvníkem pohnete, efekt zobrazí **Ruční**, takže víte, že jste preset opustili. Každý posuvník má tlačítko reset.
 
 Nic se neukládá do vašich souborů. Jsou to živé efekty. Vypněte efekt a váš původní zvuk se ihned vrátí.
 
-## Vyberte si přehrávací engine (efekty má Sound FX)
+## Vyberte si přehrávací modul (efekty nabízí modul Zvukové efekty)
 
-Flacbox enginy nekombinuje dohromady. Vyberete si **jeden** v **Nastavení > Audio přehrávač > Přehrávací engine** a engine, který zvolíte, rozhoduje o tom, které formáty souborů můžete přehrávat a zda jsou efekty k dispozici. Existují tři volby, zobrazené v aplikaci pod těmito přesnými názvy:
+Flacbox enginy nekombinuje dohromady. Vyberete si **jeden** v **Nastavení > Audio přehrávač > Obecné > Přehrávací modul** a engine, který zvolíte, rozhoduje o tom, které formáty souborů můžete přehrávat a zda jsou efekty k dispozici. Existují tři volby, zobrazené v aplikaci pod těmito přesnými názvy:
 
-1. **Standard.** Vestavěný systémový engine Apple. Používá hardwarové dekódování pro nižší spotřebu baterie.
-2. **Universal.** Engine FFmpeg, který otevírá velmi širokou škálu formátů.
-3. **Sound FX.** **Engine BASS™.** Přehrává bezztrátové a vysokorozlišené soubory s plnou přesností, přidává modulovou (tracker) hudbu a pohání každý efekt, 10pásmový ekvalizér a DSP řetězec z tohoto průvodce.
+1. **Standardní.** Vestavěný systémový engine Apple. Používá hardwarové dekódování pro nižší spotřebu baterie.
+2. **Univerzální.** Engine FFmpeg, který otevírá velmi širokou škálu formátů.
+3. **Zvukové efekty.** **Engine BASS™.** Přehrává bezztrátové a vysokorozlišené soubory s plnou přesností, přidává modulovou (tracker) hudbu a pohání každý efekt a DSP řetězec z tohoto průvodce.
 
-Protože každý engine podporuje vlastní sadu formátů, soubory, které můžete přehrávat, se mění podle zvoleného enginu. Ještě důležitější je, že efekty, ekvalizér a DSP řetězec fungují **pouze** s enginem **Sound FX**, takže jej zvolte jako první, pokud je chcete používat.
+Protože každý engine podporuje vlastní sadu formátů, soubory, které můžete přehrávat, se mění podle zvoleného enginu. Ještě důležitější je, že efekty a DSP řetězec fungují **pouze** s enginem **Zvukové efekty**, takže jej zvolte jako první, pokud je chcete používat. Ekvalizér funguje se všemi třemi enginy.
 
-Sound FX je postaven na **BASS™**, profesionální audio knihovně od Un4seen Developments. Více se o ní dočtete na její domovské stránce [un4seen.com](https://www.un4seen.com/).
+Modul Zvukové efekty je postaven na **BASS™**, profesionální audio knihovně od Un4seen Developments. Více se o ní dočtete na její domovské stránce [un4seen.com](https://www.un4seen.com/).
 
-## Hudební formáty: co přidává engine Sound FX (BASS™) (včetně hudby MOD a tracker music)
+## Hudební formáty: co přidává engine Zvukové efekty (BASS™) (včetně hudby MOD a tracker music)
 
-S vybraným enginem **Sound FX (BASS™)** přehrává Flacbox níže uvedené specializované formáty navíc k těm každodenním. Nejzvláštnější je **modulová hudba**, také nazývaná **tracker music**. Modulový soubor není běžná nahrávka. Obsahuje malé zvuky nástrojů plus „partituru“, která říká, jak je přehrát, a Flacbox skladbu z této partitury živě znovu sestavuje, tak jak měly být tyto soubory přehrávány. Běžné přehrávače to nedokáží.
+S vybraným enginem **Zvukové efekty (BASS™)** přehrává Flacbox níže uvedené specializované formáty navíc k těm každodenním. Nejzvláštnější je **modulová hudba**, také nazývaná **tracker music**. Modulový soubor není běžná nahrávka. Obsahuje malé zvuky nástrojů plus „partituru“, která říká, jak je přehrát, a Flacbox skladbu z této partitury živě znovu sestavuje, tak jak měly být tyto soubory přehrávány. Běžné přehrávače to nedokáží.
 
 | Typ hudby | Formáty | Dobré vědět |
 |---|---|---|
@@ -49,25 +49,25 @@ S vybraným enginem **Sound FX (BASS™)** přehrává Flacbox níže uvedené s
 | **Vysokorozlišené DSD** | DSF, DFF | Přehrává se na běžném hardwaru pomocí DSD over PCM. |
 | **Moderní ztrátové** | Opus, Ogg Vorbis, MP3 | Obvyklé streamovací a stahovací typy. |
 
-Engine Sound FX přehrává také běžné formáty Apple (AAC, ALAC, M4A, WAV, AIFF) a živé streamy, takže efekty a ekvalizér fungují i na nich.
+Engine Zvukové efekty přehrává také běžné formáty Apple (AAC, ALAC, M4A, WAV, AIFF) a živé streamy, takže efekty a ekvalizér fungují i na nich.
 
 **Proč vám to pomáhá:** pokud máte směs alb FLAC, vysokorozlišené soubory DSD a složku starých písní MOD nebo XM tracker, Flacbox je přehraje všechny a ekvalizér i efekty fungují na každém z nich.
 
 ## Tři nabídky, které budete používat
 
-Flacbox uchovává své zvukové nástroje na třech místech, všechny uvnitř nastavení audio přehrávače. Nejprve se ujistěte, že váš **přehrávací engine** je nastaven na **Sound FX** (Nastavení > Audio přehrávač > Přehrávací engine), protože efekty, ekvalizér a DSP řetězec jsou k dispozici pouze s tímto enginem.
+Flacbox uchovává své zvukové nástroje na třech místech, všechny uvnitř nastavení audio přehrávače. Nejprve se ujistěte, že váš **Přehrávací modul** je nastaven na **Zvukové efekty** (Nastavení > Audio přehrávač > Obecné > Přehrávací modul), protože efekty a DSP řetězec jsou k dispozici pouze s tímto enginem (ekvalizér funguje s jakýmkoli enginem).
 
-- **Audio efekty** (rack efektů): otevřete přehrávač, klepněte na **⋯ (Další akce)**, klepněte na **Audio efekty**. Nebo přejděte na **Nastavení > Audio přehrávač > Audio efekty**.
-- **Audio ekvalizér** (10 pásem a presety): **Nastavení > Audio přehrávač > Audio ekvalizér**.
+- **Zvukové efekty** (rack efektů): otevřete přehrávač, klepněte na **⋯ (Další akce)**, klepněte na **Zvukové efekty**. Nebo přejděte na **Nastavení > Audio přehrávač > Zvukové efekty**.
+- **Zvukový ekvalizér** (10 pásem a presety): **Nastavení > Audio přehrávač > Zvukový ekvalizér**.
 - **Zpracování signálu** (váš vlastní DSP řetězec): **Nastavení > Audio přehrávač > Zpracování signálu**.
 
-V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzorkovací frekvenci**, **kanály** a **velikost bufferu**.
+V **Nastavení > Audio přehrávač > Obecné** můžete také nastavit **výstupní vzorkovací frekvenci**, **kanály** a **velikost bufferu**.
 
 ## 10pásmový ekvalizér
 
 **Co dělá:** Mění tón hudby, od hlubokých basů po jasné výšky. Je to nejlepší nástroj pro čisté **zesílení basů** nebo jasnější, čistější horní pásmo. Představte si jej jako deset knoflíků hlasitosti, každý pro jiný výsek zvuku. Zvedněte pásmo, abyste tuto část přivedli dopředu, snižte jej, abyste ji stáhli zpět. Malé změny o pár dB obvykle znějí nejlépe a funguje to na všem, co přehráváte.
 
-**Jak to funguje:** Deset posuvníků na **32, 64, 125, 250, 500 Hz a 1, 2, 4, 8, 16 kHz**. Každý jde od **-12 dB (cut)** do **+12 dB (boost)**. K dispozici je také **Preamplifier** od **-24 do +24 dB** pro celkovou úroveň. Můžete si uložit vlastní presety a **exportovat nebo importovat** je mezi zařízeními.
+**Jak to funguje:** Deset posuvníků na **32, 64, 125, 250, 500 Hz a 1, 2, 4, 8, 16 kHz**. Každý jde od **-12 dB (cut)** do **+12 dB (boost)**. K dispozici je také **Předzesilovač** od **-24 do +24 dB** pro celkovou úroveň. Můžete si uložit vlastní presety a **exportovat nebo importovat** je mezi zařízeními.
 
 **Co dělá každý vestavěný preset (22 presetů):**
 
@@ -96,7 +96,7 @@ V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzork
 | **Spoken Word** | Zvedá hlasové pásmo a snižuje hluboké basy. Řeč je zřetelná. |
 | **Vocal Booster** | Vysunuje střed, kde sídlí hlasy, a snižuje okolí. Vokály vyniknou. |
 
-**Tip pro basy:** Začněte s **Bass Booster**, a pokud to zní zabláceně, stáhněte Preamplifier o 1 až 2 dB, aby nic nezkreslovalo.
+**Tip pro basy:** Začněte s **Bass Booster**, a pokud to zní zabláceně, stáhněte Předzesilovač o 1 až 2 dB, aby nic nezkreslovalo.
 
 ## Normalizace hlasitosti (vyrovnaná hlasitost)
 
@@ -192,8 +192,8 @@ V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzork
 
 | Preset | Co dělá |
 |---|---|
-| **Classic** | Vyvážený, klasický sweep wah. Dobrý výchozí bod pro funk a rock. |
-| **Slow** | Pomalý, široký sweep, který jemně pluje nahoru a dolů. Skvělé pro pady a dlouhé tóny. |
+| **Classic Wah** | Vyvážený, klasický sweep wah. Dobrý výchozí bod pro funk a rock. |
+| **Slow Sweep** | Pomalý, široký sweep, který jemně pluje nahoru a dolů. Skvělé pro pady a dlouhé tóny. |
 | **Funky** | Rychlý, úderný sweep se spoustou pohybu. Přidá rytmické kousnutí kytarám a syntezátorům. |
 | **Deep** | Hluboký, široký sweep začínající z nízké frekvence. Velký a dramatický. |
 | **Subtle** | Jemný, nenápadný pohyb. Přidá charakter, aniž by ovládl zvuk. |
@@ -267,7 +267,7 @@ V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzork
 | **Room** | Krátká, přirozená ozvěna, jako malá místnost. Přidá prostor, aniž by zvuk rozmazala. |
 | **Tape** | Teplá, střední opakování, která postupně zanikají, jako staré páskové delay. |
 | **Dub** | Dlouhá, těžká opakování se silným feedbackem. Velké, dubové a prostorné. |
-| **Ping Pong** | Ozvěny se odrážejí mezi levým a pravým reproduktorem pro široký stereo efekt. |
+| **Ping-Pong** | Ozvěny se odrážejí mezi levým a pravým reproduktorem pro široký stereo efekt. |
 | **Long** | Pomalá, široce rozprostřená opakování, která se táhnou daleko za zvukem. |
 
 ## Chorus (hustší, širší zvuk)
@@ -292,7 +292,7 @@ V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzork
 | **Ensemble** | Plný, vrstvený třpyt, který způsobí, že jeden nástroj zní jako několik. |
 | **Vibrato** | Plně wet s rychlým tempem, pro kolísavé vibrato místo jemného chorusu. |
 | **Wide** | Pomalý, široký třpyt, který otevírá stereo obraz. Prostorný a snový. |
-| **Twelve-String** | Jasný, rezonantní třpyt připomínající dvanáctistrunnou kytaru. |
+| **12-String** | Jasný, rezonantní třpyt připomínající dvanáctistrunnou kytaru. |
 
 ## Distortion (drsnost a hrana)
 
@@ -318,7 +318,7 @@ V **Nastavení > Audio přehrávač** můžete také nastavit **výstupní vzork
 | **Fuzz** | Hustý, nasycený fuzz. Těžký a plný harmonických. |
 | **Metal** | Těsný, na středy zaměřený high-gain tón pro agresivní, těžké zvuky. |
 | **Screamer** | Overdrive se zvednutými středy, který proráží, jako tube screamer. |
-| **LoFi** | Rozdrcené, úzkopásmové zkreslení pro drsný lo-fi charakter. |
+| **Lo-Fi** | Rozdrcené, úzkopásmové zkreslení pro drsný lo-fi charakter. |
 
 ## Rotate (rotující stereo)
 
@@ -373,7 +373,7 @@ Kromě připravených efektů vám Flacbox umožňuje postavit si vlastní řet�
 
 **Na pořadí záleží**: filtr před zkreslením zní jinak než stejný filtr za ním. Celý řetězec můžete také zaměřit na **Všechny kanály**, **Levý kanál** nebo **Pravý kanál**.
 
-Níže je každý blok, s vlastním textem aplikace pro každý posuvník a každý preset.
+Níže jsou nejpoužívanější bloky, s vlastním textem aplikace pro každý posuvník a každý preset. Aplikace má o několik bloků více, než pokrývá tento průvodce.
 
 ### Gain (úprava úrovně)
 
@@ -447,14 +447,14 @@ Zvyšuje nebo snižuje úroveň v jednom bodě řetězce.
 
 | Preset | Co dělá |
 |---|---|
-| **Mains Hum 60** | Odstraní 60Hz elektrický hum (severoamerická síť). Neutrální výchozí bod. |
-| **Mains Hum 50** | Odstraní 50Hz elektrický hum (evropská a jiná síť). |
+| **Hum 60 Hz** | Odstraní 60Hz elektrický hum (severoamerická síť). Neutrální výchozí bod. |
+| **Hum 50 Hz** | Odstraní 50Hz elektrický hum (evropská a jiná síť). |
 | **Rumble** | Odřeže nízkofrekvenční dunění nebo rezonanci bez ztenčení celého spodku. |
 | **Mud** | Vydlabe zabahnění nízkých středů pro čistší, zřetelnější zvuk. |
 | **Boxy** | Odstraní hranaté troubení středů. |
 | **Harsh** | Zkrotí drsnou, pronikavou špičku v horních středech. |
 
-### Peaking (parametrické EQ pásmo)
+### Parametric EQ (pásmo Peaking)
 
 | Ovládání | Co dělá | Rozsah (výchozí) |
 |---|---|---|
@@ -533,7 +533,7 @@ Zvyšuje nebo snižuje úroveň v jednom bodě řetězce.
 | Preset | Co dělá |
 |---|---|
 | **Vintage** | Jemný pokles kvality, jako raný digitální sampler. |
-| **LoFi** | Klasické 8bitové lo-fi na poloviční frekvenci. Zrnité a retro. |
+| **Lo-Fi** | Klasické 8bitové lo-fi na poloviční frekvenci. Zrnité a retro. |
 | **Crunch** | Silnější drcení se slyšitelnou chrupavou hranou. |
 | **Gritty** | Hrubé a drsné. Kroky mezi úrovněmi jsou zjevné. |
 | **Destroy** | Extrémní redukce. Drsné, zlomené, sotva rozpoznatelné. |
@@ -602,7 +602,7 @@ Zvyšuje nebo snižuje úroveň v jednom bodě řetězce.
 
 ## Jak to celé funguje pod kapotou (jednoduchá verze)
 
-- **Enginy:** vyberete si jeden v Nastavení > Audio přehrávač > Přehrávací engine: **Standard** (systémový), **Universal** (FFmpeg) nebo **Sound FX** (**engine BASS™** od [Un4seen Developments](https://www.un4seen.com/)). Engine, který zvolíte, rozhoduje o tom, které formáty se přehrají, a efekty, ekvalizér a DSP řetězec běží pouze v enginu Sound FX.
+- **Enginy:** vyberete si jeden v Nastavení > Audio přehrávač > Obecné > Přehrávací modul: **Standardní** (systémový), **Univerzální** (FFmpeg) nebo **Zvukové efekty** (**engine BASS™** od [Un4seen Developments](https://www.un4seen.com/)). Engine, který zvolíte, rozhoduje o tom, které formáty se přehrají, a efekty a DSP řetězec běží pouze v enginu Zvukové efekty. Ekvalizér funguje v každém enginu.
 - **Formáty:** engine BASS™ přidává FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus a modulovou (tracker) hudbu navíc k systémovým a FFmpeg formátům.
 - **Efekty:** ekvalizér, kompresor a většina efektů používají doplňky efektů BASS™. Freeverb je reverb Freeverb. Chorus, Flanger a Distortion používají klasické efekty ve stylu DirectX s vlastními ovládacími prvky.
 - **Normalizace hlasitosti:** živý vyrovnávač hlasitosti **EBU R128** (standard hlasitosti používaný ve vysílání a streamování).
@@ -621,10 +621,10 @@ Protože to celé běží živě, zatímco hudba hraje, efekty:
 
 **Každodenní poslech**
 
-- **Více basů, čistě:** Ekvalizér > Bass Booster, poté snižte Preamplifier o 1 až 2 dB. Nebo přidejte DSP Low Shelf na Bass Boost.
+- **Více basů, čistě:** Ekvalizér > Bass Booster, poté snižte Předzesilovač o 1 až 2 dB. Nebo přidejte DSP Low Shelf na Bass Boost.
 - **Vyrovnaná hlasitost napříč smíšeným playlistem:** Normalizace hlasitosti > Standard, plus Compressor > Soft.
 - **Jemné celkové vyleštění:** Compressor > Transparent, plus Normalizace hlasitosti > Light.
-- **Čistší vokály:** Ekvalizér > Vocal Booster, nebo blok DSP Peaking na Vocal Boost.
+- **Čistší vokály:** Ekvalizér > Vocal Booster, nebo blok DSP Parametric EQ na Vocal Boost.
 - **Plnější zvuk na malých reproduktorech telefonu:** Ekvalizér > Small Speakers.
 
 **Sluchátka**
@@ -642,23 +642,23 @@ Protože to celé běží živě, zatímco hudba hraje, efekty:
 
 **Řešení problémů**
 
-- **Zkrocení drsné, jasné nahrávky:** Ekvalizér > Treble Reducer, nebo blok DSP Peaking na Tame Harsh.
-- **Odstranění elektrického humu:** DSP řetězec > Notch > Mains Hum 60 (nebo Mains Hum 50 v Evropě).
+- **Zkrocení drsné, jasné nahrávky:** Ekvalizér > Treble Reducer, nebo blok DSP Parametric EQ na Tame Harsh.
+- **Odstranění elektrického humu:** DSP řetězec > Notch > Hum 60 Hz (nebo Hum 50 Hz v Evropě).
 - **Těsnější, čistší basy:** DSP High Pass > Tighten, k odřezání dunivého nízkého pásma.
-- **Méně dunění v mixu s těžkými basy:** DSP Low Shelf > Trim Bass, nebo Peaking > De-Boom.
+- **Méně dunění v mixu s těžkými basy:** DSP Low Shelf > Trim Bass, nebo Parametric EQ > De-Boom.
 
 **Kreativní a zábavné**
 
 - **Teplý, prostorný pocit:** Freeverb > Hall, udrženo nízko.
 - **Snové, prostorné kytary:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** DSP řetězec > Bit Crusher (LoFi) do Soft Clip (Warm).
+- **Retro lo-fi:** DSP řetězec > Bit Crusher (Lo-Fi) do Soft Clip (Warm).
 - **Funkový pohyb na elektronických skladbách:** Auto Wah > Funky, nebo Phaser > Fast.
 - **Klasický sweep tryskového letadla:** Flanger > Jet.
 
 ## Časté dotazy
 
 {{% ls-details title="Jaký zvukový engine Flacbox používá?" closed="true" %}}
-Zvolíte si jeden přehrávací engine v Nastavení > Audio přehrávač: Standard (systémový engine Apple), Universal (engine FFmpeg) nebo Sound FX (engine BASS™ od Un4seen Developments, un4seen.com). Engine, který zvolíte, rozhoduje o tom, které formáty souborů se přehrají. Sound FX je ten, který přehrává další formáty jako FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus a hudbu MOD nebo tracker music, a je jediným enginem, který poskytuje živé efekty, 10pásmový ekvalizér a DSP řetězec. Chcete-li používat efekty, nastavte přehrávací engine na Sound FX.
+Zvolíte si jeden Přehrávací modul v Nastavení > Audio přehrávač > Obecné: Standardní (systémový engine Apple), Univerzální (engine FFmpeg) nebo Zvukové efekty (engine BASS™ od Un4seen Developments, un4seen.com). Engine, který zvolíte, rozhoduje o tom, které formáty souborů se přehrají. Zvukové efekty jsou ten engine, který přehrává další formáty jako FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus a hudbu MOD nebo tracker music, a je jediným enginem, který poskytuje živé efekty a DSP řetězec. 10pásmový ekvalizér funguje s každým enginem. Chcete-li používat efekty, nastavte Přehrávací modul na Zvukové efekty.
 {{% /ls-details %}}
 
 {{% ls-details title="Umí Flacbox přehrávat MOD, XM, IT a další tracker nebo modulovou hudbu?" closed="true" %}}
@@ -674,19 +674,19 @@ Ano. Flacbox přehrává soubory DSD (DSF a DFF) přes engine BASS™ pomocí DS
 {{% /ls-details %}}
 
 {{% ls-details title="Co je preset?" closed="true" %}}
-Preset je připravené nastavení efektu. Místo abyste sami pohybovali posuvníky, klepnete na preset a zvuk se změní podle něj. Každý efekt ve Flacboxu má několik presetů a tento průvodce uvádí, co každý dělá. Pokud po výběru presetu pohnete posuvníkem, efekt zobrazí „Manual“, aby vám řekl, že nyní používá vaše vlastní hodnoty.
+Preset je připravené nastavení efektu. Místo abyste sami pohybovali posuvníky, klepnete na preset a zvuk se změní podle něj. Každý efekt ve Flacboxu má několik presetů a tento průvodce uvádí, co každý dělá. Pokud po výběru presetu pohnete posuvníkem, efekt zobrazí „Ruční“, aby vám řekl, že nyní používá vaše vlastní hodnoty.
 {{% /ls-details %}}
 
-{{% ls-details title="Jak otevřu audio efekty ve Flacboxu?" closed="true" %}}
-Otevřete přehrávač Now Playing, klepněte na tlačítko ⋯ (Další akce) a zvolte Audio efekty. Nebo přejděte na Nastavení > Audio přehrávač > Audio efekty. Klepněte na efekt, zapněte jeho vypínač a vyberte preset, nebo otevřete posuvníky k doladění.
+{{% ls-details title="Jak otevřu zvukové efekty ve Flacboxu?" closed="true" %}}
+Otevřete přehrávač Now Playing, klepněte na tlačítko ⋯ (Další akce) a zvolte Zvukové efekty. Nebo přejděte na Nastavení > Audio přehrávač > Zvukové efekty. Klepněte na efekt, zapněte jeho vypínač a vyberte preset, nebo otevřete posuvníky k doladění.
 {{% /ls-details %}}
 
 {{% ls-details title="Kde je ekvalizér a jaká jsou nejlepší nastavení?" closed="true" %}}
-Přejděte na Nastavení > Audio přehrávač > Audio ekvalizér. Má 10 pásem od 32 Hz do 16 kHz, každé od -12 do +12 dB, plus Preamplifier od -24 do +24 dB a 22 presetů. Pro více basů použijte Bass Booster. Pro čistší hlasy použijte Vocal Booster nebo Pop. Pro jasnější zvuk použijte Treble Booster. Poté upravte jednotlivá pásma podle chuti.
+Přejděte na Nastavení > Audio přehrávač > Zvukový ekvalizér. Má 10 pásem od 32 Hz do 16 kHz, každé od -12 do +12 dB, plus Předzesilovač od -24 do +24 dB a 22 presetů. Pro více basů použijte Bass Booster. Pro čistší hlasy použijte Vocal Booster nebo Pop. Pro jasnější zvuk použijte Treble Booster. Poté upravte jednotlivá pásma podle chuti.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zesílím basy ve Flacboxu?" closed="true" %}}
-Dva snadné způsoby. V Audio ekvalizéru vyberte Bass Booster (nebo zvedněte pásma 32 Hz a 64 Hz o pár dB). Nebo v Zpracování signálu přidejte blok Low Shelf nastavený na Bass Boost. V obou případech snižte Preamplifier nebo přidejte blok Gain o 1 až 2 dB, aby basy zůstaly čisté a nezkreslovaly.
+Dva snadné způsoby. Ve Zvukovém ekvalizéru vyberte Bass Booster (nebo zvedněte pásma 32 Hz a 64 Hz o pár dB). Nebo v Zpracování signálu přidejte blok Low Shelf nastavený na Bass Boost. V obou případech snižte Předzesilovač nebo přidejte blok Gain o 1 až 2 dB, aby basy zůstaly čisté a nezkreslovaly.
 {{% /ls-details %}}
 
 {{% ls-details title="Který preset ekvalizéru je nejlepší pro mou hudbu?" closed="true" %}}
@@ -710,7 +710,7 @@ Je to vlastní rack v Nastavení > Audio přehrávač > Zpracování signálu. P
 {{% /ls-details %}}
 
 {{% ls-details title="Jaký je rozdíl mezi ekvalizérem, efekty a DSP řetězcem?" closed="true" %}}
-Ekvalizér je jednoduché 10pásmové řízení tónu. Audio efekty jsou připravené nástroje (kompresor, reverb, echo atd.) s presety. DSP řetězec je místo, kde si stavíte vlastní pořadí efektů z jednotlivých bloků. Všechny tři můžete spustit současně.
+Ekvalizér je jednoduché 10pásmové řízení tónu. Zvukové efekty jsou připravené nástroje (kompresor, reverb, echo atd.) s presety. DSP řetězec je místo, kde si stavíte vlastní pořadí efektů z jednotlivých bloků. Všechny tři můžete spustit současně.
 {{% /ls-details %}}
 
 {{% ls-details title="Mění nebo poškozují efekty mé hudební soubory?" closed="true" %}}
@@ -725,7 +725,7 @@ Ano. Každý efekt má vlastní vypínač a neexistuje žádný hlavní vypína�
 Efekt je vypnutý. Zapněte jeho vypínač v horní části editoru, abyste ovládací prvky mohli používat. Každý efekt je ve výchozím stavu vypnutý.
 {{% /ls-details %}}
 
-{{% ls-details title="Co znamená označení Manual?" closed="true" %}}
+{{% ls-details title="Co znamená označení Ruční?" closed="true" %}}
 Znamená to, že jste pohnuli posuvníkem pryč od presetu, takže efekt nyní používá vaše vlastní vlastní hodnoty místo pojmenovaného presetu. Každý posuvník má tlačítko reset a opětovný výběr presetu nahradí vaše ruční hodnoty.
 {{% /ls-details %}}
 
@@ -738,7 +738,7 @@ Ano. Efekty běží uvnitř enginu BASS™, takže se uplatní na lokální soub
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu změnit kvalitu zvukového výstupu?" closed="true" %}}
-Ano. V Nastavení > Audio přehrávač můžete nastavit výstupní vzorkovací frekvenci, počet kanálů a velikost bufferu, aby odpovídaly vašim sluchátkům, reproduktorům nebo DAC.
+Ano. V Nastavení > Audio přehrávač > Obecné můžete nastavit výstupní vzorkovací frekvenci, počet kanálů a velikost bufferu, aby odpovídaly vašim sluchátkům, reproduktorům nebo DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaké je dobré výchozí nastavení pro sluchátka?" closed="true" %}}

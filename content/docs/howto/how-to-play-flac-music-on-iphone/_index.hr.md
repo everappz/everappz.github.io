@@ -40,9 +40,9 @@ Flacbox je besplatan za preuzimanje i radi na iPhoneu, iPadu i Macu.
 
 Odaberite način koji vam je najlakši:
 
-- **Wi-Fi Drive** — otvorite Povezivanja, zatim Računalo, pa Poveži se putem Wi-Fija, i povucite datoteke iz bilo kojeg preglednika na računalu. Pogledajte [vodič za Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+- **Wi-Fi Drive** — otvorite Veze, zatim Računalo, pa Poveži se putem Wi-Fija, i povucite datoteke iz bilo kojeg preglednika na računalu. Pogledajte [vodič za Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 - **Pohrana u oblaku** — povežite iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive i još 20, a zatim reproducirajte streamingom izravno iz oblaka.
-- **NAS ili računalo** — povežite se putem SMB, WebDAV, DLNA, FTP, SFTP ili NFS (Synology, QNAP, WD My Cloud, Time Capsule ili bilo koji Samba dijeljeni resurs). Cijeli popis nalazi se u [vodiču za Povezivanja](/docs/guide/flacbox/flacbox-guide-connections).
+- **NAS ili računalo** — povežite se putem SMB, WebDAV, DLNA, FTP, SFTP ili NFS (Synology, QNAP, WD My Cloud, Time Capsule ili bilo koji Samba dijeljeni resurs). Cijeli popis nalazi se u [vodiču za Veze](/docs/guide/flacbox/flacbox-guide-connections).
 - **USB memorijski pogon** — priključite SanDisk iXpand ili bilo koji vanjski čitač i reproducirajte [izravno s pogona](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), bez uvoza.
 - **Dijeljenje datoteka putem iTunesa ili Findera** — preko Lightning ili USB-C kabela.
 
@@ -54,7 +54,7 @@ Vaše se pjesme pojavljuju u biblioteci s oznakama i omotima pročitanima iz sam
 
 Flacbox je izgrađen za ljude kojima je stalo do kvalitete zvuka, a ne samo do povremenog slušanja:
 
-- **Frekvencija uzorkovanja** — reproducira od 8 kHz do 384 kHz, s višekanalnim izlazom od 1 do 7 kanala (do 5.1 i ITU BS.775-1).
+- **Uzorkovna frekvencija** — reproducira od 8 kHz do 384 kHz, s višekanalnim izlazom od 1 do 7 kanala (do 5.1 i ITU BS.775-1).
 - **Podrška za USB DAC** — sve iznad 48 kHz reproducira se u svojoj pravoj rezoluciji putem USB DAC-a. Preko vlastitog izlaza iPhonea, iOS ponovno uzorkuje zvuk kao što to čini za svaku aplikaciju, pa je DAC način da dobijete bit-perfect hi-res.
 - **Podesivi izlaz** — postavite frekvenciju uzorkovanja, broj kanala i trajanje IO međuspremnika (oko 5 ms za hi-res s niskom latencijom) u Postavke, zatim Audio reproduktor.
 - **Visina i brzina** — fina korekcija visine tona, uz brzinu reprodukcije od 0.02× do 3.00×.
@@ -71,11 +71,11 @@ To je ukupno više od 120 formata, što pokriva gotovo sve u modernoj glazbenoj 
 
 ## Tri audio pogona, uključujući BASS pogon
 
-Pogon reprodukcije možete odabrati u Postavke, zatim Audio reproduktor, pa Audio kodek:
+Mehanizam reprodukcije možete odabrati u Postavke, zatim Audio reproduktor, zatim Općenito, pa Mehanizam reprodukcije:
 
-- **System Codec + FFmpeg** — maksimalna kompatibilnost i stabilnost.
-- **FFmpeg** — prisiljava FFmpeg putanju, čime se otključava korekcija visine tona i prilagođena izlazna frekvencija uzorkovanja.
-- **BASS™ pogon** — profesionalna jezgra reprodukcije dodana u [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Otključava audio efekte u stvarnom vremenu, DSP procesor, glazbeni vizualizator, tracker i MOD reprodukciju te ponovno uzorkovanje visoke kvalitete. Dodaje i neovisnu kontrolu visine tona (±60 semitones) i kontrolu tempa (0.1× do 4×).
+- **Standardno** — maksimalna kompatibilnost i stabilnost.
+- **Univerzalno** — prisiljava FFmpeg putanju, čime se otključava korekcija visine tona i prilagođena izlazna frekvencija uzorkovanja.
+- **Zvučni efekti** — BASS™ profesionalna jezgra reprodukcije dodana u [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Otključava audio efekte u stvarnom vremenu, DSP procesor, glazbeni vizualizator, tracker i MOD reprodukciju te ponovno uzorkovanje visoke kvalitete. Dodaje i neovisnu kontrolu visine tona (±60 semitones) i kontrolu tempa (0.1× do 4×).
 
 ## 10-pojasni ekvilizator, pojačanje basa i pretpojačalo
 
@@ -119,7 +119,7 @@ Kada želite glazbu sa sobom, ugrađeni upravitelj preuzimanja sprema cijele pop
 
 - **Organizirana biblioteka** — grupirana po Pjesmama, Albumima, Izvođačima albuma, Izvođačima, Žanrovima i Skladateljima, uz brzo pretraživanje koje radi izvan mreže.
 - **Uređivač ID3 oznaka** — popravite neuredne metapodatke i pokvarena kodiranja (ćirilica, japanski, kineski) i upišite promjene natrag u datoteku.
-- **Popisi pjesama** — izradite, presložite, uvezite i izvezite M3U, M3U8 i CUE te ih učinite dostupnima izvan mreže.
+- **Popisi za reprodukciju** — izradite, presložite, uvezite i izvezite M3U, M3U8 i CUE te ih učinite dostupnima izvan mreže.
 - **Apple CarPlay** — namjenski zaslon u automobilu za biblioteku, oblak, lokalnu i glazbu izvan mreže, s ekvilizatorom na raspolaganju.
 - **AirPlay 2 i Chromecast** — emitirajte na HomePod, Apple TV i zvučnike s podrškom za Cast.
 - **Alati za audioknjige** — više zabilješki, podesiva brzina, mjerač vremena za spavanje i nastavak od mjesta na kojem ste stali.

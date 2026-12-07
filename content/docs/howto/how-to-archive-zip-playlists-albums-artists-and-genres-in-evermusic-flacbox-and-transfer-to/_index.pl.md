@@ -18,7 +18,7 @@ Ten kompleksowy przewodnik przeprowadzi Cię przez proces archiwizacji (ZIP) lis
 
 ### 1. Archiwizacja listy odtwarzania
 
-**1. Otwórz sekcję Listy odtwarzania:** Uruchom aplikację i przejdź do sekcji list odtwarzania.
+**1. Otwórz sekcję Playlisty:** Uruchom aplikację i przejdź do sekcji list odtwarzania.
 
 **2. Wybierz listę odtwarzania:** Wybierz listę odtwarzania, którą chcesz zarchiwizować.
 
@@ -41,7 +41,7 @@ Ten kompleksowy przewodnik przeprowadzi Cię przez proces archiwizacji (ZIP) lis
 
 ### 2. Monitorowanie postępu archiwizacji
 
-- Otwórz sekcję **Pliki lokalne** i przejdź do **Transfery plików**, aby śledzić postęp pobierania plików listy odtwarzania.
+- Otwórz sekcję **Pliki lokalne** i przejdź do **Transfer plików**, aby śledzić postęp pobierania plików listy odtwarzania.
 
 ![Obraz](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
@@ -78,8 +78,8 @@ Dotykając wygenerowanego pliku M3U, możesz zobaczyć wszystkie utwory listy od
 1. Przenieś lub prześlij archiwum na nowe urządzenie.
 2. Otwórz aplikację na nowym urządzeniu i znajdź archiwum w katalogu lokalnym.
 3. Dotknij archiwum, aby rozpakować jego zawartość.
-4. Przejdź do sekcji **Listy odtwarzania**:
-   - Dotknij **Więcej akcji** i wybierz **Importuj listę odtwarzania z pliku**.
+4. Przejdź do sekcji **Playlisty**:
+   - Dotknij **Więcej akcji** i wybierz **Importuj playlistę**.
 
 ![Obraz](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

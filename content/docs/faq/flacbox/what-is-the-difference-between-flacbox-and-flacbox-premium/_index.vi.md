@@ -32,10 +32,10 @@ Phiên bản miễn phí của ứng dụng cung cấp một lần mua vĩnh vi�
 ## Chia Sẻ Giao Dịch Mua Giữa iOS và Mac
 Các giao dịch mua vĩnh viễn và đăng ký được chia sẻ giữa iOS và Mac, sử dụng iCloud để đồng bộ hóa thông tin này. Nếu bạn có phiên bản premium trên thiết bị iOS, hãy đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud được bật. Khởi động ứng dụng trên iOS và chờ một phút để thông tin mua hàng của bạn tải lên iCloud.
 
-Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua" trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Chờ một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản premium sẽ tự động kích hoạt trên Mac.
+Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua hàng" trong cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS. Chờ một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản premium sẽ tự động kích hoạt trên Mac.
 
 ## Khôi Phục trên Thiết Bị iOS Mới
-Để khôi phục giao dịch mua trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, hãy kiểm tra xem thiết bị có kết nối với cùng tài khoản iTunes đã được sử dụng để mua hàng không, và đảm bảo iCloud được bật.
+Để khôi phục giao dịch mua trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua hàng". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, hãy kiểm tra xem thiết bị có kết nối với cùng tài khoản iTunes đã được sử dụng để mua hàng không, và đảm bảo iCloud được bật.
 
 {{< figure
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-restore-purchases.webp"
@@ -50,17 +50,6 @@ Sau khi nâng cấp ứng dụng, bạn sẽ thấy màn hình trạng thái Pre
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-you-are-using-premium.webp"
   alt="Flacbox You Are Using Premium"
   caption="Flacbox You Are Using Premium"
-  width="600"
->}}
-
-## Dùng Thử Premium Miễn Phí
-
-Ngoài ra, có một cơ hội trong thời gian giới hạn để "**Dùng thử Premium miễn phí**". Bạn có thể truy cập tính năng này qua menu "Dùng thử Premium miễn phí". Bằng cách chỉ cần xem quảng cáo hoặc giới thiệu ứng dụng cho bạn bè, bạn có thể mở khóa phiên bản Premium miễn phí trong thời gian khuyến mãi này. Điều này cung cấp cho bạn cơ hội trải nghiệm các tính năng premium mà không cần cam kết tài chính.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
   width="600"
 >}}
 

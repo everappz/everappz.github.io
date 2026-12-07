@@ -32,7 +32,7 @@ To connect a cloud storage service:
 
 - Go to the **Connections**
 
-- Tap **Connect to Cloud Storage**
+- Tap **Connect a Cloud Storage**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connect To Cloud Storage" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -100,7 +100,7 @@ Evertag provides two editing modes:
 
 - **Batch mode**  
   - Edit multiple files at once and apply shared metadata.  
-  - To activate, scroll to the bottom and tap **Edit several files simultaneously**.
+  - To activate, scroll to the bottom and tap **Edit files simultaneously**.
 
 ## Single-File Mode
 
@@ -129,20 +129,20 @@ After editing, tap **Save** to apply changes.
 
 Here’s how to add or update **Unsynced Lyrics** embedded in your audio files using the Evertag app.
 
-### Tap the "Lyrics Unsynced" Text Field
+### Tap the "Lyrics" Text Field
 
-In **Extended Tags** mode, scroll down and tap the **Lyrics Unsynced** text field.
+In **Extended Tags** mode, scroll down and tap the **Lyrics** text field.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Lyrics Unsynced Text Field" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Lyrics Text Field" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Audio files that support **ID3 tags** (such as `.mp3` or `.wav`) allow you to add lyrics in multiple languages. If you are editing an ID3-tagged file, Evertag enables full multi-language support.  
-> For other formats (e.g., FLAC, M4A), only a single lyrics entry is supported. After tapping the **Lyrics Unsynced** field, you'll be able to add or edit the lyrics content.
+> For other formats (e.g., FLAC, M4A), only a single lyrics entry is supported. After tapping the **Lyrics** field, you'll be able to add or edit the lyrics content.
 
 ### Add a New Page (ID3 Tags Only)
 
-If you're editing ID3 tags, the next screen will show an **Add New Page** button. Tap it to begin adding a new lyrics entry.
+If you're editing ID3 tags, the next screen will show an **Add a New Page** button. Tap it to begin adding a new lyrics entry.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Add New Lyrics Page" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

@@ -28,7 +28,7 @@ Per iniziare il tuo viaggio nel mondo della musica locale sul tuo iPhone e Mac, 
 
 ## Passo 2: Riprodurre file locali sul tuo dispositivo
 
-Una volta installata l'applicazione, apri la schermata "File locali" e scorri verso il basso fino alla sezione "File su questo iPhone". Da lì, scegli "Apri file..." se devi selezionare diversi file audio o "Apri cartella..." se vuoi scegliere una cartella musicale. L'app scansionerà il contenuto della cartella e tutti i file audio trovati saranno selezionati.
+Una volta installata l'applicazione, apri la schermata "File locali" e scorri verso il basso fino alla sezione "File su questo iPhone". Da lì, scegli "Aprire i file..." se devi selezionare diversi file audio o "Aprire una cartella..." se vuoi scegliere una cartella musicale. L'app scansionerà il contenuto della cartella e tutti i file audio trovati saranno selezionati.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,11 +40,11 @@ Naviga fino alla tua cartella musicale e tocca "Apri" per confermare la selezion
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-In alternativa, se hai scelto "Apri file..." inizialmente, seleziona i file che desideri aprire e tocca "Apri" per confermare la tua selezione.
+In alternativa, se hai scelto "Aprire i file..." inizialmente, seleziona i file che desideri aprire e tocca "Apri" per confermare la tua selezione.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Dopo aver toccato "Apri", apparirà un lettore audio a schermo intero e i file saranno aggiunti alla coda del lettore. Questi file verranno riprodotti direttamente dalla posizione selezionata senza essere copiati nel bundle dell'applicazione. Se preferisci copiare i file nell'applicazione ogni volta che li apri, naviga su **Impostazioni** - "Gestore file" - "Copia file durante l'apertura" e seleziona "Copia sempre i file durante l'apertura".
+Dopo aver toccato "Apri", apparirà un lettore audio a schermo intero e i file saranno aggiunti alla coda del lettore. Questi file verranno riprodotti direttamente dalla posizione selezionata senza essere copiati nel bundle dell'applicazione. Se preferisci copiare i file nell'applicazione ogni volta che li apri, naviga su **Impostazioni** - "Gestore file" - "All'apertura di file esterni in questa app" e seleziona "Copiare sempre i file all'apertura".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -54,7 +54,7 @@ Puoi semplificare il processo aggiungendo una cartella sul tuo dispositivo ai tu
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-Tocca il pulsante **Altre azioni** (rappresentato da tre puntini) nell'angolo in alto a destra e seleziona la voce di menu "Aggiungi cartella".
+Tocca il pulsante **Altre azioni** (rappresentato da tre puntini) nell'angolo in alto a destra e seleziona la voce di menu "Aggiungere cartella".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
@@ -74,11 +74,11 @@ La tua cartella sarà aggiunta ai "File preferiti", offrendoti un accesso rapido
 
 Se vuoi fare più che semplicemente riprodurre file audio sul tuo iPhone o iPad e preferisci organizzarli nella tua Libreria musicale, segui questi passaggi:
 
-1. Apri la schermata "Libreria musicale".
+1. Apri la schermata "Libreria".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Tocca il pulsante con i tre puntini nell'angolo in alto a destra e seleziona "+ Aggiungi musica".
+2. Tocca il pulsante con i tre puntini nell'angolo in alto a destra e seleziona "+ Aggiungere file".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Se vuoi fare più che semplicemente riprodurre file audio sul tuo iPhone o iPad 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Apri file..."
+4. Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Aprire i file..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -112,7 +112,7 @@ Per aggiungere file locali sul tuo dispositivo a una playlist, segui questi pass
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Apri file..."
+6. Scorri verso il basso fino alla sezione "File su questo iPhone" e tocca "Aprire i file..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic riproduce MP3, WAV, AAC, M4A e altri formati standard. Flacbox aggiung
 {{% /ls-details %}}
 
 {{% ls-details title="Queste app copiano i file nella memoria dell'app?" closed="true" %}}
-Per impostazione predefinita, i file vengono riprodotti dalla loro posizione originale senza essere copiati. Per modificare questo comportamento, abilita "Copia sempre i file durante l'apertura" in **Impostazioni** > Gestore file.
+Per impostazione predefinita, i file vengono riprodotti dalla loro posizione originale senza essere copiati. Per modificare questo comportamento, abilita "Copiare sempre i file all'apertura" in **Impostazioni** > Gestore file.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso organizzare la musica locale per artista e album?" closed="true" %}}

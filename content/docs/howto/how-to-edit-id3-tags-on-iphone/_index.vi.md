@@ -60,7 +60,7 @@ Trong menu bật lên, chọn 'Chỉnh sửa thẻ âm thanh.'
 
 ## Chỉnh sửa thẻ  
 
-Trên màn hình 'Trình chỉnh sửa thẻ', sửa đổi các trường siêu dữ liệu như Tiêu đề, Nghệ sĩ, Album, Năm, Bình luận, Số bài, Thể loại.   
+Trên màn hình 'Trình chỉnh sửa thẻ âm thanh', sửa đổi các trường siêu dữ liệu như Tiêu đề, Nghệ sĩ, Album, Năm, Bình luận, Số bài, Thể loại.   
 
 Sau khi chỉnh sửa xong, nhấn nút 'Lưu' để lưu các thay đổi.
 
@@ -86,7 +86,7 @@ Bạn có thể chỉnh sửa thẻ âm thanh cho các tệp được lưu **tr�
 {{< ls-card title="" subtitle="Tệp trên thiết bị này" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- Nhấn **"Kết nối thư mục"**.
+- Nhấn **"Kết nối một thư mục"**.
 
 - Trong trình chọn thư mục, chọn thư mục bạn muốn truy cập và nhấn **"Mở"** để xác nhận.
 
@@ -151,7 +151,7 @@ Xóa tất cả trường siêu dữ liệu của tệp. Hữu ích khi bắt đ
 
 ## Cài đặt trình chỉnh sửa thẻ
 
-Điều hướng đến **Cài đặt → Trình chỉnh sửa thẻ** để tùy chỉnh hành vi.
+Điều hướng đến **Cài đặt → Trình chỉnh sửa thẻ âm thanh** để tùy chỉnh hành vi.
 
 ### Thu phóng ảnh bìa album
 
@@ -174,10 +174,10 @@ Bỏ qua cập nhật tệp đám mây — thay đổi chỉ áp dụng cục b�
 
 Chọn điều gì xảy ra với bản sao tải xuống cục bộ của tệp đám mây sau khi chỉnh sửa:
 
-- **Luôn xóa tệp đã tải**  
+- **Luôn xóa tệp đã tải xuống**  
   Xóa bản sao cục bộ sau khi lưu thay đổi.
 
-- **Không xóa tệp đã tải**  
+- **Không xóa tệp đã tải xuống**  
   Giữ tệp đã tải trên thiết bị sau khi chỉnh sửa.
 
 ### Nút màn hình chính

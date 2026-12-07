@@ -1,7 +1,7 @@
 ---
-title: "So verwenden Sie Klangeffekte und DSP in Flacbox: Compressor, Freeverb, Crossfeed, Echo, Lautstärkenormalisierung und mehr"
+title: "So verwendest du Klangeffekte und DSP in Flacbox: Compressor, Freeverb, Crossfeed, Echo, Lautstärkenormalisierung und mehr"
 date: 2026-07-24
-description: "Der vollständige Leitfaden zum Flacbox-Audio auf iPhone, iPad und Mac. Erfahren Sie, wie die BASS-Engine funktioniert, welche zusätzlichen Formate sie abspielt (einschließlich MOD- und Tracker-Musik sowie DSD) und was genau jeder Effekt, jeder Regler und jedes Preset mit Ihrem Klang macht, dazu der 10-Band-Equalizer und die eigene DSP-Kette."
+description: "Der vollständige Leitfaden zum Flacbox-Audio auf iPhone, iPad und Mac. Erfahre, wie die BASS-Engine funktioniert, welche zusätzlichen Formate sie abspielt (einschließlich MOD- und Tracker-Musik sowie DSD) und was genau jeder Effekt, jeder Regler und jedes Preset mit deinem Klang macht, dazu der 10-Band-Equalizer und die eigene DSP-Kette."
 keywords: ["Flacbox Audioeffekte", "Flacbox Presets erklärt", "Flacbox BASS-Engine", "BASS Audio-Bibliothek iOS", "MOD-Musikplayer iPhone", "Tracker-Musikplayer iOS", "MOD XM IT S3M abspielen iPhone", "DSD-Player iOS", "FLAC-Player iPhone", "verlustfreier Musikplayer iOS", "Flacbox Equalizer-Presets", "10-Band-Equalizer iPhone", "Lautstärkenormalisierung iPhone", "EBU R128 iOS", "Lautheitsnormalisierung Musikplayer", "Crossfeed Kopfhörer iOS", "bs2b Crossfeed", "Compressor-Presets Musikplayer", "Freeverb Hall iOS", "Echo Delay Musikplayer", "DSP-Kette Musikplayer", "Bass-Boost iPhone", "wie füge ich Effekte zu Musik hinzu Flacbox", "beste Equalizer-Einstellungen iPhone"]
 tags: ["Flacbox", "Audioeffekte", "Anleitung", "BASS", "Equalizer", "Bass-Boost", "Compressor", "Freeverb", "Crossfeed", "Echo", "Lautstärkenormalisierung", "EBU R128", "MOD-Musik", "Tracker-Musik", "DSD", "FLAC", "DSP", "Kopfhörer", "Presets"]
 readingTime: 30
@@ -11,35 +11,35 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kurze Antwort:** In Flacbox wählen Sie eine **Wiedergabe-Engine** unter **Einstellungen > Audio-Player**: **Standard** (Apples System-Engine), **Universal** (die FFmpeg-Engine) oder **Sound FX** (die **BASS™-Engine**). Die gewählte Engine bestimmt, welche Dateiformate abgespielt werden, die Wahl ist also wichtig. Die **Sound FX**-Engine spielt zusätzliche Formate, die die meisten iPhone-Apps auslassen (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus und alte **MOD- und Tracker-Musik** wie MOD, XM, IT und S3M), und sie ist die einzige Engine, die die Klangwerkzeuge antreibt: einen **10-Band-Equalizer**, **Lautstärkenormalisierung**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** und eine selbst zusammengestellte **DSP-Kette**. Um also die Effekte in diesem Leitfaden zu nutzen, stellen Sie Ihre Wiedergabe-Engine zuerst auf **Sound FX**. Jedes Werkzeug hat fertige **Presets**. Öffnen Sie sie unter **Einstellungen > Audio-Player** (Audioeffekte, Audio-Equalizer, Signalverarbeitung) oder tippen Sie im Player auf die Schaltfläche **⋯ (Weitere Aktionen)** und wählen Sie **Audioeffekte**. Nichts, was Sie hier tun, verändert jemals Ihre Dateien.
+**Kurze Antwort:** In Flacbox wählst du eine **Wiedergabe-Engine** unter **Einstellungen > Audioplayer > Allgemein**: **Standard** (Apples System-Engine), **Universell** (die FFmpeg-Engine) oder **Soundeffekte** (die **BASS™-Engine**). Die gewählte Engine bestimmt, welche Dateiformate abgespielt werden, die Wahl ist also wichtig. Die **Soundeffekte**-Engine spielt zusätzliche Formate, die die meisten iPhone-Apps auslassen (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus und alte **MOD- und Tracker-Musik** wie MOD, XM, IT und S3M), und sie ist die einzige Engine, die die Klangwerkzeuge antreibt: einen **10-Band-Equalizer**, **Lautstärke normalisieren**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** und eine selbst zusammengestellte **DSP-Kette**. Um also die Effekte in diesem Leitfaden zu nutzen, stelle deine Wiedergabe-Engine zuerst auf **Soundeffekte**. Jedes Werkzeug hat fertige **Presets**. Öffne sie unter **Einstellungen > Audioplayer** (Audioeffekte, Audio-Equalizer, Signalverarbeitung) oder tippe im Player auf die Schaltfläche **⋯ (Weitere Aktionen)** und wähle **Audioeffekte**. Nichts, was du hier tust, verändert jemals deine Dateien.
 
-> Die Erklärungen zu Reglern und Presets unten sind dieselben kurzen Beschreibungen, die Flacbox Ihnen in der App zeigt, angereichert mit etwas zusätzlichem Hintergrund, damit Sie das Gesamtbild haben, bevor Sie tippen.
+> Die Erklärungen zu Reglern und Presets unten sind dieselben kurzen Beschreibungen, die Flacbox dir in der App zeigt, angereichert mit etwas zusätzlichem Hintergrund, damit du das Gesamtbild hast, bevor du tippst.
 
-## So lesen Sie diesen Leitfaden
+## So liest du diesen Leitfaden
 
 Jedes Werkzeug funktioniert auf die gleiche Weise:
 
-1. **Einschalten.** Jeder Effekt hat seinen eigenen Ein/Aus-Schalter. Zu Beginn sind alle aus. Sie können so viele gleichzeitig einschalten, wie Sie möchten.
-2. **Preset wählen.** Ein Preset ist eine fertige Einstellung. Tippen Sie eines an, und der Klang ändert sich sofort. Dieser Leitfaden listet auf, was **jedes** Preset bewirkt.
-3. **Feinabstimmung (optional).** Öffnen Sie die Regler, um von Hand anzupassen. Sobald Sie einen Regler bewegen, zeigt der Effekt **Manuell** an, damit Sie wissen, dass Sie das Preset verlassen haben. Jeder Regler hat eine Zurücksetzen-Schaltfläche.
+1. **Einschalten.** Jeder Effekt hat seinen eigenen Ein/Aus-Schalter. Zu Beginn sind alle aus. Du kannst so viele gleichzeitig einschalten, wie du möchtest.
+2. **Preset wählen.** Ein Preset ist eine fertige Einstellung. Tippe eines an, und der Klang ändert sich sofort. Dieser Leitfaden listet auf, was **jedes** Preset bewirkt.
+3. **Feinabstimmung (optional).** Öffne die Regler, um von Hand anzupassen. Sobald du einen Regler bewegst, zeigt der Effekt **Manuell** an, damit du weißt, dass du das Preset verlassen hast. Jeder Regler hat eine Zurücksetzen-Schaltfläche.
 
-Nichts wird in Ihre Dateien gespeichert. Dies sind Live-Effekte. Schalten Sie einen Effekt aus, und Ihr Originalklang kehrt sofort zurück.
+Nichts wird in deine Dateien gespeichert. Dies sind Live-Effekte. Schalte einen Effekt aus, und dein Originalklang kehrt sofort zurück.
 
-## Wählen Sie Ihre Wiedergabe-Engine (Sound FX hat die Effekte)
+## Wähle deine Wiedergabe-Engine (Soundeffekte hat die Effekte)
 
-Flacbox mischt keine Engines miteinander. Sie wählen **eine** unter **Einstellungen > Audio-Player > Wiedergabe-Engine**, und die gewählte Engine bestimmt, welche Dateiformate Sie abspielen können und ob die Effekte verfügbar sind. Es gibt drei Möglichkeiten, in der App unter diesen genauen Namen angezeigt:
+Flacbox mischt keine Engines miteinander. Du wählst **eine** unter **Einstellungen > Audioplayer > Allgemein > Wiedergabe-Engine**, und die gewählte Engine bestimmt, welche Dateiformate du abspielen kannst und ob die Effekte verfügbar sind. Es gibt drei Möglichkeiten, in der App unter diesen genauen Namen angezeigt:
 
 1. **Standard.** Apples eingebaute System-Engine. Nutzt Hardware-Decodierung für geringeren Batterieverbrauch.
-2. **Universal.** Die FFmpeg-Engine, die eine sehr breite Palette an Formaten öffnet.
-3. **Sound FX.** Die **BASS™-Engine**. Sie spielt verlustfreie und hochauflösende Dateien mit voller Genauigkeit ab, fügt Modul- (Tracker-)Musik hinzu und treibt jeden Effekt, den 10-Band-Equalizer und die DSP-Kette in diesem Leitfaden an.
+2. **Universell.** Die FFmpeg-Engine, die eine sehr breite Palette an Formaten öffnet.
+3. **Soundeffekte.** Die **BASS™-Engine**. Sie spielt verlustfreie und hochauflösende Dateien mit voller Genauigkeit ab, fügt Modul- (Tracker-)Musik hinzu und treibt jeden Effekt und die DSP-Kette in diesem Leitfaden an.
 
-Da jede Engine ihren eigenen Satz an Formaten unterstützt, ändern sich die Dateien, die Sie abspielen können, mit der gewählten Engine. Noch wichtiger: Die Effekte, der Equalizer und die DSP-Kette funktionieren **nur** mit der **Sound FX**-Engine, wählen Sie sie also zuerst, wenn Sie sie nutzen möchten.
+Da jede Engine ihren eigenen Satz an Formaten unterstützt, ändern sich die Dateien, die du abspielen kannst, mit der gewählten Engine. Noch wichtiger: Die Effekte und die DSP-Kette funktionieren **nur** mit der **Soundeffekte**-Engine, wähle sie also zuerst, wenn du sie nutzen möchtest. Der Equalizer funktioniert mit allen drei Engines.
 
-Sound FX baut auf **BASS™** auf, einer professionellen Audio-Bibliothek von Un4seen Developments. Mehr dazu erfahren Sie auf der Startseite unter [un4seen.com](https://www.un4seen.com/).
+Soundeffekte baut auf **BASS™** auf, einer professionellen Audio-Bibliothek von Un4seen Developments. Mehr dazu erfährst du auf der Startseite unter [un4seen.com](https://www.un4seen.com/).
 
-## Musikformate: Was die Sound FX (BASS™)-Engine hinzufügt (einschließlich MOD- und Tracker-Musik)
+## Musikformate: Was die Soundeffekte (BASS™)-Engine hinzufügt (einschließlich MOD- und Tracker-Musik)
 
-Mit ausgewählter **Sound FX (BASS™)**-Engine spielt Flacbox die untenstehenden Spezialformate zusätzlich zu den alltäglichen ab. Das Besondere ist **Modulmusik**, auch **Tracker-Musik** genannt. Eine Moduldatei ist keine normale Aufnahme. Sie enthält kleine Instrumentenklänge plus eine «Partitur», die angibt, wie sie abzuspielen sind, und Flacbox baut den Song live aus dieser Partitur nach, so wie diese Dateien gedacht waren. Normale Player können das nicht.
+Mit ausgewählter **Soundeffekte (BASS™)**-Engine spielt Flacbox die untenstehenden Spezialformate zusätzlich zu den alltäglichen ab. Das Besondere ist **Modulmusik**, auch **Tracker-Musik** genannt. Eine Moduldatei ist keine normale Aufnahme. Sie enthält kleine Instrumentenklänge plus eine «Partitur», die angibt, wie sie abzuspielen sind, und Flacbox baut den Song live aus dieser Partitur nach, so wie diese Dateien gedacht waren. Normale Player können das nicht.
 
 | Musikart | Formate | Gut zu wissen |
 |---|---|---|
@@ -49,29 +49,29 @@ Mit ausgewählter **Sound FX (BASS™)**-Engine spielt Flacbox die untenstehende
 | **Hochauflösendes DSD** | DSF, DFF | Spielt auf normaler Hardware mittels DSD über PCM. |
 | **Modernes verlustbehaftetes** | Opus, Ogg Vorbis, MP3 | Die üblichen Streaming- und Download-Typen. |
 
-Die Sound FX-Engine spielt auch die gängigen Apple-Formate (AAC, ALAC, M4A, WAV, AIFF) und Live-Streams, sodass die Effekte und der Equalizer auch bei diesen funktionieren.
+Die Soundeffekte-Engine spielt auch die gängigen Apple-Formate (AAC, ALAC, M4A, WAV, AIFF) und Live-Streams, sodass die Effekte und der Equalizer auch bei diesen funktionieren.
 
-**Warum das für Sie hilfreich ist:** Wenn Sie eine Mischung aus FLAC-Alben, hochauflösenden DSD-Dateien und einem Ordner mit alten MOD- oder XM-Tracker-Songs haben, spielt Flacbox sie alle ab, und der Equalizer und die Effekte funktionieren bei jedem einzelnen davon.
+**Warum das für dich hilfreich ist:** Wenn du eine Mischung aus FLAC-Alben, hochauflösenden DSD-Dateien und einem Ordner mit alten MOD- oder XM-Tracker-Songs hast, spielt Flacbox sie alle ab, und der Equalizer und die Effekte funktionieren bei jedem einzelnen davon.
 
-## Die drei Menüs, die Sie verwenden werden
+## Die drei Menüs, die du verwenden wirst
 
-Flacbox hält seine Klangwerkzeuge an drei Orten bereit, alle innerhalb der Audio-Player-Einstellungen. Stellen Sie zunächst sicher, dass Ihre **Wiedergabe-Engine** auf **Sound FX** eingestellt ist (Einstellungen > Audio-Player > Wiedergabe-Engine), denn die Effekte, der Equalizer und die DSP-Kette sind nur mit dieser Engine verfügbar.
+Flacbox hält seine Klangwerkzeuge an drei Orten bereit, alle innerhalb der Audio-Player-Einstellungen. Stelle zunächst sicher, dass deine **Wiedergabe-Engine** auf **Soundeffekte** eingestellt ist (Einstellungen > Audioplayer > Allgemein > Wiedergabe-Engine), denn die Effekte und die DSP-Kette sind nur mit dieser Engine verfügbar (der Equalizer funktioniert mit jeder Engine).
 
-- **Audioeffekte** (das Effekt-Rack): Öffnen Sie den Player, tippen Sie auf **⋯ (Weitere Aktionen)**, tippen Sie auf **Audioeffekte**. Oder gehen Sie zu **Einstellungen > Audio-Player > Audioeffekte**.
-- **Audio-Equalizer** (10 Bänder und Presets): **Einstellungen > Audio-Player > Audio-Equalizer**.
-- **Signalverarbeitung** (Ihre eigene DSP-Kette): **Einstellungen > Audio-Player > Signalverarbeitung**.
+- **Audioeffekte** (das Effekt-Rack): Öffne den Player, tippe auf **⋯ (Weitere Aktionen)**, tippe auf **Audioeffekte**. Oder gehe zu **Einstellungen > Audioplayer > Audioeffekte**.
+- **Audio-Equalizer** (10 Bänder und Presets): **Einstellungen > Audioplayer > Audio-Equalizer**.
+- **Signalverarbeitung** (deine eigene DSP-Kette): **Einstellungen > Audioplayer > Signalverarbeitung**.
 
-Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puffergröße** unter **Einstellungen > Audio-Player** festlegen.
+Du kannst außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puffergröße** unter **Einstellungen > Audioplayer > Allgemein** festlegen.
 
 ## Der 10-Band-Equalizer
 
-**Was er macht:** Verändert den Klangcharakter der Musik, von tiefem Bass bis zu hellen Höhen. Dies ist das beste Werkzeug für einen sauberen **Bass-Boost** oder ein helleres, klareres oberes Ende. Stellen Sie ihn sich als zehn Lautstärkeregler vor, jeder für einen anderen Ausschnitt des Klangs. Heben Sie ein Band an, um diesen Teil nach vorn zu holen, senken Sie es, um ihn zurückzunehmen. Kleine Änderungen von wenigen dB klingen meist am besten, und er wirkt auf alles, was Sie abspielen.
+**Was er macht:** Verändert den Klangcharakter der Musik, von tiefem Bass bis zu hellen Höhen. Dies ist das beste Werkzeug für einen sauberen **Bass-Boost** oder ein helleres, klareres oberes Ende. Stell ihn dir als zehn Lautstärkeregler vor, jeder für einen anderen Ausschnitt des Klangs. Hebe ein Band an, um diesen Teil nach vorn zu holen, senke es, um ihn zurückzunehmen. Kleine Änderungen von wenigen dB klingen meist am besten, und er wirkt auf alles, was du abspielst.
 
-**Wie er funktioniert:** Zehn Regler bei **32, 64, 125, 250, 500 Hz und 1, 2, 4, 8, 16 kHz**. Jeder reicht von **-12 dB (Absenkung)** bis **+12 dB (Anhebung)**. Es gibt außerdem einen **Vorverstärker** von **-24 bis +24 dB** für den Gesamtpegel. Sie können eigene Presets speichern und sie zwischen Geräten **exportieren oder importieren**.
+**Wie er funktioniert:** Zehn Regler bei **32, 64, 125, 250, 500 Hz und 1, 2, 4, 8, 16 kHz**. Jeder reicht von **-12 dB (Absenkung)** bis **+12 dB (Anhebung)**. Es gibt außerdem einen **Vorverstärker** von **-24 bis +24 dB** für den Gesamtpegel. Du kannst eigene Presets speichern und sie zwischen Geräten **exportieren oder importieren**.
 
 **Was jedes eingebaute Preset macht (22 Presets):**
 
-| Preset | Was es mit Ihrem Klang macht |
+| Preset | Was es mit deinem Klang macht |
 |---|---|
 | **Flat** | Keine Änderung. Alle Bänder auf null. Ein sauberer Ausgangspunkt. |
 | **Acoustic** | Warmer Bass und knackige, präsente Höhen. Lässt Akustikgitarren und Stimmen natürlich und lebendig wirken. |
@@ -96,33 +96,33 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Spoken Word** | Hebt den Stimmbereich an und senkt den tiefen Bass. Macht Sprache klar. |
 | **Vocal Booster** | Drückt die Mitte hoch, wo Stimmen liegen, senkt drumherum. Vocals stechen heraus. |
 
-**Tipp für Bass:** Beginnen Sie mit **Bass Booster**, und wenn es matschig klingt, ziehen Sie den Vorverstärker um 1 bis 2 dB nach unten, damit nichts verzerrt.
+**Tipp für Bass:** Beginne mit **Bass Booster**, und wenn es matschig klingt, ziehe den Vorverstärker um 1 bis 2 dB nach unten, damit nichts verzerrt.
 
-## Lautstärkenormalisierung (gleichmäßige Lautheit)
+## Lautstärke normalisieren (gleichmäßige Lautheit)
 
-**Was sie macht:** Manche Songs spielen lauter als andere, sodass Sie ständig die Lautstärke ändern. Dies lässt jeden Song von selbst etwa gleich laut spielen, damit Sie es nicht tun müssen. Sie ist perfekt für gemischte Wiedergabelisten im Zufallsmodus, die alte und neue Aufnahmen, verschiedene Alben oder verschiedene Quellen mischen, bei denen ein Titel viel lauter als der nächste sein kann.
+**Was sie macht:** Manche Songs spielen lauter als andere, sodass du ständig die Lautstärke änderst. Dies lässt jeden Song von selbst etwa gleich laut spielen, damit du es nicht tun musst. Sie ist perfekt für gemischte Wiedergabelisten im Zufallsmodus, die alte und neue Aufnahmen, verschiedene Alben oder verschiedene Quellen mischen, bei denen ein Titel viel lauter als der nächste sein kann.
 
-**Wie sie funktioniert:** Sie hört die tatsächliche Lautheit jedes Titels nach dem **EBU R128**-Standard ab (gemessen in **LUFS**, dieselbe Idee, die Streaming-Dienste verwenden) und passt dann jeden Titel an Ihr Ziel an. Sie benötigt keine Tags in Ihren Dateien und verändert das Audio nie. EBU R128 misst die Lautheit, die Ihre Ohren über den ganzen Song hinweg tatsächlich wahrnehmen, nicht nur die höchste Spitze, weshalb sie damit übereinstimmt, wie laut Titel Ihnen wirklich erscheinen. Flacbox ermittelt das live während der Wiedergabe (und prüft die Lautheit im Voraus, wenn es kann) und wendet dann eine einzige, gleichmäßige Lautstärkeänderung auf den Titel an. Die Grenze **Max. Anhebung** verhindert, dass sehr leise Aufnahmen so stark hochgezogen werden, dass sie verzerren. Da sie den Klang selbst liest, funktioniert sie bei jeder Quelle, einschließlich Cloud-Dateien, Live-Streams und Modulmusik, selbst wenn die Dateien überhaupt keine Lautheits-Tags haben.
+**Wie sie funktioniert:** Sie hört die tatsächliche Lautheit jedes Titels nach dem **EBU R128**-Standard ab (gemessen in **LUFS**, dieselbe Idee, die Streaming-Dienste verwenden) und passt dann jeden Titel an dein Ziel an. Sie benötigt keine Tags in deinen Dateien und verändert das Audio nie. EBU R128 misst die Lautheit, die deine Ohren über den ganzen Song hinweg tatsächlich wahrnehmen, nicht nur die höchste Spitze, weshalb sie damit übereinstimmt, wie laut Titel dir wirklich erscheinen. Flacbox ermittelt das live während der Wiedergabe (und prüft die Lautheit im Voraus, wenn es kann) und wendet dann eine einzige, gleichmäßige Lautstärkeänderung auf den Titel an. Die Grenze **Max boost** verhindert, dass sehr leise Aufnahmen so stark hochgezogen werden, dass sie verzerren. Da sie den Klang selbst liest, funktioniert sie bei jeder Quelle, einschließlich Cloud-Dateien, Live-Streams und Modulmusik, selbst wenn die Dateien überhaupt keine Lautheits-Tags haben.
 
 **Regler:**
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Ziel-Lautheit** | Legt die Lautheit fest, auf die jeder Titel eingepegelt wird. Höhere Werte lassen alles insgesamt lauter spielen. | -30 bis -6 LUFS (-16) |
-| **Max. Anhebung** | Begrenzt, wie stark leise Titel verstärkt werden können. Höhere Werte bringen leise Aufnahmen näher ans Ziel. | 0 bis 24 dB (12) |
+| **Target loudness** | Legt die Lautheit fest, auf die jeder Titel eingepegelt wird. Höhere Werte lassen alles insgesamt lauter spielen. | -30 bis -6 LUFS (-16) |
+| **Max boost** | Begrenzt, wie stark leise Titel verstärkt werden können. Höhere Werte bringen leise Aufnahmen näher ans Ziel. | 0 bis 24 dB (12) |
 
 **Presets:**
 
 | Preset | Was es macht |
 |---|---|
 | **Light** | Sanftes Einpegeln für gelegentliches Hören. Gleicht offensichtliche Lautstärkesprünge aus, ohne leise Titel stark hochzudrücken. |
-| **Standard** | Der Allzweck-Standard. Ein Lautheitsziel im Streaming-Stil, das zu den meisten Musikstücken passt. Beginnen Sie hier. |
+| **Standard** | Der Allzweck-Standard. Ein Lautheitsziel im Streaming-Stil, das zu den meisten Musikstücken passt. Beginne hier. |
 | **Strong** | Aggressives Anpassen, das leise Titel kräftig hochdrückt. Am besten für gemischte Bibliotheken mit großen Pegelunterschieden. |
 | **Night** | Ein insgesamt leiseres Ziel, das leise Passagen dennoch anhebt, damit spätnächtliches Hören gleichmäßig und leise bleibt. |
 
 ## Compressor (laute und leise Teile ausgleichen)
 
-**Was er macht:** In einem Song können die leisen Teile zu leise und die lauten Teile zu laut sein. Dies bringt sie näher zusammen, sodass der ganze Song leicht zu hören ist, selbst im Auto oder an einem lauten Ort. Er dreht die lautesten Momente sanft herunter und hebt die leiseren an, damit Sie während eines einzelnen Titels nicht mehr zur Lautstärke greifen. Das unterscheidet sich von der Lautstärkenormalisierung: Der Compressor gleicht die Dinge **innerhalb** eines Songs aus, während die Lautstärkenormalisierung die Lautheit **zwischen** Songs angleicht. Beide arbeiten gut zusammen. Beginnen Sie mit einem Preset und öffnen Sie die Regler nur, wenn Sie mehr Kontrolle möchten.
+**Was er macht:** In einem Song können die leisen Teile zu leise und die lauten Teile zu laut sein. Dies bringt sie näher zusammen, sodass der ganze Song leicht zu hören ist, selbst im Auto oder an einem lauten Ort. Er dreht die lautesten Momente sanft herunter und hebt die leiseren an, damit du während eines einzelnen Titels nicht mehr zur Lautstärke greifen. Das unterscheidet sich von der Lautstärkenormalisierung: Der Compressor gleicht die Dinge **innerhalb** eines Songs aus, während die Lautstärkenormalisierung die Lautheit **zwischen** Songs angleicht. Beide arbeiten gut zusammen. Beginne mit einem Preset und öffne die Regler nur, wenn du mehr Kontrolle möchtest.
 
 **Regler:**
 
@@ -132,7 +132,7 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Ratio** | Wie stark die lauten Teile zurückgehalten werden, sobald sie den Schwellenwert überschreiten. Höhere Werte komprimieren härter und halten den Klang gleichmäßiger. | 1:1 bis 30:1 (4:1) |
 | **Attack** | Wie schnell der Effekt auf eine plötzliche laute Spitze reagiert. Kurze Werte fangen Transienten ab; längere lassen sie durch. | 0,1 bis 1000 ms (10 ms) |
 | **Release** | Wie schnell der Effekt loslässt, nachdem der laute Teil vorbei ist. Kurze Werte können pumpen; längere klingen weicher. | 10 ms bis 5 s (100 ms) |
-| **Master-Gain** | Endgültige Ausgangsanhebung nach der Verarbeitung. Erhöhen Sie diesen, um die Gesamtlautheit anzuheben, sobald die Dynamik ausgeglichen ist. | -30 bis +30 dB (0) |
+| **Master gain** | Endgültige Ausgangsanhebung nach der Verarbeitung. Erhöhe diesen, um die Gesamtlautheit anzuheben, sobald die Dynamik ausgeglichen ist. | -30 bis +30 dB (0) |
 
 **Presets:**
 
@@ -147,11 +147,11 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Late Night** | Starke Kompression plus große Anhebung für leises Hören, wenn Nachbarn oder schlafende Familie eine Rolle spielen. |
 | **Movie Dialog** | Bringt gesprochenes Wort gegenüber Musik und Soundeffekten in einem abwechslungsreichen Soundtrack nach vorn. |
 | **Streaming Match** | Zielt etwa auf die Lautheitsnormalisierung moderner Streaming-Dienste rund um -14 LUFS. |
-| **Maximum Loudness** | Volles Programm. Erreicht den Limiter; erwarten Sie ein gestauchtes, sehr gleichmäßiges Signal. Das buchstäbliche Maximallautstärke-Preset. |
+| **Maximum Loudness** | Volles Programm. Erreicht den Limiter; erwarte ein gestauchtes, sehr gleichmäßiges Signal. Das buchstäbliche Maximallautstärke-Preset. |
 
 ## Freeverb (Hall, ein Raumgefühl)
 
-**Was er macht:** Fügt der Musik ein Raumgefühl hinzu, von einem kleinen Zimmer bis zu einer großen Halle. Wählen Sie ein Preset oder stimmen Sie das Dry- und Wet-Mischungsverhältnis, die Raumgröße, Dämpfung und Breite selbst ab. Hall ist das natürliche Echo, das Sie in jedem realen Raum hören, und Freeverb bildet es in Software nach. Ein wenig lässt flache oder nah mikrofonierte Aufnahmen offener und lebendiger wirken. Viel platziert die Musik in einem großen, entfernten Raum. Es ist ein kreativer Effekt, halten Sie die Wet-Mischung also für natürliche Ergebnisse moderat.
+**Was er macht:** Fügt der Musik ein Raumgefühl hinzu, von einem kleinen Zimmer bis zu einer großen Halle. Wähle ein Preset oder stimme das Dry- und Wet-Mischungsverhältnis, die Raumgröße, Dämpfung und Breite selbst ab. Hall ist das natürliche Echo, das du in jedem realen Raum hörst, und Freeverb bildet es in Software nach. Ein wenig lässt flache oder nah mikrofonierte Aufnahmen offener und lebendiger wirken. Viel platziert die Musik in einem großen, entfernten Raum. Es ist ein kreativer Effekt, halte die Wet-Mischung also für natürliche Ergebnisse moderat.
 
 **Regler:**
 
@@ -176,7 +176,7 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 ## Auto Wah (funkiger Filtersweep)
 
-**Was er macht:** Ein Filter, der von selbst auf und ab schwingt für einen funkigen, stimmartigen Wah-Klang. Wählen Sie ein Preset oder stellen Sie Wet-Mischung, Feedback, Rate, Bereich und Frequenz selbst ein. Es ist derselbe «Wah»-Sweep, den ein Gitarren-Wah-Pedal erzeugt, aber hier bewegt er sich von selbst im Takt der Musik. Er klingt großartig bei Funk-, Disco- und Elektronik-Titeln. Es ist ein kräftiger, deutlicher Effekt, ein wenig reicht beim alltäglichen Hören also weit.
+**Was er macht:** Ein Filter, der von selbst auf und ab schwingt für einen funkigen, stimmartigen Wah-Klang. Wähle ein Preset oder stelle Wet-Mischung, Feedback, Rate, Bereich und Frequenz selbst ein. Es ist derselbe «Wah»-Sweep, den ein Gitarren-Wah-Pedal erzeugt, aber hier bewegt er sich von selbst im Takt der Musik. Er klingt großartig bei Funk-, Disco- und Elektronik-Titeln. Es ist ein kräftiger, deutlicher Effekt, ein wenig reicht beim alltäglichen Hören also weit.
 
 **Regler:**
 
@@ -192,8 +192,8 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 | Preset | Was es macht |
 |---|---|
-| **Classic** | Ein ausgewogener, klassischer Wah-Sweep. Ein guter Ausgangspunkt für Funk und Rock. |
-| **Slow** | Ein langsamer, breiter Sweep, der sanft auf und ab treibt. Ideal für Pads und lange Noten. |
+| **Classic Wah** | Ein ausgewogener, klassischer Wah-Sweep. Ein guter Ausgangspunkt für Funk und Rock. |
+| **Slow Sweep** | Ein langsamer, breiter Sweep, der sanft auf und ab treibt. Ideal für Pads und lange Noten. |
 | **Funky** | Ein schneller, druckvoller Sweep mit viel Bewegung. Fügt Gitarren und Synths rhythmischen Biss hinzu. |
 | **Deep** | Ein tiefer, breiter Sweep, der bei einer niedrigen Frequenz beginnt. Groß und dramatisch. |
 | **Subtle** | Eine sanfte, zurückhaltende Bewegung. Fügt Charakter hinzu, ohne den Klang zu dominieren. |
@@ -201,7 +201,7 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 ## Phaser (wirbelndes Rauschen)
 
-**Was er macht:** Ein schwingender Filter, der dem Klang eine wirbelnde, rauschende Bewegung hinzufügt. Wählen Sie ein Preset oder stellen Sie Feedback, Rate, Bereich und Frequenz selbst ein. Er fügt sanfte Bewegung und Schimmer hinzu, ohne die Noten zu verändern. Er ist dezent bei Vocals und Pads und dramatisch bei Synths und Gitarren. Probieren Sie Slow für ein verträumtes Gefühl oder Jet für einen kräftigen Wirbel.
+**Was er macht:** Ein schwingender Filter, der dem Klang eine wirbelnde, rauschende Bewegung hinzufügt. Wähle ein Preset oder stelle Feedback, Rate, Bereich und Frequenz selbst ein. Er fügt sanfte Bewegung und Schimmer hinzu, ohne die Noten zu verändern. Er ist dezent bei Vocals und Pads und dramatisch bei Synths und Gitarren. Probiere Slow für ein verträumtes Gefühl oder Jet für einen kräftigen Wirbel.
 
 **Regler:**
 
@@ -225,7 +225,7 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 ## Flanger (Düsenflugzeug-Sweep)
 
-**Was er macht:** Ein kurzes, bewegtes Delay, das dem Klang ein düsenartiges, schwingendes Rauschen verleiht. Wählen Sie ein Preset oder stellen Sie Tiefe, Feedback, Rate und Delay selbst ein. Er ist ein stärkerer, metallischerer Vetter des Phasers, berühmt für den rauschenden Sweep im klassischen Rock und in der elektronischen Musik. Dezente Einstellungen fügen sanfte Bewegung hinzu, während tiefe Einstellungen dramatisch und deutlich sind. Am besten sparsam eingesetzt, als Effekt.
+**Was er macht:** Ein kurzes, bewegtes Delay, das dem Klang ein düsenartiges, schwingendes Rauschen verleiht. Wähle ein Preset oder stelle Tiefe, Feedback, Rate und Delay selbst ein. Er ist ein stärkerer, metallischerer Vetter des Phasers, berühmt für den rauschenden Sweep im klassischen Rock und in der elektronischen Musik. Dezente Einstellungen fügen sanfte Bewegung hinzu, während tiefe Einstellungen dramatisch und deutlich sind. Am besten sparsam eingesetzt, als Effekt.
 
 **Regler:**
 
@@ -249,7 +249,7 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 ## Echo (Wiederholungen)
 
-**Was es macht:** Wiederholt den Klang als verklingende Echos für ein Raum- und Tiefengefühl. Wählen Sie ein Preset oder stellen Sie Wet-Mischung, Feedback und Delay selbst ein. Es ist wie ein Ruf in einem Canyon: Der Klang kommt nach einer kurzen Pause ein- oder mehrmals zurück. Eine einzelne kurze Wiederholung fügt Körper und ein Retro-Gefühl hinzu, während längere Wiederholungen mit mehr Feedback geräumige, nachhallende Fahnen erzeugen. Das Ping-Pong-Preset lässt die Wiederholungen zwischen Ihrem linken und rechten Ohr springen, was mit Kopfhörern Spaß macht. Halten Sie die Wet-Mischung moderat, damit die Echos die Musik unterstützen, statt sie zu überdecken.
+**Was es macht:** Wiederholt den Klang als verklingende Echos für ein Raum- und Tiefengefühl. Wähle ein Preset oder stelle Wet-Mischung, Feedback und Delay selbst ein. Es ist wie ein Ruf in einem Canyon: Der Klang kommt nach einer kurzen Pause ein- oder mehrmals zurück. Eine einzelne kurze Wiederholung fügt Körper und ein Retro-Gefühl hinzu, während längere Wiederholungen mit mehr Feedback geräumige, nachhallende Fahnen erzeugen. Das Ping-Pong-Preset lässt die Wiederholungen zwischen deinem linken und rechten Ohr springen, was mit Kopfhörern Spaß macht. Halte die Wet-Mischung moderat, damit die Echos die Musik unterstützen, statt sie zu überdecken.
 
 **Regler:**
 
@@ -267,18 +267,18 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Room** | Ein kurzes, natürliches Echo wie in einem kleinen Raum. Fügt Raum hinzu, ohne den Klang zu verwischen. |
 | **Tape** | Warme, mittellange Wiederholungen, die allmählich verklingen, wie ein altes Bandecho. |
 | **Dub** | Lange, kräftige Wiederholungen mit starkem Feedback. Groß, dubbig und geräumig. |
-| **Ping Pong** | Echos springen zwischen dem linken und rechten Lautsprecher für einen breiten Stereoeffekt. |
+| **Ping-Pong** | Echos springen zwischen dem linken und rechten Lautsprecher für einen breiten Stereoeffekt. |
 | **Long** | Langsame, weit auseinanderliegende Wiederholungen, die weit hinter dem Klang ausklingen. |
 
 ## Chorus (dickerer, breiterer Klang)
 
-**Was er macht:** Verdickt und verbreitert den Klang, indem er eine verschobene Kopie über das Original legt. Wählen Sie ein Preset oder stellen Sie das Wet/Dry-Mischungsverhältnis, die Tiefe, Rate und das Feedback selbst ein. Er lässt ein Instrument oder eine Stimme wie mehrere klingen, die zusammen spielen, indem er leicht verstimmte, bewegte Kopien hinzufügt. Das fügt Fülle und einen sanften Schimmer hinzu. Dezente Einstellungen wärmen den Klang, während starke Einstellungen üppig und verträumt klingen. Er ist beliebt bei Gitarren, Keyboards und Vocals.
+**Was er macht:** Verdickt und verbreitert den Klang, indem er eine verschobene Kopie über das Original legt. Wähle ein Preset oder stelle das Wet/Dry-Mischungsverhältnis, die Tiefe, Rate und das Feedback selbst ein. Er lässt ein Instrument oder eine Stimme wie mehrere klingen, die zusammen spielen, indem er leicht verstimmte, bewegte Kopien hinzufügt. Das fügt Fülle und einen sanften Schimmer hinzu. Dezente Einstellungen wärmen den Klang, während starke Einstellungen üppig und verträumt klingen. Er ist beliebt bei Gitarren, Keyboards und Vocals.
 
 **Regler:**
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Wet/Dry** | Wie viel des Chorus Sie im Vergleich zum Originalklang hören. Höhere Werte machen den Effekt deutlicher. | 0 bis 100 % (50) |
+| **Wet/Dry** | Wie viel des Chorus du im Vergleich zum Originalklang hören. Höhere Werte machen den Effekt deutlicher. | 0 bis 100 % (50) |
 | **Depth** | Wie weit die Tonhöhe auf und ab schwankt. Höhere Werte ergeben einen dickeren, schimmernderen Klang. | 0 bis 100 % (25) |
 | **Rate** | Wie schnell sich der Schimmer bewegt. Langsamere Raten klingen sanft und üppig; schnellere Raten klingen eher wie Vibrato. | 0 bis 10 Hz (1,1) |
 | **Feedback** | Wie viel des Effekts in sich selbst zurückgeführt wird. Höhere Werte machen den Chorus resonanter und intensiver. | -99 bis +99 % (25) |
@@ -292,18 +292,18 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Ensemble** | Ein voller, geschichteter Schimmer, der ein einzelnes Instrument wie mehrere klingen lässt. |
 | **Vibrato** | Vollständig wet mit einer schnellen Rate, für ein zitterndes Vibrato statt eines dezenten Chorus. |
 | **Wide** | Ein langsamer, breiter Schimmer, der das Stereobild öffnet. Geräumig und verträumt. |
-| **Twelve-String** | Ein heller, resonanter Schimmer, der an eine zwölfsaitige Gitarre erinnert. |
+| **12-String** | Ein heller, resonanter Schimmer, der an eine zwölfsaitige Gitarre erinnert. |
 
 ## Distortion (Grit und Kante)
 
-**Was sie macht:** Fügt Grit und Kante hinzu, indem sie den Klang übersteuert. Wählen Sie ein Preset oder stellen Sie Drive, Ausgang und Klangfarbe selbst ein. Sie raut den Klang bewusst auf, von einer warmen, körnigen Kante bis zu einem gebrochenen, fuzzigen Ton. Es ist ein kreativer Spaßeffekt statt eine Möglichkeit, die Qualität zu verbessern, verwenden Sie sie also in kleinen Mengen. Sie macht Spaß bei elektronischen, Rock- und experimentellen Titeln. Senken Sie den Ausgang, wenn ein kräftiges Preset zu laut wird.
+**Was sie macht:** Fügt Grit und Kante hinzu, indem sie den Klang übersteuert. Wähle ein Preset oder stelle Drive, Ausgang und Klangfarbe selbst ein. Sie raut den Klang bewusst auf, von einer warmen, körnigen Kante bis zu einem gebrochenen, fuzzigen Ton. Es ist ein kreativer Spaßeffekt statt eine Möglichkeit, die Qualität zu verbessern, verwende sie also in kleinen Mengen. Sie macht Spaß bei elektronischen, Rock- und experimentellen Titeln. Senke den Ausgang, wenn ein kräftiges Preset zu laut wird.
 
 **Regler:**
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
 | **Drive** | Wie stark der Klang verzerrt wird. Höhere Werte sind körniger und aggressiver. | 0 bis 100 % (15) |
-| **Output** | Der Ausgangspegel nach der Verzerrung. Senken Sie ihn, wenn eine kräftige Einstellung zu laut wird. | -60 bis 0 dB (-18) |
+| **Output** | Der Ausgangspegel nach der Verzerrung. Senke ihn, wenn eine kräftige Einstellung zu laut wird. | -60 bis 0 dB (-18) |
 | **Tone** | Rollt die Höhen vor der Verzerrung ab. Niedrigere Werte klingen dunkler und wärmer. | 100 bis 8000 Hz (8000) |
 | **Center** | Um welche Frequenz die Verzerrung zentriert ist. Verschiebt den Charakter heller oder dunkler. | 100 bis 8000 Hz (2400) |
 | **Width** | Wie breit dieser Fokus ist. Schmal klingt scharf und nasal; breit klingt voll und offen. | 100 bis 8000 Hz (2400) |
@@ -318,11 +318,11 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 | **Fuzz** | Ein dicker, gesättigter Fuzz. Kräftig und voller Obertöne. |
 | **Metal** | Ein enger, mittenfokussierter High-Gain-Ton für aggressive, kräftige Sounds. |
 | **Screamer** | Ein mittenangehobener Overdrive, der sich durchsetzt, wie ein Tube Screamer. |
-| **LoFi** | Eine zerdrückte, schmalbandige Verzerrung für einen körnigen Lo-Fi-Charakter. |
+| **Lo-Fi** | Eine zerdrückte, schmalbandige Verzerrung für einen körnigen Lo-Fi-Charakter. |
 
 ## Rotate (rotierendes Stereo)
 
-**Was es macht:** Dreht den Klang um das Stereofeld für einen rotierenden, wirbelnden Effekt. Wählen Sie ein Preset oder stellen Sie die Rate selbst ein. Es bewegt den Klang langsam um Ihren linken und rechten Kanal, ein wenig wie ein drehender Lautsprecher, was ein wirbelndes, hypnotisches Gefühl hinzufügt. Langsame Einstellungen sind sanft und breit, während schnelle Einstellungen schwindelig und deutlich sind. Es ist ein Stereoeffekt, daher ist er am deutlichsten mit Kopfhörern oder gut platzierten Lautsprechern.
+**Was es macht:** Dreht den Klang um das Stereofeld für einen rotierenden, wirbelnden Effekt. Wähle ein Preset oder stelle die Rate selbst ein. Es bewegt den Klang langsam um deinen linken und rechten Kanal, ein wenig wie ein drehender Lautsprecher, was ein wirbelndes, hypnotisches Gefühl hinzufügt. Langsame Einstellungen sind sanft und breit, während schnelle Einstellungen schwindelig und deutlich sind. Es ist ein Stereoeffekt, daher ist er am deutlichsten mit Kopfhörern oder gut platzierten Lautsprechern.
 
 **Regler:**
 
@@ -343,11 +343,11 @@ Sie können außerdem die **Ausgabe-Abtastrate**, die **Kanäle** und die **Puff
 
 ## Crossfeed (natürlicher Klang auf Kopfhörern)
 
-Auf Lautsprechern hört jedes Ihrer Ohren sowohl den linken als auch den rechten Lautsprecher, nur zu leicht unterschiedlichen Zeiten und Lautstärken. Auf Kopfhörern ist diese natürliche Vermischung verschwunden: Ihr linkes Ohr hört nur den linken Kanal und Ihr rechtes Ohr nur den rechten. Dieses «Super-Stereo» kann Musik so wirken lassen, als sei sie in Ihrem Kopf aufgeteilt, und hart gepannte Aufnahmen, bei denen ein Instrument vollständig auf einer Seite sitzt, können bei langem Hören unnatürlich oder ermüdend wirken.
+Auf Lautsprechern hört jedes deiner Ohren sowohl den linken als auch den rechten Lautsprecher, nur zu leicht unterschiedlichen Zeiten und Lautstärken. Auf Kopfhörern ist diese natürliche Vermischung verschwunden: Dein linkes Ohr hört nur den linken Kanal und dein rechtes Ohr nur den rechten. Dieses «Super-Stereo» kann Musik so wirken lassen, als sei sie in deinem Kopf aufgeteilt, und hart gepannte Aufnahmen, bei denen ein Instrument vollständig auf einer Seite sitzt, können bei langem Hören unnatürlich oder ermüdend wirken.
 
-Crossfeed behebt das, indem es eine kleine, gefilterte Menge jedes Kanals in den anderen mischt, mit einer winzigen Verzögerung und einem sanften Abfall der hohen Frequenzen. Das kommt dem nahe, wie Klang von echten Lautsprechern beide Ihrer Ohren erreicht, einschließlich der Art, wie Ihr Kopf das entfernte Ohr leicht abschattet. Das Ergebnis ist ein natürlicheres, lautsprecherähnliches Bild, das ein wenig vor Ihnen statt in Ihrem Kopf sitzt, und es reduziert die Hörermüdung bei langen Sitzungen. Flacbox verwendet die bekannte **bs2b-Methode (Bauer stereophonic-to-binaural)**, ein angesehenes Open-Source-Crossfeed, das von vielen audiophilen Playern genutzt wird. Über den Algorithmus können Sie auf der [bs2b-Projektseite](https://bs2b.sourceforge.net/) lesen.
+Crossfeed behebt das, indem es eine kleine, gefilterte Menge jedes Kanals in den anderen mischt, mit einer winzigen Verzögerung und einem sanften Abfall der hohen Frequenzen. Das kommt dem nahe, wie Klang von echten Lautsprechern beide deiner Ohren erreicht, einschließlich der Art, wie dein Kopf das entfernte Ohr leicht abschattet. Das Ergebnis ist ein natürlicheres, lautsprecherähnliches Bild, das ein wenig vor dir statt in deinem Kopf sitzt, und es reduziert die Hörermüdung bei langen Sitzungen. Flacbox verwendet die bekannte **bs2b-Methode (Bauer stereophonic-to-binaural)**, ein angesehenes Open-Source-Crossfeed, das von vielen audiophilen Playern genutzt wird. Über den Algorithmus kannst du auf der [bs2b-Projektseite](https://bs2b.sourceforge.net/) lesen.
 
-Der **Cutoff** steuert, wie warm die Mischung klingt, und der **Feed level** steuert, wie stark sie ist. Die Presets decken die klassischen bs2b-Stufen ab, von einem kaum spürbaren Hauch bis zu einer festen, lautsprecherähnlichen Mischung. Crossfeed ist ein Kopfhörereffekt, lassen Sie ihn also aus, wenn Sie über Lautsprecher hören.
+Der **Cutoff** steuert, wie warm die Mischung klingt, und der **Feed level** steuert, wie stark sie ist. Die Presets decken die klassischen bs2b-Stufen ab, von einem kaum spürbaren Hauch bis zu einer festen, lautsprecherähnlichen Mischung. Crossfeed ist ein Kopfhörereffekt, lass ihn also aus, wenn du über Lautsprecher hörst.
 
 **Regler:**
 
@@ -361,19 +361,19 @@ Der **Cutoff** steuert, wie warm die Mischung klingt, und der **Feed level** ste
 | Preset | Was es macht |
 |---|---|
 | **Subtle** | Kaum spürbares Crossfeed für gelegentliches Hören. Mildert hart gepanntes Stereo, ohne die tonale Balance zu verändern. |
-| **Chu Moy** | Der klassische Allzweck-Standard. Ausgewogen und leicht warm, funktioniert bei fast jedem Material. Beginnen Sie hier. |
+| **Chu Moy** | Der klassische Allzweck-Standard. Ausgewogen und leicht warm, funktioniert bei fast jedem Material. Beginne hier. |
 | **Strong** | Stärkeres Überkoppeln für härter gepannte Mischungen. Deutlichere Stereo-Verengung. |
 | **Jan Meier** | Beliebt bei Kopfhörer-Enthusiasten. Breiteres Feed, lautsprecherähnlichere Darstellung, leichte Bassanhebung. |
 | **Speaker-like** | Abgestimmt auf die natürlichste lautsprecherartige Wiedergabe über Kopfhörer. |
 | **Vintage Stereo** | Aggressives Crossfeed, abgestimmt auf Mischungen der 1960er und 1970er mit hart gepanntem Schlagzeug und Gesang. |
 
-## Signalverarbeitung: Bauen Sie Ihre eigene DSP-Kette
+## Signalverarbeitung: Baue deine eigene DSP-Kette
 
-Über die fertigen Effekte hinaus lässt Flacbox Sie Ihre eigene Kette unter **Einstellungen > Audio-Player > Signalverarbeitung** bauen. Wie die App erklärt, wenn die Kette leer ist: *«Tippen Sie auf +, um einen Effekt hinzuzufügen. Schalten Sie jeden mit seinem Schalter ein oder aus, ziehen Sie zum Umsortieren, tippen Sie, um seine Parameter zu bearbeiten, und halten Sie lange gedrückt, um zu duplizieren oder zu löschen.»*
+Über die fertigen Effekte hinaus lässt Flacbox dich deine eigene Kette unter **Einstellungen > Audioplayer > Signalverarbeitung** bauen. Wie die App erklärt, wenn die Kette leer ist: *«Tippe auf +, um einen Effekt hinzuzufügen. Schalte jeden Effekt mit seinem Schalter ein oder aus, ziehe, um die Reihenfolge zu ändern, tippe, um seine Parameter zu bearbeiten, und halte gedrückt, um ihn zu duplizieren oder zu löschen.»*
 
-Die **Reihenfolge ist wichtig**: Ein Filter vor einer Verzerrung klingt anders als derselbe Filter danach. Sie können die gesamte Kette auch auf **Alle Kanäle**, **Linker Kanal** oder **Rechter Kanal** richten.
+Die **Reihenfolge ist wichtig**: Ein Filter vor einer Verzerrung klingt anders als derselbe Filter danach. Du kannst die gesamte Kette auch auf **Alle Kanäle**, **Linker Kanal** oder **Rechter Kanal** richten.
 
-Unten steht jeder Block, mit dem eigenen Text der App für jeden Regler und jedes Preset.
+Unten stehen die meistgenutzten Blöcke, mit dem eigenen Text der App für jeden Regler und jedes Preset. Die App hat ein paar Blöcke mehr, als dieser Leitfaden behandelt.
 
 ### Gain (Pegel-Trim)
 
@@ -381,7 +381,7 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Gain** | Hebt oder senkt den Pegel an diesem Punkt in der Kette. Verwenden Sie ihn, um nach anderen Effekten Pegel auszugleichen oder die folgenden anzutreiben. | -24 bis +24 dB (0) |
+| **Gain** | Hebt oder senkt den Pegel an diesem Punkt in der Kette. Verwende ihn, um nach anderen Effekten Pegel auszugleichen oder die folgenden anzutreiben. | -24 bis +24 dB (0) |
 
 | Preset | Was es macht |
 |---|---|
@@ -390,14 +390,14 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 | **Trim** | Eine sanfte Absenkung, um den Pegel etwas zurückzunehmen. |
 | **Lift** | Eine moderate Anhebung, um eine leise Quelle anzuheben. |
 | **Boost** | Eine starke Anhebung für leises Material oder um die folgenden Effekte härter anzutreiben. |
-| **Max** | Maximale Anhebung. Laut, achten Sie später in der Kette auf Clipping. |
+| **Max** | Maximale Anhebung. Laut, achte später in der Kette auf Clipping. |
 
 ### Low Pass (entfernt Höhen)
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Cutoff** | Legt fest, wo der Filter beginnt, die Höhen abzurollen. Senken Sie ihn, um den Klang zu verdunkeln und zu erweichen; heben Sie ihn nach oben, um voll zu öffnen. | 20 Hz bis 20 kHz (20 kHz) |
-| **Resonance** | Betont die Frequenzen genau am Cutoff. Halten Sie sie niedrig für einen sauberen Abfall; erhöhen Sie sie für eine spitze, pfeifende Kante. | 0,1 bis 10 (0,707) |
+| **Cutoff** | Legt fest, wo der Filter beginnt, die Höhen abzurollen. Senke ihn, um den Klang zu verdunkeln und zu erweichen; hebe ihn nach oben, um voll zu öffnen. | 20 Hz bis 20 kHz (20 kHz) |
+| **Resonance** | Betont die Frequenzen genau am Cutoff. Halte sie niedrig für einen sauberen Abfall; erhöhe sie für eine spitze, pfeifende Kante. | 0,1 bis 10 (0,707) |
 
 | Preset | Was es macht |
 |---|---|
@@ -411,8 +411,8 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Cutoff** | Legt fest, wo der Filter beginnt, die Tiefen abzurollen. Heben Sie ihn, um den Tiefton auszudünnen und Rumpeln zu entfernen; senken Sie ihn nach unten, um voll zu öffnen. | 20 Hz bis 20 kHz (20 Hz) |
-| **Resonance** | Betont die Frequenzen genau am Cutoff. Halten Sie sie niedrig für einen sauberen Abfall; erhöhen Sie sie für eine spitze, pfeifende Kante. | 0,1 bis 10 (0,707) |
+| **Cutoff** | Legt fest, wo der Filter beginnt, die Tiefen abzurollen. Hebe ihn, um den Tiefton auszudünnen und Rumpeln zu entfernen; senke ihn nach unten, um voll zu öffnen. | 20 Hz bis 20 kHz (20 Hz) |
+| **Resonance** | Betont die Frequenzen genau am Cutoff. Halte sie niedrig für einen sauberen Abfall; erhöhe sie für eine spitze, pfeifende Kante. | 0,1 bis 10 (0,707) |
 
 | Preset | Was es macht |
 |---|---|
@@ -426,8 +426,8 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Center** | Legt die Frequenz fest, die der Filter durchlässt. Alles darüber und darunter wird abgerollt. Fahren Sie ihn durch, um Bass, Mitten oder Höhen herauszupicken. | 20 Hz bis 20 kHz (1 kHz) |
-| **Resonance** | Steuert, wie breit das Band ist. Niedrige Werte lassen einen breiten Bereich durch; erhöhen Sie sie, um sich für einen scharfen, resonanten Ton auf das Zentrum zu verengen. | 0,1 bis 10 (0,707) |
+| **Center** | Legt die Frequenz fest, die der Filter durchlässt. Alles darüber und darunter wird abgerollt. Fahre ihn durch, um Bass, Mitten oder Höhen herauszupicken. | 20 Hz bis 20 kHz (1 kHz) |
+| **Resonance** | Steuert, wie breit das Band ist. Niedrige Werte lassen einen breiten Bereich durch; erhöhe sie, um dich für einen scharfen, resonanten Ton auf das Zentrum zu verengen. | 0,1 bis 10 (0,707) |
 
 | Preset | Was es macht |
 |---|---|
@@ -436,29 +436,29 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 | **Body** | Fokussiert auf die Tief-Mitten für einen warmen, kastigen Körper. |
 | **Presence** | Hebt die Ober-Mitten für Klarheit und Präsenz an. |
 | **Telephone** | Ein schmales Mittenband. Ein dünner, telefonartiger Klang. |
-| **Wah** | Eine sehr schmale, resonante Spitze. Fahren Sie das Zentrum durch für einen Wah-Effekt. |
+| **Wah** | Eine sehr schmale, resonante Spitze. Fahre das Zentrum durch für einen Wah-Effekt. |
 
 ### Notch (entfernt ein schmales Band)
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Frequency** | Legt die Frequenz fest, die der Filter entfernt. Alles darüber und darunter passiert. Stimmen Sie ihn auf ein Brummen oder eine Resonanz ab, um sie herauszuschneiden. | 20 Hz bis 20 kHz (60 Hz) |
-| **Resonance** | Steuert, wie breit die Absenkung ist. Niedrige Werte höhlen einen breiten Bereich aus; erhöhen Sie sie, um nur ein punktgenaues Band zu entfernen und den Rest unberührt zu lassen. | 0,1 bis 10 (8,0) |
+| **Frequency** | Legt die Frequenz fest, die der Filter entfernt. Alles darüber und darunter passiert. Stimme ihn auf ein Brummen oder eine Resonanz ab, um sie herauszuschneiden. | 20 Hz bis 20 kHz (60 Hz) |
+| **Resonance** | Steuert, wie breit die Absenkung ist. Niedrige Werte höhlen einen breiten Bereich aus; erhöhe sie, um nur ein punktgenaues Band zu entfernen und den Rest unberührt zu lassen. | 0,1 bis 10 (8,0) |
 
 | Preset | Was es macht |
 |---|---|
-| **Mains Hum 60** | Entfernt 60-Hz-Netzbrummen (nordamerikanisches Netz). Ein neutraler Ausgangspunkt. |
-| **Mains Hum 50** | Entfernt 50-Hz-Netzbrummen (europäisches und anderes Netz). |
+| **Hum 60 Hz** | Entfernt 60-Hz-Netzbrummen (nordamerikanisches Netz). Ein neutraler Ausgangspunkt. |
+| **Hum 50 Hz** | Entfernt 50-Hz-Netzbrummen (europäisches und anderes Netz). |
 | **Rumble** | Schneidet ein tieffrequentes Rumpeln oder eine Resonanz aus, ohne das ganze untere Ende auszudünnen. |
 | **Mud** | Höhlt Tief-Mitten-Matsch aus für einen saubereren, klareren Klang. |
 | **Boxy** | Entfernt ein kastiges Mitten-Dröhnen. |
 | **Harsh** | Zähmt eine harsche, durchdringende Spitze in den Ober-Mitten. |
 
-### Peaking (parametrisches EQ-Band)
+### Parametric EQ (Peaking-Band)
 
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
-| **Frequency** | Das Zentrum des Bandes, das angehoben oder abgesenkt werden soll. Fahren Sie es durch, um die Frequenz zu finden, die Sie formen möchten. | 20 Hz bis 20 kHz (1 kHz) |
+| **Frequency** | Das Zentrum des Bandes, das angehoben oder abgesenkt werden soll. Fahre es durch, um die Frequenz zu finden, die du formen möchtest. | 20 Hz bis 20 kHz (1 kHz) |
 | **Gain** | Wie stark am Zentrum angehoben oder abgesenkt wird. Positiv hebt das Band an; negativ höhlt es aus. | -15 bis +15 dB (0) |
 | **Q factor** | Legt fest, wie breit das Band ist. Niedrige Werte formen einen breiten Bereich; hohe Werte verengen für chirurgische, punktgenaue Änderungen. | 0,1 bis 10 (1,0) |
 
@@ -528,12 +528,12 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
 | **Bit depth** | Legt fest, wie viele Bits jedes Sample beschreiben. Weniger Bits bedeuten gröbere Stufen und mehr Quantisierungsrauschen, für einen knackigen, körnigen digitalen Klang. | 1 bis 16 Bit (16) |
-| **Sample rate** | Reduziert die Abtastrate des Audios. Bei hundert Prozent bleibt die Rate unberührt; senken Sie sie, um jedes Sample länger zu halten, was die Höhen dämpft und eine harsche, aliasbehaftete Kante hinzufügt. | 1 % bis 100 % (100 %) |
+| **Sample rate** | Reduziert die Abtastrate des Audios. Bei hundert Prozent bleibt die Rate unberührt; senke sie, um jedes Sample länger zu halten, was die Höhen dämpft und eine harsche, aliasbehaftete Kante hinzufügt. | 1 % bis 100 % (100 %) |
 
 | Preset | Was es macht |
 |---|---|
 | **Vintage** | Ein dezenter Qualitätsabfall, wie ein früher digitaler Sampler. |
-| **LoFi** | Klassisches 8-Bit-Lo-Fi mit halber Rate. Körnig und retro. |
+| **Lo-Fi** | Klassisches 8-Bit-Lo-Fi mit halber Rate. Körnig und retro. |
 | **Crunch** | Kräftigeres Crushing mit einer hörbaren knackigen Kante. |
 | **Gritty** | Grob und körnig. Die Stufen zwischen den Pegeln sind deutlich. |
 | **Destroy** | Extreme Reduktion. Harsch, gebrochen, kaum wiedererkennbar. |
@@ -543,7 +543,7 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 | Regler | Was er macht | Bereich (Standard) |
 |---|---|---|
 | **Carrier** | Legt die Frequenz des Tons fest, mit dem das Signal multipliziert wird. Wenige Hertz ergeben ein Tremolo-Wobbeln; höhere Frequenzen fügen metallische, glockenartige und robotische Obertöne hinzu. | 1 bis 4000 Hz (440) |
-| **Mix** | Mischt den modulierten Klang mit dem Original. Bei null Prozent hören Sie nur das trockene Signal; bei hundert Prozent nur den vollständig modulierten Ton. | 0 % bis 100 % (0 %) |
+| **Mix** | Mischt den modulierten Klang mit dem Original. Bei null Prozent hörst du nur das trockene Signal; bei hundert Prozent nur den vollständig modulierten Ton. | 0 % bis 100 % (0 %) |
 
 | Preset | Was es macht |
 |---|---|
@@ -574,7 +574,7 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 |---|---|---|
 | **Time** | Legt die Pause vor jedem Echo fest. Kurze Zeiten ergeben ein enges Slapback; längere Zeiten spreizen die Wiederholungen weiter auseinander. | 0,01 bis 2 s (0,25) |
 | **Feedback** | Legt fest, wie viel von jedem Echo zurückgeführt wird. Niedrige Werte ergeben eine einzelne Wiederholung; höhere Werte bauen eine lange, nachhallende Reihe von Echos auf. | 0 bis 0,95 (0,4) |
-| **Mix** | Mischt die Echos mit dem Original. Bei null Prozent hören Sie nur das trockene Signal; bei hundert Prozent nur die Echos. | 0 % bis 100 % (0 %) |
+| **Mix** | Mischt die Echos mit dem Original. Bei null Prozent hörst du nur das trockene Signal; bei hundert Prozent nur die Echos. | 0 % bis 100 % (0 %) |
 
 | Preset | Was es macht |
 |---|---|
@@ -595,26 +595,26 @@ Hebt oder senkt den Pegel an einem Punkt in der Kette.
 |---|---|
 | **Wide** | Eine sanfte Verbreiterung, die das Stereobild öffnet. Ein neutraler Ausgangspunkt. |
 | **Wider** | Eine stärkere Spreizung für ein großes, immersives Stereofeld. |
-| **Max** | Maximale Breite. Sehr breit, aber achten Sie auf Mono-Kompatibilitätsprobleme. |
+| **Max** | Maximale Breite. Sehr breit, aber achte auf Mono-Kompatibilitätsprobleme. |
 | **Narrow** | Zieht die Seiten für ein strafferes, zentrierteres Bild herein. |
 | **Focused** | Nahezu zentriert, mit nur einem Hauch von Stereo. |
 | **Mono** | Vollständig zu Mono kollabiert. Beide Lautsprecher spielen dasselbe Signal. |
 
 ## Wie das Ganze unter der Haube funktioniert (einfache Version)
 
-- **Engines:** Sie wählen eine unter Einstellungen > Audio-Player > Wiedergabe-Engine: **Standard** (System), **Universal** (FFmpeg) oder **Sound FX** (die **BASS™-Engine** von [Un4seen Developments](https://www.un4seen.com/)). Die gewählte Engine bestimmt, welche Formate abgespielt werden, und die Effekte, der Equalizer und die DSP-Kette laufen nur in der Sound FX-Engine.
+- **Engines:** Du wählst eine unter Einstellungen > Audioplayer > Allgemein > Wiedergabe-Engine: **Standard** (System), **Universell** (FFmpeg) oder **Soundeffekte** (die **BASS™-Engine** von [Un4seen Developments](https://www.un4seen.com/)). Die gewählte Engine bestimmt, welche Formate abgespielt werden, und die Effekte und die DSP-Kette laufen nur in der Soundeffekte-Engine. Der Equalizer funktioniert mit allen drei Engines.
 - **Formate:** Die BASS™-Engine fügt FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus und Modul- (Tracker-)Musik zusätzlich zu den System- und FFmpeg-Formaten hinzu.
 - **Effekte:** Der Equalizer, der Compressor und die meisten Effekte nutzen die BASS™-Effekt-Add-ons. Freeverb ist der Freeverb-Hall. Chorus, Flanger und Distortion nutzen klassische DirectX-artige Effekte mit ihren eigenen Reglern.
-- **Lautstärkenormalisierung:** ein Live-**EBU R128**-Lautheits-Einpegeler (der Lautheitsstandard, der in Rundfunk und Streaming verwendet wird).
+- **Lautstärke normalisieren:** ein Live-**EBU R128**-Lautheits-Einpegeler (der Lautheitsstandard, der in Rundfunk und Streaming verwendet wird).
 - **Crossfeed:** das **bs2b (Bauer)**-Crossfeed, ausgeführt innerhalb der BASS™-Engine.
-- **DSP-Kette:** Ihre eigenen Blöcke, angewendet in der genauen Reihenfolge, die Sie festlegen, auf allen Kanälen oder nur einer Seite.
-- **Ausgabe:** Sie können Abtastrate, Kanalanzahl und Puffergröße passend zu Ihrer Ausrüstung einstellen.
+- **DSP-Kette:** Deine eigenen Blöcke, angewendet in der genauen Reihenfolge, die du festlegst, auf allen Kanälen oder nur einer Seite.
+- **Ausgabe:** Du kannst Abtastrate, Kanalanzahl und Puffergröße passend zu deiner Ausrüstung einstellen.
 
 Da all dies live während der Musikwiedergabe läuft, gilt für die Effekte:
 
 - Sie arbeiten in **Echtzeit** an allem, einschließlich Cloud-Dateien, Streams und Modulmusik.
-- Sie **verändern oder speichern** Ihre Dateien **nie neu**. Schalten Sie einen Effekt aus, und das Original kehrt zurück.
-- Sie **merken sich Ihre Einstellungen** für jeden Effekt.
+- Sie **verändern oder speichern** deine Dateien **nie neu**. Schalte einen Effekt aus, und das Original kehrt zurück.
+- Sie **merken sich deine Einstellungen** für jeden Effekt.
 - Sie können frei **gemischt und kombiniert** werden, da jeder einzeln ist.
 
 ## Einfache Rezepte zum Ausprobieren
@@ -622,9 +622,9 @@ Da all dies live während der Musikwiedergabe läuft, gilt für die Effekte:
 **Alltägliches Hören**
 
 - **Mehr Bass, sauber:** Equalizer > Bass Booster, dann den Vorverstärker um 1 bis 2 dB senken. Oder ein DSP-Low-Shelf auf Bass Boost hinzufügen.
-- **Gleichmäßige Lautstärke über eine gemischte Wiedergabeliste:** Lautstärkenormalisierung > Standard, plus Compressor > Soft.
-- **Sanfter Gesamt-Feinschliff:** Compressor > Transparent, plus Lautstärkenormalisierung > Light.
-- **Klarere Vocals:** Equalizer > Vocal Booster, oder ein DSP-Peaking-Block auf Vocal Boost.
+- **Gleichmäßige Lautstärke über eine gemischte Wiedergabeliste:** Lautstärke normalisieren > Standard, plus Compressor > Soft.
+- **Sanfter Gesamt-Feinschliff:** Compressor > Transparent, plus Lautstärke normalisieren > Light.
+- **Klarere Vocals:** Equalizer > Vocal Booster, oder ein DSP-Parametric-EQ-Block auf Vocal Boost.
 - **Vollerer Klang auf kleinen Handy-Lautsprechern:** Equalizer > Small Speakers.
 
 **Kopfhörer**
@@ -636,29 +636,29 @@ Da all dies live während der Musikwiedergabe läuft, gilt für die Effekte:
 
 **Ruhige Zeiten und gesprochenes Audio**
 
-- **Spätnächtliches leises Hören:** Lautstärkenormalisierung > Night, plus Compressor > Late Night.
+- **Spätnächtliches leises Hören:** Lautstärke normalisieren > Night, plus Compressor > Late Night.
 - **Podcasts und Hörbücher:** Compressor > Voice / Podcast, plus Equalizer > Spoken Word.
-- **Lautester, gleichmäßigster Klang in einem lauten Auto:** Lautstärkenormalisierung > Strong, plus Compressor > Heavy.
+- **Lautester, gleichmäßigster Klang in einem lauten Auto:** Lautstärke normalisieren > Strong, plus Compressor > Heavy.
 
 **Probleme beheben**
 
-- **Eine harsche, helle Aufnahme zähmen:** Equalizer > Treble Reducer, oder ein DSP-Peaking-Block auf Tame Harsh.
-- **Elektrisches Brummen entfernen:** DSP-Kette > Notch > Mains Hum 60 (oder Mains Hum 50 in Europa).
+- **Eine harsche, helle Aufnahme zähmen:** Equalizer > Treble Reducer, oder ein DSP-Parametric-EQ-Block auf Tame Harsh.
+- **Elektrisches Brummen entfernen:** DSP-Kette > Notch > Hum 60 Hz (oder Hum 50 Hz in Europa).
 - **Strafferer, saubererer Bass:** DSP High Pass > Tighten, um den dröhnenden Tiefton zu beschneiden.
-- **Weniger Dröhnen in einer basslastigen Mischung:** DSP Low Shelf > Trim Bass, oder Peaking > De-Boom.
+- **Weniger Dröhnen in einer basslastigen Mischung:** DSP Low Shelf > Trim Bass, oder Parametric EQ > De-Boom.
 
 **Kreativ und zum Spaß**
 
 - **Warmes, raumiges Gefühl:** Freeverb > Hall, niedrig gehalten.
 - **Verträumte, geräumige Gitarren:** Chorus > Wide, plus Echo > Long.
-- **Retro Lo-Fi:** DSP-Kette > Bit Crusher (LoFi) in Soft Clip (Warm).
+- **Retro Lo-Fi:** DSP-Kette > Bit Crusher (Lo-Fi) in Soft Clip (Warm).
 - **Funkige Bewegung bei elektronischen Titeln:** Auto Wah > Funky, oder Phaser > Fast.
 - **Klassischer Düsenflugzeug-Sweep:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Welche Klang-Engine verwendet Flacbox?" closed="true" %}}
-Sie wählen eine Wiedergabe-Engine unter Einstellungen > Audio-Player: Standard (Apples System-Engine), Universal (die FFmpeg-Engine) oder Sound FX (die BASS™-Engine von Un4seen Developments, un4seen.com). Die gewählte Engine bestimmt, welche Dateiformate abgespielt werden. Sound FX ist diejenige, die zusätzliche Formate wie FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus und MOD- oder Tracker-Musik abspielt, und sie ist die einzige Engine, die die Live-Effekte, den 10-Band-Equalizer und die DSP-Kette bereitstellt. Um die Effekte zu nutzen, stellen Sie die Wiedergabe-Engine auf Sound FX.
+Du wählst eine Wiedergabe-Engine unter Einstellungen > Audioplayer > Allgemein: Standard (Apples System-Engine), Universell (die FFmpeg-Engine) oder Soundeffekte (die BASS™-Engine von Un4seen Developments, un4seen.com). Die gewählte Engine bestimmt, welche Dateiformate abgespielt werden. Soundeffekte ist diejenige, die zusätzliche Formate wie FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus und MOD- oder Tracker-Musik abspielt, und sie ist die einzige Engine, die die Live-Effekte, den 10-Band-Equalizer und die DSP-Kette bereitstellt. Um die Effekte zu nutzen, stelle die Wiedergabe-Engine auf Soundeffekte.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann Flacbox MOD, XM, IT und andere Tracker- oder Modulmusik abspielen?" closed="true" %}}
@@ -674,31 +674,31 @@ Einen 10-Band-Equalizer, Lautstärkenormalisierung, Compressor, Freeverb, Auto W
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist ein Preset?" closed="true" %}}
-Ein Preset ist eine fertige Einstellung für einen Effekt. Statt selbst Regler zu bewegen, tippen Sie ein Preset an, und der Klang ändert sich entsprechend. Jeder Effekt in Flacbox hat mehrere Presets, und dieser Leitfaden listet auf, was jedes einzelne bewirkt. Wenn Sie nach der Wahl eines Presets einen Regler bewegen, zeigt der Effekt «Manuell» an, um Ihnen mitzuteilen, dass er nun Ihre eigenen Werte verwendet.
+Ein Preset ist eine fertige Einstellung für einen Effekt. Statt selbst Regler zu bewegen, tippst du ein Preset an, und der Klang ändert sich entsprechend. Jeder Effekt in Flacbox hat mehrere Presets, und dieser Leitfaden listet auf, was jedes einzelne bewirkt. Wenn du nach der Wahl eines Presets einen Regler bewegst, zeigt der Effekt «Manuell» an, um dir mitzuteilen, dass er nun deine eigenen Werte verwendet.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie öffne ich die Audioeffekte in Flacbox?" closed="true" %}}
-Öffnen Sie den Now-Playing-Player, tippen Sie auf die Schaltfläche ⋯ (Weitere Aktionen) und wählen Sie Audioeffekte. Oder gehen Sie zu Einstellungen > Audio-Player > Audioeffekte. Tippen Sie einen Effekt an, schalten Sie seinen Schalter ein und wählen Sie ein Preset, oder öffnen Sie die Regler zur Feinabstimmung.
+Öffne den Now-Playing-Player, tippe auf die Schaltfläche ⋯ (Weitere Aktionen) und wähle Audioeffekte. Oder gehe zu Einstellungen > Audioplayer > Audioeffekte. Tippe einen Effekt an, schalte seinen Schalter ein und wähle ein Preset, oder öffne die Regler zur Feinabstimmung.
 {{% /ls-details %}}
 
 {{% ls-details title="Wo ist der Equalizer, und was sind die besten Einstellungen?" closed="true" %}}
-Gehen Sie zu Einstellungen > Audio-Player > Audio-Equalizer. Er hat 10 Bänder von 32 Hz bis 16 kHz, jedes von -12 bis +12 dB, dazu einen Vorverstärker von -24 bis +24 dB und 22 Presets. Für mehr Bass verwenden Sie Bass Booster. Für klarere Stimmen verwenden Sie Vocal Booster oder Pop. Für einen helleren Klang verwenden Sie Treble Booster. Passen Sie dann einzelne Bänder nach Geschmack an.
+Gehe zu Einstellungen > Audioplayer > Audio-Equalizer. Er hat 10 Bänder von 32 Hz bis 16 kHz, jedes von -12 bis +12 dB, dazu einen Vorverstärker von -24 bis +24 dB und 22 Presets. Für mehr Bass verwende Bass Booster. Für klarere Stimmen verwende Vocal Booster oder Pop. Für einen helleren Klang verwende Treble Booster. Passe dann einzelne Bänder nach Geschmack an.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie hebe ich den Bass in Flacbox an?" closed="true" %}}
-Zwei einfache Wege. Wählen Sie im Audio-Equalizer Bass Booster (oder heben Sie die Bänder bei 32 Hz und 64 Hz um einige dB an). Oder fügen Sie in der Signalverarbeitung einen Low-Shelf-Block eingestellt auf Bass Boost hinzu. In beiden Fällen senken Sie den Vorverstärker oder fügen einen Gain-Block um 1 bis 2 dB hinzu, damit der Bass sauber bleibt und nicht verzerrt.
+Zwei einfache Wege. Wähle im Audio-Equalizer Bass Booster (oder hebe die Bänder bei 32 Hz und 64 Hz um einige dB an). Oder füge in der Signalverarbeitung einen Low-Shelf-Block eingestellt auf Bass Boost hinzu. In beiden Fällen senkst du den Vorverstärker oder fügst einen Gain-Block um 1 bis 2 dB hinzu, damit der Bass sauber bleibt und nicht verzerrt.
 {{% /ls-details %}}
 
 {{% ls-details title="Welches Equalizer-Preset ist das beste für meine Musik?" closed="true" %}}
-Rock und Electronic fügen Energie mit starken Tiefen und Höhen hinzu. Acoustic, Jazz und Classical bleiben warm und natürlich. Pop und Vocal Booster holen Stimmen nach vorn. Bass Booster und Hip-Hop fügen Gewicht hinzu. Deep und Loudness klingen bei niedriger Lautstärke voller. Beginnen Sie mit dem, das zu Ihrem Genre passt, und nehmen Sie dann die Feinabstimmung vor.
+Rock und Electronic fügen Energie mit starken Tiefen und Höhen hinzu. Acoustic, Jazz und Classical bleiben warm und natürlich. Pop und Vocal Booster holen Stimmen nach vorn. Bass Booster und Hip-Hop fügen Gewicht hinzu. Deep und Loudness klingen bei niedriger Lautstärke voller. Beginne mit dem, das zu deinem Genre passt, und nimm dann die Feinabstimmung vor.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist Lautstärkenormalisierung, und wie unterscheidet sie sich von ReplayGain?" closed="true" %}}
-Sie lässt jeden Titel etwa gleich laut spielen. Sie misst die tatsächliche Lautheit nach dem EBU R128-Standard (in LUFS, wie Streaming-Dienste) und passt jeden Titel an Ihr Ziel an, mit einer Max-Anhebungs-Grenze. Anders als ReplayGain benötigt sie keine Tags in Ihren Dateien und funktioniert bei jeder Quelle, live, ohne das Audio zu verändern. Presets: Light, Standard, Strong und Night.
+Sie lässt jeden Titel etwa gleich laut spielen. Sie misst die tatsächliche Lautheit nach dem EBU R128-Standard (in LUFS, wie Streaming-Dienste) und passt jeden Titel an dein Ziel an, mit einer Max-Anhebungs-Grenze. Anders als ReplayGain benötigt sie keine Tags in deinen Dateien und funktioniert bei jeder Quelle, live, ohne das Audio zu verändern. Presets: Light, Standard, Strong und Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist Crossfeed, und sollte ich es verwenden?" closed="true" %}}
-Crossfeed mischt ein wenig des linken und rechten Kanals zusammen, sodass sich Kopfhörer eher wie echte Lautsprecher anfühlen und weniger, als stecke der Klang im Kopf fest. Es ist nur für Kopfhörer, schalten Sie es also für Lautsprecher aus. Flacbox verwendet die bs2b (Bauer)-Methode, mit Presets wie Chu Moy und Jan Meier.
+Crossfeed mischt ein wenig des linken und rechten Kanals zusammen, sodass sich Kopfhörer eher wie echte Lautsprecher anfühlen und weniger, als stecke der Klang im Kopf fest. Es ist nur für Kopfhörer, schalte es also für Lautsprecher aus. Flacbox verwendet die bs2b (Bauer)-Methode, mit Presets wie Chu Moy und Jan Meier.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist der Unterschied zwischen dem Compressor und der Lautstärkenormalisierung?" closed="true" %}}
@@ -706,15 +706,15 @@ Die Lautstärkenormalisierung gleicht die Lautheit zwischen verschiedenen Songs 
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist die Signalverarbeitungs- (DSP-)Kette?" closed="true" %}}
-Es ist ein selbst zusammenstellbares Rack unter Einstellungen > Audio-Player > Signalverarbeitung. Fügen Sie Blöcke wie Filter, Shelves, Gain, Soft Clip, Bit Crusher, Ring Modulator, Tremolo, Delay und Stereo Width hinzu, bringen Sie sie in beliebige Reihenfolge, schalten Sie jeden ein oder aus und richten Sie die Kette auf alle Kanäle, links oder rechts. Da die Reihenfolge wichtig ist, können Sie genau den Klang gestalten, den Sie möchten.
+Es ist ein selbst zusammenstellbares Rack unter Einstellungen > Audioplayer > Signalverarbeitung. Füge Blöcke wie Filter, Shelves, Gain, Soft Clip, Bit Crusher, Ring Modulator, Tremolo, Delay und Stereo Width hinzu, bringe sie in beliebige Reihenfolge, schalte jeden ein oder aus und richte die Kette auf alle Kanäle, links oder rechts. Da die Reihenfolge wichtig ist, kannst du genau den Klang gestalten, den du möchtest.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist der Unterschied zwischen dem Equalizer, den Effekten und der DSP-Kette?" closed="true" %}}
-Der Equalizer ist eine einfache 10-Band-Klangregelung. Die Audioeffekte sind fertige Werkzeuge (Compressor, Hall, Echo und so weiter) mit Presets. Die DSP-Kette ist der Ort, an dem Sie Ihre eigene Effektreihenfolge aus einzelnen Blöcken bauen. Sie können alle drei gleichzeitig laufen lassen.
+Der Equalizer ist eine einfache 10-Band-Klangregelung. Die Audioeffekte sind fertige Werkzeuge (Compressor, Hall, Echo und so weiter) mit Presets. Die DSP-Kette ist der Ort, an dem du deine eigene Effektreihenfolge aus einzelnen Blöcken baust. Du kannst alle drei gleichzeitig laufen lassen.
 {{% /ls-details %}}
 
 {{% ls-details title="Verändern oder beschädigen die Effekte meine Musikdateien?" closed="true" %}}
-Nein. Alles wird live während der Musikwiedergabe angewendet. Ihre Dateien werden nie verändert oder neu gespeichert. Schalten Sie einen Effekt aus, und der Originalklang kehrt sofort zurück.
+Nein. Alles wird live während der Musikwiedergabe angewendet. Deine Dateien werden nie verändert oder neu gespeichert. Schalte einen Effekt aus, und der Originalklang kehrt sofort zurück.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich mehr als einen Effekt gleichzeitig verwenden?" closed="true" %}}
@@ -722,15 +722,15 @@ Ja. Jeder Effekt hat seinen eigenen Schalter, und es gibt keinen Hauptschalter, 
 {{% /ls-details %}}
 
 {{% ls-details title="Warum sind die Effektregler ausgegraut?" closed="true" %}}
-Der Effekt ist ausgeschaltet. Schalten Sie seinen Schalter oben im Editor ein, um die Regler zu verwenden. Jeder Effekt ist standardmäßig aus.
+Der Effekt ist ausgeschaltet. Schalte seinen Schalter oben im Editor ein, um die Regler zu verwenden. Jeder Effekt ist standardmäßig aus.
 {{% /ls-details %}}
 
 {{% ls-details title="Was bedeutet die Manuell-Kennzeichnung?" closed="true" %}}
-Sie bedeutet, dass Sie einen Regler von einem Preset weg bewegt haben, sodass der Effekt nun Ihre eigenen benutzerdefinierten Werte statt eines benannten Presets verwendet. Jeder Regler hat eine Zurücksetzen-Schaltfläche, und die erneute Wahl eines Presets ersetzt Ihre manuellen Werte.
+Sie bedeutet, dass du einen Regler von einem Preset weg bewegt hast, sodass der Effekt nun deine eigenen benutzerdefinierten Werte statt eines benannten Presets verwendet. Jeder Regler hat eine Zurücksetzen-Schaltfläche, und die erneute Wahl eines Presets ersetzt deine manuellen Werte.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich meine Equalizer-Presets speichern und teilen?" closed="true" %}}
-Ja. Neben den 22 eingebauten Presets können Sie eigene erstellen, sie umsortieren und sie exportieren oder importieren, um Ihre Einstellungen auf ein anderes Gerät zu übertragen.
+Ja. Neben den 22 eingebauten Presets kannst du eigene erstellen, sie umsortieren und sie exportieren oder importieren, um deine Einstellungen auf ein anderes Gerät zu übertragen.
 {{% /ls-details %}}
 
 {{% ls-details title="Funktionieren die Effekte mit CarPlay, Streaming und Hintergrundwiedergabe?" closed="true" %}}
@@ -738,11 +738,11 @@ Ja. Die Effekte laufen innerhalb der BASS™-Engine, sodass sie auf lokale Datei
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich die Audio-Ausgabequalität ändern?" closed="true" %}}
-Ja. Unter Einstellungen > Audio-Player können Sie die Ausgabe-Abtastrate, die Anzahl der Kanäle und die Puffergröße passend zu Ihren Kopfhörern, Lautsprechern oder Ihrem DAC einstellen.
+Ja. Unter Einstellungen > Audioplayer > Allgemein kannst du die Ausgabe-Abtastrate, die Anzahl der Kanäle und die Puffergröße passend zu deinen Kopfhörern, Lautsprechern oder deinem DAC einstellen.
 {{% /ls-details %}}
 
 {{% ls-details title="Was ist ein guter Ausgangsaufbau für Kopfhörer?" closed="true" %}}
-Schalten Sie die Lautstärkenormalisierung (Standard) ein, fügen Sie einen leichten Compressor (Soft) hinzu, wählen Sie ein Equalizer-Preset, das Ihnen gefällt, und schalten Sie Crossfeed (Chu Moy oder Jan Meier) ein. Lassen Sie Hall, Echo und Distortion aus, es sei denn, Sie möchten einen kreativen Klang.
+Schalte die Lautstärkenormalisierung (Standard) ein, füge einen leichten Compressor (Soft) hinzu, wähle ein Equalizer-Preset, das dir gefällt, und schalte Crossfeed (Chu Moy oder Jan Meier) ein. Lass Hall, Echo und Distortion aus, es sei denn, du möchtest einen kreativen Klang.
 {{% /ls-details %}}
 
 ---

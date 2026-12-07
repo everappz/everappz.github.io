@@ -20,12 +20,12 @@ Pada skrin ini, anda boleh menyambungkan pelbagai sumber yang mengandungi fail a
 
 ## Akses pantas
 
-Di bahagian atas skrin Sambungan anda akan menemui senarai **Akses pantas**. Mana-mana folder awan yang anda tambahkan ke kegemaran — walaupun yang tersembunyi beberapa aras dalam — muncul di sini supaya anda boleh melompat ke dalamnya tanpa perlu menavigasi folder induk setiap kali.
+Di bahagian atas tab Fail anda akan menemui senarai **Akses cepat**. Mana-mana folder awan yang anda tambahkan ke kegemaran — walaupun yang tersembunyi beberapa aras dalam — muncul di sini supaya anda boleh melompat ke dalamnya tanpa perlu menavigasi folder induk setiap kali.
 
 ## Sambungkan ke storan awan
 
-- Buka tab 'Sambungan'  
-- Pilih 'Sambungkan ke storan awan' dari menu  
+- Buka tab 'Fail' (pada iPad dan Mac, gunakan bahagian Sambungan dalam bar sisi)  
+- Pilih 'Sambungkan storan awan' dari menu  
 - Pilih perkhidmatan storan awan dari senarai  
 - Masukkan kelayakan anda, dan ketik 'Selesai.'
 
@@ -66,9 +66,9 @@ Anda juga boleh menyambungkan komputer, NAS peribadi, atau peranti rangkaian lai
 
 ## Sambungkan ke komputer menggunakan SMB
 
-- Ketik "Sambungkan ke storan awan" → SMB.  
+- Ketik "Sambungkan storan awan" → SMB.  
 - Masukkan alamat IP komputer dan nama folder kongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-kongsi  
-- Pilih versi protokol: Auto, SMB1, SMB2  
+- Pilih versi protokol: Versi automatik, SMB1, SMB2  
 - Masukkan log masuk dan kata laluan (jika diperlukan)  
 - Ketik "Selesai."
 
@@ -86,7 +86,7 @@ Tutorial lengkap tentang cara menyambungkan NAS menggunakan protokol WebDAV ters
 Bahagian ini memaparkan semua peranti dalam rangkaian tempatan anda yang boleh anda sambungkan melalui aplikasi.  
 Untuk menjalin sambungan dengan peranti, ikuti langkah-langkah ini:
 
-- Buka aplikasi dan pergi ke bahagian "Peranti yang Tersedia".  
+- Buka aplikasi, pergi ke tab "Fail", dan ketik "Peranti yang tersedia" dalam bahagian "Rangkaian tempatan".  
 - Ketik peranti yang ingin anda sambungkan dari senarai.  
 - Jika perlu, masukkan butiran log masuk anda untuk melengkapkan sambungan.
 
@@ -98,8 +98,8 @@ Berikut adalah panduan langkah demi langkah tentang cara menggunakan Wi-Fi Drive
 
 ## Aktifkan Wi-Fi Drive
 
-- Buka aplikasi dan pergi ke tab "Sambungan".  
-- Pilih "Sambung melalui Wi-Fi" untuk mengakses skrin utama Wi-Fi Drive.  
+- Buka aplikasi dan pergi ke tab "Fail".  
+- Pilih "Sambung menggunakan Wi-Fi" dalam bahagian "Komputer" (atau ketik butang Wi-Fi di sudut kiri atas) untuk mengakses skrin utama Wi-Fi Drive.  
 - Ketik "Mulakan Wi-Fi Drive" untuk mengaktifkan Wi-Fi Drive.
 
 ## Akses Wi-Fi Drive pada Komputer Anda
@@ -126,11 +126,11 @@ Arahan terperinci tentang cara menggunakan iTunes File Sharing tersedia [di sini
 
 ## Sambungkan kad kilat USB
 
-Jika anda mempunyai kad SD atau pemacu kilat USB, anda boleh menyambungkannya menggunakan pembaca kad Lightning atau USB-C pada iPhone/iPad, atau pasangkan terus ke Mac. Aplikasi ini pada masa ini menyokong pembaca kad Bersertifikat Apple. Kami mempunyai arahan terperinci tentang cara menyambungkan kad kilat USB ke iPhone atau iPad anda dan mengurus fail yang terletak padanya, tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Pemacu yang disambungkan muncul dalam bahagian **Aksesori luaran** skrin Sambungan.
+Jika anda mempunyai kad SD atau pemacu kilat USB, anda boleh menyambungkannya menggunakan pembaca kad Lightning atau USB-C pada iPhone/iPad, atau pasangkan terus ke Mac. Aplikasi ini pada masa ini menyokong pembaca kad Bersertifikat Apple. Kami mempunyai arahan terperinci tentang cara menyambungkan kad kilat USB ke iPhone atau iPad anda dan mengurus fail yang terletak padanya, tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Untuk membuka kandungan pemacu, gunakan "Buka fail...", "Buka folder..." atau "Sambung folder" dalam bahagian **Fail pada iPhone/iPad/Mac ini** dalam tab Fail.
 
 ## Pengurus Fail
 
-Setelah anda menyambungkan perkhidmatan storan awan, ketik ikonnya untuk melihat semua fail dan folder yang tersedia. Anda boleh menggunakan pengurus fail terbina dalam untuk bekerja dengan fail ini — muat turun, namakan semula, alih, dan banyak lagi. Apabila anda memulakan muat turun, fail akan muncul dalam baris gilir pemindahan. Untuk melihat baris gilir pemindahan, pergi ke tab "Fail Tempatan" dan ketik anak panah berputar di sudut kiri atas. Semua fail dan folder yang dimuat turun tersedia dalam bahagian "Fail Tempatan".
+Setelah anda menyambungkan perkhidmatan storan awan, ketik ikonnya untuk melihat semua fail dan folder yang tersedia. Anda boleh menggunakan pengurus fail terbina dalam untuk bekerja dengan fail ini — muat turun, namakan semula, alih, dan banyak lagi. Apabila anda memulakan muat turun, fail akan muncul dalam baris gilir pemindahan. Untuk melihat baris gilir pemindahan, pergi ke "Tetapan" → "Pengurus Fail" → "Tugas pemindahan fail", atau ketik butang "Pemindahan fail" yang muncul dalam bar navigasi semasa pemindahan sedang berjalan. Semua fail dan folder yang dimuat turun tersedia dalam bahagian "Fail dalam aplikasi ini" dalam tab "Fail".
 
 ## Bar Alat Atas
 
@@ -173,7 +173,7 @@ Ketik padanya untuk mendedahkan senarai tindakan yang tersedia:
 
 - **Edit tag audio**: Dengan memilih pilihan ini, anda boleh mengakses penyunting tag terbina dalam, membolehkan anda mengubah suai tag audio untuk fail yang dipilih. Fail akan dimuat turun sementara ke direktori sementara dan kemudian dimuat naik ke storan selepas anda mengesahkan perubahan.  
 - **Tambah ke Kegemaran**: Tindakan ini menambahkan fail ke senarai fail kegemaran anda untuk akses yang cepat dan mudah.  
-- **Muat Turun**: Pilih tindakan ini untuk memuat turun fail atau folder ke peranti anda, menjadikannya boleh diakses untuk kegunaan luar talian.  
+- **Muat turun**: Pilih tindakan ini untuk memuat turun fail atau folder ke peranti anda, menjadikannya boleh diakses untuk kegunaan luar talian.  
 - **Namakan semula**: Pilihan ini membolehkan anda menamakan semula fail terus pada storan jauh, membolehkan penamaan fail tersuai.  
 - **Alih**: Pilih tindakan ini untuk memindahkan fail ke folder lain dalam storan awan anda, membantu dalam mengekalkan struktur fail yang teratur.  
 - **Buka Dalam**: Gunakan tindakan ini untuk mengeksport fail ke aplikasi lain yang serasi. Fail akan dimuat turun ke peranti anda, dan kemudian dialog Kongsi akan muncul untuk perkongsian atau interaksi selanjutnya.  
@@ -190,7 +190,7 @@ Jika senarai tindakan melebihi ruang skrin yang tersedia, tatal ke bawah dalam m
 Untuk setiap folder dalam storan awan anda, pelbagai tindakan tersedia. Untuk mengakses pilihan ini, hanya ketik ikon elipsis "..." yang terletak di sebelah tajuk folder. Jika anda tidak melihat semua tindakan, tatal ke bawah untuk mendedahkan lebih banyak pilihan. Berikut adalah tindakan yang tersedia:
 
 - **Tambah ke Kegemaran**: Gunakan tindakan ini untuk menambahkan folder ke senarai fail kegemaran anda untuk akses yang cepat dan mudah.  
-- **Muat Turun**: Muat turun semua kandungan folder ke peranti anda untuk akses luar talian.  
+- **Muat turun**: Muat turun semua kandungan folder ke peranti anda untuk akses luar talian.  
 - **Namakan semula**: Namakan semula folder terus pada storan jauh.  
 - **Alih**: Pindahkan folder ke lokasi lain dalam storan awan anda.  
 - **Padam**: Berhati-hati dengan tindakan ini, kerana ia membuang folder dan kandungannya dari storan awan anda secara kekal. **Tindakan ini tidak boleh dibatalkan**.

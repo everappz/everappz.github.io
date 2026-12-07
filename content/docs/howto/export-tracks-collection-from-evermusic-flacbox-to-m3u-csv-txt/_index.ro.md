@@ -17,11 +17,11 @@ Exportarea recentelor, preferințelor, albumelor și playlisturilor din aplicaț
 
 ## Alegeți formatul
 
-Pentru a exporta recentele, deschideți secțiunea «Biblioteca muzicală» și selectați elementul de meniu «Recente».
+Pentru a exporta recentele, deschideți secțiunea «Bibliotecă» și selectați elementul de meniu «Recente».
 
 ![biblioteca muzicală](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Pe ecranul următor, atingeți butonul «Mai mult» din colțul din dreapta sus și alegeți «Exportă lista de melodii».
+Pe ecranul următor, atingeți butonul «Mai mult» din colțul din dreapta sus și alegeți «Exportare listă».
 
 ![exportă recente](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ De exemplu:
 
 ## Formatul M3U
 
-În continuare, vă vom ghida prin exportarea playlistului în formatul M3U, care este standardul de facto pentru fișierele de playlist. Condiția principală pentru un export reușit al playlistului este ca toate fișierele din playlist să fie localizate pe același spațiu de stocare, fie că este un serviciu cloud precum Google Drive, fișiere locale sau fișiere de pe dispozitiv. Pentru a începe procesul de export, deschideți orice playlist și atingeți butonul «Mai mult» din colțul din dreapta sus, apoi alegeți elementul de meniu «Exportă lista de melodii».
+În continuare, vă vom ghida prin exportarea playlistului în formatul M3U, care este standardul de facto pentru fișierele de playlist. Condiția principală pentru un export reușit al playlistului este ca toate fișierele din playlist să fie localizate pe același spațiu de stocare, fie că este un serviciu cloud precum Google Drive, fișiere locale sau fișiere de pe dispozitiv. Pentru a începe procesul de export, deschideți orice playlist și atingeți butonul «Mai mult» din colțul din dreapta sus, apoi alegeți elementul de meniu «Exportare listă».
 
 ![ecranul playlistului](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Pe ecranul următor, selectați formatul de fișier «M3U», unde veți întâlni două opțiuni pentru «Tipul locației fișierului media»:
+Pe ecranul următor, selectați formatul de fișier «M3U», unde veți întâlni două opțiuni pentru «Format cale fișier multimedia»:
 
 ![ecranul de selectare a formatului de export](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ URL-ul fișierului media de ieșire va fi ceva de genul:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-După ce ați selectat «Tipul locației fișierului media», atingeți «Exportă». Aplicația vă va solicita să alegeți un folder de destinație pentru exportul fișierului M3U. Atingeți «Finalizat» pentru a confirma selecția.
+După ce ați selectat «Format cale fișier multimedia», atingeți «Exportă». Aplicația vă va solicita să alegeți un folder de destinație pentru exportul fișierului M3U. Atingeți «OK» pentru a confirma selecția.
 
 ![selectați un folder](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Atingerea acesteia va dezvălui fișierul exportat în aplicație.
 
 ![fișier m3u exportat în lista de fișiere](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Dacă ați selectat «Cale relativă» ca «Tipul locației fișierului media» în pasul anterior, fișierul de ieșire va fi în următorul format:
+Dacă ați selectat «Cale relativă» ca «Format cale fișier multimedia» în pasul anterior, fișierul de ieșire va fi în următorul format:
 
 ```
 #EXTM3U

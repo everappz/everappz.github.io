@@ -1,18 +1,18 @@
 ---
 title: "Como fazer scrobble do seu histórico musical do Evermusic ou Flacbox para o Last.fm"
-description: "Aprenda como conectar o Evermusic ou Flacbox ao Last.fm para acompanhar seu histórico de audição, acessar estatísticas de reprodução e obter recomendações musicais. Experimente o melhor reprodutor de música Last.fm para iPhone e Mac."
+description: "Saiba como ligar o Evermusic ou Flacbox ao Last.fm para acompanhar o seu histórico de audição, aceder a estatísticas de reprodução e obter recomendações musicais. Experimente o melhor leitor de música Last.fm para iPhone e Mac."
 date: 2024-12-20
-tags: ["música", "lastfm", "scrobble", "rastrear"]
+tags: ["música", "lastfm", "scrobble", "registar"]
 keywords: [
-  "reprodutor de música lastfm",
+  "leitor de música lastfm",
   "scrobble Evermusic lastfm",
   "scrobble Flacbox lastfm",
-  "conectar Evermusic ao lastfm",
-  "conectar Flacbox ao lastfm",
-  "rastrear histórico de audição lastfm iPhone",
+  "ligar Evermusic ao lastfm",
+  "ligar Flacbox ao lastfm",
+  "registar histórico de audição lastfm iPhone",
   "integração lastfm iOS",
   "estatísticas de reprodução musical iPhone",
-  "como usar lastfm no iPhone"
+  "como utilizar lastfm no iPhone"
 ]
 readingTime: 2
 ---
@@ -20,68 +20,68 @@ readingTime: 2
 {{< ls-author-byline >}}
 
 
-**Resumo:** Tanto o Evermusic quanto o Flacbox possuem scrobbling do Last.fm integrado. Conecte sua conta na seção **Conexões**, e cada faixa que você reproduzir será registrada automaticamente -- mesmo quando estiver offline. A configuração leva menos de um minuto.
+**Resumo:** Tanto o Evermusic como o Flacbox têm scrobbling do Last.fm integrado. Ligue a sua conta na secção **Ligações** e cada faixa que reproduzir será registada automaticamente -- mesmo quando estiver offline. A configuração demora menos de um minuto.
 
 ![Como fazer scrobble do seu histórico musical do Evermusic ou Flacbox para o Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_acb5cfbde21649a9841b86e236fd36de~mv2.png)
 
 ## Introdução
 
-O [**Last.fm**](http://Last.fm) é um poderoso serviço de rastreamento e recomendação de músicas. Ele permite manter um histórico detalhado dos seus hábitos de audição, descobrir recomendações musicais personalizadas e acessar estatísticas de reprodução.
+O [**Last.fm**](http://Last.fm) é um poderoso serviço de registo e recomendação de música. Permite manter um histórico detalhado dos seus hábitos de audição, descobrir recomendações musicais personalizadas e aceder a estatísticas de reprodução.
 
-O [**registro é gratuito**](https://www.last.fm/join) e fácil — basta visitar o [Last.fm](https://www.last.fm) e criar uma conta para começar.
+O [**registo é gratuito**](https://www.last.fm/join) e fácil — basta visitar o [Last.fm](https://www.last.fm) e criar uma conta para começar.
 
 ![Imagem de exemplo](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_c9eeca3c1c914ce0a4a3eef9a17e5ed5~mv2.png)
 
 ## Como ativar o Last.fm no Evermusic ou Flacbox
 
-1. **Abra** o Evermusic ou Flacbox, acesse a seção **Conexões** (no iPhone / iPad) ou a seção **All connections** no Mac.
-2. **Role** até a seção **Other Services** e toque em **Last.fm**.
-3. **Digite** seu nome de usuário e senha do **Last.fm** e toque em **Conectar**. Fique tranquilo, o aplicativo não armazena seu nome de usuário ou senha; ele salva com segurança um token de acesso no chaveiro do dispositivo. Este token é usado para atualizar seu histórico de audição através da API oficial do Last.fm por uma conexão segura.
+1. **Abra** o Evermusic ou Flacbox e abra as **Definições**.
+2. **Desloque-se** até à secção **Preferências da aplicação** e toque em **Last.fm**.
+3. **Introduza** o seu nome de utilizador e palavra-passe do **Last.fm** e toque em **Ligar**. Pode estar descansado: a aplicação não armazena o seu nome de utilizador nem a palavra-passe; guarda de forma segura um token de acesso no porta-chaves do dispositivo. Este token é utilizado para atualizar o seu histórico de audição através da API oficial do Last.fm por uma ligação segura.
 
 ![Como ativar o Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
-## O que acontece após a conexão
+## O que acontece após a ligação
 
-- Uma vez conectado, o aplicativo exibirá as **últimas 10 faixas scrobbladas** do seu perfil Last.fm.
-- Comece a reproduzir qualquer música e o aplicativo **atualizará automaticamente seu histórico de audição** no Last.fm.
-- **Scrobbling offline**: Se você estiver offline, o aplicativo armazena seu histórico de reprodução localmente e o envia para o Last.fm quando você voltar a ficar online.
+- Uma vez ligada, o ecrã do Last.fm mostra **Ligado como** com o seu nome de utilizador do Last.fm e explica quando uma faixa recebe scrobble: depois de terminar a reprodução, se tiver pelo menos 30 segundos, um título e informações de artista ou de álbum. Mostra também o botão **Desligar**.
+- Comece a reproduzir qualquer música e a aplicação **atualizará automaticamente o seu histórico de audição** no Last.fm.
+- **Scrobbling offline**: Se estiver offline, a aplicação armazena o seu histórico de reprodução localmente e envia-o para o Last.fm quando voltar a ficar online.
 
-## Como desconectar o Last.fm
+## Como desligar o Last.fm
 
-Você pode desconectar sua conta Last.fm a qualquer momento. Isso impedirá o aplicativo de atualizar seu histórico de audição e removerá o token de acesso do seu dispositivo. Basta tocar no botão **Desconectar**.
+Pode desligar a sua conta Last.fm a qualquer momento. Isso impedirá a aplicação de atualizar o seu histórico de audição e removerá o token de acesso do seu dispositivo. Basta tocar no botão **Desligar**.
 
-![Como desconectar o Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
+![Como desligar o Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
 ## Aproveite as estatísticas de reprodução e recomendações
 
-Após usar o aplicativo por semanas ou meses, visite novamente o site do Last.fm para explorar suas estatísticas detalhadas de reprodução e descobrir novas músicas adaptadas às suas preferências de audição.
+Depois de utilizar a aplicação durante semanas ou meses, visite novamente o site do Last.fm para explorar as suas estatísticas detalhadas de reprodução e descobrir novas músicas adaptadas às suas preferências de audição.
 
 ![Estatísticas de reprodução e recomendações](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_68ed03d282054d4f9718c2fc0c6fd48b~mv2.png)
 
 ## Conclusão
 
-Fazer scrobble do seu histórico musical do Evermusic ou Flacbox para o [Last.fm](http://Last.fm) é uma maneira simples e eficaz de aprimorar sua experiência musical. Com recursos como estatísticas de reprodução, recomendações personalizadas e scrobbling offline, você pode se aprofundar nos seus hábitos de audição e descobrir músicas que vai adorar. Comece a fazer scrobble hoje e aproveite ao máximo tudo o que o [Last.fm](http://Last.fm) tem a oferecer!
+Fazer scrobble do seu histórico musical do Evermusic ou Flacbox para o [Last.fm](http://Last.fm) é uma forma simples e eficaz de melhorar a sua experiência musical. Com funcionalidades como estatísticas de reprodução, recomendações personalizadas e scrobbling offline, pode aprofundar o conhecimento dos seus hábitos de audição e descobrir músicas que vai adorar. Comece a fazer scrobble hoje e tire o máximo partido de tudo o que o [Last.fm](http://Last.fm) tem para oferecer!
 
 ![Conclusão](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_c03a97ce989b4603833920ee3e872575~mv2.png)
 
 ## Perguntas frequentes
 
 {{% ls-details title="O scrobbling do Last.fm é gratuito?" closed="true" %}}
-Sim. O Last.fm oferece uma conta gratuita que inclui scrobbling completo, histórico de audição e recomendações básicas. Uma assinatura paga do Last.fm Pro adiciona recursos extras no site do Last.fm, mas não é necessária para scrobbling do Evermusic ou Flacbox.
+Sim. O Last.fm oferece uma conta gratuita que inclui scrobbling completo, histórico de audição e recomendações básicas. Uma subscrição paga do Last.fm Pro acrescenta funcionalidades extra no site do Last.fm, mas não é necessária para fazer scrobble a partir do Evermusic ou Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="O scrobbling funciona quando estou offline?" closed="true" %}}
-Sim. Tanto o Evermusic quanto o Flacbox armazenam seu histórico de reprodução localmente. Quando você voltar a ficar online, os aplicativos enviam automaticamente os scrobbles em fila para o Last.fm.
+Sim. Tanto o Evermusic como o Flacbox armazenam o seu histórico de reprodução localmente. Quando voltar a ficar online, as aplicações enviam automaticamente os scrobbles em fila para o Last.fm.
 {{% /ls-details %}}
 
-{{% ls-details title="Minhas credenciais do Last.fm são armazenadas pelo aplicativo?" closed="true" %}}
-Não. O aplicativo salva apenas um token de acesso seguro no chaveiro do seu dispositivo. Seu nome de usuário e senha não são armazenados.
+{{% ls-details title="As minhas credenciais do Last.fm são armazenadas pela aplicação?" closed="true" %}}
+Não. A aplicação guarda apenas um token de acesso seguro no porta-chaves do seu dispositivo. O seu nome de utilizador e palavra-passe não são armazenados.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso fazer scrobble tanto do iPhone quanto do Mac?" closed="true" %}}
-Sim. O Evermusic e o Flacbox suportam scrobbling do Last.fm no iPhone, iPad e Mac. Conecte sua conta em cada dispositivo onde deseja rastrear as reproduções.
+{{% ls-details title="Posso fazer scrobble tanto do iPhone como do Mac?" closed="true" %}}
+Sim. O Evermusic e o Flacbox suportam scrobbling do Last.fm no iPhone, iPad e Mac. Ligue a sua conta em cada dispositivo onde pretende registar as reproduções.
 {{% /ls-details %}}
 
-{{% ls-details title="Como parar o scrobbling sem excluir minha conta Last.fm?" closed="true" %}}
-Abra a seção **Conexões** no Evermusic ou Flacbox e toque em **Desconectar** ao lado do Last.fm. Isso remove o token de acesso e para o scrobbling, mantendo sua conta e histórico do Last.fm intactos.
+{{% ls-details title="Como parar o scrobbling sem eliminar a minha conta Last.fm?" closed="true" %}}
+Abra a secção **Ligações** no Evermusic ou Flacbox e toque em **Desligar** junto ao Last.fm. Isso remove o token de acesso e interrompe o scrobbling, mantendo a sua conta e o histórico do Last.fm intactos.
 {{% /ls-details %}}

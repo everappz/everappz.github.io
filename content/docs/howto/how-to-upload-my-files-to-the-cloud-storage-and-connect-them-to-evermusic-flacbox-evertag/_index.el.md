@@ -40,7 +40,7 @@ keywords: ["σύνδεση υπηρεσίας cloud στο Evermusic", "ανέβ
 
 ### Βήμα 4.1: Ανοίξτε τις Συνδέσεις
 
-Ανοίξτε την καρτέλα **Συνδέσεις** και πατήστε **Σύνδεση υπηρεσίας cloud**.
+Ανοίξτε την καρτέλα **Συνδέσεις** και πατήστε **Σύνδεση χώρου αποθήκευσης στο σύννεφο**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

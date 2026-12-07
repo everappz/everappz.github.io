@@ -32,13 +32,13 @@ Per collegare un servizio di archiviazione cloud:
 
 - Vai su **Connessioni**
 
-- Tocca **Connetti all'archiviazione cloud**
+- Tocca **Connettere un'archiviazione cloud**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connetti all'archiviazione cloud" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- Seleziona un provider supportato, inserisci le tue credenziali e tocca **Fine**
+- Seleziona un provider supportato, inserisci le tue credenziali e tocca **Fatto**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connetti all'archiviazione cloud" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -60,7 +60,7 @@ Puoi modificare i tag audio per i file memorizzati direttamente sul tuo disposit
 
 - **Vai alla sezione "File locali"**, poi scorri verso il basso fino a **"File su questo dispositivo"**
 
-- Tocca **"Collega una cartella"**.
+- Tocca **"Connettere una cartella"**.
 
 - Nel selettore cartelle, scegli la directory a cui vuoi accedere e tocca **"Apri"** per confermare.
 
@@ -76,7 +76,7 @@ Puoi modificare i tag audio per i file memorizzati direttamente sul tuo disposit
   
 - Tocca la voce di menu **Tutte le cartelle del dispositivo**
   
-- Tocca **Collega una cartella**
+- Tocca **Connettere una cartella**
 
 - Nel selettore cartelle, scegli la directory a cui vuoi accedere e tocca **"Apri"** per confermare.
 
@@ -100,13 +100,13 @@ Evertag offre due modalità di modifica:
 
 - **Modalità batch**  
   - Modifica più file contemporaneamente e applica metadati condivisi.  
-  - Per attivare, scorri verso il basso e tocca **Modifica più file contemporaneamente**.
+  - Per attivare, scorri verso il basso e tocca **Modificare file simultaneamente**.
 
 ## Modalità file singolo
 
 Per impostazione predefinita, l'app apre l'editor dei tag in modalità file singolo con solo le opzioni di modifica principali abilitate. In questa modalità, puoi modificare i campi di metadati più comuni, come: Titolo traccia, Sottotitolo, Artista album, Album, Artista, Compositore, Esecutore, Genere, Commento, Battiti al minuto, Podcast, Compilation, Numero disco, Numero traccia, Totale tracce, Valutazione, Anno.
 
-Per accedere a tutti i tag disponibili, scorri fino in fondo allo schermo e tocca l'opzione **Mostra tag estesi**. Questo attiverà la modalità estesa dell'editor, permettendoti di modificare oltre **120 campi di metadati**, inclusi **tag MusicBrainz**, **testi**, **classificazioni dei contenuti** e altro.
+Per accedere a tutti i tag disponibili, scorri fino in fondo allo schermo e tocca l'opzione **Mostrare tag estesi**. Questo attiverà la modalità estesa dell'editor, permettendoti di modificare oltre **120 campi di metadati**, inclusi **tag MusicBrainz**, **testi**, **classificazioni dei contenuti** e altro.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pannello azioni inferiore" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -121,28 +121,28 @@ Puoi entrare nella modifica in batch in due modi:
    - Tocca **Seleziona**, scegli più file, poi tocca **Modifica tag audio**.
 
 2. **Dall'editor dei tag**  
-   - Apri qualsiasi file, scorri verso il basso e tocca **Modifica file contemporaneamente** per caricare tutti i file dalla stessa cartella.
+   - Apri qualsiasi file, scorri verso il basso e tocca **Modificare file simultaneamente** per caricare tutti i file dalla stessa cartella.
 
-Dopo la modifica, tocca **Salva** per applicare le modifiche.
+Dopo la modifica, tocca **Salvare** per applicare le modifiche.
 
 ## Modifica testi
 
 Ecco come aggiungere o aggiornare i **testi non sincronizzati** incorporati nei tuoi file audio usando l'app Evertag.
 
-### Tocca il campo di testo "Testi non sincronizzati"
+### Tocca il campo di testo "Testi"
 
-In modalità **Tag estesi**, scorri verso il basso e tocca il campo di testo **Testi non sincronizzati**.
+In modalità **Tag estesi**, scorri verso il basso e tocca il campo di testo **Testi**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Campo di testo testi non sincronizzati" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Campo di testo Testi" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > I file audio che supportano i **tag ID3** (come `.mp3` o `.wav`) ti permettono di aggiungere testi in più lingue. Se stai modificando un file con tag ID3, Evertag abilita il supporto multilingue completo.  
-> Per altri formati (es. FLAC, M4A), è supportata solo una singola voce di testo. Dopo aver toccato il campo **Testi non sincronizzati**, potrai aggiungere o modificare il contenuto dei testi.
+> Per altri formati (es. FLAC, M4A), è supportata solo una singola voce di testo. Dopo aver toccato il campo **Testi**, potrai aggiungere o modificare il contenuto dei testi.
 
 ### Aggiungi una nuova pagina (solo tag ID3)
 
-Se stai modificando tag ID3, la schermata successiva mostrerà un pulsante **Aggiungi nuova pagina**. Toccalo per iniziare ad aggiungere una nuova voce di testo.
+Se stai modificando tag ID3, la schermata successiva mostrerà un pulsante **Aggiungere una nuova pagina**. Toccalo per iniziare ad aggiungere una nuova voce di testo.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Aggiungi nuova pagina testi" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
@@ -169,9 +169,9 @@ Digita o incolla il contenuto dei tuoi testi. Evertag supporta testi in formato 
 {{< ls-card title="" subtitle="Testi aggiunti" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/added-lyrics.webp" >}}
 {{< /cards >}}
 
-### Tocca "Fine" per confermare
+### Tocca "Fatto" per confermare
 
-Dopo aver inserito i tuoi testi, tocca **Fine** nella pagina dei testi. Poi tocca di nuovo **Fine** nella schermata precedente per confermare le modifiche.
+Dopo aver inserito i tuoi testi, tocca **Fatto** nella pagina dei testi. Poi tocca di nuovo **Fatto** nella schermata precedente per confermare le modifiche.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Testi salvati" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/saved-lyrics.webp" >}}
@@ -179,7 +179,7 @@ Dopo aver inserito i tuoi testi, tocca **Fine** nella pagina dei testi. Poi tocc
 
 ### Salva le modifiche ai tag
 
-Infine, nella schermata dell'**Editor dei tag**, tocca **Salva** per scrivere i tag aggiornati — inclusi i tuoi nuovi testi — nel file.
+Infine, nella schermata dell'**Editor dei tag**, tocca **Salvare** per scrivere i tag aggiornati — inclusi i tuoi nuovi testi — nel file.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Editor dei tag con testi" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/tags-editor-with-lyrics.webp" >}}

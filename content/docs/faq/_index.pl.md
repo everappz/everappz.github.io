@@ -46,7 +46,7 @@ Jako obejście możesz użyć protokołu **WebDAV**, który jest obsługiwany pr
 - **Nazwa użytkownika:** Twój adres e-mail pCloud  
 - **Hasło:** Hasło do konta pCloud  
 
-Otwórz aplikację → Połączenia → Połącz z przechowywaniem w chmurze → Wybierz **WebDAV** → Wpisz swoje dane i adres URL serwera.
+Otwórz aplikację → Połączenia → Połącz pamięć w chmurze → Wybierz **WebDAV** → Wpisz swoje dane i adres URL serwera.
 
 Ta metoda pozwoli Ci połączyć się z pamięcią pCloud i mieć dostęp do swoich plików bez problemów na starszych urządzeniach.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Tak, Twoja prywatność jest naszym najwyższym priorytetem.<br><br>
 - Wszystkie dane — pliki muzyczne, ustawienia, loginy do chmury — pozostają na Twoim urządzeniu<br>
 - Dane logowania są bezpiecznie przechowywane w **iOS Keychain**<br>
 - Zbieramy tylko anonimowe raporty awarii i użytkowania<br>
-- Możesz zrezygnować w **Ustawieniach aplikacji → Analityka**<br><br>
+- Możesz zrezygnować w **Ustawieniach aplikacji → Analityka i zbieranie danych**<br><br>
 
 Więcej informacji:<br>
 - [Polityka prywatności](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Aby udostępniać zakupy w aplikacji:<br>
 {{% ls-details title="Jak przyspieszyć metadane i synchronizację z chmurą?" closed="true" %}}
 Aby poprawić szybkość synchronizacji, włącz zadania w tle:<br><br>
 
-- **Ustawienia → Biblioteka muzyczna → Odczyt metadanych → Odczyt metadanych w tle**<br>
-- **Ustawienia → Biblioteka muzyczna → Synchronizacja muzyki online → Synchronizacja w tle**<br><br>
+- **Ustawienia → Biblioteka → Skanowanie metadanych → Skanowanie w tle**<br>
+- **Ustawienia → Biblioteka → Skanowanie pamięci w chmurze → Skanowanie w tle**<br><br>
 
-Ponadto na macOS zwiększ szybkość odczytu metadanych przez **Ustawienia → Biblioteka muzyczna**.<br>
+Ponadto na macOS zwiększ szybkość odczytu metadanych przez **Ustawienia → Biblioteka → Skanowanie metadanych → Prędkość odczytu metadanych**.<br>
 Jeśli odtwarzacz jest aktywny (odtwarzanie audio), iOS nie zawiesi aplikacji, umożliwiając ciągłą synchronizację.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Możesz anulować subskrypcję zgodnie z oficjalnymi instrukcjami Apple:<br>
 
 {{% ls-details title="Jak połączyć się i streamować audio z WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Gdy dodajesz połączenie w aplikacji przez **Połączenia > Połącz z przechowywaniem w chmurze > My Cloud Home**, jest ono oficjalnie zaprojektowane do obsługi urządzeń **WD MyCloud Home**.<br>
+Gdy dodajesz połączenie w aplikacji przez **Połączenia > Połącz pamięć w chmurze > My Cloud Home**, jest ono oficjalnie zaprojektowane do obsługi urządzeń **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra używa ograniczonego dostępu dla aplikacji.<br><br>
 
 Jeśli jednak udało Ci się połączyć z **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** lub innym modelem pamięci **WD MyCloud**, możesz nadal go używać z następującym obejściem:<br><br>
 
-1. Otwórz **Połączenia → Połącz z przechowywaniem w chmurze → My Cloud Home**<br>
+1. Otwórz **Połączenia → Połącz pamięć w chmurze → My Cloud Home**<br>
 2. Utwórz folder za pomocą wbudowanego menedżera plików<br>
 3. Prześlij pliki muzyczne do tego folderu<br>
 4. Zostaną one przechowane w „piaskownicy" dostępnej tylko dla aplikacji<br>
@@ -176,28 +176,28 @@ Oto obsługiwane schematy:<br><br>
 
 {{% ls-details title="Muzyka przestaje grać, gdy aplikacja jest w tle — jak naprawić?" closed="true" %}}
 Jeśli aplikacja zawiesza się lub zatrzymuje w tle:<br>
-- Przejdź do **Ustawienia > Biblioteka muzyczna > Synchronizacja muzyki online > Synchronizacja w tle → Wyłącz**<br>
-- **Ustawienia > Biblioteka muzyczna > Odczyt metadanych > Odczyt metadanych w tle → Wyłącz**<br>
+- Przejdź do **Ustawienia > Biblioteka > Skanowanie pamięci w chmurze > Skanowanie w tle → Wyłącz**<br>
+- **Ustawienia > Biblioteka > Skanowanie metadanych > Skanowanie w tle → Wyłącz**<br>
 - **Ustawienia > Menedżer plików > Przesyłanie w tle → Wyłącz**
 {{% /ls-details %}}
 
 {{% ls-details title="Bezszwowe odtwarzanie nie działa — jak naprawić?" closed="true" %}}
 Bezszwowe odtwarzanie zależy od wersji iOS i silnika audio.<br>
 Spróbuj przełączyć silnik audio:<br>
-- Przejdź do **Ustawienia → Odtwarzacz audio → Ogólne → Procesor audio**<br>
-- Wybierz **Core Audio** dla lepszej obsługi bezszwowego odtwarzania
+- Przejdź do **Ustawienia → Odtwarzacz audio → Ogólne → Silnik odtwarzania**<br>
+- Wybierz **Efekty dźwiękowe** — odtwarzanie bez przerw działa tylko z tym silnikiem
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego aplikacja wyświetla tylko 100 elementów na liście?" closed="true" %}}
 Aplikacja używa stronicowania dla wydajności.<br>
 Aby to wyłączyć:<br>
-- Przejdź do **Ustawienia → Personalizacja → Limit ładowania zawartości → Dezaktywowany**<br>
+- Przejdź do **Ustawienia → Personalizacja → Liczba elementów na stronę → Wszystkie elementy**<br>
 Teraz wszystkie elementy będą ładowane jednocześnie.
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego w metadanych są dziwne znaki?" closed="true" %}}
 Spróbuj włączyć normalizację metadanych:<br>
-- **Ustawienia → Biblioteka muzyczna → Odczyt metadanych → Normalizuj kodowanie metadanych**
+- **Ustawienia → Biblioteka → Skanowanie metadanych → Normalizuj kodowanie metadanych**
 {{% /ls-details %}}
 
 {{% ls-details title="Dlaczego aplikacja nie może odczytać nazw folderów ze znakami specjalnymi?" closed="true" %}}
@@ -206,7 +206,7 @@ To znany problem z **protokołem SMB2**.<br><br>
 Wypróbuj następujące rozwiązania:<br>
 - Włącz **SMB1** na serwerze i w ustawieniach aplikacji<br>
 - Użyj **selektora plików systemowych**:<br>
-  - Przejdź do **Pliki lokalne > Pliki na tym urządzeniu > Otwórz pliki...**<br>
+  - Przejdź do **Pliki lokalne > Pliki na tym iPhonie/iPadzie/Macu > Otwórz pliki...**<br>
   - Wybierz foldery/pliki za pomocą natywnego menu Apple<br><br>
 
 Ewentualnie połącz się za pomocą **WebDAV** lub **DLNA**, jeśli Twój NAS je obsługuje.
@@ -219,7 +219,7 @@ Przejdź do [https://www.icloud.com](https://www.icloud.com) w przeglądarce, ut
 – **Jak zarządzać pamięcią iCloud?**  <br>
 Masz dwie opcje:  <br>
 1. Użyj [https://www.icloud.com](https://www.icloud.com) w przeglądarce, aby organizować, przesyłać lub usuwać pliki.<br>  
-2. W aplikacji, po połączeniu z iCloud przez **Połączenia → Połącz z przechowywaniem w chmurze → iCloud Drive**, użyj wbudowanego menedżera plików do przesyłania, pobierania, zmiany nazw folderów lub usuwania plików bezpośrednio w swojej pamięci iCloud — bez zapisywania ich na urządzeniu.<br>
+2. W aplikacji, po połączeniu z iCloud przez **Połączenia → Połącz pamięć w chmurze → iCloud Drive**, użyj wbudowanego menedżera plików do przesyłania, pobierania, zmiany nazw folderów lub usuwania plików bezpośrednio w swojej pamięci iCloud — bez zapisywania ich na urządzeniu.<br>
 
 ⚠️ Zachowaj ostrożność podczas usuwania plików. Aplikacja usuwa je trwale (nie trafią do kosza i nie można ich odzyskać).<br>
 
@@ -237,7 +237,7 @@ Masz kilka niezawodnych opcji przeniesienia biblioteki muzycznej z PC z Windows 
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Bezprzewodowo przez Wi-Fi Drive**  <br>
-   Włącz funkcję **WiFi Drive** w aplikacji i prześlij muzykę przez przeglądarkę na komputerze.  
+   Włącz funkcję **Wi-Fi Drive** w aplikacji i prześlij muzykę przez przeglądarkę na komputerze.  
    Instrukcje krok po kroku tutaj:  
    [Jak przenosić pliki muzyczne z komputera na iPhone bez iTunes za pomocą WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

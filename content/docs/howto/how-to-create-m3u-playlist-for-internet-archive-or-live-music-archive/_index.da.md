@@ -126,15 +126,15 @@ For at afspille den downloadede `.m3u`-fil på din Apple-enhed skal du bruge app
 
 {{< ls-app-details ids="1564384601, 885367198" notes="false" >}}
 
-### 1. Åbn Evermusic og gå til Afspilningslister
+### 1. Åbn Evermusic og gå til Playlister
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Åbn Evermusic og gå til Afspilningslister" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
+  {{< ls-card title="" subtitle="Åbn Evermusic og gå til Playlister" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
 {{< /cards >}}
 
 ### 2. Importér afspilningslisten
 
-Tryk på **Add Playlist**, vælg derefter **Import Playlist**.
+Tryk på knappen **plus (+)**, vælg derefter **Importér playliste**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tryk på Import Playlist for at tilføje den downloadede M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Tryk på **Open** for at bekræfte valget.
 
 Når mappen er tilsluttet, find og vælg din `.m3u`-fil.
 
-Tryk på **Done** for at bekræfte valget.
+Tryk på **Færdig** for at bekræfte valget.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vælg M3U-afspilningslistefilen fra mappen" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

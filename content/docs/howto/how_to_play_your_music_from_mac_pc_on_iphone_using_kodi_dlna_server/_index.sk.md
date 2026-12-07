@@ -192,7 +192,7 @@ Tu môžete tiež povoliť **sledovanie Last.fm**. Štatistiky prehrávania sa u
 
 **Evermusic** aj **Flacbox** vám umožňujú pridať hudbu do knižnice a organizovať ju podľa **metadátových značiek** ako interpreti, albumy, žánre a skladatelia.
 
-Na začiatok otvorte sekciu **Hudobná knižnica**. Prejdite nadol k **Nástroje a nastavenia** a ťuknite na **Pridať hudbu**.
+Na začiatok otvorte sekciu **Knižnica**. Ťuknite na tlačidlo **Viac akcií** v pravom hornom rohu a zvoľte **Pridať súbory**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hudobná knižnica Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -226,7 +226,7 @@ Aplikácia prehľadá vybrané súbory a usporiada ich pomocou metadát do sekci
 
 Môžete si tiež vytvoriť vlastné zoznamy skladieb.
 
-Najprv otvorte kartu **Prehrávače**.
+Najprv otvorte kartu **Zoznamy skladieb**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Karta zoznamov skladieb v Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}

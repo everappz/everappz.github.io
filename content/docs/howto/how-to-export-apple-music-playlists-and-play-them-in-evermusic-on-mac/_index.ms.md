@@ -70,10 +70,10 @@ Muat turun salah satu aplikasi dari Mac App Store:
 
 {{< ls-app-details ids="1564384601, 1594027432" notes="false" >}}
 
-Buka **tab Senarai Main** dalam aplikasi.
+Buka **tab Senarai main** dalam aplikasi.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Buka Senarai Main dalam Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
+  {{< ls-card title="" subtitle="Buka Senarai main dalam Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
 Ketik butang **Tambah** dan pilih **Import Senarai Main**.
@@ -134,14 +134,14 @@ Evermusic dan Flacbox menawarkan ciri pengurusan senarai main yang canggih.
 Salah satunya ialah keupayaan untuk mengarkib senarai main ke dalam **fail ZIP**, yang merangkumi fail senarai main dan semua trek.  
 Ini menjadikan pemindahan senarai main ke peranti lain cepat dan boleh dipercayai.
 
-Cukup pilih **Tindakan Lagi → Tambah ke Arkib** dari menu senarai main.
+Cukup pilih **Lebih banyak tindakan → Tambah ke Arkib** dari menu senarai main.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Buka tindakan lagi untuk senarai main" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
 Selepas memilih **Tambah ke Arkib**, tunggu sebentar sementara aplikasi memproses senarai main.  
-Setelah pengarkiban selesai, anda akan melihat **amaran berjaya**. Ketik **Tunjuk Fail** untuk aplikasi mendedahkan arkib ZIP yang baru dicipta.
+Setelah pengarkiban selesai, anda akan melihat **amaran berjaya**. Ketik **Tunjukkan fail** untuk aplikasi mendedahkan arkib ZIP yang baru dicipta.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pengarkiban selesai" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}
@@ -153,7 +153,7 @@ Aplikasi kemudian akan membuka **folder Eksport**, di mana semua arkib yang dici
   {{< ls-card title="" subtitle="Buka folder eksport" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-Cari arkib yang baru dicipta, ketik butang **Tindakan Lagi** di sebelahnya, dan pilih **Tunjuk dalam Finder**.
+Cari arkib yang baru dicipta, ketik butang **Lebih banyak tindakan** di sebelahnya, dan pilih **Tunjuk dalam Finder**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Gunakan Tindakan Lagi pada fail ZIP" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}

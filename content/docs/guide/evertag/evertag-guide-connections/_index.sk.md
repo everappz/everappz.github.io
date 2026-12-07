@@ -20,12 +20,12 @@ Na tejto obrazovke môžete pripojiť rôzne zdroje obsahujúce vaše audio súb
 
 ## Rýchly prístup
 
-V hornej časti obrazovky Pripojenia nájdete zoznam **Rýchleho prístupu**. Každý cloudový priečinok, ktorý pridáte do obľúbených – aj keď je zanorený niekoľko úrovní hlboko – sa tu zobrazí, aby ste k nemu mohli prejsť bez toho, aby ste zakaždým prechádzali nadriadenými priečinkami.
+V hornej časti karty Súbory nájdete zoznam **Rýchly prístup**. Každý cloudový priečinok, ktorý pridáte do obľúbených – aj keď je zanorený niekoľko úrovní hlboko – sa tu zobrazí, aby ste k nemu mohli prejsť bez toho, aby ste zakaždým prechádzali nadriadenými priečinkami.
 
 ## Pripojenie k cloudovému úložisku
 
-- Otvorte záložku 'Pripojenia'
-- Vyberte 'Pripojiť k cloudovému úložisku' z ponuky
+- Otvorte kartu 'Súbory' (na iPade a Macu použite sekciu Pripojenia v bočnom paneli)
+- Vyberte 'Pripojiť cloudové úložisko' z ponuky
 - Zo zoznamu vyberte službu cloudového úložiska
 - Zadajte prihlasovacie údaje a klepnite na 'Hotovo.'
 
@@ -66,9 +66,9 @@ Môžete tiež pripojiť váš počítač, osobný NAS alebo iné sieťové zari
 
 ## Pripojenie k počítaču pomocou SMB
 
-- Klepnite na "Pripojiť k cloudovému úložisku" → SMB.
+- Klepnite na "Pripojiť cloudové úložisko" → SMB.
 - Do poľa URL zadajte IP adresu počítača a názov zdieľaného priečinka vo formáte smb://ip-adresa-počítača/názov-zdieľaného-priečinka
-- Vyberte verziu protokolu: Automaticky, SMB1, SMB2
+- Vyberte verziu protokolu: Automatická verzia, SMB1, SMB2
 - Zadajte prihlasovacie meno a heslo (ak je potrebné)
 - Klepnite na "Hotovo."
 
@@ -86,7 +86,7 @@ URL by mala byť vo formáte http://názov-servera alebo https://názov-servera,
 Táto sekcia zobrazuje všetky zariadenia v lokálnej sieti, ku ktorým sa môžete pripojiť cez aplikáciu.  
 Na nadviazanie spojenia so zariadením postupujte podľa týchto krokov:
 
-- Otvorte aplikáciu a prejdite do sekcie "Dostupné zariadenia."
+- Otvorte aplikáciu, prejdite na kartu "Súbory" a klepnite na "Dostupné zariadenia" v sekcii "Lokálna sieť".
 - V zozname klepnite na zariadenie, ku ktorému sa chcete pripojiť.
 - V prípade potreby zadajte prihlasovacie údaje na dokončenie pripojenia.
 
@@ -98,8 +98,8 @@ Tu je postup krok za krokom, ako používať Wi-Fi Drive.
 
 ## Aktivácia Wi-Fi Drive
 
-- Otvorte aplikáciu a prejdite na záložku "Pripojenia."
-- Vyberte "Pripojiť cez Wi-Fi" pre prístup na hlavnú obrazovku Wi-Fi Drive.
+- Otvorte aplikáciu a prejdite na kartu "Súbory".
+- Vyberte "Pripojiť pomocou Wi-Fi" v sekcii "Počítač" (alebo klepnite na tlačidlo Wi-Fi v ľavom hornom rohu) pre prístup na hlavnú obrazovku Wi-Fi Drive.
 - Klepnite na "Spustiť Wi-Fi Drive" na aktiváciu Wi-Fi Drive.
 
 ## Prístup k Wi-Fi Drive na počítači
@@ -126,11 +126,11 @@ Podrobné pokyny na používanie iTunes File Sharing sú dostupné [tu](/docs/ho
 
 ## Pripojenie USB flash karty
 
-Ak máte SD kartu alebo USB kľúč, môžete ho pripojiť pomocou čítačky kariet Lightning alebo USB-C na iPhone/iPad, alebo ho pripojiť priamo do Mac. Aplikácia v súčasnosti podporuje certifikované čítačky kariet Apple. Máme podrobné pokyny na pripojenie USB flash karty k iPhone alebo iPad a správu súborov na nej, dostupné [tu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Pripojené disky sa zobrazujú v sekcii **Externé príslušenstvo** na obrazovke Pripojenia.
+Ak máte SD kartu alebo USB kľúč, môžete ho pripojiť pomocou čítačky kariet Lightning alebo USB-C na iPhone/iPad, alebo ho pripojiť priamo do Mac. Aplikácia v súčasnosti podporuje certifikované čítačky kariet Apple. Máme podrobné pokyny na pripojenie USB flash karty k iPhone alebo iPad a správu súborov na nej, dostupné [tu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Ak chcete otvoriť obsah disku, použite "Otvoriť súbory...", "Otvoriť priečinky..." alebo "Pripojiť priečinok" v sekcii **Súbory na tomto iPhone/iPade/Maci** na karte Súbory.
 
 ## Správca súborov
 
-Po pripojení cloudovej úložnej služby klepnite na jej ikonu, aby ste zobrazili všetky dostupné súbory a priečinky. Môžete použiť vstavaný správca súborov na prácu s týmito súbormi – sťahovanie, premenovanie, presúvanie a ďalšie. Keď spustíte sťahovanie, súbor sa zobrazí vo fronte prenosu. Na zobrazenie frontu prenosu prejdite na záložku "Lokálne súbory" a klepnite na rotujúce šípky v hornom ľavom rohu. Všetky stiahnuté súbory a priečinky sú dostupné v sekcii "Lokálne súbory."
+Po pripojení cloudovej úložnej služby klepnite na jej ikonu, aby ste zobrazili všetky dostupné súbory a priečinky. Môžete použiť vstavaný správca súborov na prácu s týmito súbormi – sťahovanie, premenovanie, presúvanie a ďalšie. Keď spustíte sťahovanie, súbor sa zobrazí vo fronte prenosu. Na zobrazenie frontu prenosu prejdite do "Nastavenia" → "Správca súborov" → "Úlohy prenosu súborov" alebo klepnite na tlačidlo "Prenos súborov", ktoré sa počas prebiehajúcich prenosov zobrazí v navigačnej lište. Všetky stiahnuté súbory a priečinky sú dostupné v sekcii "Súbory v tejto aplikácii" na karte "Súbory".
 
 ## Horný panel nástrojov
 
@@ -171,13 +171,13 @@ Keď potrebujete spravovať viacero súborov v cloudovom úložisku v tejto apli
 Vedľa názvu súboru uvidíte symbol elipsy "..." (tri bodky) – slúži ako ponuka akcií.  
 Klepnutím naň zobrazíte zoznam dostupných akcií:
 
-- **Upraviť audio tagy**: Výberom tejto možnosti môžete pristúpiť k vstavaného editora tagov, ktorý vám umožňuje upravovať audio tagy pre vybraný súbor. Súbor bude dočasne stiahnutý do dočasného adresára a po potvrdení zmien nahraný späť do úložiska.
-- **Pridať do obľúbených**: Táto akcia pridá súbor do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
+- **Upraviť audio značky**: Výberom tejto možnosti môžete pristúpiť k vstavaného editora tagov, ktorý vám umožňuje upravovať audio tagy pre vybraný súbor. Súbor bude dočasne stiahnutý do dočasného adresára a po potvrdení zmien nahraný späť do úložiska.
+- **Pridať medzi obľúbené**: Táto akcia pridá súbor do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
 - **Stiahnuť**: Vyberte túto akciu na stiahnutie súboru alebo priečinka do zariadenia, čím ho sprístupníte na offline použitie.
 - **Premenovať**: Táto možnosť vám umožňuje premenovať súbor priamo na vzdialenom úložisku, čo umožňuje prispôsobené pomenovanie súborov.
 - **Presunúť**: Zvoľte túto akciu na premiestnenie súboru do iného priečinka v cloudovom úložisku, čo pomáha pri udržiavaní organizovanej štruktúry súborov.
 - **Otvoriť v**: Použite túto akciu na export súboru do inej kompatibilnej aplikácie. Súbor bude stiahnutý do zariadenia a potom sa zobrazí dialóg Zdieľanie pre ďalšie zdieľanie alebo interakciu.
-- **Vymazať**: S touto akciou buďte opatrní, pretože natrvalo odstráni súbor z cloudového úložiska. **Toto vymazanie nie je možné vrátiť**.
+- **Odstrániť**: S touto akciou buďte opatrní, pretože natrvalo odstráni súbor z cloudového úložiska. **Toto vymazanie nie je možné vrátiť**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Možnosti súboru Evertag" image="/docs/guide/evertag/img/cloud-storage-file-options.webp" >}}
@@ -189,11 +189,11 @@ Ak zoznam akcií presahuje dostupný priestor na obrazovke, jednoducho posuňte 
 
 Pre každý priečinok v cloudovom úložisku máte k dispozícii rôzne akcie. Na prístup k týmto možnostiam jednoducho klepnite na ikonu elipsy "..." umiestnenú vedľa názvu priečinka. Ak nevidíte všetky akcie, posuňte sa nadol, aby ste zobrazili ďalšie možnosti. Dostupné akcie sú:
 
-- **Pridať do obľúbených**: Pomocou tejto akcie pridajte priečinok do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
+- **Pridať medzi obľúbené**: Pomocou tejto akcie pridajte priečinok do zoznamu obľúbených súborov pre rýchly a pohodlný prístup.
 - **Stiahnuť**: Stiahnite všetok obsah priečinka do zariadenia pre offline prístup.
 - **Premenovať**: Premenujte priečinok priamo na vzdialenom úložisku.
 - **Presunúť**: Premiestnite priečinok na iné miesto v cloudovom úložisku.
-- **Vymazať**: S touto akciou buďte opatrní, pretože natrvalo odstráni priečinok a jeho obsah z cloudového úložiska. **Túto akciu nie je možné vrátiť**.
+- **Odstrániť**: S touto akciou buďte opatrní, pretože natrvalo odstráni priečinok a jeho obsah z cloudového úložiska. **Túto akciu nie je možné vrátiť**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Možnosti priečinka Evertag" image="/docs/guide/evertag/img/cloud-storage-folder-options.webp" >}}

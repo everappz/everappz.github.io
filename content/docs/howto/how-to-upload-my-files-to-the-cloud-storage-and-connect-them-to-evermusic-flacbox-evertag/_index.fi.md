@@ -40,7 +40,7 @@ Kun lataus on valmis, avaa Evermusic, Flacbox tai Evertag iPhonellasi, iPadillas
 
 ### Vaihe 4.1: Avaa Yhteydet
 
-Avaa **Yhteydet**-välilehti ja napauta **Yhdistä pilvipalvelu**.
+Avaa **Yhteydet**-välilehti ja napauta **Yhdistä pilvitallennus**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 
@@ -105,7 +105,7 @@ Sovellus ei jaa mitään tietoja pilvitililtäsi. Voit peruuttaa pääsyn milloi
 Etsi pilvitallennustila sovelluksen **Yhteydet**-välilehdeltä ja napauta sen vieressä olevaa **...** -painiketta. Näet nämä vaihtoehdot:<br>
 - **Nimeä uudelleen** -- muuta pilvipalvelun näyttönimeä<br>
 - **Asetukset** -- muokkaa asetuksia tai valtuuta uudelleen, jos token on vanhentunut<br>
-- **Irrottaa** -- poista yhteys kokonaan. Tämä poistaa kaikki tämän pilvipalvelun kappaleet sovelluksen musiikkikirjastosta, mutta tiedostot säilyvät palvelimella
+- **Katkaise yhteys** -- poista yhteys kokonaan. Tämä poistaa kaikki tämän pilvipalvelun kappaleet sovelluksen musiikkikirjastosta, mutta tiedostot säilyvät palvelimella
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka peruutan sovelluksen pääsyn pilvitiilleni?" closed="true" %}}

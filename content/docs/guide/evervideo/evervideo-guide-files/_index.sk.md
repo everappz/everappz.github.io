@@ -28,7 +28,7 @@ Karta Súbory je rozdelená do jasných sekcií, ktoré sa na vašej obrazovke z
 - **Súbory v tejto aplikácii** — čo sa nachádza v ohraničenom priečinku Documents Evervideo.
 - **Súbory na tomto iPhone / iPad / Mac** — videá inde na vašom zariadení, zobrazené cez systémový výber súborov.
 - **Cloudové úložisko** — každý cloudový účet, NAS a mediálny server, ktorý ste pripojili.
-- **Dostupné zariadenia** — servery a disky na vašej miestnej sieti automaticky objavené cez Bonjour / mDNS.
+- **Lokálna sieť** — **Dostupné zariadenia** zobrazuje servery a disky na vašej miestnej sieti automaticky objavené cez Bonjour / mDNS.
 
 V pravom hornom rohu obrazovky Súbory je tlačidlo Prenosy (ikona točiacich sa šípok). Klepnutím na ňu otvoríte frontu prenosov, kde monitorujete každé stiahnutie a nahrávanie naprieč všetkými vašimi zdrojmi.
 
@@ -46,7 +46,7 @@ Sekcia Cloudové úložisko karty Súbory je miestom, kde žije každý pripojen
 
 - Otvorte kartu **Súbory**.
 - Prejdite na sekciu **Cloudové úložisko**.
-- Klepnite na **Pripojiť k cloudovému úložisku** z menu.
+- Klepnite na **Pripojiť cloudové úložisko** z menu.
 - Vyberte cloudovú úložnú službu zo zoznamu.
 - Zadajte svoje prihlasovacie údaje na oficiálnej autorizačnej stránke poskytovateľa cloudu, potom klepnite na **Hotovo**.
 
@@ -58,7 +58,7 @@ Ak narazíte na problémy, skontrolujte svoje internetové pripojenie a prihlaso
 
 ## Podporované cloudové úložné služby, mediálne servery a protokoly
 
-Evervideo podporuje výnimočne široký rozsah zdrojov pre vaše videá. Všetko nižšie funguje cez jediný tok pripojenia k cloudovému úložisku.
+Evervideo podporuje výnimočne široký rozsah zdrojov pre vaše videá. Všetko nižšie funguje cez jediný tok Pripojiť cloudové úložisko.
 
 **Osobné cloudové úložisko:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo podporuje výnimočne široký rozsah zdrojov pre vaše videá. Všetk
 
 **S3-kompatibilné objektové úložisko:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akýkoľvek iný S3-API endpoint.
 
-**Knižnice na zariadení:** knižnica Photos (všetky videá, nahrávky obrazovky, fotoalbumy) a knižnica aplikácie Music (Albumy, Žánre, Playlisty) — obe sa zobrazujú v Mediálnej knižnici, takže nemusíte nič kopírovať.
+**Knižnice na zariadení:** knižnica Photos (všetky videá, nahrávky obrazovky, fotoalbumy) a knižnica iTunes (Albumy, Žánre, Playlisty) — obe sa zobrazujú v Knižnici, takže nemusíte nič kopírovať.
 
-**Objavovanie lokálnej siete:** sekcia Dostupné zariadenia automaticky zobrazuje každú Bonjour / mDNS službu na vašej Wi-Fi sieti — Plex, Jellyfin, Emby servery, Synology, QNAP, AirPort routery s pripojenými diskami, Apple Time Capsule — takže môžete klepnutím pripojiť bez zadávania IP adresy.
+**Objavovanie lokálnej siete:** Dostupné zariadenia v sekcii Lokálna sieť automaticky zobrazuje každú Bonjour / mDNS službu na vašej Wi-Fi sieti — Plex, Jellyfin, Emby servery, Synology, QNAP, AirPort routery s pripojenými diskami, Apple Time Capsule — takže môžete klepnutím pripojiť bez zadávania IP adresy.
 
 Každé pripojenie používa oficiálne SDK alebo otvorený protokol služby, s autorizáciou na báze OAuth tam, kde je podporovaná. Môžete pripojiť viacero účtov rovnakej služby (napríklad dva účty Google Drive, alebo Plex aj Jellyfin server) a prehliadať ich vedľa seba v sekcii Cloudové úložisko.
 
@@ -106,7 +106,7 @@ Počítač, osobný NAS alebo iné sieťové zariadenie môžete pripojiť pomoc
 
 ### Pripojenie k počítaču pomocou SMB
 
-- Klepnite na **Pripojiť k cloudovému úložisku → SMB**.
+- Klepnite na **Pripojiť cloudové úložisko → SMB**.
 - Zadajte IP adresu počítača a názov zdieľaného priečinka pomocou formátu `smb://computer-ip-address/shared-folder-name`.
 - Vyberte verziu protokolu: **Auto**, **SMB1** alebo **SMB2**.
 - Zadajte prihlasovacie meno a heslo (ak je potrebné).
@@ -126,23 +126,23 @@ Zdieľajte mediálnu knižnicu nachádzajúcu sa na vašom Windows PC alebo NAS 
 
 ### Pripojenie pomocou FTP, FTPS alebo SFTP
 
-Evervideo tiež podporuje klasické protokoly prenosu súborov. Ak chcete pripojiť server cez FTP alebo FTPS, klepnite na Pripojiť k cloudovému úložisku → FTP, zadajte URL hostiteľa vo forme `ftp://server-name` (alebo `ftps://server-name` pre šifrované pripojenie), zadajte prihlasovacie meno a heslo, potom klepnite na Hotovo. Pre SFTP (SSH File Transfer Protocol) vyberte namiesto toho SFTP a zadajte buď heslo alebo pár SSH kľúčov.
+Evervideo tiež podporuje klasické protokoly prenosu súborov. Ak chcete pripojiť server cez FTP alebo FTPS, klepnite na Pripojiť cloudové úložisko → FTP, zadajte URL hostiteľa vo forme `ftp://server-name` (alebo `ftps://server-name` pre šifrované pripojenie), zadajte prihlasovacie meno a heslo, potom klepnite na Hotovo. Pre SFTP (SSH File Transfer Protocol) vyberte namiesto toho SFTP a zadajte buď heslo alebo pár SSH kľúčov.
 
 ### Pripojenie k NFS zdieľaniu
 
-Evervideo obsahuje podporu NFS (Network File System) — užitočné pre Linux hostitelia, BSD servery a NAS zariadenia, ktoré uprednostňujú sprístupnenie video knižníc cez NFS namiesto SMB. Vyberte NFS v menu Pripojiť k cloudovému úložisku, zadajte adresu servera a exportovanú cestu, a klepnite na Hotovo.
+Evervideo obsahuje podporu NFS (Network File System) — užitočné pre Linux hostitelia, BSD servery a NAS zariadenia, ktoré uprednostňujú sprístupnenie video knižníc cez NFS namiesto SMB. Vyberte NFS v menu Pripojiť cloudové úložisko, zadajte adresu servera a exportovanú cestu, a klepnite na Hotovo.
 
 ## Pripojenie mediálneho servera Plex
 
-Evervideo sa môže pripojiť priamo k Plex Media Server a prehliadať vaše knižnice Filmy, TV relácie a Domáce videá. Klepnite na Pripojiť k cloudovému úložisku → Plex, prihláste sa pomocou svojho účtu Plex, vyberte server a knižnica sa objaví vedľa vašich cloudových služieb. Servery Plex v rovnakej lokálnej sieti sú tiež automaticky objavené v sekcii Dostupné zariadenia.
+Evervideo sa môže pripojiť priamo k Plex Media Server a prehliadať vaše knižnice Filmy, TV relácie a Domáce videá. Klepnite na Pripojiť cloudové úložisko → Plex, prihláste sa pomocou svojho účtu Plex, vyberte server a knižnica sa objaví vedľa vašich cloudových služieb. Servery Plex v rovnakej lokálnej sieti sú tiež automaticky objavené v časti Lokálna sieť → Dostupné zariadenia.
 
 ## Pripojenie servera Jellyfin alebo Emby
 
-Oba Jellyfin (open-source) a Emby (komerčné) mediálne servery fungujú natívne v Evervideo. Klepnite na Pripojiť k cloudovému úložisku → Jellyfin alebo Emby, zadajte URL vášho servera (zvyčajne niečo ako `http://server-ip:8096`) a prihlasovacie údaje, a vaša knižnica je pripravená na streamovanie.
+Oba Jellyfin (open-source) a Emby (komerčné) mediálne servery fungujú natívne v Evervideo. Klepnite na Pripojiť cloudové úložisko → Jellyfin alebo Emby, zadajte URL vášho servera (zvyčajne niečo ako `http://server-ip:8096`) a prihlasovacie údaje, a vaša knižnica je pripravená na streamovanie.
 
 ## Pripojenie servera Subsonic alebo Navidrome
 
-Evervideo hovorí Subsonic API, čo znamená, že funguje so Subsonic, Navidrome a každým iným Subsonic-kompatibilným serverom — vrátane Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) a Ampache. Klepnite na Pripojiť k cloudovému úložisku → Subsonic, zadajte URL servera a prihlasovacie údaje, a knižnica sa objaví v sekcii Cloudové úložisko.
+Evervideo hovorí Subsonic API, čo znamená, že funguje so Subsonic, Navidrome a každým iným Subsonic-kompatibilným serverom — vrátane Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) a Ampache. Klepnite na Pripojiť cloudové úložisko → Subsonic, zadajte URL servera a prihlasovacie údaje, a knižnica sa objaví v sekcii Cloudové úložisko.
 
 ## Pripojenie RTSP streamu (IP kamery, živá TV, IPTV)
 
@@ -150,13 +150,13 @@ Evervideo má natívnu podporu RTSP, takže ho môžete nasmerovať na akýkoľv
 
 ## Pripojenie k S3-kompatibilnému objektovému úložisku
 
-Pre samohostitelia a pokročilých používateľov využívajúcich cloudové objektové úložisko, Evervideo obsahuje S3-kompatibilný konektor. Klepnite na Pripojiť k cloudovému úložisku → S3 úložisko, potom zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketu. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akýmkoľvek iným S3-API endpointom.
+Pre samohostitelia a pokročilých používateľov využívajúcich cloudové objektové úložisko, Evervideo obsahuje S3-kompatibilný konektor. Klepnite na Pripojiť cloudové úložisko → S3 úložisko, potom zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketu. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akýmkoľvek iným S3-API endpointom.
 
 ## Dostupné zariadenia
 
 Táto sekcia zobrazuje každé zariadenie na vašej lokálnej sieti, ku ktorému sa môžete pripojiť z Evervideo cez Bonjour / mDNS objavovanie — Plex, Jellyfin, Emby servery, Synology, QNAP, AirPort routery s pripojenými diskami, Apple Time Capsule atď. Postup pri nadviazaní pripojenia:
 
-- Prejdite na sekciu Dostupné zariadenia v karte Súbory.
+- Prejdite na sekciu Lokálna sieť v karte Súbory a klepnite na Dostupné zariadenia.
 - Klepnite na zariadenie, ku ktorému sa chcete pripojiť.
 - Ak je potrebné, zadajte prihlasovacie údaje na dokončenie pripojenia.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive vám umožňuje prenášať súbory bezdrôtovo z počítača na iOS
 
 ### Povolenie Wi-Fi Drive
 
-- V karte Súbory prejdite na Cloudové úložisko → Pripojiť cez Wi-Fi na otvorenie hlavnej obrazovky Wi-Fi Drive.
+- V karte Súbory prejdite na Počítač → Pripojiť pomocou Wi-Fi na otvorenie hlavnej obrazovky Wi-Fi Drive.
 - (Voliteľné) Nastavte používateľské meno a heslo pre vstavaný webový server.
 - Klepnite na Spustiť Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ Zdieľanie súborov iTunes (teraz Zdieľanie súborov Finder na macOS Catalina a
 
 ## Pripojenie USB flash disku alebo SD karty
 
-Zapojte USB disk alebo SD kartu do iPhone, iPad alebo Mac cez adaptér Lightning-na-USB / USB-C alebo čítačku kariet. Otvorte Súbory → Súbory na tomto iPhone → Otvoriť priečinok, prejdite na disk a vyberte súbor videa alebo priečinok. Evervideo prehráva súbory priamo z disku bez kopírovania na internú pamäť — vhodné pre veľké 4K knižnice.
+Zapojte USB disk alebo SD kartu do iPhone, iPad alebo Mac cez adaptér Lightning-na-USB / USB-C alebo čítačku kariet. Otvorte Súbory → Súbory na tomto iPhone → Otvoriť priečinky…, prejdite na disk a vyberte súbor videa alebo priečinok. Evervideo prehráva súbory priamo z disku bez kopírovania na internú pamäť — vhodné pre veľké 4K knižnice.
 
 ## Prehliadanie priečinkov v pripojených úložiskách
 
@@ -233,7 +233,7 @@ Priečinok Documents je koreňom všetkého v Súboroch v tejto aplikácii. Mô�
 Táto sekcia zobrazuje videá nachádzajúce sa na vašom zariadení, ale v rôznych aplikáciách. Môžete ich importovať do Evervideo pomocou systémového výberu súborov:
 
 - Klepnite na Otvoriť súbory… na výber konkrétnych súborov.
-- Klepnite na Otvoriť priečinok… na výber celého priečinka.
+- Klepnite na Otvoriť priečinky… na výber celého priečinka.
 
 Môžete tiež použiť Pripojiť priečinok na vytvorenie odkazu na priečinok na vašom zariadení s prístupom na čítanie / zápis — ideálne pre prácu s priečinkom na iCloud Drive alebo pripojeným USB diskom bez kopírovania čohokoľvek.
 
@@ -257,7 +257,7 @@ Horný panel nástrojov, nachádzajúci sa pod navigačnou lištou, ponúka niek
 - **Hľadať** — vyhľadajte v aktuálnom priečinku alebo sekcii.
 - **Pokračovať v prehrávaní** — ak je povolené v nastaveniach, obnoví frontu prehrávača a poslednú pozíciu videa pre aktuálny priečinok.
 - **Prehrať všetko** — prehľadá aktuálny priečinok a jeho podpriečinky a pridá súbory do fronty prehrávača.
-- **Prehrať náhodne** — ako Prehrať všetko, ale pred pridaním náhodne zmieša.
+- **Zamiešať všetko** — ako Prehrať všetko, ale pred pridaním náhodne zmieša.
 
 ## Možnosti priečinka
 
@@ -273,7 +273,7 @@ Keď otvoríte priečinok, klepnite na tlačidlo **"..."** v pravom hornom rohu 
 
 ## Režim výberu
 
-Klepnite na **"..."** v pravom hornom rohu a vyberte **Vybrať** na vstup do režimu výberu. Vedľa každého súboru a priečinka sa zobrazia zaškrtávacie políčka. Klepnutím vyberte jeden alebo viac položiek, potom vykonajte hromadné akcie: Prehrať ďalej, Prehrať neskôr, Pridať do mediálnej knižnice, Pridať do playlistu, Kopírovať, Nahrať, Presunúť, Premenovať alebo Odstrániť.
+Klepnite na **"..."** v pravom hornom rohu a vyberte **Vybrať** na vstup do režimu výberu. Vedľa každého súboru a priečinka sa zobrazia zaškrtávacie políčka. Klepnutím vyberte jeden alebo viac položiek, potom vykonajte hromadné akcie: Prehrať ako ďalšie, Prehrať neskôr, Pridať do knižnice, Pridať do zoznamu skladieb, Kopírovať, Nahrať, Presunúť, Premenovať alebo Odstrániť.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo režim výberu v správcovi súborov" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -285,12 +285,11 @@ Ak radšej považujete pripojené cloudové úložisko za iba na čítanie (aby 
 
 Klepnite na ikonu **"..."** pri názve súboru na zobrazenie menu akcií:
 
-- **Prehrať ďalej** — vložiť súbor na vrchol fronty prehrávača.
+- **Prehrať ako ďalšie** — vložiť súbor na vrchol fronty prehrávača.
 - **Prehrať neskôr** — pripojiť súbor na spodok fronty prehrávača.
-- **Pridať do mediálnej knižnice** — zahrnúť súbor do mediálnej knižnice, organizovanej podľa albumu a žánru.
-- **Pridať do playlistu** — pridať súbor do existujúceho playlistu alebo vytvoriť nový.
-- **Upraviť tagy** — otvoriť vstavaný editor tagov na úpravu metadát. Pre online súbory sa súbor dočasne stiahne, upraví a potom znovu nahrá po potvrdení.
-- **Pridať k obľúbeným** — pridať súbor do zoznamu obľúbených pre rýchly prístup.
+- **Pridať do knižnice** — zahrnúť súbor do mediálnej knižnice, organizovanej podľa albumu a žánru.
+- **Pridať do zoznamu skladieb** — pridať súbor do existujúceho zoznamu skladieb alebo vytvoriť nový.
+- **Pridať medzi obľúbené** — pridať súbor do zoznamu obľúbených pre rýchly prístup.
 - **Stiahnuť** — stiahnuť súbor alebo priečinok na zariadenie pre offline použitie.
 - **Premenovať** — premenovať súbor priamo na vzdialenom úložisku.
 - **Presunúť** — premiestniť súbor do iného priečinka v cloudovom úložisku.
@@ -303,10 +302,10 @@ Klepnite na ikonu **"..."** pri názve súboru na zobrazenie menu akcií:
 Pre každý priečinok v cloudovom úložisku máte k dispozícii mnohé akcie klepnutím na ikonu **"..."** vedľa názvu priečinka.
 
 - **Prehrať všetko** — nahradiť aktuálnu frontu prehrávača každým videom v priečinku.
-- **Prehrať ďalej / Prehrať neskôr** — pridať celý priečinok do fronty.
-- **Pridať do mediálnej knižnice** — zahrnúť obsah priečinka do mediálnej knižnice.
-- **Pridať do playlistu** — pridať celý priečinok do playlistu.
-- **Pridať k obľúbeným** — pridať priečinok k obľúbeným.
+- **Prehrať ako ďalšie / Prehrať neskôr** — pridať celý priečinok do fronty.
+- **Pridať do knižnice** — zahrnúť obsah priečinka do mediálnej knižnice.
+- **Pridať do zoznamu skladieb** — pridať celý priečinok do zoznamu skladieb.
+- **Pridať medzi obľúbené** — pridať priečinok k obľúbeným.
 - **Povoliť offline režim** — okrem jednoduchého stiahnutia, toto nepretržite monitoruje priečinok na nové súbory a automaticky ich stiahne po ich objavení online.
 - **Stiahnuť** — stiahnuť celý obsah priečinka na zariadenie pre offline prístup.
 - **Premenovať / Presunúť** — premenovať alebo premiestniť priečinok na vzdialenom úložisku.
@@ -321,7 +320,7 @@ V pravom hornom rohu karty Súbory je tlačidlo **Prenosy** (ikona točiacich sa
   {{< ls-card title="" subtitle="Evervideo fronta prenosov súborov" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Môžete pozastaviť, obnoviť, zopakovať neúspešné prenosy, preskupovať položky na uprednostnenie konkrétnych stiahnutí alebo ich jednotlivo zrušiť. Môžete tiež nastaviť rýchlosť fronty prenosov (maximálne paralelné úlohy), typ siete (iba Wi-Fi alebo Wi-Fi + Mobilné dáta) a prenosy na pozadí v Nastavenia → Správca súborov.
+Môžete pozastaviť, obnoviť, zopakovať neúspešné prenosy, preskupovať položky na uprednostnenie konkrétnych stiahnutí alebo ich jednotlivo zrušiť. Môžete tiež nastaviť rýchlosť fronty prenosov (maximálne paralelné úlohy), typ siete (iba Wi-Fi alebo Wi-Fi a mobilné dáta) a prenosy na pozadí v Nastavenia → Správca súborov.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo akcie v fronte prenosov súborov" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Offline režim je šikovná funkcia, ktorá vám umožňuje sledovať obľúben�
 
 Keď na vzdialený server pridáte nové súbory, automaticky sa tiež stiahnu — takže vaša offline kolekcia zostáva aktuálna bez toho, aby ste museli čokoľvek robiť. Na manuálnu synchronizáciu klepnite na tri bodky v pravom hornom rohu offline priečinka a vyberte Synchronizovať.
 
-Interval synchronizácie môžete nastaviť v Nastavenia → Správca súborov → Synchronizované offline priečinky → Časový interval.
+Interval synchronizácie môžete nastaviť v Nastavenia → Správca súborov → Interval synchronizácie offline priečinkov.
 
 Podrobné pokyny sú k dispozícii [tu](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalizácia
-
-V Nastavenia → Personalizácia môžete nakonfigurovať spôsob zobrazenia karty Súbory:
-
-- **Štýl obrazovky súborov** — Jednoduché menu (zobrazí zoznam priečinkov priamo) alebo Skupinové menu (zoskupí obsah podľa kategórie — Rýchly prístup, Špeciálne priečinky, Cloudové úložisko atď.).

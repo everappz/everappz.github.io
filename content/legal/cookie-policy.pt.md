@@ -7,9 +7,9 @@ title: 'Política de Cookies'
 
 Em conformidade com a Lei 34/2002 de 11 de julho sobre Serviços da Sociedade da Informação e Comércio Eletrónico (LSSICE), informamos que este site, propriedade da EVERAPPZ, utiliza cookies.
 
-A LSSICE aplica-se a qualquer tipo de ficheiro ou dispositivo descarregado no terminal de um utilizador com o objetivo de armazenar dados que podem ser atualizados e recuperados pela entidade responsável pela sua instalação. Um cookie é um desses ficheiros amplamente utilizados, ao qual nos referiremos genericamente como cookies.
+A LSSICE aplica-se a qualquer tipo de ficheiro ou dispositivo transferido no terminal de um utilizador com o objetivo de armazenar dados que podem ser atualizados e recuperados pela entidade responsável pela sua instalação. Um cookie é um desses ficheiros amplamente utilizados, ao qual nos referiremos genericamente como cookies.
 
-Cookies são pequenos ficheiros de texto enviados para um navegador a partir de um servidor web para registar a atividade do utilizador num site, de modo que essa informação possa ser recuperada posteriormente durante a navegação pelas diferentes páginas conectadas ao servidor que os instalou.
+Cookies são pequenos ficheiros de texto enviados para um navegador a partir de um servidor web para registar a atividade do utilizador num site, de modo que essa informação possa ser recuperada posteriormente durante a navegação pelas diferentes páginas ligadas ao servidor que os instalou.
 
 Os cookies normalmente armazenam informações técnicas, preferências pessoais, personalização de conteúdo, estatísticas de utilização, ligações a redes sociais, acesso a contas de utilizador, etc.
 
@@ -37,7 +37,7 @@ Se os cookies forem instalados a partir de um dispositivo ou domínio gerido pel
 
 - **Cookies técnicos:** Permitem ao utilizador navegar num site, plataforma ou aplicação e utilizar as diferentes opções ou serviços disponíveis, como controlar o tráfego, identificar a sessão, aceder a áreas restritas, lembrar artigos num carrinho de compras, completar processos de compra, registar-se em eventos, utilizar elementos de segurança durante a navegação, armazenar conteúdo de vídeo ou áudio, ou partilhar conteúdo através de redes sociais.
 
-- **Cookies de personalização:** Permitem ao utilizador aceder ao serviço com certas características gerais predefinidas, como idioma, tipo de navegador, configurações regionais, etc.
+- **Cookies de personalização:** Permitem ao utilizador aceder ao serviço com certas características gerais predefinidas, como idioma, tipo de navegador, definições regionais, etc.
 
 - **Cookies de análise:** Permitem à entidade responsável rastrear e analisar o comportamento dos utilizadores nos sites a que estão ligados. A informação recolhida é utilizada para medir a atividade dos sites, aplicações ou plataformas e para criar perfis de navegação de modo a melhorar o serviço com base nos padrões de utilização dos utilizadores.
 
@@ -83,7 +83,7 @@ Para mais informações, consulte a [Política de Privacidade da Cloudflare](htt
 
 Uma vez que este site não utiliza quaisquer cookies não essenciais, **não é necessário um banner de consentimento de cookies**.
 
-No entanto, se desejar desativar os cookies em geral, pode fazê-lo nas configurações do seu navegador:
+No entanto, se desejar desativar os cookies em geral, pode fazê-lo nas definições do seu navegador:
 
 - [Safari](https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac)
 - [Firefox](https://support.mozilla.org/en-US/kb/enable-and-disable-cookies-website-preferences)

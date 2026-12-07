@@ -26,11 +26,11 @@ Sovelluksen ilmaisversio tarjoaa kertakaikkisen elinikäisen sovelluksen sisäis
 
 Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä käyttämällä iCloudia näiden tietojen synkronointiin. Jos sinulla on Premium-versio iOS-laitteellasi, varmista, että sinulla on asennettuna uusin versio ja että iCloud on käytössä. Käynnistä sovellus iOS:ssa ja odota minuutti, jotta ostotietosi latautuvat iCloudiin.
 
-Voit myös yrittää painaa 'Palauta ostot' -painiketta sovelluksen asetuksissa. Asenna sen jälkeen uusin sovelluksen versio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macillasi kuin iOS-laitteellasi. Odota minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua automaattisesti Macillasi.
+Voit myös yrittää painaa 'Palauta ostokset' -painiketta sovelluksen asetuksissa. Asenna sen jälkeen uusin sovelluksen versio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macillasi kuin iOS-laitteellasi. Odota minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua automaattisesti Macillasi.
 
 ## Palauta ostot
 
-Palauttaaksesi ostoksesi uudella laitteella käytä yksinkertaisesti 'Palauta ostot' -valikkoa. Näet ostoksesi luettelon. Jos et näe kaikkia ostoksiasi, tarkista, onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
+Palauttaaksesi ostoksesi uudella laitteella käytä yksinkertaisesti 'Palauta ostokset' -valikkoa. Näet ostoksesi luettelon. Jos et näe kaikkia ostoksiasi, tarkista, onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
 
 Kun päivität sovelluksesi, näet Premium-tilanäytön nykyisten ostoksiesi tiedoilla.
 
@@ -58,7 +58,7 @@ Kun päivität sovelluksesi, näet Premium-tilanäytön nykyisten ostoksiesi tie
 - Rajoittamattomat suosikit
 - Rajoittamattomat tagihaut
 - Rajoittamattomat albumikansikuvien haut
-- Täysi käyttöliittymän personointi, mukaan lukien kuvake ja teema
+- Täysi käyttöliittymän personointi, mukaan lukien teemat
 
 | Ominaisuuden kuvaus                                                            | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Kun päivität sovelluksesi, näet Premium-tilanäytön nykyisten ostoksiesi tie
 | Tiedostot, jotka voit merkitä suosikeiksi                                      | 10           | Rajoittamaton   |
 | Päivittäiset automaattiset äänisiritteiden haut (MusicBrainz)                  | 20           | Rajoittamaton   |
 | Päivittäiset automaattiset albumikansikuvan haut                               | 20           | Rajoittamaton   |
-| Täysi personointi (mukautettu sovelluskuvake, teemat, asettelu)                | Ei           | Kyllä           |
+| Täysi personointi (teemat, asettelu)                                           | Ei           | Kyllä           |
 
-
-## Kokeile Premiumia ilmaiseksi
-
-Voit päivittää Premium-versioon ilmaiseksi, mutta vain rajoitetun ajan 'Kokeile Premiumia ilmaiseksi' -valikon kautta. Katso vain mainos tai kerro ystävillesi tästä sovelluksesta saadaksesi Premium-version ilmaiseksi.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Mitä valita?
 

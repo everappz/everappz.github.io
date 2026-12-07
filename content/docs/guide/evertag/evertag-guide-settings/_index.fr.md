@@ -15,8 +15,8 @@ readingTime: 14
 Sur cet écran, vous pouvez accéder aux paramètres de l'application et la mettre à niveau vers la version Premium. La racine des Paramètres est regroupée dans les sections suivantes :
 
 - **Achats et mises à jour** — passer à Premium, restaurer les achats, afficher la mise à jour logicielle / «Nouveautés»
-- **Préférences de l'application** — code d'accès, gestionnaire de fichiers, éditeur de tags audio, Wi-Fi Drive, personnalisation, paramètres de fenêtre (iPad/Mac), langue
-- **Commentaires et plus** — évaluer l'application, envoyer des commentaires, recommander à un ami, s'abonner, découvrir plus d'applications
+- **Préférences de l'application** — éditeur de balises audio, gestionnaire de fichiers, Wi-Fi Drive, code d'accès, personnalisation, fenêtre (iPad/Mac), langue
+- **Commentaires et plus** — évaluer l'application, envoyer des commentaires, partager cette application, actualités et mises à jour, obtenir plus d'applications
 - **Aide** — Centre d'aide, Guide d'utilisation, Comment faire, FAQ
 - **Mentions légales et confidentialité** — Conditions, Politique de confidentialité, Mentions légales, Analyses et collecte de données
 
@@ -42,10 +42,6 @@ Vous pouvez également essayer d'appuyer sur le bouton «Restaurer les achats» 
 
 Pour restaurer votre achat sur le nouvel appareil, utilisez simplement le menu **Achats -> Restaurer les achats**. Vous verrez la liste de vos achats. Si vous ne voyez pas tous vos achats, vérifiez si l'appareil est connecté au même compte iTunes que celui utilisé pour effectuer les achats, et assurez-vous qu'iCloud est activé.
 
-## Essayer Premium gratuitement
-
-Vous pouvez passer à la version Premium gratuitement mais pour une durée limitée uniquement en utilisant ce menu. Regardez simplement une publicité ou parlez de cette application à vos amis pour obtenir la version Premium gratuitement.
-
 ## Achats
 
 Vous pouvez restaurer les achats précédents depuis ce menu. Si vous rencontrez des erreurs d'activation, essayez d'activer l'option «Restaurer les achats au lancement de l'application».
@@ -66,7 +62,7 @@ Le gestionnaire de fichiers prend en charge l'accès aux comptes de stockage clo
   {{< ls-card title="" subtitle="Écran du gestionnaire de fichiers des paramètres Evertag" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Transferts de fichiers
+### Type de réseau pour les transferts de fichiers
 
 Choisissez votre préférence réseau lors du téléchargement de fichiers sur votre appareil — Wi-Fi uniquement ou Wi-Fi et données cellulaires.
 
@@ -86,17 +82,25 @@ Vous pouvez activer les téléchargements même lorsque l'application s'exécute
 
 Définissez votre répertoire de téléchargements par défaut ou choisissez d'être invité à chaque fois pour choisir où enregistrer les fichiers.
 
-### Afficher les noms de fichiers complets
+### Afficher toutes les extensions de nom de fichier
 
 Activez cette option si vous avez besoin de voir les noms de fichiers complets, y compris les extensions, dans le gestionnaire de fichiers.
 
-### Miniatures pour les fichiers
+### Type de réseau pour les miniatures de fichiers
 
-Choisissez si les miniatures des fichiers dans le stockage cloud sont chargées (et si les données cellulaires sont autorisées), ouvrez le dossier de cache ou supprimez les miniatures en cache pour libérer de l'espace de stockage.
+Choisissez si les miniatures des fichiers dans le stockage cloud sont chargées uniquement en Wi-Fi ou également via les données cellulaires.
 
-### Supprimer les fichiers temporaires
+### Cache des miniatures
 
-Videz le dossier de cache de l'application pour récupérer de l'espace de stockage.
+Appuyez sur **Afficher dans le dossier** pour ouvrir le dossier où sont stockées les miniatures en cache.
+
+### Stockage des miniatures
+
+Appuyez sur **Supprimer tout** pour supprimer les miniatures en cache et libérer de l'espace de stockage.
+
+### Fichiers temporaires
+
+Appuyez sur **Supprimer tout** pour vider le dossier de cache de l'application et récupérer de l'espace de stockage.
 
 ## Éditeur de tags audio
 
@@ -113,7 +117,7 @@ Choisissez la méthode de mise à l'échelle (Petite / Moyenne / Grande / Très 
 ### Options d'enregistrement des tags
 
 - **ID3v2.4** — Enregistrez les tags au format ID3v2.4 lorsque possible. Désactivez si les anciens lecteurs ne lisent pas les tags correctement et l'application reviendra à ID3v2.3.
-- **Tags dupliqués** — Dupliquez les champs de métadonnées communs dans les deux sections de tags du fichier pour la compatibilité avec les anciens lecteurs.
+- **Dupliquer les balises** — Dupliquez les champs de métadonnées communs dans les deux sections de tags du fichier pour la compatibilité avec les anciens lecteurs.
 
 ### Mettre à jour les fichiers en ligne
 
@@ -123,13 +127,13 @@ Contrôlez la façon dont l'application met à jour les métadonnées pour les f
 
 Décidez si la copie téléchargée localement d'un fichier cloud est supprimée automatiquement après avoir terminé l'édition, ou conservée sur votre appareil pour un accès hors ligne.
 
-### Boutons de l'écran principal
+### Boutons sur l'écran principal
 
-Choisissez quelles actions apparaissent sur l'écran principal de l'éditeur de tags audio — Recherche automatique des tags audio, Recherche manuelle des tags audio, Rechercher la pochette d'album, Enregistrer la pochette d'album, Normaliser l'encodage, Supprimer les tags audio — et si **Afficher les tags étendus** et **Modifier les fichiers simultanément** sont toujours activés par défaut.
+Choisissez quelles actions apparaissent sur l'écran principal de l'éditeur de tags audio — Recherche automatique des tags audio, Recherche manuelle des tags audio, Rechercher la pochette d'album, Enregistrer la pochette d'album, Normaliser l'encodage, Supprimer les tags audio — et si **Afficher les balises étendues** et **Modifier des fichiers simultanément** sont toujours activés par défaut.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-Dans cette section, vous pouvez activer la fonctionnalité WiFi Drive, qui vous permet de transférer des fichiers de votre ordinateur vers cet appareil à l'aide d'un navigateur web de bureau. Nous avons des instructions détaillées sur l'utilisation de WiFi Drive [ici](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Dans cette section, vous pouvez activer la fonctionnalité Wi-Fi Drive, qui vous permet de transférer des fichiers de votre ordinateur vers cet appareil à l'aide d'un navigateur web de bureau. Nous avons des instructions détaillées sur l'utilisation de Wi-Fi Drive [ici](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personnalisation
 
@@ -139,10 +143,6 @@ Dans cette section, vous pouvez personnaliser les paramètres de l'interface uti
   {{< ls-card title="" subtitle="Écran de personnalisation des paramètres Evertag" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Icône de l'application
-
-Choisissez une autre icône d'écran d'accueil / Dock pour l'application, ou conservez celle par défaut. Certaines icônes alternatives font partie des fonctionnalités de personnalisation Premium.
-
 ### Schéma de couleurs
 
 Personnalisez le thème de l'interface utilisateur et activez le mode sombre ici. Lorsque l'option par défaut est sélectionnée, l'application adaptera son schéma de couleurs en fonction des paramètres d'apparence de votre appareil.
@@ -151,23 +151,11 @@ Personnalisez le thème de l'interface utilisateur et activez le mode sombre ici
 
 Personnalisez la façon dont les éléments sont affichés dans la liste, ce qui est particulièrement utile pour les appareils avec des écrans plus petits. Vous pouvez choisir si l'application doit ajuster automatiquement la hauteur en fonction du contenu ou afficher des icônes plus petites dans les cellules de la liste pour fournir plus d'espace pour le texte.
 
-### Limite de chargement du contenu
-
-Définissez le nombre maximum d'éléments que l'application charge par page dans un dossier (100, 500, 1000, 5000 ou sans limite). La pagination maintient la rapidité de chargement des dossiers ; désactivez la limite si vous préférez tout charger d'un coup.
-
-### Style du menu principal (iPad et Mac)
-
-Sur iPad et Mac, choisissez entre un menu principal simple ou un menu groupé extensible dans la barre latérale.
-
-### Style de l'écran des fichiers locaux
-
-Choisissez une mise en page simple ou groupée pour l'écran Fichiers locaux.
-
 ### Style du menu contextuel
 
 Sélectionnez un style pour le menu contextuel qui apparaît lorsque vous appuyez sur le bouton «Plus d'actions» — menu système ou la feuille de fond personnalisée de l'application.
 
-## Paramètres de fenêtre (iPad et Mac)
+## Fenêtre (iPad et Mac)
 
 Sur iPad et Mac, décidez si l'écran doit rester actif pendant que vous utilisez l'application, et configurez d'autres options au niveau de la fenêtre.
 
@@ -191,7 +179,7 @@ Avez-vous des commentaires ou avez-vous besoin d'aide ? Envoyez vos commentaires
 
 Partagez cette application avec vos amis et faites passer le mot.
 
-## Découvrir plus d'applications
+## Obtenir plus d'applications
 
 Explorez nos autres applications et découvrez plus de notre collection.
 

@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-El **Editor de Etiquetas** es la pantalla principal de la app Evertag donde puedes ver y editar los metadatos de archivos de audio. Abre esta pantalla tocando un archivo de la sección **Archivos Locales** o de cualquier cuenta de **almacenamiento en la nube** conectada.
+El **Editor de Etiquetas** es la pantalla principal de la app Evertag donde puedes ver y editar los metadatos de archivos de audio. En iPhone es la pestaña **Editor**. Abre esta pantalla tocando un archivo de la pestaña **Archivos** o de cualquier cuenta de **almacenamiento en la nube** conectada.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -33,7 +33,7 @@ Evertag proporciona dos modos de edición:
 
 De forma predeterminada, la app abre el editor de etiquetas en modo de archivo individual con solo las opciones de edición principales habilitadas. En este modo, puedes editar los campos de metadatos más comunes, como:
 
-**Título de la pista, Subtítulo, Artista del álbum, Álbum, Artista, Compositor, Intérprete, Género, Comentario, Pulsos por minuto, Podcast, Recopilación, Número de disco, Número de pista, Total de pistas, Valoración, Año**
+**Título de la pista, Subtítulo, Artista del álbum, Álbum, Artista, Compositor, Intérprete, Género, Comentario, Pulsos por minuto, Podcast, Recopilación, Número de disco, Número de pista, Total de pistas, Calificación, Año**
 
 Para acceder a todas las etiquetas disponibles, desplázate hasta el final de la pantalla y toca la opción **Mostrar etiquetas extendidas**. Esto cambiará el editor al modo extendido, lo que te permite editar más de **120 campos de metadatos**, incluidas **Etiquetas MusicBrainz**, **Letras**, **Clasificaciones de Contenido**, valores de replay-gain, órdenes de clasificación, metadatos de podcasts y más. Usa **Ajustes → Editor de etiquetas de audio → Botones en la pantalla principal** para activar permanentemente Mostrar etiquetas extendidas para que siempre esté activo.
 
@@ -69,7 +69,7 @@ No tienes que escribir letras desde cero. El editor incluye accesos directos de 
 - **Lyricsify** — base de datos impulsada por la comunidad con letras simples y con marca de tiempo.
 - **Google** — una búsqueda web general como alternativa cuando las bases de datos dedicadas no tienen una coincidencia.
 
-Cada acceso directo solo aparece cuando el servicio correspondiente es accesible desde tu dispositivo. Toca un servicio, copia las letras (o las marcas de tiempo LRC) que deseas, regresa a Evertag y pégalas en el campo de texto — luego **Guardar** para escribir las letras de nuevo en las etiquetas del archivo de audio.
+Cada acceso directo solo aparece cuando el servicio correspondiente es accesible desde tu dispositivo. Toca un servicio, copia las letras (o las marcas de tiempo LRC) que deseas, vuelve a Evertag y pégalas en el campo de texto — luego **Guardar** para escribir las letras de nuevo en las etiquetas del archivo de audio.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Lyrics Pages" image="/docs/guide/evertag/img/tag-editor-lyrics-pages.webp" >}}
@@ -89,11 +89,11 @@ Luego pega o escribe el texto de las letras. Evertag admite tanto texto plano co
 
 ## Establecer una Valoración y Clasificación de Contenido
 
-El editor extendido ofrece un control de **Valoración** por estrellas junto a un control segmentado de **Clasificación de Contenido**.
+El editor extendido ofrece un control de **Calificación** por estrellas junto a un control segmentado de **Clasificación de Contenido**.
 
 ### Valoración por Estrellas
 
-Usa el campo **Valoración** para darle a una pista una puntuación personal de uno a cinco estrellas. El valor se escribe en el campo de etiqueta de valoración estándar del archivo (POPM para ID3, `rate` para MP4, `RATING` para Vorbis/APE, etc.), por lo que otras apps que lean esta etiqueta — incluida la app Música, Plex, Roon y la mayoría de los editores de etiquetas de escritorio — recogerán tus puntuaciones de inmediato.
+Usa el campo **Calificación** para darle a una pista una puntuación personal de uno a cinco estrellas. El valor se escribe en el campo de etiqueta de valoración estándar del archivo (POPM para ID3, `rate` para MP4, `RATING` para Vorbis/APE, etc.), por lo que otras apps que lean esta etiqueta — incluida la app Música, Plex, Roon y la mayoría de los editores de etiquetas de escritorio — recogerán tus puntuaciones de inmediato.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Rating" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -143,7 +143,7 @@ Las opciones de edición adicionales están disponibles a través de la barra de
 Esta acción activa el motor de búsqueda inteligente de etiquetas, que encuentra y rellena los metadatos completos para tu archivo de audio basándose en la información existente.
 La app usa la base de datos MusicBrainz — una de las bases de datos de etiquetas más completas — con más de **50 millones** de pistas.
 
-### Buscar Portada del Álbum
+### Buscar portada de álbum
 
 Usa los metadatos para buscar en la web la portada de álbum correcta.
 
@@ -157,19 +157,19 @@ Una vez encontrada, guarda la imagen en tus **Fotos** usando el menú contextual
   {{< ls-card title="" subtitle="Add Image to Photos" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Después de eso, regresa al editor de etiquetas, toca el icono de Cámara, ve a **Biblioteca de Fotos** y selecciona la imagen guardada. La app la establecerá como portada para tu archivo de audio.
+Después de eso, vuelve al editor de etiquetas, toca el icono de Cámara, ve a **Biblioteca de Fotos** y selecciona la imagen guardada. La app la establecerá como portada para tu archivo de audio.
 
 Puedes ajustar cómo se escalan las imágenes de portada en la configuración de la app.
 
 ### Guardar Arte del Álbum
 
-Esta acción guarda el arte del álbum actual en la carpeta **Documents**, para que puedas reutilizarlo más tarde.
+Esta acción guarda el arte del álbum actual como archivo de imagen en una carpeta que selecciones, para que puedas reutilizarlo más tarde.
 
 ### Normalizar Codificación
 
 Esta acción normalizará la codificación de texto de todas las etiquetas en los metadatos del archivo de audio. Es especialmente útil si estás cambiando desde un PC con Windows, donde los archivos pueden usar codificaciones diferentes que aparecen como caracteres ilegibles o dañados en un Mac.
 
-### Búsqueda Manual de Etiquetas
+### Buscar manualmente etiquetas de audio
 
 Busca metadatos de álbum manualmente usando la base de datos MusicBrainz.
 
@@ -210,7 +210,7 @@ Selecciona cómo deben escalarse las portadas de álbumes al guardarlas en archi
 - **ID3v2.4** — Cuando está habilitado, la app guarda las etiquetas en formato ID3v2.4 cuando es posible. Desactívalo para volver al ID3v2.3 más ampliamente compatible si tus etiquetas de audio no se muestran correctamente en reproductores o dispositivos más antiguos.
 - **Etiquetas duplicadas** — Cuando está habilitado, los campos de metadatos comunes se duplican en ambas secciones de etiquetas del archivo. Esto mejora la compatibilidad con reproductores de audio más antiguos, pero en la mayoría de los casos no es necesario.
 
-### Opciones de Actualización de Metadatos de Archivos en la Nube
+### Actualizar archivos en línea
 
 Puedes controlar cómo la app actualiza los metadatos de los archivos de audio almacenados en servicios en la nube:
 
@@ -220,19 +220,19 @@ Puedes controlar cómo la app actualiza los metadatos de los archivos de audio a
 - **Actualizar automáticamente los metadatos del archivo**
   Guardar cambios de metadatos en el archivo en la nube automáticamente después de editar.
 
-- **No actualizar los metadatos del archivo**
+- **No actualizar metadatos del archivo**
   Omitir la actualización de archivos en la nube — los cambios se aplicarán solo localmente.
 
 ### Editar Archivos en Línea
 
 Elige qué ocurre con las copias descargadas localmente de archivos en la nube después de editarlos:
 
-- **Eliminar siempre el archivo descargado**
+- **Eliminar siempre archivo descargado**
   Eliminar la copia local después de guardar los cambios.
 
 - **No eliminar el archivo descargado**
   Mantener el archivo descargado en tu dispositivo después de editarlo.
 
-### Botones de Pantalla Principal
+### Botones en la pantalla principal
 
 Personaliza qué acciones aparecen en la pantalla principal del editor de etiquetas (Búsqueda automática de etiquetas, Búsqueda manual de etiquetas, Buscar portada de álbum, Guardar portada de álbum, Normalizar codificación, Eliminar etiquetas de audio). También puedes alternar **Mostrar etiquetas extendidas** y **Editar archivos simultáneamente** para que el editor siempre se abra en tu modo preferido.

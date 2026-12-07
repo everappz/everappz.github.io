@@ -2,12 +2,12 @@
 title: "Ustawienia"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Poznaj każde ustawienie Evervideo — Odtwarzacz multimediów (Obraz w obrazie, sprzętowe dekodowanie H.264 / HEVC, korektor wideo, skalowanie, obrót, viewport VR), Audio (korektor, częstotliwość próbkowania, kanały, bufor IO, tryb mieszany), Napisy (główne/drugorzędne, czcionka, plik zewnętrzny, libass), Biblioteka multimediów, Menedżer plików, Wi-Fi Drive, Widżety, Personalizacja, Język, Kod dostępu, Kopia zapasowa i przywracanie — dla iPhone, iPad i Mac."
+description: "Poznaj każde ustawienie Evervideo — Odtwarzacz multimedialny (korektor wideo, skalowanie, obrót, tryb wyświetlania, liczba klatek na sekundę), Audio (korektor, częstotliwość próbkowania, kanały, bufor IO, tryb mieszany), Napisy (ścieżka napisów, plik napisów, rozmiar czcionki, libass), Biblioteka, Menedżer plików, Wi-Fi Drive, Widżety, Personalizacja, Język, Kod dostępu, Kopia zapasowa i przywracanie — dla iPhone, iPad i Mac."
 keywords: [
   "ustawienia Evervideo", "konfiguracja odtwarzacza wideo", "ulepszenie Premium Evervideo",
   "ustawienia obrazu w obrazie", "ustawienia korektora wideo",
   "tryb skalowania wideo", "obrót wideo", "dekoder sprzętowy iPhone",
-  "ustawienia napisów", "drugorzędne napisy iOS", "ustawienia libass",
+  "ustawienia napisów", "ustawienia libass",
   "zewnętrzny plik napisów", "czcionka napisów",
   "ustawienia korektora audio", "częstotliwość próbkowania wyjścia audio",
   "kanały wyjścia audio", "czas trwania bufora IO", "tryb mieszany audio",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Ekran Ustawień to centrum sterowania Evervideo. Stąd możesz uaktualnić do wersji Premium, skonfigurować silniki wideo i audio (systemowe kodeki lub FFmpeg), zarządzać Obrazem w obrazie, ustawić napisy (główne, drugorzędne, libass, pliki zewnętrzne, czcionki), zorganizować bibliotekę multimediów, skonfigurować menedżer plików, włączyć widżety ekranu głównego, tworzyć kopie zapasowe danych i uzyskać dostęp do pomocy oraz informacji prawnych. Sekcje są pogrupowane pod nagłówkami: Zakupy i aktualizacje, Preferencje aplikacji, Pomoc, Prawne i prywatność.
+Ekran Ustawień to centrum sterowania Evervideo. Stąd możesz uaktualnić do wersji Premium, skonfigurować silniki wideo i audio (systemowe kodeki lub FFmpeg), ustawić napisy (ścieżka napisów, plik napisów, rozmiar czcionki, libass), zorganizować bibliotekę multimediów, skonfigurować menedżer plików, włączyć widżety ekranu głównego, tworzyć kopie zapasowe danych i uzyskać dostęp do pomocy oraz informacji prawnych. Sekcje są pogrupowane pod nagłówkami: Zakupy i aktualizacje, Preferencje aplikacji, Pomoc, Opinie i więcej, Kwestie prawne i prywatność.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Główny ekran ustawień Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ Aby przywrócić zakup na nowym urządzeniu, użyj menu **Zakupy → Przywróć 
   {{< ls-card title="" subtitle="Menu zakupów w Ustawieniach Evervideo" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Wypróbuj Premium za darmo
-
-Możesz uaktualnić do wersji Premium za darmo, przez ograniczony czas, używając tego menu. Wystarczy obejrzeć reklamę lub poinformować znajomych o aplikacji.
-
 ## Aktualizacja oprogramowania
 
 Dotknij **Aktualizacja oprogramowania**, aby sprawdzić, czy nowsza wersja Evervideo jest dostępna w App Store.
@@ -66,7 +62,7 @@ Dotknij **Aktualizacja oprogramowania**, aby sprawdzić, czy nowsza wersja Everv
 
 To menu jest dostępne po wydaniu nowej wersji. Pokazuje podsumowanie zmian i nowych funkcji w najnowszej aktualizacji.
 
-## Odtwarzacz
+## Odtwarzacz multimedialny
 
 Wszystko związane z odtwarzaniem znajduje się tutaj — audio, wideo, napisy, urządzenia, personalizacja, pamięć podręczna i timer uśpienia.
 
@@ -74,36 +70,32 @@ Wszystko związane z odtwarzaniem znajduje się tutaj — audio, wideo, napisy, 
 
 Te ustawienia obejmują podstawowe aspekty odtwarzacza.
 
-- **Tryb powtarzania** — wybierz zachowanie odtwarzacza, gdy wideo się kończy:
-  - **Powtarzaj wszystkie** — odtwarza ponownie każde wideo w kolejce.
-  - **Powtarzaj jedno** — powtarza tylko bieżące wideo.
-  - **Zatrzymaj po zakończeniu** — wstrzymuje, gdy bieżące wideo się kończy.
-  - **Nie powtarzaj** — odtwarza kolejkę raz bez powtarzania.
-- **Tryb losowania** — losuj kolejność filmów w kolejce (**Wł.** lub **Wył.**).
+- **Powtarzaj** — wybierz zachowanie odtwarzacza, gdy wideo się kończy:
+  - **Wszystko** — odtwarza ponownie każde wideo w kolejce.
+  - **Jeden** — powtarza tylko bieżące wideo.
+  - **Zatrzymaj** — odtwarzanie zatrzymuje się po zakończeniu kolejki.
+  - **Dezaktywowane** — żadne wideo w kolejce nie jest powtarzane.
+- **Losowo** — losuj kolejność filmów w kolejce (**Aktywowano** lub **Dezaktywowane**).
 - **Zapisz pozycję odtwarzania** — zapisuje i przywraca pozycję odtwarzania dla filmów w bibliotece.
-- **Zapisz stan odtwarzacza** — zachowuje stan odtwarzacza przed zamknięciem aplikacji, dzięki czemu możesz wznowić od miejsca, w którym przerwałeś.
+- **Zapisz kolejkę odtwarzania** — zapisuje kolejkę odtwarzania przed zamknięciem aplikacji; dotknij przycisku odtwarzania, aby przywrócić ostatnio zapisaną kolejkę.
 
 ### Wideo
 
 Skonfiguruj sposób dekodowania i renderowania wideo przez Evervideo.
 
-- **Sprzętowe dekodowanie H.264** — włącz / wyłącz sprzętowe przyspieszanie dekodowania AVC. Używaj, gdy ważne są wydajność baterii i temperatury; wyłącz w przypadku problemów ze zgodnością z egzotycznymi profilami.
-- **Sprzętowe dekodowanie H.265 (HEVC)** — to samo dla HEVC. Nowoczesne iPhone, iPad i Mac efektywnie dekodują HEVC.
-- **Preferowany format pikseli** — wybierz format pikseli, który odtwarzacz przedstawia rendererowi (ustawienia domyślne są dostrojone do urządzenia).
-- **Preferowana liczba klatek** — ustaw docelową liczbę klatek odtwarzania. Przydatne do dopasowania określonej częstotliwości odświeżania monitora.
-- **Tryb skalowania wideo** — Dopasuj / Wypełnij / Rozciągnij / Oryginalny. Określa, jak obraz wypełnia obszar wyświetlania.
-- **Tryb wyświetlania wideo** (iOS / iPadOS) — sposób prezentacji wideo w widoku odtwarzacza.
-- **Obrót wideo** — ręcznie obróć obraz 0° / 90° / 180° / 270° (pomocne dla filmów nagranych w złej orientacji).
-- **Korektor wideo** — reguluj jasność, kontrast, nasycenie i odcień w podglądzie w czasie rzeczywistym. Niestandardowe presety można **eksportować i importować**.
-- **Viewport VR** (iOS / iPadOS) — dla sferycznych filmów 360°. Przeciągnij, aby rozglądać się, zsuń, aby powiększyć.
-- **Obraz w obrazie (PiP)** (iOS / iPadOS) — włącz obsługę PiP; aplikacja przełączy się na pływające okno odtwarzacza, gdy przeniesiesz ją w tło lub dotkniesz przycisku PiP.
+- **Ścieżka wideo** — wybierz strumień wideo, gdy plik ma ich więcej niż jeden.
+- **Preferowana liczba klatek na sekundę** — ustaw docelową liczbę klatek odtwarzania. Przydatne do dopasowania określonej częstotliwości odświeżania monitora.
+- **Tryb skalowania wideo** — Dopasuj do ekranu / Wypełnij ekran / Rozciągnij, aby wypełnić. Określa, jak obraz wypełnia obszar wyświetlania.
+- **Tryb wyświetlania wideo** (iOS / iPadOS) — **Tryb standardowy**, **Tryb VR** dla filmów 360° (obracanie urządzenia zmienia kąt widzenia) lub **Tryb VR Box** dla gogli VR (podzielony ekran).
+- **Tryb obrotu wideo** — ręcznie obróć obraz 0° / 90° / 180° / 270° lub odwróć go (pomocne dla filmów nagranych w złej orientacji).
+- **Korektor obrazu** — reguluj jasność, kontrast, nasycenie i odcień w podglądzie w czasie rzeczywistym. Niestandardowe presety można **eksportować i importować**.
 
 ### Audio
 
 Skonfiguruj odtwarzanie audio i wyjście.
 
 - **Ścieżka audio** — wybierz strumień audio, gdy wideo ma ich kilka (komentarz, dubbing itp.).
-- **Korektor audio** — 10-pasmowy EQ z presetami i przedwzmacniaczem. Niestandardowe presety można eksportować / importować.
+- **Korektor dźwięku** — 10-pasmowy EQ z presetami i przedwzmacniaczem. Niestandardowe presety można eksportować / importować.
 - **Częstotliwość próbkowania wyjścia audio** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Przydatne z zewnętrznymi DAC-ami.
 - **Liczba kanałów wyjścia audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS i więcej.
 - **Preferowany czas trwania bufora IO wyjścia audio** — typowa wartość dla niskoopóźnieniowego odtwarzania hi-res wynosi około 5 ms (0,005 s). Dostosuj do sprzętu.
@@ -114,8 +106,8 @@ Skonfiguruj odtwarzanie audio i wyjście.
 Evervideo zawiera kompleksową obsługę napisów.
 
 - **Ścieżka napisów** — wybierz spośród osadzonych ścieżek napisów w pliku.
-- **Zewnętrzny plik napisów** — załaduj zewnętrzny plik `.srt`, `.vtt`, `.ass` lub `.ssa` z urządzenia lub dowolnej podłączonej usługi w chmurze.
-- **Czcionka** — wybierz czcionkę dla głównej ścieżki napisów.
+- **Plik napisów** — załaduj zewnętrzny plik `.srt`, `.vtt`, `.ass` lub `.ssa` z urządzenia lub dowolnej podłączonej usługi w chmurze.
+- **Rozmiar czcionki napisów** — wybierz rozmiar czcionki używanej do wyświetlania napisów.
 
 ### Urządzenia (tylko iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Wybierz urządzenie **AirPlay** lub **Google Chromecast** do wyjścia wideo.
 
 ### Personalizacja
 
-- **Styl układu odtwarzacza** — Minimalny (domyślny dla Evervideo), Dolny, Antyczny, Klasyczny i więcej.
-- **Akcje głównego ekranu** — wybierz, które przyciski pojawiają się na głównym ekranie odtwarzacza.
-- **Sterowanie ekranem blokady** — Pomiń czas, Dodaj zakładkę, Dodaj do ulubionych.
-- **Interwały pomijania** — wybierz interwał czasowy dla przycisków pomijania (5 s, 10 s, 15 s, 30 s itp.).
-- **Styl przewijania okładek albumów** — preferowany styl przewijania dla okładek.
-- **Dodatkowe elementy** — Informacje o formacie audio, Suwak głośności.
+- **Styl ekranu odtwarzacza multimedialnego** — Styl wyrównany do dołu (domyślny dla Evervideo), Styl wyrównany do góry, Styl wyśrodkowany i Styl minimalistyczny.
+- **Akcje na głównym ekranie** — wybierz, które przyciski pojawiają się na głównym ekranie odtwarzacza.
+- **Kontrolki odtwarzania na ekranie blokady** — Przewiń czas do przodu / wstecz, Dodaj zakładkę, Dodaj do ulubionych i więcej.
+- **Przewiń czas do przodu** / **Przewiń czas wstecz** — wybierz **Interwał czasowy** dla przycisków pomijania (5 s, 10 s, 15 s, 30 s itp.).
 
 ### Ładowanie pliku
 
-Skonfiguruj sposób strumieniowania danych wideo z sieci.
+Skonfiguruj sposób strumieniowania danych wideo z sieci. Ta sekcja znajduje się w **Ogólne**.
 
 - **Typ sieci** — tylko Wi-Fi lub Wi-Fi + sieć komórkowa.
-- **Czas buforowania wstępnego** — długość buforu dla płynniejszego odtwarzania na wolnych sieciach.
+- **Czas wstępnego ładowania** — długość buforu dla płynniejszego odtwarzania na wolnych sieciach.
 - **Użyj bezpośredniego URL** — gdy obsługiwane, użyj bezpośredniego URL dla szybszego ładowania.
 
 ### Pamięć podręczna odtwarzania
@@ -146,15 +136,15 @@ Filmy w kolejce odtwarzacza są automatycznie pobierane w celu zapewnienia płyn
 
 Aktywuj timer, aby automatycznie zatrzymać odtwarzanie po określonym czasie. Dotknij ikony konfiguracji dla **trybu precyzyjnego** z dokładnością co do minuty.
 
-## Biblioteka multimediów
+## Biblioteka
 
 Zarządzaj automatyczną synchronizacją, metadanymi, okładkami albumów, listami odtwarzania, ostatnimi i ulubionymi.
 
-### Czytanie metadanych
+### Skanowanie metadanych
 
-Gdy dodajesz filmy do biblioteki, czytnik metadanych skanuje je w tle i organizuje według Albumu i Gatunku. Możesz dostosować prędkość skanowania, wyłączyć czytnik lub uruchomić pełne ponowne skanowanie za pomocą **Przeładować metadane**. **Normalizacja kodowania metadanych** automatycznie naprawia uszkodzone kodowania znaków (typowe w plikach z komputerów z systemem Windows).
+Gdy dodajesz filmy do biblioteki, czytnik metadanych skanuje je w tle i organizuje według Albumu i Gatunku. Możesz dostosować prędkość skanowania, wyłączyć czytnik lub uruchomić pełne ponowne skanowanie za pomocą **Wczytaj ponownie metadane**. **Normalizuj kodowanie metadanych** automatycznie naprawia uszkodzone kodowania znaków (typowe w plikach z komputerów z systemem Windows).
 
-### Synchronizacja online
+### Skanowanie pamięci w chmurze
 
 Automatycznie dodawaj filmy z podłączonych usług w chmurze i serwerów multimediów do biblioteki. Wybierz foldery do skanowania, skonfiguruj częstotliwość synchronizacji aplikacji i ręcznie uruchamiaj / zatrzymuj synchronizację. Synchronizacja online działa tylko wtedy, gdy aplikacja jest aktywna — w przypadku dużych bibliotek użyj wersji desktopowej, a następnie przenieś zsynchronizowaną bibliotekę za pomocą **Kopia zapasowa i przywracanie**.
 
@@ -164,18 +154,18 @@ Gdy oznaczasz folder w chmurze jako dostępny offline, pojawia się on w **Pliki
 
 ### Personalizacja
 
-- **Styl ekranu biblioteki multimediów** — Zwykłe menu, Grupowane menu, Zakładkowane menu.
-- Przełącz, czy pokazywać duże okładki albumów na ekranach szczegółów.
+- **Styl ekranu biblioteki** — Proste menu lub Menu zakładkowe.
+- **Wyświetl okładki albumów** — przełącz, czy pokazywać duże okładki albumów na ekranach szczegółów.
 
 ### Okładki albumów
 
 - **Typ sieci** — Wi-Fi lub Wi-Fi + sieć komórkowa.
 - **Ładuj okładki albumów dla plików online** — pobieraj osadzone okładki z plików w chmurze (zużywa dodatkowe dane).
 - **Szukaj w folderze** — użyj obrazów JPEG / PNG w tym samym folderze, gdy film nie ma osadzonej okładki.
-- **Jakość okładki** — dostosuj rozdzielczość, w jakiej okładki są buforowane.
-- **Pokaż w folderze** / **Usuń wszystkie** — zarządzaj pamięcią podręczną okładek.
+- **Jakość** — dostosuj rozdzielczość, w jakiej okładki są buforowane.
+- **Pokaż w folderze** / **Usuń wszystko** — zarządzaj pamięcią podręczną okładek.
 
-### Listy odtwarzania
+### Playlisty
 
 Włącz dodawanie tego samego wideo do listy odtwarzania dwa razy (domyślnie wyłączone).
 
@@ -185,13 +175,13 @@ Zarządzaj listą ostatnio odtwarzanych filmów — zmień rozmiar, usuń lub ek
 
 ### Ulubione
 
-- **Jednoczesna edycja** — odzwierciedlaj ulubione między biblioteką multimediów a sekcją plików.
+- **Edycja równoległa** — odzwierciedlaj ulubione między biblioteką a sekcją plików.
 - **Usuń listę** — wyczyść listę ulubionych.
-- **Eksportuj listę piosenek** — eksportuj ulubione jako M3U / CSV / TXT.
+- **Eksportuj listę** — eksportuj ulubione jako M3U / CSV / TXT.
 
-### Usuń bibliotekę multimediów
+### Usuń bibliotekę
 
-Wymaż bazę danych biblioteki multimediów. Twoje pliki wideo i audio w pamięci masowej pozostają nienaruszone.
+Wymaż bazę danych biblioteki. Twoje pliki wideo i audio w pamięci masowej pozostają nienaruszone.
 
 ## Kod dostępu
 
@@ -201,18 +191,18 @@ Chroń Evervideo **4-cyfrowym kodem PIN**. Po włączeniu będziesz proszony o w
 
 Kontroluje sposób transferowania, przechowywania i podglądu plików.
 
-- **Transfery plików** — preferencja sieciowa (tylko Wi-Fi lub Wi-Fi + sieć komórkowa).
-- **Maksymalna liczba równoległych zadań** — ustaw liczbę równoległych wątków pobierania.
+- **Typ sieci do transferów plików** — tylko Wi-Fi lub Wi-Fi i dane komórkowe.
+- **Limit równoległych transferów plików** — ustaw liczbę równoległych wątków pobierania.
 - **Zadania transferu plików** — zobacz aktualnie aktywne przesyłania i pobierania.
 - **Transfery w tle** — zezwól na pobieranie, gdy aplikacja jest w tle.
 - **Zapisz pobrane pliki do** — domyślny katalog pobierania.
 - **Zsynchronizowane foldery offline** — zarządzaj folderami w trybie offline.
-- **Interwał czasowy** — jak często foldery offline są sprawdzane pod kątem zmian.
-- **Pokaż pełne nazwy plików** — pokaż rozszerzenia w menedżerze plików.
+- **Interwał synchronizacji folderów offline** — jak często foldery offline są sprawdzane pod kątem zmian.
+- **Pokazuj wszystkie rozszerzenia nazw plików** — pokaż rozszerzenia w menedżerze plików.
 - **Edytuj pliki online** — wyłącz, aby przełączyć się w tryb tylko do odczytu dla podłączonych usług w chmurze.
-- **Kopiuj pliki podczas otwierania** — jak obsługiwać importowane pliki z innych aplikacji.
-- **Miniatury dla plików** — zarządzaj generowanymi miniaturami plików.
-- **Usuń pliki tymczasowe** — wyczyść folder pamięci podręcznej aplikacji.
+- **Podczas otwierania plików zewnętrznych w tej aplikacji** — wybierz **Zawsze kopiuj pliki przy otwieraniu** lub **Nie kopiuj plików podczas otwierania**.
+- **Przechowywanie miniatur** — zarządzaj generowanymi miniaturami plików.
+- **Pliki tymczasowe** — dotknij **Usuń wszystko**, aby wyczyścić folder pamięci podręcznej aplikacji.
 
 ## Wi-Fi Drive
 
@@ -230,21 +220,18 @@ Dostosuj interfejs użytkownika do swoich preferencji.
 
 - **Ikona aplikacji** — alternatywna ikona ekranu głównego (Premium).
 - **Schemat kolorów** — Ciemny, Jasny lub Domyślny (zgodnie z wyglądem systemu).
-- **Styl tła** — Rozmyta okładka albumu lub jednolity kolor.
-- **Wygląd elementów na liście** — automatyczne dostosowanie wysokości wiersza; pokaż mniejsze miniatury.
-- **Limit ładowania treści** — włącz / wyłącz paginację.
-- **Styl ekranu Pliki** — Zwykłe menu lub Grupowane menu.
-- **Styl ekranu biblioteki multimediów** — Zwykłe / Grupowane / Zakładkowane menu.
-- **Styl ekranu odtwarzacza** — Minimalny / Dolny / Antyczny / Klasyczny.
+- **Liczba elementów na stronę** — włącz / wyłącz paginację.
+- **Styl ekranu biblioteki** — przeniesiony do **Biblioteka → Personalizacja** (Proste / Menu zakładkowe).
+- **Styl ekranu odtwarzacza multimedialnego** — przeniesiony do **Odtwarzacz multimedialny → Personalizacja** (Styl wyrównany do dołu / Styl wyrównany do góry / Styl wyśrodkowany / Styl minimalistyczny).
 - **Styl menu kontekstowego** — menu systemowe lub styl dolnego arkusza.
 
 ## Okno
 
-Dostępne na Mac i Catalyst. Skonfiguruj preferencje związane z oknem, takie jak domyślny rozmiar i zachowanie przy uruchomieniu.
+Skonfiguruj preferencje związane z oknem: otwórz **Nowe okno** na urządzeniach obsługujących wiele okien i (na iPhonie i iPadzie) ustaw **Automatyczne blokowanie**.
 
-## Ekran
+## Zapobiegaj blokadzie ekranu
 
-Wybierz, czy ekran powinien pozostawać aktywny podczas korzystania z aplikacji.
+W **Okno → Automatyczne blokowanie** (iPhone i iPad) włącz **Zapobiegaj blokadzie ekranu**, aby ekran pozostawał aktywny podczas korzystania z aplikacji.
 
 ## Dostępność
 
@@ -280,7 +267,7 @@ Wyślij opinię do naszego zespołu wsparcia bezpośrednio z aplikacji, z automa
 
 Udostępnij Evervideo znajomym, aby szerzyć wiadomość.
 
-## Odkryj więcej aplikacji
+## Pobierz więcej aplikacji
 
 Poznaj inne aplikacje od Everappz.
 
@@ -291,10 +278,6 @@ Przeczytaj warunki korzystania przed użyciem aplikacji.
 ## Polityka prywatności
 
 Przeczytaj politykę prywatności, aby zrozumieć nasze praktyki dotyczące danych.
-
-## Analityka i zbieranie danych
-
-Sprawdź, które usługi są włączone dla analityki i zbierania danych, i dezaktywuj te, których nie chcesz.
 
 ## Informacje prawne
 

@@ -72,7 +72,7 @@ En Synology QuickConnect ID er en unik identifikator som lar deg få tilgang til
 
 ![Tilkoblinger](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Velg **Koble til en skytjeneste** og velg **Synology Drive**.
+2. Velg **Koble til skylagring** og velg **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Dette sikrer at selv om du får tilgang til NAS fra et upålitelig nettverk, for
 
 ## Trinn 6: Naviger og spill musikk
 
-1. Når du er tilkoblet, vises enheten i listen **Tilkoblede enheter**.
+1. Når du er tilkoblet, vises serveren i seksjonen **Skylagring**.
 
 ![Tilkoblede enheter](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ Dette sikrer at selv om du får tilgang til NAS fra et upålitelig nettverk, for
 
 ## Trinn 7: Legg til tilkoblet skymappe i musikkbiblioteket
 
-1. Åpne seksjonen **Musikkbibliotek** i appen.
-2. Velg **Legg til musikk** og velg **Tilkoblinger**.
+1. Åpne seksjonen **Bibliotek** i appen.
+2. Trykk på **Flere handlinger**-knappen, velg **Legg til filer** og velg **Tilkoblinger**.
 3. Velg din tilkoblede NAS-server og velg mappen **Music**. Trykk **Ferdig**.
 4. Appen skanner musikkmappen og legger til støttede lydfiler i musikkbiblioteket. Metadata lastes inn, og sporene dine grupperes etter album, artist og sjanger.
 

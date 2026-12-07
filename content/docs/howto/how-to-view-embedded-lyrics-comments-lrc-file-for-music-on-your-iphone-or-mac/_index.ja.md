@@ -10,7 +10,7 @@ keywords: ["埋め込み歌詞を表示 iPhone", "Evermusic 歌詞表示", "LRC�
 {{< ls-author-byline >}}
 
 
-**要約:** iPhoneおよびMac用のEvermusicは、任意のオーディオトラックの埋め込み歌詞、コメントタグ、外部.lrcファイルを表示します。プレーヤーを開き、**その他のアクション**をタップしてから**コメント**を選択すると、コメント、埋め込み歌詞、LRCファイルの3つのモードで歌詞を表示できます。
+**要約:** iPhoneおよびMac用のEvermusicは、任意のオーディオトラックの埋め込み歌詞、コメントタグ、外部.lrcファイルを表示します。プレーヤーを開き、**その他のアクション**をタップしてから**歌詞**を選択すると、コメント、埋め込み歌詞、LRCファイルの3つのモードで歌詞を表示できます。
 
 **Evermusic**アプリを使用して、iPhoneまたはMacで音楽の埋め込み歌詞を簡単に表示する方法をご紹介します。テキスト、歌詞、コメント、LRCファイルなど、このガイドでは曲の歌詞にアクセスして楽しむ方法をステップバイステップでお見せします。
 
@@ -25,10 +25,10 @@ keywords: ["埋め込み歌詞を表示 iPhone", "Evermusic 歌詞表示", "LRC�
 3. 右上隅の**その他のアクション**ボタンをタップします。  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. **コメント**メニュー項目を選択します。  
+4. **歌詞**メニュー項目を選択します。  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. **トラックコメント**画面で、スワイプして3つの表示モードを切り替えます：
+5. **歌詞**画面で、スワイプして3つの表示モードを切り替えます：
    - **コメント**
    - **埋め込み歌詞**
    - **LRCファイル**
@@ -48,17 +48,17 @@ keywords: ["埋め込み歌詞を表示 iPhone", "Evermusic 歌詞表示", "LRC�
 
 ## オーディオプレーヤーからのクイックコメントアクセスを有効にする
 
-オーディオプレーヤー画面のビュー切り替えボタンを使用して、**アートワーク**、**キュー**、**コメント**のビューを切り替えることができます。
+オーディオプレーヤー画面のビュー切り替えボタンを使用して、**アートワーク**、**キュー**、**歌詞**のビューを切り替えることができます。
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. **設定 > オーディオプレーヤー > パーソナライズ**に移動します
-2. **メイン画面のボタン**までスクロールします
-3. **コメント**メニュー項目を有効にします
+2. **メイン画面のアクション**までスクロールします
+3. **歌詞**メニュー項目を有効にします
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-メインプレーヤーに戻り、**オーディオキューボタン**を数回タップしてビューを切り替え、**コメント**画面に到達します。
+メインプレーヤーに戻り、**オーディオキューボタン**を数回タップしてビューを切り替え、**歌詞**画面に到達します。
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ keywords: ["埋め込み歌詞を表示 iPhone", "Evermusic 歌詞表示", "LRC�
 ## よくある質問
 
 {{% ls-details title="iPhoneで埋め込み歌詞を表示するにはどうすればいいですか？" closed="true" %}}
-Evermusicを開き、曲を再生し、フルスクリーンプレーヤーでその他のアクションをタップしてコメントを選択します。埋め込み歌詞タブにスワイプして、オーディオファイルのタグに保存された歌詞を表示します。
+Evermusicを開き、曲を再生し、フルスクリーンプレーヤーでその他のアクションをタップして歌詞を選択します。埋め込み歌詞タブにスワイプして、オーディオファイルのタグに保存された歌詞を表示します。
 {{% /ls-details %}}
 
 {{% ls-details title="LRCファイルとは何ですか？どのように機能しますか？" closed="true" %}}

@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Shrnutí:** Evermusic a Flacbox podporují import souborů seznamů skladeb M3U, M3U8 a CUE z cloudového úložiště, místních souborů aplikace nebo vašeho zařízení. Přejděte na Seznamy skladeb > Více > Importovat seznam skladeb, vyberte zdroj, zvolte soubor a aplikace automaticky vytvoří váš seznam skladeb.
+**Shrnutí:** Evermusic a Flacbox podporují import souborů seznamů skladeb M3U, M3U8 a CUE z cloudového úložiště, místních souborů aplikace nebo vašeho zařízení. Přejděte na Playlisty > Více > Importovat seznam skladeb, vyberte zdroj, zvolte soubor a aplikace automaticky vytvoří váš seznam skladeb.
 
 M3U, což znamená MP3 URL nebo Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, je formát počítačového souboru používaný pro multimediální seznamy skladeb. Jedním z jeho hlavních využití je vytváření souborů seznamů skladeb s jedním záznamem, které odkazují na streamy na internetu. Tyto soubory nabízejí pohodlný přístup ke streamovanému obsahu a běžně se používají pro stahování, e-maily a poslech internetového rádia.
 
@@ -20,7 +20,7 @@ Kromě toho mohou soubory M3U obsahovat komentáře uvozené znakem "#". V rozš
 
 V našich aplikacích Evermusic a Flacbox jsme implementovali funkci importu souborů M3U, čímž odpadá nutnost ručního vytváření seznamů skladeb. Tato příručka vás provede importem vašich seznamů skladeb z cloudového úložiště, místních souborů nebo souborů na vašem zařízení přímo do aplikace.
 
-Nejprve přejděte do sekce 'Seznamy skladeb'. Poté klepněte na tlačítko 'Více' v pravém horním rohu. Z nabídky, která se zobrazí, vyberte možnost 'Importovat seznam skladeb'.
+Nejprve přejděte do sekce 'Playlisty'. Poté klepněte na tlačítko 'Více' v pravém horním rohu. Z nabídky, která se zobrazí, vyberte možnost 'Importovat seznam skladeb'.
 
 ![akce importu seznamu skladeb](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -80,7 +80,7 @@ Pokud však chcete importovat seznam skladeb umístěný na vašem zařízení p
 
 Kvůli bezpečnostním zásadám může aplikace přistupovat pouze k souboru, který vyberete pomocí systémového výběru souborů. Soubor seznamu skladeb však může obsahovat odkazy na další mediální soubory na vašem zařízení. Pro import seznamu skladeb z vašeho zařízení musíte vybrat složku obsahující jak soubor seznamu skladeb, tak všechny mediální soubory, na které odkazuje. V tomto případě aplikace prohledá vybranou složku, najde soubor seznamu skladeb, sestaví seznam skladeb a importuje jej do hudební knihovny.
 
-Kromě toho můžete importovat více seznamů skladeb najednou klepnutím na tlačítko "Další akce" a výběrem "Importovat seznamy skladeb ze složky". Aplikace poté prohledá obsah složky, najde podporované soubory seznamů skladeb a importuje je do knihovny.
+Kromě toho můžete importovat více seznamů skladeb najednou klepnutím na tlačítko "Další akce", výběrem "Importovat playlist" a výběrem několika souborů seznamů skladeb. Aplikace poté importuje všechny vybrané seznamy skladeb do knihovny.
 
 ## Často kladené otázky
 
@@ -97,7 +97,7 @@ Soubor seznamu skladeb musí obsahovat správné cesty k vašim mediálním soub
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu importovat více seznamů skladeb najednou?" closed="true" %}}
-Ano. Použijte tlačítko Další akce a vyberte "Importovat seznamy skladeb ze složky". Aplikace prohledá složku a najde všechny podporované soubory seznamů skladeb a importuje je v jednom kroku.
+Ano. Použijte tlačítko Další akce, vyberte "Importovat playlist" a vyberte několik souborů seznamů skladeb. Aplikace je všechny importuje v jednom kroku.
 {{% /ls-details %}}
 
 {{% ls-details title="Musím vytvářet seznamy skladeb ručně?" closed="true" %}}

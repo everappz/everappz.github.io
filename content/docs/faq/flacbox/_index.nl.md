@@ -62,7 +62,7 @@ Je kunt kiezen tussen een **eenmalige levenslange aankoop** of **twee abonnement
 
 Wanneer je je login en wachtwoord invoert, toont de applicatie de officiële autorisatiepagina van de cloudserviceprovider, en het volledige autorisatieproces verloopt buiten Flacbox. De cloudprovider stuurt vervolgens een **auth-token** naar de applicatie na succesvolle autorisatie, en dat token wordt gebruikt om API-aanroepen te doen.<br><br>
 
-Een auth-token is een digitale sleutel die derdeparts applicaties in staat stelt om met cloudopslag te communiceren. Het token wordt op je apparaat opgeslagen in **Apple's beveiligde systeemopslag (Keychain)**, die in rust versleuteld is en beschermd door de toegangscode of biometrische vergrendeling van je apparaat. Gedownloade bestanden worden opgeslagen in de **Documents**-map van de app; je kunt ze op elk moment verwijderen via de ingebouwde bestandsbeheerder.<br><br>
+Een auth-token is een digitale sleutel die derdeparts applicaties in staat stelt om met cloudopslag te communiceren. Het token wordt op je apparaat opgeslagen in **Apple's beveiligde systeemopslag (Keychain)**, die in rust versleuteld is en beschermd door de toegangscode of biometrische vergrendeling van je apparaat. Gedownloade bestanden worden opgeslagen in de **Documenten**-map van de app; je kunt ze op elk moment verwijderen via de ingebouwde bestandsbeheerder.<br><br>
 
 De applicatie **deelt geen informatie** van verbonden cloudaccounts met Everappz, adverteerders of derden. Je kunt toegang tot je cloudaccount op elk moment intrekken door de accountinstellingspagina in je webbrowser te openen. Om een auth-token in te trekken, log in op je cloudaccount op het web, navigeer naar de beveiligings- of verbonden-appspagina en verwijder het item voor Flacbox.<br><br>
 
@@ -77,9 +77,9 @@ Je kunt het cloudaccount ook in de applicatie zelf ontkoppelen — wanneer je da
 - Open de sectie **Afspeellijsten**.<br>
 - Tik op de **+**-knop of de **'...'**-knop in de rechterbovenhoek en selecteer **Nieuwe afspeellijst**.<br>
 - Voer een naam in voor de afspeellijst en tik op **Opslaan**. Het dialoogvenster **Nummers toevoegen** verschijnt.<br>
-- Selecteer de nummers die je aan de afspeellijst wilt toevoegen en tik vervolgens op **Voltooid**.<br><br>
+- Selecteer de nummers die je aan de afspeellijst wilt toevoegen en tik vervolgens op **Gereed**.<br><br>
 
-Standaard kan elk nummer maar één keer aan een afspeellijst worden toegevoegd. Om dubbele nummers toe te staan, schakel **Instellingen → Muziekbibliotheek → Afspeellijsten → Duplicaten in afspeellijst → Inschakelen** in. Je kunt later de volgorde van nummers wijzigen, de afspeellijst hernoemen, de omslagafbeelding bewerken, archiveren als ZIP en exporteren naar M3U, CSV of TXT.<br><br>
+Standaard kan elk nummer maar één keer aan een afspeellijst worden toegevoegd. Om dubbele nummers toe te staan, schakel **Instellingen → Bibliotheek → Afspeellijsten → Duplicaten in een afspeellijst** in. Je kunt later de volgorde van nummers wijzigen, de afspeellijst hernoemen, de omslagafbeelding bewerken, archiveren als ZIP en exporteren naar M3U, CSV of TXT.<br><br>
 
 [Meer lezen](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
@@ -105,7 +105,7 @@ Elke verbinding gebruikt de **officiële SDK of het open protocol** van de servi
 {{% ls-details title="Hoe gebruik ik de audio-equalizer in Flacbox?" closed="true" %}}
 **Open het scherm van de audiospeler, tik op het Equalizer-pictogram, zet de equalizer aan en kies een voorinstelling of verschuif de schuifregelaars om je eigen te maken.**<br><br>
 
-- Open het scherm **Audio Player**.<br>
+- Open het scherm **Audiospeler**.<br>
 - Tik op het **Equalizer**-pictogram onderaan het scherm.<br>
 - Schakel de knop in de rechterbovenhoek van het equalizerscherm in om hem te activeren.<br>
 - Selecteer een van de beschikbare voorinstellingen (Rock, Pop, Dance, Disco, Classical, Jazz, Acoustic, Bass Booster en meer) of sleep de bandschuifregelaars om je eigen voorinstelling te maken.<br>
@@ -118,19 +118,19 @@ Flacbox gebruikt een **10-bands equalizer**, en de EQ is ook beschikbaar tijdens
 {{% ls-details title="Hoe schakel ik de offlinemodus in Flacbox in?" closed="true" %}}
 **Verbind een cloudservice, zoek een muziekmap, tik op 'Meer acties → Offline-modus inschakelen' — de map en alle nieuwe bestanden die eraan worden toegevoegd, worden automatisch gedownload naar Lokale bestanden → Offline mappen.**<br><br>
 
-- **Verbind een cloudservice:** open het tabblad **Verbindingen**. Selecteer **Verbind een cloudservice** en volg de aanwijzingen.<br>
+- **Verbind een cloudservice:** open het tabblad **Verbindingen**. Selecteer **Cloudopslag verbinden** en volg de aanwijzingen.<br>
 - **Navigeer naar muziekmap:** open de verbonden cloudservice en zoek je muziekmap.<br>
 - **Offline-modus inschakelen:** tik op de **'...'**-knop naast de mapnaam en kies **Offline-modus inschakelen**.<br>
 - **Inhoud downloaden:** de geselecteerde map en alle inhoud ervan worden gedownload naar **Lokale bestanden → Offline mappen**.<br>
 - **Automatische updates:** de app scant voortdurend op wijzigingen. Nieuwe bestanden die aan de onlinemap worden toegevoegd, worden automatisch gedownload.<br>
-- **Scantijdlimiet configureren:** ga naar **Instellingen → Bestandsbeheerder → Offline mappen → Tijdsinterval** om de scanfrequentie in te stellen.<br>
+- **Scantijdlimiet configureren:** ga naar **Instellingen → Bestandsbeheerder → Synchronisatie-interval voor offline mappen** om de scanfrequentie in te stellen.<br>
 - **Handmatige synchronisatie:** om handmatig te synchroniseren, ga naar **Instellingen → Bestandsbeheerder → Offline mappen → Gesynchroniseerde offline mappen**. Tik op **'...'** en selecteer **Synchronisatie starten**.<br><br>
 
 [Meer lezen](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe speel ik lokaal gedownloade muziek af op iPhone?" closed="true" %}}
-**Open Lokale bestanden, scroll naar 'Bestanden op deze iPhone', tik op 'Bestanden openen...' of 'Map openen...', en kies de audiobestanden of map die je wilt afspelen.**<br><br>
+**Open Lokale bestanden, scroll naar 'Bestanden op deze iPhone', tik op 'Bestanden openen...' of 'Een map openen...', en kies de audiobestanden of map die je wilt afspelen.**<br><br>
 
 De app scant de inhoud van de map, voegt gevonden audiobestanden toe aan de wachtrij van de speler en speelt ze rechtstreeks af vanaf hun oorspronkelijke locatie zonder iets te kopiëren naar het applicatiepakket.<br><br>
 
@@ -138,7 +138,7 @@ De app scant de inhoud van de map, voegt gevonden audiobestanden toe aan de wach
 Open het scherm **Lokale bestanden**, scroll naar **Snelle toegang** en tik op **Favorieten** om het scherm **Favoriete bestanden** te openen. Tik op de knop Meer acties **'...'** in de rechterbovenhoek en selecteer **Map toevoegen**. Navigeer naar je gewenste map en tik op **Openen** om te bevestigen. Je map wordt toegevoegd aan **Favoriete bestanden**, waardoor je snel toegang hebt tot je muziek zonder de stappen te herhalen.<br><br>
 
 **Lokale bestanden importeren in de muziekbibliotheek**<br>
-Als je je lokale bestanden liever in je muziekbibliotheek organiseert, open dan het scherm **Muziekbibliotheek**, tik op de driedots-knop rechtsboven en selecteer **+ Muziek toevoegen**. Kies het menu-item **Lokale bestanden**, scroll omlaag naar de sectie **Bestanden op deze iPhone** en tik op **Bestanden openen...**. Selecteer de bestanden die je wilt toevoegen en tik op **Openen** om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je muziekbibliotheek, georganiseerd op metadata zoals artiest, album en genre.<br><br>
+Als je je lokale bestanden liever in je muziekbibliotheek organiseert, open dan het scherm **Bibliotheek**, tik op de driedots-knop rechtsboven en selecteer **+ Muziek toevoegen**. Kies het menu-item **Lokale bestanden**, scroll omlaag naar de sectie **Bestanden op deze iPhone** en tik op **Bestanden openen...**. Selecteer de bestanden die je wilt toevoegen en tik op **Openen** om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je muziekbibliotheek, georganiseerd op metadata zoals artiest, album en genre.<br><br>
 
 **Lokale bestanden toevoegen aan een afspeellijst**<br>
 Om lokale bestanden aan een afspeellijst toe te voegen, open het scherm **Afspeellijsten** en tik op de meer-knop in de rechterbovenhoek. Selecteer **+ Nieuwe afspeellijst**, voer een naam in voor je nieuwe afspeellijst en selecteer op het volgende scherm de optie **Lokale bestanden**. Scroll omlaag naar de sectie **Bestanden op deze iPhone** en tik op **Bestanden openen...**. Selecteer de audiobestanden die je wilt toevoegen en tik op **Openen** om te bevestigen. De bestanden worden toegevoegd aan je afspeellijst, waar je de volgorde van nummers kunt wijzigen en andere acties kunt uitvoeren via de meer-knop.<br><br>
@@ -147,18 +147,18 @@ Om lokale bestanden aan een afspeellijst toe te voegen, open het scherm **Afspee
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe kan ik een afspeellijst hervatten waar ik gebleven was?" closed="true" %}}
-**Schakel Audio Player-status opslaan in via Instellingen → Audio Player → Algemeen, tik dan op Afspelen hervatten bovenaan een afspeellijst, album, artiest of map om te hervatten vanaf de exacte laatste positie.**<br><br>
+**Schakel Afspeelwachtrij opslaan in via Instellingen → Audiospeler → Algemeen, tik dan op Afspelen voortzetten bovenaan een afspeellijst, album, artiest of map om te hervatten vanaf de exacte laatste positie.**<br><br>
 
-Wanneer je overschakelt naar een andere afspeellijst en terugkomt, zie je vier acties op de bovenste werkbalk onder het albumkopplaatje: **Zoeken, Afspelen hervatten, Alles afspelen** en **Alles schudden**. Tik op **Afspelen hervatten** om de afspeellijst te hervatten vanaf de laatste opgeslagen staat en mediapositie. Je kunt ook **Afspeelpositie opslaan** inschakelen om de positie binnen elk afzonderlijk nummer te onthouden — handig voor luisterboeken en lange mixen.
+Wanneer je overschakelt naar een andere afspeellijst en terugkomt, zie je vier acties op de bovenste werkbalk onder het albumkopplaatje: **Zoeken, Afspelen voortzetten, Alles afspelen** en **Alles shufflen**. Tik op **Afspelen voortzetten** om de afspeellijst te hervatten vanaf de laatste opgeslagen staat en mediapositie. Je kunt ook **Afspeelpositie opslaan** inschakelen om de positie binnen elk afzonderlijk nummer te onthouden — handig voor luisterboeken en lange mixen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bekijk ik songteksten in Flacbox?" closed="true" %}}
-**Open de volledige audiospeler, tik op '...' → Opmerkingen bekijken en veeg vervolgens om te schakelen tussen de modi Opmerkingen, Ingesloten teksten en LRC-bestand.**<br><br>
+**Open de volledige audiospeler, tik op '...' → Songteksten en veeg vervolgens om te schakelen tussen de modi Opmerkingen, Ingesloten teksten en LRC-bestand.**<br><br>
 
 1. Begin een nummer af te spelen.<br>
 2. Open de volledige audiospeler.<br>
 3. Tik op de knop **Meer acties** in de rechterbovenhoek.<br>
-4. Kies **Opmerkingen bekijken**.<br>
+4. Kies **Songteksten**.<br>
 5. Veeg naar rechts om te schakelen tussen de modi **Opmerkingen**, **Ingesloten teksten** en **LRC-bestand**.<br><br>
 
 **Modi:**<br>
@@ -172,7 +172,7 @@ Wanneer je overschakelt naar een andere afspeellijst en terugkomt, zie je vier a
 {{% ls-details title="Hoe zet ik muziek over van mijn computer naar Flacbox?" closed="true" %}}
 **Je kunt muziek naar Flacbox overbrengen via SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive of via iTunes / Finder Bestandsdeling — elke methode die de bestanden toegankelijk maakt voor je apparaat werkt.**<br><br>
 
-Om een computer te verbinden via het **SMB**-protocol, tik op **Verbind een cloudservice → SMB**. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat `smb://computer-ip-address/shared-folder-name`, voer je login en wachtwoord in en tik vervolgens op **Voltooid**. Als de verbinding succesvol is, verschijnt de share in de sectie **Cloudservices** van het scherm Verbindingen.<br><br>
+Om een computer te verbinden via het **SMB**-protocol, tik op **Cloudopslag verbinden → SMB**. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat `smb://computer-ip-address/shared-folder-name`, voer je login en wachtwoord in en tik vervolgens op **Gereed**. Als de verbinding succesvol is, verschijnt de share in de sectie **Cloudopslag** van het scherm Verbindingen.<br><br>
 
 [Volledige tutorial: bestanden overzetten van computer naar iPhone via SMB-protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -202,7 +202,7 @@ Voordat je muziek kunt downloaden en offline kunt beluisteren, moet je minimaal 
 - Navigeer naar de map met de muziek die je wilt downloaden.<br>
 - Tik op de **'...'**-knop in de rechterbovenhoek en kies **Selecteren**.<br>
 - Selecteer de bestanden die je wilt downloaden en tik op de knop **Downloaden** onderaan het scherm.<br>
-- Volg de voortgang in **Lokale bestanden → Overdrachtwachtrij**.<br><br>
+- Volg de voortgang in **Lokale bestanden → Bestandsoverdrachten**.<br><br>
 
 **Offlinemodus inschakelen voor een artiest, album, afspeellijst of genre:**<br>
 - Open het scherm **Artiest / Album / Afspeellijst / Genre**.<br>
@@ -228,11 +228,11 @@ Hier is de volledige lijst van ondersteunde bestandsextensies:<br><br>
 - Voor **cloudbestanden**, verbind services zoals iCloud Drive, Google Drive, Dropbox en andere in de Flacbox-app om op afstand toegang te krijgen tot je luisterboeken.<br><br>
 
 **Afspeelfuncties**<br>
-- Navigeer naar je luisterboeken via **Muziekbibliotheek** of **Lokale bestanden**.<br>
+- Navigeer naar je luisterboeken via **Bibliotheek** of **Lokale bestanden**.<br>
 - Flacbox ondersteunt **afspelen, pauzeren, overslaan** en **aanpasbare afspeelsnelheid**.<br>
-- Schakel knoppen voor **Overslaan tijd** in de instellingen in voor snelle navigatie met intervallen van 15, 30, 60 of andere intervallen.<br>
+- Schakel de knoppen **Vooruit springen** en **Achteruit springen** in de instellingen in voor snelle navigatie met intervallen van 15, 30, 60 of andere intervallen.<br>
 - Maak **Audiobladwijzers** om je plek op te slaan — perfect voor hoofdstukken of favoriete passages.<br>
-- Gebruik **Afspelen hervatten** om verder te gaan waar je gebleven was, zelfs na het sluiten van de app.<br><br>
+- Gebruik **Afspelen voortzetten** om verder te gaan waar je gebleven was, zelfs na het sluiten van de app.<br><br>
 
 **Organisatie en offline toegang**<br>
 - Organiseer luisterboeken in afspeellijsten op genre, auteur of serie.<br>
@@ -247,13 +247,13 @@ Flacbox biedt een volledig uitgeruste oplossing voor luisterboekliefhebbers op i
 **Ja — Flacbox ondersteunt NAS-verbindingen via SMB, WebDAV, FTP / FTPS, SFTP, NFS en DLNA / UPnP-protocollen, wat betekent dat het werkt met Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** en elke andere NAS die een van deze standaardprotocollen beschikbaar stelt.<br><br>
 
 **Een NAS verbinden via SMB-protocol:**<br>
-- Tik op **Verbind een cloudservice → SMB**.<br>
+- Tik op **Cloudopslag verbinden → SMB**.<br>
 - Voer het IP-adres van de NAS-server en de naam van de gedeelde map in het formaat `smb://your-ip/shared-folder` in.<br>
-- Kies protocolversie: **Auto**, **SMB1** of **SMB2**.<br>
+- Kies protocolversie: **Automatisch**, **SMB1** of **SMB2**.<br>
 - Voer je login en wachtwoord in (indien vereist).<br>
-- Tik op **Voltooid**.<br><br>
+- Tik op **Gereed**.<br><br>
 
-Als de verbinding succesvol is, zie je je NAS in de sectie **Cloudservices**.<br>
+Als de verbinding succesvol is, zie je je NAS in de sectie **Cloudopslag**.<br>
 [Lees de volledige tutorial](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Verbinden via WebDAV-protocol:**<br>
@@ -277,10 +277,10 @@ Als de verbinding succesvol is, zie je je NAS in de sectie **Cloudservices**.<br
 {{% ls-details title="Ondersteunt Flacbox Plex, Jellyfin, Emby, Subsonic en Navidrome?" closed="true" %}}
 **Ja — Flacbox verbindt native met Plex Media Server, Jellyfin, Emby, Subsonic en Navidrome**, zodat je je zelfgehoste muziekbibliotheek kunt streamen zonder de onderliggende bestandsshare bloot te leggen.<br><br>
 
-- **Plex Media Server** — tik op **Verbind met cloudopslag → Plex**, log in met je Plex-account en kies een server. Plex-servers op hetzelfde lokale netwerk worden ook automatisch ontdekt in **Beschikbare apparaten**.<br>
-- **Jellyfin** (open-source) — tik op **Verbind met cloudopslag → Jellyfin**, voer je server-URL (iets als `http://server-ip:8096`) en inloggegevens in.<br>
-- **Emby** — tik op **Verbind met cloudopslag → Emby**, voer vervolgens de server-URL en login in.<br>
-- **Subsonic en Subsonic-compatibele servers** — tik op **Verbind met cloudopslag → Subsonic**, voer de server-URL en inloggegevens in. Dit werkt met de originele **Subsonic**-server evenals **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** en **Ampache** — alles dat de Subsonic API spreekt.<br><br>
+- **Plex Media Server** — tik op **Cloudopslag verbinden → Plex**, log in met je Plex-account en kies een server. Plex-servers op hetzelfde lokale netwerk worden ook automatisch ontdekt in **Beschikbare apparaten**.<br>
+- **Jellyfin** (open-source) — tik op **Cloudopslag verbinden → Jellyfin**, voer je server-URL (iets als `http://server-ip:8096`) en inloggegevens in.<br>
+- **Emby** — tik op **Cloudopslag verbinden → Emby**, voer vervolgens de server-URL en login in.<br>
+- **Subsonic en Subsonic-compatibele servers** — tik op **Cloudopslag verbinden → Subsonic**, voer de server-URL en inloggegevens in. Dit werkt met de originele **Subsonic**-server evenals **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** en **Ampache** — alles dat de Subsonic API spreekt.<br><br>
 
 Eenmaal verbonden, verschijnt de server naast je cloudaccounts op het scherm Verbindingen. Je kunt bladeren op Artiesten, Albums, Genres, Afspeellijsten en de eigen mappenindeling van de server, nummers downloaden voor offline afspelen, ze in de wachtrij zetten in de audiospeler en ze zelfs in de muziekbibliotheek van Flacbox trekken zodat ze verschijnen in je globale Artiesten / Albums / Genres / Componisten-weergaven.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Eenmaal verbonden, verschijnt de server naast je cloudaccounts op het scherm Ver
 {{% ls-details title="Ondersteunt Flacbox FTP, FTPS, SFTP en NFS?" closed="true" %}}
 **Ja — Flacbox ondersteunt de klassieke Unix-bestandsoverdrachtsprotocollen: FTP, FTPS, SFTP (SSH File Transfer Protocol) en NFS.**<br><br>
 
-- **FTP / FTPS** — tik op **Verbind met cloudopslag → FTP**, voer de host-URL in de vorm `ftp://server-name` (of `ftps://server-name` voor een versleutelde verbinding) in, geef je login en wachtwoord op en tik vervolgens op **Voltooid**.<br>
-- **SFTP** — tik op **Verbind met cloudopslag → SFTP**, voer het serveradres in en authenticeer met een wachtwoord of SSH-sleutelpaar. SFTP werkt met NAS-apparaten, Linux-hosts en elke server die `sshd` uitvoert.<br>
-- **NFS (Network File System)** — tik op **Verbind met cloudopslag → NFS** en voer het serveradres en het geëxporteerde pad in. Handig voor Linux-hosts, BSD-servers en NAS-apparaten die de voorkeur geven aan NFS boven SMB.<br><br>
+- **FTP / FTPS** — tik op **Cloudopslag verbinden → FTP**, voer de host-URL in de vorm `ftp://server-name` (of `ftps://server-name` voor een versleutelde verbinding) in, geef je login en wachtwoord op en tik vervolgens op **Gereed**.<br>
+- **SFTP** — tik op **Cloudopslag verbinden → SFTP**, voer het serveradres in en authenticeer met een wachtwoord of SSH-sleutelpaar. SFTP werkt met NAS-apparaten, Linux-hosts en elke server die `sshd` uitvoert.<br>
+- **NFS (Network File System)** — tik op **Cloudopslag verbinden → NFS** en voer het serveradres en het geëxporteerde pad in. Handig voor Linux-hosts, BSD-servers en NAS-apparaten die de voorkeur geven aan NFS boven SMB.<br><br>
 
 Dit is bovenop **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** en **DLNA / UPnP**, die Flacbox ook native ondersteunt.
 {{% /ls-details %}}
@@ -298,7 +298,7 @@ Dit is bovenop **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** en **DLNA / UPn
 {{% ls-details title="Ondersteunt Flacbox S3-compatibele objectopslag (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Ja — Flacbox bevat een S3-compatibele connector die werkt met AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces en elke andere service die een S3-API-eindpunt beschikbaar stelt.**<br><br>
 
-Tik op **Verbind met cloudopslag → S3-opslag**, voer vervolgens de eindpunt-URL, regio, toegangssleutel, geheime sleutel en bucketnaam in. Eenmaal verbonden, verschijnt de bucket naast je andere cloudservices — je kunt bladeren, streamen, downloaden, synchroniseren en nummers toevoegen aan je muziekbibliotheek op precies dezelfde manier.
+Tik op **Cloudopslag verbinden → S3-opslag**, voer vervolgens de eindpunt-URL, regio, toegangssleutel, geheime sleutel en bucketnaam in. Eenmaal verbonden, verschijnt de bucket naast je andere cloudservices — je kunt bladeren, streamen, downloaden, synchroniseren en nummers toevoegen aan je muziekbibliotheek op precies dezelfde manier.
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunt Flacbox Apple CarPlay?" closed="true" %}}
@@ -306,7 +306,7 @@ Tik op **Verbind met cloudopslag → S3-opslag**, voer vervolgens de eindpunt-UR
 
 Je kunt streamen vanuit cloudopslag, offline nummers afspelen, shuffle, herhalen, wachtrijbeheer en zelfs de **audio-equalizer** bedienen zonder je telefoon op te pakken. Om CarPlay te gebruiken, zorg ervoor dat Siri is ingeschakeld op je iPhone en verbind het vervolgens met je voertuig via **USB of draadloze CarPlay**.<br><br>
 
-Stel de CarPlay-ervaring nauwkeurig in via **Instellingen → CarPlay** — sorteeropties, limiet voor het laden van inhoud (paginering), kleurverloop van menupictogrammen, of afbeeldingen worden weergegeven voor sneller laden bij grote bibliotheken en **Afspelen pauzeren bij verbinding** om plotseling hard geluid te vermijden.<br><br>
+Stel de CarPlay-ervaring nauwkeurig in via **Instellingen → CarPlay** — sorteeropties, items per pagina (paginering), kleurenschema en of afbeeldingen worden weergegeven voor sneller laden bij grote bibliotheken.<br><br>
 
 [Lees de volledige handleiding](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -341,23 +341,23 @@ Let op: zorg ervoor dat JavaScript is ingeschakeld en dat je de nieuwste browser
 {{% ls-details title="Speelt Flacbox FLAC af op iPhone?" closed="true" %}}
 **Ja — Flacbox speelt FLAC verliesloze audio native af op iPhone, iPad en Mac**, inclusief zeer hoge-resolutiebestanden, met volledige ondersteuning voor ingesloten albumhoezen, songteksten en metadata.<br><br>
 
-FLAC-bestanden worden direct gestreamd vanuit verbonden cloudopslag of lokaal afgespeeld zonder conversie of transcodering. Voor de beste resultaten met zeer hoge-resolutiebestanden, laat de **Audiocodec** ingesteld op **Systeemcodec + FFmpeg** of kies **FFmpeg** in **Instellingen → Audio Player → Algemeen** zodat je ook de samplerate en toonhoogtecorrectie kunt aanpassen.
+FLAC-bestanden worden direct gestreamd vanuit verbonden cloudopslag of lokaal afgespeeld zonder conversie of transcodering. Voor de beste resultaten met zeer hoge-resolutiebestanden, laat de **Afspeelengine** ingesteld op **Standaard** of kies **Universeel** (FFmpeg) in **Instellingen → Audiospeler → Algemeen** zodat je ook de samplerate en toonhoogtecorrectie kunt aanpassen.
 {{% /ls-details %}}
 
 {{% ls-details title="Speelt Flacbox DSD-, DSF- en DFF-bestanden af?" closed="true" %}}
 **Ja — Flacbox speelt DSD-familieformaten (DSF, DFF) af via de meegeleverde FFmpeg-engine.** De meeste consumentenDAC's accepteren geen native DSD via Lightning / USB-C, dus DSD wordt in real-time naar PCM gedecodeerd vóór uitvoer.<br><br>
 
-Voor de beste resultaten met DSD, schakel de **Audiocodec** in op **FFmpeg** via **Instellingen → Audio Player → Algemeen** en kies een **Audio-uitvoer-samplerate** van **88,2 kHz** of **96 kHz** die bij je DAC past. Koppel Flacbox met een USB- of Lightning-DAC voor volledig transparante decodering.
+Voor de beste resultaten met DSD, schakel de **Afspeelengine** in op **Universeel** via **Instellingen → Audiospeler → Algemeen** en kies een **Samplefrequentie van audio-uitvoer** van **88,2 kHz** of **96 kHz** die bij je DAC past. Koppel Flacbox met een USB- of Lightning-DAC voor volledig transparante decodering.
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunt Flacbox Hi-Res audio (24-bit / 96 kHz)?" closed="true" %}}
-**Ja — Flacbox ondersteunt Hi-Res audioafspelen via de FFmpeg-engine, met configureerbare uitvoer-samplerates van 44,1, 48, 64, 88,2 en 96 kHz.**<br><br>
+**Ja — Flacbox ondersteunt Hi-Res audioafspelen via de FFmpeg-engine, met configureerbare uitvoer-samplerates van 8 kHz tot 384 kHz (waaronder 44,1, 48, 88,2, 96, 176,4, 192, 352,8 en 384 kHz).**<br><br>
 
-Schakel in **Instellingen → Audio Player → Algemeen** de **Audiocodec** in op **FFmpeg**, kies vervolgens je gewenste **Audio-uitvoer-samplerate** en aantal kanalen. Koppel dit met een compatibele **externe DAC of USB / Lightning-audio-interface** voor bit-perfecte uitvoer van je iPhone, iPad of Mac.
+Schakel in **Instellingen → Audiospeler → Algemeen** de **Afspeelengine** in op **Universeel**, kies vervolgens je gewenste **Samplefrequentie van audio-uitvoer** en aantal kanalen. Koppel dit met een compatibele **externe DAC of USB / Lightning-audio-interface** voor bit-perfecte uitvoer van je iPhone, iPad of Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe gebruik ik een externe USB DAC met Flacbox?" closed="true" %}}
-**Sluit je USB DAC aan op de iPhone, iPad of Mac (via Lightning-naar-USB, USB-C of rechtstreeks), ga dan in Instellingen → Audio Player → Algemeen naar de FFmpeg-codec en kies de samplerate en het kanaalaantal dat je DAC verwacht.**<br><br>
+**Sluit je USB DAC aan op de iPhone, iPad of Mac (via Lightning-naar-USB, USB-C of rechtstreeks), schakel dan in Instellingen → Audiospeler → Algemeen de afspeelengine in op Universeel en kies de samplerate en het kanaalaantal dat je DAC verwacht.**<br><br>
 
 Veel audiofiele DAC's prefereren **88,2 kHz** of **96 kHz** met **Stereo**-uitvoer. Verlaag de **Voorkeurs IO-bufferduur voor audio-uitvoer** naar ongeveer **5 ms (0,005 s)** voor lage latentie en verhoog het iets als je storingen hoort. Flacbox werkt met de meeste klasse-conforme USB DAC's en Lightning DAC's, waaronder producten van AudioQuest, iFi, Chord, FiiO, Topping en anderen.
 {{% /ls-details %}}
@@ -369,15 +369,15 @@ Er is geen conversie nodig: zet de bestanden in iCloud Drive, Dropbox, Google Dr
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunt Flacbox meerkanaals of 5.1 surround-uitvoer?" closed="true" %}}
-**Ja — Flacbox laat je Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround en SDDS kiezen** in **Instellingen → Audio Player → Algemeen → Aantal audio-uitvoerkanalen** (FFmpeg-codec vereist).<br><br>
+**Ja — Flacbox laat je Mono, Stereo, Center/Left/Right, Center/Left/Right/Surround, ITU BS.775-1, 5.1 Surround en SDDS kiezen** in **Instellingen → Audiospeler → Algemeen → Aantal audio-uitgangskanalen** (afspeelengine Universeel vereist).<br><br>
 
 Dit is handig met externe meerkanaals DAC's en AV-receivers. De meeste gebruikers moeten bij **Stereo** blijven tenzij ze specifieke meerkanaalshardware hebben verbonden, omdat de ingebouwde luidsprekers van de iPhone en de meeste hoofdtelefoons alleen stereo zijn.
 {{% /ls-details %}}
 
 {{% ls-details title="Ondersteunt Flacbox toonhoogtecorrectie?" closed="true" %}}
-**Ja — Flacbox biedt toonhoogtecorrectie in een breed bereik van -1000 tot +1000 cent**, configureerbaar in **Instellingen → Audio Player → Toonhoogtecorrectie**.<br><br>
+**Ja — Flacbox biedt toonhoogtecorrectie in een breed bereik van -1000 tot +1000 cent**, configureerbaar in **Instellingen → Audiospeler → Toonhoogtecorrectie**.<br><br>
 
-Gebruik de **Nauwkeurige modus** (tik op het configuratiepictogram in de rechterbovenhoek) voor fijnere aanpassingen. Toonhoogtecorrectie is beschikbaar in het **FFmpeg**-codecpad, dus zorg ervoor dat je **FFmpeg** hebt geselecteerd onder **Instellingen → Audio Player → Algemeen → Audiocodec** om er toegang toe te krijgen.
+Gebruik de **Nauwkeurige modus** (tik op het configuratiepictogram in de rechterbovenhoek) voor fijnere aanpassingen. Toonhoogtecorrectie is beschikbaar met de afspeelengines **Universeel** en **Geluidseffecten**, dus zorg ervoor dat je een van beide hebt geselecteerd onder **Instellingen → Audiospeler → Algemeen → Afspeelengine** om er toegang toe te krijgen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe importeer ik een M3U-, M3U8- of CUE-afspeellijst in Flacbox?" closed="true" %}}
@@ -389,7 +389,7 @@ De app parseert het afspeellijstbestand, zoekt elk gerefereerd nummer op je opsl
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe exporteer ik een afspeellijst van Flacbox naar M3U, CSV of TXT?" closed="true" %}}
-**Open de afspeellijst, tik op het '...'-menu en kies 'Nummerlijst exporteren' — je kunt het resultaat opslaan als M3U, M3U8, CSV of TXT.**<br><br>
+**Open de afspeellijst, tik op het '...'-menu en kies 'Lijst exporteren' — je kunt het resultaat opslaan als M3U, M3U8, CSV of TXT.**<br><br>
 
 Dezelfde actie is ook beschikbaar voor albums, artiesten, genres, de lijst Recents en de lijst Favorieten. Gebruik M3U voor opnieuw importeren in andere spelers, CSV voor spreadsheets en TXT voor een eenvoudige, leesbare kopie.<br><br>
 
@@ -399,7 +399,7 @@ Dezelfde actie is ook beschikbaar voor albums, artiesten, genres, de lijst Recen
 {{% ls-details title="Hoe gooi ik muziek van Flacbox naar Google Chromecast of AirPlay?" closed="true" %}}
 **Open de audiospeler, tik op het AirPlay- of Chromecast-pictogram en kies je speaker, tv of AV-ontvanger uit de lijst.**<br><br>
 
-Zowel **AirPlay 2** als **Google Chromecast** worden ondersteund op iOS — de knoppen kunnen worden toegevoegd aan het hoofdspelerscherm via **Instellingen → Audio Player → Personalisatie → Acties hoofdscherm**. Sommige hi-res formaten moeten mogelijk worden getranscodeerd voor Chromecast-afspelen. AirPlay 2 laat je ook tegelijkertijd afspelen naar meerdere HomePods of Apple TV's.
+Zowel **AirPlay 2** als **Google Chromecast** worden ondersteund op iOS — de knoppen kunnen worden toegevoegd aan het hoofdspelerscherm via **Instellingen → Audiospeler → Personalisatie → Acties op het hoofdscherm**. Sommige hi-res formaten moeten mogelijk worden getranscodeerd voor Chromecast-afspelen. AirPlay 2 laat je ook tegelijkertijd afspelen naar meerdere HomePods of Apple TV's.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe schakel ik Flacbox-widgets in op mijn iPhone-startscherm of vergrendelingsscherm?" closed="true" %}}
@@ -409,21 +409,21 @@ De widget toont het huidige nummer met albumhoes en basisinformatie. Omdat widge
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bewerk ik MP3-tags vanuit Flacbox?" closed="true" %}}
-**Tik op '...' bij een nummer en kies Audio-tags bewerken om de ingebouwde tags-editor te openen — je kunt titel, artiest, album, jaar, genre, songteksten, albumhoes en meer wijzigen.**<br><br>
+**Tik op '...' bij een nummer en kies Audiotags bewerken om de ingebouwde tags-editor te openen — je kunt titel, artiest, album, jaar, genre, songteksten, albumhoes en meer wijzigen.**<br><br>
 
-Voor online bestanden downloadt Flacbox het nummer tijdelijk, laat je bewerken en laadt het vervolgens opnieuw op naar de cloudservice. Je kunt dit gedrag configureren in **Instellingen → Audio-tags-editor** — inclusief schalen van albumhoezen, of wijzigingen automatisch worden teruggeschreven naar cloudbestanden, en welke knoppen op het hoofdscherm van de editor verschijnen. Voor diepere batchbewerking over veel bestanden tegelijk, installeer onze begeleidende app **Evertag**. [Meer informatie over Evertag](/products/evertag/).
+Voor online bestanden downloadt Flacbox het nummer tijdelijk, laat je bewerken en laadt het vervolgens opnieuw op naar de cloudservice. Je kunt dit gedrag configureren in **Instellingen → Editor voor audiotags** — inclusief schalen van albumhoezen, of wijzigingen automatisch worden teruggeschreven naar cloudbestanden, en welke knoppen op het hoofdscherm van de editor verschijnen. Voor diepere batchbewerking over veel bestanden tegelijk, installeer onze begeleidende app **Evertag**. [Meer informatie over Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe repareer ik ontbrekende albumhoezen in Flacbox?" closed="true" %}}
-**Open Instellingen → Bibliotheek → Albumhoezen, schakel 'Albumhoezen laden voor online bestanden' en 'Zoeken in de map' in en verhoog vervolgens Dekwaliteit indien nodig — de app haalt ingesloten albumhoes op uit je cloudbestanden en gebruikt JPEG / PNG-afbeeldingen die naast je audiobestanden zijn opgeslagen als er geen ingesloten hoes bestaat.**<br><br>
+**Open Instellingen → Bibliotheek → Albumhoezen, schakel 'Albumhoezen laden voor online bestanden' en 'Zoeken in de map' in en verhoog vervolgens Kwaliteit indien nodig — de app haalt ingesloten albumhoes op uit je cloudbestanden en gebruikt JPEG / PNG-afbeeldingen die naast je audiobestanden zijn opgeslagen als er geen ingesloten hoes bestaat.**<br><br>
 
-Je kunt ook op **Alles verwijderen** tikken om de hoescache te wissen en een verversing te forceren. Om een specifieke hoes handmatig te vervangen, tik op **'...' → Afbeelding bewerken** op het album, de afspeellijst of het nummer en kies een nieuwe afbeelding uit je fotobibliotheek, de Bestanden-app of een van je verbonden cloudservices. Voor diepere controle over het artwork dat is opgeslagen in het audiobestand zelf, gebruik **Audio-tags bewerken** of onze begeleidende app **Evertag**.
+Je kunt ook op **Alles verwijderen** tikken om de hoescache te wissen en een verversing te forceren. Om een specifieke hoes handmatig te vervangen, tik op **'...' → Afbeelding bewerken** op het album, de afspeellijst of het nummer en kies een nieuwe afbeelding uit je fotobibliotheek, de Bestanden-app of een van je verbonden cloudservices. Voor diepere controle over het artwork dat is opgeslagen in het audiobestand zelf, gebruik **Audiotags bewerken** of onze begeleidende app **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe verwijder ik een nummer uit Flacbox zonder het uit mijn cloudopslag te verwijderen?" closed="true" %}}
-**Tik bij een nummer op '...' → Verwijderen uit muziekbibliotheek — dit verwijdert het nummer uit je bibliotheekdatabase maar laat het bestand onaangetast in cloudopslag en Lokale bestanden.**<br><br>
+**Tik bij een nummer op '...' → Verwijderen uit bibliotheek — dit verwijdert het nummer uit je bibliotheekdatabase maar laat het bestand onaangetast in cloudopslag en Lokale bestanden.**<br><br>
 
-Om het bestand ook te verwijderen uit de cloud of het lokale apparaat, kies dan **Verwijderen uit cloudservice** of **Verwijderen uit lokale bestanden**. Deze destructieve acties kunnen niet ongedaan worden gemaakt, dus wees voorzichtig als je meerdere bestanden hebt geselecteerd.
+Om het bestand ook te verwijderen uit de cloud of het lokale apparaat, kies dan **Verwijderen uit cloudopslag** of **Verwijderen uit lokale bestanden**. Deze destructieve acties kunnen niet ongedaan worden gemaakt, dus wees voorzichtig als je meerdere bestanden hebt geselecteerd.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe maak ik een back-up van mijn Flacbox-muziekbibliotheek en herstel ik deze?" closed="true" %}}
@@ -447,27 +447,27 @@ Levenslange in-app aankopen zijn geen abonnementen en hoeven niet te worden gean
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe bescherm ik Flacbox met een toegangscode?" closed="true" %}}
-**Open Instellingen → Toegangscode, tik op Inschakelen en kies een 4-cijferige code — je wordt gevraagd deze in te voeren elke keer dat de app start.**<br><br>
+**Open Instellingen → Toegangscode, tik op Toegangscode inschakelen en kies een 4-cijferige code — je wordt gevraagd deze in te voeren elke keer dat de app start.**<br><br>
 
 Flacbox gebruikt een vaste 4-cijferige numerieke toegangscode. De toegangscode voorkomt dat iedereen met toegang tot je apparaat Flacbox opent en door je verbonden cloudaccounts, gedownloade bestanden en bibliotheek bladert. Combineer het met iOS Face ID / Touch ID op het apparaat voor extra bescherming.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe schakel ik de donkere modus in Flacbox in?" closed="true" %}}
-**Open Instellingen → Personalisatie → Kleurenschema en kies vervolgens Donker, Licht of Standaard (dat het systeemuitlijk volgt).**<br><br>
+**Open Instellingen → Personalisatie → Kleurenschema en kies vervolgens Donker, Licht of Automatisch (dat het systeemuitlijk volgt).**<br><br>
 
-Je kunt ook alternatieve app-pictogrammen kiezen via **Instellingen → Personalisatie → Applicatiepictogram** (Premium) en een wazig albumhoes als app-achtergrond kiezen onder **Achtergrondstijl**.
+Je kunt ook een wazig albumhoes als app-achtergrond kiezen in **Instellingen → Personalisatie → Achtergrondstijl**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe wijzig ik de afspeelsnelheid in Flacbox?" closed="true" %}}
 **Open de audiospeler, tik op het snelheidsbesturingselement en sleep de schuifregelaar — de snelheid is instelbaar van 0,02× tot 3,00×.**<br><br>
 
-Je kunt ook de standaardsnelheid wijzigen in **Instellingen → Audio Player → Afspeelsnelheid**. Tik op het configuratiepictogram in de rechterbovenhoek om over te schakelen naar de **nauwkeurige modus** voor zeer fijne aanpassingen — handig voor luisterboeken, lezingen en taalleercontent.
+Je kunt ook de standaardsnelheid wijzigen in **Instellingen → Audiospeler → Afspeelsnelheid**. Tik op het configuratiepictogram in de rechterbovenhoek om over te schakelen naar de **nauwkeurige modus** voor zeer fijne aanpassingen — handig voor luisterboeken, lezingen en taalleercontent.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe stel ik een slaaptimer in Flacbox in?" closed="true" %}}
-**Open Instellingen → Audio Player → Slaaptimer, zet hem aan en kies hoe lang je muziek wilt laten spelen voordat het stopt.**<br><br>
+**Open Instellingen → Audiospeler → Slaaptimer, zet hem aan en kies hoe lang je muziek wilt laten spelen voordat het stopt.**<br><br>
 
-Je kunt ook de knop **Slaaptimer** direct op het audiospelerscherm inschakelen door hem toe te voegen via **Instellingen → Audio Player → Personalisatie → Acties hoofdscherm**. Tik op het configuratiepictogram in de rechterbovenhoek van het slaaptimerscherm om nauwkeurige minuut-voor-minuut-aanpassingen in te schakelen.
+Je kunt ook de knop **Slaaptimer** direct op het audiospelerscherm inschakelen door hem toe te voegen via **Instellingen → Audiospeler → Personalisatie → Acties op het hoofdscherm**. Tik op het configuratiepictogram in de rechterbovenhoek van het slaaptimerscherm om nauwkeurige minuut-voor-minuut-aanpassingen in te schakelen.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik Flacbox gebruiken zonder internetverbinding?" closed="true" %}}
@@ -479,7 +479,7 @@ Offline inhoud bevindt zich onder **Lokale bestanden** en blijft werken in vlieg
 {{% ls-details title="Scrobbelt Flacbox naar Last.fm?" closed="true" %}}
 **Ja — Flacbox ondersteunt Last.fm-scrobbling, zodat elk nummer dat je afspeelt automatisch wordt geregistreerd in je Last.fm-profiel.**<br><br>
 
-Verbind je Last.fm-account vanuit de sectie **Verbindingen → Andere services**. Eenmaal verbonden, worden alle afspeelstatistieken op de achtergrond naar Last.fm gestuurd. Je kunt dan je Last.fm-profiel bezoeken om luistertrends, wekelijkse topartiesten en gepersonaliseerde aanbevelingen te bekijken.<br><br>
+Verbind je Last.fm-account in **Instellingen → Last.fm**. Eenmaal verbonden, worden alle afspeelstatistieken op de achtergrond naar Last.fm gestuurd. Je kunt dan je Last.fm-profiel bezoeken om luistertrends, wekelijkse topartiesten en gepersonaliseerde aanbevelingen te bekijken.<br><br>
 
 [Lees de volledige installatiehandleiding](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ De app ondersteunt lokalisaties waaronder Engels, Frans, Duits, Spaans, Italiaan
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe zoek ik naar een nummer, album of artiest in Flacbox?" closed="true" %}}
-**Tik op het vergrootglaspictogram in een lijst — Muziekbibliotheek, Afspeellijsten, Albums, Artiesten, Genres of in een map — en typ een naam om resultaten onmiddellijk te filteren.**<br><br>
+**Tik op het vergrootglaspictogram in een lijst — Bibliotheek, Afspeellijsten, Albums, Artiesten, Genres of in een map — en typ een naam om resultaten onmiddellijk te filteren.**<br><br>
 
 Zoeken is lokaal en werkt volledig offline tegen je bibliotheekdatabase, zodat resultaten verschijnen terwijl je typt, zelfs op langzame netwerken. Je kunt ook zoeken binnen een specifieke afspeellijst, album of map om één nummer te vinden tussen honderden. Nummers, albums, artiesten, genres, componisten en mappen zijn allemaal doorzoekbaar.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Zoeken is lokaal en werkt volledig offline tegen je bibliotheekdatabase, zodat r
 {{% ls-details title="Werkt Flacbox met Bluetooth-hoofdtelefoons, AirPods en externe DAC's?" closed="true" %}}
 **Ja — Flacbox speelt af via elke audio-uitvoer die je iPhone, iPad of Mac kan gebruiken: ingebouwde luidsprekers, bedrade hoofdtelefoons, Bluetooth-apparaten (AirPods, Beats, Sony, Bose, enz.) en USB / Lightning DAC's.**<br><br>
 
-Voor Hi-Res-uitvoer naar een externe DAC, schakel de audiocodec in op **FFmpeg** in **Instellingen → Audio Player → Algemeen** en kies de juiste **Audio-uitvoer-samplerate** en het aantal kanalen. De steelbediening van AirPods (afspelen / pauzeren, volgende / vorige) werkt zoals verwacht, en de vergrendelingsschermbesturingen kunnen worden aangepast in **Instellingen → Audio Player → Personalisatie → Afspeelbesturingen op het vergrendelingsscherm**.
+Voor Hi-Res-uitvoer naar een externe DAC, schakel de afspeelengine in op **Universeel** in **Instellingen → Audiospeler → Algemeen** en kies de juiste **Samplefrequentie van audio-uitvoer** en het aantal kanalen. De steelbediening van AirPods (afspelen / pauzeren, volgende / vorige) werkt zoals verwacht, en de vergrendelingsschermbesturingen kunnen worden aangepast in **Instellingen → Audiospeler → Personalisatie → Afspeelbediening op het vergrendelscherm**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe gebruik ik een USB-flashstation of SD-kaart met Flacbox op iPhone of iPad?" closed="true" %}}
-**Steek het station in je iPhone of iPad via de Lightning-naar-USB- of USB-C-adapter, open dan in Flacbox Lokale bestanden → Bestanden op deze iPhone → Map openen, navigeer naar het station en kies de muziekmap.**<br><br>
+**Steek het station in je iPhone of iPad via de Lightning-naar-USB- of USB-C-adapter, open dan in Flacbox Lokale bestanden → Bestanden op deze iPhone → Een map openen, navigeer naar het station en kies de muziekmap.**<br><br>
 
 Flacbox speelt bestanden rechtstreeks af van het station zonder ze naar de interne opslag te kopiëren, wat handig is voor zeer grote verliesloze bibliotheken. Je kunt ook nummers importeren in de muziekbibliotheek of ze toevoegen aan afspeellijsten op dezelfde manier. De app ondersteunt **Apple Certified-kaartlezers** en **iXpand Flash Drives** — voor iXpand, steek het in de Lightning-poort en het station verschijnt automatisch op het scherm Verbindingen. Zie de volledige stap-voor-stap instructies in [Hoe een USB-flashstation verbinden met iPhone en muziek beluisteren](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Waarom synchroniseert mijn cloudmuziek niet in Flacbox?" closed="true" %}}
-**De meeste synchronisatieproblemen worden veroorzaakt door een verlopen auth-token, app-achtergrondverwerking of geen actieve internetverbinding — open Verbindingen, herauthoriseer de service en voer vervolgens synchronisatie handmatig uit via Instellingen → Bibliotheek → Online synchronisatie.**<br><br>
+**De meeste synchronisatieproblemen worden veroorzaakt door een verlopen auth-token, app-achtergrondverwerking of geen actieve internetverbinding — open Verbindingen, herauthoriseer de service en voer vervolgens synchronisatie handmatig uit via Instellingen → Bibliotheek → Cloudopslag scannen.**<br><br>
 
-Online synchronisatie wordt alleen uitgevoerd wanneer de app op de voorgrond is, dus het synchroniseren van een grote bibliotheek kan enige tijd duren. Om het te versnellen, houd Flacbox open, sluit je apparaat aan op stroom en schakel **Instellingen → Scherm → Altijd actief** in. Voor zeer grote bibliotheken, voer synchronisatie uit op de desktopversie van de app en zet het resultaat over naar iOS via **Back-up en herstel**.
+Online synchronisatie wordt alleen uitgevoerd wanneer de app op de voorgrond is, dus het synchroniseren van een grote bibliotheek kan enige tijd duren. Om het te versnellen, houd Flacbox open, sluit je apparaat aan op stroom en schakel **Instellingen → Venster → Schermvergrendeling voorkomen** in. Voor zeer grote bibliotheken, voer synchronisatie uit op de desktopversie van de app en zet het resultaat over naar iOS via **Back-up en herstel**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe neem ik contact op met Flacbox-ondersteuning?" closed="true" %}}

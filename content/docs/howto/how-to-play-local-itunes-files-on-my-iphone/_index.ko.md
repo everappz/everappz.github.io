@@ -121,9 +121,9 @@ macOS Catalina 이상 버전에서는 Finder를 사용하여 iOS 및 iPadOS 기�
 #### 내장 파일 관리자 사용  
 
 1. "로컬 파일" 섹션을 엽니다.
-2. 오른쪽 상단의 "추가 작업" 버튼을 탭하고 "선택하다" 메뉴 항목을 선택합니다.
+2. 오른쪽 상단의 "추가 작업" 버튼을 탭하고 "선택" 메뉴 항목을 선택합니다.
 3. 삭제할 파일을 선택합니다.
-4. "삭제하기" 작업을 탭합니다. 이 작업이 바로 보이지 않으면 "추가 작업" 메뉴를 탭하세요.
+4. "삭제" 작업을 탭합니다. 이 작업이 바로 보이지 않으면 "추가 작업" 메뉴를 탭하세요.
 5. 팝업 메시지에서 삭제를 확인합니다.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Select Files" width="400" >}}

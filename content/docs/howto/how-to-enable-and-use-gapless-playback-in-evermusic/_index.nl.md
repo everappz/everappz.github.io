@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Kort samengevat:** Open **Instellingen > Audiospeler > Naadloos afspelen** en zet de schakelaar **AAN**. Vanaf dat moment worden nummers afgespeeld zonder pauze, klik of tik ertussen. Evermusic buffert en decodeert het volgende nummer alvast terwijl het huidige nog speelt, en draagt de overdracht dan over tussen audiosamples op een doorlopende buffer, zodat de overgang echt naadloos is. Het is echt naadloos afspelen op sample-niveau, geen crossfade.
+**Kort samengevat:** Open **Instellingen > Audiospeler > Naadloze weergave** en zet de schakelaar **AAN**. Vanaf dat moment worden nummers afgespeeld zonder pauze, klik of tik ertussen. Evermusic buffert en decodeert het volgende nummer alvast terwijl het huidige nog speelt, en draagt de overdracht dan over tussen audiosamples op een doorlopende buffer, zodat de overgang echt naadloos is. Het is echt naadloos afspelen op sample-niveau, geen crossfade.
 
 ## Wat is naadloos afspelen?
 
@@ -31,8 +31,8 @@ Naadloos afspelen staat **standaard uit**, dus je zet het één keer aan en het 
 1. Open **Evermusic**.
 2. Ga naar het tabblad **Instellingen**.
 3. Tik op **Audiospeler**.
-4. Tik op **Naadloos afspelen**.
-5. Zet de schakelaar **Naadloos afspelen** op **AAN**.
+4. Tik op **Naadloze weergave**.
+5. Zet de schakelaar **Naadloze weergave** op **AAN**.
 
 Dat is alles. De wijziging wordt meteen opgeslagen en geldt voor alles wat je hierna afspeelt.
 
@@ -74,7 +74,7 @@ Het resultaat is dat een livealbum, een beatgematchte DJ-set of een conceptplaat
 ## Veelgestelde vragen
 
 {{% ls-details title="Hoe zet ik naadloos afspelen aan in Evermusic?" closed="true" %}}
-Open Evermusic, ga naar Instellingen > Audiospeler > Naadloos afspelen en zet de schakelaar AAN. Het staat standaard uit. Eenmaal ingeschakeld geldt het voor alles wat je afspeelt en blijft het aan totdat je het uitzet.
+Open Evermusic, ga naar Instellingen > Audiospeler > Naadloze weergave en zet de schakelaar AAN. Het staat standaard uit. Eenmaal ingeschakeld geldt het voor alles wat je afspeelt en blijft het aan totdat je het uitzet.
 {{% /ls-details %}}
 
 {{% ls-details title="Is het naadloos afspelen van Evermusic echt naadloos of gewoon crossfade?" closed="true" %}}
@@ -82,7 +82,7 @@ Het is echt naadloos afspelen op sample-niveau. Evermusic decodeert en buffert h
 {{% /ls-details %}}
 
 {{% ls-details title="Waarom hoor ik nog steeds een gaatje tussen sommige nummers?" closed="true" %}}
-Zorg dat naadloos afspelen AAN staat in Instellingen > Audiospeler > Naadloos afspelen. Als er een gaatje blijft, kan het in de opname zelf zitten (sommige bestanden bevatten een paar seconden echte stilte aan het begin of einde van een nummer). Naadloos afspelen verwijdert het gaatje dat de speler normaal tussen nummers zou toevoegen; het kan geen stilte verwijderen die deel uitmaakt van het audiobestand.
+Zorg dat naadloos afspelen AAN staat in Instellingen > Audiospeler > Naadloze weergave. Als er een gaatje blijft, kan het in de opname zelf zitten (sommige bestanden bevatten een paar seconden echte stilte aan het begin of einde van een nummer). Naadloos afspelen verwijdert het gaatje dat de speler normaal tussen nummers zou toevoegen; het kan geen stilte verwijderen die deel uitmaakt van het audiobestand.
 {{% /ls-details %}}
 
 {{% ls-details title="Werkt naadloos afspelen met FLAC en andere lossless-bestanden?" closed="true" %}}

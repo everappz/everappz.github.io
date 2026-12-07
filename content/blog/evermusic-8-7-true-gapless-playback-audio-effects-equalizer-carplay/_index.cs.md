@@ -36,23 +36,23 @@ Funguje to stejně, ať už je soubor v zařízení, v cloudu nebo na mediální
 
 Evermusic 8.7 přidává pět zvukových efektů v reálném čase, které můžete navrstvit na svou hudbu. Každý běží jako nativní zvukově zpracovací uzel v přehrávacím enginu, takže se použije na vše, co přehráváte – místní soubory, cloudové streamy i internetové rádio – bez opětovného kódování.
 
-Každý efekt přichází s **pečlivě sestavenou knihovnou předvoleb**, abyste získali skvělý zvuk jedním klepnutím, a Evermusic si **pamatuje vaše přesné nastavení** mezi relacemi. Upravte jakýkoli ovládací prvek a efekt se přepne do stavu **Ručně**, takže vždy víte, kdy jste se odchýlili od předvolby.
+Každý efekt přichází s **pečlivě sestavenou knihovnou předvoleb**, abyste získali skvělý zvuk jedním klepnutím, a Evermusic si **pamatuje vaše přesné nastavení** mezi relacemi. Upravte jakýkoli ovládací prvek a efekt se přepne do stavu **Ruční**, takže vždy víte, kdy jste se odchýlili od předvolby.
 
-### Dozvuk
+### Reverb
 
-Přidává pocit prostoru, od těsné místnosti po katedrálu. Postavený na `AVAudioUnitReverb` od Applu nabízí **13 předvoleb místností** (Malá místnost, Střední sál, Deska, Katedrála a další) plus ovládání **mokrého/suchého mixu** od 0 do 100 %, takže rozhodujete, kolik prostoru přidat.
+Přidává pocit prostoru, od těsné místnosti po katedrálu. Postavený na `AVAudioUnitReverb` od Applu nabízí **13 předvoleb místností** (Small Room, Medium Hall, Plate, Cathedral a další) plus ovládání **mokrého/suchého mixu** od 0 do 100 %, takže rozhodujete, kolik prostoru přidat.
 
-### Echo
+### Delay (echo)
 
-Klasická ozvěna s **10 předvolbami** – Slapback, Páskové echo, Dub, Ambientní a další. Můžete nastavit **dobu echa** (až 2 sekundy), **zpětnou vazbu** (kolik opakování), **dolní propust** pro zteplení opakování a **mokrý/suchý mix**.
+Klasická ozvěna s **10 předvolbami** – Slapback, Tape Echo, Dub, Ambient a další. Můžete nastavit **dobu echa** (až 2 sekundy), **zpětnou vazbu** (kolik opakování), **dolní propust** pro zteplení opakování a **mokrý/suchý mix**.
 
-### Zkreslení
+### Distortion
 
 Od jemné drsnosti po plnou lo-fi destrukci, řízené `AVAudioUnitDistortion` s **22 charakterovými předvolbami** (Bit Brush, Cellphone Concert, Radio Tower a další), ovládáním **předzesílení** a mokrým/suchým mixem, takže můžete efekt přimísit zpět k čistému signálu.
 
-### Kompresor
+### Compressor
 
-Dynamický procesor (`AUDynamicsProcessor` od Applu), který vyrovnává hlasité a tiché pasáže. Zpřístupňuje kompletní profesionální sadu ovládání – **práh, poměr/rezerva, nástup, uvolnění, expanze a kompenzační zesílení** – s **10 předvolbami** vyladěnými na reálné situace: mimo jiné Hlas / Podcast, Pozdní noc, Filmový dialog, Sladění se streamem a Maximální hlasitost.
+Dynamický procesor (`AUDynamicsProcessor` od Applu), který vyrovnává hlasité a tiché pasáže. Zpřístupňuje kompletní profesionální sadu ovládání – **práh, poměr/rezerva, nástup, uvolnění, expanze a kompenzační zesílení** – s **10 předvolbami** vyladěnými na reálné situace: mimo jiné Voice / Podcast, Late Night, Movie Dialog, Streaming Match a Maximum Loudness.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ Na rozdíl od ReplayGain **nevyžaduje** žádné značky ve vašich souborech a
 
 Čtyři předvolby pokrývají běžné případy:
 
-- **Jemná** – mírné vyrovnání (cíl −20 LUFS).
-- **Standardní** – výchozí, hlasitost ve stylu streamovacích služeb (cíl −16 LUFS, až +12 dB zvednutí u tichých skladeb).
-- **Silná** – agresivní sladění pro velmi smíšené knihovny (cíl −14 LUFS).
-- **Noční** – tišší a konzistentní pro tichý večerní poslech (cíl −23 LUFS).
+- **Light** – mírné vyrovnání (cíl −20 LUFS).
+- **Standard** – výchozí, hlasitost ve stylu streamovacích služeb (cíl −16 LUFS, až +12 dB zvednutí u tichých skladeb).
+- **Strong** – agresivní sladění pro velmi smíšené knihovny (cíl −14 LUFS).
+- **Night** – tišší a konzistentní pro tichý večerní poslech (cíl −23 LUFS).
 
 Už nemusíte mezi skladbami sahat po hlasitosti.
 
@@ -138,7 +138,7 @@ Ano. Počínaje Evermusic 8.7 je přehrávání skutečně bez mezer: mezi sklad
 {{% /ls-details %}}
 
 {{% ls-details title="Jaké zvukové efekty Evermusic 8.7 obsahuje?" closed="true" %}}
-Pět efektů v reálném čase: **dozvuk** (13 předvoleb místností, mokrý/suchý mix), **echo** (10 předvoleb s dobou echa, zpětnou vazbou, dolní propustí a mixem), **zkreslení** (22 charakterových předvoleb s předzesílením a mixem), **kompresor** (plnohodnotný dynamický procesor s prahem, poměrem, nástupem, uvolněním, expanzí a kompenzačním zesílením plus 10 předvoleb) a **crossfeed** (crossfeed pro sluchátka Bauer bs2b s ovládáním úrovně a mezní frekvence a 6 předvolbami). Každý efekt přichází s pečlivě sestavenými předvolbami a vaše vlastní nastavení se pamatuje mezi relacemi.
+Pět efektů v reálném čase: **Reverb** (dozvuk; 13 předvoleb místností, mokrý/suchý mix), **Delay/Echo** (10 předvoleb s dobou echa, zpětnou vazbou, dolní propustí a mixem), **Distortion** (zkreslení; 22 charakterových předvoleb s předzesílením a mixem), **Compressor** (plnohodnotný dynamický procesor s prahem, poměrem, nástupem, uvolněním, expanzí a kompenzačním zesílením plus 10 předvoleb) a **Crossfeed** (crossfeed pro sluchátka Bauer bs2b s ovládáním úrovně a mezní frekvence a 6 předvolbami). Každý efekt přichází s pečlivě sestavenými předvolbami a vaše vlastní nastavení se pamatuje mezi relacemi.
 {{% /ls-details %}}
 
 {{% ls-details title="Co je crossfeed a proč bych ho použil?" closed="true" %}}
@@ -146,7 +146,7 @@ Crossfeed přimíchá malé, filtrované množství každého stereo kanálu do 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak funguje normalizace hlasitosti v Evermusic?" closed="true" %}}
-Evermusic 8.7 měří vnímanou hlasitost každé skladby pomocí standardu EBU R128 (ITU-R BS.1770) v reálném čase a jemně upravuje úroveň směrem ke konzistentnímu cíli, aby skladby neskákaly v hlasitosti. Nevyžaduje značky ReplayGain a neupravuje vaše soubory. K dispozici jsou čtyři předvolby – Jemná (−20 LUFS), Standardní (−16 LUFS), Silná (−14 LUFS) a Noční (−23 LUFS) – a normalizace se čistě resetuje, když převíjíte nebo měníte skladby.
+Evermusic 8.7 měří vnímanou hlasitost každé skladby pomocí standardu EBU R128 (ITU-R BS.1770) v reálném čase a jemně upravuje úroveň směrem ke konzistentnímu cíli, aby skladby neskákaly v hlasitosti. Nevyžaduje značky ReplayGain a neupravuje vaše soubory. K dispozici jsou čtyři předvolby – Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) a Night (−23 LUFS) – a normalizace se čistě resetuje, když převíjíte nebo měníte skladby.
 {{% /ls-details %}}
 
 {{% ls-details title="Je normalizace hlasitosti v Evermusic totéž co ReplayGain?" closed="true" %}}

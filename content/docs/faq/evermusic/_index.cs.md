@@ -138,11 +138,11 @@ Cloudový účet lze odpojit také přímo v aplikaci — token se ihned po odpo
 {{% /ls-details %}}
 
 {{% ls-details title="Jak vytvořím playlist v Evermusic?" closed="true" %}}
-**Chcete-li vytvořit playlist, otevřete kartu Seznamy skladeb, klepněte na '+' nebo na nabídku '...', vyberte 'Nový playlist', zadejte název a vyberte skladby, které chcete přidat.**<br><br>
+**Chcete-li vytvořit playlist, otevřete kartu Playlisty, klepněte na '+' nebo na nabídku '...', vyberte 'Nový playlist', zadejte název a vyberte skladby, které chcete přidat.**<br><br>
 
-- Otevřete sekci **Seznamy skladeb** z hlavní navigace.<br>
+- Otevřete sekci **Playlisty** z hlavní navigace.<br>
 - Klepněte na **+** nebo na tlačítko **'...'** v pravém horním rohu a vyberte **Nový playlist**.<br>
-- Zadejte název playlistu a klepněte na **Uložit** — automaticky se zobrazí dialog **Přidat skladby**.<br>
+- Zadejte název playlistu a klepněte na **Uložit** — automaticky se zobrazí dialog **Přidat písně**.<br>
 - Vyberte skladby z jednoho ze čtyř zdrojů:<br>
   - **Knihovna** — skladby již importované do hudební knihovny.<br>
   - **Soubory v této aplikaci** — zvukové soubory uložené v adresáři Dokumenty aplikace.<br>
@@ -150,13 +150,13 @@ Cloudový účet lze odpojit také přímo v aplikaci — token se ihned po odpo
   - **Připojení** — online soubory uložené v připojených cloudových úložištích.<br>
 - Klepněte na **Hotovo** pro uložení výběru.<br><br>
 
-Ve výchozím nastavení lze každou skladbu přidat do playlistu pouze jednou. Chcete-li povolit duplicitní skladby, aktivujte **Nastavení → Knihovna → Seznamy skladeb → Duplicity v playlistu → Povolit**. Pořadí skladeb, název playlistu, obrázek obálky a export do M3U, CSV nebo TXT lze změnit kdykoli.<br><br>
+Ve výchozím nastavení lze každou skladbu přidat do playlistu pouze jednou. Chcete-li povolit duplicitní skladby, aktivujte **Nastavení → Knihovna → Playlisty → Duplicitní položky v playlistu → Povolit**. Pořadí skladeb, název playlistu, obrázek obálky a export do M3U, CSV nebo TXT lze změnit kdykoli.<br><br>
 
 [Přečtěte si kompletní průvodce playlisty](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
 
 {{% ls-details title="Jak importuji playlist M3U do Evermusic?" closed="true" %}}
-**Chcete-li importovat playlist M3U, otevřete sekci Seznamy skladeb, klepněte na nabídku '...', vyberte 'Importovat playlist' a poté vyberte soubor .m3u, .m3u8 nebo .cue z cloudového úložiště nebo zařízení.**<br><br>
+**Chcete-li importovat playlist M3U, otevřete sekci Playlisty, klepněte na nabídku '...', vyberte 'Importovat playlist' a poté vyberte soubor .m3u, .m3u8 nebo .cue z cloudového úložiště nebo zařízení.**<br><br>
 
 Aplikace analyzuje soubor playlistu, vyhledá každou odkazovanou skladbu ve vašem úložišti a vytvoří skutečný playlist v hudební knihovně. Podporované přípony souborů jsou **M3U**, **M3U8** a **CUE**. Ujistěte se, že cesty v souboru playlistu odpovídají skutečnému umístění zvukových souborů v úložišti.<br><br>
 
@@ -164,7 +164,7 @@ Aplikace analyzuje soubor playlistu, vyhledá každou odkazovanou skladbu ve va�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak exportuji playlist do M3U, CSV nebo TXT?" closed="true" %}}
-**Otevřete playlist, klepněte na nabídku '...' a vyberte 'Exportovat seznam skladeb' — výsledek lze uložit jako M3U, M3U8, CSV nebo TXT.**<br><br>
+**Otevřete playlist, klepněte na nabídku '...' a vyberte 'Exportovat seznam' — výsledek lze uložit jako M3U, M3U8, CSV nebo TXT.**<br><br>
 
 Stejná akce je dostupná také pro alba, interprety, žánry, seznam Nedávné a seznam Oblíbené. M3U použijte pro reimport do jiných přehrávačů, CSV pro tabulky a TXT pro jednoduchou čitelnou kopii.<br><br>
 
@@ -211,7 +211,7 @@ Po připojení se každý server zobrazí vedle cloudových účtů na obrazovce
 {{% ls-details title="Jak přenesu hudbu do Evermusic z počítače?" closed="true" %}}
 **Hudbu do Evermusic lze přenést přes SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive nebo iTunes / Finder File Sharing — funguje jakákoliv metoda, která soubory zpřístupní vašemu zařízení.**<br><br>
 
-Pro připojení počítače pomocí protokolu **SMB** klepněte na **Připojit cloudové úložiště → SMB**. Do pole URL zadejte IP adresu počítače a název sdílené složky ve formátu `smb://computer-ip-address/shared-folder-name`, zadejte přihlašovací jméno a heslo a klepněte na **Hotovo**. Při úspěšném připojení se sdílení zobrazí v sekci **Cloudové služby** na obrazovce Připojení.<br><br>
+Pro připojení počítače pomocí protokolu **SMB** klepněte na **Připojit cloudové úložiště → SMB**. Do pole URL zadejte IP adresu počítače a název sdílené složky ve formátu `smb://computer-ip-address/shared-folder-name`, zadejte přihlašovací jméno a heslo a klepněte na **Hotovo**. Při úspěšném připojení se sdílení zobrazí v sekci **Cloudové úložiště** na obrazovce Připojení.<br><br>
 
 [Kompletní průvodce: přenos souborů z počítače na iPhone pomocí protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Pro **WebDAV** jsou všechny kroky stejné s výjimkou pole URL — použijte `h
 
 [Kompletní průvodce: jak připojit úložiště NAS pomocí WebDAV a poslouchat hudbu na iPhone nebo Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** je populární technologie umožňující bezdrátový přenos souborů z počítače do iOS zařízení pomocí libovolného webového prohlížeče na počítači. Zařízení a počítač musí být ve stejné Wi-Fi síti. Otevřete **Připojení → Počítač → Připojit přes Wi-Fi** a povolte server. Poté otevřete prohlížeč na počítači a zadejte URL zobrazené aplikací. Soubory lze přetáhnout z počítače na otevřenou webovou stránku a téměř okamžitě se zobrazí v zařízení.<br><br>
+**Wi-Fi Drive** je populární technologie umožňující bezdrátový přenos souborů z počítače do iOS zařízení pomocí libovolného webového prohlížeče na počítači. Zařízení a počítač musí být ve stejné Wi-Fi síti. Otevřete **Připojení → Počítač → Připojit pomocí Wi-Fi** a povolte server. Poté otevřete prohlížeč na počítači a zadejte URL zobrazené aplikací. Soubory lze přetáhnout z počítače na otevřenou webovou stránku a téměř okamžitě se zobrazí v zařízení.<br><br>
 
 [Podrobnější průvodce: jak bezdrátově přenést soubory z počítače na iPhone pomocí WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -257,12 +257,12 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 **Otevřete obrazovku přehrávače, klepněte na ikonu equalizéru, zapněte equalizér a buď vyberte přednastavení, nebo posuňte posuvníky pro vlastní nastavení.**<br><br>
 
 - Otevřete obrazovku **Přehrávač** klepnutím na lištu právě přehrávané skladby.<br>
-- Klepněte na ikonu **Equalizéru** na spodní liště nástrojů.<br>
+- Klepněte na ikonu **Zvukový ekvalizér** na spodní liště nástrojů.<br>
 - Aktivujte přepínač v pravém horním rohu obrazovky equalizéru.<br>
 - Vyberte jedno z dostupných přednastavení — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** a další — nebo tahem posuvníků pásmů vytvořte vlastní přednastavení.<br>
 - Klepněte na **Uložit** pro uložení vlastního přednastavení pod libovolným názvem.<br><br>
 
-Evermusic podporuje 10pásmový equalizér s nastavitelným ziskem pro každé pásmo a hlavním ovládáním hlasitosti. Pokud dochází ke konfliktům equalizéru s crossfade na iOS 17.0–17.6, přepněte audio procesor na **CoreAudio** v **Nastavení → Přehrávač → Obecné**. Equalizér je dostupný také v **CarPlay** a při přehrávání přes **AirPlay / Chromecast** (s omezeními daných výstupních cest).<br><br>
+Evermusic podporuje 10pásmový equalizér s nastavitelným ziskem pro každé pásmo a hlavním ovládáním hlasitosti. Na iPhonu a iPadu s iOS 17.0–17.6 nelze equalizér a crossfade kvůli známé chybě iOS používat současně: zapnutím jednoho se druhé vypne. Samotný equalizér funguje s oběma přehrávacími moduly (**Nastavení → Audio přehrávač → Obecné → Přehrávací modul**). Equalizér je dostupný také v **CarPlay** a při přehrávání přes **AirPlay / Chromecast** (s omezeními daných výstupních cest).<br><br>
 
 [Kompletní průvodce: jak používat audio equalizér na iPhone, iPad, Mac s Evermusic a Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,25 +270,25 @@ Evermusic podporuje 10pásmový equalizér s nastavitelným ziskem pro každé p
 {{% ls-details title="Podporuje Evermusic přehrávání bez mezer?" closed="true" %}}
 **Ano — Evermusic podporuje skutečné přehrávání bez mezer**, ideální pro klasickou hudbu, živá nahrávání, DJ mixy a konceptuální alba.<br><br>
 
-Aktivujte v **Nastavení → Přehrávač → Přehrávání bez mezer**. Pokud narazíte na problémy, přepněte audio procesor na **CoreAudio** v **Nastavení → Přehrávač → Obecné**, protože přehrávání bez mezer se chová odlišně mezi backendy AVFoundation a CoreAudio. Upozorňujeme, že přehrávání bez mezer nelze používat společně s crossfade — vyberte ten, který se hodí pro album, které posloucháte.
+Aktivujte v **Nastavení → Audio přehrávač → Přehrávání bez mezer**. Přehrávání bez mezer funguje pouze s přehrávacím modulem **Zvukové efekty** (**Nastavení → Audio přehrávač → Obecné**); když ho zapnete, aplikace automaticky přepne na Zvukové efekty. Upozorňujeme, že přehrávání bez mezer nelze používat společně s crossfade — vyberte ten, který se hodí pro album, které posloucháte.
 {{% /ls-details %}}
 
 {{% ls-details title="Podporuje Evermusic crossfade přehrávání?" closed="true" %}}
 **Ano — Evermusic podporuje crossfade přehrávání**, takže následující skladba začne přecházet dříve, než skončí ta aktuální.<br><br>
 
-Otevřete **Nastavení → Přehrávač → Přehrávání s crossfade** a zvolte, kolik sekund překryvu chcete. Crossfade není dostupné pro výstup AirPlay nebo Google Chromecast. Pokud crossfade a equalizér nefungují společně na iOS 17.0–17.6, přepněte audio procesor na **CoreAudio**.
+Otevřete **Nastavení → Audio přehrávač → Plynulé prolínání skladeb** a zvolte, kolik sekund překryvu chcete. Crossfade není dostupné pro výstup AirPlay nebo Google Chromecast. Crossfade funguje pouze s přehrávacím modulem **Standardní**, takže jeho zapnutím se modul přepne na Standardní. Na iPhonu a iPadu s iOS 17.0–17.6 nelze crossfade a equalizér používat současně.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak změním rychlost přehrávání v Evermusic?" closed="true" %}}
 **Otevřete přehrávač, klepněte na ovládací prvek rychlosti a táhněte posuvníkem — nebo použijte přesný posuvník pro jemné úpravy po krocích 0,05×.**<br><br>
 
-Výchozí rychlost lze změnit v **Nastavení → Přehrávač → Rychlost přehrávání**. Pro vyšší rychlosti přepněte **algoritmus výšky tónu** na **Spectral** nebo **Varispeed** a zvolte zvukový charakter, který preferujete.
+Výchozí rychlost lze změnit v **Nastavení → Audio přehrávač → Rychlost přehrávání**. Pro vyšší rychlosti přepněte **Algoritmus změny výšky tónu** na **Spectral** nebo **Varispeed** a zvolte zvukový charakter, který preferujete.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak nastavím časovač spánku v Evermusic?" closed="true" %}}
-**Otevřete Nastavení → Přehrávač → Časovač spánku, zapněte ho a zvolte, jak dlouho má hudba hrát, než se zastaví.**<br><br>
+**Otevřete Nastavení → Audio přehrávač → Časovač spánku, zapněte ho a zvolte, jak dlouho má hudba hrát, než se zastaví.**<br><br>
 
-Tlačítko **Časovač spánku** lze aktivovat přímo na obrazovce přehrávače jeho přidáním přes **Nastavení → Přehrávač → Personalizace → Akce hlavní obrazovky**. Klepnutím na ikonu nastavení v pravém horním rohu obrazovky Časovače spánku aktivujete přesné úpravy po minutách.
+Tlačítko **Časovač spánku** lze aktivovat přímo na obrazovce přehrávače jeho přidáním přes **Nastavení → Audio přehrávač → Personalizace → Akce na hlavní obrazovce**. Klepnutím na ikonu nastavení v pravém horním rohu obrazovky Časovače spánku aktivujete přesné úpravy po minutách.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak aktivuji offline režim v Evermusic?" closed="true" %}}
@@ -298,8 +298,8 @@ Tlačítko **Časovač spánku** lze aktivovat přímo na obrazovce přehrávač
 - **Přejděte** do hudební složky.<br>
 - Klepněte na **'...'** vedle názvu složky a zvolte **Povolit offline režim**.<br>
 - Složka se zobrazí v **Místní soubory → Offline složky**.<br>
-- Frekvenci skenování nastavíte v **Nastavení → Správce souborů → Offline složky → Časový interval**.<br>
-- Pro ruční synchronizaci otevřete **Nastavení → Správce souborů → Offline složky → Synchronizované offline složky**, klepněte na **'...'** a vyberte **Spustit synchronizaci**.<br><br>
+- Frekvenci skenování nastavíte v **Nastavení → Správce souborů → Interval synchronizace offline složek**.<br>
+- Pro ruční synchronizaci otevřete **Nastavení → Správce souborů → Offline složky → Synchronizované offline složky**, klepněte na **'...'** a vyberte **Zahájit synchronizaci**.<br><br>
 
 [Přečtěte si více](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -318,7 +318,7 @@ Před stahováním hudby a offline poslechem je třeba připojit alespoň jeden 
 
 **Aktivace offline režimu pro interpreta, album, playlist nebo žánr:**<br>
 - Otevřete obrazovku **Interpret / Album / Playlist / Žánr**.<br>
-- Klepněte na zaškrtávací políčko **Offline režim** pod obrázkem alba.<br>
+- Klepněte na zaškrtávací políčko **Režim offline** pod obrázkem alba.<br>
 - Stažená kolekce se zobrazí v sekci **Offline hudba** hudební knihovny a nově přidané skladby se stahují automaticky.<br><br>
 
 V **Nastavení → Správce souborů** lze nastavit rychlost stahování, paralelní úlohy, typ sítě (pouze Wi-Fi nebo Wi-Fi + mobilní data) a přenosy na pozadí.<br><br>
@@ -332,7 +332,7 @@ Další možností je stáhnout hudbu z YouTube a importovat ji do Evermusic, ja
 {{% ls-details title="Mohu Evermusic používat bez připojení k internetu?" closed="true" %}}
 **Ano — jakmile stáhnete hudbu nebo aktivujete offline režim pro složku, Evermusic vše přehrává zcela offline.**<br><br>
 
-Offline obsah je k dispozici v **Místní soubory** a funguje v režimu letadla, na palubě letadla i kdekoli bez Wi-Fi nebo mobilního datového připojení. Skladby pouze v cloudu (které jste nestáhli) budou šedé, dokud neobnovíte připojení. Před cestami aktivujte **Offline režim** pro příslušné složky nebo stáhněte konkrétní alba a playlisty předem.
+Offline obsah je k dispozici v **Místní soubory** a funguje v režimu letadla, na palubě letadla i kdekoli bez Wi-Fi nebo mobilního datového připojení. Skladby pouze v cloudu (které jste nestáhli) budou šedé, dokud neobnovíte připojení. Před cestami aktivujte **Režim offline** pro příslušné složky nebo stáhněte konkrétní alba a playlisty předem.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přehrávám hudbu uloženou místně v iPhone nebo Mac?" closed="true" %}}
@@ -342,15 +342,15 @@ Aplikace výběr prohledá, přidá soubory do fronty přehrávače a přehráv�
 
 **Přidání složky do oblíbených pro rychlý přístup:** otevřete **Místní soubory → Rychlý přístup → Oblíbené**, klepněte na **'...' → Přidat složku** a vyberte složku. Zobrazí se v **Oblíbené soubory**, takže výběr nemusíte opakovat pokaždé.<br><br>
 
-**Import místních souborů do hudební knihovny:** otevřete **Hudební knihovna**, klepněte na **'...' → +** (Přidat hudbu), vyberte **Místní soubory → Soubory na tomto iPhone → Otevřít soubory...** a potvrďte. Čtečka metadat je uspořádá podle interpreta, alba, žánru a skladatele.<br><br>
+**Import místních souborů do hudební knihovny:** otevřete **Knihovna**, klepněte na **'...' → +** (Přidat hudbu), vyberte **Místní soubory → Soubory na tomto iPhone → Otevřít soubory...** a potvrďte. Čtečka metadat je uspořádá podle interpreta, alba, žánru a skladatele.<br><br>
 
-**Přidání místních souborů do playlistu:** otevřete **Seznamy skladeb**, klepněte na **'...' → +** (Nový playlist), pojmenujte ho a na obrazovce **Přidat skladby** vyberte **Místní soubory → Soubory na tomto iPhone → Otevřít soubory...**.<br><br>
+**Přidání místních souborů do playlistu:** otevřete **Playlisty**, klepněte na **'...' → +** (Nový playlist), pojmenujte ho a na obrazovce **Přidat písně** vyberte **Místní soubory → Soubory na tomto iPhone → Otevřít soubory...**.<br><br>
 
 [Přečtěte si více](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Jak importuji hudbu z iTunes nebo Apple Music do Evermusic?" closed="true" %}}
-**Otevřete Hudební knihovna → Hudba iTunes pro procházení místní knihovny Apple Music / iTunes.**<br><br>
+**Otevřete Knihovna → Hudba iTunes pro procházení místní knihovny Apple Music / iTunes.**<br><br>
 
 Streamovací skladby Apple Music chráněné DRM nelze importovat kvůli omezením Apple; kopírovat lze pouze soubory, které vlastníte (zakoupené v iTunes Store, zkopírované z CD nebo přidané z vlastní sbírky). Pro export celých kolekcí do Místní soubory je vyžadováno Premium.<br><br>
 
@@ -358,20 +358,20 @@ Streamovací skladby Apple Music chráněné DRM nelze importovat kvůli omezen�
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mohu pokračovat v přehrávání playlistu nebo alba od místa, kde jsem přestal?" closed="true" %}}
-**Aktivujte 'Uložit stav přehrávače' v Nastavení → Přehrávač → Obecné a poté klepněte na 'Pokračovat v přehrávání' v horní části libovolného playlistu nebo alba pro pokračování od přesné poslední pozice.**<br><br>
+**Aktivujte 'Uložit frontu přehrávání' v Nastavení → Audio přehrávač → Obecné a poté klepněte na 'Pokračovat v přehrávání' v horní části libovolného playlistu nebo alba pro pokračování od přesné poslední pozice.**<br><br>
 
-Nejprve se ujistěte, že je aktivováno **Uložit stav přehrávače** v **Nastavení → Přehrávač → Obecné**. Možná budete chtít také zapnout **Uložit pozici přehrávání**, aby se zapamatovala pozice v každé jednotlivé skladbě. S oběma aktivovanými možnostmi se po přepnutí na jiný playlist, album, interpreta, žánr nebo složku a návratu zobrazí čtyři akce na horní liště nástrojů pod obrázkem alba: **Hledat**, **Pokračovat v přehrávání**, **Přehrát vše** a **Přehrát náhodně vše**.<br><br>
+Nejprve se ujistěte, že je aktivováno **Uložit frontu přehrávání** v **Nastavení → Audio přehrávač → Obecné**. Možná budete chtít také zapnout **Uložit pozici přehrávání**, aby se zapamatovala pozice v každé jednotlivé skladbě. S oběma aktivovanými možnostmi se po přepnutí na jiný playlist, album, interpreta, žánr nebo složku a návratu zobrazí čtyři akce na horní liště nástrojů pod obrázkem alba: **Vyhledat**, **Pokračovat v přehrávání**, **Přehrát vše** a **Vše náhodně**.<br><br>
 
 Klepněte na **Pokračovat v přehrávání** pro obnovení playlistu od posledního uloženého stavu a pozice médií. Chcete-li obnovit přehrávání konkrétního souboru namísto celé kolekce, klepněte na daný soubor — spustí se na přesné sekundě, kde jste přestali, včetně správné pozice disku, skladby a kapitoly pro víceDiscová alba a audioknihy.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zobrazím texty písní v Evermusic?" closed="true" %}}
-**Otevřete přehrávač na celou obrazovku, klepněte na '...' → Zobrazit komentáře a přejetím přepněte mezi režimy Komentáře, Vložené texty a Soubor LRC.**<br><br>
+**Otevřete přehrávač na celou obrazovku, klepněte na '...' → Texty písní a přejetím přepněte mezi režimy Komentáře, Vložené texty a Soubor LRC.**<br><br>
 
 1. Spusťte přehrávání skladby.<br>
 2. Otevřete přehrávač na celou obrazovku.<br>
 3. Klepněte na **'...'** v pravém horním rohu.<br>
-4. Vyberte **Zobrazit komentáře**.<br>
+4. Vyberte **Texty písní**.<br>
 5. Přejetím doprava přepínejte mezi režimy **Komentáře**, **Vložené texty** a **Soubor LRC**.<br><br>
 
 **Režimy:**<br>
@@ -389,7 +389,7 @@ Rozhraní CarPlay obsahuje dedikované karty pro **Knihovnu**, **Připojení**, 
 
 Chcete-li používat CarPlay, ujistěte se, že je na iPhone aktivován Siri, a připojte iPhone k vozidlu přes **USB nebo bezdrátový CarPlay**. Jakmile auto zobrazí domovskou obrazovku CarPlay, klepněte na ikonu Evermusic pro spuštění aplikace.<br><br>
 
-Zážitek z CarPlay lze doladit v **Nastavení → CarPlay** — nastavte možnosti řazení pro všechny seznamy CarPlay, vyberte, zda použít stránkování na obrazovce CarPlay, změňte barvu přechodu ikon menu, aktivujte nebo deaktivujte obrázky pro rychlejší načítání u velkých knihoven a zapněte **Pozastavit přehrávání při připojení**, abyste předešli náhlému hlasitému zvuku v momentě, kdy se iPhone připojí k autu.<br><br>
+Zážitek z CarPlay lze doladit v **Nastavení → CarPlay** — nastavte možnosti řazení pro všechny seznamy CarPlay, vyberte, zda použít stránkování na obrazovce CarPlay, změňte barevné schéma, aktivujte nebo deaktivujte obrázky pro rychlejší načítání u velkých knihoven. Abyste předešli náhlému hlasitému zvuku v momentě, kdy se iPhone připojí k autu, ponechte volbu **Nastavení → Audio přehrávač → Obecné → Pokračovat při připojení zařízení** vypnutou (výchozí stav), aby se přehrávání automaticky neobnovilo.<br><br>
 
 [Přečtěte si celý průvodce](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,13 +397,13 @@ Zážitek z CarPlay lze doladit v **Nastavení → CarPlay** — nastavte možno
 {{% ls-details title="Jak přenáším hudbu z Evermusic na Google Chromecast nebo AirPlay?" closed="true" %}}
 **Na iPhone nebo iPad otevřete přehrávač, klepněte na ikonu AirPlay nebo Chromecast a ze seznamu vyberte reproduktor nebo televizor.**<br><br>
 
-AirPlay i Google Chromecast jsou podporovány na iOS. Tlačítka lze přidat na hlavní obrazovku přehrávače přes **Nastavení → Přehrávač → Personalizace → Akce hlavní obrazovky**. Crossfade není dostupné při streamování na AirPlay nebo Chromecast. AirPlay také nativně funguje na macOS prostřednictvím systémových ovládacích prvků.
+AirPlay i Google Chromecast jsou podporovány na iOS. Tlačítka lze přidat na hlavní obrazovku přehrávače přes **Nastavení → Audio přehrávač → Personalizace → Akce na hlavní obrazovce**. Crossfade není dostupné při streamování na AirPlay nebo Chromecast. AirPlay také nativně funguje na macOS prostřednictvím systémových ovládacích prvků.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak aktivuji widgety Evermusic na domovské obrazovce nebo obrazovce zamčení?" closed="true" %}}
 **Aktivujte aktualizace widgetů v Nastavení → Widgety, poté dlouze stiskněte domovskou obrazovku nebo obrazovku zamčení, klepněte na '+', vyhledejte 'Evermusic' a vyberte velikost widgetu.**<br><br>
 
-Widget zobrazuje aktuálně přehrávanou skladbu s obrázkem alba a základními ovládacími prvky. Protože aktualizace widgetů spotřebovávají malé množství energie, přepínač **Aktivovat widgety** je ve výchozím nastavení vypnutý — zapněte ho pouze v případě, že widgety aktivně používáte. Více o integraci s domovskou obrazovkou a obrazovkou zamčení najdete v [průvodci Navigace](/docs/guide/evermusic/evermusic-guide-navigation/).
+Widget zobrazuje aktuálně přehrávanou skladbu s obrázkem alba a základními ovládacími prvky. Protože aktualizace widgetů spotřebovávají malé množství energie, přepínač **Povolit widgety** je ve výchozím nastavení vypnutý — zapněte ho pouze v případě, že widgety aktivně používáte. Více o integraci s domovskou obrazovkou a obrazovkou zamčení najdete v [průvodci Navigace](/docs/guide/evermusic/evermusic-guide-navigation/).
 {{% /ls-details %}}
 
 {{% ls-details title="Jak upravím MP3 tagy z Evermusic?" closed="true" %}}
@@ -413,7 +413,7 @@ Editor lze doladit v **Nastavení → Editor audio tagů** — včetně škálov
 {{% /ls-details %}}
 
 {{% ls-details title="Jak opravím chybějící obálky alb v Evermusic?" closed="true" %}}
-**Otevřete Nastavení → Knihovna → Obálky alb, aktivujte 'Načíst obálky alb pro online soubory' a 'Hledat ve složce', poté v případě potřeby vyberte vyšší kvalitu obálky — aplikace stáhne vložené umělecké dílo z cloudových souborů a použije obrázky JPEG / PNG uložené vedle zvukových souborů, pokud neexistuje vložená obálka.**<br><br>
+**Otevřete Nastavení → Knihovna → Obaly alb, aktivujte 'Načíst obaly alb pro online soubory' a 'Hledat ve složce', poté v případě potřeby vyberte vyšší kvalitu obálky — aplikace stáhne vložené umělecké dílo z cloudových souborů a použije obrázky JPEG / PNG uložené vedle zvukových souborů, pokud neexistuje vložená obálka.**<br><br>
 
 Lze také vybrat kvalitu obálky alba a klepnout na **Smazat vše** pro vymazání mezipaměti obálek a vynucení aktualizace. Pro ruční nahrazení konkrétní obálky klepněte na **'...' → Upravit obrázek** u alba, playlistu nebo skladby a vyberte nový obrázek z fotoknihovny, aplikace Soubory nebo jedné z připojených cloudových služeb. Pro hlubší kontrolu nad uměleckým dílem uloženým přímo v zvukovém souboru použijte **Upravit audio tagy** nebo naši doprovodnou aplikaci **Evertag**.
 {{% /ls-details %}}
@@ -427,23 +427,23 @@ Alba, playlisty a hudební knihovnu lze třídit podle hodnocení, takže vysoko
 {{% ls-details title="Jak přidám skladbu do oblíbených v Evermusic?" closed="true" %}}
 **Klepněte na '...' u libovolné skladby a vyberte 'Přidat do oblíbených' — oblíbené se zobrazí v Hudební knihovna → Oblíbené a volitelně v Místní soubory → Oblíbené.**<br><br>
 
-Aktivujte **Simultánní úpravy** v **Nastavení → Knihovna → Oblíbené** pro zrcadlení oblíbených mezi sekcí hudební knihovny a sekcí souborů. Bezplatná verze je omezena na 100 oblíbených; Premium omezení ruší. Seznam oblíbených lze exportovat do M3U, CSV nebo TXT pro zálohu.
+Aktivujte **Současné úpravy** v **Nastavení → Knihovna → Oblíbené** pro zrcadlení oblíbených mezi sekcí hudební knihovny a sekcí souborů. Bezplatná verze je omezena na 100 oblíbených; Premium omezení ruší. Seznam oblíbených lze exportovat do M3U, CSV nebo TXT pro zálohu.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zobrazím nedávno přehrávané skladby?" closed="true" %}}
 **Otevřete Hudební knihovna → Nedávné pro zobrazení seznamu všech skladeb, které jste nedávno přehrávali; seznam lze vymazat nebo exportovat do M3U, CSV nebo TXT.**<br><br>
 
-Počet položek v seznamu lze změnit přes **Nastavení → Knihovna → Nedávné → Změnit velikost seznamu**. Pomocí **Smazat seznam** vymažete historii pro nový začátek nebo **Exportovat seznam skladeb** pro archivaci poslechové historie.
+Počet položek v seznamu lze změnit přes **Nastavení → Knihovna → Nedávné → Počet položek v seznamu**. Pomocí **Smazat seznam** vymažete historii pro nový začátek nebo **Exportovat seznam** pro archivaci poslechové historie.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak odstraním skladbu z Evermusic, aniž bych ji smazal z cloudového úložiště?" closed="true" %}}
-**U libovolné skladby klepněte na '...' → Odebrat z hudební knihovny — tím se skladba odstraní z databáze knihovny, ale soubor zůstane nedotčen v cloudovém úložišti i v Místní soubory.**<br><br>
+**U libovolné skladby klepněte na '...' → Odstranit z knihovny — tím se skladba odstraní z databáze knihovny, ale soubor zůstane nedotčen v cloudovém úložišti i v Místní soubory.**<br><br>
 
 Chcete-li soubor odstranit také z cloudu nebo místního zařízení, vyberte místo toho **Smazat z cloudové služby** nebo **Smazat soubor**. Tyto akce nelze vrátit zpět, takže buďte opatrní při výběru více souborů.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zazálohuju a obnovím hudební knihovnu Evermusic?" closed="true" %}}
-**Otevřete Nastavení → Záloha a obnova, vyberte, co zahrnout (Databáze, Obálky alb, Nastavení), klepněte na 'Zálohovat data aplikace' a uložte záložní soubor — otevřete ho na jiném zařízení pro obnovení.**<br><br>
+**Otevřete Nastavení → Zálohovat a obnovit, vyberte, co zahrnout (Databáze, Obálky alb, Nastavení), klepněte na 'Zálohovat data aplikace' a uložte záložní soubor — otevřete ho na jiném zařízení pro obnovení.**<br><br>
 
 Záloha obsahuje položky hudební knihovny, playlisty, hodnocení, oblíbené, nastavení a mezipaměť obálek alb. Neobsahuje offline stažené zvukové soubory, aby byla velikost souboru zvladatelná. Přesuňte záložní soubor na nové zařízení přes iCloud Drive, AirDrop nebo libovolnou připojenou cloudovou službu a otevřete ho v Evermusic pro použití.<br><br>
 
@@ -463,7 +463,7 @@ Doživotní nákupy v aplikaci nejsou předplatná a není třeba je rušit. Pro
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zabezpečím Evermusic přístupovým kódem?" closed="true" %}}
-**Otevřete Nastavení → Přístupový kód, klepněte na Aktivovat a zvolte 4místný kód — budete vyzváni k jeho zadání pokaždé, když se aplikace spustí.**<br><br>
+**Otevřete Nastavení → Přístupový kód, klepněte na Zapnout přístupový kód a zvolte 4místný kód — budete vyzváni k jeho zadání pokaždé, když se aplikace spustí.**<br><br>
 
 Evermusic používá pevný 4místný číselný přístupový kód. Kód zabrání komukoli s přístupem k zařízení otevřít Evermusic a procházet připojené cloudové účty, stažené soubory a knihovnu. Kombinujte ho s iOS Face ID / Touch ID na zařízení pro extra ochranu.
 {{% /ls-details %}}
@@ -475,15 +475,15 @@ Alternativní ikony aplikace lze vybrat v **Nastavení → Personalizace → Iko
 {{% /ls-details %}}
 
 {{% ls-details title="Jak uvolním úložiště využívané Evermusic?" closed="true" %}}
-**Otevřete Nastavení → Správce souborů → Smazat dočasné soubory a Nastavení → Knihovna → Obálky alb → Smazat vše pro vymazání mezipamětí; v Místní soubory smažte staženou hudbu, kterou již nepotřebujete.**<br><br>
+**Otevřete Nastavení → Správce souborů → Dočasné soubory → Smazat vše a Nastavení → Knihovna → Obaly alb → Smazat vše pro vymazání mezipamětí; v Místní soubory smažte staženou hudbu, kterou již nepotřebujete.**<br><br>
 
-Jednotlivé offline složky lze také odebrat v **Nastavení → Správce souborů → Synchronizované offline složky → '...' → Zakázat offline režim**, čímž se smažou místní kopie. Obsah přehrávaný výhradně streamingem vůbec žádné úložiště nevyužívá.
+Jednotlivé offline složky lze také odebrat v **Nastavení → Správce souborů → Synchronizované offline složky → '...' → Deaktivovat offline režim**, čímž se smažou místní kopie. Obsah přehrávaný výhradně streamingem vůbec žádné úložiště nevyužívá.
 {{% /ls-details %}}
 
 {{% ls-details title="Proč se cloudová hudba v Evermusic nesynchronizuje?" closed="true" %}}
-**Většina problémů se synchronizací je způsobena vypršením platnosti autentizačního tokenu, pozastavením aplikace na pozadí nebo chybějícím aktivním připojením k internetu — otevřete Připojení, znovu autorizujte službu a spusťte synchronizaci ručně z Nastavení → Knihovna → Online synchronizace.**<br><br>
+**Většina problémů se synchronizací je způsobena vypršením platnosti autentizačního tokenu, pozastavením aplikace na pozadí nebo chybějícím aktivním připojením k internetu — otevřete Připojení, znovu autorizujte službu a spusťte synchronizaci ručně z Nastavení → Knihovna → Skenování cloudového úložiště.**<br><br>
 
-Online synchronizace probíhá pouze tehdy, když je aplikace v popředí, takže synchronizace velké knihovny může chvíli trvat. Pro urychlení ponechte Evermusic otevřený, připojte zařízení k napájení a aktivujte **Nastavení → Obrazovka → Vždy aktivní**. U velmi velkých knihoven spusťte synchronizaci v desktopové verzi aplikace a výsledek přeneste do iOS pomocí **Zálohy a obnovy**.
+Online synchronizace probíhá pouze tehdy, když je aplikace v popředí, takže synchronizace velké knihovny může chvíli trvat. Pro urychlení ponechte Evermusic otevřený, připojte zařízení k napájení a aktivujte **Nastavení → Okno → Zabránit uzamčení obrazovky**. U velmi velkých knihoven spusťte synchronizaci v desktopové verzi aplikace a výsledek přeneste do iOS pomocí **Zálohovat a obnovit**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak kontaktuji podporu Evermusic?" closed="true" %}}
@@ -493,7 +493,7 @@ Můžete také navštívit [Centrum nápovědy](/docs/), procházet [průvodce p
 {{% /ls-details %}}
 
 {{% ls-details title="Jak vyhledat skladbu, album nebo interpreta v Evermusic?" closed="true" %}}
-**Klepněte na ikonu lupy v libovolném seznamu — Hudební knihovna, Seznamy skladeb, Alba, Interpreti, Žánry nebo uvnitř složky — a zadejte název pro okamžité filtrování výsledků.**<br><br>
+**Klepněte na ikonu lupy v libovolném seznamu — Knihovna, Playlisty, Alba, Interpreti, Žánry nebo uvnitř složky — a zadejte název pro okamžité filtrování výsledků.**<br><br>
 
 Vyhledávání je místní a funguje zcela offline v databázi knihovny, takže výsledky se zobrazují při psaní i na pomalých sítích. Lze také vyhledávat v konkrétním playlistu nebo albu pro nalezení jediné skladby mezi stovkami. Prohledávatelné jsou skladby, alba, interpreti, žánry i skladatelé.
 {{% /ls-details %}}
@@ -501,23 +501,23 @@ Vyhledávání je místní a funguje zcela offline v databázi knihovny, takže 
 {{% ls-details title="Mohu přehrávat audioknihy nebo podcasty přes Evermusic?" closed="true" %}}
 **Ano — Evermusic přehraje libovolný soubor audioknihy nebo podcastu, který je v úložišti v podporovaném formátu (MP3, M4A, M4B, AAC, WAV, AIFF a další), se záložkami, proměnlivou rychlostí přehrávání a časovačem spánku pro poslechový zážitek před spaním.**<br><br>
 
-Pomocí **Záložek** označte zajímavé pozice, aktivujte **Uložit pozici přehrávání** v **Nastavení → Přehrávač → Obecné**, aby si aplikace zapamatovala, kde jste přestali, a přidejte **Rychlost přehrávání** na hlavní obrazovku přehrávače pro rychlé ovládání 1,25× / 1,5× / 2×. Dlouhé kapitoly audioknih a soubory `.m4b` s kapitolami jsou plně podporovány.
+Pomocí **Záložek** označte zajímavé pozice, aktivujte **Uložit pozici přehrávání** v **Nastavení → Audio přehrávač → Obecné**, aby si aplikace zapamatovala, kde jste přestali, a přidejte **Rychlost** na hlavní obrazovku přehrávače pro rychlé ovládání 1,25× / 1,5× / 2×. Dlouhé kapitoly audioknih a soubory `.m4b` s kapitolami jsou plně podporovány.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak záložkuji konkrétní pozici ve skladbě nebo audioknihy?" closed="true" %}}
 **Otevřete přehrávač a klepněte na tlačítko 'Přidat záložku' pro uložení aktuální pozice přehrávání — záložky se zobrazí v nabídce '...' skladby pod Záložky.**<br><br>
 
-Aktivujte akci **Přidat záložku** v **Nastavení → Přehrávač → Personalizace → Akce hlavní obrazovky** pro umístění tlačítka přímo na přehrávač. Záložky jsou uloženy pro každou skladbu a přetrvávají mezi relacemi, takže jsou ideální pro audioknihy, přednášky a dlouhé DJ mixy.
+Aktivujte akci **Přidat záložku** v **Nastavení → Audio přehrávač → Personalizace → Akce na hlavní obrazovce** pro umístění tlačítka přímo na přehrávač. Záložky jsou uloženy pro každou skladbu a přetrvávají mezi relacemi, takže jsou ideální pro audioknihy, přednášky a dlouhé DJ mixy.
 {{% /ls-details %}}
 
 {{% ls-details title="Funguje Evermusic s Bluetooth sluchátky, AirPods a externími DAC?" closed="true" %}}
 **Ano — Evermusic přehrává přes libovolný audio výstup, který může iPhone, iPad nebo Mac použít: vestavěné reproduktory, drátová sluchátka, Bluetooth zařízení (AirPods, Beats, Sony, Bose atd.) a USB / Lightning DAC.**<br><br>
 
-Pro Hi-Res výstup na externí DAC přepněte audio procesor na **CoreAudio** v **Nastavení → Přehrávač → Obecné** a vyberte vhodnou **vzorkovací frekvenci audio výstupu** a počet kanálů. Ovládací prvky stonku AirPods (přehrát/pozastavit, následující/předchozí) fungují podle očekávání a ovládací prvky na obrazovce zamčení lze přizpůsobit v **Nastavení → Přehrávač → Personalizace → Ovládací prvky přehrávání na obrazovce zamčení**.
+Pro Hi-Res výstup na externí DAC přepněte přehrávací modul na **Zvukové efekty** v **Nastavení → Audio přehrávač → Obecné** a vyberte vhodnou **Vzorkovací frekvence audio výstupu** a počet kanálů. Ovládací prvky stonku AirPods (přehrát/pozastavit, následující/předchozí) fungují podle očekávání a ovládací prvky na obrazovce zamčení lze přizpůsobit v **Nastavení → Audio přehrávač → Personalizace → Ovládání přehrávání na uzamčené obrazovce**.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak používám USB flash disk nebo SD kartu s Evermusic na iPhone nebo iPad?" closed="true" %}}
-**Připojte disk k iPhone nebo iPad přes adaptér Lightning-to-USB nebo USB-C, poté v Evermusic otevřete Místní soubory → Soubory na tomto iPhone → Otevřít složku, přejděte na disk a vyberte hudební složku.**<br><br>
+**Připojte disk k iPhone nebo iPad přes adaptér Lightning-to-USB nebo USB-C, poté v Evermusic otevřete Místní soubory → Soubory na tomto iPhone → Otevřít složku..., přejděte na disk a vyberte hudební složku.**<br><br>
 
 Aplikace přehrává soubory přímo z disku bez kopírování do vnitřního úložiště, což je užitečné pro velmi velké bezztrátové knihovny. Stejným způsobem lze také importovat skladby do hudební knihovny nebo je přidat do playlistů. Kompletní pokyny krok za krokem naleznete v [Jak připojit USB flash disk k iPhone a poslouchat hudbu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

@@ -32,7 +32,7 @@ För att ansluta en molnlagringstjänst:
 
 - Gå till **Anslutningar**
 
-- Tryck på **Anslut till molnlagring**
+- Tryck på **Anslut en molnlagring**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Anslut till molnlagring" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Du kan redigera ljudtaggar för filer lagrade direkt på din enhet utan att impo
 
 ### iOS
 
-- **Gå till avsnittet "Lokala filer"**, scrolla sedan ner till **"Filer på denna enhet"**
+- **Gå till avsnittet "Lokala filer"**, scrolla sedan ner till **"Filer på den här enheten"**
 
 - Tryck på **"Anslut en mapp"**.
 
@@ -68,7 +68,7 @@ Du kan redigera ljudtaggar för filer lagrade direkt på din enhet utan att impo
 
 ### macOS
 
-- Scrolla ner till **Filer på denna enhet** i sidofältsmenyn
+- Scrolla ner till **Filer på den här enheten** i sidofältsmenyn
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Enhetsmappar" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -100,7 +100,7 @@ Evertag erbjuder två redigeringslägen:
 
 - **Batchläge**  
   - Redigera flera filer samtidigt och tillämpa delad metadata.  
-  - För att aktivera, scrolla ner och tryck på **Redigera flera filer samtidigt**.
+  - För att aktivera, scrolla ner och tryck på **Redigera filer samtidigt**.
 
 ## Enfilsläge
 
@@ -129,20 +129,20 @@ Efter redigering, tryck på **Spara** för att tillämpa ändringarna.
 
 Så här lägger du till eller uppdaterar **osynkroniserade låttexter** inbäddade i dina ljudfiler med Evertag-appen.
 
-### Tryck på textfältet "Osynkroniserade låttexter"
+### Tryck på textfältet "Låttext"
 
-I läget **Utökade taggar**, scrolla ner och tryck på textfältet **Osynkroniserade låttexter**.
+I läget **Utökade taggar**, scrolla ner och tryck på textfältet **Låttext**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Textfält för osynkroniserade låttexter" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Textfält för låttext" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Ljudfiler som stöder **ID3-taggar** (som `.mp3` eller `.wav`) låter dig lägga till låttexter på flera språk. Om du redigerar en ID3-taggad fil aktiverar Evertag fullt flerspråksstöd.  
-> För andra format (t.ex. FLAC, M4A) stöds bara en enda låttextpost. Efter att ha tryckt på fältet **Osynkroniserade låttexter** kan du lägga till eller redigera låttextinnehållet.
+> För andra format (t.ex. FLAC, M4A) stöds bara en enda låttextpost. Efter att ha tryckt på fältet **Låttext** kan du lägga till eller redigera låttextinnehållet.
 
 ### Lägg till en ny sida (endast ID3-taggar)
 
-Om du redigerar ID3-taggar visar nästa skärm en knapp **Lägg till ny sida**. Tryck på den för att börja lägga till en ny låttextpost.
+Om du redigerar ID3-taggar visar nästa skärm en knapp **Lägg till en ny sida**. Tryck på den för att börja lägga till en ny låttextpost.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lägg till ny låttextsida" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

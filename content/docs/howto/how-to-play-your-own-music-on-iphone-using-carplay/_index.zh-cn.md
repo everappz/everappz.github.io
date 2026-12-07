@@ -10,17 +10,17 @@ readingTime: 5
 {{< ls-author-byline >}}
 
 
-**概要：** 使用 [Evermusic](https://apps.apple.com/app/apple-store/id885367198?pt=95781850&ct=everappzcom&mt=8) 或 [Flacbox](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) 通过 Apple CarPlay 在 iPhone 上播放您自己的 MP3、FLAC 或其他音频文件。从云存储、USB 或 Wi-Fi 传输添加音乐，然后直接在车载屏幕上浏览您的资料库、播放列表和文件夹。
+**概要：** 使用 [Evermusic](https://apps.apple.com/app/apple-store/id885367198?pt=95781850&ct=everappzcom&mt=8) 或 [Flacbox](https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8) 通过 Apple CarPlay 在 iPhone 上播放你自己的 MP3、FLAC 或其他音频文件。从云存储、USB 或 Wi-Fi 传输添加音乐，然后直接在车载屏幕上浏览你的资料库、播放列表和文件夹。
 
 ## 简介
 
-想使用 Apple CarPlay 在车内播放自己的音乐吗？无论您的歌曲存储在 iPhone 上、云存储中还是离线状态，**Evermusic** 和 **Flacbox** 等应用都能让您在驾驶时轻松聆听个人音乐收藏。
+想使用 Apple CarPlay 在车内播放自己的音乐吗？无论你的歌曲存储在 iPhone 上、云存储中还是离线状态，**Evermusic** 和 **Flacbox** 等应用都能让你在驾驶时轻松聆听个人音乐收藏。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="CarPlay 待播队列" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/carplay-nowplaying-5.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-在本指南中，我们将向您展示如何为 CarPlay 准备音乐文件、使用正确的专辑封面和曲目信息进行整理，以及如何从 iPhone 安全播放。借助 Evermusic 或 Flacbox，您可以创建播放列表，从 **Google Drive**、**Dropbox**、**OneDrive**、**NAS** 或家用电脑等服务中流媒体播放或下载歌曲。
+在本指南中，我们将向你展示如何为 CarPlay 准备音乐文件、使用正确的专辑封面和曲目信息进行整理，以及如何从 iPhone 安全播放。借助 Evermusic 或 Flacbox，你可以创建播放列表，从 **Google Drive**、**Dropbox**、**OneDrive**、**NAS** 或家用电脑等服务中流媒体播放或下载歌曲。
 
 这些应用非常适合希望完全控制音乐资料库的用户。
 
@@ -28,17 +28,17 @@ readingTime: 5
 
 ## 将文件添加到应用
 
-首先，您需要将文件添加到应用中。有以下几种方式：
+首先，你需要将文件添加到应用中。有以下几种方式：
 
 ### 连接到云存储
 
 - 打开**连接**标签页
 - 从菜单中选择"连接到云存储"
 - 从列表中选择云存储服务
-- 输入您的凭据，然后点击**完成**
+- 输入你的凭据，然后点击**完成**
 
-如果遇到任何问题，请检查您的互联网连接和用户名/密码。
-在应用的 Premium 版本中，您可以添加无限数量的服务。
+如果遇到任何问题，请检查你的互联网连接和用户名/密码。
+在应用的 Premium 版本中，你可以添加无限数量的服务。
 
 ### 支持的云存储服务
 
@@ -46,11 +46,11 @@ readingTime: 5
 
 ### 从云存储下载文件
 
-您可以通过从已连接的云存储服务下载音频文件来添加到应用中，如[此处](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)所述。
+你可以通过从已连接的云存储服务下载音频文件来添加到应用中，如[此处](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)所述。
 
 ### 离线模式
 
-您可以自动同步文件以进行离线播放，如[此处](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)所述。
+你可以自动同步文件以进行离线播放，如[此处](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)所述。
 
 ### 从设备导入文件
 
@@ -83,13 +83,13 @@ readingTime: 5
 1. 启动汽车并确保已开启 **Bluetooth** 和 **Wi-Fi**。
 2. 在 iPhone 上，前往：
    - **设置 > 一般 > CarPlay**
-3. 从可用车辆列表中选择您的汽车。
+3. 从可用车辆列表中选择你的汽车。
 4. 按照汽车显示屏上的说明完成配对。
 
 ### 可选：自定义 CarPlay 布局
 
 - 前往**设置 > 一般 > CarPlay**
-- 从列表中选择您的汽车
+- 从列表中选择你的汽车
 - 点击**自定义**以重新排列或隐藏应用
 
 ### 故障排除提示
@@ -100,7 +100,7 @@ readingTime: 5
 
 ## CarPlay 模式下的应用界面
 
-启动 Evermusic 或 Flacbox 应用并进入 CarPlay 模式后，您将看到主界面分为 4 个主要标签页：资料库、连接、本地文件、设置。
+启动 Evermusic 或 Flacbox 应用并进入 CarPlay 模式后，你将看到主界面分为 4 个主要标签页：资料库、连接、本地文件、设置。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="CarPlay 主菜单" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -110,63 +110,65 @@ readingTime: 5
 
 Evermusic 中的**资料库**标签页是所有音乐的组织中心。将曲目添加到资料库后——无论是来自云存储、本地文件还是 iTunes——应用会自动读取元数据并整齐地分组到**专辑**、**艺术家**、**流派**等类别中。
 
-此屏幕可快速访问您的收藏夹、最近使用、播放列表、书签和所有已添加的曲目。您还可以从上次会话继续播放、查看未播放的歌曲，并按标签或来源类型浏览音乐。
+此屏幕可快速访问你的收藏夹、最近使用、播放列表、书签和所有已添加的曲目。你还可以从上次会话继续播放、查看未播放的歌曲，并按标签或来源类型浏览音乐。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="资料库" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-**资料库**部分包含以下类别：
+**资料库**部分的组织方式如下：
 
-- **继续播放** – 恢复上次的播放列表或歌曲队列
-- **收藏夹** – 您标记了星标的曲目
-- **最近使用** – 您最近播放的歌曲
-- **未播放的歌曲** – 您已添加但尚未播放的曲目
-- **书签** – 长音频文件中保存的位置
-- **播放列表** – 您自定义和自动生成的合集
-- **歌曲** – 按标题分组的所有歌曲
-- **专辑** – 按专辑名称分组
-- **专辑艺术家** – 按专辑艺术家元数据分组
-- **艺术家** – 按艺术家标签分组
-- **流派** – 基于嵌入的流派信息
-- **作曲家** – 按作曲家元数据整理
-- **此应用中的文件** – 存储在应用中的离线文件
-- **此 iPhone 上的文件** – 从"文件"应用手动导入的曲目
-- **iTunes 音乐** – 来自 iPod 资料库的音乐（不包括 Apple Music）
-- **在线文件** – 直接从云服务流媒体播放的音乐
+- **继续播放** – 启用**保存播放队列**后显示在顶部。恢复上次的播放列表或歌曲队列
+- **快速访问**：
+  - **收藏夹** – 你标记了星标的曲目
+  - **最近使用** – 你最近播放的歌曲
+  - **未播放的歌曲** – 你已添加但尚未播放的曲目
+  - **书签** – 长音频文件中保存的位置
+- **类别**：
+  - **播放列表** – 你自定义和自动生成的合集
+  - **歌曲** – 按标题分组的所有歌曲
+  - **专辑** – 按专辑名称分组
+  - **专辑艺术家** – 按专辑艺术家元数据分组
+  - **艺术家** – 按艺术家标签分组
+  - **流派** – 基于嵌入的流派信息
+  - **作曲家** – 按作曲家元数据整理
+- **位置**：
+  - **本地文件** – 存储在应用中的离线文件以及从"文件"应用导入的曲目，按歌曲、专辑、艺术家等分组。要以文件夹形式浏览，请使用**本地文件**标签页（**此应用中的文件**和**此 iPhone 上的文件**部分）
+  - **在线文件** – 直接从云服务流媒体播放的音乐
+- **iTunes 音乐** – 显示在「位置」之后：来自 iPod 资料库的音乐（不包括 Apple Music），按歌曲、专辑、艺术家等分组
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="专辑视图" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-您可以打开任何子菜单并点击曲目立即开始播放。如需更详细的信息，请查看完整的[音乐资料库指南](/docs/guide/evermusic/evermusic-guide-music-library/)。
+你可以打开任何子菜单并点击曲目立即开始播放。如需更详细的信息，请查看完整的[音乐资料库指南](/docs/guide/evermusic/evermusic-guide-music-library/)。
 
 
 ## 连接
 
-**连接**标签页是您访问和管理所有已连接的云存储服务和本地网络设备的中心枢纽。
+**连接**标签页是你访问和管理所有已连接的云存储服务和本地网络设备的中心枢纽。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="连接" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/connections-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-从这里，您可以连接到流行的云平台，如 Dropbox、Google Drive、OneDrive、MEGA、iCloud Drive，甚至 SMB、DLNA 和 WebDAV 等网络驱动器。连接后，您可以直接在应用内浏览、流播、下载和管理文件。
+从这里，你可以连接到流行的云平台，如 Dropbox、Google Drive、OneDrive、MEGA、iCloud Drive，甚至 SMB、DLNA 和 WebDAV 等网络驱动器。连接后，你可以直接在应用内浏览、流播、下载和管理文件。
 
 **连接**屏幕包含以下部分：
 
-- **收藏文件** – 快速访问您标记为收藏的文件夹或文件，便于快速导航，在 CarPlay 中尤其有用。
-- **最近打开的文件** – 查看您从已连接服务访问的最新文件。
+- **收藏夹**（位于**快速访问**中）– 快速访问你标记为收藏的文件夹或文件，便于快速导航，在 CarPlay 中尤其有用。
+- **最近使用**（位于**快速访问**中）– 查看你从已连接服务访问的最新文件。
 - **云存储** – 管理所有已连接的云服务和本地网络驱动器。
 
-您可以在连接主屏幕上使用**"连接到云存储"**选项来连接新的云服务。连接后，您可以浏览文件夹、查看音乐资料库，甚至可以即时流播或下载曲目。如果文件夹嵌套很深，您可以**将其标记为收藏**以便日后轻松访问——这对需要快速导航的 CarPlay 用户特别有帮助。
+你可以在连接主屏幕上使用**"连接云存储"**选项来连接新的云服务。连接后，你可以浏览文件夹、查看音乐资料库，甚至可以即时流播或下载曲目。如果文件夹嵌套很深，你可以**将其标记为收藏**以便日后轻松访问——这对需要快速导航的 CarPlay 用户特别有帮助。
 
-您还可以使用 **Wi-Fi Drive** 或 **iTunes 文件共享**从电脑无线或通过 USB 导入音乐。支持连接 NAS 设备、外部驱动器和本地网络，让您完全掌控音乐的存储和访问方式。
+你还可以使用 **Wi-Fi Drive** 或 **iTunes 文件共享**从电脑无线或通过 USB 导入音乐。支持连接 NAS 设备、外部驱动器和本地网络，让你完全掌控音乐的存储和访问方式。
 
 要了解有关连接和管理云端及网络资料库的所有方式的更多信息，请阅读完整的[连接指南](/docs/guide/evermusic/evermusic-guide-connections/)。
 
 ## 本地文件
 
-**本地文件**部分是您管理直接存储在设备上或 Evermusic 应用的**文档**目录中的音频文件的中心枢纽。它还包括从云存储下载的离线文件、音频播放器缓存文件以及您设为可离线播放的文件夹。此部分确保您即使在没有互联网连接的情况下也能欣赏音乐资料库。
+**本地文件**部分是你管理直接存储在设备上或 Evermusic 应用的**文档**目录中的音频文件的中心枢纽。它还包括从云存储下载的离线文件、音频播放器缓存文件以及你设为可离线播放的文件夹。此部分确保你即使在没有互联网连接的情况下也能欣赏音乐资料库。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="本地文件" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -174,19 +176,19 @@ Evermusic 中的**资料库**标签页是所有音乐的组织中心。将曲目
 
 **本地文件**屏幕组织为以下关键部分：
 
-- **收藏文件** – 您标记为收藏的文件夹或文件的快捷方式。对 CarPlay 或快速访问特别有用。
-- **最近打开的文件** – 您最近从本地存储打开的曲目和文件夹。
+- **收藏夹**（位于**快速访问**中）– 你标记为收藏的文件夹或文件的快捷方式。对 CarPlay 或快速访问特别有用。
+- **最近使用**（位于**快速访问**中）– 你最近从本地存储打开的曲目和文件夹。
 - **文档** – 显示应用内部文档目录中的所有文件和文件夹。包括通过云下载、Wi-Fi Drive、iTunes 文件共享或 USB 传输添加的项目。
-- **离线文件夹** – 显示您标记为离线使用的所有文件夹（例如，为离线播放下载的云文件夹、专辑、播放列表或艺术家合集）。
+- **离线文件夹** – 显示你标记为离线使用的所有文件夹（例如，为离线播放下载的云文件夹、专辑、播放列表或艺术家合集）。
 - **iCloud** – 显示通过 iCloud Drive 同步的内容，确保跨设备访问。
 - **设备文件夹** – 位于 iPhone/iPad 上应用外部的文件夹。通过系统文件选择器或文件夹连接手动添加。
-- **音频播放器** – 用于淡入淡出和性能优化的缓存文件夹。可在设置中禁用或清除。
+- **播放缓存** – 用于淡入淡出和性能优化的缓存文件夹。可在设置中禁用或清除。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="本地文件中的设备文件夹" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-您可以在完整的[本地文件指南](/docs/guide/evermusic/evermusic-guide-local-files/)中了解更多信息。
+你可以在完整的[本地文件指南](/docs/guide/evermusic/evermusic-guide-local-files/)中了解更多信息。
 
 ## 文件夹视图
 
@@ -194,19 +196,19 @@ Evermusic 中的**资料库**标签页是所有音乐的组织中心。将曲目
 {{< ls-card title="" subtitle="带封面的本地文件夹" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-folder-with-images-2.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-打开文件夹时，您会在顶部看到一组便捷操作：
+打开文件夹时，你会在顶部看到一组便捷操作：
 
 - **播放全部** – 将当前文件夹（和子文件夹）中的所有音频文件添加到播放器队列。
-- **随机播放全部** – 以随机顺序添加相同文件。
+- **全部随机播放** – 以随机顺序添加相同文件。
 - **继续播放** – 如果在应用设置中启用，则从上次保存的位置继续播放。
 
-## 内容深度限制
+## 导航限制
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="内容深度限制" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="导航限制" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-使用 CarPlay 时，您可能会遇到**"内容深度限制"**错误——尤其是当您的音乐资料库有许多深度嵌套的文件夹时。
+使用 CarPlay 时，你可能会遇到**"导航限制"**提示——尤其是当你的音乐资料库有许多深度嵌套的文件夹时。
 这是由于 CarPlay 系统的限制，它限制了可以显示的文件夹层级数量。
 
 **如何解决**
@@ -236,7 +238,7 @@ Evermusic 中的**资料库**标签页是所有音乐的组织中心。将曲目
 - 曲目标题、艺术家和专辑封面
 - 播放模式，如**重复**、**随机播放**和**播放速度**调整
 
-此屏幕让您在驾驶时安全高效地控制聆听体验。
+此屏幕让你在驾驶时安全高效地控制聆听体验。
 
 ## 设置
 
@@ -244,15 +246,15 @@ Evermusic 中的**资料库**标签页是所有音乐的组织中心。将曲目
 {{< ls-card title="" subtitle="设置菜单" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-2.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行为。这些设置有助于提升性能、减少干扰并提供更流畅的聆听体验。
+CarPlay 界面中的**设置**部分允许你自定义应用在驾驶时的行为。这些设置有助于提升性能、减少干扰并提供更流畅的聆听体验。
 
 - **刷新屏幕** – 手动重新加载 CarPlay 界面并更新所有内容元素。
-- **一般** – 配置基本音频播放设置：
+- **播放** – 配置基本播放设置：
   - 重复模式
   - 随机播放模式
-  - 音频输出模式
   - 保存播放位置
-  - 保存音频播放器状态
+  - 保存播放队列
+- **声音** – 音频设置，例如音频输出模式，以及下文介绍的音频均衡器、交叉淡化播放和无缝播放。
 
 - **排序** – 调整 CarPlay 菜单（如文件、音乐资料库和连接）中内容的排序方式。
 
@@ -260,10 +262,10 @@ CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行�
 {{< ls-card title="" subtitle="排序选项菜单" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **内容加载限制** – 设置每个屏幕显示的项目数量。较低的限制可提高加载速度并减少滚动。
+- **每页显示项数** – 设置每个屏幕显示的项目数量。较低的限制可提高加载速度并减少滚动。
 - **显示图片** – 开启/关闭专辑封面和图标。禁用图片可能会提升 CarPlay 性能。
-- **连接时暂停播放** – 连接 CarPlay 时自动暂停音频，以避免突然大声播放。
-- **文件加载** – 指定加载云文件时使用的网络类型（仅 Wi-Fi 或 Wi-Fi + 蜂窝网络）。
+- **设备连接时继续** – 此选项位于应用的**设置 → 音频播放器 → 通用**中，而不在 CarPlay 屏幕上。如果你不希望 CarPlay 连接时自动开始播放，请将其关闭，以避免突然大声播放。
+- **文件加载中** – 指定加载云文件时使用的网络类型（仅 Wi-Fi 或 Wi-Fi + 蜂窝网络）。
 
 - **音频均衡器**
 
@@ -277,10 +279,10 @@ CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行�
 {{< ls-card title="" subtitle="均衡器预设列表" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **淡入淡出播放**
+- **交叉淡化播放**
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="淡入淡出播放" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="交叉淡化播放" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
 通过将一首歌的结尾与下一首歌的开头重叠来创建歌曲之间的平滑过渡。淡入淡出持续时间可自定义。
@@ -293,7 +295,7 @@ CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行�
 
 无缝播放曲目，没有间断——非常适合现场录音、DJ 混音和概念专辑。
 
-这些设置也可以在移动界面的**设置 → CarPlay** 中找到，您可以在将 iPhone 连接到车辆之前微调播放和界面行为。
+这些设置也可以在移动界面的**设置 → CarPlay** 中找到，你可以在将 iPhone 连接到车辆之前微调播放和界面行为。
 
 要了解更多信息，请阅读完整的[设置指南](/docs/guide/evermusic/evermusic-guide-settings/)。
 
@@ -301,7 +303,7 @@ CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行�
 
 ## 结论
 
-借助 **Evermusic** 和 **Flacbox**，使用 Apple CarPlay 在车内播放自己的音乐变得简单、灵活且可靠。无论您是从云存储流媒体播放、访问本地文件还是离线播放已下载的曲目——这些应用旨在让您在驾驶时完全掌控聆听体验。
+借助 **Evermusic** 和 **Flacbox**，使用 Apple CarPlay 在车内播放自己的音乐变得简单、灵活且可靠。无论你是从云存储流媒体播放、访问本地文件还是离线播放已下载的曲目——这些应用旨在让你在驾驶时完全掌控聆听体验。
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="CarPlay 正在播放屏幕" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/carplay-nowplaying-2.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -309,14 +311,14 @@ CarPlay 界面中的**设置**部分允许您自定义应用在驾驶时的行�
 
 从无缝的云集成到离线文件夹同步，从深度音乐资料库组织到可自定义的均衡器和淡入淡出播放——这些功能使 Evermusic 和 Flacbox 不仅仅是音频播放器。它们是专为发烧友、通勤者和日常用户设计的智能 CarPlay 伴侣。
 
-通过本指南，您已经学会了如何：
+通过本指南，你已经学会了如何：
 
 - 从云端、USB 或 iTunes 将音乐添加到 iPhone
-- 将 CarPlay 与您的车辆连接和设置
+- 将 CarPlay 与你的车辆连接和设置
 - 从资料库、连接或本地文件导航和管理音乐
 - 使用高级音频设置自定义 CarPlay 播放
 
-现在轮到您握住方向盘，享受您最喜爱的音乐——按您的方式——每次驾驶时。
+现在轮到你握住方向盘，享受你最喜爱的音乐——按你的方式——每次驾驶时。
 
 在我们完整的 [Evermusic 用户指南](/docs/guide/evermusic/)中探索更多功能、设置和教程。
 
@@ -327,15 +329,15 @@ Evermusic 和 Flacbox 支持多种音频格式，包括 MP3、FLAC、AAC、WAV�
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 CarPlay 上播放 Google Drive 或 Dropbox 中的音乐吗？" closed="true" %}}
-可以。Evermusic 和 Flacbox 都允许您连接到 Google Drive、Dropbox、OneDrive、MEGA 等云存储服务。您可以直接流媒体播放音乐或下载以进行离线 CarPlay 播放。
+可以。Evermusic 和 Flacbox 都允许你连接到 Google Drive、Dropbox、OneDrive、MEGA 等云存储服务。你可以直接流媒体播放音乐或下载以进行离线 CarPlay 播放。
 {{% /ls-details %}}
 
 {{% ls-details title="在 CarPlay 上播放音乐需要互联网连接吗？" closed="true" %}}
-不需要。您可以从云存储下载音乐进行离线播放。文件存储在 iPhone 本地后，无需互联网连接即可通过 CarPlay 播放。
+不需要。你可以从云存储下载音乐进行离线播放。文件存储在 iPhone 本地后，无需互联网连接即可通过 CarPlay 播放。
 {{% /ls-details %}}
 
-{{% ls-details title="为什么我在 CarPlay 上看到内容深度限制错误？" closed="true" %}}
-CarPlay 限制了它可以显示的文件夹层级数量。如果您的音乐位于深度嵌套的文件夹中，请将这些文件夹添加到收藏夹，以便您可以直接从 CarPlay 中的收藏夹菜单访问它们。
+{{% ls-details title="为什么我在 CarPlay 上看到导航限制提示？" closed="true" %}}
+CarPlay 限制了它可以显示的文件夹层级数量。如果你的音乐位于深度嵌套的文件夹中，请将这些文件夹添加到收藏夹，以便你可以直接从 CarPlay 中的收藏夹菜单访问它们。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 或 Flacbox 可以免费与 CarPlay 一起使用吗？" closed="true" %}}

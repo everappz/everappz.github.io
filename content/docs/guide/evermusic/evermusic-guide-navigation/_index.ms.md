@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic menawarkan antara muka pengguna yang intuitif yang menyerupai apl Muzik asli dengan rapat. Apa yang membezakannya dari banyak apl muzik popular ialah pengurus fail terbina dalamnya, memberikan pengguna kuasa untuk mengedit fail audio dan memindahkannya ke dan dari storan awan dengan lancar.
 
-Fungsi Evermusic dibahagikan dengan bijak kepada dua komponen yang berbeza: Perpustakaan Muzik, yang boleh diakses dengan mudah melalui tab "Perpustakaan Muzik" dan "Senarai Main", dan bahagian Fail, yang terdapat di bawah tab "Sambungan" dan "Fail Tempatan".
+Fungsi Evermusic dibahagikan dengan bijak kepada dua komponen yang berbeza: Perpustakaan Muzik, yang boleh diakses dengan mudah melalui tab "Perpustakaan" dan "Senarai main", dan bahagian Fail, yang terdapat di bawah tab "Sambungan" dan "Fail Tempatan".
 
 ## Bahagian
 
@@ -30,7 +30,7 @@ Sama ada anda menggunakan iPhone, iPad, atau mod padat pada Mac, semua ciri apl 
 
 **Sambungan:** Anda boleh menyambungkan perkhidmatan storan awan seperti Google Drive, MEGA, OneDrive, dan Dropbox, serta komputer dan NAS peribadi anda dengan mudah pada skrin ini.
 
-**Senarai Main:** Urus semua senarai main anda di sini, di mana anda boleh membuat, mengedit, mengalih keluar, menukar susunan lagu, mengaktifkan mod luar talian, dan menambah lagu ke baris gilir pemain.
+**Senarai main:** Urus semua senarai main anda di sini, di mana anda boleh membuat, mengedit, mengalih keluar, menukar susunan lagu, mengaktifkan mod luar talian, dan menambah lagu ke baris gilir pemain.
 
 **Perpustakaan:** Bahagian ini memaparkan dengan kemas semua trek yang tersedia, dikumpulkan mengikut Artis, Genre, dan Album. Anda boleh menambah lagu ke perpustakaan muzik anda secara manual atau automatik, dan ia termasuk trek iPod dan muzik yang dimuat turun.
 
@@ -40,7 +40,7 @@ Bahagian fail tempatan dibahagikan kepada dua kategori: Fail dalam aplikasi ini,
 
 **Tetapan:** Ubah suai tetapan aplikasi, termasuk pilihan popular seperti main balik crossfade, penyegerakan perpustakaan muzik, cache pemain, cache karya seni album, antara muka pengguna, dan penyetempatan.
 
-**Akses Pantas:** Navigasi dengan lancar ke trek dan fail kegemaran dan yang baru dimainkan. Untuk pengguna Mac dan iPad, bahagian khusus tersedia, manakala pengguna iPhone boleh menemuinya dengan mudah dalam bahagian 'Fail Tempatan,' 'Sambungan,' dan 'Perpustakaan Muzik' yang terletak di bahagian atas skrin.
+**Akses cepat:** Navigasi dengan lancar ke trek dan fail kegemaran dan yang baru dimainkan. Untuk pengguna Mac dan iPad, bahagian khusus tersedia, manakala pengguna iPhone boleh menemuinya dengan mudah dalam bahagian 'Fail Tempatan,' 'Sambungan,' dan 'Perpustakaan' yang terletak di bahagian atas skrin.
 
 ## Pemain Mini pada iPhone
 
@@ -74,7 +74,7 @@ Anda boleh mendedahkan atau menyembunyikan bar alat ini dengan mudah dengan isya
 - **Cari:** Mulakan carian dalam konteks semasa.
 - **Teruskan Main Balik:** Evermusic menawarkan ciri 'Teruskan Main Balik' yang lancar, direka untuk memulihkan keadaan pemain audio dengan mudah untuk direktori semasa, album, artis, atau senarai main dari kedudukan terakhir yang disimpan. Fungsi ini tersedia jika diaktifkan dalam tetapan aplikasi.
 - **Main Semua:** Tambah dengan mudah semua trek dari halaman semasa ke baris gilir pemain audio, mengekalkan susunan pengurutan semasa.
-- **Kocok Semua:** Tambah semua trek dari halaman semasa ke baris gilir pemain audio, mengocoknya sebelum menambah untuk pengalaman mendengar yang menyenangkan.
+- **Main semua secara rawak:** Tambah semua trek dari halaman semasa ke baris gilir pemain audio, mengocoknya sebelum menambah untuk pengalaman mendengar yang menyenangkan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bar Alat Atas dengan Cari, Main Semua, dan Kocok Semua" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ Apl kami boleh diakses sepenuhnya dengan teknologi VoiceOver, memastikan setiap 
 ### Untuk melaraskan kedudukan trek dalam senarai main dengan VoiceOver
 
 1. Buka senarai main dan ketuk butang "Lagi".
-2. Pilih "Tukar Susunan Lagu." Paparan akan bertukar ke mod pengeditan.
+2. Pilih "Tukar urutan lagu." Paparan akan bertukar ke mod pengeditan.
 3. Ketuk ikon penunjuk susun semula berhampiran tajuk trek untuk memberikannya fokus.
 4. Ketuk dua kali ikon penunjuk susun semula dengan cepat. Pada ketukan kedua, jangan lepaskan jari anda — tahan sehingga anda mendengar bunyi yang menunjukkan sel sedia untuk dipindahkan.
 5. Sekarang, anda boleh memindahkan sel ke kedudukan baru.
@@ -183,11 +183,11 @@ Evermusic termasuk antara muka **Apple CarPlay** yang lengkap (iOS sahaja) yang 
 UI CarPlay mencerminkan bahagian perpustakaan anda yang paling banyak digunakan dalam susun atur yang telah Apple laraskan untuk kereta. Dari menu utama anda boleh melayari:
 
 - **Perpustakaan** — Lagu, Album, Artis Album, Artis, Genre, Komposer, Baru Dimainkan, Kegemaran.
-- **Senarai Main** — setiap senarai main yang anda cipta atau import (termasuk senarai main yang disegerakkan luar talian).
+- **Senarai main** — setiap senarai main yang anda cipta atau import (termasuk senarai main yang disegerakkan luar talian).
 - **Fail Tempatan** — folder dalam direktori Dokumen apl dan Folder Luar Talian anda.
 - **Sambungan** — akaun awan yang disambungkan supaya anda boleh memilih lagu terus dari Google Drive, Dropbox, iCloud Drive, MEGA, Synology, atau sumber lain semasa diparkir.
 
-Setiap trek dimainkan melalui enjin audio penuh Evermusic — termasuk **penyama 10-jalur**, **crossfade**, **main balik gapless**, **audio spatial**, dan **kawalan kelajuan main balik** — jadi muzik yang anda dengar dalam kereta kedengaran sama seperti pada telefon anda, tanpa persediaan tambahan.
+Setiap trek dimainkan melalui enjin audio penuh Evermusic — termasuk **penyama 10-jalur**, **crossfade**, **main balik tanpa sela**, **audio spatial**, dan **kawalan kelajuan main balik** — jadi muzik yang anda dengar dalam kereta kedengaran sama seperti pada telefon anda, tanpa persediaan tambahan.
 
 ### Templat Sedang Dimainkan
 
@@ -198,10 +198,10 @@ Templat CarPlay **Sedang Dimainkan** standard memberikan anda kawalan mesra ster
 CarPlay direka untuk memastikan perhatian anda pada jalan raya — dan Evermusic mengikuti prinsip yang sama. Gunakan tabiat-tabiat ini untuk kekal selamat:
 
 - **Bina senarai main di rumah terlebih dahulu.** Melayari berdozen album di jalan raya adalah mengganggu. Buat beberapa senarai main "memandu" terlebih dahulu dan aktifkan **Mod luar talian** pada setiap satu supaya ia dimainkan walaupun tanpa isyarat sel di terowong dan kawasan luar bandar.
-- **Aktifkan "Jeda main balik apabila disambungkan"** dalam **Tetapan → CarPlay → Jeda main balik apabila disambungkan**. Ini menghentikan Evermusic seketika CarPlay disambungkan supaya anda tidak mendapat letupan volum tiba-tiba dari tahap fon kepala.
+- **Biarkan "Sambung semula apabila peranti bersambung" dimatikan** dalam **Tetapan → Pemain audio → Umum** (ia dimatikan secara lalai). Evermusic kemudian tidak menyambung semula main balik secara automatik sebaik sahaja CarPlay disambungkan, supaya anda tidak mendapat letupan volum tiba-tiba dari tahap fon kepala.
 - **Gunakan kawalan suara.** Tekan butang **arahan suara** pada stereng anda atau katakan *"Hey Siri, mainkan senarai main Memandu saya dalam Evermusic"* — sokongan Siri Intents bermakna anda boleh memulakan main balik, melangkau trek, dan melaraskan volum tanpa menyentuh skrin.
 - **Sematkan widget Sedang Dimainkan ke papan pemuka CarPlay** (lihat bahagian di atas) supaya anda tidak perlu membuka apl penuh untuk menjeda atau melangkau — kebanyakan tindakan adalah satu ketukan dari papan pemuka.
-- **Turunkan kelajuan pembaca metadata**. Jika anda menggunakan data selular dengan perpustakaan yang besar, tetapkan **Tetapan → Perpustakaan Muzik → Pembacaan Metadata** ke **Lagu Semasa** supaya apl tidak menarik ribuan permintaan awan di latar belakang semasa anda memandu.
+- **Turunkan kelajuan pembaca metadata**. Jika anda menggunakan data selular dengan perpustakaan yang besar, tetapkan **Tetapan → Perpustakaan → Imbasan metadata → Mod membaca** ke **Lagu semasa** supaya apl tidak menarik ribuan permintaan awan di latar belakang semasa anda memandu.
 - **Nyahaktifkan imej dalam CarPlay** apabila perpustakaan anda besar. **Tetapan → CarPlay → Tunjuk imej → Mati** memastikan senarai pantas pada unit kepala yang lebih perlahan dan mengurangkan kekacauan visual.
 - **Jangan baca widget Lirik semasa memandu.** Selamat pada lampu merah atau dengan penumpang, tetapi sebaliknya pastikan perhatian anda pada jalan raya dan dengarkan sebaliknya.
 

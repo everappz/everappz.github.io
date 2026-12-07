@@ -8,7 +8,7 @@ readingTime: 4
 ---
 
 
-Everdisk zamienia iPhone'a lub iPada w **bezprzewodowy dysk** oraz centrum, które łączy się także z pozostałymi urządzeniami. Udostępniasz wybrane pliki, zdjęcia, filmy i muzykę, a wszystko w Twojej sieci lokalnej może po nie sięgnąć - smart TV, Mac lub PC, przeglądarka internetowa czy inny telefon. Nie potrzeba kont, chmury ani niczego dodatkowego do zainstalowania po drugiej stronie. Wystarczy dotknąć **Start** i już możesz działać.
+Everdisk zamienia iPhone'a lub iPada w **bezprzewodowy dysk** oraz centrum, które łączy się także z pozostałymi urządzeniami. Udostępniasz wybrane pliki, zdjęcia, filmy i muzykę, a wszystko w Twojej sieci lokalnej może po nie sięgnąć - smart TV, Mac lub PC, przeglądarka internetowa czy inny telefon. Nie potrzeba kont, chmury ani niczego dodatkowego do zainstalowania po drugiej stronie. Wystarczy dotknąć **Uruchom** i już możesz działać.
 
 Aplikacja uruchamia **pięć serwerów jednocześnie**, dzięki czemu każde urządzenie łączy się tak, jak lubi:
 
@@ -28,7 +28,7 @@ Ten przewodnik krok po kroku wyjaśnia każdą część aplikacji. Wybierz sekcj
 
 
 {{< cards >}}
-  {{< ls-card icon="play" title="Udostępnianie" subtitle="Dotknij Start, wybierz, co udostępnić, i uruchom wszystkie pięć serwerów naraz. Poznaj ekran Udostępniania od podstaw." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
+  {{< ls-card icon="play" title="Udostępnianie" subtitle="Dotknij Uruchom, wybierz, co udostępnić, i uruchom wszystkie pięć serwerów naraz. Poznaj ekran Udostępniania od podstaw." link="/docs/guide/everdisk/everdisk-guide-sharing" >}}
 
   {{< ls-card icon="desktop-computer" title="Podłącz swoje urządzenia" subtitle="Jak telewizor, Mac lub PC, przeglądarka, inny telefon albo kabel USB łączą się z udostępnionymi plikami." link="/docs/guide/everdisk/everdisk-guide-connect" >}}
 

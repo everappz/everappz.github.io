@@ -186,7 +186,7 @@ Evertag understøtter to redigeringstilstande:
 
 - **Batchtilstand**
   - Vælg og rediger flere filer på én gang
-  - Tryk på **Rediger flere filer samtidig** nederst på skærmen
+  - Tryk på **Rediger filer samtidigt** nederst på skærmen
 
 ## Enkeltfiltilstand: udvidede tags
 
@@ -204,10 +204,10 @@ Tags inkluderer:
 Du kan starte batchtilstand fra:
 
 1. **Filhåndtering**
-   - Tryk på **Flere handlinger (•••)** > **Vælg filer** > **Rediger audio-tags**
+   - Tryk på **Flere handlinger (•••)** > **Vælg filer** > **Rediger lydtags**
 
 2. **Tag-editor**
-   - Tryk på en fil > rul ned > tryk på **Rediger filer samtidig**
+   - Tryk på en fil > rul ned > tryk på **Rediger filer samtidigt**
 
 Når dine redigeringer er færdige, tryk **Gem**.
 
@@ -282,7 +282,7 @@ Tving Spotify-appen til at lukke og åbn den igen. Spotify cacher metadata og ha
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg redigere tags for flere filer på én gang?" closed="true" %}}
-Ja. Evertag understøtter batchredigering. Vælg flere filer og tryk «Rediger flere filer samtidig» for at opdatere tags og kunstværk for alle valgte numre på én gang.
+Ja. Evertag understøtter batchredigering. Vælg flere filer og tryk «Rediger filer samtidigt» for at opdatere tags og kunstværk for alle valgte numre på én gang.
 {{% /ls-details %}}
 
 {{% ls-details title="Skal jeg kopiere filer til Spotify-mappen?" closed="true" %}}

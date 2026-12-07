@@ -22,17 +22,17 @@ readingTime: 6
 | **Υποστηριζόμενες μορφές** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR και άλλα | Όλα όσα αναπαράγει το Evermusic, καθώς και DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) και όλες τις μορφές που αποκωδικοποιεί το FFmpeg (50+) |
 | **Μουσική tracker / MOD** | Όχι | Ναι: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Πραγματική αναπαραγωγή χωρίς κενά** | Ναι | Όχι |
-| **Αναπαραγωγή crossfade** | Ναι, ρυθμιζόμενη από 1 έως 30 δευτερόλεπτα | Όχι |
+| **Αναπαραγωγή με ομαλή μετάβαση** | Ναι, ρυθμιζόμενη από 1 έως 30 δευτερόλεπτα | Όχι |
 | **Χωρικός ήχος** | Ναι | Όχι |
 | **Τονικό ύψος & ρυθμός** | Αλγόριθμοι time-pitch (χρονικού πεδίου, φασματικοί, varispeed) | Ανεξάρτητο τονικό ύψος και ρυθμός μέσω της μηχανής BASS |
-| **Εφέ ήχου σε πραγματικό χρόνο** | Reverb, Delay, Distortion, Compressor, Crossfeed, Κανονικοποίηση έντασης | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Κανονικοποίηση έντασης |
+| **Εφέ ήχου σε πραγματικό χρόνο** | Reverb, Delay, Distortion, Compressor, Crossfeed, Κανονικοποίηση έντασης ήχου | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Κανονικοποίηση έντασης ήχου |
 | **Αλυσίδα DSP** | Καμία | 14 φίλτρα με δυνατότητα αναδιάταξης: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Οπτικοποίηση μουσικής** | Ναι | Ναι |
-| **Κανονικοποίηση έντασης (EBU R128)** | Ναι | Ναι |
+| **Κανονικοποίηση έντασης ήχου (EBU R128)** | Ναι | Ναι |
 | **Ισοσταθμιστής 10 ζωνών + εισαγωγή/εξαγωγή προεπιλογών** | Ναι | Ναι |
 | **Ρυθμός δειγματοληψίας εξόδου, κανάλια, μεικτή λειτουργία** | Ναι | Ναι, καθώς και ρύθμιση προτιμώμενης διάρκειας IO buffer |
 | **Έλεγχος ταχύτητας αναπαραγωγής** | Ναι | Ναι |
-| **Αποθήκευση cloud** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα |
+| **Χώρος αποθήκευσης στο σύννεφο** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα |
 | **Διακομιστές πολυμέσων** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
 | **Υπολογιστής & NAS** | SMB, WebDAV, DLNA, FTP, SFTP, NFS· εγγενής υποστήριξη QNAP, Synology Drive, Nextcloud, WD My Cloud Home | SMB, WebDAV, DLNA, FTP, SFTP, NFS· εγγενής υποστήριξη QNAP, Synology Drive, Nextcloud, WD My Cloud Home |
 | **USB, τοπικά & Wi-Fi** | Κάρτες SD και μονάδες USB (SanDisk iXpand), Κοινή χρήση αρχείων iTunes, μεταφορά μέσω Wi-Fi | Κάρτες SD και μονάδες USB (SanDisk iXpand), Κοινή χρήση αρχείων iTunes, μεταφορά μέσω Wi-Fi |
@@ -67,9 +67,9 @@ readingTime: 6
 
 Και οι δύο εφαρμογές επεξεργάζονται εφέ σε πραγματικό χρόνο σε οτιδήποτε αναπαράγετε, συμπεριλαμβανομένων των ροών cloud και του διαδικτυακού ραδιοφώνου, χωρίς επανακωδικοποίηση.
 
-Το **Evermusic** διαθέτει 6 εφέ, βασισμένα στο Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed και Κανονικοποίηση έντασης.
+Το **Evermusic** διαθέτει 6 εφέ, βασισμένα στο Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed και Κανονικοποίηση έντασης ήχου.
 
-Το **Flacbox** διαθέτει 11 εφέ, τα περισσότερα από τα οποία εκτελούνται στη μηχανή BASS™ με βαθύ έλεγχο παραμέτρων ανά εφέ: Reverb (Freeverb), ένα Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed και Κανονικοποίηση έντασης. Αν σας αρέσει να διαμορφώνετε τον ήχο σας, το Flacbox διαθέτει τη μεγαλύτερη και πιο ικανή συστοιχία εφέ.
+Το **Flacbox** διαθέτει 11 εφέ, τα περισσότερα από τα οποία εκτελούνται στη μηχανή BASS™ με βαθύ έλεγχο παραμέτρων ανά εφέ: Reverb (Freeverb), ένα Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed και Κανονικοποίηση έντασης ήχου. Αν σας αρέσει να διαμορφώνετε τον ήχο σας, το Flacbox διαθέτει τη μεγαλύτερη και πιο ικανή συστοιχία εφέ.
 
 ## Αλυσίδα DSP
 
@@ -83,7 +83,7 @@ readingTime: 6
 
 ## Κανονικοποίηση Έντασης
 
-Τόσο το **Evermusic** όσο και το **Flacbox** περιλαμβάνουν κανονικοποίηση έντασης βασισμένη στην ακουστότητα, χρησιμοποιώντας το πρότυπο EBU R128 (ITU-R BS.1770). Σε αντίθεση με το ReplayGain, δεν χρειάζεται ετικέτες και δεν τροποποιεί τα αρχεία σας, οπότε διατηρεί τα κομμάτια σε σταθερή ένταση ακόμη και σε ροές cloud και διαδικτυακό ραδιόφωνο.
+Τόσο το **Evermusic** όσο και το **Flacbox** περιλαμβάνουν κανονικοποίηση έντασης ήχου βασισμένη στην ακουστότητα, χρησιμοποιώντας το πρότυπο EBU R128 (ITU-R BS.1770). Σε αντίθεση με το ReplayGain, δεν χρειάζεται ετικέτες και δεν τροποποιεί τα αρχεία σας, οπότε διατηρεί τα κομμάτια σε σταθερή ένταση ακόμη και σε ροές cloud και διαδικτυακό ραδιόφωνο.
 
 ## Τονικό Ύψος, Ρυθμός και Χωρικός Ήχος
 
@@ -99,7 +99,7 @@ readingTime: 6
 
 Επειδή το Evermusic και το Flacbox μοιράζονται το ίδιο επίπεδο συνδέσεων, τα ακόλουθα λειτουργούν πανομοιότυπα και στα δύο:
 
-- **Αποθήκευση cloud:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα.
+- **Χώρος αποθήκευσης στο σύννεφο:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud και άλλα.
 - **Διακομιστές πολυμέσων:** Plex, Subsonic, Navidrome, Jellyfin και Emby.
 - **Υπολογιστής και NAS:** SMB, WebDAV, DLNA, FTP, SFTP και NFS, με εγγενή υποστήριξη για QNAP, Synology Drive, Nextcloud και WD My Cloud Home.
 - **USB, τοπικά και Wi-Fi:** Κάρτες SD και μονάδες flash USB μέσω αναγνωστών όπως το SanDisk iXpand, Κοινή χρήση αρχείων iTunes και ασύρματη μεταφορά μέσω Wi-Fi.
@@ -150,7 +150,7 @@ readingTime: 6
 {{% /ls-details %}}
 
 {{% ls-details title="Ποια εφαρμογή έχει περισσότερα εφέ ήχου και μια αλυσίδα DSP;" closed="true" %}}
-Το Flacbox. Το Evermusic έχει 6 εφέ (Reverb, Delay, Distortion, Compressor, Crossfeed και Κανονικοποίηση έντασης). Το Flacbox έχει 11 εφέ (προσθέτοντας Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation και ένα Multi-tap echo) καθώς και μια αλυσίδα DSP 14 φίλτρων που φτιάχνετε μόνοι σας. Η αλυσίδα DSP είναι αποκλειστική του Flacbox.
+Το Flacbox. Το Evermusic έχει 6 εφέ (Reverb, Delay, Distortion, Compressor, Crossfeed και Κανονικοποίηση έντασης ήχου). Το Flacbox έχει 11 εφέ (προσθέτοντας Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation και ένα Multi-tap echo) καθώς και μια αλυσίδα DSP 14 φίλτρων που φτιάχνετε μόνοι σας. Η αλυσίδα DSP είναι αποκλειστική του Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Υποστηρίζουν και οι δύο εφαρμογές τις ίδιες υπηρεσίες cloud, διακομιστές πολυμέσων και CarPlay;" closed="true" %}}

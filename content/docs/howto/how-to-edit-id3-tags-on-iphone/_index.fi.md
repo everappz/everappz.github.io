@@ -50,9 +50,9 @@ Napauta 'Lisää'-painiketta ('...') muokattavan tiedoston vieressä.
 {{< ls-card title="" subtitle="Lisää toimintoja" image="/docs/howto/how-to-edit-id3-tags-on-iphone/cloud_server_audio_more_actions.webp" >}}
 {{< /cards >}}
 
-## Valitse 'Muokkaa äänitageja'  
+## Valitse 'Muokkaa äänitunnisteita'  
 
-Valitse ponnahdusvalikosta 'Muokkaa äänitageja.'
+Valitse ponnahdusvalikosta 'Muokkaa äänitunnisteita.'
 
 ## Lataa ja muokkaa  
 
@@ -60,7 +60,7 @@ Odota, kun tiedosto ladataan välimuistiin ja muokkausnäkymä tulee näkyviin.
 
 ## Muokkaa tageja  
 
-'Tagieditori'-näytöllä muokkaa metatietokenttiä kuten Nimi, Artisti, Albumi, Vuosi, Kommentti, Kappalenumero, Genre.   
+'Äänitunnisteiden muokkain' -näytöllä muokkaa metatietokenttiä kuten Nimi, Artisti, Albumi, Vuosi, Kommentti, Kappalenumero, Genre.   
 
 Kun olet valmis muokkaamaan, napauta 'Tallenna'-painiketta tallentaaksesi muutokset.
 
@@ -80,7 +80,7 @@ Kun suljet tagieditorin, sovellus lataa muokatun äänitiedoston automaattisesti
 
 Voit muokata äänitageja tiedostoille, jotka on tallennettu **suoraan laitteeseesi** — tuomatta niitä sovellukseen.
 
-- **Siirry "Paikalliset tiedostot" -osioon**, vieritä sitten alas kohtaan **"Tiedostot tässä laitteessa."**
+- **Siirry "Paikalliset tiedostot" -osioon**, vieritä sitten alas kohtaan **"Tämän laitteen tiedostot."**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tiedostot tässä laitteessa" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
@@ -100,7 +100,7 @@ Voit muokata äänitageja tiedostoille, jotka on tallennettu **suoraan laitteese
 {{< ls-card title="" subtitle="Ulkoisen kansion sisältö" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
 {{< /cards >}}
 
-- Aivan kuten pilvitiedostojen kanssa, napauta **"Lisää toimintoja"** -painiketta äänitiedoston vieressä ja valitse **"Muokkaa äänitageja".**
+- Aivan kuten pilvitiedostojen kanssa, napauta **"Lisää toimintoja"** -painiketta äänitiedoston vieressä ja valitse **"Muokkaa äänitunnisteita".**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lisää toimintoja - Paikallinen tiedosto" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
@@ -139,7 +139,7 @@ Sovellus käyttää MusicBrainz-tietokantaa — yhtä kattavimmista tagitietokan
 
 ### Etsi albumin kansikuva
 
-Käytä metatietoja etsiäksesi oikea albumin kansikuva verkosta. Kun se löytyy, tallenna kuva **Kuviin** järjestelmän kontekstivalikon avulla. Palaa sitten tagieditoriin, napauta Kamera-kuvaketta, siirry **Valokuvakirjastoon** ja valitse tallennettu kuva. Sovellus asettaa sen äänitiedostosi kansiksi. Voit säätää kansikuvien skaalauksen sovelluksen asetuksista.
+Käytä metatietoja etsiäksesi oikea albumin kansikuva verkosta. Kun se löytyy, tallenna kuva **Kuviin** järjestelmän kontekstivalikon avulla. Palaa sitten tagieditoriin, napauta Kamera-kuvaketta, siirry kohtaan **Kuvat-kirjasto** ja valitse tallennettu kuva. Sovellus asettaa sen äänitiedostosi kansiksi. Voit säätää kansikuvien skaalauksen sovelluksen asetuksista.
 
 ### Normalisoi koodaus
 
@@ -151,7 +151,7 @@ Tyhjennä kaikki metatietokentät tiedostosta. Hyödyllinen aloitettaessa alusta
 
 ## Tagieditorin asetukset
 
-Siirry kohtaan **Asetukset → Tagieditori** mukauttaaksesi toimintaa.
+Siirry kohtaan **Asetukset → Äänitunnisteiden muokkain** mukauttaaksesi toimintaa.
 
 ### Albumin kannen skaalaus
 

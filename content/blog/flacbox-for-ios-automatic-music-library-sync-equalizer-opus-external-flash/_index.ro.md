@@ -24,10 +24,10 @@ authors:
 
 Nu mai este nevoie să reîmprospătați manual biblioteca. Noul motor de sincronizare scanează automat folderele cloud selectate și actualizează biblioteca muzicală în timp real.
 
-- Activați prin: **Settings → Music Library → Automatic Sync**
-- Selectați foldere prin **Sync Folder → Change Settings**
-- Alegeți modul de sincronizare: doar Wi-Fi sau Wi-Fi + date mobile
-- Activați **Background Sync** pentru actualizări automate în timp ce playerul este activ (crește consumul de baterie)
+- Activați prin: **Setări → Bibliotecă → Scanare a stocării în cloud**
+- Selectați foldere prin **Foldere cloud → Selectați...**
+- Alegeți tipul de rețea: Wi-Fi sau Wi-Fi și date mobile
+- Activați **Scanare în fundal** pentru actualizări automate în timp ce playerul este activ (crește consumul de baterie)
 
 Colecția dvs. de muzică din cloud rămâne actualizată fără intervenție manuală.
 
@@ -52,7 +52,7 @@ Redați muzică direct de pe un card SD sau microSD conectat la iPhone sau iPad:
 - Folosiți un **Lightning to SD Card Camera Reader Adapter**
 - Introduceți cardul și conectați-l la dispozitiv
 - Deschideți Flacbox -- recunoaște cardul automat
-- Răsfoiți și redați fișiere prin secțiunea **Services → PowerDrive**
+- Răsfoiți și redați fișiere prin secțiunea **Servicii → PowerDrive**
 
 Ideal pentru extinderea bibliotecii muzicale fără a utiliza stocarea dispozitivului.
 
@@ -77,7 +77,7 @@ Da. Conectați un card SD sau microSD folosind un Lightning to SD Card Camera Re
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox se sincronizează automat cu stocarea cloud?" closed="true" %}}
-Da. Începând cu versiunea 1.6, Flacbox poate sincroniza automat biblioteca muzicală din folderele cloud. Activați Sincronizarea Automată în Setări și selectați folderele pe care doriți să le monitorizați.
+Da. Începând cu versiunea 1.6, Flacbox poate sincroniza automat biblioteca muzicală din folderele cloud. Activați Scanare a stocării în cloud în Setări → Bibliotecă și selectați folderele pe care doriți să le monitorizați.
 {{% /ls-details %}}
 
 {{% ls-details title="Este egalizatorul Flacbox personalizabil?" closed="true" %}}

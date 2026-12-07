@@ -93,7 +93,7 @@ Evermusic 9.0 legger til en tilpassbar fanelinje og sidepanel du kan omorganiser
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan tilpasser jeg fanelinjen og sidepanelet i Evermusic?" closed="true" %}}
-Åpne innstillingene for brukergrensesnittet, velg deretter hvilke elementer som vises i fanelinjen og sidepanelet og dra dem i den rekkefølgen du vil ha. Du kan legge til flere elementer slik at favorittskjermene dine er ett trykk unna, og du kan skjule eller utvide seksjonene Koble til, Lokale filer, Mediebibliotek og Innstillinger. Spilleren og kjerneskjermene forblir alltid tilgjengelige, så du kan omorganisere ting fritt uten å miste tilgangen til noe.
+Åpne Innstillinger → Personalisering, velg deretter hvilke elementer som vises i fanelinjen og sidepanelet og dra dem i den rekkefølgen du vil ha. Du kan legge til flere elementer slik at favorittskjermene dine er ett trykk unna, og du kan skjule eller utvide seksjonene Koble til, Lokale filer, Mediebibliotek og Innstillinger. Spilleren og kjerneskjermene forblir alltid tilgjengelige, så du kan omorganisere ting fritt uten å miste tilgangen til noe.
 {{% /ls-details %}}
 
 {{% ls-details title="Hva gjør minimering av fanelinjen ved rulling?" closed="true" %}}

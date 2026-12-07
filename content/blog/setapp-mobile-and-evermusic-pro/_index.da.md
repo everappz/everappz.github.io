@@ -20,33 +20,54 @@ authors:
 
 ## Hvad er Setapp Mobile?
 
-**[Setapp Mobile](https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile)** er en abonnementstjeneste med adgang til over 240 premium Mac- og iOS-apps under én plan.
+**[Setapp Mobile](https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile)** er en abonnementstjeneste, der giver adgang til over 240 premium-apps til Mac og iOS med én plan. I stedet for at betale for enkelte apps eller håndtere køb i appen får du fulde versioner af udvalgte værktøjer samlet i én pakke.
+
+Setapp Mobile bringer denne model til iPhone og iPad og dækker apps til produktivitet, sikkerhed, kreativitet og lyd.
 
 ## Hvad Evermusic Pro tilbyder
 
+Evermusic Pro er en musikafspiller og filhåndtering til iOS med forbindelse til skyen. De vigtigste funktioner er:
+
 - **Cloud-streaming** fra Google Drive, Dropbox, OneDrive, iCloud, WebDAV og NAS
-- **Offline downloads**
-- **ID3 tag-redigering**
-- **10-bånds equalizer med basforstærker**
+- **Offline downloads** til at lytte uden internet
+- **ID3 tag-redigering** til at rette metadata og albumcovers
+- **10-bånds equalizer med basforstærker** til præcis lydkontrol
 - **Biblioteksorganisering** efter album, kunstner, genre og mappe
 - **Formatunderstøttelse** for FLAC, MP3, AAC, WAV, ALAC og OPUS
 
-## Fordele ved Evermusic Pro gennem Setapp
+Appen henvender sig både til almindelige lyttere og audiofile, der vil have fuld kontrol over deres musik.
+
+## Fordele ved at få Evermusic Pro gennem Setapp
 
 ### Ingen køb i appen
-Fuld premiumversion inkluderet i abonnementet.
+
+Evermusic Pro er inkluderet i Setapp Mobile-abonnementet. Du får den fulde premiumversion med det samme og uden skjulte omkostninger.
 
 ### Én app til al din cloud-musik
-Forbind Google Drive, Dropbox, OneDrive og andre i én afspiller.
+
+Forbind Google Drive, Dropbox, OneDrive og andre tjenester i én afspiller. Få adgang til numre fra flere udbydere uden at skifte app.
 
 ### Offline lytning overalt
-Download albums, kunstnere eller playlister til offline brug.
 
-### Audiofil-kvalitet afspilning
-10-bånds equalizer og basforstærker.
+Download albummer, kunstnere eller playlister til offline brug. Ideelt til flyrejser, pendling eller steder med dårlig forbindelse.
 
-### NAS og netværksadgang
-Forbind til **NAS, SMB-delinger** og **WebDAV-servere**.
+### Afspilning i audiofil kvalitet
+
+Den indbyggede 10-bånds equalizer og basforstærker lader dig forme lyden, så den passer til dine hovedtelefoner eller højttalere.
+
+### Adgang til NAS og netværkslagring
+
+Forbind til **NAS, SMB-delinger** og **WebDAV-servere** for at streame fra din personlige lagring på afstand.
+
+## Derfor fungerer kombinationen
+
+- **Ét abonnement, mange apps**: Evermusic Pro plus snesevis af andre premium-værktøjer til en fast pris
+- **Samlet musikhub**: Stream, download og organiser musik på tværs af cloud-tjenester og enheder
+- **Professionelle lydfunktioner**: Fuld formatunderstøttelse, EQ-justering, tag-redigering og adgang til netværkslagring
+
+Uanset om du administrerer et stort FLAC-bibliotek eller har brug for en enkel cloud-streamingapp, der sparer plads på enheden, dækker Evermusic Pro på Setapp begge dele.
+
+Klar til at prøve? Få Evermusic Pro gennem Setapp Mobile, og begynd at streame dit cloud-musikbibliotek i dag.
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile" title="Download Evermusic Pro med Setapp Mobile" icon="download" >}}
@@ -55,21 +76,21 @@ Forbind til **NAS, SMB-delinger** og **WebDAV-servere**.
 ## Ofte stillede spørgsmål
 
 {{% ls-details title="Er Evermusic Pro gratis med Setapp Mobile?" closed="true" %}}
-Ja. Evermusic Pro er inkluderet i Setapp Mobile-abonnementet uden ekstra omkostninger.
+Ja. Evermusic Pro er inkluderet i Setapp Mobile-abonnementet uden ekstra omkostninger. Du får den fulde premiumversion med alle funktioner låst op.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke cloud-tjenester understøtter Evermusic Pro?" closed="true" %}}
-Google Drive, Dropbox, OneDrive, iCloud, Box, MEGA, Yandex.Disk, pCloud, HiDrive og WebDAV-servere. Også SMB og NAS.
+Evermusic Pro kan forbindes til Google Drive, Dropbox, OneDrive, iCloud, Box, MEGA, Yandex.Disk, pCloud, HiDrive og WebDAV-servere. Den understøtter også SMB-fildelinger og NAS-enheder.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg lytte offline med Evermusic Pro?" closed="true" %}}
-Ja. Du kan downloade numre, albums, kunstnere eller hele playlister til offline afspilning.
+Ja. Du kan downloade enkelte numre, albummer, kunstnere eller hele playlister til offline afspilning direkte i appen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydformater afspiller Evermusic Pro?" closed="true" %}}
-FLAC, MP3, AAC, WAV, ALAC, AIFF, OPUS, OGG og mange andre formater.
+Evermusic Pro understøtter FLAC, MP3, AAC, WAV, ALAC, AIFF, OPUS, OGG og mange andre formater. Den håndterer både tabsfri og komprimeret lyd.
 {{% /ls-details %}}
 
 {{% ls-details title="Har jeg brug for et separat Setapp-abonnement til iPhone?" closed="true" %}}
-Setapp Mobile er tilgængelig som del af Setapp-abonnementet der inkluderer iOS-apps.
+Setapp Mobile er tilgængelig som en del af den Setapp-abonnementsplan, der inkluderer iOS-apps. Se Setapps hjemmeside for aktuelle priser og planer.
 {{% /ls-details %}}

@@ -8,7 +8,7 @@ keywords: ["Everdisk", "iPhone 无线硬盘", "iPhone 文件共享", "iOS WebDAV
 tags: ["Everdisk", "无线硬盘", "文件共享", "DLNA", "WebDAV", "SMB", "FTP", "SFTP", "网络硬盘", "iPhone 应用", "iPad 应用", "Mac 应用", "文件管理器", "媒体服务器"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "6751851132"
-features: "Wi-Fi 和 USB 无线硬盘, 五种服务器同时运行 (DLNA、HTTP、WebDAV、SMB、FTP), 通过 DLNA 投屏到智能电视, 在任意浏览器中打开, 在 Finder/Windows/Linux 中挂载为网络硬盘, SMB 网络硬盘可选 SMB3 加密 (AES), 连接 DLNA/WebDAV/FTP/SFTP/SMB 服务器, 内置文件管理器支持压缩/解压, 扫描文档转 PDF, 为 PDF 和照片标注并签名, PDF 工具 (压缩、OCR 文字识别、密码保护、权限、元数据、扁平化), 照片库和媒体播放器, 共享完整照片和音乐库, 密码保护与设备拦截"
+features: "Wi-Fi 和 USB 无线硬盘, 五种服务器同时运行 (DLNA、HTTP、WebDAV、SMB、FTP), 通过 DLNA 投屏到智能电视, 在任意浏览器中打开, 在 Finder/Windows/Linux 中挂载为网络硬盘, SMB 网络硬盘可选 SMB3 加密 (AES), 连接 DLNA/WebDAV/FTP/SFTP/SMB 服务器, 内置文件管理器支持压缩/解压, 扫描文档转 PDF, 为 PDF 和照片标注并签名, PDF 工具 (压缩、OCR 文本识别、密码保护、权限、元数据、扁平化), 照片库和媒体播放器, 共享完整照片和音乐库, 密码保护与设备拦截"
 screenshots:
   - "https://everappz.com/products/everdisk/screenshots/browser_access.png"
   - "https://everappz.com/products/everdisk/screenshots/connect_to_servers.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Everdisk 是 Everappz 为 iPhone 和 iPad 打造的无线硬盘应用。它把你的设备变成一个中枢，与本地网络上的任何设备共享文件、照片、视频和音乐，无需账户、无需云端，另一端也不用安装任何应用。应用会同时运行五种服务器 - DLNA 适用于智能电视和媒体播放器，HTTP 适用于任意浏览器，WebDAV 适用于 Finder、Windows 和 Linux，SMB 用作 Mac、Windows 和 Linux 上的网络硬盘 (可选 SMB3 加密)，FTP 适用于文件类应用和进阶用户 - 因此每台设备都能用自己喜欢的方式连接。你可以通过 DLNA 把照片、视频和音乐直接投到智能电视上，还带预览缩略图；也可以分享一个简单链接，在任意浏览器中打开就能浏览和下载你的文件；或者把设备挂载为网络硬盘，双向拖放文件。你还可以通过 SMB 挂载它，这是一块用作 Mac、Windows 和 Linux 的网络硬盘，在 Mac 上会自行出现在 Finder 边栏中，并开启 SMB3 加密 (AES)，让同一网络上的其他人都无法读取你的传输。没有 Wi-Fi 时，你还能用 USB 线连接 Mac，比 Wi-Fi 更快地传输文件，哪怕在飞机上或受限网络中也能用。Everdisk 还能连接到你网络上的 DLNA、WebDAV、FTP、SFTP 和 SMB 服务器 - 包括 Mac、Windows PC、Linux 机器和 NAS 硬盘 - 浏览、播放和下载它们的文件。内置文件管理器支持列表或网格浏览、新建文件夹、重命名、移动、复制、压缩解压和删除。你可以把纸质文档扫描成清晰的 PDF，打开 PDF 或照片并用内置编辑器标注 - 绘图、高亮、添加文字和签名，修改会保存回原文件 - 还能使用整套 PDF 工具来压缩文件、把文字识别 (OCR) 成可搜索的 PDF、添加或移除打开密码、查看权限、编辑文档元数据以及扁平化批注和表单字段。你也可以在迷你播放器中播放音频、全屏观看视频，并以原始画质或更兼容的格式在网络上共享完整的照片和音乐库。一切都留在本地网络上，绝不接触互联网，你还可以用登录名和密码保护访问权限，并一键拦截任何设备。Everdisk 可在 App Store 免费下载，另可选购一次性的 Premium Lifetime。
+Everdisk 是 Everappz 为 iPhone 和 iPad 打造的无线硬盘应用。它把你的设备变成一个中枢，与本地网络上的任何设备共享文件、照片、视频和音乐，无需账户、无需云端，另一端也不用安装任何应用。应用会同时运行五种服务器 - DLNA 适用于智能电视和媒体播放器，HTTP 适用于任意浏览器，WebDAV 适用于 Finder、Windows 和 Linux，SMB 用作 Mac、Windows 和 Linux 上的网络硬盘 (可选 SMB3 加密)，FTP 适用于文件类应用和进阶用户 - 因此每台设备都能用自己喜欢的方式连接。你可以通过 DLNA 把照片、视频和音乐直接投到智能电视上，还带预览缩略图；也可以分享一个简单链接，在任意浏览器中打开就能浏览和下载你的文件；或者把设备挂载为网络硬盘，双向拖放文件。你还可以通过 SMB 挂载它，这是一块用作 Mac、Windows 和 Linux 的网络硬盘，在 Mac 上会自行出现在 Finder 边栏中，并开启 SMB3 加密 (AES)，让同一网络上的其他人都无法读取你的传输。没有 Wi-Fi 时，你还能用 USB 线连接 Mac，比 Wi-Fi 更快地传输文件，哪怕在飞机上或受限网络中也能用。Everdisk 还能连接到你网络上的 DLNA、WebDAV、FTP、SFTP 和 SMB 服务器 - 包括 Mac、Windows PC、Linux 机器和 NAS 硬盘 - 浏览、播放和下载它们的文件。内置文件管理器支持列表或网格浏览、新建文件夹、重命名、移动、复制、压缩解压和删除。你可以把纸质文档扫描成清晰的 PDF，打开 PDF 或照片并用内置编辑器标注 - 绘图、高亮、添加文字和签名，修改会保存回原文件 - 还能使用整套 PDF 工具来压缩文件、把文本识别 (OCR) 成可搜索的 PDF、添加或移除打开密码、查看权限、编辑文档元数据以及扁平化批注和表单字段。你也可以在迷你播放器中播放音频、全屏观看视频，并以原始画质或更兼容的格式在网络上共享完整的照片和音乐库。一切都留在本地网络上，绝不接触互联网，你还可以用登录名和密码保护访问权限，并一键拦截任何设备。Everdisk 可在 App Store 免费下载，另可选购一次性的 Premium Lifetime。
 {{% /ls-sr-only %}}
 
 <!-- <body class="hx:bg-transparent" style="background: radial-gradient(ellipse at 50% 80%, rgba(59,130,246,0.05), hsla(0,0%,100%,0));"> -->
@@ -222,7 +222,7 @@ Everdisk 是 Everappz 为 iPhone 和 iPad 打造的无线硬盘应用。它把�
 
   {{< ls-feature-card title="标注与签署 PDF" subtitle="打开 PDF 或照片，直接在应用内标注：绘图、高亮、添加文字和形状，并用手指签名。你的修改会直接保存回原文件。" icon="pencil-alt" >}}
 
-  {{< ls-feature-card title="PDF 工具" subtitle="内置整套 PDF 工具箱：压缩文件、把文字识别 (OCR) 成可搜索的 PDF、设置或移除打开密码、查看权限、编辑文档元数据以及扁平化批注和表单字段。" icon="document-report" >}}
+  {{< ls-feature-card title="PDF 工具" subtitle="内置整套 PDF 工具箱：压缩文件、把文本识别 (OCR) 成可搜索的 PDF、设置或移除打开密码、查看权限、编辑文档元数据以及扁平化批注和表单字段。" icon="document-report" >}}
 
   {{< ls-feature-card title="照片库" subtitle="在电视和浏览器上显示真实的预览缩略图，还有支持滑动和缩放的全屏照片库，让你始终看到图片本身，而不是干巴巴的图标。" icon="photograph" >}}
 
@@ -372,7 +372,7 @@ Everdisk 同时也是你网络上其他设备的客户端。你可以查找并�
 
 除此之外，Everdisk 还包含整套 <strong>PDF 工具</strong>，从文件浏览器中 PDF 的 <strong>•••</strong> 菜单打开：<br>
 • <strong>压缩</strong> - 缩小 PDF，保存前会显示预估大小。<br>
-• <strong>文字识别 (OCR)</strong> - 把扫描件变成可搜索的 PDF，或把文字导出为 .txt 文件。<br>
+• <strong>文本识别 (OCR)</strong> - 把扫描件变成可搜索的 PDF，或把文字导出为 .txt 文件。<br>
 • <strong>密码</strong> - 设置、更改或移除打开 PDF 所需的密码。<br>
 • <strong>权限</strong> - 查看 PDF 允许哪些操作 (打印、复制等)。<br>
 • <strong>编辑元数据</strong> - 更改或清除标题、作者、关键词和其他文档信息。<br>
@@ -400,7 +400,7 @@ Everdisk 为你设备上的一切内容提供了完整的文件管理器。<br><
 {{% /ls-details %}}
 
 {{% ls-details title="我能在应用内观看视频吗？" closed="true" %}}
-可以。点击视频即可全屏播放。Everdisk 使用内置的系统视频播放器，因此你能获得熟悉的控制，包括 AirPlay、Picture in Picture 和播放速度。<br><br>
+可以。点击视频即可全屏播放。Everdisk 使用内置的系统视频播放器，因此你能获得熟悉的控制，包括 AirPlay、画中画 和播放速度。<br><br>
 
 视频可来自你的本地文件和连接的文件夹，也可直接从你在设备标签页上连接的设备流式播放，因此无需先下载整个文件。
 {{% /ls-details %}}

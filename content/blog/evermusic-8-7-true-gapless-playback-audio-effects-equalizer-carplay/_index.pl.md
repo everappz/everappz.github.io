@@ -1,7 +1,7 @@
 ---
 title: "Evermusic 8.7: prawdziwe odtwarzanie bez przerw, efekty audio, normalizacja głośności, przeprojektowany korektor"
 date: 2026-07-05
-description: "Evermusic 8.7 dla iPhone, iPad i Mac dodaje prawdziwe odtwarzanie bez przerw, pięć studyjnych efektów audio (pogłos, opóźnienie, przester, kompresor, crossfeed), normalizację głośności EBU R128, przeprojektowany 10-pasmowy korektor z importem/eksportem presetów, przebudowany silnik strumieniowania AVAudioEngine z obsługą FLAC i Ogg Vorbis oraz szybsze i dokładniejsze CarPlay i Teraz odtwarzane."
+description: "Evermusic 8.7 dla iPhone, iPad i Mac dodaje prawdziwe odtwarzanie bez przerw, pięć studyjnych efektów audio (Reverb, Delay, Distortion, Compressor, Crossfeed), normalizację głośności EBU R128, przeprojektowany 10-pasmowy korektor z importem/eksportem presetów, przebudowany silnik strumieniowania AVAudioEngine z obsługą FLAC i Ogg Vorbis oraz szybsze i dokładniejsze CarPlay i Teraz odtwarzane."
 keywords: ["Evermusic 8.7", "aktualizacja Evermusic", "prawdziwe odtwarzanie bez przerw iPhone", "odtwarzacz muzyki bez przerw iOS", "odtwarzanie bez przerw CarPlay", "efekty audio odtwarzacz muzyki iPhone", "pogłos opóźnienie przester kompresor crossfeed iOS", "crossfeed słuchawki iOS", "normalizacja głośności iPhone", "normalizacja głośności odtwarzacz muzyki", "normalizacja EBU R128 iOS", "alternatywa dla replay gain iPhone", "10-pasmowy korektor iPhone", "korektor graficzny aplikacja iOS", "import eksport presetów korektora", "odtwarzacz FLAC iPhone", "odtwarzacz Ogg Vorbis iOS", "odtwarzacz muzyki bezstratnej iPhone 2026", "odtwarzacz muzyki AVAudioEngine", "odtwarzacz muzyki CarPlay iPhone", "dokładność Teraz odtwarzane ekran blokady", "odtwarzacz muzyki w chmurze iOS 2026"]
 tags: ["Evermusic", "Evermusic 8.7", "Odtwarzanie bez przerw", "Efekty audio", "Pogłos", "Opóźnienie", "Przester", "Kompresor", "Crossfeed", "Normalizacja głośności", "EBU R128", "Korektor", "FLAC", "Ogg Vorbis", "CarPlay", "Teraz odtwarzane", "Liquid Glass", "Nowości"]
 cascade:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**W skrócie:** [Evermusic 8.7](/products/evermusic) to wydanie skupione na jakości dźwięku dla iPhone, iPad i Mac. Zawiera **prawdziwe odtwarzanie bez przerw** (bez pauz, kliknięć czy trzasków między utworami), pełny zestaw **studyjnych efektów audio** — pogłos, opóźnienie, przester, kompresor i crossfeed — oraz **normalizację głośności EBU R128**, która utrzymuje spójną głośność od utworu do utworu bez znaczników ReplayGain. **10-pasmowy korektor** został przeprojektowany z nowymi suwakami, szybszym przełączaniem presetów, własnymi presetami, które można importować i eksportować, oraz lepszym układem w orientacji poziomej i na iPad. Od środka **przebudowany silnik strumieniowania AVAudioEngine** poprawia niezawodność i obsługę formatów, w tym **FLAC** i **Ogg Vorbis**. **CarPlay** i **Teraz odtwarzane** są szybsze i dokładniejsze na ekranie blokady, w samochodzie i z pilotów w słuchawkach.
+**W skrócie:** [Evermusic 8.7](/products/evermusic) to wydanie skupione na jakości dźwięku dla iPhone, iPad i Mac. Zawiera **prawdziwe odtwarzanie bez przerw** (bez pauz, kliknięć czy trzasków między utworami), pełny zestaw **studyjnych efektów audio** — Reverb, Delay, Distortion, Compressor i Crossfeed — oraz **normalizację głośności EBU R128**, która utrzymuje spójną głośność od utworu do utworu bez znaczników ReplayGain. **10-pasmowy korektor** został przeprojektowany z nowymi suwakami, szybszym przełączaniem presetów, własnymi presetami, które można importować i eksportować, oraz lepszym układem w orientacji poziomej i na iPad. Od środka **przebudowany silnik strumieniowania AVAudioEngine** poprawia niezawodność i obsługę formatów, w tym **FLAC** i **Ogg Vorbis**. **CarPlay** i **Teraz odtwarzane** są szybsze i dokładniejsze na ekranie blokady, w samochodzie i z pilotów w słuchawkach.
 
 ---
 
@@ -38,21 +38,21 @@ Evermusic 8.7 dodaje pięć efektów audio działających w czasie rzeczywistym,
 
 Każdy efekt jest dostarczany z **wyselekcjonowaną biblioteką presetów**, aby zapewnić świetne brzmienie jednym dotknięciem, a Evermusic **zapamiętuje Twoje dokładne ustawienia** między sesjami. Dostosuj dowolne sterowanie, a efekt przełącza się w stan **Ręczny**, więc zawsze wiesz, kiedy odszedłeś od presetu.
 
-### Pogłos
+### Reverb (pogłos)
 
-Dodaje poczucie przestrzeni, od ciasnego pokoju po katedrę. Zbudowany na `AVAudioUnitReverb` firmy Apple, oferuje **13 presetów pomieszczeń** (Mały pokój, Średnia sala, Płyta, Katedra i inne) plus sterowanie **miksem wet/dry** od 0 do 100%, więc to Ty decydujesz, ile przestrzeni dodać.
+Dodaje poczucie przestrzeni, od ciasnego pokoju po katedrę. Zbudowany na `AVAudioUnitReverb` firmy Apple, oferuje **13 presetów pomieszczeń** (Small Room, Medium Hall, Plate, Cathedral i inne) plus sterowanie **miksem wet/dry** od 0 do 100%, więc to Ty decydujesz, ile przestrzeni dodać.
 
-### Opóźnienie (echo)
+### Delay (opóźnienie, echo)
 
-Klasyczne echo z **10 presetami** — Slapback, Echo taśmowe, Dub, Ambient i inne. Możesz ustawić **czas opóźnienia** (do 2 sekund), **sprzężenie zwrotne** (ile powtórzeń), **filtr dolnoprzepustowy** do ocieplenia powtórzeń oraz **miks wet/dry**.
+Klasyczne echo z **10 presetami** — Slapback, Tape Echo, Dub, Ambient i inne. Możesz ustawić **czas opóźnienia** (do 2 sekund), **sprzężenie zwrotne** (ile powtórzeń), **filtr dolnoprzepustowy** do ocieplenia powtórzeń oraz **miks wet/dry**.
 
-### Przester
+### Distortion (przester)
 
 Od subtelnej chropowatości po pełne zniszczenie lo-fi, napędzany przez `AVAudioUnitDistortion` z **22 presetami charakterystycznymi** (Bit Brush, Cellphone Concert, Radio Tower i inne), sterowaniem napędem **wzmocnienia wstępnego** i miksem wet/dry, dzięki czemu możesz wmieszać efekt z powrotem w czysty sygnał.
 
-### Kompresor
+### Compressor
 
-Procesor dynamiki (`AUDynamicsProcessor` firmy Apple), który wyrównuje głośne i ciche fragmenty. Udostępnia pełny profesjonalny zestaw sterowań — **próg, współczynnik/zapas, atak, zwolnienie, ekspansję i wzmocnienie wyrównawcze** — z **10 presetami** dostrojonymi do prawdziwych sytuacji: Głos / Podcast, Późna noc, Dialog filmowy, Dopasowanie do strumieniowania i Maksymalna głośność między innymi.
+Procesor dynamiki (`AUDynamicsProcessor` firmy Apple), który wyrównuje głośne i ciche fragmenty. Udostępnia pełny profesjonalny zestaw sterowań — **próg, współczynnik/zapas, atak, zwolnienie, ekspansję i wzmocnienie wyrównawcze** — z **10 presetami** dostrojonymi do prawdziwych sytuacji: Voice / Podcast, Late Night, Movie Dialog, Streaming Match i Maximum Loudness między innymi.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ W przeciwieństwie do ReplayGain **nie** wymaga żadnych znaczników w plikach i
 
 Cztery presety pokrywają najczęstsze przypadki:
 
-- **Lekki** — delikatne wyrównywanie (cel −20 LUFS).
-- **Standardowy** — domyślny, głośność w stylu strumieniowania (cel −16 LUFS, do +12 dB podbicia dla cichych utworów).
-- **Mocny** — agresywne dopasowanie dla bardzo mieszanych bibliotek (cel −14 LUFS).
-- **Nocny** — cichszy i spójny do słuchania wieczorem przy niskiej głośności (cel −23 LUFS).
+- **Light** — delikatne wyrównywanie (cel −20 LUFS).
+- **Standard** — domyślny, głośność w stylu strumieniowania (cel −16 LUFS, do +12 dB podbicia dla cichych utworów).
+- **Strong** — agresywne dopasowanie dla bardzo mieszanych bibliotek (cel −14 LUFS).
+- **Night** — cichszy i spójny do słuchania wieczorem przy niskiej głośności (cel −23 LUFS).
 
 Nie musisz już sięgać po regulację głośności między utworami.
 
@@ -118,7 +118,7 @@ Ekrany, na które faktycznie patrzysz podczas słuchania — **ekran blokady**, 
 Evermusic 8.7 jest zbudowany wokół jednej idei: **Twoja muzyka powinna brzmieć jak najlepiej, z każdego źródła.**
 
 1. **Całe albumy, tak jak zamierzono.** Prawdziwe odtwarzanie bez przerw sprawia, że sety koncertowe, miksy DJ i albumy koncepcyjne wreszcie grają tak, jak artysta je zmasterował.
-2. **Studio w kieszeni.** Pogłos, opóźnienie, przester, kompresor, crossfeed, przeprojektowany korektor i normalizacja głośności dają Ci prawdziwą kontrolę nad brzmieniem, a nie tylko przełącznik włącz/wyłącz.
+2. **Studio w kieszeni.** Reverb, Delay, Distortion, Compressor, Crossfeed, przeprojektowany korektor i normalizacja głośności dają Ci prawdziwą kontrolę nad brzmieniem, a nie tylko przełącznik włącz/wyłącz.
 3. **To samo doświadczenie wszędzie.** Pliki lokalne, dyski w chmurze, serwery multimediów i radio internetowe działają przez ten sam przebudowany silnik, z dokładnym Teraz odtwarzane i szybszym CarPlay na dodatek.
 
 ## Pobierz Evermusic 8.7
@@ -130,7 +130,7 @@ Jeśli podoba Ci się aplikacja, zostaw ocenę w App Store — to naprawdę poma
 ## Najczęściej zadawane pytania
 
 {{% ls-details title="Co nowego w Evermusic 8.7?" closed="true" %}}
-Evermusic 8.7 dodaje prawdziwe odtwarzanie bez przerw, pięć studyjnych efektów audio (pogłos, opóźnienie, przester, kompresor i crossfeed), normalizację głośności EBU R128, przeprojektowany 10-pasmowy korektor z własnymi presetami oraz importem/eksportem, przebudowany silnik strumieniowania AVAudioEngine z ulepszoną obsługą formatów (w tym FLAC i Ogg Vorbis), szybsze i dokładniejsze CarPlay oraz Teraz odtwarzane, aktualizacje designu Liquid Glass, odświeżone widżety na ekran główny oraz poprawki błędów i lokalizacji.
+Evermusic 8.7 dodaje prawdziwe odtwarzanie bez przerw, pięć studyjnych efektów audio (Reverb, Delay, Distortion, Compressor i Crossfeed), normalizację głośności EBU R128, przeprojektowany 10-pasmowy korektor z własnymi presetami oraz importem/eksportem, przebudowany silnik strumieniowania AVAudioEngine z ulepszoną obsługą formatów (w tym FLAC i Ogg Vorbis), szybsze i dokładniejsze CarPlay oraz Teraz odtwarzane, aktualizacje designu Liquid Glass, odświeżone widżety na ekran główny oraz poprawki błędów i lokalizacji.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy Evermusic ma prawdziwe odtwarzanie bez przerw?" closed="true" %}}
@@ -138,7 +138,7 @@ Tak. Począwszy od Evermusic 8.7 odtwarzanie jest naprawdę bez przerw: nie ma p
 {{% /ls-details %}}
 
 {{% ls-details title="Jakie efekty audio zawiera Evermusic 8.7?" closed="true" %}}
-Pięć efektów działających w czasie rzeczywistym: **pogłos** (13 presetów pomieszczeń, miks wet/dry), **opóźnienie/echo** (10 presetów z czasem opóźnienia, sprzężeniem zwrotnym, filtrem dolnoprzepustowym i miksem), **przester** (22 presety charakterystyczne z wzmocnieniem wstępnym i miksem), **kompresor** (pełny procesor dynamiki z progiem, współczynnikiem, atakiem, zwolnieniem, ekspansją i wzmocnieniem wyrównawczym plus 10 presetów) oraz **crossfeed** (crossfeed słuchawkowy Bauer bs2b ze sterowaniem poziomem i częstotliwością odcięcia oraz 6 presetami). Każdy efekt jest dostarczany z wyselekcjonowanymi presetami, a Twoje własne ustawienia są zapamiętywane między sesjami.
+Pięć efektów działających w czasie rzeczywistym: **Reverb** (13 presetów pomieszczeń, miks wet/dry), **Delay/Echo** (10 presetów z czasem opóźnienia, sprzężeniem zwrotnym, filtrem dolnoprzepustowym i miksem), **Distortion** (22 presety charakterystyczne z wzmocnieniem wstępnym i miksem), **Compressor** (pełny procesor dynamiki z progiem, współczynnikiem, atakiem, zwolnieniem, ekspansją i wzmocnieniem wyrównawczym plus 10 presetów) oraz **Crossfeed** (crossfeed słuchawkowy Bauer bs2b ze sterowaniem poziomem i częstotliwością odcięcia oraz 6 presetami). Każdy efekt jest dostarczany z wyselekcjonowanymi presetami, a Twoje własne ustawienia są zapamiętywane między sesjami.
 {{% /ls-details %}}
 
 {{% ls-details title="Czym jest crossfeed i dlaczego miałbym go używać?" closed="true" %}}
@@ -146,7 +146,7 @@ Crossfeed miesza niewielką, przefiltrowaną część każdego kanału stereo z 
 {{% /ls-details %}}
 
 {{% ls-details title="Jak działa normalizacja głośności w Evermusic?" closed="true" %}}
-Evermusic 8.7 mierzy postrzeganą głośność każdego utworu za pomocą standardu EBU R128 (ITU-R BS.1770) w czasie rzeczywistym i delikatnie dostosowuje poziom do spójnego celu, aby utwory nie skakały w głośności. Nie wymaga znaczników ReplayGain i nie zmienia Twoich plików. Dostępne są cztery presety — Lekki (−20 LUFS), Standardowy (−16 LUFS), Mocny (−14 LUFS) i Nocny (−23 LUFS) — a normalizacja resetuje się czysto, gdy przewijasz lub zmieniasz utwory.
+Evermusic 8.7 mierzy postrzeganą głośność każdego utworu za pomocą standardu EBU R128 (ITU-R BS.1770) w czasie rzeczywistym i delikatnie dostosowuje poziom do spójnego celu, aby utwory nie skakały w głośności. Nie wymaga znaczników ReplayGain i nie zmienia Twoich plików. Dostępne są cztery presety — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) i Night (−23 LUFS) — a normalizacja resetuje się czysto, gdy przewijasz lub zmieniasz utwory.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy normalizacja głośności w Evermusic to to samo co ReplayGain?" closed="true" %}}

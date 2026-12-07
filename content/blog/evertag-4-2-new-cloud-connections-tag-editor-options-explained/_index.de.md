@@ -130,9 +130,9 @@ Wenn du **Tags duplizieren** aktivierst, schreibt Evertag gemeinsame Metadatenfe
 
 Wenn du Tags an einer Datei bearbeitest, die in einer verbundenen Cloud (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP usw.) liegt, muss Evertag die geänderte Datei zurückladen. Du steuerst, wie:
 
-- **Bestätigungsmeldung anzeigen** *(Standard, empfohlen)* — Evertag fragt vor dem Hochladen. Am besten für vorsichtige Nutzer und geteilte Bibliotheken.
-- **Metadaten der Datei automatisch aktualisieren** — lädt nach jeder Bearbeitung still hoch. Am besten für Solo-Nutzer mit schnellen, zuverlässigen Verbindungen, die viel bearbeiten.
-- **Metadaten der Datei nicht aktualisieren** — Evertag bearbeitet nur die lokale Kopie. Praktisch, wenn du Änderungen vorab sehen möchtest, ohne sie in die Cloud zu übernehmen.
+- **Bestätigungsnachricht anzeigen** *(Standard, empfohlen)* — Evertag fragt vor dem Hochladen. Am besten für vorsichtige Nutzer und geteilte Bibliotheken.
+- **Dateimetadaten automatisch aktualisieren** — lädt nach jeder Bearbeitung still hoch. Am besten für Solo-Nutzer mit schnellen, zuverlässigen Verbindungen, die viel bearbeiten.
+- **Datei-Metadaten nicht aktualisieren** — Evertag bearbeitet nur die lokale Kopie. Praktisch, wenn du Änderungen vorab sehen möchtest, ohne sie in die Cloud zu übernehmen.
 
 ### Online-Dateien bearbeiten: lokale Datei aufräumen
 
@@ -145,8 +145,8 @@ Um eine entfernte Datei zu bearbeiten, lädt Evertag sie zuerst auf dein Gerät.
 
 Evertags Tag-Editor-Hauptbildschirm kann Schaltflächen einzelner Aktionen ein- oder ausblenden. Aktiviere nur das, was du wirklich nutzt, um die Oberfläche fokussiert zu halten:
 
-- **Audio-Tags automatisch suchen** — findet fehlende Metadaten online anhand des Audiofingerabdrucks der Datei.
-- **Audio-Tags manuell suchen** — Suche nach Titel/Künstler, wenn die automatische Suche scheitert.
+- **Automatische Suche nach Audiotags** — findet fehlende Metadaten online anhand des Audiofingerabdrucks der Datei.
+- **Manuelle Suche nach Audiotags** — Suche nach Titel/Künstler, wenn die automatische Suche scheitert.
 - **Albumcover suchen** — findet und integriert hochwertige Cover.
 - **Albumcover speichern** — exportiert das eingebettete Cover in deine Fotos oder Dateien.
 - **Kodierung normalisieren** — repariert verkrüppelten nicht-lateinischen Text aus alten Kodierungen (sehr nützlich für kyrillische, chinesische und japanische Tracks aus Legacy-Software).
@@ -254,7 +254,7 @@ Doppelte Tags schreiben die Kern-Metadaten sowohl in die ID3v1- (legacy 128 Byte
 {{% /ls-details %}}
 
 {{% ls-details title="Bearbeitet Evertag Tags direkt auf Cloud-Dateien?" closed="true" %}}
-Ja. Verbinde dich mit deiner Cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 usw.) oder via FTP/SFTP/NFS, öffne eine Datei und bearbeite Tags wie bei einer lokalen Datei. Evertag lädt die Datei herunter, wendet deine Bearbeitungen an und lädt die aktualisierte Version wieder hoch. In den Einstellungen kannst du zwischen den Modi „Immer fragen", „Auto-Upload" oder „Nicht hochladen" wählen.
+Ja. Verbinde dich mit deiner Cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3 usw.) oder via FTP/SFTP/NFS, öffne eine Datei und bearbeite Tags wie bei einer lokalen Datei. Evertag lädt die Datei herunter, wendet deine Bearbeitungen an und lädt die aktualisierte Version wieder hoch. In den Einstellungen kannst du zwischen den Modi „Bestätigungsnachricht anzeigen", „Dateimetadaten automatisch aktualisieren" oder „Datei-Metadaten nicht aktualisieren" wählen.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich FLAC-Tags auf dem iPhone mit Evertag bearbeiten?" closed="true" %}}

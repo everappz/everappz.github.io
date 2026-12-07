@@ -74,11 +74,11 @@ That is more than 120 formats in total, which covers just about anything in a mo
 
 ## Three Audio Engines, Including the BASS Engine
 
-You can choose the playback engine in Settings, then Audio Player, then Audio Codec:
+You can choose the playback engine in Settings, then Audio Player, then General, then Playback Engine:
 
-- **System Codec + FFmpeg** — maximum compatibility and stability.
-- **FFmpeg** — forces the FFmpeg path, which unlocks pitch correction and a custom output sample rate.
-- **BASS™ engine** — the professional playback core added in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). It unlocks the real-time audio effects, the DSP processor, the music visualizer, tracker and MOD playback, and high-quality resampling. It also adds independent pitch control (±60 semitones) and tempo control (0.1× to 4×).
+- **Standard** — maximum compatibility and stability.
+- **Universal** — forces the FFmpeg path, which unlocks pitch correction and a custom output sample rate.
+- **Sound FX** — the BASS™ professional playback core added in [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). It unlocks the real-time audio effects, the DSP processor, the music visualizer, tracker and MOD playback, and high-quality resampling. It also adds independent pitch control (±60 semitones) and tempo control (0.1× to 4×).
 
 ## 10-Band Equalizer, Bass Boost, and Preamp
 

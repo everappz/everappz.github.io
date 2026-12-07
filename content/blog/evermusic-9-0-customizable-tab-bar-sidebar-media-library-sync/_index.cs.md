@@ -93,7 +93,7 @@ Evermusic 9.0 přidává přizpůsobitelný panel karet a postranní panel, kter
 {{% /ls-details %}}
 
 {{% ls-details title="Jak si v Evermusic přizpůsobím panel karet a postranní panel?" closed="true" %}}
-Otevřete nastavení uživatelského rozhraní, pak vyberte, které položky se zobrazí v panelu karet a postranním panelu, a přetáhněte je do pořadí, které chcete. Můžete přidat další položky, aby vaše oblíbené obrazovky byly na jedno klepnutí, a můžete sbalit nebo rozbalit sekce Připojit, Místní soubory, Knihovna médií a Nastavení. Přehrávač a hlavní obrazovky zůstávají vždy dostupné, takže věci můžete volně přeuspořádávat, aniž byste ztratili přístup k čemukoli.
+Otevřete Nastavení → Personalizace, pak vyberte, které položky se zobrazí v panelu karet a postranním panelu, a přetáhněte je do pořadí, které chcete. Můžete přidat další položky, aby vaše oblíbené obrazovky byly na jedno klepnutí, a můžete sbalit nebo rozbalit sekce Připojit, Místní soubory, Knihovna médií a Nastavení. Přehrávač a hlavní obrazovky zůstávají vždy dostupné, takže věci můžete volně přeuspořádávat, aniž byste ztratili přístup k čemukoli.
 {{% /ls-details %}}
 
 {{% ls-details title="Co dělá minimalizace panelu karet při posouvání?" closed="true" %}}

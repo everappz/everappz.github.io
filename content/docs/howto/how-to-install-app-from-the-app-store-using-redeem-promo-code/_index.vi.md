@@ -74,7 +74,7 @@ Mã khuyến mãi giống như một tấm vé vàng cho phép bạn cài đặt
 
 ## Cách sử dụng mã khuyến mãi cho mua hàng trong ứng dụng
 
-Thực hiện các bước tương tự ở trên để đổi mã. Sau đó, mở ứng dụng và điều hướng đến **Cài đặt > Khôi phục giao dịch mua** để kích hoạt nội dung cao cấp.
+Thực hiện các bước tương tự ở trên để đổi mã. Sau đó, mở ứng dụng và điều hướng đến **Cài đặt > Khôi phục giao dịch mua hàng** để kích hoạt nội dung cao cấp.
 
 ## Cách đổi mã khuyến mãi trên Mac
 
@@ -88,7 +88,7 @@ Thực hiện các bước tương tự ở trên để đổi mã. Sau đó, m�
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Màn hình đổi mã trên Mac" caption="Màn hình đổi mã trên Mac" width="600" >}}
 
-4. Mở ứng dụng và đi đến **Cài đặt > Khôi phục giao dịch mua** để mở khóa tính năng cao cấp.
+4. Mở ứng dụng và đi đến **Cài đặt > Khôi phục giao dịch mua hàng** để mở khóa tính năng cao cấp.
 
 Hãy tận hưởng ứng dụng miễn phí hoặc nâng cấp trong ứng dụng của bạn!
 
@@ -107,7 +107,7 @@ Mã khuyến mãi dành riêng cho từng khu vực. Mã phải khớp với qu�
 {{% /ls-details %}}
 
 {{% ls-details title="Làm cách nào để kích hoạt mua hàng trong ứng dụng bằng mã khuyến mãi?" closed="true" %}}
-Sau khi đổi mã trong App Store, mở ứng dụng và đi đến Cài đặt > Khôi phục giao dịch mua. Nội dung cao cấp sẽ được mở khóa tự động.
+Sau khi đổi mã trong App Store, mở ứng dụng và đi đến Cài đặt > Khôi phục giao dịch mua hàng. Nội dung cao cấp sẽ được mở khóa tự động.
 {{% /ls-details %}}
 
 {{% ls-details title="Mã khuyến mãi thông báo đã được đổi rồi. Tôi nên làm gì?" closed="true" %}}

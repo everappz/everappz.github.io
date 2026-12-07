@@ -111,7 +111,7 @@ App Store 리뷰와 support@everappz.com으로 보낸 이메일을 기반으로 
 Flacbox 7.4는 두 가지 아이디어를 중심으로 만들어졌습니다.
 
 1. **어디에 보관하든, 당신의 고해상도 음악.** 무손실 라이브러리가 iCloud Drive, Proton Drive나 Internxt 같은 프라이버시 중심 클라우드, Plex나 Jellyfin과 같은 미디어 서버, 집의 NAS, 또는 Navidrome을 실행하는 Raspberry Pi 어디에 있든 — Flacbox는 이제 네이티브로 연결되어 어디서나 동일한 비트 퍼펙트 재생 경험을 제공합니다.
-2. **자동차에서 더 좋아진다.** CarPlay는 많은 청취자가 가장 자주 보는 화면이며, 다시 만든 경험은 그 점을 반영합니다 — 더 빠르고, 더 안전하며, 실제 운전자가 음악에 손을 뻗는 방식을 중심으로 만들어졌습니다.
+2. **자동차에서 더 좋아진 경험.** CarPlay는 많은 청취자가 가장 자주 보는 화면이며, 다시 만든 경험은 그 점을 반영합니다 — 더 빠르고, 더 안전하며, 실제 운전자가 음악에 손을 뻗는 방식을 중심으로 만들어졌습니다.
 
 ## Flacbox 7.4 받기
 
@@ -146,7 +146,7 @@ Flacbox 7.4는 완전히 새로 만든 CarPlay 경험을 제공하고 10가지 �
 {{% /ls-details %}}
 
 {{% ls-details title="SFTP를 사용해 Flacbox를 사용자 정의 서버에 어떻게 연결하나요?" closed="true" %}}
-Flacbox를 열고 연결하기 탭으로 이동해 SFTP를 선택한 다음 서버의 호스트 이름이나 IP, 포트(보통 22), 사용자 이름, 그리고 비밀번호 또는 SSH 개인 키를 입력하세요. Flacbox가 원격 폴더를 탐색하고 엔드 투 엔드 암호화로 오디오 파일을 직접 스트리밍합니다.
+Flacbox를 열고 연결 탭으로 이동해 SFTP를 선택한 다음 서버의 호스트 이름이나 IP, 포트(보통 22), 사용자 이름, 그리고 비밀번호 또는 SSH 개인 키를 입력하세요. Flacbox가 원격 폴더를 탐색하고 엔드 투 엔드 암호화로 오디오 파일을 직접 스트리밍합니다.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox는 Internxt와 Proton Drive를 지원하나요?" closed="true" %}}

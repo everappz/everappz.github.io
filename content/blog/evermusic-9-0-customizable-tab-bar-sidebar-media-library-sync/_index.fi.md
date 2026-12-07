@@ -93,7 +93,7 @@ Evermusic 9.0 lisää mukautettavan välilehtipalkin ja sivupalkin, joita voit j
 {{% /ls-details %}}
 
 {{% ls-details title="Miten mukautan välilehtipalkkia ja sivupalkkia Evermusicissa?" closed="true" %}}
-Avaa käyttöliittymän asetukset, valitse sitten mitkä kohteet näkyvät välilehtipalkissa ja sivupalkissa ja vedä ne haluamaasi järjestykseen. Voit lisätä ylimääräisiä kohteita, jotta suosikkinäyttösi ovat yhden kosketuksen päässä, ja voit tiivistää tai laajentaa Yhdistä-, Paikalliset tiedostot-, Mediakirjasto- ja Asetukset-osiot. Soitin ja ydinnäytöt pysyvät aina käytettävissä, joten voit järjestellä asioita vapaasti menettämättä pääsyä mihinkään.
+Avaa Asetukset → Personointi, valitse sitten mitkä kohteet näkyvät välilehtipalkissa ja sivupalkissa ja vedä ne haluamaasi järjestykseen. Voit lisätä ylimääräisiä kohteita, jotta suosikkinäyttösi ovat yhden kosketuksen päässä, ja voit tiivistää tai laajentaa Yhdistä-, Paikalliset tiedostot-, Mediakirjasto- ja Asetukset-osiot. Soitin ja ydinnäytöt pysyvät aina käytettävissä, joten voit järjestellä asioita vapaasti menettämättä pääsyä mihinkään.
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä välilehtipalkin pienentäminen vieritettäessä tekee?" closed="true" %}}

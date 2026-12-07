@@ -50,7 +50,7 @@ Bu özellik uygulama ayarlarında etkinleştirilmişse ses oynatıcı kuyruğunu
 
 Kütüphanenizdeki tüm parçalar kaynak türlerine ve müzik etiketlerine göre gruplandırılmıştır.
 
-### Çevrimiçi müzik
+### Çevrimiçi dosyalar
 
 Bu bölüm bulut depolama hizmetlerinizdeki müziği gösterir.
 
@@ -60,7 +60,7 @@ Burada yerel dosyalarınızdan kaynaklanan çevrimdışı oynatma için kullanı
 
 ### Bu iPhone/iPad/Mac'teki dosyalar
 
-Bu kategori, 'Dosyaları aç…' sistem iletişim kutusu aracılığıyla cihazınızdan uygulamaya aktarılan müziği içerir.
+Bu kategori, 'Dosyaları aç...' sistem iletişim kutusu aracılığıyla cihazınızdan uygulamaya aktarılan müziği içerir.
 
 ### iTunes müziği
 
@@ -72,7 +72,7 @@ Müzik kütüphanenize parça eklediğinizde, uygulama otomatik olarak ses etike
 
 ## Üst Araç Çubuğu
 
-Gezinme çubuğunun hemen altında bulunan üst araç çubuğu birkaç pratik eylem sunar: "Ara," "Tümünü oynat," "Tümünü karıştır" ve "Çalmayı sürdür." Bu araç çubuğunu basit bir aşağı kaydırma hareketiyle gösterebilir veya gizleyebilirsiniz.
+Gezinme çubuğunun hemen altında bulunan üst araç çubuğu birkaç pratik eylem sunar: "Ara," "Tümünü oynat," "Tümünü karıştır" ve "Oynatmaya devam et." Bu araç çubuğunu basit bir aşağı kaydırma hareketiyle gösterebilir veya gizleyebilirsiniz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Albüm Görünümü — Müzik Etiketlerine Göre Gruplandırılmış" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-albums.webp" >}}
@@ -96,17 +96,17 @@ Müzik kütüphanenizdeki her şarkı, şarkı başlığının yakınındaki ü�
 
 ### Bireysel Şarkılar İçin
 
-- **Sonra oynat**: Şarkıyı oynatıcı kuyruğunun en üstüne ekler.
-- **Daha sonra oynat**: Şarkıyı oynatıcı kuyruğunun en altına ekler.
+- **Sıradaki olarak oynat**: Şarkıyı oynatıcı kuyruğunun en üstüne ekler.
+- **Sonra oynat**: Şarkıyı oynatıcı kuyruğunun en altına ekler.
 - **Çalma listesine ekle**: Şarkıyı bir çalma listesine ekler.
 - **Favorilere ekle**: Hızlı erişim için şarkıyı favori olarak işaretler.
-- **İndir**: Şarkıyı yerel dosyalara kaydeder. "Yerel Dosyalar" sekmesinde ve "Çevrimdışı müzik" bölümünde görünür.
+- **İndir**: Şarkıyı yerel dosyalara kaydeder. "Yerel Dosyalar" sekmesinde ve "Yerel dosyalar" bölümünde görünür.
 - **Ses etiketlerini düzenle**: Eksik meta verileri düzeltmek için yerleşik ses etiketleri düzenleyicisini açar; bunun depolama alanınızdaki şarkıyı değiştireceğini unutmayın.
 - **Klasörde göster**: Ses dosyasının depolandığı klasörü gösterir.
 - **Finder'da göster**: Mac'inizden aktarılan dosyalar için bu eylem, ses dosyasının Mac'inizde bulunduğu klasörü gösterir.
 - **Şurada aç**: Ses dosyasını başka bir uygulamaya aktarır.
-- **Bulut hizmetinden sil**: Dosyayı hem müzik kütüphanesinden hem de bulut depolama alanından kaldırır; bu işlemin geri alınamaz olduğunu lütfen unutmayın.
-- **Müzik kütüphanesinden sil**: Şarkıyı müzik kütüphanenizden siler, ancak dosya depolama alanında kalır. Otomatik senkronizasyon etkinse ve dosya uzak depolama alanında mevcutsa, bir senkronizasyon işleminin ardından kütüphanenizde yeniden görünecektir.
+- **Bulut depolamadan sil**: Dosyayı hem müzik kütüphanesinden hem de bulut depolama alanından kaldırır; bu işlemin geri alınamaz olduğunu lütfen unutmayın.
+- **Kütüphaneden sil**: Şarkıyı müzik kütüphanenizden siler, ancak dosya depolama alanında kalır. Otomatik senkronizasyon etkinse ve dosya uzak depolama alanında mevcutsa, bir senkronizasyon işleminin ardından kütüphanenizde yeniden görünecektir.
 
 ### Şarkı Koleksiyonları İçin
 
@@ -114,12 +114,12 @@ Albümler, Sanatçılar, Türler veya Besteciler gibi şarkı koleksiyonları i�
 
 
 - **Tümünü oynat**: Oynatıcı kuyruğunu seçili koleksiyondaki şarkılarla değiştirir.
-- **Sonra oynat**: Bu koleksiyondaki şarkıları oynatıcı kuyruğunun en üstüne ekler.
-- **Daha sonra oynat**: Bu koleksiyondaki şarkıları oynatıcı kuyruğunun en altına ekler.
+- **Sıradaki olarak oynat**: Bu koleksiyondaki şarkıları oynatıcı kuyruğunun en üstüne ekler.
+- **Sonra oynat**: Bu koleksiyondaki şarkıları oynatıcı kuyruğunun en altına ekler.
 - **Çalma listesine ekle**: Bu koleksiyondaki şarkıları yeni bir çalma listesi oluşturma seçeneğiyle bir çalma listesine ekler.
-- **Çevrimdışı modu etkinleştir**: Bu koleksiyondaki şarkıları yerel dosyalara indirir. Bu indirilen şarkılar Müzik Kütüphanenizin "Yerel Dosyalar" sekmesinde ve "Çevrimdışı müzik" bölümünde görünecektir. Sunucudaki koleksiyona yeni öğeler eklenirse bunlar otomatik olarak "Yerel Dosyalar"a indirilir.
-- **Resmi düzenle**: Şarkı koleksiyonunun albüm kapağını değiştirmenizi sağlar.
-- **Müzik kütüphanesinden sil**: Şarkı koleksiyonunu müzik kütüphanenizden kaldırır. Ancak bu eylem, gerçek dosyaları depolama alanından silmez. Otomatik senkronizasyon etkinse ve dosyalar uzak depolama alanında mevcutsa, bir senkronizasyon işleminin ardından kütüphanenizde yeniden görünecektir.
+- **Çevrimdışı modu etkinleştir**: Bu koleksiyondaki şarkıları yerel dosyalara indirir. Bu indirilen şarkılar "Yerel Dosyalar" sekmesinde ve Kütüphanenizin "Yerel dosyalar" bölümünde görünecektir. Sunucudaki koleksiyona yeni öğeler eklenirse bunlar otomatik olarak "Yerel Dosyalar"a indirilir.
+- **Görüntüyü düzenle**: Şarkı koleksiyonunun albüm kapağını değiştirmenizi sağlar.
+- **Kütüphaneden sil**: Şarkı koleksiyonunu müzik kütüphanenizden kaldırır. Ancak bu eylem, gerçek dosyaları depolama alanından silmez. Otomatik senkronizasyon etkinse ve dosyalar uzak depolama alanında mevcutsa, bir senkronizasyon işleminin ardından kütüphanenizde yeniden görünecektir.
 
 ## Seçim modu
 
@@ -131,7 +131,7 @@ Sağ üst köşedeki Daha Fazla Eylem düğmesini kullanarak seçim modunu etkin
 
 ## Etiket Gruplandırma
 
-Bu kategoriler parçalarınızı müzik etiketlerine göre düzenlemenize yardımcı olur: Şarkılar, Albümler, Albüm Sanatçıları, Sanatçılar, Türler, Besteciler. Müzik kütüphanesine parça eklediğinizde uygulama parçaların meta verilerini okur ve bunları bu kategorilere göre gruplandırır. Tüm albümlerinizi göremiyorsanız uygulamanın tüm parçaları taradığından emin olun. Tarama ilerlemesini Ayarlar -> Müzik Kütüphanesi -> Meta Veri Okuma -> Müzik Kütüphanesinde İşlenen Dosya Sayısı'nda kontrol edebilirsiniz. Yerel dosyalar için Ayarlar -> Müzik Kütüphanesi -> Çevrimdışı Klasörler Senkronizasyonu -> Yerel Klasörleri Taramayı Başlat'ta çevrimdışı klasörleri yeniden tarayabilirsiniz. Meta veri okuyucu tüm işlemleri tamamladıktan sonra müzik kütüphanenizde aşağıdaki kategorileri görebilirsiniz.
+Bu kategoriler parçalarınızı müzik etiketlerine göre düzenlemenize yardımcı olur: Şarkılar, Albümler, Albüm Sanatçıları, Sanatçılar, Türler, Besteciler. Müzik kütüphanesine parça eklediğinizde uygulama parçaların meta verilerini okur ve bunları bu kategorilere göre gruplandırır. Tüm albümlerinizi göremiyorsanız uygulamanın tüm parçaları taradığından emin olun. Tarama ilerlemesini Ayarlar -> Kütüphane -> Meta Veri Taraması -> Kütüphanede İşlenen Dosyalar'da kontrol edebilirsiniz. Yerel dosyalar için Ayarlar -> Kütüphane -> Yerel Depolama Taraması -> Yerel Klasör Taraması -> Taramayı Başlat'ta çevrimdışı klasörleri yeniden tarayabilirsiniz. Meta veri okuyucu tüm işlemleri tamamladıktan sonra müzik kütüphanenizde aşağıdaki kategorileri görebilirsiniz.
 
 - **Şarkılar**: Tüm şarkılar TRACK_TITLE etiketine göre gruplandırılır. Sıralama düzenini sağ üst köşedeki Daha Fazla Eylem menüsünü kullanarak kontrol edebilirsiniz.
 - **Çalınmamış şarkılar**: Tüm şarkılar TRACK_TITLE etiketine göre gruplandırılır ve çalınmamıştır.
@@ -170,7 +170,7 @@ Müzik kütüphanesi tercihlerinizi yapılandırmak için "Ayarlar" menü öğes
   {{< ls-card title="" subtitle="Müzik Kütüphanesi Ayarları" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-settings.webp" >}}
 {{< /cards >}}
 
-#### Meta Veri Okuma
+#### Meta Veri Taraması
 
 Kütüphaneye parça eklediğinizde meta veri okuyucu çalışmaya başlar. Bu arka plan işlemi parçalarınızdaki tüm meta verileri okur ve bunları Sanatçı, Albüm, Tür ve Besteci'ye göre düzenler. Verileri daha hızlı yüklemek için meta veri okuma hızını ayarlama esnekliğiniz vardır, ancak bunun daha fazla enerji kullanabileceğini unutmayın. Meta veri okuyucuyu devre dışı bırakabilir ve etiket bilgileri yerine dosya adlarını görüntüleyebilirsiniz.
 
@@ -179,22 +179,22 @@ Kütüphaneye parça eklediğinizde meta veri okuyucu çalışmaya başlar. Bu a
 
 #### Meta Veri Okuyucu için Mevcut Modlar
 
-- **Devre dışı**: Meta veri okuyucu devre dışı bırakılacak ve ses etiketlerindeki veriler yerine dosya adları gösterilecektir.
+- **Devre Dışı Bırakıldı**: Meta veri okuyucu devre dışı bırakılacak ve ses etiketlerindeki veriler yerine dosya adları gösterilecektir.
 - **Mevcut Şarkı**: Uygulama yalnızca şu anda çalan şarkı için meta verileri okuyacaktır. Yavaş bir ağ bağlantınız varsa meta veri okuyucunun bulut sunucusuna çok sayıda istek göndermesini ve oynatma kesintilerine neden olmasını önlemek için bu seçeneği kullanın.
 - **Oynatma Kuyruğu**: Uygulama ses oynatıcı kuyruğundaki tüm şarkılar için meta verileri okuyacaktır.
 - **Kütüphane**: Uygulama müzik kütüphanesindeki tüm şarkılar için meta verileri okuyacaktır.
 
-Arka planda Meta veri okuma anahtarı açık olduğunda meta veri okuyucu arka plan modunda çalışır. Ancak uygulama ses oynatma sırasında çok fazla enerji tüketirse iOS işletim sisteminin onu askıya alabileceğini lütfen unutmayın.
+Arka planda tarama anahtarı açık olduğunda meta veri okuyucu arka plan modunda çalışır. Ancak uygulama ses oynatma sırasında çok fazla enerji tüketirse iOS işletim sisteminin onu askıya alabileceğini lütfen unutmayın.
 
 Bu nedenle, büyük bir müzik koleksiyonunuz varsa meta veri senkronizasyonu için uygulamanın masaüstü sürümünü kullanmanız önerilir. Ardından uygulama ayarlarında bulunan veri yedekleme ve geri yükleme özelliğini kullanarak senkronize edilmiş müzik kütüphanesini masaüstünden aktarabilirsiniz.
 
-Meta veri kodlamasını normalleştir etkinleştirildiğinde uygulama, müzik kütüphanesindeki tüm şarkılar için meta veri kodlamasını otomatik olarak normalleştirecektir. Bu, ses etiketlerinin kodlamasının bozuk olduğu durumları (Windows PC'de dosya düzenlendikten sonra gibi) düzeltir ve bir parça çalarken veya kütüphaneye eklenirken yanlış bilgilerin görüntülenmesini önler.
+Meta verilerin kodlamasını normalleştir etkinleştirildiğinde uygulama, müzik kütüphanesindeki tüm şarkılar için meta veri kodlamasını otomatik olarak normalleştirecektir. Bu, ses etiketlerinin kodlamasının bozuk olduğu durumları (Windows PC'de dosya düzenlendikten sonra gibi) düzeltir ve bir parça çalarken veya kütüphaneye eklenirken yanlış bilgilerin görüntülenmesini önler.
 
 Meta verileri yenile eylemi, müzik kütüphanenizdeki tüm dosyaları eksik meta verilere sahip olarak işaretler ve meta veri okuyucunun kütüphanenizde her dosyanın meta verilerini yenilemesini tetikler.
 
-Meta Veri Okumayı Başlat eylemine dokunarak meta veri okuyucuyu başlatın. İşlem ilerlemesi aşağıda görüntülenecektir.
+Meta Veri Taramasını Başlat eylemine dokunarak meta veri okuyucuyu başlatın. İşlem ilerlemesi aşağıda görüntülenecektir.
 
-#### Çevrimiçi Senkronizasyon
+#### Bulut Depolama Taraması
 
 Otomatik çevrimiçi müzik senkronizasyonu, bağlı bulut hizmetlerindeki parçaları müzik kütüphanesine otomatik olarak eklemenizi sağlar. Bu özelliği etkinleştirmek için müzik kütüphanesi ayarlarına gidin ve senkronizasyon klasörlerini seçin.
 
@@ -202,32 +202,28 @@ Otomatik çevrimiçi müzik senkronizasyonu, bağlı bulut hizmetlerindeki parç
 Bu seçenek etkinleştirildiğinde uygulama seçilen tüm klasörleri tarar, desteklenen ses dosyalarını tanımlar ve bunları kütüphanenize sorunsuz şekilde entegre eder. İlgili menü eylemine dokunarak senkronizasyonu başlatabilir veya durdurabilirsiniz.
 
 
-Çevrimiçi müzik senkronizasyonu yalnızca uygulama ön planda olduğunda çalışır, bu nedenle senkronizasyon biraz zaman alabilir. İşlemi hızlandırmak için uygulamanızı açık bırakın, bir güç kaynağına bağlayın ve uygulama ayarlarında Ekran -> Her zaman etkin seçeneğini etkinleştirin.
+Çevrimiçi müzik senkronizasyonu yalnızca uygulama ön planda olduğunda çalışır, bu nedenle senkronizasyon biraz zaman alabilir. İşlemi hızlandırmak için uygulamanızı açık bırakın, bir güç kaynağına bağlayın ve uygulama ayarlarında Pencere -> Ekran kilidini önle seçeneğini etkinleştirin.
 
 Alternatif olarak, uygulamanın masaüstü sürümünde çevrimiçi müzik senkronizasyonu gerçekleştirebilir ve veri yedekleme geri yükleme özelliğini kullanarak müzik kütüphanesini iOS sürümüne aktarabilirsiniz.
 
 Çevrimiçi müzik kütüphanenizi ne sıklıkta senkronize etmek istediğinizi de ayarlayabilirsiniz. "Hemen"e ayarlarsanız, uygulamayı her açtığınızda çevrimiçi senkronizasyon başlayacaktır.
 
 
-#### Çevrimdışı Senkronizasyon
+#### Yerel Depolama Taraması
 
-Burada çevrimdışı müzik senkronizasyonunu yapılandırabilirsiniz.
+Burada, medya dosyalarını kütüphanenize eklemek için bu uygulamadaki dosyalar ve bu cihazdaki dosyalar dahil yerel depolamayı tarayabilirsiniz.
 
+##### Yerel Klasör Taraması
 
-##### Senkronize Edilmiş Çevrimdışı Klasörler
+Bu seçenek, desteklenen ses dosyalarını bulmak için uygulamanın Belgeler dizininde bulunan tüm yerel klasörleri tarar. Tüm bu yerel dosyalar müzik kütüphanenize sorunsuz şekilde eklenir. Taramanın ne sıklıkla çalışacağını ayarlamak için Yerel klasörleri tarama aralığı seçeneğini kullanın; Uygulama her açıldığında seçeneği her başlatmada tarar. Cihazınızda ancak bu uygulamanın dışında bulunan yerel dosyalar, iOS/MacOS güvenlik kısıtlamaları nedeniyle uygulamanın bunlara erişimi olmadığından, klasörlerini bağlamadığınız sürece (aşağıya bakın) taranamaz.
 
-Bir bulut klasörünü çevrimdışı olarak kullanılabilir hale getirdiğinizde (Daha Fazla Eylem menüsü aracılığıyla), Yerel Dosyalar → Çevrimdışı Klasörler bölümünde görünür. Uygulama içeriklerini cihazınıza indirecektir. Buluttaki klasörde değişiklik yaparsanız (dosya ekleme, kaldırma veya güncelleme gibi), uygulama bu değişiklikleri algılar ve yerel kopyayı otomatik olarak günceller.
+##### Harici Klasör Taraması
 
+Bu seçenek, cihazınızda uygulamaya bağladığınız klasörleri tarar. Hangi bağlı klasörlerin taranacağını Harici klasörler altında, ne sıklıkla taranacağını ise Harici klasörleri tarama aralığı altında seçin.
 
-Bu ekranda çevrimdışı klasör senkronizasyonunu manuel olarak başlatabilir, çevrimdışı klasörü kapsayan klasörde gösterebilir ve bu klasör için çevrimdışı modu devre dışı bırakabilirsiniz. Çevrimdışı modu devre dışı bırakmak, tüm yerel dosya kopyalarını cihazınızdan kaldıracaktır.
+##### Çevrimdışı Klasörler
 
-##### Zaman Aralığı
-
-Uygulamanın çevrimdışı klasörleri değişiklikler için ne sıklıkta kontrol etmesi gerektiğine ilişkin zaman aralığını ayarlayabilirsiniz.
-
-##### Yerel Klasörleri Taramayı Başlat
-
-Bu seçenek, desteklenen ses dosyalarını bulmak için uygulamanın Belgeler dizininde bulunan tüm yerel klasörleri tarar. Tüm bu yerel dosyalar müzik kütüphanenize sorunsuz şekilde eklenir. Cihazınızda ancak bu uygulamanın dışında bulunan yerel dosyalar iOS/MacOS güvenlik kısıtlamaları nedeniyle uygulamanın uygulama Belgeler dizini dışındaki dosyalara erişimi olmadığından müzik kütüphanesine manuel olarak eklenmesi gerekir.
+Bir bulut klasörünü çevrimdışı olarak kullanılabilir hale getirdiğinizde (Daha Fazla Eylem menüsü aracılığıyla), Yerel Dosyalar → Çevrimdışı Klasörler bölümünde görünür ve uygulama yerel kopyayı güncel tutar. Çevrimdışı klasörler Ayarlar → Dosya Yöneticisi → Senkronize Edilen Çevrimdışı Klasörler bölümünden yönetilir; kontrol sıklığı ise Ayarlar → Dosya Yöneticisi → Çevrimdışı Klasörler için Senkronizasyon Aralığı bölümünden ayarlanır.
 
 ##### Önemli
 
@@ -235,7 +231,7 @@ Müzik kütüphanenizi yerel dosyalarınızla güncel tutmak için periyodik ola
 
 #### Kişiselleştirme
 
-Bu bölümde müzik kütüphanesi ekranı stilini tercihlerinize göre yapılandırabilirsiniz. Üç seçenek mevcuttur: Düz menü, Gruplu menü, Sekmeli menü.
+Bu bölümde müzik kütüphanesi ekranı stilini tercihlerinize göre yapılandırabilirsiniz. İki seçenek mevcuttur: Düz menü, Sekmeli menü.
 
 
 #### Albüm Kapakları
@@ -254,27 +250,27 @@ Son çalınan şarkılar listenizi yönetebilirsiniz.
 
 
 - **Listeyi Sil**: Son çalınan şarkıların tüm listesini silebilirsiniz.
-- **Liste Boyutunu Değiştir**: Listede görünmesi gereken öğe sayısını ayarlayabilirsiniz.
-- **Şarkı Listesini Dışa Aktar**: Son çalınan şarkılar listenizi farklı formatlarda dışa aktarmak için bu eylemi kullanın: M3U, CSV veya TXT. Ayrıntılı talimatlar web sitemizde [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) mevcuttur.
+- **Listede Bulunan Öğe Sayısı**: Listede görünmesi gereken öğe sayısını ayarlayabilirsiniz.
+- **Listeyi Dışa Aktar**: Son çalınan şarkılar listenizi farklı formatlarda dışa aktarmak için bu eylemi kullanın: M3U, CSV veya TXT. Ayrıntılı talimatlar web sitemizde [burada](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) mevcuttur.
 
 
 #### Favoriler
 
 Favori şarkılar listenizi yönetebilirsiniz.
 
-- **Eş Zamanlı Düzenleme**: Bir şarkıyı hem müzik kütüphanesinde hem de dosyalar bölümünde aynı anda favoriler listesine eklemek için bu seçeneği etkinleştirin.
+- **Eşzamanlı Düzenleme**: Bir şarkıyı hem müzik kütüphanesinde hem de dosyalar bölümünde aynı anda favoriler listesine eklemek için bu seçeneği etkinleştirin.
 - **Listeyi Sil**: Tüm favori şarkılar listesini silebilirsiniz.
-- **Şarkı Listesini Dışa Aktar**: Son Çalınanlar bölümüne benzer şekilde, favori parçlarınızın listesini farklı formatlarda dışa aktarabilirsiniz: M3U, CSV veya TXT.
+- **Listeyi Dışa Aktar**: Son Çalınanlar bölümüne benzer şekilde, favori parçlarınızın listesini farklı formatlarda dışa aktarabilirsiniz: M3U, CSV veya TXT.
 
 
-#### Müzik kütüphanesini sil
+#### Kütüphaneyi sil
 
 Bu eylem müzik kütüphanesi veritabanını siler, ancak müzik dosyalarınıza dokunmaz.
 
-#### İçerik yükleme sınırı
+#### Sayfa başına öğe sayısı
 
-Varsayılan olarak uygulama içerik yükleme süresini azaltmak için sayfalama kullanır. Ancak bu seçeneği devre dışı bırakabilir ve uygulamanın tüm mevcut verileri aynı anda yüklemesine izin verebilirsiniz. Bunu yapmak için uygulama ayarlarını açın, "Kişiselleştirme" -> "İçerik yükleme sınırı"na gidin ve "Devre dışı"nı seçin.
+Varsayılan olarak uygulama içerik yükleme süresini azaltmak için sayfalama kullanır. Ancak bu seçeneği devre dışı bırakabilir ve uygulamanın tüm mevcut verileri aynı anda yüklemesine izin verebilirsiniz. Bunu yapmak için uygulama ayarlarını açın, "Kişiselleştirme" -> "Sayfa başına öğe sayısı"na gidin ve "Tüm öğeler"i seçin.
 
-#### Ana Menü Stili
+#### Kütüphane Ekran Stili
 
-Medya Kütüphanesi menü stilini yapılandırabilirsiniz. Mevcut seçenekler Düz Menü ve Gruplu Menü'dür. Bunu değiştirmek için Ayarlar'ı açın, ardından Kişiselleştirme'ye gidin ve Ana Menü Stili'ni seçin.
+Kütüphane ekran stilini yapılandırabilirsiniz. Mevcut seçenekler Düz Menü ve Sekmeli Menü'dür. Bunu değiştirmek için Ayarlar'ı açın, ardından Kütüphane → Kişiselleştirme'ye gidin ve Kütüphane Ekran Stili'ni seçin.

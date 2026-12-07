@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Sådan aktiverer du Last.fm i Evermusic eller Flacbox
 
-1. **Start** Evermusic eller Flacbox, åbn sektionen **Forbindelser** (på iPhone / iPad) eller sektionen **Alle forbindelser** på Mac.
-2. **Rul** til sektionen **Andre tjenester** og tryk på **Last.fm**.
-3. **Indtast** dit **Last.fm**-brugernavn og adgangskode, og tryk derefter på **Forbinde**. Vær tryg, appen gemmer ikke dit brugernavn eller adgangskode; den gemmer sikkert et adgangstoken i enhedens nøglering. Dette token bruges til at opdatere din lyttehistorik via den officielle Last.fm API over en sikker forbindelse.
+1. **Start** Evermusic eller Flacbox, og åbn **Indstillinger**.
+2. **Rul** til sektionen **App-præferencer** og tryk på **Last.fm**.
+3. **Indtast** dit **Last.fm**-brugernavn og adgangskode, og tryk derefter på **Opret forbindelse**. Vær tryg, appen gemmer ikke dit brugernavn eller adgangskode; den gemmer sikkert et adgangstoken i enhedens nøglering. Dette token bruges til at opdatere din lyttehistorik via den officielle Last.fm API over en sikker forbindelse.
 
 ![Sådan aktiverer du Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Hvad sker der efter forbindelsen
 
-- Når forbindelsen er oprettet, viser appen de **sidste 10 scrobblede numre** fra din Last.fm-profil.
+- Når forbindelsen er oprettet, viser Last.fm-skærmen **Forbundet som** med dit Last.fm-brugernavn og forklarer, hvornår et nummer scrobbles: når det er færdigafspillet, hvis det er mindst 30 sekunder langt, har en titel og har kunstner- eller albumoplysninger. Skærmen viser også knappen **Frakobl**.
 - Begynd at afspille en sang, og appen vil **automatisk opdatere din lyttehistorik** på Last.fm.
 - **Offline scrobbling**: Hvis du er offline, gemmer appen din afspilningshistorik lokalt og uploader den til Last.fm, når du er online igen.
 
 ## Sådan frakobler du Last.fm
 
-Du kan frakoble din Last.fm-konto når som helst. Dette stopper appen fra at opdatere din lyttehistorik og fjerner adgangstokenet fra din enhed. Tryk blot på knappen **Frakoble**.
+Du kan frakoble din Last.fm-konto når som helst. Dette stopper appen fra at opdatere din lyttehistorik og fjerner adgangstokenet fra din enhed. Tryk blot på knappen **Frakobl**.
 
 ![Sådan frakobler du Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Ja. Evermusic og Flacbox understøtter Last.fm-scrobbling på iPhone, iPad og Ma
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan stopper jeg scrobbling uden at slette min Last.fm-konto?" closed="true" %}}
-Åbn sektionen Forbindelser i Evermusic eller Flacbox og tryk på Frakoble ved siden af Last.fm. Dette fjerner adgangstokenet og stopper scrobbling, mens din Last.fm-konto og historik forbliver intakte.
+Åbn sektionen Forbindelser i Evermusic eller Flacbox og tryk på Frakobl ved siden af Last.fm. Dette fjerner adgangstokenet og stopper scrobbling, mens din Last.fm-konto og historik forbliver intakte.
 {{% /ls-details %}}

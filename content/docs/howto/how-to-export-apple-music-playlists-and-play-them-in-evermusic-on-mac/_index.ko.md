@@ -76,7 +76,7 @@ Mac App Store에서 앱 중 하나를 다운로드하세요:
   {{< ls-card title="" subtitle="Evermusic에서 재생목록 열기" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-**추가** 버튼을 탭하고 **재생목록 가져오기**를 선택하세요.
+**추가** 버튼을 탭하고 **재생 목록 가져오기**를 선택하세요.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic에서 재생목록 가져오기" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}

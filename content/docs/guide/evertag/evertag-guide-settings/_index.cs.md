@@ -15,10 +15,10 @@ readingTime: 14
 Na této obrazovce máte přístup k nastavení aplikace a můžete ji upgradovat na Premium verzi. Kořen Nastavení je seskupen do následujících sekcí:
 
 - **Nákupy a aktualizace** — upgrade na Premium, obnovení nákupů, zobrazení aktualizace softwaru / "Co je nového"
-- **Předvolby aplikace** — heslo, správce souborů, editor audio tagů, Wi-Fi Drive, personalizace, nastavení okna (iPad/Mac), jazyk
-- **Zpětná vazba a další** — ohodnoťte aplikaci, pošlete zpětnou vazbu, řekněte příteli, přihlaste se k odběru, objevte další aplikace
+- **Předvolby aplikace** — editor audio tagů, správce souborů, Wi-Fi Drive, přístupový kód, personalizace, okno (iPad/Mac), jazyk
+- **Zpětná vazba a další** — ohodnoťte aplikaci, pošlete zpětnou vazbu, sdílet tuto aplikaci, novinky a aktualizace, získat více aplikací
 - **Nápověda** — Centrum nápovědy, Uživatelská příručka, Návody, Časté dotazy
-- **Právní a soukromí** — Podmínky, Zásady ochrany osobních údajů, Právní upozornění, Analytika a sběr dat
+- **Právní informace a soukromí** — Podmínky, Zásady ochrany osobních údajů, Právní upozornění, Analytika a sběr dat
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obrazovka Nastavení Evertag" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -42,10 +42,6 @@ Můžete také zkusit stisknout tlačítko "Obnovit nákupy" v nastavení aplika
 
 Pro obnovení nákupu na novém zařízení použijte nabídku **Nákupy -> Obnovit nákupy**. Uvidíte seznam svých nákupů. Pokud nevidíte všechny nákupy, zkontrolujte, zda je zařízení připojeno ke stejnému účtu iTunes, který byl použit k nákupům, a ujistěte se, že iCloud je povolen.
 
-## Vyzkoušejte Premium zdarma
-
-Pomocí této nabídky můžete upgradovat na Premium verzi zdarma, ale pouze na omezenou dobu. Stačí shlédnout reklamu nebo říci přátelům o této aplikaci a získáte Premium verzi zdarma.
-
 ## Nákupy
 
 Z této nabídky si můžete obnovit předchozí nákupy. Pokud narazíte na chyby aktivace, zkuste povolit možnost "Obnovit nákupy při spuštění aplikace".
@@ -66,7 +62,7 @@ Správce souborů podporuje přístup k připojeným cloudovým úložním účt
   {{< ls-card title="" subtitle="Obrazovka Nastavení správce souborů Evertag" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Přenosy souborů
+### Typ sítě pro přenosy souborů
 
 Zvolte preferenci sítě při stahování souborů do zařízení — pouze Wi-Fi nebo Wi-Fi a mobilní data.
 
@@ -86,17 +82,25 @@ Stahování můžete povolit i při běhu aplikace na pozadí. Mějte na paměti
 
 Definujte výchozí adresář pro stahování nebo zvolte, aby vás vždy vyzval k výběru, kde soubory uložit.
 
-### Zobrazit úplné názvy souborů
+### Zobrazit všechny přípony názvů souborů
 
 Aktivujte tuto možnost, pokud potřebujete zobrazovat úplné názvy souborů včetně přípon ve správci souborů.
 
-### Náhledy pro soubory
+### Typ sítě pro miniatury souborů
 
-Zvolte, zda se mají načítat náhledy souborů v cloudovém úložišti (a zda jsou povolena mobilní data), otevřete složku mezipaměti nebo odstraňte dočasné náhledy pro uvolnění úložného prostoru.
+Zvolte, zda se náhledy souborů v cloudovém úložišti načítají pouze přes Wi-Fi, nebo i přes mobilní data.
 
-### Smazat dočasné soubory
+### Mezipaměť miniatur
 
-Vyčistěte složku mezipaměti aplikace pro získání zpět úložného prostoru.
+Klepnutím na **Zobrazit ve složce** otevřete složku, kde jsou uloženy náhledy v mezipaměti.
+
+### Úložiště miniatur
+
+Klepnutím na **Smazat vše** odstraníte náhledy v mezipaměti a uvolníte úložný prostor.
+
+### Dočasné soubory
+
+Klepnutím na **Smazat vše** vyčistíte složku mezipaměti aplikace a získáte zpět úložný prostor.
 
 ## Editor audio tagů
 
@@ -113,7 +117,7 @@ Zvolte metodu škálování (Malé / Střední / Velké / Extra velké) pro obal
 ### Možnosti ukládání tagů
 
 - **ID3v2.4** — ukládání tagů ve formátu ID3v2.4, kdykoli je to možné. Deaktivujte, pokud starší přehrávače tagy nečtou správně a aplikace se vrátí na ID3v2.3.
-- **Duplicitní tagy** — duplikování běžných polí metadat do obou sekcí tagů v souboru pro kompatibilitu se staršími přehrávači.
+- **Duplikovat tagy** — duplikování běžných polí metadat do obou sekcí tagů v souboru pro kompatibilitu se staršími přehrávači.
 
 ### Aktualizace online souborů
 
@@ -123,13 +127,13 @@ Ovládejte, jak aplikace aktualizuje metadata pro audio soubory uložené v při
 
 Rozhodněte, zda je místně stažená kopie cloudového souboru po dokončení úprav automaticky smazána nebo ponechána v zařízení pro offline přístup.
 
-### Tlačítka hlavní obrazovky
+### Tlačítka na hlavní obrazovce
 
 Zvolte, které akce se zobrazí na hlavní obrazovce editoru audio tagů — Automatické vyhledávání audio tagů, Ruční vyhledávání audio tagů, Vyhledávání obalu alba, Uložit obal alba, Normalizovat kódování, Smazat audio tagy — a zda jsou **Zobrazit rozšířené tagy** a **Upravit soubory současně** vždy zapnuty ve výchozím nastavení.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-V této sekci můžete aktivovat funkci WiFi Drive, která vám umožňuje přenášet soubory z počítače do tohoto zařízení pomocí webového prohlížeče na ploše. Podrobné pokyny o používání WiFi Drive jsou k dispozici [zde](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+V této sekci můžete aktivovat funkci Wi-Fi Drive, která vám umožňuje přenášet soubory z počítače do tohoto zařízení pomocí webového prohlížeče na ploše. Podrobné pokyny o používání Wi-Fi Drive jsou k dispozici [zde](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalizace
 
@@ -139,10 +143,6 @@ V této sekci si můžete přizpůsobit nastavení uživatelského rozhraní pod
   {{< ls-card title="" subtitle="Obrazovka Nastavení personalizace Evertag" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Ikona aplikace
-
-Vyberte alternativní ikonu Domovské obrazovky / Docku pro aplikaci nebo ponechte výchozí. Některé alternativní ikony jsou součástí funkcí personalizace Premium.
-
 ### Barevné schéma
 
 Přizpůsobte téma uživatelského rozhraní a zde aktivujte tmavý režim. Při výběru výchozí možnosti aplikace přizpůsobí své barevné schéma na základě nastavení vzhledu zařízení.
@@ -151,23 +151,11 @@ Přizpůsobte téma uživatelského rozhraní a zde aktivujte tmavý režim. Př
 
 Přizpůsobte způsob zobrazení položek v seznamu, což je zvláště užitečné pro zařízení s menšími obrazovkami. Můžete zvolit, zda má aplikace automaticky upravovat výšku na základě obsahu nebo zobrazovat menší ikony v buňkách seznamu pro více místa pro text.
 
-### Limit načítání obsahu
-
-Nastavte maximální počet položek, které aplikace načte na stránku ve složce (100, 500, 1000, 5000 nebo bez omezení). Stránkování udržuje rychlé načítání složek; deaktivujte limit, pokud raději načtete vše najednou.
-
-### Styl hlavní nabídky (iPad a Mac)
-
-Na iPad a Mac zvolte mezi jednoduchou hlavní nabídkou nebo rozbalovací, seskupenou nabídkou v postranním panelu.
-
-### Styl obrazovky místních souborů
-
-Vyberte jednoduchý nebo seskupený rozložení pro obrazovku Místní soubory.
-
 ### Styl kontextové nabídky
 
 Vyberte styl kontextové nabídky, která se zobrazí při klepnutí na tlačítko 'Další akce' — systémová nabídka nebo vlastní dolní list aplikace.
 
-## Nastavení okna (iPad a Mac)
+## Okno (iPad a Mac)
 
 Na iPad a Mac rozhodněte, zda má obrazovka zůstat aktivní při používání aplikace a konfigurujte další možnosti na úrovni okna.
 
@@ -191,7 +179,7 @@ Máte zpětnou vazbu nebo potřebujete pomoc? Pošlete zpětnou vazbu našemu t�
 
 Sdílejte tuto aplikaci s přáteli a šiřte povědomí.
 
-## Objevit další aplikace
+## Získat více aplikací
 
 Prozkoumejte naše další aplikace a objevte více z naší kolekce.
 

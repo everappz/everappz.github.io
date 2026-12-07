@@ -8,7 +8,7 @@ readingTime: 11
 ---
 
 
-Gdy dotkniesz **Start** na ekranie [Udostępnianie](/docs/guide/everdisk/everdisk-guide-sharing), inne urządzenia mogą połączyć się z Twoimi plikami na pięć różnych sposobów. Wybierz metodę pasującą do urządzenia, którego chcesz użyć. W każdym przypadku dokładny **adres**, którego potrzebujesz, jest widoczny w sekcji **Jak się połączyć** na ekranie Udostępniania.
+Gdy dotkniesz **Uruchom** na ekranie [Udostępnianie](/docs/guide/everdisk/everdisk-guide-sharing), inne urządzenia mogą połączyć się z Twoimi plikami na pięć różnych sposobów. Wybierz metodę pasującą do urządzenia, którego chcesz użyć. W każdym przypadku dokładny **adres**, którego potrzebujesz, jest widoczny w sekcji **Jak się połączyć** na ekranie Udostępniania.
 
 > Oba urządzenia muszą być w **tej samej sieci Wi-Fi** - albo, w przypadku Maca, połączone **kablem USB** (zobacz ostatnią sekcję).
 
@@ -16,8 +16,8 @@ Gdy dotkniesz **Start** na ekranie [Udostępnianie](/docs/guide/everdisk/everdis
 
 Użyj tej metody, aby pokazać zdjęcia, filmy i muzykę na smart TV lub odtwarzaczu multimedialnym.
 
-1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **TV i centrum multimedialne** jest włączone (domyślnie tak jest).
-2. Na ekranie Udostępniania dotknij **Start**.
+1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Telewizor i centrum multimedialne** jest włączone (domyślnie tak jest).
+2. Na ekranie Udostępniania dotknij **Uruchom**.
 3. Na telewizorze otwórz wbudowany odtwarzacz multimedialny lub aplikację serwera multimediów (może nazywać się Media Player, SmartShare, AllShare lub podobnie).
 4. Twoje urządzenie pojawi się na liście serwerów multimediów pod swoją nazwą (na przykład "Speedy-Hare"). Wybierz je.
 5. Przeglądaj udostępnione zdjęcia, filmy i muzykę i rozpocznij odtwarzanie. Miniatury podglądu pojawiają się automatycznie.
@@ -32,7 +32,7 @@ Uwagi:
 Użyj tej metody, aby przekazać pliki każdemu, kto ma przeglądarkę - bez instalowania aplikacji.
 
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Przeglądarka** jest włączona.
-2. Dotknij **Start**.
+2. Dotknij **Uruchom**.
 3. Na ekranie Udostępniania skopiuj adres **Przeglądarki** (lub pokaż jego kod QR).
 4. Na drugim telefonie, tablecie lub komputerze otwórz dowolną przeglądarkę (Safari, Chrome, Edge, Firefox) i wpisz ten adres.
 5. Otworzy się strona z Twoimi udostępnionymi plikami.
@@ -44,7 +44,7 @@ W przeglądarce druga osoba może:
 - Otworzyć zdjęcie w pełnoekranowej **galerii** z przesuwaniem, przybliżaniem szczypnięciem i pokazem slajdów.
 - Odtwarzać muzykę we wbudowanym **odtwarzaczu** z kolejką, odtwarzaniem losowym i powtarzaniem.
 - **Pobrać** dowolny plik lub pobrać cały folder (bądź kilka wybranych elementów) jako jeden **Archive.zip**.
-- **Wysłać** pliki z powrotem na Twoje urządzenie - tylko jeśli włączysz **Edycję plików** (zobacz [Dostęp i prywatność](/docs/guide/everdisk/everdisk-guide-access)).
+- **Przesłać** pliki z powrotem na Twoje urządzenie - tylko jeśli włączysz **Edycję plików** (zobacz [Dostęp i prywatność](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Używanie jako dysku sieciowego (WebDAV)
 
@@ -53,19 +53,19 @@ Użyj tej metody, aby Twoje urządzenie pojawiło się jako zwykły dysk na Macu
 **Na Macu (Finder)**
 
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer** jest włączony.
-2. Dotknij **Start** i zapisz adres **Komputer (WebDAV)**.
+2. Dotknij **Uruchom** i zapisz adres **Komputer (WebDAV)**.
 3. W Finderze wybierz **Idź → Połącz z serwerem** (lub naciśnij **⌘K**).
 4. Wpisz adres WebDAV dokładnie tak, jak jest wyświetlany, i kliknij **Połącz**.
 5. Wprowadź login i hasło, jeśli je ustawiłeś, w przeciwnym razie połącz się jako gość.
 6. Twoje urządzenie otworzy się jak każdy inny dysk sieciowy. Przeciągaj pliki do niego lub z niego.
 
-**W systemie Windows**
+**Na Windowsie**
 
 1. Otwórz **Eksplorator plików**, kliknij prawym przyciskiem myszy **Ten komputer** i wybierz **Dodaj lokalizację sieciową** (lub zmapuj dysk sieciowy).
 2. Wprowadź adres WebDAV wyświetlany w Everdisk.
 3. Wprowadź login i hasło, jeśli je ustawiłeś.
 
-**W systemie Linux**
+**Na Linuksie**
 
 1. Otwórz menedżer plików i wybierz **Połącz z serwerem** (lub użyj `davs://` / `dav://`).
 2. Wprowadź adres WebDAV wyświetlany w Everdisk.
@@ -77,7 +77,7 @@ To, czy połączenie jest tylko do odczytu, czy dwukierunkowe, zależy od ustawi
 SMB to dysk sieciowy dla Maca, Windows i Linux, oparty na udostępnianiu plików już obecnym w tych systemach, więc Twoje urządzenie pojawia się jako zwykły dysk sieciowy - i jest to jedyne połączenie, które możesz zaszyfrować.
 
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Komputer (zaawansowane)** (połączenie SMB) jest włączone.
-2. Dotknij **Start** i zapisz adres **SMB**, który wygląda jak `smb://192.168.1.20:4455/Share`.
+2. Dotknij **Uruchom** i zapisz adres **SMB**, który wygląda jak `smb://192.168.1.20:4455/Share`.
 3. Połącz się z komputera:
    - **Mac:** Twoje urządzenie pojawia się samo na **pasku bocznym Findera** w sekcji **Lokalizacje** (Sieć) - wystarczy je kliknąć i zalogować się. Aby połączyć się ręcznie, wybierz **Idź → Połącz z serwerem** (**⌘K**) i wpisz adres.
    - **Windows:** otwórz **Eksplorator plików**, kliknij prawym przyciskiem myszy **Ten komputer** i wybierz **Mapuj dysk sieciowy**, a następnie wpisz `\\<address>\Share`, używając hosta i nazwy udziału z ekranu Udostępniania (albo wpisz adres `smb://` na pasku adresu).
@@ -100,7 +100,7 @@ Twój klient musi obsługiwać SMB3 - Finder na nowoczesnym Macu albo **Windows 
 Użyj tej metody w aplikacjach do zarządzania plikami i przesyłania, które posługują się FTP (na przykład FileZilla lub Cyberduck na komputerze).
 
 1. W **Ustawienia → Udostępnianie → Połączenia** upewnij się, że **Inne aplikacje i urządzenia** jest włączone.
-2. Dotknij **Start** i zapisz adres **FTP**.
+2. Dotknij **Uruchom** i zapisz adres **FTP**.
 3. W aplikacji FTP dodaj nowe połączenie, używając tego adresu.
 4. Wprowadź login i hasło, jeśli je ustawiłeś, lub pozostaw je puste dla dostępu anonimowego.
 
@@ -110,7 +110,7 @@ Użyj tej metody, gdy nie ma Wi-Fi lub gdy chcesz uzyskać najszybszy i najbardz
 
 1. Podłącz iPhone'a lub iPada do Maca zwykłym kablem do ładowania.
 2. Jeśli urządzenie o to poprosi, dotknij **Zaufaj temu komputerowi**.
-3. W Everdisk dotknij **Start**. Pojawi się komunikat **Dostępne szybkie połączenie**, a na ekranie Udostępniania pokaże się dodatkowy adres z plakietką **Połączenie kablowe** zakończony `.local`.
+3. W Everdisk dotknij **Uruchom**. Pojawi się komunikat **Dostępne szybkie połączenie**, a na ekranie Udostępniania pokaże się dodatkowy adres z plakietką **Połączenie kablowe** zakończony `.local`.
 4. Na Macu otwórz Finder → **Idź → Połącz z serwerem** (**⌘K**) i wprowadź ten adres `.local` (działa zarówno dla połączenia Przeglądarki, jak i Komputera).
 5. Twoje urządzenie otworzy się przez kabel - szybciej niż przez Wi-Fi, a dane nigdy nie przechodzą przez router ani internet.
 

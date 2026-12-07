@@ -65,12 +65,12 @@ Segui questi passaggi per abilitare l'accesso senza interruzioni tra il tuo comp
 
 *Se il tuo computer appare nella sezione "Dispositivi disponibili":*
 
-Se il tuo computer è visibile nella sezione "Dispositivi disponibili" e hai selezionato "Tutti: Solo lettura" nel passaggio precedente, tocca semplicemente il tuo computer e si connetterà automaticamente.
+Se il tuo computer è visibile dopo aver toccato "Dispositivi disponibili" nella sezione "Rete locale" e hai selezionato "Tutti: Solo lettura" nel passaggio precedente, tocca semplicemente il tuo computer e si connetterà automaticamente.
 
 *Se il tuo computer non appare automaticamente:*
 
-1. Tocca "Connetti un servizio cloud".
-2. Seleziona "SMB" nella schermata "Connetti un servizio cloud".
+1. Tocca "Connettere un'archiviazione cloud".
+2. Seleziona "SMB" nella schermata "Connettere un'archiviazione cloud".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Se il tuo computer è visibile nella sezione "Dispositivi disponibili" e hai sel
   width="400"
 >}}
 
-6. Una volta collegato il tuo computer usando il protocollo SMB, apparirà nella sezione "Servizi cloud" della schermata "Connessioni".
+6. Una volta collegato il tuo computer usando il protocollo SMB, apparirà nella sezione "Archiviazione cloud" della schermata "Connessioni".
 7. Apri il servizio collegato e naviga verso la cartella desiderata.
 
   {{< figure
@@ -127,7 +127,7 @@ A volte potresti riscontrare problemi con cartelle contenenti caratteri speciali
 2. **Usare il menu di apertura file di sistema:**  
    • Naviga su "File locali".  
    • Scorri verso il basso fino alla sezione "File su questo dispositivo".  
-   • Tocca "Apri file..." o "Apri cartelle...".  
+   • Tocca "Aprire i file..." o "Aprire le cartelle...".  
    • Individua il tuo server e seleziona i file o le cartelle di cui hai bisogno.  
    • Tocca "Apri" per confermare la selezione.
 

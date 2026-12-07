@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Respuesta corta:** En Flacbox eliges un **Motor de reproducción** en **Ajustes > Reproductor de audio**: **Standard** (el motor del sistema de Apple), **Universal** (el motor FFmpeg) o **Sound FX** (el **motor BASS™**). El motor que elijas decide qué formatos de archivo se reproducen, así que la elección importa. El motor **Sound FX** reproduce formatos adicionales que la mayoría de las apps de iPhone omiten (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus y la vieja **música MOD y de tracker** como MOD, XM, IT y S3M), y es el único motor que activa las herramientas de sonido: un **ecualizador de 10 bandas**, **Normalización de volumen**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** y una **cadena de DSP** que construyes tú mismo. Así que, para usar los efectos de esta guía, primero configura tu Motor de reproducción en **Sound FX**. Cada herramienta tiene **preajustes** ya preparados. Ábrelos en **Ajustes > Reproductor de audio** (Efectos de audio, Ecualizador de audio, Procesamiento de señal), o toca el botón **⋯ (Más)** en el reproductor y elige **Efectos de audio**. Nada de lo que hagas aquí cambia nunca tus archivos.
+**Respuesta corta:** En Flacbox eliges un **Motor de reproducción** en **Ajustes > Reproductor de audio > General**: **Estándar** (el motor del sistema de Apple), **Universal** (el motor FFmpeg) o **Efectos de sonido** (el **motor BASS™**). El motor que elijas decide qué formatos de archivo se reproducen, así que la elección importa. El motor **Efectos de sonido** reproduce formatos adicionales que la mayoría de las apps de iPhone omiten (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus y la vieja **música MOD y de tracker** como MOD, XM, IT y S3M), y es el único motor que activa los efectos de audio y la cadena de DSP: **Normalización del volumen**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** y una **cadena de DSP** que construyes tú mismo. Así que, para usar los efectos de esta guía, primero configura tu Motor de reproducción en **Efectos de sonido**. El **ecualizador de 10 bandas** funciona con todos los motores. Cada herramienta tiene **preajustes** ya preparados. Ábrelos en **Ajustes > Reproductor de audio** (Efectos de audio, Ecualizador de audio, Procesamiento de señales), o toca el botón **⋯ (Más)** en el reproductor y elige **Efectos de audio**. Nada de lo que hagas aquí cambia nunca tus archivos.
 
 > Las explicaciones de los controles deslizantes y los preajustes que aparecen abajo son las mismas descripciones breves que Flacbox te muestra dentro de la app, combinadas con un poco de contexto adicional para que tengas el panorama completo antes de tocar.
 
@@ -25,21 +25,21 @@ Todas las herramientas funcionan de la misma manera:
 
 Nada se guarda en tus archivos. Estos son efectos en vivo. Apaga un efecto y tu sonido original vuelve de inmediato.
 
-## Elige tu motor de reproducción (Sound FX tiene los efectos)
+## Elige tu motor de reproducción (el motor Efectos de sonido tiene los efectos)
 
-Flacbox no mezcla los motores entre sí. Eliges **uno** en **Ajustes > Reproductor de audio > Motor de reproducción**, y el motor que elijas decide qué formatos de archivo puedes reproducir y si los efectos están disponibles. Hay tres opciones, mostradas en la app con estos nombres exactos:
+Flacbox no mezcla los motores entre sí. Eliges **uno** en **Ajustes > Reproductor de audio > General > Motor de reproducción**, y el motor que elijas decide qué formatos de archivo puedes reproducir y si los efectos están disponibles. Hay tres opciones, mostradas en la app con estos nombres exactos:
 
-1. **Standard.** El motor del sistema integrado de Apple. Usa la decodificación por hardware para un menor consumo de batería.
+1. **Estándar.** El motor del sistema integrado de Apple. Usa la decodificación por hardware para un menor consumo de batería.
 2. **Universal.** El motor FFmpeg, que abre una gama muy amplia de formatos.
-3. **Sound FX.** El **motor BASS™**. Reproduce archivos sin pérdida y de alta resolución con total precisión, añade la música de módulos (tracker) y activa todos los efectos, el ecualizador de 10 bandas y la cadena de DSP de esta guía.
+3. **Efectos de sonido.** El **motor BASS™**. Reproduce archivos sin pérdida y de alta resolución con total precisión, añade la música de módulos (tracker) y activa todos los efectos y la cadena de DSP de esta guía.
 
-Como cada motor admite su propio conjunto de formatos, los archivos que puedes reproducir cambian según el motor que selecciones. Más importante aún, los efectos, el ecualizador y la cadena de DSP funcionan **solo** con el motor **Sound FX**, así que elígelo primero si quieres usarlos.
+Como cada motor admite su propio conjunto de formatos, los archivos que puedes reproducir cambian según el motor que selecciones. Más importante aún, los efectos y la cadena de DSP funcionan **solo** con el motor **Efectos de sonido**, así que elígelo primero si quieres usarlos. El ecualizador funciona con los tres motores.
 
-Sound FX está construido sobre **BASS™**, una biblioteca de audio profesional de Un4seen Developments. Puedes leer más al respecto en su página principal en [un4seen.com](https://www.un4seen.com/).
+El motor Efectos de sonido está construido sobre **BASS™**, una biblioteca de audio profesional de Un4seen Developments. Puedes leer más al respecto en su página principal en [un4seen.com](https://www.un4seen.com/).
 
-## Formatos de música: lo que añade el motor Sound FX (BASS™) (incluida la música MOD y de tracker)
+## Formatos de música: lo que añade el motor Efectos de sonido (BASS™) (incluida la música MOD y de tracker)
 
-Con el motor **Sound FX (BASS™)** seleccionado, Flacbox reproduce los formatos especializados que aparecen a continuación, además de los habituales. El más especial es la **música de módulos**, también llamada **música de tracker**. Un archivo de módulo no es una grabación normal. Contiene pequeños sonidos de instrumentos más una «partitura» que indica cómo reproducirlos, y Flacbox reconstruye la canción en vivo a partir de esa partitura, tal como estos archivos estaban destinados a reproducirse. Los reproductores normales no pueden hacer esto.
+Con el motor **Efectos de sonido (BASS™)** seleccionado, Flacbox reproduce los formatos especializados que aparecen a continuación, además de los habituales. El más especial es la **música de módulos**, también llamada **música de tracker**. Un archivo de módulo no es una grabación normal. Contiene pequeños sonidos de instrumentos más una «partitura» que indica cómo reproducirlos, y Flacbox reconstruye la canción en vivo a partir de esa partitura, tal como estos archivos estaban destinados a reproducirse. Los reproductores normales no pueden hacer esto.
 
 | Tipo de música | Formatos | Bueno saber |
 |---|---|---|
@@ -49,19 +49,19 @@ Con el motor **Sound FX (BASS™)** seleccionado, Flacbox reproduce los formatos
 | **DSD de alta resolución** | DSF, DFF | Se reproduce en hardware normal usando DSD sobre PCM. |
 | **Con pérdida moderno** | Opus, Ogg Vorbis, MP3 | Los tipos habituales de streaming y descarga. |
 
-El motor Sound FX también reproduce los formatos principales de Apple (AAC, ALAC, M4A, WAV, AIFF) y transmisiones en vivo, así que los efectos y el ecualizador también funcionan con esos.
+El motor Efectos de sonido también reproduce los formatos principales de Apple (AAC, ALAC, M4A, WAV, AIFF) y transmisiones en vivo, así que los efectos y el ecualizador también funcionan con esos.
 
 **Por qué esto te ayuda:** si tienes una mezcla de álbumes FLAC, archivos DSD de alta resolución y una carpeta de viejas canciones tracker MOD o XM, Flacbox las reproduce todas, y el ecualizador y los efectos funcionan con cada una de ellas.
 
 ## Los tres menús que usarás
 
-Flacbox guarda sus herramientas de sonido en tres lugares, todos dentro de los ajustes del reproductor de audio. Primero asegúrate de que tu **Motor de reproducción** esté configurado en **Sound FX** (Ajustes > Reproductor de audio > Motor de reproducción), porque los efectos, el ecualizador y la cadena de DSP están disponibles solo con ese motor.
+Flacbox guarda sus herramientas de sonido en tres lugares, todos dentro de los ajustes del reproductor de audio. Primero asegúrate de que tu **Motor de reproducción** esté configurado en **Efectos de sonido** (Ajustes > Reproductor de audio > General > Motor de reproducción), porque los efectos y la cadena de DSP están disponibles solo con ese motor (el ecualizador funciona con cualquier motor).
 
 - **Efectos de audio** (el rack de efectos): abre el reproductor, toca **⋯ (Más)**, toca **Efectos de audio**. O ve a **Ajustes > Reproductor de audio > Efectos de audio**.
 - **Ecualizador de audio** (10 bandas y preajustes): **Ajustes > Reproductor de audio > Ecualizador de audio**.
-- **Procesamiento de señal** (tu propia cadena de DSP): **Ajustes > Reproductor de audio > Procesamiento de señal**.
+- **Procesamiento de señales** (tu propia cadena de DSP): **Ajustes > Reproductor de audio > Procesamiento de señales**.
 
-También puedes configurar la **frecuencia de muestreo de salida**, los **canales** y el **tamaño del búfer** en **Ajustes > Reproductor de audio**.
+También puedes configurar la **frecuencia de muestreo de salida**, los **canales** y el **tamaño del búfer** en **Ajustes > Reproductor de audio > General**.
 
 ## El ecualizador de 10 bandas
 
@@ -98,18 +98,18 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 
 **Consejo para los graves:** Comienza con **Bass Booster** y luego, si suena turbio, baja el Preamplificador de 1 a 2 dB para que nada se distorsione.
 
-## Normalización de volumen (sonoridad pareja)
+## Normalización del volumen (sonoridad pareja)
 
 **Qué hace:** Algunas canciones suenan más fuerte que otras, así que sigues cambiando el volumen. Esto hace que cada canción se reproduzca aproximadamente al mismo volumen por sí sola, para que no tengas que hacerlo. Es perfecto para listas de reproducción aleatorias que mezclan grabaciones viejas y nuevas, distintos álbumes o distintas fuentes, donde una pista puede ser mucho más fuerte que la siguiente.
 
-**Cómo funciona:** Escucha la sonoridad real de cada pista usando el estándar **EBU R128** (medido en **LUFS**, la misma idea que usan los servicios de streaming), luego ajusta cada pista hacia tu objetivo. No necesita etiquetas en tus archivos y nunca cambia el audio. EBU R128 mide la sonoridad que tus oídos realmente perciben a lo largo de toda la canción, no solo el pico más alto, y por eso coincide con lo fuerte que realmente te parecen las pistas. Flacbox lo calcula en vivo mientras suena la música (y comprueba la sonoridad por adelantado cuando puede), luego aplica un único cambio de volumen estable a la pista. El límite de **Refuerzo máximo** evita que las grabaciones muy silenciosas se suban tanto que se distorsionen. Como lee el sonido en sí, funciona con cualquier fuente, incluidos archivos en la nube, transmisiones en vivo y música de módulos, incluso cuando los archivos no tienen etiquetas de sonoridad en absoluto.
+**Cómo funciona:** Escucha la sonoridad real de cada pista usando el estándar **EBU R128** (medido en **LUFS**, la misma idea que usan los servicios de streaming), luego ajusta cada pista hacia tu objetivo. No necesita etiquetas en tus archivos y nunca cambia el audio. EBU R128 mide la sonoridad que tus oídos realmente perciben a lo largo de toda la canción, no solo el pico más alto, y por eso coincide con lo fuerte que realmente te parecen las pistas. Flacbox lo calcula en vivo mientras suena la música (y comprueba la sonoridad por adelantado cuando puede), luego aplica un único cambio de volumen estable a la pista. El límite de **Max boost** evita que las grabaciones muy silenciosas se suban tanto que se distorsionen. Como lee el sonido en sí, funciona con cualquier fuente, incluidos archivos en la nube, transmisiones en vivo y música de módulos, incluso cuando los archivos no tienen etiquetas de sonoridad en absoluto.
 
 **Controles deslizantes:**
 
 | Control | Qué hace | Rango (predeterminado) |
 |---|---|---|
-| **Sonoridad objetivo** | Establece la sonoridad hacia la que se nivela cada pista. Valores más altos hacen que todo suene más fuerte en general. | -30 a -6 LUFS (-16) |
-| **Refuerzo máximo** | Limita cuánto pueden amplificarse las pistas silenciosas. Valores más altos acercan las grabaciones suaves al objetivo. | 0 a 24 dB (12) |
+| **Target loudness** (sonoridad objetivo) | Establece la sonoridad hacia la que se nivela cada pista. Valores más altos hacen que todo suene más fuerte en general. | -30 a -6 LUFS (-16) |
+| **Max boost** (refuerzo máximo) | Limita cuánto pueden amplificarse las pistas silenciosas. Valores más altos acercan las grabaciones suaves al objetivo. | 0 a 24 dB (12) |
 
 **Preajustes:**
 
@@ -122,7 +122,7 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 
 ## Compressor (empareja las partes fuertes y silenciosas)
 
-**Qué hace:** En una misma canción, las partes silenciosas pueden ser demasiado suaves y las partes fuertes demasiado altas. Esto las acerca, para que toda la canción sea fácil de escuchar, incluso en el coche o en un lugar ruidoso. Baja suavemente los momentos más fuertes y realza los más suaves, para que dejes de buscar el volumen durante una misma pista. Esto es diferente de la Normalización de volumen: el Compressor empareja las cosas **dentro** de una canción, mientras que la Normalización de volumen iguala la sonoridad **entre** canciones. Los dos funcionan bien juntos. Empieza con un preajuste, y solo abre los controles deslizantes si quieres más control.
+**Qué hace:** En una misma canción, las partes silenciosas pueden ser demasiado suaves y las partes fuertes demasiado altas. Esto las acerca, para que toda la canción sea fácil de escuchar, incluso en el coche o en un lugar ruidoso. Baja suavemente los momentos más fuertes y realza los más suaves, para que dejes de buscar el volumen durante una misma pista. Esto es diferente de la Normalización del volumen: el Compressor empareja las cosas **dentro** de una canción, mientras que la Normalización del volumen iguala la sonoridad **entre** canciones. Los dos funcionan bien juntos. Empieza con un preajuste, y solo abre los controles deslizantes si quieres más control.
 
 **Controles deslizantes:**
 
@@ -192,8 +192,8 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 
 | Preajuste | Qué hace |
 |---|---|
-| **Classic** | Un barrido wah clásico y equilibrado. Un buen punto de partida para funk y rock. |
-| **Slow** | Un barrido lento y amplio que se desliza suavemente hacia arriba y hacia abajo. Genial para pads y notas largas. |
+| **Classic Wah** | Un barrido wah clásico y equilibrado. Un buen punto de partida para funk y rock. |
+| **Slow Sweep** | Un barrido lento y amplio que se desliza suavemente hacia arriba y hacia abajo. Genial para pads y notas largas. |
 | **Funky** | Un barrido rápido y contundente con mucho movimiento. Añade mordida rítmica a guitarras y sintetizadores. |
 | **Deep** | Un barrido profundo y amplio que parte de una frecuencia baja. Grande y dramático. |
 | **Subtle** | Un movimiento suave y discreto. Añade carácter sin dominar el sonido. |
@@ -267,7 +267,7 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 | **Room** | Un eco corto y natural, como una habitación pequeña. Añade espacio sin emborronar el sonido. |
 | **Tape** | Repeticiones cálidas y medias que se desvanecen gradualmente, como un viejo delay de cinta. |
 | **Dub** | Repeticiones largas y pesadas con fuerte realimentación. Grande, dub y espacioso. |
-| **Ping Pong** | Los ecos rebotan entre los altavoces izquierdo y derecho para un amplio efecto estéreo. |
+| **Ping-Pong** | Los ecos rebotan entre los altavoces izquierdo y derecho para un amplio efecto estéreo. |
 | **Long** | Repeticiones lentas y muy espaciadas que se desvanecen lejos detrás del sonido. |
 
 ## Chorus (sonido más grueso y amplio)
@@ -292,7 +292,7 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 | **Ensemble** | Un destello pleno y en capas que hace que un solo instrumento suene como varios. |
 | **Vibrato** | Totalmente húmedo con una velocidad rápida, para un vibrato ondulante en lugar de un chorus sutil. |
 | **Wide** | Un destello lento y amplio que abre la imagen estéreo. Espacioso y de ensueño. |
-| **Twelve-String** | Un destello brillante y resonante que recuerda a una guitarra de doce cuerdas. |
+| **12-String** | Un destello brillante y resonante que recuerda a una guitarra de doce cuerdas. |
 
 ## Distortion (aspereza y filo)
 
@@ -318,7 +318,7 @@ También puedes configurar la **frecuencia de muestreo de salida**, los **canale
 | **Fuzz** | Un fuzz grueso y saturado. Pesado y lleno de armónicos. |
 | **Metal** | Un tono ceñido de alta ganancia enfocado en los medios para sonidos agresivos y pesados. |
 | **Screamer** | Un overdrive con medios reforzados que atraviesa la mezcla, como un tube screamer. |
-| **LoFi** | Una distorsión aplastada y de banda estrecha para un carácter lo-fi áspero. |
+| **Lo-Fi** | Una distorsión aplastada y de banda estrecha para un carácter lo-fi áspero. |
 
 ## Rotate (estéreo giratorio)
 
@@ -367,13 +367,13 @@ El **Cutoff** controla cuán cálida suena la mezcla, y el **Feed level** contro
 | **Speaker-like** | Ajustado para la reproducción tipo altavoz más natural sobre auriculares. |
 | **Vintage Stereo** | Crossfeed agresivo ajustado para las mezclas de los años 1960 y 1970 con baterías y voces de paneo extremo. |
 
-## Procesamiento de señal: construye tu propia cadena de DSP
+## Procesamiento de señales: construye tu propia cadena de DSP
 
-Más allá de los efectos ya preparados, Flacbox te permite construir tu propia cadena en **Ajustes > Reproductor de audio > Procesamiento de señal**. Como explica la app cuando la cadena está vacía: *«Toca + para añadir un efecto. Enciende o apaga cada uno con su interruptor, arrastra para reordenar, toca para editar sus parámetros y mantén pulsado para duplicar o eliminar.»*
+Más allá de los efectos ya preparados, Flacbox te permite construir tu propia cadena en **Ajustes > Reproductor de audio > Procesamiento de señales**. Como explica la app cuando la cadena está vacía: *«Toca + para añadir un efecto. Enciende o apaga cada uno con su interruptor, arrastra para reordenar, toca para editar sus parámetros y mantén pulsado para duplicar o eliminar.»*
 
 El **orden importa**: un filtro antes de una distorsión suena distinto al mismo filtro después de ella. También puedes dirigir toda la cadena a **Todos los canales**, **Canal izquierdo** o **Canal derecho**.
 
-A continuación aparece cada bloque, con el texto propio de la app para cada control deslizante y cada preajuste.
+A continuación aparecen los bloques más usados, con el texto propio de la app para cada control deslizante y cada preajuste. La app tiene algunos bloques más de los que cubre esta guía.
 
 ### Gain (recorte de nivel)
 
@@ -447,14 +447,14 @@ Sube o baja el nivel en un punto de la cadena.
 
 | Preajuste | Qué hace |
 |---|---|
-| **Mains Hum 60** | Elimina el zumbido eléctrico de 60 Hz (red eléctrica norteamericana). Un punto de partida neutro. |
-| **Mains Hum 50** | Elimina el zumbido eléctrico de 50 Hz (red europea y otras). |
+| **Hum 60 Hz** | Elimina el zumbido eléctrico de 60 Hz (red eléctrica norteamericana). Un punto de partida neutro. |
+| **Hum 50 Hz** | Elimina el zumbido eléctrico de 50 Hz (red europea y otras). |
 | **Rumble** | Recorta un retumbe o resonancia de baja frecuencia sin adelgazar todo el extremo grave. |
 | **Mud** | Ahueca la turbiedad de los graves-medios para un sonido más limpio y claro. |
 | **Boxy** | Elimina un bocinazo cuadrado del rango medio. |
 | **Harsh** | Domestica un pico áspero y penetrante en los medios-agudos. |
 
-### Peaking (banda de EQ paramétrica)
+### Parametric EQ (banda Peaking)
 
 | Control | Qué hace | Rango (predeterminado) |
 |---|---|---|
@@ -533,7 +533,7 @@ Sube o baja el nivel en un punto de la cadena.
 | Preajuste | Qué hace |
 |---|---|
 | **Vintage** | Una caída sutil de calidad, como un sampler digital temprano. |
-| **LoFi** | Lo-fi clásico de 8 bits y media frecuencia. Granuloso y retro. |
+| **Lo-Fi** | Lo-fi clásico de 8 bits y media frecuencia. Granuloso y retro. |
 | **Crunch** | Aplastamiento más fuerte con un filo crujiente audible. |
 | **Gritty** | Grueso y áspero. Los pasos entre niveles son evidentes. |
 | **Destroy** | Reducción extrema. Áspero, roto, apenas reconocible. |
@@ -602,10 +602,10 @@ Sube o baja el nivel en un punto de la cadena.
 
 ## Cómo funciona todo por dentro (versión simple)
 
-- **Motores:** eliges uno en Ajustes > Reproductor de audio > Motor de reproducción: **Standard** (sistema), **Universal** (FFmpeg) o **Sound FX** (el **motor BASS™** de [Un4seen Developments](https://www.un4seen.com/)). El motor que elijas decide qué formatos se reproducen, y los efectos, el ecualizador y la cadena de DSP funcionan solo en el motor Sound FX.
+- **Motores:** eliges uno en Ajustes > Reproductor de audio > General > Motor de reproducción: **Estándar** (sistema), **Universal** (FFmpeg) o **Efectos de sonido** (el **motor BASS™** de [Un4seen Developments](https://www.un4seen.com/)). El motor que elijas decide qué formatos se reproducen, y los efectos y la cadena de DSP funcionan solo en el motor Efectos de sonido. El ecualizador funciona en todos los motores.
 - **Formatos:** el motor BASS™ añade FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus y música de módulos (tracker) además de los formatos del sistema y de FFmpeg.
 - **Efectos:** el ecualizador, el compresor y la mayoría de los efectos usan los complementos de efectos de BASS™. Freeverb es la reverb Freeverb. Chorus, Flanger y Distortion usan efectos clásicos estilo DirectX con sus propios controles.
-- **Normalización de volumen:** un nivelador de sonoridad **EBU R128** en vivo (el estándar de sonoridad usado en la radiodifusión y el streaming).
+- **Normalización del volumen:** un nivelador de sonoridad **EBU R128** en vivo (el estándar de sonoridad usado en la radiodifusión y el streaming).
 - **Crossfeed:** el crossfeed **bs2b (Bauer)**, ejecutado dentro del motor BASS™.
 - **Cadena de DSP:** tus bloques personalizados, aplicados en el orden exacto que establezcas, en todos los canales o solo en un lado.
 - **Salida:** puedes configurar la frecuencia de muestreo, el número de canales y el tamaño del búfer para que coincidan con tu equipo.
@@ -622,9 +622,9 @@ Como todo esto funciona en vivo mientras suena la música, los efectos:
 **Escucha cotidiana**
 
 - **Más graves, con limpieza:** Ecualizador > Bass Booster, luego baja el Preamplificador de 1 a 2 dB. O añade un Low Shelf de DSP en Bass Boost.
-- **Volumen parejo en una lista de reproducción mixta:** Normalización de volumen > Standard, más Compressor > Soft.
-- **Pulido general suave:** Compressor > Transparent, más Normalización de volumen > Light.
-- **Voces más claras:** Ecualizador > Vocal Booster, o un bloque Peaking de DSP en Vocal Boost.
+- **Volumen parejo en una lista de reproducción mixta:** Normalización del volumen > Standard, más Compressor > Soft.
+- **Pulido general suave:** Compressor > Transparent, más Normalización del volumen > Light.
+- **Voces más claras:** Ecualizador > Vocal Booster, o un bloque Parametric EQ de DSP en Vocal Boost.
 - **Sonido más pleno en altavoces pequeños de teléfono:** Ecualizador > Small Speakers.
 
 **Auriculares**
@@ -636,29 +636,29 @@ Como todo esto funciona en vivo mientras suena la música, los efectos:
 
 **Momentos tranquilos y audio hablado**
 
-- **Escucha silenciosa nocturna:** Normalización de volumen > Night, más Compressor > Late Night.
+- **Escucha silenciosa nocturna:** Normalización del volumen > Night, más Compressor > Late Night.
 - **Podcasts y audiolibros:** Compressor > Voice / Podcast, más Ecualizador > Spoken Word.
-- **El sonido más fuerte y parejo en un coche ruidoso:** Normalización de volumen > Strong, más Compressor > Heavy.
+- **El sonido más fuerte y parejo en un coche ruidoso:** Normalización del volumen > Strong, más Compressor > Heavy.
 
 **Solucionar problemas**
 
-- **Domestica una grabación áspera y brillante:** Ecualizador > Treble Reducer, o un bloque Peaking de DSP en Tame Harsh.
-- **Eliminar el zumbido eléctrico:** cadena de DSP > Notch > Mains Hum 60 (o Mains Hum 50 en Europa).
+- **Domestica una grabación áspera y brillante:** Ecualizador > Treble Reducer, o un bloque Parametric EQ de DSP en Tame Harsh.
+- **Eliminar el zumbido eléctrico:** cadena de DSP > Notch > Hum 60 Hz (o Hum 50 Hz en Europa).
 - **Graves más ceñidos y limpios:** High Pass de DSP > Tighten, para recortar el extremo grave retumbante.
-- **Menos retumbe en una mezcla cargada de graves:** Low Shelf de DSP > Trim Bass, o Peaking > De-Boom.
+- **Menos retumbe en una mezcla cargada de graves:** Low Shelf de DSP > Trim Bass, o Parametric EQ > De-Boom.
 
 **Creativo y divertido**
 
 - **Sensación cálida y espaciosa:** Freeverb > Hall, mantenido bajo.
 - **Guitarras de ensueño y espaciosas:** Chorus > Wide, más Echo > Long.
-- **Lo-fi retro:** cadena de DSP > Bit Crusher (LoFi) hacia Soft Clip (Warm).
+- **Lo-fi retro:** cadena de DSP > Bit Crusher (Lo-Fi) hacia Soft Clip (Warm).
 - **Movimiento funky en pistas electrónicas:** Auto Wah > Funky, o Phaser > Fast.
 - **Clásico barrido de avión a reacción:** Flanger > Jet.
 
 ## Preguntas frecuentes
 
 {{% ls-details title="¿Qué motor de sonido usa Flacbox?" closed="true" %}}
-Eliges un Motor de reproducción en Ajustes > Reproductor de audio: Standard (el motor del sistema de Apple), Universal (el motor FFmpeg) o Sound FX (el motor BASS™ de Un4seen Developments, un4seen.com). El motor que elijas decide qué formatos de archivo se reproducen. Sound FX es el que reproduce formatos adicionales como FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus y música MOD o tracker, y es el único motor que ofrece los efectos en vivo, el ecualizador de 10 bandas y la cadena de DSP. Para usar los efectos, configura el Motor de reproducción en Sound FX.
+Eliges un Motor de reproducción en Ajustes > Reproductor de audio > General: Estándar (el motor del sistema de Apple), Universal (el motor FFmpeg) o Efectos de sonido (el motor BASS™ de Un4seen Developments, un4seen.com). El motor que elijas decide qué formatos de archivo se reproducen. El motor Efectos de sonido es el que reproduce formatos adicionales como FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus y música MOD o tracker, y es el único motor que ofrece los efectos en vivo y la cadena de DSP. El ecualizador de 10 bandas funciona con todos los motores. Para usar los efectos, configura el Motor de reproducción en Efectos de sonido.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puede Flacbox reproducir MOD, XM, IT y otra música tracker o de módulos?" closed="true" %}}
@@ -670,7 +670,7 @@ Sí. Flacbox reproduce archivos DSD (DSF y DFF) a través del motor BASS™ usan
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué efectos de sonido tiene Flacbox?" closed="true" %}}
-Un ecualizador de 10 bandas, Normalización de volumen, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate y Crossfeed, además de una cadena de DSP que construyes tú mismo con filtros, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay y stereo width. Cada uno es independiente y se puede combinar con los demás.
+Un ecualizador de 10 bandas, Normalización del volumen, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate y Crossfeed, además de una cadena de DSP que construyes tú mismo con filtros, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay y stereo width. Cada uno es independiente y se puede combinar con los demás.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es un preajuste?" closed="true" %}}
@@ -686,14 +686,14 @@ Ve a Ajustes > Reproductor de audio > Ecualizador de audio. Tiene 10 bandas de 3
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo refuerzo los graves en Flacbox?" closed="true" %}}
-Dos formas fáciles. En el Ecualizador de audio, elige Bass Booster (o sube las bandas de 32 Hz y 64 Hz unos pocos dB). O, en Procesamiento de señal, añade un bloque Low Shelf configurado en Bass Boost. En ambos casos, baja el Preamplificador o añade un bloque Gain de 1 a 2 dB para que los graves se mantengan limpios y no se distorsionen.
+Dos formas fáciles. En el Ecualizador de audio, elige Bass Booster (o sube las bandas de 32 Hz y 64 Hz unos pocos dB). O, en Procesamiento de señales, añade un bloque Low Shelf configurado en Bass Boost. En ambos casos, baja el Preamplificador o añade un bloque Gain de 1 a 2 dB para que los graves se mantengan limpios y no se distorsionen.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué preajuste de ecualizador es mejor para mi música?" closed="true" %}}
 Rock y Electronic añaden energía con graves y agudos fuertes. Acoustic, Jazz y Classical se mantienen cálidos y naturales. Pop y Vocal Booster empujan las voces al frente. Bass Booster y Hip-Hop añaden peso. Deep y Loudness suenan más plenos a bajo volumen. Empieza con el que coincida con tu género, luego ajusta con precisión.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Qué es la Normalización de volumen y en qué se diferencia de ReplayGain?" closed="true" %}}
+{{% ls-details title="¿Qué es la Normalización del volumen y en qué se diferencia de ReplayGain?" closed="true" %}}
 Hace que cada pista se reproduzca aproximadamente a la misma sonoridad. Mide la sonoridad real usando el estándar EBU R128 (en LUFS, como los servicios de streaming) y ajusta cada pista hacia tu objetivo, con un límite de refuerzo máximo. A diferencia de ReplayGain, no necesita etiquetas en tus archivos y funciona con cualquier fuente, en vivo, sin cambiar el audio. Preajustes: Light, Standard, Strong y Night.
 {{% /ls-details %}}
 
@@ -701,12 +701,12 @@ Hace que cada pista se reproduzca aproximadamente a la misma sonoridad. Mide la 
 Crossfeed mezcla un poco de los canales izquierdo y derecho para que los auriculares se sientan más como altavoces reales y menos como si el sonido estuviera atrapado en tu cabeza. Es solo para auriculares, así que apágalo para los altavoces. Flacbox usa el método bs2b (Bauer), con preajustes como Chu Moy y Jan Meier.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Cuál es la diferencia entre el Compressor y la Normalización de volumen?" closed="true" %}}
-La Normalización de volumen iguala la sonoridad entre distintas canciones. El Compressor empareja las partes fuertes y silenciosas dentro de una misma canción. Resuelven problemas diferentes y funcionan bien juntos, especialmente en un coche o en un lugar ruidoso.
+{{% ls-details title="¿Cuál es la diferencia entre el Compressor y la Normalización del volumen?" closed="true" %}}
+La Normalización del volumen iguala la sonoridad entre distintas canciones. El Compressor empareja las partes fuertes y silenciosas dentro de una misma canción. Resuelven problemas diferentes y funcionan bien juntos, especialmente en un coche o en un lugar ruidoso.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Qué es la cadena de Procesamiento de señal (DSP)?" closed="true" %}}
-Es un rack que construyes tú mismo en Ajustes > Reproductor de audio > Procesamiento de señal. Añade bloques como filtros, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay y stereo width, ponlos en cualquier orden, enciende o apaga cada uno, y dirige la cadena a todos los canales, el izquierdo o el derecho. Como el orden importa, puedes diseñar exactamente el sonido que quieres.
+{{% ls-details title="¿Qué es la cadena de Procesamiento de señales (DSP)?" closed="true" %}}
+Es un rack que construyes tú mismo en Ajustes > Reproductor de audio > Procesamiento de señales. Añade bloques como filtros, shelves, gain, soft clip, bit crusher, ring modulator, tremolo, delay y stereo width, ponlos en cualquier orden, enciende o apaga cada uno, y dirige la cadena a todos los canales, el izquierdo o el derecho. Como el orden importa, puedes diseñar exactamente el sonido que quieres.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cuál es la diferencia entre el Ecualizador, los efectos y la cadena de DSP?" closed="true" %}}
@@ -718,7 +718,7 @@ No. Todo se aplica en vivo mientras suena la música. Tus archivos nunca se camb
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo usar más de un efecto al mismo tiempo?" closed="true" %}}
-Sí. Cada efecto tiene su propio interruptor y no hay un interruptor maestro, así que cualquier combinación funciona. Por ejemplo, Normalización de volumen más Compressor para una escucha pareja, o Freeverb más Crossfeed en auriculares, con el ecualizador encima.
+Sí. Cada efecto tiene su propio interruptor y no hay un interruptor maestro, así que cualquier combinación funciona. Por ejemplo, Normalización del volumen más Compressor para una escucha pareja, o Freeverb más Crossfeed en auriculares, con el ecualizador encima.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué están atenuados los controles del efecto?" closed="true" %}}
@@ -738,11 +738,11 @@ Sí. Los efectos funcionan dentro del motor BASS™, así que se aplican a archi
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo cambiar la calidad de salida de audio?" closed="true" %}}
-Sí. En Ajustes > Reproductor de audio puedes configurar la frecuencia de muestreo de salida, el número de canales y el tamaño del búfer para que coincidan con tus auriculares, altavoces o DAC.
+Sí. En Ajustes > Reproductor de audio > General puedes configurar la frecuencia de muestreo de salida, el número de canales y el tamaño del búfer para que coincidan con tus auriculares, altavoces o DAC.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cuál es una buena configuración inicial para auriculares?" closed="true" %}}
-Activa la Normalización de volumen (Standard), añade un Compressor ligero (Soft), elige un preajuste de ecualizador que te guste y activa Crossfeed (Chu Moy o Jan Meier). Deja apagados la reverb, el echo y la distorsión a menos que quieras un sonido creativo.
+Activa la Normalización del volumen (Standard), añade un Compressor ligero (Soft), elige un preajuste de ecualizador que te guste y activa Crossfeed (Chu Moy o Jan Meier). Deja apagados la reverb, el echo y la distorsión a menos que quieras un sonido creativo.
 {{% /ls-details %}}
 
 ---

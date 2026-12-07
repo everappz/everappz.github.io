@@ -18,14 +18,14 @@ Ezen a képernyőn különböző forrásokat csatlakoztathat, amelyek audio fáj
   {{< ls-card title="" subtitle="Evertag Kapcsolatok képernyő" image="/docs/guide/evertag/img/connections.webp" >}}
 {{< /cards >}}
 
-## Gyorselérés
+## Gyors hozzáférés
 
-A Kapcsolatok képernyő tetején egy **Gyorselérés** lista található. Bármely felhőmappa, amelyet a kedvencekhez ad – még egy mélyen beágyazott is – itt jelenik meg, így szülőmappákon való navigálás nélkül ugorhat rá.
+A Fájlok lap tetején egy **Gyors hozzáférés** lista található. Bármely felhőmappa, amelyet a kedvencekhez ad – még egy mélyen beágyazott is – itt jelenik meg, így szülőmappákon való navigálás nélkül ugorhat rá.
 
 ## Csatlakozás felhőtárolóhoz
 
-- Nyissa meg a 'Kapcsolatok' lapot  
-- Válassza a 'Csatlakozás felhőtárolóhoz' lehetőséget a menüből  
+- Nyissa meg a 'Fájlok' lapot (iPaden és Macen használja az oldalsáv Kapcsolatok szakaszát)  
+- Válassza a 'Felhőtárhely csatlakoztatása' lehetőséget a menüből  
 - Válasszon egy felhőtároló szolgáltatást a listából  
 - Adja meg hitelesítő adatait, majd koppintson a 'Kész' gombra.
 
@@ -42,7 +42,7 @@ Csak hivatalos SDK-kat és biztonságos kapcsolatokat használunk a csatlakoztat
 
 Amikor megadja bejelentkezési nevét és jelszavát, az alkalmazás a felhőszolgáltató által biztosított hivatalos engedélyezési oldalt jeleníti meg, és a teljes engedélyezési folyamat az alkalmazáson kívül zajlik. A felhőszolgáltató sikeres engedélyezés után auth tokent küld az alkalmazásnak, és ez a token az API hívásokhoz kerül felhasználásra.
 
-Az auth token egy digitális kulcs, amely lehetővé teszi harmadik fél alkalmazások számára a felhőtárolóval való interakciót. Az auth token az eszközön egy Keychain nevű biztonságos rendszertárolóban tárolódik. Letöltheti fájljait a csatlakoztatott felhőszolgáltatásból az eszközre, és ezek a fájlok az alkalmazás "Documents" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.
+Az auth token egy digitális kulcs, amely lehetővé teszi harmadik fél alkalmazások számára a felhőtárolóval való interakciót. Az auth token az eszközön egy Keychain nevű biztonságos rendszertárolóban tárolódik. Letöltheti fájljait a csatlakoztatott felhőszolgáltatásból az eszközre, és ezek a fájlok az alkalmazás "Dokumentumok" könyvtárába kerülnek. Ezeket a fájlokat bármikor eltávolíthatja a beépített fájlkezelővel.
 
 Az alkalmazás nem oszt meg semmilyen információt a csatlakoztatott felhőfiókból. A felhőfiókhoz való hozzáférést bármikor visszavonhatja a fiókbeállítások oldalának megnyitásával a böngészőben.
 
@@ -58,7 +58,7 @@ Az alkalmazásban is leválaszthatja a csatlakoztatott felhőfiókokat, és az a
 - Koppintson a '...' gombra: A szolgáltatás neve mellett látni fog egy '...' gombot. Koppintson rá a további opciók eléréséhez.  
   - **Átnevezés**: Ha meg szeretné változtatni a felhőszolgáltatás nevét a listában, válassza az 'Átnevezés' lehetőséget.  
   - **Beállítások**: A felhőszolgáltatás konfigurációjának vagy hitelesítési adatainak módosításához válassza a 'Beállítások' lehetőséget. Néha előfordulhat, hogy újra kell engedélyezni a csatlakoztatott felhőszolgáltatást, ha az engedélyezési token lejárt.  
-  - **Kibővítés megszüntetése**: Ha teljesen meg szeretné szüntetni az alkalmazás és a felhőszolgáltatás közötti kapcsolatot, válassza a 'Kibővítés megszüntetése' lehetőséget. Vegye figyelembe, hogy ez az opció eltávolítja az adott felhőszolgáltatáshoz tartozó összes dalt az alkalmazás zenekönyvtárából, de azok megmaradnak a szerveren.
+  - **Leválasztás**: Ha teljesen meg szeretné szüntetni az alkalmazás és a felhőszolgáltatás közötti kapcsolatot, válassza a 'Leválasztás' lehetőséget. Vegye figyelembe, hogy ez az opció eltávolítja az adott felhőszolgáltatáshoz tartozó összes dalt az alkalmazás zenekönyvtárából, de azok megmaradnak a szerveren.
 
 ## Csatlakozás számítógéphez vagy NAS-hoz
 
@@ -66,13 +66,13 @@ Csatlakoztathatja számítógépét, személyes NAS-át vagy más hálózati esz
 
 ## Csatlakozás számítógéphez SMB-n keresztül
 
-- Koppintson a "Csatlakozás felhőtárolóhoz" → SMB elemre.  
+- Koppintson a "Felhőtárhely csatlakoztatása" → SMB elemre.  
 - Adja meg a számítógép IP-címét és a megosztott mappa nevét az URL mezőben az smb://computer-ip-address/shared-folder-name formátumban  
-- Válassza a protokoll verzióját: Auto, SMB1, SMB2  
+- Válassza a protokoll verzióját: Automatikus verzió, SMB1, SMB2  
 - Adja meg a bejelentkezési nevet és jelszót (ha szükséges)  
 - Koppintson a "Kész" gombra.
 
-Ha a kapcsolat sikeres, a csatlakoztatott tárolót a "Felhőtároló" szakaszban látja majd.  
+Ha a kapcsolat sikeres, a csatlakoztatott tárolót a "Felhőtárhely" szakaszban látja majd.  
 A Mac vagy PC SMB-vel való csatlakoztatásának teljes útmutatója elérhető [itt](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Csatlakozás NAS-hoz WebDAV-on keresztül
@@ -86,7 +86,7 @@ A NAS WebDAV protokollon keresztüli csatlakoztatásának teljes útmutatója el
 Ez a szakasz megjeleníti a helyi hálózaton belüli összes eszközt, amelyhez csatlakozhat az alkalmazáson keresztül.  
 Eszközhöz való csatlakozáshoz kövesse az alábbi lépéseket:
 
-- Nyissa meg az alkalmazást, és lépjen az "Elérhető eszközök" szakaszra.  
+- Nyissa meg az alkalmazást, lépjen a "Fájlok" lapra, és koppintson az "Elérhető eszközök" elemre a "Helyi hálózat" szakaszban.  
 - Koppintson a listában a csatlakozni kívánt eszközre.  
 - Szükség esetén adja meg bejelentkezési adatait a kapcsolat befejezéséhez.
 
@@ -98,8 +98,8 @@ A funkció hatékony használatához győződjön meg arról, hogy eszköze és 
 
 ## Wi-Fi Drive engedélyezése
 
-- Nyissa meg az alkalmazást, és lépjen a "Kapcsolatok" lapra.  
-- Válassza a "Csatlakozás Wi-Fi-n keresztül" lehetőséget a Wi-Fi Drive főképernyőjéhez.  
+- Nyissa meg az alkalmazást, és lépjen a "Fájlok" lapra.  
+- Válassza a "Csatlakozás Wi-Fi-n keresztül" lehetőséget a "Számítógép" szakaszban (vagy koppintson a bal felső sarokban lévő Wi-Fi gombra) a Wi-Fi Drive főképernyőjéhez.  
 - Koppintson a "Wi-Fi Drive indítása" gombra a Wi-Fi Drive engedélyezéséhez.
 
 ## A Wi-Fi Drive elérése számítógépen
@@ -126,11 +126,11 @@ Az iTunes File Sharing használatának részletes utasításai elérhetők [itt]
 
 ## USB flash meghajtó csatlakoztatása
 
-Ha SD kártyával vagy USB stickkel rendelkezik, csatlakoztathatja azt Lightning vagy USB-C kártyaolvasóval iPhone/iPad eszközön, vagy közvetlenül bedughatja Mac-be. Az alkalmazás jelenleg az Apple Certified kártyaolvasókat támogatja. Részletes utasításokkal rendelkezünk arról, hogyan csatlakoztasson USB flash meghajtót iPhone-hoz vagy iPadhez, és kezelje rajta lévő fájlokat, amelyek elérhetők [itt](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). A csatlakoztatott meghajtók a Kapcsolatok képernyő **Csatlakoztatott kiegészítők** szakaszában jelennek meg.
+Ha SD kártyával vagy USB stickkel rendelkezik, csatlakoztathatja azt Lightning vagy USB-C kártyaolvasóval iPhone/iPad eszközön, vagy közvetlenül bedughatja Mac-be. Az alkalmazás jelenleg az Apple Certified kártyaolvasókat támogatja. Részletes utasításokkal rendelkezünk arról, hogyan csatlakoztasson USB flash meghajtót iPhone-hoz vagy iPadhez, és kezelje rajta lévő fájlokat, amelyek elérhetők [itt](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). A meghajtó tartalmának megnyitásához használja a Fájlok lap **Fájlok ezen az iPhone-on/iPaden/Macen** szakaszában a "Fájlok megnyitása...", a "Mappák megnyitása..." vagy a "Mappa csatlakoztatása" lehetőséget.
 
 ## Fájlkezelő
 
-Miután csatlakoztatott egy felhőtároló szolgáltatást, koppintson az ikonjára az összes elérhető fájl és mappa megtekintéséhez. A beépített fájlkezelővel dolgozhat ezekkel a fájlokkal – letölthet, átnevezhet, mozgathat és még sok mást. Amikor letöltést indít, a fájl megjelenik az átviteli sorban. Az átviteli sor megtekintéséhez lépjen a "Helyi fájlok" lapra, és koppintson a bal felső sarokban lévő forgó nyilakra. Az összes letöltött fájl és mappa a "Helyi fájlok" szakaszban érhető el.
+Miután csatlakoztatott egy felhőtároló szolgáltatást, koppintson az ikonjára az összes elérhető fájl és mappa megtekintéséhez. A beépített fájlkezelővel dolgozhat ezekkel a fájlokkal – letölthet, átnevezhet, mozgathat és még sok mást. Amikor letöltést indít, a fájl megjelenik az átviteli sorban. Az átviteli sor megtekintéséhez lépjen a "Beállítások" → "Fájlkezelő" → "Fájlátviteli feladatok" menübe, vagy koppintson a navigációs sávon az átvitelek közben megjelenő "Fájlátvitelek" gombra. Az összes letöltött fájl és mappa a "Fájlok" lap "Fájlok ebben az alkalmazásban" szakaszában érhető el.
 
 ## Felső eszköztár
 
@@ -171,12 +171,12 @@ Ha az alkalmazásban több fájlt kell kezelni a felhőtárolójában, a kivála
 A fájl neve közelében egy "..." (három pont) szimbólumot láthat – ez a műveleti menü.  
 Koppintson rá az elérhető műveletek listájának megjelenítéséhez:
 
-- **Audio címkék szerkesztése**: Ezzel az opcióval hozzáférhet a beépített tag szerkesztőhöz, és módosíthatja a kiválasztott fájl audio tagjeit. A fájl ideiglenesen letöltődik egy ideiglenes könyvtárba, majd a módosítások megerősítése után feltöltődik a tárolóba.  
+- **Audiocímkék szerkesztése**: Ezzel az opcióval hozzáférhet a beépített tag szerkesztőhöz, és módosíthatja a kiválasztott fájl audio tagjeit. A fájl ideiglenesen letöltődik egy ideiglenes könyvtárba, majd a módosítások megerősítése után feltöltődik a tárolóba.  
 - **Hozzáadás a kedvencekhez**: Ez a művelet hozzáadja a fájlt a kedvenc fájlok listájához a gyors és kényelmes hozzáférés érdekében.  
 - **Letöltés**: Ezzel a művelettel letöltheti a fájlt vagy mappát az eszközre offline használathoz.  
 - **Átnevezés**: Ez az opció lehetővé teszi a fájl átnevezését közvetlenül a távoli tárhelyen.  
 - **Áthelyezés**: Ezzel a művelettel áthelyezheti a fájlt a felhőtárolón belül egy másik mappába.  
-- **Megnyitás más alkalmazásban**: Ezzel a művelettel exportálhatja a fájlt egy másik kompatibilis alkalmazásba. A fájl letöltődik az eszközre, majd megjelenik a Megosztás párbeszédpanel.  
+- **Megnyitás itt:** Ezzel a művelettel exportálhatja a fájlt egy másik kompatibilis alkalmazásba. A fájl letöltődik az eszközre, majd megjelenik a Megosztás párbeszédpanel.  
 - **Törlés**: Legyen óvatos ezzel a művelettel, mivel véglegesen eltávolítja a fájlt a felhőtárolóból. **Ez a törlés nem vonható vissza**.
 
 {{< cards cols="1">}}

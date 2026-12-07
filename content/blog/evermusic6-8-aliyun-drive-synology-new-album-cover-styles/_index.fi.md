@@ -21,7 +21,7 @@ authors:
 Uusi **koko näytön albumin kansikuvatyyli** tarjoaa puhtaan, häiriöttömän toistonäkymän. Vain olennaiset säätimet ovat näkyvissä, jolloin kansikuva pääsee keskiöön.
 
 > Ota käyttöön kohdasta:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Asetukset > Äänisoitin > Personointi > Äänisoittimen näytön tyyli`
 
 ## Aliyun Drive (阿里云盘) -tuki
 
@@ -43,14 +43,14 @@ Selaa kirjastoasi uusilla visuaalisilla tyyleillä albumin kansikuville:
 - CoverFlow
 
 > Säädä kohdasta:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Asetukset > Äänisoitin > Personointi > Albumikansien vieritystyyli`
 
 ## Kompaktit listasolut pienille näytöille
 
 Hallitse listasolujen asettelua **kompaktitilassa**, vähennetyllä välityksellä ja **pienemmillä kuvakkeilla**. Tämä auttaa maksimoimaan näkyvän sisällön pienemmillä laitteilla.
 
 > Mukauta kohdasta:  
-> `Settings > Personalization > List Cells Style`
+> `Asetukset > Personointi > Kohteiden ulkoasu luettelossa`
 
 ## Raahaa ja pudota -tiedostonhallinta
 
@@ -65,7 +65,7 @@ Albumin kansikuvat latautuvat nyt tehokkaammin:
 - Pilvitiedostoissa, joissa on upotetut kansikuvat
 
 > Ota upotettujen kansikuvien tuki pilvitiedostoille käyttöön kohdasta:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Asetukset > Kirjasto > Albumikannet > Lataa verkkotiedostojen albumikannet`
 
 ## iTunes-kirjaston kansikuvakorjaus
 
@@ -86,7 +86,7 @@ Kyllä. Jos sinulla on Aliyun Drive -tili, voit yhdistää sen Evermusiciin ilma
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko mukauttaa albumin kansikuvien vieritystyyliä?" closed="true" %}}
-Kyllä. Siirry kohtaan Settings > Audio Player > Personalization > Album Covers Scrolling Style ja valitse kuudesta vaihtoehdosta: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder tai CoverFlow.
+Kyllä. Siirry kohtaan Asetukset > Äänisoitin > Personointi > Albumikansien vieritystyyli ja valitse tyyli, kuten Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder tai Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko minimaalinen soittimen näyttö kaikilla laitteilla?" closed="true" %}}

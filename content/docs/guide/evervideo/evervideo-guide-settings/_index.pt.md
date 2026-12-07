@@ -1,29 +1,29 @@
 ---
-title: "Configurações"
+title: "Definições"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Explore cada configuração no Evervideo — Leitor de Multimédia (Imagem-em-imagem, descodificação H.264 / HEVC por hardware, equalizador de vídeo, escala, rotação, viewport VR), Áudio (equalizador, taxa de amostragem, canais, buffer IO, modo misto), Legendas (primárias / secundárias, tipo de letra, ficheiro externo, libass), Biblioteca de Multimédia, Gestor de Ficheiros, Wi-Fi Drive, Widgets, Personalização, Idioma, Código de Acesso, Backup e Restauro — para iPhone, iPad e Mac."
+description: "Explore cada definição no Evervideo — Leitor multimédia (equalizador de vídeo, escala, rotação, modo de exibição, fotogramas por segundo), Áudio (equalizador, taxa de amostragem, canais, buffer IO, modo misto), Legendas (faixa de legendas, ficheiro de legendas, tamanho do tipo de letra, libass), Biblioteca, Gestor de Ficheiros, Wi-Fi Drive, Widgets, Personalização, Idioma, Código de Acesso, Cópia de segurança e restauro — para iPhone, iPad e Mac."
 keywords: [
-  "configurações Evervideo", "configuração de leitor de vídeo", "atualização Premium Evervideo",
-  "configurações imagem-em-imagem", "configurações equalizador de vídeo",
+  "definições Evervideo", "definições de leitor de vídeo", "atualização Premium Evervideo",
+  "definições imagem-em-imagem", "definições equalizador de vídeo",
   "modo de escala de vídeo", "rotação de vídeo", "descodificador de hardware iPhone",
-  "configurações de legendas", "legendas secundárias iOS", "configurações libass",
+  "definições de legendas", "definições libass",
   "ficheiro de legendas externo", "tipo de letra de legendas",
-  "configurações equalizador de áudio", "taxa de amostragem de saída de áudio",
+  "definições equalizador de áudio", "taxa de amostragem de saída de áudio",
   "canais de saída de áudio", "duração buffer IO", "modo misto áudio",
   "vídeo WiFi Drive", "widgets Evervideo",
-  "backup Evervideo", "código de acesso Evervideo",
+  "cópia de segurança Evervideo", "código de acesso Evervideo",
   "idioma Evervideo", "personalização Evervideo"
 ]
-tags: ["guia", "evervideo", "configurações"]
+tags: ["guia", "evervideo", "definições"]
 readingTime: 16
 ---
 
 
-O ecrã de Configurações é o centro de controlo do Evervideo. A partir daqui pode atualizar para Premium, configurar os motores de vídeo e áudio (codecs de sistema ou FFmpeg), gerir a Imagem-em-imagem, configurar legendas (primárias, secundárias, libass, ficheiros externos, tipos de letra), organizar a biblioteca de multimédia, configurar o gestor de ficheiros, ativar widgets do ecrã principal, fazer cópia de segurança dos dados e aceder à ajuda e informação legal. As secções estão agrupadas sob cabeçalhos: Compras e Atualizações, Preferências da aplicação, Ajuda, Legal e Privacidade.
+O ecrã de Definições é o centro de controlo do Evervideo. A partir daqui pode atualizar para Premium, configurar os motores de vídeo e áudio (codecs de sistema ou FFmpeg), configurar legendas (faixa de legendas, ficheiro de legendas, tamanho do tipo de letra, libass), organizar a biblioteca de multimédia, configurar o gestor de ficheiros, ativar widgets do ecrã principal, fazer cópia de segurança dos dados e aceder à ajuda e informação legal. As secções estão agrupadas sob cabeçalhos: Compras e Atualizações, Preferências da aplicação, Ajuda, Feedback e mais, Legal e Privacidade.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Ecrã Principal de Configurações do Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
+  {{< ls-card title="" subtitle="Ecrã Principal de Definições do Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
 {{< /cards >}}
 
 ## Atualizar para Premium
@@ -42,21 +42,17 @@ O **Family Sharing** está ativado para todas as compras e planos, para que poss
 
 ## Partilhar Compras Entre iOS e Mac
 
-As compras vitalícias e subscrições são partilhadas entre iOS e Mac usando o **iCloud** para sincronizar estas informações. Se tiver Premium no dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que as informações de compra sejam enviadas para o iCloud, depois inicie a versão Mac — o Premium deve ativar automaticamente.
+As compras vitalícias e subscrições são partilhadas entre iOS e Mac utilizando o **iCloud** para sincronizar estas informações. Se tiver Premium no dispositivo iOS, certifique-se de que tem a versão mais recente instalada e que o iCloud está ativado. Inicie a aplicação no iOS e aguarde um minuto para que as informações de compra sejam enviadas para o iCloud, depois inicie a versão Mac — o Premium deve ativar automaticamente.
 
-Também pode tocar no botão **Restaurar Compras** nas configurações da aplicação. Certifique-se de que tem ligação à internet e que está com sessão iniciada na mesma conta iCloud e App Store em ambos os dispositivos.
+Também pode tocar no botão **Restaurar Compras** nas definições da aplicação. Certifique-se de que tem ligação à internet e que está com sessão iniciada na mesma conta iCloud e App Store em ambos os dispositivos.
 
 ## Restaurar Compras num Novo Dispositivo
 
 Para restaurar a compra num novo dispositivo, use o menu **Compras → Restaurar Compras**. Verá a lista das suas compras. Se não vir todas, confirme que o dispositivo está ligado ao mesmo Apple ID que foi usado para fazer as compras, e certifique-se de que o iCloud está ativado.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Menu de Compras nas Configurações do Evervideo" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
+  {{< ls-card title="" subtitle="Menu de Compras nas Definições do Evervideo" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
-
-## Experimentar Premium Gratuitamente
-
-Pode atualizar para a versão Premium gratuitamente, por tempo limitado, usando este menu. Basta ver um anúncio ou contar aos amigos sobre a aplicação.
 
 ## Atualização de Software
 
@@ -66,37 +62,33 @@ Toque em **Atualização de Software** para verificar se há uma versão mais re
 
 Este menu está disponível após o lançamento de uma nova versão. Mostra um resumo das alterações e novas funcionalidades na atualização mais recente.
 
-## Leitor
+## Leitor multimédia
 
 Tudo relacionado com a reprodução está aqui — áudio, vídeo, legendas, dispositivos, personalização, cache e o temporizador de suspensão.
 
 ### Geral
 
-Estas configurações cobrem os aspetos fundamentais do leitor.
+Estas definições cobrem os aspetos fundamentais do leitor.
 
-- **Modo de Repetição** — escolha como o leitor se comporta quando um vídeo termina:
-  - **Repetir Tudo** — repete todos os vídeos na fila.
-  - **Repetir Um** — repete apenas o vídeo atual.
-  - **Parar ao Terminar** — pausa quando o vídeo atual termina.
-  - **Sem Repetição** — reproduz a fila uma vez sem repetir.
-- **Modo de Ordem Aleatória** — aleatorizar a ordem dos vídeos na fila (**Ativado** ou **Desativado**).
+- **Repetir** — escolha como o leitor se comporta quando um vídeo termina:
+  - **Todos** — repete todos os vídeos na fila.
+  - **Um** — repete apenas o vídeo atual.
+  - **Parar** — a reprodução para quando a fila termina.
+  - **Desativado** — nenhum vídeo da fila é repetido.
+- **Aleatório** — aleatorizar a ordem dos vídeos na fila (**Ativado** ou **Desativado**).
 - **Guardar Posição de Reprodução** — guarda e restaura a posição de reprodução para vídeos na biblioteca.
-- **Guardar Estado do Leitor** — preserva o estado do leitor antes de fechar a aplicação, para poder retomar onde ficou.
+- **Guardar fila de reprodução** — guarda a fila de reprodução antes de fechar a aplicação; toque no botão de reprodução para restaurar a última fila guardada.
 
 ### Vídeo
 
 Configure como o Evervideo descodifica e renderiza vídeo.
 
-- **Descodificação Hardware H.264** — ativar / desativar a descodificação AVC acelerada por hardware. Use quando o desempenho da bateria e temperatura importam; desative para compatibilidade com perfis exóticos.
-- **Descodificação Hardware H.265 (HEVC)** — o mesmo para HEVC. Os iPhones, iPads e Macs modernos descodificam HEVC de forma eficiente.
-- **Formato de Pixel Preferido** — escolha o formato de pixel que o leitor apresenta ao renderizador (as predefinições são ajustadas para o dispositivo).
-- **FPS Preferido** — definir um FPS de reprodução alvo. Útil para corresponder a uma taxa de atualização específica do monitor.
-- **Modo de Escala de Vídeo** — Ajustar / Preencher / Esticar / Original. Determina como a imagem preenche a área de visualização.
-- **Modo de Visualização de Vídeo** (iOS / iPadOS) — como o vídeo é apresentado na vista do leitor.
-- **Rotação de Vídeo** — rodar manualmente a imagem 0° / 90° / 180° / 270° (útil para vídeos gravados com a orientação errada).
+- **Faixa de vídeo** — escolher o fluxo de vídeo quando um ficheiro tem mais do que um.
+- **Fotogramas por segundo preferidos** — definir um FPS de reprodução alvo. Útil para corresponder a uma taxa de atualização específica do monitor.
+- **Modo de dimensionamento do vídeo** — Ajustar ao ecrã / Preencher ecrã / Esticar para preencher. Determina como a imagem preenche a área de visualização.
+- **Modo de exibição de vídeo** (iOS / iPadOS) — **Modo padrão**, **Modo VR** para vídeos 360° (rodar o dispositivo altera o ângulo de visão) ou **Modo VR Box** para um headset de VR (ecrã dividido).
+- **Modo de rotação de vídeo** — rodar manualmente a imagem 0° / 90° / 180° / 270° ou espelhá-la (útil para vídeos gravados com a orientação errada).
 - **Equalizador de Vídeo** — ajustar brilho, contraste, saturação e matiz com pré-visualização em tempo real. Os presets personalizados podem ser **exportados e importados**.
-- **Viewport VR** (iOS / iPadOS) — para vídeos esféricos 360°. Arrastar para olhar à volta, apertar para aproximar.
-- **Imagem-em-imagem (PiP)** (iOS / iPadOS) — ativar suporte PiP; a aplicação mudará para uma janela de leitor flutuante quando enviar a aplicação para segundo plano ou tocar no botão PiP.
 
 ### Áudio
 
@@ -114,8 +106,8 @@ Configure a reprodução e saída de áudio.
 O Evervideo inclui suporte abrangente de legendas.
 
 - **Faixa de Legendas** — escolher entre as faixas de legendas incorporadas no ficheiro.
-- **Ficheiro de Legendas Externo** — carregar um ficheiro externo `.srt`, `.vtt`, `.ass` ou `.ssa` do dispositivo ou qualquer serviço em nuvem ligado.
-- **Tipo de Letra** — escolher um tipo de letra para a faixa de legendas primária.
+- **Ficheiro de legendas** — carregar um ficheiro externo `.srt`, `.vtt`, `.ass` ou `.ssa` do dispositivo ou qualquer serviço em nuvem ligado.
+- **Tamanho do tipo de letra das legendas** — escolher o tamanho do tipo de letra usado para apresentar as legendas.
 
 ### Dispositivos (Apenas iOS/iPadOS)
 
@@ -123,56 +115,54 @@ Escolha um dispositivo **AirPlay** ou **Google Chromecast** para saída de víde
 
 ### Personalização
 
-- **Estilo de Layout do Leitor** — Mínimo (predefinição para Evervideo), Inferior, Antigo, Clássico e mais.
-- **Ações do Ecrã Principal** — escolher quais botões aparecem no ecrã principal do leitor.
-- **Controlos do Ecrã de Bloqueio** — Avançar Tempo, Adicionar Marcador, Adicionar aos Favoritos.
-- **Intervalos de Avanço Rápido** — escolher o intervalo de tempo para os botões de avanço rápido (5 s, 10 s, 15 s, 30 s, etc.).
-- **Estilo de Deslocação de Capas de Álbum** — estilo de deslocação preferido para as capas.
-- **Elementos Adicionais** — Informação de Formato de Áudio, Cursor de Volume.
+- **Estilo do ecrã do leitor multimédia** — Estilo alinhado na parte inferior (predefinição para Evervideo), Estilo alinhado ao topo, Estilo centralizado e Estilo minimalista.
+- **Ações no ecrã principal** — escolher quais botões aparecem no ecrã principal do leitor.
+- **Controlos de reprodução no ecrã bloqueado** — Saltar para a frente / Saltar para trás, Adicionar Marcador, Adicionar aos Favoritos e mais.
+- **Saltar para a frente** / **Saltar para trás** — escolher o **Intervalo de tempo** para os botões de salto (5 s, 10 s, 15 s, 30 s, etc.).
 
 ### Carregamento de Ficheiros
 
-Configure como os dados de vídeo são transmitidos da rede.
+Configure como os dados de vídeo são transmitidos da rede. Esta secção encontra-se em **Geral**.
 
-- **Tipo de Rede** — apenas Wi-Fi, ou Wi-Fi + Celular.
+- **Tipo de Rede** — apenas Wi-Fi, ou Wi-Fi e Dados Móveis.
 - **Tempo de Pré-carregamento** — comprimento do buffer para reprodução mais suave em redes lentas.
 - **Usar URL Direto** — quando suportado, usar um URL direto para carregamento mais rápido.
 
 ### Cache de Reprodução
 
-Os vídeos na fila do leitor são automaticamente descarregados para garantir uma reprodução suave. Pode desativar esta opção ou configurar o tamanho da cache aqui.
+Os vídeos na fila do leitor são automaticamente transferidos para garantir uma reprodução suave. Pode desativar esta opção ou configurar o tamanho da cache aqui.
 
 ### Temporizador de Suspensão
 
-Ativar um temporizador para parar automaticamente a reprodução após um período especificado. Toque no ícone de configuração para o **modo preciso** com granularidade minuto-a-minuto.
+Ativar um temporizador para parar automaticamente a reprodução após um período especificado. Toque no ícone de definições para o **modo preciso** com granularidade minuto-a-minuto.
 
-## Biblioteca de Multimédia
+## Biblioteca
 
 Gira a sincronização automática, metadados, capas de álbum, listas de reprodução, recentes e favoritos.
 
-### Leitura de Metadados
+### Análise de metadados
 
-Quando adiciona vídeos à biblioteca, o leitor de metadados analisa-os em segundo plano e organiza-os por Álbum e Género. Pode ajustar a velocidade de análise, desativar o leitor ou desencadear uma nova análise completa com **Recarregar metadados**. **Normalizar Codificação de Metadados** corrige automaticamente codificações de caracteres quebradas (comuns com ficheiros de PCs Windows).
+Quando adiciona vídeos à biblioteca, o leitor de metadados analisa-os em segundo plano e organiza-os por Álbum e Género. Pode ajustar a velocidade de análise, desativar o leitor ou desencadear uma nova análise completa com **Recarregar metadados**. **Normalizar a codificação de metadados** corrige automaticamente codificações de caracteres quebradas (comuns com ficheiros de PCs Windows).
 
-### Sincronização Online
+### Análise do armazenamento na nuvem
 
-Adicionar automaticamente vídeos dos serviços em nuvem e servidores de multimédia ligados à biblioteca. Escolher quais pastas analisar, configurar com que frequência a aplicação deve sincronizar e iniciar / parar a sincronização manualmente. A sincronização online só funciona enquanto a aplicação está ativa — para grandes bibliotecas, use a versão de secretária e depois transfira a biblioteca sincronizada com **Backup e Restauro**.
+Adicionar automaticamente vídeos dos serviços em nuvem e servidores de multimédia ligados à biblioteca. Escolher quais pastas analisar, configurar com que frequência a aplicação deve sincronizar e iniciar / parar a sincronização manualmente. A sincronização online só funciona enquanto a aplicação está ativa — para grandes bibliotecas, use a versão de secretária e depois transfira a biblioteca sincronizada com **Cópia de segurança e restauro**.
 
 ### Sincronização Offline
 
-Quando marcar uma pasta em nuvem como disponível offline, ela aparece em **Ficheiros → Pastas offline** e é descarregada automaticamente. Os novos ficheiros adicionados online também são descarregados. Configure o intervalo de tempo e desencadeie sincronizações manuais a partir deste ecrã.
+Quando marcar uma pasta em nuvem como disponível offline, ela aparece em **Ficheiros → Pastas offline** e é transferida automaticamente. Os novos ficheiros adicionados online também são transferidos. Configure o intervalo de tempo e desencadeie sincronizações manuais a partir deste ecrã.
 
 ### Personalização
 
-- **Estilo do Ecrã da Biblioteca de Multimédia** — Menu Simples, Menu Agrupado, Menu com Separadores.
-- Alternar se mostrar capas de álbum grandes nos ecrãs de detalhe.
+- **Estilo do ecrã da biblioteca** — Menu Simples ou Menu com Separadores.
+- **Mostrar capas de álbuns** — alternar se mostrar capas de álbum grandes nos ecrãs de detalhe.
 
 ### Capas de Álbum
 
-- **Tipo de Rede** — Wi-Fi ou Wi-Fi + Celular.
-- **Carregar Capas de Álbum para Ficheiros Online** — obter arte incorporada de ficheiros em nuvem (usa dados extra).
+- **Tipo de Rede** — Wi-Fi ou Wi-Fi e Dados Móveis.
+- **Carregar capas de álbuns de ficheiros online** — obter arte incorporada de ficheiros em nuvem (usa dados extra).
 - **Pesquisar na Pasta** — usar imagens JPEG / PNG na mesma pasta quando um vídeo não tem capa incorporada.
-- **Qualidade da Capa** — ajustar a resolução em que as capas são armazenadas em cache.
+- **Qualidade** — ajustar a resolução em que as capas são armazenadas em cache.
 - **Mostrar na Pasta** / **Eliminar Tudo** — gerir a cache de arte.
 
 ### Listas de reprodução
@@ -185,13 +175,13 @@ Gerir a lista de vídeos reproduzidos recentemente — alterar o tamanho, elimin
 
 ### Favoritos
 
-- **Edição Simultânea** — espelhar favoritos entre a biblioteca de multimédia e a secção de ficheiros.
+- **Edição Simultânea** — espelhar favoritos entre a biblioteca e a secção de ficheiros.
 - **Eliminar Lista** — limpar a lista de favoritos.
-- **Exportar Lista de Músicas** — exportar favoritos como M3U / CSV / TXT.
+- **Exportar lista** — exportar favoritos como M3U / CSV / TXT.
 
-### Eliminar Biblioteca de Multimédia
+### Eliminar biblioteca
 
-Apagar a base de dados da biblioteca de multimédia. Os seus ficheiros de vídeo e áudio no armazenamento ficam intactos.
+Apagar a base de dados da biblioteca. Os seus ficheiros de vídeo e áudio no armazenamento ficam intactos.
 
 ## Código de Acesso
 
@@ -201,28 +191,28 @@ Proteja o Evervideo com um **código PIN numérico de 4 dígitos**. Quando ativa
 
 Controla como os ficheiros são transferidos, armazenados e pré-visualizados.
 
-- **Transferências de Ficheiros** — preferência de rede (apenas Wi-Fi ou Wi-Fi + Celular).
-- **Número Máximo de Tarefas Paralelas** — definir o número de threads de descarregamento paralelo.
-- **Tarefas de Transferência de Ficheiros** — ver os envios e descarregamentos atualmente ativos.
-- **Transferências em Segundo Plano** — permitir descarregamentos enquanto a aplicação está em segundo plano.
-- **Guardar Ficheiros Descarregados Em** — diretório de descarregamentos predefinido.
+- **Tipo de rede para transferências de ficheiros** — apenas Wi-Fi ou Wi-Fi e Dados Móveis.
+- **Limite de transferências de ficheiros em paralelo** — definir o número de threads de transferência paralelo.
+- **Tarefas de Transferência de Ficheiros** — ver os envios e transferências atualmente ativos.
+- **Transferências em Segundo Plano** — permitir transferências enquanto a aplicação está em segundo plano.
+- **Guardar Ficheiros Transferidos Em** — diretório de transferências predefinido.
 - **Pastas offline sincronizadas** — gerir pastas no modo offline.
-- **Intervalo de Tempo** — com que frequência as pastas offline são verificadas para alterações.
-- **Mostrar Nomes de Ficheiro Completos** — mostrar extensões no gestor de ficheiros.
-- **Editar Ficheiros Online** — desativar para mudar para modo somente leitura para serviços em nuvem ligados.
-- **Copiar Ficheiros ao Abrir** — como lidar com ficheiros importados de outras aplicações.
-- **Miniaturas para Ficheiros** — gerir miniaturas de ficheiros geradas.
-- **Eliminar Ficheiros Temporários** — limpar a pasta de cache da aplicação.
+- **Intervalo de sincronização de pastas offline** — com que frequência as pastas offline são verificadas para alterações.
+- **Mostrar todas as extensões de nome de ficheiro** — mostrar extensões no gestor de ficheiros.
+- **Editar Ficheiros Online** — desativar para mudar para modo só de leitura para serviços em nuvem ligados.
+- **Ao abrir ficheiros externos nesta aplicação** — escolha **Copiar sempre os ficheiros ao abrir** ou **Não copiar ficheiros ao abrir**.
+- **Armazenamento de miniaturas** — gerir miniaturas de ficheiros geradas.
+- **Ficheiros temporários** — toque em **Eliminar tudo** para limpar a pasta de cache da aplicação.
 
 ## Wi-Fi Drive
 
-Ativar o Wi-Fi Drive para transferir ficheiros de um computador para o dispositivo usando um browser de secretária, Finder ou Explorador de Ficheiros. Instruções detalhadas estão disponíveis [aqui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Ativar o Wi-Fi Drive para transferir ficheiros de um computador para o dispositivo utilizando um browser de secretária, Finder ou Explorador de Ficheiros. Instruções detalhadas estão disponíveis [aqui](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Widgets
 
 Ativar widgets para que a aplicação atualize os dados dos widgets durante a reprodução. As atualizações de widgets requerem energia adicional, por isso o botão está desativado por predefinição — ative-o apenas se realmente usar widgets no Ecrã Principal ou Ecrã de Bloqueio.
 
-Pode adicionar widgets do Evervideo premindo longamente o Ecrã Principal ou o Ecrã de Bloqueio, tocando em **+**, pesquisando **Evervideo** e escolhendo um tamanho de widget. Os widgets mostram o vídeo em reprodução e abrem diretamente o leitor de ecrã inteiro. Os widgets também funcionam no macOS no Centro de Notificações.
+Para adicionar widgets do Evervideo, mantenha premido o Ecrã Principal ou o Ecrã de Bloqueio, toque em **+**, pesquise **Evervideo** e escolha um tamanho de widget. Os widgets mostram o vídeo em reprodução e abrem diretamente o leitor de ecrã inteiro. Os widgets também funcionam no macOS no Centro de Notificações.
 
 ## Personalização
 
@@ -230,21 +220,18 @@ Personalize a interface de utilizador de acordo com as suas preferências.
 
 - **Ícone da Aplicação** — ícone alternativo do Ecrã Principal (Premium).
 - **Esquema de Cores** — Escuro, Claro ou Predefinido (segue a aparência do sistema).
-- **Estilo de Fundo** — Capa de Álbum Desfocada ou cor sólida.
-- **Aparência dos Itens na Lista** — ajuste automático da altura das linhas; mostrar miniaturas menores.
-- **Limite de Carregamento de Conteúdo** — ativar / desativar paginação.
-- **Estilo do Ecrã de Ficheiros** — Menu Simples ou Menu Agrupado.
-- **Estilo do Ecrã da Biblioteca de Multimédia** — Menu Simples / Agrupado / com Separadores.
-- **Estilo do Ecrã do Leitor** — Mínimo / Inferior / Antigo / Clássico.
+- **Itens por página** — ativar / desativar paginação.
+- **Estilo do ecrã da biblioteca** — movido para **Biblioteca → Personalização** (Menu Simples / com Separadores).
+- **Estilo do ecrã do leitor multimédia** — movido para **Leitor multimédia → Personalização** (Estilo alinhado na parte inferior / Estilo alinhado ao topo / Estilo centralizado / Estilo minimalista).
 - **Estilo do Menu de Contexto** — menu de sistema ou estilo de folha inferior.
 
 ## Janela
 
-Disponível no Mac e Catalyst. Configure preferências relacionadas com a janela, como tamanho predefinido e comportamento ao iniciar.
+Configure preferências relacionadas com a janela: abra uma **Nova janela** em dispositivos que suportam várias janelas e (no iPhone e iPad) defina o comportamento do **Bloqueio automático**.
 
-## Ecrã
+## Impedir o bloqueio do ecrã
 
-Escolha se o ecrã deve permanecer ativo enquanto utiliza a aplicação.
+Em **Janela → Bloqueio automático** (iPhone e iPad), ative **Impedir o bloqueio do ecrã** para manter o ecrã ativo enquanto utiliza a aplicação.
 
 ## Acessibilidade
 
@@ -254,15 +241,15 @@ Ative o **Modo de Texto** para ocultar imagens na interface de utilizador. O Mod
 
 Altere o idioma da aplicação e substitua o predefinido do sistema. A alteração aplica-se após fechar completamente e reabrir o Evervideo. São suportados mais de 120 idiomas.
 
-## Backup e Restauro
+## Cópia de segurança e restauro
 
 Faça cópia de segurança de todos os dados da aplicação ou migre-os para outro dispositivo. Escolha o que incluir:
 
 - **Base de Dados** — as entradas da biblioteca de multimédia, listas de reprodução, classificações, favoritos, histórico de visualização. Os ficheiros offline não são incluídos para manter o tamanho do ficheiro gerível.
-- **Capas de Álbum** — a sua arte em cache.
-- **Configurações** — as suas configurações da aplicação.
+- **Capas de álbuns** — a sua arte em cache.
+- **Definições** — as suas definições da aplicação.
 
-Toque em **Backup dos Dados da Aplicação** para iniciar a cópia de segurança. Para restaurar num novo dispositivo, mova o ficheiro de cópia de segurança via iCloud Drive, AirDrop ou qualquer serviço em nuvem ligado e abra-o no novo dispositivo.
+Toque em **Fazer cópia de segurança dos dados da aplicação** para iniciar a cópia de segurança. Para restaurar num novo dispositivo, mova o ficheiro de cópia de segurança via iCloud Drive, AirDrop ou qualquer serviço em nuvem ligado e abra-o no novo dispositivo.
 
 ## Ajuda
 
@@ -278,9 +265,9 @@ Envie o seu feedback para a nossa equipa de suporte diretamente da aplicação, 
 
 ## Partilhar Esta Aplicação
 
-Partilhe o Evervideo com os seus amigos para espalhar a palavra.
+Partilhe o Evervideo com os seus amigos para divulgar a aplicação.
 
-## Descobrir Mais Aplicações
+## Obter mais aplicações
 
 Explore outras aplicações da Everappz.
 
@@ -291,10 +278,6 @@ Leia os termos e condições antes de usar a aplicação.
 ## Política de Privacidade
 
 Leia a política de privacidade para compreender as nossas práticas de tratamento de dados.
-
-## Análise e Recolha de Dados
-
-Verifique quais os serviços ativados para análise e recolha de dados e desative os que não pretende.
 
 ## Avisos Legais
 

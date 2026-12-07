@@ -35,7 +35,7 @@ Evermusic funcționează acum cu Apple CarPlay. Accesați playlisturile și albu
 Evermusic 3.6 include suport VoiceOver complet pentru utilizatorii cu deficiențe de vedere:
 
 - Toate elementele interfeței au etichete descriptive și indicii de accesibilitate
-- Modul **Simple User Interface** din **Settings > Accessibility** elimină dezordinea vizuală
+- **Mod text** din **Setări > Accesibilitate** elimină dezordinea vizuală
 - Navigare lină în întreaga aplicație
 
 Aceasta face din Evermusic unul dintre puținele playere muzicale terțe cu suport VoiceOver amănunțit pe iOS.
@@ -44,7 +44,7 @@ Aceasta face din Evermusic unul dintre puținele playere muzicale terțe cu supo
 
 Redați audio Evermusic simultan cu alte aplicații.
 
-- Activați în **Settings > Audio Player > General > Audio Output Mode**
+- Activați în **Setări > Player audio > General > Mod de ieșire audio**
 - Util pentru mixarea muzicii cu sunetul jocurilor, navigația sau aplicațiile DJ
 
 ## Reluarea automată a redării
@@ -54,7 +54,7 @@ Evermusic salvează automat poziția de ascultare. Când redeschideți aplicați
 - **Coada**, **piesa curentă** și **poziția de redare** sunt restaurate
 - Ideal pentru cărți audio și podcasturi
 
-Activați la: **Settings > Audio Player > General > Save Audio Player State**
+Activați la: **Setări > Player audio > General > Salvare coadă de redare** pentru a restaura coada și piesa curentă și **Salvați poziția de redare** pentru a reține poziția de redare din fiecare fișier
 
 ## Editarea copertelor și tagurilor
 
@@ -91,5 +91,5 @@ Da. Evermusic include un editor de taguri integrat care funcționează cu fișie
 {{% /ls-details %}}
 
 {{% ls-details title="Își amintește Evermusic unde am oprit ascultarea?" closed="true" %}}
-Da. Când „Save Audio Player State" este activat, Evermusic restaurează coada, piesa curentă și poziția exactă de redare când redeschideți aplicația.
+Da. Când „Salvare coadă de redare" este activat, Evermusic restaurează coada și piesa curentă când redeschideți aplicația. Activați și „Salvați poziția de redare" pentru a relua fiecare fișier exact de la poziția la care v-ați oprit.
 {{% /ls-details %}}

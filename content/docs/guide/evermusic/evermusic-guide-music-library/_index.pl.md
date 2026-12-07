@@ -50,7 +50,7 @@ Przywróć kolejkę odtwarzacza audio z ostatniej zapisanej pozycji, jeśli ta f
 
 Wszystkie utwory w bibliotece są przemyślanie pogrupowane według typów źródeł i tagów muzycznych.
 
-### Muzyka online
+### Pliki online
 
 Ta sekcja prezentuje muzykę z Twoich usług pamięci w chmurze.
 
@@ -60,7 +60,7 @@ Tutaj znajdziesz muzykę dostępną do odtwarzania offline, pochodzącą z lokal
 
 ### Pliki na tym iPhone/iPad/Mac
 
-Ta kategoria obejmuje muzykę zaimportowaną do aplikacji z urządzenia, dodaną za pomocą okna dialogowego systemu „Otwórz pliki…".
+Ta kategoria obejmuje muzykę zaimportowaną do aplikacji z urządzenia, dodaną za pomocą okna dialogowego systemu „Otwórz pliki...".
 
 ### Muzyka iTunes
 
@@ -68,11 +68,11 @@ Ta sekcja pokazuje muzykę zaimportowaną do biblioteki iPod urządzenia. Pamię
 
 ## Kategorie
 
-Gdy dodajesz utwory do biblioteki muzyki, aplikacja automatycznie odczytuje ich tagi audio i organizuje je w kategorie takie jak Utwory, Nieodtworzone Utwory, Albumy, Artyści Albumowi, Artyści, Gatunki i Kompozytorzy.
+Gdy dodajesz utwory do biblioteki muzyki, aplikacja automatycznie odczytuje ich tagi audio i organizuje je w kategorie takie jak Utwory, Nieodtworzone Utwory, Albumy, Artyści albumów, Artyści, Gatunki i Kompozytorzy.
 
 ## Górny pasek narzędzi
 
-Umieszczony tuż poniżej paska nawigacyjnego górny pasek narzędzi oferuje kilka wygodnych akcji: „Szukaj", „Odtwórz wszystko", „Odtwórz losowo" i „Kontynuuj odtwarzanie". Możesz pokazać lub ukryć ten pasek narzędzi prostym gestem przesunięcia w dół.
+Umieszczony tuż poniżej paska nawigacyjnego górny pasek narzędzi oferuje kilka wygodnych akcji: „Szukaj", „Odtwórz wszystko", „Odtwarzaj wszystko losowo" i „Kontynuuj odtwarzanie". Możesz pokazać lub ukryć ten pasek narzędzi prostym gestem przesunięcia w dół.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Widok albumów — pogrupowane według tagów muzycznych" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-albums.webp" >}}
@@ -96,29 +96,29 @@ Każdy utwór w bibliotece muzyki ma menu z większą liczbą akcji, dostępne p
 
 ### Dla pojedynczych utworów
 
-- **Odtwórz następnie**: dodaje utwór na górę kolejki odtwarzacza.
+- **Odtwórz jako następny**: dodaje utwór na górę kolejki odtwarzacza.
 - **Odtwórz później**: dodaje utwór na dół kolejki odtwarzacza.
-- **Dodaj do listy odtwarzania**: dodaje utwór do listy odtwarzania.
+- **Dodaj do playlisty**: dodaje utwór do listy odtwarzania.
 - **Dodaj do ulubionych**: oznacza utwór jako ulubiony dla szybkiego dostępu.
-- **Pobierz**: zapisuje utwór w plikach lokalnych. Pojawia się w zakładce „Pliki lokalne" i sekcji „Muzyka offline".
+- **Pobierz**: zapisuje utwór w plikach lokalnych. Pojawia się w zakładce „Pliki lokalne" i sekcji „Pliki lokalne".
 - **Edytuj tagi audio**: otwiera wbudowany edytor tagów audio, aby naprawić brakujące metadane; pamiętaj, że to zmieni utwór w Twoim magazynie.
 - **Pokaż w folderze**: pokazuje folder, w którym przechowywany jest plik audio.
 - **Pokaż w Finder**: dla plików zaimportowanych z Mac, ta akcja pokazuje folder, w którym plik audio jest zlokalizowany na Mac.
 - **Otwórz w**: eksportuje plik audio do innej aplikacji.
-- **Usuń z usługi w chmurze**: usuwa plik zarówno z biblioteki muzyki, jak i z pamięci w chmurze, a ta akcja jest nieodwracalna.
-- **Usuń z biblioteki muzyki**: usuwa utwór z biblioteki muzyki, ale plik pozostaje w magazynie. Jeśli automatyczna synchronizacja jest włączona i plik istnieje na zdalnym magazynie, pojawi się ponownie w bibliotece po operacji synchronizacji.
+- **Usuń z pamięci w chmurze**: usuwa plik zarówno z biblioteki muzyki, jak i z pamięci w chmurze, a ta akcja jest nieodwracalna.
+- **Usuń z biblioteki**: usuwa utwór z biblioteki muzyki, ale plik pozostaje w magazynie. Jeśli automatyczna synchronizacja jest włączona i plik istnieje na zdalnym magazynie, pojawi się ponownie w bibliotece po operacji synchronizacji.
 
 ### Dla kolekcji utworów
 
 Dla kolekcji utworów, takich jak Albumy, Artyści, Gatunki lub Kompozytorzy, menu opcji zawiera następujące akcje.
 
 - **Odtwórz wszystko**: zastępuje kolejkę odtwarzacza utworami z wybranej kolekcji.
-- **Odtwórz następnie**: dodaje utwory z tej kolekcji na górę kolejki odtwarzacza.
+- **Odtwórz jako następny**: dodaje utwory z tej kolekcji na górę kolejki odtwarzacza.
 - **Odtwórz później**: dołącza utwory z tej kolekcji na dół kolejki odtwarzacza.
-- **Dodaj do listy odtwarzania**: dodaje utwory z tej kolekcji do listy odtwarzania z opcją tworzenia nowej.
-- **Włącz tryb offline**: pobiera utwory z tej kolekcji do plików lokalnych. Pobrane utwory pojawią się w zakładce „Pliki lokalne" i sekcji „Muzyka offline" w Bibliotece Muzyki. Jeśli nowe elementy zostaną dodane do kolekcji na serwerze, zostaną automatycznie pobrane do „Pliki lokalne".
+- **Dodaj do playlisty**: dodaje utwory z tej kolekcji do listy odtwarzania z opcją tworzenia nowej.
+- **Włącz tryb offline**: pobiera utwory z tej kolekcji do plików lokalnych. Pobrane utwory pojawią się w zakładce „Pliki lokalne" i sekcji „Pliki lokalne" w sekcji „Biblioteka". Jeśli nowe elementy zostaną dodane do kolekcji na serwerze, zostaną automatycznie pobrane do „Pliki lokalne".
 - **Edytuj obraz**: umożliwia zmianę okładki albumu dla kolekcji utworów.
-- **Usuń z biblioteki muzyki**: usuwa kolekcję utworów z biblioteki muzyki. Jednak ta akcja nie usuwa rzeczywistych plików z magazynu. Jeśli automatyczna synchronizacja jest włączona i pliki istnieją na zdalnym magazynie, pojawią się ponownie w bibliotece po operacji synchronizacji.
+- **Usuń z biblioteki**: usuwa kolekcję utworów z biblioteki muzyki. Jednak ta akcja nie usuwa rzeczywistych plików z magazynu. Jeśli automatyczna synchronizacja jest włączona i pliki istnieją na zdalnym magazynie, pojawią się ponownie w bibliotece po operacji synchronizacji.
 
 ## Tryb wyboru
 
@@ -130,12 +130,12 @@ Możesz aktywować tryb wyboru za pomocą przycisku Więcej Akcji w prawym górn
 
 ## Grupowanie tagów
 
-Te kategorie pomagają organizować utwory według tagów muzycznych: Utwory, Albumy, Artyści Albumowi, Artyści, Gatunki, Kompozytorzy. Gdy dodajesz utwory do biblioteki muzyki, aplikacja odczytuje metadane i grupuje je według tych kategorii. Jeśli nie widzisz wszystkich albumów, upewnij się, że aplikacja przeskanowała wszystkie utwory. Możesz sprawdzić postęp skanowania w Ustawienia -> Biblioteka Muzyki -> Czytanie Metadanych -> Liczba Przetworzonych Plików w Bibliotece Muzyki. Dla plików lokalnych możesz też ponownie przeskanować foldery offline w Ustawienia -> Biblioteka Muzyki -> Synchronizacja Folderów Offline -> Uruchom Skanowanie Folderów Lokalnych. Po zakończeniu wszystkich operacji przez czytnik metadanych możesz zobaczyć następujące kategorie w swojej bibliotece muzyki.
+Te kategorie pomagają organizować utwory według tagów muzycznych: Utwory, Albumy, Artyści albumów, Artyści, Gatunki, Kompozytorzy. Gdy dodajesz utwory do biblioteki muzyki, aplikacja odczytuje metadane i grupuje je według tych kategorii. Jeśli nie widzisz wszystkich albumów, upewnij się, że aplikacja przeskanowała wszystkie utwory. Możesz sprawdzić postęp skanowania w Ustawienia -> Biblioteka -> Skanowanie metadanych -> Pliki przetworzone w bibliotece. Dla plików lokalnych możesz też ponownie przeskanować foldery offline w Ustawienia -> Biblioteka -> Skanowanie pamięci lokalnej -> Skanowanie folderów lokalnych -> Rozpocznij skanowanie. Po zakończeniu wszystkich operacji przez czytnik metadanych możesz zobaczyć następujące kategorie w swojej bibliotece muzyki.
 
 - **Utwory**: Wszystkie utwory są pogrupowane według tagu TRACK_TITLE. Możesz sprawdzić kolejność sortowania za pomocą menu Więcej Akcji w prawym górnym rogu.
 - **Nieodtworzone utwory**: Wszystkie utwory pogrupowane według tagu TRACK_TITLE i nieodtworzone.
 - **Albumy**: Utwory są pogrupowane według tagu ALBUM_NAME, a tagi artysty, artysty albumowego i kompozytora są pomijane. Jeśli masz kilka albumów o tej samej nazwie, ale różnych artystach, rozważ użycie sortowania Ekskluzywne Albumy opisanego poniżej.
-- **Artyści Albumowi**: Utwory są pogrupowane tylko według ALBUM_ARTIST_TAG.
+- **Artyści albumów**: Utwory są pogrupowane tylko według ALBUM_ARTIST_TAG.
 - **Artyści**: Utwory są pogrupowane tylko według ARTIST_TAG.
 - **Gatunki**: Utwory są pogrupowane według tagu GENRE.
 - **Kompozytorzy**: Utwory są pogrupowane według tagu COMPOSER.
@@ -169,7 +169,7 @@ Dotknij elementu menu „Ustawienia", aby skonfigurować preferencje biblioteki 
   {{< ls-card title="" subtitle="Ustawienia biblioteki muzyki" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-settings.webp" >}}
 {{< /cards >}}
 
-#### Czytanie metadanych
+#### Skanowanie metadanych
 
 Gdy dodajesz utwory do biblioteki, czytnik metadanych zaczyna działać. Ten proces w tle odczytuje wszystkie metadane z Twoich utworów i organizuje je według Artysty, Albumu, Gatunku i Kompozytora. Masz elastyczność dostosowania szybkości czytania metadanych, aby ładować dane szybciej, ale pamiętaj, że może to zużyć więcej energii. Możesz również wyłączyć czytnik metadanych i wyświetlać nazwy plików zamiast informacji z tagów.
 
@@ -177,50 +177,48 @@ Ważne jest to, że czytnik metadanych aktualizuje tylko metadane w bibliotece m
 
 #### Dostępne tryby czytnika metadanych
 
-- **Dezaktywowany**: Czytnik metadanych zostanie dezaktywowany, a zamiast danych z tagów audio będą wyświetlane nazwy plików.
+- **Dezaktywowane**: Czytnik metadanych zostanie dezaktywowany, a zamiast danych z tagów audio będą wyświetlane nazwy plików.
 - **Bieżący utwór**: Aplikacja będzie czytać metadane tylko dla aktualnie odtwarzanego utworu. Użyj tej opcji, jeśli masz wolne połączenie sieciowe, aby zapobiec wysyłaniu wielu żądań do serwera chmury przez czytnik metadanych, co może powodować przerwy w odtwarzaniu.
 - **Kolejka odtwarzania**: Aplikacja będzie czytać metadane dla wszystkich utworów w kolejce odtwarzacza audio.
 - **Biblioteka**: Aplikacja będzie czytać metadane dla wszystkich utworów w bibliotece muzyki.
 
-Gdy przełącznik Czytanie metadanych w tle jest włączony, czytnik metadanych działa w trybie tła. Pamiętaj jednak, że jeśli aplikacja zużywa dużo energii podczas odtwarzania audio, system operacyjny iOS może ją zawiesić.
+Gdy przełącznik Skanowanie w tle jest włączony, czytnik metadanych działa w trybie tła. Pamiętaj jednak, że jeśli aplikacja zużywa dużo energii podczas odtwarzania audio, system operacyjny iOS może ją zawiesić.
 
 Jeśli masz dużą kolekcję muzyki, zaleca się używanie wersji desktopowej aplikacji do synchronizacji metadanych. Możesz następnie użyć funkcji kopii zapasowej i przywracania danych, aby przenieść zsynchronizowaną bibliotekę muzyki z desktopu, która jest dostępna w ustawieniach aplikacji.
 
 Gdy opcja Normalizuj kodowanie metadanych jest włączona, aplikacja automatycznie normalizuje kodowanie metadanych dla wszystkich utworów w bibliotece muzyki. Naprawia to problemy, gdy kodowanie tagów audio jest uszkodzone (np. po edycji plików na komputerze z systemem Windows) i zapobiega wyświetlaniu nieprawidłowych informacji podczas odtwarzania utworu lub dodawania go do biblioteki.
 
-Akcja Przeładować metadane oznaczy wszystkie pliki w bibliotece muzyki jako mające brakujące metadane, uruchamiając czytnik metadanych w celu odświeżenia metadanych każdego pliku.
+Akcja Wczytaj ponownie metadane oznaczy wszystkie pliki w bibliotece muzyki jako mające brakujące metadane, uruchamiając czytnik metadanych w celu odświeżenia metadanych każdego pliku.
 
-Dotknij akcji Uruchom Czytanie Metadanych, aby uruchomić czytnik metadanych. Postęp operacji będzie wyświetlany poniżej.
+Dotknij akcji Rozpocznij skanowanie metadanych, aby uruchomić czytnik metadanych. Postęp operacji będzie wyświetlany poniżej.
 
-#### Synchronizacja online
+#### Skanowanie pamięci w chmurze
 
 Automatyczna synchronizacja muzyki online umożliwia automatyczne dodawanie utworów z połączonych usług w chmurze do biblioteki muzyki. Aby aktywować tę funkcję, przejdź do ustawień biblioteki muzyki i wybierz foldery synchronizacji.
 
 Po włączeniu tej opcji aplikacja skanuje wszystkie wybrane foldery, identyfikuje obsługiwane pliki audio i płynnie integruje je z biblioteką. Możesz uruchamiać lub zatrzymywać synchronizację, dotykając odpowiedniej akcji menu.
 
-Synchronizacja muzyki online działa wyłącznie, gdy aplikacja jest na pierwszym planie, co oznacza, że synchronizacja może zająć trochę czasu. Aby przyspieszyć proces, zostaw aplikację otwartą, podłącz ją do źródła zasilania i włącz opcję Ekran -> Zawsze aktywny w ustawieniach aplikacji.
+Synchronizacja muzyki online działa wyłącznie, gdy aplikacja jest na pierwszym planie, co oznacza, że synchronizacja może zająć trochę czasu. Aby przyspieszyć proces, zostaw aplikację otwartą, podłącz ją do źródła zasilania i włącz opcję Okno -> Zapobiegaj blokadzie ekranu w ustawieniach aplikacji.
 
 Alternatywnie możesz przeprowadzić synchronizację muzyki online w wersji desktopowej aplikacji i przenieść bibliotekę muzyki do wersji iOS za pomocą funkcji kopii zapasowej i przywracania danych.
 
 Możesz również ustawić, jak często chcesz synchronizować bibliotekę muzyki online. Jeśli ustawisz ją na „Natychmiast", synchronizacja online będzie uruchamiana za każdym razem, gdy otworzysz aplikację.
 
-#### Synchronizacja offline
+#### Skanowanie pamięci lokalnej
 
-Tutaj możesz skonfigurować synchronizację muzyki offline.
+Tutaj możesz przeskanować pamięć lokalną, w tym pliki w tej aplikacji i pliki na tym urządzeniu, aby dodać pliki multimedialne do biblioteki.
 
-##### Zsynchronizowane foldery offline
+##### Skanowanie folderów lokalnych
 
-Gdy udostępnisz folder w chmurze do użytku offline (za pomocą menu Więcej Akcji), pojawi się on w Pliki lokalne → Foldery offline. Aplikacja pobierze jego zawartość na urządzenie. Jeśli wprowadzisz zmiany w folderze w chmurze — takie jak dodawanie, usuwanie lub aktualizowanie plików — aplikacja wykryje te zmiany i automatycznie zaktualizuje lokalną kopię.
+Ta opcja skanuje wszystkie lokalne foldery znajdujące się w katalogu Dokumenty aplikacji w poszukiwaniu obsługiwanych plików audio. Wszystkie te pliki lokalne są płynnie dodawane do biblioteki muzyki. Użyj opcji Interwał skanowania folderów lokalnych, aby ustawić, jak często uruchamiane jest skanowanie; opcja Przy każdym otwarciu aplikacji skanuje przy każdym uruchomieniu. Plików lokalnych znajdujących się na urządzeniu poza tą aplikacją nie można przeskanować, dopóki nie połączysz ich folderu (patrz niżej), ponieważ aplikacja nie ma do nich dostępu z powodu ograniczeń bezpieczeństwa iOS/macOS.
 
-Na tym ekranie możesz ręcznie uruchomić synchronizację folderu offline, pokazać folder offline w jego folderze nadrzędnym i wyłączyć tryb offline dla tego folderu. Wyłączenie trybu offline usunie wszystkie lokalne kopie plików z urządzenia.
+##### Skanowanie folderów zewnętrznych
 
-##### Interwał czasowy
+Ta opcja skanuje foldery na urządzeniu, które połączono z aplikacją. Wybierz, które połączone foldery mają być skanowane, w sekcji Foldery zewnętrzne, a jak często — w opcji Interwał skanowania folderów zewnętrznych.
 
-Możesz ustawić interwał czasowy, jak często aplikacja powinna sprawdzać foldery offline pod kątem modyfikacji.
+##### Foldery offline
 
-##### Uruchom skanowanie folderów lokalnych
-
-Ta opcja skanuje wszystkie lokalne foldery znajdujące się w katalogu Dokumenty aplikacji w poszukiwaniu obsługiwanych plików audio. Wszystkie te pliki lokalne są płynnie dodawane do biblioteki muzyki. Pliki lokalne znajdujące się na urządzeniu poza tą aplikacją muszą być dodane do biblioteki muzyki ręcznie, ponieważ aplikacja nie ma dostępu do plików poza katalogiem Dokumenty aplikacji z powodu ograniczeń bezpieczeństwa iOS/macOS.
+Gdy udostępnisz folder w chmurze do użytku offline (za pomocą menu Więcej Akcji), pojawi się on w sekcji Pliki lokalne → Foldery offline, a aplikacja będzie aktualizować jego lokalną kopię. Folderami offline zarządzasz w Ustawienia → Menedżer plików → Zsynchronizowane foldery offline, a częstotliwość sprawdzania ustawiasz w Ustawienia → Menedżer plików → Interwał synchronizacji folderów offline.
 
 ##### Ważne
 
@@ -228,13 +226,13 @@ Zaleca się okresowe inicjowanie synchronizacji muzyki offline, aby biblioteka m
 
 #### Personalizacja
 
-W tej sekcji możesz skonfigurować styl ekranu biblioteki muzyki zgodnie z własnymi preferencjami. Dostępne są trzy opcje: Zwykłe menu, Pogrupowane menu, Menu z zakładkami.
+W tej sekcji możesz skonfigurować styl ekranu biblioteki muzyki zgodnie z własnymi preferencjami. Dostępne są dwie opcje: Proste menu, Menu zakładkowe.
 
 #### Okładki albumów
 
 Tutaj możesz wybrać jakość okładek albumów przechowywanych na urządzeniu i zarządzać buforowanymi okładkami albumów. Domyślnie aplikacja sprawdza wbudowane okładki albumów w Twoich utworach i wyświetla je, jeśli są dostępne. Jeśli nie ma wbudowanych okładek i opcja „Szukaj w folderze" jest włączona, aplikacja sprawdzi folder nadrzędny w poszukiwaniu obrazów JPEG lub PNG i użyje ich jako okładek dla wszystkich utworów w tym folderze.
 
-#### Listy odtwarzania
+#### Playlisty
 
 Możesz włączyć opcję dodawania tego samego utworu do listy odtwarzania dwa razy. Domyślnie ta opcja jest wyłączona.
 
@@ -243,25 +241,25 @@ Możesz włączyć opcję dodawania tego samego utworu do listy odtwarzania dwa 
 Możesz zarządzać listą ostatnio odtwarzanych utworów.
 
 - **Usuń listę**: Możesz usunąć całą listę ostatnio odtwarzanych utworów.
-- **Zmień rozmiar listy**: Możesz ustawić liczbę elementów, które powinny pojawiać się na liście.
-- **Eksportuj listę utworów**: Użyj tej akcji, aby wyeksportować listę ostatnio odtwarzanych utworów w różnych formatach: M3U, CSV lub TXT. Szczegółowe instrukcje są dostępne na naszej stronie [tutaj](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Liczba elementów na liście**: Możesz ustawić liczbę elementów, które powinny pojawiać się na liście.
+- **Eksportuj listę**: Użyj tej akcji, aby wyeksportować listę ostatnio odtwarzanych utworów w różnych formatach: M3U, CSV lub TXT. Szczegółowe instrukcje są dostępne na naszej stronie [tutaj](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 #### Ulubione
 
 Możesz zarządzać listą ulubionych utworów.
 
-- **Jednoczesna edycja**: Włącz tę opcję, aby dodać utwór do listy ulubionych zarówno w bibliotece muzyki, jak i w sekcji plików jednocześnie.
+- **Edycja równoległa**: Włącz tę opcję, aby dodać utwór do listy ulubionych zarówno w bibliotece muzyki, jak i w sekcji plików jednocześnie.
 - **Usuń listę**: Możesz usunąć całą listę ulubionych utworów.
-- **Eksportuj listę utworów**: Podobnie jak w sekcji Ostatnie, możesz eksportować listę ulubionych w różnych formatach: M3U, CSV lub TXT.
+- **Eksportuj listę**: Podobnie jak w sekcji Ostatnie, możesz eksportować listę ulubionych w różnych formatach: M3U, CSV lub TXT.
 
-#### Usuń bibliotekę muzyki
+#### Usuń bibliotekę
 
 Ta akcja wymaże bazę danych biblioteki muzyki, ale pozostawi pliki muzyczne nieruszone.
 
-#### Limit ładowania zawartości
+#### Liczba elementów na stronę
 
-Domyślnie aplikacja używa paginacji, aby skrócić czas ładowania zawartości. Możesz jednak wyłączyć tę opcję i zezwolić aplikacji na załadowanie wszystkich dostępnych danych naraz. Aby to zrobić, otwórz ustawienia aplikacji, przewiń do „Personalizacja" -> „Limit ładowania zawartości" i wybierz „Dezaktywowany".
+Domyślnie aplikacja używa paginacji, aby skrócić czas ładowania zawartości. Możesz jednak wyłączyć tę opcję i zezwolić aplikacji na załadowanie wszystkich dostępnych danych naraz. Aby to zrobić, otwórz ustawienia aplikacji, przewiń do „Personalizacja" -> „Liczba elementów na stronę" i wybierz „Wszystkie elementy".
 
-#### Styl menu głównego
+#### Styl ekranu biblioteki
 
-Możesz skonfigurować styl menu Biblioteki Multimediów. Dostępne opcje to Zwykłe Menu i Pogrupowane Menu. Aby to zmienić, otwórz Ustawienia, następnie przejdź do Personalizacja i wybierz Styl Menu Głównego.
+Możesz skonfigurować styl ekranu Biblioteka. Dostępne opcje to Proste menu i Menu zakładkowe. Aby to zmienić, otwórz Ustawienia, następnie przejdź do Biblioteka → Personalizacja i wybierz Styl ekranu biblioteki.

@@ -17,12 +17,12 @@ Dalam panduan ini, kami akan memandu Anda melalui transfer seluruh perpustakaan 
 ## Langkah 1: Buat Cadangan di Perangkat Pertama
 
 1. **Buka aplikasi di perangkat pertama Anda** (yang memiliki perpustakaan musik, daftar putar, dan layanan cloud yang terhubung).
-2. **Buka Pengaturan** dan pilih opsi **Cadangan dan Pemulihan**.
+2. **Buka Pengaturan** dan pilih opsi **Cadangkan dan pulihkan**.
 
 ![Cadangan dan Pemulihan](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. Di layar **Cadangan dan Pemulihan**, pilih item yang akan disertakan dalam file cadangan Anda:
-   - **Database** (mencakup perpustakaan musik dan daftar putar Anda)
+3. Di layar **Cadangkan dan pulihkan**, pilih item yang akan disertakan dalam file cadangan Anda:
+   - **Basis Data** (mencakup perpustakaan musik dan daftar putar Anda)
    - **Sampul Album**
    - **Pengaturan**
 
@@ -45,7 +45,7 @@ Ketuk **Tampilkan File** untuk menampilkan file cadangan di direktori **Dokumen*
 ## Langkah 2: Mulai Server Wi-Fi Drive
 
 1. Buka bagian **Koneksi** di aplikasi.
-2. Gulir ke bawah ke **Hubungkan Melalui Wi-Fi** dan ketuk.
+2. Gulir ke bawah ke **Hubungkan menggunakan Wi-Fi** dan ketuk.
 
 ![Hubungkan Melalui Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -61,9 +61,9 @@ Ketuk **Tampilkan File** untuk menampilkan file cadangan di direktori **Dokumen*
 
 1. Buka aplikasi di perangkat kedua Anda (tempat Anda ingin mentransfer perpustakaan).
 2. Pastikan kedua perangkat terhubung ke jaringan Wi-Fi yang sama.
-3. Di perangkat kedua, buka tab **Koneksi** dan pilih **Perangkat yang Tersedia**.
+3. Di perangkat kedua, buka tab **Koneksi** dan pilih **Perangkat yang tersedia**.
 
-![Perangkat yang Tersedia](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_4d9abdd7dd80409caabfeca89535754d~mv2.png)
+![Perangkat yang tersedia](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_4d9abdd7dd80409caabfeca89535754d~mv2.png)
 
 4. Anda akan melihat koneksi WebDAV bernama **Evermusic** (server yang kita mulai di perangkat pertama). Ketuk untuk menghubungkan.
 
@@ -87,7 +87,7 @@ Ketuk **Tampilkan File** untuk menampilkan file cadangan di direktori **Dokumen*
 
 ![Folder Cadangan](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Ketuk tombol **Lebih banyak tindakan** (tiga titik) di dekat file cadangan dan pilih **Unduh**.
+2. Ketuk tombol **Tindakan lainnya** (tiga titik) di dekat file cadangan dan pilih **Unduh**.
 
 3. Buat folder **Backup** di perangkat kedua untuk menyimpan file yang diunduh. Konfirmasi pilihan Anda dengan mengetuk **Selesai**.
 
@@ -98,7 +98,7 @@ Ketuk **Tampilkan File** untuk menampilkan file cadangan di direktori **Dokumen*
 
 ![Transfer File Musik](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Gunakan opsi **Pilih** untuk memilih file, lalu ketuk **Lebih banyak tindakan > Unduh**. Simpan di folder yang sesuai di perangkat kedua untuk mempertahankan struktur direktori yang sama.
+- Gunakan opsi **Pilih** untuk memilih file, lalu ketuk **Tindakan lainnya > Unduh**. Simpan di folder yang sesuai di perangkat kedua untuk mempertahankan struktur direktori yang sama.
 
 Tujuannya adalah mentransfer semua file dari perangkat pertama ke perangkat Anda saat ini, memastikan bahwa struktur folder tetap identik. Dengan cara ini, tautan di perpustakaan musik dan daftar putar Anda tetap utuh. Perhatikan bahwa file lokal yang disimpan di luar direktori Dokumen aplikasi di perangkat pertama Anda harus ditransfer secara terpisah. Karena aplikasi tidak dapat mengakses file-file ini dalam mode Wi-Fi Drive, Anda perlu menggunakan aplikasi File sistem untuk transfernya.
 
@@ -106,9 +106,9 @@ Tujuannya adalah mentransfer semua file dari perangkat pertama ke perangkat Anda
 
 ## Langkah 6: Pantau Kemajuan Transfer
 
-1. Di perangkat kedua, buka bagian **File Lokal** (atau tab **Unduh** di iPad/Mac).
+1. Di perangkat kedua, buka bagian **File Lokal** (atau tab **Unduhan** di iPad/Mac).
 
-2. Ketuk tombol **Aktivitas Transfer** di sudut kiri atas untuk memantau antrean transfer.
+2. Ketuk tombol **Transfer file** di sudut kiri atas untuk memantau antrean transfer.
 
 ![Pantau Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Tujuannya adalah mentransfer semua file dari perangkat pertama ke perangkat Anda
 
 ![Pemulihan Selesai](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Periksa bagian **Daftar Putar** atau **Perpustakaan Musik** untuk memverifikasi pemulihan.
+Periksa bagian **Daftar Putar** atau **Perpustakaan** untuk memverifikasi pemulihan.
 
 ![Verifikasi Pemulihan](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Periksa bagian **Daftar Putar** atau **Perpustakaan Musik** untuk memverifikasi 
 
 1. Untuk hasil terbaik, indeks ulang perpustakaan Anda untuk memastikan semua file terdeteksi dengan sukses.
 
-2. Buka **Pengaturan > Perpustakaan Musik > Sinkronisasi Musik Offline** dan pilih **Mulai Pemindaian Folder Lokal**.
+2. Buka **Pengaturan > Perpustakaan > Pemindaian penyimpanan lokal** dan pilih **Mulai pemindaian**.
 
 Dengan mengikuti langkah-langkah ini, Anda akan berhasil mentransfer perpustakaan musik, daftar putar, dan pengaturan Anda ke perangkat lain. Jika Anda mengalami masalah, jangan ragu untuk menghubungi dukungan.
 

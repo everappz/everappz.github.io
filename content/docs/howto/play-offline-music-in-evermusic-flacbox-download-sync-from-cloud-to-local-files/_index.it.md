@@ -37,11 +37,11 @@ Le nostre app musicali offrono due metodi principali per rendere la musica dispo
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
    - La cartella verrà scaricata nella directory **Documenti** dell'app.
-   - Per controllare l'avanzamento del download, vai alla schermata **Trasferimenti file** toccando l'icona delle frecce rotanti nell'angolo superiore sinistro della schermata dei file locali.
+   - Per controllare l'avanzamento del download, vai alla schermata **Trasferimenti di file** toccando l'icona delle frecce rotanti nell'angolo superiore sinistro della schermata dei file locali.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Puoi trovare tutti i file scaricati nella cartella **Documenti** - **Scaricare** o nella tua cartella di download personalizzata se configurata nelle impostazioni dell'app.
+   - Puoi trovare tutti i file scaricati nella cartella **Documenti** - **Download** o nella tua cartella di download personalizzata se configurata nelle impostazioni dell'app.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -92,27 +92,27 @@ Le nostre app musicali offrono due metodi principali per rendere la musica dispo
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrazione della libreria musicale:**
-   - Tutti i file scaricati vengono aggiunti alla libreria musicale. Gestisci le impostazioni della libreria musicale toccando il menu delle azioni aggiuntive nell'angolo superiore destro della sezione della libreria musicale e selezionando **Impostazioni**.
+   - Tutti i file scaricati vengono aggiunti alla libreria musicale. Gestisci le impostazioni della libreria musicale toccando il menu delle azioni aggiuntive nell'angolo superiore destro della sezione Libreria e selezionando **Impostazioni**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Utilizzare la cache del lettore audio
 
-L'ultima opzione per scaricare file cloud è utilizzare la cache del lettore audio. Ecco come funziona: abilita la cache del lettore audio nelle impostazioni dell'app (Lettore audio > Cache del lettore audio).
+L'ultima opzione per scaricare file cloud è utilizzare la cache del lettore audio. Ecco come funziona: abilita la cache del lettore audio nelle impostazioni dell'app (Lettore audio > Cache di riproduzione).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Imposta la dimensione della cache in modo che i file vecchi vengano rimossi automaticamente e i nuovi file vengano scaricati nella cartella File locali > Lettore audio. Quando inizi a riprodurre musica dal cloud, l'app scaricherà automaticamente in anticipo il brano successivo nella coda, garantendo transizioni fluide tra i brani.
+- Imposta la dimensione della cache in modo che i file vecchi vengano rimossi automaticamente e i nuovi file vengano scaricati nella cartella File locali > Cache di riproduzione. Quando inizi a riprodurre musica dal cloud, l'app scaricherà automaticamente in anticipo il brano successivo nella coda, garantendo transizioni fluide tra i brani.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Abilitare la cache del lettore audio:**
-   - Vai su **Impostazioni** - Lettore audio - Cache del lettore audio per abilitare la cache.
-   - Imposta la dimensione della cache in modo che i file vecchi vengano rimossi automaticamente e i nuovi file vengano scaricati nella cartella File locali - Lettore audio.
+   - Vai su **Impostazioni** - Lettore audio - Cache di riproduzione per abilitare la cache.
+   - Imposta la dimensione della cache in modo che i file vecchi vengano rimossi automaticamente e i nuovi file vengano scaricati nella cartella File locali - Cache di riproduzione.
    - Durante la riproduzione di musica dal cloud, l'app scaricherà in anticipo il brano successivo per garantire transizioni fluide.
 
 2. **Verificare la posizione della cache:**
-   - Verifica la posizione della cache del lettore audio selezionando **Mostra nella cartella** nella schermata delle impostazioni.
+   - Verifica la posizione della cache del lettore audio selezionando **Mostrare nella cartella** nella schermata delle impostazioni.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_c92f2b1d0a404415b6b168eb32a6cc93~mv2.png)
 
@@ -121,7 +121,7 @@ L'ultima opzione per scaricare file cloud è utilizzare la cache del lettore aud
 L'app offre diverse opzioni per scaricare file: Modalità offline, Download diretto e Cache del lettore audio. Per evitare duplicati, usa solo un metodo. Inoltre, se un brano si trova in più collezioni (come album o playlist) e abiliti la Modalità offline per entrambe, il brano verrà scaricato due volte, poiché la Modalità offline funziona in modo indipendente per ogni collezione.
 
 1. **Gestire copie multiple:**
-   - Evita di avere più copie dello stesso file utilizzando l'opzione **Mostra nella cartella** per localizzare i file e gestire i duplicati.
+   - Evita di avere più copie dello stesso file utilizzando l'opzione **Mostrare nella cartella** per localizzare i file e gestire i duplicati.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eca9e05a545e4cbe99ba76c0a998b880~mv2.png)
 

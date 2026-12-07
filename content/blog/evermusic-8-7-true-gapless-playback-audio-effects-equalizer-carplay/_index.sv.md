@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Sammanfattning:** [Evermusic 8.7](/products/evermusic) är en ljudkvalitetsutgåva för iPhone, iPad och Mac. Den levererar **äkta sömlös uppspelning** (inga pauser, klick eller knäppar mellan spår), en full uppsättning **studioljudeffekter** — efterklang, delay, distorsion, kompressor och crossfeed — och **EBU R128-volymnormalisering** som håller ljudstyrkan jämn från låt till låt utan ReplayGain-taggar. **10-bands equalizern** är omdesignad med nya reglage, snabbare byte av förval, egna förval som du kan importera och exportera, samt en bättre layout i liggande läge och på iPad. Under huven förbättrar en **ombyggd AVAudioEngine-strömningsmotor** tillförlitligheten och formatstödet, inklusive **FLAC** och **Ogg Vorbis**. **CarPlay** och **Spelas nu** är snabbare och mer exakta på låsskärmen, i bilen och från hörlursfjärrkontroller.
+**Sammanfattning:** [Evermusic 8.7](/products/evermusic) är en ljudkvalitetsutgåva för iPhone, iPad och Mac. Den levererar **äkta sömlös uppspelning** (inga pauser, klick eller knäppar mellan spår), en full uppsättning **studioljudeffekter** — Reverb, Delay, Distortion, Compressor och Crossfeed — och **EBU R128-volymnormalisering** som håller ljudstyrkan jämn från låt till låt utan ReplayGain-taggar. **10-bands equalizern** är omdesignad med nya reglage, snabbare byte av förval, egna förval som du kan importera och exportera, samt en bättre layout i liggande läge och på iPad. Under huven förbättrar en **ombyggd AVAudioEngine-strömningsmotor** tillförlitligheten och formatstödet, inklusive **FLAC** och **Ogg Vorbis**. **CarPlay** och **Spelas nu** är snabbare och mer exakta på låsskärmen, i bilen och från hörlursfjärrkontroller.
 
 ---
 
@@ -38,19 +38,19 @@ Evermusic 8.7 lägger till fem ljudeffekter i realtid som du kan stapla ovanpå 
 
 Varje effekt levereras med ett **kurerat bibliotek av förval** för att ge dig ett bra ljud med ett tryck, och Evermusic **kommer ihåg dina exakta inställningar** mellan sessioner. Justera valfri kontroll så växlar effekten till läget **Manuell**, så du alltid vet när du har rört dig bort från ett förval.
 
-### Efterklang
+### Reverb
 
 Tillför en känsla av rum, från ett tätt rum till en katedral. Byggd på Apples `AVAudioUnitReverb` erbjuder den **13 rumsförval** (Small Room, Medium Hall, Plate, Cathedral med flera) plus en **wet/dry-mix**-kontroll från 0 till 100 % så att du bestämmer hur mycket rum som ska läggas till.
 
-### Delay (eko)
+### Delay (Echo)
 
 Ett klassiskt eko med **10 förval** — Slapback, Tape Echo, Dub, Ambient och andra. Du kan ställa in **delaytiden** (upp till 2 sekunder), **feedback** (hur många upprepningar), en **lågpass-cutoff** för att värma upp upprepningarna, och **wet/dry-mixen**.
 
-### Distorsion
+### Distortion
 
 Från subtilt grus till full lo-fi-förstörelse, driven av `AVAudioUnitDistortion` med **22 karaktärsförval** (Bit Brush, Cellphone Concert, Radio Tower med flera), en **pre-gain**-drivkontroll och en wet/dry-mix så att du kan blanda tillbaka effekten i den rena signalen.
 
-### Kompressor
+### Compressor
 
 En dynamikprocessor (Apples `AUDynamicsProcessor`) som jämnar ut höga och tysta partier. Den ger den fullständiga professionella kontrolluppsättningen — **threshold, ratio/headroom, attack, release, expansion och makeup gain** — med **10 förval** avstämda för verkliga situationer: Voice / Podcast, Late Night, Movie Dialog, Streaming Match och Maximum Loudness bland dem.
 
@@ -138,7 +138,7 @@ Ja. Från och med Evermusic 8.7 är uppspelningen verkligt sömlös: det finns i
 {{% /ls-details %}}
 
 {{% ls-details title="Vilka ljudeffekter innehåller Evermusic 8.7?" closed="true" %}}
-Fem effekter i realtid: **efterklang** (13 rumsförval, wet/dry-mix), **delay/eko** (10 förval med delaytid, feedback, lågpass och mix), **distorsion** (22 karaktärsförval med pre-gain och mix), **kompressor** (en fullständig dynamikprocessor med threshold, ratio, attack, release, expansion och makeup gain, plus 10 förval) och **crossfeed** (Bauer bs2b-hörlurscrossfeed med nivå- och cutoff-kontroller och 6 förval). Varje effekt levereras med kurerade förval, och dina egna inställningar kommer ihåg mellan sessioner.
+Fem effekter i realtid: **Reverb** (13 rumsförval, wet/dry-mix), **Delay/Echo** (10 förval med delaytid, feedback, lågpass och mix), **Distortion** (22 karaktärsförval med pre-gain och mix), **Compressor** (en fullständig dynamikprocessor med threshold, ratio, attack, release, expansion och makeup gain, plus 10 förval) och **Crossfeed** (Bauer bs2b-hörlurscrossfeed med nivå- och cutoff-kontroller och 6 förval). Varje effekt levereras med kurerade förval, och dina egna inställningar kommer ihåg mellan sessioner.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad är crossfeed och varför skulle jag använda det?" closed="true" %}}

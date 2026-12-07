@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Opi käyttämään Evervideota — all-in-one-pilviviestintoistinta iPhonelle, iPadille ja Macille. Suoratoista ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Synologysta, QNAPilta, NASilta, WebDAV:lla, SMB:llä, NFS:llä, FTP / SFTP:llä, DLNAlla ja S3:lla — sekä Plexistä, Jellyfinistä, Embystä, Sonicista ja Navidrömestä. Picture-in-Picture, ensisijaiset ja toissijaiset tekstitykset, ääni- ja videotaajuuskorjaimet, RTSP IP-kamera-virrat, Chromecast, AirPlay 2, laitteistokiihdytetty H.264/HEVC-dekoodaus, Kuvat- ja Apple Music -kirjaston integrointi sekä kompakti aina näytöllä oleva soitin.'
+description: 'Opi käyttämään Evervideota — all-in-one-pilviviestintoistinta iPhonelle, iPadille ja Macille. Suoratoista ja lataa videoita iCloud Drivesta, Google Drivesta, Dropboxista, OneDrivesta, MEGAsta, Boxista, pCloudista, Synologysta, QNAPilta, NASilta, WebDAV:lla, SMB:llä, NFS:llä, FTP / SFTP:llä, DLNAlla ja S3:lla — sekä Plexistä, Jellyfinistä, Embystä, Sonicista ja Navidrömestä. Kuva kuvassa, upotetut ja ulkoiset tekstitykset, ääni- ja videotaajuuskorjaimet, RTSP IP-kamera-virrat, Chromecast, AirPlay 2, laitteistokiihdytetty H.264/HEVC-dekoodaus, Kuvat- ja Apple Music -kirjaston integrointi sekä kompakti aina näytöllä oleva soitin.'
 keywords: [
   "Evervideo-opas", "kuinka käyttää Evervideoita", "pilvivideosoitin iPhone", "videosoitin Mac",
   "MKV-soitin iOS", "FFmpeg-videosoitin", "HEVC-videosoitin iPhone",
   "Picture-in-Picture video iPhone", "PiP-videosoitin iPad",
   "RTSP-soitin iPhone", "IP-kamerakatseluohjelma", "DLNA-videosoitin",
   "Plex-asiakas iPhone", "Jellyfin-asiakas iOS", "Emby-asiakas iPad",
-  "tekstityssoitin iOS", "SRT VTT ASS tekstitykset", "toissijaiset tekstitykset iPhone",
+  "tekstityssoitin iOS", "SRT VTT ASS tekstitykset",
   "videotaajuuskorjain iOS", "äänentaajuuskorjain videosoitin", "ulkoinen DAC video",
   "suoratoista video Google Drivesta", "suoratoista video Dropboxista",
   "suoratoista video OneDrivesta", "suoratoista video iCloud Drivesta",
@@ -27,7 +27,7 @@ tags: ["evervideo", "opas", "videosoitin", "PiP", "tekstitykset", "RTSP", "pilvi
 
 Evervideo on täysiverinen pilvi-mediasoitin iPhonelle, iPadille ja Macille, joka muuttaa minkä tahansa pilvipalvelun, NASin tai mediapalvelimen henkilökohtaiseksi mediakirjastoksesi ilman tarvetta ladata tiedostoja uudelleen ja pitäen täyden hallinnan tiedostoistasi.
 
-Rakennettu mukautettuun FFmpeg-pohjaiseen soitinmoottoriin laitteistokiihdytetyllä H.264- ja HEVC-dekoodauksella, Evervideo toistaa käytännössä mitä tahansa nykyaikaista konttia ja codeciä — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ja pitkän listan FFmpeg-formaatteja — täydessä laadussa, älykkäällä puskuroinnilla sujuvaan suoratoistoon Wi-Fin tai mobiiliverkon kautta. Picture-in-Picture pitää videosi kaikkien muiden sovellusten päällä, kompakti aina näytöllä oleva soitin antaa sinun katsella videoita samalla kun selaat kirjastoa, ja Chromecast sekä AirPlay 2 lähettävät toiston televisiollesi, HomePodille tai kaiutinjärjestelmääsi yhdellä napautuksella.
+Rakennettu mukautettuun FFmpeg-pohjaiseen soitinmoottoriin laitteistokiihdytetyllä H.264- ja HEVC-dekoodauksella, Evervideo toistaa käytännössä mitä tahansa nykyaikaista konttia ja codeciä — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ja pitkän listan FFmpeg-formaatteja — täydessä laadussa, älykkäällä puskuroinnilla sujuvaan suoratoistoon Wi-Fin tai mobiiliverkon kautta. Kuva kuvassa -toiminto pitää videosi kaikkien muiden sovellusten päällä, kompakti aina näytöllä oleva soitin antaa sinun katsella videoita samalla kun selaat kirjastoa, ja Chromecast sekä AirPlay 2 lähettävät toiston televisiollesi, HomePodille tai kaiutinjärjestelmääsi yhdellä napautuksella.
 
 Evervideo yhdistää poikkeuksellisen laajaan listaan lähteitä, kaikki yhdestä sovelluksesta:
 
@@ -49,7 +49,7 @@ Voit valita videoraitatun (monivirtaiset Blu-ray-ripit), ääniraitatun (komment
 - **Tekstitysraidan valinta** täydellinen kielten opiskeluun.
 - **Ulkoiset tekstitystiedostot** (`.srt`, `.vtt`, `.ass`, `.ssa`) ladattu mistä tahansa laitteeltasi tai pilvestä.
 - **libass** täysin tyyliteltyyn ASS/SSA-renderöintiin.
-- **Raita- ja globaali fonttivalinta** tekstityksille.
+- **Tekstityksen fonttikoko** -valinta.
 - **Ääniraitatun valinta** — valitse dubbaus, kommentaari tai ohjaajan raita.
 - **Videoraitatun valinta** monikulmaisille tai moniversioisille tiedostoille.
 
@@ -70,7 +70,7 @@ Evervideo käyttää virallisia SDK-paketteja ja OAuth-pohjaisia kirjautumisia j
 
 ### Evervideo-käytön aloittaminen
 
-Tämä opas opastaa sinut jokaisen Evervideo-osan läpi iPhonella, iPadilla ja Macilla — pilvipalveluiden yhdistämisestä, kirjaston selaamisesta, tiedostojen lataamisesta ja siirtämisestä, soittolistojen hallinnasta aina mediasoittimen, taajuuskorjainten, tekstitysten ja Picture-in-Picture-toiminnon hienosäätöön. Käytä alla olevia kortteja hypätäksesi suoraan tarvitsemaasi osioon.<br><br>
+Tämä opas opastaa sinut jokaisen Evervideo-osan läpi iPhonella, iPadilla ja Macilla — pilvipalveluiden yhdistämisestä, kirjaston selaamisesta, tiedostojen lataamisesta ja siirtämisestä, soittolistojen hallinnasta aina mediasoittimen, taajuuskorjainten, tekstitysten ja Kuva kuvassa -toiminnon hienosäätöön. Käytä alla olevia kortteja hypätäksesi suoraan tarvitsemaasi osioon.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Tämä opas opastaa sinut jokaisen Evervideo-osan läpi iPhonella, iPadilla ja M
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Soittolistat" subtitle="Luo soittolistoja pilvestä, paikallisista tiedostoista, Kuvista tai Musiikki-kirjastosta, tuo M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Mediasoitin" subtitle="Picture-in-Picture, ääni- ja videoraidat, tekstitykset, ääni- + videotaajuuskorjaimet, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Mediasoitin" subtitle="Kuva kuvassa, ääni- ja videoraidat, tekstitykset, ääni- + videotaajuuskorjaimet, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Asetukset" subtitle="Äänimoottori, videodekooderi, tekstitykset, kirjasto, tiedostohallinta, widgetit, personointi, kieli, varmuuskopiointi." >}}
 

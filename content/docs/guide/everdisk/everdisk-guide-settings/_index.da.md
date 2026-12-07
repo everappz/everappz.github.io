@@ -8,30 +8,30 @@ readingTime: 12
 ---
 
 
-Fanen **Indstillinger** samler alt i tre hovedområder - **Deling**, **Netværk** og **Filhåndtering** - plus Premium, feedback og juridiske links. Denne side forklarer hver indstilling og dens standardværdi.
+Fanen **Indstillinger** samler alt i fem områder - **Deling**, **Netværk**, **Filhåndtering**, **Fremvisere** og **Udseende** - plus Premium, meddelelser, hjælp, feedback og juridiske links. Denne side forklarer indstillingerne for Deling, Netværk og Filhåndtering i detaljer; **Fremvisere** vælger, hvilken fremviser der åbner PDF-, Word-, regneark-, præsentations- og OpenDocument-filer, og **Udseende** indstiller tilstanden Lys/Mørk og accentfarven. Denne side forklarer hver indstilling og dens standardværdi.
 
 ## Premium
 
-Øverst i Indstillinger ser du din Premium-status eller en knap til at **Lås op for alle funktioner**. Everdisk er gratis at bruge med få begrænsninger; et engangskøb af **Premium Lifetime** fjerner dem. Se [Premium](#premium-lifetime) i slutningen af denne side.
+Øverst i Indstillinger ser du din Premium-status eller en knap **Opgrader til Premium**. Everdisk er gratis at bruge med få begrænsninger; et engangskøb af **Premium Lifetime** fjerner dem. Se [Premium](#premium-lifetime) i slutningen af denne side.
 
 ## Deling-indstillinger
 
 ### Generelt
 
 - **Start enhedsdeling automatisk** - start deling, så snart du åbner appen. *(Premium.)*
-- **Del Dokumenter-mappen** - del appens egen mappe Dokumenter. Slået til som standard.
-- **Giv besked før frakobling** - mind dig om at åbne appen igen, før systemet suspenderer den i baggrunden. Slået fra som standard; beder om tilladelse til notifikationer første gang.
+- **Del mappen Dokumenter** - del appens egen mappe Dokumenter. Slået til som standard.
+- **Giv besked før afbrydelse** - mind dig om at åbne appen igen, før systemet suspenderer den i baggrunden. Slået fra som standard; beder om tilladelse til notifikationer første gang.
 
 ### Enhedsprofil
 
 - **Enhedsnavn** - det navn, andre enheder ser for dig på netværket. Tryk for at redigere. *(Premium.)*
 - **Enhedsavatar** - ikonet og baggrundsfarven for din enhed. Du kan vælge et ikon, en baggrundsgradient eller **vælge en avatar fra Fotos**. *(Premium.)*
-- **Generer navn og avatar på ny** og **Generer avatar på ny** - få et nyt tilfældigt navn og/eller en ny avatar. *(Gratis.)*
+- **Opret nyt navn og avatar** og **Opret ny avatar** - få et nyt tilfældigt navn og/eller en ny avatar. *(Gratis.)*
 
 ### Adgang
 
 - **Login** og **Adgangskode** - kræv et login til forbindelserne Browser, Computer og Andre apps.
-- **Redigering af filer** - lad forbundne enheder uploade, omdøbe og slette. Slået til som standard.
+- **Filredigering** - lad forbundne enheder uploade, omdøbe og slette. Slået til som standard.
 - **Blokerede enheder** - håndtér de enheder, du har blokeret.
 
 Se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access) for detaljer.
@@ -40,11 +40,11 @@ Se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access) for detalje
 
 Slå hver server til eller fra. Alle fem er slået til som standard, og hver har en info (ⓘ)-knap med forbindelsesanvisninger:
 
-- **TV og Media Center** (DLNA)
+- **Tv og mediecenter** (DLNA)
 - **Browser** (HTTP)
 - **Computer** (WebDAV)
-- **Computer (avanceret)** (SMB) - et netværksdrev til Mac, Windows og Linux; på en Mac dukker det op af sig selv i Finder-sidebjælken. Den eneste forbindelse, der kan krypteres.
 - **Andre apps og enheder** (FTP)
+- **Computer (avanceret)** (SMB) - et netværksdrev til Mac, Windows og Linux; på en Mac dukker det op af sig selv i Finder-sidebjælken. Den eneste forbindelse, der kan krypteres.
 
 ### Fotos
 
@@ -71,24 +71,27 @@ Samme idé som ved Fotos: Original er hurtigst, og konvertering er Premium. Sæn
 ### DLNA-miniaturer
 
 - **Vis miniaturer** - offentliggør billeder til forhåndsvisning for TV. Slået til som standard (gratis).
-- Vælg hvilke størrelser der skal offentliggøres: **Lille (160px)**, **Middel (640px)**, **Stor (1024px)**, **Ekstra stor (4096px)**.
+- Vælg hvilke størrelser der skal offentliggøres: **Lille (160 px)**, **Mellem (640 px)**, **Stor (1024 px)**, **Ekstra stor (4096 px)**.
 
 ## Netværks-indstillinger
 
 - **Filoverførsler** - brug kun **Wi-Fi** eller **Wi-Fi og mobildata** til downloads og uploads. Standard Wi-Fi.
 - **Grænse for parallelle overførsler** - hvor mange overførsler der kører samtidig. Standard 5.
-- **Baggrundsoverførsler** - hold overførsler kørende, mens du bruger andre skærme. Slået til som standard.
-- **Miniaturer til filer** - om der skal hentes miniaturer til filer på andre enheder kun over Wi-Fi eller også over mobildata. Standard Wi-Fi.
+- **Overførsler i baggrunden** - hold overførsler kørende, mens du bruger andre skærme. Slået til som standard.
+- **Miniaturer for filer** - om der skal hentes miniaturer til filer på andre enheder kun over Wi-Fi eller også over mobildata. Standard Wi-Fi.
 
 ## Filhåndterings-indstillinger
 
 - **Slet filer permanent** - slet med det samme uden papirkurv. Slået fra som standard. Se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access).
-- **Nulstil alle beskeder** - hent de tip-bannere tilbage, du har lukket.
-- **Miniature-cache** - se hvor meget plads cachelagrede miniaturer bruger, og **Ryd miniature-cache**.
+- **Miniaturecache** - se hvor meget plads cachelagrede miniaturer bruger, og **Ryd miniaturecache**.
+
+## Meddelelser
+
+- **Nulstil alle meddelelser** - hent de tip-bannere tilbage, du har lukket. Du finder den på hovedskærmen i Indstillinger under **Meddelelser**.
 
 ## Feedback og juridisk
 
-I bunden kan du **Bedøm denne app**, **Send feedback**, **Få flere apps** og åbne **Vilkår og betingelser** samt **Privatlivspolitik**.
+I bunden kan du **Bedøm denne app**, **Send feedback**, **Hent flere apps** og åbne **Vilkår og betingelser** samt **Anonymitetspolitik**.
 
 ## Premium Lifetime
 
@@ -96,9 +99,8 @@ Everdisk er gratis at bruge. Et enkelt køb af **Premium Lifetime** - en engangs
 
 - **Ubegrænsede mapper** - del mere end 5 mapper.
 - **Ubegrænsede forbindelser** - gem mere end 10 servere på fanen Enheder.
-- **Konvertering af fotos og video** - del i en hvilken som helst kvalitet ud over Original.
-- **SMB-kryptering** - beskyt SMB-overførsler med SMB3-kryptering (AES).
-- **Brugerdefinerede porte** - angiv dine egne HTTP-, WebDAV-, SMB- og FTP-porte.
+- **Konvertering af billeder og video** - del i en hvilken som helst kvalitet ud over Original.
+- **Avanceret serverkonfiguration** - angiv dine egne HTTP-, WebDAV-, SMB- og FTP-porte, og kræv SMB3-kryptering (AES) for SMB-overførsler.
 - **Automatisk start af deling** - start deling automatisk, når du åbner appen.
 - **Tilpasning af enhed** - et brugerdefineret enhedsnavn, avatarikon, baggrundsgradient eller en fotoavatar.
 

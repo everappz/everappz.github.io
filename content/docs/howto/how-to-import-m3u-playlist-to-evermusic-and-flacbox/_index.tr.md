@@ -32,7 +32,7 @@ Sonraki ekranda dosya konumunu seçin. Desteklenen seçenekler şunlardır:
 
 ![dosya konumu seçin](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Bağlı bulut depolamayı seçelim ve çalma listesi dosyasını içeren klasörü açalım. Desteklenen çalma listesi dosya uzantıları M3U, M3U8 ve CUE'dir. Çalma listesi dosyasını seçin ve seçiminizi onaylamak için 'Tamamlandı' düğmesine dokunun.
+Bağlı bulut depolamayı seçelim ve çalma listesi dosyasını içeren klasörü açalım. Desteklenen çalma listesi dosya uzantıları M3U, M3U8 ve CUE'dir. Çalma listesi dosyasını seçin ve seçiminizi onaylamak için 'Bitti' düğmesine dokunun.
 
 ![M3U dosyası seçin](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Ancak, sistem dosya seçicisini kullanarak cihazınızda bulunan bir çalma list
 
 Güvenlik politikaları nedeniyle, uygulama yalnızca sistem dosya seçicisiyle seçtiğiniz dosyaya erişebilir. Ancak çalma listesi dosyası, cihazınızdaki diğer medya dosyalarına bağlantılar içerebilir. Cihazınızdan bir çalma listesini içe aktarmak için hem çalma listesi dosyasını hem de ona bağlı tüm medya dosyalarını içeren bir klasör seçmelisiniz. Bu durumda, uygulama seçilen klasörü tarayacak, çalma listesi dosyasını bulacak, parça listesini oluşturacak ve müzik kitaplığına aktaracaktır.
 
-Ayrıca, "Daha fazla eylem" düğmesine dokunup "Bir Klasörden Çalma Listeleri İçe Aktar" seçeneğini seçerek birden fazla çalma listesini aynı anda içe aktarabilirsiniz. Uygulama daha sonra klasörün içeriğini tarayacak, desteklenen çalma listesi dosyalarını bulacak ve kitaplığa aktaracaktır.
+Ayrıca, "Daha fazla eylem" düğmesine dokunup "Çalma listesi içe aktar" seçeneğini seçerek ve birkaç çalma listesi dosyası seçerek birden fazla çalma listesini aynı anda içe aktarabilirsiniz. Uygulama daha sonra seçilen tüm çalma listelerini kitaplığa aktaracaktır.
 
 ## Sıkça Sorulan Sorular
 
@@ -97,7 +97,7 @@ Evet. Google Drive, Dropbox, OneDrive ve WebDAV sunucuları dahil olmak üzere b
 {{% /ls-details %}}
 
 {{% ls-details title="Birden fazla çalma listesini aynı anda içe aktarabilir miyim?" closed="true" %}}
-Evet. Daha fazla eylem düğmesini kullanın ve "Bir Klasörden Çalma Listeleri İçe Aktar" seçeneğini seçin. Uygulama, desteklenen tüm çalma listesi dosyaları için klasörü tarar ve tek adımda içe aktarır.
+Evet. Daha fazla eylem düğmesini kullanın, "Çalma listesi içe aktar" seçeneğini seçin ve birkaç çalma listesi dosyası seçin. Uygulama hepsini tek adımda içe aktarır.
 {{% /ls-details %}}
 
 {{% ls-details title="Çalma listelerini manuel olarak oluşturmam gerekiyor mu?" closed="true" %}}

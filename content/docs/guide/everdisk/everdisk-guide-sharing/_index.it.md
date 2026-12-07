@@ -1,7 +1,7 @@
 ---
 title: "Condivisione"
 date: 2026-08-20
-description: "Scopri come funziona la condivisione in Everdisk: tocca Avvia per trasformare il tuo iPhone o iPad in un'unità wireless, scegli cosa condividere (file, cartelle, foto e musica), esegui i cinque server (DLNA, HTTP, WebDAV, SMB, FTP), cifra la connessione SMB con SMB3 (AES), leggi gli indirizzi di connessione, controlla chi è collegato e mantieni la condivisione attiva tramite Wi-Fi o un cavo USB."
+description: "Scopri come funziona la condivisione in Everdisk: tocca START per trasformare il tuo iPhone o iPad in un'unità wireless, scegli cosa condividere (file, cartelle, foto e musica), esegui i cinque server (DLNA, HTTP, WebDAV, SMB, FTP), cifra la connessione SMB con SMB3 (AES), leggi gli indirizzi di connessione, controlla chi è collegato e mantieni la condivisione attiva tramite Wi-Fi o un cavo USB."
 keywords: ["condivisione Everdisk", "unità wireless iPhone", "avviare la condivisione", "condividere file iPhone", "condividere foto in rete", "DLNA HTTP WebDAV FTP", "cosa condividere", "come collegarsi", "tenere l'app aperta", "condivisione via Wi-Fi o cavo USB"]
 tags: ["everdisk", "guida", "condivisione"]
 readingTime: 9
@@ -14,8 +14,8 @@ La scheda **Condivisione** è il cuore di Everdisk. È qui che trasformi il tuo 
 
 Al centro della schermata Condivisione c'è un grande pulsante rotondo.
 
-- Tocca **Avvia** per mettere online tutti i server abilitati in una sola volta. Il pulsante mostra **Avvio in corso...**, poi **Interrompi** quando la condivisione è attiva.
-- Tocca **Interrompi** per rimettere tutto offline. I dispositivi collegati vengono disconnessi.
+- Tocca **START** per mettere online tutti i server abilitati in una sola volta. Il pulsante mostra **AVVIO IN CORSO…**, poi **STOP** quando la condivisione è attiva.
+- Tocca **STOP** per rimettere tutto offline. I dispositivi collegati vengono disconnessi.
 
 Mentre la condivisione è attiva, i file, le foto e la musica che hai scelto sono disponibili per qualsiasi dispositivo della stessa rete che si colleghi usando uno dei cinque metodi qui sotto.
 
@@ -33,12 +33,12 @@ Prima di avviare, tocca l'intestazione **Cosa condividere** per aprire tre grupp
 
 **Foto e video**
 
-- Attiva **Consenti l'accesso a tutta la libreria Foto** per condividere l'intera libreria di foto e video, oppure
+- Attiva **Consenti l'accesso a tutta la libreria foto** per condividere l'intera libreria di foto e video, oppure
 - Tocca **Aggiungi foto** per selezionare a mano solo le foto e i video che vuoi condividere.
 
 **Musica**
 
-- Attiva **Consenti l'accesso a tutta la libreria Musica** per condividere l'intera libreria musicale, oppure
+- Attiva **Consenti l'accesso a tutta la libreria musicale** per condividere l'intera libreria musicale, oppure
 - Tocca **Aggiungi brani** per condividere solo i brani selezionati.
 - I brani protetti (DRM) o archiviati solo nel cloud non possono essere condivisi.
 
@@ -58,16 +58,16 @@ Per le istruzioni di connessione passo dopo passo per ogni tipo, vedi [Collega i
 
 ## Come collegarsi e indirizzi di connessione
 
-Dopo aver toccato Avvia, la sezione **Come collegarsi** mostra una scheda per ogni server attivo con l'**indirizzo** esatto da digitare sull'altro dispositivo. Ogni indirizzo è facile da copiare: toccalo per copiarlo, usa il pulsante **Condividi** per inviarlo oppure tocca il pulsante **info (ⓘ)** per istruzioni dettagliate per ciascun protocollo.
+Dopo aver toccato START, la sezione **Come connettersi** mostra una scheda per ogni server attivo con l'**indirizzo** esatto da digitare sull'altro dispositivo. Ogni indirizzo è facile da copiare: toccalo per copiarlo, usa il pulsante **Condividi** per inviarlo oppure tocca il pulsante **info (ⓘ)** per istruzioni dettagliate per ciascun protocollo.
 
 - La scheda DLNA mostra un indirizzo di descrizione del dispositivo che termina con `/device-desc.xml` per i lettori che lo richiedono.
 - Quando il tuo dispositivo è collegato a un Mac tramite cavo, appare un indirizzo aggiuntivo con un badge **Connessione via cavo** che usa il nome `.local` del tuo dispositivo.
 
 Puoi anche aprire l'indirizzo come **codice QR**, così la fotocamera di un altro dispositivo può raggiungerlo direttamente.
 
-## Chi è collegato
+## Chi è connesso
 
-La sezione **Chi è collegato** elenca in tempo reale i dispositivi attualmente collegati a te. Tocca il pulsante altre azioni accanto a un qualsiasi dispositivo per **Bloccare questo dispositivo** se non lo riconosci. I dispositivi bloccati si gestiscono in [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access).
+La sezione **Chi è connesso** elenca in tempo reale i dispositivi attualmente collegati a te. Tocca il pulsante altre azioni accanto a un qualsiasi dispositivo e scegli **Blocca questo dispositivo** se non lo riconosci. I dispositivi bloccati si gestiscono in [Accesso e privacy](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Il nome e l'avatar del tuo dispositivo
 
@@ -80,7 +80,7 @@ La condivisione può funzionare in due situazioni:
 - **Via Wi-Fi**: il tuo dispositivo e gli altri dispositivi sono sulla stessa rete Wi-Fi.
 - **Via cavo USB**: il tuo dispositivo è collegato a un **Mac** tramite cavo, anche quando non c'è alcuna rete Wi-Fi. È più veloce del Wi-Fi e continua a funzionare in aereo, in hotel o su una rete bloccata.
 
-Se non sono disponibili né il Wi-Fi né un cavo, il pulsante **Avvia** è disabilitato e appare un avviso **Nessuna connessione Wi-Fi**. Se la connessione cade durante la condivisione, Everdisk interrompe automaticamente la condivisione e ti avvisa. Tocca il pulsante info su uno qualsiasi di questi avvisi per una spiegazione completa.
+Se non sono disponibili né il Wi-Fi né un cavo, il pulsante **START** è disabilitato e appare un avviso **Nessuna connessione Wi-Fi**. Se la connessione cade durante la condivisione, Everdisk interrompe automaticamente la condivisione e ti avvisa. Tocca il pulsante info su uno qualsiasi di questi avvisi per una spiegazione completa.
 
 ## Tieni l'app aperta
 

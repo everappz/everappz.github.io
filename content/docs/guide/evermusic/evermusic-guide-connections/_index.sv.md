@@ -23,10 +23,10 @@ Skärmen är uppdelad i tydligt märkta avsnitt så att den skalas från ett end
 ## Anslut till molnlagring
 
 - Öppna fliken Anslutningar.
-- Välj Anslut till molnlagring från menyn.
+- Välj Anslut en molnlagring från menyn.
 - Välj en molnlagringstjänst från listan.
 - Logga in på leverantörens officiella auktoriseringssida (Evermusic ser aldrig ditt lösenord).
-- Tryck på Färdig.
+- Tryck på Klar.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Connect Cloud Storage Provider Picker" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -79,11 +79,11 @@ Du kan också ansluta din dator, personliga NAS eller andra nätverksenheter med
 
 ## Anslut till dator med SMB
 
-- Tryck på "Anslut till molnlagring" → SMB.
+- Tryck på "Anslut en molnlagring" → SMB.
 - Ange datorns IP-adress och delade mappnamn i URL-fältet i formatet smb://computer-ip-address/shared-folder-name
 - Välj protokollversion: Auto, SMB1, SMB2
 - Ange användarnamn och lösenord (om det krävs)
-- Tryck på "Färdig".
+- Tryck på "Klar".
 
 Om din anslutning lyckades ser du ansluten lagring i avsnittet "Molnlagring".  
 En fullständig guide om hur du ansluter din MAC eller PC med SMB finns [här](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -132,7 +132,7 @@ Här är en steg-för-steg-guide om hur du använder Wi-Fi Drive.
 ## Aktivera Wi-Fi Drive
 
 - Öppna programmet och gå till fliken "Anslutningar".
-- Välj "Anslut via Wi-Fi" för att komma åt Wi-Fi Drive-huvudskärmen.
+- Välj "Anslut med Wi-Fi" för att komma åt Wi-Fi Drive-huvudskärmen.
 - Tryck på "Starta Wi-Fi Drive" för att aktivera Wi-Fi Drive.
 
 ## Öppna Wi-Fi Drive på din dator
@@ -167,7 +167,7 @@ Detaljerade instruktioner om hur du använder iTunes-fildelning finns [här](/do
 
 ## Anslut ett USB-minne
 
-Om du har ett SD-kort kan du ansluta det med en lightning-kortläsare. Appen stöder för närvarande Apple Certified kortläsare och iXpand Flash Drives. Om du har iXpand Flash Drive — sätt in det i lightning-porten och öppna programmet. Du ser ett meddelande om 'Extern enhet ansluten' och enhetsinformation. Tryck bara på flash-enhetsikonen för att komma åt musikmappen och tryck på en ljudfil för att börja spela. Vi har detaljerade instruktioner om hur du ansluter ett USB-minne till iPhone och lyssnar på musik eller hanterar filer som finns på det, tillgängliga [här](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Om du har ett SD-kort kan du ansluta det med en lightning-kortläsare. Appen stöder för närvarande Apple Certified kortläsare och iXpand Flash Drives. Om du har iXpand Flash Drive — sätt in det i lightning-porten och öppna programmet. Du ser ett meddelande om 'Enhet ansluten' och enhetsinformation. Tryck bara på flash-enhetsikonen för att komma åt musikmappen och tryck på en ljudfil för att börja spela. Vi har detaljerade instruktioner om hur du ansluter ett USB-minne till iPhone och lyssnar på musik eller hanterar filer som finns på det, tillgängliga [här](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Filhanterare
 
@@ -178,9 +178,9 @@ När du har anslutit en molnlagringstjänst, tryck på dess ikon för att visa a
 Det övre verktygsfältet, som bekvämt finns under navigeringsfältet, erbjuder flera användbara åtgärder för enkel åtkomst. Du kan visa eller dölja det här verktygsfältet med ett enkelt svepande nedåt-gest. Här är de tillgängliga åtgärderna:
 
 - **Sök**: Med det här alternativet kan du göra en snabb sökning i den aktuella katalogen, vilket gör det enkelt att hitta specifika filer eller mappar.
-- **Fortsätt uppspelning**: Om det är aktiverat i appinställningarna återställer den här funktionen ljudspelarens kö och den senaste mediepositionen för den aktuella mappen. Det är ett praktiskt sätt att fortsätta där du slutade i ditt musikbibliotek.
-- **Spela alla**: Genom att välja den här åtgärden skannar appen den aktuella mappen och dess undermappar och lägger till alla hittade ljudfiler i en ny spelarkö. Det är användbart när du vill spela all musik i en viss katalog.
-- **Blanda alla**: Liknar "Spela alla", men den här åtgärden skannar den aktuella mappen och dess undermappar men blandar filerna innan de läggs till i ljudspelarens kö. Det är ett bra sätt att njuta av din musik i slumpmässig ordning för lite variation.
+- **Fortsätt uppspelningen**: Om det är aktiverat i appinställningarna återställer den här funktionen ljudspelarens kö och den senaste mediepositionen för den aktuella mappen. Det är ett praktiskt sätt att fortsätta där du slutade i ditt musikbibliotek.
+- **Spela allt**: Genom att välja den här åtgärden skannar appen den aktuella mappen och dess undermappar och lägger till alla hittade ljudfiler i en ny spelarkö. Det är användbart när du vill spela all musik i en viss katalog.
+- **Blanda allt**: Liknar "Spela allt", men den här åtgärden skannar den aktuella mappen och dess undermappar men blandar filerna innan de läggs till i ljudspelarens kö. Det är ett bra sätt att njuta av din musik i slumpmässig ordning för lite variation.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Top Toolbar Inside a Cloud Folder" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -191,7 +191,7 @@ Det övre verktygsfältet, som bekvämt finns under navigeringsfältet, erbjuder
 När du öppnar en mapp i appen hittar du en praktisk uppsättning åtgärder tillgängliga genom att trycka på "..."-knappen i skärmens övre högra hörn.  
 Här är en beskrivning av dessa åtgärder:
 
-- **Välja**: Aktivera filvalläge. Det här läget gör att du kan välja en eller flera filer i mappen, vilket gör det enkelt att utföra åtgärder på valda objekt.
+- **Välj**: Aktivera filvalläge. Det här läget gör att du kan välja en eller flera filer i mappen, vilket gör det enkelt att utföra åtgärder på valda objekt.
 - **Ny mapp**: Skapa en ny mapp i den aktuella mappen. Den här funktionen låter dig organisera dina filer och hålla ditt bibliotek välstrukturerat.
 - **Aktivera offline-läge**: Aktivera offline-läge för den aktuella mappen. Offline-läge går bortom enkel nedladdning; det övervakar aktivt mappen för ändringar. Om du lägger till nya filer i mappen online, laddar appen automatiskt ner dessa filer till din enhet. Det säkerställer att ditt lokala bibliotek hålls uppdaterat med ändringar på servern.
 - **Ladda upp filer**: Ladda upp filer från din enhet till online-mappen. Den här åtgärden låter dig överföra filer till molnet eller servern, vilket gör dem tillgängliga varifrån som helst.
@@ -207,7 +207,7 @@ Här är en beskrivning av dessa åtgärder:
 
 När du behöver hantera flera filer i din molnlagring på Evermusic kan du använda valläge för att effektivisera dina åtgärder. Följ dessa steg för effektiv filhantering:
 
-- **Aktivera valläge**: Öppna appen på din enhet och navigera till avsnittet som innehåller din molnlagring. Leta efter det övre högra hörnet där du hittar "..."-knappen (ellips). Tryck på den och välj menyobjektet "Välja" för att aktivera valläge.
+- **Aktivera valläge**: Öppna appen på din enhet och navigera till avsnittet som innehåller din molnlagring. Leta efter det övre högra hörnet där du hittar "..."-knappen (ellips). Tryck på den och välj menyobjektet "Välj" för att aktivera valläge.
 - **Välj filer**: Du märker att kryssrutor visas bredvid varje fil eller mapp i listan. Välj en eller flera filer eller mappar genom att trycka på kryssrutorna bredvid dem.
 - **Utför olika åtgärder**: När du har valt de filer eller mappar du vill hantera har du tillgång till flera åtgärder anpassade till dina behov:
 
@@ -242,7 +242,7 @@ Om listan med åtgärder överskrider det tillgängliga skärmutrymmet, bläddra
 
 För varje mapp i din molnlagring har du olika åtgärder tillgängliga. För att komma åt dessa alternativ, tryck helt enkelt på ellipsikonen "..." bredvid mappens titel. Om du inte ser alla åtgärder, bläddra ner för att visa fler val. Här är de tillgängliga åtgärderna:
 
-- **Spela alla**: Ersätt den aktuella spelarkön med alla objekt från den valda mappen.
+- **Spela allt**: Ersätt den aktuella spelarkön med alla objekt från den valda mappen.
 - **Spela nästa**: Lägg till hela mappen längst upp i spelarkön, precis efter det aktuella spåret.
 - **Spela senare**: Lägg till mappens innehåll längst ned i spelarkön.
 - **Lägg till i musikbibliotek**: Den här åtgärden inkluderar mappens innehåll sömlöst i ditt musikbibliotek, vilket gör det lättillgängligt och snyggt organiserat efter artist, album, genre eller kompositör.
@@ -258,7 +258,7 @@ För varje mapp i din molnlagring har du olika åtgärder tillgängliga. För at
 ## Snabbåtkomst
 
 Snabbåtkomstavsnittet finns längst upp på skärmen. Det ger dig snabb åtkomst till dina favorit- och nyligen öppnade filer från anslutna molntjänster.
-Varje gång du öppnar en fil eller mapp från molnet läggs den till i listan "Senast öppnade". För att rensa den här listan, öppna "Senaste", tryck på knappen "Fler åtgärder" och välj "Ta bort lista." Du kan också markera djupt kapslade mappar som Favoriter för att komma åt dem snabbt utan att gräva igenom katalogstrukturen.
+Varje gång du öppnar en fil eller mapp från molnet läggs den till i listan "Senaste". För att rensa den här listan, öppna "Senaste", tryck på knappen "Fler åtgärder" och välj "Ta bort lista." Du kan också markera djupt kapslade mappar som Favoriter för att komma åt dem snabbt utan att gräva igenom katalogstrukturen.
 
 ## Andra tjänster
 

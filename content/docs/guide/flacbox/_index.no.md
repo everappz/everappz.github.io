@@ -39,7 +39,7 @@ Flacbox har smart buffring for jevn strømming og en innebygd nedlastingsbehandl
 
 ### Automatisk Organisert Musikkbibliotek
 
-Når du importerer lydspor, skanner Flacbox metadataene og organiserer dem i et oversiktlig musikkbibliotek — gruppert etter Sanger, Uspilte sanger, Album, Albumartister, Artister, Sjangre og Komponister. Bruk den innebygde søkefunksjonen til å finne hva som helst på sekunder, filtrer etter kilde (online sky / frakoblet / enhet) og velg mellom Enkel / Gruppert / Tabbed biblioteksoppsett. For biblioteker med blandede «various artists»-kompillasjoner gir Flacbox dedikerte visninger for Alle album / Eksklusive album / Soloalbum for å vise de riktige resultatene uten støy.
+Når du importerer lydspor, skanner Flacbox metadataene og organiserer dem i et oversiktlig musikkbibliotek — gruppert etter Sanger, Uspilte sanger, Album, Albumartister, Artister, Sjangre og Komponister. Bruk den innebygde søkefunksjonen til å finne hva som helst på sekunder, filtrer etter kilde (online sky / frakoblet / enhet) og velg mellom Enkel / Fanebasert biblioteksoppsett. For biblioteker med blandede «various artists»-kompillasjoner gir Flacbox dedikerte visninger for Alle album / Eksklusive album / Soloalbum for å vise de riktige resultatene uten støy.
 
 ### Fiks Metadata og Tagg Musikken Din
 

@@ -134,7 +134,7 @@ readingTime: 3
 
 ### 2. Импортируйте плейлист
 
-Нажмите **Add Playlist**, затем выберите **Import Playlist**.
+Нажмите кнопку **плюс (+)**, затем выберите **Импортировать плейлист**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Нажмите Import Playlist для добавления скачанного M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Evermusic может получить доступ к файлам только 
 
 После подключения папки найдите и выберите файл `.m3u`.
 
-Нажмите **Done** для подтверждения выбора.
+Нажмите **Готово** для подтверждения выбора.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Выберите файл M3U плейлиста из папки" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

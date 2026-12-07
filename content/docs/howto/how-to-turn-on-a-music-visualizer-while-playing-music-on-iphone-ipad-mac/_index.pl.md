@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Krótka odpowiedź:** [Evermusic](/products/evermusic) i [Flacbox](/products/flacbox) mają pełnoekranowy **wizualizator muzyki**, który maluje ruchome, kolorowe wizualizacje w rytm Twojej muzyki. Otwórz go z ekranu odtwarzacza **Teraz odtwarzane** (**⋯ Więcej > Wizualizacja**) lub z **Ustawienia > Wizualizacja**, a następnie wybierz preset lub **Auto** i dotknij **Rozpocznij wizualizację**. Na ekranie wizualizatora dotknij raz, aby pokazać lub ukryć elementy sterujące, i użyj strzałek **Poprzedni** i **Następny**, aby zmienić wygląd. Korzysta on ze znanego silnika **Milkdrop (projectM)** z **500 presetami**, renderuje z użyciem **OpenGL** i działa na **iPhone, iPad i Mac**. Kroki są takie same w obu aplikacjach. Pełne kroki znajdziesz poniżej.
+**Krótka odpowiedź:** [Evermusic](/products/evermusic) i [Flacbox](/products/flacbox) mają pełnoekranowy **wizualizator muzyki**, który maluje ruchome, kolorowe wizualizacje w rytm Twojej muzyki. Otwórz go z ekranu odtwarzacza **Teraz odtwarzane** (**⋯ Więcej > Wizualizacja**) lub z **Ustawienia > Wizualizacja**, a następnie wybierz preset lub **Automatycznie** i dotknij **Rozpocznij wizualizację**. Na ekranie wizualizatora dotknij raz, aby pokazać lub ukryć elementy sterujące, i użyj strzałek **Poprzedni** i **Dalej**, aby zmienić wygląd. Korzysta on ze znanego silnika **Milkdrop (projectM)** z **500 presetami**, renderuje z użyciem **OpenGL** i działa na **iPhone, iPad i Mac**. Kroki są takie same w obu aplikacjach. Pełne kroki znajdziesz poniżej.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Wizualizator muzyki: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,10 +42,10 @@ Tak czy inaczej, trafiasz do **selektora presetów**.
 
 Selektor presetów to prosta lista, na której wybierasz, jak wizualizator się rozpocznie:
 
-- **Auto** znajduje się na górze listy. Wybierz je, aby pozwolić aplikacji samodzielnie przechodzić przez presety, zmieniając na nowy co **30 sekund** z płynnym **przenikaniem**. To najłatwiejszy sposób, aby cieszyć się pokazem, niczego nie dotykając.
+- **Automatycznie** znajduje się na górze listy. Wybierz je, aby pozwolić aplikacji samodzielnie przechodzić przez presety, zmieniając na nowy co **30 sekund** z płynnym **przenikaniem**. To najłatwiejszy sposób, aby cieszyć się pokazem, niczego nie dotykając.
 - **Dowolny nazwany preset** (lista jest posortowana według nazwy) uruchamia wizualizator na tym dokładnym wyglądzie. Ostatnio użyty preset jest zapamiętywany i wyróżniany, więc łatwo go ponownie znaleźć.
 
-Gdy dokonasz wyboru, dotknij **Rozpocznij wizualizację**, a rozpocznie się pełnoekranowy pokaz. Jak ujmuje to aplikacja: *«Wybierz preset, aby od niego rozpocząć, lub użyj trybu Auto, który przechodzi przez presety, przełączając co 30 sekund z płynnym przenikaniem.»*
+Gdy dokonasz wyboru, dotknij **Rozpocznij wizualizację**, a rozpocznie się pełnoekranowy pokaz. Jak ujmuje to aplikacja: *«Wybierz preset, aby od niego rozpocząć, lub użyj trybu Auto, który losowo przełącza presety co 30 sekund z płynnym przenikaniem.»*
 
 ## Elementy sterujące na ekranie wizualizatora
 
@@ -54,7 +54,7 @@ Wizualizator działa na pełnym ekranie, więc nic nie przeszkadza w oglądaniu 
 Gdy elementy sterujące są widoczne, zobaczysz:
 
 - **Tytuł presetu i licznik (na górze, na środku).** Nazwa bieżącego presetu, z licznikiem pod spodem, na przykład **429 / 500**, więc zawsze wiesz, który oglądasz i ile ich jest. Na powyższym zrzucie ekranu bieżący preset to **Starfield Sectors**.
-- **Strzałki Poprzedni i Następny (na dole).** Dotknij **Następny (>)**, aby przejść do następnego wyglądu, lub **Poprzedni (<)**, aby cofnąć. To pozwala ręcznie przeglądać presety, aż znajdziesz taki, który pokochasz.
+- **Strzałki Poprzedni i Następny (na dole).** Dotknij **Dalej (>)**, aby przejść do następnego wyglądu, lub **Poprzedni (<)**, aby cofnąć. To pozwala ręcznie przeglądać presety, aż znajdziesz taki, który pokochasz.
 - **Przycisk Zamknij (w rogu na górze).** Dotknij go, aby opuścić wizualizator i wrócić do aplikacji.
 
 Ekran również **pozostaje aktywny**, gdy wizualizator jest włączony, więc nie przygaśnie ani nie zablokuje się w trakcie pokazu.
@@ -63,8 +63,8 @@ Ekran również **pozostaje aktywny**, gdy wizualizator jest włączony, więc n
 
 Masz dwa łatwe sposoby na zmianę wyglądu:
 
-1. **Ręcznie.** Dotknij ekranu, aby pokazać elementy sterujące, a następnie użyj strzałek **Poprzedni** i **Następny**, aby przechodzić przez presety pojedynczo. Tytuł i licznik na górze aktualizują się w miarę przeglądania, a aplikacja zapamiętuje ostatni preset, na którym się zatrzymałeś, na następny raz.
-2. **Automatycznie.** Uruchom wizualizator w trybie **Auto** (z selektora presetów). Aplikacja przechodzi wtedy przez presety za Ciebie, przełączając co **30 sekund** z delikatnym przenikaniem, więc pokaz sam się zmienia.
+1. **Ręcznie.** Dotknij ekranu, aby pokazać elementy sterujące, a następnie użyj strzałek **Poprzedni** i **Dalej**, aby przechodzić przez presety pojedynczo. Tytuł i licznik na górze aktualizują się w miarę przeglądania, a aplikacja zapamiętuje ostatni preset, na którym się zatrzymałeś, na następny raz.
+2. **Automatycznie.** Uruchom wizualizator w trybie **Automatycznie** (z selektora presetów). Aplikacja przechodzi wtedy przez presety za Ciebie, przełączając co **30 sekund** z delikatnym przenikaniem, więc pokaz sam się zmienia.
 
 ## iPhone, iPad i Mac
 
@@ -86,7 +86,7 @@ Tak czy inaczej, wizualizacje reagują na dokładnie ten dźwięk, który odtwar
 ## FAQ
 
 {{% ls-details title="Jak włączyć wizualizator w Evermusic lub Flacbox?" closed="true" %}}
-Otwórz odtwarzacz Teraz odtwarzane, dotknij przycisku ⋯ (Więcej) i wybierz Wizualizacja. Możesz go również otworzyć z Ustawienia > Wizualizacja. Następnie wybierz preset (lub Auto) i dotknij Rozpocznij wizualizację. Kroki są takie same w obu aplikacjach.
+Otwórz odtwarzacz Teraz odtwarzane, dotknij przycisku ⋯ (Więcej) i wybierz Wizualizacja. Możesz go również otworzyć z Ustawienia > Wizualizacja. Następnie wybierz preset (lub Automatycznie) i dotknij Rozpocznij wizualizację. Kroki są takie same w obu aplikacjach.
 {{% /ls-details %}}
 
 {{% ls-details title="Na czym oparty jest wizualizator?" closed="true" %}}

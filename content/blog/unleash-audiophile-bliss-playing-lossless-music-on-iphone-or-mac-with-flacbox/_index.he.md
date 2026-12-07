@@ -32,7 +32,7 @@ authors:
 
 - **FLAC / ALAC**: איכות CD ב-16-bit/44.1 kHz, hi-res עד 24-bit/192 kHz ומעלה
 - **DSD**: משתמש בקצבי דגימה גבוהים במיוחד (DSD64, DSD128, DSD256), פותח במקור עבור Super Audio CD
-- **WAV / AIFF**: אודיו lossless לא דחוס
+- **WAV / AIFF**: אודיו lossless לא דחסו
 
 ## כיצד לנגן קבצי FLAC באייפון
 
@@ -42,7 +42,7 @@ authors:
 
 - **iTunes File Sharing** — גררו קבצים מ-Finder ב-Mac
 - **Wi-Fi Drive** — העלו מכל דפדפן באותה רשת
-- **אחסון ענן** — חברו Google Drive, Dropbox, iCloud, WebDAV ועוד
+- **אחסון בענן** — חברו Google Drive, Dropbox, iCloud, WebDAV ועוד
 - **כוננים חיצוניים** — חברו דרך מתאם Lightning או USB-C
 
 Flacbox סורק אוטומטית מטא-נתונים ומארגן את הספרייה שלכם לפי אלבום, אמן וז׳אנר. הוא שומר רצועות במטמון מקומי להשמעה לא מקוונת, כך שספריית ה-lossless שלכם עובדת ללא חיבור אינטרנט.
@@ -86,7 +86,7 @@ Flacbox תומך ביותר מ-120 פורמטי אודיו. הנה הנפוצי�
 - Flacbox מאנדקס אוטומטית את כל קבצי האודיו הנתמכים
 - התחברו ל-NAS או שרתים ביתיים דרך SMB, WebDAV ו-DLNA
 - השתמשו באקולייזר 10 פסים עם הגדרות מותאמות אישית
-- השמעה ללא הפסקות עבור אלבומים חיים ומיקסים רציפים
+- השמעה ללא הפסקות עברו אלבומים חיים ומיקסים רציפים
 - פלט ברזולוציה גבוהה דרך DAC חיצוני USB או Thunderbolt
 
 ![](/blog/unleash-audiophile-bliss-playing-lossless-music-on-iphone-or-mac-with-flacbox/21260c_20809f29717e4bc5a8dccaa47f070550~mv2.png)

@@ -25,9 +25,9 @@ Sur cet écran, vous pouvez connecter toutes les sources contenant votre musique
 ## Se connecter au stockage en nuage
 
 - Ouvrez l'onglet **Connexions**.
-- Sélectionnez **Se connecter au stockage en nuage** dans le menu.
+- Sélectionnez **Connecter un stockage cloud** dans le menu.
 - Choisissez un service de stockage en nuage dans la liste.
-- Saisissez vos identifiants sur la page d'autorisation officielle fournie par le fournisseur de nuage, puis appuyez sur **Fait**.
+- Saisissez vos identifiants sur la page d'autorisation officielle fournie par le fournisseur de nuage, puis appuyez sur **OK**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — Ajouter un service de stockage en nuage" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Si vous rencontrez des problèmes, vérifiez votre connexion internet et vos ide
 
 ## Services de stockage en nuage, serveurs multimédias et protocoles pris en charge
 
-Flacbox prend en charge un éventail exceptionnellement large de sources pour votre musique. Tout ce qui suit fonctionne depuis un seul écran **Se connecter au stockage en nuage**.
+Flacbox prend en charge un éventail exceptionnellement large de sources pour votre musique. Tout ce qui suit fonctionne depuis un seul écran **Connecter un stockage cloud**.
 
 **Stockage en nuage personnel :** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -73,7 +73,7 @@ Vous pouvez également déconnecter le compte cloud depuis l'application elle-m�
 - **Appuyez sur le bouton «&nbsp;...&nbsp;»** à côté du titre du service pour ouvrir les options supplémentaires :
   - **Renommer** — modifier le nom du service cloud tel qu'il apparaît dans votre liste.
   - **Paramètres** — modifier la configuration ou les données d'authentification. Vous devrez parfois réautoriser le service cloud si le jeton d'autorisation a expiré.
-  - **Se déconnecter** — rompre complètement la connexion entre l'application et le service cloud. Cela supprime de la bibliothèque musicale de l'application toutes les chansons associées à ce service, mais les laisse intactes sur le serveur.
+  - **Déconnecter** — rompre complètement la connexion entre l'application et le service cloud. Cela supprime de la bibliothèque musicale de l'application toutes les chansons associées à ce service, mais les laisse intactes sur le serveur.
 
 ## Se connecter à un ordinateur ou un NAS
 
@@ -81,13 +81,13 @@ Vous pouvez également connecter votre ordinateur, votre NAS personnel ou d'autr
 
 ## Se connecter à un ordinateur via SMB
 
-- Appuyez sur **Se connecter au stockage en nuage → SMB**.
+- Appuyez sur **Connecter un stockage cloud → SMB**.
 - Saisissez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format `smb://adresse-ip-ordinateur/nom-dossier-partage`.
 - Choisissez la version du protocole : **Auto**, **SMB1** ou **SMB2**.
 - Saisissez votre identifiant et votre mot de passe (si nécessaire).
-- Appuyez sur **Fait**.
+- Appuyez sur **OK**.
 
-Si la connexion est réussie, vous verrez le stockage connecté dans la section **Stockage en nuage**. Un tutoriel complet sur la façon de connecter votre Mac ou PC via SMB est disponible [ici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+Si la connexion est réussie, vous verrez le stockage connecté dans la section **Stockage cloud**. Un tutoriel complet sur la façon de connecter votre Mac ou PC via SMB est disponible [ici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Se connecter à un NAS via WebDAV
 
@@ -101,27 +101,27 @@ Vous pouvez également partager une bibliothèque musicale située sur votre PC 
 
 ## Se connecter à un NAS ou serveur via FTP, FTPS ou SFTP
 
-Flacbox prend également en charge les protocoles de transfert de fichiers classiques. Pour connecter un serveur via FTP ou FTPS, appuyez sur **Se connecter au stockage en nuage → FTP**, saisissez l'URL de l'hôte au format `ftp://nom-serveur` (ou `ftps://nom-serveur` pour une connexion chiffrée), indiquez vos identifiants, puis appuyez sur **Fait**. Pour **SFTP** (SSH File Transfer Protocol), choisissez **SFTP** et fournissez soit un mot de passe, soit une paire de clés SSH. Ces deux options fonctionnent avec les NAS, les hôtes Linux et tout serveur disposant d'un démon FTP / FTPS / SSH.
+Flacbox prend également en charge les protocoles de transfert de fichiers classiques. Pour connecter un serveur via FTP ou FTPS, appuyez sur **Connecter un stockage cloud → FTP**, saisissez l'URL de l'hôte au format `ftp://nom-serveur` (ou `ftps://nom-serveur` pour une connexion chiffrée), indiquez vos identifiants, puis appuyez sur **OK**. Pour **SFTP** (SSH File Transfer Protocol), choisissez **SFTP** et fournissez soit un mot de passe, soit une paire de clés SSH. Ces deux options fonctionnent avec les NAS, les hôtes Linux et tout serveur disposant d'un démon FTP / FTPS / SSH.
 
 ## Se connecter à un partage NFS
 
-Flacbox inclut la prise en charge de **NFS** (Network File System) — pratique pour les hôtes Linux, les serveurs BSD et les NAS qui préfèrent exposer leurs bibliothèques musicales via NFS plutôt que SMB. Sélectionnez **NFS** dans le menu **Se connecter au stockage en nuage**, saisissez l'adresse du serveur et le chemin exporté, puis appuyez sur **Fait**.
+Flacbox inclut la prise en charge de **NFS** (Network File System) — pratique pour les hôtes Linux, les serveurs BSD et les NAS qui préfèrent exposer leurs bibliothèques musicales via NFS plutôt que SMB. Sélectionnez **NFS** dans le menu **Connecter un stockage cloud**, saisissez l'adresse du serveur et le chemin exporté, puis appuyez sur **OK**.
 
 ## Connecter un serveur Plex Media
 
-Flacbox peut se connecter directement à un Plex Media Server et parcourir votre bibliothèque musicale par Artistes, Albums, Genres et Listes de lecture. Appuyez sur **Se connecter au stockage en nuage → Plex**, connectez-vous avec votre compte Plex, choisissez un serveur, et la bibliothèque apparaît aux côtés de vos services cloud. Les serveurs Plex sur le même réseau local sont également découverts automatiquement dans la section **Appareils disponibles**.
+Flacbox peut se connecter directement à un Plex Media Server et parcourir votre bibliothèque musicale par Artistes, Albums, Genres et Playlists. Appuyez sur **Connecter un stockage cloud → Plex**, connectez-vous avec votre compte Plex, choisissez un serveur, et la bibliothèque apparaît aux côtés de vos services cloud. Les serveurs Plex sur le même réseau local sont également découverts automatiquement dans la section **Appareils disponibles**.
 
 ## Connecter un serveur Jellyfin ou Emby
 
-**Jellyfin** (open source) et **Emby** (commercial) fonctionnent tous les deux nativement dans Flacbox. Appuyez sur **Se connecter au stockage en nuage → Jellyfin** ou **Emby**, saisissez l'URL de votre serveur (par exemple `http://ip-serveur:8096`) et vos identifiants, et votre bibliothèque musicale est prête à être diffusée. Comme pour Plex, les bibliothèques sur le réseau local sont listées automatiquement dans **Appareils disponibles**.
+**Jellyfin** (open source) et **Emby** (commercial) fonctionnent tous les deux nativement dans Flacbox. Appuyez sur **Connecter un stockage cloud → Jellyfin** ou **Emby**, saisissez l'URL de votre serveur (par exemple `http://ip-serveur:8096`) et vos identifiants, et votre bibliothèque musicale est prête à être diffusée. Comme pour Plex, les bibliothèques sur le réseau local sont listées automatiquement dans **Appareils disponibles**.
 
 ## Connecter un serveur Subsonic ou Navidrome
 
-Flacbox parle le protocole Subsonic API, ce qui signifie qu'il fonctionne avec **Subsonic** lui-même, **Navidrome**, et tout autre serveur compatible Subsonic — y compris Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Appuyez sur **Se connecter au stockage en nuage → Subsonic**, saisissez l'URL du serveur et vos identifiants, et la bibliothèque apparaît dans l'écran Connexions. C'est la façon la plus simple de donner à Flacbox accès à une collection musicale auto-hébergée sans exposer le partage de fichiers sous-jacent.
+Flacbox parle le protocole Subsonic API, ce qui signifie qu'il fonctionne avec **Subsonic** lui-même, **Navidrome**, et tout autre serveur compatible Subsonic — y compris Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Appuyez sur **Connecter un stockage cloud → Subsonic**, saisissez l'URL du serveur et vos identifiants, et la bibliothèque apparaît dans l'écran Connexions. C'est la façon la plus simple de donner à Flacbox accès à une collection musicale auto-hébergée sans exposer le partage de fichiers sous-jacent.
 
 ## Se connecter au stockage objet compatible S3
 
-Pour les auto-hébergeurs et les audiophiles utilisant le stockage en nuage, Flacbox inclut un connecteur compatible S3. Appuyez sur **Se connecter au stockage en nuage → Stockage S3**, puis saisissez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du bucket. Cela fonctionne avec AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces et tout autre service exposant un point de terminaison S3-API.
+Pour les auto-hébergeurs et les audiophiles utilisant le stockage en nuage, Flacbox inclut un connecteur compatible S3. Appuyez sur **Connecter un stockage cloud → Stockage S3**, puis saisissez l'URL du point de terminaison, la région, la clé d'accès, la clé secrète et le nom du bucket. Cela fonctionne avec AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces et tout autre service exposant un point de terminaison S3-API.
 
 ## Appareils disponibles
 
@@ -144,7 +144,7 @@ Wi-Fi Drive est une technologie pratique qui permet des transferts de fichiers s
 ### Activer Wi-Fi Drive
 
 - Ouvrez l'application et accédez à l'onglet **Connexions**.
-- Sélectionnez **Se connecter via Wi-Fi** pour accéder à l'écran principal de Wi-Fi Drive.
+- Sélectionnez **Se connecter en utilisant le Wi-Fi** pour accéder à l'écran principal de Wi-Fi Drive.
 - (Optionnel) Définissez un nom d'utilisateur et un mot de passe pour le serveur web intégré afin de protéger l'accès.
 - Appuyez sur **Démarrer Wi-Fi Drive** pour activer Wi-Fi Drive.
 
@@ -191,9 +191,9 @@ Une fois que vous avez connecté un service de stockage en nuage, appuyez sur so
 La barre d'outils supérieure, située sous la barre de navigation, offre plusieurs actions utiles pour un accès facile. Vous pouvez l'afficher ou la masquer d'un simple geste de balayage vers le bas.
 
 - **Rechercher** — effectuer une recherche rapide dans le répertoire actuel, ce qui facilite la localisation de fichiers ou dossiers spécifiques.
-- **Reprendre la lecture** — si activée dans les paramètres de l'application, cette option restaure la file de l'audio player et la dernière position média pour le dossier actuel. Un moyen pratique de reprendre là où vous vous étiez arrêté.
-- **Tout lire** — parcourt le dossier actuel et ses sous-dossiers, puis ajoute tous les fichiers audio trouvés à une nouvelle file de l'audio player. Utile pour lire toutes les pistes d'un répertoire.
-- **Tout mélanger** — comme Tout lire, mais mélange les fichiers avant de les ajouter à la file de l'audio player. Idéal pour redécouvrir un ancien dossier de musique.
+- **Continuer la lecture** — si activée dans les paramètres de l'application, cette option restaure la file de l'audio player et la dernière position média pour le dossier actuel. Un moyen pratique de reprendre là où vous vous étiez arrêté.
+- **Lire tout** — parcourt le dossier actuel et ses sous-dossiers, puis ajoute tous les fichiers audio trouvés à une nouvelle file de l'audio player. Utile pour lire toutes les pistes d'un répertoire.
+- **Tout lire en aléatoire** — comme Lire tout, mais mélange les fichiers avant de les ajouter à la file de l'audio player. Idéal pour redécouvrir un ancien dossier de musique.
 
 ## Options de dossier
 
@@ -213,7 +213,7 @@ Lorsque vous devez gérer plusieurs fichiers dans votre stockage en nuage, utili
 
 - **Activer le mode de sélection** — appuyez sur le bouton **«&nbsp;...&nbsp;»** dans le coin supérieur droit et choisissez **Sélectionner**.
 - **Choisir des fichiers** — des cases à cocher apparaissent à côté de chaque fichier et dossier. Appuyez pour sélectionner un ou plusieurs éléments.
-- **Effectuer des actions** — une fois les fichiers ou dossiers sélectionnés, vous aurez accès à Lire ensuite, Lire plus tard, Ajouter à la bibliothèque musicale, Ajouter à une liste de lecture, Copier, Téléverser, Déplacer, Renommer et Supprimer.
+- **Effectuer des actions** — une fois les fichiers ou dossiers sélectionnés, vous aurez accès à Lire ensuite, Lire plus tard, Ajouter à la bibliothèque, Ajouter à la playlist, Copier, Téléverser, Déplacer, Renommer et Supprimer.
 
 Si vous préférez utiliser le stockage en nuage connecté en lecture seule (pour éviter les suppressions accidentelles), activez Paramètres → Gestionnaire de fichiers → Modifier les fichiers en ligne → Désactivé pour masquer toutes les opérations destructives de l'interface.
 
@@ -223,8 +223,8 @@ Appuyez sur l'icône **«&nbsp;...&nbsp;»** près du titre d'un fichier pour af
 
 - **Lire ensuite** — insérer le fichier en haut de la file de l'audio player, afin qu'il soit lu juste après la piste actuelle.
 - **Lire plus tard** — ajouter le fichier en bas de la file de l'audio player.
-- **Ajouter à la bibliothèque musicale** — intégrer le fichier dans votre bibliothèque musicale, organisée par artiste, album, genre ou compositeur.
-- **Ajouter à une liste de lecture** — ajouter le fichier à une liste de lecture existante ou en créer une nouvelle.
+- **Ajouter à la bibliothèque** — intégrer le fichier dans votre bibliothèque musicale, organisée par artiste, album, genre ou compositeur.
+- **Ajouter à la playlist** — ajouter le fichier à une liste de lecture existante ou en créer une nouvelle.
 - **Modifier les balises audio** — ouvrir l'éditeur de balises intégré pour modifier les métadonnées. Pour les fichiers en ligne, la piste est temporairement téléchargée, modifiée, puis retéléversée après confirmation.
 - **Ajouter aux favoris** — ajouter le fichier à vos favoris pour un accès rapide.
 - **Télécharger** — télécharger le fichier ou le dossier sur votre appareil pour une utilisation hors ligne.
@@ -246,14 +246,14 @@ Pour chaque dossier de votre stockage en nuage, de nombreuses actions sont dispo
 - **Tout lire** — remplacer la file actuelle de l'audio player par tous les éléments du dossier sélectionné.
 - **Lire ensuite** — ajouter l'intégralité du dossier en haut de la file de l'audio player.
 - **Lire plus tard** — ajouter le contenu du dossier en bas de la file de l'audio player.
-- **Ajouter à la bibliothèque musicale** — intégrer le contenu du dossier dans votre bibliothèque musicale.
-- **Ajouter à une liste de lecture** — ajouter l'intégralité du dossier à une liste de lecture. Vous avez également la possibilité de créer une nouvelle liste de lecture dont le nom est automatiquement tiré du nom du dossier.
+- **Ajouter à la bibliothèque** — intégrer le contenu du dossier dans votre bibliothèque musicale.
+- **Ajouter à la playlist** — ajouter l'intégralité du dossier à une liste de lecture. Vous avez également la possibilité de créer une nouvelle liste de lecture dont le nom est automatiquement tiré du nom du dossier.
 - **Ajouter aux favoris** — ajouter le dossier à vos favoris pour un accès rapide.
 - **Activer le mode hors ligne** — au-delà d'un simple téléchargement, cette option surveille continuellement le dossier pour détecter les nouveaux fichiers et les télécharge automatiquement au fur et à mesure qu'ils apparaissent en ligne.
 - **Télécharger** — télécharger tout le contenu du dossier sur votre appareil pour un accès hors ligne.
 - **Renommer** — renommer le dossier directement sur le stockage distant.
 - **Déplacer** — déplacer le dossier vers un autre emplacement dans votre stockage en nuage.
-- **Archiver (ZIP)** — regrouper le contenu du dossier dans un seul fichier ZIP (fonctionnalité Premium).
+- **Ajouter à l'archive** — regrouper le contenu du dossier dans un seul fichier ZIP (fonctionnalité Premium).
 - **Supprimer** — supprimer définitivement le dossier et son contenu de votre stockage en nuage. **Cette action est irréversible.**
 
 ## Accès rapide

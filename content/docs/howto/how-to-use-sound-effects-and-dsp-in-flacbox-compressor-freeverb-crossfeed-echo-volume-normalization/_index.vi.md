@@ -1,8 +1,8 @@
 ---
 title: "Cách sử dụng Hiệu ứng âm thanh và DSP trong Flacbox: Compressor, Freeverb, Crossfeed, Echo, Chuẩn hóa âm lượng và nhiều hơn nữa"
 date: 2026-07-24
-description: "Hướng dẫn đầy đủ về âm thanh Flacbox trên iPhone, iPad và Mac. Tìm hiểu cách hoạt động của công cụ BASS, nó phát thêm những định dạng nào (bao gồm nhạc MOD, nhạc tracker và DSD), và chính xác từng hiệu ứng, từng thanh trượt và từng cài đặt sẵn làm gì với âm thanh của bạn, cùng bộ chỉnh âm 10 dải và chuỗi DSP tùy chỉnh."
-keywords: ["hiệu ứng âm thanh Flacbox", "giải thích cài đặt sẵn Flacbox", "công cụ BASS Flacbox", "thư viện âm thanh BASS iOS", "trình phát nhạc MOD iPhone", "trình phát nhạc tracker iOS", "phát MOD XM IT S3M iPhone", "trình phát DSD iOS", "trình phát FLAC iPhone", "trình phát nhạc lossless iOS", "cài đặt sẵn bộ chỉnh âm Flacbox", "bộ chỉnh âm 10 dải iPhone", "chuẩn hóa âm lượng iPhone", "EBU R128 iOS", "chuẩn hóa độ ồn trình phát nhạc", "crossfeed tai nghe iOS", "bs2b crossfeed", "cài đặt sẵn compressor trình phát nhạc", "freeverb reverb iOS", "echo delay trình phát nhạc", "chuỗi DSP trình phát nhạc", "tăng bass iPhone", "cách thêm hiệu ứng vào nhạc Flacbox", "cài đặt bộ chỉnh âm tốt nhất iPhone"]
+description: "Hướng dẫn đầy đủ về âm thanh Flacbox trên iPhone, iPad và Mac. Tìm hiểu cách hoạt động của bộ máy BASS, nó phát thêm những định dạng nào (bao gồm nhạc MOD, nhạc tracker và DSD), và chính xác từng hiệu ứng, từng thanh trượt và từng cài đặt sẵn làm gì với âm thanh của bạn, cùng bộ chỉnh âm 10 dải và chuỗi DSP tùy chỉnh."
+keywords: ["hiệu ứng âm thanh Flacbox", "giải thích cài đặt sẵn Flacbox", "bộ máy BASS Flacbox", "thư viện âm thanh BASS iOS", "trình phát nhạc MOD iPhone", "trình phát nhạc tracker iOS", "phát MOD XM IT S3M iPhone", "trình phát DSD iOS", "trình phát FLAC iPhone", "trình phát nhạc lossless iOS", "cài đặt sẵn bộ chỉnh âm Flacbox", "bộ chỉnh âm 10 dải iPhone", "chuẩn hóa âm lượng iPhone", "EBU R128 iOS", "chuẩn hóa độ ồn trình phát nhạc", "crossfeed tai nghe iOS", "bs2b crossfeed", "cài đặt sẵn compressor trình phát nhạc", "freeverb reverb iOS", "echo delay trình phát nhạc", "chuỗi DSP trình phát nhạc", "tăng bass iPhone", "cách thêm hiệu ứng vào nhạc Flacbox", "cài đặt bộ chỉnh âm tốt nhất iPhone"]
 tags: ["Flacbox", "Hiệu ứng âm thanh", "Hướng dẫn", "BASS", "Bộ chỉnh âm", "Tăng Bass", "Compressor", "Freeverb", "Crossfeed", "Echo", "Chuẩn hóa âm lượng", "EBU R128", "Nhạc MOD", "Nhạc Tracker", "DSD", "FLAC", "DSP", "Tai nghe", "Cài đặt sẵn"]
 readingTime: 30
 ---
@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Câu trả lời ngắn gọn:** Trong Flacbox bạn chọn một **Công cụ phát** trong **Cài đặt > Trình phát âm thanh**: **Standard** (công cụ hệ thống của Apple), **Universal** (công cụ FFmpeg), hoặc **Sound FX** (**công cụ BASS™**). Công cụ bạn chọn quyết định định dạng tệp nào phát được, nên lựa chọn này rất quan trọng. Công cụ **Sound FX** phát thêm những định dạng mà hầu hết ứng dụng iPhone bỏ qua (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc **MOD và tracker** cũ như MOD, XM, IT và S3M), và đây là công cụ duy nhất cung cấp các công cụ âm thanh: **bộ chỉnh âm 10 dải**, **Chuẩn hóa âm lượng**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, và một **chuỗi DSP** tự dựng. Vậy nên để dùng các hiệu ứng trong hướng dẫn này, hãy đặt Công cụ phát của bạn thành **Sound FX** trước. Mỗi công cụ đều có sẵn các **cài đặt sẵn**. Mở chúng trong **Cài đặt > Trình phát âm thanh** (Hiệu ứng âm thanh, Bộ chỉnh âm, Xử lý tín hiệu), hoặc chạm nút **⋯ (Thêm)** trên trình phát và chọn **Hiệu ứng âm thanh**. Không có thao tác nào ở đây làm thay đổi tệp của bạn.
+**Câu trả lời ngắn gọn:** Trong Flacbox bạn chọn một **Bộ máy phát lại** trong **Cài đặt > Trình phát âm thanh > Chung**: **Tiêu chuẩn** (bộ máy hệ thống của Apple), **Phổ quát** (bộ máy FFmpeg), hoặc **Hiệu ứng âm thanh** (**bộ máy BASS™**). Bộ máy bạn chọn quyết định định dạng tệp nào phát được, nên lựa chọn này rất quan trọng. Bộ máy **Hiệu ứng âm thanh** phát thêm những định dạng mà hầu hết ứng dụng iPhone bỏ qua (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc **MOD và tracker** cũ như MOD, XM, IT và S3M), và đây là bộ máy duy nhất cung cấp các hiệu ứng âm thanh và chuỗi DSP: **Chuẩn hóa âm lượng**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, và một **chuỗi DSP** tự dựng. Vậy nên để dùng các hiệu ứng trong hướng dẫn này, hãy đặt Bộ máy phát lại của bạn thành **Hiệu ứng âm thanh** trước. **Bộ cân bằng 10 dải** hoạt động với mọi bộ máy. Mỗi công cụ đều có sẵn các **cài đặt sẵn**. Mở chúng trong **Cài đặt > Trình phát âm thanh** (Hiệu ứng âm thanh, Bộ cân bằng âm thanh, Xử lý tín hiệu), hoặc chạm nút **⋯ (Thêm)** trên trình phát và chọn **Hiệu ứng âm thanh**. Không có thao tác nào ở đây làm thay đổi tệp của bạn.
 
 > Phần giải thích thanh trượt và cài đặt sẵn dưới đây chính là những mô tả ngắn mà Flacbox hiển thị cho bạn trong ứng dụng, kết hợp thêm một chút bối cảnh để bạn có bức tranh đầy đủ trước khi chạm.
 
@@ -21,25 +21,25 @@ Mọi công cụ đều hoạt động theo cùng một cách:
 
 1. **Bật nó lên.** Mỗi hiệu ứng có công tắc bật/tắt riêng. Ban đầu tất cả đều tắt. Bạn có thể bật bao nhiêu tùy thích cùng lúc.
 2. **Chọn một cài đặt sẵn.** Cài đặt sẵn là một thiết lập có sẵn. Chạm vào một cái và âm thanh thay đổi ngay lập tức. Hướng dẫn này liệt kê **mọi** cài đặt sẵn làm gì.
-3. **Tinh chỉnh (tùy chọn).** Mở các thanh trượt để điều chỉnh bằng tay. Ngay khi bạn di chuyển một thanh trượt, hiệu ứng hiển thị **Manual**, để bạn biết mình đã rời khỏi cài đặt sẵn. Mỗi thanh trượt đều có nút đặt lại.
+3. **Tinh chỉnh (tùy chọn).** Mở các thanh trượt để điều chỉnh bằng tay. Ngay khi bạn di chuyển một thanh trượt, hiệu ứng hiển thị **Thủ công**, để bạn biết mình đã rời khỏi cài đặt sẵn. Mỗi thanh trượt đều có nút đặt lại.
 
 Không có gì được lưu vào tệp của bạn. Đây là các hiệu ứng trực tiếp. Tắt một hiệu ứng và âm thanh gốc của bạn trở lại ngay lập tức.
 
-## Chọn Công cụ phát của bạn (Sound FX có các hiệu ứng)
+## Chọn Bộ máy phát lại của bạn (bộ máy Hiệu ứng âm thanh có các hiệu ứng)
 
-Flacbox không trộn lẫn các công cụ với nhau. Bạn chọn **một** trong **Cài đặt > Trình phát âm thanh > Công cụ phát**, và công cụ bạn chọn quyết định định dạng tệp nào bạn phát được và liệu các hiệu ứng có khả dụng hay không. Có ba lựa chọn, hiển thị trong ứng dụng với những tên chính xác sau:
+Flacbox không trộn lẫn các bộ máy với nhau. Bạn chọn **một** trong **Cài đặt > Trình phát âm thanh > Chung > Bộ máy phát lại**, và bộ máy bạn chọn quyết định định dạng tệp nào bạn phát được và liệu các hiệu ứng có khả dụng hay không. Có ba lựa chọn, hiển thị trong ứng dụng với những tên chính xác sau:
 
-1. **Standard.** Công cụ hệ thống tích hợp của Apple. Dùng giải mã phần cứng để tiết kiệm pin hơn.
-2. **Universal.** Công cụ FFmpeg, mở được một loạt định dạng rất rộng.
-3. **Sound FX.** **Công cụ BASS™**. Nó phát các tệp lossless và độ phân giải cao với độ chính xác đầy đủ, thêm nhạc module (tracker), và cung cấp mọi hiệu ứng, bộ chỉnh âm 10 dải và chuỗi DSP trong hướng dẫn này.
+1. **Tiêu chuẩn.** Bộ máy hệ thống tích hợp của Apple. Dùng giải mã phần cứng để tiết kiệm pin hơn.
+2. **Phổ quát.** Bộ máy FFmpeg, mở được một loạt định dạng rất rộng.
+3. **Hiệu ứng âm thanh.** **Bộ máy BASS™**. Nó phát các tệp lossless và độ phân giải cao với độ chính xác đầy đủ, thêm nhạc module (tracker), và cung cấp mọi hiệu ứng và chuỗi DSP trong hướng dẫn này.
 
-Vì mỗi công cụ hỗ trợ một tập định dạng riêng, những tệp bạn phát được sẽ thay đổi theo công cụ bạn chọn. Quan trọng hơn, các hiệu ứng, bộ chỉnh âm và chuỗi DSP chỉ hoạt động **với** công cụ **Sound FX**, nên hãy chọn nó trước nếu bạn muốn dùng chúng.
+Vì mỗi bộ máy hỗ trợ một tập định dạng riêng, những tệp bạn phát được sẽ thay đổi theo bộ máy bạn chọn. Quan trọng hơn, các hiệu ứng và chuỗi DSP **chỉ** hoạt động với bộ máy **Hiệu ứng âm thanh**, nên hãy chọn nó trước nếu bạn muốn dùng chúng. Bộ cân bằng hoạt động với cả ba bộ máy.
 
-Sound FX được xây dựng trên **BASS™**, một thư viện âm thanh chuyên nghiệp từ Un4seen Developments. Bạn có thể đọc thêm về nó trên trang chủ tại [un4seen.com](https://www.un4seen.com/).
+Bộ máy Hiệu ứng âm thanh được xây dựng trên **BASS™**, một thư viện âm thanh chuyên nghiệp từ Un4seen Developments. Bạn có thể đọc thêm về nó trên trang chủ tại [un4seen.com](https://www.un4seen.com/).
 
-## Định dạng nhạc: Công cụ Sound FX (BASS™) thêm những gì (Bao gồm nhạc MOD và Tracker)
+## Định dạng nhạc: Bộ máy Hiệu ứng âm thanh (BASS™) thêm những gì (Bao gồm nhạc MOD và Tracker)
 
-Khi chọn công cụ **Sound FX (BASS™)**, Flacbox phát các định dạng chuyên biệt dưới đây, bên cạnh những định dạng thường ngày. Đặc biệt nhất là **nhạc module**, còn gọi là **nhạc tracker**. Một tệp module không phải là bản ghi âm thông thường. Nó chứa những âm nhạc cụ nhỏ cùng một «bản nhạc» chỉ dẫn cách phát chúng, và Flacbox dựng lại bài hát trực tiếp từ bản nhạc đó, đúng theo cách các tệp này được thiết kế để phát. Trình phát thông thường không làm được điều này.
+Khi chọn bộ máy **Hiệu ứng âm thanh (BASS™)**, Flacbox phát các định dạng chuyên biệt dưới đây, bên cạnh những định dạng thường ngày. Đặc biệt nhất là **nhạc module**, còn gọi là **nhạc tracker**. Một tệp module không phải là bản ghi âm thông thường. Nó chứa những âm nhạc cụ nhỏ cùng một «bản nhạc» chỉ dẫn cách phát chúng, và Flacbox dựng lại bài hát trực tiếp từ bản nhạc đó, đúng theo cách các tệp này được thiết kế để phát. Trình phát thông thường không làm được điều này.
 
 | Loại nhạc | Định dạng | Nên biết |
 |---|---|---|
@@ -49,25 +49,25 @@ Khi chọn công cụ **Sound FX (BASS™)**, Flacbox phát các định dạng 
 | **DSD độ phân giải cao** | DSF, DFF | Phát trên phần cứng thông thường bằng DSD over PCM. |
 | **Lossy hiện đại** | Opus, Ogg Vorbis, MP3 | Các loại phát trực tuyến và tải xuống thông thường. |
 
-Công cụ Sound FX cũng phát các định dạng Apple phổ biến (AAC, ALAC, M4A, WAV, AIFF) và luồng trực tiếp, nên các hiệu ứng và bộ chỉnh âm cũng hoạt động trên những định dạng đó.
+Bộ máy Hiệu ứng âm thanh cũng phát các định dạng Apple phổ biến (AAC, ALAC, M4A, WAV, AIFF) và luồng trực tiếp, nên các hiệu ứng và bộ cân bằng cũng hoạt động trên những định dạng đó.
 
-**Vì sao điều này hữu ích cho bạn:** nếu bạn có một tập hợp các album FLAC, các tệp DSD độ phân giải cao và một thư mục các bài tracker MOD hoặc XM cũ, Flacbox phát được tất cả, và bộ chỉnh âm cùng các hiệu ứng hoạt động trên mọi tệp trong số đó.
+**Vì sao điều này hữu ích cho bạn:** nếu bạn có một tập hợp các album FLAC, các tệp DSD độ phân giải cao và một thư mục các bài tracker MOD hoặc XM cũ, Flacbox phát được tất cả, và bộ cân bằng cùng các hiệu ứng hoạt động trên mọi tệp trong số đó.
 
 ## Ba menu bạn sẽ dùng
 
-Flacbox giữ các công cụ âm thanh của nó ở ba nơi, tất cả nằm trong cài đặt trình phát âm thanh. Trước tiên hãy đảm bảo **Công cụ phát** của bạn được đặt thành **Sound FX** (Cài đặt > Trình phát âm thanh > Công cụ phát), vì các hiệu ứng, bộ chỉnh âm và chuỗi DSP chỉ khả dụng với công cụ đó.
+Flacbox giữ các công cụ âm thanh của nó ở ba nơi, tất cả nằm trong cài đặt trình phát âm thanh. Trước tiên hãy đảm bảo **Bộ máy phát lại** của bạn được đặt thành **Hiệu ứng âm thanh** (Cài đặt > Trình phát âm thanh > Chung > Bộ máy phát lại), vì các hiệu ứng và chuỗi DSP chỉ khả dụng với bộ máy đó (bộ cân bằng hoạt động với mọi bộ máy).
 
 - **Hiệu ứng âm thanh** (giá hiệu ứng): mở trình phát, chạm **⋯ (Thêm)**, chạm **Hiệu ứng âm thanh**. Hoặc vào **Cài đặt > Trình phát âm thanh > Hiệu ứng âm thanh**.
-- **Bộ chỉnh âm** (10 dải và các cài đặt sẵn): **Cài đặt > Trình phát âm thanh > Bộ chỉnh âm**.
+- **Bộ cân bằng âm thanh** (10 dải và các cài đặt sẵn): **Cài đặt > Trình phát âm thanh > Bộ cân bằng âm thanh**.
 - **Xử lý tín hiệu** (chuỗi DSP của riêng bạn): **Cài đặt > Trình phát âm thanh > Xử lý tín hiệu**.
 
-Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, và **kích thước bộ đệm** trong **Cài đặt > Trình phát âm thanh**.
+Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, và **kích thước bộ đệm** trong **Cài đặt > Trình phát âm thanh > Chung**.
 
-## Bộ chỉnh âm 10 dải
+## Bộ cân bằng 10 dải
 
 **Nó làm gì:** Thay đổi âm sắc của nhạc, từ bass sâu đến treble sáng. Đây là công cụ tốt nhất để **tăng bass** sạch sẽ hoặc làm phần cao sáng hơn, trong trẻo hơn. Hãy nghĩ về nó như mười núm âm lượng, mỗi núm cho một lát khác nhau của âm thanh. Nâng một dải để đưa phần đó ra trước, hạ nó xuống để kéo lùi lại. Những thay đổi nhỏ vài dB thường nghe hay nhất, và nó hoạt động trên mọi thứ bạn phát.
 
-**Cách hoạt động:** Mười thanh trượt ở **32, 64, 125, 250, 500 Hz và 1, 2, 4, 8, 16 kHz**. Mỗi thanh chạy từ **-12 dB (cắt)** đến **+12 dB (tăng)**. Ngoài ra còn có **Preamplifier** từ **-24 đến +24 dB** cho mức tổng thể. Bạn có thể lưu các cài đặt sẵn của riêng mình và **xuất hoặc nhập** chúng giữa các thiết bị.
+**Cách hoạt động:** Mười thanh trượt ở **32, 64, 125, 250, 500 Hz và 1, 2, 4, 8, 16 kHz**. Mỗi thanh chạy từ **-12 dB (cắt)** đến **+12 dB (tăng)**. Ngoài ra còn có **Bộ tiền khuếch đại** từ **-24 đến +24 dB** cho mức tổng thể. Bạn có thể lưu các cài đặt sẵn của riêng mình và **xuất hoặc nhập** chúng giữa các thiết bị.
 
 **Mỗi cài đặt sẵn tích hợp làm gì (22 cài đặt sẵn):**
 
@@ -96,7 +96,7 @@ Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, v�
 | **Spoken Word** | Nâng dải giọng nói và cắt bass sâu. Làm cho lời nói rõ ràng. |
 | **Vocal Booster** | Đẩy phần giữa nơi giọng hát nằm, cắt xung quanh chúng. Giọng hát nổi bật. |
 
-**Mẹo cho bass:** Bắt đầu với **Bass Booster**, sau đó, nếu nghe đục, hạ Preamplifier xuống 1 đến 2 dB để không có gì bị méo.
+**Mẹo cho bass:** Bắt đầu với **Bass Booster**, sau đó, nếu nghe đục, hạ Bộ tiền khuếch đại xuống 1 đến 2 dB để không có gì bị méo.
 
 ## Chuẩn hóa âm lượng (Độ ồn đồng đều)
 
@@ -192,8 +192,8 @@ Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, v�
 
 | Cài đặt sẵn | Nó làm gì |
 |---|---|
-| **Classic** | Một cú quét wah cân bằng, kinh điển. Điểm khởi đầu tốt cho funk và rock. |
-| **Slow** | Một cú quét chậm, rộng trôi nhẹ lên xuống. Tuyệt cho pad và các nốt dài. |
+| **Classic Wah** | Một cú quét wah cân bằng, kinh điển. Điểm khởi đầu tốt cho funk và rock. |
+| **Slow Sweep** | Một cú quét chậm, rộng trôi nhẹ lên xuống. Tuyệt cho pad và các nốt dài. |
 | **Funky** | Một cú quét nhanh, đầy lực với nhiều chuyển động. Thêm chất nhịp điệu cho guitar và synth. |
 | **Deep** | Một cú quét sâu, rộng bắt đầu từ tần số thấp. Lớn và kịch tính. |
 | **Subtle** | Một chuyển động nhẹ nhàng, kín đáo. Thêm cá tính mà không lấn át âm thanh. |
@@ -267,7 +267,7 @@ Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, v�
 | **Room** | Một tiếng vọng ngắn, tự nhiên, như một phòng nhỏ. Thêm không gian mà không làm nhòe âm thanh. |
 | **Tape** | Các lần lặp ấm, vừa phải nhạt dần từ từ, như một tape delay cũ. |
 | **Dub** | Các lần lặp dài, nặng với feedback mạnh. Lớn, kiểu dub và rộng rãi. |
-| **Ping Pong** | Các tiếng vọng nảy giữa loa trái và phải để tạo hiệu ứng stereo rộng. |
+| **Ping-Pong** | Các tiếng vọng nảy giữa loa trái và phải để tạo hiệu ứng stereo rộng. |
 | **Long** | Các lần lặp chậm, giãn cách rộng kéo dài xa phía sau âm thanh. |
 
 ## Chorus (Âm thanh dày hơn, rộng hơn)
@@ -292,7 +292,7 @@ Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, v�
 | **Ensemble** | Một sự lấp lánh đầy đặn, nhiều lớp làm một nhạc cụ đơn nghe như nhiều cái. |
 | **Vibrato** | Hoàn toàn ướt với tốc độ nhanh, cho một vibrato rung thay vì một chorus tinh tế. |
 | **Wide** | Một sự lấp lánh chậm, rộng mở ra hình ảnh stereo. Rộng rãi và mơ màng. |
-| **Twelve-String** | Một sự lấp lánh sáng, cộng hưởng gợi nhớ một cây guitar mười hai dây. |
+| **12-String** | Một sự lấp lánh sáng, cộng hưởng gợi nhớ một cây guitar mười hai dây. |
 
 ## Distortion (Sạn và cạnh gắt)
 
@@ -318,7 +318,7 @@ Bạn cũng có thể đặt **tần số lấy mẫu đầu ra**, **kênh**, v�
 | **Fuzz** | Một fuzz dày, bão hòa. Nặng và đầy hài âm. |
 | **Metal** | Một âm high-gain chặt, tập trung phần trung cho các âm hung hãn, nặng. |
 | **Screamer** | Một overdrive tăng phần trung xuyên qua, như một tube screamer. |
-| **LoFi** | Một distortion băng hẹp, nghiền nát cho một cá tính lo-fi sạn. |
+| **Lo-Fi** | Một distortion băng hẹp, nghiền nát cho một cá tính lo-fi sạn. |
 
 ## Rotate (Stereo xoay)
 
@@ -373,7 +373,7 @@ Ngoài các hiệu ứng có sẵn, Flacbox cho phép bạn tự dựng chuỗi 
 
 **Thứ tự quan trọng**: một bộ lọc trước một distortion nghe khác với cùng bộ lọc đó sau nó. Bạn cũng có thể hướng toàn bộ chuỗi vào **Tất cả các kênh**, **Kênh trái**, hoặc **Kênh phải**.
 
-Dưới đây là mọi khối, cùng văn bản của chính ứng dụng cho từng thanh trượt và từng cài đặt sẵn.
+Dưới đây là các khối được dùng nhiều nhất, cùng văn bản của chính ứng dụng cho từng thanh trượt và từng cài đặt sẵn. Ứng dụng có thêm một vài khối nữa ngoài những gì hướng dẫn này đề cập.
 
 ### Gain (Điều chỉnh mức)
 
@@ -447,14 +447,14 @@ Nâng hoặc hạ mức tại một điểm trong chuỗi.
 
 | Cài đặt sẵn | Nó làm gì |
 |---|---|
-| **Mains Hum 60** | Loại bỏ tiếng ù điện 60 Hz (điện lưới Bắc Mỹ). Một điểm khởi đầu trung tính. |
-| **Mains Hum 50** | Loại bỏ tiếng ù điện 50 Hz (điện lưới châu Âu và khác). |
+| **Hum 60 Hz** | Loại bỏ tiếng ù điện 60 Hz (điện lưới Bắc Mỹ). Một điểm khởi đầu trung tính. |
+| **Hum 50 Hz** | Loại bỏ tiếng ù điện 50 Hz (điện lưới châu Âu và khác). |
 | **Rumble** | Cắt một tiếng ù hoặc cộng hưởng tần số thấp mà không làm mỏng toàn bộ phần đáy. |
 | **Mud** | Múc ra bùn phần thấp-trung cho một âm thanh sạch hơn, rõ hơn. |
 | **Boxy** | Loại bỏ một tiếng vang hộp ở phần trung. |
 | **Harsh** | Thuần hóa một đỉnh chói, xuyên thấu ở phần trên-trung. |
 
-### Peaking (Dải EQ tham số)
+### Parametric EQ (Dải Peaking)
 
 | Điều khiển | Nó làm gì | Phạm vi (mặc định) |
 |---|---|---|
@@ -528,12 +528,12 @@ Nâng hoặc hạ mức tại một điểm trong chuỗi.
 | Điều khiển | Nó làm gì | Phạm vi (mặc định) |
 |---|---|---|
 | **Bit depth** | Đặt bao nhiêu bit mô tả mỗi mẫu. Ít bit hơn nghĩa là các bước thô hơn và nhiều nhiễu lượng tử hóa hơn, cho một âm số giòn, sạn. | 1 đến 16 bit (16) |
-| **Sample rate** | Giảm lấy mẫu âm thanh. Ở một trăm phần trăm tần số không bị đụng tới; hạ nó xuống để giữ mỗi mẫu lâu hơn, làm mờ phần cao và thêm một cạnh chói, có aliasing. | 1% đến 100% (100%) |
+| **Tần số mẫu** | Giảm lấy mẫu âm thanh. Ở một trăm phần trăm tần số không bị đụng tới; hạ nó xuống để giữ mỗi mẫu lâu hơn, làm mờ phần cao và thêm một cạnh chói, có aliasing. | 1% đến 100% (100%) |
 
 | Cài đặt sẵn | Nó làm gì |
 |---|---|
 | **Vintage** | Một sự sụt chất lượng tinh tế, như một máy lấy mẫu số thời kỳ đầu. |
-| **LoFi** | Lo-fi 8-bit, nửa tần số kinh điển. Hạt và hoài cổ. |
+| **Lo-Fi** | Lo-fi 8-bit, nửa tần số kinh điển. Hạt và hoài cổ. |
 | **Crunch** | Nghiền nặng hơn với một cạnh giòn nghe được. |
 | **Gritty** | Thô và sạn. Các bước giữa các mức rõ ràng. |
 | **Destroy** | Giảm cực đoan. Chói, vỡ, hầu như không nhận ra. |
@@ -572,7 +572,7 @@ Nâng hoặc hạ mức tại một điểm trong chuỗi.
 
 | Điều khiển | Nó làm gì | Phạm vi (mặc định) |
 |---|---|---|
-| **Time** | Đặt khoảng cách trước mỗi tiếng vọng. Thời gian ngắn cho một slapback chặt; thời gian dài hơn giãn cách các lần lặp xa hơn. | 0.01 đến 2 s (0.25) |
+| **Thời gian** | Đặt khoảng cách trước mỗi tiếng vọng. Thời gian ngắn cho một slapback chặt; thời gian dài hơn giãn cách các lần lặp xa hơn. | 0.01 đến 2 s (0.25) |
 | **Feedback** | Đặt bao nhiêu của mỗi tiếng vọng được đưa trở lại. Giá trị thấp cho một lần lặp duy nhất; giá trị cao hơn dựng một chuỗi tiếng vọng dài, kéo dài. | 0 đến 0.95 (0.4) |
 | **Mix** | Trộn các tiếng vọng vào với bản gốc. Ở không phần trăm bạn chỉ nghe tín hiệu khô; ở một trăm phần trăm chỉ nghe các tiếng vọng. | 0% đến 100% (0%) |
 
@@ -602,11 +602,11 @@ Nâng hoặc hạ mức tại một điểm trong chuỗi.
 
 ## Mọi thứ hoạt động thế nào bên trong (Phiên bản đơn giản)
 
-- **Công cụ:** bạn chọn một trong Cài đặt > Trình phát âm thanh > Công cụ phát: **Standard** (hệ thống), **Universal** (FFmpeg), hoặc **Sound FX** (**công cụ BASS™** từ [Un4seen Developments](https://www.un4seen.com/)). Công cụ bạn chọn quyết định định dạng nào phát được, và các hiệu ứng, bộ chỉnh âm và chuỗi DSP chỉ chạy trong công cụ Sound FX.
-- **Định dạng:** công cụ BASS™ thêm FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc module (tracker) bên trên các định dạng hệ thống và FFmpeg.
-- **Hiệu ứng:** bộ chỉnh âm, compressor, và hầu hết các hiệu ứng dùng các add-on hiệu ứng BASS™. Freeverb là reverb Freeverb. Chorus, Flanger, và Distortion dùng các hiệu ứng kiểu DirectX kinh điển với điều khiển riêng của chúng.
+- **Bộ máy:** bạn chọn một trong Cài đặt > Trình phát âm thanh > Chung > Bộ máy phát lại: **Tiêu chuẩn** (hệ thống), **Phổ quát** (FFmpeg), hoặc **Hiệu ứng âm thanh** (**bộ máy BASS™** từ [Un4seen Developments](https://www.un4seen.com/)). Bộ máy bạn chọn quyết định định dạng nào phát được, và các hiệu ứng và chuỗi DSP chỉ chạy trong bộ máy Hiệu ứng âm thanh. Bộ cân bằng hoạt động trong mọi bộ máy.
+- **Định dạng:** bộ máy BASS™ thêm FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc module (tracker) bên trên các định dạng hệ thống và FFmpeg.
+- **Hiệu ứng:** bộ cân bằng, compressor, và hầu hết các hiệu ứng dùng các add-on hiệu ứng BASS™. Freeverb là reverb Freeverb. Chorus, Flanger, và Distortion dùng các hiệu ứng kiểu DirectX kinh điển với điều khiển riêng của chúng.
 - **Chuẩn hóa âm lượng:** một bộ cân bằng độ ồn **EBU R128** trực tiếp (chuẩn độ ồn dùng trong phát sóng và phát trực tuyến).
-- **Crossfeed:** crossfeed **bs2b (Bauer)**, chạy bên trong công cụ BASS™.
+- **Crossfeed:** crossfeed **bs2b (Bauer)**, chạy bên trong bộ máy BASS™.
 - **Chuỗi DSP:** các khối tùy chỉnh của bạn, áp dụng theo đúng thứ tự bạn đặt, trên tất cả các kênh hoặc chỉ một bên.
 - **Đầu ra:** bạn có thể đặt tần số lấy mẫu, số kênh, và kích thước bộ đệm để khớp với thiết bị của bạn.
 
@@ -621,11 +621,11 @@ Vì tất cả những điều này chạy trực tiếp khi nhạc phát, các 
 
 **Nghe thường ngày**
 
-- **Nhiều bass hơn, sạch sẽ:** Bộ chỉnh âm > Bass Booster, rồi hạ Preamplifier 1 đến 2 dB. Hoặc thêm một DSP Low Shelf ở Bass Boost.
+- **Nhiều bass hơn, sạch sẽ:** Bộ cân bằng > Bass Booster, rồi hạ Bộ tiền khuếch đại 1 đến 2 dB. Hoặc thêm một DSP Low Shelf ở Bass Boost.
 - **Âm lượng đều trên một danh sách phát hỗn hợp:** Chuẩn hóa âm lượng > Standard, cộng với Compressor > Soft.
 - **Đánh bóng tổng thể nhẹ nhàng:** Compressor > Transparent, cộng với Chuẩn hóa âm lượng > Light.
-- **Giọng hát rõ hơn:** Bộ chỉnh âm > Vocal Booster, hoặc một khối DSP Peaking ở Vocal Boost.
-- **Âm đầy đặn hơn trên loa điện thoại nhỏ:** Bộ chỉnh âm > Small Speakers.
+- **Giọng hát rõ hơn:** Bộ cân bằng > Vocal Booster, hoặc một khối DSP Parametric EQ ở Vocal Boost.
+- **Âm đầy đặn hơn trên loa điện thoại nhỏ:** Bộ cân bằng > Small Speakers.
 
 **Tai nghe**
 
@@ -637,40 +637,40 @@ Vì tất cả những điều này chạy trực tiếp khi nhạc phát, các 
 **Thời gian yên tĩnh và âm thanh nói**
 
 - **Nghe yên tĩnh khuya:** Chuẩn hóa âm lượng > Night, cộng với Compressor > Late Night.
-- **Podcast và sách nói:** Compressor > Voice / Podcast, cộng với Bộ chỉnh âm > Spoken Word.
+- **Podcast và sách nói:** Compressor > Voice / Podcast, cộng với Bộ cân bằng > Spoken Word.
 - **Âm to nhất, đều nhất trong một chiếc xe ồn ào:** Chuẩn hóa âm lượng > Strong, cộng với Compressor > Heavy.
 
 **Sửa vấn đề**
 
-- **Thuần hóa một bản ghi chói, sáng:** Bộ chỉnh âm > Treble Reducer, hoặc một khối DSP Peaking ở Tame Harsh.
-- **Loại bỏ tiếng ù điện:** chuỗi DSP > Notch > Mains Hum 60 (hoặc Mains Hum 50 ở châu Âu).
+- **Thuần hóa một bản ghi chói, sáng:** Bộ cân bằng > Treble Reducer, hoặc một khối DSP Parametric EQ ở Tame Harsh.
+- **Loại bỏ tiếng ù điện:** chuỗi DSP > Notch > Hum 60 Hz (hoặc Hum 50 Hz ở châu Âu).
 - **Bass chặt hơn, sạch hơn:** DSP High Pass > Tighten, để cắt phần thấp ù.
-- **Ít ù hơn trong một bản mix nặng bass:** DSP Low Shelf > Trim Bass, hoặc Peaking > De-Boom.
+- **Ít ù hơn trong một bản mix nặng bass:** DSP Low Shelf > Trim Bass, hoặc Parametric EQ > De-Boom.
 
 **Sáng tạo và vui**
 
 - **Cảm giác ấm, rộng rãi:** Freeverb > Hall, giữ thấp.
 - **Guitar mơ màng, rộng rãi:** Chorus > Wide, cộng với Echo > Long.
-- **Lo-fi hoài cổ:** chuỗi DSP > Bit Crusher (LoFi) vào Soft Clip (Warm).
+- **Lo-fi hoài cổ:** chuỗi DSP > Bit Crusher (Lo-Fi) vào Soft Clip (Warm).
 - **Chuyển động funky trên các bản electronic:** Auto Wah > Funky, hoặc Phaser > Fast.
 - **Cú quét máy bay phản lực kinh điển:** Flanger > Jet.
 
 ## Câu hỏi thường gặp
 
-{{% ls-details title="Flacbox dùng công cụ âm thanh nào?" closed="true" %}}
-Bạn chọn một Công cụ phát trong Cài đặt > Trình phát âm thanh: Standard (công cụ hệ thống của Apple), Universal (công cụ FFmpeg), hoặc Sound FX (công cụ BASS™ từ Un4seen Developments, un4seen.com). Công cụ bạn chọn quyết định định dạng tệp nào phát được. Sound FX là công cụ phát các định dạng bổ sung như FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc MOD hoặc tracker, và đây là công cụ duy nhất cung cấp các hiệu ứng trực tiếp, bộ chỉnh âm 10 dải, và chuỗi DSP. Để dùng các hiệu ứng, hãy đặt Công cụ phát thành Sound FX.
+{{% ls-details title="Flacbox dùng bộ máy âm thanh nào?" closed="true" %}}
+Bạn chọn một Bộ máy phát lại trong Cài đặt > Trình phát âm thanh > Chung: Tiêu chuẩn (bộ máy hệ thống của Apple), Phổ quát (bộ máy FFmpeg), hoặc Hiệu ứng âm thanh (bộ máy BASS™ từ Un4seen Developments, un4seen.com). Bộ máy bạn chọn quyết định định dạng tệp nào phát được. Hiệu ứng âm thanh là bộ máy phát các định dạng bổ sung như FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, và nhạc MOD hoặc tracker, và đây là bộ máy duy nhất cung cấp các hiệu ứng trực tiếp và chuỗi DSP. Bộ cân bằng 10 dải hoạt động với mọi bộ máy. Để dùng các hiệu ứng, hãy đặt Bộ máy phát lại thành Hiệu ứng âm thanh.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có phát được MOD, XM, IT, và nhạc tracker hoặc module khác không?" closed="true" %}}
-Có. Công cụ BASS™ có một trình phát module tích hợp tải các tệp MOD, XM, IT, S3M, MTM, UMX, và MO3 và dựng lại bài hát trực tiếp từ các pattern và âm nhạc cụ của nó, đúng theo cách nhạc tracker được thiết kế để phát. Các trình phát iPhone thông thường không làm được điều này. Các hiệu ứng và bộ chỉnh âm cũng hoạt động trên nhạc module.
+Có. Bộ máy BASS™ có một trình phát module tích hợp tải các tệp MOD, XM, IT, S3M, MTM, UMX, và MO3 và dựng lại bài hát trực tiếp từ các pattern và âm nhạc cụ của nó, đúng theo cách nhạc tracker được thiết kế để phát. Các trình phát iPhone thông thường không làm được điều này. Các hiệu ứng và bộ cân bằng cũng hoạt động trên nhạc module.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có hỗ trợ DSD và các tệp độ phân giải cao không?" closed="true" %}}
-Có. Flacbox phát các tệp DSD (DSF và DFF) qua công cụ BASS™ bằng DSD over PCM để chúng hoạt động trên phần cứng đầu ra thông thường, cùng với FLAC, WavPack, Monkey's Audio (APE), Musepack, và TrueAudio cho phát lossless.
+Có. Flacbox phát các tệp DSD (DSF và DFF) qua bộ máy BASS™ bằng DSD over PCM để chúng hoạt động trên phần cứng đầu ra thông thường, cùng với FLAC, WavPack, Monkey's Audio (APE), Musepack, và TrueAudio cho phát lossless.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có những hiệu ứng âm thanh nào?" closed="true" %}}
-Một bộ chỉnh âm 10 dải, Chuẩn hóa âm lượng, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate, và Crossfeed, cùng một chuỗi DSP tự dựng với các bộ lọc, thềm, gain, soft clip, bit crusher, ring modulator, tremolo, delay, và stereo width. Mỗi cái là riêng biệt và có thể kết hợp với những cái khác.
+Một bộ cân bằng 10 dải, Chuẩn hóa âm lượng, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate, và Crossfeed, cùng một chuỗi DSP tự dựng với các bộ lọc, thềm, gain, soft clip, bit crusher, ring modulator, tremolo, delay, và stereo width. Mỗi cái là riêng biệt và có thể kết hợp với những cái khác.
 {{% /ls-details %}}
 
 {{% ls-details title="Cài đặt sẵn là gì?" closed="true" %}}
@@ -681,15 +681,15 @@ Cài đặt sẵn là một thiết lập có sẵn cho một hiệu ứng. Thay
 Mở trình phát Now Playing, chạm nút ⋯ (Thêm), và chọn Hiệu ứng âm thanh. Hoặc vào Cài đặt > Trình phát âm thanh > Hiệu ứng âm thanh. Chạm một hiệu ứng, bật công tắc của nó, và chọn một cài đặt sẵn, hoặc mở các thanh trượt để tinh chỉnh.
 {{% /ls-details %}}
 
-{{% ls-details title="Bộ chỉnh âm ở đâu, và cài đặt tốt nhất là gì?" closed="true" %}}
-Vào Cài đặt > Trình phát âm thanh > Bộ chỉnh âm. Nó có 10 dải từ 32 Hz đến 16 kHz, mỗi dải từ -12 đến +12 dB, cùng một Preamplifier từ -24 đến +24 dB và 22 cài đặt sẵn. Để nhiều bass hơn, dùng Bass Booster. Để giọng rõ hơn, dùng Vocal Booster hoặc Pop. Để âm sáng hơn, dùng Treble Booster. Rồi điều chỉnh từng dải theo ý thích.
+{{% ls-details title="Bộ cân bằng ở đâu, và cài đặt tốt nhất là gì?" closed="true" %}}
+Vào Cài đặt > Trình phát âm thanh > Bộ cân bằng âm thanh. Nó có 10 dải từ 32 Hz đến 16 kHz, mỗi dải từ -12 đến +12 dB, cùng một Bộ tiền khuếch đại từ -24 đến +24 dB và 22 cài đặt sẵn. Để nhiều bass hơn, dùng Bass Booster. Để giọng rõ hơn, dùng Vocal Booster hoặc Pop. Để âm sáng hơn, dùng Treble Booster. Rồi điều chỉnh từng dải theo ý thích.
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để tăng bass trong Flacbox?" closed="true" %}}
-Hai cách dễ. Trong Bộ chỉnh âm, chọn Bass Booster (hoặc nâng các dải 32 Hz và 64 Hz vài dB). Hoặc, trong Xử lý tín hiệu, thêm một khối Low Shelf đặt ở Bass Boost. Trong cả hai trường hợp, hạ Preamplifier hoặc thêm một khối Gain 1 đến 2 dB để bass giữ sạch và không bị méo.
+Hai cách dễ. Trong Bộ cân bằng âm thanh, chọn Bass Booster (hoặc nâng các dải 32 Hz và 64 Hz vài dB). Hoặc, trong Xử lý tín hiệu, thêm một khối Low Shelf đặt ở Bass Boost. Trong cả hai trường hợp, hạ Bộ tiền khuếch đại hoặc thêm một khối Gain 1 đến 2 dB để bass giữ sạch và không bị méo.
 {{% /ls-details %}}
 
-{{% ls-details title="Cài đặt sẵn bộ chỉnh âm nào tốt nhất cho nhạc của tôi?" closed="true" %}}
+{{% ls-details title="Cài đặt sẵn bộ cân bằng nào tốt nhất cho nhạc của tôi?" closed="true" %}}
 Rock và Electronic thêm năng lượng với phần thấp và cao mạnh. Acoustic, Jazz, và Classical giữ ấm và tự nhiên. Pop và Vocal Booster đẩy giọng ra trước. Bass Booster và Hip-Hop thêm sức nặng. Deep và Loudness nghe đầy đặn hơn ở âm lượng thấp. Bắt đầu với cái khớp với thể loại của bạn, rồi tinh chỉnh.
 {{% /ls-details %}}
 
@@ -709,8 +709,8 @@ Chuẩn hóa âm lượng khớp độ ồn giữa các bài hát khác nhau. Co
 Nó là một giá tự dựng trong Cài đặt > Trình phát âm thanh > Xử lý tín hiệu. Thêm các khối như bộ lọc, thềm, gain, soft clip, bit crusher, ring modulator, tremolo, delay, và stereo width, đặt chúng theo thứ tự bất kỳ, bật hoặc tắt từng cái, và hướng chuỗi vào tất cả các kênh, trái, hoặc phải. Vì thứ tự quan trọng, bạn có thể thiết kế chính xác âm thanh bạn muốn.
 {{% /ls-details %}}
 
-{{% ls-details title="Sự khác biệt giữa Bộ chỉnh âm, các hiệu ứng, và chuỗi DSP là gì?" closed="true" %}}
-Bộ chỉnh âm là một điều khiển âm sắc 10 dải đơn giản. Các Hiệu ứng âm thanh là các công cụ có sẵn (compressor, reverb, echo, và cứ thế) với các cài đặt sẵn. Chuỗi DSP là nơi bạn tự dựng thứ tự hiệu ứng của mình từ các khối riêng lẻ. Bạn có thể chạy cả ba cùng lúc.
+{{% ls-details title="Sự khác biệt giữa Bộ cân bằng, các hiệu ứng, và chuỗi DSP là gì?" closed="true" %}}
+Bộ cân bằng là một điều khiển âm sắc 10 dải đơn giản. Các Hiệu ứng âm thanh là các công cụ có sẵn (compressor, reverb, echo, và cứ thế) với các cài đặt sẵn. Chuỗi DSP là nơi bạn tự dựng thứ tự hiệu ứng của mình từ các khối riêng lẻ. Bạn có thể chạy cả ba cùng lúc.
 {{% /ls-details %}}
 
 {{% ls-details title="Các hiệu ứng có thay đổi hoặc làm hỏng các tệp nhạc của tôi không?" closed="true" %}}
@@ -718,31 +718,31 @@ Không. Mọi thứ được áp dụng trực tiếp khi nhạc phát. Các t�
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể dùng nhiều hơn một hiệu ứng cùng lúc không?" closed="true" %}}
-Có. Mỗi hiệu ứng có công tắc riêng và không có công tắc chính, nên bất kỳ tổ hợp nào cũng hoạt động. Ví dụ, Chuẩn hóa âm lượng cộng với Compressor cho nghe đều, hoặc Freeverb cộng với Crossfeed trên tai nghe, với bộ chỉnh âm ở trên cùng.
+Có. Mỗi hiệu ứng có công tắc riêng và không có công tắc chính, nên bất kỳ tổ hợp nào cũng hoạt động. Ví dụ, Chuẩn hóa âm lượng cộng với Compressor cho nghe đều, hoặc Freeverb cộng với Crossfeed trên tai nghe, với bộ cân bằng ở trên cùng.
 {{% /ls-details %}}
 
 {{% ls-details title="Tại sao các điều khiển hiệu ứng bị làm mờ?" closed="true" %}}
 Hiệu ứng đang tắt. Bật công tắc của nó ở phần trên của trình chỉnh sửa để dùng các điều khiển. Mọi hiệu ứng đều tắt theo mặc định.
 {{% /ls-details %}}
 
-{{% ls-details title="Nhãn Manual nghĩa là gì?" closed="true" %}}
+{{% ls-details title="Nhãn Thủ công nghĩa là gì?" closed="true" %}}
 Nó nghĩa là bạn đã di chuyển một thanh trượt ra khỏi một cài đặt sẵn, nên hiệu ứng giờ đang dùng các giá trị tùy chỉnh của riêng bạn thay vì một cài đặt sẵn có tên. Mỗi thanh trượt đều có nút đặt lại, và chọn lại một cài đặt sẵn sẽ thay thế các giá trị thủ công của bạn.
 {{% /ls-details %}}
 
-{{% ls-details title="Tôi có thể lưu và chia sẻ các cài đặt sẵn bộ chỉnh âm của mình không?" closed="true" %}}
+{{% ls-details title="Tôi có thể lưu và chia sẻ các cài đặt sẵn bộ cân bằng của mình không?" closed="true" %}}
 Có. Bên cạnh 22 cài đặt sẵn tích hợp, bạn có thể tạo cái của riêng mình, sắp xếp lại chúng, và xuất hoặc nhập chúng để chuyển cài đặt của bạn sang thiết bị khác.
 {{% /ls-details %}}
 
 {{% ls-details title="Các hiệu ứng có hoạt động với CarPlay, phát trực tuyến, và phát nền không?" closed="true" %}}
-Có. Các hiệu ứng chạy bên trong công cụ BASS™, nên chúng áp dụng cho tệp cục bộ, ổ đám mây, máy chủ phương tiện, luồng, và nhạc module, và chúng vẫn hoạt động trong CarPlay và phát nền.
+Có. Các hiệu ứng chạy bên trong bộ máy BASS™, nên chúng áp dụng cho tệp cục bộ, ổ đám mây, máy chủ phương tiện, luồng, và nhạc module, và chúng vẫn hoạt động trong CarPlay và phát nền.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể thay đổi chất lượng đầu ra âm thanh không?" closed="true" %}}
-Có. Trong Cài đặt > Trình phát âm thanh bạn có thể đặt tần số lấy mẫu đầu ra, số kênh, và kích thước bộ đệm để khớp với tai nghe, loa, hoặc DAC của bạn.
+Có. Trong Cài đặt > Trình phát âm thanh > Chung bạn có thể đặt tần số lấy mẫu đầu ra, số kênh, và kích thước bộ đệm để khớp với tai nghe, loa, hoặc DAC của bạn.
 {{% /ls-details %}}
 
 {{% ls-details title="Thiết lập khởi đầu tốt cho tai nghe là gì?" closed="true" %}}
-Bật Chuẩn hóa âm lượng (Standard), thêm một Compressor nhẹ (Soft), chọn một cài đặt sẵn bộ chỉnh âm bạn thích, và bật Crossfeed (Chu Moy hoặc Jan Meier). Để reverb, echo, và distortion tắt trừ khi bạn muốn một âm thanh sáng tạo.
+Bật Chuẩn hóa âm lượng (Standard), thêm một Compressor nhẹ (Soft), chọn một cài đặt sẵn bộ cân bằng bạn thích, và bật Crossfeed (Chu Moy hoặc Jan Meier). Để reverb, echo, và distortion tắt trừ khi bạn muốn một âm thanh sáng tạo.
 {{% /ls-details %}}
 
 ---

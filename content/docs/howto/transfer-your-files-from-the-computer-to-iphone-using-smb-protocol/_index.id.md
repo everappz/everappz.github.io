@@ -63,14 +63,14 @@ Ikuti langkah-langkah ini untuk mengaktifkan akses yang lancar antara komputer d
   width="400"
 >}}
 
-*Jika Komputer Anda Muncul di Bagian "Perangkat yang Tersedia":*
+*Jika Komputer Anda Muncul di Bagian "Perangkat yang tersedia":*
 
-Jika komputer Anda terlihat di bagian "Perangkat yang Tersedia" dan Anda memilih "Semua Orang: Hanya Baca" di langkah sebelumnya, cukup ketuk komputer Anda dan akan terhubung secara otomatis.
+Jika komputer Anda terlihat setelah mengetuk "Perangkat yang tersedia" di bagian "Jaringan lokal" dan Anda memilih "Semua Orang: Hanya Baca" di langkah sebelumnya, cukup ketuk komputer Anda dan akan terhubung secara otomatis.
 
 *Jika Komputer Anda Tidak Muncul Secara Otomatis:*
 
-1. Ketuk "Hubungkan layanan cloud".
-2. Pilih "SMB" di layar "Hubungkan layanan cloud".
+1. Ketuk "Hubungkan penyimpanan cloud".
+2. Pilih "SMB" di layar "Hubungkan penyimpanan cloud".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Jika komputer Anda terlihat di bagian "Perangkat yang Tersedia" dan Anda memilih
   width="400"
 >}}
 
-6. Setelah Anda menghubungkan komputer menggunakan protokol SMB, komputer akan muncul di bagian "Layanan cloud" pada layar "Koneksi".
+6. Setelah Anda menghubungkan komputer menggunakan protokol SMB, komputer akan muncul di bagian "Penyimpanan cloud" pada layar "Koneksi".
 7. Buka layanan yang terhubung dan navigasi ke folder yang diinginkan.
 
   {{< figure

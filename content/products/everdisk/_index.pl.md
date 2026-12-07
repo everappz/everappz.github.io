@@ -400,7 +400,7 @@ Dźwięk odtwarza się z Twoich plików lokalnych, podłączonych folderów, bib
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę oglądać filmy w aplikacji?" closed="true" %}}
-Tak. Dotknij filmu, aby odtworzyć go na pełnym ekranie. Everdisk używa wbudowanego systemowego odtwarzacza wideo, więc masz znajome sterowanie, w tym AirPlay, Picture in Picture i prędkość odtwarzania.<br><br>
+Tak. Dotknij filmu, aby odtworzyć go na pełnym ekranie. Everdisk używa wbudowanego systemowego odtwarzacza wideo, więc masz znajome sterowanie, w tym AirPlay, Obraz w obrazie i prędkość odtwarzania.<br><br>
 
 Filmy odtwarzają się z Twoich plików lokalnych i podłączonych folderów albo strumieniują się prosto z urządzenia, z którym łączysz się na karcie Urządzenia, więc nie musisz najpierw pobierać całego pliku.
 {{% /ls-details %}}

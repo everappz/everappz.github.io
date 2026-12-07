@@ -52,7 +52,7 @@ Tres tipos de contenido, en cualquier combinación:<br><br>
 
 - **Archivos y carpetas** - la carpeta Documentos de la app (compartida por defecto), más cualquier carpeta o archivo individual que añadas con **Añadir carpeta** y **Añadir archivo**.<br>
 - **Fotos y vídeos** - toda tu biblioteca de Fotos con **Permitir acceso a toda la biblioteca de Fotos**, o solo elementos seleccionados con **Añadir fotos**.<br>
-- **Música** - toda tu biblioteca de Música con **Permitir acceso a toda la biblioteca de Música**, o canciones seleccionadas con **Añadir pistas**.<br><br>
+- **Música** - toda tu biblioteca de Música con **Permitir acceso a toda la biblioteca de Música**, o canciones seleccionadas con **Añadir canciones**.<br><br>
 
 Debes seleccionar al menos una cosa antes de que pueda empezar la compartición. Las pistas protegidas (DRM) y las que están solo en la nube no se pueden compartir.
 {{% /ls-details %}}
@@ -79,7 +79,7 @@ Activa **Permitir acceso a toda la biblioteca de Música** (o añade pistas) en 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo veo películas dentro de Everdisk?" closed="true" %}}
-Toca cualquier vídeo - en tus Documentos, una carpeta conectada o un servidor de la pestaña Dispositivos - y se reproduce **a pantalla completa** con el reproductor integrado del sistema, con controles estándar incluidos **AirPlay**, **Picture in Picture** y **velocidad de reproducción**. El audio se reproduce en un **miniplayer** que permanece en la parte inferior de la app con cola, aleatorio y repetición.
+Toca cualquier vídeo - en tus Documentos, una carpeta conectada o un servidor de la pestaña Dispositivos - y se reproduce **a pantalla completa** con el reproductor integrado del sistema, con controles estándar incluidos **AirPlay**, **Imagen dentro de imagen** y **velocidad de reproducción**. El audio se reproduce en un **miniplayer** que permanece en la parte inferior de la app con cola, aleatorio y repetición.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo abro mis archivos en un navegador web?" closed="true" %}}
@@ -170,11 +170,11 @@ Sí. El interruptor **Edición de archivos** en **Ajustes → Compartir → Acce
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo bloqueo un dispositivo que no reconozco?" closed="true" %}}
-En la pantalla **Compartir**, busca el dispositivo en **Quién está conectado**, toca su botón de más acciones y elige **Bloquear este dispositivo**. Gestiona los dispositivos bloqueados en **Ajustes → Compartir → Acceso → Dispositivos bloqueados**, donde puedes desbloquear uno o **Desbloquear todos**.
+En la pantalla **Compartir**, busca el dispositivo en **Quién está conectado**, toca su botón de más acciones y elige **Bloquear este dispositivo**. Gestiona los dispositivos bloqueados en **Ajustes → Compartir → Acceso → Dispositivos bloqueados**, donde puedes desbloquear uno o **Desbloquear todos los dispositivos**.
 {{% /ls-details %}}
 
 {{% ls-details title="Si alguien elimina un archivo compartido, ¿se pierde para siempre?" closed="true" %}}
-No por defecto. Los archivos eliminados van a una papelera recuperable para que puedas recuperarlos. Si prefieres el borrado inmediato sin recuperación, activa **Eliminar archivos permanentemente** en **Ajustes → Gestor de archivos → Eliminar archivos**.
+No por defecto. Los archivos eliminados van a una papelera recuperable para que puedas recuperarlos. Si prefieres el borrado inmediato sin recuperación, activa **Eliminar archivos permanentemente** en **Ajustes → Gestor de archivos → Eliminando archivos**.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Everdisk es privado y seguro?" closed="true" %}}
@@ -251,13 +251,13 @@ Esto protege el **archivo** PDF en sí, que es distinto del **usuario y contrase
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo dibujar o firmar un PDF en Everdisk?" closed="true" %}}
-Sí. Toca un PDF (o una foto) en la pestaña **Documentos** para abrirlo en el visor integrado, luego usa las herramientas de **Anotación** para **dibujar, resaltar, añadir texto y formas, y firmar** con el dedo. Tus cambios se guardan directamente en el archivo.<br><br>
+Sí. Toca un PDF (o una foto) en la pestaña **Documentos** para abrirlo en el visor integrado, luego usa las herramientas de **Marcado** para **dibujar, resaltar, añadir texto y formas, y firmar** con el dedo. Tus cambios se guardan directamente en el archivo.<br><br>
 
 Si quieres hacer que esas marcas sean permanentes para que no se puedan editar después, abre el **••• → Herramientas PDF → Aplanar** del PDF. Para añadir una contraseña, ejecutar OCR, comprimir o editar los datos del documento, usa las otras **Herramientas PDF** (consulta la pregunta de arriba).
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo conectar una carpeta que está en otro sitio de mi dispositivo?" closed="true" %}}
-Sí. En la pestaña **Documentos**, abre el menú ••• y elige **Conectar carpeta**, luego elige cualquier carpeta de tu dispositivo. Aparece arriba con una etiqueta **Conectada** y se puede compartir por la red como cualquier otra carpeta. Usa **Desconectar** desde su Información para desvincularla - la carpeta y los archivos se quedan en tu dispositivo.
+Sí. En la pestaña **Documentos**, abre el menú ••• y elige **Conectar carpeta**, luego elige cualquier carpeta de tu dispositivo. Aparece arriba con una etiqueta **Conectada** y se puede compartir por la red como cualquier otra carpeta. Usa **Desconectar carpeta** desde su menú de más acciones (•••) para desvincularla - la carpeta y los archivos se quedan en tu dispositivo.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puede la gente subir archivos de vuelta a mi dispositivo?" closed="true" %}}
@@ -265,7 +265,7 @@ Sí, cuando **Edición de archivos** está activada. En un navegador web obtiene
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué una foto o un vídeo se transfiere lento?" closed="true" %}}
-Si el **Formato** de Fotos o Vídeos está en **Más compatible** o la **Calidad** es inferior a **Original**, Everdisk convierte cada archivo a medida que se comparte, lo cual es más lento y consume más batería. Pon el **Formato** y la **Calidad** en **Original** en **Ajustes → Compartir** para las transferencias más rápidas, y cambia a Más compatible solo si una TV o navegador concretos no pueden abrir un archivo.
+Si el **Formato** de Fotos o Vídeos está en **Máxima compatibilidad** o la **Calidad** es inferior a **Original**, Everdisk convierte cada archivo a medida que se comparte, lo cual es más lento y consume más batería. Pon el **Formato** y la **Calidad** en **Original** en **Ajustes → Compartir** para las transferencias más rápidas, y cambia a Más compatible solo si una TV o navegador concretos no pueden abrir un archivo.
 {{% /ls-details %}}
 
 {{% ls-details title="Un dispositivo no aparece o no se conecta. ¿Qué puedo revisar?" closed="true" %}}
@@ -288,7 +288,7 @@ Los valores por defecto son **HTTP 80**, **WebDAV 8080**, **SMB 4455** y **FTP 2
 {{% ls-details title="¿Everdisk es gratis, y qué añade Premium?" closed="true" %}}
 Everdisk se descarga **gratis**. Puedes ejecutar los cinco servidores, proteger el acceso con una contraseña, compartir toda tu biblioteca de Fotos y Música, usar el gestor de archivos, escanear a PDF y conectarte a otros servidores. La versión gratuita comparte hasta **5 carpetas** y guarda hasta **10 conexiones de servidor**.<br><br>
 
-Una compra única **Premium de por vida** (no una suscripción) añade: **Carpetas ilimitadas**, **Conexiones ilimitadas**, **Conversión de fotos y vídeos** (calidad distinta de Original), **Cifrado SMB** (SMB3/AES), **Puertos personalizados**, **Inicio automático de la compartición** y **Personalización del dispositivo**.
+Una compra única **Premium de por vida** (no una suscripción) añade: **Carpetas ilimitadas**, **Conexiones ilimitadas**, **Conversión de fotos y vídeos** (calidad distinta de Original), **Configuración avanzada del servidor** (puertos personalizados y cifrado SMB3/AES), **Iniciar compartición automáticamente** y **Personalización del dispositivo**.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Premium es una suscripción? ¿Funciona en mis otros dispositivos?" closed="true" %}}

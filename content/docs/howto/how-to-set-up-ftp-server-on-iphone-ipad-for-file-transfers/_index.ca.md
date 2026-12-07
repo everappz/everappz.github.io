@@ -1,6 +1,6 @@
 ---
 title: "Com configurar un servidor FTP a l'iPhone i l'iPad per transferir arxius"
-description: "Converteix el teu iPhone o iPad en un servidor FTP amb Everdisk i transfereix arxius des d'un Mac, un PC amb Windows, Linux, Android, una app FTP com FileZilla o un altre iPhone per Wi-Fi. Configuració completa, l'adreça i el port ftp, accés de convidats i connexió pas a pas per a cada dispositiu."
+description: "Convertiu el vostre iPhone o iPad en un servidor FTP amb Everdisk i transferiu arxius des d'un Mac, un PC amb Windows, Linux, Android, una app FTP com FileZilla o un altre iPhone per Wi-Fi. Configuració completa, l'adreça i el port ftp, accés de convidats i connexió pas a pas per a cada dispositiu."
 date: 2026-09-19
 tags: ["everdisk", "ftp", "transferència d'arxius", "filezilla", "cyberduck", "iphone", "ipad", "mac", "windows", "wifi"]
 keywords: ["servidor FTP iPhone", "servidor FTP iPad", "com configurar FTP a l'iPhone", "app servidor ftp iphone", "connectar FileZilla a l'iPhone", "Cyberduck iPhone FTP", "transferir arxius iPhone FTP", "ftp iphone a ordinador", "ftp iphone a iphone", "connectar a FTP de l'iPhone des de Windows", "adreça port ftp iphone", "ftp anònim iphone", "compartir arxius iphone ftp", "ftp iphone per a càmera nas"]
@@ -9,141 +9,141 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-FTP és el vell fiable de la transferència d'arxius. Fa dècades que existeix, que és exactament per què és tan útil: gairebé tot el que pot parlar amb un servidor l'entén. Càmeres, televisors intel·ligents, routers, unitats de xarxa, eines d'automatització i totes les apps FTP d'escriptori parlen FTP. Amb [Everdisk](/products/everdisk) pots fer funcionar un servidor FTP al teu iPhone o iPad, de manera que el telèfon esdevé un lloc al qual aquests dispositius i apps es poden connectar i moure arxius.
+FTP és el vell fiable de la transferència d'arxius. Fa dècades que existeix, que és exactament per què és tan útil: gairebé tot el que pot parlar amb un servidor l'entén. Càmeres, televisors intel·ligents, routers, unitats de xarxa, eines d'automatització i totes les apps FTP d'escriptori parlen FTP. Amb [Everdisk](/products/everdisk) podeu fer funcionar un servidor FTP al vostre iPhone o iPad, de manera que el telèfon esdevé un lloc al qual aquests dispositius i apps es poden connectar i moure arxius.
 
-Recorre a l'FTP quan les altres opcions no encaixen, per exemple un dispositiu més antic o una app que només sap connectar-se per FTP. Aquesta guia cobreix la configuració i com connectar-te des d'un Mac, Windows, una app FTP, Linux, Android i un segon iPhone.
+Recorreu a l'FTP quan les altres opcions no encaixen, per exemple un dispositiu més antic o una app que només sap connectar-se per FTP. Aquesta guia cobreix la configuració i com connectar-vos des d'un Mac, Windows, una app FTP, Linux, Android i un segon iPhone.
 
-## Què necessites
+## Què necessiteu
 
 - Un iPhone o iPad amb [Everdisk](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) instal·lat.
 - Un ordinador, app o dispositiu a la **mateixa xarxa Wi-Fi**.
-- Els arxius que vols compartir, a la carpeta Documents d'Everdisk o a carpetes que afegeixis.
+- Els arxius que voleu compartir, a la carpeta Documents d'Everdisk o a carpetes que afegiu.
 
-## Configura el servidor FTP a Everdisk
+## Configureu el servidor FTP a Everdisk
 
-### Pas 1: Tria què compartir i defineix l'accés
+### Pas 1: Trieu què compartir i definiu l'accés
 
-Obre Everdisk, ves a la pestanya **Compartició** i toca **Què compartir**. La carpeta Documents es comparteix per defecte. Afegeix-ne més amb **Afegeix una carpeta** i **Afegeix un fitxer**.
+Obriu Everdisk, aneu a la pestanya **Compartició** i toqueu **Què compartir**. La carpeta Documents es comparteix per defecte. Afegiu-ne més amb **Afegeix una carpeta** i **Afegeix un fitxer**.
 
-Obre **Configuració**, després **Compartició** i després **Accés**. Activa **Edició de fitxers** si vols que la gent pugi, canviï de nom i elimini, o desactiva-la per permetre només baixades. Defineix un **Inici de sessió** i una **Contrasenya** si vols un inici de sessió, o deixa'ls buits perquè qualsevol es pugui connectar com a convidat.
+Obriu **Configuració**, després **Compartició** i després **Accés**. Activeu **Edició de fitxers** si voleu que la gent pugi, canviï de nom i elimini, o desactiveu-la per permetre només baixades. Definiu un **Inici de sessió** i una **Contrasenya** si voleu un inici de sessió, o deixeu-los buits perquè qualsevol es pugui connectar com a convidat.
 
-### Pas 2: Activa el servidor FTP
+### Pas 2: Activeu el servidor FTP
 
-Ves a **Configuració**, després a **Compartició** i després a **Connexions**, i activa **Altres aplicacions i dispositius**. Aquest és el servidor FTP (porta l'etiqueta FTP).
+Aneu a **Configuració**, després a **Compartició** i després a **Connexions**, i activeu **Altres aplicacions i dispositius**. Aquest és el servidor FTP (porta l'etiqueta FTP).
 
-### Pas 3: Comença a compartir i anota l'adreça
+### Pas 3: Comenceu a compartir i anoteu l'adreça
 
-Torna a la pestanya **Compartició** i toca **Iniciar**. La secció **Com connectar-se** mostra l'adreça FTP. Té aquest aspecte:
+Torneu a la pestanya **Compartició** i toqueu **Inicia**. La secció **Com connectar-se** mostra l'adreça FTP. Té aquest aspecte:
 
 ```
 ftp://192.168.1.20:2121
 ```
 
-El número després dels dos punts és el **port**, que és **2121** per defecte. La primera part és l'adreça del teu iPhone a la Wi-Fi, així que la teva serà diferent. Mantén Everdisk obert a la pantalla mentre hi hagi un dispositiu connectat.
+El número després dels dos punts és el **port**, que és **2121** per defecte. La primera part és l'adreça del vostre iPhone a la Wi-Fi, així que la vostra serà diferent. Manteniu Everdisk obert a la pantalla mentre hi hagi un dispositiu connectat.
 
-## Connecta't des d'un Mac
+## Connecteu-vos des d'un Mac
 
-1. Obre el **Finder**, tria **Anar**, després **Connectar al servidor** (o prem **Command i K**).
-2. Escriu l'adreça FTP que es mostra a Everdisk, per exemple `ftp://192.168.1.20:2121`.
-3. Fes clic a **Connectar**, després tria **Convidat** o introdueix el teu **Inici de sessió** i **Contrasenya**.
+1. Obriu el **Finder**, trieu **Anar**, després **Connectar al servidor** (o premeu **Command i K**).
+2. Escriviu l'adreça FTP que es mostra a Everdisk, per exemple `ftp://192.168.1.20:2121`.
+3. Feu clic a **Connectar**, després trieu **Convidat** o introduïu el vostre **Inici de sessió** i **Contrasenya**.
 
-El Finder munta la compartició FTP perquè puguis explorar i copiar arxius al teu Mac. Tingues en compte que el Finder obre l'FTP com a només lectura. Quan vulguis pujar des d'un Mac, fes servir una app FTP com es descriu més avall.
+El Finder munta la compartició FTP perquè pugueu explorar i copiar arxius al vostre Mac. Tingueu en compte que el Finder obre l'FTP com a només lectura. Quan vulgueu pujar des d'un Mac, feu servir una app FTP com es descriu més avall.
 
-## Connecta't des de Windows
+## Connecteu-vos des de Windows
 
-1. Obre l'**Explorador d'arxius** i fes clic a la barra d'adreces de dalt.
-2. Escriu l'adreça FTP d'Everdisk, per exemple `ftp://192.168.1.20:2121`, i prem **Retorn**.
-3. Introdueix el teu **Inici de sessió** i **Contrasenya** si n'has definit un, o continua com a convidat.
+1. Obriu l'**Explorador d'arxius** i feu clic a la barra d'adreces de dalt.
+2. Escriviu l'adreça FTP d'Everdisk, per exemple `ftp://192.168.1.20:2121`, i premeu **Retorn**.
+3. Introduïu el vostre **Inici de sessió** i **Contrasenya** si n'heu definit un, o continueu com a convidat.
 
-Els arxius compartits apareixen a la finestra i els pots copiar al teu PC.
+Els arxius compartits apareixen a la finestra i els podeu copiar al vostre PC.
 
-## Connecta't amb una app FTP (FileZilla, Cyberduck)
+## Connecteu-vos amb una app FTP (FileZilla, Cyberduck)
 
 Per a pujades i control total, una app FTP és la millor eina. **FileZilla** i **Cyberduck** són gratuïtes i funcionen a Windows, Mac i Linux.
 
-1. Obre l'app i crea una connexió nova.
-2. Configura l'**Host** amb l'adreça Wi-Fi del teu iPhone, i el **Port** amb **2121**.
-3. Per a l'inici de sessió, introdueix el teu **Inici de sessió** i **Contrasenya**, o tria **Anonymous** si no n'has definit cap.
-4. Connecta't, i arrossega arxius en totes dues direccions (les pujades necessiten Edició de fitxers activada).
+1. Obriu l'app i creeu una connexió nova.
+2. Configureu l'**Host** amb l'adreça Wi-Fi del vostre iPhone, i el **Port** amb **2121**.
+3. Per a l'inici de sessió, introduïu el vostre **Inici de sessió** i **Contrasenya**, o trieu **Anonymous** si no n'heu definit cap.
+4. Connecteu-vos, i arrossegueu arxius en totes dues direccions (les pujades necessiten Edició de fitxers activada).
 
-## Connecta't des de Linux
+## Connecteu-vos des de Linux
 
-1. Obre el teu gestor d'arxius i tria **Connectar al servidor** o **Altres ubicacions**.
-2. Introdueix l'adreça, per exemple `ftp://192.168.1.20:2121`.
-3. Connecta't com a convidat o amb el teu inici de sessió.
+1. Obriu el vostre gestor d'arxius i trieu **Connectar al servidor** o **Altres ubicacions**.
+2. Introduïu l'adreça, per exemple `ftp://192.168.1.20:2121`.
+3. Connecteu-vos com a convidat o amb el vostre inici de sessió.
 
-També pots fer servir qualsevol client FTP de Linux des del terminal, apuntant-lo al mateix host i port 2121.
+També podeu fer servir qualsevol client FTP de Linux des del terminal, apuntant-lo al mateix host i port 2121.
 
-## Connecta't des d'Android
+## Connecteu-vos des d'Android
 
-Android no té un explorador FTP del sistema, així que fes servir una app:
+Android no té un explorador FTP del sistema, així que feu servir una app:
 
-1. Instal·la un client FTP com ara **AndFTP**, **FTPCafe**, o un gestor d'arxius amb suport FTP com **Solid Explorer**.
-2. Afegeix una connexió amb l'host, el **port 2121** i el teu inici de sessió o Anonymous.
-3. Explora i transfereix.
+1. Instal·leu un client FTP com ara **AndFTP**, **FTPCafe**, o un gestor d'arxius amb suport FTP com **Solid Explorer**.
+2. Afegiu una connexió amb l'host, el **port 2121** i el vostre inici de sessió o Anonymous.
+3. Exploreu i transferiu.
 
-## Connecta't des d'un altre iPhone o iPad
+## Connecteu-vos des d'un altre iPhone o iPad
 
-L'app Arxius d'iOS no inclou un client FTP, així que fes servir una d'aquestes al segon dispositiu:
+L'app Arxius d'iOS no inclou un client FTP, així que feu servir una d'aquestes al segon dispositiu:
 
-- **La mateixa pestanya Dispositius d'Everdisk.** Obre Everdisk, ves a **Dispositius**, toca **Connexió nova**, tria **FTP** i introdueix l'adreça, per exemple `ftp://192.168.1.20:2121`. Aquesta és la ruta més senzilla.
+- **La mateixa pestanya Dispositius d'Everdisk.** Obriu Everdisk, aneu a **Dispositius**, toqueu **Connexió nova**, trieu **FTP** i introduïu l'adreça, per exemple `ftp://192.168.1.20:2121`. Aquesta és la ruta més senzilla.
 - **Una app FTP dedicada** per a iOS, amb el mateix host, port 2121 i inici de sessió.
 
-## Connecta altre maquinari: càmeres, televisors, routers i NAS
+## Connecteu altre maquinari: càmeres, televisors, routers i NAS
 
 Aquí és on l'FTP brilla. Molts dispositius tenen un client FTP integrat que pot enviar o recuperar arxius:
 
-- **Les càmeres** que pugen fotos per FTP poden enviar-les directament al teu iPhone.
+- **Les càmeres** que pugen fotos per FTP poden enviar-les directament al vostre iPhone.
 - **Els televisors intel·ligents, routers, caixes NAS i eines d'automatització** compatibles amb FTP es poden connectar de la mateixa manera.
 
-Apunta'ls a l'adreça Wi-Fi del teu iPhone, al port **2121** i al teu inici de sessió (o Anonymous), amb l'adreça que es mostra a Everdisk.
+Apunteu-los a l'adreça Wi-Fi del vostre iPhone, al port **2121** i al vostre inici de sessió (o Anonymous), amb l'adreça que es mostra a Everdisk.
 
 ## Només lectura o lectura i escriptura
 
-L'interruptor **Edició de fitxers** a Configuració, Compartició, Accés controla això. Activat deixa que la gent pugi, canviï de nom i elimini. Desactivat vol dir que només poden baixar. Tria només lectura quan lliures arxius i no vols que es canviï res al teu telèfon.
+L'interruptor **Edició de fitxers** a Configuració, Compartició, Accés controla això. Activat deixa que la gent pugi, canviï de nom i elimini. Desactivat vol dir que només poden baixar. Trieu només lectura quan lliureu arxius i no voleu que es canviï res al vostre telèfon.
 
 ## Maneres reals com la gent fa servir això
 
-- **Connectar FileZilla al teu iPhone** i pujar un lot d'arxius al telèfon d'una sola vegada.
-- **Deixar que una app o dispositiu antic que només parla FTP** arribi als teus arxius quan res més es connecta.
+- **Connectar FileZilla al vostre iPhone** i pujar un lot d'arxius al telèfon d'una sola vegada.
+- **Deixar que una app o dispositiu antic que només parla FTP** arribi als vostres arxius quan res més es connecta.
 - **Rebre fotos d'una càmera** que puja per FTP.
 - **Moure arxius entre un iPhone i un iPad** amb la pestanya Dispositius d'Everdisk al dispositiu que rep.
 
 ## Uns quants consells
 
-- Mantén Everdisk obert mentre hi hagi un dispositiu connectat, ja que iOS posa en pausa les apps en segon pla al cap d'una estona.
-- Per pujar des d'un Mac, fes servir FileZilla o Cyberduck en lloc del Finder, perquè el Finder obre l'FTP com a només lectura.
-- Deixa l'inici de sessió buit per a la compatibilitat més àmplia, i després connecta't com a Anonymous, cosa que la majoria de clients FTP ofereixen.
-- L'FTP no xifra el seu trànsit. En una xarxa en què no confies, fes servir el [servidor SMB amb xifratge](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/).
+- Manteniu Everdisk obert mentre hi hagi un dispositiu connectat, ja que iOS posa en pausa les apps en segon pla al cap d'una estona.
+- Per pujar des d'un Mac, feu servir FileZilla o Cyberduck en lloc del Finder, perquè el Finder obre l'FTP com a només lectura.
+- Deixeu l'inici de sessió buit per a la compatibilitat més àmplia, i després connecteu-vos com a Anonymous, cosa que la majoria de clients FTP ofereixen.
+- L'FTP no xifra el seu trànsit. En una xarxa en què no confieu, feu servir el [servidor SMB amb xifratge](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/).
 
 ## Preguntes freqüents
 
 {{% ls-details title="Quina és l'adreça i el port FTP del meu iPhone?" closed="true" %}}
-Després que comencis a compartir, Everdisk mostra l'adreça a la pantalla Compartició. Té l'aspecte ftp://192.168.1.20:2121. El 2121 és el port que Everdisk fa servir per a FTP, i la primera part és l'adreça del teu iPhone a la Wi-Fi, així que la teva serà diferent.
+Després que comenceu a compartir, Everdisk mostra l'adreça a la pantalla Compartició. Té l'aspecte ftp://192.168.1.20:2121. El 2121 és el port que Everdisk fa servir per a FTP, i la primera part és l'adreça del vostre iPhone a la Wi-Fi, així que la vostra serà diferent.
 {{% /ls-details %}}
 
 {{% ls-details title="Com connecto FileZilla o Cyberduck al meu iPhone?" closed="true" %}}
-Obre l'app i crea una connexió nova. Configura l'Host amb l'adreça Wi-Fi del teu iPhone i el Port amb 2121. Introdueix el teu Inici de sessió i Contrasenya, o tria Anonymous si no n'has definit cap a Everdisk. Connecta't, i pots arrossegar arxius en totes dues direccions quan Edició de fitxers està activada.
+Obriu l'app i creeu una connexió nova. Configureu l'Host amb l'adreça Wi-Fi del vostre iPhone i el Port amb 2121. Introduïu el vostre Inici de sessió i Contrasenya, o trieu Anonymous si no n'heu definit cap a Everdisk. Connecteu-vos, i podeu arrossegar arxius en totes dues direccions quan Edició de fitxers està activada.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc connectar-me a l'FTP del meu iPhone des de Windows?" closed="true" %}}
-Sí. Obre l'Explorador d'arxius, fes clic a la barra d'adreces, escriu l'adreça FTP d'Everdisk (per exemple ftp://192.168.1.20:2121) i prem Retorn. Introdueix el teu inici de sessió si n'has definit un, o continua com a convidat. Per a pujades i més control, fes servir una app FTP com FileZilla.
+Sí. Obriu l'Explorador d'arxius, feu clic a la barra d'adreces, escriviu l'adreça FTP d'Everdisk (per exemple ftp://192.168.1.20:2121) i premeu Retorn. Introduïu el vostre inici de sessió si n'heu definit un, o continueu com a convidat. Per a pujades i més control, feu servir una app FTP com FileZilla.
 {{% /ls-details %}}
 
 {{% ls-details title="Necessito un inici de sessió per a l'FTP?" closed="true" %}}
-No, un inici de sessió és opcional. Deixa l'Inici de sessió i la Contrasenya buits a Configuració, Compartició, Accés, i connecta't com a Anonymous, cosa que la majoria de clients FTP ofereixen. Defineix un inici de sessió si vols que les connexions iniciïn sessió primer.
+No, un inici de sessió és opcional. Deixeu l'Inici de sessió i la Contrasenya buits a Configuració, Compartició, Accés, i connecteu-vos com a Anonymous, cosa que la majoria de clients FTP ofereixen. Definiu un inici de sessió si voleu que les connexions iniciïn sessió primer.
 {{% /ls-details %}}
 
 {{% ls-details title="Per què només puc baixar i no pujar per FTP?" closed="true" %}}
-Dues raons són habituals. Primera, l'interruptor Edició de fitxers a Configuració, Compartició, Accés ha d'estar activat per permetre pujades, canvis de nom i eliminacions. Segona, el Finder del Mac obre l'FTP com a només lectura, així que fes servir una app FTP com FileZilla o Cyberduck quan vulguis pujar.
+Dues raons són habituals. Primera, l'interruptor Edició de fitxers a Configuració, Compartició, Accés ha d'estar activat per permetre pujades, canvis de nom i eliminacions. Segona, el Finder del Mac obriu l'FTP com a només lectura, així que feu servir una app FTP com FileZilla o Cyberduck quan vulgueu pujar.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc fer servir FTP entre dos iPhones?" closed="true" %}}
-Sí. Inicia el servidor FTP al primer iPhone. Al segon, obre Everdisk, ves a la pestanya Dispositius, toca Connexió nova, tria FTP, i introdueix l'adreça que es mostra al primer telèfon. Una app FTP dedicada per a iOS també funciona, ja que l'app Arxius d'iOS no inclou un client FTP.
+Sí. Inicieu el servidor FTP al primer iPhone. Al segon, obriu Everdisk, aneu a la pestanya Dispositius, toqueu Connexió nova, trieu FTP, i introduïu l'adreça que es mostra al primer telèfon. Una app FTP dedicada per a iOS també funciona, ja que l'app Arxius d'iOS no inclou un client FTP.
 {{% /ls-details %}}
 
 {{% ls-details title="L'FTP és segur?" closed="true" %}}
-L'FTP simple no xifra el seu trànsit, així que tracta'l com una eina per a xarxes en què confies, com la teva Wi-Fi de casa. En una xarxa que no controles, fes servir el servidor SMB amb Requereix xifratge SMB activat, que protegeix cada transferència.
+L'FTP simple no xifra el seu trànsit, així que tracteu-lo com una eina per a xarxes en què confieu, com la vostra Wi-Fi de casa. En una xarxa que no controleu, feu servir el servidor SMB amb Requereix xifratge SMB activat, que protegeix cada transferència.
 {{% /ls-details %}}
 
 {{% ls-details title="Quins dispositius es poden connectar per FTP?" closed="true" %}}
@@ -151,11 +151,11 @@ Gairebé qualsevol cosa amb un client FTP. Això inclou ordinadors Mac, Windows 
 {{% /ls-details %}}
 
 {{% ls-details title="Per què s'ha tallat la meva connexió FTP?" closed="true" %}}
-El teu iPhone és el servidor, i iOS posa en pausa les apps que estan massa estona en segon pla. Mantén Everdisk obert a la pantalla mentre hi hagi un dispositiu connectat, i connecta'l a l'electricitat durant les transferències llargues. També assegura't que tots dos dispositius encara són a la mateixa Wi-Fi.
+El vostre iPhone és el servidor, i iOS posa en pausa les apps que estan massa estona en segon pla. Manteniu Everdisk obert a la pantalla mentre hi hagi un dispositiu connectat, i connecteu-lo a l'electricitat durant les transferències llargues. També assegureu-vos que tots dos dispositius encara són a la mateixa Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk és gratis?" closed="true" %}}
-Sí, Everdisk es baixa gratis i el servidor FTP hi està inclòs. Una compra opcional única Premium afegeix extres com ports personalitzats i la conversió de fotos i vídeos. Pots configurar FTP i transferir arxius sense pagar.
+Sí, Everdisk es baixa gratis i el servidor FTP hi està inclòs. Una compra opcional única Premium afegeix extres com ports personalitzats i la conversió de fotos i vídeos. Podeu configurar FTP i transferir arxius sense pagar.
 {{% /ls-details %}}
 
-Vols provar-ho? [Baixa Everdisk de l'App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) i connecta el teu primer client FTP en un parell de minuts. Preguntes o comentaris? Escriu-nos a **support@everappz.com**.
+Voleu provar-ho? [Baixeu Everdisk de l'App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) i connecteu el vostre primer client FTP en un parell de minuts. Preguntes o comentaris? Escriviu-nos a **support@everappz.com**.

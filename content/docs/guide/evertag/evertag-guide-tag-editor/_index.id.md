@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Editor Tag** adalah layar utama aplikasi Evertag di mana Anda dapat melihat dan mengedit metadata file audio. Buka layar ini dengan mengetuk file dari bagian **File Lokal** atau dari akun **penyimpanan cloud** yang terhubung.
+**Editor Tag** adalah layar utama aplikasi Evertag di mana Anda dapat melihat dan mengedit metadata file audio. Di iPhone, ini adalah tab **Editor**. Buka layar ini dengan mengetuk file dari tab **File** atau dari akun **penyimpanan cloud** yang terhubung.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Layar Editor Tag Evertag" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -35,7 +35,7 @@ Secara default, aplikasi membuka editor tag dalam mode file tunggal dengan hanya
 
 **Judul Lagu, Subjudul, Artis Album, Album, Artis, Komposer, Pelaku, Genre, Komentar, Ketukan Per Menit, Podcast, Kompilasi, Nomor Disk, Nomor Lagu, Total Lagu, Peringkat, Tahun**
 
-Untuk mengakses semua tag yang tersedia, gulir ke bagian bawah layar dan ketuk opsi **Tampilkan Tag Diperluas**. Ini akan mengalihkan editor ke mode diperluas, memungkinkan Anda mengedit lebih dari **120 kolom metadata**, termasuk **Tag MusicBrainz**, **Lirik**, **Peringkat Konsultasi**, nilai replay-gain, urutan pengurutan, metadata podcast, dan lainnya. Gunakan **Pengaturan → Editor tag audio → Tombol di layar utama** untuk secara permanen mengaktifkan Tampilkan Tag Diperluas agar selalu aktif.
+Untuk mengakses semua tag yang tersedia, gulir ke bagian bawah layar dan ketuk opsi **Tampilkan tag yang diperluas**. Ini akan mengalihkan editor ke mode diperluas, memungkinkan Anda mengedit lebih dari **120 kolom metadata**, termasuk **Tag MusicBrainz**, **Lirik**, **Peringkat Konsultasi**, nilai replay-gain, urutan pengurutan, metadata podcast, dan lainnya. Gunakan **Pengaturan → Editor tag audio → Tombol di layar utama** untuk secara permanen mengaktifkan Tampilkan tag yang diperluas agar selalu aktif.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel Tindakan Bawah" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -46,8 +46,8 @@ Untuk mengakses semua tag yang tersedia, gulir ke bagian bawah layar dan ketuk o
 Anda dapat masuk ke pengeditan batch dengan dua cara:
 
 1. **Dari Pengelola File**  
-   - Ketuk **Lebih banyak tindakan** (•••) di kanan atas.  
-   - Ketuk **Pilih**, pilih beberapa file, lalu ketuk **Mengedit tag audio**.
+   - Ketuk **Tindakan lainnya** (•••) di kanan atas.  
+   - Ketuk **Pilih**, pilih beberapa file, lalu ketuk **Edit tag audio**.
 
 2. **Dari Editor Tag**  
    - Buka file mana saja, gulir ke bawah, dan ketuk **Edit file secara bersamaan** untuk memuat semua file dari folder yang sama.
@@ -89,11 +89,11 @@ Kemudian tempel atau ketik teks lirik. Evertag mendukung teks biasa dan lirik be
 
 ## Atur Peringkat dan Peringkat Konsultasi
 
-Editor diperluas menawarkan kontrol bintang **Peringkat** bersama kontrol tersegmentasi **Peringkat Konsultasi**.
+Editor diperluas menawarkan kontrol bintang **Penilaian** bersama kontrol tersegmentasi **Peringkat Konsultasi**.
 
 ### Peringkat Bintang
 
-Gunakan kolom **Peringkat** untuk memberi lagu skor pribadi dari satu hingga lima bintang. Nilainya ditulis ke tag peringkat standar file (POPM untuk ID3, `rate` untuk MP4, `RATING` untuk Vorbis/APE, dll.), sehingga aplikasi lain yang membaca tag ini — termasuk aplikasi Musik, Plex, Roon, dan sebagian besar editor tag desktop — akan langsung mengambil skor Anda.
+Gunakan kolom **Penilaian** untuk memberi lagu skor pribadi dari satu hingga lima bintang. Nilainya ditulis ke tag peringkat standar file (POPM untuk ID3, `rate` untuk MP4, `RATING` untuk Vorbis/APE, dll.), sehingga aplikasi lain yang membaca tag ini — termasuk aplikasi Musik, Plex, Roon, dan sebagian besar editor tag desktop — akan langsung mengambil skor Anda.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Peringkat" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -132,7 +132,7 @@ Untuk mengubah sampul album:
   {{< ls-card title="" subtitle="Pilih Gambar" image="/docs/guide/evertag/img/select-image.webp" >}}
 {{< /cards >}}
 
-## Lebih Banyak Tindakan di Editor Tag
+## Tindakan lainnya di Editor Tag
 
 Opsi pengeditan tambahan tersedia melalui toolbar di bawah tampilan karya seni.
 
@@ -165,13 +165,13 @@ Anda dapat menyesuaikan cara gambar sampul diskalakan di pengaturan aplikasi.
 
 ### Simpan Karya Seni Album
 
-Tindakan ini menyimpan karya seni album saat ini ke folder **Documents**, sehingga Anda dapat menggunakannya kembali nanti.
+Tindakan ini menyimpan karya seni album saat ini sebagai file gambar ke folder yang Anda pilih, sehingga Anda dapat menggunakannya kembali nanti.
 
 ### Normalisasi Pengkodean
 
 Tindakan ini akan menormalisasi pengkodean teks dari semua tag dalam metadata file audio. Ini sangat membantu jika Anda beralih dari PC Windows, di mana file mungkin menggunakan pengkodean berbeda yang muncul sebagai karakter yang tidak terbaca atau rusak di Mac.
 
-### Pencarian Tag Manual
+### Cari Tag Audio secara Manual
 
 Cari metadata album secara manual menggunakan database MusicBrainz.  
 
@@ -210,9 +210,9 @@ Pilih bagaimana sampul album harus diskalakan saat disimpan ke dalam file audio.
 ### Opsi Penyimpanan Tag
 
 - **ID3v2.4** — Ketika diaktifkan, aplikasi menyimpan tag dalam format ID3v2.4 jika memungkinkan. Nonaktifkan untuk kembali ke ID3v2.3 yang lebih banyak didukung jika tag audio Anda tidak ditampilkan dengan benar di pemutar atau perangkat lama.
-- **Tag duplikat** — Ketika diaktifkan, kolom metadata umum diduplikasikan ke dalam kedua bagian tag file. Ini meningkatkan kompatibilitas dengan pemutar audio lama, tetapi dalam kebanyakan kasus tidak diperlukan.
+- **Duplikatkan tag** — Ketika diaktifkan, kolom metadata umum diduplikasikan ke dalam kedua bagian tag file. Ini meningkatkan kompatibilitas dengan pemutar audio lama, tetapi dalam kebanyakan kasus tidak diperlukan.
 
-### Opsi Pembaruan Metadata File Cloud
+### Perbarui File Online
 
 Anda dapat mengontrol bagaimana aplikasi memperbarui metadata untuk file audio yang tersimpan di layanan cloud:
 
@@ -235,6 +235,6 @@ Pilih apa yang terjadi pada salinan lokal yang diunduh dari file cloud setelah m
 - **Jangan hapus file yang diunduh**  
   Simpan file yang diunduh di perangkat Anda setelah mengedit.
 
-### Tombol Layar Utama
+### Tombol di Layar Utama
 
-Sesuaikan tindakan mana yang muncul di layar utama editor tag (Pencarian otomatis tag audio, Pencarian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalisasi pengkodean, Hapus tag audio). Anda juga dapat mengaktifkan **Tampilkan tag diperluas** dan **Edit file secara bersamaan** sehingga editor selalu terbuka dalam mode pilihan Anda.
+Sesuaikan tindakan mana yang muncul di layar utama editor tag (Pencarian otomatis tag audio, Pencarian manual tag audio, Cari karya seni album, Simpan karya seni album, Normalisasi pengkodean, Hapus tag audio). Anda juga dapat mengaktifkan **Tampilkan tag yang diperluas** dan **Edit file secara bersamaan** sehingga editor selalu terbuka dalam mode pilihan Anda.

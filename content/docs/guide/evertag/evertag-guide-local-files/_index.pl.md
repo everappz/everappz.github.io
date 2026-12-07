@@ -39,7 +39,7 @@ Przesyłaj pliki bezprzewodowo zgodnie z opisem [tutaj](/docs/howto/how-to-trans
 
 ## Kolejka transferów
 
-W lewym górnym rogu paska nawigacji znajdziesz przycisk „Transfery". Naciśnij go, aby uzyskać dostęp do kolejki transferów, gdzie możesz monitorować i zarządzać wszystkimi pobieraniami i przesyłaniami. Dodatkowo możesz dostosować prędkość kolejki transferów i typ sieci w ustawieniach aplikacji.
+Gdy trwają transfery, na pasku nawigacji znajdziesz przycisk „Transfer plików" (możesz też przejść do **Ustawienia → Menedżer plików → Zadania transferu plików**). Naciśnij go, aby uzyskać dostęp do kolejki transferów, gdzie możesz monitorować i zarządzać wszystkimi pobieraniami i przesyłaniami. Dodatkowo możesz dostosować prędkość kolejki transferów i typ sieci w ustawieniach aplikacji.
 
 ## Górny pasek narzędzi
 
@@ -51,7 +51,7 @@ Możesz pokazać lub ukryć górny pasek narzędzi gestem przesunięcia w dół.
 
 ## Specjalne foldery
 
-Na ekranie „Pliki lokalne" spotkasz kilka specjalnych folderów.
+Na karcie „Pliki" spotkasz kilka specjalnych folderów.
 
 ## Pobrania
 
@@ -63,7 +63,7 @@ Umieść pliki w tym folderze, a będą synchronizowane na wszystkich urządzeni
 
 ## Dwie odrębne sekcje
 
-Ekran „Pliki lokalne" jest podzielony na dwie odrębne sekcje.
+Pliki lokalne na karcie „Pliki" są podzielone na dwie odrębne sekcje.
 
 ## Pliki w tej aplikacji
 
@@ -71,7 +71,7 @@ Pokazuje pliki i foldery przechowywane w katalogu Dokumenty aplikacji oraz iClou
 
 ## Pliki na tym iPhone/iPad/Mac
 
-Pokazuje pliki znajdujące się na urządzeniu, ale w innych aplikacjach. Możesz importować je do tej aplikacji za pomocą systemowego selektora plików. Aby aktywować selektor, wybierz „Otwórz pliki...", aby wybrać pliki, lub „Otwórz foldery...", aby wybrać foldery. Szczegółowe instrukcje dotyczące importowania lokalnej muzyki przechowywanej na iPhone lub Mac są dostępne [tutaj](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Możesz również połączyć folder na urządzeniu i mieć szybki dostęp do jego zawartości. Użyj elementu menu „Połącz folder" i wybierz folder na urządzeniu. Naciśnij „Zrobione" — aplikacja utworzy link do tego folderu z dostępem do odczytu/zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby rozłączyć folder na urządzeniu, naciśnij przycisk „Więcej akcji" i wybierz „Rozłącz."
+Pokazuje pliki znajdujące się na urządzeniu, ale w innych aplikacjach. Możesz importować je do tej aplikacji za pomocą systemowego selektora plików. Aby aktywować selektor, wybierz „Otwórz pliki...", aby wybrać pliki, lub „Otwórz foldery...", aby wybrać foldery. Szczegółowe instrukcje dotyczące importowania lokalnej muzyki przechowywanej na iPhone lub Mac są dostępne [tutaj](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Możesz również połączyć folder na urządzeniu i mieć szybki dostęp do jego zawartości. Użyj elementu menu „Połącz folder" i wybierz folder na urządzeniu. Naciśnij „Gotowe" — aplikacja utworzy link do tego folderu z dostępem do odczytu/zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby rozłączyć folder na urządzeniu, naciśnij przycisk „Więcej akcji" i wybierz „Odłącz folder."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -89,7 +89,7 @@ Menu Więcej akcji dla aktualnie otwartego folderu jest umieszczone w prawym gó
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Wybrać:** Przełącz do trybu wyboru plików i folderów.  
+- **Wybierz:** Przełącz do trybu wyboru plików i folderów.  
 - **Nowy folder:** Utwórz nowy folder w bieżącym folderze.  
 - **Wyszukaj:** Aktywuj funkcję wyszukiwania, aby znaleźć konkretny plik lub folder.  
 - **Sortuj:** Organizuj pliki według nazwy, rozmiaru, daty lub metadanych.  
@@ -98,7 +98,7 @@ Menu Więcej akcji dla aktualnie otwartego folderu jest umieszczone w prawym gó
 
 ## Tryb wyboru
 
-Jeśli musisz edytować kilka plików, aktywuj tryb wyboru, naciskając przycisk Więcej akcji „..." na pasku nawigacji w prawym górnym rogu, a następnie wybierając element menu „Wybrać". Spowoduje to wyświetlenie pól wyboru obok każdego pliku. Zaznacz żądane pliki, naciskając ich pola wyboru. Możesz wykonać następujące akcje na wybranych plikach:
+Jeśli musisz edytować kilka plików, aktywuj tryb wyboru, naciskając przycisk Więcej akcji „..." na pasku nawigacji w prawym górnym rogu, a następnie wybierając element menu „Wybierz". Spowoduje to wyświetlenie pól wyboru obok każdego pliku. Zaznacz żądane pliki, naciskając ich pola wyboru. Możesz wykonać następujące akcje na wybranych plikach:
 
 - **Edytuj tagi audio:** Edytuj tagi audio dla wszystkich wybranych plików jednocześnie (edycja wsadowa).  
 - **Kopiuj:** Utwórz kopię wybranego pliku lub folderu.  

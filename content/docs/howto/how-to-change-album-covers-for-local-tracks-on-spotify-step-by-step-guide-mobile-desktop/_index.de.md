@@ -1,7 +1,7 @@
 ---
-title: "So ändern Sie Albumcover für lokale Titel auf Spotify: Schritt-für-Schritt-Anleitung (Mobil und Desktop)"
+title: "So änderst du Albumcover für lokale Titel auf Spotify: Schritt-für-Schritt-Anleitung (Mobil und Desktop)"
 date: 2025-07-15
-description: "Erfahren Sie, wie Sie Albumcover für lokale Musikdateien in Spotify auf iPhone, iPad und Mac ändern. Schritt-für-Schritt-Anleitung zum Anpassen von MP3-Covern und Bearbeiten von Metadaten."
+description: "Erfahre, wie du Albumcover für lokale Musikdateien in Spotify auf iPhone, iPad und Mac änderst. Schritt-für-Schritt-Anleitung zum Anpassen von MP3-Covern und Bearbeiten von Metadaten."
 keywords: ["Albumcover Spotify ändern", "Albumcover bearbeiten", "Spotify lokale Dateien", "MP3 Albumcover", "Musik-Metadaten-Editor", "Spotify mobiles Albumcover", "Evertag App", "ID3-Tag-Editor"]
 tags: ["spotify", "Albumcover", "mp3", "Metadaten", "Musik-Editor", "lokale Dateien"]
 readingTime: 3
@@ -10,67 +10,67 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Kurzfassung:** Spotify erlaubt es nicht, Albumcover für gestreamte Titel zu ändern, aber Sie können Artwork für lokale Dateien aktualisieren. Aktivieren Sie die Funktion «Lokale Dateien» in Spotify, kopieren Sie Ihre Musik in den Spotify-Ordner und verwenden Sie dann die kostenlose Evertag-App, um Albumcover und Metadaten zu bearbeiten. Die Änderungen erscheinen in Spotify nach einem Neustart.
+**Kurzfassung:** Spotify erlaubt es nicht, Albumcover für gestreamte Titel zu ändern, aber du kannst Artwork für lokale Dateien aktualisieren. Aktiviere die Funktion «Lokale Dateien» in Spotify, kopiere deine Musik in den Spotify-Ordner und verwende dann die kostenlose Evertag-App, um Albumcover und Metadaten zu bearbeiten. Die Änderungen erscheinen in Spotify nach einem Neustart.
 
 ## Einleitung
 
-Möchten Sie Ihre Spotify-Musiksammlung mit benutzerdefinierten Albumcovern personalisieren? Während Spotify es Ihnen nicht erlaubt, Cover für seinen Streaming-Katalog zu ändern, *können* Sie Albumcover für **lokale Musikdateien** aktualisieren, die Ihrer Bibliothek hinzugefügt wurden.
+Möchtest du deine Spotify-Musiksammlung mit benutzerdefinierten Albumcovern personalisieren? Während Spotify es dir nicht erlaubt, Cover für seinen Streaming-Katalog zu ändern, *kannst* du Albumcover für **lokale Musikdateien** aktualisieren, die deiner Bibliothek hinzugefügt wurden.
 
-In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie **Albumcover für lokale Titel** in Spotify sowohl mit **Mobil- (iOS)** als auch **Desktop- (Mac)** Apps ändern. Ob Sie falsches Artwork korrigieren oder benutzerdefinierte Bilder zu Ihren MP3-Dateien hinzufügen – diese Anleitung führt Sie durch den gesamten Prozess.
+In dieser Schritt-für-Schritt-Anleitung erfährst du, wie du **Albumcover für lokale Titel** in Spotify sowohl mit **Mobil- (iOS)** als auch **Desktop- (Mac)** Apps änderst. Ob du falsches Artwork korrigierst oder benutzerdefinierte Bilder zu deinen MP3-Dateien hinzufügst – diese Anleitung führt dich durch den gesamten Prozess.
 
-Um es einfacher zu machen, zeigen wir, wie Sie Albumcover mit der **Evertag**-App bearbeiten – einem leistungsstarken Audio-Metadaten-Editor, der **über 120 Audio-Tags** und **mehr als 30 Dateiformate** unterstützt. Er ist perfekt zum Aktualisieren von ID3-Tags und Albumcovern auf Ihrem iPhone oder Mac.
+Um es einfacher zu machen, zeigen wir, wie du Albumcover mit der **Evertag**-App bearbeitest – einem leistungsstarken Audio-Metadaten-Editor, der **über 120 Audio-Tags** und **mehr als 30 Dateiformate** unterstützt. Er ist perfekt zum Aktualisieren von ID3-Tags und Albumcovern auf deinem iPhone oder Mac.
 
 ## App herunterladen
 
-Laden Sie zunächst die **Evertag**-App aus dem App Store herunter. Sie ist kostenlos und für **iOS** und **macOS** verfügbar.
+Lade zunächst die **Evertag**-App aus dem App Store herunter. Sie ist kostenlos und für **iOS** und **macOS** verfügbar.
 
 {{< ls-app-details ids="1450763230, 1594027661" notes="false" >}}
 
 ## Lokale Bibliothek in Spotify aktivieren
 
-Standardmäßig ist die **Bibliothek für lokale Dateien** in der Spotify-App deaktiviert. Wenn Sie möchten, dass Spotify Musikdateien anzeigt und abspielt, die direkt auf Ihrem iPhone, iPad oder Mac gespeichert sind, müssen Sie diese Funktion zuerst aktivieren. So aktivieren Sie sie Schritt für Schritt:
+Standardmäßig ist die **Bibliothek für lokale Dateien** in der Spotify-App deaktiviert. Wenn du möchtest, dass Spotify Musikdateien anzeigt und abspielt, die direkt auf deinem iPhone, iPad oder Mac gespeichert sind, musst du diese Funktion zuerst aktivieren. So aktivierst du sie Schritt für Schritt:
 
-### Öffnen Sie die Spotify-App
+### Öffne die Spotify-App
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hauptoberfläche der Spotify-App" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-main.webp" >}}
 {{< /cards >}}
 
-### Tippen Sie auf Ihr Profilsymbol
+### Tippe auf dein Profilsymbol
 
-Schauen Sie in die obere linke Ecke des Spotify-Startbildschirms und tippen Sie auf Ihr Profilbild, um das Menü zu öffnen.
+Schau in die obere linke Ecke des Spotify-Startbildschirms und tippe auf dein Profilbild, um das Menü zu öffnen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify-Avatar und Optionen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-avatar-options.webp" >}}
 {{< /cards >}}
 
-### Wählen Sie «Einstellungen und Datenschutz»
+### Wähle «Einstellungen und Datenschutz»
 
-Scrollen Sie im Menü nach unten und wählen Sie **Einstellungen und Datenschutz**, um die vollständige Liste der Optionen zu öffnen.
+Scrolle im Menü nach unten und wähle **Einstellungen und Datenschutz**, um die vollständige Liste der Optionen zu öffnen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify-Einstellungsmenü" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-settings.webp" >}}
 {{< /cards >}}
 
-### Wählen Sie «Apps und Geräte»
+### Wähle «Apps und Geräte»
 
-Suchen und tippen Sie auf den Menüpunkt **Apps und Geräte**, um die Geräteintegrationseinstellungen anzuzeigen.
+Suche den Menüpunkt **Apps und Geräte** und tippe darauf, um die Geräteintegrationseinstellungen anzuzeigen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify Apps und Geräte" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-apps-and-devices.webp" >}}
 {{< /cards >}}
 
-### Aktivieren Sie «Lokale Audiodateien»
+### Aktiviere «Lokale Audiodateien»
 
-Schalten Sie den Schalter für **Lokale Audiodateien** ein. Wenn Sie dazu aufgefordert werden, erteilen Sie Spotify die Berechtigung zum Zugriff auf Ihre Musikdateien.
+Schalte den Schalter für **Lokale Audiodateien** ein. Wenn du dazu aufgefordert wirst, erteile Spotify die Berechtigung zum Zugriff auf deine Musikdateien.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify Zugriff auf Musikdateien gewähren" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-access-to-music.webp" >}}
 {{< /cards >}}
 
-### Überprüfen Sie den Spotify-Ordner
+### Überprüfe den Spotify-Ordner
 
-Öffnen Sie nach Erteilung der Berechtigung die **Dateien**-App, gehen Sie zu **Speicherorte > Auf meinem iPhone/iPad** und suchen Sie den **Spotify**-Ordner. Hier sollten lokale Musikdateien abgelegt werden.
+Öffne nach Erteilung der Berechtigung die **Dateien**-App, gehe zu **Speicherorte > Auf meinem iPhone/iPad** und suche den **Spotify**-Ordner. Hier sollten lokale Musikdateien abgelegt werden.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify-Musikdateien" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/files-app-spotify-folder.webp" >}}
@@ -78,13 +78,13 @@ Schalten Sie den Schalter für **Lokale Audiodateien** ein. Wenn Sie dazu aufgef
 
 ## Musikdateien in Spotifys lokalen Bibliotheksordner legen
 
-Nachdem Sie Spotifys lokale Bibliothek aktiviert haben, können Sie Musikdateien mit zwei Methoden in den Spotify-Ordner übertragen:
+Nachdem du Spotifys lokale Bibliothek aktiviert hast, kannst du Musikdateien mit zwei Methoden in den Spotify-Ordner übertragen:
 - **Über iTunes-Dateifreigabe** wie in [dieser Anleitung](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/) gezeigt
 - **Mit der nativen Dateien-App**
 
-Nachfolgend finden Sie die Anleitung mit der **Dateien-App**-Methode.
+Nachfolgend findest du die Anleitung mit der **Dateien-App**-Methode.
 
-### Öffnen Sie die Dateien-App – Speicherorte – Auf diesem Gerät
+### Öffne die Dateien-App – Speicherorte – Auf diesem Gerät
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify-Ordner" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/files-app-spotify-folder.webp" >}}
@@ -92,7 +92,7 @@ Nachfolgend finden Sie die Anleitung mit der **Dateien-App**-Methode.
 
 ### Musikordner kopieren
 
-Navigieren Sie zu Ihrem **Musik**-Ordner. Tippen und halten Sie ihn, um das Kontextmenü zu öffnen, und wählen Sie dann **Kopieren**.
+Navigiere zu deinem **Musik**-Ordner. Tippe und halte ihn, um das Kontextmenü zu öffnen, und wähle dann **Kopieren**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ordneroptionen in der Dateien-App aufrufen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/files-app-folder-options.webp" >}}
@@ -100,23 +100,23 @@ Navigieren Sie zu Ihrem **Musik**-Ordner. Tippen und halten Sie ihn, um das Kont
 
 ### Musikordner einfügen
 
-Navigieren Sie zum **Spotify**-Ordner, tippen und halten Sie auf einen leeren Bereich und wählen Sie **Einfügen** aus dem Kontextmenü.
+Navigiere zum **Spotify**-Ordner, tippe und halte auf einen leeren Bereich und wähle **Einfügen** aus dem Kontextmenü.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ordner am Zielort einfügen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/files-app-paste-folder.webp" >}}
 {{< /cards >}}
 
-### Warten Sie auf den Kopiervorgang
+### Warte auf den Kopiervorgang
 
-Warten Sie, bis das System das Kopieren Ihres Musikordners in das lokale Spotify-Verzeichnis abgeschlossen hat.
+Warte, bis das System das Kopieren deines Musikordners in das lokale Spotify-Verzeichnis abgeschlossen hat.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kopieren von Musikdateien mit der Dateien-App" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/files-app-copying-music.webp" >}}
 {{< /cards >}}
 
-### Öffnen Sie Spotifys lokale Bibliothek
+### Öffne Spotifys lokale Bibliothek
 
-Gehen Sie jetzt zurück zur Spotify-App. Tippen Sie auf **Deine Bibliothek > Lokale Dateien**, und Sie sehen die Musikdateien, die Sie gerade kopiert haben.
+Gehe jetzt zurück zur Spotify-App. Tippe auf **Deine Bibliothek > Lokale Dateien**, und du siehst die Musikdateien, die du gerade kopiert hast.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify zeigt lokale Musikbibliothek an" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-local-music-library.webp" >}}
@@ -124,45 +124,45 @@ Gehen Sie jetzt zurück zur Spotify-App. Tippen Sie auf **Deine Bibliothek > Lok
 
 ## Spotify-Ordner in der Evertag-App verbinden
 
-Nachdem Ihre Dateien in den lokalen Spotify-Ordner kopiert wurden, möchten Sie möglicherweise deren Metadaten bereinigen und richtige Albumcover hinzufügen. Verwenden Sie dazu die **Evertag**-App – verfügbar auf iPhone, iPad und Mac.
+Nachdem deine Dateien in den lokalen Spotify-Ordner kopiert wurden, möchtest du möglicherweise deren Metadaten bereinigen und richtige Albumcover hinzufügen. Verwende dazu die **Evertag**-App – verfügbar auf iPhone, iPad und Mac.
 
-Mit Evertag können Sie Audio-Metadaten verwalten für:
-- **Lokale Dateien** (auf Ihrem Gerät gespeichert)
+Mit Evertag kannst du Audio-Metadaten verwalten für:
+- **Lokale Dateien** (auf deinem Gerät gespeichert)
 - **Cloud-Dateien** (in Google Drive, Dropbox usw. gespeichert)
 
 ### Einen lokalen Ordner verbinden
 
-Sie können Metadaten direkt aus Ordnern bearbeiten, ohne die Dateien zu importieren.
+Du kannst Metadaten direkt aus Ordnern bearbeiten, ohne die Dateien zu importieren.
 
 #### iOS
 
-- Gehen Sie zu **Lokale Dateien > Dateien auf diesem Gerät**
-- Tippen Sie auf **Ordner verbinden**
-- Wählen Sie im Dateibrowser den **Spotify-Ordner** und tippen Sie auf **Öffnen**
-- Nach dem Hinzufügen tippen Sie auf den Ordner, um seinen Inhalt anzuzeigen
+- Gehe zu **Lokale Dateien > Dateien auf diesem Gerät**
+- Tippe auf **Ordner verbinden**
+- Wähle im Dateibrowser den **Spotify-Ordner** und tippe auf **Öffnen**
+- Tippe nach dem Hinzufügen auf den Ordner, um seinen Inhalt anzuzeigen
 
 #### macOS / iPadOS
 
-- Scrollen Sie in der Seitenleiste zu **Dateien auf diesem Gerät**
+- Scrolle in der Seitenleiste zu **Dateien auf diesem Gerät**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Alle Geräteordner in Evertag anzeigen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
 {{< /cards >}}
 
-- Tippen Sie auf **Alle Geräteordner**
-- Tippen Sie auf **Ordner verbinden**
+- Tippe auf **Alle Geräteordner**
+- Tippe auf **Ordner verbinden**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ordner über den Dateibrowser verbinden" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
 {{< /cards >}}
 
-- Wählen Sie den **Spotify**-Ordner und tippen Sie auf **Öffnen** zur Bestätigung
+- Wähle den **Spotify**-Ordner und tippe zur Bestätigung auf **Öffnen**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ordner mit lokalen Spotify-Dateien verbinden" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-spotify-local.webp" >}}
 {{< /cards >}}
 
-- Tippen Sie auf den verbundenen Ordner, um seinen Inhalt anzuzeigen und zu bearbeiten
+- Tippe auf den verbundenen Ordner, um seinen Inhalt anzuzeigen und zu bearbeiten
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ordner erfolgreich in Evertag verbunden" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connected-folder.webp" >}}
@@ -170,7 +170,7 @@ Sie können Metadaten direkt aus Ordnern bearbeiten, ohne die Dateien zu importi
 
 ## Tag-Editor
 
-Der **Tag-Editor** ist der Hauptarbeitsbereich, in dem Sie Metadaten Ihrer Audiodateien anzeigen und bearbeiten.
+Der **Tag-Editor** ist der Hauptarbeitsbereich, in dem du Metadaten deiner Audiodateien anzeigst und bearbeitest.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Inhalt des verbundenen Ordners durchsuchen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connected-folder-content.webp" >}}
@@ -181,16 +181,16 @@ Der **Tag-Editor** ist der Hauptarbeitsbereich, in dem Sie Metadaten Ihrer Audio
 Evertag unterstützt zwei Bearbeitungsmodi:
 
 - **Einzeldateimodus**
-  - Wischen Sie links oder rechts durch das Artwork-Karussell
-  - Bearbeiten Sie grundlegende Tags wie Titel, Künstler, Album, Genre, Jahr usw.
+  - Wische links oder rechts durch das Artwork-Karussell
+  - Bearbeite grundlegende Tags wie Titel, Künstler, Album, Genre, Jahr usw.
 
-- **Stapelmodus**
-  - Wählen und bearbeiten Sie mehrere Dateien gleichzeitig
-  - Tippen Sie am unteren Bildschirmrand auf **Mehrere Dateien gleichzeitig bearbeiten**
+- **Batch-Modus**
+  - Wähle mehrere Dateien aus und bearbeite sie gleichzeitig
+  - Tippe am unteren Bildschirmrand auf **Dateien gleichzeitig bearbeiten**
 
 ## Einzeldateimodus: Erweiterte Tags
 
-Um **über 120 zusätzliche Tags** anzuzeigen, scrollen Sie zum Ende des Tag-Editor-Bildschirms und tippen Sie auf **Erweiterte Tags anzeigen**.
+Um **über 120 zusätzliche Tags** anzuzeigen, scrolle zum Ende des Tag-Editor-Bildschirms und tippe auf **Erweiterte Tags anzeigen**.
 
 Tags umfassen:
 - MusicBrainz-Tags
@@ -201,39 +201,39 @@ Tags umfassen:
 
 ## Stapelmodus: Mehrere Dateien bearbeiten
 
-Sie können den Stapelmodus starten von:
+Du kannst den Stapelmodus starten von:
 
 1. **Dateimanager**
-   - Tippen Sie auf **Weitere Aktionen (•••)** > **Dateien auswählen** > **Audio-Tags bearbeiten**
+   - Tippe auf **Weitere Aktionen (•••)** > **Dateien auswählen** > **Audio-Tags bearbeiten**
 
 2. **Tag-Editor**
-   - Tippen Sie auf eine Datei > scrollen Sie nach unten > tippen Sie auf **Dateien gleichzeitig bearbeiten**
+   - Tippe auf eine Datei > scrolle nach unten > tippe auf **Dateien gleichzeitig bearbeiten**
 
-Wenn Ihre Bearbeitungen abgeschlossen sind, tippen Sie auf **Speichern**.
+Wenn deine Bearbeitungen abgeschlossen sind, tippe auf **Speichern**.
 
 ## Albumcover bearbeiten
 
 Um ein Albumcover zu ersetzen oder ein neues hinzuzufügen:
 
-1. Tippen Sie auf das **Kamerasymbol** im Artwork-Karussell
+1. Tippe auf das **Kamerasymbol** im Artwork-Karussell
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ein benutzerdefiniertes Albumcover-Foto auswählen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-choose-photo.webp" >}}
 {{< /cards >}}
 
-2. Wählen Sie eine Bildquelle (Fotobibliothek, Lokale Dateien, Cloud)
+2. Wähle eine Bildquelle (Fotobibliothek, Lokale Dateien, Cloud)
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Fotobibliothek zum Auswählen von Artwork aufrufen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-photo-library.webp" >}}
 {{< /cards >}}
 
-3. Wählen Sie das Bild als Cover aus
+3. Wähle das Bild als Cover aus
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Vorschau des bearbeiteten Albumcovers" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-edited-album-cover.webp" >}}
 {{< /cards >}}
 
-4. Tippen Sie auf **Speichern**, um die Änderungen zu übernehmen
+4. Tippe auf **Speichern**, um die Änderungen zu übernehmen
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Aktualisierte Audio-Tags speichern" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-save-tags.webp" >}}
@@ -241,15 +241,15 @@ Um ein Albumcover zu ersetzen oder ein neues hinzuzufügen:
 
 ## Spotify-Bibliothek aktualisieren
 
-Gehen Sie nach dem Speichern Ihrer Tags zurück zur Spotify-App.
+Gehe nach dem Speichern deiner Tags zurück zur Spotify-App.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Spotify-Musikbibliothek durchsuchen" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-library.webp" >}}
 {{< /cards >}}
 
-Öffnen Sie erneut den Abschnitt **Lokale Dateien**. Sie sollten jetzt aktualisierte Artwork und Tags für Ihre lokalen Titel sehen.
+Öffne erneut den Abschnitt **Lokale Dateien**. Du solltest jetzt aktualisiertes Artwork und aktualisierte Tags für deine lokalen Titel sehen.
 
-> Wenn die Aktualisierungen nicht sofort angezeigt werden, **erzwingen Sie das Schließen von Spotify** und öffnen Sie es erneut. Dies löst eine Metadaten-Aktualisierung aus.
+> Wenn die Aktualisierungen nicht sofort angezeigt werden, **erzwinge das Schließen von Spotify** und öffne es erneut. Dies löst eine Metadaten-Aktualisierung aus.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Aktuell abgespielter Titel mit bearbeitetem Tag" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/spotify-playing-edited-tag.webp" >}}
@@ -257,16 +257,16 @@ Gehen Sie nach dem Speichern Ihrer Tags zurück zur Spotify-App.
 
 ## Fazit
 
-Das war's! Sie haben erfolgreich Spotifys lokale Dateibibliothek aktiviert, Ihre Musik hinzugefügt, Albumcover und Metadaten mit Evertag bearbeitet und Ihre Spotify-App aktualisiert, um die Änderungen anzuzeigen.
+Das war's! Du hast erfolgreich Spotifys lokale Dateibibliothek aktiviert, deine Musik hinzugefügt, Albumcover und Metadaten mit Evertag bearbeitet und deine Spotify-App aktualisiert, um die Änderungen anzuzeigen.
 
 Diese Methode ist ideal für Musiksammler, unabhängige Künstler und alle, die volle Kontrolle darüber haben möchten, wie ihre Musik in Spotify angezeigt wird – insbesondere bei der Verwendung von Offline- oder persönlich kuratierten Titeln.
 
-Brauchen Sie Hilfe beim Taggen von FLAC, MP3 oder anderen hochwertigen Formaten? [Probieren Sie Evertag aus](/products/evertag/) – Ihr persönlicher Audio-Tag-Assistent auf iOS und macOS.
+Brauchst du Hilfe beim Taggen von FLAC, MP3 oder anderen hochwertigen Formaten? [Probiere Evertag aus](/products/evertag/) – dein persönlicher Audio-Tag-Assistent auf iOS und macOS.
 
 ## FAQ
 
 {{% ls-details title="Kann ich Albumcover für Spotify-Streaming-Titel ändern?" closed="true" %}}
-Nein. Spotify erlaubt es nicht, Artwork für Titel in seinem Streaming-Katalog zu ändern. Sie können nur Albumcover für lokale Dateien bearbeiten, die Ihrer Spotify-Bibliothek hinzugefügt wurden.
+Nein. Spotify erlaubt es nicht, Artwork für Titel in seinem Streaming-Katalog zu ändern. Du kannst nur Albumcover für lokale Dateien bearbeiten, die deiner Spotify-Bibliothek hinzugefügt wurden.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist Evertag kostenlos?" closed="true" %}}
@@ -278,13 +278,13 @@ Evertag unterstützt mehr als 30 Formate einschließlich MP3, FLAC, AAC, ALAC, W
 {{% /ls-details %}}
 
 {{% ls-details title="Warum zeigt Spotify mein aktualisiertes Albumcover nicht an?" closed="true" %}}
-Erzwingen Sie das Schließen der Spotify-App und öffnen Sie sie erneut. Spotify speichert Metadaten im Cache und benötigt einen Neustart, um Änderungen an lokalen Dateien zu erkennen.
+Erzwinge das Schließen der Spotify-App und öffne sie erneut. Spotify speichert Metadaten im Cache und benötigt einen Neustart, um Änderungen an lokalen Dateien zu erkennen.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Tags für mehrere Dateien gleichzeitig bearbeiten?" closed="true" %}}
-Ja. Evertag unterstützt Stapelbearbeitung. Wählen Sie mehrere Dateien aus und tippen Sie auf «Mehrere Dateien gleichzeitig bearbeiten», um Tags und Artwork für alle ausgewählten Titel auf einmal zu aktualisieren.
+Ja. Evertag unterstützt Stapelbearbeitung. Wähle mehrere Dateien aus und tippe auf «Dateien gleichzeitig bearbeiten», um Tags und Artwork für alle ausgewählten Titel auf einmal zu aktualisieren.
 {{% /ls-details %}}
 
 {{% ls-details title="Muss ich Dateien in den Spotify-Ordner kopieren?" closed="true" %}}
-Ja. Spotify liest lokale Dateien nur aus seinem dedizierten Ordner. Kopieren oder verschieben Sie Ihre Musikdateien in den Spotify-Ordner auf Ihrem Gerät und aktivieren Sie dann den Schalter für lokale Audiodateien in den Spotify-Einstellungen.
+Ja. Spotify liest lokale Dateien nur aus seinem dedizierten Ordner. Kopiere oder verschiebe deine Musikdateien in den Spotify-Ordner auf deinem Gerät und aktiviere dann den Schalter für lokale Audiodateien in den Spotify-Einstellungen.
 {{% /ls-details %}}

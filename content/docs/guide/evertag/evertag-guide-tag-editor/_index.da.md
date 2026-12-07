@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Tagreditoren** er Evertag-appens hovedskærm, hvor du kan se og redigere lydfilmetadata. Åbn denne skærm ved at trykke på en fil fra sektionen **Lokale filer** eller fra en hvilken som helst tilsluttet **cloudlagrings**konto.
+**Tagreditoren** er Evertag-appens hovedskærm, hvor du kan se og redigere lydfilmetadata. På iPhone er det fanen **Redigeringsværktøj**. Åbn denne skærm ved at trykke på en fil fra fanen **Filer** eller fra en hvilken som helst tilsluttet **Cloud-lagring**-konto.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tagredaktørskærm" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag tilbyder to redigeringstilstande:
 
 - **Batchtilstand**  
   - Rediger flere filer på én gang og anvend delte metadata.  
-  - For at aktivere skal du scrolle til bunden og trykke på **Rediger flere filer samtidigt**.
+  - For at aktivere skal du scrolle til bunden og trykke på **Rediger filer samtidigt**.
 
 ## Enkeltfilstilstand
 
@@ -35,7 +35,7 @@ Som standard åbner appen tagreditoren i enkeltfilstilstand med kun de vigtigste
 
 **Sporets titel, Undertitel, Albuminterpret, Album, Interpret, Komponist, Performer, Genre, Kommentar, Slag pr. minut, Podcast, Kompilering, Disknummer, Spornummer, Spor i alt, Bedømmelse, År**
 
-For at få adgang til alle tilgængelige tags skal du scrolle til bunden af skærmen og trykke på indstillingen **Vis udvidede tags**. Dette skifter editoren til udvidet tilstand, hvilket giver dig mulighed for at redigere over **120 metadatafelter**, herunder **MusicBrainz-tags**, **Lyrics**, **Rådgivende bedømmelser**, replay-gain-værdier, sorteringsrækkefølger, podcast-metadata og mere. Brug **Indstillinger → Lydtagseditor → Knapper på hovedskærmen** for permanent at slå Vis udvidede tags til, så det altid er aktiveret.
+For at få adgang til alle tilgængelige tags skal du scrolle til bunden af skærmen og trykke på indstillingen **Vis udvidede tags**. Dette skifter editoren til udvidet tilstand, hvilket giver dig mulighed for at redigere over **120 metadatafelter**, herunder **MusicBrainz-tags**, **Sangtekster**, **Rådgivende bedømmelser**, replay-gain-værdier, sorteringsrækkefølger, podcast-metadata og mere. Brug **Indstillinger → Lydtagseditor → Knapper på hovedskærmen** for permanent at slå Vis udvidede tags til, så det altid er aktiveret.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bundhandlingspanel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -60,7 +60,7 @@ Tryk på **Gem** for at anvende ændringer efter redigering.
 
 ## Rediger lyrics
 
-Den udvidede editor viser feltet **Lyrics**. Tryk på det for at åbne lyrics-listen — hver lyrics-post har sit eget sprog og sin egen beskrivelse, så et enkelt spor kan gemme flere oversættelser.
+Den udvidede editor viser feltet **Sangtekster**. Tryk på det for at åbne lyrics-listen — hver lyrics-post har sit eget sprog og sin egen beskrivelse, så et enkelt spor kan gemme flere oversættelser.
 
 Du behøver ikke at skrive lyrics fra bunden. Editoren inkluderer søgegenveje med ét tryk til de mest populære lyrics-databaser på nettet, forudfyldt med det aktuelle spors interpret og titel:
 
@@ -89,11 +89,11 @@ Indsæt eller skriv derefter lyrics-teksten. Evertag understøtter både ren tek
 
 ## Indstil en bedømmelse og rådgivende bedømmelse
 
-Den udvidede editor tilbyder en stjerne-**Bedømmelse**-kontrol ved siden af en **Rådgivende bedømmelse**-segmenteret kontrol.
+Den udvidede editor tilbyder en stjerne-**Vurdering**-kontrol ved siden af en **Rådgivende bedømmelse**-segmenteret kontrol.
 
 ### Stjernebedømmelse
 
-Brug feltet **Bedømmelse** til at give et spor en personlig score fra én til fem stjerner. Værdien skrives ind i filens standardbedømmelsestag (POPM for ID3, `rate` for MP4, `RATING` for Vorbis/APE osv.), så andre apps, der læser dette tag — herunder Musik-appen, Plex, Roon og de fleste skrivebords-tareditorer — straks opfanger dine scores.
+Brug feltet **Vurdering** til at give et spor en personlig score fra én til fem stjerner. Værdien skrives ind i filens standardbedømmelsestag (POPM for ID3, `rate` for MP4, `RATING` for Vorbis/APE osv.), så andre apps, der læser dette tag — herunder Musik-appen, Plex, Roon og de fleste skrivebords-tareditorer — straks opfanger dine scores.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bedømmelse" image="/docs/guide/evertag/img/tag-editor-rating.webp" >}}
@@ -145,7 +145,7 @@ Ekstra redigeringsmuligheder er tilgængelige via værktøjslinjen under kunstv�
 Denne handling aktiverer den smarte tagsøgemaskine, der finder og udfylder komplette metadata for din lydfil baseret på eksisterende oplysninger.  
 Appen bruger MusicBrainz-databasen — en af de mest omfattende tagdatabaser — med over **50 millioner** spor.
 
-### Søg albumomslag
+### Søg efter albumcover
 
 Brug metadata til at søge på nettet efter det korrekte albumkunstværk.  
 
@@ -159,19 +159,19 @@ Når det er fundet, skal du gemme billedet til dine **Fotos** ved hjælp af syst
   {{< ls-card title="" subtitle="Tilføj billede til Fotos" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Derefter skal du vende tilbage til tagreditoren, trykke på Kameraikon, gå til **Fotobibliotek** og vælge det gemte billede. Appen indstiller det som omslag til din lydfil.
+Derefter skal du vende tilbage til tagreditoren, trykke på Kameraikon, gå til **Fotos-bibliotek** og vælge det gemte billede. Appen indstiller det som omslag til din lydfil.
 
 Du kan justere, hvordan omslagsbilleder skaleres i appens indstillinger.
 
 ### Gem albumkunstværk
 
-Denne handling gemmer det aktuelle albumkunstværk i **Dokumenter**-mappen, så du kan genbruge det senere.
+Denne handling gemmer det aktuelle albumkunstværk som en billedfil i en mappe, du vælger, så du kan genbruge det senere.
 
 ### Normaliser kodning
 
 Denne handling normaliserer tekstkodningen af alle tags i lydfilens metadata. Det er særligt nyttigt, hvis du skifter fra en Windows-pc, hvor filer kan bruge forskellige kodninger, der vises som ulæselige eller uforståelige tegn på en Mac.
 
-### Manuel tagsøgning
+### Manuel søgning af lydtags
 
 Søg efter albummetadata manuelt ved hjælp af MusicBrainz-databasen.  
 
@@ -212,14 +212,14 @@ Vælg, hvordan albumomslag skal skaleres, når de gemmes i lydfiler. Du kan deak
 - **ID3v2.4** — Når aktiveret, gemmer appen tags i ID3v2.4-formatet, når det er muligt. Deaktiver for at falde tilbage til det mere bredt understøttede ID3v2.3, hvis dine lydtags ikke vises korrekt på ældre afspillere eller enheder.
 - **Duplikerede tags** — Når aktiveret, duplikeres fælles metadatafelter til begge tagsektioner af filen. Dette forbedrer kompatibiliteten med ældre lydafspillere, men er i de fleste tilfælde ikke påkrævet.
 
-### Cloudfilmetadataopdateringsindstillinger
+### Opdater onlinefiler
 
 Du kan kontrollere, hvordan appen opdaterer metadata for lydfiler gemt i cloudtjenester:
 
 - **Vis bekræftelsesbesked**  
   Spørg inden du anvender metadataændringer på cloudfiler.
 
-- **Opdater automatisk filens metadata**  
+- **Opdater filens metadata automatisk**  
   Gem metadataændringer i cloudfilen automatisk efter redigering.
 
 - **Opdater ikke filens metadata**  
@@ -229,12 +229,12 @@ Du kan kontrollere, hvordan appen opdaterer metadata for lydfiler gemt i cloudtj
 
 Vælg, hvad der sker med lokalt downloadede kopier af cloudfiler efter redigering:
 
-- **Slet altid den downloadede fil**  
+- **Slet altid downloadet fil**  
   Fjern den lokale kopi efter lagring af ændringer.
 
 - **Slet ikke den downloadede fil**  
   Behold den downloadede fil på din enhed efter redigering.
 
-### Hovedskærmsknapper
+### Knapper på hovedskærmen
 
-Tilpas hvilke handlinger der vises på tagredaktørens hovedskærm (Automatisk søgning efter lydtags, Manuel søgning efter lydtags, Søg albumomslag, Gem albumomslag, Normaliser kodning, Slet lydtags). Du kan også slå **Vis udvidede tags** og **Rediger filer samtidigt** til, så editoren altid åbner i din foretrukne tilstand.
+Tilpas hvilke handlinger der vises på tagredaktørens hovedskærm (Automatisk søgning efter lydtags, Manuel søgning af lydtags, Søg efter albumcover, Gem albumomslag, Normaliser kodning, Slet lydtags). Du kan også slå **Vis udvidede tags** og **Rediger filer samtidigt** til, så editoren altid åbner i din foretrukne tilstand.

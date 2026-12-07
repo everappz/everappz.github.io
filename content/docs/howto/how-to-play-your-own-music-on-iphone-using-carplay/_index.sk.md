@@ -108,7 +108,7 @@ Po spustení našich aplikácií Evermusic alebo Flacbox v režime CarPlay uvid�
 
 ## Knižnica
 
-Karta **Knižnica** v Evermusic je centrálne miesto, kde je celá vaša hudba organizovaná. Po pridaní skladieb do knižnice — či už z cloudového úložiska, lokálnych súborov alebo iTunes — aplikácia automaticky prečíta ich metadáta a prehľadne ich zoskupí do kategórií ako **Albumy**, **Interpreti**, **Žánre** a ďalšie.
+Karta **Knižnica** v Evermusic je centrálne miesto, kde je celá vaša hudba organizovaná. Po pridaní skladieb do knižnice — či už z cloudového úložiska, lokálnych súborov alebo iTunes — aplikácia automaticky prečíta ich metadáta a prehľadne ich zoskupí do kategórií ako **Albumy**, **Umelci**, **Žánre** a ďalšie.
 
 Táto obrazovka poskytuje rýchly prístup k obľúbeným, nedávnym, prehrávačom, záložkám a všetkým pridaným skladbám. Môžete tiež pokračovať v prehrávaní z poslednej relácie, zobraziť neprehraté piesne a preskúmať hudbu podľa značiek alebo typu zdroja.
 
@@ -116,24 +116,26 @@ Táto obrazovka poskytuje rýchly prístup k obľúbeným, nedávnym, prehráva�
 {{< ls-card title="" subtitle="Knižnica" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Sekcia **Knižnica** obsahuje nasledujúce kategórie:
+Sekcia **Knižnica** je usporiadaná takto:
 
-- **Pokračovať v prehrávaní** – Obnovenie posledného prehrávača alebo radu skladieb  
-- **Obľúbené** – Skladby označené hviezdičkou  
-- **Nedávne** – Vaše nedávno prehraté piesne  
-- **Neprehraté piesne** – Skladby, ktoré ste pridali, ale ešte neprehravali  
-- **Záložky** – Uložené pozície v dlhých audio súboroch  
-- **Prehrávače** – Vaše vlastné a automaticky generované kolekcie  
-- **Piesne** – Všetky piesne zoskupené podľa názvu  
-- **Albumy** – Zoskupené podľa názvu albumu  
-- **Interpreti albumov** – Zoskupené podľa metadát interpreta albumu  
-- **Interpreti** – Zoskupené podľa značky interpreta  
-- **Žánre** – Na základe vložených informácií o žánri  
-- **Skladatelia** – Organizované podľa metadát skladateľa  
-- **Súbory v tejto aplikácii** – Offline súbory uložené v aplikácii  
-- **Súbory na tomto iPhone** – Manuálne importované skladby z aplikácie Súbory  
-- **Hudba iTunes** – Hudba z vašej knižnice iPod (okrem Apple Music)  
-- **Online súbory** – Hudba streamovaná priamo z cloudových služieb
+- **Pokračovať v prehrávaní** – Zobrazuje sa navrchu, keď je povolené **Uložiť front prehrávania**. Obnovenie posledného zoznamu skladieb alebo radu skladieb
+- **Rýchly prístup**:
+  - **Obľúbené** – Skladby označené hviezdičkou
+  - **Nedávne** – Vaše nedávno prehraté piesne
+  - **Neprehrané piesne** – Skladby, ktoré ste pridali, ale ešte neprehravali
+  - **Záložky** – Uložené pozície v dlhých audio súboroch
+- **Kategórie**:
+  - **Zoznamy skladieb** – Vaše vlastné a automaticky generované kolekcie
+  - **Piesne** – Všetky piesne zoskupené podľa názvu
+  - **Albumy** – Zoskupené podľa názvu albumu
+  - **Umelci albumu** – Zoskupené podľa metadát interpreta albumu
+  - **Umelci** – Zoskupené podľa značky interpreta
+  - **Žánre** – Na základe vložených informácií o žánri
+  - **Skladatelia** – Organizované podľa metadát skladateľa
+- **Miesta**:
+  - **Miestne súbory** – Offline súbory uložené v aplikácii a skladby importované z aplikácie Súbory, zoskupené podľa piesní, albumov, interpretov a ďalších. Ak ich chcete prehliadať ako priečinky, použite kartu **Miestne súbory** (sekcie **Súbory v tejto aplikácii** a **Súbory na tomto iPhone**)
+  - **Online súbory** – Hudba streamovaná priamo z cloudových služieb
+- **iTunes hudba** – Zobrazuje sa za sekciou Miesta: hudba z vašej knižnice iPod (okrem Apple Music), zoskupená podľa piesní, albumov, interpretov a ďalších
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Zobrazenie albumov" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Odtiaľto sa môžete pripojiť k populárnym cloudovým platformám ako Dropbox
 
 Obrazovka **Pripojenia** obsahuje nasledujúce sekcie:
 
-- **Obľúbené súbory** – Rýchly prístup k priečinkom alebo súborom označeným ako obľúbené pre rýchlu navigáciu, obzvlášť užitočné v CarPlay.
-- **Nedávno otvorené súbory** – Zobrazte najnovšie súbory, ku ktorým ste pristúpili z pripojených služieb.
-- **Cloudové úložiská** – Spravujte všetky pripojené cloudové služby a lokálne sieťové disky.
+- **Obľúbené** (v sekcii **Rýchly prístup**) – Rýchly prístup k priečinkom alebo súborom označeným ako obľúbené pre rýchlu navigáciu, obzvlášť užitočné v CarPlay.
+- **Nedávne** (v sekcii **Rýchly prístup**) – Zobrazte najnovšie súbory, ku ktorým ste pristúpili z pripojených služieb.
+- **Cloudové úložisko** – Spravujte všetky pripojené cloudové služby a lokálne sieťové disky.
 
-Nové cloudové služby môžete pripojiť pomocou možnosti **"Pripojiť ku cloudovému úložisku"** na hlavnej obrazovke Pripojení. Po pripojení môžete navigovať v priečinkoch, prechádzať hudobné knižnice a dokonca streamovať alebo sťahovať skladby na cestách. Ak je priečinok hlboko vnorený, môžete ho **označiť ako Obľúbený** pre jednoduchý prístup neskôr — obzvlášť užitočné pre používateľov CarPlay, ktorí chcú rýchlu navigáciu.
+Nové cloudové služby môžete pripojiť pomocou možnosti **"Pripojiť cloudové úložisko"** na hlavnej obrazovke Pripojení. Po pripojení môžete navigovať v priečinkoch, prechádzať hudobné knižnice a dokonca streamovať alebo sťahovať skladby na cestách. Ak je priečinok hlboko vnorený, môžete ho **označiť ako Obľúbený** pre jednoduchý prístup neskôr — obzvlášť užitočné pre používateľov CarPlay, ktorí chcú rýchlu navigáciu.
 
 Môžete tiež použiť **Wi-Fi Drive** alebo **Zdieľanie súborov iTunes** na import hudby z počítača bezdrôtovo alebo cez USB. Podpora pripojenia k zariadeniam NAS, externým diskom a lokálnym sieťam vám dáva plnú kontrolu nad ukladaním a prístupom k hudbe.
 
@@ -166,21 +168,21 @@ Viac informácií o všetkých spôsoboch pripojenia a správy cloudových a sie
 
 ## Lokálne súbory
 
-Sekcia **Lokálne súbory** je vaše centrálne miesto na správu audio súborov uložených priamo na vašom zariadení alebo v adresári **Dokumenty** aplikácie Evermusic. Zahŕňa tiež offline súbory stiahnuté z cloudového úložiska, súbory vyrovnávacej pamäte audio prehrávača a priečinky, ktoré ste sprístupnili na offline prehrávanie. Táto sekcia zabezpečuje, že si môžete vychutnať svoju hudobnú knižnicu aj bez internetového pripojenia.
+Sekcia **Miestne súbory** je vaše centrálne miesto na správu audio súborov uložených priamo na vašom zariadení alebo v adresári **Dokumenty** aplikácie Evermusic. Zahŕňa tiež offline súbory stiahnuté z cloudového úložiska, súbory vyrovnávacej pamäte audio prehrávača a priečinky, ktoré ste sprístupnili na offline prehrávanie. Táto sekcia zabezpečuje, že si môžete vychutnať svoju hudobnú knižnicu aj bez internetového pripojenia.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lokálne súbory" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-with-images.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Obrazovka **Lokálne súbory** je organizovaná do nasledujúcich kľúčových sekcií:
+Obrazovka **Miestne súbory** je organizovaná do nasledujúcich kľúčových sekcií:
 
-- **Obľúbené súbory** – Skratky k priečinkom alebo súborom označeným ako obľúbené. Obzvlášť užitočné pre CarPlay alebo rýchly prístup.
-- **Nedávno otvorené súbory** – Skladby a priečinky, ktoré ste nedávno otvorili z lokálneho úložiska.
+- **Obľúbené** (v sekcii **Rýchly prístup**) – Skratky k priečinkom alebo súborom označeným ako obľúbené. Obzvlášť užitočné pre CarPlay alebo rýchly prístup.
+- **Nedávne** (v sekcii **Rýchly prístup**) – Skladby a priečinky, ktoré ste nedávno otvorili z lokálneho úložiska.
 - **Dokumenty** – Zobrazuje všetky súbory a priečinky v internom adresári Dokumenty aplikácie. Zahŕňa položky pridané cez sťahovanie z cloudu, Wi-Fi Drive, Zdieľanie súborov iTunes alebo USB prenos.
 - **Offline priečinky** – Zobrazuje všetky priečinky označené na offline použitie (napr. cloudové priečinky, albumy, prehrávače alebo kolekcie interpretov stiahnuté na offline prehrávanie).
 - **iCloud** – Zobrazuje obsah synchronizovaný cez iCloud Drive, čím zabezpečuje prístup na všetkých zariadeniach.
 - **Priečinky zariadenia** – Priečinky umiestnené mimo aplikácie na vašom iPhone/iPade. Tieto sa pridávajú manuálne cez systémový výber súborov alebo pripojenie priečinka.
-- **Audio prehrávač** – Priečinok vyrovnávacej pamäte používaný na crossfade a optimalizáciu výkonu. Dá sa vypnúť alebo vymazať v nastaveniach.
+- **Vyrovnávacia pamäť prehrávania** – Priečinok vyrovnávacej pamäte používaný na crossfade a optimalizáciu výkonu. Dá sa vypnúť alebo vymazať v nastaveniach.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Priečinky zariadenia v Lokálnych súboroch" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -200,13 +202,13 @@ Po otvorení priečinka nájdete v hornej časti sadu užitočných akcií:
 - **Zamiešať všetko** – Pridá rovnaké súbory v náhodnom poradí.
 - **Pokračovať v prehrávaní** – Obnoví prehrávanie z poslednej uloženej pozície, ak je to zapnuté v nastaveniach aplikácie.
 
-## Limit hĺbky obsahu
+## Limit navigácie
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Limit hĺbky obsahu" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Limit navigácie" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Pri používaní CarPlay sa môžete stretnúť s chybou **"Limit hĺbky obsahu"** — najmä ak vaša hudobná knižnica obsahuje veľa hlboko vnorených priečinkov.  
+Pri používaní CarPlay sa môžete stretnúť s upozornením **"Limit navigácie"** — najmä ak vaša hudobná knižnica obsahuje veľa hlboko vnorených priečinkov.  
 Deje sa to kvôli obmedzeniam systému CarPlay, ktorý obmedzuje počet úrovní priečinkov, ktoré môže zobraziť.
 
 **Ako to opraviť**
@@ -234,7 +236,7 @@ Obrazovka **Práve sa prehráva** obsahuje:
 
 - Kompletné ovládacie prvky prehrávania (prehrať, pozastaviť, ďalšia, predchádzajúca)  
 - Názov skladby, interpret a obal albumu  
-- Režimy prehrávania ako **Opakovanie**, **Zamiešanie** a úprava **Rýchlosti prehrávania**
+- Režimy prehrávania ako **Opakovať**, **Zamiešať** a úprava **Rýchlosti prehrávania**
 
 Táto obrazovka vám umožňuje mať kontrolu nad zážitkom z počúvania počas jazdy — bezpečne a efektívne.
 
@@ -247,25 +249,25 @@ Táto obrazovka vám umožňuje mať kontrolu nad zážitkom z počúvania poča
 Sekcia **Nastavenia** v rozhraní CarPlay vám umožňuje prispôsobiť správanie aplikácie počas jazdy. Tieto nastavenia pomáhajú zlepšiť výkon, znížiť rušivé elementy a poskytnúť plynulejší zážitok z počúvania.
 
 - **Obnoviť obrazovku** – Manuálne načítajte rozhranie CarPlay a aktualizujte všetky prvky obsahu.
-- **Všeobecné** – Konfigurácia základných nastavení prehrávania zvuku:
+- **Prehrávanie** – Konfigurácia základných nastavení prehrávania:
   - Režim opakovania
   - Režim zamiešania
-  - Režim audio výstupu
   - Uložiť pozíciu prehrávania
-  - Uložiť stav audio prehrávača
+  - Uložiť front prehrávania
+- **Zvuk** – Nastavenia zvuku, ako napríklad Režim audio výstupu, spolu so Zvukovým ekvalizérom, Prehrávaním s prelínaním a Prehrávaním bez medzier opísanými nižšie.
 
-- **Zoradenie** – Úprava spôsobu zoradenia obsahu v ponukách CarPlay ako súbory, hudobná knižnica a pripojenia.
+- **Zoradiť** – Úprava spôsobu zoradenia obsahu v ponukách CarPlay ako súbory, hudobná knižnica a pripojenia.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Menu možností zoradenia" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Limit načítania obsahu** – Nastavte, koľko položiek sa má zobraziť na obrazovke. Nižšie limity zlepšujú rýchlosť načítania a znižujú potrebu posúvania.
+- **Položiek na stránku** – Nastavte, koľko položiek sa má zobraziť na obrazovke. Nižšie limity zlepšujú rýchlosť načítania a znižujú potrebu posúvania.
 - **Zobraziť obrázky** – Zapnite/vypnite obaly albumov a ikony. Vypnutie obrázkov môže zlepšiť výkon CarPlay.
-- **Pozastaviť prehrávanie pri pripojení** – Automaticky pozastaví zvuk pri pripojení CarPlay, aby sa predišlo náhlemu hlasitému prehrávaniu.
-- **Načítanie súborov** – Určte, aký typ siete (iba Wi-Fi alebo Wi-Fi + mobilné dáta) sa má použiť pri načítaní cloudových súborov.
+- **Pokračovať po pripojení zariadenia** – Táto možnosť sa nachádza v aplikácii v **Nastavenia → Audio prehrávač → Všeobecné**, nie na obrazovke CarPlay. Vypnite ju, ak nechcete, aby sa prehrávanie po pripojení CarPlay spustilo automaticky, a predišli ste tak náhlemu hlasitému prehrávaniu.
+- **Načítanie súboru** – Určte, aký typ siete (iba Wi-Fi alebo Wi-Fi + mobilné dáta) sa má použiť pri načítaní cloudových súborov.
 
-- **Audio ekvalizér**
+- **Zvukový ekvalizér**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panel konfigurácie ekvalizéra" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-eq-configuration.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -277,7 +279,7 @@ Zapnite vstavaný audio ekvalizér, upravte frekvenčné pásma a vyberte z pred
 {{< ls-card title="" subtitle="Zoznam predvolieb ekvalizéra" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Prehrávanie s crossfade**
+- **Prehrávanie s prelínaním**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Prehrávanie s crossfade" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Evermusic a Flacbox podporujú širokú škálu audio formátov vrátane MP3, FL
 Nie. Hudbu si môžete stiahnuť z cloudového úložiska na offline prehrávanie. Keď sú súbory uložené lokálne na iPhone, prehrávajú sa cez CarPlay bez akéhokoľvek internetového pripojenia.
 {{% /ls-details %}}
 
-{{% ls-details title="Prečo sa mi zobrazuje chyba Limit hĺbky obsahu na CarPlay?" closed="true" %}}
+{{% ls-details title="Prečo sa mi zobrazuje upozornenie Limit navigácie na CarPlay?" closed="true" %}}
 CarPlay obmedzuje počet úrovní priečinkov, ktoré môže zobraziť. Ak je vaša hudba v hlboko vnorených priečinkoch, pridajte tieto priečinky do Obľúbených, aby ste k nim mali priamy prístup z ponuky Obľúbené v CarPlay.
 {{% /ls-details %}}
 

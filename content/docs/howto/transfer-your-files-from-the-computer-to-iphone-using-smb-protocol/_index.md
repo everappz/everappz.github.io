@@ -67,12 +67,12 @@ Follow these steps to enable seamless access between your computer and iOS devic
 
 *If Your Computer Appears in "Available Devices" Section:*
 
-If your computer is visible in the "Available devices" section and you selected "Anyone:Read Only" in the previous step, simply tap on your computer, and it will connect automatically.
+If your computer is visible after tapping "Available devices" in the "Local network" section and you selected "Anyone:Read Only" in the previous step, simply tap on your computer, and it will connect automatically.
 
 *If Your Computer Doesn't Appear Automatically:*
 
-1. Tap "Connect a cloud service."
-2. Select "SMB" in the "Connect a cloud service" screen.
+1. Tap "Connect a cloud storage."
+2. Select "SMB" in the "Connect a cloud storage" screen.
 
    
 {{< figure
@@ -100,7 +100,7 @@ If your computer is visible in the "Available devices" section and you selected 
   width="400"
 >}}
 
-6. Once you've connected your computer using the SMB protocol, it will appear in the "Cloud services" section of the "Connections" screen.
+6. Once you've connected your computer using the SMB protocol, it will appear in the "Cloud storage" section of the "Connections" screen.
 7. Open the connected service and navigate to the desired folder.
 
   {{< figure
@@ -129,7 +129,7 @@ Sometimes you may encounter issues with folders containing special characters wh
 2. **Use System File Open Menu:**  
    • Navigate to “Local files”.  
    • Scroll down to the “Files on this device” section.  
-   • Tap “Open files…” or “Open folders…”.  
+   • Tap “Open the files…” or “Open the folders…”.  
    • Locate your server and select the files or folders you need.  
    • Tap “Open” to confirm your selection.
 

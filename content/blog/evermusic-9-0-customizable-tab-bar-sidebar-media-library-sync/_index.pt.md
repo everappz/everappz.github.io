@@ -1,9 +1,9 @@
 ---
 title: "Evermusic 9.0: barra de separadores e barra lateral personalizáveis, sincronização da Biblioteca de multimédia e um design renovado"
 date: 2026-10-20
-description: "O Evermusic 9.0 para iPhone, iPad e Mac permite reordenar e editar a barra de separadores e a barra lateral, recolher e expandir secções, minimizar a barra de separadores ao deslocar e pesquisar dentro dos Ficheiros na nuvem. Sincroniza pastas externas na sua Biblioteca de multimédia, reconstrói a sincronização de metadados com um contador atualizado em tempo real, renova o design para os mais recentes iPhone e iPad e dispositivos dobráveis, reorganiza as Configurações, acrescenta a opção de excluir a aplicação da cópia de segurança do iTunes e do iCloud, scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast e novas traduções."
+description: "O Evermusic 9.0 para iPhone, iPad e Mac permite reordenar e editar a barra de separadores e a barra lateral, recolher e expandir secções, minimizar a barra de separadores ao deslocar e pesquisar dentro dos Ficheiros na nuvem. Sincroniza pastas externas na sua Biblioteca de multimédia, reconstrói a sincronização de metadados com um contador atualizado em tempo real, renova o design para os mais recentes iPhone e iPad e dispositivos dobráveis, reorganiza as Definições, acrescenta a opção de excluir a aplicação da cópia de segurança do iTunes e do iCloud, scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast e novas traduções."
 keywords: ["Evermusic 9.0", "atualização Evermusic", "barra de separadores personalizável iPhone", "barra lateral personalizável leitor de música iPad", "reordenar separadores aplicação de música iOS", "minimizar barra de separadores ao deslocar", "pesquisa de ficheiros na nuvem iPhone", "sincronização biblioteca de multimédia iOS", "sincronizar pastas externas leitor de música", "sincronização de metadados aplicação de música", "leitor de música na nuvem iPhone 2026", "leitor de música offline iOS", "excluir aplicação da cópia de segurança iCloud", "excluir aplicação da cópia de segurança iTunes", "scrobbling artista do álbum Last.fm", "correção capa Google Cast", "leitor de música iPhone dobrável", "leitor de música vista dividida iPad", "favoritos e comentários iPhone", "leitor de música liquid glass", "melhor leitor de música na nuvem iOS 2026"]
-tags: ["Evermusic", "Evermusic 9.0", "Barra de separadores", "Barra lateral", "Personalização", "Biblioteca de multimédia", "Sincronização de metadados", "Pastas externas", "Pesquisa de ficheiros na nuvem", "Configurações", "Cópia de segurança", "Cópia de segurança iCloud", "Last.fm", "Google Cast", "Liquid Glass", "iPad", "Dispositivos dobráveis", "Novidades"]
+tags: ["Evermusic", "Evermusic 9.0", "Barra de separadores", "Barra lateral", "Personalização", "Biblioteca de multimédia", "Sincronização de metadados", "Pastas externas", "Pesquisa de ficheiros na nuvem", "Definições", "Cópia de segurança", "Cópia de segurança iCloud", "Last.fm", "Google Cast", "Liquid Glass", "iPad", "Dispositivos dobráveis", "Novidades"]
 cascade:
   type: docs
 authors:
@@ -14,28 +14,28 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Em resumo:** o [Evermusic 9.0](/products/evermusic) é uma grande atualização de disposição para iPhone, iPad e Mac. Pode agora reordenar e editar a barra de separadores e a barra lateral, escolher que itens aparecem, acrescentar itens extra e recolher ou expandir as secções Conectar, Ficheiros locais, Biblioteca de multimédia e Configurações. Uma nova opção minimiza a barra de separadores enquanto desloca para uma vista mais limpa, e os Ficheiros na nuvem têm agora pesquisa. A sua Biblioteca de multimédia pode sincronizar pastas externas, e a sincronização de metadados foi reconstruída com um total e um contador de itens processados atualizados em tempo real, para que veja sempre o progresso. O design foi renovado para os mais recentes iPhone e iPad, incluindo dispositivos dobráveis, com fundos de vidro, barras superiores e inferiores afinados e cores que combinam com o aspeto claro e escuro do sistema. As Configurações foram reorganizadas, os separadores Favoritos e Comentários funcionam no iPhone, pode excluir a aplicação da cópia de segurança do iTunes e do iCloud, e há scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast e novas traduções.
+**Em resumo:** o [Evermusic 9.0](/products/evermusic) é uma grande atualização de disposição para iPhone, iPad e Mac. Pode agora reordenar e editar a barra de separadores e a barra lateral, escolher que itens aparecem, acrescentar itens extra e recolher ou expandir as secções Ligar, Ficheiros locais, Biblioteca de multimédia e Definições. Uma nova opção minimiza a barra de separadores enquanto desloca para uma vista mais limpa, e os Ficheiros na nuvem têm agora pesquisa. A sua Biblioteca de multimédia pode sincronizar pastas externas, e a sincronização de metadados foi reconstruída com um total e um contador de itens processados atualizados em tempo real, para que veja sempre o progresso. O design foi renovado para os mais recentes iPhone e iPad, incluindo dispositivos dobráveis, com fundos de vidro, barras superiores e inferiores afinados e cores que combinam com o aspeto claro e escuro do sistema. As Definições foram reorganizadas, os separadores Marcadores e Comentários funcionam no iPhone, pode excluir a aplicação da cópia de segurança do iTunes e do iCloud, e há scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast e novas traduções.
 
 ---
 
 ## Olá a todos!
 
-O Evermusic 9.0 está pronto para transferir. Esta atualização trata de tornar a aplicação sua. É você que decide que separadores vê, como estão ordenados e quanto do ecrã a interface ocupa. Também tornámos a Biblioteca de multimédia mais inteligente, renovámos todo o aspeto para os mais recentes iPhone e iPad e arrumámos as Configurações para que tudo seja mais fácil de encontrar.
+O Evermusic 9.0 está pronto para transferir. Esta atualização trata de tornar a aplicação sua. Decide que separadores vê, como estão ordenados e quanto do ecrã a interface ocupa. Também tornámos a Biblioteca de multimédia mais inteligente, renovámos todo o aspeto para os mais recentes iPhone e iPad e arrumámos as Definições para que tudo seja mais fácil de encontrar.
 
 ## Barra de separadores e barra lateral personalizáveis
 
-A maior mudança na 9.0 é que a disposição principal é agora sua para moldar. A barra de separadores na parte inferior do iPhone e a barra lateral no iPad já não são fixas. É você que escolhe o que vai onde.
+A maior mudança na 9.0 é que a disposição principal é agora sua para moldar. A barra de separadores na parte inferior do iPhone e a barra lateral no iPad já não são fixas. Escolha o que vai onde.
 
 - **Reordene e edite os seus separadores.** Escolha que itens aparecem na barra de separadores e na barra lateral e depois organize-os na ordem que preferir. Arraste-os até que a aplicação corresponda à forma como realmente ouve.
 - **Acrescente itens extra.** Traga mais da aplicação para a superfície. Se abre o mesmo ecrã todos os dias, coloque-o a um toque de distância.
-- **Recolha ou expanda secções.** As secções Conectar, Ficheiros locais, Biblioteca de multimédia e Configurações podem recolher-se quando não precisa delas e voltar a abrir-se quando precisa. Isto mantém as listas longas curtas e fáceis de percorrer.
+- **Recolha ou expanda secções.** As secções Ligar, Ficheiros locais, Biblioteca de multimédia e Definições podem recolher-se quando não precisa delas e voltar a abrir-se quando precisa. Isto mantém as listas longas curtas e fáceis de percorrer.
 - **Minimize a barra de separadores ao deslocar.** Ative a nova opção e a barra de separadores afasta-se à medida que desloca por uma lista, dando-lhe mais espaço para a sua música e uma vista mais limpa e focada. Volta no momento em que precisa dela.
 
 Como o leitor e os ecrãs principais permanecem disponíveis independentemente da forma como organiza tudo, pode personalizar livremente sem perder o acesso a nada importante.
 
 ## Pesquisa nos Ficheiros na nuvem
 
-Encontrar um ficheiro numa conta grande na nuvem costumava significar muito deslocamento. Na 9.0, os Ficheiros na nuvem têm a sua própria pesquisa. Escreva parte de um nome e salte diretamente para a faixa, álbum ou pasta que pretende, em todo o seu armazenamento na nuvem conectado. É uma pequena mudança que poupa muitos toques, sobretudo em contas com milhares de ficheiros.
+Encontrar um ficheiro numa conta grande na nuvem costumava significar muito deslocamento. Na 9.0, os Ficheiros na nuvem têm a sua própria pesquisa. Escreva parte de um nome e salte diretamente para a faixa, álbum ou pasta que pretende, em todo o seu armazenamento na nuvem ligado. É uma pequena mudança que poupa muitos toques, sobretudo em contas com milhares de ficheiros.
 
 ## Biblioteca de multimédia
 
@@ -54,12 +54,12 @@ O Evermusic 9.0 foi concebido para o mais recente hardware e o mais recente aspe
 - **Cores que combinam com o sistema.** O aspeto claro e escuro acompanha agora o sistema mais de perto, por isso o Evermusic sente-se em casa ao lado das suas outras aplicações em ambos os modos.
 - **Aperfeiçoamento da vista dividida e da navegação.** Muitas correções mais pequenas na vista dividida no iPad e na forma como se desloca entre ecrãs, para que as transições sejam mais suaves e as disposições se mantenham estáveis quando roda ou redimensiona.
 
-## Configurações, reorganizadas
+## Definições, reorganizadas
 
-As Configurações cresceram ao longo dos anos, por isso demos-lhes uma arrumação. As opções têm o mesmo poder que espera, apenas mais fáceis de alcançar.
+As Definições cresceram ao longo dos anos, por isso demos-lhes uma arrumação. As opções têm o mesmo poder que espera, apenas mais fáceis de alcançar.
 
-- **Estrutura mais clara.** As Configurações estão agrupadas em Interface do utilizador, Personalização, Biblioteca de multimédia, Gestor de ficheiros e CarPlay, para que as opções relacionadas fiquem juntas e perca menos tempo a procurar.
-- **Favoritos e Comentários no iPhone.** Os separadores Favoritos e Comentários, que o ajudam a marcar pontos em faixas longas e a guardar notas, estão agora disponíveis no iPhone, não apenas nos ecrãs maiores.
+- **Estrutura mais clara.** As Definições estão agrupadas em Interface do utilizador, Personalização, Biblioteca de multimédia, Gestor de ficheiros e CarPlay, para que as opções relacionadas fiquem juntas e perca menos tempo a procurar.
+- **Marcadores e Comentários no iPhone.** Os separadores Marcadores e Comentários, que o ajudam a marcar pontos em faixas longas e a guardar notas, estão agora disponíveis no iPhone, não apenas nos ecrãs maiores.
 
 ## Cópia de segurança
 
@@ -76,7 +76,7 @@ As Configurações cresceram ao longo dos anos, por isso demos-lhes uma arrumaç
 
 O Evermusic 9.0 foi construído em torno de uma ideia: a aplicação deve adaptar-se à forma como ouve, e não o contrário.
 
-1. **Uma disposição que controla.** Reordene a barra de separadores e a barra lateral, acrescente os itens que usa, recolha os que não usa e minimize a barra de separadores para uma vista mais limpa. A aplicação finalmente curva-se aos seus hábitos.
+1. **Uma disposição que controla.** Reordene a barra de separadores e a barra lateral, acrescente os itens que utiliza, recolha os que não utiliza e minimize a barra de separadores para uma vista mais limpa. A aplicação finalmente curva-se aos seus hábitos.
 2. **Uma biblioteca mais inteligente.** As pastas externas sincronizam agora, a sincronização de metadados mostra progresso real, e uma longa lista de correções de fiabilidade mantém a sua coleção precisa.
 3. **Um aspeto fresco e nativo.** Suporte total para os mais recentes iPhone e iPad e dispositivos dobráveis, superfícies de vidro afinadas e cores que combinam com o sistema fazem o Evermusic parecer certo no hardware de hoje.
 
@@ -89,11 +89,11 @@ Obrigado por utilizar o Evermusic. Lemos os seus comentários e continuamos a me
 ## Perguntas frequentes
 
 {{% ls-details title="O que há de novo no Evermusic 9.0?" closed="true" %}}
-O Evermusic 9.0 acrescenta uma barra de separadores e uma barra lateral personalizáveis que pode reordenar e editar, a opção de recolher e expandir as secções Conectar, Ficheiros locais, Biblioteca de multimédia e Configurações, uma definição para minimizar a barra de separadores ao deslocar e pesquisa dentro dos Ficheiros na nuvem. A Biblioteca de multimédia pode agora sincronizar pastas externas, e a sincronização de metadados foi reconstruída com um total e um contador de itens processados atualizados em tempo real. O design foi renovado para os mais recentes iPhone e iPad e dispositivos dobráveis, as Configurações foram reorganizadas, os separadores Favoritos e Comentários funcionam no iPhone, e pode excluir a aplicação da cópia de segurança do iTunes e do iCloud. Acrescenta também scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast, novas traduções e muitas correções mais pequenas.
+O Evermusic 9.0 acrescenta uma barra de separadores e uma barra lateral personalizáveis que pode reordenar e editar, a opção de recolher e expandir as secções Ligar, Ficheiros locais, Biblioteca de multimédia e Definições, uma definição para minimizar a barra de separadores ao deslocar e pesquisa dentro dos Ficheiros na nuvem. A Biblioteca de multimédia pode agora sincronizar pastas externas, e a sincronização de metadados foi reconstruída com um total e um contador de itens processados atualizados em tempo real. O design foi renovado para os mais recentes iPhone e iPad e dispositivos dobráveis, as Definições foram reorganizadas, os separadores Marcadores e Comentários funcionam no iPhone, e pode excluir a aplicação da cópia de segurança do iTunes e do iCloud. Acrescenta também scrobbling do artista do álbum no Last.fm, uma correção da capa no Google Cast, novas traduções e muitas correções mais pequenas.
 {{% /ls-details %}}
 
 {{% ls-details title="Como personalizo a barra de separadores e a barra lateral no Evermusic?" closed="true" %}}
-Abra as configurações da interface do utilizador, depois escolha que itens aparecem na barra de separadores e na barra lateral e arraste-os para a ordem que pretende. Pode acrescentar itens extra para que os seus ecrãs favoritos fiquem a um toque de distância, e pode recolher ou expandir as secções Conectar, Ficheiros locais, Biblioteca de multimédia e Configurações. O leitor e os ecrãs principais permanecem sempre disponíveis, por isso pode reorganizar tudo livremente sem perder o acesso a nada.
+Abra Definições → Personalização, depois escolha que itens aparecem na barra de separadores e na barra lateral e arraste-os para a ordem que pretende. Pode acrescentar itens extra para que os seus ecrãs favoritos fiquem a um toque de distância, e pode recolher ou expandir as secções Ligar, Ficheiros locais, Biblioteca de multimédia e Definições. O leitor e os ecrãs principais permanecem sempre disponíveis, por isso pode reorganizar tudo livremente sem perder o acesso a nada.
 {{% /ls-details %}}
 
 {{% ls-details title="O que faz a minimização da barra de separadores ao deslocar?" closed="true" %}}
@@ -109,7 +109,7 @@ A sincronização de metadados é quando o Evermusic lê o título, o artista, o
 {{% /ls-details %}}
 
 {{% ls-details title="Como pesquiso os meus ficheiros na nuvem no Evermusic?" closed="true" %}}
-Abra os Ficheiros na nuvem e use o novo campo de pesquisa no topo. Escreva parte do nome de um ficheiro, álbum ou pasta e o Evermusic salta diretamente para a correspondência em todo o seu armazenamento na nuvem conectado. Isto é muito mais rápido do que deslocar, sobretudo em contas que contêm milhares de ficheiros.
+Abra os Ficheiros na nuvem e utilize o novo campo de pesquisa no topo. Escreva parte do nome de um ficheiro, álbum ou pasta e o Evermusic salta diretamente para a correspondência em todo o seu armazenamento na nuvem ligado. Isto é muito mais rápido do que deslocar, sobretudo em contas que contêm milhares de ficheiros.
 {{% /ls-details %}}
 
 {{% ls-details title="Como impeço o Evermusic de encher a minha cópia de segurança do iCloud ou do iTunes?" closed="true" %}}

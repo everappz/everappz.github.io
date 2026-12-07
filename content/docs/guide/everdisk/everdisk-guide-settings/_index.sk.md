@@ -8,11 +8,11 @@ readingTime: 12
 ---
 
 
-Karta **Nastavenia** zoskupuje všetko do troch hlavných oblastí - **Zdieľanie**, **Sieť** a **Správca súborov** - plus Premium, spätná väzba a právne odkazy. Táto stránka vysvetľuje každé nastavenie a jeho predvolenú hodnotu.
+Karta **Nastavenia** zoskupuje všetko do piatich oblastí - **Zdieľanie**, **Sieť**, **Správca súborov**, **Prehliadače** a **Vzhľad** - plus Premium, upozornenia, pomoc, spätná väzba a právne odkazy. Táto stránka podrobne vysvetľuje nastavenia Zdieľanie, Sieť a Správca súborov; **Prehliadače** určujú, ktorý prehliadač otvára súbory PDF, Word, tabuľky, prezentácie a OpenDocument, a **Vzhľad** nastavuje svetlý/tmavý režim a farbu zvýraznenia. Táto stránka vysvetľuje každé nastavenie a jeho predvolenú hodnotu.
 
 ## Premium
 
-V hornej časti Nastavení vidíte svoj stav Premium alebo tlačidlo **Odomknúť všetky funkcie**. Everdisk sa dá používať zadarmo s niekoľkými obmedzeniami; jednorazový nákup **Premium Lifetime** ich odstráni. Pozri [Premium](#premium-lifetime) na konci tejto stránky.
+V hornej časti Nastavení vidíte svoj stav Premium alebo tlačidlo **Prejsť na Premium**. Everdisk sa dá používať zadarmo s niekoľkými obmedzeniami; jednorazový nákup **Premium Lifetime** ich odstráni. Pozrite [Premium](#premium-lifetime) na konci tejto stránky.
 
 ## Nastavenia zdieľania
 
@@ -43,22 +43,22 @@ Zapnite alebo vypnite každý server. Štandardne je zapnutých všetkých päť
 - **Televízor a mediálne centrum** (DLNA)
 - **Prehliadač** (HTTP)
 - **Počítač** (WebDAV)
-- **Počítač (pokročilé)** (SMB) - sieťový disk pre Mac, Windows a Linux; na Macu sa zobrazí samostatne v bočnom paneli Finderu. Jediné pripojenie, ktoré sa dá zašifrovať.
 - **Ostatné aplikácie a zariadenia** (FTP)
+- **Počítač (pokročilé)** (SMB) - sieťový disk pre Mac, Windows a Linux; na Macu sa zobrazí samostatne v bočnom paneli Finderu. Jediné pripojenie, ktoré sa dá zašifrovať.
 
-### Fotografie
+### Fotky
 
-- **Formát** - Pôvodný alebo Najkompatibilnejší (JPEG).
-- **Kvalita** - Pôvodná, Vysoká, Stredná alebo Nízka.
+- **Formát** - Originál alebo Najkompatibilnejší (JPEG).
+- **Kvalita** - Originál, Vysoká, Stredná alebo Nízka.
 
-Čokoľvek iné než Pôvodný konvertuje fotografie počas zdieľania, čo je pomalšie. Konverzia je funkcia Premium.
+Čokoľvek iné než Originál konvertuje fotografie počas zdieľania, čo je pomalšie. Konverzia je funkcia Premium.
 
 ### Videá
 
-- **Formát** - Pôvodný alebo Najkompatibilnejší (H.264 MP4).
-- **Kvalita** - Pôvodná, Vysoká, Stredná alebo Nízka.
+- **Formát** - Originál alebo Najkompatibilnejší (H.264 MP4).
+- **Kvalita** - Originál, Vysoká, Stredná alebo Nízka.
 
-Rovnaký princíp ako pri Fotografiách: Pôvodný je najrýchlejší a konverzia je Premium. Ak staršia TV nedokáže prehrať video, znížte kvalitu.
+Rovnaký princíp ako pri Fotkách: Originál je najrýchlejší a konverzia je Premium. Ak staršia TV nedokáže prehrať video, znížte kvalitu.
 
 ### Rozšírené
 
@@ -71,7 +71,7 @@ Rovnaký princíp ako pri Fotografiách: Pôvodný je najrýchlejší a konverzi
 ### Náhľady DLNA
 
 - **Zobraziť miniatúry** - publikuje náhľadové obrázky pre TV. Štandardne zapnuté (zadarmo).
-- Zvoľte, ktoré veľkosti publikovať: **Malá (160px)**, **Stredná (640px)**, **Veľká (1024px)**, **Extra veľká (4096px)**.
+- Zvoľte, ktoré veľkosti publikovať: **Malý (160 px)**, **Stredný (640 px)**, **Veľký (1024 px)**, **Veľmi veľký (4096 px)**.
 
 ## Sieťové nastavenia
 
@@ -82,9 +82,12 @@ Rovnaký princíp ako pri Fotografiách: Pôvodný je najrýchlejší a konverzi
 
 ## Nastavenia správcu súborov
 
-- **Trvalo mazať súbory** - mazať okamžite bez koša. Štandardne vypnuté. Pozri [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access).
-- **Obnoviť všetky správy upozornení** - vráti tipové bannery, ktoré ste zavreli.
+- **Trvalo mazať súbory** - mazať okamžite bez koša. Štandardne vypnuté. Pozrite [Prístup a súkromie](/docs/guide/everdisk/everdisk-guide-access).
 - **Vyrovnávacia pamäť náhľadov** - zobrazí, koľko miesta zaberajú uložené náhľady, a **Vymazať vyrovnávaciu pamäť náhľadov**.
+
+## Upozornenia
+
+- **Obnoviť všetky správy upozornení** - vráti tipové bannery, ktoré ste zavreli. Nájdete ho na hlavnej obrazovke Nastavení v časti **Upozornenia**.
 
 ## Spätná väzba a právne informácie
 
@@ -96,9 +99,8 @@ Everdisk sa dá používať zadarmo. Jediný nákup **Premium Lifetime** - jedno
 
 - **Neobmedzené priečinky** - zdieľajte viac než 5 priečinkov.
 - **Neobmedzené pripojenia** - uložte viac než 10 serverov na karte Zariadenia.
-- **Konverzia fotiek a videí** - zdieľajte v akejkoľvek kvalite inej než Pôvodná.
-- **Šifrovanie SMB** - chráňte prenosy SMB pomocou šifrovania SMB3 (AES).
-- **Vlastné porty** - nastavte si vlastné porty HTTP, WebDAV, SMB a FTP.
+- **Konverzia fotiek a videí** - zdieľajte v akejkoľvek kvalite inej než Originál.
+- **Pokročilá konfigurácia servera** - nastavte si vlastné porty HTTP, WebDAV, SMB a FTP a vyžadujte šifrovanie SMB3 (AES) pre prenosy SMB.
 - **Automaticky spustiť zdieľanie** - spustite zdieľanie automaticky pri otvorení aplikácie.
 - **Prispôsobenie zariadenia** - vlastný názov zariadenia, ikona avatara, gradient pozadia alebo fotografický avatar.
 

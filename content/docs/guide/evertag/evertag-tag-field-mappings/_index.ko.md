@@ -2,7 +2,7 @@
 title: "태그 필드 매핑"
 date: 2020-02-01
 description: "내부 필드 이름 및 주요 메타데이터 형식 간의 매핑을 포함하여 Evertag 앱에서 지원하는 오디오 태그 필드의 전체 목록을 살펴보세요."
-keywords: ["오디오 메타데이터", "오디오 태그", "ID3 태그", "Vorbis 댓글", "MP4 태그", "ASF 메타데이터", "Evertag 태그 지원", "음악 파일 태그", "오디오 태그 형식"]
+keywords: ["오디오 메타데이터", "오디오 태그", "ID3 태그", "Vorbis Comment", "MP4 태그", "ASF 메타데이터", "Evertag 태그 지원", "음악 파일 태그", "오디오 태그 형식"]
 tags: ["Evertag", "오디오 태그", "메타데이터", "ID3", "Vorbis", "MP4", "ASF"]
 cascade:
   type: docs
@@ -120,7 +120,7 @@ Evertag가 음악 라이브러리에 대한 태그 데이터를 구성하고 편
 - **MP4 (3g2, m4a, m4b, m4p, m4r, m4v, mp4)**: ----:com.apple.iTunes:CATALOGNUMBER
 - **Vorbis Comments (flac, ogg)**: CATALOGNUMBER
 
-## 댓글
+## 코멘트
 - **APE (ape)**: Comment, COMMENT
 - **ASF/Windows Media (asf, wma)**: Comment
 - **ID3v2 (afc, aif, aifc, aiff, mp3, wav)**: COMM

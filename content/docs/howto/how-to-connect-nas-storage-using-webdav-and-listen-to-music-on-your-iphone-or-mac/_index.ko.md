@@ -50,15 +50,15 @@ WebDAV를 사용하여 NAS 스토리지를 연결하고 음악 라이브러리�
 
 ## 5단계: Evermusic/Flacbox로 Synology NAS에 연결
 
-1. Evermusic 또는 Flacbox 앱을 열고 **연결하기** 탭으로 이동합니다.
+1. Evermusic 또는 Flacbox 앱을 열고 **연결** 탭으로 이동합니다.
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic의 연결하기 탭" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic의 연결 탭" width="600" >}}
 
-2. 자동 연결의 경우, **사용 가능한 장치** 섹션에서 Synology NAS를 찾아 탭하여 연결합니다.
+2. 자동 연결의 경우, **로컬 네트워크** 섹션에서 **사용 가능한 기기**를 탭하고 Synology NAS를 찾아 탭하여 연결합니다.
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="사용 가능한 장치 목록" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="사용 가능한 기기 목록" width="600" >}}
 
-3. 수동 연결의 경우, **클라우드 서비스 연결**을 선택하고 **WebDAV**를 선택합니다. 서버 주소를 다음 형식으로 입력합니다: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER(예: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. 수동 연결의 경우, **클라우드 저장소 연결**을 선택하고 **WebDAV**를 선택합니다. 서버 주소를 다음 형식으로 입력합니다: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER(예: [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="수동 WebDAV 구성" width="600" >}}
 
@@ -66,7 +66,7 @@ WebDAV를 사용하여 NAS 스토리지를 연결하고 음악 라이브러리�
 
 ## 6단계: 음악 탐색 및 재생
 
-1. 연결되면 장치가 **연결된 액세서리** 목록에 나타납니다.
+1. 연결되면 서버가 **클라우드 저장소** 섹션에 나타납니다.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Evermusic의 연결된 장치" width="600" >}}
 
@@ -76,9 +76,9 @@ WebDAV를 사용하여 NAS 스토리지를 연결하고 음악 라이브러리�
 
 ## 7단계: 연결된 클라우드 폴더를 음악 라이브러리에 추가
 
-1. 앱에서 **음악 라이브러리** 섹션을 엽니다.
-2. **음악 추가**를 선택하고 **연결하기**를 선택합니다.
-3. 연결된 NAS 서버를 선택하고 **음악** 폴더를 선택합니다. **완료됨**을 탭합니다.
+1. 앱에서 **라이브러리** 섹션을 엽니다.
+2. **추가 작업** 버튼을 탭하고 **파일 추가**를 선택한 다음 **연결**을 선택합니다.
+3. 연결된 NAS 서버를 선택하고 **음악** 폴더를 선택합니다. **완료**를 탭합니다.
 4. 앱이 음악 폴더를 스캔하고 지원되는 오디오 파일을 음악 라이브러리에 추가합니다. 메타데이터가 로드되고 트랙이 앨범, 아티스트, 장르별로 그룹화됩니다.
 
 ## 결론
@@ -103,6 +103,6 @@ WebDAV는 HTTP/HTTPS를 통해 작동하며 인터넷을 통한 원격 액세스
 네. Evermusic과 Flacbox 모두 WebDAV를 통해 NAS 스토리지에서 스트리밍할 때 FLAC, ALAC, WAV, DSD 및 기타 고해상도 포맷을 지원합니다.
 {{% /ls-details %}}
 
-{{% ls-details title="사용 가능한 장치에서 내 NAS를 찾을 수 없는 이유는 무엇인가요?" closed="true" %}}
+{{% ls-details title="사용 가능한 기기에서 내 NAS를 찾을 수 없는 이유는 무엇인가요?" closed="true" %}}
 iPhone/Mac과 NAS가 같은 Wi-Fi 네트워크에 있는지 확인하세요. 자동 검색이 작동하지 않으면 수동 연결 옵션을 사용하여 NAS IP 주소와 WebDAV 포트를 직접 입력하세요.
 {{% /ls-details %}}

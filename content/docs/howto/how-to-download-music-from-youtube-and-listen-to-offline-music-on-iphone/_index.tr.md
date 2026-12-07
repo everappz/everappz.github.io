@@ -114,7 +114,7 @@ Evermusic ayrıca şarkılarınızı tercihlerinize göre gruplayabileceğiniz b
 
 ### Adım 6: Evermusic'te "Yerel Dosyalar" Kullanarak İçe Aktarma
 
-Başka bir durum çok daha basittir. "Yerel dosyalar" sekmesini açın, "Bu iPhone'daki Dosyalar" bölümüne gidin ve dosya içe aktarma iletişim kutusunu açmak için "Dosyaları aç..." seçeneğini seçin. Bu iletişim kutusunda indirilen dosyayı seçip uygulamaya aktarabilirsiniz. iPhone'unuza indirilen birkaç dosyanız varsa, "Klasörü aç..." seçeneğini seçip "İndirilenler" klasörünü seçmeniz yeterlidir. Bu durumda, "İndirilenler" klasöründeki tüm dosyalar uygulamaya aktarılacaktır.
+Başka bir durum çok daha basittir. "Yerel dosyalar" sekmesini açın, "Bu iPhone'daki Dosyalar" bölümüne gidin ve dosya içe aktarma iletişim kutusunu açmak için "Dosyaları aç..." seçeneğini seçin. Bu iletişim kutusunda indirilen dosyayı seçip uygulamaya aktarabilirsiniz. iPhone'unuza indirilen birkaç dosyanız varsa, "Bir klasör aç..." seçeneğini seçip "İndirilenler" klasörünü seçmeniz yeterlidir. Bu durumda, "İndirilenler" klasöründeki tüm dosyalar uygulamaya aktarılacaktır.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

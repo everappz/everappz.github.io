@@ -10,7 +10,7 @@ keywords: ["katso upotettuja sanoituksia iPhone", "Evermusic näytä sanoitukset
 {{< ls-author-byline >}}
 
 
-**Lyhyesti:** Evermusic iPhonelle ja Macille näyttää upotetut sanoitukset, kommenttikentät ja ulkoiset .lrc-tiedostot mille tahansa ääniraidalle. Avaa soitin, napauta **Lisää toimintoja** ja valitse sitten **Kommentit** nähdäksesi sanoitukset kolmessa tilassa: Kommentit, Upotetut sanoitukset ja LRC-tiedosto.
+**Lyhyesti:** Evermusic iPhonelle ja Macille näyttää upotetut sanoitukset, kommenttikentät ja ulkoiset .lrc-tiedostot mille tahansa ääniraidalle. Avaa soitin, napauta **Lisää toimintoja** ja valitse sitten **Sanoitukset** nähdäksesi sanoitukset kolmessa tilassa: Kommentit, Upotetut sanoitukset ja LRC-tiedosto.
 
 Löydä kuinka helposti voit katsella upotettuja sanoituksia musiikillesi iPhonella tai Macilla **Evermusic**-sovelluksella. Olipa kyse tekstistä, sanoituksista, kommenteista tai LRC-tiedostoista, tämä opas näyttää sinulle vaihe vaiheelta, kuinka pääset käsiksi ja nautit kappaleittesi sanoituksista saumattomasti.
 
@@ -25,10 +25,10 @@ Löydä kuinka helposti voit katsella upotettuja sanoituksia musiikillesi iPhone
 3. Napauta **Lisää toimintoja** -painiketta oikeassa yläkulmassa.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Valitse **Kommentit**-valikkokohta.  
+4. Valitse **Sanoitukset**-valikkokohta.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. **Raidan kommentit** -näytöllä pyyhkäise vaihtaaksesi kolmen näyttötilan välillä:
+5. **Sanoitukset**-näytöllä pyyhkäise vaihtaaksesi kolmen näyttötilan välillä:
    - **Kommentit**
    - **Upotetut sanoitukset**
    - **LRC-tiedosto**
@@ -48,17 +48,17 @@ Löydä kuinka helposti voit katsella upotettuja sanoituksia musiikillesi iPhone
 
 ## Ota nopea kommenttien käyttö käyttöön audiosoittimesta
 
-Voit vaihtaa **Kansikuvan**, **Jonon** ja **Kommentit**-näkymien välillä käyttämällä näkymän vaihtopainiketta audiosoittimen näytöllä.
+Voit vaihtaa **Kansikuvan**, **Jonon** ja **Sanoitukset**-näkymien välillä käyttämällä näkymän vaihtopainiketta audiosoittimen näytöllä.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
-1. Siirry kohtaan **Asetukset > Audiosoitin > Personointi**
-2. Vieritä kohtaan **Päänäytön painikkeet**
-3. Ota **Kommentit**-valikkokohta käyttöön
+1. Siirry kohtaan **Asetukset > Äänisoitin > Personointi**
+2. Vieritä kohtaan **Toiminnot päänäytössä**
+3. Ota **Sanoitukset**-valikkokohta käyttöön
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Palaa pääsoittimeen ja napauta **äänijonopainiketta** useita kertoja vaihtaaksesi näkymien välillä ja saavuttaaksesi **Kommentit**-näytön.
+Palaa pääsoittimeen ja napauta **äänijonopainiketta** useita kertoja vaihtaaksesi näkymien välillä ja saavuttaaksesi **Sanoitukset**-näytön.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Upotettujen sanoitusten, kommenttien tai synkronoitujen `.lrc`-tiedostojen katso
 ## UKK
 
 {{% ls-details title="Kuinka katson upotettuja sanoituksia iPhonellani?" closed="true" %}}
-Avaa Evermusic, toista kappale, napauta Lisää toimintoja koko näytön soittimessa ja valitse Kommentit. Pyyhkäise Upotetut sanoitukset -välilehdelle nähdäksesi äänitiedoston tageihin tallennetut sanoitukset.
+Avaa Evermusic, toista kappale, napauta Lisää toimintoja koko näytön soittimessa ja valitse Sanoitukset. Pyyhkäise Upotetut sanoitukset -välilehdelle nähdäksesi äänitiedoston tageihin tallennetut sanoitukset.
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä on LRC-tiedosto ja miten se toimii?" closed="true" %}}

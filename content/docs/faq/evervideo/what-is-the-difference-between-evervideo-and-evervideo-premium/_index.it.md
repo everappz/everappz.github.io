@@ -25,10 +25,10 @@ La versione gratuita dell'applicazione offre un acquisto in-app a vita una tantu
 ## Condivisione degli acquisti tra iOS e Mac
 Gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac, usando iCloud per sincronizzare queste informazioni. Se hai la versione premium sul tuo dispositivo iOS, assicurati di avere la versione più recente installata e che iCloud sia abilitato. Avvia l'app su iOS e attendi un minuto perché le informazioni sull'acquisto vengano caricate su iCloud.
 
-Puoi anche provare a premere il pulsante "Ripristina acquisti" nelle impostazioni dell'app. Dopodiché, installa la versione più recente dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto perché l'app scarichi le informazioni sull'acquisto da iCloud. La versione premium dovrebbe attivarsi automaticamente sul tuo Mac.
+Puoi anche provare a premere il pulsante "Ripristinare acquisti" nelle impostazioni dell'app. Dopodiché, installa la versione più recente dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di utilizzare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Attendi un minuto perché l'app scarichi le informazioni sull'acquisto da iCloud. La versione premium dovrebbe attivarsi automaticamente sul tuo Mac.
 
 ## Ripristino su un nuovo dispositivo iOS
-Per ripristinare il tuo acquisto sul nuovo dispositivo usa semplicemente il menu "Ripristina acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti controlla se il dispositivo è connesso allo stesso account iTunes utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
+Per ripristinare il tuo acquisto sul nuovo dispositivo usa semplicemente il menu "Ripristinare acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti controlla se il dispositivo è connesso allo stesso account iTunes utilizzato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Schermata acquisto ripristinato" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Una volta aggiornata l'app, vedrai la schermata dello stato Premium con i dettag
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Schermata stai usando Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Prova Premium gratuitamente
-
-Inoltre, c'è un'opportunità a tempo limitato per "**Prova Premium gratuitamente**". Puoi accedere a questa funzione tramite il menu "Prova Premium gratuitamente". Semplicemente guardando una pubblicità o spargendo la voce sull'app tra i tuoi amici, puoi sbloccare la versione Premium gratuitamente durante questo periodo promozionale. Questo ti dà la possibilità di vivere le funzionalità premium senza alcun impegno finanziario.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Schermata prova Premium gratuitamente" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Gratuito

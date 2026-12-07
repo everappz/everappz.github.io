@@ -21,7 +21,7 @@ authors:
 يوفر **نمط غلاف الألبوم بملء الشاشة** الجديد شاشة تشغيل نظيفة وخالية من التشتيت. فقط عناصر التحكم الأساسية مرئية، مما يتيح للعمل الفني أن يحتل مركز الاهتمام.
 
 > فعّله من:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `الإعدادات > مشغل الصوت > التخصيص > نمط شاشة مشغل الصوت`
 
 ## دعم Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ authors:
 - CoverFlow
 
 > اضبطه من:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `الإعدادات > مشغل الصوت > التخصيص > نمط تمرير أغلفة الألبومات`
 
 ## خلايا قائمة مدمجة للشاشات الصغيرة
 
 تحكم في تخطيط خلايا القائمة مع **الوضع المدمج**، ومسافات أقل، و**أيقونات أصغر**. هذا يساعد في زيادة المحتوى المرئي على الأجهزة الأصغر.
 
 > خصصه من:  
-> `Settings > Personalization > List Cells Style`
+> `الإعدادات > التخصيص > مظهر العناصر في القائمة`
 
 ## إدارة الملفات بالسحب والإفلات
 
@@ -65,7 +65,7 @@ authors:
 - ملفات السحابة المحتوية على أعمال فنية مضمنة
 
 > فعّل دعم الأغلفة المضمنة للملفات السحابية من:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `الإعدادات > مكتبة > أغلفة الألبومات > تحميل أغلفة الألبومات للملفات عبر الإنترنت`
 
 ## إصلاح أغلفة مكتبة iTunes
 
@@ -86,7 +86,7 @@ authors:
 {{% /ls-details %}}
 
 {{% ls-details title="هل يمكنني تخصيص نمط تمرير أغلفة الألبومات؟" closed="true" %}}
-نعم. انتقل إلى Settings > Audio Player > Personalization > Album Covers Scrolling Style واختر من ستة خيارات: MacDoc، Linear، Rotary، Inverted Rotary، Cylinder، أو CoverFlow.
+نعم. انتقل إلى الإعدادات > مشغل الصوت > التخصيص > نمط تمرير أغلفة الألبومات واختر نمطًا مثل Mac Dock أو Linear أو Rotary أو Inverted Rotary أو Cylinder أو Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="هل يعمل المشغل المبسط مع جميع الأجهزة؟" closed="true" %}}

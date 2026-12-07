@@ -24,9 +24,9 @@ Evermusic 3.6 liefert sechs wichtige Funktionen mit Fokus auf Autowiedergabe, Ba
 
 ## Apple CarPlay-Unterstützung
 
-Evermusic funktioniert jetzt mit Apple CarPlay. Greifen Sie direkt über das eingebaute Display Ihres Autos auf Ihre Playlists und Alben zu.
+Evermusic funktioniert jetzt mit Apple CarPlay. Greife direkt über das eingebaute Display deines Autos auf deine Playlists und Alben zu.
 
-- Durchsuchen und spielen Sie Musik vom Autobildschirm
+- Durchsuche und spiele Musik vom Autobildschirm
 - Bedienelemente für sichere Nutzung mit Blick auf die Straße
 - Funktioniert mit jedem CarPlay-kompatiblen Fahrzeug
 
@@ -35,51 +35,51 @@ Evermusic funktioniert jetzt mit Apple CarPlay. Greifen Sie direkt über das ein
 Evermusic 3.6 bietet vollständige VoiceOver-Unterstützung für Benutzer mit Sehbehinderungen:
 
 - Alle UI-Elemente haben beschreibende Bezeichnungen und Barrierefreiheitshinweise
-- Der Modus **Einfache Benutzeroberfläche** unter **Einstellungen > Barrierefreiheit** entfernt visuelle Unordnung
+- Der **Textmodus** unter **Einstellungen > Barrierefreiheit** entfernt visuelle Unordnung
 - Reibungslose Navigation in der gesamten App
 
 Dies macht Evermusic zu einem der wenigen Drittanbieter-Musikplayer mit umfassender VoiceOver-Unterstützung auf iOS.
 
 ## Gemischte Audioausgabe
 
-Spielen Sie Evermusic-Audio gleichzeitig mit anderen Apps ab.
+Spiele Evermusic-Audio gleichzeitig mit anderen Apps ab.
 
-- Aktivieren Sie es unter **Einstellungen > Audioplayer > Allgemein > Audioausgabemodus**
+- Aktiviere es unter **Einstellungen > Audioplayer > Allgemein > Audioausgabemodus**
 - Nützlich zum Mischen von Musik mit Spieleaudio, Navigation oder DJ-Apps
 
 ## Automatische Wiedergabefortsetzung
 
-Evermusic speichert Ihre Hörposition automatisch. Wenn Sie die App erneut öffnen:
+Evermusic speichert deine Hörposition automatisch. Wenn du die App erneut öffnest:
 
-- Ihre **Warteschlange**, **aktuelle Wiedergabe** und **Wiedergabeposition** werden wiederhergestellt
+- Deine **Warteschlange**, **aktuelle Wiedergabe** und **Wiedergabeposition** werden wiederhergestellt
 - Ideal für Hörbücher und Podcasts
 
-Aktivieren unter: **Einstellungen > Audioplayer > Allgemein > Audioplayer-Status speichern**
+Aktivieren unter: **Einstellungen > Audioplayer > Allgemein > Warteschlange speichern**, um deine Warteschlange und den aktuellen Titel wiederherzustellen, und **Wiedergabeposition speichern**, um sich die Wiedergabeposition in jeder Datei zu merken
 
 ## Cover- und Tag-Bearbeitung
 
-Bearbeiten Sie Albumcover und Metadaten direkt in Evermusic:
+Bearbeite Albumcover und Metadaten direkt in Evermusic:
 
-- Ändern Sie Cover für **FLAC**-, **MP3**-, **AIFF**-Dateien und Playlists
-- Bearbeiten Sie Songtitel, Künstler und Album mit dem integrierten Tag-Editor
-- Aktualisieren Sie Cover mit einem Tippen
+- Ändere Cover für **FLAC**-, **MP3**-, **AIFF**-Dateien und Playlists
+- Bearbeite Songtitel, Künstler und Album mit dem integrierten Tag-Editor
+- Aktualisiere Cover mit einem Tippen
 
 ## iCloud Drive-Dateiimport
 
-Importieren Sie Musikdateien direkt aus iCloud Drive und anderen Apps:
+Importiere Musikdateien direkt aus iCloud Drive und anderen Apps:
 
-- Durchsuchen Sie Dateien über die native iOS-App **Dateien**
-- Importieren Sie Titel mit einem Tippen in Evermusic
-- Greifen Sie auf Ihre gesamte Cloud-Musiksammlung zu
+- Durchsuche Dateien über die native iOS-App **Dateien**
+- Importiere Titel mit einem Tippen in Evermusic
+- Greife auf deine gesamte Cloud-Musiksammlung zu
 
 ## Update herunterladen
 
-[Laden Sie Evermusic herunter](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) aus dem App Store oder aktualisieren Sie auf Version 3.6, um alle neuen Funktionen zu nutzen.
+[Lade Evermusic herunter](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) aus dem App Store oder aktualisiere auf Version 3.6, um alle neuen Funktionen zu nutzen.
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Funktioniert Evermusic mit CarPlay?" closed="true" %}}
-Ja. Ab Version 3.6 unterstützt Evermusic Apple CarPlay vollständig. Sie können Ihre Musikbibliothek über das eingebaute Display Ihres Autos durchsuchen und abspielen.
+Ja. Ab Version 3.6 unterstützt Evermusic Apple CarPlay vollständig. Du kannst deine Musikbibliothek über das eingebaute Display deines Autos durchsuchen und abspielen.
 {{% /ls-details %}}
 
 {{% ls-details title="Ist Evermusic für blinde oder sehbehinderte Benutzer zugänglich?" closed="true" %}}
@@ -87,9 +87,9 @@ Ja. Evermusic 3.6 bietet vollständige VoiceOver-Unterstützung mit beschreibend
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich FLAC-Tags auf dem iPhone mit Evermusic bearbeiten?" closed="true" %}}
-Ja. Evermusic enthält einen integrierten Tag-Editor, der mit FLAC-, MP3- und AIFF-Dateien funktioniert. Sie können Titel, Künstler, Alben und Cover bearbeiten.
+Ja. Evermusic enthält einen integrierten Tag-Editor, der mit FLAC-, MP3- und AIFF-Dateien funktioniert. Du kannst Titel, Künstler, Alben und Cover bearbeiten.
 {{% /ls-details %}}
 
 {{% ls-details title="Merkt sich Evermusic, wo ich aufgehört habe zu hören?" closed="true" %}}
-Ja. Wenn „Audioplayer-Status speichern" aktiviert ist, stellt Evermusic Ihre Warteschlange, den aktuellen Titel und die genaue Wiedergabeposition wieder her, wenn Sie die App erneut öffnen.
+Ja. Wenn „Warteschlange speichern" aktiviert ist, stellt Evermusic deine Warteschlange und den aktuellen Titel wieder her, wenn du die App erneut öffnest. Aktiviere zusätzlich „Wiedergabeposition speichern", um jede Datei genau an der Stelle fortzusetzen, an der du aufgehört hast.
 {{% /ls-details %}}

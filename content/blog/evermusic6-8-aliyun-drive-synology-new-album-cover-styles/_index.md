@@ -52,7 +52,7 @@ Browse your library with new visual styles for album covers:
 Control the layout of list cells with **compact mode**, reduced spacing, and **smaller icons**. This helps maximize visible content on smaller devices.
 
 > Customize under:  
-> `Settings > Personalization > List Cells Style`
+> `Settings > Personalization > Appearance of Items in the List`
 
 ## Drag-and-Drop File Management
 
@@ -67,7 +67,7 @@ Album artwork now loads more efficiently across:
 - Cloud-stored files with embedded artwork
 
 > Enable embedded cover support for cloud files under:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Settings > Library > Album Covers > Load Album Covers for Online Files`
 
 ## iTunes Library Cover Fix
 
@@ -88,7 +88,7 @@ Yes. If you have an Aliyun Drive account, you can connect it to Evermusic at no 
 {{% /ls-details %}}
 
 {{% ls-details title="Can I customize the album cover scroll style?" closed="true" %}}
-Yes. Go to Settings > Audio Player > Personalization > Album Covers Scrolling Style and choose from six options: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder, or CoverFlow.
+Yes. Go to Settings > Audio Player > Personalization > Album Covers Scrolling Style and choose a style such as Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder, or Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Does the minimal player screen work with all devices?" closed="true" %}}

@@ -65,7 +65,7 @@ Além disso, qualquer licença para utilizar estes Serviços não lhe dá o dire
 
 Conforme discutido acima, a sua utilização e armazenamento de dados e conteúdo, partilha entre dispositivos autorizados e utilizadores familiares deve estar em conformidade com todas as leis internacionais de propriedade intelectual.
 
-A Empresa respeita os direitos de autor de outros e exige que os utilizadores dos nossos serviços cumpram as leis de direitos de autor. É estritamente proibido utilizar os nossos serviços para infringir direitos de autor. Não pode carregar, descarregar, armazenar, partilhar, distribuir, enviar por e-mail, criar ligações, transmitir ou de outra forma disponibilizar quaisquer ficheiros, dados ou conteúdo que infrinja quaisquer direitos de autor ou outros direitos de propriedade de qualquer pessoa ou entidade.
+A Empresa respeita os direitos de autor de outros e exige que os utilizadores dos nossos serviços cumpram as leis de direitos de autor. É estritamente proibido utilizar os nossos serviços para infringir direitos de autor. Não pode carregar, transferir, armazenar, partilhar, distribuir, enviar por e-mail, criar ligações, transmitir ou de outra forma disponibilizar quaisquer ficheiros, dados ou conteúdo que infrinja quaisquer direitos de autor ou outros direitos de propriedade de qualquer pessoa ou entidade.
 
 ## Política de Utilização Aceitável
 
@@ -123,7 +123,7 @@ Reservamo-nos também o direito de suspender ou terminar os Serviços a qualquer
 
 ## Isenções de Responsabilidade
 
-CONCORDA QUE A SUA UTILIZAÇÃO DOS SERVIÇOS SERÁ POR SUA CONTA E RISCO EXCLUSIVO. NA MEDIDA MÁXIMA PERMITIDA POR LEI, A EMPRESA, OS SEUS DIRIGENTES, DIRETORES, FUNCIONÁRIOS E AGENTES RENUNCIAM A TODAS AS GARANTIAS, EXPRESSAS OU IMPLÍCITAS, EM CONEXÃO COM OS SERVIÇOS E A SUA UTILIZAÇÃO DOS MESMOS.
+CONCORDA QUE A SUA UTILIZAÇÃO DOS SERVIÇOS SERÁ POR SUA CONTA E RISCO EXCLUSIVO. NA MEDIDA MÁXIMA PERMITIDA POR LEI, A EMPRESA, OS SEUS DIRIGENTES, DIRETORES, FUNCIONÁRIOS E AGENTES RENUNCIAM A TODAS AS GARANTIAS, EXPRESSAS OU IMPLÍCITAS, RELACIONADAS COM OS SERVIÇOS E A SUA UTILIZAÇÃO DOS MESMOS.
 
 NEM A EMPRESA NEM QUALQUER FORNECEDOR DE CONTEÚDO DE TERCEIROS GARANTE QUE OS SERVIÇOS SERÃO ININTERRUPTOS OU LIVRES DE ERROS OU FAZ QUALQUER GARANTIA SOBRE OS RESULTADOS A SEREM OBTIDOS DA UTILIZAÇÃO DOS SERVIÇOS OU CONTEÚDO. TANTO OS SERVIÇOS COMO O CONTEÚDO SÃO DISTRIBUÍDOS NUMA BASE "TAL COMO ESTÁ, TAL COMO DISPONÍVEL".
 

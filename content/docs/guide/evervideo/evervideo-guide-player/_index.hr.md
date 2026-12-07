@@ -2,7 +2,7 @@
 title: "Medijski player"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Naučite kako koristiti medijski player Evervideo na iPhone, iPad i Mac. Picture-in-Picture, hardverski ubrzano H.264 / HEVC dekodiranje, audio i video ekvalizatori, primarni i sekundarni titlovi, odabir audio i video zapisa, skaliranje i rotacija videa, brzina reprodukcije, tajmer za spavanje, AirPlay 2, Google Chromecast, RTSP streamovi i kompaktni uvijek vidljivi player."
+description: "Naučite kako koristiti medijski player Evervideo na iPhone, iPad i Mac. Slika u slici, hardverski ubrzano H.264 / HEVC dekodiranje, audio i video ekvalizatori, ugrađeni i vanjski titlovi, odabir audio i video zapisa, skaliranje i rotacija videa, brzina reprodukcije, tajmer za spavanje, AirPlay 2, Google Chromecast, RTSP streamovi i kompaktni uvijek vidljivi player."
 keywords: [
   "vodič za player Evervideo", "postavke video playera", "ekvalizator Evervideo",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -54,16 +54,16 @@ Na dnu zaslona playera vidjet ćete gumbe za Reprodukciju, Pauzu, Sljedeće i Pr
 
 Dodirnite gumb za ponavljanje za cikliranje kroz načine ponavljanja:
 
-- **Ponovi sve** — petlja svakog videozapisa u redu.
-- **Ponovi jedan** — ponavlja samo trenutni videozapis.
-- **Stani na kraju** — pauzira kada trenutni videozapis završi.
-- **Bez ponavljanja** — reproducira red jednom bez ponavljanja.
+- **Ponoviti: Sve** — petlja svakog videozapisa u redu.
+- **Ponoviti: Jedan** — ponavlja samo trenutni videozapis.
+- **Ponoviti: Zaustaviti** — reprodukcija se zaustavlja kada red završi.
+- **Ponoviti: Deaktivirano** — nijedan videozapis u redu se ne ponavlja.
 
 Koristite gumb **Nasumično** za nasumičan redoslijed videozapisa u redu.
 
-## Picture-in-Picture (PiP)
+## Slika u slici (PiP)
 
-Na iPhoneu i iPadu, Evervideo u potpunosti podržava Picture-in-Picture (PiP). Dodirnite PiP ikonu na zaslonu playera ili jednostavno stavite Evervideo u pozadinu — videozapis nastavlja se reproducirati u plutajućem prozoru iznad svake druge aplikacije. Povucite plutajući prozor u bilo koji kut; prikvačite za promjenu veličine; dodirnite jednom za prikaz osnovnih kontrola reprodukcije / pauze / preskakanja; dodirnite mali gumb za proširenje za povratak u puni Evervideo.
+Na iPhoneu i iPadu, Evervideo u potpunosti podržava način Slika u slici (PiP). Dodirnite PiP ikonu na zaslonu playera ili jednostavno stavite Evervideo u pozadinu — videozapis nastavlja se reproducirati u plutajućem prozoru iznad svake druge aplikacije. Povucite plutajući prozor u bilo koji kut; prikvačite za promjenu veličine; dodirnite jednom za prikaz osnovnih kontrola reprodukcije / pauze / preskakanja; dodirnite mali gumb za proširenje za povratak u puni Evervideo.
 
 PiP radi sa svakim video formatom koji Evervideo reproducira, uključujući datoteke koje se streamaju s clouda i RTSP streamove. PiP nastavlja raditi i dok je telefon zaključan (ovisno o postavci automatskog zaključavanja).
 
@@ -85,30 +85,30 @@ Za korisnike Google Casta, ikona Cast pojavljuje se na playeru. Dodirnite je za 
 
 ## RTSP live streamovi
 
-Evervideo može reproducirati RTSP izvore izravno — IP kamere, kamere na zvoncu, IPTV streamove, emitiranja i bilo koji `rtsp://` URL. Dodajte stream kao RTSP vezu u Datoteke → Online veze → Dodaj vezu, zatim ga dodirnite za početak gledanja. RTSP streamovi rade u Picture-in-Picture, kompaktnom playeru i castaju se putem AirPlay 2 i Chromecast kao i obični video.
+Evervideo može reproducirati RTSP izvore izravno — IP kamere, kamere na zvoncu, IPTV streamove, emitiranja i bilo koji `rtsp://` URL. Dodajte stream kao RTSP vezu u Datoteke → Online veze → Dodaj vezu, zatim ga dodirnite za početak gledanja. RTSP streamovi rade u načinu Slika u slici, kompaktnom playeru i castaju se putem AirPlay 2 i Chromecast kao i obični video.
 
 ## Odabir audio zapisa
 
-Za videozapise s više audio zapisa (komentar, alternativni jezični sinkroni prijevodi, režiserske staze), dodirnite gumb Više radnji na playeru i odaberite Audio zapis — zatim odaberite zapis koji želite. Bitno za strane filmove, BDMV / MKV datoteke s više sinkronih prijevoda i obrazovni sadržaj s komentarskim stazama.
+Za videozapise s više audio zapisa (komentar, alternativni jezični sinkroni prijevodi, režiserske staze), dodirnite gumb Postavke zvuka i videa na playeru, otvorite karticu Audio i odaberite Audio zapis — zatim odaberite zapis koji želite. Bitno za strane filmove, BDMV / MKV datoteke s više sinkronih prijevoda i obrazovni sadržaj s komentarskim stazama.
 
 ## Odabir video zapisa
 
-Neke video datoteke uključuju više video streamova (multi-kut Blu-ray, alternativni rezovi). Odaberite Video zapis iz izbornika Više radnji za prebacivanje između njih tijekom reprodukcije.
+Neke video datoteke uključuju više video streamova (multi-kut Blu-ray, alternativni rezovi). Odaberite Video zapis u Postavke zvuka i videa → Video za prebacivanje između njih tijekom reprodukcije.
 
 ## Titlovi — unutarnji i vanjski
 
 Evervideo vam daje fino zrnatstu kontrolu nad titlovima:
 
-- **Staza titlova** — odaberite iz staza ugrađenih u datoteku.
-- **Vanjske datoteke titlova** — učitajte `.srt`, `.vtt`, `.ass` ili `.ssa` datoteke s uređaja, iCloud Drive ili bilo koje connected cloud usluge.
+- **Zapis titlova** — odaberite iz staza ugrađenih u datoteku.
+- **Datoteka titlova** — učitajte `.srt`, `.vtt`, `.ass` ili `.ssa` datoteke s uređaja, iCloud Drive ili bilo koje connected cloud usluge.
 - **Libass renderiranje** — napredno ASS / SSA stiliziranje (fontovi, boje, pozicije, karaoke efekti) ispravno se prikazuje zahvaljujući ugrađenom libass.
-- **Odabir fonta** — odaberite prilagođeni font za primarne titlove i zasebni font za sekundarne titlove. Dostupni su ugrađeni fontovi plus svaki font instaliran na vašem uređaju.
+- **Veličina fonta titlova** — odaberite veličinu fonta za prikaz titlova.
 
-Sve ovo možete konfigurirati u Postavke → Titlovi prije reprodukcije ili koristiti Više radnji → Titlovi s playera za promjenu u hodu.
+Sve ovo možete konfigurirati u Postavke → Multimedijski reproduktor → Titlovi prije reprodukcije ili koristiti Postavke zvuka i videa → Titlovi s playera za promjenu u hodu.
 
-## Audio ekvalizator
+## Ekvilizator zvuka
 
-Evervideo uključuje potpuni audio ekvalizator za ugađanje video zvučnih zapisa za slušalice, zvučnike ili hi-fi postavljanje. Dodirnite ikonu ekvalizatora na prikazu glasnoće (ili radnju Audio ekvalizator na izborniku Više radnji playera), uključite ekvalizator s preklopnikom u gornjem desnom kutu i odaberite predodređenu postavku ili povucite klizače pojasa za izgradnju vlastite. Prilagođene predodređene postavke mogu se izvesti i uvesti za dijeljenje između uređaja ili sigurnosno kopiranje.
+Evervideo uključuje potpuni audio ekvalizator za ugađanje video zvučnih zapisa za slušalice, zvučnike ili hi-fi postavljanje. Dodirnite ikonu ekvalizatora na prikazu glasnoće (ili Postavke zvuka i videa → Audio → Ekvilizator zvuka), uključite ekvalizator s preklopnikom u gornjem desnom kutu i odaberite predodređenu postavku ili povucite klizače pojasa za izgradnju vlastite. Prilagođene predodređene postavke mogu se izvesti i uvesti za dijeljenje između uređaja ili sigurnosno kopiranje.
 
 ## Video ekvalizator
 
@@ -122,22 +122,22 @@ Za ugađanje slike, Evervideo pruža namjenski video ekvalizator — podesite sv
 
 Odaberite kako video ispunjava zaslon:
 
-- **Prilagodi** — čuvajte originalni omjer stranica; crne trake prema potrebi.
-- **Ispuni** — ispunite cijeli zaslon, opisujući video ako je potrebno.
-- **Rastegni** — rastegnite video za ispunjavanje zaslona, iskrivljujući ako je potrebno.
-- **Originalno** — zadržite nativnu rezoluciju na 1:1.
+- **Prilagoditi zaslonu** — čuvajte originalni omjer stranica; crne trake prema potrebi.
+- **Ispuniti zaslon** — ispunite cijeli zaslon, opisujući video ako je potrebno.
+- **Rastegnuti za popunjavanje** — rastegnite video za ispunjavanje zaslona, iskrivljujući ako je potrebno.
+- **Izvornik** — zadržite nativnu rezoluciju na 1:1.
 
 ## Rotacija videa
 
-Za videozapise snimljene u krivoj orijentaciji, odaberite **Više radnji → Rotacija** i odaberite **0°**, **90°**, **180°** ili **270°** za rotaciju slike bez napuštanja playera.
+Za videozapise snimljene u krivoj orijentaciji, odaberite **Postavke zvuka i videa → Video → Način rotacije videa** i odaberite **0°**, **90°**, **180°** ili **270°** za rotaciju slike bez napuštanja playera.
 
 ## Hardversko dekodiranje (H.264 i HEVC)
 
-U Postavke → Player → Video, možete neovisno omogućiti / onemogućiti Hardversko dekodiranje H.264 i Hardversko dekodiranje H.265 (HEVC). Hardversko dekodiranje je brže, koristi manje baterije i radi hladnije — ali u rijetkim slučajevima (oštećene datoteke, egzotični profili) možda ćete trebati onemogućiti hardversko dekodiranje i vratiti se na softversko FFmpeg dekodiranje. Evervideo vam omogućuje to datoteka-po-datoteka iz izbornika Više radnji playera.
+Evervideo na podržanim uređajima dekodira H.264 i HEVC hardverski, a za sve ostalo koristi softversko FFmpeg dekodiranje. Hardversko dekodiranje je brže, koristi manje baterije i radi hladnije. Ne postoji postavka za prebacivanje — Evervideo automatski odabire dekoder na temelju datoteke i uređaja.
 
 ## VR 360° viewport
 
-Evervideo uključuje VR / 360° viewport za sferne video datoteke. Pri reproduciranju 360° videa, možete povući za gledanje okolo, prikvačiti za zumiranje, a Evervideo će iskriviti renderiranje u stvarnom vremenu.
+Za gledanje 360° sfernih videozapisa otvorite **Postavke zvuka i videa → Video → Način prikaza videa** na playeru i odaberite **VR način** — okretanje uređaja mijenja kut gledanja. Odaberite **Način VR Box** za podijeljeni zaslon za VR naočale ili **Standardni način** za povratak na uobičajeni ravni prikaz. Ista je opcija dostupna u **Postavke → Multimedijski reproduktor → Video**.
 
 ## Brzina reprodukcije
 
@@ -157,32 +157,27 @@ Za prikaz reda playera, dodirnite gumb reda na playeru. Svaki videozapis u redu 
 
 ## Tajmer za spavanje
 
-Otvorite Postavke → Player → Tajmer za spavanje, uključite ga i odaberite koliko dugo želite da reprodukcija traje prije automatskog zaustavljanja. Gumb Tajmer za spavanje možete dodati i izravno na glavni zaslon playera putem Postavke → Player → Personalizacija → Radnje glavnog zaslona.
+Otvorite Postavke → Multimedijski reproduktor → Timer za spavanje, uključite ga i odaberite koliko dugo želite da reprodukcija traje prije automatskog zaustavljanja. Gumb Tajmer za spavanje možete dodati i izravno na glavni zaslon playera putem Postavke → Multimedijski reproduktor → Personalizacija → Radnje na glavnom zaslonu.
 
 ## Oznake playera
 
-Spremite svoje mjesto u dugim videozapisima — predavanja, audioknjige na videu, vodiči, sat dugih YouTube preuzimanja — dodirivanjem Dodaj oznaku iz izbornika Više radnji. Oznake se pojavljuju na popisu Više radnji → Zabilješke videa i ostaju između sesija.
+Spremite svoje mjesto u dugim videozapisima — predavanja, audioknjige na videu, vodiči, sat dugih YouTube preuzimanja — dodirivanjem Dodaj oznaku iz izbornika Više radnji. Oznake se pojavljuju na popisu Više radnji → Oznake videa i ostaju između sesija.
 
 ## Izbornik Više radnji
 
 Dodirnite gumb **Više radnji "..."** na playeru za pristup dodatnim funkcijama.
 
-- **Nastavi reproduciranje** — nastavite red od zadnjeg mjesta.
-- **Pretraživanje** — pronađite određeni videozapis u redu.
-- **Zabilješke** — pregledajte i skočite na oznake.
+- **Nastaviti reprodukciju** — nastavite red od zadnjeg mjesta.
+- **Pretražiti** — pronađite određeni videozapis u redu.
+- **Oznake** — pregledajte i skočite na oznake.
 - **Brzina** — podesite brzinu reprodukcije.
-- **Nedavne** — nedavno reproducirani videozapisi.
-- **Omiljeni** — omiljeni videozapisi.
-- **Audio ekvalizator** — aktivirajte audio ekvalizator.
-- **Video ekvalizator** — aktivirajte video ekvalizator.
-- **Audio zapis** — odaberite audio stream.
-- **Video zapis** — odaberite video stream.
-- **Titlovi** — primarna / sekundarna staza, vanjska datoteka, font.
-- **Rotacija** — rotirajte sliku 0° / 90° / 180° / 270°.
-- **Način skaliranja** — Prilagodi / Ispuni / Rastegni / Originalno.
-- **Picture-in-Picture** — uđite u PiP način.
+- **Nedavno** — nedavno reproducirani videozapisi.
+- **Favoriti** — omiljeni videozapisi.
+- **Ekvilizator zvuka** — aktivirajte audio ekvalizator.
+- **Postavke zvuka i videa** — gumb na glavnom zaslonu playera prema zadanim postavkama (premješta se u Više radnji ako ga uklonite s glavnog zaslona). Njegove kartice **Video**, **Audio**, **Titlovi**, **Uređaji** i **Općenito** sadrže video ekvalizator, odabir audio / video zapisa i zapisa titlova, datoteku titlova i veličinu fonta, način rotacije videa i način skaliranja videa.
+- **Aktivirati sliku u slici** — uđite u PiP način.
 - **AirPlay** / **Chromecast** — pošaljite na uređaj.
-- **Tajmer za spavanje** — postavite tajmer za zaustavljanje reprodukcije.
+- **Timer za spavanje** — postavite tajmer za zaustavljanje reprodukcije.
 - **Spremi red kao popis za reproduciju** — spremite trenutni red kao novi popis za reproduciju.
 - **Izbriši red** — očistite red i zaustavite reprodukciju.
 - **Postavke** — skočite izravno na postavke playera.
@@ -196,18 +191,18 @@ Dodirnite gumb **Više radnji "..."** na playeru za pristup dodatnim funkcijama.
 
 Potpuno stablo postavki playera dokumentirano je u [vodiču za postavke](/docs/guide/evervideo/evervideo-guide-settings/). Najkorišteniji odjeljci:
 
-- **Općenito** — Način ponavljanja, način nasumičnog, spremi stanje playera, spremi položaj reprodukcije, intervali preskakanja.
-- **Video** — Hardversko dekodiranje H.264 / HEVC, video ekvalizator, način skaliranja, rotacija, način prikaza, željeni FPS, željeni format piksela, VR view-port.
-- **Audio** — Audio ekvalizator, brzina uzorkovanja, kanali, trajanje IO buffera, mješoviti način.
-- **Titlovi** — Primarna / sekundarna staza, odabir vanjskih datoteka, font, sekundarni font.
+- **Općenito** — Ponoviti, Nasumično, Učitavanje datoteke, Spremiti poziciju reprodukcije, Spremiti red za reprodukciju.
+- **Video** — Video zapis, video ekvilizator, način skaliranja videa, način rotacije videa, način prikaza videa, preferirane sličice u sekundi.
+- **Audio** — Ekvilizator zvuka, brzina uzorkovanja, kanali, trajanje IO buffera, mješoviti način.
+- **Titlovi** — Zapis titlova, datoteka titlova, veličina fonta titlova.
 - **Uređaji** (iOS) — AirPlay / Chromecast.
-- **Personalizacija** — Stil rasporeda playera (Minimalni / Donji / Antički / Klasični), radnje glavnog zaslona, kontrole zaslona za zaključavanje.
+- **Personalizacija** — Stil zaslona multimedijskog reproduktora (Stil poravnat na vrh / Centrirani stil / Stil poravnat na dno / Minimalistički stil), radnje na glavnom zaslonu, kontrole reprodukcije na zaključanom zaslonu, preskočiti vrijeme unaprijed / unatrag.
 - **Predmemorija reprodukcije** — predmemorija diska za glatki streaming.
-- **Tajmer za spavanje** — automatsko zaustavljanje.
+- **Timer za spavanje** — automatsko zaustavljanje.
 
 ## Pristupačnost
 
-Evervideo je u potpunosti dostupan s VoiceOver. Svaka komponenta ima dobro dizajniranu oznaku i opis. Kada je VoiceOver aktivan, aplikacija prelazi u Tekstni način tako da se prikazuju samo smisleni elementi — poboljšavajući brzinu navigacije i jasnoću. Možete aktivirati i Tekstni način u Postavke → Pristupačnost → Tekstni način.
+Evervideo je u potpunosti dostupan s VoiceOver. Svaka komponenta ima dobro dizajniranu oznaku i opis. Kada je VoiceOver aktivan, aplikacija prelazi u Tekstualni način tako da se prikazuju samo smisleni elementi — poboljšavajući brzinu navigacije i jasnoću. Možete aktivirati i Tekstualni način u Postavke → Pristupačnost → Tekstualni način.
 
 ### Podešavanje klizača s VoiceOver
 

@@ -30,11 +30,11 @@ Tạo danh sách phát mới rất đơn giản. Bạn có hai lựa chọn: nh�
 Thao tác này sẽ mở hộp thoại Thêm Bài hát, nơi bạn có thể chọn thủ công các bản nhạc muốn đưa vào danh sách phát mới. Các bản nhạc được phân loại thuận tiện theo loại nguồn:
 
 - **Thư viện** — các bản nhạc đã có trong thư viện nhạc của bạn.
-- **File trong ứng dụng này** — các file âm thanh trong thư mục Tài liệu của ứng dụng (tải xuống từ lưu trữ đám mây, nhập qua Wi-Fi Drive, hoặc thêm qua Chia sẻ File Finder).
-- **File trên thiết bị này** — các file âm thanh nằm ở nơi khác trên thiết bị của bạn, không có trong ứng dụng này.
+- **Tệp trong ứng dụng này** — các file âm thanh trong thư mục Tài liệu của ứng dụng (tải xuống từ lưu trữ đám mây, nhập qua Wi-Fi Drive, hoặc thêm qua Chia sẻ File Finder).
+- **Tệp trên thiết bị này** — các file âm thanh nằm ở nơi khác trên thiết bị của bạn, không có trong ứng dụng này.
 - **Kết nối** — các file trực tuyến nằm trong các dịch vụ lưu trữ đám mây đã kết nối.
 
-Theo mặc định, bạn chỉ có thể thêm một bản nhạc vào danh sách phát một lần. Nếu bạn muốn cho phép trùng lặp, hãy bật tính năng này trong Cài đặt → Thư viện Nhạc → Danh sách phát → Trùng lặp trong Danh sách phát → Bật.
+Theo mặc định, bạn chỉ có thể thêm một bản nhạc vào danh sách phát một lần. Nếu bạn muốn cho phép trùng lặp, hãy bật tính năng này trong Cài đặt → Thư viện → Danh sách phát → Trùng lặp trong Danh sách phát → Bật.
 
 ## Nhập Danh sách phát
 
@@ -56,10 +56,10 @@ Chọn lưu trữ đám mây đã kết nối và mở thư mục chứa file da
 
 Khi bạn mở danh sách phát, màn hình Chi tiết Danh sách phát xuất hiện. Bạn sẽ thấy nút **«...»** ở góc trên bên phải với các tùy chọn danh sách phát, và ba nút dưới ảnh bìa: Tìm kiếm, Tiếp tục Phát, Phát tất cả và Phát ngẫu nhiên. Cũng có hộp kiểm Chế độ Ngoại tuyến để chuyển đổi đồng bộ ngoại tuyến toàn bộ danh sách phát.
 
-- **Tiếp tục Phát** — khôi phục vị trí phát cuối cùng đã lưu cho danh sách phát này.
+- **Tiếp tục phát lại** — khôi phục vị trí phát cuối cùng đã lưu cho danh sách phát này.
 - **Tìm kiếm** — thực hiện tìm kiếm trong danh sách phát hiện tại.
 - **Phát tất cả** — thêm tất cả bản nhạc từ danh sách phát hiện tại vào hàng đợi trình phát.
-- **Phát ngẫu nhiên** — như **Phát tất cả**, nhưng xáo trộn các bản nhạc trước khi thêm vào hàng đợi trình phát âm thanh.
+- **Xáo trộn tất cả** — như **Phát tất cả**, nhưng xáo trộn các bản nhạc trước khi thêm vào hàng đợi trình phát âm thanh.
 - **Chế độ Ngoại tuyến** — tải xuống tất cả bản nhạc từ danh sách phát này vào file cục bộ. Mọi mục mới được thêm vào danh sách phát cũng được tải xuống tự động.
 
 {{< cards cols="1">}}
@@ -75,8 +75,8 @@ Bạn có thể truy cập các hành động cho danh sách phát bằng cách 
 - **Phát Sau** — thêm bản nhạc danh sách phát vào cuối hàng đợi trình phát hiện có.
 - **Chỉnh sửa Hình ảnh** — thay đổi ảnh bìa của danh sách phát.
 - **Bật Chế độ Ngoại tuyến** — bật chế độ ngoại tuyến cho danh sách phát. Cả bản nhạc hiện có và mới đều được tải xuống tự động. Đọc thêm về chế độ ngoại tuyến [tại đây](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Xuất Danh sách Bài hát** — xuất danh sách phát này sang định dạng **M3U / M3U8 / CSV / TXT** như mô tả [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Thêm vào Lưu trữ** — lưu trữ danh sách phát này (bao gồm file m3u, ảnh bìa và tất cả bản nhạc) thành một file ZIP duy nhất như mô tả [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Tính năng Premium.
+- **Xuất danh sách** — xuất danh sách phát này sang định dạng **M3U / M3U8 / CSV / TXT** như mô tả [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Thêm vào kho lưu trữ** — lưu trữ danh sách phát này (bao gồm file m3u, ảnh bìa và tất cả bản nhạc) thành một file ZIP duy nhất như mô tả [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Tính năng Premium.
 - **Thêm Bài hát** — thêm nhiều bài hát vào danh sách phát hiện tại.
 - **Đổi tên** — đổi tên danh sách phát.
 - **Xóa Danh sách phát** — xóa danh sách phát khỏi thư viện nhạc. **Hành động này không thể hoàn tác.**
@@ -93,12 +93,12 @@ Bạn có thể truy cập các hành động cho danh sách phát bằng cách 
 - **Phát Tiếp theo** — thêm bản nhạc danh sách phát lên đầu hàng đợi trình phát hiện có.
 - **Phát Sau** — thêm bản nhạc danh sách phát vào cuối hàng đợi trình phát hiện có.
 - **Thêm Bài hát** — thêm bài hát mới vào danh sách phát.
-- **Sắp xếp lại Bài hát** — thủ công thay đổi thứ tự bài hát trong danh sách phát bằng thao tác kéo và thả.
+- **Thay đổi thứ tự bài hát** — thủ công thay đổi thứ tự bài hát trong danh sách phát bằng thao tác kéo và thả.
 - **Đổi tên** — đổi tên danh sách phát hiện tại.
 - **Chỉnh sửa Hình ảnh** — thay đổi ảnh bìa album cho danh sách phát hiện tại.
-- **Xuất Danh sách Bài hát** — xuất danh sách phát này sang định dạng **M3U / M3U8 / CSV / TXT**. Đọc thêm [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
-- **Thêm vào Lưu trữ** — nén danh sách phát hiện tại bao gồm tất cả bản nhạc và file m3u. Đọc thêm [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sắp xếp** — thay đổi thứ tự bản nhạc trong danh sách phát. Các tùy chọn sắp xếp bao gồm **Tiêu đề Bài hát, Số Bài hát, Album, Nghệ sĩ, Nghệ sĩ Album, Thể loại, Nhạc sĩ, Đánh giá, Năm, Nhịp mỗi Phút, Thời lượng, Tên File, Ngày chỉnh sửa File, Ngày tạo File** và **Thủ công**. Tùy chọn sắp xếp **Thủ công** cho phép sắp xếp lại bài hát thủ công bằng kéo và thả.
+- **Xuất danh sách** — xuất danh sách phát này sang định dạng **M3U / M3U8 / CSV / TXT**. Đọc thêm [tại đây](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Thêm vào kho lưu trữ** — nén danh sách phát hiện tại bao gồm tất cả bản nhạc và file m3u. Đọc thêm [tại đây](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
+- **Sắp xếp** — thay đổi thứ tự bản nhạc trong danh sách phát. Các tùy chọn sắp xếp bao gồm **Tiêu đề của bản nhạc, Số thứ tự bản nhạc, Album, Nghệ sĩ, Nghệ sĩ Album, Thể loại, Nhạc sĩ, Đánh giá, Năm, Nhịp mỗi Phút, Thời lượng, Tên File, Ngày chỉnh sửa File, Ngày tạo File** và **Thủ công**. Tùy chọn sắp xếp **Thủ công** cho phép sắp xếp lại bài hát thủ công bằng kéo và thả.
 - **Tìm kiếm** — tìm kiếm một bài hát cụ thể trong danh sách phát hiện tại.
 - **Lưới / Danh sách** — thay đổi cách trình bày màn hình.
 - **Xóa Danh sách phát** — xóa danh sách phát khỏi thư viện nhạc. Hành động này không xóa bản nhạc khỏi bộ nhớ của bạn, nhưng **không thể hoàn tác**.
@@ -107,7 +107,7 @@ Bạn có thể truy cập các hành động cho danh sách phát bằng cách 
 
 Để thay đổi thứ tự bài hát trong danh sách phát, nhấn nút **«...»** ở góc trên bên phải và chọn **Chọn** để vào chế độ chọn. Sử dụng điều khiển sắp xếp lại và thao tác kéo và thả gần mỗi bản nhạc để di chuyển lên hoặc xuống. Nhấn điều khiển sắp xếp lại sẽ di chuyển bản nhạc lên đầu danh sách. Để thoát chế độ chọn và áp dụng thay đổi, nhấn **Xong**.
 
-Để làm việc đơn giản hơn trên các danh sách phát dài, chọn Thêm Hành động → Sắp xếp lại Bài hát để vào chế độ sắp xếp lại kéo và thả chuyên dụng.
+Để làm việc đơn giản hơn trên các danh sách phát dài, chọn Thêm Hành động → Thay đổi thứ tự bài hát để vào chế độ sắp xếp lại kéo và thả chuyên dụng.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Sắp xếp lại Bài hát trong Danh sách phát Flacbox" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -135,16 +135,16 @@ Mỗi bản nhạc trong danh sách phát có danh sách các hành động, tru
 
 - **Phát Tiếp theo** — thêm bản nhạc lên đầu hàng đợi trình phát.
 - **Phát Sau** — thêm bản nhạc vào cuối hàng đợi trình phát.
-- **Thêm vào Danh sách phát** — thêm bản nhạc vào danh sách phát khác.
-- **Thêm vào Yêu thích** — đánh dấu bản nhạc là yêu thích để truy cập nhanh.
-- **Tải xuống** — làm cho bản nhạc có sẵn ngoại tuyến. Nó xuất hiện trong hàng đợi truyền tải và tab **File cục bộ** trong phần **Nhạc Đã tải xuống** của thư viện nhạc.
+- **Thêm vào danh sách phát** — thêm bản nhạc vào danh sách phát khác.
+- **Thêm vào danh sách yêu thích** — đánh dấu bản nhạc là yêu thích để truy cập nhanh.
+- **Tải xuống** — làm cho bản nhạc có sẵn ngoại tuyến. Nó xuất hiện trong hàng đợi truyền tải và tab **Tệp cục bộ** trong phần **Tệp trong ứng dụng này** của thư viện nhạc.
 - **Chỉnh sửa Thẻ Âm thanh** — mở trình chỉnh sửa thẻ tích hợp để thay đổi siêu dữ liệu bản nhạc.
 - **Mở Trong** — xuất bản nhạc và mở nó trong ứng dụng khác.
 - **Hiển thị trong Thư mục** — hiển thị thư mục nơi file âm thanh được đặt.
 - **Hiển thị trong Finder** — đối với các file được nhập từ Mac, điều này hiển thị thư mục nơi file âm thanh nằm trên Mac của bạn.
 - **Xóa khỏi Danh sách phát** — xóa bản nhạc khỏi danh sách phát.
-- **Xóa khỏi Dịch vụ Đám mây** — xóa bản nhạc khỏi danh sách phát và dịch vụ đám mây liên quan. **Hành động này không thể hoàn tác.**
-- **Xóa khỏi Thư viện Nhạc** — xóa bản nhạc khỏi thư viện nhạc, để lại file trên bộ nhớ không bị ảnh hưởng.
+- **Xóa khỏi bộ nhớ đám mây** — xóa bản nhạc khỏi danh sách phát và dịch vụ đám mây liên quan. **Hành động này không thể hoàn tác.**
+- **Xóa khỏi thư viện** — xóa bản nhạc khỏi thư viện nhạc, để lại file trên bộ nhớ không bị ảnh hưởng.
 
 ## Khả năng Tiếp cận
 
@@ -153,7 +153,7 @@ Flacbox hoàn toàn tiếp cận được với công nghệ **VoiceOver**, đ�
 ### Điều chỉnh Vị trí Bản nhạc trong Danh sách phát với VoiceOver
 
 1. Mở danh sách phát và nhấn nút **Thêm**.
-2. Chọn **Thay đổi Thứ tự Bài hát**. Danh sách chuyển sang chế độ chỉnh sửa.
+2. Chọn **Thay đổi thứ tự bài hát**. Danh sách chuyển sang chế độ chỉnh sửa.
 3. Nhấn biểu tượng chỉ báo sắp xếp lại bên cạnh tiêu đề bản nhạc để cho nó trọng tâm.
 4. **Nhấn đúp** chỉ báo sắp xếp lại nhanh chóng. Ở lần nhấn thứ hai, đừng nhả ngón tay — giữ cho đến khi bạn nghe thấy âm thanh cho biết ô sẵn sàng để di chuyển.
 5. Bây giờ bạn có thể di chuyển ô đến vị trí mới.

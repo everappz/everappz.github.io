@@ -21,7 +21,7 @@ authors:
 Novi **stil omota albuma na cijelom zaslonu** pruža čist zaslon reprodukcije bez ometanja. Vidljive su samo osnovne kontrole, dopuštajući omotu da zauzme središte pažnje.
 
 > Omogućite pod:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Postavke > Audio reproduktor > Personalizacija > Stil zaslona audio reproduktora`
 
 ## Podrška za Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Pregledavajte svoju knjižnicu s novim vizualnim stilovima za omote albuma:
 - CoverFlow
 
 > Prilagodite pod:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Postavke > Audio reproduktor > Personalizacija > Stil pomicanja omota albuma`
 
 ## Kompaktne ćelije popisa za male zaslone
 
 Kontrolirajte raspored ćelija popisa s **kompaktnim načinom**, smanjenim razmakom i **manjim ikonama**. To pomaže maksimizirati vidljivi sadržaj na manjim uređajima.
 
 > Prilagodite pod:  
-> `Settings > Personalization > List Cells Style`
+> `Postavke > Personalizacija > Izgled stavki na popisu`
 
 ## Upravljanje datotekama povlačenjem i ispuštanjem
 
@@ -65,7 +65,7 @@ Omoti albuma sada se učitavaju učinkovitije u:
 - Datotekama pohranjenim u oblaku s ugrađenim omotima
 
 > Omogućite podršku za ugrađene omote za datoteke u oblaku pod:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Postavke > Biblioteka > Omoti albuma > Učitati omote albuma za datoteke na mreži`
 
 ## Popravak omota iTunes knjižnice
 
@@ -86,7 +86,7 @@ Da. Ako imate Aliyun Drive račun, možete ga povezati s Evermusicom bez dodatni
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li prilagoditi stil pomicanja omota albuma?" closed="true" %}}
-Da. Idite na Settings > Audio Player > Personalization > Album Covers Scrolling Style i odaberite između šest opcija: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder ili CoverFlow.
+Da. Idite na Postavke > Audio reproduktor > Personalizacija > Stil pomicanja omota albuma i odaberite stil kao što su Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder ili Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Radi li minimalni zaslon playera sa svim uređajima?" closed="true" %}}

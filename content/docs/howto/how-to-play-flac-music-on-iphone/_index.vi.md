@@ -54,7 +54,7 @@ Các bản nhạc của bạn xuất hiện trong thư viện với thẻ và �
 
 Flacbox được tạo ra cho những người quan tâm đến chất lượng âm thanh, không chỉ nghe qua loa:
 
-- **Tần số lấy mẫu** — phát từ 8 kHz lên đến 384 kHz, với đầu ra đa kênh từ 1 đến 7 kênh (lên đến 5.1 và ITU BS.775-1).
+- **Tần số mẫu** — phát từ 8 kHz lên đến 384 kHz, với đầu ra đa kênh từ 1 đến 7 kênh (lên đến 5.1 và ITU BS.775-1).
 - **Hỗ trợ USB DAC** — bất cứ thứ gì trên 48 kHz đều phát ở độ phân giải thực thông qua USB DAC. Qua đầu ra riêng của iPhone, iOS lấy mẫu lại âm thanh giống như nó làm với mọi ứng dụng, vì vậy DAC là cách để có được hi-res chính xác từng bit.
 - **Đầu ra có thể điều chỉnh** — đặt tần số lấy mẫu, số lượng kênh và thời lượng bộ đệm IO (khoảng 5 ms cho hi-res độ trễ thấp) trong Cài đặt, sau đó Trình phát âm thanh.
 - **Cao độ và tốc độ** — hiệu chỉnh cao độ tinh chỉnh, cùng với tốc độ phát từ 0.02× đến 3.00×.
@@ -71,11 +71,11 @@ Bên cạnh FLAC, Flacbox tích hợp FFmpeg để có thể phát các định 
 
 ## Ba engine âm thanh, bao gồm engine BASS
 
-Bạn có thể chọn engine phát trong Cài đặt, sau đó Trình phát âm thanh, rồi Codec âm thanh:
+Bạn có thể chọn bộ máy phát lại trong Cài đặt, sau đó Trình phát âm thanh, rồi Chung, rồi Bộ máy phát lại:
 
-- **System Codec + FFmpeg** — tương thích và ổn định tối đa.
-- **FFmpeg** — buộc dùng đường dẫn FFmpeg, mở khóa việc hiệu chỉnh cao độ và tần số lấy mẫu đầu ra tùy chỉnh.
-- **Engine BASS™** — lõi phát chuyên nghiệp được thêm vào [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Nó mở khóa các hiệu ứng âm thanh thời gian thực, bộ xử lý DSP, trình trực quan hóa nhạc, phát nhạc tracker và MOD, cùng việc lấy mẫu lại chất lượng cao. Nó cũng bổ sung điều khiển cao độ độc lập (±60 semitones) và điều khiển nhịp độ (0.1× to 4×).
+- **Tiêu chuẩn** —  tương thích và ổn định tối đa.
+- **Phổ quát** — buộc dùng đường dẫn FFmpeg, mở khóa việc hiệu chỉnh cao độ và tần số lấy mẫu đầu ra tùy chỉnh.
+- **Hiệu ứng âm thanh** — lõi phát chuyên nghiệp BASS™ được thêm vào [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Nó mở khóa các hiệu ứng âm thanh thời gian thực, bộ xử lý DSP, trình trực quan hóa nhạc, phát nhạc tracker và MOD, cùng việc lấy mẫu lại chất lượng cao. Nó cũng bổ sung điều khiển cao độ độc lập (±60 semitones) và điều khiển nhịp độ (0.1× to 4×).
 
 ## Bộ chỉnh âm 10 dải, tăng bass và tiền khuếch đại
 

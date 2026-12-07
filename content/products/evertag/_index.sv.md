@@ -204,7 +204,7 @@ Denna version är utmärkt för användare som vill prova Evertags kärnfunktion
 **Evertag Premium (Månadsvis, Årsvis eller Livstid)**  <br>
 Uppgradering till Premium tar bort annonser och låser upp Evertags fulla potential. Du får obegränsad tillgång till alla funktioner: redigera över 120+ taggar, batchredigera flera filer, åtgärda kodning och hantera obegränsade favoriter. Du kan ansluta obegränsade molnlagringstjänster, utföra obegränsade automatiska taggsökningar och söka efter obegränsade albumomslag.<br><br>
 
-Premium-användare får också tillgång till fullständiga personaliseringsinställningar, inklusive möjligheten att ändra appikon och tema. Denna plan är idealisk för musiksamlare, DJ:ar eller alla som hanterar stora musikbibliotek på olika enheter och molnplattformar.<br><br>
+Premium-användare får också tillgång till fullständiga personaliseringsinställningar, inklusive möjligheten att ändra tema. Denna plan är idealisk för musiksamlare, DJ:ar eller alla som hanterar stora musikbibliotek på olika enheter och molnplattformar.<br><br>
 
 **Prisalternativ**  <br>
 • Premium Månadsvis — $1.99/månad  <br>
@@ -229,7 +229,7 @@ Du kan också koppla från de anslutna molnkontona i applikationen och auktorise
 {{% /ls-details %}}
 
 {{% ls-details title="Hur redigerar jag metadata för lokalt nedladdad musik på iPhone?" closed="true" %}}
-När du har installerat applikationen, öppna skärmen "Lokala Filer" och scrolla ner till avsnittet "Filer på denna iPhone".<br>
+När du har installerat applikationen, öppna fliken "Filer" och scrolla ner till avsnittet "Filer på denna iPhone".<br>
 Därifrån väljer du "Öppna filer..." om du behöver välja flera ljudfiler eller "Öppna mapp..." om du vill välja en musikmapp.<br>
 Appen skannar mappens innehåll och alla hittade ljudfiler kommer att väljas.<br>
 Navigera till din musikmapp, tryck på "Öppna" för att bekräfta ditt val och filerna läggs till i taggredigeraren.<br>
@@ -263,7 +263,7 @@ Mer detaljerad handledning finns här:<br>
 {{% ls-details title="Hur överför jag musik till Evertag från min dator?" closed="true" %}}
 Du kan ansluta din dator eller personliga NAS med SMB, WebDAV. Alternativt kan du använda iTunes File Sharing för att överföra musik.<br><br>
 
-För att ansluta en dator med **SMB**-protokollet tryck på "Anslut till molnlagring" → SMB.<br>
+För att ansluta en dator med **SMB**-protokollet tryck på "Anslut en molnlagring" → SMB.<br>
 Ange datorns IP-adress och namn på delad mapp i URL-fältet med formatet smb://dator-ip-adress/delad-mapp-namn,<br>
 ange användarnamn och lösenord och tryck på "Klar".<br>
 Om anslutningen lyckas kommer du att se ansluten lagring i avsnittet "Molnlagring".<br><br>
@@ -279,7 +279,7 @@ En fullständig handledning finns här:<br>
 
 **Wi-Fi Drive** är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en webbläsare.<br>
 För att använda denna funktion måste din enhet och dator vara anslutna till samma Wi-Fi-nätverk.<br>
-Öppna "Anslutningar" → "Dator" → "Anslut via Wi-Fi" och aktivera servern.<br>
+Öppna "Filer" → "Dator" → "Anslut med Wi-Fi" och aktivera servern.<br>
 Öppna sedan en webbläsare och ange URL:en från applikationen.<br>
 Du kan dra och släppa filer från din dator till den öppnade webbsidan och de visas på enheten.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Hur laddar jag ner filer?" closed="true" %}}
 Innan du kan ladda ner ljudfiler och redigera ljudtaggar måste du ansluta en molnlagringstjänst.<br>
-Öppna skärmen "Anslutningar" och lägg till din molnlagringsleverantör.<br>
+Öppna fliken "Filer" och lägg till din molnlagringsleverantör.<br>
 När den lagts till kan du börja ladda ner filer till appen.<br><br>
 
 För att ladda ner filer från molnet:<br>
@@ -348,7 +348,7 @@ Du kan hitta och ändra dessa alternativ i Evertag-inställningarna under avsnit
 
 
 {{% ls-details title="Hur lägger jag till ett nytt konto?" closed="true" %}}
-För att ansluta en molntjänst, öppna fliken "Anslutningar" → välj menyalternativet "Anslut till molnlagring" → välj en molnlagringstjänst från listan → ange dina uppgifter och tryck på "Klar".<br><br>
+För att ansluta en molntjänst, öppna fliken "Filer" → välj menyalternativet "Anslut en molnlagring" → välj en molnlagringstjänst från listan → ange dina uppgifter och tryck på "Klar".<br><br>
 
 Om du stöter på problem, kontrollera att din internetanslutning är aktiv och dubbelkolla ditt användarnamn och lösenord.<br><br>
 
@@ -363,7 +363,7 @@ Om du behöver redigera flera filer som finns i din molnlagring, aktivera vallä
 När det aktiverats visas kryssrutor bredvid varje fil. Du kan sedan utföra åtgärder på enskilda filer eller välja flera filer för massåtgärder.<br><br>
 
 Tillgängliga åtgärder för valda filer:<br>
-• <strong>Ladda ner</strong> – Ladda ner en fil eller mapp från molnlagring till avsnittet "Lokala Filer".<br>
+• <strong>Ladda ner</strong> – Ladda ner en fil eller mapp från molnlagring till avsnittet "Filer i den här appen".<br>
 • <strong>Flytta</strong> – Flytta en fil eller mapp till en annan mapp inom molnlagringen.<br>
 • <strong>Byt namn</strong> – Byt namn på en fil eller mapp i fjärrlagringen.<br>
 • <strong>Radera</strong> – Ta permanent bort en fil eller mapp från molnlagringen.<br>
@@ -379,7 +379,7 @@ Med "batchläge" kan du redigera flera filer samtidigt och snabbt och effektivt 
 
 För att aktivera batchläge:<br>
 • Scrolla till botten av skärmen.<br>
-• Tryck på knappen "Redigera flera filer samtidigt".<br><br>
+• Tryck på knappen "Redigera filer samtidigt".<br><br>
 
 Detta läge är särskilt användbart när du behöver tillämpa samma albumnamn, artist, genre eller andra metadatafält på flera ljudfiler.
 {{% /ls-details %}}

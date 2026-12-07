@@ -136,21 +136,21 @@ Evertagでは、以下のオーディオメタデータを管理できます：
 
 #### iOS
 
-- **ローカルファイル > このデバイスのファイル**に移動
-- **フォルダを接続**をタップ
+- **ローカルファイル > このデバイス上のファイル**に移動
+- **フォルダーを接続する**をタップ
 - ファイルピッカーで**Spotifyフォルダ**を選択し、**開く**をタップ
 - 追加したら、フォルダをタップして内容を表示
 
 #### macOS / iPadOS
 
-- サイドバーの**このデバイスのファイル**までスクロール
+- サイドバーの**このデバイス上のファイル**までスクロール
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evertagですべてのデバイスフォルダを表示" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
 {{< /cards >}}
 
 - **すべてのデバイスフォルダ**をタップ
-- **フォルダを接続**をタップ
+- **フォルダーを接続する**をタップ
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="ファイルピッカーでフォルダを接続" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
@@ -186,11 +186,11 @@ Evertagは2つの編集モードをサポートしています：
 
 - **バッチモード**
   - 複数のファイルを一度に選択・編集
-  - 画面下部の**複数のファイルを同時に編集**をタップ
+  - 画面下部の**ファイルを同時に編集する**をタップ
 
 ## シングルファイルモード：拡張タグ
 
-**120以上の追加タグ**を表示するには、タグエディタ画面の下部までスクロールし、**拡張タグを表示**をタップします。
+**120以上の追加タグ**を表示するには、タグエディタ画面の下部までスクロールし、**拡張タグを表示する**をタップします。
 
 タグには以下が含まれます：
 - MusicBrainz タグ
@@ -203,13 +203,13 @@ Evertagは2つの編集モードをサポートしています：
 
 バッチモードは以下から開始できます：
 
-1. **ファイルマネージャ**
-   - **その他のアクション（•••）** > **ファイルを選択** > **オーディオタグを編集**をタップ
+1. **ファイルマネージャー**
+   - **その他のアクション（•••）** > **ファイルを選択** > **オーディオタグを編集する**をタップ
 
 2. **タグエディタ**
-   - ファイルをタップ > 下にスクロール > **ファイルを同時に編集**をタップ
+   - ファイルをタップ > 下にスクロール > **ファイルを同時に編集する**をタップ
 
-編集が完了したら、**保存**をタップします。
+編集が完了したら、**保存する**をタップします。
 
 ## アルバムカバーの編集
 
@@ -233,7 +233,7 @@ Evertagは2つの編集モードをサポートしています：
 {{< ls-card title="" subtitle="編集済みアルバムカバーのプレビュー" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-edited-album-cover.webp" >}}
 {{< /cards >}}
 
-4. **保存**をタップして変更を適用
+4. **保存する**をタップして変更を適用
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="更新されたオーディオタグを保存" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-save-tags.webp" >}}
@@ -282,7 +282,7 @@ Spotifyアプリを強制終了して再度開いてください。Spotifyはメ
 {{% /ls-details %}}
 
 {{% ls-details title="複数のファイルのタグを一度に編集できますか？" closed="true" %}}
-はい。Evertagはバッチ編集をサポートしています。複数のファイルを選択し、「複数のファイルを同時に編集」をタップして、選択したすべてのトラックのタグとアートワークを一度に更新できます。
+はい。Evertagはバッチ編集をサポートしています。複数のファイルを選択し、「ファイルを同時に編集する」をタップして、選択したすべてのトラックのタグとアートワークを一度に更新できます。
 {{% /ls-details %}}
 
 {{% ls-details title="Spotifyフォルダにファイルをコピーする必要がありますか？" closed="true" %}}

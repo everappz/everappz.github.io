@@ -20,11 +20,11 @@ Scrobbling-ul este o modalitate simplă de a salva automat detalii de bază prec
 
 Puteți încărca istoricul de ascultare pe [Last.fm](http://Last.fm) din aplicațiile Evermusic și Flacbox folosind un instrument gratuit, iar noi vă vom arăta cum să faceți acest lucru.
 
-Deschideți secțiunea 'Biblioteca muzicală' a aplicației și derulați până la secțiunea 'Acces rapid'. Atingeți elementul de meniu 'Recente'.
+Deschideți secțiunea 'Bibliotecă' a aplicației și derulați până la secțiunea 'Acces rapid'. Atingeți elementul de meniu 'Recente'.
 
 ![ecranul bibliotecii muzicale](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Pe ecranul 'Recente', atingeți butonul 'Mai multe' din colțul din dreapta sus pentru a activa meniul 'Mai multe acțiuni'. Atingeți elementul de meniu 'Exportați lista de melodii'.
+Pe ecranul 'Recente', atingeți butonul 'Mai multe' din colțul din dreapta sus pentru a activa meniul 'Mai multe acțiuni'. Atingeți elementul de meniu 'Exportare listă'.
 
 ![ecranul recente](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

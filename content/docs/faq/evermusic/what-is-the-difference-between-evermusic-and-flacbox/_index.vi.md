@@ -22,18 +22,18 @@ Evermusic và Flacbox là hai trình phát nhạc nâng cao của Everappz dành
 | **Định dạng được hỗ trợ** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR và nhiều hơn nữa | Mọi thứ Evermusic phát được, cộng thêm DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) và tất cả các định dạng giải mã được bằng FFmpeg (hơn 50) |
 | **Nhạc tracker / MOD** | Không | Có: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Phát gapless thực sự** | Có | Không |
-| **Phát crossfade** | Có, điều chỉnh được từ 1 đến 30 giây | Không |
+| **Phát chồng mờ dần** |  Có, điều chỉnh được từ 1 đến 30 giây | Không |
 | **Âm thanh không gian** | Có | Không |
 | **Cao độ & nhịp độ** | Thuật toán time-pitch (miền thời gian, phổ, varispeed) | Cao độ và nhịp độ độc lập thông qua công cụ BASS |
 | **Hiệu ứng âm thanh thời gian thực** | Reverb (vang), Delay (trễ), Distortion (méo), Compressor (nén), Crossfeed, Chuẩn hóa âm lượng | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion (méo), Compressor (nén), Stereo rotation (xoay stereo), Crossfeed, Chuẩn hóa âm lượng |
 | **Chuỗi DSP** | Không có | 14 bộ lọc sắp xếp lại được: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Trình trực quan hóa nhạc** | Có | Có |
 | **Chuẩn hóa âm lượng (EBU R128)** | Có | Có |
-| **Bộ chỉnh âm 10 dải + nhập/xuất preset** | Có | Có |
+| **Bộ cân bằng 10 dải + nhập/xuất preset** | Có | Có |
 | **Tần số lấy mẫu đầu ra, kênh, chế độ hỗn hợp** | Có | Có, cộng thêm tùy chọn thời lượng IO buffer ưu tiên |
 | **Điều khiển tốc độ phát** | Có | Có |
 | **Lưu trữ đám mây** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud và nhiều hơn nữa | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud và nhiều hơn nữa |
-| **Máy chủ media** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
+| **Máy chủ phương tiện** |  Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
 | **Máy tính & NAS** | SMB, WebDAV, DLNA, FTP, SFTP, NFS; hỗ trợ gốc QNAP, Synology Drive, Nextcloud, WD My Cloud Home | SMB, WebDAV, DLNA, FTP, SFTP, NFS; hỗ trợ gốc QNAP, Synology Drive, Nextcloud, WD My Cloud Home |
 | **USB, cục bộ & Wi-Fi** | Thẻ SD và ổ USB (SanDisk iXpand), Chia sẻ Tệp iTunes, truyền qua Wi-Fi | Thẻ SD và ổ USB (SanDisk iXpand), Chia sẻ Tệp iTunes, truyền qua Wi-Fi |
 | **Nhập thư viện Apple Music / iTunes** | Có | Không |
@@ -41,7 +41,7 @@ Evermusic và Flacbox là hai trình phát nhạc nâng cao của Everappz dành
 
 ## Công Cụ Phát
 
-**Evermusic** phát nhạc của bạn hoàn toàn thông qua ngăn xếp âm thanh gốc của Apple: AVPlayer để phát và Core Audio để xử lý thời gian thực. Core Audio là thứ vận hành các hiệu ứng, bộ chỉnh âm, chuyển giao gapless và âm thanh không gian của nó. Nó không sử dụng bộ giải mã của bên thứ ba.
+**Evermusic** phát nhạc của bạn hoàn toàn thông qua ngăn xếp âm thanh gốc của Apple: AVPlayer để phát và Core Audio để xử lý thời gian thực. Core Audio là thứ vận hành các hiệu ứng, bộ cân bằng, chuyển giao gapless và âm thanh không gian của nó. Nó không sử dụng bộ giải mã của bên thứ ba.
 
 **Flacbox** giữ lại trình phát hệ thống của Apple và bổ sung thêm hai công cụ dành cho tín đồ âm thanh: FFmpeg để giải mã trực tiếp, đa định dạng, và một công cụ âm thanh BASS™ chuyên nghiệp có thể lựa chọn. Khi bạn chuyển sang công cụ BASS, bạn mở khóa toàn bộ bộ công cụ dành cho tín đồ âm thanh, bao gồm giá đỡ hiệu ứng thời gian thực, chuỗi DSP 14 bộ lọc, lấy mẫu lại chất lượng cao, cao độ và nhịp độ độc lập, cùng khả năng phát tracker/MOD. Việc có ba công cụ để lựa chọn là khả năng chỉ có ở Flacbox.
 
@@ -93,14 +93,14 @@ Cả **Evermusic** và **Flacbox** đều bao gồm chuẩn hóa âm lượng d�
 
 ## Kiểm Soát Đầu Ra
 
-Cả hai ứng dụng đều cho phép bạn chọn tần số lấy mẫu đầu ra tùy chỉnh, cấu hình kênh đầu ra và chọn chế độ đầu ra mặc định hoặc hỗn hợp. Flacbox bổ sung tùy chọn thời lượng IO buffer ưu tiên để kiểm soát độ trễ thấp tinh vi hơn, phù hợp với định hướng dành cho tín đồ âm thanh của nó. Cả hai đều bao gồm bộ chỉnh âm đồ họa 10 dải với các preset, gain tiền khuếch đại, cùng khả năng nhập và xuất preset.
+Cả hai ứng dụng đều cho phép bạn chọn tần số lấy mẫu đầu ra tùy chỉnh, cấu hình kênh đầu ra và chọn chế độ đầu ra mặc định hoặc hỗn hợp. Flacbox bổ sung tùy chọn thời lượng IO buffer ưu tiên để kiểm soát độ trễ thấp tinh vi hơn, phù hợp với định hướng dành cho tín đồ âm thanh của nó. Cả hai đều bao gồm bộ cân bằng đồ họa 10 dải với các preset, gain tiền khuếch đại, cùng khả năng nhập và xuất preset.
 
 ## Kết Nối (giống nhau ở cả hai ứng dụng)
 
 Vì Evermusic và Flacbox chia sẻ chung lớp kết nối, những mục sau hoạt động giống hệt nhau ở cả hai:
 
 - **Lưu trữ đám mây:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud và nhiều hơn nữa.
-- **Máy chủ media:** Plex, Subsonic, Navidrome, Jellyfin và Emby.
+- **Máy chủ phương tiện:** Plex, Subsonic, Navidrome, Jellyfin và Emby.
 - **Máy tính và NAS:** SMB, WebDAV, DLNA, FTP, SFTP và NFS, với hỗ trợ gốc cho QNAP, Synology Drive, Nextcloud và WD My Cloud Home.
 - **USB, cục bộ và Wi-Fi:** Thẻ SD và ổ USB flash thông qua các đầu đọc như SanDisk iXpand, Chia sẻ Tệp iTunes, và truyền không dây qua Wi-Fi.
 - **Truyền phát và Ô tô:** Apple CarPlay, AirPlay và Google Chromecast.

@@ -193,7 +193,7 @@ readingTime: 5
 
 Τόσο το **Evermusic** όσο και το **Flacbox** σας επιτρέπουν να προσθέτετε μουσική στη βιβλιοθήκη σας και να την οργανώνετε με **ετικέτες μεταδεδομένων** όπως καλλιτέχνες, άλμπουμ, είδη και συνθέτες.
 
-Για αρχή, ανοίξτε την ενότητα **Μουσική βιβλιοθήκη**. Κάντε κύλιση προς τα κάτω στα **Εργαλεία και προτιμήσεις** και πατήστε **Προσθήκη μουσικής**.
+Για αρχή, ανοίξτε την ενότητα **Βιβλιοθήκη**. Πατήστε το κουμπί **Περισσότερες ενέργειες** στην επάνω δεξιά γωνία και επιλέξτε **Προσθήκη αρχείων**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Μουσική βιβλιοθήκη Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -211,7 +211,7 @@ readingTime: 5
 {{< ls-card title="" subtitle="Επιλέξτε διακομιστή DLNA για εισαγωγή μουσικής" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Επιλέξτε τους φακέλους ή τα αρχεία που θέλετε να προσθέσετε και πατήστε **Ολοκλήρωση**.
+Επιλέξτε τους φακέλους ή τα αρχεία που θέλετε να προσθέσετε και πατήστε **Τέλος**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Επιλογή φακέλου μουσικής για προσθήκη" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -251,7 +251,7 @@ readingTime: 5
 {{< ls-card title="" subtitle="Προσθήκη τραγουδιών σε νέα λίστα αναπαραγωγής" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-Επιλέξτε τα τραγούδια που θέλετε και πατήστε **Ολοκλήρωση** για να τα προσθέσετε.
+Επιλέξτε τα τραγούδια που θέλετε και πατήστε **Τέλος** για να τα προσθέσετε.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Προσθήκη μουσικής από τη βιβλιοθήκη στη λίστα αναπαραγωγής" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

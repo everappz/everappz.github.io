@@ -16,9 +16,9 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Per què les paraules clau de l'App Store determinen els teus números de descàrregues
+## Per què les paraules clau de l'App Store determinen els vostres números de descàrregues
 
-**Resum:** Cada caràcter del teu títol, subtítol i camp de paraules clau de l'App Store afecta el rànquing de cerca. Aquesta guia cobreix les regles per optimitzar cada camp i presenta [AppKeywords.pro](https://appkeywords.pro) — una eina gratuïta, privada i basada en navegador que valida metadades, detecta duplicats i exporta JSON per a fluxos de treball Fastlane.
+**Resum:** Cada caràcter del vostre títol, subtítol i camp de paraules clau de l'App Store afecta el rànquing de cerca. Aquesta guia cobreix les regles per optimitzar cada camp i presenta [AppKeywords.pro](https://appkeywords.pro) — una eina gratuïta, privada i basada en navegador que valida metadades, detecta duplicats i exporta JSON per a fluxos de treball Fastlane.
 
 Les metadades optimitzades porten a:
 
@@ -31,22 +31,22 @@ Gestionar això manualment en múltiples idiomes és tediós i propens a errors.
 
 ## Què és AppKeywords.pro?
 
-[AppKeywords.pro](https://appkeywords.pro) és una eina ASO gratuïta i lleugera que funciona completament al teu navegador. Sense registre, sense seguiment, sense processament al servidor.
+[AppKeywords.pro](https://appkeywords.pro) és una eina ASO gratuïta i lleugera que funciona completament al vostre navegador. Sense registre, sense seguiment, sense processament al servidor.
 
 ### Funcions principals
 
-- **100% local** — sense inici de sessió, sense recollida de dades, tot queda al teu navegador
+- **100% local** — sense inici de sessió, sense recollida de dades, tot queda al vostre navegador
 - **Comptadors de caràcters en temps real** per al títol (30 caràcters), subtítol (30 caràcters) i paraules clau (100 caràcters)
 - **Optimització amb un clic** — normalitza comes, elimina espais, elimina duplicats
 - **Bombolles de paraules clau visuals** — blau per a úniques, vermell per a duplicades
-- **Desament automàtic** via localStorage — tanca la pestanya i reprèn més tard
+- **Desament automàtic** via localStorage — tanqueu la pestanya i reprengueu més tard
 - **Importació/exportació JSON** per a integració Fastlane CI/CD
 
 ![](/blog/how-to-optimize-your-app-store-keywords-and-metadata-and-the-best-free-tool-to-help-you/21260c_d61d1cc8c0a341e08f1b3e8f4c0a3f38~mv2.png)
 
 ## Com optimitzar les metadades de l'App Store (pas a pas)
 
-### 1. Introdueix el títol, subtítol i paraules clau
+### 1. Introduïu el títol, subtítol i paraules clau
 
 Cada idioma té tres camps amb els límits de caràcters d'Apple aplicats en temps real:
 
@@ -54,26 +54,26 @@ Cada idioma té tres camps amb els límits de caràcters d'Apple aplicats en tem
 - **Subtítol** — màxim 30 caràcters
 - **Paraules clau** — màxim 100 caràcters
 
-### 2. Executa l'optimitzador
+### 2. Executeu l'optimitzador
 
-Fes clic a **Optimize** per automàticament:
+Feu clic a **Optimize** per automàticament:
 
 - Substituir espais per comes
 - Normalitzar caràcters de comes internacionals
 - Eliminar comes i espais excessius
 - Detectar paraules clau ja presents al títol o subtítol
-- Mostrar bombolles de paraules clau (fes clic a qualsevol bombolla per eliminar-la)
+- Mostrar bombolles de paraules clau (feu clic a qualsevol bombolla per eliminar-la)
 
-### 3. Confia en el desament automàtic
+### 3. Confieu en el desament automàtic
 
-Tots els canvis es conserven al localStorage del teu navegador. Sense compte necessari, sense dades enviades a cap servidor. Tanca i reobre la pestanya — el teu treball segueix allà.
+Tots els canvis es conserven al localStorage del vostre navegador. Sense compte necessari, sense dades enviades a cap servidor. Tanqueu i reobriu la pestanya — el vostre treball segueix allà.
 
-### 4. Importa i exporta JSON
+### 4. Importeu i exporteu JSON
 
-- **Importa** un arxiu `.json` desat anteriorment per continuar editant
-- **Exporta** les teves metadades per a còpia de seguretat o pipelines CI/CD
+- **Importeu** un arxiu `.json` desat anteriorment per continuar editant
+- **Exporteu** les vostres metadades per a còpia de seguretat o pipelines CI/CD
 
-### 5. Integra amb Fastlane
+### 5. Integreu amb Fastlane
 
 El repositori GitHub de l'eina inclou dos scripts Bash:
 
@@ -82,24 +82,24 @@ meta_to_json_dict.sh       # Converts Fastlane metadata into JSON
 json_dict_to_meta.sh       # Converts JSON back into Fastlane folders
 ```
 
-Aquests scripts et permeten transferir metadades entre l'estructura de carpetes de Fastlane i l'eina d'optimització durant el desplegament d'aplicacions.
+Aquests scripts us permeten transferir metadades entre l'estructura de carpetes de Fastlane i l'eina d'optimització durant el desplegament d'aplicacions.
 
 ## Millors pràctiques ASO per a rànquings més alts
 
-- **Utilitza paraules clau basades en la intenció** — evita paraules genèriques com "app" o "mobile"
-- **Mai dupliquis paraules clau** entre títol, subtítol i camp de paraules clau (Apple ignora els duplicats)
-- **Omple tots els 100 caràcters** del camp de paraules clau
-- **Localitza les metadades** per a cada mercat principal que orientis
-- **Actualitza les paraules clau trimestralment** basant-te en analítiques de cerca i tendències estacionals
-- **Separa les paraules clau amb comes, sense espais** per maximitzar l'ús de caràcters
+- **Utilitzeu paraules clau basades en la intenció** — evita paraules genèriques com "app" o "mobile"
+- **Mai no dupliqueu paraules clau** entre títol, subtítol i camp de paraules clau (Apple ignora els duplicats)
+- **Ompliu tots els 100 caràcters** del camp de paraules clau
+- **Localitzeu les metadades** per a cada mercat principal al qual us orienteu
+- **Actualitzeu les paraules clau trimestralment** basant-vos en analítiques de cerca i tendències estacionals
+- **Separeu les paraules clau amb comes, sense espais** per maximitzar l'ús de caràcters
 
-## Comença
+## Comenceu
 
-L'optimització de l'App Store no requereix eines cares. Amb planificació intel·ligent i [AppKeywords.pro](https://appkeywords.pro), pots millorar la visibilitat i les descàrregues orgàniques de la teva aplicació en minuts.
+L'optimització de l'App Store no requereix eines cares. Amb planificació intel·ligent i [AppKeywords.pro](https://appkeywords.pro), podeu millorar la visibilitat i les descàrregues orgàniques de la vostra aplicació en minuts.
 
-Prova'l ara — el teu pròxim usuari és a una cerca de distància.
+Proveu-lo ara — el vostre pròxim usuari és a una cerca de distància.
 
-## Contribueix al projecte
+## Contribuïu al projecte
 
 L'eina és de codi obert. Informes d'errors, suggeriments de funcions i pull requests són benvinguts.
 
@@ -112,19 +112,19 @@ L'eina és de codi obert. Informes d'errors, suggeriments de funcions i pull req
 ## Preguntes freqüents
 
 {{% ls-details title="AppKeywords.pro és realment gratuït?" closed="true" %}}
-Sí. És una eina de codi obert basada en navegador sense registre, sense anuncis i sense recollida de dades. Les teves metadades mai surten del teu dispositiu.
+Sí. És una eina de codi obert basada en navegador sense registre, sense anuncis i sense recollida de dades. Les vostres metadades mai no surten del vostre dispositiu.
 {{% /ls-details %}}
 
 {{% ls-details title="Funciona aquesta eina per a múltiples localitzacions de l'App Store?" closed="true" %}}
-Sí. Pots afegir metadades per a cada idioma de manera independent, i l'exportació inclou tots els idiomes en un sol arxiu JSON compatible amb Fastlane.
+Sí. Podeu afegir metadades per a cada idioma de manera independent, i l'exportació inclou tots els idiomes en un sol arxiu JSON compatible amb Fastlane.
 {{% /ls-details %}}
 
 {{% ls-details title="Hauria de repetir les paraules clau del títol al camp de paraules clau?" closed="true" %}}
-No. Apple ja indexa les paraules del teu títol i subtítol. Repetir-les al camp de paraules clau malbarata caràcters.
+No. Apple ja indexa les paraules del vostre títol i subtítol. Repetir-les al camp de paraules clau malbarata caràcters.
 {{% /ls-details %}}
 
 {{% ls-details title="Amb quina freqüència hauria d'actualitzar les paraules clau de l'App Store?" closed="true" %}}
-Revisa i actualitza les teves paraules clau almenys un cop per trimestre. Ajusta abans si notes caigudes de rànquing o canvis estacionals en el comportament de cerca.
+Reviseu i actualitzeu les vostres paraules clau almenys un cop per trimestre. Ajusteu-les abans si noteu caigudes de rànquing o canvis estacionals en el comportament de cerca.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc utilitzar aquesta eina amb Fastlane?" closed="true" %}}

@@ -21,7 +21,7 @@ authors:
 **Phong cách bìa album toàn màn hình** mới cung cấp màn hình phát sạch, không bị phân tâm. Chỉ hiển thị các điều khiển cần thiết, để bìa album chiếm vị trí trung tâm.
 
 > Bật tại:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Cài đặt > Trình phát âm thanh > Cá nhân hóa > Kiểu màn hình trình phát âm thanh`
 
 ## Hỗ trợ Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Duyệt thư viện với các phong cách hình ảnh mới cho bìa album:
 - CoverFlow
 
 > Điều chỉnh tại:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Cài đặt > Trình phát âm thanh > Cá nhân hóa > Kiểu cuộn bìa album`
 
 ## Ô danh sách nhỏ gọn cho màn hình nhỏ
 
 Điều khiển bố cục ô danh sách với **chế độ nhỏ gọn**, khoảng cách giảm và **biểu tượng nhỏ hơn**. Giúp tối đa hóa nội dung hiển thị trên thiết bị nhỏ hơn.
 
 > Tùy chỉnh tại:  
-> `Settings > Personalization > List Cells Style`
+> `Cài đặt > Cá nhân hóa > Hình thức của các mục trong danh sách`
 
 ## Quản lý tệp kéo-thả
 
@@ -65,7 +65,7 @@ Bìa album giờ tải hiệu quả hơn trong:
 - Tệp đám mây có bìa nhúng
 
 > Bật hỗ trợ bìa nhúng cho tệp đám mây tại:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Cài đặt > Thư viện > Bìa album > Tải bìa album cho các tệp trực tuyến`
 
 ## Sửa lỗi bìa thư viện iTunes
 
@@ -86,7 +86,7 @@ Có. Nếu bạn có tài khoản Aliyun Drive, bạn có thể kết nối vớ
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể tùy chỉnh phong cách cuộn bìa album không?" closed="true" %}}
-Có. Đi đến Settings > Audio Player > Personalization > Album Covers Scrolling Style và chọn từ sáu tùy chọn: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder hoặc CoverFlow.
+Có. Đi đến Cài đặt > Trình phát âm thanh > Cá nhân hóa > Kiểu cuộn bìa album và chọn một kiểu như Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder hoặc Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Màn hình trình phát tối giản có hoạt động trên tất cả thiết bị không?" closed="true" %}}

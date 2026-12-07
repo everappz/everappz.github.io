@@ -41,23 +41,23 @@ Evermusic är helt gratis och tillgänglig för både iPhone och iPad, kompatibe
 
 ### Anslut din Dropbox
 
-När Evermusic är installerat, öppna fliken **Anslutningar** → **Anslut en molntjänst**, välj **Dropbox** från listan över tillgängliga molnkonton och lägg till ditt konto. Du kan auktorisera med den inbyggda appen eller ett webbformulär med inloggning och lösenord. Denna anslutning är säker och Evermusic får inte åtkomst till ditt konto eller dina data.
+När Evermusic är installerat, öppna fliken **Anslutningar** → **Anslut en molnlagring**, välj **Dropbox** från listan över tillgängliga molnkonton och lägg till ditt konto. Du kan auktorisera med den inbyggda appen eller ett webbformulär med inloggning och lösenord. Denna anslutning är säker och Evermusic får inte åtkomst till ditt konto eller dina data.
 
 ## Njut av din musik
 
 ### Obegränsat musikbibliotek
 
-Anslut obegränsade molnkonton. Evermusic skannar anslutna lagringar efter ljudfiler (MP3, WAV och mer), och alla hittade spår visas i fliken **Musikbibliotek**. Tryck bara för att spela.
+Anslut obegränsade molnkonton. Evermusic skannar anslutna lagringar efter ljudfiler (MP3, WAV och mer), och alla hittade spår visas i fliken **Bibliotek**. Tryck bara för att spela.
 
 ### Förbättra din lyssningsupplevelse
 
-Evermusic har en inbyggd 10-bands equalizer med förinställningar, förförstärkare och basförstärkare. Ljudboksfans kan använda **ljudbokmärken** och kontroller för **uppspelningshastighet**. Det finns också en **sömntimer**, kontroller på låsskärmen och streamingstöd för **Google Chromecast** och **Apple TV**.
+Evermusic har en inbyggd 10-bands equalizer med förinställningar, förförstärkare och basförstärkare. Ljudboksfans kan använda **ljudbokmärken** och kontroller för **uppspelningshastighet**. Det finns också en **sovtimer**, kontroller på låsskärmen och streamingstöd för **Google Chromecast** och **Apple TV**.
 
 ## Ladda ner för offline uppspelning
 
 ### Offline åtkomst
 
-Ladda ner dina favoritspår för offline uppspelning genom att välja **Ladda ner** i alternativmenyn. Evermusic innehåller också en **spelarcache** — alla nyligen spelade filer är tillgängliga offline från avsnittet **Filer**. Offline spellistor finns också tillgängliga; aktivera bara **Tillgänglig offline** för vilken spellista som helst.
+Ladda ner dina favoritspår för offline uppspelning genom att välja **Ladda ner** i alternativmenyn. Evermusic innehåller också en **spelarcache** — alla nyligen spelade filer är tillgängliga offline från avsnittet **Filer**. Offline spellistor finns också tillgängliga; välj bara **Aktivera offline-läge** för vilken spellista som helst.
 
 ## Redigera ljudfiler som ett proffs
 

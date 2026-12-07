@@ -40,14 +40,6 @@ Setelah anda menaik taraf apl anda, anda akan melihat skrin status Premium denga
   {{< ls-card title="" subtitle="Skrin Anda Menggunakan Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Cuba Premium Secara Percuma
-
-Selain itu, terdapat peluang terhad masa untuk '**Cuba Premium Secara Percuma**'. Anda boleh mengakses ciri ini melalui menu 'Cuba Premium Secara Percuma'. Dengan hanya menonton iklan atau menyebarkan berita tentang apl kepada rakan-rakan anda, anda boleh membuka kunci versi Premium secara percuma semasa tempoh promosi ini. Ini memberi anda peluang untuk mengalami ciri premium tanpa sebarang komitmen kewangan.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Skrin Cuba Premium Secara Percuma" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Memaparkan iklan yang mungkin mengganggu pengalaman tontonan anda.

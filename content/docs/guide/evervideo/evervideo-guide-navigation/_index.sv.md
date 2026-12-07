@@ -28,11 +28,11 @@ Oavsett om du använder en iPhone, iPad eller kompakt fönsterläge på en Mac, 
 
 - **Senaste** — Evervideo öppnar här som standard. En lista över varje video du nyligen tittat på, med miniatyrbild och uppspelningsförlopp per fil, så att du kan återuppta någon av dem med ett tryck.
 - **Favoriter** — varje video och mapp du markerat som favorit, med snabba Fler åtgärder på varje objekt.
-- **Mediebibliotek** — ditt mediebibliotek, grupperat efter Album, Genrer, Spellistor, Senaste och Favoriter. Du kan också bläddra videor från Photos-biblioteket (Alla videor, Korta, Medellånga, Långa, Skärminspelningar och dina Fotoalbum) och Music-biblioteket (Album, Genrer, Spellistor).
+- **Bibliotek** — ditt mediebibliotek, grupperat efter Album, Genrer, Spellistor, Senaste och Favoriter. Du kan också bläddra videor från Photos-biblioteket (Alla videor, Korta, Medellånga, Långa, Skärminspelningar och dina Fotoalbum) och Music-biblioteket (Album, Genrer, Spellistor).
 - **Spellistor** — hantera varje videospellista på ett ställe: skapa, byt namn, redigera omslagsbilder, ordna om, aktivera offlineläge, importera M3U / M3U8 / CUE-filer och exportera till M3U / CSV / TXT.
 - **Filer** — den allt-i-ett filhanteraren. Filer-fliken kombinerar vad de flesta appar skulle dela upp i "Anslutningar" och "Lokala filer": molnlagring (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk och många fler), NAS-resurser via SMB / WebDAV / FTP / SFTP / NFS / DLNA, självhostade mediaservrar (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP IP-kameraströmmar, S3-kompatibel objektlagring, din Documents-mapp, filer på den här iPhone / iPad / Mac, överföringskön och sektionen Tillgängliga enheter. En roterande-pilar Överföringsikon i det övre vänstra hörnet ger omedelbar åtkomst till aktiva nedladdningar och uppladdningar.
-- **Inställningar** — ändra appinställningar: mediaspelare (Picture-in-Picture, hårdvaruavkodare, videoekvalisator, videoskalning, rotation), ljud (ekvalisator, samplingsfrekvens, kanaler, IO-buffert), undertexter (primärt / sekundärt spår, teckensnitt, extern fil), mediebibliotek, filhanterare, hemskärmswidgets, personalisering, språk, lösenkod och säkerhetskopiering & återställning.
-- **Snabbåtkomst** — finns längst upp på Filer- och Mediebiblioteks-skärmarna för snabb åtkomst till senaste och favoriter i varje sammanhang.
+- **Inställningar** — ändra appinställningar: multimediaspelare (videoekvalisator, videoskalning, rotation, visningsläge), ljud (ekvalisator, samplingsfrekvens, kanaler, IO-buffert), undertexter (undertextspår, undertextfil, teckenstorlek), mediebibliotek, filhanterare, hemskärmswidgets, personalisering, språk, lösenkod och säkerhetskopiering & återställning.
+- **Snabbåtkomst** — finns längst upp på skärmarna Filer och Bibliotek för snabb åtkomst till senaste och favoriter i varje sammanhang.
 
 ## Den kompakta mediaspelaren
 
@@ -42,15 +42,15 @@ Det innebär att du kan fortsätta titta på en video medan du bläddrar i bibli
 
 På macOS kan den kompakta spelaren också lossas som ett separat flytande mini-spelar-fönster som stannar ovanpå varje annan app du använder — perfekt för handledningar, föreläsningar eller att ha en film vid sidan om medan du arbetar.
 
-## Picture-in-Picture (PiP)
+## Bild-i-bild (PiP)
 
-På iPhone och iPad stöder Evervideo fullt ut Picture-in-Picture (PiP), så när du byter till en annan app fortsätter videon att spelas i ett rörligt flytande fönster. Tryck på PiP-ikonen på helskärmsspelaren för att manuellt gå in i PiP-läge; dra det flytande fönstret till vilket hörn som helst; nyp för att ändra storlek; tryck en gång för att visa grundläggande play / paus / hoppa-kontroller; och tryck på den lilla expanderingsknappen för att återgå till det fullständiga Evervideo.
+På iPhone och iPad stöder Evervideo fullt ut Bild-i-bild (PiP), så när du byter till en annan app fortsätter videon att spelas i ett rörligt flytande fönster. Tryck på PiP-ikonen på helskärmsspelaren för att manuellt gå in i PiP-läge; dra det flytande fönstret till vilket hörn som helst; nyp för att ändra storlek; tryck en gång för att visa grundläggande play / paus / hoppa-kontroller; och tryck på den lilla expanderingsknappen för att återgå till det fullständiga Evervideo.
 
 PiP fungerar med alla videoformat som Evervideo spelar, inklusive molnströmmade filer och RTSP-strömmar, och fortsätter att köra medan din telefon är låst.
 
 ## Fler åtgärder
 
-Praktiskt taget varje innehållsobjekt på skärmen har en Fler åtgärder-knapp (ikonen "⋯" med tre punkter). Tryck på den för att öppna en sammanhangskänslig meny med varje åtgärd som är tillgänglig för det objektet — spela nästa, spela senare, lägg till i spellista, lägg till i favoriter, redigera taggar, ladda ner, dela, byt namn, flytta och så vidare. Långa listor rullar vertikalt så att du kan nå mindre vanliga åtgärder utan att tranga ihop huvud-UI.
+Praktiskt taget varje innehållsobjekt på skärmen har en Fler åtgärder-knapp (ikonen "⋯" med tre punkter). Tryck på den för att öppna en sammanhangskänslig meny med varje åtgärd som är tillgänglig för det objektet — spela nästa, spela senare, lägg till i spellista, lägg till i favoriter, ladda ner, dela, byt namn, flytta och så vidare. Långa listor rullar vertikalt så att du kan nå mindre vanliga åtgärder utan att tranga ihop huvud-UI.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Favoriter Fler åtgärder-meny" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,9 +61,9 @@ Praktiskt taget varje innehållsobjekt på skärmen har en Fler åtgärder-knapp
 Det övre verktygsfältet, placerat precis nedanför navigeringsfältet, ger snabb åtkomst till de vanligaste åtgärderna per skärm. Du kan visa eller dölja det med ett enkelt svepningsgestur nedåt.
 
 - **Sök** — starta en sökning på den aktuella skärmen (mapp, spellista, album, genre, bibliotek eller kö).
-- **Fortsätt uppspelning** — Evervideo kan återställa spelartillståndet och den senaste positionen för den aktuella katalogen, albumet, genren eller spellistan. Det här alternativet visas när **Spara ljud / mediaspelartillstånd** är aktiverat i inställningarna.
-- **Spela alla** — lägger till varje video från den aktuella sidan i spelarkön och bevarar den aktuella sorteringsordningen.
-- **Blanda alla** — lägger till varje video från den aktuella sidan i spelarkön, blandat. Utmärkt för att återupptäcka ett länge glömt album med klipp.
+- **Fortsätt uppspelningen** — Evervideo kan återställa spelartillståndet och den senaste positionen för den aktuella katalogen, albumet, genren eller spellistan. Det här alternativet visas när **Spara uppspelningskö** är aktiverat i inställningarna.
+- **Spela allt** — lägger till varje video från den aktuella sidan i spelarkön och bevarar den aktuella sorteringsordningen.
+- **Blanda allt** — lägger till varje video från den aktuella sidan i spelarkön, blandat. Utmärkt för att återupptäcka ett länge glömt album med klipp.
 
 ## Snabbmeny
 
@@ -83,7 +83,7 @@ Evervideo stöder widgets på iPhone, iPad och Mac så att du kan se den aktuell
 
 Aktivera först widgets i appen:
 
-1. Öppna **Inställningar → Widgets → Aktivera widgets** (widgetuppdateringar använder en liten mängd energi, så reglaget är av som standard).
+1. Öppna **Inställningar → Widgetar → Aktivera widgetar** (widgetuppdateringar använder en liten mängd energi, så reglaget är av som standard).
 
 Lägg sedan till widgeten på din enhet:
 
@@ -111,7 +111,7 @@ Evervideo är helt tillgängligt med **VoiceOver**: varje komponent har en beskr
 ### Justera spårposition i en spellista med VoiceOver
 
 1. Öppna en spellista och tryck på **Mer**-knappen.
-2. Välj **Ordna om låtar**. Listan byter till redigeringsläge.
+2. Välj **Ändra ordningen på filer**. Listan byter till redigeringsläge.
 3. Tryck på om ordningsindikatorn ikonen nära spårtiteln för att ge den fokus.
 4. **Dubbeltryck** på om ordningsindikatorn. Vid det andra trycket, släpp inte fingret — håll det tills du hör ett ljud som indikerar att cellen är redo att flyttas.
 5. Du kan nu flytta cellen till sin nya position.

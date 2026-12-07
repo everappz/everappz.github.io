@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**Ve zkratce:** Evermusic obsahuje šest zvukových efektů v reálném čase – **normalizaci hlasitosti, kompresor, dozvuk, crossfeed, echo a zkreslení**. Otevřete je z nabídky přehrávače **⋯ (Více) > Zvukové efekty** nebo z **Nastavení > Zvukový přehrávač > Zvukové efekty**. Klepněte na efekt, přepněte jeho přepínač na **ZAPNUTO** (vpravo nahoře), vyberte **předvolbu** a případně otevřete **Pokročilý režim** a doladěte posuvníky. Každý efekt funguje nezávisle a použije se v reálném čase na vše, co přehráváte – místní soubory, cloudové streamy i internetové rádio – bez opětovného kódování.
+**Ve zkratce:** Evermusic obsahuje šest zvukových efektů v reálném čase – **Normalizace hlasitosti, Compressor, Reverb, Crossfeed, Delay a Distortion**. Otevřete je z nabídky přehrávače **⋯ (Více) > Zvukové efekty** nebo z **Nastavení > Audio přehrávač > Zvukové efekty**. Klepněte na efekt, přepněte jeho přepínač na **ZAPNUTO** (vpravo nahoře), vyberte **předvolbu** a případně otevřete **Pokročilý režim** a doladěte posuvníky. Každý efekt funguje nezávisle a použije se v reálném čase na vše, co přehráváte – místní soubory, cloudové streamy i internetové rádio – bez opětovného kódování.
 
 ## Co jsou zvukové efekty Evermusic?
 
@@ -18,11 +18,11 @@ Zvukové efekty mění charakter vašeho zvuku během přehrávání. Evermusic 
 Efektů je šest a každý je **nezávislý** – neexistuje žádný jediný hlavní přepínač, takže můžete spustit jeden, několik nebo všechny najednou:
 
 1. **Normalizace hlasitosti** – udržuje každou skladbu na konzistentní hlasitosti.
-2. **Kompresor** – vyrovnává hlasité a tiché části v rámci skladby.
-3. **Dozvuk** – přidává pocit prostoru, od malé místnosti po katedrálu.
+2. **Compressor** (kompresor) – vyrovnává hlasité a tiché části v rámci skladby.
+3. **Reverb** (dozvuk) – přidává pocit prostoru, od malé místnosti po katedrálu.
 4. **Crossfeed** – způsobí, že sluchátka znějí spíš jako skutečné reproduktory.
-5. **Echo** – přidává ozvěnu, od těsného slapbacku po dlouhý ambientní dozvuk.
-6. **Zkreslení** – přidává drsnost a lo-fi charakter, pro zábavu.
+5. **Delay** (echo) – přidává ozvěnu, od těsného slapbacku po dlouhý ambientní dozvuk.
+6. **Distortion** (zkreslení) – přidává drsnost a lo-fi charakter, pro zábavu.
 
 Normalizace hlasitosti a kompresor jsou o **konzistenci a srozumitelnosti**. Dozvuk, echo a zkreslení jsou **kreativní efekty**. Crossfeed je nástroj **pohodlí pro sluchátka**. Dohromady promění Evermusic v malé studio ve vaší kapse.
 
@@ -39,10 +39,10 @@ K obrazovce zvukových efektů se dostanete dvěma způsoby.
 **Z Nastavení:**
 
 1. Přejděte na kartu **Nastavení**.
-2. Klepněte na **Zvukový přehrávač**.
+2. Klepněte na **Audio přehrávač**.
 3. Klepněte na **Zvukové efekty**.
 
-Tak či tak se dostanete na seznam **Zvukové efekty**, který zobrazuje všech šest efektů v tomto pořadí: **normalizace hlasitosti, kompresor, dozvuk, crossfeed, echo, zkreslení**. Klepnutím na kterýkoli z nich otevřete jeho editor.
+Tak či tak se dostanete na seznam **Zvukové efekty**, který zobrazuje všech šest efektů v tomto pořadí: **Normalizace hlasitosti, Compressor, Reverb, Crossfeed, Delay, Distortion**. Klepnutím na kterýkoli z nich otevřete jeho editor.
 
 ## Jak funguje editor každého efektu
 
@@ -51,7 +51,7 @@ Každý editor efektů se řídí stejným jednoduchým vzorem, takže jakmile s
 - **Přepínač zapnutí (vpravo nahoře).** Přepněte efekt na **ZAPNUTO** nebo **VYPNUTO**. Každý efekt je ve výchozím nastavení vypnutý. Když je vypnutý, ovládací prvky jsou ztlumené.
 - **Přepínač Jednoduchý / Pokročilý (vpravo nahoře).** *Jednoduchý* režim zobrazuje jen seznam předvoleb s popisy srozumitelným jazykem – nejsnazší způsob, jak získat dobrý zvuk jedním klepnutím. *Pokročilý* režim přidává posuvníky pro doladění.
 - **Výběr předvoleb.** Řada „bublin“ předvoleb na výšku nebo sloupec předvoleb na šířku. Vyberte výchozí bod a poté upravte podle chuti.
-- **Posuvníky (Pokročilý režim).** Každý posuvník zobrazuje svou aktuální hodnotu a má malé tlačítko **reset** (kruhová šipka) pro návrat na výchozí hodnotu. Úprava kteréhokoli posuvníku přepne efekt do stavu **Ručně**, takže vždy víte, kdy jste se odchýlili od předvolby.
+- **Posuvníky (Pokročilý režim).** Každý posuvník zobrazuje svou aktuální hodnotu a má malé tlačítko **reset** (kruhová šipka) pro návrat na výchozí hodnotu. Úprava kteréhokoli posuvníku přepne efekt do stavu **Ruční**, takže vždy víte, kdy jste se odchýlili od předvolby.
 
 Změny se ukládají automaticky. Níže je, co každý efekt dělá a jak ho nastavit.
 
@@ -59,74 +59,74 @@ Změny se ukládají automaticky. Níže je, co každý efekt dělá a jak ho na
 
 **Co dělá:** Některé skladby jsou masterované hlasitěji než jiné, takže neustále saháte po hlasitosti. Normalizace hlasitosti změří skutečnou vnímanou hlasitost každé skladby a jemně ji vyrovná směrem ke konzistentnímu cíli, takže vše hraje přibližně na stejné hlasitosti. Používá vysílací standard hlasitosti **EBU R128** (ITU-R BS.1770), funguje v reálném čase na jakémkoli zdroji a – na rozdíl od ReplayGain – nepotřebuje **žádné hlasitostní značky ve vašich souborech** a nikdy zvuk neupravuje.
 
-**Předvolby:** Jemná, Standardní, Silná a Noční.
+**Předvolby:** Light, Standard, Strong a Night.
 
 **Pokročilé ovládací prvky:**
 
-- **Cílová hlasitost** – hlasitost, ke které se každá skladba vyrovnává, zobrazená v LUFS. Vyšší (například −14 LUFS) způsobí, že vše hraje celkově hlasitěji; nižší (−23 LUFS) je tišší a klidnější.
-- **Maximální zesílení** – omezuje, o kolik lze tichou skladbu zesílit, v dB. Vyšší hodnoty přiblíží tiché nahrávky k cíli.
+- **Target loudness** (cílová hlasitost) – hlasitost, ke které se každá skladba vyrovnává, zobrazená v LUFS. Vyšší (například −14 LUFS) způsobí, že vše hraje celkově hlasitěji; nižší (−23 LUFS) je tišší a klidnější.
+- **Max boost** (maximální zesílení) – omezuje, o kolik lze tichou skladbu zesílit, v dB. Vyšší hodnoty přiblíží tiché nahrávky k cíli.
 
-**Jak ji používat:** Zapněte ji a vyberte **Standardní** pro hlasitost ve stylu streamovacích služeb, nebo **Noční** pro konzistentní, tichý pozdně večerní poslech. Skvělé pro náhodně přehrávané playlisty, které míchají staré a nové nahrávky.
+**Jak ji používat:** Zapněte ji a vyberte **Standard** pro hlasitost ve stylu streamovacích služeb, nebo **Night** pro konzistentní, tichý pozdně večerní poslech. Skvělé pro náhodně přehrávané playlisty, které míchají staré a nové nahrávky.
 
-## Kompresor
+## Compressor
 
 **Co dělá:** V rámci jedné skladby mohou být tiché části příliš slabé a hlasité části příliš hlasité. Kompresor je přiblíží k sobě, takže je celá skladba dobře slyšet – v autě, při běhu nebo kdekoli v hluku. Je to plnohodnotný dynamický procesor postavený na `AUDynamicsProcessor` od Applu.
 
-**Předvolby:** Transparentní, Jemná, Standardní, Silná, Hlas / Podcast, Staré nahrávky, Pozdní noc, Filmový dialog, Sladění se streamem a Maximální hlasitost.
+**Předvolby:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match a Maximum Loudness.
 
 **Pokročilé ovládací prvky (sedm posuvníků):**
 
-- **Práh** – úroveň, kde komprese začíná. Nižší více stlačuje.
-- **Rezerva (headroom)** – prostor nad prahem, než se zapojí tvrdé limitování.
-- **Poměr expanze** – jak silně se stahují velmi tiché zvuky (jako šum na pozadí).
-- **Práh expanze** – úroveň, pod kterou toto hradlování začíná.
-- **Nástup (attack)** – jak rychle efekt reaguje na náhlou hlasitou špičku.
-- **Uvolnění (release)** – jak rychle povolí poté, co hlasitá část přejde.
-- **Hlavní zesílení** – finální kompenzační zesílení použité po zpracování.
+- **Threshold** (práh) – úroveň, kde komprese začíná. Nižší více stlačuje.
+- **Headroom** (rezerva) – prostor nad prahem, než se zapojí tvrdé limitování.
+- **Expansion ratio** (poměr expanze) – jak silně se stahují velmi tiché zvuky (jako šum na pozadí).
+- **Expansion threshold** (práh expanze) – úroveň, pod kterou toto hradlování začíná.
+- **Attack** (nástup) – jak rychle efekt reaguje na náhlou hlasitou špičku.
+- **Release** (uvolnění) – jak rychle povolí poté, co hlasitá část přejde.
+- **Master gain** (hlavní zesílení) – finální kompenzační zesílení použité po zpracování.
 
-**Jak ho používat:** Pro většinu poslechu ho zapněte a vyberte **Standardní**. Zvolte **Hlas / Podcast** nebo **Filmový dialog** pro mluvený obsah, **Pozdní noc** pro tichý poslech nebo **Maximální hlasitost** pro nejhlasitější a nejvyrovnanější výsledek.
+**Jak ho používat:** Pro většinu poslechu ho zapněte a vyberte **Standard**. Zvolte **Voice / Podcast** nebo **Movie Dialog** pro mluvený obsah, **Late Night** pro tichý poslech nebo **Maximum Loudness** pro nejhlasitější a nejvyrovnanější výsledek.
 
-## Dozvuk
+## Reverb
 
 **Co dělá:** Způsobí, že hudba zní, jako by hrála ve skutečném prostoru, s přirozeným dozvukovým ohonem – od intimní místnosti po velký sál nebo katedrálu. Postaveno na `AVAudioUnitReverb` od Applu.
 
-**Předvolby (13):** Malá místnost, Střední místnost, Velká místnost, Střední sál, Velký sál, Deska (plate), Střední komora, Velká komora, Katedrála a několik variant sálů a místností.
+**Předvolby (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral a několik variant sálů a místností.
 
 **Pokročilý ovládací prvek:**
 
 - **Mix** – kolik dozvuku se přimísí, od 0 % (suchý, původní zvuk) po 100 % (plně do zvoleného prostoru).
 
-**Jak ho používat:** Zapněte ho, vyberte prostor (například **Střední sál** pro teplý, prostorný pocit) a udržujte **Mix** skromný – méně je více. Použijte ho k přidání vzduchu do nahrávek s blízkým mikrofonováním nebo „suchých“ nahrávek.
+**Jak ho používat:** Zapněte ho, vyberte prostor (například **Medium Hall** pro teplý, prostorný pocit) a udržujte **Mix** skromný – méně je více. Použijte ho k přidání vzduchu do nahrávek s blízkým mikrofonováním nebo „suchých“ nahrávek.
 
 ## Crossfeed
 
 **Co dělá:** Ve sluchátkách zůstávají levý a pravý kanál zcela oddělené, což může způsobit, že se hudba zdá uzavřená uvnitř hlavy – zvlášť u starších stereo mixů s krajním panoramatem. Crossfeed přimíchá malé, filtrované množství každého kanálu do druhého, tak jak vaše uši přirozeně slyší reproduktory v místnosti, takže zvuk působí přirozeněji a méně unavuje při dlouhém poslechu. Je postaven na známém algoritmu **Bauer stereophonic-to-binaural (bs2b)**.
 
-**Předvolby (6):** Jemný, Chu Moy, Silný, Jan Meier, Jako reproduktory a Vintage stereo.
+**Předvolby (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like a Vintage Stereo.
 
 **Pokročilé ovládací prvky:**
 
-- **Mezní frekvence (cutoff)** – kde se přeliv mezi kanály začíná utlumovat. Nižší hodnoty dávají teplejší, výraznější efekt.
-- **Úroveň přelivu** – kolik jednoho kanálu přeteče do druhého. Vyšší hodnoty znějí více jako reproduktory.
+- **Cutoff** (mezní frekvence) – kde se přeliv mezi kanály začíná utlumovat. Nižší hodnoty dávají teplejší, výraznější efekt.
+- **Feed level** (úroveň přelivu) – kolik jednoho kanálu přeteče do druhého. Vyšší hodnoty znějí více jako reproduktory.
 
-**Jak ho používat:** Je to efekt pro **sluchátka** – u reproduktorů ho nechte vypnutý. Zapněte ho a vyzkoušejte **Chu Moy** nebo **Jan Meier** (oba jsou oblíbené u audiofilů) nebo **Vintage stereo** pro nahrávky ze 60. a 70. let s krajním panoramatem.
+**Jak ho používat:** Je to efekt pro **sluchátka** – u reproduktorů ho nechte vypnutý. Zapněte ho a vyzkoušejte **Chu Moy** nebo **Jan Meier** (oba jsou oblíbené u audiofilů) nebo **Vintage Stereo** pro nahrávky ze 60. a 70. let s krajním panoramatem.
 
-## Echo
+## Delay (echo)
 
 **Co dělá:** Opakuje zvuk jako ozvěnu v horách. Trocha způsobí, že hudba působí plněji; víc zanechá jasnou, rytmickou ozvěnu po každém tónu. Postaveno na `AVAudioUnitDelay` od Applu.
 
-**Předvolby (10):** Slapback, Zdvojovač, Krátké echo, Standardní, Páskové echo, Jasné echo, Dlouhé echo, Dub, Prostorné a Ambientní.
+**Předvolby (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious a Ambient.
 
 **Pokročilé ovládací prvky:**
 
-- **Doba echa** – pauza mezi původním zvukem a jeho ozvěnou. Krátká je těsný slapback; dlouhá je jasné opakování.
-- **Zpětná vazba** – kolikrát se ozvěna zopakuje, než odezní.
-- **Tón** – odfiltruje jas z ozvěny pro teplejší, páskový zvuk.
+- **Delay time** (doba echa) – pauza mezi původním zvukem a jeho ozvěnou. Krátká je těsný slapback; dlouhá je jasné opakování.
+- **Feedback** (zpětná vazba) – kolikrát se ozvěna zopakuje, než odezní.
+- **Tone** (tón) – odfiltruje jas z ozvěny pro teplejší, páskový zvuk.
 - **Mix** – kolik ozvěny se přimísí.
 
-**Jak ho používat:** Zapněte ho a začněte se **Slapbackem** nebo **Páskovým echem** pro jemnou hloubku, nebo s **Ambientním** a **Dub** pro dlouhé, prostorné dozvuky.
+**Jak ho používat:** Zapněte ho a začněte s **Slapback** nebo **Tape Echo** pro jemnou hloubku, nebo s **Ambient** a **Dub** pro dlouhé, prostorné dozvuky.
 
-## Zkreslení
+## Distortion
 
 **Co dělá:** Způsobí, že hudba zní drsně a zrnitě, jako rozbitý reproduktor nebo lo-fi přenos. Je to kreativní efekt pro zábavu, nikoli nástroj věrnosti, takže ho používejte střídmě. Postaveno na `AVAudioUnitDistortion` od Applu.
 
@@ -134,7 +134,7 @@ Změny se ukládají automaticky. Níže je, co každý efekt dělá a jak ho na
 
 **Pokročilé ovládací prvky:**
 
-- **Předzesílení (pre-gain)** – jak silně signál žene zkreslení. Vyšší je agresivnější.
+- **Pre-gain** (předzesílení) – jak silně signál žene zkreslení. Vyšší je agresivnější.
 - **Mix** – kolik zkreslení se přimísí k čistému zvuku.
 
 **Jak ho používat:** Zapněte ho, vyberte charakterovou předvolbu a udržujte **Mix** nízký, pokud nechcete výrazně rozbitý zvuk. Zábavné u elektronických a experimentálních skladeb.
@@ -163,7 +163,7 @@ Fungují také společně s **10pásmovým grafickým ekvalizérem** Evermusic a
 ## Časté dotazy
 
 {{% ls-details title="Jak přidám do své hudby v Evermusic dozvuk, echo nebo jiné efekty?" closed="true" %}}
-Otevřete přehrávač, klepněte na tlačítko ⋯ (Více) a zvolte Zvukové efekty (nebo přejděte do Nastavení > Zvukový přehrávač > Zvukové efekty). Klepněte na požadovaný efekt, přepněte jeho přepínač vpravo nahoře na ZAPNUTO a vyberte předvolbu. Otevřete Pokročilý režim a doladěte posuvníky. Efekt se okamžitě použije na to, co právě hraje.
+Otevřete přehrávač, klepněte na tlačítko ⋯ (Více) a zvolte Zvukové efekty (nebo přejděte do Nastavení > Audio přehrávač > Zvukové efekty). Klepněte na požadovaný efekt, přepněte jeho přepínač vpravo nahoře na ZAPNUTO a vyberte předvolbu. Otevřete Pokročilý režim a doladěte posuvníky. Efekt se okamžitě použije na to, co právě hraje.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaké zvukové efekty Evermusic má?" closed="true" %}}
@@ -183,7 +183,7 @@ Crossfeed přimíchá malé, filtrované množství každého stereo kanálu do 
 {{% /ls-details %}}
 
 {{% ls-details title="Co je normalizace hlasitosti a jak se liší od ReplayGain?" closed="true" %}}
-Normalizace hlasitosti udržuje každou skladbu na konzistentní hlasitosti tím, že měří vnímanou hlasitost standardem EBU R128 a vyrovnává směrem k cíli. Na rozdíl od ReplayGain nepotřebuje hlasitostní značky ve vašich souborech a neupravuje zvuk – funguje živě na jakémkoli zdroji, včetně cloudových streamů a internetového rádia. Předvolby: Jemná, Standardní, Silná a Noční.
+Normalizace hlasitosti udržuje každou skladbu na konzistentní hlasitosti tím, že měří vnímanou hlasitost standardem EBU R128 a vyrovnává směrem k cíli. Na rozdíl od ReplayGain nepotřebuje hlasitostní značky ve vašich souborech a neupravuje zvuk – funguje živě na jakémkoli zdroji, včetně cloudových streamů a internetového rádia. Předvolby: Light, Standard, Strong a Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Jaký je rozdíl mezi Jednoduchým a Pokročilým režimem?" closed="true" %}}

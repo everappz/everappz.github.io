@@ -12,7 +12,7 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
 
 **摘要：** 在iPhone或iPad上使用Evermusic，透過SMB在本地網路上存取儲存在Mac或Windows PC上的檔案。無需傳輸線、無需iTunes、無需上傳到雲端。在電腦上啟用檔案共享，在應用程式中連接，即可無線瀏覽或播放檔案。
 
-您的MAC或PC上是否有大量檔案，想要從iPhone或iPad輕鬆存取？我們的應用程式提供了簡單的解決方案。
+你的MAC或PC上是否有大量檔案，想要從iPhone或iPad輕鬆存取？我們的應用程式提供了簡單的解決方案。
 
 按照以下步驟，使用SMB協議在電腦和iOS裝置之間實現無縫存取：
 
@@ -23,11 +23,11 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
 1. 在MAC上開啟「系統偏好設定」。
 2. 點選「共享」。
 3. 啟用「檔案共享」服務。
-4. 將音樂資料夾新增到「共享資料夾」區段。新增使用者並選擇權限等級（讀寫或唯讀）。您可以為新增的音樂資料夾選擇「所有人：唯讀」。
+4. 將音樂資料夾新增到「共享資料夾」區段。新增使用者並選擇權限等級（讀寫或唯讀）。你可以為新增的音樂資料夾選擇「所有人：唯讀」。
 
    ![Mac設定畫面](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_4c8f67e6cad0498080909244213f84af~mv2.png)
 
-5. 記住電腦URL（smb://192.168.xx.xx），因為您將在下一步中使用它。
+5. 記住電腦URL（smb://192.168.xx.xx），因為你將在下一步中使用它。
 6. 點選「選項」並啟用「使用SMB共享檔案和資料夾」。
 
    ![Mac檔案共享畫面](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_32c05fd0930a4ec28256afe40c0ba8a5~mv2.png)
@@ -42,7 +42,7 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
 2. 選擇「內容」。
 3. 導覽到「共用」索引標籤。
 4. 點選「共用...」
-5. 選擇要與之共享資料夾的人員並指定權限等級。您可以為選擇的音樂資料夾選擇「所有人：讀取」。
+5. 選擇要與之共享資料夾的人員並指定權限等級。你可以為選擇的音樂資料夾選擇「所有人：讀取」。
 
    ![Windows SMB共享畫面](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_c503c5d0d1f44daeb14d5a4cadfe9ac2~mv2.png)
 
@@ -54,23 +54,23 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
 ## 步驟2：連接iOS裝置
 
 1. 在iPhone或iPad上開啟應用程式。
-2. 前往「連接」索引標籤。
+2. 前往「連線」索引標籤。
 
    {{< figure
   src="/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_1b1864a302194414a6ec4dc14f95bfaf~mv2.png"
-  alt="Evermusic連接畫面"
-  caption="Evermusic連接畫面"
+  alt="Evermusic連線畫面"
+  caption="Evermusic連線畫面"
   width="400"
 >}}
 
-*如果您的電腦出現在「可用設備」區段：*
+*如果你的電腦出現在「可用裝置」區段：*
 
-如果您的電腦在「可用設備」區段可見，且您在上一步中選擇了「所有人：唯讀」，只需點按您的電腦即可自動連接。
+如果你的電腦在點按「區域網路」區段中的「可用裝置」後可見，且你在上一步中選擇了「所有人：唯讀」，只需點按你的電腦即可自動連接。
 
-*如果您的電腦沒有自動出現：*
+*如果你的電腦沒有自動出現：*
 
-1. 點按「連接雲端服務」。
-2. 在「連接雲端服務」畫面中選擇「SMB」。
+1. 點按「連接雲端儲存空間」。
+2. 在「連接雲端儲存空間」畫面中選擇「SMB」。
 
    
 {{< figure
@@ -80,7 +80,7 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
   width="400"
 >}}
 
-3. 在「SMB連接」畫面中，輸入伺服器URL和共享資料夾路徑。您可以使用伺服器名稱或伺服器IP：
+3. 在「SMB連接」畫面中，輸入伺服器URL和共享資料夾路徑。你可以使用伺服器名稱或伺服器IP：
 
    ```
    smb://ameleshko.local/Music/ 
@@ -88,8 +88,8 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
    smb://192.168.0.102/
    ```
 
-4. 輸入您的使用者名稱和密碼，或者如果您在上一步中選擇了「所有人：唯讀」，則將這些欄位留空。
-5. 「WORKGROUP」欄位是選填的，如果您有Active Directory Domain則應使用。
+4. 輸入你的使用者名稱和密碼，或者如果你在上一步中選擇了「所有人：唯讀」，則將這些欄位留空。
+5. 「WORKGROUP」欄位是選填的，如果你有Active Directory Domain則應使用。
 
   {{< figure
   src="/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_b6a9a4ad317447768f7f38b41bc07aca~mv2.png"
@@ -98,7 +98,7 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
   width="400"
 >}}
 
-6. 使用SMB協議連接電腦後，它將出現在「連接」畫面的「雲端服務」區段。
+6. 使用SMB協議連接電腦後，它將出現在「連線」畫面的「雲端儲存」區段。
 7. 開啟已連接的服務並導覽到所需資料夾。
 
   {{< figure
@@ -108,7 +108,7 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
   width="400"
 >}}
 
-8. 您可以使用內建檔案管理器根據需要編輯檔案。
+8. 你可以使用內建檔案管理器根據需要編輯檔案。
 
   {{< figure
   src="/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_a514e7cbd5ba43aa9a49646a5cf138b4~mv2.jpeg"
@@ -128,40 +128,40 @@ keywords: ["傳輸檔案到iPhone SMB", "在iPhone上串流PC音樂", "Mac連接
    • 導覽到「本機檔案」。  
    • 向下捲動到「此裝置上的檔案」區段。  
    • 點按「開啟檔案...」或「開啟資料夾...」。  
-   • 找到您的伺服器並選擇所需的檔案或資料夾。  
-   • 點按「開啟」確認您的選擇。
+   • 找到你的伺服器並選擇所需的檔案或資料夾。  
+   • 點按「開啟」確認你的選擇。
 
 3. **替代協議：**  
-   • 如果問題持續存在，請考慮使用WebDAV或DLNA協議連接到NAS（如果您的NAS支援這些選項）。這些協議可能更好地處理特殊字元。
+   • 如果問題持續存在，請考慮使用WebDAV或DLNA協議連接到NAS（如果你的NAS支援這些選項）。這些協議可能更好地處理特殊字元。
 
-按照這些步驟，您可以減輕使用SMB2協議時資料夾名稱中特殊字元的問題。
+按照這些步驟，你可以減輕使用SMB2協議時資料夾名稱中特殊字元的問題。
 
 ## 結論
 
-透過這些步驟，您可以使用我們的應用程式輕鬆地從MAC或PC在iPhone或iPad上存取大量檔案。
+透過這些步驟，你可以使用我們的應用程式輕鬆地從MAC或PC在iPhone或iPad上存取大量檔案。
 
 ## 常見問題
 
 {{% ls-details title="我可以不用iTunes從iPhone存取PC上的檔案嗎？" closed="true" %}}
-可以。Evermusic透過本地Wi-Fi網路上的SMB連接到您的電腦。不需要iTunes或Finder同步。在PC上啟用檔案共享，直接從應用程式連接即可。
+可以。Evermusic透過本地Wi-Fi網路上的SMB連接到你的電腦。不需要iTunes或Finder同步。在PC上啟用檔案共享，直接從應用程式連接即可。
 {{% /ls-details %}}
 
 {{% ls-details title="SMB檔案存取可以透過網際網路運作嗎？" closed="true" %}}
-不可以。SMB是本地網路協議。您的iPhone和電腦必須在同一個Wi-Fi網路上。要遠端存取，請將檔案上傳到Google Drive或Dropbox等雲端服務，然後在Evermusic中連接。
+不可以。SMB是本地網路協議。你的iPhone和電腦必須在同一個Wi-Fi網路上。要遠端存取，請將檔案上傳到Google Drive或Dropbox等雲端服務，然後在Evermusic中連接。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以透過SMB存取哪些檔案類型？" closed="true" %}}
-Evermusic支援MP3、FLAC、AAC、WAV、AIFF、OGG、WMA、ALAC和其他音訊格式。您還可以使用內建檔案管理器瀏覽和管理非音訊檔案。
+Evermusic支援MP3、FLAC、AAC、WAV、AIFF、OGG、WMA、ALAC和其他音訊格式。你還可以使用內建檔案管理器瀏覽和管理非音訊檔案。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以使用SMB將檔案從NAS傳輸到iPhone嗎？" closed="true" %}}
-可以。大多數NAS裝置（Synology、QNAP、WD My Cloud等）都支援SMB。使用本指南中的相同步驟連接到您的NAS。
+可以。大多數NAS裝置（Synology、QNAP、WD My Cloud等）都支援SMB。使用本指南中的相同步驟連接到你的NAS。
 {{% /ls-details %}}
 
 {{% ls-details title="我需要將檔案複製到iPhone才能播放嗎？" closed="true" %}}
-不需要。Evermusic透過網路直接從您的電腦或NAS串流檔案。除非您選擇下載檔案進行離線播放，否則檔案不會複製到iPhone。
+不需要。Evermusic透過網路直接從你的電腦或NAS串流檔案。除非你選擇下載檔案進行離線播放，否則檔案不會複製到iPhone。
 {{% /ls-details %}}
 
 {{% ls-details title="SMB檔案共享安全嗎？" closed="true" %}}
-SMB檔案共享僅在本地網路上運作。其他網路上的裝置無法存取您的共享資料夾。為了額外安全，請使用使用者名稱和密碼而不是匿名（所有人）存取。
+SMB檔案共享僅在本地網路上運作。其他網路上的裝置無法存取你的共享資料夾。為了額外安全，請使用使用者名稱和密碼而不是匿名（所有人）存取。
 {{% /ls-details %}}

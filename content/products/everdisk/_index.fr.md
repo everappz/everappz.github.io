@@ -400,7 +400,7 @@ L'audio se lit depuis vos fichiers locaux, les dossiers connectés, votre musico
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je regarder des vidéos dans l'app ?" closed="true" %}}
-Oui. Touchez une vidéo pour la lire en plein écran. Everdisk utilise le lecteur vidéo système intégré, vous retrouvez donc les commandes familières, dont AirPlay, Picture in Picture et la vitesse de lecture.<br><br>
+Oui. Touchez une vidéo pour la lire en plein écran. Everdisk utilise le lecteur vidéo système intégré, vous retrouvez donc les commandes familières, dont AirPlay, Image dans l'image et la vitesse de lecture.<br><br>
 
 Les vidéos se lisent depuis vos fichiers locaux et vos dossiers connectés, ou se diffusent directement depuis un appareil auquel vous vous connectez dans l'onglet Appareils, vous n'avez donc pas à télécharger tout le fichier d'abord.
 {{% /ls-details %}}

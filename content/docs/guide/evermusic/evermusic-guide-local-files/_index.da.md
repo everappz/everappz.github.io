@@ -98,7 +98,7 @@ Du kan vise eller skjule den øverste værktøjslinje ved hjælp af en stryg-til
 
 På skærmen "Lokale filer" vil du støde på flere specielle mapper.
 
-## Hente
+## Downloads
 
 Alle filer, der er downloadet fra cloud-lagringstjenesten, vises her som standard. Du kan tilpasse denne adfærd i applikationsindstillingerne.
 
@@ -110,10 +110,10 @@ Dette er lydafspillerens cachemappe. Som standard downloader lydafspilleren nogl
 
 Placer filer i denne mappe, og de synkroniseres på tværs af alle dine enheder, der er tilsluttet den samme iCloud-konto.
 
-## Offline mapper
+## Offlinemapper
 
 Når du gør en afspilningsliste, et album, en kunstner eller en online mappe tilgængelig til offline brug, downloades alle disse filer til denne mappe.  
-Hvis du har brug for at deaktivere offline-tilstand for specifikke elementer, kan du bruge menuen med flere handlinger eller slette den tilsvarende mappe i "Offline mapper".
+Hvis du har brug for at deaktivere offline-tilstand for specifikke elementer, kan du bruge menuen med flere handlinger eller slette den tilsvarende mappe i "Offlinemapper".
 
 ## To separate sektioner
 
@@ -125,7 +125,7 @@ Viser filer og mapper, der er lagret i appens dokumentmappe og iCloud Drive.
 
 ## Filer på denne iPhone/iPad/Mac
 
-Viser filer, der er placeret på din enhed, men i forskellige applikationer. Du kan importere dem til denne applikation ved hjælp af systemfilsvælgeren. For at aktivere vælgeren skal du vælge "Åbn filer..." for at vælge filer eller "Åbn mapper..." for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik, der er gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også tilslutte en mappe, der er placeret på din enhed, og have hurtig adgang til mappens indhold. Brug menupunktet "Tilslut en mappe" og vælg en mappe, der er placeret på din enhed. Tryk på "Færdig", og appen opretter et link til den mappe med læse/skrive-adgang, og du kan administrere filer direkte fra denne app. For at frakoble mappen på din enhed skal du trykke på knappen "Flere handlinger" og vælge "Frakoble".
+Viser filer, der er placeret på din enhed, men i forskellige applikationer. Du kan importere dem til denne applikation ved hjælp af systemfilsvælgeren. For at aktivere vælgeren skal du vælge "Åbn filerne..." for at vælge filer eller "Åbn mapperne..." for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik, der er gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også tilslutte en mappe, der er placeret på din enhed, og have hurtig adgang til mappens indhold. Brug menupunktet "Forbind en mappe" og vælg en mappe, der er placeret på din enhed. Tryk på "Færdig", og appen opretter et link til den mappe med læse/skrive-adgang, og du kan administrere filer direkte fra denne app. For at frakoble mappen på din enhed skal du trykke på knappen "Flere handlinger" og vælge "Frakobl".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Filer på denne iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -156,13 +156,13 @@ Hvis du har brug for at redigere flere filer, skal du aktivere valgstilstand ved
 
 - **Afspil næste:** Tilføj valgte filer eller mapper øverst i afspillerkøen med den aktuelle sorteringsrækkefølge.
 - **Afspil senere:** Tilføj valgte filer eller mapper til bunden af afspillerkøen med den aktuelle sorteringsrækkefølge.
-- **Tilføj til musikbibliotek:** Inkluder valgte filer eller mapper i musikbiblioteket.
-- **Tilføj til en afspilningsliste:** Tilføj valgte filer eller mapper til en afspilningsliste.
+- **Tilføj til bibliotek:** Inkluder valgte filer eller mapper i musikbiblioteket.
+- **Tilføj til playliste:** Tilføj valgte filer eller mapper til en afspilningsliste.
 - **Kopiér:** Opret en kopi af den valgte fil eller mappe.
 - **Upload:** Upload den valgte fil eller mappe til fjernlagring.
 - **Flyt:** Flyt den valgte fil eller mappe til et andet sted på enheden.
 - **Omdøb:** Skift navn på den valgte fil eller mappe.
-- **Slette:** Fjern den valgte fil eller mappe fra enheden. Bemærk, at denne handling er irreversibel.
+- **Slet:** Fjern den valgte fil eller mappe fra enheden. Bemærk, at denne handling er irreversibel.
 
 ## Menuen Indstillinger
 
@@ -171,29 +171,29 @@ For hver fil eller mappe i appen er der flere tilgængelige handlinger, der er t
 - **Afspil alle:** Erstat afspillerkøen med elementer fra den valgte mappe.
 - **Afspil næste:** Tilføj filen eller mappen øverst i afspillerkøen.
 - **Afspil senere:** Tilføj filen eller mappen til bunden af afspillerkøen.
-- **Tilføj til musikbibliotek:** Inkluder valgte filer eller mapper i musikbiblioteket.
-- **Tilføj til en afspilningsliste:** Tilføj filen eller mappen til en afspilningsliste. Hvis du opretter en afspilningsliste fra en mappe, tildeles et afspilningslistenavn automatisk.
+- **Tilføj til bibliotek:** Inkluder valgte filer eller mapper i musikbiblioteket.
+- **Tilføj til playliste:** Tilføj filen eller mappen til en afspilningsliste. Hvis du opretter en afspilningsliste fra en mappe, tildeles et afspilningslistenavn automatisk.
 - **Tilføj til favoritter:** Markér valgte filer eller mapper som favoritter.
-- **Redigere lydtags:** Åbn den indbyggede tageditor for at ændre lydtags for den valgte fil.
+- **Rediger lydtags:** Åbn den indbyggede tageditor for at ændre lydtags for den valgte fil.
 - **Omdøb:** Rediger navnet på den valgte fil eller mappe.
 - **Flyt:** Flyt den valgte fil eller mappe til et andet sted på enheden.
 - **Kopiér:** Opret en kopi af den valgte fil eller mappe.
 - **Upload:** Upload den valgte fil eller mappe til fjernlagring.
 - **Vis i Finder:** For filer importeret fra din Mac afslører denne handling den mappe i Finder, der indeholder filen.
 - **Åbn i:** Eksportér filen til en anden app.
-- **Slette:** Slet filen eller mappen fra enheden. Bemærk, at denne handling er irreversibel, og du kan ikke gendanne slettede filer.
+- **Slet:** Slet filen eller mappen fra enheden. Bemærk, at denne handling er irreversibel, og du kan ikke gendanne slettede filer.
 
-## Offline mapper
+## Offlinemapper
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu med Flere handlinger for offline-mappe" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-offline-folders.webp" >}}
 {{< /cards >}}
 
-Offline-tilstand er en praktisk funktion, der giver dig adgang til din yndlingsmusik, selv når du ikke er forbundet til internettet. Når du aktiverer offline-tilstand for et album, en kunstner, en afspilningsliste, en genre eller en fjernmappe, downloades alle filer i den samling automatisk til din enhed til offline afspilning. Du kan bekvemt få adgang til disse filer i sektionen "Offline mapper" i appen.
+Offline-tilstand er en praktisk funktion, der giver dig adgang til din yndlingsmusik, selv når du ikke er forbundet til internettet. Når du aktiverer offline-tilstand for et album, en kunstner, en afspilningsliste, en genre eller en fjernmappe, downloades alle filer i den samling automatisk til din enhed til offline afspilning. Du kan bekvemt få adgang til disse filer i sektionen "Offlinemapper" i appen.
 
 Det, der er endnu mere praktisk, er at når du tilføjer nye filer til fjernserveren i den mappe, du har markeret til offline brug, downloades disse nye tilføjelser også automatisk til din enhed. Det sikrer, at du har den nyeste musik klar til offline nydelse.
 
-Hvis du nogensinde har brug for at synkronisere en offline-mappe fra din cloud-tjeneste manuelt, er her, hvordan du gør det: Tryk blot på de tre prikker øverst til højre i appen og vælg "Synkronisere"-indstillingen. Dette giver dig mulighed for at opdatere din offline-samling med de nyeste spor fra cloud-tjenesten, når det passer dig.
+Hvis du nogensinde har brug for at synkronisere en offline-mappe fra din cloud-tjeneste manuelt, er her, hvordan du gør det: Tryk blot på de tre prikker øverst til højre i appen og vælg "Synkroniser"-indstillingen. Dette giver dig mulighed for at opdatere din offline-samling med de nyeste spor fra cloud-tjenesten, når det passer dig.
 
 For dem, der ønsker at tilpasse deres oplevelse yderligere, kan du justere synkroniseringstimeoutindstillingerne i appindstillingerne efter dine præferencer. På den måde har du fuld kontrol over, hvornår og hvordan din offline-samling opdateres og sikrer, at dine yndlingsmelodier altid er tilgængelige, selv uden internetforbindelse.
 
@@ -201,7 +201,7 @@ Detaljerede instruktioner om, hvordan du afspiller offline-musik i Evermusic og 
 
 ## Filmanagerindstillinger
 
-Næsten alle adfærd på skærmen Lokale filer — fra netværksbåndbredde til, hvor downloads lander, til hvordan miniaturebilleder cachelagres — kan konfigureres under **Indstillinger → Filmanager**. Åbn den, når du vil finjustere overførselshastighed, spare lagerplads eller begrænse appen til kun Wi-Fi.
+Næsten alle adfærd på skærmen Lokale filer — fra netværksbåndbredde til, hvor downloads lander, til hvordan miniaturebilleder cachelagres — kan konfigureres under **Indstillinger → Filhåndtering**. Åbn den, når du vil finjustere overførselshastighed, spare lagerplads eller begrænse appen til kun Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Skærm med filmanagerindstillinger" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,7 +209,7 @@ Næsten alle adfærd på skærmen Lokale filer — fra netværksbåndbredde til,
 
 Skærmen viser alle muligheder grupperet i tydeligt mærkede sektioner:
 
-### Filoverførsler (netværkstype)
+### Netværkstype til filoverførsler
 
 Vælg, hvordan downloads og uploads har tilladelse til at bruge netværket:
 
@@ -232,23 +232,24 @@ Når aktiveret, fortsætter downloads, selv efter at du sætter Evermusic i bagg
 
 Definer din standarddestination for cloud-downloads:
 
-- **Hente:** *(standard)* Alle downloads lander i mappen **Lokale filer → Hente**.
-- **Spørg altid:** Evermusic beder dig om at vælge destinationsmappen for hvert download. Nyttigt, hvis du organiserer dit bibliotek efter kunstner- eller genremapper på enheden.
+- **Downloads:** *(standard)* Alle downloads lander i mappen **Lokale filer → Downloads**.
+- **Spørg hver gang:** Evermusic beder dig om at vælge destinationsmappen for hvert download. Nyttigt, hvis du organiserer dit bibliotek efter kunstner- eller genremapper på enheden.
 - **Brugerdefineret mappe:** Vælg en bestemt mappe én gang, og hvert download lander der, indtil du ændrer indstillingen.
 
-### Synkroniserede offline mapper
+### Synkroniserede offlinemapper
 
-Viser alle mapper, du har markeret som "Tilgængelig offline", og lader dig administrere dem. Tryk på en mappe for manuelt at udløse en synkronisering, vise dens placering eller **Deaktivere offline-tilstand** for at stoppe med at se den og fjerne den lokale kopi. Læs mere om offline-tilstande [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Viser alle mapper, du har markeret med "Aktivér offlinetilstand", og lader dig administrere dem. Tryk på en mappe for manuelt at udløse en synkronisering, vise dens placering eller **Deaktivér offlinetilstand** for at stoppe med at se den og fjerne den lokale kopi. Læs mere om offline-tilstande [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Tidsinterval (offline-synkronisering)
+### Synkroniseringsinterval for offlinemapper
 
 Vælger, hvor ofte appen tjekker offline-mapper for ændringer:
 
-- **Straks:** Offline-mapper synkroniseres, hver gang du åbner appen.
-- **15 / 30 / 60 minutter:** Periodiske kontroller, mens appen er aktiv.
-- **Manuelt:** Synkroniser kun, når du trykker på **Synkronisere**-handlingen på en mappe.
+- **Øjeblikkeligt:** Offline-mapper synkroniseres, hver gang du åbner appen.
+- **15 minutter til 1 år:** Periodiske kontroller, mens appen er aktiv.
 
-### Vis fulde filnavne
+For at synkronisere en mappe på et hvilket som helst andet tidspunkt skal du trykke på handlingen **Synkroniser** på den.
+
+### Vis alle filtypenavne
 
 Når aktiveret, viser filmanageren komplette filnavne inklusive udvidelser (f.eks. `Sangtitel - Kunstner.flac`). Deaktiver for at skjule udvidelser og vise kortere, renere navne. Nyttigt ved arbejde med blandede lydformater eller ikke-lydfiler.
 
@@ -256,24 +257,23 @@ Når aktiveret, viser filmanageren komplette filnavne inklusive udvidelser (f.ek
 
 Skifter hele appen mellem læse/skrive og skrivebeskyttet tilstand for tilsluttede cloud-konti. Når **skrivebeskyttet tilstand** er aktiveret, er alle destruktive handlinger (omdøb, flyt, slet, upload, rediger lydtags) skjult fra brugergrænsefladen for online filer — et godt sikkerhedsnet, hvis du er bekymret for utilsigtet datatab i et delt familiebibliotek eller arbejdscloud-drev. Lokale filer forbliver fuldt redigerbare uanset denne indstilling.
 
-### Kopiér filer ved åbning
+### Ved åbning af eksterne filer i denne app
 
 Styrer, hvad der sker, når du åbner lydfiler fra en anden app (f.eks. via Filer-appen, Mail-vedhæftninger, AirDrop eller Del-udvidelser):
 
-- **Spørg altid:** Evermusic spørger hver gang, om filen skal kopieres til appens dokumentmappe eller åbnes på stedet.
-- **Kopiér altid:** Filer importeres til sektionen Lokale filer → Hente og bliver permanente lokale kopier.
-- **Åbn på stedet:** Filer forbliver på deres oprindelige placering, og Evermusic tilgår dem via reference. Linket forsvinder, hvis kilden fjernes.
+- **Kopiér altid filer ved åbning:** Filer importeres til sektionen Lokale filer → Downloads og bliver permanente lokale kopier.
+- **Kopiér ikke filer ved åbning:** Filer forbliver på deres oprindelige placering, og Evermusic tilgår dem via reference. Linket forsvinder, hvis kilden fjernes.
 
 ### Miniaturebilleder for filer
 
 Administrerer cachelagrede miniaturebilleder (albumomslag, lydformer, billedforhåndsvisninger) vist ved siden af filer:
 
 - **Indlæs miniaturebilleder for online filer:** Skift om miniaturebilleder hentes for filer i skyen. Deaktiver for at reducere dataforbrug på langsomme forbindelser.
-- **Netværkstype (miniaturebilleder):** Begræns indlæsning af miniaturebilleder til Wi-Fi eller tillad mobildata.
+- **Netværkstype for filminiaturer:** Begræns indlæsning af miniaturebilleder til Wi-Fi eller tillad mobildata.
 - **Vis i mappe:** Afslør mappen med miniaturebilleder i cachen, så du kan inspicere, hvad der er gemt.
 - **Slet alle:** Slet alle cachelagrede miniaturebilleder for at frigøre lagerplads. Appen regenererer miniaturebilleder, efterhånden som du åbner mapper igen.
 
-### Slet midlertidige filer
+### Midlertidige filer
 
 Tømmer applikationens cachemappe (lydbuffere, halvt færdige downloads, billedforhåndsvisninger, afkodet kunstværk). Knappen viser den aktuelle cachestørrelse, så du ved, hvor meget du frigiver. Sikkert at køre til enhver tid — Evermusic regenererer, hvad den har brug for ved næste afspilning.
 

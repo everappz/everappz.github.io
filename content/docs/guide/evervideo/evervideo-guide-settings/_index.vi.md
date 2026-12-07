@@ -2,12 +2,12 @@
 title: "Cài đặt"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Khám phá mọi cài đặt trong Evervideo — Trình phát phương tiện (Hình trong hình, giải mã phần cứng H.264 / HEVC, bộ cân bằng video, tỷ lệ, xoay, chế độ xem VR), Âm thanh (bộ cân bằng, tốc độ mẫu, kênh, bộ đệm IO, chế độ hỗn hợp), Phụ đề (chính / phụ, phông chữ, tệp ngoài, libass), Thư viện phương tiện, Trình quản lý tệp, Wi-Fi Drive, Widget, Cá nhân hóa, Ngôn ngữ, Mã khóa, Sao lưu & Khôi phục — cho iPhone, iPad và Mac."
+description: "Khám phá mọi cài đặt trong Evervideo — Trình phát đa phương tiện (bộ cân bằng video, tỷ lệ, xoay, chế độ hiển thị, số khung hình/giây), Âm thanh (bộ cân bằng, tốc độ mẫu, kênh, bộ đệm IO, chế độ hỗn hợp), Phụ đề (rãnh phụ đề, tệp phụ đề, kích thước phông chữ, libass), Thư viện, Trình quản lý tệp, Wi-Fi Drive, Widget, Cá nhân hóa, Ngôn ngữ, Mã khóa, Sao lưu & Khôi phục — cho iPhone, iPad và Mac."
 keywords: [
   "cài đặt Evervideo", "cấu hình trình phát video", "nâng cấp premium Evervideo",
   "cài đặt Hình trong hình", "cài đặt bộ cân bằng video",
   "chế độ tỷ lệ video", "xoay video", "bộ giải mã phần cứng iPhone",
-  "cài đặt phụ đề", "phụ đề phụ iOS", "cài đặt libass",
+  "cài đặt phụ đề", "cài đặt libass",
   "tệp phụ đề ngoài", "phông chữ phụ đề",
   "cài đặt bộ cân bằng âm thanh", "tốc độ mẫu đầu ra âm thanh",
   "số kênh đầu ra âm thanh", "thời lượng bộ đệm IO", "chế độ hỗn hợp âm thanh",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Màn hình Cài đặt là trung tâm điều khiển của Evervideo. Từ đây bạn có thể nâng cấp lên Premium, cấu hình công cụ video và âm thanh (codec hệ thống hoặc FFmpeg), quản lý Hình trong hình, thiết lập phụ đề (chính, phụ, libass, tệp ngoài, phông chữ), tổ chức thư viện phương tiện, thiết lập trình quản lý tệp, bật widget Màn hình chính, sao lưu dữ liệu và truy cập thông tin trợ giúp và pháp lý. Các mục được nhóm theo tiêu đề: Mua hàng & Cập nhật, Tùy chọn ứng dụng, Trợ giúp, Pháp lý & Quyền riêng tư.
+Màn hình Cài đặt là trung tâm điều khiển của Evervideo. Từ đây bạn có thể nâng cấp lên Premium, cấu hình công cụ video và âm thanh (codec hệ thống hoặc FFmpeg), thiết lập phụ đề (rãnh phụ đề, tệp phụ đề, kích thước phông chữ, libass), tổ chức thư viện phương tiện, thiết lập trình quản lý tệp, bật widget Màn hình chính, sao lưu dữ liệu và truy cập thông tin trợ giúp và pháp lý. Các mục được nhóm theo tiêu đề: Mua hàng & Cập nhật, Tùy chọn ứng dụng, Trợ giúp, Phản hồi & khác, Pháp lý & Quyền riêng tư.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Màn hình chính Cài đặt Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -44,19 +44,15 @@ Nâng cấp ứng dụng lên phiên bản Premium để xóa tất cả giới 
 
 Mua hàng trọn đời và đăng ký được chia sẻ giữa iOS và Mac bằng cách sử dụng **iCloud** để đồng bộ thông tin này. Nếu bạn có Premium trên thiết bị iOS, hãy đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud đã được bật. Khởi động ứng dụng trên iOS và đợi một phút để thông tin mua hàng tải lên iCloud, sau đó khởi chạy phiên bản Mac — Premium sẽ tự động kích hoạt.
 
-Bạn cũng có thể nhấn nút **Khôi phục giao dịch mua** trong cài đặt ứng dụng. Đảm bảo bạn có kết nối internet và đăng nhập vào cùng tài khoản iCloud và App Store trên cả hai thiết bị.
+Bạn cũng có thể nhấn nút **Khôi phục giao dịch mua hàng** trong cài đặt ứng dụng. Đảm bảo bạn có kết nối internet và đăng nhập vào cùng tài khoản iCloud và App Store trên cả hai thiết bị.
 
 ## Khôi phục giao dịch mua trên thiết bị mới
 
-Để khôi phục giao dịch mua trên thiết bị mới, sử dụng menu **Mua hàng → Khôi phục giao dịch mua**. Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả, hãy xác nhận thiết bị được kết nối với cùng Apple ID được sử dụng để thực hiện các giao dịch mua, và đảm bảo iCloud đã được bật.
+Để khôi phục giao dịch mua trên thiết bị mới, sử dụng menu **Mua hàng → Khôi phục giao dịch mua hàng**. Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả, hãy xác nhận thiết bị được kết nối với cùng Apple ID được sử dụng để thực hiện các giao dịch mua, và đảm bảo iCloud đã được bật.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Mua hàng Evervideo trong Cài đặt" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
-
-## Dùng thử Premium miễn phí
-
-Bạn có thể nâng cấp lên phiên bản Premium miễn phí, trong thời gian giới hạn, bằng cách sử dụng menu này. Chỉ cần xem quảng cáo hoặc giới thiệu ứng dụng với bạn bè.
 
 ## Cập nhật phần mềm
 
@@ -66,7 +62,7 @@ Nhấn **Cập nhật phần mềm** để kiểm tra xem có phiên bản mới
 
 Menu này có sẵn sau khi phiên bản mới được phát hành. Nó hiển thị tóm tắt các thay đổi và tính năng mới trong bản cập nhật gần nhất.
 
-## Trình phát
+## Trình phát đa phương tiện
 
 Mọi thứ liên quan đến phát lại đều ở đây — âm thanh, video, phụ đề, thiết bị, cá nhân hóa, bộ nhớ cache và bộ đếm thời gian ngủ.
 
@@ -74,37 +70,33 @@ Mọi thứ liên quan đến phát lại đều ở đây — âm thanh, video,
 
 Các cài đặt này bao gồm các khía cạnh cơ bản của trình phát.
 
-- **Chế độ lặp lại** — chọn cách trình phát hoạt động khi video kết thúc:
-  - **Lặp lại tất cả** — phát lại mọi video trong hàng đợi.
-  - **Lặp lại một** — chỉ lặp lại video hiện tại.
-  - **Dừng lặp lại** — tạm dừng khi video hiện tại kết thúc.
-  - **Không lặp lại** — phát hàng đợi một lần mà không lặp lại.
-- **Chế độ ngẫu nhiên** — ngẫu nhiên hóa thứ tự video trong hàng đợi (**Bật** hoặc **Tắt**).
+- **Lặp lại** — chọn cách trình phát hoạt động khi video kết thúc:
+  - **Tất cả** — phát lại mọi video trong hàng đợi.
+  - **Một** — chỉ lặp lại video hiện tại.
+  - **Dừng** — dừng phát khi hàng đợi kết thúc.
+  - **Đã vô hiệu hóa** — không video nào trong hàng đợi được lặp lại.
+- **Xáo trộn** — ngẫu nhiên hóa thứ tự video trong hàng đợi (**Đã kích hoạt** hoặc **Đã vô hiệu hóa**).
 - **Lưu vị trí phát lại** — lưu và khôi phục vị trí phát lại cho các video trong thư viện.
-- **Lưu trạng thái trình phát** — bảo tồn trạng thái trình phát trước khi bạn đóng ứng dụng, để bạn có thể tiếp tục từ nơi bạn đã dừng.
+- **Lưu hàng đợi phát lại** — lưu hàng đợi phát lại trước khi bạn đóng ứng dụng; nhấn nút phát để khôi phục hàng đợi đã lưu lần cuối.
 
 ### Video
 
 Cấu hình cách Evervideo giải mã và hiển thị video.
 
-- **Giải mã phần cứng H.264** — bật / tắt giải mã AVC tăng tốc phần cứng. Sử dụng khi hiệu suất pin và nhiệt quan trọng; tắt để tương thích với các profile đặc biệt.
-- **Giải mã phần cứng H.265 (HEVC)** — tương tự cho HEVC. iPhone, iPad và Mac hiện đại giải mã HEVC hiệu quả.
-- **Định dạng pixel ưu tiên** — chọn định dạng pixel trình phát trình bày cho bộ render (mặc định được điều chỉnh cho thiết bị).
-- **FPS ưu tiên** — đặt FPS phát lại mục tiêu. Hữu ích để khớp với tốc độ làm mới màn hình cụ thể.
-- **Chế độ tỷ lệ video** — Vừa / Lấp đầy / Kéo dài / Gốc. Xác định cách hình ảnh lấp đầy vùng hiển thị.
-- **Chế độ hiển thị video** (iOS / iPadOS) — cách video được trình bày trong chế độ xem trình phát.
-- **Xoay video** — xoay hình ảnh thủ công 0° / 90° / 180° / 270° (hữu ích cho các video được quay theo hướng sai).
+- **Rãnh video** — chọn luồng video khi tệp có nhiều hơn một luồng.
+- **Số khung hình/giây ưu tiên** — đặt FPS phát lại mục tiêu. Hữu ích để khớp với tốc độ làm mới màn hình cụ thể.
+- **Chế độ co giãn video** — Vừa với màn hình / Lấp đầy màn hình / Kéo giãn để lấp đầy. Xác định cách hình ảnh lấp đầy vùng hiển thị.
+- **Chế độ hiển thị video** (iOS / iPadOS) — **Chế độ tiêu chuẩn**, **Chế độ VR** cho video 360° (xoay thiết bị sẽ thay đổi góc nhìn) hoặc **Chế độ VR Box** cho kính VR (chia đôi màn hình).
+- **Chế độ xoay video** — xoay hình ảnh thủ công 0° / 90° / 180° / 270° hoặc lật hình (hữu ích cho các video được quay theo hướng sai).
 - **Bộ cân bằng video** — điều chỉnh độ sáng, độ tương phản, độ bão hòa và sắc màu với xem trước theo thời gian thực. Các preset tùy chỉnh có thể được **xuất và nhập**.
-- **Chế độ xem VR** (iOS / iPadOS) — dành cho video cầu 360°. Kéo để nhìn xung quanh, chụm để thu phóng.
-- **Hình trong hình (PiP)** (iOS / iPadOS) — bật hỗ trợ PiP; ứng dụng sẽ chuyển sang cửa sổ trình phát nổi khi bạn chạy nền ứng dụng hoặc nhấn nút PiP.
 
 ### Âm thanh
 
 Cấu hình phát lại âm thanh và đầu ra.
 
-- **Bản âm thanh** — chọn luồng âm thanh khi video có nhiều luồng (bình luận, lồng tiếng, v.v.).
+- **Rãnh âm thanh** — chọn luồng âm thanh khi video có nhiều luồng (bình luận, lồng tiếng, v.v.).
 - **Bộ cân bằng âm thanh** — EQ 10 dải với các preset và bộ khuếch đại trước. Các preset tùy chỉnh có thể được xuất / nhập.
-- **Tốc độ mẫu đầu ra âm thanh** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Hữu ích với DAC ngoài.
+- **Tần số mẫu đầu ra âm thanh** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Hữu ích với DAC ngoài.
 - **Số kênh đầu ra âm thanh** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS và nhiều hơn nữa.
 - **Thời lượng bộ đệm IO đầu ra âm thanh ưu tiên** — giá trị điển hình cho phát lại hi-res độ trễ thấp là khoảng 5 ms (0,005 s). Điều chỉnh cho phần cứng của bạn.
 - **Chế độ đầu ra âm thanh** (chỉ iOS) — chế độ hỗn hợp cho phép âm thanh của Evervideo hòa trộn với các ứng dụng khác.
@@ -113,9 +105,9 @@ Cấu hình phát lại âm thanh và đầu ra.
 
 Evervideo bao gồm hỗ trợ phụ đề toàn diện.
 
-- **Bản phụ đề** — chọn từ các bản phụ đề nhúng trong tệp.
-- **Tệp phụ đề ngoài** — tải tệp `.srt`, `.vtt`, `.ass` hoặc `.ssa` ngoài từ thiết bị hoặc bất kỳ dịch vụ đám mây nào được kết nối.
-- **Phông chữ** — chọn phông chữ cho bản phụ đề chính.
+- **Rãnh phụ đề** — chọn từ các rãnh phụ đề nhúng trong tệp.
+- **Tệp phụ đề** — tải tệp `.srt`, `.vtt`, `.ass` hoặc `.ssa` ngoài từ thiết bị hoặc bất kỳ dịch vụ đám mây nào được kết nối.
+- **Kích thước phông chữ phụ đề** — chọn cỡ chữ dùng để hiển thị phụ đề.
 
 ### Thiết bị (Chỉ iOS/iPadOS)
 
@@ -123,16 +115,14 @@ Chọn thiết bị **AirPlay** hoặc **Google Chromecast** để đầu ra vid
 
 ### Cá nhân hóa
 
-- **Kiểu bố cục trình phát** — Tối giản (mặc định cho Evervideo), Dưới, Cổ điển, Cổ xưa và nhiều hơn nữa.
-- **Hành động màn hình chính** — chọn các nút xuất hiện trên màn hình trình phát chính.
-- **Điều khiển màn hình khóa** — Bỏ qua thời gian, Thêm dấu trang, Thêm vào Yêu thích.
-- **Khoảng thời gian bỏ qua** — chọn khoảng thời gian cho các nút bỏ qua (5 giây, 10 giây, 15 giây, 30 giây, v.v.).
-- **Kiểu cuộn ảnh bìa album** — kiểu cuộn ưu tiên cho ảnh bìa.
-- **Các yếu tố bổ sung** — Thông tin định dạng âm thanh, Thanh trượt âm lượng.
+- **Kiểu màn hình trình phát đa phương tiện** — Kiểu căn dưới cùng (mặc định cho Evervideo), Kiểu căn lề trên, Kiểu canh giữa và Phong cách tối giản.
+- **Hành động trên màn hình chính** — chọn các nút xuất hiện trên màn hình trình phát chính.
+- **Điều khiển phát lại trên màn hình khóa** — Tua tới / Tua lùi, Thêm dấu trang, Thêm vào danh sách yêu thích và nhiều hơn nữa.
+- **Tua tới** / **Tua lùi** — chọn **Khoảng thời gian** cho các nút tua (5 giây, 10 giây, 15 giây, 30 giây, v.v.).
 
 ### Tải tệp
 
-Cấu hình cách dữ liệu video được phát trực tuyến từ mạng.
+Cấu hình cách dữ liệu video được phát trực tuyến từ mạng. Mục này nằm trong **Chung**.
 
 - **Loại mạng** — Chỉ Wi-Fi, hoặc Wi-Fi + Dữ liệu di động.
 - **Thời gian tải trước** — độ dài bộ đệm để phát lại mượt mà hơn trên mạng chậm.
@@ -146,15 +136,15 @@ Các video trong hàng đợi trình phát được tự động tải xuống �
 
 Kích hoạt bộ đếm thời gian để tự động dừng phát lại sau một khoảng thời gian xác định. Nhấn biểu tượng cấu hình để **chế độ chính xác** với độ chi tiết từng phút.
 
-## Thư viện phương tiện
+## Thư viện
 
 Quản lý đồng bộ tự động, siêu dữ liệu, ảnh bìa album, danh sách phát, gần đây và yêu thích.
 
-### Đọc siêu dữ liệu
+### Quét siêu dữ liệu
 
-Khi bạn thêm video vào thư viện, trình đọc siêu dữ liệu sẽ quét chúng trong nền và tổ chức chúng theo Album và Thể loại. Bạn có thể điều chỉnh tốc độ quét, tắt trình đọc hoặc kích hoạt quét lại đầy đủ với **Tải lại siêu dữ liệu**. **Chuẩn hóa mã hóa siêu dữ liệu** tự động sửa các mã hóa ký tự bị hỏng (phổ biến với các tệp từ máy tính Windows).
+Khi bạn thêm video vào thư viện, trình đọc siêu dữ liệu sẽ quét chúng trong nền và tổ chức chúng theo Album và Thể loại. Bạn có thể điều chỉnh tốc độ quét, tắt trình đọc hoặc kích hoạt quét lại đầy đủ với **Tải lại siêu dữ liệu**. **Chuẩn hóa mã hóa của siêu dữ liệu** tự động sửa các mã hóa ký tự bị hỏng (phổ biến với các tệp từ máy tính Windows).
 
-### Đồng bộ trực tuyến
+### Quét lưu trữ đám mây
 
 Tự động thêm video từ các dịch vụ đám mây và máy chủ phương tiện được kết nối vào thư viện của bạn. Chọn thư mục nào cần quét, cấu hình tần suất ứng dụng đồng bộ và bắt đầu / dừng đồng bộ thủ công. Đồng bộ trực tuyến chỉ chạy khi ứng dụng đang hoạt động — đối với thư viện lớn, hãy sử dụng phiên bản máy tính để bàn và sau đó chuyển thư viện đã đồng bộ với **Sao lưu & Khôi phục**.
 
@@ -164,15 +154,15 @@ Khi bạn đánh dấu thư mục đám mây là có sẵn ngoại tuyến, nó 
 
 ### Cá nhân hóa
 
-- **Kiểu màn hình thư viện phương tiện** — Menu phẳng, Menu theo nhóm, Menu dạng tab.
-- Bật/tắt hiển thị ảnh bìa album lớn trong màn hình chi tiết.
+- **Kiểu màn hình thư viện** — Menu đơn giản hoặc Menu theo tab.
+- **Hiển thị bìa album** — bật/tắt hiển thị ảnh bìa album lớn trong màn hình chi tiết.
 
 ### Ảnh bìa album
 
 - **Loại mạng** — Wi-Fi hoặc Wi-Fi + Dữ liệu di động.
-- **Tải ảnh bìa album cho tệp trực tuyến** — lấy ảnh nghệ thuật nhúng từ tệp đám mây (sử dụng thêm dữ liệu).
+- **Tải bìa album cho các tệp trực tuyến** — lấy ảnh nghệ thuật nhúng từ tệp đám mây (sử dụng thêm dữ liệu).
 - **Tìm kiếm trong thư mục** — sử dụng hình ảnh JPEG / PNG trong cùng thư mục khi video không có ảnh bìa nhúng.
-- **Chất lượng ảnh bìa** — điều chỉnh độ phân giải lưu trữ ảnh bìa.
+- **Chất lượng** — điều chỉnh độ phân giải lưu trữ ảnh bìa.
 - **Hiển thị trong thư mục** / **Xóa tất cả** — quản lý bộ nhớ cache ảnh nghệ thuật.
 
 ### Danh sách phát
@@ -185,13 +175,13 @@ Quản lý danh sách video đã phát gần đây — thay đổi kích thướ
 
 ### Yêu thích
 
-- **Chỉnh sửa đồng thời** — phản chiếu yêu thích giữa thư viện phương tiện và phần tệp.
+- **Chỉnh sửa đồng thời** — phản chiếu yêu thích giữa thư viện và phần tệp.
 - **Xóa danh sách** — xóa danh sách yêu thích.
-- **Xuất danh sách bài hát** — xuất yêu thích dưới dạng M3U / CSV / TXT.
+- **Xuất danh sách** — xuất yêu thích dưới dạng M3U / CSV / TXT.
 
-### Xóa thư viện phương tiện
+### Xóa thư viện
 
-Xóa cơ sở dữ liệu thư viện phương tiện. Các tệp video và âm thanh của bạn trên bộ nhớ vẫn không bị ảnh hưởng.
+Xóa cơ sở dữ liệu thư viện. Các tệp video và âm thanh của bạn trên bộ nhớ vẫn không bị ảnh hưởng.
 
 ## Mã khóa
 
@@ -201,18 +191,18 @@ Bảo vệ Evervideo bằng **mã khóa số 4 chữ số**. Khi được bật,
 
 Kiểm soát cách tệp được chuyển, lưu trữ và xem trước.
 
-- **Chuyển tệp** — tùy chọn mạng (Chỉ Wi-Fi hoặc Wi-Fi + Dữ liệu di động).
-- **Số tác vụ song song tối đa** — đặt số luồng tải xuống song song.
+- **Loại mạng cho việc chuyển tệp** — Chỉ Wi-Fi hoặc Wi-Fi & Dữ liệu Di động.
+- **Giới hạn chuyển tệp song song** — đặt số luồng tải xuống song song.
 - **Tác vụ chuyển tệp** — xem các lần tải lên và tải xuống đang hoạt động.
 - **Chuyển nền** — cho phép tải xuống khi ứng dụng đang ở nền.
 - **Lưu tệp đã tải xuống vào** — thư mục tải xuống mặc định.
-- **Thư mục ngoại tuyến đồng bộ hóa** — quản lý các thư mục chế độ ngoại tuyến.
-- **Khoảng thời gian** — tần suất kiểm tra thư mục ngoại tuyến có thay đổi không.
-- **Hiển thị tên tệp đầy đủ** — hiển thị phần mở rộng trong trình quản lý tệp.
+- **Thư mục ngoại tuyến đã đồng bộ hóa** — quản lý các thư mục chế độ ngoại tuyến.
+- **Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến** — tần suất kiểm tra thư mục ngoại tuyến có thay đổi không.
+- **Hiển thị tất cả phần mở rộng tên tệp** — hiển thị phần mở rộng trong trình quản lý tệp.
 - **Chỉnh sửa tệp trực tuyến** — tắt để chuyển sang chế độ chỉ đọc cho các dịch vụ đám mây được kết nối.
-- **Sao chép tệp khi mở** — cách xử lý các tệp được nhập từ ứng dụng khác.
-- **Hình thu nhỏ cho tệp** — quản lý hình thu nhỏ tệp được tạo.
-- **Xóa tệp tạm thời** — xóa thư mục bộ nhớ cache của ứng dụng.
+- **Khi mở các tệp bên ngoài trong ứng dụng này** — chọn **Luôn sao chép tệp khi mở** hoặc **Không sao chép tệp khi mở**.
+- **Lưu trữ hình thu nhỏ** — quản lý hình thu nhỏ tệp được tạo.
+- **Tệp tạm thời** — nhấn **Xóa tất cả** để xóa thư mục bộ nhớ cache của ứng dụng.
 
 ## Wi-Fi Drive
 
@@ -229,22 +219,19 @@ Bạn có thể thêm widget Evervideo bằng cách nhấn giữ Màn hình chí
 Tùy chỉnh giao diện người dùng theo sở thích của bạn.
 
 - **Biểu tượng ứng dụng** — biểu tượng Màn hình chính thay thế (Premium).
-- **Bảng màu** — Tối, Sáng hoặc Mặc định (theo giao diện hệ thống của bạn).
-- **Kiểu nền** — Ảnh bìa album mờ hoặc màu đơn.
-- **Giao diện các mục trong danh sách** — tự động điều chỉnh chiều cao hàng; hiển thị hình thu nhỏ nhỏ hơn.
-- **Giới hạn tải nội dung** — bật / tắt phân trang.
-- **Kiểu màn hình tệp** — Menu phẳng hoặc Menu theo nhóm.
-- **Kiểu màn hình thư viện phương tiện** — Menu Phẳng / Theo nhóm / Dạng tab.
-- **Kiểu màn hình trình phát** — Tối giản / Dưới / Cổ xưa / Cổ điển.
+- **Bảng phối màu** — Tối, Sáng hoặc Mặc định (theo giao diện hệ thống của bạn).
+- **Số mục trên mỗi trang** — bật / tắt phân trang.
+- **Kiểu màn hình thư viện** — đã chuyển đến **Thư viện → Cá nhân hóa** (Menu đơn giản / Menu theo tab).
+- **Kiểu màn hình trình phát đa phương tiện** — đã chuyển đến **Trình phát đa phương tiện → Cá nhân hóa** (Kiểu căn dưới cùng / Kiểu căn lề trên / Kiểu canh giữa / Phong cách tối giản).
 - **Kiểu menu ngữ cảnh** — menu hệ thống hoặc kiểu bảng dưới.
 
 ## Cửa sổ
 
-Có sẵn trên Mac và Catalyst. Cấu hình các tùy chọn liên quan đến cửa sổ như kích thước mặc định và hành vi khi khởi chạy.
+Cấu hình các tùy chọn liên quan đến cửa sổ: mở **Cửa sổ mới** trên các thiết bị hỗ trợ nhiều cửa sổ và (trên iPhone và iPad) đặt hành vi **Tự động khóa**.
 
-## Màn hình
+## Ngăn chặn khóa màn hình
 
-Chọn xem màn hình có nên giữ hoạt động khi bạn đang sử dụng ứng dụng không.
+Trong **Cửa sổ → Tự động khóa** (iPhone và iPad), hãy bật **Ngăn chặn khóa màn hình** để giữ màn hình luôn hoạt động khi bạn đang sử dụng ứng dụng.
 
 ## Trợ năng
 
@@ -280,7 +267,7 @@ Gửi phản hồi của bạn đến nhóm hỗ trợ của chúng tôi trực 
 
 Chia sẻ Evervideo với bạn bè để lan tỏa thông tin.
 
-## Khám phá thêm ứng dụng
+## Tải thêm ứng dụng
 
 Khám phá các ứng dụng khác từ Everappz.
 
@@ -291,10 +278,6 @@ Khám phá các ứng dụng khác từ Everappz.
 ## Chính sách bảo mật
 
 Đọc chính sách bảo mật để hiểu các thực hành xử lý dữ liệu của chúng tôi.
-
-## Phân tích và thu thập dữ liệu
-
-Kiểm tra dịch vụ nào được bật để phân tích và thu thập dữ liệu và hủy kích hoạt bất kỳ dịch vụ nào bạn không muốn.
 
 ## Thông báo pháp lý
 

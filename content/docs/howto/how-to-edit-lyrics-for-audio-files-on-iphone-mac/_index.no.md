@@ -98,9 +98,9 @@ Evertag tilbyr to redigeringsmoduser:
 - **Enkeltfilmodus**  
   - Naviger mellom filer ved å sveipe venstre eller høyre på omslagskarusellen.  
 
-- **Batchmodus**  
+- **Batch-modus**  
   - Rediger flere filer samtidig og bruk delt metadata.  
-  - For å aktivere, rull ned og trykk på **Rediger flere filer samtidig**.
+  - For å aktivere, rull ned og trykk på **Rediger filer samtidig**.
 
 ## Enkeltfilmodus
 
@@ -118,7 +118,7 @@ Du kan gå inn i batchredigering på to måter:
 
 1. **Fra Filbehandler**  
    - Trykk på **Flere handlinger** (•••) øverst til høyre.  
-   - Trykk på **Velg**, velg flere filer og trykk deretter på **Rediger lyd-tagger**.
+   - Trykk på **Velg**, velg flere filer og trykk deretter på **Rediger lydtagger**.
 
 2. **Fra Tagg-editoren**  
    - Åpne en fil, rull ned og trykk på **Rediger filer samtidig** for å laste inn alle filer fra samme mappe.
@@ -129,20 +129,20 @@ Etter redigering, trykk på **Lagre** for å bruke endringene.
 
 Slik legger du til eller oppdaterer **usynkroniserte sangtekster** innebygd i lydfilene dine med Evertag-appen.
 
-### Trykk på tekstfeltet «Usynkroniserte sangtekster»
+### Trykk på tekstfeltet «Tekst»
 
-I modusen **Utvidede tagger**, rull ned og trykk på tekstfeltet **Usynkroniserte sangtekster**.
+I modusen **Utvidede tagger**, rull ned og trykk på tekstfeltet **Tekst**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tekstfelt for usynkroniserte sangtekster" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Tekstfeltet Tekst" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Lydfiler som støtter **ID3-tagger** (som `.mp3` eller `.wav`) lar deg legge til sangtekster på flere språk. Hvis du redigerer en ID3-tagget fil, aktiverer Evertag full flerspråklig støtte.  
-> For andre formater (f.eks. FLAC, M4A) støttes bare én enkelt sangtekstoppføring. Etter å ha trykket på feltet **Usynkroniserte sangtekster** kan du legge til eller redigere sangtekstinnholdet.
+> For andre formater (f.eks. FLAC, M4A) støttes bare én enkelt sangtekstoppføring. Etter å ha trykket på feltet **Tekst** kan du legge til eller redigere sangtekstinnholdet.
 
 ### Legg til en ny side (kun ID3-tagger)
 
-Hvis du redigerer ID3-tagger, viser neste skjerm en knapp **Legg til ny side**. Trykk på den for å begynne å legge til en ny sangtekstoppføring.
+Hvis du redigerer ID3-tagger, viser neste skjerm en knapp **Legg til en ny side**. Trykk på den for å begynne å legge til en ny sangtekstoppføring.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Legg til ny sangtekstside" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

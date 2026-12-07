@@ -9,7 +9,7 @@ description: 'A Everappz S.L. é uma empresa de software espanhola que desenvolv
 
 ## Quem somos
 
-A Everappz S.L. é uma empresa de software independente sediada em Espanha. Somos uma pequena equipa apaixonada de duas pessoas, dedicada a criar aplicações iOS e macOS úteis, rápidas e fáceis de usar para reprodução de áudio, reprodução de vídeo e gestão de metadados musicais. A nossa linha de produtos — Evermusic, Flacbox, EverTag e Evervideo acumulou mais de 14 milhões de downloads em todo o mundo. O Evermusic, um leitor de música na nuvem que suporta mais de 12 serviços de armazenamento incluindo iCloud, Dropbox e Google Drive, representa 11 milhões desses downloads e mantém uma classificação de 4,6 estrelas de mais de 18.000 avaliações na App Store. O Flacbox, um leitor de áudio sem perdas que suporta FLAC, DSD, ALAC e mais de 120 formatos de áudio, ultrapassou 1 milhão de downloads. Todos os produtos são distribuídos exclusivamente através da Apple App Store.
+A Everappz S.L. é uma empresa de software independente sediada em Espanha. Somos uma pequena equipa apaixonada de duas pessoas, dedicada a criar aplicações iOS e macOS úteis, rápidas e fáceis de utilizar para reprodução de áudio, reprodução de vídeo e gestão de metadados musicais. A nossa linha de produtos — Evermusic, Flacbox, EverTag e Evervideo acumulou mais de 14 milhões de downloads em todo o mundo. O Evermusic, um leitor de música na nuvem que suporta mais de 12 serviços de armazenamento incluindo iCloud, Dropbox e Google Drive, representa 11 milhões desses downloads e mantém uma classificação de 4,6 estrelas de mais de 18.000 avaliações na App Store. O Flacbox, um leitor de áudio sem perdas que suporta FLAC, DSD, ALAC e mais de 120 formatos de áudio, ultrapassou 1 milhão de downloads. Todos os produtos são distribuídos exclusivamente através da Apple App Store.
 ## O nosso percurso
 
 A nossa história começou em 2006, desenvolvendo aplicações móveis para os telemóveis Java (J2ME) populares da época. Em 2009, fizemos a transição para o desenvolvimento iOS, trabalhando para grandes empresas e adquirindo experiência valiosa em engenharia profissional de aplicações.
@@ -27,7 +27,7 @@ Eventualmente, decidimos aplicar o nosso conhecimento e paixão nos nossos próp
 
 ## O nosso impacto
 
-As nossas aplicações iOS e macOS foram descarregadas mais de **14 milhões de vezes**, com milhares de avaliações de topo na App Store.
+As nossas aplicações iOS e macOS foram transferidas mais de **14 milhões de vezes**, com milhares de avaliações de topo na App Store.
 
 Estamos aqui para continuar a criar melhor software — uma atualização ponderada de cada vez.
 
@@ -52,9 +52,9 @@ A sua história começou em 2006, desenvolvendo jogos e aplicações móveis par
 
 Eventualmente, decidiu aplicar esse conhecimento e paixão nos seus próprios projetos — eliminando gestores intermédios, reuniões desnecessárias e distrações. Isto deu-lhe a liberdade de se concentrar exclusivamente no que importa: criar aplicações excelentes. Assim nasceu a Everappz.
 
-A sua aplicação principal, Evermusic, é um leitor de música na nuvem e offline que foi descarregado mais de 14 milhões de vezes. Suporta todos os principais formatos de áudio, integra-se com mais de 30 serviços na nuvem e protocolos de rede (SMB, WebDAV, DLNA) e inclui funcionalidades como equalizador avançado, crossfade, reprodução contínua, suporte CarPlay e um editor de tags ID3 integrado.
+A sua aplicação principal, Evermusic, é um leitor de música na nuvem e offline que foi transferido mais de 14 milhões de vezes. Suporta todos os principais formatos de áudio, integra-se com mais de 30 serviços na nuvem e protocolos de rede (SMB, WebDAV, DLNA) e inclui funcionalidades como equalizador avançado, crossfade, reprodução contínua, suporte CarPlay e um editor de etiquetas ID3 integrado.
 
-Sob a marca Everappz, Artem também criou o Flacbox (um leitor de áudio sem perdas de alta resolução para audiófilos), o Evervideo (um leitor de vídeo HD com suporte para legendas e 360°) e o Evertag (um editor de metadados musicais que suporta mais de 120 campos de tags com edição em lote).
+Sob a marca Everappz, Artem também criou o Flacbox (um leitor de áudio sem perdas de alta resolução para audiófilos), o Evervideo (um leitor de vídeo HD com suporte para legendas e 360°) e o Evertag (um editor de metadados musicais que suporta mais de 120 campos de etiquetas com edição em lote).
 
 Estudou na Universidade Nacional de Construção Naval Admiral Makarov, é um contribuidor ativo de código aberto no GitHub e reside em Espanha.
 

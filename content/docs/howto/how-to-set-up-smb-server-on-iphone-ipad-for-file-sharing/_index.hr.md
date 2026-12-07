@@ -35,7 +35,7 @@ Idite na **Postavke**, zatim **Dijeljenje**, pa **Veze** i uključite **Računal
 
 ### Korak 3: Pokrenite dijeljenje i zabilježite adresu
 
-Vratite se na karticu **Dijeljenje** i dodirnite **Start**. Odjeljak **Kako se povezati** sada prikazuje SMB adresu. Izgleda ovako:
+Vratite se na karticu **Dijeljenje** i dodirnite **Pokreni**. Odjeljak **Kako se povezati** sada prikazuje SMB adresu. Izgleda ovako:
 
 ```
 smb://192.168.1.20:4455/Share

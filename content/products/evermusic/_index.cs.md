@@ -136,7 +136,7 @@ Evermusic je bezplatný offline hudební přehrávač pro iPhone a Mac vyvinutý
   {{< ls-design-feature-card 
     icon="adjustments"
     image="/products/evermusic/screenshots/2048x2732/3.png" 
-    title="Audio ekvalizér" 
+    title="Zvukový ekvalizér" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Dolaďte svůj zvuk pomocí audio ekvalizéru ve stylu iPod, přizpůsobitelných předvoleb a předzesilovače pro nejlepší poslechový zážitek." 
@@ -213,13 +213,13 @@ Evermusic je bezplatný offline hudební přehrávač pro iPhone a Mac vyvinutý
 
   {{< ls-feature-card title="Offline hudba" subtitle="Stáhněte si oblíbené písně, alba a interprety, abyste si je mohli kdykoli užít offline. Zapněte mezipaměť audio přehrávače pro automatické ukládání nedávno přehrávaných skladeb pro offline poslech." icon="download" >}}
 
-  {{< ls-feature-card title="Audio ekvalizér" subtitle="Vytvarujte svůj zvuk pomocí vestavěného ekvalizéru s hotovými předvolbami pro oblíbené hudební žánry a manuálním ovládáním pro doladění a zesílení každé skladby přesně podle vašich představ." icon="adjustments" >}}
+  {{< ls-feature-card title="Zvukový ekvalizér" subtitle="Vytvarujte svůj zvuk pomocí vestavěného ekvalizéru s hotovými předvolbami pro oblíbené hudební žánry a manuálním ovládáním pro doladění a zesílení každé skladby přesně podle vašich představ." icon="adjustments" >}}
 
   {{< ls-feature-card title="Bezmezerové přehrávání" subtitle="Užijte si plynulé, nepřerušované přehrávání bez pauz mezi písněmi, ideální pro živé nahrávky, konceptuální alba, DJ mixy a klasickou hudbu od začátku do konce." icon="volume-up" >}}
 
   {{< ls-feature-card title="Prolínání skladeb" subtitle="Udržte hudbu v pohybu díky prolínání, kdy každá nová píseň jemně začíná ještě před koncem aktuální pro plynulé, nepřetržité přehrávání bez tichých mezer." icon="switch-horizontal" >}}
 
-  {{< ls-feature-card title="Audio efekty" subtitle="Vytvarujte svůj zvuk pomocí vestavěných audio efektů. Zapněte normalizaci hlasitosti, aby všechny skladby měly stejnou hlasitost, a přidejte podle chuti reverb, delay, distortion a prostorový zvuk." icon="chip" >}}
+  {{< ls-feature-card title="Zvukové efekty" subtitle="Vytvarujte svůj zvuk pomocí vestavěných audio efektů. Zapněte normalizaci hlasitosti, aby všechny skladby měly stejnou hlasitost, a přidejte podle chuti reverb, delay, distortion a prostorový zvuk." icon="chip" >}}
 
   {{< ls-feature-card title="Hudební vizualizér" subtitle="Sledujte animované vizualizace na celou obrazovku, které reagují na vaši hudbu v reálném čase. Vyberte si z rozsáhlé knihovny předvoleb nebo je nechte automaticky střídat během poslechu." icon="sparkles" >}}
 
@@ -391,7 +391,7 @@ V současné době aplikace podporuje nejpopulárnější cloudové služby: iCl
 
 {{% ls-details title="Jak mohu použít ekvalizér?" closed="true" %}}
 - Otevřete obrazovku audio přehrávače.<br>
-- Klepněte na ikonu „Ekvalizér" ve spodní části obrazovky.<br>
+- Klepněte na ikonu „Zvukový ekvalizér" ve spodní části obrazovky.<br>
 - Zapněte přepínač v pravém horním rohu obrazovky ekvalizéru pro aktivaci ekvalizéru.<br>
 - Vyberte jednu z dostupných předvoleb (rock, pop, dance, disco..) nebo změňte posuvníky ekvalizéru pro vytvoření vlastní předvolby.<br><br>
 
@@ -409,14 +409,14 @@ V současné době aplikace podporuje nejpopulárnější cloudové služby: iCl
 
 - Aktivujte offline režim:<br>
  • Klepněte na tlačítko „Další akce" vedle názvu složky.<br>
- • Vyberte „Aktivovat offline režim".<br><br>
- • Vybraná složka a veškerý její obsah bude stažen do „Lokální soubory" > „Offline složky".<br><br>
+ • Vyberte „Povolit offline režim".<br><br>
+ • Vybraná složka a veškerý její obsah bude stažen do „Místní soubory" > „Offline složky".<br><br>
 
 - Automatické aktualizace:<br>
  • Aplikace bude průběžně sledovat změny. Nové soubory přidané do online složky budou automaticky staženy.<br><br>
 
 - Nastavte interval skenování:<br>
- • Přejděte do „Nastavení" > „Správce souborů" > „Offline složky" > „Časový interval" pro nastavení frekvence skenování.<br><br>
+ • Přejděte do „Nastavení" > „Správce souborů" > „Interval synchronizace offline složek" pro nastavení frekvence skenování.<br><br>
 
 - Ruční synchronizace:<br>
  • Pro ruční synchronizaci přejděte do „Nastavení" > „Správce souborů" > „Offline složky" > „Synchronizované offline složky".<br>
@@ -426,7 +426,7 @@ V současné době aplikace podporuje nejpopulárnější cloudové služby: iCl
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přehrávat lokálně staženou hudbu na iPhonu?" closed="true" %}}
-Po instalaci aplikace otevřete obrazovku „Lokální soubory" a přejděte dolů do sekce „Soubory na tomto iPhonu".<br>
+Po instalaci aplikace otevřete obrazovku „Místní soubory" a přejděte dolů do sekce „Soubory na tomto iPhonu".<br>
 Odtud zvolte „Otevřít soubory...", pokud potřebujete vybrat několik audio souborů, nebo „Otevřít složku...", pokud chcete vybrat hudební složku.<br>
 Aplikace prohledá obsah složky a všechny nalezené audio soubory budou vybrány.<br>
 Přejděte do své hudební složky, klepněte na „Otevřít" pro potvrzení výběru a soubory budou přidány do fronty přehrávače.<br>
@@ -435,20 +435,20 @@ Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírová
 **Přidání složky do Oblíbených pro rychlý přístup**<br>
 Zjednodušte proces přidáním složky na vašem zařízení do oblíbených.<br>
 Tímto způsobem nebudete muset opakovat kroky pokaždé, když chcete přehrávat hudbu.<br>
-Otevřete obrazovku „Lokální soubory", přejděte do sekce „Rychlý přístup" a klepněte na „Oblíbené" pro přístup k obrazovce „Oblíbené soubory".<br>
+Otevřete obrazovku „Místní soubory", přejděte do sekce „Rychlý přístup" a klepněte na „Oblíbené" pro přístup k obrazovce „Oblíbené soubory".<br>
 Klepněte na tlačítko dalších akcí (tři tečky) v pravém horním rohu a vyberte „Přidat složku".<br>
 Přejděte do požadované složky a klepněte na „Otevřít" pro potvrzení.<br>
 Vaše složka bude přidána do „Oblíbené soubory" a poskytne rychlý přístup k vaší hudbě.<br><br>
 
 **Import lokálních souborů do hudební knihovny**<br>
-Pokud dáváte přednost organizaci lokálních souborů v hudební knihovně, otevřete obrazovku „Hudební knihovna", klepněte na tlačítko tří teček v pravém horním rohu a vyberte „+" (Přidat hudbu).<br>
-Zvolte položku menu „Lokální soubory", přejděte dolů do sekce „Soubory na tomto iPhonu" a klepněte na „Otevřít soubory...".<br>
+Pokud dáváte přednost organizaci lokálních souborů v hudební knihovně, otevřete obrazovku „Knihovna", klepněte na tlačítko tří teček v pravém horním rohu a vyberte „+" (Přidat hudbu).<br>
+Zvolte položku menu „Místní soubory", přejděte dolů do sekce „Soubory na tomto iPhonu" a klepněte na „Otevřít soubory...".<br>
 Vyberte soubory, které chcete přidat, a klepněte na „Otevřít" pro potvrzení.<br>
 Aplikace prohledá vybrané soubory a přidá je do vaší hudební knihovny, organizované podle metadat jako interpret, album a žánr.<br><br>
 
 **Přidání lokálních souborů do playlistu**<br>
 Pro přidání lokálních souborů do playlistu otevřete obrazovku „Playlisty" a klepněte na tlačítko více v pravém horním rohu.<br>
-Vyberte „+" (Nový playlist), zadejte název nového playlistu a na další obrazovce vyberte možnost „Lokální soubory".<br>
+Vyberte „+" (Nový playlist), zadejte název nového playlistu a na další obrazovce vyberte možnost „Místní soubory".<br>
 Přejděte dolů do sekce „Soubory na tomto iPhonu" a klepněte na „Otevřít soubory...".<br>
 Vyberte audio soubory, které chcete přidat, a klepněte na „Otevřít" pro potvrzení.<br>
 Soubory budou přidány do vašeho playlistu, kde můžete měnit pořadí písní a provádět další akce pomocí tlačítka více.<br><br>
@@ -459,8 +459,8 @@ S těmito jednoduchými kroky můžete odemknout plný potenciál vašeho iPhonu
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mohu obnovit playlist od místa, kde jsem skončil?" closed="true" %}}
-Nejprve se ujistěte, že je povoleno „Uložit stav audio přehrávače" v Nastavení > Audio přehrávač > Obecné.<br>
-Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: „Hledat", „Pokračovat v přehrávání", „Přehrát vše" a „Zamíchat vše".<br>
+Nejprve se ujistěte, že jsou povoleny volby „Uložit frontu přehrávání" a „Uložit pozici přehrávání" v Nastavení > Audio přehrávač > Obecné.<br>
+Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: „Vyhledat", „Pokračovat v přehrávání", „Přehrát vše" a „Vše náhodně".<br>
 Klepněte na „Pokračovat v přehrávání" pro obnovení playlistu od naposledy uloženého stavu a pozice média.<br>
 {{% /ls-details %}}
 
@@ -469,7 +469,7 @@ Můžete zobrazit vložené texty písní v aplikaci Evermusic podle těchto kro
 1. Spusťte přehrávání audio souboru klepnutím na něj.<br>
 2. Otevřete audio přehrávač na celou obrazovku.<br>
 3. Klepněte na tlačítko „Další akce" v pravém horním rohu pro zobrazení menu dalších akcí.<br>
-4. Vyberte položku menu „Zobrazit komentáře".<br>
+4. Vyberte položku menu „Texty písní".<br>
 5. Na obrazovce komentářů skladby máte tři režimy, které můžete přepínat posunutím doprava: „Komentáře", „Vložené texty" a „LRC soubor".<br><br>
 
 **Režimy**:<br>
@@ -483,10 +483,10 @@ Můžete zobrazit vložené texty písní v aplikaci Evermusic podle těchto kro
 {{% ls-details title="Jak přenesu hudbu do Evermusic z počítače?" closed="true" %}}
 Můžete připojit svůj počítač nebo osobní NAS pomocí protokolů SMB, WebDAV nebo DLNA. Alternativně použijte iTunes File Sharing pro přenos hudby.<br><br>
 
-Pro připojení počítače pomocí protokolu **SMB** klepněte na „Připojit cloudovou službu" → SMB.<br>
+Pro připojení počítače pomocí protokolu **SMB** klepněte na „Připojit cloudové úložiště" → SMB.<br>
 Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky,<br>
 zadejte přihlašovací jméno a heslo a klepněte na „Hotovo".<br>
-Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci „Cloudové služby".<br><br>
+Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci „Cloudové úložiště".<br><br>
 
 Úplný návod je k dispozici zde:<br>
 [Přeneste soubory z počítače na iPhone pomocí protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ URL by mělo být ve formátu http://název-serveru nebo https://název-serveru,
 
 **Wi-Fi Drive** je populární technologie, která vám umožňuje bezdrátově přenášet soubory z počítače na iOS zařízení pomocí desktopového prohlížeče.<br>
 Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti.<br>
-Otevřete „Připojení" → „Počítač" → „Připojit přes Wi-Fi" a povolte server.<br>
+Otevřete „Připojení" → „Počítač" → „Připojit pomocí Wi-Fi" a povolte server.<br>
 Poté otevřete desktopový prohlížeč a zadejte URL z aplikace.<br>
 Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a ty se objeví na zařízení.<br><br>
 
@@ -532,8 +532,8 @@ Po přidání síťového účtu můžete stahovat hudbu z cloudu.<br><br>
 
 **Pro aktivaci offline režimu pro Interpreta/Playlist/Album/Žánr**<br>
 – Otevřete obrazovku Interpretů/Alb/Playlistů/Žánrů<br>
-– Klepněte na zaškrtávací políčko „Offline režim"<br>
-– Offline Interpret/Album/Playlist/Žánr se objeví v sekci „Offline hudba" hudební knihovny<br><br>
+– Klepněte na zaškrtávací políčko „Režim offline"<br>
+– Offline Interpret/Album/Playlist/Žánr se objeví v sekci „Místní soubory" knihovny<br><br>
 
 Podrobnější pokyny k offline režimu jsou k dispozici zde:<br>
 [Přehrávejte offline hudbu v Evermusic a Flacbox: Stahujte a synchronizujte z cloudu do lokálních souborů](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -545,7 +545,7 @@ Další dostupnou možností je stáhnout hudbu z YouTube a importovat ji do Eve
 {{% ls-details title="Podporuje Evermusic Apple CarPlay?" closed="true" %}}
 Ano, **Evermusic plně podporuje Apple CarPlay**. Můžete procházet svou hudební knihovnu, přehrávat lokální nebo offline soubory, připojit se ke cloudovému úložišti a ovládat přehrávání přímo z infotainment obrazovky vašeho auta.
 
-Rozhraní CarPlay zahrnuje vyhrazené záložky pro **Knihovnu**, **Připojení**, **Lokální soubory** a **Nastavení**, což vám dává plnou kontrolu nad hudbou na cestách. K dispozici jsou také ovládací prvky přehrávání, náhodné přehrávání, opakování a správa fronty.
+Rozhraní CarPlay zahrnuje vyhrazené záložky pro **Knihovnu**, **Připojení**, **Místní soubory** a **Nastavení**, což vám dává plnou kontrolu nad hudbou na cestách. K dispozici jsou také ovládací prvky přehrávání, náhodné přehrávání, opakování a správa fronty.
 
 Pro použití CarPlay se ujistěte, že je povolena Siri a váš iPhone je připojen přes USB nebo bezdrátově.
 

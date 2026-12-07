@@ -13,7 +13,7 @@ readingTime: 6
 ---
 
 
-La sección Archivos Locales sirve como centro para gestionar los archivos ubicados en la carpeta «Documents» de la aplicación, así como los archivos añadidos desde tu dispositivo, que están disponibles sin conexión.
+La sección Archivos Locales sirve como centro para gestionar los archivos ubicados en la carpeta «Documentos» de la aplicación, así como los archivos añadidos desde tu dispositivo, que están disponibles sin conexión.
 
 Este gestor de archivos integrado te permite editar archivos y ofrece varios métodos para importar archivos de audio a la app. Los archivos que has abierto recientemente aparecen automáticamente en la pestaña **Recientes** y los elementos que marcas con una estrella aparecen en **Favoritos**, para que puedas ir directamente a los archivos con los que más trabajas sin volver a esta pantalla.
 
@@ -39,7 +39,7 @@ Transfiere archivos de forma inalámbrica, como se describe [aquí](/docs/howto/
 
 ## Cola de Transferencias
 
-En la esquina superior izquierda de la barra de navegación, encontrarás un botón «Transferencias». Tócalo para acceder a la cola de transferencias, donde puedes monitorear y gestionar todas tus descargas y subidas. Además, tienes la flexibilidad de ajustar la velocidad de la cola de transferencia y el tipo de red en la configuración de la app.
+Mientras haya transferencias en curso, encontrarás un botón «Transferencias de archivos» en la barra de navegación (también puedes ir a **Ajustes → Gestor de archivos → Tareas de transferencia de archivos**). Tócalo para acceder a la cola de transferencias, donde puedes monitorear y gestionar todas tus descargas y subidas. Además, tienes la flexibilidad de ajustar la velocidad de la cola de transferencia y el tipo de red en la configuración de la app.
 
 ## Barra de herramientas superior
 
@@ -51,7 +51,7 @@ Puedes mostrar u ocultar la barra de herramientas superior usando un gesto de de
 
 ## Carpetas Especiales
 
-Dentro de la pantalla «Archivos Locales», encontrarás varias carpetas especiales.
+Dentro de la pestaña «Archivos», encontrarás varias carpetas especiales.
 
 ## Descargas
 
@@ -63,7 +63,7 @@ Coloca archivos en esta carpeta y se sincronizarán en todos tus dispositivos co
 
 ## Dos Secciones Distintas
 
-La pantalla «Archivos Locales» está organizada en dos secciones distintas.
+Los archivos locales de la pestaña «Archivos» están organizados en dos secciones distintas.
 
 ## Archivos en esta Aplicación
 
@@ -71,7 +71,7 @@ Muestra archivos y carpetas almacenados en el directorio Documents de la app y e
 
 ## Archivos en este iPhone/iPad/Mac
 
-Muestra archivos ubicados en tu dispositivo pero en diferentes aplicaciones. Puedes importarlos a esta aplicación usando el selector de archivos del sistema. Para activar el selector, elige «Abrir archivos...» para seleccionar archivos u «Abrir carpetas...» para seleccionar carpetas. Las instrucciones detalladas sobre cómo importar música local almacenada en tu iPhone o Mac están disponibles [aquí](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). También puedes conectar una carpeta ubicada en tu dispositivo y tener acceso rápido al contenido de la carpeta. Usa el elemento de menú «Conectar una carpeta» y elige una carpeta ubicada en tu dispositivo. Toca «Hecho» y la app creará un enlace a esa carpeta con acceso de lectura/escritura, lo que te permite gestionar archivos directamente desde esta app. Para desconectar una carpeta ubicada en tu dispositivo, toca el botón «Más Acciones» y elige «Desconectar».
+Muestra archivos ubicados en tu dispositivo pero en diferentes aplicaciones. Puedes importarlos a esta aplicación usando el selector de archivos del sistema. Para activar el selector, elige «Abrir los archivos...» para seleccionar archivos u «Abrir las carpetas...» para seleccionar carpetas. Las instrucciones detalladas sobre cómo importar música local almacenada en tu iPhone o Mac están disponibles [aquí](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). También puedes conectar una carpeta ubicada en tu dispositivo y tener acceso rápido al contenido de la carpeta. Usa el elemento de menú «Conectar una carpeta» y elige una carpeta ubicada en tu dispositivo. Toca «Hecho» y la app creará un enlace a esa carpeta con acceso de lectura/escritura, lo que te permite gestionar archivos directamente desde esta app. Para desconectar una carpeta ubicada en tu dispositivo, toca el botón «Más Acciones» y elige «Desconectar carpeta».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}

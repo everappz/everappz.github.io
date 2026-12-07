@@ -87,7 +87,7 @@ Now that you have the necessary app installed, follow these steps to set up iClo
 **For iOS:**
 
 1. Open the app and navigate to the "Connections" tab.
-2. Tap on "Connect a cloud service."
+2. Tap on "Connect a cloud storage."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="connect a cloud service" width="400" >}}
 
@@ -103,7 +103,7 @@ Now that you have the necessary app installed, follow these steps to set up iClo
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="select files in icloud drive folder" width="400"  >}}
 
-6. Once you've selected the folder, it will appear in the "Cloud Services" section.
+6. Once you've selected the folder, it will appear in the "Cloud Storage" section.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="connected icloud drive folder in the connections screen" width="400"  >}}
 
@@ -118,7 +118,7 @@ Now that you have the necessary app installed, follow these steps to set up iClo
 **For MacOS:**
 
 1. Launch the app and click on "All Connections" in the left sidebar.
-2. Select "Connect a cloud service" to begin adding a cloud service.
+2. Select "Connect a cloud storage" to begin adding a cloud storage.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="all connections menu item on mac screen" width="600"  >}}
 
@@ -138,7 +138,7 @@ Now that you have the necessary app installed, follow these steps to set up iClo
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="choose files in icloud drive folder" width="600"  >}}
 
-7. The selected folder will now appear in the "All Connections" screen under the "Cloud Services" section.
+7. The selected folder will now appear in the "All Connections" screen under the "Cloud Storage" section.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="all connections screen with connected icloud drive folder" width="600"  >}}
 
@@ -154,11 +154,11 @@ By following these steps, you'll be able to enjoy your music directly from iClou
 
 ## Add songs from iCloud Drive to the Music Library
 
-You can also add songs from your iCloud Drive to the "Music Library" and all tracks will be grouped by Artist, Album, Genre, and Composer after the application finishes track metadata reading.
+You can also add songs from your iCloud Drive to the "Library" and all tracks will be grouped by Artist, Album, Genre, and Composer after the application finishes track metadata reading.
 
-1. To add music to your "Music Library" select the "All Music Library" menu item on the left sidebar.
-2. Tap three dots on the top right corner of the "Music Library" screen.
-3. Select the "+ Add music" menu item to open the file chooser.
+1. To add music to your "Library" select the "All Library" menu item on the left sidebar.
+2. Tap three dots on the top right corner of the "Library" screen.
+3. Select the "+ Add files" menu item to open the file chooser.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="add music to library" caption="Add music to library" width="600" >}}
 
@@ -189,7 +189,7 @@ You can also add iCloud files to a playlist and change song order.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="playlist with added icloud drive songs" caption="Playlist with added iCloud Drive songs" width="600" >}}
 
-If you have enabled the "Save audio player state" options in the application Settings - the playback position will be saved for all your folders/albums/playlists between app launches. To restore the playback position open a playlist and tap the "Continue playback" button.
+If you have enabled the "Save playback queue" option in the application Settings - the playback position will be saved for all your folders/albums/playlists between app launches. To restore the playback position open a playlist and tap the "Continue playback" button.
 
 "Play all" - start a new audio player queue and songs will be played one-by-one from the first song (if shuffle mode is disabled).
 
@@ -197,7 +197,7 @@ If you have enabled the "Save audio player state" options in the application Set
 
 ## Fixing streaming issues
 
-Sometimes, you might face issues when streaming music from your iCloud folder. In this case, we recommend enabling the audio player cache. This feature will pre-download the next song while the current one is playing, ensuring smooth transitions without interruptions. To enable the audio player cache, go to Settings -> Audio Player -> Audio Player Cache -> Enable. You can also set the cache size so that old tracks are deleted, keeping the cache within the limit on your device.
+Sometimes, you might face issues when streaming music from your iCloud folder. In this case, we recommend enabling the audio player cache. This feature will pre-download the next song while the current one is playing, ensuring smooth transitions without interruptions. To enable the audio player cache, go to Settings -> Audio Player -> Playback Cache and turn on Playback Cache. You can also set the cache size so that old tracks are deleted, keeping the cache within the limit on your device.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="audio player cache enable in settings" caption="Enable audio player cache in settings" width="600" >}}
 

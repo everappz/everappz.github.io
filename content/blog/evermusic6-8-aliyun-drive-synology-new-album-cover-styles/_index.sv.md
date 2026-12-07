@@ -21,7 +21,7 @@ authors:
 En ny **helskärmsstil för albumomslag** ger en ren, störningsfri uppspelningsskärm. Bara nödvändiga kontroller är synliga, och omslagsbilden får stå i centrum.
 
 > Aktivera under:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Inställningar > Ljudspelare > Personalisering > Stil för ljudspelarskärm`
 
 ## Stöd för Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Bläddra i ditt bibliotek med nya visuella stilar för albumomslag:
 - CoverFlow
 
 > Justera under:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Inställningar > Ljudspelare > Personalisering > Rullningsstil för albumomslag`
 
 ## Kompakta listceller för små skärmar
 
 Styr layouten för listceller med **kompakt läge**, minskat avstånd och **mindre ikoner**. Detta hjälper till att maximera synligt innehåll på mindre enheter.
 
 > Anpassa under:  
-> `Settings > Personalization > List Cells Style`
+> `Inställningar > Personalisering > Utseende för objekt i listan`
 
 ## Dra-och-släpp-filhantering
 
@@ -65,7 +65,7 @@ Albumomslag laddas nu mer effektivt i:
 - Molnlagrade filer med inbäddade omslag
 
 > Aktivera stöd för inbäddade omslag för molnfiler under:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Inställningar > Bibliotek > Albumomslag > Läs in albumomslag för onlinefiler`
 
 ## Fix för iTunes-biblioteksomslag
 
@@ -86,7 +86,7 @@ Ja. Om du har ett Aliyun Drive-konto kan du ansluta det till Evermusic utan extr
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag anpassa scrollstilen för albumomslag?" closed="true" %}}
-Ja. Gå till Settings > Audio Player > Personalization > Album Covers Scrolling Style och välj bland sex alternativ: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder eller CoverFlow.
+Ja. Gå till Inställningar > Ljudspelare > Personalisering > Rullningsstil för albumomslag och välj en stil som Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder eller Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Fungerar den minimala spelarskärmen på alla enheter?" closed="true" %}}

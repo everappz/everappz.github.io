@@ -35,7 +35,7 @@ Först måste du lägga till dina filer i appen. Det finns flera sätt att göra
 - Öppna fliken **Anslutningar**
 - Välj "Anslut till molnlagring" från menyn
 - Välj molnlagringstjänst från listan
-- Ange dina uppgifter och tryck på **Färdig**
+- Ange dina uppgifter och tryck på **Klar**
 
 Om du stöter på problem, kontrollera din internetanslutning och ditt användarnamn/lösenord.
 I Premium-versionen av appen kan du lägga till ett obegränsat antal tjänster.
@@ -116,24 +116,26 @@ Denna skärm ger dig snabb åtkomst till dina favoriter, senaste, spellistor, bo
 {{< ls-card title="" subtitle="Bibliotek" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/library-with-images-3.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-Avsnittet **Bibliotek** innehåller följande kategorier:
+Avsnittet **Bibliotek** är organiserat så här:
 
-- **Fortsätt uppspelning** – Återuppta din senaste spellista eller låtkö
-- **Favoriter** – Spår du har markerat med en stjärna
-- **Senaste** – Dina senast spelade låtar
-- **Ospelade låtar** – Spår du har lagt till men inte spelat ännu
-- **Bokmärken** – Sparade positioner i långa ljudfiler
-- **Spellistor** – Dina egna och automatiskt genererade samlingar
-- **Låtar** – Alla låtar grupperade efter titel
-- **Album** – Grupperade efter albumnamn
-- **Albumartister** – Grupperade efter albumartistmetadata
-- **Artister** – Grupperade efter artisttagg
-- **Genrer** – Baserat på inbäddad genreinformation
-- **Kompositörer** – Organiserade efter kompositörsmetadata
-- **Filer i den här appen** – Offlinefiler lagrade i appen
-- **Filer på den här iPhone** – Manuellt importerade spår från appen Filer
-- **iTunes-musik** – Musik från ditt iPod-bibliotek (exklusive Apple Music)
-- **Onlinefiler** – Musik som strömmas direkt från molntjänster
+- **Fortsätt uppspelningen** – Visas högst upp när **Spara uppspelningskö** är aktiverat. Återuppta din senaste spellista eller låtkö
+- **Snabb åtkomst**:
+  - **Favoriter** – Spår du har markerat med en stjärna
+  - **Senaste** – Dina senast spelade låtar
+  - **Ospelade låtar** – Spår du har lagt till men inte spelat ännu
+  - **Bokmärken** – Sparade positioner i långa ljudfiler
+- **Kategorier**:
+  - **Spellistor** – Dina egna och automatiskt genererade samlingar
+  - **Låtar** – Alla låtar grupperade efter titel
+  - **Album** – Grupperade efter albumnamn
+  - **Albumartister** – Grupperade efter albumartistmetadata
+  - **Artister** – Grupperade efter artisttagg
+  - **Genrer** – Baserat på inbäddad genreinformation
+  - **Kompositörer** – Organiserade efter kompositörsmetadata
+- **Platser**:
+  - **Lokala filer** – Offlinefiler lagrade i appen och spår importerade från appen Filer, grupperade efter låtar, album, artister med mera. För att bläddra bland dem som mappar, använd fliken **Lokala filer** (avsnitten **Filer i den här appen** och **Filer på den här iPhone**)
+  - **Online-filer** – Musik som strömmas direkt från molntjänster
+- **iTunes-musik** – Visas efter Platser: musik från ditt iPod-bibliotek (exklusive Apple Music), grupperad efter låtar, album, artister med mera
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Albumvy" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/albums.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -154,11 +156,11 @@ Härifrån kan du ansluta till populära molnplattformar som Dropbox, Google Dri
 
 Skärmen **Anslutningar** innehåller följande avsnitt:
 
-- **Favoritfiler** – Snabb åtkomst till mappar eller filer du har markerat som favoriter för snabb navigering, särskilt användbart i CarPlay.
-- **Nyligen öppnade filer** – Visa de senaste filerna du har öppnat från dina anslutna tjänster.
-- **Molnlagringar** – Hantera alla dina anslutna molntjänster och lokala nätverksenheter.
+- **Favoriter** (i **Snabb åtkomst**) – Snabb åtkomst till mappar eller filer du har markerat som favoriter för snabb navigering, särskilt användbart i CarPlay.
+- **Senaste** (i **Snabb åtkomst**) – Visa de senaste filerna du har öppnat från dina anslutna tjänster.
+- **Molnlagring** – Hantera alla dina anslutna molntjänster och lokala nätverksenheter.
 
-Du kan ansluta nya molntjänster med alternativet **"Anslut till molnlagring"** på huvudskärmen för Anslutningar. När du är ansluten kan du navigera i mappar, bläddra i musikbibliotek och till och med strömma eller ladda ner spår direkt. Om en mapp ligger djupt nere kan du **markera den som favorit** för enkel åtkomst senare — särskilt användbart för CarPlay-användare som vill ha snabb navigering.
+Du kan ansluta nya molntjänster med alternativet **"Anslut en molnlagring"** på huvudskärmen för Anslutningar. När du är ansluten kan du navigera i mappar, bläddra i musikbibliotek och till och med strömma eller ladda ner spår direkt. Om en mapp ligger djupt nere kan du **markera den som favorit** för enkel åtkomst senare — särskilt användbart för CarPlay-användare som vill ha snabb navigering.
 
 Du kan också använda **Wi-Fi Drive** eller **iTunes-fildelning** för att importera musik från din dator trådlöst eller via USB. Stöd för anslutning till NAS-enheter, externa enheter och lokala nätverk ger dig full kontroll över hur du lagrar och kommer åt din musik.
 
@@ -174,13 +176,13 @@ Avsnittet **Lokala filer** är ditt centrala nav för att hantera ljudfiler som 
 
 Skärmen **Lokala filer** är organiserad i följande nyckelavsnitt:
 
-- **Favoritfiler** – Genvägar till mappar eller filer du har markerat som favoriter. Särskilt användbart för CarPlay eller snabb åtkomst.
-- **Nyligen öppnade filer** – Spår och mappar du nyligen har öppnat från lokal lagring.
+- **Favoriter** (i **Snabb åtkomst**) – Genvägar till mappar eller filer du har markerat som favoriter. Särskilt användbart för CarPlay eller snabb åtkomst.
+- **Senaste** (i **Snabb åtkomst**) – Spår och mappar du nyligen har öppnat från lokal lagring.
 - **Dokument** – Visar alla filer och mappar som finns i appens interna Dokument-katalog. Detta inkluderar objekt som lagts till via molnnedladdningar, Wi-Fi Drive, iTunes-fildelning eller USB-överföringar.
-- **Offlinemappar** – Visar alla mappar du har markerat för offlineanvändning (t.ex. molnmappar, album, spellistor eller artistsamlingar som laddats ner för offlineuppspelning).
+- **Offline-mappar** – Visar alla mappar du har markerat för offlineanvändning (t.ex. molnmappar, album, spellistor eller artistsamlingar som laddats ner för offlineuppspelning).
 - **iCloud** – Visar innehåll synkroniserat via iCloud Drive, vilket säkerställer åtkomst på alla enheter.
 - **Enhetsmappar** – Mappar som finns utanför appen på din iPhone/iPad. Dessa läggs till manuellt via systemets filväljare eller mappanslutning.
-- **Ljudspelare** – En cachemapp som används för crossfade och prestandaoptimering. Kan inaktiveras eller rensas i inställningar.
+- **Uppspelningscache** – En cachemapp som används för crossfade och prestandaoptimering. Kan inaktiveras eller rensas i inställningar.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Enhetsmappar i Lokala filer" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/local-files-device-folders.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -196,17 +198,17 @@ Du kan lära dig mer i den fullständiga [guiden för lokala filer](/docs/guide/
 
 När du öppnar en mapp hittar du en uppsättning praktiska åtgärder längst upp:
 
-- **Spela alla** – Lägger till alla ljudfiler i den aktuella mappen (och undermappar) i spelarens kö.
-- **Blanda alla** – Lägger till samma filer i slumpmässig ordning.
-- **Fortsätt uppspelning** – Återuppta uppspelningen från den senast sparade positionen om det är aktiverat i appens inställningar.
+- **Spela allt** – Lägger till alla ljudfiler i den aktuella mappen (och undermappar) i spelarens kö.
+- **Blanda allt** – Lägger till samma filer i slumpmässig ordning.
+- **Fortsätt uppspelningen** – Återuppta uppspelningen från den senast sparade positionen om det är aktiverat i appens inställningar.
 
-## Begränsning av innehållsdjup
+## Navigeringsgräns
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Begränsning av innehållsdjup" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
+{{< ls-card title="" subtitle="Navigeringsgräns" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/content-depth-limit.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-När du använder CarPlay kan du stöta på felet **"Begränsning av innehållsdjup"** — särskilt om ditt musikbibliotek har många djupt nästlade mappar.
+När du använder CarPlay kan du stöta på varningen **"Navigeringsgräns"** — särskilt om ditt musikbibliotek har många djupt nästlade mappar.
 Det beror på begränsningar i CarPlay-systemet, som begränsar hur många mappnivåer det kan visa.
 
 **Så åtgärdar du det**
@@ -247,12 +249,12 @@ Denna skärm låter dig ha kontroll över din lyssnarupplevelse medan du kör �
 Avsnittet **Inställningar** i CarPlay-gränssnittet låter dig anpassa hur appen beter sig medan du kör. Dessa inställningar hjälper till att förbättra prestandan, minska distraktioner och ge en smidigare lyssnarupplevelse.
 
 - **Uppdatera skärm** – Ladda om CarPlay-gränssnittet manuellt och uppdatera alla innehållselement.
-- **Allmänt** – Konfigurera viktiga inställningar för ljuduppspelning:
+- **Uppspelning** – Konfigurera viktiga uppspelningsinställningar:
   - Upprepningsläge
   - Blandningsläge
-  - Ljudutgångsläge
   - Spara uppspelningsposition
-  - Spara ljudspelarens tillstånd
+  - Spara uppspelningskö
+- **Ljud** – Ljudinställningar som Ljudutgångsläge, tillsammans med Ljudequalizer, Uppspelning med övertoning och Sömlös uppspelning som beskrivs nedan.
 
 - **Sortering** – Justera hur innehåll sorteras i CarPlay-menyer som filer, musikbibliotek och anslutningar.
 
@@ -260,10 +262,10 @@ Avsnittet **Inställningar** i CarPlay-gränssnittet låter dig anpassa hur appe
 {{< ls-card title="" subtitle="Sorteringsalternativ" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-sort.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Laddningsgräns för innehåll** – Ange hur många objekt som ska visas per skärm. Lägre gränser förbättrar laddningshastigheten och minskar scrollningen.
+- **Objekt per sida** – Ange hur många objekt som ska visas per skärm. Lägre gränser förbättrar laddningshastigheten och minskar scrollningen.
 - **Visa bilder** – Slå på/av albumomslag och ikoner. Att inaktivera bilder kan förbättra CarPlay-prestandan.
-- **Pausa uppspelning vid anslutning** – Pausar automatiskt ljud när CarPlay ansluts för att undvika plötslig hög uppspelning.
-- **Filladdning** – Ange vilken nätverkstyp (endast Wi-Fi eller Wi-Fi + mobildata) som ska användas vid laddning av molnfiler.
+- **Återuppta när en enhet ansluts** – Det här alternativet finns i appen under **Inställningar → Ljudspelare → Allmänt**, inte på CarPlay-skärmen. Stäng av det om du inte vill att uppspelningen ska starta automatiskt när CarPlay ansluts, för att undvika plötslig hög uppspelning.
+- **Läser in fil** – Ange vilken nätverkstyp (endast Wi-Fi eller Wi-Fi + mobildata) som ska användas vid laddning av molnfiler.
 
 - **Ljudequalizer**
 
@@ -277,7 +279,7 @@ Aktivera den inbyggda ljudequalizern, justera frekvensband och välj bland förk
 {{< ls-card title="" subtitle="Equalizerförinställningar" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-equalizer.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
 {{< /cards >}}
 
-- **Crossfade-uppspelning**
+- **Uppspelning med övertoning**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Crossfade-uppspelning" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-crossfade-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -285,7 +287,7 @@ Aktivera den inbyggda ljudequalizern, justera frekvensband och välj bland förk
 
 Skapa mjuka övergångar mellan låtar genom att överlappa slutet av ett spår med början av nästa. Crossfade-varaktigheten kan anpassas.
 
-- **Gapless-uppspelning**
+- **Sömlös uppspelning**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Gapless-uppspelning" image="/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/settings-gapless-playback.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -334,7 +336,7 @@ Ja. Både Evermusic och Flacbox låter dig ansluta till molnlagringstjänster so
 Nej. Du kan ladda ner musik från molnlagring för offlineuppspelning. När filerna lagras lokalt på din iPhone spelas de upp via CarPlay utan internetanslutning.
 {{% /ls-details %}}
 
-{{% ls-details title="Varför ser jag felet Begränsning av innehållsdjup på CarPlay?" closed="true" %}}
+{{% ls-details title="Varför ser jag varningen Navigeringsgräns på CarPlay?" closed="true" %}}
 CarPlay begränsar hur många mappnivåer det kan visa. Om din musik finns i djupt nästlade mappar, lägg till dessa mappar i Favoriter så att du kan komma åt dem direkt från menyn Favoriter i CarPlay.
 {{% /ls-details %}}
 

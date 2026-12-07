@@ -32,7 +32,7 @@ Aplikasi muzik kami menawarkan dua kaedah utama untuk menjadikan muzik tersedia 
 
 3. **Muat Turun Muzik:**
    - Ketik tiga titik di sebelah nama folder untuk membuka menu tindakan tambahan.
-   - Pilih pilihan **Muat Turun** untuk mula memuat turun folder untuk main balik luar talian.
+   - Pilih pilihan **Muat turun** untuk mula memuat turun folder untuk main balik luar talian.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
@@ -41,7 +41,7 @@ Aplikasi muzik kami menawarkan dua kaedah utama untuk menjadikan muzik tersedia 
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Anda boleh menemui semua fail yang dimuat turun dalam folder Dokumen - Muat Turun atau folder muat turun tersuai anda jika dikonfigurasi dalam tetapan aplikasi.
+   - Anda boleh menemui semua fail yang dimuat turun dalam folder Dokumen - Muat turun atau folder muat turun tersuai anda jika dikonfigurasi dalam tetapan aplikasi.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -57,7 +57,7 @@ Aplikasi muzik kami menawarkan dua kaedah utama untuk menjadikan muzik tersedia 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **Penyelerasan Manual:**
-   - Selaraskan folder luar talian anda secara manual dengan memilih tindakan **Menyelaraskan** dari menu tindakan tambahan, yang boleh diakses melalui butang tiga titik.
+   - Selaraskan folder luar talian anda secara manual dengan memilih tindakan **Selaraskan** dari menu tindakan tambahan, yang boleh diakses melalui butang tiga titik.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -66,7 +66,7 @@ Aplikasi muzik kami menawarkan dua kaedah utama untuk menjadikan muzik tersedia 
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - Aplikasi akan mengimbas semua trek dalam senarai main dan memuat turunnya ke folder Fail Tempatan - Folder Luar Talian - Senarai Main - [Nama Senarai Main].
+   - Aplikasi akan mengimbas semua trek dalam senarai main dan memuat turunnya ke folder Fail Tempatan - Folder Luar Talian - Senarai main - [Nama Senarai Main].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -92,27 +92,27 @@ Aplikasi muzik kami menawarkan dua kaedah utama untuk menjadikan muzik tersedia 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrasi Pustaka Muzik:**
-   - Semua fail yang dimuat turun ditambahkan ke pustaka muzik. Urus tetapan pustaka muzik dengan mengetik menu tindakan tambahan di sudut kanan atas bahagian Pustaka Muzik dan memilih **Tetapan**.
+   - Semua fail yang dimuat turun ditambahkan ke pustaka muzik. Urus tetapan pustaka muzik dengan mengetik menu tindakan tambahan di sudut kanan atas bahagian Perpustakaan dan memilih **Tetapan**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Menggunakan Cache Pemain Audio
 
-Pilihan terakhir untuk memuat turun fail awan ialah menggunakan cache pemain audio. Begini cara ia berfungsi: aktifkan cache pemain audio dalam tetapan aplikasi (Pemain Audio > Cache Pemain Audio).
+Pilihan terakhir untuk memuat turun fail awan ialah menggunakan cache pemain audio. Begini cara ia berfungsi: aktifkan cache pemain audio dalam tetapan aplikasi (Pemain audio > Cache main balik).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Tetapkan saiz cache supaya fail lama dibuang secara automatik, dan fail baharu dimuat turun ke folder Fail Tempatan > Pemain Audio. Apabila anda mula memainkan muzik dari awan, aplikasi akan secara automatik memuat turun terlebih dahulu trek seterusnya dalam barisan, memastikan peralihan yang lancar antara trek.
+- Tetapkan saiz cache supaya fail lama dibuang secara automatik, dan fail baharu dimuat turun ke folder Fail Tempatan > Cache main balik. Apabila anda mula memainkan muzik dari awan, aplikasi akan secara automatik memuat turun terlebih dahulu trek seterusnya dalam barisan, memastikan peralihan yang lancar antara trek.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Aktifkan Cache Pemain Audio:**
-   - Pergi ke Tetapan - Pemain Audio - Cache Pemain Audio untuk mengaktifkan cache.
-   - Tetapkan saiz cache supaya fail lama dibuang secara automatik dan fail baharu dimuat turun ke folder Fail Tempatan - Pemain Audio.
+   - Pergi ke Tetapan - Pemain audio - Cache main balik untuk mengaktifkan cache.
+   - Tetapkan saiz cache supaya fail lama dibuang secara automatik dan fail baharu dimuat turun ke folder Fail Tempatan - Cache main balik.
    - Apabila memainkan muzik dari awan, aplikasi akan memuat turun terlebih dahulu trek seterusnya untuk memastikan peralihan yang lancar.
 
 2. **Semak Lokasi Cache:**
-   - Sahkan lokasi cache pemain audio dengan memilih **Tunjukkan dalam Folder** pada skrin tetapan.
+   - Sahkan lokasi cache pemain audio dengan memilih **Tunjuk dalam folder** pada skrin tetapan.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_c92f2b1d0a404415b6b168eb32a6cc93~mv2.png)
 
@@ -121,14 +121,14 @@ Pilihan terakhir untuk memuat turun fail awan ialah menggunakan cache pemain aud
 Aplikasi menawarkan beberapa pilihan untuk memuat turun fail: Mod Luar Talian, Muat Turun Terus, dan Cache Pemain Audio. Untuk mengelakkan pendua, gunakan hanya satu kaedah. Selain itu, jika trek berada dalam pelbagai koleksi (seperti album atau senarai main) dan anda mengaktifkan Mod Luar Talian untuk kedua-duanya, trek akan dimuat turun dua kali, kerana Mod Luar Talian berfungsi secara bebas untuk setiap koleksi.
 
 1. **Urus Pelbagai Salinan:**
-   - Elakkan mempunyai pelbagai salinan fail yang sama dengan menggunakan pilihan **Tunjukkan dalam Folder** untuk mencari fail dan mengurus pendua.
+   - Elakkan mempunyai pelbagai salinan fail yang sama dengan menggunakan pilihan **Tunjuk dalam folder** untuk mencari fail dan mengurus pendua.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eca9e05a545e4cbe99ba76c0a998b880~mv2.png)
 
 ## Penyelesaian Masalah dan Petua
 
 1. **Pelbagai Salinan Fail:**
-   - Ketahui bahawa mengaktifkan pelbagai mod muat turun (contohnya, cache pemain audio, muat turun folder, mod luar talian untuk folder awan, senarai main, album, artis) boleh menghasilkan fail pendua. Gunakan **Tunjukkan dalam Folder** untuk mencari dan mengurus fail ini.
+   - Ketahui bahawa mengaktifkan pelbagai mod muat turun (contohnya, cache pemain audio, muat turun folder, mod luar talian untuk folder awan, senarai main, album, artis) boleh menghasilkan fail pendua. Gunakan **Tunjuk dalam folder** untuk mencari dan mengurus fail ini.
 
 2. **Pemindahan Latar Belakang:**
    - Pastikan pemindahan latar belakang diaktifkan dalam tetapan untuk memastikan muat turun terus berjalan walaupun aplikasi tidak aktif.

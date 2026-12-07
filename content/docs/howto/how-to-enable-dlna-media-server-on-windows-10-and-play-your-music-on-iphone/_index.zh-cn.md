@@ -14,7 +14,7 @@ readingTime: 2
 
 {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_e902db0c9a4c45af9772ce000ef5891e~mv2.jpg" alt="Evermusic + Windows 10 DLNA：封面" caption="使用 Windows 10 和 Evermusic 将音乐通过 DLNA 流式传输到 iPhone" width="800" >}}
 
-DLNA（数字生活网络联盟）是一个强大的工具，可以让您轻松地在网络上的 DLNA 支持设备之间流式传输各种媒体内容，包括音乐。好消息是，Windows 10 及之前的版本都内置了 DLNA 功能，无需第三方媒体服务器。以下是如何在 Windows 10 上启用 DLNA 媒体服务器并在 iPhone 上享受音乐流媒体。
+DLNA（数字生活网络联盟）是一个强大的工具，可以让你轻松地在网络上的 DLNA 支持设备之间流式传输各种媒体内容，包括音乐。好消息是，Windows 10 及之前的版本都内置了 DLNA 功能，无需第三方媒体服务器。以下是如何在 Windows 10 上启用 DLNA 媒体服务器并在 iPhone 上享受音乐流媒体。
 
 ## 如何在 Windows 10 上启用 DLNA 媒体服务器
 
@@ -45,9 +45,9 @@ DLNA（数字生活网络联盟）是一个强大的工具，可以让您轻松�
 
 8. 为媒体库命名并选择允许访问的设备。
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_a6ef0f439bec43f4a669dc5b9e4fe69d~mv2.jpg" alt="媒体库名称" caption="命名您的 DLNA 媒体库" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_a6ef0f439bec43f4a669dc5b9e4fe69d~mv2.jpg" alt="媒体库名称" caption="命名你的 DLNA 媒体库" width="500" >}}
 
-9. 点击"确定"确认操作。现在，您的个人文件夹（如音乐、图片和视频）将对任何支持 UPnP 的流媒体设备可见。
+9. 点击"确定"确认操作。现在，你的个人文件夹（如音乐、图片和视频）将对任何支持 UPnP 的流媒体设备可见。
 
 ## 如何在 Windows 10 上禁用 DLNA 媒体服务器
 
@@ -74,7 +74,7 @@ DLNA（数字生活网络联盟）是一个强大的工具，可以让您轻松�
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_281a535137cb409a9721da4a07581546~mv2.jpg" alt="可用设备" caption="Evermusic 中可用的 DLNA 服务器" width="500" >}}
 
-4. 您将看到媒体服务器上可用文件夹的列表。
+4. 你将看到媒体服务器上可用文件夹的列表。
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_45b5b6b0435945d1b9914ee1acb71698~mv2.jpg" alt="Evermusic 文件夹" caption="浏览 DLNA 服务器的共享文件夹" width="500" >}}
 
@@ -92,24 +92,24 @@ DLNA（数字生活网络联盟）是一个强大的工具，可以让您轻松�
 
 ## 总结
 
-通过 Windows 10 上的 DLNA 媒体服务器和 iPhone 上的 Evermusic，您可以享受从电脑到移动设备的无缝音乐流媒体。告别存储限制，拥抱点播音乐！
+通过 Windows 10 上的 DLNA 媒体服务器和 iPhone 上的 Evermusic，你可以享受从电脑到移动设备的无缝音乐流媒体。告别存储限制，拥抱点播音乐！
 
 ## 常见问题
 
 {{% ls-details title="我需要在 Windows 10 上安装服务器软件吗？" closed="true" %}}
-不需要。Windows 10 包含内置的 DLNA 媒体服务器。您只需在网络和共享中心设置中启用媒体流即可。无需第三方软件。
+不需要。Windows 10 包含内置的 DLNA 媒体服务器。你只需在网络和共享中心设置中启用媒体流即可。无需第三方软件。
 {{% /ls-details %}}
 
 {{% ls-details title="我的 iPhone 需要在同一个 Wi-Fi 网络上吗？" closed="true" %}}
-是的。DLNA 流媒体通过本地网络工作。您的 Windows 10 电脑和 iPhone 都必须连接到同一个 Wi-Fi 网络，Evermusic 才能发现 DLNA 服务器。
+是的。DLNA 流媒体通过本地网络工作。你的 Windows 10 电脑和 iPhone 都必须连接到同一个 Wi-Fi 网络，Evermusic 才能发现 DLNA 服务器。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以通过 DLNA 流式传输哪些音频格式？" closed="true" %}}
-Windows DLNA 服务器会共享音乐文件夹中的文件，不受格式限制。Evermusic 支持 MP3、FLAC、AAC、WAV、OGG、AIFF 等多种格式，因此您几乎可以播放服务器上的任何音频文件。
+Windows DLNA 服务器会共享音乐文件夹中的文件，不受格式限制。Evermusic 支持 MP3、FLAC、AAC、WAV、OGG、AIFF 等多种格式，因此你几乎可以播放服务器上的任何音频文件。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以使用 Flacbox 代替 Evermusic 吗？" closed="true" %}}
-可以。Flacbox 也支持 DLNA/UPnP 浏览和播放。您可以使用任一应用来发现和播放 Windows DLNA 服务器上的音乐。
+可以。Flacbox 也支持 DLNA/UPnP 浏览和播放。你可以使用任一应用来发现和播放 Windows DLNA 服务器上的音乐。
 {{% /ls-details %}}
 
 {{% ls-details title="DLNA 流媒体会使用移动数据吗？" closed="true" %}}

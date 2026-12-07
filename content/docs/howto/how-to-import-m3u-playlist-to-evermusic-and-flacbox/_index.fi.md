@@ -80,7 +80,7 @@ Jos kuitenkin haluat tuoda laitteellasi sijaitsevan soittolistan järjestelmän 
 
 Tietoturvakäytäntöjen vuoksi sovellus voi käyttää vain järjestelmän tiedostonvalitsimella valitsemaasi tiedostoa. Soittolistatiedosto voi kuitenkin sisältää linkkejä muihin mediatiedostoihin laitteellasi. Tuodaksesi soittolistan laitteestasi sinun on valittava kansio, joka sisältää sekä soittolistatiedoston että kaikki siihen linkitetyt mediatiedostot. Tässä tapauksessa sovellus skannaa valitun kansion, löytää soittolistatiedoston, rakentaa kappaleluettelon ja tuo sen musiikkikirjastoon.
 
-Lisäksi voit tuoda useita soittolistoja kerralla napauttamalla "Lisää toimintoja" -painiketta ja valitsemalla "Tuo soittolistat kansiosta". Sovellus skannaa sitten kansion sisällön, löytää tuetut soittolistatiedostot ja tuo ne kirjastoon.
+Lisäksi voit tuoda useita soittolistoja kerralla napauttamalla "Lisää toimintoja" -painiketta, valitsemalla "Tuo soittolista" ja valitsemalla useita soittolistatiedostoja. Sovellus tuo sitten kaikki valitut soittolistat kirjastoon.
 
 ## Usein kysytyt kysymykset
 
@@ -97,7 +97,7 @@ Soittolistatiedoston on sisällettävä oikeat polut mediatiedostoihisi, ja näi
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko tuoda useita soittolistoja kerralla?" closed="true" %}}
-Kyllä. Käytä Lisää toimintoja -painiketta ja valitse "Tuo soittolistat kansiosta". Sovellus skannaa kansion kaikki tuetut soittolistatiedostot ja tuo ne yhdellä kertaa.
+Kyllä. Käytä Lisää toimintoja -painiketta, valitse "Tuo soittolista" ja valitse useita soittolistatiedostoja. Sovellus tuo ne kaikki yhdellä kertaa.
 {{% /ls-details %}}
 
 {{% ls-details title="Pitääkö soittolistat luoda manuaalisesti?" closed="true" %}}

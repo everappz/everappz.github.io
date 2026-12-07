@@ -84,9 +84,9 @@ Bạn có thể đánh dấu tệp hoặc thư mục là yêu thích và truy c�
 Thanh công cụ trên cùng, nằm dưới thanh điều hướng, cung cấp một số hành động:
 
 - **Tìm kiếm:** thực hiện tìm kiếm trong thư mục hiện tại.
-- **Tiếp tục phát:** nếu được bật trong cài đặt ứng dụng, tính năng này khôi phục hàng đợi trình phát âm thanh và vị trí phương tiện cuối cùng cho thư mục hiện tại, cho phép bạn tiếp tục từ nơi bạn dừng lại.
+- **Tiếp tục phát lại:** nếu được bật trong cài đặt ứng dụng, tính năng này khôi phục hàng đợi trình phát âm thanh và vị trí phương tiện cuối cùng cho thư mục hiện tại, cho phép bạn tiếp tục từ nơi bạn dừng lại.
 - **Phát tất cả:** quét thư mục hiện tại và các thư mục con và thêm tệp vào hàng đợi trình phát theo thứ tự sắp xếp hiện tại.
-- **Phát ngẫu nhiên:** tương tự «Phát tất cả», nhưng trộn tệp trước khi thêm vào hàng đợi trình phát âm thanh.
+- **Xáo trộn tất cả:** tương tự «Phát tất cả», nhưng trộn tệp trước khi thêm vào hàng đợi trình phát âm thanh.
 
 Bạn có thể hiện hoặc ẩn thanh công cụ trên cùng bằng cử chỉ vuốt xuống.
 
@@ -125,7 +125,7 @@ Hiển thị các tệp và thư mục được lưu trữ trong thư mục Docu
 
 ## Tệp trên iPhone/iPad/Mac này
 
-Hiển thị các tệp nằm trên thiết bị của bạn nhưng trong các ứng dụng khác. Bạn có thể nhập chúng vào ứng dụng này bằng bộ chọn tệp hệ thống. Để kích hoạt bộ chọn, chọn «Mở tệp...» để chọn tệp hoặc «Mở thư mục...» để chọn thư mục. Hướng dẫn chi tiết về cách nhập nhạc cục bộ được lưu trữ trên iPhone hoặc Mac của bạn có tại [đây](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Bạn cũng có thể kết nối thư mục nằm trên thiết bị của bạn và có quyền truy cập nhanh vào nội dung thư mục. Sử dụng mục menu «Kết nối thư mục» và chọn thư mục trên thiết bị của bạn. Nhấn «Hoàn tất» và ứng dụng sẽ tạo liên kết đến thư mục đó với quyền đọc/ghi và bạn có thể quản lý tệp trực tiếp từ ứng dụng này. Để ngắt kết nối thư mục nằm trên thiết bị của bạn, nhấn nút «Thêm hành động» và chọn «Ngắt kết nối».
+Hiển thị các tệp nằm trên thiết bị của bạn nhưng trong các ứng dụng khác. Bạn có thể nhập chúng vào ứng dụng này bằng bộ chọn tệp hệ thống. Để kích hoạt bộ chọn, chọn «Mở các tệp...» để chọn tệp hoặc «Mở các thư mục...» để chọn thư mục. Hướng dẫn chi tiết về cách nhập nhạc cục bộ được lưu trữ trên iPhone hoặc Mac của bạn có tại [đây](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Bạn cũng có thể kết nối thư mục nằm trên thiết bị của bạn và có quyền truy cập nhanh vào nội dung thư mục. Sử dụng mục menu «Kết nối một thư mục» và chọn thư mục trên thiết bị của bạn. Nhấn «Xong» và ứng dụng sẽ tạo liên kết đến thư mục đó với quyền đọc/ghi và bạn có thể quản lý tệp trực tiếp từ ứng dụng này. Để ngắt kết nối thư mục nằm trên thiết bị của bạn, nhấn nút «Thêm hành động» và chọn «Ngắt kết nối».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tệp trên iPhone / iPad / Mac này" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -156,7 +156,7 @@ Nếu bạn cần chỉnh sửa nhiều tệp, hãy kích hoạt chế độ ch�
 
 - **Phát tiếp theo:** thêm tệp hoặc thư mục đã chọn lên đầu hàng đợi trình phát theo thứ tự sắp xếp hiện tại.
 - **Phát sau:** thêm tệp hoặc thư mục đã chọn vào cuối hàng đợi trình phát theo thứ tự sắp xếp hiện tại.
-- **Thêm vào thư viện nhạc:** đưa các tệp hoặc thư mục đã chọn vào thư viện nhạc.
+- **Thêm vào thư viện:** đưa các tệp hoặc thư mục đã chọn vào thư viện nhạc.
 - **Thêm vào danh sách phát:** thêm tệp hoặc thư mục đã chọn vào danh sách phát.
 - **Sao chép:** tạo bản sao của tệp hoặc thư mục đã chọn.
 - **Tải lên:** tải tệp hoặc thư mục đã chọn lên bộ lưu trữ từ xa.
@@ -171,9 +171,9 @@ Nếu bạn cần chỉnh sửa nhiều tệp, hãy kích hoạt chế độ ch�
 - **Phát tất cả:** thay thế hàng đợi trình phát bằng các mục từ thư mục đã chọn.
 - **Phát tiếp theo:** thêm tệp hoặc thư mục lên đầu hàng đợi trình phát.
 - **Phát sau:** thêm tệp hoặc thư mục vào cuối hàng đợi trình phát.
-- **Thêm vào thư viện nhạc:** đưa các tệp hoặc thư mục đã chọn vào thư viện nhạc.
+- **Thêm vào thư viện:** đưa các tệp hoặc thư mục đã chọn vào thư viện nhạc.
 - **Thêm vào danh sách phát:** thêm tệp hoặc thư mục vào danh sách phát.
-- **Thêm vào mục yêu thích:** đánh dấu các tệp hoặc thư mục đã chọn là yêu thích.
+- **Thêm vào danh sách yêu thích:** đánh dấu các tệp hoặc thư mục đã chọn là yêu thích.
 - **Chỉnh sửa thẻ âm thanh:** mở trình chỉnh sửa thẻ tích hợp để thay đổi thẻ âm thanh cho tệp đã chọn.
 - **Đổi tên:** sửa đổi tên của tệp hoặc thư mục đã chọn.
 - **Di chuyển:** di chuyển tệp hoặc thư mục đã chọn đến vị trí khác trên thiết bị.
@@ -209,7 +209,7 @@ Hầu hết mọi hành vi của màn hình Tệp cục bộ — từ băng thô
 
 Màn hình hiển thị mọi tùy chọn được nhóm thành các phần có nhãn rõ ràng:
 
-### Truyền tệp (loại mạng)
+### Loại mạng cho việc chuyển tệp
 
 Chọn cách tải xuống và tải lên được phép sử dụng mạng:
 
@@ -236,19 +236,20 @@ Xác định điểm đến mặc định cho các tải xuống từ đám mây
 - **Luôn hỏi:** Evermusic nhắc bạn chọn thư mục đích cho mỗi lần tải xuống.
 - **Thư mục tùy chỉnh:** Chọn một thư mục cụ thể một lần và mọi lần tải xuống đều vào đó.
 
-### Thư mục ngoại tuyến đồng bộ hóa
+### Thư mục ngoại tuyến đã đồng bộ hóa
 
-Hiển thị mọi thư mục bạn đã đánh dấu là «Có sẵn ngoại tuyến» và cho phép bạn quản lý chúng. Nhấn thư mục để kích hoạt đồng bộ thủ công, hiển thị vị trí của nó hoặc **Tắt chế độ ngoại tuyến**. Đọc thêm về chế độ ngoại tuyến [tại đây](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Hiển thị mọi thư mục bạn đã đánh dấu bằng «Bật chế độ ngoại tuyến» và cho phép bạn quản lý chúng. Nhấn thư mục để kích hoạt đồng bộ thủ công, hiển thị vị trí của nó hoặc **Vô hiệu hóa chế độ ngoại tuyến** để ngừng theo dõi và xóa bản sao cục bộ. Đọc thêm về chế độ ngoại tuyến [tại đây](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Khoảng thời gian (đồng bộ ngoại tuyến)
+### Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến
 
 Chọn tần suất ứng dụng kiểm tra thư mục ngoại tuyến để phát hiện thay đổi:
 
 - **Ngay lập tức:** Thư mục ngoại tuyến được đồng bộ mỗi khi bạn mở ứng dụng.
-- **15 / 30 / 60 phút:** Kiểm tra định kỳ khi ứng dụng đang hoạt động.
-- **Thủ công:** Chỉ đồng bộ khi bạn nhấn hành động **Đồng bộ hóa** trên thư mục.
+- **15 phút đến 1 năm:** Kiểm tra định kỳ khi ứng dụng đang hoạt động.
 
-### Hiển thị tên tệp đầy đủ
+Để đồng bộ thư mục vào bất kỳ lúc nào khác, hãy nhấn hành động **Đồng bộ hóa** trên thư mục đó.
+
+### Hiển thị tất cả phần mở rộng tên tệp
 
 Khi được bật, trình quản lý tệp hiển thị tên tệp đầy đủ bao gồm phần mở rộng (ví dụ: `Tiêu đề bài hát - Nghệ sĩ.flac`). Tắt để ẩn phần mở rộng và hiển thị tên ngắn hơn, sạch hơn.
 
@@ -256,24 +257,23 @@ Khi được bật, trình quản lý tệp hiển thị tên tệp đầy đủ
 
 Chuyển đổi toàn bộ ứng dụng giữa chế độ đọc-ghi và chỉ đọc cho các tài khoản đám mây đã kết nối. Khi bật **chế độ chỉ đọc**, mọi hành động phá hủy (đổi tên, di chuyển, xóa, tải lên, chỉnh sửa thẻ âm thanh) bị ẩn khỏi giao diện người dùng cho tệp trực tuyến.
 
-### Sao chép tệp khi mở
+### Khi mở các tệp bên ngoài trong ứng dụng này
 
 Kiểm soát điều gì xảy ra khi bạn mở tệp âm thanh từ ứng dụng khác (ví dụ: qua Files, tệp đính kèm Mail, AirDrop hoặc Share extensions):
 
-- **Luôn hỏi:** Evermusic nhắc mỗi lần liệu có sao chép tệp vào thư mục Documents của ứng dụng hay mở tại chỗ.
-- **Luôn sao chép:** Tệp được nhập vào phần Tệp cục bộ → Tải xuống.
-- **Mở tại chỗ:** Tệp ở lại vị trí gốc của chúng và Evermusic truy cập chúng theo tham chiếu.
+- **Luôn sao chép tệp khi mở:** Tệp được nhập vào phần Tệp cục bộ → Tải xuống.
+- **Không sao chép tệp khi mở:** Tệp ở lại vị trí gốc của chúng và Evermusic truy cập chúng theo tham chiếu.
 
 ### Hình thu nhỏ cho tệp
 
 Quản lý hình thu nhỏ được lưu cache (ảnh bìa album, dạng sóng âm thanh, xem trước hình ảnh):
 
 - **Tải hình thu nhỏ cho tệp trực tuyến:** Chuyển đổi xem có tải hình thu nhỏ cho tệp trên đám mây hay không.
-- **Loại mạng (hình thu nhỏ):** Hạn chế tải hình thu nhỏ vào Wi-Fi hoặc cho phép dữ liệu di động.
+- **Loại mạng cho hình thu nhỏ của tệp:** Hạn chế tải hình thu nhỏ vào Wi-Fi hoặc cho phép dữ liệu di động.
 - **Hiển thị trong thư mục:** Hiển thị thư mục cache hình thu nhỏ để bạn có thể kiểm tra những gì được lưu trữ.
 - **Xóa tất cả:** Xóa mọi hình thu nhỏ đã lưu cache để lấy lại dung lượng lưu trữ.
 
-### Xóa tệp tạm thời
+### Tệp tạm thời
 
 Làm trống thư mục cache của ứng dụng (bộ đệm âm thanh, tải xuống nửa chừng, xem trước hình ảnh, ảnh bìa đã giải mã). Nút hiển thị kích thước cache hiện tại. An toàn để chạy bất cứ lúc nào.
 
@@ -283,4 +283,4 @@ Bằng cách mở **Cài đặt** ứng dụng và vào Cá nhân hóa, bạn c�
 Các tùy chọn có sẵn là
 
 - **Menu đơn giản:** Hiển thị các thư mục nằm trong thư mục Documents của ứng dụng.
-- **Menu nhóm:** Hiển thị nội dung màn hình được nhóm theo danh mục.
+- **Menu theo nhóm:** Hiển thị nội dung màn hình được nhóm theo danh mục.

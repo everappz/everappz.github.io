@@ -23,7 +23,7 @@ Tässä on kaksi yksinkertaista tapaa siirtää äänitiedostoja langattomasti.
 ## Äänitiedostojen siirto työpöydän verkkoselaimen kautta
 
 1. Käynnistä haluamasi sovellus, kuten Evermusic, Flacbox tai Evertag iOS-laitteellasi.
-2. Siirry sovelluksessa kohtaan "Yhteydet" > "Tietokone" > "Yhdistä Wi-Fin kautta".
+2. Siirry sovelluksessa kohtaan "Yhteydet" > "Tietokone" > "Yhdistä Wi-Fillä".
 3. Lisäturvallisuuden vuoksi voit syöttää käyttäjänimen ja salasanan (valinnainen).
 4. Napauta "Käynnistä Wi-Fi Drive" aloittaaksesi yhteyden.
 

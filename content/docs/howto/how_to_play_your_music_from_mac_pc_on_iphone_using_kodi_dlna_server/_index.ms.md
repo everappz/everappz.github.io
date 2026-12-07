@@ -15,7 +15,12 @@ readingTime: 5
 
 Jika anda mempunyai **Mac, PC Windows, mesin Linux atau peranti NAS**, anda boleh dengan mudah mengubahnya menjadi **pelayan muzik peribadi** di rumah menggunakan [Kodi](https://kodi.tv/), platform media percuma dan sumber terbuka. Dengan pelayan **DLNA/UPnP** terbina dalam Kodi, anda boleh menstrim seluruh pustaka muzik anda ke mana-mana klien yang serasi dengan DLNA — termasuk iPhone atau iPad anda.
 
-Dalam panduan ini, kami akan menunjukkan langkah demi langkah cara: - Memasang Kodi pada Mac atau PC - Menyediakan folder muzik untuk perkongsian - Mengaktifkan pelayan muzik DLNA - Mengakses muzik tersebut menggunakan aplikasi **Evermusic** atau **Flacbox** untuk iOS
+Dalam panduan ini, kami akan menunjukkan langkah demi langkah cara:
+
+- Memasang Kodi pada Mac atau PC
+- Menyediakan folder muzik untuk perkongsian
+- Mengaktifkan pelayan muzik DLNA
+- Mengakses muzik tersebut menggunakan aplikasi **Evermusic** atau **Flacbox** untuk iOS
 
 Persediaan ini 100% percuma — tiada langganan, hanya muzik anda sendiri distrim melalui rangkaian Wi-Fi anda. Sama ada anda cuba mengatur koleksi MP3 yang besar, mendengar FLAC melalui Wi-Fi, atau sekadar menikmati muzik tempatan tanpa menyegerakkan melalui iTunes, persediaan ini sesuai untuk anda.
 
@@ -180,7 +185,7 @@ Anda juga boleh mengaktifkan **scrobbling Last.fm** di sini. Statistik main bali
 
 Kedua-dua **Evermusic** dan **Flacbox** membolehkan anda menambah muzik ke pustaka dan mengaturnya mengikut **tag metadata** seperti artis, album, genre dan komposer.
 
-Untuk bermula, buka bahagian **Pustaka Muzik**. Tatal ke bawah ke **Alat dan Keutamaan** dan ketik **Tambah Muzik**.
+Untuk bermula, buka bahagian **Perpustakaan**. Ketik butang **Lebih banyak tindakan** di sudut kanan atas dan pilih **Tambah fail**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Pustaka muzik Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -212,10 +217,12 @@ Aplikasi akan mengimbas fail yang dipilih dan mengaturnya menggunakan metadata k
 
 ## Cipta Senarai Main
 
-Anda juga boleh mencipta senarai main anda sendiri. Pertama, buka tab **Senarai Main**.
+Anda juga boleh mencipta senarai main anda sendiri.
+
+Pertama, buka tab **Senarai main**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tab Senarai Main dalam Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
+{{< ls-card title="" subtitle="Tab Senarai main dalam Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
 Ketik butang **tambah (+)** dan pilih **Senarai Main Baharu**.
@@ -230,7 +237,7 @@ Masukkan nama untuk senarai main anda dan ketik **Simpan**.
 {{< ls-card title="" subtitle="Masukkan nama senarai main" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}
 {{< /cards >}}
 
-Seterusnya, pilih sumber untuk menambah lagu — di sini, kami memilih **Pustaka**.
+Seterusnya, pilih sumber untuk menambah lagu — di sini, kami memilih **Perpustakaan**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tambah lagu ke senarai main baharu" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
@@ -254,7 +261,12 @@ Secara lalai, lagu tersedia untuk strim. Untuk mendengar luar talian, aktifkan *
 {{< ls-card title="" subtitle="Mod luar talian diaktifkan untuk senarai main" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}
 {{< /cards >}}
 
-Ketik butang **Lebih banyak tindakan** untuk meneroka pilihan tambahan. Anda boleh: - Mengarkibkan senarai main - Menukar kulit album - Menyusun semula trek - Dan lebih banyak ciri berguna
+Ketik butang **Lebih banyak tindakan** untuk meneroka pilihan tambahan. Anda boleh:
+
+- Mengarkibkan senarai main
+- Menukar kulit album
+- Menyusun semula trek
+- Dan lebih banyak ciri berguna
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Lebih banyak tindakan senarai main tersedia" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/38_evermusic_more_actions_for_playlist.webp" >}}

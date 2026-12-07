@@ -93,7 +93,7 @@ Evermusic 9.0 ajoute une barre d'onglets et une barre latérale personnalisables
 {{% /ls-details %}}
 
 {{% ls-details title="Comment personnaliser la barre d'onglets et la barre latérale dans Evermusic ?" closed="true" %}}
-Ouvrez les paramètres de l'interface utilisateur, puis choisissez les éléments qui apparaissent dans la barre d'onglets et la barre latérale et faites-les glisser dans l'ordre que vous voulez. Vous pouvez ajouter des éléments supplémentaires pour que vos écrans favoris soient à portée d'une seule touche, et vous pouvez réduire ou développer les sections Se connecter, Fichiers locaux, Bibliothèque multimédia et Paramètres. Le lecteur et les écrans principaux restent toujours disponibles, pour que vous puissiez tout réorganiser librement sans perdre l'accès à quoi que ce soit.
+Ouvrez Paramètres → Personnalisation, puis choisissez les éléments qui apparaissent dans la barre d'onglets et la barre latérale et faites-les glisser dans l'ordre que vous voulez. Vous pouvez ajouter des éléments supplémentaires pour que vos écrans favoris soient à portée d'une seule touche, et vous pouvez réduire ou développer les sections Se connecter, Fichiers locaux, Bibliothèque multimédia et Paramètres. Le lecteur et les écrans principaux restent toujours disponibles, pour que vous puissiez tout réorganiser librement sans perdre l'accès à quoi que ce soit.
 {{% /ls-details %}}
 
 {{% ls-details title="Que fait la minimisation de la barre d'onglets au défilement ?" closed="true" %}}

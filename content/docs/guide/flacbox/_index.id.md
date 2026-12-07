@@ -29,7 +29,7 @@ Flacbox terhubung ke berbagai sumber yang luar biasa luas, semuanya dalam satu a
 - **Server yang di-hosting sendiri:** Plex · Jellyfin · Emby · Subsonic (dan setiap server yang kompatibel dengan Subsonic — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud (dan ownCloud melalui API bersama) · Synology Drive · QNAP.
 - **Protokol NAS dan berbagi file:** SMB (SMB1, SMB2, Auto) · WebDAV (HTTP / HTTPS) · FTP / FTPS · SFTP (autentikasi kata sandi atau kunci publik) · NFS · DLNA / UPnP (pemutaran dan unduhan). Berfungsi dengan Apple Time Capsule, Synology, QNAP, WD My Cloud, host Linux Samba / NFS / SSH apa pun, atau folder bersama di Mac atau PC Windows Anda.
 - **Penyimpanan objek kompatibel S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan endpoint S3-API lainnya.
-- **Penemuan jaringan lokal:** Bagian Perangkat yang Tersedia secara otomatis mencantumkan setiap layanan Bonjour / mDNS di Wi-Fi Anda — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort dengan drive terpasang, Time Capsule — sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
+- **Penemuan jaringan lokal:** Bagian Perangkat yang tersedia secara otomatis mencantumkan setiap layanan Bonjour / mDNS di Wi-Fi Anda — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort dengan drive terpasang, Time Capsule — sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
 
 Di mana sebagian besar aplikasi musik menggunakan mesin audio bawaan Apple, Flacbox menyertakan **FFmpeg** bersama codec sistem sehingga Anda dapat memutar format yang tidak didukung iOS secara bawaan — WMA, OGG, OPUS, APE, DSD, DSF, DFF, TTA, MPC, WV, ditambah keluarga MP3 / AAC / M4A / WAV / AIFF / ALAC / FLAC biasa. Dikombinasikan dengan sample rate output audio yang dapat dikonfigurasi (44,1 / 48 / 64 / 88,2 / 96 kHz), output multisaluran (Mono → 5.1 → SDDS → ITU BS.775-1), penyetelan buffer IO, dan koreksi pitch, Flacbox memberi audiophile kendali yang tidak ditawarkan oleh sebagian besar aplikasi musik konsumen.
 
@@ -39,7 +39,7 @@ Flacbox dilengkapi buffering cerdas untuk streaming yang lancar dan manajer undu
 
 ### Perpustakaan Musik yang Terorganisir Secara Otomatis
 
-Saat Anda mengimpor trek audio, Flacbox memindai metadata mereka dan mengaturnya ke dalam Perpustakaan Musik yang bersih — dikelompokkan berdasarkan Lagu, Lagu yang Belum Diputar, Album, Album Artis, Artis, Genre, dan Komposer. Gunakan pencarian bawaan untuk menemukan apa pun dalam hitungan detik, filter berdasarkan sumber (cloud online / offline / perangkat), dan pilih antara tata letak perpustakaan Biasa / Dikelompokkan / Bertab. Untuk perpustakaan dengan kompilasi "berbagai artis" yang bercampur, Flacbox menyediakan tampilan Semua Album / Album Eksklusif / Album Solo.
+Saat Anda mengimpor trek audio, Flacbox memindai metadata mereka dan mengaturnya ke dalam Perpustakaan Musik yang bersih — dikelompokkan berdasarkan Lagu, Lagu yang Belum Diputar, Album, Album Artis, Artis, Genre, dan Komposer. Gunakan pencarian bawaan untuk menemukan apa pun dalam hitungan detik, filter berdasarkan sumber (cloud online / offline / perangkat), dan pilih antara tata letak perpustakaan Menu biasa / Menu tab. Untuk perpustakaan dengan kompilasi "berbagai artis" yang bercampur, Flacbox menyediakan tampilan Semua Album / Album Eksklusif / Album Solo.
 
 ### Perbaiki Metadata dan Beri Tag Musik Anda
 
@@ -51,7 +51,7 @@ Pindahkan musik antara komputer dan iPhone atau iPad Anda dengan salah satu alat
 
 ### Sesuaikan Suara Anda dengan Equalizer
 
-Flacbox menyertakan equalizer 10 band dengan preset bergaya iPod (Akustik, Penguat Bass, Klasik, Dance, Rock, Pop, Jazz, dan banyak lagi), preamplifier, dan kemampuan untuk menyimpan preset Anda sendiri. Baik Anda menyetel untuk sepasang IEM audiophile, HomePod mini, atau stereo mobil, Anda dapat membentuk suara persis seperti yang Anda inginkan.
+Flacbox menyertakan equalizer 10 band dengan preset bergaya iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz, dan banyak lagi), preamplifier, dan kemampuan untuk menyimpan preset Anda sendiri. Baik Anda menyetel untuk sepasang IEM audiophile, HomePod mini, atau stereo mobil, Anda dapat membentuk suara persis seperti yang Anda inginkan.
 
 ### Ramah Audiobook
 

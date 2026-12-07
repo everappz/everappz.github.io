@@ -63,9 +63,9 @@ Du kan merke filer eller mapper som favoritter og få tilgang til dem i denne se
 Den øverste verktøylinjen, under navigasjonslinjen, tilbyr flere handlinger:
 
 - **Søk** — utfør et søk i gjeldende mappe.
-- **Fortsett avspilling** — hvis aktivert i applikasjonsinnstillingene, gjenoppretter denne funksjonen lydspillerkøen og den siste medieposisjonen for gjeldende mappe, slik at du kan fortsette der du slapp.
-- **Spill alle** — skann gjeldende mappe og undermapper, legg deretter til filer i spillerkøen med gjeldende sorteringsrekkefølge.
-- **Shuffle alle** — lik Spill alle, men stokker filer før de legges til lydspillerkøen.
+- **Fortsett avspillingen** — hvis aktivert i applikasjonsinnstillingene, gjenoppretter denne funksjonen lydspillerkøen og den siste medieposisjonen for gjeldende mappe, slik at du kan fortsette der du slapp.
+- **Spill av alt** — skann gjeldende mappe og undermapper, legg deretter til filer i spillerkøen med gjeldende sorteringsrekkefølge.
+- **Bland alle** — lik Spill av alt, men stokker filer før de legges til lydspillerkøen.
 
 Du kan vise eller skjule den øverste verktøylinjen ved hjelp av en sveip ned-bevegelse.
 
@@ -77,9 +77,9 @@ I Lokale filer-skjermbildet vil du støte på flere spesielle mapper som Flacbox
 
 Alle filer lastet ned fra en skylagringstjeneste vises her som standard. Du kan tilpasse denne atferden i Innstillinger → Filbehandler → Lagre nedlastede filer til.
 
-## Lydspiller
+## Avspillingsbuffer
 
-Dette er lydspillerens cachemappe. Som standard laster lydspilleren ned kommende sanger i spillerkøen for å bruke crossfade og optimalisere avspilling. Du kan deaktivere lydspillercachen i appinnstillingene eller ganske enkelt slette denne mappen fra Lokale filer for å frigjøre plass.
+Dette er lydspillerens cachemappe. Som standard laster lydspilleren ned kommende sanger i spillerkøen for å optimalisere avspilling. Du kan deaktivere lydspillercachen i appinnstillingene eller ganske enkelt slette denne mappen fra Lokale filer for å frigjøre plass.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Viser filer og mapper lagret i appens Documents-katalog og iCloud Drive.
 
 ### Filer på denne iPhone / iPad / Mac
 
-Viser filer på enheten din, men i andre applikasjoner. Du kan importere dem til denne applikasjonen ved hjelp av systemets filvelger. For å aktivere velgeren, velg **Åpne filer…** for å velge filer eller **Åpne mapper…** for å velge mapper. Detaljerte instruksjoner om import av lokal musikk lagret på iPhone eller Mac er tilgjengelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Viser filer på enheten din, men i andre applikasjoner. Du kan importere dem til denne applikasjonen ved hjelp av systemets filvelger. For å aktivere velgeren, velg **Åpne filene...** for å velge filer eller **Åpne mappene...** for å velge mapper. Detaljerte instruksjoner om import av lokal musikk lagret på iPhone eller Mac er tilgjengelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Tilkoblede enhets mapper" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Du kan også koble til en mappe på enheten din og ha rask tilgang til innholdet. Bruk **Koble til en mappe**-menyelementet og velg en mappe på enheten din. Trykk på **Ferdig**, og appen oppretter en lenke til den mappen med lese / skrive-tilgang, slik at du kan administrere filer direkte fra denne appen. For å koble fra en mappe på enheten din, trykk på **Flere handlinger**-knappen og velg **Koble fra**.
+Du kan også koble til en mappe på enheten din og ha rask tilgang til innholdet. Bruk **Koble til en mappe**-menyelementet og velg en mappe på enheten din. Trykk på **Ferdig**, og appen oppretter en lenke til den mappen med lese / skrive-tilgang, slik at du kan administrere filer direkte fra denne appen. For å koble fra en mappe på enheten din, trykk på **Flere handlinger**-knappen og velg **Koble fra mappe**.
 
 ## Importer filer fra tilkoblede USB-minnepinner
 
@@ -115,7 +115,7 @@ Detaljerte instruksjoner om tilkobling av USB-minnepinn til iPhone og lytting ti
 
 Menyen Flere handlinger for den åpnede mappen er øverst til høyre og gir tilgang til ulike handlinger.
 
-- **Velge** — bytt til valgmodus for filer og mapper.
+- **Velg** — bytt til valgmodus for filer og mapper.
 - **Ny mappe** — opprett en ny mappe i gjeldende mappe.
 - **Søk** — aktiver søkefunksjonen for å finne en spesifikk fil eller mappe.
 - **Sorter** — organiser filer etter navn, størrelse, dato eller ved hjelp av metadatainformasjon.
@@ -124,17 +124,17 @@ Menyen Flere handlinger for den åpnede mappen er øverst til høyre og gir tilg
 
 ## Valgmodus
 
-Hvis du trenger å redigere flere filer, aktiver valgmodus ved å trykke på **Flere handlinger**-knappen **"..."** i navigasjonslinjen øverst til høyre og velge **Velge**-menyelementet. Dette viser avmerkingsbokser ved siden av hver fil. Velg ønskede filer ved å trykke på avmerkingsboksene deres. Du kan utføre følgende handlinger på valgte filer:
+Hvis du trenger å redigere flere filer, aktiver valgmodus ved å trykke på **Flere handlinger**-knappen **"..."** i navigasjonslinjen øverst til høyre og velge **Velg**-menyelementet. Dette viser avmerkingsbokser ved siden av hver fil. Velg ønskede filer ved å trykke på avmerkingsboksene deres. Du kan utføre følgende handlinger på valgte filer:
 
-- **Spill neste** — legg til valgte filer eller mapper øverst i spillerkøen med gjeldende sorteringsrekkefølge.
-- **Spill senere** — legg til valgte filer eller mapper nederst i spillerkøen med gjeldende sorteringsrekkefølge.
-- **Legg til i musikkbiblioteket** — inkluder valgte filer eller mapper i musikkbiblioteket.
-- **Legg til i en spilleliste** — legg til valgte filer eller mapper i en spilleliste.
+- **Spill av neste** — legg til valgte filer eller mapper øverst i spillerkøen med gjeldende sorteringsrekkefølge.
+- **Spill av senere** — legg til valgte filer eller mapper nederst i spillerkøen med gjeldende sorteringsrekkefølge.
+- **Legg til i bibliotek** — inkluder valgte filer eller mapper i musikkbiblioteket.
+- **Legg til i spilleliste** — legg til valgte filer eller mapper i en spilleliste.
 - **Kopier** — lag en kopi av den valgte filen eller mappen.
 - **Last opp** — last opp den valgte filen eller mappen til ekstern lagring.
 - **Flytt** — flytt den valgte filen eller mappen til en annen plassering på enheten.
 - **Gi nytt navn** — endre navnet på den valgte filen eller mappen.
-- **Slette** — fjern den valgte filen eller mappen fra enheten. **Denne handlingen er irreversibel.**
+- **Slett** — fjern den valgte filen eller mappen fra enheten. **Denne handlingen er irreversibel.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Lokale filer valgmodus" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -144,13 +144,13 @@ Hvis du trenger å redigere flere filer, aktiver valgmodus ved å trykke på **F
 
 For hver fil eller mappe i appen er det tilgjengelige handlinger via knappen **Mer** **"..."**:
 
-- **Spill alle** — erstatt spillerkøen med elementer fra den valgte mappen.
-- **Spill neste** — legg til filen eller mappen øverst i spillerkøen.
-- **Spill senere** — legg til filen eller mappen nederst i spillerkøen.
-- **Legg til i musikkbiblioteket** — inkluder valgte filer eller mapper i musikkbiblioteket.
-- **Legg til i en spilleliste** — legg til filen eller mappen i en spilleliste.
+- **Spill av alt** — erstatt spillerkøen med elementer fra den valgte mappen.
+- **Spill av neste** — legg til filen eller mappen øverst i spillerkøen.
+- **Spill av senere** — legg til filen eller mappen nederst i spillerkøen.
+- **Legg til i bibliotek** — inkluder valgte filer eller mapper i musikkbiblioteket.
+- **Legg til i spilleliste** — legg til filen eller mappen i en spilleliste.
 - **Legg til i favoritter** — merk valgte filer eller mapper som favoritter.
-- **Redigere lydtagger** — åpne den innebygde taggredigeren for å endre lydtagger for den valgte filen.
+- **Rediger lydtagger** — åpne den innebygde taggredigeren for å endre lydtagger for den valgte filen.
 - **Gi nytt navn** — endre navn på den valgte filen eller mappen.
 - **Flytt** — flytt den valgte filen eller mappen til en annen plassering på enheten.
 - **Kopier** — lag en kopi av den valgte filen eller mappen.
@@ -158,7 +158,7 @@ For hver fil eller mappe i appen er det tilgjengelige handlinger via knappen **M
 - **Legg til i arkiv** — pakk filen eller mappen inn i én ZIP-fil (Premium-funksjon).
 - **Vis i Finder** — for filer importert fra Mac, avslører denne handlingen katalogen i Finder som inneholder filen.
 - **Åpne i** — eksporter filen til en annen app.
-- **Slette** — slett filen eller mappen fra enheten. **Denne handlingen er irreversibel** og du kan ikke gjenopprette slettede filer.
+- **Slett** — slett filen eller mappen fra enheten. **Denne handlingen er irreversibel** og du kan ikke gjenopprette slettede filer.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Flere handlinger for en lokal fil" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
@@ -170,7 +170,7 @@ Offline-modus er en praktisk funksjon som lar deg få tilgang til favorittmusikk
 
 Det som er enda mer praktisk er at når du legger til nye filer på fjernserveren i mappen du har merket for offline bruk, lastes de nye tilleggene også automatisk ned til enheten din. Dette sikrer at du alltid har den nyeste musikken klar for offline bruk — perfekt for reiser, flyreiser eller bevegelse mellom Wi-Fi-nettverk.
 
-Hvis du noen gang trenger å synkronisere en offline mappe fra skytjenesten manuelt: trykk bare på de tre prikkene øverst til høyre i appen og velg **Synkronisere**. Dette oppdaterer offline-samlingen din med de nyeste sporene fra skytjenesten etter eget ønske.
+Hvis du noen gang trenger å synkronisere en offline mappe fra skytjenesten manuelt: trykk bare på de tre prikkene øverst til høyre i appen og velg **Synkroniser**. Dette oppdaterer offline-samlingen din med de nyeste sporene fra skytjenesten etter eget ønske.
 
 Detaljerte instruksjoner om offline avspilling av musikk i Flacbox er tilgjengelige [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
@@ -180,4 +180,4 @@ Ved å åpne applikasjonsinnstillingene og gå til Personalisering → Stil for 
 Tilgjengelige alternativer er:
 
 - **Enkel meny** — viser mapper i appens Documents-katalog direkte.
-- **Gruppert meny** — viser skjerminnhold gruppert etter kategorier (Hurtigtilgang, Spesielle mapper, Filer i denne applikasjonen, Filer på denne enheten og så videre) for en ryddigere oversikt.
+- **Gruppert meny** — viser skjerminnhold gruppert etter kategorier (Rask tilgang, Spesielle mapper, Filer i denne applikasjonen, Filer på denne enheten og så videre) for en ryddigere oversikt.

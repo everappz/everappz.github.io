@@ -15,10 +15,10 @@ readingTime: 14
 Pe acest ecran, puteți accesa setările aplicației și o puteți actualiza la versiunea Premium. Rădăcina Setărilor este grupată în următoarele secțiuni:
 
 - **Achiziții și actualizări** — actualizare la Premium, restaurare achiziții, vizualizare actualizare software / "Ce este nou"
-- **Preferințe aplicație** — parolă, manager fișiere, editor etichete audio, Wi-Fi Drive, personalizare, setări fereastră (iPad/Mac), limbă
-- **Feedback și altele** — evaluați aplicația, trimiteți feedback, spuneți unui prieten, abonați-vă, descoperiți mai multe aplicații
+- **Preferințe aplicație** — editor de etichete audio, gestionare fișiere, Wi-Fi Drive, cod de acces, personalizare, fereastră (iPad/Mac), limbă
+- **Feedback și altele** — evaluați aplicația, trimiteți feedback, partajați această aplicație, știri și actualizări, obțineți mai multe aplicații
 - **Ajutor** — Centru de Ajutor, Ghid Utilizator, Cum Să, FAQ
-- **Legal și confidențialitate** — Termeni, Politică de Confidențialitate, Note Legale, Analize și colectarea datelor
+- **Aspecte legale și confidențialitate** — Termeni, Politică de Confidențialitate, Note Legale, Analize și colectarea datelor
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Settings Screen" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -42,10 +42,6 @@ De asemenea, puteți încerca să apăsați butonul "Restaurare Achiziții" din 
 
 Pentru a vă restaura achiziția pe noul dispozitiv, folosiți meniul **Achiziții -> Restaurare achiziții**. Veți vedea lista achizițiilor dvs. Dacă nu vedeți toate achizițiile, verificați dacă dispozitivul este conectat la același cont iTunes care a fost folosit pentru a face achizițiile și asigurați-vă că iCloud este activat.
 
-## Încercați Premium Gratuit
-
-Puteți actualiza la versiunea Premium gratuit, dar doar pentru o perioadă limitată, folosind acest meniu. Urmăriți pur și simplu o reclamă sau spuneți prietenilor despre această aplicație pentru a obține versiunea Premium gratuit.
-
 ## Achiziții
 
 Puteți restaura achizițiile anterioare din acest meniu. Dacă întâmpinați erori de activare, încercați să activați opțiunea "Restaurare Achiziții la Pornirea Aplicației."
@@ -66,7 +62,7 @@ Managerul de fișiere acceptă accesul la conturile de stocare în cloud conecta
   {{< ls-card title="" subtitle="Evertag Settings File Manager Screen" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Transferuri de fișiere
+### Tip de rețea pentru transferurile de fișiere
 
 Alegeți preferința de rețea la descărcarea fișierelor pe dispozitivul dvs. — doar Wi-Fi sau Wi-Fi și Date Celulare.
 
@@ -86,17 +82,25 @@ Puteți activa descărcările chiar și când aplicația rulează în fundal. Re
 
 Definiți directorul implicit de descărcare sau optați pentru a fi solicitat de fiecare dată să alegeți unde să salvați fișierele.
 
-### Afișați numele complete ale fișierelor
+### Afișați toate extensiile numelor de fișiere
 
 Activați această opțiune dacă trebuie să vizualizați numele complete ale fișierelor, inclusiv extensiile, în managerul de fișiere.
 
-### Miniaturi pentru fișiere
+### Tip de rețea pentru miniaturile fișierelor
 
-Alegeți dacă miniaturile fișierelor din stocarea în cloud sunt încărcate (și dacă datele celulare sunt permise), deschideți folderul de cache sau ștergeți miniaturile din cache pentru a elibera spațiu de stocare.
+Alegeți dacă miniaturile fișierelor din stocarea în cloud sunt încărcate doar prin Wi-Fi sau și prin date celulare.
 
-### Ștergeți fișierele temporare
+### Cache de miniaturi
 
-Goliți folderul de cache al aplicației pentru a recupera spațiu de stocare.
+Atingeți **Afișați în folder** pentru a deschide folderul în care sunt stocate miniaturile din cache.
+
+### Stocare miniaturi
+
+Atingeți **Ștergeți tot** pentru a șterge miniaturile din cache și a elibera spațiu de stocare.
+
+### Fișiere temporare
+
+Atingeți **Ștergeți tot** pentru a goli folderul de cache al aplicației și a recupera spațiu de stocare.
 
 ## Editor de etichete audio
 
@@ -123,13 +127,13 @@ Controlați modul în care aplicația actualizează metadatele pentru fișierele
 
 Decideți dacă copia locală descărcată a unui fișier cloud este ștearsă automat după editare sau păstrată pe dispozitivul dvs. pentru acces offline.
 
-### Butoanele ecranului principal
+### Butoanele de pe ecranul principal
 
 Alegeți ce acțiuni apar pe ecranul principal al editorului de etichete audio — Căutare automată etichete, Căutare manuală etichete, Căutare copertă album, Salvare copertă album, Normalizare codificare, Ștergere etichete audio — și dacă **Afișare etichete extinse** și **Editare fișiere simultan** sunt întotdeauna activate implicit.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-În această secțiune, puteți activa funcția WiFi Drive, care vă permite să transferați fișiere de pe computer pe acest dispozitiv folosind un browser web de pe desktop. Avem instrucțiuni detaliate despre cum să utilizați WiFi Drive [aici](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+În această secțiune, puteți activa funcția Wi-Fi Drive, care vă permite să transferați fișiere de pe computer pe acest dispozitiv folosind un browser web de pe desktop. Avem instrucțiuni detaliate despre cum să utilizați Wi-Fi Drive [aici](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalizare
 
@@ -139,10 +143,6 @@ Alegeți ce acțiuni apar pe ecranul principal al editorului de etichete audio �
   {{< ls-card title="" subtitle="Evertag Settings Personalization Screen" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Pictograma aplicației
-
-Alegeți o pictogramă alternativă pentru Ecranul de Start / Dock al aplicației sau păstrați cea implicită. Unele pictograme alternative fac parte din funcțiile de personalizare Premium.
-
 ### Schema de culori
 
 Personalizați tema interfeței de utilizator și activați modul întunecat aici. Când opțiunea implicită este selectată, aplicația își va adapta schema de culori în funcție de setările de aspect ale dispozitivului dvs.
@@ -151,23 +151,11 @@ Personalizați tema interfeței de utilizator și activați modul întunecat aic
 
 Personalizați modul în care elementele din listă sunt afișate, ceea ce este deosebit de util pentru dispozitivele cu ecrane mai mici. Puteți alege dacă aplicația ar trebui să ajusteze automat înălțimea în funcție de conținut sau să afișeze pictograme mai mici în celulele listei pentru a oferi mai mult spațiu pentru text.
 
-### Limita de încărcare a conținutului
-
-Setați numărul maxim de elemente pe care aplicația le încarcă pe pagină într-un folder (100, 500, 1000, 5000 sau fără limită). Paginarea menține încărcarea rapidă a folderelor; dezactivați limita dacă preferați să încărcați totul deodată.
-
-### Stilul meniului principal (iPad și Mac)
-
-Pe iPad și Mac, alegeți între un meniu principal simplu sau un meniu extensibil și grupat în bara laterală.
-
-### Stilul ecranului de fișiere locale
-
-Alegeți un aspect simplu sau grupat pentru ecranul Fișiere Locale.
-
 ### Stilul meniului contextual
 
 Selectați un stil pentru meniul contextual care apare când apăsați butonul 'Mai multe acțiuni' — meniu sistem sau foaia inferioară personalizată a aplicației.
 
-## Setări fereastră (iPad și Mac)
+## Fereastră (iPad și Mac)
 
 Pe iPad și Mac, decideți dacă ecranul ar trebui să rămână activ cât timp utilizați aplicația și configurați alte opțiuni la nivel de fereastră.
 
@@ -191,7 +179,7 @@ Aveți feedback sau aveți nevoie de asistență? Trimiteți feedback-ul dvs. ec
 
 Distribuiți această aplicație prietenilor dvs. și răspândiți vestea.
 
-## Descoperiți Mai Multe Aplicații
+## Obțineți mai multe aplicații
 
 Explorați celelalte aplicații ale noastre și descoperiți mai mult din colecția noastră.
 

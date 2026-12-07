@@ -24,7 +24,7 @@ Bluesound VAULT มีฮาร์ดไดรฟ์ภายในและท�
 
    ![แอปพลิเคชัน Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. เปิดหน้าจอ "การเชื่อมต่อ" และเลือกรายการเมนู "เชื่อมต่อบริการคลาวด์"
+4. เปิดหน้าจอ "การเชื่อมต่อ" และเลือกรายการเมนู "เชื่อมต่อกับที่เก็บข้อมูลบนคลาวด์"
 
    ![หน้าจอการเชื่อมต่อ Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

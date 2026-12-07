@@ -400,7 +400,7 @@ Audio dimainkan daripada fail tempatan anda, folder yang disambung, pustaka Muzi
 {{% /ls-details %}}
 
 {{% ls-details title="Boleh saya tonton video dalam aplikasi?" closed="true" %}}
-Ya. Ketik video untuk memainkannya skrin penuh. Everdisk menggunakan pemain video sistem terbina, jadi anda dapat kawalan yang biasa, termasuk AirPlay, Picture in Picture, dan kelajuan main balik.<br><br>
+Ya. Ketik video untuk memainkannya skrin penuh. Everdisk menggunakan pemain video sistem terbina, jadi anda dapat kawalan yang biasa, termasuk AirPlay, Gambar dalam Gambar, dan kelajuan main balik.<br><br>
 
 Video dimainkan daripada fail tempatan dan folder yang disambung anda, atau distrim terus daripada peranti yang anda sambung pada tab Peranti, jadi anda tidak perlu memuat turun keseluruhan fail dahulu.
 {{% /ls-details %}}

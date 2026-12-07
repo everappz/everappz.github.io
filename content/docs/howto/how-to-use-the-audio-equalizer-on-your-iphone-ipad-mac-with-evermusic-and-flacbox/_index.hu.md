@@ -36,10 +36,10 @@ Alkalmazásaink erős 10 sávos hangszínszabályzóval rendelkeznek, amely pont
 
 Nagyon egyszerű aktiválni és testre szabni a hangszínszabályzót alkalmazásainkban:
 
-1. Nyissa meg az **Audio lejátszó** képernyőt az Evermusic vagy Flacbox alkalmazásban.  
+1. Nyissa meg a **Hanglejátszó** képernyőt az Evermusic vagy Flacbox alkalmazásban.  
 2. Érintse meg a **hangszínszabályzó ikonját** a képernyő alján.  
 3. Kapcsolja be a felső kapcsolót a hangszínszabályzó aktiválásához.  
-   (Másik lehetőségként lépjen a **Beállítások > Audio lejátszó > Audio hangszínszabályzó** menüpontra)
+   (Másik lehetőségként lépjen a **Beállítások > Hanglejátszó > Hangszínszabályzó** menüpontra)
 
 4. Válasszon az előbeállítási lehetőségek közül a felugró menüben.
 
@@ -53,7 +53,7 @@ Nagyon egyszerű aktiválni és testre szabni a hangszínszabályzót alkalmazá
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Extra hangerő-növeléshez használja az **előerősítő** csúszkát.
+7. Extra hangerő-növeléshez használja az **Előerősítő** csúszkát.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 
@@ -72,7 +72,7 @@ A hangszínszabályzó képernyő bal felső sarkában érintse meg a **További
 
 Az Evermusic és Flacbox 22 beépített előbeállítást tartalmaz. A 10 sáv a következő frekvenciáknak felel meg: 32 Hz, 64 Hz, 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 4 kHz, 8 kHz és 16 kHz. Minden érték dB-ben van megadva.
 
-| Preset | 32 | 64 | 125 | 250 | 500 | 1k | 2k | 4k | 8k | 16k |
+| Előbeállítás | 32 | 64 | 125 | 250 | 500 | 1k | 2k | 4k | 8k | 16k |
 |--------|----|----|-----|-----|-----|----|----|----|----|----|
 | Acoustic | +5.0 | +4.9 | +4.0 | +1.1 | +2.2 | +1.8 | +3.5 | +4.1 | +3.6 | +2.2 |
 | Bass Booster | +5.5 | +4.3 | +3.5 | +2.5 | +1.3 | 0 | 0 | 0 | 0 | 0 |

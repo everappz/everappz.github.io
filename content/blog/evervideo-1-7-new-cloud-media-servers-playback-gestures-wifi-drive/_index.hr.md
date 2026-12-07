@@ -55,7 +55,7 @@ Ovo je velika stvar za fanove samohostiranog videa. Evervideo 1.7 pretvara vaš 
 - **Jellyfin** — **potpuno besplatan i open source** medijski poslužitelj (zajednička inačica Embyja). Rukuje filmovima, serijama, glazbom, knjigama i kućnim videom. Bez računa, bez telemetrije, bez pretplate. Prvi izbor za korisnike koji žele samohostirani streaming bez komercijalnih obaveza.
 - **Emby** — **freemium** medijski poslužitelj. Osnovni poslužitelj je besplatan; **Emby Premiere** je jednokratna ili godišnja kupnja koja otključava mobilne aplikacije, offline sinkronizaciju, Cinema Mode i još više. Evervideo se povezuje s besplatnim i Premiere bibliotekama.
 
-Bez obzira koji poslužitelj koristite, Evervideo streama cijelu vašu biblioteku — filmove, serije, kućne videozapise i ugrađene titlove — s video ekvalizatorom, podrškom za 360°, Picture-in-Picture, AirPlayem i Chromecastom.
+Bez obzira koji poslužitelj koristite, Evervideo streama cijelu vašu biblioteku — filmove, serije, kućne videozapise i ugrađene titlove — s video ekvalizatorom, podrškom za 360°, način Slika u slici, AirPlayem i Chromecastom.
 
 ### Novi mrežni protokoli: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Gledanje videozapisa u cijelom zaslonu trebalo bi biti bez napora. Evervideo 1.7
 
 ### Dvostruki dodir — skok naprijed ili natrag
 
-Dvaput dodirnite **desnu stranu** zaslona za **skok naprijed** za konfigurabilan broj sekundi. Dvaput dodirnite **lijevu stranu** za **skok natrag**. Interval (zadano: 10 sekundi) možete promijeniti u **Postavke → Reprodukcija → Interval skoka gestom** — odaberite bilo što između 5 sekundi (za fino traženje) i 60 sekundi (za preskakanje uvodnih špica).
+Dvaput dodirnite **desnu stranu** zaslona za **skok naprijed** za konfigurabilan broj sekundi. Dvaput dodirnite **lijevu stranu** za **skok natrag**. Interval (zadano: 10 sekundi) možete promijeniti u **Postavke → Multimedijski reproduktor → Personalizacija** pod **Preskočiti vrijeme unaprijed** i **Preskočiti vrijeme unatrag** — odaberite bilo što između 5 sekundi (za fino traženje) i 60 sekundi (za preskakanje uvodnih špica).
 
 Ovo je gesta koju će korisnici YouTubea i Netflixa odmah prepoznati, a sada je izvorna u Evervideu za bilo koji video, na bilo kojem izvoru.
 
@@ -172,7 +172,7 @@ Da. Evervideo 1.7 dodaje SFTP, FTP i NFS kao izvorne vrste veza. SFTP je preporu
 {{% /ls-details %}}
 
 {{% ls-details title="Kako povezati Evervideo s prilagođenim poslužiteljem koristeći SFTP?" closed="true" %}}
-Otvorite Evervideo, idite na karticu Povezivanja, odaberite SFTP i unesite naziv hosta ili IP poslužitelja, port (obično 22), korisničko ime i lozinku ili privatni SSH ključ. Evervideo će pregledavati vaše udaljene mape i streamati video datoteke izravno s end-to-end enkripcijom.
+Otvorite Evervideo, idite na karticu Veze, odaberite SFTP i unesite naziv hosta ili IP poslužitelja, port (obično 22), korisničko ime i lozinku ili privatni SSH ključ. Evervideo će pregledavati vaše udaljene mape i streamati video datoteke izravno s end-to-end enkripcijom.
 {{% /ls-details %}}
 
 {{% ls-details title="Podržava li Evervideo Internxt i Proton Drive?" closed="true" %}}
@@ -184,7 +184,7 @@ U reprodukciji videa u cijelom zaslonu, **dvaput dodirnite desnu stranu** za sko
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li promijeniti interval skoka pri dvostrukom dodiru?" closed="true" %}}
-Da. Idite na **Postavke → Reprodukcija → Interval skoka gestom** i odaberite vrijednost između 5 i 60 sekundi. Većina korisnika ga drži na 10 ili 15 sekundi.
+Da. Idite na **Postavke → Multimedijski reproduktor → Personalizacija**, zatim postavite **Preskočiti vrijeme unaprijed** i **Preskočiti vrijeme unatrag** na vrijednost između 5 i 60 sekundi. Većina korisnika ga drži na 10 ili 15 sekundi.
 {{% /ls-details %}}
 
 {{% ls-details title="Što je Wi-Fi Drive u Evervideu?" closed="true" %}}

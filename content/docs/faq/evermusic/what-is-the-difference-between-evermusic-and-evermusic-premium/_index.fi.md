@@ -32,11 +32,11 @@ Sovelluksen ilmainen versio tarjoaa kertaluonteisen elinikäisen sovelluksen sis
 
  Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä käyttäen iCloudia näiden tietojen synkronointiin. Jos sinulla on Premium-versio iOS-laitteellasi, varmista, että sinulla on uusin versio asennettuna ja että iCloud on käytössä. Käynnistä sovellus iOS:ssä ja odota yksi minuutti, jotta ostotietosi latautuvat iCloudiin.
 
-Voit myös kokeilla painaa Palauta ostot -painiketta sovelluksen Asetuksissa. Asenna sen jälkeen uusin sovellusversio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internetyhteys ja että käytät Macillasi samaa iCloud- ja App Store -tiliä, jota käytit iOS-laitteellasi. Odota yksi minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macillasi automaattisesti.
+Voit myös kokeilla painaa Palauta ostokset -painiketta sovelluksen Asetuksissa. Asenna sen jälkeen uusin sovellusversio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internetyhteys ja että käytät Macillasi samaa iCloud- ja App Store -tiliä, jota käytit iOS-laitteellasi. Odota yksi minuutti, jotta sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macillasi automaattisesti.
 
 ## Ostojen palautus
 
-Palauttaaksesi ostosi uudella laitteella käytä vain Palauta ostot -valikkoa. Näet luettelon ostoistasi. Jos et näe kaikkia ostojasi, tarkista, että laite on yhdistetty samaan iTunes-tiliin, jota käytettiin ostojen tekemiseen, ja varmista, että iCloud on käytössä.
+Palauttaaksesi ostosi uudella laitteella käytä vain Palauta ostokset -valikkoa. Näet luettelon ostoistasi. Jos et näe kaikkia ostojasi, tarkista, että laite on yhdistetty samaan iTunes-tiliin, jota käytettiin ostojen tekemiseen, ja varmista, että iCloud on käytössä.
 
 {{< figure
   src="/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/7.webp"
@@ -73,7 +73,7 @@ Sinisen ja punaisen välillä eroaa se, **miten ne on paketoitu App Storeen**, m
 
 - **Mac-yhteensopivuus.** Sininen Evermusic Free -Mac-sovellus on Universal ja tukee **sekä Apple Silicon- että Intel-Maceja**. Punainen Evermusic Pro on **vain Apple Silicon (M1 ja uudemmat)** — sitä ei voi asentaa Intel-Maceille. Jos sinä (tai kukaan perhejakoryhmässäsi) käytät edelleen Intel-Macia, valitse sininen Evermusic Free + Premium, jotta Mac-tuki on katettu.
 - **Hinta.** Koska Evermusic Pro (punainen) jättää pois Intel-Mac-käännöksen, sen App Store -hinta on **hieman alhaisempi** kuin vastaava Premium-sovelluksen sisäinen osto sinisessä sovelluksessa.
-- **Yksityisyys / analytiikka.** Evermusic Pro (punainen) **ei kerää lainkaan käyttäjän diagnostiikka- tai analytiikkatietoja** — analytiikka on täysin poistettu käytöstä käännöksessä, eikä käyttöönottovaihtoehtoa ole. Sininen Evermusic Free käyttää tavallisia analytiikan oletusasetuksia, jotka voit poistaa käytöstä milloin tahansa kohdassa **Asetukset → Analytiikka ja tiedonkeruu**.
+- **Yksityisyys / analytiikka.** Evermusic Pro (punainen) **ei kerää lainkaan käyttäjän diagnostiikka- tai analytiikkatietoja** — analytiikka on täysin poistettu käytöstä käännöksessä, eikä käyttöönottovaihtoehtoa ole. Sininen Evermusic Free käyttää tavallisia analytiikan oletusasetuksia, jotka voit poistaa käytöstä milloin tahansa kohdassa **Asetukset → Analytiikka ja tietojen keruu**.
 - **Sovellusten välinen osto.** Bundle ID:t eroavat sinisen ja punaisen välillä, joten sinisessä sovelluksessa aktivoitu Premium-osto **ei avaa punaista sovellusta ilmaiseksi**, eikä päinvastoin. Ostojen synkronointi toimii **saman värin sisällä** — sininen iOS ↔ sininen Mac iCloudin kautta, tai punainen kaikkien tuettujen laitteidensa välillä automaattisesti.
 
 ### Kumman minun pitäisi valita?
@@ -213,11 +213,11 @@ Kyllä. Perhejako toimii kaikkien Evermusic-ostojen ja -tilausten kanssa, joten 
 {{% /ls-details %}}
 
 {{% ls-details title="Päivitin Premiumiin iPhonellani, mutta Macini näyttää edelleen ilmaisen version. Miten korjaan tämän?" closed="true" %}}
-Premium jaetaan iPhonen ja Macin välillä iCloudin kautta. Varmista ensin, että molemmat laitteet käyttävät samaa Apple-tiliä ja että niissä on iCloud käytössä. Avaa iPhonellasi uusin Evermusic-versio ja odota noin minuutti, jotta ostosi latautuu iCloudiin. Voit myös napauttaa Palauta ostot -kohtaa Asetuksissa. Avaa sitten uusin versio Macillasi, muodosta internetyhteys ja odota noin minuutti. Premiumin pitäisi käynnistyä itsestään.
+Premium jaetaan iPhonen ja Macin välillä iCloudin kautta. Varmista ensin, että molemmat laitteet käyttävät samaa Apple-tiliä ja että niissä on iCloud käytössä. Avaa iPhonellasi uusin Evermusic-versio ja odota noin minuutti, jotta ostosi latautuu iCloudiin. Voit myös napauttaa Palauta ostokset -kohtaa Asetuksissa. Avaa sitten uusin versio Macillasi, muodosta internetyhteys ja odota noin minuutti. Premiumin pitäisi käynnistyä itsestään.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten palautan ostoni uudella laitteella?" closed="true" %}}
-Avaa sovelluksen Asetukset ja napauta Palauta ostot. Näet ostosi ja Premium käynnistyy uudelleen. Jos jokin osto puuttuu, varmista, että laite käyttää samaa Apple-tiliä, jolla teit ostoksen, ja että iCloud on käytössä.
+Avaa sovelluksen Asetukset ja napauta Palauta ostokset. Näet ostosi ja Premium käynnistyy uudelleen. Jos jokin osto puuttuu, varmista, että laite käyttää samaa Apple-tiliä, jolla teit ostoksen, ja että iCloud on käytössä.
 {{% /ls-details %}}
 
 {{% ls-details title="Jos asennan Evermusic Pron (punainen), avaako se Premiumin Evermusic Free -versiossa (sininen)?" closed="true" %}}

@@ -190,7 +190,7 @@ Puoi anche abilitare lo **scrobbling Last.fm** qui. Le statistiche di riproduzio
 
 Sia **Evermusic** che **Flacbox** ti permettono di aggiungere musica alla tua libreria e organizzarla per **tag dei metadati** come artisti, album, generi e compositori.
 
-Per iniziare, apri la sezione **Libreria musicale**. Scorri verso il basso fino a **Strumenti e preferenze** e tocca **Aggiungi musica**.
+Per iniziare, apri la sezione **Libreria**. Tocca il pulsante **Altre azioni** nell'angolo in alto a destra e scegli **Aggiungere file**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Libreria musicale Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}

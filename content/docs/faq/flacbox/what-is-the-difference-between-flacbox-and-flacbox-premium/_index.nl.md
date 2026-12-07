@@ -53,17 +53,6 @@ Zodra je je app hebt geüpgraded, zie je het Premium-statusscherm met details va
   width="600"
 >}}
 
-## Premium gratis proberen
-
-Daarnaast is er een tijdelijke mogelijkheid om "**Premium gratis te proberen**". Je kunt toegang krijgen tot deze functie via het menu "Premium gratis proberen". Door simpelweg een advertentie te bekijken of het woord over de app te verspreiden bij je vrienden, kun je de Premium-versie tijdens deze promotieperiode gratis ontgrendelen. Dit geeft je de kans om de premiumfuncties te ervaren zonder financiële verplichting.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Bevat advertenties die je muziekluisterervaring af en toe onderbreken.

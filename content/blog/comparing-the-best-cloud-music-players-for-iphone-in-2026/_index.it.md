@@ -100,7 +100,7 @@ Evermusic supporta Dropbox, Google Drive, OneDrive, Box, MEGA, pCloud, WebDAV, S
 {{% /ls-details %}}
 
 {{% ls-details title="Ho bisogno di un abbonamento per utilizzare un lettore musicale cloud?" closed="true" %}}
-Dipende dall'app. Spotify, Apple Music e Deezer richiedono abbonamenti mensili. Evermusic offre un livello gratuito e un acquisto Premium una tantum senza tariffe ricorrenti. Utilizzi il tuo archiviazione cloud personale per ospitare i tuoi file musicali.
+Dipende dall'app. Spotify, Apple Music e Deezer richiedono abbonamenti mensili. Evermusic offre un livello gratuito e un acquisto Premium una tantum senza tariffe ricorrenti. Utilizzi la tua archiviazione cloud personale per ospitare i tuoi file musicali.
 {{% /ls-details %}}
 
 {{% ls-details title="Qual è il miglior lettore musicale per l'ascolto offline su iPhone?" closed="true" %}}

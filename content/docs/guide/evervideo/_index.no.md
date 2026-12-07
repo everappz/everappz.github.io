@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Lær hvordan du bruker Evervideo — alt-i-ett skyvideoavspilleren for iPhone, iPad og Mac. Stream og last ned videoer fra iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA og S3 — pluss Plex, Jellyfin, Emby, Subsonic og Navidrome. Picture-in-Picture, primære og sekundære undertekster, lyd- og videoequalizer, RTSP IP-kamerastrømmer, Chromecast, AirPlay 2, maskinvareakselerert H.264 / HEVC-dekoding, integrering med Bilder og Apple Music, og en kompakt alltid-synlig avspiller.'
+description: 'Lær hvordan du bruker Evervideo — alt-i-ett skyvideoavspilleren for iPhone, iPad og Mac. Stream og last ned videoer fra iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA og S3 — pluss Plex, Jellyfin, Emby, Subsonic og Navidrome. Bilde-i-bilde, innebygde og eksterne undertekster, lyd- og videoequalizer, RTSP IP-kamerastrømmer, Chromecast, AirPlay 2, maskinvareakselerert H.264 / HEVC-dekoding, integrering med Bilder og Apple Music, og en kompakt alltid-synlig avspiller.'
 keywords: [
   "Evervideo guide", "Evervideo hvordan", "sky-videospiller iPhone", "videospiller Mac",
   "MKV-spiller iOS", "FFmpeg videospiller", "HEVC videospiller iPhone",
   "Picture-in-Picture video iPhone", "PiP videospiller iPad",
   "RTSP-spiller iPhone", "IP-kameravisning", "DLNA videospiller",
   "Plex-klient iPhone", "Jellyfin-klient iOS", "Emby-klient iPad",
-  "undertekstspiller iOS", "SRT VTT ASS undertekster", "sekundære undertekster iPhone",
+  "undertekstspiller iOS", "SRT VTT ASS undertekster",
   "video-equalizer iOS", "lyd-equalizer videospiller", "ekstern DAC video",
   "stream video fra Google Drive", "stream video fra Dropbox",
   "stream video fra OneDrive", "stream video fra iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "guide", "videospiller", "PiP", "undertekster", "RTSP", "sky
 
 Evervideo er en fullverdig skymediaspiller for iPhone, iPad og Mac som gjør enhver skylagringskonto, NAS eller medieserver om til ditt personlige mediebibliotek, uten behov for å laste opp noe på nytt og mens du beholder full kontroll over filene dine.
 
-Bygget på en tilpasset FFmpeg-basert spillermotor med maskinvareakselerert H.264- og HEVC-dekoding, spiller Evervideo praktisk talt alle moderne beholdere og kodeker — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS og den lange halen av FFmpeg-formater — i full kvalitet, med smart bufring for jevn strømming over Wi-Fi eller mobilnett. Picture-in-Picture holder videoen din på toppen av alle andre apper, den kompakte alltid-synlige avspilleren lar deg fortsette å se mens du blar gjennom biblioteket, og Chromecast og AirPlay 2 sender avspillingen til TV-en, HomePod eller høyttaleroppsettet ditt med ett trykk.
+Bygget på en tilpasset FFmpeg-basert spillermotor med maskinvareakselerert H.264- og HEVC-dekoding, spiller Evervideo praktisk talt alle moderne beholdere og kodeker — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS og den lange halen av FFmpeg-formater — i full kvalitet, med smart bufring for jevn strømming over Wi-Fi eller mobilnett. Bilde-i-bilde holder videoen din på toppen av alle andre apper, den kompakte alltid-synlige avspilleren lar deg fortsette å se mens du blar gjennom biblioteket, og Chromecast og AirPlay 2 sender avspillingen til TV-en, HomePod eller høyttaleroppsettet ditt med ett trykk.
 
 Evervideo kobler til en bemerkelsesverdig bred liste over kilder, alle fra én app:
 
@@ -49,7 +49,7 @@ Du kan velge videospor (multi-stream Blu-ray-rip), lydspor (kommentarspor, alter
 - **Valg av undertekstspor** perfekt for språklæring.
 - **Eksterne undertekstfiler** (`.srt`, `.vtt`, `.ass`, `.ssa`) lastet fra hvor som helst på enheten eller fra skyen.
 - **libass** for fullt stilt ASS / SSA-rendering.
-- **Per-spor og global skriftvalg** for undertekster.
+- Valg av **Skriftstørrelse for undertekster**.
 - **Valg av lydspor** velg dubbing, kommentar eller regissørspor.
 - **Valg av videospor** for filer med flere vinkler eller versjoner.
 
@@ -57,9 +57,9 @@ Du kan velge videospor (multi-stream Blu-ray-rip), lydspor (kommentarspor, alter
 
 To equalizer-er, side om side: en lyd-equalizer for å justere bass og diskant (med import / eksport av egne forhåndsinnstillinger), og en video-equalizer for å justere lysstyrke, kontrast, metning og fargetone (igjen med import / eksport). Begge motorene eksponerer også audiofil-kontroller: lydutgangssamplingsfrekvens, kanalantall, IO-buffervarighet og blandet modus — for brukere med eksterne DAC-er og hjemmekino-mottakere.
 
-### Kast, AirPlay og Picture-in-Picture
+### Kast, AirPlay og Bilde-i-bilde
 
-- **Picture-in-Picture (PiP):** fortsett å se mens du bruker andre apper.
+- **Bilde-i-bilde (PiP):** fortsett å se mens du bruker andre apper.
 - **AirPlay 2:** send video til Apple TV, HomePod eller en AirPlay 2-kompatibel høyttaler / TV.
 - **Google Chromecast:** kast direkte til en Chromecast eller Cast-kompatibel TV.
 - **Kompakt avspiller:** en vedvarende mini-avspiller på toppen av alle skjermer slik at du kan bla gjennom biblioteket uten å miste videoen.
@@ -70,7 +70,7 @@ Evervideo bruker offisielle SDK-er og OAuth-baserte pålogginger fra alle skylev
 
 ### Kom i gang med Evervideo
 
-Denne guiden tar deg gjennom alle deler av Evervideo på iPhone, iPad og Mac — fra tilkobling av skytjenester, browsing av biblioteket, nedlasting og overføring av filer, administrering av spillelister, til finjustering av mediespilleren, equalizer-er, undertekster og Picture-in-Picture. Bruk kortene nedenfor for å hoppe direkte til seksjonen du trenger.<br><br>
+Denne guiden tar deg gjennom alle deler av Evervideo på iPhone, iPad og Mac — fra tilkobling av skytjenester, browsing av biblioteket, nedlasting og overføring av filer, administrering av spillelister, til finjustering av mediespilleren, equalizer-er, undertekster og Bilde-i-bilde. Bruk kortene nedenfor for å hoppe direkte til seksjonen du trenger.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Denne guiden tar deg gjennom alle deler av Evervideo på iPhone, iPad og Mac —
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Spillelister" subtitle="Bygg spillelister fra sky, lokalt, Bilder eller Musikk-biblioteket, importer M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medieavspiller" subtitle="Picture-in-Picture, lyd- og videospor, undertekster, lyd + video-equalizer, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Medieavspiller" subtitle="Bilde-i-bilde, lyd- og videospor, undertekster, lyd + video-equalizer, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Innstillinger" subtitle="Lydmotor, videodekoder, undertekster, bibliotek, filbehandling, widgets, tilpasning, språk, sikkerhetskopi." >}}
 

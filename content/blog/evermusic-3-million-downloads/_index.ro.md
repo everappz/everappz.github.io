@@ -44,7 +44,7 @@ Redați sau descărcați muzică oricând fără a stoca totul pe dispozitiv.
 Evermusic funcționează și ca player de cărți audio cu funcții concepute pentru ascultare de lungă durată:
 
 - Salvarea automată a poziției de redare
-- Mai multe **semne de carte** pe fișier
+- Mai multe **marcaje** pe fișier
 - Controlul **vitezei de redare** (0,5x până la 2,0x)
 - **Temporizatoare de somn** (1 min până la 24 ore)
 - Modul de redare **oprire repetare**
@@ -72,7 +72,7 @@ Gestionați întreaga colecție audio direct în aplicație:
 
 - Redenumiți, mutați, ștergeți, încărcați și descărcați fișiere
 - Organizați foldere în orice stocare cloud conectată
-- Partajați fișiere cu alte aplicații folosind **Open In**
+- Partajați fișiere cu alte aplicații folosind **Deschideți în**
 
 ### Editor de taguri ID3
 

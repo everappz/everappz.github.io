@@ -74,7 +74,7 @@ Promotivni kod je poput zlatne karte koja vam omogućuje besplatno instaliranje 
 
 ## Kako koristiti promotivni kod za kupnje unutar aplikacije
 
-Slijedite iste korake iznad za iskorištavanje koda. Nakon toga otvorite aplikaciju i idite na **Postavke > Vrati kupnje** za aktiviranje premium sadržaja.
+Slijedite iste korake iznad za iskorištavanje koda. Nakon toga otvorite aplikaciju i idite na **Postavke > Vratiti kupnje** za aktiviranje premium sadržaja.
 
 ## Kako iskoristiti promotivni kod na Macu
 
@@ -88,7 +88,7 @@ Slijedite iste korake iznad za iskorištavanje koda. Nakon toga otvorite aplikac
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Zaslon za iskorištavanje koda na Macu" caption="Zaslon za iskorištavanje koda na Macu" width="600" >}}
 
-4. Otvorite aplikaciju i idite na **Postavke > Vrati kupnje** za otključavanje premium značajki.
+4. Otvorite aplikaciju i idite na **Postavke > Vratiti kupnje** za otključavanje premium značajki.
 
 Uživajte u svojoj besplatnoj aplikaciji ili nadogradnji unutar aplikacije!
 

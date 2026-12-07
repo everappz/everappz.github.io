@@ -87,7 +87,7 @@ Pre používateľov s vlastnými servermi, domácimi labs alebo všeobecnými NA
 - otvorte URL v ľubovoľnom desktopovom prehliadači (Safari, Chrome, Firefox, Edge), pretiahnite súbory hudby na stránku a sú nahrané priamo do zariadenia, alebo
 - pripojte zariadenie ako sieťové zdieľanie cez **Mac Finder** („Pripojiť k serveru…“) alebo **Windows File Explorer** (Pripojiť sieťový disk) pomocou WebDAV.
 
-Je to najrýchlejší spôsob, ako presunúť veľkú lokálnu hudobnú knižnicu do telefónu bez služieb tretích strán. Pozri [návod krok za krokom tu](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
+Je to najrýchlejší spôsob, ako presunúť veľkú lokálnu hudobnú knižnicu do telefónu bez služieb tretích strán. Pozrite [návod krok za krokom tu](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
 
 V Evermusic 8.6 Wi-Fi Drive získava:
 
@@ -112,7 +112,7 @@ Keď prehráte skladbu s časovo zarovnanými textami, widget zobrazí **aktuál
 
 Widget je ideálny pre používateľov, ktorí radi sledujú texty, kým telefón leží na stole, v stojane alebo na uzamknutej obrazovke počas dlhšej relácie počúvania. Hodí sa najmä k audioknihám a obsahu typu podcast, kde čítanie pomáha porozumeniu.
 
-Aktivujete ho dlhým podržaním Domovskej obrazovky, ťuknutím na **Upraviť > Pridať widget**, vyhľadaním **Evermusic** a výberom widgetu **Texty** v požadovanej veľkosti.
+Aktivujete ho dlhým podržaním Domovskej obrazovky, ťuknutím na **Upraviť > Pridať widget**, vyhľadaním **Evermusic** a výberom widgetu **Text piesne** v požadovanej veľkosti.
 
 ## Ďalšie vylepšenia
 
@@ -194,7 +194,7 @@ Otvorte Evermusic, prejdite na záložku Pripojenia, vyberte SFTP a zadajte host
 {{% /ls-details %}}
 
 {{% ls-details title="Čo je Wi-Fi Drive v Evermusic?" closed="true" %}}
-Wi-Fi Drive je vstavaná bezdrôtová funkcia prenosu súborov v Evermusic. Umožňuje vám nahrávať hudbu z počítača do iPhonu alebo iPadu cez lokálnu Wi-Fi sieť — bez iTunes, káblov alebo cloudového účtu. Môžete použiť ľubovoľný desktopový prehliadač alebo WebDAV klienta ako Mac Finder či Windows File Explorer. Pozri [úplný návod Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
+Wi-Fi Drive je vstavaná bezdrôtová funkcia prenosu súborov v Evermusic. Umožňuje vám nahrávať hudbu z počítača do iPhonu alebo iPadu cez lokálnu Wi-Fi sieť — bez iTunes, káblov alebo cloudového účtu. Môžete použiť ľubovoľný desktopový prehliadač alebo WebDAV klienta ako Mac Finder či Windows File Explorer. Pozrite [úplný návod Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/).
 {{% /ls-details %}}
 
 {{% ls-details title="Ako funguje nový widget textov?" closed="true" %}}

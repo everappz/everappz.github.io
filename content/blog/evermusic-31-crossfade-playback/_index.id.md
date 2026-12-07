@@ -30,7 +30,7 @@ Crossfade menghilangkan keheningan antar trek dengan memadukan akhir satu lagu k
 
 Anda dapat mengatur durasi crossfade dari **3 hingga 15 detik** atau menonaktifkannya sepenuhnya.
 
-`Settings → Audio Player → Crossfade Playback`
+`Pengaturan → Pemutar audio → Pemutaran silang lembut`
 
 ### Perpustakaan Musik yang Didesain Ulang
 
@@ -41,7 +41,7 @@ Antarmuka perpustakaan musik telah dibangun ulang untuk kecepatan dan kejelasan:
 - Urutkan berdasarkan Nama, Ukuran, Nomor Trek, Album, atau Artis
 - Sesuaikan **kecepatan pemindaian metadata** untuk menyeimbangkan performa dan daya tahan baterai
 
-`Settings → Music Library → Metadata Reading`
+`Pengaturan → Perpustakaan → Pemindaian metadata`
 
 ### Cadangan dan Pemulihan Perpustakaan Musik
 
@@ -51,7 +51,7 @@ Lindungi data musik Anda dengan cadangan satu ketukan:
 - Menyimpan satu file arsip ke penyimpanan cloud yang terhubung
 - Pulihkan semuanya dengan satu ketukan di perangkat apa pun
 
-`Settings → Backup & Restore`
+`Pengaturan → Cadangkan dan pulihkan`
 
 ### Antrean Pemutar Audio yang Ditingkatkan
 
@@ -80,7 +80,7 @@ Edit kredensial login untuk layanan cloud yang terhubung tanpa menghapus dan men
 
 **Editor Tag Audio** kini menangani koreksi metadata dengan lebih andal:
 
-- Gunakan aksi **Identifikasi** untuk memindai nama file dan memperbarui tag ID3 secara otomatis
+- Gunakan aksi **Cari tag audio secara otomatis** untuk memindai nama file dan memperbarui tag ID3 secara otomatis
 - Perbaiki metadata yang salah atau tambahkan informasi album yang hilang secara massal
 
 [Unduh Evermusic dari App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) dan coba fitur-fitur ini hari ini.
@@ -90,7 +90,7 @@ Edit kredensial login untuk layanan cloud yang terhubung tanpa menghapus dan men
 ## Pertanyaan yang Sering Diajukan
 
 {{% ls-details title="Apa itu pemutaran crossfade di Evermusic?" closed="true" %}}
-Pemutaran crossfade memadukan akhir satu trek ke awal trek berikutnya, menciptakan transisi yang mulus. Anda dapat mengatur durasi antara 3 dan 15 detik di Settings → Audio Player → Crossfade Playback.
+Pemutaran crossfade memadukan akhir satu trek ke awal trek berikutnya, menciptakan transisi yang mulus. Anda dapat mengatur durasi antara 3 dan 15 detik di Pengaturan → Pemutar audio → Pemutaran silang lembut.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mencadangkan daftar putar Evermusic ke penyimpanan cloud?" closed="true" %}}
@@ -102,7 +102,7 @@ Ya. Anda dapat menjelajahi perpustakaan iPod berdasarkan daftar putar, album, ar
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara memperbaiki tag lagu yang salah di Evermusic?" closed="true" %}}
-Gunakan Editor Tag bawaan dan ketuk aksi Identifikasi. Evermusic memindai nama file Anda dan memperbarui tag ID3 dengan metadata yang diperbaiki secara otomatis.
+Gunakan Editor Tag bawaan dan ketuk aksi Cari tag audio secara otomatis. Evermusic memindai nama file Anda dan memperbarui tag ID3 dengan metadata yang diperbaiki secara otomatis.
 {{% /ls-details %}}
 
 {{% ls-details title="Layanan cloud apa yang didukung Evermusic?" closed="true" %}}

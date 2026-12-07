@@ -8,7 +8,7 @@ keywords: ["pemain FLAC iPhone", "pemain muzik lossless", "pemain audio hi-res",
 tags: ["pemain FLAC", "audio Hi-Res", "main balik luar talian", "muzik awan", "audio DSD", "aplikasi Mac", "aplikasi iPhone", "audio USB iOS", "pengurus fail muzik", "penyama audio", "penyunting metadata", "pemain MP3", "pemain SMB", "muzik Chromecast", "pemain muzik CarPlay", "sokongan pelbagai format", "penstriman muzik", "pengurus perpustakaan audio"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Main balik Hi-Res FLAC/DSD/APE/ALAC, Penstriman awan (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Penyama audio dengan pratetap, Crossfade dan main balik tanpa jeda, Import/eksport senarai main M3U, Pemapar lirik, Penanda buku audio, Apple CarPlay, AirPlay dan Chromecast, Sokongan SMB/WebDAV/DLNA, Main balik pemacu kilat USB, Scrobbling Last.fm, Penyunting tag terbina dalam"
+features: "Main balik Hi-Res FLAC/DSD/APE/ALAC, Penstriman awan (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Penyama audio dengan pratetap, Main balik tanpa jeda, Import/eksport senarai main M3U, Pemapar lirik, Penanda buku audio, Apple CarPlay, AirPlay dan Chromecast, Sokongan SMB/WebDAV/DLNA, Main balik pemacu kilat USB, Scrobbling Last.fm, Penyunting tag terbina dalam"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,11 +116,11 @@ Ciri-ciri Lengkap
   {{< ls-feature-card title="Audio Lossless & Hi-Res" subtitle="Main format lossless dan hi-res seperti FLAC, ALAC, WAV, AIFF, APE, WV dan DSF (DSD), serta MP3, AAC, OGG dan OPUS, pada kadar sampel sehingga 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Muzik Tracker & MOD" subtitle="Main muzik tracker dan modul klasik secara natif, termasuk format MOD, XM, IT dan S3M dari dunia chiptune dan demoscene yang tidak dapat dibuka oleh kebanyakan pemain." icon="table" >}}
 
-  {{< ls-feature-card title="Enjin Audio" subtitle="Pilih daripada tiga enjin main balik: enjin sistem standard, enjin FFmpeg yang serba boleh, dan enjin BASS™ profesional yang membuka kesan, DSP dan visual." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Enjin Audio" subtitle="Pilih daripada tiga enjin main balik: enjin sistem standard, enjin FFmpeg yang serba boleh, dan enjin BASS™ profesional yang membuka kesan audio dan DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Kesan Audio" subtitle="Bentuk bunyi anda secara masa nyata dengan reverb, delay, echo, chorus, flanger, phaser, auto-wah, distortion, compressor dan crossfeed fon kepala yang semula jadi." icon="lightning-bolt" >}}
   {{< ls-feature-card title="Rantaian DSP" subtitle="Bina rantaian isyarat masa nyata anda sendiri daripada penapis profesional dan jalur EQ, saturation dan bit crusher, serta pemproses kreatif seperti tremolo dan lebar stereo." icon="chip" >}}
 
-  {{< ls-feature-card title="Penyama Audio" subtitle="Perhalusi bunyi anda dengan penyama berbilang jalur, pratetap genre siap sedia, kawalan manual, dan gandaan praamplifier untuk mengukuhkan trek perlahan tanpa keratan." icon="adjustments" >}}
+  {{< ls-feature-card title="Penyama Audio" subtitle="Perhalusi bunyi anda dengan penyama berbilang jalur, pratetap genre siap sedia, kawalan manual, dan gandaan prapenguat untuk mengukuhkan trek perlahan tanpa keratan." icon="adjustments" >}}
   {{< ls-feature-card title="Pengvisual Muzik" subtitle="Saksikan visual animasi skrin penuh yang bertindak balas secara langsung terhadap muzik anda, memilih daripada perpustakaan pratetap yang besar atau membiarkannya berkitar automatik." icon="sparkles" >}}
   {{< ls-feature-card title="Kawalan Main Balik" subtitle="Laras kelajuan main balik tanpa menukar pic, simpan dan pulihkan baris gilir dan kedudukan anda, dan gunakan pemasa tidur, rawak, ulang serta main latar belakang." icon="play" >}}
 
@@ -141,7 +141,7 @@ Ciri-ciri Lengkap
   {{< ls-feature-card title="Penyunting Tag ID3" subtitle="Betulkan metadata yang salah atau hilang dengan penyunting tag ID3 terbina dalam, mengemas kini tajuk, artis, album, genre dan lagi dalam beberapa ketikan sahaja." icon="pencil-alt" >}}
 
   {{< ls-feature-card title="Carian Lanjutan" subtitle="Cari mana-mana lagu, artis atau album dengan cepat merentasi seluruh koleksi anda dengan carian pintar dan pantas yang dibina untuk perpustakaan muzik yang sangat besar." icon="search" >}}
-  {{< ls-feature-card title="Akses Pantas" subtitle="Kembali terus kepada perkara penting dengan Baru Dimainkan, Kegemaran dan Penanda Buku, memastikan trek pilihan anda sentiasa hanya satu ketikan sahaja." icon="clock" >}}
+  {{< ls-feature-card title="Akses Pantas" subtitle="Kembali terus kepada perkara penting dengan Baru Dimainkan, Kegemaran dan Penanda buku, memastikan trek pilihan anda sentiasa hanya satu ketikan sahaja." icon="clock" >}}
   {{< ls-feature-card title="Lirik & Ulasan" subtitle="Lihat lirik berjadual dan nota lagu dalam setiap trek semasa ia dimainkan, dan tambah widget Lirik ke Skrin Utama anda untuk akses pantas sepintas lalu." icon="annotation" >}}
 
   {{< ls-feature-card title="Widget" subtitle="Tambah widget Skrin Utama yang menunjukkan baris gilir main balik anda dan membolehkan anda kembali terus, menyambung dari tempat terakhir anda berhenti." icon="view-grid" >}}
@@ -178,7 +178,7 @@ Reka Bentuk Intuitif
     title="Penyama Audio" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="Penyama tersuai dengan pratetap, peningkatan bes dan praamplifier untuk bunyi yang lebih baik." 
+    subtitle="Penyama tersuai dengan pratetap, peningkatan bes dan prapenguat untuk bunyi yang lebih baik." 
     icon="adjustments"
   >}}
 
@@ -316,19 +316,19 @@ Anda boleh melaraskan kelajuan imbasan untuk pemuatan lebih cepat, walaupun ia m
 Pembaca metadata **tidak mengubah suai** fail audio asal anda dalam awan atau storan tempatan. Jika anda ingin menyunting tag, gunakan penyunting tag terbina dalam dari menu pilihan fail.<br><br>
 
 Jika penyegerakan latar belakang diaktifkan, pembaca metadata akan terus berjalan walaupun aplikasi berada di latar belakang, tetapi perlu diingat bahawa iOS mungkin menangguhkannya jika ia menggunakan terlalu banyak tenaga.<br>
-Untuk perpustakaan besar, disyorkan untuk menyegerakkan metadata pada versi desktop dan menggunakan ciri **sandaran & pemulihan data** untuk memindahkannya ke peranti mudah alih anda.<br><br>
+Untuk perpustakaan besar, disyorkan untuk menyegerakkan metadata pada versi desktop dan menggunakan ciri **sandaran dan pemulihan** untuk memindahkannya ke peranti mudah alih anda.<br><br>
 
 Gunakan tindakan **'Muat semula metadata'** untuk memaksa penyegaran metadata penuh merentasi perpustakaan anda.<br><br>
 
-**Penyegerakan Muzik Dalam Talian**<br>
+**Imbasan storan awan**<br>
 Penyegerakan dalam talian membolehkan anda menambah muzik dari storan awan ke perpustakaan anda secara automatik.<br>
-Pergi ke **Tetapan Perpustakaan Muzik → Folder penyegerakan**, pilih folder untuk diimbas dan aplikasi akan mencari dan menambah fail audio yang disokong.<br><br>
+Pergi ke **Tetapan → Perpustakaan → Imbasan storan awan → Folder awan**, pilih folder untuk diimbas dan aplikasi akan mencari dan menambah fail audio yang disokong.<br><br>
 
-Penyegerakan dalam talian berfungsi **hanya apabila aplikasi aktif**, jadi sebaiknya biarkan aplikasi terbuka, disambungkan ke kuasa dan aktifkan **"Skrin sentiasa aktif"** dalam tetapan untuk penyegerakan lebih cepat.<br>
-Anda juga boleh melakukan ini pada desktop dan kemudian memindahkan perpustakaan ke mudah alih menggunakan sandaran & pemulihan.<br>
+Penyegerakan dalam talian berfungsi **hanya apabila aplikasi aktif**, jadi sebaiknya biarkan aplikasi terbuka, disambungkan ke kuasa dan aktifkan **"Halang kunci skrin"** dalam tetapan untuk penyegerakan lebih cepat.<br>
+Anda juga boleh melakukan ini pada desktop dan kemudian memindahkan perpustakaan ke mudah alih menggunakan sandaran dan pemulihan.<br>
 Kekerapan penyegerakan boleh dikonfigurasi (cth. "serta-merta" memulakan penyegerakan setiap kali aplikasi dibuka).
 
-**Penyegerakan Muzik Luar Talian**<br>  
+**Imbasan storan setempat**<br>  
 Ini mengimbas semua folder dalam direktori **Documents** aplikasi dan menambah fail tempatan yang disokong ke perpustakaan muzik.<br>
 Fail di luar kotak pasir aplikasi (disebabkan keselamatan iOS/macOS) mesti ditambah secara manual.<br>
 Jalankan penyegerakan luar talian secara berkala untuk memastikan perpustakaan sentiasa terkini dengan fail tempatan anda.<br><br>
@@ -338,7 +338,7 @@ Mengaktifkan mod luar talian untuk mana-mana album, artis, genre, senarai main a
 Ia disimpan di bawah bahagian **Folder Luar Talian**.<br><br>
 
 Fail baharu yang ditambah ke folder jauh yang sama akan dimuat turun secara automatik.<br>
-Untuk **menyegerak semula secara manual**, ketik menu tiga titik dan pilih **"Segerakkan"**.<br><br>
+Untuk **menyegerak semula secara manual**, ketik menu tiga titik dan pilih **"Selaraskan"**.<br><br>
 
 Anda juga boleh menyesuaikan **selang masa tamat penyegerakan** dalam tetapan untuk lebih kawalan terhadap tingkah laku penyegerakan dan memastikan muzik luar talian anda kekal terkini.<br><br>
 
@@ -356,7 +356,7 @@ Lancarkan Flacbox dengan mengetik ikonnya pada skrin utama peranti anda.<br><br>
 
 **Sambungkan Perkhidmatan Awan Anda**<br>
 • Buka tab **Sambungan**.<br>
-• Pilih **Sambung perkhidmatan awan** dari menu.<br>
+• Pilih **Sambungkan storan awan** dari menu.<br>
 • Pilih perkhidmatan awan yang dikehendaki dari senarai.<br>
 • Masukkan kelayakan anda dan ketik **Selesai**.<br><br>
 
@@ -377,22 +377,22 @@ Anda mempunyai dua pilihan untuk menambah muzik ke Flacbox: penambahan manual at
 • Untuk menjadikan trek tersedia luar talian, gunakan pengurus muat turun terbina dalam atau aktifkan mod luar talian.<br><br>
 
 **Penyegerakan Automatik**<br>
-• Pergi ke **Tetapan Perpustakaan Muzik**.<br>
-• Pilih **Folder penyegerakan** untuk mengaktifkan penyegerakan automatik.<br>
+• Pergi ke tetapan **Perpustakaan**.<br>
+• Pilih **Imbasan storan awan** untuk mengaktifkan penyegerakan automatik.<br>
 • Aplikasi mengimbas folder yang dipilih, mengenal pasti fail audio dan mengintegrasikannya ke dalam perpustakaan anda.<br><br>
 
 **Terokai Perpustakaan Muzik Anda**<br>
 • Disusun mengikut jenis sumber dan tag muzik.<br>
-• Bahagian: Muzik dalam talian, Muzik luar talian, Fail tempatan, dll.<br>
+• Bahagian: Fail dalam talian, Muzik luar talian, Fail tempatan, dll.<br>
 • Kategori: Lagu, Album, Artis, Genre, Komposer.<br>
 • Gunakan **Carian** untuk mencari trek dengan cepat.<br><br>
 
 **Sesuaikan Tetapan Anda**<br>
-• Ketik butang tiga titik untuk mengakses **Lebih tindakan** dan **Tetapan**.<br>
+• Ketik butang tiga titik untuk mengakses **Lebih banyak tindakan** dan **Tetapan**.<br>
 • Laraskan penyegerakan metadata, peribadian, pilihan kulit album, senarai main, terkini dan kegemaran.<br><br>
 
 **Nikmati Muzik Anda**<br>
-Setelah muzik anda disusun, gunakan bar alat atas untuk tindakan pantas seperti **Carian**, **Main Semua**, **Rawak** dan **Sambung Main Balik**.<br><br>
+Setelah muzik anda disusun, gunakan bar alat atas untuk tindakan pantas seperti **Carian**, **Main Semua**, **Main semua secara rawak** dan **Teruskan main balik**.<br><br>
 
 **Ketahui Lebih Lanjut**<br>
 Terokai tutorial dalam aplikasi atau lawati panduan ini:<br><br>
@@ -423,7 +423,7 @@ Anda juga boleh memutuskan sambungan akaun awan yang disambungkan dalam aplikasi
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya membuat senarai main pada Flacbox?" closed="true" %}}
-- Buka bahagian Senarai Main.<br>
+- Buka bahagian Senarai main.<br>
 - Ketik butang "+" atau butang "..." di penjuru kanan atas dan pilih "Senarai Main Baharu."<br>
 - Masukkan nama untuk senarai main dan ketik "Simpan." Dialog "Tambah Lagu" akan muncul.<br>
 - Pilih trek yang ingin anda tambahkan ke senarai main.<br><br>
@@ -439,7 +439,7 @@ Pada masa ini, aplikasi menyokong perkhidmatan awan paling popular: iCloud Drive
 
 {{% ls-details title="Bagaimana saya boleh menggunakan penyama?" closed="true" %}}
 - Buka Skrin Pemain Audio.<br>
-- Ketik ikon "Penyama" di bahagian bawah skrin.<br>
+- Ketik ikon "Penyama suara" di bahagian bawah skrin.<br>
 - Hidupkan kawalan suis togol di penjuru kanan atas pada skrin penyama untuk mengaktifkan penyama.<br>
 - Pilih salah satu pratetap yang tersedia (rock, pop, dance, disco..) atau tukar peluncur penyama untuk membina pratetap anda sendiri.<br><br>
 
@@ -450,13 +450,13 @@ Tutorial penuh tersedia di sini:<br>
 {{% ls-details title="Bagaimana saya mengaktifkan mod luar talian dalam Flacbox?" closed="true" %}}
 - Sambungkan Perkhidmatan Awan:<br>
  • Pergi ke tab "Sambungan".<br>
- • Pilih "Sambung perkhidmatan awan" dan ikuti arahan untuk menyambungkan perkhidmatan yang dikehendaki.<br><br>
+ • Pilih "Sambungkan storan awan" dan ikuti arahan untuk menyambungkan perkhidmatan yang dikehendaki.<br><br>
 
 - Navigasi ke Folder Muzik:<br>
  • Buka perkhidmatan awan yang disambungkan dan cari folder muzik anda.<br><br>
 
 - Aktifkan Mod Luar Talian:<br>
- • Ketik butang "Lebih tindakan" di sebelah nama folder.<br>
+ • Ketik butang "Lebih banyak tindakan" di sebelah nama folder.<br>
  • Pilih "Aktifkan mod luar talian."<br><br>
 
 - Muat Turun Kandungan:<br>
@@ -466,11 +466,11 @@ Tutorial penuh tersedia di sini:<br>
  • Aplikasi akan terus mengimbas perubahan. Fail baharu yang ditambah ke folder dalam talian akan dimuat turun secara automatik.<br><br>
 
 - Konfigurasikan Tamat Masa Imbasan:<br>
- • Pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Selang masa" untuk menetapkan kekerapan imbasan.<br><br>
+ • Pergi ke "Tetapan" > "Pengurus Fail" > "Selang penyegerakan folder luar talian" untuk menetapkan kekerapan imbasan.<br><br>
 
 - Penyegerakan Manual:<br>
- • Untuk menyegerak secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang disegerakkan."<br>
- • Ketik "Lebih tindakan" dan pilih "Mulakan penyegerakan."<br><br>
+ • Untuk menyegerak secara manual, pergi ke "Tetapan" > "Pengurus fail" > "Folder luar talian" > "Folder luar talian yang diselaraskan."<br>
+ • Ketik "Lebih banyak tindakan" dan pilih "Mulakan penyegerakan."<br><br>
 
 [Baca lebih lanjut](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
@@ -479,13 +479,13 @@ Tutorial penuh tersedia di sini:<br>
 Setelah anda memasang aplikasi, buka skrin "Fail Tempatan" dan tatal ke bahagian "Fail pada iPhone ini". Dari situ, pilih "Buka fail..." jika anda perlu memilih beberapa fail audio atau "Buka folder..." jika anda ingin memilih folder muzik. Aplikasi akan mengimbas kandungan folder dan semua fail audio yang ditemui akan dipilih. Navigasi ke folder muzik anda, ketik "Buka" untuk mengesahkan pilihan anda dan fail akan ditambah ke baris gilir pemain. Fail ini akan dimainkan terus dari lokasi yang dipilih tanpa disalin ke bundle aplikasi.<br><br>
 
 **Menambah Folder ke Kegemaran untuk Akses Pantas**<br>
-Mudahkan proses dengan menambah folder pada peranti anda ke kegemaran. Dengan cara ini, anda tidak perlu mengulangi langkah setiap kali ingin memainkan muzik. Buka skrin "Fail Tempatan", tatal ke bahagian "Akses Pantas" dan ketik "Kegemaran" untuk mengakses skrin "Fail Kegemaran". Ketik butang lebih tindakan (tiga titik) di penjuru kanan atas dan pilih "Tambah Folder". Navigasi ke folder yang dikehendaki dan ketik "Buka" untuk mengesahkan. Folder anda akan ditambah ke "Fail Kegemaran", memberikan akses pantas ke muzik anda.<br><br>
+Mudahkan proses dengan menambah folder pada peranti anda ke kegemaran. Dengan cara ini, anda tidak perlu mengulangi langkah setiap kali ingin memainkan muzik. Buka skrin "Fail Tempatan", tatal ke bahagian "Akses cepat" dan ketik "Kegemaran" untuk mengakses skrin "Fail Kegemaran". Ketik butang lebih tindakan (tiga titik) di penjuru kanan atas dan pilih "Tambah Folder". Navigasi ke folder yang dikehendaki dan ketik "Buka" untuk mengesahkan. Folder anda akan ditambah ke "Fail Kegemaran", memberikan akses pantas ke muzik anda.<br><br>
 
 **Mengimport Fail Tempatan ke Perpustakaan Muzik**<br>
-Jika anda lebih suka menyusun fail tempatan dalam perpustakaan muzik anda, buka skrin "Perpustakaan Muzik", ketik butang tiga titik di penjuru kanan atas dan pilih "+ Tambah Muzik". Pilih item menu "Fail Tempatan", tatal ke bahagian "Fail pada iPhone ini" dan ketik "Buka Fail...". Pilih fail yang ingin anda tambah dan ketik "Buka" untuk mengesahkan. Aplikasi akan mengimbas fail yang dipilih dan menambahnya ke perpustakaan muzik anda, menyusunnya mengikut metadata seperti artis, album dan genre.<br><br>
+Jika anda lebih suka menyusun fail tempatan dalam perpustakaan muzik anda, buka skrin "Perpustakaan", ketik butang tiga titik di penjuru kanan atas dan pilih "+ Tambah Muzik". Pilih item menu "Fail Tempatan", tatal ke bahagian "Fail pada iPhone ini" dan ketik "Buka Fail...". Pilih fail yang ingin anda tambah dan ketik "Buka" untuk mengesahkan. Aplikasi akan mengimbas fail yang dipilih dan menambahnya ke perpustakaan muzik anda, menyusunnya mengikut metadata seperti artis, album dan genre.<br><br>
 
 **Menambah Fail Tempatan ke Senarai Main**<br>
-Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai Main" dan ketik butang lebih di penjuru kanan atas. Pilih "+ Senarai Main Baharu", masukkan nama untuk senarai main baharu anda dan pada skrin seterusnya, pilih pilihan "Fail Tempatan". Tatal ke bahagian "Fail pada iPhone ini" dan ketik "Buka Fail...". Pilih fail audio yang ingin anda tambah dan ketik "Buka" untuk mengesahkan. Fail akan ditambah ke senarai main anda, di mana anda boleh menukar susunan lagu dan melakukan tindakan lain menggunakan butang lebih.<br><br>
+Untuk menambah fail tempatan ke senarai main, buka skrin "Senarai main" dan ketik butang lebih di penjuru kanan atas. Pilih "+ Senarai Main Baharu", masukkan nama untuk senarai main baharu anda dan pada skrin seterusnya, pilih pilihan "Fail Tempatan". Tatal ke bahagian "Fail pada iPhone ini" dan ketik "Buka Fail...". Pilih fail audio yang ingin anda tambah dan ketik "Buka" untuk mengesahkan. Fail akan ditambah ke senarai main anda, di mana anda boleh menukar susunan lagu dan melakukan tindakan lain menggunakan butang lebih.<br><br>
 
 Dengan langkah mudah ini, anda boleh membuka potensi penuh iPhone dan Mac anda sebagai platform terbaik untuk menikmati koleksi muzik tempatan anda.<br><br>
 
@@ -493,15 +493,15 @@ Dengan langkah mudah ini, anda boleh membuka potensi penuh iPhone dan Mac anda s
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana saya boleh menyambung semula senarai main dari tempat saya berhenti?" closed="true" %}}
-Pertama, pastikan "Simpan Keadaan Pemain Audio" diaktifkan dalam Tetapan > Pemain Audio > Umum. Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah seni karya album: "Carian", "Sambung Main Balik", "Main Semua" dan "Rawak Semua". Ketik "Sambung Main Balik" untuk menyambung semula senarai main dari keadaan dan kedudukan media terakhir yang disimpan.
+Pertama, pastikan "Simpan baris gilir main balik" dan "Simpan kedudukan main balik" diaktifkan dalam Tetapan > Pemain Audio > Umum. Apabila anda beralih ke senarai main lain dan kembali, anda akan melihat empat tindakan pada bar alat atas di bawah seni karya album: "Carian", "Teruskan main balik", "Main Semua" dan "Main semua secara rawak". Ketik "Teruskan main balik" untuk menyambung semula senarai main dari keadaan dan kedudukan media terakhir yang disimpan.
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana untuk melihat lirik lagu dalam Flacbox?" closed="true" %}}
 Anda boleh melihat lirik terbenam untuk trek dalam aplikasi dengan **mengikuti langkah berikut**:<br>
 1. Mulakan memainkan fail audio dengan mengetiknya.<br>
 2. Buka pemain audio skrin penuh.<br>
-3. Ketik butang "Lebih Tindakan" di penjuru kanan atas untuk melihat menu tindakan tambahan.<br>
-4. Pilih item menu "Lihat Ulasan".<br>
+3. Ketik butang "Lebih banyak tindakan" di penjuru kanan atas untuk melihat menu tindakan tambahan.<br>
+4. Pilih item menu "Lirik".<br>
 5. Pada skrin ulasan trek, anda mempunyai tiga mod yang boleh anda tukar dengan menatal ke kanan: Ulasan, Lirik Terbenam dan Fail LRC.<br><br>
 
 **Mod**:<br>
@@ -515,7 +515,7 @@ Anda boleh melihat lirik terbenam untuk trek dalam aplikasi dengan **mengikuti l
 {{% ls-details title="Bagaimana saya memindahkan muzik ke Flacbox dari komputer saya?" closed="true" %}}
 Anda boleh menyambungkan komputer atau NAS peribadi anda menggunakan protokol SMB, WebDAV atau DLNA. Sebagai alternatif, gunakan iTunes File Sharing untuk memindahkan muzik.<br><br>
 
-Untuk menyambungkan komputer menggunakan protokol SMB ketik "Sambung perkhidmatan awan" → SMB. Masukkan alamat IP komputer dan nama folder kongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-kongsi, masukkan log masuk dan kata laluan dan ketik "Selesai". Jika sambungan anda berjaya anda akan melihat storan yang disambungkan dalam bahagian "Perkhidmatan awan".<br><br>
+Untuk menyambungkan komputer menggunakan protokol SMB ketik "Sambungkan storan awan" → SMB. Masukkan alamat IP komputer dan nama folder kongsi dalam medan URL menggunakan format smb://alamat-ip-komputer/nama-folder-kongsi, masukkan log masuk dan kata laluan dan ketik "Selesai". Jika sambungan anda berjaya anda akan melihat storan yang disambungkan dalam bahagian "Storan awan".<br><br>
 
 Tutorial penuh tersedia di sini:<br>
 [Pindahkan fail anda dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -547,7 +547,7 @@ Setelah anda menambah akaun rangkaian anda boleh memuat turun muzik anda dari aw
 – Pilih fail yang ingin anda muat turun dan ketik butang "Muat turun".<br><br>
 
 **Untuk mengaktifkan mod luar talian untuk Artis/Senarai Main/Album/Genre**<br>
-– Buka Skrin Artis/Album/Senarai Main/Genre<br>
+– Buka Skrin Artis/Album/Senarai main/Genre<br>
 – Ketik kotak semak "Mod luar talian"<br>
 – Artis/Album/Senarai Main/Genre Luar Talian akan muncul dalam bahagian "Muzik luar talian" perpustakaan muzik<br><br>
 
@@ -572,9 +572,9 @@ Ya, Flacbox boleh digunakan sebagai pemain buku audio yang berkuasa.<br><br>
 • Untuk **fail awan**, sambungkan perkhidmatan seperti iCloud Drive, Google Drive, Dropbox dan lain-lain dalam aplikasi Flacbox untuk mengakses buku audio anda dari jauh.<br><br>
 
 **Ciri Main Balik**<br>
-• Navigasi ke buku audio anda melalui **Perpustakaan Muzik** atau **Fail Tempatan**.<br>
+• Navigasi ke buku audio anda melalui **Perpustakaan** atau **Fail Tempatan**.<br>
 • Flacbox menyokong **main, jeda, langkau** dan **kelajuan main balik boleh laras**.<br>
-• Anda boleh mengaktifkan butang **Masa Langkau** dalam tetapan untuk navigasi pantas.<br>
+• Anda boleh mengaktifkan butang **Langkau masa ke hadapan** dan **Langkau masa ke belakang** dalam tetapan untuk navigasi pantas.<br>
 • Cipta **Penanda buku Audio** untuk menyimpan tempat anda.<br>
 • Gunakan **Sambung Main Balik** untuk menyambung semula dari tempat anda berhenti.<br><br>
 
@@ -593,13 +593,13 @@ Flacbox menyediakan penyelesaian lengkap untuk peminat buku audio pada iPhone, i
 Ya, Flacbox menyokong sambungan NAS menggunakan protokol **SMB**, **WebDAV** dan **DLNA**.<br><br>
 
 **Untuk menyambungkan NAS menggunakan protokol SMB:**<br>
-• Ketik **"Sambung perkhidmatan awan" → SMB**.<br>
+• Ketik **"Sambungkan storan awan" → SMB**.<br>
 • Masukkan alamat IP pelayan NAS dan nama folder kongsi dalam format ini: `smb://ip-anda/folder-kongsi`<br>
 • Pilih versi protokol: **Auto**, **SMB1** atau **SMB2**.<br>
 • Masukkan log masuk dan kata laluan anda (jika diperlukan).<br>
 • Ketik **"Selesai"**.<br><br>
 
-Jika sambungan berjaya, anda akan melihat NAS anda dalam bahagian **Perkhidmatan awan**.<br>
+Jika sambungan berjaya, anda akan melihat NAS anda dalam bahagian **Storan awan**.<br>
 [Baca tutorial penuh](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Untuk menyambung melalui protokol WebDAV:**<br>
@@ -625,7 +625,7 @@ Jika sambungan berjaya, anda akan melihat NAS anda dalam bahagian **Perkhidmatan
 
 **Sambungkan Perkhidmatan Awan Anda**<br>
 • Buka tab **Sambungan**.<br>
-• Pilih **Sambung perkhidmatan awan** dari menu.<br>
+• Pilih **Sambungkan storan awan** dari menu.<br>
 • Pilih perkhidmatan awan yang dikehendaki dari senarai.<br>
 • Masukkan kelayakan anda dan ketik **Selesai**.<br><br>
 
@@ -646,8 +646,8 @@ Anda boleh menambah muzik secara manual atau automatik menggunakan folder penyeg
 • Untuk menjadikan trek tersedia luar talian, gunakan pengurus muat turun atau aktifkan **Mod luar talian**.<br><br>
 
 **Penyegerakan Automatik**<br>
-• Buka **Tetapan Perpustakaan Muzik**.<br>
-• Pilih **Folder penyegerakan** untuk menghidupkan penyegerakan automatik.<br>
+• Buka tetapan **Perpustakaan**.<br>
+• Pilih **Imbasan storan awan** untuk menghidupkan penyegerakan automatik.<br>
 • Aplikasi mengimbas folder yang dipilih dan menambah fail audio yang disokong ke perpustakaan anda.<br><br>
 
 **Terokai Perpustakaan Muzik Anda**<br>
@@ -733,7 +733,7 @@ Untuk menggunakan CarPlay, pastikan Siri diaktifkan dan iPhone anda disambungkan
 
 {{< ls-feature-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Perpustakaan Muzik" subtitle="Urus dan cari trek mengikut artis, album atau genre." >}}
 
-{{< ls-feature-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Senarai Main" subtitle="Cipta dan susun senarai main untuk sebarang suasana atau acara." >}}
+{{< ls-feature-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Senarai main" subtitle="Cipta dan susun senarai main untuk sebarang suasana atau acara." >}}
 
 {{< ls-feature-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Fail Tempatan" subtitle="Sunting dan mainkan muzik luar talian dengan pengurus fail terbina dalam." >}}
 

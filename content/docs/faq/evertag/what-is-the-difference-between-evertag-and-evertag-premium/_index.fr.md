@@ -58,7 +58,7 @@ Une fois que vous avez mis à niveau votre application, vous verrez l'écran de 
 - Favoris illimités
 - Recherches de tags illimitées
 - Recherches de pochettes d'album illimitées
-- Personnalisation complète de l'interface, y compris l'icône et le thème
+- Personnalisation complète de l'interface, y compris les thèmes
 
 | Description de la fonctionnalité                                             | Evertag Free | Evertag Premium |
 |------------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Une fois que vous avez mis à niveau votre application, vous verrez l'écran de 
 | Fichiers que vous pouvez marquer comme favoris                               | 10           | Illimité        |
 | Recherches automatiques quotidiennes de tags audio (MusicBrainz)             | 20           | Illimité        |
 | Recherches automatiques quotidiennes de pochettes d'album                    | 20           | Illimité        |
-| Personnalisation complète (icône d'application personnalisée, thèmes, mise en page) | Non   | Oui             |
+| Personnalisation complète (thèmes, mise en page)                             | Non          | Oui             |
 
-
-## Essayez Premium gratuitement
-
-Vous pouvez passer à la version Premium gratuitement mais pour une durée limitée uniquement en utilisant le menu "Essayer Premium gratuitement". Regardez simplement une publicité ou parlez de cette application à vos amis pour obtenir la version Premium gratuitement.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Que choisir ?
 

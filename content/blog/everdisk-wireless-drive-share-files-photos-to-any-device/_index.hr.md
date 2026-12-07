@@ -88,7 +88,7 @@ Osim toga, Everdisk ima potpuni skup **PDF alata**:
 - **Lozinka** postavlja, mijenja ili uklanja lozinku potrebnu za otvaranje PDF-a.
 - **Dopuštenja** pokazuju što PDF dopušta (ispis, kopiranje i drugo).
 - **Uredi metapodatke** mijenja ili briše naslov, autora, ključne riječi i druge podatke dokumenta.
-- **Spljošti** utiskuje bilješke i unose obrasca u stranicu tako da ih se više ne može mijenjati.
+- **Stopi** utiskuje bilješke i unose obrasca u stranicu tako da ih se više ne može mijenjati.
 
 ## Reproducirajte u aplikaciji
 

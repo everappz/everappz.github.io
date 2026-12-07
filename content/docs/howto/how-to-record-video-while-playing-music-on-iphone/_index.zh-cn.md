@@ -12,7 +12,7 @@ readingTime: 1
 
 **简介：** 将Evermusic的音频输出设置为"混合模式"，开始播放曲目，然后打开相机应用并录制。音乐将在后台继续播放。适用于TikTok、Instagram和任何相机应用。
 
-我们刚刚分享了一个小技巧，可以让您在iPhone上录制视频时在后台播放音乐。下次您想为TikTok创建新的酷炫视频时，可能会发现这很有用。
+我们刚刚分享了一个小技巧，可以让你在iPhone上录制视频时在后台播放音乐。下次你想为TikTok创建新的酷炫视频时，可能会发现这很有用。
 
 ## 下载应用
 
@@ -27,7 +27,7 @@ readingTime: 1
 
 ## 更改音频输出模式
 
-打开应用"设置" - "音频播放器" - "一般" - "音频输出模式"，并将其更改为"混合模式"。
+打开应用"设置" - "音频播放器" - "通用" - "音频输出模式"，并将其更改为"混合模式"。
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="音频输出模式 - 混合" width="400" >}}
 
@@ -50,7 +50,7 @@ readingTime: 1
 {{% /ls-details %}}
 
 {{% ls-details title="这在TikTok和Instagram上有效吗？" closed="true" %}}
-是的。一旦Evermusic设置为混合模式并且正在播放曲目，当您打开TikTok、Instagram或任何其他相机或录制应用时，音乐会继续播放。
+是的。一旦Evermusic设置为混合模式并且正在播放曲目，当你打开TikTok、Instagram或任何其他相机或录制应用时，音乐会继续播放。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic中的混合模式是什么？" closed="true" %}}
@@ -62,5 +62,5 @@ readingTime: 1
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic在后台播放音乐时可以玩游戏吗？" closed="true" %}}
-可以。启用混合模式后，打开任何游戏或应用时，Evermusic的音乐会继续播放。游戏音频和您的音乐将同时播放。
+可以。启用混合模式后，打开任何游戏或应用时，Evermusic的音乐会继续播放。游戏音频和你的音乐将同时播放。
 {{% /ls-details %}}

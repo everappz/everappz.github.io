@@ -21,7 +21,7 @@ authors:
 Un nou **stil de copertă album pe ecran complet** oferă un ecran de redare curat, fără distrageri. Doar comenzile esențiale sunt vizibile, lăsând ilustrația să fie în centrul atenției.
 
 > Activați în:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Setări > Player audio > Personalizare > Stil ecran player audio`
 
 ## Suport Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Răsfoiți biblioteca cu stiluri vizuale noi pentru coperțile albumelor:
 - CoverFlow
 
 > Ajustați în:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Setări > Player audio > Personalizare > Stil de derulare a coperților de album`
 
 ## Celule de Listă Compacte pentru Ecrane Mici
 
 Controlați aspectul celulelor de listă cu **mod compact**, spațiere redusă și **pictograme mai mici**. Aceasta ajută la maximizarea conținutului vizibil pe dispozitive mai mici.
 
 > Personalizați în:  
-> `Settings > Personalization > List Cells Style`
+> `Setări > Personalizare > Aspectul elementelor din listă`
 
 ## Gestionare Fișiere prin Tragere și Plasare
 
@@ -65,7 +65,7 @@ Ilustrațiile albumelor se încarcă acum mai eficient în:
 - Fișiere stocate în cloud cu ilustrații încorporate
 
 > Activați suportul coperților încorporate pentru fișierele cloud în:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Setări > Bibliotecă > Coperți de album > Încărcați coperțile albumelor pentru fișierele online`
 
 ## Reparare Coperte Bibliotecă iTunes
 
@@ -86,7 +86,7 @@ Da. Dacă aveți un cont Aliyun Drive, îl puteți conecta la Evermusic fără c
 {{% /ls-details %}}
 
 {{% ls-details title="Pot personaliza stilul de defilare al coperților albumelor?" closed="true" %}}
-Da. Mergeți la Settings > Audio Player > Personalization > Album Covers Scrolling Style și alegeți dintre șase opțiuni: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder sau CoverFlow.
+Da. Mergeți la Setări > Player audio > Personalizare > Stil de derulare a coperților de album și alegeți un stil precum Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder sau Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Funcționează ecranul minimal al playerului cu toate dispozitivele?" closed="true" %}}

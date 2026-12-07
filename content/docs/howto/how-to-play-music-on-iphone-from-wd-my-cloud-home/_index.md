@@ -47,7 +47,7 @@ Follow these steps to connect your WD My Cloud Home to Evermusic:
    Swipe through the introduction/tutorial pages until you reach the final setup screen.
 
 4. **Connect to Cloud Storage**  
-   Open **Connections**, tap **Connect to Cloud Storage**, tap **WD My Cloud Home** from the list of available cloud storage services.
+   Open **Connections**, tap **Connect a Cloud Storage**, tap **WD My Cloud Home** from the list of available cloud storage services.
 
 5. **Enter Your Credentials**  
    Log in using the credentials you created when registering your WD My Cloud Home device at [home.mycloud.com](https://home.mycloud.com/).
@@ -66,7 +66,7 @@ You'll have full control over your files, the ability to edit tags, change playb
 
 ## How to Play Music on iPhone from WD MyCloud EX2 Ultra, WD MyCloud Mirror, or Any Other WD MyCloud Storage
 
-When you add a connection in the app through **Connections > Connect a Cloud Service > My Cloud Home**, it's designed to officially support WD MyCloud Home devices.
+When you add a connection in the app through **Connections > Connect a Cloud Storage > My Cloud Home**, it's designed to officially support WD MyCloud Home devices.
 
 However, if you’ve been able to connect your WD MyCloud EX2 Ultra, WD MyCloud Mirror, or any other WD MyCloud Storage, here’s a workaround to help you use it.
 
@@ -76,7 +76,7 @@ Please use Evermusic’s file manager to upload your songs to this folder. Once 
 
 **Steps:** 
 
-1. **Connect to WD MyCloud Storage:** Go to *Connections > Connect a Cloud Service > My Cloud Home*.
+1. **Connect to WD MyCloud Storage:** Go to *Connections > Connect a Cloud Storage > My Cloud Home*.
 2. **Create a Folder:** On the connected cloud service (visible only in the app).
 3. **Upload Music Files:** Upload your local audio files from your device to this folder.
 4. **Delete Local Files:** Once uploaded, delete the originals from your device if needed.

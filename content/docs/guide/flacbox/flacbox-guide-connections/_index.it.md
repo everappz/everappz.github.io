@@ -25,7 +25,7 @@ In questa schermata puoi connettere ogni sorgente che contiene la tua musica. Pu
 ## Connessione a Cloud Storage
 
 - Apri la scheda **Connessioni**.
-- Seleziona **Connettere a cloud storage** dal menu.
+- Seleziona **Connettere un'archiviazione cloud** dal menu.
 - Scegli un servizio di cloud storage dall'elenco.
 - Inserisci le credenziali nella pagina di autorizzazione ufficiale fornita dal provider cloud, poi tocca **Fatto**.
 
@@ -37,7 +37,7 @@ Se riscontri problemi, verifica la connessione internet e login / password. Nell
 
 ## Servizi Cloud Storage, Server Media e Protocolli Supportati
 
-Flacbox supporta una gamma eccezionalmente ampia di sorgenti per la tua musica. Tutto quanto segue funziona da un'unica schermata **Connettere a cloud storage**.
+Flacbox supporta una gamma eccezionalmente ampia di sorgenti per la tua musica. Tutto quanto segue funziona da un'unica schermata **Connettere un'archiviazione cloud**.
 
 **Cloud storage personale:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,13 +81,13 @@ Puoi anche connettere il tuo computer, NAS personale o altri dispositivi di rete
 
 ## Connessione a un Computer Tramite SMB
 
-- Tocca **Connettere a cloud storage → SMB**.
+- Tocca **Connettere un'archiviazione cloud → SMB**.
 - Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato `smb://computer-ip-address/shared-folder-name`.
-- Scegli la versione del protocollo: **Auto**, **SMB1** o **SMB2**.
+- Scegli la versione del protocollo: **Automatico**, **SMB1** o **SMB2**.
 - Inserisci login e password (se richiesti).
 - Tocca **Fatto**.
 
-Se la connessione ha successo, vedrai lo storage connesso nella sezione **Cloud Storage**. Un tutorial completo su come connettere Mac o PC tramite SMB è disponibile [qui](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+Se la connessione ha successo, vedrai lo storage connesso nella sezione **Archiviazione cloud**. Un tutorial completo su come connettere Mac o PC tramite SMB è disponibile [qui](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Connessione a un NAS Tramite WebDAV
 
@@ -101,27 +101,27 @@ Puoi anche condividere una libreria musicale sul tuo PC Windows o NAS personale 
 
 ## Connessione a un NAS o Server Tramite FTP, FTPS o SFTP
 
-Flacbox supporta anche i classici protocolli di trasferimento file. Per connettere un server via FTP o FTPS, tocca **Connettere a cloud storage → FTP**, inserisci l'URL host nella forma `ftp://server-name` (o `ftps://server-name` per una connessione cifrata), fornisci login e password, poi tocca **Fatto**. Per **SFTP** (SSH File Transfer Protocol), scegli **SFTP** e fornisci una password o una coppia di chiavi SSH. Entrambi funzionano con dispositivi NAS, host Linux e qualsiasi server con un daemon FTP / FTPS / SSH.
+Flacbox supporta anche i classici protocolli di trasferimento file. Per connettere un server via FTP o FTPS, tocca **Connettere un'archiviazione cloud → FTP**, inserisci l'URL host nella forma `ftp://server-name` (o `ftps://server-name` per una connessione cifrata), fornisci login e password, poi tocca **Fatto**. Per **SFTP** (SSH File Transfer Protocol), scegli **SFTP** e fornisci una password o una coppia di chiavi SSH. Entrambi funzionano con dispositivi NAS, host Linux e qualsiasi server con un daemon FTP / FTPS / SSH.
 
 ## Connessione a una Condivisione NFS
 
-Flacbox include il supporto **NFS** (Network File System) — utile per host Linux, server BSD e dispositivi NAS che preferiscono esporre le librerie musicali via NFS invece di SMB. Scegli **NFS** nel menu **Connettere a cloud storage**, inserisci l'indirizzo del server e il percorso esportato, e tocca **Fatto**.
+Flacbox include il supporto **NFS** (Network File System) — utile per host Linux, server BSD e dispositivi NAS che preferiscono esporre le librerie musicali via NFS invece di SMB. Scegli **NFS** nel menu **Connettere un'archiviazione cloud**, inserisci l'indirizzo del server e il percorso esportato, e tocca **Fatto**.
 
 ## Connessione a un Plex Media Server
 
-Flacbox può connettersi direttamente a un Plex Media Server e sfogliare la libreria musicale per Artisti, Album, Generi e Playlist. Tocca **Connettere a cloud storage → Plex**, accedi con il tuo account Plex, scegli un server, e la libreria appare accanto ai tuoi servizi cloud. I server Plex sulla stessa rete locale vengono scoperti automaticamente anche nella sezione **Dispositivi disponibili**.
+Flacbox può connettersi direttamente a un Plex Media Server e sfogliare la libreria musicale per Artisti, Album, Generi e Playlist. Tocca **Connettere un'archiviazione cloud → Plex**, accedi con il tuo account Plex, scegli un server, e la libreria appare accanto ai tuoi servizi cloud. I server Plex sulla stessa rete locale vengono scoperti automaticamente anche nella sezione **Dispositivi disponibili**.
 
 ## Connessione a un Server Jellyfin o Emby
 
-Sia **Jellyfin** (open-source) che **Emby** (commerciale) funzionano nativamente in Flacbox. Tocca **Connettere a cloud storage → Jellyfin** o **Emby**, inserisci l'URL del server (qualcosa come `http://server-ip:8096`) e le credenziali, e la tua libreria musicale è pronta per lo streaming. Come con Plex, le librerie sulla rete locale vengono elencate automaticamente in **Dispositivi disponibili**.
+Sia **Jellyfin** (open-source) che **Emby** (commerciale) funzionano nativamente in Flacbox. Tocca **Connettere un'archiviazione cloud → Jellyfin** o **Emby**, inserisci l'URL del server (qualcosa come `http://server-ip:8096`) e le credenziali, e la tua libreria musicale è pronta per lo streaming. Come con Plex, le librerie sulla rete locale vengono elencate automaticamente in **Dispositivi disponibili**.
 
 ## Connessione a un Server Subsonic o Navidrome
 
-Flacbox utilizza l'API Subsonic, il che significa che funziona con **Subsonic** stesso, **Navidrome** e ogni altro server compatibile con Subsonic — inclusi Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tocca **Connettere a cloud storage → Subsonic**, inserisci l'URL del server e le credenziali, e la libreria appare nella schermata Connessioni.
+Flacbox utilizza l'API Subsonic, il che significa che funziona con **Subsonic** stesso, **Navidrome** e ogni altro server compatibile con Subsonic — inclusi Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Tocca **Connettere un'archiviazione cloud → Subsonic**, inserisci l'URL del server e le credenziali, e la libreria appare nella schermata Connessioni.
 
 ## Connessione a Object Storage Compatibile S3
 
-Flacbox include un connettore compatibile con S3. Tocca **Connettere a cloud storage → S3 storage**, quindi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Funziona con AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro servizio che espone un endpoint S3-API.
+Flacbox include un connettore compatibile con S3. Tocca **Connettere un'archiviazione cloud → S3 storage**, quindi inserisci l'URL dell'endpoint, la regione, la chiave di accesso, la chiave segreta e il nome del bucket. Funziona con AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces e qualsiasi altro servizio che espone un endpoint S3-API.
 
 ## Dispositivi Disponibili
 
@@ -144,7 +144,7 @@ Wi-Fi Drive è una tecnologia comoda che consente trasferimenti di file wireless
 ### Abilitare Wi-Fi Drive
 
 - Apri l'applicazione e vai alla scheda **Connessioni**.
-- Seleziona **Connettiti tramite Wi-Fi** per accedere alla schermata principale di Wi-Fi Drive.
+- Seleziona **Connettere utilizzando Wi-Fi** per accedere alla schermata principale di Wi-Fi Drive.
 - (Opzionale) Imposta un nome utente e una password per il server web integrato per proteggere l'accesso.
 - Tocca **Avvia Wi-Fi Drive** per abilitare Wi-Fi Drive.
 
@@ -190,10 +190,10 @@ Una volta connesso un servizio cloud storage, tocca la sua icona per visualizzar
 
 La barra degli strumenti superiore, situata convenientemente sotto la barra di navigazione, offre diverse azioni utili per un accesso facile. Puoi mostrarla o nasconderla con un semplice gesto di scorrimento verso il basso.
 
-- **Cerca** — esegui una ricerca rapida nella directory corrente, rendendo facile individuare file o cartelle specifici.
-- **Continua Riproduzione** — se abilitata nelle impostazioni dell'applicazione, ripristina la coda del lettore audio e l'ultima posizione multimediale per la cartella corrente.
-- **Riproduci Tutto** — scansiona la cartella corrente e le sottocartelle, poi aggiunge tutti i file audio trovati a una nuova coda del lettore.
-- **Mescola Tutto** — come Riproduci Tutto, ma mescola i file prima di aggiungerli alla coda del lettore audio.
+- **Cercare** — esegui una ricerca rapida nella directory corrente, rendendo facile individuare file o cartelle specifici.
+- **Continuare la riproduzione** — se abilitata nelle impostazioni dell'applicazione, ripristina la coda del lettore audio e l'ultima posizione multimediale per la cartella corrente.
+- **Riprodurre tutto** — scansiona la cartella corrente e le sottocartelle, poi aggiunge tutti i file audio trovati a una nuova coda del lettore.
+- **Riprodurre tutto in ordine casuale** — come Riprodurre tutto, ma mescola i file prima di aggiungerli alla coda del lettore audio.
 
 ## Opzioni Cartella
 
@@ -203,8 +203,8 @@ Quando apri una cartella, troverai un utile set di azioni disponibili toccando i
 - **Nuova Cartella** — crea una nuova cartella nella cartella corrente.
 - **Abilitare la modalità offline** — attiva la modalità offline per la cartella corrente. La modalità offline va oltre il semplice download: monitora attivamente la cartella per le modifiche.
 - **Carica File** — carica file dal dispositivo alla cartella online.
-- **Cerca** — cerca file specifici nella cartella corrente.
-- **Ordina** — ordina i file per nome, dimensione, data di modifica o per metadati.
+- **Cercare** — cerca file specifici nella cartella corrente.
+- **Ordinare** — ordina i file per nome, dimensione, data di modifica o per metadati.
 - **Vista Griglia / Elenco** — passa dalla vista tabella alla vista miniature.
 
 ## Modifica File Online
@@ -213,7 +213,7 @@ Quando devi gestire più file nel cloud storage, usa la **Modalità Selezione** 
 
 - **Attiva Modalità Selezione** — tocca il pulsante **"..."** nell'angolo in alto a destra e scegli **Selezionare**.
 - **Scegli File** — le caselle di controllo appaiono accanto a ogni file e cartella. Tocca per selezionare uno o più elementi.
-- **Esegui Azioni** — una volta selezionati i file o le cartelle, avrai accesso a Riproduci Successivo, Riproduci Dopo, Aggiungi alla Libreria Musicale, Aggiungi a una Playlist, Copia, Carica, Sposta, Rinomina ed Elimina.
+- **Esegui Azioni** — una volta selezionati i file o le cartelle, avrai accesso a Riprodurre dopo, Riprodurre più tardi, Aggiungere alla libreria, Aggiungere alla playlist, Copia, Carica, Sposta, Rinomina ed Elimina.
 
 Se preferisci trattare il cloud storage connesso come sola lettura (per prevenire eliminazioni accidentali), abilita Impostazioni → Gestore File → Modificare File Online → Disattivato per nascondere tutte le operazioni distruttive dall'interfaccia.
 
@@ -221,16 +221,16 @@ Se preferisci trattare il cloud storage connesso come sola lettura (per prevenir
 
 Tocca l'icona **"..."** vicino al titolo di un file per vedere il suo menu di azioni:
 
-- **Riproduci Successivo** — inserisce il file in cima alla coda del lettore.
-- **Riproduci Dopo** — aggiunge il file in fondo alla coda del lettore.
-- **Aggiungi alla Libreria Musicale** — incorpora il file nella libreria musicale, organizzato per artista, album, genere o compositore.
-- **Aggiungi a una Playlist** — aggiunge il file a una playlist esistente o ne crea una nuova.
+- **Riprodurre dopo** — inserisce il file in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge il file in fondo alla coda del lettore.
+- **Aggiungere alla libreria** — incorpora il file nella libreria musicale, organizzato per artista, album, genere o compositore.
+- **Aggiungere alla playlist** — aggiunge il file a una playlist esistente o ne crea una nuova.
 - **Modificare i tag audio** — apre l'editor di tag integrato per modificare i metadati.
-- **Aggiungi ai Preferiti** — aggiunge il file ai preferiti per un accesso rapido.
+- **Aggiungere ai preferiti** — aggiunge il file ai preferiti per un accesso rapido.
 - **Scaricare** — scarica il file o la cartella sul dispositivo per uso offline.
 - **Rinomina** — rinomina il file direttamente sullo storage remoto.
 - **Sposta** — sposta il file in un'altra cartella nel cloud storage.
-- **Apri In** — esporta il file in un'altra app compatibile.
+- **Aprire in** — esporta il file in un'altra app compatibile.
 - **Eliminare** — rimuove definitivamente il file dal cloud storage. **Questa azione non può essere annullata.**
 
 {{< cards cols="1">}}
@@ -243,17 +243,17 @@ Se l'elenco delle azioni supera lo spazio disponibile sullo schermo, scorri semp
 
 Per ogni cartella nel cloud storage, hai una vasta gamma di azioni disponibili toccando l'icona **"..."** accanto al titolo della cartella.
 
-- **Riproduci Tutto** — sostituisce la coda del lettore corrente con ogni elemento nella cartella selezionata.
-- **Riproduci Successivo** — aggiunge l'intera cartella in cima alla coda del lettore.
-- **Riproduci Dopo** — aggiunge il contenuto della cartella in fondo alla coda del lettore.
-- **Aggiungi alla Libreria Musicale** — incorpora il contenuto della cartella nella libreria musicale.
-- **Aggiungi alla Playlist** — aggiunge l'intera cartella a una playlist.
-- **Aggiungi ai Preferiti** — aggiunge la cartella ai preferiti per un accesso rapido.
+- **Riprodurre tutto** — sostituisce la coda del lettore corrente con ogni elemento nella cartella selezionata.
+- **Riprodurre dopo** — aggiunge l'intera cartella in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge il contenuto della cartella in fondo alla coda del lettore.
+- **Aggiungere alla libreria** — incorpora il contenuto della cartella nella libreria musicale.
+- **Aggiungere alla playlist** — aggiunge l'intera cartella a una playlist.
+- **Aggiungere ai preferiti** — aggiunge la cartella ai preferiti per un accesso rapido.
 - **Abilitare la modalità offline** — oltre a un semplice download, monitora continuamente la cartella per nuovi file e li scarica automaticamente man mano che appaiono online.
 - **Scaricare** — scarica tutto il contenuto della cartella sul dispositivo per l'accesso offline.
 - **Rinomina** — rinomina la cartella direttamente sullo storage remoto.
 - **Sposta** — sposta la cartella in un'altra posizione nel cloud storage.
-- **Archivio (ZIP)** — raggruppa il contenuto della cartella in un singolo file ZIP (funzione Premium).
+- **Aggiungere all'archivio** — raggruppa il contenuto della cartella in un singolo file ZIP (funzione Premium).
 - **Eliminare** — rimuove definitivamente la cartella e il suo contenuto dal cloud storage. **Questa azione non può essere annullata.**
 
 ## Accesso Rapido

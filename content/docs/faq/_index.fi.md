@@ -46,7 +46,7 @@ Vaihtoehtoisena ratkaisuna voit käyttää **WebDAV**-protokollaa, jota pCloud t
 - **Käyttäjänimi:** pCloud-sähköpostiosoitteesi  
 - **Salasana:** pCloud-tilisi salasana  
 
-Avaa sovellus → Yhteydet → Yhdistä pilvitallennustilaan → Valitse **WebDAV** → Syötä tunnistetietosi ja palvelimen URL.
+Avaa sovellus → Yhteydet → Yhdistä pilvitallennus → Valitse **WebDAV** → Syötä tunnistetietosi ja palvelimen URL.
 
 Tällä tavalla voit yhdistää pCloud-tallennustilaan ja käyttää tiedostojasi ongelmitta vanhemmilla laitteilla.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Kyllä, yksityisyytesi on korkein prioriteettimme.<br><br>
 - Kaikki tiedot — musiikkitiedostot, asetukset, pilvikirjautumiset — pysyvät laitteellasi<br>
 - Kirjautumistiedot tallennetaan turvallisesti **iOS Keychainiin**<br>
 - Keräämme vain anonyymejä kaatumis- ja käyttöraportteja<br>
-- Voit kieltäytyä kohdassa **Sovelluksen asetukset → Analytiikka**<br><br>
+- Voit kieltäytyä kohdassa **Sovelluksen asetukset → Analytiikka ja tietojen keruu**<br><br>
 
 Lisätietoja:<br>
 - [Tietosuojakäytäntö](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Sovelluksen sisäisten ostojen jakaminen:<br>
 {{% ls-details title="Kuinka nopeuttaa metatietojen ja pilven synkronointia?" closed="true" %}}
 Synkronointinopeuden parantamiseksi ota käyttöön taustatyöt:<br><br>
 
-- **Asetukset → Musiikkikirjasto → Metatietojen luku → Metatietojen luku taustalla**<br>
-- **Asetukset → Musiikkikirjasto → Online-musiikkisynkronointi → Taustasynkronointi**<br><br>
+- **Asetukset → Kirjasto → Metatietojen tarkistus → Taustaskannaus**<br>
+- **Asetukset → Kirjasto → Pilvitallennuksen tarkistus → Taustaskannaus**<br><br>
 
-Lisäksi macOS:llä lisää metatietojen lukunopeutta kohdassa **Asetukset → Musiikkikirjasto**.<br>
+Lisäksi macOS:llä lisää metatietojen lukunopeutta kohdassa **Asetukset → Kirjasto → Metatietojen tarkistus → Metatietojen lukemisnopeus**.<br>
 Jos soitin on aktiivinen (ääni toistuu), iOS ei keskeytä sovellusta, mikä mahdollistaa jatkuvan synkronoinnin.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Voit peruuttaa tilauksesi Applen virallisten ohjeiden mukaisesti:<br>
 
 {{% ls-details title="Kuinka yhdistän ja suoratoistan ääntä WD MyCloud EX2 Ultrasta?" closed="true" %}}
 
-Kun lisäät yhteyden sovellukseen kohdassa **Yhteydet > Yhdistä pilvitallennustilaan > My Cloud Home**, se on virallisesti suunniteltu tukemaan **WD MyCloud Home** -laitteita.<br>
+Kun lisäät yhteyden sovellukseen kohdassa **Yhteydet > Yhdistä pilvitallennus > My Cloud Home**, se on virallisesti suunniteltu tukemaan **WD MyCloud Home** -laitteita.<br>
 WD MyCloud EX2 Ultra käyttää sovelluksille rajoitettua käyttöoikeutta.<br><br>
 
 Jos olet kuitenkin onnistuneesti yhdistänyt **WD MyCloud EX2 Ultraan**, **WD MyCloud Mirroriin** tai muuhun **WD MyCloud** -tallennusmalliin, voit silti käyttää sitä seuraavalla ratkaisulla:<br><br>
 
-1. Avaa **Yhteydet → Yhdistä pilvitallennustilaan → My Cloud Home**<br>
+1. Avaa **Yhteydet → Yhdistä pilvitallennus → My Cloud Home**<br>
 2. Luo kansio sisäänrakennetun tiedostonhallinnan avulla<br>
 3. Lataa musiikkitiedostoja tähän kansioon<br>
 4. Ne tallennetaan "hiekkalaatikkoon", johon vain sovellus pääsee käsiksi<br>
@@ -176,28 +176,28 @@ Tuetut kaavat:<br><br>
 
 {{% ls-details title="Musiikki lakkaa soimasta, kun sovellus on taustalla — miten korjaan sen?" closed="true" %}}
 Jos sovellus kaatuu tai pysähtyy taustalla:<br>
-- Siirry kohtaan **Asetukset > Musiikkikirjasto > Online-musiikkisynkronointi > Taustasynkronointi → Poista käytöstä**<br>
-- **Asetukset > Musiikkikirjasto > Metatietojen luku > Metatietojen luku taustalla → Poista käytöstä**<br>
+- Siirry kohtaan **Asetukset > Kirjasto > Pilvitallennuksen tarkistus > Taustaskannaus → Poista käytöstä**<br>
+- **Asetukset > Kirjasto > Metatietojen tarkistus > Taustaskannaus → Poista käytöstä**<br>
 - **Asetukset > Tiedostonhallinta > Taustasiirrot → Poista käytöstä**
 {{% /ls-details %}}
 
 {{% ls-details title="Taukoton toisto ei toimi — miten korjaan sen?" closed="true" %}}
 Taukoton toisto riippuu iOS-versiosta ja äänimoottorista.<br>
 Kokeile vaihtaa äänimoottoria:<br>
-- Siirry kohtaan **Asetukset → Äänisoistin → Yleiset → Ääniprosessori**<br>
-- Valitse **Core Audio** paremman taukottoman toiston tuen saamiseksi
+- Siirry kohtaan **Asetukset → Äänisoitin → Yleinen → Toistomoottori**<br>
+- Valitse **Äänitehosteet** — katkeamaton toisto toimii vain tällä moottorilla
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi sovellus näyttää vain 100 kohdetta luettelossa?" closed="true" %}}
 Sovellus käyttää sivutusta suorituskyvyn parantamiseksi.<br>
 Sen poistaminen käytöstä:<br>
-- Siirry kohtaan **Asetukset → Personointi → Sisällön latausraja → Poistettu käytöstä**<br>
+- Siirry kohtaan **Asetukset → Personointi → Kohteita sivulla → Kaikki kohteet**<br>
 Nyt kaikki kohteet ladataan kerralla.
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi metatiedoissa on outoja merkkejä?" closed="true" %}}
 Kokeile ottaa metatietojen normalisointi käyttöön:<br>
-- **Asetukset → Musiikkikirjasto → Metatietojen luku → Normalisoi metatietojen koodaus**
+- **Asetukset → Kirjasto → Metatietojen tarkistus → Normalisoi metatietojen koodaus**
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi sovellus ei pysty lukemaan erikoismerkkejä sisältäviä kansioiden nimiä?" closed="true" %}}
@@ -206,7 +206,7 @@ Tämä on tunnettu ongelma **SMB2-protokollan** kanssa.<br><br>
 Kokeile seuraavia ratkaisuja:<br>
 - Ota **SMB1** käyttöön palvelimellasi ja sovelluksen asetuksissa<br>
 - Käytä **järjestelmän tiedostonvalitsinta**:<br>
-  - Siirry kohtaan **Paikalliset tiedostot > Tiedostot tässä laitteessa > Avaa tiedostoja...**<br>
+  - Siirry kohtaan **Paikalliset tiedostot > Tiedostot tällä laitteella: iPhone/iPad/Mac > Avaa tiedostot...**<br>
   - Valitse kansiot/tiedostot Applen natiivivalikon avulla<br><br>
 
 Vaihtoehtoisesti yhdistä käyttäen **WebDAViä** tai **DLNAa**, jos NAS-laitteesi tukee niitä.
@@ -219,7 +219,7 @@ Siirry selaimessa osoitteeseen [https://www.icloud.com](https://www.icloud.com),
 – **Kuinka hallinnoin iCloud-tallennustilaa?**  <br>
 Sinulla on kaksi vaihtoehtoa:  <br>
 1. Käytä [https://www.icloud.com](https://www.icloud.com) selaimessa tiedostojen järjestämiseen, lataamiseen tai poistamiseen.<br>  
-2. Sovelluksessa, kun olet yhdistänyt iCloudiin kohdassa **Yhteydet → Yhdistä pilvitallennustilaan → iCloud Drive**, käytä sisäänrakennettua tiedostonhallintaa tiedostojen lataamiseen, lataamiseen, kansioiden nimeämiseen tai tiedostojen poistamiseen suoraan iCloud-tallennustilastasi — tallentamatta niitä laitteeseesi.<br>
+2. Sovelluksessa, kun olet yhdistänyt iCloudiin kohdassa **Yhteydet → Yhdistä pilvitallennus → iCloud Drive**, käytä sisäänrakennettua tiedostonhallintaa tiedostojen lataamiseen, lataamiseen, kansioiden nimeämiseen tai tiedostojen poistamiseen suoraan iCloud-tallennustilastasi — tallentamatta niitä laitteeseesi.<br>
 
 ⚠️ Ole varovainen poistaessasi tiedostoja. Sovellus poistaa ne pysyvästi (ne eivät siirry roskakoriin eikä niitä voi palauttaa).<br>
 
@@ -237,7 +237,7 @@ Sinulla on useita luotettavia vaihtoehtoja musiikkikirjastosi siirtämiseksi Win
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Langattomasti Wi-Fi Driven kautta**  <br>
-   Ota sovelluksessa käyttöön **WiFi Drive** -ominaisuus ja lataa musiikkisi tietokoneen selaimen kautta.  
+   Ota sovelluksessa käyttöön **Wi-Fi Drive** -ominaisuus ja lataa musiikkisi tietokoneen selaimen kautta.  
    Vaiheittaiset ohjeet täältä:  
    [Musiikkitiedostojen siirtäminen tietokoneelta iPhonelle ilman iTunesia WiFi-Drivella](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

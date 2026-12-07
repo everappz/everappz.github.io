@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Ekran Ustawień to centrum sterowania Flacbox. Stąd możesz uaktualnić do Premium, skonfigurować silnik audio (systemowe kodeki lub FFmpeg), zarządzać biblioteką muzyczną, skonfigurować menedżer plików, dostosować edytor tagów audio, włączyć widżety ekranu głównego i Apple CarPlay, tworzyć kopie zapasowe danych i uzyskać dostęp do pomocy oraz informacji prawnych. Sekcje są zgrupowane pod nagłówkami: Zakupy i aktualizacje, Preferencje aplikacji, Pomoc oraz Prawne i prywatność.
+Ekran Ustawień to centrum sterowania Flacbox. Stąd możesz uaktualnić do Premium, wybrać silnik odtwarzania (Standardowy, Uniwersalny lub Efekty dźwiękowe), zarządzać biblioteką muzyczną, skonfigurować menedżer plików, dostosować edytor tagów audio, włączyć widżety ekranu głównego i Apple CarPlay, tworzyć kopie zapasowe danych i uzyskać dostęp do pomocy oraz informacji prawnych. Sekcje są zgrupowane pod nagłówkami: Zakupy i aktualizacje, Preferencje aplikacji, Pomoc, Opinie i więcej oraz Kwestie prawne i prywatność.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Settings Main Screen" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Możesz również spróbować stuknąć przycisk Przywróć zakupy w ustawieniac
 
 Aby przywrócić zakup na nowym urządzeniu, użyj menu Zakupy → Przywróć zakupy. Zobaczysz listę swoich zakupów. Jeśli nie widzisz ich wszystkich, potwierdź, że urządzenie jest połączone z tym samym Apple ID, które zostało użyte do dokonania zakupów, i upewnij się, że iCloud jest włączony.
 
-## Wypróbuj Premium za Darmo
-
-Możesz uaktualnić do wersji Premium za darmo, na ograniczony czas, używając tego menu. Wystarczy obejrzeć reklamę lub powiedzieć przyjaciołom o aplikacji, aby otrzymać Premium za darmo.
-
 ## Zakupy
 
 Możesz przywrócić poprzednie zakupy z tego menu. Jeśli napotkasz błędy aktywacji, spróbuj włączyć opcję Przywróć zakupy przy uruchomieniu aplikacji.
@@ -68,29 +64,30 @@ To menu jest dostępne po wydaniu nowej wersji. Pokazuje podsumowanie zmian i no
 
 ## Odtwarzacz Audio
 
-Ta sekcja konfiguruje odtwarzacz audio i bazowy silnik audio, w tym wybór FFmpeg / systemowego kodeka i opcje wyjścia audio Hi-Res.
+Ta sekcja konfiguruje odtwarzacz audio i bazowy silnik audio, w tym wybór silnika odtwarzania i opcje wyjścia audio Hi-Res.
 
 ### Ogólne
 
-Te ustawienia dotyczą podstawowych aspektów odtwarzacza audio — kolejki odtwarzania, wyjścia audio i zapisywania stanu odtwarzacza.
+Te ustawienia dotyczą podstawowych aspektów odtwarzacza audio — kolejki odtwarzania, wyjścia audio oraz zapisywania kolejki odtwarzania i pozycji odtwarzania.
 
-- **Tryb powtarzania** — wybierz zachowanie odtwarzacza audio po zakończeniu utworu:
-  - **Powtórz wszystko** — powtarza wszystkie utwory w kolejce.
-  - **Powtórz jeden** — powtarza tylko bieżący utwór.
-  - **Zatrzymaj po utworze** — wstrzymuje odtwarzanie po zakończeniu bieżącego utworu.
-  - **Nie powtarzaj** — pozwala odtworzyć kolejkę bez powtarzania.
-- **Tryb losowania** — losuje kolejność utworów w kolejce. Możesz go **wyłączyć** lub **włączyć**.
-- **Koder audio** — wybierz silnik audio używany do odtwarzania:
-  - **System Codec + FFmpeg** — priorytetowo używa systemowego kodeka audio tam gdzie to możliwe, zwiększając kompatybilność i stabilność. Korekcja wysokości tonu i częstotliwość próbkowania wyjścia audio mogą być ograniczone.
-  - **FFmpeg** — wymusza użycie kodeka FFmpeg dla wszystkich plików audio, umożliwiając korekcję tonu i regulację częstotliwości próbkowania wyjścia audio.
-- **Częstotliwość próbkowania wyjścia audio** — dostosuj częstotliwość próbkowania wyjścia audio. Dostępne wartości: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** i **96 kHz**.
+- **Powtarzaj** — wybierz zachowanie odtwarzacza audio po zakończeniu utworu:
+  - **Wszystko** — powtarza wszystkie utwory w kolejce.
+  - **Jeden** — powtarza tylko bieżący utwór.
+  - **Zatrzymaj** — wstrzymuje odtwarzanie po zakończeniu bieżącego utworu.
+  - **Dezaktywowane** — pozwala odtworzyć kolejkę bez powtarzania.
+- **Losowo** — losuje kolejność utworów w kolejce. Możesz ustawić **Dezaktywowane** lub **Aktywowano**.
+- **Silnik odtwarzania** — wybierz silnik audio używany do odtwarzania:
+  - **Standardowy** — używa wbudowanego dekodera systemowego (AVPlayer) z akceleracją sprzętową i mniejszym zużyciem baterii. Korekcja wysokości tonu i częstotliwość próbkowania wyjścia audio nie są dostępne.
+  - **Uniwersalny** — używa FFmpeg dla wszystkich plików audio, obsługując szeroki zakres formatów, korekcję tonu i częstotliwość próbkowania wyjścia audio.
+  - **Efekty dźwiękowe** — używa silnika BASS™, dodając efekty audio i cyfrowe przetwarzanie sygnału oprócz korekcji tonu i częstotliwości próbkowania wyjścia audio.
+- **Częstotliwość próbkowania wyjścia audio** — dostosuj częstotliwość próbkowania wyjścia audio. Dostępne wartości: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** i **384 kHz**.
 - **Liczba kanałów wyjścia audio** — dla wielokanałowych systemów audio z zewnętrznym DAC: Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround i SDDS.
 - **Preferowany czas buforowania IO wyjścia audio** — skonfiguruj czas trwania bufora. Typowa wartość minimalizująca opóźnienie to około **5 milisekund (0,005 sekundy)**. Przetestuj różne czasy trwania na docelowym urządzeniu.
 - **Tryb wyjścia audio (tylko iOS)** — skonfiguruj mieszany tryb wyjścia audio. Szczegółowe instrukcje [tutaj](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Zapisz pozycję odtwarzania** — zapisuje i przywraca pozycję odtwarzania dla piosenek w bibliotece muzycznej.
-- **Zapisz stan odtwarzacza audio** — zachowuje stan odtwarzacza audio przed zamknięciem aplikacji, ułatwiając wznowienie od miejsca, w którym skończyłeś.
+- **Zapisz kolejkę odtwarzania** — zapisuje kolejkę odtwarzania przed zamknięciem aplikacji. Stuknij przycisk odtwarzania, aby przywrócić ostatnio zapisaną kolejkę odtwarzania i wznowić od miejsca, w którym skończyłeś.
 
-Po włączeniu zarówno **Zapisz pozycję odtwarzania**, jak i **Zapisz stan odtwarzacza audio**, otwórz dowolny folder, album, wykonawcę lub gatunek, a na górze ekranu zobaczysz przycisk **Kontynuuj odtwarzanie**.
+Po włączeniu zarówno **Zapisz pozycję odtwarzania**, jak i **Zapisz kolejkę odtwarzania**, otwórz dowolny folder, album, wykonawcę lub gatunek, a na górze ekranu zobaczysz przycisk **Kontynuuj odtwarzanie**.
 
 ### Personalizacja
 
@@ -99,9 +96,9 @@ Personalizacja pozwala dostosować wygląd ekranu odtwarzacza audio, zmienić do
 - **Styl ekranu odtwarzacza audio** — skonfiguruj rozmieszczenie elementów na ekranie odtwarzacza audio.
 - **Styl przewijania okładek albumów** — skonfiguruj preferowany styl przewijania dla okładek albumów.
 - **Dodatkowe elementy** — włącz dodatkowe elementy na ekranie odtwarzacza audio. Informacje o formacie audio wyświetlają informacje audio bieżącego utworu nad okładką; Suwak głośności audio wyświetla suwak wyjścia audio pod elementami sterowania odtwarzaniem.
-- **Akcje ekranu głównego** — skonfiguruj, które przyciski powinny być domyślnie widoczne: Tryb powtarzania i losowania, Następna i poprzednia piosenka, Pomiń czas, Timer snu, Google Chromecast, AirPlay i Bluetooth, Korektor audio, Szukaj, Zakładki, Prędkość, Dodaj zakładkę, Dodaj do ulubionych, Komentarze i inne.
-- **Elementy sterowania odtwarzaniem na ekranie blokady** — wybierz, które elementy sterowania pojawiają się na ekranie blokady. Możliwe wartości: Pomiń czas, Dodaj zakładkę, Dodaj do ulubionych.
-- **Przyciski pomijania czasu** — wybierz interwał czasu dla przycisków Pomiń czas.
+- **Akcje na głównym ekranie** — skonfiguruj, które przyciski powinny być domyślnie widoczne: Tryb powtarzania i odtwarzania losowego, Następny utwór, Poprzedni utwór, Przewiń czas wstecz, Przewiń czas do przodu, Timer snu, Google Chromecast, AirPlay i Bluetooth, Korektor dźwięku, Szukaj, Zakładki, Tekst piosenki, Prędkość, Dodaj zakładkę, Dodaj do ulubionych i inne.
+- **Kontrolki odtwarzania na ekranie blokady** — wybierz, które elementy sterowania pojawiają się na ekranie blokady. Możliwe wartości: Przewiń czas wstecz, Przewiń czas do przodu, Dodaj zakładkę, Dodaj do ulubionych.
+- **Przewiń czas do przodu** i **Przewiń czas wstecz** — wybierz interwał czasu dla każdego przycisku przewijania czasu.
 
 ### Ładowanie Plików
 
@@ -120,7 +117,7 @@ Dostosuj prędkość odtwarzania od **0,02× do 3,00×**. Stuknij ikonę konfigu
 
 ### Korekcja Wysokości Tonu
 
-Zmień ustawienia korekcji tonu lub przełącz do **trybu precyzyjnego**, stukając przycisk w prawym górnym rogu. Dostępne w ścieżce FFmpeg, zakres od **-1000 do +1000**.
+Zmień ustawienia korekcji tonu lub przełącz do **trybu precyzyjnego**, stukając przycisk w prawym górnym rogu. Dostępne z silnikami odtwarzania Uniwersalny i Efekty dźwiękowe, zakres od **-1000 do +1000**.
 
 ### Pamięć Podręczna Odtwarzania
 
@@ -134,55 +131,55 @@ Aktywuj timer, aby automatycznie zatrzymać odtwarzanie. Stuknij ikonę konfigur
 
 Ustawienia biblioteki muzycznej — automatyczna synchronizacja, odczyt metadanych, ładowanie okładek, playlists, ostatnie i ulubione — znajdują się tutaj.
 
-### Odczyt Metadanych
+### Skanowanie metadanych
 
 Po dodaniu ścieżek do biblioteki **czytnik metadanych** rozpoczyna pracę. Ten proces w tle odczytuje wszystkie metadane z ścieżek i organizuje je według Wykonawcy, Albumu, Gatunku i Kompozytora. Możesz dostosować prędkość odczytu metadanych (koszt: więcej baterii). Możesz też wyłączyć czytnik metadanych i wyświetlać nazwy plików zamiast informacji z tagów.
 
 Czytnik metadanych **aktualizuje tylko metadane w bibliotece muzycznej** i nie zmienia plików w chmurze ani w lokalnej pamięci. Aby edytować metadane w samych plikach, użyj wbudowanego **edytora tagów** poprzez odpowiednie działanie w menu opcji.
 
-Gdy **Odczyt metadanych w tle** jest włączony, czytnik kontynuuje pracę w trybie tła. Jeśli aplikacja zużywa zbyt dużo energii podczas odtwarzania, iOS może ją zawiesić.
+Gdy **Skanowanie w tle** jest włączone, czytnik kontynuuje pracę w trybie tła. Jeśli aplikacja zużywa zbyt dużo energii podczas odtwarzania, iOS może ją zawiesić.
 
 W przypadku dużej kolekcji muzycznej wykonaj synchronizację metadanych na wersji desktopowej i przenieś zsynchronizowaną bibliotekę na iOS za pomocą funkcji **Backup & Restore**.
 
 Gdy **Normalizuj kodowanie metadanych** jest włączone, aplikacja automatycznie normalizuje kodowanie metadanych wszystkich piosenek. Naprawia to uszkodzone kodowania tagów (np. po edycji plików na Windows) i zapobiega wyświetlaniu niepoprawnych znaków.
 
-**Przeładuj metadane** oznacza każdy plik w bibliotece muzycznej jako mający brakujące metadane, powodując odświeżenie każdego rekordu przez czytnik.
+**Wczytaj ponownie metadane** oznacza każdy plik w bibliotece muzycznej jako mający brakujące metadane, powodując odświeżenie każdego rekordu przez czytnik.
 
-**Uruchom odczyt metadanych** ręcznie uruchamia czytnik metadanych. Postęp jest pokazywany poniżej akcji.
+**Rozpocznij skanowanie metadanych** ręcznie uruchamia czytnik metadanych. Postęp jest pokazywany poniżej akcji.
 
-### Synchronizacja Online
+### Skanowanie pamięci w chmurze
 
-Automatyczna synchronizacja muzyki online dodaje ścieżki z podłączonych usług w chmurze do biblioteki muzycznej automatycznie. Aby ją włączyć, otwórz ustawienia biblioteki muzycznej i wybierz foldery do synchronizacji.
+Automatyczna synchronizacja muzyki online dodaje ścieżki z podłączonych usług w chmurze do biblioteki muzycznej automatycznie. Aby ją włączyć, otwórz **Ustawienia → Biblioteka → Skanowanie pamięci w chmurze** i wybierz **Foldery w chmurze**.
 
-Przy tej opcji włączonej aplikacja skanuje wybrane foldery, identyfikuje obsługiwane pliki audio i dodaje je do biblioteki. Uruchom lub zatrzymaj synchronizację odpowiednim działaniem menu.
+Przy tej opcji włączonej aplikacja skanuje wybrane foldery, identyfikuje obsługiwane pliki audio i dodaje je do biblioteki. Uruchom lub zatrzymaj skanowanie akcją **Rozpocznij skanowanie** / **Zatrzymaj skanowanie**.
 
-Synchronizacja online działa tylko gdy aplikacja jest na pierwszym planie, więc synchronizacja dużej biblioteki może trochę potrwać. Aby przyspieszyć, trzymaj Flacbox otwarty, podłącz urządzenie do zasilania i włącz **Ustawienia → Ekran → Zawsze aktywny**.
+Synchronizacja online działa tylko gdy aplikacja jest na pierwszym planie, więc synchronizacja dużej biblioteki może trochę potrwać. Aby przyspieszyć, trzymaj Flacbox otwarty, podłącz urządzenie do zasilania i włącz **Ustawienia → Okno → Zapobiegaj blokadzie ekranu**.
 
-Możesz też wybrać, jak często uruchamia się synchronizacja online. Ustawienie interwału na **Natychmiast** uruchamia synchronizację przy każdym otwarciu aplikacji.
+Możesz też wybrać, jak często uruchamia się skanowanie, za pomocą opcji **Interwał skanowania**. Ustawienie interwału na **Natychmiast** uruchamia synchronizację przy każdym otwarciu aplikacji.
 
-### Synchronizacja Offline
+### Skanowanie pamięci lokalnej
 
-Skonfiguruj synchronizację muzyki offline.
+Skonfiguruj skanowanie pamięci lokalnej i synchronizację muzyki offline.
 
 #### Zsynchronizowane Foldery Offline
 
-Po oznaczeniu folderu online na serwerze w chmurze jako dostępnego offline (za pomocą menu **Więcej akcji**), pojawia się tutaj. Zawartość folderu jest pobierana do **Pliki lokalne → Foldery offline**. Gdy zawartość folderu online zmienia się (pliki dodane, usunięte lub zaktualizowane), aplikacja sprawdza zmiany i aktualizuje lokalną kopię na urządzeniu.
+Po oznaczeniu folderu online na serwerze w chmurze jako dostępnego offline (za pomocą opcji **Włącz tryb offline** w menu **Więcej akcji**), pojawia się tutaj. Zawartość folderu jest pobierana do **Pliki lokalne → Foldery offline**. Gdy zawartość folderu online zmienia się (pliki dodane, usunięte lub zaktualizowane), aplikacja sprawdza zmiany i aktualizuje lokalną kopię na urządzeniu. Lista folderów offline znajduje się w **Ustawienia → Menedżer plików → Zsynchronizowane foldery offline**.
 
 Na tym ekranie możesz ręcznie uruchomić synchronizację folderu offline, wyświetlić folder offline w folderze nadrzędnym i wyłączyć tryb offline dla folderu. Wyłączenie trybu offline usuwa wszystkie lokalne kopie plików z urządzenia.
 
 #### Interwał Czasowy
 
-Wybierz, jak często aplikacja sprawdza foldery offline pod kątem modyfikacji.
+Wybierz, jak często aplikacja sprawdza foldery offline pod kątem modyfikacji. Ta opcja znajduje się w **Ustawienia → Menedżer plików → Interwał synchronizacji folderów offline**.
 
-#### Uruchom Skanowanie Lokalnych Folderów
+#### Skanowanie folderów lokalnych
 
-Skanuje wszystkie lokalne foldery w katalogu **Dokumenty** aplikacji w poszukiwaniu obsługiwanych plików audio. Znalezione pliki są automatycznie dodawane do biblioteki muzycznej. Pliki zlokalizowane na urządzeniu poza katalogiem Dokumenty aplikacji muszą być dodawane do biblioteki muzycznej ręcznie, ponieważ aplikacja nie ma do nich dostępu z powodu ograniczeń bezpieczeństwa iOS / macOS.
+Stuknij **Rozpocznij skanowanie**, aby przeskanować wszystkie lokalne foldery w katalogu **Dokumenty** aplikacji w poszukiwaniu obsługiwanych plików audio. Znalezione pliki są automatycznie dodawane do biblioteki muzycznej. Pliki zlokalizowane na urządzeniu poza katalogiem Dokumenty aplikacji muszą być dodawane do biblioteki muzycznej ręcznie, ponieważ aplikacja nie ma do nich dostępu z powodu ograniczeń bezpieczeństwa iOS / macOS.
 
 **Ważne:** Zalecane jest okresowe inicjowanie synchronizacji muzyki offline, aby biblioteka muzyczna była aktualna z lokalnymi plikami.
 
 ### Personalizacja
 
-Skonfiguruj styl ekranu biblioteki muzycznej. Dostępne trzy opcje: **Proste menu, Grupowane menu, Menu z kartami**. Możesz też włączyć lub wyłączyć okładki albumów na ekranie szczegółów albumu.
+Skonfiguruj styl ekranu biblioteki muzycznej. Dostępne są dwie opcje: **Proste menu** i **Menu zakładkowe**. Możesz też włączyć lub wyłączyć okładki albumów na ekranie szczegółów albumu.
 
 ### Okładki Albumów
 
@@ -191,11 +188,11 @@ Skonfiguruj sposób ładowania i przechowywania okładek albumów.
 - **Typ sieci** — wybierz **Wi-Fi** lub **Wi-Fi i dane komórkowe** do pobierania okładek.
 - **Ładuj okładki albumów dla plików online** — gdy włączone, osadzone okładki są ładowane dla plików w chmurze. Może to zużywać dodatkowe dane sieciowe.
 - **Szukaj w folderze** — gdy włączone, jeśli utwór nie ma osadzonej okładki, aplikacja szuka obrazów JPEG lub PNG w tym samym folderze.
-- **Jakość okładki** — wybierz jakość okładek albumów przechowywanych na urządzeniu.
+- **Jakość** — wybierz jakość okładek albumów przechowywanych na urządzeniu.
 - **Pokaż w folderze** — otwórz folder, w którym są zbuforowane okładki albumów.
-- **Usuń wszystkie** — usuń zbuforowane okładki albumów, aby zwolnić miejsce i wymusić ponowne ładowanie.
+- **Usuń wszystko** — usuń zbuforowane okładki albumów, aby zwolnić miejsce i wymusić ponowne ładowanie.
 
-### Listy Odtwarzania
+### Playlisty
 
 Włącz opcję dodania tej samej piosenki do listy odtwarzania dwukrotnie. Domyślnie ta opcja jest wyłączona.
 
@@ -204,18 +201,18 @@ Włącz opcję dodania tej samej piosenki do listy odtwarzania dwukrotnie. Domy�
 Zarządzaj listą ostatnio odtwarzanych piosenek.
 
 - **Usuń listę** — usuń całą listę ostatnio odtwarzanych piosenek.
-- **Zmień rozmiar listy** — ustaw liczbę elementów wyświetlanych na liście.
-- **Eksportuj listę piosenek** — eksportuj listę ostatnio odtwarzanych piosenek jako M3U, CSV lub TXT. Szczegółowe instrukcje [tutaj](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Liczba elementów na liście** — ustaw liczbę elementów wyświetlanych na liście.
+- **Eksportuj listę** — eksportuj listę ostatnio odtwarzanych piosenek jako M3U, CSV lub TXT. Szczegółowe instrukcje [tutaj](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Ulubione
 
 Zarządzaj listą ulubionych piosenek.
 
-- **Jednoczesna edycja** — gdy włączone, dodanie piosenki do ulubionych dodaje ją zarówno w bibliotece muzycznej, jak i w sekcji plików jednocześnie.
+- **Edycja równoległa** — gdy włączone, dodanie piosenki do ulubionych dodaje ją zarówno w bibliotece muzycznej, jak i w sekcji plików jednocześnie.
 - **Usuń listę** — usuń całą listę ulubionych piosenek.
-- **Eksportuj listę piosenek** — jak Ostatnie, eksportuj ulubione jako M3U, CSV lub TXT.
+- **Eksportuj listę** — jak Ostatnie, eksportuj ulubione jako M3U, CSV lub TXT.
 
-### Usuń Bibliotekę Muzyczną
+### Usuń bibliotekę
 
 Wymaż bazę danych biblioteki muzycznej. Twoje pliki muzyczne w pamięci pozostają niezmienione.
 
@@ -227,11 +224,11 @@ Aktywuj ekran kodu dostępu, aby chronić dane aplikacji 4-cyfrowym numerycznym 
 
 Sekcja Menedżera plików kontroluje sposób transferowania, przechowywania i podglądu plików.
 
-### Transfery Plików
+### Typ sieci do transferów plików
 
 Wybierz preferencje sieciowe do pobierania plików na urządzenie.
 
-### Maksymalna Liczba Równoległych Zadań
+### Limit równoległych transferów plików
 
 Ustaw liczbę równoległych wątków pobierania. Wyższa liczba przyspiesza pobieranie, ale zużywa więcej baterii.
 
@@ -249,13 +246,13 @@ Wybierz domyślny katalog pobierania lub zezwól aplikacji na pytanie przy każd
 
 ### Zsynchronizowane Foldery Offline
 
-Zarządzaj synchronizacją offline dla wybranych folderów. Aby włączyć synchronizację offline, stuknij przycisk z trzema kropkami obok folderu i wybierz **Tryb dostępny offline**. Nowe pliki dodane do folderu w chmurze są automatycznie pobierane na urządzenie. Więcej o trybach offline [tutaj](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Zarządzaj synchronizacją offline dla wybranych folderów. Aby włączyć synchronizację offline, stuknij przycisk z trzema kropkami obok folderu i wybierz **Włącz tryb offline**. Nowe pliki dodane do folderu w chmurze są automatycznie pobierane na urządzenie. Więcej o trybach offline [tutaj](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interwał Czasowy
+### Interwał synchronizacji folderów offline
 
 Wybierz, jak często foldery offline są synchronizowane. **Natychmiast** uruchamia synchronizację przy każdym otwarciu aplikacji.
 
-### Pokaż Pełne Nazwy Plików
+### Pokazuj wszystkie rozszerzenia nazw plików
 
 Pokaż kompletne nazwy plików, włącznie z rozszerzeniami, w menedżerze plików.
 
@@ -263,15 +260,15 @@ Pokaż kompletne nazwy plików, włącznie z rozszerzeniami, w menedżerze plik�
 
 Wyłącz edycję plików online, aby przełączyć się do trybu tylko do odczytu dla podłączonych usług w chmurze i zapobiec przypadkowym usunięciom. To działanie usuwa operacje edycji plików z interfejsu użytkownika.
 
-### Kopiuj Pliki przy Otwieraniu
+### Podczas otwierania plików zewnętrznych w tej aplikacji
 
 Określ, jak aplikacja obsługuje importowane pliki z innych aplikacji.
 
-### Miniatury Plików
+### Przechowywanie miniatur
 
 Zarządzaj i usuwaj wygenerowane miniatury plików, aby zwolnić miejsce.
 
-### Usuń Pliki Tymczasowe
+### Pliki tymczasowe
 
 Wyczyść folder pamięci podręcznej aplikacji, aby odzyskać miejsce.
 
@@ -287,11 +284,11 @@ Wybierz metodę skalowania używaną przy zapisywaniu okładki albumu do tagów 
 
 Gdy włączone, aplikacja automatycznie aktualizuje metadane pliku na serwerze w chmurze po zakończeniu edycji.
 
-### Usuń Plik Po Edycji Online
+### Edytuj pliki online
 
-Wybierz, czy aplikacja powinna usuwać pobraną kopię po zakończeniu edycji pliku online na serwerze w chmurze.
+Wybierz, czy aplikacja powinna usuwać pobraną kopię po zakończeniu edycji pliku online na serwerze w chmurze: **Zawsze usuwaj pobrany plik** lub **Nie usuwaj pobranego pliku**.
 
-### Przyciski Ekranu Głównego
+### Przyciski na głównym ekranie
 
 Wybierz, które przyciski są widoczne na głównym ekranie edytora tagów audio.
 
@@ -311,21 +308,17 @@ Zmień ustawienia CarPlay tutaj. To menu jest również dostępne w interfejsie 
 
 Skonfiguruj opcje sortowania dla wszystkich ekranów CarPlay.
 
-### Limit Ładowania Treści
+### Liczba elementów na stronę
 
 Wybierz, czy aplikacja używa paginacji na ekranie CarPlay. Paginacja utrzymuje responsywność menu w dużych bibliotekach.
 
-### Kolor Gradientu Ikon Menu
+### Schemat kolorów
 
 Wybierz schemat kolorów dla ekranu głównego CarPlay.
 
 ### Pokaż Obrazy
 
 Wyłącz obrazy na ekranie CarPlay, aby zoptymalizować prędkość ładowania i zmniejszyć zużycie pamięci w dużych bibliotekach.
-
-### Wstrzymaj Odtwarzanie Po Połączeniu
-
-Włącz to, aby uniknąć nagłego głośnego dźwięku po podłączeniu urządzenia do CarPlay.
 
 ## Wi-Fi Drive
 
@@ -335,13 +328,9 @@ Aktywuj **Wi-Fi Drive**, aby przenosić pliki z komputera na urządzenie za pomo
 
 Dostosuj interfejs użytkownika do swoich preferencji.
 
-### Ikona Aplikacji
-
-Wybierz alternatywną ikonę aplikacji dla ekranu głównego (Premium).
-
 ### Schemat Kolorów
 
-Wybierz motyw interfejsu użytkownika i włącz tryb ciemny. Gdy wybrane jest **Domyślne**, aplikacja stosuje się do ustawień wyglądu urządzenia.
+Wybierz motyw interfejsu użytkownika i włącz tryb ciemny. Gdy wybrany jest **Automatyczny**, aplikacja stosuje się do ustawień wyglądu urządzenia.
 
 ### Styl Tła
 
@@ -351,7 +340,7 @@ Zmodyfikuj styl tła aplikacji. Obecnie jedyną opcją jest **Rozmyta okładka a
 
 Dostosuj sposób wyświetlania elementów na listach. Przydatne na małych ekranach — możesz pozwolić aplikacji automatycznie dostosować wysokość wiersza lub wyświetlać mniejsze ikony w komórkach listy.
 
-### Limit Ładowania Treści
+### Liczba elementów na stronę
 
 Domyślnie aplikacja używa paginacji do przyspieszenia ładowania treści. Możesz wyłączyć paginację, aby ładować wszystko naraz.
 
@@ -359,13 +348,13 @@ Domyślnie aplikacja używa paginacji do przyspieszenia ładowania treści. Moż
 
 Zmień styl prezentacji sekcji **Pliki lokalne**.
 
-### Styl Ekranu Biblioteka Muzyczna
+### Styl ekranu biblioteki
 
-Dostosuj wygląd ekranu **Biblioteka muzyczna**.
+Dostosuj wygląd ekranu **Biblioteka**. Ta opcja znajduje się w **Ustawienia → Biblioteka → Personalizacja**.
 
 ### Styl Ekranu Odtwarzacza Audio
 
-Skonfiguruj wygląd ekranu **Odtwarzacza audio**.
+Skonfiguruj wygląd ekranu **Odtwarzacz audio**. Ta opcja znajduje się w **Ustawienia → Odtwarzacz audio → Personalizacja**.
 
 ### Styl Menu Kontekstowego
 
@@ -373,21 +362,25 @@ Wybierz styl menu kontekstowego wyświetlanego po stuknięciu przycisku **Więce
 
 ## Okno
 
-Dostępne na Mac i Catalyst. Skonfiguruj preferencje związane z oknem, takie jak domyślny rozmiar i zachowanie przy uruchomieniu.
+Skonfiguruj preferencje związane z oknem.
 
-## Ekran
+### Nowe okno
+
+Otwórz dodatkowe okno aplikacji, aby pracować w kilku widokach obok siebie (dostępne na urządzeniach obsługujących wiele okien).
+
+### Zapobiegaj blokadzie ekranu
 
 Wybierz, czy ekran powinien pozostać aktywny podczas używania aplikacji. Przydatne podczas skanowania dużych bibliotek lub długotrwałej pracy z tagami.
 
 ## Dostępność
 
-Aktywuj **Tryb tekstu**, aby ukryć wszystkie obrazy w interfejsie użytkownika. Tryb tekstu jest włączany automatycznie gdy VoiceOver jest aktywny i jest również przydatny dla bardzo małych lub tylko tekstowych konfiguracji.
+Aktywuj **Tryb tekstowy**, aby ukryć wszystkie obrazy w interfejsie użytkownika. Tryb tekstowy jest włączany automatycznie gdy VoiceOver jest aktywny i jest również przydatny dla bardzo małych lub tylko tekstowych konfiguracji.
 
 ## Język
 
 Zmień język aplikacji i nadpisz domyślny systemowy. Zmiana wchodzi w życie po całkowitym zamknięciu i ponownym otwarciu Flacbox. Aktualnie obsługiwane lokalizacje obejmują: afrykanerski, akan, albański, amharski, arabski, armeński, asamski, ajmara, azerbejdżański, bambara, bengalski, baskijski, białoruski, bośniacki, bułgarski, birmański, kataloński, cebuano, chiński (uproszczony), chiński (tradycyjny), korsykański, chorwacki, czeski, duński, dhivehi, dogri, holenderski, angielski, esperanto, estoński, ewe, filipiński, fiński, francuski, galicyjski, ganda, gruziński, niemiecki, grecki, guarani, gudżarati, haitański kreolski, hausa, hawajski, hebrajski, hindi, hmong, węgierski, islandzki, igbo, iloko, indonezyjski, irlandzki, włoski, japoński, jawajski, kannada, kazachski, khmerski, kinyarwanda, koreański, krio, kurdyjski, sorani kurdyjski, kirgiski, laotański, łaciński, łotewski, lingala, litewski, luksemburski, macedoński, maithili, malgaski, malajski, malajalam, maltański, maoryski, marathi, mizo, mongolski, nepalski, sotho północny, norweski bokmål, nyanja, odia, oromo, pasztuński, perski, polski, portugalski, pendżabski, rumuński, rosyjski, samoański, sanskryt, szkocki gaelicki, serbski, shona, sindhi, syngaleski, słowacki, słoweński, somalijski, sotho południowy, hiszpański, sundajski, suahili, szwedzki, tadżycki, tamilski, tatarski, telugu, tajski, tsonga, turecki, turkmeński, ukraiński, urdu, ujgurski, uzbecki, wietnamski, walijski, xhosa, jidysz, joruba, zulu.
 
-## Kopia Zapasowa i Przywracanie
+## Kopia zapasowa i przywracanie
 
 Użyj tej funkcji, aby wykonać kopię zapasową wszystkich danych aplikacji lub przenieść je na inne urządzenie. Możesz wybrać, co dołączyć:
 
@@ -401,7 +394,7 @@ Aby przywrócić dane aplikacji na nowym urządzeniu, przenieś plik kopii zapas
 
 Szczegółowe instrukcje krok po kroku: [Jak przenosić bibliotekę muzyczną między urządzeniami: Przewodnik krok po kroku](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Pomoc
+## Podręcznik użytkownika
 
 Uzyskaj dostęp do przewodnika po aplikacji, aby uzyskać pomoc i wskazówki dotyczące efektywnego używania aplikacji.
 
@@ -417,7 +410,7 @@ Masz opinię lub potrzebujesz pomocy? Wyślij opinię bezpośrednio z aplikacji 
 
 Udostępnij aplikację przyjaciołom, aby promować jej używanie.
 
-## Odkryj Więcej Aplikacji
+## Pobierz więcej aplikacji
 
 Poznaj inne aplikacje od Everappz.
 

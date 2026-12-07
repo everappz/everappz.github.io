@@ -14,7 +14,7 @@ readingTime: 11
 
 Yhteydet-näytöllä voit yhdistää jokaisen lähteen, joka sisältää musiikkisi — suositut pilvipalvelut, itse isännöidyt mediapalvelimet, Mac tai PC, henkilökohtainen NAS, Apple Time Capsule, WD My Cloud Home, jopa USB-muistitikku — ja käyttää niitä kaikkia yhdestä yhtenäisestä käyttöliittymästä. Yhteydet on myös paikka, jossa määrität Pikakäytön syvälle sisäkkäisiin pilvisiin kansioihin ja johon todennat Last.fm scrobbling-toimintoa varten.
 
-Näyttö on jaettu selkeästi merkittyihin osioihin: Pikakäyttö yläosassa (suosikkipilvikansiosi), Pilvipalvelu (lisäämäsi tilit), Paikallinen verkko (Bonjour-löydetyt laitteet), Tietokone (Wi-Fi Drive, iTunes File Sharing, SMB), Ulkoiset lisävarusteet (yhdistetyt USB-muistitikut) ja Muut palvelut (Last.fm ja vastaavat).
+Näyttö on jaettu selkeästi merkittyihin osioihin, joten se sopii yhtä hyvin yhdelle iCloud Drive -tilille kuin useisiin pilvipalveluihin ja NAS-laitteisiin hajautetulle kirjastolle: Pikakäyttö yläosassa (suosikkipilvikansiosi), Pilvipalvelu (lisäämäsi tilit), Paikallinen verkko (Bonjourin avulla löydetyt laitteet), Tietokone (Wi-Fi Drive, iTunes File Sharing, SMB), Ulkoiset lisävarusteet (yhdistetyt USB-muistitikut) ja Muut palvelut (Last.fm ja vastaavat).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic Yhteydet-näyttö" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-main.webp" >}}
@@ -23,7 +23,7 @@ Näyttö on jaettu selkeästi merkittyihin osioihin: Pikakäyttö yläosassa (su
 ## Yhdistä pilvipalveluun
 
 - Avaa Yhteydet-välilehti.
-- Valitse valikosta 'Yhdistä pilvipalveluun'.
+- Valitse valikosta 'Yhdistä pilvitallennus'.
 - Valitse pilvipalvelu listasta.
 - Kirjaudu sisään palveluntarjoajan virallisella valtuutussivulla (Evermusic ei koskaan näe salasanaasi).
 - Napauta Valmis.
@@ -49,7 +49,7 @@ Evermusic tukee kaikkia suosittuja pilvi- ja itse isännöityjä palveluja. Ilma
 
 Käytämme vain virallista SDK:ta ja suojattua yhteyttä vuorovaikutukseen yhdistettyjen pilvipalvelujen kanssa. Kirjautumisesi ja salasanasi eivät ole sovelluksen käytettävissä. Kaikki sovelluksen pyynnöt pilvipalveluun on salattu.
 
-Kun syötät kirjautumistietosi, sovellus näyttää pilvipalveluntarjoajan virallisen valtuutussivun, ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Pilvipalveluntarjoaja lähettää onnistuneen valtuutuksen jälkeen auth-tokenin sovellukselle, jota käytetään API-kutsuissa.
+Kun syötät käyttäjätunnuksesi ja salasanasi, sovellus näyttää pilvipalveluntarjoajan virallisen valtuutussivun, ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Onnistuneen valtuutuksen jälkeen pilvipalveluntarjoaja lähettää sovellukselle auth-tokenin, jota käytetään API-kutsujen tekemiseen.
 
 Auth-token on digitaalinen avain, jonka avulla kolmannen osapuolen sovellukset voivat vuorovaikuttaa pilvipalvelun kanssa. Auth-token tallennetaan laitteellesi turvalliseen järjestelmävarastoon nimeltä Keychain. Voit ladata tiedostoja yhdistetystä pilvipalvelusta laitteellesi, ja ne sijoitetaan sovelluksen 'Asiakirjat'-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetulla tiedostonhallinnalla.
 
@@ -67,7 +67,7 @@ Voit myös irrottaa yhdistetyt pilvitilit sovelluksessa, jolloin auth-token pois
 - Napauta '...'-painiketta: palvelun otsikon vieressä näet '...'-painikkeen. Napauta sitä lisävaihtoehtojen käyttämiseksi.
   - **Nimeä uudelleen**: jos haluat muuttaa pilvipalvelun nimen listassasi, valitse 'Nimeä uudelleen'.
   - **Asetukset**: pilvipalvelun kokoonpanon tai todennustietojen muuttamiseksi valitse 'Asetukset'. Joskus voit joutua uudelleenvaltuuttamaan yhdistetyn pilvipalvelun, jos valtuutustoken on vanhentunut.
-  - **Irrottaa**: jos haluat katkaista yhteyden sovelluksen ja pilvipalvelun väliltä kokonaan, valitse 'Irrottaa'. Huomaa, että tämän vaihtoehdon valitseminen poistaa kaikki tähän pilvipalveluun liittyvät kappaleet sovelluksen musiikkikirjastosta, mutta ne pysyvät palvelimella.
+  - **Katkaise yhteys**: jos haluat katkaista yhteyden sovelluksen ja pilvipalvelun väliltä kokonaan, valitse 'Katkaise yhteys'. Huomaa, että tämän vaihtoehdon valitseminen poistaa kaikki tähän pilvipalveluun liittyvät kappaleet sovelluksen musiikkikirjastosta, mutta ne pysyvät palvelimella.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Yhdistetyn pilvipalvelun lisätoimintojen valikko" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-storage-more-actions.webp" >}}
@@ -79,13 +79,13 @@ Voit myös yhdistää tietokoneesi, henkilökohtaisen NAS-laitteesi tai muut ver
 
 ## Yhdistä tietokoneeseen SMB:n avulla
 
-- Napauta 'Yhdistä pilvipalveluun' → SMB.
+- Napauta 'Yhdistä pilvitallennus' → SMB.
 - Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi
 - Valitse protokollaversio: Auto, SMB1, SMB2
 - Syötä käyttäjätunnus ja salasana (tarvittaessa)
 - Napauta 'Valmis'.
 
-Jos yhteys onnistuu, näet yhdistetyn tallennustilan 'Pilvipalvelu'-osiossa.  
+Jos yhteys onnistuu, näet yhdistetyn tallennustilan 'Pilvitallennus'-osiossa.  
 Täydellinen opas Mac- tai PC-yhteyden muodostamiseen SMB:n avulla on saatavilla [täältä](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 {{< cards cols="1">}}
@@ -132,7 +132,7 @@ Tässä on vaiheittainen opas Wi-Fi Driven käyttöön.
 ## Ota Wi-Fi Drive käyttöön
 
 - Avaa sovellus ja siirry 'Yhteydet'-välilehteen.
-- Valitse 'Yhdistä Wi-Fi-verkon kautta' siirtyäksesi Wi-Fi Drive -päänäyttöön.
+- Valitse 'Yhdistä Wi-Fillä' siirtyäksesi Wi-Fi Drive -päänäyttöön.
 - Napauta 'Käynnistä Wi-Fi Drive' ottaaksesi Wi-Fi Drive käyttöön.
 
 ## Käytä Wi-Fi Drivea tietokoneellasi
@@ -167,7 +167,7 @@ Yksityiskohtaiset ohjeet iTunes File Sharingin käyttöön ovat saatavilla [tä�
 
 ## Yhdistä USB-muistikortti
 
-Jos sinulla on SD-kortti, voit yhdistää sen Lightning-kortinlukijan avulla. Sovellus tukee tällä hetkellä Apple Certified -kortinlukijoita ja iXpand Flash Driveja. Jos sinulla on iXpand Flash Drive — aseta se Lightning-porttiin ja avaa sovellus. Näet 'Ulkoinen laite yhdistetty' -viestin ja laitteen tiedot. Napauta flash drive -kuvaketta siirtyäksesi musiikkikansioon ja napauta mitä tahansa äänitiedostoa aloittaaksesi toiston. Yksityiskohtaiset ohjeet USB-muistikortin yhdistämiseen iPhoneen ovat saatavilla [täältä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Jos sinulla on SD-kortti, voit yhdistää sen Lightning-kortinlukijan avulla. Sovellus tukee tällä hetkellä Apple Certified -kortinlukijoita ja iXpand Flash Driveja. Jos sinulla on iXpand Flash Drive — aseta se Lightning-porttiin ja avaa sovellus. Näet 'Laite yhdistetty' -viestin ja laitteen tiedot. Napauta flash drive -kuvaketta siirtyäksesi musiikkikansioon ja napauta mitä tahansa äänitiedostoa aloittaaksesi toiston. Yksityiskohtaiset ohjeet USB-muistikortin yhdistämiseen iPhoneen ovat saatavilla [täältä](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Tiedostonhallinta
 
@@ -175,12 +175,12 @@ Kun olet yhdistänyt pilvipalvelun, napauta sen kuvaketta nähdäksesi kaikki sa
 
 ## Ylätyökalupalkki
 
-Navigointipalkin alla sijaitseva ylätyökalupalkki tarjoaa useita hyödyllisiä toimintoja. Voit näyttää tai piilottaa sen yksinkertaisella alaspäin pyyhkäisyelkeellä. Käytettävissä olevat toiminnot:
+Navigointipalkin alla kätevästi sijaitseva ylätyökalupalkki tarjoaa useita hyödyllisiä toimintoja helposti saataville. Voit näyttää tai piilottaa työkalupalkin yksinkertaisella alaspäin pyyhkäisyllä. Käytettävissä olevat toiminnot:
 
-- **Haku**: Tämä vaihtoehto mahdollistaa nopean haun nykyisessä hakemistossa tiettyjen tiedostojen tai kansioiden löytämiseksi.
-- **Jatka toistoa**: Jos sovelluksen asetuksissa on otettu käyttöön, tämä ominaisuus palauttaa äänentoisttimen jonon ja viimeisen mediaposition nykyiselle kansiolle.
-- **Toista kaikki**: Tämä toiminto skannaa nykyisen kansion ja sen alikansiot lisäten kaikki löydetyt äänitiedostot uuteen soittimeen.
-- **Toista satunnaisessa järjestyksessä**: Samanlainen kuin 'Toista kaikki', mutta sekoittaa tiedostot ennen niiden lisäämistä äänentoistimen jonoon.
+- **Haku**: Tämä vaihtoehto mahdollistaa nopean haun nykyisessä hakemistossa, joten tiettyjen tiedostojen tai kansioiden löytäminen on vaivatonta.
+- **Jatka toistoa**: Jos tämä ominaisuus on otettu käyttöön sovelluksen asetuksissa, se palauttaa soittimen jonon ja viimeisimmän toistokohdan nykyiselle kansiolle. Näin voit kätevästi jatkaa musiikkikirjastossasi siitä, mihin jäit.
+- **Toista kaikki**: Kun valitset tämän toiminnon, sovellus skannaa nykyisen kansion ja sen alikansiot ja lisää kaikki löydetyt äänitiedostot uuteen soittimen jonoon. Tämä on hyödyllistä, kun haluat toistaa kaiken tietyn hakemiston musiikin.
+- **Sekoita kaikki**: Kuten 'Toista kaikki', tämä toiminto skannaa nykyisen kansion ja sen alikansiot, mutta sekoittaa tiedostot ennen niiden lisäämistä soittimen jonoon. Se on loistava tapa nauttia musiikista satunnaisessa järjestyksessä vaihtelun vuoksi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ylätyökalupalkki pilvisessä kansiossa" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -191,13 +191,13 @@ Navigointipalkin alla sijaitseva ylätyökalupalkki tarjoaa useita hyödyllisiä
 Kun avaat kansion sovelluksessa, löydät kätevän joukon toimintoja napauttamalla '...'-painiketta näytön oikeassa yläkulmassa.  
 Tässä on erittely näistä toiminnoista:
 
-- **Valita**: Aktivoi tiedoston valintamoodi. Tämä moodi mahdollistaa yhden tai useamman tiedoston valitsemisen kansiossa.
-- **Uusi kansio**: Luo uusi kansio nykyiseen kansioon.
-- **Ota offline-tila käyttöön**: Aktivoi offline-tila nykyiselle kansiolle. Se seuraa aktiivisesti kansiota muutosten varalta. Jos lisäät uusia tiedostoja verkkoon, sovellus lataa ne automaattisesti laitteellesi.
-- **Lataa tiedostoja**: Lataa tiedostoja laitteeltasi verkkoon.
-- **Haku**: Etsi tiettyjä tiedostoja nykyisessä kansiossa.
-- **Lajittele**: Lajittele tiedostot kansioissa kriteerien mukaan, kuten nimi, koko tai muokattu päivämäärä.
-- **Ruudukko/listakatselunäkymä**: Vaihda taulukkonäkymän ja pikkukuvanäkymän välillä.
+- **Valitse**: Ota tiedostojen valintatila käyttöön. Tässä tilassa voit valita kansiosta yhden tai useamman tiedoston ja suorittaa toimintoja valituille kohteille helposti.
+- **Uusi kansio**: Luo uusi kansio nykyiseen kansioon. Tämän ominaisuuden avulla voit järjestää tiedostosi ja pitää kirjastosi hyvin jäsenneltynä.
+- **Ota offline-tila käyttöön**: Ota offline-tila käyttöön nykyiselle kansiolle. Offline-tila on enemmän kuin pelkkä lataus: se seuraa aktiivisesti kansion muutoksia. Jos lisäät kansioon uusia tiedostoja verkossa, sovellus lataa ne automaattisesti laitteellesi. Näin paikallinen kirjastosi pysyy ajan tasalla palvelimen muutosten kanssa.
+- **Lataa tiedostoja**: Lähetä tiedostoja laitteeltasi verkkokansioon. Tällä toiminnolla voit siirtää tiedostoja pilveen tai palvelimelle, jolloin ne ovat käytettävissä mistä tahansa.
+- **Haku**: Etsi tiettyjä tiedostoja nykyisestä kansiosta. Tämä on erityisen hyödyllistä, kun haluat löytää nopeasti tiettyjä kohteita suuresta kokoelmasta.
+- **Lajittele**: Lajittele kansion tiedostot esimerkiksi nimen, koon tai muokkauspäivän mukaan. Oletuslajittelu noudattaa yleensä palvelimen lajittelujärjestystä, mutta voit muuttaa sen mieltymystesi mukaan.
+- **Ruudukko/listakatselunäkymä**: Vaihda kahden näkymän välillä: taulukkonäkymä ja pikkukuvanäkymä. Taulukkonäkymä esittää tiedostot luettelona, kun taas pikkukuvanäkymä näyttää tiedostoista visuaaliset esikatselut, joten sisällön tunnistaa yhdellä silmäyksellä.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Nykyisen kansion lisätoimintojen valikko" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-folder-options.webp" >}}
@@ -205,11 +205,11 @@ Tässä on erittely näistä toiminnoista:
 
 ## Muokkaa verkkotiedostoja
 
-Kun sinun täytyy hallita useita tiedostoja pilvipalvelussa Evermusicillä, voit käyttää valintamoodia. Seuraa näitä ohjeita:
+Kun sinun täytyy hallita useita tiedostoja pilvipalvelussasi Evermusicissa, voit sujuvoittaa toimintojasi valintatilan avulla. Hallitse tiedostoja tehokkaasti näiden ohjeiden avulla:
 
-- **Aktivoi valintamoodi**: Avaa sovellus laitteellasi ja siirry pilvipalvelusi sisältävään osioon. Etsi '...' (ellipsis) -painike oikeassa yläkulmassa. Napauta sitä ja valitse 'Valita' aktivoidaksesi valintamoodin.
-- **Valitse tiedostoja**: Näet valintaruudut jokaisen tiedoston tai kansion vieressä. Valitse yksi tai useampi napauttamalla valintaruutuja.
-- **Suorita erilaisia toimintoja**: Kun olet valinnut hallittavat tiedostot tai kansiot, sinulla on pääsy useisiin toimintoihin.
+- **Aktivoi valintatila**: Avaa sovellus laitteellasi ja siirry osioon, jossa pilvipalvelusi on. Etsi oikeasta yläkulmasta '...' (kolme pistettä) -painike. Napauta sitä ja valitse valikosta 'Valitse' ottaaksesi valintatilan käyttöön.
+- **Valitse tiedostoja**: Jokaisen luettelossa näkyvän tiedoston tai kansion viereen ilmestyy valintaruutu. Valitse yksi tai useampi tiedosto tai kansio napauttamalla niiden vieressä olevia valintaruutuja.
+- **Suorita erilaisia toimintoja**: Kun olet valinnut hallittavat tiedostot tai kansiot, käytössäsi on useita tarpeisiisi sopivia toimintoja:
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Valintamoodi verkkotiedostoille" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-selection-mode.webp" >}}
@@ -220,45 +220,45 @@ Kun sinun täytyy hallita useita tiedostoja pilvipalvelussa Evermusicillä, voit
 Tiedoston otsikon lähellä näet ellipsis-symbolin '...' (kolme pistettä) — tämä on toimintovalikko.  
 Napauta sitä paljastaaksesi käytettävissä olevien toimintojen listan:
 
-- **Toista seuraavana**: Lisää valitun tiedoston soittimen jonosi yläosaan.
-- **Toista myöhemmin**: Tämä vaihtoehto lisää tiedoston soittimen jonosi alaosaan.
-- **Lisää musiikkikirjastoon**: Tämä toiminto mahdollistaa tiedoston lisäämisen musiikkikirjastoosi.
-- **Lisää soittolistaan**: Käytä tätä toimintoa lisätäksesi tiedoston olemassa olevaan soittolistaan tai luodaksesi uuden.
-- **Muokata äänitunnisteita**: Tällä vaihtoehdolla voit käyttää Evermusicin sisäänrakennettua tunnistemuokkainta. Tiedosto ladataan väliaikaisesti ja ladataan sitten palvelimelle, kun vahvistat muutokset.
-- **Lisää suosikkeihin**: Tämä toiminto lisää tiedoston suosikkitiedostojesi listaan.
-- **Ladata**: Valitse tämä toiminto ladataksesi tiedoston tai kansion laitteellesi.
-- **Nimeä uudelleen**: Tämä vaihtoehto mahdollistaa tiedoston uudelleennimeämisen suoraan etätallennustilassa.
-- **Siirrä**: Valitse tämä toiminto siirtääksesi tiedoston eri kansioon pilvipalvelussasi.
-- **Avaa sovelluksessa**: Käytä tätä toimintoa viedäksesi tiedoston toiseen yhteensopivaan sovellukseen.
-- **Poistaa**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa tiedoston pysyvästi pilvipalvelustasi. Tätä poistoa ei voi kumota.
+- **Toista seuraavaksi**: Valitse tämä toiminto lisätäksesi valitun tiedoston soittimen jonon alkuun, jolloin se toistetaan heti nykyisen kappaleen jälkeen.
+- **Toista myöhemmin**: Tämä vaihtoehto lisää tiedoston soittimen jonon loppuun, jolloin se toistetaan nykyisen jonon jälkeen.
+- **Lisää musiikkikirjastoon**: Tällä toiminnolla voit lisätä tiedoston musiikkikirjastoosi, jossa se on helposti saatavilla ja siististi järjestetty esittäjän, albumin, tyylilajin tai säveltäjän mukaan.
+- **Lisää soittolistalle**: Käytä tätä toimintoa lisätäksesi tiedoston olemassa olevaan soittolistaan tai luodaksesi uuden.
+- **Muokkaa äänitunnisteita**: Tällä vaihtoehdolla pääset Evermusicin sisäänrakennettuun tunnistemuokkaimeen, jolla voit muokata valitun tiedoston äänitunnisteita. Tiedosto ladataan väliaikaiseen hakemistoon ja lähetetään sitten takaisin tallennustilaan, kun vahvistat muutokset.
+- **Lisää suosikkeihin**: Tämä toiminto lisää tiedoston suosikkitiedostojesi listaan nopeaa ja kätevää käyttöä varten.
+- **Lataa**: Valitse tämä toiminto ladataksesi tiedoston tai kansion laitteellesi, jolloin se on käytettävissä myös offline-tilassa.
+- **Nimeä uudelleen**: Tällä vaihtoehdolla voit nimetä tiedoston uudelleen suoraan etätallennustilassa ja antaa sille haluamasi nimen.
+- **Siirrä**: Valitse tämä toiminto siirtääksesi tiedoston toiseen kansioon pilvipalvelussasi, mikä auttaa pitämään tiedostorakenteen järjestyksessä.
+- **Avaa sovelluksessa**: Käytä tätä toimintoa viedäksesi tiedoston toiseen yhteensopivaan sovellukseen. Tiedosto ladataan laitteellesi, minkä jälkeen avautuu Jaa-ikkuna jatkojakamista tai muita toimintoja varten.
+- **Poista**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa tiedoston pysyvästi pilvipalvelustasi. Tätä poistoa ei voi kumota.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Yksittäisen tiedoston lisätoimintojen valikko" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
 {{< /cards >}}
 
-Jos toimintojen lista ylittää käytettävissä olevan näyttötilan, vierittää alaspäin toimintovalikossa.
+Jos toimintojen luettelo ei mahdu näytölle, vieritä toimintovalikkoa alaspäin nähdäksesi lisää vaihtoehtoja.
 
 ## Kansiotoiminnot
 
-Jokaiselle pilvipalvelusi kansiolle on saatavilla erilaisia toimintoja. Napauta ellipsis-kuvaketta '...' kansion otsikon vieressä. Käytettävissä olevat toiminnot:
+Jokaiselle pilvipalvelusi kansiolle on saatavilla erilaisia toimintoja. Avaa nämä vaihtoehdot napauttamalla kansion otsikon vieressä olevaa kolmen pisteen kuvaketta '...'. Jos et näe kaikkia toimintoja, vieritä alaspäin nähdäksesi lisää vaihtoehtoja. Käytettävissä olevat toiminnot:
 
 - **Toista kaikki**: Korvaa nykyinen soittimen jono kaikilla valitun kansion kohteilla.
-- **Toista seuraavana**: Lisää koko kansio soittimen jonon yläosaan.
-- **Toista myöhemmin**: Liitä kansion sisältö soittimen jonon alaosaan.
-- **Lisää musiikkikirjastoon**: Tämä toiminto integroi kansion sisällön saumattomasti musiikkikirjastoosi.
-- **Lisää soittolistaan**: Voit sisällyttää koko kansion soittolistaan; kansion nimi liitetään automaattisesti.
-- **Lisää suosikkeihin**: Käytä tätä toimintoa lisätäksesi kansion suosikkitiedostojesi listaan.
-- **Ota offline-tila käyttöön**: Aktivoimalla offline-tilan sovellus skannaa jatkuvasti muutoksia ja uudet tiedostot ladataan automaattisesti.
-- **Ladata**: Lataa kaikki kansion sisällöt laitteellesi offline-käyttöä varten.
+- **Toista seuraavaksi**: Lisää koko kansio soittimen jonon alkuun heti parhaillaan toistettavan kohteen jälkeen.
+- **Toista myöhemmin**: Liitä kansion sisältö soittimen jonon loppuun.
+- **Lisää musiikkikirjastoon**: Tämä toiminto lisää kansion sisällön saumattomasti musiikkikirjastoosi, jossa se on helposti saatavilla ja siististi järjestetty esittäjän, albumin, tyylilajin tai säveltäjän mukaan.
+- **Lisää soittolistalle**: Voit lisätä koko kansion soittolistaan. Voit myös luoda uuden soittolistan, jolle annetaan automaattisesti kansion nimi.
+- **Lisää suosikkeihin**: Käytä tätä toimintoa lisätäksesi kansion suosikkitiedostojesi listaan nopeaa ja kätevää käyttöä varten.
+- **Ota offline-tila käyttöön**: Kun otat offline-tilan käyttöön valitulle kansiolle, sovellus tekee enemmän kuin pelkän latauksen. Se etsii jatkuvasti muutoksia, ja jos verkkokansioon lisätään uusia tiedostoja, ne ladataan automaattisesti sovellukseen.
+- **Lataa**: Lataa kansion koko sisältö laitteellesi offline-käyttöä varten.
 - **Nimeä uudelleen**: Nimeä kansio uudelleen suoraan etätallennustilassa.
-- **Siirrä**: Siirrä kansio eri sijaintiin pilvipalvelussasi.
-- **Poistaa**: Ole varovainen, sillä tämä toiminto poistaa kansion ja sen sisällön pysyvästi. Tätä toimintoa ei voi kumota.
+- **Siirrä**: Siirrä kansio toiseen sijaintiin pilvipalvelussasi.
+- **Poista**: Ole varovainen tämän toiminnon kanssa, sillä se poistaa kansion ja sen sisällön pysyvästi pilvipalvelustasi. Tätä toimintoa ei voi kumota.
 
 
 ## Pikakäyttö
 
 Pikakäyttö-osio sijaitsee näytön yläosassa. Se antaa sinulle nopean pääsyn suosikkikansioihisi ja viimeksi avattuihin tiedostoihin yhdistettyjen pilvipalvelujen kautta.
-Aina kun avaat tiedoston tai kansion pilvestä, se lisätään 'Äskettäin avattu' -listaan. Tyhjentääksesi tämän listan, avaa 'Äskettäin', napauta 'Lisää toimintoja' -painiketta ja valitse 'Poista lista'. Voit myös merkitä syvälle sisäkkäisiä kansioita Suosikeiksi päästäksesi niihin nopeasti ilman hakemistorakenteen selaamista.
+Aina kun avaat tiedoston tai kansion pilvestä, se lisätään 'Viimeisimmät'-listaan. Tyhjentääksesi tämän listan, avaa 'Viimeisimmät', napauta 'Lisää toimintoja' -painiketta ja valitse 'Poista lista'. Voit myös merkitä syvälle sisäkkäisiä kansioita Suosikeiksi päästäksesi niihin nopeasti ilman hakemistorakenteen selaamista.
 
 ## Muut palvelut
 

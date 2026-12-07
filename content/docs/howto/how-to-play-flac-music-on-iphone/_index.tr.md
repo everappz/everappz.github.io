@@ -71,11 +71,11 @@ Bu, toplamda 120'den fazla format demektir ve modern bir müzik koleksiyonundaki
 
 ## BASS Motoru Dahil Üç Ses Motoru
 
-Oynatma motorunu Ayarlar, ardından Ses Çalar, ardından Ses Kodeği bölümünde seçebilirsiniz:
+Oynatma motorunu Ayarlar, ardından Ses Oynatıcı, ardından Genel, ardından Oynatma Altyapısı bölümünde seçebilirsiniz:
 
-- **System Codec + FFmpeg** — maksimum uyumluluk ve kararlılık.
-- **FFmpeg** — perde düzeltmesini ve özel bir çıkış örnekleme hızını açan FFmpeg yolunu zorlar.
-- **BASS™ motoru** — [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer) sürümünde eklenen profesyonel oynatma çekirdeği. Gerçek zamanlı ses efektlerini, DSP işlemciyi, müzik görselleştiriciyi, tracker ve MOD oynatmayı ve yüksek kaliteli yeniden örneklemeyi açar. Ayrıca bağımsız perde kontrolü (±60 semitones) ve tempo kontrolü (0.1×'den 4×'e) ekler.
+- **Standart** — maksimum uyumluluk ve kararlılık.
+- **Evrensel** — perde düzeltmesini ve özel bir çıkış örnekleme hızını açan FFmpeg yolunu zorlar.
+- **Ses Efektleri** — [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer) sürümünde eklenen BASS™ profesyonel oynatma çekirdeği. Gerçek zamanlı ses efektlerini, DSP işlemciyi, müzik görselleştiriciyi, tracker ve MOD oynatmayı ve yüksek kaliteli yeniden örneklemeyi açar. Ayrıca bağımsız perde kontrolü (±60 semitones) ve tempo kontrolü (0.1×'den 4×'e) ekler.
 
 ## 10 Bantlı Ekolayzer, Bas Güçlendirme ve Ön Yükselteç
 

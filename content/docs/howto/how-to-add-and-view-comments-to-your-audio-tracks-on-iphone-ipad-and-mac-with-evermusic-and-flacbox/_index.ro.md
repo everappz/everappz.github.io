@@ -60,7 +60,7 @@ Duceți comentariile dvs. la nivelul următor prin inserarea marcajelor temporal
 După ce ați creat comentariile și ați adăugat marcaje temporale, o simplă atingere pe «Salvați» aplică modificările fără probleme. Comentariile dvs. sunt acum integrate în metadatele pistei, gata să vă îmbunătățească experiența de ascultare.
 
 ## Cum să vizualizați comentariile
-Evermusic și Flacbox fac ușoară accesarea și bucurarea de comentariile dvs. în timp ce ascultați muzică. Pe ecranul playerului, atingeți butonul cu trei puncte în colțul din dreapta sus (în stilul Modern) și alegeți «Comentarii» din meniu. Apare un ecran «Comentarii» pe tot ecranul, prezentând comentariile dvs. într-un mod atractiv vizual și organizat.
+Evermusic și Flacbox fac ușoară accesarea și bucurarea de comentariile dvs. în timp ce ascultați muzică. Pe ecranul playerului, atingeți butonul cu trei puncte în colțul din dreapta sus (în stilul Modern) și alegeți «Versuri» din meniu. Apare un ecran «Comentarii» pe tot ecranul, prezentând comentariile dvs. într-un mod atractiv vizual și organizat.
 
 ![Imagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Dacă ați adăugat comentarii temporizate, observați cum aplicația le eviden�
 
 ![Imagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Activarea butonului «Comentarii»
-Pentru cei care folosesc frecvent această funcție, Evermusic și Flacbox oferă o modalitate mai convenabilă de activare. Pe ecranul playerului, atingeți butonul cu trei puncte din dreapta sus și selectați «Setări». Pe ecranul «Setări player audio» alegeți «Personalizare».
+## Activarea butonului «Versuri»
+Pentru cei care folosesc frecvent această funcție, Evermusic și Flacbox oferă o modalitate mai convenabilă de activare. Pe ecranul playerului, atingeți butonul cu trei puncte din dreapta sus și selectați «Setări». Pe ecranul «Setări» alegeți «Personalizare».
 
 ![Imagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Derulați în jos la secțiunea «Butoane pe ecranul principal». Bifați caseta de lângă «Comentarii» pentru a integra fără probleme această funcție pe ecranul dvs. principal.
+Derulați în jos la secțiunea «Acțiuni pe ecranul principal». Bifați caseta de lângă «Versuri» pentru a integra fără probleme această funcție pe ecranul dvs. principal.
 
 ![Imagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Comutarea între moduri
-Acum, pe ecranul playerului, atingeți butonul «Mod vizualizare» din partea de jos a ecranului lângă pictograma «Egalizator» pentru a comuta între modurile «Coadă player audio», «Comentarii» și «Copertă». Această personalizare adaugă un strat suplimentar de personalizare explorării dvs. muzicale.
+Acum, pe ecranul playerului, atingeți butonul «Mod vizualizare» din partea de jos a ecranului lângă pictograma «Egalizator» pentru a comuta între modurile «Coadă player audio», «Versuri» și «Copertă». Această personalizare adaugă un strat suplimentar de personalizare explorării dvs. muzicale.
 
 ![Imagine](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

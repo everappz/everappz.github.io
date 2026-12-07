@@ -8,25 +8,25 @@ readingTime: 12
 ---
 
 
-Karta **Ustawienia** grupuje wszystko w trzy główne obszary - **Udostępnianie**, **Sieć** i **Menedżer plików** - a także Premium, opinie i linki prawne. Ta strona wyjaśnia każde ustawienie i jego wartość domyślną.
+Karta **Ustawienia** grupuje wszystko w pięć obszarów - **Udostępnianie**, **Sieć**, **Menedżer plików**, **Przeglądarki** i **Wygląd** - a także Premium, komunikaty, pomoc, opinie i linki prawne. Ta strona szczegółowo wyjaśnia ustawienia Udostępniania, Sieci i Menedżera plików; **Przeglądarki** określają, która przeglądarka otwiera pliki PDF, Word, arkusze kalkulacyjne, prezentacje i pliki OpenDocument, a **Wygląd** ustawia tryb jasny/ciemny i kolor akcentu. Ta strona wyjaśnia każde ustawienie i jego wartość domyślną.
 
 ## Premium
 
-U góry Ustawień widzisz swój status Premium lub przycisk **Odblokuj wszystkie funkcje**. Everdisk jest darmowy z kilkoma limitami; jednorazowy zakup **Premium Lifetime** je znosi. Zobacz [Premium](#premium-lifetime) na końcu tej strony.
+U góry Ustawień widzisz swój status Premium lub przycisk **Przejdź na Premium**. Everdisk jest darmowy z kilkoma limitami; jednorazowy zakup **Premium Lifetime** je znosi. Zobacz [Premium](#premium-lifetime) na końcu tej strony.
 
 ## Ustawienia udostępniania
 
 ### Ogólne
 
-- **Rozpoczynaj udostępnianie urządzenia automatycznie** - rozpocznij udostępnianie zaraz po otwarciu aplikacji. *(Premium.)*
-- **Udostępniaj folder Dokumenty** - udostępnij własny folder Dokumenty aplikacji. Domyślnie włączone.
-- **Powiadamiaj przed rozłączeniem** - przypomni Ci o ponownym otwarciu aplikacji, zanim system zawiesi ją w tle. Domyślnie wyłączone; za pierwszym razem prosi o uprawnienie do powiadomień.
+- **Uruchamiaj udostępnianie urządzenia automatycznie** - rozpocznij udostępnianie zaraz po otwarciu aplikacji. *(Premium.)*
+- **Udostępnij folder Dokumenty** - udostępnij własny folder Dokumenty aplikacji. Domyślnie włączone.
+- **Powiadom przed rozłączeniem** - przypomni Ci o ponownym otwarciu aplikacji, zanim system zawiesi ją w tle. Domyślnie wyłączone; za pierwszym razem prosi o uprawnienie do powiadomień.
 
 ### Profil urządzenia
 
 - **Nazwa urządzenia** - nazwa, którą widzą dla Ciebie inne urządzenia w sieci. Dotknij, aby edytować. *(Premium.)*
 - **Awatar urządzenia** - ikona i kolor tła Twojego urządzenia. Możesz wybrać ikonę, gradient tła lub **wybrać awatar ze Zdjęć**. *(Premium.)*
-- **Wygeneruj ponownie nazwę i awatar** oraz **Wygeneruj ponownie awatar** - uzyskaj nową losową nazwę i/lub awatar. *(Darmowe.)*
+- **Wygeneruj nazwę i awatar** oraz **Wygeneruj nowy awatar** - uzyskaj nową losową nazwę i/lub awatar. *(Darmowe.)*
 
 ### Dostęp
 
@@ -40,11 +40,11 @@ Szczegóły znajdziesz w [Dostęp i prywatność](/docs/guide/everdisk/everdisk-
 
 Włącz lub wyłącz każdy serwer. Wszystkie pięć jest domyślnie włączone, a każdy ma przycisk informacji (ⓘ) z instrukcjami połączenia:
 
-- **TV i centrum multimedialne** (DLNA)
+- **Telewizor i centrum multimedialne** (DLNA)
 - **Przeglądarka** (HTTP)
 - **Komputer** (WebDAV)
-- **Komputer (zaawansowane)** (SMB) - dysk sieciowy dla Maca, Windows i Linux; na Macu pojawia się sam na pasku bocznym Findera. Jedyne połączenie, które można zaszyfrować.
 - **Inne aplikacje i urządzenia** (FTP)
+- **Komputer (zaawansowane)** (SMB) - dysk sieciowy dla Maca, Windows i Linux; na Macu pojawia się sam na pasku bocznym Findera. Jedyne połączenie, które można zaszyfrować.
 
 ### Zdjęcia
 
@@ -71,35 +71,37 @@ Ta sama zasada co przy Zdjęciach: Oryginalny jest najszybszy, a konwersja to Pr
 ### Miniatury DLNA
 
 - **Pokaż miniatury** - publikuj obrazy podglądu dla telewizorów. Domyślnie włączone (darmowe).
-- Wybierz rozmiary do opublikowania: **Mały (160px)**, **Średni (640px)**, **Duży (1024px)**, **Bardzo duży (4096px)**.
+- Wybierz rozmiary do opublikowania: **Mały (160 px)**, **Średni (640 px)**, **Duży (1024 px)**, **Bardzo duży (4096 px)**.
 
 ## Ustawienia sieci
 
 - **Transfery plików** - używaj tylko **Wi-Fi** albo **Wi-Fi i dane komórkowe** do pobrań i wysyłek. Domyślnie Wi-Fi.
 - **Limit równoległych transferów** - ile transferów działa jednocześnie. Domyślnie 5.
 - **Transfery w tle** - kontynuuj transfery, gdy korzystasz z innych ekranów. Domyślnie włączone.
-- **Miniatury dla plików** - czy pobierać miniatury plików na innych urządzeniach tylko przez Wi-Fi, czy również przez sieć komórkową. Domyślnie Wi-Fi.
+- **Miniatury plików** - czy pobierać miniatury plików na innych urządzeniach tylko przez Wi-Fi, czy również przez sieć komórkową. Domyślnie Wi-Fi.
 
 ## Ustawienia menedżera plików
 
 - **Trwale usuwaj pliki** - usuwaj od razu bez kosza. Domyślnie wyłączone. Zobacz [Dostęp i prywatność](/docs/guide/everdisk/everdisk-guide-access).
-- **Zresetuj wszystkie komunikaty informacyjne** - przywróć banery ze wskazówkami, które zamknąłeś.
 - **Pamięć podręczna miniatur** - sprawdź, ile miejsca zajmują buforowane miniatury, oraz **Wyczyść pamięć podręczną miniatur**.
+
+## Komunikaty
+
+- **Zresetuj wszystkie komunikaty** - przywróć banery ze wskazówkami, które zamknąłeś. Znajdziesz tę opcję na głównym ekranie Ustawień, w sekcji **Komunikaty**.
 
 ## Opinie i informacje prawne
 
-Na dole możesz **Oceń tę aplikację**, **Wyślij opinię**, **Pobierz więcej aplikacji** oraz otworzyć **Warunki i zasady** i **Politykę prywatności**.
+Na dole możesz **Oceń tę aplikację**, **Wyślij opinię**, **Więcej aplikacji** oraz otworzyć **Regulamin** i **Politykę prywatności**.
 
 ## Premium Lifetime
 
 Everdisk jest darmowy. Pojedynczy zakup **Premium Lifetime** - jednorazowa płatność, a nie subskrypcja - odblokowuje:
 
-- **Nieograniczone foldery** - udostępniaj więcej niż 5 folderów.
+- **Nieograniczona liczba folderów** - udostępniaj więcej niż 5 folderów.
 - **Nieograniczone połączenia** - zapisz więcej niż 10 serwerów na karcie Urządzenia.
-- **Konwersja zdjęć i wideo** - udostępniaj w dowolnej jakości innej niż Oryginalna.
-- **Szyfrowanie SMB** - chroń transfery SMB szyfrowaniem SMB3 (AES).
-- **Własne porty** - ustaw własne porty HTTP, WebDAV, SMB i FTP.
-- **Automatyczne rozpoczynanie udostępniania** - rozpoczynaj udostępnianie automatycznie po otwarciu aplikacji.
+- **Konwersja zdjęć i filmów** - udostępniaj w dowolnej jakości innej niż Oryginalna.
+- **Zaawansowana konfiguracja serwera** - ustaw własne porty HTTP, WebDAV, SMB i FTP oraz wymagaj szyfrowania SMB3 (AES) dla transferów SMB.
+- **Automatyczne uruchamianie udostępniania** - rozpoczynaj udostępnianie automatycznie po otwarciu aplikacji.
 - **Personalizacja urządzenia** - własna nazwa urządzenia, ikona awatara, gradient tła lub awatar ze zdjęcia.
 
 Premium jest powiązane z Twoim Apple ID. Użyj **Przywróć zakupy**, aby odblokować je na innych urządzeniach zalogowanych na to samo Apple ID.

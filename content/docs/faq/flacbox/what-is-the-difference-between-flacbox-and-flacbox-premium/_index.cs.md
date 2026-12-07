@@ -53,17 +53,6 @@ Po upgradu aplikace se zobrazí obrazovka stavu Premium s podrobnostmi o aktuál
   width="600"
 >}}
 
-## Vyzkoušejte Premium zdarma
-
-Navíc existuje časově omezená příležitost k "**Vyzkoušení Premium zdarma**". K této funkci máte přístup přes nabídku "Vyzkoušet Premium zdarma". Jednoduše sledováním reklamy nebo šířením zprávy o aplikaci přátelům můžete během tohoto propagačního období odemknout prémiovou verzi zdarma. To vám dává příležitost zažít prémiové funkce bez finančního závazku.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium zdarma"
-  caption="Flacbox Premium zdarma"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Obsahuje reklamy, které příležitostně přerušují poslech hudby.

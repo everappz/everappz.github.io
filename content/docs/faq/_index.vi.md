@@ -21,7 +21,7 @@ tags: [
 
 Bạn đang tìm câu trả lời hoặc trợ giúp khi sử dụng một trong các ứng dụng của chúng tôi? Bạn đã đến đúng nơi rồi.
 
-Các trang FAQ của chúng tôi sẽ giúp bạn kết nối bộ nhớ đám mây, quản lý tệp âm nhạc và video, thiết lập phát lại ngoại tuyến, điều chỉnh cài đặt bộ chỉnh âm, sửa siêu dữ liệu và nhiều hơn nữa.
+Các trang FAQ của chúng tôi sẽ giúp bạn kết nối bộ nhớ đám mây, quản lý tệp âm nhạc và video, thiết lập phát lại ngoại tuyến, điều chỉnh cài đặt bộ cân bằng, sửa siêu dữ liệu và nhiều hơn nữa.
 
 Khám phá FAQ cho ứng dụng của bạn bên dưới để bắt đầu, hoặc duyệt qua các câu hỏi và câu trả lời phổ biến mà chúng tôi nhận được từ email của người dùng.
 
@@ -46,7 +46,7 @@ Trang đăng nhập web của pCloud có thể không hiển thị đúng trên 
 - **Tên đăng nhập:** Địa chỉ email pCloud của bạn  
 - **Mật khẩu:** Mật khẩu tài khoản pCloud của bạn  
 
-Mở ứng dụng → Kết nối → Kết nối với Bộ nhớ đám mây → Chọn **WebDAV** → Nhập thông tin đăng nhập và URL máy chủ.
+Mở ứng dụng → Kết nối → Kết nối một dịch vụ lưu trữ đám mây → Chọn **WebDAV** → Nhập thông tin đăng nhập và URL máy chủ.
 
 Phương pháp này sẽ cho phép bạn kết nối với bộ nhớ pCloud và truy cập các tệp của bạn mà không gặp sự cố trên các thiết bị cũ.
 {{% /ls-details %}}
@@ -73,7 +73,7 @@ Các giao dịch mua trọn đời và đăng ký được đồng bộ giữa i
 - Khởi chạy ứng dụng trên thiết bị iOS và chờ 1 phút để thông tin mua hàng được tải lên<br>
 - Trên Mac, cài đặt ứng dụng từ App Store bằng **cùng một Apple ID**<br>
 - Khởi chạy ứng dụng và chờ vài giây để thông tin đồng bộ<br>
-- Ngoài ra, nhấn **Khôi phục giao dịch mua** trong cài đặt ứng dụng trên cả hai thiết bị<br><br>
+- Ngoài ra, nhấn **Khôi phục giao dịch mua hàng** trong cài đặt ứng dụng trên cả hai thiết bị<br><br>
 
 Các tính năng Premium của bạn sẽ tự động kích hoạt trên Mac.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Có, quyền riêng tư của bạn là ưu tiên hàng đầu của chúng tôi
 - Tất cả dữ liệu — tệp nhạc, cài đặt, thông tin đăng nhập đám mây — được lưu trữ trên thiết bị của bạn<br>
 - Thông tin đăng nhập được lưu trữ an toàn trong **iOS Keychain**<br>
 - Chúng tôi chỉ thu thập báo cáo sự cố và sử dụng ẩn danh<br>
-- Bạn có thể từ chối trong **Cài đặt ứng dụng → Phân tích**<br><br>
+- Bạn có thể từ chối trong **Cài đặt ứng dụng → Phân tích và thu thập dữ liệu**<br><br>
 
 Thông tin thêm:<br>
 - [Chính sách bảo mật](/legal/privacy-policy/)<br>
@@ -111,17 +111,17 @@ Có, Chia sẻ gia đình được hỗ trợ.<br><br>
 
 Để chia sẻ giao dịch mua trong ứng dụng:<br>
 - Đảm bảo giao dịch mua được đặt để chia sẻ với nhóm gia đình của bạn<br>
-- Trên thiết bị của thành viên gia đình, đi đến **Cài đặt > Giao dịch mua > Khôi phục giao dịch mua**<br>
+- Trên thiết bị của thành viên gia đình, đi đến **Cài đặt > Giao dịch mua > Khôi phục giao dịch mua hàng**<br>
 - Thao tác này sẽ yêu cầu dữ liệu mua hàng từ máy chủ Apple và kích hoạt trên thiết bị của họ
 {{% /ls-details %}}
 
 {{% ls-details title="Cách tăng tốc độ đồng bộ siêu dữ liệu và đám mây?" closed="true" %}}
 Để cải thiện tốc độ đồng bộ, hãy bật các tác vụ nền:<br><br>
 
-- **Cài đặt → Thư viện nhạc → Đọc siêu dữ liệu → Đọc siêu dữ liệu trong nền**<br>
-- **Cài đặt → Thư viện nhạc → Đồng bộ nhạc trực tuyến → Đồng bộ nền**<br><br>
+- **Cài đặt → Thư viện → Quét siêu dữ liệu → Quét nền**<br>
+- **Cài đặt → Thư viện → Quét lưu trữ đám mây → Quét nền**<br><br>
 
-Ngoài ra, trên macOS, tăng tốc độ đọc siêu dữ liệu qua **Cài đặt → Thư viện nhạc**.<br>
+Ngoài ra, trên macOS, tăng tốc độ đọc siêu dữ liệu qua **Cài đặt → Thư viện → Quét siêu dữ liệu → Tốc độ đọc siêu dữ liệu**.<br>
 Nếu trình phát đang hoạt động (đang phát âm thanh), iOS sẽ không tạm dừng ứng dụng, cho phép đồng bộ liên tục.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Bạn có thể hủy đăng ký theo hướng dẫn chính thức của Apple:<
 
 {{% ls-details title="Làm cách nào để kết nối và phát âm thanh từ WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Khi bạn thêm kết nối trong ứng dụng qua **Kết nối > Kết nối với Bộ nhớ đám mây > My Cloud Home**, tính năng này được thiết kế chính thức để hỗ trợ các thiết bị **WD MyCloud Home**.<br>
+Khi bạn thêm kết nối trong ứng dụng qua **Kết nối > Kết nối một dịch vụ lưu trữ đám mây > My Cloud Home**, tính năng này được thiết kế chính thức để hỗ trợ các thiết bị **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra sử dụng quyền truy cập hạn chế cho các ứng dụng.<br><br>
 
 Tuy nhiên, nếu bạn đã kết nối thành công với **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** hoặc một model **WD MyCloud** khác, bạn vẫn có thể sử dụng nó với cách giải quyết sau:<br><br>
 
-1. Mở **Kết nối → Kết nối với Bộ nhớ đám mây → My Cloud Home**<br>
+1. Mở **Kết nối → Kết nối một dịch vụ lưu trữ đám mây → My Cloud Home**<br>
 2. Tạo một thư mục bằng trình quản lý tệp tích hợp<br>
 3. Tải tệp nhạc vào thư mục này<br>
 4. Các tệp sẽ được lưu trữ trong "sandbox" chỉ ứng dụng mới truy cập được<br>
@@ -176,28 +176,28 @@ Dưới đây là các scheme được hỗ trợ:<br><br>
 
 {{% ls-details title="Nhạc dừng phát khi ứng dụng ở nền — cách khắc phục?" closed="true" %}}
 Nếu ứng dụng bị treo hoặc tạm dừng ở nền:<br>
-- Đi đến **Cài đặt > Thư viện nhạc > Đồng bộ nhạc trực tuyến > Đồng bộ nền → Tắt**<br>
-- **Cài đặt > Thư viện nhạc > Đọc siêu dữ liệu > Đọc siêu dữ liệu trong nền → Tắt**<br>
+- Đi đến **Cài đặt > Thư viện > Quét lưu trữ đám mây > Quét nền → Tắt**<br>
+- **Cài đặt > Thư viện > Quét siêu dữ liệu > Quét nền → Tắt**<br>
 - **Cài đặt > Trình quản lý tệp > Chuyển dữ liệu nền → Tắt**
 {{% /ls-details %}}
 
 {{% ls-details title="Phát lại liên tục không hoạt động — cách khắc phục?" closed="true" %}}
 Phát lại liên tục phụ thuộc vào phiên bản iOS và công cụ âm thanh.<br>
 Hãy thử chuyển đổi công cụ âm thanh:<br>
-- Đi đến **Cài đặt → Trình phát âm thanh → Chung → Bộ xử lý âm thanh**<br>
-- Chọn **Core Audio** để hỗ trợ phát lại liên tục tốt hơn
+- Đi đến **Cài đặt → Trình phát âm thanh → Chung → Bộ máy phát lại**<br>
+- Chọn **Hiệu ứng âm thanh** — phát liên tục không ngắt quãng chỉ hoạt động với bộ máy này
 {{% /ls-details %}}
 
 {{% ls-details title="Tại sao ứng dụng chỉ hiển thị 100 mục trong danh sách?" closed="true" %}}
 Ứng dụng sử dụng phân trang để tối ưu hiệu suất.<br>
 Để tắt tính năng này:<br>
-- Đi đến **Cài đặt → Cá nhân hóa → Giới hạn tải nội dung → Đã tắt**<br>
+- Đi đến **Cài đặt → Cá nhân hóa → Số mục trên mỗi trang → Tất cả mục**<br>
 Lúc này tất cả các mục sẽ được tải cùng một lúc.
 {{% /ls-details %}}
 
 {{% ls-details title="Tại sao có ký tự lạ trong siêu dữ liệu?" closed="true" %}}
 Hãy thử bật tính năng chuẩn hóa siêu dữ liệu:<br>
-- **Cài đặt → Thư viện nhạc → Đọc siêu dữ liệu → Chuẩn hóa mã hóa siêu dữ liệu**
+- **Cài đặt → Thư viện → Quét siêu dữ liệu → Chuẩn hóa mã hóa của siêu dữ liệu**
 {{% /ls-details %}}
 
 {{% ls-details title="Tại sao ứng dụng không thể đọc tên thư mục có ký tự đặc biệt?" closed="true" %}}
@@ -206,7 +206,7 @@ Hãy thử bật tính năng chuẩn hóa siêu dữ liệu:<br>
 Hãy thử các giải pháp sau:<br>
 - Bật **SMB1** trên máy chủ và trong cài đặt ứng dụng<br>
 - Sử dụng **bộ chọn tệp hệ thống**:<br>
-  - Đi đến **Tệp cục bộ > Tệp trên thiết bị này > Mở tệp...**<br>
+  - Đi đến **Tệp cục bộ > Tệp trên iPhone/iPad/Mac này > Mở các tệp...**<br>
   - Chọn thư mục/tệp bằng menu gốc của Apple<br><br>
 
 Ngoài ra, kết nối bằng **WebDAV** hoặc **DLNA** nếu NAS của bạn hỗ trợ chúng.
@@ -219,7 +219,7 @@ Truy cập [https://www.icloud.com](https://www.icloud.com) trong trình duyệt
 – **Cách quản lý bộ nhớ iCloud?**  <br>
 Bạn có hai lựa chọn:  <br>
 1. Sử dụng [https://www.icloud.com](https://www.icloud.com) trong trình duyệt để sắp xếp, tải lên hoặc xóa tệp.<br>  
-2. Trong ứng dụng, sau khi kết nối với iCloud qua **Kết nối → Kết nối với Bộ nhớ đám mây → iCloud Drive**, sử dụng trình quản lý tệp tích hợp để tải lên, tải xuống, đổi tên thư mục hoặc xóa tệp trực tiếp trong bộ nhớ iCloud — mà không lưu vào thiết bị của bạn.<br>
+2. Trong ứng dụng, sau khi kết nối với iCloud qua **Kết nối → Kết nối một dịch vụ lưu trữ đám mây → iCloud Drive**, sử dụng trình quản lý tệp tích hợp để tải lên, tải xuống, đổi tên thư mục hoặc xóa tệp trực tiếp trong bộ nhớ iCloud — mà không lưu vào thiết bị của bạn.<br>
 
 ⚠️ Hãy cẩn thận khi xóa tệp. Ứng dụng xóa vĩnh viễn chúng (chúng sẽ không vào thùng rác và không thể khôi phục).<br>
 
@@ -237,7 +237,7 @@ Bạn có nhiều tùy chọn đáng tin cậy để chuyển thư viện nhạc
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Không dây qua Wi-Fi Drive**  <br>
-   Bật tính năng **WiFi Drive** trong ứng dụng và tải nhạc lên qua trình duyệt trên máy tính của bạn.  
+   Bật tính năng **Wi-Fi Drive** trong ứng dụng và tải nhạc lên qua trình duyệt trên máy tính của bạn.  
    Hướng dẫn từng bước tại đây:  
    [Cách chuyển tệp nhạc từ máy tính sang iPhone không cần iTunes bằng WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

@@ -40,23 +40,23 @@ Setiap kesan dilengkapi **pustaka pratetap terpilih** untuk memberikan anda buny
 
 ### Reverb
 
-Menambah rasa ruang, dari bilik ketat hingga katedral. Dibina atas `AVAudioUnitReverb` Apple, ia menawarkan **13 pratetap bilik** (Bilik Kecil, Dewan Sederhana, Plate, Katedral, dan lagi) serta kawalan **campuran basah/kering** dari 0 hingga 100% supaya anda menentukan berapa banyak ruang hendak ditambah.
+Menambah rasa ruang, dari bilik ketat hingga katedral. Dibina atas `AVAudioUnitReverb` Apple, ia menawarkan **13 pratetap bilik** (Small Room, Medium Hall, Plate, Cathedral, dan lagi) serta kawalan **wet/dry mix** dari 0 hingga 100% supaya anda menentukan berapa banyak ruang hendak ditambah.
 
 ### Delay (Gema)
 
-Gema klasik dengan **10 pratetap** — Slapback, Gema Pita, Dub, Ambien, dan lain-lain. Anda boleh menetapkan **masa delay** (sehingga 2 saat), **maklum balas** (berapa banyak ulangan), **pemotong laluan rendah** untuk menghangatkan ulangan, dan **campuran basah/kering**.
+Gema klasik dengan **10 pratetap** — Slapback, Tape Echo, Dub, Ambient, dan lain-lain. Anda boleh menetapkan **delay time** (sehingga 2 saat), **feedback** (berapa banyak ulangan), **low-pass cutoff** untuk menghangatkan ulangan, dan **wet/dry mix**.
 
 ### Distortion
 
-Dari kekasaran halus hingga kemusnahan lo-fi penuh, dipacu oleh `AVAudioUnitDistortion` dengan **22 pratetap watak** (Bit Brush, Cellphone Concert, Radio Tower, dan lagi), kawalan pacuan **pra-gain**, dan campuran basah/kering supaya anda boleh mengadun kesan itu kembali ke isyarat bersih.
+Dari kekasaran halus hingga kemusnahan lo-fi penuh, dipacu oleh `AVAudioUnitDistortion` dengan **22 pratetap watak** (Bit Brush, Cellphone Concert, Radio Tower, dan lagi), kawalan pacuan **pre-gain**, dan campuran basah/kering supaya anda boleh mengadun kesan itu kembali ke isyarat bersih.
 
 ### Compressor
 
-Pemproses dinamik (`AUDynamicsProcessor` Apple) yang meratakan bahagian kuat dan perlahan. Ia mendedahkan set kawalan profesional penuh — **ambang, nisbah/ruang kepala, serangan, pelepasan, pengembangan, dan gain gantian** — dengan **10 pratetap** yang ditala untuk situasi sebenar: Suara / Podcast, Lewat Malam, Dialog Filem, Padanan Penstriman, dan Kelantangan Maksimum antaranya.
+Pemproses dinamik (`AUDynamicsProcessor` Apple) yang meratakan bahagian kuat dan perlahan. Ia mendedahkan set kawalan profesional penuh — **threshold, ratio/headroom, attack, release, expansion, dan makeup gain** — dengan **10 pratetap** yang ditala untuk situasi sebenar: Voice / Podcast, Late Night, Movie Dialog, Streaming Match, dan Maximum Loudness antaranya.
 
 ### Crossfeed
 
-Crossfeed membuatkan pendengaran fon kepala berbunyi lebih semula jadi dengan mencampurkan sedikit saluran kiri ke kanan dan sebaliknya, sebagaimana telinga anda mendengar pembesar suara sebenar. Ia dibina atas algoritma **Bauer stereophonic-to-binaural (bs2b)** yang terkenal, dengan kawalan ke atas **aras crossfeed** dan **frekuensi pemotong**, serta **6 pratetap** termasuk tetapan *Chu Moy* dan *Jan Meier* kegemaran audiophile. Ia amat bagus pada campuran stereo lama 1960-an dan 1970-an yang dipanning keras.
+Crossfeed membuatkan pendengaran fon kepala berbunyi lebih semula jadi dengan mencampurkan sedikit saluran kiri ke kanan dan sebaliknya, sebagaimana telinga anda mendengar pembesar suara sebenar. Ia dibina atas algoritma **Bauer stereophonic-to-binaural (bs2b)** yang terkenal, dengan kawalan ke atas **crossfeed level** dan **cutoff frequency**, serta **6 pratetap** termasuk tetapan *Chu Moy* dan *Jan Meier* kegemaran audiophile. Ia amat bagus pada campuran stereo lama 1960-an dan 1970-an yang dipanning keras.
 
 ## Penormalan Kelantangan
 
@@ -66,16 +66,16 @@ Tidak seperti ReplayGain, ia **tidak** memerlukan sebarang tag dalam fail anda d
 
 Empat pratetap merangkumi kes biasa:
 
-- **Ringan** — perataan lembut (sasaran −20 LUFS).
+- **Light** — perataan lembut (sasaran −20 LUFS).
 - **Standard** — lalai, kelantangan gaya penstriman (sasaran −16 LUFS, sehingga +12 dB angkatan untuk trek perlahan).
-- **Kuat** — padanan agresif untuk pustaka yang sangat bercampur (sasaran −14 LUFS).
-- **Malam** — lebih perlahan dan konsisten untuk pendengaran petang bervolum rendah (sasaran −23 LUFS).
+- **Strong** — padanan agresif untuk pustaka yang sangat bercampur (sasaran −14 LUFS).
+- **Night** — lebih perlahan dan konsisten untuk pendengaran petang bervolum rendah (sasaran −23 LUFS).
 
 Anda tidak perlu lagi mencapai kawalan kelantangan antara lagu.
 
 ## Penyama Direka Semula
 
-**Penyama grafik 10 jalur** Evermusic mendapat reka bentuk semula sepenuhnya. Jalur meliputi **32 Hz hingga 16 kHz** (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), setiap satu boleh dilaraskan dari **−12 dB hingga +12 dB** dalam langkah halus 0.1 dB, dengan **praamp** dari −24 dB hingga +24 dB untuk mengelakkan keratan apabila anda meningkatkan.
+**Penyama grafik 10 jalur** Evermusic mendapat reka bentuk semula sepenuhnya. Jalur meliputi **32 Hz hingga 16 kHz** (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), setiap satu boleh dilaraskan dari **−12 dB hingga +12 dB** dalam langkah halus 0.1 dB, dengan **prapenguat** dari −24 dB hingga +24 dB untuk mengelakkan keratan apabila anda meningkatkan.
 
 Apa yang baharu dalam 8.7:
 
@@ -146,7 +146,7 @@ Crossfeed mencampurkan sedikit jumlah tersaring setiap saluran stereo ke saluran
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana penormalan kelantangan berfungsi dalam Evermusic?" closed="true" %}}
-Evermusic 8.7 mengukur kelantangan tanggapan setiap trek menggunakan standard EBU R128 (ITU-R BS.1770) dalam masa nyata dan melaraskan aras dengan lembut ke arah sasaran yang konsisten supaya trek tidak melompat dalam kelantangan. Ia tidak memerlukan tag ReplayGain dan tidak mengubah fail anda. Empat pratetap tersedia — Ringan (−20 LUFS), Standard (−16 LUFS), Kuat (−14 LUFS), dan Malam (−23 LUFS) — dan penormalan set semula dengan bersih apabila anda mencari atau menukar trek.
+Evermusic 8.7 mengukur kelantangan tanggapan setiap trek menggunakan standard EBU R128 (ITU-R BS.1770) dalam masa nyata dan melaraskan aras dengan lembut ke arah sasaran yang konsisten supaya trek tidak melompat dalam kelantangan. Ia tidak memerlukan tag ReplayGain dan tidak mengubah fail anda. Empat pratetap tersedia — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS), dan Night (−23 LUFS) — dan penormalan set semula dengan bersih apabila anda mencari atau menukar trek.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah penormalan kelantangan Evermusic sama seperti ReplayGain?" closed="true" %}}
@@ -154,7 +154,7 @@ Ia mencapai matlamat yang sama — kelantangan konsisten antara trek — tetapi 
 {{% /ls-details %}}
 
 {{% ls-details title="Berapa banyak jalur yang ada pada penyama Evermusic, dan bolehkah saya membuat pratetap sendiri?" closed="true" %}}
-Penyama Evermusic ialah penyama grafik 10 jalur yang meliputi 32 Hz hingga 16 kHz, dengan setiap jalur boleh dilaraskan dari −12 dB hingga +12 dB dalam langkah 0.1 dB dan praamp dari −24 dB hingga +24 dB. Ia menyertakan pratetap terbina dalam, membolehkan anda mencipta dan menyimpan pratetap tersuai, dan menyokong pengimportan dan pengeksportan pratetap sebagai fail .eqp supaya anda boleh mengalih atau berkongsinya antara peranti.
+Penyama Evermusic ialah penyama grafik 10 jalur yang meliputi 32 Hz hingga 16 kHz, dengan setiap jalur boleh dilaraskan dari −12 dB hingga +12 dB dalam langkah 0.1 dB dan prapenguat dari −24 dB hingga +24 dB. Ia menyertakan pratetap terbina dalam, membolehkan anda mencipta dan menyimpan pratetap tersuai, dan menyokong pengimportan dan pengeksportan pratetap sebagai fail .eqp supaya anda boleh mengalih atau berkongsinya antara peranti.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa yang berubah dalam penyama Evermusic 8.7?" closed="true" %}}

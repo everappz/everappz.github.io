@@ -46,7 +46,7 @@ Come soluzione alternativa, puoi usare il protocollo **WebDAV**, supportato da p
 - **Nome utente:** Il tuo indirizzo email pCloud  
 - **Password:** La tua password dell'account pCloud  
 
-Apri l'app → Connessioni → Connetti a Cloud Storage → Scegli **WebDAV** → Inserisci le tue credenziali e l'URL del server.
+Apri l'app → Connessioni → Connettere un'archiviazione cloud → Scegli **WebDAV** → Inserisci le tue credenziali e l'URL del server.
 
 Questo metodo ti consentirà di connetterti al tuo storage pCloud e accedere ai tuoi file senza problemi su dispositivi più vecchi.
 {{% /ls-details %}}
@@ -73,7 +73,7 @@ Per attivare Premium sul tuo Mac:<br>
 - Avvia l'app sul tuo dispositivo iOS e attendi 1 minuto per il caricamento delle informazioni sull'acquisto<br>
 - Sul tuo Mac, installa l'app dall'App Store usando lo **stesso Apple ID**<br>
 - Avvia l'app e attendi alcuni secondi per la sincronizzazione delle informazioni<br>
-- In alternativa, tocca **Ripristina acquisti** nelle impostazioni dell'app su entrambi i dispositivi<br><br>
+- In alternativa, tocca **Ripristinare acquisti** nelle impostazioni dell'app su entrambi i dispositivi<br><br>
 
 Le funzionalità Premium dovrebbero quindi attivarsi automaticamente su Mac.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Sì, la tua privacy è la nostra priorità assoluta.<br><br>
 - Tutti i dati — file musicali, impostazioni, accessi cloud — rimangono sul tuo dispositivo<br>
 - Le credenziali di accesso sono archiviate in modo sicuro nel **iOS Keychain**<br>
 - Raccogliamo solo rapporti di crash e utilizzo anonimi<br>
-- Puoi disattivarli in **Impostazioni app → Analisi**<br><br>
+- Puoi disattivarli in **Impostazioni app → Analisi e raccolta dati**<br><br>
 
 Ulteriori informazioni:<br>
 - [Informativa sulla privacy](/legal/privacy-policy/)<br>
@@ -111,17 +111,17 @@ Sì, il Family Sharing è supportato.<br><br>
 
 Per condividere gli acquisti in-app:<br>
 - Assicurati che l'acquisto sia impostato per essere condiviso con il tuo gruppo familiare<br>
-- Sul dispositivo del membro della famiglia, vai in **Impostazioni > Acquisti > Ripristina acquisti**<br>
+- Sul dispositivo del membro della famiglia, vai in **Impostazioni > Acquisti > Ripristinare acquisti**<br>
 - Questo richiederà i dati di acquisto dai server Apple e li attiverà sul loro dispositivo
 {{% /ls-details %}}
 
 {{% ls-details title="Come velocizzare la sincronizzazione di metadati e cloud?" closed="true" %}}
 Per migliorare la velocità di sincronizzazione, abilita le attività in background:<br><br>
 
-- **Impostazioni → Libreria musicale → Lettura metadati → Lettura metadati in background**<br>
-- **Impostazioni → Libreria musicale → Sincronizzazione musica online → Sincronizzazione in background**<br><br>
+- **Impostazioni → Libreria → Scansione dei metadati → Scansione in background**<br>
+- **Impostazioni → Libreria → Scansione dell'archiviazione cloud → Scansione in background**<br><br>
 
-Inoltre, su macOS, aumenta la velocità di lettura dei metadati tramite **Impostazioni → Libreria musicale**.<br>
+Inoltre, su macOS, aumenta la velocità di lettura dei metadati tramite **Impostazioni → Libreria → Scansione dei metadati → Velocità di lettura dei metadati**.<br>
 Se il lettore è attivo (audio in riproduzione), iOS non sospenderà l'app, consentendo la sincronizzazione continua.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Puoi annullare il tuo abbonamento seguendo le istruzioni ufficiali Apple:<br>
 
 {{% ls-details title="Come posso connettermi e fare streaming audio da WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Quando aggiungi una connessione nell'app tramite **Connessioni > Connetti a Cloud Storage > My Cloud Home**, è ufficialmente progettata per supportare i dispositivi **WD MyCloud Home**.<br>
+Quando aggiungi una connessione nell'app tramite **Connessioni > Connettere un'archiviazione cloud > My Cloud Home**, è ufficialmente progettata per supportare i dispositivi **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra utilizza un accesso limitato per le app.<br><br>
 
 Tuttavia, se ti sei connesso con successo a un **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror**, o un altro modello di storage **WD MyCloud**, puoi comunque usarlo con la seguente soluzione alternativa:<br><br>
 
-1. Apri **Connessioni → Connetti a Cloud Storage → My Cloud Home**<br>
+1. Apri **Connessioni → Connettere un'archiviazione cloud → My Cloud Home**<br>
 2. Crea una cartella usando il gestore file integrato<br>
 3. Carica file musicali in questa cartella<br>
 4. Verranno archiviati in una "sandbox" accessibile solo dall'app<br>
@@ -176,28 +176,28 @@ Ecco gli schemi supportati:<br><br>
 
 {{% ls-details title="La musica si ferma quando l'app è in background — come risolvere?" closed="true" %}}
 Se l'app si arresta in modo anomalo o si mette in pausa in background:<br>
-- Vai in **Impostazioni > Libreria musicale > Sincronizzazione musica online > Sincronizzazione in background → Disabilita**<br>
-- **Impostazioni > Libreria musicale > Lettura metadati > Lettura metadati in background → Disabilita**<br>
+- Vai in **Impostazioni > Libreria > Scansione dell'archiviazione cloud > Scansione in background → Disabilita**<br>
+- **Impostazioni > Libreria > Scansione dei metadati > Scansione in background → Disabilita**<br>
 - **Impostazioni > Gestore file > Trasferimenti in background → Disabilita**
 {{% /ls-details %}}
 
 {{% ls-details title="La riproduzione gapless non funziona — come risolvere?" closed="true" %}}
 La riproduzione gapless dipende dalla versione iOS e dal motore audio.<br>
 Prova a cambiare il motore audio:<br>
-- Vai in **Impostazioni → Lettore audio → Generale → Processore audio**<br>
-- Seleziona **Core Audio** per un migliore supporto gapless
+- Vai in **Impostazioni → Lettore audio → Generale → Motore di riproduzione**<br>
+- Seleziona **Effetti sonori** — la riproduzione senza pause funziona solo con questo motore
 {{% /ls-details %}}
 
 {{% ls-details title="Perché l'app mostra solo 100 elementi in un elenco?" closed="true" %}}
 L'app utilizza la paginazione per le prestazioni.<br>
 Per disabilitarla:<br>
-- Vai in **Impostazioni → Personalizzazione → Limite caricamento contenuti → Disattivato**<br>
+- Vai in **Impostazioni → Personalizzazione → Elementi per pagina → Tutti gli elementi**<br>
 Ora tutti gli elementi verranno caricati contemporaneamente.
 {{% /ls-details %}}
 
 {{% ls-details title="Perché ci sono caratteri strani nei metadati?" closed="true" %}}
 Prova ad abilitare la normalizzazione dei metadati:<br>
-- **Impostazioni → Libreria musicale → Lettura metadati → Normalizza codifica metadati**
+- **Impostazioni → Libreria → Scansione dei metadati → Normalizzare la codifica dei metadati**
 {{% /ls-details %}}
 
 {{% ls-details title="Perché l'app non riesce a leggere i nomi delle cartelle con caratteri speciali?" closed="true" %}}
@@ -206,7 +206,7 @@ Questo è un problema noto con il **protocollo SMB2**.<br><br>
 Prova le seguenti soluzioni:<br>
 - Abilita **SMB1** sul server e nelle impostazioni dell'app<br>
 - Usa il **selettore file di sistema**:<br>
-  - Vai in **File locali > File su questo dispositivo > Apri file...**<br>
+  - Vai in **File locali > File su questo iPhone/iPad/Mac > Aprire i file...**<br>
   - Seleziona cartelle/file usando il menu nativo di Apple<br><br>
 
 In alternativa, connettiti usando **WebDAV** o **DLNA** se il tuo NAS li supporta.
@@ -219,7 +219,7 @@ Vai su [https://www.icloud.com](https://www.icloud.com) nel tuo browser, crea un
 – **Come gestisco lo storage iCloud?**  <br>
 Hai due opzioni:  <br>
 1. Usa [https://www.icloud.com](https://www.icloud.com) nel tuo browser per organizzare, caricare o eliminare file.<br>  
-2. Nell'app, dopo esserti connesso a iCloud tramite **Connessioni → Connetti a Cloud Storage → iCloud Drive**, usa il gestore file integrato per caricare, scaricare, rinominare cartelle o eliminare file direttamente nel tuo storage iCloud — senza salvarli sul tuo dispositivo.<br>
+2. Nell'app, dopo esserti connesso a iCloud tramite **Connessioni → Connettere un'archiviazione cloud → iCloud Drive**, usa il gestore file integrato per caricare, scaricare, rinominare cartelle o eliminare file direttamente nel tuo storage iCloud — senza salvarli sul tuo dispositivo.<br>
 
 ⚠️ Fai attenzione quando elimini i file. L'app li elimina definitivamente (non andranno nel cestino e non potranno essere recuperati).<br>
 
@@ -237,7 +237,7 @@ Hai diverse opzioni affidabili per spostare la tua libreria musicale dal PC Wind
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Senza fili tramite Wi-Fi Drive**  <br>
-   Abilita la funzione **WiFi Drive** nell'app e carica la tua musica tramite un browser sul tuo computer.  
+   Abilita la funzione **Wi-Fi Drive** nell'app e carica la tua musica tramite un browser sul tuo computer.  
    Istruzioni passo dopo passo qui:  
    [Come trasferire file musicali dal computer all'iPhone senza iTunes usando WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

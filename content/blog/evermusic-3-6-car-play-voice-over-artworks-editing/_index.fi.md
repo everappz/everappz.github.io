@@ -35,7 +35,7 @@ Evermusic toimii nyt Apple CarPlayn kanssa. Käytä soittolistojasi ja albumeita
 Evermusic 3.6 sisältää täyden VoiceOver-tuen näkövammaisille käyttäjille:
 
 - Kaikissa käyttöliittymäelementeissä on kuvaavat tunnisteet ja saavutettavuusvihjeet
-- **Yksinkertainen käyttöliittymä** -tila kohdassa **Asetukset > Saavutettavuus** poistaa visuaalisen hälyn
+- **Tekstimuoto** kohdassa **Asetukset > Käyttöapu** poistaa visuaalisen hälyn
 - Sujuva navigointi koko sovelluksessa
 
 Tämä tekee Everusicista yhden harvoista kolmannen osapuolen musiikkisoittimista, joilla on perusteellinen VoiceOver-tuki iOS:llä.
@@ -44,7 +44,7 @@ Tämä tekee Everusicista yhden harvoista kolmannen osapuolen musiikkisoittimist
 
 Toista Evermusic-ääntä samanaikaisesti muiden sovellusten kanssa.
 
-- Ota käyttöön kohdassa **Asetukset > Äänisoitin > Yleiset > Äänilähtötila**
+- Ota käyttöön kohdassa **Asetukset > Äänisoitin > Yleinen > Äänilähtötila**
 - Hyödyllinen musiikin sekoittamiseen pelien äänen, navigoinnin tai DJ-sovellusten kanssa
 
 ## Automaattinen toiston jatkaminen
@@ -54,7 +54,7 @@ Evermusic tallentaa kuuntelupaikkasi automaattisesti. Kun avaat sovelluksen uude
 - **Jonosi**, **nykyinen kappale** ja **toistokohta** palautetaan
 - Ihanteellinen äänikirjoille ja podcasteille
 
-Ota käyttöön: **Asetukset > Äänisoitin > Yleiset > Tallenna äänisoittimen tila**
+Ota käyttöön: **Asetukset > Äänisoitin > Yleinen > Tallenna toistojono** palauttaaksesi jonosi ja nykyisen kappaleen, sekä **Tallenna toistopaikka** muistaaksesi toistokohdan jokaisessa tiedostossa
 
 ## Kansikuvien ja tunnisteiden muokkaus
 
@@ -91,5 +91,5 @@ Kyllä. Evermusic sisältää sisäänrakennetun tunniste-editorin, joka toimii 
 {{% /ls-details %}}
 
 {{% ls-details title="Muistaako Evermusic, mihin lopetin kuuntelun?" closed="true" %}}
-Kyllä. Kun "Tallenna äänisoittimen tila" on käytössä, Evermusic palauttaa jonosi, nykyisen kappaleen ja tarkan toistopaikan, kun avaat sovelluksen uudelleen.
+Kyllä. Kun "Tallenna toistojono" on käytössä, Evermusic palauttaa jonosi ja nykyisen kappaleen, kun avaat sovelluksen uudelleen. Ota käyttöön myös "Tallenna toistopaikka" jatkaaksesi jokaista tiedostoa täsmälleen siitä kohdasta, johon jäit.
 {{% /ls-details %}}

@@ -24,10 +24,10 @@ authors:
 
 더 이상 수동으로 라이브러리를 새로고침할 필요가 없습니다. 새로운 동기화 엔진이 선택한 클라우드 폴더를 자동으로 스캔하고 실시간으로 음악 라이브러리를 업데이트합니다.
 
-- 활성화: **Settings → Music Library → Automatic Sync**
-- **Sync Folder → Change Settings**에서 폴더 선택
-- 동기화 모드 선택: Wi-Fi 전용 또는 Wi-Fi + 셀룰러
-- 플레이어 활성 시 자동 업데이트를 위한 **Background Sync** 활성화 (배터리 사용량 증가)
+- 활성화: **설정 → 라이브러리 → 클라우드 저장소 스캔**
+- **클라우드 폴더 → 선택...**에서 폴더 선택
+- 네트워크 유형 선택: Wi-Fi 또는 Wi-Fi 및 셀룰러 데이터
+- 플레이어 활성 시 자동 업데이트를 위한 **백그라운드 스캔** 활성화 (배터리 사용량 증가)
 
 수동 개입 없이 클라우드 음악 컬렉션이 최신 상태로 유지됩니다.
 
@@ -52,7 +52,7 @@ iPhone이나 iPad에 연결된 SD 또는 microSD 카드에서 직접 음악을 �
 - **Lightning to SD Card Camera Reader Adapter** 사용
 - 카드를 삽입하고 장치에 연결
 - Flacbox를 열면 카드가 자동 인식
-- **Services → PowerDrive** 섹션에서 파일 탐색 및 재생
+- **서비스 → PowerDrive** 섹션에서 파일 탐색 및 재생
 
 장치 저장소를 사용하지 않고 음악 라이브러리를 확장하기에 이상적입니다.
 
@@ -77,7 +77,7 @@ Flacbox는 FLAC, ALAC, MP3, AAC, OGG, OPUS, WAV, AIFF, DSD 및 기타 인기 오
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox는 클라우드 저장소와 자동으로 동기화하나요?" closed="true" %}}
-네. 버전 1.6부터 Flacbox는 클라우드 폴더에서 음악 라이브러리를 자동으로 동기화할 수 있습니다. 설정에서 Automatic Sync를 활성화하고 모니터링할 폴더를 선택하세요.
+네. 버전 1.6부터 Flacbox는 클라우드 폴더에서 음악 라이브러리를 자동으로 동기화할 수 있습니다. 설정 → 라이브러리에서 클라우드 저장소 스캔을 활성화하고 모니터링할 폴더를 선택하세요.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 이퀄라이저는 사용자 정의 가능한가요?" closed="true" %}}

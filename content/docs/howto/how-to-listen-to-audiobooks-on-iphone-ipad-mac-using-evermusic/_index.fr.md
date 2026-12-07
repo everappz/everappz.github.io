@@ -44,7 +44,7 @@ Si vos livres audio sont stockés dans un service cloud comme iCloud Drive, Goog
 
 Avec Evermusic lancé et prêt, il est temps de commencer à écouter vos livres audio :
 
-1. Appuyez sur l'onglet « Bibliothèque musicale » ou « Fichiers locaux » dans Evermusic.
+1. Appuyez sur l'onglet « Bibliothèque » ou « Fichiers locaux » dans Evermusic.
 2. Naviguez vers le dossier ou l'emplacement où vos livres audio sont stockés.
 3. Parcourez vos fichiers de livres audio et sélectionnez celui que vous souhaitez commencer à écouter.
 
@@ -58,7 +58,7 @@ Evermusic offre des contrôles de lecture intuitifs pour vos livres audio :
 
 **Avancer/Reculer :** Utilisez les boutons de saut pour avancer ou reculer dans le livre audio.
 
-**Boutons de saut temporel :** Vous pouvez également activer les boutons de saut temporel en allant dans Paramètres > Lecteur audio > Personnalisation > Boutons sur l'écran principal > Saut temporel. Configurez l'intervalle de saut dans Paramètres > Lecteur audio > Personnalisation > Boutons de saut temporel > Intervalle de temps. Pour activer le bouton de saut temporel sur l'écran de verrouillage, allez dans Paramètres > Lecteur audio > Personnalisation > Boutons sur l'écran de verrouillage > Saut temporel.
+**Boutons de saut temporel :** Vous pouvez également activer les boutons de saut temporel en allant dans Paramètres > Lecteur audio > Personnalisation > Actions sur l'écran principal > Saut arrière / Saut avant. Configurez l'intervalle de saut dans Paramètres > Lecteur audio > Personnalisation > Saut arrière / Saut avant > Intervalle de temps. Pour activer le bouton de saut temporel sur l'écran de verrouillage, allez dans Paramètres > Lecteur audio > Personnalisation > Contrôles de lecture sur l'écran de verrouillage > Saut arrière / Saut avant.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="écran de vitesse de lecture" caption="Ajuster la vitesse de lecture dans Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic vous permet de contrôler la vitesse de lecture, vous permettant d'éc
 
 ## Étape 6 : Ajustez les contrôles de lecture
 
-Evermusic vous permet de personnaliser les contrôles de lecture dans les paramètres de l'application. Paramètres > Lecteur audio > Personnalisation > Boutons sur l'écran principal et Paramètres > Lecteur audio > Personnalisation > Boutons sur l'écran de verrouillage
+Evermusic vous permet de personnaliser les contrôles de lecture dans les paramètres de l'application. Paramètres > Lecteur audio > Personnalisation > Actions sur l'écran principal et Paramètres > Lecteur audio > Personnalisation > Contrôles de lecture sur l'écran de verrouillage
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="écran de personnalisation du lecteur audio" caption="Personnaliser les boutons de contrôle de lecture" width="400" >}}
 
@@ -87,32 +87,32 @@ Voici comment créer des signets audio dans Evermusic :
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_1d8f0c73656247449fee3a2c5ec6121d~mv2.png" alt="écran des signets audio" caption="Gérer et afficher les signets audio" width="400" >}}
 
-4. Sur l'écran suivant, vous pouvez attribuer un titre à votre signet et sélectionner le moment précis dans la piste audio où vous souhaitez placer le signet. Une fois les détails remplis, appuyez sur « Fait » pour enregistrer votre signet.
+4. Sur l'écran suivant, vous pouvez attribuer un titre à votre signet et sélectionner le moment précis dans la piste audio où vous souhaitez placer le signet. Une fois les détails remplis, appuyez sur « OK » pour enregistrer votre signet.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_33cc8dccee224a85963aa488e171a842~mv2.png" alt="écran de modification du signet" caption="Définir le titre et la position du signet" width="400" >}}
 
-5. Si vous avez besoin de modifier ou de gérer vos signets créés, appuyez sur le bouton « Modifier » dans le coin supérieur droit. De là, vous pouvez supprimer ou réorganiser vos signets selon vos besoins. Une fois vos modifications effectuées, appuyez sur « Fait » pour les appliquer.
+5. Si vous avez besoin de modifier ou de gérer vos signets créés, appuyez sur le bouton « Modifier » dans le coin supérieur droit. De là, vous pouvez supprimer ou réorganiser vos signets selon vos besoins. Une fois vos modifications effectuées, appuyez sur « OK » pour les appliquer.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_f4ffeac5be96410da521298d13db1a92~mv2.png" alt="écran de déplacement des signets" caption="Modifier et réorganiser les signets" width="400" >}}
 
 ## Étape 8 : Reprendre la lecture
 
-Evermusic offre également une fonctionnalité pratique « Reprendre la lecture », qui sauvegarde votre progression d'écoute entre les lancements de l'application. Cette fonctionnalité vous permet de reprendre facilement là où vous vous êtes arrêté d'un simple appui. Avant d'utiliser cette fonctionnalité, assurez-vous qu'elle est activée dans les paramètres de l'application.
+Evermusic offre également une fonctionnalité pratique « Continuer la lecture », qui sauvegarde votre progression d'écoute entre les lancements de l'application. Cette fonctionnalité vous permet de reprendre facilement là où vous vous êtes arrêté d'un simple appui. Avant d'utiliser cette fonctionnalité, assurez-vous qu'elle est activée dans les paramètres de l'application.
 
 Voici comment faire :
 
 1. Ouvrez Evermusic et naviguez vers les paramètres en allant dans « Lecteur audio » > « Général ».
-2. Recherchez les options « Sauvegarder la position de lecture » et « Sauvegarder l'état du lecteur audio ».
+2. Recherchez les options « Enregistrer la position de lecture » et « Enregistrer la file d’attente de lecture ».
 
-**Sauvegarder la position de lecture :** Cette option sauvegarde la progression de lecture pour les fichiers individuels et affiche cette progression sur l'écran principal.
+**Enregistrer la position de lecture :** Cette option sauvegarde la progression de lecture pour les fichiers individuels et affiche cette progression sur l'écran principal.
 
-**Sauvegarder l'état du lecteur audio :** Cette option sauvegarde et restaure l'état du lecteur pour les dossiers, listes de lecture, albums, artistes, genres et compositeurs.
+**Enregistrer la file d’attente de lecture :** Cette option sauvegarde votre file d'attente de lecture avant que vous fermiez l'application, afin que vous puissiez restaurer plus tard la dernière file d'attente sauvegardée en appuyant sur le bouton de lecture.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="écran des paramètres du lecteur audio" caption="Paramètres de reprise de lecture" width="400" >}}
 
-Une fois ces deux fonctionnalités activées, ouvrez n'importe quel dossier dans Evermusic. Vous remarquerez un bouton « Reprendre la lecture » en haut de l'écran, ainsi que la dernière position de lecture sauvegardée.
+Une fois ces deux fonctionnalités activées, ouvrez n'importe quel dossier dans Evermusic. Vous remarquerez un bouton « Continuer la lecture » en haut de l'écran, ainsi que la dernière position de lecture sauvegardée.
 
-Pour restaurer la progression de lecture du livre audio, appuyez simplement sur le bouton « Reprendre la lecture ». Si vous souhaitez restaurer la lecture d'un fichier individuel, appuyez sur ce fichier spécifique.
+Pour restaurer la progression de lecture du livre audio, appuyez simplement sur le bouton « Continuer la lecture ». Si vous souhaitez restaurer la lecture d'un fichier individuel, appuyez sur ce fichier spécifique.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_7510b209723b4215a450cd20e34318a1~mv2.png" alt="écran de progression de lecture du lecteur audio" caption="Reprendre la lecture depuis la dernière position" width="400" >}}
 
@@ -120,8 +120,8 @@ Pour restaurer la progression de lecture du livre audio, appuyez simplement sur 
 
 Pour plus de commodité et d'organisation, envisagez de créer des listes de lecture dans Evermusic pour vos livres audio. Vous pouvez regrouper vos livres audio par genre, auteur ou série. Voici comment :
 
-1. Appuyez sur l'onglet « Listes de lecture » dans Evermusic.
-2. Sélectionnez « Créer une liste de lecture » et donnez-lui un nom (par exemple, « Livres audio policiers »).
+1. Appuyez sur l'onglet « Playlists » dans Evermusic.
+2. Appuyez sur le bouton plus (+), sélectionnez « Nouvelle playlist » et donnez-lui un nom (par exemple, « Livres audio policiers »).
 3. Ajoutez les fichiers de livres audio souhaités à la liste de lecture.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="écran de détail de la liste de lecture" caption="Listes de lecture de livres audio pour une organisation facile" width="400" >}}
@@ -141,7 +141,7 @@ Ce guide complet vous a expertement guidé à travers les étapes d'intégration
 
 Avec Evermusic, vous pouvez être sûr que votre expérience de livres audio est non seulement pratique mais aussi hautement adaptable à vos préférences. Que vous souhaitiez marquer des passages mémorables, personnaliser les contrôles de lecture ou reprendre facilement là où vous vous êtes arrêté, Evermusic est là pour vous.
 
-De plus, la fonctionnalité « Reprendre la lecture » garantit que vous ne perdez jamais votre place dans l'histoire, même pendant les moments les plus chargés. Un simple appui, et vous êtes de retour au cœur du récit.
+De plus, la fonctionnalité « Continuer la lecture » garantit que vous ne perdez jamais votre place dans l'histoire, même pendant les moments les plus chargés. Un simple appui, et vous êtes de retour au cœur du récit.
 
 N'oubliez pas la commodité supplémentaire de créer des listes de lecture de livres audio personnalisées, vous permettant de catégoriser vos favoris par genre, auteur ou série. Et lorsque vous êtes hors ligne, le support robuste d'Evermusic garantit que vos livres audio sont toujours à portée de main.
 
@@ -164,7 +164,7 @@ Oui. Evermusic enregistre les signets audio dans les métadonnées du fichier, i
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic se souvient-il de l'endroit où j'ai arrêté l'écoute ?" closed="true" %}}
-Oui. Activez « Sauvegarder la position de lecture » et « Sauvegarder l'état du lecteur audio » dans Paramètres > Lecteur audio > Général. L'application sauvegarde et restaure votre position exacte entre les sessions.
+Oui. Activez « Enregistrer la position de lecture » et « Enregistrer la file d’attente de lecture » dans Paramètres > Lecteur audio > Général. L'application sauvegarde et restaure votre position exacte entre les sessions.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je ajuster la vitesse de lecture des livres audio ?" closed="true" %}}

@@ -39,7 +39,7 @@ Overfør filer trådløst som beskrevet [her](/docs/howto/how-to-transfer-files-
 
 ## Overførselskø
 
-Øverst til venstre i navigationsbjælken finder du en 'Overførsler'-knap. Tryk på den for at få adgang til overførselskøen, hvor du kan overvåge og administrere alle dine downloads og uploads. Derudover har du fleksibiliteten til at justere overførselskøens hastighed og netværkstype i appindstillingerne.
+Mens overførsler kører, finder du en 'Filoverførsler'-knap i navigationsbjælken (du kan også gå til **Indstillinger → Filhåndtering → Filoverførselsopgaver**). Tryk på den for at få adgang til overførselskøen, hvor du kan overvåge og administrere alle dine downloads og uploads. Derudover har du fleksibiliteten til at justere overførselskøens hastighed og netværkstype i appindstillingerne.
 
 ## Øverste værktøjslinje
 
@@ -51,7 +51,7 @@ Du kan vise eller skjule den øverste værktøjslinje ved hjælp af en swipe ned
 
 ## Specielle mapper
 
-På skærmen "Lokale filer" vil du støde på flere specielle mapper.
+På fanen "Filer" vil du støde på flere specielle mapper.
 
 ## Downloads
 
@@ -63,7 +63,7 @@ Placer filer i denne mappe, og de synkroniseres på tværs af alle dine enheder,
 
 ## To adskilte sektioner
 
-Skærmen "Lokale filer" er organiseret i to adskilte sektioner.
+De lokale filer på fanen "Filer" er organiseret i to adskilte sektioner.
 
 ## Filer i denne app
 
@@ -71,7 +71,7 @@ Viser filer og mapper gemt i appens Dokumenter-mappe og iCloud Drive.
 
 ## Filer på denne iPhone/iPad/Mac
 
-Viser filer placeret på din enhed, men i forskellige programmer. Du kan importere dem til dette program ved hjælp af systemets filurvælger. For at aktivere urvælgeren skal du vælge "Åbn filer..." for at vælge filer eller "Åbn mapper..." for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også forbinde en mappe på din enhed og have hurtig adgang til mappens indhold. Brug menupunktet "Forbind en mappe", og vælg en mappe på din enhed. Tryk på "Færdig", og appen opretter et link til denne mappe med læse/skrive-adgang, så du kan administrere filer direkte fra denne app. For at frakoble en mappe på din enhed skal du trykke på knappen "Flere handlinger" og vælge "Frakobl".
+Viser filer placeret på din enhed, men i forskellige programmer. Du kan importere dem til dette program ved hjælp af systemets filurvælger. For at aktivere urvælgeren skal du vælge "Åbn filerne..." for at vælge filer eller "Åbn mapperne..." for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Du kan også forbinde en mappe på din enhed og have hurtig adgang til mappens indhold. Brug menupunktet "Forbind en mappe", og vælg en mappe på din enhed. Tryk på "Færdig", og appen opretter et link til denne mappe med læse/skrive-adgang, så du kan administrere filer direkte fra denne app. For at frakoble en mappe på din enhed skal du trykke på knappen "Flere handlinger" og vælge "Frakobl mappe".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Importer filer fra min enhed" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -101,7 +101,7 @@ Menuen Flere handlinger for den aktuelt åbnede mappe er placeret øverst til h�
 Hvis du har brug for at redigere flere filer, skal du aktivere markeringstilstand ved at trykke på knappen Flere handlinger "..." i navigationsbjælken øverst til højre og derefter vælge menupunktet "Vælg". Dette vil vise afkrydsningsfelter ved siden af hver fil. Vælg de ønskede filer ved at trykke på deres afkrydsningsfelter. Du kan udføre følgende handlinger på de valgte filer:
 
 - **Rediger lydtags:** Rediger lydtags for alle valgte filer samtidigt (batchredigering).  
-- **Kopier:** Opret en kopi af den valgte fil eller mappe.  
+- **Kopiér:** Opret en kopi af den valgte fil eller mappe.  
 - **Upload:** Upload den valgte fil eller mappe til fjernlager.  
 - **Flyt:** Flyt den valgte fil eller mappe til en anden placering på enheden.  
 - **Omdøb:** Skift navnet på den valgte fil eller mappe.  
@@ -115,7 +115,7 @@ For hver fil eller mappe i appen er der flere handlinger tilgængelige, der er t
 - **Rediger lydtags:** Åbn den indbyggede tageditor for at ændre lydtags for den valgte fil.  
 - **Omdøb:** Rediger navnet på den valgte fil eller mappe.  
 - **Flyt:** Flyt den valgte fil eller mappe til en anden placering på enheden.  
-- **Kopier:** Opret en kopi af den valgte fil eller mappe.  
+- **Kopiér:** Opret en kopi af den valgte fil eller mappe.  
 - **Upload:** Upload den valgte fil eller mappe til fjernlager.  
 - **Vis i Finder:** For filer importeret fra din Mac afslører denne handling mappen i Finder, der indeholder filen.  
 - **Åbn i:** Eksporter filen til en anden app.  

@@ -23,7 +23,7 @@ authors:
 - **Mediamuunnin** - muunna videoita, poimi ääntä, tee GIF-kuvia ja vie videoita Kuvista ja iTunesista.
 - **Wi-Fi Drive** - video- ja musiikkisoittimet suoraan tietokoneesi selaimessa, lisäksi kuvagalleria, ruudukkonäkymä ja lajittelu.
 - **Esikatselukuvat** - näe ruutu, kun kelaat videota.
-- **Jatkaa laitteen yhdistyessä** - toisto jatkuu, kun CarPlay tai kuulokkeet yhdistyvät uudelleen.
+- **Jatka laitteen yhdistyessä** - toisto jatkuu, kun CarPlay tai kuulokkeet yhdistyvät uudelleen.
 - **Muokattava välilehtipalkki ja sivupalkki** - valitse kohteet ja niiden järjestys iPhonessa, iPadissa ja Macissa.
 - **Ei mainoksia, ei seurantaa** - mainokset ovat poissa, eikä analytiikkaseurantaa ole.
 
@@ -59,14 +59,14 @@ CarPlay-video käyttää **AirPlayn transkoodausasetuksia**, joten yksi paikka o
 
 - **Transkoodaus**: ota se käyttöön, jotta videot, joita auto ei osaa toistaa, muunnetaan. Kun se on pois päältä, vain MP4-, MOV- ja M4V-tiedostot avautuvat videona, ja muut videot toistetaan äänenä.
 - **Videon tarkkuus**: auton näytöt ovat pieniä, joten 720p tai 480p riittää usein hyvin ja tekee muunnoksesta nopeamman ja akkua säästävämmän.
-- **Rajoittaa 30 fps:ään** ja **Laitteistokiihdytys**: pidä molemmat päällä sujuvinta toistoa varten.
-- **Muuntaa HDR SDR:ksi**: ota se käyttöön, jos HDR-videot näyttävät auton näytöllä liian tummilta tai haaleilta.
+- **Rajoita 30 fps:ään** ja **Laitteistokiihdytys**: pidä molemmat päällä sujuvinta toistoa varten.
+- **Muunna HDR SDR:ksi**: ota se käyttöön, jos HDR-videot näyttävät auton näytöllä liian tummilta tai haaleilta.
 - **Äänenlaatu**: muunnetun äänen AAC-bittinopeus, 96–320 kbps.
-- **Muuntaa kaikki tiedostot**: muuntaa jokaisen videon, myös tuetut, jos tiedoston toisto pysähtyy tai epäonnistuu.
+- **Transkoodaa kaikki tiedostot**: muuntaa jokaisen videon, myös tuetut, jos tiedoston toisto pysähtyy tai epäonnistuu.
 
-### Jatkaa laitteen yhdistyessä
+### Jatka laitteen yhdistyessä
 
-Oletko koskaan noussut autoon, yhdistänyt CarPlayn etkä kuullut mitään ennen kuin painoit Toista? Uusi asetus **Jatkaa laitteen yhdistyessä** korjaa tämän. Kun se on päällä, toisto jatkuu automaattisesti, kun CarPlay, kuulokkeet tai muu äänilaite yhdistyy uudelleen yhteyden katkettua. Ota se käyttöön soittimen asetuksissa.
+Oletko koskaan noussut autoon, yhdistänyt CarPlayn etkä kuullut mitään ennen kuin painoit Toista? Uusi asetus **Jatka laitteen yhdistyessä** korjaa tämän. Kun se on päällä, toisto jatkuu automaattisesti, kun CarPlay, kuulokkeet tai muu äänilaite yhdistyy uudelleen yhteyden katkettua. Ota se käyttöön soittimen asetuksissa.
 
 ## AirPlay ja Chromecast toistavat nyt lähes minkä tahansa videon
 
@@ -84,7 +84,7 @@ Evervideossa on sisäänrakennettu transkoodausmoottori, joka perustuu **FFmpegi
 
 ### Muutama yksityiskohta lisää
 
-- **HDR SDR:ksi.** Kun *Muuntaa HDR SDR:ksi* on päällä, HDR10- ja HLG-värit sävykartoitetaan tavallisiin BT.709-väreihin, joten HDR-videot näyttävät oikeilta televisioissa, joissa ei ole HDR:ää.
+- **HDR SDR:ksi.** Kun *Muunna HDR SDR:ksi* on päällä, HDR10- ja HLG-värit sävykartoitetaan tavallisiin BT.709-väreihin, joten HDR-videot näyttävät oikeilta televisioissa, joissa ei ole HDR:ää.
 - **Taajuuskorjain virtaan sisällytettynä.** Apple TV tai Chromecast purkaa virran itse, joten puhelimessasi toimivat efektit eivät koskaan ulottuisi siihen. Kun ääni- tai videotaajuuskorjain on päällä, Evervideo lisää taajuuskorjaimen asetuksesi muunnettuun virtaan. Kun siirrät liukusäädintä, virta käynnistyy uudelleen nykyisestä kohdasta uusilla asetuksilla.
 - **Raitavalinta virtaan sisällytettynä.** Muunnettu virta sisältää sen yhden ääniraidan ja yhden videoraidan, jotka valitsit. Toisen raidan valitseminen käynnistää muunnoksen uudelleen nykyisestä kohdasta.
 - **AirPlay käyttää järjestelmän soitinta.** Kun AirPlay on aktiivinen, Evervideo toistaa Applen AVPlayerin kautta, joka puskuroi etukäteen ja pitää AirPlay 2 -kaiuttimet tahdissa, ja käyttää yhtä soitinta koko istunnon ajan, jotta AirPlay-yhteys pysyy päällä seuraavan tiedoston alkaessa.
@@ -108,10 +108,10 @@ Jokaisella suoratoistotyypillä on omat transkoodausasetuksensa, joten voit sovi
 
 - **Videon tarkkuus**: *Alkuperäinen*, 1080p, 720p, 480p, 360p, 240p tai 160p. Valitse pienempi tarkkuus, jos video nykii hitaassa verkossa. Pienempi asetus myös muuntaa nopeammin. *Alkuperäinen* säilyttää lähteen tarkkuuden eikä koskaan skaalaa ylöspäin.
 - **Äänenlaatu**: muunnetun äänen AAC-bittinopeus, 96–320 kbps (oletuksena 192 kbps). Suurempi arvo kuulostaa lähempänä alkuperäistä, mutta vaatii vahvemman yhteyden.
-- **Rajoittaa 30 fps:ään**: 60 fps:n video on vaikeinta muuntaa reaaliajassa. Rajoittaminen 30 fps:ään puolittaa suunnilleen työn ja kaistanleveyden.
+- **Rajoita 30 fps:ään**: 60 fps:n video on vaikeinta muuntaa reaaliajassa. Rajoittaminen 30 fps:ään puolittaa suunnilleen työn ja kaistanleveyden.
 - **Laitteistokiihdytys**: käyttää laitteesi videolaitteistoa paljon nopeampaan muuntamiseen. Kytke se pois vain, jos video ei toistu.
-- **Muuntaa HDR SDR:ksi**: HDR-videot voivat näyttää joissakin televisioissa haaleilta tai liian tummilta. Ota tämä käyttöön, jotta HDR-värit kartoitetaan tavalliselle alueelle.
-- **Muuntaa kaikki tiedostot**: muuntaa jokaisen tiedoston, myös tuetut. Hyödyllinen, kun video pysähtyy tai ei toistu, esimerkiksi 4K-video Chromecastissa, joka tukee vain HD:tä.
+- **Muunna HDR SDR:ksi**: HDR-videot voivat näyttää joissakin televisioissa haaleilta tai liian tummilta. Ota tämä käyttöön, jotta HDR-värit kartoitetaan tavalliselle alueelle.
+- **Transkoodaa kaikki tiedostot**: muuntaa jokaisen tiedoston, myös tuetut. Hyödyllinen, kun video pysähtyy tai ei toistu, esimerkiksi 4K-video Chromecastissa, joka tukee vain HD:tä.
 - **Transkoodausvälimuisti**: muunnetut osat tallennetaan suoratoiston aikana, joten uusintakatselut ja toistot käyttävät niitä uudelleen. Voit tyhjentää välimuistin milloin tahansa vapauttaaksesi tilaa.
 
 > **Vinkki:** Transkoodaus tapahtuu laitteessasi katselun aikana, joten se kuluttaa enemmän akkua ja toimii parhaiten vahvalla Wi-Fi-yhteydellä. Transkoodaus koskee laitteeseesi ja Kuvat-kirjastoosi tallennettuja tiedostoja; pilvestä ja verkkolähteistä suoratoistetut videot lähetetään televisioon sellaisinaan.
@@ -126,7 +126,7 @@ Suunnittelimme myös uudelleen AirPlayn ja Chromecastin laitenäkymät ja lisäs
 
 Evervideo 1.9 tuo täysiverisen **mediamuuntimen** suoraan sovellukseen. Tähän asti videon muodon vaihtaminen, sen pienentäminen viestisovellusta varten tai sen ääniraidan tallentaminen tarkoitti erillisen muunnossovelluksen asentamista tai tiedostojen lataamista verkkosivustolle. Nyt kaikki tapahtuu iPhonessasi, iPadissasi tai Macissasi ilman latauksia verkkoon, ilman vesileimoja ja ilman odottelua verkkojonossa.
 
-Avaa minkä tahansa video- tai äänitiedoston pikavalikko ja valitse **Muuntaa video**, **Muuntaa ääni** tai **Poimia ääni**. Valitse valmis kokoonpano tai määritä jokainen asetus itse, valitse ääniraita, jos tiedostossa on useampi, ja napauta **Muunna**. Muunnokset suoritetaan taustalla tehtävinä: voit jatkaa katselua, selaamista tai muiden sovellusten käyttöä niiden aikana, seurata edistymistä muunnostehtävien luettelossa ja löytää tulokset uudesta **Muunnetut tiedostot** -kansiosta. Sieltä voit toistaa niitä, siirtää ne kansioon, ladata ne pilveen tai jakaa ne mihin tahansa sovellukseen.
+Avaa minkä tahansa video- tai äänitiedoston pikavalikko ja valitse **Muunna video**, **Muunna ääni** tai **Erota ääni**. Valitse valmis kokoonpano tai määritä jokainen asetus itse, valitse ääniraita, jos tiedostossa on useampi, ja napauta **Muunna**. Muunnokset suoritetaan taustalla tehtävinä: voit jatkaa katselua, selaamista tai muiden sovellusten käyttöä niiden aikana, seurata edistymistä muunnostehtävien luettelossa ja löytää tulokset uudesta **Muunnetut tiedostot** -kansiosta. Sieltä voit toistaa niitä, siirtää ne kansioon, ladata ne pilveen tai jakaa ne mihin tahansa sovellukseen.
 
 Muunnin perustuu **FFmpegiin**, joten se lukee käytännössä jokaista muotoa, jota Evervideo osaa toistaa: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS ja monia muita. MP4- ja MOV-tulosteisiin se käyttää laitteesi sirun Applen videokooderia, mikä tekee muunnoksesta moninkertaisesti nopeamman kuin ohjelmistokoodaus ja säästää akkua.
 
@@ -167,13 +167,13 @@ Haluatko määrittää kaiken itse? Mukautettu kokoonpano antaa sinulle täyden 
 - **Kuvataajuus**: alkuperäinen, 24, 30 tai 60 fps.
 - **Laatu**: Automaattinen, Korkea, Keskitaso tai Matala. *Automaattinen* valitsee tarkkuudelle järkevän bittinopeuden.
 - **Ääni**: säilytä alkuperäinen ääniraita ilman laadun heikkenemistä, koodaa se uudelleen tai poista se kokonaan.
-- **Muuntaa HDR SDR:ksi**: kartoittaa HDR-värit tavallisiin väreihin, jotta uuden iPhonen HDR-videot eivät näytä haaleilta tai liian tummilta tavallisilla näytöillä.
+- **Muunna HDR SDR:ksi**: kartoittaa HDR-värit tavallisiin väreihin, jotta uuden iPhonen HDR-videot eivät näytä haaleilta tai liian tummilta tavallisilla näytöillä.
 - **Laitteistokiihdytys**: oletuksena päällä; kytke se pois vain, jos videon muuntaminen epäonnistuu.
 - **Albumin kuvitus**: ottaa neliönmuotoisen kansikuvan videon keskimmäisestä ruudusta.
 
 ### Äänen poiminta videosta
 
-**Poimia ääni** tallentaa minkä tahansa videon ääniraidan erilliseksi äänitiedostoksi. Se sopii täydellisesti:
+**Erota ääni** tallentaa minkä tahansa videon ääniraidan erilliseksi äänitiedostoksi. Se sopii täydellisesti:
 
 - Konserttitallenteisiin ja live-esityksiin, joita haluat kuunnella autossa tai kävelyllä.
 - Luentoihin, puheisiin, haastatteluihin ja kursseihin, joita kuuntelet mieluummin kuin podcastia.
@@ -302,7 +302,7 @@ Avaa MKV-tiedosto Evervideo 1.9:ssä ja valitse Apple TV AirPlay-valikosta. AirP
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi Chromecastini toistaa vain äänen, ja miten 1.9 korjaa sen?" closed="true" %}}
-Monet Chromecast-laitteet eivät osaa purkaa HEVC (H.265)-, Dolby Vision-, VP9- tai AV1-videota, joten ne toistavat äänen ilman kuvaa. Kun transkoodaus on päällä, Evervideo 1.9 muuntaa nämä videot H.264:ksi suoratoiston aikana, joten saat kuvan ja äänen. Jos 4K-video nykii yhä HD-Chromecastissa, ota käyttöön **Muuntaa kaikki tiedostot** ja valitse pienempi videon laatu.
+Monet Chromecast-laitteet eivät osaa purkaa HEVC (H.265)-, Dolby Vision-, VP9- tai AV1-videota, joten ne toistavat äänen ilman kuvaa. Kun transkoodaus on päällä, Evervideo 1.9 muuntaa nämä videot H.264:ksi suoratoiston aikana, joten saat kuvan ja äänen. Jos 4K-video nykii yhä HD-Chromecastissa, ota käyttöön **Transkoodaa kaikki tiedostot** ja valitse pienempi videon laatu.
 {{% /ls-details %}}
 
 {{% ls-details title="Toimiiko transkoodaus pilvestä tuleville videoille?" closed="true" %}}
@@ -318,7 +318,7 @@ Video: MP4, MOV, MKV, WebM, AVI, MPG ja animoitu GIF, koodekeilla H.264, HEVC, V
 {{% /ls-details %}}
 
 {{% ls-details title="Miten poimin äänen videosta iPhonessa?" closed="true" %}}
-Avaa videon pikavalikko Evervideossa ja valitse **Poimia ääni**. Valitse äänimuoto ja laatu (esimerkiksi MP3, AAC tai häviötön FLAC), niin ääniraita tallennetaan äänitiedostona Muunnetut tiedostot -kansioon.
+Avaa videon pikavalikko Evervideossa ja valitse **Erota ääni**. Valitse äänimuoto ja laatu (esimerkiksi MP3, AAC tai häviötön FLAC), niin ääniraita tallennetaan äänitiedostona Muunnetut tiedostot -kansioon.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko mediamuunnin ilmainen?" closed="true" %}}

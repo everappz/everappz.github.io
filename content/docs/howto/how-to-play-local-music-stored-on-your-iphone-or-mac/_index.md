@@ -30,7 +30,7 @@ To begin your journey into the world of local music on your iPhone and Mac, star
 
 ## Step 2: Playing Local Files Located on Your Device
 
-Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open files..." if you need to select several audio files or "Open folder..." if you want to pick a music folder. The app will scan the folder's content, and all found audio files will be selected.
+Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section. From there, choose "Open the files..." if you need to select several audio files or "Open a folder..." if you want to pick a music folder. The app will scan the folder's content, and all found audio files will be selected.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -42,11 +42,11 @@ Navigate to your music folder and tap "Open" to confirm the current folder selec
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternatively, if you chose "Open files..." initially, select the files you want to open and tap "Open" to confirm your selection.
+Alternatively, if you chose "Open the files..." initially, select the files you want to open and tap "Open" to confirm your selection.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-After tapping "Open," a full-screen audio player will appear, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle. If you prefer to copy files to the application every time you open them, navigate to "Settings" - "File manager" - "Copy files during opening" and select "Always copy files during opening."
+After tapping "Open," a full-screen audio player will appear, and the files will be added to the player queue. These files will be played directly from the selected location without being copied to the application bundle. If you prefer to copy files to the application every time you open them, navigate to "Settings" - "File manager" - "When you open external files in this app" and select "Always copy files when opening."
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -76,11 +76,11 @@ Your folder will be added to "Favorite files," providing you with quick access t
 
 If you want to do more than just play audio files located on your iPhone or iPad and prefer to organize them within your Music library, follow these steps:
 
-1. Open the "Music library" screen.
+1. Open the "Library" screen.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Tap the three dots button at the top right corner and select "+ Add music."
+2. Tap the three dots button at the top right corner and select "+ Add files."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -88,7 +88,7 @@ If you want to do more than just play audio files located on your iPhone or iPad
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Scroll down to the "Files on this iPhone" section and tap "Open files..."
+4. Scroll down to the "Files on this iPhone" section and tap "Open the files..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -114,7 +114,7 @@ To add local files located on your device to a playlist, follow these steps:
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Scroll down to the "Files on this iPhone" section and tap "Open files..."
+6. Scroll down to the "Files on this iPhone" section and tap "Open the files..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -137,7 +137,7 @@ Evermusic plays MP3, WAV, AAC, M4A, and other standard formats. Flacbox adds sup
 {{% /ls-details %}}
 
 {{% ls-details title="Do these apps copy files to the app storage?" closed="true" %}}
-By default, files play from their original location without being copied. To change this behavior, enable "Always copy files during opening" in Settings > File manager.
+By default, files play from their original location without being copied. To change this behavior, enable "Always copy files when opening" in Settings > File manager.
 {{% /ls-details %}}
 
 {{% ls-details title="Can I organize local music by artist and album?" closed="true" %}}

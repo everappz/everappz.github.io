@@ -254,7 +254,7 @@ Duplicate Tags writes the core metadata into both ID3v1 (legacy 128-byte) and ID
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evertag edit tags on cloud files directly?" closed="true" %}}
-Yes. Connect to your cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) or via FTP/SFTP/NFS, then open a file and edit tags as if it were local. Evertag downloads the file, applies your edits, and uploads the updated version back. You can choose between Always ask, Auto-upload, or Don't upload modes in settings.
+Yes. Connect to your cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) or via FTP/SFTP/NFS, then open a file and edit tags as if it were local. Evertag downloads the file, applies your edits, and uploads the updated version back. You can choose between Show confirmation message, Automatically update file's metadata, or Do not update file's metadata in settings.
 {{% /ls-details %}}
 
 {{% ls-details title="Can I edit FLAC tags on iPhone with Evertag?" closed="true" %}}

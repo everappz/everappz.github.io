@@ -1,7 +1,7 @@
 ---
 title: "Evermusic 8.7: aito saumaton toisto, ääniefektit, äänenvoimakkuuden normalisointi, uudistettu taajuuskorjain"
 date: 2026-07-05
-description: "Evermusic 8.7 iPhonelle, iPadille ja Macille tuo aidon saumattoman toiston, viisi studioääniefektiä (kaiku, viive, särö, kompressori, crossfeed), EBU R128 -äänenvoimakkuuden normalisoinnin, uudistetun 10-kaistaisen taajuuskorjaimen esiasetusten tuonnilla ja viennillä, uudelleenrakennetun AVAudioEngine-suoratoistomoottorin FLAC- ja Ogg Vorbis -tuella sekä nopeamman ja tarkemman CarPlayn ja Nyt soi -näytön."
+description: "Evermusic 8.7 iPhonelle, iPadille ja Macille tuo aidon saumattoman toiston, viisi studioääniefektiä (Reverb, Delay, Distortion, Compressor, Crossfeed), EBU R128 -äänenvoimakkuuden normalisoinnin, uudistetun 10-kaistaisen taajuuskorjaimen esiasetusten tuonnilla ja viennillä, uudelleenrakennetun AVAudioEngine-suoratoistomoottorin FLAC- ja Ogg Vorbis -tuella sekä nopeamman ja tarkemman CarPlayn ja Nyt soi -näytön."
 keywords: ["Evermusic 8.7", "Evermusic-päivitys", "aito saumaton toisto iPhone", "saumaton musiikkisoitin iOS", "saumaton toisto CarPlay", "musiikkisoittimen ääniefektit iPhone", "kaiku viive särö kompressori crossfeed iOS", "crossfeed kuulokkeet iOS", "äänenvoimakkuuden normalisointi iPhone", "äänekkyyden normalisointi musiikkisoitin", "EBU R128 -normalisointi iOS", "ReplayGain-vaihtoehto iPhone", "10-kaistainen taajuuskorjain iPhone", "graafinen taajuuskorjain iOS-sovellus", "taajuuskorjaimen esiasetusten tuonti vienti", "FLAC-soitin iPhone", "Ogg Vorbis -soitin iOS", "häviötön musiikkisoitin iPhone 2026", "AVAudioEngine musiikkisoitin", "CarPlay musiikkisoitin iPhone", "Nyt soi lukitusnäytön tarkkuus", "pilvimusiikkisoitin iOS 2026"]
 tags: ["Evermusic", "Evermusic 8.7", "Saumaton toisto", "Ääniefektit", "Kaiku", "Viive", "Särö", "Kompressori", "Crossfeed", "Äänenvoimakkuuden normalisointi", "EBU R128", "Taajuuskorjain", "FLAC", "Ogg Vorbis", "CarPlay", "Nyt soi", "Liquid Glass", "Uutta"]
 cascade:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Tiivistelmä:** [Evermusic 8.7](/products/evermusic) on äänenlaatuun keskittyvä julkaisu iPhonelle, iPadille ja Macille. Se tuo **aidon saumattoman toiston** (ei taukoja, napsahduksia tai naksahduksia kappaleiden välillä), täyden setin **studioääniefektejä** – kaiku, viive, särö, kompressori ja crossfeed – sekä **EBU R128 -äänenvoimakkuuden normalisoinnin**, joka pitää äänekkyyden tasaisena kappaleesta toiseen ilman ReplayGain-tunnisteita. **10-kaistainen taajuuskorjain** on uudistettu uusilla liukusäätimillä, nopeammalla esiasetusten vaihdolla, omilla esiasetuksilla, joita voit tuoda ja viedä, sekä paremmalla vaaka- ja iPad-asettelulla. Konepellin alla **uudelleenrakennettu AVAudioEngine-suoratoistomoottori** parantaa luotettavuutta ja muototukea, mukaan lukien **FLAC** ja **Ogg Vorbis**. **CarPlay** ja **Nyt soi** ovat nopeampia ja tarkempia lukitusnäytöllä, autossa ja kuulokkeiden kaukosäätimistä.
+**Tiivistelmä:** [Evermusic 8.7](/products/evermusic) on äänenlaatuun keskittyvä julkaisu iPhonelle, iPadille ja Macille. Se tuo **aidon saumattoman toiston** (ei taukoja, napsahduksia tai naksahduksia kappaleiden välillä), täyden setin **studioääniefektejä** – Reverb, Delay, Distortion, Compressor ja Crossfeed – sekä **EBU R128 -äänenvoimakkuuden normalisoinnin**, joka pitää äänekkyyden tasaisena kappaleesta toiseen ilman ReplayGain-tunnisteita. **10-kaistainen taajuuskorjain** on uudistettu uusilla liukusäätimillä, nopeammalla esiasetusten vaihdolla, omilla esiasetuksilla, joita voit tuoda ja viedä, sekä paremmalla vaaka- ja iPad-asettelulla. Konepellin alla **uudelleenrakennettu AVAudioEngine-suoratoistomoottori** parantaa luotettavuutta ja muototukea, mukaan lukien **FLAC** ja **Ogg Vorbis**. **CarPlay** ja **Nyt soi** ovat nopeampia ja tarkempia lukitusnäytöllä, autossa ja kuulokkeiden kaukosäätimistä.
 
 ---
 
@@ -38,21 +38,21 @@ Evermusic 8.7 lisää viisi reaaliaikaista ääniefektiä, jotka voit pinota mus
 
 Jokainen efekti tulee **huolellisesti koostetun esiasetuskirjaston** kanssa, jotta saat loistavan äänen yhdellä napautuksella, ja Evermusic **muistaa tarkat asetuksesi** istuntojen välillä. Säädä mitä tahansa säädintä, niin efekti vaihtuu **Manuaalinen**-tilaan, joten tiedät aina, milloin olet siirtynyt pois esiasetuksesta.
 
-### Kaiku
+### Reverb
 
-Lisää tilan tuntua tiukasta huoneesta katedraaliin. Rakennettu Applen `AVAudioUnitReverb`-yksikön päälle, se tarjoaa **13 tilaesiasetusta** (Pieni huone, Keskikokoinen sali, Levy, Katedraali ja muita) sekä **märkä/kuiva-sekoitus**-säätimen 0–100 %, jotta päätät itse, kuinka paljon tilaa lisätä.
+Lisää tilan tuntua tiukasta huoneesta katedraaliin. Rakennettu Applen `AVAudioUnitReverb`-yksikön päälle, se tarjoaa **13 tilaesiasetusta** (Small Room, Medium Hall, Plate, Cathedral ja muita) sekä **märkä/kuiva-sekoitus**-säätimen 0–100 %, jotta päätät itse, kuinka paljon tilaa lisätä.
 
-### Viive (kaiku)
+### Delay (kaiku)
 
-Klassinen kaiku **10 esiasetuksella** – Slapback, Nauhakaiku, Dub, Ambient ja muita. Voit säätää **viiveajan** (jopa 2 sekuntia), **takaisinkytkennän** (toistojen määrä), **alipäästörajataajuuden** toistojen lämmittämiseksi ja **märkä/kuiva-sekoituksen**.
+Klassinen kaiku **10 esiasetuksella** – Slapback, Tape Echo, Dub, Ambient ja muita. Voit säätää **viiveajan** (jopa 2 sekuntia), **takaisinkytkennän** (toistojen määrä), **alipäästörajataajuuden** toistojen lämmittämiseksi ja **märkä/kuiva-sekoituksen**.
 
-### Särö
+### Distortion
 
 Hienovaraisesta rosoisuudesta täyteen lo-fi-tuhoon, `AVAudioUnitDistortion`-yksikön ajamana **22 luonne-esiasetuksella** (Bit Brush, Cellphone Concert, Radio Tower ja muita), **esivahvistus**-ajosäätimellä ja märkä/kuiva-sekoituksella, jotta voit sekoittaa efektin takaisin puhtaaseen signaaliin.
 
-### Kompressori
+### Compressor
 
-Dynamiikkaprosessori (Applen `AUDynamicsProcessor`), joka tasoittaa voimakkaita ja hiljaisia kohtia. Se tarjoaa täyden ammattilaissäädinsetin – **kynnys, suhde/ilmavara, nousuaika, vapautus, ekspansio ja kompensointivahvistus** – **10 esiasetuksella**, jotka on viritetty todellisiin tilanteisiin: Puhe / Podcast, Myöhäisilta, Elokuvadialogi, Suoratoiston sovitus ja Maksimiäänekkyys niiden joukossa.
+Dynamiikkaprosessori (Applen `AUDynamicsProcessor`), joka tasoittaa voimakkaita ja hiljaisia kohtia. Se tarjoaa täyden ammattilaissäädinsetin – **kynnys, suhde/ilmavara, nousuaika, vapautus, ekspansio ja kompensointivahvistus** – **10 esiasetuksella**, jotka on viritetty todellisiin tilanteisiin: Voice / Podcast, Late Night, Movie Dialog, Streaming Match ja Maximum Loudness niiden joukossa.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ Toisin kuin ReplayGain, se **ei** vaadi mitään tunnisteita tiedostoihisi eikä
 
 Neljä esiasetusta kattaa yleiset tilanteet:
 
-- **Kevyt** – hellävarainen tasoitus (tavoite −20 LUFS).
-- **Vakio** – oletus, suoratoiston tapainen äänekkyys (tavoite −16 LUFS, jopa +12 dB nostoa hiljaisille kappaleille).
-- **Voimakas** – aggressiivinen sovitus hyvin sekalaisille kirjastoille (tavoite −14 LUFS).
-- **Yö** – hiljaisempi ja tasaisempi matalan äänenvoimakkuuden iltakuunteluun (tavoite −23 LUFS).
+- **Light** – hellävarainen tasoitus (tavoite −20 LUFS).
+- **Standard** – oletus, suoratoiston tapainen äänekkyys (tavoite −16 LUFS, jopa +12 dB nostoa hiljaisille kappaleille).
+- **Strong** – aggressiivinen sovitus hyvin sekalaisille kirjastoille (tavoite −14 LUFS).
+- **Night** – hiljaisempi ja tasaisempi matalan äänenvoimakkuuden iltakuunteluun (tavoite −23 LUFS).
 
 Sinun ei enää tarvitse tavoitella äänenvoimakkuutta kappaleiden välissä.
 
@@ -118,7 +118,7 @@ Näytöt, joita todella katsot kuunnellessasi – **lukitusnäyttö**, **CarPlay
 Evermusic 8.7 on rakennettu yhden ajatuksen ympärille: **musiikkisi tulisi kuulostaa parhaimmillaan, millä tahansa lähteellä.**
 
 1. **Kokonaiset albumit, kuten oli tarkoitettu.** Aito saumaton toisto tarkoittaa, että live-setit, DJ-miksaukset ja konseptialbumit soivat vihdoin niin kuin taiteilija ne masteroi.
-2. **Studio taskussasi.** Kaiku, viive, särö, kompressori, crossfeed, uudistettu taajuuskorjain ja äänekkyyden normalisointi antavat sinulle todellisen hallinnan äänestäsi, eivät vain päälle/pois-kytkintä.
+2. **Studio taskussasi.** Reverb, Delay, Distortion, Compressor, Crossfeed, uudistettu taajuuskorjain ja äänekkyyden normalisointi antavat sinulle todellisen hallinnan äänestäsi, eivät vain päälle/pois-kytkintä.
 3. **Sama kokemus kaikkialla.** Paikalliset tiedostot, pilviasemat, mediapalvelimet ja internetradio kulkevat kaikki saman uudelleenrakennetun moottorin läpi, tarkan Nyt soi -näytön ja nopeamman CarPlayn kera.
 
 ## Hanki Evermusic 8.7
@@ -130,7 +130,7 @@ Jos pidät sovelluksesta, jätäthän arvion App Storeen – se auttaa aidosti. 
 ## Usein kysytyt kysymykset
 
 {{% ls-details title="Mitä uutta Evermusic 8.7:ssä on?" closed="true" %}}
-Evermusic 8.7 lisää aidon saumattoman toiston, viisi studioääniefektiä (kaiku, viive, särö, kompressori ja crossfeed), EBU R128 -äänenvoimakkuuden normalisoinnin, uudistetun 10-kaistaisen taajuuskorjaimen omilla esiasetuksilla sekä tuonnilla ja viennillä, uudelleenrakennetun AVAudioEngine-suoratoistomoottorin parannetulla muototuella (mukaan lukien FLAC ja Ogg Vorbis), nopeamman ja tarkemman CarPlayn ja Nyt soi -näytön, Liquid Glass -muotoilun päivityksiä, päivitetyt aloitusnäytön widgetit sekä virhe- ja lokalisointikorjauksia.
+Evermusic 8.7 lisää aidon saumattoman toiston, viisi studioääniefektiä (Reverb, Delay, Distortion, Compressor ja Crossfeed), EBU R128 -äänenvoimakkuuden normalisoinnin, uudistetun 10-kaistaisen taajuuskorjaimen omilla esiasetuksilla sekä tuonnilla ja viennillä, uudelleenrakennetun AVAudioEngine-suoratoistomoottorin parannetulla muototuella (mukaan lukien FLAC ja Ogg Vorbis), nopeamman ja tarkemman CarPlayn ja Nyt soi -näytön, Liquid Glass -muotoilun päivityksiä, päivitetyt aloitusnäytön widgetit sekä virhe- ja lokalisointikorjauksia.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evermusicissa aito saumaton toisto?" closed="true" %}}
@@ -138,15 +138,15 @@ Kyllä. Evermusic 8.7:stä alkaen toisto on aidosti saumatonta: kappaleiden väl
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä ääniefektejä Evermusic 8.7 sisältää?" closed="true" %}}
-Viisi reaaliaikaista efektiä: **kaiku** (13 tilaesiasetusta, märkä/kuiva-sekoitus), **viive/kaiku** (10 esiasetusta viiveajalla, takaisinkytkennällä, alipäästöllä ja sekoituksella), **särö** (22 luonne-esiasetusta esivahvistuksella ja sekoituksella), **kompressori** (täysiverinen dynamiikkaprosessori kynnyksellä, suhteella, nousuajalla, vapautuksella, ekspansiolla ja kompensointivahvistuksella sekä 10 esiasetuksella) ja **crossfeed** (Bauer bs2b -kuulokecrossfeed taso- ja rajataajuussäätimillä sekä 6 esiasetuksella). Jokainen efekti tulee huolellisesti koostettujen esiasetusten kanssa, ja omat asetuksesi muistetaan istuntojen välillä.
+Viisi reaaliaikaista efektiä: **Reverb** (kaiku; 13 tilaesiasetusta, märkä/kuiva-sekoitus), **Delay/Echo** (10 esiasetusta viiveajalla, takaisinkytkennällä, alipäästöllä ja sekoituksella), **Distortion** (22 luonne-esiasetusta esivahvistuksella ja sekoituksella), **Compressor** (täysiverinen dynamiikkaprosessori kynnyksellä, suhteella, nousuajalla, vapautuksella, ekspansiolla ja kompensointivahvistuksella sekä 10 esiasetuksella) ja **Crossfeed** (Bauer bs2b -kuulokecrossfeed taso- ja rajataajuussäätimillä sekä 6 esiasetuksella). Jokainen efekti tulee huolellisesti koostettujen esiasetusten kanssa, ja omat asetuksesi muistetaan istuntojen välillä.
 {{% /ls-details %}}
 
-{{% ls-details title="Mikä crossfeed on ja miksi käyttäisin sitä?" closed="true" %}}
+{{% ls-details title="Mikä Crossfeed on ja miksi käyttäisin sitä?" closed="true" %}}
 Crossfeed sekoittaa pienen, suodatetun määrän kumpaakin stereokanavaa toiseen, samalla tavalla kuin korvasi luonnostaan kuulevat oikeat kaiuttimet huoneessa. Kuulokkeissa tämä vähentää jyrkästi panoroitujen tallenteiden liioiteltua, "pään sisällä" -erottelua ja tekee pitkästä kuuntelusta mukavampaa. Evermusic käyttää tunnettua Bauer stereophonic-to-binaural (bs2b) -algoritmia ja sisältää esiasetuksia kuten Chu Moy ja Jan Meier. Se on erityisen tehokas vanhoissa 1960- ja 1970-lukujen stereomiksauksissa.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten äänenvoimakkuuden normalisointi toimii Evermusicissa?" closed="true" %}}
-Evermusic 8.7 mittaa kunkin kappaleen koetun äänekkyyden EBU R128 -standardilla (ITU-R BS.1770) reaaliajassa ja säätää tasoa hellävaraisesti kohti tasaista tavoitetta, jotta kappaleiden äänenvoimakkuus ei hyppää. Se ei vaadi ReplayGain-tunnisteita eikä muuta tiedostojasi. Käytettävissä on neljä esiasetusta – Kevyt (−20 LUFS), Vakio (−16 LUFS), Voimakas (−14 LUFS) ja Yö (−23 LUFS) – ja normalisointi nollautuu siististi, kun kelaat tai vaihdat kappaletta.
+Evermusic 8.7 mittaa kunkin kappaleen koetun äänekkyyden EBU R128 -standardilla (ITU-R BS.1770) reaaliajassa ja säätää tasoa hellävaraisesti kohti tasaista tavoitetta, jotta kappaleiden äänenvoimakkuus ei hyppää. Se ei vaadi ReplayGain-tunnisteita eikä muuta tiedostojasi. Käytettävissä on neljä esiasetusta – Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) ja Night (−23 LUFS) – ja normalisointi nollautuu siististi, kun kelaat tai vaihdat kappaletta.
 {{% /ls-details %}}
 
 {{% ls-details title="Onko Evermusicin äänenvoimakkuuden normalisointi sama asia kuin ReplayGain?" closed="true" %}}

@@ -65,12 +65,12 @@ SMB protokolünü kullanarak bilgisayarınız ve iOS cihazınız arasında sorun
 
 *Bilgisayarınız "Mevcut cihazlar" Bölümünde Görünüyorsa:*
 
-Bilgisayarınız "Mevcut cihazlar" bölümünde görünüyorsa ve önceki adımda "Herkes: Yalnızca Okuma" seçtiyseniz, bilgisayarınıza dokunmanız yeterlidir ve otomatik olarak bağlanacaktır.
+Bilgisayarınız "Yerel ağ" bölümünde "Mevcut cihazlar"a dokunduktan sonra görünüyorsa ve önceki adımda "Herkes: Yalnızca Okuma" seçtiyseniz, bilgisayarınıza dokunmanız yeterlidir ve otomatik olarak bağlanacaktır.
 
 *Bilgisayarınız Otomatik Olarak Görünmüyorsa:*
 
-1. "Bulut hizmetine bağlan" seçeneğine dokunun.
-2. "Bulut hizmetine bağlan" ekranında "SMB"yi seçin.
+1. "Bulut depolama hizmeti bağla" seçeneğine dokunun.
+2. "Bulut depolama hizmeti bağla" ekranında "SMB"yi seçin.
 
    
 {{< figure
@@ -98,7 +98,7 @@ Bilgisayarınız "Mevcut cihazlar" bölümünde görünüyorsa ve önceki adımd
   width="400"
 >}}
 
-6. Bilgisayarınızı SMB protokolü kullanarak bağladıktan sonra, "Bağlantılar" ekranının "Bulut hizmetleri" bölümünde görünecektir.
+6. Bilgisayarınızı SMB protokolü kullanarak bağladıktan sonra, "Bağlantılar" ekranının "Bulut depolama" bölümünde görünecektir.
 7. Bağlı hizmeti açın ve istediğiniz klasöre gidin.
 
   {{< figure

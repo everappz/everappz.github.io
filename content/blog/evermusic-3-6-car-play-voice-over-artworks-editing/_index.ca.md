@@ -35,7 +35,7 @@ Evermusic ara funciona amb Apple CarPlay. Accediu a les vostres llistes de repro
 Evermusic 3.6 inclou suport complet de VoiceOver per a usuaris amb discapacitat visual:
 
 - Tots els elements de la interfície tenen etiquetes descriptives i indicacions d'accessibilitat
-- El mode **Interfície d'usuari simple** a **Configuració > Accessibilitat** elimina el desordre visual
+- El **Mode de text** a **Configuració > Accessibilitat** elimina el desordre visual
 - Navegació fluida per tota l'aplicació
 
 Això converteix Evermusic en un dels pocs reproductors de música de tercers amb suport exhaustiu de VoiceOver a iOS.
@@ -54,7 +54,7 @@ Evermusic desa la vostra posició d'escolta automàticament. Quan torneu a obrir
 - La vostra **cua**, **pista actual** i **posició de reproducció** es restauren
 - Ideal per a audiollibres i podcasts
 
-Activeu-ho a: **Configuració > Reproductor d'àudio > General > Desar l'estat del reproductor d'àudio**
+Activeu-ho a: **Configuració > Reproductor d'àudio > General > Desar la cua de reproducció** per restaurar la cua i la pista actual, i **Desar la posició de reproducció** per recordar la posició de reproducció a cada fitxer
 
 ## Edició de caràtules i etiquetes
 
@@ -91,5 +91,5 @@ Sí. Evermusic inclou un editor d'etiquetes integrat que funciona amb fitxers FL
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic recorda on vaig deixar d'escoltar?" closed="true" %}}
-Sí. Quan "Desar l'estat del reproductor d'àudio" està activat, Evermusic restaura la cua, la pista actual i la posició exacta de reproducció quan torneu a obrir l'aplicació.
+Sí. Quan "Desar la cua de reproducció" està activat, Evermusic restaura la cua i la pista actual quan torneu a obrir l'aplicació. Activeu també "Desar la posició de reproducció" per reprendre cada fitxer a la posició exacta on us vau aturar.
 {{% /ls-details %}}

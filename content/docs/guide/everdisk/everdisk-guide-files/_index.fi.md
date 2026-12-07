@@ -1,106 +1,106 @@
 ---
 title: "Tiedostot ja asiakirjat"
 date: 2026-08-20
-description: "Kayta Everdiskin Asiakirjat-valilehtea taydellisena tiedostonhallintana: selaa listana tai ruudukkona, luo kansioita, nimea uudelleen, siirra, kopioi, laheta ja poista, pakkaa ja pura tiedostoja, yhdista ulkoisia kansioita laitteeltasi, skannaa paperiasiakirjoja PDF-muotoon, kayta sisaanrakennettuja PDF-tyokaluja (pakkaus, OCR, salasana, oikeudet, metatiedot, litistys) ja katso tiedostotietoja."
-keywords: ["Everdisk tiedostonhallinta", "Asiakirjat-valilehti", "luo kansio iPhone", "nimea siirra kopioi tiedostoja", "pakkaa pura iPhone", "arkistoi pura tiedostoja", "yhdista ulkoinen kansio", "skannaa asiakirjat PDF", "PDF-tyokalut iPhone", "pakkaa PDF", "PDF OCR haettava", "suojaa PDF salasanalla", "muokkaa PDF-metatietoja", "litista PDF", "tiedostotiedot", "valintatila monivalinta"]
+description: "Käytä Everdiskin Asiakirjat-välilehteä täydellisenä tiedostonhallintana: selaa listana tai ruudukkona, luo kansioita, nimeä uudelleen, siirrä, kopioi, lähetä ja poista, pakkaa ja pura tiedostoja, yhdistä ulkoisia kansioita laitteeltasi, skannaa paperiasiakirjoja PDF-muotoon, käytä sisäänrakennettuja PDF-työkaluja (pakkaus, OCR, salasana, oikeudet, metatiedot, litistys) ja katso tiedostotietoja."
+keywords: ["Everdisk tiedostonhallinta", "Asiakirjat-välilehti", "luo kansio iPhone", "nimeä siirrä kopioi tiedostoja", "pakkaa pura iPhone", "arkistoi pura tiedostoja", "yhdistä ulkoinen kansio", "skannaa asiakirjat PDF", "PDF-työkalut iPhone", "pakkaa PDF", "PDF OCR haettava", "suojaa PDF salasanalla", "muokkaa PDF-metatietoja", "litistä PDF", "tiedostotiedot", "valintatila monivalinta"]
 tags: ["everdisk", "guide", "files", "documents"]
 readingTime: 10
 ---
 
 
-**Asiakirjat**-valilehti on taydellinen tiedostonhallinta kaikelle laitteellasi olevalle. Sinne lataukset paatyvat, siella jarjestat jakamasi sisallon ja siella pakkaat tiedostoja, skannaat asiakirjoja ja yhdistat kansioita muualta laitteeltasi.
+**Dokumentit**-välilehti on täydellinen tiedostonhallinta kaikelle laitteellasi olevalle. Sinne lataukset päätyvät, siellä järjestät jakamasi sisällön ja siellä pakkaat tiedostoja, skannaat asiakirjoja ja yhdistät kansioita muualta laitteeltasi.
 
-Asiakirjat-valilehden ylaosassa on valitsin, jossa on kolme tilaa - **Asiakirjat**, **Kuvat** ja **Musiikki**. Tama sivu kasittelee **Asiakirjat**-tilan (tiedostosi ja kansiosi). Kuvat ja Musiikki kasitellaan sivulla [Kuvat, musiikki ja video](/docs/guide/everdisk/everdisk-guide-media).
+Dokumentit-välilehden yläosassa on valitsin, jossa on kolme tilaa - **Dokumentit**, **Kuvat** ja **Musiikki**. Tämä sivu käsittelee **Dokumentit**-tilan (tiedostosi ja kansiosi). Kuvat ja Musiikki käsitellään sivulla [Kuvat, musiikki ja video](/docs/guide/everdisk/everdisk-guide-media).
 
 ## Selaa tiedostojasi
 
-- Vaihda **lista**- ja **ruudukko**- (kuvakkeet) nakymien valilla.
-- **Lajittele** nimen, paivamaaran tai koon mukaan.
-- Jokainen tiedosto nayttaa mahdollisuuksien mukaan **esikatselukuvan** - kuvat, videoruudut, PDF-tiedostojen ensimmaiset sivut, musiikin kansikuvat ja tekstiesikatselut.
+- Vaihda **luettelo**- ja **ruudukko**- (kuvakkeet) näkymien välillä.
+- **Lajittele** nimen, päivämäärän tai koon mukaan.
+- Jokainen tiedosto näyttää mahdollisuuksien mukaan **esikatselukuvan** - kuvat, videoruudut, PDF-tiedostojen ensimmäiset sivut, musiikin kansikuvat ja tekstiesikatselut.
 
-Asiakirjat-kansio jaetaan oletuksena, kun kaynnistat jakamisen, joten kaikki, mita pidat taalla, on helppo jakaa muille laitteille.
+Dokumentit-kansio jaetaan oletuksena, kun käynnistät jakamisen, joten kaikki, mitä pidät täällä, on helppo jakaa muille laitteille.
 
-## Jokapaivaiset tiedostotoiminnot
+## Jokapäiväiset tiedostotoiminnot
 
-Avaa lisaa toimintoja (•••) -valikko kansion ylaosasta tai yksittaisen tiedoston vieressa oleva valikko tyoskennellaksesi tiedostojesi kanssa:
+Avaa lisätoiminnot (•••) -valikko kansion yläosasta tai yksittäisen tiedoston vieressä oleva valikko työskennelläksesi tiedostojesi kanssa:
 
-- **Uusi kansio** - luo kansio jarjestaaksesi tiedostojasi.
-- **Nimea uudelleen** - vaihda tiedoston tai kansion nimi.
-- **Siirra** - siirra kohteita toiseen kansioon.
+- **Uusi kansio** - luo kansio järjestääksesi tiedostojasi.
+- **Nimeä uudelleen** - vaihda tiedoston tai kansion nimi.
+- **Siirrä** - siirrä kohteita toiseen kansioon.
 - **Kopioi** - monista kohteita toiseen kansioon.
-- **Laheta** - laheta kohteita laitteelle, johon olet yhdistettyna Laitteet-valilehdella.
-- **Avaa sovelluksessa** - laheta tiedosto toiseen sovellukseen jarjestelman jakovalikon kautta.
-- **Poista** - poista kohteita. Oletuksena poistetut kohteet menevat palautettavaan roskakoriin; voit ottaa valittoman poiston kayttoon Asetuksissa (katso [Kaytto ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access)).
-- **Tiedot** - avaa tiedostotietonaytto (katso alla).
+- **Lähetä** - lähetä kohteita laitteelle, johon olet yhdistettynä Laitteet-välilehdellä.
+- **Avaa sovelluksessa** - lähetä tiedosto toiseen sovellukseen järjestelmän jakovalikon kautta.
+- **Poista** - poista kohteita. Oletuksena poistetut kohteet menevät palautettavaan roskakoriin; voit ottaa välittömän poiston käyttöön Asetuksissa (katso [Käyttö ja yksityisyys](/docs/guide/everdisk/everdisk-guide-access)).
+- **Tiedot** - avaa tiedostotietonäyttö (katso alla).
 
 ## Pakkaa ja pura (arkistoi ja pura arkisto)
 
-Everdiskissa on arkistointi sisaanrakennettuna - mitaan lisasovellusta ei tarvita.
+Everdiskissä on arkistointi sisäänrakennettuna - mitään lisäsovellusta ei tarvita.
 
-- **Luo zip:** valitse yksi kohde tai useita kohteita ja valitse sitten **Arkistoi**. Yksittainen kohde pakataan omakseen; useat kohteet niputetaan yhdeksi **Archive.zip**-tiedostoksi.
+- **Luo zip:** valitse yksi kohde tai useita kohteita ja valitse sitten **Arkistoi**. Yksittäinen kohde pakataan omakseen; useat kohteet niputetaan yhdeksi **Archive.zip**-tiedostoksi.
 - **Pura zip:** napauta **.zip**- tai **.rar**-tiedostoa, niin Everdisk purkaa sen nykyiseen kansioon.
 
-Pakkaus ja purku nayttavat edistymispalkin, jonka voit peruuttaa. Kun uusi kansio tai arkisto on valmis, Everdisk vierittaa siihen ja korostaa sen hetkeksi.
+Pakkaus ja purku näyttävät edistymispalkin, jonka voit peruuttaa. Kun uusi kansio tai arkisto on valmis, Everdisk vierittää siihen ja korostaa sen hetkeksi.
 
-## Yhdista ulkoisia kansioita
+## Yhdistä ulkoisia kansioita
 
-Voit tyoskennella kansioiden kanssa, jotka sijaitsevat muualla laitteellasi, ei vain sovelluksen oman Asiakirjat-kansion kanssa.
+Voit työskennellä kansioiden kanssa, jotka sijaitsevat muualla laitteellasi, ei vain sovelluksen oman Dokumentit-kansion kanssa.
 
-1. Avaa Asiakirjat-kansiossa •••-valikko ja valitse **Yhdista kansio**.
-2. Valitse kansio mista tahansa laitteeltasi.
-3. Se ilmestyy Asiakirjat-valilehden ylaosaan **Yhdistetty**-merkinnalla.
+1. Avaa Dokumentit-kansiossa •••-valikko ja valitse **Yhdistä kansio**.
+2. Valitse kansio mistä tahansa laitteeltasi.
+3. Se ilmestyy Dokumentit-välilehden yläosaan **Yhdistetty**-merkinnällä.
 
-Yhdistetyt kansiot ovat luku- ja kirjoituskelpoisia, ja niita voi jakaa verkon yli kuten mita tahansa muuta kansiota. Poistaaksesi yhden avaa sen **Tiedot** ja valitse **Irrota** - tama vain katkaisee linkin; kansio ja sen tiedostot pysyvat laitteellasi.
+Yhdistetyt kansiot ovat luku- ja kirjoituskelpoisia, ja niitä voi jakaa verkon yli kuten mitä tahansa muuta kansiota. Poistaaksesi yhden avaa sen lisätoiminnot (•••) -valikko ja valitse **Katkaise kansion yhteys** - tämä vain katkaisee linkin; kansio ja sen tiedostot pysyvät laitteellasi.
 
 ## Skannaa asiakirjoja PDF-muotoon
 
-Everdisk voi muuttaa paperiasiakirjat siisteiksi PDF-tiedostoiksi kameraasi kayttamalla.
+Everdisk voi muuttaa paperiasiakirjat siisteiksi PDF-tiedostoiksi kameraasi käyttämällä.
 
-1. Avaa Asiakirjat-valilehdella •••-valikko ja valitse **Skannaa asiakirjoja**.
-2. Osoita kameralla sivua. Everdisk loytaa reunat automaattisesti, suoristaa sivun ja antaa sinun ottaa lisaa sivuja.
-3. Kun lopetat, kaikki sivut tallennetaan yhdessa yhtena **monisivuisena PDF-tiedostona** nykyiseen kansioon.
+1. Avaa Dokumentit-välilehdellä •••-valikko ja valitse **Skannaa asiakirjoja**.
+2. Osoita kameralla sivua. Everdisk löytää reunat automaattisesti, suoristaa sivun ja antaa sinun ottaa lisää sivuja.
+3. Kun lopetat, kaikki sivut tallennetaan yhdessä yhtenä **monisivuisena PDF-tiedostona** nykyiseen kansioon.
 
-Skannaus vaatii laitteen, jossa on oikea kamera. Voit sitten jakaa PDF:n verkon yli tai lahettaa sen toiseen sovellukseen kohdalla **Avaa sovelluksessa**.
+Skannaus vaatii laitteen, jossa on oikea kamera. Voit sitten jakaa PDF:n verkon yli tai lähettää sen toiseen sovellukseen kohdalla **Avaa sovelluksessa**.
 
-## PDF-tyokalut
+## PDF-työkalut
 
-Everdiskiin sisaltyy sisaanrakennettu **PDF-tyokalut**-kokonaisuus PDF-tiedostojen kasittelyyn. Avaa minka tahansa PDF:n lisaa toimintoja (•••) -valikko - tai sen **Tiedot**-naytto - Asiakirjat-valilehdella ja napauta **PDF-tyokalut**. Naytto nayttaa PDF:n esikatselukuvan ja sivumaaran ja ryhmittelee tyokalut kolmeen osaan. Jos PDF on salasanasuojattu, Everdisk pyytaa ensin sen salasanaa. PDF-tyokalut ovat ilmaisia.
+Everdiskiin sisältyy sisäänrakennettu **PDF-työkalut**-kokonaisuus PDF-tiedostojen käsittelyyn. Avaa minkä tahansa PDF:n lisätoiminnot (•••) -valikko - tai sen **Tiedot**-näyttö - Dokumentit-välilehdellä ja napauta **PDF-työkalut**. Näyttö näyttää PDF:n esikatselukuvan ja sivumäärän ja ryhmittelee työkalut kolmeen osaan. Jos PDF on salasanasuojattu, Everdisk pyytää ensin sen salasanaa. PDF-työkalut ovat ilmaisia.
 
 **Optimoi**
 
-- **Pakkaa** - pienenna PDF-tiedostoa. Everdisk nayttaa nykyisen koon ja arvioidun tuloskoon kullekin vaihtoehdolle. **Vakio** pitaa tekstin valittavana ja pakkaa uudelleen vain kuvat; **Korkea**, **Keskitaso**, **Pieni** ja **Pienin** renderoivat sivut uudelleen kuviksi matalammalla tarkkuudella (paras skannauksille ja kuville, mutta teksti ei ole enaa valittavissa).
-- **Tekstintunnistus (OCR)** - tunnista PDF:n teksti. Valitse **Haettava PDF** lisataksesi piilotetun tekstikerroksen, jotta asiakirjaa voi hakea ja sen tekstia valita (sivut nayttavat samanlaisilta), tai **Tekstitiedosto (.txt)** tallentaaksesi pelkan tunnistetun tekstin PDF:n viereen.
-- **Litista** - kiinnita merkinnat ja lomakekenttien tiedot sivulle, jotta niita ei voi enaa muokata. Tama myos viimeistelee allekirjoitukset, korostukset ja leimat.
+- **Pakkaa** - pienennä PDF-tiedostoa. Everdisk näyttää nykyisen koon ja arvioidun tuloskoon kullekin vaihtoehdolle. **Vakio** pitää tekstin valittavana ja pakkaa uudelleen vain kuvat; **Korkea**, **Keskitaso**, **Pieni** ja **Pienin** renderöivät sivut uudelleen kuviksi matalammalla tarkkuudella (paras skannauksille ja kuville, mutta teksti ei ole enää valittavissa).
+- **Tekstintunnistus (OCR)** - tunnista PDF:n teksti. Valitse **Haettava PDF** lisätäksesi piilotetun tekstikerroksen, jotta asiakirjaa voi hakea ja sen tekstiä valita (sivut näyttävät samanlaisilta), tai **Tekstitiedosto (.txt)** tallentaaksesi pelkän tunnistetun tekstin PDF:n viereen.
+- **Litistä** - kiinnitä merkinnät ja lomakekenttien tiedot sivulle, jotta niitä ei voi enää muokata. Tämä myös viimeistelee allekirjoitukset, korostukset ja leimat.
 
 **Suojaus**
 
-- **Salasana** - aseta, vaihda tai poista PDF:n avaamiseen vaadittava salasana. Poistaminen tai vaihtaminen edellyttaa nykyista salasanaa.
-- **Oikeudet** - tarkastele, mita PDF sallii, kuten kopioinnin, tulostuksen, kommentoinnin ja lomakkeiden tayton. Tama on vain luku -nakyma; kayta Salasana-tyokalua tiedoston suojaamiseen.
+- **Salasana** - aseta, vaihda tai poista PDF:n avaamiseen vaadittava salasana. Poistaminen tai vaihtaminen edellyttää nykyistä salasanaa.
+- **Käyttöoikeudet** - tarkastele, mitä PDF sallii, kuten kopioinnin, tulostuksen, kommentoinnin ja lomakkeiden täytön. Tämä on vain luku -näkymä; käytä Salasana-työkalua tiedoston suojaamiseen.
 
 **Metatiedot**
 
-- **Muokkaa metatietoja** - vaihda tai tyhjenna PDF:n otsikko, tekija, aihe, luoja, tuottaja ja avainsanat tai poista kaikki metatiedot kerralla. Luonti- ja muokkauspaivamaarat nakyvat viitteeksi.
+- **Muokkaa metatietoja** - vaihda tai tyhjennä PDF:n otsikko, tekijä, aihe, luoja, tuottaja ja avainsanat tai poista kaikki metatiedot kerralla. Luonti- ja muokkauspäivämäärät näkyvät viitteeksi.
 
 ## Merkitse ja allekirjoita PDF-tiedostoja ja kuvia
 
-Merkitaksesi PDF:n (tai kuvan) napauta sita vain Asiakirjat-valilehdella avataksesi sen sisaanrakennetussa katseluohjelmassa ja avaa sitten **Merkinta**-tyokalut. Voit **piirtaa, korostaa, lisata tekstia ja muotoja seka lisata allekirjoituksen** sormellasi, ja muutoksesi tallennetaan takaisin tiedostoon. Jos haluat myohemmin lukita nama merkinnat niin, ettei niita voi muokata, aja **PDF-tyokalut -> Litista** tiedostolle.
+Merkitäksesi PDF:n (tai kuvan) napauta sitä vain Dokumentit-välilehdellä avataksesi sen sisäänrakennetussa katseluohjelmassa ja avaa sitten **Merkintä**-työkalut. Voit **piirtää, korostaa, lisätä tekstiä ja muotoja sekä lisätä allekirjoituksen** sormellasi, ja muutoksesi tallennetaan takaisin tiedostoon. Jos haluat myöhemmin lukita nämä merkinnät niin, ettei niitä voi muokata, aja **PDF-työkalut -> Litistä** tiedostolle.
 
 ## Valitse useita kohteita kerralla
 
-Ota kayttoon **valintatila** (Valitse) toimiaksesi useiden kohteiden kanssa yhta aikaa. Valintaruudut ilmestyvat kunkin kohteen viereen, ja alareunan palkki tarjoaa **Siirra**, **Kopioi**, **Laheta**, **Arkistoi**, **Avaa sovelluksessa** ja **Poista** kaikelle valitsemallesi. Kayta **Valitse kaikki** tai **Poista kaikki valinnat** nopeuttaaksesi tyoskentelya.
+Ota käyttöön **valintatila** (Valitse) toimiaksesi useiden kohteiden kanssa yhtä aikaa. Valintaruudut ilmestyvät kunkin kohteen viereen, ja alareunan palkki tarjoaa **Siirrä**, **Kopioi**, **Lähetä**, **Arkistoi**, **Avaa sovelluksessa** ja **Poista** kaikelle valitsemallesi. Käytä **Valitse kaikki** tai **Poista kaikkien valinta** nopeuttaaksesi työskentelyä.
 
 ## Tiedostotiedot
 
-Minka tahansa tiedoston **Tiedot**-naytto nayttaa:
+Minkä tahansa tiedoston **Tiedot**-näyttö näyttää:
 
 - Esikatselun.
-- Taydellisen **sijainnin** (polun) laitteellasi.
-- Koon, luonti- ja muokkauspaivamaarat seka yksityiskohtaiset mediaominaisuudet.
-- Kuville ja videoille, joissa on sijaintitietoja, **kartan neulalla** ja **Avaa Kartat-sovelluksessa** -painikkeen.
+- Täydellisen **sijainnin** (polun) laitteellasi.
+- Koon, luonti- ja muokkauspäivämäärät sekä yksityiskohtaiset mediaominaisuudet.
+- Kuville ja videoille, joissa on sijaintitietoja, **kartan neulalla** ja **Avaa Kartoissa** -painikkeen.
 - **Jaa**-painikkeen.
 
 ## Seuraavat vaiheet
 
-- [Jakaminen](/docs/guide/everdisk/everdisk-guide-sharing) - jaa nama tiedostot muille laitteille.
+- [Jakaminen](/docs/guide/everdisk/everdisk-guide-sharing) - jaa nämä tiedostot muille laitteille.
 - [Kuvat, musiikki ja video](/docs/guide/everdisk/everdisk-guide-media) - Kuvat- ja Musiikki-tilat ja toisto.
-- [Asetukset](/docs/guide/everdisk/everdisk-guide-settings) - roskakori vai pysyva poisto, esikatselukuvien valimuisti.
+- [Asetukset](/docs/guide/everdisk/everdisk-guide-settings) - roskakori vai pysyvä poisto, esikatselukuvien välimuisti.

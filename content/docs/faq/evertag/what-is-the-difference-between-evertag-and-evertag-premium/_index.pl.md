@@ -58,7 +58,7 @@ Po uaktualnieniu aplikacji zobaczysz ekran statusu Premium ze szczegółami doty
 - Nieograniczone ulubione
 - Nieograniczone wyszukiwania tagów
 - Nieograniczone wyszukiwania okładek albumów
-- Pełna personalizacja interfejsu, w tym ikona i motyw
+- Pełna personalizacja interfejsu, w tym motywy
 
 | Opis funkcji                                                              | Evertag Free | Evertag Premium |
 |---------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Po uaktualnieniu aplikacji zobaczysz ekran statusu Premium ze szczegółami doty
 | Pliki, które możesz oznaczyć jako ulubione                                | 10           | Nieograniczona  |
 | Dzienne automatyczne wyszukiwania tagów audio (MusicBrainz)               | 20           | Nieograniczona  |
 | Dzienne automatyczne wyszukiwania okładek albumów                         | 20           | Nieograniczona  |
-| Pełna personalizacja (własna ikona aplikacji, motywy, układ)              | Nie          | Tak             |
+| Pełna personalizacja (motywy, układ)                                      | Nie          | Tak             |
 
-
-## Wypróbuj Premium za darmo
-
-Możesz przejść na wersję Premium za darmo, ale tylko przez ograniczony czas, korzystając z menu „Wypróbuj premium za darmo". Wystarczy obejrzeć reklamę lub poinformować znajomych o tej aplikacji, aby otrzymać wersję Premium za darmo.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Co wybrać?
 

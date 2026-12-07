@@ -75,7 +75,7 @@ Aquí tienes una guía paso a paso para usar la función de compartir archivos d
 2. Desplázate hasta la sección "Compartir archivos" en la parte inferior.
 3. Selecciona la aplicación para ver los archivos disponibles para compartir en tu dispositivo.
 4. Para copiar archivos a tu dispositivo, arrástralos y suéltalos desde una carpeta o ventana a la lista "Documentos" en iTunes.
-5. Alternativamente, haz clic en "Agregar" en la lista "Documentos" en iTunes, localiza los archivos de audio en tu ordenador y haz clic en "Agregar". iTunes copiará estos archivos de música al directorio "Documentos" de la aplicación en tu dispositivo.
+5. Alternativamente, haz clic en "Añadir" en la lista "Documentos" en iTunes, localiza los archivos de audio en tu ordenador y haz clic en "Añadir". iTunes copiará estos archivos de música al directorio "Documentos" de la aplicación en tu dispositivo.
 
 ![iTunes File Sharing Copy Files](/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_3c8f3a4e03c8475ab183e33ff4c964ea~mv2.png)
 
@@ -134,7 +134,7 @@ Sí. Evermusic y Flacbox también soportan servicios de almacenamiento en la nub
 {{% /ls-details %}}
 
 {{% ls-details title="¿Transferir archivos vía Finder sobrescribirá los archivos existentes en mi dispositivo?" closed="true" %}}
-No. Los archivos nuevos se agregan junto a los existentes. Si ya existe un archivo con el mismo nombre, macOS puede renombrar automáticamente el nuevo archivo.
+No. Los archivos nuevos se añaden junto a los existentes. Si ya existe un archivo con el mismo nombre, macOS puede renombrar automáticamente el nuevo archivo.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Este método funciona con PCs con Windows?" closed="true" %}}

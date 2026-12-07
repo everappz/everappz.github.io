@@ -20,20 +20,20 @@ authors:
 
 Un nou **estil de portada d'àlbum a pantalla completa** ofereix una pantalla de reproducció neta i sense distraccions. Només els controls essencials són visibles, deixant que la portada sigui la protagonista.
 
-> Activa'l a:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> Activeu-lo a:  
+> `Configuració > Reproductor d'àudio > Personalització > Estil de pantalla del reproductor d'àudio`
 
 ## Suport per a Aliyun Drive (阿里云盘)
 
-Evermusic ara es connecta a **Aliyun Drive**, un dels serveis d'emmagatzematge al núvol més populars de la Xina. Accedeix als teus arxius de música directament des de l'aplicació. Aquesta addició va ser una sol·licitud freqüent dels usuaris.
+Evermusic ara es connecta a **Aliyun Drive**, un dels serveis d'emmagatzematge al núvol més populars de la Xina. Accediu als vostres arxius de música directament des de l'aplicació. Aquesta addició va ser una sol·licitud freqüent dels usuaris.
 
 ## Synology NAS via QuickConnect
 
-Connecta el teu **Synology NAS** utilitzant **QuickConnectID** per a accés remot sense configuració manual d'IP ni VPN. Reprodueix la teva biblioteca de música NAS des de qualsevol lloc.
+Connecteu el vostre **Synology NAS** utilitzant **QuickConnectID** per a accés remot sense configuració manual d'IP ni VPN. Reproduïu la vostra biblioteca de música NAS des de qualsevol lloc.
 
 ## Sis nous efectes de desplaçament de portades d'àlbums
 
-Navega per la teva biblioteca amb nous estils visuals per a les portades d'àlbums:
+Navegueu per la vostra biblioteca amb nous estils visuals per a les portades d'àlbums:
 
 - MacDoc  
 - Linear  
@@ -42,19 +42,19 @@ Navega per la teva biblioteca amb nous estils visuals per a les portades d'àlbu
 - Cylinder  
 - CoverFlow
 
-> Ajusta'l a:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> Ajusteu-lo a:  
+> `Configuració > Reproductor d'àudio > Personalització > Estil de desplaçament de portades d'àlbums`
 
 ## Cel·les de llista compactes per a pantalles petites
 
 Controla la disposició de les cel·les de llista amb el **mode compacte**, espaiat reduït i **icones més petites**. Això ajuda a maximitzar el contingut visible en dispositius més petits.
 
-> Personalitza'l a:  
-> `Settings > Personalization > List Cells Style`
+> Personalitzeu-lo a:  
+> `Configuració > Personalització > Aparença dels elements a la llista`
 
 ## Gestió d'arxius amb arrossegar i deixar anar
 
-Mou i organitza arxius directament al navegador d'arxius utilitzant **arrossegar i deixar anar**. Reorganitza la teva col·lecció musical sense sortir de l'aplicació.
+Moveu i organitzeu arxius directament al navegador d'arxius utilitzant **arrossegar i deixar anar**. Reorganitzeu la vostra col·lecció musical sense sortir de l'aplicació.
 
 ## Càrrega més ràpida de portades d'àlbums
 
@@ -64,8 +64,8 @@ Les portades d'àlbums ara es carreguen de manera més eficient a:
 - Vistes d'àlbums i pistes  
 - Arxius al núvol amb portades incrustades
 
-> Activa el suport de portades incrustades per a arxius al núvol a:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> Activeu el suport de portades incrustades per a arxius al núvol a:  
+> `Configuració > Biblioteca > Portades d'àlbums > Carregar portades d'àlbums per a fitxers en línia`
 
 ## Correcció de portades de la biblioteca iTunes
 
@@ -73,20 +73,20 @@ S'ha resolt un error antic on les **portades d'àlbums de les biblioteques iTune
 
 ## Què significa aquesta actualització
 
-Evermusic 6.8 se centra en tres àrees: compatibilitat al núvol més àmplia (Aliyun Drive, Synology), personalització més profunda (estils del reproductor, efectes de portades, disposicions compactes) i millores de rendiment (portades més ràpides, arrossegar i deixar anar). Actualitza ara i prova les noves funcions.
+Evermusic 6.8 se centra en tres àrees: compatibilitat al núvol més àmplia (Aliyun Drive, Synology), personalització més profunda (estils del reproductor, efectes de portades, disposicions compactes) i millores de rendiment (portades més ràpides, arrossegar i deixar anar). Actualitzeu ara i proveu les noves funcions.
 
 ## Preguntes freqüents
 
 {{% ls-details title="Com connecto Synology NAS a Evermusic?" closed="true" %}}
-Ves a la pestanya de connexions, selecciona Synology i introdueix el teu QuickConnectID. Evermusic es connecta directament sense necessitat d'adreces IP ni configuració de VPN.
+Aneu a la pestanya de connexions, seleccioneu Synology i introduïu el vostre QuickConnectID. Evermusic es connecta directament sense necessitat d'adreces IP ni configuració de VPN.
 {{% /ls-details %}}
 
 {{% ls-details title="Aliyun Drive és gratuït amb Evermusic?" closed="true" %}}
-Sí. Si tens un compte d'Aliyun Drive, pots connectar-lo a Evermusic sense cap cost addicional. Els límits d'emmagatzematge depenen del teu pla d'Aliyun Drive.
+Sí. Si teniu un compte d'Aliyun Drive, podeu connectar-lo a Evermusic sense cap cost addicional. Els límits d'emmagatzematge depenen del vostre pla d'Aliyun Drive.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc personalitzar l'estil de desplaçament de les portades d'àlbums?" closed="true" %}}
-Sí. Ves a Settings > Audio Player > Personalization > Album Covers Scrolling Style i tria entre sis opcions: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder o CoverFlow.
+Sí. Aneu a Configuració > Reproductor d'àudio > Personalització > Estil de desplaçament de portades d'àlbums i trieu un estil com ara Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder o Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="La pantalla del reproductor minimal funciona amb tots els dispositius?" closed="true" %}}

@@ -10,7 +10,7 @@ keywords: ["afficher paroles intégrées iPhone", "Evermusic afficher paroles", 
 {{< ls-author-byline >}}
 
 
-**En bref :** Evermusic pour iPhone et Mac affiche les paroles intégrées, les tags de commentaires et les fichiers .lrc externes pour toute piste audio. Ouvrez le lecteur, appuyez sur **Plus d'actions**, puis sélectionnez **Commentaires** pour afficher les paroles en trois modes : Commentaires, Paroles intégrées et Fichier LRC.
+**En bref :** Evermusic pour iPhone et Mac affiche les paroles intégrées, les tags de commentaires et les fichiers .lrc externes pour toute piste audio. Ouvrez le lecteur, appuyez sur **Plus d'actions**, puis sélectionnez **Paroles** pour afficher les paroles en trois modes : Commentaires, Paroles intégrées et Fichier LRC.
 
 Découvrez comment afficher facilement les paroles intégrées de votre musique sur votre iPhone ou Mac avec l'application **Evermusic**. Qu'il s'agisse de texte, de paroles, de commentaires ou de fichiers LRC, ce guide vous montrera étape par étape comment accéder à vos paroles et en profiter de manière fluide.
 
@@ -25,10 +25,10 @@ Découvrez comment afficher facilement les paroles intégrées de votre musique 
 3. Appuyez sur le bouton **Plus d'actions** dans le coin supérieur droit.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Sélectionnez l'élément de menu **Commentaires**.  
+4. Sélectionnez l'élément de menu **Paroles**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Sur l'écran **Commentaires de la piste**, balayez pour basculer entre trois modes d'affichage :
+5. Sur l'écran **Paroles**, balayez pour basculer entre trois modes d'affichage :
    - **Commentaires**
    - **Paroles intégrées**
    - **Fichier LRC**
@@ -48,17 +48,17 @@ Découvrez comment afficher facilement les paroles intégrées de votre musique 
 
 ## Activer l'accès rapide aux commentaires depuis le lecteur audio
 
-Vous pouvez basculer entre les vues **Pochette**, **File d'attente** et **Commentaires** en utilisant le bouton de basculement de vue sur l'écran du lecteur audio.
+Vous pouvez basculer entre les vues **Pochette**, **File d'attente** et **Paroles** en utilisant le bouton de basculement de vue sur l'écran du lecteur audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Allez dans **Paramètres > Lecteur audio > Personnalisation**
-2. Faites défiler jusqu'à **Boutons sur l'écran principal**
-3. Activez l'élément de menu **Commentaires**
+2. Faites défiler jusqu'à **Actions sur l'écran principal**
+3. Activez l'élément de menu **Paroles**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Retournez au lecteur principal et appuyez sur le **bouton de file d'attente audio** plusieurs fois pour parcourir les vues et atteindre l'écran **Commentaires**.
+Retournez au lecteur principal et appuyez sur le **bouton de file d'attente audio** plusieurs fois pour parcourir les vues et atteindre l'écran **Paroles**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Afficher les paroles intégrées, les commentaires ou les fichiers `.lrc` synchr
 ## FAQ
 
 {{% ls-details title="Comment afficher les paroles intégrées sur mon iPhone ?" closed="true" %}}
-Ouvrez Evermusic, lancez une chanson, appuyez sur Plus d'actions dans le lecteur plein écran et sélectionnez Commentaires. Balayez vers l'onglet Paroles intégrées pour voir les paroles stockées dans les tags du fichier audio.
+Ouvrez Evermusic, lancez une chanson, appuyez sur Plus d'actions dans le lecteur plein écran et sélectionnez Paroles. Balayez vers l'onglet Paroles intégrées pour voir les paroles stockées dans les tags du fichier audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Qu'est-ce qu'un fichier LRC et comment fonctionne-t-il ?" closed="true" %}}

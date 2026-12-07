@@ -76,7 +76,7 @@ Download en af apps fra Mac App Store:
   {{< ls-card title="" subtitle="Åbn Playlister i Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Tryk på knappen **Tilføj** og vælg **Importer playliste**.
+Tryk på knappen **Tilføj** og vælg **Importér playliste**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importer playlisten i Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}

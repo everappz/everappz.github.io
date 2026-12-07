@@ -40,14 +40,6 @@ Setelah Anda meningkatkan aplikasi, Anda akan melihat layar status Premium denga
   {{< ls-card title="" subtitle="Anda Menggunakan Layar Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Coba Premium Gratis
-
-Selain itu, ada kesempatan terbatas waktu untuk "**Coba Premium Gratis**". Anda dapat mengakses fitur ini melalui menu "Coba Premium Gratis". Dengan hanya menonton iklan atau menyebarkan informasi tentang aplikasi kepada teman-teman Anda, Anda dapat membuka kunci versi Premium secara gratis selama periode promosi ini. Ini memberi Anda kesempatan untuk merasakan fitur premium tanpa komitmen finansial.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Layar Coba Premium Gratis" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Gratis
 
 - Menampilkan iklan yang dapat mengganggu pengalaman menonton Anda.

@@ -77,9 +77,9 @@ Yerel Dosyalar ekranında Flacbox'ın içeriği düzenlemek için kullandığı 
 
 Bir bulut depolama hizmetinden indirilen tüm dosyalar varsayılan olarak burada görünür. Bu davranışı Ayarlar → Dosya Yöneticisi → İndirilen Dosyaları Kaydet bölümünden özelleştirebilirsiniz.
 
-## Ses Çalar
+## Oynatma Önbelleği
 
-Bu, ses çalar önbellek klasörüdür. Varsayılan olarak ses çalar, geçişi uygulamak ve oynatmayı optimize etmek için çalar kuyruğundaki yaklaşan şarkıları indirir. Ses çalar önbelleğini uygulama ayarlarından devre dışı bırakabilir veya alan açmak için Yerel Dosyalar'dan bu klasörü silebilirsiniz.
+Bu, ses çalar önbellek klasörüdür. Varsayılan olarak ses çalar, oynatmayı optimize etmek için çalar kuyruğundaki yaklaşan şarkıları indirir. Ses çalar önbelleğini uygulama ayarlarından devre dışı bırakabilir veya alan açmak için Yerel Dosyalar'dan bu klasörü silebilirsiniz.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Uygulamanın Documents dizininde ve iCloud Drive'da depolanan dosya ve klasörle
 
 ### Bu iPhone / iPad / Mac'teki Dosyalar
 
-Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Sistem dosya seçiciyi kullanarak bunları bu uygulamaya aktarabilirsiniz. Seçiciyi etkinleştirmek için dosyaları seçmek üzere **Dosyaları Aç…** veya klasörleri seçmek için **Klasörleri Aç…** seçeneğini belirleyin. iPhone veya Mac'inizde depolanan yerel müziği nasıl aktaracağınıza ilişkin ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur.
+Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Sistem dosya seçiciyi kullanarak bunları bu uygulamaya aktarabilirsiniz. Seçiciyi etkinleştirmek için dosyaları seçmek üzere **Dosyaları aç...** veya klasörleri seçmek için **Klasörleri aç...** seçeneğini belirleyin. iPhone veya Mac'inizde depolanan yerel müziği nasıl aktaracağınıza ilişkin ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Bağlı Cihaz Klasörleri" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Cihazınızda bulunan bir klasörü bağlayabilir ve içeriğine hızlıca erişebilirsiniz. **Klasör Bağla** menü öğesini kullanın ve cihazınızda bulunan bir klasörü seçin. **Tamamlandı** seçeneğine dokunun; uygulama, bu klasörü okuma / yazma erişimiyle bağlayarak dosyaları doğrudan bu uygulamadan yönetmenizi sağlar. Cihazınızdaki bir klasörün bağlantısını kesmek için **Daha Fazla Eylem** düğmesine dokunun ve **Bağlantıyı Kes** seçeneğini belirleyin.
+Cihazınızda bulunan bir klasörü bağlayabilir ve içeriğine hızlıca erişebilirsiniz. **Bir klasör bağla** menü öğesini kullanın ve cihazınızda bulunan bir klasörü seçin. **Bitti** seçeneğine dokunun; uygulama, bu klasörü okuma / yazma erişimiyle bağlayarak dosyaları doğrudan bu uygulamadan yönetmenizi sağlar. Cihazınızdaki bir klasörün bağlantısını kesmek için **Daha Fazla Eylem** düğmesine dokunun ve **Klasörün bağlantısını kes** seçeneğini belirleyin.
 
 ## Bağlı USB Flash Sürücülerdeki Dosyaları Aktarma
 
@@ -126,9 +126,9 @@ iPhone'a USB flash sürücü bağlama ve üzerinde müzik dinleme veya dosya yö
 
 Birkaç dosyayı düzenlemeniz gerekiyorsa, gezinme çubuğunun sağ üst köşesindeki **Daha Fazla Eylem** düğmesi **"..."** seçeneğine dokunarak ve **Seç** menü öğesini seçerek seçim modunu etkinleştirin. Bu, her dosyanın yanında onay kutuları görüntüler. Onay kutularına dokunarak istediğiniz dosyaları seçin. Seçilen dosyalar üzerinde aşağıdaki işlemleri gerçekleştirebilirsiniz:
 
-- **Sonra Oynat** — seçili dosyaları veya klasörleri geçerli sıralama düzeniyle çalar kuyruğunun başına ekler.
-- **Daha Sonra Oynat** — seçili dosyaları veya klasörleri geçerli sıralama düzeniyle çalar kuyruğunun sonuna ekler.
-- **Müzik Kitaplığına Ekle** — seçili dosyaları veya klasörleri müzik kitaplığına dahil eder.
+- **Sıradaki olarak oynat** — seçili dosyaları veya klasörleri geçerli sıralama düzeniyle çalar kuyruğunun başına ekler.
+- **Sonra Oynat** — seçili dosyaları veya klasörleri geçerli sıralama düzeniyle çalar kuyruğunun sonuna ekler.
+- **Kütüphaneye Ekle** — seçili dosyaları veya klasörleri müzik kitaplığına dahil eder.
 - **Çalma Listesine Ekle** — seçili dosyaları veya klasörleri bir çalma listesine ekler.
 - **Kopyala** — seçili dosya veya klasörün bir kopyasını oluşturur.
 - **Yükle** — seçili dosya veya klasörü uzak depolama alanına yükler.
@@ -145,9 +145,9 @@ Birkaç dosyayı düzenlemeniz gerekiyorsa, gezinme çubuğunun sağ üst köşe
 Uygulamadaki her dosya veya klasör için **Daha Fazla** düğmesi **"..."** seçeneğine dokunarak çeşitli eylemler mevcuttur. Tüm eylemleri göremiyorsanız aşağı kaydırın:
 
 - **Tümünü Oynat** — çalar kuyruğunu seçili klasördeki öğelerle değiştirir.
-- **Sonra Oynat** — dosyayı veya klasörü çalar kuyruğunun başına ekler.
-- **Daha Sonra Oynat** — dosyayı veya klasörü çalar kuyruğunun sonuna ekler.
-- **Müzik Kitaplığına Ekle** — seçili dosyaları veya klasörleri müzik kitaplığına dahil eder.
+- **Sıradaki olarak oynat** — dosyayı veya klasörü çalar kuyruğunun başına ekler.
+- **Sonra Oynat** — dosyayı veya klasörü çalar kuyruğunun sonuna ekler.
+- **Kütüphaneye Ekle** — seçili dosyaları veya klasörleri müzik kitaplığına dahil eder.
 - **Çalma Listesine Ekle** — dosyayı veya klasörü bir çalma listesine ekler. Klasörden çalma listesi oluşturursanız, çalma listesi adı otomatik olarak atanır.
 - **Favorilere Ekle** — seçili dosyaları veya klasörleri favori olarak işaretler.
 - **Ses Etiketlerini Düzenle** — seçili dosyanın ses etiketlerini değiştirmek için yerleşik etiket düzenleyicisini açar.
@@ -170,7 +170,7 @@ Uygulamadaki her dosya veya klasör için **Daha Fazla** düğmesi **"..."** se�
 
 Daha da kullanışlı olan şu: çevrimdışı kullanım için işaretlediğiniz klasördeki uzak sunucuya yeni dosyalar eklediğinizde, bu yeni eklemeler de otomatik olarak cihazınıza indirilir. Bu sayede en güncel müziğiniz çevrimdışı kullanıma hazır olur — seyahat, uçuş veya Wi-Fi ağları arasında geçiş için mükemmeldir.
 
-Bir çevrimdışı klasörü bulut hizmetinizden manuel olarak eşitlemeniz gerekirse şunu yapın: uygulamanın sağ üst köşesindeki üç noktaya dokunun ve **Eşitle**'yi seçin. Bu, çevrimdışı koleksiyonunuzu istediğiniz zaman bulut hizmetindeki en son parçalarla günceller.
+Bir çevrimdışı klasörü bulut hizmetinizden manuel olarak eşitlemeniz gerekirse şunu yapın: uygulamanın sağ üst köşesindeki üç noktaya dokunun ve **Senkronize Et**'i seçin. Bu, çevrimdışı koleksiyonunuzu istediğiniz zaman bulut hizmetindeki en son parçalarla günceller.
 
 Deneyimlerini daha da özelleştirmek isteyenler için, tercihlerinize uyacak şekilde uygulama ayarlarındaki eşitleme zaman aşımı ayarlarını yapılandırabilirsiniz. Bu sayede çevrimdışı koleksiyonunuzun ne zaman ve nasıl güncelleneceği üzerinde tam kontrole sahip olursunuz; internet bağlantınız olmasa bile her zaman en sevdiğiniz parçaları elinizin altında tutabilirsiniz.
 

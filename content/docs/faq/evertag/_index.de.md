@@ -24,7 +24,7 @@ Evertag ist ein Musikmetadaten-Editor für **iPhone, iPad und Mac**, mit dem du 
 {{% ls-details title="Was ist Evertag?" closed="true" %}}
 Evertag ist ein Musikmetadaten-Editor und Album-Artwork-Manager für **iOS und macOS**, mit dem du Tags korrigieren, Cover-Art hinzufügen und auf deinem Gerät oder in der Cloud gespeicherte Audiodateien bereinigen kannst.<br><br>
 
-Die App unterstützt eine Vielzahl gängiger Audioformate – MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE und viele weitere – und ermöglicht das Bearbeiten üblicher Tags wie **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER** sowie erweiterter Felder wie **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, **REPLAY-GAIN**-Werte und **PARENTAL ADVISORY**-Bewertungen. Du kannst jeweils eine Datei bearbeiten oder in den **Stapelmodus** wechseln, um mehrere Tracks gleichzeitig zu bearbeiten – perfekt zum Organisieren ganzer Alben oder Playlists.<br><br>
+Die App unterstützt eine Vielzahl gängiger Audioformate – MP3, FLAC, WAV, M4A, AIFF, OGG, OPUS, WMA, APE und viele weitere – und ermöglicht das Bearbeiten üblicher Tags wie **TITLE**, **ARTIST**, **ALBUM**, **GENRE**, **YEAR**, **TRACK NUMBER** sowie erweiterter Felder wie **BPM**, **DISC NUMBER**, **LYRICS**, **MUSICBRAINZ IDs**, **REPLAY-GAIN**-Werte und **PARENTAL ADVISORY**-Bewertungen. Du kannst jeweils eine Datei bearbeiten oder in den **Batch-Modus** wechseln, um mehrere Tracks gleichzeitig zu bearbeiten – perfekt zum Organisieren ganzer Alben oder Playlists.<br><br>
 
 Eine herausragende Funktion von Evertag ist die Möglichkeit, fehlende Albumcover aus dem Internet (über MusicBrainz) abzurufen oder eigene aus der Fotobibliothek hinzuzufügen. Der integrierte Lyrics-Editor unterstützt sowohl einfache als auch **synchronisierte (LRC)**-Texte und enthält Direktzugriff-Shortcuts zu Lrclib, Genius, Lyricsify und der Google-Suche. Die App unterstützt die Bearbeitung **in place**, sodass du Audio-Tags ändern kannst, ohne Dateien zu verschieben.<br><br>
 
@@ -84,11 +84,11 @@ Wenn du Evertag von deinem Gerät löschst, werden alle heruntergeladenen Daten 
 {{% ls-details title="Erfasst oder teilt Evertag meine persönlichen Daten?" closed="true" %}}
 Die App speichert nichts über deine Musikbibliothek auf unseren Servern; alles, was du bearbeitest, bleibt auf deinem Gerät oder in deinem eigenen Cloud-Konto.<br><br>
 
-Evertag verwendet einen minimalen Satz von Diensten für Analysen und Absturzberichte (Firebase Analytics und Crashlytics) und zeigt in der kostenlosen Version Werbung über AdMob. Du kannst diese Dienste unter **Einstellungen → Analysen und Datenerfassung** überprüfen und deaktivieren. Apples App-Tracking-Transparenz-Aufforderung ermöglicht es dir außerdem, das Tracking beim ersten Start der App abzulehnen. Weitere Details findest du in unserer [Datenschutzerklärung](/legal/privacy-policy/).<br><br>
+Evertag verwendet einen minimalen Satz von Diensten für Analysen und Absturzberichte (Firebase Analytics und Crashlytics) und zeigt in der kostenlosen Version Werbung über AdMob. Du kannst diese Dienste unter **Einstellungen → Analyse und Datenerfassung** überprüfen und deaktivieren. Apples App-Tracking-Transparenz-Aufforderung ermöglicht es dir außerdem, das Tracking beim ersten Start der App abzulehnen. Weitere Details findest du in unserer [Datenschutzerklärung](/legal/privacy-policy/).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Evertag mit einem Passcode oder Face ID schützen?" closed="true" %}}
-Ja. Öffne **Einstellungen → Passcode** und lege einen 4- oder 6-stelligen Code fest. Einmal aktiviert, fordert Evertag den Passcode (oder Face ID / Touch ID, falls aktiviert) jedes Mal an, wenn die App in den Vordergrund kommt.<br><br>
+Ja. Öffne **Einstellungen → Code** und lege einen 4- oder 6-stelligen Code fest. Einmal aktiviert, fordert Evertag den Passcode (oder Face ID / Touch ID, falls aktiviert) jedes Mal an, wenn die App in den Vordergrund kommt.<br><br>
 
 Der Passcode wird lokal im iOS-Schlüsselbund gespeichert – es gibt keine Online-Wiederherstellung. Deaktiviere ihn auf demselben Einstellungsbildschirm, wenn du keinen Schutz mehr benötigst.<br><br>
 {{% /ls-details %}}
@@ -140,9 +140,9 @@ Du kannst auch jeden privaten NAS, Apple Time Capsule oder Computer verbinden, d
 {{% /ls-details %}}
 
 {{% ls-details title="Wie füge ich ein neues Cloud-Konto hinzu?" closed="true" %}}
-Öffne die Registerkarte **Verbindungen** → tippe auf **Mit Cloud-Speicher verbinden** → wähle einen Anbieter aus der Liste (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru oder Baidu Pan) → melde dich auf der offiziellen Seite des Anbieters an → tippe auf **Fertig**.<br><br>
+Öffne die Registerkarte **Dateien** → tippe auf **Cloud-Speicher verbinden** → wähle einen Anbieter aus der Liste (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru oder Baidu Pan) → melde dich auf der offiziellen Seite des Anbieters an → tippe auf **Fertig**.<br><br>
 
-Wenn die Verbindung fehlschlägt, überprüfe deine Internetverbindung und Anmeldedaten und stelle sicher, dass die Zwei-Faktor-Authentifizierung für diesen Dienst korrekt eingerichtet ist. In der **Premium**-Version kannst du eine unbegrenzte Anzahl von Konten hinzufügen und tief verschachtelte Ordner zur **Schnellzugriff**-Liste oben auf dem Verbindungsbildschirm anheften, um mit einem Tippen zu navigieren.<br><br>
+Wenn die Verbindung fehlschlägt, überprüfe deine Internetverbindung und Anmeldedaten und stelle sicher, dass die Zwei-Faktor-Authentifizierung für diesen Dienst korrekt eingerichtet ist. In der **Premium**-Version kannst du eine unbegrenzte Anzahl von Konten hinzufügen und tief verschachtelte Ordner zur **Schneller Zugriff**-Liste oben auf dem Verbindungsbildschirm anheften, um mit einem Tippen zu navigieren.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich Audio-Tags in Google Drive, Dropbox oder iCloud Drive bearbeiten, ohne die gesamte Bibliothek herunterzuladen?" closed="true" %}}
@@ -160,29 +160,29 @@ Du kannst das Speicherverhalten unter **Einstellungen → Audio-Tags-Editor → 
 {{% ls-details title="Kann ich Evertag mit einem NAS wie Synology, QNAP, Asustor oder Apple Time Capsule verwenden?" closed="true" %}}
 Ja. Verbinde jeden NAS über **SMB** oder **WebDAV** – das sind die beiden Protokolle, die jeder große NAS-Anbieter (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) von Haus aus unterstützt.<br><br>
 
-• **SMB** – tippe auf **Mit Cloud-Speicher verbinden → SMB**, gib `smb://nas-ip-adresse/freigegebener-ordner-name` ein, wähle die Protokollversion (Auto / SMB1 / SMB2), gib Login + Passwort ein, tippe auf **Fertig**. Vollständiges Tutorial: [Musik vom Mac oder PC über SMB streamen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** – tippe auf **Cloud-Speicher verbinden → SMB**, gib `smb://nas-ip-adresse/freigegebener-ordner-name` ein, wähle die Protokollversion (Automatische Version / SMB1 / SMB2), gib Login + Passwort ein, tippe auf **Fertig**. Vollständiges Tutorial: [Musik vom Mac oder PC über SMB streamen](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** – gleicher Ablauf, aber gib `http://server-name` oder `https://server-name` für SSL ein. Vollständiges Tutorial: [NAS-Speicher über WebDAV verbinden](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** – als erstklassige Integration unterstützt (getrennt von generischem WebDAV). Vollständiges Tutorial: [Synology NAS verbinden und Musik auf iPhone oder Mac hören](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Geräte, die im lokalen Netzwerk senden, erscheinen auch automatisch im Abschnitt **Verfügbare Geräte** des Verbindungsbildschirms.<br><br>
+Geräte, die im lokalen Netzwerk senden, erscheinen auch automatisch unter **Verfügbare Geräte** im Abschnitt **Lokales Netzwerk** des Tabs „Dateien".<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Wie aktualisiere ich Datei-Metadaten auf einem Cloud-Dienst nach der Bearbeitung automatisch?" closed="true" %}}
 Das Speicherverhalten für Cloud-Dateien wird unter **Einstellungen → Audio-Tags-Editor → Online-Dateien aktualisieren** mit drei Optionen gesteuert:<br><br>
 
-• **Bestätigungsmeldung anzeigen** *(Standard)* – die App fragt dich vor dem Hochladen der bearbeiteten Datei zurück in die Cloud.<br>
-• **Datei-Metadaten automatisch aktualisieren** – die App lädt die Datei sofort und ohne Aufforderung hoch, nachdem du im Tag-Editor auf **Speichern** tippst.<br>
+• **Bestätigungsnachricht anzeigen** *(Standard)* – die App fragt dich vor dem Hochladen der bearbeiteten Datei zurück in die Cloud.<br>
+• **Dateimetadaten automatisch aktualisieren** – die App lädt die Datei sofort und ohne Aufforderung hoch, nachdem du im Tag-Editor auf **Speichern** tippst.<br>
 • **Datei-Metadaten nicht aktualisieren** – die App überspringt den Upload vollständig; deine Änderungen bleiben lokal und die Cloud-Kopie bleibt unverändert.<br><br>
 
 Kombiniere dies mit **Einstellungen → Audio-Tags-Editor → Online-Dateien bearbeiten**, um zu entscheiden, ob die lokal heruntergeladene Kopie nach jeder Bearbeitung gelöscht (spart Speicherplatz) oder behalten (schnelleres erneutes Öffnen) wird.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Warum erscheinen meine Änderungen nach der Bearbeitung einer Cloud-Datei nicht?" closed="true" %}}
-Überprüfe zunächst, ob deine Einstellung **Online-Dateien aktualisieren** nicht auf **Datei-Metadaten nicht aktualisieren** gesetzt ist – dieser Modus behält Änderungen lokal und lädt sie nie in die Cloud hoch. Öffne **Einstellungen → Audio-Tags-Editor → Online-Dateien aktualisieren** und wähle stattdessen **Bestätigungsmeldung anzeigen** oder **Datei-Metadaten automatisch aktualisieren**.<br><br>
+Überprüfe zunächst, ob deine Einstellung **Online-Dateien aktualisieren** nicht auf **Datei-Metadaten nicht aktualisieren** gesetzt ist – dieser Modus behält Änderungen lokal und lädt sie nie in die Cloud hoch. Öffne **Einstellungen → Audio-Tags-Editor → Online-Dateien aktualisieren** und wähle stattdessen **Bestätigungsnachricht anzeigen** oder **Dateimetadaten automatisch aktualisieren**.<br><br>
 
 Weitere zu prüfende Punkte:<br>
 • Du hast **Schreibberechtigung** für den Cloud-Ordner. Einige freigegebene / schreibgeschützte WebDAV / SMB-Mounts akzeptieren den Upload still, verwerfen ihn aber.<br>
-• Der Cloud-Anbieter hat dich möglicherweise still abgemeldet – öffne das Konto und authentifiziere dich erneut über **Verbindungen → … → Einstellungen**.<br>
+• Der Cloud-Anbieter hat dich möglicherweise still abgemeldet – öffne das Konto und authentifiziere dich erneut über **Dateien → … → Einstellungen**.<br>
 • Der Desktop- oder Web-Client des Cloud-Dienstes synchronisiert möglicherweise noch die alte Version. Warte eine Minute und aktualisiere.<br>
 • Wenn du **iCloud Drive** verwendest, wird die Datei möglicherweise noch von einem anderen Gerät hochgeladen. Öffne die Datei in der iOS-Dateien-App und bestätige, dass der Synchronisationsindikator nicht mehr dreht.<br><br>
 
@@ -190,7 +190,7 @@ Immer noch nicht gelöst? Verwende **Einstellungen → Feedback senden** mit dem
 {{% /ls-details %}}
 
 {{% ls-details title="Wie lade ich Dateien aus dem Cloud-Speicher herunter?" closed="true" %}}
-Du benötigst zunächst mindestens ein verbundenes Cloud-Konto – öffne den **Verbindungen**-Bildschirm und füge einen Anbieter hinzu.<br><br>
+Du benötigst zunächst mindestens ein verbundenes Cloud-Konto – öffne den Tab **Dateien** und füge einen Anbieter hinzu.<br><br>
 
 So lädst du Dateien oder Ordner herunter:<br>
 1. Öffne den verbundenen Cloud-Speicherdienst.<br>
@@ -198,7 +198,7 @@ So lädst du Dateien oder Ordner herunter:<br>
 3. Tippe auf die Schaltfläche **Weitere Aktionen** (`…`) oben rechts und wähle **Auswählen**.<br>
 4. Markiere die benötigten Dateien oder Ordner und tippe dann auf **Herunterladen**.<br><br>
 
-Downloads landen im Ordner **Lokale Dateien → Downloads** und erscheinen in der **Übertragungswarteschlange** – öffne sie über das Symbol mit den rotierenden Pfeilen oben links im Bildschirm 'Lokale Dateien'. Du kannst das Standardziel unter **Einstellungen → Dateimanager → Heruntergeladene Dateien speichern unter** ändern und Hintergrundübertragungen auf demselben Bildschirm umschalten.<br><br>
+Downloads landen im Ordner **Dateien → Downloads** und erscheinen in der **Übertragungswarteschlange** – öffne sie über **Einstellungen → Dateimanager → Dateiübertragungsaufgaben** oder über die Schaltfläche **Dateiübertragungen**, die während laufender Übertragungen in der Navigationsleiste erscheint. Du kannst das Standardziel unter **Einstellungen → Dateimanager → Heruntergeladene Dateien speichern unter** ändern und Hintergrundübertragungen auf demselben Bildschirm umschalten.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Wie verwalte ich Dateien in einem Netzwerkspeicher?" closed="true" %}}
@@ -206,7 +206,7 @@ Downloads landen im Ordner **Lokale Dateien → Downloads** und erscheinen in de
 
 Verfügbare Aktionen für die Auswahl:<br>
 • **Audio-Tags bearbeiten** – öffne eine oder mehrere Dateien im [Tag-Editor](/docs/guide/evertag/evertag-guide-tag-editor/) (Stapelmodus für Mehrfachauswahl).<br>
-• **Herunterladen** – kopiere Datei(en) oder Ordner in den Abschnitt **Lokale Dateien**.<br>
+• **Herunterladen** – kopiere Datei(en) oder Ordner in den Abschnitt **Dateien in dieser Anwendung**.<br>
 • **Verschieben** – verschiebe das Element in einen anderen Ordner innerhalb desselben Cloud-Kontos.<br>
 • **Umbenennen** – benenne die Datei oder den Ordner auf dem Remote-Server um.<br>
 • **Löschen** – entferne die Datei oder den Ordner dauerhaft aus der Cloud (nicht rückgängig zu machen).<br>
@@ -217,13 +217,13 @@ Wenn nicht für jede Aktion Platz ist, zeigt die Symbolleiste eine Schaltfläche
 {{% /ls-details %}}
 
 {{% ls-details title="Wie bearbeite ich Metadaten für lokal auf iPhone oder iPad gespeicherte Musikdateien?" closed="true" %}}
-Öffne **Lokale Dateien** und scrolle zum Abschnitt **Dateien auf diesem iPhone** (oder iPad / Mac).<br><br>
+Öffne den Tab **Dateien** und scrolle zum Abschnitt **Dateien auf diesem iPhone** (oder iPad / Mac).<br><br>
 
 • Wähle **Dateien öffnen…**, um eine oder mehrere Audiodateien überall auf dem Gerät auszuwählen, oder **Ordner öffnen…**, um einen ganzen Ordner auszuwählen.<br>
 • Bestätige mit **Öffnen** – die Dateien werden sofort zum Editor hinzugefügt, **an Ort und Stelle bearbeitet** und nie in Evertag kopiert.<br><br>
 
 **Schnellzugriff auf einen Geräteordner.** Überspringe die Auswahl jedes Mal, indem du einen Ordner zum Abschnitt hinzufügst:<br>
-1. Öffne **Lokale Dateien**.<br>
+1. Öffne den Tab **Dateien**.<br>
 2. Scrolle zu **Dateien auf diesem Gerät** und tippe auf **Ordner verbinden**.<br>
 3. Wähle den Musikordner und tippe auf **Öffnen**.<br><br>
 
@@ -233,11 +233,11 @@ Der Ordner erscheint in der Liste **Dateien auf diesem iPhone** mit Lese-/Schrei
 {{% ls-details title="Wie übertrage ich Musik vom Computer auf Evertag?" closed="true" %}}
 Du kannst deinen Computer oder NAS über **SMB**, **WebDAV**, **Wi-Fi Drive** oder **Finder-Dateifreigabe** (iTunes-Dateifreigabe auf älterem macOS) verbinden.<br><br>
 
-**SMB** – tippe auf **Mit Cloud-Speicher verbinden → SMB**, gib `smb://computer-ip-adresse/freigegebener-ordner-name` ein, lege Anmeldedaten fest, tippe auf **Fertig**. Vollständiges Tutorial: [Dateien vom Computer auf iPhone mit SMB übertragen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** – tippe auf **Cloud-Speicher verbinden → SMB**, gib `smb://computer-ip-adresse/freigegebener-ordner-name` ein, lege Anmeldedaten fest, tippe auf **Fertig**. Vollständiges Tutorial: [Dateien vom Computer auf iPhone mit SMB übertragen](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** – gleicher Ablauf mit `http://server-name` (oder `https://` für SSL). Vollständiges Tutorial: [NAS-Speicher über WebDAV verbinden](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** – vollständig kabellos. Öffne **Verbindungen → Computer → Über Wi-Fi verbinden** und starte den Server, öffne dann die angezeigte URL im Browser deines Computers und **ziehe Dateien per Drag-and-Drop** auf die Seite. Beide Geräte müssen sich im selben Wi-Fi-Netzwerk befinden. Vollständiges Tutorial: [Dateien kabellos über Wi-Fi Drive übertragen](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** – vollständig kabellos. Öffne **Dateien → Computer → Über Wi-Fi verbinden** und starte den Server, öffne dann die angezeigte URL im Browser deines Computers und **ziehe Dateien per Drag-and-Drop** auf die Seite. Beide Geräte müssen sich im selben Wi-Fi-Netzwerk befinden. Vollständiges Tutorial: [Dateien kabellos über Wi-Fi Drive übertragen](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder-Dateifreigabe** (oder iTunes-Dateifreigabe auf älterem macOS / Windows) – verbinde dein iPhone/iPad mit einem Kabel mit dem Computer, öffne **Finder → dein Gerät → Dateien → Evertag** und ziehe Dateien in den freigegebenen Ordner. Vollständiges Tutorial: [Lokale iTunes-Dateien auf iPhone abspielen](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -249,7 +249,7 @@ Funktionen, die eine Internetverbindung benötigen, sind klar gekennzeichnet: au
 {{% /ls-details %}}
 
 {{% ls-details title="Wie bearbeite ich mehrere Dateien gleichzeitig (Stapelmodus)?" closed="true" %}}
-Verwende den **Stapelmodus**, um dieselbe Metadatenänderung auf viele Tracks gleichzeitig anzuwenden. Es gibt zwei Möglichkeiten, ihn zu starten:<br><br>
+Verwende den **Batch-Modus**, um dieselbe Metadatenänderung auf viele Tracks gleichzeitig anzuwenden. Es gibt zwei Möglichkeiten, ihn zu starten:<br><br>
 
 **Aus dem Dateimanager**<br>
 1. Öffne den Ordner mit den Dateien.<br>
@@ -266,10 +266,10 @@ Nimm einmal deine Änderungen vor und tippe auf **Speichern** – die neuen Wert
 {{% /ls-details %}}
 
 {{% ls-details title="Wie ändere ich das Albumcover bei mehreren Songs gleichzeitig?" closed="true" %}}
-Aktiviere den **Stapelmodus** (siehe oben), tippe auf das **Kamera-Symbol** im Artwork-Karussell und wähle das neue Bild – dasselbe Artwork wird in einem Speichervorgang in jede ausgewählte Datei geschrieben.<br><br>
+Aktiviere den **Batch-Modus** (siehe oben), tippe auf das **Kamera-Symbol** im Artwork-Karussell und wähle das neue Bild – dasselbe Artwork wird in einem Speichervorgang in jede ausgewählte Datei geschrieben.<br><br>
 
 Du kannst das neue Cover aus folgenden Quellen beziehen:<br>
-• **Fotobibliothek** – nützlich für ein Cover, das du bereits gespeichert oder eingescannt hast.<br>
+• **Fotomediathek** – nützlich für ein Cover, das du bereits gespeichert oder eingescannt hast.<br>
 • **Lokale Dateien / Downloads** – jedes Bild, das sich bereits auf deinem Gerät befindet.<br>
 • **Ein verbundenes Cloud-Konto** – weise Evertag auf eine JPG/PNG in deiner Cloud.<br><br>
 
@@ -279,7 +279,7 @@ Steuere die gespeicherte Bildqualität über **Einstellungen → Audio-Tags-Edit
 {{% ls-details title="Wie finde ich fehlende Albumcover automatisch?" closed="true" %}}
 Tippe im Tag-Editor auf die Schaltfläche **Albumcover suchen** unter dem Artwork. Evertag verwendet die aktuellen Künstler- und Albummetadaten des Tracks, um passendes Cover-Art online zu suchen.<br><br>
 
-Wenn die Suchergebnisse erscheinen, drücke lange auf das gewünschte Bild und wähle im Systemmenü **In Fotos speichern**. Kehre zu Evertag zurück, tippe auf das **Kamera-Symbol** am Artwork, wähle **Fotobibliothek** und wähle das gespeicherte Bild – das Cover wird auf die Datei angewendet. Die Schaltfläche 'Albumcover speichern' (unter demselben Menü) ermöglicht es dir außerdem, das aktuelle Artwork zur späteren Wiederverwendung im Dokumente-Ordner zu sichern.<br><br>
+Wenn die Suchergebnisse erscheinen, drücke lange auf das gewünschte Bild und wähle im Systemmenü **In Fotos speichern**. Kehre zu Evertag zurück, tippe auf das **Kamera-Symbol** am Artwork, wähle **Fotomediathek** und wähle das gespeicherte Bild – das Cover wird auf die Datei angewendet. Die Schaltfläche 'Albumcover speichern' (unter demselben Menü) ermöglicht es dir außerdem, das aktuelle Artwork zur späteren Wiederverwendung im Dokumente-Ordner zu sichern.<br><br>
 
 Wenn die Schaltfläche 'Albumcover suchen' nicht sichtbar ist, aktiviere sie unter **Einstellungen → Audio-Tags-Editor → Schaltflächen auf dem Hauptbildschirm**.<br><br>
 {{% /ls-details %}}
@@ -288,8 +288,8 @@ Wenn die Schaltfläche 'Albumcover suchen' nicht sichtbar ist, aktiviere sie unt
 Ja. Evertags automatische und manuelle Tag-Suche wird von der **MusicBrainz**-Datenbank angetrieben – eines der größten offenen Musikmetadaten-Projekte mit mehr als 50 Millionen Tracks.<br><br>
 
 Zwei Abläufe sind über die untere Symbolleiste des Tag-Editors verfügbar:<br>
-• **Audio-Tags automatisch suchen** – Beste-Treffer-Suche mit vorhandenen Künstler- / Album- / Titelmetadaten.<br>
-• **Audio-Tags manuell suchen** – wähle das Album, das Lied und den genauen Satz von Feldern zum Anwenden.<br><br>
+• **Automatische Suche nach Audiotags** – Beste-Treffer-Suche mit vorhandenen Künstler- / Album- / Titelmetadaten.<br>
+• **Manuelle Suche nach Audiotags** – wähle das Album, das Lied und den genauen Satz von Feldern zum Anwenden.<br><br>
 
 Du kannst MusicBrainz-Kennungen auch direkt speichern: Album-ID, Album-Künstler-ID, Künstler-ID, Disc-ID, Release-Gruppen-ID, Release-Track-ID, Track-ID, Werk-ID und mehr (siehe die [Tag-Feld-Zuordnungsreferenz](/docs/guide/evertag/evertag-tag-field-mappings/)). Diese IDs ermöglichen anderen MusicBrainz-fähigen Apps (Picard, MusicBrainz Browser, Roon, Plex), deine Tracks zuverlässig zu verknüpfen.<br><br>
 {{% /ls-details %}}
@@ -325,10 +325,10 @@ Für Selbsthilfe-Antworten sieh das [Benutzerhandbuch](/docs/guide/evertag/), di
 Das Löschen der App von iOS, iPadOS oder macOS entfernt **alle** von Evertag erstellten Dateien, einschließlich heruntergeladener Songs, gecachter Miniaturbilder, Albumcover, Einstellungen, des Passcodes und Auth-Token für verbundene Cloud-Konten.<br><br>
 
 Wenn du die App lieber behalten, aber Speicherplatz freigeben möchtest, ohne sie zu deinstallieren:<br>
-• **Einstellungen → Dateimanager → Miniaturbilder für Dateien → Alle löschen** – löscht gecachte Miniaturbilder.<br>
-• **Einstellungen → Dateimanager → Temporäre Dateien löschen** – leert den Cache-Ordner.<br>
-• Öffne **Lokale Dateien → Downloads** und lösche einzelne Dateien oder Ordner, die du nicht mehr benötigst.<br>
-• Trenne Cloud-Konten vom **Verbindungen**-Bildschirm, um deren Auth-Token zu entfernen.<br><br>
+• **Einstellungen → Dateimanager → Speicherung von Miniaturansichten → Alle löschen** – löscht gecachte Miniaturbilder.<br>
+• **Einstellungen → Dateimanager → Temporäre Dateien → Alle löschen** – leert den Cache-Ordner.<br>
+• Öffne **Dateien → Downloads** und lösche einzelne Dateien oder Ordner, die du nicht mehr benötigst.<br>
+• Trenne Cloud-Konten im Tab **Dateien**, um deren Auth-Token zu entfernen.<br><br>
 
 Cloud-seitige Dateien werden durch die Deinstallation von Evertag nie entfernt – sie verbleiben auf den Servern des Cloud-Anbieters und können über jeden Web-Client erneut aufgerufen werden.<br><br>
 {{% /ls-details %}}

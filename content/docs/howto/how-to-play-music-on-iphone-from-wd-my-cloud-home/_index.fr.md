@@ -44,7 +44,7 @@ Suivez ces étapes pour connecter votre WD My Cloud Home à Evermusic :
    Faites défiler les pages d'introduction/tutoriel jusqu'à atteindre l'écran de configuration final.
 
 4. **Se connecter au stockage cloud**  
-   Ouvrez **Connexions**, appuyez sur **Se connecter au stockage cloud**, appuyez sur **WD My Cloud Home** dans la liste des services de stockage cloud disponibles.
+   Ouvrez **Connexions**, appuyez sur **Connecter un stockage cloud**, appuyez sur **WD My Cloud Home** dans la liste des services de stockage cloud disponibles.
 
 5. **Entrer vos identifiants**  
    Connectez-vous avec les identifiants que vous avez créés lors de l'enregistrement de votre appareil WD My Cloud Home sur [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Vous aurez un contrôle total sur vos fichiers, la possibilité de modifier les 
 
 ## Comment lire de la musique sur iPhone depuis WD MyCloud EX2 Ultra, WD MyCloud Mirror ou tout autre stockage WD MyCloud
 
-Lorsque vous ajoutez une connexion dans l'application via **Connexions > Connecter un service cloud > My Cloud Home**, elle est conçue pour prendre en charge officiellement les appareils WD MyCloud Home.
+Lorsque vous ajoutez une connexion dans l'application via **Connexions > Connecter un stockage cloud > My Cloud Home**, elle est conçue pour prendre en charge officiellement les appareils WD MyCloud Home.
 
 Cependant, si vous avez réussi à connecter votre WD MyCloud EX2 Ultra, WD MyCloud Mirror ou tout autre stockage WD MyCloud, voici une solution de contournement pour vous aider à l'utiliser.
 
@@ -73,7 +73,7 @@ Veuillez utiliser le gestionnaire de fichiers d'Evermusic pour téléverser vos 
 
 **Étapes :**
 
-1. **Se connecter au stockage WD MyCloud :** Allez dans *Connexions > Connecter un service cloud > My Cloud Home*.
+1. **Se connecter au stockage WD MyCloud :** Allez dans *Connexions > Connecter un stockage cloud > My Cloud Home*.
 2. **Créer un dossier :** Sur le service cloud connecté (visible uniquement dans l'application).
 3. **Téléverser des fichiers musicaux :** Téléversez vos fichiers audio locaux depuis votre appareil vers ce dossier.
 4. **Supprimer les fichiers locaux :** Une fois téléversés, supprimez les originaux de votre appareil si nécessaire.

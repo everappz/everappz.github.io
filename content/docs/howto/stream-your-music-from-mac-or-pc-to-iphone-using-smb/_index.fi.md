@@ -50,14 +50,14 @@ Hukkuuko sinua musiikkimeri MAC:llasi tai PC:lläsi ja haluat nauttia siitä vai
 ## Vaihe 2: Lisää tietokoneesi automaattisesti
 
 - Avaa nyt Evermusic ja siirry "Yhteydet"-välilehteen ("Verkko" jos käytät sovelluksen vanhempaa versiota).
-- Jos näet tietokoneesi "Saatavilla olevat laitteet" -osiossa ("Saatavilla olevat jaot" jos käytät sovelluksen vanhempaa versiota) ja valitsit "Kaikki: Vain luku" edellisessä vaiheessa, napauta vain tietokonettasi ja se yhdistyy automaattisesti.
+- Jos näet tietokoneesi, kun napautat "Saatavilla olevat laitteet" "Paikallinen verkko" -osiossa ("Saatavilla olevat jaot" jos käytät sovelluksen vanhempaa versiota), ja valitsit "Kaikki: Vain luku" edellisessä vaiheessa, napauta vain tietokonettasi ja se yhdistyy automaattisesti.
 - Jos tämä ei tapahdu, voit lisätä tietokoneesi manuaalisesti.
 
 ![Evermusic - SMB-tuki - Tilin yhdistämisnäyttö](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Vaihe 3: Lisää tietokoneesi manuaalisesti
 
-- Napauta "Yhdistä pilvipalvelu" ("Lisää tili" jos käytät sovelluksen vanhempaa versiota)
+- Napauta "Yhdistä pilvitallennus" ("Lisää tili" jos käytät sovelluksen vanhempaa versiota)
 - Valitse "SMB" saatavilla olevien palvelinten listasta seuraavalla näytöllä.
 - "SMB"-asetusnäytöllä:
   - Syötä palvelimen URL jaetun kansion polun kanssa. Voit syöttää palvelimen nimen tai palvelimen IP:n. Esimerkiksi:
@@ -73,7 +73,7 @@ Hukkuuko sinua musiikkimeri MAC:llasi tai PC:lläsi ja haluat nauttia siitä vai
 
 ![Evermusic - SMB-tuki - Tunnistetietojen syöttönäyttö](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Kun olet yhdistänyt SMB-tilisi, se näkyy "Pilvipalvelut"-osiossa ("Tilit"). Avaa yhdistetty tili napauttamalla sitä, siirry musiikkikansioon ja napauta mitä tahansa äänitiedostoa käynnistääksesi soittimen.
+Kun olet yhdistänyt SMB-tilisi, se näkyy "Pilvitallennus"-osiossa ("Tilit"). Avaa yhdistetty tili napauttamalla sitä, siirry musiikkikansioon ja napauta mitä tahansa äänitiedostoa käynnistääksesi soittimen.
 
 ![Evermusic - SMB-tuki - Yhdistetyn kansion avausnäyttö](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Jos kohtaat ongelmia kansioiden selaamisessa tai tiedostojen toistamisessa, jotk
 Väliaikaisena ratkaisuna kokeile ottaa SMB 1 käyttöön palvelimellasi ja sovelluksen asetuksissa. Vaihtoehtoisesti voit yhdistää SMB-palvelimeesi järjestelmän tiedostojen avausvalikon kautta. Näin:
 
 1. Siirry "Paikalliset tiedostot" -kohtaan.
-2. Vieritä alas "Tiedostot tällä laitteella" -osioon ja napauta "Avaa tiedostoja..." tai "Avaa kansioita..."
+2. Vieritä alas "Tämän laitteen tiedostot" -osioon ja napauta "Avaa tiedostot..." tai "Avaa kansiot..."
 3. Etsi palvelimesi ja valitse tarvitsemasi tiedostot tai kansiot.
 4. Napauta "Avaa" vahvistaaksesi valintasi.
 

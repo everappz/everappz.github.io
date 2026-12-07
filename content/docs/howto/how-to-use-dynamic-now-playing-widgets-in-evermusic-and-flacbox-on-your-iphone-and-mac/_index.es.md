@@ -29,7 +29,7 @@ Para añadir el widget en tu Mac:
 2. Desplázate hacia abajo para encontrar Evermusic o Flacbox y elige tu tamaño de widget preferido (Pequeño, Mediano, Grande).
 
    - **Pequeño**: Controles básicos de reproducción y acción de añadir a favoritos  
-   - **Mediano**: Incluye botones adicionales de salto de tiempo  
+   - **Medio**: Incluye botones adicionales de salto de tiempo  
    - **Grande**: Incluye botones adicionales de salto de tiempo y acción de marcadores de audio
 
    {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_ef50a88f9b1b4d12b7dbbcadccaa312d~mv2.png" width="400" >}}
@@ -61,7 +61,7 @@ Cada vez que tocas el botón **Marcador de audio**, se crea un nuevo marcador pa
 
 Para habilitar la continuación fluida de la reproducción:
 
-1. En la aplicación, ve a **Ajustes > Reproductor de audio > General** y activa **Guardar estado del reproductor de audio**.  
+1. En la aplicación, ve a **Ajustes > Reproductor de audio > General** y activa **Guardar cola de reproducción**. Para reanudar también cada archivo desde el punto exacto en que te detuviste, activa **Guardar posición de reproducción**.  
 2. Con esta configuración activada, si la aplicación se cierra o se descarga, el widget mostrará un botón de reproducción activo. Tocarlo reabrirá la aplicación en segundo plano y reanudará la reproducción desde la última posición guardada.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Elige Pequeño para reproducción/pausa básica y favoritos. Elige Mediano si qu
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo usar el widget para reanudar un audiolibro?" closed="true" %}}
-Sí. Activa "Guardar estado del reproductor de audio" en Ajustes, y el widget reanudará la reproducción desde tu última posición incluso después de cerrar la aplicación.
+Sí. Activa "Guardar cola de reproducción" y "Guardar posición de reproducción" en Ajustes > Reproductor de audio > General, y el widget reanudará la reproducción desde tu última posición incluso después de cerrar la aplicación.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Los widgets están disponibles en iPad?" closed="true" %}}

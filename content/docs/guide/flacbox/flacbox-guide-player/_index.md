@@ -39,16 +39,16 @@ That covers virtually every modern lossy and lossless format you’re likely to 
 
 ## Playback Controls
 
-At the bottom of the player screen, you’ll see buttons for Play, Pause, Next Track, and Previous Track. There are also optional buttons like Next 30 sec and Previous 30 sec that you can enable in the app settings (handy for audiobooks). You can fast-forward or rewind by holding down the Next / Previous buttons. To jump to a specific part of a track, drag the playback slider.
+At the bottom of the player screen, you’ll see buttons for Play, Pause, Next Track, and Previous Track. There are also optional buttons like Skip Time Forward and Skip Time Backward that you can enable in the app settings (handy for audiobooks). You can fast-forward or rewind by holding down the Next / Previous buttons. To jump to a specific part of a track, drag the playback slider.
 
 ## Repeat and Shuffle
 
 Tap the repeat button to cycle through repeat modes:
 
-- **Repeat All** — loops all tracks in your queue.
-- **Repeat One** — repeats just the current track.
-- **Repeat Stop** — pauses when the current track ends.
-- **Repeat None** — plays the queue once through without repeating.
+- **Repeat: All** — loops all tracks in your queue.
+- **Repeat: One** — repeats just the current track.
+- **Repeat: Stop** — pauses when the current track ends.
+- **Repeat: Deactivated** — plays the queue once through without repeating.
 
 Use the **Shuffle** button to randomize the order of tracks in the queue.
 
@@ -66,7 +66,7 @@ For AirPlay, look for the **AirPlay** button at the bottom of the player. Tap it
 
 ## Audio Equalizer
 
-Flacbox includes a **10-band equalizer** with iPod-style presets. Tap Equalizer on the volume view, then switch it on in the top-right corner. You can use presets like Acoustic and Bass Booster, or adjust each frequency band with sliders. Make your own presets, save them under any name, and boost overall volume with the preamplifier. We have more detailed instructions on how to use the equalizer [here](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox includes a **10-band equalizer** with iPod-style presets. Tap Audio Equalizer on the volume view, then switch it on in the top-right corner. You can use presets like Acoustic and Bass Booster, or adjust each frequency band with sliders. Make your own presets, save them under any name, and boost overall volume with the preamplifier. We have more detailed instructions on how to use the equalizer [here](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Audio Player Equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -77,8 +77,8 @@ Flacbox includes a **10-band equalizer** with iPod-style presets. Tap Equalizer 
 For some player styles, there’s a dedicated toolbar at the top of the full-screen player. This toolbar houses three useful buttons:
 
 - **Search** — quickly locate a specific track in your player queue.
-- **Playback Speed Control** — adjust playback speed anywhere from 0.02× to 3.00×. Perfect for audiobooks, podcasts, and lectures. Tap Normal to revert to default speed.
-- **Audio Bookmarks** — create multiple bookmarks per track. We have full instructions on how to use bookmarks [here](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Speed** — adjust playback speed anywhere from 0.02× to 3.00×. Perfect for audiobooks, podcasts, and lectures. Tap Normal to revert to default speed.
+- **Bookmarks** — create multiple bookmarks per track. We have full instructions on how to use bookmarks [here](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Player Queue
 
@@ -95,8 +95,8 @@ To view track comments and embedded lyrics, as well as LRC files, follow these s
 1. Open **Settings**.
 2. Go to **Audio Player**.
 3. Select **Personalization**.
-4. Tap **Buttons on the main screen**.
-5. Enable **Comments**.
+4. Tap **Actions on the main screen**.
+5. Enable **Lyrics**.
 
 After this, tap the player queue button at the bottom of the screen several times to switch from the artwork / queue view to the comments view. On the Comments screen, scroll right to switch between **Comments**, **Embedded Lyrics**, and the **LRC File**. Full instructions are available [here](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -111,15 +111,15 @@ Each song in the audio player queue has a menu with more actions, accessed by ta
 - **Play Next** — adds the song to the top of the player queue.
 - **Add to Playlist** — includes the song in a playlist, with the option to create a new one.
 - **Add to Favorites** — marks the song as a favorite for quick access.
-- **Download** — saves the song to local files, appearing in the **Local Files** tab and the **Offline Music** section.
+- **Download** — saves the song to local files, appearing in the **Local Files** tab and the **Files in This Application** section.
 - **Edit Audio Tags** — opens the built-in audio tags editor to fix missing metadata, modifying the song on your storage.
 - **Show in Folder** — reveals the folder where the audio file is stored.
 - **Show in Finder** — for files imported from your Mac, this reveals the folder where the audio file is located on your Mac.
 - **Open In** — exports the audio file to another app.
 - **Delete from Queue** — removes the selected song from the audio player queue.
-- **Delete from Cloud Service** — deletes the song from both the music library and cloud storage. **This action is irreversible.**
+- **Delete from Cloud Storage** — deletes the song from both the music library and cloud storage. **This action is irreversible.**
 - **Delete from Local Files** — deletes the song from both the music library and local storage. **This action is irreversible.**
-- **Delete from Music Library** — deletes the song from your music library, while keeping the file in storage.
+- **Delete from Library** — deletes the song from your music library, while keeping the file in storage.
 
 The same options are available for the now-playing item in the audio player queue, which you can access by tapping the **More Actions** icon near the track title.
 
@@ -134,7 +134,7 @@ Tap the **More Actions** "..." button on the left side of the currently playing 
 - **Continue Playback** — resume from where you left off, including queue and media position. Particularly useful for audiobooks. Activated in the app settings.
 - **Search** — quickly find a specific track in your audio player queue.
 - **Bookmarks** — view your list of created audio bookmarks.
-- **Comments** — view track comments and embedded lyrics, as well as LRC files. Full instructions [here](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Lyrics** — view track comments and embedded lyrics, as well as LRC files. Full instructions [here](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Speed** — adjust the playback speed to your liking.
 - **Recents** — access a list of recently played songs.
 - **Favorites** — see your collection of favorited songs.
@@ -173,7 +173,7 @@ On the player screen, tap the three dots to access Recents and Favorites. In bot
 
 ## Apple CarPlay (iPhone)
 
-Connect your iPhone to your car via USB or wireless Apple CarPlay and Flacbox appears on your CarPlay home screen, ready to play music safely while driving. The CarPlay interface includes dedicated tabs for Library, Connections, Local Files, and Settings, with playback controls, shuffle, repeat, queue management, and the audio equalizer all available without picking up your phone. Configure the CarPlay experience further in Settings → CarPlay — sort options, pagination, menu icons gradient color, whether images are loaded, and an option to pause playback automatically when CarPlay connects.
+Connect your iPhone to your car via USB or wireless Apple CarPlay and Flacbox appears on your CarPlay home screen, ready to play music safely while driving. The CarPlay interface includes dedicated tabs for Library, Connections, Local Files, and Settings, with playback controls, shuffle, repeat, queue management, and the audio equalizer all available without picking up your phone. Configure the CarPlay experience further in Settings → CarPlay — sort options, pagination, color scheme, whether images are loaded, and an option to pause playback automatically when CarPlay connects.
 
 [Read the full CarPlay guide](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -187,7 +187,7 @@ Flacbox supports iOS Home Screen and Lock Screen widgets so you can see and cont
 
 ## Mini Player Window (Mac Exclusive)
 
-Mac users can use a compact, always-on-top mini player. Move your cursor to the bottom-right edge of the Flacbox window, resize it down to its smallest size, and tap the collapse button. Keep it on top of every other window by selecting Window → Show Window Always On Top in the menu bar — perfect for keeping music controls visible while you work in another app.
+Mac users can use a compact, always-on-top mini player. Move your cursor to the bottom-right edge of the Flacbox window, resize it down to its smallest size, and tap the collapse button. Keep it on top of every other window by selecting Window → Show Windows Always On Top in the menu bar — perfect for keeping music controls visible while you work in another app.
 
 ## Keyboard Shortcuts (Mac Exclusive)
 
@@ -201,23 +201,24 @@ To access settings, tap the More button on the player screen and choose Settings
 
 These settings cover the fundamental aspects of the audio player, including the playback queue, audio output, and saving the player’s state.
 
-- **Repeat Mode** — choose how the audio player behaves when a track finishes:
-  - **Repeat All** — replays all the tracks in your queue.
-  - **Repeat One** — repeats only the current track.
-  - **Repeat Stop** — pauses playback when the current track ends.
-  - **Repeat None** — allows your queue to play through without repeating.
-- **Shuffle Mode** — randomize the order of tracks in your queue. You can turn it **Shuffle Off** or **Shuffle On**.
-- **Audio Codec** — choose the audio engine used for playback:
-  - **System Codec + FFmpeg** — prioritizes the system’s audio codec where possible, enhancing compatibility and stability. Pitch correction and audio output sample rate adjustments may be limited in this mode.
-  - **FFmpeg** — forces the FFmpeg codec for all audio files, allowing you to tweak pitch correction and the audio output sample rate.
-- **Audio Output Sample Rate** — adjust the audio output sample rate to optimize sound quality, especially useful with an external DAC. Available values: **44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz,** and **96 kHz**.
+- **Repeat** — choose how the audio player behaves when a track finishes:
+  - **All** — replays all the tracks in your queue.
+  - **One** — repeats only the current track.
+  - **Stop** — pauses playback when the current track ends.
+  - **Deactivated** — allows your queue to play through without repeating.
+- **Shuffle** — randomize the order of tracks in your queue. Turn the switch on (**Activated**) or off (**Deactivated**).
+- **Playback Engine** — choose the audio engine used for playback:
+  - **Standard** — uses the built-in system decoder (AVPlayer) with hardware acceleration and lower battery usage. Pitch correction and audio output sample rate adjustments are not available with this engine.
+  - **Universal** — uses FFmpeg to support a wide range of media formats, allowing you to tweak pitch correction and the audio output sample rate.
+  - **Sound FX** — uses the BASS™ engine, adding audio effects, digital signal processing, pitch correction, and advanced playback settings.
+- **Audio Output Sample Rate** — adjust the audio output sample rate to optimize sound quality, especially useful with an external DAC. Available values: **8 kHz, 11.025 kHz, 16 kHz, 22.05 kHz, 44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz, 96 kHz, 176.4 kHz, 192 kHz, 312 kHz, 352.8 kHz,** and **384 kHz**.
 - **Audio Output Number of Channels** — for multichannel audio systems with an external DAC, specify the number of channels: **Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround,** and **SDDS**.
 - **Audio Output Preferred IO Buffer Duration** — configure the input / output buffer duration for audio playback. A typical value for minimizing latency while playing high-resolution audio is around **5 milliseconds (0.005 seconds)**. The acceptable buffer size depends on your hardware and software environment, so test different durations on your target device and pick the one that best balances low latency and glitch-free playback.
 - **Audio Output Mode (iOS only)** — configure mixed audio output mode so audio from Flacbox blends with other applications. Detailed instructions are [here](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Save Playback Position** — ensures the application saves and restores the playback position for songs in your music library.
-- **Save Audio Player State** — preserves your audio player’s state before you close the app. To continue playback, tap **Continue Playback** at the top of any folder, album, artist, or genre when you reopen the app. You can also restore playback for individual files by tapping the specific track.
+- **Save Playback Queue** — saves your playback queue before you close the app. To continue playback, tap **Continue Playback** at the top of any folder, album, artist, or genre when you reopen the app. You can also restore playback for individual files by tapping the specific track.
 
-Once you’ve enabled both **Save Playback Position** and **Save Audio Player State**, open any folder, album, artist, or genre and you’ll see a **Continue Playback** button at the top of the screen along with the last saved track and position. Tap it to resume right where you left off.
+Once you’ve enabled both **Save Playback Position** and **Save Playback Queue**, open any folder, album, artist, or genre and you’ll see a **Continue Playback** button at the top of the screen along with the last saved track and position. Tap it to resume right where you left off.
 
 ### Personalization
 
@@ -226,9 +227,9 @@ Personalization allows you to customize the look of the audio player screen, cha
 - **Audio Player Screen Style** — configure the positioning of elements on the audio player screen.
 - **Album Covers Scrolling Style** — configure the preferred scrolling style for album covers.
 - **Additional Elements** — enable extra elements on the audio player screen. **Audio Format Info** shows the now-playing track’s audio info above the artwork; **Audio Volume Slider** shows the audio output slider below the playback controls.
-- **Main Screen Actions** — configure which buttons should be visible on the main audio player screen by default: **Repeat and Shuffle Mode, Next and Previous Song, Skip Time, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Speed, Add Bookmark, Add to Favorites, Comments,** and more.
-- **Playback Controls on the Lock Screen** — choose which controls appear on the lock screen. Possible values: **Skip Time, Add Bookmark, Add to Favorites**.
-- **Skip Time Buttons** — pick the time interval for the **Skip Time** buttons.
+- **Actions on the Main Screen** — configure which buttons should be visible on the main audio player screen by default: **Repeat and Shuffle Mode, Next Track, Previous Track, Skip Time Backward, Skip Time Forward, Sleep Timer, Google Chromecast, AirPlay and Bluetooth, Audio Equalizer, Search, Bookmarks, Lyrics, Speed, Add Bookmark, Add to Favorites,** and more.
+- **Playback Controls on the Lock Screen** — choose which controls appear on the lock screen. Possible values: **Skip Time Backward, Skip Time Forward, Add Bookmark, Add to Favorites**.
+- **Skip Time Forward** / **Skip Time Backward** — pick the time interval for each skip-time button.
 
 ### File Loading
 
@@ -251,7 +252,7 @@ Adjust the playback speed of the audio player from **0.02× to 3.00×**. Tap the
 
 ### Pitch Correction
 
-Change pitch correction settings using the predefined values. You can also switch between predefined values and precise mode by tapping the button in the top-right corner. Pitch correction is available in the FFmpeg codec path, with a range from **-1000 to +1000**.
+Change pitch correction settings using the predefined values. You can also switch between predefined values and precise mode by tapping the button in the top-right corner. Pitch correction is available with the **Universal** and **Sound FX** playback engines, with a range from **-1000 to +1000**.
 
 ### Playback Cache
 

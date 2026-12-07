@@ -134,13 +134,13 @@ Evermusic và Flacbox cung cấp các tính năng quản lý danh sách phát n�
 Một trong số đó là khả năng lưu trữ danh sách phát thành **tệp ZIP**, bao gồm tệp danh sách phát và tất cả bài hát.  
 Điều này giúp việc chuyển danh sách phát sang thiết bị khác nhanh chóng và đáng tin cậy.
 
-Chỉ cần chọn **Thêm hành động → Thêm vào lưu trữ** từ menu danh sách phát.
+Chỉ cần chọn **Thêm hành động → Thêm vào kho lưu trữ** từ menu danh sách phát.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Mở thêm hành động cho danh sách phát" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-Sau khi chọn **Thêm vào lưu trữ**, đợi một lát trong khi ứng dụng xử lý danh sách phát.  
+Sau khi chọn **Thêm vào kho lưu trữ**, đợi một lát trong khi ứng dụng xử lý danh sách phát.  
 Khi lưu trữ hoàn tất, bạn sẽ thấy **thông báo thành công**. Nhấn **Hiển thị tệp** để ứng dụng hiển thị tệp ZIP mới tạo.
 
 {{< cards cols="1">}}

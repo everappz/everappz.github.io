@@ -36,8 +36,8 @@ Prvo, idite na YouTube video koji želite pretvoriti u audio datoteku. Otvorite 
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_483d5b4e7bb2459280a1f3555bbf4a41~mv2.jpg"
-  alt="Kopiraj YouTube video poveznicu"
-  caption="Kopiraj YouTube video poveznicu"
+  alt="Kopirajte YouTube video poveznicu"
+  caption="Kopirajte YouTube video poveznicu"
   width="400"
 >}}
 
@@ -47,8 +47,8 @@ Zatim idite na web stranicu YouTube-u-MP3 pretvarača i zalijepite URL poveznicu
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_200ac3cb05d24fbe82ca4139dffab17e~mv2.png"
-  alt="Preuzmi YouTube video"
-  caption="Preuzmi YouTube video"
+  alt="Preuzmite YouTube video"
+  caption="Preuzmite YouTube video"
   width="400"
 >}}
 
@@ -96,8 +96,8 @@ Na zaslonu dijeljenja dodirnite gumb "Više" i odaberite aplikaciju Evermusic za
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_5500693141dc42709ff45315fe96c303~mv2.jpg"
-  alt="Otvori u aplikaciji Evermusic"
-  caption="Otvori u aplikaciji Evermusic"
+  alt="Otvorite u aplikaciji Evermusic"
+  caption="Otvorite u aplikaciji Evermusic"
   width="400"
 >}}
 
@@ -114,7 +114,7 @@ Evermusic također ima upravitelj popisa za reprodukciju tako da možete grupira
 
 ### Korak 6: Uvoz koristeći "Lokalne datoteke" u Evermusicu
 
-Drugi slučaj je mnogo jednostavniji. Samo otvorite karticu "Lokalne datoteke", navigirajte do odjeljka "Datoteke na ovom iPhoneu" i odaberite "Otvori datoteke..." za otvaranje dijaloga uvoza datoteka. Možete odabrati preuzetu datoteku u tom dijalogu i uvesti je u aplikaciju. Ako imate nekoliko datoteka preuzetih na iPhone, samo odaberite "Otvori mapu..." i odaberite mapu "Preuzimanja". U tom slučaju, sve datoteke iz mape "Preuzimanja" bit će uvezene u aplikaciju.
+Drugi slučaj je mnogo jednostavniji. Samo otvorite karticu "Lokalne datoteke", navigirajte do odjeljka "Datoteke na ovom iPhoneu" i odaberite "Otvoriti datoteke..." za otvaranje dijaloga uvoza datoteka. Možete odabrati preuzetu datoteku u tom dijalogu i uvesti je u aplikaciju. Ako imate nekoliko datoteka preuzetih na iPhone, samo odaberite "Otvoriti mapu..." i odaberite mapu "Preuzimanja". U tom slučaju, sve datoteke iz mape "Preuzimanja" bit će uvezene u aplikaciju.
 
 {{< figure
   src="/docs/howto/how-to-download-music-from-youtube-and-listen-to-offline-music-on-iphone/21260c_d852202816d649dd83c4905cd74621d3~mv2.png"

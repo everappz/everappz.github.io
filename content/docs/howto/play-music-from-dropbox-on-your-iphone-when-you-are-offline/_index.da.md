@@ -41,23 +41,23 @@ Evermusic er helt gratis og tilgængelig til både iPhone og iPad, kompatibel me
 
 ### Forbind din Dropbox
 
-Når Evermusic er installeret, åbn fanen **Forbindelser** → **Forbind en cloud-tjeneste**, vælg **Dropbox** fra listen over tilgængelige cloud-konti, og tilføj din konto. Du kan autorisere via den native app eller en webformular med brugernavn og adgangskode. Denne forbindelse er sikker, og Evermusic har ikke adgang til din konto eller data.
+Når Evermusic er installeret, åbn fanen **Forbindelser** → **Opret forbindelse til en cloud-lagring**, vælg **Dropbox** fra listen over tilgængelige cloud-konti, og tilføj din konto. Du kan autorisere via den native app eller en webformular med brugernavn og adgangskode. Denne forbindelse er sikker, og Evermusic har ikke adgang til din konto eller data.
 
 ## Nyd din musik
 
 ### Ubegrænset musikbibliotek
 
-Forbind ubegrænsede cloud-konti. Evermusic scanner forbundne lagre for lydfiler (MP3, WAV og mere), og alle fundne numre vises i fanen **Musikbibliotek**. Tryk bare for at afspille.
+Forbind ubegrænsede cloud-konti. Evermusic scanner forbundne lagre for lydfiler (MP3, WAV og mere), og alle fundne numre vises i fanen **Bibliotek**. Tryk bare for at afspille.
 
 ### Forbedr din lytteoplevelse
 
-Evermusic har en indbygget 10-bånds equalizer med forindstillinger, forforstærker og basforstærker. Lydbogsefans kan bruge **lydbogmærker** og kontroller til **afspilningshastighed**. Der er også en **sleep-timer**, låseskærmskontroller og streaming-understøttelse for **Google Chromecast** og **Apple TV**.
+Evermusic har en indbygget 10-bånds equalizer med forindstillinger, forforstærker og basforstærker. Lydbogsefans kan bruge **lydbogmærker** og kontroller til **afspilningshastighed**. Der er også en **søvntimer**, låseskærmskontroller og streaming-understøttelse for **Google Chromecast** og **Apple TV**.
 
 ## Download til offline afspilning
 
 ### Offline adgang
 
-Download dine favoritnumre til offline afspilning ved at vælge **Downloade** i indstillingsmenuen. Evermusic inkluderer også en **afspiller-cache** — alle nyligt afspillede filer er tilgængelige offline fra sektionen **Filer**. Offline afspilningslister er også tilgængelige; aktiver blot **Tilgængelig offline** for enhver afspilningsliste.
+Download dine favoritnumre til offline afspilning ved at vælge **Download** i indstillingsmenuen. Evermusic inkluderer også en **afspiller-cache** — alle nyligt afspillede filer er tilgængelige offline fra sektionen **Filer**. Offline afspilningslister er også tilgængelige; vælg blot **Aktivér offlinetilstand** for enhver afspilningsliste.
 
 ## Rediger lydfiler som en professionel
 

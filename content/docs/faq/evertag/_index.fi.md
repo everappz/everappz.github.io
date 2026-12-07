@@ -40,7 +40,7 @@ Asettelu mukautuu laitteeseen: alaosaan sijoitettu välilehtipalkki iPhonessa, j
 {{% ls-details title="Onko Evertag ilmainen?" closed="true" %}}
 Kyllä, Evertag on **ladattavissa ilmaiseksi** valinnaisilla sovelluksen sisäisillä ostoilla rajoitusten poistamiseksi. Sovellus tarjoaa **kertakaikkisen elinikäisen** oston ja kaksi tilausvaihtoehtoa (kuukausittain ja vuosittain), jotta voit valita itsellesi parhaiten sopivan suunnitelman. Hinnat voivat vaihdella maan tai alueen mukaan, ja **Perhejako on käytössä** jokaiselle suunnitelmalle — jaa Premium enintään viidelle perheenjäsenelle.<br><br>
 
-Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloudin kautta. Jos olet jo maksanut iOS:lla, asenna sovelluksen uusin versio, varmista, että iCloud on käytössä, ja odota noin minuutti, jotta ostosi latautuu — käynnistä sitten sovellus Macilla (sama Apple ID + iCloud) ja Premium aktivoituu automaattisesti. Voit myös napauttaa **Asetukset → Ostot → Palauta ostot** milloin tahansa.<br><br>
+Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloudin kautta. Jos olet jo maksanut iOS:lla, asenna sovelluksen uusin versio, varmista, että iCloud on käytössä, ja odota noin minuutti, jotta ostosi latautuu — käynnistä sitten sovellus Macilla (sama Apple ID + iCloud) ja Premium aktivoituu automaattisesti. Voit myös napauttaa **Asetukset → Ostokset → Palauta ostokset** milloin tahansa.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä on ero Evertag Freen ja Evertag Premiumin välillä?" closed="true" %}}
@@ -58,12 +58,12 @@ Kaikki Premium-vaihtoehdot avaavat saman ominaisuusjoukon. [Erillinen vertailusi
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka palautan Premium-ostot uudessa iPhonessa, iPadissa tai Macissa?" closed="true" %}}
-Kirjaudu sisään samalla **Apple ID:llä** jota käytit alkuperäiseen ostoon ja napauta Evertagissa **Asetukset → Ostot → Palauta ostot**.<br><br>
+Kirjaudu sisään samalla **Apple ID:llä** jota käytit alkuperäiseen ostoon ja napauta Evertagissa **Asetukset → Ostokset → Palauta ostokset**.<br><br>
 
 Jos palautus ei palauta Premium-tilaasi:<br>
 • Varmista, että iCloud on käytössä uudessa laitteessa — Evertag synkronoi ostotiedot iCloudin kautta.<br>
 • Avaa sovellus laitteessa, jolla on jo Premium, ja odota noin minuutti, jotta ostometatiedot latautuvat.<br>
-• Ota uudessa laitteessa käyttöön **Palauta ostot sovelluksen käynnistyessä** kohdasta **Asetukset → Ostot** ja käynnistä sovellus uudelleen.<br>
+• Ota uudessa laitteessa käyttöön **Palauta ostot sovelluksen käynnistyessä** kohdasta **Asetukset → Ostokset** ja käynnistä sovellus uudelleen.<br>
 • Tarkista, että laitteellasi on aktiivinen internet-yhteys ja että App Store -tili kohdassa **iOS-asetukset → Apple ID → Media ja ostot** vastaa sitä, jolla päivitys ostettiin.<br><br>
 
 Tilaukset ja elinikäiset ostot jaetaan iOS:n ja Macin (Mac Catalyst) välillä, ja **Perhejako** antaa enintään viidelle perheenjäsenelle mahdollisuuden käyttää samaa Premium-suunnitelmaa.<br><br>
@@ -75,7 +75,7 @@ Kyllä. Evertag käyttää vain **virallisia pilvipalveluntarjoajien SDK:ita ja 
 Todennustoken tallennetaan laitteellesi turvalliseen järjestelmän **Avainnippuun**, eikä sitä koskaan lähetetä palvelimillemme. Yhdistetystä pilvipalvelusta lataamasi tiedostot sijoitetaan sovelluksen 'Asiakirjat'-hakemistoon, ja voit poistaa ne milloin tahansa sisäänrakennetusta tiedostonhallinnasta.<br><br>
 
 Evertag ei jaa mitään tietoa yhdistetystä pilvitililtäsi. Voit peruuttaa pääsyn milloin tahansa:<br>
-• Evertagin sisällä — avaa pilvitili, napauta **…** ja valitse **Irrottaa**. Todennustoken poistetaan laitteeltasi.<br>
+• Evertagin sisällä — avaa pilvitili, napauta **…** ja valitse **Katkaise yhteys**. Todennustoken poistetaan laitteeltasi.<br>
 • Pilvipalveluntarjoajan verkkosivustolla — kirjaudu sisään, mene kolmannen osapuolen sovellusten / yhdistettyjen sovellusten sivulle ja poista Evertag listalta.<br><br>
 
 Jos poistat Evertag-sovelluksen laitteeltasi, kaikki ladatut tiedot ja pääsytunnukset poistetaan sen mukana.<br><br>
@@ -84,7 +84,7 @@ Jos poistat Evertag-sovelluksen laitteeltasi, kaikki ladatut tiedot ja pääsytu
 {{% ls-details title="Kerääkö tai jakaako Evertag henkilötietojani?" closed="true" %}}
 Sovellus ei tallenna mitään musiikkikirjastostasi palvelimillemme; kaikki muokkaamasi pysyy laitteellasi tai omassa pilvitilissäsi.<br><br>
 
-Evertag käyttää minimaalista joukkoa palveluja analytiikkaan ja kaatumisraportointiin (Firebase Analytics ja Crashlytics) ja näyttää mainoksia ilmaisessa versiossa AdMobin kautta. Voit tarkastella ja poistaa nämä palvelut käytöstä kohdasta **Asetukset → Analytiikka ja tiedonkeruu**. Applen App Tracking Transparency -kehote antaa sinulle myös mahdollisuuden kieltäytyä seurannasta, kun sovellus käynnistyy ensimmäistä kertaa. Katso [Tietosuojakäytäntömme](/legal/privacy-policy/) täydellistä erittelyä varten.<br><br>
+Evertag käyttää minimaalista joukkoa palveluja analytiikkaan ja kaatumisraportointiin (Firebase Analytics ja Crashlytics) ja näyttää mainoksia ilmaisessa versiossa AdMobin kautta. Voit tarkastella ja poistaa nämä palvelut käytöstä kohdasta **Asetukset → Analytiikka ja tietojen keruu**. Applen App Tracking Transparency -kehote antaa sinulle myös mahdollisuuden kieltäytyä seurannasta, kun sovellus käynnistyy ensimmäistä kertaa. Katso [Tietosuojakäytäntömme](/legal/privacy-policy/) täydellistä erittelyä varten.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko suojata Evertag-sovelluksen pääsykoodilla tai Face ID:llä?" closed="true" %}}
@@ -112,12 +112,12 @@ Katso [Tagikentän kartoitus](/docs/guide/evertag/evertag-tag-field-mappings/) -
 {{% /ls-details %}}
 
 {{% ls-details title="Voiko Evertag kirjoittaa tageja ID3v2.3- tai ID3v2.4-muodossa?" closed="true" %}}
-Kyllä. Avaa **Asetukset → Äänisiritemuokkain → Tagin tallennusasetukset** ja ota **ID3v2.4** käyttöön tai poista se käytöstä.<br><br>
+Kyllä. Avaa **Asetukset → Äänitunnisteiden muokkain → Tagin tallennusasetukset** ja ota **ID3v2.4** käyttöön tai poista se käytöstä.<br><br>
 
 • **ID3v2.4 päällä** (oletus) — moderni standardi täydellisellä UTF-8-tuella, moniarvo-kehyksillä ja rikkaammalla metatiedolla. Ihanteellinen nykyaikaisille tietokoneen soittimille, musiikinhallinnoille ja useimmille nykyaikaisille autostereolaitteille.<br>
 • **ID3v2.4 pois päältä** — tallentaa tagit laajemmin tuettuun **ID3v2.3**-muotoon. Käytä tätä, jos vanhempi laite, auton yksikkö tai DJ-ohjelmisto näyttää tyhjiä tageja muokkauksen jälkeen.<br><br>
 
-Sama asetussivu paljastaa **Kaksoistagit**-vaihtoehdon, joka kirjoittaa yleisiä metatietoja tiedoston molempiin ID3-osioihin maksimaalisen yhteensopivuuden saavuttamiseksi vanhojen soittimien kanssa.<br><br>
+Sama asetussivu paljastaa **Kopioi tunnisteet** -vaihtoehdon, joka kirjoittaa yleisiä metatietoja tiedoston molempiin ID3-osioihin maksimaalisen yhteensopivuuden saavuttamiseksi vanhojen soittimien kanssa.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Voiko Evertag korjata sotkuisia tai vioittuneita merkkejä äänisiriitteissä (kyrillinen, kiinalainen, japanilainen jne.)?" closed="true" %}}
@@ -128,7 +128,7 @@ Käyttääksesi sitä:<br>
 2. Napauta **Normalisoi koodaus** -painiketta kuvan alta.<br>
 3. Tallenna tiedosto.<br><br>
 
-Jos et näe painiketta, ota se käyttöön kohdasta **Asetukset → Äänisiritemuokkain → Painikkeet päänäytöllä**. Koodauskorjaukset ovat erityisen hyödyllisiä kirjastoille, jotka on alun perin tagitettu Windowsissa, missä tagien lukijat käyttävät oletuksena ANSI / CP-1251 / Shift-JIS:iä UTF-8:n sijaan.<br><br>
+Jos et näe painiketta, ota se käyttöön kohdasta **Asetukset → Äänitunnisteiden muokkain → Painikkeet päänäytössä**. Koodauskorjaukset ovat erityisen hyödyllisiä kirjastoille, jotka on alun perin tagitettu Windowsissa, missä tagien lukijat käyttävät oletuksena ANSI / CP-1251 / Shift-JIS:iä UTF-8:n sijaan.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä pilvipalveluja tuetaan?" closed="true" %}}
@@ -140,9 +140,9 @@ Voit myös yhdistää minkä tahansa henkilökohtaisen NAS-laitteen, Apple Time 
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lisään uuden pilitilin?" closed="true" %}}
-Avaa **Yhteydet**-välilehti → napauta **Yhdistä pilvisäilöön** → valitse palveluntarjoaja listalta (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru tai Baidu Pan) → kirjaudu sisään palveluntarjoajan virallisella sivulla → napauta **Valmis**.<br><br>
+Avaa **Tiedostot**-välilehti → napauta **Yhdistä pilvitallennus** → valitse palveluntarjoaja listalta (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru tai Baidu Pan) → kirjaudu sisään palveluntarjoajan virallisella sivulla → napauta **Valmis**.<br><br>
 
-Jos yhteys epäonnistuu, tarkista internet-yhteytesi ja kirjautumistietosi sekä varmista, että kaksivaiheinen todennus on määritetty oikein kyseiselle palvelulle. **Premium**-versiossa voit lisätä rajattoman määrän tilejä ja kiinnittää syvästi sisäkkäisiä kansioita **Pikakäyttö**-listaan Yhteydet-näytön yläosassa yhdellä napautuksella selaamista varten.<br><br>
+Jos yhteys epäonnistuu, tarkista internet-yhteytesi ja kirjautumistietosi sekä varmista, että kaksivaiheinen todennus on määritetty oikein kyseiselle palvelulle. **Premium**-versiossa voit lisätä rajattoman määrän tilejä ja kiinnittää syvästi sisäkkäisiä kansioita **Nopea pääsy** -listaan Yhteydet-näytön yläosassa yhdellä napautuksella selaamista varten.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko muokata äänisiritteitä Google Drivessa, Dropboxissa tai iCloud Drivessa lataamatta koko kirjastoa?" closed="true" %}}
@@ -152,37 +152,37 @@ Kun napautat etätiedostoa:<br>
 1. Evertag lataa sen väliaikaiseen kansioon.<br>
 2. Muokkaat tageja normaalisti.<br>
 3. **Tallennettaessa** päivitetty tiedosto ladataan takaisin samaan sijaintiin pilvessä.<br>
-4. Väliaikainen kopio poistetaan (tai säilytetään, riippuen kohdasta **Asetukset → Äänisiritemuokkain → Muokkaa online-tiedostoja**).<br><br>
+4. Väliaikainen kopio poistetaan (tai säilytetään, riippuen kohdasta **Asetukset → Äänitunnisteiden muokkain → Muokkaa verkossa olevia tiedostoja**).<br><br>
 
-Voit hallita tallentamisen toimintaa kohdasta **Asetukset → Äänisiritemuokkain → Päivitä online-tiedostot**: kysy ennen jokaista tallennusta, lataa aina automaattisesti tai ohita lataaminen kokonaan (vain paikalliset muokkaukset).<br><br>
+Voit hallita tallentamisen toimintaa kohdasta **Asetukset → Äänitunnisteiden muokkain → Päivitä verkkotiedostot**: kysy ennen jokaista tallennusta, lataa aina automaattisesti tai ohita lataaminen kokonaan (vain paikalliset muokkaukset).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko käyttää Evertag-sovellusta NAS-laitteen kuten Synologyn, QNAPin, Asustorin tai Apple Time Capsulen kanssa?" closed="true" %}}
 Kyllä. Yhdistä mikä tahansa NAS käyttämällä **SMB**:tä tai **WebDAV**:tä — ne ovat kaksi protokollaa, joita jokainen suuri NAS-valmistaja (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) tukee oletuksena.<br><br>
 
-• **SMB** — napauta **Yhdistä pilvisäilöön → SMB**, syötä `smb://nas-ip-address/shared-folder-name`, valitse protokollaversio (Auto / SMB1 / SMB2), syötä kirjautumistunnus + salasana, napauta **Valmis**. Täydellinen opetusohjelma: [Suoratoista musiikkia Macista tai PC:ltä SMB:n kautta](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — napauta **Yhdistä pilvitallennus → SMB**, syötä `smb://nas-ip-address/shared-folder-name`, valitse protokollaversio (Automaattinen versio / SMB1 / SMB2), syötä kirjautumistunnus + salasana, napauta **Valmis**. Täydellinen opetusohjelma: [Suoratoista musiikkia Macista tai PC:ltä SMB:n kautta](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — sama prosessi, mutta syötä `http://server-name` tai `https://server-name` SSL:lle. Täydellinen opetusohjelma: [Yhdistä NAS-tallennus WebDAV:n kautta](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — tuetaan ensiluokkaisena integraationa (erillään yleisestä WebDAV:sta). Täydellinen opetusohjelma: [Yhdistä Synology NAS ja kuuntele musiikkia iPhonella tai Macilla](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Paikallisessa verkossa lähettävät laitteet näkyvät myös automaattisesti Yhteydet-näytön **Saatavilla olevat laitteet** -osiossa.<br><br>
+Paikallisessa verkossa lähettävät laitteet näkyvät myös automaattisesti Tiedostot-välilehden **Paikallinen verkko** -osiossa kohdassa **Saatavilla olevat laitteet**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka päivitän tiedoston metatiedot automaattisesti pilvipalvelussa muokkauksen jälkeen?" closed="true" %}}
-Pilvipalvelutiedostojen tallentamistoiminta ohjataan kohdasta **Asetukset → Äänisiritemuokkain → Päivitä online-tiedostot** kolmella vaihtoehdolla:<br><br>
+Pilvipalvelutiedostojen tallentamistoiminta ohjataan kohdasta **Asetukset → Äänitunnisteiden muokkain → Päivitä verkkotiedostot** kolmella vaihtoehdolla:<br><br>
 
 • **Näytä vahvistusviesti** *(oletus)* — sovellus kehottaa sinua ennen muokatun tiedoston lataamista takaisin pilveen.<br>
-• **Päivitä tiedoston metatiedot automaattisesti** — sovellus lataa tiedoston uudelleen hiljaa välittömästi sen jälkeen, kun napautat **Tallentaa** tagieditorissa.<br>
+• **Päivitä tiedoston metatiedot automaattisesti** — sovellus lataa tiedoston uudelleen hiljaa välittömästi sen jälkeen, kun napautat **Tallenna** tagieditorissa.<br>
 • **Älä päivitä tiedoston metatietoja** — sovellus ohittaa lataamisen kokonaan; muutoksesi pysyvät paikallisina eikä pilvikopiota muuteta.<br><br>
 
-Yhdistä tämä kohtaan **Asetukset → Äänisiritemuokkain → Muokkaa online-tiedostoja** päättääksesi, poistetaanko paikallisesti ladattu kopio (säästää tilaa) vai pidetäänkö se (nopeampi uudelleenavaami) jokaisen muokkauksen jälkeen.<br><br>
+Yhdistä tämä kohtaan **Asetukset → Äänitunnisteiden muokkain → Muokkaa verkossa olevia tiedostoja** päättääksesi, poistetaanko paikallisesti ladattu kopio (säästää tilaa) vai pidetäänkö se (nopeampi uudelleenavaami) jokaisen muokkauksen jälkeen.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Miksi muutokseni eivät näy pilvetiedoston muokkauksen jälkeen?" closed="true" %}}
-Tarkista ensin, ettei **Päivitä online-tiedostot** -asetuksesi ole asetettu kohtaan **Älä päivitä tiedoston metatietoja** — tässä tilassa muutokset pysyvät paikallisina eikä niitä koskaan ladata uudelleen pilveen. Avaa **Asetukset → Äänisiritemuokkain → Päivitä online-tiedostot** ja valitse sen sijaan **Näytä vahvistusviesti** tai **Päivitä tiedoston metatiedot automaattisesti**.<br><br>
+Tarkista ensin, ettei **Päivitä verkkotiedostot** -asetuksesi ole asetettu kohtaan **Älä päivitä tiedoston metatietoja** — tässä tilassa muutokset pysyvät paikallisina eikä niitä koskaan ladata uudelleen pilveen. Avaa **Asetukset → Äänitunnisteiden muokkain → Päivitä verkkotiedostot** ja valitse sen sijaan **Näytä vahvistusviesti** tai **Päivitä tiedoston metatiedot automaattisesti**.<br><br>
 
 Muita asioita tarkistettavaksi:<br>
 • Sinulla on **kirjoitusoikeus** pilvikansioon. Jotkut jaetut / vain luku -WebDAV / SMB -liitokset hyväksyvät latauksen hiljaisesti mutta hylkäävät sen.<br>
-• Pilvipalveluntarjoaja on saattanut kirjata sinut ulos hiljaisesti — avaa tili ja todennu uudelleen kohdasta **Yhteydet → … → Asetukset**.<br>
+• Pilvipalveluntarjoaja on saattanut kirjata sinut ulos hiljaisesti — avaa tili ja todennu uudelleen kohdasta **Tiedostot → … → Asetukset**.<br>
 • Pilvipalvelun tietokone- tai verkkoasiakas saattaa edelleen synkronoida vanhaa versiota. Odota minuutti ja päivitä.<br>
 • Jos käytät **iCloud Drivea**, tiedosto saattaa vielä ladata toiselta laitteelta. Avaa tiedosto iOS:n Tiedostot-sovelluksessa ja vahvista, ettei synkronointiindikaattori enää pyöri.<br><br>
 
@@ -190,26 +190,26 @@ Yhä jumissa? Käytä **Asetukset → Lähetä palautetta** tiedostoformaatilla,
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lataan tiedostoja pilvisäilöstä?" closed="true" %}}
-Tarvitset ensin vähintään yhden yhdistetyn pilitilin — avaa **Yhteydet**-näyttö ja lisää palveluntarjoaja.<br><br>
+Tarvitset ensin vähintään yhden yhdistetyn pilitilin — avaa **Tiedostot**-välilehti ja lisää palveluntarjoaja.<br><br>
 
 Tiedostojen tai kansioiden lataamiseksi:<br>
 1. Avaa yhdistetty pilvisäilöpalvelu.<br>
 2. Siirry kansioon, jonka haluat ladata.<br>
-3. Napauta **Lisää toimintoja** (`…`) -painiketta oikeassa yläkulmassa ja valitse **Valita**.<br>
-4. Tarkista tarvitsemasi tiedostot tai kansiot ja napauta sitten **Ladata**.<br><br>
+3. Napauta **Lisää toimintoja** (`…`) -painiketta oikeassa yläkulmassa ja valitse **Valitse**.<br>
+4. Tarkista tarvitsemasi tiedostot tai kansiot ja napauta sitten **Lataa**.<br><br>
 
-Lataukset päätyvät **Paikalliset tiedostot → Lataukset** -kansioon ja näkyvät **siirtojono**ssa — avaa se pyörivien nuolten kuvakkeesta Paikalliset tiedostot -näytön vasemmassa yläkulmassa. Voit muuttaa oletuskohteen kohdasta **Asetukset → Tiedostonhallinta → Tallenna ladatut tiedostot kohteeseen** ja vaihtaa taustalla tapahtuvia siirtoja samalta näytöltä.<br><br>
+Lataukset päätyvät **Tiedostot → Lataukset** -kansioon ja näkyvät **siirtojono**ssa — avaa se kohdasta **Asetukset → Tiedostonhallinta → Tiedostonsiirtotehtävät** tai **Tiedostosiirrot**-painikkeesta, joka näkyy navigointipalkissa siirtojen ollessa käynnissä. Voit muuttaa oletuskohteen kohdasta **Asetukset → Tiedostonhallinta → Tallenna ladatut tiedostot kohteeseen** ja vaihtaa taustalla tapahtuvia siirtoja samalta näytöltä.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka hallitsen tiedostoja verkkosäilössä?" closed="true" %}}
-Avaa pilvikansio, napauta **…**-painiketta oikeassa yläkulmassa ja valitse **Valita** siirtyäksesi valintatilaan. Valintaruudut näkyvät jokaisen tiedoston ja kansion vieressä, jotta voit valita yhden tai useamman kohteen.<br><br>
+Avaa pilvikansio, napauta **…**-painiketta oikeassa yläkulmassa ja valitse **Valitse** siirtyäksesi valintatilaan. Valintaruudut näkyvät jokaisen tiedoston ja kansion vieressä, jotta voit valita yhden tai useamman kohteen.<br><br>
 
 Valinnan käytettävissä olevat toiminnot:<br>
-• **Muokata äänitunnisteita** — avaa yksi tai useampi tiedosto [tagieditorissa](/docs/guide/evertag/evertag-guide-tag-editor/) (erätila monivalinnalle).<br>
-• **Ladata** — kopioi tiedosto/t tai kansio **Paikalliset tiedostot** -osioon.<br>
+• **Muokkaa äänitunnisteita** — avaa yksi tai useampi tiedosto [tagieditorissa](/docs/guide/evertag/evertag-guide-tag-editor/) (erätila monivalinnalle).<br>
+• **Lataa** — kopioi tiedosto/t tai kansio **Tämän sovelluksen tiedostot** -osioon.<br>
 • **Siirrä** — siirrä kohde toiseen kansioon samassa pilitilissä.<br>
 • **Nimeä uudelleen** — nimeä tiedosto tai kansio uudelleen etäpalvelimella.<br>
-• **Poistaa** — poista tiedosto tai kansio pysyvästi pilvestä (peruuttamaton).<br>
+• **Poista** — poista tiedosto tai kansio pysyvästi pilvestä (peruuttamaton).<br>
 • **Lajittele** — järjestä uudelleen nimen, koon tai muokkauspäivämäärän mukaan.<br>
 • **Ruudukko / Lista** — vaihda taulukko- ja pikkukuvanäkymän välillä.<br><br>
 
@@ -217,27 +217,27 @@ Jos kaikkille toiminnoille ei ole tilaa, työkalupalkissa näkyy **Lisää toimi
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka muokkaan metatietoja iPhonella tai iPadilla paikallisesti tallennetuille musiikkitiedostoille?" closed="true" %}}
-Avaa **Paikalliset tiedostot** ja selaa **Tiedostot tässä iPhonessa** (tai iPad / Mac) -osioon.<br><br>
+Avaa **Tiedostot**-välilehti ja selaa **Tiedostot tässä iPhonessa** (tai iPad / Mac) -osioon.<br><br>
 
 • Valitse **Avaa tiedostoja…** valitaksesi yhden tai useamman äänitiedoston mistä tahansa laitteella, tai **Avaa kansio…** valitaksesi kokonaisen kansion.<br>
 • Vahvista **Avaa** — tiedostot lisätään välittömästi editoriin, **muokataan paikallaan** eikä niitä koskaan kopioida Evertagiin.<br><br>
 
 **Pikakäyttö laitteen kansioon.** Ohita valitsin joka kerta lisäämällä kansio osioon:<br>
-1. Avaa **Paikalliset tiedostot**.<br>
-2. Selaa kohtaan **Tiedostot tässä laitteessa** ja napauta **Yhdistä kansio**.<br>
+1. Avaa **Tiedostot**-välilehti.<br>
+2. Selaa kohtaan **Tämän laitteen tiedostot** ja napauta **Yhdistä kansio**.<br>
 3. Valitse musiikkikansio ja napauta **Avaa**.<br><br>
 
-Kansio näkyy **Tiedostot tässä iPhonessa** -listassa luku/kirjoitus-oikeuksilla — ihanteellinen järjestelmän Tiedostot-sovelluksen alle tai toisen sovelluksen näkyvässä kansiossa tallennetuille musiikkikirjastoille. Yhteyden katkaisemiseksi myöhemmin napauta **…** kansion vieressä ja valitse **Irrottaa**. Yksityiskohtainen opetusohjelma: [Toista paikallista musiikkia iPhonella tai Macilla](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
+Kansio näkyy **Tiedostot tässä iPhonessa** -listassa luku/kirjoitus-oikeuksilla — ihanteellinen järjestelmän Tiedostot-sovelluksen alle tai toisen sovelluksen näkyvässä kansiossa tallennetuille musiikkikirjastoille. Yhteyden katkaisemiseksi myöhemmin napauta **…** kansion vieressä ja valitse **Katkaise yhteys**. Yksityiskohtainen opetusohjelma: [Toista paikallista musiikkia iPhonella tai Macilla](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka siirtää musiikkia tietokoneelta Evertagiin?" closed="true" %}}
 Voit yhdistää tietokoneesi tai NAS-laitteesi käyttämällä **SMB**:tä, **WebDAV**:tä, **Wi-Fi Drivea** tai **Finderin tiedostonjakoa** (iTunes File Sharing vanhemmassa macOS:ssa).<br><br>
 
-**SMB** — napauta **Yhdistä pilvisäilöön → SMB**, syötä `smb://computer-ip-address/shared-folder-name`, aseta tunnistetiedot, napauta **Valmis**. Täydellinen opetusohjelma: [Siirrä tiedostoja tietokoneelta iPhonelle SMB-protokollan avulla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — napauta **Yhdistä pilvitallennus → SMB**, syötä `smb://computer-ip-address/shared-folder-name`, aseta tunnistetiedot, napauta **Valmis**. Täydellinen opetusohjelma: [Siirrä tiedostoja tietokoneelta iPhonelle SMB-protokollan avulla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — sama prosessi `http://server-name`:lla (tai `https://` SSL:lle). Täydellinen opetusohjelma: [Yhdistä NAS-tallennus WebDAV:n kautta](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — täysin langaton. Avaa **Yhteydet → Tietokone → Yhdistä Wi-Fi-verkon kautta** ja käynnistä palvelin, avaa sitten tietokoneesi selaimessa näkyvä URL ja **vedä ja pudota** tiedostoja sivulle. Molempien laitteiden on oltava samassa Wi-Fi-verkossa. Täydellinen opetusohjelma: [Siirrä tiedostoja langattomasti Wi-Fi Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — täysin langaton. Avaa **Tiedostot → Tietokone → Yhdistä Wi-Fillä** ja käynnistä palvelin, avaa sitten tietokoneesi selaimessa näkyvä URL ja **vedä ja pudota** tiedostoja sivulle. Molempien laitteiden on oltava samassa Wi-Fi-verkossa. Täydellinen opetusohjelma: [Siirrä tiedostoja langattomasti Wi-Fi Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finderin tiedostonjako** (tai iTunes File Sharing vanhemmassa macOS:ssa / Windowsissa) — kytke iPhonesi/iPadisi tietokoneeseen kaapelilla, avaa **Finder → laitteesi → Tiedostot → Evertag** ja vedä tiedostoja jaettuun kansioon. Täydellinen opetusohjelma: [Toista paikallisia iTunes-tiedostoja iPhonellani](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -253,16 +253,16 @@ Käytä **erätilaa** saman metatietosisällön muutoksen soveltamiseen moniin r
 
 **Tiedostonhallinnasta**<br>
 1. Avaa tiedostoja sisältävä kansio.<br>
-2. Napauta **Lisää toimintoja** (`…`) -painiketta → **Valita**.<br>
+2. Napauta **Lisää toimintoja** (`…`) -painiketta → **Valitse**.<br>
 3. Tarkista muokattavat tiedostot.<br>
-4. Napauta **Muokata äänitunnisteita**.<br><br>
+4. Napauta **Muokkaa äänitunnisteita**.<br><br>
 
 **Tagieditorista**<br>
 1. Avaa mikä tahansa tiedosto kansiosta.<br>
 2. Selaa tagieditorin alaosaan.<br>
 3. Napauta **Muokkaa tiedostoja samanaikaisesti** — kaikki äänitiedostot samassa kansiossa ladataan yhteen.<br><br>
 
-Tee muutoksesi kerran ja napauta **Tallentaa** — uudet arvot kirjoitetaan jokaiseen valittuun tiedostoon. Ihanteellinen albumin nimen, albumin artistin, genren, vuoden tai raitojen kokonaismäärän korjaamiseen koko albumissa.<br><br>
+Tee muutoksesi kerran ja napauta **Tallenna** — uudet arvot kirjoitetaan jokaiseen valittuun tiedostoon. Ihanteellinen albumin nimen, albumin artistin, genren, vuoden tai raitojen kokonaismäärän korjaamiseen koko albumissa.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka vaihdan albumikansikuvan useissa kappaleissa kerralla?" closed="true" %}}
@@ -273,23 +273,23 @@ Voit hankkia uuden kannen:<br>
 • **Paikalliset tiedostot / Lataukset** — mikä tahansa kuva, joka on jo laitteellasi.<br>
 • **Yhdistetystä pilitilestä** — osoita Evertag pilvessäsi olevaan JPG/PNG-tiedostoon.<br><br>
 
-Hallitse tallennetun kuvan laatua kohdasta **Asetukset → Äänisiritemuokkain → Albumikansikuvan skaalaus** — Pieni / Keskikokoinen / Suuri / Erittäin suuri tai 'Poissa käytöstä' (Premium) alkuperäiskoon säilyttämiseksi.<br><br>
+Hallitse tallennetun kuvan laatua kohdasta **Asetukset → Äänitunnisteiden muokkain → Albumikansikuvan skaalaus** — Pieni / Keskikokoinen / Suuri / Erittäin suuri tai 'Poistettu käytöstä' (Premium) alkuperäiskoon säilyttämiseksi.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka löydän puuttuvan albumikansikuvan automaattisesti?" closed="true" %}}
-Napauta **Hae albumikansikuva** -painiketta kansikuvan alla tagieditorissa. Evertag käyttää raidan nykyistä artisti- ja albumimetatietoa löytääkseen sopivan kansikuvataiteen verkosta.<br><br>
+Napauta **Etsi albumin kansikuvaa** -painiketta kansikuvan alla tagieditorissa. Evertag käyttää raidan nykyistä artisti- ja albumimetatietoa löytääkseen sopivan kansikuvataiteen verkosta.<br><br>
 
 Kun hakutulokset näkyvät, paina pitkään haluamaasi kuvaa ja valitse järjestelmävalikosta **Tallenna kuviin**. Palaa Evertagiin, napauta **kameran kuvaketta** kansikuvassa, valitse **Kuvat-kirjasto** ja valitse tallennettu kuva — kansi lisätään tiedostoon. Albumikansikuvan tallenna -painike (saman valikon alla) antaa sinun myös varmuuskopioida nykyisen kansikuvan Asiakirjat-kansioon myöhempää käyttöä varten.<br><br>
 
-Jos 'Hae albumikansikuva' -painike ei ole näkyvissä, ota se käyttöön kohdasta **Asetukset → Äänisiritemuokkain → Painikkeet päänäytöllä**.<br><br>
+Jos 'Etsi albumin kansikuvaa' -painike ei ole näkyvissä, ota se käyttöön kohdasta **Asetukset → Äänitunnisteiden muokkain → Painikkeet päänäytössä**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Käyttääkö Evertag MusicBrainzia?" closed="true" %}}
 Kyllä. Evertag-sovelluksen automaattiset ja manuaaliset tagihaut perustuvat **MusicBrainz**-tietokantaan — yhteen suurimmista avoimen lähdekoodin musiikkimetatietoprojekteista, jossa on yli 50 miljoonaa raitaa.<br><br>
 
 Kaksi hakuprosessia on saatavilla tagieditorin alatyökalupalkista:<br>
-• **Automaattinen äänisiritteiden haku** — parhaan vastaavuuden haku olemassa olevilla artisti- / albumi- / nimikemetatiedoilla.<br>
-• **Manuaalinen äänisiritteiden haku** — valitse albumi, kappale ja tarkka sovellettavien kenttien joukko.<br><br>
+• **Etsi äänitunnisteet automaattisesti** — parhaan vastaavuuden haku olemassa olevilla artisti- / albumi- / nimikemetatiedoilla.<br>
+• **Äänitunnisteiden manuaalinen haku** — valitse albumi, kappale ja tarkka sovellettavien kenttien joukko.<br><br>
 
 Voit myös tallentaa MusicBrainz-tunnuksia suoraan: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID ja paljon muuta (katso [Tagikentän kartoitus](/docs/guide/evertag/evertag-tag-field-mappings/) -viite). Nämä tunnukset antavat muille MusicBrainz-yhteensopiville sovelluksille (Picard, MusicBrainz Browser, Roon, Plex) ristiviitata raitojasi luotettavasti.<br><br>
 {{% /ls-details %}}
@@ -298,11 +298,11 @@ Voit myös tallentaa MusicBrainz-tunnuksia suoraan: Album ID, Album Artist ID, A
 Lyriikat löytyvät **laajennetusta tagieditorista**. Tässä on nopea polku:<br><br>
 
 1. Napauta tiedostoa avataksesi tagieditorin.<br>
-2. Napauta **Näytä laajennetut tagit** ottaaksesi käyttöön täydellisen kenttäjoukon.<br>
+2. Napauta **Näytä laajennetut tunnisteet** ottaaksesi käyttöön täydellisen kenttäjoukon.<br>
 3. Selaa **Synkronoimattomat lyriikat** -osioon ja napauta kenttää.<br>
 4. Napauta **Lisää uusi sivu** — jokaisella lyriikoiden sivulla on oma **Kieli** ja **Kuvaus**, joten yhdellä raidalla voi olla useita käännöksiä.<br>
 5. Liitä **Teksti**-kenttään tavallisia lyriikoita tai **LRC-muotoisia (aikaleimattuja) lyriikoita** — paikkamerkki näyttää esimerkin.<br>
-6. Napauta **Valmis** jokaisessa näytössä, sitten **Tallentaa** kirjoittaaksesi lyriikat äänitiedostoon.<br><br>
+6. Napauta **Valmis** jokaisessa näytössä, sitten **Tallenna** kirjoittaaksesi lyriikat äänitiedostoon.<br><br>
 
 **Etkö halua kirjoittaa niitä?** Lyriikoiden muokkaimessa on yhden napautuksen **hakupikakuvakkeet** suosituimpiin lyriikoiden tietokantoihin — esitäytetty nykyisen raidan artistilla ja nimikkeellä:<br>
 • **Lrclib** — paras lähde **ajoitetuille (LRC) lyriikoille**.<br>
@@ -325,10 +325,10 @@ Itseavun vastauksiin katso [Käyttöopas](/docs/guide/evertag/), [Kuinka-artikke
 Sovelluksen poistaminen iOS:lta, iPadOS:lta tai macOS:lta poistaa **kaikki** Evertag-sovelluksen luomat tiedostot, mukaan lukien ladatut kappaleet, välimuistissa olevat pikkukuvat, albumikansikuvat, asetukset, pääsykoodi ja yhdistettyjen pilitilien todennustunnukset.<br><br>
 
 Jos haluat mieluummin pitää sovelluksen mutta vapauttaa tilaa poistamatta sitä:<br>
-• **Asetukset → Tiedostonhallinta → Pikkukuvat tiedostoille → Poista kaikki** — poistaa välimuistissa olevat pikkukuvat.<br>
-• **Asetukset → Tiedostonhallinta → Poista väliaikaiset tiedostot** — tyhjentää välimuistikansion.<br>
-• Avaa **Paikalliset tiedostot → Lataukset** ja poista yksittäiset tiedostot tai kansiot, joita et enää tarvitse.<br>
-• Katkaise pilitilien yhteydet **Yhteydet**-näytöltä poistaaksesi niiden todennustunnukset.<br><br>
+• **Asetukset → Tiedostonhallinta → Pikkukuvien tallennus → Poista kaikki** — poistaa välimuistissa olevat pikkukuvat.<br>
+• **Asetukset → Tiedostonhallinta → Väliaikaiset tiedostot → Poista kaikki** — tyhjentää välimuistikansion.<br>
+• Avaa **Tiedostot → Lataukset** ja poista yksittäiset tiedostot tai kansiot, joita et enää tarvitse.<br>
+• Katkaise pilitilien yhteydet **Tiedostot**-välilehdeltä poistaaksesi niiden todennustunnukset.<br><br>
 
 Pilven tiedostoja ei koskaan poisteta Evertag-sovellusta asennettaessa — ne pysyvät pilvipalveluntarjoajan palvelimilla ja ovat käytettävissä mistä tahansa verkkoasiakasohjelmasta.<br><br>
 {{% /ls-details %}}

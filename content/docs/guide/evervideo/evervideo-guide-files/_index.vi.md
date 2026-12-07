@@ -28,7 +28,7 @@ Tab Tệp được chia thành các phần rõ ràng xuất hiện theo thứ t�
 - **Tệp trong ứng dụng này** — nội dung trong thư mục Documents được sandbox của Evervideo.
 - **Tệp trên iPhone / iPad / Mac này** — video ở nơi khác trên thiết bị của bạn, được hiển thị qua trình chọn tệp hệ thống.
 - **Lưu trữ đám mây** — mọi tài khoản đám mây, NAS và máy chủ phương tiện bạn đã kết nối.
-- **Thiết bị có sẵn** — máy chủ và ổ đĩa được tự động phát hiện qua Bonjour / mDNS trên mạng cục bộ của bạn.
+- **Mạng cục bộ** — **Thiết bị có sẵn** liệt kê các máy chủ và ổ đĩa được tự động phát hiện qua Bonjour / mDNS trên mạng cục bộ của bạn.
 
 Ở góc trên bên phải màn hình Tệp có nút Truyền tải (biểu tượng mũi tên quay). Nhấn vào đó để mở Hàng đợi truyền tải nơi bạn theo dõi mọi lượt tải xuống và tải lên từ tất cả các nguồn của mình.
 
@@ -46,9 +46,9 @@ Phần Lưu trữ đám mây của tab Tệp là nơi tồn tại mọi tài kho
 
 - Mở tab **Tệp**.
 - Cuộn đến phần **Lưu trữ đám mây**.
-- Nhấn **Kết nối với lưu trữ đám mây** từ menu.
+- Nhấn **Kết nối một dịch vụ lưu trữ đám mây** từ menu.
 - Chọn dịch vụ lưu trữ đám mây từ danh sách.
-- Nhập thông tin đăng nhập trên trang ủy quyền chính thức do nhà cung cấp đám mây cung cấp, sau đó nhấn **Hoàn tất**.
+- Nhập thông tin đăng nhập trên trang ủy quyền chính thức do nhà cung cấp đám mây cung cấp, sau đó nhấn **Xong**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Kết nối dịch vụ lưu trữ đám mây trong Evervideo" image="/docs/guide/evervideo/img/evervideo-connect-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Nếu gặp sự cố, hãy kiểm tra kết nối internet và thông tin đăn
 
 ## Dịch vụ lưu trữ đám mây, máy chủ phương tiện và giao thức được hỗ trợ
 
-Evervideo hỗ trợ một phạm vi nguồn video cực kỳ rộng. Tất cả những gì dưới đây đều hoạt động từ một quy trình Kết nối với lưu trữ đám mây duy nhất.
+Evervideo hỗ trợ một phạm vi nguồn video cực kỳ rộng. Tất cả những gì dưới đây đều hoạt động từ một quy trình Kết nối một dịch vụ lưu trữ đám mây duy nhất.
 
 **Lưu trữ đám mây cá nhân:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo hỗ trợ một phạm vi nguồn video cực kỳ rộng. Tất cả
 
 **Lưu trữ đối tượng tương thích S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces và bất kỳ endpoint S3 API nào khác.
 
-**Thư viện cục bộ trên thiết bị:** thư viện Photos (tất cả video, ghi màn hình, ảnh album) và thư viện ứng dụng Music (Album, Thể loại, Danh sách phát) — cả hai đều hiển thị bên trong Thư viện phương tiện để bạn không phải sao chép gì.
+**Thư viện cục bộ trên thiết bị:** thư viện Photos (tất cả video, ghi màn hình, ảnh album) và Thư viện iTunes (Album, Thể loại, Danh sách phát) — cả hai đều hiển thị bên trong Thư viện để bạn không phải sao chép gì.
 
-**Khám phá mạng cục bộ:** phần Thiết bị có sẵn tự động liệt kê mọi dịch vụ Bonjour / mDNS trên mạng Wi-Fi của bạn — máy chủ Plex, Jellyfin, Emby, Synology, QNAP, router AirPort với ổ đĩa gắn kèm, Apple Time Capsule — để bạn có thể nhấn để kết nối mà không cần nhập địa chỉ IP.
+**Khám phá mạng cục bộ:** Thiết bị có sẵn trong phần Mạng cục bộ tự động liệt kê mọi dịch vụ Bonjour / mDNS trên mạng Wi-Fi của bạn — máy chủ Plex, Jellyfin, Emby, Synology, QNAP, router AirPort với ổ đĩa gắn kèm, Apple Time Capsule — để bạn có thể nhấn để kết nối mà không cần nhập địa chỉ IP.
 
 Mỗi kết nối sử dụng SDK chính thức hoặc giao thức mở của dịch vụ, với ủy quyền dựa trên OAuth khi được hỗ trợ. Bạn có thể kết nối nhiều tài khoản của cùng một dịch vụ (ví dụ: hai tài khoản Google Drive, hoặc cả máy chủ Plex và Jellyfin) và duyệt chúng cạnh nhau trong phần Lưu trữ đám mây.
 
@@ -106,11 +106,11 @@ Bạn có thể kết nối máy tính, NAS cá nhân hoặc thiết bị mạng
 
 ### Kết nối với máy tính bằng SMB
 
-- Nhấn **Kết nối với lưu trữ đám mây → SMB**.
+- Nhấn **Kết nối một dịch vụ lưu trữ đám mây → SMB**.
 - Nhập địa chỉ IP của máy tính và tên thư mục chia sẻ theo định dạng `smb://computer-ip-address/shared-folder-name`.
-- Chọn phiên bản giao thức: **Auto**, **SMB1** hoặc **SMB2**.
+- Chọn phiên bản giao thức: **Tự động**, **SMB1** hoặc **SMB2**.
 - Nhập thông tin đăng nhập và mật khẩu (nếu cần).
-- Nhấn **Hoàn tất**.
+- Nhấn **Xong**.
 
 Nếu kết nối thành công, chia sẻ xuất hiện trong phần Lưu trữ đám mây. Hướng dẫn đầy đủ về cách kết nối Mac hoặc PC bằng SMB có sẵn [tại đây](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -126,37 +126,37 @@ Chia sẻ thư viện phương tiện nằm trên Windows PC hoặc NAS của b�
 
 ### Kết nối bằng FTP, FTPS hoặc SFTP
 
-Evervideo cũng hỗ trợ các giao thức truyền tệp cổ điển. Để kết nối máy chủ qua FTP hoặc FTPS, nhấn Kết nối với lưu trữ đám mây → FTP, nhập URL host dạng `ftp://server-name` (hoặc `ftps://server-name` cho kết nối được mã hóa), cung cấp thông tin đăng nhập và mật khẩu, sau đó nhấn Hoàn tất. Với SFTP (SSH File Transfer Protocol), chọn SFTP và cung cấp mật khẩu hoặc cặp khóa SSH.
+Evervideo cũng hỗ trợ các giao thức truyền tệp cổ điển. Để kết nối máy chủ qua FTP hoặc FTPS, nhấn Kết nối một dịch vụ lưu trữ đám mây → FTP, nhập URL host dạng `ftp://server-name` (hoặc `ftps://server-name` cho kết nối được mã hóa), cung cấp thông tin đăng nhập và mật khẩu, sau đó nhấn Xong. Với SFTP (SSH File Transfer Protocol), chọn SFTP và cung cấp mật khẩu hoặc cặp khóa SSH.
 
 ### Kết nối với chia sẻ NFS
 
-Evervideo bao gồm hỗ trợ NFS (Network File System) — tiện lợi cho các máy chủ Linux, máy chủ BSD và thiết bị NAS thích hiển thị thư viện video qua NFS thay vì SMB. Chọn NFS trong menu Kết nối với lưu trữ đám mây, nhập địa chỉ máy chủ và đường dẫn xuất, rồi nhấn Hoàn tất.
+Evervideo bao gồm hỗ trợ NFS (Network File System) — tiện lợi cho các máy chủ Linux, máy chủ BSD và thiết bị NAS thích hiển thị thư viện video qua NFS thay vì SMB. Chọn NFS trong menu Kết nối một dịch vụ lưu trữ đám mây, nhập địa chỉ máy chủ và đường dẫn xuất, rồi nhấn Xong.
 
 ## Kết nối Plex Media Server
 
-Evervideo có thể kết nối trực tiếp với Plex Media Server và duyệt thư viện Phim, Chương trình TV và Video gia đình của bạn. Nhấn Kết nối với lưu trữ đám mây → Plex, đăng nhập bằng tài khoản Plex, chọn máy chủ, và thư viện xuất hiện cạnh các dịch vụ đám mây của bạn. Các máy chủ Plex trên cùng mạng cục bộ cũng được phát hiện tự động trong phần Thiết bị có sẵn.
+Evervideo có thể kết nối trực tiếp với Plex Media Server và duyệt thư viện Phim, Chương trình TV và Video gia đình của bạn. Nhấn Kết nối một dịch vụ lưu trữ đám mây → Plex, đăng nhập bằng tài khoản Plex, chọn máy chủ, và thư viện xuất hiện cạnh các dịch vụ đám mây của bạn. Các máy chủ Plex trên cùng mạng cục bộ cũng được phát hiện tự động trong Mạng cục bộ → Thiết bị có sẵn.
 
 ## Kết nối máy chủ Jellyfin hoặc Emby
 
-Cả Jellyfin (mã nguồn mở) và Emby (thương mại) đều hoạt động natively trong Evervideo. Nhấn Kết nối với lưu trữ đám mây → Jellyfin hoặc Emby, nhập URL máy chủ (thường là `http://server-ip:8096`) và thông tin đăng nhập, và thư viện của bạn đã sẵn sàng để phát trực tuyến.
+Cả Jellyfin (mã nguồn mở) và Emby (thương mại) đều hoạt động natively trong Evervideo. Nhấn Kết nối một dịch vụ lưu trữ đám mây → Jellyfin hoặc Emby, nhập URL máy chủ (thường là `http://server-ip:8096`) và thông tin đăng nhập, và thư viện của bạn đã sẵn sàng để phát trực tuyến.
 
 ## Kết nối máy chủ Subsonic hoặc Navidrome
 
-Evervideo hỗ trợ Subsonic API, nghĩa là nó hoạt động với Subsonic, Navidrome và mọi máy chủ tương thích Subsonic khác — bao gồm Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) và Ampache. Nhấn Kết nối với lưu trữ đám mây → Subsonic, nhập URL máy chủ và thông tin đăng nhập, và thư viện xuất hiện trong phần Lưu trữ đám mây.
+Evervideo hỗ trợ Subsonic API, nghĩa là nó hoạt động với Subsonic, Navidrome và mọi máy chủ tương thích Subsonic khác — bao gồm Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) và Ampache. Nhấn Kết nối một dịch vụ lưu trữ đám mây → Subsonic, nhập URL máy chủ và thông tin đăng nhập, và thư viện xuất hiện trong phần Lưu trữ đám mây.
 
 ## Kết nối luồng RTSP (Camera IP, TV trực tiếp, IPTV)
 
-Evervideo có hỗ trợ RTSP native, vì vậy bạn có thể trỏ nó đến bất kỳ nguồn RTSP nào — camera an ninh, camera chuông cửa, nhà cung cấp IPTV, camera theo dõi trẻ, nguồn phát sóng — và Evervideo sẽ kéo và giải mã luồng trực tiếp. Nhấn Liên kết trực tuyến → Thêm liên kết, dán URL đầy đủ (`rtsp://camera-ip:port/stream-path`), cung cấp thông tin đăng nhập và mật khẩu nếu cần, rồi nhấn Hoàn tất.
+Evervideo có hỗ trợ RTSP native, vì vậy bạn có thể trỏ nó đến bất kỳ nguồn RTSP nào — camera an ninh, camera chuông cửa, nhà cung cấp IPTV, camera theo dõi trẻ, nguồn phát sóng — và Evervideo sẽ kéo và giải mã luồng trực tiếp. Nhấn Liên kết trực tuyến → Thêm liên kết, dán URL đầy đủ (`rtsp://camera-ip:port/stream-path`), cung cấp thông tin đăng nhập và mật khẩu nếu cần, rồi nhấn Xong.
 
 ## Kết nối với lưu trữ đối tượng tương thích S3
 
-Đối với người tự lưu trữ và người dùng cao cấp sử dụng lưu trữ đối tượng đám mây, Evervideo bao gồm một connector tương thích S3. Nhấn Kết nối với lưu trữ đám mây → Lưu trữ S3, sau đó nhập URL endpoint, vùng, khóa truy cập, khóa bí mật và tên bucket. Điều này hoạt động với AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces và bất kỳ endpoint S3 API nào khác.
+Đối với người tự lưu trữ và người dùng cao cấp sử dụng lưu trữ đối tượng đám mây, Evervideo bao gồm một connector tương thích S3. Nhấn Kết nối một dịch vụ lưu trữ đám mây → Lưu trữ S3, sau đó nhập URL endpoint, vùng, khóa truy cập, khóa bí mật và tên bucket. Điều này hoạt động với AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces và bất kỳ endpoint S3 API nào khác.
 
 ## Thiết bị có sẵn
 
 Phần này hiển thị mọi thiết bị trên mạng cục bộ của bạn mà bạn có thể kết nối từ Evervideo qua khám phá Bonjour / mDNS — máy chủ Plex, Jellyfin, Emby, Synology, QNAP, router AirPort với ổ đĩa gắn kèm, Apple Time Capsule, v.v. Để thiết lập kết nối:
 
-- Cuộn đến phần Thiết bị có sẵn trong tab Tệp.
+- Cuộn đến phần Mạng cục bộ trong tab Tệp và nhấn Thiết bị có sẵn.
 - Nhấn vào thiết bị bạn muốn kết nối.
 - Nếu cần, nhập thông tin đăng nhập để hoàn tất kết nối.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive cho phép bạn truyền tệp không dây từ máy tính sang thi�
 
 ### Bật Wi-Fi Drive
 
-- Trong tab Tệp, cuộn đến Lưu trữ đám mây → Kết nối qua Wi-Fi để mở màn hình chính Wi-Fi Drive.
+- Trong tab Tệp, cuộn đến Máy tính → Kết nối bằng Wi-Fi để mở màn hình chính Wi-Fi Drive.
 - (Tùy chọn) Đặt tên người dùng và mật khẩu cho máy chủ web nhúng.
 - Nhấn Bắt đầu Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes File Sharing (nay là Finder File Sharing trên macOS Catalina và mới 
 
 ## Kết nối ổ USB Flash hoặc thẻ SD
 
-Cắm ổ USB hoặc thẻ SD vào iPhone, iPad hoặc Mac qua bộ chuyển đổi Lightning-to-USB / USB-C hoặc đầu đọc thẻ. Mở Tệp → Tệp trên iPhone này → Mở thư mục, điều hướng đến ổ đĩa và chọn tệp video hoặc thư mục. Evervideo phát tệp trực tiếp từ ổ đĩa mà không cần sao chép vào bộ nhớ trong — tiện lợi cho thư viện 4K rất lớn.
+Cắm ổ USB hoặc thẻ SD vào iPhone, iPad hoặc Mac qua bộ chuyển đổi Lightning-to-USB / USB-C hoặc đầu đọc thẻ. Mở Tệp → Tệp trên iPhone này → Mở các thư mục..., điều hướng đến ổ đĩa và chọn tệp video hoặc thư mục. Evervideo phát tệp trực tiếp từ ổ đĩa mà không cần sao chép vào bộ nhớ trong — tiện lợi cho thư viện 4K rất lớn.
 
 ## Duyệt thư mục trong các bộ nhớ đã kết nối
 
@@ -232,10 +232,10 @@ Thư mục Documents là gốc của mọi thứ bên trong Tệp trong ứng d�
 
 Phần này hiển thị các video nằm trên thiết bị của bạn nhưng trong các ứng dụng khác. Bạn có thể nhập chúng vào Evervideo bằng trình chọn tệp hệ thống:
 
-- Nhấn Mở tệp… để chọn các tệp cụ thể.
-- Nhấn Mở thư mục… để chọn toàn bộ thư mục.
+- Nhấn Mở các tệp... để chọn các tệp cụ thể.
+- Nhấn Mở các thư mục... để chọn toàn bộ thư mục.
 
-Bạn cũng có thể sử dụng Kết nối thư mục để tạo liên kết đến thư mục trên thiết bị với quyền truy cập đọc / ghi — hoàn hảo để làm việc với thư mục trên iCloud Drive hoặc ổ USB gắn kèm mà không cần sao chép bất cứ thứ gì.
+Bạn cũng có thể sử dụng Kết nối một thư mục để tạo liên kết đến thư mục trên thiết bị với quyền truy cập đọc / ghi — hoàn hảo để làm việc với thư mục trên iCloud Drive hoặc ổ USB gắn kèm mà không cần sao chép bất cứ thứ gì.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tệp trên thiết bị này trong Evervideo" image="/docs/guide/evervideo/img/evervideo-files-on-this-device.webp" >}}
@@ -255,9 +255,9 @@ Trong tab Tệp bạn sẽ thấy một số thư mục đặc biệt mà Evervi
 Thanh công cụ trên cùng, nằm dưới thanh điều hướng, cung cấp một số hành động bạn có thể hiển thị hoặc ẩn bằng cử chỉ vuốt xuống:
 
 - **Tìm kiếm** — thực hiện tìm kiếm trong thư mục hoặc phần hiện tại.
-- **Tiếp tục phát** — nếu được bật trong cài đặt, khôi phục hàng đợi trình phát và vị trí video cuối cùng cho thư mục hiện tại.
+- **Tiếp tục phát lại** — nếu được bật trong cài đặt, khôi phục hàng đợi trình phát và vị trí video cuối cùng cho thư mục hiện tại.
 - **Phát tất cả** — quét thư mục hiện tại và các thư mục con và thêm tệp vào hàng đợi trình phát.
-- **Phát ngẫu nhiên** — giống Phát tất cả, nhưng xáo trộn trước khi thêm.
+- **Xáo trộn tất cả** — giống Phát tất cả, nhưng xáo trộn trước khi thêm.
 
 ## Tùy chọn thư mục
 
@@ -273,7 +273,7 @@ Khi bạn mở thư mục, nhấn nút **«...»** ở góc trên bên phải đ
 
 ## Chế độ chọn
 
-Nhấn **«...»** ở góc trên bên phải và chọn **Chọn** để vào chế độ chọn. Hộp kiểm xuất hiện bên cạnh mọi tệp và thư mục. Nhấn để chọn một hoặc nhiều mục, sau đó thực hiện các hành động hàng loạt: Phát tiếp theo, Phát sau, Thêm vào thư viện phương tiện, Thêm vào danh sách phát, Sao chép, Tải lên, Di chuyển, Đổi tên hoặc Xóa.
+Nhấn **«...»** ở góc trên bên phải và chọn **Chọn** để vào chế độ chọn. Hộp kiểm xuất hiện bên cạnh mọi tệp và thư mục. Nhấn để chọn một hoặc nhiều mục, sau đó thực hiện các hành động hàng loạt: Phát tiếp theo, Phát sau, Thêm vào thư viện, Thêm vào danh sách phát, Sao chép, Tải lên, Di chuyển, Đổi tên hoặc Xóa.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Chế độ chọn trong trình quản lý tệp Evervideo" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -287,15 +287,14 @@ Nhấn biểu tượng **«...»** gần tiêu đề tệp để hiển thị me
 
 - **Phát tiếp theo** — chèn tệp vào đầu hàng đợi trình phát.
 - **Phát sau** — thêm tệp vào cuối hàng đợi trình phát.
-- **Thêm vào thư viện phương tiện** — kết hợp tệp vào thư viện phương tiện, được sắp xếp theo Album và Thể loại.
+- **Thêm vào thư viện** — kết hợp tệp vào thư viện phương tiện, được sắp xếp theo Album và Thể loại.
 - **Thêm vào danh sách phát** — thêm tệp vào danh sách phát hiện có hoặc tạo danh sách phát mới.
-- **Chỉnh sửa thẻ** — mở trình chỉnh sửa thẻ tích hợp để sửa đổi siêu dữ liệu. Đối với tệp trực tuyến, tệp được tải xuống tạm thời, chỉnh sửa rồi tải lên lại sau khi bạn xác nhận.
-- **Thêm vào yêu thích** — thêm tệp vào danh sách yêu thích để truy cập nhanh.
+- **Thêm vào danh sách yêu thích** — thêm tệp vào danh sách yêu thích để truy cập nhanh.
 - **Tải xuống** — tải tệp hoặc thư mục về thiết bị để sử dụng ngoại tuyến.
 - **Đổi tên** — đổi tên tệp trực tiếp trên bộ nhớ từ xa.
 - **Di chuyển** — di chuyển tệp đến thư mục khác trong lưu trữ đám mây.
 - **Thêm vào kho lưu trữ** — đóng gói tệp vào một tệp ZIP duy nhất (tính năng Premium).
-- **Mở bằng** — xuất tệp sang ứng dụng tương thích khác qua trang chia sẻ hệ thống.
+- **Mở trong** — xuất tệp sang ứng dụng tương thích khác qua trang chia sẻ hệ thống.
 - **Xóa** — xóa vĩnh viễn tệp. **Hành động này không thể hoàn tác.**
 
 ## Hành động thư mục
@@ -304,9 +303,9 @@ Nhấn biểu tượng **«...»** gần tiêu đề tệp để hiển thị me
 
 - **Phát tất cả** — thay thế hàng đợi trình phát hiện tại bằng mọi video trong thư mục.
 - **Phát tiếp theo / Phát sau** — thêm toàn bộ thư mục vào hàng đợi.
-- **Thêm vào thư viện phương tiện** — kết hợp nội dung thư mục vào thư viện phương tiện.
+- **Thêm vào thư viện** — kết hợp nội dung thư mục vào thư viện phương tiện.
 - **Thêm vào danh sách phát** — thêm toàn bộ thư mục vào danh sách phát.
-- **Thêm vào yêu thích** — thêm thư mục vào yêu thích.
+- **Thêm vào danh sách yêu thích** — thêm thư mục vào yêu thích.
 - **Bật chế độ ngoại tuyến** — ngoài việc tải xuống đơn giản, tính năng này liên tục theo dõi thư mục để tìm tệp mới và tự động tải xuống khi chúng xuất hiện trực tuyến.
 - **Tải xuống** — tải toàn bộ nội dung thư mục về thiết bị để truy cập ngoại tuyến.
 - **Đổi tên / Di chuyển** — đổi tên hoặc di chuyển thư mục trên bộ nhớ từ xa.
@@ -321,7 +320,7 @@ Nhấn biểu tượng **«...»** gần tiêu đề tệp để hiển thị me
   {{< ls-card title="" subtitle="Hàng đợi truyền tệp Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Bạn có thể tạm dừng, tiếp tục, thử lại các lần truyền thất bại, sắp xếp lại các mục để ưu tiên tải xuống cụ thể hoặc hủy chúng riêng lẻ. Bạn cũng có thể điều chỉnh tốc độ hàng đợi truyền (số tác vụ song song tối đa), loại mạng (chỉ Wi-Fi hoặc Wi-Fi + Mạng di động) và truyền tải nền trong Cài đặt → Trình quản lý tệp.
+Bạn có thể tạm dừng, tiếp tục, thử lại các lần truyền thất bại, sắp xếp lại các mục để ưu tiên tải xuống cụ thể hoặc hủy chúng riêng lẻ. Bạn cũng có thể điều chỉnh tốc độ hàng đợi truyền (số tác vụ song song tối đa), loại mạng (chỉ Wi-Fi hoặc Wi-Fi & Dữ liệu Di động) và truyền tải nền trong Cài đặt → Trình quản lý tệp.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Hành động trên hàng đợi truyền tệp Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Chế độ ngoại tuyến là tính năng tiện lợi cho phép bạn xem cá
 
 Khi bạn thêm tệp mới lên máy chủ từ xa, chúng cũng tự động được tải xuống — vì vậy bộ sưu tập ngoại tuyến của bạn luôn cập nhật mà không cần bạn làm gì. Để đồng bộ lại thủ công, nhấn ba chấm ở góc trên bên phải của thư mục ngoại tuyến và chọn Đồng bộ hóa.
 
-Bạn có thể điều chỉnh thời gian chờ đồng bộ hóa trong Cài đặt → Trình quản lý tệp → Thư mục ngoại tuyến đồng bộ hóa → Khoảng thời gian.
+Bạn có thể điều chỉnh thời gian chờ đồng bộ hóa trong Cài đặt → Trình quản lý tệp → Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến.
 
 Hướng dẫn chi tiết có sẵn [tại đây](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Cá nhân hóa
-
-Trong Cài đặt → Cá nhân hóa bạn có thể cấu hình cách tab Tệp được trình bày:
-
-- **Kiểu màn hình tệp** — Menu đơn giản (hiển thị danh sách thư mục trực tiếp) hoặc Menu theo nhóm (nhóm nội dung theo danh mục — Truy cập nhanh, Thư mục đặc biệt, Lưu trữ đám mây, v.v.).

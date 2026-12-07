@@ -186,11 +186,11 @@ Evertag prend en charge deux modes d'édition :
 
 - **Mode par lots**
   - Sélectionnez et modifiez plusieurs fichiers à la fois
-  - Appuyez sur **Modifier plusieurs fichiers simultanément** en bas de l'écran
+  - Appuyez sur **Modifier des fichiers simultanément** en bas de l'écran
 
 ## Mode fichier unique : tags étendus
 
-Pour révéler **plus de 120 tags supplémentaires**, faites défiler jusqu'en bas de l'écran de l'éditeur de tags et appuyez sur **Afficher les tags étendus**.
+Pour révéler **plus de 120 tags supplémentaires**, faites défiler jusqu'en bas de l'écran de l'éditeur de tags et appuyez sur **Afficher les balises étendues**.
 
 Les tags incluent :
 - Tags MusicBrainz
@@ -204,10 +204,10 @@ Les tags incluent :
 Vous pouvez démarrer le mode par lots depuis :
 
 1. **Le gestionnaire de fichiers**
-   - Appuyez sur **Plus d'actions (•••)** > **Sélectionner des fichiers** > **Modifier les tags audio**
+   - Appuyez sur **Plus d'actions (•••)** > **Sélectionner des fichiers** > **Modifier les balises audio**
 
 2. **L'éditeur de tags**
-   - Appuyez sur un fichier > faites défiler vers le bas > appuyez sur **Modifier les fichiers simultanément**
+   - Appuyez sur un fichier > faites défiler vers le bas > appuyez sur **Modifier des fichiers simultanément**
 
 Une fois vos modifications terminées, appuyez sur **Enregistrer**.
 
@@ -282,7 +282,7 @@ Forcez la fermeture de l'application Spotify et rouvrez-la. Spotify met en cache
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je modifier les tags de plusieurs fichiers à la fois ?" closed="true" %}}
-Oui. Evertag prend en charge la modification par lots. Sélectionnez plusieurs fichiers et appuyez sur «Modifier plusieurs fichiers simultanément» pour mettre à jour les tags et illustrations de toutes les pistes sélectionnées en une seule fois.
+Oui. Evertag prend en charge la modification par lots. Sélectionnez plusieurs fichiers et appuyez sur «Modifier des fichiers simultanément» pour mettre à jour les tags et illustrations de toutes les pistes sélectionnées en une seule fois.
 {{% /ls-details %}}
 
 {{% ls-details title="Dois-je copier les fichiers dans le dossier Spotify ?" closed="true" %}}

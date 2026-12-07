@@ -18,7 +18,7 @@ authors:
 
 **摘要：** 本指南展示如何使用三个 Python 脚本将 Wix 博客文章导出为 Markdown：一个设置运行器、一个基于 Selenium 的爬虫和一个由 OpenAI 驱动的 HTML 到 Markdown 转换器。结果是干净、可移植的 Markdown 文件，适用于 Hugo、Jekyll 或任何静态站点生成器。
 
-Wix 不提供原生的博客 Markdown 导出。如果您正在迁移到 Hugo 或 Jekyll 等静态站点生成器，您需要抓取渲染的页面、提取内容并转换。本教程使用 **Python、Selenium、BeautifulSoup** 和 **OpenAI GPT API** 自动化整个过程。
+Wix 不提供原生的博客 Markdown 导出。如果你正在迁移到 Hugo 或 Jekyll 等静态站点生成器，你需要抓取渲染的页面、提取内容并转换。本教程使用 **Python、Selenium、BeautifulSoup** 和 **OpenAI GPT API** 自动化整个过程。
 
 Pipeline 使用三个脚本：
 
@@ -224,7 +224,7 @@ downloads/
 
 ## OpenAI API 密钥设置
 
-将您的 API 密钥保存在脚本目录中名为 `OPENAI_API_KEY.TXT` 的文件中：
+将你的 API 密钥保存在脚本目录中名为 `OPENAI_API_KEY.TXT` 的文件中：
 
 ```text
 sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -255,11 +255,11 @@ Wix 使用 JavaScript 动态渲染内容。标准 HTTP 请求返回空页面。S
 {{% /ls-details %}}
 
 {{% ls-details title="这适用于任何 Wix 博客吗？" closed="true" %}}
-是的。爬虫读取博客 sitemap XML 并处理每个 URL。您只需更新 `parse_blog_sitemap.py` 中的 `SITEMAP_URL` 变量指向您网站的 sitemap。
+是的。爬虫读取博客 sitemap XML 并处理每个 URL。你只需更新 `parse_blog_sitemap.py` 中的 `SITEMAP_URL` 变量指向你网站的 sitemap。
 {{% /ls-details %}}
 
 {{% ls-details title="使用哪个 OpenAI 模型？" closed="true" %}}
-脚本默认使用 GPT-4o。您可以更改 `generate_md.py` 中的 `API_MODEL` 变量来使用其他模型。
+脚本默认使用 GPT-4o。你可以更改 `generate_md.py` 中的 `API_MODEL` 变量来使用其他模型。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用它从 Wix 迁移到 Hugo 吗？" closed="true" %}}

@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**In breve:** Evermusic include sei effetti audio in tempo reale: **Normalizzazione del volume, Compressore, Riverbero, Crossfeed, Delay e Distorsione**. Aprili dal **menu ⋯ (Altro) del lettore > Effetti audio**, oppure da **Impostazioni > Lettore audio > Effetti audio**. Tocca un effetto, attiva il suo interruttore su **ON** (in alto a destra), scegli un **preset** e, se vuoi, apri la **Modalità avanzata** per regolare con precisione i cursori. Ogni effetto funziona in modo indipendente e si applica in tempo reale a tutto ciò che riproduci — file locali, streaming dal cloud e radio internet — senza ricodifica.
+**In breve:** Evermusic include sei effetti audio in tempo reale: **Normalizzazione del volume, Compressor, Reverb, Crossfeed, Delay e Distortion**. Aprili dal **menu ⋯ (Altro) del lettore > Effetti audio**, oppure da **Impostazioni > Lettore audio > Effetti audio**. Tocca un effetto, attiva il suo interruttore su **ON** (in alto a destra), scegli un **preset** e, se vuoi, apri la **Modalità avanzata** per regolare con precisione i cursori. Ogni effetto funziona in modo indipendente e si applica in tempo reale a tutto ciò che riproduci — file locali, streaming dal cloud e radio internet — senza ricodifica.
 
 ## Cosa sono gli effetti audio di Evermusic?
 
@@ -18,13 +18,13 @@ Gli effetti audio cambiano il carattere del suono durante la riproduzione. Everm
 Ci sono sei effetti, e ognuno è **indipendente**: non esiste un unico interruttore principale, quindi puoi usarne uno, alcuni o tutti contemporaneamente:
 
 1. **Normalizzazione del volume** — mantiene ogni brano a un livello di intensità costante.
-2. **Compressore** — livella le parti forti e quelle deboli all'interno di un brano.
-3. **Riverbero** — aggiunge un senso di spazio, da una piccola stanza a una cattedrale.
+2. **Compressor** — livella le parti forti e quelle deboli all'interno di un brano.
+3. **Reverb** — aggiunge un senso di spazio, da una piccola stanza a una cattedrale.
 4. **Crossfeed** — fa suonare le cuffie più simili a veri altoparlanti.
 5. **Delay** — aggiunge un'eco, da uno slap secco a una lunga coda ambientale.
-6. **Distorsione** — aggiunge grinta e carattere lo-fi, per divertimento.
+6. **Distortion** — aggiunge grinta e carattere lo-fi, per divertimento.
 
-Normalizzazione del volume e Compressore riguardano **coerenza e chiarezza**. Riverbero, Delay e Distorsione sono **effetti creativi**. Il Crossfeed è uno strumento di **comfort in cuffia**. Insieme trasformano Evermusic in un piccolo studio in tasca.
+Normalizzazione del volume e Compressor riguardano **coerenza e chiarezza**. Reverb, Delay e Distortion sono **effetti creativi**. Il Crossfeed è uno strumento di **comfort in cuffia**. Insieme trasformano Evermusic in un piccolo studio in tasca.
 
 ## Come aprire gli effetti audio
 
@@ -42,7 +42,7 @@ Ci sono due modi per raggiungere la schermata degli effetti audio.
 2. Tocca **Lettore audio**.
 3. Tocca **Effetti audio**.
 
-In entrambi i casi arrivi all'elenco **Effetti audio**, che mostra tutti e sei gli effetti in questo ordine: **Normalizzazione del volume, Compressore, Riverbero, Crossfeed, Delay, Distorsione**. Tocca uno qualsiasi per aprire il suo editor.
+In entrambi i casi arrivi all'elenco **Effetti audio**, che mostra tutti e sei gli effetti in questo ordine: **Normalizzazione del volume, Compressor, Reverb, Crossfeed, Delay, Distortion**. Tocca uno qualsiasi per aprire il suo editor.
 
 ## Come funziona l'editor di ogni effetto
 
@@ -59,74 +59,74 @@ Le modifiche si salvano automaticamente. Di seguito cosa fa ogni effetto e come 
 
 **Cosa fa:** alcune canzoni sono masterizzate più forte di altre, quindi devi continuare a regolare il volume. La Normalizzazione del volume misura l'intensità percepita reale di ogni brano e lo livella dolcemente verso un target costante, così tutto viene riprodotto più o meno allo stesso volume. Usa lo standard di loudness **EBU R128** di livello broadcast (ITU-R BS.1770), funziona in tempo reale su qualsiasi sorgente e, a differenza di ReplayGain, non richiede **alcun tag di loudness nei tuoi file** e non altera mai l'audio.
 
-**Preset:** Leggero, Standard, Forte e Notte.
+**Preset:** Light, Standard, Strong e Night.
 
 **Controlli avanzati:**
 
-- **Loudness target** — l'intensità verso cui viene livellato ogni brano, mostrata in LUFS. Più alta (ad esempio −14 LUFS) fa suonare tutto più forte nel complesso; più bassa (−23 LUFS) è più tranquilla e calma.
-- **Boost massimo** — limita di quanto un brano silenzioso può essere amplificato, in dB. Valori più alti avvicinano le registrazioni deboli al target.
+- **Target loudness** — l'intensità verso cui viene livellato ogni brano, mostrata in LUFS. Più alta (ad esempio −14 LUFS) fa suonare tutto più forte nel complesso; più bassa (−23 LUFS) è più tranquilla e calma.
+- **Max boost** — limita di quanto un brano silenzioso può essere amplificato, in dB. Valori più alti avvicinano le registrazioni deboli al target.
 
-**Come usarla:** attivala e scegli **Standard** per un'intensità in stile streaming, o **Notte** per un ascolto serale costante e a basso volume. Ottima per le playlist in ordine casuale che mescolano registrazioni vecchie e nuove.
+**Come usarla:** attivala e scegli **Standard** per un'intensità in stile streaming, o **Night** per un ascolto serale costante e a basso volume. Ottima per le playlist in ordine casuale che mescolano registrazioni vecchie e nuove.
 
-## Compressore
+## Compressor
 
 **Cosa fa:** all'interno di una singola canzone, le parti deboli possono essere troppo tenui e quelle forti troppo forti. Il Compressore le avvicina tra loro così l'intero brano è facile da sentire, in auto, durante una corsa o in qualsiasi ambiente rumoroso. È un processore di dinamica completo costruito sull'`AUDynamicsProcessor` di Apple.
 
-**Preset:** Trasparente, Morbido, Standard, Pesante, Voce / Podcast, Vecchie registrazioni, A tarda notte, Dialoghi di film, Adatta streaming e Massima intensità.
+**Preset:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match e Maximum Loudness.
 
 **Controlli avanzati (sette cursori):**
 
-- **Soglia** — il livello a cui inizia la compressione. Più basso comprime di più.
+- **Threshold** — il livello a cui inizia la compressione. Più basso comprime di più.
 - **Headroom** — spazio sopra la soglia prima che si attivi la limitazione dura.
-- **Rapporto di espansione** — con quanta forza i suoni molto deboli (come il rumore di fondo) vengono abbassati.
-- **Soglia di espansione** — il livello sotto il quale inizia quel gating.
-- **Attacco** — quanto velocemente l'effetto reagisce a un picco forte improvviso.
-- **Rilascio** — quanto velocemente lascia andare dopo che la parte forte è passata.
-- **Guadagno master** — boost finale di compensazione applicato dopo l'elaborazione.
+- **Expansion ratio** — con quanta forza i suoni molto deboli (come il rumore di fondo) vengono abbassati.
+- **Expansion threshold** — il livello sotto il quale inizia quel gating.
+- **Attack** — quanto velocemente l'effetto reagisce a un picco forte improvviso.
+- **Release** — quanto velocemente lascia andare dopo che la parte forte è passata.
+- **Master gain** — boost finale di compensazione applicato dopo l'elaborazione.
 
-**Come usarlo:** per l'ascolto generale, attivalo e scegli **Standard**. Scegli **Voce / Podcast** o **Dialoghi di film** per contenuti parlati, **A tarda notte** per l'ascolto silenzioso, o **Massima intensità** per il risultato più forte e uniforme.
+**Come usarlo:** per l'ascolto generale, attivalo e scegli **Standard**. Scegli **Voice / Podcast** o **Movie Dialog** per contenuti parlati, **Late Night** per l'ascolto silenzioso, o **Maximum Loudness** per il risultato più forte e uniforme.
 
-## Riverbero
+## Reverb
 
 **Cosa fa:** fa suonare la musica come se venisse riprodotta in uno spazio reale, con una coda naturale di eco, da una stanza intima a una grande sala o cattedrale. Costruito sull'`AVAudioUnitReverb` di Apple.
 
-**Preset (13):** Stanza piccola, Stanza media, Stanza grande, Sala media, Sala grande, Plate, Camera media, Camera grande, Cattedrale, e diverse varianti di sala e stanza.
+**Preset (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral, e diverse varianti di sala e stanza.
 
 **Controllo avanzato:**
 
 - **Mix** — quanto riverbero mescolare, da 0% (asciutto, suono originale) a 100% (completamente nello spazio scelto).
 
-**Come usarlo:** attivalo, scegli uno spazio (ad esempio **Sala media** per una sensazione calda e ampia) e mantieni il **Mix** moderato: poco fa molto. Usalo per aggiungere aria a registrazioni ravvicinate o "asciutte".
+**Come usarlo:** attivalo, scegli uno spazio (ad esempio **Medium Hall** per una sensazione calda e ampia) e mantieni il **Mix** moderato: poco fa molto. Usalo per aggiungere aria a registrazioni ravvicinate o "asciutte".
 
 ## Crossfeed
 
 **Cosa fa:** in cuffia, i canali sinistro e destro restano completamente separati, il che può far sembrare la musica bloccata dentro la testa, specialmente sui vecchi mix stereo con panning estremo. Il Crossfeed mescola una piccola quantità filtrata di ciascun canale nell'altro, nel modo in cui le tue orecchie sentono naturalmente gli altoparlanti in una stanza, così il suono risulta più naturale e meno affaticante negli ascolti prolungati. È costruito sul noto algoritmo **Bauer stereophonic-to-binaural (bs2b)**.
 
-**Preset (6):** Sottile, Chu Moy, Forte, Jan Meier, Simile ad altoparlanti e Stereo vintage.
+**Preset (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like e Vintage Stereo.
 
 **Controlli avanzati:**
 
 - **Cutoff** — dove il travaso tra i canali inizia ad attenuarsi. Valori più bassi danno un effetto più caldo e pronunciato.
-- **Livello di feed** — quanto di un canale travasa nell'altro. Valori più alti suonano più simili ad altoparlanti.
+- **Feed level** — quanto di un canale travasa nell'altro. Valori più alti suonano più simili ad altoparlanti.
 
-**Come usarlo:** è un effetto per **cuffie**, lascialo disattivato per gli altoparlanti. Attivalo e prova **Chu Moy** o **Jan Meier** (entrambi favoriti dagli audiofili), o **Stereo vintage** per le registrazioni con panning estremo degli anni '60 e '70.
+**Come usarlo:** è un effetto per **cuffie**, lascialo disattivato per gli altoparlanti. Attivalo e prova **Chu Moy** o **Jan Meier** (entrambi favoriti dagli audiofili), o **Vintage Stereo** per le registrazioni con panning estremo degli anni '60 e '70.
 
 ## Delay (Eco)
 
 **Cosa fa:** ripete il suono come un'eco in montagna. Un po' fa sembrare la musica più piena; di più lascia un'eco chiara e ritmica dopo ogni nota. Costruito sull'`AVAudioUnitDelay` di Apple.
 
-**Preset (10):** Slapback, Doubler, Eco breve, Standard, Tape Echo, Eco brillante, Eco lunga, Dub, Spazioso e Ambient.
+**Preset (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious e Ambient.
 
 **Controlli avanzati:**
 
-- **Tempo di delay** — la pausa tra il suono originale e la sua eco. Breve è uno slap secco; lungo è una ripetizione chiara.
+- **Delay time** — la pausa tra il suono originale e la sua eco. Breve è uno slap secco; lungo è una ripetizione chiara.
 - **Feedback** — quante volte l'eco si ripete prima di svanire.
-- **Tono** — filtra la brillantezza fuori dall'eco per un suono più caldo, simile al nastro.
+- **Tone** — filtra la brillantezza fuori dall'eco per un suono più caldo, simile al nastro.
 - **Mix** — quanta eco mescolare.
 
 **Come usarlo:** attivalo e inizia con **Slapback** o **Tape Echo** per una profondità sottile, o **Ambient** e **Dub** per code lunghe e spaziose.
 
-## Distorsione
+## Distortion
 
 **Cosa fa:** fa suonare la musica ruvida e grintosa, come un altoparlante rotto o una trasmissione lo-fi. È un effetto creativo e divertente più che uno strumento di fedeltà, quindi usalo con parsimonia. Costruito sull'`AVAudioUnitDistortion` di Apple.
 
@@ -141,7 +141,7 @@ Le modifiche si salvano automaticamente. Di seguito cosa fa ogni effetto e come 
 
 ## Come sono realizzati gli effetti
 
-Gli effetti di Evermusic funzionano all'interno di una moderna catena di elaborazione **AVAudioEngine**. Ogni effetto è un nodo audio nativo collocato nel percorso del segnale, ed è attivo solo quando lo accendi; altrimenti è bypassato a costo zero. Riverbero, Delay e Distorsione usano le audio unit integrate di Apple (`AVAudioUnitReverb`, `AVAudioUnitDelay`, `AVAudioUnitDistortion`); il Compressore usa l'`AUDynamicsProcessor` di Apple; il Crossfeed è un nodo personalizzato basato sull'algoritmo open source **bs2b**; e la Normalizzazione del volume è un nodo di loudness **EBU R128** in tempo reale.
+Gli effetti di Evermusic funzionano all'interno di una moderna catena di elaborazione **AVAudioEngine**. Ogni effetto è un nodo audio nativo collocato nel percorso del segnale, ed è attivo solo quando lo accendi; altrimenti è bypassato a costo zero. Reverb, Delay e Distortion usano le audio unit integrate di Apple (`AVAudioUnitReverb`, `AVAudioUnitDelay`, `AVAudioUnitDistortion`); il Compressor usa l'`AUDynamicsProcessor` di Apple; il Crossfeed è un nodo personalizzato basato sull'algoritmo open source **bs2b**; e la Normalizzazione del volume è un nodo di loudness **EBU R128** in tempo reale.
 
 Poiché gli effetti fanno parte del motore di riproduzione stesso, essi:
 
@@ -150,14 +150,14 @@ Poiché gli effetti fanno parte del motore di riproduzione stesso, essi:
 - **Ricordano le tue impostazioni** tra le sessioni, per ogni effetto.
 - Possono essere combinati liberamente, poiché ognuno è indipendente.
 
-Funzionano anche insieme all'**equalizzatore grafico a 10 bande** di Evermusic e alla sua **riproduzione gapless**, così puoi modellare il timbro, livellare l'intensità e mantenere le transizioni senza interruzioni tutto in una volta.
+Funzionano anche insieme all'**equalizzatore grafico a 10 bande** di Evermusic e alla sua **riproduzione senza pause**, così puoi modellare il timbro, livellare l'intensità e mantenere le transizioni senza interruzioni tutto in una volta.
 
 ## Consigli
 
 - **Inizia in modalità Semplice.** Scegli prima un preset; apri la modalità Avanzata solo quando vuoi regolare con precisione.
-- **Meno è meglio** per Riverbero, Delay e Distorsione: mantieni il Mix moderato per risultati musicali.
+- **Meno è meglio** per Reverb, Delay e Distortion: mantieni il Mix moderato per risultati musicali.
 - **Il Crossfeed è per le cuffie**, non per gli altoparlanti.
-- **Normalizzazione del volume + Compressore** insieme danno il risultato più costante e facile da sentire per playlist miste e ascolto in auto.
+- **Normalizzazione del volume + Compressor** insieme danno il risultato più costante e facile da sentire per playlist miste e ascolto in auto.
 - Ogni cursore ha un pulsante di **ripristino** se vuoi tornare al suo valore predefinito.
 
 ## Domande frequenti
@@ -167,7 +167,7 @@ Apri il lettore, tocca il pulsante ⋯ (Altro) e scegli Effetti audio (oppure va
 {{% /ls-details %}}
 
 {{% ls-details title="Quali effetti audio ha Evermusic?" closed="true" %}}
-Sei effetti in tempo reale: Normalizzazione del volume (livellamento loudness EBU R128), Compressore (dinamica), Riverbero (spazio e coda di eco), Crossfeed (imaging naturale in cuffia), Delay (eco) e Distorsione (grinta lo-fi). Ognuno è indipendente e può essere usato da solo o combinato.
+Sei effetti in tempo reale: Normalizzazione del volume (livellamento loudness EBU R128), Compressor (dinamica), Reverb (spazio e coda di eco), Crossfeed (imaging naturale in cuffia), Delay (eco) e Distortion (grinta lo-fi). Ognuno è indipendente e può essere usato da solo o combinato.
 {{% /ls-details %}}
 
 {{% ls-details title="Gli effetti cambiano o danneggiano i miei file audio?" closed="true" %}}
@@ -183,7 +183,7 @@ Il Crossfeed mescola una piccola quantità filtrata di ciascun canale stereo nel
 {{% /ls-details %}}
 
 {{% ls-details title="Cos'è la Normalizzazione del volume e in cosa è diversa da ReplayGain?" closed="true" %}}
-La Normalizzazione del volume mantiene ogni brano a un'intensità costante misurando l'intensità percepita con lo standard EBU R128 e livellando verso un target. A differenza di ReplayGain, non necessita di tag di loudness nei tuoi file e non altera l'audio: funziona dal vivo su qualsiasi sorgente, inclusi streaming dal cloud e radio internet. Preset: Leggero, Standard, Forte e Notte.
+La Normalizzazione del volume mantiene ogni brano a un'intensità costante misurando l'intensità percepita con lo standard EBU R128 e livellando verso un target. A differenza di ReplayGain, non necessita di tag di loudness nei tuoi file e non altera l'audio: funziona dal vivo su qualsiasi sorgente, inclusi streaming dal cloud e radio internet. Preset: Light, Standard, Strong e Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Qual è la differenza tra la modalità Semplice e quella Avanzata?" closed="true" %}}

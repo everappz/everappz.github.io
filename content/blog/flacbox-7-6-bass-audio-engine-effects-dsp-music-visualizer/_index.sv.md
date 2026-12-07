@@ -47,10 +47,10 @@ För dina **lokala filer förskannar Flacbox ditt bibliotek** så att uppspelnin
 
 Fyra förinställningar täcker de vanliga fallen:
 
-- **Lätt** — mild utjämning (mål −20 LUFS, upp till +6 dB lyft).
+- **Light** — mild utjämning (mål −20 LUFS, upp till +6 dB lyft).
 - **Standard** — standardläget, strömningsliknande ljudstyrka (mål −16 LUFS, upp till +12 dB lyft för tysta spår).
-- **Stark** — aggressiv matchning för mycket blandade bibliotek (mål −14 LUFS, upp till +18 dB).
-- **Natt** — tystare och konsekvent för lågvolymslyssning på kvällen (mål −23 LUFS).
+- **Strong** — aggressiv matchning för mycket blandade bibliotek (mål −14 LUFS, upp till +18 dB).
+- **Night** — tystare och konsekvent för lågvolymslyssning på kvällen (mål −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Ny svit av ljudeffekter
 
@@ -64,7 +64,7 @@ Flacbox 7.6 lägger till en svit med **elva ljudeffekter i realtid** som du kan 
 - **Phaser** — en mjuk, virvlande rörelse över frekvensspektrumet.
 - **Auto-wah** — ett envelopstyrt filtersvep som reagerar på musikens dynamik.
 - **Distortion** — från subtil värme och kornighet till full lo-fi-karaktär.
-- **Kompressor** — jämnar ut höga och tysta partier för ett mer kontrollerat, framträdande ljud.
+- **Compressor** — jämnar ut höga och tysta partier för ett mer kontrollerat, framträdande ljud.
 - **Stereorotation** — flyttar ljudet runt i stereofältet för en rymlig, rörlig bild.
 - **Crossfeed** — blandar in lite av varje kanal i den andra så att hårt panorerade inspelningar låter **mer naturliga i hörlurar**, närmare hur du hör riktiga högtalare i ett rum.
 
@@ -88,8 +88,8 @@ De 14 DSP-filtren i realtid är:
 10. **Bit crusher** — avsiktlig lo-fi, retro digital karaktär.
 11. **Tremolo** — rytmisk volymmodulering.
 12. **Delay** — ett eko på DSP-nivå som du kan placera var som helst i kedjan.
-13. **Ringmodulator** — metalliska, klockliknande, experimentella texturer.
-14. **Stereobredd** — smalna av eller bredda stereobilden.
+13. **Ring modulator** — metalliska, klockliknande, experimentella texturer.
+14. **Stereo width** — smalna av eller bredda stereobilden.
 
 Tillsammans med [10-bands-equalizern](#refreshed-design) och [effektsviten](#new-audio-effects-suite) förvandlar DSP-processorn Flacbox till en riktig **mobil ljudarbetsstation** för ditt förlustfria bibliotek.
 
@@ -152,7 +152,7 @@ Flacbox förblir en hi-res- och förlustfri spelare som hanterar **FLAC, DSD, AP
 {{% /ls-details %}}
 
 {{% ls-details title="Hur fungerar automatisk volymutjämning i Flacbox?" closed="true" %}}
-Flacbox 7.6 använder **EBU R128-ljudstyrkemätning** (ITU-R BS.1770-standarden) för att hålla spår från olika album på en konsekvent upplevd volym, så att du inte behöver justera volymen mellan låtarna. För **lokala filer förskannas ditt bibliotek** så att uppspelningen öppnas redan utjämnad — det är ingen fördröjning medan appen mäter ljudstyrkan efter att ett spår har startat. Fyra förinställningar finns tillgängliga — **Lätt** (−20 LUFS), **Standard** (−16 LUFS), **Stark** (−14 LUFS) och **Natt** (−23 LUFS) — och det fungerar över blandade bibliotek, samlingar och blandningssessioner.
+Flacbox 7.6 använder **EBU R128-ljudstyrkemätning** (ITU-R BS.1770-standarden) för att hålla spår från olika album på en konsekvent upplevd volym, så att du inte behöver justera volymen mellan låtarna. För **lokala filer förskannas ditt bibliotek** så att uppspelningen öppnas redan utjämnad — det är ingen fördröjning medan appen mäter ljudstyrkan efter att ett spår har startat. Fyra förinställningar finns tillgängliga — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) och **Night** (−23 LUFS) — och det fungerar över blandade bibliotek, samlingar och blandningssessioner.
 {{% /ls-details %}}
 
 {{% ls-details title="Vilka ljudeffekter finns i Flacbox 7.6?" closed="true" %}}

@@ -53,17 +53,6 @@ Flacbox يوفر نسخة مجانية مع بعض قيود الاستخدام �
   width="600"
 >}}
 
-## جرِّب Premium مجاناً
-
-بالإضافة إلى ذلك، هناك فرصة محدودة الوقت لـ "**تجربة Premium مجاناً**". يمكنك الوصول إلى هذه الميزة عبر قائمة "تجربة Premium مجاناً". من خلال مشاهدة إعلان أو نشر خبر عن التطبيق لأصدقائك، يمكنك فتح الإصدار Premium مجاناً خلال هذه الفترة الترويجية. هذا يمنحك فرصة لتجربة ميزات Premium دون أي التزام مالي.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium مجاناً"
-  caption="Flacbox Premium مجاناً"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - يحتوي على إعلانات تقاطع أحياناً استماعك إلى الموسيقى.

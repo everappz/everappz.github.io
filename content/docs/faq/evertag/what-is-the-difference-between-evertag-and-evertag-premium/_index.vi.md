@@ -26,11 +26,11 @@ Phiên bản miễn phí của ứng dụng cung cấp giao dịch mua trong ứ
 
 Giao dịch mua trọn đời và đăng ký được chia sẻ giữa iOS và Mac, sử dụng iCloud để đồng bộ thông tin này. Nếu bạn có phiên bản Premium trên thiết bị iOS của mình, hãy đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud được bật. Khởi động ứng dụng trên iOS và đợi một phút để thông tin mua hàng của bạn tải lên iCloud.
 
-Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua" trong Cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac của bạn và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS của mình. Đợi một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên Mac của bạn.
+Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua hàng" trong Cài đặt ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên Mac của bạn và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng tài khoản iCloud và App Store trên Mac mà bạn đã sử dụng trên thiết bị iOS của mình. Đợi một phút để ứng dụng tải thông tin mua hàng từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên Mac của bạn.
 
 ## Khôi phục giao dịch mua
 
-Để khôi phục giao dịch mua trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, hãy kiểm tra xem thiết bị có được kết nối với cùng tài khoản iTunes được sử dụng để mua hàng hay không, và đảm bảo iCloud được bật.
+Để khôi phục giao dịch mua trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua hàng". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, hãy kiểm tra xem thiết bị có được kết nối với cùng tài khoản iTunes được sử dụng để mua hàng hay không, và đảm bảo iCloud được bật.
 
 Sau khi nâng cấp ứng dụng, bạn sẽ thấy màn hình trạng thái Premium với chi tiết về các giao dịch mua hiện tại của bạn.
 
@@ -58,7 +58,7 @@ Sau khi nâng cấp ứng dụng, bạn sẽ thấy màn hình trạng thái Pre
 - Mục yêu thích không giới hạn
 - Tìm kiếm thẻ không giới hạn
 - Tra cứu ảnh bìa album không giới hạn
-- Cá nhân hóa giao diện đầy đủ, bao gồm biểu tượng và giao diện
+- Cá nhân hóa giao diện đầy đủ, bao gồm giao diện
 
 | Mô tả tính năng                                                          | Evertag Free | Evertag Premium |
 |--------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,7 @@ Sau khi nâng cấp ứng dụng, bạn sẽ thấy màn hình trạng thái Pre
 | Tệp bạn có thể đánh dấu là yêu thích                                    | 10           | Không giới hạn  |
 | Tìm kiếm thẻ âm thanh tự động hàng ngày (MusicBrainz)                   | 20           | Không giới hạn  |
 | Tìm kiếm ảnh bìa album tự động hàng ngày                                | 20           | Không giới hạn  |
-| Cá nhân hóa đầy đủ (biểu tượng ứng dụng tùy chỉnh, giao diện, bố cục)  | Không        | Có              |
-
-
-## Dùng thử Premium miễn phí
-
-Bạn có thể nâng cấp lên phiên bản Premium miễn phí nhưng chỉ trong thời gian giới hạn bằng cách sử dụng menu "Dùng thử premium miễn phí". Chỉ cần xem một quảng cáo hoặc giới thiệu ứng dụng này với bạn bè để nhận phiên bản Premium miễn phí.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
+| Cá nhân hóa đầy đủ (giao diện, bố cục)  | Không        | Có              |
 
 ## Nên chọn gì?
 

@@ -1,7 +1,7 @@
 ---
 title: "Flacbox 7.6: Yeni BASS™ Ses Motoru, Efektler, DSP ve Canlı Müzik Görselleştirici"
 date: 2026-07-23T00:00:00+02:00
-description: "iPhone, iPad ve Mac için Flacbox 7.6; kayıpsız ve yüksek çözünürlüklü çalma için profesyonel bir BASS™ ses motoru, ses yüksekliğine dayalı otomatik ses seviyesi eşitleme, on bir efektlik bir stüdyo paketi (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, kompresör, stereo döndürme, crossfeed), 14 filtreli bir DSP işlemci, tam ekran gerçek zamanlı müzik görselleştirici, tracker ve MOD müzik çalma (MOD, XM, IT, S3M, MTM, UMX, MO3), yenilenmiş efekt ve ekolayzer tasarımı ve CarPlay iyileştirmeleri ekliyor."
+description: "iPhone, iPad ve Mac için Flacbox 7.6; kayıpsız ve yüksek çözünürlüklü çalma için profesyonel bir BASS™ ses motoru, ses yüksekliğine dayalı otomatik ses seviyesi eşitleme, on bir efektlik bir stüdyo paketi (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo döndürme, crossfeed), 14 filtreli bir DSP işlemci, tam ekran gerçek zamanlı müzik görselleştirici, tracker ve MOD müzik çalma (MOD, XM, IT, S3M, MTM, UMX, MO3), yenilenmiş efekt ve ekolayzır tasarımı ve CarPlay iyileştirmeleri ekliyor."
 keywords: ["Flacbox 7.6", "Flacbox güncellemesi", "iPhone BASS ses motoru", "iOS kayıpsız müzik çalar", "iPhone yüksek çözünürlüklü ses çalar 2026", "iPhone FLAC çalar", "iOS DSD çalar", "iPhone ALAC çalar", "iOS APE çalar", "iPhone MOD çalar", "iOS tracker müzik çalar", "iPhone'da XM IT S3M çalma", "iOS gerçek zamanlı ses efektleri", "iPhone reverb delay chorus flanger phaser", "iOS auto-wah distortion kompresör", "iOS kulaklık crossfeed", "stereo döndürme ses efekti", "iPhone DSP işlemci müzik çalar", "iOS parametrik EQ filtreleri", "iOS bit crusher ring modülatör", "iPhone müzik görselleştirici", "iOS gerçek zamanlı ses görselleştirici", "iPhone ses normalleştirme", "ses yüksekliği eşitleme müzik çalar", "iOS perde ve tempo kontrolü", "CarPlay yüksek çözünürlüklü ses çalar", "iOS bulut müzik çalar 2026"]
 tags: ["Flacbox", "Flacbox 7.6", "BASS Ses Motoru", "Ses Efektleri", "DSP", "Müzik Görselleştirici", "Ses Seviyesi Eşitleme", "Ses Yüksekliği Normalleştirme", "Reverb", "Delay", "Chorus", "Flanger", "Phaser", "Auto-Wah", "Distortion", "Kompresör", "Crossfeed", "Tracker Müzik", "MOD", "Ekolayzer", "FLAC", "DSD", "ALAC", "APE", "CarPlay", "Yüksek Çözünürlüklü Ses", "Yenilikler"]
 cascade:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Kısaca:** [Flacbox 7.6](/products/flacbox), iPhone, iPad ve Mac için yüksek çözünürlüklü ses çalarımızda bugüne kadarki en büyük güncellemedir ve kayıpsız ile yüksek çözünürlüklü dinleme için yepyeni bir **BASS™ ses motoru** etrafında kurulmuştur. Bir dizi **gerçek zamanlı ses efektinin**, **14 filtreli bir DSP işlemcinin**, **canlı tam ekran müzik görselleştiricinin** ve klasik **tracker ile MOD müziğin** (MOD, XM, IT, S3M, MTM, UMX, MO3) çalınmasının kilidini açmak için BASS™ motorunu alternatif bir çalma çekirdeği olarak seçebilirsiniz. Güncelleme ayrıca **ses yüksekliğine dayalı otomatik ses seviyesi eşitleme**, **on bir efektlik bir stüdyo paketi** (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, kompresör, stereo döndürme ve crossfeed), modern cam tarzı kaydırıcılarla **yenilenmiş bir efekt ve ekolayzer tasarımı** ve arabada DSP ayarları ile daha isabetli kilit ekranı, saat ve araba kontrolleri dahil **CarPlay iyileştirmeleri** ekliyor. Kaputun altında: daha güvenilir bir akış temeli, daha iyi dosya türü işleme, daha geniş yerelleştirme ve pek çok kararlılık ve performans düzeltmesi.
+**Kısaca:** [Flacbox 7.6](/products/flacbox), iPhone, iPad ve Mac için yüksek çözünürlüklü ses çalarımızda bugüne kadarki en büyük güncellemedir ve kayıpsız ile yüksek çözünürlüklü dinleme için yepyeni bir **BASS™ ses motoru** etrafında kurulmuştur. Bir dizi **gerçek zamanlı ses efektinin**, **14 filtreli bir DSP işlemcinin**, **canlı tam ekran müzik görselleştiricinin** ve klasik **tracker ile MOD müziğin** (MOD, XM, IT, S3M, MTM, UMX, MO3) çalınmasının kilidini açmak için BASS™ motorunu alternatif bir çalma çekirdeği olarak seçebilirsiniz. Güncelleme ayrıca **ses yüksekliğine dayalı otomatik ses seviyesi eşitleme**, **on bir efektlik bir stüdyo paketi** (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo döndürme ve crossfeed), modern cam tarzı kaydırıcılarla **yenilenmiş bir efekt ve ekolayzır tasarımı** ve arabada DSP ayarları ile daha isabetli kilit ekranı, saat ve araba kontrolleri dahil **CarPlay iyileştirmeleri** ekliyor. Kaputun altında: daha güvenilir bir akış temeli, daha iyi dosya türü işleme, daha geniş yerelleştirme ve pek çok kararlılık ve performans düzeltmesi.
 
 ---
 
@@ -47,10 +47,10 @@ Hiç bir albümün gümbürdediği, bir sonrakinin ise fısıltı gibi olduğu b
 
 Dört ön ayar yaygın durumları kapsar:
 
-- **Hafif** — nazik eşitleme (hedef −20 LUFS, +6 dB'ye kadar yükseltme).
-- **Standart** — varsayılan, akış tarzı ses yüksekliği (hedef −16 LUFS, sessiz parçalar için +12 dB'ye kadar yükseltme).
-- **Güçlü** — çok karışık kitaplıklar için agresif eşleştirme (hedef −14 LUFS, +18 dB'ye kadar).
-- **Gece** — düşük sesli akşam dinlemesi için daha sessiz ve tutarlı (hedef −23 LUFS).
+- **Light** — nazik eşitleme (hedef −20 LUFS, +6 dB'ye kadar yükseltme).
+- **Standard** — varsayılan, akış tarzı ses yüksekliği (hedef −16 LUFS, sessiz parçalar için +12 dB'ye kadar yükseltme).
+- **Strong** — çok karışık kitaplıklar için agresif eşleştirme (hedef −14 LUFS, +18 dB'ye kadar).
+- **Night** — düşük sesli akşam dinlemesi için daha sessiz ve tutarlı (hedef −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Yeni Ses Efektleri Paketi
 
@@ -58,14 +58,14 @@ Flacbox 7.6, müzik çalarken üst üste yığabileceğiniz ve ayarlayabileceği
 
 - **Reverb** — sıkı bir odadan büyük bir salona kadar bir mekân hissi katar.
 - **Delay** — ayarlanabilir zaman ve geri beslemeye sahip klasik bir yankı.
-- **Çok kanallı yankı** — tek bir gecikme hattından daha zengin bir yankı için katmanlı, ritmik tekrarlar.
+- **Multi-tap echo** — tek bir gecikme hattından daha zengin bir yankı için katmanlı, ritmik tekrarlar.
 - **Chorus** — hafifçe akort bozulmuş kopyaları harmanlayarak bir sesi kalınlaştırır ve genişletir.
 - **Flanger** — modüle edilmiş kısa bir gecikmeyle oluşan süpüren, jet uçağı «vuuş» sesi.
 - **Phaser** — frekans spektrumu boyunca pürüzsüz, dönen bir hareket.
 - **Auto-wah** — müziğin dinamiklerine tepki veren, zarf güdümlü bir filtre süpürmesi.
 - **Distortion** — ince sıcaklık ve pürüzden tam lo-fi karaktere kadar.
-- **Kompresör** — yüksek ve sessiz bölümleri eşitleyerek daha kontrollü, ön planda bir ses elde eder.
-- **Stereo döndürme** — geniş, hareketli bir imge için sesi stereo alan içinde dolaştırır.
+- **Compressor** — yüksek ve sessiz bölümleri eşitleyerek daha kontrollü, ön planda bir ses elde eder.
+- **Stereo rotation** — geniş, hareketli bir imge için sesi stereo alan içinde dolaştırır.
 - **Crossfeed** — her kanaldan bir miktarını diğerine karıştırır, böylece sert şekilde kaydırılmış kayıtlar **kulaklıkta daha doğal duyulur**, bir odada gerçek hoparlörleri duyuşunuza daha yakın olur.
 
 Herhangi bir kontrolü ayarlayın ve Flacbox ayarlarınızı hatırlar, böylece sesiniz tam bıraktığınız gibi geri gelir.
@@ -77,21 +77,21 @@ Daha derine inmek isteyen dinleyiciler için Flacbox 7.6, **14 filtreden kendi s
 14 gerçek zamanlı DSP filtresi şunlardır:
 
 1. **Gain** — zincir için seviye ayarı.
-2. **Alçak geçiren filtre** — seçilen bir frekansın üzerindeki tizleri keser.
-3. **Yüksek geçiren filtre** — seçilen bir frekansın altındaki baslerı keser.
-4. **Bant geçiren filtre** — bir bandı tutar ve gerisini kaldırır.
-5. **Çentik filtresi** — dar bir sorunlu frekansı cerrahi hassasiyetle kaldırır.
+2. **Low-pass filter** — seçilen bir frekansın üzerindeki tizleri keser.
+3. **High-pass filter** — seçilen bir frekansın altındaki baslerı keser.
+4. **Band-pass filter** — bir bandı tutar ve gerisini kaldırır.
+5. **Notch filter** — dar bir sorunlu frekansı cerrahi hassasiyetle kaldırır.
 6. **Peaking EQ** — çan biçimli bir bandı yükseltir veya keser.
 7. **Low-shelf EQ** — bir frekansın altındaki her şeyi şekillendirir (bas kontrolü).
 8. **High-shelf EQ** — bir frekansın üstündeki her şeyi şekillendirir (tiz kontrolü).
-9. **Soft-clip doygunluğu** — nazik, müzikal sıcaklık ve ses yüksekliği.
+9. **Soft-clip saturation** — nazik, müzikal sıcaklık ve ses yüksekliği.
 10. **Bit crusher** — kasıtlı lo-fi, retro dijital karakter.
 11. **Tremolo** — ritmik ses seviyesi modülasyonu.
 12. **Delay** — zincirde herhangi bir yere yerleştirebileceğiniz DSP seviyesinde bir yankı.
-13. **Ring modülatör** — metalik, çan benzeri, deneysel dokular.
-14. **Stereo genişlik** — stereo imgeyi daraltır veya genişletir.
+13. **Ring modulator** — metalik, çan benzeri, deneysel dokular.
+14. **Stereo width** — stereo imgeyi daraltır veya genişletir.
 
-[10 bantlı ekolayzer](#refreshed-design) ve [efekt paketi](#new-audio-effects-suite) ile birlikte DSP işlemci, Flacbox'u kayıpsız kitaplığınız için gerçek bir **mobil ses iş istasyonuna** dönüştürür.
+[10 bantlı ekolayzır](#refreshed-design) ve [efekt paketi](#new-audio-effects-suite) ile birlikte DSP işlemci, Flacbox'u kayıpsız kitaplığınız için gerçek bir **mobil ses iş istasyonuna** dönüştürür.
 
 ## Gerçek Zamanlı Müzik Görselleştirici
 
@@ -103,7 +103,7 @@ Bir partide dik konumdaki bir telefon veya iPad, masada bir iPad ya da büyük e
 
 Sesinizi şekillendirirken en çok dokunduğunuz Flacbox bölümleri yeniden tasarlandı:
 
-- **Yeniden tasarlanmış ses efektleri ve ekolayzer ekranları** — bugünün iOS, iPadOS ve macOS'unda kendini evinde hissettiren **modern kaydırıcılar** ve **cam tarzı görsellerle**.
+- **Yeniden tasarlanmış ses efektleri ve ekolayzır ekranları** — bugünün iOS, iPadOS ve macOS'unda kendini evinde hissettiren **modern kaydırıcılar** ve **cam tarzı görsellerle**.
 - **Basitleştirilmiş bir ön ayarlar modu** — her kontrolü karıştırmadan hızla harika bir ses elde edin.
 - **Motorların, efektlerin ve DSP'nin daha net düzenlenmesi** — artık hangi çalma motorunda olduğunuzu ve hangi işlemcilerin etkin olduğunu görmek daha kolay.
 
@@ -127,7 +127,7 @@ Yoldayken dinlemek 7.6'da daha iyi hale geliyor:
 Flacbox 7.6, tek bir fikir etrafında kurulmuştur: **kayıpsız kitaplığınız profesyonel düzeyde bir çalma deneyimini hak ediyor — ve duyulduğu kadar iyi görünmeli.**
 
 1. **Seçebileceğiniz profesyonel bir motor.** Yeni BASS™ ses motoru, klasik motorun yanında yer alır, böylece istediğinizde tam bir audiophile araç setine geçebilir ve istemediğinizde işleri basit tutabilirsiniz.
-2. **Cebinizde bir stüdyo.** On bir gerçek zamanlı efekt, 14 filtreli bir DSP işlemci, yeniden tasarlanmış bir ekolayzer ve otomatik ses seviyesi eşitleme, sesiniz üzerinde gerçek kontrol sağlar — yalnızca bir aç/kapa düğmesi değil.
+2. **Cebinizde bir stüdyo.** On bir gerçek zamanlı efekt, 14 filtreli bir DSP işlemci, yeniden tasarlanmış bir ekolayzır ve otomatik ses seviyesi eşitleme, sesiniz üzerinde gerçek kontrol sağlar — yalnızca bir aç/kapa düğmesi değil.
 3. **Keşfedilecek yeni müzik.** Yerel **tracker ve MOD** çalma, çoğu iPhone çalarının çalamayacağı onlarca yıllık chiptune ve demoscene müziğini açar.
 4. **Müziğinizi her yerde görün.** Gerçek zamanlı görselleştirici, ekran uyanık tutularak motorlar ve cihazlar genelinde çalışır, böylece gösteri devam eder.
 
@@ -140,7 +140,7 @@ Flacbox'u kullandığınız için teşekkür ederiz. Müziğiniz artık profesyo
 ## Sıkça Sorulan Sorular
 
 {{% ls-details title="Flacbox 7.6'da neler yeni?" closed="true" %}}
-Flacbox 7.6, alternatif bir çalma çekirdeği olarak seçebileceğiniz yeni bir profesyonel **BASS™ ses motoru**, **ses yüksekliğine dayalı otomatik ses seviyesi eşitleme**, **on bir efektlik bir stüdyo paketi** (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, kompresör, stereo döndürme ve crossfeed), **14 filtreli gerçek zamanlı bir DSP işlemci**, **tam ekran gerçek zamanlı bir müzik görselleştirici**, yerel **tracker ve MOD** çalma (MOD, XM, IT, S3M, MTM, UMX, MO3), **yenilenmiş bir efekt ve ekolayzer tasarımı** ve **CarPlay iyileştirmeleri** ekler. Ayrıca daha güvenilir bir akış temeli, daha iyi dosya türü işleme, daha geniş yerelleştirme ve pek çok kararlılık ve performans düzeltmesi içerir.
+Flacbox 7.6, alternatif bir çalma çekirdeği olarak seçebileceğiniz yeni bir profesyonel **BASS™ ses motoru**, **ses yüksekliğine dayalı otomatik ses seviyesi eşitleme**, **on bir efektlik bir stüdyo paketi** (reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo döndürme ve crossfeed), **14 filtreli gerçek zamanlı bir DSP işlemci**, **tam ekran gerçek zamanlı bir müzik görselleştirici**, yerel **tracker ve MOD** çalma (MOD, XM, IT, S3M, MTM, UMX, MO3), **yenilenmiş bir efekt ve ekolayzır tasarımı** ve **CarPlay iyileştirmeleri** ekler. Ayrıca daha güvenilir bir akış temeli, daha iyi dosya türü işleme, daha geniş yerelleştirme ve pek çok kararlılık ve performans düzeltmesi içerir.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'taki yeni BASS™ ses motoru nedir?" closed="true" %}}
@@ -152,11 +152,11 @@ Flacbox, **FLAC, DSD, APE, ALAC, WAV, AIFF, MP3, AAC, Opus** ve daha fazlasını
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox'ta otomatik ses seviyesi eşitleme nasıl çalışır?" closed="true" %}}
-Flacbox 7.6, farklı albümlerdeki parçaları tutarlı bir algılanan ses seviyesinde tutmak için **EBU R128 ses yüksekliği ölçümü** (ITU-R BS.1770 standardı) kullanır, böylece şarkılar arasında sesi ayarlamak zorunda kalmazsınız. **Yerel dosyalar için kitaplığınız önceden taranır**, böylece çalma zaten eşitlenmiş olarak açılır — bir parça başladıktan sonra uygulama ses yüksekliğini ölçerken gecikme olmaz. Dört ön ayar mevcuttur — **Hafif** (−20 LUFS), **Standart** (−16 LUFS), **Güçlü** (−14 LUFS) ve **Gece** (−23 LUFS) — ve karışık kitaplıklar, derlemeler ve karışık çalma oturumları genelinde çalışır.
+Flacbox 7.6, farklı albümlerdeki parçaları tutarlı bir algılanan ses seviyesinde tutmak için **EBU R128 ses yüksekliği ölçümü** (ITU-R BS.1770 standardı) kullanır, böylece şarkılar arasında sesi ayarlamak zorunda kalmazsınız. **Yerel dosyalar için kitaplığınız önceden taranır**, böylece çalma zaten eşitlenmiş olarak açılır — bir parça başladıktan sonra uygulama ses yüksekliğini ölçerken gecikme olmaz. Dört ön ayar mevcuttur — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) ve **Night** (−23 LUFS) — ve karışık kitaplıklar, derlemeler ve karışık çalma oturumları genelinde çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 7.6'da hangi ses efektleri var?" closed="true" %}}
-Müzik çalarken üst üste yığabileceğiniz ve ayarlayabileceğiniz on bir gerçek zamanlı efekt: **reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, kompresör, stereo döndürme ve crossfeed**. Her efektin **kendi ekranı, bir ön ayar kitaplığı ve anlık aç/kapa düğmesi** vardır ve Flacbox ayarlarınızı oturumlar arasında hatırlar. Özellikle crossfeed, sert şekilde kaydırılmış kayıtların kulaklıkta daha doğal duyulmasını sağlar.
+Müzik çalarken üst üste yığabileceğiniz ve ayarlayabileceğiniz on bir gerçek zamanlı efekt: **reverb, delay, çok kanallı yankı, chorus, flanger, phaser, auto-wah, distortion, compressor, stereo döndürme ve crossfeed**. Her efektin **kendi ekranı, bir ön ayar kitaplığı ve anlık aç/kapa düğmesi** vardır ve Flacbox ayarlarınızı oturumlar arasında hatırlar. Özellikle crossfeed, sert şekilde kaydırılmış kayıtların kulaklıkta daha doğal duyulmasını sağlar.
 {{% /ls-details %}}
 
 {{% ls-details title="DSP işlemci nedir ve hangi filtreleri içerir?" closed="true" %}}
@@ -179,8 +179,8 @@ Evet. Yeni BASS™ motorunu kullandığınızda, Flacbox 7.6 **hassas, bağıms�
 CarPlay artık yapılandırmanıza arabadan ulaşabilmeniz için **DSP ayarları**, **düzeltilmiş albüm kapak görseli ve Şu An Çalınıyor** görüntülemesi ve çalma ile senkronize kalan **daha isabetli kilit ekranı, Apple Watch ve araba kontrolleri** içerir. Daha güvenilir akış temeliyle birlikte, kayıpsız kitaplığınızı yolda dinlemek daha akıcıdır.
 {{% /ls-details %}}
 
-{{% ls-details title="Efektler, DSP ve ekolayzer bulut akışıyla çalışır mı?" closed="true" %}}
-Evet. Efektler, DSP filtreleri, ekolayzer ve ses seviyesi eşitleme, BASS™ çalma motorunun içinde gerçek zamanlı olarak çalışır, böylece Flacbox'un çaldığı her şeye uygulanır — **yerel dosyalar, bulut sürücüleri (iCloud Drive, Google Drive, Dropbox, OneDrive ve daha fazlası), medya sunucuları ve ağ paylaşımları** — dosyalarınızı yeniden kodlamadan.
+{{% ls-details title="Efektler, DSP ve ekolayzır bulut akışıyla çalışır mı?" closed="true" %}}
+Evet. Efektler, DSP filtreleri, ekolayzır ve ses seviyesi eşitleme, BASS™ çalma motorunun içinde gerçek zamanlı olarak çalışır, böylece Flacbox'un çaldığı her şeye uygulanır — **yerel dosyalar, bulut sürücüleri (iCloud Drive, Google Drive, Dropbox, OneDrive ve daha fazlası), medya sunucuları ve ağ paylaşımları** — dosyalarınızı yeniden kodlamadan.
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox 7.6 ücretsiz bir güncelleme mi ve hangi cihazları destekliyor?" closed="true" %}}

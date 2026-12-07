@@ -50,9 +50,9 @@ Appuyez sur le bouton 'Plus' ('...') à côté du fichier que vous souhaitez mod
 {{< ls-card title="" subtitle="Plus d'actions" image="/docs/howto/how-to-edit-id3-tags-on-iphone/cloud_server_audio_more_actions.webp" >}}
 {{< /cards >}}
 
-## Choisissez 'Modifier les tags audio'  
+## Choisissez 'Modifier les balises audio'  
 
-Dans le menu contextuel, sélectionnez 'Modifier les tags audio.'
+Dans le menu contextuel, sélectionnez 'Modifier les balises audio.'
 
 ## Téléchargement et édition  
 
@@ -60,7 +60,7 @@ Attendez que le fichier soit téléchargé dans le cache et que l'écran d'édit
 
 ## Modifier les tags  
 
-Sur l'écran 'Éditeur de tags', modifiez les champs de métadonnées tels que Titre, Artiste, Album, Année, Commentaire, Numéro de piste, Genre.   
+Sur l'écran 'Éditeur de balises audio', modifiez les champs de métadonnées tels que Titre, Artiste, Album, Année, Commentaire, Numéro de piste, Genre.   
 
 Une fois l'édition terminée, appuyez sur le bouton 'Enregistrer' pour sauvegarder vos modifications.
 
@@ -100,7 +100,7 @@ Vous pouvez modifier les tags audio des fichiers stockés **directement sur votr
 {{< ls-card title="" subtitle="Contenu du dossier externe" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
 {{< /cards >}}
 
-- Comme pour les fichiers cloud, appuyez sur le bouton **"Plus d'actions"** à côté d'un fichier audio et sélectionnez **"Modifier les tags audio".**
+- Comme pour les fichiers cloud, appuyez sur le bouton **"Plus d'actions"** à côté d'un fichier audio et sélectionnez **"Modifier les balises audio".**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Plus d'actions - Fichier local" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
@@ -139,7 +139,7 @@ L'application utilise la base de données MusicBrainz — l'une des bases de don
 
 ### Rechercher la pochette d'album
 
-Utilisez les métadonnées pour rechercher sur le web la bonne pochette d'album. Une fois trouvée, enregistrez l'image dans vos **Photos** en utilisant le menu contextuel du système. Ensuite, retournez à l'éditeur de tags, appuyez sur l'icône de caméra, allez dans **Photothèque** et sélectionnez l'image enregistrée. L'application la définira comme pochette de votre fichier audio. Vous pouvez ajuster la mise à l'échelle des pochettes dans les paramètres de l'application.
+Utilisez les métadonnées pour rechercher sur le web la bonne pochette d'album. Une fois trouvée, enregistrez l'image dans vos **Photos** en utilisant le menu contextuel du système. Ensuite, retournez à l'éditeur de tags, appuyez sur l'icône de caméra, allez dans **Bibliothèque de photos** et sélectionnez l'image enregistrée. L'application la définira comme pochette de votre fichier audio. Vous pouvez ajuster la mise à l'échelle des pochettes dans les paramètres de l'application.
 
 ### Normaliser l'encodage
 
@@ -151,7 +151,7 @@ Effacer tous les champs de métadonnées d'un fichier. Utile pour repartir de z�
 
 ## Paramètres de l'éditeur de tags
 
-Naviguez vers **Réglages → Éditeur de tags** pour personnaliser le comportement.
+Naviguez vers **Paramètres → Éditeur de balises audio** pour personnaliser le comportement.
 
 ### Mise à l'échelle de la pochette d'album
 
@@ -161,7 +161,7 @@ Sélectionnez comment les pochettes d'album doivent être mises à l'échelle lo
 
 Vous pouvez contrôler comment l'application met à jour les métadonnées des fichiers audio stockés dans les services cloud :
 
-- **Afficher un message de confirmation**  
+- **Afficher le message de confirmation**  
 Demander avant d'appliquer les modifications de métadonnées aux fichiers cloud.
 
 - **Mettre à jour automatiquement les métadonnées du fichier**  

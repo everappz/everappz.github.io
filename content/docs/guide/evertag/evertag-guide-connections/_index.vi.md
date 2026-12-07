@@ -20,14 +20,14 @@ Trên màn hình này, bạn có thể kết nối các nguồn chứa tệp âm
 
 ## Truy cập nhanh
 
-Ở đầu màn hình Kết nối, bạn sẽ thấy danh sách **Truy cập nhanh**. Bất kỳ thư mục đám mây nào bạn thêm vào yêu thích — dù nằm sâu nhiều cấp — đều xuất hiện ở đây để bạn có thể truy cập ngay mà không cần điều hướng qua các thư mục gốc.
+Ở đầu tab Tệp, bạn sẽ thấy danh sách **Truy cập nhanh**. Bất kỳ thư mục đám mây nào bạn thêm vào yêu thích — dù nằm sâu nhiều cấp — đều xuất hiện ở đây để bạn có thể truy cập ngay mà không cần điều hướng qua các thư mục gốc mỗi lần.
 
 ## Kết nối với bộ nhớ đám mây
 
-- Mở tab «Kết nối»  
-- Chọn «Kết nối với bộ nhớ đám mây» từ menu  
+- Mở tab «Tệp» (trên iPad và Mac, dùng phần Kết nối của thanh bên)  
+- Chọn «Kết nối một dịch vụ lưu trữ đám mây» từ menu  
 - Chọn dịch vụ lưu trữ đám mây từ danh sách  
-- Nhập thông tin đăng nhập và nhấn «Hoàn tất».
+- Nhập thông tin đăng nhập và nhấn «Xong».
 
 Nếu gặp sự cố, hãy kiểm tra kết nối internet và tên đăng nhập/mật khẩu.  
 Trong phiên bản Premium, bạn có thể thêm số lượng dịch vụ không giới hạn.
@@ -54,11 +54,11 @@ Bạn cũng có thể ngắt kết nối các tài khoản đám mây trong ứn
 
 ## Ngắt kết nối bộ nhớ đám mây hoặc thay đổi cấu hình
 
-- Tìm bộ nhớ đám mây bạn muốn quản lý trong giao diện ứng dụng.  
-- Nhấn nút «...» bên cạnh tiêu đề dịch vụ để truy cập các tùy chọn bổ sung.  
-  - **Đổi tên**: thay đổi tên hiển thị của dịch vụ đám mây trong danh sách.  
-  - **Cài đặt**: sửa đổi cấu hình hoặc dữ liệu xác thực cho dịch vụ đám mây. Đôi khi bạn có thể cần ủy quyền lại nếu token hết hạn.  
-  - **Ngắt kết nối**: hoàn toàn ngắt kết nối giữa ứng dụng và dịch vụ đám mây. Lưu ý rằng thao tác này sẽ xóa tất cả bài hát liên quan đến dịch vụ này khỏi thư viện nhạc trong ứng dụng, nhưng chúng vẫn còn trên máy chủ.
+- Truy cập tùy chọn bộ nhớ đám mây: trước tiên, hãy tìm bộ nhớ đám mây bạn muốn quản lý trong giao diện ứng dụng.  
+- Nhấn nút «...»: bên cạnh tiêu đề dịch vụ, bạn sẽ thấy nút «...». Hãy nhấn vào đó để truy cập các tùy chọn bổ sung.  
+  - **Đổi tên**: nếu bạn muốn thay đổi tên của dịch vụ đám mây như đang hiển thị trong danh sách, hãy chọn «Đổi tên».  
+  - **Cài đặt**: để sửa đổi cấu hình hoặc dữ liệu xác thực cho dịch vụ đám mây, hãy chọn «Cài đặt». Đôi khi bạn có thể cần ủy quyền lại dịch vụ đám mây đã kết nối nếu token ủy quyền đã hết hạn.  
+  - **Ngắt kết nối**: nếu bạn muốn ngắt hoàn toàn kết nối giữa ứng dụng và dịch vụ đám mây, hãy chọn «Ngắt kết nối». Lưu ý rằng thao tác này sẽ xóa tất cả bài hát liên quan đến dịch vụ này khỏi thư viện nhạc trong ứng dụng, nhưng chúng vẫn còn trên máy chủ.
 
 ## Kết nối với máy tính hoặc NAS
 
@@ -66,11 +66,11 @@ Bạn cũng có thể kết nối máy tính, NAS cá nhân hoặc các thiết 
 
 ## Kết nối với máy tính qua SMB
 
-- Nhấn «Kết nối với bộ nhớ đám mây» → SMB.  
+- Nhấn «Kết nối một dịch vụ lưu trữ đám mây» → SMB.  
 - Nhập địa chỉ IP máy tính và tên thư mục chia sẻ vào trường URL theo định dạng smb://computer-ip-address/shared-folder-name  
-- Chọn phiên bản giao thức: Auto, SMB1, SMB2  
+- Chọn phiên bản giao thức: Phiên bản tự động, SMB1, SMB2  
 - Nhập tên đăng nhập và mật khẩu (nếu cần)  
-- Nhấn «Hoàn tất».
+- Nhấn «Xong».
 
 Nếu kết nối thành công, bộ nhớ đã kết nối sẽ xuất hiện trong phần «Bộ nhớ đám mây».  
 Hướng dẫn đầy đủ về cách kết nối Mac hoặc PC qua SMB có sẵn [tại đây](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -86,7 +86,7 @@ Hướng dẫn đầy đủ về cách kết nối NAS bằng giao thức WebDAV
 Phần này hiển thị tất cả các thiết bị trong mạng cục bộ của bạn mà bạn có thể kết nối thông qua ứng dụng.  
 Để thiết lập kết nối với một thiết bị, hãy làm theo các bước sau:
 
-- Mở ứng dụng và đi đến phần «Thiết bị có sẵn».  
+- Mở ứng dụng, đi đến tab «Tệp» và nhấn «Thiết bị có sẵn» trong phần «Mạng cục bộ».  
 - Nhấn vào thiết bị bạn muốn kết nối từ danh sách.  
 - Nếu cần, nhập thông tin đăng nhập để hoàn tất kết nối.
 
@@ -98,8 +98,8 @@ Dưới đây là hướng dẫn từng bước về cách sử dụng Wi-Fi Dri
 
 ## Bật Wi-Fi Drive
 
-- Mở ứng dụng và đi đến tab «Kết nối».  
-- Chọn «Kết nối qua Wi-Fi» để truy cập màn hình chính của Wi-Fi Drive.  
+- Mở ứng dụng và đi đến tab «Tệp».  
+- Chọn «Kết nối bằng Wi-Fi» trong phần «Máy tính» (hoặc nhấn nút Wi-Fi ở góc trên bên trái) để truy cập màn hình chính của Wi-Fi Drive.  
 - Nhấn «Khởi động Wi-Fi Drive» để bật Wi-Fi Drive.
 
 ## Truy cập Wi-Fi Drive trên máy tính
@@ -126,29 +126,29 @@ Hướng dẫn chi tiết về cách sử dụng iTunes File Sharing có sẵn [
 
 ## Kết nối USB flash
 
-Nếu bạn có thẻ SD hoặc USB flash, bạn có thể kết nối bằng đầu đọc thẻ Lightning hoặc USB-C trên iPhone/iPad, hoặc cắm trực tiếp vào Mac. Ứng dụng hiện hỗ trợ đầu đọc thẻ được Apple chứng nhận. Chúng tôi có hướng dẫn chi tiết về cách kết nối USB flash với iPhone hoặc iPad và quản lý tệp trên đó, có sẵn [tại đây](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Các ổ đĩa đã kết nối xuất hiện trong phần **Phụ kiện kết nối** của màn hình Kết nối.
+Nếu bạn có thẻ SD hoặc USB flash, bạn có thể kết nối bằng đầu đọc thẻ Lightning hoặc USB-C trên iPhone/iPad, hoặc cắm trực tiếp vào Mac. Ứng dụng hiện hỗ trợ đầu đọc thẻ được Apple chứng nhận. Chúng tôi có hướng dẫn chi tiết về cách kết nối USB flash với iPhone hoặc iPad và quản lý tệp trên đó, có sẵn [tại đây](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Để mở nội dung của ổ đĩa, hãy dùng «Mở các tệp...», «Mở các thư mục...» hoặc «Kết nối một thư mục» trong phần **Tệp trên iPhone/iPad/Mac này** của tab Tệp.
 
 ## Trình quản lý tệp
 
-Sau khi kết nối dịch vụ lưu trữ đám mây, nhấn vào biểu tượng của nó để xem tất cả các tệp và thư mục có sẵn. Bạn có thể sử dụng trình quản lý tệp tích hợp để làm việc với các tệp này — tải xuống, đổi tên, di chuyển và nhiều thao tác khác. Khi bắt đầu tải xuống, tệp sẽ xuất hiện trong hàng đợi chuyển. Để xem hàng đợi chuyển, đi đến tab «Tệp cục bộ» và nhấn vào biểu tượng mũi tên quay tròn ở góc trên bên trái. Tất cả các tệp và thư mục đã tải xuống đều có sẵn trong phần «Tệp cục bộ».
+Sau khi kết nối dịch vụ lưu trữ đám mây, nhấn vào biểu tượng của nó để xem tất cả các tệp và thư mục có sẵn. Bạn có thể sử dụng trình quản lý tệp tích hợp để làm việc với các tệp này — tải xuống, đổi tên, di chuyển và nhiều thao tác khác. Khi bắt đầu tải xuống, tệp sẽ xuất hiện trong hàng đợi chuyển. Để xem hàng đợi chuyển, đi đến «Cài đặt» → «Trình quản lý tệp» → «Tác vụ chuyển tệp», hoặc nhấn nút «Chuyển tệp» xuất hiện trên thanh điều hướng khi đang truyền tệp. Tất cả các tệp và thư mục đã tải xuống đều có sẵn trong phần «Tệp trong ứng dụng này» của tab «Tệp».
 
 ## Thanh công cụ trên cùng
 
 Thanh công cụ trên cùng, nằm ngay dưới thanh điều hướng, cung cấp một số hành động hữu ích để truy cập nhanh. Bạn có thể hiển thị hoặc ẩn thanh công cụ này bằng cách vuốt xuống. Các hành động có sẵn:
 
-- **Tìm kiếm**: tìm kiếm nhanh trong thư mục hiện tại để dễ dàng tìm các tệp hoặc thư mục cụ thể.  
+- **Tìm kiếm**: tùy chọn này cho phép bạn tìm kiếm nhanh trong thư mục hiện tại, giúp dễ dàng tìm các tệp hoặc thư mục cụ thể.  
 
 ## Tùy chọn thư mục
 
-Khi bạn mở một thư mục trong ứng dụng, bạn sẽ thấy các hành động khi nhấn nút «...» ở góc trên bên phải màn hình.  
-Các hành động có sẵn:
+Khi bạn mở một thư mục trong ứng dụng, bạn sẽ thấy một bộ hành động tiện dụng khi nhấn nút «...» ở góc trên bên phải màn hình.  
+Dưới đây là chi tiết các hành động này:
 
-- **Chọn**: kích hoạt chế độ chọn tệp để chọn một hoặc nhiều tệp trong thư mục.  
-- **Thư mục mới**: tạo thư mục mới trong thư mục hiện tại để tổ chức tệp.  
-- **Tải lên tệp**: tải tệp từ thiết bị lên thư mục trực tuyến.  
-- **Tìm kiếm**: tìm kiếm tệp cụ thể trong thư mục hiện tại.  
-- **Sắp xếp**: sắp xếp tệp trong thư mục theo tên, kích thước hoặc ngày chỉnh sửa.  
-- **Lưới/Danh sách**: chuyển đổi giữa hai chế độ xem: dạng bảng và dạng hình thu nhỏ.
+- **Chọn**: kích hoạt chế độ chọn tệp. Chế độ này cho phép bạn chọn một hoặc nhiều tệp trong thư mục, giúp dễ dàng thực hiện hành động trên các mục đã chọn.  
+- **Thư mục mới**: tạo thư mục mới trong thư mục hiện tại. Tính năng này giúp bạn sắp xếp tệp và giữ thư viện có cấu trúc rõ ràng.  
+- **Tải lên tệp**: tải tệp từ thiết bị lên thư mục trực tuyến. Hành động này cho phép bạn chuyển tệp lên đám mây hoặc máy chủ để có thể truy cập từ bất cứ đâu.  
+- **Tìm kiếm**: tìm kiếm tệp cụ thể trong thư mục hiện tại. Điều này đặc biệt hữu ích để nhanh chóng tìm các mục cụ thể trong một bộ sưu tập lớn.  
+- **Sắp xếp**: sắp xếp tệp trong thư mục theo các tiêu chí như tên, kích thước hoặc ngày chỉnh sửa. Chế độ sắp xếp mặc định thường giống thứ tự sắp xếp trên máy chủ, nhưng bạn có thể thay đổi theo ý thích.  
+- **Lưới/Danh sách**: chuyển đổi giữa hai chế độ xem: dạng bảng và dạng hình thu nhỏ. Dạng bảng hiển thị tệp theo danh sách, còn dạng hình thu nhỏ hiển thị hình ảnh minh họa của tệp, giúp bạn nhận ra nội dung chỉ trong nháy mắt.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Cloud Folder Sort" image="/docs/guide/evertag/img/cloud-storage-sort.webp" >}}
@@ -156,11 +156,11 @@ Các hành động có sẵn:
 
 ## Chỉnh sửa tệp trực tuyến
 
-Khi cần quản lý nhiều tệp trong bộ nhớ đám mây, bạn có thể sử dụng chế độ chọn để đơn giản hóa các hành động. Các bước thực hiện:
+Khi cần quản lý nhiều tệp trong bộ nhớ đám mây trên ứng dụng này, bạn có thể sử dụng chế độ chọn để đơn giản hóa các hành động. Hãy làm theo các bước sau để quản lý tệp hiệu quả:
 
-- **Kích hoạt chế độ chọn**: mở ứng dụng và điều hướng đến phần chứa bộ nhớ đám mây. Nhấn nút «...» ở góc trên bên phải và chọn mục menu «Chọn».  
-- **Chọn tệp**: hộp kiểm sẽ xuất hiện bên cạnh mỗi tệp hoặc thư mục. Chọn một hoặc nhiều tệp hoặc thư mục.  
-- **Thực hiện các hành động**: sau khi chọn tệp hoặc thư mục, bạn sẽ có quyền truy cập vào nhiều hành động.
+- **Kích hoạt chế độ chọn**: mở ứng dụng trên thiết bị và điều hướng đến phần chứa bộ nhớ đám mây. Ở góc trên bên phải, bạn sẽ thấy nút «...» (dấu ba chấm). Hãy nhấn vào đó và chọn mục menu «Chọn» để kích hoạt chế độ chọn.  
+- **Chọn tệp**: hộp kiểm sẽ xuất hiện bên cạnh mỗi tệp hoặc thư mục. Hãy chọn một hoặc nhiều tệp hoặc thư mục bằng cách nhấn vào hộp kiểm bên cạnh chúng.  
+- **Thực hiện các hành động**: sau khi chọn các tệp hoặc thư mục muốn quản lý, bạn sẽ có quyền truy cập vào nhiều hành động phù hợp với nhu cầu của mình:
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag File Select" image="/docs/guide/evertag/img/cloud-storage-file-select.webp" >}}
@@ -172,12 +172,12 @@ Gần tiêu đề tệp, bạn sẽ thấy ký hiệu «...» (ba chấm) — đ
 Nhấn vào để xem danh sách các hành động có sẵn:
 
 - **Chỉnh sửa thẻ âm thanh**: truy cập trình chỉnh sửa thẻ tích hợp để chỉnh sửa thẻ âm thanh cho tệp đã chọn. Tệp sẽ được tải xuống tạm thời vào thư mục tạm và sau đó được tải lên bộ nhớ sau khi bạn xác nhận các thay đổi.  
-- **Thêm vào yêu thích**: thêm tệp vào danh sách yêu thích để truy cập nhanh.  
+- **Thêm vào danh sách yêu thích**: hành động này thêm tệp vào danh sách tệp yêu thích để truy cập nhanh chóng và thuận tiện.  
 - **Tải xuống**: tải tệp hoặc thư mục về thiết bị để sử dụng ngoại tuyến.  
-- **Đổi tên**: đổi tên tệp trực tiếp trên bộ nhớ từ xa.  
-- **Di chuyển**: di chuyển tệp đến thư mục khác trong bộ nhớ đám mây.  
-- **Mở trong**: xuất tệp sang ứng dụng tương thích khác. Tệp sẽ được tải xuống thiết bị, sau đó hộp thoại Chia sẻ sẽ xuất hiện.  
-- **Xóa**: thao tác này xóa vĩnh viễn tệp khỏi bộ nhớ đám mây. **Không thể hoàn tác thao tác xóa này**.
+- **Đổi tên**: tùy chọn này cho phép bạn đổi tên tệp trực tiếp trên bộ nhớ từ xa để đặt tên tệp theo ý muốn.  
+- **Di chuyển**: di chuyển tệp đến thư mục khác trong bộ nhớ đám mây, giúp duy trì cấu trúc tệp gọn gàng.  
+- **Mở trong**: xuất tệp sang ứng dụng tương thích khác. Tệp sẽ được tải xuống thiết bị, sau đó hộp thoại Chia sẻ sẽ xuất hiện để bạn tiếp tục chia sẻ hoặc thao tác.  
+- **Xóa**: hãy thận trọng với thao tác này, vì nó xóa vĩnh viễn tệp khỏi bộ nhớ đám mây. **Không thể hoàn tác thao tác xóa này**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag File Options" image="/docs/guide/evertag/img/cloud-storage-file-options.webp" >}}
@@ -187,13 +187,13 @@ Nếu danh sách hành động vượt quá không gian màn hình, hãy cuộn 
 
 ## Hành động với thư mục
 
-Đối với mỗi thư mục trong bộ nhớ đám mây, bạn có nhiều hành động khác nhau. Nhấn biểu tượng «...» bên cạnh tiêu đề thư mục. Nếu không thấy tất cả hành động, hãy cuộn xuống. Các hành động có sẵn:
+Đối với mỗi thư mục trong bộ nhớ đám mây, bạn có nhiều hành động khác nhau. Để truy cập các tùy chọn này, chỉ cần nhấn biểu tượng «...» bên cạnh tiêu đề thư mục. Nếu không thấy tất cả hành động, hãy cuộn xuống để xem thêm lựa chọn. Các hành động có sẵn:
 
-- **Thêm vào yêu thích**: thêm thư mục vào danh sách yêu thích để truy cập nhanh.  
+- **Thêm vào danh sách yêu thích**: dùng hành động này để thêm thư mục vào danh sách tệp yêu thích để truy cập nhanh chóng và thuận tiện.  
 - **Tải xuống**: tải xuống toàn bộ nội dung thư mục về thiết bị để truy cập ngoại tuyến.  
 - **Đổi tên**: đổi tên thư mục trực tiếp trên bộ nhớ từ xa.  
 - **Di chuyển**: di chuyển thư mục đến vị trí khác trong bộ nhớ đám mây.  
-- **Xóa**: thao tác này xóa vĩnh viễn thư mục và nội dung của nó khỏi bộ nhớ đám mây. **Không thể hoàn tác thao tác này**.
+- **Xóa**: hãy thận trọng với thao tác này, vì nó xóa vĩnh viễn thư mục và nội dung của nó khỏi bộ nhớ đám mây. **Không thể hoàn tác thao tác này**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Folder Options" image="/docs/guide/evertag/img/cloud-storage-folder-options.webp" >}}

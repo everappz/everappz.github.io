@@ -78,7 +78,7 @@ Tato příručka vám pomůže vytěžit maximum z Evermusic na vašem iPhone, i
 
   {{< ls-card icon="collection" title="Hudební knihovna" subtitle="Organizujte a prozkoumávejte své skladby, alba a interprety v Hudební knihovně." link="/docs/guide/evermusic/evermusic-guide-music-library" >}}
 
-  {{< ls-card icon="music-note" title="Seznamy skladeb" subtitle="Vytvářejte a organizujte playlisty podle svého aktuálního nálady nebo příležitosti." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
+  {{< ls-card icon="music-note" title="Playlisty" subtitle="Vytvářejte a organizujte playlisty podle svého aktuálního nálady nebo příležitosti." link="/docs/guide/evermusic/evermusic-guide-playlists" >}}
 
   {{< ls-card icon="folder" title="Lokální soubory" subtitle="Přistupujte k offline hudbě a spravujte ji prostřednictvím sekce Lokální soubory." link="/docs/guide/evermusic/evermusic-guide-local-files" >}}
 

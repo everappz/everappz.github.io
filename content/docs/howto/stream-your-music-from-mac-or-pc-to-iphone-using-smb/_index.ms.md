@@ -50,14 +50,14 @@ Adakah anda lemas dalam lautan muzik pada MAC atau PC anda dan ingin menikmatiny
 ## Langkah 2: Tambah Komputer Anda Secara Automatik
 
 - Sekarang, buka Evermusic dan pergi ke tab "Sambungan" ("Rangkaian" jika anda menggunakan versi aplikasi lama).
-- Jika anda melihat komputer anda dalam bahagian "Peranti yang tersedia" ("Perkongsian yang tersedia" jika anda menggunakan versi aplikasi lama) dan memilih "Everyone: Read Only" dalam langkah sebelumnya, hanya ketik pada komputer anda dan ia akan disambungkan secara automatik.
+- Jika anda melihat komputer anda selepas mengetik "Peranti yang tersedia" dalam bahagian "Rangkaian tempatan" ("Perkongsian yang tersedia" jika anda menggunakan versi aplikasi lama) dan memilih "Everyone: Read Only" dalam langkah sebelumnya, hanya ketik pada komputer anda dan ia akan disambungkan secara automatik.
 - Jika ini tidak berlaku, anda boleh menambah komputer anda secara manual.
 
 ![Evermusic - Sokongan SMB - Skrin Sambung Akaun](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
 ## Langkah 3: Tambah Komputer Anda Secara Manual
 
-- Ketik "Sambung perkhidmatan awan" ("Tambah Akaun" jika anda menggunakan versi aplikasi lama)
+- Ketik "Sambungkan storan awan" ("Tambah Akaun" jika anda menggunakan versi aplikasi lama)
 - Pilih "SMB" dari senarai pelayan yang tersedia pada skrin seterusnya.
 - Pada skrin tetapan "SMB":
   - Masukkan URL pelayan dengan laluan folder yang dikongsi. Anda boleh memasukkan nama pelayan atau IP pelayan. Contoh:
@@ -73,7 +73,7 @@ Adakah anda lemas dalam lautan muzik pada MAC atau PC anda dan ingin menikmatiny
 
 ![Evermusic - Sokongan SMB - Skrin Masukkan Kelayakan](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Setelah anda menyambungkan Akaun SMB anda, ia akan muncul dalam bahagian "Perkhidmatan awan" ("Akaun"). Buka akaun yang disambungkan dengan mengetiknya, navigasi ke folder muzik dan ketik pada mana-mana fail audio untuk memulakan pemain.
+Setelah anda menyambungkan Akaun SMB anda, ia akan muncul dalam bahagian "Storan awan" ("Akaun"). Buka akaun yang disambungkan dengan mengetiknya, navigasi ke folder muzik dan ketik pada mana-mana fail audio untuk memulakan pemain.
 
 ![Evermusic - Sokongan SMB - Skrin Buka Folder yang Disambungkan](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 

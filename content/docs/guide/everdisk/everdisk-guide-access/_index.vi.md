@@ -30,7 +30,7 @@ Tên đăng nhập và mật khẩu kiểm soát **ai** có thể kết nối, n
 
 1. Đặt **Tên đăng nhập** và **Mật khẩu** như ở trên - kết nối có mã hóa không thể ẩn danh.
 2. Vào **Cài đặt → Chia sẻ** và bật **Yêu cầu mã hóa SMB**.
-3. **Dừng rồi Bắt đầu** chia sẻ lại để thay đổi có hiệu lực.
+3. **DỪNG** rồi **BẬT** chia sẻ lại để thay đổi có hiệu lực.
 
 Mọi lần truyền SMB khi đó được bảo vệ bằng **mã hóa SMB3 (AES)**. Thiết bị kết nối phải hỗ trợ SMB3 - Finder trên một chiếc Mac hiện đại, hoặc **Windows 10 trở lên**. Đây là lựa chọn tuyệt vời trên Wi-Fi bạn chưa hoàn toàn tin tưởng. Mã hóa SMB là một tính năng Premium.
 
@@ -50,19 +50,19 @@ Nếu bạn thấy một thiết bị mà mình không nhận ra:
 1. Trên màn hình Chia sẻ, tìm nó trong phần **Ai đang kết nối**.
 2. Chạm nút thêm hành động của nó và chọn **Chặn thiết bị này**.
 
-Các thiết bị bị chặn được liệt kê trong **Cài đặt → Chia sẻ → Truy cập → Thiết bị bị chặn**, nơi bạn có thể **bỏ chặn** một thiết bị hoặc **Bỏ chặn tất cả**. Việc chặn đi theo thiết bị ngay cả khi địa chỉ mạng của nó thay đổi (đối với các kết nối Trình duyệt, Máy tính và TV).
+Các thiết bị bị chặn được liệt kê trong **Cài đặt → Chia sẻ → Truy cập → Thiết bị bị chặn**, nơi bạn có thể **bỏ chặn** một thiết bị hoặc **Bỏ chặn tất cả thiết bị**. Việc chặn đi theo thiết bị ngay cả khi địa chỉ mạng của nó thay đổi (đối với các kết nối Trình duyệt, Máy tính và TV).
 
 ## Thùng rác so với xóa vĩnh viễn
 
 Khi một tệp bị xóa - bởi bạn trong trình quản lý tệp, hoặc bởi một thiết bị đã kết nối - nó thường chuyển vào **thùng rác** có thể khôi phục để bạn có thể lấy lại.
 
-Nếu bạn muốn tệp bị loại bỏ ngay lập tức mà không thể khôi phục, hãy bật **Xóa tệp vĩnh viễn** trong **Cài đặt → Trình quản lý tệp → Xóa tệp**. Tùy chọn này mặc định là tắt. **Nó ảnh hưởng đến trình quản lý tệp trên thiết bị** và **các lượt xóa thực hiện qua mạng**; nó không thay đổi cách thư viện Ảnh hay thư viện Nhạc của hệ thống xử lý việc xóa.
+Nếu bạn muốn tệp bị loại bỏ ngay lập tức mà không thể khôi phục, hãy bật **Xóa vĩnh viễn tệp** trong **Cài đặt → Trình quản lý tệp → Đang xóa tệp**. Tùy chọn này mặc định là tắt. **Nó ảnh hưởng đến trình quản lý tệp trên thiết bị** và **các lượt xóa thực hiện qua mạng**; nó không thay đổi cách thư viện Ảnh hay thư viện Nhạc của hệ thống xử lý việc xóa.
 
 ## Mọi thứ đều nằm trong mạng nội bộ
 
 Everdisk chỉ chia sẻ qua **mạng nội bộ** của bạn - không có gì được tải lên internet và không có tài khoản đám mây nào ở giữa. Một vài điều đáng biết:
 
-- Everdisk cần quyền **Mạng nội bộ** của iOS để các thiết bị lân cận có thể tìm thấy nó. Nếu quyền đó bị tắt, một ghi chú sẽ giải thích cách bật lại nó trong ứng dụng Cài đặt của iOS.
+- Everdisk cần quyền **Mạng cục bộ** của iOS để các thiết bị lân cận có thể tìm thấy nó. Nếu quyền đó bị tắt, một ghi chú sẽ giải thích cách bật lại nó trong ứng dụng Cài đặt của iOS.
 - Để riêng tư nhất, chỉ nên chia sẻ khi bạn đang ở trên một mạng **Wi-Fi gia đình hoặc riêng tư** mà bạn tin cậy, và hãy cẩn thận trên Wi-Fi công cộng. Tên đăng nhập và mật khẩu giúp ích, nhưng không thể thay thế cho một mạng đáng tin cậy.
 - **Tùy chọn riêng tư nhất trong tất cả là cáp USB tới một máy Mac** - dữ liệu đi thẳng qua cáp và không bao giờ chạm tới bộ định tuyến hay internet. Xem [Kết nối các thiết bị của bạn](/docs/guide/everdisk/everdisk-guide-connect).
 

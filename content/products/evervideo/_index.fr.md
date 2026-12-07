@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo est un lecteur vidéo HD gratuit pour iPhone et Mac développé par Everappz, une société de logiciels espagnole. Evervideo lit pratiquement tous les formats vidéo, y compris MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS et 3GP sans nécessiter de conversion de format. L'application offre la lecture vidéo à 360 degrés et en réalité virtuelle, le mode Picture-in-Picture, un égaliseur vidéo et audio avec plus de 50 préréglages, la prise en charge des sous-titres aux formats SRT, SSA et ASS, et le contrôle de la vitesse de lecture. Evervideo se connecte aux services de stockage cloud, notamment iCloud Drive, Google Drive, Dropbox, OneDrive et MEGA, permettant aux utilisateurs de diffuser des vidéos directement depuis le cloud ou de les télécharger pour un visionnage hors ligne. L'application prend également en charge le streaming sur réseau local via les protocoles SMB, WebDAV et DLNA, la lecture depuis des clés USB via des adaptateurs Lightning ou USB-C, et le transfert de fichiers par Wi-Fi depuis un ordinateur. Les fonctionnalités supplémentaires incluent une médiathèque avec des playlists, la diffusion via AirPlay et Chromecast, et un gestionnaire de fichiers intégré. Evervideo est disponible en téléchargement gratuit sur l'App Store avec des achats intégrés optionnels comprenant un abonnement mensuel à $2.99, un abonnement annuel à $14.99 ou un achat unique à vie à $29.99.
+Evervideo est un lecteur vidéo HD gratuit pour iPhone et Mac développé par Everappz, une société de logiciels espagnole. Evervideo lit pratiquement tous les formats vidéo, y compris MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS et 3GP sans nécessiter de conversion de format. L'application offre la lecture vidéo à 360 degrés et en réalité virtuelle, le mode Image dans l'image, un égaliseur vidéo et audio avec plus de 50 préréglages, la prise en charge des sous-titres aux formats SRT, SSA et ASS, et le contrôle de la vitesse de lecture. Evervideo se connecte aux services de stockage cloud, notamment iCloud Drive, Google Drive, Dropbox, OneDrive et MEGA, permettant aux utilisateurs de diffuser des vidéos directement depuis le cloud ou de les télécharger pour un visionnage hors ligne. L'application prend également en charge le streaming sur réseau local via les protocoles SMB, WebDAV et DLNA, la lecture depuis des clés USB via des adaptateurs Lightning ou USB-C, et le transfert de fichiers par Wi-Fi depuis un ordinateur. Les fonctionnalités supplémentaires incluent une médiathèque avec des playlists, la diffusion via AirPlay et Chromecast, et un gestionnaire de fichiers intégré. Evervideo est disponible en téléchargement gratuit sur l'App Store avec des achats intégrés optionnels comprenant un abonnement mensuel à $2.99, un abonnement annuel à $14.99 ou un achat unique à vie à $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,7 +316,7 @@ Lancez Evervideo en touchant son icône sur l'écran d'accueil de votre appareil
 
 **Connecter votre service cloud**<br>
 • Ouvrez l'onglet **Fichiers**.<br>
-• Sélectionnez **Se connecter au stockage cloud** dans le menu.<br>
+• Sélectionnez **Connecter un stockage cloud** dans le menu.<br>
 • Choisissez le service de stockage cloud souhaité dans la liste.<br>
 • Entrez vos identifiants et touchez **Terminé**.<br><br>
 
@@ -339,21 +339,21 @@ Vous avez deux options pour ajouter une vidéo à Evervideo : ajout manuel ou sy
 
 **Synchronisation automatique**<br>
 • Allez dans **Réglages** -> **Bibliothèque**.<br>
-• Sélectionnez **Synchronisation en ligne** -> **Wi-Fi** -> **Dossiers synchronisés en ligne** pour activer la synchronisation automatique.<br>
+• Sélectionnez **Analyse du stockage cloud** -> **Dossiers sélectionnés** pour activer la synchronisation automatique.<br>
 • L'app scanne les dossiers sélectionnés, identifie les fichiers multimédia et les intègre dans votre bibliothèque.<br><br>
 
 **Explorer votre vidéothèque**<br>
 • Organisée par types de sources et balises de métadonnées.<br>
 • Filtres : fichiers en ligne, fichiers hors ligne, etc.<br>
 • Catégories : Toutes les vidéos, Albums, Artistes, Genres, etc.<br>
-• Utilisez **Recherche** pour trouver des pistes multimédia rapidement.<br><br>
+• Utilisez **Rechercher** pour trouver des pistes multimédia rapidement.<br><br>
 
 **Personnaliser vos réglages**<br>
 • Touchez le bouton à trois points pour accéder à **Plus d'actions** et **Réglages**.<br>
 • Ajustez la synchronisation des métadonnées, la personnalisation, les listes de lecture, les récents et les favoris.<br><br>
 
 **Profitez de votre vidéo**<br>
-Une fois votre vidéo organisée, utilisez la barre d'outils supérieure pour des actions rapides comme **Recherche**, **Tout lire**, **Aléatoire** et **Continuer la lecture**.<br><br>
+Une fois votre vidéo organisée, utilisez la barre d'outils supérieure pour des actions rapides comme **Rechercher**, **Lire tout**, **Tout lire en aléatoire** et **Continuer la lecture**.<br><br>
 
 {{% /ls-details %}}
 
@@ -371,9 +371,9 @@ Vous pouvez également déconnecter les comptes cloud connectés dans l'applicat
 {{% /ls-details %}}
 
 {{% ls-details title="Comment créer une liste de lecture dans Evervideo ?" closed="true" %}}
-- Ouvrez la section Listes de lecture.<br>
+- Ouvrez la section Playlists.<br>
 - Touchez le bouton « + » ou le bouton « ... » dans le coin supérieur droit et sélectionnez « Nouvelle liste de lecture ».<br>
-- Entrez un nom pour la liste de lecture et touchez « Enregistrer ». Le dialogue « Ajouter des fichiers multimédia » apparaîtra.<br>
+- Entrez un nom pour la liste de lecture et touchez « Enregistrer ». Le dialogue « Ajouter des fichiers » apparaîtra.<br>
 - Sélectionnez les pistes que vous souhaitez ajouter à la liste de lecture.<br><br>
 
 {{% /ls-details %}}
@@ -386,7 +386,7 @@ Actuellement, l'application prend en charge les services cloud les plus populair
 {{% ls-details title="Comment activer le mode hors ligne dans Evervideo ?" closed="true" %}}
 - Se connecter au stockage cloud :<br>
  • Allez dans l'onglet « Fichiers ».<br>
- • Sélectionnez « Se connecter au stockage cloud » et suivez les instructions pour connecter le service souhaité.<br><br>
+ • Sélectionnez « Connecter un stockage cloud » et suivez les instructions pour connecter le service souhaité.<br><br>
 
 - Naviguer vers le dossier de fichiers multimédia :<br>
  • Ouvrez le service de stockage cloud connecté et trouvez votre dossier multimédia.<br><br>
@@ -402,43 +402,43 @@ Actuellement, l'application prend en charge les services cloud les plus populair
  • L'app scannera continuellement les changements. Les nouveaux fichiers ajoutés au dossier en ligne seront automatiquement téléchargés.<br><br>
 
 - Configurer l'intervalle de scan :<br>
- • Allez dans « Réglages » > « Gestionnaire de fichiers » > « Dossiers hors ligne » > « Intervalle de temps » pour définir la fréquence de scan.<br><br>
+ • Allez dans « Réglages » > « Gestionnaire de fichiers » > « Intervalle de synchronisation des dossiers hors ligne » pour définir la fréquence de scan.<br><br>
 
 - Synchronisation manuelle :<br>
- • Pour synchroniser manuellement, allez dans « Réglages » > « Gestionnaire de fichiers » > « Dossiers hors ligne » > « Dossiers synchronisés hors ligne ».<br>
+ • Pour synchroniser manuellement, allez dans « Réglages » > « Gestionnaire de fichiers » > « Dossiers hors ligne » > « Dossiers hors ligne synchronisés ».<br>
  • Touchez « Plus d'actions » et sélectionnez « Démarrer la synchronisation ».<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment lire des vidéos téléchargées localement sur iPhone ?" closed="true" %}}
-Une fois l'application installée, ouvrez l'écran « Fichiers » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ». De là, choisissez « Ouvrir les fichiers... » si vous devez sélectionner plusieurs fichiers ou « Ouvrir le dossier... » si vous voulez choisir un dossier multimédia. L'app scannera le contenu du dossier et tous les fichiers multimédia trouvés seront sélectionnés. Naviguez vers votre dossier multimédia, touchez « Ouvrir » pour confirmer votre sélection, et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application.<br><br>
+Une fois l'application installée, ouvrez l'écran « Fichiers » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ». De là, choisissez « Ouvrir les fichiers... » si vous devez sélectionner plusieurs fichiers ou « Ouvrir les dossiers... » si vous voulez choisir un dossier multimédia. L'app scannera le contenu du dossier et tous les fichiers multimédia trouvés seront sélectionnés. Naviguez vers votre dossier multimédia, touchez « Ouvrir » pour confirmer votre sélection, et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application.<br><br>
 
 **Ajouter un dossier aux favoris pour un accès rapide**<br>
 Simplifiez le processus en ajoutant un dossier situé sur votre appareil aux favoris. De cette façon, vous n'aurez pas à répéter les étapes chaque fois que vous voudrez lire de la musique. Ouvrez l'écran « Fichiers », faites défiler jusqu'à la section « Accès rapide » et touchez « Favoris » pour accéder à l'écran « Fichiers favoris ». Touchez le bouton plus d'actions (trois points) dans le coin supérieur droit et sélectionnez « Ajouter un dossier ». Naviguez vers le dossier souhaité et touchez « Ouvrir » pour confirmer. Votre dossier sera ajouté aux « Fichiers favoris », offrant un accès rapide à vos fichiers multimédia.<br><br>
 
 **Importer des fichiers locaux dans la bibliothèque**<br>
-Si vous préférez organiser vos fichiers locaux dans votre bibliothèque, ouvrez l'écran « Bibliothèque », touchez le bouton à trois points dans le coin supérieur droit et sélectionnez « + Ajouter des fichiers multimédia ». Sélectionnez l'élément de menu « Fichiers sur cet appareil » et touchez « Ouvrir les fichiers... ». Sélectionnez les fichiers que vous souhaitez ajouter et touchez « Ouvrir » pour confirmer. L'app scannera les fichiers sélectionnés et les ajoutera à votre bibliothèque, organisés par métadonnées.<br><br>
+Si vous préférez organiser vos fichiers locaux dans votre bibliothèque, ouvrez l'écran « Bibliothèque », touchez le bouton à trois points dans le coin supérieur droit et sélectionnez « + Ajouter des fichiers multimédias ». Sélectionnez l'élément de menu « Fichiers sur cet appareil » et touchez « Ouvrir les fichiers... ». Sélectionnez les fichiers que vous souhaitez ajouter et touchez « Ouvrir » pour confirmer. L'app scannera les fichiers sélectionnés et les ajoutera à votre bibliothèque, organisés par métadonnées.<br><br>
 
 **Ajouter des fichiers locaux à une liste de lecture**<br>
-Pour ajouter des fichiers locaux à une liste de lecture, ouvrez l'écran « Listes de lecture » et touchez le bouton plus dans le coin supérieur droit. Sélectionnez « + Nouvelle liste de lecture », entrez un nom pour votre nouvelle liste de lecture, et sur l'écran suivant sélectionnez l'option « Fichiers sur cet appareil » et touchez « Ouvrir les fichiers... ». Sélectionnez les fichiers multimédia que vous souhaitez ajouter et touchez « Ouvrir » pour confirmer. Les fichiers seront ajoutés à votre liste de lecture, où vous pouvez modifier l'ordre des pistes et effectuer d'autres actions avec le bouton plus.<br><br>
+Pour ajouter des fichiers locaux à une liste de lecture, ouvrez l'écran « Playlists » et touchez le bouton plus dans le coin supérieur droit. Sélectionnez « + Nouvelle liste de lecture », entrez un nom pour votre nouvelle liste de lecture, et sur l'écran suivant sélectionnez l'option « Fichiers sur cet appareil » et touchez « Ouvrir les fichiers... ». Sélectionnez les fichiers multimédia que vous souhaitez ajouter et touchez « Ouvrir » pour confirmer. Les fichiers seront ajoutés à votre liste de lecture, où vous pouvez modifier l'ordre des pistes et effectuer d'autres actions avec le bouton plus.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment reprendre une liste de lecture là où je me suis arrêté ?" closed="true" %}}
-D'abord, assurez-vous que « Sauvegarder l'état du lecteur multimédia » est activé dans Réglages > Lecteur multimédia > Général. Lorsque vous passez à une autre liste de lecture et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : « Recherche », « Continuer la lecture », « Tout lire » et « Aléatoire ». Touchez « Continuer la lecture » pour reprendre la liste de lecture depuis le dernier état sauvegardé et la position multimédia.
+D'abord, assurez-vous que « Enregistrer la file d’attente de lecture » est activé dans Réglages > Lecteur multimédia > Général. Lorsque vous passez à une autre liste de lecture et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : « Rechercher », « Continuer la lecture », « Lire tout » et « Tout lire en aléatoire ». Touchez « Continuer la lecture » pour reprendre la liste de lecture depuis le dernier état sauvegardé et la position multimédia.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment transférer des vidéos vers Evervideo depuis mon ordinateur ?" closed="true" %}}
 Vous pouvez connecter votre ordinateur ou NAS personnel en utilisant les protocoles SMB, WebDAV ou DLNA. Alternativement, utilisez le Partage de fichiers iTunes pour transférer des fichiers multimédia.<br><br>
 
-Pour connecter un ordinateur en utilisant le protocole SMB, touchez « Fichiers » « Se connecter au stockage cloud » → SMB. Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partagé, entrez l'identifiant et le mot de passe et touchez « Terminé ». Si votre connexion est réussie, vous verrez le stockage connecté dans la section « Stockage cloud ».<br><br>
+Pour connecter un ordinateur en utilisant le protocole SMB, touchez « Fichiers » « Connecter un stockage cloud » → SMB. Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partagé, entrez l'identifiant et le mot de passe et touchez « Terminé ». Si votre connexion est réussie, vous verrez le stockage connecté dans la section « Stockage cloud ».<br><br>
 
 Un tutoriel complet disponible ici :<br>
 [Transférez vos fichiers de l'ordinateur vers l'iPhone en utilisant le protocole SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Pour le protocole WebDAV, toutes les étapes sont les mêmes sauf le champ URL. L'URL doit être au format http://nom-serveur ou https://nom-serveur si le serveur prend en charge SSL.<br><br>
 
-Wi-Fi Drive est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant un navigateur de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi. Ouvrez « Fichiers » → « Ordinateur » → « Se connecter via Wi-Fi » et activez le serveur. Ensuite, ouvrez un navigateur de bureau et entrez l'URL de l'application. Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br>
+Wi-Fi Drive est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant un navigateur de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi. Ouvrez « Fichiers » → « Ordinateur » → « Se connecter en utilisant le Wi-Fi » et activez le serveur. Ensuite, ouvrez un navigateur de bureau et entrez l'URL de l'application. Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br>
 Tutoriel plus détaillé disponible ici :<br>
 [Comment transférer des fichiers sans fil d'un ordinateur vers un iPhone en utilisant WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -461,7 +461,7 @@ Une fois ajouté, vous pouvez télécharger votre vidéo depuis le cloud.<br><br
 – Sélectionnez les fichiers que vous souhaitez télécharger et touchez le bouton « Télécharger ».<br><br>
 
 **Pour activer le mode hors ligne pour Artiste/Liste de lecture/Album**<br>
-– Ouvrez l'écran Artistes/Albums/Listes de lecture<br>
+– Ouvrez l'écran Artistes/Albums/Playlists<br>
 – Touchez la case à cocher « Mode hors ligne »<br>
 – L'Artiste/Album/Liste de lecture hors ligne apparaîtra dans la section « Fichiers » -> « Dossiers hors ligne ».<br><br>
 
@@ -477,7 +477,7 @@ Cette app prend en charge les **codecs audio système** par défaut et les **cod
 Oui, Evervideo prend en charge les connexions NAS en utilisant les protocoles **SMB**, **WebDAV** et **DLNA**.<br><br>
 
 **Pour connecter un NAS en utilisant le protocole SMB :**<br>
-• Touchez **Fichiers** -> **« Se connecter au stockage cloud » → SMB**.<br>
+• Touchez **Fichiers** -> **« Connecter un stockage cloud » → SMB**.<br>
 • Entrez l'adresse IP du serveur NAS et le nom du dossier partagé dans ce format : `smb://votre-ip/dossier-partagé`<br>
 • Choisissez la version du protocole : **Auto**, **SMB1** ou **SMB2**.<br>
 • Entrez l'identifiant et le mot de passe (si nécessaire).<br>
@@ -502,7 +502,7 @@ Si la connexion est réussie, vous verrez votre NAS dans la section **Stockage c
 
 **Transfert sans fil en utilisant un navigateur de bureau**<br>
 1. Lancez l'app : Ouvrez Evervideo.<br>
-2. Connectez-vous via Wi-Fi : Allez dans Fichiers → « Ordinateur » → « Se connecter via Wi-Fi ».<br>
+2. Connectez-vous via Wi-Fi : Allez dans Fichiers → « Ordinateur » → « Se connecter en utilisant le Wi-Fi ».<br>
 3. (Optionnel) Ajoutez la sécurité : Entrez un nom d'utilisateur et un mot de passe si nécessaire.<br>
 4. Démarrez Wi-Fi Drive : Touchez « Démarrer Wi-Fi Drive » et copiez l'URL fournie.<br>
 5. Ouvrez un navigateur (Safari, Chrome, Opera, Firefox, etc.) et entrez l'URL.<br>
@@ -551,9 +551,9 @@ Note : Assurez-vous que JavaScript est activé et que vous utilisez la dernière
 
   {{< ls-feature-card icon="library" title="Bibliothèque multimédia" subtitle="Organisez et explorez vos vidéos et votre musique par Albums, Genres, Récents et Favoris, ainsi que via la bibliothèque Photos d'iOS et la bibliothèque Apple Music." link="/docs/guide/evervideo/evervideo-guide-video-library" >}}
 
-  {{< ls-feature-card icon="collection" title="Listes de lecture" subtitle="Créez et organisez des listes pour vidéos, musique, séries ou cours et importez des fichiers M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
+  {{< ls-feature-card icon="collection" title="Playlists" subtitle="Créez et organisez des listes pour vidéos, musique, séries ou cours et importez des fichiers M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Lecteur multimédia" subtitle="Contrôlez la lecture, la file d'attente, l'Image dans l'image, les pistes audio et vidéo, les sous-titres principaux et secondaires, et les égaliseurs audio et vidéo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Lecteur multimédia" subtitle="Contrôlez la lecture, la file d'attente, l'Image dans l'image, les pistes audio et vidéo, les sous-titres intégrés et externes, et les égaliseurs audio et vidéo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Réglages" subtitle="Personnalisez l'apparence, le décodeur, les égaliseurs, les sous-titres, les widgets, la langue, le code, la sauvegarde et les réglages de performance d'Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

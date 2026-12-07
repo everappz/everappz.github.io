@@ -25,7 +25,7 @@ Di layar ini, Anda dapat menghubungkan setiap sumber yang menyimpan musik Anda. 
 ## Menghubungkan ke Cloud Storage
 
 - Buka tab **Koneksi**.
-- Pilih **Menghubungkan ke penyimpanan cloud** dari menu.
+- Pilih **Hubungkan penyimpanan cloud** dari menu.
 - Pilih layanan penyimpanan cloud dari daftar.
 - Masukkan kredensial Anda di halaman otorisasi resmi yang disediakan oleh penyedia cloud, lalu ketuk **Selesai**.
 
@@ -37,7 +37,7 @@ Jika Anda mengalami masalah, periksa koneksi internet dan login / kata sandi And
 
 ## Layanan Cloud Storage, Server Media, dan Protokol yang Didukung
 
-Flacbox mendukung berbagai sumber musik yang luar biasa luas. Semua di bawah ini berfungsi dari satu layar **Menghubungkan ke penyimpanan cloud**.
+Flacbox mendukung berbagai sumber musik yang luar biasa luas. Semua di bawah ini berfungsi dari satu layar **Hubungkan penyimpanan cloud**.
 
 **Penyimpanan cloud pribadi:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -47,7 +47,7 @@ Flacbox mendukung berbagai sumber musik yang luar biasa luas. Semua di bawah ini
 
 **Penyimpanan objek kompatibel S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan layanan lain yang mengekspos endpoint S3-API.
 
-**Penemuan jaringan lokal:** Bagian Perangkat yang Tersedia secara otomatis mencantumkan setiap layanan Bonjour / mDNS di jaringan Wi-Fi Anda sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
+**Penemuan jaringan lokal:** Bagian Perangkat yang tersedia secara otomatis mencantumkan setiap layanan Bonjour / mDNS di jaringan Wi-Fi Anda sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
 
 Setiap koneksi menggunakan **SDK resmi atau protokol terbuka** dari layanan tersebut, dengan otorisasi berbasis OAuth di mana didukung. Anda dapat menghubungkan beberapa akun dari layanan yang sama (misalnya, dua akun Google Drive, Dropbox pribadi di samping akun kerja, atau server Plex dan Jellyfin) dan menelusuri semuanya secara berdampingan di layar Koneksi.
 
@@ -81,13 +81,13 @@ Anda juga dapat menghubungkan komputer, NAS pribadi, atau perangkat jaringan lai
 
 ## Menghubungkan ke Komputer Menggunakan SMB
 
-- Ketuk **Menghubungkan ke penyimpanan cloud → SMB**.
+- Ketuk **Hubungkan penyimpanan cloud → SMB**.
 - Masukkan alamat IP komputer dan nama folder bersama di bidang URL menggunakan format `smb://computer-ip-address/shared-folder-name`.
-- Pilih versi protokol: **Auto**, **SMB1**, atau **SMB2**.
+- Pilih versi protokol: **Otomatis**, **SMB1**, atau **SMB2**.
 - Masukkan login dan kata sandi Anda (jika diperlukan).
 - Ketuk **Selesai**.
 
-Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian **Cloud Storage**. Tutorial lengkap tentang cara menghubungkan Mac atau PC menggunakan SMB tersedia [di sini](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
+Jika koneksi berhasil, Anda akan melihat penyimpanan yang terhubung di bagian **Penyimpanan cloud**. Tutorial lengkap tentang cara menghubungkan Mac atau PC menggunakan SMB tersedia [di sini](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
 ## Menghubungkan ke NAS Menggunakan WebDAV
 
@@ -101,40 +101,40 @@ Anda juga dapat berbagi perpustakaan musik yang terletak di PC Windows atau NAS 
 
 ## Menghubungkan ke NAS atau Server Menggunakan FTP, FTPS, atau SFTP
 
-Flacbox juga mendukung protokol transfer file klasik. Untuk menghubungkan server melalui FTP atau FTPS, ketuk **Menghubungkan ke penyimpanan cloud → FTP**, masukkan URL host dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk koneksi terenkripsi), berikan login dan kata sandi Anda, lalu ketuk **Selesai**. Untuk **SFTP** (SSH File Transfer Protocol), pilih **SFTP** dan berikan kata sandi atau pasangan kunci SSH. Keduanya berfungsi dengan perangkat NAS, host Linux, dan server mana pun yang memiliki daemon FTP / FTPS / SSH.
+Flacbox juga mendukung protokol transfer file klasik. Untuk menghubungkan server melalui FTP atau FTPS, ketuk **Hubungkan penyimpanan cloud → FTP**, masukkan URL host dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk koneksi terenkripsi), berikan login dan kata sandi Anda, lalu ketuk **Selesai**. Untuk **SFTP** (SSH File Transfer Protocol), pilih **SFTP** dan berikan kata sandi atau pasangan kunci SSH. Keduanya berfungsi dengan perangkat NAS, host Linux, dan server mana pun yang memiliki daemon FTP / FTPS / SSH.
 
 ## Menghubungkan ke NFS Share
 
-Flacbox menyertakan dukungan **NFS** (Network File System) — berguna untuk host Linux, server BSD, dan perangkat NAS yang lebih memilih untuk mengekspos perpustakaan musik melalui NFS daripada SMB. Pilih **NFS** di menu **Menghubungkan ke penyimpanan cloud**, masukkan alamat server dan jalur yang diekspor, lalu ketuk **Selesai**.
+Flacbox menyertakan dukungan **NFS** (Network File System) — berguna untuk host Linux, server BSD, dan perangkat NAS yang lebih memilih untuk mengekspos perpustakaan musik melalui NFS daripada SMB. Pilih **NFS** di menu **Hubungkan penyimpanan cloud**, masukkan alamat server dan jalur yang diekspor, lalu ketuk **Selesai**.
 
 ## Menghubungkan Plex Media Server
 
-Flacbox dapat terhubung langsung ke Plex Media Server dan menelusuri perpustakaan musik Anda berdasarkan Artis, Album, Genre, dan Daftar Putar. Ketuk **Menghubungkan ke penyimpanan cloud → Plex**, masuk dengan akun Plex Anda, pilih server, dan perpustakaan muncul di samping layanan cloud Anda. Server Plex di jaringan lokal yang sama juga ditemukan secara otomatis di bagian **Perangkat yang Tersedia**.
+Flacbox dapat terhubung langsung ke Plex Media Server dan menelusuri perpustakaan musik Anda berdasarkan Artis, Album, Genre, dan Daftar Putar. Ketuk **Hubungkan penyimpanan cloud → Plex**, masuk dengan akun Plex Anda, pilih server, dan perpustakaan muncul di samping layanan cloud Anda. Server Plex di jaringan lokal yang sama juga ditemukan secara otomatis di bagian **Perangkat yang tersedia**.
 
 ## Menghubungkan Server Jellyfin atau Emby
 
-Baik **Jellyfin** (open-source) maupun **Emby** (komersial) bekerja secara native di Flacbox. Ketuk **Menghubungkan ke penyimpanan cloud → Jellyfin** atau **Emby**, masukkan URL server Anda (seperti `http://server-ip:8096`) dan kredensial, dan perpustakaan musik Anda siap untuk di-streaming. Seperti Plex, perpustakaan di jaringan lokal tercantum secara otomatis di **Perangkat yang Tersedia**.
+Baik **Jellyfin** (open-source) maupun **Emby** (komersial) bekerja secara native di Flacbox. Ketuk **Hubungkan penyimpanan cloud → Jellyfin** atau **Emby**, masukkan URL server Anda (seperti `http://server-ip:8096`) dan kredensial, dan perpustakaan musik Anda siap untuk di-streaming. Seperti Plex, perpustakaan di jaringan lokal tercantum secara otomatis di **Perangkat yang tersedia**.
 
 ## Menghubungkan Server Subsonic atau Navidrome
 
-Flacbox menggunakan Subsonic API, yang berarti berfungsi dengan **Subsonic** itu sendiri, **Navidrome**, dan setiap server yang kompatibel dengan Subsonic lainnya — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Ketuk **Menghubungkan ke penyimpanan cloud → Subsonic**, masukkan URL server dan kredensial, dan perpustakaan muncul di layar Koneksi.
+Flacbox menggunakan Subsonic API, yang berarti berfungsi dengan **Subsonic** itu sendiri, **Navidrome**, dan setiap server yang kompatibel dengan Subsonic lainnya — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Ketuk **Hubungkan penyimpanan cloud → Subsonic**, masukkan URL server dan kredensial, dan perpustakaan muncul di layar Koneksi.
 
 ## Menghubungkan ke S3-Compatible Object Storage
 
-Flacbox menyertakan konektor yang kompatibel dengan S3. Ketuk **Menghubungkan ke penyimpanan cloud → S3 storage**, lalu masukkan URL endpoint, wilayah, kunci akses, kunci rahasia, dan nama bucket. Ini berfungsi dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan layanan lain yang mengekspos endpoint S3-API.
+Flacbox menyertakan konektor yang kompatibel dengan S3. Ketuk **Hubungkan penyimpanan cloud → S3 storage**, lalu masukkan URL endpoint, wilayah, kunci akses, kunci rahasia, dan nama bucket. Ini berfungsi dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan layanan lain yang mengekspos endpoint S3-API.
 
-## Perangkat yang Tersedia
+## Perangkat yang tersedia
 
 Bagian ini menampilkan setiap perangkat di jaringan lokal Anda yang dapat Anda hubungkan dari Flacbox melalui penemuan Bonjour. Untuk membuat koneksi, ikuti langkah-langkah berikut:
 
-- Buka aplikasi dan pergi ke bagian **Perangkat yang Tersedia** di bawah Koneksi.
+- Buka aplikasi dan pergi ke bagian **Perangkat yang tersedia** di bawah Koneksi.
 - Ketuk perangkat yang ingin Anda hubungkan.
 - Jika diperlukan, masukkan detail login Anda untuk menyelesaikan koneksi.
 
 Ini adalah cara tercepat untuk menemukan SMB, WebDAV, berbagi DLNA di jaringan rumah Anda tanpa mengetik alamat IP secara manual.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Flacbox Perangkat yang Tersedia di Jaringan Lokal" image="/docs/guide/flacbox/img/available-devies.webp" >}}
+  {{< ls-card title="" subtitle="Flacbox Perangkat yang tersedia di Jaringan Lokal" image="/docs/guide/flacbox/img/available-devies.webp" >}}
 {{< /cards >}}
 
 ## Wi-Fi Drive
@@ -144,7 +144,7 @@ Wi-Fi Drive adalah teknologi yang memudahkan transfer file nirkabel dari kompute
 ### Mengaktifkan Wi-Fi Drive
 
 - Buka aplikasi dan pergi ke tab **Koneksi**.
-- Pilih **Menghubungkan melalui Wi-Fi** untuk mengakses layar utama Wi-Fi Drive.
+- Pilih **Hubungkan menggunakan Wi-Fi** untuk mengakses layar utama Wi-Fi Drive.
 - (Opsional) Atur nama pengguna dan kata sandi untuk server web tertanam guna melindungi akses.
 - Ketuk **Mulai Wi-Fi Drive** untuk mengaktifkan Wi-Fi Drive.
 
@@ -201,7 +201,7 @@ Saat Anda membuka folder, Anda akan menemukan serangkaian tindakan yang tersedia
 
 - **Pilih** — aktifkan mode pemilihan file. Ini memungkinkan Anda memilih satu atau lebih file dalam folder dan melakukan tindakan pada seluruh pilihan.
 - **Folder Baru** — buat folder baru di folder saat ini.
-- **Mengaktifkan mode offline** — aktifkan mode offline untuk folder saat ini. Mode offline tidak hanya mengunduh file tetapi juga aktif memantau perubahan folder.
+- **Aktifkan mode offline** — aktifkan mode offline untuk folder saat ini. Mode offline tidak hanya mengunduh file tetapi juga aktif memantau perubahan folder.
 - **Unggah File** — unggah file dari perangkat Anda ke folder online.
 - **Cari** — cari file tertentu dalam folder saat ini.
 - **Urutkan** — urutkan file berdasarkan nama, ukuran, tanggal dimodifikasi, atau berdasarkan metadata.
@@ -213,9 +213,9 @@ Saat Anda perlu mengelola beberapa file di cloud storage, gunakan **Mode Pemilih
 
 - **Aktifkan Mode Pemilihan** — ketuk tombol **"..."** di sudut kanan atas dan pilih **Pilih**.
 - **Pilih File** — kotak centang muncul di sebelah setiap file dan folder. Ketuk untuk memilih satu atau beberapa item.
-- **Lakukan Tindakan** — setelah Anda memilih file atau folder, Anda akan memiliki akses ke Putar Berikutnya, Putar Nanti, Tambah ke Perpustakaan Musik, Tambah ke Daftar Putar, Salin, Unggah, Pindah, Ganti Nama, dan Hapus.
+- **Lakukan Tindakan** — setelah Anda memilih file atau folder, Anda akan memiliki akses ke Putar Berikutnya, Putar Nanti, Tambahkan ke perpustakaan, Tambahkan ke daftar putar, Salin, Unggah, Pindah, Ganti Nama, dan Hapus.
 
-Jika Anda lebih suka memperlakukan cloud storage yang terhubung sebagai hanya-baca (untuk mencegah penghapusan tidak sengaja), aktifkan Pengaturan → Manajer File → Mengedit File Online → Nonaktif untuk menyembunyikan semua operasi destruktif dari UI.
+Jika Anda lebih suka memperlakukan cloud storage yang terhubung sebagai hanya-baca (untuk mencegah penghapusan tidak sengaja), aktifkan Pengaturan → Pengelola file → Mengedit File Online → Nonaktif untuk menyembunyikan semua operasi destruktif dari UI.
 
 ## Tindakan File
 
@@ -223,10 +223,10 @@ Ketuk ikon **"..."** di dekat judul file untuk menampilkan menu tindakannya:
 
 - **Putar Berikutnya** — masukkan file di atas antrian pemutar, sehingga diputar setelah trek saat ini.
 - **Putar Nanti** — tambahkan file ke bagian bawah antrian pemutar.
-- **Tambah ke Perpustakaan Musik** — masukkan file ke perpustakaan musik Anda, diorganisir berdasarkan artis, album, genre, atau komposer.
-- **Tambah ke Daftar Putar** — tambahkan file ke daftar putar yang ada atau buat yang baru.
-- **Mengedit tag audio** — buka editor tag bawaan untuk memodifikasi metadata.
-- **Tambah ke Favorit** — tambahkan file ke daftar favorit Anda untuk akses cepat.
+- **Tambahkan ke perpustakaan** — masukkan file ke perpustakaan musik Anda, diorganisir berdasarkan artis, album, genre, atau komposer.
+- **Tambahkan ke daftar putar** — tambahkan file ke daftar putar yang ada atau buat yang baru.
+- **Edit tag audio** — buka editor tag bawaan untuk memodifikasi metadata.
+- **Tambahkan ke favorit** — tambahkan file ke daftar favorit Anda untuk akses cepat.
 - **Unduh** — unduh file atau folder ke perangkat Anda untuk digunakan secara offline.
 - **Ganti Nama** — ganti nama file langsung di penyimpanan jarak jauh.
 - **Pindah** — pindahkan file ke folder yang berbeda dalam cloud storage Anda.
@@ -234,7 +234,7 @@ Ketuk ikon **"..."** di dekat judul file untuk menampilkan menu tindakannya:
 - **Hapus** — hapus file secara permanen dari cloud storage Anda. **Tindakan ini tidak dapat dibatalkan.**
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Flacbox Lebih banyak tindakan untuk File di Cloud Storage yang Terhubung" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
+  {{< ls-card title="" subtitle="Flacbox Tindakan lainnya untuk File di Cloud Storage yang Terhubung" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
 {{< /cards >}}
 
 Jika daftar tindakan melebihi ruang layar yang tersedia, cukup gulir ke bawah dalam menu tindakan untuk mengakses opsi tambahan.
@@ -246,19 +246,19 @@ Untuk setiap folder di cloud storage Anda, berbagai tindakan tersedia dengan men
 - **Putar Semua** — ganti antrian pemutar saat ini dengan setiap item di folder yang dipilih.
 - **Putar Berikutnya** — tambahkan seluruh folder ke atas antrian pemutar.
 - **Putar Nanti** — tambahkan konten folder ke bagian bawah antrian pemutar.
-- **Tambah ke Perpustakaan Musik** — masukkan konten folder ke perpustakaan musik Anda.
-- **Tambah ke Daftar Putar** — tambahkan seluruh folder ke daftar putar.
-- **Tambah ke Favorit** — tambahkan folder ke favorit Anda untuk akses cepat.
-- **Mengaktifkan mode offline** — selain unduhan sederhana, ini terus memantau folder untuk file baru dan mengunduhnya secara otomatis saat muncul online.
+- **Tambahkan ke perpustakaan** — masukkan konten folder ke perpustakaan musik Anda.
+- **Tambahkan ke daftar putar** — tambahkan seluruh folder ke daftar putar.
+- **Tambahkan ke favorit** — tambahkan folder ke favorit Anda untuk akses cepat.
+- **Aktifkan mode offline** — selain unduhan sederhana, ini terus memantau folder untuk file baru dan mengunduhnya secara otomatis saat muncul online.
 - **Unduh** — unduh semua konten folder ke perangkat Anda untuk akses offline.
 - **Ganti Nama** — ganti nama folder langsung di penyimpanan jarak jauh.
 - **Pindah** — pindahkan folder ke lokasi yang berbeda dalam cloud storage Anda.
-- **Arsip (ZIP)** — bundel konten folder menjadi satu file ZIP (fitur Premium).
+- **Tambahkan ke arsip** — bundel konten folder menjadi satu file ZIP (fitur Premium).
 - **Hapus** — hapus folder dan kontennya secara permanen dari cloud storage Anda. **Tindakan ini tidak dapat dibatalkan.**
 
 ## Akses Cepat
 
-Bagian Akses Cepat terletak di bagian atas layar. Ini memberi Anda akses cepat ke file dan folder favorit serta yang baru dibuka dari layanan cloud yang terhubung. Setiap kali Anda membuka file atau folder dari cloud, itu ditambahkan ke daftar Baru Dibuka. Untuk menghapus daftar ini, buka Terbaru, ketuk tombol Lebih banyak tindakan, dan pilih Hapus Daftar.
+Bagian Akses Cepat terletak di bagian atas layar. Ini memberi Anda akses cepat ke file dan folder favorit serta yang baru dibuka dari layanan cloud yang terhubung. Setiap kali Anda membuka file atau folder dari cloud, itu ditambahkan ke daftar Baru Dibuka. Untuk menghapus daftar ini, buka Terbaru, ketuk tombol Tindakan lainnya, dan pilih Hapus Daftar.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Tautan Online dan Akses Cepat" image="/docs/guide/flacbox/img/online-links.webp" >}}

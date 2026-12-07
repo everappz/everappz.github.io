@@ -24,7 +24,7 @@ El Bluesound VAULT té un disc dur intern i funciona com un emmagatzematge conne
 
    ![Aplicacions Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Obriu la pantalla "Connexions" i seleccioneu l'element de menú "Connectar un servei al núvol".
+4. Obriu la pantalla "Connexions" i seleccioneu l'element de menú "Connectar un emmagatzematge al núvol".
 
    ![Pantalla de Connexions d'Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

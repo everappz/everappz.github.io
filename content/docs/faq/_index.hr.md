@@ -46,7 +46,7 @@ Kao zaobilazno rješenje možete koristiti protokol **WebDAV**, koji podržava p
 - **Korisničko ime:** Vaša pCloud e-mail adresa  
 - **Lozinka:** Lozinka vašeg pCloud računa  
 
-Otvorite aplikaciju → Veze → Poveži s pohranom u oblaku → Odaberite **WebDAV** → Unesite svoje podatke i URL poslužitelja.
+Otvorite aplikaciju → Veze → Povezati pohranu u oblaku → Odaberite **WebDAV** → Unesite svoje podatke i URL poslužitelja.
 
 Ova metoda omogućit će vam povezivanje s pCloud pohranom i pristup datotekama bez problema na starijim uređajima.
 {{% /ls-details %}}
@@ -73,7 +73,7 @@ Za aktivaciju Premiuma na Macu:<br>
 - Pokrenite aplikaciju na iOS uređaju i pričekajte 1 minutu da se informacije o kupnji učitaju<br>
 - Na Macu instalirajte aplikaciju iz App Storea koristeći **isti Apple ID**<br>
 - Pokrenite aplikaciju i pričekajte nekoliko sekundi za sinkronizaciju informacija<br>
-- Alternativno, dodirnite **Obnovi kupnje** u postavkama aplikacije na oba uređaja<br><br>
+- Alternativno, dodirnite **Vratiti kupnje** u postavkama aplikacije na oba uređaja<br><br>
 
 Vaše Premium funkcije trebale bi se zatim automatski aktivirati na Macu.
 {{% /ls-details %}}
@@ -82,11 +82,11 @@ Vaše Premium funkcije trebale bi se zatim automatski aktivirati na Macu.
 Trenutno **ne postoji automatska sinkronizacija** za popise za reprodukciju.<br><br>
 
 Možete koristiti jednu od sljedećih opcija:<br>
-- **Sigurnosna kopija i obnavljanje** iz postavki aplikacije [Kako prenijeti glazbenu biblioteku između uređaja u Evermusictu: vodič korak po korak](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
-- **Izvezi popis za reprodukciju u M3U** pa uvezi na drugom uređaju:<br>
+- **Sigurnosna kopija i obnova** iz postavki aplikacije [Kako prenijeti glazbenu biblioteku između uređaja u Evermusictu: vodič korak po korak](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+- **Izvezite popis za reprodukciju u M3U** pa ga uvezite na drugom uređaju:<br>
   - [Kako izvesti popise za reprodukciju](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [Kako uvesti popise za reprodukciju](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
-- **Arhiviraj popis za reprodukciju ili albume** i prenesi putem ZIP-a:<br>
+- **Arhivirajte popis za reprodukciju ili albume** i prenesite putem ZIP-a:<br>
   - [Vodič za arhiviranje popisa za reprodukciju](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/)
 {{% /ls-details %}}
 
@@ -96,7 +96,7 @@ Da, vaša privatnost naša je najviša prioritet.<br><br>
 - Svi podaci — glazbene datoteke, postavke, cloud prijave — ostaju na vašem uređaju<br>
 - Vjerodajnice za prijavu sigurno su pohranjene u **iOS Keychain**<br>
 - Prikupljamo samo anonimna izvješća o rušenjima i korištenju<br>
-- Možete se isključiti u **Postavke aplikacije → Analitika**<br><br>
+- Možete se isključiti u **Postavke aplikacije → Analitika i prikupljanje podataka**<br><br>
 
 Više informacija:<br>
 - [Pravila privatnosti](/legal/privacy-policy/)<br>
@@ -111,17 +111,17 @@ Da, Obiteljsko dijeljenje je podržano.<br><br>
 
 Za dijeljenje kupnji unutar aplikacije:<br>
 - Provjerite je li kupnja postavljena za dijeljenje s vašom obiteljskom grupom<br>
-- Na uređaju člana obitelji idite na **Postavke > Kupnje > Obnovi kupnje**<br>
+- Na uređaju člana obitelji idite na **Postavke > Kupnje > Vratiti kupnje**<br>
 - Time će se zatražiti podaci o kupnji s Appleovih poslužitelja i aktivirati na njihovom uređaju
 {{% /ls-details %}}
 
 {{% ls-details title="Kako ubrzati sinkronizaciju metapodataka i oblaka?" closed="true" %}}
 Za poboljšanje brzine sinkronizacije, omogućite pozadinske zadatke:<br><br>
 
-- **Postavke → Glazbena biblioteka → Čitanje metapodataka → Čitanje metapodataka u pozadini**<br>
-- **Postavke → Glazbena biblioteka → Online sinkronizacija glazbe → Pozadinska sinkronizacija**<br><br>
+- **Postavke → Biblioteka → Skeniranje metapodataka → Pozadinsko skeniranje**<br>
+- **Postavke → Biblioteka → Skeniranje pohrane u oblaku → Pozadinsko skeniranje**<br><br>
 
-Na macOS-u povećajte brzinu čitanja metapodataka putem **Postavke → Glazbena biblioteka**.<br>
+Na macOS-u povećajte brzinu čitanja metapodataka putem **Postavke → Biblioteka → Skeniranje metapodataka → Brzina čitanja metapodataka**.<br>
 Ako je player aktivan (reproducira se zvuk), iOS neće suspendirati aplikaciju, što omogućuje kontinuiranu sinkronizaciju.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Pretplatu možete otkazati prema Appleovim službenim uputama:<br>
 
 {{% ls-details title="Kako se spojiti i streamati zvuk s WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Kada dodajete vezu u aplikaciji putem **Veze > Poveži s pohranom u oblaku > My Cloud Home**, to je službeno dizajnirano za podršku **WD MyCloud Home** uređajima.<br>
+Kada dodajete vezu u aplikaciji putem **Veze > Povezati pohranu u oblaku > My Cloud Home**, to je službeno dizajnirano za podršku **WD MyCloud Home** uređajima.<br>
 WD MyCloud EX2 Ultra koristi ograničeni pristup za aplikacije.<br><br>
 
 Međutim, ako ste se uspješno povezali s **WD MyCloud EX2 Ultra**, **WD MyCloud Mirrorom** ili drugim modelom pohrane **WD MyCloud**, još ga uvijek možete koristiti sa sljedećim zaobilaznim rješenjem:<br><br>
 
-1. Otvorite **Veze → Poveži s pohranom u oblaku → My Cloud Home**<br>
+1. Otvorite **Veze → Povezati pohranu u oblaku → My Cloud Home**<br>
 2. Kreirajte mapu koristeći ugrađeni upravitelj datoteka<br>
 3. Učitajte glazbene datoteke u ovu mapu<br>
 4. One će biti pohranjene u "sandbox" dostupan samo aplikaciji<br>
@@ -176,28 +176,28 @@ Evo podržanih shema:<br><br>
 
 {{% ls-details title="Glazba prestaje svirati kada je aplikacija u pozadini — kako to popraviti?" closed="true" %}}
 Ako aplikacija padne ili zastane u pozadini:<br>
-- Idite na **Postavke > Glazbena biblioteka > Online sinkronizacija glazbe > Pozadinska sinkronizacija → Onemogući**<br>
-- **Postavke > Glazbena biblioteka > Čitanje metapodataka > Čitanje metapodataka u pozadini → Onemogući**<br>
+- Idite na **Postavke > Biblioteka > Skeniranje pohrane u oblaku > Pozadinsko skeniranje → Onemogući**<br>
+- **Postavke > Biblioteka > Skeniranje metapodataka > Pozadinsko skeniranje → Onemogući**<br>
 - **Postavke > Upravitelj datoteka > Pozadinski prijenosi → Onemogući**
 {{% /ls-details %}}
 
 {{% ls-details title="Reprodukcija bez praznina ne radi — kako to popraviti?" closed="true" %}}
 Reprodukcija bez praznina ovisi o verziji iOS-a i audio enginu.<br>
 Pokušajte promijeniti audio engine:<br>
-- Idite na **Postavke → Audio player → Općenito → Audio procesor**<br>
-- Odaberite **Core Audio** za bolju podršku reprodukcije bez praznina
+- Idite na **Postavke → Audio reproduktor → Općenito → Mehanizam reprodukcije**<br>
+- Odaberite **Zvučni efekti** — reprodukcija bez stanki radi samo s ovim mehanizmom
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto aplikacija prikazuje samo 100 stavki na popisu?" closed="true" %}}
 Aplikacija koristi straničenje radi performansi.<br>
 Za onemogućavanje:<br>
-- Idite na **Postavke → Personalizacija → Ograničenje učitavanja sadržaja → Deaktivirano**<br>
+- Idite na **Postavke → Personalizacija → Stavki po stranici → Sve stavke**<br>
 Sada će se sve stavke učitati odjednom.
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto postoje čudni znakovi u metapodacima?" closed="true" %}}
 Pokušajte omogućiti normalizaciju metapodataka:<br>
-- **Postavke → Glazbena biblioteka → Čitanje metapodataka → Normaliziraj kodiranje metapodataka**
+- **Postavke → Biblioteka → Skeniranje metapodataka → Normalizirati kodiranje metapodataka**
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto aplikacija ne može čitati nazive mapa s posebnim znakovima?" closed="true" %}}
@@ -206,7 +206,7 @@ Ovo je poznati problem s **SMB2 protokolom**.<br><br>
 Isprobajte sljedeća rješenja:<br>
 - Omogućite **SMB1** na vašem poslužitelju i u postavkama aplikacije<br>
 - Koristite **sistemski odabir datoteka**:<br>
-  - Idite na **Lokalne datoteke > Datoteke na ovom uređaju > Otvori datoteke...**<br>
+  - Idite na **Lokalne datoteke > Datoteke na ovom iPhoneu/iPadu/Macu > Otvoriti datoteke...**<br>
   - Odaberite mape/datoteke koristeći Appleov izvorni izbornik<br><br>
 
 Alternativno, povežite se koristeći **WebDAV** ili **DLNA** ako vaš NAS to podržava.
@@ -219,7 +219,7 @@ Idite na [https://www.icloud.com](https://www.icloud.com) u pregledniku, kreiraj
 – **Kako upravljati iCloud pohranom?**  <br>
 Imate dvije mogućnosti:  <br>
 1. Koristite [https://www.icloud.com](https://www.icloud.com) u pregledniku za organiziranje, učitavanje ili brisanje datoteka.<br>  
-2. U aplikaciji, nakon spajanja na iCloud putem **Veze → Poveži s pohranom u oblaku → iCloud Drive**, koristite ugrađeni upravitelj datoteka za učitavanje, preuzimanje, preimenovanje mapa ili brisanje datoteka izravno u vašoj iCloud pohrani — bez njihovog spremanja na uređaj.<br>
+2. U aplikaciji, nakon spajanja na iCloud putem **Veze → Povezati pohranu u oblaku → iCloud Drive**, koristite ugrađeni upravitelj datoteka za učitavanje, preuzimanje, preimenovanje mapa ili brisanje datoteka izravno u vašoj iCloud pohrani — bez njihovog spremanja na uređaj.<br>
 
 ⚠️ Budite oprezni pri brisanju datoteka. Aplikacija ih trajno briše (neće ići u smeće i ne mogu se oporaviti).<br>
 
@@ -237,7 +237,7 @@ Imate nekoliko pouzdanih opcija za premještanje glazbene biblioteke s Windows 1
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Bežično putem Wi-Fi Drivea**  <br>
-   Omogućite funkciju **WiFi Drive** unutar aplikacije i učitajte glazbu putem preglednika na računalu.  
+   Omogućite funkciju **Wi-Fi Drive** unutar aplikacije i učitajte glazbu putem preglednika na računalu.  
    Upute korak po korak ovdje:  
    [Kako prenijeti glazbene datoteke s računala na iPhone bez iTunesa koristeći WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

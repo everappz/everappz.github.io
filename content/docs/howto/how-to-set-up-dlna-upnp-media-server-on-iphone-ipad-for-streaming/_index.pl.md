@@ -37,7 +37,7 @@ Przejdź do **Ustawienia**, następnie **Udostępnianie**, następnie **Połącz
 
 ### Krok 3: Rozpocznij udostępnianie
 
-Wróć na kartę **Udostępnianie** i dotknij dużego przycisku **Start**. Twoje urządzenie jest teraz serwerem multimediów w Twojej sieci Wi-Fi. Pojawia się na innych urządzeniach pod swoją przyjazną nazwą, tą pokazywaną jako nazwa urządzenia w aplikacji (coś w rodzaju „Speedy-Hare”, dopóki jej nie zmienisz).
+Wróć na kartę **Udostępnianie** i dotknij dużego przycisku **Uruchom**. Twoje urządzenie jest teraz serwerem multimediów w Twojej sieci Wi-Fi. Pojawia się na innych urządzeniach pod swoją przyjazną nazwą, tą pokazywaną jako nazwa urządzenia w aplikacji (coś w rodzaju „Speedy-Hare”, dopóki jej nie zmienisz).
 
 Strumieniowanie DLNA jest zawsze otwarte, więc na telewizorze nie trzeba wpisywać żadnego hasła. Trzymaj Everdisk otwarty na ekranie, gdy oglądasz, ponieważ iOS wstrzymuje aplikacje wypchnięte całkowicie w tło.
 

@@ -119,9 +119,9 @@ Ini adalah pengaturan tunggal yang paling penting untuk kompatibilitas. ID3v2 ad
 
 > **Aturan praktis:** jika tag Anda ditampilkan dengan benar di mana pun dengan v2.4, biarkan tetap aktif. Jika satu pemutar penting saja menampilkan karakter salah, kosong, atau gagal membaca tag, matikan v2.4 dan simpan ulang.
 
-#### Duplikasi tag
+#### Duplikatkan tag
 
-Ketika Anda mengaktifkan **Duplikasi tag**, Evertag menulis bidang metadata umum (judul, artis, album, dll) ke **kedua bagian ID3v1 dan ID3v2** dari berkas. Hal ini meningkatkan kompatibilitas dengan pemutar yang sangat lama yang hanya membaca ID3v1 (tag 128-byte asli di akhir berkas).
+Ketika Anda mengaktifkan **Duplikatkan tag**, Evertag menulis bidang metadata umum (judul, artis, album, dll) ke **kedua bagian ID3v1 dan ID3v2** dari berkas. Hal ini meningkatkan kompatibilitas dengan pemutar yang sangat lama yang hanya membaca ID3v1 (tag 128-byte asli di akhir berkas).
 
 - **Sebagian besar pengguna tidak memerlukannya.** Pemutar modern membaca ID3v2 terlebih dahulu.
 - **Aktifkan hanya jika** Anda berurusan dengan perangkat keras vintage atau perangkat lunak tertentu yang mengabaikan ID3v2.
@@ -131,32 +131,32 @@ Ketika Anda mengaktifkan **Duplikasi tag**, Evertag menulis bidang metadata umum
 Ketika Anda mengedit tag pada berkas yang disimpan di cloud yang terhubung (Google Drive, Dropbox, OneDrive, iCloud, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, SFTP, dll), Evertag harus mengunggah berkas yang dimodifikasi kembali. Anda mengontrol caranya:
 
 - **Tampilkan pesan konfirmasi** *(default, direkomendasikan)* — Evertag menanyakan sebelum mengunggah. Terbaik untuk pengguna hati-hati dan perpustakaan bersama.
-- **Perbarui metadata berkas secara otomatis** — mengunggah diam-diam setelah setiap penyuntingan. Terbaik untuk pengguna tunggal dengan koneksi cepat dan andal yang banyak menyunting.
-- **Jangan perbarui metadata berkas** — Evertag hanya mengedit salinan lokal. Berguna untuk pratinjau perubahan tanpa mengirimkannya ke cloud.
+- **Perbarui metadata file secara otomatis** — mengunggah diam-diam setelah setiap penyuntingan. Terbaik untuk pengguna tunggal dengan koneksi cepat dan andal yang banyak menyunting.
+- **Jangan perbarui metadata file** — Evertag hanya mengedit salinan lokal. Berguna untuk pratinjau perubahan tanpa mengirimkannya ke cloud.
 
 ### Mengedit berkas online: pembersihan berkas lokal
 
 Untuk mengedit berkas jarak jauh, Evertag mengunduhnya ke perangkat Anda terlebih dahulu. Setelah penyuntingan, Anda memilih apa yang terjadi pada salinan lokal itu:
 
-- **Selalu hapus berkas yang diunduh** — Evertag menghapus berkas sementara setelah penyuntingan. **Direkomendasikan** jika ruang penyimpanan terbatas atau Anda mengerjakan berkas orang lain.
-- **Jangan hapus berkas yang diunduh** — menyimpan berkas yang disunting di perangkat Anda. Berguna jika Anda menginginkan baik salinan offline maupun salinan cloud yang diperbarui.
+- **Selalu hapus file yang diunduh** — Evertag menghapus berkas sementara setelah penyuntingan. **Direkomendasikan** jika ruang penyimpanan terbatas atau Anda mengerjakan berkas orang lain.
+- **Jangan hapus file yang diunduh** — menyimpan berkas yang disunting di perangkat Anda. Berguna jika Anda menginginkan baik salinan offline maupun salinan cloud yang diperbarui.
 
 ### Tombol di layar utama
 
 Layar utama editor tag Evertag dapat menampilkan atau menyembunyikan tombol untuk operasi individual. Aktifkan hanya yang benar-benar Anda gunakan agar UI tetap fokus:
 
-- **Cari tag audio otomatis** — menemukan metadata yang hilang secara online berdasarkan sidik jari audio berkas.
-- **Cari tag audio manual** — cari berdasarkan judul/artis bila pencarian otomatis meleset.
+- **Cari tag audio secara otomatis** — menemukan metadata yang hilang secara online berdasarkan sidik jari audio berkas.
+- **Cari tag audio secara manual** — cari berdasarkan judul/artis bila pencarian otomatis meleset.
 - **Cari sampul album** — menemukan dan menyematkan sampul berkualitas tinggi.
 - **Simpan sampul album** — mengekspor sampul yang disematkan ke pustaka foto atau berkas Anda.
-- **Normalisasi encoding** — memperbaiki teks non-Latin yang rusak akibat encoding lama (sangat berguna untuk track Sirilik, Mandarin, dan Jepang yang di-rip dengan perangkat lunak legacy).
+- **Normalisasi pengodean** — memperbaiki teks non-Latin yang rusak akibat encoding lama (sangat berguna untuk track Sirilik, Mandarin, dan Jepang yang di-rip dengan perangkat lunak legacy).
 - **Hapus tag audio** — menghapus semua tag dari berkas. Berguna sebelum penyetelan tag yang bersih.
 
 ### Tampilkan tag yang diperluas
 
 Aktifkan ini untuk menampilkan kumpulan lengkap bidang metadata di luar judul/artis/album/tahun dasar — termasuk BPM, konduktor, artis asli, suasana, hak cipta, encoder, komentar, lirik, dan lainnya. Fitur untuk pengguna mahir; sebagian besar pengguna kasual tidak memerlukannya.
 
-### Edit berkas secara bersamaan
+### Edit file secara bersamaan
 
 Ketika diaktifkan, Evertag memungkinkan Anda mengedit metadata di **beberapa berkas yang dipilih sekaligus** — atur album artist, tahun, atau genre yang sama untuk seluruh album dalam satu operasi. Ini cara tercepat membersihkan perpustakaan besar yang tidak terorganisir.
 
@@ -170,7 +170,7 @@ Jawaban singkat: **layanan streaming tidak selalu menghormati tag lokal Anda.** 
 
 - **ID3v2.4: ON** — Apple Music menangani UTF-8 dengan benar.
 - **Sampul album: Besar** — aplikasi Apple merender sampul besar dengan baik; Asli berlebihan.
-- **Duplikasi tag: OFF** — tidak diperlukan.
+- **Duplikatkan tag: OFF** — tidak diperlukan.
 - Pastikan **Album Artist** terisi dengan benar — Apple Music menggunakannya untuk pengelompokan.
 
 ### Menyiapkan berkas untuk Spotify Local Files
@@ -201,7 +201,7 @@ Server media self-hosted ini sangat toleran. Mereka membaca v2.3 dan v2.4 dengan
 
 - **ID3v2.4: OFF** (gunakan ID3v2.3) — head unit lama sering tidak mendukung v2.4.
 - **Sampul album: Sedang** — banyak layar mobil tersangkut pada sampul tertanam yang besar.
-- **Duplikasi tag: ON** — stereo mobil yang lebih tua kadang hanya membaca fallback ID3v1.
+- **Duplikatkan tag: ON** — stereo mobil yang lebih tua kadang hanya membaca fallback ID3v1.
 
 ## Peningkatan lainnya
 
@@ -249,12 +249,12 @@ Untuk sebagian besar pengguna: **Besar**. Tampak hebat di ponsel, iPad, Mac, dan
 Ya. Menyematkan sampul 3.000 × 3.000 px dapat menambah beberapa megabyte pada satu berkas audio. Pada perpustakaan 1.000 track, itu mencapai gigabyte. Jika ruang penyimpanan terbatas, gunakan Sedang atau Besar; jika Anda streaming dari NAS yang ukurannya tidak masalah, Sangat besar atau Asli boleh.
 {{% /ls-details %}}
 
-{{% ls-details title="Apa itu Duplikasi tag dan haruskah saya mengaktifkannya?" closed="true" %}}
-Duplikasi tag menulis metadata inti ke bagian ID3v1 (warisan 128-byte) dan ID3v2 (modern) dari berkas. Aktifkan hanya jika Anda menargetkan pemutar yang sangat lama atau perangkat keras yang membaca ID3v1. Untuk semua yang modern (smartphone, komputer, stereo mobil terbaru), biarkan mati.
+{{% ls-details title="Apa itu Duplikatkan tag dan haruskah saya mengaktifkannya?" closed="true" %}}
+Duplikatkan tag menulis metadata inti ke bagian ID3v1 (warisan 128-byte) dan ID3v2 (modern) dari berkas. Aktifkan hanya jika Anda menargetkan pemutar yang sangat lama atau perangkat keras yang membaca ID3v1. Untuk semua yang modern (smartphone, komputer, stereo mobil terbaru), biarkan mati.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Evertag mengedit tag langsung pada berkas cloud?" closed="true" %}}
-Ya. Sambungkan ke cloud Anda (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, dll) atau melalui FTP/SFTP/NFS, lalu buka berkas dan edit tag seolah-olah berkas itu lokal. Evertag mengunduh berkas, menerapkan penyuntingan Anda, dan mengunggah versi yang diperbarui kembali. Anda dapat memilih antara mode «Selalu tanya», «Auto-upload», atau «Jangan upload» di pengaturan.
+Ya. Sambungkan ke cloud Anda (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, dll) atau melalui FTP/SFTP/NFS, lalu buka berkas dan edit tag seolah-olah berkas itu lokal. Evertag mengunduh berkas, menerapkan penyuntingan Anda, dan mengunggah versi yang diperbarui kembali. Anda dapat memilih antara «Tampilkan pesan konfirmasi», «Perbarui metadata file secara otomatis», atau «Jangan perbarui metadata file» di pengaturan.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengedit tag FLAC di iPhone dengan Evertag?" closed="true" %}}
@@ -266,7 +266,7 @@ Buka Evertag, buka Connections, pilih SFTP, dan masukkan hostname atau IP server
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya mengedit tag pada beberapa berkas sekaligus?" closed="true" %}}
-Ya. Aktifkan **Edit berkas secara bersamaan** di pengaturan. Pilih beberapa berkas, buka editor tag, dan setiap bidang yang Anda ubah akan diterapkan ke semua berkas yang dipilih. Ini cara tercepat untuk mengatur album artist, tahun, atau genre yang sama untuk seluruh album.
+Ya. Aktifkan **Edit file secara bersamaan** di pengaturan. Pilih beberapa berkas, buka editor tag, dan setiap bidang yang Anda ubah akan diterapkan ke semua berkas yang dipilih. Ini cara tercepat untuk mengatur album artist, tahun, atau genre yang sama untuk seluruh album.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah pembaruan ke Evertag 4.2 gratis?" closed="true" %}}

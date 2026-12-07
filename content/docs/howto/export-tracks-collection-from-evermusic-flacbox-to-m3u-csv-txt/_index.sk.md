@@ -17,11 +17,11 @@ Export nedávnych, obľúbených, albumov a playlistov z aplikácie do externéh
 
 ## Výber formátu
 
-Na export nedávnych otvorte sekciu «Hudobná knižnica» a vyberte položku ponuky «Nedávne».
+Na export nedávnych otvorte sekciu «Knižnica» a vyberte položku ponuky «Nedávne».
 
 ![hudobná knižnica](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Na ďalšej obrazovke klepnite na tlačidlo «Viac» v pravom hornom rohu a vyberte «Export zoznamu skladieb».
+Na ďalšej obrazovke klepnite na tlačidlo «Viac» v pravom hornom rohu a vyberte «Exportovať zoznam».
 
 ![export nedávnych](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -41,7 +41,7 @@ Tento formát je de facto štandardom pre vytváranie playlistov. Je skvelý, pr
 
 ## Formát CSV
 
-Teraz vyberme CSV a pozrime sa, čo dostaneme. Jednoducho vyberte CSV a stlačte tlačidlo «Export».
+Teraz vyberme CSV a pozrime sa, čo dostaneme. Jednoducho vyberte CSV a stlačte tlačidlo «Exportovať».
 
 ![výber formátu súboru](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_001c15e241744c1bab444c64f278b6d8~mv2.png)
 
@@ -85,11 +85,11 @@ Napríklad:
 
 ## Formát M3U
 
-Ďalej vás prevedieme exportom playlistu do formátu M3U, čo je de facto štandard pre súbory playlistov. Hlavnou podmienkou pre úspešný export playlistu je, že všetky súbory v playliste musia byť umiestnené na rovnakom úložisku, či už ide o cloudovú službu ako Google Drive, lokálne súbory alebo súbory na vašom zariadení. Na začatie procesu exportu otvorte akýkoľvek playlist a klepnite na tlačidlo «Viac» v pravom hornom rohu, potom vyberte položku ponuky «Export zoznamu skladieb».
+Ďalej vás prevedieme exportom playlistu do formátu M3U, čo je de facto štandard pre súbory playlistov. Hlavnou podmienkou pre úspešný export playlistu je, že všetky súbory v playliste musia byť umiestnené na rovnakom úložisku, či už ide o cloudovú službu ako Google Drive, lokálne súbory alebo súbory na vašom zariadení. Na začatie procesu exportu otvorte akýkoľvek playlist a klepnite na tlačidlo «Viac» v pravom hornom rohu, potom vyberte položku ponuky «Exportovať zoznam».
 
 ![obrazovka playlistu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Na ďalšej obrazovke vyberte formát súboru «M3U», kde nájdete dve možnosti pre «Typ umiestnenia mediálnych súborov»:
+Na ďalšej obrazovke vyberte formát súboru «M3U», kde nájdete dve možnosti pre «Formát cesty k multimediálnym súborom»:
 
 ![obrazovka výberu formátu exportu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Výstupná URL mediálneho súboru bude vyzerať približne takto:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Po výbere «Typu umiestnenia mediálnych súborov» klepnite na «Export». Aplikácia vás vyzve, aby ste vybrali cieľový priečinok pre export súboru M3U. Klepnite na «Hotovo» na potvrdenie výberu.
+Po výbere nastavenia «Formát cesty k multimediálnym súborom» klepnite na «Exportovať». Aplikácia vás vyzve, aby ste vybrali cieľový priečinok pre export súboru M3U. Klepnite na «Hotovo» na potvrdenie výberu.
 
 ![výber priečinka](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Klepnutím na ňu zobrazíte exportovaný súbor v aplikácii.
 
 ![exportovaný súbor m3u v zozname súborov](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Ak ste na predchádzajúcom kroku vybrali «Relatívna cesta» ako «Typ umiestnenia mediálnych súborov», výstupný súbor bude v nasledujúcom formáte:
+Ak ste na predchádzajúcom kroku vybrali «Relatívna cesta» ako «Formát cesty k multimediálnym súborom», výstupný súbor bude v nasledujúcom formáte:
 
 ```
 #EXTM3U

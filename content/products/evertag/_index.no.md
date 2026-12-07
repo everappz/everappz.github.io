@@ -204,7 +204,7 @@ Denne versjonen er flott for brukere som ønsker å prøve Evertags kjernefunksj
 **Evertag Premium (månedlig, årlig eller livstid)**  <br>
 Oppgradering til Premium fjerner annonser og låser opp det fulle potensialet til Evertag. Du får ubegrenset tilgang til alle funksjoner: rediger over 120+ tagger, masseredigering av flere filer, fiks koding og administrer ubegrensede favoritter. Du kan koble til ubegrensede skylagringstjenester, utføre ubegrensede automatiske taggsøk og søke etter ubegrensede albumomslag.<br><br>
 
-Premium-brukere får også tilgang til fullstendige personaliseringsinnstillinger, inkludert muligheten til å endre appikon og tema. Denne planen er ideell for musikksamlere, DJer eller alle som administrerer store musikkbiblioteker på tvers av forskjellige enheter og skyplattformer.<br><br>
+Premium-brukere får også tilgang til fullstendige personaliseringsinnstillinger, inkludert muligheten til å endre tema. Denne planen er ideell for musikksamlere, DJer eller alle som administrerer store musikkbiblioteker på tvers av forskjellige enheter og skyplattformer.<br><br>
 
 **Prisalternativer**  <br>
 • Premium månedlig — $1.99/måned  <br>
@@ -219,7 +219,7 @@ Hvert premium-alternativ inkluderer det samme funksjonssettet, slik at du kan ve
 Evertag bruker bare offisiell SDK og sikre tilkoblinger for å samhandle med tilkoblede skytjenester. Innlogging og passord er ikke tilgjengelig for applikasjonen. Alle forespørsler fra applikasjonen til skytjenesten er krypterte.<br>
 Når du skriver inn innlogging og passord, viser applikasjonen den offisielle autorisasjonssiden som leveres av skytjenesteleverandøren, og hele autorisasjonsprosessen foregår utenfor applikasjonen. Skytjenesteleverandøren sender et auth-token til applikasjonen etter vellykket autorisasjon, og det tokenet brukes til å utføre API-kall.<br><br>
 
-Auth-token er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring. Auth-token lagres på enheten din i sikker systemlagring kalt Keychain. Du kan laste ned filene dine fra den tilkoblede skytjenesten til enheten, og disse filene vil bli plassert i appens «Documents»-mappe. Du kan fjerne disse filene når som helst ved hjelp av den innebygde filbehandleren.<br>
+Auth-token er en digital nøkkel som lar tredjepartsapplikasjoner samhandle med skylagring. Auth-token lagres på enheten din i sikker systemlagring kalt Keychain. Du kan laste ned filene dine fra den tilkoblede skytjenesten til enheten, og disse filene vil bli plassert i appens «Dokumenter»-mappe. Du kan fjerne disse filene når som helst ved hjelp av den innebygde filbehandleren.<br>
 Applikasjonen deler ingen informasjon fra den tilkoblede skykontoen. Du kan tilbakekalle tilgangen til skykontoen din når som helst ved å åpne kontoinnstillingssiden i nettleseren din.<br><br>
 
 For å avvise auth-token, logg inn på kontoen din i nettleseren og naviger til innstillingssiden. Der finner du alle tredjepartsapper som er koblet til skykontoen din, og du kan fjerne hvilken som helst av dem hvis du ikke lenger ønsker å bruke den applikasjonen.<br><br>
@@ -229,7 +229,7 @@ Du kan også koble fra de tilkoblede skykontoene i applikasjonen, og auth-token 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan redigere metadata for filer i lokalt nedlastet musikk på iPhone?" closed="true" %}}
-Når du har installert applikasjonen, åpne «Lokale filer»-skjermen og bla ned til «Filer på denne iPhone»-seksjonen.<br>
+Når du har installert applikasjonen, åpne «Filer»-fanen og bla ned til «Filer på denne iPhone»-seksjonen.<br>
 Derfra velger du «Åpne filer...» hvis du trenger å velge flere lydfiler, eller «Åpne mappe...» hvis du vil velge en musikkmappe.<br>
 Appen vil skanne mappens innhold, og alle funnet lydfiler vil bli valgt.<br>
 Naviger til musikkmappen din, trykk «Åpne» for å bekrefte valget ditt, og filene vil bli lagt til i taggredigereren.<br>
@@ -279,7 +279,7 @@ En fullstendig veiledning tilgjengelig her:<br>
 
 **Wi-Fi Drive** er en populær teknologi som lar deg overføre filer fra datamaskinen til en iOS-enhet trådløst via en nettleser på datamaskinen.<br>
 For å bruke denne funksjonen må enheten og datamaskinen din være koblet til det samme Wi-Fi-nettverket.<br>
-Åpne «Tilkoblinger» → «Datamaskin» → «Koble til via Wi-Fi» og aktiver serveren.<br>
+Åpne «Filer» → «Datamaskin» → «Koble til med Wi-Fi» og aktiver serveren.<br>
 Åpne deretter en nettleser på datamaskinen og skriv inn URL-en fra applikasjonen.<br>
 Du kan dra og slippe filer fra datamaskinen til den åpne nettsiden, og de vil vises på enheten.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Hvordan laste ned filer?" closed="true" %}}
 Før du kan laste ned lydfiler og redigere lydtagger, må du koble til en skylagringstjeneste.<br>
-Åpne «Tilkoblinger»-skjermen og legg til skylagringsleverandøren din.<br>
+Åpne «Filer»-fanen og legg til skylagringsleverandøren din.<br>
 Når den er lagt til, kan du begynne å laste ned filer til appen.<br><br>
 
 For å laste ned filer fra skyen:<br>
@@ -348,7 +348,7 @@ Du finner og endrer disse alternativene i Evertag-innstillingene under seksjonen
 
 
 {{% ls-details title="Hvordan legge til en ny konto?" closed="true" %}}
-For å koble til en skytjeneste, åpne «Tilkoblinger»-fanen → velg «Koble til skylagring»-menyelementet → velg en skylagringstjeneste fra listen → skriv inn legitimasjonen din og trykk «Ferdig».<br><br>
+For å koble til en skytjeneste, åpne «Filer»-fanen → velg «Koble til skylagring»-menyelementet → velg en skylagringstjeneste fra listen → skriv inn legitimasjonen din og trykk «Ferdig».<br><br>
 
 Hvis du opplever problemer, sørg for at internettforbindelsen din er aktiv og dobbeltsjekk innlogging og passord.<br><br>
 
@@ -363,7 +363,7 @@ Hvis du trenger å redigere flere filer som er plassert i skylagringen din, akti
 Når den er aktivert, vil det vises avkrysningsbokser ved siden av hver fil. Du kan deretter utføre handlinger på individuelle filer eller velge flere filer for å utføre massehandlinger.<br><br>
 
 Tilgjengelige handlinger for valgte filer:<br>
-• <strong>Last ned</strong> – Last ned en fil eller mappe fra skylagring til «Lokale filer»-seksjonen.<br>
+• <strong>Last ned</strong> – Last ned en fil eller mappe fra skylagring til «Filer i denne applikasjonen»-seksjonen.<br>
 • <strong>Flytt</strong> – Flytt en fil eller mappe til en annen mappe i skylagringen.<br>
 • <strong>Gi nytt navn</strong> – Gi nytt navn til en fil eller mappe i fjernlagringen.<br>
 • <strong>Slett</strong> – Slett permanent en fil eller mappe fra skylagringen.<br>
@@ -375,11 +375,11 @@ Hvis det ikke er nok plass til å vise alle alternativene, vil en «Flere handli
 
 
 {{% ls-details title="Hvordan redigere flere filer som én fil?" closed="true" %}}
-Med «massemodus» kan du redigere flere filer samtidig og bruke delte metadataendringer raskt og effektivt.<br><br>
+Med «Batch-modus» kan du redigere flere filer samtidig og bruke delte metadataendringer raskt og effektivt.<br><br>
 
 For å aktivere massemodus:<br>
 • Bla til bunnen av skjermen.<br>
-• Trykk på «Rediger flere filer samtidig»-knappen.<br><br>
+• Trykk på «Rediger filer samtidig»-knappen.<br><br>
 
 Denne modusen er spesielt nyttig når du trenger å bruke samme albumnavn, artist, sjanger eller andre metadatafelt på tvers av flere lydfiler.
 {{% /ls-details %}}

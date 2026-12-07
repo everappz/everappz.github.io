@@ -35,7 +35,7 @@ Evermusic fungerar nu med Apple CarPlay. Få tillgång till dina spellistor och 
 Evermusic 3.6 inkluderar komplett VoiceOver-stöd för användare med synnedsättning:
 
 - Alla UI-element har beskrivande etiketter och tillgänglighetstips
-- Läget **Simple User Interface** i **Settings > Accessibility** tar bort visuellt brus
+- **Textläge** i **Inställningar > Tillgänglighet** tar bort visuellt brus
 - Smidig navigering genom hela appen
 
 Detta gör Evermusic till en av få tredjepartsmusikspelare med grundligt VoiceOver-stöd på iOS.
@@ -44,7 +44,7 @@ Detta gör Evermusic till en av få tredjepartsmusikspelare med grundligt VoiceO
 
 Spela Evermusic-ljud samtidigt med andra appar.
 
-- Aktivera i **Settings > Audio Player > General > Audio Output Mode**
+- Aktivera i **Inställningar > Ljudspelare > Allmänt > Ljudutgångsläge**
 - Användbart för att mixa musik med spelljud, navigation eller DJ-appar
 
 ## Automatisk återupptagning av uppspelning
@@ -54,7 +54,7 @@ Evermusic sparar din lyssningsposition automatiskt. När du öppnar appen igen:
 - Din **kö**, **aktuella spår** och **uppspelningsposition** återställs
 - Perfekt för ljudböcker och poddar
 
-Aktivera på: **Settings > Audio Player > General > Save Audio Player State**
+Aktivera på: **Inställningar > Ljudspelare > Allmänt > Spara uppspelningskö** för att återställa din kö och ditt aktuella spår, och **Spara uppspelningsposition** för att komma ihåg uppspelningspositionen i varje fil
 
 ## Redigering av omslag och taggar
 
@@ -91,5 +91,5 @@ Ja. Evermusic inkluderar en inbyggd taggredigerare som fungerar med FLAC-, MP3- 
 {{% /ls-details %}}
 
 {{% ls-details title="Kommer Evermusic ihåg var jag slutade lyssna?" closed="true" %}}
-Ja. När "Save Audio Player State" är aktiverat återställer Evermusic din kö, aktuella spår och exakta uppspelningsposition när du öppnar appen igen.
+Ja. När "Spara uppspelningskö" är aktiverat återställer Evermusic din kö och ditt aktuella spår när du öppnar appen igen. Slå även på "Spara uppspelningsposition" för att återuppta varje fil på exakt den position där du slutade.
 {{% /ls-details %}}

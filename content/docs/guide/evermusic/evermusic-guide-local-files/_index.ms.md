@@ -86,7 +86,7 @@ Bar alat atas, yang terletak di bawah bar navigasi, menawarkan beberapa tindakan
 - **Cari:** Lakukan carian dalam folder semasa.
 - **Teruskan Main Balik:** Jika diaktifkan dalam tetapan aplikasi, ciri ini memulihkan baris gilir pemain audio dan kedudukan media terakhir untuk folder semasa, membolehkan anda menyambung semula di tempat anda meninggalkan main balik terakhir anda.
 - **Main semua:** Imbas folder semasa dan subfoldernya dan tambahkan fail ke baris gilir pemain dengan susunan pengurutan semasa.
-- **Kocok Semua:** Sama seperti "Main semua," tetapi mengocok fail sebelum menambahkannya ke baris gilir pemain audio.
+- **Main semua secara rawak:** Sama seperti "Main semua," tetapi mengocok fail sebelum menambahkannya ke baris gilir pemain audio.
 
 Anda boleh menunjukkan atau menyembunyikan bar alat atas menggunakan isyarat luncur ke bawah.
 
@@ -98,7 +98,7 @@ Anda boleh menunjukkan atau menyembunyikan bar alat atas menggunakan isyarat lun
 
 Dalam skrin "Fail tempatan", anda akan menemui beberapa folder khas.
 
-## Muat Turun
+## Muat turun
 
 Semua fail yang dimuat turun dari perkhidmatan storan awan akan muncul di sini secara lalai. Anda boleh menyesuaikan gelagat ini dalam tetapan aplikasi.
 
@@ -156,8 +156,8 @@ Jika anda perlu mengedit beberapa fail, aktifkan mod pemilihan dengan mengetuk b
 
 - **Main seterusnya:** Tambah fail atau folder yang dipilih ke bahagian atas baris gilir pemain dengan susunan pengurutan semasa.
 - **Main kemudian:** Tambah fail atau folder yang dipilih ke bahagian bawah baris gilir pemain dengan susunan pengurutan semasa.
-- **Tambah ke Perpustakaan Muzik:** Sertakan fail atau folder yang dipilih dalam perpustakaan muzik.
-- **Tambah ke Senarai Main:** Tambah fail atau folder yang dipilih ke senarai main.
+- **Tambah ke perpustakaan:** Sertakan fail atau folder yang dipilih dalam perpustakaan muzik.
+- **Tambah ke senarai main:** Tambah fail atau folder yang dipilih ke senarai main.
 - **Salin:** Cipta salinan fail atau folder yang dipilih.
 - **Muat Naik:** Muat naik fail atau folder yang dipilih ke storan jauh.
 - **Alih:** Pindahkan fail atau folder yang dipilih ke lokasi yang berbeza pada peranti.
@@ -171,8 +171,8 @@ Untuk setiap fail atau folder dalam apl, beberapa tindakan tersedia, boleh diaks
 - **Main semua:** Gantikan baris gilir pemain dengan item dari folder yang dipilih.
 - **Main seterusnya:** Tambah fail atau folder ke bahagian atas baris gilir pemain.
 - **Main kemudian:** Tambah fail atau folder ke bahagian bawah baris gilir pemain.
-- **Tambah ke Perpustakaan Muzik:** Sertakan fail atau folder yang dipilih dalam perpustakaan muzik.
-- **Tambah ke Senarai Main:** Tambah fail atau folder ke senarai main. Jika anda mencipta senarai main dari folder, nama senarai main akan ditetapkan secara automatik.
+- **Tambah ke perpustakaan:** Sertakan fail atau folder yang dipilih dalam perpustakaan muzik.
+- **Tambah ke senarai main:** Tambah fail atau folder ke senarai main. Jika anda mencipta senarai main dari folder, nama senarai main akan ditetapkan secara automatik.
 - **Tambah ke Kegemaran:** Tandakan fail atau folder yang dipilih sebagai kegemaran.
 - **Edit tag audio:** Buka editor tag terbina dalam untuk menukar tag audio untuk fail yang dipilih.
 - **Namakan Semula:** Ubah suai nama fail atau folder yang dipilih.
@@ -193,7 +193,7 @@ Mod luar talian ialah ciri yang berguna yang membolehkan anda mengakses muzik ke
 
 Apa yang lebih mudah lagi ialah apabila anda menambah fail baru ke pelayan jauh dalam folder yang telah anda tandakan untuk penggunaan luar talian, penambahan baru ini juga akan dimuat turun secara automatik ke peranti anda. Ia memastikan anda mempunyai muzik terbaru yang sedia untuk dinikmati secara luar talian.
 
-Jika anda perlu menyegerakkan folder luar talian dari perkhidmatan awan anda secara manual, begini cara anda boleh melakukannya: Hanya ketuk tiga titik yang terletak di penjuru kanan atas apl, dan pilih pilihan "Menyelaraskan". Ini membolehkan anda mengemas kini koleksi luar talian anda dengan trek terbaru dari perkhidmatan awan mengikut kemudahan anda.
+Jika anda perlu menyegerakkan folder luar talian dari perkhidmatan awan anda secara manual, begini cara anda boleh melakukannya: Hanya ketuk tiga titik yang terletak di penjuru kanan atas apl, dan pilih pilihan "Selaraskan". Ini membolehkan anda mengemas kini koleksi luar talian anda dengan trek terbaru dari perkhidmatan awan mengikut kemudahan anda.
 
 Bagi mereka yang ingin menyesuaikan pengalaman mereka lebih lanjut, anda boleh melaraskan tetapan tamat masa penyegerakan dalam tetapan aplikasi untuk memenuhi keutamaan anda. Dengan cara ini, anda mempunyai kawalan penuh ke atas bila dan bagaimana koleksi luar talian anda dikemas kini, memastikan anda sentiasa mempunyai lagu kegemaran anda tersedia, walaupun tanpa sambungan internet.
 
@@ -209,7 +209,7 @@ Hampir setiap gelagat skrin Fail Tempatan — dari lebar jalur rangkaian ke temp
 
 Skrin mendedahkan setiap pilihan yang dikumpulkan dalam bahagian berlabel jelas:
 
-### Pemindahan fail (jenis rangkaian)
+### Jenis rangkaian untuk pemindahan fail
 
 Pilih cara muat turun dan muat naik dibenarkan menggunakan rangkaian:
 
@@ -232,23 +232,24 @@ Apabila diaktifkan, muat turun diteruskan walaupun selepas anda meletakkan Everm
 
 Tentukan destinasi lalai anda untuk muat turun awan:
 
-- **Muat Turun:** *(lalai)* Semua muat turun mendarat dalam folder **Fail Tempatan → Muat Turun**.
-- **Sentiasa tanya:** Evermusic meminta anda untuk memilih folder destinasi untuk setiap muat turun. Berguna jika anda mengatur perpustakaan anda mengikut folder artis atau genre pada peranti.
+- **Muat turun:** *(lalai)* Semua muat turun mendarat dalam folder **Fail Tempatan → Muat turun**.
+- **Tanya setiap kali:** Evermusic meminta anda untuk memilih folder destinasi untuk setiap muat turun. Berguna jika anda mengatur perpustakaan anda mengikut folder artis atau genre pada peranti.
 - **Folder tersuai:** Pilih folder tertentu sekali dan setiap muat turun akan mendarat di sana sehingga anda menukar tetapan.
 
 ### Folder luar talian yang diselaraskan
 
-Menunjukkan setiap folder yang telah anda tandakan sebagai "Tersedia luar talian" dan membolehkan anda mengurusnya. Ketuk folder untuk mencetuskan penyegerakan secara manual, tunjukkan lokasinya, atau **Nyahaktifkan mod luar talian** untuk berhenti memantaunya dan mengalih keluar salinan tempatan. Baca lebih lanjut tentang mod luar talian [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Menunjukkan setiap folder yang telah anda tandakan dengan "Aktifkan mod luar talian" dan membolehkan anda mengurusnya. Ketuk folder untuk mencetuskan penyegerakan secara manual, tunjukkan lokasinya, atau **Lumpuhkan mod luar talian** untuk berhenti memantaunya dan mengalih keluar salinan tempatan. Baca lebih lanjut tentang mod luar talian [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Selang masa (penyegerakan luar talian)
+### Selang penyegerakan folder luar talian
 
 Memilih seberapa kerap apl memeriksa folder luar talian untuk perubahan:
 
-- **Serta-merta:** Folder luar talian disegerakkan setiap kali anda membuka apl.
-- **15 / 30 / 60 minit:** Pemeriksaan berkala semasa apl aktif.
-- **Manual:** Segerakkan hanya apabila anda mengetuk tindakan **Menyelaraskan** pada folder.
+- **Segera:** Folder luar talian disegerakkan setiap kali anda membuka apl.
+- **15 minit hingga 1 tahun:** Pemeriksaan berkala semasa apl aktif.
 
-### Tunjuk nama fail penuh
+Untuk menyegerakkan folder pada bila-bila masa lain, ketuk tindakan **Selaraskan** padanya.
+
+### Tunjukkan semua sambungan nama fail
 
 Apabila diaktifkan, pengurus fail memaparkan nama fail lengkap termasuk sambungan (mis. `Song Title - Artist.flac`). Nyahaktifkan untuk menyembunyikan sambungan dan menunjukkan nama yang lebih pendek dan lebih bersih. Berguna apabila bekerja dengan format audio campuran atau fail bukan audio.
 
@@ -256,24 +257,23 @@ Apabila diaktifkan, pengurus fail memaparkan nama fail lengkap termasuk sambunga
 
 Togol keseluruhan apl antara mod baca-tulis dan baca sahaja untuk akaun awan yang disambungkan. Apabila **mod baca sahaja** diaktifkan, setiap tindakan yang merosakkan (namakan semula, alih, padam, muat naik, edit tag audio) disembunyikan dari antara muka pengguna untuk fail dalam talian — jaringan keselamatan yang bagus jika anda bimbang tentang kehilangan data secara tidak sengaja dalam perpustakaan keluarga bersama atau pemacu awan kerja. Fail tempatan kekal sepenuhnya boleh diedit tanpa mengira tetapan ini.
 
-### Salin fail semasa membuka
+### Apabila membuka fail luaran dalam aplikasi ini
 
 Mengawal apa yang berlaku apabila anda membuka fail audio dari apl lain (mis. melalui apl Fail, lampiran Mel, AirDrop, atau sambungan Kongsi):
 
-- **Sentiasa tanya:** Evermusic meminta setiap kali sama ada hendak menyalin fail ke folder Dokumen apl atau membukanya di tempat.
-- **Sentiasa salin:** Fail diimport ke bahagian Fail Tempatan → Muat Turun, menjadi salinan tempatan yang kekal.
-- **Buka di tempat:** Fail kekal di lokasi asalnya dan Evermusic mengaksesnya melalui rujukan. Pautan hilang jika sumber dialih keluar.
+- **Sentiasa salin fail semasa membuka:** Fail diimport ke bahagian Fail Tempatan → Muat turun, menjadi salinan tempatan yang kekal.
+- **Jangan salin fail semasa membuka:** Fail kekal di lokasi asalnya dan Evermusic mengaksesnya melalui rujukan. Pautan hilang jika sumber dialih keluar.
 
 ### Lakaran kecil untuk fail
 
 Mengurus lakaran kecil yang di-cache (karya seni album, gelombang audio, pratonton imej) yang ditunjukkan di sebelah fail:
 
 - **Muat lakaran kecil untuk fail dalam talian:** Togol sama ada lakaran kecil diambil untuk fail dalam awan. Nyahaktifkan untuk mengurangkan penggunaan data pada sambungan yang perlahan.
-- **Jenis rangkaian (lakaran kecil):** Hadkan pemuatan lakaran kecil ke Wi-Fi atau benarkan data selular.
+- **Jenis rangkaian untuk lakaran kecil fail:** Hadkan pemuatan lakaran kecil ke Wi-Fi atau benarkan data selular.
 - **Tunjuk dalam folder:** Dedahkan folder cache lakaran kecil supaya anda boleh memeriksa apa yang disimpan.
 - **Padam semua:** Padamkan setiap lakaran kecil yang di-cache untuk mendapatkan semula ruang storan. Apl akan menjana semula lakaran kecil apabila anda membuka semula folder.
 
-### Padam fail sementara
+### Fail sementara
 
 Mengosongkan folder cache aplikasi (penimbal audio, muat turun separuh selesai, pratonton imej, karya seni yang dinyahkod). Butang menunjukkan saiz cache semasa supaya anda tahu berapa banyak yang akan anda perolehi semula. Selamat untuk dijalankan pada bila-bila masa — Evermusic menjana semula apa yang diperlukan pada main balik seterusnya.
 
@@ -282,5 +282,5 @@ Mengosongkan folder cache aplikasi (penimbal audio, muat turun separuh selesai, 
 Dengan membuka Tetapan aplikasi dan pergi ke Personalisasi, anda boleh mengkonfigurasi gaya skrin Fail Tempatan.  
 Pilihan yang tersedia ialah
 
-- **Menu Biasa:** Menunjukkan folder yang terletak dalam direktori Dokumen apl.
-- **Menu Berkumpul:** Menunjukkan kandungan skrin yang dikumpulkan mengikut kategori.
+- **Menu biasa:** Menunjukkan folder yang terletak dalam direktori Dokumen apl.
+- **Menu berkumpulan:** Menunjukkan kandungan skrin yang dikumpulkan mengikut kategori.

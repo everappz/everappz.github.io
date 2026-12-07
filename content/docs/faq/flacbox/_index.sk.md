@@ -62,7 +62,7 @@ Môžete si vybrať medzi **jednorazovou celoživotnou kúpou** alebo **dvoma mo
 
 Keď zadáte prihlásenie a heslo, aplikácia vám zobrazí oficiálnu autorizačnú stránku poskytnutú poskytovateľom cloudovej služby a celý proces autorizácie prebieha mimo Flacbox. Poskytovateľ cloudu potom po úspešnej autorizácii odošle **auth-token** do aplikácie a tento token sa používa na volania API.<br><br>
 
-Auth-token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán interagovať s cloudovým úložiskom. Token je uložený na vašom zariadení v **bezpečnom systémovom úložisku Apple (Keychain)**, ktoré je šifrované a chránené heslom zariadenia alebo biometrickým zámkom. Stiahnuté súbory sú uložené v adresári **Documents** aplikácie; môžete ich kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br><br>
+Auth-token je digitálny kľúč, ktorý umožňuje aplikáciám tretích strán interagovať s cloudovým úložiskom. Token je uložený na vašom zariadení v **bezpečnom systémovom úložisku Apple (Keychain)**, ktoré je šifrované a chránené heslom zariadenia alebo biometrickým zámkom. Stiahnuté súbory sú uložené v adresári **Dokumenty** aplikácie; môžete ich kedykoľvek odstrániť pomocou vstavaného správcu súborov.<br><br>
 
 Aplikácia **nezdieľa žiadne informácie** z pripojených cloudových účtov so spoločnosťou Everappz, inzerentmi ani žiadnou treťou stranou. Prístup k svojmu cloudovému účtu môžete kedykoľvek odvolať otvorením stránky nastavení účtu vo webovom prehliadači. Na odvolanie auth-tokenu sa prihláste do svojho cloudového účtu na webe, prejdite na stránku zabezpečenia alebo pripojených aplikácií a odstráňte záznam pre Flacbox.<br><br>
 
@@ -74,18 +74,18 @@ Cloudový účet môžete odpojiť aj priamo v samotnej aplikácii — keď to u
 {{% ls-details title="Ako vytvoriť playlist vo Flacbox?" closed="true" %}}
 **Na vytvorenie playlistu otvorte záložku Prehrávače, ťuknite na "+" alebo menu "...", vyberte "Nový playlist", pomenujte ho a potom vyberte skladby na pridanie z Knižnice, Súborov v tejto aplikácii, Súborov na tomto zariadení alebo Pripojení.**<br><br>
 
-- Otvorte sekciu **Prehrávače**.<br>
-- Ťuknite na tlačidlo **+** alebo tlačidlo **"..."** v pravom hornom rohu a vyberte **Nový playlist**.<br>
-- Zadajte názov playlistu a ťuknite na **Uložiť**. Zobrazí sa dialóg **Pridať skladby**.<br>
+- Otvorte sekciu **Zoznamy skladieb**.<br>
+- Ťuknite na tlačidlo **+** alebo tlačidlo **"..."** v pravom hornom rohu a vyberte **Nový zoznam skladieb**.<br>
+- Zadajte názov playlistu a ťuknite na **Uložiť**. Zobrazí sa dialóg **Pridať piesne**.<br>
 - Vyberte skladby, ktoré chcete pridať do playlistu, a ťuknite na **Hotovo**.<br><br>
 
-V predvolenom nastavení možno každú skladbu pridať do playlistu iba raz. Ak chcete povoliť duplicitné skladby, aktivujte **Nastavenia → Hudobná knižnica → Prehrávače → Duplikáty v playliste → Povoliť**. Neskôr môžete zmeniť poradie skladieb, premenovať playlist, upraviť obrázok obálky, archivovať ho ako ZIP a exportovať do M3U, CSV alebo TXT.<br><br>
+V predvolenom nastavení možno každú skladbu pridať do playlistu iba raz. Ak chcete povoliť duplicitné skladby, aktivujte **Nastavenia → Knižnica → Zoznamy skladieb → Duplicitné položky v zozname skladieb**. Neskôr môžete zmeniť poradie skladieb, premenovať playlist, upraviť obrázok obálky, archivovať ho ako ZIP a exportovať do M3U, CSV alebo TXT.<br><br>
 
 [Prečítajte si viac](/docs/guide/flacbox/flacbox-guide-playlists)
 {{% /ls-details %}}
 
 {{% ls-details title="Aké cloudové služby, mediálne servery a protokoly Flacbox podporuje?" closed="true" %}}
-**Flacbox podporuje prakticky každú populárnu cloudovú úložnú službu, vlastnoručne hostovaný mediálny server, protokol zdieľania súborov a S3-kompatibilné objektové úložisko — všetko z jednej obrazovky Pripojiť sa ku cloudovému úložisku.**<br><br>
+**Flacbox podporuje prakticky každú populárnu cloudovú úložnú službu, vlastnoručne hostovaný mediálny server, protokol zdieľania súborov a S3-kompatibilné objektové úložisko — všetko z jednej obrazovky Pripojiť cloudové úložisko.**<br><br>
 
 **Osobné cloudové úložisko:** iCloud Drive · Google Drive · Dropbox · OneDrive (osobný aj firemný) · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br><br>
 
@@ -118,47 +118,47 @@ Flacbox používa **10-pásmový ekvalizér** a EQ je k dispozícii aj počas pr
 {{% ls-details title="Ako povoliť offline režim vo Flacbox?" closed="true" %}}
 **Pripojte cloudovú službu, nájdite hudobný priečinok, ťuknite na "Viac akcií → Povoliť offline režim" — priečinok a všetky nové súbory pridané do neho sa automaticky stiahnu do Lokálnych súborov → Offline priečinky.**<br><br>
 
-- **Pripojte cloudovú službu:** otvorte záložku **Pripojenia**. Vyberte **Pripojiť cloudovú službu** a postupujte podľa pokynov.<br>
+- **Pripojte cloudovú službu:** otvorte záložku **Pripojenia**. Vyberte **Pripojiť cloudové úložisko** a postupujte podľa pokynov.<br>
 - **Prejdite do hudobného priečinka:** otvorte pripojenú cloudovú službu a nájdite svoju hudobnú priečinku.<br>
 - **Povoľte offline režim:** ťuknite na tlačidlo **"..."** vedľa názvu priečinka a vyberte **Povoliť offline režim**.<br>
-- **Stiahnutie obsahu:** vybraný priečinok a celý jeho obsah sa stiahne do **Lokálnych súborov → Offline priečinky**.<br>
+- **Stiahnutie obsahu:** vybraný priečinok a celý jeho obsah sa stiahne do **Miestne súbory → Offline priečinky**.<br>
 - **Automatické aktualizácie:** aplikácia nepretržite skenuje zmeny. Nové súbory pridané do online priečinka sa automaticky stiahnu.<br>
-- **Konfigurácia časového limitu skenovania:** prejdite na **Nastavenia → Správca súborov → Offline priečinky → Časový interval** a nastavte frekvenciu skenovania.<br>
-- **Manuálna synchronizácia:** na manuálnu synchronizáciu prejdite na **Nastavenia → Správca súborov → Offline priečinky → Synchronizované offline priečinky**. Ťuknite na **"..."** a vyberte **Spustiť synchronizáciu**.<br><br>
+- **Konfigurácia časového limitu skenovania:** prejdite na **Nastavenia → Správca súborov → Interval synchronizácie offline priečinkov** a nastavte frekvenciu skenovania.<br>
+- **Manuálna synchronizácia:** na manuálnu synchronizáciu prejdite na **Nastavenia → Správca súborov → Offline priečinky → Synchronizované offline priečinky**. Ťuknite na **"..."** a vyberte **Začať synchronizáciu**.<br><br>
 
 [Prečítajte si viac](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Ako prehrávať lokálne stiahnutú hudbu na iPhone?" closed="true" %}}
-**Otvorte Lokálne súbory, posuňte sa na "Súbory na tomto iPhone", ťuknite na "Otvoriť súbory..." alebo "Otvoriť priečinok..." a vyberte audio súbory alebo priečinok, ktorý chcete prehrávať.**<br><br>
+**Otvorte Miestne súbory, posuňte sa na "Súbory na tomto iPhone", ťuknite na "Otvoriť súbory..." alebo "Otvoriť priečinok..." a vyberte audio súbory alebo priečinok, ktorý chcete prehrávať.**<br><br>
 
 Aplikácia prehľadá obsah priečinka, pridá nájdené audio súbory do fronty prehrávača a prehráva ich priamo z ich pôvodného umiestnenia bez kopírovania čohokoľvek do balíka aplikácie.<br><br>
 
 **Pridanie priečinka do Obľúbených pre rýchly prístup**<br>
-Otvorte obrazovku **Lokálne súbory**, posuňte sa na **Rýchly prístup** a ťuknite na **Obľúbené** pre prístup k obrazovke **Obľúbené súbory**. Ťuknite na tlačidlo ďalšie akcie **"..."** v pravom hornom rohu a vyberte **Pridať priečinok**. Prejdite do požadovaného priečinka a ťuknutím na **Otvoriť** potvrďte. Váš priečinok sa pridá do **Obľúbených súborov** a umožní vám rýchly prístup k hudbe bez opakovania krokov.<br><br>
+Otvorte obrazovku **Miestne súbory**, posuňte sa na **Rýchly prístup** a ťuknite na **Obľúbené** pre prístup k obrazovke **Obľúbené súbory**. Ťuknite na tlačidlo ďalšie akcie **"..."** v pravom hornom rohu a vyberte **Pridať priečinok**. Prejdite do požadovaného priečinka a ťuknutím na **Otvoriť** potvrďte. Váš priečinok sa pridá do **Obľúbených súborov** a umožní vám rýchly prístup k hudbe bez opakovania krokov.<br><br>
 
 **Import lokálnych súborov do hudobnej knižnice**<br>
-Ak uprednostňujete organizovanie lokálnych súborov vo vašej hudobnej knižnici, otvorte obrazovku **Hudobná knižnica**, ťuknite na tlačidlo troch bodiek v pravom hornom rohu a vyberte **+ Pridať hudbu**. Vyberte položku menu **Lokálne súbory**, posuňte sa nadol na sekciu **Súbory na tomto iPhone** a ťuknite na **Otvoriť súbory...**. Vyberte súbory, ktoré chcete pridať, a ťuknutím na **Otvoriť** potvrďte. Aplikácia prehľadá vybrané súbory a pridá ich do vašej hudobnej knižnice, organizovanej podľa metadát ako interpret, album a žáner.<br><br>
+Ak uprednostňujete organizovanie lokálnych súborov vo vašej hudobnej knižnici, otvorte obrazovku **Knižnica**, ťuknite na tlačidlo troch bodiek v pravom hornom rohu a vyberte **+ Pridať hudbu**. Vyberte položku menu **Miestne súbory**, posuňte sa nadol na sekciu **Súbory na tomto iPhone** a ťuknite na **Otvoriť súbory...**. Vyberte súbory, ktoré chcete pridať, a ťuknutím na **Otvoriť** potvrďte. Aplikácia prehľadá vybrané súbory a pridá ich do vašej hudobnej knižnice, organizovanej podľa metadát ako interpret, album a žáner.<br><br>
 
 **Pridanie lokálnych súborov do playlistu**<br>
-Na pridanie lokálnych súborov do playlistu otvorte obrazovku **Prehrávače** a ťuknite na tlačidlo viac v pravom hornom rohu. Vyberte **+ Nový playlist**, zadajte názov nového playlistu a na ďalšej obrazovke vyberte možnosť **Lokálne súbory**. Posuňte sa nadol na sekciu **Súbory na tomto iPhone** a ťuknite na **Otvoriť súbory...**. Vyberte audio súbory, ktoré chcete pridať, a ťuknutím na **Otvoriť** potvrďte. Súbory sa pridajú do vášho playlistu, kde môžete meniť poradie skladieb a vykonávať iné akcie pomocou tlačidla viac.<br><br>
+Na pridanie lokálnych súborov do playlistu otvorte obrazovku **Zoznamy skladieb** a ťuknite na tlačidlo viac v pravom hornom rohu. Vyberte **+ Nový zoznam skladieb**, zadajte názov nového playlistu a na ďalšej obrazovke vyberte možnosť **Miestne súbory**. Posuňte sa nadol na sekciu **Súbory na tomto iPhone** a ťuknite na **Otvoriť súbory...**. Vyberte audio súbory, ktoré chcete pridať, a ťuknutím na **Otvoriť** potvrďte. Súbory sa pridajú do vášho playlistu, kde môžete meniť poradie skladieb a vykonávať iné akcie pomocou tlačidla viac.<br><br>
 
 [Prečítajte si viac](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Ako obnoviť prehrávanie playlistu od miesta, kde som skončil?" closed="true" %}}
-**Povoľte Uložiť stav audio prehrávača v Nastavenia → Audio prehrávač → Všeobecné, potom ťuknite na Pokračovať v prehrávaní v hornej časti ľubovoľného playlistu, albumu, interpreta alebo priečinka a obnovte prehrávanie presne od poslednej pozície.**<br><br>
+**Povoľte Uložiť front prehrávania v Nastavenia → Audio prehrávač → Všeobecné, potom ťuknite na Pokračovať v prehrávaní v hornej časti ľubovoľného playlistu, albumu, interpreta alebo priečinka a obnovte prehrávanie presne od poslednej pozície.**<br><br>
 
-Keď prepnete na iný playlist a vrátite sa, uvidíte štyri akcie na hornom paneli nástrojov pod obrázkom albumu: **Hľadať, Pokračovať v prehrávaní, Prehrať všetko** a **Prehrávať náhodne**. Ťuknutím na **Pokračovať v prehrávaní** obnovíte playlist od posledného uloženého stavu a pozície média. Môžete tiež aktivovať **Uložiť pozíciu prehrávania** na zapamätanie pozície v rámci každej jednotlivej skladby — vhodné pre audioknihy a dlhé mixy.
+Keď prepnete na iný playlist a vrátite sa, uvidíte štyri akcie na hornom paneli nástrojov pod obrázkom albumu: **Hľadať, Pokračovať v prehrávaní, Prehrať všetko** a **Zamiešať všetko**. Ťuknutím na **Pokračovať v prehrávaní** obnovíte playlist od posledného uloženého stavu a pozície média. Môžete tiež aktivovať **Uložiť pozíciu prehrávania** na zapamätanie pozície v rámci každej jednotlivej skladby — vhodné pre audioknihy a dlhé mixy.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zobraziť texty piesní vo Flacbox?" closed="true" %}}
-**Otvorte celooobrazovkový audio prehrávač, ťuknite na "..." → Zobraziť komentáre, potom potiahnite prstom na prepínanie medzi režimami Komentáre, Vložené texty a Súbor LRC.**<br><br>
+**Otvorte celooobrazovkový audio prehrávač, ťuknite na "..." → Text piesne, potom potiahnite prstom na prepínanie medzi režimami Komentáre, Vložené texty a Súbor LRC.**<br><br>
 
 1. Spustite prehrávanie skladby.<br>
 2. Otvorte celooobrazovkový audio prehrávač.<br>
 3. Ťuknite na tlačidlo **Viac akcií** v pravom hornom rohu.<br>
-4. Vyberte **Zobraziť komentáre**.<br>
+4. Vyberte **Text piesne**.<br>
 5. Potiahnite doprava na prepínanie medzi režimami **Komentáre**, **Vložené texty** a **Súbor LRC**.<br><br>
 
 **Režimy:**<br>
@@ -172,7 +172,7 @@ Keď prepnete na iný playlist a vrátite sa, uvidíte štyri akcie na hornom pa
 {{% ls-details title="Ako preniesť hudbu do Flacbox z počítača?" closed="true" %}}
 **Hudbu môžete preniesť do Flacbox cez SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive alebo cez iTunes / Finder File Sharing — funguje akákoľvek metóda, ktorá sprístupní súbory vášmu zariadeniu.**<br><br>
 
-Na pripojenie počítača pomocou protokolu **SMB** ťuknite na **Pripojiť cloudovú službu → SMB**. Zadajte IP adresu počítača a názov zdieľaného priečinka do poľa URL vo formáte `smb://ip-adresa-pocitaca/nazov-zdielaneho-priecinka`, zadajte prihlásenie a heslo, potom ťuknite na **Hotovo**. Ak je pripojenie úspešné, zdieľaná položka sa zobrazí v sekcii **Cloudové služby** na obrazovke Pripojenia.<br><br>
+Na pripojenie počítača pomocou protokolu **SMB** ťuknite na **Pripojiť cloudové úložisko → SMB**. Zadajte IP adresu počítača a názov zdieľaného priečinka do poľa URL vo formáte `smb://ip-adresa-pocitaca/nazov-zdielaneho-priecinka`, zadajte prihlásenie a heslo, potom ťuknite na **Hotovo**. Ak je pripojenie úspešné, zdieľaná položka sa zobrazí v sekcii **Cloudové úložisko** na obrazovke Pripojenia.<br><br>
 
 [Kompletný návod: preneste súbory z počítača na iPhone pomocou protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -202,7 +202,7 @@ Predtým, než budete môcť sťahovať hudbu a počúvať offline, musíte prip
 - Prejdite do priečinka obsahujúceho hudbu, ktorú chcete stiahnuť.<br>
 - Ťuknite na tlačidlo **"..."** v pravom hornom rohu a vyberte **Vybrať**.<br>
 - Vyberte súbory, ktoré chcete stiahnuť, a ťuknite na tlačidlo **Stiahnuť** v dolnej časti obrazovky.<br>
-- Sledujte priebeh v **Lokálne súbory → Fronta prenosov**.<br><br>
+- Sledujte priebeh v **Miestne súbory → Prenos súborov**.<br><br>
 
 **Na aktiváciu offline režimu pre interpreta, album, playlist alebo žáner:**<br>
 - Otvorte obrazovku **Interpreta / Albumu / Playlistu / Žánra**.<br>
@@ -228,9 +228,9 @@ Tu je úplný zoznam podporovaných prípon súborov:<br><br>
 - Pre **cloudové súbory** pripojte služby ako iCloud Drive, Google Drive, Dropbox a ďalšie priamo v aplikácii Flacbox na vzdialený prístup k audiokniháh.<br><br>
 
 **Funkcie prehrávania**<br>
-- Prejdite na audioknihy cez **Hudobná knižnica** alebo **Lokálne súbory**.<br>
+- Prejdite na audioknihy cez **Knižnica** alebo **Miestne súbory**.<br>
 - Flacbox podporuje **prehrávanie, pozastavenie, preskočenie** a **nastaviteľnú rýchlosť prehrávania**.<br>
-- Aktivujte tlačidlá **Preskočiť čas** v nastaveniach pre rýchlu navigáciu po 15, 30, 60 alebo akomkoľvek inom intervale.<br>
+- Aktivujte tlačidlá **Preskočiť čas dopredu** a **Preskočiť čas späť** v nastaveniach pre rýchlu navigáciu po 15, 30, 60 alebo akomkoľvek inom intervale.<br>
 - Vytvorte **audio záložky** na uloženie miesta — ideálne pre kapitoly alebo obľúbené pasáže.<br>
 - Použite **Pokračovať v prehrávaní** na obnovenie od miesta, kde ste skončili, aj po zatvorení aplikácie.<br><br>
 
@@ -247,13 +247,13 @@ Flacbox poskytuje plnohodnotné riešenie pre milovníkov audiokníh na iPhone, 
 **Áno — Flacbox podporuje NAS pripojenia pomocou protokolov SMB, WebDAV, FTP / FTPS, SFTP, NFS a DLNA / UPnP, čo znamená, že funguje so Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule** a akýmkoľvek iným NAS, ktorý vystavuje jeden z týchto štandardných protokolov.<br><br>
 
 **Na pripojenie NAS pomocou protokolu SMB:**<br>
-- Ťuknite na **Pripojiť cloudovú službu → SMB**.<br>
+- Ťuknite na **Pripojiť cloudové úložisko → SMB**.<br>
 - Zadajte IP adresu NAS servera a názov zdieľaného priečinka vo formáte `smb://vasa-ip/zdielany-priecinok`.<br>
 - Vyberte verziu protokolu: **Auto**, **SMB1** alebo **SMB2**.<br>
 - Zadajte prihlásenie a heslo (ak je potrebné).<br>
 - Ťuknite na **Hotovo**.<br><br>
 
-Ak je pripojenie úspešné, váš NAS sa zobrazí v sekcii **Cloudové služby**.<br>
+Ak je pripojenie úspešné, váš NAS sa zobrazí v sekcii **Cloudové úložisko**.<br>
 [Prečítajte si kompletný návod](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Na pripojenie cez protokol WebDAV:**<br>
@@ -277,10 +277,10 @@ Ak je pripojenie úspešné, váš NAS sa zobrazí v sekcii **Cloudové služby*
 {{% ls-details title="Podporuje Flacbox Plex, Jellyfin, Emby, Subsonic a Navidrome?" closed="true" %}}
 **Áno — Flacbox sa natívne pripája k Plex Media Server, Jellyfin, Emby, Subsonic a Navidrome**, takže môžete streamovať svoju vlastnoručne hostovanú hudobnú knižnicu bez toho, aby ste museli vystaviť základnú zdieľanú sieťovú položku.<br><br>
 
-- **Plex Media Server** — ťuknite na **Pripojiť ku cloudovému úložisku → Plex**, prihláste sa pomocou účtu Plex a vyberte server. Plex servery v rovnakej lokálnej sieti sa tiež automaticky objavujú v **Dostupných zariadeniach**.<br>
-- **Jellyfin** (open-source) — ťuknite na **Pripojiť ku cloudovému úložisku → Jellyfin**, zadajte URL servera (niečo ako `http://ip-servera:8096`) a prihlasovacie údaje.<br>
-- **Emby** — ťuknite na **Pripojiť ku cloudovému úložisku → Emby**, potom zadajte URL servera a prihlasovacie údaje.<br>
-- **Subsonic a Subsonic-kompatibilné servery** — ťuknite na **Pripojiť ku cloudovému úložisku → Subsonic**, zadajte URL servera a prihlasovacie údaje. Funguje s pôvodným serverom **Subsonic** ako aj **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** a **Ampache** — čímkoľvek, čo hovorí Subsonic API.<br><br>
+- **Plex Media Server** — ťuknite na **Pripojiť cloudové úložisko → Plex**, prihláste sa pomocou účtu Plex a vyberte server. Plex servery v rovnakej lokálnej sieti sa tiež automaticky objavujú v **Dostupných zariadeniach**.<br>
+- **Jellyfin** (open-source) — ťuknite na **Pripojiť cloudové úložisko → Jellyfin**, zadajte URL servera (niečo ako `http://ip-servera:8096`) a prihlasovacie údaje.<br>
+- **Emby** — ťuknite na **Pripojiť cloudové úložisko → Emby**, potom zadajte URL servera a prihlasovacie údaje.<br>
+- **Subsonic a Subsonic-kompatibilné servery** — ťuknite na **Pripojiť cloudové úložisko → Subsonic**, zadajte URL servera a prihlasovacie údaje. Funguje s pôvodným serverom **Subsonic** ako aj **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** a **Ampache** — čímkoľvek, čo hovorí Subsonic API.<br><br>
 
 Po pripojení sa server zobrazí vedľa vašich cloudových účtov na obrazovke Pripojenia. Môžete prehľadávať podľa Interpretov, Albumov, Žánrov, Playlistov a vlastnej štruktúry priečinkov servera, sťahovať skladby pre offline prehrávanie, zaraďovať ich do fronty audio prehrávača a dokonca ich importovať do hudobnej knižnice Flacbox, kde sa zobrazia v globálnych zobrazeniach Interpreti / Albumy / Žánre / Skladatelia.
 {{% /ls-details %}}
@@ -288,9 +288,9 @@ Po pripojení sa server zobrazí vedľa vašich cloudových účtov na obrazovke
 {{% ls-details title="Podporuje Flacbox FTP, FTPS, SFTP a NFS?" closed="true" %}}
 **Áno — Flacbox podporuje klasické Unix protokoly prenosu súborov: FTP, FTPS, SFTP (SSH File Transfer Protocol) a NFS.**<br><br>
 
-- **FTP / FTPS** — ťuknite na **Pripojiť ku cloudovému úložisku → FTP**, zadajte URL hostiteľa vo forme `ftp://nazov-servera` (alebo `ftps://nazov-servera` pre šifrované pripojenie), zadajte prihlásenie a heslo, potom ťuknite na **Hotovo**.<br>
-- **SFTP** — ťuknite na **Pripojiť ku cloudovému úložisku → SFTP**, zadajte adresu servera a autentifikujte sa buď heslom alebo párom SSH kľúčov. SFTP funguje so zariadeniami NAS, hostiteľmi Linux a akýmkoľvek serverom, ktorý spúšťa `sshd`.<br>
-- **NFS (Network File System)** — ťuknite na **Pripojiť ku cloudovému úložisku → NFS** a zadajte adresu servera a exportovanú cestu. Vhodné pre hostiteľov Linux, BSD servery a zariadenia NAS, ktoré uprednostňujú NFS pred SMB.<br><br>
+- **FTP / FTPS** — ťuknite na **Pripojiť cloudové úložisko → FTP**, zadajte URL hostiteľa vo forme `ftp://nazov-servera` (alebo `ftps://nazov-servera` pre šifrované pripojenie), zadajte prihlásenie a heslo, potom ťuknite na **Hotovo**.<br>
+- **SFTP** — ťuknite na **Pripojiť cloudové úložisko → SFTP**, zadajte adresu servera a autentifikujte sa buď heslom alebo párom SSH kľúčov. SFTP funguje so zariadeniami NAS, hostiteľmi Linux a akýmkoľvek serverom, ktorý spúšťa `sshd`.<br>
+- **NFS (Network File System)** — ťuknite na **Pripojiť cloudové úložisko → NFS** a zadajte adresu servera a exportovanú cestu. Vhodné pre hostiteľov Linux, BSD servery a zariadenia NAS, ktoré uprednostňujú NFS pred SMB.<br><br>
 
 Toto je navyše k **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** a **DLNA / UPnP**, ktoré Flacbox tiež natívne podporuje.
 {{% /ls-details %}}
@@ -298,15 +298,15 @@ Toto je navyše k **SMB (SMB1, SMB2, Auto), WebDAV (HTTP / HTTPS)** a **DLNA / U
 {{% ls-details title="Podporuje Flacbox S3-kompatibilné objektové úložisko (AWS S3, Backblaze B2, Wasabi, MinIO, Cloudflare R2)?" closed="true" %}}
 **Áno — Flacbox obsahuje S3-kompatibilný konektor, ktorý funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akoukoľvek inou službou, ktorá vystavuje S3-API endpoint.**<br><br>
 
-Ťuknite na **Pripojiť ku cloudovému úložisku → S3 úložisko**, potom zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketu. Po pripojení sa bucket zobrazí vedľa vašich ostatných cloudových služieb — môžete prehľadávať, streamovať, sťahovať, synchronizovať a pridávať skladby do hudobnej knižnice úplne rovnakým spôsobom.
+Ťuknite na **Pripojiť cloudové úložisko → S3 úložisko**, potom zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketu. Po pripojení sa bucket zobrazí vedľa vašich ostatných cloudových služieb — môžete prehľadávať, streamovať, sťahovať, synchronizovať a pridávať skladby do hudobnej knižnice úplne rovnakým spôsobom.
 {{% /ls-details %}}
 
 {{% ls-details title="Podporuje Flacbox Apple CarPlay?" closed="true" %}}
-**Áno — Flacbox plne podporuje Apple CarPlay** s dedicovanými záložkami pre **Knižnica**, **Pripojenia**, **Lokálne súbory** a **Nastavenia**, takže môžete prehľadávať a ovládať prehrávanie priamo z infotainment obrazovky vášho auta.<br><br>
+**Áno — Flacbox plne podporuje Apple CarPlay** s dedicovanými záložkami pre **Knižnica**, **Pripojenia**, **Miestne súbory** a **Nastavenia**, takže môžete prehľadávať a ovládať prehrávanie priamo z infotainment obrazovky vášho auta.<br><br>
 
-Môžete streamovať z cloudového úložiska, prehrávať offline skladby, ovládať náhodné prehrávanie, opakovaním, správou fronty a dokonca **audio ekvalizérom** bez toho, aby ste zdvihli telefón. Na používanie CarPlay sa uistite, že je Siri povolené na vašom iPhone, potom ho pripojte k vozidlu cez **USB alebo bezdrôtový CarPlay**.<br><br>
+Môžete streamovať z cloudového úložiska, prehrávať offline skladby, ovládať náhodné prehrávanie, opakovaním, správou fronty a dokonca **Zvukový ekvalizér** bez toho, aby ste zdvihli telefón. Na používanie CarPlay sa uistite, že je Siri povolené na vašom iPhone, potom ho pripojte k vozidlu cez **USB alebo bezdrôtový CarPlay**.<br><br>
 
-Dolaďte zážitok CarPlay v **Nastavenia → CarPlay** — možnosti triedenia, limit načítania obsahu (stránkovanie), farebný gradient ikon menu, či sa zobrazujú obrázky pre rýchlejšie načítanie pri veľkých knižniciach a **Pozastaviť prehrávanie pri pripojení** na zabránenie náhleho hlasného zvuku.<br><br>
+Dolaďte zážitok CarPlay v **Nastavenia → CarPlay** — možnosti triedenia, položiek na stránku (stránkovanie), farebná schéma a či sa zobrazujú obrázky pre rýchlejšie načítanie pri veľkých knižniciach.<br><br>
 
 [Prečítajte si kompletného sprievodcu](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -341,23 +341,23 @@ Poznámka: Uistite sa, že máte povolený JavaScript a používate najnovšiu v
 {{% ls-details title="Prehráva Flacbox FLAC na iPhone?" closed="true" %}}
 **Áno — Flacbox prehráva FLAC bezstratové audio natívne na iPhone, iPad a Mac** vrátane veľmi vysokorozlíšených súborov, s plnou podporou vloženého obrázku albumu, textov a metadát.<br><br>
 
-FLAC súbory sa streamujú priamo z pripojeného cloudového úložiska alebo prehrávajú lokálne bez konverzie alebo transkódovania. Pre najlepšie výsledky s veľmi vysokorozlíšenými súbormi nechajte **Audio kodek** nastavený na **Systémový kodek + FFmpeg** alebo vyberte **FFmpeg** v **Nastavenia → Audio prehrávač → Všeobecné**, aby ste mohli tiež doladiť vzorkovaciu frekvenciu a korekciu výšky tónu.
+FLAC súbory sa streamujú priamo z pripojeného cloudového úložiska alebo prehrávajú lokálne bez konverzie alebo transkódovania. Pre najlepšie výsledky s veľmi vysokorozlíšenými súbormi nechajte **Prehrávací modul** nastavený na **Štandardný** alebo vyberte **Univerzálny** (FFmpeg) v **Nastavenia → Audio prehrávač → Všeobecné**, aby ste mohli tiež doladiť vzorkovaciu frekvenciu a korekciu výšky tónu.
 {{% /ls-details %}}
 
 {{% ls-details title="Prehráva Flacbox súbory DSD, DSF a DFF?" closed="true" %}}
 **Áno — Flacbox prehráva formáty rodiny DSD (DSF, DFF) prostredníctvom pribaleneho enginu FFmpeg.** Väčšina spotrebiteľských DAC neprijíma natívne DSD cez Lightning / USB-C, takže DSD sa dekóduje do PCM v reálnom čase pred výstupom.<br><br>
 
-Pre najlepšie výsledky s DSD prepnite **Audio kodek** na **FFmpeg** v **Nastavenia → Audio prehrávač → Všeobecné** a vyberte **Výstupnú vzorkovaciu frekvenciu** **88,2 kHz** alebo **96 kHz**, ktorá zodpovedá vášmu DAC. Spárujte Flacbox s USB alebo Lightning DAC pre plne transparentné dekódovanie.
+Pre najlepšie výsledky s DSD prepnite **Prehrávací modul** na **Univerzálny** v **Nastavenia → Audio prehrávač → Všeobecné** a v položke **Vzorkovacia frekvencia audio výstupu** vyberte **88,2 kHz** alebo **96 kHz** podľa vášho DAC. Spárujte Flacbox s USB alebo Lightning DAC pre plne transparentné dekódovanie.
 {{% /ls-details %}}
 
 {{% ls-details title="Podporuje Flacbox Hi-Res audio (24-bit / 96 kHz)?" closed="true" %}}
-**Áno — Flacbox podporuje prehrávanie Hi-Res audia prostredníctvom enginu FFmpeg s konfigurovateľnými výstupnými vzorkovacími frekvenciami 44,1, 48, 64, 88,2 a 96 kHz.**<br><br>
+**Áno — Flacbox podporuje prehrávanie Hi-Res audia prostredníctvom enginu FFmpeg s konfigurovateľnými výstupnými vzorkovacími frekvenciami od 8 kHz do 384 kHz (vrátane 44,1, 48, 88,2, 96, 176,4, 192, 352,8 a 384 kHz).**<br><br>
 
-V **Nastavenia → Audio prehrávač → Všeobecné** prepnite **Audio kodek** na **FFmpeg**, potom vyberte preferovanú **Výstupnú vzorkovaciu frekvenciu** a počet kanálov. Spárujte to s kompatibilným **externým DAC alebo USB / Lightning audio rozhraním** pre bitovo dokonalý výstup z iPhone, iPad alebo Mac.
+V **Nastavenia → Audio prehrávač → Všeobecné** prepnite **Prehrávací modul** na **Univerzálny**, potom vyberte preferovanú **Vzorkovacia frekvencia audio výstupu** a počet kanálov. Spárujte to s kompatibilným **externým DAC alebo USB / Lightning audio rozhraním** pre bitovo dokonalý výstup z iPhone, iPad alebo Mac.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako používať externý USB DAC s Flacbox?" closed="true" %}}
-**Zapojte USB DAC do iPhone, iPad alebo Mac (cez Lightning-to-USB, USB-C alebo priamo), potom v Nastavenia → Audio prehrávač → Všeobecné prepnite na kodek FFmpeg a vyberte vzorkovaciu frekvenciu a počet kanálov, ktoré váš DAC vyžaduje.**<br><br>
+**Zapojte USB DAC do iPhone, iPad alebo Mac (cez Lightning-to-USB, USB-C alebo priamo), potom v Nastavenia → Audio prehrávač → Všeobecné prepnite prehrávací modul na Univerzálny a vyberte vzorkovaciu frekvenciu a počet kanálov, ktoré váš DAC vyžaduje.**<br><br>
 
 Mnohé audiofílske DAC uprednostňujú **88,2 kHz** alebo **96 kHz** so **stereo** výstupom. Znížte **Preferovanú dobu IO buffra audio výstupu** na okolo **5 ms (0,005 s)** pre nízku latenciu, potom ju mierne zvýšte, ak počujete výpadky. Flacbox funguje s väčšinou class-compliant USB DAC a Lightning DAC, vrátane produktov od AudioQuest, iFi, Chord, FiiO, Topping a ďalších.
 {{% /ls-details %}}
@@ -369,15 +369,15 @@ Nie je potrebná žiadna konverzia: uložte súbory do iCloud Drive, Dropbox, Go
 {{% /ls-details %}}
 
 {{% ls-details title="Podporuje Flacbox viackanálový alebo 5.1 surround výstup?" closed="true" %}}
-**Áno — Flacbox vám umožňuje vybrať Mono, Stereo, Center/Ľavý/Pravý, Center/Ľavý/Pravý/Surround, ITU BS.775-1, 5.1 Surround a SDDS** v **Nastavenia → Audio prehrávač → Všeobecné → Počet výstupných audio kanálov** (vyžaduje sa kodek FFmpeg).<br><br>
+**Áno — Flacbox vám umožňuje vybrať Mono, Stereo, Center/Ľavý/Pravý, Center/Ľavý/Pravý/Surround, ITU BS.775-1, 5.1 Surround a SDDS** v **Nastavenia → Audio prehrávač → Všeobecné → Počet kanálov audio výstupu** (vyžaduje sa prehrávací modul Univerzálny).<br><br>
 
 Toto je užitočné s externými viackanálovými DAC a AV receivermi. Väčšina používateľov by mala zostať pri **Stereo**, pokiaľ nemajú pripojený špecifický viackanálový hardware, keďže zabudované reproduktory iPhone a väčšina slúchadiel sú iba stereo.
 {{% /ls-details %}}
 
 {{% ls-details title="Podporuje Flacbox korekciu výšky tónu?" closed="true" %}}
-**Áno — Flacbox ponúka korekciu výšky tónu v širokom rozsahu od -1000 do +1000 centov**, konfigurovateľnú v **Nastavenia → Audio prehrávač → Korekcia výšky tónu**.<br><br>
+**Áno — Flacbox ponúka korekciu výšky tónu v širokom rozsahu od -1000 do +1000 centov**, konfigurovateľnú v **Nastavenia → Audio prehrávač → Oprava výšky tónu**.<br><br>
 
-Použite **Presný režim** (ťuknite na ikonu konfigurácie v pravom hornom rohu) pre jemnejšie úpravy. Korekcia výšky tónu je dostupná v ceste kodeku **FFmpeg**, takže sa uistite, že máte vybraný **FFmpeg** v **Nastavenia → Audio prehrávač → Všeobecné → Audio kodek**, aby ste k nej mali prístup.
+Použite **Presný režim** (ťuknite na ikonu konfigurácie v pravom hornom rohu) pre jemnejšie úpravy. Korekcia výšky tónu je dostupná s prehrávacími modulmi **Univerzálny** a **Zvukové efekty**, takže sa uistite, že máte jeden z nich vybraný v **Nastavenia → Audio prehrávač → Všeobecné → Prehrávací modul**, aby ste k nej mali prístup.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako importovať playlist M3U, M3U8 alebo CUE do Flacbox?" closed="true" %}}
@@ -389,7 +389,7 @@ Aplikácia analyzuje súbor playlistu, lokalizuje každú referencovanú skladbu
 {{% /ls-details %}}
 
 {{% ls-details title="Ako exportovať playlist z Flacbox do M3U, CSV alebo TXT?" closed="true" %}}
-**Otvorte playlist, ťuknite na menu "..." a vyberte "Exportovať zoznam skladieb" — výsledok môžete uložiť ako M3U, M3U8, CSV alebo TXT.**<br><br>
+**Otvorte playlist, ťuknite na menu "..." a vyberte "Exportovať zoznam" — výsledok môžete uložiť ako M3U, M3U8, CSV alebo TXT.**<br><br>
 
 Rovnaká akcia je dostupná aj pre albumy, interpretov, žánre, zoznam Nedávnych a zoznam Obľúbených. Použite M3U na opätovný import do iných prehrávačov, CSV pre tabuľkové procesory a TXT pre jednoduchú, ľudsky čitateľnú kópiu.<br><br>
 
@@ -409,25 +409,25 @@ Widget zobrazuje aktuálne prehrávanú skladbu s obrázkom a základnými infor
 {{% /ls-details %}}
 
 {{% ls-details title="Ako upravovať MP3 tagy z Flacbox?" closed="true" %}}
-**Ťuknite na "..." pri ľubovoľnej skladbe a vyberte Upraviť audio tagy na otvorenie vstavaného editora tagov — môžete zmeniť názov, interpreta, album, rok, žáner, texty, obal albumu a ďalšie.**<br><br>
+**Ťuknite na "..." pri ľubovoľnej skladbe a vyberte Upraviť audio značky na otvorenie vstavaného editora tagov — môžete zmeniť názov, interpreta, album, rok, žáner, texty, obal albumu a ďalšie.**<br><br>
 
-Pre online súbory Flacbox dočasne stiahne skladbu, umožní vám úpravu a potom ju znovu nahrá do cloudovej služby. Toto správanie môžete konfigurovať v **Nastavenia → Editor audio tagov** — vrátane škálovania obalu albumu, toho, či sa zmeny automaticky zapisujú späť do cloudových súborov a ktoré tlačidlá sa zobrazujú na hlavnej obrazovke editora. Pre hlbšie dávkové úpravy naraz v mnohých súboroch nainštalujte našu sprievodnú aplikáciu **Evertag**. [Ďalšie informácie o Evertag](/products/evertag/).
+Pre online súbory Flacbox dočasne stiahne skladbu, umožní vám úpravu a potom ju znovu nahrá do cloudovej služby. Toto správanie môžete konfigurovať v **Nastavenia → Editor audio značiek** — vrátane škálovania obalu albumu, toho, či sa zmeny automaticky zapisujú späť do cloudových súborov a ktoré tlačidlá sa zobrazujú na hlavnej obrazovke editora. Pre hlbšie dávkové úpravy naraz v mnohých súboroch nainštalujte našu sprievodnú aplikáciu **Evertag**. [Ďalšie informácie o Evertag](/products/evertag/).
 {{% /ls-details %}}
 
 {{% ls-details title="Ako opraviť chýbajúce obaly albumov vo Flacbox?" closed="true" %}}
-**Otvorte Nastavenia → Knižnica → Obaly albumov, povolte "Načítať obaly albumov pre online súbory" a "Hľadať v priečinku", potom v prípade potreby zvýšte Kvalitu obalu — aplikácia vytiahne vloženú kresbu z vašich cloudových súborov a použije obrázky JPEG / PNG uložené vedľa vašich audio súborov, keď neexistuje žiadny vložený obal.**<br><br>
+**Otvorte Nastavenia → Knižnica → Obaly albumov, povolte "Načítať obaly albumov pre online súbory" a "Hľadať v priečinku", potom v prípade potreby zvýšte Kvalitu — aplikácia vytiahne vloženú kresbu z vašich cloudových súborov a použije obrázky JPEG / PNG uložené vedľa vašich audio súborov, keď neexistuje žiadny vložený obal.**<br><br>
 
-Môžete tiež ťuknúť na **Vymazať všetko** na vymazanie vyrovnávacej pamäte obalov a vynútenie obnovy. Na manuálnu výmenu konkrétneho obalu ťuknite na **"..." → Upraviť obrázok** na albume, playliste alebo skladbe a vyberte nový obrázok z vašej knižnice fotografií, aplikácie Súbory alebo jednej z vašich pripojených cloudových služieb. Pre hlbšiu kontrolu nad kresbami uloženými priamo v audio súbore použite **Upraviť audio tagy** alebo našu sprievodnú aplikáciu **Evertag**.
+Môžete tiež ťuknúť na **Odstrániť všetko** na vymazanie vyrovnávacej pamäte obalov a vynútenie obnovy. Na manuálnu výmenu konkrétneho obalu ťuknite na **"..." → Upraviť obrázok** na albume, playliste alebo skladbe a vyberte nový obrázok z vašej knižnice fotografií, aplikácie Súbory alebo jednej z vašich pripojených cloudových služieb. Pre hlbšiu kontrolu nad kresbami uloženými priamo v audio súbore použite **Upraviť audio značky** alebo našu sprievodnú aplikáciu **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako odstrániť skladbu z Flacbox bez vymazania z cloudového úložiska?" closed="true" %}}
-**Pri ľubovoľnej skladbe ťuknite na "..." → Odstrániť z hudobnej knižnice — toto odstráni skladbu z databázy knižnice, ale súbor ponechá nedotknutý v cloudovom úložisku a lokálnych súboroch.**<br><br>
+**Pri ľubovoľnej skladbe ťuknite na "..." → Odstrániť z knižnice — toto odstráni skladbu z databázy knižnice, ale súbor ponechá nedotknutý v cloudovom úložisku a lokálnych súboroch.**<br><br>
 
-Na odstránenie súboru aj z cloudu alebo lokálneho zariadenia vyberte namiesto toho **Odstrániť z cloudovej služby** alebo **Odstrániť z lokálnych súborov**. Tieto deštruktívne akcie nemožno vrátiť späť, takže buďte opatrní, keď máte vybraných viacero súborov.
+Na odstránenie súboru aj z cloudu alebo lokálneho zariadenia vyberte namiesto toho **Odstrániť z cloudového úložiska** alebo **Odstrániť z miestnych súborov**. Tieto deštruktívne akcie nemožno vrátiť späť, takže buďte opatrní, keď máte vybraných viacero súborov.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zálohovať a obnoviť hudobnú knižnicu Flacbox?" closed="true" %}}
-**Otvorte Nastavenia → Záloha a obnovenie, vyberte, čo zahrnúť (Databáza, Obaly albumov, Nastavenia), ťuknite na "Zálohovať dáta aplikácie" a uložte záložný súbor — otvorte ho na inom zariadení na obnovenie.**<br><br>
+**Otvorte Nastavenia → Zálohovať a obnoviť, vyberte, čo zahrnúť (Databáza, Obaly albumov, Nastavenia), ťuknite na "Zálohovať dáta aplikácie" a uložte záložný súbor — otvorte ho na inom zariadení na obnovenie.**<br><br>
 
 Záloha obsahuje záznamy hudobnej knižnice, playlisty, hodnotenia, obľúbené, nastavenia a vyrovnávaciu pamäť obalov albumov. Nezahŕňa offline stiahnuté audio súbory, aby bol súbor s rozumnou veľkosťou. Záložný súbor presuňte na nové zariadenie cez iCloud Drive, AirDrop alebo akúkoľvek pripojenú cloudovú službu, potom ho otvorte vo Flacbox na použitie.<br><br>
 
@@ -447,15 +447,15 @@ Celoživotné nákupy v aplikácii nie sú predplatné a nie je potrebné ich ru
 {{% /ls-details %}}
 
 {{% ls-details title="Ako chrániť Flacbox heslom?" closed="true" %}}
-**Otvorte Nastavenia → Prístupový kód, ťuknite na Povoliť a vyberte 4-ciferný kód — budete vyzvaný na jeho zadanie pri každom spustení aplikácie.**<br><br>
+**Otvorte Nastavenia → Prístupový kód, ťuknite na Zapnúť prístupový kód a vyberte 4-ciferný kód — budete vyzvaný na jeho zadanie pri každom spustení aplikácie.**<br><br>
 
 Flacbox používa pevný 4-ciferný číselný prístupový kód. Prístupový kód zabraňuje komukoľvek s prístupom k vášmu zariadeniu otvoriť Flacbox a prehľadávať vaše pripojené cloudové účty, stiahnuté súbory a knižnicu. Skombinujte ho s iOS Face ID / Touch ID na zariadení pre extra ochranu.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako povoliť tmavý režim vo Flacbox?" closed="true" %}}
-**Otvorte Nastavenia → Personalizácia → Farebná schéma, potom vyberte Tmavý, Svetlý alebo Predvolený (ktorý sa riadi vzhľadom vášho systému).**<br><br>
+**Otvorte Nastavenia → Personalizácia → Farebná schéma, potom vyberte Tmavý, Svetlý alebo Automatický (ktorý sa riadi vzhľadom vášho systému).**<br><br>
 
-V **Nastavenia → Personalizácia → Ikona aplikácie** (Premium) môžete tiež vyberať alternatívne ikony aplikácie a pod **Štýl pozadia** nastaviť rozmazaný obal albumu ako pozadie aplikácie.
+Ako pozadie aplikácie môžete tiež nastaviť rozmazaný obal albumu v **Nastavenia → Personalizácia → Štýl pozadia**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako zmeniť rýchlosť prehrávania vo Flacbox?" closed="true" %}}
@@ -479,7 +479,7 @@ Offline obsah je pod **Lokálnymi súbormi** a naďalej funguje v režime lietad
 {{% ls-details title="Scrobbluje Flacbox do Last.fm?" closed="true" %}}
 **Áno — Flacbox podporuje scrobbling Last.fm, takže každá skladba, ktorú prehráte, sa automaticky zaznamenáva do vášho profilu Last.fm.**<br><br>
 
-Pripojte svoj účet Last.fm z sekcie **Pripojenia → Iné služby**. Po pripojení sa všetky štatistiky prehrávania odosielajú do Last.fm na pozadí. Potom môžete navštíviť svoj profil Last.fm a zobraziť trendy počúvania, týždenných top interpretov a personalizované odporúčania.<br><br>
+Pripojte svoj účet Last.fm v **Nastavenia → Last.fm**. Po pripojení sa všetky štatistiky prehrávania odosielajú do Last.fm na pozadí. Potom môžete navštíviť svoj profil Last.fm a zobraziť trendy počúvania, týždenných top interpretov a personalizované odporúčania.<br><br>
 
 [Prečítajte si kompletného sprievodcu nastavením](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm)
 {{% /ls-details %}}
@@ -491,7 +491,7 @@ Aplikácia podporuje lokalizácie vrátane angličtiny, francúzštiny, nemčiny
 {{% /ls-details %}}
 
 {{% ls-details title="Ako vyhľadať skladbu, album alebo interpreta vo Flacbox?" closed="true" %}}
-**Ťuknite na ikonu lupy v ľubovoľnom zozname — Hudobná knižnica, Prehrávače, Albumy, Interpreti, Žánre alebo vo vnútri priečinka — a zadajte názov na okamžité filtrovanie výsledkov.**<br><br>
+**Ťuknite na ikonu lupy v ľubovoľnom zozname — Knižnica, Zoznamy skladieb, Albumy, Interpreti, Žánre alebo vo vnútri priečinka — a zadajte názov na okamžité filtrovanie výsledkov.**<br><br>
 
 Vyhľadávanie je lokálne a funguje plne offline voči databáze knižnice, takže výsledky sa objavujú počas písania dokonca aj na pomalých sieťach. Môžete tiež vyhľadávať vo vnútri konkrétneho playlistu, albumu alebo priečinka na nájdenie jedinej skladby medzi stovkami. Hľadateľné sú skladby, albumy, interpreti, žánre, skladatelia a priečinky.
 {{% /ls-details %}}
@@ -499,19 +499,19 @@ Vyhľadávanie je lokálne a funguje plne offline voči databáze knižnice, tak
 {{% ls-details title="Funguje Flacbox s Bluetooth slúchadlami, AirPods a externými DAC?" closed="true" %}}
 **Áno — Flacbox prehráva cez ľubovoľný audio výstup, ktorý môže váš iPhone, iPad alebo Mac použiť: zabudované reproduktory, káblové slúchadlá, Bluetooth zariadenia (AirPods, Beats, Sony, Bose atď.) a USB / Lightning DAC.**<br><br>
 
-Pre Hi-Res výstup na externý DAC prepnite audio kodek na **FFmpeg** v **Nastavenia → Audio prehrávač → Všeobecné** a vyberte príslušnú **Výstupnú vzorkovaciu frekvenciu** a počet kanálov. Ovládače na stopke AirPods (prehrať / pozastaviť, ďalšia / predchádzajúca) fungujú ako sa očakáva a ovládacie prvky na uzamknutej obrazovke možno prispôsobiť v **Nastavenia → Audio prehrávač → Personalizácia → Ovládacie prvky prehrávania na uzamknutej obrazovke**.
+Pre Hi-Res výstup na externý DAC prepnite prehrávací modul na **Univerzálny** v **Nastavenia → Audio prehrávač → Všeobecné** a vyberte príslušnú **Vzorkovacia frekvencia audio výstupu** a počet kanálov. Ovládače na stopke AirPods (prehrať / pozastaviť, ďalšia / predchádzajúca) fungujú ako sa očakáva a ovládacie prvky na uzamknutej obrazovke možno prispôsobiť v **Nastavenia → Audio prehrávač → Personalizácia → Ovládanie prehrávania na uzamknutej obrazovke**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako používať USB flash disk alebo SD kartu s Flacbox na iPhone alebo iPad?" closed="true" %}}
-**Zapojte disk do iPhone alebo iPad cez Lightning-to-USB alebo USB-C adaptér, potom vo Flacbox otvorte Lokálne súbory → Súbory na tomto iPhone → Otvoriť priečinok, prejdite na disk a vyberte hudobný priečinok.**<br><br>
+**Zapojte disk do iPhone alebo iPad cez Lightning-to-USB alebo USB-C adaptér, potom vo Flacbox otvorte Miestne súbory → Súbory na tomto iPhone → Otvoriť priečinok, prejdite na disk a vyberte hudobný priečinok.**<br><br>
 
 Flacbox prehráva súbory priamo z disku bez ich kopírovania do interného úložiska, čo je užitočné pre veľké bezstratové knižnice. Rovnakým spôsobom môžete tiež importovať skladby do hudobnej knižnice alebo ich pridať do playlistov. Aplikácia podporuje **certifikované čítačky kariet Apple** a **iXpand Flash Drives** — pre iXpand ho vložte do portu Lightning a disk sa automaticky zobrazí na obrazovke Pripojenia. Pozrite si kompletné pokyny krok za krokom v [Ako pripojiť USB flash disk k iPhone a počúvať hudbu](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}
 
 {{% ls-details title="Prečo sa cloudová hudba nesynchronizuje vo Flacbox?" closed="true" %}}
-**Väčšina problémov so synchronizáciou je spôsobená vypršaným auth tokenom, aplikáciou na pozadí alebo žiadnym aktívnym internetovým pripojením — otvorte Pripojenia, znovu autorizujte službu, potom spustite synchronizáciu manuálne z Nastavenia → Knižnica → Online synchronizácia.**<br><br>
+**Väčšina problémov so synchronizáciou je spôsobená vypršaným auth tokenom, aplikáciou na pozadí alebo žiadnym aktívnym internetovým pripojením — otvorte Pripojenia, znovu autorizujte službu, potom spustite synchronizáciu manuálne z Nastavenia → Knižnica → Skenovanie cloudového úložiska.**<br><br>
 
-Online synchronizácia beží iba vtedy, keď je aplikácia v popredí, takže synchronizácia veľkej knižnice môže chvíľu trvať. Na urýchlenie nechajte Flacbox otvorený, zapojte zariadenie do nabíjania a povolte **Nastavenia → Obrazovka → Vždy aktívna**. Pre veľmi veľké knižnice spustite synchronizáciu na desktopovej verzii aplikácie a preneste výsledok na iOS pomocou **Záloha a obnovenie**.
+Online synchronizácia beží iba vtedy, keď je aplikácia v popredí, takže synchronizácia veľkej knižnice môže chvíľu trvať. Na urýchlenie nechajte Flacbox otvorený, zapojte zariadenie do nabíjania a povolte **Nastavenia → Okno → Zabrániť uzamknutiu obrazovky**. Pre veľmi veľké knižnice spustite synchronizáciu na desktopovej verzii aplikácie a preneste výsledok na iOS pomocou **Zálohovať a obnoviť**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako kontaktovať podporu Flacbox?" closed="true" %}}

@@ -60,7 +60,7 @@ Vent mens filen downloades til cachen, og redigeringsskærmen vises.
 
 ## Rediger tags  
 
-På 'Tag Editor'-skærmen kan du ændre metadatafelter som Titel, Kunstner, Album, År, Kommentar, Spornummer, Genre.   
+På 'Lydtagseditor'-skærmen kan du ændre metadatafelter som Titel, Kunstner, Album, År, Kommentar, Spornummer, Genre.   
 
 Når du er færdig med at redigere, tryk på knappen 'Gem' for at gemme dine ændringer.
 
@@ -86,7 +86,7 @@ Du kan redigere lydtags for filer gemt **direkte på din enhed** — uden at imp
 {{< ls-card title="" subtitle="Filer på denne enhed" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- Tryk på **"Tilslut en mappe"**.
+- Tryk på **"Forbind en mappe"**.
 
 - I mappevælgeren skal du vælge den mappe, du vil have adgang til, og trykke på **"Åbn"** for at bekræfte.
 
@@ -139,7 +139,7 @@ Appen bruger MusicBrainz-databasen — en af de mest omfattende tag-databaser �
 
 ### Søg albumkunstværk
 
-Brug metadata til at søge på nettet efter det korrekte albumkunstværk. Når det er fundet, gem billedet i dine **Fotos** ved hjælp af systemkontekstmenuen. Derefter vend tilbage til tag-editoren, tryk på kameraikonet, gå til **Fotobibliotek** og vælg det gemte billede. Appen vil sætte det som cover for din lydfil. Du kan justere, hvordan coverbilleder skaleres i appens indstillinger.
+Brug metadata til at søge på nettet efter det korrekte albumkunstværk. Når det er fundet, gem billedet i dine **Fotos** ved hjælp af systemkontekstmenuen. Derefter vend tilbage til tag-editoren, tryk på kameraikonet, gå til **Fotos-bibliotek** og vælg det gemte billede. Appen vil sætte det som cover for din lydfil. Du kan justere, hvordan coverbilleder skaleres i appens indstillinger.
 
 ### Normaliser kodning
 
@@ -151,7 +151,7 @@ Ryd alle metadatafelter for en fil. Nyttigt når du starter forfra. Tryk på **G
 
 ## Tag Editor-indstillinger
 
-Naviger til **Indstillinger → Tag Editor** for at tilpasse adfærd.
+Naviger til **Indstillinger → Lydtagseditor** for at tilpasse adfærd.
 
 ### Albumcover-skalering
 
@@ -161,10 +161,10 @@ Vælg hvordan albumcovers skal skaleres, når de gemmes i lydfiler. Du kan deakt
 
 Du kan styre, hvordan appen opdaterer metadata for lydfiler gemt i cloud-tjenester:
 
-- **Vis bekræftelsesmeddelelse**  
+- **Vis bekræftelsesbesked**  
 Spørg før metadataændringer anvendes på cloud-filer.
 
-- **Opdater automatisk filens metadata**  
+- **Opdater filens metadata automatisk**  
 Gem metadataændringer til cloud-filen automatisk efter redigering.
 
 - **Opdater ikke filens metadata**  
@@ -177,7 +177,7 @@ Vælg hvad der sker med lokalt downloadede kopier af cloud-filer efter redigerin
 - **Slet altid downloadet fil**  
   Fjern den lokale kopi efter at have gemt ændringer.
 
-- **Slet ikke downloadet fil**  
+- **Slet ikke den downloadede fil**  
   Behold den downloadede fil på din enhed efter redigering.
 
 ### Hovedskærmknapper

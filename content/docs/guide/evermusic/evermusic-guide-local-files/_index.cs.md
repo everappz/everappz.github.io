@@ -15,7 +15,7 @@ readingTime: 8
 ---
 
 
-Sekce Lokální soubory slouží jako centrum pro správu souborů umístěných v adresáři "Dokumenty" aplikace, stejně jako souborů přidaných ze zařízení, které jsou k dispozici pro offline přehrávání.
+Sekce Místní soubory slouží jako centrum pro správu souborů umístěných v adresáři "Dokumenty" aplikace, stejně jako souborů přidaných ze zařízení, které jsou k dispozici pro offline přehrávání.
 
 Tento vestavěný správce souborů umožňuje upravovat soubory a nabízí různé metody importu zvukových souborů do aplikace.
 
@@ -83,10 +83,10 @@ Soubory nebo složky můžete označit jako oblíbené a přistupovat k nim v t�
 
 Horní panel nástrojů, umístěný pod navigační lištou, nabízí několik akcí:
 
-- **Hledat:** Prohledejte aktuální složku.
+- **Vyhledat:** Prohledejte aktuální složku.
 - **Pokračovat v přehrávání:** Pokud je povoleno v nastavení aplikace, tato funkce obnoví frontu přehrávače zvuku a poslední pozici média pro aktuální složku, umožňující pokračovat tam, kde jste přehrávání naposledy zanechali.
 - **Přehrát vše:** Prohledejte aktuální složku a její podsložky a přidejte soubory do fronty přehrávače s aktuálním pořadím řazení.
-- **Zamíchat vše:** Podobně jako "Přehrát vše", ale soubory před přidáním do fronty přehrávače zvuku zamíchá.
+- **Vše náhodně:** Podobně jako "Přehrát vše", ale soubory před přidáním do fronty přehrávače zvuku zamíchá.
 
 Horní panel nástrojů můžete zobrazit nebo skrýt gestem přejetí dolů.
 
@@ -96,15 +96,15 @@ Horní panel nástrojů můžete zobrazit nebo skrýt gestem přejetí dolů.
 
 ## Speciální složky
 
-Na obrazovce "Lokální soubory" narazíte na několik speciálních složek.
+Na obrazovce "Místní soubory" narazíte na několik speciálních složek.
 
-## Stáhnout
+## Stažené soubory
 
 Všechny soubory stažené z cloudové úložné služby se zde ve výchozím nastavení zobrazí. Toto chování můžete přizpůsobit v nastavení aplikace.
 
 ## Přehrávač zvuku
 
-Toto je složka mezipaměti přehrávače zvuku. Ve výchozím nastavení přehrávač zvuku stáhne některé skladby ve frontě přehrávače zvuku pro aplikaci crossfade a optimalizaci přehrávání. Mezipaměť přehrávače zvuku můžete deaktivovat v nastavení aplikace nebo jednoduše smazat tuto složku z "Lokálních souborů".
+Toto je složka mezipaměti přehrávače zvuku. Ve výchozím nastavení přehrávač zvuku stáhne některé skladby ve frontě přehrávače zvuku pro aplikaci crossfade a optimalizaci přehrávání. Mezipaměť přehrávače zvuku můžete deaktivovat v nastavení aplikace nebo jednoduše smazat tuto složku z "Místních souborů".
 
 ## iCloud
 
@@ -117,7 +117,7 @@ Pokud potřebujete deaktivovat offline režim pro konkrétní položky, můžete
 
 ## Dvě odlišné sekce
 
-Obrazovka "Lokální soubory" je organizována do dvou odlišných sekcí.
+Obrazovka "Místní soubory" je organizována do dvou odlišných sekcí.
 
 ## Soubory v této aplikaci
 
@@ -141,7 +141,7 @@ Nabídka dalších akcí pro aktuálně otevřenou složku umístěnou v pravém
 
 - **Vybrat:** Přepněte do režimu výběru souborů a složek.
 - **Nová složka:** Vytvořte novou složku v aktuální složce.
-- **Hledat:** Aktivujte funkci hledání pro vyhledání konkrétního souboru nebo složky.
+- **Vyhledat:** Aktivujte funkci hledání pro vyhledání konkrétního souboru nebo složky.
 - **Seřadit:** Organizujte soubory podle názvu, velikosti, data nebo pomocí informací o metadatech.
 - **Seznam/Mřížka:** Změňte prezentaci obsahu z tabulkového na mřížkové zobrazení.
 - **Nápověda:** Přístup k instrukcím nápovědy.
@@ -156,7 +156,7 @@ Pokud potřebujete upravit několik souborů, aktivujte režim výběru klepnut�
 
 - **Přehrát jako další:** Přidejte vybrané soubory nebo složky na začátek fronty přehrávače s aktuálním pořadím řazení.
 - **Přehrát později:** Přidejte vybrané soubory nebo složky na konec fronty přehrávače s aktuálním pořadím řazení.
-- **Přidat do hudební knihovny:** Zahrňte vybrané soubory nebo složky do hudební knihovny.
+- **Přidat do knihovny:** Zahrňte vybrané soubory nebo složky do hudební knihovny.
 - **Přidat do playlistu:** Přidejte vybrané soubory nebo složky do playlistu.
 - **Kopírovat:** Vytvořte kopii vybraného souboru nebo složky.
 - **Nahrát:** Nahrajte vybraný soubor nebo složku do vzdáleného úložiště.
@@ -171,9 +171,9 @@ Pro každý soubor nebo složku v aplikaci je k dispozici několik akcí, dostup
 - **Přehrát vše:** Nahraďte frontu přehrávače položkami z vybrané složky.
 - **Přehrát jako další:** Přidejte soubor nebo složku na začátek fronty přehrávače.
 - **Přehrát později:** Přidejte soubor nebo složku na konec fronty přehrávače.
-- **Přidat do hudební knihovny:** Zahrňte vybrané soubory nebo složky do hudební knihovny.
+- **Přidat do knihovny:** Zahrňte vybrané soubory nebo složky do hudební knihovny.
 - **Přidat do playlistu:** Přidejte soubor nebo složku do playlistu. Pokud vytváříte playlist ze složky, název playlistu bude automaticky přiřazen.
-- **Přidat do oblíbených:** Označte vybrané soubory nebo složky jako oblíbené.
+- **Přidat k oblíbeným:** Označte vybrané soubory nebo složky jako oblíbené.
 - **Upravit audio tagy:** Otevřete vestavěný editor tagů pro změnu zvukových tagů pro vybraný soubor.
 - **Přejmenovat:** Upravte název vybraného souboru nebo složky.
 - **Přesunout:** Přesuňte vybraný soubor nebo složku na jiné místo na zařízení.
@@ -201,7 +201,7 @@ Podrobné instrukce o přehrávání offline hudby v Evermusic a Flacbox: Stahov
 
 ## Nastavení správce souborů
 
-Téměř každé chování obrazovky Lokální soubory — od šířky pásma sítě po místo, kam stahování směřuje, až po ukládání náhledů do mezipaměti — lze nakonfigurovat v **Nastavení → Správce souborů**. Otevřete jej kdykoli, když chcete doladit rychlost přenosu, ušetřit úložný prostor nebo omezit aplikaci pouze na Wi-Fi.
+Téměř každé chování obrazovky Místní soubory — od šířky pásma sítě po místo, kam stahování směřuje, až po ukládání náhledů do mezipaměti — lze nakonfigurovat v **Nastavení → Správce souborů**. Otevřete jej kdykoli, když chcete doladit rychlost přenosu, ušetřit úložný prostor nebo omezit aplikaci pouze na Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obrazovka nastavení správce souborů" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,7 +209,7 @@ Téměř každé chování obrazovky Lokální soubory — od šířky pásma s�
 
 Obrazovka zobrazuje každou možnost seskupenou do přehledně označených sekcí:
 
-### Přenosy souborů (typ sítě)
+### Typ sítě pro přenosy souborů
 
 Zvolte, jak jsou stahování a nahrávání povolena pro použití sítě:
 
@@ -222,7 +222,7 @@ Nastaví maximální počet souborů, které lze přenášet současně. Výchoz
 
 ### Úlohy přenosu souborů
 
-Otevře živou frontu přenosů — každá probíhající a dokončená úloha nahrávání/stahování s ukazateli průběhu, rychlostmi a stavem. Zde můžete pozastavit, obnovit a zrušit jednotlivé úlohy. Stejná fronta je dostupná z ikony točících se šipek v levém horním rohu obrazovky Lokální soubory.
+Otevře živou frontu přenosů — každá probíhající a dokončená úloha nahrávání/stahování s ukazateli průběhu, rychlostmi a stavem. Zde můžete pozastavit, obnovit a zrušit jednotlivé úlohy. Stejná fronta je dostupná z ikony točících se šipek v levém horním rohu obrazovky Místní soubory.
 
 ### Přenosy na pozadí
 
@@ -232,55 +232,55 @@ Když je povoleno, stahování pokračuje i po přesunutí Evermusic do pozadí 
 
 Definujte výchozí cíl pro cloudová stahování:
 
-- **Stáhnout:** *(výchozí)* Všechna stahování přistávají ve složce **Lokální soubory → Stáhnout**.
-- **Vždy se ptát:** Evermusic vás vyzve k výběru cílové složky pro každé stahování. Užitečné, pokud organizujete knihovnu podle složek interpretů nebo žánrů na zařízení.
+- **Stažené soubory:** *(výchozí)* Všechna stahování přistávají ve složce **Místní soubory → Stažené soubory**.
+- **Ptát se pokaždé:** Evermusic vás vyzve k výběru cílové složky pro každé stahování. Užitečné, pokud organizujete knihovnu podle složek interpretů nebo žánrů na zařízení.
 - **Vlastní složka:** Jednou vyberte konkrétní složku a každé stahování bude přistávat tam, dokud toto nastavení nezměníte.
 
 ### Synchronizované offline složky
 
-Zobrazuje každou složku, kterou jste označili jako "Dostupné offline" a umožňuje jejich správu. Klepněte na složku pro ruční spuštění synchronizace, zobrazení jejího umístění nebo **Deaktivovat offline režim** pro zastavení sledování a odebrání lokální kopie. Přečtěte si více o offline režimech [zde](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Zobrazuje každou složku, kterou jste označili volbou "Povolit offline režim" a umožňuje jejich správu. Klepněte na složku pro ruční spuštění synchronizace, zobrazení jejího umístění nebo **Deaktivovat offline režim** pro zastavení sledování a odebrání lokální kopie. Přečtěte si více o offline režimech [zde](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Časový interval (offline synchronizace)
+### Interval synchronizace offline složek
 
 Vyberte, jak často aplikace kontroluje offline složky pro změny:
 
 - **Okamžitě:** Offline složky se synchronizují pokaždé, když otevřete aplikaci.
-- **15 / 30 / 60 minut:** Pravidelné kontroly, když je aplikace aktivní.
-- **Ručně:** Synchronizace pouze tehdy, když klepnete na akci **Synchronizovat** ve složce.
+- **15 minut až 1 rok:** Pravidelné kontroly, když je aplikace aktivní.
 
-### Zobrazit úplné názvy souborů
+Chcete-li složku synchronizovat kdykoli jindy, klepněte u ní na akci **Synchronizovat**.
+
+### Zobrazit všechny přípony názvů souborů
 
 Když je povoleno, správce souborů zobrazuje úplné názvy souborů včetně přípon (např. `Název skladby - Interpret.flac`). Zakázáním skryjete přípony a zobrazíte kratší, čistší názvy. Užitečné při práci se smíšenými zvukovými formáty nebo nezvukovými soubory.
 
 ### Upravit online soubory
 
-Přepíná celou aplikaci mezi režimem čtení/zápisu a pouze pro čtení pro připojené cloudové účty. Když je povolen **režim pouze pro čtení**, každá destruktivní akce (přejmenování, přesun, smazání, nahrání, úprava zvukových tagů) je skryta z uživatelského rozhraní pro online soubory — skvělá záchranná síť, pokud se bojíte náhodné ztráty dat ve sdílené rodinné knihovně nebo pracovním cloudovém disku. Lokální soubory zůstávají plně upravitelné bez ohledu na toto nastavení.
+Přepíná celou aplikaci mezi režimem čtení/zápisu a pouze pro čtení pro připojené cloudové účty. Když je povolen **režim pouze pro čtení**, každá destruktivní akce (přejmenování, přesun, smazání, nahrání, úprava zvukových tagů) je skryta z uživatelského rozhraní pro online soubory — skvělá záchranná síť, pokud se bojíte náhodné ztráty dat ve sdílené rodinné knihovně nebo pracovním cloudovém disku. Místní soubory zůstávají plně upravitelné bez ohledu na toto nastavení.
 
-### Kopírovat soubory při otevírání
+### Při otevření externích souborů v této aplikaci
 
 Ovládá, co se stane, když otevřete zvukové soubory z jiné aplikace (např. přes aplikaci Files, přílohy Mailu, AirDrop nebo rozšíření Sdílet):
 
-- **Vždy se ptát:** Evermusic se vždy zeptá, zda kopírovat soubor do adresáře Dokumenty aplikace nebo ho otevřít na místě.
-- **Vždy kopírovat:** Soubory jsou importovány do sekce Lokální soubory → Stáhnout, čímž se stanou trvalými lokálními kopiemi.
-- **Otevřít na místě:** Soubory zůstanou na původním místě a Evermusic k nim přistupuje odkazem. Odkaz zmizí, pokud je zdroj odebrán.
+- **Vždy kopírovat soubory při otevírání:** Soubory jsou importovány do sekce Místní soubory → Stažené soubory, čímž se stanou trvalými lokálními kopiemi.
+- **Nekopírovat soubory při otevření:** Soubory zůstanou na původním místě a Evermusic k nim přistupuje odkazem. Odkaz zmizí, pokud je zdroj odebrán.
 
 ### Náhledy souborů
 
 Spravuje uložené náhledy (obaly alb, zvukové vlny, náhledy obrázků) zobrazené vedle souborů:
 
 - **Načítat náhledy pro online soubory:** Přepněte, zda jsou náhledy načítány pro soubory v cloudu. Zakažte pro snížení využití dat na pomalých připojeních.
-- **Typ sítě (náhledy):** Omezte načítání náhledů na Wi-Fi nebo povolte mobilní data.
+- **Typ sítě pro miniatury souborů:** Omezte načítání náhledů na Wi-Fi nebo povolte mobilní data.
 - **Zobrazit ve složce:** Odhalte složku mezipaměti náhledů, abyste mohli zkontrolovat, co je uloženo.
 - **Smazat vše:** Vymažte každý uložený náhled pro uvolnění úložného prostoru. Aplikace znovu vygeneruje náhledy při dalším otevření složek.
 
-### Smazat dočasné soubory
+### Dočasné soubory
 
 Vyprázdní složku mezipaměti aplikace (zvukové vyrovnávací paměti, neúplná stahování, náhledy obrázků, dekódované obaly). Tlačítko zobrazuje aktuální velikost mezipaměti, takže víte, kolik prostoru uvolníte. Bezpečné spustit kdykoli — Evermusic znovu vygeneruje vše potřebné při dalším přehrávání.
 
 ## Personalizace
 
-Otevřením Nastavení aplikace a přechodem na Personalizace můžete nakonfigurovat styl obrazovky Lokální soubory.  
+Otevřením Nastavení aplikace a přechodem na Personalizace můžete nakonfigurovat styl obrazovky Místní soubory.  
 Dostupné možnosti jsou:
 
-- **Prostý seznam:** Zobrazuje složky umístěné v adresáři Dokumenty aplikace.
-- **Seskupený seznam:** Zobrazuje obsah obrazovky seskupený do kategorií.
+- **Jednoduchá nabídka:** Zobrazuje složky umístěné v adresáři Dokumenty aplikace.
+- **Seskupené menu:** Zobrazuje obsah obrazovky seskupený do kategorií.

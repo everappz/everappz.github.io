@@ -42,7 +42,7 @@ Dans les deux cas, vous arrivez sur le **sélecteur de préréglages**.
 
 Le sélecteur de préréglages est une simple liste où vous choisissez comment le visualiseur démarre :
 
-- **Auto** se trouve en haut de la liste. Choisissez-le pour laisser l'application parcourir les préréglages toute seule, en passant à un nouveau toutes les **30 secondes** avec un **fondu enchaîné** doux. C'est la façon la plus simple de profiter du spectacle sans rien toucher.
+- **Automatique** se trouve en haut de la liste. Choisissez-le pour laisser l'application parcourir les préréglages toute seule, en passant à un nouveau toutes les **30 secondes** avec un **fondu enchaîné** doux. C'est la façon la plus simple de profiter du spectacle sans rien toucher.
 - **N'importe quel préréglage nommé** (la liste est triée par nom) démarre le visualiseur sur cette apparence précise. Le préréglage que vous avez utilisé en dernier est mémorisé et mis en évidence, pour le retrouver facilement.
 
 Une fois votre choix fait, touchez **Démarrer la visualisation** et le spectacle plein écran commence. Comme le formule l'application : *« Sélectionnez un préréglage pour démarrer avec lui, ou utilisez le mode Auto qui parcourt les préréglages, en changeant toutes les 30 secondes avec un fondu enchaîné doux. »*
@@ -64,7 +64,7 @@ L'écran **reste également allumé** pendant que le visualiseur est actif, il n
 Vous avez deux façons faciles de changer l'apparence :
 
 1. **À la main.** Touchez l'écran pour afficher les commandes, puis utilisez les flèches **Précédent** et **Suivant** pour parcourir les préréglages un à la fois. Le titre et le compteur en haut se mettent à jour au fur et à mesure, et l'application mémorise le dernier préréglage sur lequel vous vous êtes arrêté pour la prochaine fois.
-2. **Automatiquement.** Démarrez le visualiseur en mode **Auto** (depuis le sélecteur de préréglages). L'application parcourt alors les préréglages pour vous, en changeant toutes les **30 secondes** avec un fondu enchaîné doux, pour que le spectacle continue de changer tout seul.
+2. **Automatiquement.** Démarrez le visualiseur en mode **Automatique** (depuis le sélecteur de préréglages). L'application parcourt alors les préréglages pour vous, en changeant toutes les **30 secondes** avec un fondu enchaîné doux, pour que le spectacle continue de changer tout seul.
 
 ## iPhone, iPad et Mac
 

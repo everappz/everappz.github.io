@@ -1,7 +1,7 @@
 ---
-title: "Redă FLAC și DSD Lossless pe iPhone și Mac cu Flacbox"
+title: "Redați FLAC și DSD Lossless pe iPhone și Mac cu Flacbox"
 date: 2025-04-05
-description: "Redă FLAC, DSD, ALAC și peste 120 de formate audio pe iPhone și Mac cu Flacbox. Importă prin cloud, Wi-Fi sau USB. Include EQ de 10 benzi și redare offline."
+description: "Redați FLAC, DSD, ALAC și peste 120 de formate audio pe iPhone și Mac cu Flacbox. Importați prin cloud, Wi-Fi sau USB. Include EQ de 10 benzi și redare offline."
 keywords: ["player muzică lossless", "player FLAC iOS", "player DSD iPhone", "audio hi-res Mac", "aplicație Flacbox", "cel mai bun player FLAC iPhone", "player FLAC offline", "player muzică audiofil iOS", "player FLAC Mac", "streaming hi-res iOS", "redare FLAC pe iPhone", "player DSD128", "aplicație audio lossless"]
 tags: ["flacbox", "muzică", "audio", "lossless", "iphone", "mac", "flac", "dsd", "audiofil"]
 cascade:
@@ -42,7 +42,7 @@ După descărcarea din [App Store](https://apps.apple.com/us/app/flacbox-flac-pl
 
 - **iTunes File Sharing** — trageți fișiere din Finder pe Mac
 - **Wi-Fi Drive** — încărcați din orice browser din aceeași rețea
-- **Stocare cloud** — conectați Google Drive, Dropbox, iCloud, WebDAV și altele
+- **Stocare în cloud** — conectați Google Drive, Dropbox, iCloud, WebDAV și altele
 - **Unități externe** — conectați prin adaptor Lightning sau USB-C
 
 Flacbox scanează automat metadatele și organizează biblioteca după album, artist și gen. Stochează piesele local pentru redare offline, astfel încât biblioteca lossless funcționează fără conexiune la internet.

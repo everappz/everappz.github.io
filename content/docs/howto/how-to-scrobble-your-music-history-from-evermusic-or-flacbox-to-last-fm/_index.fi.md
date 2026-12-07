@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Kuinka ottaa Last.fm käyttöön Evermusicissa tai Flacboxissa
 
-1. **Avaa** Evermusic tai Flacbox, avaa **Yhteydet**-osio (iPhonella / iPadilla) tai **Kaikki yhteydet** -osio Macilla.
-2. **Vieritä** **Muut palvelut** -osioon ja napauta **Last.fm**.
-3. **Syötä** **Last.fm**-käyttäjänimesi ja salasanasi ja napauta sitten **Yhdistää**. Voit olla huoletta, sovellus ei tallenna käyttäjänimeäsi tai salasanaasi; se tallentaa turvallisesti käyttöoikeustunnisteen laitteen avainnippuun. Tätä tunnistetta käytetään kuunteluhistoriasi päivittämiseen virallisen Last.fm API:n kautta suojatun yhteyden yli.
+1. **Avaa** Evermusic tai Flacbox ja avaa **Asetukset**.
+2. **Vieritä** **Sovelluksen asetukset** -osioon ja napauta **Last.fm**.
+3. **Syötä** **Last.fm**-käyttäjänimesi ja salasanasi ja napauta sitten **Yhdistä**. Voit olla huoletta, sovellus ei tallenna käyttäjänimeäsi tai salasanaasi; se tallentaa turvallisesti käyttöoikeustunnisteen laitteen avainnippuun. Tätä tunnistetta käytetään kuunteluhistoriasi päivittämiseen virallisen Last.fm API:n kautta suojatun yhteyden yli.
 
 ![Kuinka ottaa Last.fm käyttöön](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Mitä tapahtuu yhdistämisen jälkeen
 
-- Yhdistämisen jälkeen sovellus näyttää **viimeiset 10 scrobblattua kappaletta** Last.fm-profiilistasi.
+- Yhdistämisen jälkeen Last.fm-näytöllä näkyy **Yhdistetty käyttäjänä** ja Last.fm-käyttäjänimesi sekä selitys siitä, milloin kappale scrobblataan: sen toiston päätyttyä, jos se on vähintään 30 sekuntia pitkä, sillä on nimi ja siinä on esittäjä- tai albumitiedot. Näytöllä on myös **Katkaise yhteys** -painike.
 - Aloita minkä tahansa kappaleen toisto, ja sovellus **päivittää automaattisesti kuunteluhistoriasi** Last.fm:ssä.
 - **Offline-scrobblaus**: Jos olet offline-tilassa, sovellus tallentaa toistohistoriasi paikallisesti ja lataa sen Last.fm:ään kun olet jälleen verkossa.
 
 ## Kuinka irrottaa Last.fm
 
-Voit irrottaa Last.fm-tilisi milloin tahansa. Tämä estää sovellusta päivittämästä kuunteluhistoriaasi ja poistaa käyttöoikeustunnisteen laitteestasi. Napauta vain **Irrottaa**-painiketta.
+Voit irrottaa Last.fm-tilisi milloin tahansa. Tämä estää sovellusta päivittämästä kuunteluhistoriaasi ja poistaa käyttöoikeustunnisteen laitteestasi. Napauta vain **Katkaise yhteys** -painiketta.
 
 ![Kuinka irrottaa Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Kyllä. Evermusic ja Flacbox tukevat Last.fm-scrobblausta iPhonella, iPadilla ja
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka lopetan scrobblauksen poistamatta Last.fm-tiliäni?" closed="true" %}}
-Avaa Yhteydet-osio Evermusicissa tai Flacboxissa ja napauta Irrottaa Last.fm:n vieressä. Tämä poistaa käyttöoikeustunnisteen ja lopettaa scrobblauksen, mutta Last.fm-tilisi ja historiasi säilyvät ennallaan.
+Avaa Yhteydet-osio Evermusicissa tai Flacboxissa ja napauta Katkaise yhteys Last.fm:n vieressä. Tämä poistaa käyttöoikeustunnisteen ja lopettaa scrobblauksen, mutta Last.fm-tilisi ja historiasi säilyvät ennallaan.
 {{% /ls-details %}}

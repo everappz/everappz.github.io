@@ -22,8 +22,8 @@ Evermusic dan Flacbox adalah dua pemutar musik canggih dari Everappz untuk iPhon
 | **Format yang didukung** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR, dan lainnya | Semua yang dapat diputar Evermusic, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) dan semua format yang dapat didekode FFmpeg (50+) |
 | **Musik tracker / MOD** | Tidak | Ya: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Pemutaran gapless sejati** | Ya | Tidak |
-| **Pemutaran crossfade** | Ya, dapat diatur 1 hingga 30 detik | Tidak |
-| **Spatial audio** | Ya | Tidak |
+| **Pemutaran silang lembut** | Ya, dapat diatur 1 hingga 30 detik | Tidak |
+| **Audio spasial** | Ya | Tidak |
 | **Pitch & tempo** | Algoritme time-pitch (time-domain, spektral, varispeed) | Pitch dan tempo independen melalui mesin BASS |
 | **Efek audio real-time** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalisasi volume | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalisasi volume |
 | **Rantai DSP** | Tidak ada | 14 filter yang dapat diurutkan ulang: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Saturasi soft-clip, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
@@ -33,7 +33,7 @@ Evermusic dan Flacbox adalah dua pemutar musik canggih dari Everappz untuk iPhon
 | **Sample rate keluaran, kanal, mode campuran** | Ya | Ya, plus pengaturan durasi IO buffer yang diutamakan |
 | **Kontrol kecepatan pemutaran** | Ya | Ya |
 | **Penyimpanan cloud** | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud, dan lainnya | iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud, dan lainnya |
-| **Media server** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
+| **Server media** | Plex, Subsonic, Navidrome, Jellyfin, Emby | Plex, Subsonic, Navidrome, Jellyfin, Emby |
 | **Komputer & NAS** | SMB, WebDAV, DLNA, FTP, SFTP, NFS; QNAP, Synology Drive, Nextcloud, WD My Cloud Home native | SMB, WebDAV, DLNA, FTP, SFTP, NFS; QNAP, Synology Drive, Nextcloud, WD My Cloud Home native |
 | **USB, lokal & Wi-Fi** | Kartu SD dan drive USB (SanDisk iXpand), iTunes File Sharing, transfer Wi-Fi | Kartu SD dan drive USB (SanDisk iXpand), iTunes File Sharing, transfer Wi-Fi |
 | **Impor pustaka Apple Music / iTunes** | Ya | Tidak |
@@ -100,7 +100,7 @@ Kedua aplikasi memungkinkan Anda memilih sample rate keluaran kustom, mengonfigu
 Karena Evermusic dan Flacbox berbagi lapisan koneksi yang sama, semua ini bekerja identik di keduanya:
 
 - **Penyimpanan cloud:** iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Internxt, Proton Drive, Yandex Disk, MediaFire, Cloud Mail.ru, HiDrive, OpenDrive, Put.io, MyDrive, InfiniCLOUD, WD My Cloud Home, Baidu Cloud, dan lainnya.
-- **Media server:** Plex, Subsonic, Navidrome, Jellyfin, dan Emby.
+- **Server media:** Plex, Subsonic, Navidrome, Jellyfin, dan Emby.
 - **Komputer dan NAS:** SMB, WebDAV, DLNA, FTP, SFTP, dan NFS, dengan dukungan native untuk QNAP, Synology Drive, Nextcloud, dan WD My Cloud Home.
 - **USB, lokal, dan Wi-Fi:** Kartu SD dan drive flash USB melalui pembaca seperti SanDisk iXpand, iTunes File Sharing, dan transfer nirkabel Wi-Fi.
 - **Casting dan Mobil:** Apple CarPlay, AirPlay, dan Google Chromecast.

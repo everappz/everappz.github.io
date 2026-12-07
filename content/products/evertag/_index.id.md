@@ -182,7 +182,7 @@ Evertag adalah editor tag musik untuk iPhone dan Mac yang dikembangkan oleh Ever
 {{% ls-details title="Apa itu Evertag?" closed="true" %}}
 Evertag adalah editor metadata musik dan pengelola artwork album yang kuat, dirancang untuk iOS dan macOS. Aplikasi ini memberi Anda alat untuk mengorganisir koleksi musik Anda secara profesional, baik file Anda disimpan secara lokal maupun di cloud. Dengan antarmuka yang bersih dan fitur pengeditan canggih, Evertag memudahkan perbaikan tag yang hilang, penambahan artwork sampul berkualitas tinggi, dan memastikan perpustakaan musik Anda terlihat bagus dan tetap konsisten.<br><br>
 
-Aplikasi ini mendukung berbagai format audio populer, termasuk MP3, FLAC, WAV, M4A, WMA, OGG, dan banyak lagi. Anda dapat mengedit tag umum seperti judul, artis, album, genre, tahun, nomor trek, serta field yang diperluas seperti BPM, nomor disk, lirik, ID MusicBrainz, dan lainnya. Anda dapat bekerja dengan satu file sekaligus atau beralih ke mode massal untuk mengedit beberapa trek secara bersamaan — sempurna untuk mengorganisir album atau playlist lengkap.<br><br>
+Aplikasi ini mendukung berbagai format audio populer, termasuk MP3, FLAC, WAV, M4A, WMA, OGG, dan banyak lagi. Anda dapat mengedit tag umum seperti judul, artis, album, genre, tahun, nomor trek, serta field yang diperluas seperti BPM, nomor disk, lirik, ID MusicBrainz, dan lainnya. Anda dapat bekerja dengan satu file sekaligus atau beralih ke **Mode batch** untuk mengedit beberapa trek secara bersamaan — sempurna untuk mengorganisir album atau playlist lengkap.<br><br>
 
 Salah satu fitur unggulan Evertag adalah kemampuannya untuk mengambil sampul album yang hilang langsung dari internet atau memungkinkan Anda menambahkan milik Anda secara manual. Anda juga dapat menggunakan editor lirik untuk menambahkan lirik yang tidak disinkronkan ke lagu Anda, meningkatkan pemutaran di pemutar yang kompatibel. Aplikasi ini mendukung pengeditan langsung di tempat, sehingga Anda dapat memodifikasi tag audio tanpa perlu menyalin atau memindahkan file Anda.<br><br>
 
@@ -204,7 +204,7 @@ Versi ini bagus untuk pengguna yang ingin mencoba fitur inti Evertag tanpa berla
 **Evertag Premium (Bulanan, Tahunan, atau Seumur Hidup)**  <br>
 Meningkatkan ke Premium menghapus iklan dan membuka potensi penuh Evertag. Anda mendapatkan akses tak terbatas ke semua fitur: edit 120+ tag, edit massal beberapa file, perbaiki encoding, dan kelola favorit tak terbatas. Anda dapat menghubungkan layanan penyimpanan cloud tak terbatas, melakukan pencarian tag otomatis tak terbatas, dan mencari sampul album tak terbatas.<br><br>
 
-Pengguna Premium juga mendapatkan akses ke pengaturan personalisasi penuh, termasuk kemampuan untuk mengubah ikon dan tema aplikasi. Paket ini ideal untuk kolektor musik, DJ, atau siapa saja yang mengelola perpustakaan musik besar di berbagai perangkat dan platform cloud.<br><br>
+Pengguna Premium juga mendapatkan akses ke pengaturan personalisasi penuh, termasuk kemampuan untuk mengubah tema. Paket ini ideal untuk kolektor musik, DJ, atau siapa saja yang mengelola perpustakaan musik besar di berbagai perangkat dan platform cloud.<br><br>
 
 **Opsi Harga**  <br>
 • Premium Bulanan — $1.99/bulan  <br>
@@ -229,8 +229,8 @@ Anda juga dapat memutuskan koneksi akun cloud yang terhubung di aplikasi dan aut
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengedit metadata untuk musik yang diunduh secara lokal di iPhone?" closed="true" %}}
-Setelah Anda menginstal aplikasi, buka layar "Local Files" dan gulir ke bawah ke bagian "Files on this iPhone".<br>
-Dari sana, pilih "Open files..." jika Anda perlu memilih beberapa file audio atau "Open folder..." jika Anda ingin memilih folder musik.<br>
+Setelah Anda menginstal aplikasi, buka tab "File" dan gulir ke bawah ke bagian "File di iPhone ini".<br>
+Dari sana, pilih "Buka file..." jika Anda perlu memilih beberapa file audio atau "Buka folder..." jika Anda ingin memilih folder musik.<br>
 Aplikasi akan memindai konten folder, dan semua file audio yang ditemukan akan dipilih.<br>
 Navigasi ke folder musik Anda, ketuk "Open" untuk mengkonfirmasi pilihan Anda, dan file akan ditambahkan ke editor tag.<br>
 File-file ini akan diedit langsung dari lokasi yang dipilih tanpa disalin ke bundle aplikasi.<br><br>
@@ -238,22 +238,22 @@ File-file ini akan diedit langsung dari lokasi yang dipilih tanpa disalin ke bun
 **Menambahkan Folder Perangkat untuk Akses Cepat**<br>
 Sederhanakan prosesnya dengan menambahkan folder yang terletak di perangkat Anda ke bagian akses cepat.<br>
 Dengan cara ini, Anda tidak perlu mengulangi langkah-langkah setiap kali ingin mengedit tag untuk file di folder musik.<br>
-Buka layar "Local files".<br>
-Gulir ke bawah ke bagian "Files on this device" dan ketuk "Connect a folder".<br>
+Buka layar "File lokal".<br>
+Gulir ke bawah ke bagian "File di perangkat ini" dan ketuk "Hubungkan folder".<br>
 Pilih folder yang terletak di perangkat Anda dan ketuk "Open" untuk mengkonfirmasi pilihan.<br>
-Folder Anda akan ditambahkan ke bagian "Files on this iPhone" yang menyediakan akses cepat ke file audio Anda.<br><br>
+Folder Anda akan ditambahkan ke bagian "File di iPhone ini" yang menyediakan akses cepat ke file audio Anda.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menambahkan lirik untuk lagu di Evertag?" closed="true" %}}
 Anda dapat menambahkan lirik tertanam ke trek Anda di aplikasi Evertag dengan mengikuti langkah-langkah berikut:<br><br>
 * Mulai mengedit file audio dengan mengetuknya.<br>
-* Ketuk "Show extended tags" untuk mengalihkan editor tag ke mode lanjutan.<br>
+* Ketuk "Tampilkan tag yang diperluas" untuk mengalihkan editor tag ke mode lanjutan.<br>
 * Gulir ke bawah ke bagian "Lyrics unsynced" dan ketuk bidang teks.<br>
-* Ketuk item menu "Add new page".<br>
-* Di bagian "Language", pilih bahasa lirik atau biarkan kosong untuk menggunakan bahasa Inggris secara default.<br>
-* Di bagian "Text", masukkan lirik Anda dalam teks biasa atau format LRC dengan kode waktu. Contoh ditampilkan di layar. Anda juga dapat menemukan lirik berformat LRC di [lyricsify.com](https://www.lyricsify.com/)<br>
-* Ketuk "Done" untuk mengkonfirmasi perubahan di layar saat ini dan layar Edit Lirik.<br>
-* Tutup layar Edit Lirik dan ketuk "Save" untuk menerapkan perubahan ke file saat ini.<br><br>
+* Ketuk item menu "Tambahkan halaman baru".<br>
+* Di bagian "Bahasa", pilih bahasa lirik atau biarkan kosong untuk menggunakan bahasa Inggris secara default.<br>
+* Di bagian "Teks", masukkan lirik Anda dalam teks biasa atau format LRC dengan kode waktu. Contoh ditampilkan di layar. Anda juga dapat menemukan lirik berformat LRC di [lyricsify.com](https://www.lyricsify.com/)<br>
+* Ketuk "Selesai" untuk mengkonfirmasi perubahan di layar saat ini dan layar Edit Lirik.<br>
+* Tutup layar Edit Lirik dan ketuk "Simpan" untuk menerapkan perubahan ke file saat ini.<br><br>
 
 Tutorial lebih detail tersedia di sini:<br>
 [Cara Mengedit Lirik untuk File Audio di iPhone atau MAC](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
@@ -263,10 +263,10 @@ Tutorial lebih detail tersedia di sini:<br>
 {{% ls-details title="Bagaimana cara mentransfer musik ke Evertag dari komputer saya?" closed="true" %}}
 Anda dapat menghubungkan komputer atau NAS pribadi Anda menggunakan SMB, WebDAV. Atau, gunakan iTunes File Sharing untuk mentransfer musik.<br><br>
 
-Untuk menghubungkan komputer menggunakan protokol **SMB**, ketuk "Connect to cloud storage" → SMB.<br>
+Untuk menghubungkan komputer menggunakan protokol **SMB**, ketuk "Hubungkan penyimpanan cloud" → SMB.<br>
 Masukkan alamat IP komputer dan nama folder bersama di bidang URL menggunakan format smb://computer-ip-address/shared-folder-name,<br>
-masukkan login dan kata sandi dan ketuk "Done".<br>
-Jika koneksi Anda berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Cloud storage".<br><br>
+masukkan login dan kata sandi dan ketuk "Selesai".<br>
+Jika koneksi Anda berhasil, Anda akan melihat penyimpanan yang terhubung di bagian "Penyimpanan cloud".<br><br>
 
 Tutorial lengkap tersedia di sini:<br>
 [Transfer file dari komputer ke iPhone menggunakan protokol SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -279,7 +279,7 @@ Tutorial lengkap tersedia di sini:<br>
 
 **Wi-Fi Drive** adalah teknologi populer yang memungkinkan Anda mentransfer file dari komputer ke perangkat iOS secara nirkabel menggunakan browser desktop.<br>
 Untuk menggunakan fitur ini, perangkat dan komputer Anda harus terhubung ke jaringan Wi-Fi yang sama.<br>
-Buka "Connections" → "Computer" → "Connect via Wi-Fi" dan aktifkan server.<br>
+Buka "File" → "Komputer" → "Hubungkan menggunakan Wi-Fi" dan aktifkan server.<br>
 Setelah itu, buka browser desktop dan masukkan URL dari aplikasi.<br>
 Anda dapat menyeret file dari komputer ke halaman web yang terbuka dan file akan muncul di perangkat.<br><br>
 
@@ -313,14 +313,14 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Bagaimana cara mengunduh file?" closed="true" %}}
 Sebelum Anda dapat mengunduh file audio dan mengedit tag audio, Anda perlu menghubungkan layanan penyimpanan cloud.<br>
-Buka layar "Connections" dan tambahkan penyedia penyimpanan cloud Anda.<br>
+Buka tab "File" dan tambahkan penyedia penyimpanan cloud Anda.<br>
 Setelah ditambahkan, Anda dapat mulai mengunduh file ke aplikasi.<br><br>
 
 Untuk mengunduh file dari cloud:<br>
 – Buka layanan penyimpanan cloud yang terhubung.<br>
 – Navigasi ke folder yang ingin Anda unduh.<br>
-– Ketuk tombol "More actions" ("...") di pojok kanan atas dan pilih item menu "Select".<br>
-– Pilih file atau folder yang ingin Anda unduh dan ketuk aksi "Download".<br>
+– Ketuk tombol "Tindakan lainnya" ("...") di pojok kanan atas dan pilih item menu "Pilih".<br>
+– Pilih file atau folder yang ingin Anda unduh dan ketuk aksi "Unduh".<br>
 {{% /ls-details %}}
 
 
@@ -335,7 +335,7 @@ Anda juga dapat mengedit file audio yang disimpan secara lokal di perangkat Anda
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara memperbarui metadata file secara otomatis di layanan cloud?" closed="true" %}}
-Setelah selesai mengedit metadata, ketuk tombol "Save" di pojok kanan atas untuk menerapkan perubahan ke file yang dipilih.<br><br>
+Setelah selesai mengedit metadata, ketuk tombol "Simpan" di pojok kanan atas untuk menerapkan perubahan ke file yang dipilih.<br><br>
 
 Jika Anda mengedit file yang disimpan di cloud, aplikasi memberi Anda beberapa opsi untuk memperbarui metadata file. Perilaku ini dapat disesuaikan di pengaturan:<br><br>
 
@@ -348,7 +348,7 @@ Anda dapat menemukan dan mengubah opsi ini di pengaturan Evertag di bagian prefe
 
 
 {{% ls-details title="Bagaimana cara menambahkan akun baru?" closed="true" %}}
-Untuk menghubungkan layanan cloud, buka tab "Connections" → pilih item menu "Connect to cloud storage" → pilih layanan penyimpanan cloud dari daftar → masukkan kredensial Anda dan ketuk "Done".<br><br>
+Untuk menghubungkan layanan cloud, buka tab "File" → pilih item menu "Hubungkan penyimpanan cloud" → pilih layanan penyimpanan cloud dari daftar → masukkan kredensial Anda dan ketuk "Selesai".<br><br>
 
 Jika Anda mengalami masalah, pastikan koneksi internet Anda aktif dan periksa kembali login dan kata sandi Anda.<br><br>
 
@@ -363,23 +363,23 @@ Jika Anda perlu mengedit beberapa file yang terletak di penyimpanan cloud Anda, 
 Setelah diaktifkan, kotak centang akan muncul di samping setiap file. Anda kemudian dapat melakukan tindakan pada file individual atau memilih beberapa file untuk menerapkan tindakan massal.<br><br>
 
 Tindakan yang tersedia untuk file yang dipilih:<br>
-• <strong>Unduh</strong> – Unduh file atau folder dari penyimpanan cloud ke bagian "Local Files".<br>
+• <strong>Unduh</strong> – Unduh file atau folder dari penyimpanan cloud ke bagian "File dalam aplikasi ini".<br>
 • <strong>Pindahkan</strong> – Pindahkan file atau folder ke folder berbeda dalam penyimpanan cloud.<br>
 • <strong>Ganti Nama</strong> – Ganti nama file atau folder di penyimpanan jarak jauh.<br>
 • <strong>Hapus</strong> – Hapus file atau folder secara permanen dari penyimpanan cloud.<br>
 • <strong>Urutkan</strong> – Urutkan file berdasarkan nama, ukuran, atau tanggal diedit.<br>
 • <strong>Grid/Daftar</strong> – Beralih antara tampilan tabel dan tampilan thumbnail.<br><br>
 
-Jika tidak ada cukup ruang untuk menampilkan semua opsi, tombol "More actions" akan muncul. Ketuk untuk mengakses daftar lengkap tindakan yang tersedia.
+Jika tidak ada cukup ruang untuk menampilkan semua opsi, tombol "Tindakan lainnya" akan muncul. Ketuk untuk mengakses daftar lengkap tindakan yang tersedia.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Bagaimana cara mengedit beberapa file sebagai satu file?" closed="true" %}}
-Dengan "mode massal", Anda dapat mengedit beberapa file sekaligus dan menerapkan perubahan metadata bersama dengan cepat dan efisien.<br><br>
+Dengan "Mode batch", Anda dapat mengedit beberapa file sekaligus dan menerapkan perubahan metadata bersama dengan cepat dan efisien.<br><br>
 
-Untuk mengaktifkan mode massal:<br>
+Untuk mengaktifkan mode batch:<br>
 • Gulir ke bagian bawah layar.<br>
-• Ketuk tombol "Edit several files simultaneously".<br><br>
+• Ketuk tombol "Edit file secara bersamaan".<br><br>
 
 Mode ini sangat berguna ketika Anda perlu menerapkan nama album, artis, genre, atau field metadata lainnya yang sama ke beberapa file audio.
 {{% /ls-details %}}

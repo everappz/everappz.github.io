@@ -81,14 +81,14 @@ Scan papieren documenten met je camera. Everdisk **vindt de randen zelf**, trekt
 
 Open een PDF of een foto en voorzie deze in een paar tikken van markeringen. **Voeg notities, markeringen, tekst en tekeningen toe**, vul de lege plekken in, en **onderteken met je vinger**. Je wijzigingen worden meteen weer in het bestand opgeslagen.
 
-Daarnaast heeft Everdisk een volledige set **PDF-tools**:
+Daarnaast heeft Everdisk een volledige set **PDF-gereedschap**:
 
 - **Comprimeren** verkleint een PDF, met een geschatte grootte die je te zien krijgt voordat je opslaat.
 - **Tekstherkenning (OCR)** maakt van een scan een doorzoekbare PDF, of exporteert de tekst naar een `.txt`-bestand.
 - **Wachtwoord** stelt het wachtwoord in dat nodig is om een PDF te openen, wijzigt het of verwijdert het.
-- **Rechten** toont wat de PDF toestaat (afdrukken, kopiëren, en meer).
-- **Metadata bewerken** wijzigt of wist de titel, auteur, trefwoorden en andere documentinfo.
-- **Afvlakken** brandt annotaties en formulierinvoer in de pagina zodat ze niet meer gewijzigd kunnen worden.
+- **Machtigingen** toont wat de PDF toestaat (afdrukken, kopiëren, en meer).
+- **Metagegevens bewerken** wijzigt of wist de titel, auteur, trefwoorden en andere documentinfo.
+- **Samenvoegen** brandt annotaties en formulierinvoer in de pagina zodat ze niet meer gewijzigd kunnen worden.
 
 ## Speel het af in de app
 

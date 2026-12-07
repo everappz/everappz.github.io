@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Asetukset-ruutu on Flacboxin hallintakeskus. Täältä voit päivittää Premiumiin, konfiguroida äänimoottoria (järjestelmäkoodekit tai FFmpeg), hallita musiikkikirjastoasi, asettaa tiedostonhallinnan, mukauttaa äänitunnisteiden muokkaustyökalua, ottaa käyttöön aloitusnäytön widgettejä ja Apple CarPlayta, varmuuskopioida tietosi sekä käyttää ohjeita ja oikeudellisia tietoja. Osiot on ryhmitelty otsikoiden alle: Ostokset ja Päivitykset, Sovelluksen Asetukset, Ohje ja Juridiikka ja Yksityisyys.
+Asetukset-ruutu on Flacboxin hallintakeskus. Täältä voit päivittää Premiumiin, valita toistomoottorin (Vakio, Yleinen tai Äänitehosteet), hallita musiikkikirjastoasi, asettaa tiedostonhallinnan, mukauttaa äänitunnisteiden muokkaustyökalua, ottaa käyttöön aloitusnäytön widgettejä ja Apple CarPlayta, varmuuskopioida tietosi sekä käyttää ohjeita ja oikeudellisia tietoja. Osiot on ryhmitelty otsikoiden alle: Ostokset ja päivitykset, Sovelluksen asetukset, Ohje, Palaute ja lisää sekä Oikeudelliset asiat ja tietosuoja.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacboxin Asetusten Pääruutu" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,17 +50,13 @@ Voit myös yrittää napauttaa Palauta Ostokset -painiketta sovelluksen asetuksi
 
 Palauttaaksesi ostosi uudelle laitteelle käytä valikkoa Ostokset → Palauta Ostokset. Näet ostolistasi. Jos et näe kaikkia, vahvista, että laite on yhteydessä samaan Apple ID:hen, jota käytettiin ostoksiin, ja varmista, että iCloud on käytössä.
 
-## Kokeile Premiumia Ilmaiseksi
-
-Voit päivittää Premium-versioon ilmaiseksi rajoitetuksi ajaksi tällä valikolla. Katso vain mainos tai kerro ystävillesi sovelluksesta saadaksesi Premiumin ilmaiseksi.
-
 ## Ostokset
 
 Voit palauttaa aikaisemmat ostokset tästä valikosta. Jos kohtaat aktivointivirheitä, yritä ottaa käyttöön Palauta Ostokset Sovelluksen Käynnistyksen Yhteydessä -vaihtoehto.
 
 ## Ohjelmistopäivitys
 
-Napauta Ohjelmistopäivitys tarkistaaksesi, onko Flacboxin uudempi versio saatavilla. Sovellus vertaa asennettua versiotasi App Storen uusimpaan versioon.
+Napauta Ohjelmistopäivitys tarkistaaksesi, onko Flacboxista saatavilla uudempi versio. Sovellus vertaa asennettua versiotasi App Storen uusimpaan versioon ja kertoo, jos päivitystä suositellaan.
 
 ## Uudet Ominaisuudet
 
@@ -68,160 +64,175 @@ Tämä valikko on saatavilla uuden version julkaisun jälkeen. Se näyttää yht
 
 ## Äänisoitin
 
-Tämä osio konfiguroi äänisoittimen ja taustalla olevan äänimoottoria, mukaan lukien FFmpeg / järjestelmäkoodekin valinta ja Hi-Res äänilähtövaihtoehdot.
+Tämä osio konfiguroi äänisoittimen ja taustalla olevan äänimoottoria, mukaan lukien toistomoottorin valinta ja Hi-Res äänilähtövaihtoehdot.
 
 ### Yleinen
 
-Nämä asetukset kattavat äänisoittimen perusnäkökohdat — toistojono, äänilähtö ja soittimen tilan tallentaminen.
+Nämä asetukset kattavat äänisoittimen perusnäkökohdat — toistojono, äänilähtö sekä toistojonon ja toistopaikan tallentaminen.
 
-- **Toistotila** — valitse, miten äänisoitin käyttäytyy kappaleen päättyessä:
-  - **Toista Kaikki** — toistaa kaikki jonon kappaleet uudelleen.
-  - **Toista Yksi** — toistaa vain nykyisen kappaleen.
-  - **Toisto Stop** — pausauttaa toiston, kun nykyinen kappale päättyy.
-  - **Ei Toistoa** — antaa jonon soida läpi toistamatta.
-- **Satunnaistila** — satunnaistaa kappaleiden järjestyksen jonossa. Voit kytkeä sen **Satunnaisjärjestys pois** tai **Satunnaisjärjestys päälle**.
-- **Äänikoodekki** — valitse toistoon käytettävä äänimoottori:
-  - **Järjestelmän Koodekki + FFmpeg** — priorisoi järjestelmän koodekkin missä mahdollista. Sävelkorkeuden korjaus ja näytteenottotaajuus voivat olla rajoitettuja.
-  - **FFmpeg** — pakottaa FFmpeg-koodekkin kaikille tiedostoille, avaten sävelkorkeuden korjauksen ja näytteenottotaajuuden.
-- **Äänilähdön Näytteenottotaajuus** — säädä äänenlaatuun optimoimiseksi, erityisen hyödyllinen ulkoisen DAC:n kanssa. Saatavilla olevat arvot: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** ja **96 kHz**.
+- **Jatkuva toisto** — valitse, miten äänisoitin käyttäytyy kappaleen päättyessä:
+  - **Kaikki** — toistaa kaikki jonon kappaleet uudelleen.
+  - **Yksi** — toistaa vain nykyisen kappaleen.
+  - **Pysäytä** — pausauttaa toiston, kun nykyinen kappale päättyy.
+  - **Poistettu käytöstä** — antaa jonon soida läpi toistamatta.
+- **Sekoita** — satunnaistaa kappaleiden järjestyksen jonossa. Voit asettaa sen tilaan **Poistettu käytöstä** tai **Aktivoitu**.
+- **Toistomoottori** — valitse toistoon käytettävä äänimoottori:
+  - **Vakio** — käyttää sisäänrakennettua järjestelmän dekooderia (AVPlayer) laitteistokiihdytyksellä ja pienemmällä akunkulutuksella. Sävelkorkeuden korjaus ja äänilähdön näytteenottotaajuus eivät ole käytettävissä.
+  - **Yleinen** — käyttää FFmpegiä kaikille äänitiedostoille, tukien laajaa valikoimaa muotoja, sävelkorkeuden korjausta ja äänilähdön näytteenottotaajuutta.
+  - **Äänitehosteet** — käyttää BASS™-moottoria, joka lisää äänitehosteet ja digitaalisen signaalinkäsittelyn sävelkorkeuden korjauksen ja äänilähdön näytteenottotaajuuden lisäksi.
+- **Äänilähdön Näytteenottotaajuus** — säädä äänenlaatuun optimoimiseksi, erityisen hyödyllinen ulkoisen DAC:n kanssa. Saatavilla olevat arvot: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** ja **384 kHz**.
 - **Äänilähdön Kanavien Määrä** — monikanavaisille järjestelmille ulkoisen DAC:n kanssa: Mono, Stereo, Keski / Vasen / Oikea, Keski / Vasen / Oikea / Surround, ITU BS.775-1, 5.1 Surround ja SDDS.
 - **Äänilähdön Suositeltu IO-puskurin Kesto** — konfiguroi puskurin kesto. Tyypillinen arvo latenssin minimoimiseksi: noin **5 millisekuntia (0,005 sekuntia)**.
 - **Äänilähtötila (vain iOS)** — konfiguroi sekoitettu äänilähtö. Yksityiskohtaiset ohjeet [täällä](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
-- **Tallenna Toistokohta** — tallentaa ja palauttaa toistokohdan.
-- **Tallenna Äänisoittimen Tila** — säilyttää soittimen tilan ennen sovelluksen sulkemista.
+- **Tallenna toistopaikka** — tallentaa ja palauttaa toistokohdan.
+- **Tallenna toistojono** — tallentaa toistojonon ennen sovelluksen sulkemista.
 
-Kun olet ottanut käyttöön sekä **Tallenna Toistokohta** että **Tallenna Äänisoittimen Tila**, avaa mikä tahansa kansio, albumi, artisti tai genre ja näet **Jatka Toistoa** -painikkeen ruudun yläosassa.
+Kun olet ottanut käyttöön sekä **Tallenna toistopaikka** että **Tallenna toistojono**, avaa mikä tahansa kansio, albumi, artisti tai genre ja näet **Jatka Toistoa** -painikkeen ruudun yläosassa.
 
 ### Personointi
 
 Personointi antaa sinulle mahdollisuuden mukauttaa äänisoittimen ruudun ulkoasua, muuttaa käytettävissä olevia säätimiä ja konfiguroida ohitusaikasäätimiä.
 
-- **Äänisoittimen Ruututyyli** — konfiguroi elementtien sijoittelu.
+- **Äänisoittimen näytön tyyli** — konfiguroi elementtien sijoittelu.
 - **Albumikuvien Vieritytyyli** — konfiguroi suositeltu albumikuvien vieritytyyli.
 - **Lisäelementit** — ota käyttöön lisäelementtejä. Äänimuodon Tiedot näyttää äänitiedot kansikuvan yläpuolella; Äänenvoimakkuuden Liukusäädin näyttää liukusäätimen toistopaikkien alapuolella.
-- **Pääruudun Toiminnot** — konfiguroi, mitkä painikkeet näkyvät oletuksena: Toisto- ja Satunnaistila, Seuraava ja Edellinen Kappale, Ohitusaika, Unitajastin, Google Chromecast, AirPlay ja Bluetooth, Äänitaajuuskorjain, Hae, Kirjanmerkit, Nopeus, Lisää Kirjanmerkki, Lisää Suosikkeihin, Kommentit ja lisää.
-- **Toistopaikkien Lukitusnäytöllä** — valitse, mitkä säätimet näkyvät. Mahdolliset arvot: Ohitusaika, Lisää Kirjanmerkki, Lisää Suosikkeihin.
-- **Ohitusaika-painikkeet** — valitse aikaväli ohituspainikkeille.
+- **Toiminnot päänäytössä** — konfiguroi, mitkä painikkeet näkyvät oletuksena: Toisto- ja Satunnaistila, Seuraava kappale, Edellinen kappale, Siirry taaksepäin, Siirry eteenpäin, Unitajastin, Google Chromecast, AirPlay ja Bluetooth, Äänentaajuuskorjain, Hae, Kirjanmerkit, Sanoitukset, Nopeus, Lisää Kirjanmerkki, Lisää Suosikkeihin ja lisää.
+- **Toiston säätimet lukitusnäytöllä** — valitse, mitkä säätimet näkyvät. Mahdolliset arvot: Siirry taaksepäin, Siirry eteenpäin, Lisää Kirjanmerkki, Lisää Suosikkeihin.
+- **Siirry eteenpäin** ja **Siirry taaksepäin** — valitse aikaväli kummallekin siirtopainikkeelle.
 
 ### Tiedostojen Lataaminen
 
-Voit muuttaa verkkotyyppiä kappaleiden lataamiseen. Saatavilla olevat vaihtoehdot: **Wi-Fi**, **Wi-Fi ja Mobiilidatat**.
+Tiedostojen latausta varten voit vaihtaa verkkotyyppiä, jota käytetään kappaleiden lataamiseen. Käytettävissä olevat vaihtoehdot: **Wi-Fi**, **Wi-Fi ja mobiilidata**.
 
-- **Esilatausaika** — aseta puskurointiaikaväli.
-- **Käytä Suoraa URL:ää** — kun käytössä, suoraa URL:ää käytetään, jos palvelin tukee sitä.
+- **Esilatausaika** — aseta puskuroinnin aikaväli. Pidennä sitä, jos verkkoyhteytesi on heikko.
+- **Käytä suoraa URL-osoitetta** — kun tämä on käytössä, kappaleen lataamiseen käytetään suoraa URL-osoitetta, jos palvelin tukee sitä. Tämä voi nopeuttaa kappaleiden latautumista, mutta saattaa vaikuttaa toiston vakauteen.
 
-### Äänitaajuuskorjain
+### Äänentaajuuskorjain
 
 Konfiguroi 10-kanaavainen äänitaajuuskorjain, esiasetukset ja esivahvistin. Lue lisää [täältä](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ### Toistonopeus
 
-Säädä nopeutta **0,02× – 3,00×**. Napauta konfigurointikuvaketta **tarkkaan tilaan** siirtymiseksi.
+Säädä äänisoittimen toistonopeutta välillä **0.02× – 3.00×**. Napauta oikean yläkulman asetuskuvaketta siirtyäksesi **tarkkaan tilaan** hienojakoisempaa säätöä varten.
 
 ### Sävelkorkeuden Korjaus
 
-Muuta asetuksia ennalta määritetyillä arvoilla tai **tarkalla tilalla**. Saatavilla FFmpeg-koodekissa, vaihteluvälillä **-1000 – +1000**.
+Muuta sävelkorkeuden korjauksen asetuksia valmiiksi määritetyillä arvoilla tai siirry **tarkkaan tilaan** napauttamalla oikean yläkulman painiketta. Sävelkorkeuden korjaus on käytettävissä Yleinen- ja Äänitehosteet-toistomoottoreilla, ja sen vaihteluväli on **-1000 – +1000**.
 
-### Toistokätkö
+### Toiston välimuisti
 
-Kappaleet ladataan automaattisesti sujuvan toiston varmistamiseksi. Voit poistaa tämän käytöstä kaksoiskappaleiden välttämiseksi.
+Äänisoittimen jonossa olevat kappaleet ladataan automaattisesti sujuvan toiston varmistamiseksi. Jos lataat äänitiedostoja manuaalisesti, voit poistaa tämän käytöstä välttääksesi kaksoiskappaleet. Voit myös määrittää äänisoittimen välimuistin koon täällä.
 
-### Unitajastin
+### Uniajastin
 
-Aktivoi ajastin toiston automaattiseen pysäyttämiseen. Napauta konfigurointikuvaketta **tarkkaan tilaan** minuutti kerrallaan tarkkuudella.
+Ota käyttöön ajastin, joka pysäyttää toiston automaattisesti määritetyn ajan kuluttua. Napauta oikean yläkulman asetuskuvaketta siirtyäksesi **tarkkaan tilaan**, jossa aika säädetään minuutin tarkkuudella.
 
 ## Kirjasto
 
 Musiikkikirjastosi asetukset — automaattinen synkronointi, metatietojen lukeminen, albumikuvien lataaminen, soittolistat, äskettäin kuunnellut ja suosikit — ovat täällä.
 
-### Metatietojen Lukeminen
+### Metatietojen tarkistus
 
-Kun lisäät kappaleita kirjastoon, **metatietojen lukija** aloittaa työskentelyn. Tämä taustaprosessi lukee kaikki metatiedot ja organisoi ne Artistin, Albumin, Genren ja Säveltäjän mukaan.
+Kun lisäät kappaleita kirjastoon, **metatietojen lukija** ryhtyy työhön. Tämä taustaprosessi lukee kappaleidesi kaikki metatiedot ja järjestää ne esittäjän, albumin, genren ja säveltäjän mukaan. Voit säätää metatietojen lukemisnopeutta, jotta tiedot latautuvat nopeammin (akunkulutuksen kustannuksella). Voit myös poistaa metatietojen lukijan käytöstä ja näyttää tiedostonimet tunnistetietojen sijaan.
 
-Metatietojen lukija **päivittää vain metatiedot kirjastossasi** eikä muuta tiedostoja. Metatietojen muokkaamiseksi itse tiedostoissa, käytä sisäänrakennettua **tunnisteiden muokkaustyökalua**.
+Metatietojen lukija **päivittää vain musiikkikirjastosi metatietoja** eikä muuta pilvitililläsi tai paikallisessa tallennustilassasi olevia tiedostoja. Jos haluat muokata itse äänitiedostojen metatietoja, käytä sisäänrakennettua **tunnisteiden muokkainta** asetusvalikon vastaavalla toiminnolla.
 
-Kun **Metatietojen Lukeminen Taustalla** on käytössä, lukija jatkaa taustamoodissa.
+Kun **Taustaskannaus** on käytössä, lukija jatkaa toimintaansa taustatilassa. Jos sovellus kuluttaa liikaa energiaa äänentoiston aikana, iOS voi keskeyttää sen.
 
-**Ladata metadata uudelleen** merkitsee kaikki tiedostot puuttuvien metatietojen saamiseksi päivitystä varten.
+Jos sinulla on suuri musiikkikokoelma, suorita metatietojen synkronointi sovelluksen työpöytäversiossa ja siirrä synkronoitu musiikkikirjasto iOS:ään **Varmuuskopiointi ja palautus** -toiminnolla.
 
-**Käynnistä Metatietojen Lukeminen** aktivoi lukijan manuaalisesti.
+Kun **Normalisoi metatietojen koodaus** on käytössä, sovellus normalisoi automaattisesti kaikkien kappaleiden metatietojen koodauksen. Tämä korjaa rikkinäiset tunnisteiden koodaukset (esimerkiksi tiedostojen muokkaamisen jälkeen Windows-tietokoneella) ja estää virheellisten merkkien näkymisen kappaletiedoissa.
 
-### Online-synkronointi
+**Lataa metatiedot uudelleen** merkitsee jokaisen musiikkikirjastosi tiedoston metatiedot puuttuviksi, jolloin metatietojen lukija päivittää jokaisen tietueen.
 
-Automaattinen online-musiikin synkronointi lisää kappaleita yhdistetyistä pilvipalveluista automaattisesti.
+**Aloita metatietojen tarkistus** käynnistää metatietojen lukijan manuaalisesti. Edistyminen näkyy toiminnon alapuolella.
 
-Online-synkronointi toimii vain kun sovellus on etualalla. Voit valita kuinka usein se toimii. Asetus **Heti** käynnistää synkronoinnin joka kerta, kun avaat sovelluksen.
+### Pilvitallennuksen tarkistus
 
-### Offline-synkronointi
+Automaattinen online-musiikin synkronointi lisää kappaleita yhdistetyistä pilvipalveluista musiikkikirjastoon automaattisesti. Ota se käyttöön avaamalla **Asetukset → Kirjasto → Pilvitallennuksen tarkistus** ja valitsemalla **Pilvikansiot**.
 
-Konfiguroi offline-musiikin synkronointi.
+Kun tämä vaihtoehto on käytössä, sovellus skannaa valitut kansiot, tunnistaa tuetut äänitiedostot ja lisää ne kirjastoosi. Aloita tai lopeta skannaus toiminnolla **Aloita skannaus** / **Pysäytä skannaus**.
+
+Online-synkronointi toimii vain, kun sovellus on etualalla, joten suuren kirjaston synkronointi voi kestää jonkin aikaa. Nopeuttaaksesi sitä pidä Flacbox auki, kytke laite virtalähteeseen ja ota käyttöön **Asetukset → Ikkuna → Estä näytön lukitus**.
+
+Vaihtoehtoisesti voit suorittaa online-synkronoinnin sovelluksen työpöytäversiossa ja siirtää tuloksen iOS:ään **Varmuuskopiointi ja palautus** -toiminnolla.
+
+Voit myös valita **Skannausväli**-asetuksella, kuinka usein skannaus suoritetaan. Jos asetat välin arvoon **Välittömästi**, synkronointi käynnistyy aina, kun avaat sovelluksen.
+
+### Paikallisen tallennustilan tarkistaminen
+
+Konfiguroi paikallisen tallennustilan skannaus ja offline-musiikin synkronointi.
 
 #### Synkronoidut offline-kansiot
 
-Kun merkitset online-kansion offline-tilaan saatavaksi, se ilmestyy tänne. Sisältö ladataan **Paikalliset Tiedostot → Offline-kansiot** -kohtaan.
+Kun merkitset pilvipalvelimesi verkkokansion saataville offline-tilassa (**Lisää toimintoja** -valikon **Ota offline-tila käyttöön** -toiminnolla), se näkyy täällä. Kansion sisältö ladataan kohtaan **Paikalliset tiedostot → Offline-kansiot**. Kun verkkokansio muuttuu (tiedostoja lisätään, poistetaan tai päivitetään), sovellus tarkistaa muutokset ja päivittää laitteellasi olevan paikallisen kopion. Offline-kansioiden luettelo on kohdassa **Asetukset → Tiedostonhallinta → Synkronoidut offline-kansiot**.
+
+Tällä näytöllä voit käynnistää offline-kansioiden synkronoinnin manuaalisesti, näyttää offline-kansion sen yläkansiossa ja poistaa kansion offline-tilan käytöstä. Offline-tilan poistaminen käytöstä poistaa kaikki tiedostojen paikalliset kopiot laitteeltasi.
 
 #### Aikaväli
 
-Valitse kuinka usein sovellus tarkistaa offline-kansiot muutosten varalta.
+Valitse kuinka usein sovellus tarkistaa offline-kansiot muutosten varalta. Tämä vaihtoehto on kohdassa **Asetukset → Tiedostonhallinta → Offline-kansioiden synkronointiväli**.
 
-#### Käynnistä Paikallisten Kansioiden Skannaus
+#### Paikallisten kansioiden skannaus
 
-Skannaa kaikki paikalliset kansiot sovelluksen **Documents**-hakemistossa tuettuja äänitiedostoja varten.
+Napauta **Aloita skannaus** skannataksesi kaikki sovelluksen **Asiakirjat**-hakemiston paikalliset kansiot tuettujen äänitiedostojen löytämiseksi. Löydetyt tiedostot lisätään musiikkikirjastoon automaattisesti. Laitteellasi mutta sovelluksen Asiakirjat-hakemiston ulkopuolella olevat tiedostot on lisättävä musiikkikirjastoon manuaalisesti, koska iOS:n / macOS:n tietoturvarajoitusten vuoksi sovellus ei pääse niihin.
+
+**Tärkeää:** Offline-musiikin synkronointi kannattaa käynnistää säännöllisesti, jotta musiikkikirjastosi pysyy ajan tasalla paikallisten tiedostojesi kanssa.
 
 ### Personointi
 
-Konfiguroi musiikkikirjaston ruututyyli. Kolme vaihtoehtoa: **Yksinkertainen valikko, Ryhmitelty valikko, Välilehtivalikko**.
+Määritä musiikkikirjaston näytön tyyli. Saatavilla on kaksi vaihtoehtoa: **Yksinkertainen valikko** ja **Välilehtivalikko**. Voit myös ottaa albumikannet käyttöön tai poistaa ne käytöstä albumin tietonäytössä.
 
 ### Albumikuvat
 
-Konfiguroi, miten sovellus lataa ja tallentaa kansitaidetta.
+Määritä, miten sovellus lataa ja tallentaa albumikuvat.
 
-- **Verkkotyyppi** — valitse **Wi-Fi** tai **Wi-Fi ja Mobiilidatat**.
-- **Lataa Albumikuvat Online-tiedostoille** — lataa upotetut albumikuvat pilvivarastossa oleville tiedostoille.
-- **Hae Kansiosta** — jos kappaleella ei ole upotettua kantta, sovellus etsii JPEG- tai PNG-kuvia samasta kansiosta.
-- **Kansikuvan Laatu** — valitse albumikuvien laatu.
-- **Näytä Kansiossa** — avaa kansio, johon albumikuvat tallennetaan.
-- **Poista Kaikki** — poistaa tallennetut albumikuvat tallennustilan vapauttamiseksi.
+- **Verkkotyyppi** — valitse kansikuvien latauksiin **Wi-Fi** tai **Wi-Fi ja mobiilidata**.
+- **Lataa verkkotiedostojen albumikannet** — kun tämä on käytössä, pilvitallennuksessa olevien tiedostojen upotetut albumikannet ladataan. Tämä voi kuluttaa lisää verkkodataa.
+- **Etsi kansiosta** — kun tämä on käytössä ja kappaleella ei ole upotettua kantta, sovellus etsii samasta kansiosta JPEG- tai PNG-kuvia ja käyttää niitä albumikuvana.
+- **Laatu** — valitse laitteellesi tallennettavien albumikansien laatu.
+- **Näytä kansiossa** — avaa kansio, johon albumikannet on tallennettu välimuistiin.
+- **Poista kaikki** — poista välimuistissa olevat albumikannet vapauttaaksesi tallennustilaa ja pakottaaksesi sovelluksen lataamaan ne uudelleen tarvittaessa.
 
 ### Soittolistat
 
 Ota käyttöön mahdollisuus lisätä sama kappale soittolistaan kahdesti. Oletuksena tämä vaihtoehto on poissa käytöstä.
 
-### Äskettäin
+### Viimeisimmät
 
-Hallinnoi äskettäin toistettujen kappaleiden listaa.
+Hallitse äskettäin toistettujen kappaleiden luetteloasi.
 
-- **Poista Lista** — poistaa koko listan.
-- **Muuta Listan Kokoa** — aseta elementtien määrä.
-- **Vie Kappalelista** — vie M3U, CSV tai TXT -muodossa. Ohjeet [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Poista luettelo** — poista koko äskettäin toistettujen kappaleiden luettelo.
+- **Listan kohteiden määrä** — aseta luettelossa näkyvien kohteiden määrä.
+- **Vie luettelo** — vie äskettäin toistettujen kappaleiden luettelo M3U-, CSV- tai TXT-muotoon. Yksityiskohtaiset ohjeet ovat saatavilla [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Suosikit
 
 Hallinnoi suosikkikappaleidesi listaa.
 
 - **Samanaikainen Muokkaus** — kun käytössä, kappaleen lisääminen suosikkeihin lisää sen sekä kirjastoon että tiedostoihin.
-- **Poista Lista** — poistaa koko suosikkilistan.
-- **Vie Kappalelista** — vie M3U, CSV tai TXT -muodossa.
+- **Poista luettelo** — poistaa koko suosikkilistan.
+- **Vie luettelo** — vie M3U, CSV tai TXT -muodossa.
 
-### Poista Musiikkikirjasto
+### Poista kirjasto
 
 Poista musiikkikirjaston tietokanta. Tallennustilassa olevat musiikkitiedostot jätetään koskemattomiksi.
 
 ## Pääsykoodi
 
-Aktivoi pääsykoodi-ruutu sovelluksen tietojen suojaamiseksi 4-numeroisella numerokoodilla. Yhdistä se iOS:n Face ID / Touch ID -toiminnolla lisäsuojaukseksi.
+Ota pääsykoodinäyttö käyttöön suojataksesi sovelluksen tiedot 4-numeroisella pääsykoodilla. Kun se on käytössä, sinua pyydetään syöttämään pääsykoodi aina, kun sovellus käynnistyy. Yhdistä se laitteen iOS Face ID- / Touch ID -toimintoon lisäsuojan saamiseksi.
 
 ## Tiedostonhallinta
 
 Tiedostonhallinta-osio hallitsee, miten tiedostoja siirretään, tallennetaan ja esikatsellaan.
 
-### Tiedostosiirrot
+### Tiedostonsiirtojen verkkotyyppi
 
 Valitse verkkomieltymyksesi tiedostojen lataamiseen laitteellesi.
 
-### Rinnakkaisten Tehtävien Enimmäismäärä
+### Rinnakkaisten tiedostonsiirtojen enimmäismäärä
 
-Aseta rinnakkaisten lataussäikeiden määrä.
+Aseta rinnakkaisten lataussäikeiden määrä. Suurempi määrä nopeuttaa latauksia, mutta kuluttaa enemmän akkua.
 
 ### Tiedostonsiirtotehtävät
 
@@ -229,7 +240,7 @@ Näyttää tällä hetkellä aktiiviset lähetys- ja lataustehtävät.
 
 ### Taustasiirrot
 
-Salli lataukset sovelluksen ollessa taustalla.
+Salli lataukset, kun sovellus on taustalla. Jos taustasiirrot kuluttavat paljon energiaa, iOS voi keskeyttää sovelluksen.
 
 ### Tallenna Ladatut Tiedostot Kohteeseen
 
@@ -237,35 +248,35 @@ Valitse oletuslatauksen hakemisto tai anna sovelluksen kysyä joka kerta.
 
 ### Synkronoidut Offline-kansiot
 
-Hallinnoi offline-synkronointia valituille kansioille. Lue lisää [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Hallinnoi offline-synkronointia valituille kansioille. Ota offline-synkronointi käyttöön napauttamalla kansion vieressä olevaa kolmen pisteen painiketta ja valitsemalla **Ota offline-tila käyttöön**. Lue lisää [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Aikaväli
+### Offline-kansioiden synkronointiväli
 
-Valitse kuinka usein offline-kansiot synkronoidaan.
+Valitse kuinka usein offline-kansiot synkronoidaan. **Välittömästi** käynnistää synkronoinnin joka kerta, kun avaat sovelluksen.
 
-### Näytä Täydelliset Tiedostonimet
+### Näytä kaikki tiedostopäätteet
 
 Näytä täydelliset tiedostonimet mukaan lukien tiedostopäätteet.
 
-### Muokkaa Online-tiedostoja
+### Muokkaa verkossa olevia tiedostoja
 
-Poista online-tiedostojen muokkaus käytöstä siirtyäksesi vain luku -tilaan.
+Poista verkkotiedostojen muokkaus käytöstä siirtyäksesi yhdistettyjen pilvipalvelujen osalta vain luku -tilaan ja estääksesi vahingossa tapahtuvat poistot. Tämä poistaa tiedostojen muokkaustoiminnot käyttöliittymästä.
 
-### Kopioi Tiedostot Avattaessa
+### Kun avaat ulkoisia tiedostoja tässä sovelluksessa
 
 Määrittele, miten sovellus käsittelee muista sovelluksista tuotuja tiedostoja.
 
-### Esikatselukuvat Tiedostoille
+### Pikkukuvien tallennus
 
 Hallinnoi ja poista luotuja esikatselukuvia tallennustilan vapauttamiseksi.
 
-### Poista Väliaikaiset Tiedostot
+### Väliaikaiset tiedostot
 
 Tyhjennä sovelluksen kätkökansio tallennustilan palauttamiseksi.
 
 ## Äänitunnisteiden Muokkaustyökalu
 
-Konfiguroi sisäänrakennettu äänitunnisteiden muokkaustyökalu.
+Määritä sisäänrakennettu äänitunnisteiden muokkain — kätevä esittäjä-, albumi-, vuosi-, genre- ja kansikuvaongelmien joukkokorjaukseen sekä pilvi- että paikallisissa tiedostoissa.
 
 ### Albumikuvan Skaalaus
 
@@ -275,11 +286,11 @@ Valitse skaalaustapa albumikuvan tallentamiseen äänitunnisteisiin.
 
 Kun käytössä, sovellus päivittää automaattisesti tiedoston metatiedot pilvipalvelimella muokkauksen jälkeen.
 
-### Poista Tiedosto Online-muokkauksen Jälkeen
+### Muokkaa verkossa olevia tiedostoja
 
-Valitse, poistaako sovellus ladatun kopion online-tiedoston muokkauksen jälkeen.
+Valitse, poistaako sovellus ladatun kopion online-tiedoston muokkauksen jälkeen: **Poista ladattu tiedosto aina** tai **Älä poista ladattua tiedostoa**.
 
-### Pääruudun Painikkeet
+### Painikkeet päänäytössä
 
 Valitse, mitkä painikkeet ovat näkyvissä äänitunnisteiden muokkaustyökalun pääruudulla.
 
@@ -287,59 +298,51 @@ Syvempää erämuokkausta varten monille tiedostoille kerrallaan, asenna seurala
 
 ## Widgetit
 
-Ota widgetit käyttöön, jotta sovellus päivittää widgettitiedot toiston aikana. Ota käyttöön vain jos käytät widgettejä aloitusnäytöllä tai lukitusnäytöllä.
+Ota widgetit käyttöön, jotta sovellus päivittää widgettien tiedot toiston aikana. Widgettien päivitys vaatii lisäenergiaa, joten kytkin on oletuksena pois päältä — ota se käyttöön vain, jos todella käytät widgettejä Koti-valikossa tai lukitusnäytöllä.
 
-Voit lisätä Flacbox-widgettejä painamalla pitkään Aloitusnäyttöäsi tai Lukitusnäyttöäsi, napauttamalla **+**, hakemalla **Flacbox** ja valitsemalla widgetin koon.
+Voit lisätä Flacbox-widgettejä painamalla pitkään Koti-valikkoa tai lukitusnäyttöä, napauttamalla **+**, etsimällä **Flacbox** ja valitsemalla widgetin koon. Widgetit näyttävät nykyisen kansikuvan, kappaleen nimen ja esittäjän, ja niitä napauttamalla pääset suoraan koko näytön soittimeen. Widgetit toimivat myös macOS:n Ilmoituskeskuksessa.
 
 ## CarPlay
 
-Muuta CarPlay-asetuksia täällä.
+Muuta CarPlay-asetuksia täällä. Tämä valikko on käytettävissä myös CarPlay-käyttöliittymässä, joten voit säätää kokemusta ajon aikana.
 
 ### Lajittele
 
 Konfiguroi lajitteluvaihtoehdot kaikille CarPlay-ruuduille.
 
-### Sisällön Latausraja
+### Kohteita sivulla
 
-Valitse, käyttääkö sovellus sivutusta CarPlay-ruudulla.
+Valitse, käyttääkö sovellus sivutusta CarPlay-näytöllä. Sivutus pitää valikot nopeina suurissa kirjastoissa.
 
-### Valikon Kuvakkeiden Liukuvärin Väri
+### Värimalli
 
 Valitse värimaailma CarPlay-aloitusnäytölle.
 
-### Näytä Kuvat
+### Näytä kuvat
 
-Poista kuvat käytöstä CarPlay-ruudulla latausnopeuden optimoimiseksi.
-
-### Keskeytä Toisto Yhdistettäessä
-
-Ota käyttöön äkillisen kovan äänen välttämiseksi CarPlayyn yhdistettäessä.
+Poista kuvat käytöstä CarPlay-näytöllä optimoidaksesi latausnopeuden ja vähentääksesi muistin käyttöä suurissa kirjastoissa.
 
 ## Wi-Fi Drive
 
-Aktivoi **Wi-Fi Drive** tiedostojen siirtämiseksi tietokoneelta. Yksityiskohtaiset ohjeet [täällä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+Ota **Wi-Fi Drive** käyttöön siirtääksesi tiedostoja tietokoneelta laitteellesi työpöydän verkkoselaimella, Finderilla tai Resurssienhallinnalla. Yksityiskohtaiset ohjeet Wi-Fi Driven käyttöön ovat saatavilla [täällä](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personointi
 
 Mukauta käyttöliittymä mieltymystesi mukaan.
 
-### Sovelluksen Kuvake
+### Värimalli
 
-Valitse vaihtoehtoinen sovelluksen kuvake aloitusnäytöllesi (Premium).
-
-### Värimaailma
-
-Valitse käyttöliittymän teema ja ota tummamalli käyttöön.
+Valitse käyttöliittymän teema ja ota tumma tila käyttöön. Kun **Automaattinen** on valittuna, sovellus noudattaa laitteen yleisiä ulkoasuasetuksia.
 
 ### Taustatyyli
 
-Muokkaa sovelluksen taustatyyliä. Ainoa vaihtoehto tällä hetkellä on **Hämärretty Albumin Kansi**.
+Muokkaa sovelluksen taustatyyliä. Tällä hetkellä ainoa vaihtoehto on **Sumennettu albumikansi**, joka käyttää parhaillaan soivan kappaleen kansikuvaa sumennettuna sovelluksen taustana.
 
-### Listankohteiden Ulkoasu
+### Kohteiden ulkoasu luettelossa
 
-Säädä, miten kohteet näytetään listoissa.
+Säädä, miten kohteet näytetään luetteloissa. Hyödyllinen pienillä näytöillä — voit antaa sovelluksen säätää rivin korkeuden automaattisesti sisällön mukaan tai näyttää luettelosoluissa pienemmät kuvakkeet, jotta tekstille jää enemmän tilaa.
 
-### Sisällön Latausraja
+### Kohteita sivulla
 
 Oletuksena sovellus käyttää sivutusta. Voit poistaa sivutuksen käytöstä kaiken lataamiseksi kerralla.
 
@@ -347,13 +350,13 @@ Oletuksena sovellus käyttää sivutusta. Voit poistaa sivutuksen käytöstä ka
 
 Muuta **Paikalliset Tiedostot** -osion esitystapaa.
 
-### Musiikkikirjaston Ruututyyli
+### Kirjastonäytön tyyli
 
-Mukauta **Musiikkikirjasto**-ruudun ulkoasua.
+Mukauta **Kirjasto**-ruudun ulkoasua. Tämä vaihtoehto on kohdassa **Asetukset → Kirjasto → Personointi**.
 
-### Äänisoittimen Ruututyyli
+### Äänisoittimen näytön tyyli
 
-Konfiguroi **Äänisoitin**-ruudun ulkoasu.
+Konfiguroi **Äänisoitin**-ruudun ulkoasu. Tämä vaihtoehto on kohdassa **Asetukset → Äänisoitin → Personointi**.
 
 ### Kontekstivalikon Tyyli
 
@@ -361,26 +364,30 @@ Valitse kontekstivalikon tyyli, joka näytetään **Lisää toimintoja** -painik
 
 ## Ikkuna
 
-Saatavilla Macilla ja Catalystilla. Konfiguroi ikkunaan liittyviä asetuksia.
+Konfiguroi ikkunaan liittyviä asetuksia.
 
-## Näyttö
+### Uusi ikkuna
 
-Valitse, pysyykö näyttö aktiivisena sovelluksen käytön aikana.
+Avaa sovellukselle lisäikkuna työskennelläksesi useissa näkymissä rinnakkain (saatavilla laitteilla, jotka tukevat useita ikkunoita).
+
+### Estä näytön lukitus
+
+Valitse, pysyykö näyttö aktiivisena, kun käytät sovellusta. Hyödyllinen suuria kirjastoja skannattaessa tai pitkissä tunnisteiden muokkaustöissä.
 
 ## Saavutettavuus
 
-Aktivoi **Tekstimoodi** kaikkien kuvien piilottamiseksi käyttöliittymässä. Aktivoituu automaattisesti, kun VoiceOver on aktiivinen.
+Ota **Tekstimuoto** käyttöön piilottaaksesi kaikki käyttöliittymän kuvat. Tekstimuoto otetaan käyttöön automaattisesti, kun VoiceOver on käytössä, ja se on hyödyllinen myös hyvin pienillä näytöillä tai pelkkää tekstiä suosivissa kokoonpanoissa.
 
 ## Kieli
 
 Muuta sovelluksen kieltä. Muutos astuu voimaan, kun suljet Flacboxin kokonaan ja avaat sen uudelleen. Tällä hetkellä tuetut lokalisoinnit sisältävät: Afrikaansi, Akan, Albania, Amhara, Arabia, Armenia, Assami, Aymara, Azerbaidžan, Bambara, Bengali, Baski, Valkovenäjä, Bosnia, Bulgaria, Burma, Katalaani, Cebuano, Kiina (yksinkertaistettu), Kiina (perinteinen), Korsika, Kroatia, Tšekki, Tanska, Dhivehi, Dogri, Hollanti, Englanti, Esperanto, Viro, Ewe, Filipino, Suomi, Ranska, Galicia, Ganda, Georgia, Saksa, Kreikka, Guarani, Gujarati, Haitin kreoli, Hausa, Havaiji, Heprea, Hindi, Hmong, Unkari, Islanti, Igbo, Iloko, Indonesia, Iiri, Italia, Japani, Jaava, Kannada, Kazakki, Khmer, Kinyarwanda, Korea, Krio, Kurdi, Kurdi Sorani, Kirgiisi, Lao, Latina, Latvia, Lingala, Liettua, Luxemburg, Makedonia, Maithili, Malagasy, Malaiji, Malayalam, Malta, Māori, Marathi, Mizo, Mongolia, Nepali, Pohjoinen Sotho, Norjan Bokmål, Nyanja, Odia, Oromo, Pashto, Persia, Puola, Portugali, Punjabi, Romania, Venäjä, Samoa, Sanskrit, Gaeli (Skotlanti), Serbia, Shona, Sindhi, Sinhala, Slovakia, Sloveenia, Somalia, Etelä-Sotho, Espanja, Sunda, Swahili, Ruotsi, Tadžikki, Tamili, Tataari, Telugu, Thai, Tsonga, Turkki, Turkmeeni, Ukraina, Urdu, Uiguuri, Uzbekki, Vietnam, Wales, Xhosa, Jiddiš, Yoruba, Zulu.
 
-## Varmuuskopiointi ja Palautus
+## Varmuuskopiointi ja palautus
 
 Käytä tätä ominaisuutta kaikkien sovellustietojesi varmuuskopiointiin tai siirtämiseen toiselle laitteelle. Voit valita, mitä sisällyttää:
 
 - **Tietokanta** — kaikki musiikkikirjastosi kappaleet, mukaan lukien soittolistat.
-- **Albumikuvat** — kaikki tallennetut albumikuvat.
+- **Albumikannet** — kaikki tallennetut albumikuvat.
 - **Asetukset** — kaikki sovelluksesi asetukset.
 
 Napauta **Varmuuskopioi Sovellustiedot** aloittaaksesi varmuuskopioinnin. Sovellustiedot kirjoitetaan yhteen tiedostoon, jota voit myöhemmin käyttää sovelluksen tilan palauttamiseen uudelle laitteelle tai asennuksen jälkeen.
@@ -389,7 +396,7 @@ Palauttaaksesi sovellustiedot uudelle laitteelle, siirrä varmuuskopiointitiedos
 
 Yksityiskohtaiset vaiheittaiset ohjeet: [Miten Siirtää Musiikkikirjastosi Laitteiden Välillä: Vaiheittainen Opas](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Ohje
+## Käyttöopas
 
 Käytä sovelluksen opasta saadaksesi apua ja ohjausta sovelluksen tehokkaaseen käyttöön.
 
@@ -405,13 +412,13 @@ Onko sinulla palautetta tai tarvitsetko apua? Lähetä palautteesi tukitiimillem
 
 Jaa sovellus ystävillesi levittääksesi sanaa.
 
-## Tutustu Lisää Sovelluksiin
+## Hanki lisää sovelluksia
 
 Tutustu muihin Everappzin sovelluksiin.
 
 ## Käyttöehdot
 
-Kuvailee sovelluksen käyttöehdot. Ole hyvä ja lue ne ennen sovelluksen käyttöä.
+Kuvaa sovelluksen käyttöön liittyvät ehdot. Lue ne ennen sovelluksen käyttöä.
 
 ## Tietosuojakäytäntö
 

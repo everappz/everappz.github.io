@@ -38,7 +38,7 @@ Anda boleh menanda lagu sebagai kegemaran pada skrin pemain audio atau menggunak
 
 Bahagian ini memaparkan semua trek yang baru-baru ini dimainkan.
 
-### Penanda Buku
+### Penanda buku
 
 Anda boleh membuat penanda buku audio semasa lagu sedang dimainkan dan mengurusnya pada skrin ini. Arahan terperinci tentang bekerja dengan penanda buku audio boleh didapati [di sini](/docs/guide/evermusic/evermusic-guide-music-library).
 
@@ -50,7 +50,7 @@ Pulihkan baris gilir pemain audio dari kedudukan terakhir yang disimpan jika cir
 
 Semua trek dalam perpustakaan anda dikumpulkan dengan bijak mengikut jenis sumber dan tag muzik.
 
-### Muzik dalam talian
+### Fail dalam talian
 
 Bahagian ini mempamerkan muzik dari perkhidmatan storan awan anda.
 
@@ -72,7 +72,7 @@ Apabila anda menambah trek ke perpustakaan muzik anda, apl secara automatik memb
 
 ## Bar Alat Atas
 
-Terletak tepat di bawah bar navigasi, bar alat atas menawarkan beberapa tindakan yang mudah: "Cari," "Main semua," "Kocok semua," dan "Teruskan main balik." Anda boleh mendedahkan atau menyembunyikan bar alat ini dengan isyarat luncur ke bawah yang mudah.
+Terletak tepat di bawah bar navigasi, bar alat atas menawarkan beberapa tindakan yang mudah: "Cari," "Main semua," "Main semua secara rawak," dan "Teruskan main balik." Anda boleh mendedahkan atau menyembunyikan bar alat ini dengan isyarat luncur ke bawah yang mudah.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Paparan Album — Dikumpulkan mengikut Tag Muzik" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-albums.webp" >}}
@@ -100,13 +100,13 @@ Setiap lagu dalam perpustakaan muzik anda mempunyai menu dengan lebih banyak tin
 - **Main kemudian**: Menambah lagu ke bahagian bawah baris gilir pemain.
 - **Tambah ke senarai main**: Menambah lagu dalam senarai main.
 - **Tambah ke kegemaran**: Menanda lagu sebagai kegemaran untuk akses pantas.
-- **Muat Turun**: Menyimpan lagu ke fail tempatan. Ia muncul dalam tab "Fail Tempatan" dan bahagian "Muzik luar talian".
+- **Muat turun**: Menyimpan lagu ke fail tempatan. Ia muncul dalam tab "Fail Tempatan" dan bahagian "Fail tempatan".
 - **Edit tag audio**: Membuka editor tag audio terbina dalam untuk membetulkan metadata yang hilang; perhatikan bahawa ini akan mengubah lagu pada storan anda.
 - **Tunjuk dalam folder**: Mendedahkan folder di mana fail audio disimpan.
 - **Tunjuk dalam Finder**: Untuk fail yang diimport dari Mac anda, tindakan ini mendedahkan folder di mana fail audio terletak pada Mac anda.
 - **Buka dalam**: Mengeksport fail audio ke apl lain.
-- **Padam dari perkhidmatan awan**: Mengalih keluar fail dari perpustakaan muzik dan storan awan, dan sila ambil perhatian bahawa tindakan ini tidak boleh dipulihkan.
-- **Padam dari perpustakaan muzik**: Memadam lagu dari perpustakaan muzik anda, tetapi fail kekal dalam storan. Jika penyegerakan automatik diaktifkan dan fail wujud pada storan jauh, ia akan muncul semula dalam perpustakaan anda selepas operasi penyegerakan.
+- **Padam dari storan awan**: Mengalih keluar fail dari perpustakaan muzik dan storan awan, dan sila ambil perhatian bahawa tindakan ini tidak boleh dipulihkan.
+- **Padam dari perpustakaan**: Memadam lagu dari perpustakaan muzik anda, tetapi fail kekal dalam storan. Jika penyegerakan automatik diaktifkan dan fail wujud pada storan jauh, ia akan muncul semula dalam perpustakaan anda selepas operasi penyegerakan.
 
 ### Untuk Koleksi Lagu
 
@@ -117,9 +117,9 @@ Untuk koleksi lagu seperti Album, Artis, Genre, atau Komposer, menu pilihan term
 - **Main seterusnya**: Menambah lagu dari koleksi ini ke bahagian atas baris gilir pemain.
 - **Main kemudian**: Menambahkan lagu dari koleksi ini ke bahagian bawah baris gilir pemain.
 - **Tambah ke senarai main**: Menyertakan lagu dari koleksi ini dalam senarai main, dengan pilihan untuk membuat senarai main baru.
-- **Aktifkan mod luar talian**: Memuat turun lagu dari koleksi ini ke fail tempatan. Lagu yang dimuat turun ini akan muncul dalam tab "Fail Tempatan" dan bahagian "Muzik luar talian" Perpustakaan Muzik anda. Jika item baru ditambah ke koleksi pada pelayan, ia akan dimuat turun secara automatik ke "Fail Tempatan."
-- **Edit imej**: Membolehkan anda menukar kulit album untuk koleksi lagu.
-- **Padam dari perpustakaan muzik**: Mengalih keluar koleksi lagu dari perpustakaan muzik anda. Walau bagaimanapun, tindakan ini tidak memadam fail sebenar dari storan. Jika penyegerakan automatik diaktifkan dan fail wujud pada storan jauh, ia akan muncul semula dalam perpustakaan anda selepas operasi penyegerakan.
+- **Aktifkan mod luar talian**: Memuat turun lagu dari koleksi ini ke fail tempatan. Lagu yang dimuat turun ini akan muncul dalam tab "Fail Tempatan" dan bahagian "Fail tempatan" Perpustakaan anda. Jika item baru ditambah ke koleksi pada pelayan, ia akan dimuat turun secara automatik ke "Fail Tempatan."
+- **Edit gambar**: Membolehkan anda menukar kulit album untuk koleksi lagu.
+- **Padam dari perpustakaan**: Mengalih keluar koleksi lagu dari perpustakaan muzik anda. Walau bagaimanapun, tindakan ini tidak memadam fail sebenar dari storan. Jika penyegerakan automatik diaktifkan dan fail wujud pada storan jauh, ia akan muncul semula dalam perpustakaan anda selepas operasi penyegerakan.
 
 ## Mod pemilihan
 
@@ -131,10 +131,10 @@ Anda boleh mengaktifkan mod pemilihan menggunakan butang Lebih banyak tindakan d
 
 ## Pengumpulan Tag
 
-Kategori-kategori ini membantu anda mengatur trek anda mengikut tag muzik: Lagu, Album, Artis Album, Artis, Genre, Komposer. Apabila anda menambah trek ke perpustakaan muzik, apl membaca metadata trek dan mengumpulkannya mengikut kategori-kategori ini. Jika anda tidak melihat semua album anda, pastikan apl telah mengimbas semua trek. Anda boleh memeriksa kemajuan pengimbasan dalam Tetapan -> Perpustakaan Muzik -> Pembacaan Metadata -> Bilangan Fail yang Diproses dalam Perpustakaan Muzik. Untuk fail tempatan, anda juga boleh mengimbas semula folder luar talian dalam Tetapan -> Perpustakaan Muzik -> Penyegerakan Folder Luar Talian -> Mulakan Pengimbasan Folder Tempatan. Selepas pembaca metadata menyelesaikan semua operasi, anda boleh melihat kategori-kategori berikut dalam perpustakaan muzik anda.
+Kategori-kategori ini membantu anda mengatur trek anda mengikut tag muzik: Lagu, Album, Artis Album, Artis, Genre, Komposer. Apabila anda menambah trek ke perpustakaan muzik, apl membaca metadata trek dan mengumpulkannya mengikut kategori-kategori ini. Jika anda tidak melihat semua album anda, pastikan apl telah mengimbas semua trek. Anda boleh memeriksa kemajuan pengimbasan dalam Tetapan -> Perpustakaan -> Imbasan metadata -> Fail yang diproses dalam perpustakaan. Untuk fail tempatan, anda juga boleh mengimbas semula folder luar talian dalam Tetapan -> Perpustakaan -> Imbasan storan setempat -> Pengimbasan folder setempat -> Mulakan imbasan. Selepas pembaca metadata menyelesaikan semua operasi, anda boleh melihat kategori-kategori berikut dalam perpustakaan muzik anda.
 
 - **Lagu**: Semua lagu dikumpulkan mengikut tag TRACK_TITLE. Anda boleh memeriksa susunan pengurutan menggunakan menu Lebih banyak tindakan di penjuru kanan atas.
-- **Lagu belum dimainkan**: Semua lagu dikumpulkan mengikut tag TRACK_TITLE dan belum dimainkan.
+- **Lagu yang belum dimainkan**: Semua lagu dikumpulkan mengikut tag TRACK_TITLE dan belum dimainkan.
 - **Album**: Lagu dikumpulkan mengikut tag ALBUM_NAME, manakala tag artis, artis album, dan komposer dilangkau. Jika anda mempunyai beberapa album dengan nama yang sama tetapi artis yang berbeza, pertimbangkan untuk menggunakan pengurutan Album Eksklusif yang diterangkan di bawah.
 - **Artis Album**: Lagu dikumpulkan mengikut ALBUM_ARTIST_TAG sahaja.
 - **Artis**: Lagu dikumpulkan mengikut ARTIST_TAG sahaja.
@@ -170,7 +170,7 @@ Ketuk item menu "Tetapan" untuk mengkonfigurasi keutamaan perpustakaan muzik and
   {{< ls-card title="" subtitle="Tetapan Perpustakaan Muzik" image="/docs/guide/evermusic/evermusic-guide-music-library/img/music-library-settings.webp" >}}
 {{< /cards >}}
 
-#### Pembacaan Metadata
+#### Imbasan metadata
 
 Apabila anda menambah trek ke perpustakaan, pembaca metadata mula bekerja. Proses latar belakang ini membaca semua metadata dari trek anda dan mengaturnya mengikut Artis, Album, Genre, dan Komposer. Anda mempunyai fleksibiliti untuk melaraskan kelajuan pembacaan metadata untuk memuatkan data dengan lebih cepat, tetapi sedar bahawa ini mungkin menggunakan lebih banyak tenaga. Anda juga boleh menyahaktifkan pembaca metadata dan memaparkan nama fail sebagai gantinya maklumat tag.
 
@@ -184,7 +184,7 @@ Penting, pembaca metadata hanya mengemas kini metadata dalam perpustakaan muzik 
 - **Baris Gilir Main Balik**: Apl akan membaca metadata untuk semua lagu dalam baris gilir pemain audio.
 - **Perpustakaan**: Apl akan membaca metadata untuk semua lagu dalam perpustakaan muzik.
 
-Apabila suis Pembacaan metadata di latar belakang dihidupkan, pembaca metadata bekerja dalam mod latar belakang. Walau bagaimanapun, sila ambil perhatian bahawa jika apl menggunakan banyak tenaga semasa main balik audio, sistem pengendalian iOS mungkin menggantungnya.
+Apabila suis Imbasan latar belakang dihidupkan, pembaca metadata bekerja dalam mod latar belakang. Walau bagaimanapun, sila ambil perhatian bahawa jika apl menggunakan banyak tenaga semasa main balik audio, sistem pengendalian iOS mungkin menggantungnya.
 
 Jadi, jika anda mempunyai koleksi muzik yang besar, adalah dinasihatkan untuk menggunakan versi desktop aplikasi untuk penyegerakan metadata. Anda kemudian boleh menggunakan ciri sandaran dan pulihkan data untuk memindahkan perpustakaan muzik yang disegerakkan dari desktop, yang tersedia dalam tetapan apl.
 
@@ -192,9 +192,9 @@ Apabila Normalkan pengekodan metadata diaktifkan, apl akan secara automatik meno
 
 Tindakan Muat semula metadata akan menandakan semua fail dalam perpustakaan muzik anda sebagai mempunyai metadata yang hilang, mencetuskan pembaca metadata untuk menyegarkan metadata untuk setiap fail dalam perpustakaan muzik anda.
 
-Ketuk tindakan Mulakan Pembacaan Metadata untuk memulakan pembaca metadata. Kemajuan operasi akan dipaparkan di bawah.
+Ketuk tindakan Mulakan imbasan metadata untuk memulakan pembaca metadata. Kemajuan operasi akan dipaparkan di bawah.
 
-#### Penyegerakan Dalam Talian
+#### Imbasan storan awan
 
 Penyegerakan muzik dalam talian automatik membolehkan anda menambah trek dari perkhidmatan awan yang disambungkan ke perpustakaan muzik secara automatik. Untuk mengaktifkan ciri ini, pergi ke tetapan perpustakaan muzik dan pilih folder penyegerakan.
 
@@ -202,32 +202,29 @@ Penyegerakan muzik dalam talian automatik membolehkan anda menambah trek dari pe
 Dengan pilihan ini diaktifkan, aplikasi mengimbas semua folder yang dipilih, mengenal pasti fail audio yang disokong, dan mengintegrasikannya dengan lancar ke dalam perpustakaan anda. Anda boleh memulakan atau menghentikan penyegerakan dengan mengetuk tindakan menu yang sepadan.
 
 
-Penyegerakan muzik dalam talian beroperasi secara eksklusif apabila apl berada di latar depan, yang bermaksud penyegerakan mungkin mengambil masa. Untuk mempercepatkan proses, biarkan apl anda terbuka, sambungkannya ke sumber kuasa, dan aktifkan pilihan Skrin -> Sentiasa aktif dalam tetapan aplikasi.
+Penyegerakan muzik dalam talian beroperasi secara eksklusif apabila apl berada di latar depan, yang bermaksud penyegerakan mungkin mengambil masa. Untuk mempercepatkan proses, biarkan apl anda terbuka, sambungkannya ke sumber kuasa, dan aktifkan pilihan Tetingkap -> Halang kunci skrin dalam tetapan aplikasi.
 
 Sebagai alternatif, anda boleh melaksanakan penyegerakan muzik dalam talian pada versi desktop apl dan memindahkan perpustakaan muzik ke versi iOS menggunakan ciri sandaran pulihkan data.
 
-Anda juga boleh menetapkan seberapa kerap anda ingin menyegerakkan perpustakaan muzik dalam talian anda. Jika anda menetapkannya kepada "Serta-merta," penyegerakan dalam talian akan bermula setiap kali anda membuka aplikasi.
+Anda juga boleh menetapkan seberapa kerap anda ingin menyegerakkan perpustakaan muzik dalam talian anda. Jika anda menetapkannya kepada "Segera," penyegerakan dalam talian akan bermula setiap kali anda membuka aplikasi.
 
 
-#### Penyegerakan Luar Talian
+#### Imbasan storan setempat
 
-Di sini anda boleh mengkonfigurasi penyegerakan muzik luar talian.
-
-
-##### Folder Luar Talian yang Diselaraskan
-
-Apabila anda menjadikan folder awan tersedia secara luar talian (melalui menu Lebih banyak tindakan), ia akan muncul dalam bahagian Fail Tempatan → Folder Luar Talian. Apl akan memuat turun kandungannya ke peranti anda. Jika anda membuat perubahan ke folder dalam awan—seperti menambah, mengalih keluar, atau mengemas kini fail—apl akan mengesan perubahan tersebut dan mengemas kini salinan tempatan secara automatik.
+Di sini anda boleh mengimbas storan setempat, termasuk fail dalam aplikasi ini dan fail pada peranti ini, untuk menambah fail media ke perpustakaan anda.
 
 
-Pada skrin ini, anda boleh memulakan penyegerakan folder luar talian secara manual, menunjukkan folder luar talian dalam folder yang melingkupinya, dan menyahaktifkan mod luar talian untuk folder ini. Menyahaktifkan mod luar talian akan mengalih keluar semua salinan tempatan fail dari peranti anda.
+##### Pengimbasan folder setempat
 
-##### Selang Masa
+Pilihan ini mengimbas semua folder tempatan yang terletak dalam direktori Dokumen aplikasi untuk mencari fail audio yang disokong. Semua fail tempatan ini ditambahkan dengan lancar ke perpustakaan muzik anda. Gunakan Selang imbasan folder setempat untuk menetapkan seberapa kerap imbasan dijalankan; Setiap kali aplikasi dibuka mengimbas pada setiap pelancaran. Fail tempatan yang terletak pada peranti anda tetapi di luar aplikasi ini tidak boleh diimbas melainkan anda menyambungkan foldernya (lihat di bawah), kerana apl tidak mempunyai akses kepadanya disebabkan sekatan keselamatan iOS/MacOS.
 
-Anda boleh menetapkan selang masa untuk seberapa kerap apl harus memeriksa folder luar talian untuk pengubahsuaian.
+##### Imbasan folder luaran
 
-##### Mulakan Pengimbasan Folder Tempatan
+Pilihan ini mengimbas folder pada peranti anda yang telah anda sambungkan ke aplikasi. Pilih folder yang disambungkan untuk diimbas di bawah Folder luaran, dan seberapa kerap di bawah Selang imbasan folder luaran.
 
-Pilihan ini mengimbas semua folder tempatan yang terletak dalam direktori Dokumen aplikasi untuk mencari fail audio yang disokong. Semua fail tempatan ini ditambahkan dengan lancar ke perpustakaan muzik anda. Fail tempatan yang terletak pada peranti anda tetapi di luar aplikasi ini mesti ditambahkan ke perpustakaan muzik secara manual, kerana apl tidak mempunyai akses ke fail di luar direktori Dokumen aplikasi disebabkan sekatan keselamatan iOS/MacOS.
+##### Folder luar talian
+
+Apabila anda menjadikan folder awan tersedia secara luar talian (melalui menu Lebih banyak tindakan), ia akan muncul dalam bahagian Fail Tempatan → Folder Luar Talian, dan apl memastikan salinan tempatan sentiasa dikemas kini. Folder luar talian diuruskan dalam Tetapan → Pengurus Fail → Folder luar talian yang diselaraskan, dan kekerapan semakan ditetapkan dalam Tetapan → Pengurus Fail → Selang penyegerakan folder luar talian.
 
 ##### Penting
 
@@ -235,7 +232,7 @@ Adalah dinasihatkan untuk memulakan penyegerakan muzik luar talian secara berkal
 
 #### Personalisasi
 
-Dalam bahagian ini, anda boleh mengkonfigurasi gaya skrin perpustakaan muzik untuk memenuhi keutamaan anda. Tiga pilihan tersedia: Menu Biasa, Menu Berkumpul, Menu Bertab.
+Dalam bahagian ini, anda boleh mengkonfigurasi gaya skrin perpustakaan muzik untuk memenuhi keutamaan anda. Dua pilihan tersedia: Menu biasa, Menu tab.
 
 
 #### Kulit Album
@@ -243,7 +240,7 @@ Dalam bahagian ini, anda boleh mengkonfigurasi gaya skrin perpustakaan muzik unt
 Di sini, anda boleh memilih kualiti kulit album yang disimpan pada peranti anda dan mengurus kulit album yang di-cache anda. Secara lalai, apl akan memeriksa kulit album yang ditanam dalam trek anda dan memaparkannya jika tersedia. Jika tiada karya seni album yang ditanam dan pilihan 'Cari dalam folder' diaktifkan, apl akan memeriksa folder yang melingkupi untuk imej JPEG atau PNG dan menggunakannya sebagai karya seni album untuk semua trek dalam folder tersebut.
 
 
-#### Senarai Main
+#### Senarai main
 
 Anda boleh mengaktifkan pilihan untuk menambah lagu yang sama ke senarai main dua kali. Secara lalai, pilihan ini dinyahaktifkan.
 
@@ -254,27 +251,27 @@ Anda boleh mengurus senarai lagu yang baru-baru ini dimainkan.
 
 
 - **Padam Senarai**: Anda boleh memadam keseluruhan senarai lagu yang baru-baru ini dimainkan.
-- **Tukar Saiz Senarai**: Anda boleh menetapkan bilangan item yang harus muncul dalam senarai.
-- **Eksport Senarai Lagu**: Gunakan tindakan ini untuk mengeksport senarai lagu yang baru-baru ini dimainkan dalam format yang berbeza: M3U, CSV, atau TXT. Arahan terperinci tersedia di laman web kami [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Bilangan item dalam senarai**: Anda boleh menetapkan bilangan item yang harus muncul dalam senarai.
+- **Eksport senarai**: Gunakan tindakan ini untuk mengeksport senarai lagu yang baru-baru ini dimainkan dalam format yang berbeza: M3U, CSV, atau TXT. Arahan terperinci tersedia di laman web kami [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 
 #### Kegemaran
 
 Anda boleh mengurus senarai lagu kegemaran anda.
 
-- **Pengeditan Serentak**: Aktifkan pilihan ini untuk menambah lagu ke senarai kegemaran dalam perpustakaan muzik dan bahagian fail secara serentak.
+- **Penyuntingan serentak**: Aktifkan pilihan ini untuk menambah lagu ke senarai kegemaran dalam perpustakaan muzik dan bahagian fail secara serentak.
 - **Padam Senarai**: Anda boleh memadam keseluruhan senarai lagu kegemaran.
-- **Eksport Senarai Lagu**: Sama seperti bahagian Terkini, anda boleh mengeksport senarai trek kegemaran anda dalam format yang berbeza: M3U, CSV, atau TXT.
+- **Eksport senarai**: Sama seperti bahagian Terkini, anda boleh mengeksport senarai trek kegemaran anda dalam format yang berbeza: M3U, CSV, atau TXT.
 
 
-#### Padam perpustakaan muzik
+#### Padam perpustakaan
 
 Tindakan ini akan menghapuskan pangkalan data perpustakaan muzik, tetapi ia akan membiarkan fail muzik anda tidak tersentuh.
 
-#### Had pemuatan kandungan
+#### Item setiap halaman
 
-Secara lalai, aplikasi menggunakan penomboran halaman untuk mengurangkan masa pemuatan kandungan. Walau bagaimanapun, anda boleh menyahaktifkan pilihan ini dan membolehkan aplikasi memuatkan semua data yang tersedia sekaligus. Untuk berbuat demikian, buka tetapan aplikasi, tatal ke bawah ke "Personalisasi" -> "Had pemuatan kandungan" dan pilih "Dinyahaktifkan".
+Secara lalai, aplikasi menggunakan penomboran halaman untuk mengurangkan masa pemuatan kandungan. Walau bagaimanapun, anda boleh menyahaktifkan pilihan ini dan membolehkan aplikasi memuatkan semua data yang tersedia sekaligus. Untuk berbuat demikian, buka tetapan aplikasi, tatal ke bawah ke "Personalisasi" -> "Item setiap halaman" dan pilih "Semua item".
 
-#### Gaya Menu Utama
+#### Gaya skrin perpustakaan
 
-Anda boleh mengkonfigurasi gaya menu Perpustakaan Media. Pilihan yang tersedia ialah Menu Biasa dan Menu Berkumpul. Untuk menukarnya, buka Tetapan, kemudian pergi ke Personalisasi, dan pilih Gaya Menu Utama.
+Anda boleh mengkonfigurasi gaya skrin Perpustakaan. Pilihan yang tersedia ialah Menu biasa dan Menu tab. Untuk menukarnya, buka Tetapan, kemudian pergi ke Perpustakaan → Personalisasi, dan pilih Gaya skrin perpustakaan.

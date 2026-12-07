@@ -1,11 +1,11 @@
 ---
-title: 'Subscriu-te'
+title: 'Subscriviu-vos'
 sitemap:
   disable: true
 date: 2025-06-12
-description: "Subscriu-te per rebre les últimes actualitzacions, consells i ofertes especials de les aplicacions Everappz — reproductors de música i vídeo, editors d'etiquetes i eines potents per a iPhone i Mac."
+description: "Subscriviu-vos per rebre les últimes actualitzacions, consells i ofertes especials de les aplicacions Everappz — reproductors de música i vídeo, editors d'etiquetes i eines potents per a iPhone i Mac."
 keywords: [
-  "butlletí everappz", "subscriu-te a actualitzacions", "notícies d'aplicacions", "notícies del reproductor flac", "actualitzacions de l'editor d'etiquetes d'àudio", 
+  "butlletí everappz", "subscriviu-vos a actualitzacions", "notícies d'aplicacions", "notícies del reproductor flac", "actualitzacions de l'editor d'etiquetes d'àudio", 
   "reproductor de música iphone", "reproductor de vídeo mac", "nous llançaments d'aplicacions", "notícies d'evermusic", 
   "actualitzacions d'evertag", "funcions de flacbox", "subscripció a reproductor sense connexió", 
   "aplicacions d'àudio mac", "aplicacions de música ios", "ofertes exclusives d'aplicacions", 
@@ -13,7 +13,7 @@ keywords: [
   "eines d'àudio iphone", "registre al butlletí"
 ]
 tags: [
-  "subscriu-te", "butlletí", "actualitzacions d'aplicacions", "everappz","ofertes d'aplicacions", "accés anticipat"
+  "subscriviu-vos", "butlletí", "actualitzacions d'aplicacions", "everappz","ofertes d'aplicacions", "accés anticipat"
 ]
 hidden: true
 layout: hextra-home
@@ -44,7 +44,7 @@ sidebar:
 <div class="hx:mt-6"></div>
 
 {{< ls-section-headline >}}
-Subscriu-te
+Subscriviu-vos
 {{< /ls-section-headline >}}
 
 <div class="hx:mt-6"></div>
@@ -52,9 +52,9 @@ Subscriu-te
 <div class="hx:w-full hx:text-center">
 
 {{< ls-hero-paragraph >}}
-Uneix-te a les persones que reben les últimes notícies i ofertes exclusives de l'equip d'Everappz.  
-No oblidis seguir-nos a les xarxes socials per estar al dia de les últimes notícies i actualitzacions de l'aplicació.  
-En subscriure't, acceptes la nostra [Política de privadesa](/legal/privacy-policy) i els [Termes i condicions](/legal/terms-and-conditions/).
+Uniu-vos a les persones que reben les últimes notícies i ofertes exclusives de l'equip d'Everappz.  
+No oblideu seguir-nos a les xarxes socials per estar al dia de les últimes notícies i actualitzacions de l'aplicació.  
+En subscriure-us, accepteu la nostra [Política de privadesa](/legal/privacy-policy) i els [Termes i condicions](/legal/terms-and-conditions/).
 {{< /ls-hero-paragraph >}}
 
 </div>
@@ -77,7 +77,7 @@ novalidate
 <!-- style from shortcodes/card -->
 <input
   type="email"
-  placeholder="Introdueix el correu electrònic"
+  placeholder="Introduïu el correu electrònic"
   value=""
   name="EMAIL"
   id="mce-EMAIL"
@@ -101,7 +101,7 @@ style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="
 <!-- style from hextra/hero-button -->
 <button type="submit"
 class="not-prose hx:font-bold hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-flex hx:items-center hx:gap-2 hx:bg-primary-600 hx:hover:bg-primary-700 hx:focus:outline-hidden hx:focus:ring-4 hx:focus:ring-primary-300 hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:dark:focus:ring-primary-800 hx:transition-all hx:ease-in hx:duration-200" 
-style="outline: none; box-shadow: none;">Subscriu-te</button>
+style="outline: none; box-shadow: none;">Subscriviu-vos</button>
 
 {{< /ls-rawhtml >}}
 

@@ -53,16 +53,6 @@ Po aktualizácii aplikácie uvidíte obrazovku stavu Premium s podrobnosťami o 
   width="600"
 >}}
 
-## Vyskúšajte Premium zadarmo
-
-Navyše existuje obmedzená možnosť "**Vyskúšať Premium zadarmo**". Túto funkciu môžete aktivovať cez menu "Vyskúšať Premium zadarmo". Jednoducho sledovaním reklamy alebo šírením správy o aplikácii medzi priateľmi môžete odomknúť prémiovú verziu zadarmo počas tohto propagačného obdobia. Poskytuje vám šancu zažiť prémiové funkcie bez akéhokoľvek finančného záväzku.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
 
 ## Flacbox Free
 

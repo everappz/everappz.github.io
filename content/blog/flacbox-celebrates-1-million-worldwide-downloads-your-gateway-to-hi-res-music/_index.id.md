@@ -43,7 +43,7 @@ Organisir perpustakaan Anda dengan playlist **M3U** dan **CUE**. Dukungan CUE sa
 Sempurnakan pengalaman mendengarkan Anda:
 
 - 10 band frekuensi yang dapat disesuaikan
-- Preset khusus genre (Rock, Jazz, Klasik, dan lainnya)
+- Preset khusus genre (Rock, Jazz, Classical, dan lainnya)
 - Kontrol manual untuk pembentukan suara yang presisi
 
 ### Pemutaran Offline

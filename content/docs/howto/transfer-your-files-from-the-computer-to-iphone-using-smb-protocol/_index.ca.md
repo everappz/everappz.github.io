@@ -65,12 +65,12 @@ Seguiu aquests passos per habilitar l'accés fluid entre el vostre ordinador i e
 
 *Si el vostre ordinador apareix a la secció "Dispositius disponibles":*
 
-Si el vostre ordinador és visible a la secció "Dispositius disponibles" i heu seleccionat "Tothom: Només lectura" al pas anterior, simplement toqueu el vostre ordinador i es connectarà automàticament.
+Si el vostre ordinador és visible després de tocar "Dispositius disponibles" a la secció "Xarxa local" i heu seleccionat "Tothom: Només lectura" al pas anterior, simplement toqueu el vostre ordinador i es connectarà automàticament.
 
 *Si el vostre ordinador no apareix automàticament:*
 
-1. Toqueu "Connectar un servei al núvol".
-2. Seleccioneu "SMB" a la pantalla "Connectar un servei al núvol".
+1. Toqueu "Connectar un emmagatzematge al núvol".
+2. Seleccioneu "SMB" a la pantalla "Connectar un emmagatzematge al núvol".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Si el vostre ordinador és visible a la secció "Dispositius disponibles" i heu 
   width="400"
 >}}
 
-6. Un cop hàgiu connectat el vostre ordinador mitjançant el protocol SMB, apareixerà a la secció "Serveis al núvol" de la pantalla "Connexions".
+6. Un cop hàgiu connectat el vostre ordinador mitjançant el protocol SMB, apareixerà a la secció "Emmagatzematge al núvol" de la pantalla "Connexions".
 7. Obriu el servei connectat i navegueu fins a la carpeta desitjada.
 
   {{< figure
@@ -127,7 +127,7 @@ De vegades podeu trobar problemes amb carpetes que contenen caràcters especials
 2. **Utilitzar el menú d'obertura de fitxers del sistema:**  
    • Aneu a "Fitxers locals".  
    • Desplaceu-vos cap avall fins a la secció "Fitxers en aquest dispositiu".  
-   • Toqueu "Obrir fitxers..." o "Obrir carpetes...".  
+   • Toqueu "Obrir els fitxers..." o "Obrir les carpetes...".  
    • Localitzeu el vostre servidor i seleccioneu els fitxers o carpetes que necessiteu.  
    • Toqueu "Obrir" per confirmar la vostra selecció.
 

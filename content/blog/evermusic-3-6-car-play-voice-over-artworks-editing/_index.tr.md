@@ -35,7 +35,7 @@ Evermusic artık Apple CarPlay ile çalışır. Çalma listelerinize ve albümle
 Evermusic 3.6, görme engelli kullanıcılar için eksiksiz VoiceOver desteği içerir:
 
 - Tüm kullanıcı arayüzü öğelerinde açıklayıcı etiketler ve erişilebilirlik ipuçları bulunur
-- **Settings > Accessibility** içindeki **Simple User Interface** modu görsel karmaşayı azaltır
+- **Ayarlar > Erişilebilirlik** içindeki **Metin modu** görsel karmaşayı azaltır
 - Uygulama genelinde sorunsuz gezinme
 
 Bu, Evermusic'i iOS'ta kapsamlı VoiceOver desteği sunan birkaç üçüncü taraf müzik çalarından biri yapar.
@@ -44,7 +44,7 @@ Bu, Evermusic'i iOS'ta kapsamlı VoiceOver desteği sunan birkaç üçüncü tar
 
 Evermusic sesini diğer uygulamalarla aynı anda çalın.
 
-- **Settings > Audio Player > General > Audio Output Mode** üzerinden etkinleştirin
+- **Ayarlar > Ses Oynatıcı > Genel > Ses Çıkış Modu** üzerinden etkinleştirin
 - Müziği oyun sesi, navigasyon veya DJ uygulamalarıyla karıştırmak için kullanışlı
 
 ## Otomatik Oynatma Devam Ettirme
@@ -54,7 +54,7 @@ Evermusic dinleme konumunuzu otomatik olarak kaydeder. Uygulamayı yeniden açt�
 - **Sıranız**, **mevcut parçanız** ve **oynatma konumunuz** geri yüklenir
 - Sesli kitaplar ve podcast'ler için ideal
 
-Etkinleştirme: **Settings > Audio Player > General > Save Audio Player State**
+Etkinleştirme: sıranızı ve mevcut parçanızı geri yüklemek için **Ayarlar > Ses Oynatıcı > Genel > Oynatma Kuyruğunu Kaydet**, her dosyadaki oynatma konumunu hatırlamak için ise **Oynatma Konumunu Kaydet**
 
 ## Kapak ve Etiket Düzenleme
 
@@ -91,5 +91,5 @@ Evet. Evermusic, FLAC, MP3 ve AIFF dosyalarıyla çalışan dahili bir etiket d�
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic dinlemeyi bıraktığım yeri hatırlar mı?" closed="true" %}}
-Evet. "Save Audio Player State" etkinleştirildiğinde, Evermusic uygulamayı yeniden açtığınızda sıranızı, mevcut parçanızı ve tam oynatma konumunuzu geri yükler.
+Evet. "Oynatma Kuyruğunu Kaydet" etkinleştirildiğinde, Evermusic uygulamayı yeniden açtığınızda sıranızı ve mevcut parçanızı geri yükler. Her dosyaya tam olarak durduğunuz konumdan devam etmek için "Oynatma Konumunu Kaydet"i de açın.
 {{% /ls-details %}}

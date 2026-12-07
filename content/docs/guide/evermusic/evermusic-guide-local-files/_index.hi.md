@@ -15,7 +15,7 @@ readingTime: 8
 ---
 
 
-Local Files section application की "Documents" folder में located files, साथ ही आपके device से added files manage करने का hub है, जो offline playback के लिए available हैं।
+स्थानीय फ़ाइलें section application की "Documents" folder में located files, साथ ही आपके device से added files manage करने का hub है, जो offline playback के लिए available हैं।
 
 यह built-in file manager files edit करने देता है और audio files को app में import करने के विभिन्न तरीके प्रदान करता है।
 
@@ -73,7 +73,7 @@ Screen के top पर, एक quick access section आपकी recent और
 
 ## पसंदीदा
 
-आप files या folders को favorites के रूप में mark कर सकते हैं और उन्हें इस section में access कर सकते हैं। इसके अलावा, आप अपने device पर located एक folder को अपने favorites में add कर सकते हैं। ऐसा करने के लिए, favorites section खोलें, top right corner में three dots टैप करें, और "Add folder" menu item choose करें। Quick access के लिए अपने device से favorites में folder add करने के prompts का पालन करें।
+आप files या folders को favorites के रूप में mark कर सकते हैं और उन्हें इस section में access कर सकते हैं। इसके अलावा, आप अपने device पर located एक folder को अपने favorites में add कर सकते हैं। ऐसा करने के लिए, favorites section खोलें, top right corner में three dots टैप करें, और "फ़ोल्डर जोड़ें" menu item choose करें। Quick access के लिए अपने device से favorites में folder add करने के prompts का पालन करें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="पसंदीदा — अपने Device से Folder जोड़ें" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
@@ -84,9 +84,9 @@ Screen के top पर, एक quick access section आपकी recent और
 Top toolbar, navigation bar के नीचे located, कई actions प्रदान करता है:
 
 - **खोजें:** Current folder के भीतर search perform करें।
-- **Continue Playback:** अगर application settings में enabled है, तो यह feature current folder के लिए audio player queue और last media position restore करता है, जिससे आप अपने last playback से जहां छोड़ा था वहां resume कर सकते हैं।
-- **सभी चलाएं:** Current folder और उसके subfolders scan करें और current sort order के साथ files को player queue में add करें।
-- **सभी फेरबदल करें:** "सभी चलाएं" के समान, लेकिन audio player queue में add करने से पहले files shuffle करता है।
+- **प्लेबैक जारी रखें:** अगर application settings में enabled है, तो यह feature current folder के लिए audio player queue और last media position restore करता है, जिससे आप अपने last playback से जहां छोड़ा था वहां resume कर सकते हैं।
+- **सभी चलाएँ:** Current folder और उसके subfolders scan करें और current sort order के साथ files को player queue में add करें।
+- **सभी को शफ़ल करें:** "सभी चलाएँ" के समान, लेकिन audio player queue में add करने से पहले files shuffle करता है।
 
 आप top toolbar को swipe-to-bottom gesture का उपयोग करके दिखा या छिपा सकते हैं।
 
@@ -96,15 +96,15 @@ Top toolbar, navigation bar के नीचे located, कई actions प्�
 
 ## Special Folders
 
-"Local files" screen के भीतर, आपको कई special folders मिलेंगे।
+"स्थानीय फ़ाइलें" screen के भीतर, आपको कई special folders मिलेंगे।
 
-## डाउनलोड्स
+## डाउनलोड
 
 Cloud storage service से download की गई सभी files यहां default रूप से appear होंगी। आप application settings में इस behavior को customize कर सकते हैं।
 
 ## Audio Player
 
-यह audio player cache folder है। Default रूप से, audio player crossfade apply करने और playback optimize करने के लिए audio player queue में कुछ songs download करता है। आप app settings में audio player cache disable कर सकते हैं या simply इस folder को "Local files" से delete कर सकते हैं।
+यह audio player cache folder है। Default रूप से, audio player crossfade apply करने और playback optimize करने के लिए audio player queue में कुछ songs download करता है। आप app settings में audio player cache disable कर सकते हैं या simply इस folder को "स्थानीय फ़ाइलें" से delete कर सकते हैं।
 
 ## iCloud
 
@@ -113,11 +113,11 @@ Files इस folder में रखें, और वे same iCloud account �
 ## Offline Folders
 
 जब आप किसी playlist, album, artist, या online folder को offline use के लिए available बनाते हैं, तो वे सभी files इस folder में download होंगी।
-अगर specific items के लिए offline mode disable करने की आवश्यकता है, तो आप more actions menu का उपयोग कर सकते हैं या "Offline folders" में located corresponding folder delete कर सकते हैं।
+अगर specific items के लिए offline mode disable करने की आवश्यकता है, तो आप more actions menu का उपयोग कर सकते हैं या "ऑफ़लाइन फ़ोल्डर" में located corresponding folder delete कर सकते हैं।
 
 ## दो अलग Sections
 
-"Local Files" screen दो अलग sections में organized है।
+"स्थानीय फ़ाइलें" screen दो अलग sections में organized है।
 
 ## इस Application में Files
 
@@ -125,7 +125,7 @@ App की Documents directory और iCloud Drive में stored files और
 
 ## इस iPhone/iPad/Mac पर Files
 
-आपके device पर लेकिन अलग applications में located files show करता है। आप system file picker का उपयोग करके उन्हें इस application में import कर सकते हैं। Picker activate करने के लिए, files select करने के लिए "Open files..." या folders select करने के लिए "Open folders..." choose करें। iPhone या Mac पर stored local music import करने के बारे में विस्तृत निर्देश [यहां](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) उपलब्ध हैं। आप अपने device पर located एक folder भी connect कर सकते हैं और folder के content तक quick access पा सकते हैं। "Connect a folder" menu item का उपयोग करें और अपने device पर located एक folder choose करें। "Done" टैप करें और app read/write access के साथ उस folder का link create करेगा और आप directly इस app से files manage कर सकते हैं। अपने device पर located folder disconnect करने के लिए "अधिक क्रियाएँ" button टैप करें और "Disconnect" choose करें।
+आपके device पर लेकिन अलग applications में located files show करता है। आप system file picker का उपयोग करके उन्हें इस application में import कर सकते हैं। Picker activate करने के लिए, files select करने के लिए "फ़ाइलें खोलें..." या folders select करने के लिए "फ़ोल्डर खोलें..." choose करें। iPhone या Mac पर stored local music import करने के बारे में विस्तृत निर्देश [यहां](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) उपलब्ध हैं। आप अपने device पर located एक folder भी connect कर सकते हैं और folder के content तक quick access पा सकते हैं। "एक फ़ोल्डर को कनेक्ट करें" menu item का उपयोग करें और अपने device पर located एक folder choose करें। "हो गया" टैप करें और app read/write access के साथ उस folder का link create करेगा और आप directly इस app से files manage कर सकते हैं। अपने device पर located folder disconnect करने के लिए "अधिक क्रियाएँ" button टैप करें और "डिस्कनेक्ट करें" choose करें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="इस iPhone / iPad / Mac पर Files" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -137,14 +137,14 @@ iPhone पर USB flashcard connect करने और उस पर located mu
 
 ## अधिक क्रियाएँ
 
-Currently opened folder के लिए More actions menu top right corner में located है और विभिन्न actions access प्रदान करता है।
+Currently opened folder के लिए अधिक क्रियाएँ menu top right corner में located है और विभिन्न actions access प्रदान करता है।
 
 - **चुनें:** Files और folders के लिए selection mode पर switch करें।
 - **New Folder:** Current folder के भीतर एक new folder create करें।
 - **खोजें:** Specific file या folder find करने के लिए search function activate करें।
-- **Sort:** Name, size, date, या metadata information का उपयोग करके files organize करें।
+- **क्रमबद्ध करें:** Name, size, date, या metadata information का उपयोग करके files organize करें।
 - **List/Grid:** Content presentation को table से grid view में बदलें।
-- **Help:** Help instructions access करें।
+- **सहायता:** Help instructions access करें।
 
 ## Selection Mode
 
@@ -154,34 +154,34 @@ Currently opened folder के लिए More actions menu top right corner म�
   {{< ls-card title="" subtitle="Local Files के लिए Selection Mode Actions" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Play next:** Current sort order के साथ selected files या folders को player queue के top पर add करें।
-- **Play later:** Current sort order के साथ selected files या folders को player queue के bottom पर add करें।
-- **Music Library में जोड़ें:** Music library में selected files या folders include करें।
-- **Playlist में जोड़ें:** Selected files या folders को playlist में add करें।
-- **Copy:** Selected file या folder की copy create करें।
-- **Upload:** Selected file या folder को remote storage पर upload करें।
-- **Move:** Selected file या folder को device पर किसी different location पर relocate करें।
-- **Rename:** Selected file या folder का नाम बदलें।
-- **हटाना:** Selected file या folder को device से remove करें। कृपया ध्यान दें कि यह action irreversible है।
+- **अगला चलाएँ:** Current sort order के साथ selected files या folders को player queue के top पर add करें।
+- **बाद में चलाएँ:** Current sort order के साथ selected files या folders को player queue के bottom पर add करें।
+- **लाइब्रेरी में जोड़ें:** Music library में selected files या folders include करें।
+- **प्लेलिस्ट में जोड़ें:** Selected files या folders को playlist में add करें।
+- **कॉपी करें:** Selected file या folder की copy create करें।
+- **अपलोड करें:** Selected file या folder को remote storage पर upload करें।
+- **स्थानांतरित करें:** Selected file या folder को device पर किसी different location पर relocate करें।
+- **नाम बदलें:** Selected file या folder का नाम बदलें।
+- **हटाएँ:** Selected file या folder को device से remove करें। कृपया ध्यान दें कि यह action irreversible है।
 
 ## Options Menu
 
 App में हर file या folder के लिए, "..." more button टैप करके कई actions available हैं। अगर आपको सभी actions नहीं दिखते, तो उन्हें देखने के लिए scroll down करें:
 
-- **सभी चलाएं:** Player queue को selected folder के items से replace करें।
-- **Play next:** File या folder को player queue के top पर add करें।
-- **Play later:** File या folder को player queue के bottom पर add करें।
-- **Music Library में जोड़ें:** Music library में selected files या folders include करें।
-- **Playlist में जोड़ें:** File या folder को playlist में add करें। अगर आप folder से playlist create करते हैं, तो playlist name automatically assigned होगा।
+- **सभी चलाएँ:** Player queue को selected folder के items से replace करें।
+- **अगला चलाएँ:** File या folder को player queue के top पर add करें।
+- **बाद में चलाएँ:** File या folder को player queue के bottom पर add करें।
+- **लाइब्रेरी में जोड़ें:** Music library में selected files या folders include करें।
+- **प्लेलिस्ट में जोड़ें:** File या folder को playlist में add करें। अगर आप folder से playlist create करते हैं, तो playlist name automatically assigned होगा।
 - **पसंदीदा में जोड़ें:** Selected files या folders को favorites के रूप में mark करें।
 - **ऑडियो टैग संपादित करें:** Selected file के audio tags change करने के लिए built-in tags editor खोलें।
-- **Rename:** Selected file या folder का नाम modify करें।
-- **Move:** Selected file या folder को device पर किसी different location पर relocate करें।
-- **Copy:** Selected file या folder की copy create करें।
-- **Upload:** Selected file या folder को remote storage पर upload करें।
+- **नाम बदलें:** Selected file या folder का नाम modify करें।
+- **स्थानांतरित करें:** Selected file या folder को device पर किसी different location पर relocate करें।
+- **कॉपी करें:** Selected file या folder की copy create करें।
+- **अपलोड करें:** Selected file या folder को remote storage पर upload करें।
 - **Show in Finder:** आपके Mac से import की गई files के लिए, यह action file containing directory को Finder में reveal करता है।
-- **Open in:** File को किसी दूसरे app में export करें।
-- **हटाना:** Device से file या folder delete करें। कृपया ध्यान दें कि यह action irreversible है और आप deleted files restore नहीं कर सकते।
+- **इसमें खोलें:** File को किसी दूसरे app में export करें।
+- **हटाएँ:** Device से file या folder delete करें। कृपया ध्यान दें कि यह action irreversible है और आप deleted files restore नहीं कर सकते।
 
 ## Offline Folders
 
@@ -189,7 +189,7 @@ App में हर file या folder के लिए, "..." more button ट�
   {{< ls-card title="" subtitle="Offline Folder अधिक क्रियाएँ मेनू" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-offline-folders.webp" >}}
 {{< /cards >}}
 
-Offline mode एक handy feature है जो आपको internet से connected न होने पर भी अपना favorite music access करने देता है। जब आप किसी album, artist, playlist, genre, या remote folder के लिए offline mode enable करते हैं, तो उस collection के भीतर सभी files automatically offline playback के लिए आपके device पर download हो जाती हैं। आप app के "Offline Folders" section में इन files को conveniently access कर सकते हैं।
+Offline mode एक handy feature है जो आपको internet से connected न होने पर भी अपना favorite music access करने देता है। जब आप किसी album, artist, playlist, genre, या remote folder के लिए offline mode enable करते हैं, तो उस collection के भीतर सभी files automatically offline playback के लिए आपके device पर download हो जाती हैं। आप app के "ऑफ़लाइन फ़ोल्डर" section में इन files को conveniently access कर सकते हैं।
 
 जो और भी convenient है वह यह है कि जब आप जिस folder को offline use के लिए mark किया है उसमें remote server पर new files add करते हैं, तो वे new additions भी automatically आपके device पर download हो जाएंगी। यह सुनिश्चित करता है कि आपके पास offline enjoyment के लिए latest music ready है।
 
@@ -197,11 +197,11 @@ Offline mode एक handy feature है जो आपको internet से con
 
 जो लोग अपना experience और customize करना चाहते हैं उनके लिए, आप अपनी preferences के अनुसार application settings में synchronization timeout settings adjust कर सकते हैं। इस तरह, आपके पास पूरा control है कि आपकी offline collection कब और कैसे update होती है, यह सुनिश्चित करते हुए कि आपके पास internet connection के बिना भी हमेशा आपके favorite tunes available हैं।
 
-Evermusic और Flacbox में Offline Music कैसे Play करें: Cloud से Local Files पर Download और Sync के बारे में विस्तृत निर्देश [यहां](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) उपलब्ध हैं।
+Evermusic और Flacbox में Offline Music कैसे Play करें: Cloud से स्थानीय फ़ाइलें पर Download और Sync के बारे में विस्तृत निर्देश [यहां](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) उपलब्ध हैं।
 
 ## File Manager सेटिंग्स
 
-Local Files screen का लगभग हर behavior — network bandwidth से लेकर downloads कहां land करते हैं से thumbnail caching तक — **सेटिंग्स → File manager** के अंतर्गत configurable है। जब भी आप transfer speed fine-tune करना चाहें, storage space save करना चाहें, या app को Wi-Fi only तक restrict करना चाहें तो इसे खोलें।
+स्थानीय फ़ाइलें screen का लगभग हर behavior — network bandwidth से लेकर downloads कहां land करते हैं से thumbnail caching तक — **सेटिंग्स → फ़ाइल प्रबंधक** के अंतर्गत configurable है। जब भी आप transfer speed fine-tune करना चाहें, storage space save करना चाहें, या app को Wi-Fi only तक restrict करना चाहें तो इसे खोलें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="File Manager सेटिंग्स स्क्रीन" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,12 +209,12 @@ Local Files screen का लगभग हर behavior — network bandwidth स
 
 Screen clearly-labeled sections में grouped हर option expose करती है:
 
-### File transfers (network type)
+### फ़ाइल स्थानांतरण के लिए नेटवर्क प्रकार
 
 Choose करें कि downloads और uploads को network use करने की कैसे permission है:
 
 - **Wi-Fi:** Transfers केवल तब run होते हैं जब आप Wi-Fi network से connected हों। इसका उपयोग करें अगर आप metered cellular plan पर हैं या predictable mobile-data usage चाहते हैं।
-- **Wi-Fi और Cellular Data:** Transfers Wi-Fi available होने पर run होते हैं और otherwise आपके cellular connection पर fall back करते हैं। आपके mobile data plan का उपयोग हो सकता है।
+- **Wi-Fi और सेलुलर डेटा:** Transfers Wi-Fi available होने पर run होते हैं और otherwise आपके cellular connection पर fall back करते हैं। आपके mobile data plan का उपयोग हो सकता है।
 
 ### Parallel file transfer limit
 
@@ -222,7 +222,7 @@ Choose करें कि downloads और uploads को network use करन
 
 ### File transfer tasks
 
-Live transfer queue खोलता है — progress bars, speeds, और status के साथ हर ongoing और completed upload/download task। आप यहां individual tasks pause, resume, और cancel कर सकते हैं। Same queue Local Files screen के top-left corner में spinning-arrows icon से भी reachable है।
+Live transfer queue खोलता है — progress bars, speeds, और status के साथ हर ongoing और completed upload/download task। आप यहां individual tasks pause, resume, और cancel कर सकते हैं। Same queue स्थानीय फ़ाइलें screen के top-left corner में spinning-arrows icon से भी reachable है।
 
 ### Background transfers
 
@@ -232,23 +232,24 @@ Enable होने पर, downloads तब भी continue रहते है
 
 Cloud downloads के लिए अपना default destination define करें:
 
-- **डाउनलोड्स:** *(default)* सभी downloads **Local Files → डाउनलोड्स** folder में land करते हैं।
-- **Always ask:** Evermusic हर download के लिए destination folder pick करने के लिए prompt करता है। Useful अगर आप device पर artist या genre folders के अनुसार अपनी library organize करते हैं।
+- **डाउनलोड:** *(default)* सभी downloads **स्थानीय फ़ाइलें → डाउनलोड** folder में land करते हैं।
+- **हर बार पूछें:** Evermusic हर download के लिए destination folder pick करने के लिए prompt करता है। Useful अगर आप device पर artist या genre folders के अनुसार अपनी library organize करते हैं।
 - **Custom folder:** एक specific folder एक बार pick करें और हर download वहां land करे जब तक आप setting change न करें।
 
 ### Synchronized offline folders
 
-हर folder show करता है जिसे आपने "Available offline" के रूप में mark किया है और उन्हें manage करने देता है। Manually sync trigger करने, उसकी location show करने, या **Disable offline mode** करने के लिए folder टैप करें ताकि इसे watch करना बंद हो और local copy हट जाए। Offline modes के बारे में अधिक पढ़ें [यहां](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)।
+हर folder show करता है जिसे आपने "ऑफ़लाइन मोड सक्षम करें" से mark किया है और उन्हें manage करने देता है। Manually sync trigger करने, उसकी location show करने, या **ऑफ़लाइन मोड निष्क्रिय करें** करने के लिए folder टैप करें ताकि इसे watch करना बंद हो और local copy हट जाए। Offline modes के बारे में अधिक पढ़ें [यहां](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)।
 
-### Time interval (offline sync)
+### ऑफ़लाइन फ़ोल्डरों के सिंक का अंतराल
 
 App कितनी बार offline folders में changes check करती है यह select करता है:
 
 - **तुरंत:** Offline folders हर बार जब आप app खोलते हैं sync होते हैं।
-- **15 / 30 / 60 minutes:** App active रहने के दौरान periodic checks।
-- **Manual:** केवल तब Sync करें जब आप folder पर **सिंक्रनाइज़ करें** action टैप करते हैं।
+- **15 मिनट से 1 वर्ष तक:** App active रहने के दौरान periodic checks।
 
-### Show full filenames
+किसी folder को किसी अन्य समय sync करने के लिए, उस पर **सिंक्रनाइज़ करें** action टैप करें।
+
+### सभी फ़ाइलनाम एक्सटेंशन दिखाएँ
 
 Enable होने पर, file manager complete filenames extensions सहित display करता है (जैसे `Song Title - Artist.flac`)। Extensions hide करने और shorter, cleaner names show करने के लिए disable करें। Mixed audio formats या non-audio files के साथ काम करते समय useful।
 
@@ -256,31 +257,30 @@ Enable होने पर, file manager complete filenames extensions सहि
 
 Connected cloud accounts के लिए पूरे app को read-write और read-only mode के बीच toggle करता है। **Read-only mode** enable होने पर, हर destructive action (rename, move, delete, upload, edit audio tags) online files के लिए user interface से hidden है — यह एक great safety net है अगर आप shared family library या work cloud drive में accidental data loss से concerned हैं। Local files इस setting के बावजूद पूरी तरह editable रहती हैं।
 
-### Copy files when opening
+### इस ऐप में बाहरी फ़ाइलें खोलने पर
 
 Control करता है कि जब आप किसी दूसरे app से audio files खोलते हैं (जैसे Files app, Mail attachments, AirDrop, या Share extensions के माध्यम से) क्या होता है:
 
-- **Always ask:** Evermusic हर बार prompt करता है कि file को app की Documents folder में copy करना है या in place खोलना है।
-- **Always copy:** Files Local Files → डाउनलोड्स section में import होती हैं, permanent local copies बनती हैं।
-- **Open in place:** Files अपनी original location में रहती हैं और Evermusic उन्हें reference से access करता है। Source remove होने पर link disappear हो जाता है।
+- **खोलते समय फ़ाइलें हमेशा कॉपी करें:** Files स्थानीय फ़ाइलें → डाउनलोड section में import होती हैं, permanent local copies बनती हैं।
+- **खोलते समय फ़ाइलें कॉपी न करें:** Files अपनी original location में रहती हैं और Evermusic उन्हें reference से access करता है। Source remove होने पर link disappear हो जाता है।
 
 ### Thumbnails for files
 
 Files के बगल में shown cached thumbnails (album artwork, audio waveforms, image previews) manage करता है:
 
 - **Load thumbnails for online files:** Toggle करें कि cloud में files के लिए thumbnails fetch होते हैं या नहीं। Slow connections पर data usage reduce करने के लिए disable करें।
-- **Network type (thumbnails):** Thumbnail loading को Wi-Fi तक restrict करें या cellular data allow करें।
-- **Show in folder:** Thumbnail cache folder reveal करें ताकि आप inspect कर सकें क्या stored है।
-- **Delete all:** Storage space reclaim करने के लिए हर cached thumbnail wipe करें। App जरूरत पड़ने पर thumbnails regenerate करेगी जैसे आप folders re-open करते हैं।
+- **फ़ाइल थंबनेल के लिए नेटवर्क प्रकार:** Thumbnail loading को Wi-Fi तक restrict करें या cellular data allow करें।
+- **फ़ोल्डर में दिखाएँ:** Thumbnail cache folder reveal करें ताकि आप inspect कर सकें क्या stored है।
+- **सभी हटाएँ:** Storage space reclaim करने के लिए हर cached thumbnail wipe करें। App जरूरत पड़ने पर thumbnails regenerate करेगी जैसे आप folders re-open करते हैं।
 
-### Delete temporary files
+### अस्थायी फ़ाइलें
 
 Application का cache folder empty करता है (audio buffers, half-completed downloads, image previews, decoded artwork)। Button current cache size show करता है ताकि आप जान सकें कितना reclaim होगा। Anytime safe to run — Evermusic next playback पर जो भी चाहिए regenerate करता है।
 
 ## Personalization
 
-Application सेटिंग्स खोलकर और Personalization पर जाकर, आप Local Files screen style configure कर सकते हैं।
+Application सेटिंग्स खोलकर और वैयक्तिकरण पर जाकर, आप स्थानीय फ़ाइलों की स्क्रीन शैली configure कर सकते हैं।
 Available options हैं
 
-- **Plain menu:** App की Documents directory में located folders show करता है।
-- **Grouped menu:** Screen content को categories के अनुसार grouped show करता है।
+- **सादा मेनू:** App की Documents directory में located folders show करता है।
+- **समूहित मेनू:** Screen content को categories के अनुसार grouped show करता है।

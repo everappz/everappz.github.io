@@ -74,7 +74,7 @@ Promosyon kodu, ücretli bir uygulamayı ücretsiz yüklemenizi veya uygulama i�
 
 ## Uygulama İçi Satın Almalar İçin Promosyon Kodu Nasıl Kullanılır
 
-Kodu kullanmak için yukarıdaki aynı adımları izleyin. Ardından uygulamayı açın ve premium içeriği etkinleştirmek için **Ayarlar > Satın Almaları Geri Yükle** bölümüne gidin.
+Kodu kullanmak için yukarıdaki aynı adımları izleyin. Ardından uygulamayı açın ve premium içeriği etkinleştirmek için **Ayarlar > Satın Alımları Geri Yükle** bölümüne gidin.
 
 ## Mac'te Promosyon Kodu Nasıl Kullanılır
 
@@ -88,7 +88,7 @@ Kodu kullanmak için yukarıdaki aynı adımları izleyin. Ardından uygulamayı
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Mac'te kod kullanma ekranı" caption="Mac'te kod kullanma ekranı" width="600" >}}
 
-4. Uygulamayı açın ve premium özellikleri açmak için **Ayarlar > Satın Almaları Geri Yükle** bölümüne gidin.
+4. Uygulamayı açın ve premium özellikleri açmak için **Ayarlar > Satın Alımları Geri Yükle** bölümüne gidin.
 
 Ücretsiz uygulamanızın veya uygulama içi yükseltmenizin keyfini çıkarın!
 

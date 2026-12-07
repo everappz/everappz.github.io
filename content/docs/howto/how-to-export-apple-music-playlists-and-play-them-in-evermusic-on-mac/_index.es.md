@@ -134,13 +134,13 @@ Evermusic y Flacbox ofrecen funciones avanzadas de gestión de listas de reprodu
 Una de ellas es la capacidad de archivar una lista en un **archivo ZIP**, que incluye el archivo de lista y todas las pistas.  
 Esto hace que transferir listas a otro dispositivo sea rápido y confiable.
 
-Simplemente elige **Más acciones → Añadir al archivo** desde el menú de la lista.
+Simplemente elige **Más acciones → Añadir al archivo comprimido** desde el menú de la lista.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Abre más acciones para la lista" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-Después de seleccionar **Añadir al archivo**, espera un momento mientras la app procesa la lista.  
+Después de seleccionar **Añadir al archivo comprimido**, espera un momento mientras la app procesa la lista.  
 Una vez completado el archivado, verás una **alerta de éxito**. Toca **Mostrar archivo** para que la app revele el archivo ZIP recién creado.
 
 {{< cards cols="1">}}

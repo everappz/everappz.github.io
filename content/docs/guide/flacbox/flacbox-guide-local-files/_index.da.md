@@ -44,7 +44,7 @@ Overfør filer trådløst ved hjælp af enhver desktopbrowser som beskrevet [her
 
 ## Overførsels-kø
 
-I øverste venstre hjørne af navigationslinjen finder du en Overførsler-knap. Tryk på den for at få adgang til overførsels-køen, hvor du kan overvåge og administrere alle downloads og uploads — sætte på pause, genoptage, prøve mislykkede overførsler igen og se detaljeret fremgang per element. Du kan også justere overførsels-kø-hastigheden (maksimalt antal parallelle opgaver) og netværkstype i Indstillinger → Filmanager.
+I øverste venstre hjørne af navigationslinjen finder du en Overførsler-knap. Tryk på den for at få adgang til overførsels-køen, hvor du kan overvåge og administrere alle downloads og uploads — sætte på pause, genoptage, prøve mislykkede overførsler igen og se detaljeret fremgang per element. Du kan også justere overførsels-kø-hastigheden (maksimalt antal parallelle opgaver) og netværkstype i Indstillinger → Filhåndtering.
 
 ## Hurtig Adgang-sektion
 
@@ -64,8 +64,8 @@ Den øverste værktøjslinje, der er placeret under navigationslinjen, tilbyder 
 
 - **Søg** — udfør en søgning i den aktuelle mappe.
 - **Fortsæt afspilning** — hvis aktiveret i applikationsindstillingerne, gendanner denne funktion afspillerens kø og den sidste medieposition for den aktuelle mappe, så du kan genoptage, hvor du slap.
-- **Afspil alt** — scanner den aktuelle mappe og dens undermapper og tilføjer derefter filer til afspiller-køen med den aktuelle sorteringsrækkefølge.
-- **Bland alt** — lignende Afspil alt, men blander filer inden de tilføjes til afspiller-køen.
+- **Afspil alle** — scanner den aktuelle mappe og dens undermapper og tilføjer derefter filer til afspiller-køen med den aktuelle sorteringsrækkefølge.
+- **Bland alle** — lignende Afspil alle, men blander filer inden de tilføjes til afspiller-køen.
 
 Du kan vise eller skjule den øverste værktøjslinje med et swipe-ned-gestus.
 
@@ -73,21 +73,21 @@ Du kan vise eller skjule den øverste værktøjslinje med et swipe-ned-gestus.
 
 Inden for skærmen Lokale filer vil du støde på flere specielle mapper, som Flacbox bruger til at organisere indhold.
 
-## Hente
+## Downloads
 
-Alle filer downloadet fra en cloud-lagringstjeneste vises her som standard. Du kan tilpasse dette i Indstillinger → Filmanager → Gem downloadede filer til.
+Alle filer downloadet fra en cloud-lagringstjeneste vises her som standard. Du kan tilpasse dette i Indstillinger → Filhåndtering → Gem downloadede filer til.
 
-## Lydafspiller
+## Afspilningscache
 
-Dette er lydafspillerens cache-mappe. Som standard downloader lydafspilleren kommende sange i afspiller-køen for at anvende crossfade og optimere afspilning. Du kan deaktivere lydafspillerens cache i appindstillingerne eller blot slette denne mappe fra Lokale filer for at frigøre plads.
+Dette er lydafspillerens cache-mappe. Som standard downloader lydafspilleren kommende sange i afspiller-køen for at optimere afspilning. Du kan deaktivere lydafspillerens cache i appindstillingerne eller blot slette denne mappe fra Lokale filer for at frigøre plads.
 
 ## iCloud
 
 Placer filer i denne mappe, og de synkroniseres på tværs af alle dine enheder tilsluttet til den samme iCloud-konto — praktisk til at holde et lille sæt essentielle spor tilgængeligt overalt uden at uploade dem til en tredjeparts-sky.
 
-## Offline mapper
+## Offlinemapper
 
-Når du gør en afspilningsliste, et album, en kunstner eller en online mappe tilgængelig til offline brug, downloades alle disse filer til denne mappe. Hvis du har brug for at deaktivere offline-tilstand for specifikke elementer, kan du bruge menuen Flere handlinger eller slette den tilsvarende mappe i Offline mapper.
+Når du gør en afspilningsliste, et album, en kunstner eller en online mappe tilgængelig til offline brug, downloades alle disse filer til denne mappe. Hvis du har brug for at deaktivere offline-tilstand for specifikke elementer, kan du bruge menuen Flere handlinger eller slette den tilsvarende mappe i Offlinemapper.
 
 ## To Adskilte Sektioner
 
@@ -99,13 +99,13 @@ Viser filer og mapper gemt i appens Documents-mappe og iCloud Drive.
 
 ### Filer på Denne iPhone / iPad / Mac
 
-Viser filer på din enhed, men i andre applikationer. Du kan importere dem til denne applikation ved hjælp af systemfilvælgeren. For at aktivere vælgeren skal du vælge **Åbn filer…** for at vælge filer eller **Åbn mapper…** for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Viser filer på din enhed, men i andre applikationer. Du kan importere dem til denne applikation ved hjælp af systemfilvælgeren. For at aktivere vælgeren skal du vælge **Åbn filerne...** for at vælge filer eller **Åbn mapperne...** for at vælge mapper. Detaljerede instruktioner om, hvordan du importerer lokal musik gemt på din iPhone eller Mac, er tilgængelige [her](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Tilsluttede enhedsmapper" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Du kan også forbinde en mappe på din enhed og have hurtig adgang til dens indhold. Brug menupunktet **Opret forbindelse til en mappe** og vælg en mappe på din enhed. Tryk på **Færdig**, og appen opretter et link til den pågældende mappe med læse / skrive-adgang, så du kan administrere filer direkte fra denne app. For at frakoble en mappe på din enhed skal du trykke på knappen **Flere handlinger** og vælge **Frakoble**.
+Du kan også forbinde en mappe på din enhed og have hurtig adgang til dens indhold. Brug menupunktet **Forbind en mappe** og vælg en mappe på din enhed. Tryk på **Færdig**, og appen opretter et link til den pågældende mappe med læse / skrive-adgang, så du kan administrere filer direkte fra denne app. For at frakoble en mappe på din enhed skal du trykke på knappen **Flere handlinger** og vælge **Frakobl mappe**.
 
 ## Importér Filer Fra Tilsluttede USB-flashdrev
 
@@ -128,13 +128,13 @@ Hvis du har brug for at redigere flere filer, skal du aktivere markeringstilstan
 
 - **Afspil næste** — tilføj valgte filer eller mapper øverst i afspillerkøen med den aktuelle sorteringsrækkefølge.
 - **Afspil senere** — tilføj valgte filer eller mapper til bunden af afspillerkøen med den aktuelle sorteringsrækkefølge.
-- **Føj til musikbibliotek** — inkluder valgte filer eller mapper i musikbiblioteket.
-- **Føj til en afspilningsliste** — tilføj valgte filer eller mapper til en afspilningsliste.
+- **Tilføj til bibliotek** — inkluder valgte filer eller mapper i musikbiblioteket.
+- **Tilføj til playliste** — tilføj valgte filer eller mapper til en afspilningsliste.
 - **Kopiér** — opret en kopi af den valgte fil eller mappe.
 - **Upload** — upload den valgte fil eller mappe til fjernlageret.
 - **Flyt** — flyt den valgte fil eller mappe til en anden placering på enheden.
 - **Omdøb** — skift navn på den valgte fil eller mappe.
-- **Slette** — fjern den valgte fil eller mappe fra enheden. **Denne handling er irreversibel.**
+- **Slet** — fjern den valgte fil eller mappe fra enheden. **Denne handling er irreversibel.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Lokale filer markeringstilstand" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -144,33 +144,33 @@ Hvis du har brug for at redigere flere filer, skal du aktivere markeringstilstan
 
 For hver fil eller mappe i appen er der adskillige handlinger tilgængelige ved at trykke på knappen **Mere** **"..."**. Hvis du ikke kan se alle handlinger, skal du rulle ned for at se dem:
 
-- **Afspil alt** — erstat afspillerkøen med elementer fra den valgte mappe.
+- **Afspil alle** — erstat afspillerkøen med elementer fra den valgte mappe.
 - **Afspil næste** — tilføj filen eller mappen øverst i afspillerkøen.
 - **Afspil senere** — tilføj filen eller mappen til bunden af afspillerkøen.
-- **Føj til musikbibliotek** — inkluder valgte filer eller mapper i musikbiblioteket.
-- **Føj til en afspilningsliste** — tilføj filen eller mappen til en afspilningsliste. Hvis du opretter en afspilningsliste fra en mappe, tildeles automatisk et navn til afspilningslisten.
-- **Føj til favoritter** — markér valgte filer eller mapper som favoritter.
-- **Redigere lydtags** — åbn den indbyggede tags-editor for at ændre lydtags for den valgte fil.
+- **Tilføj til bibliotek** — inkluder valgte filer eller mapper i musikbiblioteket.
+- **Tilføj til playliste** — tilføj filen eller mappen til en afspilningsliste. Hvis du opretter en afspilningsliste fra en mappe, tildeles automatisk et navn til afspilningslisten.
+- **Tilføj til favoritter** — markér valgte filer eller mapper som favoritter.
+- **Rediger lydtags** — åbn den indbyggede tags-editor for at ændre lydtags for den valgte fil.
 - **Omdøb** — rediger navnet på den valgte fil eller mappe.
 - **Flyt** — flyt den valgte fil eller mappe til en anden placering på enheden.
 - **Kopiér** — opret en kopi af den valgte fil eller mappe.
 - **Upload** — upload den valgte fil eller mappe til fjernlageret.
-- **Føj til arkiv** — pak filen eller mappen ind i en enkelt ZIP-fil (Premium-funktion).
+- **Tilføj til arkiv** — pak filen eller mappen ind i en enkelt ZIP-fil (Premium-funktion).
 - **Vis i Finder** — for filer importeret fra din Mac afslører denne handling mappen i Finder, der indeholder filen.
-- **Åbn med** — eksportér filen til en anden app.
-- **Slette** — slet filen eller mappen fra enheden. **Denne handling er irreversibel**, og du kan ikke gendanne slettede filer.
+- **Åbn i** — eksportér filen til en anden app.
+- **Slet** — slet filen eller mappen fra enheden. **Denne handling er irreversibel**, og du kan ikke gendanne slettede filer.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Flere handlinger for en lokal fil" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
 {{< /cards >}}
 
-## Offline mapper
+## Offlinemapper
 
-Offline-tilstand er en praktisk funktion, der lader dig få adgang til din yndlingsmusik, selv når du ikke er forbundet til internettet. Når du aktiverer offline-tilstand for et album, en kunstner, en afspilningsliste, en genre eller en fjernmappe, downloades alle filer i den pågældende samling automatisk til din enhed til offline afspilning. Du kan bekvemt få adgang til disse filer i sektionen **Offline mapper** i appen.
+Offline-tilstand er en praktisk funktion, der lader dig få adgang til din yndlingsmusik, selv når du ikke er forbundet til internettet. Når du aktiverer offline-tilstand for et album, en kunstner, en afspilningsliste, en genre eller en fjernmappe, downloades alle filer i den pågældende samling automatisk til din enhed til offline afspilning. Du kan bekvemt få adgang til disse filer i sektionen **Offlinemapper** i appen.
 
 Hvad der er endnu mere bekvemt er, at når du tilføjer nye filer til fjernserveren i den mappe, du har markeret til offline brug, downloades disse nye tilføjelser også automatisk til din enhed. Dette sikrer, at du har den seneste musik klar til offline nydelse — perfekt til rejser, fly eller skift mellem Wi-Fi-netværk.
 
-Hvis du nogensinde har brug for at synkronisere en offline-mappe fra din cloud-tjeneste manuelt, er her hvordan: tryk blot på de tre prikker i øverste højre hjørne af appen og vælg **Synkronisere**. Dette opdaterer din offline-samling med de seneste spor fra cloud-tjenesten, når det passer dig.
+Hvis du nogensinde har brug for at synkronisere en offline-mappe fra din cloud-tjeneste manuelt, er her hvordan: tryk blot på de tre prikker i øverste højre hjørne af appen og vælg **Synkroniser**. Dette opdaterer din offline-samling med de seneste spor fra cloud-tjenesten, når det passer dig.
 
 For dem, der ønsker at tilpasse deres oplevelse yderligere, kan du justere indstillingerne for synkroniseringens timeout i applikationsindstillingerne for at passe til dine præferencer. På den måde har du fuld kontrol over hvornår og hvordan din offline-samling opdateres, og du kan altid have dine yndlingssange tilgængelige, selv uden internetforbindelse.
 

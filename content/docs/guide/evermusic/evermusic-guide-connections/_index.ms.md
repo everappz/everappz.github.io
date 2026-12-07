@@ -23,7 +23,7 @@ Skrin dibahagikan kepada bahagian berlabel jelas supaya ia berskala dari satu ak
 ## Sambung ke storan awan
 
 - Buka tab Sambungan.
-- Pilih Sambung ke storan awan dari menu.
+- Pilih Sambungkan storan awan dari menu.
 - Pilih perkhidmatan storan awan dari senarai.
 - Log masuk pada halaman kebenaran rasmi pembekal (Evermusic tidak pernah melihat kata laluan anda).
 - Ketuk Selesai.
@@ -79,7 +79,7 @@ Anda juga boleh menyambungkan komputer, NAS peribadi, atau peranti rangkaian lai
 
 ## Sambung ke komputer menggunakan SMB
 
-- Ketuk "Sambung ke storan awan" → SMB.
+- Ketuk "Sambungkan storan awan" → SMB.
 - Masukkan alamat IP komputer dan nama folder dikongsi dalam medan URL menggunakan format smb://computer-ip-address/shared-folder-name
 - Pilih versi protokol: Auto, SMB1, SMB2
 - Masukkan log masuk dan kata laluan (jika diperlukan)
@@ -132,7 +132,7 @@ Berikut ialah panduan langkah demi langkah tentang cara menggunakan Wi-Fi Drive.
 ## Aktifkan Wi-Fi Drive
 
 - Buka aplikasi dan pergi ke tab "Sambungan".
-- Pilih "Sambung melalui Wi-Fi" untuk mengakses skrin utama Wi-Fi Drive.
+- Pilih "Sambung menggunakan Wi-Fi" untuk mengakses skrin utama Wi-Fi Drive.
 - Ketuk "Mulakan Wi-Fi Drive" untuk mengaktifkan Wi-Fi Drive.
 
 ## Akses Wi-Fi Drive pada Komputer Anda
@@ -167,7 +167,7 @@ Arahan terperinci tentang cara menggunakan perkongsian fail iTunes tersedia [di 
 
 ## Sambungkan kad kilat USB
 
-Jika anda mempunyai kad SD, anda boleh menyambungkannya menggunakan pembaca kad lightning. Apl pada masa ini menyokong pembaca kad Apple Certified dan iXpand Flash Drive. Jika anda mempunyai iXpand Flash Drive - masukkannya ke dalam port lightning dan buka aplikasi. Anda akan melihat mesej 'Peranti luaran disambungkan' dan maklumat peranti. Hanya ketuk pada ikon pemacu kilat untuk mengakses folder muzik dan ketuk pada mana-mana fail audio untuk mula bermain. Kami mempunyai arahan terperinci tentang cara menyambungkan kad kilat USB ke iPhone dan mendengar muzik atau mengurus fail yang terletak padanya yang tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Jika anda mempunyai kad SD, anda boleh menyambungkannya menggunakan pembaca kad lightning. Apl pada masa ini menyokong pembaca kad Apple Certified dan iXpand Flash Drive. Jika anda mempunyai iXpand Flash Drive - masukkannya ke dalam port lightning dan buka aplikasi. Anda akan melihat mesej 'Peranti disambungkan' dan maklumat peranti. Hanya ketuk pada ikon pemacu kilat untuk mengakses folder muzik dan ketuk pada mana-mana fail audio untuk mula bermain. Kami mempunyai arahan terperinci tentang cara menyambungkan kad kilat USB ke iPhone dan mendengar muzik atau mengurus fail yang terletak padanya yang tersedia [di sini](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Pengurus Fail
 
@@ -180,7 +180,7 @@ Bar alat atas, yang terletak dengan mudah di bawah bar navigasi, menawarkan bebe
 - **Cari**: Pilihan ini membolehkan anda melakukan carian pantas dalam direktori semasa, memudahkan untuk mencari fail atau folder tertentu.
 - **Teruskan Main Balik**: Jika diaktifkan dalam tetapan aplikasi, ciri ini memulihkan baris gilir pemain audio dan kedudukan media terakhir untuk folder semasa. Ia ialah cara yang berguna untuk menyambung semula di tempat anda berhenti dalam perpustakaan muzik anda.
 - **Main Semua**: Dengan memilih tindakan ini, apl akan mengimbas folder semasa dan subfoldernya, menambahkan semua fail audio yang ditemui ke baris gilir pemain baru. Ini berguna apabila anda ingin memainkan semua muzik dalam direktori tertentu.
-- **Kocok Semua**: Sama seperti "Main Semua," tindakan ini mengimbas folder semasa dan subfoldernya tetapi mengocok fail sebelum menambahkannya ke baris gilir pemain audio. Ia ialah cara yang bagus untuk menikmati muzik anda dalam urutan rawak untuk sedikit variasi.
+- **Main semua secara rawak**: Sama seperti "Main Semua," tindakan ini mengimbas folder semasa dan subfoldernya tetapi mengocok fail sebelum menambahkannya ke baris gilir pemain audio. Ia ialah cara yang bagus untuk menikmati muzik anda dalam urutan rawak untuk sedikit variasi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bar Alat Atas Dalam Folder Awan" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -226,7 +226,7 @@ Ketuk padanya untuk mendedahkan senarai tindakan yang tersedia:
 - **Tambah ke Senarai Main**: Gunakan tindakan ini untuk menambah fail ke senarai main yang sedia ada atau cipta yang baru.
 - **Edit tag audio**: Dengan memilih pilihan ini, anda boleh mengakses editor tag terbina dalam Evermusic, membolehkan anda mengubah suai tag audio untuk fail yang dipilih. Fail akan dimuat turun sementara ke direktori sementara dan kemudian dimuat naik ke storan selepas anda mengesahkan perubahan.
 - **Tambah ke Kegemaran**: Tindakan ini menambah fail ke senarai fail kegemaran anda untuk akses cepat dan mudah.
-- **Muat Turun**: Pilih tindakan ini untuk memuat turun fail atau folder ke peranti anda, menjadikannya boleh diakses untuk penggunaan luar talian.
+- **Muat turun**: Pilih tindakan ini untuk memuat turun fail atau folder ke peranti anda, menjadikannya boleh diakses untuk penggunaan luar talian.
 - **Namakan Semula**: Pilihan ini membenarkan anda menamakan semula fail secara terus pada storan jauh, membolehkan penamaan fail yang disesuaikan.
 - **Alih**: Pilih tindakan ini untuk memindahkan fail ke folder yang berbeza dalam storan awan anda, membantu dalam mengekalkan struktur fail yang teratur.
 - **Buka Dalam**: Gunakan tindakan ini untuk mengeksport fail ke apl serasi lain. Fail akan dimuat turun ke peranti anda, dan kemudian dialog Kongsi akan muncul untuk perkongsian atau interaksi lanjut.
@@ -249,7 +249,7 @@ Untuk setiap folder dalam storan awan anda, anda mempunyai pelbagai tindakan yan
 - **Tambah ke Senarai Main**: Anda boleh menyertakan keseluruhan folder dalam senarai main. Anda juga mempunyai pilihan untuk membuat senarai main baru, dan nama folder akan ditetapkan secara automatik.
 - **Tambah ke Kegemaran**: Gunakan tindakan ini untuk menambah folder ke senarai fail kegemaran anda untuk akses cepat dan mudah.
 - **Aktifkan Mod Luar Talian**: Dengan mengaktifkan mod luar talian untuk folder yang dipilih, aplikasi melebihi muat turun mudah. Ia secara berterusan mengimbas untuk perubahan, dan jika fail baru ditambah ke folder dalam talian, ia akan dimuat turun secara automatik ke apl.
-- **Muat Turun**: Muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
+- **Muat turun**: Muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
 - **Namakan Semula**: Namakan semula folder secara terus pada storan jauh.
 - **Alih**: Pindahkan folder ke lokasi yang berbeza dalam storan awan anda.
 - **Padam**: Berhati-hati dengan tindakan ini kerana ia secara kekal mengalih keluar folder dan kandungannya dari storan awan anda. Tindakan ini tidak boleh dibatalkan.
@@ -258,7 +258,7 @@ Untuk setiap folder dalam storan awan anda, anda mempunyai pelbagai tindakan yan
 ## Akses Pantas
 
 Bahagian Akses Pantas terletak di bahagian atas skrin. Ia memberi anda akses pantas ke fail kegemaran dan fail yang baru dibuka dari perkhidmatan awan yang disambungkan.
-Setiap kali anda membuka fail atau folder dari awan, ia ditambahkan ke senarai "Baru Dibuka". Untuk mengosongkan senarai ini, buka "Terkini," ketuk butang "Lebih banyak tindakan", dan pilih "Padam Senarai." Anda juga boleh menanda folder yang bersarang dalam sebagai Kegemaran untuk mengaksesnya dengan cepat tanpa menggali melalui struktur direktori.
+Setiap kali anda membuka fail atau folder dari awan, ia ditambahkan ke senarai "Terkini". Untuk mengosongkan senarai ini, buka "Terkini," ketuk butang "Lebih banyak tindakan", dan pilih "Padam Senarai." Anda juga boleh menanda folder yang bersarang dalam sebagai Kegemaran untuk mengaksesnya dengan cepat tanpa menggali melalui struktur direktori.
 
 ## Perkhidmatan Lain
 

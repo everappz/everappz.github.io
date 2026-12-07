@@ -18,7 +18,7 @@ authors:
 
 **Evermusic** es el mejor reproductor de música en la nube para iOS, combinando soporte nativo para más de 12 servicios de almacenamiento en la nube con reproducción sin conexión, un ecualizador integrado y un gestor completo de biblioteca musical. Con más de 11 millones de descargas y una calificación de 4,6 estrellas de más de 18.000 reseñas en el App Store, Evermusic se ha establecido como la solución preferida para los usuarios de iPhone e iPad que almacenan sus colecciones musicales en la nube en lugar de depender de plataformas de streaming por suscripción.
 
-Mira la reseña completa en video de [@Massi_Media](https://www.youtube.com/@Massi_Media):
+Mira la reseña completa en vídeo de [@Massi_Media](https://www.youtube.com/@Massi_Media):
 
 {{< ls-youtubecard id="pKUZmHy9dxc" >}}
 

@@ -27,12 +27,12 @@ Spre deosebire de majoritatea aplicațiilor media, Evervideo îmbină conturile 
 Indiferent dacă folosiți un iPhone, iPad sau modul fereastră compact pe Mac, toate funcțiile aplicației sunt accesibile din bara de file din partea de jos a ecranului. Pe iPad și Mac, același meniu este disponibil pe bara laterală stângă, astfel puteți păstra mai mult ecran pentru conținut video.
 
 - **Recente** — Evervideo se deschide aici implicit. O listă cu fiecare videoclip vizionat recent, cu miniatură și progres de vizionare per fișier, astfel puteți relua oricare cu un singur tap.
-- **Preferințe** — fiecare videoclip și folder pe care l-ați marcat ca favorit, cu **Mai multe acțiuni** rapide pe fiecare element.
-- **Biblioteca Media** — biblioteca dvs. media, grupată după Albume, Genuri, Liste de redare, Recente și Preferințe. Puteți naviga și prin videoclipuri din biblioteca Fotografii (Toate videoclipurile, Scurte, Medii, Lungi, Înregistrări ecran și Albumele foto) și din biblioteca Muzică (Albume, Genuri, Liste de redare).
+- **Favorite** — fiecare videoclip și folder pe care l-ați marcat ca favorit, cu **Mai multe acțiuni** rapide pe fiecare element.
+- **Bibliotecă** — biblioteca dvs. media, grupată după Albume, Genuri, Liste de redare, Recente și Favorite. Puteți naviga și prin videoclipuri din biblioteca Fotografii (Toate videoclipurile, Scurte, Medii, Lungi, Înregistrări ecran și Albumele foto) și din biblioteca Muzică (Albume, Genuri, Liste de redare).
 - **Liste de redare** — gestionați fiecare listă de redare video într-un singur loc: creați, redenumiți, editați coperta, reordonați, activați modul offline, importați fișiere M3U / M3U8 / CUE și exportați în M3U / CSV / TXT.
 - **Fișiere** — managerul de fișiere all-in-one. Tab-ul Fișiere combină ceea ce majoritatea aplicațiilor ar împărți în „Conexiuni" și „Fișiere Locale": stocare în cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk și multe altele), partajări NAS prin SMB / WebDAV / FTP / SFTP / NFS / DLNA, servere media auto-găzduite (Plex, Jellyfin, Emby, Subsonic, Navidrome), fluxuri RTSP cu camere IP, stocare de obiecte compatibilă S3, folderul Documente, fișiere pe acest iPhone / iPad / Mac, coada de transferuri și secțiunea Dispozitive disponibile. O pictogramă Transferuri (săgeți rotitoare) în colțul din stânga sus oferă acces instant la descărcările și încărcările active.
-- **Setări** — schimbați setările aplicației: player media (Picture-in-Picture, decodor hardware, egalizator video, scalare video, rotație), audio (egalizator, rată de eșantionare, canale, buffer IO), subtitrări (pistă primară / secundară, font, fișier extern), bibliotecă media, manager de fișiere, widget-uri ecran principal, personalizare, limbă, cod de acces și backup și restaurare.
-- **Acces Rapid** — se află în partea de sus a ecranelor Fișiere și Biblioteca Media pentru acces rapid la recente și favorite în fiecare context.
+- **Setări** — schimbați setările aplicației: player multimedia (egalizator video, scalare video, rotație, mod de afișare), audio (egalizator, rată de eșantionare, canale, buffer IO), subtitrări (pistă de subtitrări, fișier subtitrare, dimensiune font), bibliotecă media, manager de fișiere, widget-uri ecran principal, personalizare, limbă, cod de acces și backup și restaurare.
+- **Acces Rapid** — se află în partea de sus a ecranelor Fișiere și Bibliotecă pentru acces rapid la recente și favorite în fiecare context.
 
 ## Playerul Media Compact
 
@@ -42,18 +42,18 @@ Aceasta înseamnă că puteți continua să vizionați un videoclip în timp ce 
 
 Pe macOS, playerul compact poate fi de asemenea separat ca o fereastră mini-player flotantă separată, astfel încât rămâne deasupra oricărei alte aplicații pe care o utilizați — perfect pentru tutoriale, prelegeri sau pentru a avea un film deschis lateral în timp ce lucrați.
 
-## Picture-in-Picture (PiP)
+## Imagine în imagine (PiP)
 
-Pe iPhone și iPad, Evervideo suportă complet Picture-in-Picture (PiP), deci când treceți la altă aplicație, videoclipul continuă să se redea într-o fereastră flotantă mobilă. Atingeți pictograma PiP pe playerul pe tot ecranul pentru a intra manual în modul PiP; glisați fereastra flotantă în orice colț; ciupiți pentru a redimensiona; atingeți o dată pentru a afișa controalele de bază redare / pauză / omitere; și atingeți butonul mic de extindere pentru a reveni la aplicația Evervideo completă.
+Pe iPhone și iPad, Evervideo suportă complet modul Imagine în imagine (PiP), deci când treceți la altă aplicație, videoclipul continuă să se redea într-o fereastră flotantă mobilă. Atingeți pictograma PiP pe playerul pe tot ecranul pentru a intra manual în modul PiP; glisați fereastra flotantă în orice colț; ciupiți pentru a redimensiona; atingeți o dată pentru a afișa controalele de bază redare / pauză / omitere; și atingeți butonul mic de extindere pentru a reveni la aplicația Evervideo completă.
 
 PiP funcționează cu toate formatele video pe care le redă Evervideo, inclusiv fișierele transmise din cloud și fluxurile RTSP, și continuă să funcționeze în timp ce telefonul este blocat.
 
 ## Mai Multe Acțiuni
 
-Practic fiecare element de conținut de pe ecran are un buton **Mai multe acțiuni** (pictograma „⋯" cu trei puncte). Atingeți pentru a deschide un meniu sensibil la context cu fiecare acțiune disponibilă pentru acel element — redare ulterioară, redare mai târziu, adăugare la lista de redare, adăugare la preferințe, editare etichete, descărcare, partajare, redenumire, mutare și altele. Listele lungi derulează vertical pentru a putea accesa acțiunile mai puțin comune fără a aglomera interfața principală.
+Practic fiecare element de conținut de pe ecran are un buton **Mai multe acțiuni** (pictograma „⋯" cu trei puncte). Atingeți pentru a deschide un meniu sensibil la context cu fiecare acțiune disponibilă pentru acel element — redare ulterioară, redare mai târziu, adăugare la lista de redare, adăugare la preferințe, descărcare, partajare, redenumire, mutare și altele. Listele lungi derulează vertical pentru a putea accesa acțiunile mai puțin comune fără a aglomera interfața principală.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Meniul Mai Multe Acțiuni al Preferințelor Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
+  {{< ls-card title="" subtitle="Meniul Mai Multe Acțiuni al Favoritelor Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
 {{< /cards >}}
 
 ## Bara de Instrumente Superioară
@@ -61,9 +61,9 @@ Practic fiecare element de conținut de pe ecran are un buton **Mai multe acțiu
 Bara de instrumente superioară, situată chiar sub bara de navigare, oferă acces rapid la cele mai comune acțiuni per ecran. O puteți afișa sau ascunde cu un simplu gest de glisare în jos.
 
 - **Căutare** — începeți o căutare în ecranul curent (folder, listă de redare, album, gen, bibliotecă sau coadă).
-- **Continuare Redare** — Evervideo poate restaura starea playerului și ultima poziție pentru directorul curent, album, gen sau lista de redare. Această opțiune apare când **Salvare Stare Player Audio / Media** este activat în setări.
+- **Continuați redarea** — Evervideo poate restaura starea playerului și ultima poziție pentru directorul curent, album, gen sau lista de redare. Această opțiune apare când **Salvare coadă de redare** este activat în setări.
 - **Redare Toate** — adaugă fiecare videoclip din pagina curentă în coada playerului, păstrând ordinea de sortare curentă.
-- **Amestecare Toate** — adaugă fiecare videoclip din pagina curentă în coada playerului, în ordine aleatorie. Excelent pentru redescoperirea unui album de clipuri uitat de mult.
+- **Amestecați tot** — adaugă fiecare videoclip din pagina curentă în coada playerului, în ordine aleatorie. Excelent pentru redescoperirea unui album de clipuri uitat de mult.
 
 ## Meniu Contextual
 
@@ -83,7 +83,7 @@ Evervideo suportă widget-uri pe iPhone, iPad și Mac pentru a vedea videoclipul
 
 Mai întâi, activați widget-urile în aplicație:
 
-1. Deschideți **Setări → Widget-uri → Activare Widget-uri** (actualizările widget-urilor utilizează o cantitate mică de energie, deci butonul este dezactivat implicit).
+1. Deschideți **Setări → Widgeturi → Activare widgeturi** (actualizările widget-urilor utilizează o cantitate mică de energie, deci butonul este dezactivat implicit).
 
 Apoi adăugați widget-ul pe dispozitiv:
 
@@ -111,7 +111,7 @@ Evervideo este complet accesibil cu **VoiceOver**: fiecare componentă are o eti
 ### Ajustarea Poziției Pistei într-o Listă de Redare cu VoiceOver
 
 1. Deschideți o listă de redare și atingeți butonul **Mai mult**.
-2. Selectați **Reordonare Melodii**. Lista comută în modul de editare.
+2. Selectați **Schimbați ordinea fișierelor**. Lista comută în modul de editare.
 3. Atingeți pictograma indicatorului de reordonare lângă titlul pistei pentru a-i da focus.
 4. **Atingeți de două ori** indicatorul de reordonare. La a doua atingere, nu eliberați degetul — mențineți-l până auziți un sunet care indică faptul că celula este gata de mutat.
 5. Acum puteți muta celula în noua sa poziție.

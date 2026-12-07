@@ -25,7 +25,7 @@ Pada skrin ini, anda boleh menyambungkan setiap sumber yang menyimpan muzik anda
 ## Sambungkan ke Storan Awan
 
 - Buka tab **Sambungan**.
-- Pilih **Sambungkan ke storan awan** dari menu.
+- Pilih **Sambungkan storan awan** dari menu.
 - Pilih perkhidmatan storan awan dari senarai.
 - Masukkan kelayakan anda di halaman kebenaran rasmi yang disediakan oleh pembekal awan, kemudian ketik **Selesai**.
 
@@ -37,7 +37,7 @@ Jika anda menghadapi masalah, semak sambungan internet dan log masuk / kata lalu
 
 ## Perkhidmatan Storan Awan, Pelayan Media dan Protokol yang Disokong
 
-Flacbox menyokong pelbagai sumber muzik yang luar biasa. Semua yang di bawah berfungsi dari satu skrin **Sambungkan ke storan awan**.
+Flacbox menyokong pelbagai sumber muzik yang luar biasa. Semua yang di bawah berfungsi dari satu skrin **Sambungkan storan awan**.
 
 **Storan awan peribadi:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,7 +81,7 @@ Anda juga boleh menyambungkan komputer, NAS peribadi atau peranti rangkaian lain
 
 ## Sambungkan ke Komputer Menggunakan SMB
 
-- Ketik **Sambungkan ke storan awan → SMB**.
+- Ketik **Sambungkan storan awan → SMB**.
 - Masukkan alamat IP komputer dan nama folder yang dikongsi dalam medan URL menggunakan format `smb://computer-ip-address/shared-folder-name`.
 - Pilih versi protokol: **Auto**, **SMB1** atau **SMB2**.
 - Masukkan log masuk dan kata laluan anda (jika diperlukan).
@@ -101,27 +101,27 @@ Anda juga boleh berkongsi perpustakaan muzik yang terletak di Windows PC atau NA
 
 ## Sambungkan ke NAS atau Pelayan Menggunakan FTP, FTPS atau SFTP
 
-Flacbox juga menyokong protokol pemindahan fail klasik. Untuk menyambungkan pelayan melalui FTP atau FTPS, ketik **Sambungkan ke storan awan → FTP**, masukkan URL hos dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk sambungan yang disulitkan), berikan log masuk dan kata laluan anda, kemudian ketik **Selesai**. Untuk **SFTP** (Protokol Pemindahan Fail SSH), pilih **SFTP** dan berikan sama ada kata laluan atau pasangan kunci SSH.
+Flacbox juga menyokong protokol pemindahan fail klasik. Untuk menyambungkan pelayan melalui FTP atau FTPS, ketik **Sambungkan storan awan → FTP**, masukkan URL hos dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk sambungan yang disulitkan), berikan log masuk dan kata laluan anda, kemudian ketik **Selesai**. Untuk **SFTP** (Protokol Pemindahan Fail SSH), pilih **SFTP** dan berikan sama ada kata laluan atau pasangan kunci SSH.
 
 ## Sambungkan Perkongsian NFS
 
-Flacbox termasuk sokongan **NFS** (Sistem Fail Rangkaian) — berguna untuk hos Linux, pelayan BSD dan peranti NAS. Pilih **NFS** dalam menu **Sambungkan ke storan awan**, masukkan alamat pelayan dan laluan yang dieksport, dan ketik **Selesai**.
+Flacbox termasuk sokongan **NFS** (Sistem Fail Rangkaian) — berguna untuk hos Linux, pelayan BSD dan peranti NAS. Pilih **NFS** dalam menu **Sambungkan storan awan**, masukkan alamat pelayan dan laluan yang dieksport, dan ketik **Selesai**.
 
 ## Sambungkan Plex Media Server
 
-Flacbox boleh menyambung terus ke Plex Media Server dan melayari perpustakaan muzik anda mengikut Artis, Album, Genre dan Senarai Main. Ketik **Sambungkan ke storan awan → Plex**, log masuk dengan akaun Plex anda, pilih pelayan, dan perpustakaan muncul bersama perkhidmatan awan anda. Pelayan Plex pada rangkaian tempatan yang sama juga ditemui secara automatik dalam bahagian **Peranti yang Tersedia**.
+Flacbox boleh menyambung terus ke Plex Media Server dan melayari perpustakaan muzik anda mengikut Artis, Album, Genre dan Senarai main. Ketik **Sambungkan storan awan → Plex**, log masuk dengan akaun Plex anda, pilih pelayan, dan perpustakaan muncul bersama perkhidmatan awan anda. Pelayan Plex pada rangkaian tempatan yang sama juga ditemui secara automatik dalam bahagian **Peranti yang Tersedia**.
 
 ## Sambungkan Pelayan Jellyfin atau Emby
 
-Kedua-dua **Jellyfin** (sumber terbuka) dan **Emby** (komersial) berfungsi secara asli dalam Flacbox. Ketik **Sambungkan ke storan awan → Jellyfin** atau **Emby**, masukkan URL pelayan anda (seperti `http://server-ip:8096`) dan kelayakan, dan perpustakaan muzik anda sedia untuk distrim.
+Kedua-dua **Jellyfin** (sumber terbuka) dan **Emby** (komersial) berfungsi secara asli dalam Flacbox. Ketik **Sambungkan storan awan → Jellyfin** atau **Emby**, masukkan URL pelayan anda (seperti `http://server-ip:8096`) dan kelayakan, dan perpustakaan muzik anda sedia untuk distrim.
 
 ## Sambungkan Pelayan Subsonic atau Navidrome
 
-Flacbox menyokong Subsonic API, yang bermakna ia berfungsi dengan **Subsonic** sendiri, **Navidrome** dan setiap pelayan serasi Subsonic lain — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Ketik **Sambungkan ke storan awan → Subsonic**, masukkan URL pelayan dan kelayakan, dan perpustakaan muncul dalam skrin Sambungan.
+Flacbox menyokong Subsonic API, yang bermakna ia berfungsi dengan **Subsonic** sendiri, **Navidrome** dan setiap pelayan serasi Subsonic lain — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Ketik **Sambungkan storan awan → Subsonic**, masukkan URL pelayan dan kelayakan, dan perpustakaan muncul dalam skrin Sambungan.
 
 ## Sambungkan ke Storan Objek Serasi S3
 
-Untuk pengguna storan objek awan, Flacbox termasuk penyambung serasi S3. Ketik **Sambungkan ke storan awan → Storan S3**, kemudian masukkan URL titik akhir, rantau, kunci akses, kunci rahsia dan nama baldi.
+Untuk pengguna storan objek awan, Flacbox termasuk penyambung serasi S3. Ketik **Sambungkan storan awan → Storan S3**, kemudian masukkan URL titik akhir, rantau, kunci akses, kunci rahsia dan nama baldi.
 
 ## Peranti yang Tersedia
 
@@ -142,7 +142,7 @@ Wi-Fi Drive adalah teknologi yang membolehkan pemindahan fail wayarles dari komp
 ### Aktifkan Wi-Fi Drive
 
 - Buka aplikasi dan pergi ke tab **Sambungan**.
-- Pilih **Sambung melalui Wi-Fi** untuk mengakses skrin utama Wi-Fi Drive.
+- Pilih **Sambung menggunakan Wi-Fi** untuk mengakses skrin utama Wi-Fi Drive.
 - (Pilihan) Tetapkan nama pengguna dan kata laluan untuk pelayan web terbenam untuk melindungi akses.
 - Ketik **Mulakan Wi-Fi Drive** untuk mengaktifkan Wi-Fi Drive.
 
@@ -191,7 +191,7 @@ Bar alat atas, terletak dengan mudah di bawah bar navigasi, menawarkan beberapa 
 - **Cari** — lakukan carian pantas dalam direktori semasa.
 - **Teruskan Main Balik** — jika diaktifkan dalam tetapan aplikasi, ini memulihkan baris gilir pemain audio dan kedudukan media terakhir untuk folder semasa.
 - **Main Semua** — mengimbas folder semasa dan subfolder, kemudian menambah semua fail audio yang ditemui ke baris gilir pemain baru.
-- **Kocok Semua** — seperti Main Semua, tetapi mengocok fail sebelum menambahnya ke baris gilir pemain audio.
+- **Main semua secara rawak** — seperti Main Semua, tetapi mengocok fail sebelum menambahnya ke baris gilir pemain audio.
 
 ## Pilihan Folder
 
@@ -199,10 +199,10 @@ Apabila anda membuka folder, anda akan menemui set tindakan yang berguna dengan 
 
 - **Pilih** — aktifkan mod pemilihan fail. Ini membolehkan anda memilih satu atau lebih fail dalam folder dan melakukan tindakan pada keseluruhan pilihan.
 - **Folder Baru** — cipta folder baru dalam folder semasa.
-- **Mengaktifkan mod luar talian** — hidupkan mod luar talian untuk folder semasa. Mod luar talian memantau folder secara aktif untuk perubahan.
+- **Aktifkan mod luar talian** — hidupkan mod luar talian untuk folder semasa. Mod luar talian memantau folder secara aktif untuk perubahan.
 - **Muat Naik Fail** — muat naik fail dari peranti anda ke folder dalam talian.
 - **Cari** — cari fail tertentu dalam folder semasa.
-- **Isih** — isih fail mengikut nama, saiz, tarikh diubah suai atau mengikut metadata.
+- **Susun** — isih fail mengikut nama, saiz, tarikh diubah suai atau mengikut metadata.
 - **Paparan Grid / Senarai** — tukar antara paparan jadual dan paparan lakaran kecil.
 
 ## Edit Fail Dalam Talian
@@ -211,7 +211,7 @@ Apabila anda perlu mengurus berbilang fail dalam storan awan anda, gunakan **Mod
 
 - **Aktifkan Mod Pilihan** — ketik butang **"..."** di sudut kanan atas dan pilih **Pilih**.
 - **Pilih Fail** — kotak semak muncul di sebelah setiap fail dan folder. Ketik untuk memilih satu atau beberapa item.
-- **Lakukan Tindakan** — setelah memilih fail atau folder, anda akan mempunyai akses ke Main Seterusnya, Main Kemudian, Tambah ke Perpustakaan Muzik, Tambah ke Senarai Main, Salin, Muat Naik, Pindahkan, Namakan Semula dan Padam.
+- **Lakukan Tindakan** — setelah memilih fail atau folder, anda akan mempunyai akses ke Main Seterusnya, Main Kemudian, Tambah ke perpustakaan, Tambah ke senarai main, Salin, Muat Naik, Pindahkan, Namakan Semula dan Padam.
 
 ## Tindakan Fail
 
@@ -219,11 +219,11 @@ Ketik ikon **"..."** berhampiran tajuk fail untuk mendedahkan menu tindakannya:
 
 - **Main Seterusnya** — sisipkan fail di bahagian atas baris gilir pemain, supaya ia dimainkan selepas trek semasa.
 - **Main Kemudian** — tambahkan fail ke bahagian bawah baris gilir pemain.
-- **Tambah ke Perpustakaan Muzik** — masukkan fail ke dalam perpustakaan muzik anda, dianjurkan mengikut artis, album, genre atau penggubah.
-- **Tambah ke Senarai Main** — tambahkan fail ke senarai main sedia ada atau cipta yang baru.
+- **Tambah ke perpustakaan** — masukkan fail ke dalam perpustakaan muzik anda, dianjurkan mengikut artis, album, genre atau penggubah.
+- **Tambah ke senarai main** — tambahkan fail ke senarai main sedia ada atau cipta yang baru.
 - **Edit tag audio** — buka editor tag terbina dalam untuk mengubah suai metadata.
 - **Tambah ke Kegemaran** — tambahkan fail ke senarai kegemaran anda untuk akses pantas.
-- **Muat Turun** — muat turun fail atau folder ke peranti anda untuk kegunaan luar talian.
+- **Muat turun** — muat turun fail atau folder ke peranti anda untuk kegunaan luar talian.
 - **Namakan Semula** — namakannya semula fail terus pada storan jauh.
 - **Pindahkan** — pindahkan fail ke folder lain dalam storan awan anda.
 - **Buka Dalam** — eksport fail ke aplikasi lain yang serasi.
@@ -240,14 +240,14 @@ Untuk setiap folder dalam storan awan anda, pelbagai tindakan tersedia dengan me
 - **Main Semua** — gantikan baris gilir pemain semasa dengan setiap item dalam folder yang dipilih.
 - **Main Seterusnya** — tambahkan keseluruhan folder ke bahagian atas baris gilir pemain.
 - **Main Kemudian** — tambahkan kandungan folder ke bahagian bawah baris gilir pemain.
-- **Tambah ke Perpustakaan Muzik** — masukkan kandungan folder ke dalam perpustakaan muzik anda.
-- **Tambah ke Senarai Main** — tambahkan keseluruhan folder ke senarai main. Anda juga mempunyai pilihan untuk mencipta senarai main baru; namanya diisi secara automatik dari nama folder.
+- **Tambah ke perpustakaan** — masukkan kandungan folder ke dalam perpustakaan muzik anda.
+- **Tambah ke senarai main** — tambahkan keseluruhan folder ke senarai main. Anda juga mempunyai pilihan untuk mencipta senarai main baru; namanya diisi secara automatik dari nama folder.
 - **Tambah ke Kegemaran** — tambahkan folder ke kegemaran anda untuk akses pantas.
-- **Mengaktifkan mod luar talian** — melampaui muat turun mudah, ini memantau folder secara berterusan untuk fail baru dan memuat turunnya secara automatik apabila ia muncul dalam talian.
-- **Muat Turun** — muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
+- **Aktifkan mod luar talian** — melampaui muat turun mudah, ini memantau folder secara berterusan untuk fail baru dan memuat turunnya secara automatik apabila ia muncul dalam talian.
+- **Muat turun** — muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
 - **Namakan Semula** — namakannya semula folder terus pada storan jauh.
 - **Pindahkan** — pindahkan folder ke lokasi lain dalam storan awan anda.
-- **Arkib (ZIP)** — bundel kandungan folder ke dalam satu fail ZIP (ciri Premium).
+- **Tambah ke arkib** — bundel kandungan folder ke dalam satu fail ZIP (ciri Premium).
 - **Padam** — alih keluar folder dan kandungannya secara kekal dari storan awan anda. **Tindakan ini tidak boleh dibatalkan.**
 
 ## Akses Pantas

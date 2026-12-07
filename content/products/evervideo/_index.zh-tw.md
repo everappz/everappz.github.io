@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo 是一款適用於 iPhone 和 Mac 的免費高畫質影片播放器，由西班牙軟體公司 Everappz 開發。Evervideo 可以播放幾乎所有影片格式，包括 MKV、AVI、MP4、MOV、FLV、WMV、WEBM、M4V、TS 和 3GP，無需格式轉換。該應用程式具有 360 度和 VR 影片播放、子母畫面模式、帶有 50 多種預設的影片和音訊等化器、對 SRT、SSA 和 ASS 格式的字幕支援，以及播放速度控制功能。Evervideo 連接到雲端儲存服務，包括 iCloud Drive、Google Drive、Dropbox、OneDrive 和 MEGA，讓使用者可以直接從雲端串流影片或下載影片以供離線觀看。該應用程式還支援透過 SMB、WebDAV 和 DLNA 協定進行區域網路串流、透過 Lightning 或 USB-C 轉接器播放 USB 隨身碟中的影片，以及從電腦進行 Wi-Fi 檔案傳輸。其他功能包括帶播放清單的媒體庫、AirPlay 和 Chromecast 投放以及內建檔案管理員。Evervideo 可在 App Store 免費下載，提供可選的應用程式內購買，包括每月訂閱 $2.99、每年訂閱 $14.99 或一次性終身購買 $29.99。
+Evervideo 是一款適用於 iPhone 和 Mac 的免費高畫質影片播放器，由西班牙軟體公司 Everappz 開發。Evervideo 可以播放幾乎所有影片格式，包括 MKV、AVI、MP4、MOV、FLV、WMV、WEBM、M4V、TS 和 3GP，無需格式轉換。該應用程式具有 360 度和 VR 影片播放、子母畫面模式、帶有 50 多種預設的影片和音訊等化器、對 SRT、SSA 和 ASS 格式的字幕支援，以及播放速度控制功能。Evervideo 連接到雲端儲存服務，包括 iCloud Drive、Google Drive、Dropbox、OneDrive 和 MEGA，讓使用者可以直接從雲端串流影片或下載影片以供離線觀看。該應用程式還支援透過 SMB、WebDAV 和 DLNA 協定進行區域網路串流、透過 Lightning 或 USB-C 轉接器播放 USB 隨身碟中的影片，以及從電腦進行 Wi-Fi 檔案傳輸。其他功能包括帶播放清單的媒體庫、AirPlay 和 Chromecast 投放以及內建檔案管理器。Evervideo 可在 App Store 免費下載，提供可選的應用程式內購買，包括每月訂閱 $2.99、每年訂閱 $14.99 或一次性終身購買 $29.99。
 {{% /ls-sr-only %}}
 
 
@@ -46,7 +46,7 @@ Evervideo
 
 <div class="hx:mb-12">
 {{< ls-hero-centered-subtitle >}}
-<strong>高畫質影片播放器與串流工具 適用於您的 iPhone 與 MAC</strong>
+<strong>高畫質影片播放器與串流工具 適用於你的 iPhone 與 MAC</strong>
 {{< /ls-hero-centered-subtitle >}}
 </div>
 
@@ -54,7 +54,7 @@ Evervideo
 <div class="hx:mb-6">
 {{< ls-hero-paragraph >}}
 • 以所有格式觀看 360° 和高畫質影片<br>
-• 從 iCloud、Google Drive、Dropbox、NAS 或您的電腦串流播放<br>
+• 從 iCloud、Google Drive、Dropbox、NAS 或你的電腦串流播放<br>
 • 下載影片以隨時隨地離線觀看<br>
 • 啟用字幕，使用影片等化器，並使用播放清單整理影片
 {{< /ls-hero-paragraph >}}
@@ -88,14 +88,14 @@ Evervideo
 
   {{< ls-glass-feature-card
     title="音訊與影片等化器"
-    subtitle=`透過調整低音、音調、亮度、伽瑪、飽和度、對比度等自訂影片的畫面和聲音效果，提供 50+ 影片預設和 20+ 音訊預設可選，或建立您自己的預設。`
+    subtitle=`透過調整低音、音調、亮度、伽瑪、飽和度、對比度等自訂影片的畫面和聲音效果，提供 50+ 影片預設和 20+ 音訊預設可選，或建立你自己的預設。`
     icon="adjustments"
     style="background: radial-gradient(circle at 50% 80%, rgba(255,255,0,0.15), rgba(17,24,39,0));" 
   >}}
 
   {{< ls-glass-feature-card
     title="子母畫面"
-    subtitle=`子母畫面（PiP）讓您在使用其他應用程式時繼續在小浮動視窗中觀看影片，完全支援 MKV、AVI、MP4 和 MOV 等所有主要格式，佇列中影片無縫切換，自動更新播放進度，字幕始終可見。`
+    subtitle=`子母畫面（PiP）讓你在使用其他應用程式時繼續在小浮動視窗中觀看影片，完全支援 MKV、AVI、MP4 和 MOV 等所有主要格式，佇列中影片無縫切換，自動更新播放進度，字幕始終可見。`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -109,7 +109,7 @@ Evervideo
 
   {{< ls-glass-feature-card
     title="無縫串流與雲端連線"
-    subtitle=`直接從 Mac、PC、NAS、USB 隨身碟或雲端儲存串流影片，並使用 Wi-Fi Drive 或 iTunes 檔案共享傳輸媒體檔案。透過 Synology Drive、WD My Cloud Home 和類似 NAS 裝置，隨時隨地存取您的完整影片庫，即使是遠端存取。`
+    subtitle=`直接從 Mac、PC、NAS、USB 隨身碟或雲端儲存串流影片，並使用 Wi-Fi Drive 或 iTunes 檔案共享傳輸媒體檔案。透過 Synology Drive、WD My Cloud Home 和類似 NAS 裝置，隨時隨地存取你的完整影片庫，即使是遠端存取。`
     icon="cloud"
     style="background: radial-gradient(circle at 50% 80%, rgba(168,85,247,0.15), rgba(17,24,39,0));" 
   >}}
@@ -132,19 +132,19 @@ Evervideo
 
 {{< ls-feature-card title="播放所有影片和音訊格式" subtitle="無需轉換檔案即可觀看媒體。Evervideo 支援所有主要格式，包括 MKV、AVI、MP4、MOV、FLAC、MP3、AAC、OGG、WAV、WMV 等。" icon="film">}}
 
-{{< ls-feature-card title="離線模式" subtitle="下載影片、專輯和播放清單以在無網路連線時觀看。隨身攜帶您的完整影片收藏。" icon="download">}}
+{{< ls-feature-card title="離線模式" subtitle="下載影片、專輯和播放清單以在無網路連線時觀看。隨身攜帶你的完整影片收藏。" icon="download">}}
 
 {{< ls-feature-card title="360° 影片與 VR 模式" subtitle="以有趣且簡單的方式觀看 360° 和 VR 影片。移動手機即可環顧四周，或戴上 VR 頭戴裝置感受身歷其境。" icon="video-camera">}}
 
 {{< ls-feature-card title="子母畫面" subtitle="在使用其他應用程式時繼續在小浮動視窗中觀看影片。同時控制播放和檢視字幕——非常適合多工處理。" icon="duplicate">}}
 
-{{< ls-feature-card title="影片與音訊等化器" subtitle="自訂影片的畫面和聲音效果。調整低音、音調、亮度、伽瑪、飽和度、對比度等。從 50+ 影片預設和 20+ 音訊預設中選擇，或建立您自己的。" icon="adjustments">}}
+{{< ls-feature-card title="影片與音訊等化器" subtitle="自訂影片的畫面和聲音效果。調整低音、音調、亮度、伽瑪、飽和度、對比度等。從 50+ 影片預設和 20+ 音訊預設中選擇，或建立你自己的。" icon="adjustments">}}
 
 {{< ls-feature-card title="字幕" subtitle="檢視內嵌字幕，選擇字幕軌道編號，即使在子母畫面模式下也能享受完整的字幕支援。" icon="annotation" >}}
 
 {{< ls-feature-card title="直接從雲端播放" subtitle="直接從雲端儲存觀看影片而不佔用裝置空間。支援 iCloud Drive、Google Drive、Dropbox、OneDrive、MEGA、Synology Drive、pCloud 等。" icon="cloud">}}
 
-{{< ls-feature-card title="連接電腦 / NAS" subtitle="透過 SMB、WebDAV 或 DLNA 輕鬆連接您的 NAS、Mac 或 PC 到家庭網路。支援 Synology Drive 和 WD MyCloud Home 的遠端存取。透過 Wi-Fi 或 iTunes 檔案共享將媒體檔案傳輸到您的裝置。" icon="desktop-computer">}}
+{{< ls-feature-card title="連接電腦 / NAS" subtitle="透過 SMB、WebDAV 或 DLNA 輕鬆連接你的 NAS、Mac 或 PC 到家庭網路。支援 Synology Drive 和 WD MyCloud Home 的遠端存取。透過 Wi-Fi 或 iTunes 檔案共享將媒體檔案傳輸到你的裝置。" icon="desktop-computer">}}
 
 {{< ls-feature-card title="媒體庫" subtitle="按專輯、類型或時長整理。自動與雲端變更同步。建立、編輯和匯出附自訂排序的 M3U 播放清單。" icon="library" >}}
 
@@ -152,11 +152,11 @@ Evervideo
 
 {{< ls-feature-card title="AirPlay 與 Chromecast" subtitle="透過串流到 Apple TV、Chromecast 或任何相容的外部顯示器，在更大的螢幕上播放影片。" icon="device-mobile">}}
 
-{{< ls-feature-card title="從 Files 與資料庫匯入" subtitle="直接從 Files 應用程式、Photos 或您的 iTunes 資料庫匯入影片。在一個有組織的媒體庫中存取您所有的本機和雲端內容。" icon="database">}}
+{{< ls-feature-card title="從 Files 與資料庫匯入" subtitle="直接從 Files 應用程式、Photos 或你的 iTunes 資料庫匯入影片。在一個有組織的媒體庫中存取你所有的本機和雲端內容。" icon="database">}}
 
-{{< ls-feature-card title="檔案管理員" subtitle="直接在應用程式內移動、重新命名、刪除和整理檔案。" icon="folder">}}
+{{< ls-feature-card title="檔案管理器" subtitle="直接在應用程式內移動、重新命名、刪除和整理檔案。" icon="folder">}}
 
-{{< ls-feature-card title="個人化" subtitle="根據您的偏好自訂應用程式。選擇佈景主題，顯示或隱藏功能，並根據需要調整介面。" icon="sun">}}
+{{< ls-feature-card title="個人化" subtitle="根據你的偏好自訂應用程式。選擇佈景主題，顯示或隱藏功能，並根據需要調整介面。" icon="sun">}}
 
 {{< ls-feature-card title="智慧搜尋" subtitle="使用關鍵字或篩選器快速尋找媒體庫中的影片、專輯或播放清單。" icon="search" >}}
 
@@ -225,7 +225,7 @@ Evervideo
 
   {{< ls-design-feature-card 
     image="/products/evervideo/screenshots/2880x1800/9.png"  
-    title="檔案管理員" 
+    title="檔案管理器" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="在應用程式內輕鬆整理、移動、重新命名和刪除媒體檔案和資料夾。" 
@@ -263,7 +263,7 @@ Evervideo
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center">
   {{< ls-info-paragraph border="true" >}}
-   <strong>家人共享</strong>：所有購買和訂閱均支援家人共享，讓您與家人共享 Premium 存取權限。<br><strong>通用存取</strong>：終身和訂閱方案透過 iCloud 同步在 iOS 和 Mac 裝置之間共享。<br><strong>價格</strong>：價格以美元顯示，適用於美國地區。最終價格可能因您所在地區而異。  
+   <strong>家人共享</strong>：所有購買和訂閱均支援家人共享，讓你與家人共享 Premium 存取權限。<br><strong>通用存取</strong>：終身和訂閱方案透過 iCloud 同步在 iOS 和 Mac 裝置之間共享。<br><strong>價格</strong>：價格以美元顯示，適用於美國地區。最終價格可能因你所在地區而異。  
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -284,8 +284,8 @@ Evervideo
 <div class="hx:w-full">
 
 {{% ls-details title="Evervideo 是如何運作的？" closed="true" %}}
-Evervideo 是一款高畫質影片播放器，讓您像管理一般檔案一樣管理影片。<br>
-您可以將整個影片收藏上傳到 Dropbox、OneDrive、iCloud 或個人 NAS 等雲端服務，並直接從雲端播放影片，擁有完全控制權。<br><br>
+Evervideo 是一款高畫質影片播放器，讓你像管理一般檔案一樣管理影片。<br>
+你可以將整個影片收藏上傳到 Dropbox、OneDrive、iCloud 或個人 NAS 等雲端服務，並直接從雲端播放影片，擁有完全控制權。<br><br>
 無需 iTunes 同步——像處理任何檔案一樣從 PC 或 Mac 上傳即可。<br>
 要離線觀看，請使用內建下載管理員將影片儲存到裝置。<br><br>
 
@@ -297,11 +297,11 @@ Evervideo 是一款高畫質影片播放器，讓您像管理一般檔案一樣�
 
 {{% ls-details title="Evervideo 免費嗎？" closed="true" %}}
 Evervideo 可免費使用，但有一些限制，升級到 Premium 版本即可解除這些限制。<br>
-您可以選擇一次性終身購買或兩種訂閱選項（月費或年費）。價格可能因地區而異。<br><br>
+你可以選擇一次性終身購買或兩種訂閱選項（月費或年費）。價格可能因地區而異。<br><br>
 
-所有方案均啟用家人共享，因此您可以與家人共享 Premium 版本。<br><br>
+所有方案均啟用家人共享，因此你可以與家人共享 Premium 版本。<br><br>
 
-Premium 購買和訂閱透過 iCloud 在 iOS 和 Mac 之間共享。要同步您的購買，請確保 iCloud 已啟用，在 iOS 裝置上開啟應用程式，然後等待一分鐘完成同步。<br><br>
+Premium 購買和訂閱透過 iCloud 在 iOS 和 Mac 之間共享。要同步你的購買，請確保 iCloud 已啟用，在 iOS 裝置上開啟應用程式，然後等待一分鐘完成同步。<br><br>
 
 [了解更多關於 Evervideo 和 Evervideo Premium 的差異](/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/)
 {{% /ls-details %}}
@@ -315,65 +315,65 @@ Premium 購買和訂閱透過 iCloud 在 iOS 和 Mac 之間共享。要同步您
 點擊裝置主畫面上的圖示啟動 Evervideo。<br><br>
 
 **連接雲端服務**<br>
-• 開啟 **Files** 標籤。<br>
-• 從選單中選擇 **Connect to cloud storage**。<br>
+• 開啟 **檔案** 標籤。<br>
+• 從選單中選擇 **連接雲端儲存空間**。<br>
 • 從清單中選擇所需的雲端儲存服務。<br>
-• 輸入登入憑證並點擊 **Done**。<br><br>
+• 輸入登入憑證並點擊 **完成**。<br><br>
 
 **匯入裝置上的檔案**<br>
-您可以從裝置、外部 USB 隨身碟、個人電腦或 NAS 匯入檔案。<br>
-• 開啟 **Files** 標籤。<br>
-• 從 **Files on this device** 選單中點擊 **Open the files...** 或 **Open the folders...**。<br>
+你可以從裝置、外部 USB 隨身碟、個人電腦或 NAS 匯入檔案。<br>
+• 開啟 **檔案** 標籤。<br>
+• 從 **此裝置上的檔案** 選單中點擊 **開啟檔案...** 或 **開啟資料夾...**。<br>
 • 選擇裝置上的檔案或資料夾。<br>
 • 點擊 **Open** 將檔案匯入應用程式。<br><br>
 
 **新增影片**<br>
-您有兩種方式將影片新增到 Evervideo：手動新增或自動同步。<br><br>
+你有兩種方式將影片新增到 Evervideo：手動新增或自動同步。<br><br>
 
 **手動新增**<br>
-• 開啟 **Library** 區段。<br>
-• 點擊 **Add** 或類似選單項目。<br>
+• 開啟 **資料庫** 區段。<br>
+• 點擊 **新增** 或類似選單項目。<br>
 • 從已連接的雲端儲存服務或本機檔案中選擇資料夾/檔案。<br>
-• Evervideo 建立指向您曲目的連結，保留原始檔案位置。<br>
+• Evervideo 建立指向你曲目的連結，保留原始檔案位置。<br>
 • 要離線可用，請使用內建下載管理員或啟用離線模式。<br><br>
 
 **自動同步**<br>
-• 前往 **Settings** -> **Library**。<br>
-• 選擇 **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** 啟用自動同步。<br>
-• 應用程式掃描選定的資料夾，識別媒體檔案，並將其整合到您的資料庫中。<br><br>
+• 前往 **設定** -> **資料庫**。<br>
+• 選擇 **雲端儲存空間掃描** -> **已選取的資料夾** 啟用自動同步。<br>
+• 應用程式掃描選定的資料夾，識別媒體檔案，並將其整合到你的資料庫中。<br><br>
 
-**瀏覽您的影片庫**<br>
+**瀏覽你的影片庫**<br>
 • 按來源類型和中繼資料標籤整理。<br>
 • 篩選器：線上檔案、離線檔案等。<br>
 • 分類：所有影片、專輯、演出者、類型等。<br>
-• 使用 **Search** 快速尋找媒體曲目。<br><br>
+• 使用 **搜尋** 快速尋找媒體曲目。<br><br>
 
 **自訂設定**<br>
-• 點擊三個點按鈕存取 **More actions** 和 **Settings**。<br>
+• 點擊三個點按鈕存取 **更多操作** 和 **設定**。<br>
 • 調整中繼資料同步、個人化、播放清單、最近播放和收藏。<br><br>
 
-**享受您的影片**<br>
-影片整理好後，使用頂部工具列進行快速操作，如 **Search**、**Play All**、**Shuffle** 和 **Continue Playback**。<br><br>
+**享受你的影片**<br>
+影片整理好後，使用頂部工具列進行快速操作，如 **搜尋**、**播放全部**、**全部隨機播放** 和 **繼續播放**。<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo 安全嗎？" closed="true" %}}
-Evervideo 僅使用官方 SDK 和安全連線與已連接的雲端服務互動。您的使用者名稱和密碼不會被應用程式存取。從應用程式到雲端服務的所有請求都經過加密。<br>
-當您輸入使用者名稱和密碼時，應用程式會顯示由雲端服務提供商提供的官方授權頁面，整個授權過程在應用程式外部完成。雲端服務提供商在成功授權後向應用程式發送 auth-token，該權杖用於進行 API 呼叫。<br><br>
+Evervideo 僅使用官方 SDK 和安全連線與已連接的雲端服務互動。你的使用者名稱和密碼不會被應用程式存取。從應用程式到雲端服務的所有請求都經過加密。<br>
+當你輸入使用者名稱和密碼時，應用程式會顯示由雲端服務提供商提供的官方授權頁面，整個授權過程在應用程式外部完成。雲端服務提供商在成功授權後向應用程式發送 auth-token，該權杖用於進行 API 呼叫。<br><br>
 
-Auth-token 是一個數位金鑰，允許第三方應用程式與雲端儲存互動。Auth-token 儲存在裝置上名為 Keychain 的安全系統儲存中。您可以從已連接的雲端服務下載檔案到裝置，這些檔案將放置在應用程式的「Documents」目錄中。您可以隨時使用內建檔案管理員刪除這些檔案。<br>
-應用程式不會共享已連接雲端帳戶的任何資訊。您可以隨時透過在網頁瀏覽器中開啟帳戶設定頁面來撤銷對雲端帳戶的存取權限。<br><br>
+Auth-token 是一個數位金鑰，允許第三方應用程式與雲端儲存互動。Auth-token 儲存在裝置上名為 Keychain 的安全系統儲存中。你可以從已連接的雲端服務下載檔案到裝置，這些檔案將放置在應用程式的「文件」目錄中。你可以隨時使用內建檔案管理器刪除這些檔案。<br>
+應用程式不會共享已連接雲端帳戶的任何資訊。你可以隨時透過在網頁瀏覽器中開啟帳戶設定頁面來撤銷對雲端帳戶的存取權限。<br><br>
 
-要撤銷 auth-token，請在網頁瀏覽器中登入您的帳戶並導覽到設定頁面。在那裡您可以找到所有連接到雲端帳戶的第三方應用程式，如果不想再使用某個應用程式，可以將其刪除。<br><br>
+要撤銷 auth-token，請在網頁瀏覽器中登入你的帳戶並導覽到設定頁面。在那裡你可以找到所有連接到雲端帳戶的第三方應用程式，如果不想再使用某個應用程式，可以將其刪除。<br><br>
 
-您也可以在應用程式中中斷已連接的雲端帳戶，auth-token 也將從裝置中刪除。如果您從裝置中刪除應用程式，所有下載的資料和存取權杖也將被刪除。<br><br>
+你也可以在應用程式中中斷已連接的雲端帳戶，auth-token 也將從裝置中刪除。如果你從裝置中刪除應用程式，所有下載的資料和存取權杖也將被刪除。<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="如何在 Evervideo 中建立播放清單？" closed="true" %}}
-- 開啟 Playlists 區段。<br>
-- 點擊右上角的「+」按鈕或「...」按鈕，選擇「New Playlist。」<br>
-- 輸入播放清單名稱並點擊「Save。」「Add Media Files」對話框將出現。<br>
+- 開啟 播放列表 區段。<br>
+- 點擊右上角的「+」按鈕或「...」按鈕，選擇「新播放列表」。<br>
+- 輸入播放清單名稱並點擊「儲存」。「新增檔案」對話框將出現。<br>
 - 選擇要新增到播放清單的曲目。<br><br>
 
 {{% /ls-details %}}
@@ -385,64 +385,64 @@ Auth-token 是一個數位金鑰，允許第三方應用程式與雲端儲存互
 
 {{% ls-details title="如何在 Evervideo 中啟用離線模式？" closed="true" %}}
 - 連接雲端儲存：<br>
- • 前往「Files」標籤。<br>
- • 選擇「Connect to cloud storage」並按照提示連接所需服務。<br><br>
+ • 前往「檔案」標籤。<br>
+ • 選擇「連接雲端儲存空間」並按照提示連接所需服務。<br><br>
 
 - 導覽到媒體檔案資料夾：<br>
  • 開啟已連接的雲端儲存服務並找到媒體資料夾。<br><br>
 
 - 啟用離線模式：<br>
- • 點擊資料夾名稱旁的「More actions」按鈕。<br>
- • 選擇「Enable offline mode。」<br><br>
+ • 點擊資料夾名稱旁的「更多操作」按鈕。<br>
+ • 選擇「啟用離線模式」。<br><br>
 
 - 下載內容：<br>
- • 選定的資料夾及其所有內容將下載到「Files」>「Offline folders。」<br><br>
+ • 選定的資料夾及其所有內容將下載到「檔案」>「離線資料夾」。<br><br>
 
 - 自動更新：<br>
  • 應用程式將持續掃描變更。新增到線上資料夾的新檔案將自動下載。<br><br>
 
 - 設定掃描間隔：<br>
- • 前往「Settings」>「File manager」>「Offline folders」>「Time interval」設定掃描頻率。<br><br>
+ • 前往「設定」>「檔案管理器」>「離線資料夾同步間隔」設定掃描頻率。<br><br>
 
 - 手動同步：<br>
- • 要手動同步，前往「Settings」>「File manager」>「Offline folders」>「Synchronized offline folders。」<br>
- • 點擊「More actions」並選擇「Start synchronization。」<br><br>
+ • 要手動同步，前往「設定」>「檔案管理器」>「離線資料夾」>「已同步的離線資料夾」。<br>
+ • 點擊「更多操作」並選擇「開始同步」。<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="如何在 iPhone 上播放本機下載的影片？" closed="true" %}}
-安裝應用程式後，開啟「Files」畫面並向下捲動到「Files on this iPhone」區段。從那裡，如果需要選擇多個檔案，選擇「Open files...」，如果想選擇媒體資料夾，選擇「Open folder...」。應用程式將掃描資料夾內容，所有找到的媒體檔案將被選取。導覽到您的媒體資料夾，點擊「Open」確認選擇，檔案將被新增到播放佇列。這些檔案將直接從選定位置播放，不會被複製到應用程式套件中。<br><br>
+安裝應用程式後，開啟「檔案」畫面並向下捲動到「此 iPhone 上的檔案」區段。從那裡，如果需要選擇多個檔案，選擇「開啟檔案...」，如果想選擇媒體資料夾，選擇「開啟資料夾...」。應用程式將掃描資料夾內容，所有找到的媒體檔案將被選取。導覽到你的媒體資料夾，點擊「Open」確認選擇，檔案將被新增到播放佇列。這些檔案將直接從選定位置播放，不會被複製到應用程式套件中。<br><br>
 
 **將資料夾新增到收藏以快速存取**<br>
-透過將裝置上的資料夾新增到收藏來簡化流程。這樣，您無需每次想播放音樂時都重複這些步驟。開啟「Files」畫面，捲動到「Quick Access」區段，點擊「Favorites」存取「Favorite Files」畫面。點擊右上角的更多操作按鈕（三個點），選擇「Add Folder。」導覽到所需資料夾並點擊「Open」確認。您的資料夾將新增到「Favorite Files」，提供快速存取媒體檔案的途徑。<br><br>
+透過將裝置上的資料夾新增到收藏來簡化流程。這樣，你無需每次想播放音樂時都重複這些步驟。開啟「檔案」畫面，捲動到「快速存取」區段，點擊「最愛項目」存取「最愛的檔案」畫面。點擊右上角的更多操作按鈕（三個點），選擇「新增資料夾」。導覽到所需資料夾並點擊「Open」確認。你的資料夾將新增到「最愛的檔案」，提供快速存取媒體檔案的途徑。<br><br>
 
 **將本機檔案匯入到資料庫**<br>
-如果您希望在資料庫中整理本機檔案，開啟「Library」畫面，點擊右上角的三個點按鈕，選擇「+ Add media files」。選擇「Files on this device」選單項目，然後點擊「Open Files...」。選擇要新增的檔案並點擊「Open」確認。應用程式將掃描選定的檔案並將其新增到資料庫中，按中繼資料整理。<br><br>
+如果你希望在資料庫中整理本機檔案，開啟「資料庫」畫面，點擊右上角的三個點按鈕，選擇「+ 新增多媒體檔案」。選擇「此裝置上的檔案」選單項目，然後點擊「開啟檔案...」。選擇要新增的檔案並點擊「Open」確認。應用程式將掃描選定的檔案並將其新增到資料庫中，按中繼資料整理。<br><br>
 
 **將本機檔案新增到播放清單**<br>
-要將本機檔案新增到播放清單，開啟「Playlists」畫面，點擊右上角的更多按鈕。選擇「+ New Playlist」，輸入新播放清單的名稱，在下一個畫面中選擇「Files on this device」選項並點擊「Open Files...」。選擇要新增的媒體檔案並點擊「Open」確認。檔案將新增到播放清單中，您可以使用更多按鈕變更曲目順序和執行其他操作。<br><br>
+要將本機檔案新增到播放清單，開啟「播放列表」畫面，點擊右上角的更多按鈕。選擇「+ 新播放列表」，輸入新播放清單的名稱，在下一個畫面中選擇「此裝置上的檔案」選項並點擊「開啟檔案...」。選擇要新增的媒體檔案並點擊「Open」確認。檔案將新增到播放清單中，你可以使用更多按鈕變更曲目順序和執行其他操作。<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="如何從上次停止的地方繼續播放清單？" closed="true" %}}
-首先，確保在 Settings > Media Player > General 中啟用了「Save Media Player State」。當您切換到另一個播放清單並返回時，您將在專輯封面下方的頂部工具列上看到四個操作：「Search」、「Continue Playback」、「Play All」和「Shuffle All」。點擊「Continue Playback」從上次儲存的狀態和媒體位置繼續播放清單。
+首先，確保在 設定 > 多媒體播放器 > 一般 中啟用了「儲存播放佇列」。當你切換到另一個播放清單並返回時，你將在專輯封面下方的頂部工具列上看到四個操作：「搜尋」、「繼續播放」、「播放全部」和「全部隨機播放」。點擊「繼續播放」從上次儲存的狀態和媒體位置繼續播放清單。
 {{% /ls-details %}}
 
 {{% ls-details title="如何從電腦傳輸影片到 Evervideo？" closed="true" %}}
-您可以使用 SMB、WebDAV 或 DLNA 協定連接電腦或個人 NAS。或者，使用 iTunes 檔案共享傳輸媒體檔案。<br><br>
+你可以使用 SMB、WebDAV 或 DLNA 協定連接電腦或個人 NAS。或者，使用 iTunes 檔案共享傳輸媒體檔案。<br><br>
 
-要使用 SMB 協定連接電腦，點擊「Files」「Connect to cloud storage」→ SMB。在 URL 欄位中輸入電腦 IP 位址和共享資料夾名稱，格式為 smb://computer-ip-address/shared-folder-name，輸入使用者名稱和密碼並點擊「Done」。如果連線成功，您將在「Cloud storage」區段看到已連接的儲存空間。<br><br>
+要使用 SMB 協定連接電腦，點擊「檔案」「連接雲端儲存空間」→ SMB。在 URL 欄位中輸入電腦 IP 位址和共享資料夾名稱，格式為 smb://computer-ip-address/shared-folder-name，輸入使用者名稱和密碼並點擊「完成」。如果連線成功，你將在「雲端儲存」區段看到已連接的儲存空間。<br><br>
 
 完整教學請造訪：<br>
 [使用 SMB 協定從電腦傳輸檔案到 iPhone](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 對於 WebDAV 協定，所有步驟相同，只是 URL 欄位不同。URL 格式應為 http://server-name 或 https://server-name（如果伺服器支援 SSL）。<br><br>
 
-Wi-Fi Drive 是一種熱門技術，允許您使用桌面瀏覽器無線地將檔案從電腦傳輸到 iOS 裝置。要使用此功能，您的裝置和電腦需要連接到同一 Wi-Fi 網路。開啟「Files」→「Computer」→「Connect using Wi-Fi」並啟用伺服器。然後開啟桌面瀏覽器並輸入應用程式中的 URL。您可以從電腦拖放檔案到開啟的網頁，檔案將出現在裝置上。<br>
+Wi-Fi Drive 是一種熱門技術，允許你使用桌面瀏覽器無線地將檔案從電腦傳輸到 iOS 裝置。要使用此功能，你的裝置和電腦需要連接到同一 Wi-Fi 網路。開啟「檔案」→「電腦」→「使用 Wi-Fi 連接」並啟用伺服器。然後開啟桌面瀏覽器並輸入應用程式中的 URL。你可以從電腦拖放檔案到開啟的網頁，檔案將出現在裝置上。<br>
 更詳細的教學請造訪：<br>
 [如何使用 WiFi-Drive 從電腦無線傳輸檔案到 iPhone](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
-iTunes 檔案共享是另一種技術，允許您使用 iTunes 和 Lightning 連接線從電腦傳輸檔案到裝置。只需使用連接線將裝置連接到電腦並執行 iTunes。開啟 iTunes →「Applications section」→ 找到 Evervideo。點擊應用程式圖示檢視共享資料夾。從電腦複製檔案到裝置上的共享資料夾。<br><br>
+iTunes 檔案共享是另一種技術，允許你使用 iTunes 和 Lightning 連接線從電腦傳輸檔案到裝置。只需使用連接線將裝置連接到電腦並執行 iTunes。開啟 iTunes →「Applications section」→ 找到 Evervideo。點擊應用程式圖示檢視共享資料夾。從電腦複製檔案到裝置上的共享資料夾。<br><br>
 
 詳細說明請造訪：<br>
 [如何在 iPhone 上播放本機檔案（iTunes 檔案）](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
@@ -450,20 +450,20 @@ iTunes 檔案共享是另一種技術，允許您使用 iTunes 和 Lightning 連
 {{% /ls-details %}}
 
 {{% ls-details title="如何下載影片？" closed="true" %}}
-在下載影片並離線觀看之前，您需要連接雲端儲存。<br>
-只需開啟「Files」畫面並連接您的雲端儲存。<br>
-新增後，您可以從雲端下載影片。<br><br>
+在下載影片並離線觀看之前，你需要連接雲端儲存。<br>
+只需開啟「檔案」畫面並連接你的雲端儲存。<br>
+新增後，你可以從雲端下載影片。<br><br>
 
 **從雲端下載影片**<br>
 – 開啟已連接的雲端儲存。<br>
 – 導覽到要下載的資料夾內部。<br>
-– 點擊右上角的更多操作按鈕「...」，選擇「Select」選單項目。<br>
-– 選擇要下載的檔案並點擊「Download」按鈕。<br><br>
+– 點擊右上角的更多操作按鈕「...」，選擇「選擇」選單項目。<br>
+– 選擇要下載的檔案並點擊「下載」按鈕。<br><br>
 
 **為演出者/播放清單/專輯啟用離線模式**<br>
-– 開啟 Artists/Albums/Playlists 畫面<br>
-– 點擊「Offline mode」核取方塊<br>
-– 離線的演出者/專輯/播放清單將出現在「Files」->「Offline folders」區段。<br><br>
+– 開啟 藝術家/專輯/播放列表 畫面<br>
+– 點擊「離線模式」核取方塊<br>
+– 離線的演出者/專輯/播放清單將出現在「檔案」->「離線資料夾」區段。<br><br>
 
 {{% /ls-details %}}
 
@@ -477,19 +477,19 @@ iTunes 檔案共享是另一種技術，允許您使用 iTunes 和 Lightning 連
 是的，Evervideo 支援使用 **SMB**、**WebDAV** 和 **DLNA** 協定連接 NAS。<br><br>
 
 **使用 SMB 協定連接 NAS：**<br>
-• 點擊 **Files** -> **"Connect to cloud storage" → SMB**。<br>
+• 點擊 **檔案** -> **"連接雲端儲存空間" → SMB**。<br>
 • 輸入 NAS 伺服器 IP 位址和共享資料夾名稱，格式為：`smb://your-ip/shared-folder`<br>
-• 選擇協定版本：**Auto**、**SMB1** 或 **SMB2**。<br>
+• 選擇協定版本：**自動**、**SMB1** 或 **SMB2**。<br>
 • 輸入使用者名稱和密碼（如果需要）。<br>
-• 點擊 **"Done"**。<br><br>
+• 點擊 **"完成"**。<br><br>
 
-如果連線成功，您將在 **Cloud storage** 區段看到您的 NAS。<br><br>
+如果連線成功，你將在 **雲端儲存** 區段看到你的 NAS。<br><br>
 
 **透過 WebDAV 協定連接：**<br>
 • 步驟與 SMB 相同，但使用 WebDAV URL，如 `http://your-server-name` 或 `https://your-server-name`（使用 SSL 時）。<br><br>
 
 **透過 DLNA 串流：**<br>
-• 您可以透過啟用 Windows PC 的 DLNA 媒體伺服器從其串流。<br>
+• 你可以透過啟用 Windows PC 的 DLNA 媒體伺服器從其串流。<br>
 [閱讀 DLNA 設定指南](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br><br>
 
 **可用裝置區段：**<br>
@@ -502,12 +502,12 @@ iTunes 檔案共享是另一種技術，允許您使用 iTunes 和 Lightning 連
 
 **使用桌面瀏覽器無線傳輸**<br>
 1. 啟動應用程式：開啟 Evervideo。<br>
-2. 透過 Wi-Fi 連接：前往 Files → "Computer" → "Connect via Wi-Fi"。<br>
+2. 透過 Wi-Fi 連接：前往 檔案 → "電腦" → "使用 Wi-Fi 連接"。<br>
 3.（選用）新增安全設定：根據需要輸入使用者名稱和密碼。<br>
-4. 啟動 Wi-Fi Drive：點擊「Start Wi-Fi Drive」並複製提供的 URL。<br>
+4. 啟動 Wi-Fi Drive：點擊「啟動Wi-Fi Drive」並複製提供的 URL。<br>
 5. 開啟瀏覽器（Safari、Chrome、Opera、Firefox 等）並輸入 URL。<br>
-6. 使用內建檔案管理員上傳、下載、重新命名或刪除檔案。您可以直接將檔案拖放到 iPhone。<br>
-7. 完成後，在 iPhone 上點擊「Stop Wi-Fi Drive」。<br><br>
+6. 使用內建檔案管理器上傳、下載、重新命名或刪除檔案。你可以直接將檔案拖放到 iPhone。<br>
+7. 完成後，在 iPhone 上點擊「停止Wi-Fi Drive」。<br><br>
 
 注意：確保 JavaScript 已啟用，並使用最新版本的瀏覽器以獲得最佳效能。<br><br>
 
@@ -553,7 +553,7 @@ iTunes 檔案共享是另一種技術，允許您使用 iTunes 和 Lightning 連
 
   {{< ls-feature-card icon="collection" title="播放清單" subtitle="為影片、音樂、影集或課程建立並整理播放清單,並匯入 M3U / M3U8 / CUE 檔案。" link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="媒體播放器" subtitle="控制播放、佇列、子母畫面、音訊與影片軌、主要與次要字幕以及音訊 + 影片等化器。" link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="媒體播放器" subtitle="控制播放、佇列、子母畫面、音訊與影片軌、內嵌與外部字幕以及音訊 + 影片等化器。" link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="設定" subtitle="自訂 Evervideo 的外觀、解碼器、等化器、字幕、小工具、語言、密碼、備份與效能設定。" link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

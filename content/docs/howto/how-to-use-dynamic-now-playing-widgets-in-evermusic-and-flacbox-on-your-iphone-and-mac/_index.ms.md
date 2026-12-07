@@ -51,7 +51,7 @@ Selepas menambahnya, widget akan dipaparkan pada skrin utama anda, membolehkan a
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_8544d74b82984c87af127deb6197c5b8~mv2.png" width="400" >}}
 
-Ketik butang **Kegemaran** untuk menambah trek ke kegemaran anda, atau gunakan butang **Penanda Buku** (tersedia pada widget besar) untuk mencipta penanda buku audio.
+Ketik butang **Kegemaran** untuk menambah trek ke kegemaran anda, atau gunakan butang **Penanda buku** (tersedia pada widget besar) untuk mencipta penanda buku audio.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_0ecaa9a53a494ed7aff75d8efc7a7627~mv2.png" width="400" >}}
 
@@ -61,7 +61,7 @@ Setiap kali anda mengetik butang **Penanda Buku Audio**, penanda buku baharu dic
 
 Untuk mengaktifkan penerusan main balik yang lancar:
 
-1. Dalam aplikasi, pergi ke **Tetapan > Audio Player > Umum** dan aktifkan **Simpan Keadaan Pemain Audio**.  
+1. Dalam aplikasi, pergi ke **Tetapan > Pemain audio > Umum** dan aktifkan **Simpan baris gilir main balik**. Untuk turut menyambung semula setiap fail dari titik tepat anda berhenti, aktifkan **Simpan kedudukan main balik**.  
 2. Dengan tetapan ini diaktifkan, jika aplikasi ditutup atau dinyahmuat, widget akan memaparkan butang main aktif. Mengetiknya akan membuka semula aplikasi di latar belakang dan meneruskan main balik dari kedudukan terakhir yang disimpan.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Pilih Kecil untuk main/jeda asas dan kegemaran. Pilih Sederhana jika anda mahuka
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menggunakan widget untuk meneruskan buku audio?" closed="true" %}}
-Ya. Aktifkan "Simpan Keadaan Pemain Audio" dalam Tetapan, dan widget akan meneruskan main balik dari kedudukan terakhir anda walaupun selepas aplikasi ditutup.
+Ya. Aktifkan "Simpan baris gilir main balik" dan "Simpan kedudukan main balik" dalam Tetapan > Pemain audio > Umum, dan widget akan meneruskan main balik dari kedudukan terakhir anda walaupun selepas aplikasi ditutup.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah widget tersedia pada iPad?" closed="true" %}}

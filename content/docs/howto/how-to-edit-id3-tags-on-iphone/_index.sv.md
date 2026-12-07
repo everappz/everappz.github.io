@@ -60,7 +60,7 @@ Vänta medan filen laddas ner till cachen och redigeringsskärmen visas.
 
 ## Redigera taggar  
 
-På skärmen "Taggredigerare" ändrar du metadatafält som Titel, Artist, Album, År, Kommentar, Spårnummer, Genre.   
+På skärmen "Redigerare för ljudtaggar" ändrar du metadatafält som Titel, Artist, Album, År, Kommentar, Spårnummer, Genre.   
 
 När du är klar med redigeringen trycker du på knappen "Spara" för att spara dina ändringar.
 
@@ -80,7 +80,7 @@ När du stänger taggredigeraren laddar appen automatiskt upp den redigerade lju
 
 Du kan redigera ljudtaggar för filer som lagras **direkt på din enhet** — utan att importera dem till appen.
 
-- **Gå till avsnittet "Lokala filer"**, scrolla sedan ner till **"Filer på denna enhet."**
+- **Gå till avsnittet "Lokala filer"**, scrolla sedan ner till **"Filer på den här enheten."**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Filer på denna enhet" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
@@ -139,7 +139,7 @@ Appen använder MusicBrainz-databasen — en av de mest omfattande taggdatabaser
 
 ### Sök albumomslag
 
-Använd metadata för att söka på webben efter rätt albumomslag. När det hittats sparar du bilden i dina **Foton** med systemets kontextmeny. Gå sedan tillbaka till taggredigeraren, tryck på kameraikonen, gå till **Fotobibliotek** och välj den sparade bilden. Appen ställer in den som omslag för din ljudfil. Du kan justera hur omslagsbilder skalas i appens inställningar.
+Använd metadata för att söka på webben efter rätt albumomslag. När det hittats sparar du bilden i dina **Foton** med systemets kontextmeny. Gå sedan tillbaka till taggredigeraren, tryck på kameraikonen, gå till **Bildbibliotek** och välj den sparade bilden. Appen ställer in den som omslag för din ljudfil. Du kan justera hur omslagsbilder skalas i appens inställningar.
 
 ### Normalisera kodning
 
@@ -151,7 +151,7 @@ Rensa alla metadatafält för en fil. Användbart när du börjar om från börj
 
 ## Taggredigerarens inställningar
 
-Navigera till **Inställningar → Taggredigerare** för att anpassa beteendet.
+Navigera till **Inställningar → Redigerare för ljudtaggar** för att anpassa beteendet.
 
 ### Albumomslagsskalning
 

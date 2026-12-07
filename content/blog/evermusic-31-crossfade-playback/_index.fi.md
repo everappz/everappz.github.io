@@ -30,7 +30,7 @@ Crossfade poistaa hiljaisuuden kappaleiden väliltä sekoittamalla yhden kappale
 
 Voit asettaa crossfaden keston **3-15 sekuntiin** tai kytkeä sen kokonaan pois.
 
-`Settings → Audio Player → Crossfade Playback`
+`Asetukset → Äänisoitin → Ristihäivytys`
 
 ### Uudistettu musiikkikirjasto
 
@@ -41,7 +41,7 @@ Musiikkikirjaston käyttöliittymä on rakennettu uudelleen nopeuden ja selkeyde
 - Lajittele nimen, koon, kappalenumeron, albumin tai esittäjän mukaan
 - Säädä **metatietojen skannausnopeutta** suorituskyvyn ja akunkeston tasapainottamiseksi
 
-`Settings → Music Library → Metadata Reading`
+`Asetukset → Kirjasto → Metatietojen tarkistus`
 
 ### Musiikkikirjaston varmuuskopiointi ja palautus
 
@@ -51,7 +51,7 @@ Suojaa musiikkitietosi yhden napautuksen varmuuskopioinnilla:
 - Tallentaa yhden arkistotiedoston yhdistettyyn pilvipalveluun
 - Palauta kaikki yhdellä napautuksella millä tahansa laitteella
 
-`Settings → Backup & Restore`
+`Asetukset → Varmuuskopiointi ja palautus`
 
 ### Parannettu äänisoittimen jono
 
@@ -78,9 +78,9 @@ Muokkaa minkä tahansa yhdistetyn pilvipalvelun kirjautumistietoja poistamatta j
 
 ### Parannettu tunniste-editori
 
-**Äänitunnisteiden editori** käsittelee nyt metatietojen korjauksia luotettavammin:
+**Äänitunnisteiden muokkain** käsittelee nyt metatietojen korjauksia luotettavammin:
 
-- Käytä **Tunnista**-toimintoa skannataksesi tiedostonimiä ja päivittääksesi ID3-tunnisteet automaattisesti
+- Käytä **Etsi äänitunnisteet automaattisesti** -toimintoa skannataksesi tiedostonimiä ja päivittääksesi ID3-tunnisteet automaattisesti
 - Korjaa virheelliset metatiedot tai lisää puuttuvat albumitiedot kerralla
 
 [Lataa Evermusic App Storesta](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) ja kokeile näitä ominaisuuksia tänään.
@@ -90,7 +90,7 @@ Muokkaa minkä tahansa yhdistetyn pilvipalvelun kirjautumistietoja poistamatta j
 ## Usein kysytyt kysymykset
 
 {{% ls-details title="Mikä on crossfade-toisto Evermusicissa?" closed="true" %}}
-Crossfade-toisto sekoittaa yhden kappaleen lopun seuraavan alkuun luoden saumattomat siirtymät. Voit asettaa keston 3-15 sekuntiin kohdassa Settings → Audio Player → Crossfade Playback.
+Crossfade-toisto sekoittaa yhden kappaleen lopun seuraavan alkuun luoden saumattomat siirtymät. Voit asettaa keston 3-15 sekuntiin kohdassa Asetukset → Äänisoitin → Ristihäivytys.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko varmuuskopioida Evermusicin soittolistat pilvipalveluun?" closed="true" %}}
@@ -102,7 +102,7 @@ Kyllä. Voit selata iPod-kirjastoasi soittolistojen, albumien, esittäjien ja ty
 {{% /ls-details %}}
 
 {{% ls-details title="Miten korjaan virheelliset kappaletunnisteet Evermusicissa?" closed="true" %}}
-Käytä sisäänrakennettua tunniste-editoria ja napauta Tunnista-toimintoa. Evermusic skannaa tiedostonimesi ja päivittää ID3-tunnisteet korjatuilla metatiedoilla automaattisesti.
+Käytä sisäänrakennettua tunniste-editoria ja napauta Etsi äänitunnisteet automaattisesti -toimintoa. Evermusic skannaa tiedostonimesi ja päivittää ID3-tunnisteet korjatuilla metatiedoilla automaattisesti.
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä pilvipalveluita Evermusic tukee?" closed="true" %}}

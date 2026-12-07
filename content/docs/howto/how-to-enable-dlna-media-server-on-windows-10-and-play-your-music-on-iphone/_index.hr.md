@@ -33,15 +33,15 @@ DLNA (Digital Living Network Alliance) je moćan alat koji vam omogućuje jednos
 
 5. Na zaslonu 'Centar za mrežu i dijeljenje', kliknite 'Promijeni napredne postavke dijeljenja' u lijevom izborniku.
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_4f1cdb9a11554cf098dede594121f395~mv2.jpg" alt="Napredne postavke dijeljenja" caption="Promijeni napredne postavke dijeljenja" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_4f1cdb9a11554cf098dede594121f395~mv2.jpg" alt="Napredne postavke dijeljenja" caption="Promijenite napredne postavke dijeljenja" width="500" >}}
 
 6. Na zaslonu 'Napredne postavke dijeljenja', pomaknite se do odjeljka 'Sve mreže' i proširite ga klikom na strelicu.
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_e7f28734af9e43d2ae949abce24f772e~mv2.jpg" alt="Uključi otkrivanje" caption="Proširite postavke svih mreža" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_e7f28734af9e43d2ae949abce24f772e~mv2.jpg" alt="Uključite otkrivanje" caption="Proširite postavke svih mreža" width="500" >}}
 
 7. Kliknite 'Uključi streaming medija' za aktiviranje DLNA poslužitelja.
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_cbbd6a55ea484b6f861500dda6a87c10~mv2.jpg" alt="Uključi poslužitelj" caption="Omogućite poslužitelj za streaming medija" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_cbbd6a55ea484b6f861500dda6a87c10~mv2.jpg" alt="Uključite poslužitelj" caption="Omogućite poslužitelj za streaming medija" width="500" >}}
 
 8. Dajte svojoj medijskoj biblioteci ime i odaberite uređaje kojima je dopušten pristup.
 
@@ -59,7 +59,7 @@ DLNA (Digital Living Network Alliance) je moćan alat koji vam omogućuje jednos
 3. Dvaput kliknite na nju i postavite 'Vrsta pokretanja' na 'Ručno'.  
 4. Zaustavite uslugu klikom na gumb 'Zaustavi'.
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_5cd01e7879b6466390737e63415faa9c~mv2.jpg" alt="Zaustavi DLNA uslugu" caption="Onemogućite DLNA uslugu mrežnog dijeljenja" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_5cd01e7879b6466390737e63415faa9c~mv2.jpg" alt="Zaustavite DLNA uslugu" caption="Onemogućite DLNA uslugu mrežnog dijeljenja" width="500" >}}
 
 ## Kako reproducirati glazbu s DLNA poslužitelja na iPhoneu
 

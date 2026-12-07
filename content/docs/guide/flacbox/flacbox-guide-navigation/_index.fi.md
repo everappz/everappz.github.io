@@ -15,86 +15,92 @@ readingTime: 5
 ---
 
 
-Flacbox tarjoaa intuitiivisen käyttöliittymän, joka muistuttaa läheisesti natiivia Musiikki-sovellusta, mutta lisää todellisen sisäänrakennetun tiedostohallinnan.
+Flacbox tarjoaa intuitiivisen käyttöliittymän, joka muistuttaa läheisesti natiivia Musiikki-sovellusta, mutta lisää todellisen sisäänrakennetun tiedostonhallinnan, jotta voit muokata äänitiedostoja, järjestää niitä kansioihin ja siirtää niitä saumattomasti pilvitallennuksen ja laitteesi välillä — poistumatta sovelluksesta.
 
-Flacboxin toiminnallisuus on jaettu kahteen loogiseen puoliskoon: Musiikkikirjasto, johon pääsee Musiikkikirjasto- ja Soittolistat-välilehtien kautta, ja Tiedostot-osio, johon pääsee Yhteydet- ja Paikalliset Tiedostot -välilehtien kautta.
+Flacboxin toiminnot on harkitusti jaettu kahteen loogiseen puoliskoon: Musiikkikirjastoon, johon pääsee Kirjasto- ja Soittolistat-välilehdiltä, ja Tiedostot-osioon, johon pääsee Yhteydet- ja Paikalliset tiedostot -välilehdiltä. Musiikkikirjasto käsittelee kappaleita metatiedot tuntevina mediakohteina (esittäjä- / albumi- / genre- / säveltäjähierarkioineen), kun taas Tiedostot-osio antaa sinulle täyden tiedosto- ja kansiotason hallinnan näiden kohteiden taustalla oleviin äänitiedostoihin.
 
 ## Osiot
 
-Kaikki sovelluksen ominaisuudet ovat käytettävissä näytön alareunassa olevasta välilehtipalkista. iPadilla ja Macilla sama valikko on saatavilla vasemmassa sivupalkissa.
+Käytätpä iPhonea, iPadia tai Macin kompaktia ikkunatilaa, kaikki sovelluksen ominaisuudet ovat käytettävissä näytön alareunan välilehtipalkista. iPadilla ja Macilla sama valikko on saatavilla vasemmassa sivupalkissa, jolloin suurempi osa näytöstä jää sisällölle. Tämä harkittu järjestys jakaa jokaisen ominaisuuden selkeästi nimettyihin osioihin, mikä takaa helppokäyttöisyyden, selaatpa 50 tai 50 000 kappaleen kirjastoa.
 
-- **Yhteydet** — yhdistä pilvivarastopalveluja kuten Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive ja monia muita, sekä oma tietokoneesi tai NAS-laitteesi SMB:n, WebDAVin tai DLNAn kautta.
-- **Musiikkikirjasto** — näyttää jokaisen kirjastosi kappaleen ryhmiteltynä Artistin, Albumiartistin, Albumin, Genren, Säveltäjän, Kappaleet ja Toistamattomat kappaleet -luokkien mukaan, sekä omistetut osiot Äskettäin, Suosikit ja Kirjanmerkit.
-- **Soittolistat** — hallitse kaikkia soittolistojasi yhdessä paikassa.
-- **Paikalliset Tiedostot** — etsi ja hallitse ladattuja tiedostoja täydellä siirtojonon hallinnalla.
-- **Asetukset** — muuta sovelluksen asetuksia, mukaan lukien äänimoottori, taajuuskorjain, kirjaston synkronointi, tiedostosiirrot, albumikuvien välimuisti, aloitusnäytön widgetit, CarPlay, kieli, pääsykoodi ja varmuuskopiointi & palautus.
-- **Pikakäyttö** — siirry suosikkikappaleillesi ja viimeksi toistettaville kappaleille ja tiedostoille.
+- **Yhteydet** — yhdistä pilvitallennuspalveluja, kuten Google Drive, MEGA, OneDrive, Dropbox, Box, pCloud, Yandex Disk, Synology Drive ja monia muita, sekä oma tietokoneesi tai NAS-laitteesi SMB:n, WebDAVin tai DLNA:n kautta.
+- **Kirjasto** — näyttää siististi jokaisen kirjastosi kappaleen ryhmiteltynä Esittäjät-, Albumin esittäjät-, Albumit-, Genret-, Säveltäjät-, Kappaleet- ja Toistamattomat kappaleet -luokkiin, sekä omat osiot Viimeisimmille, Suosikeille ja Kirjanmerkeille. Voit lisätä kappaleita manuaalisesti tai antaa niiden ilmestyä automaattisesti online-synkronoinnin kautta.
+- **Soittolistat** — hallitse kaikkia soittolistojasi yhdessä paikassa: luo, nimeä uudelleen, muokkaa kansikuvaa, järjestä kappaleita uudelleen, ota offline-tila käyttöön, tuo M3U- / M3U8- / CUE-tiedostoja, vie M3U- / CSV- / TXT-muotoon ja lisää kappaleita soittimen jonoon.
+- **Paikalliset tiedostot** — etsi ja hallitse ladattuja tiedostoja ja hallitse siirtojonoa täysin. Avaa siirtojono napauttamalla Paikalliset tiedostot -näytön vasemman yläkulman pyörivien nuolten kuvaketta. Paikalliset tiedostot -näyttö on jaettu osioihin Tämän sovelluksen tiedostot (sovelluksen eristetty Asiakirjat-hakemisto) ja Tiedostot tässä iPhonessa / iPadissa / Macissa (laitteesi muut kansiot, joita käytetään Applen järjestelmän tiedostovalitsimella).
+- **Asetukset** — muokkaa sovelluksen asetuksia, kuten äänimoottoria ja koodekkeja, taajuuskorjainta, musiikkikirjaston synkronointia, tiedostosiirtoja, albumikuvien välimuistia, Koti-valikon widgettejä, CarPlayta, käyttöliittymää, kieltä, pääsykoodia sekä varmuuskopiointia ja palautusta.
+- **Nopea pääsy** — siirry suosikki- ja äskettäin toistettuihin kappaleisiisi ja tiedostoihisi. Macilla ja iPadilla Nopea pääsy on oma osionsa; iPhonessa löydät sen Paikalliset tiedostot-, Yhteydet- ja Kirjasto-näyttöjen yläosasta.
 
 ## Mini-soitin iPhonessa
 
-Napauta iPhone-näytön alareunassa olevaa mini-soittimen palkkia laajentaaksesi sen koko näytön soittimeksi, ja pyyhkäise alas supistaaksesi sen takaisin.
+Napauta iPhonen näytön alareunassa olevaa mini-soittimen palkkia laajentaaksesi sen koko näytön soittimeksi, ja pyyhkäise alas pienentääksesi sen taas. iPadilla ja Macilla mini-soitin on ikkunan yläosassa, ja sen voi piilottaa, kun avaat koko näytön soittimen päävalikosta. Mini-soitin näyttää nykyisen kansikuvan, kappaleen nimen, esittäjän ja perustoistosäätimet, joten sinun ei koskaan tarvitse poistua selaamastasi näkymästä vain keskeyttääksesi tai ohittaaksesi kappaleen.
 
 ## Mini-soittimen Ikkuna (Vain Mac)
 
-macOS:ssä voit pienentää Flacboxin kompaktiksi, aina päällä olevaksi mini-soittimeksi.
+macOS:ssä voit pienentää Flacboxin kompaktiksi, aina muiden päällä pysyväksi mini-soittimeksi, joka kelluu muiden sovellusten yllä — täydellinen, kun haluat pitää soivan kappaleen näkyvissä työskennellessäsi.
 
-1. Siirrä kursori Flacbox-ikkunan oikeaan alakulmaan ja pienennä se pienimpään kokoonsa.
-2. Napauta **tiivistämispainiketta** (alaspäin osoittava nuoli) siirtyäksesi mini-soittimen ikkunaan.
-3. Pitääksesi sen kaikkien muiden sovellusten päällä, valitse Ikkuna → Näytä ikkuna aina päällimmäisenä macOS-valikkoriviltä.
+1. Siirrä kohdistin Flacbox-ikkunan oikeaan alareunaan ja pienennä ikkuna pienimpään kokoonsa.
+2. Napauta **pienennyspainiketta** (alaspäin osoittava nuoli) siirtyäksesi mini-soittimen ikkunaan.
+3. Pitääksesi sen kaikkien muiden sovellusten päällä valitse macOS:n valikkoriviltä Ikkuna → Näytä ikkunat aina päällimmäisinä.
+
+Tämä sopii erinomaisesti äänitallenteina julkaistujen luentojen, podcastien tai äänikirjojen kuunteluun lukiessasi tai kirjoittaessasi — Flacbox pysyy poissa tieltä, mutta toistosäätimet ovat aina yhden napsautuksen päässä.
 
 ## Lisää Toimintoja
 
-Käytännöllisesti katsoen jokaisella näytön sisältökohteella on **Lisää toimintoja** -painike (kolmen pisteen «⋯» kuvake). Napauta avataksesi kontekstiherkän valikon.
+Lähes jokaisella näytön sisältökohteella on **Lisää toimintoja** -painike (kolmen pisteen «⋯» kuvake). Napauta sitä avataksesi tilannekohtaisen valikon, jossa on kaikki kohteelle käytettävissä olevat toiminnot — toista seuraavaksi, toista myöhemmin, lisää kirjastoon tai soittolistalle, muokkaa tunnisteita, lataa, jaa, nimeä uudelleen, siirrä ja niin edelleen. Pitkät luettelot vierivät pystysuunnassa, joten pääset harvinaisempiin toimintoihin ruuhkauttamatta pääkäyttöliittymää.
 
 ## Ylätyökalupalkki
 
-Ylätyökalupalkki tarjoaa nopean pääsyn yleisimpiin näyttökohtaisiin toimintoihin.
+Navigointipalkin alapuolella sijaitseva ylätyökalupalkki antaa nopean pääsyn kunkin näytön yleisimpiin toimintoihin. Voit näyttää tai piilottaa sen yksinkertaisella alaspäin pyyhkäisyllä.
 
-- **Hae** — käynnistä haku nykyisellä näytöllä.
-- **Jatka toistoa** — Flacbox voi palauttaa äänisoittimen tilan nykyiselle hakemistolle, albumille, artistille tai soittolistalle.
-- **Toista kaikki** — lisää jokainen kappale nykyiseltä sivulta jonoon.
-- **Toista kaikki satunnaisessa järjestyksessä** — lisää jokainen kappale jonoon satunnaisessa järjestyksessä.
+- **Etsi** — aloita haku nykyisessä näkymässä (kansio, soittolista, albumi, esittäjä, genre, kirjasto tai jono).
+- **Jatka toistoa** — Flacbox voi palauttaa äänisoittimen tilan nykyiselle hakemistolle, albumille, esittäjälle tai soittolistalle viimeisestä tallennetusta kohdasta. Tämä vaihtoehto näkyy vain, jos Tallenna toistojono on käytössä kohdassa Asetukset → Äänisoitin → Yleinen.
+- **Toista kaikki** — lisää nykyisen sivun jokaisen kappaleen soittimen jonoon nykyisessä lajittelujärjestyksessä.
+- **Sekoita kaikki** — lisää nykyisen sivun jokaisen kappaleen soittimen jonoon sekoitettuna. Loistava tapa löytää uudelleen vanha albumi tai laaja esittäjäkatalogi.
 
 ## Kontekstivalikko
 
-Kontekstivalikko tarjoaa nopean pääsyn lisäasetuksiin.
+Kontekstivalikko antaa nopean pääsyn lisävaihtoehtoihin ja -toimintoihin sujuvaa käyttöä varten kaikilla laitteilla.
 
 ### Kontekstivalikko iOS:ssä / iPadOS:ssä
 
-Napauta ja pidä painettuna soluissa, mini-soittimessa tai kompaktissa soittimessa kontekstivalikon näyttämiseksi. Voit muuttaa esitystyyliä kohdassa **Asetukset → Personointi → Kontekstivalikon tyyli**.
+Napauta ja pidä painettuna soluja, mini-soitinta tai kompaktia soitinta tuodaksesi kontekstivalikon esiin. Voit muuttaa kontekstivalikon esitystyyliä kohdassa Asetukset → Personointi → Kontekstivalikon tyyli.
 
 ### Kontekstivalikko macOS:ssä
 
-Napsauta hiiren oikealla painikkeella soluissa, mini-soittimessa tai kompaktissa soittimessa.
+Napsauta soluja, mini-soitinta tai kompaktia soitinta hiiren oikealla painikkeella näyttääksesi kontekstivalikon. Oikea napsautus toimii myös koko näytön soittimen albumikuvassa.
 
 ## Aloitusnäytön Widgetit (iPhone & iPad)
 
-Flacbox tukee iOS-aloitusnäytön ja lukitusnäytön widgettejä.
+Flacbox tukee iOS:n Koti-valikon ja lukitusnäytön widgettejä, joten näet soivan kappaleen yhdellä silmäyksellä.
 
-1. Varmista, että **Widgetit** on otettu käyttöön kohdassa **Asetukset → Widgetit → Ota widgetit käyttöön**.
-2. Paina pitkään tyhjää aluetta **Aloitusnäytöllä** tai **Lukitusnäytöllä**.
-3. Napauta **+**-painiketta ja etsi **Flacbox**.
+1. Varmista, että widgetit on otettu käyttöön kohdassa **Asetukset → Pienoisohjelmat → Ota widgetit käyttöön** (widgettien päivitys kuluttaa hieman energiaa, joten kytkin on oletuksena pois päältä).
+2. Paina pitkään tyhjää kohtaa **Koti-valikossa** tai **lukitusnäytöllä**.
+3. Napauta yläkulman **+**-painiketta ja etsi **Flacbox**.
 4. Valitse widgetin koko ja napauta **Lisää widget**.
+
+Widget näyttää nykyisen kansikuvan, kappaleen nimen ja esittäjän, ja sitä napauttamalla pääset suoraan koko näytön soittimeen. Widgetit toimivat myös **macOS**:n Ilmoituskeskuksessa.
 
 ## Apple CarPlay
 
-Flacbox tukee täysin Apple CarPlayta. Yhdistä iPhonesi Lightning / USB-C-kaapelilla tai langattoman CarPlayn kautta, ja Flacbox-kuvake ilmestyy CarPlay-aloitusnäyttöön. CarPlay-käyttöliittymä sisältää omistetut välilehdet Kirjastolle, Yhteyksille, Paikallisille Tiedostoille ja Asetuksille.
+Flacbox tukee täysin Apple CarPlayta virtaviivaisella käyttöliittymällä, joka on suunniteltu turvalliseen käyttöön autossa. Yhdistä iPhonesi Lightning- / USB-C-kaapelilla tai langattomalla CarPlaylla, niin Flacbox-kuvake ilmestyy CarPlayn kotinäytölle. CarPlay-käyttöliittymässä on omat välilehdet Kirjastolle, Yhteyksille, Paikallisille tiedostoille ja Asetuksille, joten hallitset koko musiikkikokoelmaasi — pilvessä, offline-tilassa tai paikallisesti — ottamatta puhelinta käteen.
 
-Voit hienosäätää CarPlay-asettelua kohdassa **Asetukset → CarPlay**.
+Voit hienosäätää CarPlayn asettelua kohdassa Asetukset → CarPlay — lajitteluvaihtoehdot, sivutus, värimalli, näytetäänkö albumikuvat sekä vaihtoehto, joka keskeyttää toiston automaattisesti heti, kun yhdistät CarPlayhin (kätevä äkillisen kovan äänen välttämiseksi).
 
 ## Saavutettavuus
 
-Flacbox on täysin saavutettavissa **VoiceOver**-toiminnolla. Kun VoiceOver on aktiivinen, sovellus vaihtaa automaattisesti **Tekstimoodi**-tilaan. Voit myös ottaa Tekstimodeen käyttöön manuaalisesti kohdassa **Asetukset → Saavutettavuus → Tekstimoodi**.
+Flacbox on täysin käytettävissä **VoiceOverilla**: jokaisella komponentilla on kuvaava nimiö ja järkevä käyttöapuvihje. Kun VoiceOver on käytössä, sovellus siirtyy automaattisesti **Tekstimuoto**-tilaan — kuvapainotteiset koriste-elementit piilotetaan ja vain merkitykselliset säätimet näytetään, mikä nopeuttaa ja selkeyttää navigointia ruudunlukijan käyttäjille. Voit myös ottaa Tekstimuodon käyttöön manuaalisesti kohdassa Asetukset → Käyttöapu → Tekstimuoto.
 
 ### Liukusäätimien Säätäminen VoiceOver-toiminnolla
 
-1. **Valitse liukusäädin** — pyyhkäise vasemmalle tai oikealle kunnes VoiceOver ilmoittaa siitä.
-2. **Säädä arvo** — kaksoisnapauta ja pidä, sitten vedä ylös tai alas.
+1. **Valitse liukusäädin** — pyyhkäise vasemmalle tai oikealle, kunnes VoiceOver ilmoittaa sen.
+2. **Säädä arvoa** — kaksoisnapauta liukusäädintä ja pidä sormi painettuna, ja vedä sitten ylös tai alas muuttaaksesi arvoa nopeasti. VoiceOver ilmoittaa jokaisen uuden arvon.
 
 ### Kappaleen Sijainnin Säätäminen Soittolistassa VoiceOver-toiminnolla
 
 1. Avaa soittolista ja napauta **Lisää**-painiketta.
-2. Valitse **Muuta kappaleiden järjestystä**. Lista siirtyy muokkaustilaan.
-3. Napauta järjestyssymbolia kappaleen nimen lähellä.
-4. **Kaksoisnapauta** järjestyssymbolia. Toisella napautuksella älä vapauta sormeasi — pidä kunnes kuulet äänen.
-5. Voit nyt siirtää solun uuteen sijaintiinsa.
+2. Valitse **Muuta kappaleiden järjestystä**. Luettelo siirtyy muokkaustilaan.
+3. Napauta kappaleen nimen vieressä olevaa järjestyskuvaketta kohdistaaksesi siihen.
+4. **Kaksoisnapauta** järjestyskuvaketta. Älä nosta sormea toisella napautuksella — pidä sitä painettuna, kunnes kuulet äänen, joka kertoo solun olevan valmis siirrettäväksi.
+5. Voit nyt siirtää solun uuteen paikkaansa.
+
+Muut komponentit toimivat odotetusti järjestelmän tarjoamien VoiceOver-mallien mukaisesti.

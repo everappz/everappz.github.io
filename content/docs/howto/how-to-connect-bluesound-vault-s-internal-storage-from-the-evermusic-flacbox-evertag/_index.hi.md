@@ -24,9 +24,9 @@ Bluesound VAULT में एक आंतरिक हार्ड ड्रा
 
    ![Everappz एप्लिकेशन](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. "संपर्क" स्क्रीन खोलें और "क्लाउड सेवा कनेक्ट करें" मेनू आइटम चुनें।
+4. "कनेक्शन" स्क्रीन खोलें और "क्लाउड स्टोरेज से कनेक्ट करें" मेनू आइटम चुनें।
 
-   ![Evermusic संपर्क स्क्रीन](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
+   ![Evermusic कनेक्शन स्क्रीन](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
 5. "SMB" क्लाउड सेवा चुनें।
 

@@ -24,9 +24,9 @@ Az Evermusic 3.6 hat fő funkciót hoz az autós lejátszás, az akadálymentess
 
 ## Apple CarPlay támogatás
 
-Az Evermusic mostantól működik az Apple CarPlay-jel. Érd el lejátszási listáidat és albumaidat közvetlenül az autód beépített kijelzőjéről.
+Az Evermusic mostantól működik az Apple CarPlay-jel. Érje el lejátszási listáit és albumait közvetlenül autója beépített kijelzőjéről.
 
-- Böngéssz és játssz le zenét az autó képernyőjéről
+- Böngésszen és játsszon le zenét az autó képernyőjéről
 - Az útra figyelő, biztonságos használatra tervezett vezérlők
 - Minden CarPlay-kompatibilis járművel működik
 
@@ -35,51 +35,51 @@ Az Evermusic mostantól működik az Apple CarPlay-jel. Érd el lejátszási lis
 Az Evermusic 3.6 teljes VoiceOver támogatást tartalmaz látássérült felhasználók számára:
 
 - Minden felületi elem leíró címkékkel és akadálymentességi tippekkel rendelkezik
-- Az **Egyszerű felhasználói felület** mód a **Settings > Accessibility** alatt eltávolítja a vizuális zsúfoltságot
+- A **Szöveges mód** a **Beállítások > Kisegítő lehetőségek** alatt eltávolítja a vizuális zsúfoltságot
 - Zökkenőmentes navigáció az egész alkalmazásban
 
 Ez az Evermusic-ot az egyik kevés harmadik féltől származó zenelejátszóvá teszi, amely alapos VoiceOver támogatással rendelkezik iOS-en.
 
 ## Vegyes hangkimenet
 
-Játssz le Evermusic hangot más alkalmazásokkal egyidejűleg.
+Játsszon le Evermusic hangot más alkalmazásokkal egyidejűleg.
 
-- Engedélyezd a **Settings → Audio Player → General → Audio Output Mode** menüben
+- Engedélyezze a **Beállítások → Hanglejátszó → Általános → Hangkimeneti mód** menüben
 - Hasznos zene keveréséhez játékhangokkal, navigációval vagy DJ alkalmazásokkal
 
 ## Automatikus lejátszás-folytatás
 
-Az Evermusic automatikusan menti a hallgatási pozíciódat. Amikor újra megnyitod az alkalmazást:
+Az Evermusic automatikusan menti hallgatási pozícióját. Amikor újra megnyitja az alkalmazást:
 
 - A **várólista**, az **aktuális szám** és a **lejátszási pozíció** visszaáll
 - Ideális hangoskönyvekhez és podcastokhoz
 
-Engedélyezés: **Settings → Audio Player → General → Save Audio Player State**
+Engedélyezés: **Beállítások → Hanglejátszó → Általános → Lejátszási sor mentése** a várólista és az aktuális szám visszaállításához, valamint a **Lejátszási pozíció mentése** a lejátszási pozíció megjegyzéséhez minden fájlban
 
 ## Borító- és címkeszerkesztés
 
-Szerkeszd az albumborítókat és metaadatokat közvetlenül az Evermusic-ban:
+Szerkessze az albumborítókat és metaadatokat közvetlenül az Evermusic-ban:
 
-- Változtass borítót **FLAC**, **MP3**, **AIFF** fájloknál és lejátszási listáknál
-- Szerkeszd a dal címét, előadóját és albumát a beépített címkeszerkesztővel
-- Frissítsd a borítót egyetlen koppintással
+- Változtasson borítót **FLAC**, **MP3**, **AIFF** fájloknál és lejátszási listáknál
+- Szerkessze a dal címét, előadóját és albumát a beépített címkeszerkesztővel
+- Frissítse a borítót egyetlen koppintással
 
 ## iCloud Drive fájlimportálás
 
-Importálj zenefájlokat közvetlenül az iCloud Drive-ból és más alkalmazásokból:
+Importáljon zenefájlokat közvetlenül az iCloud Drive-ból és más alkalmazásokból:
 
-- Böngéssz fájlokat a natív iOS **Fájlok** alkalmazáson keresztül
-- Importálj számokat az Evermusic-ba egyetlen koppintással
-- Érd el teljes felhőzenei gyűjteményedet
+- Böngésszen fájlokat a natív iOS **Fájlok** alkalmazáson keresztül
+- Importáljon számokat az Evermusic-ba egyetlen koppintással
+- Érje el teljes felhőzenei gyűjteményét
 
-## Szerezd meg a frissítést
+## Szerezze meg a frissítést
 
-[Töltsd le az Evermusic-ot](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) az App Store-ból, vagy frissíts a 3.6-os verzióra az összes új funkció eléréséhez.
+[Töltse le az Evermusic-ot](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) az App Store-ból, vagy frissítsen a 3.6-os verzióra az összes új funkció eléréséhez.
 
 ## FAQ
 
 {{% ls-details title="Működik az Evermusic a CarPlay-jel?" closed="true" %}}
-Igen. A 3.6-os verziótól kezdve az Evermusic teljes mértékben támogatja az Apple CarPlay-t. Böngészheted és lejátszhatod a zenei könyvtáradat az autód beépített kijelzőjéről.
+Igen. A 3.6-os verziótól kezdve az Evermusic teljes mértékben támogatja az Apple CarPlay-t. Böngészheti és lejátszhatja zenei könyvtárát autója beépített kijelzőjéről.
 {{% /ls-details %}}
 
 {{% ls-details title="Az Evermusic elérhető vak vagy gyengénlátó felhasználók számára?" closed="true" %}}
@@ -87,9 +87,9 @@ Igen. Az Evermusic 3.6 teljes VoiceOver támogatást tartalmaz leíró címkékk
 {{% /ls-details %}}
 
 {{% ls-details title="Szerkeszthetek FLAC címkéket iPhone-on az Evermusic-kal?" closed="true" %}}
-Igen. Az Evermusic beépített címkeszerkesztőt tartalmaz, amely FLAC, MP3 és AIFF fájlokkal működik. Szerkesztheted a címeket, előadókat, albumokat és borítókat.
+Igen. Az Evermusic beépített címkeszerkesztőt tartalmaz, amely FLAC, MP3 és AIFF fájlokkal működik. Szerkesztheti a címeket, előadókat, albumokat és borítókat.
 {{% /ls-details %}}
 
 {{% ls-details title="Emlékszik az Evermusic, hol hagytam abba a hallgatást?" closed="true" %}}
-Igen. Ha a „Save Audio Player State" engedélyezve van, az Evermusic visszaállítja a várólistádat, az aktuális számodat és a pontos lejátszási pozíciót, amikor újra megnyitod az alkalmazást.
+Igen. Ha a „Lejátszási sor mentése" engedélyezve van, az Evermusic visszaállítja várólistáját és aktuális számát, amikor újra megnyitja az alkalmazást. Kapcsolja be a „Lejátszási pozíció mentése" opciót is, hogy minden fájl pontosan onnan folytatódjon, ahol abbahagyta.
 {{% /ls-details %}}

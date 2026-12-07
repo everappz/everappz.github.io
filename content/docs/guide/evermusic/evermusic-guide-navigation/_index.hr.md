@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic nudi intuitivno korisničko sučelje koje usko nalikuje nativnoj aplikaciji Music. Ono što ga razlikuje od mnogih popularnih glazbenih aplikacija je ugrađeni upravitelj datoteka, koji korisnicima daje mogućnost uređivanja audio datoteka i besprijekornog prijenosa na i iz pohrane u oblaku.
 
-Funkcionalnost Evermusicа pažljivo je podijeljena u dvije zasebne komponente: Glazbenu biblioteku, prikladno dostupnu putem kartica "Glazbena biblioteka" i "Popisi pjesama", i odjeljak Datoteke, koji se nalazi pod karticama "Povezivanja" i "Lokalne datoteke".
+Funkcionalnost Evermusicа pažljivo je podijeljena u dvije zasebne komponente: Glazbenu biblioteku, prikladno dostupnu putem kartica "Biblioteka" i "Popisi za reprodukciju", i odjeljak Datoteke, koji se nalazi pod karticama "Veze" i "Lokalne datoteke".
 
 ## Odjeljci
 
@@ -28,9 +28,9 @@ Bez obzira koristite li iPhone, iPad ili kompaktni način rada na Macu, sve zna�
   {{< ls-card title="" subtitle="Evermusic lijeva bočna traka na iPadu i Macu" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-left-sidebar.webp" >}}
 {{< /cards >}}
 
-**Povezivanja:** Na ovom zaslonu možete bez napora spojiti usluge pohrane u oblaku kao što su Google Drive, MEGA, OneDrive i Dropbox, kao i računalo i osobni NAS.
+**Veze:** Na ovom zaslonu možete bez napora spojiti usluge pohrane u oblaku kao što su Google Drive, MEGA, OneDrive i Dropbox, kao i računalo i osobni NAS.
 
-**Popisi pjesama:** Ovdje upravljajte svim popisima pjesama gdje možete kreirati, uređivati, uklanjati, mijenjati redosljed pjesama, omogućiti offline način rada i dodavati pjesme u red reproduktora.
+**Popisi za reprodukciju:** Ovdje upravljajte svim popisima pjesama gdje možete kreirati, uređivati, uklanjati, mijenjati redosljed pjesama, omogućiti offline način rada i dodavati pjesme u red reproduktora.
 
 **Biblioteka:** Ovaj odjeljak uredno prikazuje sve dostupne pjesme grupirane prema Izvođaču, Žanru i Albumu. Možete ručno ili automatski dodavati pjesme u glazbenu biblioteku, a uključuje iPod pjesme i preuzetu glazbu.
 
@@ -40,7 +40,7 @@ Odjeljak lokalnih datoteka podijeljen je u dvije kategorije: Datoteke u ovoj apl
 
 **Postavke:** Modificirajte postavke aplikacije, uključujući popularne opcije kao što su crossfade reprodukcija, sinkronizacija glazbene biblioteke, predmemorija reproduktora, predmemorija omota albuma, korisničko sučelje i lokalizacija.
 
-**Brzi pristup:** Besprijekorno navigirajte do omiljenih i nedavno reproduciranih pjesama i datoteka. Za korisnike Maca i iPada dostupan je namjenski odjeljak, dok korisnici iPhonea mogu ih prikladno pronaći unutar odjeljaka 'Lokalne datoteke', 'Povezivanja' i 'Glazbena biblioteka' koji se nalaze na vrhu zaslona.
+**Brzi pristup:** Besprijekorno navigirajte do omiljenih i nedavno reproduciranih pjesama i datoteka. Za korisnike Maca i iPada dostupan je namjenski odjeljak, dok korisnici iPhonea mogu ih prikladno pronaći unutar odjeljaka 'Lokalne datoteke', 'Veze' i 'Biblioteka' koji se nalaze na vrhu zaslona.
 
 ## Mini reproduktor na iPhoneu
 
@@ -71,10 +71,10 @@ Gotovo svaka stavka sadržaja na zaslonu ima gumb "Više radnji". Dodirnite ga z
 Gornja alatna traka, smještena prikladno neposredno ispod navigacijske trake, pruža brz pristup nekoliko korisnih radnji.
 Ovu alatnu traku možete lako otkriti ili sakriti jednostavnim gestom povlačenja prema dolje. Evo popisa radnji.
 
-- **Pretraži:** Pokrenite pretraživanje unutar trenutnog konteksta.
-- **Nastavi reprodukciju:** Evermusic nudi besprijekornu značajku 'Nastavi reprodukciju', dizajniranu za bez napora vraćanje stanja audio reproduktora za trenutni direktorij, album, izvođača ili popis pjesama s posljednje pohranjene pozicije. Ova je funkcionalnost dostupna ako je omogućena u postavkama aplikacije.
-- **Reproduciraj sve:** Lako dodajte sve pjesme s trenutne stranice u red audio reproduktora, održavajući trenutni redosljed sortiranja.
-- **Izmiješaj sve:** Dodajte sve pjesme s trenutne stranice u red audio reproduktora, miješajući ih prije dodavanja za ugodno iskustvo slušanja.
+- **Pretražiti:** Pokrenite pretraživanje unutar trenutnog konteksta.
+- **Nastaviti reprodukciju:** Evermusic nudi besprijekornu značajku 'Nastavi reprodukciju', dizajniranu za bez napora vraćanje stanja audio reproduktora za trenutni direktorij, album, izvođača ili popis pjesama s posljednje pohranjene pozicije. Ova je funkcionalnost dostupna ako je omogućena u postavkama aplikacije.
+- **Reproducirati sve:** Lako dodajte sve pjesme s trenutne stranice u red audio reproduktora, održavajući trenutni redosljed sortiranja.
+- **Sve nasumično:** Dodajte sve pjesme s trenutne stranice u red audio reproduktora, miješajući ih prije dodavanja za ugodno iskustvo slušanja.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Gornja alatna traka s Pretraži, Reproduciraj sve i Izmiješaj sve" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
@@ -106,7 +106,7 @@ Naša aplikacija potpuno je dostupna s VoiceOver tehnologijom, osiguravajući da
 ### Za podešavanje pozicije pjesme na popisu s VoiceOver
 
 1. Otvorite popis pjesama i dodirnite gumb "Više".
-2. Odaberite "Promijeni redosljed pjesama". Prikaz će se prebaciti u način uređivanja.
+2. Odaberite "Promijeniti redoslijed pjesama". Prikaz će se prebaciti u način uređivanja.
 3. Dodirnite ikonu indikatora za preuređivanje pored naslova pjesme za fokusiranje.
 4. Brzo dvaput dodirnite ikonu indikatora za preuređivanje. Na drugi dodir, nemojte pustiti prst — držite dok ne čujete zvuk koji označava da je ćelija sprema za premještanje.
 5. Sada možete premjestiti ćeliju na novu poziciju.
@@ -118,8 +118,8 @@ Ostale komponente rade prema očekivanjima, koristeći VoiceOver uzorke koje pru
 Evermusic se isporučuje s četiri widgeta za početni zaslon / zaključani zaslon koji prikazuju ključne dijelove aplikacije na svakoj Apple platformi — bez potrebe za otvaranjem Evermusicа za prikaz ili kontrolu reprodukcije:
 
 - **Now Playing** — artwork trenutne pjesme, naslov, izvođač i kontrole reprodukcije uživo (reproduciraj/pauziraj, sljedeća, prethodna). Ažurira se u stvarnom vremenu kako red napreduje.
-- **Omiljeni** — vaše označene pjesme na prvi pogled. Dodirnite unos za otvaranje izravno u reproduktoru.
-- **Lyrics** — tekstovi trenutno reproducirajuće pjesme (ugrađeni ili LRC), pomičući se redak po redak u većim veličinama.
+- **Favoriti** — vaše označene pjesme na prvi pogled. Dodirnite unos za otvaranje izravno u reproduktoru.
+- **Tekst pjesme** — tekstovi trenutno reproducirajuće pjesme (ugrađeni ili LRC), pomičući se redak po redak u većim veličinama.
 - **Recently Played** — brz pristup pjesmama koje ste najnovije reproducirali, s nastavkom jednim dodirom.
 
 Sva četiri widgeta dostupna su u veličinama Small, Medium i Large kako biste mogli odabrati raspored koji odgovara vašem zaslonu.
@@ -183,11 +183,11 @@ Evermusic uključuje potpuno opremljeno **Apple CarPlay** sučelje (samo iOS) op
 CarPlay UI preslikava najkorištenije dijelove biblioteke u rasporedu koji je Apple podesio za automobil. Iz glavnog izbornika možete pregledavati:
 
 - **Biblioteka** — Songs, Albums, Album Artists, Artists, Genres, Composers, Recently Played, Favorites.
-- **Popisi pjesama** — svaki popis pjesama koji ste kreirali ili uvezli (uključujući offline-sinkronizirane popise).
-- **Lokalne datoteke** — mape u direktoriju Documents aplikacije i Offline mape.
-- **Povezivanja** — spojeni oblak računi za odabir pjesme izravno s Google Drivea, Dropboxa, iCloud Drivea, MEGA-e, Synologyja ili bilo kojeg drugog izvora dok ste parkirani.
+- **Popisi za reprodukciju** — svaki popis pjesama koji ste kreirali ili uvezli (uključujući offline-sinkronizirane popise).
+- **Lokalne datoteke** — mape u direktoriju Documents aplikacije i Izvanmrežne mape.
+- **Veze** — spojeni oblak računi za odabir pjesme izravno s Google Drivea, Dropboxa, iCloud Drivea, MEGA-e, Synologyja ili bilo kojeg drugog izvora dok ste parkirani.
 
-Svaka pjesma reproducira se kroz Evermuzicev puni audio engine — uključujući **10-pojasni ekvilajzer**, **crossfade**, **gapless reprodukciju**, **prostorni zvuk** i **kontrolu brzine reprodukcije** — tako da glazba u automobilu zvuči isto kao na telefonu, bez dodatnog postavljanja.
+Svaka pjesma reproducira se kroz Evermuzicev puni audio engine — uključujući **10-pojasni ekvilajzer**, **crossfade**, **reprodukciju bez stanki**, **prostorni zvuk** i **kontrolu brzine reprodukcije** — tako da glazba u automobilu zvuči isto kao na telefonu, bez dodatnog postavljanja.
 
 ### Predložak Now Playing
 
@@ -197,11 +197,11 @@ Standardni CarPlay **Now Playing** predložak daje vam kontrole prilagođene upr
 
 CarPlay je dizajniran da vam zadrži pažnju na cesti — i Evermusic slijedi ista načela. Koristite ove navike za ostanak sigurnim:
 
-- **Unaprijed pripremite popise pjesama kod kuće.** Pregledavanje desetaka albuma na cesti odvlači pažnju. Unaprijed napravite nekoliko "vožnja" popisa i na svakom omogućite **Offline način rada** kako bi se reproducirali čak i bez mobilnog signala u tunelima i ruralnim područjima.
-- **Omogućite "Pauziraj reprodukciju pri spajanju"** u **Postavke → CarPlay → Pauziraj reprodukciju pri spajanju**. Time se Evermusic zaustavlja čim se CarPlay priključi kako ne biste dobili iznenadni glasni zvuk s razina slušalica.
+- **Unaprijed pripremite popise pjesama kod kuće.** Pregledavanje desetaka albuma na cesti odvlači pažnju. Unaprijed napravite nekoliko "vožnja" popisa i na svakom omogućite **Izvanmrežni način rada** kako bi se reproducirali čak i bez mobilnog signala u tunelima i ruralnim područjima.
+- **Ostavite "Nastaviti pri povezivanju uređaja" isključeno** u **Postavke → Audio reproduktor → Općenito** (prema zadanim postavkama je isključeno). Evermusic tada ne nastavlja reprodukciju automatski čim se CarPlay priključi, pa ne dobivate iznenadni glasni zvuk s razina slušalica.
 - **Koristite glasovnu kontrolu.** Pritisnite gumb **glasovne naredbe** na upravljaču ili recite *"Hey Siri, play my Drive playlist in Evermusic"* — podrška za Siri Intents znači da možete pokrenuti reprodukciju, preskočiti pjesme i prilagoditi glasnoću bez dodirivanja zaslona.
 - **Prikvačite Now Playing widget na CarPlay nadzornu ploču** (pogledajte gornji odjeljak) kako ne biste trebali otvarati punu aplikaciju za pauziranje ili preskakivanje — većina radnji dostupna je jednim dodirom s nadzorne ploče.
-- **Smanjite brzinu čitača metapodataka**. Ako ste na mobilnim podacima s velikom bibliotekom, postavite **Postavke → Glazbena biblioteka → Čitanje metapodataka** na **Trenutna pjesma** kako aplikacija ne bi povlačila tisuće zahtjeva u oblaku u pozadini dok vozite.
+- **Smanjite brzinu čitača metapodataka**. Ako ste na mobilnim podacima s velikom bibliotekom, postavite **Postavke → Biblioteka → Skeniranje metapodataka → Način čitanja** na **Trenutna pjesma** kako aplikacija ne bi povlačila tisuće zahtjeva u oblaku u pozadini dok vozite.
 - **Onemogućite slike u CarPlay** kada je biblioteka ogromna. **Postavke → CarPlay → Prikaži slike → Isključeno** održava popise preglednim na sporijim head unitima i smanjuje vizualni nered.
 - **Ne čitajte Lyrics widget dok vozite.** Sigurno je na crvenom svjetlu ili s putnikom, ali inače zadržite pažnju na cesti i umjesto toga slušajte.
 

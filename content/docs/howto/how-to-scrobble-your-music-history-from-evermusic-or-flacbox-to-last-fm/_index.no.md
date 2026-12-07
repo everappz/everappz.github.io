@@ -34,15 +34,15 @@ readingTime: 2
 
 ## Hvordan aktivere Last.fm i Evermusic eller Flacbox
 
-1. **Start** Evermusic eller Flacbox, åpne **Tilkoblinger**-seksjonen (på iPhone / iPad) eller **All connections**-seksjonen på Mac.
-2. **Bla** til **Other Services**-seksjonen og trykk på **Last.fm**.
+1. **Start** Evermusic eller Flacbox og åpne **Innstillinger**.
+2. **Bla** til **App-innstillinger**-seksjonen og trykk på **Last.fm**.
 3. **Skriv inn** **Last.fm**-brukernavnet og passordet ditt, og trykk deretter **Koble til**. Vær trygg, appen lagrer ikke brukernavnet eller passordet ditt; den lagrer sikkert et tilgangstoken i enhetens nøkkelring. Dette tokenet brukes til å oppdatere lyttehistorikken din via den offisielle Last.fm API-en over en sikker tilkobling.
 
 ![Hvordan aktivere Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Hva som skjer etter tilkobling
 
-- Når du er tilkoblet, vil appen vise de **siste 10 scrobblede sporene** fra Last.fm-profilen din.
+- Når du er tilkoblet, viser Last.fm-skjermen **Tilkoblet som** med Last.fm-brukernavnet ditt og forklarer når et spor scrobbles: etter at det er ferdig avspilt, hvis det er minst 30 sekunder langt, har en tittel og har artist- eller albuminformasjon. Den viser også **Koble fra**-knappen.
 - Begynn å spille en sang, og appen vil **automatisk oppdatere lyttehistorikken din** på Last.fm.
 - **Offline scrobbling**: Hvis du er offline, lagrer appen avspillingshistorikken din lokalt og laster den opp til Last.fm når du er tilbake på nett.
 

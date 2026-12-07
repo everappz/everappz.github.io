@@ -18,7 +18,7 @@ Ce guide complet vous accompagnera dans le processus d'archivage (ZIP) des liste
 
 ### 1. Archiver une liste de lecture
 
-**1. Ouvrez la section Listes de lecture :** Lancez l'application et naviguez vers la section des listes de lecture.
+**1. Ouvrez la section Playlists :** Lancez l'application et naviguez vers la section des listes de lecture.
 
 **2. Sélectionnez une liste de lecture :** Choisissez la liste de lecture que vous souhaitez archiver.
 
@@ -78,8 +78,8 @@ En appuyant sur le fichier M3U généré, vous pouvez voir toutes les pistes de 
 1. Déplacez ou téléversez l'archive vers le nouvel appareil.
 2. Ouvrez l'application sur le nouvel appareil et localisez l'archive dans le répertoire local.
 3. Appuyez sur l'archive pour décompresser son contenu.
-4. Naviguez vers la section **Listes de lecture** :
-   - Appuyez sur **Plus d'actions** et sélectionnez **Importer une liste de lecture depuis un fichier**.
+4. Naviguez vers la section **Playlists** :
+   - Appuyez sur **Plus d'actions** et sélectionnez **Importer la playlist**.
 
 ![Image](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

@@ -112,7 +112,7 @@ Was es kann:
 
 Das Widget ist ideal für Nutzer, die Songtexte mitlesen wollen, während das Telefon auf dem Schreibtisch, einem Ständer oder dem Sperrbildschirm bei langem Hören liegt. Besonders gut funktioniert es mit Hörbüchern und podcastähnlichen Inhalten, bei denen Mitlesen das Verständnis erleichtert.
 
-Zum Aktivieren halte den Home-Bildschirm gedrückt, tippe auf **Bearbeiten > Widget hinzufügen**, suche nach **Evermusic** und wähle das **Songtext-Widget** in der gewünschten Größe.
+Zum Aktivieren halte den Home-Bildschirm gedrückt, tippe auf **Bearbeiten > Widget hinzufügen**, suche nach **Evermusic** und wähle das Widget **Liedtexte** in der gewünschten Größe.
 
 ## Weitere Verbesserungen
 

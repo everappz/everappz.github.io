@@ -32,7 +32,7 @@ Apri l'app e naviga alla sezione **Connessioni**.
 
 ![Sezione Connessioni](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Tocca **Connetti un servizio cloud** e seleziona **iCloud Drive** dall'elenco dei server cloud disponibili.
+Tocca **Connettere un'archiviazione cloud** e seleziona **iCloud Drive** dall'elenco dei server cloud disponibili.
 
 ![Connetti un servizio cloud](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -52,19 +52,19 @@ Per riprodurre file audio memorizzati nel cloud, tocca semplicemente qualsiasi f
 
 ![Lettore audio](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Se vuoi aggiungere file alla libreria musicale e organizzare le tracce per tag Artista, Album o Genere, apri la schermata **Libreria musicale**. Tocca il pulsante **Altre azioni** nell'angolo in alto a destra e seleziona **Impostazioni** per accedere alle impostazioni della libreria musicale.
+Se vuoi aggiungere file alla libreria musicale e organizzare le tracce per tag Artista, Album o Genere, apri la schermata **Libreria**. Tocca il pulsante **Altre azioni** nell'angolo in alto a destra e seleziona **Impostazioni** per accedere alle impostazioni della Libreria.
 
 ![Impostazioni libreria musicale](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-Nella schermata delle impostazioni della libreria musicale sono disponibili diverse opzioni. Per ora, concentrati sulla **Sincronizzazione Musica Online**.
+Nella schermata delle impostazioni della Libreria sono disponibili diverse opzioni. Per ora, concentrati sulla **Scansione dell'archiviazione cloud**.
 
 ![Sincronizzazione Musica Online](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Tocca **Sincronizzazione Musica Online** per procedere alla schermata successiva. Prima, attiva questa funzione. Su iPhone, hai anche l'opzione di scegliere il tipo di rete per la sincronizzazione: solo **Wi-Fi** o **Wi-Fi e dati cellulari**.
+Tocca **Scansione dell'archiviazione cloud** per procedere alla schermata successiva. Prima, attiva questa funzione con l'interruttore **Scansione dell'archiviazione cloud**. Su iPhone, hai anche l'opzione di scegliere il tipo di rete per la sincronizzazione: solo **Wi-Fi** o **Wi-Fi e dati cellulari**.
 
 ![Tipo di rete](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Tocca **Cartelle online sincronizzate** per iniziare la selezione delle cartelle. Quando selezioni una cartella, l'app scansionerà il contenuto della cartella e tutti i file audio trovati appariranno nella **Libreria musicale**. L'app crea solo collegamenti ai tuoi file multimediali situati su un server cloud.
+Nella sezione **Cartelle cloud**, tocca **Selezionare...** per iniziare la selezione delle cartelle. Quando selezioni una cartella, l'app scansionerà il contenuto della cartella e tutti i file audio trovati appariranno nella **Libreria**. L'app crea solo collegamenti ai tuoi file multimediali situati su un server cloud.
 
 ![Cartelle online sincronizzate](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Per ora, tocca il server iCloud connesso e seleziona le cartelle musicali. Tocca
 
 L'app inizierà a scansionare le cartelle selezionate e tutti i file trovati appariranno nella tua libreria musicale. Puoi anche impostare un intervallo di tempo per controllare la frequenza con cui l'app scansiona gli aggiornamenti sul tuo server cloud.
 
-Con la **Sincronizzazione in background abilitata**, l'app continua a scansionare anche quando è in esecuzione in background. Consigliamo di abilitare questa funzione per velocizzare il processo; tuttavia, tieni presente che se l'app consuma troppa energia in background, iOS potrebbe chiuderla.
+Con la **Scansione in background** abilitata, l'app continua a scansionare anche quando è in esecuzione in background. Consigliamo di abilitare questa funzione per velocizzare il processo; tuttavia, tieni presente che se l'app consuma troppa energia in background, iOS potrebbe chiuderla.
 
-Per una scansione più veloce, abilita la Sincronizzazione in background e avvia la riproduzione audio, poiché la riproduzione audio in background impedisce al sistema iOS/macOS di scaricare l'app dalla memoria. In alternativa, puoi tenere l'app aperta durante il processo di sincronizzazione.
+Per una scansione più veloce, abilita la Scansione in background e avvia la riproduzione audio, poiché la riproduzione audio in background impedisce al sistema iOS/macOS di scaricare l'app dalla memoria. In alternativa, puoi tenere l'app aperta durante il processo di sincronizzazione.
 
-Tocca **Avvia sincronizzazione** per iniziare e visualizza l'avanzamento della sincronizzazione in fondo a questa schermata.
+Tocca **Avviare scansione** per iniziare e visualizza l'avanzamento della sincronizzazione in fondo a questa schermata.
 
 Questo è tutto per la sincronizzazione online; andiamo avanti.
 
@@ -86,30 +86,31 @@ Questo è tutto per la sincronizzazione online; andiamo avanti.
 
 Un altro processo importante è la sincronizzazione dei metadati. Questo processo carica i metadati per le tracce aggiunte alla libreria musicale, permettendo all'app di raggrupparle per artista, album e genere usando i dati dai tag dei metadati.
 
-Per configurare questo, vai alla schermata **Impostazioni della libreria musicale** e tocca **Lettura dei metadati** per aggiornare le impostazioni.
+Per configurare questo, vai alla schermata delle impostazioni della **Libreria** e tocca **Scansione dei metadati** per aggiornare le impostazioni.
 
 ![Lettura dei metadati](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Modalità disponibili per il lettore di metadati:**
+**Modalità di lettura:** Nella sezione **Modalità di lettura**, attiva una qualsiasi combinazione di queste tre opzioni:
 
-- **Disattivato**: Il lettore di metadati sarà disattivato e verranno mostrati i nomi dei file invece dei dati dai tag audio.
 - **Canzone attuale**: L'applicazione leggerà i metadati solo per la canzone attualmente in riproduzione. Usa questa opzione se hai una connessione di rete lenta per impedire al lettore di metadati di inviare molte richieste al server cloud, che potrebbe causare interruzioni della riproduzione.
-- **Coda del lettore audio**: L'app leggerà i metadati per tutte le canzoni nella coda del lettore audio.
-- **Libreria musicale**: L'app leggerà i metadati per tutte le canzoni nella libreria musicale.
+- **Coda di riproduzione**: L'app leggerà i metadati per tutte le canzoni nella coda del lettore audio.
+- **Libreria**: L'app leggerà i metadati per tutte le canzoni nella libreria musicale.
+
+Se tutte e tre le opzioni sono disattivate, il lettore di metadati è disattivato e verranno mostrati i nomi dei file invece dei dati dai tag audio.
 
 **Velocità di lettura dei metadati**: Puoi regolare la velocità di lettura dei metadati per caricare i dati più velocemente, ma tieni presente che questo potrebbe usare più energia. Questa opzione è disponibile solo su Mac. Se vuoi aggiornare i metadati della tua libreria musicale più velocemente, considera l'uso della versione Mac dell'app, e poi usa la funzione di backup/ripristino dati nelle impostazioni dell'app per trasferire la libreria musicale dalla versione desktop alla versione iOS.
 
 **Importante**, il lettore di metadati aggiorna solo i metadati nella tua libreria musicale e non altera i file memorizzati nel tuo account cloud o nello storage locale. Se desideri modificare i metadati per i file audio, puoi farlo usando l'editor di tag integrato, che può essere attivato dall'azione corrispondente nel menu opzioni.
 
-Quando l'interruttore **Lettura dei metadati in background** è attivo, il lettore di metadati funziona in modalità background. Tuttavia, se l'app consuma molta energia durante la riproduzione audio, il sistema iOS potrebbe sospenderla. Per velocizzare la lettura dei metadati, collega il tuo dispositivo iOS a un caricatore, avvia la riproduzione audio per mantenere l'app attiva in background e abilita la lettura dei metadati in background. Oppure puoi lasciare l'app aperta e impostare **Schermo sempre attivo** nelle Impostazioni dell'app - menu Schermo (solo iOS). Questo disabiliterà il timer di blocco automatico, mantenendo l'app attiva continuamente.
+Quando l'interruttore **Scansione in background** è attivo, il lettore di metadati funziona in modalità background. Tuttavia, se l'app consuma molta energia durante la riproduzione audio, il sistema iOS potrebbe sospenderla. Per velocizzare la lettura dei metadati, collega il tuo dispositivo iOS a un caricatore, avvia la riproduzione audio per mantenere l'app attiva in background e abilita la lettura dei metadati in background. Oppure puoi lasciare l'app aperta e attivare **Impedire il blocco dello schermo** nel menu **Impostazioni → Finestra** dell'app. Questo disabiliterà il timer di blocco automatico, mantenendo l'app attiva continuamente.
 
 **Importante**, se hai una grande collezione musicale, è consigliabile usare la versione desktop dell'applicazione per la sincronizzazione dei metadati. Puoi poi usare la funzione di backup e ripristino dati per trasferire la libreria musicale sincronizzata dal desktop, disponibile nelle impostazioni dell'app.
 
-Quando **Normalizza codifica metadati** è abilitato, l'app normalizzerà automaticamente la codifica dei metadati per tutte le canzoni nella libreria musicale. Questo corregge problemi con codifica corrotta (ad esempio, dalla modifica di file su un PC Windows) e impedisce la visualizzazione di informazioni errate durante la riproduzione o l'aggiunta di una traccia alla libreria.
+Quando **Normalizzare la codifica dei metadati** è abilitato, l'app normalizzerà automaticamente la codifica dei metadati per tutte le canzoni nella libreria musicale. Questo corregge problemi con codifica corrotta (ad esempio, dalla modifica di file su un PC Windows) e impedisce la visualizzazione di informazioni errate durante la riproduzione o l'aggiunta di una traccia alla libreria.
 
 L'azione **Ricaricare i metadati** contrassegnerà tutti i file nella tua libreria musicale come con metadati mancanti, attivando il lettore di metadati per aggiornare i metadati per ogni file nella tua libreria.
 
-Tocca **Avvia lettura metadati** per avviare il lettore di metadati. L'avanzamento dell'operazione verrà visualizzato di seguito.
+Tocca **Avviare la scansione dei metadati** per avviare il lettore di metadati. L'avanzamento dell'operazione verrà visualizzato di seguito.
 
 ## Sincronizzazione Musica Offline
 
@@ -122,15 +123,15 @@ Per attivare la modalità offline per una cartella, tocca il pulsante **Altre az
 
 ![Abilitare la modalità offline](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-L'app aggiungerà la cartella selezionata alla coda di trasferimento. Puoi controllare la coda in Impostazioni - Gestore file - Attività di trasferimento.
+L'app aggiungerà la cartella selezionata alla coda di trasferimento. Puoi controllare la coda in Impostazioni - Gestore file - Attività di trasferimento file.
 
 ![Coda di trasferimento](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Tutti i file scaricati appariranno nella sezione **File locali - Cartelle offline**. Quando apporti modifiche alla cartella online sul server cloud (come aggiungere, rimuovere o aggiornare file), l'app controllerà gli aggiornamenti e sincronizzerà la copia locale di questa cartella sul tuo dispositivo.
 
-Ora torniamo alle **Impostazioni della libreria musicale** e apriamo la schermata **Sincronizzazione Musica Offline**.
+Ora apri **Impostazioni > Gestore file** e tocca **Cartelle offline sincronizzate** nella sezione **Cartelle offline**.
 
-Nella sezione **Cartelle offline sincronizzate**, puoi:
+Nella schermata **Cartelle offline sincronizzate**, puoi:
 
 - Avviare manualmente la sincronizzazione delle cartelle offline
 - Mostrare la cartella offline nella sua cartella contenitore
@@ -138,9 +139,9 @@ Nella sezione **Cartelle offline sincronizzate**, puoi:
 
 ![Cartelle offline sincronizzate](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Intervallo di tempo:** Puoi impostare l'intervallo di tempo per la frequenza con cui l'app deve controllare le cartelle offline per modifiche.
+**Intervallo di sincronizzazione:** Nella stessa schermata **Impostazioni > Gestore file**, puoi impostare l'intervallo di tempo per la frequenza con cui l'app deve controllare le cartelle offline per modifiche.
 
-**Avvia scansione cartelle locali:** Questa opzione scansiona tutte le cartelle locali situate nella directory Documents dell'applicazione per trovare file audio supportati. Tutti questi file locali vengono aggiunti senza problemi alla tua libreria musicale. Nota che i file locali memorizzati al di fuori di questa applicazione devono essere aggiunti alla libreria musicale manualmente, poiché le restrizioni di sicurezza iOS/macOS impediscono all'app di accedere ai file al di fuori della directory Documents dell'applicazione.
+**Avviare scansione** (in **Impostazioni > Libreria > Scansione dell'archiviazione locale**): Questa opzione scansiona tutte le cartelle locali situate nella directory Documents dell'applicazione per trovare file audio supportati. Tutti questi file locali vengono aggiunti senza problemi alla tua libreria musicale. Nota che i file locali memorizzati al di fuori di questa applicazione devono essere aggiunti alla libreria musicale manualmente, poiché le restrizioni di sicurezza iOS/macOS impediscono all'app di accedere ai file al di fuori della directory Documents dell'applicazione.
 
 **Importante:** È consigliabile avviare periodicamente la sincronizzazione musica offline per mantenere la tua libreria musicale aggiornata con i tuoi file locali.
 
@@ -149,11 +150,11 @@ Questo è tutto per oggi! Speriamo che questa guida ti aiuti a configurare la si
 ## FAQ
 
 {{% ls-details title="Posso riprodurre in streaming musica iCloud senza scaricare file sul mio iPhone?" closed="true" %}}
-Sì. Quando connetti iCloud Drive in Evermusic o Flacbox e usi la Sincronizzazione Musica Online, l'app crea collegamenti ai tuoi file cloud e li riproduce in streaming su richiesta. I file non vengono scaricati a meno che non abiliti esplicitamente la Modalità Offline.
+Sì. Quando connetti iCloud Drive in Evermusic o Flacbox e usi la Scansione dell'archiviazione cloud, l'app crea collegamenti ai tuoi file cloud e li riproduce in streaming su richiesta. I file non vengono scaricati a meno che non abiliti esplicitamente la Modalità Offline.
 {{% /ls-details %}}
 
 {{% ls-details title="Perché l'importazione della musica iCloud è lenta in Flacbox o Evermusic?" closed="true" %}}
-L'importazione lenta è solitamente causata dalla lettura dei metadati di una grande libreria tramite connessione mobile. Abilita la Sincronizzazione in background, avvia la riproduzione audio per mantenere l'app attiva e considera l'uso della versione Mac per la sincronizzazione iniziale di grandi collezioni.
+L'importazione lenta è solitamente causata dalla lettura dei metadati di una grande libreria tramite connessione mobile. Abilita la Scansione in background, avvia la riproduzione audio per mantenere l'app attiva e considera l'uso della versione Mac per la sincronizzazione iniziale di grandi collezioni.
 {{% /ls-details %}}
 
 {{% ls-details title="Questa guida funziona con servizi cloud diversi da iCloud?" closed="true" %}}

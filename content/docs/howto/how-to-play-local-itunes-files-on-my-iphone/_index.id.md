@@ -121,9 +121,9 @@ Untuk menghapus file audio yang disalin dari komputer ke aplikasi iOS menggunaka
 #### Menggunakan Pengelola File Bawaan  
 
 1. Buka bagian "File lokal".
-2. Ketuk tombol "Lebih banyak tindakan" di sudut kanan atas, dan pilih item menu "Pilih".
+2. Ketuk tombol "Tindakan lainnya" di sudut kanan atas, dan pilih item menu "Pilih".
 3. Pilih file yang ingin Anda hapus.
-4. Ketuk tindakan "Hapus". Jika tindakan ini tidak langsung terlihat, ketuk menu "Lebih banyak tindakan".
+4. Ketuk tindakan "Hapus". Jika tindakan ini tidak langsung terlihat, ketuk menu "Tindakan lainnya".
 5. Konfirmasi penghapusan di pesan pop-up.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Pilih File" width="400" >}}

@@ -72,7 +72,7 @@ Quản lý toàn bộ bộ sưu tập âm thanh trực tiếp trong ứng dụng
 
 - Đổi tên, di chuyển, xóa, tải lên và tải xuống tệp
 - Sắp xếp thư mục trong bất kỳ bộ nhớ đám mây đã kết nối nào
-- Chia sẻ tệp với các ứng dụng khác bằng **Open In**
+- Chia sẻ tệp với các ứng dụng khác bằng **Mở trong**
 
 ### Trình chỉnh sửa thẻ ID3
 

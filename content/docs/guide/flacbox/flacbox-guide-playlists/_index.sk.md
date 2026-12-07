@@ -1,5 +1,5 @@
 ---
-title: "Prehrávače"
+title: "Zoznamy skladieb"
 date: 2020-02-01
 description: "Naučte sa, ako vytvárať, importovať, spravovať a prispôsobovať prehrávače vo Flacbox na iPhone, iPad a Mac. Vytvárajte prehrávače z cloudových a lokálnych súborov, importujte M3U / M3U8 / CUE, preusporiadavajte skladby, upravujte obaly, archivujte do ZIP, exportujte do M3U / CSV / TXT a používajte offline režim."
 keywords: [
@@ -31,10 +31,10 @@ Tým sa otvorí dialóg Pridať skladby, kde si môžete ručne vybrať skladby,
 
 - **Knižnica** — skladby, ktoré sú už vo vašej hudobnej knižnici.
 - **Súbory v tejto aplikácii** — zvukové súbory v priečinku Dokumenty aplikácie (stiahnuté z cloudového úložiska, importované cez Wi-Fi Drive alebo pridané cez Finder File Sharing).
-- **Súbory na tomto zariadení** — zvukové súbory nachádzajúce sa inde na zariadení, nie v tejto aplikácii.
+- **Súbory v tomto zariadení** — zvukové súbory nachádzajúce sa inde na zariadení, nie v tejto aplikácii.
 - **Pripojenia** — online súbory nachádzajúce sa v rámci pripojených cloudových úložných služieb.
 
-Predvolene môžete každú skladbu pridať do prehrávača iba raz. Ak chcete povoliť duplicity, aktivujte túto funkciu v Nastavenia → Hudobná knižnica → Prehrávače → Duplicity v prehrávači → Povoliť.
+Predvolene môžete každú skladbu pridať do prehrávača iba raz. Ak chcete povoliť duplicity, aktivujte túto funkciu v Nastavenia → Knižnica → Zoznamy skladieb → Duplicitné položky v zozname skladieb → Povoliť.
 
 ## Import prehrávača
 
@@ -71,15 +71,15 @@ Keď otvoríte prehrávač, zobrazí sa obrazovka Detailu prehrávača. Nájdete
 K akciám prehrávača môžete pristupovať klepnutím na tlačidlo **„..."** vedľa názvu prehrávača. Dostupné akcie:
 
 - **Prehrať všetko** — pridá skladby prehrávača do novej fronty prehrávača.
-- **Prehrať ďalej** — pridá skladby prehrávača na začiatok existujúcej fronty prehrávača.
+- **Prehrať ako ďalšie** — pridá skladby prehrávača na začiatok existujúcej fronty prehrávača.
 - **Prehrať neskôr** — pridá skladby prehrávača na koniec existujúcej fronty prehrávača.
 - **Upraviť obrázok** — zmeňte obal prehrávača.
 - **Povoliť offline režim** — zapnite offline režim pre prehrávač. Existujúce aj nové skladby sa automaticky stiahnu. Prečítajte si viac o offline režime [tu](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Exportovať zoznam skladieb** — exportujte tento prehrávač do **M3U / M3U8 / CSV / TXT**, ako je opísané [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Exportovať zoznam** — exportujte tento prehrávač do **M3U / M3U8 / CSV / TXT**, ako je opísané [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Pridať do archívu** — archivujte tento prehrávač (vrátane súboru m3u, obalu a všetkých skladieb) do jedného ZIP, ako je opísané [tu](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Funkcia Premium.
-- **Pridať skladby** — pridajte ďalšie skladby do aktuálneho prehrávača.
+- **Pridať piesne** — pridajte ďalšie skladby do aktuálneho prehrávača.
 - **Premenovať** — premenujte prehrávač.
-- **Vymazať prehrávač** — vymaže prehrávač z hudobnej knižnice. **Túto akciu nie je možné vrátiť späť.**
+- **Odstrániť zoznam skladieb** — vymaže prehrávač z hudobnej knižnice. **Túto akciu nie je možné vrátiť späť.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — ďalšie akcie pre prehrávač na hlavnej obrazovke prehrávačov" image="/docs/guide/flacbox/img/more-actions-for-playlist-in-playlists-main-screen.webp" >}}
@@ -90,24 +90,24 @@ K akciám prehrávača môžete pristupovať klepnutím na tlačidlo **„..."**
 K akciám prehrávača môžete pristupovať klepnutím na tlačidlo **„..."** v pravom hornom rohu. Dostupné akcie:
 
 - **Vybrať** — aktivuje režim výberu skladieb, užitočné na vymazanie viacerých skladieb z prehrávača alebo zmenu ich poradia.
-- **Prehrať ďalej** — pridá skladby prehrávača na začiatok existujúcej fronty prehrávača.
+- **Prehrať ako ďalšie** — pridá skladby prehrávača na začiatok existujúcej fronty prehrávača.
 - **Prehrať neskôr** — pridá skladby prehrávača na koniec existujúcej fronty prehrávača.
-- **Pridať skladby** — pridajte nové skladby do prehrávača.
-- **Preusporiadať skladby** — manuálne zmeňte poradie skladieb v prehrávači pomocou drag-and-drop.
+- **Pridať piesne** — pridajte nové skladby do prehrávača.
+- **Zmeniť poradie skladieb** — manuálne zmeňte poradie skladieb v prehrávači pomocou drag-and-drop.
 - **Premenovať** — premenujte aktuálny prehrávač.
 - **Upraviť obrázok** — zmeňte obal aktuálneho prehrávača.
-- **Exportovať zoznam skladieb** — exportujte tento prehrávač do **M3U / M3U8 / CSV / TXT**. Prečítajte si viac [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Exportovať zoznam** — exportujte tento prehrávač do **M3U / M3U8 / CSV / TXT**. Prečítajte si viac [tu](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Pridať do archívu** — zazipujte aktuálny prehrávač vrátane všetkých skladieb a súboru m3u. Prečítajte si viac [tu](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Zoradiť** — zmeňte poradie skladieb v prehrávači. Možnosti zoradenia zahŕňajú **Názov skladby, Číslo skladby, Album, Interpret, Albumový interpret, Žáner, Skladateľ, Hodnotenie, Rok, Údery za minútu, Trvanie, Názov súboru, Dátum úpravy súboru, Dátum vytvorenia súboru** a **Manuálne**. Možnosť zoradenia **Manuálne** umožňuje manuálne preusporiadanie skladieb pomocou drag-and-drop.
+- **Zoradiť** — zmeňte poradie skladieb v prehrávači. Možnosti zoradenia zahŕňajú **Názov skladby, Číslo skladby, Album, Interpret, Albumový interpret, Žáner, Skladateľ, Hodnotenie, Rok, Údery za minútu, Trvanie, Názov súboru, Dátum úpravy súboru, Dátum vytvorenia súboru** a **Manuálny**. Možnosť zoradenia **Manuálny** umožňuje manuálne preusporiadanie skladieb pomocou drag-and-drop.
 - **Hľadať** — vyhľadajte konkrétnu skladbu v aktuálnom prehrávači.
 - **Mriežka / Zoznam** — zmeňte prezentáciu rozloženia obrazovky.
-- **Vymazať prehrávač** — vymaže prehrávač z hudobnej knižnice. Táto akcia nesmaže skladby z úložiska, ale **nie je možné ju vrátiť späť**.
+- **Odstrániť zoznam skladieb** — vymaže prehrávač z hudobnej knižnice. Táto akcia nesmaže skladby z úložiska, ale **nie je možné ju vrátiť späť**.
 
 ## Zmena poradia skladieb v prehrávači
 
 Ak chcete zmeniť poradie skladieb v prehrávači, klepnite na tlačidlo **„..."** v pravom hornom rohu a výberom **Vybrať** vstúpte do režimu výberu. Použite ovládací prvok preusporiadania a gestá drag-and-drop pri každej skladbe na jej presúvanie nahor alebo nadol. Klepnutím na ovládací prvok preusporiadania sa skladba presunie na začiatok zoznamu. Ak chcete ukončiť režim výberu a uplatniť zmeny, klepnite na **Hotovo**.
 
-Pre ešte jednoduchší pracovný postup pri dlhých prehrávačoch vyberte Viac akcií → Preusporiadať skladby a vstúpte do vyhradeného režimu drag-and-drop preusporiadania.
+Pre ešte jednoduchší pracovný postup pri dlhých prehrávačoch vyberte Viac akcií → Zmeniť poradie skladieb a vstúpte do vyhradeného režimu drag-and-drop preusporiadania.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — preusporiadanie skladieb v prehrávači" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -119,11 +119,11 @@ Ak chcete zmeniť obrázok obalu prehrávača, klepnite na tlačidlo **„..."**
 
 ## Pridanie skladieb do prehrávača
 
-Otvorte prehrávač a klepnite na tlačidlo **„..."** v pravom hornom rohu, potom výberom **Pridať skladby** otvorte dialóg. Vyberte skladby, ktoré chcete pridať, a potvrďte klepnutím na **Hotovo**.
+Otvorte prehrávač a klepnite na tlačidlo **„..."** v pravom hornom rohu, potom výberom **Pridať piesne** otvorte dialóg. Vyberte skladby, ktoré chcete pridať, a potvrďte klepnutím na **Hotovo**.
 
 ## Vymazanie viacerých skladieb z prehrávača
 
-Otvorte prehrávač, klepnite na tlačidlo **„..."** v pravom hornom rohu a výberom **Vybrať** vstúpte do režimu výberu. Vyberte skladby, ktoré chcete vymazať, a klepnite na **Vymazať z prehrávača** v dolnej časti obrazovky. Potvrďte klepnutím na **Hotovo**.
+Otvorte prehrávač, klepnite na tlačidlo **„..."** v pravom hornom rohu a výberom **Vybrať** vstúpte do režimu výberu. Vyberte skladby, ktoré chcete vymazať, a klepnite na **Odstrániť zo zoznamu skladieb** v dolnej časti obrazovky. Potvrďte klepnutím na **Hotovo**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — režim výberu na obrazovke detailu prehrávača" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -133,22 +133,22 @@ Otvorte prehrávač, klepnite na tlačidlo **„..."** v pravom hornom rohu a v�
 
 Každá skladba v prehrávači má zoznam akcií, dostupný klepnutím na tlačidlo **„..."**. Ak nevidíte všetky akcie, posuňte nadol. Môžete vymazať skladbu z prehrávača, stiahnuť ju, upraviť audio tagy a ďalšie.
 
-- **Prehrať ďalej** — pridá skladbu na začiatok fronty prehrávača.
+- **Prehrať ako ďalšie** — pridá skladbu na začiatok fronty prehrávača.
 - **Prehrať neskôr** — pridá skladbu na koniec fronty prehrávača.
-- **Pridať do prehrávača** — pridá skladbu do iného prehrávača.
-- **Pridať k obľúbeným** — označí skladbu ako obľúbenú pre rýchly prístup.
-- **Stiahnuť** — sprístupní skladbu offline. Zobrazí sa vo fronte prenosov a na karte **Lokálne súbory** v sekcii **Stiahnutá hudba** hudobnej knižnice.
-- **Upraviť audio tagy** — otvorí zabudovaný editor tagov na zmenu metadát skladby.
+- **Pridať do zoznamu skladieb** — pridá skladbu do iného zoznamu skladieb.
+- **Pridať medzi obľúbené** — označí skladbu ako obľúbenú pre rýchly prístup.
+- **Stiahnuť** — sprístupní skladbu offline. Zobrazí sa vo fronte prenosov a na karte **Miestne súbory** v sekcii **Súbory v tejto aplikácii** hudobnej knižnice.
+- **Upraviť audio značky** — otvorí zabudovaný editor tagov na zmenu metadát skladby.
 - **Otvoriť v** — exportuje skladbu a otvorí ju v inej aplikácii.
 - **Zobraziť v priečinku** — odhalí priečinok, kde sa nachádza zvukový súbor.
 - **Zobraziť vo Finderi** — pre súbory importované z Mac odhalí priečinok, kde sa nachádza zvukový súbor na Mac.
-- **Vymazať z prehrávača** — vymaže skladbu z prehrávača.
-- **Vymazať z cloudovej služby** — vymaže skladbu z prehrávača a priradené cloudovej služby. **Túto akciu nie je možné vrátiť späť.**
-- **Vymazať z hudobnej knižnice** — vymaže skladbu z hudobnej knižnice, pričom súbor v úložisku zostáva nedotknutý.
+- **Odstrániť zo zoznamu skladieb** — vymaže skladbu z prehrávača.
+- **Odstrániť z cloudového úložiska** — vymaže skladbu z prehrávača a priradenej cloudovej služby. **Túto akciu nie je možné vrátiť späť.**
+- **Odstrániť z knižnice** — vymaže skladbu z hudobnej knižnice, pričom súbor v úložisku zostáva nedotknutý.
 
 ## Dostupnosť
 
-Flacbox je plne prístupný s technológiou **VoiceOver**, pričom zabezpečuje, že každá komponenta má dobre navrhnutý štítok a popis. Keď je aktívny VoiceOver, aplikácia prekladá používateľské rozhranie do **Textového režimu**, zobrazuje iba prístupné a užitočné prvky na zlepšenie rýchlosti navigácie a pohodlia. Textový režim môžete tiež aktivovať v Nastavenia → Dostupnosť → Textový režim.
+Flacbox je plne prístupný s technológiou **VoiceOver**, pričom zabezpečuje, že každá komponenta má dobre navrhnutý štítok a popis. Keď je aktívny VoiceOver, aplikácia prekladá používateľské rozhranie do **Textového režimu**, zobrazuje iba prístupné a užitočné prvky na zlepšenie rýchlosti navigácie a pohodlia. Textový režim môžete tiež aktivovať v Nastavenia → Prístupnosť → Textový režim.
 
 ### Nastavenie pozície skladby v prehrávači pomocou VoiceOver
 

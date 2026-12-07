@@ -17,11 +17,11 @@ Uygulamadan sonlar, favoriler, albümler ve çalma listelerinizi harici bir dosy
 
 ## Format Seçin
 
-Sonlarınızı dışa aktarmak için 'Müzik kütüphanesi' bölümünü açın ve 'Sonlar' menü öğesini seçin.
+Sonlarınızı dışa aktarmak için 'Kütüphane' bölümünü açın ve 'Son Kullanılanlar' menü öğesini seçin.
 
 ![müzik kütüphanesi](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Sonraki ekranda sağ üst köşedeki 'Daha Fazla' düğmesine dokunun ve 'Şarkı listesini dışa aktar' seçeneğini seçin.
+Sonraki ekranda sağ üst köşedeki 'Daha Fazla' düğmesine dokunun ve 'Listeyi dışa aktar' seçeneğini seçin.
 
 ![sonları dışa aktar](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ The Everly Brothers,100 Greatest Feel Good,All I Have To Do Is Dream,2024-01-06 
 
 ## M3U Formatı
 
-Şimdi, çalma listesi dosyaları için fiili standart olan M3U formatına çalma listenizi dışa aktarma konusunda size rehberlik edeceğiz. Başarılı çalma listesi dışa aktarımının ana ön koşulu, çalma listesindeki tüm dosyaların aynı depolama alanında bulunması gerektiğidir; ister Google Drive gibi bir bulut hizmetinde, ister yerel dosyalarda veya cihazınızdaki dosyalarda olsun. Dışa aktarma işlemini başlatmak için herhangi bir çalma listesini açın ve sağ üst köşedeki 'Daha Fazla' düğmesine dokunun, ardından 'Şarkı listesini dışa aktar' menü öğesini seçin.
+Şimdi, çalma listesi dosyaları için fiili standart olan M3U formatına çalma listenizi dışa aktarma konusunda size rehberlik edeceğiz. Başarılı çalma listesi dışa aktarımının ana ön koşulu, çalma listesindeki tüm dosyaların aynı depolama alanında bulunması gerektiğidir; ister Google Drive gibi bir bulut hizmetinde, ister yerel dosyalarda veya cihazınızdaki dosyalarda olsun. Dışa aktarma işlemini başlatmak için herhangi bir çalma listesini açın ve sağ üst köşedeki 'Daha Fazla' düğmesine dokunun, ardından 'Listeyi dışa aktar' menü öğesini seçin.
 
 ![çalma listesi ekranı](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Sonraki ekranda, 'Medya dosyası konum türü' için iki seçenekle karşılaşacağınız 'M3U' dosya formatını seçin:
+Sonraki ekranda, 'Multimedya dosya yolu formatı' için iki seçenekle karşılaşacağınız 'M3U' dosya formatını seçin:
 
 ![dışa aktarma dosya formatı seçim ekranı](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Sonraki ekranda, 'Medya dosyası konum türü' için iki seçenekle karşılaşa
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-'Medya dosyası konum türü'nü seçtikten sonra 'Dışa Aktar' düğmesine dokunun. Uygulama, M3U dosyasını dışa aktarmak için bir hedef klasör seçmenizi isteyecektir. Seçiminizi onaylamak için 'Tamamlandı' düğmesine dokunun.
+'Multimedya dosya yolu formatı'nü seçtikten sonra 'Dışa Aktar' düğmesine dokunun. Uygulama, M3U dosyasını dışa aktarmak için bir hedef klasör seçmenizi isteyecektir. Seçiminizi onaylamak için 'Bitti' düğmesine dokunun.
 
 ![klasör seçin](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Buna dokunmak, dışa aktarılan dosyayı uygulamada gösterecektir.
 
 ![dosya listesinde dışa aktarılmış m3u dosyası](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Önceki adımda 'Medya dosyası konum türü' olarak 'Göreceli yol' seçtiyseniz, çıktı dosyası aşağıdaki formatta olacaktır:
+Önceki adımda 'Multimedya dosya yolu formatı' olarak 'Göreceli yol' seçtiyseniz, çıktı dosyası aşağıdaki formatta olacaktır:
 
 ```
 #EXTM3U

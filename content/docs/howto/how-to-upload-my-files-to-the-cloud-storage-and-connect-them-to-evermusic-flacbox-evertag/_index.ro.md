@@ -40,7 +40,7 @@ După finalizarea încărcării, deschideți Evermusic, Flacbox sau Evertag pe i
 
 ### Pasul 4.1: Deschideți Conexiuni
 
-Deschideți fila **Conexiuni** și apăsați **Conectați un serviciu cloud**.
+Deschideți fila **Conexiuni** și apăsați **Conectare la un serviciu de stocare în cloud**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

@@ -21,21 +21,19 @@ Evertag biedt een intuïtieve gebruikersinterface. Wat het onderscheidt van veel
 
 ## Secties
 
-Of je nu een iPhone, iPad of de compacte modus op een Mac gebruikt, alle appfuncties zijn eenvoudig toegankelijk via de tabbalk onderaan het scherm. Voor iPad- en Mac-gebruikers is hetzelfde menu te vinden aan de linkerkant van het scherm. Deze doordachte organisatie categoriseert alle appfuncties in eenvoudig toegankelijke secties, wat zorgt voor een gebruiksvriendelijke en efficiënte ervaring.
+Op iPhone (en in de compacte modus op een Mac) zijn alle appfuncties eenvoudig toegankelijk via de tabbalk onderaan het scherm: **Recent**, **Favorieten**, **Editor**, **Bestanden** en **Instellingen**. Op iPad en Mac staan dezelfde functies in de zijbalk aan de linkerkant van het scherm, gegroepeerd in **Snelle toegang**, **Verbindingen**, **Bestanden in deze applicatie** en **Bestanden op deze iPad/Mac**, en Instellingen open je via de knop Instellingen in de zijbalk. Deze doordachte organisatie categoriseert alle appfuncties in eenvoudig toegankelijke secties, wat zorgt voor een gebruiksvriendelijke en efficiënte ervaring.
 
-**Recenties:** Standaard tabblad dat opent wanneer de app start. Toont je onlangs geopende audiobestanden zodat je het bewerken kunt hervatten waar je was gebleven.
+**Recent:** Toont je onlangs geopende audiobestanden zodat je het bewerken kunt hervatten waar je was gebleven. Op iPad en Mac is dit het scherm dat opent wanneer de app start.
 
 **Favorieten:** Spring snel naar bestanden en mappen die je als favoriet hebt gemarkeerd — inclusief diep geneste cloudmappen.
 
-**Verbindingen:** Je kunt moeiteloos cloudopslagservices zoals iCloud Drive, Google Drive, MEGA, OneDrive en Dropbox verbinden, evenals je computer en persoonlijke NAS via dit scherm. Bovenaan het scherm staat ook een lijst **Snelle toegang** met de cloudmappen die je aan favorieten hebt toegevoegd voor toegang met één tik.
+**Bestanden:** Eén tabblad voor je cloud- en lokale bestanden. Je kunt moeiteloos cloudopslagservices zoals iCloud Drive, Google Drive, MEGA, OneDrive en Dropbox verbinden, evenals je computer en persoonlijke NAS via dit scherm (secties **Cloudopslag** en **Lokaal netwerk**). Bovenaan het scherm staat ook een lijst **Snelle toegang** met de mappen die je aan favorieten hebt toegevoegd voor toegang met één tik. Hier kun je ook je gedownloade bestanden vinden en beheren en ze bewerken met een reeks bestandsbeheeracties. Om toegang te krijgen tot de overdrachtsrij, ga je naar **Instellingen → Bestandsbeheerder → Bestandsoverdrachtstaken**; terwijl er overdrachten lopen, verschijnt er ook een knop **Bestandsoverdrachten** in de navigatiebalk.
 
-**Lokale bestanden:** Zoek en beheer je gedownloade bestanden moeiteloos, inclusief controle over de overdrachtsrij. Je kunt deze lokale bestanden bewerken met een reeks bestandsbeheeracties. Om toegang te krijgen tot de overdrachtsrij, tik je op het pictogram met draaiende pijlen linksboven in het scherm "Lokale bestanden".
+De lokale bestanden zijn verdeeld in twee categorieën: **Bestanden in deze applicatie**, met lokale bestanden in de map Documenten van de applicatie, en **Bestanden op deze iPad/iPhone/Mac**, met lokale bestanden op het apparaat maar buiten de map Documenten van de applicatie.
 
-Het gedeelte Lokale bestanden is verdeeld in twee categorieën: **Bestanden in deze applicatie**, met lokale bestanden in de map Documenten van de applicatie, en **Bestanden op deze iPad/iPhone/Mac**, met lokale bestanden op het apparaat maar buiten de map Documenten van de applicatie.
+**Instellingen:** Wijzig applicatie-instellingen, inclusief de editor voor audiotags (albumhoes schalen, ID3v2.4/dubbele tags, knoppen op het hoofdscherm), bestandsbeheerder, Wi-Fi Drive, toegangscode, personalisatie (thema, tabbalkitems, lijstdichtheid, contextmenustijl), vensterinstellingen (iPad/Mac) en taal.
 
-**Instellingen:** Wijzig applicatie-instellingen, inclusief de bestandsbeheerder, voorkeuren voor de audio-taggeditor (albumhoes schalen, ID3v2.4/dubbele tags, knoppen op het hoofdscherm), Wi-Fi Drive, personalisatie (app-pictogram, thema, lijstdichtheid, contextmenustijl), taal, toegangscode, toegankelijkheid en vensterinstellingen (iPad/Mac).
-
-**Taggeditor:** De taggeditor opent wanneer je op een bestand tikt of de optie "Audio-tags bewerken" kiest in het menu. Op iPad en Mac wordt de taggeditor weergegeven als de detailzijde van de hoofdgesplitste weergave, zodat het rechts blijft terwijl je links door bestanden navigeert.
+**Editor:** Het tabblad van de taggeditor. Op iPhone is dit het tabblad dat opent wanneer de app start, en de taggeditor opent ook wanneer je op een bestand tikt of de optie "Audiotags bewerken" kiest in het menu. Op iPad en Mac wordt de taggeditor weergegeven als de detailzijde van de hoofdgesplitste weergave, zodat het rechts blijft terwijl je links door bestanden navigeert.
 
 ## Meer acties
 
@@ -54,7 +52,7 @@ Je kunt deze werkbalk eenvoudig weergeven of verbergen met een eenvoudig veeggeb
 
 ## Contextmenu
 
-Elke cel in Evertag — een lokaal bestand, een cloudbestand, een map, een Recenties/Favorieten-vermelding, zelfs een verbonden cloudaccount — heeft een contextmenu. Het is de snelste manier om op een enkel item te handelen zonder de selectiemodus in te gaan en het toont alle relevante acties voor het itemtype.
+Elke cel in Evertag — een lokaal bestand, een cloudbestand, een map, een Recent/Favorieten-vermelding, zelfs een verbonden cloudaccount — heeft een contextmenu. Het is de snelste manier om op een enkel item te handelen zonder de selectiemodus in te gaan en het toont alle relevante acties voor het itemtype.
 
 ### Hoe het te openen
 
@@ -69,7 +67,7 @@ Hetzelfde gebaar werkt ook op de titelbalk van de map bovenaan rechts van het sc
 
 De exacte lijst hangt af van het item, maar je ziet doorgaans acties zoals:
 
-- **Audio-tags bewerken** — open het bestand in de ingebouwde taggeditor.
+- **Audiotags bewerken** — open het bestand in de ingebouwde taggeditor.
 - **Toevoegen aan Favorieten** — zet het bestand of de map vast op het tabblad Favorieten.
 - **Downloaden** — haal een cloudbestand of -map op voor offline gebruik; downloads verschijnen in de overdrachtsrij.
 - **Uploaden** — stuur een lokaal bestand of map naar een verbonden cloudservice.

@@ -50,7 +50,7 @@ Anda boleh mengendalikan folder yang berada di tempat lain pada peranti anda, bu
 2. Pilih folder di mana-mana lokasi pada peranti anda.
 3. Ia akan muncul di bahagian atas tab Dokumen dengan label **Bersambung**.
 
-Folder yang bersambung boleh baca dan tulis serta boleh dikongsi menerusi rangkaian seperti mana-mana folder lain. Untuk mengalih keluar salah satunya, buka **Maklumat**nya dan pilih **Putuskan Sambungan** - ini hanya menyahpaut ia sahaja; folder dan failnya tetap kekal pada peranti anda.
+Folder yang bersambung boleh baca dan tulis serta boleh dikongsi menerusi rangkaian seperti mana-mana folder lain. Untuk mengalih keluar salah satunya, buka menu lebih tindakan (•••)nya dan pilih **Putuskan Folder** - ini hanya menyahpaut ia sahaja; folder dan failnya tetap kekal pada peranti anda.
 
 ## Imbas dokumen menjadi PDF
 
@@ -66,7 +66,7 @@ Pengimbasan memerlukan peranti dengan kamera sebenar. Selepas itu anda boleh men
 
 Everdisk menyertakan suit **Alat PDF** terbina dalam untuk mengendalikan fail PDF. Buka menu lebih tindakan (•••) mana-mana PDF - atau skrin **Maklumat**nya - dalam tab Dokumen lalu ketik **Alat PDF**. Skrin ini menunjukkan lakaran kenit dan bilangan halaman PDF, serta mengumpulkan alatan ke dalam tiga bahagian. Jika PDF itu dilindungi kata laluan, Everdisk akan meminta kata laluannya terlebih dahulu. Alat PDF adalah percuma.
 
-**Optimum**
+**Optimumkan**
 
 - **Mampat** - jadikan PDF lebih kecil. Everdisk menunjukkan saiz semasa dan anggaran saiz hasil bagi setiap pilihan. **Standard** mengekalkan teks boleh dipilih dan hanya memampat semula imej; **Tinggi**, **Sederhana**, **Kecil** dan **Terkecil** memaparkan semula halaman sebagai imej pada resolusi yang lebih rendah (terbaik untuk imbasan dan foto, tetapi teks tidak lagi boleh dipilih).
 - **Pengecaman Teks (OCR)** - kenali teks dalam PDF. Pilih **PDF Boleh Cari** untuk menambah lapisan teks tersembunyi supaya dokumen boleh dicari dan teksnya boleh dipilih (halaman kelihatan serupa), atau **Fail Teks (.txt)** untuk menyimpan hanya teks yang dikenali di sebelah PDF.
@@ -96,7 +96,7 @@ Skrin **Maklumat** bagi mana-mana fail menunjukkan:
 - Satu pratonton.
 - **Lokasi** penuh (laluan) pada peranti anda.
 - Saiz, tarikh dicipta dan diubah suai, serta atribut media terperinci.
-- Untuk foto dan video yang mempunyai data lokasi, satu **peta dengan pin** dan butang **Buka dalam Peta**.
+- Untuk foto dan video yang mempunyai data lokasi, satu **peta dengan pin** dan butang **Buka dalam Maps**.
 - Satu butang **Kongsi**.
 
 ## Langkah seterusnya

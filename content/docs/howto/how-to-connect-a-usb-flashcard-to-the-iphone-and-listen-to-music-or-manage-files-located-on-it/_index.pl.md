@@ -54,7 +54,7 @@ Obecnie aplikacja obsługuje dyski SanDisk Flash z protokołami iXpand V1, iXpan
 
 ![Ekran ustawień dysku iXpand flash](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-Po znalezieniu obsługiwanego iXpand Flash Drive, na przykład: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), włóż go do portu Lightning i otwórz aplikację. Zobaczysz komunikat "Urządzenie podłączone" oraz informacje o urządzeniu.
+Po znalezieniu obsługiwanego iXpand Flash Drive, na przykład: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), włóż go do portu Lightning i otwórz aplikację. Zobaczysz komunikat "Urządzenie połączone" oraz informacje o urządzeniu.
 
 Po prostu otwórz ekran "Połączenia" i przewiń do sekcji "Podłączone akcesoria".
 

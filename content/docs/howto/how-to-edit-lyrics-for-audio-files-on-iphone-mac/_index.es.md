@@ -32,13 +32,13 @@ Para conectar un servicio de almacenamiento en la nube:
 
 - Ve a **Conexiones**
 
-- Toca **Conectar al almacenamiento en la nube**
+- Toca **Conectar un almacenamiento en la nube**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Conectar al almacenamiento en la nube" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- Selecciona un proveedor compatible, introduce tus credenciales y toca **Listo**
+- Selecciona un proveedor compatible, introduce tus credenciales y toca **Hecho**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Conectar al almacenamiento en la nube" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -64,7 +64,7 @@ Puedes editar etiquetas de audio para archivos almacenados directamente en tu di
 
 - En el selector de carpetas, elige el directorio al que deseas acceder y toca **"Abrir"** para confirmar.
 
-- Después de agregar la carpeta, tócala para ver los archivos en su interior.
+- Después de añadir la carpeta, tócala para ver los archivos en su interior.
 
 ### macOS
 
@@ -80,7 +80,7 @@ Puedes editar etiquetas de audio para archivos almacenados directamente en tu di
 
 - En el selector de carpetas, elige el directorio al que deseas acceder y toca **"Abrir"** para confirmar.
 
-- Después de agregar la carpeta, tócala para ver los archivos en su interior.
+- Después de añadir la carpeta, tócala para ver los archivos en su interior.
 
 
 ## Editor de etiquetas
@@ -100,7 +100,7 @@ Evertag ofrece dos modos de edición:
 
 - **Modo por lotes**  
   - Edita múltiples archivos a la vez y aplica metadatos compartidos.  
-  - Para activarlo, desplázate hacia abajo y toca **Editar varios archivos simultáneamente**.
+  - Para activarlo, desplázate hacia abajo y toca **Editar archivos simultáneamente**.
 
 ## Modo de archivo único
 
@@ -127,32 +127,32 @@ Después de editar, toca **Guardar** para aplicar los cambios.
 
 ## Editar letras
 
-Aquí te explicamos cómo agregar o actualizar **letras no sincronizadas** incrustadas en tus archivos de audio usando la aplicación Evertag.
+Aquí te explicamos cómo añadir o actualizar **letras no sincronizadas** incrustadas en tus archivos de audio usando la aplicación Evertag.
 
-### Toca el campo de texto "Letras no sincronizadas"
+### Toca el campo de texto "Letra"
 
-En el modo **Etiquetas extendidas**, desplázate hacia abajo y toca el campo de texto **Letras no sincronizadas**.
+En el modo **Etiquetas extendidas**, desplázate hacia abajo y toca el campo de texto **Letra**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Campo de texto de letras no sincronizadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Campo de texto de letra" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
-> Los archivos de audio que admiten **etiquetas ID3** (como `.mp3` o `.wav`) te permiten agregar letras en múltiples idiomas. Si estás editando un archivo con etiquetas ID3, Evertag habilita soporte multiidioma completo.  
-> Para otros formatos (por ejemplo, FLAC, M4A), solo se admite una única entrada de letras. Después de tocar el campo **Letras no sincronizadas**, podrás agregar o editar el contenido de las letras.
+> Los archivos de audio que admiten **etiquetas ID3** (como `.mp3` o `.wav`) te permiten añadir letras en múltiples idiomas. Si estás editando un archivo con etiquetas ID3, Evertag habilita soporte multiidioma completo.  
+> Para otros formatos (por ejemplo, FLAC, M4A), solo se admite una única entrada de letras. Después de tocar el campo **Letra**, podrás añadir o editar el contenido de las letras.
 
-### Agregar una nueva página (solo etiquetas ID3)
+### Añadir una nueva página (solo etiquetas ID3)
 
-Si estás editando etiquetas ID3, la siguiente pantalla mostrará un botón **Agregar nueva página**. Tócalo para comenzar a agregar una nueva entrada de letras.
+Si estás editando etiquetas ID3, la siguiente pantalla mostrará un botón **Añadir una nueva página**. Tócalo para comenzar a añadir una nueva entrada de letras.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Agregar nueva página de letras" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
+{{< ls-card title="" subtitle="Añadir nueva página de letras" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}
 {{< /cards >}}
 
 ### Elegir idioma, comentario y contenido de las letras
 
 En la pantalla de entrada de letras, podrás:
 - Seleccionar el **idioma** para tus letras (por defecto es inglés)
-- Agregar un **comentario** opcional
+- Añadir un **comentario** opcional
 - Introducir el **texto de las letras** real
 
 {{< cards cols="1">}}
@@ -166,12 +166,12 @@ Escribe o pega el contenido de tus letras. Evertag admite letras en formato LRC 
 > Consejo: ¿Buscas letras de alta calidad? Visita [lyricsify.com](https://www.lyricsify.com) para encontrar letras en formato LRC para miles de pistas.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Letras agregadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/added-lyrics.webp" >}}
+{{< ls-card title="" subtitle="Letras añadidas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/added-lyrics.webp" >}}
 {{< /cards >}}
 
-### Toca "Listo" para confirmar
+### Toca "Hecho" para confirmar
 
-Después de introducir tus letras, toca **Listo** en la página de letras. Luego toca **Listo** nuevamente en la pantalla anterior para confirmar tus cambios.
+Después de introducir tus letras, toca **Hecho** en la página de letras. Luego toca **Hecho** nuevamente en la pantalla anterior para confirmar tus cambios.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Letras guardadas" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/saved-lyrics.webp" >}}
@@ -205,7 +205,7 @@ Siguiendo estos pasos, tus letras estarán correctamente incrustadas en los meta
 Evertag admite más de 30 formatos de audio, incluyendo MP3, FLAC, WAV, M4A, OGG, AIFF y más. Puedes editar letras y otras etiquetas de metadatos en cualquiera de estos formatos.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Puedo agregar letras en múltiples idiomas?" closed="true" %}}
+{{% ls-details title="¿Puedo añadir letras en múltiples idiomas?" closed="true" %}}
 Sí, pero solo para archivos de audio que usan etiquetas ID3 (como MP3 y WAV). Para otros formatos como FLAC o M4A, solo se admite una única entrada de letras.
 {{% /ls-details %}}
 

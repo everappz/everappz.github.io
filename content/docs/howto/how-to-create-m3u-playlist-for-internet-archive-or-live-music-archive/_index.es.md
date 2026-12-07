@@ -82,7 +82,7 @@ Haz clic en el elemento que deseas y copia su URL de la barra de direcciones del
 
 ### 3. Pega la URL en el generador
 
-Regresa a [archivetom3u.com](https://archivetom3u.com) y pega la URL copiada en el campo de entrada.
+Vuelve a [archivetom3u.com](https://archivetom3u.com) y pega la URL copiada en el campo de entrada.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pega la URL del elemento en el generador M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/3.archive-to-m3u-paste-item-url.webp" >}}
@@ -134,10 +134,10 @@ Para reproducir el archivo `.m3u` descargado en tu dispositivo Apple, usa la apl
 
 ### 2. Importa la lista de reproducción
 
-Toca **Add Playlist**, luego elige **Import Playlist**.
+Toca el botón **más (+)**, luego elige **Importar lista de reproducción**.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Toca Import Playlist para agregar el M3U descargado" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
+  {{< ls-card title="" subtitle="Toca Import Playlist para añadir el M3U descargado" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
 {{< /cards >}}
 
 ### 3. Selecciona la ubicación de la lista de reproducción
@@ -164,7 +164,7 @@ En la mayoría de los casos, la lista de reproducción se guarda en tu carpeta *
   {{< ls-card title="" subtitle="Selecciona la carpeta de Descargas" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/12.select-downloads-folder.webp" >}}
 {{< /cards >}}
 
-Toca **Open** para confirmar la selección.
+Toca **Abrir** para confirmar la selección.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tu carpeta de Descargas ahora está conectada" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
@@ -174,7 +174,7 @@ Toca **Open** para confirmar la selección.
 
 Una vez conectada la carpeta, busca y selecciona tu archivo `.m3u`.
 
-Toca **Done** para confirmar la selección.
+Toca **Hecho** para confirmar la selección.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Selecciona el archivo de lista de reproducción M3U de la carpeta" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

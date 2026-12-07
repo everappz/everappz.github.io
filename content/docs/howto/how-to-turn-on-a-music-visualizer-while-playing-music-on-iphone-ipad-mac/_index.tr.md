@@ -1,7 +1,7 @@
 ---
 title: "iPhone, iPad ve Mac'te Müzik Çalarken Müzik Görselleştiricisi Nasıl Açılır"
 date: 2026-07-24
-description: "iPhone, iPad ve Mac'te müzik çalarken müzik görselleştiricisi kullanmak için eksiksiz bir rehber. Evermusic ve Flacbox'ta nasıl açılacağını, gerçek zamanlı Milkdrop (projectM) görsellerinin müziğinize nasıl tepki verdiğini, ekran üstü denetimleri, ön ayarları nasıl değiştireceğinizi veya Auto modunu nasıl kullanacağınızı ve OpenGL ile 500 ön ayarla iOS ve macOS'ta nasıl çalıştığını öğrenin."
+description: "iPhone, iPad ve Mac'te müzik çalarken müzik görselleştiricisi kullanmak için eksiksiz bir rehber. Evermusic ve Flacbox'ta nasıl açılacağını, gerçek zamanlı Milkdrop (projectM) görsellerinin müziğinize nasıl tepki verdiğini, ekran üstü denetimleri, ön ayarları nasıl değiştireceğinizi veya Otomatik modu nasıl kullanacağınızı ve OpenGL ile 500 ön ayarla iOS ve macOS'ta nasıl çalıştığını öğrenin."
 keywords: ["müzik görselleştiricisi iPhone", "müzik görselleştiricisi iPad", "müzik görselleştiricisi Mac", "müzik çalarken görselleştirici", "müzik görselleştiricisi nasıl açılır", "görselleştiriciyi etkinleştir iPhone", "Evermusic görselleştirici", "Flacbox görselleştirici", "Milkdrop iOS", "projectM iOS", "Milkdrop ön ayarları", "ses görselleştirici uygulaması", "500 görselleştirici ön ayarı", "OpenGL müzik görselleştiricisi", "iTunes görselleştirici alternatifi", "trippy müzik görselleri iPhone", "spektrum görselleştiricisi iOS", "tam ekran müzik görselleştiricisi"]
 tags: ["Evermusic", "Flacbox", "Görselleştirici", "Nasıl Yapılır", "Milkdrop", "projectM", "OpenGL", "iOS", "macOS", "Ön Ayarlar", "Müzik Çalar"]
 readingTime: 9
@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Kısa cevap:** [Evermusic](/products/evermusic) ve [Flacbox](/products/flacbox)'ın her ikisinde de müziğinizle uyumlu olarak hareket eden, renkli görseller çizen tam ekran bir **müzik görselleştiricisi** vardır. Onu **Şimdi Çalınıyor** çalarından (**⋯ Daha fazla eylem > Görselleştirme**) veya **Ayarlar > Görselleştirme**'den açın, ardından bir ön ayar veya **Auto** seçin ve **Görselleştirmeyi başlat**'a dokunun. Görselleştirici ekranında, denetimleri göstermek veya gizlemek için bir kez dokunun ve görünümü değiştirmek için **Önceki** ve **Sonraki** oklarını kullanın. İyi bilinen **Milkdrop (projectM)** motorunu **500 ön ayarla** kullanır, **OpenGL** ile işler ve **iPhone, iPad ve Mac**'te çalışır. Adımlar her iki uygulamada da aynıdır. Tüm adımlar aşağıdadır.
+**Kısa cevap:** [Evermusic](/products/evermusic) ve [Flacbox](/products/flacbox)'ın her ikisinde de müziğinizle uyumlu olarak hareket eden, renkli görseller çizen tam ekran bir **müzik görselleştiricisi** vardır. Onu **Şimdi Çalınıyor** çalarından (**⋯ Daha fazla eylem > Görselleştirme**) veya **Ayarlar > Görselleştirme**'den açın, ardından bir ön ayar veya **Otomatik** seçin ve **Görselleştirmeyi başlat**'a dokunun. Görselleştirici ekranında, denetimleri göstermek veya gizlemek için bir kez dokunun ve görünümü değiştirmek için **Önceki** ve **Sonraki** oklarını kullanın. İyi bilinen **Milkdrop (projectM)** motorunu **500 ön ayarla** kullanır, **OpenGL** ile işler ve **iPhone, iPad ve Mac**'te çalışır. Adımlar her iki uygulamada da aynıdır. Tüm adımlar aşağıdadır.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Müzik görselleştiricisi: Starfield Sectors ön ayarı" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,10 +42,10 @@ Her iki durumda da **ön ayar seçicisine** ulaşırsınız.
 
 Ön ayar seçici, görselleştiricinin nasıl başlayacağını seçtiğiniz basit bir listedir:
 
-- **Auto** listenin en üstünde yer alır. Uygulamanın ön ayarları kendi başına karıştırmasına izin vermek için onu seçin; yumuşak bir **çapraz geçişle** her **30 saniyede** bir yenisine geçer. Bu, hiçbir şeye dokunmadan gösterinin tadını çıkarmanın en kolay yoludur.
+- **Otomatik** listenin en üstünde yer alır. Uygulamanın ön ayarları kendi başına karıştırmasına izin vermek için onu seçin; yumuşak bir **çapraz geçişle** her **30 saniyede** bir yenisine geçer. Bu, hiçbir şeye dokunmadan gösterinin tadını çıkarmanın en kolay yoludur.
 - **Herhangi bir adlandırılmış ön ayar** (liste ada göre sıralanmıştır) görselleştiriciyi tam olarak o görünümde başlatır. Son kullandığınız ön ayar hatırlanır ve vurgulanır, böylece tekrar bulmak kolaydır.
 
-Seçiminizi yaptıktan sonra **Görselleştirmeyi başlat**'a dokunun ve tam ekran gösteri başlar. Uygulamanın ifade ettiği gibi: *"Başlamak için bir ön ayar seçin veya ön ayarları karıştıran, yumuşak bir çapraz geçişle her 30 saniyede bir geçen Auto modunu kullanın."*
+Seçiminizi yaptıktan sonra **Görselleştirmeyi başlat**'a dokunun ve tam ekran gösteri başlar. Uygulamanın ifade ettiği gibi: *"Başlamak için bir ön ayar seçin veya ön ayarlar arasında rastgele geçiş yapan ve her 30 saniyede bir yumuşak çapraz geçişle değişen Otomatik modu kullanın."*
 
 ## Görselleştirici Ekranındaki Denetimler
 
@@ -64,7 +64,7 @@ Ekran, görselleştirici açıkken ayrıca **açık kalır**, böylece gösterin
 Görünümü değiştirmenin iki kolay yolu vardır:
 
 1. **Elle.** Denetimleri göstermek için ekrana dokunun, ardından ön ayarlar arasında teker teker ilerlemek için **Önceki** ve **Sonraki** oklarını kullanın. İlerledikçe üstteki başlık ve sayaç güncellenir ve uygulama, bir sonraki sefer için indiğiniz son ön ayarı hatırlar.
-2. **Otomatik olarak.** Görselleştiriciyi **Auto** modunda başlatın (ön ayar seçiciden). Uygulama daha sonra ön ayarları sizin için karıştırır ve nazik bir çapraz geçişle her **30 saniyede** bir geçer, böylece gösteri kendi kendine değişmeye devam eder.
+2. **Otomatik olarak.** Görselleştiriciyi **Otomatik** modunda başlatın (ön ayar seçiciden). Uygulama daha sonra ön ayarları sizin için karıştırır ve nazik bir çapraz geçişle her **30 saniyede** bir geçer, böylece gösteri kendi kendine değişmeye devam eder.
 
 ## iPhone, iPad ve Mac
 
@@ -78,7 +78,7 @@ Her iki durumda da görseller, ister yerel bir FLAC dosyası, ister bir bulut s�
 ## İpuçları
 
 - Temiz, tam ekran bir görüntü için **bir kez dokunarak denetimleri gizleyin**, ardından geri getirmek için tekrar dokunun.
-- İlk seferde **Auto modunu deneyin**, ardından beğendiğiniz stilleri bulduğunuzda ön ayarları elle seçmeye geçin.
+- İlk seferde **Otomatik modu deneyin**, ardından beğendiğiniz stilleri bulduğunuzda ön ayarları elle seçmeye geçin.
 - **Sayaç (429 / 500 gibi)** favorileri hatırlamanıza yardımcı olur, böylece keyif aldığınız bir ön ayara geri dönebilirsiniz.
 - **Çalmaya devam edin.** Görseller müziği takip eder, bu yüzden parça ne kadar dinamikse sahne o kadar çok hareket eder.
 - **Mac'te**, görselleştirici penceresini ekranınıza veya ikinci bir ekrana uyacak şekilde yeniden boyutlandırın.
@@ -86,7 +86,7 @@ Her iki durumda da görseller, ister yerel bir FLAC dosyası, ister bir bulut s�
 ## SSS
 
 {{% ls-details title="Evermusic veya Flacbox'ta görselleştiriciyi nasıl açarım?" closed="true" %}}
-Şimdi Çalınıyor çalarını açın, ⋯ (Daha fazla eylem) düğmesine dokunun ve Görselleştirme'yi seçin. Ayrıca Ayarlar > Görselleştirme'den de açabilirsiniz. Sonra bir ön ayar (veya Auto) seçin ve Görselleştirmeyi başlat'a dokunun. Adımlar her iki uygulamada da aynıdır.
+Şimdi Çalınıyor çalarını açın, ⋯ (Daha fazla eylem) düğmesine dokunun ve Görselleştirme'yi seçin. Ayrıca Ayarlar > Görselleştirme'den de açabilirsiniz. Sonra bir ön ayar (veya Otomatik) seçin ve Görselleştirmeyi başlat'a dokunun. Adımlar her iki uygulamada da aynıdır.
 {{% /ls-details %}}
 
 {{% ls-details title="Görselleştirici neye dayanıyor?" closed="true" %}}
@@ -94,7 +94,7 @@ Milkdrop tarzı ön ayarları oynatan açık kaynaklı projectM motorunu kullan�
 {{% /ls-details %}}
 
 {{% ls-details title="Kaç tane görselleştirici ön ayarı var?" closed="true" %}}
-500 ön ayar. Her biri farklı bir animasyonlu sahnedir ve bunlar arasında Sonraki ve Önceki oklarıyla ilerleyebilir veya Auto modunun sizin için karıştırmasına izin verebilirsiniz.
+500 ön ayar. Her biri farklı bir animasyonlu sahnedir ve bunlar arasında Sonraki ve Önceki oklarıyla ilerleyebilir veya Otomatik modun sizin için karıştırmasına izin verebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Görselleştirici müziğe tepki verir mi?" closed="true" %}}
@@ -102,11 +102,11 @@ Evet. Görseller, çaldığınız sese gerçek zamanlı olarak tepki verir, böy
 {{% /ls-details %}}
 
 {{% ls-details title="Görselleştirici ön ayarını nasıl değiştiririm?" closed="true" %}}
-Denetimleri göstermek için ekrana bir kez dokunun, ardından ön ayarlar arasında geçiş yapmak için alttaki Önceki ve Sonraki oklarını kullanın. Değiştirdikçe üstteki ad ve sayaç (örneğin, 429 / 500) güncellenir. Uygulamanın ön ayarları otomatik olarak değiştirmesi için Auto modunda da başlayabilirsiniz.
+Denetimleri göstermek için ekrana bir kez dokunun, ardından ön ayarlar arasında geçiş yapmak için alttaki Önceki ve Sonraki oklarını kullanın. Değiştirdikçe üstteki ad ve sayaç (örneğin, 429 / 500) güncellenir. Uygulamanın ön ayarları otomatik olarak değiştirmesi için Otomatik modunda da başlayabilirsiniz.
 {{% /ls-details %}}
 
-{{% ls-details title="Auto modu nedir?" closed="true" %}}
-Ön ayar seçiciden seçilen Auto modu, ön ayarları kendi başına karıştırır ve yumuşak bir çapraz geçişle her 30 saniyede bir yenisine geçer. Ekrana dokunmadan gösterinin tadını çıkarmanın en kolay yoludur.
+{{% ls-details title="Otomatik modu nedir?" closed="true" %}}
+Ön ayar seçiciden seçilen Otomatik modu, ön ayarları kendi başına karıştırır ve yumuşak bir çapraz geçişle her 30 saniyede bir yenisine geçer. Ekrana dokunmadan gösterinin tadını çıkarmanın en kolay yoludur.
 {{% /ls-details %}}
 
 {{% ls-details title="Ekran üstü denetimleri nasıl gizlerim?" closed="true" %}}

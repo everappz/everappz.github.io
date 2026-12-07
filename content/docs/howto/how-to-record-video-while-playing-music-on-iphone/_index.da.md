@@ -27,7 +27,7 @@ Tilføj musik ved hjælp af [WiFi Drive](/docs/howto/how-to-transfer-music-from-
 
 ## Skift lydoutputtilstand
 
-Åbn appens "Indstillinger" - "Lydafspiller" - "Generelt" - "Lydoutputtilstand" og skift til "Blandet tilstand".
+Åbn appens "Indstillinger" - "Lydafspiller" - "Generelt" - "Lydudgangstilstand" og skift til "Blandet tilstand".
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="Lydoutputtilstand - Blandet" width="400" >}}
 

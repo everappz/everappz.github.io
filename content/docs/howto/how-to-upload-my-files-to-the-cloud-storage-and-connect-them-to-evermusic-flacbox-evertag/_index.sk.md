@@ -40,7 +40,7 @@ Po dokončení nahrávania otvorte Evermusic, Flacbox alebo Evertag na vašom iP
 
 ### Krok 4.1: Otvorte Pripojenia
 
-Otvorte kartu **Pripojenia** a ťuknite na **Pripojiť cloudovú službu**.
+Otvorte kartu **Pripojenia** a ťuknite na **Pripojiť cloudové úložisko**.
 
 {{< figure src="/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag/21260c_7fcd5b0dbe954ad19a922b64df9f40b2~mv2.png" alt="Evermusic: Connect a cloud service" width="400" >}}
 

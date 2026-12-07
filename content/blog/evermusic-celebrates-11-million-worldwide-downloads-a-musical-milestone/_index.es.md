@@ -64,7 +64,7 @@ Tu biblioteca de música se mantiene sincronizada en iPhone, iPad y Mac. Sube un
 
 ## ¿Para quién es Evermusic?
 
-Evermusic está diseñado para cualquier persona que almacene música en la nube o en almacenamiento local. Ya sea que gestiones grandes bibliotecas FLAC, crees listas de reproducción para entrenar o escuches audiolibros, Evermusic lo maneja todo en iPhone, iPad y Mac.
+Evermusic está diseñado para cualquier persona que almacene música en la nube o en almacenamiento local. Ya sea que gestiones grandes bibliotecas FLAC, crees listas de reproducción para entrenar o escuches audiolibros, Evermusic lo gestiona todo en iPhone, iPad y Mac.
 
 [Descarga Evermusic](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) desde la App Store y pruébalo tú mismo.
 

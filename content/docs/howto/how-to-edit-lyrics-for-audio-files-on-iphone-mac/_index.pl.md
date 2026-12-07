@@ -32,7 +32,7 @@ Aby połączyć usługę przechowywania w chmurze:
 
 - Przejdź do **Połączenia**
 
-- Dotknij **Połącz z chmurą**
+- Dotknij **Połącz pamięć w chmurze**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Połącz z chmurą" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -44,7 +44,7 @@ Aby połączyć usługę przechowywania w chmurze:
 {{< ls-card title="" subtitle="Połącz z chmurą" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- Po połączeniu Twoja chmura pojawi się w sekcji **Przechowywanie w chmurze** aplikacji.
+- Po połączeniu Twoja chmura pojawi się w sekcji **Pamięć w chmurze** aplikacji.
 
 - Dotknij połączonej chmury, aby przeglądać i ładować zawartość jej folderów.
   
@@ -85,7 +85,7 @@ Możesz edytować tagi audio plików przechowywanych bezpośrednio na urządzeni
 
 ## Edytor tagów
 
-**Edytor tagów** to główny ekran aplikacji Evertag, na którym możesz przeglądać i edytować metadane plików audio. Otwórz ten ekran, dotykając pliku z sekcji **Pliki lokalne** lub z dowolnego połączonego konta **przechowywania w chmurze**.
+**Edytor tagów** to główny ekran aplikacji Evertag, na którym możesz przeglądać i edytować metadane plików audio. Otwórz ten ekran, dotykając pliku z sekcji **Pliki lokalne** lub z dowolnego połączonego konta **pamięci w chmurze**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Ekran edytora tagów Evertag" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-audio-file-tag-editor.webp" >}}
@@ -98,15 +98,15 @@ Evertag oferuje dwa tryby edycji:
 - **Tryb pojedynczego pliku**  
   - Nawiguj między plikami, przesuwając w lewo lub w prawo na karuzeli okładek.  
 
-- **Tryb zbiorczy**  
+- **Tryb wsadowy**  
   - Edytuj wiele plików jednocześnie i zastosuj wspólne metadane.  
-  - Aby aktywować, przewiń w dół i dotknij **Edytuj kilka plików jednocześnie**.
+  - Aby aktywować, przewiń w dół i dotknij **Edytuj pliki jednocześnie**.
 
 ## Tryb pojedynczego pliku
 
 Domyślnie aplikacja otwiera edytor tagów w trybie pojedynczego pliku z włączonymi tylko głównymi opcjami edycji. W tym trybie możesz edytować najczęstsze pola metadanych, takie jak: Tytuł utworu, Podtytuł, Wykonawca albumu, Album, Wykonawca, Kompozytor, Performer, Gatunek, Komentarz, Uderzenia na minutę, Podcast, Kompilacja, Numer płyty, Numer utworu, Suma utworów, Ocena, Rok.
 
-Aby uzyskać dostęp do wszystkich dostępnych tagów, przewiń na dół ekranu i dotknij opcji **Pokaż rozszerzone tagi**. Spowoduje to przełączenie edytora w tryb rozszerzony, umożliwiając edycję ponad **120 pól metadanych**, w tym **tagów MusicBrainz**, **tekstów piosenek**, **ocen treści** i więcej.
+Aby uzyskać dostęp do wszystkich dostępnych tagów, przewiń na dół ekranu i dotknij opcji **Wyświetl rozszerzone tagi**. Spowoduje to przełączenie edytora w tryb rozszerzony, umożliwiając edycję ponad **120 pól metadanych**, w tym **tagów MusicBrainz**, **tekstów piosenek**, **ocen treści** i więcej.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dolny panel akcji" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -129,16 +129,16 @@ Po edycji dotknij **Zapisz**, aby zastosować zmiany.
 
 Oto jak dodać lub zaktualizować **niezsynchronizowane teksty piosenek** osadzone w plikach audio za pomocą aplikacji Evertag.
 
-### Dotknij pola tekstowego „Niezsynchronizowane teksty"
+### Dotknij pola tekstowego „Tekst piosenki"
 
-W trybie **Rozszerzone tagi** przewiń w dół i dotknij pola tekstowego **Niezsynchronizowane teksty**.
+W trybie **Rozszerzone tagi** przewiń w dół i dotknij pola tekstowego **Tekst piosenki**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Pole tekstowe niezsynchronizowanych tekstów" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Pole tekstowe Tekst piosenki" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Pliki audio obsługujące **tagi ID3** (takie jak `.mp3` lub `.wav`) pozwalają dodawać teksty w wielu językach. Jeśli edytujesz plik z tagami ID3, Evertag włącza pełne wsparcie wielojęzyczne.  
-> Dla innych formatów (np. FLAC, M4A) obsługiwany jest tylko jeden wpis tekstowy. Po dotknięciu pola **Niezsynchronizowane teksty** będziesz mógł dodać lub edytować treść tekstów.
+> Dla innych formatów (np. FLAC, M4A) obsługiwany jest tylko jeden wpis tekstowy. Po dotknięciu pola **Tekst piosenki** będziesz mógł dodać lub edytować treść tekstów.
 
 ### Dodaj nową stronę (tylko tagi ID3)
 

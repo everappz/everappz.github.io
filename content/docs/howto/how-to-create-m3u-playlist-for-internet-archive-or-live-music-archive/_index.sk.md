@@ -126,15 +126,15 @@ Pre prehranie stiahnutého súboru `.m3u` na vašom zariadení Apple použite ap
 
 {{< ls-app-details ids="1564384601, 885367198" notes="false" >}}
 
-### 1. Otvorte Evermusic a prejdite na Playlisty
+### 1. Otvorte Evermusic a prejdite na Zoznamy skladieb
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Otvorte Evermusic a prejdite na Playlisty" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
+  {{< ls-card title="" subtitle="Otvorte Evermusic a prejdite na Zoznamy skladieb" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/8.evermusic-app-playlists.webp" >}}
 {{< /cards >}}
 
 ### 2. Importujte playlist
 
-Klepnite na **Add Playlist**, potom zvoľte **Import Playlist**.
+Klepnite na tlačidlo **plus (+)**, potom zvoľte **Importovať zoznam skladieb**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Klepnite na Import Playlist pre pridanie stiahnutého M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -164,7 +164,7 @@ Vo väčšine prípadov je playlist uložený vo vašom priečinku **Downloads**
   {{< ls-card title="" subtitle="Vyberte priečinok Stiahnuté" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/12.select-downloads-folder.webp" >}}
 {{< /cards >}}
 
-Klepnite na **Open** pre potvrdenie výberu.
+Klepnite na **Otvoriť** pre potvrdenie výberu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Váš priečinok Stiahnuté je teraz pripojený" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
@@ -174,7 +174,7 @@ Klepnite na **Open** pre potvrdenie výberu.
 
 Keď je priečinok pripojený, nájdite a vyberte svoj súbor `.m3u`.
 
-Klepnite na **Done** pre potvrdenie výberu.
+Klepnite na **Hotovo** pre potvrdenie výberu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Vyberte súbor M3U playlistu z priečinka" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

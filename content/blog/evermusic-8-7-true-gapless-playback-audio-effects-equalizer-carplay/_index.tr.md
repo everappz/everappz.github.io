@@ -1,7 +1,7 @@
 ---
-title: "Evermusic 8.7: Gerçek Boşluksuz Çalma, Ses Efektleri, Ses Düzeyi Normalizasyonu, Yeniden Tasarlanan Ekolayzer"
+title: "Evermusic 8.7: Gerçek Boşluksuz Çalma, Ses Efektleri, Ses Düzeyini Normalleştirme, Yeniden Tasarlanan Ekolayzır"
 date: 2026-07-05
-description: "iPhone, iPad ve Mac için Evermusic 8.7; gerçek boşluksuz çalma, beş stüdyo ses efekti (Reverb, Delay, Distortion, Kompresör, Crossfeed), EBU R128 ses düzeyi normalizasyonu, ön ayar içe/dışa aktarımlı yeniden tasarlanmış 10 bantlı ekolayzer, FLAC ve Ogg Vorbis destekli yeniden yapılandırılmış AVAudioEngine yayın motoru ve daha hızlı, daha doğru CarPlay ile Şimdi Çalınıyor ekliyor."
+description: "iPhone, iPad ve Mac için Evermusic 8.7; gerçek boşluksuz çalma, beş stüdyo ses efekti (Reverb, Delay, Distortion, Compressor, Crossfeed), EBU R128 ses düzeyi normalizasyonu, ön ayar içe/dışa aktarımlı yeniden tasarlanmış 10 bantlı ekolayzır, FLAC ve Ogg Vorbis destekli yeniden yapılandırılmış AVAudioEngine yayın motoru ve daha hızlı, daha doğru CarPlay ile Şimdi Çalınıyor ekliyor."
 keywords: ["Evermusic 8.7", "Evermusic güncellemesi", "gerçek boşluksuz çalma iPhone", "boşluksuz müzik çalar iOS", "boşluksuz çalma CarPlay", "müzik çalar ses efektleri iPhone", "reverb delay distortion kompresör crossfeed iOS", "crossfeed kulaklık iOS", "ses düzeyi normalizasyonu iPhone", "ses yüksekliği normalizasyonu müzik çalar", "EBU R128 normalizasyonu iOS", "replay gain alternatifi iPhone", "10 bantlı ekolayzer iPhone", "grafik ekolayzer iOS uygulaması", "ekolayzer ön ayar içe dışa aktarma", "FLAC çalar iPhone", "Ogg Vorbis çalar iOS", "kayıpsız müzik çalar iPhone 2026", "AVAudioEngine müzik çalar", "CarPlay müzik çalar iPhone", "Şimdi Çalınıyor kilit ekranı doğruluğu", "bulut müzik çalar iOS 2026"]
 tags: ["Evermusic", "Evermusic 8.7", "Boşluksuz Çalma", "Ses Efektleri", "Reverb", "Delay", "Distortion", "Kompresör", "Crossfeed", "Ses Düzeyi Normalizasyonu", "EBU R128", "Ekolayzer", "FLAC", "Ogg Vorbis", "CarPlay", "Şimdi Çalınıyor", "Liquid Glass", "Yenilikler"]
 cascade:
@@ -14,13 +14,13 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Özet:** [Evermusic 8.7](/products/evermusic), iPhone, iPad ve Mac için bir ses kalitesi sürümüdür. **Gerçek boşluksuz çalma** (parçalar arasında duraklama, tıklama veya tık sesi yok), tam bir **stüdyo ses efektleri** seti — Reverb, Delay, Distortion, Kompresör ve Crossfeed — ve ReplayGain etiketleri olmadan ses yüksekliğini şarkıdan şarkıya tutarlı tutan **EBU R128 ses düzeyi normalizasyonu** getirir. **10 bantlı ekolayzer**, yeni kaydırıcılar, daha hızlı ön ayar değiştirme, içe ve dışa aktarabileceğiniz özel ön ayarlar ve daha iyi bir yatay ile iPad düzeniyle yeniden tasarlandı. Kaputun altında, **yeniden yapılandırılmış bir AVAudioEngine yayın motoru** güvenilirliği ve format desteğini iyileştirir; **FLAC** ve **Ogg Vorbis** dâhil. **CarPlay** ve **Şimdi Çalınıyor**, kilit ekranında, arabada ve kulaklık uzaktan kumandalarında daha hızlı ve daha doğru.
+**Özet:** [Evermusic 8.7](/products/evermusic), iPhone, iPad ve Mac için bir ses kalitesi sürümüdür. **Gerçek boşluksuz çalma** (parçalar arasında duraklama, tıklama veya tık sesi yok), tam bir **stüdyo ses efektleri** seti — Reverb, Delay, Distortion, Compressor ve Crossfeed — ve ReplayGain etiketleri olmadan ses yüksekliğini şarkıdan şarkıya tutarlı tutan **EBU R128 ses düzeyi normalizasyonu** getirir. **10 bantlı ekolayzır**, yeni kaydırıcılar, daha hızlı ön ayar değiştirme, içe ve dışa aktarabileceğiniz özel ön ayarlar ve daha iyi bir yatay ile iPad düzeniyle yeniden tasarlandı. Kaputun altında, **yeniden yapılandırılmış bir AVAudioEngine yayın motoru** güvenilirliği ve format desteğini iyileştirir; **FLAC** ve **Ogg Vorbis** dâhil. **CarPlay** ve **Şimdi Çalınıyor**, kilit ekranında, arabada ve kulaklık uzaktan kumandalarında daha hızlı ve daha doğru.
 
 ---
 
 ## Merhaba herkese!
 
-Evermusic 8.7 indirmeye hazır. Bu güncelleme tamamen müziğinizin nasıl *duyulduğu* ile ilgili. Çalma motorunu gerçek boşluksuz çalma için yeniden yapılandırdık, bir stüdyo kalitesinde ses efektleri paketi ekledik, ses yüksekliği normalizasyonu getirdik ve ekolayzeri kaydırıcılardan yukarıya doğru yeniden tasarladık. Her şey Apple'ın yeni **Liquid Glass** tasarımına sarıldı.
+Evermusic 8.7 indirmeye hazır. Bu güncelleme tamamen müziğinizin nasıl *duyulduğu* ile ilgili. Çalma motorunu gerçek boşluksuz çalma için yeniden yapılandırdık, bir stüdyo kalitesinde ses efektleri paketi ekledik, ses yüksekliği normalizasyonu getirdik ve ekolayzırı kaydırıcılardan yukarıya doğru yeniden tasarladık. Her şey Apple'ın yeni **Liquid Glass** tasarımına sarıldı.
 
 [Evermusic 8.7'yi App Store'dan indirin](https://apps.apple.com/app/evermusic-offline-music-player/id885367198) veya mevcut sürümünüzden güncelleyin. Evermusic, isteğe bağlı uygulama içi yükseltmelerle ücretsiz bir indirmedir.
 
@@ -42,7 +42,7 @@ Her efekt, tek dokunuşta harika bir ses elde etmeniz için **özenle seçilmiş
 
 Sıkı bir odadan katedrale kadar bir mekân hissi katar. Apple'ın `AVAudioUnitReverb`'i üzerine kurulu olarak **13 oda ön ayarı** (Small Room, Medium Hall, Plate, Cathedral ve daha fazlası) ile 0'dan %100'e kadar bir **wet/dry mix** denetimi sunar, böylece ne kadar mekân ekleyeceğinize siz karar verirsiniz.
 
-### Delay (Eko)
+### Delay (Echo)
 
 **10 ön ayarlı** klasik bir eko — Slapback, Tape Echo, Dub, Ambient ve diğerleri. **Delay süresini** (2 saniyeye kadar), **feedback**'i (kaç tekrar), tekrarları ısıtmak için bir **alçak geçiren cutoff** ve **wet/dry mix**'i ayarlayabilirsiniz.
 
@@ -50,7 +50,7 @@ Sıkı bir odadan katedrale kadar bir mekân hissi katar. Apple'ın `AVAudioUnit
 
 İnce bir tırtıktan tam lo-fi yıkıma kadar, `AVAudioUnitDistortion` tarafından yönlendirilir; **22 karakter ön ayarı** (Bit Brush, Cellphone Concert, Radio Tower ve daha fazlası), bir **pre-gain** sürüş denetimi ve efekti temiz sinyale geri karıştırabileceğiniz bir wet/dry mix ile.
 
-### Kompresör
+### Compressor
 
 Yüksek ve sessiz pasajları dengeleyen bir dinamik işlemci (Apple'ın `AUDynamicsProcessor`'ı). Tam profesyonel denetim setini sunar — **threshold, ratio/headroom, attack, release, expansion ve makeup gain** — gerçek durumlara göre ayarlanmış **10 ön ayarla**: aralarında Voice / Podcast, Late Night, Movie Dialog, Streaming Match ve Maximum Loudness.
 
@@ -58,7 +58,7 @@ Yüksek ve sessiz pasajları dengeleyen bir dinamik işlemci (Apple'ın `AUDynam
 
 Crossfeed, sol kanaldan biraz sağa ve tersine karıştırarak — tıpkı kulaklarınızın gerçek hoparlörleri duyduğu gibi — kulaklık dinlemesini daha doğal kılar. İyi bilinen **Bauer stereophonic-to-binaural (bs2b)** algoritması üzerine kuruludur; **crossfeed düzeyi** ve **cutoff frekansı** üzerinde denetim ve audiofil favorisi *Chu Moy* ile *Jan Meier* ayarları dâhil **6 ön ayar** içerir. Özellikle eski, sert pan yapılmış 1960'lar ve 1970'ler stereo mikslerinde iyidir.
 
-## Ses Düzeyi Normalizasyonu
+## Ses Düzeyini Normalleştirme
 
 Hiç bir parçanın gümbürdediği ve bir sonrakinin fısıltı olduğu bir çalma listesi oluşturdunuz mu? Ses düzeyi normalizasyonu bunu düzeltir. Evermusic 8.7, her parçanın gerçek algılanan ses yüksekliğini ölçmek ve nazikçe tutarlı bir hedefe yönlendirmek için **EBU R128 ses yüksekliği ölçümünü** (yayıncılıkta ve yayın hizmetlerinde kullanılan aynı ITU-R BS.1770 standardı) kullanır.
 
@@ -73,9 +73,9 @@ Dört ön ayar yaygın durumları kapsar:
 
 Artık şarkılar arasında ses düzeyine uzanmanıza gerek yok.
 
-## Yeniden Tasarlanan Ekolayzer
+## Yeniden Tasarlanan Ekolayzır
 
-Evermusic'in **10 bantlı grafik ekolayzeri** tam bir yeniden tasarım aldı. Bantlar **32 Hz ile 16 kHz** arasını kapsar (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), her biri ince 0,1 dB adımlarla **−12 dB'den +12 dB'ye** ayarlanabilir; yükseltirken kırpılmayı önlemek için −24 dB'den +24 dB'ye bir **ön yükselteç** ile.
+Evermusic'in **10 bantlı grafik ekolayzırı** tam bir yeniden tasarım aldı. Bantlar **32 Hz ile 16 kHz** arasını kapsar (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), her biri ince 0,1 dB adımlarla **−12 dB'den +12 dB'ye** ayarlanabilir; yükseltirken kırpılmayı önlemek için −24 dB'den +24 dB'ye bir **ön amplifikatör** ile.
 
 8.7'de yenilikler:
 
@@ -84,11 +84,11 @@ Evermusic'in **10 bantlı grafik ekolayzeri** tam bir yeniden tasarım aldı. Ba
 - **Yatayda ve iPad'de daha iyi düzen** — kaydırıcılar ve ön ayar seçici, telefon boyutunda bir sütuna sıkışmak yerine ekstra genişliği kullanmak için yeniden düzenlenir.
 - **Özel ön ayarlar** — kendi eğrilerinizi oluşturup kaydedin, yeniden sıralayın ve cihazlar arasında taşımak veya paylaşmak için ön ayarları `.eqp` dosyaları olarak **içe ve dışa aktarın**.
 
-Ekolayzer motorda yerleşik çalışır (`AVAudioUnitEQ`), böylece her kaynağa uygulanır ve desteklendiği yerlerde AirPlay, Chromecast ve CarPlay üzerinden de çalışır.
+Ekolayzır motorda yerleşik çalışır (`AVAudioUnitEQ`), böylece her kaynağa uygulanır ve desteklendiği yerlerde AirPlay, Chromecast ve CarPlay üzerinden de çalışır.
 
 ## Yeniden Yapılandırılmış Çalma Motoru
 
-Kaputun altında Evermusic 8.7, özel bir render işlem hattıyla Apple'ın `AVAudioEngine`'i üzerine kurulu **yeniden yapılandırılmış bir yayın motorunda** çalışır. Boşluksuz devir teslimi, efekt zincirini ve ekolayzeri mümkün kılan budur ve günlük çalmayı da daha güvenilir hâle getirir.
+Kaputun altında Evermusic 8.7, özel bir render işlem hattıyla Apple'ın `AVAudioEngine`'i üzerine kurulu **yeniden yapılandırılmış bir yayın motorunda** çalışır. Boşluksuz devir teslimi, efekt zincirini ve ekolayzırı mümkün kılan budur ve günlük çalmayı da daha güvenilir hâle getirir.
 
 - **İyileştirilmiş format desteği** — MP3, AAC, Apple Lossless (ALAC), WAV, AIFF, AC-3, CAF ve daha fazlasının yanında **FLAC** (Core Audio üzerinden) ve **Ogg Vorbis** (`libvorbisfile` üzerinden) dâhil.
 - **Daha akıllı arabelleğe alma** — uyarlanabilir bir ön arabellek bağlantınızla ölçeklenir; çıkışı besleyen sürekli bir halka arabellek sayesinde kısa ağ takılmaları kesintiye dönüşmez.
@@ -118,7 +118,7 @@ Dinlerken gerçekten baktığınız ekranlar — **kilit ekranı**, **CarPlay** 
 Evermusic 8.7 tek bir fikir etrafında kuruldu: **müziğiniz, herhangi bir kaynakta en iyi şekilde duyulmalı.**
 
 1. **Amaçlandığı gibi, tüm albümler.** Gerçek boşluksuz çalma, canlı setlerin, DJ mix'lerinin ve konsept albümlerin nihayet sanatçının master'ladığı şekilde çalması demektir.
-2. **Cebinizde bir stüdyo.** Reverb, Delay, Distortion, Kompresör, Crossfeed, yeniden tasarlanmış bir ekolayzer ve ses yüksekliği normalizasyonu, sesiniz üzerinde yalnızca bir açma/kapama düğmesi değil, gerçek denetim verir.
+2. **Cebinizde bir stüdyo.** Reverb, Delay, Distortion, Compressor, Crossfeed, yeniden tasarlanmış bir ekolayzır ve ses yüksekliği normalizasyonu, sesiniz üzerinde yalnızca bir açma/kapama düğmesi değil, gerçek denetim verir.
 3. **Her yerde aynı deneyim.** Yerel dosyalar, bulut sürücüleri, medya sunucuları ve internet radyosunun tümü aynı yeniden yapılandırılmış motorda çalışır; üstüne doğru Şimdi Çalınıyor ve daha hızlı bir CarPlay ile.
 
 ## Evermusic 8.7'yi Edinin
@@ -130,7 +130,7 @@ Uygulamayı beğendiyseniz, lütfen App Store'da bir değerlendirme bırakın �
 ## Sık Sorulan Sorular
 
 {{% ls-details title="Evermusic 8.7'de yenilikler neler?" closed="true" %}}
-Evermusic 8.7, gerçek boşluksuz çalma, beş stüdyo ses efekti (Reverb, Delay, Distortion, Kompresör ve Crossfeed), EBU R128 ses düzeyi normalizasyonu, özel ön ayarlar ve içe/dışa aktarımlı yeniden tasarlanmış 10 bantlı ekolayzer, iyileştirilmiş format desteğine (FLAC ve Ogg Vorbis dâhil) sahip yeniden yapılandırılmış AVAudioEngine yayın motoru, daha hızlı ve daha doğru CarPlay ile Şimdi Çalınıyor, Liquid Glass tasarım güncellemeleri, yenilenmiş Ana Ekran widget'ları ve hata ile yerelleştirme düzeltmeleri ekler.
+Evermusic 8.7, gerçek boşluksuz çalma, beş stüdyo ses efekti (Reverb, Delay, Distortion, Compressor ve Crossfeed), EBU R128 ses düzeyi normalizasyonu, özel ön ayarlar ve içe/dışa aktarımlı yeniden tasarlanmış 10 bantlı ekolayzır, iyileştirilmiş format desteğine (FLAC ve Ogg Vorbis dâhil) sahip yeniden yapılandırılmış AVAudioEngine yayın motoru, daha hızlı ve daha doğru CarPlay ile Şimdi Çalınıyor, Liquid Glass tasarım güncellemeleri, yenilenmiş Ana Ekran widget'ları ve hata ile yerelleştirme düzeltmeleri ekler.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'in gerçek boşluksuz çalması var mı?" closed="true" %}}
@@ -138,7 +138,7 @@ Evet. Evermusic 8.7'den itibaren çalma gerçekten boşluksuzdur: parçalar aras
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 8.7 hangi ses efektlerini içerir?" closed="true" %}}
-Beş gerçek zamanlı efekt: **Reverb** (13 oda ön ayarı, wet/dry mix), **Delay/Eko** (delay süresi, feedback, alçak geçiren ve mix ile 10 ön ayar), **Distortion** (pre-gain ve mix ile 22 karakter ön ayarı), **Kompresör** (threshold, ratio, attack, release, expansion ve makeup gain ile tam bir dinamik işlemci, artı 10 ön ayar) ve **Crossfeed** (düzey ve cutoff denetimleri ile 6 ön ayarlı Bauer bs2b kulaklık crossfeed'i). Her efekt özenle seçilmiş ön ayarlarla gelir ve özel ayarlarınız oturumlar arasında hatırlanır.
+Beş gerçek zamanlı efekt: **Reverb** (13 oda ön ayarı, wet/dry mix), **Delay/Echo** (delay süresi, feedback, alçak geçiren ve mix ile 10 ön ayar), **Distortion** (pre-gain ve mix ile 22 karakter ön ayarı), **Compressor** (threshold, ratio, attack, release, expansion ve makeup gain ile tam bir dinamik işlemci, artı 10 ön ayar) ve **Crossfeed** (düzey ve cutoff denetimleri ile 6 ön ayarlı Bauer bs2b kulaklık crossfeed'i). Her efekt özenle seçilmiş ön ayarlarla gelir ve özel ayarlarınız oturumlar arasında hatırlanır.
 {{% /ls-details %}}
 
 {{% ls-details title="Crossfeed nedir ve neden kullanırım?" closed="true" %}}
@@ -153,12 +153,12 @@ Evermusic 8.7, her parçanın algılanan ses yüksekliğini EBU R128 standardıy
 Aynı hedefe ulaşır — parçalar arasında tutarlı ses yüksekliği — ama farklı çalışır. ReplayGain, dosyalarınızın içinde depolanan ses yüksekliği etiketlerine dayanır. Evermusic'in normalleştiricisi, ses yüksekliğini EBU R128 ile canlı ölçer, böylece dosyalarda hiç etiket olmasa bile bulut yayınları ve internet radyosu dâhil herhangi bir kaynakta çalışır.
 {{% /ls-details %}}
 
-{{% ls-details title="Evermusic ekolayzerinin kaç bandı var ve kendi ön ayarlarımı oluşturabilir miyim?" closed="true" %}}
-Evermusic ekolayzeri, 32 Hz ile 16 kHz arasını kapsayan 10 bantlı bir grafik ekolayzerdir; her bant 0,1 dB adımlarla −12 dB'den +12 dB'ye ayarlanabilir ve −24 dB'den +24 dB'ye bir ön yükselteç vardır. Yerleşik ön ayarlar içerir, özel ön ayarlar oluşturup kaydetmenize izin verir ve cihazlar arasında taşıyabilmeniz veya paylaşabilmeniz için ön ayarları .eqp dosyaları olarak içe ve dışa aktarmayı destekler.
+{{% ls-details title="Evermusic ekolayzırının kaç bandı var ve kendi ön ayarlarımı oluşturabilir miyim?" closed="true" %}}
+Evermusic ekolayzırı, 32 Hz ile 16 kHz arasını kapsayan 10 bantlı bir grafik ekolayzırdır; her bant 0,1 dB adımlarla −12 dB'den +12 dB'ye ayarlanabilir ve −24 dB'den +24 dB'ye bir ön amplifikatör vardır. Yerleşik ön ayarlar içerir, özel ön ayarlar oluşturup kaydetmenize izin verir ve cihazlar arasında taşıyabilmeniz veya paylaşabilmeniz için ön ayarları .eqp dosyaları olarak içe ve dışa aktarmayı destekler.
 {{% /ls-details %}}
 
-{{% ls-details title="Evermusic 8.7 ekolayzerinde ne değişti?" closed="true" %}}
-Ekolayzer; iOS 26 sistem kaydırıcısı ile Liquid Glass görünümünü benimseyen yeni, daha hassas kaydırıcılar, daha hızlı ve daha yumuşak ön ayar değiştirme ve yatayda ile iPad'de daha iyi bir düzen (dikeyde yatay bir ön ayar çubuğu ve yatayda dikey bir ön ayar sütunu) ile yeniden tasarlandı. Özel ön ayarlar ve .eqp içe/dışa aktarımı desteklenir.
+{{% ls-details title="Evermusic 8.7 ekolayzırında ne değişti?" closed="true" %}}
+Ekolayzır; iOS 26 sistem kaydırıcısı ile Liquid Glass görünümünü benimseyen yeni, daha hassas kaydırıcılar, daha hızlı ve daha yumuşak ön ayar değiştirme ve yatayda ile iPad'de daha iyi bir düzen (dikeyde yatay bir ön ayar çubuğu ve yatayda dikey bir ön ayar sütunu) ile yeniden tasarlandı. Özel ön ayarlar ve .eqp içe/dışa aktarımı desteklenir.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 8.7 FLAC ve Ogg Vorbis'i destekliyor mu?" closed="true" %}}
@@ -169,8 +169,8 @@ Evet. Yeniden yapılandırılmış motor, yerel dosyalardan, bulut sürücüleri
 CarPlay albüm kapak resmi uzun listelerde birkaç kat daha hızlı yükleniyor ve daha önce hiçbirini göstermeyen kompakt iOS 26 liste satırlarında artık görünüyor. Kilit ekranındaki ve CarPlay'deki Şimdi Çalınıyor bilgisi daha doğru — başlık, geçen süre, süre ve çal/duraklat durumu birlikte yakalandığı için çelişemezler ve arabelleğe alma durumları doğru raporlanır. Uzaktan kumandalar (çal, duraklat, sonraki, önceki, sar, karıştır, tekrarla, hız) kulaklıklardan ve arabadan güvenilir şekilde yanıt verir ve büyük kütüphanelerde CarPlay sıralaması daha hızlıdır.
 {{% /ls-details %}}
 
-{{% ls-details title="Ses efektleri ve ekolayzer bulut yayını ile CarPlay'de çalışır mı?" closed="true" %}}
-Evet. Efektler, ekolayzer ve ses düzeyi normalizasyonu çalma motorunun içinde yerleşik çalışır, böylece Evermusic'in çaldığı her şeye uygulanırlar — yerel dosyalar, bulut sürücüleri, medya sunucuları ve internet radyosu — ve CarPlay çalma sırasında, ayrıca desteklendiği yerlerde AirPlay ve Chromecast üzerinden çalışmaya devam ederler.
+{{% ls-details title="Ses efektleri ve ekolayzır bulut yayını ile CarPlay'de çalışır mı?" closed="true" %}}
+Evet. Efektler, ekolayzır ve ses düzeyi normalizasyonu çalma motorunun içinde yerleşik çalışır, böylece Evermusic'in çaldığı her şeye uygulanırlar — yerel dosyalar, bulut sürücüleri, medya sunucuları ve internet radyosu — ve CarPlay çalma sırasında, ayrıca desteklendiği yerlerde AirPlay ve Chromecast üzerinden çalışmaya devam ederler.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 8.7 güncellemesi ücretsiz mi ve hangi cihazları destekliyor?" closed="true" %}}

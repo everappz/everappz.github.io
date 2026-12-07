@@ -13,22 +13,22 @@ keywords: ["如何在iPhone上播放本地音乐", "从设备存储播放音乐"
 
 在数字时代，流媒体服务改变了我们听音乐的方式，但我们多年来在Mac、PC或外置硬盘上收集的音乐有着特殊的意义。
 
-这些珍贵的本地音乐承载着个人意义和怀旧之情。幸运的是，在iPhone和Mac上播放这些音乐仍然是可能且愉快的。无论您想重温回忆还是离线享受独特的收藏，本指南将向您展示如何操作。
+这些珍贵的本地音乐承载着个人意义和怀旧之情。幸运的是，在iPhone和Mac上播放这些音乐仍然是可能且愉快的。无论你想重温回忆还是离线享受独特的收藏，本指南将向你展示如何操作。
 
-我们将探索在Apple设备上无缝播放本地音乐的方法和工具，将它们变成您最喜爱旋律的个人音乐厅。如果您准备好释放iPhone和Mac播放本地音乐的潜力，让我们一起开始这段音乐之旅吧！
+我们将探索在Apple设备上无缝播放本地音乐的方法和工具，将它们变成你最喜爱旋律的个人音乐厅。如果你准备好释放iPhone和Mac播放本地音乐的潜力，让我们一起开始这段音乐之旅吧！
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_fdc1e0845775498e844fbfafd92f9453~mv2.png" alt="evermusic on the app store" width="400" >}}
 
 ## 第1步：开始使用Evermusic（标准音频格式）或Flacbox（无损音乐）
 
-要开始在iPhone和Mac上探索本地音乐世界，首先安装Evermusic（用于mp3和wav等标准音频格式）或Flacbox（用于dsd和flac无损音乐）。这两款应用均适用于iOS和MacOS，您可以免费下载。
+要开始在iPhone和Mac上探索本地音乐世界，首先安装Evermusic（用于mp3和wav等标准音频格式）或Flacbox（用于dsd和flac无损音乐）。这两款应用均适用于iOS和MacOS，你可以免费下载。
 
 {{< ls-app-details ids="885367198, 1097564256, 1564384601, 1594027432" notes="false" >}}
 
 
 ## 第2步：播放设备上的本地文件
 
-安装应用程序后，打开"Local Files"屏幕并向下滚动到"Files on this iPhone"部分。从那里选择"Open files..."（如果需要选择多个音频文件）或"Open folder..."（如果要选择音乐文件夹）。应用程序将扫描文件夹内容，所有找到的音频文件将被选中。
+安装应用程序后，打开"本地文件"屏幕并向下滚动到"此 iPhone 上的文件"部分。从那里选择"打开文件..."（如果需要选择多个音频文件）或"打开文件夹..."（如果要选择音乐文件夹）。应用程序将扫描文件夹内容，所有找到的音频文件将被选中。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -36,61 +36,61 @@ keywords: ["如何在iPhone上播放本地音乐", "从设备存储播放音乐"
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_67b3f80c255b4be59588bfab8d978588~mv2.png" alt="system files picker" width="400" >}}
 
-导航到您的音乐文件夹，然后点击"Open"确认当前文件夹选择。
+导航到你的音乐文件夹，然后点击"Open"确认当前文件夹选择。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-或者，如果您最初选择了"Open files..."，请选择要打开的文件，然后点击"Open"确认您的选择。
+或者，如果你最初选择了"打开文件..."，请选择要打开的文件，然后点击"Open"确认你的选择。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-点击"Open"后，全屏音频播放器将出现，文件将被添加到播放器队列中。这些文件将直接从所选位置播放，不会复制到应用程序包中。如果您希望每次打开文件时都将其复制到应用程序中，请导航到**设置** - "File manager" - "Copy files during opening"，然后选择"Always copy files during opening"。
+点击"Open"后，全屏音频播放器将出现，文件将被添加到播放器队列中。这些文件将直接从所选位置播放，不会复制到应用程序包中。如果你希望每次打开文件时都将其复制到应用程序中，请导航到**设置** - "文件管理器" - "在此应用中打开外部文件时"，然后选择"打开时始终复制文件"。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## 第3步：将设备上的文件夹添加到收藏夹以快速访问
 
-您可以通过将设备上的文件夹添加到**收藏夹**来简化流程。这样，您每次想播放音乐时就不需要重复上述步骤。为此，打开"Local Files"屏幕并滚动到"Quick access"部分。点击**收藏夹**以访问"Favorite files"屏幕。
+你可以通过将设备上的文件夹添加到**收藏夹**来简化流程。这样，你每次想播放音乐时就不需要重复上述步骤。为此，打开"本地文件"屏幕并滚动到"快速访问"部分。点击**收藏夹**以访问"收藏的文件"屏幕。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-点击右上角的**更多操作**按钮（以三个点表示），然后选择"Add folder"菜单项。
+点击右上角的**更多操作**按钮（以三个点表示），然后选择"添加文件夹"菜单项。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-点击"Files on this iPhone"打开系统文件选择器。
+点击"此 iPhone 上的文件"打开系统文件选择器。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
-导航到包含音频文件的文件夹内，然后点击"Open"确认您的选择。
+导航到包含音频文件的文件夹内，然后点击"Open"确认你的选择。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-您的文件夹将被添加到"Favorite files"中，为您提供快速访问音乐的途径。
+你的文件夹将被添加到"收藏的文件"中，为你提供快速访问音乐的途径。
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
 ## 第4步：将iPhone上的本地文件导入到音乐库
 
-如果您不仅想播放iPhone或iPad上的音频文件，还希望在音乐库中对其进行整理，请按照以下步骤操作：
+如果你不仅想播放iPhone或iPad上的音频文件，还希望在音乐库中对其进行整理，请按照以下步骤操作：
 
-1. 打开"Music library"屏幕。
+1. 打开"资料库"屏幕。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. 点击右上角的三个点按钮，选择"+ Add music"。
+2. 点击右上角的三个点按钮，选择"+ 添加文件"。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. 在下一个屏幕上，选择"Local files"菜单项。
+3. 在下一个屏幕上，选择"本地文件"菜单项。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. 向下滚动到"Files on this iPhone"部分，点击"Open files..."
+4. 向下滚动到"此 iPhone 上的文件"部分，点击"打开文件..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
-5. 选择设备上的文件，然后点击"Open"确认您的选择。
+5. 选择设备上的文件，然后点击"Open"确认你的选择。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5799a1e4b52e49b1946a77970daf40c5~mv2.png" alt="selected audio files" width="400" >}}
 
@@ -100,7 +100,7 @@ keywords: ["如何在iPhone上播放本地音乐", "从设备存储播放音乐"
 
 1. 打开**播放列表**屏幕。
 2. 点击右上角的更多按钮。
-3. 从菜单中选择"+ New playlist"。
+3. 从菜单中选择"+ 新播放列表"。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
@@ -108,25 +108,25 @@ keywords: ["如何在iPhone上播放本地音乐", "从设备存储播放音乐"
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. 在下一个屏幕上，选择"Local files"选项。
+5. 在下一个屏幕上，选择"本地文件"选项。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. 向下滚动到"Files on this iPhone"部分，点击"Open files..."
+6. 向下滚动到"此 iPhone 上的文件"部分，点击"打开文件..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
-7. 选择要添加的音频文件，然后点击"Open"确认您的选择。
+7. 选择要添加的音频文件，然后点击"Open"确认你的选择。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40bfea8b45b542d0a3f92f59203d461d~mv2.png" alt="selected audio files" width="400" >}}
 
-8. 文件将被添加到**播放列表**中，您可以使用右上角的更多按钮更改歌曲顺序并执行其他操作。
+8. 文件将被添加到**播放列表**中，你可以使用右上角的更多按钮更改歌曲顺序并执行其他操作。
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_7a22420b2fcc43a59c745b93e7fb53e6~mv2.png" alt="playlist with local files screen" width="400" >}}
 
 ## 结论
 
-通过这些简单的步骤，您可以释放iPhone和Mac作为享受珍贵本地音乐收藏的终极平台的全部潜力。告别流媒体服务的限制，重新发现您个人策划的**播放列表**和歌曲的魔力。您的音乐之旅只需轻点几下即可开始！
+通过这些简单的步骤，你可以释放iPhone和Mac作为享受珍贵本地音乐收藏的终极平台的全部潜力。告别流媒体服务的限制，重新发现你个人策划的**播放列表**和歌曲的魔力。你的音乐之旅只需轻点几下即可开始！
 
 ## 常见问题
 
@@ -135,7 +135,7 @@ Evermusic可播放MP3、WAV、AAC、M4A和其他标准格式。Flacbox增加了�
 {{% /ls-details %}}
 
 {{% ls-details title="这些应用会将文件复制到应用存储中吗？" closed="true" %}}
-默认情况下，文件从其原始位置播放而不会被复制。要更改此行为，请在**设置** > File manager中启用"Always copy files during opening"。
+默认情况下，文件从其原始位置播放而不会被复制。要更改此行为，请在**设置** > 文件管理器中启用"打开时始终复制文件"。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以按艺术家和专辑整理本地音乐吗？" closed="true" %}}

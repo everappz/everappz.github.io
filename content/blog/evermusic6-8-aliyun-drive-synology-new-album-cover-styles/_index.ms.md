@@ -21,7 +21,7 @@ authors:
 **Gaya kulit album skrin penuh** baharu menyediakan skrin main balik yang bersih dan bebas gangguan. Hanya kawalan penting yang kelihatan, membiarkan karya seni menjadi tumpuan.
 
 > Aktifkan di bawah:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Tetapan > Pemain audio > Personalisasi > Gaya skrin pemain audio`
 
 ## Sokongan Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Layari perpustakaan anda dengan gaya visual baharu untuk kulit album:
 - CoverFlow
 
 > Laraskan di bawah:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Tetapan > Pemain audio > Personalisasi > Gaya tatal kulit album`
 
 ## Sel Senarai Padat untuk Skrin Kecil
 
 Kawal susun atur sel senarai dengan **mod padat**, jarak dikurangkan, dan **ikon lebih kecil**. Ini membantu memaksimumkan kandungan yang kelihatan pada peranti lebih kecil.
 
 > Sesuaikan di bawah:  
-> `Settings > Personalization > List Cells Style`
+> `Tetapan > Personalisasi > Penampilan item dalam senarai`
 
 ## Pengurusan Fail Seret dan Lepas
 
@@ -65,7 +65,7 @@ Karya seni album kini dimuat dengan lebih cekap merentas:
 - Fail tersimpan awan dengan karya seni terbenam
 
 > Aktifkan sokongan kulit terbenam untuk fail awan di bawah:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Tetapan > Perpustakaan > Kulit album > Muatkan kulit album untuk fail dalam talian`
 
 ## Pembaikan Kulit Perpustakaan iTunes
 
@@ -86,7 +86,7 @@ Ya. Jika anda mempunyai akaun Aliyun Drive, anda boleh menyambungkannya ke Everm
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menyesuaikan gaya skrol kulit album?" closed="true" %}}
-Ya. Pergi ke Settings > Audio Player > Personalization > Album Covers Scrolling Style dan pilih daripada enam pilihan: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder, atau CoverFlow.
+Ya. Pergi ke Tetapan > Pemain audio > Personalisasi > Gaya tatal kulit album dan pilih gaya seperti Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder, atau Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah skrin pemain minimal berfungsi dengan semua peranti?" closed="true" %}}

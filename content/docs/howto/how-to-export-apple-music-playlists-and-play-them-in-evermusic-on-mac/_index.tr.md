@@ -134,7 +134,7 @@ Evermusic ve Flacbox gelişmiş çalma listesi yönetim özellikleri sunar.
 Bunlardan biri, çalma listesi dosyasını ve tüm parçaları içeren bir **ZIP dosyasına** arşivleme yeteneğidir.  
 Bu, çalma listelerini başka bir cihaza aktarmayı hızlı ve güvenilir hale getirir.
 
-Çalma listesi menüsünden **Diğer İşlemler → Arşive Ekle**'yi seçmeniz yeterlidir.
+Çalma listesi menüsünden **Daha Fazla Eylem → Arşive Ekle**'yi seçmeniz yeterlidir.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Çalma listesi için diğer işlemleri açın" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
@@ -153,7 +153,7 @@ Uygulama ardından tüm oluşturulan arşivlerin depolandığı **Dışa Aktarma
   {{< ls-card title="" subtitle="Dışa aktarma klasörünü açın" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-Yeni oluşturulan arşivi bulun, yanındaki **Diğer İşlemler** düğmesine dokunun ve **Finder'da Göster**'i seçin.
+Yeni oluşturulan arşivi bulun, yanındaki **Daha Fazla Eylem** düğmesine dokunun ve **Finder'da Göster**'i seçin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="ZIP dosyasında Diğer İşlemleri kullanın" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}

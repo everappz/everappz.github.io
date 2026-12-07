@@ -20,11 +20,11 @@ Scrobbling er en enkel måte å automatisk lagre grunnleggende detaljer som titt
 
 Du kan laste opp lyttehistorikken din til [Last.fm](http://Last.fm) fra Evermusic- og Flacbox-appene ved hjelp av et gratis verktøy, og vi viser deg hvordan du gjør dette.
 
-Åpne delen 'Musikkbibliotek' i applikasjonen og bla til delen 'Hurtigtilgang'. Trykk på menyelementet 'Nylige'.
+Åpne delen 'Bibliotek' i applikasjonen og bla til delen 'Rask tilgang'. Trykk på menyelementet 'Nylige'.
 
 ![skjerm for musikkbibliotek](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-På skjermen 'Nylige' trykker du på 'Mer'-knappen i øvre høyre hjørne for å aktivere menyen 'Flere handlinger'. Trykk på menyelementet 'Eksporter sangliste'.
+På skjermen 'Nylige' trykker du på 'Mer'-knappen i øvre høyre hjørne for å aktivere menyen 'Flere handlinger'. Trykk på menyelementet 'Eksporter liste'.
 
 ![skjerm for nylige](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

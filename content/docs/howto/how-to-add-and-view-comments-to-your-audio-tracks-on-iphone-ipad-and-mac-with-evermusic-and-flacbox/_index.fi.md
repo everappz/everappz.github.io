@@ -20,7 +20,7 @@ Aloita kommenttien lisääminen käyttämällä yksinkertaisesti sisäänrakenne
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a06a754caa3946ebbbcbe66a55be6ad9~mv2.png)
 
-Valitse käytettävissä olevista vaihtoehdoista valikosta «Muokata äänitunnisteita».
+Valitse käytettävissä olevista vaihtoehdoista valikosta «Muokkaa äänitunnisteita».
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_031f51c2248a4ba38b705f36a1a84406~mv2.jpeg)
 
@@ -57,10 +57,10 @@ Vie kommenttisi seuraavalle tasolle lisäämällä aikamerkkejä. Käyttämäll�
 ```
 
 ## Kommenttien tallentaminen
-Kun olet luonut kommenttisi ja lisännyt aikamerkit, yksinkertainen napautus «Tallentaa»-painikkeeseen ottaa muutokset käyttöön saumattomasti. Kommenttisi on nyt integroitu raidan metatietoihin ja valmiina parantamaan kuuntelukokemustasi.
+Kun olet luonut kommenttisi ja lisännyt aikamerkit, yksinkertainen napautus «Tallenna»-painikkeeseen ottaa muutokset käyttöön saumattomasti. Kommenttisi on nyt integroitu raidan metatietoihin ja valmiina parantamaan kuuntelukokemustasi.
 
 ## Kuinka tarkastella kommentteja
-Evermusic ja Flacbox tekevät kommenttiesi käytöstä ja niistä nauttimisesta vaivatonta musiikin kuuntelun aikana. Soittimen näytöllä napauta kolmen pisteen painiketta oikeassa yläkulmassa (Modern-tyylissä) ja valitse valikosta «Kommentit». Koko näytön «Kommentit»-näkymä avautuu, esittäen kommenttisi visuaalisesti houkuttelevalla ja järjestelmällisellä tavalla.
+Evermusic ja Flacbox tekevät kommenttiesi käytöstä ja niistä nauttimisesta vaivatonta musiikin kuuntelun aikana. Soittimen näytöllä napauta kolmen pisteen painiketta oikeassa yläkulmassa (Modern-tyylissä) ja valitse valikosta «Sanoitukset». Koko näytön «Kommentit»-näkymä avautuu, esittäen kommenttisi visuaalisesti houkuttelevalla ja järjestelmällisellä tavalla.
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Jos olet lisännyt ajastettuja kommentteja, katso kuinka sovellus korostaa ne ä
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## «Kommentit»-painikkeen aktivointi
-Niille, jotka käyttävät tätä ominaisuutta usein, Evermusic ja Flacbox tarjoavat kätevemmän tavan aktivoida se. Soittimen näytöllä napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse «Asetukset». «Äänisoittimen asetukset» -näytöllä valitse «Personointi».
+## «Sanoitukset»-painikkeen aktivointi
+Niille, jotka käyttävät tätä ominaisuutta usein, Evermusic ja Flacbox tarjoavat kätevemmän tavan aktivoida se. Soittimen näytöllä napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse «Asetukset». «Asetukset»-näytöllä valitse «Personointi».
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Vieritä alas «Painikkeet päänäytöllä» -osioon. Laita valintamerkki «Kommentit»-kohdan viereen integroidaksesi tämän ominaisuuden saumattomasti päänäytöllesi.
+Vieritä alas «Toiminnot päänäytössä» -osioon. Laita valintamerkki «Sanoitukset»-kohdan viereen integroidaksesi tämän ominaisuuden saumattomasti päänäytöllesi.
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Tilojen välillä vaihtaminen
-Nyt soittimen näytöllä napauta «Näkymätila»-painiketta näytön alareunassa «Taajuuskorjain»-kuvakkeen vieressä vaihtaaksesi tilojen «Äänisoittimen jono», «Kommentit» ja «Kansikuva» välillä. Tämä mukauttaminen lisää ylimääräisen personoinnin tason musiikkisi tutkimiseen.
+Nyt soittimen näytöllä napauta «Näkymätila»-painiketta näytön alareunassa «Taajuuskorjain»-kuvakkeen vieressä vaihtaaksesi tilojen «Äänisoittimen jono», «Sanoitukset» ja «Kansikuva» välillä. Tämä mukauttaminen lisää ylimääräisen personoinnin tason musiikkisi tutkimiseen.
 
 ![Kuva](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

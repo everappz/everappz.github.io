@@ -2,7 +2,7 @@
 title: "Lecteur multimédia"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Apprenez à utiliser le lecteur multimédia Evervideo sur iPhone, iPad et Mac. Picture-in-Picture, décodage matériel accéléré H.264 / HEVC, égaliseurs audio et vidéo, sous-titres primaires et secondaires, sélection de pistes audio et vidéo, mise à l'échelle et rotation vidéo, vitesse de lecture, minuterie de sommeil, AirPlay 2, Google Chromecast, flux RTSP et le lecteur compact toujours visible."
+description: "Apprenez à utiliser le lecteur multimédia Evervideo sur iPhone, iPad et Mac. Image dans l'image, décodage matériel accéléré H.264 / HEVC, égaliseurs audio et vidéo, sous-titres intégrés et externes, sélection de pistes audio et vidéo, mise à l'échelle et rotation vidéo, vitesse de lecture, minuterie de sommeil, AirPlay 2, Google Chromecast, flux RTSP et le lecteur compact toujours visible."
 keywords: [
   "guide lecteur Evervideo", "paramètres lecteur vidéo", "égaliseur Evervideo",
   "Picture-in-Picture iPhone", "PiP vidéo iPad", "PiP vidéo Mac",
@@ -54,16 +54,16 @@ En bas de l'écran du lecteur, vous verrez des boutons pour Lecture, Pause, Suiv
 
 Appuyez sur le bouton de répétition pour parcourir les modes de répétition :
 
-- **Répéter tout** — répète toutes les vidéos de votre file.
-- **Répéter un** — répète uniquement la vidéo actuelle.
-- **Arrêter à la fin** — met en pause quand la vidéo actuelle se termine.
-- **Pas de répétition** — lit la file une seule fois sans répétition.
+- **Répéter : Tout** — répète toutes les vidéos de votre file.
+- **Répéter : Un** — répète uniquement la vidéo actuelle.
+- **Répéter : Arrêter** — la lecture s'arrête lorsque la file se termine.
+- **Répéter : Désactivé** — aucune vidéo de la file n'est répétée.
 
-Utilisez le bouton **Lecture aléatoire** pour randomiser l'ordre des vidéos dans la file.
+Utilisez le bouton **Aléatoire** pour randomiser l'ordre des vidéos dans la file.
 
-## Picture-in-Picture (PiP)
+## Image dans l'image (PiP)
 
-Sur iPhone et iPad, Evervideo prend entièrement en charge Picture-in-Picture (PiP). Appuyez sur l'icône PiP sur l'écran du lecteur ou faites simplement basculer Evervideo en arrière-plan — la vidéo continue de se lire dans une fenêtre flottante au-dessus de toutes les autres applications. Faites glisser la fenêtre flottante dans n'importe quel coin ; pincez pour redimensionner ; appuyez une fois pour afficher les contrôles de base lecture / pause / saut ; appuyez sur le petit bouton d'agrandissement pour revenir à Evervideo complet.
+Sur iPhone et iPad, Evervideo prend entièrement en charge le mode Image dans l'image (PiP). Appuyez sur l'icône PiP sur l'écran du lecteur ou faites simplement basculer Evervideo en arrière-plan — la vidéo continue de se lire dans une fenêtre flottante au-dessus de toutes les autres applications. Faites glisser la fenêtre flottante dans n'importe quel coin ; pincez pour redimensionner ; appuyez une fois pour afficher les contrôles de base lecture / pause / saut ; appuyez sur le petit bouton d'agrandissement pour revenir à Evervideo complet.
 
 PiP fonctionne avec tous les formats vidéo qu'Evervideo lit, y compris les fichiers diffusés depuis le cloud et les flux RTSP. PiP continue également de fonctionner pendant que votre téléphone est verrouillé (selon votre paramètre de verrouillage automatique).
 
@@ -85,30 +85,30 @@ Pour les utilisateurs de Google Cast, l'icône Cast apparaît sur le lecteur. Ap
 
 ## Flux RTSP en direct
 
-Evervideo peut lire des sources RTSP directement — caméras IP, caméras de sonnette, flux IPTV, flux de diffusion et tout autre URL `rtsp://`. Ajoutez le flux comme connexion RTSP dans Fichiers → Liens en ligne → Ajouter un lien, puis appuyez dessus pour commencer à regarder. Les flux RTSP fonctionnent en Picture-in-Picture, dans le lecteur compact, et se diffusent via AirPlay 2 et Chromecast comme une vidéo ordinaire.
+Evervideo peut lire des sources RTSP directement — caméras IP, caméras de sonnette, flux IPTV, flux de diffusion et tout autre URL `rtsp://`. Ajoutez le flux comme connexion RTSP dans Fichiers → Liens en ligne → Ajouter un lien, puis appuyez dessus pour commencer à regarder. Les flux RTSP fonctionnent en mode Image dans l'image, dans le lecteur compact, et se diffusent via AirPlay 2 et Chromecast comme une vidéo ordinaire.
 
 ## Sélection de piste audio
 
-Pour les vidéos avec plusieurs pistes audio (commentaire, doublages en langues alternatives, pistes du réalisateur), appuyez sur le bouton Plus d'actions sur le lecteur et choisissez Piste audio — puis choisissez la piste souhaitée. Essentiel pour les films en langue étrangère, les fichiers BDMV / MKV avec plusieurs doublages, et le contenu pédagogique avec des pistes de commentaires.
+Pour les vidéos avec plusieurs pistes audio (commentaire, doublages en langues alternatives, pistes du réalisateur), appuyez sur le bouton Paramètres audio et vidéo sur le lecteur, ouvrez l'onglet Audio et choisissez Piste audio — puis choisissez la piste souhaitée. Essentiel pour les films en langue étrangère, les fichiers BDMV / MKV avec plusieurs doublages, et le contenu pédagogique avec des pistes de commentaires.
 
 ## Sélection de piste vidéo
 
-Certains fichiers vidéo incluent plusieurs flux vidéo (Blu-rays multi-angles, montages alternatifs). Choisissez Piste vidéo dans le menu Plus d'actions pour basculer entre eux en cours de lecture.
+Certains fichiers vidéo incluent plusieurs flux vidéo (Blu-rays multi-angles, montages alternatifs). Choisissez Piste vidéo dans Paramètres audio et vidéo → Vidéo pour basculer entre eux en cours de lecture.
 
 ## Sous-titres — internes et externes
 
 Evervideo vous offre un contrôle précis des sous-titres :
 
 - **Piste de sous-titres** — choisissez parmi les pistes intégrées dans le fichier.
-- **Fichiers de sous-titres externes** — chargez des fichiers `.srt`, `.vtt`, `.ass` ou `.ssa` depuis votre appareil, iCloud Drive ou tout service cloud connecté.
+- **Fichier de sous-titres** — chargez des fichiers `.srt`, `.vtt`, `.ass` ou `.ssa` depuis votre appareil, iCloud Drive ou tout service cloud connecté.
 - **Rendu Libass** — le style ASS / SSA avancé (polices, couleurs, positions, effets karaoké) est rendu correctement grâce à libass intégré.
-- **Sélection de police** — choisissez une police personnalisée pour les sous-titres primaires et une police séparée pour les sous-titres secondaires. Les polices intégrées ainsi que toute police installée sur votre appareil sont disponibles.
+- **Taille de police des sous-titres** — choisissez la taille de police utilisée pour afficher les sous-titres.
 
-Vous pouvez configurer tout cela dans Paramètres → Sous-titres avant la lecture, ou utiliser Plus d'actions → Sous-titres depuis le lecteur pour changer à la volée.
+Vous pouvez configurer tout cela dans Paramètres → Lecteur multimédia → Sous-titres avant la lecture, ou utiliser Paramètres audio et vidéo → Sous-titres depuis le lecteur pour changer à la volée.
 
 ## Égaliseur audio
 
-Evervideo inclut un égaliseur audio complet pour régler les bandes sonores vidéo pour vos écouteurs, haut-parleurs ou système hi-fi. Appuyez sur l'icône de l'égaliseur sur la vue du volume (ou l'action Égaliseur audio sur le menu Plus d'actions du lecteur), activez l'égaliseur avec le commutateur dans le coin supérieur droit, et choisissez un préréglage ou faites glisser les curseurs de bande pour créer le vôtre. Les préréglages personnalisés peuvent être exportés et importés pour les partager entre appareils ou les sauvegarder.
+Evervideo inclut un égaliseur audio complet pour régler les bandes sonores vidéo pour vos écouteurs, haut-parleurs ou système hi-fi. Appuyez sur l'icône de l'égaliseur sur la vue du volume (ou Paramètres audio et vidéo → Audio → Égaliseur audio), activez l'égaliseur avec le commutateur dans le coin supérieur droit, et choisissez un préréglage ou faites glisser les curseurs de bande pour créer le vôtre. Les préréglages personnalisés peuvent être exportés et importés pour les partager entre appareils ou les sauvegarder.
 
 ## Égaliseur vidéo
 
@@ -122,22 +122,22 @@ Pour régler l'image, Evervideo fournit un égaliseur vidéo dédié — ajustez
 
 Choisissez comment la vidéo remplit l'écran :
 
-- **Ajuster** — préserver le rapport d'aspect original ; barres noires si nécessaire.
-- **Remplir** — remplir tout l'écran, en recadrant la vidéo si nécessaire.
-- **Étirer** — étirer la vidéo pour remplir l'écran, en déformant si nécessaire.
+- **Ajuster à l'écran** — préserver le rapport d'aspect original ; barres noires si nécessaire.
+- **Remplir l'écran** — remplir tout l'écran, en recadrant la vidéo si nécessaire.
+- **Étirer pour remplir** — étirer la vidéo pour remplir l'écran, en déformant si nécessaire.
 - **Original** — conserver la résolution native à 1:1.
 
 ## Rotation vidéo
 
-Pour les vidéos enregistrées dans la mauvaise orientation, choisissez **Plus d'actions → Rotation** et sélectionnez **0°**, **90°**, **180°** ou **270°** pour faire pivoter l'image sans quitter le lecteur.
+Pour les vidéos enregistrées dans la mauvaise orientation, choisissez **Paramètres audio et vidéo → Vidéo → Mode de rotation vidéo** et sélectionnez **0°**, **90°**, **180°** ou **270°** pour faire pivoter l'image sans quitter le lecteur.
 
 ## Décodage matériel (H.264 et HEVC)
 
-Dans Paramètres → Lecteur → Vidéo, vous pouvez activer / désactiver le décodage matériel H.264 et le décodage matériel H.265 (HEVC) indépendamment. Le décodage matériel est plus rapide, utilise moins de batterie et chauffe moins — mais dans de rares cas (fichiers corrompus, profils exotiques), vous devrez peut-être désactiver le décodage matériel et revenir au décodage logiciel FFmpeg. Evervideo vous permet de le faire fichier par fichier depuis le menu Plus d'actions du lecteur.
+Evervideo décode H.264 et HEVC de manière matérielle sur les appareils pris en charge et utilise le décodage logiciel FFmpeg pour tout le reste. Le décodage matériel est plus rapide, utilise moins de batterie et chauffe moins. Aucun paramètre ne permet de le modifier — Evervideo choisit automatiquement le décodeur selon le fichier et l'appareil.
 
 ## Viewport VR 360°
 
-Evervideo inclut un viewport VR / 360° pour les fichiers vidéo sphériques. Lors de la lecture d'une vidéo à 360°, vous pouvez faire glisser pour regarder autour, pincer pour zoomer, et Evervideo déformera le rendu en temps réel.
+Pour regarder des vidéos sphériques à 360°, ouvrez **Paramètres audio et vidéo → Vidéo → Mode d'affichage vidéo** sur le lecteur et choisissez **Mode VR** — faire pivoter votre appareil change l'angle de vue. Choisissez **Mode VR Box** pour partager l'écran pour un casque VR, ou **Mode standard** pour revenir à la vue plate habituelle. La même option est disponible dans **Paramètres → Lecteur multimédia → Vidéo**.
 
 ## Vitesse de lecture
 
@@ -155,9 +155,9 @@ Pour voir votre file du lecteur, appuyez sur le bouton de file sur le lecteur. C
   {{< ls-card title="" subtitle="File de lecture Evervideo" image="/docs/guide/evervideo/img/evervideo-playback-queue.webp" >}}
 {{< /cards >}}
 
-## Minuterie de sommeil
+## Minuteur de mise en veille
 
-Ouvrez Paramètres → Lecteur → Minuterie de sommeil, activez-la et choisissez combien de temps vous souhaitez que la lecture se poursuive avant de s'arrêter automatiquement. Vous pouvez également ajouter le bouton Minuterie de sommeil directement sur l'écran principal du lecteur via Paramètres → Lecteur → Personnalisation → Actions de l'écran principal.
+Ouvrez Paramètres → Lecteur multimédia → Minuteur de mise en veille, activez-le et choisissez combien de temps vous souhaitez que la lecture se poursuive avant de s'arrêter automatiquement. Vous pouvez également ajouter le bouton Minuteur de mise en veille directement sur l'écran principal du lecteur via Paramètres → Lecteur multimédia → Personnalisation → Actions sur l'écran principal.
 
 ## Signets du lecteur
 
@@ -174,15 +174,10 @@ Appuyez sur le bouton **Plus d'actions « ... »** sur le lecteur pour accéder 
 - **Récents** — vidéos récemment lues.
 - **Favoris** — vidéos en favoris.
 - **Égaliseur audio** — activer l'égaliseur audio.
-- **Égaliseur vidéo** — activer l'égaliseur vidéo.
-- **Piste audio** — choisir le flux audio.
-- **Piste vidéo** — choisir le flux vidéo.
-- **Sous-titres** — piste primaire / secondaire, fichier externe, police.
-- **Rotation** — faire pivoter l'image 0° / 90° / 180° / 270°.
-- **Mode de mise à l'échelle** — Ajuster / Remplir / Étirer / Original.
-- **Picture-in-Picture** — entrer en mode PiP.
+- **Paramètres audio et vidéo** — un bouton sur l'écran principal du lecteur par défaut (il passe dans Plus d'actions si vous le retirez de l'écran principal). Ses onglets **Vidéo**, **Audio**, **Sous-titres**, **Appareils** et **Général** regroupent l'égaliseur vidéo, la sélection des pistes audio / vidéo / de sous-titres, le fichier de sous-titres et la taille de police, le mode de rotation vidéo et le mode de mise à l'échelle vidéo.
+- **Activer le mode Image dans l'image** — entrer en mode PiP.
 - **AirPlay** / **Chromecast** — envoyer vers un appareil.
-- **Minuterie de sommeil** — définir un minuteur pour arrêter la lecture.
+- **Minuteur de mise en veille** — définir un minuteur pour arrêter la lecture.
 - **Enregistrer la file en liste de lecture** — sauvegarder la file actuelle comme nouvelle liste de lecture.
 - **Supprimer la file** — vider la file et arrêter la lecture.
 - **Paramètres** — accéder directement aux paramètres du lecteur.
@@ -196,14 +191,14 @@ Appuyez sur le bouton **Plus d'actions « ... »** sur le lecteur pour accéder 
 
 L'arborescence complète des paramètres du lecteur est documentée dans le [guide Paramètres](/docs/guide/evervideo/evervideo-guide-settings/). Les sections les plus utilisées :
 
-- **Général** — Mode de répétition, mode lecture aléatoire, enregistrer l'état du lecteur, enregistrer la position de lecture, intervalles de saut.
-- **Vidéo** — Décodage matériel H.264 / HEVC, égaliseur vidéo, mode de mise à l'échelle, rotation, mode d'affichage, FPS préféré, format de pixel préféré, viewport VR.
+- **Général** — Répéter, Aléatoire, Chargement du fichier, Enregistrer la position de lecture, Enregistrer la file d’attente de lecture.
+- **Vidéo** — Piste vidéo, égaliseur vidéo, mode de mise à l'échelle vidéo, mode de rotation vidéo, mode d'affichage vidéo, images par seconde préférées.
 - **Audio** — Égaliseur audio, taux d'échantillonnage, canaux, durée du tampon IO, mode mixte.
-- **Sous-titres** — Piste primaire / secondaire, sélection de fichier externe, police, police secondaire.
+- **Sous-titres** — Piste de sous-titres, fichier de sous-titres, taille de police des sous-titres.
 - **Appareils** (iOS) — AirPlay / Chromecast.
-- **Personnalisation** — Style de disposition du lecteur (Minimal / Bas / Antique / Classique), actions de l'écran principal, contrôles de l'écran de verrouillage.
-- **Cache de lecture** — cache disque pour un streaming plus fluide.
-- **Minuterie de sommeil** — arrêt automatique.
+- **Personnalisation** — Style d'écran du lecteur multimédia (Style aligné en haut / Style centré / Style aligné en bas / Style minimaliste), actions sur l'écran principal, contrôles de lecture sur l'écran de verrouillage, saut avant / arrière.
+- **Mise en cache de la lecture** — cache disque pour un streaming plus fluide.
+- **Minuteur de mise en veille** — arrêt automatique.
 
 ## Accessibilité
 

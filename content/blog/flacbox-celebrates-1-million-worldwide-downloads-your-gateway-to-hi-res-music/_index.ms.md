@@ -43,7 +43,7 @@ Susun perpustakaan anda dengan senarai main **M3U** dan **CUE**. Sokongan CUE am
 Perhalusi pengalaman mendengar anda:
 
 - 10 jalur frekuensi boleh laras
-- Pratetap khusus genre (Rock, Jazz, Klasikal dan lagi)
+- Pratetap khusus genre (Rock, Jazz, Classical dan lagi)
 - Kawalan manual untuk pembentukan bunyi yang tepat
 
 ### Main Balik Luar Talian

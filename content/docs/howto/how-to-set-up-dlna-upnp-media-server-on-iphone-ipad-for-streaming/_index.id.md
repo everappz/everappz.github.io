@@ -122,7 +122,7 @@ DLNA menyerahkan file ke TV apa adanya, dan TV harus mampu mendekodenya. Jika se
 
 - Biarkan Everdisk tetap terbuka saat Anda streaming. Jika Anda mengunci ponsel dalam waktu lama, iOS bisa menjeda aplikasi dan pemutaran berhenti.
 - Colokkan ponsel ke sumber daya untuk sesi film yang panjang.
-- Untuk streaming tercepat, jaga **Format** dan **Kualitas** pada **Original** di Pengaturan, dan turunkan hanya jika TV tertentu kesulitan dengan sebuah file.
+- Untuk streaming tercepat, jaga **Format** dan **Kualitas** pada **Asli** di Pengaturan, dan turunkan hanya jika TV tertentu kesulitan dengan sebuah file.
 - DLNA hanya untuk streaming. Tidak ada orang di sisi TV yang bisa mengubah atau menghapus file Anda. Untuk transfer file dua arah, gunakan server [SMB](/docs/howto/how-to-set-up-smb-server-on-iphone-ipad-for-file-sharing/), [WebDAV](/docs/howto/how-to-set-up-webdav-server-on-iphone-ipad-for-file-access-and-sharing/), atau [FTP](/docs/howto/how-to-set-up-ftp-server-on-iphone-ipad-for-file-transfers/) sebagai gantinya.
 
 ## Pertanyaan yang Sering Diajukan
@@ -168,5 +168,3 @@ Ya, Everdisk gratis diunduh dan media server DLNA sudah termasuk. Opsi pembelian
 {{% /ls-details %}}
 
 Siap mencobanya? [Unduh Everdisk dari App Store](https://apps.apple.com/app/apple-store/id6751851132?pt=95781850&ct=everappzcom&mt=8) dan streaming album pertama Anda ke TV dalam beberapa menit. Ada pertanyaan atau masukan? Kirim email ke **support@everappz.com**.
-</content>
-</invoke>

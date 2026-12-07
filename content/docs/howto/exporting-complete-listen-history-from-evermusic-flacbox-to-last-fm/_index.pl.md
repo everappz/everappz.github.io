@@ -20,11 +20,11 @@ Scrobblowanie to prosty sposób na automatyczne zapisywanie podstawowych informa
 
 Możesz przesłać swoją historię słuchania do [Last.fm](http://Last.fm) z aplikacji Evermusic i Flacbox za pomocą bezpłatnego narzędzia, a my pokażemy Ci, jak to zrobić.
 
-Otwórz sekcję 'Biblioteka muzyki' w aplikacji i przewiń do sekcji 'Szybki dostęp'. Dotknij elementu menu 'Ostatnie'.
+Otwórz sekcję 'Biblioteka' w aplikacji i przewiń do sekcji 'Szybki dostęp'. Dotknij elementu menu 'Ostatnie'.
 
 ![ekran biblioteki muzyki](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Na ekranie 'Ostatnie' dotknij przycisku 'Więcej' w prawym górnym rogu, aby aktywować menu 'Więcej akcji'. Dotknij elementu menu 'Eksportuj listę utworów'.
+Na ekranie 'Ostatnie' dotknij przycisku 'Więcej' w prawym górnym rogu, aby aktywować menu 'Więcej akcji'. Dotknij elementu menu 'Eksportuj listę'.
 
 ![ekran ostatnich](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

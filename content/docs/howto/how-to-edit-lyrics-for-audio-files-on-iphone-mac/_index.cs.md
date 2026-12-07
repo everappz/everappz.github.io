@@ -32,7 +32,7 @@ Pro připojení služby cloudového úložiště:
 
 - Přejděte na **Připojení**
 
-- Klepněte na **Připojit ke cloudovému úložišti**
+- Klepněte na **Připojit cloudové úložiště**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Připojit ke cloudovému úložišti" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -58,7 +58,7 @@ Můžete upravovat audio tagy souborů uložených přímo na vašem zařízení
 
 ### iOS
 
-- **Přejděte do sekce „Lokální soubory"**, poté přejděte dolů na **„Soubory na tomto zařízení"**
+- **Přejděte do sekce „Místní soubory"**, poté přejděte dolů na **„Soubory v tomto zařízení"**
 
 - Klepněte na **„Připojit složku"**.
 
@@ -68,7 +68,7 @@ Můžete upravovat audio tagy souborů uložených přímo na vašem zařízení
 
 ### macOS
 
-- Přejděte dolů na **Soubory na tomto zařízení** v nabídce postranního panelu
+- Přejděte dolů na **Soubory v tomto zařízení** v nabídce postranního panelu
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Složky zařízení" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -85,7 +85,7 @@ Můžete upravovat audio tagy souborů uložených přímo na vašem zařízení
 
 ## Editor tagů
 
-**Editor tagů** je hlavní obrazovka aplikace Evertag, kde můžete zobrazovat a upravovat metadata audio souborů. Otevřete tuto obrazovku klepnutím na soubor ze sekce **Lokální soubory** nebo z jakéhokoli připojeného účtu **cloudového úložiště**.
+**Editor tagů** je hlavní obrazovka aplikace Evertag, kde můžete zobrazovat a upravovat metadata audio souborů. Otevřete tuto obrazovku klepnutím na soubor ze sekce **Místní soubory** nebo z jakéhokoli připojeného účtu **cloudového úložiště**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Obrazovka editoru tagů Evertag" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-audio-file-tag-editor.webp" >}}
@@ -98,9 +98,9 @@ Evertag nabízí dva režimy úprav:
 - **Režim jednoho souboru**  
   - Přecházejte mezi soubory přejetím doleva nebo doprava na karuselu obalů.  
 
-- **Hromadný režim**  
+- **Režim dávkového zpracování**  
   - Upravujte více souborů najednou a aplikujte sdílená metadata.  
-  - Pro aktivaci přejděte dolů a klepněte na **Upravit několik souborů současně**.
+  - Pro aktivaci přejděte dolů a klepněte na **Upravit soubory současně**.
 
 ## Režim jednoho souboru
 
@@ -129,16 +129,16 @@ Po úpravách klepněte na **Uložit** pro aplikování změn.
 
 Zde je návod, jak přidat nebo aktualizovat **nesynchronizované texty** vložené ve vašich audio souborech pomocí aplikace Evertag.
 
-### Klepněte na textové pole „Nesynchronizované texty"
+### Klepněte na textové pole „Texty písní"
 
-V režimu **Rozšířené tagy** přejděte dolů a klepněte na textové pole **Nesynchronizované texty**.
+V režimu **Rozšířené tagy** přejděte dolů a klepněte na textové pole **Texty písní**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Textové pole nesynchronizovaných textů" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Textové pole textů písní" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Audio soubory podporující **ID3 tagy** (jako `.mp3` nebo `.wav`) vám umožňují přidávat texty ve více jazycích. Pokud upravujete soubor s ID3 tagy, Evertag umožňuje plnou vícejazyčnou podporu.  
-> Pro ostatní formáty (např. FLAC, M4A) je podporován pouze jeden záznam textu. Po klepnutí na pole **Nesynchronizované texty** budete moci přidat nebo upravit obsah textů.
+> Pro ostatní formáty (např. FLAC, M4A) je podporován pouze jeden záznam textu. Po klepnutí na pole **Texty písní** budete moci přidat nebo upravit obsah textů.
 
 ### Přidat novou stránku (pouze ID3 tagy)
 

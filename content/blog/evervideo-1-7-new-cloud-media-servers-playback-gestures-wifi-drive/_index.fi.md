@@ -55,7 +55,7 @@ Tämä on iso uutinen itse isännöidyn videon faneille. Evervideo 1.7 muuttaa i
 - **Jellyfin** — **täysin ilmainen ja avoimen lähdekoodin** mediapalvelin (yhteisön haarautuma Embystä). Käsittelee elokuvia, TV-sarjoja, musiikkia, kirjoja ja kotivideoita. Ei tilejä, ei telemetriaa, ei tilauksia. Suosikkivalinta käyttäjille, jotka haluavat itse isännöityä suoratoistoa ilman kaupallisia kytköksiä.
 - **Emby** — **freemium**-mediapalvelin. Ydinpalvelin on ilmainen; **Emby Premiere** on kertaluonteinen tai vuosittainen osto, joka avaa mobiilisovellukset, offline-synkronoinnin, Cinema Moden ja muuta. Evervideo yhdistyy sekä ilmaisiin että Premiere-kirjastoihin.
 
-Mitä tahansa palvelinta käytätkin, Evervideo suoratoistaa koko kirjastosi — elokuvat, sarjat, kotivideot ja sisäänrakennetut tekstitysraidat — videoekvalisaattorilla, 360°-tuella, Picture-in-Picturella, AirPlayllä ja Chromecastilla.
+Mitä tahansa palvelinta käytätkin, Evervideo suoratoistaa koko kirjastosi — elokuvat, sarjat, kotivideot ja sisäänrakennetut tekstitysraidat — videoekvalisaattorilla, 360°-tuella, Kuva kuvassa -toiminnolla, AirPlayllä ja Chromecastilla.
 
 ### Uudet verkkoprotokollat: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Videoiden katsomisen koko näytön tilassa tulisi tuntua vaivattomalta. Evervide
 
 ### Kaksoiskosketus — Hyppää eteen- tai taaksepäin
 
-Kaksoiskosketa näytön **oikeaa puolta** **hypätäksesi eteenpäin** muokattavissa olevan sekuntimäärän verran. Kaksoiskosketa **vasenta puolta** **hypätäksesi taaksepäin**. Voit muuttaa väliä (oletus: 10 sekuntia) kohdasta **Asetukset → Toisto → Eleen hyppyväli** — valitse mikä tahansa 5 sekunnista (hienosäätöön) 60 sekuntiin (intro-jaksojen ohittamiseen).
+Kaksoiskosketa näytön **oikeaa puolta** **hypätäksesi eteenpäin** muokattavissa olevan sekuntimäärän verran. Kaksoiskosketa **vasenta puolta** **hypätäksesi taaksepäin**. Voit muuttaa väliä (oletus: 10 sekuntia) kohdasta **Asetukset → Multimediasoitin → Personointi** asetuksista **Siirry eteenpäin** ja **Siirry taaksepäin** — valitse mikä tahansa 5 sekunnista (hienosäätöön) 60 sekuntiin (intro-jaksojen ohittamiseen).
 
 Tämä on ele, jonka YouTuben ja Netflixin käyttäjät tunnistavat heti, ja se on nyt natiivisti Evervideossa kaikille videoille mistä tahansa lähteestä.
 
@@ -184,7 +184,7 @@ Koko näytön videotoistossa **kaksoiskosketa oikeaa puolta** hypätäksesi etee
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko muuttaa kaksoiskosketuksen hyppyväliä?" closed="true" %}}
-Kyllä. Mene kohtaan **Asetukset → Toisto → Eleen hyppyväli** ja valitse arvo 5 ja 60 sekunnin väliltä. Useimmat käyttäjät pitävät sen 10 tai 15 sekunnissa.
+Kyllä. Mene kohtaan **Asetukset → Multimediasoitin → Personointi** ja aseta **Siirry eteenpäin** ja **Siirry taaksepäin** arvoon 5 ja 60 sekunnin väliltä. Useimmat käyttäjät pitävät sen 10 tai 15 sekunnissa.
 {{% /ls-details %}}
 
 {{% ls-details title="Mikä Wi-Fi Drive on Evervideossa?" closed="true" %}}

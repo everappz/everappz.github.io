@@ -24,11 +24,11 @@ Everdisk pretvara vaš iPhone ili iPad u bežični disk koji dijeli datoteke, fo
 {{% ls-details title="Što je Everdisk?" closed="true" %}}
 Everdisk je aplikacija za **bežični disk** za iPhone i iPad. Pretvara vaš uređaj u središte koje dijeli datoteke, fotografije, videozapise i glazbu koje odaberete sa svime na vašoj lokalnoj mreži, a povezuje se i s drugim poslužiteljima pa možete pregledavati i strujati njihove datoteke.<br><br>
 
-Istovremeno pokreće pet poslužitelja - **DLNA** za TV-e, **HTTP** za web preglednike, **WebDAV** za Finder/Windows/Linux, **SMB** za mrežni disk na Macu, Windowsu i Linuxu uz neobvezno šifriranje te **FTP** za aplikacije za datoteke - pa se svaki uređaj povezuje na način koji mu odgovara. Nema računa i nema oblaka: dodirnete **Start** i spremni ste. Uključuje i upravitelj datoteka, medijski reproduktor, galeriju fotografija, skeniranje dokumenata u PDF te zip/unzip.
+Istovremeno pokreće pet poslužitelja - **DLNA** za TV-e, **HTTP** za web preglednike, **WebDAV** za Finder/Windows/Linux, **SMB** za mrežni disk na Macu, Windowsu i Linuxu uz neobvezno šifriranje te **FTP** za aplikacije za datoteke - pa se svaki uređaj povezuje na način koji mu odgovara. Nema računa i nema oblaka: dodirnete **Pokreni** i spremni ste. Uključuje i upravitelj datoteka, medijski reproduktor, galeriju fotografija, skeniranje dokumenata u PDF te zip/unzip.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako Everdisk radi?" closed="true" %}}
-Kada dodirnete **Start**, Everdisk pretvara vaš uređaj u poslužitelj na vašoj lokalnoj mreži i dijeli sadržaj koji ste odabrali. Pet različitih načina povezivanja radi istovremeno kako bi se različiti uređaji mogli povezati na način koji im odgovara:<br><br>
+Kada dodirnete **Pokreni**, Everdisk pretvara vaš uređaj u poslužitelj na vašoj lokalnoj mreži i dijeli sadržaj koji ste odabrali. Pet različitih načina povezivanja radi istovremeno kako bi se različiti uređaji mogli povezati na način koji im odgovara:<br><br>
 
 - **DLNA** - pametni TV-i i medijski reproduktori automatski pronalaze vaš uređaj i prikazuju vaše medije sa sličicama.<br>
 - **HTTP** - svatko otvara poveznicu u web pregledniku za pregledavanje i preuzimanje vaših datoteka.<br>
@@ -44,7 +44,7 @@ Ne. Everdisk ne treba račun ni internetsku vezu. Radi u potpunosti na vašoj **
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da započnem dijeljenje?" closed="true" %}}
-Otvorite karticu **Dijeljenje**, dodirnite **Što dijeliti** i odaberite svoje datoteke, fotografije i/ili glazbu, a zatim dodirnite veliku tipku **Start**. Odjeljak **Kako se povezati** tada prikazuje točne adrese koje drugi uređaji koriste za povezivanje. Dodirnite **Stop** da sve ponovno stavite izvan mreže.
+Otvorite karticu **Dijeljenje**, dodirnite **Što dijeliti** i odaberite svoje datoteke, fotografije i/ili glazbu, a zatim dodirnite veliku tipku **Pokreni**. Odjeljak **Kako se povezati** tada prikazuje točne adrese koje drugi uređaji koriste za povezivanje. Dodirnite **Zaustavi** da sve ponovno stavite izvan mreže.
 {{% /ls-details %}}
 
 {{% ls-details title="Što mogu dijeliti?" closed="true" %}}
@@ -52,22 +52,22 @@ Tri vrste sadržaja, u bilo kojoj kombinaciji:<br><br>
 
 - **Datoteke i mape** - mapa Dokumenti aplikacije (dijeli se prema zadanim postavkama), uz sve mape ili pojedinačne datoteke koje dodate pomoću **Dodaj mapu** i **Dodaj datoteku**.<br>
 - **Fotografije i videozapisi** - cijela vaša biblioteka fotografija pomoću **Dopusti pristup cijeloj biblioteci fotografija** ili samo odabrane stavke pomoću **Dodaj fotografije**.<br>
-- **Glazba** - cijela vaša biblioteka glazbe pomoću **Dopusti pristup cijeloj biblioteci glazbe** ili odabrane pjesme pomoću **Dodaj pjesme**.<br><br>
+- **Glazba** - cijela vaša biblioteka glazbe pomoću **Dopusti pristup cijeloj glazbenoj biblioteci** ili odabrane pjesme pomoću **Dodaj pjesme**.<br><br>
 
 Prije nego što dijeljenje može započeti morate odabrati barem jednu stavku. Zaštićene (DRM) i pjesme koje su samo u oblaku ne mogu se dijeliti.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da podijelim fotografije sa svojim računalom?" closed="true" %}}
 1. Na zaslonu **Dijeljenje** otvorite **Što dijeliti → Fotografije i videozapisi** i uključite **Dopusti pristup cijeloj biblioteci fotografija** (ili dodajte određene fotografije).<br>
-2. Dodirnite **Start**.<br>
+2. Dodirnite **Pokreni**.<br>
 3. Na računalu ili otvorite adresu **Preglednik** u bilo kojem web pregledniku i preuzmite ili se povežite s adresom **Računalo (WebDAV)** iz Findera (Mac) ili Windows Explorera (Windows) i povucite fotografije.<br><br>
 
-Savjet: zadržite **Format** fotografija na **Izvorni** za najbrži prijenos.
+Savjet: zadržite **Format** fotografija na **Izvorno** za najbrži prijenos.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da gledam svoje videozapise ili fotografije na TV-u?" closed="true" %}}
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **TV i medijski centar (DLNA)** uključen.<br>
-2. Dodirnite **Start**.<br>
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **TV i medijski centar (DLNA)** uključen.<br>
+2. Dodirnite **Pokreni**.<br>
 3. Na TV-u otvorite njegov ugrađeni medijski reproduktor ili aplikaciju medijskog poslužitelja i odaberite svoj uređaj prema njegovu nazivu s popisa medijskih poslužitelja.<br>
 4. Pregledavajte i reproducirajte. Sličice pregleda pojavljuju se automatski.<br><br>
 
@@ -75,7 +75,7 @@ Ako stariji TV ne može reproducirati videozapis, smanjite kvalitetu u **Postavk
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da slušam svoju glazbu?" closed="true" %}}
-Uključite **Dopusti pristup cijeloj biblioteci glazbe** (ili dodajte pjesme) u odjeljku **Što dijeliti**, a zatim dodirnite **Start**. Glazbu tada možete reproducirati iz web preglednika drugog uređaja (postoji ugrađeni reproduktor s redom čekanja, nasumičnom reprodukcijom i ponavljanjem), s DLNA TV-a ili u samom Everdisku pomoću načina **Dokumenti → Glazba**. Glazba se uvijek dijeli u izvornoj kvaliteti.
+Uključite **Dopusti pristup cijeloj glazbenoj biblioteci** (ili dodajte pjesme) u odjeljku **Što dijeliti**, a zatim dodirnite **Pokreni**. Glazbu tada možete reproducirati iz web preglednika drugog uređaja (postoji ugrađeni reproduktor s redom čekanja, nasumičnom reprodukcijom i ponavljanjem), s DLNA TV-a ili u samom Everdisku pomoću načina **Dokumenti → Glazba**. Glazba se uvijek dijeli u izvornoj kvaliteti.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da gledam filmove unutar Everdiska?" closed="true" %}}
@@ -83,15 +83,15 @@ Dodirnite bilo koji videozapis - u svojim Dokumentima, povezanoj mapi ili poslu�
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da otvorim svoje datoteke u web pregledniku?" closed="true" %}}
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Preglednik (HTTP)** uključen.<br>
-2. Dodirnite **Start** i kopirajte adresu **Preglednik** (ili prikažite njezin QR kod).<br>
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Preglednik (HTTP)** uključen.<br>
+2. Dodirnite **Pokreni** i kopirajte adresu **Preglednik** (ili prikažite njezin QR kod).<br>
 3. Na drugom uređaju otvorite bilo koji web preglednik i upišite tu adresu.<br><br>
 
 Druga osoba može pregledavati u mreži ili popisu, gledati fotografije u galeriji preko cijelog zaslona, slušati glazbu i preuzimati datoteke - uključujući preuzimanje cijele mape kao jedne **Archive.zip**. Ako ste uključili **Uređivanje datoteka**, može vam i prenijeti datoteke natrag. Ništa nije potrebno instalirati na njihovoj strani.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da koristim svoj uređaj kao mrežni disk u Finderu?" closed="true" %}}
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Računalo (WebDAV)** uključeno, a zatim dodirnite **Start**.<br>
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Računalo (WebDAV)** uključeno, a zatim dodirnite **Pokreni**.<br>
 2. Na Macu otvorite Finder i odaberite **Idi → Poveži se s poslužiteljem** (ili pritisnite **⌘K**).<br>
 3. Unesite adresu **Računalo (WebDAV)** prikazanu u Everdisku i kliknite **Poveži**.<br>
 4. Unesite svoju prijavu i lozinku ako ste ih postavili; u suprotnom se povežite kao gost.<br><br>
@@ -109,7 +109,7 @@ Unesite prijavu i lozinku ako ste ih postavili.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da se povežem putem SMB-a?" closed="true" %}}
-1. U **Postavke → Dijeljenje → Povezivanja** provjerite je li **Računalo (napredno)** (SMB veza) uključeno, a zatim dodirnite **Start**.<br>
+1. U **Postavke → Dijeljenje → Veze** provjerite je li **Računalo (napredno)** (SMB veza) uključeno, a zatim dodirnite **Pokreni**.<br>
 2. Kopirajte adresu **SMB** prikazanu na zaslonu Dijeljenje - izgleda ovako `smb://192.168.1.20:4455/Share`.<br>
 3. Povežite se sa svog računala:<br>
 &nbsp;&nbsp;- **Mac:** vaš se uređaj sam pojavljuje u **bočnoj traci Findera** pod **Lokacije** (Mreža) - samo ga kliknite. Za ručno povezivanje odaberite **Idi → Poveži se s poslužiteljem** (**⌘K**) i unesite adresu.<br>
@@ -132,7 +132,7 @@ SMB šifriranje dio je jednokratne kupnje **Premium Lifetime**.
 {{% /ls-details %}}
 
 {{% ls-details title="Radi li Everdisk bez Wi-Fi?" closed="true" %}}
-Da, uz **Mac** i kabel. Spojite iPhone ili iPad na Mac, dodirnite **Vjeruj** ako se to zatraži i dodirnite **Start**. Na zaslonu Dijeljenje pojavljuje se adresa **Kabelska veza** koja završava na `.local`; povežite se s njom iz Findera (**⌘K**). Ovo radi potpuno bez Wi-Fi - odlično u avionu, u hotelu ili na zaključanoj mreži - i brže je i privatnije od Wi-Fi.
+Da, uz **Mac** i kabel. Spojite iPhone ili iPad na Mac, dodirnite **Vjeruj** ako se to zatraži i dodirnite **Pokreni**. Na zaslonu Dijeljenje pojavljuje se adresa **Kabelska veza** koja završava na `.local`; povežite se s njom iz Findera (**⌘K**). Ovo radi potpuno bez Wi-Fi - odlično u avionu, u hotelu ili na zaključanoj mreži - i brže je i privatnije od Wi-Fi.
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li koristiti USB kabel s Windows PC-jem ili Androidom?" closed="true" %}}
@@ -140,7 +140,7 @@ Ne. Kabelska veza radi samo s **Macom**. Windows PC-ji i Android uređaji povezu
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto moram držati aplikaciju otvorenom tijekom dijeljenja?" closed="true" %}}
-Vaš iPhone ili iPad je poslužitelj, a iOS ne dopušta aplikacijama da drže mrežni poslužitelj pokrenutim u pozadini. Zato dijeljenje radi samo dok je Everdisk **otvoren na zaslonu**. Za duge prijenose držite aplikaciju u prvom planu, spojite je na napajanje i postavite **Automatsko zaključavanje** na **Nikad** u aplikaciji iOS Postavke. Možete i uključiti **Obavijesti prije odspajanja** pa vas Everdisk podsjeti prije nego što ga sustav pauzira.
+Vaš iPhone ili iPad je poslužitelj, a iOS ne dopušta aplikacijama da drže mrežni poslužitelj pokrenutim u pozadini. Zato dijeljenje radi samo dok je Everdisk **otvoren na zaslonu**. Za duge prijenose držite aplikaciju u prvom planu, spojite je na napajanje i postavite **Automatsko zaključavanje** na **Nikad** u aplikaciji iOS Postavke. Možete i uključiti **Obavijesti prije prekida veze** pa vas Everdisk podsjeti prije nego što ga sustav pauzira.
 {{% /ls-details %}}
 
 {{% ls-details title="Što je brže - Wi-Fi ili kabel?" closed="true" %}}
@@ -156,7 +156,7 @@ Svi dijele isti sadržaj, ali odgovaraju različitim uređajima:<br><br>
 - **Računalo (napredno)** (SMB) - mrežni disk za Mac, Windows i Linux; na Macu se sam pojavljuje u bočnoj traci Findera ili se povežite ručno pomoću `smb://` adrese. To je jedina veza koju možete šifrirati (SMB3, AES).<br>
 - **Druge aplikacije i uređaji (FTP)** - za aplikacije za datoteke i napredne alate.<br><br>
 
-Bilo koji od njih možete uključiti ili isključiti u **Postavke → Dijeljenje → Povezivanja**.
+Bilo koji od njih možete uključiti ili isključiti u **Postavke → Dijeljenje → Veze**.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da zaštitim svoje datoteke lozinkom?" closed="true" %}}
@@ -170,7 +170,7 @@ Da. Prekidač **Uređivanje datoteka** u **Postavke → Dijeljenje → Pristup**
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da blokiram uređaj koji ne prepoznajem?" closed="true" %}}
-Na zaslonu **Dijeljenje** pronađite uređaj pod **Tko je povezan**, dodirnite njegovu tipku za više radnji i odaberite **Blokiraj ovaj uređaj**. Blokiranim uređajima upravljajte u **Postavke → Dijeljenje → Pristup → Blokirani uređaji**, gdje možete deblokirati jedan ili **Deblokiraj sve**.
+Na zaslonu **Dijeljenje** pronađite uređaj pod **Tko je povezan**, dodirnite njegovu tipku za više radnji i odaberite **Blokiraj ovaj uređaj**. Blokiranim uređajima upravljajte u **Postavke → Dijeljenje → Pristup → Blokirani uređaji**, gdje možete odblokirati jedan ili **Odblokiraj sve uređaje**.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako netko izbriše dijeljenu datoteku, je li zauvijek nestala?" closed="true" %}}
@@ -190,7 +190,7 @@ Everdisk se ne prijavljuje na račune u oblaku kao što su iCloud Drive, Google 
 {{% /ls-details %}}
 
 {{% ls-details title="Čemu služi kartica Uređaji?" closed="true" %}}
-To je klijentska strana Everdiska: **Povezivanja** navode poslužitelje koje ste spremili, a **Dostupni uređaji** navode poslužitelje pronađene automatski na vašoj mreži. Dodirnite jedan za pregledavanje, strujanje ili preuzimanje njegovih datoteka ili dodirnite **Nova veza** da ručno dodate DLNA, WebDAV, FTP, SFTP ili SMB poslužitelj.
+To je klijentska strana Everdiska: **Veze** navode poslužitelje koje ste spremili, a **Dostupni uređaji** navode poslužitelje pronađene automatski na vašoj mreži. Dodirnite jedan za pregledavanje, strujanje ili preuzimanje njegovih datoteka ili dodirnite **Nova veza** da ručno dodate DLNA, WebDAV, FTP, SFTP ili SMB poslužitelj.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da preuzmem datoteke s poslužitelja na svoj uređaj?" closed="true" %}}
@@ -202,7 +202,7 @@ Da. Kartica **Dokumenti** je potpuni upravitelj datoteka. Možete pregledavati u
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da zip (arhiviram) datoteke?" closed="true" %}}
-Na kartici **Dokumenti** odaberite jednu ili više stavki i odaberite **Arhiviraj**. Jedna se stavka zipa zasebno; više stavki objedinjuje se u jednu **Archive.zip**. U web pregledniku možete i preuzeti cijelu mapu ili više odabranih stavki kao jedan zip.
+Na kartici **Dokumenti** odaberite jednu ili više stavki i odaberite **Arhiva**. Jedna se stavka zipa zasebno; više stavki objedinjuje se u jednu **Archive.zip**. U web pregledniku možete i preuzeti cijelu mapu ili više odabranih stavki kao jedan zip.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da raspakiram arhivu?" closed="true" %}}
@@ -216,10 +216,10 @@ Na kartici **Dokumenti** otvorite izbornik za više radnji (•••) i odaberi
 {{% ls-details title="Koje PDF alate Everdisk uključuje?" closed="true" %}}
 Everdisk ima ugrađen komplet **PDF alata**. Otvorite izbornik **•••** bilo kojeg PDF-a (ili njegov zaslon Informacije) na kartici **Dokumenti** i dodirnite **PDF alati**. Grupirani su u tri područja:<br><br>
 
-**Optimizacija**<br>
-- **Kompresija** - smanjite PDF. Prije spremanja vidite trenutnu veličinu i procijenjenu veličinu rezultata za svaku opciju.<br>
+**Optimiziraj**<br>
+- **Sažmi** - smanjite PDF. Prije spremanja vidite trenutnu veličinu i procijenjenu veličinu rezultata za svaku opciju.<br>
 - **Prepoznavanje teksta (OCR)** - pretvorite skenirani PDF u **pretraživi PDF** ili izvezite samo tekst u datoteku **.txt**.<br>
-- **Spljoštavanje** - upecite bilješke i unose u obrasce u stranicu tako da se više ne mogu uređivati.<br><br>
+- **Stopi** - upecite bilješke i unose u obrasce u stranicu tako da se više ne mogu uređivati.<br><br>
 
 **Sigurnost**<br>
 - **Lozinka** - postavite, promijenite ili uklonite lozinku potrebnu za otvaranje PDF-a.<br>
@@ -232,10 +232,10 @@ PDF alati uključeni su besplatno. Ako je PDF zaštićen lozinkom, Everdisk tra�
 {{% /ls-details %}}
 
 {{% ls-details title="Kako da komprimiram PDF?" closed="true" %}}
-Otvorite izbornik **•••** PDF-a → **PDF alati** → **Kompresija**. Everdisk prikazuje trenutnu veličinu datoteke i procijenjenu veličinu za svaku opciju:<br><br>
+Otvorite izbornik **•••** PDF-a → **PDF alati** → **Sažmi**. Everdisk prikazuje trenutnu veličinu datoteke i procijenjenu veličinu za svaku opciju:<br><br>
 
 - **Standardno** zadržava tekst odabirljivim i samo ponovno komprimira slike.<br>
-- **Visoko**, **Srednje**, **Malo** i **Najmanje** ponovno iscrtavaju stranice kao slike u nižoj razlučivosti - najbolje za skenirane dokumente i fotografije, ali tekst više nije odabirljiv.<br><br>
+- **Visoka**, **Srednja**, **Mala** i **Najmanja** ponovno iscrtavaju stranice kao slike u nižoj razlučivosti - najbolje za skenirane dokumente i fotografije, ali tekst više nije odabirljiv.<br><br>
 
 Dodirnite željenu opciju i Everdisk sprema manji PDF.
 {{% /ls-details %}}
@@ -253,24 +253,24 @@ Ovo štiti samu PDF **datoteku**, što je različito od **prijave i lozinke** ko
 {{% ls-details title="Mogu li crtati po PDF-u ili ga potpisati u Everdisku?" closed="true" %}}
 Da. Dodirnite PDF (ili fotografiju) na kartici **Dokumenti** da ga otvorite u ugrađenom pregledniku, a zatim koristite alate za **Označavanje** za **crtanje, isticanje, dodavanje teksta i oblika te potpisivanje** prstom. Vaše se promjene spremaju izravno natrag u datoteku.<br><br>
 
-Ako te oznake želite učiniti trajnima tako da se kasnije ne mogu uređivati, otvorite **••• → PDF alati → Spljoštavanje** PDF-a. Za dodavanje lozinke, pokretanje OCR-a, kompresiju ili uređivanje podataka o dokumentu koristite ostale **PDF alate** (pogledajte pitanje iznad).
+Ako te oznake želite učiniti trajnima tako da se kasnije ne mogu uređivati, otvorite **••• → PDF alati → Stopi** PDF-a. Za dodavanje lozinke, pokretanje OCR-a, kompresiju ili uređivanje podataka o dokumentu koristite ostale **PDF alate** (pogledajte pitanje iznad).
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li povezati mapu koja je negdje drugdje na mom uređaju?" closed="true" %}}
-Da. Na kartici **Dokumenti** otvorite izbornik ••• i odaberite **Poveži mapu**, a zatim odaberite bilo koju mapu na svom uređaju. Pojavljuje se na vrhu s oznakom **Povezano** i može se dijeliti putem mreže kao i svaka druga mapa. Koristite **Odspoji** iz njezinih Informacija da je razdvojite - mapa i datoteke ostaju na vašem uređaju.
+Da. Na kartici **Dokumenti** otvorite izbornik ••• i odaberite **Poveži mapu**, a zatim odaberite bilo koju mapu na svom uređaju. Pojavljuje se na vrhu s oznakom **Povezano** i može se dijeliti putem mreže kao i svaka druga mapa. Koristite **Prekini vezu s mapom** iz njezina izbornika više radnji (•••) da je razdvojite - mapa i datoteke ostaju na vašem uređaju.
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li ljudi prenositi datoteke natrag na moj uređaj?" closed="true" %}}
-Da, kad je **Uređivanje datoteka** uključeno. U web pregledniku dobivaju panel **Prijenos**; na WebDAV ili FTP vezi mogu kopirati datoteke na vaš uređaj. Isključite **Uređivanje datoteka** (u Postavke → Dijeljenje → Pristup) da dijeljenje učinite samo za čitanje.
+Da, kad je **Uređivanje datoteka** uključeno. U web pregledniku dobivaju panel **Prenesi**; na WebDAV ili FTP vezi mogu kopirati datoteke na vaš uređaj. Isključite **Uređivanje datoteka** (u Postavke → Dijeljenje → Pristup) da dijeljenje učinite samo za čitanje.
 {{% /ls-details %}}
 
 {{% ls-details title="Zašto se fotografija ili videozapis sporo prenosi?" closed="true" %}}
-Ako je **Format** fotografija ili videozapisa postavljen na **Najkompatibilniji** ili je **Kvaliteta** ispod **Izvorne**, Everdisk pretvara svaku datoteku dok se dijeli, što je sporije i troši više baterije. Postavite **Format** i **Kvalitetu** na **Izvorni** u **Postavke → Dijeljenje** za najbrže prijenose i prebacite se na Najkompatibilniji samo ako određeni TV ili preglednik ne može otvoriti datoteku.
+Ako je **Format** fotografija ili videozapisa postavljen na **Najkompatibilnije** ili je **Kvaliteta** ispod **Izvorno**, Everdisk pretvara svaku datoteku dok se dijeli, što je sporije i troši više baterije. Postavite **Format** i **Kvalitetu** na **Izvorno** u **Postavke → Dijeljenje** za najbrže prijenose i prebacite se na Najkompatibilnije samo ako određeni TV ili preglednik ne može otvoriti datoteku.
 {{% /ls-details %}}
 
 {{% ls-details title="Uređaj se ne pojavljuje ili se ne povezuje. Što mogu provjeriti?" closed="true" %}}
 - Provjerite jesu li oba uređaja na **istoj Wi-Fi mreži** (ili koristite Mac kabel).<br>
-- Potvrdite da je dijeljenje **pokrenuto** i da je odgovarajući poslužitelj **uključen** u Postavke → Dijeljenje → Povezivanja.<br>
+- Potvrdite da je dijeljenje **pokrenuto** i da je odgovarajući poslužitelj **uključen** u Postavke → Dijeljenje → Veze.<br>
 - Upišite adresu točno onako kako je prikazana na zaslonu Dijeljenje; putem Wi-Fi koristite prikazani IP, a putem kabela koristite **`.local`** naziv (nikada `localhost`).<br>
 - Ako ste postavili prijavu i lozinku, unesite ih na drugom uređaju.<br>
 - Provjerite je li dopuštenje **Lokalna mreža** dopušteno za Everdisk u aplikaciji iOS Postavke.<br>
@@ -288,11 +288,11 @@ Zadano je **HTTP 80**, **WebDAV 8080**, **SMB 4455** i **FTP 2121** (DLNA sam bi
 {{% ls-details title="Je li Everdisk besplatan i što donosi Premium?" closed="true" %}}
 Everdisk je **besplatan** za preuzimanje. Možete pokrenuti svih pet poslužitelja, zaštititi pristup lozinkom, dijeliti cijelu biblioteku fotografija i glazbe, koristiti upravitelj datoteka, skenirati u PDF te se povezivati s drugim poslužiteljima. Besplatna verzija dijeli do **5 mapa** i sprema do **10 poslužiteljskih veza**.<br><br>
 
-Jednokratna kupnja **Premium Lifetime** (ne pretplata) dodaje: **Neograničeno mapa**, **Neograničeno veza**, **Pretvorbu fotografija i videa** (kvaliteta osim Izvorne), **SMB šifriranje** (SMB3/AES), **Prilagođene portove**, **Automatsko pokretanje dijeljenja** i **Prilagodbu uređaja**.
+Jednokratna kupnja **Premium Lifetime** (ne pretplata) dodaje: **Neograničeno mapa**, **Neograničene veze**, **Pretvaranje fotografija i videozapisa** (kvaliteta osim Izvorne), **Napredna konfiguracija poslužitelja** (prilagođeni portovi i SMB3/AES šifriranje), **Automatsko pokretanje dijeljenja** i **Prilagodbu uređaja**.
 {{% /ls-details %}}
 
 {{% ls-details title="Je li Premium pretplata? Radi li na mojim drugim uređajima?" closed="true" %}}
-Premium je **jednokratna kupnja**, ne pretplata - platite jednom i nikada se ne obnavlja. Vezan je uz vaš Apple ID, pa možete koristiti **Vrati kupnje** da ga otključate na svojim drugim uređajima prijavljenima s istim Apple ID-om.
+Premium je **jednokratna kupnja**, ne pretplata - platite jednom i nikada se ne obnavlja. Vezan je uz vaš Apple ID, pa možete koristiti **Obnovi kupnje** da ga otključate na svojim drugim uređajima prijavljenima s istim Apple ID-om.
 {{% /ls-details %}}
 
 </div>

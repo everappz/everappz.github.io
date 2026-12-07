@@ -24,11 +24,11 @@ Tab Fail ialah pengurus fail semua-dalam-satu Evervideo. Tidak seperti kebanyaka
 
 Tab Fail dibahagikan kepada bahagian jelas yang muncul dalam urutan ini pada skrin anda:
 
-- **Akses Pantas** — terkini dan kegemaran untuk fail dan folder yang paling baru anda buka.
+- **Akses cepat** — terkini dan kegemaran untuk fail dan folder yang paling baru anda buka.
 - **Fail dalam Aplikasi Ini** — apa yang berada dalam folder Documents berpasir Evervideo.
 - **Fail pada iPhone / iPad / Mac Ini** — video di tempat lain pada peranti anda, ditampilkan melalui pemilih fail sistem.
 - **Storan Awan** — setiap akaun awan, NAS, dan pelayan media yang anda telah sambungkan.
-- **Peranti yang Tersedia** — pelayan dan pemacu yang ditemui secara automatik oleh Bonjour / mDNS pada rangkaian tempatan anda.
+- **Rangkaian tempatan** — **Peranti yang tersedia** menyenaraikan pelayan dan pemacu yang ditemui secara automatik oleh Bonjour / mDNS pada rangkaian tempatan anda.
 
 Di sudut kanan atas skrin Fail terdapat butang Pemindahan (ikon anak panah berputar). Ketiknya untuk membuka Baris Gilir Pemindahan di mana anda memantau setiap muat turun dan muat naik merentasi semua sumber anda.
 
@@ -46,7 +46,7 @@ Bahagian Storan Awan dalam tab Fail adalah tempat setiap akaun yang disambungkan
 
 - Buka tab **Fail**.
 - Tatal ke bahagian **Storan Awan**.
-- Ketik **Sambungkan ke storan awan** dari menu.
+- Ketik **Sambungkan storan awan** dari menu.
 - Pilih perkhidmatan storan awan dari senarai.
 - Masukkan kelayakan anda pada halaman kebenaran rasmi yang disediakan oleh pembekal awan, kemudian ketik **Selesai**.
 
@@ -58,7 +58,7 @@ Jika anda menghadapi sebarang isu, semak sambungan internet dan log masuk / kata
 
 ## Perkhidmatan Storan Awan, Pelayan Media, dan Protokol yang Disokong
 
-Evervideo menyokong pelbagai sumber yang luar biasa luas untuk video anda. Semua di bawah berfungsi dari satu aliran Sambungkan ke storan awan.
+Evervideo menyokong pelbagai sumber yang luar biasa luas untuk video anda. Semua di bawah berfungsi dari satu aliran Sambungkan storan awan.
 
 **Storan awan peribadi:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo menyokong pelbagai sumber yang luar biasa luas untuk video anda. Semua
 
 **Storan objek serasi S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan mana-mana titik hujung S3-API lain.
 
-**Perpustakaan pada peranti:** perpustakaan Foto (semua video, rakaman skrin, album foto) dan perpustakaan aplikasi Muzik (Album, Genre, Senarai Main) — kedua-duanya muncul dalam Perpustakaan Media supaya anda tidak perlu menyalin apa-apa.
+**Perpustakaan pada peranti:** perpustakaan Foto (semua video, rakaman skrin, album foto) dan perpustakaan iTunes (Album, Genre, Senarai Main) — kedua-duanya muncul dalam Perpustakaan supaya anda tidak perlu menyalin apa-apa.
 
-**Penemuan rangkaian tempatan:** bahagian Peranti yang Tersedia secara automatik menyenaraikan setiap perkhidmatan Bonjour / mDNS pada rangkaian Wi-Fi anda — Plex, Jellyfin, Emby, Synology, QNAP, penghala AirPort dengan pemacu yang dipasang, Apple Time Capsule — supaya anda boleh ketik untuk disambungkan tanpa menaip alamat IP.
+**Penemuan rangkaian tempatan:** Peranti yang tersedia dalam bahagian Rangkaian tempatan secara automatik menyenaraikan setiap perkhidmatan Bonjour / mDNS pada rangkaian Wi-Fi anda — Plex, Jellyfin, Emby, Synology, QNAP, penghala AirPort dengan pemacu yang dipasang, Apple Time Capsule — supaya anda boleh ketik untuk disambungkan tanpa menaip alamat IP.
 
 Setiap sambungan menggunakan SDK rasmi atau protokol terbuka perkhidmatan, dengan kebenaran berasaskan OAuth di mana disokong. Anda boleh menyambungkan berbilang akaun perkhidmatan yang sama (contohnya, dua akaun Google Drive, atau kedua-dua pelayan Plex dan Jellyfin) dan melayari mereka bersebelahan dalam bahagian Storan Awan.
 
@@ -106,7 +106,7 @@ Anda boleh menyambungkan komputer, NAS peribadi, atau peranti rangkaian lain men
 
 ### Sambung ke Komputer Menggunakan SMB
 
-- Ketik **Sambungkan ke storan awan → SMB**.
+- Ketik **Sambungkan storan awan → SMB**.
 - Masukkan alamat IP komputer dan nama folder dikongsi menggunakan format `smb://computer-ip-address/shared-folder-name`.
 - Pilih versi protokol: **Auto**, **SMB1**, atau **SMB2**.
 - Masukkan log masuk dan kata laluan anda (jika diperlukan).
@@ -126,23 +126,23 @@ Kongsi perpustakaan media yang terletak pada PC Windows atau NAS anda menggunaka
 
 ### Sambung Menggunakan FTP, FTPS, atau SFTP
 
-Evervideo juga menyokong protokol pemindahan fail klasik. Untuk menyambungkan pelayan melalui FTP atau FTPS, ketik Sambungkan ke storan awan → FTP, masukkan URL hos dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk sambungan yang disulitkan), berikan log masuk dan kata laluan anda, kemudian ketik Selesai. Untuk SFTP (Protokol Pemindahan Fail SSH), pilih SFTP dan bekali sama ada kata laluan atau pasangan kunci SSH.
+Evervideo juga menyokong protokol pemindahan fail klasik. Untuk menyambungkan pelayan melalui FTP atau FTPS, ketik Sambungkan storan awan → FTP, masukkan URL hos dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk sambungan yang disulitkan), berikan log masuk dan kata laluan anda, kemudian ketik Selesai. Untuk SFTP (Protokol Pemindahan Fail SSH), pilih SFTP dan bekali sama ada kata laluan atau pasangan kunci SSH.
 
 ### Sambung ke Perkongsian NFS
 
-Evervideo termasuk sokongan NFS (Sistem Fail Rangkaian) — berguna untuk hos Linux, pelayan BSD, dan peranti NAS yang lebih suka mendedahkan perpustakaan video melalui NFS bukannya SMB. Pilih NFS dalam menu Sambungkan ke storan awan, masukkan alamat pelayan dan laluan yang dieksport, dan ketik Selesai.
+Evervideo termasuk sokongan NFS (Sistem Fail Rangkaian) — berguna untuk hos Linux, pelayan BSD, dan peranti NAS yang lebih suka mendedahkan perpustakaan video melalui NFS bukannya SMB. Pilih NFS dalam menu Sambungkan storan awan, masukkan alamat pelayan dan laluan yang dieksport, dan ketik Selesai.
 
 ## Sambung Plex Media Server
 
-Evervideo boleh menyambungkan terus ke Plex Media Server dan melayari perpustakaan Movies, TV Shows, dan Home Videos anda. Ketik Sambungkan ke storan awan → Plex, daftar masuk dengan akaun Plex anda, pilih pelayan, dan perpustakaan muncul di sebelah perkhidmatan awan anda. Pelayan Plex pada rangkaian tempatan yang sama juga ditemui secara automatik dalam bahagian Peranti yang Tersedia.
+Evervideo boleh menyambungkan terus ke Plex Media Server dan melayari perpustakaan Movies, TV Shows, dan Home Videos anda. Ketik Sambungkan storan awan → Plex, daftar masuk dengan akaun Plex anda, pilih pelayan, dan perpustakaan muncul di sebelah perkhidmatan awan anda. Pelayan Plex pada rangkaian tempatan yang sama juga ditemui secara automatik di bawah Rangkaian tempatan → Peranti yang tersedia.
 
 ## Sambung Pelayan Jellyfin atau Emby
 
-Kedua-dua Jellyfin (sumber terbuka) dan Emby (komersial) pelayan media berfungsi secara asli dalam Evervideo. Ketik Sambungkan ke storan awan → Jellyfin atau Emby, masukkan URL pelayan anda (biasanya seperti `http://server-ip:8096`) dan kelayakan, dan perpustakaan anda sedia untuk distrim.
+Kedua-dua Jellyfin (sumber terbuka) dan Emby (komersial) pelayan media berfungsi secara asli dalam Evervideo. Ketik Sambungkan storan awan → Jellyfin atau Emby, masukkan URL pelayan anda (biasanya seperti `http://server-ip:8096`) dan kelayakan, dan perpustakaan anda sedia untuk distrim.
 
 ## Sambung Pelayan Subsonic atau Navidrome
 
-Evervideo bertutur API Subsonic, yang bermaksud ia berfungsi dengan Subsonic itu sendiri, Navidrome, dan setiap pelayan lain yang serasi Subsonic — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), dan Ampache. Ketik Sambungkan ke storan awan → Subsonic, masukkan URL pelayan dan kelayakan, dan perpustakaan muncul dalam bahagian Storan Awan.
+Evervideo bertutur API Subsonic, yang bermaksud ia berfungsi dengan Subsonic itu sendiri, Navidrome, dan setiap pelayan lain yang serasi Subsonic — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), dan Ampache. Ketik Sambungkan storan awan → Subsonic, masukkan URL pelayan dan kelayakan, dan perpustakaan muncul dalam bahagian Storan Awan.
 
 ## Sambung Strim RTSP (Kamera IP, TV Langsung, IPTV)
 
@@ -150,13 +150,13 @@ Evervideo mempunyai sokongan RTSP asli, jadi anda boleh menunjukkannya ke mana-m
 
 ## Sambung ke Storan Objek Serasi S3
 
-Untuk penghost sendiri dan pengguna kuasa yang menggunakan storan objek awan, Evervideo termasuk penyambung serasi S3. Ketik Sambungkan ke storan awan → Storan S3, kemudian masukkan URL titik hujung, rantau, kunci akses, kunci rahsia, dan nama baldi. Ini berfungsi dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan mana-mana titik hujung S3-API lain.
+Untuk penghost sendiri dan pengguna kuasa yang menggunakan storan objek awan, Evervideo termasuk penyambung serasi S3. Ketik Sambungkan storan awan → Storan S3, kemudian masukkan URL titik hujung, rantau, kunci akses, kunci rahsia, dan nama baldi. Ini berfungsi dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan mana-mana titik hujung S3-API lain.
 
 ## Peranti yang Tersedia
 
 Bahagian ini memaparkan setiap peranti pada rangkaian tempatan anda yang boleh anda sambungkan dari Evervideo melalui penemuan Bonjour / mDNS — Plex, Jellyfin, Emby, Synology, QNAP, penghala AirPort dengan pemacu yang dipasang, Apple Time Capsule, dan sebagainya. Untuk mewujudkan sambungan:
 
-- Tatal ke bahagian Peranti yang Tersedia dalam tab Fail.
+- Tatal ke bahagian Rangkaian tempatan dalam tab Fail dan ketik Peranti yang tersedia.
 - Ketik peranti yang ingin anda sambungkan.
 - Jika perlu, masukkan butiran log masuk anda untuk melengkapkan sambungan.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive membolehkan anda memindahkan fail secara wayarles dari komputer anda
 
 ### Aktifkan Wi-Fi Drive
 
-- Dalam tab Fail, tatal ke Storan Awan → Sambung melalui Wi-Fi untuk membuka skrin utama Wi-Fi Drive.
+- Dalam tab Fail, tatal ke Komputer → Sambung menggunakan Wi-Fi untuk membuka skrin utama Wi-Fi Drive.
 - (Pilihan) Tetapkan nama pengguna dan kata laluan untuk pelayan web terbina dalam.
 - Ketik Mulakan Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ Perkongsian Fail iTunes (kini Perkongsian Fail Finder pada macOS Catalina dan ke
 
 ## Sambung Pemacu Kilat USB atau Kad SD
 
-Pasang pemacu USB atau kad SD ke iPhone, iPad, atau Mac anda melalui penyesuai Lightning-ke-USB / USB-C atau pembaca kad. Buka Fail → Fail pada iPhone Ini → Buka Folder, navigasi ke pemacu, dan pilih fail video atau folder. Evervideo memainkan fail terus dari pemacu tanpa menyalinnya ke storan dalaman — berguna untuk perpustakaan 4K yang sangat besar.
+Pasang pemacu USB atau kad SD ke iPhone, iPad, atau Mac anda melalui penyesuai Lightning-ke-USB / USB-C atau pembaca kad. Buka Fail → Fail pada iPhone Ini → Buka folder..., navigasi ke pemacu, dan pilih fail video atau folder. Evervideo memainkan fail terus dari pemacu tanpa menyalinnya ke storan dalaman — berguna untuk perpustakaan 4K yang sangat besar.
 
 ## Pelayaran Folder dalam Storan yang Disambungkan
 
@@ -232,8 +232,8 @@ Folder Dokumen ialah akar segala-galanya dalam Fail dalam Aplikasi Ini. Anda bol
 
 Bahagian ini menunjukkan video yang terletak pada peranti anda tetapi dalam aplikasi berbeza. Anda boleh mengimportnya ke dalam Evervideo menggunakan pemilih fail sistem:
 
-- Ketik Buka Fail… untuk memilih fail tertentu.
-- Ketik Buka Folder… untuk memilih keseluruhan folder.
+- Ketik Buka fail... untuk memilih fail tertentu.
+- Ketik Buka folder... untuk memilih keseluruhan folder.
 
 Anda juga boleh menggunakan Sambung Folder untuk mewujudkan pautan ke folder pada peranti anda dengan akses baca / tulis — sempurna untuk bekerja dengan folder pada iCloud Drive atau pemacu USB yang dipasang tanpa menyalin apa-apa.
 
@@ -245,7 +245,7 @@ Anda juga boleh menggunakan Sambung Folder untuk mewujudkan pautan ke folder pad
 
 Dalam tab Fail anda akan melihat beberapa folder khas yang dibuat dan digunakan secara automatik oleh Evervideo:
 
-- **Muat Turun** — setiap fail yang dimuat turun dari awan muncul di sini secara lalai. Sesuaikan dalam Tetapan → Pengurus Fail → Simpan Fail yang Dimuat Turun Ke.
+- **Muat turun** — setiap fail yang dimuat turun dari awan muncul di sini secara lalai. Sesuaikan dalam Tetapan → Pengurus Fail → Simpan Fail yang Dimuat Turun Ke.
 - **Cache Pemain** — cache pemain media. Secara lalai pemain memuat turun video yang akan datang untuk main balik yang lancar. Anda boleh melumpuhkan cache dalam tetapan aplikasi atau hanya padam folder ini.
 - **iCloud** — fail dalam folder ini disegerakkan merentasi semua peranti anda yang disambungkan ke akaun iCloud yang sama.
 - **Folder Luar Talian** — apabila anda menandakan folder, senarai main, album, atau genre sebagai tersedia luar talian, fail dimuat turun ke folder ini.
@@ -257,7 +257,7 @@ Bar alat atas, yang terletak di bawah bar navigasi, menawarkan beberapa tindakan
 - **Cari** — lakukan carian dalam folder atau bahagian semasa.
 - **Teruskan Main Balik** — jika diaktifkan dalam tetapan, pulihkan baris gilir pemain dan kedudukan video terakhir untuk folder semasa.
 - **Main Semua** — imbas folder semasa dan subfoldernya dan tambahkan fail ke baris gilir pemain.
-- **Kocok Semua** — seperti Main Semua, tetapi mengocok sebelum menambah.
+- **Main semua secara rawak** — seperti Main Semua, tetapi mengocok sebelum menambah.
 
 ## Pilihan Folder
 
@@ -265,7 +265,7 @@ Apabila anda membuka folder, ketik butang **"..."** di sudut kanan atas untuk ti
 
 - **Pilih** — aktifkan mod pemilihan fail.
 - **Folder Baru** — buat folder baru dalam folder semasa.
-- **Mengaktifkan mod luar talian** — hidupkan penyegerakan luar talian untuk folder semasa. Fail baru yang ditambahkan dalam talian dimuat turun secara automatik.
+- **Aktifkan mod luar talian** — hidupkan penyegerakan luar talian untuk folder semasa. Fail baru yang ditambahkan dalam talian dimuat turun secara automatik.
 - **Muat Naik Fail** — muat naik fail dari peranti anda ke folder dalam talian.
 - **Cari** — cari dalam folder.
 - **Isih** — isih fail mengikut nama, saiz, tarikh diubah suai, atau metadata.
@@ -273,7 +273,7 @@ Apabila anda membuka folder, ketik butang **"..."** di sudut kanan atas untuk ti
 
 ## Mod Pemilihan
 
-Ketik **"..."** di sudut kanan atas dan pilih **Pilih** untuk memasuki mod pemilihan. Kotak semak muncul di sebelah setiap fail dan folder. Ketik untuk memilih satu atau beberapa item, kemudian lakukan tindakan kumpulan: Main Seterusnya, Main Kemudian, Tambah ke Perpustakaan Media, Tambah ke Senarai Main, Salin, Muat Naik, Alih, Namakankan Semula, atau Padam.
+Ketik **"..."** di sudut kanan atas dan pilih **Pilih** untuk memasuki mod pemilihan. Kotak semak muncul di sebelah setiap fail dan folder. Ketik untuk memilih satu atau beberapa item, kemudian lakukan tindakan kumpulan: Main Seterusnya, Main Kemudian, Tambah ke perpustakaan, Tambah ke senarai main, Salin, Muat Naik, Alih, Namakankan Semula, atau Padam.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Mod Pemilihan dalam Pengurus Fail Evervideo" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
@@ -287,11 +287,10 @@ Ketik ikon **"..."** berhampiran tajuk fail untuk mendedahkan menu tindakannya:
 
 - **Main Seterusnya** — masukkan fail di bahagian atas baris gilir pemain.
 - **Main Kemudian** — tambahkan fail ke bahagian bawah baris gilir pemain.
-- **Tambah ke Perpustakaan Media** — masukkan fail ke dalam perpustakaan media anda, disusun mengikut Album dan Genre.
-- **Tambah ke Senarai Main** — tambahkan fail ke senarai main sedia ada atau buat yang baharu.
-- **Edit Tag** — buka editor tag terbina dalam untuk mengubah suai metadata. Untuk fail dalam talian, fail dimuat turun sementara, diedit, dan kemudian dimuat naik semula selepas anda mengesahkan.
+- **Tambah ke perpustakaan** — masukkan fail ke dalam perpustakaan media anda, disusun mengikut Album dan Genre.
+- **Tambah ke senarai main** — tambahkan fail ke senarai main sedia ada atau buat yang baharu.
 - **Tambah ke Kegemaran** — tambahkan fail ke senarai kegemaran anda untuk akses pantas.
-- **Muat Turun** — muat turun fail atau folder ke peranti anda untuk kegunaan luar talian.
+- **Muat turun** — muat turun fail atau folder ke peranti anda untuk kegunaan luar talian.
 - **Namakankan Semula** — namakan semula fail terus pada storan jauh.
 - **Alih** — pindahkan fail ke folder berbeza dalam storan awan anda.
 - **Tambah ke Arkib** — ikat fail ke dalam satu fail ZIP (ciri Premium).
@@ -304,11 +303,11 @@ Untuk setiap folder dalam storan awan anda, anda mempunyai banyak tindakan yang 
 
 - **Main Semua** — gantikan baris gilir pemain semasa dengan setiap video dalam folder.
 - **Main Seterusnya / Main Kemudian** — tambah keseluruhan folder ke baris gilir.
-- **Tambah ke Perpustakaan Media** — masukkan kandungan folder ke dalam perpustakaan media anda.
+- **Tambah ke perpustakaan** — masukkan kandungan folder ke dalam perpustakaan media anda.
 - **Tambah ke Senarai Main** — tambah keseluruhan folder ke senarai main.
 - **Tambah ke Kegemaran** — tambah folder ke kegemaran anda.
-- **Mengaktifkan mod luar talian** — melebihi muat turun mudah, ini secara berterusan memantau folder untuk fail baru dan memuat turunnya secara automatik apabila ia muncul dalam talian.
-- **Muat Turun** — muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
+- **Aktifkan mod luar talian** — melebihi muat turun mudah, ini secara berterusan memantau folder untuk fail baru dan memuat turunnya secara automatik apabila ia muncul dalam talian.
+- **Muat turun** — muat turun semua kandungan folder ke peranti anda untuk akses luar talian.
 - **Namakankan Semula / Alih** — namakan semula atau pindahkan folder pada storan jauh.
 - **Tambah ke Arkib** — ikat kandungan folder ke dalam fail ZIP (ciri Premium).
 - **Padam** — buang folder dan kandungannya secara kekal. **Tindakan ini tidak boleh dibuat asal.**
@@ -321,7 +320,7 @@ Di sudut kanan atas tab Fail terdapat butang **Pemindahan** (ikon anak panah ber
   {{< ls-card title="" subtitle="Baris Gilir Pemindahan Fail Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Anda boleh menjeda, menyambung semula, mencuba semula pemindahan yang gagal, menyusun semula item untuk mengutamakan muat turun tertentu, atau membatalkannya secara individu. Anda juga boleh melaraskan kelajuan baris gilir pemindahan (bilangan tugas selari maksimum), jenis rangkaian (Wi-Fi sahaja atau Wi-Fi + Selular), dan pemindahan latar belakang dalam Tetapan → Pengurus Fail.
+Anda boleh menjeda, menyambung semula, mencuba semula pemindahan yang gagal, menyusun semula item untuk mengutamakan muat turun tertentu, atau membatalkannya secara individu. Anda juga boleh melaraskan kelajuan baris gilir pemindahan (bilangan tugas selari maksimum), jenis rangkaian (Wi-Fi sahaja atau Wi-Fi & Data Selular), dan pemindahan latar belakang dalam Tetapan → Pengurus Fail.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tindakan pada Baris Gilir Pemindahan Fail Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -331,14 +330,8 @@ Anda boleh menjeda, menyambung semula, mencuba semula pemindahan yang gagal, men
 
 Mod luar talian ialah ciri berguna yang membolehkan anda menonton video kegemaran anda walaupun ketika anda tidak disambungkan ke internet. Apabila anda mengaktifkan mod luar talian untuk mana-mana folder, senarai main, album, atau genre, semua fail dalam koleksi tersebut dimuat turun secara automatik ke peranti anda untuk main balik luar talian. Mereka muncul dalam bahagian Folder Luar Talian.
 
-Apabila anda menambah fail baru ke pelayan jauh, mereka juga dimuat turun secara automatik — jadi koleksi luar talian anda kekal terkini tanpa anda melakukan apa-apa. Untuk menyegerakkan semula secara manual, ketik tiga titik di sudut kanan atas folder luar talian dan pilih Menyelaraskan.
+Apabila anda menambah fail baru ke pelayan jauh, mereka juga dimuat turun secara automatik — jadi koleksi luar talian anda kekal terkini tanpa anda melakukan apa-apa. Untuk menyegerakkan semula secara manual, ketik tiga titik di sudut kanan atas folder luar talian dan pilih Selaraskan.
 
-Anda boleh melaraskan tamat masa penyegerakan dalam Tetapan → Pengurus Fail → Folder luar talian yang diselaraskan → Selang Masa.
+Anda boleh melaraskan tamat masa penyegerakan dalam Tetapan → Pengurus Fail → Selang penyegerakan folder luar talian.
 
 Arahan terperinci tersedia [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalisasi
-
-Dalam Tetapan → Personalisasi anda boleh mengkonfigurasi bagaimana tab Fail dibentangkan:
-
-- **Gaya Skrin Fail** — Menu Biasa (menunjukkan senarai folder terus) atau Menu Berkumpulan (mengumpulkan kandungan mengikut kategori — Akses Pantas, Folder Khas, Storan Awan, dll.).

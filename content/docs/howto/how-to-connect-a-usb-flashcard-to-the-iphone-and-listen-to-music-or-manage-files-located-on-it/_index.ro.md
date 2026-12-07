@@ -22,7 +22,7 @@ sau să conectați stick-ul USB folosind [Apple Lightning to USB 3 Camera Adapte
 
 ![Cititor de carduri Apple Lightning 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-În acest caz, deschideți aplicația Evermusic, Flacbox sau Evertag și navigați la fila "Fișiere locale". Derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschide fișiere..." pentru a activa "Selectorul de fișiere externe".
+În acest caz, deschideți aplicația Evermusic, Flacbox sau Evertag și navigați la fila "Fișiere locale". Derulați în jos la secțiunea "Fișiere pe acest iPhone" și atingeți "Deschideți fișierele..." pentru a activa "Selectorul de fișiere externe".
 
 ![Evermusic: Secțiunea fișiere pe acest iPhone](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 

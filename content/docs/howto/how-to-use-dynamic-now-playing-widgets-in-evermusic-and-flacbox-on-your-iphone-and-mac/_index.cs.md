@@ -61,7 +61,7 @@ Pokaždé, když klepnete na tlačítko **Zvuková záložka**, vytvoří se nov
 
 Pro povolení plynulého pokračování přehrávání:
 
-1. V aplikaci přejděte do **Nastavení > Audio přehrávač > Obecné** a povolte **Uložit stav audio přehrávače**.  
+1. V aplikaci přejděte do **Nastavení > Audio přehrávač > Obecné** a povolte **Uložit frontu přehrávání**. Chcete-li také obnovit každý soubor přesně od místa, kde jste skončili, povolte **Uložit pozici přehrávání**.  
 2. S tímto nastavením, pokud je aplikace zavřena nebo uvolněna, widget zobrazí aktivní tlačítko přehrávání. Klepnutím na něj se aplikace znovu otevře na pozadí a obnoví přehrávání od poslední uložené pozice.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Zvolte Malý pro základní přehrávání/pozastavení a oblíbené. Zvolte St�
 {{% /ls-details %}}
 
 {{% ls-details title="Mohu použít widget k obnovení audioknihy?" closed="true" %}}
-Ano. Povolte "Uložit stav audio přehrávače" v Nastavení a widget obnoví přehrávání od vaší poslední pozice i po zavření aplikace.
+Ano. Povolte "Uložit frontu přehrávání" a "Uložit pozici přehrávání" v Nastavení > Audio přehrávač > Obecné a widget obnoví přehrávání od vaší poslední pozice i po zavření aplikace.
 {{% /ls-details %}}
 
 {{% ls-details title="Jsou widgety dostupné na iPadu?" closed="true" %}}

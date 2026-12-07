@@ -54,11 +54,11 @@ readingTime: 2
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="แท็บการเชื่อมต่อใน Evermusic" width="600" >}}
 
-2. สำหรับการเชื่อมต่ออัตโนมัติ ค้นหา Synology NAS ในส่วน **อุปกรณ์ที่มีให้บริการ** แล้วแตะเพื่อเชื่อมต่อ
+2. สำหรับการเชื่อมต่ออัตโนมัติ แตะ **อุปกรณ์ที่พร้อมใช้งาน** ในส่วน **เครือข่ายภายใน** ค้นหา Synology NAS แล้วแตะเพื่อเชื่อมต่อ
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="รายการอุปกรณ์ที่มีให้บริการ" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="รายการอุปกรณ์ที่พร้อมใช้งาน" width="600" >}}
 
-3. สำหรับการเชื่อมต่อด้วยตนเอง เลือก **เชื่อมต่อบริการคลาวด์** และเลือก **WebDAV** ป้อนที่อยู่เซิร์ฟเวอร์ในรูปแบบ: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (เช่น [https://192.168.18.137:5006](https://192.168.18.137:5006))
+3. สำหรับการเชื่อมต่อด้วยตนเอง เลือก **เชื่อมต่อกับที่เก็บข้อมูลบนคลาวด์** และเลือก **WebDAV** ป้อนที่อยู่เซิร์ฟเวอร์ในรูปแบบ: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (เช่น [https://192.168.18.137:5006](https://192.168.18.137:5006))
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="การกำหนดค่า WebDAV ด้วยตนเอง" width="600" >}}
 
@@ -66,7 +66,7 @@ readingTime: 2
 
 ## ขั้นตอนที่ 6: นำทางและเล่นเพลง
 
-1. เมื่อเชื่อมต่อแล้ว อุปกรณ์จะปรากฏในรายการ **อุปกรณ์ที่เชื่อมต่อ**
+1. เมื่อเชื่อมต่อแล้ว เซิร์ฟเวอร์จะปรากฏในส่วน **ที่เก็บข้อมูลบนคลาวด์**
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="อุปกรณ์ที่เชื่อมต่อใน Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ readingTime: 2
 
 ## ขั้นตอนที่ 7: เพิ่มโฟลเดอร์คลาวด์ที่เชื่อมต่อไปยังคลังเพลง
 
-1. เปิดส่วน **คลังเพลง** ในแอป
-2. เลือก **เพิ่มเพลง** และเลือก **การเชื่อมต่อ**
+1. เปิดส่วน **คลัง** ในแอป
+2. แตะปุ่ม **ดำเนินการเพิ่มเติม** เลือก **เพิ่มไฟล์** และเลือก **การเชื่อมต่อ**
 3. เลือกเซิร์ฟเวอร์ NAS ที่เชื่อมต่อและเลือกโฟลเดอร์ **เพลง** แตะ **เสร็จสิ้น**
 4. แอปจะสแกนโฟลเดอร์เพลงและเพิ่มไฟล์เสียงที่รองรับลงในคลังเพลง ข้อมูลเมตาจะถูกโหลด และเพลงของคุณจะถูกจัดกลุ่มตามอัลบั้ม ศิลปิน และประเภท
 
@@ -103,6 +103,6 @@ WebDAV ทำงานผ่าน HTTP/HTTPS และเหมาะกว่�
 ได้ ทั้ง Evermusic และ Flacbox รองรับ FLAC, ALAC, WAV, DSD และรูปแบบความละเอียดสูงอื่นๆ เมื่อสตรีมจากที่เก็บข้อมูล NAS ผ่าน WebDAV
 {{% /ls-details %}}
 
-{{% ls-details title="ทำไมแอปไม่สามารถค้นหา NAS ในอุปกรณ์ที่มีให้บริการ?" closed="true" %}}
+{{% ls-details title="ทำไมแอปไม่สามารถค้นหา NAS ในอุปกรณ์ที่พร้อมใช้งาน?" closed="true" %}}
 ตรวจสอบให้แน่ใจว่า iPhone/Mac และ NAS อยู่ในเครือข่าย Wi-Fi เดียวกัน หากการค้นหาอัตโนมัติไม่ทำงาน ใช้ตัวเลือกการเชื่อมต่อด้วยตนเองและป้อนที่อยู่ IP ของ NAS และพอร์ต WebDAV โดยตรง
 {{% /ls-details %}}

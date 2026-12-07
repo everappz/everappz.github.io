@@ -58,7 +58,7 @@ Når du oppgraderer appen, vil du se Premium-statusskjermen med detaljer om de g
 - Ubegrensede favoritter
 - Ubegrensede taggsøk
 - Ubegrensede albumomslag-oppslag
-- Full UI-personalisering, inkludert ikon og tema
+- Full UI-personalisering, inkludert temaer
 
 | Funksjonsbeskrivelse                                           | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Når du oppgraderer appen, vil du se Premium-statusskjermen med detaljer om de g
 | Filer du kan merke som favoritter                              | 10           | Ubegrenset      |
 | Daglige automatiske lydtaggsøk (MusicBrainz)                   | 20           | Ubegrenset      |
 | Daglige automatiske albumomslags-søk                           | 20           | Ubegrenset      |
-| Full personalisering (tilpasset app-ikon, temaer, oppsett)     | Nei          | Ja              |
+| Full personalisering (temaer, oppsett)                          | Nei          | Ja              |
 
-
-## Prøv Premium gratis
-
-Du kan oppgradere til Premium-versjonen gratis, men bare for en begrenset tid ved hjelp av menyen "Prøv premium gratis". Se bare en annonse eller fortell vennene dine om denne appen for å få Premium-versjonen gratis.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Hva skal man velge?
 

@@ -110,7 +110,7 @@ The goal is to transfer all files from your first device to your current device,
 
 1. On the second device, go to the **Local Files** section (or **Downloads** tab on iPad/Mac).
 
-2. Tap the **Transfer Activity** button in the top-left corner to monitor the transfer queue.
+2. Tap the **File Transfers** button in the top-left corner to monitor the transfer queue.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -132,7 +132,7 @@ The goal is to transfer all files from your first device to your current device,
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Check the **Playlists** or **Music Library** sections to verify the restoration.
+Check the **Playlists** or **Library** sections to verify the restoration.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -140,7 +140,7 @@ Check the **Playlists** or **Music Library** sections to verify the restoration.
 
 1. For best results, reindex your library to ensure all files are successfully detected.
 
-2. Go to **Settings > Music Library > Offline Music Sync** and select **Start Local Folders Scanning**.
+2. Go to **Settings > Library > Local Storage Scan** and select **Start Scan**.
 
 By following these steps, you’ll successfully transfer your music library, playlists, and settings to another device. If you encounter any issues, don’t hesitate to reach out for support.
 

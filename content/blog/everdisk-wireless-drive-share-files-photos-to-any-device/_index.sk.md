@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Zhrnutie:** [Everdisk](/products/everdisk) je naša nová aplikácia, ktorá premení váš **iPhone alebo iPad na bezdrôtový disk** a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Klepnite na **Start** a Everdisk spustí **štyri servery naraz**: **DLNA** pre smart TV a mediálne prehrávače, **HTTP** pre akýkoľvek webový prehliadač, **WebDAV** pre Finder, Windows a Linux a **FTP** pre súborové aplikácie. Každé zariadenie sa pripojí spôsobom, aký mu vyhovuje. Zdieľajte svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, streamujte do TV bez káblov, pripojte svoje zariadenie ako sieťový disk alebo presúvajte súbory cez **USB kábel**, keď nie je k dispozícii Wi-Fi. Everdisk sa tiež pripojí k serverom **DLNA, WebDAV, FTP a SFTP**, má zabudovaného **správcu súborov** so zbaľovaním a rozbaľovaním do zip a dokáže **skenovať dokumenty do PDF**, **anotovať a podpisovať PDF** a spustiť kompletnú **sadu nástrojov PDF**. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Všetko zostáva vo vašej lokálnej sieti. Stiahnutie zadarmo, s voliteľným jednorazovým nákupom Premium Lifetime.
+**Zhrnutie:** [Everdisk](/products/everdisk) je naša nová aplikácia, ktorá premení váš **iPhone alebo iPad na bezdrôtový disk** a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Klepnite na **Spustiť** a Everdisk spustí **štyri servery naraz**: **DLNA** pre smart TV a mediálne prehrávače, **HTTP** pre akýkoľvek webový prehliadač, **WebDAV** pre Finder, Windows a Linux a **FTP** pre súborové aplikácie. Každé zariadenie sa pripojí spôsobom, aký mu vyhovuje. Zdieľajte svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, streamujte do TV bez káblov, pripojte svoje zariadenie ako sieťový disk alebo presúvajte súbory cez **USB kábel**, keď nie je k dispozícii Wi-Fi. Everdisk sa tiež pripojí k serverom **DLNA, WebDAV, FTP a SFTP**, má zabudovaného **správcu súborov** so zbaľovaním a rozbaľovaním do zip a dokáže **skenovať dokumenty do PDF**, **anotovať a podpisovať PDF** a spustiť kompletnú **sadu nástrojov PDF**. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Všetko zostáva vo vašej lokálnej sieti. Stiahnutie zadarmo, s voliteľným jednorazovým nákupom Premium Lifetime.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 S radosťou uvádzame novú aplikáciu: **[Everdisk](/products/everdisk)**.
 
-Everdisk premení váš **iPhone alebo iPad na bezdrôtový disk** a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Zdieľajte svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, prehliadajte a streamujte z iných serverov a spravujte všetko priamo na svojom zariadení. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Stačí klepnúť na Start a ste pripravení.
+Everdisk premení váš **iPhone alebo iPad na bezdrôtový disk** a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Zdieľajte svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, prehliadajte a streamujte z iných serverov a spravujte všetko priamo na svojom zariadení. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Stačí klepnúť na Spustiť a ste pripravení.
 
 Myšlienka je jednoduchá. Telefón vo vašom vrecku už obsahuje vaše fotografie, videá, hudbu a dokumenty. Prečo by teda ich presun do TV, notebooku alebo iného telefónu potreboval cloudový účet, synchronizáciu cez iTunes alebo kábel, ktorý nikdy nenájdete? Everdisk to všetko vypúšťa. Zdieľa to, čo už máte na svojom zariadení, cez sieť, na ktorej už ste.
 
@@ -37,13 +37,13 @@ Srdcom Everdisku je, že spúšťa **štyri servery súčasne**, takže sa každ
 - **WebDAV** zobrazí vaše zariadenie ako bežný sieťový disk v Mac Finderi, Windowse alebo Linuxe, takže môžete súbory presúvať oboma smermi.
 - **FTP** funguje so súborovými aplikáciami a pokročilými používateľmi, ktorí majú radi klasického klienta.
 
-Klepnite raz na **Start** a všetky štyri sú aktívne. Smart TV, MacBook, kamarátov telefón s Androidom v prehliadači a súborová aplikácia sa môžu pripojiť k rovnakému zariadeniu naraz.
+Klepnite raz na **Spustiť** a všetky štyri sú aktívne. Smart TV, MacBook, kamarátov telefón s Androidom v prehliadači a súborová aplikácia sa môžu pripojiť k rovnakému zariadeniu naraz.
 
 ## Sledujte na svojej TV
 
 Streamujte fotografie, videá a hudbu priamo do **smart TV a mediálnych prehrávačov cez DLNA**. Vaša knižnica sa na TV zobrazí sama, s **náhľadovými miniatúrami**, takže si ju môžete vychutnať na veľkej obrazovke bez káblov a bez ďalších aplikácií.
 
-Dajte svoje zariadenie a TV do rovnakej Wi-Fi siete, klepnite na Start a váš telefón sa zobrazí v zozname mediálnych serverov na TV. Otvorte ho a vaše fotografie a videá sú priamo na veľkej obrazovke. Bezkáblový spôsob, ako ukázať dovolenkový album alebo prehrať film v obývačke.
+Dajte svoje zariadenie a TV do rovnakej Wi-Fi siete, klepnite na Spustiť a váš telefón sa zobrazí v zozname mediálnych serverov na TV. Otvorte ho a vaše fotografie a videá sú priamo na veľkej obrazovke. Bezkáblový spôsob, ako ukázať dovolenkový album alebo prehrať film v obývačke.
 
 ## Otvorte v akomkoľvek webovom prehliadači
 
@@ -134,7 +134,7 @@ Ak sa vám aplikácia páči, prosím zanechajte hodnotenie v App Store. Naozaj 
 ## Často kladené otázky
 
 {{% ls-details title="Čo je Everdisk?" closed="true" %}}
-Everdisk je nová aplikácia, ktorá premení váš iPhone alebo iPad na bezdrôtový disk a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Môžete zdieľať svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, prehliadať a streamovať z iných serverov a spravovať všetko priamo na svojom zariadení. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Stačí klepnúť na Start a ste pripravení. Aplikácia spúšťa štyri servery súčasne: DLNA pre smart TV a mediálne prehrávače, HTTP pre akýkoľvek webový prehliadač, WebDAV pre Finder, Windows a Linux a FTP pre súborové aplikácie a pokročilých používateľov.
+Everdisk je nová aplikácia, ktorá premení váš iPhone alebo iPad na bezdrôtový disk a centrum, ktoré sa pripojí aj k vašim ostatným zariadeniam. Môžete zdieľať svoje súbory, fotografie, videá a hudbu s čímkoľvek vo svojej sieti, prehliadať a streamovať z iných serverov a spravovať všetko priamo na svojom zariadení. Žiadne účty, žiadny cloud a žiadna ďalšia aplikácia na druhej strane. Stačí klepnúť na Spustiť a ste pripravení. Aplikácia spúšťa štyri servery súčasne: DLNA pre smart TV a mediálne prehrávače, HTTP pre akýkoľvek webový prehliadač, WebDAV pre Finder, Windows a Linux a FTP pre súborové aplikácie a pokročilých používateľov.
 {{% /ls-details %}}
 
 {{% ls-details title="Koľko Everdisk stojí?" closed="true" %}}
@@ -146,7 +146,7 @@ Nie. To je celý zmysel. Druhé zariadenie sa pripojí pomocou nástrojov, ktor�
 {{% /ls-details %}}
 
 {{% ls-details title="Ako streamovať fotografie a videá na TV?" closed="true" %}}
-Dajte svoju TV alebo mediálny prehrávač a svoje zariadenie do rovnakej Wi-Fi siete, potom klepnite na Start v Everdisku so zdieľanými fotografiami, videami alebo hudbou. Vaše zariadenie sa samo zobrazí v zozname mediálnych serverov na TV, s náhľadovými miniatúrami. Otvorte ho na TV a vychutnajte si svoju knižnicu na veľkej obrazovke. Žiadne káble a žiadne ďalšie aplikácie.
+Dajte svoju TV alebo mediálny prehrávač a svoje zariadenie do rovnakej Wi-Fi siete, potom klepnite na Spustiť v Everdisku so zdieľanými fotografiami, videami alebo hudbou. Vaše zariadenie sa samo zobrazí v zozname mediálnych serverov na TV, s náhľadovými miniatúrami. Otvorte ho na TV a vychutnajte si svoju knižnicu na veľkej obrazovke. Žiadne káble a žiadne ďalšie aplikácie.
 {{% /ls-details %}}
 
 {{% ls-details title="Ako pripojiť Everdisk z môjho Macu alebo PC?" closed="true" %}}

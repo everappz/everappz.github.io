@@ -44,7 +44,7 @@ Ha hangoskönyvei felhőszolgáltatásban, például iCloud Drive-ban, Google Dr
 
 Az Evermusic elindítása után itt az ideje elkezdeni a hangoskönyvek hallgatását:
 
-1. Érintse meg a "Zenekönyvtár" vagy "Helyi fájlok" fület az Evermusic-ban.
+1. Érintse meg a "Könyvtár" vagy "Helyi fájlok" fület az Evermusic-ban.
 2. Navigáljon ahhoz a mappához vagy helyhez, ahol hangoskönyvei vannak tárolva.
 3. Böngésszen hangoskönyv fájljai között, és válassza ki azt, amelyiket el szeretné kezdeni hallgatni.
 
@@ -58,7 +58,7 @@ Az Evermusic intuitív lejátszásvezérlőket kínál hangoskönyveihez:
 
 **Ugrás előre/hátra:** Használja az ugrógombokat az előre vagy hátra lépéshez a hangoskönyvben.
 
-**Ugró idő gombok:** Az ugró idő gombokat is aktiválhatja a Beállítások > Audiolejátszó > Személyre szabás > Gombok a főképernyőn > Ugró idő menüpont alatt. Állítsa be az ugrási időközt a Beállítások > Audiolejátszó > Személyre szabás > Ugró idő gombok > Időintervallum menüpontban. Az ugró idő gomb zárolási képernyőn történő engedélyezéséhez lépjen a Beállítások > Audiolejátszó > Személyre szabás > Gombok a zárolási képernyőn > Ugró idő menüpontra.
+**Ugró idő gombok:** Az ugró idő gombokat is aktiválhatja a Beállítások > Hanglejátszó > Személyre szabás > Műveletek a főképernyőn > Ugrás vissza / Ugrás előre menüpont alatt. Állítsa be az ugrási időközt a Beállítások > Hanglejátszó > Személyre szabás > Ugrás vissza / Ugrás előre > Időintervallum menüpontban. Az ugró idő gomb lezárási képernyőn történő engedélyezéséhez lépjen a Beállítások > Hanglejátszó > Személyre szabás > Lejátszási vezérlők a lezárási képernyőn > Ugrás vissza / Ugrás előre menüpontra.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="lejátszási sebesség képernyő" caption="Lejátszási sebesség beállítása az Evermusic-ban" width="400" >}}
 
@@ -68,7 +68,7 @@ Az Evermusic lehetővé teszi a lejátszási sebesség szabályozását, így az
 
 ## 6. lépés: Állítsa be a lejátszásvezérlőket
 
-Az Evermusic lehetővé teszi a lejátszásvezérlők testreszabását az alkalmazás beállításaiban. Beállítások > Audiolejátszó > Személyre szabás > Gombok a főképernyőn és Beállítások > Audiolejátszó > Személyre szabás > Gombok a zárolási képernyőn
+Az Evermusic lehetővé teszi a lejátszásvezérlők testreszabását az alkalmazás beállításaiban. Beállítások > Hanglejátszó > Személyre szabás > Műveletek a főképernyőn és Beállítások > Hanglejátszó > Személyre szabás > Lejátszási vezérlők a lezárási képernyőn
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="audiolejátszó személyre szabás képernyő" caption="Lejátszásvezérlő gombok testreszabása" width="400" >}}
 
@@ -101,12 +101,12 @@ Az Evermusic egy kényelmes "Lejátszás folytatása" funkciót is kínál, amel
 
 Íme, hogyan kell csinálni:
 
-1. Nyissa meg az Evermusic-ot és navigáljon a beállításokhoz az "Audiolejátszó" > "Általános" menüpont alatt.
-2. Keresse meg a "Lejátszási pozíció mentése" és "Audiolejátszó állapotának mentése" opciókat.
+1. Nyissa meg az Evermusic-ot és navigáljon a beállításokhoz a "Hanglejátszó" > "Általános" menüpont alatt.
+2. Keresse meg a "Lejátszási pozíció mentése" és "Lejátszási sor mentése" opciókat.
 
 **Lejátszási pozíció mentése:** Ez az opció elmenti az egyes fájlok lejátszási előrehaladását, és megjeleníti ezt a főképernyőn.
 
-**Audiolejátszó állapotának mentése:** Ez az opció elmenti és visszaállítja a lejátszó állapotát mappák, lejátszási listák, albumok, előadók, műfajok és zeneszerzők számára.
+**Lejátszási sor mentése:** Ez az opció elmenti a lejátszási sort az alkalmazás bezárása előtt, így később a lejátszás gombra koppintva visszaállíthatja az utoljára mentett sort.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="audiolejátszó beállítások képernyő" caption="Lejátszás folytatásának beállításai" width="400" >}}
 
@@ -121,7 +121,7 @@ A hangoskönyv lejátszási előrehaladásának visszaállításához egyszerűe
 A nagyobb kényelem és szervezettség érdekében fontolja meg lejátszási listák létrehozását az Evermusic-ban hangoskönyveihez. Csoportosíthatja hangoskönyveit műfaj, szerző vagy sorozat szerint. Íme, hogyan:
 
 1. Érintse meg a "Lejátszási listák" fület az Evermusic-ban.
-2. Válassza a "Lejátszási lista létrehozása" lehetőséget, és adjon neki nevet (pl. "Krimi hangoskönyvek").
+2. Koppintson a plusz (+) gombra, válassza az "Új lejátszási lista" lehetőséget, és adjon neki nevet (pl. "Krimi hangoskönyvek").
 3. Adja hozzá a kívánt hangoskönyv fájlokat a lejátszási listához.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="lejátszási lista részletek képernyő" caption="Hangoskönyv lejátszási listák az egyszerű szervezéshez" width="400" >}}
@@ -164,7 +164,7 @@ Igen. Az Evermusic az audio könyvjelzőket a fájl metaadataiban menti, így au
 {{% /ls-details %}}
 
 {{% ls-details title="Emlékszik az Evermusic, hol hagytam abba a hallgatást?" closed="true" %}}
-Igen. Engedélyezze a "Lejátszási pozíció mentése" és az "Audiolejátszó állapotának mentése" opciókat a Beállítások > Audiolejátszó > Általános menüpontban. Az alkalmazás elmenti és visszaállítja pontos pozícióját a munkamenetek között.
+Igen. Engedélyezze a "Lejátszási pozíció mentése" és a "Lejátszási sor mentése" opciókat a Beállítások > Hanglejátszó > Általános menüpontban. Az alkalmazás elmenti és visszaállítja pontos pozícióját a munkamenetek között.
 {{% /ls-details %}}
 
 {{% ls-details title="Beállíthatom a hangoskönyv lejátszási sebességét?" closed="true" %}}

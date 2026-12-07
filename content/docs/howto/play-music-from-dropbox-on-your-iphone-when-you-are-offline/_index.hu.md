@@ -41,23 +41,23 @@ Az Evermusic teljesen ingyenes, és iPhone-ra és iPadre egyaránt elérhető, i
 
 ### Csatlakoztassa Dropboxát
 
-Az Evermusic telepítése után nyissa meg a **Kapcsolatok** fület → **Felhőszolgáltatás csatlakoztatása**, válassza ki a **Dropbox**-ot az elérhető felhőfiókok listájából, és adja hozzá fiókját. A natív alkalmazáson vagy felhasználónévvel és jelszóval történő webes űrlapon keresztül engedélyezheti a hozzáférést. Ez a kapcsolat biztonságos, és az Evermusic nem fér hozzá fiókjához vagy adataihoz.
+Az Evermusic telepítése után nyissa meg a **Kapcsolatok** fület → **Felhőtárhely csatlakoztatása**, válassza ki a **Dropbox**-ot az elérhető felhőfiókok listájából, és adja hozzá fiókját. A natív alkalmazáson vagy felhasználónévvel és jelszóval történő webes űrlapon keresztül engedélyezheti a hozzáférést. Ez a kapcsolat biztonságos, és az Evermusic nem fér hozzá fiókjához vagy adataihoz.
 
 ## Élvezze zenéjét
 
 ### Korlátlan zenei könyvtár
 
-Csatlakoztasson korlátlan számú felhőfiókot. Az Evermusic átvizsgálja a csatlakoztatott tárhelyeket audio fájlok (MP3, WAV és egyebek) után, és az összes talált szám megjelenik a **Zenei könyvtár** fülön. Csak koppintson a lejátszáshoz.
+Csatlakoztasson korlátlan számú felhőfiókot. Az Evermusic átvizsgálja a csatlakoztatott tárhelyeket audio fájlok (MP3, WAV és egyebek) után, és az összes talált szám megjelenik a **Könyvtár** fülön. Csak koppintson a lejátszáshoz.
 
 ### Javítsa hallgatási élményét
 
-Az Evermusic beépített 10 sávos hangszínszabályzóval rendelkezik előbeállításokkal, előerősítővel és basszuskiemelővel. A hangoskönyv-rajongók használhatják a **hangos könyvjelzőket** és a **lejátszási sebesség** vezérlőket. Van **elalvás időzítő**, zárolási képernyő vezérlők és streaming támogatás a **Google Chromecast** és az **Apple TV** számára.
+Az Evermusic beépített 10 sávos hangszínszabályzóval rendelkezik előbeállításokkal, előerősítővel és basszuskiemelővel. A hangoskönyv-rajongók használhatják a **hangos könyvjelzőket** és a **lejátszási sebesség** vezérlőket. Van **Alvásidőzítő**, zárolási képernyő vezérlők és streaming támogatás a **Google Chromecast** és az **Apple TV** számára.
 
 ## Letöltés offline lejátszáshoz
 
 ### Offline hozzáférés
 
-Töltse le kedvenc számait offline lejátszáshoz a **Letöltés** kiválasztásával az opciók menüben. Az Evermusic tartalmaz egy **lejátszó gyorsítótárat** is — az összes nemrég lejátszott fájl elérhető offline a **Fájlok** szekcióból. Offline lejátszási listák is elérhetők; csak kapcsolja be a **Offline elérhető** opciót bármely lejátszási listához.
+Töltse le kedvenc számait offline lejátszáshoz a **Letöltés** kiválasztásával az opciók menüben. Az Evermusic tartalmaz egy **lejátszó gyorsítótárat** is — az összes nemrég lejátszott fájl elérhető offline a **Fájlok** szekcióból. Offline lejátszási listák is elérhetők; csak válassza az **Offline mód engedélyezése** opciót bármely lejátszási listához.
 
 ## Audio fájlok szerkesztése profi módon
 

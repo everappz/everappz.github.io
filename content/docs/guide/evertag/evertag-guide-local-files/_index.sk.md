@@ -1,5 +1,5 @@
 ---
-title: "Lokálne súbory"
+title: "Miestne súbory"
 date: 2020-02-01
 description: "Naučte sa, ako spravovať lokálne audio súbory pomocou Evertag. Importujte súbory z cloudového úložiska, USB diskov, iTunes alebo Wi-Fi Drive a organizujte ich pomocou vstavaného správcu súborov pre úpravu tagov a offline prístup."
 keywords: [
@@ -39,7 +39,7 @@ Prenášajte súbory bezdrôtovo, ako je popísané [tu](/docs/howto/how-to-tran
 
 ## Front prenosov
 
-V ľavom hornom rohu navigačnej lišty nájdete tlačidlo 'Prenosy'. Klepnutím naň získate prístup k frontu prenosov, kde môžete sledovať a spravovať všetky svoje sťahovania a odosielania. Okrem toho máte flexibilitu upraviť rýchlosť frontu prenosu a typ siete v nastaveniach aplikácie.
+Počas prebiehajúcich prenosov nájdete v navigačnej lište tlačidlo 'Prenos súborov' (môžete tiež prejsť do **Nastavenia → Správca súborov → Úlohy prenosu súborov**). Klepnutím naň získate prístup k frontu prenosov, kde môžete sledovať a spravovať všetky svoje sťahovania a odosielania. Okrem toho máte flexibilitu upraviť rýchlosť frontu prenosu a typ siete v nastaveniach aplikácie.
 
 ## Horný panel nástrojov
 
@@ -51,7 +51,7 @@ Panel nástrojov môžete zobraziť alebo skryť pomocou gesta potiahnutia nadol
 
 ## Špeciálne priečinky
 
-Na obrazovke "Lokálne súbory" sa stretnete s niekoľkými špeciálnymi priečinkami.
+Na karte "Súbory" sa stretnete s niekoľkými špeciálnymi priečinkami.
 
 ## Stiahnuté súbory
 
@@ -63,7 +63,7 @@ Umiestnite súbory do tohto priečinka a budú sa synchronizovať na všetkých 
 
 ## Dve odlišné sekcie
 
-Obrazovka "Lokálne súbory" je rozdelená do dvoch odlišných sekcií.
+Lokálne súbory na karte "Súbory" sú rozdelené do dvoch odlišných sekcií.
 
 ## Súbory v tejto aplikácii
 
@@ -71,7 +71,7 @@ Zobrazuje súbory a priečinky uložené v adresári Dokumenty aplikácie a iClo
 
 ## Súbory na tomto iPhone/iPad/Mac
 
-Zobrazuje súbory umiestnené na vašom zariadení, ale v rôznych aplikáciách. Môžete ich importovať do tejto aplikácie pomocou systémového výberu súborov. Na aktiváciu výberu zvoľte "Otvoriť súbory..." na výber súborov alebo "Otvoriť priečinky..." na výber priečinkov. Podrobné pokyny na import lokálnej hudby uloženej na iPhone alebo Mac sú dostupné [tu](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Môžete tiež pripojiť priečinok umiestnený na zariadení a mať rýchly prístup k jeho obsahu. Použite položku ponuky "Pripojiť priečinok" a vyberte priečinok na zariadení. Klepnite na "Hotovo" a aplikácia vytvorí odkaz na tento priečinok s prístupom na čítanie/zápis, čo vám umožňuje spravovať súbory priamo z tejto aplikácie. Na odpojenie priečinka umiestneného na zariadení klepnite na tlačidlo "Viac akcií" a zvoľte "Odpojiť."
+Zobrazuje súbory umiestnené na vašom zariadení, ale v rôznych aplikáciách. Môžete ich importovať do tejto aplikácie pomocou systémového výberu súborov. Na aktiváciu výberu zvoľte "Otvoriť súbory..." na výber súborov alebo "Otvoriť priečinky..." na výber priečinkov. Podrobné pokyny na import lokálnej hudby uloženej na iPhone alebo Mac sú dostupné [tu](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Môžete tiež pripojiť priečinok umiestnený na zariadení a mať rýchly prístup k jeho obsahu. Použite položku ponuky "Pripojiť priečinok" a vyberte priečinok na zariadení. Klepnite na "Hotovo" a aplikácia vytvorí odkaz na tento priečinok s prístupom na čítanie/zápis, čo vám umožňuje spravovať súbory priamo z tejto aplikácie. Na odpojenie priečinka umiestneného na zariadení klepnite na tlačidlo "Viac akcií" a zvoľte "Odpojiť priečinok".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Import súborov zo zariadenia Evertag" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -100,23 +100,23 @@ Ponuka Viac akcií pre aktuálne otvorený priečinok sa nachádza v pravom horn
 
 Ak potrebujete upraviť niekoľko súborov, aktivujte režim výberu klepnutím na tlačidlo Viac akcií "..." na navigačnej lište v pravom hornom rohu a potom výberom položky ponuky "Vybrať". Toto zobrazí zaškrtávacie políčka pri každom súbore. Vyberte požadované súbory klepnutím na ich zaškrtávacie políčka. S vybranými súbormi môžete vykonávať nasledujúce akcie:
 
-- **Upraviť audio tagy:** Upraviť audio tagy pre všetky vybrané súbory súčasne (hromadná úprava).
+- **Upraviť audio značky:** Upraviť audio tagy pre všetky vybrané súbory súčasne (hromadná úprava).
 - **Kopírovať:** Vytvoriť kópiu vybraného súboru alebo priečinka.
 - **Nahrať:** Nahrať vybraný súbor alebo priečinok do vzdialeného úložiska.
 - **Presunúť:** Premiestniť vybraný súbor alebo priečinok na iné miesto na zariadení.
 - **Premenovať:** Zmeniť názov vybraného súboru alebo priečinka.
-- **Vymazať:** Odstrániť vybraný súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nezvratná.
+- **Odstrániť:** Odstrániť vybraný súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nezvratná.
 
 ## Ponuka možností
 
 Pre každý súbor alebo priečinok v aplikácii je dostupných niekoľko akcií, prístupných klepnutím na tlačidlo Viac "..." Ak nevidíte všetky akcie, posuňte sa nadol, aby ste ich zobrazili:
 
-- **Pridať do obľúbených:** Označiť vybrané súbory alebo priečinky ako obľúbené.
-- **Upraviť audio tagy:** Otvoriť vstavaný editor tagov na zmenu audio tagov vybraného súboru.
+- **Pridať medzi obľúbené:** Označiť vybrané súbory alebo priečinky ako obľúbené.
+- **Upraviť audio značky:** Otvoriť vstavaný editor tagov na zmenu audio tagov vybraného súboru.
 - **Premenovať:** Upraviť názov vybraného súboru alebo priečinka.
 - **Presunúť:** Premiestniť vybraný súbor alebo priečinok na iné miesto na zariadení.
 - **Kopírovať:** Vytvoriť kópiu vybraného súboru alebo priečinka.
 - **Nahrať:** Nahrať vybraný súbor alebo priečinok do vzdialeného úložiska.
 - **Zobraziť vo Finderi:** Pre súbory importované z Mac táto akcia odkryje adresár vo Finderi obsahujúci súbor.
 - **Otvoriť v:** Export súboru do inej aplikácie.
-- **Vymazať:** Vymazať súbor alebo priečinok zo zariadenia. **Upozorňujeme, že táto akcia je nezvratná** a nie je možné obnoviť vymazané súbory.
+- **Odstrániť:** Vymazať súbor alebo priečinok zo zariadenia. **Upozorňujeme, že táto akcia je nezvratná** a nie je možné obnoviť vymazané súbory.

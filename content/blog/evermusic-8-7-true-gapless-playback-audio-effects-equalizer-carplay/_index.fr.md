@@ -38,21 +38,21 @@ Evermusic 8.7 ajoute cinq effets audio en temps réel que vous pouvez superposer
 
 Chaque effet est livré avec une **bibliothèque de préréglages soignée** pour obtenir un excellent son en une touche, et Evermusic **mémorise vos réglages exacts** d'une session à l'autre. Ajustez une commande et l'effet passe à l'état **Manuel**, vous savez donc toujours quand vous vous êtes éloigné d'un préréglage.
 
-### Réverbération
+### Reverb (réverbération)
 
-Ajoute une sensation d'espace, d'une pièce exiguë à une cathédrale. Construite sur le `AVAudioUnitReverb` d'Apple, elle propose **13 préréglages de pièce** (Petite pièce, Salle moyenne, Plate, Cathédrale, et plus) plus une commande de **mix wet/dry** de 0 à 100 % pour que vous décidiez de la quantité d'espace à ajouter.
+Ajoute une sensation d'espace, d'une pièce exiguë à une cathédrale. Construite sur le `AVAudioUnitReverb` d'Apple, elle propose **13 préréglages de pièce** (Small Room, Medium Hall, Plate, Cathedral, et plus) plus une commande de **mix wet/dry** de 0 à 100 % pour que vous décidiez de la quantité d'espace à ajouter.
 
 ### Delay (écho)
 
-Un écho classique avec **10 préréglages** — Slapback, Écho à bande, Dub, Ambiant, et d'autres. Vous pouvez régler le **temps de delay** (jusqu'à 2 secondes), le **feedback** (le nombre de répétitions), une **fréquence de coupure passe-bas** pour réchauffer les répétitions, et le **mix wet/dry**.
+Un écho classique avec **10 préréglages** — Slapback, Tape Echo, Dub, Ambient, et d'autres. Vous pouvez régler le **temps de delay** (jusqu'à 2 secondes), le **feedback** (le nombre de répétitions), une **fréquence de coupure passe-bas** pour réchauffer les répétitions, et le **mix wet/dry**.
 
-### Distorsion
+### Distortion (distorsion)
 
 D'un grain subtil à une destruction lo-fi totale, pilotée par `AVAudioUnitDistortion` avec **22 préréglages de caractère** (Bit Brush, Cellphone Concert, Radio Tower, et plus), une commande de drive de **pré-gain** et un mix wet/dry pour réintégrer l'effet dans le signal propre.
 
-### Compresseur
+### Compressor (compresseur)
 
-Un processeur de dynamique (le `AUDynamicsProcessor` d'Apple) qui équilibre les passages forts et faibles. Il expose l'ensemble complet des commandes professionnelles — **seuil, ratio/marge, attaque, relâchement, expansion et gain de compensation** — avec **10 préréglages** ajustés pour des situations réelles : Voix / Podcast, Tard le soir, Dialogue de film, Correspondance streaming et Volume maximal, parmi d'autres.
+Un processeur de dynamique (le `AUDynamicsProcessor` d'Apple) qui équilibre les passages forts et faibles. Il expose l'ensemble complet des commandes professionnelles — **seuil, ratio/marge, attaque, relâchement, expansion et gain de compensation** — avec **10 préréglages** ajustés pour des situations réelles : Voice / Podcast, Late Night, Movie Dialog, Streaming Match et Maximum Loudness, parmi d'autres.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ Contrairement à ReplayGain, elle ne nécessite **aucun** tag dans vos fichiers 
 
 Quatre préréglages couvrent les cas courants :
 
-- **Léger** — nivellement doux (cible −20 LUFS).
+- **Light** — nivellement doux (cible −20 LUFS).
 - **Standard** — la valeur par défaut, niveau sonore de type streaming (cible −16 LUFS, jusqu'à +12 dB de gain pour les morceaux faibles).
-- **Fort** — correspondance agressive pour les bibliothèques très hétérogènes (cible −14 LUFS).
-- **Nuit** — plus calme et constant pour une écoute du soir à faible volume (cible −23 LUFS).
+- **Strong** — correspondance agressive pour les bibliothèques très hétérogènes (cible −14 LUFS).
+- **Night** — plus calme et constant pour une écoute du soir à faible volume (cible −23 LUFS).
 
 Vous n'avez plus besoin de toucher au volume entre les morceaux.
 
@@ -146,7 +146,7 @@ Le Crossfeed mélange une petite quantité filtrée de chaque canal stéréo dan
 {{% /ls-details %}}
 
 {{% ls-details title="Comment fonctionne la normalisation du volume dans Evermusic ?" closed="true" %}}
-Evermusic 8.7 mesure le niveau sonore perçu de chaque morceau à l'aide du standard EBU R128 (ITU-R BS.1770) en temps réel et ajuste doucement le niveau vers une cible constante pour que les morceaux ne sautent pas en volume. Il ne nécessite pas de tags ReplayGain et n'altère pas vos fichiers. Quatre préréglages sont disponibles — Léger (−20 LUFS), Standard (−16 LUFS), Fort (−14 LUFS) et Nuit (−23 LUFS) — et la normalisation se réinitialise proprement lorsque vous vous déplacez dans un morceau ou changez de piste.
+Evermusic 8.7 mesure le niveau sonore perçu de chaque morceau à l'aide du standard EBU R128 (ITU-R BS.1770) en temps réel et ajuste doucement le niveau vers une cible constante pour que les morceaux ne sautent pas en volume. Il ne nécessite pas de tags ReplayGain et n'altère pas vos fichiers. Quatre préréglages sont disponibles — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) et Night (−23 LUFS) — et la normalisation se réinitialise proprement lorsque vous vous déplacez dans un morceau ou changez de piste.
 {{% /ls-details %}}
 
 {{% ls-details title="La normalisation du volume d'Evermusic est-elle la même chose que ReplayGain ?" closed="true" %}}

@@ -1,18 +1,18 @@
 ---
 date: '2025-06-12T17:00:00+00:00'
 title: 'Evervideo'
-description: "Evervideo SSS: iPhone, iPad ve Mac için HD ve 4K bulut video oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA ve S3'ten video akışı yapın ve indirin — ayrıca Plex, Jellyfin, Emby, Subsonic ve Navidrome. MKV, HEVC, AV1, Insta360 ve GoPro Max'tan 360° / VR video, Picture-in-Picture, birincil ve ikincil altyazılar (SRT, VTT, ASS, libass), önayarlı ses ve video ekolayzerler, RTSP IP kamera akışları, AirPlay 2, Chromecast, donanım H.264 / HEVC çözme, Fotoğraflar ve Apple Music kitaplığı entegrasyonu, çevrimdışı mod, yedekleme, Family Sharing ve Premium planlar hakkında yanıtlar."
+description: "Evervideo SSS: iPhone, iPad ve Mac için HD ve 4K bulut video oynatıcı. iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA ve S3'ten video akışı yapın ve indirin — ayrıca Plex, Jellyfin, Emby, Subsonic ve Navidrome. MKV, HEVC, AV1, Insta360 ve GoPro Max'tan 360° / VR video, Resim İçinde Resim, gömülü ve harici altyazılar (SRT, VTT, ASS, libass), önayarlı ses ve video ekolayzerler, RTSP IP kamera akışları, AirPlay 2, Chromecast, donanım H.264 / HEVC çözme, Fotoğraflar ve Apple Music kitaplığı entegrasyonu, çevrimdışı mod, yedekleme, Family Sharing ve Premium planlar hakkında yanıtlar."
 keywords: [
   "Evervideo SSS", "Evervideo iPhone", "Evervideo iPad", "Evervideo Mac",
   "bulut video oynatıcı", "HD video oynatıcı iOS", "4K video oynatıcı iPhone",
   "MKV oynatıcı iOS", "HEVC oynatıcı iPhone", "AV1 oynatıcı iOS",
   "FFmpeg video oynatıcı", "MP4 oynatıcı Mac", "AVI oynatıcı iOS",
   "360 video oynatıcı iPhone", "VR video oynatıcı iPhone", "Insta360 video oynatıcı",
-  "Picture-in-Picture video iPhone", "PiP video oynatıcı iPad",
+  "Resim İçinde Resim video iPhone", "PiP video oynatıcı iPad",
   "RTSP oynatıcı iPhone", "IP kamera görüntüleyici", "DLNA video oynatıcı",
   "Plex istemcisi iPhone", "Jellyfin istemcisi iOS", "Emby istemcisi iPad",
   "Subsonic video", "Navidrome istemcisi", "altyazılı video oynatıcı",
-  "SRT VTT ASS altyazılar", "ikincil altyazılar iPhone", "çift altyazı",
+  "SRT VTT ASS altyazılar",
   "video ekolayzır iOS", "video ekolayzır önayarları",
   "Google Drive video akışı", "Dropbox video akışı",
   "OneDrive video akışı", "iCloud Drive video akışı",
@@ -27,14 +27,14 @@ tags: ["evervideo", "sss", "video akışı", "çevrimdışı oynatıcı", "ios v
 
 <div class="hx:mt-6"></div>
 
-Evervideo, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP ve her türlü WebDAV, SMB, NFS, FTP / SFTP, DLNA veya S3 kaynağından video akışı yapan ve indiren **iPhone, iPad ve Mac** için bir HD ve 4K **bulut video oynatıcısıdır** — ayrıca **Plex, Jellyfin, Emby, Subsonic** ve **Navidrome** gibi kendi barındırılan medya sunucuları ile IP kameralardan canlı **RTSP** akışları. **Donanım hızlandırmalı H.264 / HEVC çözme** ile özel bir **FFmpeg tabanlı oynatıcı motoru** üzerine inşa edilmiştir; birincil ve ikincil altyazı parçaları (SRT / VTT / ASS / libass), önayarlı video ekolayzır, ses ekolayzır, **Picture-in-Picture**, Insta360 ve GoPro Max görüntüleri için **360° / VR oynatma**, **AirPlay 2** ve **Chromecast** yayını ve her zaman ekranda olan kompakt bir oynatıcı bulunur. Bu SSS, kullanıcıların en sık gönderdiği soruları yanıtlar. Daha ayrıntılı kılavuzlar için [Evervideo Kullanıcı Kılavuzu](/docs/guide/evervideo/) sayfasına bakın.
+Evervideo, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Yandex Disk, Synology, QNAP ve her türlü WebDAV, SMB, NFS, FTP / SFTP, DLNA veya S3 kaynağından video akışı yapan ve indiren **iPhone, iPad ve Mac** için bir HD ve 4K **bulut video oynatıcısıdır** — ayrıca **Plex, Jellyfin, Emby, Subsonic** ve **Navidrome** gibi kendi barındırılan medya sunucuları ile IP kameralardan canlı **RTSP** akışları. **Donanım hızlandırmalı H.264 / HEVC çözme** ile özel bir **FFmpeg tabanlı oynatıcı motoru** üzerine inşa edilmiştir; gömülü ve harici altyazılar (SRT / VTT / ASS / libass), önayarlı video ekolayzır, ses ekolayzır, **Resim İçinde Resim**, Insta360 ve GoPro Max görüntüleri için **360° / VR oynatma**, **AirPlay 2** ve **Chromecast** yayını ve her zaman ekranda olan kompakt bir oynatıcı bulunur. Bu SSS, kullanıcıların en sık gönderdiği soruları yanıtlar. Daha ayrıntılı kılavuzlar için [Evervideo Kullanıcı Kılavuzu](/docs/guide/evervideo/) sayfasına bakın.
 
 <div class="hx:w-full">
 
 {{% ls-details title="Evervideo nedir?" closed="true" %}}
 **Evervideo, iPhone, iPad ve Mac için tam özellikli bir HD ve 4K bulut video oynatıcısıdır** ve herhangi bir bulut depolama hesabını, NAS'ı veya medya sunucusunu dosyalarınız üzerinde tam kontrol ile kişisel video kitaplığınıza dönüştürür.<br><br>
 
-Donanım hızlandırmalı H.264 ve HEVC çözme ile özel bir FFmpeg tabanlı oynatıcı motoru üzerine inşa edilen Evervideo, pratik olarak her modern kapsayıcıyı ve kodeği (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ve FFmpeg formatlarının uzun kuyruğu) oynatır, birincil ve ikincil altyazıları destekler, bir ses ve video ekolayzır içerir ve diğer uygulamaları kullanırken izlemeye devam edebilmek için Picture-in-Picture modunda çalışır.
+Donanım hızlandırmalı H.264 ve HEVC çözme ile özel bir FFmpeg tabanlı oynatıcı motoru üzerine inşa edilen Evervideo, pratik olarak her modern kapsayıcıyı ve kodeği (MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS ve FFmpeg formatlarının uzun kuyruğu) oynatır, gömülü ve harici altyazıları destekler, bir ses ve video ekolayzır içerir ve diğer uygulamaları kullanırken izlemeye devam edebilmek için Resim İçinde Resim modunda çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo ücretsiz mi? Ücretsiz ve Premium arasındaki fark nedir?" closed="true" %}}
@@ -83,17 +83,17 @@ Bu, insanların Apple'ın varsayılan oynatıcısı yerine Evervideo'yu yükleme
 {{% ls-details title="Evervideo 4K ve HDR videoyu destekliyor mu?" closed="true" %}}
 **Evet — Evervideo, 4K (Ultra HD) videoyu ve HDR kodlu içeriği** onu çözebilecek donanıma sahip her cihazda oynatır. Modern iPhone'lar, iPad'ler ve Apple Silicon Mac'ler, 4K H.264 ve 4K HEVC'yi donanımda çözer, böylece oynatma akıcı ve pil dostudur.<br><br>
 
-Bulut akışlı 4K için en iyi sonuçlar için, yüksek bit hızlı dosyaların tampon belleğinin yetişebilmesi amacıyla **Ayarlar → Oynatıcı → Dosya Yükleme** bölümündeki **Ön Yükleme Süresi**ni artırın ve hücresel yerine Wi-Fi ağına bağlanın.
+Bulut akışlı 4K için en iyi sonuçlar için, yüksek bit hızlı dosyaların tampon belleğinin yetişebilmesi amacıyla **Ayarlar → Multimedya Oynatıcı → Genel → Dosya yükleniyor** bölümündeki **Ön Yükleme Süresi**ni artırın ve hücresel yerine Wi-Fi ağına bağlanın.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo donanım H.264 ve HEVC çözmeyi destekliyor mu?" closed="true" %}}
 **Evet — Evervideo, onu destekleyen her iPhone, iPad ve Mac'te varsayılan olarak donanım H.264 (AVC) ve H.265 (HEVC) çözücülerini kullanır**, bu da saf yazılım çözmeyle karşılaştırıldığında daha akıcı oynatma, daha düşük pil kullanımı ve daha düşük cihaz sıcaklığı anlamına gelir.<br><br>
 
-**Ayarlar → Oynatıcı → Video → Donanım Çözme H.264 / H.265** bölümünde H.264 ve HEVC için donanım çözmeyi bağımsız olarak değiştirebilirsiniz. Belirli bir dosyanın uyumluluk sorunları varsa (bozuk akışlar, egzotik profiller), FFmpeg yazılım çözmeye geri dönmek için o dosya için donanım çözmeyi devre dışı bırakın.
+Bunu değiştirmek için bir ayar yoktur: Evervideo, dosyaya ve cihaza göre donanım veya FFmpeg yazılım çözmesini otomatik olarak seçer; bu nedenle egzotik profillere sahip dosyalar da FFmpeg ile oynatılmaya devam eder.
 {{% /ls-details %}}
 
-{{% ls-details title="Evervideo Picture-in-Picture'ı (PiP) destekliyor mu?" closed="true" %}}
-**Evet — Evervideo, iPhone ve iPad'de Picture-in-Picture'ı tam olarak destekler.** Oynatıcıdaki PiP simgesine dokunduğunuzda, video diğer tüm uygulamaların üzerinde yüzen bir pencerede oynatılmaya devam eder.<br><br>
+{{% ls-details title="Evervideo Resim İçinde Resim'i (PiP) destekliyor mu?" closed="true" %}}
+**Evet — Evervideo, iPhone ve iPad'de Resim İçinde Resim'i tam olarak destekler.** Oynatıcıdaki PiP simgesine dokunduğunuzda, video diğer tüm uygulamaların üzerinde yüzen bir pencerede oynatılmaya devam eder.<br><br>
 
 Yüzen pencereyi herhangi bir köşeye sürükleyin, yeniden boyutlandırmak için sıkıştırın, temel oynat / duraklat / atla kontrollerini getirmek için bir kez dokunun ve Evervideo'ya dönmek için küçük genişletme düğmesine dokunun. PiP, bulut akışlı dosyalar ve RTSP IP kamera akışları dahil **Evervideo'nun oynattiği her video formatıyla** çalışır ve telefonunuz kilitliyken çalışmaya devam eder.
 {{% /ls-details %}}
@@ -101,7 +101,7 @@ Yüzen pencereyi herhangi bir köşeye sürükleyin, yeniden boyutlandırmak iç
 {{% ls-details title="Evervideo'nun yerel videolarım için YouTube tarzı bir oynatıcı arayüzü var mı?" closed="true" %}}
 **Evet — Evervideo'nun varsayılan düzeni, kendi videolarınız için YouTube tarzı bir deneyim üzerine inşa edilmiştir: kitaplığınıza göz atarken ekranın en üstünde kalıcı olarak görünen kompakt bir video oynatıcı.**<br><br>
 
-**Kompakt oynatıcı**, oynatmayı hiç kesmeden göz atabilmeniz, arama yapabilmeniz, düzenleyebilmeniz ve sıradaki videoyu sıraya koyabilmeniz için her sekmede ekranda kalır — Son Görüntülenenler, Favoriler, Medya Kitaplığı, Oynatma Listeleri, Dosyalar ve Ayarlar. Kompakt oynatıcıya dokunarak tam ekran görünümüne genişletin; videoyu durdurmadan kompakt hale geri döndürmek için aşağı kaydırın. macOS'ta kompakt oynatıcı, masaüstünde gerçek picture-in-picture tarzı çoklu görev için ayrı bir **her zaman üstte kayan pencereye** ayrılabilir.<br><br>
+**Kompakt oynatıcı**, oynatmayı hiç kesmeden göz atabilmeniz, arama yapabilmeniz, düzenleyebilmeniz ve sıradaki videoyu sıraya koyabilmeniz için her sekmede ekranda kalır — Son Görüntülenenler, Favoriler, Kütüphane, Oynatma Listeleri, Dosyalar ve Ayarlar. Kompakt oynatıcıya dokunarak tam ekran görünümüne genişletin; videoyu durdurmadan kompakt hale geri döndürmek için aşağı kaydırın. macOS'ta kompakt oynatıcı, masaüstünde gerçek resim içinde resim tarzı çoklu görev için ayrı bir **her zaman üstte kayan pencereye** ayrılabilir.<br><br>
 
 YouTube'un aksine reklam yok, algoritmik öneri yok, otomatik oynatma uyarısı yok ve izleme yok — iCloud, Google Drive, Dropbox, NAS'ınız, Plex / Jellyfin / Emby veya başka bir yerden kendi video kitaplığınız üzerinde tam kontrolü elinizde tutarsınız.
 {{% /ls-details %}}
@@ -109,18 +109,18 @@ YouTube'un aksine reklam yok, algoritmik öneri yok, otomatik oynatma uyarısı 
 {{% ls-details title="Evervideo Insta360 ve diğer 360 kameralardan 360° videoları oynatıyor mu?" closed="true" %}}
 **Evet — Evervideo, 360° / VR (küresel) videoları doğrudan, önceden işleme veya dönüştürme gerektirmeden oynatır** — Insta360 (One X, X3, X4, ONE RS, GO 3), GoPro Max, Ricoh Theta, Samsung Gear 360, Vuze ve diğer equirectangular 360° kaynaklardan gelen görüntüler dahil.<br><br>
 
-360° videoyu iCloud Drive, Google Drive, Dropbox, NAS'ınıza bırakın veya iOS Fotoğraflar kitaplığından oynatın — Evervideo küresel formatı tanır ve otomatik olarak VR-viewport oluşturmaya geçer. Buradan şunları yapabilirsiniz:<br>
+360° videoyu iCloud Drive, Google Drive, Dropbox, NAS'ınıza bırakın veya iOS Fotoğraflar kitaplığından oynatın — Evervideo onu doğrudan oynatır. Oynatıcıda **Ses ve video ayarları → Video → Video görüntüleme modu**'nu açın ve **VR Modu**'nu seçin. Buradan şunları yapabilirsiniz:<br>
 
 - **Cihazınızı döndürün** — iPhone veya iPad'inizi fiziksel olarak eğin ve çevirin; video görüntü alanı sahneye bakabilmek için gerçek zamanlı olarak döner.<br>
 - Cihazı hareket ettirmeden herhangi bir yönde kaydırmak için **parmağınızla sürükleyin**.<br>
 - Küresel görünümü yakınlaştırıp uzaklaştırmak için **sıkıştırın**.<br>
-- Oynatıcı Daha Fazla Eylem menüsünde projeksiyon / görünüm modlarını değiştirin ve tamamen sürükleyici bir deneyim için VR kulaklık muhafazası kullanın.<br><br>
+- Ekranı bir VR başlığı muhafazası için bölmek üzere aynı **Video görüntüleme modu** ayarında **VR Box Modu**'nu, düz görünüme dönmek için **Standart mod**'u seçin.<br><br>
 
 Bu, Insta360 görüntülerinizin iPhone ve iPad'de doğrudan çalıştığı anlamına gelir — ek uygulama yok, kod dönüştürme yok, bulut aboneliği gerekmez.
 {{% /ls-details %}}
 
 {{% ls-details title="Video ekolayzırı ve önayarları nasıl kullanırım?" closed="true" %}}
-**Oynatıcıyı açın, Daha fazla eylem → Video Ekolayzır'a dokunun, ardından parlaklık, kontrast, doygunluk ve ton için kaydırıcıları sürükleyin — ya da bir önayar seçin.**<br><br>
+**Oynatıcıyı açın, Ses ve video ayarları → Video → Video Ekolayzırı'na dokunun, ardından parlaklık, kontrast, doygunluk ve ton için kaydırıcıları sürükleyin — ya da bir önayar seçin.**<br><br>
 
 Evervideo **video ekolayzırı**, FFmpeg işleme ardışık düzeni içinde çalışan gerçek zamanlı bir görüntü ayarlama aracıdır:<br>
 
@@ -133,40 +133,40 @@ Favori ayarlarınızı **özel bir önayar** olarak kaydedebilir ve gelecekteki 
 {{% /ls-details %}}
 
 {{% ls-details title="Bir videonun ölçekleme modunu nasıl döndürür veya değiştiririm?" closed="true" %}}
-**Oynatıcıda Daha fazla eylem'e dokunun ve Döndürme (0° / 90° / 180° / 270°) veya Ölçekleme Modu (Sığdır / Doldur / Ger / Orijinal) seçeneğini belirleyin.**<br><br>
+**Oynatıcıda Ses ve video ayarları'na dokunun, Video sekmesini açın ve Video döndürme modu (0° / 90° / 180° / 270°) veya Video ölçekleme modu (Ekrana sığdır / Ekranı doldur / Doldurmak için uzat) seçeneğini belirleyin.**<br><br>
 
-**Döndürme**, yandan veya ters kaydedilmiş videolar için kullanışlıdır — oynatıcıdan çıkmadan resmi döndürün. **Ölçekleme Modu**, resmin ekranı nasıl doldurduğunu kontrol eder:<br>
+**Video döndürme modu**, yandan veya ters kaydedilmiş videolar için kullanışlıdır — oynatıcıdan çıkmadan resmi döndürün. **Video ölçekleme modu**, resmin ekranı nasıl doldurduğunu kontrol eder:<br>
 
-- **Sığdır** — gerektiğinde siyah çubuklarla orijinal en boy oranını koruyun.<br>
-- **Doldur** — gerekirse videoyu kırparak tüm ekranı doldurun.<br>
-- **Ger** — resmi bozarak ekranı doldurmak için gerin.<br>
+- **Ekrana sığdır** — gerektiğinde siyah çubuklarla orijinal en boy oranını koruyun.<br>
+- **Ekranı doldur** — gerekirse videoyu kırparak tüm ekranı doldurun.<br>
+- **Doldurmak için uzat** — resmi bozarak ekranı doldurmak için uzatın.<br>
 - **Orijinal** — yerel çözünürlüğü 1:1'de tutun.
 {{% /ls-details %}}
 
 {{% ls-details title="Bir videoda farklı bir ses parçasını (dublaj, yorum) nasıl seçerim?" closed="true" %}}
-**Oynatıcıdaki Daha fazla eylem ('...') düğmesine dokunun ve Ses Parçası'nı seçin — ardından listeden istediğiniz parçayı seçin.**<br><br>
+**Oynatıcıdaki Ses ve video ayarları düğmesine dokunun, Ses sekmesini açın ve Ses Parçası'nı seçin — ardından listeden istediğiniz parçayı seçin.**<br><br>
 
 Birden fazla ses parçasına sahip videolar için (alternatif dil dublajları, yönetmen yorumu, orijinal / canlı miksler) Evervideo, her gömülü parçayı dili ve kodeciyle birlikte gösterir. Bu, MKV, MP4, M2TS ve birden fazla ses akışını ortaya koyan diğer kapsayıcılar için çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da altyazıları nasıl ekler veya değiştiririm?" closed="true" %}}
-**Oynatıcıdaki Daha fazla eylem ('...') düğmesine dokunun ve Altyazılar'ı seçin — ardından gömülü bir altyazı parçası seçin, harici bir altyazı dosyası yükleyin veya yazı tipini değiştirin.**<br><br>
+**Oynatıcıdaki Ses ve video ayarları düğmesine dokunun ve Altyazılar sekmesini açın — ardından gömülü bir altyazı parçası seçin, harici bir altyazı dosyası yükleyin veya yazı tipi boyutunu değiştirin.**<br><br>
 
-Evervideo, bir videoya gömülü her altyazı parçasını otomatik olarak listeler. Harici bir altyazı dosyası yüklemek için **Harici Dosya**'yı seçin ve cihazınızdan, iCloud Drive'dan veya bağlı herhangi bir bulut hizmetinden `.srt`, `.vtt`, `.ass` veya `.ssa` dosyası seçin. **Ayarlar → Oynatıcı → Altyazılar** bölümünde varsayılan altyazı davranışını da yapılandırabilirsiniz.
+Evervideo, bir videoya gömülü her altyazı parçasını otomatik olarak listeler. Harici bir altyazı dosyası yüklemek için **Altyazı Dosyası**'nı seçin ve cihazınızdan, iCloud Drive'dan veya bağlı herhangi bir bulut hizmetinden `.srt`, `.vtt`, `.ass` veya `.ssa` dosyası seçin. **Ayarlar → Multimedya Oynatıcı → Altyazılar** bölümünde varsayılan altyazı davranışını da yapılandırabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo harici SRT, VTT ve ASS altyazı dosyalarını destekliyor mu?" closed="true" %}}
 **Evet — Evervideo, cihazınızdaki veya bağlı herhangi bir bulut hizmetindeki** SRT, VTT (WebVTT), ASS ve SSA formatlarındaki harici altyazı dosyalarını yükler.<br><br>
 
-Gelişmiş stile sahip ASS / SSA dosyaları (özel yazı tipleri, renkler, konumlar, karaoke efektleri) dahili **libass** kitaplığı sayesinde doğru şekilde işlenir — hayran çevirili anime, profesyonel altyazı dosyaları ve sunumlar için mükemmel. **Ayarlar → Oynatıcı → Altyazılar → Yazı Tipi** bölümünde altyazılara belirli bir yazı tipi de atayabilirsiniz.
+Gelişmiş stile sahip ASS / SSA dosyaları (özel yazı tipleri, renkler, konumlar, karaoke efektleri) dahili **libass** kitaplığı sayesinde doğru şekilde işlenir — hayran çevirili anime, profesyonel altyazı dosyaları ve sunumlar için mükemmel. **Ayarlar → Multimedya Oynatıcı → Altyazılar → Altyazı Yazı Tipi Boyutu** bölümünde altyazı yazı tipi boyutunu da ayarlayabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Bulut depolamadan silmeden Evervideo'dan bir videoyu nasıl silerim?" closed="true" %}}
-**Herhangi bir videoda '...' → Medya Kitaplığından Sil'e dokunun — bu, kitaplık veritabanınızdan girişi kaldırır, ancak orijinal dosyayı bulut depolamada, NAS'ınızda veya iOS Fotoğraflar kitaplığında olduğu gibi bırakır.**<br><br>
+**Herhangi bir videoda '...' → Kütüphaneden Sil'e dokunun — bu, kitaplık veritabanınızdan girişi kaldırır, ancak orijinal dosyayı bulut depolamada, NAS'ınızda veya iOS Fotoğraflar kitaplığında olduğu gibi bırakır.**<br><br>
 
-Dosyayı kaynağından da kaldırmak istiyorsanız bunun yerine **Bulut Hizmetinden Sil** veya **Yerel Dosyalardan Sil**'i seçin. Bu yıkıcı eylemler geri alınamaz, bu nedenle birden fazla video seçiliyken dikkatli olun.<br><br>
+Dosyayı kaynağından da kaldırmak istiyorsanız bunun yerine **Bulut Depolamadan Sil** veya **Yerel Dosyalardan Sil**'i seçin. Bu yıkıcı eylemler geri alınamaz, bu nedenle birden fazla video seçiliyken dikkatli olun.<br><br>
 
-Buluttaki hiçbir şeye dokunmadan indirilen bir kopyayı kaldırmak için **Dosyalar** sekmesini açın, videoyu **Bu Uygulamadaki Dosyalar** veya **Çevrimdışı klasörler** altında bulun ve **'...' → Silmek**'i kullanın. Buluttaki orijinal tam olarak orada kalır — Evervideo yalnızca yerel kopyayı kaldırır.
+Buluttaki hiçbir şeye dokunmadan indirilen bir kopyayı kaldırmak için **Dosyalar** sekmesini açın, videoyu **Bu Uygulamadaki Dosyalar** veya **Çevrimdışı klasörler** altında bulun ve **'...' → Sil**'i kullanın. Buluttaki orijinal tam olarak orada kalır — Evervideo yalnızca yerel kopyayı kaldırır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da oynatma hızını nasıl değiştiririm?" closed="true" %}}
@@ -176,9 +176,9 @@ Buluttaki hiçbir şeye dokunmadan indirilen bir kopyayı kaldırmak için **Dos
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da bir uyku zamanlayıcısı nasıl ayarlarım?" closed="true" %}}
-**Ayarlar → Oynatıcı → Uyku Zamanlayıcısı'nı açın, açın ve otomatik olarak durmadan önce oynatmanın ne kadar süre devam etmesini istediğinizi seçin.**<br><br>
+**Ayarlar → Multimedya Oynatıcı → Uyku Zamanlayıcısı'nı açın, açın ve otomatik olarak durmadan önce oynatmanın ne kadar süre devam etmesini istediğinizi seçin.**<br><br>
 
-**Ayarlar → Oynatıcı → Kişiselleştirme → Ana Ekran Eylemleri** aracılığıyla **Uyku Zamanlayıcısı** düğmesini doğrudan ana oynatıcı ekranına da ekleyebilirsiniz. Dakika dakika ayrıntı düzeyi ile hassas mod için yapılandırma simgesine dokunun — bir dizi izlerken uyumak için kullanışlıdır.
+**Ayarlar → Multimedya Oynatıcı → Kişiselleştirme → Ana ekrandaki işlemler** aracılığıyla **Uyku Zamanlayıcısı** düğmesini doğrudan ana oynatıcı ekranına da ekleyebilirsiniz. Dakika dakika ayrıntı düzeyi ile hassas mod için yapılandırma simgesine dokunun — bir dizi izlerken uyumak için kullanışlıdır.
 {{% /ls-details %}}
 
 {{% ls-details title="Bir videoda belirli bir konumu nasıl yer imi olarak eklerim?" closed="true" %}}
@@ -188,7 +188,7 @@ Yer imleri video başına depolanır ve oturumlar arasında kalır, bu da onlar�
 {{% /ls-details %}}
 
 {{% ls-details title="Bir oynatma listesini kaldığım yerden nasıl devam ettirebilirim?" closed="true" %}}
-İlk olarak, Ayarlar > Medya Oynatıcı > Genel bölümünde 'Medya Oynatıcı Durumunu Kaydet' seçeneğinin etkin olduğundan emin olun. Başka bir oynatma listesine geçip geri döndüğünüzde, albüm kapağı altındaki üst araç çubuğunda dört eylem göreceksiniz: 'Ara', 'Oynatmaya Devam Et', 'Tümünü Oynat' ve 'Tümünü Karıştır'. Oynatma listesini son kaydedilen durumdan ve medya konumundan devam ettirmek için 'Oynatmaya Devam Et'e dokunun.
+İlk olarak, Ayarlar > Multimedya Oynatıcı > Genel bölümünde 'Oynatma Kuyruğunu Kaydet' seçeneğinin etkin olduğundan emin olun. Başka bir oynatma listesine geçip geri döndüğünüzde, albüm kapağı altındaki üst araç çubuğunda dört eylem göreceksiniz: 'Ara', 'Oynatmaya Devam Et', 'Tümünü Oynat' ve 'Tümünü Karıştır'. Oynatma listesini son kaydedilen durumdan ve medya konumundan devam ettirmek için 'Oynatmaya Devam Et'e dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'dan Chromecast veya AirPlay'e video nasıl yayınlarım?" closed="true" %}}
@@ -204,7 +204,7 @@ CarPlay'i destekleyen buluta bağlı bir uygulama istiyorsanız, müzik uygulama
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo hangi bulut hizmetlerini destekliyor?" closed="true" %}}
-**Evervideo, tek bir Bulut depolamaya bağlan ekranından neredeyse her popüler bulut depolama sağlayıcısına, kendi barındırılan medya sunucusuna ve dosya paylaşım protokolüne bağlanır.**<br><br>
+**Evervideo, tek bir Bulut depolama hizmeti bağla ekranından neredeyse her popüler bulut depolama sağlayıcısına, kendi barındırılan medya sunucusuna ve dosya paylaşım protokolüne bağlanır.**<br><br>
 
 **Kişisel bulut depolama:** iCloud Drive · Google Drive · Dropbox · OneDrive · Box · MEGA · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).<br>
 
@@ -222,10 +222,10 @@ Premium kullanıcılar sınırsız sayıda hizmete bağlanabilir; ücretsiz sür
 {{% ls-details title="Evervideo Plex, Jellyfin, Emby, Subsonic ve Navidrome'u destekliyor mu?" closed="true" %}}
 **Evet — Evervideo, Plex Media Server, Jellyfin, Emby, Subsonic ve Navidrome'a yerel olarak bağlanır**, böylece temel dosya paylaşımını açığa çıkarmadan kendi barındırılan video kitaplığınızı doğrudan akış yapabilirsiniz.<br><br>
 
-- **Plex Media Server** — **Dosyalar → Bulut depolamaya bağlan → Plex**'e dokunun, Plex hesabınızla oturum açın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları da **Mevcut cihazlar** bölümünde otomatik olarak keşfedilir.<br>
-- **Jellyfin** (açık kaynak) — **Dosyalar → Bulut depolamaya bağlan → Jellyfin**'e dokunun, sunucu URL'nizi (`http://server-ip:8096` gibi bir şey) ve kimlik bilgilerini girin.<br>
-- **Emby** (ticari) — **Dosyalar → Bulut depolamaya bağlan → Emby**'e dokunun ve sunucu URL'sini ve girişi girin.<br>
-- **Subsonic ve Subsonic uyumlu sunucular** — **Dosyalar → Bulut depolamaya bağlan → Subsonic**'e dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Aynı API yolu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile çalışır.<br><br>
+- **Plex Media Server** — **Dosyalar → Bulut depolama hizmeti bağla → Plex**'e dokunun, Plex hesabınızla oturum açın ve bir sunucu seçin. Aynı yerel ağdaki Plex sunucuları da **Yerel Ağ → Mevcut cihazlar** altında otomatik olarak keşfedilir.<br>
+- **Jellyfin** (açık kaynak) — **Dosyalar → Bulut depolama hizmeti bağla → Jellyfin**'e dokunun, sunucu URL'nizi (`http://server-ip:8096` gibi bir şey) ve kimlik bilgilerini girin.<br>
+- **Emby** (ticari) — **Dosyalar → Bulut depolama hizmeti bağla → Emby**'e dokunun ve sunucu URL'sini ve girişi girin.<br>
+- **Subsonic ve Subsonic uyumlu sunucular** — **Dosyalar → Bulut depolama hizmeti bağla → Subsonic**'e dokunun, sunucu URL'sini ve kimlik bilgilerini girin. Aynı API yolu **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** ve **Ampache** ile çalışır.<br><br>
 
 Bağlandıktan sonra her sunucu, Dosyalar sekmesinde bulut hesaplarınızın yanında görünür. Filmler, TV Şovları, Ev Videoları, Müzik, Oynatma Listeleri ve koleksiyonlara göz atabilirsiniz; çevrimdışı oynatma için indirebilirsiniz; oynatıcıda öğeleri sıraya koyabilirsiniz ve bunları küresel Medya Kitaplığınıza çekebilirsiniz — hepsi Evervideo'dan çıkmadan.
 {{% /ls-details %}}
@@ -233,25 +233,25 @@ Bağlandıktan sonra her sunucu, Dosyalar sekmesinde bulut hesaplarınızın yan
 {{% ls-details title="Evervideo SMB, WebDAV, FTP / SFTP, NFS ve DLNA üzerinden bağlanıyor mu?" closed="true" %}}
 **Evet — Evervideo her önemli NAS ve dosya paylaşım protokolünü destekler: SMB (SMB1, SMB2, Otomatik), WebDAV (HTTP / HTTPS), FTP / FTPS, SFTP (şifre veya genel anahtar kimlik doğrulama), NFS ve DLNA / UPnP.**<br><br>
 
-Bu, neredeyse herhangi bir NAS cihazına (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), bir Linux / macOS / Windows dosya paylaşımına, kendi barındırılan bir Nextcloud / ownCloud sunucusuna veya herhangi bir UPnP / DLNA medya sunucusuna **Dosyalar → Bulut depolamaya bağlan** menüsünden bağlanmanıza olanak tanır.
+Bu, neredeyse herhangi bir NAS cihazına (Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule), bir Linux / macOS / Windows dosya paylaşımına, kendi barındırılan bir Nextcloud / ownCloud sunucusuna veya herhangi bir UPnP / DLNA medya sunucusuna **Dosyalar → Bulut depolama hizmeti bağla** menüsünden bağlanmanıza olanak tanır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo S3 uyumlu nesne depolamayı destekliyor mu?" closed="true" %}}
 **Evet — Evervideo, S3-API uç noktasını açığa çıkaran **AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces** ve diğer herhangi bir hizmetle çalışan bir S3 uyumlu bağlayıcı içerir.**<br><br>
 
-**Dosyalar → Bulut depolamaya bağlan → S3 depolama**'ya dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve paket adını girin. Bağlandıktan sonra paket, diğer herhangi bir bulut gibi davranır — göz atın, akış yapın, indirin, sıraya koyun ve kitaplığınıza ekleyin.
+**Dosyalar → Bulut depolama hizmeti bağla → S3 depolama**'ya dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve paket adını girin. Bağlandıktan sonra paket, diğer herhangi bir bulut gibi davranır — göz atın, akış yapın, indirin, sıraya koyun ve kitaplığınıza ekleyin.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da RTSP akışlarını (IP kameralar, IPTV) oynatabilir miyim?" closed="true" %}}
 **Evet — Evervideo'nun yerel RTSP desteği vardır**, bu nedenle herhangi bir `rtsp://` URL'sine yönlendirebilirsiniz — güvenlik kameraları, kapı zili kameraları, bebek monitörleri, IPTV sağlayıcıları, yayın beslemeleri — ve Evervideo canlı akışı alıp çözecektir.<br><br>
 
-**Dosyalar → Çevrimiçi Bağlantılar → Bağlantı Ekle**'ye dokunun, tam URL'yi yapıştırın (`rtsp://camera-ip:port/stream-path`), gerekirse giriş ve şifre sağlayın ve **Tamamlandı**'ya dokunun. RTSP akışları Picture-in-Picture'da, kompakt oynatıcıda çalışır ve normal bir video gibi AirPlay 2 ve Chromecast üzerinden yayın yapar.
+**Dosyalar → Çevrimiçi Bağlantılar → Bağlantı Ekle**'ye dokunun, tam URL'yi yapıştırın (`rtsp://camera-ip:port/stream-path`), gerekirse giriş ve şifre sağlayın ve **Bitti**'ye dokunun. RTSP akışları Resim İçinde Resim'de, kompakt oynatıcıda çalışır ve normal bir video gibi AirPlay 2 ve Chromecast üzerinden yayın yapar.
 {{% /ls-details %}}
 
 {{% ls-details title="Bilgisayarımdan Evervideo'ya video nasıl aktarırım?" closed="true" %}}
 Bilgisayarınızı veya kişisel NAS'ınızı SMB, WebDAV veya DLNA protokollerini kullanarak bağlayabilirsiniz. Alternatif olarak medya dosyalarını aktarmak için iTunes Dosya Paylaşımı'nı kullanın.<br><br>
 
-SMB protokolünü kullanarak bir bilgisayar bağlamak için 'Dosyalar' 'Bulut depolamaya bağlan' → SMB'ye dokunun. URL alanına bilgisayar IP adresini ve paylaşılan klasör adını smb://bilgisayar-ip-adresi/paylasilan-klasor-adi formatını kullanarak girin, giriş ve şifre girin ve 'Tamamlandı'ya dokunun. Bağlantınız başarılıysa 'Bulut depolama' bölümünde bağlı depolamayı göreceksiniz.<br><br>
+SMB protokolünü kullanarak bir bilgisayar bağlamak için 'Dosyalar' 'Bulut depolama hizmeti bağla' → SMB'ye dokunun. URL alanına bilgisayar IP adresini ve paylaşılan klasör adını smb://bilgisayar-ip-adresi/paylasilan-klasor-adi formatını kullanarak girin, giriş ve şifre girin ve 'Bitti'ye dokunun. Bağlantınız başarılıysa 'Bulut depolama' bölümünde bağlı depolamayı göreceksiniz.<br><br>
 
 Tam bir öğretici burada mevcuttur:<br>
 [SMB protokolünü kullanarak bilgisayardan iPhone'a dosyalarınızı aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -261,7 +261,7 @@ WebDAV protokolü için URL alanı dışında tüm adımlar aynıdır. URL, sunu
 Tam bir öğretici burada mevcuttur:<br>
 [WebDAV kullanarak NAS depolamayı nasıl bağlarsınız ve iPhone veya Mac'inizde müzik dinlersiniz](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)<br><br>
 
-Wi-Fi Drive, masaüstü tarayıcı kullanarak bilgisayarınızdan iOS cihazına kablosuz olarak dosya aktarmanıza olanak tanıyan popüler bir teknolojidir. Bu özelliği kullanmak için cihazınız ve bilgisayarınız aynı Wi-Fi ağına bağlı olmalıdır. 'Dosyalar' → 'Bilgisayar' → 'Wi-Fi Kullanarak Bağlan'ı açın ve sunucuyu etkinleştirin. Bundan sonra bir masaüstü tarayıcı açın ve uygulamadaki URL'yi girin. Bilgisayarınızdan açılan web sayfasına dosyaları sürükleyip bırakabilirsiniz ve bunlar cihazda görünecektir.<br>
+Wi-Fi Drive, masaüstü tarayıcı kullanarak bilgisayarınızdan iOS cihazına kablosuz olarak dosya aktarmanıza olanak tanıyan popüler bir teknolojidir. Bu özelliği kullanmak için cihazınız ve bilgisayarınız aynı Wi-Fi ağına bağlı olmalıdır. 'Dosyalar' → 'Bilgisayar' → 'Wi-Fi ile bağlan'ı açın ve sunucuyu etkinleştirin. Bundan sonra bir masaüstü tarayıcı açın ve uygulamadaki URL'yi girin. Bilgisayarınızdan açılan web sayfasına dosyaları sürükleyip bırakabilirsiniz ve bunlar cihazda görünecektir.<br>
 Daha ayrıntılı öğretici burada mevcuttur:<br>
 [WiFi-Drive kullanarak bilgisayardan iPhone'a kablosuz dosya aktarımı](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -276,7 +276,7 @@ Ayrıntılı talimat burada mevcuttur:<br>
 
 **Masaüstü tarayıcı kullanarak kablosuz aktarım**<br>
 1. Uygulamayı başlatın: Evervideo'yu açın.<br>
-2. Wi-Fi üzerinden bağlanın: Dosyalar → 'Bilgisayar' → 'Wi-Fi Aracılığıyla Bağlan'a gidin.<br>
+2. Wi-Fi üzerinden bağlanın: Dosyalar → 'Bilgisayar' → 'Wi-Fi ile bağlan'a gidin.<br>
 3. (İsteğe bağlı) Güvenlik ekleyin: Gerekirse kullanıcı adı ve şifre girin.<br>
 4. Wi-Fi Drive'ı başlatın: 'Wi-Fi Drive'ı Başlat'a dokunun ve sağlanan URL'yi kopyalayın.<br>
 5. Bir tarayıcı (Safari, Chrome, Opera, Firefox vb.) açın ve URL'yi girin.<br>
@@ -300,19 +300,19 @@ Not: En iyi performans için JavaScript'in etkin olduğundan ve en son tarayıc�
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da Evervideo ile USB flash sürücü veya SD kart nasıl kullanılır?" closed="true" %}}
-**Sürücüyü Lightning-to-USB, USB-C veya bir kart okuyucu aracılığıyla iPhone'unuza, iPad'inize veya Mac'inize takın, ardından Evervideo'da Dosyalar → Bu iPhone'daki Dosyalar → Klasör Aç'ı açın, sürücüye gidin ve videoyu seçin.**<br><br>
+**Sürücüyü Lightning-to-USB, USB-C veya bir kart okuyucu aracılığıyla iPhone'unuza, iPad'inize veya Mac'inize takın, ardından Evervideo'da Dosyalar → Bu iPhone'daki Dosyalar → Klasörleri aç...'ı açın, sürücüye gidin ve videoyu seçin.**<br><br>
 
 Evervideo, dosyaları dahili depolamaya kopyalamadan doğrudan sürücüden oynatır — çok büyük 4K veya HDR kitaplıkları için mükemmel. Apple Sertifikalı kart okuyucularla çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="iOS Fotoğraflar kitaplığından videoları nasıl içe aktarırım?" closed="true" %}}
-**Tüm Videolar, Kısa, Orta, Uzun, Ekran Kayıtları ve Fotoğraf Albümleri olarak düzenlenmiş iOS Fotoğraflar uygulamanızdaki her videoyu görmek için Medya Kitaplığı → Fotoğraflar Kitaplığı sekmesini açın.**<br><br>
+**Tüm Videolar, Kısa, Orta, Uzun, Ekran Kayıtları ve Fotoğraf Albümleri olarak düzenlenmiş iOS Fotoğraflar uygulamanızdaki her videoyu görmek için Kütüphane sekmesi → Fotoğraflar Kitaplığı'nı açın.**<br><br>
 
-Fotoğraflar'dan herhangi bir şey kopyalamanıza gerek yok — Evervideo bunları yerinde, tam altyazı desteği, Picture-in-Picture, ekolayzır ve Chromecast / AirPlay ile oynatır. Kamera kayıtları, AirDrop'la paylaşılan klipler, iCloud paylaşımlı albümleri ve Akıllı Albümler dahildir.
+Fotoğraflar'dan herhangi bir şey kopyalamanıza gerek yok — Evervideo bunları yerinde, tam altyazı desteği, Resim İçinde Resim, ekolayzır ve Chromecast / AirPlay ile oynatır. Kamera kayıtları, AirDrop'la paylaşılan klipler, iCloud paylaşımlı albümleri ve Akıllı Albümler dahildir.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da bir video, albüm veya türü nasıl ararım?" closed="true" %}}
-**Herhangi bir listede büyüteç simgesine dokunun — Medya Kitaplığı, Oynatma Listeleri, Albümler, Türler, Son Görüntülenenler, Favoriler veya bir klasörün içi — ve sonuçları anında filtrelemek için bir ad yazın.**<br><br>
+**Herhangi bir listede büyüteç simgesine dokunun — Kütüphane, Oynatma Listeleri, Albümler, Türler, Son Kullanılanlar, Favoriler veya bir klasörün içi — ve sonuçları anında filtrelemek için bir ad yazın.**<br><br>
 
 Arama yereldir ve video kitaplığı veritabanına karşı çalışır, bu nedenle yavaş ağlarda bile yazarken sonuçlar görünür. Yüzlerce video arasından tek bir videoyu bulmak için belirli bir oynatma listesi, albüm veya klasörün içinde de arama yapabilirsiniz. Başlıklar, albümler, türler, klasörler ve oynatma listeleri hepsi aranabilir.
 {{% /ls-details %}}
@@ -320,19 +320,19 @@ Arama yereldir ve video kitaplığı veritabanına karşı çalışır, bu neden
 {{% ls-details title="Oynatma ilerlemesiyle son izlenen videoları nasıl görüntülerim?" closed="true" %}}
 **Her birinin küçük resmi ve dosya başına izleme ilerleme çubuğuyla tek dokunuşla herhangi birini devam ettirebilmek için Son Görüntülenenler sekmesini açın (Evervideo burada varsayılan olarak açılır) ve son izlediğiniz her videoyu görün.**<br><br>
 
-Evervideo izlediğiniz her videonun oynatma konumunu izler, bu nedenle açıkça yer imi koymanız gerekmeyen videolar bile tam olarak durduğunuz yerden devam ettirilebilir. **Ayarlar → Medya Kitaplığı → Son Görüntülenenler → Liste Boyutunu Değiştir** aracılığıyla Son Görüntülenenler listesinin kaç girişi tutacağını değiştirin. İzleme geçmişinizi yedeklemek için listeyi M3U, CSV veya TXT'ye de aktarabilir veya yeni bir başlangıç için **Listeyi Sil** ile temizleyebilirsiniz.
+Evervideo izlediğiniz her videonun oynatma konumunu izler, bu nedenle açıkça yer imi koymanız gerekmeyen videolar bile tam olarak durduğunuz yerden devam ettirilebilir. **Ayarlar → Kütüphane → Son Kullanılanlar → Listede Bulunan Öğe Sayısı** aracılığıyla Son Kullanılanlar listesinin kaç girişi tutacağını değiştirin. İzleme geçmişinizi yedeklemek için listeyi M3U, CSV veya TXT'ye de aktarabilir veya yeni bir başlangıç için **Listeyi Sil** ile temizleyebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da bir videoyu favorilere nasıl eklerim?" closed="true" %}}
-**Herhangi bir videoda '...'ye dokunun ve Favorilere Ekle'yi seçin — favoriler Medya Kitaplığı → Favoriler altında ve isteğe bağlı olarak Dosyalar → Favoriler altında görünür.**<br><br>
+**Herhangi bir videoda '...'ye dokunun ve Favorilere Ekle'yi seçin — favoriler Kütüphane → Favoriler altında ve isteğe bağlı olarak Dosyalar → Favoriler altında görünür.**<br><br>
 
-Medya kitaplığı ve dosyalar bölümü arasında favorileri yansıtmak için **Ayarlar → Medya Kitaplığı → Favoriler** bölümünde **Eş Zamanlı Düzenleme**yi etkinleştirin. Ayrıca yedekleme için favoriler listesini M3U, CSV veya TXT'ye aktarabilir ve alt sekme çubuğundaki özel **Favoriler** sekmesinden favorilere ulaşabilirsiniz.
+Kütüphane ve dosyalar bölümü arasında favorileri yansıtmak için **Ayarlar → Kütüphane → Favoriler** bölümünde **Eşzamanlı Düzenleme**yi etkinleştirin. Ayrıca yedekleme için favoriler listesini M3U, CSV veya TXT'ye aktarabilir ve alt sekme çubuğundaki özel **Favoriler** sekmesinden favorilere ulaşabilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da bir oynatma listesi nasıl oluştururum?" closed="true" %}}
 - Oynatma Listeleri bölümünü açın.<br>
 - Sağ üst köşedeki '+' düğmesine veya '...' düğmesine dokunun ve 'Yeni Oynatma Listesi'ni seçin.<br>
-- Oynatma listesi için bir ad girin ve 'Kaydet'e dokunun. 'Medya Dosyaları Ekle' iletişim kutusu görünecektir.<br>
+- Oynatma listesi için bir ad girin ve 'Kaydet'e dokunun. 'Dosya Ekle' iletişim kutusu görünecektir.<br>
 - Oynatma listesine eklemek istediğiniz parçaları seçin.<br><br>
 
 {{% /ls-details %}}
@@ -344,43 +344,43 @@ Evervideo oynatma listesi dosyasını ayrıştırır, başvurulan her videoyu de
 {{% /ls-details %}}
 
 {{% ls-details title="iPhone'da yerel olarak indirilen videoları nasıl oynatırım?" closed="true" %}}
-Uygulamayı yükledikten sonra 'Dosyalar' ekranını açın ve 'Bu iPhone'daki Dosyalar' bölümüne inin. Oradan, birkaç dosya seçmeniz gerekiyorsa 'Dosyaları aç...' seçeneğini veya bir medya klasörü seçmek istiyorsanız 'Klasörü aç...' seçeneğini belirleyin. Uygulama klasörün içeriğini tarar ve bulunan tüm medya dosyaları seçilir. Medya klasörünüze gidin, seçiminizi onaylamak için 'Aç'a dokunun ve dosyalar oynatıcı kuyruğuna eklenecektir. Bu dosyalar, uygulama paketine kopyalanmadan doğrudan seçilen konumdan oynatılacaktır.<br><br>
+Uygulamayı yükledikten sonra 'Dosyalar' ekranını açın ve 'Bu iPhone'daki Dosyalar' bölümüne inin. Oradan, birkaç dosya seçmeniz gerekiyorsa 'Dosyaları aç...' seçeneğini veya bir medya klasörü seçmek istiyorsanız 'Klasörleri aç...' seçeneğini belirleyin. Uygulama klasörün içeriğini tarar ve bulunan tüm medya dosyaları seçilir. Medya klasörünüze gidin, seçiminizi onaylamak için 'Aç'a dokunun ve dosyalar oynatıcı kuyruğuna eklenecektir. Bu dosyalar, uygulama paketine kopyalanmadan doğrudan seçilen konumdan oynatılacaktır.<br><br>
 
 **Hızlı erişim için bir klasörü Favorilere ekleme**<br>
 Cihazınızda bulunan bir klasörü favorilerinize ekleyerek süreci basitleştirin. Bu şekilde müzik çalmak istediğiniz her seferinde adımları tekrarlamanız gerekmez. 'Dosyalar' ekranını açın, 'Hızlı Erişim' bölümüne inin ve 'Favori Dosyalar' ekranına erişmek için 'Favoriler'e dokunun. Sağ üst köşedeki diğer eylemler düğmesine (üç nokta) dokunun ve 'Klasör Ekle'yi seçin. İstediğiniz klasöre gidin ve onaylamak için 'Aç'a dokunun. Klasörünüz 'Favori Dosyalar'a eklenecek ve medya dosyalarınıza hızlı erişim sağlanacaktır.<br><br>
 
 **Yerel dosyaları Kitaplığa aktarma**<br>
-Yerel dosyalarınızı kitaplığınızda düzenlemeyi tercih ediyorsanız, 'Kitaplık' ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve '+ Medya dosyaları ekle'yi seçin. 'Bu cihazdaki dosyalar' menü öğesini seçin ve 'Dosyaları Aç...'a dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için 'Aç'a dokunun. Uygulama seçilen dosyaları tarar ve bunları meta verilere göre düzenleyerek kitaplığınıza ekler.<br><br>
+Yerel dosyalarınızı kitaplığınızda düzenlemeyi tercih ediyorsanız, 'Kütüphane' ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve '+ Multimedya dosyaları ekle'yi seçin. 'Bu cihazdaki dosyalar' menü öğesini seçin ve 'Dosyaları aç...'a dokunun. Eklemek istediğiniz dosyaları seçin ve onaylamak için 'Aç'a dokunun. Uygulama seçilen dosyaları tarar ve bunları meta verilere göre düzenleyerek kitaplığınıza ekler.<br><br>
 
 **Yerel dosyaları bir oynatma listesine ekleme**<br>
-Yerel dosyaları bir oynatma listesine eklemek için 'Oynatma Listeleri' ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. '+ Yeni Oynatma Listesi'ni seçin, yeni oynatma listeniz için bir ad girin ve bir sonraki ekranda 'Bu cihazdaki dosyalar' seçeneğini belirleyin ve 'Dosyaları Aç...'a dokunun. Eklemek istediğiniz medya dosyalarını seçin ve onaylamak için 'Aç'a dokunun. Dosyalar oynatma listenize eklenecek ve daha fazla düğmesini kullanarak parça sırasını değiştirebilir ve diğer işlemleri gerçekleştirebilirsiniz.<br><br>
+Yerel dosyaları bir oynatma listesine eklemek için 'Çalma Listeleri' ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun. '+ Yeni Oynatma Listesi'ni seçin, yeni oynatma listeniz için bir ad girin ve bir sonraki ekranda 'Bu cihazdaki dosyalar' seçeneğini belirleyin ve 'Dosyaları aç...'a dokunun. Eklemek istediğiniz medya dosyalarını seçin ve onaylamak için 'Aç'a dokunun. Dosyalar oynatma listenize eklenecek ve daha fazla düğmesini kullanarak parça sırasını değiştirebilir ve diğer işlemleri gerçekleştirebilirsiniz.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'da çevrimdışı modu nasıl etkinleştiririm?" closed="true" %}}
-- Bulut Depolamaya Bağlan:<br>
+- Bulut Depolamaya Bağlanın:<br>
  • 'Dosyalar' sekmesine gidin.<br>
- • 'Bulut depolamaya bağlan'ı seçin ve istediğiniz hizmeti bağlamak için istemleri izleyin.<br><br>
+ • 'Bulut depolama hizmeti bağla'yı seçin ve istediğiniz hizmeti bağlamak için istemleri izleyin.<br><br>
 
 - Medya Dosyaları Klasörüne Gidin:<br>
  • Bağlı bulut depolama hizmetini açın ve medya klasörünüzü bulun.<br><br>
 
-- Çevrimdışı Modu Etkinleştir:<br>
+- Çevrimdışı Modu Etkinleştirin:<br>
  • Klasör adının yanındaki 'Daha fazla eylem' düğmesine dokunun.<br>
- • 'Çevrimdışı modu etkinleştirmek'i seçin.<br><br>
+ • 'Çevrimdışı modu etkinleştir'i seçin.<br><br>
 
-- İçerik İndir:<br>
+- İçeriği İndirin:<br>
  • Seçilen klasör ve tüm içerikleri 'Dosyalar' > 'Çevrimdışı klasörler' bölümüne indirilecektir.<br><br>
 
 - Otomatik Güncellemeler:<br>
  • Uygulama değişiklikleri sürekli olarak tarar. Çevrimiçi klasöre eklenen yeni dosyalar otomatik olarak indirilecektir.<br><br>
 
-- Tarama Zaman Aşımını Yapılandır:<br>
- • Tarama sıklığını ayarlamak için 'Ayarlar' > 'Dosya yöneticisi' > 'Çevrimdışı klasörler' > 'Zaman aralığı'na gidin.<br><br>
+- Tarama Zaman Aşımını Yapılandırın:<br>
+ • Tarama sıklığını ayarlamak için 'Ayarlar' > 'Dosya yöneticisi' > 'Çevrimdışı klasörler için senkronizasyon aralığı'na gidin.<br><br>
 
 - Manuel Eşitleme:<br>
- • Manuel olarak eşitlemek için 'Ayarlar' > 'Dosya yöneticisi' > 'Çevrimdışı klasörler' > 'Senkrone edilmiş çevrimdışı klasörler' bölümüne gidin.<br>
- • 'Daha fazla eylem'e dokunun ve 'Eşitlemeyi başlat'ı seçin.<br><br>
+ • Manuel olarak eşitlemek için 'Ayarlar' > 'Dosya yöneticisi' > 'Çevrimdışı klasörler' > 'Senkronize edilen çevrimdışı klasörler' bölümüne gidin.<br>
+ • 'Daha fazla eylem'e dokunun ve 'Senkronizasyonu başlat'ı seçin.<br><br>
 
 {{% /ls-details %}}
 
@@ -392,8 +392,8 @@ Ekledikten sonra videolarınızı buluttan indirebilirsiniz.<br><br>
 **Buluttan video indirme**<br>
 – Bağlı bulut depolamayı açın.<br>
 – İndirmek istediğiniz klasörün içine gidin.<br>
-– Sağ üst köşedeki diğer eylemler '...' düğmesine dokunun ve 'Seçmek' menü öğesini seçin.<br>
-– İndirmek istediğiniz dosyaları seçin ve 'İndirmek' düğmesine dokunun.<br><br>
+– Sağ üst köşedeki diğer eylemler '...' düğmesine dokunun ve 'Seç' menü öğesini seçin.<br>
+– İndirmek istediğiniz dosyaları seçin ve 'İndir' düğmesine dokunun.<br><br>
 
 **Sanatçı/Oynatma Listesi/Albüm için çevrimdışı modu etkinleştirme**<br>
 – Sanatçılar/Albümler/Oynatma Listeleri Ekranını Açın<br>
@@ -414,7 +414,7 @@ Başka bir seçenek YouTube'dan video indirmek ve bunları Evervideo'ya aktarmak
 {{% ls-details title="Evervideo'da karanlık modu nasıl etkinleştiririm?" closed="true" %}}
 **Ayarlar → Kişiselleştirme → Renk Şeması'nı açın, ardından Karanlık, Açık veya Varsayılan'ı seçin (sistem görünümünüzü takip eder).**<br><br>
 
-**Ayarlar → Kişiselleştirme → Uygulama Simgesi** bölümünde (Premium) alternatif uygulama simgeleri de seçebilir ve **Arka Plan Stili** altında uygulama arka planı olarak bulanık bir poster seçebilirsiniz.
+**Ayarlar → Kişiselleştirme → Uygulama Simgesi** bölümünde (Premium) alternatif uygulama simgeleri de seçebilirsiniz.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo arayüzünün dilini nasıl değiştiririm?" closed="true" %}}
@@ -432,7 +432,7 @@ Evervideo sabit bir 4 haneli sayısal parola kullanır. Parola, cihazınıza eri
 {{% ls-details title="iPhone Ana Ekranımda veya Kilit Ekranımda Evervideo widget'larını nasıl etkinleştiririm?" closed="true" %}}
 **Ayarlar → Widget'lar bölümünde widget güncellemelerini etkinleştirin, ardından Ana Ekranınıza veya Kilit Ekranınıza uzun basın, '+' simgesine dokunun, 'Evervideo'yu arayın ve bir widget boyutu seçin.**<br><br>
 
-Widget, şu anda oynatılan videoyu başlık, poster ve temel kontrollerle gösterir. Widget yenilemeleri az miktarda enerji kullandığından, **Widget'ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca widget'ları aktif olarak kullanıyorsanız açın. Widget'lar iPhone ve iPad Ana Ekranında ve Kilit Ekranında ve macOS'ta Bildirim Merkezi'nde çalışır.
+Widget, şu anda oynatılan videoyu başlık, poster ve temel kontrollerle gösterir. Widget yenilemeleri az miktarda enerji kullandığından, **Widget’ları Etkinleştir** düğmesi varsayılan olarak kapalıdır — yalnızca widget'ları aktif olarak kullanıyorsanız açın. Widget'lar iPhone ve iPad Ana Ekranında ve Kilit Ekranında ve macOS'ta Bildirim Merkezi'nde çalışır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo Premium'u ailemle nasıl paylaşırım?" closed="true" %}}
@@ -454,9 +454,9 @@ Yedekleme, medya kitaplığı girişlerini, oynatma listelerini, favorileri, izl
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo tarafından kullanılan depolama alanını nasıl boşaltırım?" closed="true" %}}
-**Önbellekleri temizlemek için Ayarlar → Dosya Yöneticisi → Geçici Dosyaları Sil ve Ayarlar → Medya Kitaplığı → Albüm Kapakları → Tümünü Sil'i açın; artık ihtiyacınız olmayan indirilen videoları silmek için Dosyalar sekmesini kullanın.**<br><br>
+**Önbellekleri temizlemek için Ayarlar → Dosya Yöneticisi → Geçici Dosyalar → Tümünü Sil ve Ayarlar → Kütüphane → Albüm Kapakları → Tümünü Sil'i açın; artık ihtiyacınız olmayan indirilen videoları silmek için Dosyalar sekmesini kullanın.**<br><br>
 
-**Ayarlar → Dosya Yöneticisi → Senkrone edilmiş çevrimdışı klasörler → '...' → Çevrimdışı Modu Devre Dışı Bırak** bölümünde tek tek çevrimdışı klasörleri de kaldırabilirsiniz, bu da yerel kopyaları siler. Yalnızca akış yapılan videolar cihaz depolama alanı kullanmaz. **Dosyalar → Bu Uygulamadaki Dosyalar** altındaki **Oynatıcı Önbelleği** klasörünü temizlemek, yüksek bit hızlı 4K içeriğin yoğun oynatılmasından sonra birkaç gigabayt de boşaltabilir.
+**Ayarlar → Dosya Yöneticisi → Senkronize edilen çevrimdışı klasörler → '...' → Çevrimdışı Modu Kapat** bölümünde tek tek çevrimdışı klasörleri de kaldırabilirsiniz, bu da yerel kopyaları siler. Yalnızca akış yapılan videolar cihaz depolama alanı kullanmaz. **Dosyalar → Bu Uygulamadaki Dosyalar** altındaki **Oynatıcı Önbelleği** klasörünü temizlemek, yüksek bit hızlı 4K içeriğin yoğun oynatılmasından sonra birkaç gigabayt de boşaltabilir.
 {{% /ls-details %}}
 
 {{% ls-details title="Neden bulut videoum tampon yapıyor veya takılıyor?" closed="true" %}}
@@ -464,9 +464,8 @@ Yedekleme, medya kitaplığı girişlerini, oynatma listelerini, favorileri, izl
 
 Birkaç pratik ipucu:<br>
 
-- Yüksek bit hızlı 4K veya HEVC içerik için **Ayarlar → Oynatıcı → Dosya Yükleme → Ön Yükleme Süresi** bölümünde **tamponu artırın**.<br>
+- Yüksek bit hızlı 4K veya HEVC içerik için **Ayarlar → Multimedya Oynatıcı → Genel → Dosya yükleniyor → Ön Yükleme Süresi** bölümünde **tamponu artırın**.<br>
 - Hücresel ağdaysanız **Wi-Fi'ye geçin** veya yönlendiricinize daha yakın gidin.<br>
-- CPU'nun darboğaz olmaması için **Ayarlar → Oynatıcı → Video** bölümünde H.264 ve HEVC için **Donanım Çözme'yi etkinleştirin**.<br>
 - Kaynak izleme hızınızdan yavaşsa **çevrimdışı oynatma için dosyayı indirin** — büyük 4K dosyaları hücresel bant genişliğini kolayca aşabilir.<br>
 - Dosyalar sekmesinde bir bağlantının süresi dolduysa **bulut hesabınızı yeniden yetkilendirin**.
 {{% /ls-details %}}

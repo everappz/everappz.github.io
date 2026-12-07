@@ -17,11 +17,11 @@ I denne guiden veileder vi deg gjennom overføring av hele musikkbiblioteket dit
 ## Trinn 1: Opprett en sikkerhetskopi på den første enheten
 
 1. **Åpne appen på den første enheten** (den med musikkbiblioteket, spillelistene og tilkoblede skytjenester).
-2. **Naviger til Innstillinger** og velg alternativet **Sikkerhetskopi og Gjenoppretting**.
+2. **Naviger til Innstillinger** og velg alternativet **Sikkerhetskopiering og gjenoppretting**.
 
 ![Backup and Restore](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_44dbabc06ba844c0b665f17ac01fec84~mv2.png)
 
-3. På skjermen **Sikkerhetskopi og Gjenoppretting** velger du elementene som skal inkluderes i sikkerhetskopifilen:
+3. På skjermen **Sikkerhetskopiering og gjenoppretting** velger du elementene som skal inkluderes i sikkerhetskopifilen:
    - **Database** (inkluderer musikkbiblioteket og spillelistene dine)
    - **Albumomslag**
    - **Innstillinger**
@@ -45,7 +45,7 @@ Trykk på **Vis fil** for å vise sikkerhetskopifilen i **Dokumenter**-katalogen
 ## Trinn 2: Start Wi-Fi Drive-serveren
 
 1. Gå til **Tilkoblinger**-seksjonen i appen.
-2. Bla ned til **Koble til via Wi-Fi** og trykk på den.
+2. Bla ned til **Koble til med Wi-Fi** og trykk på den.
 
 ![Connect Using Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -87,7 +87,7 @@ Trykk på **Vis fil** for å vise sikkerhetskopifilen i **Dokumenter**-katalogen
 
 ![Backup Folder](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_91254ba6f64649adbc8a759899a8618a~mv2.png)
 
-2. Trykk på knappen **Flere handlinger** (tre prikker) ved siden av sikkerhetskopifilen og velg **Laste ned**.
+2. Trykk på knappen **Flere handlinger** (tre prikker) ved siden av sikkerhetskopifilen og velg **Last ned**.
 
 3. Opprett en **Backup**-mappe på den andre enheten for å lagre de nedlastede filene. Bekreft valget ved å trykke **Ferdig**.
 
@@ -98,7 +98,7 @@ Trykk på **Vis fil** for å vise sikkerhetskopifilen i **Dokumenter**-katalogen
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Bruk **Velge**-alternativet for å velge filer, og trykk deretter **Flere handlinger > Laste ned**. Lagre dem i tilsvarende mappe på den andre enheten for å opprettholde samme mappestruktur.
+- Bruk **Velg**-alternativet for å velge filer, og trykk deretter **Flere handlinger > Last ned**. Lagre dem i tilsvarende mappe på den andre enheten for å opprettholde samme mappestruktur.
 
 Målet er å overføre alle filer fra den første enheten til den nåværende enheten, og sikre at mappestrukturen forblir identisk. På denne måten forblir koblingene i musikkbiblioteket og spillelistene intakte. Merk at lokale filer lagret utenfor appens Dokumenter-katalog på den første enheten må overføres separat. Siden appen ikke kan få tilgang til disse filene i Wi-Fi Drive-modus, må du bruke Systemfiler-appen for overføringen.
 
@@ -108,7 +108,7 @@ Målet er å overføre alle filer fra den første enheten til den nåværende en
 
 1. På den andre enheten går du til **Lokale filer**-seksjonen (eller **Nedlastinger**-fanen på iPad/Mac).
 
-2. Trykk på knappen **Overføringsaktivitet** øverst til venstre for å overvåke overføringskøen.
+2. Trykk på knappen **Filoverføringer** øverst til venstre for å overvåke overføringskøen.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Målet er å overføre alle filer fra den første enheten til den nåværende en
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Sjekk **Spillelister** eller **Musikkbibliotek**-seksjonene for å bekrefte gjenopprettingen.
+Sjekk **Spillelister** eller **Bibliotek**-seksjonene for å bekrefte gjenopprettingen.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Sjekk **Spillelister** eller **Musikkbibliotek**-seksjonene for å bekrefte gjen
 
 1. For best resultat, reindekser biblioteket for å sikre at alle filer er vellykket oppdaget.
 
-2. Gå til **Innstillinger > Musikkbibliotek > Offline musikksynkronisering** og velg **Start skanning av lokale mapper**.
+2. Gå til **Innstillinger > Bibliotek > Skanning av lokal lagring** og velg **Start skanning**.
 
 Ved å følge disse trinnene overfører du musikkbiblioteket, spillelistene og innstillingene til en annen enhet. Hvis du støter på problemer, ikke nøl med å ta kontakt for støtte.
 

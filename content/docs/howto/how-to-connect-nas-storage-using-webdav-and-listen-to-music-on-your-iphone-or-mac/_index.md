@@ -56,11 +56,11 @@ In this guide, we will show you how to set up a WebDAV connection on one of the 
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Connections Tab in Evermusic" width="600" >}}
 
-2. For automatic connection, find your Synology NAS in the **Available Devices** section and tap it to connect.
+2. For automatic connection, tap **Available Devices** in the **Local Network** section, find your Synology NAS and tap it to connect.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Available Devices List" width="600" >}}
 
-3. For manual connection, choose **Connect a cloud service** and select **WebDAV**. Enter the server address in the format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (e.g., [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. For manual connection, choose **Connect a cloud storage** and select **WebDAV**. Enter the server address in the format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (e.g., [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Manual WebDAV Configuration" width="600" >}}
 
@@ -68,7 +68,7 @@ In this guide, we will show you how to set up a WebDAV connection on one of the 
 
 ## Step 6: Navigate and Play Music
 
-1. Once connected, the device will appear in the **Connected Devices** list.
+1. Once connected, the server will appear in the **Cloud Storage** section.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Connected Devices in Evermusic" width="600" >}}
 
@@ -78,8 +78,8 @@ In this guide, we will show you how to set up a WebDAV connection on one of the 
 
 ## Step 7: Add Connected Cloud Folder to Music Library
 
-1. Open the **Music Library** section in the app.
-2. Choose **Add Music** and select **Connections**.
+1. Open the **Library** section in the app.
+2. Tap the **More Actions** button, choose **Add Files** and select **Connections**.
 3. Choose your connected NAS server and select the **Music** folder. Tap **Done**.
 4. The app will scan the music folder and add supported audio files to the music library. Metadata will be loaded, and your tracks will be grouped by album, artist, and genre.
 

@@ -115,7 +115,7 @@ Dosyaları içe aktarmadan doğrudan klasörlerden meta verileri düzenleyebilir
 
 #### iOS
 - **Yerel Dosyalar > Bu Cihazdaki Dosyalar**'a gidin
-- **Klasör Bağla**'ya dokunun
+- **Bir Klasör Bağla**'ya dokunun
 - Dosya seçicide **Spotify klasörünü** seçin ve **Aç**'a dokunun
 - Eklendikten sonra içeriğini görüntülemek için klasöre dokunun
 
@@ -126,7 +126,7 @@ Dosyaları içe aktarmadan doğrudan klasörlerden meta verileri düzenleyebilir
 {{< /cards >}}
 
 - **Tüm Cihaz Klasörleri**'ne dokunun
-- **Klasör Bağla**'ya dokunun
+- **Bir Klasör Bağla**'ya dokunun
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Dosya seçici ile klasör bağlayın" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-connect-folder-files-picker.webp" >}}
 {{< /cards >}}
@@ -156,7 +156,7 @@ Evertag iki düzenleme modunu destekler:
 
 - **Toplu Mod**
   - Birden fazla dosyayı aynı anda seçin ve düzenleyin
-  - Ekranın altında **Birden fazla dosyayı aynı anda düzenleyin**'e dokunun
+  - Ekranın altında **Dosyaları aynı anda düzenle**'ye dokunun
 
 ## Tek Dosya Modu: Genişletilmiş Etiketler
 **120'den fazla ek etiketi** görmek için etiket düzenleyici ekranının altına kaydırın ve **Genişletilmiş Etiketleri Göster**'e dokunun.
@@ -243,7 +243,7 @@ Spotify uygulamasını zorla kapatın ve yeniden açın. Spotify meta verileri �
 {{% /ls-details %}}
 
 {{% ls-details title="Birden fazla dosya için etiketleri aynı anda düzenleyebilir miyim?" closed="true" %}}
-Evet. Evertag toplu düzenlemeyi destekler. Birden fazla dosya seçin ve seçilen tüm parçaların etiketlerini ve kapaklarını aynı anda güncellemek için «Birden fazla dosyayı aynı anda düzenleyin»'e dokunun.
+Evet. Evertag toplu düzenlemeyi destekler. Birden fazla dosya seçin ve seçilen tüm parçaların etiketlerini ve kapaklarını aynı anda güncellemek için «Dosyaları aynı anda düzenle»'ye dokunun.
 {{% /ls-details %}}
 
 {{% ls-details title="Dosyaları Spotify klasörüne kopyalamam gerekiyor mu?" closed="true" %}}

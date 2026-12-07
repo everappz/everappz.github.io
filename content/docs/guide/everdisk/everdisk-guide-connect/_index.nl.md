@@ -16,7 +16,7 @@ Zodra je op **Start** tikt op het [Delen](/docs/guide/everdisk/everdisk-guide-sh
 
 Gebruik dit om foto's, video's en muziek te tonen op een smart-tv of mediaspeler.
 
-1. Zorg er in **Instellingen → Delen → Verbindingen** voor dat **Tv en mediacenter** aan staat (dit staat standaard aan).
+1. Zorg er in **Instellingen → Delen → Verbindingen** voor dat **Tv en mediacentrum** aan staat (dit staat standaard aan).
 2. Tik op het Delen-scherm op **Start**.
 3. Open op je tv de ingebouwde mediaspeler of mediaserver-app (die kan Media Player, SmartShare, AllShare of iets vergelijkbaars heten).
 4. Je apparaat verschijnt in de lijst met mediaservers onder zijn naam (bijvoorbeeld "Speedy-Hare"). Selecteer het.
@@ -89,7 +89,7 @@ SMB is een netwerkschijf voor Mac, Windows en Linux, gebouwd op het bestanden de
 
 SMB is de enige Everdisk-verbinding die versleuteld kan worden. Om elke overdracht te beschermen met **SMB3-versleuteling (AES)**:
 
-1. Stel in **Instellingen → Delen → Toegang** een **Login** en **Wachtwoord** in - versleutelde verbindingen kunnen niet anoniem zijn.
+1. Stel in **Instellingen → Delen → Toegang** een **Inlognaam** en **Wachtwoord** in - versleutelde verbindingen kunnen niet anoniem zijn.
 2. Zet in **Instellingen → Delen** de optie **SMB-versleuteling vereisen** aan.
 3. **Stop en Start** het delen opnieuw zodat de wijziging van kracht wordt.
 

@@ -28,18 +28,18 @@ I formati audio più popolari sono supportati: mpeg, aifc, 3gp, avi, aif, latm, 
 
 ## Controlli di Riproduzione
 
-Nella parte inferiore della schermata del lettore troverai i controlli di riproduzione. Questi includono pulsanti come "Riproduci", "Pausa", "Brano Successivo" e "Brano Precedente". Ci sono anche alcuni controlli nascosti per impostazione predefinita come "30 sec Successivi" e "30 sec Precedenti", che possono essere abilitati nelle impostazioni dell'app. Per l'avanzamento rapido o il riavvolgimento, usa un gesto tocca e tieni premuto con i pulsanti Brano Successivo/Precedente. Quando vuoi passare a una parte specifica del brano, utilizza il cursore di riproduzione.
+Nella parte inferiore della schermata del lettore troverai i controlli di riproduzione. Questi includono pulsanti come "Riproduci", "Pausa", "Traccia successiva" e "Traccia precedente". Ci sono anche alcuni controlli nascosti per impostazione predefinita come "Saltare in avanti nel tempo" e "Saltare indietro nel tempo", che possono essere abilitati nelle impostazioni dell'app. Per l'avanzamento rapido o il riavvolgimento, usa un gesto tocca e tieni premuto con i pulsanti Traccia successiva/Traccia precedente. Quando vuoi passare a una parte specifica del brano, utilizza il cursore di riproduzione.
 
 ## Ripeti e Mescola
 
 Quando vuoi cambiare la modalità di ripetizione, un semplice tocco sul pulsante di ripetizione farà al caso tuo. Hai diverse opzioni:
 
-- "Ripeti Tutto" – per ripetere in loop tutti i brani nella tua coda del lettore.
-- "Ripeti Uno" – per ripetere solo il brano corrente.
-- "Ferma Ripetizione" – per mettere in pausa la riproduzione quando il brano corrente finisce.
-- "Nessuna Ripetizione" – per far riprodurre la coda senza ripetere.
+- "Ripetere: Tutti" – per ripetere in loop tutti i brani nella tua coda del lettore.
+- "Ripetere: Uno" – per ripetere solo il brano corrente.
+- "Ripetere: Fermare" – per mettere in pausa la riproduzione quando il brano corrente finisce.
+- "Ripetere: Disattivato" – per far riprodurre la coda senza ripetere.
 
-Se sei dell'umore giusto per un po' di casualità, l'opzione "Mescola" è quella che fa per te. Mescola l'ordine dei brani nella coda, offrendoti un'esperienza di ascolto fresca ogni volta. Puoi facilmente alternare tra "Mescola disattivato" e "Mescola attivato".
+Se sei dell'umore giusto per un po' di casualità, l'opzione "Riproduzione casuale" è quella che fa per te. Mescola l'ordine dei brani nella coda, offrendoti un'esperienza di ascolto fresca ogni volta. Puoi facilmente alternare tra "Riproduzione casuale: Disattivato" e "Riproduzione casuale: Attivato".
 
 ## Controllo Volume
 
@@ -60,13 +60,13 @@ Per chi usa Google Cast, troverai l'icona Google Cast nella parte inferiore dell
 
 D'altra parte, se preferisci AirPlay, cerca il pulsante AirPlay nella parte inferiore della schermata del lettore audio o nella schermata Impostazioni Audio, a cui puoi accedere toccando il pulsante del volume nella parte inferiore della schermata. Un rapido tocco ti permette di scegliere il dispositivo disponibile a cui desideri fare lo streaming del tuo contenuto audio. L'applicazione supporta anche la tecnologia AirPlay2, consentendoti di condividere contenuti audio su più dispositivi AirPlay contemporaneamente.
 
-## Equalizzatore Audio
+## Equalizzatore audio
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Equalizzatore Audio a 10 Bande" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic è dotato di un equalizzatore a 10 bande, completo di preset in stile iPod, un preamplificatore e impostazioni manuali dell'equalizzatore. Per attivare l'equalizzatore, tocca semplicemente il pulsante "Equalizzatore" nella barra degli strumenti inferiore e attiva il controllo dell'interruttore nell'angolo in alto a destra. Puoi selezionare da una serie di preset dell'equalizzatore predefiniti come "Acustico", "Bass Booster", "Classico" e altro ancora. Se sei un appassionato di audio, apprezzerai la possibilità di regolare con precisione ogni banda di frequenza usando i cursori. Puoi creare e salvare i tuoi preset dell'equalizzatore audio. Se un brano non è abbastanza forte, puoi anche regolare il guadagno del preamplificatore. Abbiamo istruzioni più dettagliate su come usare l'equalizzatore [qui](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic è dotato di un equalizzatore a 10 bande, completo di preset in stile iPod, un preamplificatore e impostazioni manuali dell'equalizzatore. Per attivare l'equalizzatore, tocca semplicemente il pulsante "Equalizzatore audio" nella barra degli strumenti inferiore e attiva il controllo dell'interruttore nell'angolo in alto a destra. Puoi selezionare da una serie di preset dell'equalizzatore predefiniti come "Acoustic", "Bass Booster", "Classical" e altro ancora. Se sei un appassionato di audio, apprezzerai la possibilità di regolare con precisione ogni banda di frequenza usando i cursori. Puoi creare e salvare i tuoi preset dell'equalizzatore audio. Se un brano non è abbastanza forte, puoi anche regolare il guadagno del preamplificatore. Abbiamo istruzioni più dettagliate su come usare l'equalizzatore [qui](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Barra degli Strumenti Modalità Lettore
 
@@ -77,7 +77,7 @@ Evermusic è dotato di un equalizzatore a 10 bande, completo di preset in stile 
 Per alcuni stili di schermata del lettore troverai una barra degli strumenti modalità lettore nella parte superiore della schermata del lettore, appena sotto la barra di navigazione. Questa pratica barra degli strumenti contiene tre pulsanti.
 
 - "Cerca" – Ideale per trovare rapidamente un brano specifico nella tua coda del lettore.
-- "Controllo velocità di riproduzione" – Regola la tua velocità di riproduzione da 0,02x a 3,00x. Perfetto per chi ama gli audiolibri e le lezioni. Per tornare alle impostazioni di velocità predefinite, tocca semplicemente la velocità "Normale".
+- "Controllo velocità di riproduzione" – Regola la tua velocità di riproduzione da 0,02x a 3,00x. Perfetto per chi ama gli audiolibri e le lezioni. Per tornare alle impostazioni di velocità predefinite, tocca semplicemente "Velocità normale".
 
 ## Segnalibri Audio
 
@@ -106,8 +106,8 @@ Per visualizzare i commenti del brano e i testi incorporati, nonché i file LRC,
 1. Apri Impostazioni.
 2. Vai al Lettore Audio.
 3. Seleziona Personalizzazione.
-4. Tocca Pulsanti nella schermata principale.
-5. Abilita Commenti.
+4. Tocca Azioni sulla schermata principale.
+5. Abilita Testi.
 
 Abbiamo una guida completa su come visualizzare i testi [qui](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -119,32 +119,32 @@ Abbiamo una guida completa su come visualizzare i testi [qui](/docs/howto/how-to
 
 Ogni canzone nella tua coda del lettore audio ha un menu con altre azioni, a cui puoi accedere toccando il pulsante con i tre puntini vicino al titolo della canzone. Le azioni disponibili sono:
 
-- **Riproduci successivo**: Aggiunge la canzone in cima alla coda del lettore.
-- **Aggiungi alla playlist**: Aggiunge la canzone a una playlist, con la possibilità di creare una nuova playlist.
-- **Aggiungi ai preferiti**: Contrassegna la canzone come preferita per un accesso rapido.
-- **Scaricare**: Salva la canzone nei file locali, apparendo nella scheda 'File Locali' e nella sezione 'Musica Offline'.
+- **Riprodurre dopo**: Aggiunge la canzone in cima alla coda del lettore.
+- **Aggiungere alla playlist**: Aggiunge la canzone a una playlist, con la possibilità di creare una nuova playlist.
+- **Aggiungere ai preferiti**: Contrassegna la canzone come preferita per un accesso rapido.
+- **Scaricare**: Salva la canzone nei file locali, apparendo nella scheda 'File Locali' e nella sezione 'File locali' della libreria.
 - **Modificare i tag audio**: Apre l'editor di tag audio integrato per correggere i metadati mancanti, modificando la canzone sul tuo storage.
-- **Mostra nella cartella**: Rivela la cartella in cui è memorizzato il file audio.
+- **Mostrare nella cartella**: Rivela la cartella in cui è memorizzato il file audio.
 - **Mostra nel Finder**: Per i file importati dal Mac, questa azione rivela la cartella in cui si trova il file audio sul Mac.
-- **Apri in**: Esporta il file audio in un'altra app.
-- **Elimina dalla coda**: Rimuove la canzone selezionata dalla coda del lettore audio.
-- **Elimina dal servizio cloud**: Elimina la canzone sia dalla libreria musicale sia dallo storage cloud (si prega di notare che questa azione è irreversibile).
-- **Elimina dai file locali**: Elimina la canzone sia dalla libreria musicale sia dallo storage locale (si prega di notare che questa azione è irreversibile).
-- **Elimina dalla libreria musicale**: Elimina la canzone dalla tua libreria musicale, mantenendo il file nello storage.
+- **Aprire in**: Esporta il file audio in un'altra app.
+- **Eliminare dalla coda**: Rimuove la canzone selezionata dalla coda del lettore audio.
+- **Eliminare dallo spazio di archiviazione cloud**: Elimina la canzone sia dalla libreria musicale sia dallo storage cloud (si prega di notare che questa azione è irreversibile).
+- **Eliminare dai file locali**: Elimina la canzone sia dalla libreria musicale sia dallo storage locale (si prega di notare che questa azione è irreversibile).
+- **Eliminare dalla libreria**: Elimina la canzone dalla tua libreria musicale, mantenendo il file nello storage.
 
 ## Azioni Aggiuntive del Lettore
 
 Tocca il pulsante altre azioni "..." sul lato sinistro del titolo della canzone attualmente in riproduzione per vedere le azioni aggiuntive.
 
-- **Continua Riproduzione**: Riprendi da dove ti eri interrotto, inclusa la coda e la posizione multimediale. È particolarmente utile per gli audiolibri e può essere attivata nelle impostazioni dell'app.
+- **Continuare la riproduzione**: Riprendi da dove ti eri interrotto, inclusa la coda e la posizione multimediale. È particolarmente utile per gli audiolibri e può essere attivata nelle impostazioni dell'app.
 - **Cerca**: Trova rapidamente un brano specifico nella tua coda del lettore audio.
 - **Segnalibri**: Visualizza l'elenco dei segnalibri audio creati.
-- **Commenti**: Visualizza i commenti del brano e i testi incorporati, nonché i file LRC.
+- **Testi**: Visualizza i commenti del brano e i testi incorporati, nonché i file LRC.
 - **Velocità**: Regola la velocità di riproduzione a tuo piacimento.
 - **Recenti**: Accedi a un elenco di canzoni riprodotte di recente.
 - **Preferiti**: Guarda la tua raccolta di canzoni preferite.
-- **Equalizzatore Audio**: Attiva l'equalizzatore audio.
-- **Timer di Spegnimento**: Imposta un timer per arrestare la riproduzione dopo un intervallo specificato. Ottimo per quei momenti in cui vuoi addormentarti con la tua musica.
+- **Equalizzatore audio**: Attiva l'equalizzatore audio.
+- **Timer di sospensione**: Imposta un timer per arrestare la riproduzione dopo un intervallo specificato. Ottimo per quei momenti in cui vuoi addormentarti con la tua musica.
 - **Salva Coda in Playlist**: Ti permette di salvare la coda del lettore audio corrente in una playlist.
 - **Elimina Coda**: Svuota la coda del lettore e ferma la riproduzione.
 - **Impostazioni**: Accedi alle impostazioni del lettore audio.
@@ -189,28 +189,28 @@ Contiene le impostazioni generali del lettore audio per la coda di riproduzione,
 **Opzioni disponibili:**
 
 - **Modalità di ripetizione**: cambia la modalità di ripetizione per specificare il comportamento del lettore audio quando il brano termina la riproduzione. Hai diverse opzioni:  
-  - "Ripeti Tutto" – per ripetere in loop tutti i brani nella tua coda del lettore.  
-  - "Ripeti Uno" – per ripetere solo il brano corrente.  
-  - "Ferma Ripetizione" – per mettere in pausa la riproduzione quando il brano corrente finisce.  
-  - "Nessuna Ripetizione" – per far riprodurre la coda senza ripetere.
+  - "Ripetere: Tutti" – per ripetere in loop tutti i brani nella tua coda del lettore.  
+  - "Ripetere: Uno" – per ripetere solo il brano corrente.  
+  - "Ripetere: Fermare" – per mettere in pausa la riproduzione quando il brano corrente finisce.  
+  - "Ripetere: Disattivato" – per far riprodurre la coda senza ripetere.
 
-- **Modalità mescola**: cambia l'ordine dei brani in modo casuale. Questa azione modifica l'ordine dei brani nella coda e i brani vengono riprodotti uno per uno nel nuovo ordine. Valori disponibili: "Mescola disattivato", "Mescola attivato".
+- **Modalità mescola**: cambia l'ordine dei brani in modo casuale. Questa azione modifica l'ordine dei brani nella coda e i brani vengono riprodotti uno per uno nel nuovo ordine. Valori disponibili: "Riproduzione casuale: Disattivato", "Riproduzione casuale: Attivato".
 
-- **Processore audio**: Valori possibili: AVFoundation e CoreAudio. Per impostazione predefinita, viene utilizzato il processore audio AVFoundation. Tuttavia, a causa di un problema noto con il processore audio AVFoundation nelle versioni iOS da 17.0 a 17.6, la funzione di riproduzione crossfade e l'equalizzatore audio non possono essere usati contemporaneamente. Per godere sia della riproduzione crossfade che dell'equalizzatore audio su iOS 17.0-17.6, passa al processore audio CoreAudio.
+- **Motore di riproduzione**: Valori possibili: Standard (AVFoundation) ed Effetti sonori (CoreAudio). Per impostazione predefinita, viene utilizzato il motore di riproduzione Standard. La riproduzione con dissolvenza incrociata, l'audio spaziale e l'algoritmo di intonazione audio funzionano solo con Standard; la riproduzione senza pause, gli effetti audio, la correzione dell'intonazione, la frequenza di campionamento e il numero di canali di uscita audio funzionano solo con Effetti sonori. Quando attivi la dissolvenza incrociata o la riproduzione senza pause, l'app passa al motore che la supporta. L'equalizzatore audio funziona con entrambi i motori, ma su iPhone e iPad con iOS 17.0-17.6 non può essere usato insieme alla dissolvenza incrociata a causa di un problema noto di iOS.
 
-- **Frequenza di campionamento dell'uscita audio**: Permette di impostare la frequenza di campionamento dell'uscita audio da 8 KHz a 384 KHz. Questa funzione è disponibile se è selezionato il processore audio CoreAudio.
+- **Frequenza di campionamento dell'uscita audio**: Permette di impostare la frequenza di campionamento dell'uscita audio da 8 KHz a 384 KHz. Questa funzione è disponibile se è selezionato il motore di riproduzione Effetti sonori.
 
-- **Numero di canali di uscita audio**: Permette di impostare il numero di canali di uscita audio. I valori possibili sono MONO e STEREO. Questa funzione è disponibile se è selezionato il processore audio CoreAudio.
+- **Numero di canali di uscita audio**: Permette di impostare il numero di canali di uscita audio. I valori possibili sono MONO e STEREO. Questa funzione è disponibile se è selezionato il motore di riproduzione Effetti sonori.
 
 - **Algoritmo di intonazione audio**: Permette di impostare l'algoritmo di intonazione audio che verrà applicato per la correzione dell'intonazione. I valori disponibili sono 'Dominio Temporale', 'Spettrale' e 'Varispeed'. Utile se devi aumentare la velocità di riproduzione.
 
-- **Audio spaziale**: L'audio spaziale utilizza metodi psicoacustici per creare un'esperienza audio più immersiva. I valori possibili sono: Disattivato, Mono e Stereo, Multicanale, Mono Stereo Multicanale.
+- **Audio spaziale**: L'audio spaziale utilizza metodi psicoacustici per creare un'esperienza audio più immersiva. I valori possibili sono: Disattivato, Mono e Stereo, Multicanale, Mono, stereo e multicanale.
 
 - **Modalità di uscita audio**: (disponibile solo su iOS) permette di impostare la modalità mista di uscita audio in modo che l'audio di questa applicazione si mescoli con altre applicazioni. [Istruzioni disponibili qui].
 
-- **Salva posizione di riproduzione**: assicura che l'applicazione salvi e ripristini la posizione di riproduzione per i brani nella tua libreria musicale.
+- **Salvare la posizione di riproduzione**: assicura che l'applicazione salvi e ripristini la posizione di riproduzione per i brani nella tua libreria musicale.
 
-- **Salva stato del lettore audio**: salva lo stato del lettore audio prima di chiudere l'applicazione.
+- **Salvare la coda di riproduzione**: salva la coda di riproduzione prima di chiudere l'applicazione.
 
 Una volta abilitati entrambe queste funzioni, apri qualsiasi cartella, album, artista o genere in Evermusic. Vedrai un pulsante 'Continua Riproduzione' nella parte superiore della schermata. Tocca per riprendere.
 
@@ -218,21 +218,21 @@ Una volta abilitati entrambe queste funzioni, apri qualsiasi cartella, album, ar
 
 Permette di personalizzare l'aspetto della schermata del lettore audio e configurare i controlli del tempo di salto.
 
-- **Stile Schermata Lettore Audio**: Scegli la posizione dei componenti nella schermata principale del lettore audio.
+- **Stile della schermata del lettore audio**: Scegli la posizione dei componenti nella schermata principale del lettore audio.
 - **Stile Scorrimento Copertine Album**: Seleziona lo stile di scorrimento delle copertine degli album preferito.
 - **Elementi Aggiuntivi**: Abilita 'Info Formato Audio' e 'Cursore Volume Audio' per visualizzarli nella schermata del lettore audio.
-- **Azioni Schermata Principale**: Scegli i pulsanti visibili come Ripeti, Mescola, Timer di Spegnimento, Chromecast, AirPlay, Segnalibri, Velocità, Testi, ecc.
-- **Controlli di Riproduzione nella Schermata di Blocco**: Abilita Salta Tempo, Aggiungi Segnalibro, Aggiungi ai Preferiti e altri controlli nella schermata di blocco.
+- **Azioni sulla schermata principale**: Scegli i pulsanti visibili come Ripeti, Mescola, Timer di Spegnimento, Chromecast, AirPlay, Segnalibri, Velocità, Testi, ecc.
+- **Controlli di riproduzione sulla schermata di blocco**: Abilita Salta Tempo, Aggiungi Segnalibro, Aggiungi ai Preferiti e altri controlli nella schermata di blocco.
 - **Pulsanti Salta Tempo**: Seleziona l'intervallo di tempo per i pulsanti di salto.
 
 ### Caricamento File
 
 - **Tipo di rete**: Scegli tra Wi-Fi o Wi-Fi e Dati Cellulari.
-- **Tempo di precaricamento**: Imposta l'intervallo di buffering.
+- **Tempo di pre-caricamento**: Imposta l'intervallo di buffering.
 - **Usa URL diretto**: Abilita lo streaming diretto se supportato.
-- **Ottimizza caricamento brani**: Migliora la stabilità per il processore audio AVFoundation.
+- **Ottimizzare il caricamento dei file**: Migliora la stabilità per il motore di riproduzione Standard.
 
-### Equalizzatore Audio
+### Equalizzatore audio
 
 Cambia la configurazione e i preset per l'equalizzatore audio. Puoi leggere di più [qui](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -242,11 +242,11 @@ Permette di regolare la velocità di riproduzione del lettore audio. Se hai biso
 
 ### Riproduzione crossfade
 
-Il crossfade consente ai brani di scorrere senza interruzioni in un mix continuo. Il brano successivo inizia a riprodursi alcuni secondi prima che quello corrente finisca. Si prega di notare che il crossfade non è disponibile per AirPlay e Google Chromecast. In questa schermata, puoi selezionare la durata in cui il brano corrente e il brano successivo vengono riprodotti contemporaneamente. Se riscontri problemi con la riproduzione crossfade e l'equalizzatore audio contemporaneamente, considera di cambiare il processore audio come descritto sopra.
+Il crossfade consente ai brani di scorrere senza interruzioni in un mix continuo. Il brano successivo inizia a riprodursi alcuni secondi prima che quello corrente finisca. Si prega di notare che il crossfade non è disponibile per AirPlay e Google Chromecast. In questa schermata, puoi selezionare la durata in cui il brano corrente e il brano successivo vengono riprodotti contemporaneamente. La dissolvenza incrociata funziona solo con il motore di riproduzione Standard e su iOS 17.0-17.6 non può essere usata insieme all'equalizzatore audio.
 
 ### Riproduzione gapless
 
-La riproduzione gapless garantisce che i brani vengano riprodotti senza interruzioni o silenzi nel mezzo. È perfetta per generi come la musica classica, le registrazioni dal vivo e gli album concept. Se hai problemi con la riproduzione gapless, considera di cambiare il processore audio come descritto sopra.
+La riproduzione gapless garantisce che i brani vengano riprodotti senza interruzioni o silenzi nel mezzo. È perfetta per generi come la musica classica, le registrazioni dal vivo e gli album concept. La riproduzione senza pause funziona solo con il motore di riproduzione Effetti sonori; attivandola, il motore passa a Effetti sonori e la dissolvenza incrociata viene disattivata.
 
 ### Cache di Riproduzione
 

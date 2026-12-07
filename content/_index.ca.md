@@ -2,7 +2,7 @@
 date: '2025-06-12T17:00:00+00:00'
 title: 'Inici'
 layout: hextra-home
-description: "Explora les aplicacions d'Everappz per a iPhone i Mac: reprodueix FLAC, DSD, APE i ALAC, transmet des d'emmagatzematge al núvol o NAS, descarrega música i vídeos, edita etiquetes i personalitza la reproducció amb eines d'equalitzador i llistes de reproducció."
+description: "Exploreu les aplicacions d'Everappz per a iPhone i Mac: reproduïu FLAC, DSD, APE i ALAC, transmeteu des d'emmagatzematge al núvol o NAS, descarregueu música i vídeos, editeu etiquetes i personalitzeu la reproducció amb eines d'equalitzador i llistes de reproducció."
 keywords: [
   "reproductor FLAC iPhone", "reproductor d'àudio DSD iOS", "reproductor ALAC Mac", "reproductor de música sense connexió iPhone",
   "aplicació d'àudio d'alta resolució iOS", "reproductor de música sense pèrdua", "reproduir música des de NAS", "reproductor de música al núvol",
@@ -39,8 +39,8 @@ headless: false
 {{< hextra/feature-grid >}}
 
   {{< ls-glass-feature-card
-    title="Creat per a tu. Millorat per tu."
-    subtitle=`Llegim totes les ressenyes i utilitzem els teus comentaris per millorar cada actualització.`
+    title="Creat per a vosaltres. Millorat per vosaltres."
+    subtitle=`Llegim totes les ressenyes i utilitzem els vostres comentaris per millorar cada actualització.`
     icon="code"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
@@ -54,7 +54,7 @@ headless: false
 
   {{< ls-glass-feature-card
     title="Privadesa. Accessibilitat. Simplicitat."
-    subtitle=`Fàcils d'usar, totalment accessibles i creades pensant en la teva privadesa.`
+    subtitle=`Fàcils d'usar, totalment accessibles i creades pensant en la vostra privadesa.`
     icon="shield-check"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}
@@ -108,7 +108,7 @@ Els nostres productes
 <div class="hx:mt-6"></div>
 
 {{< ls-section-headline >}}
-Subscriu-te
+Subscriviu-vos
 {{< /ls-section-headline >}}
 
 <div class="hx:mt-6"></div>
@@ -116,9 +116,9 @@ Subscriu-te
 <div class="hx:w-full hx:text-center">
 
 {{< ls-hero-paragraph >}}
-Uneix-te a les persones que reben les últimes notícies i ofertes exclusives de l'equip d'Everappz.  
-No oblidis seguir-nos a les xarxes socials per estar al dia de les últimes notícies i actualitzacions de l'aplicació.  
-En subscriure't, acceptes la nostra [Privacy Policy](/legal/privacy-policy) i els [Terms and Conditions](/legal/terms-and-conditions/).
+Uniu-vos a les persones que reben les últimes notícies i ofertes exclusives de l'equip d'Everappz.  
+No oblideu seguir-nos a les xarxes socials per estar al dia de les últimes notícies i actualitzacions de l'aplicació.  
+En subscriure-us, accepteu la nostra [Privacy Policy](/legal/privacy-policy) i els [Terms and Conditions](/legal/terms-and-conditions/).
 {{< /ls-hero-paragraph >}}
 
 </div>
@@ -141,7 +141,7 @@ novalidate
 <!-- style from shortcodes/card -->
 <input
   type="email"
-  placeholder="Introdueix el correu electrònic"
+  placeholder="Introduïu el correu electrònic"
   value=""
   name="EMAIL"
   id="mce-EMAIL"
@@ -165,7 +165,7 @@ style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="
 <!-- style from hextra/hero-button -->
 <button type="submit"
 class="not-prose hx:font-bold hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-flex hx:items-center hx:gap-2 hx:bg-primary-600 hx:hover:bg-primary-700 hx:focus:outline-hidden hx:focus:ring-4 hx:focus:ring-primary-300 hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:dark:focus:ring-primary-800 hx:transition-all hx:ease-in hx:duration-200" 
-style="outline: none; box-shadow: none;">Subscriu-te</button>
+style="outline: none; box-shadow: none;">Subscriviu-vos</button>
 
 {{< /ls-rawhtml >}}
 

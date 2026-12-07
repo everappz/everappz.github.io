@@ -28,42 +28,42 @@ Crossfade eliminiert Stille zwischen Titeln, indem das Ende eines Songs in den A
 - DJ-Style-Playlists
 - Durchgehende Hintergrundmusik
 
-Sie können die Crossfade-Dauer von **3 bis 15 Sekunden** einstellen oder es vollständig deaktivieren.
+Du kannst die Crossfade-Dauer von **3 bis 15 Sekunden** einstellen oder es vollständig deaktivieren.
 
-`Settings → Audio Player → Crossfade Playback`
+`Einstellungen → Audioplayer → Wiedergabe mit Überblendung`
 
 ### Neu gestaltete Musikbibliothek
 
 Die Musikbibliotheks-Oberfläche wurde für Geschwindigkeit und Übersichtlichkeit neu aufgebaut:
 
-- Durchsuchen Sie Songs, Künstler und Alben in einem übersichtlicheren Layout
-- Tippen Sie auf die **Synchronisierung**-Schaltfläche, um nach dem Hochladen neuer Titel in Cloud-Speicher zu aktualisieren
+- Durchsuche Songs, Künstler und Alben in einem übersichtlicheren Layout
+- Tippe auf die **Synchronisierung**-Schaltfläche, um nach dem Hochladen neuer Titel in Cloud-Speicher zu aktualisieren
 - Sortierung nach Name, Größe, Titelnummer, Album oder Künstler
-- Passen Sie die **Metadaten-Scan-Geschwindigkeit** an, um Leistung und Akkulaufzeit auszugleichen
+- Passe die **Metadaten-Scan-Geschwindigkeit** an, um Leistung und Akkulaufzeit auszugleichen
 
-`Settings → Music Library → Metadata Reading`
+`Einstellungen → Bibliothek → Metadatenscan`
 
 ### Musikbibliothek-Backup und -Wiederherstellung
 
-Schützen Sie Ihre Musikdaten mit Ein-Tipp-Backup:
+Schütze deine Musikdaten mit Ein-Tipp-Backup:
 
 - Sichert Playlists, Song-Metadaten, Albumcover und App-Einstellungen
-- Speichert eine einzelne Archivdatei in Ihrem verbundenen Cloud-Speicher
-- Stellen Sie alles mit einem Tippen auf jedem Gerät wieder her
+- Speichert eine einzelne Archivdatei in deinem verbundenen Cloud-Speicher
+- Stelle alles mit einem Tippen auf jedem Gerät wieder her
 
-`Settings → Backup & Restore`
+`Einstellungen → Sichern und Wiederherstellen`
 
 ### Verbesserte Audioplayer-Warteschlange
 
 Neue Warteschlangen-Steuerung bietet mehr Flexibilität:
 
-- **Als Nächstes abspielen** — einen Song direkt nach dem aktuellen Titel einfügen
-- **Später abspielen** — Songs ans Ende der Warteschlange hinzufügen
+- **Als Nächstes wiedergeben** — einen Song direkt nach dem aktuellen Titel einfügen
+- **Später wiedergeben** — Songs ans Ende der Warteschlange hinzufügen
 - Titel mit einfachen Gesten neu anordnen oder entfernen
 
 ### iPod-Bibliotheksintegration
 
-Durchsuchen Sie Ihre iPod-Bibliothek direkt vom Evermusic-Startbildschirm. Sie können iPod-Titel zu Ihrer Wiedergabe-Warteschlange hinzufügen oder sie in den Dateibereich der App kopieren.
+Durchsuche deine iPod-Bibliothek direkt vom Evermusic-Startbildschirm. Du kannst iPod-Titel zu deiner Wiedergabe-Warteschlange hinzufügen oder sie in den Dateibereich der App kopieren.
 
 Verfügbare Kategorien:
 
@@ -74,35 +74,35 @@ Verfügbare Kategorien:
 
 ### Cloud-Konto-Bearbeitung
 
-Bearbeiten Sie Anmeldedaten für jeden verbundenen Cloud-Dienst, ohne das Konto zu entfernen und erneut hinzuzufügen. Das spart Zeit, wenn sich Passwörter ändern oder Token ablaufen.
+Bearbeite Anmeldedaten für jeden verbundenen Cloud-Dienst, ohne das Konto zu entfernen und erneut hinzuzufügen. Das spart Zeit, wenn sich Passwörter ändern oder Token ablaufen.
 
 ### Verbesserter Tag-Editor
 
-Der **Audio-Tag-Editor** verarbeitet Metadaten-Korrekturen jetzt zuverlässiger:
+Der **Audio-Tags-Editor** verarbeitet Metadaten-Korrekturen jetzt zuverlässiger:
 
-- Verwenden Sie die **Identifizieren**-Aktion, um Dateinamen zu scannen und ID3-Tags automatisch zu aktualisieren
-- Korrigieren Sie fehlerhafte Metadaten oder fügen Sie fehlende Album-Informationen in großen Mengen hinzu
+- Verwende die Aktion **Automatische Suche nach Audiotags**, um Dateinamen zu scannen und ID3-Tags automatisch zu aktualisieren
+- Korrigiere fehlerhafte Metadaten oder füge fehlende Album-Informationen in großen Mengen hinzu
 
-[Laden Sie Evermusic aus dem App Store herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) und probieren Sie diese Funktionen noch heute aus.
+[Lade Evermusic aus dem App Store herunter](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) und probiere diese Funktionen noch heute aus.
 
 ---
 
 ## Häufig gestellte Fragen
 
 {{% ls-details title="Was ist Crossfade-Wiedergabe in Evermusic?" closed="true" %}}
-Crossfade-Wiedergabe blendet das Ende eines Titels in den Anfang des nächsten über und schafft nahtlose Übergänge. Sie können die Dauer zwischen 3 und 15 Sekunden unter Settings → Audio Player → Crossfade Playback einstellen.
+Crossfade-Wiedergabe blendet das Ende eines Titels in den Anfang des nächsten über und schafft nahtlose Übergänge. Du kannst die Dauer zwischen 3 und 15 Sekunden unter Einstellungen → Audioplayer → Wiedergabe mit Überblendung einstellen.
 {{% /ls-details %}}
 
 {{% ls-details title="Kann ich meine Evermusic-Playlists in Cloud-Speicher sichern?" closed="true" %}}
-Ja. Evermusic 3.1 ermöglicht die Sicherung Ihrer gesamten Bibliothek — einschließlich Playlists, Metadaten, Albumcover und Einstellungen — in jedem verbundenen Cloud-Dienst als einzelne Datei.
+Ja. Evermusic 3.1 ermöglicht die Sicherung deiner gesamten Bibliothek — einschließlich Playlists, Metadaten, Albumcover und Einstellungen — in jedem verbundenen Cloud-Dienst als einzelne Datei.
 {{% /ls-details %}}
 
 {{% ls-details title="Unterstützt Evermusic das Browsen der iPod-Bibliothek?" closed="true" %}}
-Ja. Sie können Ihre iPod-Bibliothek nach Playlists, Alben, Künstlern und Genres direkt vom Evermusic-Startbildschirm aus durchsuchen und Titel zu Ihrer Warteschlange hinzufügen.
+Ja. Du kannst deine iPod-Bibliothek nach Playlists, Alben, Künstlern und Genres direkt vom Evermusic-Startbildschirm aus durchsuchen und Titel zu deiner Warteschlange hinzufügen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wie korrigiere ich falsche Song-Tags in Evermusic?" closed="true" %}}
-Verwenden Sie den integrierten Tag-Editor und tippen Sie auf die Identifizieren-Aktion. Evermusic scannt Ihre Dateinamen und aktualisiert die ID3-Tags automatisch mit korrigierten Metadaten.
+Verwende den integrierten Tag-Editor und tippe auf die Aktion Automatische Suche nach Audiotags. Evermusic scannt deine Dateinamen und aktualisiert die ID3-Tags automatisch mit korrigierten Metadaten.
 {{% /ls-details %}}
 
 {{% ls-details title="Welche Cloud-Dienste unterstützt Evermusic?" closed="true" %}}

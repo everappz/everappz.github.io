@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**Kort oppsummert:** Evermusic inneholder seks sanntids lydeffekter — **Volumnormalisering, Compressor, Reverb, Crossfeed, Delay og Distortion**. Åpne dem fra spillerens **⋯ (Mer)-meny > Lydeffekter**, eller fra **Innstillinger > Lydspiller > Lydeffekter**. Trykk på en effekt, slå bryteren **PÅ** (øverst til høyre), velg en **forhåndsinnstilling**, og eventuelt åpne **Avansert modus** for å finjustere glidebryterne. Hver effekt fungerer uavhengig og brukes i sanntid på alt du spiller — lokale filer, skystrømmer og internettradio — uten omkoding.
+**Kort oppsummert:** Evermusic inneholder seks sanntids lydeffekter — **Volumnormalisering, Compressor, Reverb, Crossfeed, Delay og Distortion**. Åpne dem fra spillerens **⋯ (Mer)-meny > Lydeffekter**, eller fra **Innstillinger > Lydavspiller > Lydeffekter**. Trykk på en effekt, slå bryteren **PÅ** (øverst til høyre), velg en **forhåndsinnstilling**, og eventuelt åpne **Avansert modus** for å finjustere glidebryterne. Hver effekt fungerer uavhengig og brukes i sanntid på alt du spiller — lokale filer, skystrømmer og internettradio — uten omkoding.
 
 ## Hva er lydeffektene i Evermusic?
 
@@ -39,7 +39,7 @@ Det er to måter å komme til Lydeffekter-skjermen på.
 **Fra Innstillinger:**
 
 1. Gå til fanen **Innstillinger**.
-2. Trykk på **Lydspiller**.
+2. Trykk på **Lydavspiller**.
 3. Trykk på **Lydeffekter**.
 
 Uansett havner du på **Lydeffekter**-listen, som viser alle seks effektene i denne rekkefølgen: **Volumnormalisering, Compressor, Reverb, Crossfeed, Delay, Distortion**. Trykk på hvilken som helst for å åpne editoren.
@@ -59,72 +59,72 @@ Endringer lagres automatisk. Nedenfor er hva hver effekt gjør og hvordan du set
 
 **Hva den gjør:** Noen sanger er mastret høyere enn andre, så du strekker deg stadig etter volumet. Volumnormalisering måler hvert spors faktiske opplevde lydstyrke og jevner den forsiktig mot et konsistent mål, slik at alt spilles av på omtrent samme volum. Den bruker den kringkastingskvalitets **EBU R128**-lydstyrkestandarden (ITU-R BS.1770), fungerer i sanntid på alle kilder, og — i motsetning til ReplayGain — trenger den **ingen lydstyrke-tagger i filene dine** og endrer aldri lyden.
 
-**Forhåndsinnstillinger:** Lett, Standard, Sterk og Natt.
+**Forhåndsinnstillinger:** Light, Standard, Strong og Night.
 
 **Avanserte kontroller:**
 
-- **Mållydstyrke** — lydstyrken hvert spor jevnes mot, vist i LUFS. Høyere (for eksempel −14 LUFS) gjør at alt spilles høyere totalt sett; lavere (−23 LUFS) er stillere og roligere.
-- **Maks forsterkning** — begrenser hvor mye et stille spor kan forsterkes, i dB. Høyere verdier bringer myke opptak nærmere målet.
+- **Target loudness** — lydstyrken hvert spor jevnes mot, vist i LUFS. Høyere (for eksempel −14 LUFS) gjør at alt spilles høyere totalt sett; lavere (−23 LUFS) er stillere og roligere.
+- **Max boost** — begrenser hvor mye et stille spor kan forsterkes, i dB. Høyere verdier bringer myke opptak nærmere målet.
 
-**Slik bruker du den:** Slå den på og velg **Standard** for strømmestil-lydstyrke, eller **Natt** for konsistent, stille lytting sent på kvelden. Flott for stokkede spillelister som blander gamle og nye opptak.
+**Slik bruker du den:** Slå den på og velg **Standard** for strømmestil-lydstyrke, eller **Night** for konsistent, stille lytting sent på kvelden. Flott for stokkede spillelister som blander gamle og nye opptak.
 
 ## Compressor
 
 **Hva den gjør:** Innenfor én sang kan stille partier være for svake og høye partier for høye. Compressor trekker dem nærmere hverandre slik at hele sporet er lett å høre — i bilen, på løpetur, eller hvor som helst det er støyende. Det er en fullverdig dynamikkprosessor bygget på Apples `AUDynamicsProcessor`.
 
-**Forhåndsinnstillinger:** Transparent, Myk, Standard, Kraftig, Tale / Podkast, Gamle opptak, Sen kveld, Filmdialog, Strømmematch og Maksimal lydstyrke.
+**Forhåndsinnstillinger:** Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match og Maximum Loudness.
 
 **Avanserte kontroller (sju glidebrytere):**
 
-- **Terskel** — nivået der kompresjon starter. Lavere klemmer mer.
+- **Threshold** — nivået der kompresjon starter. Lavere klemmer mer.
 - **Headroom** — plass over terskelen før hard begrensning slår inn.
-- **Ekspansjonsforhold** — hvor kraftig svært stille lyder (som bakgrunnsstøy) trekkes ned.
-- **Ekspansjonsterskel** — nivået under hvilket den gatingen begynner.
+- **Expansion ratio** — hvor kraftig svært stille lyder (som bakgrunnsstøy) trekkes ned.
+- **Expansion threshold** — nivået under hvilket den gatingen begynner.
 - **Attack** — hvor raskt effekten reagerer på en plutselig høy topp.
 - **Release** — hvor raskt den slipper etter at det høye partiet er over.
-- **Master-gain** — endelig makeup-forsterkning som brukes etter prosessering.
+- **Master gain** — endelig makeup-forsterkning som brukes etter prosessering.
 
-**Slik bruker du den:** For det meste av lyttingen slår du den på og velger **Standard**. Velg **Tale / Podkast** eller **Filmdialog** for talt innhold, **Sen kveld** for stille lytting, eller **Maksimal lydstyrke** for det høyeste, jevneste resultatet.
+**Slik bruker du den:** For det meste av lyttingen slår du den på og velger **Standard**. Velg **Voice / Podcast** eller **Movie Dialog** for talt innhold, **Late Night** for stille lytting, eller **Maximum Loudness** for det høyeste, jevneste resultatet.
 
 ## Reverb
 
 **Hva den gjør:** Får musikk til å høres ut som om den spilles i et ekte rom, med en naturlig ekkohale — fra et intimt rom til en storslått sal eller katedral. Bygget på Apples `AVAudioUnitReverb`.
 
-**Forhåndsinnstillinger (13):** Lite rom, Middels rom, Stort rom, Middels sal, Stor sal, Plate, Middels kammer, Stort kammer, Katedral, og flere sal- og romvariasjoner.
+**Forhåndsinnstillinger (13):** Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral, og flere sal- og romvariasjoner.
 
 **Avansert kontroll:**
 
-- **Miks** — hvor mye reverb som blandes inn, fra 0 % (tørt, original lyd) til 100 % (fullt inn i det valgte rommet).
+- **Mix** — hvor mye reverb som blandes inn, fra 0 % (tørt, original lyd) til 100 % (fullt inn i det valgte rommet).
 
-**Slik bruker du den:** Slå den på, velg et rom (for eksempel **Middels sal** for en varm, romslig følelse), og hold **Miks** moderat — litt er nok. Bruk den til å tilføre luft til nærmikrofonerte eller "tørre" opptak.
+**Slik bruker du den:** Slå den på, velg et rom (for eksempel **Medium Hall** for en varm, romslig følelse), og hold **Mix** moderat — litt er nok. Bruk den til å tilføre luft til nærmikrofonerte eller "tørre" opptak.
 
 ## Crossfeed
 
 **Hva den gjør:** På hodetelefoner holder venstre og høyre kanal seg helt adskilt, noe som kan få musikk til å føles fastlåst inne i hodet ditt — spesielt på hardt panorerte eldre stereomikser. Crossfeed blander en liten, filtrert mengde av hver kanal inn i den andre, slik ørene dine naturlig hører høyttalere i et rom, så lyden føles mer naturlig og mindre slitsom ved lang lytting. Den er bygget på den velkjente **Bauer stereophonic-to-binaural (bs2b)**-algoritmen.
 
-**Forhåndsinnstillinger (6):** Subtil, Chu Moy, Sterk, Jan Meier, Høyttalerlignende og Vintage stereo.
+**Forhåndsinnstillinger (6):** Subtle, Chu Moy, Strong, Jan Meier, Speaker-like og Vintage Stereo.
 
 **Avanserte kontroller:**
 
 - **Cutoff** — der overblødningen mellom kanalene begynner å rulle av. Lavere verdier gir en varmere, mer uttalt effekt.
-- **Matenivå** — hvor mye av én kanal som blør inn i den andre. Høyere verdier høres mer høyttalerlignende ut.
+- **Feed level** — hvor mye av én kanal som blør inn i den andre. Høyere verdier høres mer høyttalerlignende ut.
 
-**Slik bruker du den:** Dette er en **hodetelefon**-effekt — la den være av for høyttalere. Slå den på og prøv **Chu Moy** eller **Jan Meier** (begge audiofile favoritter), eller **Vintage stereo** for hardt panorerte opptak fra 1960- og 1970-tallet.
+**Slik bruker du den:** Dette er en **hodetelefon**-effekt — la den være av for høyttalere. Slå den på og prøv **Chu Moy** eller **Jan Meier** (begge audiofile favoritter), eller **Vintage Stereo** for hardt panorerte opptak fra 1960- og 1970-tallet.
 
 ## Delay (Ekko)
 
 **Hva den gjør:** Gjentar lyden som et ekko i fjellene. Litt får musikk til å føles fyldigere; mer etterlater et tydelig, rytmisk ekko etter hver tone. Bygget på Apples `AVAudioUnitDelay`.
 
-**Forhåndsinnstillinger (10):** Slapback, Doubler, Kort ekko, Standard, Tape-ekko, Lyst ekko, Langt ekko, Dub, Romslig og Ambient.
+**Forhåndsinnstillinger (10):** Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious og Ambient.
 
 **Avanserte kontroller:**
 
-- **Delay-tid** — pausen mellom den originale lyden og ekkoet. Kort er et stramt slap; langt er en tydelig gjentakelse.
+- **Delay time** — pausen mellom den originale lyden og ekkoet. Kort er et stramt slap; langt er en tydelig gjentakelse.
 - **Feedback** — hvor mange ganger ekkoet gjentar seg før det forsvinner.
 - **Tone** — filtrerer lysstyrke ut av ekkoet for en varmere, tape-lignende lyd.
-- **Miks** — hvor mye ekko som blandes inn.
+- **Mix** — hvor mye ekko som blandes inn.
 
-**Slik bruker du den:** Slå den på og start med **Slapback** eller **Tape-ekko** for subtil dybde, eller **Ambient** og **Dub** for lange, romslige haler.
+**Slik bruker du den:** Slå den på og start med **Slapback** eller **Tape Echo** for subtil dybde, eller **Ambient** og **Dub** for lange, romslige haler.
 
 ## Distortion
 
@@ -135,9 +135,9 @@ Endringer lagres automatisk. Nedenfor er hva hver effekt gjør og hvordan du set
 **Avanserte kontroller:**
 
 - **Pre-gain** — hvor hardt signalet driver forvrengningen. Høyere er mer aggressivt.
-- **Miks** — hvor mye forvrengning som blandes med den rene lyden.
+- **Mix** — hvor mye forvrengning som blandes med den rene lyden.
 
-**Slik bruker du den:** Slå den på, velg en karakter-forhåndsinnstilling, og hold **Miks** lav med mindre du vil ha en kraftig ødelagt lyd. Morsom på elektroniske og eksperimentelle spor.
+**Slik bruker du den:** Slå den på, velg en karakter-forhåndsinnstilling, og hold **Mix** lav med mindre du vil ha en kraftig ødelagt lyd. Morsom på elektroniske og eksperimentelle spor.
 
 ## Hvordan effektene er bygget
 
@@ -155,7 +155,7 @@ De fungerer også sammen med Evermusics **10-bånds grafiske equalizer** og dens
 ## Tips
 
 - **Start i Enkel modus.** Velg en forhåndsinnstilling først; åpne Avansert modus bare når du vil finjustere.
-- **Mindre er mer** for Reverb, Delay og Distortion — hold Miks moderat for musikalske resultater.
+- **Mindre er mer** for Reverb, Delay og Distortion — hold Mix moderat for musikalske resultater.
 - **Crossfeed er for hodetelefoner**, ikke høyttalere.
 - **Volumnormalisering + Compressor** sammen gir det mest konsistente, lettlytte resultatet for blandede spillelister og lytting i bilen.
 - Hver glidebryter har en **nullstill**-knapp hvis du vil gå tilbake til standardverdien.
@@ -163,7 +163,7 @@ De fungerer også sammen med Evermusics **10-bånds grafiske equalizer** og dens
 ## Ofte stilte spørsmål
 
 {{% ls-details title="Hvordan legger jeg til reverb, delay eller andre effekter på musikken min i Evermusic?" closed="true" %}}
-Åpne spilleren, trykk på ⋯ (Mer)-knappen, og velg Lydeffekter (eller gå til Innstillinger > Lydspiller > Lydeffekter). Trykk på effekten du vil ha, slå bryteren PÅ øverst til høyre, og velg en forhåndsinnstilling. Åpne Avansert modus for å finjustere glidebryterne. Effekten brukes umiddelbart på det som spilles.
+Åpne spilleren, trykk på ⋯ (Mer)-knappen, og velg Lydeffekter (eller gå til Innstillinger > Lydavspiller > Lydeffekter). Trykk på effekten du vil ha, slå bryteren PÅ øverst til høyre, og velg en forhåndsinnstilling. Åpne Avansert modus for å finjustere glidebryterne. Effekten brukes umiddelbart på det som spilles.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilke lydeffekter har Evermusic?" closed="true" %}}
@@ -183,11 +183,11 @@ Crossfeed blander en liten, filtrert mengde av hver stereokanal inn i den andre 
 {{% /ls-details %}}
 
 {{% ls-details title="Hva er volumnormalisering og hvordan skiller det seg fra ReplayGain?" closed="true" %}}
-Volumnormalisering holder hvert spor på en konsistent lydstyrke ved å måle opplevd lydstyrke med EBU R128-standarden og jevne mot et mål. I motsetning til ReplayGain trenger den ingen lydstyrke-tagger i filene dine og endrer ikke lyden — den fungerer direkte på alle kilder, inkludert skystrømmer og internettradio. Forhåndsinnstillinger: Lett, Standard, Sterk og Natt.
+Volumnormalisering holder hvert spor på en konsistent lydstyrke ved å måle opplevd lydstyrke med EBU R128-standarden og jevne mot et mål. I motsetning til ReplayGain trenger den ingen lydstyrke-tagger i filene dine og endrer ikke lyden — den fungerer direkte på alle kilder, inkludert skystrømmer og internettradio. Forhåndsinnstillinger: Light, Standard, Strong og Night.
 {{% /ls-details %}}
 
 {{% ls-details title="Hva er forskjellen mellom Enkel og Avansert modus?" closed="true" %}}
-Enkel modus viser en liste med forhåndsinnstillinger med enkle beskrivelser, så du kan få en god lyd med ett trykk. Avansert modus legger til parameterglidebryterne (for eksempel Miks for Reverb, eller de sju Compressor-kontrollene) for presis finjustering. Veksle mellom dem med modusknappen øverst til høyre i hver effekteditor.
+Enkel modus viser en liste med forhåndsinnstillinger med enkle beskrivelser, så du kan få en god lyd med ett trykk. Avansert modus legger til parameterglidebryterne (for eksempel Mix for Reverb, eller de sju Compressor-kontrollene) for presis finjustering. Veksle mellom dem med modusknappen øverst til høyre i hver effekteditor.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor er effektkontrollene nedtonet?" closed="true" %}}

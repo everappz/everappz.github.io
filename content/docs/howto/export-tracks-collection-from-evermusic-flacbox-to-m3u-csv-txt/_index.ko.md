@@ -17,11 +17,11 @@ tags: ["evermusic", "최근 항목", "즐겨찾기", "내보내기", "m3u", "재
 
 ## 형식 선택
 
-최근 항목을 내보내려면 '음악 라이브러리' 섹션을 열고 '최근 항목' 메뉴 항목을 선택합니다.
+최근 항목을 내보내려면 '라이브러리' 섹션을 열고 '최근 항목' 메뉴 항목을 선택합니다.
 
 ![음악 라이브러리](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-다음 화면에서 오른쪽 상단의 '더 보기' 버튼을 탭하고 '곡 목록 내보내기'를 선택합니다.
+다음 화면에서 오른쪽 상단의 '더 보기' 버튼을 탭하고 '목록 내보내기'를 선택합니다.
 
 ![최근 항목 내보내기](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ The Everly Brothers,100 Greatest Feel Good,All I Have To Do Is Dream,2024-01-06 
 
 ## M3U 형식
 
-다음으로 재생목록을 M3U 형식으로 내보내는 방법을 안내합니다. M3U는 재생목록 파일의 사실상 표준입니다. 재생목록 내보내기 성공의 주요 전제 조건은 재생목록의 모든 파일이 동일한 저장소에 있어야 한다는 것입니다. Google Drive와 같은 클라우드 서비스, 로컬 파일, 또는 기기의 파일이 될 수 있습니다. 내보내기 프로세스를 시작하려면 아무 재생목록이나 열고 오른쪽 상단의 '더 보기' 버튼을 탭한 다음 '곡 목록 내보내기' 메뉴 항목을 선택합니다.
+다음으로 재생목록을 M3U 형식으로 내보내는 방법을 안내합니다. M3U는 재생목록 파일의 사실상 표준입니다. 재생목록 내보내기 성공의 주요 전제 조건은 재생목록의 모든 파일이 동일한 저장소에 있어야 한다는 것입니다. Google Drive와 같은 클라우드 서비스, 로컬 파일, 또는 기기의 파일이 될 수 있습니다. 내보내기 프로세스를 시작하려면 아무 재생목록이나 열고 오른쪽 상단의 '더 보기' 버튼을 탭한 다음 '목록 내보내기' 메뉴 항목을 선택합니다.
 
 ![재생목록 화면](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-다음 화면에서 'M3U' 파일 형식을 선택하면 '미디어 파일 위치 유형'에 대한 두 가지 옵션이 나타납니다:
+다음 화면에서 'M3U' 파일 형식을 선택하면 '멀티미디어 파일 경로 형식'에 대한 두 가지 옵션이 나타납니다:
 
 ![내보내기 파일 형식 선택 화면](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ The Everly Brothers,100 Greatest Feel Good,All I Have To Do Is Dream,2024-01-06 
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-'미디어 파일 위치 유형'을 선택한 후 '내보내기'를 탭합니다. 앱에서 M3U 파일의 대상 폴더를 선택하라는 메시지가 표시됩니다. '완료됨'을 탭하여 선택을 확인합니다.
+'멀티미디어 파일 경로 형식'을 선택한 후 '내보내기'를 탭합니다. 앱에서 M3U 파일의 대상 폴더를 선택하라는 메시지가 표시됩니다. '완료'를 탭하여 선택을 확인합니다.
 
 ![폴더 선택](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWS
 
 ![파일 목록의 내보낸 M3U 파일](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-이전 단계에서 '미디어 파일 위치 유형'으로 '상대 경로'를 선택한 경우 출력 파일은 다음 형식입니다:
+이전 단계에서 '멀티미디어 파일 경로 형식'으로 '상대 경로'를 선택한 경우 출력 파일은 다음 형식입니다:
 
 ```
 #EXTM3U

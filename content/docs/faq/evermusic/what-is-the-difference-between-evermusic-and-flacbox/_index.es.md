@@ -22,13 +22,13 @@ Evermusic y Flacbox son dos reproductores de música avanzados de Everappz para 
 | **Formatos compatibles** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR y más | Todo lo que reproduce Evermusic, más DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) y todos los formatos decodificables por FFmpeg (más de 50) |
 | **Música tracker / MOD** | No | Sí: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Reproducción sin pausas real** | Sí | No |
-| **Reproducción con crossfade** | Sí, ajustable de 1 a 30 segundos | No |
+| **Reproducción con fundido cruzado** | Sí, ajustable de 1 a 30 segundos | No |
 | **Audio espacial** | Sí | No |
 | **Tono y tempo** | Algoritmos de tono-tiempo (dominio del tiempo, espectral, varispeed) | Tono y tempo independientes mediante el motor BASS |
 | **Efectos de audio en tiempo real** | Reverb, Delay, Distortion, Compressor, Crossfeed, normalización de volumen | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, normalización de volumen |
 | **Cadena DSP** | Ninguna | 14 filtros reordenables: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Visualizador de música** | Sí | Sí |
-| **Normalización de volumen (EBU R128)** | Sí | Sí |
+| **Normalización del volumen (EBU R128)** | Sí | Sí |
 | **Ecualizador de 10 bandas + importación/exportación de ajustes** | Sí | Sí |
 | **Frecuencia de muestreo, canales y modo mixto de salida** | Sí | Sí, además de un ajuste de duración de IO buffer preferida |
 | **Control de velocidad de reproducción** | Sí | Sí |
@@ -81,7 +81,7 @@ Ambas aplicaciones procesan los efectos en tiempo real sobre todo lo que reprodu
 
 Ambas aplicaciones incluyen un visualizador de música a pantalla completa y en tiempo real que reacciona en directo a tu audio, con una amplia biblioteca de ajustes preestablecidos que puedes elegir o dejar que se alternen. Funciona en iPhone, iPad y Mac.
 
-## Normalización de volumen
+## Normalización del volumen
 
 Tanto **Evermusic** como **Flacbox** incluyen normalización de volumen basada en la sonoridad, usando el estándar EBU R128 (ITU-R BS.1770). A diferencia de ReplayGain, no necesita etiquetas y no modifica tus archivos, por lo que mantiene las pistas a un volumen constante incluso en transmisiones en la nube y radio por internet.
 

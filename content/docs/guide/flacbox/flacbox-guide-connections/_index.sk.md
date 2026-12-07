@@ -25,7 +25,7 @@ Na tejto obrazovke môžete pripojiť každý zdroj, kde sa nachádza vaša hudb
 ## Pripojenie ku cloudovému úložisku
 
 - Otvorte kartu **Pripojenia**.
-- Z ponuky vyberte **Pripojiť ku cloudovému úložisku**.
+- Z ponuky vyberte **Pripojiť cloudové úložisko**.
 - Zo zoznamu vyberte cloudovú úložnú službu.
 - Na oficiálnej autorizačnej stránke poskytovateľa cloudu zadajte svoje prihlasovacie údaje a klepnite na **Hotovo**.
 
@@ -37,7 +37,7 @@ Ak narazíte na problémy, skontrolujte internetové pripojenie a prihlasovacie 
 
 ## Podporované cloudové úložné služby, mediálne servery a protokoly
 
-Flacbox podporuje mimoriadne širokú škálu zdrojov pre vašu hudbu. Všetko nižšie funguje z jednej obrazovky **Pripojiť ku cloudovému úložisku**.
+Flacbox podporuje mimoriadne širokú škálu zdrojov pre vašu hudbu. Všetko nižšie funguje z jednej obrazovky **Pripojiť cloudové úložisko**.
 
 **Osobné cloudové úložisko:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,7 +81,7 @@ Môžete tiež pripojiť váš počítač, osobný NAS alebo iné sieťové zari
 
 ## Pripojenie k počítaču pomocou SMB
 
-- Klepnite na **Pripojiť ku cloudovému úložisku → SMB**.
+- Klepnite na **Pripojiť cloudové úložisko → SMB**.
 - Do poľa URL zadajte IP adresu počítača a názov zdieľaného priečinka vo formáte `smb://ip-adresa-počítača/názov-zdieľaného-priečinka`.
 - Vyberte verziu protokolu: **Auto**, **SMB1** alebo **SMB2**.
 - Zadajte prihlasovacie meno a heslo (ak sa vyžaduje).
@@ -101,27 +101,27 @@ Môžete tiež zdieľať hudobnú knižnicu umiestnenú na vašom Windows PC ale
 
 ## Pripojenie k NAS alebo serveru pomocou FTP, FTPS alebo SFTP
 
-Flacbox podporuje aj klasické protokoly na prenos súborov. Ak chcete pripojiť server cez FTP alebo FTPS, klepnite na **Pripojiť ku cloudovému úložisku → FTP**, zadajte URL hostiteľa vo forme `ftp://názov-servera` (alebo `ftps://názov-servera` pre šifrované pripojenie), zadajte prihlasovacie meno a heslo a klepnite na **Hotovo**. Pre **SFTP** (SSH File Transfer Protocol) vyberte **SFTP** a zadajte buď heslo alebo pár kľúčov SSH. Oba fungujú so zariadeniami NAS, Linux hostiteľmi a akýmkoľvek serverom, ktorý má démona FTP / FTPS / SSH.
+Flacbox podporuje aj klasické protokoly na prenos súborov. Ak chcete pripojiť server cez FTP alebo FTPS, klepnite na **Pripojiť cloudové úložisko → FTP**, zadajte URL hostiteľa vo forme `ftp://názov-servera` (alebo `ftps://názov-servera` pre šifrované pripojenie), zadajte prihlasovacie meno a heslo a klepnite na **Hotovo**. Pre **SFTP** (SSH File Transfer Protocol) vyberte **SFTP** a zadajte buď heslo alebo pár kľúčov SSH. Oba fungujú so zariadeniami NAS, Linux hostiteľmi a akýmkoľvek serverom, ktorý má démona FTP / FTPS / SSH.
 
 ## Pripojenie k NFS zdieľaniu
 
-Flacbox obsahuje podporu **NFS** (Network File System) — praktické pre Linux hostiteľov, BSD servery a NAS zariadenia, ktoré radšej sprístupňujú hudobné knižnice cez NFS namiesto SMB. Vyberte **NFS** v ponuke **Pripojiť ku cloudovému úložisku**, zadajte adresu servera a exportovanú cestu a klepnite na **Hotovo**.
+Flacbox obsahuje podporu **NFS** (Network File System) — praktické pre Linux hostiteľov, BSD servery a NAS zariadenia, ktoré radšej sprístupňujú hudobné knižnice cez NFS namiesto SMB. Vyberte **NFS** v ponuke **Pripojiť cloudové úložisko**, zadajte adresu servera a exportovanú cestu a klepnite na **Hotovo**.
 
 ## Pripojenie k Plex Media Server
 
-Flacbox sa môže priamo pripojiť k Plex Media Server a prehliadať vašu hudobnú knižnicu podľa Umelcov, Albumov, Žánrov a Prehrávačov. Klepnite na **Pripojiť ku cloudovému úložisku → Plex**, prihláste sa účtom Plex, vyberte server a knižnica sa zobrazí vedľa vašich cloudových služieb. Plex servery v rovnakej lokálnej sieti sú tiež automaticky objavené v sekcii **Dostupné zariadenia**.
+Flacbox sa môže priamo pripojiť k Plex Media Server a prehliadať vašu hudobnú knižnicu podľa Umelcov, Albumov, Žánrov a Prehrávačov. Klepnite na **Pripojiť cloudové úložisko → Plex**, prihláste sa účtom Plex, vyberte server a knižnica sa zobrazí vedľa vašich cloudových služieb. Plex servery v rovnakej lokálnej sieti sú tiež automaticky objavené v sekcii **Dostupné zariadenia**.
 
 ## Pripojenie k serveru Jellyfin alebo Emby
 
-Oba mediálne servery **Jellyfin** (open-source) aj **Emby** (komerčný) fungujú natívne v Flacbox. Klepnite na **Pripojiť ku cloudovému úložisku → Jellyfin** alebo **Emby**, zadajte URL servera (napríklad `http://ip-servera:8096`) a prihlasovacie údaje a vaša hudobná knižnica je pripravená na streamovanie. Rovnako ako pri Plex, knižnice v lokálnej sieti sú automaticky vypísané v sekcii **Dostupné zariadenia**.
+Oba mediálne servery **Jellyfin** (open-source) aj **Emby** (komerčný) fungujú natívne v Flacbox. Klepnite na **Pripojiť cloudové úložisko → Jellyfin** alebo **Emby**, zadajte URL servera (napríklad `http://ip-servera:8096`) a prihlasovacie údaje a vaša hudobná knižnica je pripravená na streamovanie. Rovnako ako pri Plex, knižnice v lokálnej sieti sú automaticky vypísané v sekcii **Dostupné zariadenia**.
 
 ## Pripojenie k serveru Subsonic alebo Navidrome
 
-Flacbox hovorí Subsonic API, čo znamená, že funguje so samotným **Subsonic**, **Navidrome** a každým iným Subsonic-kompatibilným serverom — vrátane Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Klepnite na **Pripojiť ku cloudovému úložisku → Subsonic**, zadajte URL servera a prihlasovacie údaje a knižnica sa zobrazí na obrazovke Pripojenia. Je to najjednoduchší spôsob, ako dať Flacbox prístup k vlastnohostednej hudobnej zbierke bez odhalenia podkladového zdieľaného súboru.
+Flacbox hovorí Subsonic API, čo znamená, že funguje so samotným **Subsonic**, **Navidrome** a každým iným Subsonic-kompatibilným serverom — vrátane Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache. Klepnite na **Pripojiť cloudové úložisko → Subsonic**, zadajte URL servera a prihlasovacie údaje a knižnica sa zobrazí na obrazovke Pripojenia. Je to najjednoduchší spôsob, ako dať Flacbox prístup k vlastnohostednej hudobnej zbierke bez odhalenia podkladového zdieľaného súboru.
 
 ## Pripojenie k S3-kompatibilnému objektovému úložisku
 
-Pre vlastných hostiteľov a audiofanov používajúcich cloudové objektové úložisko obsahuje Flacbox S3-kompatibilný konektor. Klepnite na **Pripojiť ku cloudovému úložisku → S3 úložisko**, zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketa. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akoukoľvek inou službou, ktorá sprístupňuje S3-API endpoint.
+Pre vlastných hostiteľov a audiofanov používajúcich cloudové objektové úložisko obsahuje Flacbox S3-kompatibilný konektor. Klepnite na **Pripojiť cloudové úložisko → S3 úložisko**, zadajte URL endpointu, región, prístupový kľúč, tajný kľúč a názov bucketa. Funguje s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces a akoukoľvek inou službou, ktorá sprístupňuje S3-API endpoint.
 
 ## Dostupné zariadenia
 
@@ -144,7 +144,7 @@ Wi-Fi Drive je praktická technológia, ktorá umožňuje bezdrôtový prenos s�
 ### Povolenie Wi-Fi Drive
 
 - Otvorte aplikáciu a prejdite na kartu **Pripojenia**.
-- Výberom **Pripojiť cez Wi-Fi** sa dostanete na hlavnú obrazovku Wi-Fi Drive.
+- Výberom **Pripojiť pomocou Wi-Fi** sa dostanete na hlavnú obrazovku Wi-Fi Drive.
 - (Voliteľné) Nastavte používateľské meno a heslo pre vstavaný webový server na ochranu prístupu.
 - Klepnutím na **Spustiť Wi-Fi Drive** aktivujete Wi-Fi Drive.
 
@@ -213,7 +213,7 @@ Keď potrebujete spravovať viac súborov v cloudovom úložisku, použite **Re�
 
 - **Aktivujte Režim výberu** — klepnite na tlačidlo **„..."** v pravom hornom rohu a vyberte **Vybrať**.
 - **Vyberte súbory** — vedľa každého súboru a priečinka sa zobrazia zaškrtávacie políčka. Klepnutím vyberte jednu alebo viac položiek.
-- **Vykonajte akcie** — po výbere súborov alebo priečinkov budete mať prístup k: Prehrať ďalej, Prehrať neskôr, Pridať do hudobnej knižnice, Pridať do prehrávača, Kopírovať, Nahrať, Presunúť, Premenovať a Vymazať.
+- **Vykonajte akcie** — po výbere súborov alebo priečinkov budete mať prístup k: Prehrať ako ďalšie, Prehrať neskôr, Pridať do knižnice, Pridať do zoznamu skladieb, Kopírovať, Nahrať, Presunúť, Premenovať a Odstrániť.
 
 Ak chcete pripojenú cloudovú službu tratovať ako len na čítanie (aby ste predišli náhodnému mazaniu), aktivujte Nastavenia → Správca súborov → Upraviť online súbory → Vypnuté, čo skryje všetky deštruktívne operácie z rozhrania.
 
@@ -221,17 +221,17 @@ Ak chcete pripojenú cloudovú službu tratovať ako len na čítanie (aby ste p
 
 Klepnutím na ikonu **„..."** pri názve súboru zobrazíte ponuku akcií:
 
-- **Prehrať ďalej** — vloží súbor na začiatok fronty prehrávača, takže sa prehrá ihneď po aktuálnej skladbe.
+- **Prehrať ako ďalšie** — vloží súbor na začiatok fronty prehrávača, takže sa prehrá ihneď po aktuálnej skladbe.
 - **Prehrať neskôr** — pridá súbor na koniec fronty prehrávača.
-- **Pridať do hudobnej knižnice** — zaradí súbor do hudobnej knižnice usporiadanej podľa interpreta, albumu, žánru alebo skladateľa.
-- **Pridať do prehrávača** — pridá súbor do existujúceho prehrávača alebo vytvorí nový.
-- **Upraviť audio tagy** — otvorí zabudovaný editor tagov na úpravu metadát. Pri online súboroch sa skladba dočasne stiahne, upraví a potom znovu nahráva po potvrdení.
-- **Pridať k obľúbeným** — pridá súbor do zoznamu obľúbených pre rýchly prístup.
+- **Pridať do knižnice** — zaradí súbor do hudobnej knižnice usporiadanej podľa interpreta, albumu, žánru alebo skladateľa.
+- **Pridať do zoznamu skladieb** — pridá súbor do existujúceho zoznamu skladieb alebo vytvorí nový.
+- **Upraviť audio značky** — otvorí zabudovaný editor tagov na úpravu metadát. Pri online súboroch sa skladba dočasne stiahne, upraví a potom znovu nahráva po potvrdení.
+- **Pridať medzi obľúbené** — pridá súbor do zoznamu obľúbených pre rýchly prístup.
 - **Stiahnuť** — stiahne súbor alebo priečinok do zariadenia na offline použitie.
 - **Premenovať** — premenuje súbor priamo na vzdialenom úložisku.
 - **Presunúť** — premiestni súbor do iného priečinka v cloudovom úložisku.
 - **Otvoriť v** — exportuje súbor do inej kompatibilnej aplikácie. Súbor sa stiahne do zariadenia a potom sa zobrazí systémový panel Zdieľanie.
-- **Vymazať** — natrvalo odstráni súbor z cloudového úložiska. **Túto akciu nie je možné vrátiť späť.**
+- **Odstrániť** — natrvalo odstráni súbor z cloudového úložiska. **Túto akciu nie je možné vrátiť späť.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — ďalšie akcie pre súbor v pripojenom cloudovom úložisku" image="/docs/guide/flacbox/img/more-actions-for-file-in-connected-cloud-storage.webp" >}}
@@ -244,21 +244,21 @@ Ak zoznam akcií presahuje dostupné miesto na obrazovke, jednoducho posuňte na
 Pre každý priečinok v cloudovom úložisku máte k dispozícii širokú škálu akcií klepnutím na ikonu **„..."** vedľa názvu priečinka. Ak nevidíte všetky akcie, posuňte nadol, aby ste zobrazili viac.
 
 - **Prehrať všetko** — nahradí aktuálnu frontu prehrávača všetkými položkami vo vybranom priečinku.
-- **Prehrať ďalej** — pridá celý priečinok na začiatok fronty prehrávača.
+- **Prehrať ako ďalšie** — pridá celý priečinok na začiatok fronty prehrávača.
 - **Prehrať neskôr** — pridá obsah priečinka na koniec fronty prehrávača.
-- **Pridať do hudobnej knižnice** — zaradí obsah priečinka do hudobnej knižnice.
-- **Pridať do prehrávača** — pridá celý priečinok do prehrávača. Máte tiež možnosť vytvoriť nový prehrávač; jeho názov sa automaticky vyplní z názvu priečinka.
-- **Pridať k obľúbeným** — pridá priečinok do obľúbených pre rýchly prístup.
+- **Pridať do knižnice** — zaradí obsah priečinka do hudobnej knižnice.
+- **Pridať do zoznamu skladieb** — pridá celý priečinok do zoznamu skladieb. Máte tiež možnosť vytvoriť nový zoznam skladieb; jeho názov sa automaticky vyplní z názvu priečinka.
+- **Pridať medzi obľúbené** — pridá priečinok do obľúbených pre rýchly prístup.
 - **Povoliť offline režim** — nad rámec jednoduchého sťahovania priebežne sleduje priečinok na nové súbory a automaticky ich sťahuje, keď sa objavia online.
 - **Stiahnuť** — stiahne celý obsah priečinka do zariadenia pre offline prístup.
 - **Premenovať** — premenuje priečinok priamo na vzdialenom úložisku.
 - **Presunúť** — premiestni priečinok na iné miesto v cloudovom úložisku.
-- **Archivovať (ZIP)** — zabalí obsah priečinka do jedného ZIP súboru (funkcia Premium).
-- **Vymazať** — natrvalo odstráni priečinok a jeho obsah z cloudového úložiska. **Túto akciu nie je možné vrátiť späť.**
+- **Pridať do archívu** — zabalí obsah priečinka do jedného ZIP súboru (funkcia Premium).
+- **Odstrániť** — natrvalo odstráni priečinok a jeho obsah z cloudového úložiska. **Túto akciu nie je možné vrátiť späť.**
 
 ## Rýchly prístup
 
-Sekcia Rýchly prístup sa nachádza v hornej časti obrazovky. Poskytuje rýchly prístup k obľúbeným a nedávno otváraným súborom z pripojených cloudových služieb. Vždy, keď otvoríte súbor alebo priečinok z cloudu, pridá sa do zoznamu Nedávno otvorené. Ak chcete zoznam vymazať, otvorte Nedávne, klepnite na tlačidlo Viac akcií a vyberte Vymazať zoznam. Môžete tiež označiť hlboko vnorené priečinky ako Obľúbené, aby ste k nim mali rýchly prístup bez prehľadávania adresárovej štruktúry.
+Sekcia Rýchly prístup sa nachádza v hornej časti obrazovky. Poskytuje rýchly prístup k obľúbeným a nedávno otváraným súborom z pripojených cloudových služieb. Vždy, keď otvoríte súbor alebo priečinok z cloudu, pridá sa do zoznamu Nedávno otvorené. Ak chcete zoznam vymazať, otvorte Nedávne, klepnite na tlačidlo Viac akcií a vyberte Odstrániť zoznam. Môžete tiež označiť hlboko vnorené priečinky ako Obľúbené, aby ste k nim mali rýchly prístup bez prehľadávania adresárovej štruktúry.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox — online prepojenia a rýchly prístup" image="/docs/guide/flacbox/img/online-links.webp" >}}

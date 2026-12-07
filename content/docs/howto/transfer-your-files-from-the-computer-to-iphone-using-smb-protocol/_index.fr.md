@@ -65,12 +65,12 @@ Suivez ces étapes pour activer l'accès fluide entre votre ordinateur et votre 
 
 *Si votre ordinateur apparaît dans la section "Appareils disponibles" :*
 
-Si votre ordinateur est visible dans la section "Appareils disponibles" et que vous avez sélectionné "Tout le monde : Lecture seule" à l'étape précédente, appuyez simplement sur votre ordinateur et il se connectera automatiquement.
+Si votre ordinateur est visible après avoir appuyé sur "Appareils disponibles" dans la section "Réseau local" et que vous avez sélectionné "Tout le monde : Lecture seule" à l'étape précédente, appuyez simplement sur votre ordinateur et il se connectera automatiquement.
 
 *Si votre ordinateur n'apparaît pas automatiquement :*
 
-1. Appuyez sur "Se connecter à un service cloud".
-2. Sélectionnez "SMB" sur l'écran "Se connecter à un service cloud".
+1. Appuyez sur "Connecter un stockage cloud".
+2. Sélectionnez "SMB" sur l'écran "Connecter un stockage cloud".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Si votre ordinateur est visible dans la section "Appareils disponibles" et que v
   width="400"
 >}}
 
-6. Une fois votre ordinateur connecté via le protocole SMB, il apparaîtra dans la section "Services cloud" de l'écran "Connexions".
+6. Une fois votre ordinateur connecté via le protocole SMB, il apparaîtra dans la section "Stockage cloud" de l'écran "Connexions".
 7. Ouvrez le service connecté et naviguez vers le dossier souhaité.
 
   {{< figure
@@ -127,7 +127,7 @@ Parfois, vous pouvez rencontrer des problèmes avec des dossiers contenant des c
 2. **Utiliser le menu d'ouverture de fichiers du système :**  
    • Naviguez vers "Fichiers locaux".  
    • Faites défiler jusqu'à la section "Fichiers sur cet appareil".  
-   • Appuyez sur "Ouvrir des fichiers..." ou "Ouvrir des dossiers...".  
+   • Appuyez sur "Ouvrir les fichiers..." ou "Ouvrir les dossiers...".  
    • Localisez votre serveur et sélectionnez les fichiers ou dossiers dont vous avez besoin.  
    • Appuyez sur "Ouvrir" pour confirmer votre sélection.
 

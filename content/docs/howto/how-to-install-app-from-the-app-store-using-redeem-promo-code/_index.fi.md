@@ -74,7 +74,7 @@ Lunastuskoodi on kuin kultainen lippu, joka mahdollistaa maksullisen sovelluksen
 
 ## Kuinka käyttää kampanjakoodia sovelluksen sisäisiin ostoihin
 
-Noudata samoja yllä olevia ohjeita koodin lunastamiseksi. Avaa sen jälkeen sovellus ja siirry kohtaan **Asetukset > Palauta ostot** aktivoidaksesi premium-sisällön.
+Noudata samoja yllä olevia ohjeita koodin lunastamiseksi. Avaa sen jälkeen sovellus ja siirry kohtaan **Asetukset > Palauta ostokset** aktivoidaksesi premium-sisällön.
 
 ## Kuinka lunastaa kampanjakoodi Macilla
 
@@ -88,7 +88,7 @@ Noudata samoja yllä olevia ohjeita koodin lunastamiseksi. Avaa sen jälkeen sov
 
 {{< figure src="/docs/howto/how-to-install-app-from-the-app-store-using-redeem-promo-code/21260c_d7f132879a254873aaa8a65c688f59b3~mv2.png" alt="Lunasta koodi -näyttö Macilla" caption="Lunasta koodi -näyttö Macilla" width="600" >}}
 
-4. Avaa sovellus ja siirry kohtaan **Asetukset > Palauta ostot** avataksesi premium-ominaisuudet.
+4. Avaa sovellus ja siirry kohtaan **Asetukset > Palauta ostokset** avataksesi premium-ominaisuudet.
 
 Nauti ilmaisesta sovelluksestasi tai sovelluksen sisäisestä päivityksestä!
 
@@ -107,7 +107,7 @@ Kampanjakoodit ovat aluekohtaisia. Koodin on vastattava Apple ID:si App Store -m
 {{% /ls-details %}}
 
 {{% ls-details title="Kuinka aktivoin sovelluksen sisäiset ostot kampanjakoodilla?" closed="true" %}}
-Koodin lunastamisen jälkeen App Storessa avaa sovellus ja siirry kohtaan Asetukset > Palauta ostot. Premium-sisältö avautuu automaattisesti.
+Koodin lunastamisen jälkeen App Storessa avaa sovellus ja siirry kohtaan Asetukset > Palauta ostokset. Premium-sisältö avautuu automaattisesti.
 {{% /ls-details %}}
 
 {{% ls-details title="Kampanjakoodi sanoo, että se on jo lunastettu. Mitä minun pitäisi tehdä?" closed="true" %}}

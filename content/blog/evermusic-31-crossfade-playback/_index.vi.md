@@ -30,7 +30,7 @@ Crossfade loại bỏ khoảng im lặng giữa các bài hát bằng cách pha 
 
 Bạn có thể đặt thời lượng crossfade từ **3 đến 15 giây** hoặc tắt hoàn toàn.
 
-`Settings → Audio Player → Crossfade Playback`
+`Cài đặt → Trình phát âm thanh → Phát chồng mờ dần`
 
 ### Thư viện nhạc được thiết kế lại
 
@@ -41,7 +41,7 @@ Giao diện thư viện nhạc đã được xây dựng lại cho tốc độ v
 - Sắp xếp theo Tên, Kích thước, Số bài, Album hoặc Nghệ sĩ
 - Điều chỉnh **tốc độ quét siêu dữ liệu** để cân bằng hiệu suất và thời lượng pin
 
-`Settings → Music Library → Metadata Reading`
+`Cài đặt → Thư viện → Quét siêu dữ liệu`
 
 ### Sao lưu và khôi phục thư viện nhạc
 
@@ -51,14 +51,14 @@ Bảo vệ dữ liệu nhạc của bạn chỉ với một chạm:
 - Lưu một tệp lưu trữ duy nhất vào bộ nhớ đám mây đã kết nối
 - Khôi phục mọi thứ chỉ với một chạm trên bất kỳ thiết bị nào
 
-`Settings → Backup & Restore`
+`Cài đặt → Sao lưu và khôi phục`
 
 ### Hàng đợi trình phát âm thanh cải tiến
 
 Các điều khiển hàng đợi mới mang lại nhiều linh hoạt hơn:
 
-- **Play Next** — chèn bài hát ngay sau bài hiện tại
-- **Play Later** — thêm bài hát vào cuối hàng đợi
+- **Phát tiếp theo** —  chèn bài hát ngay sau bài hiện tại
+- **Phát sau** —  thêm bài hát vào cuối hàng đợi
 - Sắp xếp lại hoặc xóa bài hát bằng các cử chỉ đơn giản
 
 ### Tích hợp thư viện iPod
@@ -78,9 +78,9 @@ Chỉnh sửa thông tin đăng nhập cho bất kỳ dịch vụ đám mây đ�
 
 ### Trình chỉnh sửa thẻ cải tiến
 
-**Audio Tags Editor** giờ đây xử lý sửa siêu dữ liệu đáng tin cậy hơn:
+**Trình chỉnh sửa thẻ âm thanh** giờ đây xử lý sửa siêu dữ liệu đáng tin cậy hơn:
 
-- Sử dụng hành động **Identify** để quét tên tệp và tự động cập nhật thẻ ID3
+- Sử dụng hành động **Tự động tìm thẻ âm thanh** để quét tên tệp và tự động cập nhật thẻ ID3
 - Sửa siêu dữ liệu bị hỏng hoặc thêm thông tin album còn thiếu hàng loạt
 
 [Tải Evermusic từ App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) và thử các tính năng này ngay hôm nay.
@@ -90,7 +90,7 @@ Chỉnh sửa thông tin đăng nhập cho bất kỳ dịch vụ đám mây đ�
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Phát crossfade trong Evermusic là gì?" closed="true" %}}
-Phát crossfade pha trộn phần cuối của bài hát này với phần đầu của bài tiếp theo, tạo ra các chuyển tiếp liền mạch. Bạn có thể đặt thời lượng từ 3 đến 15 giây trong Settings → Audio Player → Crossfade Playback.
+Phát crossfade pha trộn phần cuối của bài hát này với phần đầu của bài tiếp theo, tạo ra các chuyển tiếp liền mạch. Bạn có thể đặt thời lượng từ 3 đến 15 giây trong Cài đặt → Trình phát âm thanh → Phát chồng mờ dần.
 {{% /ls-details %}}
 
 {{% ls-details title="Tôi có thể sao lưu danh sách phát Evermusic vào bộ nhớ đám mây không?" closed="true" %}}
@@ -102,7 +102,7 @@ Có. Bạn có thể duyệt thư viện iPod theo danh sách phát, album, ngh�
 {{% /ls-details %}}
 
 {{% ls-details title="Làm thế nào để sửa thẻ bài hát không chính xác trong Evermusic?" closed="true" %}}
-Sử dụng trình chỉnh sửa Tags Editor tích hợp và nhấn hành động Identify. Evermusic quét tên tệp và tự động cập nhật thẻ ID3 với siêu dữ liệu đã sửa.
+Sử dụng trình chỉnh sửa Tags Editor tích hợp và nhấn hành động Tự động tìm thẻ âm thanh. Evermusic quét tên tệp và tự động cập nhật thẻ ID3 với siêu dữ liệu đã sửa.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic hỗ trợ những dịch vụ đám mây nào?" closed="true" %}}

@@ -62,7 +62,7 @@ Take your comments to the next level by inserting time markers. Using the format
 Once you've crafted your comments and added any timed markers, a simple tap on 'Save' applies the changes seamlessly. Your comments are now integrated into the track's metadata, ready to enhance your listening experience.
 
 ## How to View Comments
-Evermusic and Flacbox make it effortless to access and enjoy your comments while listening to music. On the player screen, tap the three dots button in the top right corner (in Modern style) and choose 'Comments' from the menu. A full-screen 'Comments screen' appears, presenting your comments in a visually appealing and organized manner.
+Evermusic and Flacbox make it effortless to access and enjoy your comments while listening to music. On the player screen, tap the three dots button in the top right corner (in Modern style) and choose 'Lyrics' from the menu. A full-screen 'Comments screen' appears, presenting your comments in a visually appealing and organized manner.
 
 ![Image](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -71,17 +71,17 @@ If you've added timed comments, witness the app intelligently highlighting them 
 
 ![Image](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Activating the 'Comments' Button
-For those who frequently use this feature, Evermusic and Flacbox offer a more convenient way to activate it. On the player screen, tap the three dots button at the top right and select 'Settings.' On the 'Audio player settings' screen choose 'Personalization'.
+## Activating the 'Lyrics' Button
+For those who frequently use this feature, Evermusic and Flacbox offer a more convenient way to activate it. On the player screen, tap the three dots button at the top right and select 'Settings.' On the 'Settings' screen choose 'Personalization'.
 
 ![Image](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Scroll down to the 'Buttons on the main screen' section. Put a check box next to 'Comments' to seamlessly integrate this feature into your main screen.
+Scroll down to the 'Actions on the main screen' section. Put a check box next to 'Lyrics' to seamlessly integrate this feature into your main screen.
 
 ![Image](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Switching Between Modes
-Now, on the player screen, tap the 'View mode' button at the bottom of the screen next to the 'Equalizer' icon to switch between 'Audio player queue,' 'Comments,' and 'Artwork' modes. This customization adds an extra layer of personalization to your music exploration.
+Now, on the player screen, tap the 'View mode' button at the bottom of the screen next to the 'Equalizer' icon to switch between 'Audio player queue,' 'Lyrics,' and 'Artwork' modes. This customization adds an extra layer of personalization to your music exploration.
 
 ![Image](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

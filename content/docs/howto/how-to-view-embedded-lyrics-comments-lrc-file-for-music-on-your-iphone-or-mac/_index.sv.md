@@ -10,7 +10,7 @@ keywords: ["visa inbäddade sångtexter iPhone", "Evermusic visa sångtexter", "
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic för iPhone och Mac visar inbäddade sångtexter, kommentarstaggar och externa .lrc-filer för alla ljudspår. Öppna spelaren, tryck på **Fler åtgärder** och välj sedan **Kommentarer** för att visa sångtexter i tre lägen: Kommentarer, Inbäddade sångtexter och LRC-fil.
+**TL;DR:** Evermusic för iPhone och Mac visar inbäddade sångtexter, kommentarstaggar och externa .lrc-filer för alla ljudspår. Öppna spelaren, tryck på **Fler åtgärder** och välj sedan **Låttext** för att visa sångtexter i tre lägen: Kommentarer, Inbäddade sångtexter och LRC-fil.
 
 Upptäck hur du enkelt kan visa inbäddade sångtexter för din musik på iPhone eller Mac med **Evermusic**-appen. Oavsett om det är text, sångtexter, kommentarer eller LRC-filer visar den här guiden dig steg för steg hur du får åtkomst till och njuter av dina sångtexter sömlöst.
 
@@ -25,10 +25,10 @@ Upptäck hur du enkelt kan visa inbäddade sångtexter för din musik på iPhone
 3. Tryck på knappen **Fler åtgärder** i övre högra hörnet.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Välj menyalternativet **Kommentarer**.  
+4. Välj menyalternativet **Låttext**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. På skärmen **Spårkommentarer** svep för att växla mellan tre visningslägen:
+5. På skärmen **Låttext** svep för att växla mellan tre visningslägen:
    - **Kommentarer**
    - **Inbäddade sångtexter**
    - **LRC-fil**
@@ -48,17 +48,17 @@ Upptäck hur du enkelt kan visa inbäddade sångtexter för din musik på iPhone
 
 ## Aktivera snabbåtkomst till kommentarer från ljudspelaren
 
-Du kan växla mellan vyerna **Omslag**, **Kö** och **Kommentarer** med vyväxlaren på ljudspelarskärmen.
+Du kan växla mellan vyerna **Omslag**, **Kö** och **Låttext** med vyväxlaren på ljudspelarskärmen.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Gå till **Inställningar > Ljudspelare > Personalisering**
-2. Scrolla till **Knappar på huvudskärmen**
-3. Aktivera menyalternativet **Kommentarer**
+2. Scrolla till **Åtgärder på huvudskärmen**
+3. Aktivera menyalternativet **Låttext**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Gå tillbaka till huvudspelaren och tryck på **ljudköknappen** flera gånger för att bläddra genom vyer och nå skärmen **Kommentarer**.
+Gå tillbaka till huvudspelaren och tryck på **ljudköknappen** flera gånger för att bläddra genom vyer och nå skärmen **Låttext**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Att visa inbäddade sångtexter, kommentarer eller synkroniserade `.lrc`-filer i
 ## Vanliga frågor
 
 {{% ls-details title="Hur visar jag inbäddade sångtexter på min iPhone?" closed="true" %}}
-Öppna Evermusic, spela en låt, tryck på Fler åtgärder i helskärmsspelaren och välj Kommentarer. Svep till fliken Inbäddade sångtexter för att se sångtexter som lagrats i ljudfilens taggar.
+Öppna Evermusic, spela en låt, tryck på Fler åtgärder i helskärmsspelaren och välj Låttext. Svep till fliken Inbäddade sångtexter för att se sångtexter som lagrats i ljudfilens taggar.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad är en LRC-fil och hur fungerar den?" closed="true" %}}

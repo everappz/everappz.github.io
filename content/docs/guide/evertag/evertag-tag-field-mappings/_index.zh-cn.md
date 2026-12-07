@@ -13,7 +13,7 @@ Evertag 支持多种音频标签字段，适用于 ID3、MP4、Vorbis Comments �
 
 本参考指南概述了每个标签字段、其在 Evertag 中的内部名称以及它如何映射到不同的元数据标准。   
 
-使用它可以更好地了解 Evertag 如何为您的音乐库组织和编辑标签数据。
+使用它可以更好地了解 Evertag 如何为你的音乐库组织和编辑标签数据。
 
 ## AcoustID: Fingerprint
 - **APE (ape)**: Acoustid Fingerprint, ACOUSTID_FINGERPRINT

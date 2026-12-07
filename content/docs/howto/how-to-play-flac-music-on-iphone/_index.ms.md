@@ -71,18 +71,18 @@ Itu lebih daripada 120 format keseluruhannya, yang merangkumi hampir apa sahaja 
 
 ## Tiga Enjin Audio, Termasuk Enjin BASS
 
-Anda boleh memilih enjin main balik dalam Tetapan, kemudian Audio Player, kemudian Audio Codec:
+Anda boleh memilih enjin main balik dalam Tetapan, kemudian Pemain audio, kemudian Umum, kemudian Enjin main balik:
 
-- **System Codec + FFmpeg** — keserasian dan kestabilan maksimum.
-- **FFmpeg** — memaksa laluan FFmpeg, yang membuka pembetulan nada dan kadar sampel output tersuai.
-- **Enjin BASS™** — teras main balik profesional yang ditambah dalam [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Ia membuka kesan audio masa nyata, pemproses DSP, penggambar visual muzik, main balik tracker dan MOD, dan pensampelan semula berkualiti tinggi. Ia juga menambah kawalan nada bebas (±60 semitones) dan kawalan tempo (0.1× hingga 4×).
+- **Piawai** — keserasian dan kestabilan maksimum.
+- **Universal** — memaksa laluan FFmpeg, yang membuka pembetulan nada dan kadar sampel output tersuai.
+- **Kesan Bunyi** — teras main balik profesional BASS™ yang ditambah dalam [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Ia membuka kesan audio masa nyata, pemproses DSP, penggambar visual muzik, main balik tracker dan MOD, dan pensampelan semula berkualiti tinggi. Ia juga menambah kawalan nada bebas (±60 semitones) dan kawalan tempo (0.1× hingga 4×).
 
-## Penyama 10 Jalur, Bass Boost, dan Pra-amp
+## Penyama 10 Jalur, Bass Boost, dan Prapenguat
 
-Flacbox termasuk penyama grafik 10 jalur dengan pratetap gaya iPod seperti Acoustic, Bass Booster, Rock, Pop, Jazz, Classical, dan Dance. Terdapat pra-amplifier untuk mengangkat trek senyap tanpa keratan, dan anda boleh menyimpan pratetap anda sendiri. Laraskan ia untuk pemantau dalam telinga, HomePod, atau stereo kereta. Untuk panduan lengkap, lihat [panduan penyama](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox termasuk penyama grafik 10 jalur dengan pratetap gaya iPod seperti Acoustic, Bass Booster, Rock, Pop, Jazz, Classical, dan Dance. Terdapat prapenguat untuk mengangkat trek senyap tanpa keratan, dan anda boleh menyimpan pratetap anda sendiri. Laraskan ia untuk pemantau dalam telinga, HomePod, atau stereo kereta. Untuk panduan lengkap, lihat [panduan penyama](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Penyama Audio Player Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Penyama Pemain Audio Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Kesan Audio Masa Nyata
@@ -90,7 +90,7 @@ Flacbox termasuk penyama grafik 10 jalur dengan pratetap gaya iPod seperti Acous
 Apabila enjin BASS dihidupkan, anda mendapat sebelas kesan masa nyata yang boleh anda susun dan laraskan semasa muzik dimainkan. Tiada apa yang dikodkan semula, dan mematikan sesuatu kesan mengembalikan bunyi asal serta-merta:
 
 - **Reverb** — daripada bilik kecil ke katedral.
-- **Delay dan gema multi-tap** — daripada slapback yang ketat ke ekor ambien yang panjang.
+- **Delay dan multi-tap echo** — daripada slapback yang ketat ke ekor ambien yang panjang.
 - **Crossfeed** — menyebati saluran stereo supaya fon kepala berbunyi lebih seperti pembesar suara sebenar pada campuran yang dipan secara keras.
 - **Compressor** — meratakan bahagian kuat dan senyap, yang bagus untuk kereta atau gim.
 - **Chorus, Flanger, Phaser, Auto-Wah, Distortion, dan Stereo Rotation** — kesan modulasi kreatif dan berciri.
@@ -162,7 +162,7 @@ Lebih daripada 120 format, termasuk FLAC, DSD (DSF dan DFF), ALAC, APE, WAV, AIF
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Flacbox mempunyai penyama, kesan, dan penggambar visual?" closed="true" %}}
-Ya. Ia mempunyai penyama 10 jalur dengan pratetap dan pra-amp. Ia juga mempunyai enjin BASS profesional dengan sebelas kesan masa nyata (reverb, delay, gema multi-tap, crossfeed, compressor, chorus, flanger, phaser, auto-wah, distortion, dan stereo rotation), ditambah perataan kelantangan EBU R128, pemproses DSP 14-penapis, dan penggambar visual Milkdrop skrin penuh dengan 500 pratetap.
+Ya. Ia mempunyai penyama 10 jalur dengan pratetap dan prapenguat. Ia juga mempunyai enjin BASS profesional dengan sebelas kesan masa nyata (reverb, delay, gema multi-tap, crossfeed, compressor, chorus, flanger, phaser, auto-wah, distortion, dan stereo rotation), ditambah perataan kelantangan EBU R128, pemproses DSP 14-penapis, dan penggambar visual Milkdrop skrin penuh dengan 500 pratetap.
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menstrim FLAC daripada NAS atau awan saya?" closed="true" %}}

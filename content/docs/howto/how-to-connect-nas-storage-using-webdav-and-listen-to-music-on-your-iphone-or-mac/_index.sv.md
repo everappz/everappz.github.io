@@ -54,11 +54,11 @@ I den här guiden visar vi dig hur du konfigurerar en WebDAV-anslutning på en a
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Fliken Anslutningar i Evermusic" width="600" >}}
 
-2. För automatisk anslutning, hitta din Synology NAS i avsnittet **Tillgängliga enheter** och tryck för att ansluta.
+2. För automatisk anslutning, tryck på **Tillgängliga enheter** i avsnittet **Lokalt nätverk**, hitta din Synology NAS och tryck för att ansluta.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Lista över tillgängliga enheter" width="600" >}}
 
-3. För manuell anslutning, välj **Anslut en molntjänst** och välj **WebDAV**. Ange serveradressen i formatet: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (t.ex. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. För manuell anslutning, välj **Anslut en molnlagring** och välj **WebDAV**. Ange serveradressen i formatet: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (t.ex. [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Manuell WebDAV-konfiguration" width="600" >}}
 
@@ -66,7 +66,7 @@ I den här guiden visar vi dig hur du konfigurerar en WebDAV-anslutning på en a
 
 ## Steg 6: Navigera och spela musik
 
-1. När du är ansluten visas enheten i listan **Anslutna tillbehör**.
+1. När du är ansluten visas servern i avsnittet **Molnlagring**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Anslutna enheter i Evermusic" width="600" >}}
 
@@ -76,9 +76,9 @@ I den här guiden visar vi dig hur du konfigurerar en WebDAV-anslutning på en a
 
 ## Steg 7: Lägg till ansluten molnmapp i musikbiblioteket
 
-1. Öppna avsnittet **Musikbibliotek** i appen.
-2. Välj **Lägg till musik** och välj **Anslutningar**.
-3. Välj din anslutna NAS-server och välj mappen **Musik**. Tryck på **Färdig**.
+1. Öppna avsnittet **Bibliotek** i appen.
+2. Tryck på knappen **Fler åtgärder**, välj **Lägg till filer** och välj **Anslutningar**.
+3. Välj din anslutna NAS-server och välj mappen **Musik**. Tryck på **Klar**.
 4. Appen skannar musikmappen och lägger till stödda ljudfiler i musikbiblioteket. Metadata laddas och dina spår grupperas efter album, artist och genre.
 
 ## Slutsats

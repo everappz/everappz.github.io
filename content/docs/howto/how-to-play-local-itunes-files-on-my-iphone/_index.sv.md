@@ -121,7 +121,7 @@ För att ta bort ljudfiler som kopierats från din dator till en iOS-app med Fil
 #### Använda den inbyggda filhanteraren  
 
 1. Öppna avsnittet "Lokala filer".
-2. Tryck på knappen "Fler åtgärder" i det övre högra hörnet och välj menyalternativet "Välja".
+2. Tryck på knappen "Fler åtgärder" i det övre högra hörnet och välj menyalternativet "Välj".
 3. Välj filerna du vill ta bort.
 4. Tryck på åtgärden "Ta bort". Om denna åtgärd inte är omedelbart synlig, tryck på menyn "Fler åtgärder".
 5. Bekräfta borttagningen i popup-meddelandet.

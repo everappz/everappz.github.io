@@ -20,11 +20,11 @@ Scrobbling adalah cara sederhana untuk secara otomatis menyimpan detail dasar se
 
 Anda dapat mengunggah riwayat mendengarkan ke [Last.fm](http://Last.fm) dari aplikasi Evermusic dan Flacbox menggunakan alat gratis, dan kami akan memandu Anda melalui prosesnya.
 
-Buka bagian 'Pustaka Musik' aplikasi dan gulir ke bagian 'Akses cepat'. Ketuk item menu 'Terbaru'.
+Buka bagian 'Perpustakaan' aplikasi dan gulir ke bagian 'Akses cepat'. Ketuk item menu 'Terbaru'.
 
 ![layar pustaka musik](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Di layar 'Terbaru' ketuk tombol 'Lainnya' di sudut kanan atas untuk mengaktifkan menu 'Lebih banyak tindakan'. Ketuk item menu 'Ekspor daftar lagu'.
+Di layar 'Terbaru' ketuk tombol 'Lainnya' di sudut kanan atas untuk mengaktifkan menu 'Tindakan lainnya'. Ketuk item menu 'Ekspor daftar'.
 
 ![layar terbaru](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 
@@ -42,7 +42,7 @@ Untuk tugas kita, memilih CSV adalah cara yang tepat. Kita akan menggunakan file
 
 ![layar ekspor selesai](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_fb3fcd41b94b468c955283c9e64a5ccd~mv2.png)
 
-Setelah ekspor selesai, cukup ketuk tombol 'Tampilkan file', dan aplikasi akan menampilkan file yang dibuat di folder dokumen Anda. Kemudian, ketuk tombol 'Lebih banyak tindakan' di sebelah nama file dan pilih opsi 'Buka di' dari menu. Langkah selanjutnya adalah menyalin file yang diekspor ke komputer desktop Anda. Anda dapat dengan mudah melakukannya dengan memilih opsi AirDrop dari menu 'Buka di'.
+Setelah ekspor selesai, cukup ketuk tombol 'Tampilkan file', dan aplikasi akan menampilkan file yang dibuat di folder dokumen Anda. Kemudian, ketuk tombol 'Tindakan lainnya' di sebelah nama file dan pilih opsi 'Buka di' dari menu. Langkah selanjutnya adalah menyalin file yang diekspor ke komputer desktop Anda. Anda dapat dengan mudah melakukannya dengan memilih opsi AirDrop dari menu 'Buka di'.
 
 ![lebih banyak tindakan untuk file yang diekspor](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_f536f740deec4cefbcd90fa5c2c3a492~mv2.png)
 

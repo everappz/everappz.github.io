@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Risposta breve:** [Evermusic](/products/evermusic) e [Flacbox](/products/flacbox) hanno entrambi un **visualizzatore musicale** a schermo intero che dipinge grafiche in movimento e colorate a tempo con la tua musica. Aprilo dal lettore **Now Playing** (**⋯ Altre azioni > Visualizzazione**) oppure da **Impostazioni > Visualizzazione**, poi scegli un preset o **Auto** e tocca **Avvia visualizzazione**. Sulla schermata del visualizzatore, tocca una volta per mostrare o nascondere i controlli e usa le frecce **Precedente** e **Successivo** per cambiare l'aspetto. Usa il ben noto motore **Milkdrop (projectM)** con **500 preset**, renderizza con **OpenGL** e funziona su **iPhone, iPad e Mac**. I passaggi sono gli stessi in entrambe le app. I passaggi completi sono qui sotto.
+**Risposta breve:** [Evermusic](/products/evermusic) e [Flacbox](/products/flacbox) hanno entrambi un **visualizzatore musicale** a schermo intero che dipinge grafiche in movimento e colorate a tempo con la tua musica. Aprilo dal lettore **Now Playing** (**⋯ Altre azioni > Visualizzazione**) oppure da **Impostazioni > Visualizzazione**, poi scegli un preset o **Automatico** e tocca **Avviare la visualizzazione**. Sulla schermata del visualizzatore, tocca una volta per mostrare o nascondere i controlli e usa le frecce **Precedente** e **Avanti** per cambiare l'aspetto. Usa il ben noto motore **Milkdrop (projectM)** con **500 preset**, renderizza con **OpenGL** e funziona su **iPhone, iPad e Mac**. I passaggi sono gli stessi in entrambe le app. I passaggi completi sono qui sotto.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Visualizzatore musicale: preset Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,10 +42,10 @@ In entrambi i casi, arrivi al **selettore di preset**.
 
 Il selettore di preset è un semplice elenco dove scegli come parte il visualizzatore:
 
-- **Auto** sta in cima all'elenco. Scegli questo per lasciare che l'app scorra tra i preset da sola, passando a uno nuovo ogni **30 secondi** con una **dissolvenza incrociata** morbida. È il modo più facile per goderti lo spettacolo senza toccare nulla.
+- **Automatico** sta in cima all'elenco. Scegli questo per lasciare che l'app scorra tra i preset da sola, passando a uno nuovo ogni **30 secondi** con una **dissolvenza incrociata** morbida. È il modo più facile per goderti lo spettacolo senza toccare nulla.
 - **Qualsiasi preset con nome** (l'elenco è ordinato per nome) avvia il visualizzatore con quell'aspetto esatto. Il preset che hai usato per ultimo viene ricordato ed evidenziato, così è facile ritrovarlo.
 
-Una volta fatta la tua scelta, tocca **Avvia visualizzazione** e lo spettacolo a schermo intero comincia. Come dice l'app: *«Seleziona un preset per partire con esso, oppure usa la modalità Auto che scorre tra i preset, cambiando ogni 30 secondi con una dissolvenza incrociata morbida.»*
+Una volta fatta la tua scelta, tocca **Avviare la visualizzazione** e lo spettacolo a schermo intero comincia. Come dice l'app: *«Seleziona un preset per partire con esso, oppure usa la modalità Auto che scorre tra i preset, cambiando ogni 30 secondi con una dissolvenza incrociata morbida.»*
 
 ## I controlli sulla schermata del visualizzatore
 
@@ -63,8 +63,8 @@ Lo schermo inoltre **resta acceso** mentre il visualizzatore è attivo, così no
 
 Hai due modi facili per cambiare l'aspetto:
 
-1. **A mano.** Tocca lo schermo per mostrare i controlli, poi usa le frecce **Precedente** e **Successivo** per muoverti tra i preset uno alla volta. Il titolo e il contatore in alto si aggiornano man mano, e l'app ricorda l'ultimo preset su cui sei arrivato per la volta successiva.
-2. **Automaticamente.** Avvia il visualizzatore in modalità **Auto** (dal selettore di preset). L'app poi scorre tra i preset per te, cambiando ogni **30 secondi** con una delicata dissolvenza incrociata, così lo spettacolo continua a cambiare da solo.
+1. **A mano.** Tocca lo schermo per mostrare i controlli, poi usa le frecce **Precedente** e **Avanti** per muoverti tra i preset uno alla volta. Il titolo e il contatore in alto si aggiornano man mano, e l'app ricorda l'ultimo preset su cui sei arrivato per la volta successiva.
+2. **Automaticamente.** Avvia il visualizzatore in modalità **Automatico** (dal selettore di preset). L'app poi scorre tra i preset per te, cambiando ogni **30 secondi** con una delicata dissolvenza incrociata, così lo spettacolo continua a cambiare da solo.
 
 ## iPhone, iPad e Mac
 

@@ -182,7 +182,7 @@ Evertag est un éditeur de tags musicaux pour iPhone et Mac développé par Ever
 {{% ls-details title="Qu'est-ce qu'Evertag ?" closed="true" %}}
 Evertag est un puissant éditeur de métadonnées musicales et gestionnaire de pochettes d'albums conçu pour iOS et macOS. Il vous donne les outils pour organiser votre collection musicale comme un professionnel, que vos fichiers soient stockés localement ou dans le cloud. Avec une interface épurée et des fonctions d'édition avancées, Evertag facilite la correction des tags manquants, l'ajout de pochettes de haute qualité et s'assure que votre bibliothèque musicale est belle et cohérente.<br><br>
 
-L'app prend en charge une large gamme de formats audio populaires, notamment MP3, FLAC, WAV, M4A, WMA, OGG et bien d'autres. Elle vous permet de modifier les tags courants comme le titre, l'artiste, l'album, le genre, l'année, le numéro de piste, ainsi que les champs étendus comme BPM, numéro de disque, paroles, IDs MusicBrainz et plus. Vous pouvez travailler avec un fichier à la fois ou passer en mode lot pour modifier plusieurs pistes simultanément — parfait pour organiser des albums ou playlists entiers.<br><br>
+L'app prend en charge une large gamme de formats audio populaires, notamment MP3, FLAC, WAV, M4A, WMA, OGG et bien d'autres. Elle vous permet de modifier les tags courants comme le titre, l'artiste, l'album, le genre, l'année, le numéro de piste, ainsi que les champs étendus comme BPM, numéro de disque, paroles, IDs MusicBrainz et plus. Vous pouvez travailler avec un fichier à la fois ou passer en mode par lots pour modifier plusieurs pistes simultanément — parfait pour organiser des albums ou playlists entiers.<br><br>
 
 L'une des fonctionnalités remarquables d'Evertag est sa capacité à récupérer les pochettes d'albums manquantes directement sur Internet ou à vous permettre d'ajouter les vôtres manuellement. Vous pouvez également utiliser l'éditeur de paroles pour ajouter des paroles non synchronisées à vos chansons, améliorant la lecture dans les lecteurs compatibles. L'app prend en charge l'édition sur place, vous pouvez donc modifier les tags audio sans avoir à copier ou déplacer vos fichiers.<br><br>
 
@@ -204,7 +204,7 @@ Cette version est idéale pour les utilisateurs qui souhaitent essayer les fonct
 **Evertag Premium (mensuel, annuel ou à vie)**  <br>
 La mise à niveau vers Premium supprime les publicités et débloque tout le potentiel d'Evertag. Vous obtenez un accès illimité à toutes les fonctionnalités : modifiez plus de 120 tags, édition par lots de plusieurs fichiers, correction de l'encodage et gestion de favoris illimités. Vous pouvez connecter des services de stockage cloud illimités, effectuer des recherches automatiques de tags illimitées et rechercher des pochettes d'albums illimitées.<br><br>
 
-Les utilisateurs Premium bénéficient également d'un accès complet aux paramètres de personnalisation, y compris la possibilité de changer l'icône de l'app et le thème. Ce plan est idéal pour les collectionneurs de musique, les DJs ou toute personne gérant de grandes bibliothèques musicales sur différents appareils et plateformes cloud.<br><br>
+Les utilisateurs Premium bénéficient également d'un accès complet aux paramètres de personnalisation, y compris la possibilité de changer le thème. Ce plan est idéal pour les collectionneurs de musique, les DJs ou toute personne gérant de grandes bibliothèques musicales sur différents appareils et plateformes cloud.<br><br>
 
 **Options tarifaires**  <br>
 • Premium mensuel — 1,99 $/mois  <br>
@@ -229,7 +229,7 @@ Vous pouvez également déconnecter les comptes cloud connectés dans l'applicat
 {{% /ls-details %}}
 
 {{% ls-details title="Comment modifier les métadonnées des fichiers de musique téléchargée localement sur iPhone ?" closed="true" %}}
-Une fois l'application installée, ouvrez l'écran « Fichiers locaux » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ».<br>
+Une fois l'application installée, ouvrez l'onglet « Fichiers » et faites défiler jusqu'à la section « Fichiers sur cet iPhone ».<br>
 De là, choisissez « Ouvrir des fichiers... » si vous devez sélectionner plusieurs fichiers audio ou « Ouvrir un dossier... » si vous souhaitez choisir un dossier de musique.<br>
 L'app analysera le contenu du dossier et tous les fichiers audio trouvés seront sélectionnés.<br>
 Naviguez vers votre dossier de musique, appuyez sur « Ouvrir » pour confirmer votre sélection et les fichiers seront ajoutés à l'éditeur de tags.<br>
@@ -247,12 +247,12 @@ Votre dossier sera ajouté à la section « Fichiers sur cet iPhone » offrant u
 {{% ls-details title="Comment ajouter des paroles aux chansons dans Evertag ?" closed="true" %}}
 Vous pouvez ajouter des paroles intégrées à vos pistes dans l'app Evertag en suivant ces étapes :<br><br>
 * Commencez à modifier un fichier audio en appuyant dessus.<br>
-* Appuyez sur « Afficher les tags étendus » pour passer l'éditeur de tags en mode avancé.<br>
+* Appuyez sur « Afficher les balises étendues » pour passer l'éditeur de tags en mode avancé.<br>
 * Faites défiler jusqu'à la section « Paroles non synchronisées » et appuyez sur le champ de texte.<br>
 * Appuyez sur l'élément de menu « Ajouter une nouvelle page ».<br>
 * Dans la section « Langue », sélectionnez la langue des paroles ou laissez vide pour utiliser l'anglais par défaut.<br>
 * Dans la section « Texte », entrez vos paroles en texte brut ou au format LRC avec des codes temporels. Un exemple est affiché à l'écran. Vous pouvez également trouver des paroles au format LRC sur [lyricsify.com](https://www.lyricsify.com/)<br>
-* Appuyez sur « Terminé » pour confirmer les modifications sur l'écran actuel et l'écran d'édition des paroles.<br>
+* Appuyez sur « OK » pour confirmer les modifications sur l'écran actuel et l'écran d'édition des paroles.<br>
 * Fermez l'écran d'édition des paroles et appuyez sur « Enregistrer » pour appliquer les modifications au fichier actuel.<br><br>
 
 Tutoriel plus détaillé disponible ici :<br>
@@ -263,9 +263,9 @@ Tutoriel plus détaillé disponible ici :<br>
 {{% ls-details title="Comment transférer de la musique vers Evertag depuis mon ordinateur ?" closed="true" %}}
 Vous pouvez connecter votre ordinateur ou NAS personnel via SMB, WebDAV. Vous pouvez également utiliser le Partage de fichiers iTunes pour transférer de la musique.<br><br>
 
-Pour connecter un ordinateur via le protocole **SMB**, appuyez sur « Se connecter au stockage cloud » → SMB.<br>
+Pour connecter un ordinateur via le protocole **SMB**, appuyez sur « Connecter un stockage cloud » → SMB.<br>
 Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partagé,<br>
-entrez l'identifiant et le mot de passe et appuyez sur « Terminé ».<br>
+entrez l'identifiant et le mot de passe et appuyez sur « OK ».<br>
 Si la connexion réussit, vous verrez le stockage connecté dans la section « Stockage cloud ».<br><br>
 
 Tutoriel complet disponible ici :<br>
@@ -279,7 +279,7 @@ Tutoriel complet disponible ici :<br>
 
 **Wi-Fi Drive** est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil via un navigateur de bureau.<br>
 Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi.<br>
-Ouvrez « Connexions » → « Ordinateur » → « Se connecter via Wi-Fi » et activez le serveur.<br>
+Ouvrez « Fichiers » → « Ordinateur » → « Se connecter en utilisant le Wi-Fi » et activez le serveur.<br>
 Ouvrez ensuite un navigateur de bureau et entrez l'URL de l'application.<br>
 Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Comment télécharger des fichiers ?" closed="true" %}}
 Avant de pouvoir télécharger des fichiers audio et modifier des tags audio, vous devez connecter un service de stockage cloud.<br>
-Ouvrez l'écran « Connexions » et ajoutez votre fournisseur de stockage cloud.<br>
+Ouvrez l'onglet « Fichiers » et ajoutez votre fournisseur de stockage cloud.<br>
 Une fois ajouté, vous pouvez commencer à télécharger des fichiers dans l'app.<br><br>
 
 Pour télécharger des fichiers depuis le cloud :<br>
@@ -339,7 +339,7 @@ Une fois la modification des métadonnées terminée, appuyez sur le bouton « E
 
 Si vous modifiez un fichier stocké dans le cloud, l'app vous propose plusieurs options pour mettre à jour les métadonnées du fichier. Ces comportements peuvent être personnalisés dans les paramètres :<br><br>
 
-• **Afficher un message de confirmation** – Lorsqu'activé, l'app vous demandera confirmation avant de mettre à jour le fichier dans le cloud.<br>
+• **Afficher le message de confirmation** – Lorsqu'activé, l'app vous demandera confirmation avant de mettre à jour le fichier dans le cloud.<br>
 • **Mettre à jour automatiquement les métadonnées du fichier** – Lorsqu'activé, l'app appliquera les modifications au fichier cloud juste après l'enregistrement.<br>
 • **Ne pas mettre à jour les métadonnées du fichier** – Lorsqu'activé, l'app ignorera la mise à jour des métadonnées du fichier cloud après modification.<br><br>
 
@@ -348,7 +348,7 @@ Vous pouvez trouver et modifier ces options dans les paramètres d'Evertag dans 
 
 
 {{% ls-details title="Comment ajouter un nouveau compte ?" closed="true" %}}
-Pour connecter un service cloud, ouvrez l'onglet « Connexions » → sélectionnez l'élément de menu « Se connecter au stockage cloud » → choisissez un service de stockage cloud dans la liste → entrez vos identifiants et appuyez sur « Terminé ».<br><br>
+Pour connecter un service cloud, ouvrez l'onglet « Fichiers » → sélectionnez l'élément de menu « Connecter un stockage cloud » → choisissez un service de stockage cloud dans la liste → entrez vos identifiants et appuyez sur « OK ».<br><br>
 
 Si vous rencontrez des problèmes, assurez-vous que votre connexion Internet est active et vérifiez votre identifiant et mot de passe.<br><br>
 
@@ -363,7 +363,7 @@ Si vous devez modifier plusieurs fichiers situés dans votre stockage cloud, act
 Une fois activé, des cases à cocher apparaîtront à côté de chaque fichier. Vous pouvez alors effectuer des actions sur des fichiers individuels ou sélectionner plusieurs fichiers pour appliquer des actions en masse.<br><br>
 
 Actions disponibles pour les fichiers sélectionnés :<br>
-• <strong>Télécharger</strong> – Téléchargez un fichier ou dossier du stockage cloud vers la section « Fichiers locaux ».<br>
+• <strong>Télécharger</strong> – Téléchargez un fichier ou dossier du stockage cloud vers la section « Fichiers dans cette application ».<br>
 • <strong>Déplacer</strong> – Déplacez un fichier ou dossier vers un autre dossier dans le stockage cloud.<br>
 • <strong>Renommer</strong> – Renommez un fichier ou dossier sur le stockage distant.<br>
 • <strong>Supprimer</strong> – Supprimez définitivement un fichier ou dossier du stockage cloud.<br>
@@ -375,11 +375,11 @@ S'il n'y a pas assez d'espace pour afficher toutes les options, un bouton « Plu
 
 
 {{% ls-details title="Comment modifier plusieurs fichiers comme un seul fichier ?" closed="true" %}}
-Avec le « mode lot », vous pouvez modifier plusieurs fichiers à la fois et appliquer des modifications de métadonnées partagées rapidement et efficacement.<br><br>
+Avec le « mode par lots », vous pouvez modifier plusieurs fichiers à la fois et appliquer des modifications de métadonnées partagées rapidement et efficacement.<br><br>
 
-Pour activer le mode lot :<br>
+Pour activer le mode par lots :<br>
 • Faites défiler jusqu'en bas de l'écran.<br>
-• Appuyez sur le bouton « Modifier plusieurs fichiers simultanément ».<br><br>
+• Appuyez sur le bouton « Modifier des fichiers simultanément ».<br><br>
 
 Ce mode est particulièrement utile lorsque vous devez appliquer le même nom d'album, artiste, genre ou d'autres champs de métadonnées sur plusieurs fichiers audio.
 {{% /ls-details %}}

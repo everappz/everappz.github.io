@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Edytor tagów** to główny ekran aplikacji Evertag, gdzie możesz przeglądać i edytować metadane plików audio. Otwórz ten ekran, naciskając plik z sekcji **Pliki lokalne** lub z dowolnego podłączonego konta **chmury**.
+**Edytor tagów** to główny ekran aplikacji Evertag, gdzie możesz przeglądać i edytować metadane plików audio. Na iPhonie jest to karta **Edytor**. Otwórz ten ekran, naciskając plik z karty **Pliki** lub z dowolnego podłączonego konta **pamięci w chmurze**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -35,7 +35,7 @@ Domyślnie aplikacja otwiera edytor tagów w trybie pojedynczego pliku z włącz
 
 **Tytuł utworu, Podtytuł, Artysta albumu, Album, Artysta, Kompozytor, Wykonawca, Gatunek, Komentarz, Liczba uderzeń na minutę, Podcast, Kompilacja, Numer dysku, Numer ścieżki, Łączna liczba ścieżek, Ocena, Rok**
 
-Aby uzyskać dostęp do wszystkich dostępnych tagów, przewiń na dół ekranu i naciśnij opcję **Pokaż rozszerzone tagi**. Przełączy to edytor do trybu rozszerzonego, umożliwiając edycję ponad **120 pól metadanych**, w tym **Tagów MusicBrainz**, **Tekstów piosenek**, **Klasyfikacji doradczych**, wartości replay-gain, porządku sortowania, metadanych podcastów i nie tylko. Użyj **Ustawienia → Edytor tagów audio → Przyciski na ekranie głównym**, aby trwale włączyć Pokaż rozszerzone tagi, tak aby był zawsze widoczny.
+Aby uzyskać dostęp do wszystkich dostępnych tagów, przewiń na dół ekranu i naciśnij opcję **Wyświetl rozszerzone tagi**. Przełączy to edytor do trybu rozszerzonego, umożliwiając edycję ponad **120 pól metadanych**, w tym **Tagów MusicBrainz**, pola **Tekst piosenki**, **Klasyfikacji doradczych**, wartości replay-gain, porządku sortowania, metadanych podcastów i nie tylko. Użyj **Ustawienia → Edytor tagów audio → Przyciski na głównym ekranie**, aby trwale włączyć Wyświetl rozszerzone tagi, tak aby był zawsze widoczny.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bottom Actions Panel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,7 +47,7 @@ Możesz wejść w tryb wsadowy na dwa sposoby:
 
 1. **Z menedżera plików**  
    - Naciśnij **Więcej akcji** (•••) w prawym górnym rogu.  
-   - Naciśnij **Wybrać**, wybierz wiele plików, a następnie naciśnij **Edytuj tagi audio**.
+   - Naciśnij **Wybierz**, wybierz wiele plików, a następnie naciśnij **Edytuj tagi audio**.
 
 2. **Z edytora tagów**  
    - Otwórz dowolny plik, przewiń na dół i naciśnij **Edytuj pliki jednocześnie**, aby załadować wszystkie pliki z tego samego folderu.
@@ -60,7 +60,7 @@ Po edycji naciśnij **Zapisz**, aby zastosować zmiany.
 
 ## Edytuj teksty piosenek
 
-Rozszerzony edytor udostępnia pole **Teksty piosenek**. Naciśnij je, aby otworzyć listę tekstów — każdy wpis ma własny język i opis, więc jeden utwór może przechowywać kilka tłumaczeń.
+Rozszerzony edytor udostępnia pole **Tekst piosenki**. Naciśnij je, aby otworzyć listę tekstów — każdy wpis ma własny język i opis, więc jeden utwór może przechowywać kilka tłumaczeń.
 
 Nie musisz wpisywać tekstów od zera. Edytor zawiera skróty do wyszukiwania jednym dotknięciem do najpopularniejszych baz tekstów piosenek, wstępnie wypełnionych artystą i tytułem bieżącego utworu:
 
@@ -104,12 +104,12 @@ Użyj pola **Ocena**, aby przyznać utworowi osobisty wynik od jednej do pięciu
 **Klasyfikacja doradcza** oznacza zawartość utworu za pomocą jednej z wartości ze standardu Parental Advisory, używanego przez iTunes Store i większość platform muzycznych:
 
 - **Bez zastrzeżeń** — wartość domyślna dla utworów bez informacji o poradach rodzicielskich. Plik jest traktowany jako odpowiedni dla wszystkich słuchaczy i nie będzie wyświetlać żadnej etykiety doradczej w odtwarzaczach, które respektują ten tag.
-- **Explicit** — utwór zawiera wulgarny język lub treść. Odtwarzacze respektujące kontrolę rodzicielską (aplikacja Music, aplikacja Apple TV, eksport Spotify, Plex itp.) wyświetlą oznaczenie **E** obok tytułu i, gdy ograniczenia są włączone na urządzeniu lub koncie, mogą ukryć utwór w profilach dzieci lub odmówić jego odtwarzania.
-- **Czyste** — ocenzurowana lub zredagowana wersja inaczej wyraźnego utworu. Odtwarzacze wyświetlają oznaczenie **C**, aby słuchacze mogli odróżnić czystą wersję od oryginalnego wyraźnego mastera, co jest przydatne, gdy obie wersje żyją w tej samej bibliotece.
+- **Treści dla dorosłych** — utwór zawiera wulgarny język lub treść. Odtwarzacze respektujące kontrolę rodzicielską (aplikacja Music, aplikacja Apple TV, eksport Spotify, Plex itp.) wyświetlą oznaczenie **E** obok tytułu i, gdy ograniczenia są włączone na urządzeniu lub koncie, mogą ukryć utwór w profilach dzieci lub odmówić jego odtwarzania.
+- **Czysty** — ocenzurowana lub zredagowana wersja inaczej wyraźnego utworu. Odtwarzacze wyświetlają oznaczenie **C**, aby słuchacze mogli odróżnić czystą wersję od oryginalnego wyraźnego mastera, co jest przydatne, gdy obie wersje żyją w tej samej bibliotece.
 
 Powinieneś ustawić lub poprawić to pole, gdy:
 
-- Plik ma błędną etykietę (na przykład czyste wydanie radiowe, które zostało błędnie oznaczone jako Explicit, lub odwrotnie).
+- Plik ma błędną etykietę (na przykład czyste wydanie radiowe, które zostało błędnie oznaczone jako Treści dla dorosłych, lub odwrotnie).
 - Utwory zostały zripowane lub pobrane bez tagu i teraz są wyświetlane jako Bez zastrzeżeń, mimo że zawierają wyraźną treść — niezbędne do prawidłowego działania kontroli rodzicielskiej i bibliotek udostępnianych rodzinie.
 - Przygotowujesz album do przesłania lub udostępnienia i potrzebujesz, aby każdy utwór miał spójne metadane.
 - Chcesz, aby CarPlay, ekran blokady, odtwarzacze w stylu Apple Music lub oprogramowanie DJ wyświetlały prawidłowe oznaczenie **E** / **C** obok tytułu.
@@ -165,13 +165,13 @@ Możesz dostosować sposób skalowania okładek w ustawieniach aplikacji.
 
 ### Zapisz okładkę albumu
 
-Ta akcja zapisuje bieżącą okładkę albumu do folderu **Dokumenty**, dzięki czemu możesz ją później ponownie wykorzystać.
+Ta akcja zapisuje bieżącą okładkę albumu jako plik obrazu w wybranym folderze, dzięki czemu możesz ją później ponownie wykorzystać.
 
 ### Normalizuj kodowanie
 
 Ta akcja normalizuje kodowanie tekstu wszystkich tagów w metadanych pliku audio. Jest szczególnie pomocna, jeśli przechodzisz z komputera z systemem Windows, gdzie pliki mogą używać różnych kodowań wyświetlanych jako nieczytelne lub zniekształcone znaki na Mac.
 
-### Ręczne wyszukiwanie tagów
+### Ręczne wyszukiwanie tagów audio
 
 Ręczne wyszukiwanie metadanych albumu za pomocą bazy danych MusicBrainz.  
 
@@ -193,7 +193,7 @@ Ręczne wyszukiwanie metadanych albumu za pomocą bazy danych MusicBrainz.
   {{< ls-card title="" subtitle="Select Audio Tags" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Naciśnij **Zrobione**, aby zastosować wybrane metadane do swojego utworu.
+Naciśnij **Gotowe**, aby zastosować wybrane metadane do swojego utworu.
 
 ### Usuń tagi audio
 
@@ -210,13 +210,13 @@ Wybierz sposób skalowania okładek albumów podczas zapisywania w plikach audio
 ### Opcje zapisywania tagów
 
 - **ID3v2.4** — gdy włączone, aplikacja zapisuje tagi w formacie ID3v2.4, gdy to możliwe. Wyłącz, aby wrócić do szerzej obsługiwanego ID3v2.3, jeśli tagi audio nie są poprawnie wyświetlane na starszych odtwarzaczach lub urządzeniach.
-- **Duplikaty tagów** — gdy włączone, typowe pola metadanych są duplikowane do obu sekcji tagów pliku. Poprawia to zgodność ze starszymi odtwarzaczami audio, ale w większości przypadków nie jest wymagane.
+- **Duplikuj tagi** — gdy włączone, typowe pola metadanych są duplikowane do obu sekcji tagów pliku. Poprawia to zgodność ze starszymi odtwarzaczami audio, ale w większości przypadków nie jest wymagane.
 
-### Opcje aktualizacji metadanych pliku w chmurze
+### Zaktualizuj pliki online
 
 Możesz kontrolować, jak aplikacja aktualizuje metadane dla plików audio przechowywanych w usługach chmurowych:
 
-- **Pokaż komunikat potwierdzenia**  
+- **Wyświetl komunikat potwierdzenia**  
   Zapytaj przed zastosowaniem zmian metadanych do plików w chmurze.
 
 - **Automatycznie aktualizuj metadane pliku**  
@@ -235,6 +235,6 @@ Wybierz, co się dzieje z lokalnymi pobranymi kopiami plików w chmurze po edycj
 - **Nie usuwaj pobranego pliku**  
   Zachowaj pobrany plik na urządzeniu po edycji.
 
-### Przyciski ekranu głównego
+### Przyciski na głównym ekranie
 
-Dostosuj, jakie akcje pojawiają się na ekranie głównym edytora tagów (Automatyczne wyszukiwanie tagów, Ręczne wyszukiwanie tagów, Wyszukaj okładkę albumu, Zapisz okładkę albumu, Normalizuj kodowanie, Usuń tagi audio). Możesz również przełączyć **Pokaż rozszerzone tagi** i **Edytuj pliki jednocześnie**, tak aby edytor zawsze otwierał się w preferowanym trybie.
+Dostosuj, jakie akcje pojawiają się na ekranie głównym edytora tagów (Automatyczne wyszukiwanie tagów audio, Ręczne wyszukiwanie tagów audio, Wyszukaj okładkę albumu, Zapisz okładkę albumu, Normalizuj kodowanie, Usuń tagi audio). Możesz również przełączyć **Wyświetl rozszerzone tagi** i **Edytuj pliki jednocześnie**, tak aby edytor zawsze otwierał się w preferowanym trybie.

@@ -24,7 +24,7 @@ Bluesound VAULT har en intern hårddisk och fungerar som en nätverksansluten la
 
    ![Everappz-applikationer](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Öppna skärmen "Anslutningar" och välj menyalternativet "Anslut en molntjänst".
+4. Öppna skärmen "Anslutningar" och välj menyalternativet "Anslut en molnlagring".
 
    ![Evermusic Anslutningar-skärm](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

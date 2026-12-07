@@ -36,18 +36,18 @@ Aceasta acoperă practic fiecare format modern cu pierderi și fără pierderi p
 
 ## Controale de Redare
 
-În partea de jos a ecranului playerului, veți vedea butoane pentru Redare, Pauză, Piesa Următoare și Piesa Anterioară. Există, de asemenea, butoane opționale precum Următori 30 sec. și Anteriori 30 sec. pe care le puteți activa în setările aplicației (utile pentru audiobooks). Puteți derula rapid înainte sau înapoi ținând apăsate butoanele Următor / Anterior. Pentru a sări la o parte specifică a unei piese, trageți cursorul de redare.
+În partea de jos a ecranului playerului, veți vedea butoane pentru Redare, Pauză, Piesa Următoare și Piesa Anterioară. Există, de asemenea, butoane opționale precum Salt înainte în timp și Salt înapoi în timp pe care le puteți activa în setările aplicației (utile pentru audiobooks). Puteți derula rapid înainte sau înapoi ținând apăsate butoanele Următor / Anterior. Pentru a sări la o parte specifică a unei piese, trageți cursorul de redare.
 
 ## Repetare și Aleatoriu
 
 Atingeți butonul de repetare pentru a trece prin modurile de repetare:
 
-- **Repetare Toate** — repetă în buclă toate piesele din coada dvs.
-- **Repetare Una** — repetă doar piesa curentă.
-- **Oprire după Piesă** — face pauză când piesa curentă se termină.
-- **Fără Repetare** — redă coada o singură dată fără a repeta.
+- **Repetare: Toate** — repetă în buclă toate piesele din coada dvs.
+- **Repetare: Unu** — repetă doar piesa curentă.
+- **Repetare: Oprire** — face pauză când piesa curentă se termină.
+- **Repetare: Dezactivat** — redă coada o singură dată fără a repeta.
 
-Utilizați butonul **Aleatoriu** pentru a randomiza ordinea pieselor din coadă.
+Utilizați butonul **Amestecare** pentru a randomiza ordinea pieselor din coadă.
 
 ## Controlul Volumului
 
@@ -63,7 +63,7 @@ Pentru AirPlay, căutați butonul **AirPlay** în partea de jos a playerului. At
 
 ## Egalizator Audio
 
-Flacbox include un **egalizator cu 10 benzi** cu presetări în stil iPod. Atingeți Egalizator în vizualizarea volumului, apoi porniți-l în colțul din dreapta sus. Puteți folosi presetări precum Acustic și Amplificare Bași sau ajusta fiecare bandă de frecvență cu cursoarele. Creați propriile presetări, salvați-le sub orice nume și amplificați volumul global cu preamplificatorul. Avem instrucțiuni mai detaliate despre cum să utilizați egalizatorul [aici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox include un **egalizator cu 10 benzi** cu presetări în stil iPod. Atingeți Egalizator audio în vizualizarea volumului, apoi porniți-l în colțul din dreapta sus. Puteți folosi presetări precum Acoustic și Bass Booster sau ajusta fiecare bandă de frecvență cu cursoarele. Creați propriile presetări, salvați-le sub orice nume și amplificați volumul global cu preamplificatorul. Avem instrucțiuni mai detaliate despre cum să utilizați egalizatorul [aici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Audio Player Equalizer" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -74,8 +74,8 @@ Flacbox include un **egalizator cu 10 benzi** cu presetări în stil iPod. Ating
 Pentru unele stiluri de player, există o bară de instrumente dedicată în partea de sus a playerului pe ecran complet. Această bară de instrumente adăpostește trei butoane utile:
 
 - **Căutare** — localizați rapid o piesă specifică în coada playerului dvs.
-- **Control Viteză de Redare** — ajustați viteza de redare de la 0,02× la 3,00×. Perfect pentru audiobooks, podcasturi și prelegeri. Atingeți Normal pentru a reveni la viteza implicită.
-- **Marcaje Audio** — creați mai multe marcaje pe piesă. Avem instrucțiuni complete despre cum să utilizați marcajele [aici](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
+- **Viteză** — ajustați viteza de redare de la 0,02× la 3,00×. Perfect pentru audiobooks, podcasturi și prelegeri. Atingeți Normal pentru a reveni la viteza implicită.
+- **Marcaje** — creați mai multe marcaje pe piesă. Avem instrucțiuni complete despre cum să utilizați marcajele [aici](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic).
 
 ## Coada Playerului
 
@@ -92,8 +92,8 @@ Pentru a vizualiza comentariile piesei și versurile integrate, precum și fiși
 1. Deschideți **Setări**.
 2. Mergeți la **Player Audio**.
 3. Selectați **Personalizare**.
-4. Atingeți **Butoane pe ecranul principal**.
-5. Activați **Comentarii**.
+4. Atingeți **Acțiuni pe ecranul principal**.
+5. Activați **Versuri**.
 
 După aceea, atingeți butonul de coadă al playerului din partea de jos a ecranului de mai multe ori pentru a comuta de la vizualizarea cu copertă / coadă la vizualizarea cu comentarii. Pe ecranul Comentarii, glisați la dreapta pentru a comuta între **Comentarii**, **Versuri Integrate** și **Fișierul LRC**. Instrucțiuni complete sunt disponibile [aici](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 
@@ -105,18 +105,18 @@ După aceea, atingeți butonul de coadă al playerului din partea de jos a ecran
 
 Fiecare piesă din coada playerului audio are un meniu cu mai multe acțiuni, accesat atingând butonul cu trei puncte lângă titlul piesei.
 
-- **Redare Următoare** — adaugă piesa în fruntea cozii playerului.
-- **Adăugare la Listă de Redare** — include piesa într-o listă de redare, cu opțiunea de a crea una nouă.
-- **Adăugare la Favorite** — marchează piesa ca favorită pentru acces rapid.
-- **Descărcare** — salvează piesa în fișierele locale, apărând în fila **Fișiere Locale** și în secțiunea **Muzică Offline**.
-- **Editare Etichete Audio** — deschide editorul de etichete audio integrat pentru a corecta metadatele lipsă, modificând piesa în stocarea dvs.
-- **Afișare în Dosar** — dezvăluie dosarul unde este stocat fișierul audio.
+- **Redare în continuare** — adaugă piesa în fruntea cozii playerului.
+- **Adăugați la lista de redare** — include piesa într-o listă de redare, cu opțiunea de a crea una nouă.
+- **Adăugați la favorite** — marchează piesa ca favorită pentru acces rapid.
+- **Descărcare** — salvează piesa în fișierele locale, apărând în fila **Fișiere Locale** și în secțiunea **Fișiere din această aplicație**.
+- **Editați etichetele audio** — deschide editorul de etichete audio integrat pentru a corecta metadatele lipsă, modificând piesa în stocarea dvs.
+- **Afișați în folder** — dezvăluie dosarul unde este stocat fișierul audio.
 - **Afișare în Finder** — pentru fișierele importate de pe Mac, dezvăluie dosarul unde se află fișierul audio pe Mac-ul dvs.
-- **Deschidere În** — exportă fișierul audio în altă aplicație.
-- **Ștergere din Coadă** — elimină piesa selectată din coada playerului audio.
-- **Ștergere din Serviciul Cloud** — șterge piesa atât din biblioteca muzicală, cât și din stocarea cloud. **Această acțiune este ireversibilă.**
-- **Ștergere din Fișierele Locale** — șterge piesa atât din biblioteca muzicală, cât și din stocarea locală. **Această acțiune este ireversibilă.**
-- **Ștergere din Biblioteca Muzicală** — șterge piesa din biblioteca dvs. muzicală, păstrând fișierul în stocare.
+- **Deschideți în** — exportă fișierul audio în altă aplicație.
+- **Ștergeți din coadă** — elimină piesa selectată din coada playerului audio.
+- **Ștergeți din stocarea în cloud** — șterge piesa atât din biblioteca muzicală, cât și din stocarea cloud. **Această acțiune este ireversibilă.**
+- **Ștergeți din fișierele locale** — șterge piesa atât din biblioteca muzicală, cât și din stocarea locală. **Această acțiune este ireversibilă.**
+- **Ștergeți din bibliotecă** — șterge piesa din biblioteca dvs. muzicală, păstrând fișierul în stocare.
 
 Aceleași opțiuni sunt disponibile pentru elementul în curs de redare din coada playerului audio, pe care îl puteți accesa atingând pictograma **Mai Multe Acțiuni** lângă titlul piesei.
 
@@ -128,15 +128,15 @@ Aceleași opțiuni sunt disponibile pentru elementul în curs de redare din coad
 
 Atingeți butonul **Mai Multe Acțiuni** «...» din partea stângă a titlului piesei în curs de redare pentru a vedea acțiuni suplimentare.
 
-- **Continuare Redare** — reluați de unde ați rămas, inclusiv coada și poziția media. Deosebit de util pentru audiobooks. Activat în setările aplicației.
+- **Continuați redarea** — reluați de unde ați rămas, inclusiv coada și poziția media. Deosebit de util pentru audiobooks. Activat în setările aplicației.
 - **Căutare** — localizați rapid o piesă specifică în coada playerului audio.
 - **Marcaje** — vizualizați lista marcajelor audio create.
-- **Comentarii** — vizualizați comentariile piesei și versurile integrate, precum și fișierele LRC. Instrucțiuni complete [aici](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Versuri** — vizualizați comentariile piesei și versurile integrate, precum și fișierele LRC. Instrucțiuni complete [aici](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Viteză** — ajustați viteza de redare după preferință.
 - **Recente** — accesați o listă de piese redate recent.
 - **Favorite** — vizualizați colecția dvs. de piese favorite.
 - **Egalizator Audio** — activați egalizatorul audio.
-- **Temporizator Somn** — setați un temporizator pentru a opri redarea după un interval specificat. Excelent pentru acele momente când doriți să adormiți cu muzica preferată.
+- **Temporizator de somn** — setați un temporizator pentru a opri redarea după un interval specificat. Excelent pentru acele momente când doriți să adormiți cu muzica preferată.
 - **Salvare Coadă ca Listă de Redare** — salvați coada curentă a playerului audio ca o nouă listă de redare.
 - **Ștergere Coadă** — goliți coada playerului și opriți redarea.
 - **Setări** — accesați setările playerului audio.
@@ -170,7 +170,7 @@ Pe ecranul playerului, atingeți cele trei puncte pentru a accesa Recente și Fa
 
 ## Apple CarPlay (iPhone)
 
-Conectați iPhone-ul la mașina dvs. prin USB sau Apple CarPlay wireless și Flacbox apare pe ecranul principal CarPlay, gata să redea muzică în siguranță în timp ce conduceți. Interfața CarPlay include file dedicate pentru Bibliotecă, Conexiuni, Fișiere Locale și Setări, cu controale de redare, aleatoriu, repetare, gestionarea cozii și egalizatorul audio, toate disponibile fără a ridica telefonul. Configurați experiența CarPlay în Setări → CarPlay — opțiuni de sortare, paginare, culoarea gradientului pictogramelor meniului, dacă imaginile sunt încărcate și o opțiune pentru a face pauză automată a redării când vă conectați la CarPlay.
+Conectați iPhone-ul la mașina dvs. prin USB sau Apple CarPlay wireless și Flacbox apare pe ecranul principal CarPlay, gata să redea muzică în siguranță în timp ce conduceți. Interfața CarPlay include file dedicate pentru Bibliotecă, Conexiuni, Fișiere Locale și Setări, cu controale de redare, aleatoriu, repetare, gestionarea cozii și egalizatorul audio, toate disponibile fără a ridica telefonul. Configurați experiența CarPlay în Setări → CarPlay — opțiuni de sortare, paginare, schema de culori, dacă imaginile sunt încărcate și o opțiune pentru a face pauză automată a redării când vă conectați la CarPlay.
 
 [Citiți ghidul complet CarPlay](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -180,11 +180,11 @@ Conectați iPhone-ul la mașina dvs. prin USB sau Apple CarPlay wireless și Fla
 
 ## Widget-uri Ecran Principal (iPhone și iPad)
 
-Flacbox suportă widget-urile Ecranului Principal și Ecranului de Blocare iOS pentru a putea vedea și controla redarea dintr-o privire. Asigurați-vă că Widget-urile sunt activate în Setări → Widget-uri → Activare Widget-uri, apoi apăsați lung Ecranul Principal sau Ecranul de Blocare, atingeți **+**, căutați **Flacbox** și adăugați un widget. Widget-ul se actualizează în timpul redării pentru a afișa coperta, titlul și artistul piesei în curs de redare.
+Flacbox suportă widget-urile Ecranului Principal și Ecranului de Blocare iOS pentru a putea vedea și controla redarea dintr-o privire. Asigurați-vă că Widget-urile sunt activate în Setări → Widgeturi → Activare Widget-uri, apoi apăsați lung Ecranul Principal sau Ecranul de Blocare, atingeți **+**, căutați **Flacbox** și adăugați un widget. Widget-ul se actualizează în timpul redării pentru a afișa coperta, titlul și artistul piesei în curs de redare.
 
 ## Fereastra Mini Player (exclusiv Mac)
 
-Utilizatorii de Mac pot folosi un mini player compact mereu deasupra. Mutați cursorul în colțul din dreapta jos al ferestrei Flacbox, redimensionați-o la dimensiunea minimă și atingeți butonul de restrângere. Mențineți-o deasupra oricărei alte ferestre selectând Fereastră → Afișare Fereastră Mereu Deasupra din bara de meniuri — perfect pentru a menține vizibilitatea controalelor muzicii în timp ce lucrați în altă aplicație.
+Utilizatorii de Mac pot folosi un mini player compact mereu deasupra. Mutați cursorul în colțul din dreapta jos al ferestrei Flacbox, redimensionați-o la dimensiunea minimă și atingeți butonul de restrângere. Mențineți-o deasupra oricărei alte ferestre selectând Fereastră → Afișare ferestre întotdeauna deasupra din bara de meniuri — perfect pentru a menține vizibilitatea controalelor muzicii în timp ce lucrați în altă aplicație.
 
 ## Scurtături Tastatură (exclusiv Mac)
 
@@ -196,25 +196,26 @@ Pentru a accesa setările, atingeți butonul Mai Mult de pe ecranul playerului �
 
 ### General
 
-Aceste setări acoperă aspectele fundamentale ale playerului audio, inclusiv coada de redare, ieșirea audio și salvarea stării playerului.
+Aceste setări acoperă aspectele fundamentale ale playerului audio, inclusiv coada de redare, ieșirea audio și salvarea cozii de redare și a poziției de redare.
 
-- **Mod de Repetare** — alegeți cum se comportă playerul audio când o piesă se termină:
-  - **Repetare Toate** — redă din nou toate piesele din coada dvs.
-  - **Repetare Una** — repetă doar piesa curentă.
-  - **Oprire după Piesă** — face pauză la redare când piesa curentă se termină.
-  - **Fără Repetare** — permite cozii dvs. să fie redată fără repetare.
-- **Mod Aleatoriu** — randomizează ordinea pieselor din coada dvs. Îl puteți dezactiva sau activa.
-- **Codec Audio** — alegeți motorul audio utilizat pentru redare:
-  - **System Codec + FFmpeg** — prioritizează codecul audio al sistemului acolo unde este posibil, îmbunătățind compatibilitatea și stabilitatea. Corecția tonului și ajustările ratei de eșantionare a ieșirii audio pot fi limitate în acest mod.
-  - **FFmpeg** — forțează codecul FFmpeg pentru toate fișierele audio, permițând ajustarea corecției tonului și a ratei de eșantionare a ieșirii audio.
-- **Rata de Eșantionare a Ieșirii Audio** — ajustați rata de eșantionare a ieșirii audio pentru a optimiza calitatea sunetului, deosebit de utilă cu un DAC extern. Valori disponibile: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** și **96 kHz**.
-- **Numărul de Canale ale Ieșirii Audio** — pentru sisteme audio multicanal cu un DAC extern, specificați numărul de canale: **Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround** și **SDDS**.
+- **Repetare** — alegeți cum se comportă playerul audio când o piesă se termină:
+  - **Toate** — redă din nou toate piesele din coada dvs.
+  - **Unu** — repetă doar piesa curentă.
+  - **Oprire** — face pauză la redare când piesa curentă se termină.
+  - **Dezactivat** — permite cozii dvs. să fie redată fără repetare.
+- **Amestecare** — randomizează ordinea pieselor din coada dvs. Porniți comutatorul (**Activat**) sau opriți-l (**Dezactivat**).
+- **Motor de redare** — alegeți motorul audio utilizat pentru redare:
+  - **Standard** — folosește decodorul integrat al sistemului (AVPlayer), cu accelerare hardware și consum redus de baterie. Corecția tonului și ajustările ratei de eșantionare a ieșirii audio nu sunt disponibile cu acest motor.
+  - **Universal** — folosește FFmpeg pentru a accepta o gamă largă de formate media, permițând ajustarea corecției tonului și a ratei de eșantionare a ieșirii audio.
+  - **Efecte sonore** — folosește motorul BASS™, adăugând efecte audio, procesare digitală a semnalului, corecția tonului și setări avansate de redare.
+- **Rata de eșantionare a ieșirii audio** — ajustați rata de eșantionare a ieșirii audio pentru a optimiza calitatea sunetului, deosebit de utilă cu un DAC extern. Valori disponibile: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** și **384 kHz**.
+- **Numărul de canale de ieșire audio** — pentru sisteme audio multicanal cu un DAC extern, specificați numărul de canale: **Mono, Stereo, Center / Left / Right, Center / Left / Right / Surround, ITU BS.775-1, 5.1 Surround** și **SDDS**.
 - **Durata Preferată a Bufferului IO al Ieșirii Audio** — configurați durata bufferului de intrare / ieșire pentru redarea audio. O valoare tipică pentru minimizarea latenței la redarea audio de înaltă rezoluție este de aproximativ **5 milisecunde (0,005 secunde)**. Dimensiunea acceptabilă a bufferului depinde de mediul dvs. hardware și software, deci testați diferite durate pe dispozitivul dvs. țintă și alegeți-o pe cea care echilibrează cel mai bine latența scăzută și redarea fără probleme.
 - **Mod de Ieșire Audio (doar iOS)** — configurați modul de ieșire audio mixat astfel sunetul din Flacbox se amestecă cu alte aplicații. Instrucțiuni detaliate sunt [aici](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
-- **Salvare Poziție Redare** — asigură că aplicația salvează și restaurează poziția de redare pentru piesele din biblioteca muzicală.
-- **Salvare Stare Player Audio** — păstrează starea playerului audio înainte de a închide aplicația. Pentru a continua redarea, atingeți **Continuare Redare** în fruntea oricărui dosar, album, artist sau gen când redeschideți aplicația. Puteți, de asemenea, restaura redarea pentru fișiere individuale atingând piesa specifică.
+- **Salvați poziția de redare** — asigură că aplicația salvează și restaurează poziția de redare pentru piesele din biblioteca muzicală.
+- **Salvare coadă de redare** — salvează coada de redare înainte de a închide aplicația. Pentru a continua redarea, atingeți **Continuați redarea** în fruntea oricărui dosar, album, artist sau gen când redeschideți aplicația. Puteți, de asemenea, restaura redarea pentru fișiere individuale atingând piesa specifică.
 
-Odată ce ați activat atât **Salvare Poziție Redare** cât și **Salvare Stare Player Audio**, deschideți orice dosar, album, artist sau gen și veți vedea un buton **Continuare Redare** în fruntea ecranului împreună cu ultima piesă și poziție salvate. Atingeți-l pentru a relua exact de unde ați rămas.
+Odată ce ați activat atât **Salvați poziția de redare** cât și **Salvare coadă de redare**, deschideți orice dosar, album, artist sau gen și veți vedea un buton **Continuați redarea** în fruntea ecranului împreună cu ultima piesă și poziție salvate. Atingeți-l pentru a relua exact de unde ați rămas.
 
 ### Personalizare
 
@@ -223,13 +224,13 @@ Personalizarea vă permite să personalizați aspectul ecranului playerului audi
 - **Stil Ecran Player Audio** — configurați poziționarea elementelor pe ecranul playerului audio.
 - **Stil Defilare Coperte Albume** — configurați stilul preferat de defilare pentru coperțile albumelor.
 - **Elemente Suplimentare** — activați elemente suplimentare pe ecranul playerului audio. **Informații Format Audio** afișează informațiile audio ale piesei în curs de redare deasupra copertei; **Cursor Volum Audio** afișează cursorul de ieșire audio sub controalele de redare.
-- **Acțiuni Ecran Principal** — configurați ce butoane ar trebui să fie vizibile implicit pe ecranul principal al playerului audio: **Mod Repetare și Aleatoriu, Piesa Următoare și Anterioară, Săritură Timp, Temporizator Somn, Google Chromecast, AirPlay și Bluetooth, Egalizator Audio, Căutare, Marcaje, Viteză, Adăugare Marcaj, Adăugare la Favorite, Comentarii** și altele.
-- **Controale de Redare pe Ecranul de Blocare** — alegeți ce controale apar pe ecranul de blocare. Valori posibile: **Săritură Timp, Adăugare Marcaj, Adăugare la Favorite**.
-- **Butoane Săritură Timp** — alegeți intervalul de timp pentru butoanele de **Săritură Timp**.
+- **Acțiuni pe ecranul principal** — configurați ce butoane ar trebui să fie vizibile implicit pe ecranul principal al playerului audio: **Mod Repetare și Aleatoriu, Pista următoare, Pista anterioară, Salt înapoi în timp, Salt înainte în timp, Temporizator Somn, Google Chromecast, AirPlay și Bluetooth, Egalizator Audio, Căutare, Marcaje, Versuri, Viteză, Adăugare Marcaj, Adăugați la favorite** și altele.
+- **Controale de Redare pe Ecranul de Blocare** — alegeți ce controale apar pe ecranul de blocare. Valori posibile: **Salt înapoi în timp, Salt înainte în timp, Adăugare Marcaj, Adăugați la favorite**.
+- **Salt înainte în timp** / **Salt înapoi în timp** — alegeți intervalul de timp pentru fiecare buton de salt în timp.
 
 ### Încărcare Fișiere
 
-În timpul procesului de încărcare a fișierelor, puteți schimba tipul de rețea utilizat pentru încărcarea pieselor. Opțiuni disponibile: **Wi-Fi**, **Wi-Fi și Date Celulare**.
+În timpul procesului de încărcare a fișierelor, puteți schimba tipul de rețea utilizat pentru încărcarea pieselor. Opțiuni disponibile: **Wi-Fi**, **Wi-Fi și date mobile**.
 
 - **Timp de Preîncărcare** — setați intervalul de timp de buffering. Măriți-l dacă aveți o conexiune de rețea slabă.
 - **Utilizare URL Direct** — când este activat, se folosește un URL direct pentru a încărca piesa dacă serverul îl suportă. Aceasta poate accelera încărcarea pieselor dar poate afecta stabilitatea redării.
@@ -248,7 +249,7 @@ Ajustați viteza de redare a playerului audio de la **0,02× la 3,00×**. Atinge
 
 ### Corecție Ton
 
-Schimbați setările de corecție a tonului folosind valorile predefinite. Puteți, de asemenea, comuta între valorile predefinite și modul precis atingând butonul din colțul din dreapta sus. Corecția tonului este disponibilă în calea codecului FFmpeg, cu un interval de la **-1000 la +1000**.
+Schimbați setările de corecție a tonului folosind valorile predefinite. Puteți, de asemenea, comuta între valorile predefinite și modul precis atingând butonul din colțul din dreapta sus. Corecția tonului este disponibilă cu motoarele de redare **Universal** și **Efecte sonore**, cu un interval de la **-1000 la +1000**.
 
 ### Cache Redare
 

@@ -47,10 +47,10 @@ Bagi **fail tempatan anda, Flacbox mengimbas dahulu pustaka anda** supaya main b
 
 Empat pratetap merangkumi kes-kes biasa:
 
-- **Ringan** — pelarasan lembut (sasaran −20 LUFS, sehingga +6 dB angkatan).
+- **Light** — pelarasan lembut (sasaran −20 LUFS, sehingga +6 dB angkatan).
 - **Standard** — lalai, kelantangan bergaya penstriman (sasaran −16 LUFS, sehingga +12 dB angkatan untuk trek senyap).
-- **Kuat** — pemadanan agresif untuk pustaka yang sangat bercampur (sasaran −14 LUFS, sehingga +18 dB).
-- **Malam** — lebih senyap dan konsisten untuk mendengar waktu malam pada kelantangan rendah (sasaran −23 LUFS).
+- **Strong** — pemadanan agresif untuk pustaka yang sangat bercampur (sasaran −14 LUFS, sehingga +18 dB).
+- **Night** — lebih senyap dan konsisten untuk mendengar waktu malam pada kelantangan rendah (sasaran −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Suite Kesan Audio Baharu
 
@@ -58,14 +58,14 @@ Flacbox 7.6 menambah suite **sebelas kesan audio masa nyata** yang boleh anda su
 
 - **Reverb** — tambah rasa ruang, daripada bilik yang ketat hingga dewan yang besar.
 - **Delay** — gema klasik dengan masa dan maklum balas yang boleh dilaras.
-- **Gema berbilang tap** — ulangan berlapis dan berirama untuk gema yang lebih kaya berbanding satu talian delay.
+- **Multi-tap echo** — ulangan berlapis dan berirama untuk gema yang lebih kaya berbanding satu talian delay.
 - **Chorus** — menebalkan dan meluaskan bunyi dengan mengadun salinan yang sedikit terlaras pic.
 - **Flanger** — bunyi "whoosh" sapuan seperti kapal terbang jet yang dihasilkan oleh delay pendek yang dimodulasi.
 - **Phaser** — pergerakan berpusar yang lancar merentasi spektrum frekuensi.
 - **Auto-wah** — sapuan penapis dipacu envelop yang bertindak balas terhadap dinamik muzik.
 - **Distortion** — daripada kehangatan dan kekasaran halus hingga watak lo-fi penuh.
 - **Compressor** — meratakan bahagian kuat dan senyap untuk bunyi yang lebih terkawal dan mendepan.
-- **Putaran stereo** — mengalihkan bunyi di sekeliling medan stereo untuk imej yang luas dan bergerak.
+- **Stereo rotation** — mengalihkan bunyi di sekeliling medan stereo untuk imej yang luas dan bergerak.
 - **Crossfeed** — mengadun sedikit setiap saluran ke dalam yang lain supaya rakaman yang dipan keras berbunyi **lebih semula jadi pada fon kepala**, lebih hampir dengan cara anda mendengar pembesar suara sebenar dalam sesebuah bilik.
 
 Laraskan mana-mana kawalan dan Flacbox mengingati tetapan anda, jadi bunyi anda kembali tepat seperti anda tinggalkan.
@@ -77,19 +77,19 @@ Untuk pendengar yang mahu menyelami lebih dalam, Flacbox 7.6 memperkenalkan **pe
 14 penapis DSP masa nyata ialah:
 
 1. **Gain** — pemangkasan tahap untuk rantaian.
-2. **Penapis laluan rendah** — memotong frekuensi tinggi di atas frekuensi yang dipilih.
-3. **Penapis laluan tinggi** — memotong frekuensi rendah di bawah frekuensi yang dipilih.
-4. **Penapis laluan jalur** — mengekalkan satu jalur dan membuang selebihnya.
-5. **Penapis takuk** — membuang frekuensi masalah yang sempit secara berpandu.
-6. **EQ puncak** — tingkat atau potong satu jalur berbentuk loceng.
-7. **EQ para rendah** — bentuk segala di bawah sesuatu frekuensi (kawalan bes).
-8. **EQ para tinggi** — bentuk segala di atas sesuatu frekuensi (kawalan trebel).
-9. **Ketepuan soft-clip** — kehangatan dan kelantangan yang lembut serta bermuzik.
+2. **Low-pass filter** — memotong frekuensi tinggi di atas frekuensi yang dipilih.
+3. **High-pass filter** — memotong frekuensi rendah di bawah frekuensi yang dipilih.
+4. **Band-pass filter** — mengekalkan satu jalur dan membuang selebihnya.
+5. **Notch filter** — membuang frekuensi masalah yang sempit secara berpandu.
+6. **Peaking EQ** — tingkat atau potong satu jalur berbentuk loceng.
+7. **Low-shelf EQ** — bentuk segala di bawah sesuatu frekuensi (kawalan bes).
+8. **High-shelf EQ** — bentuk segala di atas sesuatu frekuensi (kawalan trebel).
+9. **Soft-clip saturation** — kehangatan dan kelantangan yang lembut serta bermuzik.
 10. **Bit crusher** — watak digital lo-fi retro yang disengajakan.
 11. **Tremolo** — modulasi kelantangan berirama.
 12. **Delay** — gema pada peringkat DSP yang boleh anda letak di mana-mana dalam rantaian.
 13. **Ring modulator** — tekstur logam, seperti loceng, dan eksperimen.
-14. **Kelebaran stereo** — sempitkan atau luaskan imej stereo.
+14. **Stereo width** — sempitkan atau luaskan imej stereo.
 
 Bersama-sama dengan [penyama grafik 10 jalur](#refreshed-design) dan [suite kesan](#new-audio-effects-suite), pemproses DSP menjadikan Flacbox sebuah **stesen kerja audio mudah alih** sebenar untuk pustaka lossless anda.
 
@@ -152,7 +152,7 @@ Flacbox kekal sebagai pemain hi-res dan lossless, mengendalikan **FLAC, DSD, APE
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimanakah pelarasan kelantangan automatik berfungsi dalam Flacbox?" closed="true" %}}
-Flacbox 7.6 menggunakan **pengukuran kelantangan EBU R128** (piawaian ITU-R BS.1770) untuk mengekalkan trek daripada album berbeza pada kelantangan dirasai yang konsisten, jadi anda tidak perlu melaraskan kelantangan antara lagu. Bagi **fail tempatan, pustaka anda diimbas dahulu** supaya main balik bermula dalam keadaan sudah dilaraskan — tiada kelewatan semasa aplikasi mengukur kelantangan selepas sesebuah trek bermula. Empat pratetap tersedia — **Ringan** (−20 LUFS), **Standard** (−16 LUFS), **Kuat** (−14 LUFS), dan **Malam** (−23 LUFS) — dan ia berfungsi merentasi pustaka bercampur, kompilasi, dan sesi rombak.
+Flacbox 7.6 menggunakan **pengukuran kelantangan EBU R128** (piawaian ITU-R BS.1770) untuk mengekalkan trek daripada album berbeza pada kelantangan dirasai yang konsisten, jadi anda tidak perlu melaraskan kelantangan antara lagu. Bagi **fail tempatan, pustaka anda diimbas dahulu** supaya main balik bermula dalam keadaan sudah dilaraskan — tiada kelewatan semasa aplikasi mengukur kelantangan selepas sesebuah trek bermula. Empat pratetap tersedia — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS), dan **Night** (−23 LUFS) — dan ia berfungsi merentasi pustaka bercampur, kompilasi, dan sesi rombak.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah kesan audio yang ada dalam Flacbox 7.6?" closed="true" %}}

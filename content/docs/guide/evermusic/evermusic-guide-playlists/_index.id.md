@@ -31,11 +31,11 @@ Untuk membuat daftar putar baru, ketuk tombol "+" atau tombol "..." di sudut kan
 Ini memunculkan dialog "Tambahkan lagu", di mana Anda dapat memilih trek mana yang akan ditambahkan ke daftar putar baru. Trek dikategorikan berdasarkan jenis sumber, dan Anda memiliki beberapa opsi:
 
 - **Perpustakaan**: Trek dari perpustakaan musik Anda.
-- **File di Aplikasi Ini**: File audio yang tersimpan di direktori Documents aplikasi.
+- **File dalam aplikasi ini**: File audio yang tersimpan di direktori Documents aplikasi.
 - **File di iPhone/iPad/Mac Ini**: File audio yang terletak di folder lain di perangkat Anda, di luar aplikasi.
 - **Koneksi**: File online yang tersimpan di layanan penyimpanan cloud yang terhubung.
 
-Secara default, Anda hanya dapat menambahkan trek ke daftar putar satu kali. Untuk mengizinkan lagu duplikat dalam daftar putar, aktifkan fitur ini di Pengaturan aplikasi - Perpustakaan musik - Daftar Putar - Duplikat dalam daftar putar - Aktifkan.
+Secara default, Anda hanya dapat menambahkan trek ke daftar putar satu kali. Untuk mengizinkan lagu duplikat dalam daftar putar, aktifkan fitur ini di Pengaturan aplikasi - Perpustakaan - Daftar Putar - Duplikat dalam daftar putar - Aktifkan.
 
 ## Mengimpor Daftar Putar
 
@@ -71,7 +71,7 @@ Saat Anda membuka daftar putar, "Layar detail daftar putar" muncul. Di layar ini
 - **Acak Semua**: Mirip dengan "Putar semua", tetapi mengacak trek sebelum menambahkannya ke antrean pemutar audio.
 - **Mode offline**: Unduh semua trek dari daftar putar ini ke file lokal. Item baru yang ditambahkan ke daftar putar akan diunduh secara otomatis.
 
-## Lebih Banyak Tindakan untuk Daftar Putar di Layar Daftar Putar
+## Tindakan lainnya untuk Daftar Putar di Layar Daftar Putar
 
 Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol "..." di dekat judul daftar putar. Berikut adalah tindakan yang tersedia:
 
@@ -80,17 +80,17 @@ Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol "..." di
 - **Putar nanti:** Menambahkan trek daftar putar ke bagian bawah antrean pemutar yang ada.
 - **Edit gambar:** Edit gambar sampul daftar putar.
 - **Aktifkan mode offline:** Mengaktifkan mode offline untuk daftar putar. Dalam skenario ini, trek yang ada dan baru akan diunduh secara otomatis. Baca lebih lanjut tentang mode offline [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Ekspor daftar lagu:** Anda dapat mengekspor daftar putar ini ke format yang berbeda seperti yang dijelaskan [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Ekspor daftar:** Anda dapat mengekspor daftar putar ini ke format yang berbeda seperti yang dijelaskan [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Tambahkan ke arsip:** Anda dapat mengarsipkan daftar putar ini termasuk file m3u, sampul album, dan semua trek seperti yang dijelaskan [di sini](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
 - **Tambahkan lagu:** Tambahkan lebih banyak lagu ke daftar putar saat ini.
-- **Ubah nama:** Ubah nama daftar putar.
+- **Ganti Nama:** Ubah nama daftar putar.
 - **Hapus daftar putar:** Hapus daftar putar dari Perpustakaan musik. Harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Lebih Banyak Tindakan untuk Daftar Putar" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-more-actions-for-separate-playlist.webp" >}}
 {{< /cards >}}
 
-## Lebih Banyak Tindakan untuk Daftar Putar di Layar Detail Daftar Putar
+## Tindakan lainnya untuk Daftar Putar di Layar Detail Daftar Putar
 
 Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol "..." di sudut kanan atas. Berikut adalah tindakan yang tersedia:
 
@@ -98,12 +98,12 @@ Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol "..." di
 - **Putar berikutnya:** Menambahkan trek daftar putar ke bagian atas antrean pemutar yang ada.
 - **Putar nanti:** Menambahkan trek daftar putar ke bagian bawah antrean pemutar yang ada.
 - **Tambahkan lagu:** Tambahkan lagu baru ke daftar putar.
-- **Susun ulang lagu:** Ubah urutan lagu dalam daftar putar secara manual menggunakan seret dan lepas.
-- **Ubah nama:** Ubah nama daftar putar saat ini.
+- **Ubah urutan lagu:** Ubah urutan lagu dalam daftar putar secara manual menggunakan seret dan lepas.
+- **Ganti Nama:** Ubah nama daftar putar saat ini.
 - **Edit gambar:** Edit sampul album untuk daftar putar saat ini.
-- **Ekspor daftar lagu:** Ekspor daftar putar ini ke format yang berbeda. Anda dapat membaca lebih lanjut [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Ekspor daftar:** Ekspor daftar putar ini ke format yang berbeda. Anda dapat membaca lebih lanjut [di sini](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Tambahkan ke arsip:** Zip daftar putar saat ini termasuk semua trek dan file m3u. Anda dapat membaca lebih lanjut [di sini](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Urutkan:** Ubah urutan trek dalam daftar putar. Opsi pengurutan meliputi "Judul lagu", "Nomor lagu", "Album", "Artis", "Artis album", "Genre", "Komposer", "Rating", "Tahun", "Ketukan per menit", "Durasi", "Nama file", "Tanggal modifikasi file", "Tanggal pembuatan file", dan "Manual". Opsi sortir "Manual" memungkinkan pengurutan ulang lagu secara manual menggunakan seret dan lepas.
+- **Urutkan:** Ubah urutan trek dalam daftar putar. Opsi pengurutan meliputi "Judul trek", "Nomor trek", "Album", "Artis", "Artis album", "Genre", "Komposer", "Penilaian", "Tahun", "Ketukan per menit", "Durasi", "Nama file", "Tanggal modifikasi file", "Tanggal pembuatan file", dan "Manual". Opsi sortir "Manual" memungkinkan pengurutan ulang lagu secara manual menggunakan seret dan lepas.
 - **Cari:** Cari lagu tertentu dalam daftar putar saat ini.
 - **Kisi/Daftar:** Ubah presentasi tata letak layar.
 - **Hapus daftar putar:** Hapus daftar putar dari Perpustakaan musik. Yang penting, tindakan ini tidak menghapus trek dari penyimpanan Anda, dan tidak dapat dibatalkan.
@@ -144,14 +144,14 @@ Setiap trek dalam daftar putar memiliki daftar tindakan, dapat diakses dengan me
 - **Putar nanti:** Menambahkan trek ke bagian bawah antrean pemutar.
 - **Tambahkan ke daftar putar:** Menambahkan trek ke daftar putar.
 - **Tambahkan ke favorit:** Menandai trek sebagai favorit untuk akses cepat.
-- **Unduh:** Membuat trek tersedia secara offline. Akan muncul di antrean transfer dan tab "File Lokal" di bagian "Musik yang diunduh" dari Perpustakaan musik.
-- **Mengedit tag audio:** Membuka editor tag bawaan untuk mengubah metadata trek.
+- **Unduh:** Membuat trek tersedia secara offline. Akan muncul di antrean transfer, tab "File Lokal", dan bagian "File lokal" di Perpustakaan.
+- **Edit tag audio:** Membuka editor tag bawaan untuk mengubah metadata trek.
 - **Buka di:** Mengekspor trek dan membukanya di aplikasi lain.
 - **Tampilkan di folder:** Mengungkapkan folder tempat file audio berada.
 - **Tampilkan di Finder:** Untuk file yang diimpor dari Mac, tindakan ini mengungkapkan folder tempat file audio berada di komputer Mac Anda.
 - **Hapus dari daftar putar:** Menghapus trek dari daftar putar.
-- **Hapus dari layanan cloud:** Menghapus trek dari daftar putar dan layanan cloud terkait. Harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan.
-- **Hapus dari perpustakaan musik:** Menghapus trek dari perpustakaan musik, membiarkan file di penyimpanan tidak tersentuh.
+- **Hapus dari penyimpanan cloud:** Menghapus trek dari daftar putar dan layanan cloud terkait. Harap diperhatikan bahwa tindakan ini tidak dapat dibatalkan.
+- **Hapus dari perpustakaan:** Menghapus trek dari perpustakaan musik, membiarkan file di penyimpanan tidak tersentuh.
 
 ## Aksesibilitas
 
@@ -160,7 +160,7 @@ Aplikasi kami sepenuhnya dapat diakses dengan teknologi VoiceOver, memastikan se
 Untuk menyesuaikan posisi trek dalam daftar putar dengan VoiceOver:
 
 1. Buka daftar putar dan ketuk tombol "Lebih".
-2. Pilih "Ubah Urutan Lagu." Tampilan akan beralih ke mode pengeditan.
+2. Pilih "Ubah urutan lagu." Tampilan akan beralih ke mode pengeditan.
 3. Ketuk ikon indikator pengurutan di dekat judul trek untuk memberikannya fokus.
 4. Ketuk dua kali ikon indikator pengurutan dengan cepat. Pada ketukan kedua, jangan lepaskan jari Anda — tahan sampai Anda mendengar suara yang menandakan sel siap dipindahkan.
 5. Sekarang, Anda dapat memindahkan sel ke posisi baru.

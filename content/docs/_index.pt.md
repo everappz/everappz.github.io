@@ -8,29 +8,29 @@ title: 'Documentação'
 
 {{< ls-docs-search >}}
 
-Esta seção inclui documentação útil para todos os aplicativos Everappz — incluindo instruções de configuração, descrições de recursos e dicas avançadas.
+Esta secção inclui documentação útil para todas as aplicações Everappz — incluindo instruções de configuração, descrições de funcionalidades e dicas avançadas.
 
-Se você é novo ou deseja aprender mais, nossos guias e perguntas frequentes são um ótimo ponto de partida.
+Quer seja novo ou pretenda saber mais, os nossos guias e perguntas frequentes são um ótimo ponto de partida.
 
 ## Começar
 
 {{< cards >}}
-  {{< ls-card icon="book-open" link="/docs/guide" title="Guia do usuário" >}}
+  {{< ls-card icon="book-open" link="/docs/guide" title="Guia do utilizador" >}}
   {{< ls-card icon="question-mark-circle" link="/docs/faq" title="Perguntas frequentes" >}}
   {{< ls-card icon="light-bulb" link="/docs/howto" title="Como fazer" >}}
 {{< /cards >}}
 
-- O **Guia do usuário** ajuda você a instalar, configurar e aproveitar ao máximo nossos aplicativos.
-- As **Perguntas frequentes** cobrem as dúvidas mais comuns que recebemos, economizando seu tempo.
-- O **Como fazer** fornece instruções passo a passo para tarefas e recursos específicos — perfeito para consulta rápida ou solução de problemas.
+- O **Guia do utilizador** ajuda-o a instalar, configurar e tirar o máximo partido das nossas aplicações.
+- As **Perguntas frequentes** abordam as dúvidas mais comuns que recebemos, poupando-lhe tempo.
+- O **Como fazer** fornece instruções passo a passo para tarefas e funcionalidades específicas — perfeito para consulta rápida ou resolução de problemas.
   
 ## Precisa de ajuda?
 
-Se sua pergunta não foi respondida na documentação, visite nossa página de [Suporte](/support) para entrar em contato conosco diretamente. Ficamos felizes em ajudar.
+Se a sua pergunta não foi respondida na documentação, visite a nossa página de [Suporte](/support) para entrar em contacto connosco diretamente. Teremos todo o gosto em ajudar.
 
 ## Informações legais
 
-Para políticas legais, práticas de tratamento de dados e acordos de usuário relacionados aos nossos serviços, consulte os documentos legais abaixo:
+Para políticas legais, práticas de tratamento de dados e acordos de utilizador relacionados com os nossos serviços, consulte os documentos legais abaixo:
 
 {{< cards >}}
   {{< ls-card icon="document-text" link="/legal" title="Centro jurídico" >}}

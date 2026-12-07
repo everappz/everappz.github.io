@@ -72,7 +72,7 @@ Synology QuickConnect ID, port yönlendirme gibi karmaşık ağ ayarlarını yap
 
 ![Bağlantılar](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. **Bulut hizmeti bağla**'yı seçin ve **Synology Drive**'ı seçin.
+2. **Bulut depolama hizmeti bağla**'yı seçin ve **Synology Drive**'ı seçin.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -90,7 +90,7 @@ Manuel yöntem için önceki adımlarda elde ettiğiniz doğrudan IP adresi ve p
    - HTTPS: [https://192.168.18.137:5001](https://192.168.18.137:5001)
 
 2. Gerçek port numarası kurulumunuzun 3. adımında doğrulanabilir.
-3. Synology NAS için **kullanıcı adı** ve **şifrenizi** girin.
+3. Synology NAS için **kullanıcı adı** ve **parolanızı** girin.
 4. Bağlantıyı kurmak için **Giriş Yap**'a dokunun.
 
 ![Manuel Bağlantı](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_8952ec16c92046fd81d62bff4139a97b~mv2.jpg)
@@ -117,7 +117,7 @@ Bu, güvenilmeyen bir ağdan NAS'ınıza erişseniz bile verilerinizin güvende 
 
 ## Adım 6: Müzikte Gezinin ve Çalın
 
-1. Bağlandıktan sonra cihaz **Bağlı Cihazlar** listesinde görünecektir.
+1. Bağlandıktan sonra sunucu **Bulut Depolama** bölümünde görünecektir.
 
 ![Bağlı Cihazlar](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,9 +127,9 @@ Bu, güvenilmeyen bir ağdan NAS'ınıza erişseniz bile verilerinizin güvende 
 
 ## Adım 7: Bağlı Bulut Klasörünü Müzik Kitaplığına Ekleyin
 
-1. Uygulamada **Müzik Kitaplığı** bölümünü açın.
-2. **Müzik Ekle**'yi seçin ve **Bağlantılar**'ı seçin.
-3. Bağlı NAS sunucunuzu seçin ve **Music** klasörünü seçin. **Tamamlandı**'ya dokunun.
+1. Uygulamada **Kütüphane** bölümünü açın.
+2. **Daha Fazla Eylem** düğmesine dokunun, **Dosya Ekle**'yi seçin ve **Bağlantılar**'ı seçin.
+3. Bağlı NAS sunucunuzu seçin ve **Music** klasörünü seçin. **Bitti**'ye dokunun.
 4. Uygulama müzik klasörünü tarayacak ve desteklenen ses dosyalarını müzik kitaplığına ekleyecektir. Meta veriler yüklenecek ve parçalarınız albüm, sanatçı ve türe göre gruplanacaktır.
 
 ## Sonuç

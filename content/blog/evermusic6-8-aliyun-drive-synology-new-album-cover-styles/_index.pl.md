@@ -21,7 +21,7 @@ authors:
 Nowy **pełnoekranowy styl okładki albumu** zapewnia czysty, pozbawiony rozpraszaczy ekran odtwarzania. Widoczne są tylko niezbędne elementy sterowania, pozwalając grafice zająć centralne miejsce.
 
 > Włącz w:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Ustawienia > Odtwarzacz audio > Personalizacja > Styl ekranu odtwarzacza audio`
 
 ## Obsługa Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Przeglądaj swoją bibliotekę z nowymi stylami wizualnymi okładek albumów:
 - CoverFlow
 
 > Dostosuj w:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Ustawienia > Odtwarzacz audio > Personalizacja > Styl przewijania okładek albumów`
 
 ## Kompaktowe Komórki Listy dla Małych Ekranów
 
 Kontroluj układ komórek listy za pomocą **trybu kompaktowego**, zmniejszonych odstępów i **mniejszych ikon**. Pomaga to zmaksymalizować widoczną zawartość na mniejszych urządzeniach.
 
 > Dostosuj w:  
-> `Settings > Personalization > List Cells Style`
+> `Ustawienia > Personalizacja > Wygląd elementów na liście`
 
 ## Zarządzanie Plikami Przeciągnij i Upuść
 
@@ -65,7 +65,7 @@ Grafiki albumów ładują się teraz bardziej wydajnie w:
 - Plikach przechowywanych w chmurze z osadzonymi grafikami
 
 > Włącz obsługę osadzonych okładek dla plików w chmurze w:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Ustawienia > Biblioteka > Okładki albumów > Ładuj okładki albumów dla plików online`
 
 ## Naprawa Okładek Biblioteki iTunes
 
@@ -86,7 +86,7 @@ Tak. Jeśli masz konto Aliyun Drive, możesz je podłączyć do Evermusic bez do
 {{% /ls-details %}}
 
 {{% ls-details title="Czy mogę dostosować styl przewijania okładek albumów?" closed="true" %}}
-Tak. Przejdź do Settings > Audio Player > Personalization > Album Covers Scrolling Style i wybierz spośród sześciu opcji: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder lub CoverFlow.
+Tak. Przejdź do Ustawienia > Odtwarzacz audio > Personalizacja > Styl przewijania okładek albumów i wybierz styl, np. Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder lub Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Czy minimalny ekran odtwarzacza działa ze wszystkimi urządzeniami?" closed="true" %}}

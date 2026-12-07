@@ -182,7 +182,7 @@ Evertag je uređivač glazbenih oznaka za iPhone i Mac koji je razvila tvrtka Ev
 {{% ls-details title="Što je Evertag?" closed="true" %}}
 Evertag je moćan uređivač glazbenih metapodataka i upravitelj omota albuma dizajniran za iOS i macOS. Pruža vam alate za organizaciju vaše glazbene kolekcije kao profesionalac, bilo da su vaše datoteke pohranjene lokalno ili u oblaku. S čistim sučeljem i naprednim značajkama uređivanja, Evertag olakšava popravak oznaka koje nedostaju, dodavanje visokokvalitetnih omota i osiguravanje da vaša glazbena biblioteka izgleda sjajno i ostaje dosljedna.<br><br>
 
-Aplikacija podržava širok raspon popularnih audio formata, uključujući MP3, FLAC, WAV, M4A, WMA, OGG i mnoge druge. Omogućuje uređivanje uobičajenih oznaka kao što su naslov, izvođač, album, žanr, godina, broj pjesme, te proširenih polja poput BPM-a, broja diska, tekstova, MusicBrainz ID-ova i više. Možete raditi s jednom datotekom ili se prebaciti u grupni način za istovremeno uređivanje više pjesama — savršeno za organiziranje cijelih albuma ili popisa za reprodukciju.<br><br>
+Aplikacija podržava širok raspon popularnih audio formata, uključujući MP3, FLAC, WAV, M4A, WMA, OGG i mnoge druge. Omogućuje uređivanje uobičajenih oznaka kao što su naslov, izvođač, album, žanr, godina, broj pjesme, te proširenih polja poput BPM-a, broja diska, tekstova, MusicBrainz ID-ova i više. Možete raditi s jednom datotekom ili uključiti "Skupni način" za istovremeno uređivanje više pjesama — savršeno za organiziranje cijelih albuma ili popisa za reprodukciju.<br><br>
 
 Jedna od istaknutih značajki Evertaga je mogućnost pronalaženja nedostajućih omota albuma izravno s interneta ili ručnog dodavanja vlastitih. Također možete koristiti uređivač tekstova za dodavanje nesinkroniziranih tekstova pjesmama, poboljšavajući reprodukciju u kompatibilnim playerima. Aplikacija podržava uređivanje na mjestu, tako da možete mijenjati audio oznake bez potrebe za kopiranjem ili premještanjem datoteka.<br><br>
 
@@ -204,7 +204,7 @@ Ova verzija je odlična za korisnike koji žele isprobati osnovne značajke Ever
 **Evertag Premium (mjesečno, godišnje ili doživotno)**  <br>
 Nadogradnja na Premium uklanja oglase i otključava puni potencijal Evertaga. Dobivate neograničen pristup svim značajkama: uređivanje 120+ oznaka, grupno uređivanje više datoteka, popravak kodiranja i upravljanje neograničenim favoritima. Možete povezati neograničen broj usluga pohrane u oblaku, izvršiti neograničen broj automatskih pretraživanja oznaka i pretraživati neograničen broj omota albuma.<br><br>
 
-Premium korisnici također dobivaju pristup potpunim postavkama personalizacije, uključujući mogućnost promjene ikone aplikacije i teme. Ovaj plan je idealan za kolekcionare glazbe, DJ-eve ili bilo koga tko upravlja velikim glazbenim bibliotekama na različitim uređajima i platformama u oblaku.<br><br>
+Premium korisnici također dobivaju pristup potpunim postavkama personalizacije, uključujući mogućnost promjene teme. Ovaj plan je idealan za kolekcionare glazbe, DJ-eve ili bilo koga tko upravlja velikim glazbenim bibliotekama na različitim uređajima i platformama u oblaku.<br><br>
 
 **Opcije cijena**  <br>
 • Premium mjesečno — $1.99/mjesečno  <br>
@@ -219,7 +219,7 @@ Svaka premium opcija uključuje isti skup značajki, tako da možete odabrati pl
 Evertag koristi samo službeni SDK i sigurne veze za interakciju s povezanim uslugama u oblaku. Vaša prijava i lozinka nisu dostupni aplikaciji. Svi zahtjevi iz aplikacije prema usluzi u oblaku su šifrirani.<br>
 Kada unesete prijavu i lozinku, aplikacija vam prikazuje službenu stranicu za autorizaciju koju pruža davatelj usluge u oblaku i cijeli proces autorizacije odvija se izvan aplikacije. Davatelj usluge u oblaku šalje auth-token aplikaciji nakon uspješne autorizacije i taj token se koristi za API pozive.<br><br>
 
-Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s pohranom u oblaku. Auth-token je pohranjen na vašem uređaju u sigurnoj sistemskoj pohrani pod nazivom Keychain. Možete preuzeti datoteke s povezane usluge u oblaku na uređaj i te datoteke bit će smještene u direktorij "Documents" aplikacije. Možete ih bilo kada ukloniti koristeći ugrađeni upravitelj datoteka.<br>
+Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s pohranom u oblaku. Auth-token je pohranjen na vašem uređaju u sigurnoj sistemskoj pohrani pod nazivom Keychain. Možete preuzeti datoteke s povezane usluge u oblaku na uređaj i te datoteke bit će smještene u direktorij "Dokumenti" aplikacije. Možete ih bilo kada ukloniti koristeći ugrađeni upravitelj datoteka.<br>
 Aplikacija ne dijeli nikakve informacije s povezanog računa u oblaku. Možete opozvati pristup svom računu u oblaku bilo kada otvaranjem stranice postavki računa u svom web pregledniku.<br><br>
 
 Za odbijanje auth-tokena prijavite se na svoj račun u web pregledniku i idite na stranicu postavki. Tamo možete pronaći sve aplikacije trećih strana koje su povezane s vašim računom u oblaku i ukloniti bilo koju od njih ako više ne želite koristiti tu aplikaciju.<br><br>
@@ -229,31 +229,31 @@ Također možete odspojiti povezane račune u oblaku u aplikaciji i auth-token �
 {{% /ls-details %}}
 
 {{% ls-details title="Kako urediti metapodatke za lokalno preuzetu glazbu na iPhoneu?" closed="true" %}}
-Nakon što instalirate aplikaciju, otvorite zaslon "Local Files" i pomaknite se do odjeljka "Files on this iPhone".<br>
-Odatle odaberite "Open files..." ako trebate odabrati nekoliko audio datoteka ili "Open folder..." ako želite odabrati glazbenu mapu.<br>
+Nakon što instalirate aplikaciju, otvorite karticu "Datoteke" i pomaknite se do odjeljka "Datoteke na ovom iPhoneu".<br>
+Odatle odaberite "Otvoriti datoteke..." ako trebate odabrati nekoliko audio datoteka ili "Otvoriti mapu..." ako želite odabrati glazbenu mapu.<br>
 Aplikacija će skenirati sadržaj mape i sve pronađene audio datoteke bit će odabrane.<br>
-Idite do svoje glazbene mape, dodirnite "Open" za potvrdu odabira i datoteke će biti dodane u uređivač oznaka.<br>
+Idite do svoje glazbene mape, dodirnite "Otvori" za potvrdu odabira i datoteke će biti dodane u uređivač oznaka.<br>
 Ove datoteke bit će uređene izravno s odabranog mjesta bez kopiranja u paket aplikacije.<br><br>
 
 **Dodavanje mape uređaja za brzi pristup**<br>
 Pojednostavite postupak dodavanjem mape koja se nalazi na vašem uređaju u odjeljak brzog pristupa.<br>
 Na ovaj način nećete morati ponavljati korake svaki put kad želite urediti oznake za datoteke u glazbenoj mapi.<br>
-Otvorite zaslon "Local files".<br>
-Pomaknite se do odjeljka "Files on this device" i dodirnite "Connect a folder".<br>
-Odaberite mapu koja se nalazi na vašem uređaju i dodirnite "Open" za potvrdu odabira.<br>
-Vaša mapa bit će dodana u odjeljak "Files on this iPhone" pružajući brzi pristup vašim audio datotekama.<br><br>
+Otvorite zaslon "Lokalne datoteke".<br>
+Pomaknite se do odjeljka "Datoteke na ovom uređaju" i dodirnite "Povezati mapu".<br>
+Odaberite mapu koja se nalazi na vašem uređaju i dodirnite "Otvori" za potvrdu odabira.<br>
+Vaša mapa bit će dodana u odjeljak "Datoteke na ovom iPhoneu" pružajući brzi pristup vašim audio datotekama.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Kako dodati tekstove pjesama u Evertagu?" closed="true" %}}
 Možete dodati ugrađene tekstove svojim pjesmama u aplikaciji Evertag slijedeći ove korake:<br><br>
 * Započnite uređivanje audio datoteke dodirom na nju.<br>
-* Dodirnite "Show extended tags" za prebacivanje uređivača oznaka u napredni način.<br>
+* Dodirnite "Prikazati proširene oznake" za prebacivanje uređivača oznaka u napredni način.<br>
 * Pomaknite se do odjeljka "Lyrics unsynced" i dodirnite tekstualno polje.<br>
 * Dodirnite stavku izbornika "Add new page".<br>
-* U odjeljku "Language" odaberite jezik teksta ili ostavite prazno za korištenje engleskog prema zadanim postavkama.<br>
-* U odjeljku "Text" unesite tekst u običnom tekstu ili LRC formatu s vremenskim kodovima. Primjer je prikazan na zaslonu. LRC-formatirane tekstove možete pronaći i na [lyricsify.com](https://www.lyricsify.com/)<br>
-* Dodirnite "Done" za potvrdu promjena na trenutnom zaslonu i zaslonu za uređivanje tekstova.<br>
-* Zatvorite zaslon za uređivanje tekstova i dodirnite "Save" za primjenu promjena na trenutnu datoteku.<br><br>
+* U odjeljku "Jezik" odaberite jezik teksta ili ostavite prazno za korištenje engleskog prema zadanim postavkama.<br>
+* U odjeljku "Tekst" unesite tekst u običnom tekstu ili LRC formatu s vremenskim kodovima. Primjer je prikazan na zaslonu. LRC-formatirane tekstove možete pronaći i na [lyricsify.com](https://www.lyricsify.com/)<br>
+* Dodirnite "Gotovo" za potvrdu promjena na trenutnom zaslonu i zaslonu za uređivanje tekstova.<br>
+* Zatvorite zaslon za uređivanje tekstova i dodirnite "Spremiti" za primjenu promjena na trenutnu datoteku.<br><br>
 
 Detaljniji vodič dostupan je ovdje:<br>
 [Kako urediti tekstove za audio datoteke na iPhoneu ili MAC-u](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
@@ -263,10 +263,10 @@ Detaljniji vodič dostupan je ovdje:<br>
 {{% ls-details title="Kako prenijeti glazbu u Evertag s računala?" closed="true" %}}
 Možete povezati svoje računalo ili osobni NAS koristeći SMB, WebDAV. Alternativno, koristite iTunes File Sharing za prijenos glazbe.<br><br>
 
-Za povezivanje računala koristeći **SMB** protokol dodirnite "Connect to cloud storage" → SMB.<br>
+Za povezivanje računala koristeći **SMB** protokol dodirnite "Povezati pohranu u oblaku" → SMB.<br>
 Unesite IP adresu računala i naziv dijeljene mape u polje URL koristeći format smb://computer-ip-address/shared-folder-name,<br>
-unesite prijavu i lozinku i dodirnite "Done".<br>
-Ako je vaša veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Cloud storage".<br><br>
+unesite prijavu i lozinku i dodirnite "Gotovo".<br>
+Ako je vaša veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Pohrana u oblaku".<br><br>
 
 Potpuni vodič dostupan je ovdje:<br>
 [Prenesite datoteke s računala na iPhone koristeći SMB protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -279,7 +279,7 @@ Potpuni vodič dostupan je ovdje:<br>
 
 **Wi-Fi Drive** je popularna tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj koristeći desktop preglednik.<br>
 Za korištenje ove značajke vaš uređaj i računalo trebaju biti povezani na istu Wi-Fi mrežu.<br>
-Otvorite "Connections" → "Computer" → "Connect via Wi-Fi" i omogućite poslužitelj.<br>
+Otvorite "Datoteke" → "Računalo" → "Povezati se putem Wi-Fi-a" i omogućite poslužitelj.<br>
 Nakon toga otvorite desktop preglednik i unesite URL iz aplikacije.<br>
 Možete povući datoteke s računala na otvorenu web stranicu i pojavit će se na uređaju.<br><br>
 
@@ -313,14 +313,14 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Kako preuzeti datoteke?" closed="true" %}}
 Prije nego što možete preuzeti audio datoteke i urediti audio oznake, morate povezati uslugu pohrane u oblaku.<br>
-Otvorite zaslon "Connections" i dodajte svog davatelja pohrane u oblaku.<br>
+Otvorite karticu "Datoteke" i dodajte svog davatelja pohrane u oblaku.<br>
 Nakon dodavanja možete početi preuzimati datoteke u aplikaciju.<br><br>
 
 Za preuzimanje datoteka iz oblaka:<br>
 – Otvorite povezanu uslugu pohrane u oblaku.<br>
 – Idite do mape koju želite preuzeti.<br>
-– Dodirnite gumb "More actions" ("...") u gornjem desnom kutu i odaberite stavku izbornika "Select".<br>
-– Odaberite datoteke ili mape koje želite preuzeti i dodirnite akciju "Download".<br>
+– Dodirnite gumb "Više radnji" ("...") u gornjem desnom kutu i odaberite stavku izbornika "Odabrati".<br>
+– Odaberite datoteke ili mape koje želite preuzeti i dodirnite akciju "Preuzeti".<br>
 {{% /ls-details %}}
 
 
@@ -335,20 +335,20 @@ Također možete uređivati audio datoteke pohranjene lokalno na vašem uređaju
 {{% /ls-details %}}
 
 {{% ls-details title="Kako automatski ažurirati metapodatke datoteke na usluzi u oblaku?" closed="true" %}}
-Nakon što završite s uređivanjem metapodataka, dodirnite gumb "Save" u gornjem desnom kutu za primjenu promjena na odabrane datoteke.<br><br>
+Nakon što završite s uređivanjem metapodataka, dodirnite gumb "Spremiti" u gornjem desnom kutu za primjenu promjena na odabrane datoteke.<br><br>
 
 Ako uređujete datoteku pohranjenu u oblaku, aplikacija vam nudi nekoliko opcija za ažuriranje metapodataka datoteke. Ova ponašanja mogu se prilagoditi u postavkama:<br><br>
 
-• **Prikaži poruku potvrde** – Kada je omogućeno, aplikacija će vas upitati za potvrdu prije ažuriranja datoteke u oblaku.<br>
-• **Automatski ažuriraj metapodatke datoteke** – Kada je omogućeno, aplikacija će primijeniti promjene na datoteku u oblaku odmah nakon spremanja.<br>
-• **Ne ažuriraj metapodatke datoteke** – Kada je omogućeno, aplikacija će preskočiti ažuriranje metapodataka datoteke u oblaku nakon uređivanja.<br><br>
+• **Prikazati poruku o potvrdi** – Kada je omogućeno, aplikacija će vas upitati za potvrdu prije ažuriranja datoteke u oblaku.<br>
+• **Automatski ažurirati metapodatke datoteke** – Kada je omogućeno, aplikacija će primijeniti promjene na datoteku u oblaku odmah nakon spremanja.<br>
+• **Ne ažurirati metapodatke datoteke** – Kada je omogućeno, aplikacija će preskočiti ažuriranje metapodataka datoteke u oblaku nakon uređivanja.<br><br>
 
 Ove opcije možete pronaći i izmijeniti u postavkama Evertaga u odjeljku postavki ažuriranja metapodataka.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Kako dodati novi račun?" closed="true" %}}
-Za povezivanje usluge u oblaku otvorite karticu "Connections" → odaberite stavku izbornika "Connect to cloud storage" → odaberite uslugu pohrane u oblaku s popisa → unesite svoje vjerodajnice i dodirnite "Done".<br><br>
+Za povezivanje usluge u oblaku otvorite karticu "Datoteke" → odaberite stavku izbornika "Povezati pohranu u oblaku" → odaberite uslugu pohrane u oblaku s popisa → unesite svoje vjerodajnice i dodirnite "Gotovo".<br><br>
 
 Ako naiđete na probleme, provjerite je li vaša internetska veza aktivna i dvaput provjerite svoju prijavu i lozinku.<br><br>
 
@@ -363,23 +363,23 @@ Ako trebate urediti nekoliko datoteka koje se nalaze na vašoj pohrani u oblaku,
 Nakon aktivacije pojavit će se potvrdni okviri pored svake datoteke. Zatim možete izvršiti akcije na pojedinačnim datotekama ili odabrati više datoteka za primjenu skupnih akcija.<br><br>
 
 Dostupne akcije za odabrane datoteke:<br>
-• <strong>Preuzmi</strong> – Preuzmite datoteku ili mapu iz pohrane u oblaku u odjeljak "Local Files".<br>
+• <strong>Preuzmi</strong> – Preuzmite datoteku ili mapu iz pohrane u oblaku u odjeljak "Datoteke u ovoj aplikaciji".<br>
 • <strong>Premjesti</strong> – Premjestite datoteku ili mapu u drugu mapu unutar pohrane u oblaku.<br>
 • <strong>Preimenuj</strong> – Preimenujte datoteku ili mapu na udaljenoj pohrani.<br>
 • <strong>Izbriši</strong> – Trajno izbrišite datoteku ili mapu iz pohrane u oblaku.<br>
 • <strong>Sortiraj</strong> – Sortirajte datoteke po imenu, veličini ili datumu uređivanja.<br>
 • <strong>Mreža/Popis</strong> – Prebacujte se između tablice i prikaza sličica.<br><br>
 
-Ako nema dovoljno prostora za prikaz svih opcija, pojavit će se gumb "More actions". Dodirnite ga za pristup potpunom popisu dostupnih akcija.
+Ako nema dovoljno prostora za prikaz svih opcija, pojavit će se gumb "Više radnji". Dodirnite ga za pristup potpunom popisu dostupnih akcija.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Kako urediti nekoliko datoteka kao jednu datoteku?" closed="true" %}}
-S "grupnim načinom" možete urediti više datoteka odjednom i brzo i učinkovito primijeniti zajedničke promjene metapodataka.<br><br>
+Pomoću opcije "Skupni način" možete urediti više datoteka odjednom i brzo i učinkovito primijeniti zajedničke promjene metapodataka.<br><br>
 
 Za aktiviranje grupnog načina:<br>
 • Pomaknite se do dna zaslona.<br>
-• Dodirnite gumb "Edit several files simultaneously".<br><br>
+• Dodirnite gumb "Urediti datoteke istovremeno".<br><br>
 
 Ovaj način je posebno koristan kada trebate primijeniti isti naziv albuma, izvođača, žanr ili druga polja metapodataka na više audio datoteka.
 {{% /ls-details %}}

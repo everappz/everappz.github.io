@@ -1,9 +1,9 @@
 ---
-title: "Transmita música do armazenamento em nuvem no iPhone com Evermusic"
+title: "Transmita música do armazenamento na nuvem no iPhone com o Evermusic"
 date: 2016-05-26
-description: "Transmita música do Google Drive, Dropbox ou OneDrive no iPhone e iPad com Evermusic. Libere espaço no dispositivo e ouça offline sem sincronização do iTunes."
-keywords: ["Evermusic", "reprodutor de música na nuvem", "aplicativo de música iOS", "transmitir música da nuvem", "música offline iPhone", "reprodutor de música Google Drive", "transmissão de música Dropbox", "reprodutor MP3 iPhone", "liberar espaço iPhone", "música via SMB", "reproduzir música do armazenamento em nuvem iOS", "reprodutor de música sem iTunes"]
-tags: ["áudio", "transmissão", "reprodutor", "mp3", "download", "GoogleDrive", "Dropbox", "música na nuvem", "reprodução offline"]
+description: "Transmita música do Google Drive, Dropbox ou OneDrive no iPhone e iPad com o Evermusic. Liberte espaço no dispositivo e ouça offline sem sincronização com o iTunes."
+keywords: ["Evermusic", "leitor de música na nuvem", "aplicação de música iOS", "transmitir música da nuvem", "música offline iPhone", "leitor de música Google Drive", "transmissão de música Dropbox", "leitor MP3 iPhone", "libertar espaço iPhone", "música via SMB", "reproduzir música do armazenamento na nuvem iOS", "leitor de música sem iTunes"]
+tags: ["áudio", "transmissão", "leitor", "mp3", "download", "GoogleDrive", "Dropbox", "música na nuvem", "reprodução offline"]
 cascade:
   type: docs
 authors:
@@ -16,88 +16,88 @@ authors:
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_00c5356db3a24db6a6a37e353b774d56~mv2.jpg)
 
-**Resumo:** O Evermusic permite transmitir sua biblioteca musical diretamente do Google Drive, Dropbox, OneDrive e outros serviços de nuvem no iPhone ou iPad. Sem necessidade de sincronização com o iTunes. Baixe faixas para ouvir offline e libere espaço no dispositivo.
+**Resumo:** O Evermusic permite transmitir a sua biblioteca de música diretamente do Google Drive, Dropbox, OneDrive e outros serviços na nuvem no iPhone ou iPad. Sem necessidade de sincronização com o iTunes. Transfira faixas para ouvir offline e liberte espaço no dispositivo.
 
-## Por que transmitir música do armazenamento em nuvem?
+## Porquê transmitir música a partir do armazenamento na nuvem?
 
-Se sua biblioteca musical ocupa 50 GB, mas seu iPhone tem apenas 32 GB de espaço, armazenar tudo localmente não é uma opção. O Evermusic resolve isso transmitindo música diretamente do seu armazenamento em nuvem, mantendo o espaço do dispositivo livre para outros aplicativos e mídias.
+Se a sua biblioteca de música ocupa 50 GB, mas o seu iPhone tem apenas 32 GB de espaço, armazenar tudo localmente não é opção. O Evermusic resolve isto transmitindo música diretamente do seu armazenamento na nuvem, mantendo o espaço do dispositivo livre para outras aplicações e conteúdos multimédia.
 
-## Baixe faixas para ouvir offline
+## Transfira faixas para ouvir offline
 
-O Evermusic suporta reprodução offline. Baixe seus álbuns, faixas, artistas ou playlists favoritos diretamente para o dispositivo. Ouça sem conexão com a internet durante viagens, deslocamentos ou em áreas sem sinal.
+O Evermusic suporta reprodução offline. Transfira os seus álbuns, faixas, artistas ou listas de reprodução favoritos diretamente para o dispositivo. Ouça sem ligação à internet durante viagens, deslocações ou em zonas sem rede.
 
-## Reprodução suave com buffering inteligente
+## Reprodução fluida com buffering inteligente
 
-O buffering avançado garante troca rápida de faixas e reprodução contínua. A experiência permanece suave, seja transmitindo da nuvem ou reproduzindo arquivos baixados.
+O buffering avançado garante uma mudança rápida de faixas e uma reprodução contínua. A experiência mantém-se fluida, quer esteja a transmitir a partir da nuvem quer a reproduzir ficheiros transferidos.
 
-## Esqueça o iTunes — faça upload para a nuvem
+## Esqueça o iTunes — carregue para a nuvem
 
-Sem necessidade do processo de sincronização do iTunes. Faça upload dos seus arquivos de áudio para o armazenamento em nuvem preferido a partir de qualquer Mac ou PC e reproduza-os instantaneamente pelo Evermusic no iPhone ou iPad.
+Sem necessidade do processo de sincronização do iTunes. Carregue os seus ficheiros de áudio para o armazenamento na nuvem preferido a partir de qualquer Mac ou PC e reproduza-os instantaneamente através do Evermusic no iPhone ou iPad.
 
 ## Como reproduzir música do Google Drive no iPhone
 
-A configuração leva cerca de dois minutos. Aqui está um guia passo a passo:
+A configuração demora cerca de dois minutos. Eis um guia passo a passo:
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_09c03b8445784d23b632534939b328dd~mv2.png)
 
-### Passo 1: Conecte sua conta na nuvem
+### Passo 1: Ligue a sua conta na nuvem
 
 O Evermusic suporta Google Drive, Dropbox, Box, OneDrive, MediaFire, MEGA, Yandex.Disk, pCloud, HiDrive, MyDrive, SMB e WebDAV.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_3433be90b41f4fe7988383929751b5ec~mv2.png)
 
-### Passo 2: Instale o aplicativo de nuvem no seu computador
+### Passo 2: Instale a aplicação da nuvem no seu computador
 
-Baixe o cliente de armazenamento em nuvem (ex.: Google Drive) no seu Mac ou PC.
+Transfira o cliente de armazenamento na nuvem (p. ex., Google Drive) para o seu Mac ou PC.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_0e710dbbbb1f47328015575bb25deee0~mv2.png)
 
-### Passo 3: Faça upload dos seus arquivos de música
+### Passo 3: Carregue os seus ficheiros de música
 
-Arraste seus arquivos de áudio para a pasta de armazenamento em nuvem no computador ou faça upload pela interface web.
+Arraste os seus ficheiros de áudio para a pasta de armazenamento na nuvem no computador ou carregue-os através da interface web.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_0d0f8accee4642debdaa5e88e104b875~mv2.png)
 
-### Passo 4: Adicione seu serviço de nuvem no Evermusic
+### Passo 4: Adicione o seu serviço na nuvem no Evermusic
 
 Abra o Evermusic no seu iPhone ou iPad.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_db1789de9eb2413ca71b809c5e76e00e~mv2.jpg)
 
-Vá para a aba "Conexões" e selecione "Conectar um serviço de nuvem."
+Vá ao separador "Ligações" e selecione "Ligar um armazenamento na nuvem."
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_c5999a87b4cf4d04bf2714e6ee48c954~mv2.jpg)
 
-Faça login no seu serviço de nuvem. O Evermusic usa suas credenciais apenas para conexão e nunca acessa seus arquivos sem permissão.
+Inicie sessão no seu serviço na nuvem. O Evermusic utiliza as suas credenciais apenas para a ligação e nunca acede aos seus ficheiros sem permissão.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_8586211e0aa2491b92aca15671140f5c~mv2.jpg)
 
 ### Passo 5: Comece a reproduzir
 
-Navegue pela conta na nuvem conectada, abra uma pasta de música e toque em um arquivo para reproduzir.
+Navegue pela conta na nuvem ligada, abra uma pasta de música e toque num ficheiro para o reproduzir.
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_e76a89fe369140618cc552e5c86cfa8a~mv2.jpg)
 
-[Baixe o Evermusic na App Store](https://apps.apple.com/us/app/evermusic-offline-music-player-cloud-streamer/id885367198?ls=1&mt=8) e comece a transmitir sua biblioteca musical na nuvem hoje.
+[Transfira o Evermusic na App Store](https://apps.apple.com/us/app/evermusic-offline-music-player-cloud-streamer/id885367198?ls=1&mt=8) e comece hoje a transmitir a sua biblioteca de música na nuvem.
 
 ## Perguntas frequentes
 
 {{% ls-details title="O Evermusic é gratuito?" closed="true" %}}
-O Evermusic é gratuito para download com recursos premium opcionais. Transmissão básica na nuvem e reprodução offline estão disponíveis na versão gratuita.
+O Evermusic é gratuito para transferir, com funcionalidades premium opcionais. A transmissão básica a partir da nuvem e a reprodução offline estão disponíveis na versão gratuita.
 {{% /ls-details %}}
 
-{{% ls-details title="Quais serviços de nuvem o Evermusic suporta?" closed="true" %}}
-Google Drive, Dropbox, Box, OneDrive, MediaFire, MEGA, Yandex.Disk, pCloud, HiDrive, MyDrive, compartilhamentos de arquivos SMB e servidores WebDAV.
+{{% ls-details title="Que serviços na nuvem o Evermusic suporta?" closed="true" %}}
+Google Drive, Dropbox, Box, OneDrive, MediaFire, MEGA, Yandex.Disk, pCloud, HiDrive, MyDrive, partilhas de ficheiros SMB e servidores WebDAV.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso ouvir música offline com o Evermusic?" closed="true" %}}
-Sim. Baixe qualquer álbum, artista, playlist ou faixa individual para reprodução offline diretamente no aplicativo.
+Sim. Transfira qualquer álbum, artista, lista de reprodução ou faixa individual para reprodução offline diretamente na aplicação.
 {{% /ls-details %}}
 
-{{% ls-details title="Quais formatos de áudio o Evermusic reproduz?" closed="true" %}}
+{{% ls-details title="Que formatos de áudio o Evermusic reproduz?" closed="true" %}}
 O Evermusic suporta MP3, FLAC, AAC, WAV, ALAC, AIFF, OPUS, OGG e muitos outros formatos.
 {{% /ls-details %}}
 
 {{% ls-details title="Ainda preciso do iTunes para transferir música?" closed="true" %}}
-Não. Faça upload da sua música para qualquer serviço de nuvem suportado a partir do computador e depois transmita ou baixe pelo Evermusic no iPhone ou iPad.
+Não. Carregue a sua música para qualquer serviço na nuvem suportado a partir do computador e depois transmita-a ou transfira-a através do Evermusic no iPhone ou iPad.
 {{% /ls-details %}}

@@ -39,7 +39,7 @@ Flacbox har smart buffering til jævn streaming og en indbygget downloadmanager,
 
 ### Automatisk Organiseret Musikbibliotek
 
-Når du importerer lydspor, scanner Flacbox deres metadata og organiserer dem i et overskueligt musikbibliotek — grupperet efter Sange, Ikke-afspillede sange, Album, Albumkunstnere, Kunstnere, Genrer og Komponister. Brug den indbyggede søgning til at finde noget på få sekunder, filtrer efter kilde (online sky / offline / enhed), og vælg mellem Simple / Grupperet / Fanebladet bibliotekslayout. For biblioteker med blandede 'diverse artister'-kompilationer tilbyder Flacbox dedikerede visninger Alle album / Eksklusive album / Solo-album for at vise de rigtige resultater uden støj.
+Når du importerer lydspor, scanner Flacbox deres metadata og organiserer dem i et overskueligt musikbibliotek — grupperet efter Sange, Ikke-afspillede sange, Album, Albumkunstnere, Kunstnere, Genrer og Komponister. Brug den indbyggede søgning til at finde noget på få sekunder, filtrer efter kilde (online sky / offline / enhed), og vælg mellem bibliotekslayoutene Simpel menu / Fanemenu. For biblioteker med blandede 'diverse artister'-kompilationer tilbyder Flacbox dedikerede visninger Alle album / Eksklusive album / Solo-album for at vise de rigtige resultater uden støj.
 
 ### Ret Metadata og Taggé Din Musik
 
@@ -51,7 +51,7 @@ Flyt musik mellem din computer og din iPhone eller iPad med et af disse værktø
 
 ### Tilpas Din Lyd med Equalizeren
 
-Flacbox inkluderer en 10-bånds equalizer med iPod-stil forudindstillinger (Akustisk, Basbooster, Klassisk, Dance, Rock, Pop, Jazz og mange flere), en forforstærker og muligheden for at gemme dine egne forudindstillinger. Hvad enten du tuner til et par audiofil-IEMs, en HomePod mini eller et bilanlæg, kan du forme lyden præcis, som du kan lide det.
+Flacbox inkluderer en 10-bånds equalizer med iPod-stil forudindstillinger (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz og mange flere), en forforstærker og muligheden for at gemme dine egne forudindstillinger. Hvad enten du tuner til et par audiofil-IEMs, en HomePod mini eller et bilanlæg, kan du forme lyden præcis, som du kan lide det.
 
 ### Venlig over for Lydbøger
 
@@ -77,7 +77,7 @@ Denne vejledning guider dig gennem hver del af Flacbox på iPhone, iPad og Mac �
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="Musikbibliotek" subtitle="Sange, Album, Kunstnere, Genrer, Komponister — synkroniser, søg, rediger metadata." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Afspilningslister" subtitle="Byg, importer M3U / M3U8 / CUE, omarranger og eksporter til M3U / CSV / TXT." >}}
+{{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="Playlister" subtitle="Byg, importer M3U / M3U8 / CUE, omarranger og eksporter til M3U / CSV / TXT." >}}
 
 {{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="Lokale filer" subtitle="Offline musik, USB-drev, Wi-Fi Drive, filmanager, offline mapper." >}}
 

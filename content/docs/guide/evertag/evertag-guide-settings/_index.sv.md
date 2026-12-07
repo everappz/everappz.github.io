@@ -15,8 +15,8 @@ readingTime: 14
 På den här skärmen kan du komma åt applikationsinställningarna och uppgradera den till Premium-versionen. Inställningarnas rot är grupperad i följande avsnitt:
 
 - **Köp och uppdateringar** — uppgradera till Premium, återställ köp, visa programuppdatering / "Vad är nytt"
-- **Appinställningar** — lösenordskod, filhanterare, ljudtaggeditor, Wi-Fi Drive, personalisering, fönsterinställningar (iPad/Mac), språk
-- **Feedback och mer** — betygsätt appen, skicka feedback, berätta för en vän, prenumerera, utforska fler appar
+- **Appinställningar** — redigerare för ljudtaggar, filhanterare, Wi-Fi Drive, lösenkod, personalisering, fönster (iPad/Mac), språk
+- **Feedback och mer** — betygsätt appen, skicka feedback, dela denna app, nyheter och uppdateringar, hämta fler appar
 - **Hjälp** — Hjälpcenter, Användarguide, Hur man gör, FAQ
 - **Juridik och integritet** — Villkor, Sekretesspolicy, Juridiska meddelanden, Analys och datainsamling
 
@@ -42,10 +42,6 @@ Du kan också försöka trycka på knappen "Återställ köp" i appinställninga
 
 För att återställa ditt köp på den nya enheten, använd menyn **Köp -> Återställ köp**. Du kommer att se listan över dina köp. Om du inte ser alla dina köp, kontrollera om enheten är ansluten till samma iTunes-konto som användes för att göra köpen och se till att iCloud är aktiverat.
 
-## Prova Premium gratis
-
-Du kan uppgradera till Premium-versionen gratis men bara under en begränsad tid med hjälp av den här menyn. Titta bara på en annons eller berätta för dina vänner om den här appen för att få Premium-versionen gratis.
-
 ## Köp
 
 Du kan återställa tidigare köp från den här menyn. Om du stöter på aktiveringsfel, försök aktivera alternativet "Återställ köp vid appstart."
@@ -66,7 +62,7 @@ Filhanteraren stödjer åtkomst till anslutna molnlagringskonton och erbjuder ba
   {{< ls-card title="" subtitle="Evertag Inställningar Filhanterareskärm" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Filöverföringar
+### Nätverkstyp för filöverföringar
 
 Välj dina nätverksinställningar när du laddar ner filer till din enhet — endast Wi-Fi eller Wi-Fi och mobildata.
 
@@ -86,17 +82,25 @@ Du kan aktivera nedladdningar även när appen körs i bakgrunden. Tänk på att
 
 Definiera din standardkatalog för nedladdningar eller välj att bli ombedd varje gång att välja var filer ska sparas.
 
-### Visa fullständiga filnamn
+### Visa alla filnamnstillägg
 
 Aktivera det här alternativet om du behöver visa fullständiga filnamn, inklusive tillägg, i filhanteraren.
 
-### Miniatyrer för filer
+### Nätverkstyp för filminiatyrer
 
-Välj om miniatyrer för filer i molnlagring laddas (och om mobildata tillåts), öppna cachemappen eller ta bort cachade miniatyrer för att frigöra lagringsutrymme.
+Välj om miniatyrer för filer i molnlagring laddas endast över Wi-Fi eller även över mobildata.
 
-### Ta bort temporära filer
+### Cache för miniatyrbilder
 
-Rensa applikationens cachemapp för att återta lagringsutrymme.
+Tryck på **Visa i mapp** för att öppna mappen där cachade miniatyrer lagras.
+
+### Lagring av miniatyrbilder
+
+Tryck på **Ta bort allt** för att ta bort cachade miniatyrer och frigöra lagringsutrymme.
+
+### Tillfälliga filer
+
+Tryck på **Ta bort allt** för att rensa applikationens cachemapp och återta lagringsutrymme.
 
 ## Ljudtaggeditor
 
@@ -113,7 +117,7 @@ Välj skalningsmetod (Liten / Medium / Stor / Extra Stor) för albumomslaget nä
 ### Alternativ för tagglagring
 
 - **ID3v2.4** — Spara taggar i ID3v2.4-format när möjligt. Inaktivera om äldre spelare inte läser taggarna korrekt och appen faller tillbaka till ID3v2.3.
-- **Duplicerade taggar** — Duplicera vanliga metadatafält i båda taggsektionerna i filen för kompatibilitet med äldre spelare.
+- **Duplicera taggar** — Duplicera vanliga metadatafält i båda taggsektionerna i filen för kompatibilitet med äldre spelare.
 
 ### Uppdatera onlinefiler
 
@@ -125,11 +129,11 @@ Bestäm om den lokalt nedladdade kopian av en molnfil raderas automatiskt efter 
 
 ### Knappar på huvudskärmen
 
-Välj vilka åtgärder som visas på taggeditorns huvudskärm — Autosök ljudtaggar, Manuell sökning ljudtaggar, Sök albumomslag, Spara albumomslag, Normalisera kodning, Ta bort ljudtaggar — och om **Visa utökade taggar** och **Redigera filer simultant** alltid är på som standard.
+Välj vilka åtgärder som visas på taggeditorns huvudskärm — Autosök ljudtaggar, Manuell sökning ljudtaggar, Sök albumomslag, Spara albumomslag, Normalisera kodning, Ta bort ljudtaggar — och om **Visa utökade taggar** och **Redigera filer samtidigt** alltid är på som standard.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-I det här avsnittet kan du aktivera WiFi Drive-funktionen, som låter dig överföra filer från din dator till den här enheten med hjälp av en skrivbordswebbläsare. Vi har detaljerade instruktioner om hur du använder WiFi Drive [här](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+I det här avsnittet kan du aktivera Wi-Fi Drive-funktionen, som låter dig överföra filer från din dator till den här enheten med hjälp av en skrivbordswebbläsare. Vi har detaljerade instruktioner om hur du använder Wi-Fi Drive [här](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalisering
 
@@ -139,10 +143,6 @@ I det här avsnittet kan du anpassa användargränssnittsinställningarna efter 
   {{< ls-card title="" subtitle="Evertag Inställningar Personaliseringsskärm" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Appikon
-
-Välj en alternativ Hemskärm / Dock-ikon för appen eller behåll standardikonen. Vissa alternativa ikoner är en del av Premium-personaliseringsfunktionerna.
-
 ### Färgschema
 
 Anpassa användargränssnittstemat och aktivera mörkt läge här. När standardalternativet är valt anpassar applikationen sitt färgschema baserat på enhetens utseendeinställningar.
@@ -151,23 +151,11 @@ Anpassa användargränssnittstemat och aktivera mörkt läge här. När standard
 
 Anpassa hur objekt i listan visas, vilket är särskilt användbart för enheter med mindre skärmar. Du kan välja om appen automatiskt ska justera höjden baserat på innehållet eller visa mindre ikoner i listcellerna för mer utrymme för text.
 
-### Innehållsladdningsgräns
-
-Ange det maximala antalet objekt som appen laddar per sida i en mapp (100, 500, 1000, 5000 eller ingen gräns). Sidnumrering håller mappladdningen snabb; inaktivera gränsen om du hellre laddar allt på en gång.
-
-### Huvudmenystil (iPad och Mac)
-
-På iPad och Mac, välj mellan en enkel huvudmeny eller en expanderbar, grupperad meny i sidofältet.
-
-### Stil för lokala filer-skärm
-
-Välj en enkel eller grupperad layout för skärmen Lokala filer.
-
 ### Kontextmenystil
 
 Välj en stil för kontextmenyn som visas när du trycker på knappen 'Fler åtgärder' — systemmeny eller appens anpassade nedre ark.
 
-## Fönsterinställningar (iPad och Mac)
+## Fönster (iPad och Mac)
 
 På iPad och Mac, bestäm om skärmen ska förbli aktiv medan du använder applikationen och konfigurera andra alternativ på fönstrenivå.
 
@@ -191,7 +179,7 @@ Har du feedback eller behöver hjälp? Skicka din feedback till vårt supporttea
 
 Dela den här applikationen med dina vänner och sprid ordet.
 
-## Utforska fler appar
+## Hämta fler appar
 
 Utforska våra andra appar och upptäck mer från vår samling.
 

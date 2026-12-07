@@ -1,7 +1,7 @@
 ---
-title: "Exportă Postări de Blog Wix în Markdown cu OpenAI"
+title: "Exportați Postări de Blog Wix în Markdown cu OpenAI"
 date: 2025-06-24
-description: "Automatizează exportul blogului Wix folosind Python, Selenium și OpenAI. Extrage conținut dinamic, descarcă imagini și convertește HTML în Markdown curat pentru Hugo sau Jekyll."
+description: "Automatizați exportul blogului Wix folosind Python, Selenium și OpenAI. Extrageți conținut dinamic, descărcați imagini și convertiți HTML în Markdown curat pentru Hugo sau Jekyll."
 keywords: ["export blog Wix", "convertire HTML în markdown", "conversie markdown OpenAI", "wix în markdown", "migrare blog SEO", "migrare wix în hugo", "scraper beautifulsoup", "randare HTML selenium", "automatizare API OpenAI", "migrare wix la site static", "scraper blog wix python"]
 tags: ["wix", "markdown", "migrare blog", "openai", "scraping", "beautifulsoup", "selenium", "automatizare", "SEO", "tutorial"]
 cascade:

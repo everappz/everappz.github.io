@@ -13,7 +13,7 @@ Evertag 支援多種音訊標籤欄位，適用於 ID3、MP4、Vorbis Comments �
 
 本參考指南概述了每個標籤欄位、其在 Evertag 中的內部名稱以及它如何對應到不同的元資料標準。   
 
-使用它可以更好地了解 Evertag 如何為您的音樂庫組織和編輯標籤資料。
+使用它可以更好地了解 Evertag 如何為你的音樂庫組織和編輯標籤資料。
 
 ## AcoustID: Fingerprint
 - **APE (ape)**: Acoustid Fingerprint, ACOUSTID_FINGERPRINT

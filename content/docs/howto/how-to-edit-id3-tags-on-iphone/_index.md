@@ -63,7 +63,7 @@ Wait as the file is downloaded to the cache, and the edit screen appears.
 
 ## Edit Tags  
 
-On the 'Tag Editor' screen, modify metadata fields such as Title, Artist, Album, Year, Comment, Track Number, Genre.   
+On the 'Audio Tags Editor' screen, modify metadata fields such as Title, Artist, Album, Year, Comment, Track Number, Genre.   
 
 Once you've finished editing, tap the 'Save' button to save your changes.
 
@@ -154,7 +154,7 @@ Clear all metadata fields for a file. Useful when starting from scratch. Tap **S
 
 ## Tag Editor Settings
 
-Navigate to **Settings → Tag Editor** to customize behavior.
+Navigate to **Settings → Audio Tags Editor** to customize behavior.
 
 ### Album Cover Scaling
 

@@ -106,9 +106,9 @@ Toistaaksesi tietokoneelta iOS-laitteeseen kopioituja tiedostoja, avaa tiedostoj
 
 ### Sisäänrakennetulla tiedostonhallinnalla  
 1. Avaa "Paikalliset tiedostot" -osio.
-2. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa ja valitse "Valita" valikosta.
+2. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa ja valitse "Valitse" valikosta.
 3. Valitse tiedostot, jotka haluat poistaa.
-4. Napauta "Poistaa"-toimintoa (jos se ei ole näkyvissä, napauta "Lisää toimintoja" -valikkoa).
+4. Napauta "Poista"-toimintoa (jos se ei ole näkyvissä, napauta "Lisää toimintoja" -valikkoa).
 5. Vahvista poisto.
 
 {{< figure src="/docs/howto/how-to-transfer-files-from-my-mac-to-iphone-or-ipad-using-finder/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Deleting Shared Files from Your iOS Device with Built-in File Manager" width="400" >}}

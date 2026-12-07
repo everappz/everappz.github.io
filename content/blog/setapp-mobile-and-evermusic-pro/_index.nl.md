@@ -16,11 +16,11 @@ authors:
 
 ![](/blog/setapp-mobile-and-evermusic-pro/21260c_766c4fbc81e6433cb8fc21b9c2862ce0~mv2.png)
 
-**Samenvatting:** Evermusic Pro is beschikbaar via Setapp Mobile en biedt u een volledig uitgeruste cloudmuziekspeler voor iPhone en iPad zonder extra kosten. Stream van Google Drive, Dropbox, OneDrive, NAS en meer. Download voor offline luisteren. Verfijn audio met een 10-bands equalizer. Alles inbegrepen in één Setapp-abonnement.
+**Samenvatting:** Evermusic Pro is beschikbaar via Setapp Mobile en biedt je een volledig uitgeruste cloudmuziekspeler voor iPhone en iPad zonder extra kosten. Stream van Google Drive, Dropbox, OneDrive, NAS en meer. Download voor offline luisteren. Verfijn audio met een 10-bands equalizer. Alles inbegrepen in één Setapp-abonnement.
 
 ## Wat Is Setapp Mobile?
 
-**[Setapp Mobile](https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile)** is een abonnementsservice die toegang biedt tot meer dan 240 premium Mac- en iOS-apps onder één plan. In plaats van te betalen voor individuele apps of te dealen met in-app aankopen, krijgt u volledige versies van geselecteerde tools gebundeld.
+**[Setapp Mobile](https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile)** is een abonnementsservice die toegang biedt tot meer dan 240 premium Mac- en iOS-apps onder één plan. In plaats van te betalen voor individuele apps of te dealen met in-app aankopen, krijg je volledige versies van geselecteerde tools gebundeld.
 
 Setapp Mobile brengt dit model naar iPhone en iPad, inclusief productiviteits-, beveiligings-, creativiteits- en audio-apps.
 
@@ -41,9 +41,9 @@ De app bedient zowel casual luisteraars als audiofielen die volledige controle o
 
 ### Geen In-app Aankopen
 
-Evermusic Pro is inbegrepen in het Setapp Mobile-abonnement. U krijgt direct de volledige premiumversie, zonder verborgen kosten.
+Evermusic Pro is inbegrepen in het Setapp Mobile-abonnement. Je krijgt direct de volledige premiumversie, zonder verborgen kosten.
 
-### Eén App voor Al Uw Cloudmuziek
+### Eén App voor Al Je Cloudmuziek
 
 Verbind Google Drive, Dropbox, OneDrive en andere services in één speler. Toegang tot tracks van meerdere aanbieders zonder van app te wisselen.
 
@@ -53,11 +53,11 @@ Download albums, artiesten of afspeellijsten voor offline gebruik. Ideaal voor v
 
 ### Audiofiel-kwaliteit Afspelen
 
-De ingebouwde 10-bands equalizer en basbooster laten u de audio-uitvoer afstemmen op uw koptelefoon of luidsprekers.
+De ingebouwde 10-bands equalizer en basbooster laten je de audio-uitvoer afstemmen op je koptelefoon of luidsprekers.
 
 ### NAS en Netwerkopslag Toegang
 
-Verbind met **NAS, SMB-shares** en **WebDAV-servers** om vanaf uw persoonlijke opslag op afstand te streamen.
+Verbind met **NAS, SMB-shares** en **WebDAV-servers** om vanaf je persoonlijke opslag op afstand te streamen.
 
 ## Waarom Deze Combinatie Werkt
 
@@ -65,9 +65,9 @@ Verbind met **NAS, SMB-shares** en **WebDAV-servers** om vanaf uw persoonlijke o
 - **Alles-in-één muziekhub**: Stream, download en organiseer muziek over clouddiensten en apparaten
 - **Pro audiofuncties**: Volledige formaatondersteuning, EQ-tuning, tagbewerking en netwerktoegang
 
-Of u nu een grote FLAC-bibliotheek beheert of een eenvoudige cloudstreaming-app nodig hebt die apparaatopslag bespaart, Evermusic Pro op Setapp dekt beide.
+Of je nu een grote FLAC-bibliotheek beheert of een eenvoudige cloudstreaming-app nodig hebt die apparaatopslag bespaart, Evermusic Pro op Setapp dekt beide.
 
-Klaar om het te proberen? Krijg Evermusic Pro via Setapp Mobile en begin vandaag met het streamen van uw cloudmuziekbibliotheek.
+Klaar om het te proberen? Krijg Evermusic Pro via Setapp Mobile en begin vandaag met het streamen van je cloudmuziekbibliotheek.
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile" title="Download Evermusic Pro met Setapp Mobile" icon="download" >}}
@@ -76,7 +76,7 @@ Klaar om het te proberen? Krijg Evermusic Pro via Setapp Mobile en begin vandaag
 ## Veelgestelde Vragen
 
 {{% ls-details title="Is Evermusic Pro gratis met Setapp Mobile?" closed="true" %}}
-Ja. Evermusic Pro is inbegrepen in het Setapp Mobile-abonnement zonder extra kosten. U krijgt de volledige premiumversie met alle functies ontgrendeld.
+Ja. Evermusic Pro is inbegrepen in het Setapp Mobile-abonnement zonder extra kosten. Je krijgt de volledige premiumversie met alle functies ontgrendeld.
 {{% /ls-details %}}
 
 {{% ls-details title="Welke clouddiensten ondersteunt Evermusic Pro?" closed="true" %}}
@@ -84,7 +84,7 @@ Evermusic Pro verbindt met Google Drive, Dropbox, OneDrive, iCloud, Box, MEGA, Y
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik offline luisteren met Evermusic Pro?" closed="true" %}}
-Ja. U kunt individuele tracks, albums, artiesten of hele afspeellijsten downloaden voor offline afspelen rechtstreeks in de app.
+Ja. Je kunt individuele tracks, albums, artiesten of hele afspeellijsten downloaden voor offline afspelen rechtstreeks in de app.
 {{% /ls-details %}}
 
 {{% ls-details title="Welke audioformaten speelt Evermusic Pro?" closed="true" %}}

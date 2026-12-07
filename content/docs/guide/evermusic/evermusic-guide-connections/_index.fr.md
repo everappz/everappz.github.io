@@ -23,10 +23,10 @@ L'écran est divisé en sections clairement étiquetées pour s'adapter d'un seu
 ## Se connecter au stockage cloud
 
 - Ouvrez l'onglet Connexions.
-- Sélectionnez Se connecter au stockage cloud dans le menu.
+- Sélectionnez Connecter un stockage cloud dans le menu.
 - Choisissez un service de stockage cloud dans la liste.
 - Connectez-vous sur la page d'autorisation officielle du fournisseur (Evermusic ne voit jamais votre mot de passe).
-- Appuyez sur Terminé.
+- Appuyez sur OK.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Sélecteur de fournisseur de stockage cloud" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-add-storage.webp" >}}
@@ -67,7 +67,7 @@ Vous pouvez également déconnecter les comptes cloud connectés dans l'applicat
 - Appuyez sur le bouton '...' : à côté du titre du service, vous verrez un bouton '...'. Appuyez dessus pour accéder aux options supplémentaires.
   - **Renommer** : si vous souhaitez changer le nom du service cloud tel qu'il apparaît dans votre liste, sélectionnez 'Renommer'.
   - **Paramètres** : pour modifier la configuration ou les données d'authentification du service cloud, choisissez 'Paramètres'. Parfois, vous devrez peut-être réautoriser le service cloud connecté si le jeton d'autorisation a expiré.
-  - **Se déconnecter** : si vous souhaitez couper complètement la connexion entre l'application et le service cloud, sélectionnez 'Se déconnecter'. Sachez que cette option supprimera toutes les chansons associées à ce service cloud de la bibliothèque musicale de l'application, mais elles resteront sur le serveur.
+  - **Déconnecter** : si vous souhaitez couper complètement la connexion entre l'application et le service cloud, sélectionnez 'Déconnecter'. Sachez que cette option supprimera toutes les chansons associées à ce service cloud de la bibliothèque musicale de l'application, mais elles resteront sur le serveur.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Plus d'actions pour le stockage cloud connecté" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-storage-more-actions.webp" >}}
@@ -79,11 +79,11 @@ Vous pouvez également connecter votre ordinateur, un NAS personnel ou d'autres 
 
 ## Se connecter à un ordinateur via SMB
 
-- Appuyez sur « Se connecter au stockage cloud » → SMB.
+- Appuyez sur « Connecter un stockage cloud » → SMB.
 - Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://adresse-ip-ordinateur/nom-dossier-partage
 - Choisissez la version du protocole : Auto, SMB1, SMB2
 - Entrez l'identifiant et le mot de passe (si requis)
-- Appuyez sur « Terminé ».
+- Appuyez sur « OK ».
 
 Si votre connexion est réussie, vous verrez le stockage connecté dans la section « Stockage cloud ».  
 Un tutoriel complet sur la façon de connecter votre Mac ou PC via SMB est disponible [ici](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
@@ -132,7 +132,7 @@ Voici un guide étape par étape pour utiliser Wi-Fi Drive.
 ## Activer Wi-Fi Drive
 
 - Ouvrez l'application et accédez à l'onglet « Connexions ».
-- Sélectionnez « Se connecter via Wi-Fi » pour accéder à l'écran principal de Wi-Fi Drive.
+- Sélectionnez « Se connecter en utilisant le Wi-Fi » pour accéder à l'écran principal de Wi-Fi Drive.
 - Appuyez sur « Démarrer Wi-Fi Drive » pour activer Wi-Fi Drive.
 
 ## Accéder à Wi-Fi Drive sur votre ordinateur
@@ -167,7 +167,7 @@ Des instructions détaillées sur l'utilisation du partage de fichiers iTunes so
 
 ## Connecter une clé USB
 
-Si vous avez une carte SD, vous pouvez la connecter en utilisant un lecteur de carte Lightning. L'application prend actuellement en charge les lecteurs de carte certifiés Apple et les iXpand Flash Drives. Si vous avez un iXpand Flash Drive - insérez-le dans le port Lightning et ouvrez l'application. Vous verrez un message « Appareil externe connecté » avec les informations de l'appareil. Appuyez simplement sur l'icône de la clé pour accéder au dossier de musique et appuyez sur n'importe quel fichier audio pour commencer la lecture. Des instructions détaillées sur la façon de connecter une clé USB à l'iPhone et d'écouter de la musique ou de gérer les fichiers sur celle-ci sont disponibles [ici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Si vous avez une carte SD, vous pouvez la connecter en utilisant un lecteur de carte Lightning. L'application prend actuellement en charge les lecteurs de carte certifiés Apple et les iXpand Flash Drives. Si vous avez un iXpand Flash Drive - insérez-le dans le port Lightning et ouvrez l'application. Vous verrez un message « Appareil connecté » avec les informations de l'appareil. Appuyez simplement sur l'icône de la clé pour accéder au dossier de musique et appuyez sur n'importe quel fichier audio pour commencer la lecture. Des instructions détaillées sur la façon de connecter une clé USB à l'iPhone et d'écouter de la musique ou de gérer les fichiers sur celle-ci sont disponibles [ici](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Gestionnaire de fichiers
 
@@ -180,7 +180,7 @@ La barre d'outils supérieure, pratiquement située sous la barre de navigation,
 - **Rechercher** : cette option vous permet d'effectuer une recherche rapide dans le répertoire actuel, facilitant la localisation de fichiers ou dossiers spécifiques.
 - **Continuer la lecture** : si activée dans les paramètres de l'application, cette fonctionnalité restaure la file d'attente du lecteur audio et la dernière position multimédia pour le dossier actuel. C'est une façon pratique de reprendre là où vous en étiez dans votre bibliothèque musicale.
 - **Tout lire** : en sélectionnant cette action, l'application analysera le dossier actuel et ses sous-dossiers, ajoutant tous les fichiers audio trouvés à une nouvelle file d'attente du lecteur. Cela est utile lorsque vous souhaitez lire toute la musique dans un répertoire particulier.
-- **Lecture aléatoire** : similaire à « Tout lire », cette action analyse le dossier actuel et ses sous-dossiers mais mélange les fichiers avant de les ajouter à la file d'attente du lecteur audio. C'est une excellente façon de profiter de votre musique dans un ordre aléatoire pour un peu de variété.
+- **Tout lire en aléatoire** : similaire à « Tout lire », cette action analyse le dossier actuel et ses sous-dossiers mais mélange les fichiers avant de les ajouter à la file d'attente du lecteur audio. C'est une excellente façon de profiter de votre musique dans un ordre aléatoire pour un peu de variété.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Barre d'outils supérieure dans un dossier cloud" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -246,7 +246,7 @@ Pour chaque dossier dans votre stockage cloud, vous disposez de diverses actions
 - **Lire ensuite** : ajoutez l'intégralité du dossier en haut de la file d'attente du lecteur, juste après l'élément en cours de lecture.
 - **Lire plus tard** : ajoutez le contenu du dossier en bas de la file d'attente du lecteur.
 - **Ajouter à la bibliothèque musicale** : cette action intègre de manière transparente le contenu du dossier dans votre bibliothèque musicale, le rendant facilement accessible et bien organisé par artiste, album, genre ou compositeur.
-- **Ajouter à une playlist** : vous pouvez inclure l'intégralité du dossier dans une playlist. Vous avez également la possibilité de créer une nouvelle playlist et le nom du dossier lui sera automatiquement attribué.
+- **Ajouter à la playlist** : vous pouvez inclure l'intégralité du dossier dans une playlist. Vous avez également la possibilité de créer une nouvelle playlist et le nom du dossier lui sera automatiquement attribué.
 - **Ajouter aux favoris** : utilisez cette action pour ajouter le dossier à votre liste de fichiers favoris pour un accès rapide et pratique.
 - **Activer le mode hors ligne** : en activant le mode hors ligne pour un dossier sélectionné, l'application va au-delà du simple téléchargement. Elle analyse continuellement les changements et si de nouveaux fichiers sont ajoutés au dossier en ligne, ils seront automatiquement téléchargés dans l'application.
 - **Télécharger** : téléchargez tout le contenu du dossier sur votre appareil pour un accès hors ligne.
@@ -258,7 +258,7 @@ Pour chaque dossier dans votre stockage cloud, vous disposez de diverses actions
 ## Accès rapide
 
 La section Accès rapide est située en haut de l'écran. Elle vous donne un accès rapide à vos fichiers favoris et récemment ouverts depuis les services cloud connectés.
-Chaque fois que vous ouvrez un fichier ou un dossier depuis le cloud, il est ajouté à la liste « Récemment ouverts ». Pour effacer cette liste, ouvrez « Récents », appuyez sur le bouton « Plus d'actions » et choisissez « Supprimer la liste ». Vous pouvez également marquer des dossiers profondément imbriqués comme Favoris pour y accéder rapidement sans parcourir la structure de répertoires.
+Chaque fois que vous ouvrez un fichier ou un dossier depuis le cloud, il est ajouté à la liste « Récents ». Pour effacer cette liste, ouvrez « Récents », appuyez sur le bouton « Plus d'actions » et choisissez « Supprimer la liste ». Vous pouvez également marquer des dossiers profondément imbriqués comme Favoris pour y accéder rapidement sans parcourir la structure de répertoires.
 
 ## Autres services
 

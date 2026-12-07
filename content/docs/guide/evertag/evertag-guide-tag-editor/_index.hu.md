@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-A **Tag szerkesztő** az Evertag alkalmazás főképernyője, ahol megtekintheti és szerkesztheti az audio fájlok metaadatait. Nyissa meg ezt a képernyőt egy fájlra koppintva a **Helyi fájlok** szakaszból vagy bármely csatlakoztatott **felhőtároló** fiókból.
+A **Tag szerkesztő** az Evertag alkalmazás főképernyője, ahol megtekintheti és szerkesztheti az audio fájlok metaadatait. iPhone-on ez a **Szerkesztő** lap. Nyissa meg ezt a képernyőt egy fájlra koppintva a **Fájlok** lapról vagy bármely csatlakoztatott **Felhőtárhely** fiókból.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag szerkesztő képernyő" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,7 +25,7 @@ Az Evertag két szerkesztési módot kínál:
 - **Egyfájlos mód**  
   - Fájlok közötti navigálás az alkotói körhinta balra vagy jobbra húzásával.  
 
-- **Kötegelt mód**  
+- **Tömeges mód**  
   - Több fájl egyidejű szerkesztése és közös metaadatok alkalmazása.  
   - Az aktiváláshoz görgessen le, és koppintson a **Fájlok egyidejű szerkesztése** lehetőségre.
 
@@ -35,19 +35,19 @@ Alapértelmezés szerint az alkalmazás egyfájlos módban nyitja meg a tag szer
 
 **Zeneszám cím, Alcím, Album előadó, Album, Előadó, Zeneszerző, Előadó, Műfaj, Megjegyzés, Ütemes percenként, Podcast, Összeállítás, Lemezszám, Zeneszám szám, Zeneszám összesen, Értékelés, Év**
 
-Az összes elérhető tag eléréséhez görgessen a képernyő aljára, és koppintson a **Bővített tagek megjelenítése** opcióra. Ez kiterjesztett módba kapcsolja a szerkesztőt, lehetővé téve több mint **120 metaadat mező** szerkesztését, beleértve a **MusicBrainz tageket**, **Dalszövegeket**, **Tanácsadói értékeléseket**, replay-gain értékeket, rendezési sorrendeket, podcast metaadatokat és egyebeket. A **Beállítások → Audio tag szerkesztő → Gombok a főképernyőn** segítségével véglegesen bekapcsolhatja a Bővített tagek megjelenítését, hogy mindig be legyen kapcsolva.
+Az összes elérhető tag eléréséhez görgessen a képernyő aljára, és koppintson a **Kiterjesztett címkék megjelenítése** opcióra. Ez kiterjesztett módba kapcsolja a szerkesztőt, lehetővé téve több mint **120 metaadat mező** szerkesztését, beleértve a **MusicBrainz tageket**, **Dalszövegeket**, **Tanácsadói értékeléseket**, replay-gain értékeket, rendezési sorrendeket, podcast metaadatokat és egyebeket. A **Beállítások → Audio tag szerkesztő → Gombok a főképernyőn** segítségével véglegesen bekapcsolhatja a Bővített tagek megjelenítését, hogy mindig be legyen kapcsolva.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Alsó műveletek panel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
 {{< /cards >}}
 
-## Kötegelt mód
+## Tömeges mód
 
 Kétféleképpen léphet be a kötegelt szerkesztésbe:
 
 1. **Fájlkezelőből**  
    - Koppintson a **További műveletek** (•••) gombra a jobb felső sarokban.  
-   - Koppintson a **Kiválasztás** gombra, válasszon ki több fájlt, majd koppintson az **Audio tagek szerkesztése** lehetőségre.
+   - Koppintson a **Kiválasztás** gombra, válasszon ki több fájlt, majd koppintson az **Audiocímkék szerkesztése** lehetőségre.
 
 2. **Tag szerkesztőből**  
    - Nyisson meg bármely fájlt, görgessen le, és koppintson a **Fájlok egyidejű szerkesztése** lehetőségre az összes fájl betöltéséhez ugyanabból a mappából.
@@ -104,12 +104,12 @@ Használja az **Értékelés** mezőt, hogy egy-öt csillagos személyes pontsz�
 A **Tanácsadói értékelés** egy zeneszám tartalmát jelöli az iTunes Store és a legtöbb zenei platform által használt Szülői tanácsadói szabvány értékeinek egyikével:
 
 - **Sértődésmentes** — az alapértelmezett szülői tanácsadói információ nélküli zeneszámokhoz. A fájl mindenki számára alkalmasnak minősül, és nem jelenít meg semmilyen tanácsadói jelölést az azokat tisztelő lejátszókban.
-- **Explicit** — a zeneszám explicit nyelvezetet vagy tartalmat tartalmaz. Az szülői ellenőrzést tisztelő lejátszók (a Zene alkalmazás, az Apple TV alkalmazás, Spotify exportok, Plex stb.) **E** jelvényt jelenítnek meg a cím mellett, és ha az eszközön vagy fiókban korlátozások vannak engedélyezve, elrejthetik a zeneszámot a gyermek profilokból vagy megtagadhatják a lejátszást.
+- **Szókimondó** — a zeneszám explicit nyelvezetet vagy tartalmat tartalmaz. Az szülői ellenőrzést tisztelő lejátszók (a Zene alkalmazás, az Apple TV alkalmazás, Spotify exportok, Plex stb.) **E** jelvényt jelenítnek meg a cím mellett, és ha az eszközön vagy fiókban korlátozások vannak engedélyezve, elrejthetik a zeneszámot a gyermek profilokból vagy megtagadhatják a lejátszást.
 - **Tiszta** — egy egyébként explicit zeneszám cenzúrázott vagy szerkesztett verziója. A lejátszók **C** jelvényt jelenítenek meg, hogy a hallgatók megkülönböztethessék a tiszta változatot az eredeti explicit mestertől, ami hasznos, ha mindkét verzió ugyanabban a könyvtárban van.
 
 Ezt a mezőt beállítani vagy javítani kell, ha:
 
-- Egy fájlon rossz jelölés van (például egy tiszta rádióverzión tévesen Explicit jelölés van, vagy fordítva).
+- Egy fájlon rossz jelölés van (például egy tiszta rádióverzión tévesen Szókimondó jelölés van, vagy fordítva).
 - A zeneszámokat rippelték vagy töltötték le a tag nélkül, és most Sértődésmentesként jelennek meg, bár explicit tartalmat tartalmaznak – a szülői ellenőrzéshez és a Family Sharing könyvtárhoz szükséges.
 - Albumot készít be benyújtásra vagy megosztásra, és minden zeneszámnak konzisztens metaadatot kell tartalmaznia.
 - Azt szeretné, hogy a CarPlay, a Zárolt képernyő, az Apple Music-stílusú lejátszók vagy a DJ szoftver a zeneszám cím mellett a megfelelő **E** / **C** jelvényt jelenítse meg.
@@ -159,19 +159,19 @@ Ha megtalálta, mentse el a képet a **Fotók** alkalmazásba a rendszer helyi m
   {{< ls-card title="" subtitle="Kép hozzáadása a Fotókhoz" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Ezt követően térjen vissza a tag szerkesztőbe, koppintson a Kamera ikonra, lépjen a **Fotók könyvtárba**, és válassza ki a mentett képet. Az alkalmazás beállítja azt az audio fájl borítójaként.
+Ezt követően térjen vissza a tag szerkesztőbe, koppintson a Kamera ikonra, lépjen a **Fotókönyvtár** részbe, és válassza ki a mentett képet. Az alkalmazás beállítja azt az audio fájl borítójaként.
 
 Beállíthatja, hogyan méretezzék a borítóképeket az alkalmazás beállításaiban.
 
 ### Albumborító mentése
 
-Ez a művelet az aktuális albumborítót a **Documents** mappába menti, hogy később újra felhasználhassa.
+Ez a művelet az aktuális albumborítót képfájlként menti egy Ön által kiválasztott mappába, hogy később újra felhasználhassa.
 
 ### Kódolás normalizálása
 
 Ez a művelet normalizálja az audio fájl metaadatainak összes tagjének szövegkódolását. Különösen hasznos, ha Windows PC-ről vált, ahol a fájlok különböző kódolásokat használhatnak, amelyek olvashatatlan vagy torzított karakterekként jelennek meg Macen.
 
-### Tagek kézi keresése
+### Audiocímkék kézi keresése
 
 Keressen albummetaadatokat manuálisan a MusicBrainz adatbázisban.  
 
@@ -201,7 +201,7 @@ Törölje az összes metaadat mezőt egy fájlhoz. Hasznos, ha nulláról kezd. 
 
 ## Tag szerkesztő beállítások
 
-Lépjen a **Beállítások → Audio tag szerkesztő** menübe a viselkedés testreszabásához.
+Lépjen a **Beállítások → Audiocímke-szerkesztő** menübe a viselkedés testreszabásához.
 
 ### Albumborító méretezés
 
@@ -210,13 +210,13 @@ Válassza ki, hogyan méreteződjenek az albumborítók audio fájlokba mentésk
 ### Tag mentési beállítások
 
 - **ID3v2.4** — Engedélyezve esetén az alkalmazás ID3v2.4 formátumban menti a tageket, ha lehetséges. Tiltsa le, hogy a szélesebb körben támogatott ID3v2.3-ra váltson vissza, ha audio tagei nem jelennek meg helyesen régebbi lejátszókon vagy eszközökön.
-- **Duplikált tagek** — Engedélyezve esetén a közös metaadat mezők mindkét tag szekciójába duplikálódnak. Ez javítja a kompatibilitást régebbi audio lejátszókkal, de a legtöbb esetben nem szükséges.
+- **Duplikált címkék** — Engedélyezve esetén a közös metaadat mezők mindkét tag szekciójába duplikálódnak. Ez javítja a kompatibilitást régebbi audio lejátszókkal, de a legtöbb esetben nem szükséges.
 
-### Felhőfájl metaadat frissítési lehetőségek
+### Online fájlok frissítése
 
 Szabályozhatja, hogyan frissíti az alkalmazás a felhőszolgáltatásokban tárolt audio fájlok metaadatait:
 
-- **Megerősítési üzenet megjelenítése**  
+- **Megerősítő üzenet megjelenítése**  
   A metaadat változások felhőfájlokra való alkalmazása előtt kérdezzen rá.
 
 - **A fájl metaadatainak automatikus frissítése**  
@@ -229,12 +229,12 @@ Szabályozhatja, hogyan frissíti az alkalmazás a felhőszolgáltatásokban tá
 
 Válassza ki, mi történjen a felhőfájlok helyi letöltött másolataival szerkesztés után:
 
-- **Letöltött fájl törlése mindig**  
+- **Letöltött fájl törlése minden esetben**  
   A mentés megerősítése után távolítsa el a helyi másolatot.
 
-- **Letöltött fájl törlése soha**  
+- **Ne törölje a letöltött fájlt**  
   Tartsa meg a letöltött fájlt az eszközén szerkesztés után.
 
-### Főképernyő gombok
+### Gombok a főképernyőn
 
-Testreszabhatja, milyen műveletek jelenjenek meg a tag szerkesztő főképernyőjén (Audio tagek automatikus keresése, Audio tagek kézi keresése, Albumborító keresése, Albumborító mentése, Kódolás normalizálása, Audio tagek törlése). A **Bővített tagek megjelenítése** és a **Fájlok egyidejű szerkesztése** is átkapcsolható, hogy a szerkesztő mindig a kívánt módban nyíljon meg.
+Testreszabhatja, milyen műveletek jelenjenek meg a tag szerkesztő főképernyőjén (Audio tagek automatikus keresése, Audio tagek kézi keresése, Albumborító keresése, Albumborító mentése, Kódolás normalizálása, Audio tagek törlése). A **Kiterjesztett címkék megjelenítése** és a **Fájlok egyidejű szerkesztése** is átkapcsolható, hogy a szerkesztő mindig a kívánt módban nyíljon meg.

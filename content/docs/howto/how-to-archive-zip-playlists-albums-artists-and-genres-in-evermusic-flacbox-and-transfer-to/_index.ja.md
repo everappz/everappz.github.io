@@ -48,7 +48,7 @@ readingTime: 2
 - アーカイブが完了すると、**情報アラート**が表示されます。  
   以下のことができます：
   - アラートを閉じる。
-  - **ファイルを表示**を選択して、アプリ内でアーカイブを見つける。
+  - **ファイルを表示する**を選択して、アプリ内でアーカイブを見つける。
 
 ![画像](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -79,11 +79,11 @@ readingTime: 2
 2. 新しいデバイスでアプリを開き、ローカルディレクトリでアーカイブを見つけます。
 3. アーカイブをタップして内容を展開します。
 4. **プレイリスト**セクションに移動します：
-   - **その他のアクション**をタップし、**ファイルからプレイリストをインポート**を選択します。
+   - **その他のアクション**をタップし、**プレイリストをインポートする**を選択します。
 
 ![画像](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
-- **このアプリケーションのファイル**を選択します。
+- **このアプリケーション内のファイル**を選択します。
 
 ![画像](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_bee3177d4a304c07baebc2e1f6a89025~mv2.png)
 

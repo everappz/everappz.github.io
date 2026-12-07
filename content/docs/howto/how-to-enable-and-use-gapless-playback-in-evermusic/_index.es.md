@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**En resumen:** Abre **Ajustes > Reproductor de audio > Reproducción sin cortes** y activa el interruptor (**ON**). A partir de ahí, las canciones se reproducen sin pausa, clic ni chasquido entre ellas. Evermusic almacena y decodifica por adelantado la siguiente pista mientras la actual sigue sonando y luego hace el relevo entre las muestras de audio sobre un búfer continuo, de modo que la transición es realmente fluida. Es una reproducción sin cortes real y precisa a nivel de muestra, no un fundido encadenado.
+**En resumen:** Abre **Ajustes > Reproductor de audio > Reproducción sin pausas** y activa el interruptor (**ON**). A partir de ahí, las canciones se reproducen sin pausa, clic ni chasquido entre ellas. Evermusic almacena y decodifica por adelantado la siguiente pista mientras la actual sigue sonando y luego hace el relevo entre las muestras de audio sobre un búfer continuo, de modo que la transición es realmente fluida. Es una reproducción sin cortes real y precisa a nivel de muestra, no un fundido encadenado.
 
 ## ¿Qué es la reproducción sin cortes?
 
@@ -31,8 +31,8 @@ La reproducción sin cortes está **desactivada de forma predeterminada**, así 
 1. Abre **Evermusic**.
 2. Ve a la pestaña **Ajustes**.
 3. Toca **Reproductor de audio**.
-4. Toca **Reproducción sin cortes**.
-5. Activa el interruptor **Reproducción sin cortes** (**ON**).
+4. Toca **Reproducción sin pausas**.
+5. Activa el interruptor **Reproducción sin pausas** (**ON**).
 
 Eso es todo. El cambio se guarda de inmediato y se aplica a todo lo que reproduzcas a continuación.
 
@@ -74,7 +74,7 @@ El resultado es que un álbum en directo, un set de DJ con encaje rítmico o un 
 ## Preguntas frecuentes
 
 {{% ls-details title="¿Cómo activo la reproducción sin cortes en Evermusic?" closed="true" %}}
-Abre Evermusic, ve a Ajustes > Reproductor de audio > Reproducción sin cortes y activa el interruptor (ON). Está desactivada de forma predeterminada. Una vez activada, se aplica a todo lo que reproduzcas y permanece activada hasta que la desactives.
+Abre Evermusic, ve a Ajustes > Reproductor de audio > Reproducción sin pausas y activa el interruptor (ON). Está desactivada de forma predeterminada. Una vez activada, se aplica a todo lo que reproduzcas y permanece activada hasta que la desactives.
 {{% /ls-details %}}
 
 {{% ls-details title="¿La reproducción sin cortes de Evermusic es real o solo un fundido encadenado?" closed="true" %}}
@@ -82,7 +82,7 @@ Es una reproducción sin cortes real y precisa a nivel de muestra. Evermusic dec
 {{% /ls-details %}}
 
 {{% ls-details title="¿Por qué sigo oyendo un hueco entre algunas pistas?" closed="true" %}}
-Asegúrate de que la reproducción sin cortes esté activada en Ajustes > Reproductor de audio > Reproducción sin cortes. Si aún queda un hueco, puede estar incorporado en la propia grabación (algunos archivos incluyen unos segundos de silencio real al principio o al final de una pista). La reproducción sin cortes elimina el hueco que el reproductor añadiría normalmente entre pistas; no puede eliminar un silencio que forma parte del archivo de audio.
+Asegúrate de que la reproducción sin cortes esté activada en Ajustes > Reproductor de audio > Reproducción sin pausas. Si aún queda un hueco, puede estar incorporado en la propia grabación (algunos archivos incluyen unos segundos de silencio real al principio o al final de una pista). La reproducción sin cortes elimina el hueco que el reproductor añadiría normalmente entre pistas; no puede eliminar un silencio que forma parte del archivo de audio.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Funciona la reproducción sin cortes con FLAC y otros archivos sin pérdida?" closed="true" %}}

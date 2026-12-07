@@ -28,7 +28,7 @@ readingTime: 2
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e420b168becb46efa4dd83f31761113f~mv2.png)
 
-**4. בחרו «הוסף לארכיון».**
+**4. בחרו «להוסיף לארכיון».**
 
 - האפליקציה תבצע:
   - הורדת כל קובצי הענן המשויכים לרשימת ההשמעה.
@@ -41,14 +41,14 @@ readingTime: 2
 
 ### 2. מעקב אחר התקדמות הארכוב
 
-- פתחו את קטע **קבצים מקומיים** ועברו ל**העברות קבצים** כדי לעקוב אחר התקדמות הורדת קובצי רשימת ההשמעה.
+- פתחו את קטע **קבצים מקומיים** ועברו ל**העברת קבצים** כדי לעקוב אחר התקדמות הורדת קובצי רשימת ההשמעה.
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_e02bec716db149cba5a28bcb2f28c092~mv2.png)
 
 - לאחר השלמת הארכוב, תופיע **התראת מידע**.  
   ניתן:
   - לדחות את ההתראה.
-  - לבחור **הצג קובץ** כדי לאתר את הארכיון באפליקציה.
+  - לבחור **להציג קובץ** כדי לאתר את הארכיון באפליקציה.
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -65,7 +65,7 @@ readingTime: 2
 
 - הקישו על **עוד פעולות** בארכיון לאפשרויות כמו:
   - **העלאה / העתקה:** העבירו את הארכיון למכשיר אחר או אחסון ענן. ניתן גם להשתמש בתכונת Wi-Fi Drive כמתואר כאן: [כיצד להעביר קבצים באופן אלחוטי ממחשב ל-iPhone באמצעות WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)
-  - **הצג ב-Finder:** אתרו את הארכיון ב-Mac שלכם (למשתמשי Mac בלבד).
+  - **להציג ב-Finder:** אתרו את הארכיון ב-Mac שלכם (למשתמשי Mac בלבד).
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_6a67e1837cfb4227a63bd1dd863c1fed~mv2.png)
 
@@ -79,7 +79,7 @@ readingTime: 2
 2. פתחו את האפליקציה במכשיר החדש ואתרו את הארכיון בספרייה המקומית.
 3. הקישו על הארכיון כדי לחלץ את תוכנו.
 4. נווטו לקטע **רשימות השמעה**:
-   - הקישו על **עוד פעולות** ובחרו **ייבוא רשימת השמעה מקובץ**.
+   - הקישו על **עוד פעולות** ובחרו **ייבוא רשימת השמעה**.
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 
@@ -94,7 +94,7 @@ readingTime: 2
 
 ### 6. בנייה מחדש של רשימת ההשמעה
 
-- האפליקציה תנתח את קובץ ה-M3U ותבנה מחדש את רשימת ההשמעה, תשחזר את כל השירים ותשמור על המבנה המקורי.
+- האפליקציה תנתח את קובץ ה-M3U ותבנה מחדש את רשימת ההשמעה, תשחזר את כל השירים ותשמרו על המבנה המקורי.
 
 ![תמונה](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_75ab446b3d3345fc8325ab6c30916beb~mv2.png)
 
@@ -113,7 +113,7 @@ readingTime: 2
 {{% /ls-details %}}
 
 {{% ls-details title="האם אני יכול לארכב גם אלבומים, אמנים וז'אנרים?" closed="true" %}}
-כן. האפשרות «הוסף לארכיון» זמינה עבור רשימות השמעה, אלבומים, אמנים וז'אנרים. התהליך זהה לכולם.
+כן. האפשרות «להוסיף לארכיון» זמינה עבור רשימות השמעה, אלבומים, אמנים וז'אנרים. התהליך זהה לכולם.
 {{% /ls-details %}}
 
 {{% ls-details title="כיצד להעביר את הארכיון למכשיר אחר?" closed="true" %}}

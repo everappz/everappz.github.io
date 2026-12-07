@@ -41,7 +41,7 @@ Flacbox er en gratis download og kører på iPhone, iPad og Mac.
 Vælg den måde, der er nemmest for dig:
 
 - **Wi-Fi Drive** — åbn Forbindelser, derefter Computer, derefter Connect using Wi-Fi, og træk filer ind fra en hvilken som helst desktopbrowser. Se [Wi-Fi Drive-guiden](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
-- **Skylager** — tilslut iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive og 20 flere, og stream derefter direkte fra skyen.
+- **Cloud-lagring** — tilslut iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive og 20 flere, og stream derefter direkte fra skyen.
 - **NAS eller computer** — opret forbindelse via SMB, WebDAV, DLNA, FTP, SFTP eller NFS (Synology, QNAP, WD My Cloud, Time Capsule eller enhver Samba-deling). Den fulde liste findes i [Forbindelser-guiden](/docs/guide/flacbox/flacbox-guide-connections).
 - **USB-flashdrev** — tilslut en SanDisk iXpand eller en hvilken som helst ekstern læser og afspil [direkte fra drevet](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), uden at importere.
 - **Fildeling via iTunes eller Finder** — via et Lightning- eller USB-C-kabel.
@@ -71,11 +71,11 @@ Det er mere end 120 formater i alt, hvilket dækker stort set alt i en moderne m
 
 ## Tre lydmotorer, herunder BASS-motoren
 
-Du kan vælge afspilningsmotoren i Indstillinger, derefter Audio Player, derefter Audio Codec:
+Du kan vælge afspilningsmotoren i Indstillinger, derefter Lydafspiller, derefter Generelt, derefter Afspilningsmotor:
 
-- **System Codec + FFmpeg** — maksimal kompatibilitet og stabilitet.
-- **FFmpeg** — tvinger FFmpeg-stien, hvilket låser op for tonelejekorrektion og en tilpasset output-samplingsfrekvens.
-- **BASS™-motoren** — den professionelle afspilningskerne, der blev tilføjet i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser op for lydeffekter i realtid, DSP-processoren, musikvisualizeren, tracker- og MOD-afspilning og resampling af høj kvalitet. Den tilføjer også uafhængig tonelejekontrol (±60 semitones) og tempokontrol (0.1× til 4×).
+- **Standard** — maksimal kompatibilitet og stabilitet.
+- **Universel** — tvinger FFmpeg-stien, hvilket låser op for tonelejekorrektion og en tilpasset output-samplingsfrekvens.
+- **Lydeffekter** — den professionelle BASS™-afspilningskerne, der blev tilføjet i [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Den låser op for lydeffekter i realtid, DSP-processoren, musikvisualizeren, tracker- og MOD-afspilning og resampling af høj kvalitet. Den tilføjer også uafhængig tonelejekontrol (±60 semitones) og tempokontrol (0.1× til 4×).
 
 ## 10-bånds equalizer, basforstærkning og forforstærker
 
@@ -89,10 +89,10 @@ Flacbox indeholder en 10-bånds grafisk equalizer med forudindstillinger i iPod-
 
 Når BASS-motoren er slået til, får du elleve effekter i realtid, som du kan stable og justere, mens musikken spiller. Intet genkodes, og at slå en effekt fra bringer den oprindelige lyd tilbage med det samme:
 
-- **Rumklang (Reverb)** — fra et lille rum til en katedral.
-- **Forsinkelse og multi-tap-ekko** — fra et stramt slapback til en lang ambient hale.
+- **Reverb** (rumklang) — fra et lille rum til en katedral.
+- **Delay og multi-tap echo** — fra et stramt slapback til en lang ambient hale.
 - **Crossfeed** — blander stereokanalerne, så hovedtelefoner lyder mere som rigtige højttalere på hårdt panorerede mix.
-- **Kompressor** — udjævner høje og stille dele, hvilket er godt til bilen eller fitnesscenteret.
+- **Compressor** — udjævner høje og stille dele, hvilket er godt til bilen eller fitnesscenteret.
 - **Chorus, Flanger, Phaser, Auto-Wah, Distortion og Stereo Rotation** — kreative modulations- og karaktereffekter.
 
 Flacbox har også automatisk lydstyrkeudjævning baseret på broadcast-standarden EBU R128 for lydstyrke. Albums og shufflede playlister afspilles på et jævnt niveau, så du ikke hele tiden skal justere lydstyrken. Den kommer med forudindstillingerne Light, Standard, Strong og Night.

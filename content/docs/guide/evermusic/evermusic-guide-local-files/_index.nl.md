@@ -1,7 +1,7 @@
 ---
 title: "Lokale bestanden"
 date: 2020-01-01
-description: "Beheers het gedeelte Lokale bestanden in Evermusic. Leer hoe u offline bestanden importeert, bewerkt, organiseert en opent via USB-drives, iTunes / Finder-bestandsdeling, Wi-Fi Drive en clouddownloads. Configureer elke instelling van de bestandsbeheerder, van netwerktype en parallelle overdrachten tot achtergronddownloads, synchronisatie-intervallen voor offline mappen, volledige bestandsnamen, modus voor online bestanden bewerken, kopiëren bij openen, miniatuurcaching en tijdelijk bestand opruimen."
+description: "Beheers het gedeelte Lokale bestanden in Evermusic. Leer hoe je offline bestanden importeert, bewerkt, organiseert en opent via USB-drives, iTunes / Finder-bestandsdeling, Wi-Fi Drive en clouddownloads. Configureer elke instelling van de bestandsbeheerder, van netwerktype en parallelle overdrachten tot achtergronddownloads, synchronisatie-intervallen voor offline mappen, volledige bestandsnamen, modus voor online bestanden bewerken, kopiëren bij openen, miniatuurcaching en tijdelijk bestand opruimen."
 keywords: [
   "Evermusic", "lokale bestanden", "offline afspelen", "bestandsbeheerder", 
   "USB-flashdrive", "Wi-Fi Drive", "iTunes-bestandsdeling", 
@@ -15,7 +15,7 @@ readingTime: 8
 ---
 
 
-Het gedeelte Lokale bestanden dient als hub voor het beheren van bestanden in de map "Documenten" van de applicatie, evenals bestanden toegevoegd van uw apparaat, die beschikbaar zijn voor offline afspelen.
+Het gedeelte Lokale bestanden dient als hub voor het beheren van bestanden in de map "Documenten" van de applicatie, evenals bestanden toegevoegd van je apparaat, die beschikbaar zijn voor offline afspelen.
 
 Deze ingebouwde bestandsbeheerder maakt het bewerken van bestanden mogelijk en biedt verschillende methoden om audiobestanden in de app te importeren.
 
@@ -25,15 +25,15 @@ Deze ingebouwde bestandsbeheerder maakt het bewerken van bestanden mogelijk en b
 
 ## Bestanden downloaden van cloudopslag
 
-U kunt audiobestanden aan de app toevoegen door ze te downloaden van verbonden cloudopslagservices zoals beschreven [hier](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag).
+Je kunt audiobestanden aan de app toevoegen door ze te downloaden van verbonden cloudopslagservices zoals beschreven [hier](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag).
 
 ## Offline modus
 
 Synchroniseer bestanden automatisch voor offline afspelen zoals beschreven [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-## Bestanden importeren van uw apparaat
+## Bestanden importeren van je apparaat
 
-Importeer eenvoudig bestanden van uw apparaat zoals beschreven [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) of aangesloten USB-drive zoals beschreven [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Importeer eenvoudig bestanden van je apparaat zoals beschreven [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) of aangesloten USB-drive zoals beschreven [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## iTunes-bestandsdeling
 
@@ -53,7 +53,7 @@ Breng bestanden draadloos over zoals beschreven [hier](/docs/howto/how-to-transf
 
 ## Overdrachtsrij
 
-In de linkerbovenhoek van de navigatiebalk vindt u een knop 'Overdrachten'. Tik erop om de overdrachtsrij te openen, waar u al uw downloads en uploads kunt bewaken en beheren. Bovendien kunt u de snelheid van de overdrachtsrij en het netwerktype aanpassen in de app-instellingen.
+In de linkerbovenhoek van de navigatiebalk vind je een knop 'Overdrachten'. Tik erop om de overdrachtsrij te openen, waar je al je downloads en uploads kunt bewaken en beheren. Bovendien kun je de snelheid van de overdrachtsrij en het netwerktype aanpassen in de app-instellingen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bestandsoverdrachtsrij" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-transfers.webp" >}}
@@ -61,9 +61,9 @@ In de linkerbovenhoek van de navigatiebalk vindt u een knop 'Overdrachten'. Tik 
 
 ## Gedeelte Snelle toegang
 
-Bovenaan het scherm biedt een gedeelte voor snelle toegang handige koppelingen naar uw recente en favoriete bestanden en mappen.
+Bovenaan het scherm biedt een gedeelte voor snelle toegang handige koppelingen naar je recente en favoriete bestanden en mappen.
 
-## Terkini
+## Recent
 
 Dit gedeelte toont alle recent geopende bestanden of mappen.
 
@@ -73,10 +73,10 @@ Dit gedeelte toont alle recent geopende bestanden of mappen.
 
 ## Favorieten
 
-U kunt bestanden of mappen als favoriet markeren en ze in dit gedeelte openen. Bovendien kunt u een map die zich op uw apparaat bevindt, toevoegen aan uw favorieten. Open hiervoor het favorieten-gedeelte, tik op de drie puntjes in de rechterbovenhoek en kies het menu-item "Map toevoegen". Volg de aanwijzingen om een map van uw apparaat toe te voegen aan uw favorieten voor snelle toegang.
+Je kunt bestanden of mappen als favoriet markeren en ze in dit gedeelte openen. Bovendien kun je een map die zich op je apparaat bevindt, toevoegen aan je favorieten. Open hiervoor het favorieten-gedeelte, tik op de drie puntjes in de rechterbovenhoek en kies het menu-item "Map toevoegen". Volg de aanwijzingen om een map van je apparaat toe te voegen aan je favorieten voor snelle toegang.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Favorieten — Map toevoegen van uw apparaat" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
+  {{< ls-card title="" subtitle="Favorieten — Map toevoegen van je apparaat" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-favorites.webp" >}}
 {{< /cards >}}
 
 ## Bovenste werkbalk
@@ -84,11 +84,11 @@ U kunt bestanden of mappen als favoriet markeren en ze in dit gedeelte openen. B
 De bovenste werkbalk, onder de navigatiebalk, biedt verschillende acties:
 
 - **Zoeken:** Voer een zoekopdracht uit in de huidige map.
-- **Afspelen hervatten:** Als ingeschakeld in de applicatie-instellingen, herstelt deze functie de wachtrij van de audiospeler en de laatste mediapositie voor de huidige map, zodat u verder kunt gaan waar u was gebleven.
+- **Afspelen voortzetten:** Als ingeschakeld in de applicatie-instellingen, herstelt deze functie de wachtrij van de audiospeler en de laatste mediapositie voor de huidige map, zodat je verder kunt gaan waar je was gebleven.
 - **Alles afspelen:** Scan de huidige map en submappen en voeg bestanden toe aan de speler-wachtrij met de huidige sorteervolgorde.
-- **Alles willekeurig afspelen:** Vergelijkbaar met "Alles afspelen", maar schudt bestanden voordat ze aan de audiospelerwachtrij worden toegevoegd.
+- **Alles shufflen:** Vergelijkbaar met "Alles afspelen", maar schudt bestanden voordat ze aan de audiospelerwachtrij worden toegevoegd.
 
-U kunt de bovenste werkbalk tonen of verbergen met een veegbeweging naar beneden.
+Je kunt de bovenste werkbalk tonen of verbergen met een veegbeweging naar beneden.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bovenste werkbalk voor de huidige map" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-top-toolbar.webp" >}}
@@ -96,24 +96,24 @@ U kunt de bovenste werkbalk tonen of verbergen met een veegbeweging naar beneden
 
 ## Speciale mappen
 
-In het scherm "Lokale bestanden" vindt u verschillende speciale mappen.
+In het scherm "Lokale bestanden" vind je verschillende speciale mappen.
 
 ## Downloads
 
-Alle bestanden die van cloudopslagservices worden gedownload, verschijnen hier standaard. U kunt dit gedrag aanpassen in de applicatie-instellingen.
+Alle bestanden die van cloudopslagservices worden gedownload, verschijnen hier standaard. Je kunt dit gedrag aanpassen in de applicatie-instellingen.
 
 ## Audiospeler
 
-Dit is de cachemapmap van de audiospeler. Standaard downloadt de audiospeler enkele nummers in de audiospelerwachtrij om crossfade toe te passen en het afspelen te optimaliseren. U kunt de audiospelercache uitschakelen in de app-instellingen of eenvoudig deze map verwijderen uit "Lokale bestanden."
+Dit is de cachemapmap van de audiospeler. Standaard downloadt de audiospeler enkele nummers in de audiospelerwachtrij om crossfade toe te passen en het afspelen te optimaliseren. Je kunt de audiospelercache uitschakelen in de app-instellingen of eenvoudig deze map verwijderen uit "Lokale bestanden."
 
 ## iCloud
 
-Plaats bestanden in deze map en ze worden gesynchroniseerd op al uw apparaten die zijn verbonden met hetzelfde iCloud-account.
+Plaats bestanden in deze map en ze worden gesynchroniseerd op al je apparaten die zijn verbonden met hetzelfde iCloud-account.
 
 ## Offline mappen
 
-Wanneer u een afspeellijst, album, artiest of online map beschikbaar maakt voor offline gebruik, worden al die bestanden in deze map gedownload.  
-Als u de offline modus voor specifieke items wilt uitschakelen, kunt u het menu met meer acties gebruiken of de bijbehorende map in "Offline mappen" verwijderen.
+Wanneer je een afspeellijst, album, artiest of online map beschikbaar maakt voor offline gebruik, worden al die bestanden in deze map gedownload.  
+Als je de offline modus voor specifieke items wilt uitschakelen, kun je het menu met meer acties gebruiken of de bijbehorende map in "Offline mappen" verwijderen.
 
 ## Twee afzonderlijke secties
 
@@ -125,7 +125,7 @@ Toont bestanden en mappen die zijn opgeslagen in de map Documenten van de app en
 
 ## Bestanden op deze iPhone/iPad/Mac
 
-Toont bestanden op uw apparaat maar in verschillende applicaties. U kunt ze in deze applicatie importeren via de systeembestandskiezer. Om de kiezer te activeren, kiest u "Bestanden openen..." om bestanden te selecteren of "Mappen openen..." om mappen te selecteren. Gedetailleerde instructies over het importeren van lokale muziek op uw iPhone of Mac zijn beschikbaar [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). U kunt ook een map op uw apparaat verbinden en snelle toegang tot de inhoud van de map krijgen. Gebruik het menu-item "Een map verbinden" en kies een map op uw apparaat. Tik op "Voltooid" en de app maakt een koppeling naar die map met lees/schrijftoegang en u kunt bestanden rechtstreeks vanuit deze app beheren. Om de verbinding met de map op uw apparaat te verbreken, tikt u op de knop "Meer acties" en kiest u "Ontkoppelen".
+Toont bestanden op je apparaat maar in verschillende applicaties. Je kunt ze in deze applicatie importeren via de systeembestandskiezer. Om de kiezer te activeren, kies je "Bestanden openen..." om bestanden te selecteren of "Mappen openen..." om mappen te selecteren. Gedetailleerde instructies over het importeren van lokale muziek op je iPhone of Mac zijn beschikbaar [hier](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Je kunt ook een map op je apparaat verbinden en snelle toegang tot de inhoud van de map krijgen. Gebruik het menu-item "Een map verbinden" en kies een map op je apparaat. Tik op "Gereed" en de app maakt een koppeling naar die map met lees/schrijftoegang en je kunt bestanden rechtstreeks vanuit deze app beheren. Om de verbinding met de map op je apparaat te verbreken, tik je op de knop "Meer acties" en kies je "Ontkoppelen".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Bestanden op deze iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -133,7 +133,7 @@ Toont bestanden op uw apparaat maar in verschillende applicaties. U kunt ze in d
 
 ## Bestanden importeren van verbonden USB-flashkaarten
 
-Gedetailleerde instructies over hoe u een USB-flashkaart verbindt met uw iPhone en naar muziek luistert of bestanden beheert die erop staan, zijn beschikbaar [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Gedetailleerde instructies over hoe je een USB-flashkaart verbindt met je iPhone en naar muziek luistert of bestanden beheert die erop staan, zijn beschikbaar [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Meer acties
 
@@ -148,7 +148,7 @@ Het menu meer acties voor de momenteel geopende map bevindt zich in de rechterbo
 
 ## Selectiemodus
 
-Als u meerdere bestanden wilt bewerken, activeer dan de selectiemodus door op de knop meer acties "..." in de navigatiebalk in de rechterbovenhoek te tikken en vervolgens het menu-item "Selecteren" te kiezen. Er worden dan selectievakjes weergegeven naast elk bestand. Selecteer de gewenste bestanden door op hun selectievakjes te tikken. U kunt de volgende acties uitvoeren op de geselecteerde bestanden.
+Als je meerdere bestanden wilt bewerken, activeer dan de selectiemodus door op de knop meer acties "..." in de navigatiebalk in de rechterbovenhoek te tikken en vervolgens het menu-item "Selecteren" te kiezen. Er worden dan selectievakjes weergegeven naast elk bestand. Selecteer de gewenste bestanden door op hun selectievakjes te tikken. Je kunt de volgende acties uitvoeren op de geselecteerde bestanden.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Selectiemodus-acties voor lokale bestanden" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
@@ -156,7 +156,7 @@ Als u meerdere bestanden wilt bewerken, activeer dan de selectiemodus door op de
 
 - **Volgende afspelen:** Voeg geselecteerde bestanden of mappen bovenaan de speler-wachtrij toe met de huidige sorteervolgorde.
 - **Later afspelen:** Voeg geselecteerde bestanden of mappen onderaan de speler-wachtrij toe met de huidige sorteervolgorde.
-- **Toevoegen aan muziekbibliotheek:** Neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
+- **Toevoegen aan bibliotheek:** Neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
 - **Toevoegen aan afspeellijst:** Voeg geselecteerde bestanden of mappen toe aan een afspeellijst.
 - **Kopiëren:** Maak een kopie van het geselecteerde bestand of de geselecteerde map.
 - **Uploaden:** Upload het geselecteerde bestand of de geselecteerde map naar externe opslag.
@@ -166,22 +166,22 @@ Als u meerdere bestanden wilt bewerken, activeer dan de selectiemodus door op de
 
 ## Opties-menu
 
-Voor elk bestand of elke map in de app zijn verschillende acties beschikbaar, toegankelijk door op de meer-knop "..." te tikken. Als u niet alle acties ziet, scrol dan naar beneden om ze te bekijken:
+Voor elk bestand of elke map in de app zijn verschillende acties beschikbaar, toegankelijk door op de meer-knop "..." te tikken. Als je niet alle acties ziet, scrol dan naar beneden om ze te bekijken:
 
 - **Alles afspelen:** Vervang de speler-wachtrij door items uit de geselecteerde map.
 - **Volgende afspelen:** Voeg het bestand of de map bovenaan de speler-wachtrij toe.
 - **Later afspelen:** Voeg het bestand of de map onderaan de speler-wachtrij toe.
-- **Toevoegen aan muziekbibliotheek:** Neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
-- **Toevoegen aan afspeellijst:** Voeg het bestand of de map toe aan een afspeellijst. Als u een afspeellijst maakt van een map, wordt automatisch een afspeellijstnaam toegewezen.
+- **Toevoegen aan bibliotheek:** Neem geselecteerde bestanden of mappen op in de muziekbibliotheek.
+- **Toevoegen aan afspeellijst:** Voeg het bestand of de map toe aan een afspeellijst. Als je een afspeellijst maakt van een map, wordt automatisch een afspeellijstnaam toegewezen.
 - **Toevoegen aan favorieten:** Markeer geselecteerde bestanden of mappen als favoriet.
-- **Audio-tags bewerken:** Open de ingebouwde tag-editor om audiotags voor het geselecteerde bestand te wijzigen.
+- **Audiotags bewerken:** Open de ingebouwde tag-editor om audiotags voor het geselecteerde bestand te wijzigen.
 - **Hernoemen:** Wijzig de naam van het geselecteerde bestand of de geselecteerde map.
 - **Verplaatsen:** Verplaats het geselecteerde bestand of de geselecteerde map naar een andere locatie op het apparaat.
 - **Kopiëren:** Maak een kopie van het geselecteerde bestand of de geselecteerde map.
 - **Uploaden:** Upload het geselecteerde bestand of de geselecteerde map naar externe opslag.
-- **Tonen in Finder:** Voor bestanden geïmporteerd van uw Mac toont deze actie de map in Finder die het bestand bevat.
+- **Tonen in Finder:** Voor bestanden geïmporteerd van je Mac toont deze actie de map in Finder die het bestand bevat.
 - **Openen in:** Exporteer het bestand naar een andere app.
-- **Verwijderen:** Verwijder het bestand of de map van het apparaat. Let op dat deze actie onomkeerbaar is en u verwijderde bestanden niet kunt herstellen.
+- **Verwijderen:** Verwijder het bestand of de map van het apparaat. Let op dat deze actie onomkeerbaar is en je verwijderde bestanden niet kunt herstellen.
 
 ## Offline mappen
 
@@ -189,19 +189,19 @@ Voor elk bestand of elke map in de app zijn verschillende acties beschikbaar, to
   {{< ls-card title="" subtitle="Menu meer acties voor offline mappen" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-offline-folders.webp" >}}
 {{< /cards >}}
 
-Offline modus is een handige functie waarmee u uw favoriete muziek kunt beluisteren ook als u niet verbonden bent met internet. Wanneer u de offline modus inschakelt voor een album, artiest, afspeellijst, genre of externe map, worden alle bestanden in die collectie automatisch naar uw apparaat gedownload voor offline afspelen. U kunt deze bestanden gemakkelijk vinden in het gedeelte "Offline mappen" van de app.
+Offline modus is een handige functie waarmee je je favoriete muziek kunt beluisteren ook als je niet verbonden bent met internet. Wanneer je de offline modus inschakelt voor een album, artiest, afspeellijst, genre of externe map, worden alle bestanden in die collectie automatisch naar je apparaat gedownload voor offline afspelen. Je kunt deze bestanden gemakkelijk vinden in het gedeelte "Offline mappen" van de app.
 
-Nog handiger is dat wanneer u nieuwe bestanden toevoegt aan de externe server in de map die u heeft gemarkeerd voor offline gebruik, deze nieuwe toevoegingen ook automatisch naar uw apparaat worden gedownload. Dit zorgt ervoor dat u de nieuwste muziek klaar heeft voor offline gebruik.
+Nog handiger is dat wanneer je nieuwe bestanden toevoegt aan de externe server in de map die je hebt gemarkeerd voor offline gebruik, deze nieuwe toevoegingen ook automatisch naar je apparaat worden gedownload. Dit zorgt ervoor dat je de nieuwste muziek klaar hebt voor offline gebruik.
 
-Als u een offline map van uw cloudservice handmatig moet synchroniseren, kunt u dit doen: Tik eenvoudig op de drie puntjes in de rechterbovenhoek van de app en selecteer de optie "Synchroniseren". Hierdoor kunt u uw offline collectie bijwerken met de nieuwste nummers van de cloudservice op een tijdstip dat u uitkomt.
+Als je een offline map van je cloudservice handmatig moet synchroniseren, kun je dit doen: Tik eenvoudig op de drie puntjes in de rechterbovenhoek van de app en selecteer de optie "Synchroniseren". Hierdoor kun je je offline collectie bijwerken met de nieuwste nummers van de cloudservice op een tijdstip dat je uitkomt.
 
-Voor degenen die hun ervaring verder willen aanpassen, kunt u de synchronisatietijdout-instellingen in de applicatie-instellingen aanpassen aan uw voorkeuren. Op deze manier heeft u volledige controle over wanneer en hoe uw offline collectie wordt bijgewerkt, zodat u altijd uw favoriete nummers beschikbaar heeft, zelfs zonder internetverbinding.
+Voor degenen die hun ervaring verder willen aanpassen, kun je de synchronisatietijdout-instellingen in de applicatie-instellingen aanpassen aan je voorkeuren. Op deze manier heb je volledige controle over wanneer en hoe je offline collectie wordt bijgewerkt, zodat je altijd je favoriete nummers beschikbaar hebt, zelfs zonder internetverbinding.
 
-Gedetailleerde instructies over hoe u offline muziek afspeelt in Evermusic & Flacbox: Downloaden en synchroniseren vanuit cloud naar lokale bestanden zijn beschikbaar [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Gedetailleerde instructies over hoe je offline muziek afspeelt in Evermusic & Flacbox: Downloaden en synchroniseren vanuit cloud naar lokale bestanden zijn beschikbaar [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
 ## Instellingen bestandsbeheerder
 
-Vrijwel elk gedrag van het scherm Lokale bestanden — van netwerkbandbreedte tot waar downloads terechtkomen tot hoe miniaturen worden gecached — is configureerbaar onder **Instellingen → Bestandsbeheerder**. Open het wanneer u de overdrachtssnelheid wilt verfijnen, opslagruimte wilt besparen of de app wilt beperken tot alleen Wi-Fi.
+Vrijwel elk gedrag van het scherm Lokale bestanden — van netwerkbandbreedte tot waar downloads terechtkomen tot hoe miniaturen worden gecached — is configureerbaar onder **Instellingen → Bestandsbeheerder**. Open het wanneer je de overdrachtssnelheid wilt verfijnen, opslagruimte wilt besparen of de app wilt beperken tot alleen Wi-Fi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Instellingenscherm bestandsbeheerder" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-file-manager-settings.webp" >}}
@@ -209,12 +209,12 @@ Vrijwel elk gedrag van het scherm Lokale bestanden — van netwerkbandbreedte to
 
 Het scherm geeft elke optie weer gegroepeerd in duidelijk gelabelde secties:
 
-### Bestandsoverdrachten (netwerktype)
+### Netwerktype voor bestandsoverdrachten
 
 Kies hoe downloads en uploads het netwerk mogen gebruiken:
 
-- **Wi-Fi:** Overdrachten worden alleen uitgevoerd wanneer u verbonden bent met een Wi-Fi-netwerk. Gebruik dit als u een betaald mobiel abonnement heeft of voorspelbaar mobiel datagebruik wilt.
-- **Wi-Fi & mobiele data:** Overdrachten worden uitgevoerd via Wi-Fi als dat beschikbaar is en vallen terug op uw mobiele verbinding. Dit kan uw mobiele datapakket gebruiken.
+- **Wi-Fi:** Overdrachten worden alleen uitgevoerd wanneer je verbonden bent met een Wi-Fi-netwerk. Gebruik dit als je een betaald mobiel abonnement hebt of voorspelbaar mobiel datagebruik wilt.
+- **Wi-Fi en mobiele data:** Overdrachten worden uitgevoerd via Wi-Fi als dat beschikbaar is en vallen terug op je mobiele verbinding. Dit kan je mobiele datapakket gebruiken.
 
 ### Limiet parallelle bestandsoverdrachten
 
@@ -222,64 +222,64 @@ Stelt het maximale aantal bestanden in dat tegelijkertijd kan worden overgedrage
 
 ### Bestandsoverdrachtstaken
 
-Opent de live overdrachtsrij — elke lopende en voltooide upload/downloadtaak met voortgangsbalken, snelheden en status. U kunt hier individuele taken pauzeren, hervatten en annuleren. Dezelfde rij is bereikbaar via het pictogram met draaiende pijlen in de linkerbovenhoek van het scherm Lokale bestanden.
+Opent de live overdrachtsrij — elke lopende en voltooide upload/downloadtaak met voortgangsbalken, snelheden en status. Je kunt hier individuele taken pauzeren, hervatten en annuleren. Dezelfde rij is bereikbaar via het pictogram met draaiende pijlen in de linkerbovenhoek van het scherm Lokale bestanden.
 
 ### Achtergrondoverdrachten
 
-Wanneer ingeschakeld, worden downloads voortgezet ook nadat u Evermusic op de achtergrond plaatst of uw apparaat vergrendelt. Handig voor grote bibliotheken op langzame netwerken. Opmerking: als de bewerking veel energie verbruikt, kan iOS de app onderbreken om de batterijlevensduur te beschermen.
+Wanneer ingeschakeld, worden downloads voortgezet ook nadat je Evermusic op de achtergrond plaatst of je apparaat vergrendelt. Handig voor grote bibliotheken op langzame netwerken. Opmerking: als de bewerking veel energie verbruikt, kan iOS de app onderbreken om de batterijlevensduur te beschermen.
 
 ### Gedownloade bestanden opslaan in
 
-Definieer uw standaardbestemming voor clouddownloads:
+Definieer je standaardbestemming voor clouddownloads:
 
 - **Downloads:** *(standaard)* Alle downloads komen terecht in de map **Lokale bestanden → Downloads**.
-- **Altijd vragen:** Evermusic vraagt u bij elke download de doelmap te kiezen. Handig als u uw bibliotheek organiseert per artiest of genre-mappen op het apparaat.
-- **Aangepaste map:** Kies eenmalig een specifieke map en elke download komt daar terecht totdat u de instelling wijzigt.
+- **Vraag elke keer:** Evermusic vraagt je bij elke download de doelmap te kiezen. Handig als je je bibliotheek organiseert per artiest of genre-mappen op het apparaat.
+- **Aangepaste map:** Kies eenmalig een specifieke map en elke download komt daar terecht totdat je de instelling wijzigt.
 
 ### Gesynchroniseerde offline mappen
 
-Toont elke map die u heeft gemarkeerd als "Offline beschikbaar" en stelt u in staat ze te beheren. Tik op een map om handmatig een synchronisatie te starten, de locatie te tonen of **Offline modus uitschakelen** om te stoppen met bewaken en de lokale kopie te verwijderen. Lees meer over offline modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Toont elke map die je hebt gemarkeerd met "Offline-modus inschakelen" en stelt je in staat ze te beheren. Tik op een map om handmatig een synchronisatie te starten, de locatie te tonen of **Offline-modus uitschakelen** om te stoppen met bewaken en de lokale kopie te verwijderen. Lees meer over offline modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Tijdsinterval (offline synchronisatie)
+### Synchronisatie-interval voor offline mappen
 
 Selecteert hoe vaak de app offline mappen controleert op wijzigingen:
 
-- **Onmiddellijk:** Offline mappen worden gesynchroniseerd elke keer dat u de app opent.
-- **15 / 30 / 60 minuten:** Periodieke controles terwijl de app actief is.
-- **Handmatig:** Synchroniseer alleen wanneer u op de actie **Synchroniseren** tikt op een map.
+- **Onmiddellijk:** Offline mappen worden gesynchroniseerd elke keer dat je de app opent.
+- **15 minuten tot 1 jaar:** Periodieke controles terwijl de app actief is.
 
-### Volledige bestandsnamen tonen
+Om een map op een ander moment te synchroniseren, tik je op de actie **Synchroniseren** van die map.
+
+### Alle bestandsextensies weergeven
 
 Wanneer ingeschakeld, geeft de bestandsbeheerder volledige bestandsnamen weer inclusief extensies (bijv. `Songtitel - Artiest.flac`). Schakel uit om extensies te verbergen en kortere, schonere namen te tonen. Handig bij het werken met gemengde audioformaten of niet-audiobestanden.
 
 ### Online bestanden bewerken
 
-Schakelt de volledige app tussen lezen-schrijven en alleen-lezen modus voor verbonden cloudaccounts. Wanneer **alleen-lezen modus** is ingeschakeld, worden alle destructieve acties (hernoemen, verplaatsen, verwijderen, uploaden, audiotags bewerken) verborgen uit de gebruikersinterface voor online bestanden — een uitstekend vangnet als u zich zorgen maakt over onbedoeld gegevensverlies in een gedeelde familiebibliotheek of zakelijke clouddrive. Lokale bestanden blijven volledig bewerkbaar, ongeacht deze instelling.
+Schakelt de volledige app tussen lezen-schrijven en alleen-lezen modus voor verbonden cloudaccounts. Wanneer **alleen-lezen modus** is ingeschakeld, worden alle destructieve acties (hernoemen, verplaatsen, verwijderen, uploaden, audiotags bewerken) verborgen uit de gebruikersinterface voor online bestanden — een uitstekend vangnet als je je zorgen maakt over onbedoeld gegevensverlies in een gedeelde familiebibliotheek of zakelijke clouddrive. Lokale bestanden blijven volledig bewerkbaar, ongeacht deze instelling.
 
-### Bestanden kopiëren bij openen
+### Bij het openen van externe bestanden in deze app
 
-Bepaalt wat er gebeurt wanneer u audiobestanden opent vanuit een andere app (bijv. via de Bestanden-app, Mail-bijlagen, AirDrop of Share-extensies):
+Bepaalt wat er gebeurt wanneer je audiobestanden opent vanuit een andere app (bijv. via de Bestanden-app, Mail-bijlagen, AirDrop of Share-extensies):
 
-- **Altijd vragen:** Evermusic vraagt elke keer of het bestand gekopieerd moet worden naar de map Documenten van de app of op de huidige locatie geopend moet worden.
-- **Altijd kopiëren:** Bestanden worden geïmporteerd in het gedeelte Lokale bestanden → Downloads, en worden permanente lokale kopieën.
-- **Op huidige locatie openen:** Bestanden blijven op hun oorspronkelijke locatie en Evermusic benadert ze via een verwijzing. De koppeling verdwijnt als de bron wordt verwijderd.
+- **Altijd bestanden kopiëren bij openen:** Bestanden worden geïmporteerd in het gedeelte Lokale bestanden → Downloads, en worden permanente lokale kopieën.
+- **Geen bestanden kopiëren bij openen:** Bestanden blijven op hun oorspronkelijke locatie en Evermusic benadert ze via een verwijzing. De koppeling verdwijnt als de bron wordt verwijderd.
 
 ### Miniaturen voor bestanden
 
 Beheert gecachte miniaturen (albumhoezen, audiogolfvormen, afbeeldingsvoorbeelden) die naast bestanden worden weergegeven:
 
 - **Miniaturen laden voor online bestanden:** Schakel in of uit of miniaturen worden opgehaald voor bestanden in de cloud. Schakel uit om dataverbruik te verminderen bij langzame verbindingen.
-- **Netwerktype (miniaturen):** Beperk het laden van miniaturen tot Wi-Fi of sta mobiele data toe.
-- **Tonen in map:** Toon de miniatuurcachemap zodat u kunt inspecteren wat er is opgeslagen.
-- **Alles verwijderen:** Verwijder alle gecachte miniaturen om opslagruimte vrij te maken. De app genereert miniaturen opnieuw wanneer u mappen opnieuw opent.
+- **Netwerktype voor bestandsminiaturen:** Beperk het laden van miniaturen tot Wi-Fi of sta mobiele data toe.
+- **Weergeven in map:** Toon de miniatuurcachemap zodat je kunt inspecteren wat er is opgeslagen.
+- **Alles verwijderen:** Verwijder alle gecachte miniaturen om opslagruimte vrij te maken. De app genereert miniaturen opnieuw wanneer je mappen opnieuw opent.
 
-### Tijdelijke bestanden verwijderen
+### Tijdelijke bestanden
 
-Maakt de cachemap van de applicatie leeg (audiobuffers, half voltooide downloads, afbeeldingsvoorbeelden, gedecodeerde albumhoezen). De knop toont de huidige cachegrootte zodat u weet hoeveel u terugkrijgt. Veilig om op elk moment uit te voeren — Evermusic genereert alles opnieuw wat het nodig heeft bij de volgende afspeling.
+Maakt de cachemap van de applicatie leeg (audiobuffers, half voltooide downloads, afbeeldingsvoorbeelden, gedecodeerde albumhoezen). De knop toont de huidige cachegrootte zodat je weet hoeveel je terugkrijgt. Veilig om op elk moment uit te voeren — Evermusic genereert alles opnieuw wat het nodig heeft bij de volgende afspeling.
 
 ## Personalisatie
 
-Door de applicatie-instellingen te openen en naar Personalisatie te gaan, kunt u de stijl van het scherm Lokale bestanden configureren.  
+Door de applicatie-instellingen te openen en naar Personalisatie te gaan, kun je de stijl van het scherm Lokale bestanden configureren.  
 Beschikbare opties zijn
 
 - **Eenvoudig menu:** Toont mappen in de map Documenten van de app.

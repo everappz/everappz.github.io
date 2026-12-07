@@ -39,7 +39,7 @@ Flacbox dispone di un buffering intelligente per uno streaming fluido e di un do
 
 ### Libreria Musicale Organizzata Automaticamente
 
-Quando importi tracce audio, Flacbox ne legge i metadati e li organizza in una Libreria Musicale ordinata — raggruppati per Brani, Brani non riprodotti, Album, Album Artist, Artisti, Generi e Compositori. Usa la ricerca integrata per trovare qualsiasi cosa in pochi secondi, filtra per sorgente (cloud online / offline / dispositivo) e scegli tra i layout di libreria Semplice / Raggruppato / A schede. Per librerie con compilazioni miste di "artisti vari", Flacbox fornisce le viste dedicate Tutti gli album / Album esclusivi / Album da solista.
+Quando importi tracce audio, Flacbox ne legge i metadati e li organizza in una Libreria Musicale ordinata — raggruppati per Brani, Brani non riprodotti, Album, Album Artist, Artisti, Generi e Compositori. Usa la ricerca integrata per trovare qualsiasi cosa in pochi secondi, filtra per sorgente (cloud online / offline / dispositivo) e scegli tra i layout di libreria Semplice / A schede. Per librerie con compilazioni miste di "artisti vari", Flacbox fornisce le viste dedicate Tutti gli album / Album esclusivi / Album da solista.
 
 ### Correggi i Metadati e Tagga la Tua Musica
 
@@ -51,7 +51,7 @@ Sposta la musica tra il tuo computer e il tuo iPhone o iPad con uno qualsiasi di
 
 ### Personalizza il Suono con l'Equalizzatore
 
-Flacbox include un equalizzatore a 10 bande con preset in stile iPod (Acustico, Potenziatore di bassi, Classico, Dance, Rock, Pop, Jazz e molti altri), un preamplificatore e la possibilità di salvare i propri preset. Che tu stia ottimizzando per un paio di IEM audiophile, un HomePod mini o uno stereo per auto, puoi modellare il suono esattamente come preferisci.
+Flacbox include un equalizzatore a 10 bande con preset in stile iPod (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz e molti altri), un preamplificatore e la possibilità di salvare i propri preset. Che tu stia ottimizzando per un paio di IEM audiophile, un HomePod mini o uno stereo per auto, puoi modellare il suono esattamente come preferisci.
 
 ### Adatto agli Audiolibri
 

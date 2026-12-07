@@ -33,7 +33,7 @@ Dosyalarınızla çalışmak için bir klasörün üstündeki daha fazla eylem (
 - **Sil** - öğeleri kaldırın. Varsayılan olarak silinen öğeler kurtarılabilir bir çöp kutusuna gider; anında silmeyi Ayarlar'da açabilirsiniz (bkz. [Erişim ve Gizlilik](/docs/guide/everdisk/everdisk-guide-access)).
 - **Bilgi** - dosya bilgisi ekranını açın (aşağıya bakın).
 
-## Sıkıştır ve aç (arşivle ve çıkar)
+## Sıkıştırın ve açın (arşivleyin ve arşivden çıkarın)
 
 Everdisk arşivlemeyi yerleşik olarak sunar - ekstra uygulama gerekmez.
 
@@ -48,9 +48,9 @@ Yalnızca uygulamanın kendi Belgeler klasörüyle değil, cihazınızın başka
 
 1. Belgeler klasöründe ••• menüsünü açın ve **Klasör Bağla**'yı seçin.
 2. Cihazınızın herhangi bir yerinden bir klasör seçin.
-3. Belgeler sekmesinin üstünde bir **Bağlı** etiketiyle görünür.
+3. Belgeler sekmesinin üstünde bir **Bağlandı** etiketiyle görünür.
 
-Bağlı klasörler okuma-yazma özelliklidir ve başka herhangi bir klasör gibi ağ üzerinden paylaşılabilir. Birini kaldırmak için **Bilgi**sini açın ve **Bağlantıyı Kes**i seçin - bu yalnızca bağlantıyı kaldırır; klasör ve dosyaları cihazınızda kalır.
+Bağlı klasörler okuma-yazma özelliklidir ve başka herhangi bir klasör gibi ağ üzerinden paylaşılabilir. Birini kaldırmak için daha fazla eylem (•••) menüsünü açın ve **Klasör Bağlantısını Kes**'i seçin - bu yalnızca bağlantıyı kaldırır; klasör ve dosyaları cihazınızda kalır.
 
 ## Belgeleri PDF'e tarayın
 
@@ -87,7 +87,7 @@ Bir PDF'i (ya da bir fotoğrafı) işaretlemek için, Belgeler sekmesinde **üze
 
 ## Aynı anda birkaç öğe seçin
 
-Birçok öğe üzerinde birlikte işlem yapmak için **seçim modu**nu (Seçmek) açın. Her öğenin yanında onay kutuları görünür ve alttaki bir çubuk, seçtiğiniz her şey için **Taşı**, **Kopyala**, **Yükle**, **Arşivle**, **Şununla Aç** ve **Sil** seçeneklerini sunar. İşleri hızlandırmak için **Tümünü Seç** ya da **Tüm Seçimi Kaldır**ı kullanın.
+Birçok öğe üzerinde birlikte işlem yapmak için **seçim modu**nu (Seç) açın. Her öğenin yanında onay kutuları görünür ve alttaki bir çubuk, seçtiğiniz her şey için **Taşı**, **Kopyala**, **Yükle**, **Arşivle**, **Şununla Aç** ve **Sil** seçeneklerini sunar. İşleri hızlandırmak için **Tümünü Seç** ya da **Tüm Seçimi Kaldır**ı kullanın.
 
 ## Dosya bilgisi
 
@@ -96,7 +96,7 @@ Herhangi bir dosya için **Bilgi** ekranı şunları gösterir:
 - Bir önizleme.
 - Cihazınızdaki tam **konum** (yol).
 - Boyut, oluşturma ve değiştirme tarihleri ve ayrıntılı medya öznitelikleri.
-- Konum verisi olan fotoğraflar ve videolar için, bir **iğneli harita** ve bir **Haritalarda Aç** düğmesi.
+- Konum verisi olan fotoğraflar ve videolar için, bir **iğneli harita** ve bir **Harita'da Aç** düğmesi.
 - Bir **Paylaş** düğmesi.
 
 ## Sonraki adımlar

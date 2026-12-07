@@ -1,7 +1,7 @@
 ---
-title: "Exporta articles de blog de Wix a Markdown amb OpenAI"
+title: "Exporteu articles de blog de Wix a Markdown amb OpenAI"
 date: 2025-06-24
-description: "Automatitza l'exportació del blog de Wix amb Python, Selenium i OpenAI. Extreu contingut dinàmic, descarrega imatges i converteix HTML a Markdown net per a Hugo o Jekyll."
+description: "Automatitzeu l'exportació del blog de Wix amb Python, Selenium i OpenAI. Extraieu contingut dinàmic, descarregueu imatges i convertiu HTML a Markdown net per a Hugo o Jekyll."
 keywords: ["exportació blog Wix", "convertir HTML a markdown", "conversió OpenAI a markdown", "wix a markdown", "migració blog SEO", "migració wix a hugo", "scraper beautifulsoup", "renderitzar HTML amb selenium", "automatització OpenAI API", "migrar wix a lloc estàtic", "scraper blog wix python"]
 tags: ["wix", "markdown", "migració de blog", "openai", "scraping", "beautifulsoup", "selenium", "automatització", "SEO", "tutorial"]
 cascade:
@@ -18,7 +18,7 @@ authors:
 
 **Resum:** Aquesta guia mostra com exportar articles de blog de Wix a Markdown utilitzant tres scripts de Python: un executor de configuració, un scraper basat en Selenium i un convertidor d'HTML a Markdown amb OpenAI. El resultat són arxius Markdown nets i portables preparats per a Hugo, Jekyll o qualsevol generador de llocs estàtics.
 
-Wix no ofereix una exportació nativa del blog a Markdown. Si estàs migrant a un generador de llocs estàtics com Hugo o Jekyll, necessites extreure les pàgines renderitzades, extreure'n el contingut i convertir-lo. Aquest tutorial automatitza tot el procés amb **Python, Selenium, BeautifulSoup** i **OpenAI GPT API**.
+Wix no ofereix una exportació nativa del blog a Markdown. Si esteu migrant a un generador de llocs estàtics com Hugo o Jekyll, necessiteu extreure les pàgines renderitzades, extreure'n el contingut i convertir-lo. Aquest tutorial automatitza tot el procés amb **Python, Selenium, BeautifulSoup** i **OpenAI GPT API**.
 
 El pipeline utilitza tres scripts:
 
@@ -26,9 +26,9 @@ El pipeline utilitza tres scripts:
 - `parse_blog_sitemap.py` — renderitza pàgines amb Selenium, extreu contingut, descarrega imatges
 - `generate_md.py` — converteix HTML a Markdown via OpenAI
 
-## Pas 1: Configura l'entorn
+## Pas 1: Configureu l'entorn
 
-Crea `fetch_blog_posts.sh` per gestionar la verificació de Python, configuració de l'entorn virtual, instal·lació de dependències i execució del pipeline.
+Creeu `fetch_blog_posts.sh` per gestionar la verificació de Python, configuració de l'entorn virtual, instal·lació de dependències i execució del pipeline.
 
 ```bash
 #!/bin/bash
@@ -65,7 +65,7 @@ python3 parse_blog_sitemap.py
 deactivate
 ```
 
-## Pas 2: Extreu el contingut del blog
+## Pas 2: Extraieu el contingut del blog
 
 `parse_blog_sitemap.py` fa la feina pesada:
 
@@ -198,7 +198,7 @@ if __name__ == "__main__":
     parse_sitemap_and_process()
 ```
 
-## Pas 3: Converteix HTML a Markdown amb OpenAI
+## Pas 3: Convertiu HTML a Markdown amb OpenAI
 
 `generate_md.py` llegeix cada arxiu `_index.html`, envia el contingut a l'API Chat d'OpenAI i escriu el Markdown resultant.
 
@@ -313,13 +313,13 @@ downloads/
 
 ## Configuració de la clau de l'API d'OpenAI
 
-Desa la teva clau API en un arxiu anomenat `OPENAI_API_KEY.TXT` al directori dels scripts:
+Deseu la vostra clau API en un arxiu anomenat `OPENAI_API_KEY.TXT` al directori dels scripts:
 
 ```text
 sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
-## Executa el pipeline complet
+## Executeu el pipeline complet
 
 ```bash
 bash fetch_blog_posts.sh
@@ -327,7 +327,7 @@ bash fetch_blog_posts.sh
 
 Aquesta única comanda configura l'entorn, extreu tots els articles del blog del sitemap, descarrega imatges i converteix tot a Markdown.
 
-## Contribueix al projecte
+## Contribuïu al projecte
 
 El projecte és de codi obert. Els informes d'errors, suggeriments de funcions i pull requests són benvinguts.
 
@@ -344,19 +344,19 @@ Wix renderitza contingut dinàmicament amb JavaScript. Una petició HTTP estànd
 {{% /ls-details %}}
 
 {{% ls-details title="Funciona amb qualsevol blog de Wix?" closed="true" %}}
-Sí. L'scraper llegeix el XML del sitemap i processa cada URL. Només cal actualitzar la variable `SITEMAP_URL` a `parse_blog_sitemap.py` per apuntar al sitemap del teu lloc.
+Sí. L'scraper llegeix el XML del sitemap i processa cada URL. Només cal actualitzar la variable `SITEMAP_URL` a `parse_blog_sitemap.py` per apuntar al sitemap del vostre lloc.
 {{% /ls-details %}}
 
 {{% ls-details title="Quin model d'OpenAI utilitza?" closed="true" %}}
-L'script utilitza GPT-4o per defecte. Pots canviar la variable `API_MODEL` a `generate_md.py` per usar un model diferent.
+L'script utilitza GPT-4o per defecte. Podeu canviar la variable `API_MODEL` a `generate_md.py` per usar un model diferent.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc usar això per migrar de Wix a Hugo?" closed="true" %}}
-Sí. La sortida és Markdown estàndard amb rutes d'imatges locals, que funciona directament amb Hugo, Jekyll, Astro i altres generadors de llocs estàtics. Afegeix front matter als arxius `_index.md` generats per completar la migració.
+Sí. La sortida és Markdown estàndard amb rutes d'imatges locals, que funciona directament amb Hugo, Jekyll, Astro i altres generadors de llocs estàtics. Afegiu front matter als arxius `_index.md` generats per completar la migració.
 {{% /ls-details %}}
 
 {{% ls-details title="Quant costa l'API d'OpenAI per a això?" closed="true" %}}
-El cost depèn del nombre i longitud dels teus articles. Un blog típic amb 50 articles de longitud moderada costa uns quants dòlars en ús d'API amb GPT-4o.
+El cost depèn del nombre i longitud dels vostres articles. Un blog típic amb 50 articles de longitud moderada costa uns quants dòlars en ús d'API amb GPT-4o.
 {{% /ls-details %}}
 
 {{% ls-details title="Aquesta eina és de codi obert?" closed="true" %}}

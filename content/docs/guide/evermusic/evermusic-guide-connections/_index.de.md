@@ -23,7 +23,7 @@ Der Bildschirm ist in klar beschriftete Bereiche unterteilt, sodass er von einem
 ## Mit Cloud-Speicher verbinden
 
 - Öffne die Verbindungen-Registerkarte.
-- Wähle 'Mit Cloud-Speicher verbinden' aus dem Menü.
+- Wähle 'Cloud-Speicher verbinden' aus dem Menü.
 - Wähle einen Cloud-Speicherdienst aus der Liste.
 - Melde dich auf der offiziellen Autorisierungsseite des Anbieters an (Evermusic sieht dein Passwort nie).
 - Tippe auf 'Fertig'.
@@ -79,7 +79,7 @@ Du kannst auch deinen Computer, ein persönliches NAS oder andere Netzwerkgerät
 
 ## Computer über SMB verbinden
 
-- Tippe auf 'Mit Cloud-Speicher verbinden' → SMB.
+- Tippe auf 'Cloud-Speicher verbinden' → SMB.
 - Gib die IP-Adresse des Computers und den Namen des freigegebenen Ordners im URL-Feld im Format smb://computer-ip-adresse/freigegebener-ordnername ein.
 - Wähle die Protokollversion: Auto, SMB1, SMB2.
 - Gib Login und Passwort ein (falls erforderlich).
@@ -167,7 +167,7 @@ Detaillierte Anleitungen zur Nutzung der iTunes-Dateifreigabe sind [hier](/docs/
 
 ## USB-Flashkarte verbinden
 
-Wenn du eine SD-Karte hast, kannst du sie mit einem Lightning-Kartenleser verbinden. Die App unterstützt derzeit Apple Certified Kartenleser und iXpand Flash Drives. Wenn du ein iXpand Flash Drive hast — stecke es in den Lightning-Anschluss und öffne die App. Du siehst die Meldung 'Externes Gerät verbunden' und Geräteinformationen. Tippe einfach auf das Flash-Drive-Symbol, um den Musikordner aufzurufen, und tippe auf eine Audiodatei, um die Wiedergabe zu starten. Detaillierte Anleitungen zum Verbinden einer USB-Flashkarte mit dem iPhone und zum Hören von Musik oder Verwalten von Dateien darauf sind [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) verfügbar.
+Wenn du eine SD-Karte hast, kannst du sie mit einem Lightning-Kartenleser verbinden. Die App unterstützt derzeit Apple Certified Kartenleser und iXpand Flash Drives. Wenn du ein iXpand Flash Drive hast — stecke es in den Lightning-Anschluss und öffne die App. Du siehst die Meldung 'Gerät verbunden' und Geräteinformationen. Tippe einfach auf das Flash-Drive-Symbol, um den Musikordner aufzurufen, und tippe auf eine Audiodatei, um die Wiedergabe zu starten. Detaillierte Anleitungen zum Verbinden einer USB-Flashkarte mit dem iPhone und zum Hören von Musik oder Verwalten von Dateien darauf sind [hier](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) verfügbar.
 
 ## Dateimanager
 
@@ -179,8 +179,8 @@ Die obere Symbolleiste, die sich unter der Navigationsleiste befindet, bietet me
 
 - **Suchen**: Mit dieser Option kannst du eine schnelle Suche im aktuellen Verzeichnis durchführen, um bestimmte Dateien oder Ordner mühelos zu finden.
 - **Wiedergabe fortsetzen**: Wenn in den App-Einstellungen aktiviert, stellt diese Funktion die Audio-Player-Warteschlange und die letzte Medienposition für den aktuellen Ordner wieder her. So kannst du nahtlos da weitermachen, wo du aufgehört hast.
-- **Alle abspielen**: Mit dieser Aktion scannt die App den aktuellen Ordner und seine Unterordner und fügt alle gefundenen Audiodateien einer neuen Player-Warteschlange hinzu. Nützlich, wenn du alle Musik in einem bestimmten Verzeichnis abspielen möchtest.
-- **Alle zufällig abspielen**: Ähnlich wie 'Alle abspielen', aber die Dateien werden vor dem Hinzufügen zur Audio-Player-Warteschlange gemischt. Eine großartige Möglichkeit, deine Musik in zufälliger Reihenfolge zu genießen.
+- **Alle wiedergeben**: Mit dieser Aktion scannt die App den aktuellen Ordner und seine Unterordner und fügt alle gefundenen Audiodateien einer neuen Player-Warteschlange hinzu. Nützlich, wenn du alle Musik in einem bestimmten Verzeichnis abspielen möchtest.
+- **Alle zufällig wiedergeben**: Ähnlich wie 'Alle wiedergeben', aber die Dateien werden vor dem Hinzufügen zur Audio-Player-Warteschlange gemischt. Eine großartige Möglichkeit, deine Musik in zufälliger Reihenfolge zu genießen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Obere Symbolleiste in einem Cloud-Ordner" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -220,8 +220,8 @@ Wenn du mehrere Dateien in deinem Cloud-Speicher in Evermusic verwalten möchtes
 Neben dem Dateititel siehst du das Auslassungssymbol '...' (drei Punkte) — dies ist das Aktionsmenü.  
 Tippe darauf, um eine Liste der verfügbaren Aktionen anzuzeigen:
 
-- **Als nächstes abspielen**: Fügt die ausgewählte Datei an die Spitze deiner Player-Warteschlange ein, sodass sie unmittelbar nach dem aktuell abgespielten Element abgespielt wird.
-- **Später abspielen**: Diese Option fügt die Datei am Ende deiner Player-Warteschlange hinzu.
+- **Als Nächstes wiedergeben**: Fügt die ausgewählte Datei an die Spitze deiner Player-Warteschlange ein, sodass sie unmittelbar nach dem aktuell abgespielten Element abgespielt wird.
+- **Später wiedergeben**: Diese Option fügt die Datei am Ende deiner Player-Warteschlange hinzu.
 - **Zur Musikbibliothek hinzufügen**: Mit dieser Aktion kannst du die Datei in deine Musikbibliothek aufnehmen, ordentlich nach Künstler, Album, Genre oder Komponist organisiert.
 - **Zu einer Wiedergabeliste hinzufügen**: Mit dieser Aktion kannst du die Datei zu einer vorhandenen Wiedergabeliste hinzufügen oder eine neue erstellen.
 - **Audio-Tags bearbeiten**: Mit dieser Option kannst du auf den integrierten Tags-Editor von Evermusic zugreifen. Die Datei wird vorübergehend in ein temporäres Verzeichnis heruntergeladen und nach der Bestätigung der Änderungen wieder in den Speicher hochgeladen.
@@ -242,9 +242,9 @@ Wenn die Liste der Aktionen den verfügbaren Bildschirmplatz überschreitet, scr
 
 Für jeden Ordner in deinem Cloud-Speicher stehen verschiedene Aktionen zur Verfügung. Tippe auf das Auslassungssymbol '...' neben dem Ordnertitel. Falls du nicht alle Aktionen siehst, scrolle nach unten. Folgende Aktionen sind verfügbar:
 
-- **Alle abspielen**: Ersetze die aktuelle Player-Warteschlange durch alle Elemente aus dem ausgewählten Ordner.
-- **Als nächstes abspielen**: Füge den gesamten Ordner an die Spitze der Player-Warteschlange hinzu.
-- **Später abspielen**: Hänge den Ordnerinhalt am Ende der Player-Warteschlange an.
+- **Alle wiedergeben**: Ersetze die aktuelle Player-Warteschlange durch alle Elemente aus dem ausgewählten Ordner.
+- **Als Nächstes wiedergeben**: Füge den gesamten Ordner an die Spitze der Player-Warteschlange hinzu.
+- **Später wiedergeben**: Hänge den Ordnerinhalt am Ende der Player-Warteschlange an.
 - **Zur Musikbibliothek hinzufügen**: Diese Aktion integriert den Inhalt des Ordners nahtlos in deine Musikbibliothek.
 - **Zur Wiedergabeliste hinzufügen**: Du kannst den gesamten Ordner in eine Wiedergabeliste aufnehmen, wobei der Ordnername automatisch zugewiesen wird.
 - **Zu Favoriten hinzufügen**: Füge den Ordner zur Liste deiner Favoriten-Dateien hinzu.
@@ -258,7 +258,7 @@ Für jeden Ordner in deinem Cloud-Speicher stehen verschiedene Aktionen zur Verf
 ## Schnellzugriff
 
 Der Schnellzugriff-Bereich befindet sich oben auf dem Bildschirm. Er gibt dir schnellen Zugang zu deinen Lieblingsordnern und zuletzt geöffneten Dateien aus verbundenen Cloud-Diensten.
-Wann immer du eine Datei oder einen Ordner aus der Cloud öffnest, wird sie/er der Liste 'Zuletzt geöffnet' hinzugefügt. Um diese Liste zu löschen, öffne 'Aktuell', tippe auf die Schaltfläche 'Weitere Aktionen' und wähle 'Liste löschen'. Du kannst auch tief verschachtelte Ordner als Favoriten markieren, um schnell darauf zuzugreifen, ohne durch die Verzeichnisstruktur zu navigieren.
+Wann immer du eine Datei oder einen Ordner aus der Cloud öffnest, wird sie/er der Liste 'Zuletzt verwendet' hinzugefügt. Um diese Liste zu löschen, öffne 'Zuletzt verwendet', tippe auf die Schaltfläche 'Weitere Aktionen' und wähle 'Liste löschen'. Du kannst auch tief verschachtelte Ordner als Favoriten markieren, um schnell darauf zuzugreifen, ohne durch die Verzeichnisstruktur zu navigieren.
 
 ## Andere Dienste
 

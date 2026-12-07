@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Tunnistemuokkain** on Evertag-sovelluksen päänäyttö, jossa voit tarkastella ja muokata äänitiedostojen metatietoja. Avaa tämä näyttö napauttamalla tiedostoa **Paikalliset tiedostot** -osiosta tai mistä tahansa yhdistetystä **pilvipalvelu**-tilistä.
+**Tunnistemuokkain** on Evertag-sovelluksen päänäyttö, jossa voit tarkastella ja muokata äänitiedostojen metatietoja. iPhonessa se on **Editori**-välilehti. Avaa tämä näyttö napauttamalla tiedostoa **Tiedostot**-välilehdeltä tai mistä tahansa yhdistetystä **Pilvitallennus**-tilistä.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag Editor Screen" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,7 +25,7 @@ Evertag tarjoaa kaksi muokkaustilaa:
 - **Yksittäinen tiedosto -tila**
   - Selaa tiedostojen välillä pyyhkäisemällä vasemmalle tai oikealle kansikuvakarusellissa.
 
-- **Eräkäsittelytila**
+- **Erätila**
   - Muokkaa useita tiedostoja kerralla ja sovella jaettuja metatietoja.
   - Aktivoidaksesi, selaa alas ja napauta **Muokkaa tiedostoja samanaikaisesti**.
 
@@ -35,7 +35,7 @@ Oletusarvoisesti sovellus avaa tunnistemuokkaimen yksittäinen tiedosto -tilassa
 
 **Kappaleen otsikko, Alaotsikko, Albumin artisti, Albumi, Artisti, Säveltäjä, Esittäjä, Genre, Kommentti, Tahteja minuutissa, Podcast, Kokoelma, Levyn numero, Raidan numero, Raitojen kokonaismäärä, Arvio, Vuosi**
 
-Päästäksesi kaikkiin saatavilla oleviin tunnisteisiin, selaa näytön alareunaan ja napauta **Näytä laajennetut tunnisteet** -vaihtoehtoa. Tämä vaihtaa editorin laajennettuun tilaan, jolloin voit muokata yli **120 metatietokenttää**, mukaan lukien **MusicBrainz-tunnisteet**, **sanoitukset**, **vanhempien ohjausta koskevat arviot**, replay-gain-arvot, lajittelujärjestykset, podcast-metatiedot ja paljon muuta. Käytä **Asetukset → Äänitunnistemuokkain → Painikkeet päänäytöllä** pysyvän Näytä laajennetut tunnisteet -kytkimen aktivoimiseen, jolloin se on aina päällä.
+Päästäksesi kaikkiin saatavilla oleviin tunnisteisiin, selaa näytön alareunaan ja napauta **Näytä laajennetut tunnisteet** -vaihtoehtoa. Tämä vaihtaa editorin laajennettuun tilaan, jolloin voit muokata yli **120 metatietokenttää**, mukaan lukien **MusicBrainz-tunnisteet**, **sanoitukset**, **vanhempien ohjausta koskevat arviot**, replay-gain-arvot, lajittelujärjestykset, podcast-metatiedot ja paljon muuta. Käytä **Asetukset → Äänitunnisteiden muokkain → Painikkeet päänäytössä** pysyvän Näytä laajennetut tunnisteet -kytkimen aktivoimiseen, jolloin se on aina päällä.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Bottom Actions Panel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,7 +47,7 @@ Voit siirtyä erämuokkaukseen kahdella tavalla:
 
 1. **Tiedostonhallinnasta**
    - Napauta **Lisää toimintoja** (•••) oikeassa yläkulmassa.
-   - Napauta **Valita**, valitse useita tiedostoja ja napauta sitten **Muokata äänitunnisteita**.
+   - Napauta **Valitse**, valitse useita tiedostoja ja napauta sitten **Muokkaa äänitunnisteita**.
 
 2. **Tunnistemuokkaimesta**
    - Avaa mikä tahansa tiedosto, selaa alas ja napauta **Muokkaa tiedostoja samanaikaisesti** ladataksesi kaikki saman kansion tiedostot.
@@ -56,7 +56,7 @@ Voit siirtyä erämuokkaukseen kahdella tavalla:
 {{< ls-card title="" subtitle="Batch Editing Mode" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
 {{< /cards >}}
 
-Muokkaamisen jälkeen napauta **Tallentaa** muutosten soveltamiseksi.
+Muokkaamisen jälkeen napauta **Tallenna** muutosten soveltamiseksi.
 
 ## Sanoitusten muokkaaminen
 
@@ -69,7 +69,7 @@ Sanoituksia ei tarvitse kirjoittaa alusta asti. Editori sisältää yhden napin 
 - **Lyricsify** — yhteisölähtöinen tietokanta yksinkertaisilla ja ajoitetuilla sanoituksilla.
 - **Google** — yleinen verkkohaku varasuunnitelmana, kun erillisistä tietokannoista ei löydy vastaavuutta.
 
-Jokainen pikavalikko näkyy vain, kun vastaava palvelu on tavoitettavissa laitteeltasi. Napauta palvelua, kopioi haluamasi sanoitukset (tai LRC-aikaleimat), palaa Evertagiin ja liitä ne tekstikenttään — sitten **Tallentaa** kirjoittaaksesi sanoitukset takaisin äänitiedoston tunnisteisiin.
+Jokainen pikavalikko näkyy vain, kun vastaava palvelu on tavoitettavissa laitteeltasi. Napauta palvelua, kopioi haluamasi sanoitukset (tai LRC-aikaleimat), palaa Evertagiin ja liitä ne tekstikenttään — sitten **Tallenna** kirjoittaaksesi sanoitukset takaisin äänitiedoston tunnisteisiin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Lyrics Pages" image="/docs/guide/evertag/img/tag-editor-lyrics-pages.webp" >}}
@@ -143,7 +143,7 @@ Lisämuokkausvaihtoehdot ovat saatavilla kansikuvanäkymän alla olevan työkalu
 Tämä toiminto aktivoi älykkään tunnistehakukoneen, joka löytää ja täyttää äänitiedostosi täydelliset metatiedot olemassa olevien tietojen perusteella.
 Sovellus käyttää MusicBrainz-tietokantaa — yhtä kattavimmista tunnistekannoista — yli **50 miljoonalla** kappaleella.
 
-### Etsi Albumin Kansikuvaa
+### Etsi albumin kansikuvaa
 
 Käytä metatietoja hakemaan verkosta oikea albumin kansikuva.
 
@@ -163,13 +163,13 @@ Voit säätää, miten kansikuvat skaalataan sovelluksen asetuksissa.
 
 ### Tallenna Albumin Kansitaide
 
-Tämä toiminto tallentaa nykyisen albumin kansitaiteen **Documents**-kansioon, jotta voit käyttää sitä myöhemmin uudelleen.
+Tämä toiminto tallentaa nykyisen albumin kansitaiteen kuvatiedostona valitsemaasi kansioon, jotta voit käyttää sitä myöhemmin uudelleen.
 
 ### Normalisoi Koodaus
 
 Tämä toiminto normalisoi kaikkien äänitiedoston metatietojen tunnisteiden tekstikoodauksen. Se on erityisen hyödyllinen, jos siirryt Windows-tietokoneelta, jossa tiedostot saattavat käyttää eri koodauksia, jotka näkyvät Macilla lukukelvottomina tai vioittuneina merkkeinä.
 
-### Manuaalinen Tunnistehaku
+### Äänitunnisteiden manuaalinen haku
 
 Etsi albumin metatietoja manuaalisesti MusicBrainz-tietokannan avulla.
 
@@ -195,11 +195,11 @@ Napauta **Valmis** soveltaaksesi valitut metatiedot kappaleellesi.
 
 ### Poista Äänitunnisteet
 
-Tyhjennä kaikki tiedoston metatietokentät. Hyödyllinen aloittaessa alusta. Vahvista napauttamalla **Tallentaa**.
+Tyhjennä kaikki tiedoston metatietokentät. Hyödyllinen aloittaessa alusta. Vahvista napauttamalla **Tallenna**.
 
 ## Tunnistemuokkaimen Asetukset
 
-Siirry kohtaan **Asetukset → Äänitunnistemuokkain** käytöksen mukauttamiseksi.
+Siirry kohtaan **Asetukset → Äänitunnisteiden muokkain** käytöksen mukauttamiseksi.
 
 ### Albumin Kansikuvan Skaalaus
 
@@ -208,9 +208,9 @@ Valitse, miten albumin kansikuvat tulisi skaalata tallennettaessa äänitiedosto
 ### Tunnisteiden Tallennusasetukset
 
 - **ID3v2.4** — Kun käytössä, sovellus tallentaa tunnisteet ID3v2.4-muodossa mahdollisuuksien mukaan. Poista käytöstä palataksesi laajemmin tuettuun ID3v2.3:een, jos äänitunnisteesi eivät näy oikein vanhemmissa soittimissa tai laitteissa.
-- **Kopiotunnisteet** — Kun käytössä, yleiset metatietokentät kopioidaan tiedoston molempiin tunnisteosuuksiin. Tämä parantaa yhteensopivuutta vanhempien äänisoitinten kanssa, mutta useimmissa tapauksissa se ei ole tarpeen.
+- **Kopioi tunnisteet** — Kun käytössä, yleiset metatietokentät kopioidaan tiedoston molempiin tunnisteosuuksiin. Tämä parantaa yhteensopivuutta vanhempien äänisoitinten kanssa, mutta useimmissa tapauksissa se ei ole tarpeen.
 
-### Pilvipalvelutiedostojen Metatietojen Päivitysasetukset
+### Päivitä verkkotiedostot
 
 Voit hallita, miten sovellus päivittää pilvipalveluihin tallennettujen äänitiedostojen metatiedot:
 
@@ -233,6 +233,6 @@ Valitse, mitä paikallisesti ladatuille kopioille pilvipalvelutiedostoista tapah
 - **Älä poista ladattua tiedostoa**
   Säilytä ladattu tiedosto laitteellasi muokkaamisen jälkeen.
 
-### Päänaytön Painikkeet
+### Painikkeet päänäytössä
 
 Mukauta, mitkä toiminnot näkyvät tunnistemuokkaimen päänäytöllä (Automaattinen tunnisteiden haku, Manuaalinen tunnisteiden haku, Etsi albumin kansitaidetta, Tallenna albumin kansitaide, Normalisoi koodaus, Poista äänitunnisteet). Voit myös kytkeä **Näytä laajennetut tunnisteet** ja **Muokkaa tiedostoja samanaikaisesti** päälle, jotta editori avautuu aina haluamassasi tilassa.

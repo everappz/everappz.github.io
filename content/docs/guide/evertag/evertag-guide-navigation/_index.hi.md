@@ -21,21 +21,19 @@ Evertag एक सहज उपयोगकर्ता इंटरफेस �
 
 ## अनुभाग
 
-चाहे आप iPhone, iPad, या Mac पर compact mode का उपयोग कर रहे हों, सभी ऐप सुविधाएँ स्क्रीन के निचले भाग में tab bar के माध्यम से आसानी से पहुँच योग्य हैं। iPad और Mac उपयोगकर्ताओं के लिए, वही मेनू स्क्रीन के बाईं ओर पाया जा सकता है। यह सुविचारित संगठन सभी ऐप सुविधाओं को आसानी से पहुँच योग्य अनुभागों में वर्गीकृत करता है, एक user-friendly और efficient अनुभव सुनिश्चित करता है।
+iPhone पर (और Mac पर compact mode में), सभी ऐप सुविधाएँ स्क्रीन के निचले भाग में tab bar के माध्यम से आसानी से पहुँच योग्य हैं: **हाल के**, **पसंदीदा**, **संपादक**, **फ़ाइलें** और **सेटिंग्स**। iPad और Mac पर, वही सुविधाएँ स्क्रीन के बाईं ओर sidebar में हैं, जो **त्वरित पहुँच**, **कनेक्शन**, **इस एप्लिकेशन में फ़ाइलें** और **इस iPad/Mac पर फ़ाइलें** में समूहित हैं, और सेटिंग्स sidebar में सेटिंग्स बटन से खुलती हैं। यह सुविचारित संगठन सभी ऐप सुविधाओं को आसानी से पहुँच योग्य अनुभागों में वर्गीकृत करता है, एक user-friendly और efficient अनुभव सुनिश्चित करता है।
 
-**हाल के:** डिफ़ॉल्ट टैब जो ऐप शुरू होने पर खुलता है। आपकी हाल ही में खोली गई ऑडियो फ़ाइलें सूचीबद्ध करता है ताकि आप जहाँ छोड़ा था वहाँ से संपादन फिर से शुरू कर सकें।
+**हाल के:** आपकी हाल ही में खोली गई ऑडियो फ़ाइलें सूचीबद्ध करता है ताकि आप जहाँ छोड़ा था वहाँ से संपादन फिर से शुरू कर सकें। iPad और Mac पर, यही स्क्रीन ऐप शुरू होने पर खुलती है।
 
 **पसंदीदा:** उन फ़ाइलों और फ़ोल्डर पर जल्दी जाएँ जिन्हें आपने favorites के रूप में चिह्नित किया है — जिसमें गहराई से nested cloud folders भी शामिल हैं।
 
-**संपर्क:** आप इस स्क्रीन से iCloud Drive, Google Drive, MEGA, OneDrive और Dropbox जैसी cloud storage सेवाओं के साथ-साथ अपने कंप्यूटर और व्यक्तिगत NAS को आसानी से कनेक्ट कर सकते हैं। स्क्रीन के शीर्ष पर one-tap access के लिए favorites में जोड़े गए cloud folders के साथ एक **त्वरित पहुँच** सूची भी दिखाई देती है।
+**फ़ाइलें:** आपकी cloud और local files के लिए एक ही टैब। आप इस स्क्रीन से iCloud Drive, Google Drive, MEGA, OneDrive और Dropbox जैसी cloud storage सेवाओं के साथ-साथ अपने कंप्यूटर और व्यक्तिगत NAS को आसानी से कनेक्ट कर सकते हैं (**क्लाउड स्टोरेज** और **स्थानीय नेटवर्क** अनुभाग)। स्क्रीन के शीर्ष पर one-tap access के लिए favorites में जोड़े गए folders के साथ एक **त्वरित पहुँच** सूची भी दिखाई देती है। यहाँ आप अपनी डाउनलोड की गई फ़ाइलें भी ढूंढ और प्रबंधित कर सकते हैं और file management actions की एक श्रृंखला का उपयोग करके उन्हें संपादित कर सकते हैं। transfer queue तक पहुँचने के लिए, **सेटिंग्स → फ़ाइल प्रबंधक → फ़ाइल ट्रांसफ़र कार्य** पर जाएँ; transfers चलते समय navigation bar में एक **फ़ाइल ट्रांसफ़र** बटन भी दिखाई देता है।
 
-**स्थानीय फ़ाइलें:** transfer queue पर नियंत्रण के साथ अपनी डाउनलोड की गई फ़ाइलें आसानी से ढूंढें और प्रबंधित करें। आप file management actions की एक श्रृंखला का उपयोग करके इन local files को संपादित कर सकते हैं। transfer queue तक पहुँचने के लिए, "Local Files" स्क्रीन के ऊपरी बाएँ कोने में spinning arrows icon टैप करें।
+local files दो categories में विभाजित हैं: **इस एप्लिकेशन में फ़ाइलें**, एप्लिकेशन की Documents directory में local files प्रदर्शित करता है, और **इस iPad/iPhone/Mac पर फ़ाइलें**, डिवाइस पर लेकिन एप्लिकेशन की Documents directory के बाहर स्थित local files प्रकट करता है।
 
-Local Files अनुभाग दो categories में विभाजित है: **इस एप्लिकेशन में फ़ाइलें**, एप्लिकेशन की Documents directory में local files प्रदर्शित करता है, और **इस iPad/iPhone/Mac पर फ़ाइलें**, डिवाइस पर लेकिन एप्लिकेशन की Documents directory के बाहर स्थित local files प्रकट करता है।
+**सेटिंग्स:** एप्लिकेशन सेटिंग्स संशोधित करें, जिसमें ऑडियो टैग संपादक (album cover scaling, ID3v2.4 / duplicate tags, मुख्य स्क्रीन पर बटन), फ़ाइल प्रबंधक, Wi-Fi Drive, passcode, personalization (theme, tab bar items, list density, context menu style), window settings (iPad/Mac) और language शामिल हैं।
 
-**सेटिंग्स:** एप्लिकेशन सेटिंग्स संशोधित करें, जिसमें file manager, tag editor preferences (album cover scaling, ID3v2.4 / duplicate tags, main-screen buttons), Wi-Fi Drive, personalization (app icon, theme, list density, context menu style), language, passcode, accessibility और window settings (iPad/Mac) शामिल हैं।
-
-**टैग एडिटर:** टैग एडिटर तब खुलता है जब आप एक फ़ाइल पर टैप करते हैं या मेनू से "ऑडियो टैग संपादित करें" विकल्प चुनते हैं। iPad और Mac पर टैग एडिटर main split view के detail side के रूप में प्रस्तुत किया जाता है, इसलिए यह दाईं ओर रहता है जबकि आप बाईं ओर फ़ाइलों में नेविगेट करते हैं।
+**संपादक:** टैग एडिटर टैब। iPhone पर यह वह टैब है जो ऐप शुरू होने पर खुलता है, और टैग एडिटर तब भी खुलता है जब आप एक फ़ाइल पर टैप करते हैं या मेनू से "ऑडियो टैग संपादित करें" विकल्प चुनते हैं। iPad और Mac पर टैग एडिटर main split view के detail side के रूप में प्रस्तुत किया जाता है, इसलिए यह दाईं ओर रहता है जबकि आप बाईं ओर फ़ाइलों में नेविगेट करते हैं।
 
 ## अधिक क्रियाएँ
 
@@ -60,7 +58,7 @@ Evertag में प्रत्येक cell — एक local file, एक cl
 
 context menu को बुलाने के दो तरीके हैं, और दोनों एक ही set of actions produce करते हैं:
 
-- **"..." बटन।** प्रत्येक cell अपने शीर्षक के पास एक "..." (More Actions) बटन दिखाता है। मेनू लाने के लिए उसे टैप करें। यह iPhone, iPad और Mac पर समान रूप से काम करता है और VoiceOver उपयोगकर्ताओं के लिए accessible है।
+- **"..." बटन।** प्रत्येक cell अपने शीर्षक के पास एक "..." (अधिक क्रियाएँ) बटन दिखाता है। मेनू लाने के लिए उसे टैप करें। यह iPhone, iPad और Mac पर समान रूप से काम करता है और VoiceOver उपयोगकर्ताओं के लिए accessible है।
 - **Long press / right click.** iPhone और iPad पर, मेनू खोलने के लिए cell को **tap and hold** करें। Mac पर, इसके बजाय cell पर **right-click** (या Control-click) करें। आइटम का एक targeted preview मेनू के साथ दिखाई देता है ताकि आप confirm कर सकें कि आप सही फ़ाइल पर act कर रहे हैं।
 
 यही gesture स्क्रीन के ऊपरी दाएँ कोने में folder के अपने title bar पर भी काम करता है — वह मेनू **वर्तमान में खुले फ़ोल्डर** पर act करता है और आपको Select, New Folder, Search, Sort, Grid/List और folder-level actions तक पहुँच देता है।
@@ -76,13 +74,13 @@ exact list आइटम पर निर्भर करती है, लेक
 - **नाम बदलें / स्थानांतरित करें / कॉपी करें** — इसके origin storage पर फ़ाइल प्रबंधित करें।
 - **इसमें खोलें** — system share sheet के माध्यम से किसी अन्य ऐप में फ़ाइल export करें।
 - **Finder में दिखाएँ** *(Mac और "Files on this Mac")* — Finder में फ़ाइल reveal करें।
-- **हटाना** — अपने वर्तमान स्थान से फ़ाइल हटाएँ। यह क्रिया अपरिवर्तनीय है।
+- **हटाएँ** — अपने वर्तमान स्थान से फ़ाइल हटाएँ। यह क्रिया अपरिवर्तनीय है।
 
 यदि actions list screen overflow करती है, तो बाकी reveal करने के लिए menu के अंदर scroll करें।
 
 ### Context menu style
 
-आप **सेटिंग्स → व्यक्तिगतकरण → Context menu style** से context menu कैसे present किया जाए यह चुन सकते हैं:
+आप **सेटिंग्स → वैयक्तिकरण → संदर्भ मेनू शैली** से context menu कैसे present किया जाए यह चुन सकते हैं:
 
 - **System menu** — targeted preview के साथ native iOS/macOS context menu उपयोग करता है। iPhone और iPad पर default।
 - **Bottom sheet** — Evertag का custom bottom-sheet menu, उपयोगी जब आप एक बड़ा touch target पसंद करते हैं या labels को पढ़ने में आसान चाहते हैं।

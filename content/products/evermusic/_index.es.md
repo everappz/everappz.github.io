@@ -58,7 +58,7 @@ Evermusic es un reproductor de música sin conexión gratuito para iPhone y Mac 
 {{< ls-hero-paragraph >}}
 • Reproduce música con crossfade, reproducción sin pausas y ecualizador  
 • Importa listas de reproducción M3U y descarga canciones para escuchar sin conexión  
-• Transmite música desde unidades en la nube, NAS, computadora o unidades USB  
+• Transmite música desde unidades en la nube, NAS, ordenador o unidades USB  
 • Ve las letras mientras escuchas y añade marcadores de audio para reanudar en cualquier momento  
 {{< /ls-hero-paragraph >}}
 </div>
@@ -91,7 +91,7 @@ Evermusic es un reproductor de música sin conexión gratuito para iPhone y Mac 
 
   {{< ls-glass-feature-card
     title="Transfiere Archivos Fácilmente"
-    subtitle="Conecta tu Mac o PC y transmite música directamente desde tu computadora doméstica. Transfiere archivos de audio sin problemas entre tu computadora y dispositivo iOS usando Wi-Fi Drive o iTunes File Sharing. También puedes vincular tu NAS o una unidad USB y acceder a tu biblioteca desde cualquier lugar."
+    subtitle="Conecta tu Mac o PC y transmite música directamente desde tu ordenador doméstico. Transfiere archivos de audio sin problemas entre tu ordenador y dispositivo iOS usando Wi-Fi Drive o iTunes File Sharing. También puedes vincular tu NAS o una unidad USB y acceder a tu biblioteca desde cualquier lugar."
     icon="duplicate"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(251,191,36,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -209,7 +209,7 @@ Evermusic es un reproductor de música sin conexión gratuito para iPhone y Mac 
 
   {{< ls-feature-card title="Conecta Servidores Multimedia" subtitle="Conecta tus servidores multimedia personales directamente a tu biblioteca, incluidos Plex, Subsonic, Navidrome, Jellyfin y Emby, y transmite con facilidad todo lo que posees desde casa." icon="server" >}}
 
-  {{< ls-feature-card title="Conecta Tu Computadora o NAS" subtitle="Conecta tu computadora o NAS a través de SMB, WebDAV, DLNA, FTP, SFTP y NFS, con APIs nativas para QNAP, Synology, Nextcloud y WD My Cloud Home, o transfiere archivos por Wi-Fi." icon="desktop-computer" >}}
+  {{< ls-feature-card title="Conecta Tu Ordenador o NAS" subtitle="Conecta tu ordenador o NAS a través de SMB, WebDAV, DLNA, FTP, SFTP y NFS, con APIs nativas para QNAP, Synology, Nextcloud y WD My Cloud Home, o transfiere archivos por Wi-Fi." icon="desktop-computer" >}}
 
   {{< ls-feature-card title="Música Sin Conexión" subtitle="Descarga tus canciones, álbumes y artistas favoritos para disfrutarlos sin conexión en cualquier momento. Activa la caché del reproductor de audio para guardar automáticamente las pistas reproducidas recientemente y escucharlas sin conexión." icon="download" >}}
 
@@ -319,7 +319,7 @@ Explora nuestras guías paso a paso para más detalles:<br>
 - [Cómo reproducir música desde iCloud Drive en mi iPhone o Mac.](/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac)<br>
 - [Cómo habilitar el servidor DLNA Media en Windows 10 y reproducir tu música en iPhone.](/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone)<br>
 - [Cómo subir mis archivos al almacenamiento en la nube y conectarlos a Evermusic, Flacbox, Evertag.](/docs/howto/how-to-upload-my-files-to-the-cloud-storage-and-connect-them-to-evermusic-flacbox-evertag)<br>
-- [Cómo transferir archivos de forma inalámbrica desde una computadora a un iPhone usando WiFi-Drive.](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br>
+- [Cómo transferir archivos de forma inalámbrica desde un ordenador a un iPhone usando WiFi-Drive.](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br>
 - [Cómo conectar una tarjeta USB flash al iPhone y escuchar música o gestionar archivos en ella.](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it)<br>
 - [Cómo reproducir música en iPhone desde WD My Cloud Home.](/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home)
 {{% /ls-details %}}
@@ -364,7 +364,7 @@ Las compras de por vida y las suscripciones se comparten entre iOS y Mac, usando
 Evermusic utiliza solo SDK oficial y conexiones seguras para interactuar con los servicios en la nube conectados. Tu nombre de usuario y contraseña no están disponibles para la aplicación. Todas las solicitudes de la aplicación al servicio en la nube están cifradas.<br>
 Cuando introduces tu nombre de usuario y contraseña, la aplicación te muestra la página de autorización oficial proporcionada por el proveedor del servicio en la nube y todo el proceso de autorización se realiza fuera de la aplicación. El proveedor del servicio en la nube envía un auth-token a la aplicación después de una autorización exitosa y ese token se usa para realizar llamadas API.<br><br>
 
-El Auth-token es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El Auth-token se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio "Documents" de la aplicación. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
+El Auth-token es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El Auth-token se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio "Documentos" de la aplicación. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
 La aplicación no comparte ninguna información de la cuenta en la nube conectada. Puedes revocar el acceso a tu cuenta en la nube en cualquier momento abriendo la página de configuración de la cuenta en tu navegador web.<br><br>
 
 Para revocar el auth-token, inicia sesión en tu cuenta en el navegador web y navega a la página de configuración. Allí puedes encontrar todas las aplicaciones de terceros que están conectadas a tu cuenta en la nube y eliminar cualquiera de ellas si ya no deseas usar esa aplicación.<br><br>
@@ -391,7 +391,7 @@ Actualmente, la aplicación soporta los servicios en la nube más populares: iCl
 
 {{% ls-details title="¿Cómo puedo usar el ecualizador?" closed="true" %}}
 - Abre la pantalla del Reproductor de Audio.<br>
-- Toca el icono "Ecualizador" en la parte inferior de la pantalla.<br>
+- Toca el icono "Ecualizador de audio" en la parte inferior de la pantalla.<br>
 - Activa el interruptor en la esquina superior derecha de la pantalla del ecualizador para activarlo.<br>
 - Selecciona uno de los preajustes disponibles (rock, pop, dance, disco..) o cambia los controles deslizantes del ecualizador para crear tu propio preajuste.<br><br>
 
@@ -416,7 +416,7 @@ Tutorial completo disponible aquí:<br>
  • La aplicación escaneará continuamente en busca de cambios. Los nuevos archivos añadidos a la carpeta en línea se descargarán automáticamente.<br><br>
 
 - Configurar el Intervalo de Escaneo:<br>
- • Ve a "Ajustes" > "Gestor de archivos" > "Carpetas sin conexión" > "Intervalo de tiempo" para establecer la frecuencia de escaneo.<br><br>
+ • Ve a "Ajustes" > "Gestor de archivos" > "Intervalo de sincronización de carpetas sin conexión" para establecer la frecuencia de escaneo.<br><br>
 
 - Sincronización Manual:<br>
  • Para sincronizar manualmente, ve a "Ajustes" > "Gestor de archivos" > "Carpetas sin conexión" > "Carpetas sin conexión sincronizadas".<br>
@@ -427,7 +427,7 @@ Tutorial completo disponible aquí:<br>
 
 {{% ls-details title="¿Cómo reproducir música descargada localmente en iPhone?" closed="true" %}}
 Una vez que hayas instalado la aplicación, abre la pantalla "Archivos Locales" y desplázate hacia abajo hasta la sección "Archivos en este iPhone".<br>
-Desde allí, elige "Abrir archivos..." si necesitas seleccionar varios archivos de audio o "Abrir carpeta..." si quieres elegir una carpeta de música.<br>
+Desde allí, elige "Abrir los archivos..." si necesitas seleccionar varios archivos de audio o "Abrir una carpeta..." si quieres elegir una carpeta de música.<br>
 La aplicación escaneará el contenido de la carpeta y todos los archivos de audio encontrados serán seleccionados.<br>
 Navega a tu carpeta de música, toca "Abrir" para confirmar tu selección y los archivos se añadirán a la cola del reproductor.<br>
 Estos archivos se reproducirán directamente desde la ubicación seleccionada sin copiarse al paquete de la aplicación.<br><br>
@@ -441,15 +441,15 @@ Navega a tu carpeta deseada y toca "Abrir" para confirmar.<br>
 Tu carpeta se añadirá a "Archivos Favoritos", proporcionando acceso rápido a tu música.<br><br>
 
 **Importar Archivos Locales a la Biblioteca Musical**<br>
-Si prefieres organizar tus archivos locales dentro de tu biblioteca musical, abre la pantalla "Biblioteca Musical", toca el botón de tres puntos en la esquina superior derecha y selecciona "+" (Añadir Música).<br>
-Elige el elemento de menú "Archivos Locales", desplázate a la sección "Archivos en este iPhone" y toca "Abrir Archivos...".<br>
+Si prefieres organizar tus archivos locales dentro de tu biblioteca musical, abre la pantalla "Biblioteca", toca el botón de tres puntos en la esquina superior derecha y selecciona "+" (Añadir Música).<br>
+Elige el elemento de menú "Archivos Locales", desplázate a la sección "Archivos en este iPhone" y toca "Abrir los archivos...".<br>
 Selecciona los archivos que quieras añadir y toca "Abrir" para confirmar.<br>
 La aplicación escaneará los archivos seleccionados y los añadirá a tu biblioteca musical, organizándolos por metadatos como artista, álbum y género.<br><br>
 
 **Añadir Archivos Locales a una Lista de Reproducción**<br>
 Para añadir archivos locales a una lista de reproducción, abre la pantalla "Listas de Reproducción" y toca el botón de más en la esquina superior derecha.<br>
 Selecciona "+" (Nueva Lista de Reproducción), introduce un nombre para tu nueva lista de reproducción, y en la siguiente pantalla, selecciona la opción "Archivos Locales".<br>
-Desplázate a la sección "Archivos en este iPhone" y toca "Abrir Archivos...".<br>
+Desplázate a la sección "Archivos en este iPhone" y toca "Abrir los archivos...".<br>
 Selecciona los archivos de audio que quieras añadir y toca "Abrir" para confirmar.<br>
 Los archivos se añadirán a tu lista de reproducción, donde puedes cambiar el orden de las canciones y realizar otras acciones usando el botón de más.<br><br>
 
@@ -459,8 +459,8 @@ Con estos simples pasos, puedes desbloquear todo el potencial de tu iPhone y Mac
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo puedo reanudar una lista de reproducción desde donde la dejé?" closed="true" %}}
-Primero, asegúrate de que "Guardar Estado del Reproductor de Audio" esté habilitado en Ajustes > Reproductor de Audio > General.<br>
-Cuando cambies a otra lista de reproducción y vuelvas, verás cuatro acciones en la barra de herramientas superior bajo la portada del álbum: "Buscar", "Continuar Reproducción", "Reproducir Todo" y "Reproducir Todo Aleatorio".<br>
+Primero, asegúrate de que "Guardar cola de reproducción" y "Guardar posición de reproducción" estén habilitados en Ajustes > Reproductor de Audio > General.<br>
+Cuando cambies a otra lista de reproducción y vuelvas, verás cuatro acciones en la barra de herramientas superior bajo la portada del álbum: "Buscar", "Continuar Reproducción", "Reproducir Todo" y "Reproducir todo en orden aleatorio".<br>
 Toca "Continuar Reproducción" para reanudar la lista de reproducción desde el último estado guardado y la posición del medio.<br>
 {{% /ls-details %}}
 
@@ -469,7 +469,7 @@ Puedes ver las letras integradas de las pistas en la aplicación Evermusic sigui
 1. Comienza a reproducir un archivo de audio tocándolo.<br>
 2. Abre el reproductor de audio en pantalla completa.<br>
 3. Toca el botón "Más Acciones" en la esquina superior derecha para ver el menú de más acciones.<br>
-4. Selecciona el elemento de menú "Ver Comentarios".<br>
+4. Selecciona el elemento de menú "Letra".<br>
 5. En la pantalla de comentarios de la pista, tienes tres modos que puedes cambiar deslizando hacia la derecha: "Comentarios", "Letras Integradas" y "Archivo LRC".<br><br>
 
 **Modos**:<br>
@@ -480,16 +480,16 @@ Puedes ver las letras integradas de las pistas en la aplicación Evermusic sigui
 [Leer más](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
 
-{{% ls-details title="¿Cómo transfiero música a Evermusic desde mi computadora?" closed="true" %}}
-Puedes conectar tu computadora o NAS personal usando los protocolos SMB, WebDAV o DLNA. Alternativamente, usa iTunes File Sharing para transferir música.<br><br>
+{{% ls-details title="¿Cómo transfiero música a Evermusic desde mi ordenador?" closed="true" %}}
+Puedes conectar tu ordenador o NAS personal usando los protocolos SMB, WebDAV o DLNA. Alternativamente, usa iTunes File Sharing para transferir música.<br><br>
 
-Para conectar una computadora usando el protocolo **SMB** toca "Conectar un servicio en la nube" → SMB.<br>
-Introduce la dirección IP de la computadora y el nombre de la carpeta compartida en el campo URL usando el formato smb://computer-ip-address/shared-folder-name,<br>
-introduce el nombre de usuario y la contraseña y toca "Listo".<br>
-Si tu conexión es exitosa, verás el almacenamiento conectado en la sección "Servicios en la nube".<br><br>
+Para conectar un ordenador usando el protocolo **SMB** toca "Conectar un almacenamiento en la nube" → SMB.<br>
+Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL usando el formato smb://computer-ip-address/shared-folder-name,<br>
+introduce el nombre de usuario y la contraseña y toca "Hecho".<br>
+Si tu conexión es exitosa, verás el almacenamiento conectado en la sección "Almacenamiento en la nube".<br><br>
 
 Tutorial completo disponible aquí:<br>
-[Transfiere tus archivos de la computadora al iPhone usando el protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
+[Transfiere tus archivos del ordenador al iPhone usando el protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Para el protocolo **WebDAV**, todos los pasos son los mismos excepto el campo URL.<br>
 La URL debe estar en formato http://server-name o https://server-name si el servidor soporta SSL.<br><br>
@@ -497,20 +497,20 @@ La URL debe estar en formato http://server-name o https://server-name si el serv
 Tutorial completo disponible aquí:<br>
 [Cómo conectar almacenamiento NAS usando WebDAV y escuchar música en tu iPhone o Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** es una tecnología popular que te permite transferir archivos desde tu computadora a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio.<br>
-Para usar esta función, tu dispositivo y computadora deben estar conectados a la misma red Wi-Fi.<br>
-Abre "Conexiones" → "Computadora" → "Conectar usando Wi-Fi" y habilita el servidor.<br>
+**Wi-Fi Drive** es una tecnología popular que te permite transferir archivos desde tu ordenador a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio.<br>
+Para usar esta función, tu dispositivo y ordenador deben estar conectados a la misma red Wi-Fi.<br>
+Abre "Conexiones" → "Ordenador" → "Conectar usando Wi-Fi" y habilita el servidor.<br>
 Después de esto, abre un navegador de escritorio e introduce la URL de la aplicación.<br>
-Puedes arrastrar y soltar archivos desde tu computadora a la página web abierta y aparecerán en el dispositivo.<br><br>
+Puedes arrastrar y soltar archivos desde tu ordenador a la página web abierta y aparecerán en el dispositivo.<br><br>
 
 Tutorial más detallado disponible aquí:<br>
-[Cómo transferir archivos de forma inalámbrica desde una computadora a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
+[Cómo transferir archivos de forma inalámbrica desde un ordenador a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
-**iTunes File Sharing** es otra tecnología que te permite transferir archivos de la computadora al dispositivo usando iTunes y cable lightning.<br>
-Solo conecta un dispositivo a la computadora usando un cable y ejecuta iTunes.<br>
+**iTunes File Sharing** es otra tecnología que te permite transferir archivos del ordenador al dispositivo usando iTunes y cable lightning.<br>
+Solo conecta un dispositivo al ordenador usando un cable y ejecuta iTunes.<br>
 Abre iTunes → "Sección de Aplicaciones" → y encuentra Evermusic.<br>
 Toca el icono de la aplicación para ver la carpeta compartida.<br>
-Copia archivos de la computadora a la carpeta compartida en el dispositivo.<br><br>
+Copia archivos del ordenador a la carpeta compartida en el dispositivo.<br><br>
 
 Instrucciones detalladas disponibles aquí:<br>
 [Cómo reproducir archivos locales (archivos de iTunes) en mi iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone)<br><br>
@@ -533,7 +533,7 @@ Una vez que hayas añadido una cuenta de red, puedes descargar tu música desde 
 **Para habilitar el modo sin conexión para Artista/Lista de Reproducción/Álbum/Género**<br>
 – Abre la pantalla Artistas/Álbumes/Listas de Reproducción/Géneros<br>
 – Toca la casilla "Modo sin conexión"<br>
-– El Artista/Álbum/Lista de Reproducción/Género sin conexión aparecerá en la sección "Música sin conexión" de la biblioteca musical<br><br>
+– El Artista/Álbum/Lista de Reproducción/Género sin conexión aparecerá en la sección "Archivos locales" de la biblioteca<br><br>
 
 Instrucciones más detalladas sobre el modo sin conexión disponibles aquí:<br>
 [Reproducir música sin conexión en Evermusic y Flacbox: Descargar y sincronizar desde la nube a archivos locales](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

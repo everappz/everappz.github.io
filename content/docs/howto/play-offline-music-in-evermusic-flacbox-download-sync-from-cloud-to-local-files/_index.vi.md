@@ -75,14 +75,14 @@ Các ứng dụng nhạc của chúng tôi cung cấp hai phương pháp chính 
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3bc96980d2bc4b788fb3f8175793916a~mv2.png)
 
-   - Quản lý thư mục ngoại tuyến qua Cài đặt - Trình quản lý tệp - Thư mục ngoại tuyến đồng bộ hóa.
+   - Quản lý thư mục ngoại tuyến qua Cài đặt - Trình quản lý tệp - Thư mục ngoại tuyến đã đồng bộ hóa.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_832a86aa14604bebb8dba67691ee2e5c~mv2.png)
 
 ## Quản lý thư mục ngoại tuyến đồng bộ hóa
 
 1. **Quản lý thư mục:**
-   - Trong phần Thư mục ngoại tuyến đồng bộ hóa, bạn có thể bắt đầu và dừng đồng bộ, hiển thị thư mục trong thư mục chứa nó hoặc tắt chế độ ngoại tuyến (điều này sẽ xóa bản sao cục bộ của tệp khỏi thiết bị của bạn).
+   - Trong phần Thư mục ngoại tuyến đã đồng bộ hóa, bạn có thể bắt đầu và dừng đồng bộ, hiển thị thư mục trong thư mục chứa nó hoặc tắt chế độ ngoại tuyến (điều này sẽ xóa bản sao cục bộ của tệp khỏi thiết bị của bạn).
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0d9a712bc5ae448aa7f307926e8efdf5~mv2.png)
 
@@ -92,23 +92,23 @@ Các ứng dụng nhạc của chúng tôi cung cấp hai phương pháp chính 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Tích hợp thư viện nhạc:**
-   - Tất cả các tệp đã tải xuống được thêm vào thư viện nhạc. Quản lý cài đặt thư viện nhạc bằng cách nhấn vào menu thêm hành động ở góc trên bên phải của phần Thư viện nhạc và chọn **Cài đặt**.
+   - Tất cả các tệp đã tải xuống được thêm vào thư viện nhạc. Quản lý cài đặt thư viện nhạc bằng cách nhấn vào menu thêm hành động ở góc trên bên phải của phần Thư viện và chọn **Cài đặt**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Sử dụng bộ nhớ đệm trình phát âm thanh
 
-Tùy chọn cuối cùng để tải tệp đám mây là sử dụng bộ nhớ đệm trình phát âm thanh. Cách hoạt động: bật bộ nhớ đệm trình phát âm thanh trong cài đặt ứng dụng (Trình phát âm thanh > Bộ nhớ đệm trình phát âm thanh).
+Tùy chọn cuối cùng để tải tệp đám mây là sử dụng bộ nhớ đệm trình phát âm thanh. Cách hoạt động: bật bộ nhớ đệm trình phát âm thanh trong cài đặt ứng dụng (Trình phát âm thanh > Bộ nhớ đệm phát lại).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Đặt kích thước bộ nhớ đệm để các tệp cũ được tự động xóa và các tệp mới được tải xuống thư mục Tệp cục bộ > Trình phát âm thanh. Khi bạn bắt đầu phát nhạc từ đám mây, ứng dụng sẽ tự động tải trước bài hát tiếp theo trong hàng đợi, đảm bảo chuyển đổi mượt mà giữa các bài hát.
+- Đặt kích thước bộ nhớ đệm để các tệp cũ được tự động xóa và các tệp mới được tải xuống thư mục Tệp cục bộ > Bộ nhớ đệm phát lại. Khi bạn bắt đầu phát nhạc từ đám mây, ứng dụng sẽ tự động tải trước bài hát tiếp theo trong hàng đợi, đảm bảo chuyển đổi mượt mà giữa các bài hát.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Bật bộ nhớ đệm trình phát âm thanh:**
-   - Đi đến Cài đặt - Trình phát âm thanh - Bộ nhớ đệm trình phát âm thanh để bật bộ nhớ đệm.
-   - Đặt kích thước bộ nhớ đệm để các tệp cũ được tự động xóa và các tệp mới được tải xuống thư mục Tệp cục bộ - Trình phát âm thanh.
+   - Đi đến Cài đặt - Trình phát âm thanh - Bộ nhớ đệm phát lại để bật bộ nhớ đệm.
+   - Đặt kích thước bộ nhớ đệm để các tệp cũ được tự động xóa và các tệp mới được tải xuống thư mục Tệp cục bộ - Bộ nhớ đệm phát lại.
    - Khi phát nhạc từ đám mây, ứng dụng sẽ tải trước bài hát tiếp theo để đảm bảo chuyển đổi mượt mà.
 
 2. **Kiểm tra vị trí bộ nhớ đệm:**
@@ -161,5 +161,5 @@ Có. Các tệp đã tải xuống được lưu trữ cục bộ trên thiết 
 {{% /ls-details %}}
 
 {{% ls-details title="Làm cách nào để giải phóng dung lượng bị chiếm bởi nhạc ngoại tuyến?" closed="true" %}}
-Tắt Chế độ ngoại tuyến cho các thư mục cụ thể trong Cài đặt > Trình quản lý tệp > Thư mục ngoại tuyến đồng bộ hóa. Điều này sẽ xóa bản sao cục bộ khỏi thiết bị của bạn. Bạn cũng có thể xóa bộ nhớ đệm trình phát âm thanh hoặc xóa thủ công các tệp đã tải xuống.
+Tắt Chế độ ngoại tuyến cho các thư mục cụ thể trong Cài đặt > Trình quản lý tệp > Thư mục ngoại tuyến đã đồng bộ hóa. Điều này sẽ xóa bản sao cục bộ khỏi thiết bị của bạn. Bạn cũng có thể xóa bộ nhớ đệm trình phát âm thanh hoặc xóa thủ công các tệp đã tải xuống.
 {{% /ls-details %}}

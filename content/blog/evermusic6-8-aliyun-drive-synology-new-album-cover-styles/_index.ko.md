@@ -21,7 +21,7 @@ authors:
 새로운 **전체 화면 앨범 커버 스타일**은 깔끔하고 방해 없는 재생 화면을 제공합니다. 필수 컨트롤만 표시되어 아트워크가 중심이 됩니다.
 
 > 활성화 위치:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `설정 > 오디오 플레이어 > 개인화 > 오디오 플레이어 화면 스타일`
 
 ## Aliyun Drive (阿里云盘) 지원
 
@@ -43,14 +43,14 @@ Evermusic은 이제 중국에서 가장 인기 있는 클라우드 저장 서비
 - CoverFlow
 
 > 조정 위치:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `설정 > 오디오 플레이어 > 개인화 > 앨범 커버 스크롤 스타일`
 
 ## 작은 화면을 위한 컴팩트 리스트 셀
 
 **컴팩트 모드**, 줄어든 간격, **작은 아이콘**으로 리스트 셀의 레이아웃을 제어하세요. 작은 기기에서 보이는 콘텐츠를 최대화하는 데 도움이 됩니다.
 
 > 사용자 정의 위치:  
-> `Settings > Personalization > List Cells Style`
+> `설정 > 개인화 > 목록에서 항목의 표시`
 
 ## 드래그 앤 드롭 파일 관리
 
@@ -65,7 +65,7 @@ Evermusic은 이제 중국에서 가장 인기 있는 클라우드 저장 서비
 - 내장 아트워크가 있는 클라우드 저장 파일
 
 > 클라우드 파일의 내장 커버 지원 활성화:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `설정 > 라이브러리 > 앨범 커버 > 온라인 파일의 앨범 커버 불러오기`
 
 ## iTunes 라이브러리 커버 수정
 
@@ -86,7 +86,7 @@ Evermusic 6.8은 세 가지 영역에 중점을 둡니다: 더 넓은 클라우�
 {{% /ls-details %}}
 
 {{% ls-details title="앨범 커버 스크롤 스타일을 사용자 정의할 수 있나요?" closed="true" %}}
-네. Settings > Audio Player > Personalization > Album Covers Scrolling Style로 이동하여 MacDoc, Linear, Rotary, Inverted Rotary, Cylinder 또는 CoverFlow 중에서 선택하세요.
+네. 설정 > 오디오 플레이어 > 개인화 > 앨범 커버 스크롤 스타일로 이동하여 Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder 또는 Cover Flow 같은 스타일을 선택하세요.
 {{% /ls-details %}}
 
 {{% ls-details title="미니멀 플레이어 화면은 모든 기기에서 작동하나요?" closed="true" %}}

@@ -24,9 +24,9 @@ Bluesound VAULT에는 내장 하드 드라이브가 있으며 네트워크 연�
 
    ![Everappz 애플리케이션](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. "연결하기" 화면을 열고 "클라우드 서비스 연결" 메뉴 항목을 선택합니다.
+4. "연결" 화면을 열고 "클라우드 저장소 연결" 메뉴 항목을 선택합니다.
 
-   ![Evermusic 연결하기 화면](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
+   ![Evermusic 연결 화면](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
 5. "SMB" 클라우드 서비스를 선택합니다.
 

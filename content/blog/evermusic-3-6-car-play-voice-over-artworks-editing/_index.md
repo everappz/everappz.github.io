@@ -37,7 +37,7 @@ Evermusic now works with Apple CarPlay. Access your playlists and albums directl
 Evermusic 3.6 includes complete VoiceOver support for users with visual impairments:
 
 - All UI elements have descriptive labels and accessibility hints
-- **Simple User Interface** mode in **Settings > Accessibility** removes visual clutter
+- **Text Mode** in **Settings > Accessibility** removes visual clutter
 - Smooth navigation throughout the entire app
 
 This makes Evermusic one of the few third-party music players with thorough VoiceOver support on iOS.
@@ -56,7 +56,7 @@ Evermusic saves your listening position automatically. When you reopen the app:
 - Your **queue**, **current track**, and **playback position** are restored
 - Ideal for audiobooks and podcasts
 
-Enable at: **Settings > Audio Player > General > Save Audio Player State**
+Enable at: **Settings > Audio Player > General > Save Playback Queue** to restore your queue and current track, and **Save Playback Position** to remember the playback position in each file
 
 ## Artwork and Tag Editing
 
@@ -93,5 +93,5 @@ Yes. Evermusic includes a built-in tag editor that works with FLAC, MP3, and AIF
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evermusic remember where I stopped listening?" closed="true" %}}
-Yes. When "Save Audio Player State" is enabled, Evermusic restores your queue, current track, and exact playback position when you reopen the app.
+Yes. When "Save Playback Queue" is enabled, Evermusic restores your queue and current track when you reopen the app. Turn on "Save Playback Position" as well to resume each file at the exact position where you stopped.
 {{% /ls-details %}}

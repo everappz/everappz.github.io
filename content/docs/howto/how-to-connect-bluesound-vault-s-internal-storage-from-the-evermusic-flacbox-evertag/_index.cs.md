@@ -24,7 +24,7 @@ Bluesound VAULT má interní pevný disk a funguje jako síťové úložiště (
 
    ![Aplikace Everappz](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Otevřete obrazovku "Připojení" a vyberte položku nabídky "Připojit cloudovou službu".
+4. Otevřete obrazovku "Připojení" a vyberte položku nabídky "Připojit cloudové úložiště".
 
    ![Obrazovka Připojení v Evermusic](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 

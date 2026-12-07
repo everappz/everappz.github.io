@@ -10,7 +10,7 @@ keywords: ["visualizzare testi incorporati iPhone", "Evermusic mostra testi", "f
 {{< ls-author-byline >}}
 
 
-**In breve:** Evermusic per iPhone e Mac visualizza testi incorporati, tag dei commenti e file .lrc esterni per qualsiasi traccia audio. Apri il lettore, tocca **Altre azioni**, quindi seleziona **Commenti** per visualizzare i testi in tre modalità: Commenti, Testi incorporati e File LRC.
+**In breve:** Evermusic per iPhone e Mac visualizza testi incorporati, tag dei commenti e file .lrc esterni per qualsiasi traccia audio. Apri il lettore, tocca **Altre azioni**, quindi seleziona **Testi** per visualizzare i testi in tre modalità: Commenti, Testi incorporati e File LRC.
 
 Scopri come visualizzare facilmente i testi incorporati per la tua musica su iPhone o Mac usando l'app **Evermusic**. Che si tratti di testo, testi, commenti o file LRC, questa guida ti mostrerà passo dopo passo come accedere e goderti i testi delle tue canzoni senza problemi.
 
@@ -25,10 +25,10 @@ Scopri come visualizzare facilmente i testi incorporati per la tua musica su iPh
 3. Tocca il pulsante **Altre azioni** nell'angolo in alto a destra.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Seleziona la voce di menu **Commenti**.  
+4. Seleziona la voce di menu **Testi**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Nella schermata **Commenti della traccia**, scorri per passare tra tre modalità di visualizzazione:
+5. Nella schermata **Testi**, scorri per passare tra tre modalità di visualizzazione:
    - **Commenti**
    - **Testi incorporati**
    - **File LRC**
@@ -48,17 +48,17 @@ Scopri come visualizzare facilmente i testi incorporati per la tua musica su iPh
 
 ## Abilita accesso rapido ai commenti dal lettore audio
 
-Puoi passare tra le visualizzazioni **Copertina**, **Coda** e **Commenti** usando il pulsante di cambio vista nella schermata del lettore audio.
+Puoi passare tra le visualizzazioni **Copertina**, **Coda** e **Testi** usando il pulsante di cambio vista nella schermata del lettore audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Vai in **Impostazioni > Lettore audio > Personalizzazione**
-2. Scorri fino a **Pulsanti sulla schermata principale**
-3. Abilita la voce di menu **Commenti**
+2. Scorri fino a **Azioni sulla schermata principale**
+3. Abilita la voce di menu **Testi**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Torna al lettore principale e tocca il **pulsante della coda audio** più volte per scorrere le visualizzazioni e raggiungere la schermata **Commenti**.
+Torna al lettore principale e tocca il **pulsante della coda audio** più volte per scorrere le visualizzazioni e raggiungere la schermata **Testi**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Visualizzare testi incorporati, commenti o file `.lrc` sincronizzati in **Evermu
 ## FAQ
 
 {{% ls-details title="Come visualizzo i testi incorporati sul mio iPhone?" closed="true" %}}
-Apri Evermusic, riproduci una canzone, tocca Altre azioni nel lettore a schermo intero e seleziona Commenti. Scorri alla scheda Testi incorporati per vedere i testi memorizzati nei tag del file audio.
+Apri Evermusic, riproduci una canzone, tocca Altre azioni nel lettore a schermo intero e seleziona Testi. Scorri alla scheda Testi incorporati per vedere i testi memorizzati nei tag del file audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Cos'è un file LRC e come funziona?" closed="true" %}}

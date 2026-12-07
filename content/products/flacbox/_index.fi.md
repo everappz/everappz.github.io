@@ -8,7 +8,7 @@ keywords: ["FLAC-soitin iPhone", "häviötön musiikkisoitin", "hi-res-äänisoi
 tags: ["FLAC-soitin", "Hi-Res-ääni", "offline-toisto", "pilvimusiikki", "DSD-ääni", "Mac-sovellukset", "iPhone-sovellukset", "USB-ääni iOS", "musiikkitiedostojen hallinta", "äänitaajuuskorjain", "metatietoeditori", "MP3-soitin", "SMB-soitin", "Chromecast-musiikki", "CarPlay-musiikkisoitin", "moniformaattituki", "musiikin suoratoisto", "äänikirjaston hallinta"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC-toisto, Pilvisuoratoisto (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Äänitaajuuskorjain esiasetuksilla, Crossfade ja tauoton toisto, M3U-soittolistan tuonti/vienti, Sanoitusten katselu, Äänikirjanmerkit, Apple CarPlay, AirPlay ja Chromecast, SMB/WebDAV/DLNA-tuki, USB-muistitikun toisto, Last.fm-scrobbling, Sisäänrakennettu tagi-editori"
+features: "Hi-Res FLAC/DSD/APE/ALAC-toisto, Pilvisuoratoisto (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Äänitaajuuskorjain esiasetuksilla, Tauoton toisto, M3U-soittolistan tuonti/vienti, Sanoitusten katselu, Äänikirjanmerkit, Apple CarPlay, AirPlay ja Chromecast, SMB/WebDAV/DLNA-tuki, USB-muistitikun toisto, Last.fm-scrobbling, Sisäänrakennettu tagi-editori"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Kattavat ominaisuudet
   {{< ls-feature-card title="Häviötön ja Hi-Res-ääni" subtitle="Toista häviöttömiä ja hi-res-muotoja kuten FLAC, ALAC, WAV, AIFF, APE, WV ja DSF (DSD), sekä MP3, AAC, OGG ja OPUS näytteenottotaajuuksilla jopa 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker- ja MOD-musiikki" subtitle="Toista klassista tracker- ja moduulimusiikkia natiivisti, mukaan lukien chiptune- ja demoscene-piirien MOD-, XM-, IT- ja S3M-muodot, joita useimmat soittimet eivät avaa." icon="table" >}}
 
-  {{< ls-feature-card title="Äänimoottorit" subtitle="Valitse kolmesta toistomoottorista: vakiona toimiva järjestelmämoottori, monipuolinen FFmpeg-moottori ja ammattitason BASS™-moottori, joka avaa efektit, DSP:n ja visuaalit." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Äänimoottorit" subtitle="Valitse kolmesta toistomoottorista: vakiona toimiva järjestelmämoottori, monipuolinen FFmpeg-moottori ja ammattitason BASS™-moottori, joka avaa äänitehosteet ja DSP:n." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Äänitehosteet" subtitle="Muokkaa ääntäsi reaaliajassa kaiulla, viiveellä, echolla, choruksella, flangerilla, phaserilla, auto-wah'lla, säröllä, kompressorilla ja luonnollisella kuulokkeiden crossfeedillä." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP-ketju" subtitle="Rakenna oma reaaliaikainen signaaliketjusi ammattitason suodattimista ja EQ-kaistoista, saturaatiosta ja bittimurskaimesta sekä luovista prosessoreista kuten tremolo ja stereoleveys." icon="chip" >}}
 
@@ -317,20 +317,20 @@ Voit säätää skannausnopeutta nopeampaan lataamiseen, vaikka se voi lisätä 
 Metatietolukija **ei muokkaa** alkuperäisiä äänitiedostojasi pilvessä tai paikallisessa tallennustilassa. Jos haluat muokata tageja, käytä sisäänrakennettua tagieditoria tiedoston asetusvalikosta.<br><br>
 
 Jos taustasynkronointi on käytössä, metatietolukija jatkaa toimintaansa myös sovelluksen ollessa taustalla, mutta huomaa, että iOS voi keskeyttää sen, jos se kuluttaa liikaa energiaa.<br>
-Suurille kirjastoille suositellaan metatietojen synkronointia työpöytäversiossa ja **tietojen varmuuskopiointi ja palautus** -ominaisuuden käyttämistä siirtoon mobiililaitteelle.<br><br>
+Suurille kirjastoille suositellaan metatietojen synkronointia työpöytäversiossa ja **Varmuuskopiointi ja palautus** -ominaisuuden käyttämistä siirtoon mobiililaitteelle.<br><br>
 
 Käytä **'Lataa metatiedot uudelleen'** -toimintoa pakottaaksesi täydellisen metatietojen päivityksen koko kirjastossasi.<br><br>
 
-**Online-musiikin synkronointi**<br>
+**Pilvitallennuksen tarkistus**<br>
 Online-synkronointi antaa sinun lisätä musiikkia pilvitallennustilasta kirjastoosi automaattisesti.<br>
-Siirry kohtaan **Musiikkikirjaston asetukset → Synkronointikansiot**, valitse skannattavat kansiot, ja sovellus löytää ja lisää tuetut äänitiedostot.<br><br>
+Siirry kohtaan **Asetukset → Kirjasto → Pilvitallennuksen tarkistus → Pilvikansiot**, valitse skannattavat kansiot, ja sovellus löytää ja lisää tuetut äänitiedostot.<br><br>
 
-Online-synkronointi toimii **vain sovelluksen ollessa aktiivinen**, joten on parasta jättää sovellus auki, kytkettynä virtaan, ja ottaa käyttöön **"Aina aktiivinen näyttö"** asetuksissa nopeampaa synkronointia varten.<br>
+Online-synkronointi toimii **vain sovelluksen ollessa aktiivinen**, joten on parasta jättää sovellus auki, kytkettynä virtaan, ja ottaa käyttöön **"Estä näytön lukitus"** asetuksissa nopeampaa synkronointia varten.<br>
 Voit tehdä tämän myös työpöydällä ja siirtää kirjaston mobiilille varmuuskopioinnilla ja palautuksella.<br>
 Synkronointitiheys on määritettävissä (esim. "välittömästi" aloittaa synkronoinnin joka kerta kun sovellus avataan).
 
-**Offline-musiikin synkronointi**<br>  
-Tämä skannaa kaikki kansiot sovelluksen **Documents**-hakemistossa ja lisää tuetut paikalliset tiedostot musiikkikirjastoon.<br>
+**Paikallisen tallennustilan tarkistaminen**<br>  
+Tämä skannaa kaikki kansiot sovelluksen **Asiakirjat**-hakemistossa ja lisää tuetut paikalliset tiedostot musiikkikirjastoon.<br>
 Sovelluksen hiekkalaatikon ulkopuolella olevat tiedostot (iOS/macOS-turvallisuuden vuoksi) on lisättävä manuaalisesti.<br>
 Suorita offline-synkronointi säännöllisesti pitääksesi kirjaston ajan tasalla paikallisten tiedostojesi kanssa.<br><br>
 
@@ -358,14 +358,14 @@ Käynnistä Flacbox napauttamalla sen kuvaketta laitteesi aloitusnäytöllä.<br
 
 **Yhdistä pilvipalvelusi**<br>
 • Avaa **Yhteydet**-välilehti.<br>
-• Valitse **Yhdistä pilvipalvelu** valikosta.<br>
+• Valitse **Yhdistä pilvitallennus** valikosta.<br>
 • Valitse haluamasi pilvipalvelu listasta.<br>
 • Syötä tunnistetietosi ja napauta **Valmis**.<br><br>
 
 **Tuo tiedostoja laitteeltasi**<br>
 Voit tuoda tiedostoja laitteeltasi, ulkoiselta USB-muistitikulta, tietokoneelta tai NAS:lta.<br>
 • Avaa **Paikalliset tiedostot** -välilehti.<br>
-• Napauta **Avaa tiedostoja...** tai **Avaa kansioita...** valikosta **Tiedostot tässä laitteessa**.<br>
+• Napauta **Avaa tiedostot...** tai **Avaa kansiot...** valikosta **Tämän laitteen tiedostot**.<br>
 • Valitse tiedostoja tai kansioita laitteeltasi.<br>
 • Napauta **Avaa** tuodaksesi tiedostoja sovellukseen.<br><br>
 
@@ -379,22 +379,22 @@ Sinulla on kaksi vaihtoehtoa lisätä musiikkia Flacboxiin: manuaalinen lisäys 
 • Tehdäksesi kappaleet saataville offline-tilassa, käytä sisäänrakennettua lataushallintaa tai ota offline-tila käyttöön.<br><br>
 
 **Automaattinen synkronointi**<br>
-• Siirry **Musiikkikirjaston asetuksiin**.<br>
-• Valitse **Synkronointikansiot** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
+• Siirry **Kirjasto**-asetuksiin.<br>
+• Valitse **Pilvitallennuksen tarkistus** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
 • Sovellus skannaa valitut kansiot, tunnistaa äänitiedostot ja integroi ne kirjastoosi.<br><br>
 
 **Tutki musiikkikirjastoasi**<br>
 • Järjestetty lähdetyyppien ja musiikkitagien mukaan.<br>
-• Osiot: Online-musiikki, Offline-musiikki, Paikalliset tiedostot jne.<br>
+• Osiot: Verkkotiedostot, Offline-musiikki, Paikalliset tiedostot jne.<br>
 • Kategoriat: Kappaleet, Albumit, Artistit, Genret, Säveltäjät.<br>
 • Käytä **Hakua** kappaleiden nopeaan löytämiseen.<br><br>
 
 **Mukauta asetuksiasi**<br>
-• Napauta kolmen pisteen painiketta päästäksesi **Lisätoimintoihin** ja **Asetuksiin**.<br>
+• Napauta kolmen pisteen painiketta päästäksesi kohtiin **Lisää toimintoja** ja **Asetukset**.<br>
 • Säädä metatietojen synkronointia, personointia, albumikansiasetuksia, soittolistoja, viimeaikaisia ja suosikkeja.<br><br>
 
 **Nauti musiikistasi**<br>
-Kun musiikkisi on järjestetty, käytä yläpalkkia nopeisiin toimintoihin kuten **Haku**, **Toista kaikki**, **Sekoita** ja **Jatka toistoa**.<br><br>
+Kun musiikkisi on järjestetty, käytä yläpalkkia nopeisiin toimintoihin kuten **Haku**, **Toista kaikki**, **Sekoita kaikki** ja **Jatka toistoa**.<br><br>
 
 **Lisätietoja**<br>
 Tutustu sovelluksen sisäisiin ohjeisiin tai vieraile näissä oppaissa:<br><br>
@@ -415,7 +415,7 @@ Tutustu sovelluksen sisäisiin ohjeisiin tai vieraile näissä oppaissa:<br><br>
 Flacbox käyttää vain virallista SDK:ta ja suojattuja yhteyksiä yhdistettyjen pilvipalveluiden kanssa. Käyttäjätunnustasi ja salasanaasi ei ole sovelluksen käytettävissä. Kaikki sovelluksen pyynnöt pilvipalveluun ovat salattuja.<br>
 Kun syötät käyttäjätunnuksen ja salasanan, sovellus näyttää pilvipalvelun tarjoajan virallisen valtuutussivun ja koko valtuutusprosessi tapahtuu sovelluksen ulkopuolella. Pilvipalvelun tarjoaja lähettää auth-tokenin sovellukselle onnistuneen valtuutuksen jälkeen, ja tätä tokenia käytetään API-kutsuihin.<br><br>
 
-Auth-token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten olla vuorovaikutuksessa pilvitallennustilan kanssa. Auth-token tallennetaan laitteellesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteelle, ja nämä tiedostot sijoitetaan sovelluksen "Documents"-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetulla tiedostonhallinnalla.<br>
+Auth-token on digitaalinen avain, joka sallii kolmannen osapuolen sovellusten olla vuorovaikutuksessa pilvitallennustilan kanssa. Auth-token tallennetaan laitteellesi turvalliseen järjestelmätallennustilaan nimeltä Keychain. Voit ladata tiedostosi yhdistetystä pilvipalvelusta laitteelle, ja nämä tiedostot sijoitetaan sovelluksen "Asiakirjat"-hakemistoon. Voit poistaa nämä tiedostot milloin tahansa sisäänrakennetulla tiedostonhallinnalla.<br>
 Sovellus ei jaa mitään tietoja yhdistetystä pilvitilistä. Voit peruuttaa pääsyn pilvitiillesi milloin tahansa avaamalla tilin asetussivun selaimessasi.<br><br>
 
 Hylätäksesi auth-tokenin, kirjaudu tiliisi selaimessa ja siirry asetussivulle. Sieltä löydät kaikki kolmannen osapuolen sovellukset, jotka on yhdistetty pilvitiiliisi, ja voit poistaa minkä tahansa niistä, jos et enää halua käyttää kyseistä sovellusta.<br><br>
@@ -453,13 +453,13 @@ Täydellinen opas saatavilla täällä:<br>
 {{% ls-details title="Miten otan offline-tilan käyttöön Flacboxissa?" closed="true" %}}
 - Yhdistä pilvipalvelu:<br>
  • Siirry "Yhteydet"-välilehteen.<br>
- • Valitse "Yhdistä pilvipalvelu" ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
+ • Valitse "Yhdistä pilvitallennus" ja seuraa ohjeita haluamasi palvelun yhdistämiseksi.<br><br>
 
 - Siirry musiikkikansioon:<br>
  • Avaa yhdistetty pilvipalvelu ja etsi musiikkikansiosi.<br><br>
 
 - Ota offline-tila käyttöön:<br>
- • Napauta "Lisätoiminnot"-painiketta kansion nimen vieressä.<br>
+ • Napauta "Lisää toimintoja" -painiketta kansion nimen vieressä.<br>
  • Valitse "Ota offline-tila käyttöön".<br><br>
 
 - Lataa sisältö:<br>
@@ -469,26 +469,26 @@ Täydellinen opas saatavilla täällä:<br>
  • Sovellus skannaa jatkuvasti muutoksia. Uudet online-kansioon lisätyt tiedostot ladataan automaattisesti.<br><br>
 
 - Määritä skannausaikakatkaisu:<br>
- • Siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansiot" > "Aikaväli" asettaaksesi skannaustiheyden.<br><br>
+ • Siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansioiden synkronointiväli" asettaaksesi skannaustiheyden.<br><br>
 
 - Manuaalinen synkronointi:<br>
  • Synkronoidaksesi manuaalisesti, siirry kohtaan "Asetukset" > "Tiedostonhallinta" > "Offline-kansiot" > "Synkronoidut offline-kansiot".<br>
- • Napauta "Lisätoiminnot" ja valitse "Aloita synkronointi".<br><br>
+ • Napauta "Lisää toimintoja" ja valitse "Aloita synkronointi".<br><br>
 
 [Lue lisää](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Miten toistaa paikallisesti ladattua musiikkia iPhonella?" closed="true" %}}
-Kun olet asentanut sovelluksen, avaa "Paikalliset tiedostot" -näyttö ja vieritä alas "Tiedostot tässä iPhonessa" -osioon. Valitse sieltä "Avaa tiedostoja..." jos sinun tarvitsee valita useita äänitiedostoja tai "Avaa kansio..." jos haluat valita musiikkikansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt äänitiedostot valitaan. Siirry musiikkikansioosi, napauta "Avaa" vahvistaaksesi valintasi, ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin.<br><br>
+Kun olet asentanut sovelluksen, avaa "Paikalliset tiedostot" -näyttö ja vieritä alas "Tiedostot tässä iPhonessa" -osioon. Valitse sieltä "Avaa tiedostot..." jos sinun tarvitsee valita useita äänitiedostoja tai "Avaa kansio..." jos haluat valita musiikkikansion. Sovellus skannaa kansion sisällön ja kaikki löydetyt äänitiedostot valitaan. Siirry musiikkikansioosi, napauta "Avaa" vahvistaaksesi valintasi, ja tiedostot lisätään soittimen jonoon. Nämä tiedostot toistetaan suoraan valitusta sijainnista kopioimatta niitä sovelluspakettiin.<br><br>
 
 **Kansion lisääminen suosikkeihin nopeaa pääsyä varten**<br>
-Yksinkertaista prosessia lisäämällä laitteellasi oleva kansio suosikkeihisi. Näin sinun ei tarvitse toistaa vaiheita joka kerta kun haluat toistaa musiikkia. Avaa "Paikalliset tiedostot" -näyttö, vieritä "Pikakäyttö"-osioon ja napauta "Suosikit" päästäksesi "Suosikkitiedostot"-näyttöön. Napauta lisätoiminnot-painiketta (kolme pistettä) oikeassa yläkulmassa ja valitse "Lisää kansio". Siirry haluamaasi kansioon ja napauta "Avaa" vahvistaaksesi. Kansiosi lisätään "Suosikkitiedostoihin", tarjoten nopean pääsyn musiikkiisi.<br><br>
+Yksinkertaista prosessia lisäämällä laitteellasi oleva kansio suosikkeihisi. Näin sinun ei tarvitse toistaa vaiheita joka kerta kun haluat toistaa musiikkia. Avaa "Paikalliset tiedostot" -näyttö, vieritä "Nopea pääsy" -osioon ja napauta "Suosikit" päästäksesi "Suosikkitiedostot"-näyttöön. Napauta lisätoiminnot-painiketta (kolme pistettä) oikeassa yläkulmassa ja valitse "Lisää kansio". Siirry haluamaasi kansioon ja napauta "Avaa" vahvistaaksesi. Kansiosi lisätään "Suosikkitiedostoihin", tarjoten nopean pääsyn musiikkiisi.<br><br>
 
 **Paikallisten tiedostojen tuominen musiikkikirjastoon**<br>
-Jos haluat järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa "Musiikkikirjasto"-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+ Lisää musiikkia". Valitse "Paikalliset tiedostot" -valikkokohta, vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja...". Valitse lisättävät tiedostot ja napauta "Avaa" vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne musiikkikirjastoosi, järjestäen ne metatietojen kuten artistin, albumin ja genren mukaan.<br><br>
+Jos haluat järjestää paikalliset tiedostosi musiikkikirjastossasi, avaa "Kirjasto"-näyttö, napauta kolmen pisteen painiketta oikeassa yläkulmassa ja valitse "+ Lisää musiikkia". Valitse "Paikalliset tiedostot" -valikkokohta, vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot...". Valitse lisättävät tiedostot ja napauta "Avaa" vahvistaaksesi. Sovellus skannaa valitut tiedostot ja lisää ne musiikkikirjastoosi, järjestäen ne metatietojen kuten artistin, albumin ja genren mukaan.<br><br>
 
 **Paikallisten tiedostojen lisääminen soittolistaan**<br>
-Lisätäksesi paikallisia tiedostoja soittolistaan, avaa "Soittolistat"-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa. Valitse "+ Uusi soittolista", syötä nimi uudelle soittolistallesi ja seuraavalla näytöllä valitse "Paikalliset tiedostot" -vaihtoehto. Vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostoja...". Valitse lisättävät äänitiedostot ja napauta "Avaa" vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappalejärjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
+Lisätäksesi paikallisia tiedostoja soittolistaan, avaa "Soittolistat"-näyttö ja napauta lisää-painiketta oikeassa yläkulmassa. Valitse "+ Uusi soittolista", syötä nimi uudelle soittolistallesi ja seuraavalla näytöllä valitse "Paikalliset tiedostot" -vaihtoehto. Vieritä "Tiedostot tässä iPhonessa" -osioon ja napauta "Avaa tiedostot...". Valitse lisättävät äänitiedostot ja napauta "Avaa" vahvistaaksesi. Tiedostot lisätään soittolistaasi, jossa voit muuttaa kappalejärjestystä ja suorittaa muita toimintoja lisää-painikkeella.<br><br>
 
 Näillä yksinkertaisilla vaiheilla voit vapauttaa iPhonesi ja Macisi täyden potentiaalin lopullisina alustoina rakkaan paikallisen musiikkikokoelmasi nauttimiseen.<br><br>
 
@@ -496,15 +496,15 @@ Näillä yksinkertaisilla vaiheilla voit vapauttaa iPhonesi ja Macisi täyden po
 {{% /ls-details %}}
 
 {{% ls-details title="Miten voin jatkaa soittolistaa siitä mihin jäin?" closed="true" %}}
-Varmista ensin, että "Tallenna äänisoittimen tila" on käytössä kohdassa Asetukset > Äänisoitin > Yleiset. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa yläpalkissa albumikansikuvan alla: "Haku", "Jatka toistoa", "Toista kaikki" ja "Sekoita kaikki". Napauta "Jatka toistoa" jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja mediapositiosta.
+Varmista ensin, että "Tallenna toistojono" ja "Tallenna toistopaikka" ovat käytössä kohdassa Asetukset > Äänisoitin > Yleiset. Kun vaihdat toiseen soittolistaan ja palaat, näet neljä toimintoa yläpalkissa albumikansikuvan alla: "Haku", "Jatka toistoa", "Toista kaikki" ja "Sekoita kaikki". Napauta "Jatka toistoa" jatkaaksesi soittolistaa viimeisestä tallennetusta tilasta ja mediapositiosta.
 {{% /ls-details %}}
 
 {{% ls-details title="Miten nähdä sanoitukset kappaleille Flacboxissa?" closed="true" %}}
 Voit tarkastella upotettuja sanoituksia kappaleille sovelluksessa **seuraamalla näitä vaiheita**:<br>
 1. Aloita äänitiedoston toisto napauttamalla sitä.<br>
 2. Avaa koko näytön äänisoitin.<br>
-3. Napauta "Lisätoiminnot"-painiketta oikeassa yläkulmassa nähdäksesi lisätoimintovalikon.<br>
-4. Valitse "Näytä kommentit" -valikkokohta.<br>
+3. Napauta "Lisää toimintoja" -painiketta oikeassa yläkulmassa nähdäksesi lisätoimintovalikon.<br>
+4. Valitse "Sanoitukset"-valikkokohta.<br>
 5. Kappaleen kommenttinäytöllä on kolme tilaa, joita voit vaihtaa pyyhkäisemällä oikealle: Kommentit, Upotetut sanoitukset ja LRC-tiedosto.<br><br>
 
 **Tilat**:<br>
@@ -518,14 +518,14 @@ Voit tarkastella upotettuja sanoituksia kappaleille sovelluksessa **seuraamalla 
 {{% ls-details title="Miten siirrän musiikkia Flacboxiin tietokoneeltani?" closed="true" %}}
 Voit yhdistää tietokoneesi tai henkilökohtaisen NAS:si SMB-, WebDAV- tai DLNA-protokollilla. Vaihtoehtoisesti käytä iTunes File Sharingia musiikin siirtoon.<br><br>
 
-Yhdistääksesi tietokoneen SMB-protokollalla napauta "Yhdistä pilvipalvelu" → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi, syötä käyttäjätunnus ja salasana ja napauta "Valmis". Jos yhteys onnistuu, näet yhdistetyn tallennustilan "Pilvipalvelut"-osiossa.<br><br>
+Yhdistääksesi tietokoneen SMB-protokollalla napauta "Yhdistä pilvitallennus" → SMB. Syötä tietokoneen IP-osoite ja jaetun kansion nimi URL-kenttään muodossa smb://tietokoneen-ip-osoite/jaetun-kansion-nimi, syötä käyttäjätunnus ja salasana ja napauta "Valmis". Jos yhteys onnistuu, näet yhdistetyn tallennustilan "Pilvitallennus"-osiossa.<br><br>
 
 Täydellinen opas saatavilla täällä:<br>
 [Siirrä tiedostosi tietokoneelta iPhoneen SMB-protokollalla](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 WebDAV-protokollalla kaikki vaiheet ovat samat paitsi URL-kenttä. URL:n tulee olla muodossa http://palvelimen-nimi tai https://palvelimen-nimi jos palvelin tukee SSL:ää.<br><br>
 
-Wi-Fi Drive on suosittu teknologia, joka antaa sinun siirtää tiedostoja tietokoneeltasi iOS-laitteelle langattomasti työpöytäselaimen avulla. Tämän ominaisuuden käyttämiseksi laitteesi ja tietokoneesi on oltava yhdistettynä samaan Wi-Fi-verkkoon. Avaa "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fi:llä" ja ota palvelin käyttöön. Avaa sitten työpöytäselain ja syötä URL sovelluksesta. Voit vetää ja pudottaa tiedostoja tietokoneeltasi avoimelle verkkosivulle, ja ne ilmestyvät laitteelle.<br>
+Wi-Fi Drive on suosittu teknologia, joka antaa sinun siirtää tiedostoja tietokoneeltasi iOS-laitteelle langattomasti työpöytäselaimen avulla. Tämän ominaisuuden käyttämiseksi laitteesi ja tietokoneesi on oltava yhdistettynä samaan Wi-Fi-verkkoon. Avaa "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fillä" ja ota palvelin käyttöön. Avaa sitten työpöytäselain ja syötä URL sovelluksesta. Voit vetää ja pudottaa tiedostoja tietokoneeltasi avoimelle verkkosivulle, ja ne ilmestyvät laitteelle.<br>
 Tarkempi opas saatavilla täällä:<br>
 [Miten siirtää tiedostoja langattomasti tietokoneelta iPhoneen WiFi-Driven avulla](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -576,9 +576,9 @@ Kyllä, Flacboxia voi käyttää tehokkaana äänikirjasoittimena.<br><br>
 • **Pilvitiedostoille**, yhdistä palvelut kuten iCloud Drive, Google Drive, Dropbox ja muut Flacbox-sovelluksessa päästäksesi äänikirjoihisi etänä.<br><br>
 
 **Toisto-ominaisuudet**<br>
-• Siirry äänikirjoihisi **Musiikkikirjaston** tai **Paikalliset tiedostot** kautta.<br>
+• Siirry äänikirjoihisi kohdan **Kirjasto** tai **Paikalliset tiedostot** kautta.<br>
 • Flacbox tukee **toistoa, taukoa, ohitusta** ja **säädettävää toistonopeutta**.<br>
-• Voit ottaa käyttöön **Ohitusaika**-painikkeet asetuksissa nopeaa navigointia varten.<br>
+• Voit ottaa käyttöön **Siirry eteenpäin**- ja **Siirry taaksepäin** -painikkeet asetuksissa nopeaa navigointia varten.<br>
 • Luo **äänikirjanmerkkejä** paikkasi tallentamiseen.<br>
 • Käytä **Jatka toistoa** jatkaaksesi siitä mihin jäit.<br><br>
 
@@ -599,13 +599,13 @@ Flacbox tarjoaa täysin varustetun ratkaisun äänikirjaharrastajille iPhonella,
 Kyllä, Flacbox tukee NAS-yhteyksiä **SMB**-, **WebDAV**- ja **DLNA**-protokollilla.<br><br>
 
 **NAS:n yhdistäminen SMB-protokollalla:**<br>
-• Napauta **"Yhdistä pilvipalvelu" → SMB**.<br>
+• Napauta **"Yhdistä pilvitallennus" → SMB**.<br>
 • Syötä NAS-palvelimen IP-osoite ja jaetun kansion nimi tässä muodossa: `smb://sinun-ip/jaettu-kansio`<br>
 • Valitse protokollaversio: **Auto**, **SMB1** tai **SMB2**.<br>
 • Syötä käyttäjätunnuksesi ja salasanasi (jos vaaditaan).<br>
 • Napauta **"Valmis"**.<br><br>
 
-Jos yhteys onnistuu, näet NAS:si **Pilvipalvelut**-osiossa.<br>
+Jos yhteys onnistuu, näet NAS:si **Pilvitallennus**-osiossa.<br>
 [Lue täydellinen opas](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Yhdistäminen WebDAV-protokollalla:**<br>
@@ -632,14 +632,14 @@ Jos yhteys onnistuu, näet NAS:si **Pilvipalvelut**-osiossa.<br>
 
 **Yhdistä pilvipalvelusi**<br>
 • Avaa **Yhteydet**-välilehti.<br>
-• Valitse **Yhdistä pilvipalvelu** valikosta.<br>
+• Valitse **Yhdistä pilvitallennus** valikosta.<br>
 • Valitse haluamasi pilvipalvelu listasta.<br>
 • Syötä tunnistetietosi ja napauta **Valmis**.<br><br>
 
 **Tuo tiedostoja laitteeltasi**<br>
 Voit tuoda tiedostoja laitteeltasi, USB-muistitikulta, tietokoneelta tai NAS:lta.<br>
 • Avaa **Paikalliset tiedostot** -välilehti.<br>
-• Napauta **Avaa tiedostoja...** tai **Avaa kansioita...** valikosta **Tiedostot tässä laitteessa**.<br>
+• Napauta **Avaa tiedostot...** tai **Avaa kansiot...** valikosta **Tämän laitteen tiedostot**.<br>
 • Valitse tiedostoja tai kansioita laitteeltasi.<br>
 • Napauta **Avaa** tuodaksesi tiedostoja sovellukseen.<br><br>
 
@@ -653,8 +653,8 @@ Voit lisätä musiikkia manuaalisesti tai automaattisesti synkronointikansioilla
 • Tehdäksesi kappaleet saataville offline-tilassa, käytä lataushallintaa tai ota **Offline-tila** käyttöön.<br><br>
 
 **Automaattinen synkronointi**<br>
-• Avaa **Musiikkikirjaston asetukset**.<br>
-• Valitse **Synkronointikansiot** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
+• Avaa **Kirjasto**-asetukset.<br>
+• Valitse **Pilvitallennuksen tarkistus** ottaaksesi automaattisen synkronoinnin käyttöön.<br>
 • Sovellus skannaa valitut kansiot ja lisää tuetut äänitiedostot kirjastoosi.<br><br>
 
 **Tutki musiikkikirjastoasi**<br>
@@ -681,7 +681,7 @@ Tutustu näihin oppaisiin lisäavun saamiseksi:<br><br>
 
 **Langaton siirto työpöytäselaimella**<br>
 1. Käynnistä sovellus: Avaa Flacbox.<br>
-2. Yhdistä Wi-Fi:llä: Siirry kohtaan "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fi:llä".<br>
+2. Yhdistä Wi-Fillä: Siirry kohtaan "Yhteydet" → "Tietokone" → "Yhdistä Wi-Fillä".<br>
 3. (Valinnainen) Lisää turvallisuutta: Syötä käyttäjätunnus ja salasana tarvittaessa.<br>
 4. Käynnistä Wi-Fi Drive: Napauta "Käynnistä Wi-Fi Drive" ja kopioi annettu URL.<br>
 5. Avaa selain (Safari, Chrome, Opera, Firefox jne.) ja syötä URL.<br>

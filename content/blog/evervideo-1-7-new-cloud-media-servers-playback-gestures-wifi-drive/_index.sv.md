@@ -73,7 +73,7 @@ Att titta på videor i helskärm ska kännas obesvärat. Evervideo 1.7 introduce
 
 ### Dubbeltryck — hoppa framåt eller bakåt
 
-Dubbeltryck på **höger sida** av skärmen för att **hoppa framåt** ett konfigurerbart antal sekunder. Dubbeltryck på **vänster sida** för att **hoppa tillbaka**. Du kan ändra intervallet (standard: 10 sekunder) i **Inställningar → Uppspelning → Gestintervall för hopp** — välj vad som helst från 5 sekunder (för fin sökning) till 60 sekunder (för att hoppa över intron).
+Dubbeltryck på **höger sida** av skärmen för att **hoppa framåt** ett konfigurerbart antal sekunder. Dubbeltryck på **vänster sida** för att **hoppa tillbaka**. Du kan ändra intervallen (standard: 10 sekunder) i **Inställningar → Multimediaspelare → Personalisering** under **Hoppa framåt** och **Hoppa bakåt** — välj vad som helst från 5 sekunder (för fin sökning) till 60 sekunder (för att hoppa över intron).
 
 Detta är gesten som YouTube- och Netflix-användare omedelbart känner igen, och den är nu inbyggd i Evervideo för vilken video som helst, från vilken källa som helst.
 
@@ -184,7 +184,7 @@ Vid helskärmsuppspelning av video, **dubbeltryck på höger sida** för att hop
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag ändra intervallet för dubbeltrycks-hopp?" closed="true" %}}
-Ja. Gå till **Inställningar → Uppspelning → Gestintervall för hopp** och välj ett värde mellan 5 och 60 sekunder. De flesta användare håller det på 10 eller 15 sekunder.
+Ja. Gå till **Inställningar → Multimediaspelare → Personalisering** och ställ sedan in **Hoppa framåt** och **Hoppa bakåt** på ett värde mellan 5 och 60 sekunder. De flesta användare håller det på 10 eller 15 sekunder.
 {{% /ls-details %}}
 
 {{% ls-details title="Vad är Wi-Fi Drive i Evervideo?" closed="true" %}}

@@ -45,7 +45,7 @@ Tryck på **Visa fil** för att visa säkerhetskopian i katalogen **Dokument**. 
 ## Steg 2: Starta Wi-Fi Drive-servern
 
 1. Gå till avsnittet **Anslutningar** i appen.
-2. Bläddra ner till **Anslut via Wi-Fi** och tryck på den.
+2. Bläddra ner till **Anslut med Wi-Fi** och tryck på den.
 
 ![Connect Using Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -89,7 +89,7 @@ Tryck på **Visa fil** för att visa säkerhetskopian i katalogen **Dokument**. 
 
 2. Tryck på knappen **Fler åtgärder** (tre prickar) bredvid säkerhetskopian och välj **Ladda ner**.
 
-3. Skapa en **Backup**-mapp på den andra enheten för att lagra de nedladdade filerna. Bekräfta ditt val genom att trycka på **Färdig**.
+3. Skapa en **Backup**-mapp på den andra enheten för att lagra de nedladdade filerna. Bekräfta ditt val genom att trycka på **Klar**.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -98,7 +98,7 @@ Tryck på **Visa fil** för att visa säkerhetskopian i katalogen **Dokument**. 
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- Använd alternativet **Välja** för att välja filer och tryck sedan på **Fler åtgärder > Ladda ner**. Spara dem i motsvarande mapp på den andra enheten för att bibehålla samma mappstruktur.
+- Använd alternativet **Välj** för att välja filer och tryck sedan på **Fler åtgärder > Ladda ner**. Spara dem i motsvarande mapp på den andra enheten för att bibehålla samma mappstruktur.
 
 Målet är att överföra alla filer från din första enhet till din nuvarande enhet och säkerställa att mappstrukturen förblir identisk. På så sätt förblir länkarna i ditt musikbibliotek och spellistor intakta. Observera att lokala filer som lagras utanför appens Dokument-katalog på din första enhet måste överföras separat. Eftersom appen inte kan komma åt dessa filer i Wi-Fi Drive-läge måste du använda appen Systemfiler för överföringen.
 
@@ -106,9 +106,9 @@ Målet är att överföra alla filer från din första enhet till din nuvarande 
 
 ## Steg 6: Övervaka överföringsförloppet
 
-1. På den andra enheten går du till avsnittet **Lokala filer** (eller fliken **Ladda ner** på iPad/Mac).
+1. På den andra enheten går du till avsnittet **Lokala filer** (eller fliken **Nedladdningar** på iPad/Mac).
 
-2. Tryck på knappen **Överföringsaktivitet** i det övre vänstra hörnet för att övervaka överföringskön.
+2. Tryck på knappen **Filöverföringar** i det övre vänstra hörnet för att övervaka överföringskön.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ Målet är att överföra alla filer från din första enhet till din nuvarande 
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-Kontrollera avsnitten **Spellistor** eller **Musikbibliotek** för att verifiera återställningen.
+Kontrollera avsnitten **Spellistor** eller **Bibliotek** för att verifiera återställningen.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ Kontrollera avsnitten **Spellistor** eller **Musikbibliotek** för att verifiera
 
 1. För bästa resultat, indexera om ditt bibliotek för att säkerställa att alla filer har upptäckts framgångsrikt.
 
-2. Gå till **Inställningar > Musikbibliotek > Offline musiksynkronisering** och välj **Starta skanning av lokala mappar**.
+2. Gå till **Inställningar > Bibliotek > Skanna lokal lagring** och välj **Starta skanning**.
 
 Genom att följa dessa steg överför du framgångsrikt ditt musikbibliotek, spellistor och inställningar till en annan enhet. Om du stöter på problem, tveka inte att kontakta supporten.
 

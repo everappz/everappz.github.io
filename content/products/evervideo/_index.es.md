@@ -8,7 +8,7 @@ keywords: ["reproductor de vídeo iPhone", "reproductor de vídeo Mac", "reprodu
 tags: ["reproductor de vídeo", "reproducción sin conexión", "soporte de subtítulos", "transmisión iCloud", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "acceso a vídeo USB", "apps iPhone", "apps Mac", "organizador multimedia", "vídeo 360", "listas de reproducción de vídeo", "compartir archivos", "reproductor de vídeo gratuito", "soporte multiformato"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
 appStoreId: "6602897336"
-features: "Reproducción de vídeo HD en todos los formatos (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), soporte de vídeo de 360 grados y VR, modo Imagen en imagen, ecualizador de vídeo y audio con más de 50 preajustes, soporte de subtítulos, transmisión en la nube (iCloud, Google Drive, Dropbox, OneDrive, MEGA), descarga sin conexión, biblioteca multimedia con listas de reproducción, AirPlay y Chromecast, soporte SMB/WebDAV/DLNA, reproducción desde memoria USB"
+features: "Reproducción de vídeo HD en todos los formatos (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), soporte de vídeo de 360 grados y VR, modo Imagen dentro de imagen, ecualizador de vídeo y audio con más de 50 preajustes, soporte de subtítulos, transmisión en la nube (iCloud, Google Drive, Dropbox, OneDrive, MEGA), descarga sin conexión, biblioteca multimedia con listas de reproducción, AirPlay y Chromecast, soporte SMB/WebDAV/DLNA, reproducción desde memoria USB"
 screenshots:
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/1.png"
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/3.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo es un reproductor de vídeo HD gratuito para iPhone y Mac desarrollado por Everappz, una empresa de software española. Evervideo reproduce prácticamente todos los formatos de vídeo, incluyendo MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS y 3GP sin necesidad de convertir formatos. La aplicación cuenta con reproducción de vídeo en 360 grados y realidad virtual, modo Picture-in-Picture, un ecualizador de vídeo y audio con más de 50 preajustes, soporte de subtítulos para formatos SRT, SSA y ASS, y control de velocidad de reproducción. Evervideo se conecta a servicios de almacenamiento en la nube como iCloud Drive, Google Drive, Dropbox, OneDrive y MEGA, permitiendo a los usuarios transmitir vídeos directamente desde la nube o descargarlos para verlos sin conexión. La aplicación también soporta transmisión en red local a través de los protocolos SMB, WebDAV y DLNA, reproducción desde unidades flash USB mediante adaptadores Lightning o USB-C, y transferencia de archivos por Wi-Fi desde un ordenador. Las funciones adicionales incluyen una biblioteca multimedia con listas de reproducción, transmisión por AirPlay y Chromecast, y un gestor de archivos integrado. Evervideo está disponible como descarga gratuita en el App Store con compras opcionales dentro de la aplicación que incluyen una suscripción mensual a $2.99, una suscripción anual a $14.99 o una compra única de por vida a $29.99.
+Evervideo es un reproductor de vídeo HD gratuito para iPhone y Mac desarrollado por Everappz, una empresa de software española. Evervideo reproduce prácticamente todos los formatos de vídeo, incluyendo MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS y 3GP sin necesidad de convertir formatos. La aplicación cuenta con reproducción de vídeo en 360 grados y realidad virtual, modo Imagen dentro de imagen, un ecualizador de vídeo y audio con más de 50 preajustes, soporte de subtítulos para formatos SRT, SSA y ASS, y control de velocidad de reproducción. Evervideo se conecta a servicios de almacenamiento en la nube como iCloud Drive, Google Drive, Dropbox, OneDrive y MEGA, permitiendo a los usuarios transmitir vídeos directamente desde la nube o descargarlos para verlos sin conexión. La aplicación también soporta transmisión en red local a través de los protocolos SMB, WebDAV y DLNA, reproducción desde unidades flash USB mediante adaptadores Lightning o USB-C, y transferencia de archivos por Wi-Fi desde un ordenador. Las funciones adicionales incluyen una biblioteca multimedia con listas de reproducción, transmisión por AirPlay y Chromecast, y un gestor de archivos integrado. Evervideo está disponible como descarga gratuita en el App Store con compras opcionales dentro de la aplicación que incluyen una suscripción mensual a $2.99, una suscripción anual a $14.99 o una compra única de por vida a $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -94,8 +94,8 @@ Evervideo
   >}}
 
   {{< ls-glass-feature-card
-    title="Imagen en imagen"
-    subtitle=`Imagen en imagen (PiP) te permite seguir viendo vídeos en una pequeña ventana flotante mientras usas otras apps, con soporte completo para todos los formatos principales como MKV, AVI, MP4 y MOV, transiciones de vídeo fluidas en cola, actualizaciones automáticas de reproducción y subtítulos activos siempre visibles.`
+    title="Imagen dentro de imagen"
+    subtitle=`Imagen dentro de imagen (PiP) te permite seguir viendo vídeos en una pequeña ventana flotante mientras usas otras apps, con soporte completo para todos los formatos principales como MKV, AVI, MP4 y MOV, transiciones de vídeo fluidas en cola, actualizaciones automáticas de reproducción y subtítulos activos siempre visibles.`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -136,11 +136,11 @@ Todas las funciones
 
 {{< ls-feature-card title="Vídeo 360° y modo VR" subtitle="Ve vídeos de 360° y VR de una forma divertida y sencilla. Mueve tu teléfono para mirar en cualquier dirección, o ponlo en unas gafas de VR para sentirte dentro del vídeo." icon="video-camera">}}
 
-{{< ls-feature-card title="Imagen en imagen" subtitle="Sigue viendo vídeos en una pequeña ventana flotante mientras usas otras apps. Controla la reproducción y ve los subtítulos al mismo tiempo — perfecto para la multitarea." icon="duplicate">}}
+{{< ls-feature-card title="Imagen dentro de imagen" subtitle="Sigue viendo vídeos en una pequeña ventana flotante mientras usas otras apps. Controla la reproducción y ve los subtítulos al mismo tiempo — perfecto para la multitarea." icon="duplicate">}}
 
 {{< ls-feature-card title="Ecualizador de vídeo y audio" subtitle="Personaliza la apariencia y el sonido de tus vídeos. Ajusta graves, tono, brillo, gamma, saturación, contraste y más. Elige entre más de 50 preajustes de vídeo y más de 20 preajustes de audio, o crea los tuyos propios." icon="adjustments">}}
 
-{{< ls-feature-card title="Subtítulos" subtitle="Visualiza subtítulos incrustados, selecciona el número de pista de subtítulos y disfruta de soporte completo de subtítulos incluso en modo Imagen en imagen." icon="annotation" >}}
+{{< ls-feature-card title="Subtítulos" subtitle="Visualiza subtítulos incrustados, selecciona el número de pista de subtítulos y disfruta de soporte completo de subtítulos incluso en modo Imagen dentro de imagen." icon="annotation" >}}
 
 {{< ls-feature-card title="Reproduce directamente desde la nube" subtitle="Ve vídeos directamente desde tu almacenamiento en la nube sin usar espacio del dispositivo. Compatible con iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology Drive, pCloud y más." icon="cloud">}}
 
@@ -316,14 +316,14 @@ Inicia Evervideo tocando su icono en la pantalla de inicio de tu dispositivo.<br
 
 **Conectar tu servicio en la nube**<br>
 • Abre la pestaña **Archivos**.<br>
-• Selecciona **Conectar al almacenamiento en la nube** del menú.<br>
+• Selecciona **Conectar un almacenamiento en la nube** del menú.<br>
 • Elige el servicio de almacenamiento en la nube deseado de la lista.<br>
 • Introduce tus credenciales y toca **Hecho**.<br><br>
 
 **Importar archivos ubicados en tu dispositivo**<br>
 Puedes importar archivos desde tu dispositivo, una memoria USB externa, un ordenador personal o un NAS.<br>
 • Abre la pestaña **Archivos**.<br>
-• Toca **Abrir archivos...** o **Abrir carpetas...** del menú **Archivos en este dispositivo**.<br>
+• Toca **Abrir los archivos...** o **Abrir las carpetas...** del menú **Archivos en este dispositivo**.<br>
 • Selecciona archivos o carpetas ubicados en tu dispositivo.<br>
 • Toca **Abrir** para importar archivos a la app.<br><br>
 
@@ -339,21 +339,21 @@ Tienes dos opciones para añadir vídeo a Evervideo: adición manual o sincroniz
 
 **Sincronización automática**<br>
 • Ve a **Ajustes** -> **Biblioteca**.<br>
-• Selecciona **Sincronización en línea** -> **Wi-Fi** -> **Carpetas sincronizadas en línea** para activar la sincronización automática.<br>
+• Selecciona **Análisis del almacenamiento en la nube** -> **Carpetas seleccionadas** para activar la sincronización automática.<br>
 • La app escanea las carpetas seleccionadas, identifica los archivos multimedia y los integra en tu biblioteca.<br><br>
 
 **Explorar tu biblioteca de vídeos**<br>
 • Organizada por tipos de fuente y etiquetas de metadatos.<br>
 • Filtros: archivos en línea, archivos sin conexión, etc.<br>
 • Categorías: Todos los vídeos, Álbumes, Artistas, Géneros, etc.<br>
-• Usa **Búsqueda** para encontrar pistas multimedia rápidamente.<br><br>
+• Usa **Buscar** para encontrar pistas multimedia rápidamente.<br><br>
 
 **Personalizar tus ajustes**<br>
 • Toca el botón de tres puntos para acceder a **Más acciones** y **Ajustes**.<br>
 • Ajusta la sincronización de metadatos, personalización, listas de reproducción, recientes y favoritos.<br><br>
 
 **Disfruta de tu vídeo**<br>
-Una vez que tu vídeo esté organizado, usa la barra de herramientas superior para acciones rápidas como **Búsqueda**, **Reproducir todo**, **Aleatorio** y **Continuar reproducción**.<br><br>
+Una vez que tu vídeo esté organizado, usa la barra de herramientas superior para acciones rápidas como **Buscar**, **Reproducir todo**, **Reproducir todo en orden aleatorio** y **Continuar reproducción**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Una vez que tu vídeo esté organizado, usa la barra de herramientas superior pa
 Evervideo utiliza solo SDK oficial y conexiones seguras para interactuar con los servicios en la nube conectados. Tu usuario y contraseña no están disponibles para la aplicación. Todas las solicitudes de la aplicación al servicio en la nube están encriptadas.<br>
 Cuando introduces usuario y contraseña, la aplicación te muestra la página de autorización oficial proporcionada por el proveedor del servicio en la nube y todo el proceso de autorización se realiza fuera de la aplicación. El proveedor del servicio en la nube envía un token de autorización a la aplicación después de una autorización exitosa y ese token se usa para hacer llamadas a la API.<br><br>
 
-El token de autorización es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El token de autorización se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio «Documents» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
+El token de autorización es una clave digital que permite a las aplicaciones de terceros interactuar con el almacenamiento en la nube. El token de autorización se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio en la nube conectado al dispositivo y esos archivos se colocarán en el directorio «Documentos» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.<br>
 La aplicación no comparte ninguna información de la cuenta en la nube conectada. Puedes revocar el acceso a tu cuenta en la nube en cualquier momento abriendo la página de configuración de la cuenta en tu navegador web.<br><br>
 
 Para rechazar el token de autorización, inicia sesión en tu cuenta en el navegador web y navega a la página de configuración. Allí puedes encontrar todas las apps de terceros conectadas a tu cuenta en la nube y eliminar cualquiera de ellas si ya no quieres usar esa aplicación.<br><br>
@@ -373,7 +373,7 @@ También puedes desconectar las cuentas en la nube conectadas en la aplicación 
 {{% ls-details title="¿Cómo creo una lista de reproducción en Evervideo?" closed="true" %}}
 - Abre la sección Listas de reproducción.<br>
 - Toca el botón «+» o el botón «...» en la esquina superior derecha y selecciona «Nueva lista de reproducción».<br>
-- Introduce un nombre para la lista de reproducción y toca «Guardar». Aparecerá el diálogo «Añadir archivos multimedia».<br>
+- Introduce un nombre para la lista de reproducción y toca «Guardar». Aparecerá el diálogo «Añadir archivos».<br>
 - Selecciona las pistas que quieres añadir a la lista de reproducción.<br><br>
 
 {{% /ls-details %}}
@@ -384,9 +384,9 @@ Actualmente, la aplicación soporta los servicios en la nube más populares: iCl
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo activo el modo sin conexión en Evervideo?" closed="true" %}}
-- Conectar al almacenamiento en la nube:<br>
+- Conectar un almacenamiento en la nube:<br>
  • Ve a la pestaña «Archivos».<br>
- • Selecciona «Conectar al almacenamiento en la nube» y sigue las instrucciones para conectar el servicio deseado.<br><br>
+ • Selecciona «Conectar un almacenamiento en la nube» y sigue las instrucciones para conectar el servicio deseado.<br><br>
 
 - Navegar a la carpeta de archivos multimedia:<br>
  • Abre el servicio de almacenamiento en la nube conectado y encuentra tu carpeta multimedia.<br><br>
@@ -402,43 +402,43 @@ Actualmente, la aplicación soporta los servicios en la nube más populares: iCl
  • La app escaneará continuamente en busca de cambios. Los nuevos archivos añadidos a la carpeta en línea se descargarán automáticamente.<br><br>
 
 - Configurar tiempo de escaneo:<br>
- • Ve a «Ajustes» > «Gestor de archivos» > «Carpetas sin conexión» > «Intervalo de tiempo» para establecer la frecuencia de escaneo.<br><br>
+ • Ve a «Ajustes» > «Gestor de archivos» > «Intervalo de sincronización de carpetas sin conexión» para establecer la frecuencia de escaneo.<br><br>
 
 - Sincronización manual:<br>
- • Para sincronizar manualmente, ve a «Ajustes» > «Gestor de archivos» > «Carpetas sin conexión» > «Carpetas sincronizadas sin conexión».<br>
+ • Para sincronizar manualmente, ve a «Ajustes» > «Gestor de archivos» > «Carpetas sin conexión» > «Carpetas sin conexión sincronizadas».<br>
  • Toca «Más acciones» y selecciona «Iniciar sincronización».<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo reproducir vídeos descargados localmente en iPhone?" closed="true" %}}
-Una vez que hayas instalado la aplicación, abre la pantalla «Archivos» y desplázate hacia abajo hasta la sección «Archivos en este iPhone». Desde ahí, elige «Abrir archivos...» si necesitas seleccionar varios archivos o «Abrir carpeta...» si quieres elegir una carpeta multimedia. La app escaneará el contenido de la carpeta y todos los archivos multimedia encontrados serán seleccionados. Navega a tu carpeta multimedia, toca «Abrir» para confirmar tu selección y los archivos se añadirán a la cola del reproductor. Estos archivos se reproducirán directamente desde la ubicación seleccionada sin ser copiados al paquete de la aplicación.<br><br>
+Una vez que hayas instalado la aplicación, abre la pantalla «Archivos» y desplázate hacia abajo hasta la sección «Archivos en este iPhone». Desde ahí, elige «Abrir los archivos...» si necesitas seleccionar varios archivos o «Abrir las carpetas...» si quieres elegir una carpeta multimedia. La app escaneará el contenido de la carpeta y todos los archivos multimedia encontrados serán seleccionados. Navega a tu carpeta multimedia, toca «Abrir» para confirmar tu selección y los archivos se añadirán a la cola del reproductor. Estos archivos se reproducirán directamente desde la ubicación seleccionada sin ser copiados al paquete de la aplicación.<br><br>
 
 **Añadir una carpeta a favoritos para acceso rápido**<br>
 Simplifica el proceso añadiendo una carpeta ubicada en tu dispositivo a favoritos. De esta forma, no necesitarás repetir los pasos cada vez que quieras reproducir música. Abre la pantalla «Archivos», desplázate a la sección «Acceso rápido» y toca «Favoritos» para acceder a la pantalla «Archivos favoritos». Toca el botón de más acciones (tres puntos) en la esquina superior derecha y selecciona «Añadir carpeta». Navega a la carpeta deseada y toca «Abrir» para confirmar. Tu carpeta se añadirá a «Archivos favoritos», proporcionando acceso rápido a tus archivos multimedia.<br><br>
 
 **Importar archivos locales a la biblioteca**<br>
-Si prefieres organizar tus archivos locales dentro de tu biblioteca, abre la pantalla «Biblioteca», toca el botón de tres puntos en la esquina superior derecha y selecciona «+ Añadir archivos multimedia». Selecciona el elemento de menú «Archivos en este dispositivo» y toca «Abrir archivos...». Selecciona los archivos que quieres añadir y toca «Abrir» para confirmar. La app escaneará los archivos seleccionados y los añadirá a tu biblioteca, organizándolos por metadatos.<br><br>
+Si prefieres organizar tus archivos locales dentro de tu biblioteca, abre la pantalla «Biblioteca», toca el botón de tres puntos en la esquina superior derecha y selecciona «+ Añadir archivos multimedia». Selecciona el elemento de menú «Archivos en este dispositivo» y toca «Abrir los archivos...». Selecciona los archivos que quieres añadir y toca «Abrir» para confirmar. La app escaneará los archivos seleccionados y los añadirá a tu biblioteca, organizándolos por metadatos.<br><br>
 
 **Añadir archivos locales a una lista de reproducción**<br>
-Para añadir archivos locales a una lista de reproducción, abre la pantalla «Listas de reproducción» y toca el botón de más en la esquina superior derecha. Selecciona «+ Nueva lista de reproducción», introduce un nombre para tu nueva lista de reproducción, y en la siguiente pantalla selecciona la opción «Archivos en este dispositivo» y toca «Abrir archivos...». Selecciona los archivos multimedia que quieres añadir y toca «Abrir» para confirmar. Los archivos se añadirán a tu lista de reproducción, donde puedes cambiar el orden de las pistas y realizar otras acciones con el botón de más.<br><br>
+Para añadir archivos locales a una lista de reproducción, abre la pantalla «Listas de reproducción» y toca el botón de más en la esquina superior derecha. Selecciona «+ Nueva lista de reproducción», introduce un nombre para tu nueva lista de reproducción, y en la siguiente pantalla selecciona la opción «Archivos en este dispositivo» y toca «Abrir los archivos...». Selecciona los archivos multimedia que quieres añadir y toca «Abrir» para confirmar. Los archivos se añadirán a tu lista de reproducción, donde puedes cambiar el orden de las pistas y realizar otras acciones con el botón de más.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo puedo reanudar una lista de reproducción donde la dejé?" closed="true" %}}
-Primero, asegúrate de que «Guardar estado del reproductor multimedia» esté habilitado en Ajustes > Reproductor multimedia > General. Cuando cambies a otra lista de reproducción y vuelvas, verás cuatro acciones en la barra de herramientas superior bajo la portada del álbum: «Búsqueda», «Continuar reproducción», «Reproducir todo» y «Aleatorio». Toca «Continuar reproducción» para reanudar la lista de reproducción desde el último estado guardado y posición multimedia.
+Primero, asegúrate de que «Guardar cola de reproducción» esté habilitado en Ajustes > Reproductor multimedia > General. Cuando cambies a otra lista de reproducción y vuelvas, verás cuatro acciones en la barra de herramientas superior bajo la portada del álbum: «Buscar», «Continuar reproducción», «Reproducir todo» y «Reproducir todo en orden aleatorio». Toca «Continuar reproducción» para reanudar la lista de reproducción desde el último estado guardado y posición multimedia.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo transfiero vídeo a Evervideo desde mi ordenador?" closed="true" %}}
 Puedes conectar tu ordenador o NAS personal usando protocolos SMB, WebDAV o DLNA. Alternativamente, usa Compartir archivos de iTunes para transferir archivos multimedia.<br><br>
 
-Para conectar un ordenador usando el protocolo SMB, toca «Archivos» «Conectar al almacenamiento en la nube» → SMB. Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL con el formato smb://dirección-ip-ordenador/nombre-carpeta-compartida, introduce usuario y contraseña y toca «Hecho». Si la conexión es exitosa, verás el almacenamiento conectado en la sección «Almacenamiento en la nube».<br><br>
+Para conectar un ordenador usando el protocolo SMB, toca «Archivos» «Conectar un almacenamiento en la nube» → SMB. Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL con el formato smb://dirección-ip-ordenador/nombre-carpeta-compartida, introduce usuario y contraseña y toca «Hecho». Si la conexión es exitosa, verás el almacenamiento conectado en la sección «Almacenamiento en la nube».<br><br>
 
 Un tutorial completo disponible aquí:<br>
 [Transfiere tus archivos del ordenador al iPhone usando el protocolo SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Para el protocolo WebDAV, todos los pasos son los mismos excepto el campo URL. La URL debe estar en el formato http://nombre-servidor o https://nombre-servidor si el servidor soporta SSL.<br><br>
 
-Wi-Fi Drive es una tecnología popular que te permite transferir archivos desde tu ordenador a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio. Para usar esta función, tu dispositivo y ordenador deben estar conectados a la misma red Wi-Fi. Abre «Archivos» → «Ordenador» → «Conectar vía Wi-Fi» y activa el servidor. Después, abre un navegador de escritorio e introduce la URL de la aplicación. Puedes arrastrar y soltar archivos desde tu ordenador a la página web abierta y aparecerán en el dispositivo.<br>
+Wi-Fi Drive es una tecnología popular que te permite transferir archivos desde tu ordenador a un dispositivo iOS de forma inalámbrica usando un navegador de escritorio. Para usar esta función, tu dispositivo y ordenador deben estar conectados a la misma red Wi-Fi. Abre «Archivos» → «Ordenador» → «Conectar usando Wi-Fi» y activa el servidor. Después, abre un navegador de escritorio e introduce la URL de la aplicación. Puedes arrastrar y soltar archivos desde tu ordenador a la página web abierta y aparecerán en el dispositivo.<br>
 Tutorial más detallado disponible aquí:<br>
 [Cómo transferir archivos de forma inalámbrica desde un ordenador a un iPhone usando WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -477,9 +477,9 @@ Esta app soporta **códecs de audio del sistema** predeterminados y **códecs de
 Sí, Evervideo soporta conexiones NAS usando los protocolos **SMB**, **WebDAV** y **DLNA**.<br><br>
 
 **Para conectar un NAS usando el protocolo SMB:**<br>
-• Toca **Archivos** -> **«Conectar al almacenamiento en la nube» → SMB**.<br>
+• Toca **Archivos** -> **«Conectar un almacenamiento en la nube» → SMB**.<br>
 • Introduce la dirección IP del servidor NAS y el nombre de la carpeta compartida en este formato: `smb://tu-ip/carpeta-compartida`<br>
-• Elige la versión del protocolo: **Auto**, **SMB1** o **SMB2**.<br>
+• Elige la versión del protocolo: **Automático**, **SMB1** o **SMB2**.<br>
 • Introduce usuario y contraseña (si es necesario).<br>
 • Toca **«Hecho»**.<br><br>
 
@@ -502,7 +502,7 @@ Si la conexión es exitosa, verás tu NAS en la sección **Almacenamiento en la 
 
 **Transferencia inalámbrica usando un navegador de escritorio**<br>
 1. Inicia la app: Abre Evervideo.<br>
-2. Conéctate vía Wi-Fi: Ve a Archivos → «Ordenador» → «Conectar vía Wi-Fi».<br>
+2. Conéctate vía Wi-Fi: Ve a Archivos → «Ordenador» → «Conectar usando Wi-Fi».<br>
 3. (Opcional) Añade seguridad: Introduce un nombre de usuario y contraseña si es necesario.<br>
 4. Inicia Wi-Fi Drive: Toca «Iniciar Wi-Fi Drive» y copia la URL proporcionada.<br>
 5. Abre un navegador (Safari, Chrome, Opera, Firefox, etc.) e introduce la URL.<br>
@@ -540,7 +540,7 @@ Nota: Asegúrate de que JavaScript esté habilitado y de que estés usando la ú
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Esta guía te ayudará a sacar el máximo provecho de Evervideo en tu iPhone, iPad o Mac. Aprende a transmitir vídeos desde el almacenamiento en la nube y NAS, a usar el modo Imagen en imagen, a gestionar los subtítulos y a ajustar los ecualizadores de audio y vídeo. Evervideo te da el control total sobre toda tu colección de vídeos, desde cualquier origen, en una aplicación sencilla.
+  Esta guía te ayudará a sacar el máximo provecho de Evervideo en tu iPhone, iPad o Mac. Aprende a transmitir vídeos desde el almacenamiento en la nube y NAS, a usar el modo Imagen dentro de imagen, a gestionar los subtítulos y a ajustar los ecualizadores de audio y vídeo. Evervideo te da el control total sobre toda tu colección de vídeos, desde cualquier origen, en una aplicación sencilla.
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -553,7 +553,7 @@ Nota: Asegúrate de que JavaScript esté habilitado y de que estés usando la ú
 
   {{< ls-feature-card icon="collection" title="Listas de reproducción" subtitle="Crea y organiza listas para vídeos, música, series o cursos e importa archivos M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Reproductor multimedia" subtitle="Controla la reproducción, la cola, Imagen en imagen, las pistas de audio y vídeo, los subtítulos principales y secundarios y los ecualizadores de audio y vídeo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Reproductor multimedia" subtitle="Controla la reproducción, la cola, Imagen dentro de imagen, las pistas de audio y vídeo, los subtítulos incrustados y externos y los ecualizadores de audio y vídeo." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Ajustes" subtitle="Personaliza el aspecto, el decodificador, los ecualizadores, los subtítulos, los widgets, el idioma, el código de acceso, la copia de seguridad y los ajustes de rendimiento de Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

@@ -97,7 +97,7 @@ Pokud používáte starší verzi macOS, můžete pro sdílení souborů použí
 Jakmile úspěšně zkopírujete soubory z počítače do zařízení iOS, můžete je snadno přehrávat.
 
 - Otevřete aplikaci, kterou jste vybrali pro sdílení souborů, například Evermusic nebo Flacbox.
-- Klepněte na sekci "Lokální soubory" pro zobrazení seznamu dostupných souborů.
+- Klepněte na sekci "Místní soubory" pro zobrazení seznamu dostupných souborů.
 - Jednoduše klepněte na libovolný soubor pro zahájení přehrávání.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_549f899dd8dc41b29efa7f548c826d15~mv2.png" alt="iTunes File Sharing: Accessing Files From The App" caption="Sdílení souborů iTunes: Přístup k souborům z aplikace" width="400" >}}
@@ -120,7 +120,7 @@ Pro odstranění zvukových souborů zkopírovaných z počítače do aplikace i
 
 #### Pomocí vestavěného správce souborů  
 
-1. Otevřete sekci "Lokální soubory".
+1. Otevřete sekci "Místní soubory".
 2. Klepněte na tlačítko "Další akce" v pravém horním rohu a vyberte položku nabídky "Vybrat".
 3. Vyberte soubory, které chcete smazat.
 4. Klepněte na akci "Smazat". Pokud tato akce není okamžitě viditelná, klepněte na nabídku "Další akce".

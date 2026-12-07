@@ -93,7 +93,7 @@ Evermusic 9.0 pridáva prispôsobiteľný panel kariet a bočný panel, ktorým 
 {{% /ls-details %}}
 
 {{% ls-details title="Ako si prispôsobím panel kariet a bočný panel v Evermusic?" closed="true" %}}
-Otvorte nastavenia používateľského rozhrania, potom vyberte, ktoré položky sa zobrazia v paneli kariet a v bočnom paneli, a presuňte ich do poradia, aké chcete. Môžete pridať ďalšie položky, aby boli vaše obľúbené obrazovky na jedno ťuknutie, a môžete zbaliť alebo rozbaliť sekcie Pripojiť, Lokálne súbory, Hudobná knižnica a Nastavenia. Prehrávač a hlavné obrazovky zostávajú vždy dostupné, takže si môžete veci voľne preusporiadať bez straty prístupu k čomukoľvek.
+Otvorte Nastavenia → Personalizácia, potom vyberte, ktoré položky sa zobrazia v paneli kariet a v bočnom paneli, a presuňte ich do poradia, aké chcete. Môžete pridať ďalšie položky, aby boli vaše obľúbené obrazovky na jedno ťuknutie, a môžete zbaliť alebo rozbaliť sekcie Pripojiť, Lokálne súbory, Hudobná knižnica a Nastavenia. Prehrávač a hlavné obrazovky zostávajú vždy dostupné, takže si môžete veci voľne preusporiadať bez straty prístupu k čomukoľvek.
 {{% /ls-details %}}
 
 {{% ls-details title="Čo robí minimalizácia panela kariet pri posúvaní?" closed="true" %}}

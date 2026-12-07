@@ -54,7 +54,7 @@ Estos son los puertos predeterminados para acceder a la interfaz de DSM.
 
 ## Paso 4: Habilitar la función QuickConnect ID
 
-Un QuickConnect ID de Synology es un identificador único que te permite acceder a tu Synology NAS de forma remota a través de internet sin necesidad de configurar ajustes de red complicados como la redirección de puertos. QuickConnect simplifica el acceso remoto usando los servidores de Synology para establecer una conexión entre tu NAS y tu dispositivo, como tu smartphone o computadora, a través del QuickConnect ID.
+Un QuickConnect ID de Synology es un identificador único que te permite acceder a tu Synology NAS de forma remota a través de internet sin necesidad de configurar ajustes de red complicados como la redirección de puertos. QuickConnect simplifica el acceso remoto usando los servidores de Synology para establecer una conexión entre tu NAS y tu dispositivo, como tu smartphone o ordenador, a través del QuickConnect ID.
 
 **Cómo encontrar o configurar tu QuickConnect ID:**
 
@@ -72,7 +72,7 @@ Un QuickConnect ID de Synology es un identificador único que te permite acceder
 
 ![Conexiones](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Elige **Conectar un servicio en la nube** y selecciona **Synology Drive**.
+2. Elige **Conectar un almacenamiento en la nube** y selecciona **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Esto asegura que incluso si accedes a tu NAS desde una red no confiable, tus dat
 
 ## Paso 6: Navegar y reproducir música
 
-1. Una vez conectado, el dispositivo aparecerá en la lista de **Dispositivos conectados**.
+1. Una vez conectado, el servidor aparecerá en la sección **Almacenamiento en la nube**.
 
 ![Dispositivos conectados](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -125,12 +125,12 @@ Esto asegura que incluso si accedes a tu NAS desde una red no confiable, tus dat
 
 ![Reproducir música](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_1702cbbfaa474d5b8c64fb9ca5e77dd4~mv2.jpg)
 
-## Paso 7: Agregar carpeta en la nube conectada a la biblioteca musical
+## Paso 7: Añadir carpeta en la nube conectada a la biblioteca musical
 
-1. Abre la sección **Biblioteca musical** en la aplicación.
-2. Elige **Agregar música** y selecciona **Conexiones**.
+1. Abre la sección **Biblioteca** en la aplicación.
+2. Toca el botón **Más acciones**, elige **Añadir archivos** y selecciona **Conexiones**.
 3. Elige tu servidor NAS conectado y selecciona la carpeta **Música**. Toca **Hecho**.
-4. La aplicación escaneará la carpeta de música y agregará los archivos de audio compatibles a la biblioteca musical. Los metadatos se cargarán y tus pistas se agruparán por álbum, artista y género.
+4. La aplicación escaneará la carpeta de música y añadirá los archivos de audio compatibles a la biblioteca musical. Los metadatos se cargarán y tus pistas se agruparán por álbum, artista y género.
 
 ## Conclusión
 

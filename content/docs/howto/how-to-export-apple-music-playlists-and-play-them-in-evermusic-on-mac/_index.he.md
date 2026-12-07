@@ -76,7 +76,7 @@ Apple Music ב-macOS מאפשר לכם ליצור רשימות השמעה לא �
   {{< ls-card title="" subtitle="פתחו רשימות השמעה ב-Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-הקישו על כפתור **הוספה** ובחרו **ייבוא רשימת השמעה**.
+הקישו על כפתור **להוסיף** ובחרו **ייבוא רשימת השמעה**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="ייבאו את רשימת ההשמעה ב-Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,14 +134,14 @@ Evermusic ו-Flacbox מציעים תכונות מתקדמות לניהול רש�
 אחת מהן היא היכולת לארכב רשימת השמעה ל**קובץ ZIP**, הכולל את קובץ הרשימה ואת כל הרצועות.  
 זה הופך את העברת רשימות ההשמעה למכשיר אחר למהירה ואמינה.
 
-פשוט בחרו **פעולות נוספות → הוספה לארכיון** מתפריט רשימת ההשמעה.
+פשוט בחרו **עוד פעולות → להוסיף לארכיון** מתפריט רשימת ההשמעה.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="פתחו פעולות נוספות עבור הרשימה" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-לאחר בחירת **הוספה לארכיון**, המתינו רגע קצר בזמן שהאפליקציה מעבדת את הרשימה.  
-לאחר השלמת הארכוב, תראו **התראת הצלחה**. הקישו על **הצג קובץ** כדי שהאפליקציה תחשוף את ארכיון ה-ZIP שנוצר.
+לאחר בחירת **להוסיף לארכיון**, המתינו רגע קצר בזמן שהאפליקציה מעבדת את הרשימה.  
+לאחר השלמת הארכוב, תראו **התראת הצלחה**. הקישו על **להציג קובץ** כדי שהאפליקציה תחשוף את ארכיון ה-ZIP שנוצר.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="הארכוב הושלם" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}
@@ -153,7 +153,7 @@ Evermusic ו-Flacbox מציעים תכונות מתקדמות לניהול רש�
   {{< ls-card title="" subtitle="פתחו את תיקיית הייצוא" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-אתרו את הארכיון שנוצר, הקישו על כפתור **פעולות נוספות** לצדו ובחרו **הצג ב-Finder**.
+אתרו את הארכיון שנוצר, הקישו על כפתור **עוד פעולות** לצדו ובחרו **להציג ב-Finder**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="השתמשו בפעולות נוספות על קובץ ה-ZIP" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}

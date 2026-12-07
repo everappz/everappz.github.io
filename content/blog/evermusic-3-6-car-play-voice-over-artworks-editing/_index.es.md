@@ -35,7 +35,7 @@ Evermusic ahora funciona con Apple CarPlay. Accede a tus listas de reproducción
 Evermusic 3.6 incluye soporte completo de VoiceOver para usuarios con discapacidad visual:
 
 - Todos los elementos de la interfaz tienen etiquetas descriptivas y sugerencias de accesibilidad
-- El modo **Interfaz de usuario simple** en **Ajustes > Accesibilidad** elimina el desorden visual
+- El **Modo de texto** en **Ajustes > Accesibilidad** elimina el desorden visual
 - Navegación fluida en toda la aplicación
 
 Esto convierte a Evermusic en uno de los pocos reproductores de música de terceros con soporte exhaustivo de VoiceOver en iOS.
@@ -54,7 +54,7 @@ Evermusic guarda tu posición de escucha automáticamente. Cuando vuelves a abri
 - Tu **cola**, **pista actual** y **posición de reproducción** se restauran
 - Ideal para audiolibros y podcasts
 
-Actívalo en: **Ajustes > Reproductor de audio > General > Guardar estado del reproductor de audio**
+Actívalo en: **Ajustes > Reproductor de audio > General > Guardar cola de reproducción** para restaurar tu cola y la pista actual, y **Guardar posición de reproducción** para recordar la posición de reproducción en cada archivo
 
 ## Edición de carátulas y etiquetas
 
@@ -91,5 +91,5 @@ Sí. Evermusic incluye un editor de etiquetas integrado que funciona con archivo
 {{% /ls-details %}}
 
 {{% ls-details title="¿Recuerda Evermusic dónde dejé de escuchar?" closed="true" %}}
-Sí. Cuando "Guardar estado del reproductor de audio" está activado, Evermusic restaura tu cola, pista actual y posición exacta de reproducción cuando vuelves a abrir la aplicación.
+Sí. Cuando "Guardar cola de reproducción" está activado, Evermusic restaura tu cola y la pista actual cuando vuelves a abrir la aplicación. Activa también "Guardar posición de reproducción" para reanudar cada archivo en la posición exacta donde lo dejaste.
 {{% /ls-details %}}

@@ -15,9 +15,9 @@ Everdisk bukan sekadar pemacu tanpa wayar - ia juga merupakan klien untuk perant
 Tab Peranti mempunyai dua bahagian:
 
 - **Sambungan** - pelayan yang telah anda simpan.
-- **Peranti yang tersedia** - pelayan yang ditemui Everdisk secara automatik pada rangkaian tempatan anda.
+- **Peranti Tersedia** - pelayan yang ditemui Everdisk secara automatik pada rangkaian tempatan anda.
 
-Untuk menyambung ke sesuatu yang telah pun ditemui Everdisk, cuma ketik ia dalam **Peranti yang tersedia**. Untuk menambah pelayan secara manual, ketik butang **tambah (+)** atau **Sambungan Baharu**.
+Untuk menyambung ke sesuatu yang telah pun ditemui Everdisk, cuma ketik ia dalam **Peranti Tersedia**. Untuk menambah pelayan secara manual, ketik butang **tambah (+)** atau **Sambungan Baharu**.
 
 ## Tambah sambungan baharu
 
@@ -27,7 +27,7 @@ Ketik **Sambungan Baharu** dan pilih jenis pelayan yang ingin anda capai:
 - **WebDAV** - sambung ke pelayan fail, pemacu storan rangkaian, dan pemacu awan yang menyokong WebDAV. Baca dan tulis apabila pelayan membenarkannya.
 - **FTP** - lazim pada penghala, pemacu storan rangkaian dan pengehosan web. Port lalai ialah 21 (990 untuk FTPS selamat); anda boleh menetapkan port tersuai dalam alamat, contohnya `ftp://host:2121`. Biarkan log masuk dan kata laluan kosong untuk akses tanpa nama.
 - **SFTP** - sambung secara selamat menerusi SSH. Port lalai ialah 22; guna port tersuai dalam alamat jika perlu, contohnya `sftp://host:2222`.
-- **SMB** - sambung ke Mac, PC Windows, pelayan Linux dan storan rangkaian (NAS) yang berkongsi folder melalui **SMB / CIFS**. Masukkan alamat seperti `smb://server-address/share-name/` (contoh: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB menambah dua medan pilihan: nama **Kumpulan kerja**, dan **Versi protokol** yang boleh anda biarkan pada **Automatik** atau paksa kepada **SMB1** atau **SMB2**. Jika fail atau folder dengan aksara khas tidak mahu dibuka, cuba tukar versi kepada **SMB1**.
+- **SMB** - sambung ke Mac, PC Windows, pelayan Linux dan storan rangkaian (NAS) yang berkongsi folder melalui **SMB / CIFS**. Masukkan alamat seperti `smb://server-address/share-name/` (contoh: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB menambah dua medan pilihan: nama **Kumpulan kerja**, dan **Versi protokol** yang boleh anda biarkan pada **Versi automatik** atau paksa kepada **SMB1** atau **SMB2**. Jika fail atau folder dengan aksara khas tidak mahu dibuka, cuba tukar versi kepada **SMB1**.
 
 > Everdisk hanya menyambung ke protokol rangkaian tempatan dan yang dialamatkan secara langsung ini. Ia tidak log masuk ke akaun awan seperti Google Drive atau Dropbox. Sesuatu pemacu awan hanya boleh dicapai jika perkhidmatan itu menawarkan alamat **WebDAV** yang boleh anda taip masuk.
 

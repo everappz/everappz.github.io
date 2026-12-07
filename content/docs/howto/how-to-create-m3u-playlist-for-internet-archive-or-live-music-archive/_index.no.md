@@ -134,7 +134,7 @@ For å spille av den nedlastede `.m3u`-filen på Apple-enheten din, bruk **Everm
 
 ### 2. Importer spillelisten
 
-Trykk på **Add Playlist**, velg deretter **Import Playlist**.
+Trykk på **pluss (+)**-knappen, velg deretter **Importer spilleliste**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Trykk på Import Playlist for å legge til den nedlastede M3U-en" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Trykk på **Open** for å bekrefte valget.
 
 Når mappen er tilkoblet, finn og velg `.m3u`-filen din.
 
-Trykk på **Done** for å bekrefte valget.
+Trykk på **Ferdig** for å bekrefte valget.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Velg M3U-spillelistefilen fra mappen" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

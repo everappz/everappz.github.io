@@ -65,7 +65,7 @@ Górny pasek narzędzi, umieszczony pod paskiem nawigacji, oferuje kilka akcji:
 - **Szukaj** — szukaj w bieżącym folderze.
 - **Kontynuuj odtwarzanie** — jeśli włączone w ustawieniach aplikacji, ta funkcja przywraca kolejkę odtwarzacza audio i ostatnią pozycję multimediów dla bieżącego folderu, umożliwiając wznowienie od miejsca, w którym skończyłeś.
 - **Odtwórz wszystko** — skanuj bieżący folder i jego podfoldery, a następnie dodaj pliki do kolejki odtwarzacza z aktualnym porządkiem sortowania.
-- **Odtwarzaj losowo** — podobnie jak Odtwórz wszystko, ale tasuje pliki przed dodaniem ich do kolejki odtwarzacza audio.
+- **Odtwarzaj wszystko losowo** — podobnie jak Odtwórz wszystko, ale tasuje pliki przed dodaniem ich do kolejki odtwarzacza audio.
 
 Możesz pokazać lub ukryć górny pasek narzędzi za pomocą gestu przeciągnięcia w dół.
 
@@ -77,9 +77,9 @@ Na ekranie Pliki lokalne znajdziesz kilka specjalnych folderów używanych przez
 
 Wszystkie pliki pobrane z usługi chmurowej pojawią się tutaj domyślnie. Możesz dostosować to zachowanie w Ustawienia → Menedżer plików → Zapisz pobrane pliki do.
 
-## Odtwarzacz Audio
+## Pamięć Podręczna Odtwarzania
 
-Jest to folder pamięci podręcznej odtwarzacza audio. Domyślnie odtwarzacz audio pobiera nadchodzące utwory z kolejki odtwarzacza, aby zastosować crossfade i zoptymalizować odtwarzanie. Możesz wyłączyć pamięć podręczną odtwarzacza audio w ustawieniach aplikacji lub po prostu usunąć ten folder z Pliki lokalne, aby zwolnić miejsce.
+Jest to folder pamięci podręcznej odtwarzacza audio. Domyślnie odtwarzacz audio pobiera nadchodzące utwory z kolejki odtwarzacza, aby zoptymalizować odtwarzanie. Możesz wyłączyć pamięć podręczną odtwarzacza audio w ustawieniach aplikacji lub po prostu usunąć ten folder z Pliki lokalne, aby zwolnić miejsce.
 
 ## iCloud
 
@@ -105,7 +105,7 @@ Pokazuje pliki znajdujące się na urządzeniu, ale w różnych aplikacjach. Mo�
   {{< ls-card title="" subtitle="Flacbox Foldery Podłączonego Urządzenia" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Możesz również połączyć folder na swoim urządzeniu i mieć szybki dostęp do jego zawartości. Użyj pozycji menu **Połącz folder** i wybierz folder na swoim urządzeniu. Dotknij **Zrobione**, a aplikacja tworzy link do tego folderu z dostępem do odczytu / zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby odłączyć folder na swoim urządzeniu, dotknij przycisku **Więcej akcji** i wybierz **Rozłączyć**.
+Możesz również połączyć folder na swoim urządzeniu i mieć szybki dostęp do jego zawartości. Użyj pozycji menu **Połącz folder** i wybierz folder na swoim urządzeniu. Dotknij **Gotowe**, a aplikacja tworzy link do tego folderu z dostępem do odczytu / zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby odłączyć folder na swoim urządzeniu, dotknij przycisku **Więcej akcji** i wybierz **Odłącz folder**.
 
 ## Importuj Pliki z Podłączonych Dysków USB Flash
 
@@ -115,7 +115,7 @@ Szczegółowe instrukcje dotyczące podłączania dysku USB flash do iPhone oraz
 
 Menu Więcej akcji dla aktualnie otwartego folderu znajduje się w prawym górnym rogu i zapewnia dostęp do różnych akcji.
 
-- **Wybrać** — przełącz do trybu wyboru plików i folderów.
+- **Wybierz** — przełącz do trybu wyboru plików i folderów.
 - **Nowy folder** — utwórz nowy folder w bieżącym folderze.
 - **Szukaj** — aktywuj funkcję wyszukiwania, aby znaleźć konkretny plik lub folder.
 - **Sortuj** — organizuj pliki według nazwy, rozmiaru, daty lub informacji metadanych.
@@ -124,17 +124,17 @@ Menu Więcej akcji dla aktualnie otwartego folderu znajduje się w prawym górny
 
 ## Tryb Wyboru
 
-Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku **Więcej akcji** **„..."** na pasku nawigacji w prawym górnym rogu i wybierając pozycję menu **Wybrać**. Wyświetla to pola wyboru obok każdego pliku. Wybierz żądane pliki, dotykając ich pól wyboru. Możesz wykonać następujące akcje na wybranych plikach:
+Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku **Więcej akcji** **„..."** na pasku nawigacji w prawym górnym rogu i wybierając pozycję menu **Wybierz**. Wyświetla to pola wyboru obok każdego pliku. Wybierz żądane pliki, dotykając ich pól wyboru. Możesz wykonać następujące akcje na wybranych plikach:
 
-- **Odtwórz następny** — dodaj wybrane pliki lub foldery na górę kolejki odtwarzacza z aktualnym porządkiem sortowania.
+- **Odtwórz jako następny** — dodaj wybrane pliki lub foldery na górę kolejki odtwarzacza z aktualnym porządkiem sortowania.
 - **Odtwórz później** — dodaj wybrane pliki lub foldery na dół kolejki odtwarzacza z aktualnym porządkiem sortowania.
-- **Dodaj do biblioteki muzycznej** — dołącz wybrane pliki lub foldery do biblioteki muzycznej.
+- **Dodaj do biblioteki** — dołącz wybrane pliki lub foldery do biblioteki muzycznej.
 - **Dodaj do playlisty** — dodaj wybrane pliki lub foldery do playlisty.
 - **Kopiuj** — utwórz kopię wybranego pliku lub folderu.
 - **Prześlij** — prześlij wybrany plik lub folder do zdalnego magazynu.
 - **Przenieś** — przenieś wybrany plik lub folder do innej lokalizacji na urządzeniu.
 - **Zmień nazwę** — zmień nazwę wybranego pliku lub folderu.
-- **Usunąć** — usuń wybrany plik lub folder z urządzenia. **Ta akcja jest nieodwracalna.**
+- **Usuń** — usuń wybrany plik lub folder z urządzenia. **Ta akcja jest nieodwracalna.**
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Tryb Wyboru Plików Lokalnych" image="/docs/guide/flacbox/img/local-files-selection-mode.webp" >}}
@@ -145,12 +145,12 @@ Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku
 Dla każdego pliku lub folderu w aplikacji dostępnych jest kilka akcji, dostępnych przez dotknięcie przycisku **Więcej** **„..."**. Jeśli nie widzisz wszystkich akcji, przewiń w dół, aby je wyświetlić:
 
 - **Odtwórz wszystko** — zastąp kolejkę odtwarzacza elementami z wybranego folderu.
-- **Odtwórz następny** — dodaj plik lub folder na górę kolejki odtwarzacza.
+- **Odtwórz jako następny** — dodaj plik lub folder na górę kolejki odtwarzacza.
 - **Odtwórz później** — dodaj plik lub folder na dół kolejki odtwarzacza.
-- **Dodaj do biblioteki muzycznej** — dołącz wybrane pliki lub foldery do biblioteki muzycznej.
+- **Dodaj do biblioteki** — dołącz wybrane pliki lub foldery do biblioteki muzycznej.
 - **Dodaj do playlisty** — dodaj plik lub folder do playlisty. Jeśli tworzysz playlistę z folderu, nazwa playlisty zostanie automatycznie przypisana.
 - **Dodaj do Ulubionych** — oznacz wybrane pliki lub foldery jako ulubione.
-- **Edytować tagi audio** — otwórz wbudowany edytor tagów, aby zmienić tagi audio dla wybranego pliku.
+- **Edytuj tagi audio** — otwórz wbudowany edytor tagów, aby zmienić tagi audio dla wybranego pliku.
 - **Zmień nazwę** — zmień nazwę wybranego pliku lub folderu.
 - **Przenieś** — przenieś wybrany plik lub folder do innej lokalizacji na urządzeniu.
 - **Kopiuj** — utwórz kopię wybranego pliku lub folderu.
@@ -158,7 +158,7 @@ Dla każdego pliku lub folderu w aplikacji dostępnych jest kilka akcji, dostęp
 - **Dodaj do archiwum** — spakuj plik lub folder do jednego pliku ZIP (funkcja Premium).
 - **Pokaż w Finderze** — dla plików zaimportowanych z Maca ta akcja otwiera katalog w Finderze zawierający plik.
 - **Otwórz w** — wyeksportuj plik do innej aplikacji.
-- **Usunąć** — usuń plik lub folder z urządzenia. **Ta akcja jest nieodwracalna** i nie można przywrócić usuniętych plików.
+- **Usuń** — usuń plik lub folder z urządzenia. **Ta akcja jest nieodwracalna** i nie można przywrócić usuniętych plików.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Więcej Akcji dla Pliku Lokalnego" image="/docs/guide/flacbox/img/local-files-more-actions-for-file.webp" >}}
@@ -170,7 +170,7 @@ Tryb offline to przydatna funkcja, która pozwala uzyskać dostęp do ulubionej 
 
 Co jeszcze wygodniejsze, gdy dodajesz nowe pliki do zdalnego serwera w folderze oznaczonym do użytku offline, te nowe elementy są również automatycznie pobierane na urządzenie. Dzięki temu masz najnowszą muzykę gotową do odtwarzania offline — idealne do podróży, lotów lub przemieszczania się między sieciami Wi-Fi.
 
-Jeśli kiedykolwiek będziesz musiał ręcznie zsynchronizować folder offline z usługi chmurowej, oto jak to zrobić: po prostu dotknij trzech kropek w prawym górnym rogu aplikacji i wybierz **Synchronizować**. Spowoduje to aktualizację kolekcji offline z najnowszymi utworami z usługi chmurowej w razie potrzeby.
+Jeśli kiedykolwiek będziesz musiał ręcznie zsynchronizować folder offline z usługi chmurowej, oto jak to zrobić: po prostu dotknij trzech kropek w prawym górnym rogu aplikacji i wybierz **Synchronizuj**. Spowoduje to aktualizację kolekcji offline z najnowszymi utworami z usługi chmurowej w razie potrzeby.
 
 Dla tych, którzy lubią dostosowywać swoje doświadczenie, możesz dostosować ustawienia limitu czasu synchronizacji w ustawieniach aplikacji do własnych preferencji. Masz pełną kontrolę nad tym, kiedy i jak aktualizowana jest kolekcja offline.
 
@@ -181,5 +181,5 @@ Szczegółowe instrukcje dotyczące odtwarzania muzyki offline w Flacbox — w t
 Otwierając ustawienia aplikacji i przechodząc do Personalizacja → Styl ekranu plików lokalnych, możesz skonfigurować prezentację Pliki lokalne. 
 Dostępne opcje to:
 
-- **Zwykłe menu** — pokazuje foldery bezpośrednio w katalogu Dokumenty aplikacji.
-- **Pogrupowane menu** — pokazuje zawartość ekranu pogrupowaną według kategorii (Szybki dostęp, Specjalne foldery, Pliki w tej aplikacji, Pliki na tym urządzeniu itd.) dla bardziej uporządkowanego przeglądu.
+- **Proste menu** — pokazuje foldery bezpośrednio w katalogu Dokumenty aplikacji.
+- **Menu grupowane** — pokazuje zawartość ekranu pogrupowaną według kategorii (Szybki dostęp, Specjalne foldery, Pliki w tej aplikacji, Pliki na tym urządzeniu itd.) dla bardziej uporządkowanego przeglądu.

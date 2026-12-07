@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-De **Taggeditor** is het hoofdscherm van de Evertag-app waar je audiobestandmetadata kunt bekijken en bewerken. Open dit scherm door op een bestand te tikken in het gedeelte **Lokale bestanden** of vanuit een verbonden **cloudopslag**-account.
+De **Taggeditor** is het hoofdscherm van de Evertag-app waar je audiobestandmetadata kunt bekijken en bewerken. Op iPhone is dit het tabblad **Editor**. Open dit scherm door op een bestand te tikken in het tabblad **Bestanden** of vanuit een verbonden **cloudopslag**-account.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Taggeditor Scherm" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -27,7 +27,7 @@ Evertag biedt twee bewerkingsmodi:
 
 - **Batchmodus**  
   - Bewerk meerdere bestanden tegelijk en pas gedeelde metadata toe.  
-  - Om te activeren, scrol naar beneden en tik op **Bestanden tegelijkertijd bewerken**.
+  - Om te activeren, scrol naar beneden en tik op **Bestanden gelijktijdig bewerken**.
 
 ## Enkelvoudige bestandsmodus
 
@@ -35,7 +35,7 @@ Standaard opent de app de taggeditor in de enkelvoudige bestandsmodus met alleen
 
 **Tracktitel, Ondertitel, Albumartiest, Album, Artiest, Componist, Uitvoerder, Genre, Commentaar, Beats per minuut, Podcast, Compilatie, Schijfnummer, Tracknummer, Tracktotaal, Beoordeling, Jaar**
 
-Om toegang te krijgen tot alle beschikbare tags, scrol naar de onderkant van het scherm en tik op de optie **Uitgebreide tags weergeven**. Dit schakelt de editor over naar de uitgebreide modus, waarmee je meer dan **120 metadatavelden** kunt bewerken, inclusief **MusicBrainz-tags**, **songteksten**, **adviesbeoordelingen**, replay-gain-waarden, sorteerorders, podcast-metadata en meer. Gebruik **Instellingen → Audio-taggeditor → Knoppen op het hoofdscherm** om Uitgebreide tags weergeven permanent in te schakelen.
+Om toegang te krijgen tot alle beschikbare tags, scrol naar de onderkant van het scherm en tik op de optie **Uitgebreide tags tonen**. Dit schakelt de editor over naar de uitgebreide modus, waarmee je meer dan **120 metadatavelden** kunt bewerken, inclusief **MusicBrainz-tags**, **songteksten**, **adviesbeoordelingen**, replay-gain-waarden, sorteerorders, podcast-metadata en meer. Gebruik **Instellingen → Editor voor audiotags → Knoppen op het hoofdscherm** om Uitgebreide tags tonen permanent in te schakelen.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Onderste actiepaneel" image="/docs/guide/evertag/img/tag-editor-bottom-actions.webp" >}}
@@ -47,10 +47,10 @@ Je kunt op twee manieren batchbewerking starten:
 
 1. **Vanuit Bestandsbeheerder**  
    - Tik op **Meer acties** (•••) rechtsboven.  
-   - Tik op **Selecteren**, kies meerdere bestanden en tik vervolgens op **Audio-tags bewerken**.
+   - Tik op **Selecteren**, kies meerdere bestanden en tik vervolgens op **Audiotags bewerken**.
 
 2. **Vanuit Taggeditor**  
-   - Open een bestand, scrol naar beneden en tik op **Bestanden tegelijkertijd bewerken** om alle bestanden uit dezelfde map te laden.
+   - Open een bestand, scrol naar beneden en tik op **Bestanden gelijktijdig bewerken** om alle bestanden uit dezelfde map te laden.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Batchbewerkingsmodus" image="/docs/guide/evertag/img/tag-editor-batch-editing.webp" >}}
@@ -145,7 +145,7 @@ Extra bewerkingsopties zijn beschikbaar via de werkbalk onder de artworkweergave
 Deze actie activeert de slimme tagzoekmotor, die volledige metadata voor je audiobestand vindt en invult op basis van de bestaande informatie.  
 De app gebruikt de MusicBrainz-database — een van de meest uitgebreide tagdatabases — met meer dan **50 miljoen** nummers.
 
-### Albumhoes zoeken
+### Albumhoezen zoeken
 
 Gebruik metadata om het juiste albumartwork te zoeken op het web.  
 
@@ -165,13 +165,13 @@ Je kunt aanpassen hoe omslagafbeeldingen worden geschaald in de app-instellingen
 
 ### Albumartwork opslaan
 
-Deze actie slaat het huidige albumartwork op in de map **Documenten**, zodat je het later opnieuw kunt gebruiken.
+Deze actie slaat het huidige albumartwork op als afbeeldingsbestand in een map die je selecteert, zodat je het later opnieuw kunt gebruiken.
 
 ### Codering normaliseren
 
 Deze actie normaliseert de tekstcodering van alle tags in de metadata van het audiobestand. Dit is vooral handig als je overschakelt van een Windows-pc, waar bestanden mogelijk andere coderingen gebruiken die op een Mac als onleesbare of verminkte tekens verschijnen.
 
-### Handmatig zoeken naar tags
+### Handmatig zoeken naar audiotags
 
 Zoek handmatig naar albummetadata met behulp van de MusicBrainz-database.  
 
@@ -193,7 +193,7 @@ Zoek handmatig naar albummetadata met behulp van de MusicBrainz-database.
   {{< ls-card title="" subtitle="Audiotags selecteren" image="/docs/guide/evertag/img/select-audio-tags.webp" >}}
 {{< /cards >}}
 
-Tik op **Voltooid** om de geselecteerde metadata op je nummer toe te passen.
+Tik op **Gereed** om de geselecteerde metadata op je nummer toe te passen.
 
 ### Audiotags verwijderen
 
@@ -201,7 +201,7 @@ Wis alle metadatavelden voor een bestand. Handig bij het opnieuw beginnen. Tik o
 
 ## Taggeditor-instellingen
 
-Navigeer naar **Instellingen → Audio-taggeditor** om het gedrag aan te passen.
+Navigeer naar **Instellingen → Editor voor audiotags** om het gedrag aan te passen.
 
 ### Albumhoes schalen
 
@@ -210,26 +210,26 @@ Selecteer hoe albumhoezen worden geschaald wanneer ze worden opgeslagen in audio
 ### Opties voor het opslaan van tags
 
 - **ID3v2.4** — Wanneer ingeschakeld, slaat de app tags op in het ID3v2.4-formaat indien mogelijk. Schakel uit om terug te vallen op het breder ondersteunde ID3v2.3 als je audiotags niet correct worden weergegeven op oudere spelers of apparaten.
-- **Dubbele tags** — Wanneer ingeschakeld worden veelgebruikte metadatavelden gedupliceerd in beide tagsecties van het bestand. Dit verbetert de compatibiliteit met oudere audiospelers, maar is in de meeste gevallen niet vereist.
+- **Tags dupliceren** — Wanneer ingeschakeld worden veelgebruikte metadatavelden gedupliceerd in beide tagsecties van het bestand. Dit verbetert de compatibiliteit met oudere audiospelers, maar is in de meeste gevallen niet vereist.
 
-### Opties voor het bijwerken van cloudbestand-metadata
+### Online bestanden bijwerken
 
 Je kunt bepalen hoe de app metadata bijwerkt voor audiobestanden die zijn opgeslagen in cloudservices:
 
-- **Bevestigingsbericht tonen**  
+- **Bevestigingsbericht weergeven**  
   Vraag voordat je metadatawijzigingen toepast op cloudbestanden.
 
-- **Bestandsmetadata automatisch bijwerken**  
+- **Automatisch metadata van bestand bijwerken**  
   Sla metadatawijzigingen automatisch op in het cloudbestand na het bewerken.
 
-- **Bestandsmetadata niet bijwerken**  
+- **Metadata van bestand niet bijwerken**  
   Sla het bijwerken van cloudbestanden over — wijzigingen worden alleen lokaal toegepast.
 
 ### Online bestanden bewerken
 
 Kies wat er gebeurt met lokaal gedownloade kopieën van cloudbestanden na het bewerken:
 
-- **Gedownload bestand altijd verwijderen**  
+- **Altijd gedownloade bestanden verwijderen**  
   Verwijder de lokale kopie na het opslaan van wijzigingen.
 
 - **Gedownload bestand niet verwijderen**  
@@ -237,4 +237,4 @@ Kies wat er gebeurt met lokaal gedownloade kopieën van cloudbestanden na het be
 
 ### Knoppen op het hoofdscherm
 
-Pas aan welke acties verschijnen op het hoofdscherm van de taggeditor (Automatisch audiotags zoeken, Handmatig audiotags zoeken, Albumafbeelding zoeken, Albumafbeelding opslaan, Codering normaliseren, Audiotags verwijderen). Je kunt ook **Uitgebreide tags weergeven** en **Bestanden tegelijkertijd bewerken** instellen zodat de editor altijd opent in je gewenste modus.
+Pas aan welke acties verschijnen op het hoofdscherm van de taggeditor (Automatisch audiotags zoeken, Handmatig audiotags zoeken, Albumafbeelding zoeken, Albumafbeelding opslaan, Codering normaliseren, Audiotags verwijderen). Je kunt ook **Uitgebreide tags tonen** en **Bestanden gelijktijdig bewerken** instellen zodat de editor altijd opent in je gewenste modus.

@@ -8,7 +8,7 @@ keywords: ["Evermusic", "çevrimdışı müzik çalar", "iOS ses çalar", "bulut
 tags: ["Evermusic", "çevrimdışı oynatma", "bulut müzik", "MP3 çalar", "iPhone uygulamaları", "ses akışı", "müzik yönetimi", "Mac uygulamaları", "medya oynatıcı"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id885367198?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "885367198"
-features: "Çevrimdışı müzik oynatma, Bulut akışı (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Ön ayarlı ses ekolayzeri, Crossfade ve boşluksuz oynatma, M3U çalma listesi içe/dışa aktarma, Şarkı sözü görüntüleyici, Ses yer imleri, Apple CarPlay, AirPlay ve Chromecast, SMB/WebDAV/DLNA desteği, USB flash sürücü oynatma, Last.fm Scrobbling"
+features: "Çevrimdışı müzik oynatma, Bulut akışı (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Ön ayarlı ses ekolayzırı, Crossfade ve boşluksuz oynatma, M3U çalma listesi içe/dışa aktarma, Şarkı sözü görüntüleyici, Ses yer imleri, Apple CarPlay, AirPlay ve Chromecast, SMB/WebDAV/DLNA desteği, USB flash sürücü oynatma, Last.fm Scrobbling"
 screenshots:
   - "https://everappz.com/products/evermusic/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/evermusic/screenshots/2048x2732/4.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evermusic, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için ücretsiz bir çevrimdışı müzik çaları. Dünya genelinde 11 milyondan fazla indirme ve App Store'da 18.000'den fazla değerlendirmeden 4,6 yıldız puanıyla Evermusic, iOS'ta en popüler üçüncü taraf müzik çalarlardan biridir. Uygulama, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud ve Yandex.Disk dahil 30'dan fazla bulut depolama hizmetine bağlanarak kullanıcıların kişisel müzik kitaplıklarını doğrudan buluttan aktarmalarına veya çevrimdışı dinleme için parçaları indirmelerine olanak tanır. Evermusic, MP3, FLAC, AAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE ve DSD dahil geniş bir ses formatı yelpazesini destekler. Temel özellikler arasında hazır ayarlarla 10 bantlı ses ekolayzeri, geçişli ve kesintisiz çalma, M3U çalma listesi içe ve dışa aktarma, şarkı sözü görüntüleme, ses yer imleri, Apple CarPlay entegrasyonu, AirPlay ve Chromecast aktarımı ile Last.fm scrobbling bulunur. Uygulama ayrıca SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını ve Lightning veya USB-C adaptörleriyle USB flash sürücüden çalmayı destekler. Evermusic, App Store'da ücretsiz olarak indirilebilir ve aylık $4.99 abonelik, yıllık $19.99 abonelik veya $59.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır. Uygulama ilk olarak 2014 yılında yayımlanmış olup düzenli güncellemelerle aktif olarak bakımı yapılmaktadır.
+Evermusic, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhone ve Mac için ücretsiz bir çevrimdışı müzik çaları. Dünya genelinde 11 milyondan fazla indirme ve App Store'da 18.000'den fazla değerlendirmeden 4,6 yıldız puanıyla Evermusic, iOS'ta en popüler üçüncü taraf müzik çalarlardan biridir. Uygulama, iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud ve Yandex.Disk dahil 30'dan fazla bulut depolama hizmetine bağlanarak kullanıcıların kişisel müzik kitaplıklarını doğrudan buluttan aktarmalarına veya çevrimdışı dinleme için parçaları indirmelerine olanak tanır. Evermusic, MP3, FLAC, AAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE ve DSD dahil geniş bir ses formatı yelpazesini destekler. Temel özellikler arasında hazır ayarlarla 10 bantlı ses ekolayzırı, geçişli ve kesintisiz çalma, M3U çalma listesi içe ve dışa aktarma, şarkı sözü görüntüleme, ses yer imleri, Apple CarPlay entegrasyonu, AirPlay ve Chromecast aktarımı ile Last.fm scrobbling bulunur. Uygulama ayrıca SMB, WebDAV ve DLNA protokolleri aracılığıyla yerel ağ aktarımını ve Lightning veya USB-C adaptörleriyle USB flash sürücüden çalmayı destekler. Evermusic, App Store'da ücretsiz olarak indirilebilir ve aylık $4.99 abonelik, yıllık $19.99 abonelik veya $59.99 tek seferlik ömür boyu satın alma seçenekleriyle isteğe bağlı uygulama içi satın alma sunmaktadır. Uygulama ilk olarak 2014 yılında yayımlanmış olup düzenli güncellemelerle aktif olarak bakımı yapılmaktadır.
 {{% /ls-sr-only %}}
 
 
@@ -105,7 +105,7 @@ Evermusic, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhon
 
   {{< ls-glass-feature-card
     title="Profesyonel Ses Motoru"
-    subtitle="Parçalar arasında gerçek boşluksuz oynatma ve akıcı crossfade geçişlerinin keyfini çıkarın. Sesinizi 10 bantlı ekolayzer, özel ön ayarlar ve preamp kazancı, ayarlanabilir oynatma hızı ve perde ile şekillendirin; ayrıca reverb, echo, chorus, flanger, bas güçlendirme, crossfeed ve ses seviyesi normalleştirme gibi eksiksiz bir stüdyo efektleri paketinden yararlanın."
+    subtitle="Parçalar arasında gerçek boşluksuz oynatma ve akıcı crossfade geçişlerinin keyfini çıkarın. Sesinizi 10 bantlı ekolayzır, özel ön ayarlar ve ön amplifikatör kazancı, ayarlanabilir oynatma hızı ve perde ile şekillendirin; ayrıca reverb, echo, chorus, flanger, bas güçlendirme, crossfeed ve ses seviyesi normalleştirme gibi eksiksiz bir stüdyo efektleri paketinden yararlanın."
     icon="adjustments"
     style="background: radial-gradient(ellipse at 50% 80%, rgba(192,38,211,0.15), hsla(0,0%,100%,0));"
   >}}
@@ -136,10 +136,10 @@ Evermusic, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhon
   {{< ls-design-feature-card 
     icon="adjustments"
     image="/products/evermusic/screenshots/2048x2732/3.png" 
-    title="Ses Ekolayzeri" 
+    title="Ses Ekolayzırı" 
     method="Fill"
     options="515x200 q90 webp"
-    subtitle="iPod tarzı ses ekolayzeri, özelleştirilebilir ön ayarlar ve en iyi dinleme deneyimi için preamp kazancı ile sesinizi ince ayarlayın." 
+    subtitle="iPod tarzı ses ekolayzırı, özelleştirilebilir ön ayarlar ve en iyi dinleme deneyimi için ön amplifikatör kazancı ile sesinizi ince ayarlayın." 
   >}}
 
   {{< ls-design-feature-card 
@@ -213,7 +213,7 @@ Evermusic, İspanyol yazılım şirketi Everappz tarafından geliştirilen iPhon
 
   {{< ls-feature-card title="Çevrimdışı Müzik" subtitle="Favori şarkılarınızı, albümlerinizi ve sanatçılarınızı indirerek istediğiniz zaman çevrimdışı dinleyin. Son çalınan parçaları çevrimdışı dinleme için otomatik olarak kaydetmek üzere ses çalar önbelleğini etkinleştirin." icon="download" >}}
 
-  {{< ls-feature-card title="Ses Ekolayzeri" subtitle="Popüler müzik türleri için hazır ön ayarların yanı sıra her parçayı tam istediğiniz gibi ince ayarlamak ve güçlendirmek için manuel kontroller sunan yerleşik ekolayzer ile sesinizi şekillendirin." icon="adjustments" >}}
+  {{< ls-feature-card title="Ses Ekolayzırı" subtitle="Popüler müzik türleri için hazır ön ayarların yanı sıra her parçayı tam istediğiniz gibi ince ayarlamak ve güçlendirmek için manuel kontroller sunan yerleşik ekolayzır ile sesinizi şekillendirin." icon="adjustments" >}}
 
   {{< ls-feature-card title="Boşluksuz Oynatma" subtitle="Şarkılar arasında hiç duraklama olmadan akıcı, kesintisiz oynatmanın keyfini çıkarın; canlı kayıtlar, konsept albümler, DJ mikleri ve klasik müzik için baştan sona idealdir." icon="volume-up" >}}
 
@@ -391,7 +391,7 @@ Ayrıca uygulamadaki bağlı bulut hesaplarının bağlantısını kesebilirsini
 
 {{% ls-details title="Ekolayziri nasıl kullanabilirim?" closed="true" %}}
 - Ses Çalar Ekranını açın.<br>
-- Ekranın altındaki "Ekolayzir" simgesine dokunun.<br>
+- Ekranın altındaki "Ses ekolayzırı" simgesine dokunun.<br>
 - Ekolayziri etkinleştirmek için ekolayzir ekranının sağ üst köşesindeki aç/kapa kontrolüne dokunun.<br>
 - Mevcut ön ayarlardan birini seçin (rock, pop, dance, disco..) veya kendi ön ayarınızı oluşturmak için ekolayzir kaydırıcılarını değiştirin.<br><br>
 
@@ -416,10 +416,10 @@ Tam eğitim burada mevcuttur:<br>
  • Uygulama sürekli olarak değişiklikleri tarar. Çevrimiçi klasöre eklenen yeni dosyalar otomatik olarak indirilecektir.<br><br>
 
 - Tarama Zaman Aşımını Yapılandırın:<br>
- • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Zaman aralığı"na gidin.<br><br>
+ • Tarama sıklığını ayarlamak için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler için senkronizasyon aralığı"na gidin.<br><br>
 
 - Manuel Senkronizasyon:<br>
- • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize çevrimdışı klasörler"e gidin.<br>
+ • Manuel olarak senkronize etmek için "Ayarlar" > "Dosya yöneticisi" > "Çevrimdışı klasörler" > "Senkronize edilen çevrimdışı klasörler"e gidin.<br>
  • "Daha fazla eylem"e dokunun ve "Senkronizasyonu başlat"ı seçin.<br><br>
 
 [Daha fazla bilgi](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -427,7 +427,7 @@ Tam eğitim burada mevcuttur:<br>
 
 {{% ls-details title="iPhone'da yerel olarak indirilen müzik nasıl çalınır?" closed="true" %}}
 Uygulamayı yükledikten sonra "Yerel Dosyalar" ekranını açın ve "Bu iPhone'daki Dosyalar" bölümüne gidin.<br>
-Birkaç ses dosyası seçmeniz gerekiyorsa "Dosya aç..."ı, bir müzik klasörü seçmek istiyorsanız "Klasör aç..."ı seçin.<br>
+Birkaç ses dosyası seçmeniz gerekiyorsa "Dosyaları aç..." seçeneğini, bir müzik klasörü seçmek istiyorsanız "Bir klasör aç..." seçeneğini seçin.<br>
 Uygulama klasörün içeriğini tarar ve bulunan tüm ses dosyaları seçilir.<br>
 Müzik klasörünüze gidin, seçiminizi onaylamak için "Aç"a dokunun ve dosyalar çalar kuyruğuna eklenir.<br>
 Bu dosyalar uygulama paketine kopyalanmadan doğrudan seçilen konumdan çalınır.<br><br>
@@ -441,15 +441,15 @@ Sağ üst köşedeki daha fazla eylem düğmesine (üç nokta) dokunun ve "Klas�
 Klasörünüz "Favori Dosyalar"a eklenecek ve müziğinize hızlı erişim sağlayacaktır.<br><br>
 
 **Yerel Dosyaları Müzik Kitaplığına İçe Aktarma**<br>
-Yerel dosyalarınızı müzik kitaplığınız içinde düzenlemeyi tercih ediyorsanız, "Müzik Kitaplığı" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+" (Müzik Ekle) seçin.<br>
-"Yerel Dosyalar" menü öğesini seçin, "Bu iPhone'daki Dosyalar" bölümüne gidin ve "Dosya Aç..."a dokunun.<br>
+Yerel dosyalarınızı müzik kitaplığınız içinde düzenlemeyi tercih ediyorsanız, "Kütüphane" ekranını açın, sağ üst köşedeki üç nokta düğmesine dokunun ve "+" (Müzik Ekle) seçin.<br>
+"Yerel Dosyalar" menü öğesini seçin, "Bu iPhone'daki Dosyalar" bölümüne gidin ve "Dosyaları aç..." seçeneğine dokunun.<br>
 Eklemek istediğiniz dosyaları seçin ve onaylamak için "Aç"a dokunun.<br>
 Uygulama seçilen dosyaları tarayacak ve bunları sanatçı, albüm ve tür gibi meta verilere göre düzenleyerek müzik kitaplığınıza ekleyecektir.<br><br>
 
 **Yerel Dosyaları Çalma Listesine Ekleme**<br>
 Yerel dosyaları çalma listesine eklemek için "Çalma Listeleri" ekranını açın ve sağ üst köşedeki daha fazla düğmesine dokunun.<br>
 "+" (Yeni Çalma Listesi) seçin, yeni çalma listeniz için bir ad girin ve sonraki ekranda "Yerel Dosyalar" seçeneğini belirleyin.<br>
-"Bu iPhone'daki Dosyalar" bölümüne gidin ve "Dosya Aç..."a dokunun.<br>
+"Bu iPhone'daki Dosyalar" bölümüne gidin ve "Dosyaları aç..." seçeneğine dokunun.<br>
 Eklemek istediğiniz ses dosyalarını seçin ve onaylamak için "Aç"a dokunun.<br>
 Dosyalar çalma listenize eklenir ve daha fazla düğmesini kullanarak şarkı sırasını değiştirebilir ve diğer işlemleri yapabilirsiniz.<br><br>
 
@@ -459,9 +459,9 @@ Bu basit adımlarla iPhone ve Mac'inizin en sevdiğiniz yerel müzik koleksiyonu
 {{% /ls-details %}}
 
 {{% ls-details title="Bir çalma listesine kaldığım yerden nasıl devam edebilirim?" closed="true" %}}
-Önce Ayarlar > Ses Çalar > Genel'de "Ses Çalar Durumunu Kaydet"in etkin olduğundan emin olun.<br>
-Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem göreceksiniz: "Ara", "Oynatmaya Devam Et", "Tümünü Çal" ve "Tümünü Karıştır".<br>
-Çalma listesine son kaydedilen durumdan ve medya konumundan devam etmek için "Oynatmaya Devam Et"e dokunun.<br>
+Önce Ayarlar > Ses oynatıcı > Genel'de "Oynatma kuyruğunu kaydet" ve "Oynatma konumunu kaydet" seçeneklerinin etkin olduğundan emin olun.<br>
+Başka bir çalma listesine geçip geri döndüğünüzde, albüm kapağının altındaki üst araç çubuğunda dört eylem göreceksiniz: "Ara", "Oynatmaya devam et", "Tümünü Oynat" ve "Tümünü karıştır".<br>
+Çalma listesine son kaydedilen durumdan ve medya konumundan devam etmek için "Oynatmaya devam et"e dokunun.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'te şarkı sözleri nasıl görüntülenir?" closed="true" %}}
@@ -469,7 +469,7 @@ Evermusic uygulamasında parçalar için gömülü şarkı sözlerini şu adıml
 1. Bir ses dosyasına dokunarak oynatmaya başlayın.<br>
 2. Tam ekran ses çaları açın.<br>
 3. Daha fazla eylem menüsünü görmek için sağ üst köşedeki "Daha Fazla Eylem" düğmesine dokunun.<br>
-4. "Yorumları Görüntüle" menü öğesini seçin.<br>
+4. "Şarkı Sözleri" menü öğesini seçin.<br>
 5. Parça yorumları ekranında, sağa kaydırarak değiştirebileceğiniz üç mod vardır: "Yorumlar", "Gömülü Şarkı Sözleri" ve "LRC Dosyası".<br><br>
 
 **Modlar**:<br>
@@ -483,10 +483,10 @@ Evermusic uygulamasında parçalar için gömülü şarkı sözlerini şu adıml
 {{% ls-details title="Bilgisayarımdan Evermusic'e müzik nasıl aktarılır?" closed="true" %}}
 Bilgisayarınızı veya kişisel NAS'ınızı SMB, WebDAV veya DLNA protokolleri kullanarak bağlayabilirsiniz. Alternatif olarak müzik aktarmak için iTunes Dosya Paylaşımı'nı kullanabilirsiniz.<br><br>
 
-Bilgisayarı **SMB** protokolü kullanarak bağlamak için "Bulut hizmeti bağla" → SMB'ye dokunun.<br>
+Bilgisayarı **SMB** protokolü kullanarak bağlamak için "Bulut depolama hizmeti bağla" → SMB'ye dokunun.<br>
 URL alanına bilgisayar IP adresi ve paylaşılan klasör adını smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı formatında girin,<br>
 kullanıcı adı ve şifreyi girin ve "Bitti"ye dokunun.<br>
-Bağlantınız başarılı olursa, bağlı depolamayı "Bulut hizmetleri" bölümünde göreceksiniz.<br><br>
+Bağlantınız başarılı olursa, bağlı depolamayı "Bulut depolama" bölümünde göreceksiniz.<br><br>
 
 Tam eğitim burada mevcuttur:<br>
 [SMB protokolü kullanarak bilgisayardan iPhone'a dosya aktarın](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -533,7 +533,7 @@ Bir ağ hesabı ekledikten sonra buluttan müzik indirebilirsiniz.<br><br>
 **Sanatçı/Çalma Listesi/Albüm/Tür için çevrimdışı modu etkinleştirmek için**<br>
 – Sanatçılar/Albümler/Çalma Listeleri/Tür Ekranını açın<br>
 – "Çevrimdışı mod" onay kutusuna dokunun<br>
-– Çevrimdışı Sanatçı/Albüm/Çalma Listesi/Tür, müzik kitaplığının "Çevrimdışı müzik" bölümünde görünecektir<br><br>
+– Çevrimdışı Sanatçı/Albüm/Çalma Listesi/Tür, kütüphanenin "Yerel dosyalar" bölümünde görünecektir<br><br>
 
 Çevrimdışı mod hakkında daha ayrıntılı talimat burada mevcuttur:<br>
 [Evermusic & Flacbox'ta Çevrimdışı Müzik Çalın: Buluttan Yerel Dosyalara İndirin ve Senkronize Edin](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -545,7 +545,7 @@ Başka bir seçenek de Youtube'dan müzik indirip burada açıklandığı gibi E
 {{% ls-details title="Evermusic Apple CarPlay'i destekliyor mu?" closed="true" %}}
 Evet, **Evermusic Apple CarPlay'i tam olarak destekler**. Müzik kitaplığınıza göz atabilir, yerel veya çevrimdışı dosyaları çalabilir, bulut depolamaya bağlanabilir ve aracınızın bilgi-eğlence ekranından doğrudan oynatmayı kontrol edebilirsiniz.
 
-CarPlay arayüzü **Kitaplık**, **Bağlantılar**, **Yerel Dosyalar** ve **Ayarlar** için özel sekmeler içerir ve yolda müziğiniz üzerinde tam kontrol sağlar. Oynatma kontrolleri, karıştırma, tekrarlama ve kuyruk yönetimi de mevcuttur.
+CarPlay arayüzü **Kütüphane**, **Bağlantılar**, **Yerel Dosyalar** ve **Ayarlar** için özel sekmeler içerir ve yolda müziğiniz üzerinde tam kontrol sağlar. Oynatma kontrolleri, karıştırma, tekrarlama ve kuyruk yönetimi de mevcuttur.
 
 CarPlay'i kullanmak için Siri'nin etkin olduğundan ve iPhone'unuzun USB veya kablosuz olarak bağlı olduğundan emin olun.
 

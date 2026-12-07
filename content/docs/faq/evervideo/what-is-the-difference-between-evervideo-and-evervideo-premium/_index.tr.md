@@ -25,10 +25,10 @@ Uygulamanın ücretsiz sürümü, tüm kısıtlamaları kaldırmak ve Premium s�
 ## iOS ve Mac Arasında Satın Almaları Paylaşma
 Ömür boyu satın almalar ve abonelikler, bu bilgileri senkronize etmek için iCloud kullanan iOS ve Mac arasında paylaşılır. iOS cihazınızda premium sürüm varsa, en son sürümün yüklü olduğundan ve iCloud'un etkin olduğundan emin olun. iOS'ta uygulamayı başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Uygulama ayarlarındaki "Satın Almaları Geri Yükle" düğmesine basmayı da deneyebilirsiniz. Ardından, Mac'inizdeki App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız iCloud ve App Store hesabını Mac'inizde kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
+Uygulama ayarlarındaki "Satın Alımları Geri Yükle" düğmesine basmayı da deneyebilirsiniz. Ardından, Mac'inizdeki App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız iCloud ve App Store hesabını Mac'inizde kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
 
 ## Yeni iOS Cihazda Geri Yükleme
-Yeni cihazda satın alımınızı geri yüklemek için "Satın almaları geri yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı göremiyorsanız, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
+Yeni cihazda satın alımınızı geri yüklemek için "Satın alımları geri yükle" menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı göremiyorsanız, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Satın Alma Geri Yüklendi Ekranı" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Uygulamanızı yükselttikten sonra, mevcut satın almalarınızın ayrıntılar
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Premium Kullanıyorsunuz Ekranı" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Premium'u Ücretsiz Deneyin
-
-Ayrıca, "**Premium'u Ücretsiz Deneyin**" için sınırlı süreli bir fırsat var. Bu özelliğe "Premium'u Ücretsiz Deneyin" menüsünden erişebilirsiniz. Sadece bir reklam izleyerek veya uygulamayı arkadaşlarınıza anlatarak, bu promosyon döneminde premium sürümü ücretsiz olarak açabilirsiniz. Bu, herhangi bir mali taahhüt olmaksızın premium özellikleri deneyimleme fırsatı sunar.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Premium'u Ücretsiz Deneyin Ekranı" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Ücretsiz

@@ -24,7 +24,7 @@ Puoi guardare un video tutorial di [**TECHGUYPH**](https://www.youtube.com/chann
 
 1. Apri una delle nostre app come [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo).
 
-2. Avvia l'app > vai su "Connessioni" > "Computer" > "Connetti tramite Wi-Fi".
+2. Avvia l'app > vai su "Connessioni" > "Computer" > "Connettere utilizzando Wi-Fi".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Schermata di connessione Wi-Fi Drive" width="400" >}}
 

@@ -40,14 +40,6 @@ Po ulepszeniu aplikacji zobaczysz ekran statusu Premium ze szczegółami bieżą
   {{< ls-card title="" subtitle="Ekran 'Używasz Premium'" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Wypróbuj Premium za darmo
-
-Dodatkowo dostępna jest ograniczona czasowo możliwość „**Wypróbowania Premium za darmo**". Dostęp do tej funkcji można uzyskać przez menu „Wypróbuj Premium za darmo". Wystarczy obejrzeć reklamę lub polecić aplikację znajomym, a możesz odblokować wersję Premium za darmo podczas tego promocyjnego okresu. Daje to możliwość doświadczenia funkcji premium bez żadnych zobowiązań finansowych.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Ekran wypróbowania Premium za darmo" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Wyświetla reklamy, które mogą przerywać oglądanie.

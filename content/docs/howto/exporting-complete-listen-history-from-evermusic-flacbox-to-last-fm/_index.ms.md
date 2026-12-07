@@ -20,11 +20,11 @@ Scrobbling ialah cara mudah untuk menyimpan butiran asas secara automatik sepert
 
 Anda boleh memuat naik sejarah pendengaran anda ke [Last.fm](http://Last.fm) dari aplikasi Evermusic dan Flacbox menggunakan alat percuma, dan kami akan membimbing anda cara melakukannya.
 
-Buka bahagian 'Pustaka Muzik' dalam aplikasi dan tatal ke bahagian 'Akses pantas'. Ketik item menu 'Terkini'.
+Buka bahagian 'Perpustakaan' dalam aplikasi dan tatal ke bahagian 'Akses pantas'. Ketik item menu 'Terkini'.
 
 ![skrin pustaka muzik](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Pada skrin 'Terkini', ketik butang 'Lagi' di sudut kanan atas untuk mengaktifkan menu 'Lebih banyak tindakan'. Ketik item menu 'Eksport senarai lagu'.
+Pada skrin 'Terkini', ketik butang 'Lagi' di sudut kanan atas untuk mengaktifkan menu 'Lebih banyak tindakan'. Ketik item menu 'Eksport senarai'.
 
 ![skrin terkini](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

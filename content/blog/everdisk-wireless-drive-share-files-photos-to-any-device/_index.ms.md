@@ -81,7 +81,7 @@ Imbas dokumen kertas dengan kamera anda. Everdisk **mencari tepi dengan sendiri*
 
 Buka PDF atau foto dan tanda ia dalam beberapa ketikan. **Tambah nota, sorotan, teks dan lukisan**, isi ruang kosong, dan **tandatangani dengan jari anda**. Perubahan anda disimpan terus semula ke fail.
 
-Selain itu, Everdisk mempunyai satu set penuh **Alatan PDF**:
+Selain itu, Everdisk mempunyai satu set penuh **Alat PDF**:
 
 - **Mampat** mengecilkan PDF, dengan anggaran saiz ditunjukkan sebelum anda menyimpan.
 - **Pengecaman Teks (OCR)** menukar imbasan kepada PDF boleh dicari, atau mengeksport teks ke fail `.txt`.

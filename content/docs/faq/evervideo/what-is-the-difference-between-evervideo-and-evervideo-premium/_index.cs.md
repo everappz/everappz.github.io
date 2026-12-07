@@ -40,14 +40,6 @@ Po upgradu aplikace uvidíte obrazovku stavu Premium s podrobnostmi o aktuální
   {{< ls-card title="" subtitle="Obrazovka používání Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Vyzkoušejte Premium zdarma
-
-Navíc je zde časově omezená příležitost '**Vyzkoušet Premium zdarma**'. K této funkci můžete přistoupit přes menu 'Vyzkoušet Premium zdarma'. Pouhým sledováním reklamy nebo šířením informací o aplikaci svým přátelům si můžete odemknout prémiovou verzi zdarma během tohoto propagačního období. Tím získáte šanci vyzkoušet prémiové funkce bez jakéhokoli finančního závazku.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Obrazovka vyzkoušení Premium zdarma" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Zobrazuje reklamy, které mohou narušit váš zážitek ze sledování.

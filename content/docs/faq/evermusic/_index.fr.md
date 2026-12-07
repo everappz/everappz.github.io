@@ -111,7 +111,7 @@ Si vous vous interrogez également sur l'**application Evermusic Pro à icône r
 **Différences clés :**<br>
 - **Compatibilité Mac.** L'application Mac bleue est universelle et fonctionne sur les **Macs Apple Silicon et Intel**. L'application rouge est **réservée à Apple Silicon (M1, M2, M3, M4, M5 et ultérieurs)** — pas de support Mac Intel.<br>
 - **Prix.** Parce qu'Evermusic Pro (rouge) ne propose pas la version Mac Intel, son prix sur l'App Store est **légèrement inférieur** à l'achat Premium équivalent dans l'application bleue.<br>
-- **Confidentialité / analyses.** Evermusic Pro (rouge) **ne collecte aucun diagnostic ni analyse utilisateur** — les analyses sont complètement désactivées dans la version, sans option d'activation. Evermusic Free (bleu) utilise les paramètres d'analyse standard, que vous pouvez désactiver à tout moment dans **Paramètres → Analyses et collecte de données**.<br>
+- **Confidentialité / analyses.** Evermusic Pro (rouge) **ne collecte aucun diagnostic ni analyse utilisateur** — les analyses sont complètement désactivées dans la version, sans option d'activation. Evermusic Free (bleu) utilise les paramètres d'analyse standard, que vous pouvez désactiver à tout moment dans **Paramètres → Analyse et collecte de données**.<br>
 - **Achat inter-applications.** Les identifiants de bundle diffèrent entre le bleu et le rouge, donc un achat Premium activé dans l'application bleue **ne déverrouille pas l'application rouge gratuitement**, et vice versa. La synchronisation des achats fonctionne **au sein de la même couleur** — iOS bleu ↔ Mac bleu via iCloud, ou rouge automatiquement sur tous ses appareils pris en charge.<br><br>
 
 **Lequel choisir ?**<br>
@@ -138,25 +138,25 @@ Vous pouvez également déconnecter le compte cloud directement dans l'applicati
 {{% /ls-details %}}
 
 {{% ls-details title="Comment créer une liste de lecture dans Evermusic ?" closed="true" %}}
-**Pour créer une liste de lecture, ouvrez l'onglet Listes de lecture, appuyez sur '+' ou le menu '...', choisissez 'Nouvelle liste de lecture', donnez-lui un nom et sélectionnez les pistes que vous souhaitez ajouter.**<br><br>
+**Pour créer une liste de lecture, ouvrez l'onglet Playlists, appuyez sur '+' ou le menu '...', choisissez 'Nouvelle playlist', donnez-lui un nom et sélectionnez les pistes que vous souhaitez ajouter.**<br><br>
 
-- Ouvrez la section **Listes de lecture** depuis la navigation principale.<br>
-- Appuyez sur **+** ou le bouton **'...'** dans le coin supérieur droit et sélectionnez **Nouvelle liste de lecture**.<br>
+- Ouvrez la section **Playlists** depuis la navigation principale.<br>
+- Appuyez sur **+** ou le bouton **'...'** dans le coin supérieur droit et sélectionnez **Nouvelle playlist**.<br>
 - Saisissez un nom pour la liste de lecture et appuyez sur **Enregistrer** — la boîte de dialogue **Ajouter des chansons** apparaît automatiquement.<br>
 - Choisissez des pistes parmi quatre sources :<br>
   - **Bibliothèque** — pistes déjà importées dans votre bibliothèque musicale.<br>
   - **Fichiers dans cette application** — fichiers audio stockés dans le répertoire Documents de l'application.<br>
   - **Fichiers sur cet iPhone / iPad / Mac** — fichiers audio situés dans d'autres dossiers de votre appareil, en dehors de l'application.<br>
   - **Connexions** — fichiers en ligne stockés dans des services de stockage cloud connectés.<br>
-- Appuyez sur **Terminé** pour enregistrer votre sélection.<br><br>
+- Appuyez sur **OK** pour enregistrer votre sélection.<br><br>
 
-Par défaut, chaque chanson ne peut être ajoutée qu'une seule fois à une liste de lecture. Pour autoriser les doublons, activez **Paramètres → Bibliothèque → Listes de lecture → Doublons dans une liste de lecture → Activer**. Vous pouvez ensuite modifier l'ordre des chansons, renommer la liste de lecture, modifier son image de couverture et l'exporter en M3U, CSV ou TXT.<br><br>
+Par défaut, chaque chanson ne peut être ajoutée qu'une seule fois à une liste de lecture. Pour autoriser les doublons, activez **Paramètres → Bibliothèque → Playlists → Doublons dans une playlist → Activer**. Vous pouvez ensuite modifier l'ordre des chansons, renommer la liste de lecture, modifier son image de couverture et l'exporter en M3U, CSV ou TXT.<br><br>
 
 [Lire le guide complet sur les listes de lecture](/docs/guide/evermusic/evermusic-guide-playlists/)
 {{% /ls-details %}}
 
 {{% ls-details title="Comment importer une liste de lecture M3U dans Evermusic ?" closed="true" %}}
-**Pour importer une liste de lecture M3U, ouvrez la section Listes de lecture, appuyez sur le menu '...', sélectionnez 'Importer une liste de lecture', puis choisissez le fichier .m3u, .m3u8 ou .cue depuis votre stockage cloud ou appareil.**<br><br>
+**Pour importer une liste de lecture M3U, ouvrez la section Playlists, appuyez sur le menu '...', sélectionnez 'Importer une liste de lecture', puis choisissez le fichier .m3u, .m3u8 ou .cue depuis votre stockage cloud ou appareil.**<br><br>
 
 L'application analyse le fichier de liste de lecture, localise chaque piste référencée sur votre stockage et crée une vraie liste de lecture dans votre bibliothèque musicale. Les extensions de fichiers prises en charge sont **M3U**, **M3U8** et **CUE**. Assurez-vous que les chemins dans le fichier de liste de lecture correspondent à l'emplacement réel des fichiers audio sur le stockage.<br><br>
 
@@ -164,7 +164,7 @@ L'application analyse le fichier de liste de lecture, localise chaque piste réf
 {{% /ls-details %}}
 
 {{% ls-details title="Comment exporter une liste de lecture vers M3U, CSV ou TXT ?" closed="true" %}}
-**Ouvrez la liste de lecture, appuyez sur le menu '...' et choisissez 'Exporter la liste des chansons' — vous pouvez enregistrer le résultat en M3U, M3U8, CSV ou TXT.**<br><br>
+**Ouvrez la liste de lecture, appuyez sur le menu '...' et choisissez 'Exporter la liste' — vous pouvez enregistrer le résultat en M3U, M3U8, CSV ou TXT.**<br><br>
 
 La même action est également disponible pour les albums, artistes, genres, la liste des récents et la liste des favoris. Utilisez M3U pour réimporter dans d'autres lecteurs, CSV pour les tableurs, et TXT pour une copie simple lisible par l'homme.<br><br>
 
@@ -182,7 +182,7 @@ Chaque connexion utilise le **SDK officiel ou le protocole ouvert** du service, 
 {{% /ls-details %}}
 
 {{% ls-details title="Comment connecter un NAS à Evermusic via SMB ?" closed="true" %}}
-**Pour connecter un NAS via SMB, appuyez sur 'Connecter un service cloud' → SMB, saisissez `smb://<adresse-ip>/<dossier-partagé>`, votre identifiant et mot de passe, puis appuyez sur Terminé.**<br><br>
+**Pour connecter un NAS via SMB, appuyez sur 'Connecter un stockage cloud' → SMB, saisissez `smb://<adresse-ip>/<dossier-partagé>`, votre identifiant et mot de passe, puis appuyez sur OK.**<br><br>
 
 Votre iPhone / iPad / Mac et le NAS doivent être sur le même réseau local. La même procédure fonctionne pour Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule et tout autre appareil qui expose un partage SMB — y compris le partage de fichiers Windows et macOS.<br><br>
 
@@ -190,7 +190,7 @@ Votre iPhone / iPad / Mac et le NAS doivent être sur le même réseau local. La
 {{% /ls-details %}}
 
 {{% ls-details title="Comment connecter un serveur WebDAV à Evermusic ?" closed="true" %}}
-**Pour connecter un serveur WebDAV, appuyez sur 'Connecter un service cloud' → WebDAV, saisissez l'URL sous la forme `http://serveur` ou `https://serveur`, votre identifiant et mot de passe, puis appuyez sur Terminé.**<br><br>
+**Pour connecter un serveur WebDAV, appuyez sur 'Connecter un stockage cloud' → WebDAV, saisissez l'URL sous la forme `http://serveur` ou `https://serveur`, votre identifiant et mot de passe, puis appuyez sur OK.**<br><br>
 
 Cela fonctionne avec Synology WebDAV Server, QNAP, Nextcloud, ownCloud et la plupart des autres implémentations WebDAV. Utilisez HTTPS lorsque votre serveur dispose d'un certificat valide pour maintenir le trafic chiffré.<br><br>
 
@@ -200,10 +200,10 @@ Cela fonctionne avec Synology WebDAV Server, QNAP, Nextcloud, ownCloud et la plu
 {{% ls-details title="Evermusic prend-il en charge Plex, Jellyfin, Emby, Subsonic et Navidrome ?" closed="true" %}}
 **Oui — Evermusic se connecte nativement à Plex Media Server, Jellyfin, Emby, Subsonic et Navidrome**, vous permettant de diffuser votre bibliothèque musicale auto-hébergée directement depuis l'un d'eux sans exposer le partage de fichiers sous-jacent.<br><br>
 
-- **Plex Media Server** — appuyez sur **Connecter un service cloud → Plex**, connectez-vous avec votre compte Plex et choisissez un serveur. Les serveurs Plex sur le même réseau local sont également auto-découverts dans la section **Appareils disponibles**.<br>
-- **Jellyfin** (open source) — appuyez sur **Connecter un service cloud → Jellyfin**, saisissez l'URL de votre serveur (quelque chose comme `http://ip-serveur:8096`) et vos identifiants.<br>
-- **Emby** (commercial) — appuyez sur **Connecter un service cloud → Emby** et saisissez l'URL du serveur et les identifiants.<br>
-- **Subsonic et serveurs compatibles Subsonic** — appuyez sur **Connecter un service cloud → Subsonic**, saisissez l'URL du serveur et les identifiants. Le même chemin d'API fonctionne avec **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** et **Ampache**.<br><br>
+- **Plex Media Server** — appuyez sur **Connecter un stockage cloud → Plex**, connectez-vous avec votre compte Plex et choisissez un serveur. Les serveurs Plex sur le même réseau local sont également auto-découverts dans la section **Appareils disponibles**.<br>
+- **Jellyfin** (open source) — appuyez sur **Connecter un stockage cloud → Jellyfin**, saisissez l'URL de votre serveur (quelque chose comme `http://ip-serveur:8096`) et vos identifiants.<br>
+- **Emby** (commercial) — appuyez sur **Connecter un stockage cloud → Emby** et saisissez l'URL du serveur et les identifiants.<br>
+- **Subsonic et serveurs compatibles Subsonic** — appuyez sur **Connecter un stockage cloud → Subsonic**, saisissez l'URL du serveur et les identifiants. Le même chemin d'API fonctionne avec **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)** et **Ampache**.<br><br>
 
 Une fois connecté, chaque serveur apparaît aux côtés de vos comptes cloud dans l'écran Connexions. Vous pouvez parcourir par artistes, albums, genres et listes de lecture ; télécharger des pistes pour la lecture hors ligne ; les ajouter à la file d'attente du lecteur audio ; et les intégrer à la bibliothèque musicale globale d'Evermusic pour qu'ils apparaissent dans vos vues Artistes / Albums / Genres / Compositeurs — sans jamais quitter l'application.
 {{% /ls-details %}}
@@ -211,7 +211,7 @@ Une fois connecté, chaque serveur apparaît aux côtés de vos comptes cloud da
 {{% ls-details title="Comment transférer de la musique vers Evermusic depuis mon ordinateur ?" closed="true" %}}
 **Vous pouvez transférer de la musique vers Evermusic via SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive ou via le partage de fichiers iTunes / Finder — toute méthode qui expose les fichiers à votre appareil fonctionne.**<br><br>
 
-Pour connecter un ordinateur via le protocole **SMB**, appuyez sur **Connecter un service cloud → SMB**. Saisissez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL en utilisant le format `smb://adresse-ip-ordinateur/nom-dossier-partagé`, saisissez votre identifiant et mot de passe, puis appuyez sur **Terminé**. Si la connexion réussit, le partage apparaîtra dans la section **Services cloud** de l'écran Connexions.<br><br>
+Pour connecter un ordinateur via le protocole **SMB**, appuyez sur **Connecter un stockage cloud → SMB**. Saisissez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL en utilisant le format `smb://adresse-ip-ordinateur/nom-dossier-partagé`, saisissez votre identifiant et mot de passe, puis appuyez sur **OK**. Si la connexion réussit, le partage apparaîtra dans la section **Stockage cloud** de l'écran Connexions.<br><br>
 
 [Tutoriel complet : transférer vos fichiers de l'ordinateur vers iPhone via le protocole SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -219,7 +219,7 @@ Pour **WebDAV**, toutes les étapes sont identiques sauf pour le champ URL — u
 
 [Tutoriel complet : comment connecter un stockage NAS via WebDAV et écouter de la musique sur iPhone ou Mac](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac)<br><br>
 
-**Wi-Fi Drive** est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant n'importe quel navigateur web de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être sur le même réseau Wi-Fi. Ouvrez **Connexions → Ordinateur → Se connecter via Wi-Fi** et activez le serveur. Ouvrez ensuite un navigateur de bureau et saisissez l'URL affichée par l'application. Vous pouvez glisser-déposer des fichiers depuis votre ordinateur sur la page web ouverte et ils apparaîtront presque immédiatement sur votre appareil.<br><br>
+**Wi-Fi Drive** est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil en utilisant n'importe quel navigateur web de bureau. Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être sur le même réseau Wi-Fi. Ouvrez **Connexions → Ordinateur → Se connecter en utilisant le Wi-Fi** et activez le serveur. Ouvrez ensuite un navigateur de bureau et saisissez l'URL affichée par l'application. Vous pouvez glisser-déposer des fichiers depuis votre ordinateur sur la page web ouverte et ils apparaîtront presque immédiatement sur votre appareil.<br><br>
 
 [Tutoriel plus détaillé : comment transférer des fichiers sans fil d'un ordinateur vers un iPhone via WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -257,12 +257,12 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 **Ouvrez l'écran du lecteur audio, appuyez sur l'icône de l'égaliseur, activez-le, puis choisissez un préréglage ou déplacez les curseurs pour créer le vôtre.**<br><br>
 
 - Ouvrez l'écran **Lecteur audio** en appuyant sur la barre de lecture en cours.<br>
-- Appuyez sur l'icône **Égaliseur** dans la barre d'outils inférieure.<br>
+- Appuyez sur l'icône **Égaliseur audio** dans la barre d'outils inférieure.<br>
 - Basculez l'interrupteur dans le coin supérieur droit de l'écran de l'égaliseur pour l'activer.<br>
-- Sélectionnez l'un des préréglages disponibles — **Rock, Pop, Dance, Disco, Classique, Jazz, Hip-Hop** et plus — ou faites glisser les curseurs de bande pour créer votre propre préréglage.<br>
+- Sélectionnez l'un des préréglages disponibles — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop** et plus — ou faites glisser les curseurs de bande pour créer votre propre préréglage.<br>
 - Appuyez sur **Enregistrer** pour stocker un préréglage personnalisé sous le nom de votre choix.<br><br>
 
-Evermusic prend en charge un égaliseur 10 bandes avec un gain réglable par bande et un contrôle du volume principal. Si vous rencontrez des problèmes de compatibilité entre l'égaliseur et le fondu enchaîné sur iOS 17.0–17.6, passez le processeur audio en **CoreAudio** dans **Paramètres → Lecteur audio → Général**. L'égaliseur est également disponible sur **CarPlay** et pendant la lecture **AirPlay / Chromecast** (avec les limitations de ces chemins de sortie).<br><br>
+Evermusic prend en charge un égaliseur 10 bandes avec un gain réglable par bande et un contrôle du volume principal. Sur iPhone et iPad avec iOS 17.0–17.6, l'égaliseur et le fondu enchaîné ne peuvent pas être utilisés en même temps en raison d'un problème connu d'iOS : activer l'un désactive l'autre. L'égaliseur lui-même fonctionne avec les deux moteurs de lecture (**Paramètres → Lecteur audio → Général → Moteur de lecture**). L'égaliseur est également disponible sur **CarPlay** et pendant la lecture **AirPlay / Chromecast** (avec les limitations de ces chemins de sortie).<br><br>
 
 [Tutoriel complet : comment utiliser l'égaliseur audio sur iPhone, iPad, Mac avec Evermusic et Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -270,25 +270,25 @@ Evermusic prend en charge un égaliseur 10 bandes avec un gain réglable par ban
 {{% ls-details title="Evermusic prend-il en charge la lecture sans coupure ?" closed="true" %}}
 **Oui — Evermusic prend en charge la vraie lecture sans coupure**, idéale pour la musique classique, les enregistrements live, les mixes DJ et les albums-concepts.<br><br>
 
-Activez-la dans **Paramètres → Lecteur audio → Lecture sans coupure**. Si vous rencontrez des problèmes, passez le processeur audio en **CoreAudio** dans **Paramètres → Lecteur audio → Général**, car la lecture sans coupure se comporte différemment entre les backends AVFoundation et CoreAudio. Notez que la lecture sans coupure ne peut pas être utilisée avec le fondu enchaîné — choisissez celui qui convient le mieux à l'album que vous écoutez.
+Activez-la dans **Paramètres → Lecteur audio → Lecture sans blanc**. La lecture sans coupure fonctionne uniquement avec le moteur de lecture **Effets sonores** (**Paramètres → Lecteur audio → Général**) ; lorsque vous l'activez, l'application passe automatiquement à Effets sonores. Notez que la lecture sans coupure ne peut pas être utilisée avec le fondu enchaîné — choisissez celui qui convient le mieux à l'album que vous écoutez.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic prend-il en charge le fondu enchaîné ?" closed="true" %}}
 **Oui — Evermusic prend en charge le fondu enchaîné** pour que la prochaine piste commence à se fondre avant que la piste en cours se termine.<br><br>
 
-Ouvrez **Paramètres → Lecteur audio → Fondu enchaîné** et choisissez le nombre de secondes de chevauchement souhaité. Le fondu enchaîné n'est pas disponible pour la sortie AirPlay ou Google Chromecast. Si le fondu enchaîné et l'égaliseur ne fonctionnent pas ensemble sur iOS 17.0–17.6, passez le processeur audio en **CoreAudio**.
+Ouvrez **Paramètres → Lecteur audio → Lecture en fondu enchaîné** et choisissez le nombre de secondes de chevauchement souhaité. Le fondu enchaîné n'est pas disponible pour la sortie AirPlay ou Google Chromecast. Le fondu enchaîné fonctionne uniquement avec le moteur de lecture **Standard**, donc l'activer fait passer le moteur sur Standard. Sur iPhone et iPad avec iOS 17.0–17.6, le fondu enchaîné et l'égaliseur ne peuvent pas être utilisés en même temps.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment modifier la vitesse de lecture dans Evermusic ?" closed="true" %}}
 **Ouvrez le lecteur audio, appuyez sur le contrôle de vitesse et faites glisser le curseur — ou utilisez le curseur précis pour des ajustements fins par paliers de 0,05×.**<br><br>
 
-Vous pouvez également modifier la vitesse par défaut dans **Paramètres → Lecteur audio → Vitesse de lecture**. Pour des vitesses plus élevées, passez l'**algorithme de hauteur tonale** en **Spectral** ou **Varispeed** pour choisir le caractère sonore que vous préférez.
+Vous pouvez également modifier la vitesse par défaut dans **Paramètres → Lecteur audio → Vitesse de lecture**. Pour des vitesses plus élevées, passez l'**Algorithme de hauteur audio** en **Spectral** ou **Varispeed** pour choisir le caractère sonore que vous préférez.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment configurer une minuterie de sommeil dans Evermusic ?" closed="true" %}}
-**Ouvrez Paramètres → Lecteur audio → Minuterie de sommeil, activez-la et choisissez combien de temps vous souhaitez que la musique joue avant de s'arrêter.**<br><br>
+**Ouvrez Paramètres → Lecteur audio → Minuteur de mise en veille, activez-la et choisissez combien de temps vous souhaitez que la musique joue avant de s'arrêter.**<br><br>
 
-Vous pouvez également activer le bouton **Minuterie de sommeil** directement sur l'écran du lecteur audio en l'ajoutant via **Paramètres → Lecteur audio → Personnalisation → Actions de l'écran principal**. Appuyez sur l'icône de configuration dans le coin supérieur droit de l'écran de la minuterie de sommeil pour activer les ajustements précis minute par minute.
+Vous pouvez également activer le bouton **Minuteur de mise en veille** directement sur l'écran du lecteur audio en l'ajoutant via **Paramètres → Lecteur audio → Personnalisation → Actions sur l'écran principal**. Appuyez sur l'icône de configuration dans le coin supérieur droit de l'écran du minuteur de mise en veille pour activer les ajustements précis minute par minute.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment activer le mode hors ligne dans Evermusic ?" closed="true" %}}
@@ -298,7 +298,7 @@ Vous pouvez également activer le bouton **Minuterie de sommeil** directement su
 - **Naviguez** vers votre dossier de musique.<br>
 - Appuyez sur **'...'** à côté du nom du dossier et choisissez **Activer le mode hors ligne**.<br>
 - Le dossier apparaît dans **Fichiers locaux → Dossiers hors ligne**.<br>
-- Configurez la fréquence d'analyse dans **Paramètres → Gestionnaire de fichiers → Dossiers hors ligne → Intervalle de temps**.<br>
+- Configurez la fréquence d'analyse dans **Paramètres → Gestionnaire de fichiers → Intervalle de synchronisation des dossiers hors ligne**.<br>
 - Pour synchroniser manuellement, ouvrez **Paramètres → Gestionnaire de fichiers → Dossiers hors ligne → Dossiers hors ligne synchronisés**, appuyez sur **'...'** et sélectionnez **Démarrer la synchronisation**.<br><br>
 
 [En savoir plus](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -336,21 +336,21 @@ Le contenu hors ligne se trouve dans **Fichiers locaux** et continue de fonction
 {{% /ls-details %}}
 
 {{% ls-details title="Comment lire de la musique stockée localement sur mon iPhone ou Mac ?" closed="true" %}}
-**Ouvrez Fichiers locaux, faites défiler jusqu'à 'Fichiers sur cet iPhone' (ou 'Fichiers sur ce Mac'), appuyez sur 'Ouvrir les fichiers…' ou 'Ouvrir le dossier…', et choisissez les fichiers audio ou le dossier que vous souhaitez lire.**<br><br>
+**Ouvrez Fichiers locaux, faites défiler jusqu'à 'Fichiers sur cet iPhone' (ou 'Fichiers sur ce Mac'), appuyez sur 'Ouvrir les fichiers…' ou 'Ouvrir un dossier…', et choisissez les fichiers audio ou le dossier que vous souhaitez lire.**<br><br>
 
 L'application analyse la sélection, ajoute les fichiers à la file d'attente du lecteur et les lit directement depuis leur emplacement d'origine — aucune copie n'est nécessaire.<br><br>
 
 **Ajouter un dossier aux favoris pour un accès rapide :** ouvrez **Fichiers locaux → Accès rapide → Favoris**, appuyez sur **'...' → Ajouter un dossier**, puis choisissez le dossier. Il apparaît dans **Fichiers favoris** pour que vous n'ayez pas à répéter la sélection à chaque fois.<br><br>
 
-**Importer des fichiers locaux dans votre bibliothèque musicale :** ouvrez **Bibliothèque musicale**, appuyez sur **'...' → +** (Ajouter de la musique), choisissez **Fichiers locaux → Fichiers sur cet iPhone → Ouvrir les fichiers…** et confirmez. Le lecteur de métadonnées les organise par artiste, album, genre et compositeur.<br><br>
+**Importer des fichiers locaux dans votre bibliothèque musicale :** ouvrez **Bibliothèque**, appuyez sur **'...' → +** (Ajouter de la musique), choisissez **Fichiers locaux → Fichiers sur cet iPhone → Ouvrir les fichiers…** et confirmez. Le lecteur de métadonnées les organise par artiste, album, genre et compositeur.<br><br>
 
-**Ajouter des fichiers locaux à une liste de lecture :** ouvrez **Listes de lecture**, appuyez sur **'...' → +** (Nouvelle liste de lecture), nommez-la, puis dans l'écran **Ajouter des chansons** choisissez **Fichiers locaux → Fichiers sur cet iPhone → Ouvrir les fichiers…**.<br><br>
+**Ajouter des fichiers locaux à une liste de lecture :** ouvrez **Playlists**, appuyez sur **'...' → +** (Nouvelle playlist), nommez-la, puis dans l'écran **Ajouter des chansons** choisissez **Fichiers locaux → Fichiers sur cet iPhone → Ouvrir les fichiers…**.<br><br>
 
 [En savoir plus](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="Comment importer de la musique depuis iTunes ou Apple Music vers Evermusic ?" closed="true" %}}
-**Ouvrez Bibliothèque musicale → Musique iTunes pour parcourir votre bibliothèque locale Apple Music / iTunes.**<br><br>
+**Ouvrez Bibliothèque → Musique iTunes pour parcourir votre bibliothèque locale Apple Music / iTunes.**<br><br>
 
 Les pistes Apple Music protégées par DRM ne sont pas importables en raison des restrictions d'Apple ; seuls les fichiers que vous possédez (achetés sur l'iTunes Store, extraits de CD ou ajoutés depuis votre propre collection) peuvent être copiés. Pour exporter des collections complètes vers Fichiers locaux, Premium est requis.<br><br>
 
@@ -358,20 +358,20 @@ Les pistes Apple Music protégées par DRM ne sont pas importables en raison des
 {{% /ls-details %}}
 
 {{% ls-details title="Comment reprendre une liste de lecture ou un album là où je me suis arrêté ?" closed="true" %}}
-**Activez Enregistrer l'état du lecteur audio dans Paramètres → Lecteur audio → Général, puis appuyez sur Continuer la lecture en haut de toute liste de lecture ou album pour reprendre depuis la dernière position exacte.**<br><br>
+**Activez Enregistrer la file d’attente de lecture dans Paramètres → Lecteur audio → Général, puis appuyez sur Continuer la lecture en haut de toute liste de lecture ou album pour reprendre depuis la dernière position exacte.**<br><br>
 
-D'abord, assurez-vous que **Enregistrer l'état du lecteur audio** est activé dans **Paramètres → Lecteur audio → Général**. Vous pouvez également activer **Enregistrer la position de lecture** pour que la position dans chaque piste individuelle soit également mémorisée. Avec les deux options activées, lorsque vous passez à une autre liste de lecture, album, artiste, genre ou dossier puis revenez, vous verrez quatre actions dans la barre d'outils supérieure sous l'illustration de l'album : **Rechercher**, **Continuer la lecture**, **Tout lire** et **Lecture aléatoire**.<br><br>
+D'abord, assurez-vous que **Enregistrer la file d’attente de lecture** est activé dans **Paramètres → Lecteur audio → Général**. Vous pouvez également activer **Enregistrer la position de lecture** pour que la position dans chaque piste individuelle soit également mémorisée. Avec les deux options activées, lorsque vous passez à une autre liste de lecture, album, artiste, genre ou dossier puis revenez, vous verrez quatre actions dans la barre d'outils supérieure sous l'illustration de l'album : **Rechercher**, **Continuer la lecture**, **Lire tout** et **Tout lire en aléatoire**.<br><br>
 
 Appuyez sur **Continuer la lecture** pour reprendre la liste de lecture depuis le dernier état sauvegardé et la position média. Si vous souhaitez restaurer la lecture d'un fichier individuel plutôt que d'une collection entière, appuyez sur ce fichier spécifique — il démarrera à la seconde exacte où vous vous êtes arrêté, y compris le disque, la piste et la position du chapitre pour les albums multi-disques et les livres audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment afficher les paroles d'une chanson dans Evermusic ?" closed="true" %}}
-**Ouvrez le lecteur audio en plein écran, appuyez sur '...' → Afficher les commentaires, puis glissez pour passer entre les modes Commentaires, Paroles intégrées et Fichier LRC.**<br><br>
+**Ouvrez le lecteur audio en plein écran, appuyez sur '...' → Paroles, puis glissez pour passer entre les modes Commentaires, Paroles intégrées et Fichier LRC.**<br><br>
 
 1. Commencez à lire une piste.<br>
 2. Ouvrez le lecteur audio en plein écran.<br>
 3. Appuyez sur **'...'** dans le coin supérieur droit.<br>
-4. Choisissez **Afficher les commentaires**.<br>
+4. Choisissez **Paroles**.<br>
 5. Glissez vers la droite pour passer entre les modes **Commentaires**, **Paroles intégrées** et **Fichier LRC**.<br><br>
 
 **Modes :**<br>
@@ -389,7 +389,7 @@ L'interface CarPlay comprend des onglets dédiés pour **Bibliothèque**, **Conn
 
 Pour utiliser CarPlay, assurez-vous que Siri est activé sur votre iPhone, puis connectez l'iPhone à votre véhicule via **USB ou CarPlay sans fil**. Une fois que la voiture affiche l'écran d'accueil CarPlay, appuyez sur l'icône Evermusic pour lancer l'application.<br><br>
 
-Vous pouvez affiner l'expérience CarPlay dans **Paramètres → CarPlay** — définissez les options de tri pour toutes les listes CarPlay, choisissez si vous souhaitez utiliser la pagination sur l'écran CarPlay, changez la couleur du dégradé des icônes de menu, activez ou désactivez les images pour un chargement plus rapide sur les grandes bibliothèques, et activez **Mettre en pause la lecture lors de la connexion** pour éviter un audio soudain et fort lorsque votre iPhone se connecte à la voiture.<br><br>
+Vous pouvez affiner l'expérience CarPlay dans **Paramètres → CarPlay** — définissez les options de tri pour toutes les listes CarPlay, choisissez si vous souhaitez utiliser la pagination sur l'écran CarPlay, changez la palette de couleurs, activez ou désactivez les images pour un chargement plus rapide sur les grandes bibliothèques. Pour éviter un audio soudain et fort au moment où votre iPhone se connecte à la voiture, laissez **Paramètres → Lecteur audio → Général → Reprendre lors de la connexion d’un appareil** désactivé (par défaut), afin que la lecture ne reprenne pas automatiquement.<br><br>
 
 [Lire le guide complet](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -397,7 +397,7 @@ Vous pouvez affiner l'expérience CarPlay dans **Paramètres → CarPlay** — d
 {{% ls-details title="Comment diffuser de la musique depuis Evermusic vers Google Chromecast ou AirPlay ?" closed="true" %}}
 **Sur iPhone ou iPad, ouvrez le lecteur audio, appuyez sur l'icône AirPlay ou Chromecast et choisissez votre haut-parleur ou téléviseur dans la liste.**<br><br>
 
-AirPlay et Google Chromecast sont tous deux pris en charge sur iOS. Les boutons peuvent être ajoutés à l'écran principal du lecteur via **Paramètres → Lecteur audio → Personnalisation → Actions de l'écran principal**. Le fondu enchaîné n'est pas disponible lors de la diffusion vers AirPlay ou Chromecast. AirPlay fonctionne également nativement sur macOS via les contrôles système.
+AirPlay et Google Chromecast sont tous deux pris en charge sur iOS. Les boutons peuvent être ajoutés à l'écran principal du lecteur via **Paramètres → Lecteur audio → Personnalisation → Actions sur l'écran principal**. Le fondu enchaîné n'est pas disponible lors de la diffusion vers AirPlay ou Chromecast. AirPlay fonctionne également nativement sur macOS via les contrôles système.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment activer les widgets Evermusic sur mon écran d'accueil ou écran de verrouillage iPhone ?" closed="true" %}}
@@ -413,9 +413,9 @@ Vous pouvez affiner l'éditeur dans **Paramètres → Éditeur de balises audio*
 {{% /ls-details %}}
 
 {{% ls-details title="Comment corriger les pochettes d'album manquantes dans Evermusic ?" closed="true" %}}
-**Ouvrez Paramètres → Bibliothèque → Pochettes d'album, activez 'Charger les pochettes d'album pour les fichiers en ligne' et 'Rechercher dans le dossier', puis choisissez une qualité de pochette plus élevée si nécessaire — l'application extraira l'illustration intégrée de vos fichiers cloud et utilisera les images JPEG / PNG stockées aux côtés de vos fichiers audio lorsqu'aucune pochette intégrée n'existe.**<br><br>
+**Ouvrez Paramètres → Bibliothèque → Couvertures d'album, activez 'Charger les pochettes d'album pour les fichiers en ligne' et 'Rechercher dans le dossier', puis choisissez une qualité de pochette plus élevée si nécessaire — l'application extraira l'illustration intégrée de vos fichiers cloud et utilisera les images JPEG / PNG stockées aux côtés de vos fichiers audio lorsqu'aucune pochette intégrée n'existe.**<br><br>
 
-Vous pouvez également choisir la qualité de la pochette d'album et appuyer sur **Tout supprimer** pour vider le cache des pochettes et forcer une actualisation. Pour remplacer une pochette spécifique manuellement, appuyez sur **'...' → Modifier l'image** sur l'album, la liste de lecture ou la piste et choisissez une nouvelle image depuis votre bibliothèque de photos, l'application Fichiers ou l'un de vos services cloud connectés. Pour un contrôle plus approfondi sur l'illustration stockée dans le fichier audio lui-même, utilisez **Modifier les balises audio** ou notre application complémentaire **Evertag**.
+Vous pouvez également choisir la qualité de la pochette d'album et appuyer sur **Supprimer tout** pour vider le cache des pochettes et forcer une actualisation. Pour remplacer une pochette spécifique manuellement, appuyez sur **'...' → Modifier l'image** sur l'album, la liste de lecture ou la piste et choisissez une nouvelle image depuis votre bibliothèque de photos, l'application Fichiers ou l'un de vos services cloud connectés. Pour un contrôle plus approfondi sur l'illustration stockée dans le fichier audio lui-même, utilisez **Modifier les balises audio** ou notre application complémentaire **Evertag**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment noter des chansons dans Evermusic ?" closed="true" %}}
@@ -433,11 +433,11 @@ Activez **Édition simultanée** dans **Paramètres → Bibliothèque → Favori
 {{% ls-details title="Comment afficher les chansons récemment jouées ?" closed="true" %}}
 **Ouvrez Bibliothèque musicale → Récents pour voir la liste de toutes les pistes que vous avez récemment jouées ; vous pouvez effacer la liste ou l'exporter en M3U, CSV ou TXT.**<br><br>
 
-Modifiez le nombre d'entrées conservées dans la liste via **Paramètres → Bibliothèque → Récents → Modifier la taille de la liste**. Utilisez **Supprimer la liste** pour effacer l'historique si vous souhaitez repartir de zéro, ou **Exporter la liste des chansons** pour conserver une archive de votre historique d'écoute.
+Modifiez le nombre d'entrées conservées dans la liste via **Paramètres → Bibliothèque → Récents → Nombre d'éléments dans la liste**. Utilisez **Supprimer la liste** pour effacer l'historique si vous souhaitez repartir de zéro, ou **Exporter la liste** pour conserver une archive de votre historique d'écoute.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment supprimer une chanson d'Evermusic sans la supprimer de mon stockage cloud ?" closed="true" %}}
-**Sur n'importe quelle piste, appuyez sur '...' → Supprimer de la bibliothèque musicale — cela supprime la chanson de votre base de données de bibliothèque mais laisse le fichier intact dans le stockage cloud et les Fichiers locaux.**<br><br>
+**Sur n'importe quelle piste, appuyez sur '...' → Supprimer de la bibliothèque — cela supprime la chanson de votre base de données de bibliothèque mais laisse le fichier intact dans le stockage cloud et les Fichiers locaux.**<br><br>
 
 Pour également supprimer le fichier du cloud ou de l'appareil local, choisissez **Supprimer du service cloud** ou **Supprimer le fichier** à la place. Ces actions ne peuvent pas être annulées, donc soyez prudent lorsque vous avez plusieurs fichiers sélectionnés.
 {{% /ls-details %}}
@@ -463,27 +463,27 @@ Les achats à vie dans l'application ne sont pas des abonnements et n'ont pas be
 {{% /ls-details %}}
 
 {{% ls-details title="Comment protéger Evermusic avec un code d'accès ?" closed="true" %}}
-**Ouvrez Paramètres → Code d'accès, appuyez sur Activer et choisissez un code à 4 chiffres — il vous sera demandé de le saisir à chaque lancement de l'application.**<br><br>
+**Ouvrez Paramètres → Code d'accès, appuyez sur Activer le code d'accès et choisissez un code à 4 chiffres — il vous sera demandé de le saisir à chaque lancement de l'application.**<br><br>
 
 Evermusic utilise un code d'accès numérique fixe à 4 chiffres. Le code d'accès empêche quiconque ayant accès à votre appareil d'ouvrir Evermusic et de parcourir vos comptes cloud connectés, fichiers téléchargés et bibliothèque. Combinez-le avec Face ID / Touch ID d'iOS sur l'appareil pour une protection supplémentaire.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment activer le mode sombre dans Evermusic ?" closed="true" %}}
-**Ouvrez Paramètres → Personnalisation → Schéma de couleurs, puis choisissez Sombre, Clair ou Par défaut (qui suit l'apparence de votre système).**<br><br>
+**Ouvrez Paramètres → Personnalisation → Palette de couleurs, puis choisissez Sombre, Clair ou Par défaut (qui suit l'apparence de votre système).**<br><br>
 
 Vous pouvez également choisir des icônes d'application alternatives dans **Paramètres → Personnalisation → Icône de l'application** (Premium), et choisir une pochette d'album floutée comme arrière-plan de l'application sous **Style d'arrière-plan**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment libérer de l'espace de stockage utilisé par Evermusic ?" closed="true" %}}
-**Ouvrez Paramètres → Gestionnaire de fichiers → Supprimer les fichiers temporaires et Paramètres → Bibliothèque → Pochettes d'album → Tout supprimer pour vider les caches ; utilisez Fichiers locaux pour supprimer la musique téléchargée dont vous n'avez plus besoin.**<br><br>
+**Ouvrez Paramètres → Gestionnaire de fichiers → Fichiers temporaires → Supprimer tout et Paramètres → Bibliothèque → Couvertures d'album → Supprimer tout pour vider les caches ; utilisez Fichiers locaux pour supprimer la musique téléchargée dont vous n'avez plus besoin.**<br><br>
 
 Vous pouvez également supprimer des dossiers hors ligne individuels dans **Paramètres → Gestionnaire de fichiers → Dossiers hors ligne synchronisés → '...' → Désactiver le mode hors ligne**, ce qui supprime les copies locales. Le contenu en diffusion uniquement n'utilise aucun espace de stockage.
 {{% /ls-details %}}
 
 {{% ls-details title="Pourquoi ma musique cloud ne se synchronise-t-elle pas dans Evermusic ?" closed="true" %}}
-**La plupart des problèmes de synchronisation sont causés par un jeton d'authentification expiré, une mise en arrière-plan de l'application ou l'absence de connexion internet active — ouvrez Connexions, réautorisez le service, puis exécutez la synchronisation manuellement depuis Paramètres → Bibliothèque → Synchronisation en ligne.**<br><br>
+**La plupart des problèmes de synchronisation sont causés par un jeton d'authentification expiré, une mise en arrière-plan de l'application ou l'absence de connexion internet active — ouvrez Connexions, réautorisez le service, puis exécutez la synchronisation manuellement depuis Paramètres → Bibliothèque → Analyse du stockage cloud.**<br><br>
 
-La synchronisation en ligne ne s'exécute que lorsque l'application est au premier plan, donc synchroniser une grande bibliothèque peut prendre un certain temps. Pour accélérer le processus, gardez Evermusic ouvert, branchez votre appareil sur l'alimentation et activez **Paramètres → Écran → Toujours actif**. Pour les très grandes bibliothèques, exécutez la synchronisation sur la version bureau de l'application et transférez le résultat vers iOS en utilisant **Sauvegarde et restauration**.
+La synchronisation en ligne ne s'exécute que lorsque l'application est au premier plan, donc synchroniser une grande bibliothèque peut prendre un certain temps. Pour accélérer le processus, gardez Evermusic ouvert, branchez votre appareil sur l'alimentation et activez **Paramètres → Fenêtre → Empêcher le verrouillage de l’écran**. Pour les très grandes bibliothèques, exécutez la synchronisation sur la version bureau de l'application et transférez le résultat vers iOS en utilisant **Sauvegarde et restauration**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment contacter le support Evermusic ?" closed="true" %}}
@@ -493,7 +493,7 @@ Vous pouvez également visiter le [Centre d'aide](/docs/), parcourir les [guides
 {{% /ls-details %}}
 
 {{% ls-details title="Comment rechercher une chanson, un album ou un artiste dans Evermusic ?" closed="true" %}}
-**Appuyez sur l'icône de loupe dans n'importe quelle liste — Bibliothèque musicale, Listes de lecture, Albums, Artistes, Genres ou dans un dossier — et saisissez un nom pour filtrer les résultats instantanément.**<br><br>
+**Appuyez sur l'icône de loupe dans n'importe quelle liste — Bibliothèque musicale, Playlists, Albums, Artistes, Genres ou dans un dossier — et saisissez un nom pour filtrer les résultats instantanément.**<br><br>
 
 La recherche est locale et fonctionne entièrement hors ligne dans votre base de données de bibliothèque, donc les résultats apparaissent au fur et à mesure que vous tapez même sur des réseaux lents. Vous pouvez également rechercher dans une liste de lecture ou un album spécifique pour trouver une seule piste parmi des centaines. Les pistes, albums, artistes, genres et compositeurs sont tous consultables.
 {{% /ls-details %}}
@@ -501,23 +501,23 @@ La recherche est locale et fonctionne entièrement hors ligne dans votre base de
 {{% ls-details title="Puis-je écouter des livres audio ou des podcasts avec Evermusic ?" closed="true" %}}
 **Oui — Evermusic lit tout fichier de livre audio ou de podcast que votre stockage contient dans un format pris en charge (MP3, M4A, M4B, AAC, WAV, AIFF et autres), avec des signets, une vitesse de lecture variable et une minuterie de sommeil pour l'écoute au coucher.**<br><br>
 
-Utilisez les **Signets** pour marquer des positions intéressantes, activez **Enregistrer la position de lecture** dans **Paramètres → Lecteur audio → Général** pour que l'application se souvienne où vous vous êtes arrêté, et ajoutez **Vitesse de lecture** à l'écran principal du lecteur pour un contrôle rapide 1,25× / 1,5× / 2×. Les longs chapitres de livres audio et les fichiers `.m4b` avec des marqueurs de chapitres sont entièrement pris en charge.
+Utilisez les **Signets** pour marquer des positions intéressantes, activez **Enregistrer la position de lecture** dans **Paramètres → Lecteur audio → Général** pour que l'application se souvienne où vous vous êtes arrêté, et ajoutez **Vitesse** à l'écran principal du lecteur pour un contrôle rapide 1,25× / 1,5× / 2×. Les longs chapitres de livres audio et les fichiers `.m4b` avec des marqueurs de chapitres sont entièrement pris en charge.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment créer un signet à une position spécifique dans une piste ou un livre audio ?" closed="true" %}}
 **Ouvrez le lecteur audio et appuyez sur le bouton Ajouter un signet pour enregistrer la position de lecture actuelle — les signets apparaissent dans le menu '...' de la piste sous Signets.**<br><br>
 
-Activez l'action **Ajouter un signet** dans **Paramètres → Lecteur audio → Personnalisation → Actions de l'écran principal** pour placer le bouton directement sur le lecteur. Les signets sont stockés par piste et persistent entre les sessions, ce qui les rend idéaux pour les livres audio, les conférences et les longs mixes DJ.
+Activez l'action **Ajouter un signet** dans **Paramètres → Lecteur audio → Personnalisation → Actions sur l'écran principal** pour placer le bouton directement sur le lecteur. Les signets sont stockés par piste et persistent entre les sessions, ce qui les rend idéaux pour les livres audio, les conférences et les longs mixes DJ.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic fonctionne-t-il avec des écouteurs Bluetooth, AirPods et des DAC externes ?" closed="true" %}}
 **Oui — Evermusic lit via n'importe quelle sortie audio que votre iPhone, iPad ou Mac peut utiliser : haut-parleurs intégrés, écouteurs filaires, appareils Bluetooth (AirPods, Beats, Sony, Bose, etc.) et DAC USB / Lightning.**<br><br>
 
-Pour une sortie Hi-Res vers un DAC externe, passez le processeur audio en **CoreAudio** dans **Paramètres → Lecteur audio → Général** et choisissez le **taux d'échantillonnage de sortie audio** et le nombre de canaux appropriés. Les contrôles sur la tige des AirPods (lecture/pause, suivant/précédent) fonctionnent comme prévu, et les contrôles sur l'écran de verrouillage peuvent être personnalisés dans **Paramètres → Lecteur audio → Personnalisation → Contrôles de lecture sur l'écran de verrouillage**.
+Pour une sortie Hi-Res vers un DAC externe, passez le moteur de lecture sur **Effets sonores** dans **Paramètres → Lecteur audio → Général** et choisissez la **Fréquence d'échantillonnage de sortie audio** et le nombre de canaux appropriés. Les contrôles sur la tige des AirPods (lecture/pause, suivant/précédent) fonctionnent comme prévu, et les contrôles sur l'écran de verrouillage peuvent être personnalisés dans **Paramètres → Lecteur audio → Personnalisation → Contrôles de lecture sur l'écran de verrouillage**.
 {{% /ls-details %}}
 
 {{% ls-details title="Comment utiliser une clé USB ou une carte SD avec Evermusic sur iPhone ou iPad ?" closed="true" %}}
-**Branchez le lecteur sur l'iPhone ou l'iPad via l'adaptateur Lightning-vers-USB ou USB-C, puis dans Evermusic ouvrez Fichiers locaux → Fichiers sur cet iPhone → Ouvrir le dossier, naviguez vers le lecteur et choisissez le dossier de musique.**<br><br>
+**Branchez le lecteur sur l'iPhone ou l'iPad via l'adaptateur Lightning-vers-USB ou USB-C, puis dans Evermusic ouvrez Fichiers locaux → Fichiers sur cet iPhone → Ouvrir un dossier…, naviguez vers le lecteur et choisissez le dossier de musique.**<br><br>
 
 L'application lit les fichiers directement depuis le lecteur sans les copier dans le stockage interne, ce qui est utile pour les très grandes bibliothèques lossless. Vous pouvez également importer des pistes dans la bibliothèque musicale ou les ajouter à des listes de lecture de la même façon. Consultez les instructions complètes étape par étape dans [Comment connecter une clé USB à un iPhone et écouter de la musique](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

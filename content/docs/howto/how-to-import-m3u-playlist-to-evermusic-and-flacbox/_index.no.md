@@ -80,7 +80,7 @@ Hvis du imidlertid ønsker å importere en spilleliste som er plassert på enhet
 
 På grunn av sikkerhetspolicyer kan applikasjonen bare få tilgang til filen du velger ved hjelp av systemfilvelgeren. Spillelistefilen kan imidlertid inneholde lenker til andre mediefiler på enheten din. For å importere en spilleliste fra enheten din må du velge en mappe som inneholder både spillelistefilen og alle mediefiler som er lenket til den. I dette tilfellet vil appen skanne den valgte mappen, finne spillelistefilen, bygge sporlisten og importere den til musikkbiblioteket.
 
-I tillegg kan du importere flere spillelister samtidig ved å trykke på "Flere handlinger"-knappen og velge "Importer spillelister fra en mappe." Appen vil deretter skanne mappens innhold, finne støttede spillelistefiler og importere dem til biblioteket.
+I tillegg kan du importere flere spillelister samtidig ved å trykke på "Flere handlinger"-knappen, velge "Importer spilleliste" og velge flere spillelistefiler. Appen vil deretter importere alle valgte spillelister til biblioteket.
 
 ## Ofte stilte spørsmål
 
@@ -97,7 +97,7 @@ Spillelistefilen må inneholde riktige baner til mediefilene dine, og disse file
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg importere flere spillelister samtidig?" closed="true" %}}
-Ja. Bruk knappen Flere handlinger og velg "Importer spillelister fra en mappe." Appen skanner mappen for alle støttede spillelistefiler og importerer dem i ett trinn.
+Ja. Bruk knappen Flere handlinger, velg "Importer spilleliste" og velg flere spillelistefiler. Appen importerer dem alle i ett trinn.
 {{% /ls-details %}}
 
 {{% ls-details title="Må jeg opprette spillelister manuelt?" closed="true" %}}

@@ -28,18 +28,18 @@ Les formats audio les plus populaires sont pris en charge : mpeg, aifc, 3gp, avi
 
 ## Contrôles de lecture
 
-En bas de l'écran du lecteur, vous découvrirez les contrôles de lecture. Ceux-ci incluent des boutons comme « Lecture », « Pause », « Piste suivante » et « Piste précédente ». Il y a même des contrôles cachés par défaut comme « 30 sec suivantes » et « 30 sec précédentes », qui peuvent être activés dans les paramètres de l'application. Pour avancer ou reculer rapidement, utilisez un geste d'appui et maintien avec les boutons Piste suivante/précédente. Lorsque vous souhaitez accéder à une partie spécifique de la piste, utilisez le curseur de lecture.
+En bas de l'écran du lecteur, vous découvrirez les contrôles de lecture. Ceux-ci incluent des boutons comme « Lecture », « Mettre en pause », « Piste suivante » et « Piste précédente ». Il y a même des contrôles cachés par défaut comme « Saut avant » et « Saut arrière », qui peuvent être activés dans les paramètres de l'application. Pour avancer ou reculer rapidement, utilisez un geste d'appui et maintien avec les boutons Piste suivante/précédente. Lorsque vous souhaitez accéder à une partie spécifique de la piste, utilisez le curseur de lecture.
 
 ## Répétition et lecture aléatoire
 
 Lorsque vous souhaitez changer le mode de répétition, un simple tap sur le bouton de répétition fera l'affaire. Vous avez plusieurs options :
 
-- « Répéter tout » – pour boucler toutes les pistes dans votre file d'attente du lecteur.
-- « Répéter un » – pour répéter uniquement la piste actuelle.
-- « Arrêter la répétition » – pour mettre en pause la lecture lorsque la piste actuelle se termine.
-- « Pas de répétition » – pour laisser votre file d'attente se lire sans répéter.
+- « Répéter : Tout » – pour boucler toutes les pistes dans votre file d'attente du lecteur.
+- « Répéter : Un » – pour répéter uniquement la piste actuelle.
+- « Répéter : Arrêter » – pour mettre en pause la lecture lorsque la piste actuelle se termine.
+- « Répéter : Désactivé » – pour laisser votre file d'attente se lire sans répéter.
 
-Si vous êtes d'humeur à un peu d'aléatoire, l'option « Lecture aléatoire » est votre go-to. Elle mélange l'ordre de vos pistes dans la file d'attente, vous donnant une nouvelle expérience d'écoute à chaque fois. Vous pouvez facilement basculer entre « Lecture aléatoire désactivée » et « Lecture aléatoire activée ».
+Si vous êtes d'humeur à un peu d'aléatoire, l'option « Lecture aléatoire » est votre go-to. Elle mélange l'ordre de vos pistes dans la file d'attente, vous donnant une nouvelle expérience d'écoute à chaque fois. Vous pouvez facilement basculer entre « Aléatoire : Désactivé » et « Aléatoire : Activé ».
 
 ## Contrôle du volume
 
@@ -66,7 +66,7 @@ D'autre part, si vous préférez AirPlay, recherchez le bouton AirPlay en bas de
   {{< ls-card title="" subtitle="Égaliseur audio 10 bandes" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic est livré avec un égaliseur 10 bandes, complet avec des préréglages de style iPod, un préamplificateur et des paramètres d'égaliseur manuels. Pour activer l'égaliseur, appuyez simplement sur le bouton « Égaliseur » dans la barre d'outils inférieure et activez le commutateur dans le coin supérieur droit. Vous pouvez sélectionner parmi une gamme de préréglages d'égaliseur prédéfinis comme « Acoustique », « Amplificateur de basses », « Classique » et plus encore. Si vous êtes un passionné du son, vous apprécierez la possibilité d'affiner chaque bande de fréquence en utilisant des curseurs. N'hésitez pas à créer et sauvegarder vos propres préréglages d'égaliseur audio. Si une piste n'est pas assez forte, vous pouvez également ajuster le gain du préamplificateur. Nous avons des instructions plus détaillées sur la façon d'utiliser l'égaliseur [ici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic est livré avec un égaliseur 10 bandes, complet avec des préréglages de style iPod, un préamplificateur et des paramètres d'égaliseur manuels. Pour activer l'égaliseur, appuyez simplement sur le bouton « Égaliseur audio » dans la barre d'outils inférieure et activez le commutateur dans le coin supérieur droit. Vous pouvez sélectionner parmi une gamme de préréglages d'égaliseur prédéfinis comme « Acoustic », « Bass Booster », « Classical » et plus encore. Si vous êtes un passionné du son, vous apprécierez la possibilité d'affiner chaque bande de fréquence en utilisant des curseurs. N'hésitez pas à créer et sauvegarder vos propres préréglages d'égaliseur audio. Si une piste n'est pas assez forte, vous pouvez également ajuster le gain du préamplificateur. Nous avons des instructions plus détaillées sur la façon d'utiliser l'égaliseur [ici](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Barre d'outils du mode lecteur
 
@@ -77,7 +77,7 @@ Evermusic est livré avec un égaliseur 10 bandes, complet avec des préréglage
 Pour quelques styles d'écran de lecteur sélectionnés, vous trouverez une barre d'outils du mode lecteur en haut de l'écran du lecteur, juste sous la barre de navigation. Cette barre d'outils pratique abrite trois boutons.
 
 - « Rechercher » – idéal pour localiser rapidement une piste spécifique dans votre file d'attente du lecteur.
-- « Contrôle de la vitesse de lecture » – ajustez votre vitesse de lecture de 0,02x à 3,00x. Parfait pour ceux qui apprécient les livres audio et les conférences. Pour revenir aux paramètres de vitesse par défaut, appuyez simplement sur la vitesse « Normale ».
+- « Contrôle de la vitesse de lecture » – ajustez votre vitesse de lecture de 0,02x à 3,00x. Parfait pour ceux qui apprécient les livres audio et les conférences. Pour revenir aux paramètres de vitesse par défaut, appuyez simplement sur « Vitesse normale ».
 
 ## Signets audio
 
@@ -106,8 +106,8 @@ Pour afficher les commentaires de piste et les paroles intégrées, ainsi que le
 1. Ouvrez Paramètres.
 2. Allez dans Lecteur audio.
 3. Sélectionnez Personnalisation.
-4. Appuyez sur Boutons sur l'écran principal.
-5. Activez Commentaires.
+4. Appuyez sur Actions sur l'écran principal.
+5. Activez Paroles.
 
 Nous avons une instruction complète sur la façon d'afficher les paroles [ici](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -120,17 +120,17 @@ Nous avons une instruction complète sur la façon d'afficher les paroles [ici](
 Chaque chanson dans votre file d'attente du lecteur audio dispose d'un menu avec plus d'actions, auquel vous pouvez accéder en appuyant sur le bouton à trois points près du titre de la chanson. Les actions disponibles sont :
 
 - **Lire ensuite** : ajoute la chanson en haut de la file d'attente du lecteur.
-- **Ajouter à une playlist** : ajoute la chanson à une playlist, avec la possibilité de créer une nouvelle playlist.
+- **Ajouter à la playlist** : ajoute la chanson à une playlist, avec la possibilité de créer une nouvelle playlist.
 - **Ajouter aux favoris** : marque la chanson comme favorite pour un accès rapide.
-- **Télécharger** : sauvegarde la chanson dans les fichiers locaux, apparaissant dans l'onglet « Fichiers locaux » et la section « Musique hors ligne ».
+- **Télécharger** : sauvegarde la chanson dans les fichiers locaux, apparaissant dans l'onglet « Fichiers locaux » et la section « Fichiers locaux » de la bibliothèque.
 - **Modifier les balises audio** : ouvre l'éditeur de tags audio intégré pour corriger les métadonnées manquantes, modifiant la chanson sur votre stockage.
 - **Afficher dans le dossier** : révèle le dossier où le fichier audio est stocké.
 - **Afficher dans le Finder** : pour les fichiers importés depuis votre Mac, cette action révèle le dossier où le fichier audio est situé sur votre Mac.
 - **Ouvrir dans** : exporte le fichier audio vers une autre application.
 - **Supprimer de la file d'attente** : supprime la chanson sélectionnée de la file d'attente du lecteur audio.
-- **Supprimer du service cloud** : supprime la chanson de la bibliothèque musicale et du stockage cloud (veuillez noter que cette action est irréversible).
+- **Supprimer du stockage cloud** : supprime la chanson de la bibliothèque musicale et du stockage cloud (veuillez noter que cette action est irréversible).
 - **Supprimer des fichiers locaux** : supprime la chanson de la bibliothèque musicale et du stockage local (veuillez noter que cette action est irréversible).
-- **Supprimer de la bibliothèque musicale** : supprime la chanson de votre bibliothèque musicale, tout en gardant le fichier dans le stockage.
+- **Supprimer de la bibliothèque** : supprime la chanson de votre bibliothèque musicale, tout en gardant le fichier dans le stockage.
 
 ## Actions supplémentaires du lecteur
 
@@ -139,12 +139,12 @@ Appuyez sur le bouton Plus d'actions « ... » sur le côté gauche du titre de 
 - **Continuer la lecture** : reprenez là où vous en étiez, y compris la file d'attente et la position multimédia. Ceci est particulièrement utile pour les livres audio et peut être activé dans les paramètres de l'application.
 - **Rechercher** : trouvez rapidement une piste spécifique dans votre file d'attente du lecteur audio.
 - **Signets** : consultez votre liste de signets audio créés.
-- **Commentaires** : affichez les commentaires de piste et les paroles intégrées, ainsi que les fichiers LRC.
+- **Paroles** : affichez les commentaires de piste et les paroles intégrées, ainsi que les fichiers LRC.
 - **Vitesse** : ajustez la vitesse de lecture à votre convenance.
 - **Récents** : accédez à une liste de chansons récemment lues.
 - **Favoris** : consultez votre collection de chansons favorites.
 - **Égaliseur audio** : activez l'égaliseur audio.
-- **Minuteur de veille** : définissez un minuteur pour arrêter la lecture après un intervalle spécifié. Idéal pour ces moments où vous souhaitez vous endormir sur vos airs préférés.
+- **Minuteur de mise en veille** : définissez un minuteur pour arrêter la lecture après un intervalle spécifié. Idéal pour ces moments où vous souhaitez vous endormir sur vos airs préférés.
 - **Enregistrer la file d'attente dans une playlist** : vous permet de sauvegarder la file d'attente actuelle du lecteur audio dans une playlist.
 - **Supprimer la file d'attente** : effacez votre file d'attente du lecteur et arrêtez la lecture.
 - **Paramètres** : accédez aux paramètres du lecteur audio.
@@ -189,28 +189,28 @@ Contient les paramètres généraux du lecteur audio pour la file d'attente de l
 **Options disponibles :**
 
 - **Mode de répétition** : changez le mode de répétition pour spécifier le comportement du lecteur audio lorsqu'une piste termine la lecture. Vous avez plusieurs options :  
-  - « Répéter tout » – pour boucler toutes les pistes dans votre file d'attente du lecteur.  
-  - « Répéter un » – pour répéter uniquement la piste actuelle.  
-  - « Arrêter la répétition » – pour mettre en pause la lecture lorsque la piste actuelle se termine.  
-  - « Pas de répétition » – pour laisser votre file d'attente se lire sans répéter.
+  - « Répéter : Tout » – pour boucler toutes les pistes dans votre file d'attente du lecteur.  
+  - « Répéter : Un » – pour répéter uniquement la piste actuelle.  
+  - « Répéter : Arrêter » – pour mettre en pause la lecture lorsque la piste actuelle se termine.  
+  - « Répéter : Désactivé » – pour laisser votre file d'attente se lire sans répéter.
 
-- **Mode de lecture aléatoire** : changez l'ordre des pistes de manière aléatoire. Cette action change l'ordre des pistes dans la file d'attente et les pistes sont lues une par une avec le nouvel ordre. Valeurs disponibles : « Lecture aléatoire désactivée », « Lecture aléatoire activée ».
+- **Mode de lecture aléatoire** : changez l'ordre des pistes de manière aléatoire. Cette action change l'ordre des pistes dans la file d'attente et les pistes sont lues une par une avec le nouvel ordre. Valeurs disponibles : « Aléatoire : Désactivé », « Aléatoire : Activé ».
 
-- **Processeur audio** : valeurs possibles : AVFoundation et CoreAudio. Par défaut, le processeur audio AVFoundation est utilisé. Cependant, en raison d'un problème connu avec le processeur audio AVFoundation dans les versions iOS 17.0 à 17.6, la fonctionnalité de lecture crossfade et l'égaliseur audio ne peuvent pas être utilisés simultanément. Pour profiter à la fois de la lecture crossfade et de l'égaliseur audio sur iOS 17.0-17.6, passez au processeur audio CoreAudio.
+- **Moteur de lecture** : valeurs possibles : Standard (AVFoundation) et Effets sonores (CoreAudio). Par défaut, le moteur de lecture Standard est utilisé. La lecture en fondu enchaîné, l'audio spatial et l'algorithme de hauteur audio ne fonctionnent qu'avec Standard ; la lecture sans blanc, les effets audio, la correction de la hauteur, ainsi que la fréquence d'échantillonnage et le nombre de canaux de sortie audio ne fonctionnent qu'avec Effets sonores. Lorsque vous activez le crossfade ou la lecture sans blanc, l'application bascule vers le moteur qui les prend en charge. L'égaliseur audio fonctionne avec les deux moteurs, mais sur iPhone et iPad sous iOS 17.0-17.6, il ne peut pas être utilisé en même temps que le crossfade en raison d'un problème connu d'iOS.
 
-- **Fréquence d'échantillonnage de sortie audio** : cela vous permet de définir la fréquence d'échantillonnage de sortie audio de 8 KHz à 384 KHz. Cette fonctionnalité est disponible si le processeur audio CoreAudio est sélectionné.
+- **Fréquence d'échantillonnage de sortie audio** : cela vous permet de définir la fréquence d'échantillonnage de sortie audio de 8 KHz à 384 KHz. Cette fonctionnalité est disponible si le moteur de lecture Effets sonores est sélectionné.
 
-- **Nombre de canaux de sortie audio** : cela vous permet de définir le nombre de canaux de sortie audio. Les valeurs possibles sont MONO et STÉRÉO. Cette fonctionnalité est disponible si le processeur audio CoreAudio est sélectionné.
+- **Nombre de canaux de sortie audio** : cela vous permet de définir le nombre de canaux de sortie audio. Les valeurs possibles sont MONO et STÉRÉO. Cette fonctionnalité est disponible si le moteur de lecture Effets sonores est sélectionné.
 
 - **Algorithme de hauteur audio** : cela vous permet de définir l'algorithme de hauteur audio qui sera appliqué pour la correction de hauteur. Les valeurs disponibles sont « Domaine temporel », « Spectral » et « Vitesse variable ». Utile si vous devez augmenter la vitesse de lecture.
 
-- **Audio spatial** : l'audio spatial utilise des méthodes psychoacoustiques pour créer une expérience audio plus immersive. Les valeurs possibles sont : Désactivé, Mono et Stéréo, Multicanal, Mono Stéréo Multicanal.
+- **Audio spatial** : l'audio spatial utilise des méthodes psychoacoustiques pour créer une expérience audio plus immersive. Les valeurs possibles sont : Désactivé, Mono et Stéréo, Multicanal, Mono, stéréo et multicanal.
 
 - **Mode de sortie audio** : (disponible sur iOS uniquement) vous permet de définir le mode mixte de sortie audio pour que l'audio de cette application se mélange avec d'autres applications. [Instructions disponibles ici].
 
-- **Sauvegarder la position de lecture** : garantit que l'application sauvegarde et restaure la position de lecture pour les chansons dans votre bibliothèque musicale.
+- **Enregistrer la position de lecture** : garantit que l'application sauvegarde et restaure la position de lecture pour les chansons dans votre bibliothèque musicale.
 
-- **Sauvegarder l'état du lecteur audio** : sauvegarde l'état de votre lecteur audio avant de fermer l'application.
+- **Enregistrer la file d’attente de lecture** : enregistre votre file d'attente de lecture avant de fermer l'application.
 
 Une fois que vous avez activé ces deux fonctionnalités, ouvrez n'importe quel dossier, album, artiste ou genre dans Evermusic. Vous remarquerez un bouton « Continuer la lecture » en haut de l'écran. Appuyez pour reprendre.
 
@@ -221,7 +221,7 @@ Vous permet de personnaliser l'apparence de l'écran du lecteur audio et de conf
 - **Style de l'écran du lecteur audio** : choisissez la position des composants sur l'écran principal du lecteur audio.
 - **Style de défilement des pochettes d'album** : sélectionnez le style de défilement préféré pour les pochettes d'album.
 - **Éléments supplémentaires** : activez « Informations sur le format audio » et « Curseur de volume audio » pour les afficher sur l'écran du lecteur audio.
-- **Actions de l'écran principal** : choisissez les boutons visibles comme Répéter, Lecture aléatoire, Minuteur de veille, Chromecast, AirPlay, Signets, Vitesse, Paroles, etc.
+- **Actions sur l'écran principal** : choisissez les boutons visibles comme Répéter, Lecture aléatoire, Minuteur de mise en veille, Chromecast, AirPlay, Signets, Vitesse, Paroles, etc.
 - **Contrôles de lecture sur l'écran de verrouillage** : activez Passer du temps, Ajouter un signet, Ajouter aux favoris et d'autres contrôles sur l'écran de verrouillage.
 - **Boutons de saut de temps** : sélectionnez l'intervalle de temps pour les boutons de saut.
 
@@ -230,7 +230,7 @@ Vous permet de personnaliser l'apparence de l'écran du lecteur audio et de conf
 - **Type de réseau** : choisissez entre Wi-Fi ou Wi-Fi et Données cellulaires.
 - **Temps de préchargement** : définissez l'intervalle de mise en mémoire tampon.
 - **Utiliser l'URL directe** : activez le streaming direct si pris en charge.
-- **Optimiser le chargement des chansons** : améliorez la stabilité pour le processeur audio AVFoundation.
+- **Optimiser le chargement des fichiers** : améliorez la stabilité pour le moteur de lecture Standard.
 
 ### Égaliseur audio
 
@@ -242,17 +242,17 @@ Cela vous permet d'ajuster la vitesse de lecture du lecteur audio. Si vous avez 
 
 ### Lecture crossfade
 
-Le crossfade permet aux chansons de s'enchaîner de manière transparente dans un mix continu. La chanson suivante commence à jouer quelques secondes avant que la chanson actuelle ne se termine. Veuillez noter que le crossfade n'est pas disponible pour AirPlay et Google Chromecast. Sur cet écran, vous pouvez sélectionner la durée pendant laquelle la chanson actuelle et la chanson suivante jouent simultanément. Si vous rencontrez des problèmes avec la lecture crossfade et l'égaliseur audio simultanément, envisagez de changer le processeur audio comme décrit ci-dessus.
+Le crossfade permet aux chansons de s'enchaîner de manière transparente dans un mix continu. La chanson suivante commence à jouer quelques secondes avant que la chanson actuelle ne se termine. Veuillez noter que le crossfade n'est pas disponible pour AirPlay et Google Chromecast. Sur cet écran, vous pouvez sélectionner la durée pendant laquelle la chanson actuelle et la chanson suivante jouent simultanément. Le crossfade ne fonctionne qu'avec le moteur de lecture Standard et, sous iOS 17.0-17.6, il ne peut pas être utilisé en même temps que l'égaliseur audio.
 
-### Lecture sans coupure
+### Lecture sans blanc
 
-La lecture sans coupure garantit que les chansons se lisent sans interruptions ni silence entre elles. C'est parfait pour des genres comme la musique classique, les enregistrements live et les albums conceptuels. Si vous avez des problèmes avec la lecture sans coupure, envisagez de changer le processeur audio comme décrit ci-dessus.
+La lecture sans blanc garantit que les chansons se lisent sans interruptions ni silence entre elles. C'est parfait pour des genres comme la musique classique, les enregistrements live et les albums conceptuels. La lecture sans blanc ne fonctionne qu'avec le moteur de lecture Effets sonores ; son activation fait basculer le moteur sur Effets sonores et désactive le crossfade.
 
 ### Cache de lecture
 
 Les chansons dans la file d'attente du lecteur audio seront téléchargées automatiquement pour une lecture fluide. Si vous téléchargez des fichiers audio manuellement, vous pouvez désactiver cette option pour éviter les doublons. Vous pouvez également configurer la taille du cache du lecteur audio ici.
 
-### Minuteur de veille
+### Minuteur de mise en veille
 
 Vous permet d'activer un minuteur pour arrêter la lecture après un délai spécifié. Si vous avez besoin d'ajustements plus précis, activez le mode précis en appuyant sur l'icône de configuration dans le coin supérieur droit.
 

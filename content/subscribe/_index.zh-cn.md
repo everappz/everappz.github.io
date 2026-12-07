@@ -54,7 +54,7 @@ sidebar:
 {{< ls-hero-paragraph >}}
 加入那些从 Everappz 团队获取最新消息和独家优惠的人群。  
 别忘了在社交媒体上关注我们，获取应用的最新消息和更新。  
-订阅即表示您同意我们的[隐私政策](/legal/privacy-policy)并接受[条款和条件](/legal/terms-and-conditions/)。
+订阅即表示你同意我们的[隐私政策](/legal/privacy-policy)并接受[条款和条件](/legal/terms-and-conditions/)。
 {{< /ls-hero-paragraph >}}
 
 </div>

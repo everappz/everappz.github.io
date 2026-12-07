@@ -50,10 +50,6 @@ También puedes tocar **Restaurar Compras** en los ajustes de la app. Después, 
 
 Para restaurar tu compra en un dispositivo nuevo, usa **Compras → Restaurar Compras**. Verás la lista de tus compras. Si falta algo, verifica que el dispositivo esté conectado a la misma cuenta de iTunes que se usó para realizar las compras y que iCloud esté activado.
 
-### Probar Premium Gratis
-
-Puedes actualizar a la versión Premium de forma gratuita por tiempo limitado usando este menú. Mira un breve anuncio o comparte la app con amigos para desbloquear Premium temporalmente.
-
 ### Compras
 
 Restaura compras anteriores desde este menú. Si encuentras errores de activación, intenta activar la opción **Restaurar Compras al Iniciar la App**.
@@ -78,28 +74,28 @@ Esta subsección contiene ajustes generales de cola de reproducción, salida de 
 
 Especifica el comportamiento del reproductor de audio cuando una pista finaliza la reproducción:
 
-- **Repetir Todo** – repite en bucle todas las pistas de tu cola del reproductor.
-- **Repetir Una** – repite solo la pista actual.
-- **Repetir Parar** – pausa la reproducción cuando termina la pista actual.
-- **Sin Repetición** – deja que tu cola se reproduzca sin repetir.
+- **Repetir: Todo** – repite en bucle todas las pistas de tu cola del reproductor.
+- **Repetir: Uno** – repite solo la pista actual.
+- **Repetir: Detener** – pausa la reproducción cuando termina la pista actual.
+- **Repetir: Desactivado** – deja que tu cola se reproduzca sin repetir.
 
 #### Modo Aleatorio
 
-Reproduce las pistas en un orden aleatorio. Esto baraja la cola y reproduce las pistas de una en una en el nuevo orden. Valores disponibles: **Aleatorio desactivado** y **Aleatorio activado**.
+Reproduce las pistas en un orden aleatorio. Esto baraja la cola y reproduce las pistas de una en una en el nuevo orden. Valores disponibles: **Aleatorio: Desactivado** y **Aleatorio: Activado**.
 
-#### Procesador de Audio
+#### Motor de reproducción
 
-Valores posibles: **AVFoundation** y **CoreAudio**. De forma predeterminada, se usa AVFoundation. Debido a un problema conocido con AVFoundation en iOS 17.0–17.6, el crossfade y el ecualizador de audio no se pueden usar al mismo tiempo. Para disfrutar de ambos en esas versiones de iOS, cambia al procesador de audio CoreAudio.
+Valores posibles: **Estándar** (AVFoundation) y **Efectos de sonido** (CoreAudio). De forma predeterminada, se usa el motor Estándar. La reproducción con fundido cruzado, el audio espacial y el algoritmo de tono de audio solo funcionan con Estándar. La reproducción sin pausas, los efectos de audio, la corrección de tono y la frecuencia de muestreo y el número de canales de salida de audio solo funcionan con Efectos de sonido. Cuando activas el fundido cruzado o la reproducción sin pausas, la app cambia al motor que lo admite. El ecualizador de audio funciona con ambos motores, pero en iPhone y iPad con iOS 17.0–17.6 no se puede usar junto con el fundido cruzado debido a un problema conocido de iOS: al activar uno se desactiva el otro.
 
-Si experimentas problemas con la reproducción sin pausas usando AVFoundation, prueba también CoreAudio. Las únicas limitaciones de CoreAudio son la transmisión por internet de algunas emisoras de radio y ciertos formatos de audio, ya que no admite todos los formatos de audio del sistema (como M4A y algunos otros).
+Las únicas limitaciones de Efectos de sonido son la transmisión por internet de algunas emisoras de radio y ciertos formatos de audio, ya que no admite todos los formatos de audio del sistema (como M4A y algunos otros).
 
 #### Frecuencia de Muestreo de Salida de Audio
 
-Establece la frecuencia de muestreo de salida de audio de 8 KHz a 384 KHz. Esta opción solo está disponible cuando se selecciona el procesador CoreAudio.
+Establece la frecuencia de muestreo de salida de audio de 8 KHz a 384 KHz. Esta opción solo está disponible cuando se selecciona el motor de reproducción Efectos de sonido.
 
 #### Número de Canales de Salida de Audio
 
-Establece el número de canales de salida de audio — **MONO** o **ESTÉREO**. Esta opción solo está disponible cuando se selecciona el procesador CoreAudio.
+Establece el número de canales de salida de audio — **MONO** o **ESTÉREO**. Esta opción solo está disponible cuando se selecciona el motor de reproducción Efectos de sonido.
 
 #### Algoritmo de Tono de Audio
 
@@ -107,7 +103,7 @@ Elige el algoritmo utilizado para la corrección de tono. Los valores disponible
 
 #### Audio Espacial
 
-El audio espacial utiliza métodos psicoacústicos para crear una experiencia de audio más envolvente en auriculares y configuraciones de altavoces compatibles. Valores posibles: **Desactivado**, **Mono y Estéreo**, **Multicanal**, **Mono Estéreo Multicanal**.
+El audio espacial utiliza métodos psicoacústicos para crear una experiencia de audio más envolvente en auriculares y configuraciones de altavoces compatibles. Valores posibles: **Desactivado**, **Mono y Estéreo**, **Multicanal**, **Mono, estéreo y multicanal**.
 
 #### Modo de Salida de Audio
 
@@ -117,9 +113,9 @@ Disponible solo en iOS. Te permite activar el modo mixto para que el audio de es
 
 Asegura que la aplicación guarde y restaure la posición de reproducción de las canciones en tu biblioteca musical.
 
-#### Guardar Estado del Reproductor de Audio
+#### Guardar cola de reproducción
 
-Guarda el estado del reproductor de audio antes de cerrar la aplicación, facilitando la reanudación desde donde lo dejaste.
+Guarda la cola de reproducción antes de cerrar la aplicación, facilitando la reanudación desde donde lo dejaste.
 
 Una vez que ambas funciones estén activadas, abre cualquier carpeta, álbum, artista o género. Verás una acción **Continuar Reproducción** en la parte superior de la pantalla, junto con la última canción guardada y la posición de reproducción. Toca **Continuar Reproducción** para restaurar. Para reanudar la reproducción de un archivo individual, simplemente tócalo.
 
@@ -139,9 +135,9 @@ Elige el estilo de desplazamiento de las portadas de álbumes en la pantalla del
 
 Activa elementos extra en la pantalla del reproductor de audio. **Información de Formato de Audio** muestra la información técnica de la pista que se está reproduciendo encima de la portada; **Control Deslizante de Volumen de Audio** muestra el control deslizante de salida de audio debajo de los controles de reproducción.
 
-#### Acciones de la Pantalla Principal
+#### Acciones en la pantalla principal
 
-Configura qué botones son visibles en la pantalla principal del reproductor de audio. Las opciones disponibles incluyen Modo de Repetición y Aleatorio, Siguiente y Anterior Canción, Salto de Tiempo, Temporizador de Reposo, Google Chromecast, AirPlay y Bluetooth, Ecualizador de Audio, Búsqueda, **Marcadores**, Velocidad, Añadir Marcador, Añadir a **Favoritos**, **Comentarios** y más.
+Configura qué botones son visibles en la pantalla principal del reproductor de audio. Las opciones disponibles incluyen Modo de Repetición y Aleatorio, Siguiente pista y Pista anterior, Salto de Tiempo, Temporizador de Reposo, Google Chromecast, AirPlay y Bluetooth, Ecualizador de Audio, Búsqueda, **Marcadores**, Velocidad, Añadir Marcador, Añadir a **Favoritos**, **Letra** y más.
 
 #### Controles de Reproducción en la Pantalla de Bloqueo
 
@@ -165,7 +161,7 @@ Cuando está activado, se usa una URL directa para cargar la canción si el serv
 
 #### Optimizar Carga de Archivos
 
-Cuando está activado, el sistema optimiza la carga de canciones para el procesador de audio AVFoundation, lo que puede mejorar la estabilidad de la reproducción. La app usa la tecnología descrita [aquí](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
+Cuando está activado, el sistema optimiza la carga de canciones para el motor de reproducción Estándar, lo que puede mejorar la estabilidad de la reproducción. La app usa la tecnología descrita [aquí](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/).
 
 ### Ecualizador de Audio
 
@@ -181,11 +177,11 @@ Ajusta la velocidad de reproducción del reproductor de audio. Para un control m
 
 ### Reproducción con Crossfade
 
-El crossfade permite que las canciones fluyan sin interrupciones en una mezcla continua — la siguiente canción comienza a reproducirse unos segundos antes de que termine la actual. El crossfade no está disponible para AirPlay y Google Chromecast. En esta pantalla, elige cuánto tiempo se reproducen simultáneamente la canción actual y la siguiente. Si experimentas problemas con el crossfade y el ecualizador de audio al mismo tiempo, cambia el procesador de audio como se describe arriba.
+El crossfade permite que las canciones fluyan sin interrupciones en una mezcla continua — la siguiente canción comienza a reproducirse unos segundos antes de que termine la actual. El crossfade no está disponible para AirPlay y Google Chromecast. En esta pantalla, elige cuánto tiempo se reproducen simultáneamente la canción actual y la siguiente. El crossfade solo funciona con el motor de reproducción Estándar y, en iOS 17.0–17.6, no se puede usar junto con el ecualizador de audio (consulta **Motor de reproducción** más arriba).
 
 ### Reproducción Sin Pausas
 
-La reproducción sin pausas asegura que las canciones se reproduzcan sin ninguna interrupción o silencio entre ellas. Es perfecta para música clásica, grabaciones en vivo y álbumes conceptuales. Si tienes problemas con la reproducción sin pausas, cambia el procesador de audio como se describe arriba.
+La reproducción sin pausas asegura que las canciones se reproduzcan sin ninguna interrupción o silencio entre ellas. Es perfecta para música clásica, grabaciones en vivo y álbumes conceptuales. La reproducción sin pausas solo funciona con el motor de reproducción Efectos de sonido. Al activarla, el motor cambia a Efectos de sonido y se desactiva el crossfade.
 
 ### Caché de Reproducción
 
@@ -199,57 +195,53 @@ Activa un temporizador para detener la reproducción después de un tiempo de es
 
 Los ajustes de la biblioteca musical — sincronización automática, lectura de metadatos, carga de portadas de álbumes, listas de reproducción, recientes y favoritos — están aquí.
 
-### Lectura de Metadatos
+### Análisis de metadatos
 
 Cuando añades pistas a la biblioteca, el lector de metadatos las procesa en segundo plano y las organiza por Artista, Álbum, Género y Compositor. Puedes ajustar la velocidad de lectura de metadatos para cargar datos más rápido (a costa de más batería). También puedes deshabilitar completamente el lector de metadatos y mostrar nombres de archivos en lugar de información de etiquetas.
 
 El lector de metadatos solo actualiza la base de datos de la biblioteca musical; no altera los archivos almacenados en tu cuenta en la nube o en el almacenamiento local. Si necesitas editar los metadatos de archivos de audio, usa el editor de etiquetas integrado a través de la acción correspondiente en el menú de opciones.
 
-Cuando la opción **Lectura de Metadatos en Segundo Plano** está activada, el lector continúa trabajando en modo de segundo plano. Si la app consume demasiada energía durante la reproducción, iOS puede suspenderla.
+Cuando la opción **Escaneo en segundo plano** está activada, el lector continúa trabajando en modo de segundo plano. Si la app consume demasiada energía durante la reproducción, iOS puede suspenderla.
 
-Si tienes una colección musical grande, es recomendable realizar la sincronización de metadatos en la versión de escritorio de la aplicación. Luego puedes transferir la biblioteca musical sincronizada a iOS usando la función **Copia de Seguridad y Restauración**.
+Si tienes una colección musical grande, es recomendable realizar la sincronización de metadatos en la versión de escritorio de la aplicación. Luego puedes transferir la biblioteca musical sincronizada a iOS usando la función **Copia de seguridad y restauración**.
 
-Cuando la opción **Normalizar Codificación de Metadatos** está activada, la app normaliza automáticamente la codificación de metadatos para todas las canciones. Esto soluciona problemas donde la codificación de etiquetas de audio está dañada (por ejemplo, después de editar archivos en un PC con Windows) y evita que aparezcan caracteres incorrectos en la información de las pistas.
+Cuando la opción **Normalizar la codificación de metadatos** está activada, la app normaliza automáticamente la codificación de metadatos para todas las canciones. Esto soluciona problemas donde la codificación de etiquetas de audio está dañada (por ejemplo, después de editar archivos en un PC con Windows) y evita que aparezcan caracteres incorrectos en la información de las pistas.
 
 **Recargar Metadatos** marca cada archivo de tu biblioteca musical como que tiene metadatos faltantes, lo que hace que el lector de metadatos actualice cada registro.
 
-**Iniciar Lectura de Metadatos** activa el lector de metadatos manualmente. El progreso se muestra debajo de la acción.
+**Iniciar análisis de metadatos** activa el lector de metadatos manualmente. El progreso se muestra debajo de la acción.
 
-### Sincronización en Línea
+### Análisis del almacenamiento en la nube
 
-La sincronización automática de música en línea añade pistas de los servicios en la nube conectados a la biblioteca musical automáticamente. Para activarla, abre los ajustes de la biblioteca musical y selecciona las carpetas de sincronización.
+La sincronización automática de música en línea añade pistas de los servicios en la nube conectados a la biblioteca musical automáticamente. Para activarla, abre **Análisis del almacenamiento en la nube** en los ajustes de la biblioteca y selecciona **Carpetas en la nube**.
 
-Con esta opción activada, la aplicación escanea las carpetas seleccionadas, identifica los archivos de audio compatibles y los añade a tu biblioteca. Inicia o detén la sincronización con la acción de menú correspondiente.
+Con esta opción activada, la aplicación escanea las carpetas seleccionadas, identifica los archivos de audio compatibles y los añade a tu biblioteca. Inicia o detén la sincronización con la acción **Iniciar análisis** / **Detener análisis**.
 
-La sincronización en línea solo se ejecuta cuando la app está en primer plano, por lo que sincronizar una biblioteca grande puede llevar algún tiempo. Para acelerar el proceso, mantén la app abierta, conéctate a una fuente de energía y activa **Pantalla → Siempre Activa** en los ajustes.
+La sincronización en línea solo se ejecuta cuando la app está en primer plano, por lo que sincronizar una biblioteca grande puede llevar algún tiempo. Para acelerar el proceso, mantén la app abierta, conéctate a una fuente de energía y activa **Ventana → Evitar el bloqueo de pantalla** en los ajustes.
 
-Alternativamente, realiza la sincronización en línea en la versión de escritorio de la app y transfiere la biblioteca musical a iOS usando **Copia de Seguridad y Restauración**.
+Alternativamente, realiza la sincronización en línea en la versión de escritorio de la app y transfiere la biblioteca musical a iOS usando **Copia de seguridad y restauración**.
 
-También puedes elegir con qué frecuencia se ejecuta la sincronización en línea. Establecer el intervalo en **Inmediatamente** activa una sincronización cada vez que abres la aplicación.
+También puedes elegir con qué frecuencia se ejecuta la sincronización en línea con **Intervalo de análisis**. Establecer el intervalo en **Inmediatamente** activa una sincronización cada vez que abres la aplicación.
 
-### Sincronización Sin Conexión
+### Análisis del almacenamiento local
 
-Configura la sincronización de música sin conexión.
+Analiza el almacenamiento local, incluidos los archivos de esta aplicación y los archivos de este dispositivo, para añadir archivos multimedia a tu biblioteca.
 
-#### Carpetas Sin Conexión Sincronizadas
+#### Análisis de carpetas locales
 
-Cuando marcas una carpeta en línea en tu servidor en la nube como disponible sin conexión (usando el menú **Más Acciones**), aparece aquí. El contenido de la carpeta se descarga en **Archivos Locales → Carpetas sin conexión**. Cuando la carpeta en línea cambia (archivos añadidos, eliminados o actualizados), la app comprueba los cambios y actualiza la copia local en tu dispositivo.
+Toca **Iniciar análisis** para escanear todas las carpetas locales en el directorio de Documentos de la aplicación en busca de archivos de audio compatibles. Los archivos encontrados se añaden a la biblioteca musical automáticamente. Usa **Intervalo de análisis de carpetas locales** para elegir con qué frecuencia ocurre; **Cada vez que se abre la aplicación** analiza en cada inicio. Los archivos ubicados en tu dispositivo pero fuera del directorio de Documentos de la aplicación no se pueden analizar a menos que conectes su carpeta (ver más abajo), debido a las restricciones de seguridad de iOS/macOS.
 
-En esta pantalla puedes iniciar manualmente la sincronización de carpetas sin conexión, revelar la carpeta sin conexión en su carpeta contenedora y deshabilitar el modo sin conexión para la carpeta. Deshabilitar el modo sin conexión elimina todas las copias locales de archivos de tu dispositivo.
+#### Análisis de carpetas externas
 
-#### Intervalo de Tiempo
+Analiza las carpetas de tu dispositivo que has conectado a la app. Elige qué carpetas conectadas se analizan en **Carpetas externas** y con qué frecuencia en **Intervalo de análisis de carpetas externas**.
 
-Elige con qué frecuencia la app comprueba las carpetas sin conexión en busca de modificaciones.
-
-#### Iniciar Escaneo de Carpetas Locales
-
-Escanea todas las carpetas locales en el directorio de Documentos de la aplicación en busca de archivos de audio compatibles. Los archivos encontrados se añaden a la biblioteca musical automáticamente. Los archivos ubicados en tu dispositivo pero fuera del directorio de Documentos de la aplicación deben añadirse a la biblioteca musical manualmente, ya que la app no puede acceder a ellos debido a las restricciones de seguridad de iOS/macOS.
+Las carpetas sin conexión (carpetas en la nube que has hecho disponibles sin conexión) no forman parte de esta pantalla. Gestiónalas en **Gestor de archivos → Carpetas sin conexión sincronizadas** y configura con qué frecuencia se comprueban en **Gestor de archivos → Intervalo de sincronización de carpetas sin conexión**.
 
 **Importante:** Es recomendable iniciar periódicamente la sincronización de música sin conexión para mantener tu biblioteca musical actualizada con tus archivos locales.
 
 ### Personalización
 
-Configura el estilo de la pantalla de la biblioteca musical. Hay tres opciones disponibles: **Menú simple**, **Menú agrupado** y **Menú por pestañas**. También puedes activar o desactivar las portadas de álbumes en la pantalla de detalles del álbum.
+Configura el estilo de la pantalla de la biblioteca musical. Hay dos opciones disponibles: **Menú simple** y **Menú con pestañas**. También puedes activar o desactivar las portadas de álbumes en la pantalla de detalles del álbum.
 
 ### Portadas de Álbumes
 
@@ -258,7 +250,7 @@ Elige cómo la aplicación carga y almacena las portadas de álbumes.
 - **Tipo de red** — elige **Wi-Fi** o **Wi-Fi y Datos Móviles** para las descargas de portadas.
 - **Cargar Portadas de Álbumes para Archivos en Línea** — cuando está activado, se cargan portadas de álbumes incrustadas para archivos almacenados en almacenamiento en la nube. Esto puede usar datos de red adicionales.
 - **Buscar en la Carpeta** — cuando está activado, si una pista no tiene portada incrustada, la app busca imágenes JPEG o PNG en la misma carpeta y las usa como portada del álbum.
-- **Calidad de Portada** — selecciona la calidad de las portadas de álbumes almacenadas en tu dispositivo.
+- **Calidad** — selecciona la calidad de las portadas de álbumes almacenadas en tu dispositivo.
 - **Mostrar en Carpeta** — abre la carpeta donde se almacenan en caché las portadas de álbumes para que puedas gestionarlas o hacer copias de seguridad de ellas.
 - **Eliminar Todo** — elimina las portadas de álbumes almacenadas en caché para liberar espacio de almacenamiento y forzar a la app a recargarlas a pedido.
 
@@ -271,8 +263,8 @@ Activa la opción para añadir la misma canción a una lista de reproducción do
 Gestiona tu lista de canciones reproducidas recientemente.
 
 - **Eliminar Lista** — elimina toda la lista de canciones reproducidas recientemente.
-- **Cambiar Tamaño de Lista** — establece el número de elementos que aparecen en la lista.
-- **Exportar Lista de Canciones** — exporta tu lista de canciones reproducidas recientemente como M3U, CSV o TXT. Las instrucciones detalladas están disponibles [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Número de elementos en la lista** — establece el número de elementos que aparecen en la lista.
+- **Exportar lista** — exporta tu lista de canciones reproducidas recientemente como M3U, CSV o TXT. Las instrucciones detalladas están disponibles [aquí](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favoritos
 
@@ -280,9 +272,9 @@ Gestiona la lista de tus canciones favoritas.
 
 - **Edición Simultánea** — cuando está activado, añadir una canción a favoritos la añade tanto en la biblioteca musical como en la sección de archivos simultáneamente.
 - **Eliminar Lista** — elimina toda la lista de canciones favoritas.
-- **Exportar Lista de Canciones** — como en Recientes, exporta favoritos como M3U, CSV o TXT.
+- **Exportar lista** — como en Recientes, exporta favoritos como M3U, CSV o TXT.
 
-### Eliminar Biblioteca Musical
+### Eliminar biblioteca
 
 Borra la base de datos de la biblioteca musical. Tus archivos de música en el almacenamiento no se ven afectados.
 
@@ -294,11 +286,11 @@ Activa la pantalla de protección con contraseña si quieres proteger los datos 
 
 La sección Gestor de Archivos controla cómo se transfieren, almacenan y previsualizan los archivos.
 
-### Transferencias de Archivos
+### Tipo de red para transferencias de archivos
 
 Elige tu preferencia de red para descargar archivos a tu dispositivo.
 
-### Número Máximo de Tareas Paralelas
+### Límite de transferencia de archivos en paralelo
 
 Establece el número de hilos de descarga paralelos. Un número más alto acelera las descargas pero requiere más batería.
 
@@ -316,13 +308,13 @@ Elige el directorio de descargas predeterminado, o haz que la app te pregunte ca
 
 ### Carpetas Sin Conexión Sincronizadas
 
-Gestiona la sincronización sin conexión para las carpetas seleccionadas. Para activar la sincronización sin conexión, toca el botón de tres puntos junto a una carpeta y selecciona **Modo Disponible Sin Conexión**. Los nuevos archivos añadidos a la carpeta en la nube se descargan automáticamente a tu dispositivo. Lee más sobre los modos sin conexión [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Gestiona la sincronización sin conexión para las carpetas seleccionadas. Para activar la sincronización sin conexión, toca el botón de tres puntos junto a una carpeta y selecciona **Activar modo sin conexión**. El contenido de la carpeta se descarga en **Archivos Locales → Carpetas sin conexión**, y los nuevos archivos añadidos a la carpeta en la nube se descargan automáticamente a tu dispositivo. En esta pantalla puedes iniciar manualmente la sincronización de carpetas sin conexión, revelar la carpeta sin conexión en su carpeta contenedora y desactivar el modo sin conexión para la carpeta. Desactivar el modo sin conexión elimina todas las copias locales de archivos de tu dispositivo. Lee más sobre los modos sin conexión [aquí](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Intervalo de Tiempo
+### Intervalo de sincronización de carpetas sin conexión
 
 Elige con qué frecuencia se sincronizan las carpetas sin conexión. **Inmediatamente** activa una sincronización cada vez que abres la app.
 
-### Mostrar Nombres de Archivo Completos
+### Mostrar todas las extensiones de nombre de archivo
 
 Muestra los nombres de archivo completos, incluidas las extensiones, en el gestor de archivos.
 
@@ -330,17 +322,17 @@ Muestra los nombres de archivo completos, incluidas las extensiones, en el gesto
 
 Deshabilita la edición de archivos en línea para cambiar al modo de solo lectura para los servicios en la nube conectados y evitar eliminaciones accidentales. Esta acción elimina las operaciones de edición de archivos de la interfaz de usuario.
 
-### Copiar Archivos al Abrir
+### Al abrir archivos externos en esta aplicación
 
 Especifica cómo la app gestiona los archivos importados desde otras aplicaciones.
 
-### Miniaturas de Archivos
+### Almacenamiento de miniaturas
 
 Gestiona y elimina las miniaturas de archivos generadas para liberar espacio de almacenamiento.
 
-### Eliminar Archivos Temporales
+### Archivos temporales
 
-Limpia la carpeta de caché de la aplicación para recuperar espacio de almacenamiento.
+Toca **Eliminar todo** para limpiar la carpeta de caché de la aplicación para recuperar espacio de almacenamiento.
 
 ## Editor de Etiquetas de Audio
 
@@ -354,11 +346,11 @@ Elige el método de escalado utilizado cuando se guarda una portada de álbum en
 
 Cuando está activado, la aplicación actualiza automáticamente los metadatos de un archivo en el servidor en la nube después de que termines de editarlo.
 
-### Eliminar Archivo Después de Editar en Línea
+### Editar archivos en línea
 
 Elige si la aplicación debe eliminar la copia descargada después de terminar la edición de un archivo en línea en un servidor en la nube.
 
-### Botones de Pantalla Principal
+### Botones en la pantalla principal
 
 Elige qué botones son visibles en la pantalla principal del editor de etiquetas de audio.
 
@@ -376,11 +368,11 @@ Cambia los ajustes de CarPlay aquí. Este menú también está disponible dentro
 
 Configura las opciones de ordenación para todas las pantallas de CarPlay.
 
-### Límite de Carga de Contenido
+### Elementos por página
 
 Elige si la app usa paginación en la pantalla de CarPlay. La paginación mantiene los menús respondiendo en dispositivos con memoria limitada y bibliotecas grandes.
 
-### Color de Degradado de Iconos del Menú
+### Esquema de colores
 
 Selecciona el esquema de color para la pantalla de inicio de CarPlay.
 
@@ -388,9 +380,9 @@ Selecciona el esquema de color para la pantalla de inicio de CarPlay.
 
 Deshabilita las imágenes en la pantalla de CarPlay para optimizar la velocidad de carga y reducir el uso de memoria en bibliotecas grandes.
 
-### Pausar Reproducción al Conectar
+### Reanudar al conectar un dispositivo
 
-Activa esto para evitar audio repentino y fuerte cuando conectas tu dispositivo a CarPlay.
+Esta opción ahora se encuentra en **Reproductor de audio → General**. Está desactivada de forma predeterminada: si la reproducción se pausó porque CarPlay, los auriculares u otro dispositivo de audio se desconectaron, no vuelve a empezar automáticamente cuando el dispositivo se conecta, lo que evita un audio repentino y fuerte. Actívala si quieres que la reproducción se reanude automáticamente.
 
 ## Wi-Fi Drive
 
@@ -416,7 +408,7 @@ Modifica el estilo de fondo de la aplicación. Actualmente, la única opción es
 
 Ajusta cómo se muestran los elementos en las listas. Útil en pantallas pequeñas — puedes dejar que la app ajuste automáticamente la altura de las filas según el contenido, o mostrar iconos más pequeños en las celdas de la lista para dar más espacio al texto.
 
-### Límite de Carga de Contenido
+### Elementos por página
 
 De forma predeterminada, la aplicación usa paginación para acelerar la carga de contenido. Puedes deshabilitar la paginación para cargar todo a la vez.
 
@@ -424,13 +416,13 @@ De forma predeterminada, la aplicación usa paginación para acelerar la carga d
 
 Cambia el estilo de presentación de la sección **Archivos Locales**.
 
-### Estilo de la Pantalla de Biblioteca Musical
+### Estilo de pantalla de la biblioteca
 
-Personaliza el aspecto de la pantalla de **Biblioteca Musical**.
+Personaliza el aspecto de la pantalla de **Biblioteca** en **Biblioteca → Personalización**.
 
 ### Estilo de la Pantalla del Reproductor de Audio
 
-Configura el aspecto de la pantalla del **Reproductor de Audio**.
+Configura el aspecto de la pantalla del **Reproductor de Audio** en **Reproductor de audio → Personalización**.
 
 ### Estilo del Menú Contextual
 
@@ -438,21 +430,21 @@ Elige el estilo del menú contextual que aparece cuando tocas el botón **Más A
 
 ## Ventana
 
-Disponible en Mac y Catalyst. Configura las preferencias relacionadas con la ventana, como el tamaño predeterminado y el comportamiento al iniciar.
+Configura las preferencias relacionadas con la ventana. En iPad y Mac, **Nueva ventana** abre una ventana adicional de la aplicación para que puedas trabajar con varias vistas en paralelo. En iPhone y iPad, esta pantalla también contiene **Evitar el bloqueo de pantalla** (ver más abajo).
 
-## Pantalla
+## Evitar el bloqueo de pantalla
 
-Elige si la pantalla debe mantenerse activa mientras usas la aplicación. Útil cuando escaneas bibliotecas grandes o realizas trabajos prolongados de edición de etiquetas.
+Se encuentra en **Ventana** en iPhone y iPad. Elige si la pantalla debe mantenerse activa mientras usas la aplicación. Útil cuando escaneas bibliotecas grandes o realizas trabajos prolongados de edición de etiquetas.
 
 ## Accesibilidad
 
-Activa el **Modo Texto** para ocultar todas las imágenes en la interfaz de usuario. El Modo Texto se activa automáticamente cuando VoiceOver está activo y también es útil para configuraciones muy pequeñas o solo de texto.
+Activa el **Modo de texto** para ocultar todas las imágenes en la interfaz de usuario. El Modo de texto se activa automáticamente cuando VoiceOver está activo y también es útil para configuraciones muy pequeñas o solo de texto.
 
 ## Idioma
 
 Cambia el idioma de la aplicación y anula el predeterminado del sistema. Actualmente la app admite las siguientes localizaciones: Afrikaans, Akan, Albanés, Amhárico, Árabe, Armenio, Asamés, Aymara, Azerbaiyano, Bambara, Bengalí, Vasco, Bielorruso, Bosnio, Búlgaro, Birmano, Catalán, Cebuano, Chino Simplificado, Chino Tradicional, Corso, Croata, Checo, Danés, Dhivehi, Dogri, Holandés, Inglés, Esperanto, Estonio, Ewe, Filipino, Finlandés, Francés, Gallego, Ganda, Georgiano, Alemán, Griego, Guaraní, Gujarati, Criollo Haitiano, Hausa, Hawaiano, Hebreo, Hindi, Hmong, Húngaro, Islandés, Igbo, Iloko, Indonesio, Irlandés, Italiano, Japonés, Javanés, Kannada, Kazajo, Jemer, Kinyarwanda, Coreano, Krio, Kurdo, Kurdo Sorani, Kirguís, Laosiano, Latín, Letón, Lingala, Lituano, Luxemburgués, Macedonio, Maithili, Malgache, Malayo, Malabar, Maltés, Māori, Marathi, Mizo, Mongol, Nepalés, Sotho del Norte, Noruego Bokmål, Nyanja, Odia, Oromo, Pastún, Persa, Polaco, Portugués, Punjabi, Rumano, Ruso, Samoano, Sánscrito, Gaélico Escocés, Serbio, Shona, Sindhi, Cingalés, Eslovaco, Esloveno, Somalí, Sotho del Sur, Español, Sundanés, Suajili, Sueco, Tayiko, Tamil, Tártaro, Telugu, Tailandés, Tsonga, Turco, Turcomano, Ucraniano, Urdu, Uigur, Uzbeko, Vietnamita, Galés, Xhosa, Yidis, Yoruba, Zulú.
 
-## Copia de Seguridad y Restauración
+## Copia de seguridad y restauración
 
 Haz una copia de seguridad de todos los datos de tu aplicación o migrala a otro dispositivo. Puedes elegir qué incluir:
 
@@ -466,7 +458,7 @@ Para restaurar los datos de la aplicación en un dispositivo nuevo, mueve el arc
 
 Tenemos una guía detallada paso a paso aquí: [Cómo Transferir tu Biblioteca Musical Entre Dispositivos en Evermusic: Guía Paso a Paso](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Ayuda
+## Guía del usuario
 
 Abre la guía de la aplicación para obtener asistencia y orientación sobre cómo usar la app de forma efectiva.
 
@@ -482,7 +474,7 @@ Encuentra respuestas a preguntas comunes en la sección de FAQ.
 
 Comparte la aplicación con tus amigos para ayudar a difundirla.
 
-## Descubrir Más Apps
+## Obtener más aplicaciones
 
 Explora otras apps de Everappz.
 
@@ -492,7 +484,7 @@ Describe los términos y condiciones para usar la aplicación. Por favor, léelo
 
 ## Política de Privacidad
 
-Visita la página de política de privacidad para entender nuestras prácticas de manejo de datos. Por favor, léela antes de usar la aplicación.
+Visita la página de política de privacidad para entender nuestras prácticas de tratamiento de datos. Por favor, léela antes de usar la aplicación.
 
 ## Análisis y Recopilación de Datos
 

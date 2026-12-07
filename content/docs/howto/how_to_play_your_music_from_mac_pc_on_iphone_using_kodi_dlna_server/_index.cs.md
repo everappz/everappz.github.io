@@ -193,7 +193,7 @@ Zde můžete také povolit **sledování Last.fm**. Statistiky přehrávání se
 
 **Evermusic** i **Flacbox** vám umožňují přidat hudbu do knihovny a organizovat ji podle **metadatových tagů**, jako jsou interpreti, alba, žánry a skladatelé.
 
-Pro začátek otevřete sekci **Hudební knihovna**. Přejděte dolů k **Nástroje a předvolby** a klepněte na **Přidat hudbu**.
+Pro začátek otevřete sekci **Knihovna**. Klepněte na tlačítko **Další akce** v pravém horním rohu a zvolte **Přidat soubory**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Hudební knihovna Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -227,13 +227,13 @@ Aplikace prohledá vybrané soubory a uspořádá je pomocí metadat do sekcí j
 
 Můžete si také vytvořit vlastní seznamy skladeb.
 
-Nejprve otevřete kartu **Seznamy skladeb**.
+Nejprve otevřete kartu **Playlisty**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Karta seznamů skladeb v Evermusic" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/31_evermusic_playlists_tab.webp" >}}
 {{< /cards >}}
 
-Klepněte na tlačítko **plus (+)** a zvolte **Nový seznam skladeb**.
+Klepněte na tlačítko **plus (+)** a zvolte **Nový playlist**.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Vytvořit nový seznam skladeb" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/32_evermusic_create_playlist.webp" >}}
@@ -263,7 +263,7 @@ Vybrané skladby se nyní zobrazí ve vytvořeném seznamu skladeb.
 {{< ls-card title="" subtitle="Vytvořený seznam skladeb zobrazený v seznamu" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/36_evermusic_created_playlist.webp" >}}
 {{< /cards >}}
 
-Ve výchozím nastavení jsou skladby dostupné pro streamování. Pro poslech offline povolte **Offline režim** — aplikace stáhne všechny skladby seznamu.
+Ve výchozím nastavení jsou skladby dostupné pro streamování. Pro poslech offline povolte **Režim offline** — aplikace stáhne všechny skladby seznamu.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Offline režim povolen pro seznam skladeb" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/37_evermusic_offline_mode_enabled_playlist.webp" >}}

@@ -123,7 +123,7 @@ A számítógépről iOS alkalmazásba fájlmegosztással másolt hangfájlok el
 1. Nyissa meg a "Helyi fájlok" részt.
 2. Érintse meg a "További műveletek" gombot a jobb felső sarokban, és válassza a "Kiválasztás" menüpontot.
 3. Válassza ki a törölni kívánt fájlokat.
-4. Érintse meg a "Törölni" műveletet. Ha ez a művelet nem azonnal látható, érintse meg a "További műveletek" menüt.
+4. Érintse meg a "Törlés" műveletet. Ha ez a művelet nem azonnal látható, érintse meg a "További műveletek" menüt.
 5. Erősítse meg a törlést a felugró üzenetben.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Fájlok kiválasztása" width="400" >}}

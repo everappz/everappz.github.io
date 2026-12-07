@@ -17,11 +17,11 @@ Exporter vos récents, favoris, albums et playlists depuis l'application vers un
 
 ## Choisir le format
 
-Pour exporter vos récents, ouvrez la section 'Bibliothèque musicale' et sélectionnez l'élément de menu 'Récents'.
+Pour exporter vos récents, ouvrez la section 'Bibliothèque' et sélectionnez l'élément de menu 'Récents'.
 
 ![bibliothèque musicale](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Sur l'écran suivant, appuyez sur le bouton 'Plus' dans le coin supérieur droit et choisissez 'Exporter la liste de morceaux'.
+Sur l'écran suivant, appuyez sur le bouton 'Plus' dans le coin supérieur droit et choisissez 'Exporter la liste'.
 
 ![exporter les récents](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Par exemple :
 
 ## Format M3U
 
-Ensuite, nous vous guiderons dans l'exportation de votre playlist au format M3U, qui est le standard de facto pour les fichiers de playlist. La condition principale pour une exportation de playlist réussie est que tous les fichiers de la playlist doivent être situés sur le même stockage, qu'il s'agisse d'un service cloud comme Google Drive, de fichiers locaux ou de fichiers sur votre appareil. Pour commencer le processus d'exportation, ouvrez n'importe quelle playlist et appuyez sur le bouton 'Plus' dans le coin supérieur droit, puis choisissez l'élément de menu 'Exporter la liste de morceaux'.
+Ensuite, nous vous guiderons dans l'exportation de votre playlist au format M3U, qui est le standard de facto pour les fichiers de playlist. La condition principale pour une exportation de playlist réussie est que tous les fichiers de la playlist doivent être situés sur le même stockage, qu'il s'agisse d'un service cloud comme Google Drive, de fichiers locaux ou de fichiers sur votre appareil. Pour commencer le processus d'exportation, ouvrez n'importe quelle playlist et appuyez sur le bouton 'Plus' dans le coin supérieur droit, puis choisissez l'élément de menu 'Exporter la liste'.
 
 ![écran de playlist](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Sur l'écran suivant, sélectionnez le format de fichier 'M3U', où vous rencontrerez deux options pour le 'Type d'emplacement du fichier média' :
+Sur l'écran suivant, sélectionnez le format de fichier 'M3U', où vous rencontrerez deux options pour le 'Format de chemin de fichier multimédia' :
 
 ![écran de sélection du format d'exportation](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ L'URL du fichier média de sortie ressemblera à quelque chose comme :
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Une fois que vous avez sélectionné le 'Type d'emplacement du fichier média', appuyez sur 'Exporter'. L'application vous demandera de choisir un dossier de destination pour l'exportation du fichier M3U. Appuyez sur 'Fait' pour confirmer votre sélection.
+Une fois que vous avez sélectionné le 'Format de chemin de fichier multimédia', appuyez sur 'Exporter'. L'application vous demandera de choisir un dossier de destination pour l'exportation du fichier M3U. Appuyez sur 'OK' pour confirmer votre sélection.
 
 ![sélectionner un dossier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Appuyer dessus révélera le fichier exporté dans l'application.
 
 ![fichier m3u exporté dans la liste des fichiers](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Si vous avez sélectionné 'Chemin relatif' comme 'Type d'emplacement du fichier média' à l'étape précédente, le fichier de sortie sera dans le format suivant :
+Si vous avez sélectionné 'Chemin relatif' comme 'Format de chemin de fichier multimédia' à l'étape précédente, le fichier de sortie sera dans le format suivant :
 
 ```
 #EXTM3U

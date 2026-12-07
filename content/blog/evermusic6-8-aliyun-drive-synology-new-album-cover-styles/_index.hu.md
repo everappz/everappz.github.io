@@ -21,19 +21,19 @@ authors:
 Az új **teljes képernyős albumborító stílus** tiszta, figyelemelvonás-mentes lejátszási képernyőt biztosít. Csak az alapvető vezérlők láthatók, hagyva, hogy a borítókép legyen a középpontban.
 
 > Aktiválás itt:  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Beállítások > Hanglejátszó > Személyre szabás > Hanglejátszó képernyőstílusa`
 
 ## Aliyun Drive (阿里云盘) támogatás
 
-Az Evermusic most csatlakozik az **Aliyun Drive**-hoz, Kína egyik legnépszerűbb felhőtárhely-szolgáltatásához. Közvetlenül az alkalmazásból érheted el zenefájljaidat. Ez a bővítés gyakori felhasználói kérés volt.
+Az Evermusic most csatlakozik az **Aliyun Drive**-hoz, Kína egyik legnépszerűbb felhőtárhely-szolgáltatásához. Közvetlenül az alkalmazásból érheti el zenefájljait. Ez a bővítés gyakori felhasználói kérés volt.
 
 ## Synology NAS QuickConnect-en keresztül
 
-Csatlakoztasd a **Synology NAS**-odat **QuickConnectID** használatával a távoli eléréshez manuális IP konfiguráció vagy VPN nélkül. Streameld a NAS zenei könyvtáradat bárhonnan.
+Csatlakoztassa **Synology NAS**-át **QuickConnectID** használatával a távoli eléréshez manuális IP konfiguráció vagy VPN nélkül. Streamelje NAS zenei könyvtárát bárhonnan.
 
 ## Hat új albumborító görgetési effekt
 
-Böngészd könyvtáradat albumborítók új vizuális stílusaival:
+Böngéssze könyvtárát albumborítók új vizuális stílusaival:
 
 - MacDoc  
 - Linear  
@@ -43,18 +43,18 @@ Böngészd könyvtáradat albumborítók új vizuális stílusaival:
 - CoverFlow
 
 > Beállítás itt:  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Beállítások > Hanglejátszó > Személyre szabás > Albumborítók görgetési stílusa`
 
 ## Kompakt listacellák kis képernyőkhöz
 
-Szabályozd a listacellák elrendezését **kompakt módban**, csökkentett térközzel és **kisebb ikonokkal**. Ez segít maximalizálni a látható tartalmat kisebb eszközökön.
+Szabályozza a listacellák elrendezését **kompakt módban**, csökkentett térközzel és **kisebb ikonokkal**. Ez segít maximalizálni a látható tartalmat kisebb eszközökön.
 
 > Testreszabás itt:  
-> `Settings > Personalization > List Cells Style`
+> `Beállítások > Személyre szabás > A lista elemeinek megjelenítése`
 
 ## Húzd és ejtsd fájlkezelés
 
-Mozgass és szervezz fájlokat közvetlenül a fájlböngészőben **húzd és ejtsd** használatával. Rendezd át zenegyűjteményedet anélkül, hogy elhagynád az alkalmazást.
+Mozgasson és szervezzen fájlokat közvetlenül a fájlböngészőben **húzd és ejtsd** használatával. Rendezze át zenegyűjteményét anélkül, hogy elhagyná az alkalmazást.
 
 ## Gyorsabb albumborító betöltés
 
@@ -65,7 +65,7 @@ Az albumborítók most hatékonyabban töltődnek be:
 - Beágyazott borítóval rendelkező felhőben tárolt fájlokban
 
 > Beágyazott borító támogatás engedélyezése felhőfájlokhoz:  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Beállítások > Könyvtár > Albumborítók > Albumborítók betöltése online fájlokhoz`
 
 ## iTunes könyvtár borító javítás
 
@@ -73,20 +73,20 @@ Egy régi hiba, amely miatt az **iTunes könyvtárakból származó albumborít�
 
 ## Mit jelent ez a frissítés
 
-Az Evermusic 6.8 három területre összpontosít: szélesebb felhőkompatibilitás (Aliyun Drive, Synology), mélyebb személyre szabás (lejátszó stílusok, borító effektek, kompakt elrendezések) és teljesítményjavítások (gyorsabb borítók, húzd és ejtsd). Frissíts most és próbáld ki az új funkciókat.
+Az Evermusic 6.8 három területre összpontosít: szélesebb felhőkompatibilitás (Aliyun Drive, Synology), mélyebb személyre szabás (lejátszó stílusok, borító effektek, kompakt elrendezések) és teljesítményjavítások (gyorsabb borítók, húzd és ejtsd). Frissítsen most, és próbálja ki az új funkciókat.
 
 ## Gyakran ismételt kérdések
 
 {{% ls-details title="Hogyan csatlakoztassam a Synology NAS-t az Evermusic-hoz?" closed="true" %}}
-Menj a Kapcsolatok fülre, válaszd a Synology-t és add meg a QuickConnectID-dat. Az Evermusic közvetlenül csatlakozik IP-címek vagy VPN beállítás szükségessége nélkül.
+Lépjen a Kapcsolatok fülre, válassza a Synology-t, és adja meg QuickConnectID-ját. Az Evermusic közvetlenül csatlakozik IP-címek vagy VPN beállítás szükségessége nélkül.
 {{% /ls-details %}}
 
 {{% ls-details title="Ingyenes az Aliyun Drive használata az Evermusic-kal?" closed="true" %}}
-Igen. Ha van Aliyun Drive fiókod, további költség nélkül csatlakoztathatod az Evermusic-hoz. A tárhely korlátok az Aliyun Drive csomagodtól függnek.
+Igen. Ha van Aliyun Drive fiókja, további költség nélkül csatlakoztathatja az Evermusic-hoz. A tárhely korlátok az Aliyun Drive csomagjától függnek.
 {{% /ls-details %}}
 
 {{% ls-details title="Testreszabhatom az albumborító görgetési stílust?" closed="true" %}}
-Igen. Menj a Settings > Audio Player > Personalization > Album Covers Scrolling Style menübe és válassz a hat lehetőség közül: MacDoc, Linear, Rotary, Inverted Rotary, Cylinder vagy CoverFlow.
+Igen. Lépjen a Settings > Audio Player > Personalization > Album Covers Scrolling Style menübe, és válasszon egy stílust, például Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder vagy Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="Működik a minimális lejátszó képernyő minden eszközön?" closed="true" %}}

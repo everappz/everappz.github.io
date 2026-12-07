@@ -57,7 +57,7 @@ Wi-Fi Drive 기능을 사용하여 컴퓨터의 웹 브라우저에서 기기로
 {{< cards >}}
   {{< ls-card icon="location-marker" title="내비게이션" subtitle="iPhone 사용자용 탭 바 또는 iPad 및 Mac 사용자용 왼쪽 메뉴를 사용하여 앱의 모든 기능에 손쉽게 접근하고 탐색하는 방법을 알아보세요." link="/docs/guide/evertag/evertag-guide-navigation" >}}
 
-  {{< ls-card icon="cloud" title="연결하기" subtitle="소중한 오디오 파일과 사용 가능한 모든 클라우드 계정을 손쉽게 연결하세요. 내장 파일 관리자를 사용하여 온라인 파일도 손쉽게 편집할 수 있습니다." link="/docs/guide/evertag/evertag-guide-connections" >}}
+  {{< ls-card icon="cloud" title="연결" subtitle="소중한 오디오 파일과 사용 가능한 모든 클라우드 계정을 손쉽게 연결하세요. 내장 파일 관리자를 사용하여 온라인 파일도 손쉽게 편집할 수 있습니다." link="/docs/guide/evertag/evertag-guide-connections" >}}
 
   {{< ls-card icon="folder" title="로컬 파일" subtitle="앱의 문서 폴더나 기기에 저장된 파일을 보고 구성하세요. 내장 파일 관리자를 사용하여 오디오 파일을 손쉽게 편집하고 관리하세요." link="/docs/guide/evertag/evertag-guide-local-files" >}}
 

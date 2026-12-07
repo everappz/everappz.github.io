@@ -16,7 +16,7 @@ Når du har trykket på **Start** på [Deling](/docs/guide/everdisk/everdisk-gui
 
 Brug denne metode til at vise fotos, videoer og musik på et smart-TV eller en medieafspiller.
 
-1. Under **Indstillinger → Deling → Forbindelser** skal du sikre dig, at **TV og Media Center** er slået til (det er slået til som standard).
+1. Under **Indstillinger → Deling → Forbindelser** skal du sikre dig, at **Tv og mediecenter** er slået til (det er slået til som standard).
 2. På Deling-skærmen skal du trykke på **Start**.
 3. På dit TV åbner du dets indbyggede medieafspiller eller medieserver-app (den kan hedde Media Player, SmartShare, AllShare eller lignende).
 4. Din enhed vises på listen over medieservere med sit navn (for eksempel "Speedy-Hare"). Vælg den.
@@ -43,8 +43,8 @@ I browseren kan den anden person:
 - Se rigtige **miniaturer** til fotos, videoer, PDF-filer og musikillustrationer.
 - Åbne et foto i et **galleri** i fuld skærm med swipe, knib-for-at-zoome og et diasshow.
 - Afspille musik i en indbygget **afspiller** med kø, blanding og gentagelse.
-- **Downloade** en hvilken som helst fil eller downloade en hel mappe (eller flere valgte elementer) som en enkelt **Archive.zip**.
-- **Uploade** filer tilbage til din enhed - kun hvis du har slået **Redigering af filer** til (se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access)).
+- **Download** en hvilken som helst fil eller downloade en hel mappe (eller flere valgte elementer) som en enkelt **Archive.zip**.
+- **Uploade** filer tilbage til din enhed - kun hvis du har slået **Filredigering** til (se [Adgang og privatliv](/docs/guide/everdisk/everdisk-guide-access)).
 
 ## Brug den som et netværksdrev (WebDAV)
 
@@ -70,7 +70,7 @@ Brug denne metode til at få din enhed til at vises som en almindelig disk på e
 1. Åbn din filhåndtering og vælg **Opret forbindelse til server** (eller brug `davs://` / `dav://`).
 2. Indtast den WebDAV-adresse, der vises i Everdisk.
 
-Om forbindelsen er skrivebeskyttet eller går begge veje, afhænger af indstillingen **Redigering af filer**. Når den er slået til, kan du kopiere filer over på din enhed og omdøbe eller slette dem; når den er slået fra, er drevet skrivebeskyttet.
+Om forbindelsen er skrivebeskyttet eller går begge veje, afhænger af indstillingen **Filredigering**. Når den er slået til, kan du kopiere filer over på din enhed og omdøbe eller slette dem; når den er slået fra, er drevet skrivebeskyttet.
 
 ## Forbind over SMB (krypteret netværksdrev)
 
@@ -83,7 +83,7 @@ SMB er et netværksdrev til Mac, Windows og Linux, bygget på den fildeling, der
    - **Windows:** åbn **Stifinder**, højreklik på **Denne pc** og vælg **Tilslut netværksdrev**, og indtast derefter `\\<address>\Share` med værten og sharenavnet fra Deling-skærmen (eller skriv `smb://`-adressen i adresselinjen).
    - **Linux:** vælg **Opret forbindelse til server** i din filhåndtering og indtast adressen.
 4. Indtast login og adgangskode, hvis du har angivet dem, ellers opret forbindelse som gæst.
-5. Sharet hedder **Share**. Med **Redigering af filer** slået til kan du kopiere filer begge veje; med den slået fra er det skrivebeskyttet.
+5. Sharet hedder **Share**. Med **Filredigering** slået til kan du kopiere filer begge veje; med den slået fra er det skrivebeskyttet.
 
 **Slå kryptering til (anbefales på Wi-Fi, du ikke stoler på)**
 

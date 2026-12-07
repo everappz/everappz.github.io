@@ -10,7 +10,7 @@ keywords: ["wyświetl osadzone teksty iPhone", "Evermusic pokaż teksty", "plik 
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic na iPhone i Mac wyświetla osadzone teksty piosenek, tagi komentarzy i zewnętrzne pliki .lrc dla każdego utworu audio. Otwórz odtwarzacz, dotknij **Więcej akcji**, a następnie wybierz **Komentarze**, aby wyświetlić teksty w trzech trybach: Komentarze, Osadzone teksty i Plik LRC.
+**TL;DR:** Evermusic na iPhone i Mac wyświetla osadzone teksty piosenek, tagi komentarzy i zewnętrzne pliki .lrc dla każdego utworu audio. Otwórz odtwarzacz, dotknij **Więcej akcji**, a następnie wybierz **Tekst piosenki**, aby wyświetlić teksty w trzech trybach: Komentarze, Osadzone teksty i Plik LRC.
 
 Dowiedz się, jak łatwo wyświetlać osadzone teksty piosenek na iPhonie lub Macu za pomocą aplikacji **Evermusic**. Niezależnie od tego, czy chodzi o tekst, teksty piosenek, komentarze czy pliki LRC, ten przewodnik pokaże Ci krok po kroku, jak uzyskać dostęp do tekstów piosenek i cieszyć się nimi bezproblemowo.
 
@@ -25,10 +25,10 @@ Dowiedz się, jak łatwo wyświetlać osadzone teksty piosenek na iPhonie lub Ma
 3. Dotknij przycisku **Więcej akcji** w prawym górnym rogu.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Wybierz pozycję menu **Komentarze**.  
+4. Wybierz pozycję menu **Tekst piosenki**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Na ekranie **Komentarze do utworu** przesuń palcem, aby przełączać między trzema trybami wyświetlania:
+5. Na ekranie **Tekst piosenki** przesuń palcem, aby przełączać między trzema trybami wyświetlania:
    - **Komentarze**
    - **Osadzone teksty**
    - **Plik LRC**
@@ -48,17 +48,17 @@ Dowiedz się, jak łatwo wyświetlać osadzone teksty piosenek na iPhonie lub Ma
 
 ## Włącz szybki dostęp do komentarzy z odtwarzacza audio
 
-Możesz przełączać między widokami **Okładka**, **Kolejka** i **Komentarze** za pomocą przełącznika widoku na ekranie odtwarzacza audio.
+Możesz przełączać między widokami **Okładka**, **Kolejka** i **Tekst piosenki** za pomocą przełącznika widoku na ekranie odtwarzacza audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Przejdź do **Ustawienia > Odtwarzacz audio > Personalizacja**
-2. Przewiń do **Przyciski na ekranie głównym**
-3. Włącz pozycję menu **Komentarze**
+2. Przewiń do **Akcje na głównym ekranie**
+3. Włącz pozycję menu **Tekst piosenki**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Wróć do głównego odtwarzacza i dotknij **przycisku kolejki audio** kilka razy, aby przełączać widoki i dotrzeć do ekranu **Komentarze**.
+Wróć do głównego odtwarzacza i dotknij **przycisku kolejki audio** kilka razy, aby przełączać widoki i dotrzeć do ekranu **Tekst piosenki**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Wyświetlanie osadzonych tekstów piosenek, komentarzy lub zsynchronizowanych pl
 ## Najczęściej zadawane pytania
 
 {{% ls-details title="Jak wyświetlić osadzone teksty piosenek na moim iPhonie?" closed="true" %}}
-Otwórz Evermusic, odtwórz utwór, dotknij Więcej akcji w odtwarzaczu pełnoekranowym i wybierz Komentarze. Przesuń palcem do karty Osadzone teksty, aby zobaczyć teksty zapisane w tagach pliku audio.
+Otwórz Evermusic, odtwórz utwór, dotknij Więcej akcji w odtwarzaczu pełnoekranowym i wybierz Tekst piosenki. Przesuń palcem do karty Osadzone teksty, aby zobaczyć teksty zapisane w tagach pliku audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Co to jest plik LRC i jak działa?" closed="true" %}}

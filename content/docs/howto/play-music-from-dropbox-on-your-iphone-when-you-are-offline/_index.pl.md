@@ -41,23 +41,23 @@ Evermusic jest całkowicie bezpłatny i dostępny zarówno na iPhona, jak i iPad
 
 ### Połącz Dropbox
 
-Po zainstalowaniu Evermusic otwórz kartę **Połączenia** → **Połącz usługę chmurową**, wybierz **Dropbox** z listy dostępnych kont w chmurze i dodaj swoje konto. Możesz autoryzować za pomocą natywnej aplikacji lub formularza internetowego z loginem i hasłem. To połączenie jest bezpieczne, a Evermusic nie uzyskuje dostępu do Twojego konta ani danych.
+Po zainstalowaniu Evermusic otwórz kartę **Połączenia** → **Połącz pamięć w chmurze**, wybierz **Dropbox** z listy dostępnych kont w chmurze i dodaj swoje konto. Możesz autoryzować za pomocą natywnej aplikacji lub formularza internetowego z loginem i hasłem. To połączenie jest bezpieczne, a Evermusic nie uzyskuje dostępu do Twojego konta ani danych.
 
 ## Ciesz się muzyką
 
 ### Nieograniczona biblioteka muzyczna
 
-Połącz nieograniczoną liczbę kont w chmurze. Evermusic skanuje połączone magazyny w poszukiwaniu plików audio (MP3, WAV i inne), a wszystkie znalezione utwory pojawiają się na karcie **Biblioteka muzyczna**. Wystarczy dotknąć, aby odtworzyć.
+Połącz nieograniczoną liczbę kont w chmurze. Evermusic skanuje połączone magazyny w poszukiwaniu plików audio (MP3, WAV i inne), a wszystkie znalezione utwory pojawiają się na karcie **Biblioteka**. Wystarczy dotknąć, aby odtworzyć.
 
 ### Popraw jakość słuchania
 
-Evermusic posiada wbudowany 10-pasmowy equalizer z presetami, przedwzmacniaczem i wzmacniaczem basów. Fani audiobooków mogą korzystać z **zakładek audio** i kontroli **prędkości odtwarzania**. Dostępny jest również **minutnik snu**, sterowanie z ekranu blokady oraz obsługa strumieniowania na **Google Chromecast** i **Apple TV**.
+Evermusic posiada wbudowany 10-pasmowy equalizer z presetami, przedwzmacniaczem i wzmacniaczem basów. Fani audiobooków mogą korzystać z **zakładek audio** i kontroli **prędkości odtwarzania**. Dostępny jest również **Timer snu**, sterowanie z ekranu blokady oraz obsługa strumieniowania na **Google Chromecast** i **Apple TV**.
 
 ## Pobierz do odtwarzania offline
 
 ### Dostęp offline
 
-Pobierz ulubione utwory do odtwarzania offline, wybierając **Pobierz** w menu opcji. Evermusic zawiera również **pamięć podręczną odtwarzacza** — wszystkie ostatnio odtwarzane pliki są dostępne offline z sekcji **Pliki**. Dostępne są również listy odtwarzania offline; wystarczy włączyć **Dostępne offline** dla dowolnej listy odtwarzania.
+Pobierz ulubione utwory do odtwarzania offline, wybierając **Pobierz** w menu opcji. Evermusic zawiera również **pamięć podręczną odtwarzacza** — wszystkie ostatnio odtwarzane pliki są dostępne offline z sekcji **Pliki**. Dostępne są również listy odtwarzania offline; wystarczy wybrać **Włącz tryb offline** dla dowolnej listy odtwarzania.
 
 ## Edytuj pliki audio jak profesjonalista
 

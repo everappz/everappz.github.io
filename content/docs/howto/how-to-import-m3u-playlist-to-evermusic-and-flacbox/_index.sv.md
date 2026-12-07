@@ -32,7 +32,7 @@ På nästa skärm väljer du filplats. Stödda alternativ inkluderar:
 
 ![välj filplats](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Låt oss välja ansluten molnlagring och öppna mappen som innehåller spellistefilen. Stödda filtyper för spellistor inkluderar M3U, M3U8 och CUE. Välj spellistefilen och tryck på 'Färdig' för att bekräfta ditt val.
+Låt oss välja ansluten molnlagring och öppna mappen som innehåller spellistefilen. Stödda filtyper för spellistor inkluderar M3U, M3U8 och CUE. Välj spellistefilen och tryck på 'Klar' för att bekräfta ditt val.
 
 ![välj M3U-fil](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Om du dock vill importera en spellista som finns på din enhet med systemfilväl
 
 På grund av säkerhetspolicyer kan applikationen bara komma åt den fil du väljer med systemfilväljaren. Spellistefilen kan dock innehålla länkar till andra mediefiler på din enhet. För att importera en spellista från din enhet måste du välja en mapp som innehåller både spellistefilen och alla mediefiler som är länkade till den. I detta fall skannar appen den valda mappen, hittar spellistefilen, bygger spårlistan och importerar den till musikbiblioteket.
 
-Dessutom kan du importera flera spellistor samtidigt genom att trycka på knappen "Fler åtgärder" och välja "Importera spellistor från en mapp." Appen skannar sedan mappens innehåll, hittar stödda spellistefiler och importerar dem till biblioteket.
+Dessutom kan du importera flera spellistor samtidigt genom att trycka på knappen "Fler åtgärder", välja "Importera spellista" och markera flera spellistefiler. Appen importerar sedan alla valda spellistor till biblioteket.
 
 ## Vanliga frågor
 
@@ -97,7 +97,7 @@ Spellistefilen måste innehålla korrekta sökvägar till dina mediefiler och de
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag importera flera spellistor samtidigt?" closed="true" %}}
-Ja. Använd knappen Fler åtgärder och välj "Importera spellistor från en mapp." Appen skannar mappen efter alla stödda spellistefiler och importerar dem i ett steg.
+Ja. Använd knappen Fler åtgärder, välj "Importera spellista" och markera flera spellistefiler. Appen importerar dem alla i ett steg.
 {{% /ls-details %}}
 
 {{% ls-details title="Måste jag skapa spellistor manuellt?" closed="true" %}}

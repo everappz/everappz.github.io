@@ -72,7 +72,7 @@ Synology QuickConnect ID je jedinečný identifikátor, ktorý vám umožňuje v
 
 ![Pripojenia](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Vyberte **Pripojiť cloudovú službu** a zvoľte **Synology Drive**.
+2. Vyberte **Pripojiť cloudové úložisko** a zvoľte **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -117,7 +117,7 @@ Toto zabezpečuje, že aj keď pristupujete k NAS z nedôveryhodnej siete, vaše
 
 ## Krok 6: Navigácia a prehrávanie hudby
 
-1. Po pripojení sa zariadenie zobrazí v zozname **Pripojené zariadenia**.
+1. Po pripojení sa server zobrazí v sekcii **Cloudové úložisko**.
 
 ![Pripojené zariadenia](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ Toto zabezpečuje, že aj keď pristupujete k NAS z nedôveryhodnej siete, vaše
 
 ## Krok 7: Pridajte pripojený cloudový priečinok do hudobnej knižnice
 
-1. Otvorte sekciu **Hudobná knižnica** v aplikácii.
-2. Vyberte **Pridať hudbu** a zvoľte **Pripojenia**.
+1. Otvorte sekciu **Knižnica** v aplikácii.
+2. Ťuknite na tlačidlo **Viac akcií**, vyberte **Pridať súbory** a zvoľte **Pripojenia**.
 3. Vyberte pripojený NAS server a zvoľte priečinok **Music**. Ťuknite na **Hotovo**.
 4. Aplikácia prehľadá hudobný priečinok a pridá podporované audio súbory do hudobnej knižnice. Metadáta sa načítajú a vaše skladby budú zoskupené podľa albumu, interpreta a žánru.
 

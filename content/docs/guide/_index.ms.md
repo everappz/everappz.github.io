@@ -5,7 +5,7 @@ description: 'Ketahui cara menggunakan aplikasi Everappz seperti Evermusic, Flac
 keywords: [
   "panduan pengguna Evermusic", "cara Flacbox", "sokongan Evervideo", "manual Evertag",
   "persediaan pemain muzik awan", "bantuan main balik luar talian", "arahan editor tag audio",
-  "panduan muzik Apple CarPlay", "tutorial pemain video AirPlay", "konfigurasi equalizer"
+  "panduan muzik Apple CarPlay", "tutorial pemain video AirPlay", "konfigurasi penyama"
 ]
 tags: [
   "panduan pengguna", "tutorial aplikasi", "evermusic", "flacbox", "evervideo", "evertag",

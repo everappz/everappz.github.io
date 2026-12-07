@@ -15,7 +15,7 @@ readingTime: 16
 ---
 
 
-Der Einstellungsbildschirm ist das Kontrollzentrum von Evermusic. Von hier aus kannst du auf Premium upgraden, den Audioplayer konfigurieren, deine Musikbibliothek verwalten, den Dateimanager einrichten, die Benutzeroberfläche anpassen, Widgets und CarPlay aktivieren, deine Daten sichern und auf Hilfe sowie rechtliche Informationen zugreifen. Bereiche sind unter Überschriften gruppiert: **Käufe & Updates**, App-Einstellungen, **Hilfe** und **Rechtliches & Datenschutz**.
+Der Einstellungsbildschirm ist das Kontrollzentrum von Evermusic. Von hier aus kannst du auf Premium upgraden, den Audioplayer konfigurieren, deine Musikbibliothek verwalten, den Dateimanager einrichten, die Benutzeroberfläche anpassen, Widgets und CarPlay aktivieren, deine Daten sichern und auf Hilfe sowie rechtliche Informationen zugreifen. Bereiche sind unter Überschriften gruppiert: **Käufe & Updates**, App-Einstellungen, **Hilfe** und **Rechtliche Hinweise & Datenschutz**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic Einstellungsbildschirm" image="/docs/guide/evermusic/evermusic-guide-settings/img/settings-main-screen.webp" >}}
@@ -50,10 +50,6 @@ Du kannst auch auf **Käufe wiederherstellen** in den App-Einstellungen tippen. 
 
 Um deinen Kauf auf einem neuen Gerät wiederherzustellen, verwende **Käufe → Käufe wiederherstellen**. Du siehst die Liste deiner Käufe. Wenn etwas fehlt, überprüfe, ob das Gerät mit demselben iTunes-Konto verbunden ist, das für die Käufe verwendet wurde, und ob iCloud aktiviert ist.
 
-### Premium kostenlos ausprobieren
-
-Du kannst für einen begrenzten Zeitraum kostenlos auf die Premium-Version upgraden. Sieh dir eine kurze Werbung an oder teile die App mit Freunden, um Premium vorübergehend freizuschalten.
-
 ### Käufe
 
 Stelle vorherige Käufe aus diesem Menü wieder her. Wenn du auf Aktivierungsfehler stößt, versuche die Option **Käufe beim App-Start wiederherstellen** zu aktivieren.
@@ -78,36 +74,36 @@ Dieser Unterbereich enthält allgemeine Einstellungen für die Wiedergabewartesc
 
 Legt das Verhalten des Audioplayers fest, wenn ein Titel die Wiedergabe beendet:
 
-- **Alle wiederholen** – wiederholt alle Titel in deiner Wiedergabewarteschlange.
-- **Einen wiederholen** – wiederholt nur den aktuellen Titel.
-- **Wiedergabe stoppen** – pausiert die Wiedergabe, wenn der aktuelle Titel endet.
-- **Nicht wiederholen** – lässt deine Warteschlange ohne Wiederholung durchspielen.
+- **Wiederholen: Alle** – wiederholt alle Titel in deiner Wiedergabewarteschlange.
+- **Wiederholen: Eins** – wiederholt nur den aktuellen Titel.
+- **Wiederholen: Stoppen** – pausiert die Wiedergabe, wenn der aktuelle Titel endet.
+- **Wiederholen: Deaktiviert** – lässt deine Warteschlange ohne Wiederholung durchspielen.
 
 #### Zufallsmodus
 
-Spielt die Titel in zufälliger Reihenfolge ab. Dies mischt tatsächlich die Warteschlange und spielt Titel nacheinander in der neuen Reihenfolge ab. Verfügbare Werte: **Zufallswiedergabe aus** und **Zufallswiedergabe ein**.
+Spielt die Titel in zufälliger Reihenfolge ab. Dies mischt tatsächlich die Warteschlange und spielt Titel nacheinander in der neuen Reihenfolge ab. Verfügbare Werte: **Zufällig: Deaktiviert** und **Zufällig: Aktiviert**.
 
-#### Audioprozessor
+#### Wiedergabe-Engine
 
-Mögliche Werte: **AVFoundation** und **CoreAudio**. Standardmäßig wird AVFoundation verwendet. Aufgrund eines bekannten Problems mit AVFoundation auf iOS 17.0–17.6 können Crossfade-Wiedergabe und Audio-Equalizer nicht gleichzeitig verwendet werden. Um sowohl Crossfade als auch den Equalizer auf diesen iOS-Versionen zu nutzen, wechsle zum CoreAudio-Audioprozessor.
+Mögliche Werte: **Standard** (AVFoundation) und **Soundeffekte** (CoreAudio). Standardmäßig wird die Engine Standard verwendet. Wiedergabe mit Überblendung, räumlicher Klang und der Audio-Pitch-Algorithmus funktionieren nur mit Standard. Lückenlose Wiedergabe, Audioeffekte, Tonhöhenkorrektur sowie Abtastrate und Kanalanzahl der Audioausgabe funktionieren nur mit Soundeffekte. Wenn du die Überblendung oder die lückenlose Wiedergabe einschaltest, wechselt die App zu der Engine, die diese Funktion unterstützt. Der Audio-Equalizer funktioniert mit beiden Engines, kann aber auf iPhone und iPad mit iOS 17.0–17.6 wegen eines bekannten iOS-Problems nicht zusammen mit der Überblendung verwendet werden: Das Einschalten der einen Funktion schaltet die andere aus.
 
-Wenn du Probleme mit der lückenlosen Wiedergabe bei AVFoundation hast, versuche auch CoreAudio. Die einzigen Einschränkungen von CoreAudio sind Internet-Streaming einiger Radiosender und bestimmte Audioformate, da es nicht jedes System-Audioformat unterstützt (wie M4A und einige andere).
+Die einzigen Einschränkungen von Soundeffekte sind Internet-Streaming einiger Radiosender und bestimmte Audioformate, da es nicht jedes System-Audioformat unterstützt (wie M4A und einige andere).
 
-#### Ausgabe-Abtastrate
+#### Abtastrate der Audioausgabe
 
-Stelle die Audioausgabe-Abtastrate von 8 KHz auf 384 KHz ein. Diese Option ist nur verfügbar, wenn der CoreAudio-Prozessor ausgewählt ist.
+Stelle die Audioausgabe-Abtastrate von 8 KHz auf 384 KHz ein. Diese Option ist nur verfügbar, wenn die Wiedergabe-Engine Soundeffekte ausgewählt ist.
 
-#### Ausgabe-Kanalanzahl
+#### Anzahl der Audiokanäle für die Ausgabe
 
-Stelle die Audioausgabe-Kanalanzahl ein — **MONO** oder **STEREO**. Diese Option ist nur verfügbar, wenn der CoreAudio-Prozessor ausgewählt ist.
+Stelle die Audioausgabe-Kanalanzahl ein — **MONO** oder **STEREO**. Diese Option ist nur verfügbar, wenn die Wiedergabe-Engine Soundeffekte ausgewählt ist.
 
-#### Audio-Tonhöhenalgorithmus
+#### Audio-Pitch-Algorithmus
 
 Wähle den Algorithmus für die Tonhöhenkorrektur. Verfügbare Werte sind **Zeitbereich**, **Spektral** und **Varispeed**. Nützlich, wenn du die Wiedergabegeschwindigkeit anpasst und die resultierende Audioqualität kontrollieren möchtest.
 
-#### Räumliches Audio
+#### Räumlicher Klang
 
-Räumliches Audio verwendet psychoakustische Methoden, um ein immersiveres Audioerlebnis auf unterstützten Kopfhörern und Lautsprecheranordnungen zu schaffen. Mögliche Werte: **Deaktiviert**, **Mono und Stereo**, **Mehrkanal**, **Mono Stereo Mehrkanal**.
+Räumlicher Klang verwendet psychoakustische Methoden, um ein immersiveres Audioerlebnis auf unterstützten Kopfhörern und Lautsprecheranordnungen zu schaffen. Mögliche Werte: **Deaktiviert**, **Mono und Stereo**, **Mehrkanal**, **Mono, Stereo und Mehrkanal**.
 
 #### Audioausgabemodus
 
@@ -117,9 +113,9 @@ Nur auf iOS verfügbar. Ermöglicht den gemischten Modus, damit Audio aus dieser
 
 Stellt sicher, dass die Anwendung die Wiedergabeposition für Songs in deiner Musikbibliothek speichert und wiederherstellt.
 
-#### Audio-Player-Zustand speichern
+#### Warteschlange speichern
 
-Speichert den Audio-Player-Zustand vor dem Schließen der Anwendung, wodurch das Fortsetzen von dort, wo du aufgehört hast, einfach ist.
+Speichert die Wiedergabewarteschlange vor dem Schließen der Anwendung, wodurch das Fortsetzen von dort, wo du aufgehört hast, einfach ist.
 
 Wenn beide Funktionen aktiviert sind, öffne einen beliebigen Ordner, ein Album, einen Künstler oder ein Genre. Du siehst eine **Wiedergabe fortsetzen**-Aktion oben auf dem Bildschirm zusammen mit dem zuletzt gespeicherten Song und der Wiedergabeposition. Tippe auf **Wiedergabe fortsetzen**, um wiederherzustellen. Um die Wiedergabe für eine einzelne Datei fortzusetzen, tippe einfach auf diese Datei.
 
@@ -139,9 +135,9 @@ Wähle den Scroll-Stil für Albumcover auf dem Audio-Player-Bildschirm.
 
 Aktiviere zusätzliche Elemente auf dem Audio-Player-Bildschirm. **Audioformat-Info** zeigt die technischen Informationen des gerade gespielten Titels über dem Artwork an; **Audio-Lautstärkeschieberegler** zeigt den Audioausgabe-Schieberegler unter den Wiedergabesteuerungen.
 
-#### Hauptbildschirmaktionen
+#### Aktionen auf dem Hauptbildschirm
 
-Konfiguriere, welche Schaltflächen auf dem Audio-Player-Hauptbildschirm sichtbar sind. Verfügbare Optionen umfassen Wiederholen und Zufallsmodus, Nächster und Vorheriger Song, Überspringen-Zeit, Schlaf-Timer, Google Chromecast, AirPlay und Bluetooth, Audio-Equalizer, Suchen, Lesezeichen, Geschwindigkeit, Lesezeichen hinzufügen, Zu Favoriten hinzufügen, Kommentare und mehr.
+Konfiguriere, welche Schaltflächen auf dem Audio-Player-Hauptbildschirm sichtbar sind. Verfügbare Optionen umfassen Wiederholen und Zufallsmodus, Nächster Titel und Vorheriger Titel, Überspringen-Zeit, Schlaf-Timer, Google Chromecast, AirPlay und Bluetooth, Audio-Equalizer, Suchen, Lesezeichen, Geschwindigkeit, Lesezeichen hinzufügen, Zu Favoriten hinzufügen, Liedtexte und mehr.
 
 #### Wiedergabesteuerungen auf dem Sperrbildschirm
 
@@ -153,7 +149,7 @@ Wähle die Zeitintervalle für die Vorwärts- und Rückwärts-Überspringen-Zeit
 
 ### Dateiladen
 
-Wähle den Netzwerktyp für das Streamen von Songs. Verfügbare Optionen: **WLAN** und **WLAN & Mobilnetz**.
+Wähle den Netzwerktyp für das Streamen von Songs. Verfügbare Optionen: **Wi-Fi** und **Wi-Fi & Mobilfunkdaten**.
 
 #### Vorlade-Zeit
 
@@ -165,7 +161,7 @@ Wenn aktiviert, wird eine direkte URL zum Laden des Songs verwendet, wenn der Se
 
 #### Dateiladen optimieren
 
-Wenn aktiviert, optimiert das System das Song-Laden für den AVFoundation-Audioprozessor, was die Wiedergabestabilität verbessern kann. Die App verwendet die Technologie, die [hier](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) beschrieben ist.
+Wenn aktiviert, optimiert das System das Song-Laden für die Wiedergabe-Engine Standard, was die Wiedergabestabilität verbessern kann. Die App verwendet die Technologie, die [hier](/blog/audio-streaming-and-caching-in-ios-using-avassetresourceloader-and-avplayer/) beschrieben ist.
 
 ### Audio-Equalizer
 
@@ -179,13 +175,13 @@ Verbinde mit einem AirPlay oder Google Chromecast-Gerät (nur iOS).
 
 Passe die Wiedergabegeschwindigkeit des Audioplayers an. Für genauere Steuerung aktiviere den Präzisionsschieberegler, indem du auf das Konfigurationssymbol in der oberen rechten Ecke tippst.
 
-### Crossfade-Wiedergabe
+### Wiedergabe mit Überblendung
 
-Crossfade ermöglicht es Songs, nahtlos in einem kontinuierlichen Mix zu fließen — der nächste Song beginnt einige Sekunden vor dem Ende des aktuellen zu spielen. Crossfade ist für AirPlay und Google Chromecast nicht verfügbar. Wähle auf diesem Bildschirm, wie lange der aktuelle und der nächste Song gleichzeitig spielen. Wenn du Probleme mit Crossfade und dem Audio-Equalizer gleichzeitig hast, wechsle den Audioprozessor wie oben beschrieben.
+Crossfade ermöglicht es Songs, nahtlos in einem kontinuierlichen Mix zu fließen — der nächste Song beginnt einige Sekunden vor dem Ende des aktuellen zu spielen. Crossfade ist für AirPlay und Google Chromecast nicht verfügbar. Wähle auf diesem Bildschirm, wie lange der aktuelle und der nächste Song gleichzeitig spielen. Die Überblendung funktioniert nur mit der Wiedergabe-Engine Standard und kann unter iOS 17.0–17.6 nicht zusammen mit dem Audio-Equalizer verwendet werden (siehe **Wiedergabe-Engine** oben).
 
 ### Lückenlose Wiedergabe
 
-Die lückenlose Wiedergabe stellt sicher, dass Songs ohne Unterbrechung oder Stille dazwischen spielen. Sie ist perfekt für klassische Musik, Live-Aufnahmen und Konzeptalben. Wenn du Probleme mit der lückenlosen Wiedergabe hast, wechsle den Audioprozessor wie oben beschrieben.
+Die lückenlose Wiedergabe stellt sicher, dass Songs ohne Unterbrechung oder Stille dazwischen spielen. Sie ist perfekt für klassische Musik, Live-Aufnahmen und Konzeptalben. Die lückenlose Wiedergabe funktioniert nur mit der Wiedergabe-Engine Soundeffekte. Wenn du sie einschaltest, wechselt die Engine zu Soundeffekte und die Überblendung wird ausgeschaltet.
 
 ### Wiedergabe-Cache
 
@@ -199,66 +195,62 @@ Aktiviere einen Timer, um die Wiedergabe nach einem bestimmten Timeout zu stoppe
 
 Einstellungen für die Musikbibliothek — automatische Synchronisation, Metadaten-Lesen, Album-Cover-Laden, Wiedergabelisten, Verlauf und Favoriten — befinden sich hier.
 
-### Metadaten-Lesen
+### Metadatenscan
 
 Wenn du Titel zur Bibliothek hinzufügst, verarbeitet der Metadaten-Leser sie im Hintergrund und organisiert sie nach Künstler, Album, Genre und Komponist. Du kannst einstellen, wie schnell Metadaten gelesen werden, um Daten schneller zu laden (auf Kosten von mehr Batterie). Du kannst den Metadaten-Leser auch vollständig deaktivieren und stattdessen Dateinamen anzeigen.
 
 Der Metadaten-Leser aktualisiert nur die Musikbibliothek-Datenbank; er verändert keine Dateien, die in deinem Cloud-Konto oder lokalem Speicher gespeichert sind. Wenn du Audio-Datei-Metadaten bearbeiten musst, verwende den integrierten Tags-Editor über die entsprechende Aktion im Optionsmenü.
 
-Wenn **Metadaten-Lesen im Hintergrund** aktiviert ist, arbeitet der Leser im Hintergrundmodus weiter. Wenn die App während der Wiedergabe zu viel Energie verbraucht, kann iOS sie anhalten.
+Wenn **Hintergrundscan** aktiviert ist, arbeitet der Leser im Hintergrundmodus weiter. Wenn die App während der Wiedergabe zu viel Energie verbraucht, kann iOS sie anhalten.
 
-Wenn du eine große Musiksammlung hast, empfiehlt es sich, die Metadaten-Synchronisation auf der Desktop-Version der Anwendung durchzuführen. Du kannst dann die synchronisierte Musikbibliothek mit der Funktion **Backup & Wiederherstellen** auf iOS übertragen.
+Wenn du eine große Musiksammlung hast, empfiehlt es sich, die Metadaten-Synchronisation auf der Desktop-Version der Anwendung durchzuführen. Du kannst dann die synchronisierte Musikbibliothek mit der Funktion **Sichern und Wiederherstellen** auf iOS übertragen.
 
-Wenn **Metadaten-Kodierung normalisieren** aktiviert ist, normalisiert die App automatisch die Kodierung von Metadaten für alle Songs. Dies behebt Probleme, bei denen die Audio-Tag-Kodierung defekt ist (z.B. nach dem Bearbeiten von Dateien auf einem Windows-PC) und verhindert, dass falsche Zeichen in Track-Informationen erscheinen.
+Wenn **Kodierung von Metadaten normalisieren** aktiviert ist, normalisiert die App automatisch die Kodierung von Metadaten für alle Songs. Dies behebt Probleme, bei denen die Audio-Tag-Kodierung defekt ist (z.B. nach dem Bearbeiten von Dateien auf einem Windows-PC) und verhindert, dass falsche Zeichen in Track-Informationen erscheinen.
 
 **Metadaten neu laden** markiert jede Datei in deiner Musikbibliothek als fehlende Metadaten, was den Metadaten-Leser dazu veranlasst, jeden Eintrag zu aktualisieren.
 
-**Metadaten-Lesen starten** löst den Metadaten-Leser manuell aus. Der Fortschritt wird unterhalb der Aktion angezeigt.
+**Metadatenscan starten** löst den Metadaten-Leser manuell aus. Der Fortschritt wird unterhalb der Aktion angezeigt.
 
-### Online-Synchronisation
+### Cloud-Speicher-Scan
 
-Die automatische Online-Musik-Synchronisation fügt Titel aus verbundenen Cloud-Diensten automatisch zur Musikbibliothek hinzu. Um sie zu aktivieren, öffne die Musikbibliothek-Einstellungen und wähle Sync-Ordner.
+Die automatische Online-Musik-Synchronisation fügt Titel aus verbundenen Cloud-Diensten automatisch zur Musikbibliothek hinzu. Um sie zu aktivieren, öffne **Cloud-Speicher-Scan** in den Bibliothekseinstellungen und wähle **Cloud-Ordner**.
 
-Mit dieser Option aktiviert, scannt die Anwendung die ausgewählten Ordner, identifiziert unterstützte Audiodateien und fügt sie zu deiner Bibliothek hinzu. Starte oder stoppe die Synchronisation mit der entsprechenden Menüaktion.
+Mit dieser Option aktiviert, scannt die Anwendung die ausgewählten Ordner, identifiziert unterstützte Audiodateien und fügt sie zu deiner Bibliothek hinzu. Starte oder stoppe die Synchronisation mit der Aktion **Scan starten** / **Scan beenden**.
 
-Die Online-Synchronisation läuft nur, wenn die App im Vordergrund ist, sodass die Synchronisation einer großen Bibliothek einige Zeit dauern kann. Um die Dinge zu beschleunigen, halte die App geöffnet, verbinde dich mit einer Stromquelle und aktiviere **Bildschirm → Immer aktiv** in den Einstellungen.
+Die Online-Synchronisation läuft nur, wenn die App im Vordergrund ist, sodass die Synchronisation einer großen Bibliothek einige Zeit dauern kann. Um die Dinge zu beschleunigen, halte die App geöffnet, verbinde dich mit einer Stromquelle und aktiviere **Fenster → Bildschirmsperre verhindern** in den Einstellungen.
 
-Alternativ führe die Online-Synchronisation auf der Desktop-Version der App durch und übertrage die Musikbibliothek mit **Backup & Wiederherstellen** auf iOS.
+Alternativ führe die Online-Synchronisation auf der Desktop-Version der App durch und übertrage die Musikbibliothek mit **Sichern und Wiederherstellen** auf iOS.
 
-Du kannst auch wählen, wie oft die Online-Synchronisation ausgeführt wird. Das Festlegen des Intervalls auf **Sofort** löst eine Synchronisation jedes Mal aus, wenn du die Anwendung öffnest.
+Mit **Scan-Intervall** kannst du auch wählen, wie oft die Online-Synchronisation ausgeführt wird. Das Festlegen des Intervalls auf **Sofort** löst eine Synchronisation jedes Mal aus, wenn du die Anwendung öffnest.
 
-### Offline-Synchronisation
+### Lokalen Speicher scannen
 
-Konfiguriere die Offline-Musik-Synchronisation.
+Scanne den lokalen Speicher, einschließlich der Dateien in dieser Anwendung und der Dateien auf diesem Gerät, um Mediendateien zu deiner Bibliothek hinzuzufügen.
 
-#### Synchronisierte Offline-Ordner
+#### Lokale Ordner scannen
 
-Wenn du einen Online-Ordner auf deinem Cloud-Server als offline verfügbar markierst (mit dem Menü "Weitere Aktionen"), erscheint er hier. Der Ordnerinhalt wird nach **Lokale Dateien → Offline-Ordner** heruntergeladen. Wenn sich der Online-Ordner ändert (Dateien hinzugefügt, entfernt oder aktualisiert), prüft die App auf Änderungen und aktualisiert die lokale Kopie auf deinem Gerät.
+Tippe auf **Scan starten**, um alle lokalen Ordner im Anwendungs-Dokumenten-Verzeichnis nach unterstützten Audiodateien zu scannen. Gefundene Dateien werden automatisch zur Musikbibliothek hinzugefügt. Mit **Intervall für das Scannen lokaler Ordner** wählst du, wie oft dies geschieht; **Bei jedem Öffnen der Anwendung** scannt bei jedem Start. Dateien, die sich auf deinem Gerät, aber außerhalb des Anwendungs-Dokumenten-Verzeichnisses befinden, können aufgrund von iOS/macOS-Sicherheitsbeschränkungen nur gescannt werden, wenn du ihren Ordner verbindest (siehe unten).
 
-Auf diesem Bildschirm kannst du die Offline-Ordner-Synchronisation manuell starten, den Offline-Ordner in seinem übergeordneten Ordner anzeigen und den Offline-Modus für den Ordner deaktivieren. Das Deaktivieren des Offline-Modus entfernt alle lokalen Kopien von Dateien von deinem Gerät.
+#### Externe Ordner scannen
 
-#### Zeitintervall
+Scannt die Ordner auf deinem Gerät, die du mit der App verbunden hast. Unter **Externe Ordner** wählst du, welche verbundenen Ordner gescannt werden, und unter **Intervall für das Scannen externer Ordner**, wie oft.
 
-Wähle, wie oft die App Offline-Ordner auf Änderungen prüft.
-
-#### Lokale Ordner-Scan starten
-
-Scanne alle lokalen Ordner im Anwendungs-Dokumenten-Verzeichnis nach unterstützten Audiodateien. Gefundene Dateien werden automatisch zur Musikbibliothek hinzugefügt. Dateien, die sich auf deinem Gerät, aber außerhalb des Anwendungs-Dokumenten-Verzeichnisses befinden, müssen manuell zur Musikbibliothek hinzugefügt werden, da die App aufgrund von iOS/macOS-Sicherheitsbeschränkungen nicht auf sie zugreifen kann.
+Offline-Ordner (Cloud-Ordner, die du offline verfügbar gemacht hast) gehören nicht zu diesem Bildschirm. Verwalte sie unter **Dateimanager → Synchronisierte Offline-Ordner** und lege unter **Dateimanager → Synchronisierungsintervall für Offline-Ordner** fest, wie oft sie geprüft werden.
 
 **Wichtig:** Es empfiehlt sich, regelmäßig die Offline-Musik-Synchronisation zu initiieren, um deine Musikbibliothek mit deinen lokalen Dateien aktuell zu halten.
 
 ### Personalisierung
 
-Konfiguriere den Stil des Musikbibliothek-Bildschirms. Drei Optionen sind verfügbar: **Einfaches Menü**, **Gruppiertes Menü** und **Menü mit Registerkarten**. Du kannst auch Albumcover im Albumdetail-Bildschirm aktivieren oder deaktivieren.
+Konfiguriere den Stil des Bibliothek-Bildschirms. Zwei Optionen sind verfügbar: **Einfaches Menü** und **Tab-Menü**. Du kannst auch Albumcover im Albumdetail-Bildschirm aktivieren oder deaktivieren.
 
 ### Albumcover
 
 Wähle, wie die Anwendung Album-Artwork lädt und speichert.
 
-- **Netzwerktyp** — wähle **WLAN** oder **WLAN & Mobilnetz** für Cover-Downloads.
+- **Netzwerktyp** — wähle **Wi-Fi** oder **Wi-Fi & Mobilfunkdaten** für Cover-Downloads.
 - **Albumcover für Online-Dateien laden** — wenn aktiviert, werden eingebettete Albumcover für Dateien geladen, die im Cloud-Speicher gespeichert sind. Dies kann zusätzliche Netzwerkdaten verbrauchen.
 - **Im Ordner suchen** — wenn aktiviert, sucht die App nach JPEG- oder PNG-Bildern im selben Ordner und verwendet sie als Albumcover, wenn ein Titel kein eingebettetes Cover hat.
-- **Cover-Qualität** — wähle die Qualität der auf deinem Gerät gespeicherten Albumcover.
+- **Qualität** — wähle die Qualität der auf deinem Gerät gespeicherten Albumcover.
 - **Im Ordner anzeigen** — öffne den Ordner, in dem Albumcover zwischengespeichert sind, damit du sie verwalten oder sichern kannst.
 - **Alle löschen** — lösche zwischengespeicherte Albumcover, um Speicherplatz freizugeben und die App zu zwingen, sie bei Bedarf neu zu laden.
 
@@ -266,13 +258,13 @@ Wähle, wie die Anwendung Album-Artwork lädt und speichert.
 
 Aktiviere die Option, denselben Song zweimal zu einer Wiedergabeliste hinzuzufügen. Standardmäßig ist diese Option deaktiviert.
 
-### Aktuell
+### Zuletzt verwendet
 
 Verwalte deine Liste der zuletzt gespielten Songs.
 
 - **Liste löschen** — lösche die gesamte Liste der zuletzt gespielten Songs.
-- **Listengröße ändern** — lege die Anzahl der Elemente fest, die in der Liste erscheinen.
-- **Songliste exportieren** — exportiere deine zuletzt gespielten Songs als M3U, CSV oder TXT. Detaillierte Anweisungen sind [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) verfügbar.
+- **Anzahl der Objekte in der Liste** — lege die Anzahl der Elemente fest, die in der Liste erscheinen.
+- **Liste exportieren** — exportiere deine zuletzt gespielten Songs als M3U, CSV oder TXT. Detaillierte Anweisungen sind [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) verfügbar.
 
 ### Favoriten
 
@@ -280,9 +272,9 @@ Verwalte die Liste deiner Lieblingssongs.
 
 - **Gleichzeitige Bearbeitung** — wenn aktiviert, fügt das Hinzufügen eines Songs zu Favoriten ihn sowohl in der Musikbibliothek als auch im Dateibereich gleichzeitig hinzu.
 - **Liste löschen** — lösche die gesamte Liste der Lieblingssongs.
-- **Songliste exportieren** — wie "Aktuell", exportiere Favoriten als M3U, CSV oder TXT.
+- **Liste exportieren** — wie "Zuletzt verwendet", exportiere Favoriten als M3U, CSV oder TXT.
 
-### Musikbibliothek löschen
+### Bibliothek löschen
 
 Lösche die Musikbibliothek-Datenbank. Deine Musikdateien im Speicher bleiben unberührt.
 
@@ -294,11 +286,11 @@ Aktiviert den Passwortschutz-Bildschirm, wenn du deine Anwendungsdaten schützen
 
 Der Dateimanager-Bereich kontrolliert, wie Dateien übertragen, gespeichert und angezeigt werden.
 
-### Dateiübertragungen
+### Netzwerktyp für Dateiübertragungen
 
 Wähle deine Netzwerkpräferenz für das Herunterladen von Dateien auf dein Gerät.
 
-### Maximale Anzahl paralleler Aufgaben
+### Limit für parallele Dateiübertragungen
 
 Lege die Anzahl der parallelen Download-Threads fest. Eine höhere Zahl beschleunigt Downloads, erfordert aber mehr Batterie.
 
@@ -316,13 +308,13 @@ Wähle das Standard-Download-Verzeichnis oder lasse die App dich jedes Mal frage
 
 ### Synchronisierte Offline-Ordner
 
-Verwalte die Offline-Synchronisation für ausgewählte Ordner. Um die Offline-Synchronisation zu aktivieren, tippe auf die Drei-Punkte-Schaltfläche neben einem Ordner und wähle **Offline-Modus verfügbar**. Neue Dateien, die dem Cloud-Ordner hinzugefügt werden, werden automatisch auf dein Gerät heruntergeladen. Weitere Informationen zu Offline-Modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Verwalte die Offline-Synchronisation für ausgewählte Ordner. Um die Offline-Synchronisation zu aktivieren, tippe auf die Drei-Punkte-Schaltfläche neben einem Ordner und wähle **Offline-Modus aktivieren**. Der Ordnerinhalt wird nach **Lokale Dateien → Offline-Ordner** heruntergeladen, und neue Dateien, die dem Cloud-Ordner hinzugefügt werden, werden automatisch auf dein Gerät heruntergeladen. Auf diesem Bildschirm kannst du die Offline-Ordner-Synchronisation manuell starten, den Offline-Ordner in seinem übergeordneten Ordner anzeigen und den Offline-Modus für den Ordner deaktivieren. Das Deaktivieren des Offline-Modus entfernt alle lokalen Kopien von Dateien von deinem Gerät. Weitere Informationen zu Offline-Modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Zeitintervall
+### Synchronisierungsintervall für Offline-Ordner
 
 Wähle, wie oft Offline-Ordner synchronisiert werden. **Sofort** löst eine Synchronisation jedes Mal aus, wenn du die App öffnest.
 
-### Vollständige Dateinamen anzeigen
+### Alle Dateinamenerweiterungen anzeigen
 
 Zeige vollständige Dateinamen einschließlich Erweiterungen im Dateimanager an.
 
@@ -330,17 +322,17 @@ Zeige vollständige Dateinamen einschließlich Erweiterungen im Dateimanager an.
 
 Deaktiviere die Online-Datei-Bearbeitung, um in den Nur-Lesen-Modus für verbundene Cloud-Dienste zu wechseln und versehentliche Löschungen zu verhindern. Diese Aktion entfernt Dateibearbeitungsoperationen aus der Benutzeroberfläche.
 
-### Dateien beim Öffnen kopieren
+### Beim Öffnen externer Dateien in dieser App
 
 Lege fest, wie die App importierte Dateien aus anderen Anwendungen behandelt.
 
-### Vorschaubilder für Dateien
+### Speicherung von Miniaturansichten
 
 Verwalte und lösche generierte Dateivorschaubilder, um Speicherplatz freizugeben.
 
-### Temporäre Dateien löschen
+### Temporäre Dateien
 
-Leere den Cache-Ordner der Anwendung, um Speicherplatz zurückzugewinnen.
+Tippe auf **Alle löschen**, um den Cache-Ordner der Anwendung zu leeren und Speicherplatz zurückzugewinnen.
 
 ## Audio-Tags-Editor
 
@@ -354,11 +346,11 @@ Wähle die Skalierungsmethode, wenn ein Albumcover in Audio-Tags gespeichert wir
 
 Wenn aktiviert, aktualisiert die Anwendung automatisch die Metadaten einer Datei auf dem Cloud-Server, nachdem du sie fertig bearbeitet hast.
 
-### Datei nach Online-Bearbeitung löschen
+### Online-Dateien bearbeiten
 
 Wähle, ob die Anwendung die heruntergeladene Kopie löschen soll, nachdem die Bearbeitung einer Online-Datei auf einem Cloud-Server abgeschlossen ist.
 
-### Hauptbildschirm-Schaltflächen
+### Schaltflächen auf dem Hauptbildschirm
 
 Wähle, welche Schaltflächen auf dem Hauptbildschirm des Audio-Tags-Editors sichtbar sind.
 
@@ -376,11 +368,11 @@ Weitere Informationen zu Evermusic-Widgets findest du im [Navigationsleitfaden](
 
 Konfiguriere Sortieroptionen für alle CarPlay-Bildschirme.
 
-### Inhaltsladelimit
+### Objekte pro Seite
 
 Wähle, ob die App Paginierung auf dem CarPlay-Bildschirm verwendet. Paginierung hält Menüs auf Geräten mit begrenztem Speicher und großen Bibliotheken reaktionsfähig.
 
-### Menü-Icons Farbverlaufsfarbe
+### Farbschema
 
 Wähle das Farbschema für den CarPlay-Startbildschirm.
 
@@ -388,9 +380,9 @@ Wähle das Farbschema für den CarPlay-Startbildschirm.
 
 Deaktiviere Bilder auf dem CarPlay-Bildschirm, um die Ladegeschwindigkeit zu optimieren und den Speicherverbrauch bei großen Bibliotheken zu reduzieren.
 
-### Wiedergabe pausieren, wenn verbunden
+### Beim Verbinden eines Geräts fortsetzen
 
-Aktiviere dies, um lautes Audio zu vermeiden, wenn du dein Gerät mit CarPlay verbindest.
+Diese Option befindet sich jetzt unter **Audioplayer → Allgemein**. Sie ist standardmäßig ausgeschaltet: Wenn die Wiedergabe angehalten wurde, weil CarPlay, Kopfhörer oder ein anderes Audiogerät getrennt wurde, startet sie nicht automatisch erneut, wenn das Gerät sich verbindet. So wird plötzlich lautes Audio vermieden. Schalte sie ein, wenn die Wiedergabe automatisch fortgesetzt werden soll.
 
 ## WLAN-Drive
 
@@ -416,7 +408,7 @@ Wähle das Benutzeroberflächen-Theme und aktiviere den Dunkelmodus. Wenn **Stan
 
 Stelle ein, wie Elemente in Listen angezeigt werden. Nützlich auf kleinen Bildschirmen — du kannst die App die Zeilenhöhe automatisch basierend auf dem Inhalt anpassen lassen oder kleinere Symbole in Listenzellen anzeigen, um Text mehr Platz zu geben.
 
-### Inhaltsladelimit
+### Objekte pro Seite
 
 Standardmäßig verwendet die Anwendung Paginierung, um das Laden von Inhalten zu beschleunigen. Du kannst die Paginierung deaktivieren, um alles auf einmal zu laden.
 
@@ -424,13 +416,13 @@ Standardmäßig verwendet die Anwendung Paginierung, um das Laden von Inhalten z
 
 Ändere den Darstellungsstil des Bereichs **Lokale Dateien**.
 
-### Stil des Musikbibliothek-Bildschirms
+### Stil der Bibliotheksansicht
 
-Passe das Aussehen des Bildschirms **Musikbibliothek** an.
+Passe das Aussehen des Bildschirms **Bibliothek** unter **Bibliothek → Personalisierung** an.
 
-### Stil des Audio-Player-Bildschirms
+### Bildschirmstil des Audioplayers
 
-Konfiguriere das Aussehen des Bildschirms **Audioplayer**.
+Konfiguriere das Aussehen des Bildschirms **Audioplayer** unter **Audioplayer → Personalisierung**.
 
 ### Kontextmenü-Stil
 
@@ -438,11 +430,11 @@ Wähle den Stil des Kontextmenüs, das angezeigt wird, wenn du auf die Schaltfl�
 
 ## Fenster
 
-Verfügbar auf Mac und Catalyst. Konfiguriere fensterbezogene Einstellungen wie Standardgröße und Verhalten beim Start.
+Konfiguriere fensterbezogene Einstellungen. Auf iPad und Mac öffnet **Neues Fenster** ein zusätzliches App-Fenster, sodass du mit mehreren Ansichten nebeneinander arbeiten kannst. Auf iPhone und iPad enthält dieser Bildschirm außerdem **Bildschirmsperre verhindern** (siehe unten).
 
-## Bildschirm
+## Bildschirmsperre verhindern
 
-Wähle, ob der Bildschirm aktiv bleiben soll, während du die Anwendung verwendest. Nützlich beim Scannen großer Bibliotheken oder bei längerer Tag-Bearbeitungsarbeit.
+Zu finden unter **Fenster** auf iPhone und iPad. Wähle, ob der Bildschirm aktiv bleiben soll, während du die Anwendung verwendest. Nützlich beim Scannen großer Bibliotheken oder bei längerer Tag-Bearbeitungsarbeit.
 
 ## Barrierefreiheit
 
@@ -452,7 +444,7 @@ Aktiviere **Textmodus**, um alle Bilder in der Benutzeroberfläche auszublenden.
 
 Ändere die Anwendungssprache und überschreibe die Systemstandard. Derzeit unterstützt die App die folgenden Lokalisierungen: Afrikaans, Akan, Albanisch, Amharisch, Arabisch, Armenisch, Assamesisch, Aymara, Aserbaidschanisch, Bambara, Bengalisch, Baskisch, Weißrussisch, Bosnisch, Bulgarisch, Birmanisch, Katalanisch, Cebuano, Vereinfachtes Chinesisch, Traditionelles Chinesisch, Korsisch, Kroatisch, Tschechisch, Dänisch, Dhivehi, Dogri, Niederländisch, Englisch, Esperanto, Estnisch, Ewe, Filipino, Finnisch, Französisch, Galizisch, Ganda, Georgisch, Deutsch, Griechisch, Guarani, Gujarati, Haitianisches Kreol, Hausa, Hawaiianisch, Hebräisch, Hindi, Hmong, Ungarisch, Isländisch, Igbo, Iloko, Indonesisch, Irisch, Italienisch, Japanisch, Javanisch, Kannada, Kasachisch, Khmer, Kinyarwanda, Koreanisch, Krio, Kurdisch, Kurdisch Sorani, Kirgisisch, Laotisch, Lateinisch, Lettisch, Lingala, Litauisch, Luxemburgisch, Mazedonisch, Maithili, Malagassisch, Malaiisch, Malayalam, Maltesisch, Māori, Marathi, Mizo, Mongolisch, Nepali, Nord-Sotho, Norwegisch Bokmål, Nyanja, Odia, Oromo, Paschtu, Persisch, Polnisch, Portugiesisch, Punjabi, Rumänisch, Russisch, Samoanisch, Sanskrit, Schottisches Gälisch, Serbisch, Shona, Sindhi, Singhalesisch, Slowakisch, Slowenisch, Somalisch, Süd-Sotho, Spanisch, Sundanesisch, Suaheli, Schwedisch, Tadschikisch, Tamil, Tatarisch, Telugu, Thailändisch, Tsonga, Türkisch, Turkmenisch, Ukrainisch, Urdu, Uigurisch, Usbekisch, Vietnamesisch, Walisisch, Xhosa, Jiddisch, Yoruba, Zulu.
 
-## Backup & Wiederherstellen
+## Sichern und Wiederherstellen
 
 Sichere alle deine Anwendungsdaten oder migriere sie auf ein anderes Gerät. Du kannst auswählen, was eingeschlossen werden soll:
 
@@ -466,7 +458,7 @@ Um Anwendungsdaten auf einem neuen Gerät wiederherzustellen, verschiebe die Bac
 
 Wir haben einen detaillierten Schritt-für-Schritt-Leitfaden hier: [So überträgst du deine Musikbibliothek zwischen Geräten in Evermusic: Schritt-für-Schritt-Anleitung](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Hilfe
+## Benutzerhandbuch
 
 Öffne den Anwendungsleitfaden für Unterstützung und Anleitung zur effektiven Nutzung der App.
 
@@ -482,7 +474,7 @@ Hast du Feedback oder benötigst du Hilfe? Sende dein Feedback direkt aus der Ap
 
 Teile die Anwendung mit deinen Freunden, um die Verbreitung zu unterstützen.
 
-## Weitere Apps entdecken
+## Weitere Apps erhalten
 
 Erkunde weitere Apps von Everappz.
 

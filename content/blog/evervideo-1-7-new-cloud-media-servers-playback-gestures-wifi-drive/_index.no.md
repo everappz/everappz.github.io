@@ -55,7 +55,7 @@ Dette er den store for selvhostede videofans. Evervideo 1.7 gjør iPhone, iPad e
 - **Jellyfin** — **helt gratis og open source** medieserver (en community-fork av Emby). Håndterer filmer, TV, musikk, bøker og hjemmevideo. Ingen kontoer, ingen telemetri, ingen abonnementer. Det foretrukne valget for brukere som vil ha selvhostet strømming uten kommersielle bånd.
 - **Emby** — **freemium** medieserver. Kjerneserveren er gratis; **Emby Premiere** er et engangs- eller årlig kjøp som låser opp mobilapper, offline-synkronisering, Cinema Mode og mer. Evervideo kobler seg til både gratis- og Premiere-biblioteker.
 
-Uansett hvilken server du kjører, strømmer Evervideo hele biblioteket ditt — filmer, serier, hjemmevideoer og innebygde undertekstspor — med video-equalizer, 360°-støtte, Picture-in-Picture, AirPlay og Chromecast.
+Uansett hvilken server du kjører, strømmer Evervideo hele biblioteket ditt — filmer, serier, hjemmevideoer og innebygde undertekstspor — med video-equalizer, 360°-støtte, Bilde-i-bilde, AirPlay og Chromecast.
 
 ### Nye nettverksprotokoller: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ For brukere med egendefinerte servere, hjemmelaboratorier eller generiske NAS-bo
 
 ### Dobbelttrykk — hopp fremover eller bakover
 
-Dobbelttrykk på **høyre side** av skjermen for å **hoppe fremover** med et konfigurerbart antall sekunder. Dobbelttrykk på **venstre side** for å **hoppe tilbake**. Du kan endre intervallet (standard: 10 sekunder) i **Innstillinger → Avspilling → Bevegelse-hoppintervall** — velg alt fra 5 sekunder (for fin spoling) til 60 sekunder (for å hoppe over introer).
+Dobbelttrykk på **høyre side** av skjermen for å **hoppe fremover** med et konfigurerbart antall sekunder. Dobbelttrykk på **venstre side** for å **hoppe tilbake**. Du kan endre intervallene (standard: 10 sekunder) i **Innstillinger → Multimediaavspiller → Personalisering** under **Hopp fremover** og **Hopp bakover** — velg alt fra 5 sekunder (for fin spoling) til 60 sekunder (for å hoppe over introer).
 
 Dette er bevegelsen YouTube- og Netflix-brukere vil kjenne igjen umiddelbart, og den er nå native i Evervideo for hvilken som helst video, fra hvilken som helst kilde.
 
@@ -184,7 +184,7 @@ I fullskjerm-videoavspilling, **dobbelttrykk på høyre side** for å hoppe frem
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg endre dobbelttrykkets hoppintervall?" closed="true" %}}
-Ja. Gå til **Innstillinger → Avspilling → Bevegelse-hoppintervall** og velg en verdi mellom 5 og 60 sekunder. De fleste brukere holder det på 10 eller 15 sekunder.
+Ja. Gå til **Innstillinger → Multimediaavspiller → Personalisering**, og angi deretter **Hopp fremover** og **Hopp bakover** til en verdi mellom 5 og 60 sekunder. De fleste brukere holder det på 10 eller 15 sekunder.
 {{% /ls-details %}}
 
 {{% ls-details title="Hva er Wi-Fi Drive i Evervideo?" closed="true" %}}

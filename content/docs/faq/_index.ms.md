@@ -21,7 +21,7 @@ tags: [
 
 Mencari jawapan atau bantuan menggunakan salah satu aplikasi kami? Anda berada di tempat yang betul.
 
-Halaman FAQ kami akan membantu anda menyambungkan storan awan, mengurus fail muzik dan video, menyediakan main balik luar talian, melaraskan tetapan equalizer, membetulkan metadata, dan banyak lagi.
+Halaman FAQ kami akan membantu anda menyambungkan storan awan, mengurus fail muzik dan video, menyediakan main balik luar talian, melaraskan tetapan penyama, membetulkan metadata, dan banyak lagi.
 
 Terokai FAQ untuk aplikasi anda di bawah untuk bermula, atau semak soalan dan jawapan umum yang kami terima daripada e-mel pengguna.
 
@@ -46,7 +46,7 @@ Sebagai penyelesaian, anda boleh menggunakan protokol **WebDAV**, yang disokong 
 - **Nama pengguna:** Alamat e-mel pCloud anda  
 - **Kata laluan:** Kata laluan akaun pCloud anda  
 
-Buka Aplikasi → Sambungan → Sambung ke Storan Awan → Pilih **WebDAV** → Masukkan kelayakan dan URL pelayan anda.
+Buka Aplikasi → Sambungan → Sambungkan storan awan → Pilih **WebDAV** → Masukkan kelayakan dan URL pelayan anda.
 
 Kaedah ini membolehkan anda menyambung ke storan pCloud dan mengakses fail anda tanpa masalah pada peranti lama.
 {{% /ls-details %}}
@@ -82,7 +82,7 @@ Ciri-ciri Premium anda kemudiannya akan diaktifkan pada Mac secara automatik.
 Pada masa ini **tiada penyegerakan automatik** untuk senarai main.<br><br>
 
 Anda boleh menggunakan salah satu pilihan berikut:<br>
-- **Sandaran dan Pulih** dari Tetapan Aplikasi [Cara Memindahkan Pustaka Muzik Anda Antara Peranti dalam Evermusic: Panduan Langkah demi Langkah](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+- **Sandaran dan pemulihan** dari Tetapan Aplikasi [Cara Memindahkan Pustaka Muzik Anda Antara Peranti dalam Evermusic: Panduan Langkah demi Langkah](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
 - **Eksport senarai main ke M3U**, kemudian import pada peranti lain:<br>
   - [Cara Mengeksport Senarai Main](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [Cara Mengimport Senarai Main](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
@@ -96,7 +96,7 @@ Ya, privasi anda adalah keutamaan utama kami.<br><br>
 - Semua data—fail muzik, tetapan, log masuk awan—kekal pada peranti anda<br>
 - Kelayakan log masuk disimpan dengan selamat dalam **iOS Keychain**<br>
 - Kami hanya mengumpul laporan ranap dan penggunaan tanpa nama<br>
-- Anda boleh keluar dalam **Tetapan Aplikasi → Analitik**<br><br>
+- Anda boleh keluar dalam **Tetapan Aplikasi → Analitik dan pengumpulan data**<br><br>
 
 Maklumat lanjut:<br>
 - [Dasar Privasi](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Untuk berkongsi pembelian dalam aplikasi:<br>
 {{% ls-details title="Cara mempercepatkan metadata dan penyegerakan awan?" closed="true" %}}
 Untuk meningkatkan kelajuan segerak, aktifkan tugas latar belakang:<br><br>
 
-- **Tetapan → Pustaka Muzik → Pembacaan Metadata → Pembacaan Metadata dalam Latar Belakang**<br>
-- **Tetapan → Pustaka Muzik → Segerak Muzik Dalam Talian → Segerak Latar Belakang**<br><br>
+- **Tetapan → Perpustakaan → Imbasan metadata → Imbasan latar belakang**<br>
+- **Tetapan → Perpustakaan → Imbasan storan awan → Imbasan latar belakang**<br><br>
 
-Juga, pada macOS, tingkatkan kelajuan baca metadata melalui **Tetapan → Pustaka Muzik**.<br>
+Juga, pada macOS, tingkatkan kelajuan baca metadata melalui **Tetapan → Perpustakaan → Imbasan metadata → Kelajuan bacaan metadata**.<br>
 Jika pemain aktif (audio dimainkan), iOS tidak akan menggantung aplikasi, membolehkan penyegerakan berterusan.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Anda boleh membatalkan langganan anda dari arahan rasmi Apple:<br>
 
 {{% ls-details title="Bagaimana cara menyambung dan memstrim audio dari WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Apabila anda menambah sambungan dalam aplikasi melalui **Sambungan > Sambung ke Storan Awan > My Cloud Home**, ia direka secara rasmi untuk menyokong peranti **WD MyCloud Home**.<br>
+Apabila anda menambah sambungan dalam aplikasi melalui **Sambungan > Sambungkan storan awan > My Cloud Home**, ia direka secara rasmi untuk menyokong peranti **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra menggunakan akses terhad untuk aplikasi.<br><br>
 
 Walau bagaimanapun, jika anda berjaya menyambung ke **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror**, atau model storan **WD MyCloud** lain, anda masih boleh menggunakannya dengan penyelesaian berikut:<br><br>
 
-1. Buka **Sambungan → Sambung ke Storan Awan → My Cloud Home**<br>
+1. Buka **Sambungan → Sambungkan storan awan → My Cloud Home**<br>
 2. Buat folder menggunakan pengurus fail terbina dalam<br>
 3. Muat naik fail muzik ke dalam folder ini<br>
 4. Ini akan disimpan dalam "kotak pasir" yang hanya boleh diakses oleh aplikasi<br>
@@ -176,28 +176,28 @@ Berikut adalah skema yang disokong:<br><br>
 
 {{% ls-details title="Muzik berhenti dimainkan apabila aplikasi berada di latar belakang — cara membetulkan?" closed="true" %}}
 Jika aplikasi ranap atau berhenti seketika di latar belakang:<br>
-- Pergi ke **Tetapan > Pustaka Muzik > Segerak Muzik Dalam Talian > Segerak Latar Belakang → Lumpuhkan**<br>
-- **Tetapan > Pustaka Muzik > Pembacaan Metadata > Pembacaan Metadata dalam Latar Belakang → Lumpuhkan**<br>
+- Pergi ke **Tetapan > Perpustakaan > Imbasan storan awan > Imbasan latar belakang → Lumpuhkan**<br>
+- **Tetapan > Perpustakaan > Imbasan metadata > Imbasan latar belakang → Lumpuhkan**<br>
 - **Tetapan > Pengurus Fail > Pemindahan Latar Belakang → Lumpuhkan**
 {{% /ls-details %}}
 
 {{% ls-details title="Main balik tanpa jurang tidak berfungsi — cara membetulkan?" closed="true" %}}
 Main balik tanpa jurang bergantung pada versi iOS dan enjin audio.<br>
 Cuba tukar enjin audio:<br>
-- Pergi ke **Tetapan → Pemain Audio → Umum → Pemproses Audio**<br>
-- Pilih **Core Audio** untuk sokongan tanpa jurang yang lebih baik
+- Pergi ke **Tetapan → Pemain Audio → Umum → Enjin main balik**<br>
+- Pilih **Kesan Bunyi** — main balik tanpa sela hanya berfungsi dengan enjin ini
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa aplikasi hanya menunjukkan 100 item dalam senarai?" closed="true" %}}
 Aplikasi menggunakan penomboran halaman untuk prestasi.<br>
 Untuk melumpuhkannya:<br>
-- Pergi ke **Tetapan → Pemperibadian → Had Pemuatan Kandungan → Dinyahaktifkan**<br>
+- Pergi ke **Tetapan → Personalisasi → Item setiap halaman → Semua item**<br>
 Sekarang semua item akan dimuatkan sekaligus.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa terdapat aksara pelik dalam metadata?" closed="true" %}}
 Cuba aktifkan penormalan metadata:<br>
-- **Tetapan → Pustaka Muzik → Pembacaan Metadata → Normalkan Pengekodan Metadata**
+- **Tetapan → Perpustakaan → Imbasan metadata → Normalkan pengekodan metadata**
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa aplikasi tidak boleh membaca nama folder dengan aksara khas?" closed="true" %}}
@@ -206,7 +206,7 @@ Ini adalah masalah yang diketahui dengan **protokol SMB2**.<br><br>
 Cuba penyelesaian berikut:<br>
 - Aktifkan **SMB1** pada pelayan dan dalam tetapan aplikasi anda<br>
 - Gunakan **pemilih fail sistem**:<br>
-  - Pergi ke **Fail Tempatan > Fail pada Peranti Ini > Buka Fail...**<br>
+  - Pergi ke **Fail Tempatan > Fail pada iPhone/iPad/Mac ini > Buka fail...**<br>
   - Pilih folder/fail menggunakan menu natif Apple<br><br>
 
 Sebagai alternatif, sambung menggunakan **WebDAV** atau **DLNA** jika NAS anda menyokongnya.
@@ -219,7 +219,7 @@ Pergi ke [https://www.icloud.com](https://www.icloud.com) dalam pelayar anda, bu
 – **Bagaimana cara mengurus storan iCloud?**  <br>
 Anda mempunyai dua pilihan:  <br>
 1. Gunakan [https://www.icloud.com](https://www.icloud.com) dalam pelayar anda untuk menyusun, memuat naik, atau memadam fail.<br>  
-2. Dalam aplikasi, selepas menyambung ke iCloud melalui **Sambungan → Sambung ke Storan Awan → iCloud Drive**, gunakan pengurus fail terbina dalam untuk memuat naik, memuat turun, menamakan semula folder, atau memadam fail terus dalam storan iCloud anda — tanpa menyimpannya ke peranti anda.<br>
+2. Dalam aplikasi, selepas menyambung ke iCloud melalui **Sambungan → Sambungkan storan awan → iCloud Drive**, gunakan pengurus fail terbina dalam untuk memuat naik, memuat turun, menamakan semula folder, atau memadam fail terus dalam storan iCloud anda — tanpa menyimpannya ke peranti anda.<br>
 
 ⚠️ Berhati-hati apabila memadam fail. Aplikasi memadam fail secara kekal (ia tidak akan pergi ke tong sampah dan tidak boleh dipulihkan).<br>
 
@@ -237,7 +237,7 @@ Anda mempunyai beberapa pilihan yang boleh dipercayai untuk memindahkan pustaka 
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Secara wayarles melalui Wi-Fi Drive**  <br>
-   Aktifkan ciri **WiFi Drive** dalam aplikasi dan muat naik muzik anda melalui pelayar pada komputer anda.  
+   Aktifkan ciri **Wi-Fi Drive** dalam aplikasi dan muat naik muzik anda melalui pelayar pada komputer anda.  
    Arahan langkah demi langkah di sini:  
    [Cara Memindahkan Fail Muzik dari Komputer ke iPhone Tanpa iTunes Menggunakan WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

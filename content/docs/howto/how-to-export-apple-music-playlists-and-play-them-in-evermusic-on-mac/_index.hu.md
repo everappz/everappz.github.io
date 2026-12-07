@@ -76,13 +76,13 @@ Nyissa meg a **Lejátszási listák fület** az alkalmazásban.
   {{< ls-card title="" subtitle="Nyissa meg a Lejátszási listákat az Evermusic-ban" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Érintse meg a **Hozzáadás** gombot és válassza a **Lista importálása** lehetőséget.
+Érintse meg a **Hozzáadás** gombot és válassza a **Lejátszási lista importálása** lehetőséget.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importálja a listát az Evermusic-ban" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
 {{< /cards >}}
 
-Ezután válassza a **Fájlok ezen a Mac-en** lehetőséget a helyileg tárolt fájlok importálásához.
+Ezután válassza a **Fájlok ezen: Mac** lehetőséget a helyileg tárolt fájlok importálásához.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Válassza ki az importálási helyet az Evermusic-ban" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/6-evermusic-select-location.webp" >}}
@@ -95,7 +95,7 @@ Erre azért van szükség, mert a macOS megköveteli, hogy kifejezetten engedél
 > Győződjön meg arról, hogy a lejátszási lista fájl és a kapcsolódó médiafájlok ugyanabban a mappában vannak.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Válassza a Fájlok ezen a Mac-en lehetőséget" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/7-files-on-this-mac.webp" >}}
+  {{< ls-card title="" subtitle="Válassza a Fájlok ezen: Mac lehetőséget" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/7-files-on-this-mac.webp" >}}
 {{< /cards >}}
 
 Válassza ki a **Zene mappáját** (ahová az M3U listát mentette) és érintse meg a **Megnyitás** gombot a kiválasztás megerősítéséhez.

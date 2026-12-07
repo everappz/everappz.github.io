@@ -34,7 +34,7 @@ Dit opent het dialoogvenster Nummers toevoegen, waar je zelf de tracks kunt uitk
 - **Bestanden op dit apparaat** — audiobestanden elders op je apparaat, niet in deze applicatie.
 - **Verbindingen** — online bestanden in je verbonden cloudopslagservices.
 
-Standaard kun je een track slechts één keer aan een afspeellijst toevoegen. Als je duplicaten wilt toestaan, schakel deze functie in via Instellingen → Muziekbibliotheek → Afspeellijsten → Duplicaten in een afspeellijst → Inschakelen.
+Standaard kun je een track slechts één keer aan een afspeellijst toevoegen. Als je duplicaten wilt toestaan, schakel deze functie in via Instellingen → Bibliotheek → Afspeellijsten → Duplicaten in een afspeellijst → Inschakelen.
 
 ## Afspeellijst Importeren
 
@@ -54,13 +54,13 @@ De app parseert het afspeellijstbestand, maakt een lijst van tracks en zoekt die
 
 ## Afspeellijst Detailscherm
 
-Wanneer je een afspeellijst opent, verschijnt het Afspeellijst Detailscherm. Je vindt een **"..."**-knop in de rechterbovenhoek met afspeellijstopties, en drie knoppen onder het artwork: Zoeken, Afspelen hervatten, Alles afspelen en Alles shufflen. Er is ook een selectievakje voor Offline modus om de volledige offline synchronisatie van de afspeellijst in of uit te schakelen.
+Wanneer je een afspeellijst opent, verschijnt het Afspeellijst Detailscherm. Je vindt een **"..."**-knop in de rechterbovenhoek met afspeellijstopties, en drie knoppen onder het artwork: Zoeken, Afspelen voortzetten, Alles afspelen en Alles shufflen. Er is ook een selectievakje voor Offline modus om de volledige offline synchronisatie van de afspeellijst in of uit te schakelen.
 
-- **Afspelen hervatten** — herstel de laatste opgeslagen afspeelpositie voor deze afspeellijst.
+- **Afspelen voortzetten** — herstel de laatste opgeslagen afspeelpositie voor deze afspeellijst.
 - **Zoeken** — voer een zoekopdracht uit in de huidige afspeellijst.
 - **Alles afspelen** — voegt alle tracks van de huidige afspeellijst toe aan de spelerwachtrij.
 - **Alles shufflen** — zoals **Alles afspelen**, maar shufflet de tracks voor ze toe te voegen aan de audiospelerwachtrij.
-- **Offline modus** — download alle tracks van deze afspeellijst naar lokale bestanden. Nieuwe items die aan de afspeellijst worden toegevoegd, worden ook automatisch gedownload.
+- **Offline-modus** — download alle tracks van deze afspeellijst naar lokale bestanden. Nieuwe items die aan de afspeellijst worden toegevoegd, worden ook automatisch gedownload.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Afspeellijst Detailscherm" image="/docs/guide/flacbox/img/playlist-details-screen.webp" >}}
@@ -74,8 +74,8 @@ Je kunt acties voor een afspeellijst openen door op de knop **"..."** bij de afs
 - **Volgende afspelen** — voegt afspeellijsttracks toe aan de top van de bestaande spelerwachtrij.
 - **Later afspelen** — voegt afspeellijsttracks toe aan de onderkant van de bestaande spelerwachtrij.
 - **Afbeelding bewerken** — verander het artwork van de afspeellijst.
-- **Offline modus inschakelen** — schakel offline modus in voor de afspeellijst. Zowel bestaande als nieuwe tracks worden automatisch gedownload. Lees meer over offline modus [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Nummerlijst exporteren** — exporteer deze afspeellijst naar **M3U / M3U8 / CSV / TXT** zoals beschreven [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Offline-modus inschakelen** — schakel offline modus in voor de afspeellijst. Zowel bestaande als nieuwe tracks worden automatisch gedownload. Lees meer over offline modus [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+- **Lijst exporteren** — exporteer deze afspeellijst naar **M3U / M3U8 / CSV / TXT** zoals beschreven [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Toevoegen aan archief** — archiveer deze afspeellijst (inclusief m3u-bestand, albumhoes en alle tracks) in een enkel ZIP zoals beschreven [hier](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Premium functie.
 - **Nummers toevoegen** — voeg meer nummers toe aan de huidige afspeellijst.
 - **Hernoemen** — hernoem de afspeellijst.
@@ -93,12 +93,12 @@ Je kunt acties voor een afspeellijst openen door op de knop **"..."** in de rech
 - **Volgende afspelen** — voeg afspeellijsttracks toe aan de top van de bestaande spelerwachtrij.
 - **Later afspelen** — voeg afspeellijsttracks toe aan de onderkant van de bestaande spelerwachtrij.
 - **Nummers toevoegen** — voeg nieuwe nummers toe aan de afspeellijst.
-- **Nummers herordenen** — verander handmatig de volgorde van nummers in de afspeellijst met slepen-en-neerzetten.
+- **De volgorde van nummers wijzigen** — verander handmatig de volgorde van nummers in de afspeellijst met slepen-en-neerzetten.
 - **Hernoemen** — hernoem de huidige afspeellijst.
 - **Afbeelding bewerken** — verander het albumartwork voor de huidige afspeellijst.
-- **Nummerlijst exporteren** — exporteer deze afspeellijst naar **M3U / M3U8 / CSV / TXT**. Lees meer [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Lijst exporteren** — exporteer deze afspeellijst naar **M3U / M3U8 / CSV / TXT**. Lees meer [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Toevoegen aan archief** — ZIP de huidige afspeellijst inclusief alle tracks en m3u-bestand. Lees meer [hier](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sorteren** — verander de volgorde van tracks in de afspeellijst. Sorteeropties zijn **Nummertitel, Nummernummer, Album, Artiest, Albumartiest, Genre, Componist, Beoordeling, Jaar, Beats per minuut, Duur, Bestandsnaam, Datum bestandswijziging, Datum bestandsaanmaak** en **Handmatig**. Met de sorteeroptie **Handmatig** kun je nummers handmatig herordenen met slepen-en-neerzetten.
+- **Sorteren** — verander de volgorde van tracks in de afspeellijst. Sorteeropties zijn **Titel van het nummer, Volgnummer van het nummer, Album, Artiest, Albumartiest, Genre, Componist, Beoordeling, Jaar, Beats per minuut, Duur, Bestandsnaam, Datum bestandswijziging, Datum bestandsaanmaak** en **Handmatig**. Met de sorteeroptie **Handmatig** kun je nummers handmatig herordenen met slepen-en-neerzetten.
 - **Zoeken** — zoek naar een specifiek nummer in de huidige afspeellijst.
 - **Raster / Lijst** — verander de schermlay-outpresentatie.
 - **Afspeellijst verwijderen** — verwijder de afspeellijst uit de muziekbibliotheek. Deze actie verwijdert geen tracks uit je opslag, maar **kan niet ongedaan worden gemaakt**.
@@ -107,7 +107,7 @@ Je kunt acties voor een afspeellijst openen door op de knop **"..."** in de rech
 
 Om de volgorde van nummers in een afspeellijst te wijzigen, tik op de knop **"..."** in de rechterbovenhoek en selecteer **Selecteren** om de selectiemodus te openen. Gebruik de herordening-controle en slepen-en-neerzetten-gebaren bij elke track om ze omhoog of omlaag te verplaatsen. Door op de herordening-controle te tikken, verplaatst de track naar de top van de lijst. Om de selectiemodus te verlaten en wijzigingen toe te passen, tik op **Gereed**.
 
-Voor een nog eenvoudigere workflow op lange afspeellijsten, kies Meer acties → Nummers herordenen om de speciale slepen-en-neerzetten herordening-modus te openen.
+Voor een nog eenvoudigere workflow op lange afspeellijsten, kies Meer acties → De volgorde van nummers wijzigen om de speciale slepen-en-neerzetten herordening-modus te openen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Nummers Herordenen in een Afspeellijst" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -137,14 +137,14 @@ Elke track in een afspeellijst heeft een lijst met acties, toegankelijk door op 
 - **Later afspelen** — voegt de track toe aan de onderkant van de spelerwachtrij.
 - **Toevoegen aan afspeellijst** — voegt de track toe aan een andere afspeellijst.
 - **Toevoegen aan favorieten** — markeert de track als favoriet voor snelle toegang.
-- **Downloaden** — maakt de track beschikbaar offline. Het verschijnt in de overdrachtwachtrij en het tabblad **Lokale bestanden** in de sectie **Gedownloade muziek** van de muziekbibliotheek.
+- **Downloaden** — maakt de track beschikbaar offline. Het verschijnt in de overdrachtwachtrij en het tabblad **Lokale bestanden** in de sectie **Bestanden in deze applicatie** van de muziekbibliotheek.
 - **Audiotags bewerken** — opent de ingebouwde tag-editor voor het wijzigen van trackmetadata.
 - **Openen in** — exporteert de track en opent hem in een andere app.
-- **Tonen in map** — onthult de map waar het audiobestand zich bevindt.
+- **Weergeven in map** — onthult de map waar het audiobestand zich bevindt.
 - **Tonen in Finder** — voor bestanden geïmporteerd van je Mac, onthult dit de map waar het audiobestand zich op je Mac bevindt.
 - **Verwijderen uit afspeellijst** — verwijdert de track uit de afspeellijst.
-- **Verwijderen uit cloudservice** — verwijdert de track uit de afspeellijst en de bijbehorende cloudservice. **Deze actie kan niet ongedaan worden gemaakt.**
-- **Verwijderen uit muziekbibliotheek** — verwijdert de track uit de muziekbibliotheek, waarbij het bestand in de opslag onaangetast blijft.
+- **Verwijderen uit cloudopslag** — verwijdert de track uit de afspeellijst en de bijbehorende cloudservice. **Deze actie kan niet ongedaan worden gemaakt.**
+- **Verwijderen uit bibliotheek** — verwijdert de track uit de muziekbibliotheek, waarbij het bestand in de opslag onaangetast blijft.
 
 ## Toegankelijkheid
 
@@ -153,7 +153,7 @@ Flacbox is volledig toegankelijk met **VoiceOver**-technologie, zodat elk onderd
 ### Trackpositie Aanpassen in een Afspeellijst met VoiceOver
 
 1. Open een afspeellijst en tik op de knop **Meer**.
-2. Selecteer **Volgorde nummers wijzigen**. De weergave schakelt over naar bewerkingsmodus.
+2. Selecteer **De volgorde van nummers wijzigen**. De weergave schakelt over naar bewerkingsmodus.
 3. Tik op het herordenpictogram bij de tracktitel om er focus op te geven.
 4. **Dubbeltik** snel op het herordenpictogram. Laat bij de tweede tik je vinger niet los — houd vast totdat je een geluid hoort dat aangeeft dat de cel klaar is om te worden verplaatst.
 5. Nu kun je de cel naar een nieuwe positie verplaatsen.

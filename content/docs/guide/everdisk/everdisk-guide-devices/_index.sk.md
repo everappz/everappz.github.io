@@ -27,7 +27,7 @@ Ak sa chcete pripojiť k niečomu, čo už Everdisk našiel, stačí na to ťukn
 - **WebDAV** - pripojte sa k súborovým serverom, sieťovým úložiskám a cloudovým diskom, ktoré podporujú WebDAV. Čítanie i zápis, keď to server umožňuje.
 - **FTP** - bežné na smerovačoch, sieťových úložiskách a webhostingu. Predvolený port je 21 (990 pre zabezpečené FTPS); vlastný port môžete nastaviť v adrese, napríklad `ftp://host:2121`. Pre anonymný prístup nechajte prihlásenie a heslo prázdne.
 - **SFTP** - pripojte sa bezpečne cez SSH. Predvolený port je 22; v prípade potreby použite v adrese vlastný port, napríklad `sftp://host:2222`.
-- **SMB** - pripojte sa k Macom, Windows PC, Linux serverom a sieťovým úložiskám (NAS), ktoré zdieľajú priečinky cez **SMB / CIFS**. Zadajte adresu ako `smb://server-address/share-name/` (príklady: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB pridáva dve voliteľné polia: názov **Pracovná skupina** a **Verzia protokolu**, ktorú môžete ponechať na **Automatická** alebo vynútiť **SMB1** či **SMB2**. Ak sa súbory alebo priečinky so špeciálnymi znakmi nedajú otvoriť, skúste prepnúť verziu na **SMB1**.
+- **SMB** - pripojte sa k Macom, Windows PC, Linux serverom a sieťovým úložiskám (NAS), ktoré zdieľajú priečinky cez **SMB / CIFS**. Zadajte adresu ako `smb://server-address/share-name/` (príklady: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB pridáva dve voliteľné polia: názov **Pracovná skupina** a **Verzia protokolu**, ktorú môžete ponechať na **Automatická verzia** alebo vynútiť **SMB1** či **SMB2**. Ak sa súbory alebo priečinky so špeciálnymi znakmi nedajú otvoriť, skúste prepnúť verziu na **SMB1**.
 
 > Everdisk sa pripája len k týmto protokolom v lokálnej sieti a s priamou adresou. Neprihlasuje sa do cloudových účtov ako Google Drive alebo Dropbox. Cloudový disk je dostupný len vtedy, ak daná služba ponúka adresu **WebDAV**, ktorú môžete zadať.
 
@@ -49,7 +49,7 @@ Po pripojení ťuknite na server a otvorte ho:
 
 - **Prehliadajte** priečinky v zozname alebo mriežke, triedte ich a pozerajte náhľady. Servery DLNA zobrazujú aj detaily hudby a obaly.
 - **Streamujte** zvuk a video. Zvuk ide do fronty mini prehrávača; video sa prehráva na celej obrazovke. Počas streamovania súboru funguje aj posúvanie.
-- **Sťahujte** súbory do svojho zariadenia. Vyberte naraz viacero pre hromadné sťahovanie. Sťahovania sa objavia v **Prenosy súborov** a pristanú vo vašom priečinku **Dokumenty**.
+- **Stiahnuť** súbory do svojho zariadenia. Vyberte naraz viacero pre hromadné sťahovanie. Sťahovania sa objavia v **Prenosy súborov** a pristanú vo vašom priečinku **Dokumenty**.
 - **Informácie** pri ktorejkoľvek položke zobrazí jej typ, veľkosť, dátum, cestu a mediálne detaily.
 
 ## Zmena súborov na serveri

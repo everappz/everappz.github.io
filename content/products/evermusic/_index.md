@@ -392,7 +392,7 @@ Currently, the application supports the most popular cloud services: iCloud Driv
 
 {{% ls-details title="How can I use an equalizer?" closed="true" %}}
 - Open the Audio Player Screen.<br>
-- Tap on the "Equalizer" icon on the bottom of the screen.<br>
+- Tap on the "Audio Equalizer" icon on the bottom of the screen.<br>
 - Toggle switch control in the top right corner on the equalizer screen to activate the equalizer.<br>
 - Select one of the available presets (rock, pop, dance, disco..) or change equalizer sliders to build your own preset.<br><br>
 
@@ -417,7 +417,7 @@ Full tutorial available here:<br>
  • The app will continuously scan for changes. New files added to the online folder will be automatically downloaded.<br><br>
 
 - Configure Scanning Timeout:<br>
- • Go to “Settings” > “File manager” > “Offline folders” > “Time interval” to set the scanning frequency.<br><br>
+ • Go to “Settings” > “File manager” > “Offline folders synchronization interval” to set the scanning frequency.<br><br>
 
 - Manual Synchronization:<br>
  • To sync manually, go to “Settings” > “File manager” > “Offline folders” > “Synchronized offline folders.”<br>
@@ -428,7 +428,7 @@ Full tutorial available here:<br>
 
 {{% ls-details title="How to play locally Downloaded music on iPhone?" closed="true" %}}
 Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section.<br>
-From there, choose "Open files..." if you need to select several audio files or "Open folder..." if you want to pick a music folder.<br>
+From there, choose "Open the files..." if you need to select several audio files or "Open a folder..." if you want to pick a music folder.<br>
 The app will scan the folder's content, and all found audio files will be selected.<br>
 Navigate to your music folder, tap "Open" to confirm your selection, and the files will be added to the player queue.<br>
 These files will be played directly from the selected location without being copied to the application bundle.<br><br>
@@ -442,15 +442,15 @@ Navigate to your desired folder and tap "Open" to confirm.<br>
 Your folder will be added to "Favorite Files," providing quick access to your music.<br><br>
 
 **Importing Local Files to the Music Library**<br>
-If you prefer to organize your local files within your music library, open the "Music Library" screen, tap the three dots button at the top right corner, and select "+" (Add Music).<br>
-Choose the "Local Files" menu item, scroll down to the "Files on this iPhone" section, and tap "Open Files...".<br>
+If you prefer to organize your local files within your music library, open the "Library" screen, tap the three dots button at the top right corner, and select "+" (Add Music).<br>
+Choose the "Local Files" menu item, scroll down to the "Files on this iPhone" section, and tap "Open the Files...".<br>
 Select the files you want to add and tap "Open" to confirm.<br>
 The app will scan the selected files and add them to your music library, organizing them by metadata such as artist, album, and genre.<br><br>
 
 **Adding Local Files to a Playlist**<br>
 To add local files to a playlist, open the "Playlists" screen and tap the more button in the top right corner.<br>
 Select "+" (New Playlist), enter a name for your new playlist, and on the next screen, select the "Local Files" option.<br>
-Scroll down to the "Files on this iPhone" section and tap "Open Files...".<br>
+Scroll down to the "Files on this iPhone" section and tap "Open the Files...".<br>
 Select the audio files you want to add and tap "Open" to confirm.<br>
 The files will be added to your playlist, where you can change the song order and perform other actions using the more button.<br><br>
 
@@ -460,7 +460,7 @@ With these simple steps, you can unlock the full potential of your iPhone and Ma
 {{% /ls-details %}}
 
 {{% ls-details title="How can I resume a playlist from where I left off?" closed="true" %}}
-First, ensure "Save Audio Player State" is enabled in Settings > Audio Player > General.<br>
+First, ensure "Save Playback Queue" and "Save Playback Position" are enabled in Settings > Audio Player > General.<br>
 When you switch to another playlist and return, you will see four actions on the top toolbar under the album artwork: "Search," "Continue Playback," "Play All," and "Shuffle All".<br>
 Tap "Continue Playback" to resume the playlist from the last saved state and media position.<br>
 {{% /ls-details %}}
@@ -470,7 +470,7 @@ You can view embedded lyrics for tracks in the Evermusic app by following these 
 1. Start playing an audio file by tapping on it.<br>
 2. Open the full-screen audio player.<br>
 3. Tap the “More Actions” button in the top right corner to see the more actions menu.<br>
-4. Select the “View Comments” menu item.<br>
+4. Select the “Lyrics” menu item.<br>
 5. On the track comments screen, you have three modes which you can change by scrolling to the right: "Comments", "Embedded Lyrics", and "LRC File".<br><br>
 
 **Modes**:<br>
@@ -484,10 +484,10 @@ You can view embedded lyrics for tracks in the Evermusic app by following these 
 {{% ls-details title="How do I transfer music to Evermusic from my computer?" closed="true" %}}
 You can connect your computer or personal NAS using SMB, WebDAV, or DLNA protocols. Alternatively, use iTunes File Sharing to transfer music.<br><br>
 
-To connect a computer using **SMB** protocol tap "Connect a cloud service" → SMB.<br>
+To connect a computer using **SMB** protocol tap "Connect a cloud storage" → SMB.<br>
 Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name,<br>
 enter login and password and tap "Done".<br>
-If your connection is successful you will see connected storage in the "Cloud services" section.<br><br>
+If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
 
 A full tutorial available here:<br>
 [Transfer your files from the computer to iPhone using SMB protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -534,7 +534,7 @@ Once you added a network account you can download your music from the cloud.<br>
 **To enable offline mode for Artist/Playlist/Album/Genre**<br>
 – Open Artists/Albums/Playlists/Genre Screen<br>
 – Tap the "Offline mode" checkbox<br>
-– Offline Artist/Album/Playlist/Genre will appear in the "Offline music" section of the music library<br><br>
+– Offline Artist/Album/Playlist/Genre will appear in the "Local files" section of the library<br><br>
 
 More detailed instruction about offline mode available here:<br>
 [Play Offline Music in Evermusic & Flacbox: Download & Sync from Cloud to Local Files](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

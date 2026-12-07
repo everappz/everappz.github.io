@@ -1,7 +1,7 @@
 ---
 title: "Foto's, muziek en video"
 date: 2026-08-20
-description: "Deel je volledige foto- en muziekbibliotheek over het netwerk met Everdisk en speel media af op je apparaat: de audio-miniplayer met een wachtrij, shuffle en herhalen, video op volledig scherm met AirPlay en Picture in Picture, de fotogalerij en hoe de instellingen voor originele versus compatibele kwaliteit de snelheid beïnvloeden."
+description: "Deel je volledige foto- en muziekbibliotheek over het netwerk met Everdisk en speel media af op je apparaat: de audio-miniplayer met een wachtrij, shuffle en herhalen, video op volledig scherm met AirPlay en Beeld-in-beeld, de fotogalerij en hoe de instellingen voor originele versus compatibele kwaliteit de snelheid beïnvloeden."
 keywords: ["foto's delen via netwerk", "muziekbibliotheek delen iPhone", "muziek luisteren Everdisk", "video kijken iPhone", "audio-miniplayer wachtrij", "videospeler volledig scherm", "fotogalerij vegen zoomen", "origineel versus compatibele kwaliteit", "AirPlay video"]
 tags: ["everdisk", "handleiding", "media", "foto's", "muziek", "video"]
 readingTime: 8
@@ -12,7 +12,7 @@ Everdisk speelt je media af op het apparaat en deelt je volledige foto- en muzie
 
 ## Deel je volledige foto- en muziekbibliotheek
 
-Op het [Delen](/docs/guide/everdisk/everdisk-guide-sharing)-scherm kun je onder **Wat je deelt** de opties **Toegang tot volledige fotobibliotheek toestaan** en **Toegang tot volledige muziekbibliotheek toestaan** aanzetten. Zodra delen start, wordt elk album en elk nummer beschikbaar via alle vijf de servers - op een tv, in een browser, op een netwerkschijf (WebDAV of SMB) of in een bestands-app. Je kunt met **Foto's toevoegen** en **Nummers toevoegen** ook alleen bepaalde foto's, video's of nummers handmatig kiezen.
+Op het [Delen](/docs/guide/everdisk/everdisk-guide-sharing)-scherm kun je onder **Wat te delen** de opties **Toegang tot volledige fotobibliotheek toestaan** en **Toegang tot volledige muziekbibliotheek toestaan** aanzetten. Zodra delen start, wordt elk album en elk nummer beschikbaar via alle vijf de servers - op een tv, in een browser, op een netwerkschijf (WebDAV of SMB) of in een bestands-app. Je kunt met **Foto's toevoegen** en **Nummers toevoegen** ook alleen bepaalde foto's, video's of nummers handmatig kiezen.
 
 Beveiligde (DRM) nummers en nummers die alleen in de cloud staan, kunnen niet worden gedeeld.
 
@@ -22,14 +22,14 @@ Wanneer je op een audiobestand tikt - vanuit je Documenten, een gekoppelde map, 
 
 - De balk toont de hoes, de titel en subtitel en de knoppen **afspelen/pauzeren** en **volgende**.
 - Tik of veeg omhoog op de balk om uit te klappen naar de **volledige speler**; veeg omlaag om hem weer te verkleinen terwijl de audio doorspeelt.
-- **Tik en houd vast** op de balk om de **wachtrij** te openen, waar je alle nummers ziet, **Shuffle** aanzet, **Herhalen** instelt (uit, alles of één) of op **Stop** tikt.
+- **Tik en houd vast** op de balk en kies **Wachtrij tonen** om alle nummers te zien, **Willekeurig** aan te zetten en **Herhalen** in te stellen (uit, alles of één), of kies **Wachtrij stoppen** om het afspelen te stoppen.
 - Het afspelen verschijnt ook op het **vergrendelscherm** en bij de mediaknoppen, met de echte titel, artiest en album.
 
 Als je op één audiobestand in een map tikt, wordt de audio van de hele map als wachtrij afgespeeld.
 
 ## Video kijken op volledig scherm
 
-Tik op een video om die op **volledig scherm** af te spelen. Everdisk gebruikt de ingebouwde videospeler van het systeem, dus je krijgt de standaardbediening, inclusief **AirPlay**, **Picture in Picture** en **afspeelsnelheid**. Video speelt af vanaf lokale bestanden, gekoppelde mappen en servers waarvan je streamt. Als je een video start, stopt eventuele audio in de miniplayer, zodat de twee elkaar niet overlappen.
+Tik op een video om die op **volledig scherm** af te spelen. Everdisk gebruikt de ingebouwde videospeler van het systeem, dus je krijgt de standaardbediening, inclusief **AirPlay**, **Beeld-in-beeld** en **afspeelsnelheid**. Video speelt af vanaf lokale bestanden, gekoppelde mappen en servers waarvan je streamt. Als je een video start, stopt eventuele audio in de miniplayer, zodat de twee elkaar niet overlappen.
 
 ## Foto's bekijken
 

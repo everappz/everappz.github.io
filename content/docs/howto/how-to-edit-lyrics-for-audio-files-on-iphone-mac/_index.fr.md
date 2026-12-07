@@ -32,13 +32,13 @@ Pour connecter un service de stockage cloud :
 
 - Allez dans **Connexions**
 
-- Appuyez sur **Connecter au stockage cloud**
+- Appuyez sur **Connecter un stockage cloud**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connecter au stockage cloud" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- Sélectionnez un fournisseur pris en charge, entrez vos identifiants et appuyez sur **Terminé**
+- Sélectionnez un fournisseur pris en charge, entrez vos identifiants et appuyez sur **OK**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Connecter au stockage cloud" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -100,13 +100,13 @@ Evertag propose deux modes d'édition :
 
 - **Mode par lots**  
   - Modifiez plusieurs fichiers à la fois et appliquez des métadonnées partagées.  
-  - Pour activer, faites défiler vers le bas et appuyez sur **Modifier plusieurs fichiers simultanément**.
+  - Pour activer, faites défiler vers le bas et appuyez sur **Modifier des fichiers simultanément**.
 
 ## Mode fichier unique
 
 Par défaut, l'application ouvre l'éditeur de tags en mode fichier unique avec uniquement les options d'édition principales activées. Dans ce mode, vous pouvez modifier les champs de métadonnées les plus courants, tels que : Titre de la piste, Sous-titre, Artiste de l'album, Album, Artiste, Compositeur, Interprète, Genre, Commentaire, Battements par minute, Podcast, Compilation, Numéro de disque, Numéro de piste, Total des pistes, Note, Année.
 
-Pour accéder à tous les tags disponibles, faites défiler jusqu'en bas de l'écran et appuyez sur l'option **Afficher les tags étendus**. Cela basculera l'éditeur en mode étendu, vous permettant de modifier plus de **120 champs de métadonnées**, y compris les **tags MusicBrainz**, les **paroles**, les **classements consultatifs** et plus encore.
+Pour accéder à tous les tags disponibles, faites défiler jusqu'en bas de l'écran et appuyez sur l'option **Afficher les balises étendues**. Cela basculera l'éditeur en mode étendu, vous permettant de modifier plus de **120 champs de métadonnées**, y compris les **tags MusicBrainz**, les **paroles**, les **classements consultatifs** et plus encore.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Panneau d'actions inférieur" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/show-extended-tags.webp" >}}
@@ -118,10 +118,10 @@ Vous pouvez entrer en édition par lots de deux façons :
 
 1. **Depuis le gestionnaire de fichiers**  
    - Appuyez sur **Plus d'actions** (•••) en haut à droite.  
-   - Appuyez sur **Sélectionner**, choisissez plusieurs fichiers, puis appuyez sur **Modifier les tags audio**.
+   - Appuyez sur **Sélectionner**, choisissez plusieurs fichiers, puis appuyez sur **Modifier les balises audio**.
 
 2. **Depuis l'éditeur de tags**  
-   - Ouvrez n'importe quel fichier, faites défiler vers le bas et appuyez sur **Modifier les fichiers simultanément** pour charger tous les fichiers du même dossier.
+   - Ouvrez n'importe quel fichier, faites défiler vers le bas et appuyez sur **Modifier des fichiers simultanément** pour charger tous les fichiers du même dossier.
 
 Après l'édition, appuyez sur **Enregistrer** pour appliquer les modifications.
 
@@ -129,16 +129,16 @@ Après l'édition, appuyez sur **Enregistrer** pour appliquer les modifications.
 
 Voici comment ajouter ou mettre à jour les **paroles non synchronisées** intégrées dans vos fichiers audio à l'aide de l'application Evertag.
 
-### Appuyez sur le champ de texte « Paroles non synchronisées »
+### Appuyez sur le champ de texte « Paroles »
 
-En mode **Tags étendus**, faites défiler vers le bas et appuyez sur le champ de texte **Paroles non synchronisées**.
+En mode **Tags étendus**, faites défiler vers le bas et appuyez sur le champ de texte **Paroles**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Champ de texte des paroles non synchronisées" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Champ de texte Paroles" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Les fichiers audio qui prennent en charge les **tags ID3** (tels que `.mp3` ou `.wav`) vous permettent d'ajouter des paroles dans plusieurs langues. Si vous modifiez un fichier avec des tags ID3, Evertag active la prise en charge multilingue complète.  
-> Pour les autres formats (par exemple FLAC, M4A), seule une entrée de paroles unique est prise en charge. Après avoir appuyé sur le champ **Paroles non synchronisées**, vous pourrez ajouter ou modifier le contenu des paroles.
+> Pour les autres formats (par exemple FLAC, M4A), seule une entrée de paroles unique est prise en charge. Après avoir appuyé sur le champ **Paroles**, vous pourrez ajouter ou modifier le contenu des paroles.
 
 ### Ajouter une nouvelle page (tags ID3 uniquement)
 
@@ -169,9 +169,9 @@ Tapez ou collez le contenu de vos paroles. Evertag prend en charge les paroles a
 {{< ls-card title="" subtitle="Paroles ajoutées" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/added-lyrics.webp" >}}
 {{< /cards >}}
 
-### Appuyez sur « Terminé » pour confirmer
+### Appuyez sur « OK » pour confirmer
 
-Après avoir entré vos paroles, appuyez sur **Terminé** sur la page des paroles. Puis appuyez à nouveau sur **Terminé** sur l'écran précédent pour confirmer vos modifications.
+Après avoir entré vos paroles, appuyez sur **OK** sur la page des paroles. Puis appuyez à nouveau sur **OK** sur l'écran précédent pour confirmer vos modifications.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Paroles enregistrées" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/saved-lyrics.webp" >}}

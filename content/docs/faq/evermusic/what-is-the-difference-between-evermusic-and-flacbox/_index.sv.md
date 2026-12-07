@@ -22,10 +22,10 @@ Evermusic och Flacbox är två avancerade musikspelare från Everappz för iPhon
 | **Format som stöds** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR med flera | Allt Evermusic spelar, plus DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) och alla FFmpeg-avkodningsbara format (50+) |
 | **Tracker-/MOD-musik** | Nej | Ja: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Äkta luckfri uppspelning** | Ja | Nej |
-| **Övertoning** | Ja, justerbar från 1 till 30 sekunder | Nej |
-| **Rumsligt ljud** | Ja | Nej |
+| **Uppspelning med övertoning** | Ja, justerbar från 1 till 30 sekunder | Nej |
+| **Rumsljud** | Ja | Nej |
 | **Tonhöjd och tempo** | Time-pitch-algoritmer (tidsdomän, spektral, varispeed) | Oberoende tonhöjd och tempo via BASS-motorn |
-| **Realtidsljudeffekter** | Efterklang, Delay, Distorsion, Kompressor, Crossfeed, Volymnormalisering | Efterklang (Freeverb), Multi-tap-eko, Chorus, Flanger, Phaser, Auto-Wah, Distorsion, Kompressor, Stereorotation, Crossfeed, Volymnormalisering |
+| **Realtidsljudeffekter** | Reverb, Delay, Distortion, Compressor, Crossfeed, Volymnormalisering | Reverb (Freeverb), Multi-tap-eko, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereorotation, Crossfeed, Volymnormalisering |
 | **DSP-kedja** | Ingen | 14 omordningsbara filter: Gain, Lågpass, Högpass, Bandpass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip-mättnad, Bit crusher, Tremolo, Delay, Ringmodulator, Stereobredd |
 | **Musikvisualiserare** | Ja | Ja |
 | **Volymnormalisering (EBU R128)** | Ja | Ja |
@@ -67,9 +67,9 @@ Evermusic och Flacbox är två avancerade musikspelare från Everappz för iPhon
 
 Båda apparna bearbetar effekter i realtid på allt du spelar, inklusive molnströmmar och internetradio, utan omkodning.
 
-**Evermusic** levereras med 6 effekter, byggda på Core Audio: Efterklang, Delay, Distorsion, Kompressor, Crossfeed och Volymnormalisering.
+**Evermusic** levereras med 6 effekter, byggda på Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed och Volymnormalisering.
 
-**Flacbox** levereras med 11 effekter, de flesta av dem körs på dess BASS™-motor med djupgående parameterkontroll per effekt: Efterklang (Freeverb), ett Multi-tap-eko, Chorus, Flanger, Phaser, Auto-Wah, Distorsion, Kompressor, Stereorotation, Crossfeed och Volymnormalisering. Om du gillar att forma ditt ljud har Flacbox det större och mer kapabla effektstället.
+**Flacbox** levereras med 11 effekter, de flesta av dem körs på dess BASS™-motor med djupgående parameterkontroll per effekt: Reverb (Freeverb), ett Multi-tap-eko, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereorotation, Crossfeed och Volymnormalisering. Om du gillar att forma ditt ljud har Flacbox det större och mer kapabla effektstället.
 
 ## DSP-kedja
 
@@ -150,7 +150,7 @@ Flacbox. Båda apparna spelar FLAC, men Flacbox är specialisten på högupplös
 {{% /ls-details %}}
 
 {{% ls-details title="Vilken app har fler ljudeffekter och en DSP-kedja?" closed="true" %}}
-Flacbox. Evermusic har 6 effekter (Efterklang, Delay, Distorsion, Kompressor, Crossfeed och Volymnormalisering). Flacbox har 11 effekter (lägger till Chorus, Flanger, Phaser, Auto-Wah, Stereorotation och ett Multi-tap-eko) plus en egen DSP-kedja med 14 filter. DSP-kedjan är exklusiv för Flacbox.
+Flacbox. Evermusic har 6 effekter (Reverb, Delay, Distortion, Compressor, Crossfeed och Volymnormalisering). Flacbox har 11 effekter (lägger till Chorus, Flanger, Phaser, Auto-Wah, Stereorotation och ett Multi-tap-eko) plus en egen DSP-kedja med 14 filter. DSP-kedjan är exklusiv för Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Stöder båda apparna samma molntjänster, mediaservrar och CarPlay?" closed="true" %}}

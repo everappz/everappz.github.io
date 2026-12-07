@@ -143,7 +143,7 @@ You can also connect any personal NAS, Apple Time Capsule, or computer that spea
 {{% /ls-details %}}
 
 {{% ls-details title="How do I add a new cloud account?" closed="true" %}}
-Open the **Connections** tab → tap **Connect to cloud storage** → pick a provider from the list (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, or Baidu Pan) → sign in on the provider's official page → tap **Done**.<br><br>
+Open the **Files** tab → tap **Connect a cloud storage** → pick a provider from the list (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, or Baidu Pan) → sign in on the provider's official page → tap **Done**.<br><br>
 
 If the connection fails, double-check your internet connection and credentials, and make sure two-factor authentication is set up correctly for that service. In the **Premium** version you can add an unlimited number of accounts and pin deeply-nested folders to the **Quick Access** list at the top of the Connections screen for one-tap browsing.<br><br>
 {{% /ls-details %}}
@@ -163,11 +163,11 @@ You can control how saves behave under **Settings → Audio tags editor → Upda
 {{% ls-details title="Can I use Evertag with a NAS like Synology, QNAP, Asustor, or Apple Time Capsule?" closed="true" %}}
 Yes. Connect any NAS using **SMB** or **WebDAV** — they're the two protocols every major NAS vendor (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) supports out of the box.<br><br>
 
-• **SMB** — tap **Connect to cloud storage → SMB**, enter `smb://nas-ip-address/shared-folder-name`, choose protocol version (Auto / SMB1 / SMB2), enter login + password, tap **Done**. Full tutorial: [Stream music from Mac or PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — tap **Connect a cloud storage → SMB**, enter `smb://nas-ip-address/shared-folder-name`, choose protocol version (Automatic version / SMB1 / SMB2), enter login + password, tap **Done**. Full tutorial: [Stream music from Mac or PC via SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — same flow, but enter `http://server-name` or `https://server-name` for SSL. Full tutorial: [Connect NAS storage via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — supported as a first-class integration (separate from generic WebDAV). Full tutorial: [Connect Synology NAS and listen to music on your iPhone or Mac](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Devices broadcasting on the local network also appear automatically in the **Available devices** section of the Connections screen.<br><br>
+Devices broadcasting on the local network also appear automatically under **Available devices** in the **Local network** section of the Files tab.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="How do I automatically update file metadata on a cloud service after editing?" closed="true" %}}
@@ -185,7 +185,7 @@ First, check that your **Update online files** preference is not set to **Do not
 
 Other things to verify:<br>
 • You have **write permission** for the cloud folder. Some shared / read-only WebDAV / SMB mounts will accept the upload silently but discard it.<br>
-• The cloud provider hasn't quietly logged you out — open the account and re-authenticate from **Connections → … → Settings**.<br>
+• The cloud provider hasn't quietly logged you out — open the account and re-authenticate from **Files → … → Settings**.<br>
 • The desktop or web client of the cloud service may still be syncing the old version. Wait a minute and refresh.<br>
 • If you're using **iCloud Drive**, the file may still be uploading from another device. Open the file in the iOS Files app and confirm the sync indicator is no longer spinning.<br><br>
 
@@ -193,7 +193,7 @@ Still stuck? Use **Settings → Send Feedback** with the file format, cloud serv
 {{% /ls-details %}}
 
 {{% ls-details title="How do I download files from cloud storage?" closed="true" %}}
-You need at least one connected cloud account first — open the **Connections** screen and add a provider.<br><br>
+You need at least one connected cloud account first — open the **Files** tab and add a provider.<br><br>
 
 To download files or folders:<br>
 1. Open the connected cloud storage service.<br>
@@ -201,7 +201,7 @@ To download files or folders:<br>
 3. Tap the **More actions** (`…`) button in the top right and choose **Select**.<br>
 4. Check the files or folders you need, then tap **Download**.<br><br>
 
-Downloads land in the **Local Files → Downloads** folder and appear in the **transfer queue** — open it from the spinning-arrows icon in the top left of the Local Files screen. You can change the default destination from **Settings → File manager → Save downloaded files to** and toggle background transfers from the same screen.<br><br>
+Downloads land in the **Files → Downloads** folder and appear in the **transfer queue** — open it from **Settings → File manager → File transfer tasks**, or from the **File transfers** button that appears in the navigation bar while transfers are running. You can change the default destination from **Settings → File manager → Save downloaded files to** and toggle background transfers from the same screen.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="How do I manage files in a network storage?" closed="true" %}}
@@ -209,7 +209,7 @@ Open a cloud folder, tap the **…** button in the top right and pick **Select**
 
 Actions available on the selection:<br>
 • **Edit audio tags** — open one or several files in the [tag editor](/docs/guide/evertag/evertag-guide-tag-editor/) (batch mode for multi-select).<br>
-• **Download** — copy file(s) or folder to the **Local Files** section.<br>
+• **Download** — copy file(s) or folder to the **Files in this application** section.<br>
 • **Move** — relocate the item to another folder inside the same cloud account.<br>
 • **Rename** — rename the file or folder on the remote server.<br>
 • **Delete** — permanently remove the file or folder from the cloud (irreversible).<br>
@@ -220,13 +220,13 @@ If there isn't room for every action, the toolbar shows a **More actions** overf
 {{% /ls-details %}}
 
 {{% ls-details title="How do I edit metadata for music files stored locally on iPhone or iPad?" closed="true" %}}
-Open **Local Files** and scroll to the **Files on this iPhone** (or iPad / Mac) section.<br><br>
+Open the **Files** tab and scroll to the **Files on this iPhone** (or iPad / Mac) section.<br><br>
 
 • Pick **Open files…** to select one or more audio files anywhere on the device, or **Open folder…** to pick a whole folder.<br>
 • Confirm with **Open** — the files are added to the editor immediately, **edited in place**, and never copied into Evertag.<br><br>
 
 **Quick access to a device folder.** Skip the picker every time by adding a folder to the section:<br>
-1. Open **Local Files**.<br>
+1. Open the **Files** tab.<br>
 2. Scroll to **Files on this device** and tap **Connect a folder**.<br>
 3. Pick the music folder and tap **Open**.<br><br>
 
@@ -236,11 +236,11 @@ The folder appears in the **Files on this iPhone** list with read/write access �
 {{% ls-details title="How do I transfer music to Evertag from my computer?" closed="true" %}}
 You can connect your computer or NAS using **SMB**, **WebDAV**, **Wi-Fi Drive**, or **Finder File Sharing** (iTunes File Sharing on older macOS).<br><br>
 
-**SMB** — tap **Connect to cloud storage → SMB**, enter `smb://computer-ip-address/shared-folder-name`, set credentials, tap **Done**. Full tutorial: [Transfer files from a computer to iPhone using SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — tap **Connect a cloud storage → SMB**, enter `smb://computer-ip-address/shared-folder-name`, set credentials, tap **Done**. Full tutorial: [Transfer files from a computer to iPhone using SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — same flow with `http://server-name` (or `https://` for SSL). Full tutorial: [Connect NAS storage via WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — fully wireless. Open **Connections → Computer → Connect via Wi-Fi** and start the server, then open the URL shown in your computer's browser and **drag-and-drop** files onto the page. Both devices need to share the same Wi-Fi network. Full tutorial: [Transfer files wirelessly using Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — fully wireless. Open **Files → Computer → Connect using Wi-Fi** and start the server, then open the URL shown in your computer's browser and **drag-and-drop** files onto the page. Both devices need to share the same Wi-Fi network. Full tutorial: [Transfer files wirelessly using Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Finder File Sharing** (or iTunes File Sharing on older macOS / Windows) — plug your iPhone/iPad into the computer with a cable, open **Finder → your device → Files → Evertag**, and drag files onto the shared folder. Full tutorial: [Play local iTunes files on my iPhone](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -280,11 +280,11 @@ Control the saved image quality from **Settings → Audio tags editor → Album 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I find missing album artwork automatically?" closed="true" %}}
-Tap the **Search album cover** button under the artwork in the tag editor. Evertag uses the track's current artist and album metadata to look up matching cover art online.<br><br>
+Tap the **Search album artwork** button under the artwork in the tag editor. Evertag uses the track's current artist and album metadata to look up matching cover art online.<br><br>
 
 When the search results appear, long-press the image you like and choose **Save to Photos** in the system menu. Return to Evertag, tap the **camera icon** on the artwork, pick **Photo Library**, and select the saved image — the cover is applied to the file. The Save album artwork button (under the same menu) also lets you back up the current artwork to the Documents folder for reuse later.<br><br>
 
-If the Search album cover button isn't visible, enable it under **Settings → Audio tags editor → Buttons on the main screen**.<br><br>
+If the Search album artwork button isn't visible, enable it under **Settings → Audio tags editor → Buttons on the main screen**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evertag use MusicBrainz?" closed="true" %}}
@@ -328,10 +328,10 @@ For self-service answers, check the [User Guide](/docs/guide/evertag/), the [How
 Deleting the app from iOS, iPadOS, or macOS removes **all** files Evertag created, including downloaded songs, cached thumbnails, album covers, settings, the passcode, and auth-tokens for connected cloud accounts.<br><br>
 
 If you'd rather keep the app but free up space without uninstalling:<br>
-• **Settings → File manager → Thumbnails for files → Delete all** — drops cached thumbnails.<br>
-• **Settings → File manager → Delete temporary files** — clears the cache folder.<br>
-• Open **Local Files → Downloads** and delete individual files or folders you no longer need.<br>
-• Disconnect cloud accounts from the **Connections** screen to remove their auth-tokens.<br><br>
+• **Settings → File manager → Thumbnail storage → Delete all** — drops cached thumbnails.<br>
+• **Settings → File manager → Temporary files → Delete all** — clears the cache folder.<br>
+• Open **Files → Downloads** and delete individual files or folders you no longer need.<br>
+• Disconnect cloud accounts from the **Files** tab to remove their auth-tokens.<br><br>
 
 Cloud-side files are never removed by uninstalling Evertag — they remain on the cloud provider's servers and can be revisited from any web client.<br><br>
 {{% /ls-details %}}

@@ -33,7 +33,7 @@ Evermusic je glazbeni player za iOS i macOS koji se povezuje s vašom postojećo
 - **Offline reprodukcija:** Preuzmite cloud datoteke za slušanje bez interneta
 - **Popisi za reprodukciju:** Organizirajte po izvođaču, žanru, raspoloženju ili albumu
 - **Sinkronizacija između uređaja:** Biblioteka se sinkronizira između iPhonea, iPada i Maca
-- **Ekvalizator:** Prilagodljivi ekvalizator s 10 pojaseva
+- **Ekvilizator:** Prilagodljivi ekvalizator s 10 pojaseva
 - **Cijena:** Besplatno s opcionalnim premium značajkama
 
 **Najbolje za:** Korisnike koji pohranjuju vlastite glazbene datoteke u cloud pohrani i žele namjenski player s offline podrškom.

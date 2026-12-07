@@ -34,7 +34,7 @@ readingTime: 3
 
 **摘要：** 將任何 Internet Archive URL 貼到 [archivetom3u.com](https://archivetom3u.com)，選擇音訊格式（MP3、FLAC、OGG），然後下載即可播放的 M3U 播放清單 -- 無需帳戶。然後將其匯入到 iPhone 或 Mac 上的 [Evermusic](https://apps.apple.com/app/apple-store/id885367198?pt=95781850&ct=everappzcom&mt=8) 中即可立即播放。
 
-在這份逐步指南中，您將學習如何使用簡單的瀏覽器工具，從 [Internet Archive](https://archive.org) 的項目中產生和下載 M3U 播放清單 — 包括 **Live Music Archive**。
+在這份逐步指南中，你將學習如何使用簡單的瀏覽器工具，從 [Internet Archive](https://archive.org) 的項目中產生和下載 M3U 播放清單 — 包括 **Live Music Archive**。
 
 ## 什麼是 Internet Archive？
 
@@ -46,15 +46,15 @@ readingTime: 3
 
 👉 [https://archivetom3u.com](https://archivetom3u.com)
 
-這個免費工具讓您貼上任何 Internet Archive 項目 URL 並立即產生可播放的 `.m3u` 檔案 — 無需註冊或安裝軟體。
+這個免費工具讓你貼上任何 Internet Archive 項目 URL 並立即產生可播放的 `.m3u` 檔案 — 無需註冊或安裝軟體。
 
 ## 工具如何運作
 
-該工具使用 Internet Archive 官方中繼資料 API 來擷取曲目清單並產生播放清單檔案。網站不託管或鏡像任何媒體。您也可以使用內建播放器直接在瀏覽器中預覽曲目。
+該工具使用 Internet Archive 官方中繼資料 API 來擷取曲目清單並產生播放清單檔案。網站不託管或鏡像任何媒體。你也可以使用內建播放器直接在瀏覽器中預覽曲目。
 
 ## 支援的音訊格式
 
-您可以從以下格式中選擇：
+你可以從以下格式中選擇：
 - **VBR MP3**
 - **FLAC**
 - **24-BIT FLAC**
@@ -66,7 +66,7 @@ readingTime: 3
 
 ### 1. 在 Archive.org 上搜尋音訊
 
-前往 [archive.org](https://archive.org)，點選 **Audio**，選擇 **Live Music Archive**。使用搜尋列查找您想要的音樂類型、藝術家或演唱會。
+前往 [archive.org](https://archive.org)，點選 **Audio**，選擇 **Live Music Archive**。使用搜尋列查找你想要的音樂類型、藝術家或演唱會。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="在 Internet Archive 上搜尋音樂" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/1.internet-archive-search.webp" >}}
@@ -74,7 +74,7 @@ readingTime: 3
 
 ### 2. 複製項目 URL
 
-點選您想要的項目，從瀏覽器網址列複製其 URL。
+點選你想要的項目，從瀏覽器網址列複製其 URL。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="從 Internet Archive 複製項目 URL" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/2.internet-archive-copy-item-url.webp" >}}
@@ -90,15 +90,15 @@ readingTime: 3
 
 ### 4. 選擇音訊格式
 
-選擇您想要的格式（MP3、FLAC 等）。
+選擇你想要的格式（MP3、FLAC 等）。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="選擇您偏好的音訊格式" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/4.archive-to-m3u-select-format.webp" >}}
+  {{< ls-card title="" subtitle="選擇你偏好的音訊格式" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/4.archive-to-m3u-select-format.webp" >}}
 {{< /cards >}}
 
 ### 5. 產生播放清單
 
-點選 **Generate Playlist**。`.m3u` 內容將顯示在下方。您可以複製或下載。
+點選 **Generate Playlist**。`.m3u` 內容將顯示在下方。你可以複製或下載。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="M3U 播放清單自動產生" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/5.archive-to-m3u-generated-playlist.webp" >}}
@@ -114,10 +114,10 @@ readingTime: 3
 
 ### 7. 下載播放清單
 
-點選 **Download Playlist** 將 `.m3u` 檔案儲存到您的裝置。無需登入或帳戶。
+點選 **Download Playlist** 將 `.m3u` 檔案儲存到你的裝置。無需登入或帳戶。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="將 M3U 播放清單下載到您的裝置" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/7.downloaded-m3u-playlist.webp" >}}
+  {{< ls-card title="" subtitle="將 M3U 播放清單下載到你的裝置" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/7.downloaded-m3u-playlist.webp" >}}
 {{< /cards >}}
 
 ## 如何在 macOS 或 iOS 上播放 M3U 播放清單
@@ -134,7 +134,7 @@ readingTime: 3
 
 ### 2. 匯入播放清單
 
-點選 **Add Playlist**，然後選擇 **Import Playlist**。
+點選**加號（+）**按鈕，然後選擇**匯入播放列表**。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="點選 Import Playlist 新增已下載的 M3U" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -142,7 +142,7 @@ readingTime: 3
 
 ### 3. 選擇播放清單位置
 
-選擇 **Files on this Mac**（或您儲存檔案的其他位置）。
+選擇 **Files on this Mac**（或你儲存檔案的其他位置）。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="選擇已下載檔案的位置" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/10.select-location.webp" >}}
@@ -150,7 +150,7 @@ readingTime: 3
 
 ### 4. 授予資料夾存取權限
 
-Evermusic 只有在您允許資料夾級別存取時才能存取檔案。選擇包含您的 `.m3u` 檔案**以及**其中連結的音訊檔案的資料夾。
+Evermusic 只有在你允許資料夾級別存取時才能存取檔案。選擇包含你的 `.m3u` 檔案**以及**其中連結的音訊檔案的資料夾。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="連接裝置上的資料夾" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/11.connect-folder-located-on-your-device.webp" >}}
@@ -158,7 +158,7 @@ Evermusic 只有在您允許資料夾級別存取時才能存取檔案。選擇�
 
 ### 5. 選擇下載資料夾
 
-在大多數情況下，播放清單儲存在您的 **Downloads** 資料夾中。
+在大多數情況下，播放清單儲存在你的 **Downloads** 資料夾中。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="選擇下載資料夾" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/12.select-downloads-folder.webp" >}}
@@ -167,14 +167,14 @@ Evermusic 只有在您允許資料夾級別存取時才能存取檔案。選擇�
 點選 **Open** 確認選擇。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="您的下載資料夾現已連接" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
+  {{< ls-card title="" subtitle="你的下載資料夾現已連接" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/13.downloads-folder-connected.webp" >}}
 {{< /cards >}}
 
 ### 6. 選擇播放清單檔案
 
-資料夾連接後，找到並選擇您的 `.m3u` 檔案。
+資料夾連接後，找到並選擇你的 `.m3u` 檔案。
 
-點選 **Done** 確認選擇。
+點選**完成**確認選擇。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="從資料夾中選擇 M3U 播放清單檔案" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}
@@ -182,7 +182,7 @@ Evermusic 只有在您允許資料夾級別存取時才能存取檔案。選擇�
 
 ### 7. 播放清單匯入成功
 
-應用程式將解析播放清單並將其新增到您的資料庫。
+應用程式將解析播放清單並將其新增到你的資料庫。
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="播放清單已成功匯入" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/15.playlist-imported.webp" >}}
@@ -199,39 +199,39 @@ Evermusic 只有在您允許資料夾級別存取時才能存取檔案。選擇�
 幾秒鐘後，Evermusic 將載入所有中繼資料並更新曲目檢視。
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="您的播放清單已準備好播放" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/17.playlist-opened-2.webp" >}}
+  {{< ls-card title="" subtitle="你的播放清單已準備好播放" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/17.playlist-opened-2.webp" >}}
 {{< /cards >}}
 
 ## 隱私與開源
 
-所有播放清單產生都在您的瀏覽器中進行。沒有資料被儲存或傳送到任何伺服器。該專案完全開源 — 如果您想幫助改進，請[在 GitHub 上貢獻](https://github.com/everappz/archivetom3u)。
+所有播放清單產生都在你的瀏覽器中進行。沒有資料被儲存或傳送到任何伺服器。該專案完全開源 — 如果你想幫助改進，請[在 GitHub 上貢獻](https://github.com/everappz/archivetom3u)。
 
 ## 免責聲明
 
 這是一個為方便和教育目的建立的非官方工具。它與 Internet Archive 沒有關聯。所有音訊內容和媒體連結直接從 [archive.org](https://archive.org) 串流傳輸，使用受其官方[使用條款](https://archive.org/about/terms.php)約束。
 
-本網站不託管或重新分發任何內容。請確保您遵守與每個項目相關的著作權、授權和使用政策。使用風險自負。
+本網站不託管或重新分發任何內容。請確保你遵守與每個項目相關的著作權、授權和使用政策。使用風險自負。
 
 ## 結論
 
-現在您知道如何只需幾次點選就能從 Internet Archive 和 Live Music Archive 建立和匯入 M3U 播放清單 - 完全免費且私密。在任何裝置上享受您的音樂。
+現在你知道如何只需幾次點選就能從 Internet Archive 和 Live Music Archive 建立和匯入 M3U 播放清單 - 完全免費且私密。在任何裝置上享受你的音樂。
 
 ## 常見問題
 
 {{% ls-details title="M3U 產生器工具免費嗎？" closed="true" %}}
-是的。[archivetom3u.com](https://archivetom3u.com) 上的工具完全免費，不需要帳戶，完全在您的瀏覽器中執行。
+是的。[archivetom3u.com](https://archivetom3u.com) 上的工具完全免費，不需要帳戶，完全在你的瀏覽器中執行。
 {{% /ls-details %}}
 
 {{% ls-details title="M3U 播放清單可以包含哪些音訊格式？" closed="true" %}}
-您可以選擇 VBR MP3、FLAC、24-bit FLAC 或 OGG Vorbis。只有所選格式中可用的曲目才會出現在播放清單中。
+你可以選擇 VBR MP3、FLAC、24-bit FLAC 或 OGG Vorbis。只有所選格式中可用的曲目才會出現在播放清單中。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 iPhone 或 Mac 上播放 M3U 播放清單嗎？" closed="true" %}}
-可以。下載免費的 Evermusic 應用程式（iOS 或 macOS），然後使用匯入播放清單功能載入您的 `.m3u` 檔案。
+可以。下載免費的 Evermusic 應用程式（iOS 或 macOS），然後使用匯入播放清單功能載入你的 `.m3u` 檔案。
 {{% /ls-details %}}
 
 {{% ls-details title="該工具是否儲存我的資料或託管任何音樂？" closed="true" %}}
-不。所有處理都在您的瀏覽器中本機進行。不儲存任何資料，所有音訊串流直接來自 archive.org。
+不。所有處理都在你的瀏覽器中本機進行。不儲存任何資料，所有音訊串流直接來自 archive.org。
 {{% /ls-details %}}
 
 {{% ls-details title="此工具與 Internet Archive 有關聯嗎？" closed="true" %}}

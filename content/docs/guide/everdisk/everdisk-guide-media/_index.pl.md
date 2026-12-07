@@ -12,7 +12,7 @@ Everdisk odtwarza Twoje multimedia na urządzeniu i udostępnia w sieci całą b
 
 ## Udostępnianie całej biblioteki zdjęć i muzyki
 
-Na ekranie [Udostępnianie](/docs/guide/everdisk/everdisk-guide-sharing), w sekcji **Co udostępnić**, możesz włączyć **Zezwalaj na dostęp do całej biblioteki zdjęć** oraz **Zezwalaj na dostęp do całej biblioteki muzycznej**. Gdy udostępnianie ruszy, każdy album i utwór stanie się dostępny przez wszystkie pięć serwerów - na telewizorze, w przeglądarce, na dysku sieciowym (WebDAV lub SMB) lub w aplikacji do plików. Możesz też ręcznie wybrać tylko określone zdjęcia, filmy lub utwory za pomocą **Dodaj zdjęcia** i **Dodaj utwory**.
+Na ekranie [Udostępnianie](/docs/guide/everdisk/everdisk-guide-sharing), w sekcji **Co udostępnić**, możesz włączyć **Zezwól na dostęp do całej biblioteki zdjęć** oraz **Zezwól na dostęp do całej biblioteki muzyki**. Gdy udostępnianie ruszy, każdy album i utwór stanie się dostępny przez wszystkie pięć serwerów - na telewizorze, w przeglądarce, na dysku sieciowym (WebDAV lub SMB) lub w aplikacji do plików. Możesz też ręcznie wybrać tylko określone zdjęcia, filmy lub utwory za pomocą **Dodaj zdjęcia** i **Dodaj utwory**.
 
 Chronionych (DRM) piosenek i utworów przechowywanych wyłącznie w chmurze nie można udostępnić.
 
@@ -22,14 +22,14 @@ Gdy dotkniesz pliku audio - z Dokumentów, podłączonego folderu, biblioteki Mu
 
 - Pasek pokazuje okładkę, tytuł i podtytuł oraz elementy sterujące **odtwarzania/pauzy** i **następnego**.
 - Dotknij paska lub przesuń go w górę, aby rozwinąć do **pełnego odtwarzacza**; przesuń w dół, aby ponownie go zmniejszyć, podczas gdy dźwięk gra dalej.
-- **Dotknij i przytrzymaj** pasek, aby otworzyć **kolejkę**, w której możesz zobaczyć wszystkie utwory, włączyć **Odtwarzanie losowe**, ustawić **Powtarzanie** (wyłączone, wszystkie lub jeden) albo **Zatrzymać**.
+- **Dotknij i przytrzymaj** pasek i wybierz **Pokaż kolejkę**, aby zobaczyć wszystkie utwory, włączyć **Losowo** i ustawić **Powtarzaj** (wyłączone, wszystkie lub jeden), albo wybierz **Zatrzymaj kolejkę**, aby zatrzymać odtwarzanie.
 - Odtwarzanie pojawia się również na **ekranie blokady** oraz na przyciskach multimedialnych, pokazując prawdziwy tytuł, wykonawcę i album.
 
 Dotknięcie jednego pliku audio w folderze odtwarza cały dźwięk z tego folderu jako kolejkę.
 
 ## Oglądanie wideo na pełnym ekranie
 
-Dotknij filmu, aby odtworzyć go na **pełnym ekranie**. Everdisk korzysta z wbudowanego systemowego odtwarzacza wideo, więc masz standardowe elementy sterujące, w tym **AirPlay**, **Picture in Picture** i **prędkość odtwarzania**. Wideo odtwarza się z plików lokalnych, podłączonych folderów oraz serwerów, z których strumieniujesz. Uruchomienie filmu zatrzymuje wszelki dźwięk w miniodtwarzaczu, aby oba się nie nakładały.
+Dotknij filmu, aby odtworzyć go na **pełnym ekranie**. Everdisk korzysta z wbudowanego systemowego odtwarzacza wideo, więc masz standardowe elementy sterujące, w tym **AirPlay**, **Obraz w obrazie** i **prędkość odtwarzania**. Wideo odtwarza się z plików lokalnych, podłączonych folderów oraz serwerów, z których strumieniujesz. Uruchomienie filmu zatrzymuje wszelki dźwięk w miniodtwarzaczu, aby oba się nie nakładały.
 
 ## Wyświetlanie zdjęć
 

@@ -55,7 +55,7 @@ Dette er det store nyt for fans af selvhostet video. Evervideo 1.7 forvandler di
 - **Jellyfin** — **fuldstændig gratis og open source** medieserver (en community-fork af Emby). Håndterer film, TV, musik, bøger og hjemmevideo. Ingen konti, ingen telemetri, ingen abonnementer. Det foretrukne valg for brugere, der vil have selvhostet streaming uden kommercielle bindinger.
 - **Emby** — **freemium** medieserver. Kerneserveren er gratis; **Emby Premiere** er et engangs- eller årligt køb, der låser op for mobilapps, offline-synkronisering, Cinema Mode og mere. Evervideo forbinder til både gratis og Premiere-biblioteker.
 
-Uanset hvilken server du kører, streamer Evervideo hele dit bibliotek — film, serier, hjemmevideoer og indlejrede undertekstspor — med video-equalizeren, 360°-understøttelse, Picture-in-Picture, AirPlay og Chromecast.
+Uanset hvilken server du kører, streamer Evervideo hele dit bibliotek — film, serier, hjemmevideoer og indlejrede undertekstspor — med video-equalizeren, 360°-understøttelse, Billede-i-billede, AirPlay og Chromecast.
 
 ### Nye netværksprotokoller: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ At se videoer i fuldskærm bør føles ubesværet. Evervideo 1.7 introducerer et
 
 ### Dobbelt-tap — Spring frem eller tilbage
 
-Dobbelt-tap på **højre side** af skærmen for at **spole frem** med et konfigurerbart antal sekunder. Dobbelt-tap på **venstre side** for at **hoppe tilbage**. Du kan ændre intervallet (standard: 10 sekunder) i **Indstillinger → Afspilning → Gesturspring-interval** — vælg alt fra 5 sekunder (til finere søgning) op til 60 sekunder (til at springe intros over).
+Dobbelt-tap på **højre side** af skærmen for at **spole frem** med et konfigurerbart antal sekunder. Dobbelt-tap på **venstre side** for at **hoppe tilbage**. Du kan ændre intervallerne (standard: 10 sekunder) i **Indstillinger → Multimedieafspiller → Personalisering** under **Spring tid frem** og **Spring tid tilbage** — vælg alt fra 5 sekunder (til finere søgning) op til 60 sekunder (til at springe intros over).
 
 Dette er gesten, som YouTube- og Netflix-brugere genkender med det samme, og nu er den native i Evervideo for enhver video fra enhver kilde.
 
@@ -184,7 +184,7 @@ Under videoafspilning i fuldskærm **dobbelt-tap på højre side** for at hoppe 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg ændre intervallet for dobbelt-tap-spring?" closed="true" %}}
-Ja. Gå til **Indstillinger → Afspilning → Gesturspring-interval** og vælg en værdi mellem 5 og 60 sekunder. De fleste brugere holder det på 10 eller 15 sekunder.
+Ja. Gå til **Indstillinger → Multimedieafspiller → Personalisering**, og indstil derefter **Spring tid frem** og **Spring tid tilbage** til en værdi mellem 5 og 60 sekunder. De fleste brugere holder det på 10 eller 15 sekunder.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvad er Wi-Fi Drive i Evervideo?" closed="true" %}}

@@ -1,5 +1,5 @@
 ---
-title: "Lokálne súbory"
+title: "Miestne súbory"
 date: 2020-01-01
 description: "Ovládnite sekciu Lokálne súbory v Evermusic. Naučte sa importovať, upravovať, organizovať a pristupovať k offline súborom pomocou USB diskov, iTunes / Finder file sharing, Wi-Fi Drive a cloudových stiahnutí. Nakonfigurujte každé nastavenie správcu súborov od typu siete a paralelných prenosov po sťahovanie na pozadí, intervaly synchronizácie offline priečinkov, plné názvy súborov, režim úpravy online súborov, správanie pri kopírovaní pri otváraní, ukladanie do vyrovnávacej pamäte miniatúr a čistenie dočasných súborov."
 keywords: [
@@ -15,7 +15,7 @@ readingTime: 8
 ---
 
 
-Sekcia Lokálne súbory slúži ako centrum pre správu súborov umiestnených v priečinku „Documents" aplikácie, ako aj súborov pridaných z vášho zariadenia, ktoré sú dostupné pre offline prehrávanie.
+Sekcia Lokálne súbory slúži ako centrum pre správu súborov umiestnených v priečinku „Dokumenty" aplikácie, ako aj súborov pridaných z vášho zariadenia, ktoré sú dostupné pre offline prehrávanie.
 
 Tento vstavaný správca súborov vám umožňuje upravovať súbory a ponúka rôzne metódy na import audio súborov do aplikácie.
 
@@ -86,7 +86,7 @@ Horný panel nástrojov, umiestnený pod navigačnou lištou, ponúka niekoľko 
 - **Hľadať:** Vykonajte vyhľadávanie v aktuálnom priečinku.
 - **Pokračovať v prehrávaní:** Ak je to povolené v nastaveniach aplikácie, táto funkcia obnoví front audio prehrávača a poslednú pozíciu médiá pre aktuálny priečinok, čo vám umožní pokračovať tam, kde ste skončili pri poslednom prehrávaní.
 - **Prehrať všetko:** Prehľadajte aktuálny priečinok a jeho podpriečinky a pridajte súbory do frontu prehrávača s aktuálnym poradím zoradenia.
-- **Náhodne prehrať všetko:** Podobné ako „Prehrať všetko", ale pred pridaním do frontu audio prehrávača zamieša súbory.
+- **Zamiešať všetko:** Podobné ako „Prehrať všetko", ale pred pridaním do frontu audio prehrávača zamieša súbory.
 
 Panel nástrojov môžete zobraziť alebo skryť gestom potiahnutia nadol.
 
@@ -96,15 +96,15 @@ Panel nástrojov môžete zobraziť alebo skryť gestom potiahnutia nadol.
 
 ## Špeciálne priečinky
 
-Na obrazovke „Lokálne súbory" narazíte na niekoľko špeciálnych priečinkov.
+Na obrazovke „Miestne súbory" narazíte na niekoľko špeciálnych priečinkov.
 
-## Stiahnuť
+## Stiahnuté
 
 Všetky súbory stiahnuté z cloudovej úložnej služby sa tu štandardne zobrazia. Toto správanie môžete prispôsobiť v nastaveniach aplikácie.
 
 ## Audio prehrávač
 
-Toto je vyrovnávacia pamäť audio prehrávača. Štandardne audio prehrávač stiahne niektoré skladby vo fronte audio prehrávača na aplikáciu crossfade a optimalizáciu prehrávania. Vyrovnávaciu pamäť audio prehrávača môžete vypnúť v nastaveniach aplikácie alebo jednoducho odstrániť tento priečinok z „Lokálne súbory".
+Toto je vyrovnávacia pamäť audio prehrávača. Štandardne audio prehrávač stiahne niektoré skladby vo fronte audio prehrávača na aplikáciu crossfade a optimalizáciu prehrávania. Vyrovnávaciu pamäť audio prehrávača môžete vypnúť v nastaveniach aplikácie alebo jednoducho odstrániť tento priečinok z „Miestne súbory".
 
 ## iCloud
 
@@ -117,7 +117,7 @@ Ak potrebujete zakázať offline režim pre konkrétne položky, môžete použi
 
 ## Dve odlišné sekcie
 
-Obrazovka „Lokálne súbory" je usporiadaná do dvoch odlišných sekcií.
+Obrazovka „Miestne súbory" je usporiadaná do dvoch odlišných sekcií.
 
 ## Súbory v tejto aplikácii
 
@@ -154,34 +154,34 @@ Ak potrebujete upraviť niekoľko súborov, aktivujte režim výberu klepnutím 
   {{< ls-card title="" subtitle="Selection Mode Actions for Local Files" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Prehrať ďalej:** Pridajte vybrané súbory alebo priečinky na začiatok frontu prehrávača s aktuálnym poradím zoradenia.
+- **Prehrať ako ďalšie:** Pridajte vybrané súbory alebo priečinky na začiatok frontu prehrávača s aktuálnym poradím zoradenia.
 - **Prehrať neskôr:** Pridajte vybrané súbory alebo priečinky na koniec frontu prehrávača s aktuálnym poradím zoradenia.
-- **Pridať do hudobnej knižnice:** Zaraďte vybrané súbory alebo priečinky do hudobnej knižnice.
-- **Pridať do playlistu:** Pridajte vybrané súbory alebo priečinky do playlistu.
+- **Pridať do knižnice:** Zaraďte vybrané súbory alebo priečinky do hudobnej knižnice.
+- **Pridať do zoznamu skladieb:** Pridajte vybrané súbory alebo priečinky do zoznamu skladieb.
 - **Kopírovať:** Vytvorte kópiu vybraného súboru alebo priečinka.
 - **Nahrať:** Nahrajte vybraný súbor alebo priečinok na vzdialené úložisko.
 - **Presunúť:** Premiestnite vybraný súbor alebo priečinok na iné miesto v zariadení.
 - **Premenovať:** Zmeňte názov vybraného súboru alebo priečinka.
-- **Vymazať:** Odstráňte vybraný súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nevratná.
+- **Odstrániť:** Odstráňte vybraný súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nevratná.
 
 ## Menu možností
 
 Pre každý súbor alebo priečinok v aplikácii sú k dispozícii rôzne akcie, prístupné klepnutím na tlačidlo s viac „..." Ak nevidíte všetky akcie, posuňte sa nadol pre ich zobrazenie:
 
 - **Prehrať všetko:** Nahraďte front prehrávača položkami z vybraného priečinka.
-- **Prehrať ďalej:** Pridajte súbor alebo priečinok na začiatok frontu prehrávača.
+- **Prehrať ako ďalšie:** Pridajte súbor alebo priečinok na začiatok frontu prehrávača.
 - **Prehrať neskôr:** Pridajte súbor alebo priečinok na koniec frontu prehrávača.
-- **Pridať do hudobnej knižnice:** Zaraďte vybrané súbory alebo priečinky do hudobnej knižnice.
-- **Pridať do playlistu:** Pridajte súbor alebo priečinok do playlistu. Ak vytvoríte playlist z priečinka, názov playlistu sa automaticky priradí.
-- **Pridať do obľúbených:** Označte vybrané súbory alebo priečinky ako obľúbené.
-- **Upraviť audio tagy:** Otvorte vstavaný editor tagov na zmenu audio tagov pre vybraný súbor.
+- **Pridať do knižnice:** Zaraďte vybrané súbory alebo priečinky do hudobnej knižnice.
+- **Pridať do zoznamu skladieb:** Pridajte súbor alebo priečinok do zoznamu skladieb. Ak vytvoríte zoznam skladieb z priečinka, jeho názov sa automaticky priradí.
+- **Pridať medzi obľúbené:** Označte vybrané súbory alebo priečinky ako obľúbené.
+- **Upraviť audio značky:** Otvorte vstavaný editor tagov na zmenu audio tagov pre vybraný súbor.
 - **Premenovať:** Upravte názov vybraného súboru alebo priečinka.
 - **Presunúť:** Premiestnite vybraný súbor alebo priečinok na iné miesto v zariadení.
 - **Kopírovať:** Vytvorte kópiu vybraného súboru alebo priečinka.
 - **Nahrať:** Nahrajte vybraný súbor alebo priečinok na vzdialené úložisko.
 - **Zobraziť vo Finderi:** Pre súbory importované z vášho Mac, táto akcia odhalí adresár vo Finderi obsahujúci súbor.
 - **Otvoriť v:** Exportujte súbor do inej aplikácie.
-- **Vymazať:** Odstráňte súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nevratná a nemôžete obnoviť vymazané súbory.
+- **Odstrániť:** Odstráňte súbor alebo priečinok zo zariadenia. Upozorňujeme, že táto akcia je nevratná a nemôžete obnoviť vymazané súbory.
 
 ## Offline priečinky
 
@@ -209,7 +209,7 @@ Takmer každé správanie obrazovky Lokálne súbory — od šírky pásma siete
 
 Obrazovka sprístupňuje každú možnosť zoskupenú do zreteľne označených sekcií:
 
-### Prenosy súborov (typ siete)
+### Typ siete pre prenosy súborov
 
 Vyberte, ako môžu sťahovania a odosielania používať sieť:
 
@@ -232,23 +232,24 @@ Keď je povolené, sťahovania pokračujú aj po prechode Evermusic do pozadia a
 
 Definujte predvolený cieľ pre stiahnutia z cloudu:
 
-- **Stiahnuť:** *(predvolené)* Všetky stiahnutia sa umiestnia do priečinka **Lokálne súbory → Stiahnuť**.
-- **Vždy sa pýtať:** Evermusic vás vyzve vybrať cieľový priečinok pre každé stiahnutie. Užitočné, ak organizujete knižnicu podľa interpretov alebo žánrových priečinkov v zariadení.
+- **Stiahnuté:** *(predvolené)* Všetky stiahnutia sa umiestnia do priečinka **Miestne súbory → Stiahnuté**.
+- **Pýtať sa vždy:** Evermusic vás vyzve vybrať cieľový priečinok pre každé stiahnutie. Užitočné, ak organizujete knižnicu podľa interpretov alebo žánrových priečinkov v zariadení.
 - **Vlastný priečinok:** Vyberte konkrétny priečinok raz a každé stiahnutie sa tam umiestni, kým nastavenie nezmeníte.
 
 ### Synchronizované offline priečinky
 
-Zobrazuje každý priečinok, ktorý ste označili ako „Dostupný offline" a umožňuje vám ich spravovať. Klepnite na priečinok pre manuálne spustenie synchronizácie, zobrazenie jeho umiestnenia alebo **Zakázať offline režim** na zastavenie sledovania a odstránenie lokálnej kópie. Prečítajte si viac o offline režimoch [tu](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Zobrazuje každý priečinok, ktorý ste označili pomocou „Povoliť offline režim" a umožňuje vám ich spravovať. Klepnite na priečinok pre manuálne spustenie synchronizácie, zobrazenie jeho umiestnenia alebo **Deaktivovať offline režim** na zastavenie sledovania a odstránenie lokálnej kópie. Prečítajte si viac o offline režimoch [tu](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Časový interval (synchronizácia offline)
+### Interval synchronizácie offline priečinkov
 
 Vyberie, ako často aplikácia kontroluje offline priečinky na zmeny:
 
 - **Okamžite:** Offline priečinky sa synchronizujú zakaždým, keď otvoríte aplikáciu.
-- **15 / 30 / 60 minút:** Pravidelné kontroly počas aktivity aplikácie.
-- **Manuálne:** Synchronizácia len keď klepnete na akciu **Synchronizovať** v priečinku.
+- **15 minút až 1 rok:** Pravidelné kontroly počas aktivity aplikácie.
 
-### Zobraziť plné názvy súborov
+Ak chcete priečinok synchronizovať kedykoľvek inokedy, klepnite na jeho akciu **Synchronizovať**.
+
+### Zobraziť všetky prípony názvov súborov
 
 Keď je povolené, správca súborov zobrazuje kompletné názvy súborov vrátane rozšírení (napr. `Song Title - Artist.flac`). Zakázaním skryjete rozšírenia a zobrazíte kratšie, čistejšie názvy. Užitočné pri práci so zmiešanými audio formátmi alebo neaudio súbormi.
 
@@ -256,24 +257,23 @@ Keď je povolené, správca súborov zobrazuje kompletné názvy súborov vráta
 
 Prepína celú aplikáciu medzi režimom čítanie-zápis a režimom iba na čítanie pre pripojené cloudové účty. Keď je povolený **režim iba na čítanie**, každá deštruktívna akcia (premenovanie, presunutie, vymazanie, odoslanie, úprava audio tagov) je skrytá z používateľského rozhrania pre online súbory — skvelá bezpečnostná sieť, ak sa obávate náhodnej straty dát v zdieľanej rodinnej knižnici alebo pracovnom cloudovom úložisku. Lokálne súbory zostávajú plne editovateľné bez ohľadu na toto nastavenie.
 
-### Kopírovať súbory pri otváraní
+### Pri otvorení externých súborov v tejto aplikácii
 
 Riadi, čo sa stane, keď otvárate audio súbory z inej aplikácie (napr. cez aplikáciu Súbory, e-mailové prílohy, AirDrop alebo zdieľané rozšírenia):
 
-- **Vždy sa pýtať:** Evermusic sa každý raz opýta, či skopírovať súbor do priečinka Documents aplikácie alebo ho otvoriť na mieste.
-- **Vždy kopírovať:** Súbory sú importované do sekcie Lokálne súbory → Stiahnuť, čím sa stávajú trvalými lokálnymi kópiami.
-- **Otvoriť na mieste:** Súbory zostávajú na pôvodnom umiestnení a Evermusic k nim pristupuje odkazom. Odkaz zmizne, ak je zdroj odstránený.
+- **Vždy kopírovať súbory pri otvorení:** Súbory sú importované do sekcie Lokálne súbory → Stiahnuté, čím sa stávajú trvalými lokálnymi kópiami.
+- **Nekopírovať súbory pri otváraní:** Súbory zostávajú na pôvodnom umiestnení a Evermusic k nim pristupuje odkazom. Odkaz zmizne, ak je zdroj odstránený.
 
 ### Miniatúry pre súbory
 
 Spravuje uložené miniatúry (obal albumu, zvukové vlnové formy, náhľady obrázkov) zobrazené vedľa súborov:
 
 - **Načítať miniatúry pre online súbory:** Prepnite, či sa miniatúry načítajú pre súbory v cloude. Zakázaním znížite využitie dát pri pomalých pripojeniach.
-- **Typ siete (miniatúry):** Obmedzte načítavanie miniatúr na Wi-Fi alebo povoľte mobilné dáta.
+- **Typ siete pre miniatúry súborov:** Obmedzte načítavanie miniatúr na Wi-Fi alebo povoľte mobilné dáta.
 - **Zobraziť v priečinku:** Odhaliť priečinok vyrovnávacej pamäte miniatúr, aby ste mohli kontrolovať, čo je uložené.
-- **Vymazať všetko:** Vymažte každú uloženú miniatúru na opätovné získanie úložného priestoru. Aplikácia regeneruje miniatúry pri opätovnom otvorení priečinkov.
+- **Odstrániť všetko:** Vymažte každú uloženú miniatúru na opätovné získanie úložného priestoru. Aplikácia regeneruje miniatúry pri opätovnom otvorení priečinkov.
 
-### Vymazať dočasné súbory
+### Dočasné súbory
 
 Vyprázdni priečinok vyrovnávacej pamäte aplikácie (audio buffery, neúplné stiahnutia, náhľady obrázkov, dekódovaný obal). Tlačidlo zobrazuje aktuálnu veľkosť vyrovnávacej pamäte, takže viete, koľko priestoru získate späť. Bezpečné spustiť kedykoľvek — Evermusic regeneruje všetko, čo potrebuje pri ďalšom prehrávaní.
 
@@ -282,5 +282,5 @@ Vyprázdni priečinok vyrovnávacej pamäte aplikácie (audio buffery, neúplné
 Otvorením nastavení aplikácie a prechodom na Personalizácia môžete nakonfigurovať štýl obrazovky Lokálne súbory.  
 Dostupné možnosti sú
 
-- **Jednoduchá ponuka:** Zobrazuje priečinky umiestnené v adresári Documents aplikácie.
-- **Zoskupená ponuka:** Zobrazuje obsah obrazovky zoskupený podľa kategórií.
+- **Jednoduché menu:** Zobrazuje priečinky umiestnené v adresári Documents aplikácie.
+- **Zoskupené menu:** Zobrazuje obsah obrazovky zoskupený podľa kategórií.

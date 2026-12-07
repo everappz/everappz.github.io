@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kratki odgovor:** U Flacboxu odaberete jedan **Motor reprodukcije** u **Postavke > Audio player**: **Standard** (Appleov sustavski motor), **Universal** (FFmpeg motor) ili **Sound FX** (**BASS™ motor**). Motor koji odaberete određuje koji se formati datoteka reproduciraju, pa je izbor bitan. **Sound FX** motor reproducira dodatne formate koje većina iPhone aplikacija preskače (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus i staru **MOD i tracker glazbu** poput MOD, XM, IT i S3M), i to je jedini motor koji pokreće zvučne alate: **10-pojasni ekvalizator**, **Normalizaciju glasnoće**, **Kompresor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distorziju**, **Rotate**, **Crossfeed** i izgradite-svoj **DSP lanac**. Dakle, da biste koristili efekte u ovom vodiču, prvo postavite Motor reprodukcije na **Sound FX**. Svaki alat ima gotove **presete**. Otvorite ih u **Postavke > Audio player** (Audio efekti, Audio ekvalizator, Obrada signala) ili dodirnite gumb **⋯ (Više)** na reproduktoru i odaberite **Audio efekti**. Ništa što ovdje učinite nikada ne mijenja vaše datoteke.
+**Kratki odgovor:** U Flacboxu odaberete jedan **Mehanizam reprodukcije** u **Postavke > Audio reproduktor > Općenito**: **Standardno** (Appleov sustavski motor), **Univerzalno** (FFmpeg motor) ili **Zvučni efekti** (**BASS™ motor**). Motor koji odaberete određuje koji se formati datoteka reproduciraju, pa je izbor bitan. Motor **Zvučni efekti** reproducira dodatne formate koje većina iPhone aplikacija preskače (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus i staru **MOD i tracker glazbu** poput MOD, XM, IT i S3M), i to je jedini motor koji pokreće audio efekte i DSP lanac: **Normalizaciju glasnoće**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** i izgradite-svoj **DSP lanac**. Dakle, da biste koristili efekte u ovom vodiču, prvo postavite Mehanizam reprodukcije na **Zvučni efekti**. **10-pojasni ekvalizator** radi sa svakim mehanizmom. Svaki alat ima gotove **presete**. Otvorite ih u **Postavke > Audio reproduktor** (Audio efekti, Audio ekvalizator, Obrada signala) ili dodirnite gumb **⋯ (Više)** na reproduktoru i odaberite **Audio efekti**. Ništa što ovdje učinite nikada ne mijenja vaše datoteke.
 
 > Objašnjenja klizača i preseta u nastavku iste su kratke opise koje vam Flacbox prikazuje unutar aplikacije, uz malo dodatne pozadine kako biste dobili potpunu sliku prije nego što dodirnete.
 
@@ -25,21 +25,21 @@ Svaki alat radi na isti način:
 
 Ništa se ne sprema u vaše datoteke. Ovo su efekti uživo. Isključite efekt i vaš izvorni zvuk odmah se vraća.
 
-## Odaberite svoj Motor reprodukcije (Sound FX ima efekte)
+## Odaberite svoj Mehanizam reprodukcije (motor Zvučni efekti ima efekte)
 
-Flacbox ne miješa motore zajedno. Odaberete **jedan** u **Postavke > Audio player > Motor reprodukcije**, a motor koji odaberete određuje koje formate datoteka možete reproducirati i jesu li efekti dostupni. Postoje tri izbora, prikazana u aplikaciji pod ovim točnim nazivima:
+Flacbox ne miješa motore zajedno. Odaberete **jedan** u **Postavke > Audio reproduktor > Općenito > Mehanizam reprodukcije**, a motor koji odaberete određuje koje formate datoteka možete reproducirati i jesu li efekti dostupni. Postoje tri izbora, prikazana u aplikaciji pod ovim točnim nazivima:
 
-1. **Standard.** Appleov ugrađeni sustavski motor. Koristi hardversko dekodiranje za manju potrošnju baterije.
-2. **Universal.** FFmpeg motor, koji otvara vrlo širok raspon formata.
-3. **Sound FX.** **BASS™ motor**. Reproducira lossless i visokorezolucijske datoteke s punom točnošću, dodaje modul (tracker) glazbu i pokreće svaki efekt, 10-pojasni ekvalizator i DSP lanac iz ovog vodiča.
+1. **Standardno.** Appleov ugrađeni sustavski motor. Koristi hardversko dekodiranje za manju potrošnju baterije.
+2. **Univerzalno.** FFmpeg motor, koji otvara vrlo širok raspon formata.
+3. **Zvučni efekti.** **BASS™ motor**. Reproducira lossless i visokorezolucijske datoteke s punom točnošću, dodaje modul (tracker) glazbu i pokreće svaki efekt i DSP lanac iz ovog vodiča.
 
-Budući da svaki motor podržava vlastiti skup formata, datoteke koje možete reproducirati mijenjaju se s motorom koji odaberete. Još važnije, efekti, ekvalizator i DSP lanac rade **samo** sa **Sound FX** motorom, pa ga odaberite prvo ako ih želite koristiti.
+Budući da svaki motor podržava vlastiti skup formata, datoteke koje možete reproducirati mijenjaju se s motorom koji odaberete. Još važnije, efekti i DSP lanac rade **samo** s motorom **Zvučni efekti**, pa ga odaberite prvo ako ih želite koristiti. Ekvalizator radi sa sva tri motora.
 
-Sound FX izgrađen je na **BASS™**, profesionalnoj audio biblioteci tvrtke Un4seen Developments. Više o njoj možete pročitati na njezinoj početnoj stranici na [un4seen.com](https://www.un4seen.com/).
+Motor Zvučni efekti izgrađen je na **BASS™**, profesionalnoj audio biblioteci tvrtke Un4seen Developments. Više o njoj možete pročitati na njezinoj početnoj stranici na [un4seen.com](https://www.un4seen.com/).
 
-## Glazbeni formati: što Sound FX (BASS™) motor dodaje (uključujući MOD i tracker glazbu)
+## Glazbeni formati: što motor Zvučni efekti (BASS™) dodaje (uključujući MOD i tracker glazbu)
 
-S odabranim **Sound FX (BASS™)** motorom, Flacbox reproducira specijalističke formate u nastavku, povrh svakodnevnih. Najposebnija je **modul glazba**, koja se naziva i **tracker glazba**. Modul datoteka nije normalna snimka. Sadrži male zvukove instrumenata plus «partituru» koja govori kako ih svirati, a Flacbox uživo ponovno gradi pjesmu iz te partiture, onako kako su ove datoteke bile zamišljene da se reproduciraju. Normalni reproduktori to ne mogu.
+S odabranim motorom **Zvučni efekti (BASS™)**, Flacbox reproducira specijalističke formate u nastavku, povrh svakodnevnih. Najposebnija je **modul glazba**, koja se naziva i **tracker glazba**. Modul datoteka nije normalna snimka. Sadrži male zvukove instrumenata plus «partituru» koja govori kako ih svirati, a Flacbox uživo ponovno gradi pjesmu iz te partiture, onako kako su ove datoteke bile zamišljene da se reproduciraju. Normalni reproduktori to ne mogu.
 
 | Vrsta glazbe | Formati | Dobro je znati |
 |---|---|---|
@@ -49,25 +49,25 @@ S odabranim **Sound FX (BASS™)** motorom, Flacbox reproducira specijalističke
 | **Visokorezolucijski DSD** | DSF, DFF | Reproducira na normalnom hardveru koristeći DSD preko PCM-a. |
 | **Moderni lossy** | Opus, Ogg Vorbis, MP3 | Uobičajene vrste za streaming i preuzimanje. |
 
-Sound FX motor također reproducira mainstream Apple formate (AAC, ALAC, M4A, WAV, AIFF) i streamove uživo, pa efekti i ekvalizator rade i na njima.
+Motor Zvučni efekti također reproducira mainstream Apple formate (AAC, ALAC, M4A, WAV, AIFF) i streamove uživo, pa efekti i ekvalizator rade i na njima.
 
 **Zašto vam ovo pomaže:** ako imate mješavinu FLAC albuma, DSD visokorezolucijskih datoteka i mape starih MOD ili XM tracker pjesama, Flacbox ih sve reproducira, a ekvalizator i efekti rade na svakoj od njih.
 
 ## Tri izbornika koje ćete koristiti
 
-Flacbox drži svoje zvučne alate na tri mjesta, sva unutar postavki audio playera. Prvo provjerite je li vaš **Motor reprodukcije** postavljen na **Sound FX** (Postavke > Audio player > Motor reprodukcije), jer su efekti, ekvalizator i DSP lanac dostupni samo s tim motorom.
+Flacbox drži svoje zvučne alate na tri mjesta, sva unutar postavki audio playera. Prvo provjerite je li vaš **Mehanizam reprodukcije** postavljen na **Zvučni efekti** (Postavke > Audio reproduktor > Općenito > Mehanizam reprodukcije), jer su efekti i DSP lanac dostupni samo s tim motorom (ekvalizator radi s bilo kojim motorom).
 
-- **Audio efekti** (polica efekata): otvorite reproduktor, dodirnite **⋯ (Više)**, dodirnite **Audio efekti**. Ili idite na **Postavke > Audio player > Audio efekti**.
-- **Audio ekvalizator** (10 pojasa i preseta): **Postavke > Audio player > Audio ekvalizator**.
-- **Obrada signala** (vaš vlastiti DSP lanac): **Postavke > Audio player > Obrada signala**.
+- **Audio efekti** (polica efekata): otvorite reproduktor, dodirnite **⋯ (Više)**, dodirnite **Audio efekti**. Ili idite na **Postavke > Audio reproduktor > Audio efekti**.
+- **Ekvilizator zvuka** (10 pojasa i preseta): **Postavke > Audio reproduktor > Ekvilizator zvuka**.
+- **Obrada signala** (vaš vlastiti DSP lanac): **Postavke > Audio reproduktor > Obrada signala**.
 
-Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **veličinu međuspremnika** pod **Postavke > Audio player**.
+Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **veličinu međuspremnika** pod **Postavke > Audio reproduktor > Općenito**.
 
 ## 10-pojasni ekvalizator
 
 **Što radi:** Mijenja ton glazbe, od dubokog basa do svijetlih visokih tonova. Ovo je najbolji alat za čisto **pojačanje basa** ili svjetliji, jasniji gornji kraj. Zamislite ga kao deset gumba za glasnoću, svaki za drugačiji dio zvuka. Podignite pojas da izbacite taj dio naprijed, spustite ga da ga povučete natrag. Male promjene od nekoliko dB obično zvuče najbolje, i radi na svemu što reproducirate.
 
-**Kako radi:** Deset klizača na **32, 64, 125, 250, 500 Hz i 1, 2, 4, 8, 16 kHz**. Svaki ide od **-12 dB (rez)** do **+12 dB (pojačanje)**. Tu je i **Predpojačalo** od **-24 do +24 dB** za ukupnu razinu. Možete spremiti vlastite presete i **izvesti ili uvesti** ih između uređaja.
+**Kako radi:** Deset klizača na **32, 64, 125, 250, 500 Hz i 1, 2, 4, 8, 16 kHz**. Svaki ide od **-12 dB (rez)** do **+12 dB (pojačanje)**. Tu je i **Preamplifikator** od **-24 do +24 dB** za ukupnu razinu. Možete spremiti vlastite presete i **izvesti ili uvesti** ih između uređaja.
 
 **Što svaki ugrađeni preset radi (22 preseta):**
 
@@ -96,7 +96,7 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 | **Spoken Word** | Podiže raspon glasa i reže duboki bas. Čini govor jasnim. |
 | **Vocal Booster** | Gura sredinu gdje žive glasovi, reže oko njih. Vokali se ističu. |
 
-**Savjet za bas:** Počnite s **Bass Booster**, zatim, ako zvuči mutno, spustite Predpojačalo za 1 do 2 dB kako ništa ne bi distorziralo.
+**Savjet za bas:** Počnite s **Bass Booster**, zatim, ako zvuči mutno, spustite Preamplifikator za 1 do 2 dB kako ništa ne bi distorziralo.
 
 ## Normalizacija glasnoće (ujednačena glasnoća)
 
@@ -108,7 +108,7 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 
 | Kontrola | Što radi | Raspon (zadano) |
 |---|---|---|
-| **Ciljna glasnoća** | Postavlja glasnoću prema kojoj se svaka pjesma niveliranja. Više vrijednosti čine sve glasnijim ukupno. | -30 do -6 LUFS (-16) |
+| **Target loudness** | Postavlja glasnoću prema kojoj se svaka pjesma niveliranja. Više vrijednosti čine sve glasnijim ukupno. | -30 do -6 LUFS (-16) |
 | **Max boost** | Ograničava koliko se tihe pjesme mogu pojačati. Više vrijednosti približavaju meke snimke cilju. | 0 do 24 dB (12) |
 
 **Preseti:**
@@ -120,7 +120,7 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 | **Strong** | Agresivno usklađivanje koje čvrsto gura tihe pjesme prema gore. Najbolje za mješovite biblioteke s velikim razlikama u razini. |
 | **Night** | Tiši ukupni cilj koji i dalje podiže meke dijelove, tako da kasnonoćno slušanje ostaje dosljedno i tiho. |
 
-## Kompresor (izjednačavanje glasnih i tihih dijelova)
+## Compressor (izjednačavanje glasnih i tihih dijelova)
 
 **Što radi:** U jednoj pjesmi, tihi dijelovi mogu biti previše meki, a glasni dijelovi previše glasni. Ovo ih približava, tako da se cijela pjesma lako čuje, čak i u autu ili na bučnom mjestu. Nježno stišava najglasnije trenutke i podiže mekše, tako da prestanete posezati za glasnoćom tijekom jedne pjesme. Ovo se razlikuje od Normalizacije glasnoće: Kompresor izjednačuje stvari **unutar** jedne pjesme, dok Normalizacija glasnoće usklađuje glasnoću **između** pjesama. Njih dvoje dobro rade zajedno. Počnite s presetom i otvorite klizače samo ako želite više kontrole.
 
@@ -192,8 +192,8 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 
 | Preset | Što radi |
 |---|---|
-| **Classic** | Uravnoteženo, klasično wah pomicanje. Dobra polazna točka za funk i rock. |
-| **Slow** | Sporo, široko pomicanje koje se nježno kreće gore-dolje. Odlično za padove i duge note. |
+| **Classic Wah** | Uravnoteženo, klasično wah pomicanje. Dobra polazna točka za funk i rock. |
+| **Slow Sweep** | Sporo, široko pomicanje koje se nježno kreće gore-dolje. Odlično za padove i duge note. |
 | **Funky** | Brzo, udarno pomicanje s puno kretanja. Dodaje ritmički ugriz gitarama i sintezama. |
 | **Deep** | Duboko, široko pomicanje koje počinje od niske frekvencije. Veliko i dramatično. |
 | **Subtle** | Nježno, suzdržano kretanje. Dodaje karakter bez dominiranja zvukom. |
@@ -267,7 +267,7 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 | **Room** | Kratak, prirodan odjek, poput male sobe. Dodaje prostor bez razmazivanja zvuka. |
 | **Tape** | Topla, srednja ponavljanja koja postupno nestaju, poput starog tape delaya. |
 | **Dub** | Duga, teška ponavljanja s jakim feedbackom. Veliko, dubby i prostrano. |
-| **Ping Pong** | Odjeci se odbijaju između lijevog i desnog zvučnika za širok stereo efekt. |
+| **Ping-Pong** | Odjeci se odbijaju između lijevog i desnog zvučnika za širok stereo efekt. |
 | **Long** | Spora, široko razmaknuta ponavljanja koja se pružaju daleko iza zvuka. |
 
 ## Chorus (deblji, širi zvuk)
@@ -292,9 +292,9 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 | **Ensemble** | Puno, slojevito svjetlucanje koje čini da jedan instrument zvuči kao nekoliko. |
 | **Vibrato** | Potpuno mokro s brzim ritmom, za titrajući vibrato umjesto suptilnog chorusa. |
 | **Wide** | Sporo, široko svjetlucanje koje otvara stereo sliku. Prostrano i sanjivo. |
-| **Twelve-String** | Svijetlo, rezonantno svjetlucanje koje podsjeća na dvanaeststrunu gitaru. |
+| **12-String** | Svijetlo, rezonantno svjetlucanje koje podsjeća na dvanaeststrunu gitaru. |
 
-## Distorzija (hrapavost i oštrina)
+## Distortion (hrapavost i oštrina)
 
 **Što radi:** Dodaje hrapavost i oštrinu preopterećivanjem zvuka. Odaberite preset ili sami postavite drive, izlaz i ton. Namjerno pogrubljuje zvuk, od tople, hrapave oštrine do slomljenog, mutnog tona. To je kreativni, zabavni efekt, a ne način poboljšanja kvalitete, pa ga koristite u malim količinama. Zabavan je na elektroničkim, rock i eksperimentalnim pjesmama. Spustite Output ako teški preset postane preglasan.
 
@@ -318,7 +318,7 @@ Također možete postaviti **izlaznu frekvenciju uzorkovanja**, **kanale** i **v
 | **Fuzz** | Debeo, zasićen fuzz. Težak i pun harmonika. |
 | **Metal** | Čvrst, srednje-fokusiran ton visokog pojačanja za agresivne, teške zvukove. |
 | **Screamer** | Overdrive s pojačanim srednjima koji se probija, poput tube screamera. |
-| **LoFi** | Zdrobljena, uskopojasna distorzija za hrapav lo-fi karakter. |
+| **Lo-Fi** | Zdrobljena, uskopojasna distorzija za hrapav lo-fi karakter. |
 
 ## Rotate (rotirajući stereo)
 
@@ -369,11 +369,11 @@ Crossfeed to popravlja miješanjem male, filtrirane količine svakog kanala u dr
 
 ## Obrada signala: izgradite svoj vlastiti DSP lanac
 
-Osim gotovih efekata, Flacbox vam omogućuje izgradnju vlastitog lanca u **Postavke > Audio player > Obrada signala**. Kao što aplikacija objašnjava kada je lanac prazan: *«Dodirnite + da dodate efekt. Uključite ili isključite svaki njegovim prekidačem, povucite za promjenu redoslijeda, dodirnite za uređivanje njegovih parametara i dugo pritisnite za dupliciranje ili brisanje.»*
+Osim gotovih efekata, Flacbox vam omogućuje izgradnju vlastitog lanca u **Postavke > Audio reproduktor > Obrada signala**. Kao što aplikacija objašnjava kada je lanac prazan: *«Dodirnite + da dodate efekt. Uključite ili isključite svaki njegovim prekidačem, povucite za promjenu redoslijeda, dodirnite za uređivanje njegovih parametara i dugo pritisnite za dupliciranje ili brisanje.»*
 
 **Redoslijed je bitan**: filter prije distorzije zvuči drugačije od istog filtera nakon nje. Također možete usmjeriti cijeli lanac na **Sve kanale**, **Lijevi kanal** ili **Desni kanal**.
 
-U nastavku je svaki blok, s vlastitim tekstom aplikacije za svaki klizač i svaki preset.
+U nastavku su najkorišteniji blokovi, s vlastitim tekstom aplikacije za svaki klizač i svaki preset. Aplikacija ima nekoliko blokova više nego što pokriva ovaj vodič.
 
 ### Gain (podešavanje razine)
 
@@ -447,14 +447,14 @@ Podiže ili spušta razinu na jednoj točki u lancu.
 
 | Preset | Što radi |
 |---|---|
-| **Mains Hum 60** | Uklanja 60 Hz električno brujanje (sjevernoameričko napajanje). Neutralna polazna točka. |
-| **Mains Hum 50** | Uklanja 50 Hz električno brujanje (europsko i drugo napajanje). |
+| **Hum 60 Hz** | Uklanja 60 Hz električno brujanje (sjevernoameričko napajanje). Neutralna polazna točka. |
+| **Hum 50 Hz** | Uklanja 50 Hz električno brujanje (europsko i drugo napajanje). |
 | **Rumble** | Reže niskofrekventnu tutnjavu ili rezonanciju bez stanjivanja cijelog donjeg kraja. |
 | **Mud** | Izvlači nisko-srednji mulj za čišći, jasniji zvuk. |
 | **Boxy** | Uklanja kutijast srednji ton. |
 | **Harsh** | Ukroćuje oštar, prodoran vrh u gornjim-srednjima. |
 
-### Peaking (parametarski EQ pojas)
+### Parametric EQ (Peaking pojas)
 
 | Kontrola | Što radi | Raspon (zadano) |
 |---|---|---|
@@ -528,12 +528,12 @@ Podiže ili spušta razinu na jednoj točki u lancu.
 | Kontrola | Što radi | Raspon (zadano) |
 |---|---|---|
 | **Bit depth** | Postavlja koliko bitova opisuje svaki uzorak. Manje bitova znači grublje korake i više kvantizacijskog šuma, za hrskav, hrapav digitalni zvuk. | 1 do 16 bitova (16) |
-| **Sample rate** | Podsempira audio. Na sto posto frekvencija je netaknuta; spustite je da svaki uzorak drži duže, zatupljujući visoke tonove i dodajući oštar, aliasiran rub. | 1% do 100% (100%) |
+| **Uzorkovna frekvencija** | Podsempira audio. Na sto posto frekvencija je netaknuta; spustite je da svaki uzorak drži duže, zatupljujući visoke tonove i dodajući oštar, aliasiran rub. | 1% do 100% (100%) |
 
 | Preset | Što radi |
 |---|---|
 | **Vintage** | Suptilan pad kvalitete, poput ranog digitalnog samplera. |
-| **LoFi** | Klasičan 8-bitni, half-rate lo-fi. Zrnat i retro. |
+| **Lo-Fi** | Klasičan 8-bitni, half-rate lo-fi. Zrnat i retro. |
 | **Crunch** | Teže drobljenje s čujnim hrskavim rubom. |
 | **Gritty** | Grubo i hrapavo. Koraci između razina su očiti. |
 | **Destroy** | Ekstremna redukcija. Oštro, slomljeno, jedva prepoznatljivo. |
@@ -602,9 +602,9 @@ Podiže ili spušta razinu na jednoj točki u lancu.
 
 ## Kako sve to radi ispod haube (jednostavna verzija)
 
-- **Motori:** odaberete jedan u Postavke > Audio player > Motor reprodukcije: **Standard** (sustav), **Universal** (FFmpeg) ili **Sound FX** (**BASS™ motor** tvrtke [Un4seen Developments](https://www.un4seen.com/)). Motor koji odaberete određuje koji se formati reproduciraju, a efekti, ekvalizator i DSP lanac rade samo u Sound FX motoru.
+- **Motori:** odaberete jedan u Postavke > Audio reproduktor > Općenito > Mehanizam reprodukcije: **Standardno** (sustav), **Univerzalno** (FFmpeg) ili **Zvučni efekti** (**BASS™ motor** tvrtke [Un4seen Developments](https://www.un4seen.com/)). Motor koji odaberete određuje koji se formati reproduciraju, a efekti i DSP lanac rade samo u motoru Zvučni efekti. Ekvalizator radi u svakom motoru.
 - **Formati:** BASS™ motor dodaje FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus i modul (tracker) glazbu povrh sustavskih i FFmpeg formata.
-- **Efekti:** ekvalizator, kompresor i većina efekata koriste BASS™ dodatke za efekte. Freeverb je Freeverb reverb. Chorus, Flanger i Distorzija koriste klasične DirectX efekte s vlastitim kontrolama.
+- **Efekti:** ekvalizator, kompresor i većina efekata koriste BASS™ dodatke za efekte. Freeverb je Freeverb reverb. Chorus, Flanger i Distortion koriste klasične DirectX efekte s vlastitim kontrolama.
 - **Normalizacija glasnoće:** EBU R128 leveler glasnoće uživo (standard glasnoće koji se koristi u emitiranju i streamingu).
 - **Crossfeed:** bs2b (Bauer) crossfeed, pokrenut unutar BASS™ motora.
 - **DSP lanac:** vaši prilagođeni blokovi, primijenjeni točno onim redoslijedom koji postavite, na svim kanalima ili samo na jednoj strani.
@@ -621,11 +621,11 @@ Budući da sve ovo radi uživo dok glazba svira, efekti:
 
 **Svakodnevno slušanje**
 
-- **Više basa, čisto:** Ekvalizator > Bass Booster, zatim spustite Predpojačalo za 1 do 2 dB. Ili dodajte DSP Low Shelf na Bass Boost.
-- **Ujednačena glasnoća kroz mješoviti popis pjesama:** Normalizacija glasnoće > Standard, plus Kompresor > Soft.
-- **Nježno ukupno poliranje:** Kompresor > Transparent, plus Normalizacija glasnoće > Light.
-- **Jasniji vokali:** Ekvalizator > Vocal Booster, ili DSP Peaking blok na Vocal Boost.
-- **Puniji zvuk na malim zvučnicima telefona:** Ekvalizator > Small Speakers.
+- **Više basa, čisto:** Ekvilizator > Bass Booster, zatim spustite Preamplifikator za 1 do 2 dB. Ili dodajte DSP Low Shelf na Bass Boost.
+- **Ujednačena glasnoća kroz mješoviti popis pjesama:** Normalizacija glasnoće > Standard, plus Compressor > Soft.
+- **Nježno ukupno poliranje:** Compressor > Transparent, plus Normalizacija glasnoće > Light.
+- **Jasniji vokali:** Ekvilizator > Vocal Booster, ili DSP Parametric EQ blok na Vocal Boost.
+- **Puniji zvuk na malim zvučnicima telefona:** Ekvilizator > Small Speakers.
 
 **Slušalice**
 
@@ -636,29 +636,29 @@ Budući da sve ovo radi uživo dok glazba svira, efekti:
 
 **Tihi trenuci i govorni audio**
 
-- **Kasnonoćno tiho slušanje:** Normalizacija glasnoće > Night, plus Kompresor > Late Night.
-- **Podcasti i audioknjige:** Kompresor > Voice / Podcast, plus Ekvalizator > Spoken Word.
-- **Najglasniji, najujednačeniji zvuk u bučnom autu:** Normalizacija glasnoće > Strong, plus Kompresor > Heavy.
+- **Kasnonoćno tiho slušanje:** Normalizacija glasnoće > Night, plus Compressor > Late Night.
+- **Podcasti i audioknjige:** Compressor > Voice / Podcast, plus Ekvilizator > Spoken Word.
+- **Najglasniji, najujednačeniji zvuk u bučnom autu:** Normalizacija glasnoće > Strong, plus Compressor > Heavy.
 
 **Rješavanje problema**
 
-- **Ukrotite oštru, svijetlu snimku:** Ekvalizator > Treble Reducer, ili DSP Peaking blok na Tame Harsh.
-- **Uklonite električno brujanje:** DSP lanac > Notch > Mains Hum 60 (ili Mains Hum 50 u Europi).
+- **Ukrotite oštru, svijetlu snimku:** Ekvilizator > Treble Reducer, ili DSP Parametric EQ blok na Tame Harsh.
+- **Uklonite električno brujanje:** DSP lanac > Notch > Hum 60 Hz (ili Hum 50 Hz u Europi).
 - **Čvršći, čišći bas:** DSP High Pass > Tighten, da izrežete bučni niski kraj.
-- **Manje boom-a u miksu bogatom basom:** DSP Low Shelf > Trim Bass, ili Peaking > De-Boom.
+- **Manje boom-a u miksu bogatom basom:** DSP Low Shelf > Trim Bass, ili Parametric EQ > De-Boom.
 
 **Kreativno i zabavno**
 
 - **Topao, prostoran osjećaj:** Freeverb > Hall, držano nisko.
 - **Sanjive, prostrane gitare:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** DSP lanac > Bit Crusher (LoFi) u Soft Clip (Warm).
+- **Retro lo-fi:** DSP lanac > Bit Crusher (Lo-Fi) u Soft Clip (Warm).
 - **Funky kretanje na elektroničkim pjesmama:** Auto Wah > Funky, ili Phaser > Fast.
 - **Klasično pomicanje mlaznog aviona:** Flanger > Jet.
 
 ## Česta pitanja
 
 {{% ls-details title="Koji zvučni motor Flacbox koristi?" closed="true" %}}
-Odaberete jedan Motor reprodukcije u Postavke > Audio player: Standard (Appleov sustavski motor), Universal (FFmpeg motor) ili Sound FX (BASS™ motor tvrtke Un4seen Developments, un4seen.com). Motor koji odaberete određuje koji se formati datoteka reproduciraju. Sound FX je onaj koji reproducira dodatne formate poput FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus i MOD ili tracker glazbe, i to je jedini motor koji pruža efekte uživo, 10-pojasni ekvalizator i DSP lanac. Da biste koristili efekte, postavite Motor reprodukcije na Sound FX.
+Odaberete jedan Mehanizam reprodukcije u Postavke > Audio reproduktor > Općenito: Standardno (Appleov sustavski motor), Univerzalno (FFmpeg motor) ili Zvučni efekti (BASS™ motor tvrtke Un4seen Developments, un4seen.com). Motor koji odaberete određuje koji se formati datoteka reproduciraju. Zvučni efekti je onaj koji reproducira dodatne formate poput FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus i MOD ili tracker glazbe, i to je jedini motor koji pruža efekte uživo i DSP lanac. 10-pojasni ekvalizator radi sa svakim motorom. Da biste koristili efekte, postavite Mehanizam reprodukcije na Zvučni efekti.
 {{% /ls-details %}}
 
 {{% ls-details title="Može li Flacbox reproducirati MOD, XM, IT i drugu tracker ili modul glazbu?" closed="true" %}}
@@ -670,7 +670,7 @@ Da. Flacbox reproducira DSD datoteke (DSF i DFF) kroz BASS™ motor koristeći D
 {{% /ls-details %}}
 
 {{% ls-details title="Koje zvučne efekte Flacbox ima?" closed="true" %}}
-10-pojasni ekvalizator, Normalizaciju glasnoće, Kompresor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distorziju, Rotate i Crossfeed, plus izgradite-svoj DSP lanac s filterima, shelfovima, gainom, soft clipom, bit crusherom, ring modulatorom, tremolom, delayem i stereo širinom. Svaki je zaseban i može se kombinirati s ostalima.
+10-pojasni ekvalizator, Normalizaciju glasnoće, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate i Crossfeed, plus izgradite-svoj DSP lanac s filterima, shelfovima, gainom, soft clipom, bit crusherom, ring modulatorom, tremolom, delayem i stereo širinom. Svaki je zaseban i može se kombinirati s ostalima.
 {{% /ls-details %}}
 
 {{% ls-details title="Što je preset?" closed="true" %}}
@@ -678,15 +678,15 @@ Preset je gotova postavka za efekt. Umjesto da sami pomičete klizače, dodirnet
 {{% /ls-details %}}
 
 {{% ls-details title="Kako otvoriti audio efekte u Flacboxu?" closed="true" %}}
-Otvorite Now Playing reproduktor, dodirnite gumb ⋯ (Više) i odaberite Audio efekti. Ili idite na Postavke > Audio player > Audio efekti. Dodirnite efekt, uključite njegov prekidač i odaberite preset, ili otvorite klizače da fino podesite.
+Otvorite Now Playing reproduktor, dodirnite gumb ⋯ (Više) i odaberite Audio efekti. Ili idite na Postavke > Audio reproduktor > Audio efekti. Dodirnite efekt, uključite njegov prekidač i odaberite preset, ili otvorite klizače da fino podesite.
 {{% /ls-details %}}
 
 {{% ls-details title="Gdje je ekvalizator i koje su najbolje postavke?" closed="true" %}}
-Idite na Postavke > Audio player > Audio ekvalizator. Ima 10 pojasa od 32 Hz do 16 kHz, svaki od -12 do +12 dB, plus Predpojačalo od -24 do +24 dB i 22 preseta. Za više basa koristite Bass Booster. Za jasnije glasove koristite Vocal Booster ili Pop. Za svjetliji zvuk koristite Treble Booster. Zatim prilagodite pojedine pojaseve po ukusu.
+Idite na Postavke > Audio reproduktor > Ekvilizator zvuka. Ima 10 pojasa od 32 Hz do 16 kHz, svaki od -12 do +12 dB, plus Preamplifikator od -24 do +24 dB i 22 preseta. Za više basa koristite Bass Booster. Za jasnije glasove koristite Vocal Booster ili Pop. Za svjetliji zvuk koristite Treble Booster. Zatim prilagodite pojedine pojaseve po ukusu.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako pojačati bas u Flacboxu?" closed="true" %}}
-Dva laka načina. U Audio ekvalizatoru odaberite Bass Booster (ili podignite pojaseve 32 Hz i 64 Hz za nekoliko dB). Ili, u Obradi signala, dodajte Low Shelf blok postavljen na Bass Boost. U oba slučaja, spustite Predpojačalo ili dodajte Gain blok za 1 do 2 dB kako bi bas ostao čist i ne distorzirao.
+Dva laka načina. U Ekvilizatoru zvuka odaberite Bass Booster (ili podignite pojaseve 32 Hz i 64 Hz za nekoliko dB). Ili, u Obradi signala, dodajte Low Shelf blok postavljen na Bass Boost. U oba slučaja, spustite Preamplifikator ili dodajte Gain blok za 1 do 2 dB kako bi bas ostao čist i ne distorzirao.
 {{% /ls-details %}}
 
 {{% ls-details title="Koji je preset ekvalizatora najbolji za moju glazbu?" closed="true" %}}
@@ -706,7 +706,7 @@ Normalizacija glasnoće usklađuje glasnoću između različitih pjesama. Kompre
 {{% /ls-details %}}
 
 {{% ls-details title="Što je Obrada signala (DSP) lanac?" closed="true" %}}
-To je izgradite-svoju polica u Postavke > Audio player > Obrada signala. Dodajte blokove poput filtera, shelfova, gaina, soft clipa, bit crushera, ring modulatora, tremola, delaya i stereo širine, poredajte ih bilo kojim redoslijedom, uključite ili isključite svaki i usmjerite lanac na sve kanale, lijevi ili desni. Budući da je redoslijed bitan, možete dizajnirati točno zvuk koji želite.
+To je izgradite-svoju polica u Postavke > Audio reproduktor > Obrada signala. Dodajte blokove poput filtera, shelfova, gaina, soft clipa, bit crushera, ring modulatora, tremola, delaya i stereo širine, poredajte ih bilo kojim redoslijedom, uključite ili isključite svaki i usmjerite lanac na sve kanale, lijevi ili desni. Budući da je redoslijed bitan, možete dizajnirati točno zvuk koji želite.
 {{% /ls-details %}}
 
 {{% ls-details title="Koja je razlika između Ekvalizatora, efekata i DSP lanca?" closed="true" %}}
@@ -738,11 +738,11 @@ Da. Efekti rade unutar BASS™ motora, pa se primjenjuju na lokalne datoteke, di
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li promijeniti kvalitetu audio izlaza?" closed="true" %}}
-Da. U Postavke > Audio player možete postaviti izlaznu frekvenciju uzorkovanja, broj kanala i veličinu međuspremnika da odgovaraju vašim slušalicama, zvučnicima ili DAC-u.
+Da. U Postavke > Audio reproduktor > Općenito možete postaviti izlaznu frekvenciju uzorkovanja, broj kanala i veličinu međuspremnika da odgovaraju vašim slušalicama, zvučnicima ili DAC-u.
 {{% /ls-details %}}
 
 {{% ls-details title="Kakva je dobra početna postavka za slušalice?" closed="true" %}}
-Uključite Normalizaciju glasnoće (Standard), dodajte lagani Kompresor (Soft), odaberite preset ekvalizatora koji vam se sviđa i uključite Crossfeed (Chu Moy ili Jan Meier). Ostavite reverb, echo i distorziju isključenima osim ako želite kreativan zvuk.
+Uključite Normalizaciju glasnoće (Standard), dodajte lagani Compressor (Soft), odaberite preset ekvalizatora koji vam se sviđa i uključite Crossfeed (Chu Moy ili Jan Meier). Ostavite reverb, echo i distorziju isključenima osim ako želite kreativan zvuk.
 {{% /ls-details %}}
 
 ---

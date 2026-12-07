@@ -134,7 +134,7 @@ readingTime: 3
 
 ### 2. استيراد قائمة التشغيل
 
-انقر على **Add Playlist**، ثم اختر **Import Playlist**.
+انقر على زر **الإضافة (+)**، ثم اختر **استيراد قائمة التشغيل**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="انقر على Import Playlist لإضافة M3U الذي تم تنزيله" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}

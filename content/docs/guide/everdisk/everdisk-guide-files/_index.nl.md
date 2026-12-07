@@ -25,11 +25,11 @@ De map Documenten wordt standaard gedeeld zodra je delen aanzet, dus alles wat j
 Open het menu Meer acties (•••) bovenaan een map, of het menu naast een los bestand, om met je bestanden te werken:
 
 - **Nieuwe map** - maak een map om je bestanden te ordenen.
-- **Hernoemen** - wijzig de naam van een bestand of map.
+- **Naam wijzigen** - wijzig de naam van een bestand of map.
 - **Verplaatsen** - verplaats items naar een andere map.
-- **Kopiëren** - dupliceer items naar een andere map.
+- **Kopieer** - dupliceer items naar een andere map.
 - **Uploaden** - stuur items naar een apparaat waarmee je verbonden bent op het tabblad Apparaten.
-- **Open in** - geef een bestand door aan een andere app via het deelvenster van het systeem.
+- **Openen in** - geef een bestand door aan een andere app via het deelvenster van het systeem.
 - **Verwijderen** - verwijder items. Standaard gaan verwijderde items naar een herstelbare prullenbak; je kunt directe verwijdering aanzetten in Instellingen (zie [Toegang en privacy](/docs/guide/everdisk/everdisk-guide-access)).
 - **Info** - open het scherm met bestandsinfo (zie hieronder).
 
@@ -46,11 +46,11 @@ Inpakken en uitpakken tonen een voortgangsbalk die je kunt annuleren. Zodra de n
 
 Je kunt werken met mappen die elders op je apparaat staan, niet alleen met de eigen map Documenten van de app.
 
-1. Open in de map Documenten het menu ••• en kies **Map koppelen**.
+1. Open in de map Documenten het menu ••• en kies **Map verbinden**.
 2. Kies een map ergens op je apparaat.
-3. Deze verschijnt bovenaan het tabblad Documenten met het label **Gekoppeld**.
+3. Deze verschijnt bovenaan het tabblad Documenten met het label **Verbonden**.
 
-Gekoppelde mappen zijn lezen-schrijven en kunnen net als elke andere map over het netwerk worden gedeeld. Om er een te verwijderen, open je de **Info** ervan en kies je **Ontkoppelen** - dit maakt alleen de koppeling los; de map en de bestanden blijven op je apparaat staan.
+Gekoppelde mappen zijn lezen-schrijven en kunnen net als elke andere map over het netwerk worden gedeeld. Om er een te verwijderen, open je het menu Meer acties (•••) ervan en kies je **Map ontkoppelen** - dit maakt alleen de koppeling los; de map en de bestanden blijven op je apparaat staan.
 
 ## Documenten naar PDF scannen
 
@@ -60,11 +60,11 @@ Everdisk kan papieren documenten met je camera in nette PDF's veranderen.
 2. Richt de camera op een pagina. Everdisk vindt automatisch de randen, trekt de pagina recht en laat je meer pagina's vastleggen.
 3. Als je klaar bent, worden alle pagina's samen als één **PDF met meerdere pagina's** in de huidige map opgeslagen.
 
-Scannen vereist een apparaat met een echte camera. Je kunt de PDF vervolgens over het netwerk delen, of met **Open in** naar een andere app sturen.
+Scannen vereist een apparaat met een echte camera. Je kunt de PDF vervolgens over het netwerk delen, of met **Openen in** naar een andere app sturen.
 
-## PDF-tools
+## PDF-gereedschap
 
-Everdisk bevat een ingebouwde **PDF-tools**-suite om met PDF-bestanden te werken. Open het menu Meer acties (•••) van een PDF - of het scherm **Info** ervan - op het tabblad Documenten en tik op **PDF-tools**. Het scherm toont de miniatuur en het aantal pagina's van de PDF en groepeert de tools in drie onderdelen. Is de PDF met een wachtwoord beveiligd, dan vraagt Everdisk daar eerst om. PDF-tools zijn gratis.
+Everdisk bevat een ingebouwde **PDF-gereedschap**-suite om met PDF-bestanden te werken. Open het menu Meer acties (•••) van een PDF - of het scherm **Info** ervan - op het tabblad Documenten en tik op **PDF-gereedschap**. Het scherm toont de miniatuur en het aantal pagina's van de PDF en groepeert de tools in drie onderdelen. Is de PDF met een wachtwoord beveiligd, dan vraagt Everdisk daar eerst om. PDF-gereedschap is gratis.
 
 **Optimaliseren**
 
@@ -77,17 +77,17 @@ Everdisk bevat een ingebouwde **PDF-tools**-suite om met PDF-bestanden te werken
 - **Wachtwoord** - stel het wachtwoord in om de PDF te openen, wijzig het of verwijder het. Voor verwijderen of wijzigen is het huidige wachtwoord nodig.
 - **Machtigingen** - bekijk wat de PDF toestaat, zoals kopiëren, afdrukken, van opmerkingen voorzien en formulierinvoer. Dit is een alleen-lezenweergave; gebruik de tool Wachtwoord om het bestand te beschermen.
 
-**Metadata**
+**Metagegevens**
 
-- **Metadata bewerken** - wijzig of wis de titel, auteur, onderwerp, maker, producent en trefwoorden van de PDF, of verwijder alle metadata in één keer. De aanmaak- en wijzigingsdatums worden ter referentie getoond.
+- **Metagegevens bewerken** - wijzig of wis de titel, auteur, onderwerp, maker, producent en trefwoorden van de PDF, of verwijder alle metadata in één keer. De aanmaak- en wijzigingsdatums worden ter referentie getoond.
 
 ## PDF's en foto's markeren en ondertekenen
 
-Om een PDF (of een foto) te annoteren, **tik je hem gewoon aan** op het tabblad Documenten om hem in de ingebouwde viewer te openen, en open je vervolgens de **Markering**-tools. Je kunt met je vinger **tekenen, markeren, tekst en vormen toevoegen en een handtekening plaatsen**, en je wijzigingen worden terug in het bestand opgeslagen. Wil je die markeringen later vergrendelen zodat ze niet meer bewerkt kunnen worden, voer dan **PDF-tools → Samenvoegen** uit op het bestand.
+Om een PDF (of een foto) te annoteren, **tik je hem gewoon aan** op het tabblad Documenten om hem in de ingebouwde viewer te openen, en open je vervolgens de **Markering**-tools. Je kunt met je vinger **tekenen, markeren, tekst en vormen toevoegen en een handtekening plaatsen**, en je wijzigingen worden terug in het bestand opgeslagen. Wil je die markeringen later vergrendelen zodat ze niet meer bewerkt kunnen worden, voer dan **PDF-gereedschap → Samenvoegen** uit op het bestand.
 
 ## Meerdere items tegelijk selecteren
 
-Zet de **selectiemodus** (Selecteren) aan om met veel items tegelijk te werken. Naast elk item verschijnen selectievakjes, en een balk onderaan biedt **Verplaatsen**, **Kopiëren**, **Uploaden**, **Archiveren**, **Open in** en **Verwijderen** voor alles wat je hebt geselecteerd. Gebruik **Alles selecteren** of **Alles deselecteren** om sneller te werken.
+Zet de **selectiemodus** (Selecteren) aan om met veel items tegelijk te werken. Naast elk item verschijnen selectievakjes, en een balk onderaan biedt **Verplaatsen**, **Kopieer**, **Uploaden**, **Archiveren**, **Openen in** en **Verwijderen** voor alles wat je hebt geselecteerd. Gebruik **Alles selecteren** of **Selectie opheffen** om sneller te werken.
 
 ## Bestandsinfo
 
@@ -97,7 +97,7 @@ Het scherm **Info** voor een bestand toont:
 - De volledige **locatie** (het pad) op je apparaat.
 - Grootte, aanmaak- en wijzigingsdatums en gedetailleerde media-eigenschappen.
 - Voor foto's en video's met locatiegegevens een **kaart met een speld** en een knop **Open in Kaarten**.
-- Een knop **Delen**.
+- Een knop **Deel**.
 
 ## Volgende stappen
 

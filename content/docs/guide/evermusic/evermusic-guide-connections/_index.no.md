@@ -132,7 +132,7 @@ Her er en steg-for-steg-guide om hvordan du bruker Wi-Fi Drive.
 ## Aktiver Wi-Fi Drive
 
 - Åpne applikasjonen og gå til "Tilkoblinger"-fanen.
-- Velg "Koble til via Wi-Fi" for å få tilgang til Wi-Fi Drive-hovedskjermen.
+- Velg "Koble til med Wi-Fi" for å få tilgang til Wi-Fi Drive-hovedskjermen.
 - Trykk "Start Wi-Fi Drive" for å aktivere Wi-Fi Drive.
 
 ## Få tilgang til Wi-Fi Drive på datamaskinen
@@ -167,7 +167,7 @@ Detaljerte instruksjoner om hvordan du bruker iTunes-fildeling er tilgjengelige 
 
 ## Koble til et USB-minnekort
 
-Hvis du har et SD-kort, kan du koble det til ved hjelp av en lightning-kortleser. Appen støtter for øyeblikket Apple Certified-kortlesere og iXpand-minnepinner. Hvis du har iXpand-minnepinne — sett den inn i lightning-porten og åpne applikasjonen. Du vil se en melding om 'Ekstern enhet tilkoblet' og enhetsinformasjon. Trykk ganske enkelt på minnepinneikonet for å få tilgang til musikkmappen og trykk på en lydfil for å begynne å spille. Vi har detaljerte instruksjoner om hvordan du kobler et USB-minnekort til iPhone og lytter til musikk eller administrerer filer på det som er tilgjengelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Hvis du har et SD-kort, kan du koble det til ved hjelp av en lightning-kortleser. Appen støtter for øyeblikket Apple Certified-kortlesere og iXpand-minnepinner. Hvis du har iXpand-minnepinne — sett den inn i lightning-porten og åpne applikasjonen. Du vil se en melding om 'Enhet tilkoblet' og enhetsinformasjon. Trykk ganske enkelt på minnepinneikonet for å få tilgang til musikkmappen og trykk på en lydfil for å begynne å spille. Vi har detaljerte instruksjoner om hvordan du kobler et USB-minnekort til iPhone og lytter til musikk eller administrerer filer på det som er tilgjengelige [her](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Filbehandler
 
@@ -178,9 +178,9 @@ Når du har koblet til en skylagringstjeneste, trykk på ikonet for å se alle t
 Den øverste verktøylinjen, praktisk plassert under navigasjonsbjelken, tilbyr flere nyttige handlinger for enkel tilgang. Du kan vise eller skjule denne verktøylinjen ved å bruke en enkel sveipebevegelse nedover. Her er de tilgjengelige handlingene:
 
 - **Søk**: Dette alternativet lar deg utføre et raskt søk i gjeldende katalog, noe som gjør det enkelt å finne bestemte filer eller mapper.
-- **Fortsett avspilling**: Hvis aktivert i applikasjonsinnstillingene, gjenoppretter denne funksjonen lydspillerkøen og siste mediaposisjon for gjeldende mappe. Det er en praktisk måte å fortsette der du slapp i musikkbiblioteket ditt.
-- **Spill alle**: Ved å velge denne handlingen vil appen skanne gjeldende mappe og undermapper, legge til alle lydfilene som er funnet i en ny spillerkø. Dette er nyttig når du vil spille all musikken i en bestemt katalog.
-- **Bland alle**: Ligner på "Spill alle", denne handlingen skanner gjeldende mappe og undermapper, men blander filene før de legges til lydspillerkøen. Det er en flott måte å nyte musikken i tilfeldig rekkefølge for litt variasjon.
+- **Fortsett avspillingen**: Hvis aktivert i applikasjonsinnstillingene, gjenoppretter denne funksjonen lydspillerkøen og siste mediaposisjon for gjeldende mappe. Det er en praktisk måte å fortsette der du slapp i musikkbiblioteket ditt.
+- **Spill av alt**: Ved å velge denne handlingen vil appen skanne gjeldende mappe og undermapper, legge til alle lydfilene som er funnet i en ny spillerkø. Dette er nyttig når du vil spille all musikken i en bestemt katalog.
+- **Bland alle**: Ligner på "Spill av alt", denne handlingen skanner gjeldende mappe og undermapper, men blander filene før de legges til lydspillerkøen. Det er en flott måte å nyte musikken i tilfeldig rekkefølge for litt variasjon.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Øverste verktøylinje inne i en skymappe" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -191,7 +191,7 @@ Den øverste verktøylinjen, praktisk plassert under navigasjonsbjelken, tilbyr 
 Når du åpner en mappe i appen, finner du et praktisk sett med handlinger tilgjengelig ved å trykke på "..."-knappen øverst til høyre på skjermen.   
 Her er en oversikt over disse handlingene:
 
-- **Velge**: Aktiver filvalg-modus. Denne modusen lar deg velge en eller flere filer i mappen, noe som gjør det enkelt å utføre handlinger på valgte elementer.
+- **Velg**: Aktiver filvalg-modus. Denne modusen lar deg velge en eller flere filer i mappen, noe som gjør det enkelt å utføre handlinger på valgte elementer.
 - **Ny mappe**: Opprett en ny mappe i gjeldende mappe. Denne funksjonen lar deg organisere filene dine og holde biblioteket ditt godt strukturert.
 - **Aktiver offline-modus**: Slå på offline-modus for gjeldende mappe. Offline-modus går utover enkel nedlasting; den overvåker aktivt mappen for endringer. Hvis du legger til nye filer i mappen online, vil appen automatisk laste ned disse filene til enheten din. Dette sikrer at det lokale biblioteket ditt holder seg oppdatert med endringer på serveren.
 - **Last opp filer**: Last opp filer fra enheten til den online-mappen. Denne handlingen lar deg overføre filer til skyen eller serveren, noe som gjør dem tilgjengelige fra hvor som helst.
@@ -207,7 +207,7 @@ Her er en oversikt over disse handlingene:
 
 Når du trenger å administrere flere filer i skylagringen din på Evermusic, kan du bruke valgmodus for å effektivisere handlingene dine. Følg disse trinnene for effektiv filbehandling:
 
-- **Aktiver valgmodus**: Åpne appen på enheten og naviger til seksjonen som inneholder skylagringen din. Se øverst til høyre der du finner "..."-knappen (ellipsis). Trykk på den og velg menyelementet "Velge" for å aktivere valgmodus.
+- **Aktiver valgmodus**: Åpne appen på enheten og naviger til seksjonen som inneholder skylagringen din. Se øverst til høyre der du finner "..."-knappen (ellipsis). Trykk på den og velg menyelementet "Velg" for å aktivere valgmodus.
 - **Velg filer**: Du vil se avmerkingsbokser som vises ved siden av alle opplistede filer eller mapper. Velg en eller flere filer eller mapper ved enkelt å trykke på avmerkingsboksene ved siden av dem.
 - **Utfør ulike handlinger**: Når du har valgt filene eller mappene du vil administrere, har du tilgang til flere handlinger tilpasset dine behov:
 
@@ -220,17 +220,17 @@ Når du trenger å administrere flere filer i skylagringen din på Evermusic, ka
 Nær tittelen på filen vil du se et ellipsesymbol "..." (tre prikker) – dette er handlingsmenyen.  
 Trykk på den for å avsløre en liste over tilgjengelige handlinger:
 
-- **Spill neste**: Velg denne handlingen for å sette den valgte filen øverst i spillerkøen, og sikre at den spilles umiddelbart etter det som spilles nå.
-- **Spill senere**: Å velge dette alternativet legger til filen nederst i spillerkøen, slik at den spilles etter den eksisterende køen.
+- **Spill av neste**: Velg denne handlingen for å sette den valgte filen øverst i spillerkøen, og sikre at den spilles umiddelbart etter det som spilles nå.
+- **Spill av senere**: Å velge dette alternativet legger til filen nederst i spillerkøen, slik at den spilles etter den eksisterende køen.
 - **Legg til musikkbibliotek**: Denne handlingen lar deg inkorporere filen i musikkbiblioteket ditt, noe som gjør det lett tilgjengelig og ryddig organisert etter artist, album, sjanger eller komponist.
 - **Legg til en spilleliste**: Bruk denne handlingen for å legge til filen i en eksisterende spilleliste eller opprette en ny.
 - **Rediger lydtagger**: Ved å velge dette alternativet får du tilgang til Evermusics innebygde tag-redigerer, som lar deg endre lydtagger for den valgte filen. Filen vil bli midlertidig lastet ned til en midlertidig katalog og deretter lastet opp til lagringen etter at du bekrefter endringene.
-- **Legg til favoritter**: Denne handlingen legger til filen i listen over favoriettfiler for rask og praktisk tilgang.
-- **Laste ned**: Velg denne handlingen for å laste ned filen eller mappen til enheten, noe som gjør den tilgjengelig for offline bruk.
+- **Legg til i favoritter**: Denne handlingen legger til filen i listen over favoriettfiler for rask og praktisk tilgang.
+- **Last ned**: Velg denne handlingen for å laste ned filen eller mappen til enheten, noe som gjør den tilgjengelig for offline bruk.
 - **Gi nytt navn**: Dette alternativet lar deg gi nytt navn til filen direkte på fjernlagringen, noe som tillater tilpasset filnavngivning.
 - **Flytt**: Velg denne handlingen for å flytte filen til en annen mappe i skylagringen, noe som hjelper med å opprettholde en organisert filstruktur.
 - **Åpne i**: Bruk denne handlingen for å eksportere filen til en annen kompatibel app. Filen vil bli lastet ned til enheten, og deretter vil Delingsdialoget vises for videre deling eller interaksjon.
-- **Slette**: Vær forsiktig med denne handlingen, da den permanent fjerner filen fra skylagringen. Denne slettingen kan ikke angres.
+- **Slett**: Vær forsiktig med denne handlingen, da den permanent fjerner filen fra skylagringen. Denne slettingen kan ikke angres.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flere handlinger-meny for én enkelt fil" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-single-folder-more-options.webp" >}}
@@ -242,23 +242,23 @@ Hvis listen over handlinger overskrider tilgjengelig skjermlass, bla ganske enke
 
 For hver mappe i skylagringen har du ulike handlinger tilgjengelig. For å få tilgang til disse alternativene, trykk ganske enkelt på ellipseikonet "..." ved siden av maptittelen. Hvis du ikke ser alle handlingene, bla ned for å avsløre flere valg. Her er de tilgjengelige handlingene:
 
-- **Spill alle**: Erstatt den gjeldende spillerkøen med alle elementer fra den valgte mappen.
-- **Spill neste**: Legg til hele mappen øverst i spillerkøen, rett etter det som spilles nå.
-- **Spill senere**: Legg til mappeinnholdet nederst i spillerkøen.
+- **Spill av alt**: Erstatt den gjeldende spillerkøen med alle elementer fra den valgte mappen.
+- **Spill av neste**: Legg til hele mappen øverst i spillerkøen, rett etter det som spilles nå.
+- **Spill av senere**: Legg til mappeinnholdet nederst i spillerkøen.
 - **Legg til musikkbibliotek**: Denne handlingen inkorporerer mappeinnholdet sømløst i musikkbiblioteket ditt, noe som gjør det lett tilgjengelig og ryddig organisert etter artist, album, sjanger eller komponist.
-- **Legg til spilleliste**: Du kan inkludere hele mappen i en spilleliste. Du har også muligheten til å opprette en ny spilleliste, og mappens navn vil bli automatisk tildelt.
-- **Legg til favoritter**: Bruk denne handlingen for å legge til mappen i listen over favoriettfiler for rask og praktisk tilgang.
+- **Legg til i spilleliste**: Du kan inkludere hele mappen i en spilleliste. Du har også muligheten til å opprette en ny spilleliste, og mappens navn vil bli automatisk tildelt.
+- **Legg til i favoritter**: Bruk denne handlingen for å legge til mappen i listen over favoriettfiler for rask og praktisk tilgang.
 - **Aktiver offline-modus**: Ved å aktivere offline-modus for en valgt mappe, går applikasjonen utover enkel nedlasting. Den skanner kontinuerlig etter endringer, og hvis nye filer legges til i online-mappen, vil de automatisk bli lastet ned til appen.
-- **Laste ned**: Last ned alt innholdet i mappen til enheten for offline-tilgang.
+- **Last ned**: Last ned alt innholdet i mappen til enheten for offline-tilgang.
 - **Gi nytt navn**: Gi nytt navn til mappen direkte på fjernlagringen.
 - **Flytt**: Flytt mappen til et annet sted i skylagringen.
-- **Slette**: Vær forsiktig med denne handlingen da den permanent fjerner mappen og innholdet fra skylagringen. Denne handlingen kan ikke angres.
+- **Slett**: Vær forsiktig med denne handlingen da den permanent fjerner mappen og innholdet fra skylagringen. Denne handlingen kan ikke angres.
 
 
 ## Hurtig tilgang
 
 Seksjonen Hurtig tilgang er plassert øverst på skjermen. Den gir deg rask tilgang til favoriett- og nylig åpnede filer fra tilkoblede skytjenester.
-Hver gang du åpner en fil eller mappe fra skyen, legges den til i listen "Nylig åpnet". For å slette denne listen, åpne "Nylige", trykk på "Flere handlinger"-knappen og velg "Slett liste." Du kan også merke dypt nestede mapper som Favoritter for å få rask tilgang til dem uten å grave gjennom katalogstrukturen.
+Hver gang du åpner en fil eller mappe fra skyen, legges den til i listen "Nylige". For å slette denne listen, åpne "Nylige", trykk på "Flere handlinger"-knappen og velg "Slett liste." Du kan også merke dypt nestede mapper som Favoritter for å få rask tilgang til dem uten å grave gjennom katalogstrukturen.
 
 ## Andre tjenester
 

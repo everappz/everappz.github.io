@@ -55,7 +55,7 @@ Esta es la novedad estrella para los aficionados al vídeo autoalojado. Evervide
 - **Jellyfin** — servidor multimedia **completamente gratuito y de código abierto** (un fork comunitario de Emby). Gestiona películas, series, música, libros y vídeos caseros. Sin cuentas, sin telemetría, sin suscripciones. La opción preferida para usuarios que quieren streaming autoalojado sin ataduras comerciales.
 - **Emby** — servidor multimedia **freemium**. El servidor básico es gratuito; **Emby Premiere** es una compra única o anual que desbloquea apps móviles, sincronización offline, Cinema Mode y más. Evervideo se conecta tanto a bibliotecas gratuitas como Premiere.
 
-Sea cual sea el servidor que ejecutes, Evervideo transmite toda tu biblioteca — películas, series, vídeos caseros y pistas de subtítulos incrustados — con el ecualizador de vídeo, soporte 360°, Picture-in-Picture, AirPlay y Chromecast.
+Sea cual sea el servidor que ejecutes, Evervideo transmite toda tu biblioteca — películas, series, vídeos caseros y pistas de subtítulos incrustados — con el ecualizador de vídeo, soporte 360°, Imagen dentro de imagen, AirPlay y Chromecast.
 
 ### Nuevos protocolos de red: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Ver vídeos en pantalla completa debería ser cómodo. Evervideo 1.7 introduce u
 
 ### Doble toque — Saltar adelante o atrás
 
-Da un doble toque en el **lado derecho** de la pantalla para **avanzar** un número configurable de segundos. Da un doble toque en el **lado izquierdo** para **retroceder**. Puedes cambiar el intervalo (por defecto: 10 segundos) en **Ajustes → Reproducción → Intervalo de salto del gesto** — elige cualquier valor entre 5 segundos (para búsqueda fina) y 60 segundos (para saltar intros).
+Da un doble toque en el **lado derecho** de la pantalla para **avanzar** un número configurable de segundos. Da un doble toque en el **lado izquierdo** para **retroceder**. Puedes cambiar los intervalos (por defecto: 10 segundos) en **Ajustes → Reproductor multimedia → Personalización**, en **Saltar tiempo hacia adelante** y **Saltar tiempo hacia atrás** — elige cualquier valor entre 5 segundos (para búsqueda fina) y 60 segundos (para saltar intros).
 
 Es el gesto que los usuarios de YouTube y Netflix reconocerán al instante, y ahora es nativo en Evervideo para cualquier vídeo de cualquier fuente.
 
@@ -184,7 +184,7 @@ En la reproducción de vídeo a pantalla completa, **da un doble toque en el lad
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo cambiar el intervalo de salto del doble toque?" closed="true" %}}
-Sí. Ve a **Ajustes → Reproducción → Intervalo de salto del gesto** y elige un valor entre 5 y 60 segundos. La mayoría de los usuarios lo mantiene en 10 o 15 segundos.
+Sí. Ve a **Ajustes → Reproductor multimedia → Personalización** y ajusta **Saltar tiempo hacia adelante** y **Saltar tiempo hacia atrás** a un valor entre 5 y 60 segundos. La mayoría de los usuarios lo mantiene en 10 o 15 segundos.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es Wi-Fi Drive en Evervideo?" closed="true" %}}

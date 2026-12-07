@@ -32,7 +32,7 @@ Felhőtárolási szolgáltatás csatlakoztatásához:
 
 - Lépjen a **Kapcsolatok** menüpontra
 
-- Érintse meg a **Csatlakozás felhőtárolóhoz** lehetőséget
+- Érintse meg a **Felhőtárhely csatlakoztatása** lehetőséget
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Csatlakozás felhőtárolóhoz" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -44,7 +44,7 @@ Felhőtárolási szolgáltatás csatlakoztatásához:
 {{< ls-card title="" subtitle="Csatlakozás felhőtárolóhoz" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
 {{< /cards >}}
 
-- A csatlakozás után a felhőtárolója megjelenik az alkalmazás **Felhőtároló** részében.
+- A csatlakozás után a felhőtárolója megjelenik az alkalmazás **Felhőtárhely** részében.
 
 - Érintse meg a csatlakoztatott felhőtárolót a mappa tartalmának böngészéséhez és betöltéséhez.
   
@@ -58,7 +58,7 @@ Szerkesztheti az eszközén közvetlenül tárolt fájlok hangcímkéit anélkü
 
 ### iOS
 
-- **Lépjen a „Helyi fájlok" részhez**, majd görgessen le a **„Fájlok ezen az eszközön"** elemhez
+- **Lépjen a „Helyi fájlok" részhez**, majd görgessen le az **„Az eszközön található fájlok"** elemhez
 
 - Érintse meg a **„Mappa csatlakoztatása"** lehetőséget.
 
@@ -68,7 +68,7 @@ Szerkesztheti az eszközén közvetlenül tárolt fájlok hangcímkéit anélkü
 
 ### macOS
 
-- Görgessen le a **Fájlok ezen az eszközön** elemhez az oldalsáv menüben
+- Görgessen le az **Az eszközön található fájlok** elemhez az oldalsáv menüben
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Eszközmappák" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/device-folders.webp" >}}
@@ -85,7 +85,7 @@ Szerkesztheti az eszközén közvetlenül tárolt fájlok hangcímkéit anélkü
 
 ## Címkeszerkesztő
 
-A **Címkeszerkesztő** az Evertag alkalmazás fő képernyője, ahol megtekintheti és szerkesztheti a hangfájlok metaadatait. Nyissa meg ezt a képernyőt egy fájlra koppintva a **Helyi fájlok** részből vagy bármely csatlakoztatott **felhőtároló** fiókból.
+A **Címkeszerkesztő** az Evertag alkalmazás fő képernyője, ahol megtekintheti és szerkesztheti a hangfájlok metaadatait. Nyissa meg ezt a képernyőt egy fájlra koppintva a **Helyi fájlok** részből vagy bármely csatlakoztatott **Felhőtárhely** fiókból.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evertag címkeszerkesztő képernyő" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/cloud-storage-audio-file-tag-editor.webp" >}}
@@ -98,9 +98,9 @@ Az Evertag két szerkesztési módot kínál:
 - **Egyfájlos mód**  
   - Navigáljon a fájlok között balra vagy jobbra húzással a borítókaruszelen.  
 
-- **Kötegelt mód**  
+- **Tömeges mód**  
   - Szerkesszen több fájlt egyszerre és alkalmazzon megosztott metaadatokat.  
-  - Az aktiváláshoz görgessen le és érintse meg a **Több fájl egyidejű szerkesztése** lehetőséget.
+  - Az aktiváláshoz görgessen le és érintse meg a **Fájlok egyidejű szerkesztése** lehetőséget.
 
 ## Egyfájlos mód
 
@@ -118,7 +118,7 @@ Kétféleképpen léphet be a kötegelt szerkesztésbe:
 
 1. **A Fájlkezelőből**  
    - Érintse meg a **További műveletek** (•••) gombot a jobb felső sarokban.  
-   - Érintse meg a **Kiválasztás** gombot, válasszon több fájlt, majd érintse meg a **Hangcímkék szerkesztése** lehetőséget.
+   - Érintse meg a **Kiválasztás** gombot, válasszon több fájlt, majd érintse meg az **Audiocímkék szerkesztése** lehetőséget.
 
 2. **A Címkeszerkesztőből**  
    - Nyisson meg bármely fájlt, görgessen le és érintse meg a **Fájlok egyidejű szerkesztése** lehetőséget az azonos mappából származó összes fájl betöltéséhez.
@@ -129,16 +129,16 @@ A szerkesztés után érintse meg a **Mentés** gombot a változtatások alkalma
 
 Így adhat hozzá vagy frissíthet **szinkronizálatlan dalszövegeket** a hangfájljaiba az Evertag alkalmazással.
 
-### Érintse meg a „Szinkronizálatlan dalszövegek" szövegmezőt
+### Érintse meg a „Dalszövegek" szövegmezőt
 
-A **Kiterjesztett címkék** módban görgessen le és érintse meg a **Szinkronizálatlan dalszövegek** szövegmezőt.
+A **Kiterjesztett címkék** módban görgessen le és érintse meg a **Dalszövegek** szövegmezőt.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Szinkronizálatlan dalszövegek szövegmező" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Dalszövegek szövegmező" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Az **ID3 címkéket** támogató hangfájlok (mint `.mp3` vagy `.wav`) lehetővé teszik dalszövegek hozzáadását több nyelven. Ha ID3 címkézett fájlt szerkeszt, az Evertag teljes többnyelvű támogatást engedélyez.  
-> Más formátumokhoz (pl. FLAC, M4A) csak egyetlen dalszöveg-bejegyzés támogatott. A **Szinkronizálatlan dalszövegek** mező megérintése után hozzáadhatja vagy szerkesztheti a dalszöveg tartalmát.
+> Más formátumokhoz (pl. FLAC, M4A) csak egyetlen dalszöveg-bejegyzés támogatott. A **Dalszövegek** mező megérintése után hozzáadhatja vagy szerkesztheti a dalszöveg tartalmát.
 
 ### Új oldal hozzáadása (csak ID3 címkék)
 

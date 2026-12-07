@@ -24,10 +24,10 @@ authors:
 
 Tidak perlu lagi menyegarkan perpustakaan secara manual. Mesin sinkronisasi baru secara otomatis memindai folder cloud yang dipilih dan memperbarui perpustakaan musik Anda secara real time.
 
-- Aktifkan melalui: **Settings → Music Library → Automatic Sync**
-- Pilih folder melalui **Sync Folder → Change Settings**
-- Pilih mode sinkronisasi: hanya Wi-Fi atau Wi-Fi + Seluler
-- Aktifkan **Background Sync** untuk pembaruan otomatis saat pemutar aktif (meningkatkan penggunaan baterai)
+- Aktifkan melalui: **Pengaturan → Perpustakaan → Pemindaian penyimpanan cloud**
+- Pilih folder melalui **Folder cloud → Pilih...**
+- Pilih jenis jaringan: Wi-Fi atau Wi-Fi & Data Seluler
+- Aktifkan **Pemindaian latar belakang** untuk pembaruan otomatis saat pemutar aktif (meningkatkan penggunaan baterai)
 
 Koleksi musik cloud Anda tetap terkini tanpa intervensi manual.
 
@@ -52,7 +52,7 @@ Putar musik langsung dari kartu SD atau microSD yang terhubung ke iPhone atau iP
 - Gunakan **Lightning to SD Card Camera Reader Adapter**
 - Masukkan kartu dan hubungkan ke perangkat Anda
 - Buka Flacbox -- secara otomatis mengenali kartu
-- Jelajahi dan putar file melalui bagian **Services → PowerDrive**
+- Jelajahi dan putar file melalui bagian **Layanan → PowerDrive**
 
 Ini ideal untuk memperluas perpustakaan musik Anda tanpa menggunakan penyimpanan perangkat.
 
@@ -77,7 +77,7 @@ Ya. Hubungkan kartu SD atau microSD menggunakan Lightning to SD Card Camera Read
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Flacbox disinkronkan dengan penyimpanan cloud secara otomatis?" closed="true" %}}
-Ya. Mulai versi 1.6, Flacbox dapat secara otomatis menyinkronkan perpustakaan musik Anda dari folder cloud. Aktifkan Sinkronisasi Otomatis di Pengaturan dan pilih folder yang ingin Anda pantau.
+Ya. Mulai versi 1.6, Flacbox dapat secara otomatis menyinkronkan perpustakaan musik Anda dari folder cloud. Aktifkan Pemindaian penyimpanan cloud di Pengaturan → Perpustakaan dan pilih folder yang ingin Anda pantau.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah equalizer Flacbox dapat disesuaikan?" closed="true" %}}

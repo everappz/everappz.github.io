@@ -107,20 +107,20 @@ Teraz sa vráťte do aplikácie Spotify. Ťuknite na **Vaša knižnica > Lokáln
 Teraz, keď sú vaše súbory skopírované do lokálneho priečinka Spotify, možno budete chcieť vyčistiť ich metadáta a pridať správne obaly albumov. Na to použite aplikáciu **Evertag** — dostupnú na iPhone, iPad a Mac.
 
 S Evertag môžete spravovať audio metadáta pre:
-- **Lokálne súbory** (uložené na vašom zariadení)
+- **Miestne súbory** (uložené na vašom zariadení)
 - **Cloudové súbory** (uložené na Google Drive, Dropbox atď.)
 
 ### Pripojte lokálny priečinok
 Metadáta môžete upravovať priamo z priečinkov bez importu súborov.
 
 #### iOS
-- Prejdite na **Lokálne súbory > Súbory na tomto zariadení**
+- Prejdite na **Miestne súbory > Súbory v tomto zariadení**
 - Ťuknite na **Pripojiť priečinok**
 - Vo výbere súborov zvoľte **priečinok Spotify** a ťuknite na **Otvoriť**
 - Po pridaní ťuknite na priečinok, aby ste zobrazili jeho obsah
 
 #### macOS / iPadOS
-- Prejdite na **Súbory na tomto zariadení** v bočnom paneli
+- Prejdite na **Súbory v tomto zariadení** v bočnom paneli
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Zobrazenie všetkých priečinkov zariadenia v Evertag" image="/docs/howto/how-to-change-album-covers-for-local-tracks-on-spotify-step-by-step-guide-mobile-desktop/evertag-all-device-folders.webp" >}}
 {{< /cards >}}
@@ -154,12 +154,12 @@ Evertag podporuje dva režimy úprav:
   - Prejdite doľava alebo doprava v karuseli obalov
   - Upravte základné tagy ako Názov, Interpret, Album, Žáner, Rok atď.
 
-- **Dávkový režim**
+- **Hromadný režim**
   - Vyberte a upravte viacero súborov naraz
-  - Ťuknite na **Upraviť niekoľko súborov súčasne** v spodnej časti obrazovky
+  - Ťuknite na **Upraviť súbory súčasne** v spodnej časti obrazovky
 
 ## Režim jedného súboru: rozšírené tagy
-Na zobrazenie **viac ako 120 ďalších tagov** prejdite na koniec obrazovky editora tagov a ťuknite na **Zobraziť rozšírené tagy**.
+Na zobrazenie **viac ako 120 ďalších tagov** prejdite na koniec obrazovky editora tagov a ťuknite na **Zobraziť rozšírené značky**.
 
 Tagy zahŕňajú:
 - Tagy MusicBrainz
@@ -172,7 +172,7 @@ Tagy zahŕňajú:
 Dávkový režim môžete spustiť z:
 
 1. **Správcu súborov**
-   - Ťuknite na **Ďalšie akcie (•••)** > **Vybrať súbory** > **Upraviť audio tagy**
+   - Ťuknite na **Viac akcií (•••)** > **Vybrať súbory** > **Upraviť audio značky**
 
 2. **Editora tagov**
    - Ťuknite na súbor > prejdite nadol > ťuknite na **Upraviť súbory súčasne**
@@ -243,7 +243,7 @@ Vynútene zatvorte aplikáciu Spotify a znovu ju otvorte. Spotify ukladá metad�
 {{% /ls-details %}}
 
 {{% ls-details title="Môžem upravovať tagy pre viacero súborov naraz?" closed="true" %}}
-Áno. Evertag podporuje dávkové úpravy. Vyberte viacero súborov a ťuknite na «Upraviť niekoľko súborov súčasne» na aktualizáciu tagov a obalov pre všetky vybrané skladby naraz.
+Áno. Evertag podporuje dávkové úpravy. Vyberte viacero súborov a ťuknite na «Upraviť súbory súčasne» na aktualizáciu tagov a obalov pre všetky vybrané skladby naraz.
 {{% /ls-details %}}
 
 {{% ls-details title="Musím kopírovať súbory do priečinka Spotify?" closed="true" %}}

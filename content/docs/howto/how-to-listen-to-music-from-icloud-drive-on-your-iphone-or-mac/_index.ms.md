@@ -85,7 +85,7 @@ Sekarang anda telah memasang aplikasi yang diperlukan, ikuti langkah-langkah ini
 **Untuk iOS:**
 
 1. Buka aplikasi dan navigasi ke tab "Sambungan".
-2. Ketuk pada "Sambungkan perkhidmatan awan."
+2. Ketuk pada "Sambungkan storan awan."
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="sambungkan perkhidmatan awan" width="400" >}}
 
@@ -101,7 +101,7 @@ Sekarang anda telah memasang aplikasi yang diperlukan, ikuti langkah-langkah ini
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="pilih fail dalam folder iCloud Drive" width="400"  >}}
 
-6. Setelah anda memilih folder, ia akan muncul dalam bahagian "Perkhidmatan Awan".
+6. Setelah anda memilih folder, ia akan muncul dalam bahagian "Storan awan".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="folder iCloud Drive yang disambungkan dalam skrin sambungan" width="400"  >}}
 
@@ -116,7 +116,7 @@ Sekarang anda telah memasang aplikasi yang diperlukan, ikuti langkah-langkah ini
 **Untuk MacOS:**
 
 1. Lancarkan aplikasi dan klik pada "Semua Sambungan" di bar sisi kiri.
-2. Pilih "Sambungkan perkhidmatan awan" untuk mula menambah perkhidmatan awan.
+2. Pilih "Sambungkan storan awan" untuk mula menambah storan awan.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="item menu semua sambungan pada skrin Mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Sekarang anda telah memasang aplikasi yang diperlukan, ikuti langkah-langkah ini
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="pilih fail dalam folder iCloud Drive" width="600"  >}}
 
-7. Folder yang dipilih kini akan muncul dalam skrin "Semua Sambungan" di bawah bahagian "Perkhidmatan Awan".
+7. Folder yang dipilih kini akan muncul dalam skrin "Semua Sambungan" di bawah bahagian "Storan awan".
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="skrin semua sambungan dengan folder iCloud Drive yang disambungkan" width="600"  >}}
 
@@ -152,11 +152,11 @@ Dengan mengikuti langkah-langkah ini, anda akan dapat menikmati muzik anda terus
 
 ## Tambah lagu dari iCloud Drive ke Perpustakaan Muzik
 
-Anda juga boleh menambah lagu dari iCloud Drive anda ke "Perpustakaan Muzik" dan semua trek akan dikumpulkan mengikut Artis, Album, Genre, dan Komposer selepas aplikasi selesai membaca metadata trek.
+Anda juga boleh menambah lagu dari iCloud Drive anda ke "Perpustakaan" dan semua trek akan dikumpulkan mengikut Artis, Album, Genre, dan Komposer selepas aplikasi selesai membaca metadata trek.
 
-1. Untuk menambah muzik ke "Perpustakaan Muzik" anda, pilih item menu "Semua Perpustakaan Muzik" pada bar sisi kiri.
-2. Ketuk tiga titik pada sudut kanan atas skrin "Perpustakaan Muzik".
-3. Pilih item menu "+ Tambah muzik" untuk membuka pemilih fail.
+1. Untuk menambah muzik ke "Perpustakaan" anda, pilih item menu "Seluruh perpustakaan" pada bar sisi kiri.
+2. Ketuk tiga titik pada sudut kanan atas skrin "Perpustakaan".
+3. Pilih item menu "+ Tambah fail" untuk membuka pemilih fail.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="tambah muzik ke perpustakaan" caption="Tambah muzik ke perpustakaan" width="600" >}}
 
@@ -187,15 +187,15 @@ Anda juga boleh menambah fail iCloud ke senarai main dan menukar susunan lagu.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="senarai main dengan lagu iCloud Drive yang ditambah" caption="Senarai main dengan lagu iCloud Drive yang ditambah" width="600" >}}
 
-Jika anda telah mengaktifkan pilihan "Simpan keadaan pemain audio" dalam Tetapan aplikasi - kedudukan main balik akan disimpan untuk semua folder/album/senarai main anda antara pelancaran aplikasi. Untuk memulihkan kedudukan main balik, buka senarai main dan ketuk butang "Teruskan main balik".
+Jika anda telah mengaktifkan pilihan "Simpan baris gilir main balik" dalam Tetapan aplikasi - kedudukan main balik akan disimpan untuk semua folder/album/senarai main anda antara pelancaran aplikasi. Untuk memulihkan kedudukan main balik, buka senarai main dan ketuk butang "Teruskan main balik".
 
 "Main semua" - mulakan barisan gilir pemain audio baharu dan lagu akan dimainkan satu demi satu dari lagu pertama (jika mod rawak dilumpuhkan).
 
-"Rawak semua" - mulakan barisan gilir pemain audio baharu dan rawakkan semua lagu dari senarai main ini sebelum memulakan main balik.
+"Main semua secara rawak" - mulakan barisan gilir pemain audio baharu dan rawakkan semua lagu dari senarai main ini sebelum memulakan main balik.
 
 ## Memperbaiki masalah penstriman
 
-Kadang-kadang, anda mungkin menghadapi masalah semasa menstrim muzik dari folder iCloud anda. Dalam kes ini, kami mengesyorkan mengaktifkan cache pemain audio. Ciri ini akan memuat turun lagu seterusnya terlebih dahulu semasa lagu semasa dimainkan, memastikan peralihan lancar tanpa gangguan. Untuk mengaktifkan cache pemain audio, pergi ke Tetapan -> Pemain Audio -> Cache Pemain Audio -> Aktifkan. Anda juga boleh menetapkan saiz cache supaya trek lama dipadam, mengekalkan cache dalam had pada peranti anda.
+Kadang-kadang, anda mungkin menghadapi masalah semasa menstrim muzik dari folder iCloud anda. Dalam kes ini, kami mengesyorkan mengaktifkan cache pemain audio. Ciri ini akan memuat turun lagu seterusnya terlebih dahulu semasa lagu semasa dimainkan, memastikan peralihan lancar tanpa gangguan. Untuk mengaktifkan cache pemain audio, pergi ke Tetapan -> Pemain audio -> Cache main balik dan hidupkan Cache main balik. Anda juga boleh menetapkan saiz cache supaya trek lama dipadam, mengekalkan cache dalam had pada peranti anda.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="aktifkan cache pemain audio dalam tetapan" caption="Aktifkan cache pemain audio dalam tetapan" width="600" >}}
 

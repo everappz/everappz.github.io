@@ -110,7 +110,7 @@ Innumerevoli piccoli miglioramenti basati sulle recensioni dell'App Store e sull
 
 Flacbox 7.4 è costruito attorno a due idee:
 
-1. **La tua musica hi-res, ovunque la tenga.** Sia che la tua libreria lossless risieda su iCloud Drive, su un cloud orientato alla privacy come Proton Drive o Internxt, su un server multimediale come Plex o Jellyfin, su un NAS a casa o su un Raspberry Pi con Navidrome — Flacbox ora si connette nativamente ad essa, con la stessa esperienza di riproduzione bit-perfect ovunque.
+1. **La tua musica hi-res, ovunque tu la tenga.** Sia che la tua libreria lossless risieda su iCloud Drive, su un cloud orientato alla privacy come Proton Drive o Internxt, su un server multimediale come Plex o Jellyfin, su un NAS a casa o su un Raspberry Pi con Navidrome — Flacbox ora si connette nativamente ad essa, con la stessa esperienza di riproduzione bit-perfect ovunque.
 2. **Migliore in auto.** CarPlay è lo schermo che molti ascoltatori vedono di più, e l'esperienza ricostruita lo riflette — più veloce, più sicura e costruita attorno al modo in cui i veri guidatori raggiungono la loro musica.
 
 ## Ottieni Flacbox 7.4

@@ -16,7 +16,7 @@ readingTime: 8
 ---
 
 
-La **Libreria Media** è il cuore di Evervideo. Raccoglie ogni file video e musicale a cui puoi accedere — da servizi cloud connessi, condivisioni NAS, file scaricati, la tua **libreria Photos** e la **libreria Music** — in un unico hub ricercabile. Puoi sfogliare per Album, Generi, Playlist, Recenti, Preferiti, Tutti i Video e Video Non Riprodotti, e Evervideo tiene traccia automaticamente del **progresso di visione** così puoi riprendere qualsiasi titolo esattamente dove hai lasciato.
+La **Libreria** è il cuore di Evervideo. Raccoglie ogni file video e musicale a cui puoi accedere — da servizi cloud connessi, condivisioni NAS, file scaricati, la tua **Libreria foto** e la **libreria Music** — in un unico hub ricercabile. Puoi sfogliare per Album, Generi, Playlist, Recenti, Preferiti, Tutti i Video e Video Non Riprodotti, e Evervideo tiene traccia automaticamente del **progresso di visione** così puoi riprendere qualsiasi titolo esattamente dove hai lasciato.
 
 Hai due modi per aggiungere media alla tua libreria: **aggiunta manuale** (scegli esattamente cosa viene aggiunto) o **sincronizzazione automatica** (Evervideo scansiona le cartelle cloud designate e aggiunge automaticamente nuovi file man mano che compaiono).
 
@@ -26,13 +26,13 @@ Hai due modi per aggiungere media alla tua libreria: **aggiunta manuale** (scegl
 
 ## Aggiunta Manuale
 
-Per aggiungere manualmente video e musica, tocca l'icona **Aggiungi Media** nell'angolo in alto a sinistra e seleziona cartelle o file da un servizio di archiviazione cloud connesso, una condivisione NAS, un server multimediale, o file sul tuo dispositivo. Quando aggiungi file alla libreria, vengono creati solo **collegamenti** a essi — il contenuto effettivo rimane nella posizione originale per risparmiare prezioso spazio su disco. Se vuoi rendere i media disponibili offline, usa l'azione **Scarica** dal menu opzioni o abilita la **Modalità Offline** per cartelle, album, generi o playlist.
+Per aggiungere manualmente video e musica, tocca l'icona **Aggiungere file multimediali** nell'angolo in alto a sinistra e seleziona cartelle o file da un servizio di archiviazione cloud connesso, una condivisione NAS, un server multimediale, o file sul tuo dispositivo. Quando aggiungi file alla libreria, vengono creati solo **collegamenti** a essi — il contenuto effettivo rimane nella posizione originale per risparmiare prezioso spazio su disco. Se vuoi rendere i media disponibili offline, usa l'azione **Scarica** dal menu opzioni o abilita la **Modalità Offline** per cartelle, album, generi o playlist.
 
 Su Mac, puoi anche trascinare e rilasciare file nella finestra della libreria.
 
 ## Continua Riproduzione
 
-Ripristina lo stato del lettore dall'ultima posizione salvata se **Salva Stato Lettore** è abilitato in Impostazioni → Lettore → Generale. Una volta abilitato, un pulsante **Continua Riproduzione** appare in cima a ogni schermata di cartella, album, genere e playlist — toccalo per tornare direttamente al video e alla posizione esatta in cui ti sei fermato.
+Ripristina la coda di riproduzione dall'ultima posizione salvata se **Salvare la coda di riproduzione** è abilitato in Impostazioni → Lettore multimediale → Generale. Una volta abilitato, un pulsante **Continuare la riproduzione** appare in cima a ogni schermata di cartella, album, genere e playlist — toccalo per tornare direttamente al video e alla posizione esatta in cui ti sei fermato.
 
 Evervideo tiene anche traccia del progresso di riproduzione per file in modo che anche quando non hai usato Continua Riproduzione, ogni video in un elenco mostra una piccola barra di avanzamento che indica quanto hai già guardato. Questo rende le lunghe serie TV, le serie di lezioni e le raccolte di tutorial particolarmente facili da gestire.
 
@@ -40,7 +40,7 @@ Evervideo tiene anche traccia del progresso di riproduzione per file in modo che
 
 Tutti i video nella tua libreria sono raggruppati in modo ponderato per tipo di sorgente. Puoi filtrare i video per posizione usando il pulsante **Altre Azioni** nell'angolo in alto a destra e selezionando **Filtro**.
 
-### Video Online
+### File online
 
 Questa sezione mostra video dai tuoi servizi di archiviazione cloud connessi, condivisioni NAS e server multimediali (Plex / Jellyfin / Emby / Subsonic / Navidrome). I video qui vengono trasmessi su richiesta; nulla occupa spazio di archiviazione locale finché non li scarichi esplicitamente o abiliti la modalità offline per la cartella contenente.
 
@@ -52,7 +52,7 @@ Qui puoi trovare video disponibili per la riproduzione offline, provenienti dai 
 
 Questa categoria include video importati nell'applicazione dal tuo dispositivo, aggiunti tramite la finestra di dialogo di sistema **Apri File…**. I file originali rimangono nella loro posizione originale; Evervideo conserva solo un collegamento ad essi.
 
-### Libreria Photos
+### Libreria foto
 
 Evervideo può sfogliare e riprodurre ogni video memorizzato nella tua libreria iOS Photos — tutte le registrazioni della fotocamera, le registrazioni dello schermo, i clip scaricati e i file video ricevuti tramite AirDrop. La libreria è divisa in sezioni comode:
 
@@ -63,11 +63,11 @@ Evervideo può sfogliare e riprodurre ogni video memorizzato nella tua libreria 
 - **Registrazioni dello Schermo** — solo Registrazioni dello Schermo iOS.
 - **Album** — video raggruppati per i tuoi Album Foto (inclusi album condivisi iCloud e Album Intelligenti).
 
-Questo significa che non devi copiare nulla da Photos per guardarlo in Evervideo con sottotitoli, Picture-in-Picture, l'equalizzatore o Chromecast.
+Questo significa che non devi copiare nulla da Photos per guardarlo in Evervideo con sottotitoli, Picture in Picture, l'equalizzatore o Chromecast.
 
-### Libreria Music iOS
+### Libreria iTunes
 
-Evervideo legge anche video dalla libreria dell'app Music (qualsiasi cosa tu abbia acquistato da iTunes, rippato dai tuoi DVD, o aggiunto tramite i download offline di Apple Music dove applicabile). Puoi sfogliare per Album, Generi e Playlist — senza copiare o transcodificare.
+Evervideo legge anche video dalla libreria dell'app Music (qualsiasi cosa tu abbia acquistato da iTunes, rippato dai tuoi DVD, o aggiunto tramite i download offline di Apple Music dove applicabile). Puoi sfogliare per Tutti gli audio, Tutti i video, Video brevi / medi / lunghi, Film, Programmi TV, Podcast video, Video musicali, Video educativi, Video domestici, Album, Generi e Playlist — senza copiare o transcodificare.
 
 ## Categorie
 
@@ -85,11 +85,11 @@ Queste categorie ti aiutano a organizzare i tuoi video per metadati. Quando aggi
 - **Recenti** — video che hai riprodotto di recente.
 - **Preferiti** — video che hai contrassegnato come preferiti.
 
-Se non vedi tutti i tuoi titoli, assicurati che l'app abbia scansionato ogni file. Puoi controllare il progresso della scansione in Impostazioni → Libreria Media → Lettura Metadati → Numero di File Elaborati.
+Se non vedi tutti i tuoi titoli, assicurati che l'app abbia scansionato ogni file. Puoi controllare il progresso della scansione in Impostazioni → Libreria → Scansione dei metadati → File elaborati nella libreria.
 
 ## Recenti
 
-Questa sezione mostra tutti i video riprodotti di recente con la loro ultima posizione di riproduzione, così puoi riprenderne uno con un solo tocco. Puoi cambiare quante voci mantiene l'elenco in Impostazioni → Libreria Media → Recenti → Cambia Dimensione Elenco, ed esportare l'elenco in M3U / CSV / TXT per fare il backup della tua cronologia di visione.
+Questa sezione mostra tutti i video riprodotti di recente con la loro ultima posizione di riproduzione, così puoi riprenderne uno con un solo tocco. Puoi cambiare quante voci mantiene l'elenco in Impostazioni → Libreria → Recenti → Numero di elementi nella lista, ed esportare l'elenco in M3U / CSV / TXT per fare il backup della tua cronologia di visione.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Recenti — Video Guardati di Recente" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -125,29 +125,28 @@ Ogni video nella tua libreria ha un menu di altre azioni, accessibile toccando i
 
 ### Per Video Individuali
 
-- **Riproduci Dopo** — aggiunge il video in cima alla coda del lettore.
-- **Riproduci Più Tardi** — aggiunge il video in fondo alla coda del lettore.
-- **Aggiungi a una Playlist** — aggiunge il video a una playlist.
-- **Aggiungi ai Preferiti** — contrassegna il video come preferito.
-- **Scarica** — salva il video nei file locali per la riproduzione offline.
-- **Modifica Tag** — apre l'editor di tag integrato per correggere i metadati mancanti.
-- **Mostra in Cartella** — rivela la cartella dove è memorizzato il file video.
+- **Riprodurre dopo** — aggiunge il video in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge il video in fondo alla coda del lettore.
+- **Aggiungere alla playlist** — aggiunge il video a una playlist.
+- **Aggiungere ai preferiti** — contrassegna il video come preferito.
+- **Scaricare** — salva il video nei file locali per la riproduzione offline.
+- **Mostrare nella cartella** — rivela la cartella dove è memorizzato il file video.
 - **Mostra in Finder** — per i file importati dal Mac, rivela la cartella nel macOS Finder.
-- **Apri in** — esporta il file video in un'altra app.
-- **Elimina dal Servizio Cloud** — rimuove il file sia dalla libreria media che dall'archiviazione cloud. **Questa azione è irreversibile.**
-- **Elimina dalla Libreria Media** — elimina il video dalla libreria, ma il file rimane nell'archiviazione. Se la sincronizzazione automatica è abilitata e il file esiste sull'archiviazione remota, riapparirà dopo una sincronizzazione.
+- **Aprire in** — esporta il file video in un'altra app.
+- **Eliminare dallo spazio di archiviazione cloud** — rimuove il file sia dalla libreria che dall'archiviazione cloud. **Questa azione è irreversibile.**
+- **Eliminare dalla libreria** — elimina il video dalla libreria, ma il file rimane nell'archiviazione. Se la sincronizzazione automatica è abilitata e il file esiste sull'archiviazione remota, riapparirà dopo una sincronizzazione.
 
 ### Per Raccolte (Album, Generi, Playlist)
 
-- **Riproduci Tutto** — sostituisce la coda del lettore con i video della raccolta selezionata.
-- **Riproduci Dopo** — aggiunge i video in cima alla coda del lettore.
-- **Riproduci Più Tardi** — li aggiunge in fondo alla coda.
-- **Aggiungi a una Playlist** — li aggiunge a una playlist, con l'opzione di crearne una nuova.
-- **Abilita Modalità Offline** — scarica i video dalla raccolta nei file locali. I nuovi elementi aggiunti sul server vengono scaricati automaticamente.
-- **Modifica Immagine** — cambia l'immagine di copertina per la raccolta.
-- **Aggiungi all'Archivio** — comprime l'intera raccolta in un singolo ZIP (Premium).
-- **Esporta Lista Brani** — esporta la raccolta in M3U, CSV o TXT.
-- **Elimina dalla Libreria Media** — rimuove la raccolta dalla libreria ma non elimina i file sorgente.
+- **Riprodurre tutto** — sostituisce la coda del lettore con i video della raccolta selezionata.
+- **Riprodurre dopo** — aggiunge i video in cima alla coda del lettore.
+- **Riprodurre più tardi** — li aggiunge in fondo alla coda.
+- **Aggiungere alla playlist** — li aggiunge a una playlist, con l'opzione di crearne una nuova.
+- **Abilitare la modalità offline** — scarica i video dalla raccolta nei file locali. I nuovi elementi aggiunti sul server vengono scaricati automaticamente.
+- **Modificare immagine** — cambia l'immagine di copertina per la raccolta.
+- **Aggiungere all'archivio** — comprime l'intera raccolta in un singolo ZIP (Premium).
+- **Esportare elenco** — esporta la raccolta in M3U, CSV o TXT.
+- **Eliminare dalla libreria** — rimuove la raccolta dalla libreria ma non elimina i file sorgente.
 
 ## Modalità di Selezione
 
@@ -157,6 +156,6 @@ Puoi attivare la modalità di selezione usando il pulsante **Altre Azioni** nell
 
 Tocca Altre Azioni → Impostazioni per configurare le preferenze della tua libreria media — inclusa la velocità di lettura dei metadati, le cartelle di sincronizzazione online e offline, lo stile di presentazione della libreria, la qualità e la ricerca delle copertine album, il comportamento dei duplicati nelle playlist, la dimensione dell'elenco recenti e la modifica simultanea dei preferiti. Consulta la [guida Impostazioni](/docs/guide/evervideo/evervideo-guide-settings/) per la descrizione completa.
 
-## Elimina Libreria Media
+## Eliminare la libreria
 
-In Impostazioni → Libreria Media → Elimina Libreria, puoi cancellare il database della libreria media. I tuoi file video nell'archiviazione rimangono intatti.
+In Impostazioni → Libreria → Eliminare la libreria, puoi cancellare il database della libreria. I tuoi file video nell'archiviazione rimangono intatti.

@@ -21,7 +21,7 @@ authors:
 Un nouveau **style de pochette d'album plein écran** offre un écran de lecture propre et sans distraction. Seuls les contrôles essentiels sont visibles, laissant la pochette au premier plan.
 
 > Activer sous :  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `Paramètres > Lecteur audio > Personnalisation > Style de l'écran du lecteur audio`
 
 ## Prise en charge d'Aliyun Drive (阿里云盘)
 
@@ -43,14 +43,14 @@ Parcourez votre bibliothèque avec de nouveaux styles visuels pour les pochettes
 - CoverFlow
 
 > Ajuster sous :  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `Paramètres > Lecteur audio > Personnalisation > Style de défilement des couvertures d'album`
 
 ## Cellules de liste compactes pour petits écrans
 
 Contrôlez la disposition des cellules de liste avec le **mode compact**, un espacement réduit et des **icônes plus petites**. Cela permet de maximiser le contenu visible sur les appareils plus petits.
 
 > Personnaliser sous :  
-> `Settings > Personalization > List Cells Style`
+> `Paramètres > Personnalisation > Apparence des éléments dans la liste`
 
 ## Gestion de fichiers par glisser-déposer
 
@@ -65,7 +65,7 @@ Les illustrations des albums se chargent désormais plus efficacement dans :
 - Les fichiers cloud avec illustrations intégrées
 
 > Activer la prise en charge des pochettes intégrées pour les fichiers cloud sous :  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `Paramètres > Bibliothèque > Couvertures d'album > Charger les couvertures d'album pour les fichiers en ligne`
 
 ## Correction des pochettes de la bibliothèque iTunes
 
@@ -86,7 +86,7 @@ Oui. Si vous avez un compte Aliyun Drive, vous pouvez le connecter à Evermusic 
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je personnaliser le style de défilement des pochettes d'album ?" closed="true" %}}
-Oui. Allez dans Settings > Audio Player > Personalization > Album Covers Scrolling Style et choisissez parmi six options : MacDoc, Linear, Rotary, Inverted Rotary, Cylinder ou CoverFlow.
+Oui. Allez dans Paramètres > Lecteur audio > Personnalisation > Style de défilement des couvertures d'album et choisissez un style tel que Mac Dock, Linear, Rotary, Inverted Rotary, Cylinder ou Cover Flow.
 {{% /ls-details %}}
 
 {{% ls-details title="L'écran de lecteur minimaliste fonctionne-t-il avec tous les appareils ?" closed="true" %}}

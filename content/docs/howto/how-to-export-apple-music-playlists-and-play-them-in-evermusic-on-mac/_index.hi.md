@@ -76,7 +76,7 @@ Mac App Store से कोई एक ऐप डाउनलोड करें:
   {{< ls-card title="" subtitle="Evermusic में प्लेलिस्ट खोलें" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-**जोड़ें** बटन पर टैप करें और **प्लेलिस्ट इम्पोर्ट करें** चुनें।
+**जोड़ें** बटन पर टैप करें और **प्लेलिस्ट आयात करें** चुनें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusic में प्लेलिस्ट इम्पोर्ट करें" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,14 +134,14 @@ Evermusic और Flacbox उन्नत प्लेलिस्ट प्र�
 उनमें से एक है प्लेलिस्ट को **ZIP फाइल** में आर्काइव करने की क्षमता, जिसमें प्लेलिस्ट फाइल और सभी ट्रैक शामिल होते हैं।  
 यह किसी अन्य डिवाइस पर प्लेलिस्ट ट्रांसफर करना तेज़ और विश्वसनीय बनाता है।
 
-बस प्लेलिस्ट मेनू से **अधिक क्रियाएं → आर्काइव में जोड़ें** चुनें।
+बस प्लेलिस्ट मेनू से **अधिक क्रियाएँ → आर्काइव में जोड़ें** चुनें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="प्लेलिस्ट के लिए अधिक क्रियाएं खोलें" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
 **आर्काइव में जोड़ें** चुनने के बाद, ऐप प्लेलिस्ट प्रोसेस करने के दौरान कुछ क्षण प्रतीक्षा करें।  
-आर्काइविंग पूरी होने के बाद, आपको एक **सफलता अलर्ट** दिखाई देगा। नए बने ZIP आर्काइव को दिखाने के लिए **फाइल दिखाएं** पर टैप करें।
+आर्काइविंग पूरी होने के बाद, आपको एक **सफलता अलर्ट** दिखाई देगा। नए बने ZIP आर्काइव को दिखाने के लिए **फ़ाइल दिखाएँ** पर टैप करें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="आर्काइविंग पूरी हुई" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}
@@ -153,7 +153,7 @@ Evermusic और Flacbox उन्नत प्लेलिस्ट प्र�
   {{< ls-card title="" subtitle="एक्सपोर्ट फोल्डर खोलें" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/16-export-folder.webp" >}}
 {{< /cards >}}
 
-अपना नया बनाया गया आर्काइव ढूंढें, उसके बगल में **अधिक क्रियाएं** बटन पर टैप करें, और **Finder में दिखाएं** चुनें।
+अपना नया बनाया गया आर्काइव ढूंढें, उसके बगल में **अधिक क्रियाएँ** बटन पर टैप करें, और **Finder में दिखाएं** चुनें।
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="ZIP फाइल पर अधिक क्रियाएं उपयोग करें" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/17-more-actions-menu-zip-file.webp" >}}

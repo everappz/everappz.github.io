@@ -37,7 +37,7 @@ This triggers the Add Songs dialog, where you can handpick the tracks you wish t
 - **Files on This Device** — audio files located elsewhere on your device, not in this application.
 - **Connections** — online files located within your connected cloud storage services.
 
-By default, you can add a single track to a playlist only once. If you want to allow duplicates, enable this feature in Settings → Music Library → Playlists → Duplicates in a Playlist → Enable.
+By default, you can add a single track to a playlist only once. If you want to allow duplicates, enable this feature in Settings → Library → Playlists → Duplicates in a Playlist → Enable.
 
 ## Import Playlist
 
@@ -78,7 +78,7 @@ You can access actions for a playlist by tapping the **"..."** button near the p
 - **Play Later** — adds playlist tracks to the bottom of the existing player queue.
 - **Edit Image** — change the playlist’s artwork.
 - **Enable Offline Mode** — turn on offline mode for the playlist. Both existing and new tracks are downloaded automatically. Read more about offline mode [here](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Export Songs List** — export this playlist to **M3U / M3U8 / CSV / TXT** as described [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Export List** — export this playlist to **M3U / M3U8 / CSV / TXT** as described [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Add to Archive** — archive this playlist (including m3u file, album cover, and all tracks) into a single ZIP as described [here](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to). Premium feature.
 - **Add Songs** — add more songs to the current playlist.
 - **Rename** — rename the playlist.
@@ -96,12 +96,12 @@ You can access actions for a playlist by tapping the **"..."** button in the top
 - **Play Next** — add playlist tracks to the top of the existing player queue.
 - **Play Later** — add playlist tracks to the bottom of the existing player queue.
 - **Add Songs** — add new songs to the playlist.
-- **Rearrange Songs** — manually change the order of songs in the playlist using drag-and-drop.
+- **Change the Order of Songs** — manually change the order of songs in the playlist using drag-and-drop.
 - **Rename** — rename the current playlist.
 - **Edit Image** — change the album artwork for the current playlist.
-- **Export Songs List** — export this playlist to **M3U / M3U8 / CSV / TXT**. Read more [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Export List** — export this playlist to **M3U / M3U8 / CSV / TXT**. Read more [here](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Add to Archive** — ZIP the current playlist including all tracks and m3u file. Read more [here](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Sort** — change the order of tracks in the playlist. Sorting options include **Song Title, Song Number, Album, Artist, Album Artist, Genre, Composer, Rating, Year, Beats per Minute, Duration, File Name, File Modification Date, File Creation Date,** and **Manual**. The **Manual** sort option allows manual reordering of songs using drag-and-drop.
+- **Sort** — change the order of tracks in the playlist. Sorting options include **Title of the Track, Number of the Track, Album, Artist, Album Artist, Genre, Composer, Rating, Year, Beats per Minute, Duration, File Name, File Modification Date, File Creation Date,** and **Manual**. The **Manual** sort option allows manual reordering of songs using drag-and-drop.
 - **Search** — search for a specific song within the current playlist.
 - **Grid / List** — change the screen-layout presentation.
 - **Delete Playlist** — delete the playlist from the music library. This action does not delete tracks from your storage, but **it cannot be undone**.
@@ -110,7 +110,7 @@ You can access actions for a playlist by tapping the **"..."** button in the top
 
 To change the order of songs in a playlist, tap the **"..."** button in the top-right corner and select **Select** to enter selection mode. Use the reorder control and drag-and-drop gestures near each track to move them up or down. Tapping the reorder control moves the track to the top of the list. To exit selection mode and apply changes, tap **Done**.
 
-For an even simpler workflow on long playlists, choose More Actions → Rearrange Songs to enter dedicated drag-and-drop reorder mode.
+For an even simpler workflow on long playlists, choose More Actions → Change the Order of Songs to enter dedicated drag-and-drop reorder mode.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Rearrange Songs in a Playlist" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -138,16 +138,16 @@ Each track in a playlist has a list of actions, accessible by tapping the **"...
 
 - **Play Next** — adds the track to the top of the player queue.
 - **Play Later** — appends the track to the bottom of the player queue.
-- **Add to a Playlist** — adds the track to another playlist.
+- **Add to Playlist** — adds the track to another playlist.
 - **Add to Favorites** — marks the track as a favorite for quick access.
-- **Download** — makes the track available offline. It appears in the transfer queue and the **Local Files** tab in the **Downloaded Music** section of the music library.
+- **Download** — makes the track available offline. It appears in the transfer queue and the **Local Files** tab in the **Files in This Application** section of the music library.
 - **Edit Audio Tags** — opens the built-in tag editor for changing track metadata.
 - **Open In** — exports the track and opens it in another app.
 - **Show in Folder** — reveals the folder where the audio file is located.
 - **Show in Finder** — for files imported from your Mac, this reveals the folder where the audio file is located on your Mac.
 - **Delete from Playlist** — deletes the track from the playlist.
-- **Delete from Cloud Service** — deletes the track from the playlist and the associated cloud service. **This action cannot be undone.**
-- **Delete from Music Library** — deletes the track from the music library, leaving the file on storage untouched.
+- **Delete from Cloud Storage** — deletes the track from the playlist and the associated cloud service. **This action cannot be undone.**
+- **Delete from Library** — deletes the track from the music library, leaving the file on storage untouched.
 
 ## Accessibility
 
@@ -156,7 +156,7 @@ Flacbox is fully accessible with **VoiceOver** technology, ensuring every compon
 ### Adjusting Track Position in a Playlist with VoiceOver
 
 1. Open a playlist and tap the **More** button.
-2. Select **Change Songs Order**. The view switches into editing mode.
+2. Select **Change the Order of Songs**. The view switches into editing mode.
 3. Tap the reorder indicator icon near the track title to give it focus.
 4. **Double-tap** the reorder indicator icon quickly. On the second tap, do not release your finger — hold it until you hear a sound indicating the cell is ready to be moved.
 5. Now, you can move the cell to a new position.

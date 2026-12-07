@@ -56,7 +56,7 @@ If you see a device you don't recognize:
 1. On the Sharing screen, find it under **Who is Connected**.
 2. Tap its more-actions button and choose **Block this device**.
 
-Blocked devices are listed in **Settings → Sharing → Access → Blocked Devices**, where you can **unblock** one or **Unblock All**. Blocking follows the device even if its network address changes (for the Browser, Computer and TV connections).
+Blocked devices are listed in **Settings → Sharing → Access → Blocked Devices**, where you can **unblock** one or **Unblock All Devices**. Blocking follows the device even if its network address changes (for the Browser, Computer and TV connections).
 
 ## Trash vs. permanent delete
 

@@ -8,7 +8,7 @@ keywords: ["video player iPhone", "video player Mac", "360 video player", "offli
 tags: ["video player", "offline reprodukcija", "podrška za titlove", "iCloud streaming", "AirPlay", "Chromecast", "DLNA", "SMB", "WebDAV", "USB pristup videu", "iPhone aplikacije", "Mac aplikacije", "media organizator", "360 video", "video popisi", "dijeljenje datoteka", "besplatni video player", "podrška za više formata"]
 appStoreUrl: "https://apps.apple.com/us/app/evervideo-hd-video-player/id6602897336?ct=everappzcom&mt=8"
 appStoreId: "6602897336"
-features: "HD video reprodukcija u svim formatima (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), podrška za 360-stupnjeve i VR video, Picture-in-Picture način rada, Video i audio ekvalizator s 50+ preseta, Podrška za titlove, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Offline preuzimanje, Medijska knjižnica s popisima za reprodukciju, AirPlay i Chromecast, SMB/WebDAV/DLNA podrška, USB flash drive reprodukcija"
+features: "HD video reprodukcija u svim formatima (MKV, AVI, MP4, MOV, FLV, WMV, WEBM), podrška za 360-stupnjeve i VR video, način Slika u slici, Video i audio ekvalizator s 50+ preseta, Podrška za titlove, Cloud streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA), Offline preuzimanje, Medijska knjižnica s popisima za reprodukciju, AirPlay i Chromecast, SMB/WebDAV/DLNA podrška, USB flash drive reprodukcija"
 screenshots:
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/1.png"
   - "https://everappz.com/products/evervideo/screenshots/2880x1800/3.png"
@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo je besplatan HD video reproduktor za iPhone i Mac koji je razvila tvrtka Everappz, španjolska softverska tvrtka. Evervideo reproducira gotovo svaki video format uključujući MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS i 3GP bez potrebe za konverzijom formata. Aplikacija nudi reprodukciju videa od 360 stupnjeva i VR videa, način Picture-in-Picture, video i audio ekvilizator s više od 50 predefiniranih postavki, podršku za titlove u formatima SRT, SSA i ASS te kontrolu brzine reprodukcije. Evervideo se povezuje s uslugama pohrane u oblaku uključujući iCloud Drive, Google Drive, Dropbox, OneDrive i MEGA, omogućujući korisnicima strujanje videozapisa izravno iz oblaka ili njihovo preuzimanje za offline gledanje. Aplikacija također podržava strujanje putem lokalne mreže preko protokola SMB, WebDAV i DLNA, reprodukciju s USB flash pogona putem Lightning ili USB-C adaptera i prijenos datoteka putem Wi-Fi-ja s računala. Dodatne značajke uključuju medijsku knjižnicu s popisima za reprodukciju, emitiranje putem AirPlay i Chromecast te ugrađeni upravitelj datoteka. Evervideo je dostupan kao besplatno preuzimanje na App Storeu s opcionim kupnjama unutar aplikacije koje uključuju mjesečnu pretplatu za $2.99, godišnju pretplatu za $14.99 ili jednokratnu doživotnu kupnju za $29.99.
+Evervideo je besplatan HD video reproduktor za iPhone i Mac koji je razvila tvrtka Everappz, španjolska softverska tvrtka. Evervideo reproducira gotovo svaki video format uključujući MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS i 3GP bez potrebe za konverzijom formata. Aplikacija nudi reprodukciju videa od 360 stupnjeva i VR videa, način Slika u slici, video i audio ekvilizator s više od 50 predefiniranih postavki, podršku za titlove u formatima SRT, SSA i ASS te kontrolu brzine reprodukcije. Evervideo se povezuje s uslugama pohrane u oblaku uključujući iCloud Drive, Google Drive, Dropbox, OneDrive i MEGA, omogućujući korisnicima strujanje videozapisa izravno iz oblaka ili njihovo preuzimanje za offline gledanje. Aplikacija također podržava strujanje putem lokalne mreže preko protokola SMB, WebDAV i DLNA, reprodukciju s USB flash pogona putem Lightning ili USB-C adaptera i prijenos datoteka putem Wi-Fi-ja s računala. Dodatne značajke uključuju medijsku knjižnicu s popisima za reprodukciju, emitiranje putem AirPlay i Chromecast te ugrađeni upravitelj datoteka. Evervideo je dostupan kao besplatno preuzimanje na App Storeu s opcionim kupnjama unutar aplikacije koje uključuju mjesečnu pretplatu za $2.99, godišnju pretplatu za $14.99 ili jednokratnu doživotnu kupnju za $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -94,8 +94,8 @@ Evervideo
   >}}
 
   {{< ls-glass-feature-card
-    title="Picture-in-Picture"
-    subtitle=`Picture-in-Picture (PiP) omogućuje vam nastavak gledanja videozapisa u malom plutajućem prozoru dok koristite druge aplikacije, s punom podrškom za sve glavne formate poput MKV, AVI, MP4 i MOV, besprijekornim prijelazima videozapisa u redu čekanja, automatskim ažuriranjima reprodukcije i uvijek vidljivim aktivnim titlovima.`
+    title="Slika u slici"
+    subtitle=`Slika u slici (PiP) omogućuje vam nastavak gledanja videozapisa u malom plutajućem prozoru dok koristite druge aplikacije, s punom podrškom za sve glavne formate poput MKV, AVI, MP4 i MOV, besprijekornim prijelazima videozapisa u redu čekanja, automatskim ažuriranjima reprodukcije i uvijek vidljivim aktivnim titlovima.`
     icon="duplicate"
     style="background: radial-gradient(circle at 50% 80%, rgba(0,128,0,0.15), rgba(17,24,39,0));" 
   >}}
@@ -136,11 +136,11 @@ Sve značajke
 
 {{< ls-feature-card title="360° video i VR način rada" subtitle="Gledajte 360° i VR videozapise na zabavan i jednostavan način. Pomaknite telefon da pogledate u bilo kojem smjeru ili ga stavite u VR headset da se osjećate kao da ste unutar videa." icon="video-camera">}}
 
-{{< ls-feature-card title="Picture-in-Picture" subtitle="Nastavite gledati videozapise u malom plutajućem prozoru dok koristite druge aplikacije. Kontrolirajte reprodukciju i gledajte titlove istovremeno – savršeno za multitasking." icon="duplicate">}}
+{{< ls-feature-card title="Slika u slici" subtitle="Nastavite gledati videozapise u malom plutajućem prozoru dok koristite druge aplikacije. Kontrolirajte reprodukciju i gledajte titlove istovremeno – savršeno za multitasking." icon="duplicate">}}
 
 {{< ls-feature-card title="Video i audio ekvalizator" subtitle="Prilagodite izgled i zvuk svojih videozapisa. Podesite bas, visinu tona, svjetlinu, gamu, zasićenost, kontrast i više. Birajte između 50+ video preseta i 20+ audio preseta ili kreirajte vlastite." icon="adjustments">}}
 
-{{< ls-feature-card title="Titlovi" subtitle="Pregledajte ugrađene titlove, odaberite broj trake titlova i uživajte u punoj podršci za titlove čak i u Picture-in-Picture načinu rada." icon="annotation" >}}
+{{< ls-feature-card title="Titlovi" subtitle="Pregledajte ugrađene titlove, odaberite broj trake titlova i uživajte u punoj podršci za titlove čak i u načinu Slika u slici." icon="annotation" >}}
 
 {{< ls-feature-card title="Reproducirajte izravno iz oblaka" subtitle="Gledajte videozapise izravno iz cloud pohrane bez korištenja prostora na uređaju. Podržava iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Synology Drive, pCloud i više." icon="cloud">}}
 
@@ -315,45 +315,45 @@ Preuzmite i instalirajte aplikaciju Evervideo iz trgovine aplikacija vašeg ure�
 Pokrenite Evervideo dodirom na njegovu ikonu na početnom zaslonu uređaja.<br><br>
 
 **Povežite svoju cloud uslugu**<br>
-• Otvorite karticu **Files**.<br>
-• Odaberite **Connect to cloud storage** iz izbornika.<br>
+• Otvorite karticu **Datoteke**.<br>
+• Odaberite **Povezati pohranu u oblaku** iz izbornika.<br>
 • Odaberite željenu uslugu cloud pohrane s popisa.<br>
-• Unesite svoje vjerodajnice i dodirnite **Done**.<br><br>
+• Unesite svoje vjerodajnice i dodirnite **Gotovo**.<br><br>
 
 **Uvezite datoteke s vašeg uređaja**<br>
 Možete uvesti datoteke s uređaja, vanjskog USB flash pogona, osobnog računala ili NAS-a.<br>
-• Otvorite karticu **Files**.<br>
-• Dodirnite **Open the files...** ili **Open the folders...** iz izbornika **Files on this device**.<br>
+• Otvorite karticu **Datoteke**.<br>
+• Dodirnite **Otvoriti datoteke...** ili **Otvoriti mape...** iz izbornika **Datoteke na ovom uređaju**.<br>
 • Odaberite datoteke ili mape na vašem uređaju.<br>
-• Dodirnite **Open** za uvoz datoteka u aplikaciju.<br><br>
+• Dodirnite **Otvori** za uvoz datoteka u aplikaciju.<br><br>
 
 **Dodajte svoj video**<br>
 Imate dvije opcije za dodavanje videa u Evervideo: ručno dodavanje ili automatska sinkronizacija.<br><br>
 
 **Ručno dodavanje**<br>
-• Otvorite odjeljak **Library**.<br>
-• Dodirnite **Add** ili sličnu stavku izbornika.<br>
+• Otvorite odjeljak **Biblioteka**.<br>
+• Dodirnite **Dodati** ili sličnu stavku izbornika.<br>
 • Odaberite mape/datoteke iz povezanih cloud usluga ili lokalnih datoteka.<br>
 • Evervideo stvara veze na vaše zapise, čuvajući izvorne lokacije datoteka.<br>
 • Za offline dostupnost zapisa koristite ugrađeni upravitelj preuzimanja ili omogućite offline način rada.<br><br>
 
 **Automatska sinkronizacija**<br>
-• Idite na **Settings** -> **Library**.<br>
-• Odaberite **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** za omogućavanje automatske sinkronizacije.<br>
+• Idite na **Postavke** -> **Biblioteka**.<br>
+• Odaberite **Skeniranje pohrane u oblaku** -> **Odabrane mape** za omogućavanje automatske sinkronizacije.<br>
 • Aplikacija skenira odabrane mape, identificira medijske datoteke i integrira ih u vašu knjižnicu.<br><br>
 
 **Istražite svoju video knjižnicu**<br>
 • Organizirano prema vrstama izvora i oznakama metapodataka.<br>
 • Filtri: online datoteke, offline datoteke, itd.<br>
 • Kategorije: Svi videozapisi, Albumi, Izvođači, Žanrovi, itd.<br>
-• Koristite **Search** za brzo pronalaženje medijskih zapisa.<br><br>
+• Koristite **Pretražiti** za brzo pronalaženje medijskih zapisa.<br><br>
 
 **Prilagodite svoje postavke**<br>
-• Dodirnite gumb s tri točke za pristup **More actions** i **Settings**.<br>
+• Dodirnite gumb s tri točke za pristup **Više radnji** i **Postavke**.<br>
 • Prilagodite sinkronizaciju metapodataka, personalizaciju, popise za reprodukciju, nedavne i favorite.<br><br>
 
 **Uživajte u svom videu**<br>
-Kada je vaš video organiziran, koristite gornju alatnu traku za brze radnje poput **Search**, **Play All**, **Shuffle** i **Continue Playback**.<br><br>
+Kada je vaš video organiziran, koristite gornju alatnu traku za brze radnje poput **Pretražiti**, **Reproducirati sve**, **Sve nasumično** i **Nastaviti reprodukciju**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ Kada je vaš video organiziran, koristite gornju alatnu traku za brze radnje pop
 Evervideo koristi samo službeni SDK i sigurne veze za interakciju s povezanim cloud uslugama. Vaša prijava i lozinka nisu dostupni aplikaciji. Svi zahtjevi aplikacije prema cloud usluzi su šifrirani.<br>
 Kada unesete prijavu i lozinku, aplikacija vam prikazuje službenu stranicu za autorizaciju koju pruža davatelj cloud usluge i cijeli postupak autorizacije odvija se izvan aplikacije. Davatelj cloud usluge šalje auth-token aplikaciji nakon uspješne autorizacije i taj se token koristi za API pozive.<br><br>
 
-Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s cloud pohranom. Auth-token pohranjuje se na vašem uređaju u sigurnom sistemskom pohranilištu zvanom Keychain. Možete preuzeti datoteke s povezane cloud usluge na uređaj i te datoteke bit će smještene u direktorij "Documents" aplikacije. Te datoteke možete ukloniti bilo kada koristeći ugrađeni upravitelj datoteka.<br>
+Auth-token je digitalni ključ koji omogućuje aplikacijama trećih strana interakciju s cloud pohranom. Auth-token pohranjuje se na vašem uređaju u sigurnom sistemskom pohranilištu zvanom Keychain. Možete preuzeti datoteke s povezane cloud usluge na uređaj i te datoteke bit će smještene u direktorij "Dokumenti" aplikacije. Te datoteke možete ukloniti bilo kada koristeći ugrađeni upravitelj datoteka.<br>
 Aplikacija ne dijeli nikakve informacije s povezanog cloud računa. Možete opozvati pristup svom cloud računu bilo kada otvaranjem stranice postavki računa u web pregledniku.<br><br>
 
 Za odbijanje auth-tokena prijavite se na svoj račun u web pregledniku i navigirajte na stranicu postavki. Tamo možete pronaći sve aplikacije trećih strana koje su povezane s vašim cloud računom i ukloniti bilo koju od njih ako više ne želite koristiti tu aplikaciju.<br><br>
@@ -372,8 +372,8 @@ Također možete odspojiti povezane cloud račune u aplikaciji i auth-token će 
 
 {{% ls-details title="Kako napraviti popis za reprodukciju u Evervideo?" closed="true" %}}
 - Otvorite odjeljak Playlists.<br>
-- Dodirnite gumb "+" ili gumb "..." u gornjem desnom kutu i odaberite "New Playlist."<br>
-- Unesite naziv popisa za reprodukciju i dodirnite "Save." Pojavit će se dijalog "Add Media Files".<br>
+- Dodirnite gumb "+" ili gumb "..." u gornjem desnom kutu i odaberite "Novi popis za reprodukciju."<br>
+- Unesite naziv popisa za reprodukciju i dodirnite "Spremiti." Pojavit će se dijalog "Dodati datoteke".<br>
 - Odaberite zapise koje želite dodati u popis za reprodukciju.<br><br>
 
 {{% /ls-details %}}
@@ -385,60 +385,60 @@ Trenutno aplikacija podržava najpopularnije cloud usluge: iCloud Drive, Google 
 
 {{% ls-details title="Kako omogućiti offline način rada u Evervideo?" closed="true" %}}
 - Povežite se na cloud pohranu:<br>
- • Idite na karticu "Files".<br>
- • Odaberite "Connect to cloud storage" i slijedite upute za povezivanje željene usluge.<br><br>
+ • Idite na karticu "Datoteke".<br>
+ • Odaberite "Povezati pohranu u oblaku" i slijedite upute za povezivanje željene usluge.<br><br>
 
 - Navigirajte do mape medijskih datoteka:<br>
  • Otvorite povezanu cloud uslugu i pronađite svoju medijsku mapu.<br><br>
 
 - Omogućite offline način rada:<br>
- • Dodirnite gumb "More actions" pored naziva mape.<br>
- • Odaberite "Enable offline mode."<br><br>
+ • Dodirnite gumb "Više radnji" pored naziva mape.<br>
+ • Odaberite "Omogućiti izvanmrežni način rada."<br><br>
 
 - Preuzmite sadržaj:<br>
- • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Files" > "Offline folders."<br><br>
+ • Odabrana mapa i sav njezin sadržaj bit će preuzeti u "Datoteke" > "Izvanmrežne mape."<br><br>
 
 - Automatska ažuriranja:<br>
  • Aplikacija će neprekidno skenirati promjene. Nove datoteke dodane u online mapu bit će automatski preuzete.<br><br>
 
 - Konfigurirajte vremenski interval skeniranja:<br>
- • Idite na "Settings" > "File manager" > "Offline folders" > "Time interval" za postavljanje učestalosti skeniranja.<br><br>
+ • Idite na "Postavke" > "Upravitelj datoteka" > "Interval sinkronizacije izvanmrežnih mapa" za postavljanje učestalosti skeniranja.<br><br>
 
 - Ručna sinkronizacija:<br>
- • Za ručnu sinkronizaciju idite na "Settings" > "File manager" > "Offline folders" > "Synchronized offline folders."<br>
- • Dodirnite "More actions" i odaberite "Start synchronization."<br><br>
+ • Za ručnu sinkronizaciju idite na "Postavke" > "Upravitelj datoteka" > "Izvanmrežne mape" > "Sinkronizirane izvanmrežne mape."<br>
+ • Dodirnite "Više radnji" i odaberite "Započeti sinkronizaciju."<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Kako reproducirati lokalno preuzete videozapise na iPhoneu?" closed="true" %}}
-Nakon što ste instalirali aplikaciju, otvorite zaslon "Files" i pomaknite se do odjeljka "Files on this iPhone". Odatle odaberite "Open files..." ako trebate odabrati nekoliko datoteka ili "Open folder..." ako želite odabrati medijsku mapu. Aplikacija će skenirati sadržaj mape i sve pronađene medijske datoteke bit će odabrane. Navigirajte do svoje medijske mape, dodirnite "Open" za potvrdu odabira i datoteke će biti dodane u red čekanja playera. Te datoteke bit će reproducirane izravno s odabranog mjesta bez kopiranja u paket aplikacije.<br><br>
+Nakon što ste instalirali aplikaciju, otvorite zaslon "Datoteke" i pomaknite se do odjeljka "Datoteke na ovom iPhoneu". Odatle odaberite "Otvoriti datoteke..." ako trebate odabrati nekoliko datoteka ili "Otvoriti mape..." ako želite odabrati medijsku mapu. Aplikacija će skenirati sadržaj mape i sve pronađene medijske datoteke bit će odabrane. Navigirajte do svoje medijske mape, dodirnite "Otvori" za potvrdu odabira i datoteke će biti dodane u red čekanja playera. Te datoteke bit će reproducirane izravno s odabranog mjesta bez kopiranja u paket aplikacije.<br><br>
 
 **Dodavanje mape u favorite za brzi pristup**<br>
-Pojednostavite postupak dodavanjem mape na vašem uređaju u favorite. Na taj način nećete morati ponavljati korake svaki put kad želite reproducirati glazbu. Otvorite zaslon "Files", pomaknite se do odjeljka "Quick Access" i dodirnite "Favorites" za pristup zaslonu "Favorite Files". Dodirnite gumb za više radnji (tri točke) u gornjem desnom kutu i odaberite "Add Folder." Navigirajte do željene mape i dodirnite "Open" za potvrdu. Vaša mapa bit će dodana u "Favorite Files", pružajući brzi pristup vašim medijskim datotekama.<br><br>
+Pojednostavite postupak dodavanjem mape na vašem uređaju u favorite. Na taj način nećete morati ponavljati korake svaki put kad želite reproducirati glazbu. Otvorite zaslon "Datoteke", pomaknite se do odjeljka "Brzi pristup" i dodirnite "Favoriti" za pristup zaslonu "Omiljene datoteke". Dodirnite gumb za više radnji (tri točke) u gornjem desnom kutu i odaberite "Dodati mapu." Navigirajte do željene mape i dodirnite "Otvori" za potvrdu. Vaša mapa bit će dodana u "Omiljene datoteke", pružajući brzi pristup vašim medijskim datotekama.<br><br>
 
 **Uvoz lokalnih datoteka u knjižnicu**<br>
-Ako preferirate organizirati lokalne datoteke unutar knjižnice, otvorite zaslon "Library", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Add media files". Odaberite stavku izbornika "Files on this device" i dodirnite "Open Files...". Odaberite datoteke koje želite dodati i dodirnite "Open" za potvrdu. Aplikacija će skenirati odabrane datoteke i dodati ih u vašu knjižnicu, organizirajući ih prema metapodacima.<br><br>
+Ako preferirate organizirati lokalne datoteke unutar knjižnice, otvorite zaslon "Biblioteka", dodirnite gumb s tri točke u gornjem desnom kutu i odaberite "+ Dodati multimedijske datoteke". Odaberite stavku izbornika "Datoteke na ovom uređaju" i dodirnite "Otvoriti datoteke...". Odaberite datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Aplikacija će skenirati odabrane datoteke i dodati ih u vašu knjižnicu, organizirajući ih prema metapodacima.<br><br>
 
 **Dodavanje lokalnih datoteka u popis za reprodukciju**<br>
-Za dodavanje lokalnih datoteka u popis za reprodukciju otvorite zaslon "Playlists" i dodirnite gumb za više u gornjem desnom kutu. Odaberite "+ New Playlist," unesite naziv novog popisa za reprodukciju i na sljedećem zaslonu odaberite opciju "Files on this device" i dodirnite "Open Files...". Odaberite medijske datoteke koje želite dodati i dodirnite "Open" za potvrdu. Datoteke će biti dodane u vaš popis za reprodukciju, gdje možete promijeniti redoslijed zapisa i izvršiti druge radnje koristeći gumb za više.<br><br>
+Za dodavanje lokalnih datoteka u popis za reprodukciju otvorite zaslon "Popisi za reprodukciju" i dodirnite gumb za više u gornjem desnom kutu. Odaberite "+ Novi popis za reprodukciju," unesite naziv novog popisa za reprodukciju i na sljedećem zaslonu odaberite opciju "Datoteke na ovom uređaju" i dodirnite "Otvoriti datoteke...". Odaberite medijske datoteke koje želite dodati i dodirnite "Otvori" za potvrdu. Datoteke će biti dodane u vaš popis za reprodukciju, gdje možete promijeniti redoslijed zapisa i izvršiti druge radnje koristeći gumb za više.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Kako mogu nastaviti popis za reprodukciju od mjesta gdje sam stao?" closed="true" %}}
-Prvo provjerite je li "Save Media Player State" omogućen u Settings > Media Player > General. Kada se prebacite na drugi popis za reprodukciju i vratite se, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Search," "Continue Playback," "Play All" i "Shuffle All." Dodirnite "Continue Playback" za nastavak popisa za reprodukciju od zadnjeg spremljenog stanja i medijske pozicije.
+Prvo provjerite je li "Spremiti red za reprodukciju" omogućen u Postavke > Multimedijski reproduktor > Općenito. Kada se prebacite na drugi popis za reprodukciju i vratite se, vidjet ćete četiri radnje na gornjoj alatnoj traci ispod omota albuma: "Pretražiti," "Nastaviti reprodukciju," "Reproducirati sve" i "Sve nasumično." Dodirnite "Nastaviti reprodukciju" za nastavak popisa za reprodukciju od zadnjeg spremljenog stanja i medijske pozicije.
 {{% /ls-details %}}
 
 {{% ls-details title="Kako prenijeti video u Evervideo s računala?" closed="true" %}}
 Možete povezati računalo ili osobni NAS koristeći SMB, WebDAV ili DLNA protokole. Alternativno, koristite iTunes File Sharing za prijenos medijskih datoteka.<br><br>
 
-Za povezivanje računala koristeći SMB protokol dodirnite "Files" "Connect to cloud storage" → SMB. Unesite IP adresu računala i naziv dijeljene mape u URL polje koristeći format smb://computer-ip-address/shared-folder-name, unesite prijavu i lozinku i dodirnite "Done". Ako je vaša veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Cloud storage".<br><br>
+Za povezivanje računala koristeći SMB protokol dodirnite "Datoteke" "Povezati pohranu u oblaku" → SMB. Unesite IP adresu računala i naziv dijeljene mape u URL polje koristeći format smb://computer-ip-address/shared-folder-name, unesite prijavu i lozinku i dodirnite "Gotovo". Ako je vaša veza uspješna, vidjet ćete povezanu pohranu u odjeljku "Pohrana u oblaku".<br><br>
 
 Potpuni vodič dostupan je ovdje:<br>
 [Prenesite datoteke s računala na iPhone koristeći SMB protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Za WebDAV protokol svi su koraci isti osim URL polja. URL bi trebao biti u formatu http://server-name ili https://server-name ako server podržava SSL.<br><br>
 
-Wi-Fi Drive popularna je tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj pomoću desktop preglednika. Za korištenje ove značajke vaš uređaj i računalo trebaju biti spojeni na istu Wi-Fi mrežu. Otvorite "Files" → "Computer" → "Connect using Wi-Fi" i omogućite server. Nakon toga otvorite desktop preglednik i unesite URL iz aplikacije. Možete povući i ispustiti datoteke s računala na otvorenu web stranicu i one će se pojaviti na uređaju.<br>
+Wi-Fi Drive popularna je tehnologija koja vam omogućuje bežični prijenos datoteka s računala na iOS uređaj pomoću desktop preglednika. Za korištenje ove značajke vaš uređaj i računalo trebaju biti spojeni na istu Wi-Fi mrežu. Otvorite "Datoteke" → "Računalo" → "Povezati se putem Wi-Fi-a" i omogućite server. Nakon toga otvorite desktop preglednik i unesite URL iz aplikacije. Možete povući i ispustiti datoteke s računala na otvorenu web stranicu i one će se pojaviti na uređaju.<br>
 Detaljniji vodič dostupan je ovdje:<br>
 [Kako bežično prenijeti datoteke s računala na iPhone koristeći WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -451,19 +451,19 @@ Detaljne upute dostupne su ovdje:<br>
 
 {{% ls-details title="Kako preuzeti video?" closed="true" %}}
 Prije nego što možete preuzeti video i gledati ga offline, trebate povezati cloud pohranu.<br>
-Samo otvorite zaslon "Files" i povežite svoju cloud pohranu.<br>
+Samo otvorite zaslon "Datoteke" i povežite svoju cloud pohranu.<br>
 Nakon što je dodate, možete preuzeti video iz oblaka.<br><br>
 
 **Za preuzimanje videa iz oblaka**<br>
 – Otvorite povezanu cloud pohranu.<br>
 – Navigirajte unutar mape koju želite preuzeti.<br>
-– Dodirnite gumb za više radnji "..." u gornjem desnom kutu i odaberite stavku izbornika "Select".<br>
-– Odaberite datoteke koje želite preuzeti i dodirnite gumb "Download".<br><br>
+– Dodirnite gumb za više radnji "..." u gornjem desnom kutu i odaberite stavku izbornika "Odabrati".<br>
+– Odaberite datoteke koje želite preuzeti i dodirnite gumb "Preuzeti".<br><br>
 
 **Za omogućavanje offline načina rada za Izvođača/Popis/Album**<br>
 – Otvorite zaslon Artists/Albums/Playlists<br>
-– Dodirnite potvrdni okvir "Offline mode"<br>
-– Offline Izvođač/Album/Popis pojavit će se u odjeljku "Files" -> "Offline folders".<br><br>
+– Dodirnite potvrdni okvir "Izvanmrežni način rada"<br>
+– Offline Izvođač/Album/Popis pojavit će se u odjeljku "Datoteke" -> "Izvanmrežne mape".<br><br>
 
 {{% /ls-details %}}
 
@@ -477,13 +477,13 @@ Ova aplikacija podržava zadane **sistemske audio kodeke** i dodatne **ffmpeg so
 Da, Evervideo podržava NAS veze koristeći **SMB**, **WebDAV** i **DLNA** protokole.<br><br>
 
 **Za povezivanje NAS-a koristeći SMB protokol:**<br>
-• Dodirnite **Files** -> **"Connect to cloud storage" → SMB**.<br>
+• Dodirnite **Datoteke** -> **"Povezati pohranu u oblaku" → SMB**.<br>
 • Unesite IP adresu NAS servera i naziv dijeljene mape u ovom formatu: `smb://your-ip/shared-folder`<br>
 • Odaberite verziju protokola: **Auto**, **SMB1** ili **SMB2**.<br>
 • Unesite svoju prijavu i lozinku (ako je potrebno).<br>
-• Dodirnite **"Done"**.<br><br>
+• Dodirnite **"Gotovo"**.<br><br>
 
-Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Cloud storage**.<br><br>
+Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Pohrana u oblaku**.<br><br>
 
 **Za povezivanje putem WebDAV protokola:**<br>
 • Koraci su isti kao za SMB, ali koristite WebDAV URL poput `http://your-server-name` ili `https://your-server-name` ako koristite SSL.<br><br>
@@ -502,7 +502,7 @@ Ako je veza uspješna, vidjet ćete svoj NAS u odjeljku **Cloud storage**.<br><b
 
 **Bežični prijenos koristeći desktop preglednik**<br>
 1. Pokrenite aplikaciju: Otvorite Evervideo.<br>
-2. Povežite se putem Wi-Fi-ja: Idite na Files → "Computer" → "Connect via Wi-Fi".<br>
+2. Povežite se putem Wi-Fi-ja: Idite na Datoteke → "Računalo" → "Povezati se putem Wi-Fi-a".<br>
 3. (Opcionalno) Dodajte sigurnost: Unesite korisničko ime i lozinku ako je potrebno.<br>
 4. Pokrenite Wi-Fi Drive: Dodirnite "Start Wi-Fi Drive" i kopirajte pruženi URL.<br>
 5. Otvorite preglednik (Safari, Chrome, Opera, Firefox, itd.) i unesite URL.<br>
@@ -553,7 +553,7 @@ Napomena: Provjerite je li JavaScript omogućen i koristite li najnoviju verziju
 
   {{< ls-feature-card icon="collection" title="Popisi za reprodukciju" subtitle="Stvarajte i uređujte popise za videozapise, glazbu, serije ili tečajeve te uvozite M3U / M3U8 / CUE datoteke." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Medijski player" subtitle="Upravljajte reprodukcijom, redom, načinom Slika u slici, audio i video zapisima, primarnim i sekundarnim titlovima te audio i video ekvilizatorima." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Medijski player" subtitle="Upravljajte reprodukcijom, redom, načinom Slika u slici, audio i video zapisima, ugrađenim i vanjskim titlovima te audio i video ekvilizatorima." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Postavke" subtitle="Prilagodite izgled, dekoder, ekvilizatore, titlove, widgete, jezik, šifru, sigurnosnu kopiju i postavke performansi aplikacije Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

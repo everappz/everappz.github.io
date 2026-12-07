@@ -44,7 +44,7 @@ Thực hiện các bước sau để kết nối WD My Cloud Home với Evermusi
    Vuốt qua các trang giới thiệu/hướng dẫn cho đến khi bạn đến màn hình cài đặt cuối cùng.
 
 4. **Kết nối với lưu trữ đám mây**  
-   Mở **Kết nối**, chạm **Kết nối với lưu trữ đám mây**, chạm **WD My Cloud Home** từ danh sách các dịch vụ lưu trữ đám mây có sẵn.
+   Mở **Kết nối**, chạm **Kết nối một dịch vụ lưu trữ đám mây**, chạm **WD My Cloud Home** từ danh sách các dịch vụ lưu trữ đám mây có sẵn.
 
 5. **Nhập thông tin đăng nhập**  
    Đăng nhập bằng thông tin đăng nhập bạn đã tạo khi đăng ký thiết bị WD My Cloud Home tại [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Bạn sẽ có toàn quyền kiểm soát các tệp của mình, khả năng ch
 
 ## Cách phát nhạc trên iPhone từ WD MyCloud EX2 Ultra, WD MyCloud Mirror hoặc bất kỳ thiết bị lưu trữ WD MyCloud nào khác
 
-Khi bạn thêm kết nối trong ứng dụng qua **Kết nối > Kết nối dịch vụ đám mây > My Cloud Home**, nó được thiết kế để hỗ trợ chính thức các thiết bị WD MyCloud Home.
+Khi bạn thêm kết nối trong ứng dụng qua **Kết nối > Kết nối một dịch vụ lưu trữ đám mây > My Cloud Home**, nó được thiết kế để hỗ trợ chính thức các thiết bị WD MyCloud Home.
 
 Tuy nhiên, nếu bạn đã có thể kết nối WD MyCloud EX2 Ultra, WD MyCloud Mirror hoặc bất kỳ thiết bị lưu trữ WD MyCloud nào khác, đây là giải pháp thay thế để giúp bạn sử dụng.
 
@@ -73,7 +73,7 @@ Vui lòng sử dụng trình quản lý tệp của Evermusic để tải bài h
 
 **Các bước:** 
 
-1. **Kết nối với lưu trữ WD MyCloud:** Đi tới *Kết nối > Kết nối dịch vụ đám mây > My Cloud Home*.
+1. **Kết nối với lưu trữ WD MyCloud:** Đi tới *Kết nối > Kết nối một dịch vụ lưu trữ đám mây > My Cloud Home*.
 2. **Tạo thư mục:** Trên dịch vụ đám mây đã kết nối (chỉ hiển thị trong ứng dụng).
 3. **Tải tệp nhạc lên:** Tải các tệp âm thanh cục bộ từ thiết bị lên thư mục này.
 4. **Xóa tệp cục bộ:** Sau khi tải lên, xóa các tệp gốc khỏi thiết bị nếu cần.

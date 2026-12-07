@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Naučte sa používať Evervideo — kompletný cloudový prehrávač videa pre iPhone, iPad a Mac. Streamujte a sťahujte videá z iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA a S3 — plus Plex, Jellyfin, Emby, Subsonic a Navidrome. Picture-in-Picture, primárne a sekundárne titulky, audio a video ekvalizéry, RTSP IP kamera streamy, Chromecast, AirPlay 2, hardvérové dekódovanie H.264 / HEVC, integrácia s Photos a Apple Music, a kompaktný prehrávač vždy na obrazovke.'
+description: 'Naučte sa používať Evervideo — kompletný cloudový prehrávač videa pre iPhone, iPad a Mac. Streamujte a sťahujte videá z iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA a S3 — plus Plex, Jellyfin, Emby, Subsonic a Navidrome. Obraz v obraze (PiP), vložené a externé titulky, audio a video ekvalizéry, RTSP IP kamera streamy, Chromecast, AirPlay 2, hardvérové dekódovanie H.264 / HEVC, integrácia s Photos a Apple Music, a kompaktný prehrávač vždy na obrazovke.'
 keywords: [
   "Evervideo sprievodca", "Evervideo návod", "cloudový prehrávač videa iPhone", "prehrávač videa Mac",
   "MKV prehrávač iOS", "FFmpeg prehrávač videa", "HEVC prehrávač videa iPhone",
   "Picture-in-Picture video iPhone", "PiP prehrávač videa iPad",
   "RTSP prehrávač iPhone", "prehliadač IP kamery", "DLNA prehrávač videa",
   "Plex klient iPhone", "Jellyfin klient iOS", "Emby klient iPad",
-  "prehrávač titulkov iOS", "SRT VTT ASS titulky", "sekundárne titulky iPhone",
+  "prehrávač titulkov iOS", "SRT VTT ASS titulky",
   "video ekvalizér iOS", "audio ekvalizér prehrávač videa", "externý DAC video",
   "streamovanie videa z Google Drive", "streamovanie videa z Dropbox",
   "streamovanie videa z OneDrive", "streamovanie videa z iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "sprievodca", "prehrávač videa", "PiP", "titulky", "RTSP",
 
 Evervideo je plnohodnotný cloudový multimediálny prehrávač pre iPhone, iPad a Mac, ktorý premení akýkoľvek cloudový účet, NAS alebo mediálny server na vašu osobnú mediálnu knižnicu — bez potreby opätovného nahrávania a pri zachovaní plnej kontroly nad vašimi súbormi.
 
-Postavený na vlastnom FFmpeg prehrávacom jadre s hardvérovo akcelerovaným dekódovaním H.264 a HEVC, Evervideo prehráva prakticky každý moderný kontajner a kodek — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS a dlhý rad formátov FFmpeg — v plnej kvalite, s inteligentným bufferovaním pre plynulé streamovanie cez Wi-Fi alebo mobilné dáta. Picture-in-Picture udržuje vaše video nad každou inou aplikáciou, kompaktný prehrávač vždy na obrazovke vám umožňuje pokračovať v sledovaní pri prehliadaní knižnice a Chromecast a AirPlay 2 odosielajú prehrávanie na váš televízor, HomePod alebo reproduktory jedným klepnutím.
+Postavený na vlastnom FFmpeg prehrávacom jadre s hardvérovo akcelerovaným dekódovaním H.264 a HEVC, Evervideo prehráva prakticky každý moderný kontajner a kodek — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS a dlhý rad formátov FFmpeg — v plnej kvalite, s inteligentným bufferovaním pre plynulé streamovanie cez Wi-Fi alebo mobilné dáta. Režim Obraz v obraze udržuje vaše video nad každou inou aplikáciou, kompaktný prehrávač vždy na obrazovke vám umožňuje pokračovať v sledovaní pri prehliadaní knižnice a Chromecast a AirPlay 2 odosielajú prehrávanie na váš televízor, HomePod alebo reproduktory jedným klepnutím.
 
 Evervideo sa pripája k pozoruhodne širokému zoznamu zdrojov, všetko z jednej aplikácie:
 
@@ -49,7 +49,7 @@ Môžete si vybrať video stopu (viaccestné Blu-ray záznamy), audio stopu (kom
 - **Výber stopy titulkov** ideálny na učenie sa jazyka.
 - **Externé súbory titulkov** (`.srt`, `.vtt`, `.ass`, `.ssa`) načítané odkiaľkoľvek na vašom zariadení alebo z cloudu.
 - **libass** pre plne štylizované renderovanie ASS / SSA.
-- **Výber písma pre každú stopu a globálny výber písma** pre titulky.
+- Nastavenie **Veľkosť písma titulkov**.
 - **Výber audio stopy** — vyberte dabovanie, komentár alebo réžijný trak.
 - **Výber video stopy** pre viacuhlové alebo viacverziové súbory.
 
@@ -57,9 +57,9 @@ Môžete si vybrať video stopu (viaccestné Blu-ray záznamy), audio stopu (kom
 
 Dva ekvalizéry vedľa seba: audio ekvalizér na naladenie basov a výšok (s importom / exportom vlastných predvolieb) a video ekvalizér na úpravu jasu, kontrastu, sýtosti a odtieňa (opäť s importom / exportom). Obe motoriky tiež ponúkajú audiofylské ovládanie: vzorkovacia frekvencia audio výstupu, počet kanálov, trvanie IO bufferu a zmiešaný režim — pre používateľov s externými DAC a domácimi kino receivermi.
 
-### Cast, AirPlay a Picture-in-Picture
+### Cast, AirPlay a Obraz v obraze
 
-- **Picture-in-Picture (PiP):** pokračujte v sledovaní pri používaní iných aplikácií.
+- **Obraz v obraze (PiP):** pokračujte v sledovaní pri používaní iných aplikácií.
 - **AirPlay 2:** odosielajte video na Apple TV, HomePod alebo akýkoľvek reproduktor / televízor s AirPlay 2.
 - **Google Chromecast:** castujte priamo na Chromecast alebo Cast-kompatibilný televízor.
 - **Kompaktný prehrávač:** trvalý mini prehrávač na vrchole každej obrazovky, takže môžete prehliadať svoju knižnicu bez straty videa.
@@ -70,7 +70,7 @@ Evervideo používa oficiálne SDK a prihlásenia na báze OAuth od každého po
 
 ### Začíname s Evervideo
 
-Tento sprievodca vás prevedie každou časťou Evervideo na iPhone, iPad a Mac — od pripájania cloudových služieb, prehľadávania knižnice, sťahovania a prenosu súborov, správy playlistov, až po dolaďovanie mediálneho prehrávača, ekvalizérov, titulkov a Picture-in-Picture. Použite karty nižšie na priamy skok do sekcie, ktorú potrebujete.<br><br>
+Tento sprievodca vás prevedie každou časťou Evervideo na iPhone, iPad a Mac — od pripájania cloudových služieb, prehľadávania knižnice, sťahovania a prenosu súborov, správy playlistov, až po dolaďovanie mediálneho prehrávača, ekvalizérov, titulkov a režimu Obraz v obraze. Použite karty nižšie na priamy skok do sekcie, ktorú potrebujete.<br><br>
 
 {{< cards cols="2">}}
 
@@ -80,9 +80,9 @@ Tento sprievodca vás prevedie každou časťou Evervideo na iPhone, iPad a Mac 
 
 {{< ls-card icon="collection" link="/docs/guide/evervideo/evervideo-guide-video-library" title="Mediálna knižnica" subtitle="Prehliadajte podľa albumov, žánrov, posledných, obľúbených — plus knižnica iOS Photos a Apple Music." >}}
 
-{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Playlisty" subtitle="Vytvárajte playlisty z cloudu, miestnych súborov, Photos alebo Music knižnice, importujte M3U / M3U8 / CUE." >}}
+{{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Zoznamy skladieb" subtitle="Vytvárajte playlisty z cloudu, miestnych súborov, Photos alebo Music knižnice, importujte M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Mediálny prehrávač" subtitle="Picture-in-Picture, audio a video stopy, titulky, audio + video ekvalizéry, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Mediálny prehrávač" subtitle="Obraz v obraze, audio a video stopy, titulky, audio + video ekvalizéry, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Nastavenia" subtitle="Audio jadro, video dekodér, titulky, knižnica, správca súborov, widgety, personalizácia, jazyk, záloha." >}}
 

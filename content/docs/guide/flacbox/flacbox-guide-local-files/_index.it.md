@@ -62,10 +62,10 @@ Puoi contrassegnare file o cartelle come preferiti e accedervi in questa sezione
 
 La barra degli strumenti superiore, situata sotto la barra di navigazione, offre diverse azioni:
 
-- **Cerca** — esegui una ricerca nella cartella corrente.
-- **Continua Riproduzione** — se abilitata nelle impostazioni dell'applicazione, questa funzione ripristina la coda del lettore audio e l'ultima posizione multimediale per la cartella corrente.
-- **Riproduci Tutto** — scansiona la cartella corrente e le sue sottocartelle, poi aggiungi file alla coda del lettore con l'ordine di sorteggio corrente.
-- **Mescola Tutto** — simile a Riproduci Tutto, ma mescola i file prima di aggiungerli alla coda del lettore audio.
+- **Cercare** — esegui una ricerca nella cartella corrente.
+- **Continuare la riproduzione** — se abilitata nelle impostazioni dell'applicazione, questa funzione ripristina la coda del lettore audio e l'ultima posizione multimediale per la cartella corrente.
+- **Riprodurre tutto** — scansiona la cartella corrente e le sue sottocartelle, poi aggiungi file alla coda del lettore con l'ordine di sorteggio corrente.
+- **Riprodurre tutto in ordine casuale** — simile a Riprodurre tutto, ma mescola i file prima di aggiungerli alla coda del lettore audio.
 
 Puoi mostrare o nascondere la barra degli strumenti superiore usando un gesto di scorrimento verso il basso.
 
@@ -73,13 +73,13 @@ Puoi mostrare o nascondere la barra degli strumenti superiore usando un gesto di
 
 All'interno della schermata File Locali, incontrerai diverse cartelle speciali che Flacbox utilizza per organizzare i contenuti.
 
-## Scaricare
+## Download
 
 Tutti i file scaricati da un servizio cloud storage appariranno qui per impostazione predefinita. Puoi personalizzare questo comportamento in Impostazioni → Gestore File → Salva File Scaricati In.
 
-## Lettore Audio
+## Cache di riproduzione
 
-Questa è la cartella cache del lettore audio. Per impostazione predefinita, il lettore audio scarica i brani successivi nella coda del lettore per applicare il crossfade e ottimizzare la riproduzione. Puoi disabilitare la cache del lettore audio nelle impostazioni dell'app o semplicemente eliminare questa cartella da File Locali per liberare spazio.
+Questa è la cartella cache del lettore audio. Per impostazione predefinita, il lettore audio scarica i brani successivi nella coda del lettore per ottimizzare la riproduzione. Puoi disabilitare la cache del lettore audio nelle impostazioni dell'app o semplicemente eliminare questa cartella da File Locali per liberare spazio.
 
 ## iCloud
 
@@ -99,13 +99,13 @@ Mostra file e cartelle memorizzati nella directory Documenti dell'app e in iClou
 
 ### File su Questo iPhone / iPad / Mac
 
-Mostra i file situati sul tuo dispositivo ma in applicazioni diverse. Puoi importarli in questa applicazione usando il selettore file di sistema. Per attivare il selettore, scegli **Apri File…** per selezionare file o **Apri Cartelle…** per selezionare cartelle. Le istruzioni dettagliate su come importare musica locale archiviata su iPhone o Mac sono disponibili [qui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Mostra i file situati sul tuo dispositivo ma in applicazioni diverse. Puoi importarli in questa applicazione usando il selettore file di sistema. Per attivare il selettore, scegli **Aprire i file…** per selezionare file o **Aprire le cartelle…** per selezionare cartelle. Le istruzioni dettagliate su come importare musica locale archiviata su iPhone o Mac sono disponibili [qui](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Cartelle del Dispositivo Connesso" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Puoi anche connettere una cartella sul tuo dispositivo e avere accesso rapido al suo contenuto. Usa la voce di menu **Connetti una Cartella** e scegli una cartella sul tuo dispositivo. Tocca **Fatto** e l'app crea un collegamento a quella cartella con accesso in lettura / scrittura, permettendoti di gestire i file direttamente da questa app. Per disconnettere una cartella sul tuo dispositivo, tocca il pulsante **Altre azioni** e scegli **Disconnettere**.
+Puoi anche connettere una cartella sul tuo dispositivo e avere accesso rapido al suo contenuto. Usa la voce di menu **Connetti una Cartella** e scegli una cartella sul tuo dispositivo. Tocca **Fatto** e l'app crea un collegamento a quella cartella con accesso in lettura / scrittura, permettendoti di gestire i file direttamente da questa app. Per disconnettere una cartella sul tuo dispositivo, tocca il pulsante **Altre azioni** e scegli **Disconnettere cartella**.
 
 ## Importare File sui Drive Flash USB Connessi
 
@@ -117,8 +117,8 @@ Il menu Altre azioni per la cartella attualmente aperta si trova nell'angolo in 
 
 - **Selezionare** — passa alla modalità di selezione per file e cartelle.
 - **Nuova Cartella** — crea una nuova cartella all'interno della cartella corrente.
-- **Cerca** — attiva la funzione di ricerca per trovare un file o una cartella specifici.
-- **Ordina** — organizza i file per nome, dimensione, data o usando le informazioni dei metadati.
+- **Cercare** — attiva la funzione di ricerca per trovare un file o una cartella specifici.
+- **Ordinare** — organizza i file per nome, dimensione, data o usando le informazioni dei metadati.
 - **Elenco / Griglia** — cambia la presentazione del contenuto da vista tabella a vista griglia (o viceversa).
 - **Aiuto** — accedi alle istruzioni di aiuto.
 
@@ -126,10 +126,10 @@ Il menu Altre azioni per la cartella attualmente aperta si trova nell'angolo in 
 
 Se devi modificare più file, attiva la modalità selezione toccando il pulsante **Altre azioni** **"..."** sulla barra di navigazione nell'angolo in alto a destra e scegliendo la voce di menu **Selezionare**. Vengono visualizzate caselle di controllo vicino a ogni file. Seleziona i file desiderati toccando le loro caselle di controllo. Puoi eseguire le seguenti azioni sui file selezionati:
 
-- **Riproduci Successivo** — aggiunge file o cartelle selezionati in cima alla coda del lettore con l'ordine di sorteggio corrente.
-- **Riproduci Dopo** — aggiunge file o cartelle selezionati in fondo alla coda del lettore.
-- **Aggiungi alla Libreria Musicale** — include file o cartelle selezionati nella libreria musicale.
-- **Aggiungi a una Playlist** — aggiunge file o cartelle selezionati a una playlist.
+- **Riprodurre dopo** — aggiunge file o cartelle selezionati in cima alla coda del lettore con l'ordine di sorteggio corrente.
+- **Riprodurre più tardi** — aggiunge file o cartelle selezionati in fondo alla coda del lettore.
+- **Aggiungere alla libreria** — include file o cartelle selezionati nella libreria musicale.
+- **Aggiungere alla playlist** — aggiunge file o cartelle selezionati a una playlist.
 - **Copia** — crea una copia del file o della cartella selezionati.
 - **Carica** — carica il file o la cartella selezionati sullo storage remoto.
 - **Sposta** — sposta il file o la cartella selezionati in una posizione diversa sul dispositivo.
@@ -144,20 +144,20 @@ Se devi modificare più file, attiva la modalità selezione toccando il pulsante
 
 Per ogni file o cartella nell'app, sono disponibili diverse azioni, accessibili toccando il pulsante **Altro** **"..."**. Se non vedi tutte le azioni, scorri verso il basso per visualizzarle:
 
-- **Riproduci Tutto** — sostituisce la coda del lettore con elementi dalla cartella selezionata.
-- **Riproduci Successivo** — aggiunge il file o la cartella in cima alla coda del lettore.
-- **Riproduci Dopo** — aggiunge il file o la cartella in fondo alla coda del lettore.
-- **Aggiungi alla Libreria Musicale** — include file o cartelle selezionati nella libreria musicale.
-- **Aggiungi a una Playlist** — aggiunge il file o la cartella a una playlist.
-- **Aggiungi ai Preferiti** — contrassegna file o cartelle selezionati come preferiti.
+- **Riprodurre tutto** — sostituisce la coda del lettore con elementi dalla cartella selezionata.
+- **Riprodurre dopo** — aggiunge il file o la cartella in cima alla coda del lettore.
+- **Riprodurre più tardi** — aggiunge il file o la cartella in fondo alla coda del lettore.
+- **Aggiungere alla libreria** — include file o cartelle selezionati nella libreria musicale.
+- **Aggiungere alla playlist** — aggiunge il file o la cartella a una playlist.
+- **Aggiungere ai preferiti** — contrassegna file o cartelle selezionati come preferiti.
 - **Modificare i tag audio** — apre l'editor di tag integrato per modificare i tag audio del file selezionato.
 - **Rinomina** — modifica il nome del file o della cartella selezionati.
 - **Sposta** — sposta il file o la cartella selezionati in una posizione diversa sul dispositivo.
 - **Copia** — crea una copia del file o della cartella selezionati.
 - **Carica** — carica il file o la cartella selezionati sullo storage remoto.
-- **Aggiungi all'Archivio** — raggruppa il file o la cartella in un singolo file ZIP (funzione Premium).
+- **Aggiungere all'archivio** — raggruppa il file o la cartella in un singolo file ZIP (funzione Premium).
 - **Mostra nel Finder** — per i file importati dal Mac, questa azione rivela la directory nel Finder che contiene il file.
-- **Apri In** — esporta il file in un'altra app.
+- **Aprire in** — esporta il file in un'altra app.
 - **Eliminare** — elimina il file o la cartella dal dispositivo. **Questa azione è irreversibile** e non puoi ripristinare i file eliminati.
 
 {{< cards cols="1">}}

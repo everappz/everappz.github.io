@@ -29,7 +29,7 @@ Membuat daftar putar baru sangat mudah. Anda memiliki dua opsi: ketuk tombol **+
 Ini memicu dialog **Tambahkan File**, di mana Anda dapat memilih sendiri video yang ingin disertakan. Video dikategorikan dengan nyaman berdasarkan jenis sumber:
 
 - **Perpustakaan** — file yang sudah ada di perpustakaan media Anda.
-- **File di Aplikasi Ini** — video di folder Dokumen aplikasi.
+- **File dalam aplikasi ini** — video di folder Dokumen aplikasi.
 - **File di Perangkat Ini** — video yang ada di tempat lain di perangkat Anda, bukan di aplikasi ini.
 - **Koneksi** — video online yang berada di dalam layanan penyimpanan cloud dan server media yang terhubung.
 
@@ -59,7 +59,7 @@ Saat Anda membuka daftar putar, layar Detail Daftar Putar muncul. Anda akan mene
 - **Acak Semua** — seperti **Putar Semua**, tetapi mengacak video sebelum menambahkannya ke antrean pemutar.
 - **Mode Offline** — unduh semua video dari daftar putar ini ke file lokal. Item baru yang ditambahkan ke daftar putar juga diunduh secara otomatis.
 
-## Lebih banyak tindakan untuk Daftar Putar di Layar Daftar Putar
+## Tindakan lainnya untuk Daftar Putar di Layar Daftar Putar
 
 Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol **"..."** dekat judul daftar putar. Tindakan yang tersedia:
 
@@ -68,23 +68,23 @@ Anda dapat mengakses tindakan untuk daftar putar dengan mengetuk tombol **"..."*
 - **Putar Nanti** — menambahkan video daftar putar ke bagian bawah antrean pemutar yang ada.
 - **Edit Gambar** — ubah artwork sampul daftar putar.
 - **Aktifkan Mode Offline** — nyalakan mode offline untuk daftar putar. Video yang ada maupun baru diunduh secara otomatis.
-- **Ekspor Daftar Lagu** — ekspor daftar putar ini ke **M3U / M3U8 / CSV / TXT**.
+- **Ekspor daftar** — ekspor daftar putar ini ke **M3U / M3U8 / CSV / TXT**.
 - **Tambahkan ke Arsip** — arsipkan daftar putar ini (termasuk file m3u, gambar sampul, dan semua video) ke dalam satu ZIP (Premium).
-- **Tambahkan Video** — tambahkan lebih banyak video ke daftar putar saat ini.
+- **Tambahkan file** — tambahkan lebih banyak video ke daftar putar saat ini.
 - **Ganti Nama** — ganti nama daftar putar.
 - **Hapus Daftar Putar** — hapus daftar putar dari perpustakaan media. **Tindakan ini tidak dapat dibatalkan.**
 
-## Lebih banyak tindakan untuk Daftar Putar di Layar Detail Daftar Putar
+## Tindakan lainnya untuk Daftar Putar di Layar Detail Daftar Putar
 
 Anda dapat mengakses tindakan dengan mengetuk tombol **"..."** di pojok kanan atas layar Detail Daftar Putar. Tindakan yang tersedia:
 
 - **Pilih** — aktifkan mode pemilihan video, berguna untuk menghapus beberapa video atau mengubah urutannya.
 - **Putar Berikutnya / Putar Nanti** — tambahkan video daftar putar ke antrean.
-- **Tambahkan Video** — tambahkan video baru ke daftar putar.
-- **Susun Ulang Video** — ubah urutan video secara manual menggunakan drag-and-drop.
+- **Tambahkan file** — tambahkan video baru ke daftar putar.
+- **Ubah urutan file** — ubah urutan video secara manual menggunakan drag-and-drop.
 - **Ganti Nama** — ganti nama daftar putar saat ini.
 - **Edit Gambar** — ubah artwork sampul.
-- **Ekspor Daftar Lagu** — ekspor daftar putar ke M3U / CSV / TXT.
+- **Ekspor daftar** — ekspor daftar putar ke M3U / CSV / TXT.
 - **Tambahkan ke Arsip** — ZIP daftar putar saat ini termasuk semua video dan file m3u (Premium).
 - **Urutkan** — ubah urutan video dalam daftar putar. Opsi pengurutan meliputi **Judul, Album, Genre, Rating, Tahun, Durasi, Nama File, Tanggal Modifikasi File, Tanggal Pembuatan File**, dan **Manual**.
 - **Cari** — cari video tertentu dalam daftar putar saat ini.
@@ -101,7 +101,7 @@ Untuk mengubah gambar sampul daftar putar, ketuk tombol **"..."** di pojok kanan
 
 ## Menambahkan Video ke Daftar Putar
 
-Buka daftar putar dan ketuk tombol **"..."** di pojok kanan atas, lalu pilih **Tambahkan Video** untuk membuka dialog. Pilih video yang ingin ditambahkan dan konfirmasi dengan mengetuk **Selesai**.
+Buka daftar putar dan ketuk tombol **"..."** di pojok kanan atas, lalu pilih **Tambahkan file** untuk membuka dialog. Pilih video yang ingin ditambahkan dan konfirmasi dengan mengetuk **Selesai**.
 
 ## Menghapus Beberapa Video dari Daftar Putar
 
@@ -113,16 +113,15 @@ Setiap video dalam daftar putar memiliki daftar tindakan, dapat diakses dengan m
 
 - **Putar Berikutnya** — menambahkan video ke bagian atas antrean pemutar.
 - **Putar Nanti** — menambahkan video ke bagian bawah antrean pemutar.
-- **Tambahkan ke Daftar Putar** — menambahkan video ke daftar putar lain.
+- **Tambahkan ke daftar putar** — menambahkan video ke daftar putar lain.
 - **Tambahkan ke Favorit** — menandai video sebagai favorit.
 - **Unduh** — membuat video tersedia offline.
-- **Edit Tag** — membuka editor tag bawaan untuk mengubah metadata.
 - **Buka Di** — mengekspor video dan membukanya di aplikasi lain.
 - **Tampilkan di Folder** — menampilkan folder tempat file berada.
 - **Tampilkan di Finder** — untuk file yang diimpor dari Mac, ini menampilkan folder di Mac Anda.
 - **Hapus dari Daftar Putar** — menghapus video dari daftar putar.
-- **Hapus dari Layanan Cloud** — menghapus video dari daftar putar dan layanan cloud. **Tidak dapat dibalik.**
-- **Hapus dari Perpustakaan Media** — menghapus video dari perpustakaan, membiarkan file di penyimpanan tidak tersentuh.
+- **Hapus dari penyimpanan cloud** — menghapus video dari daftar putar dan layanan cloud. **Tidak dapat dibalik.**
+- **Hapus dari perpustakaan** — menghapus video dari perpustakaan, membiarkan file di penyimpanan tidak tersentuh.
 
 ## Aksesibilitas
 
@@ -131,7 +130,7 @@ Evervideo sepenuhnya dapat diakses dengan **VoiceOver**. Setiap komponen memilik
 ### Menyesuaikan Posisi Video dalam Daftar Putar dengan VoiceOver
 
 1. Buka daftar putar dan ketuk tombol **Lainnya**.
-2. Pilih **Susun Ulang Video**. Tampilan beralih ke mode pengeditan.
+2. Pilih **Ubah urutan file**. Tampilan beralih ke mode pengeditan.
 3. Ketuk ikon indikator urutan ulang dekat judul video untuk memberikan fokus.
 4. **Ketuk dua kali** ikon indikator urutan ulang dengan cepat. Pada ketukan kedua, jangan lepaskan jari Anda — tahan hingga Anda mendengar suara yang menunjukkan sel siap dipindahkan.
 5. Pindahkan sel ke posisi barunya.

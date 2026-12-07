@@ -23,7 +23,7 @@ authors:
 - **Convertisseur multimédia** - convertissez des vidéos, extrayez l'audio, créez des GIF et exportez des vidéos depuis Photos et iTunes.
 - **Wi-Fi Drive** - des lecteurs vidéo et audio directement dans le navigateur de votre ordinateur, plus une galerie photo, une vue en grille et le tri.
 - **Miniatures d'aperçu** - voyez l'image pendant que vous naviguez dans une vidéo.
-- **Reprendre lors de la connexion d'un appareil** - la lecture continue quand CarPlay ou vos écouteurs se reconnectent.
+- **Reprendre lors de la connexion d’un appareil** - la lecture continue quand CarPlay ou vos écouteurs se reconnectent.
 - **Barre d'onglets et barre latérale personnalisables** - choisissez les éléments et leur ordre sur iPhone, iPad et Mac.
 - **Ni publicité, ni traceurs** - plus aucune publicité et aucun traceur analytique.
 
@@ -66,7 +66,7 @@ La vidéo CarPlay utilise les **paramètres de transcodage AirPlay**, si bien qu
 
 ### Reprendre lors de la connexion d'un appareil
 
-Vous est-il déjà arrivé de monter en voiture, de connecter CarPlay et de n'entendre rien tant que vous n'aviez pas appuyé sur Lecture ? La nouvelle option **Reprendre lors de la connexion d'un appareil** règle ce problème. Lorsqu'elle est activée, la lecture reprend automatiquement quand CarPlay, des écouteurs ou un autre appareil audio se reconnecte après une déconnexion. Activez-la dans les paramètres du lecteur.
+Vous est-il déjà arrivé de monter en voiture, de connecter CarPlay et de n'entendre rien tant que vous n'aviez pas appuyé sur Lecture ? La nouvelle option **Reprendre lors de la connexion d’un appareil** règle ce problème. Lorsqu'elle est activée, la lecture reprend automatiquement quand CarPlay, des écouteurs ou un autre appareil audio se reconnecte après une déconnexion. Activez-la dans les paramètres du lecteur.
 
 ## AirPlay et Chromecast lisent désormais presque toutes les vidéos
 
@@ -126,7 +126,7 @@ Nous avons aussi repensé les écrans des appareils AirPlay et Chromecast et ajo
 
 Evervideo 1.9 ajoute un **convertisseur multimédia** complet, intégré directement à l'app. Jusqu'à présent, changer le format d'une vidéo, la réduire pour une messagerie ou enregistrer sa bande-son impliquait d'installer une app de conversion distincte ou d'envoyer vos fichiers sur un site web. Désormais, tout se passe sur votre iPhone, iPad ou Mac, sans envoi, sans filigrane et sans file d'attente en ligne.
 
-Ouvrez le menu contextuel de n'importe quel fichier vidéo ou audio et choisissez **Convertir la vidéo**, **Convertir l'audio** ou **Extraire l'audio**. Choisissez une configuration prête à l'emploi ou réglez vous-même chaque option, sélectionnez la piste audio lorsqu'un fichier en contient plusieurs, puis touchez **Convertir**. Les conversions s'exécutent en arrière-plan sous forme de tâches : vous pouvez continuer à regarder, à naviguer ou à utiliser d'autres apps pendant ce temps, suivre la progression dans la liste des tâches de conversion et retrouver les résultats dans le nouveau dossier **Fichiers convertis**. De là, vous pouvez les lire, les déplacer dans un dossier, les envoyer vers un cloud ou les partager avec n'importe quelle app.
+Ouvrez le menu contextuel de n'importe quel fichier vidéo ou audio et choisissez **Convertir la vidéo**, **Convertir l'audio** ou **Extraire l’audio**. Choisissez une configuration prête à l'emploi ou réglez vous-même chaque option, sélectionnez la piste audio lorsqu'un fichier en contient plusieurs, puis touchez **Convertir**. Les conversions s'exécutent en arrière-plan sous forme de tâches : vous pouvez continuer à regarder, à naviguer ou à utiliser d'autres apps pendant ce temps, suivre la progression dans la liste des tâches de conversion et retrouver les résultats dans le nouveau dossier **Fichiers convertis**. De là, vous pouvez les lire, les déplacer dans un dossier, les envoyer vers un cloud ou les partager avec n'importe quelle app.
 
 Le convertisseur repose sur **FFmpeg** : il lit donc pratiquement tous les formats qu'Evervideo sait lire, comme MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS et bien d'autres. Pour la sortie en MP4 et MOV, il utilise l'encodeur vidéo Apple de la puce de votre appareil, ce qui rend la conversion bien plus rapide qu'un encodage logiciel et ménage la batterie.
 
@@ -173,7 +173,7 @@ Vous préférez tout régler vous-même ? La configuration personnalisée vous d
 
 ### Extraire l'audio d'une vidéo
 
-**Extraire l'audio** enregistre la bande-son de n'importe quelle vidéo dans un fichier audio séparé. C'est parfait pour :
+**Extraire l’audio** enregistre la bande-son de n'importe quelle vidéo dans un fichier audio séparé. C'est parfait pour :
 
 - Les enregistrements de concerts et les performances live que vous voulez écouter en voiture ou en promenade.
 - Les cours, conférences, interviews et formations que vous préférez écouter comme un podcast.
@@ -318,7 +318,7 @@ Vidéo : MP4, MOV, MKV, WebM, AVI, MPG et GIF animé, avec les codecs H.264, HEV
 {{% /ls-details %}}
 
 {{% ls-details title="Comment extraire l'audio d'une vidéo sur iPhone ?" closed="true" %}}
-Ouvrez le menu contextuel de la vidéo dans Evervideo et choisissez **Extraire l'audio**. Choisissez le format et la qualité audio (par exemple MP3, AAC ou FLAC sans perte), et la bande-son est enregistrée sous forme de fichier audio dans le dossier Fichiers convertis.
+Ouvrez le menu contextuel de la vidéo dans Evervideo et choisissez **Extraire l’audio**. Choisissez le format et la qualité audio (par exemple MP3, AAC ou FLAC sans perte), et la bande-son est enregistrée sous forme de fichier audio dans le dossier Fichiers convertis.
 {{% /ls-details %}}
 
 {{% ls-details title="Le convertisseur multimédia est-il gratuit ?" closed="true" %}}

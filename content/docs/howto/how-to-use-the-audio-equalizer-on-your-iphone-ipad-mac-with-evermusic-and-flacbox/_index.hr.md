@@ -36,10 +36,10 @@ Naše aplikacije imaju moćan 10-pojasni ekvalizator koji nudi preciznu kontrolu
 
 Vrlo je jednostavno aktivirati i prilagoditi ekvalizator u našim aplikacijama:
 
-1. Otvorite zaslon **Audio playera** u Evermusic ili Flacbox.  
+1. Otvorite zaslon **Audio reproduktor** u Evermusic ili Flacbox.  
 2. Dodirnite **ikonu ekvalizatora** na dnu zaslona.  
 3. Prebacite prekidač na vrhu za aktiviranje ekvalizatora.  
-   (Alternativno, idite na **Postavke > Audio player > Audio ekvalizator**)
+   (Alternativno, idite na **Postavke > Audio reproduktor > Ekvilizator zvuka**)
 
 4. Birajte iz niza opcija predložaka u skočnom izborniku.
 
@@ -53,7 +53,7 @@ Vrlo je jednostavno aktivirati i prilagoditi ekvalizator u našim aplikacijama:
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_8aa45559788240a78806461d9c7d8bb5~mv2.png" width="400" >}}
 
-7. Za dodatno pojačanje glasnoće, koristite klizač **predpojačala**.
+7. Za dodatno pojačanje glasnoće, koristite klizač **Preamplifikator**.
 
 {{< figure src="/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox/21260c_34869d69d565402da768f73e179b8f4e~mv2.jpeg" width="400" >}}
 

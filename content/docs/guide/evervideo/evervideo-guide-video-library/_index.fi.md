@@ -16,7 +16,7 @@ readingTime: 8
 ---
 
 
-**Mediakirjasto** on Evervideo-sovelluksen ydin. Se kokoaa kaikki video- ja musiikkitiedostot, joihin pääset käsiksi — yhdistetyistä pilvipalveluista, NAS-jaoista, ladatuista tiedostoista, **Kuvat-kirjastostasi** ja **Musiikki-kirjastosta** — yhteen hakukelpoiseen keskukseen. Voit selata Albumien, Genrejen, Soittolistojen, Viimeisimpien, Suosikkien, Kaikkien videoiden ja Katsomattomien videoiden mukaan, ja Evervideo seuraa automaattisesti **katsomisedistymistä**, jotta voit jatkaa mitä tahansa ohjelmaa täsmälleen siitä, mihin jäit.
+**Kirjasto** on Evervideo-sovelluksen ydin. Se kokoaa kaikki video- ja musiikkitiedostot, joihin pääset käsiksi — yhdistetyistä pilvipalveluista, NAS-jaoista, ladatuista tiedostoista, **Kuvat-kirjastostasi** ja **Musiikki-kirjastosta** — yhteen hakukelpoiseen keskukseen. Voit selata Albumien, Genrejen, Soittolistojen, Viimeisimpien, Suosikkien, Kaikkien videoiden ja Katsomattomien videoiden mukaan, ja Evervideo seuraa automaattisesti **katsomisedistymistä**, jotta voit jatkaa mitä tahansa ohjelmaa täsmälleen siitä, mihin jäit.
 
 Sinulla on kaksi tapaa lisätä mediaa kirjastoosi: **Manuaalinen lisäys** (valitset tarkalleen mitä lisätään) tai **Automaattinen synkronointi** (Evervideo skannaa määritetyt pilvikansiot ja lisää uudet tiedostot automaattisesti niiden ilmestyessä).
 
@@ -26,27 +26,27 @@ Sinulla on kaksi tapaa lisätä mediaa kirjastoosi: **Manuaalinen lisäys** (val
 
 ## Manuaalinen lisäys
 
-Lisää videoita ja musiikkia manuaalisesti napauttamalla **Lisää mediaa** -kuvaketta vasemmassa yläkulmassa ja valitsemalla kansioita tai tiedostoja yhdistetystä pilvipalvelusta, NAS-jaosta, mediapalvelimesta tai laitteellasi olevista tiedostoista. Kun lisäät tiedostoja kirjastoon, niihin luodaan vain **linkkejä** — varsinainen sisältö pysyy alkuperäisessä sijainnissaan arvokkaiden levytilan säästämiseksi. Jos haluat tehdä mediasta saatavilla offline-tilassa, käytä **Lataa**-toimintoa valikosta tai ota käyttöön **Offline-tila** kansioille, albumeille, genreille tai soittolistoille.
+Lisää videoita ja musiikkia manuaalisesti napauttamalla **Lisää mediatiedostoja** -kuvaketta vasemmassa yläkulmassa ja valitsemalla kansioita tai tiedostoja yhdistetystä pilvipalvelusta, NAS-jaosta, mediapalvelimesta tai laitteellasi olevista tiedostoista. Kun lisäät tiedostoja kirjastoon, niihin luodaan vain **linkkejä** — varsinainen sisältö pysyy alkuperäisessä sijainnissaan arvokkaiden levytilan säästämiseksi. Jos haluat tehdä mediasta saatavilla offline-tilassa, käytä **Lataa**-toimintoa valikosta tai ota käyttöön **Offline-tila** kansioille, albumeille, genreille tai soittolistoille.
 
 Macissa voit myös vetää ja pudottaa tiedostoja kirjastoikkunaan.
 
 ## Jatka toistoa
 
-Palauta soittimen tila viimeksi tallennetusta kohdasta, jos **Tallenna soittimen tila** on käytössä Asetukset → Soitin → Yleistä -kohdassa. Kun käytössä, **Jatka toistoa** -painike ilmestyy jokaisen kansio-, albumi-, genre- ja soittolistanäytön yläosaan — napauta sitä hypätäksesi suoraan takaisin täsmälleen siihen videoon ja kohtaan, jonka viimeksi jätit.
+Palauta toistojono viimeksi tallennetusta kohdasta, jos **Tallenna toistojono** on käytössä kohdassa Asetukset → Multimediasoitin → Yleinen. Kun käytössä, **Jatka toistoa** -painike ilmestyy jokaisen kansio-, albumi-, genre- ja soittolistanäytön yläosaan — napauta sitä hypätäksesi suoraan takaisin täsmälleen siihen videoon ja kohtaan, jonka viimeksi jätit.
 
 Evervideo seuraa myös toistiedistymistä tiedostokohtaisesti, joten vaikka et käyttänyt Jatka toistoa, jokainen video listassa näyttää pienen edistymispalkin, joka kertoo kuinka paljon olet jo katsonut. Tämä tekee pitkien televisiosarjojen kausien, luentosarjojen ja opetusohjelmakokooelmien hallinnasta erityisen helppoa.
 
 ## Sijainnit
 
-Kaikki kirjastosi videot on kätevästi ryhmitelty lähdetyypin mukaan. Voit suodattaa videoita sijainnin mukaan käyttämällä **Lisää toimintoja** -painiketta oikeassa yläkulmassa ja valitsemalla **Suodata**.
+Kaikki kirjastosi videot on kätevästi ryhmitelty lähdetyypin mukaan. Voit suodattaa videoita sijainnin mukaan käyttämällä **Lisää toimintoja** -painiketta oikeassa yläkulmassa ja valitsemalla **Suodatin**.
 
-### Verkkovideot
+### Verkkotiedostot
 
 Tämä osio näyttää videot yhdistetyistä pilvipalveluistasi, NAS-jaoista ja mediapalvelimista (Plex / Jellyfin / Emby / Subsonic / Navidrome). Täällä olevat videot virtautetaan pyydettäessä; mikään ei vie paikallista tallennustilaa ennen kuin lataat ne erikseen tai otat offline-tilan käyttöön niitä sisältävälle kansiolle.
 
 ### Tiedostot tässä sovelluksessa
 
-Täältä löydät offline-toistoa varten saatavilla olevat videot, jotka tulevat paikallisista tiedostoistasi. Tämä sisältää tiedostot sovelluksen **Dokumentit**-hakemistossa — kaikki lataamasi, Wi-Fi-aseman kautta siirtämäsi tai Finder-tiedostonjaon kautta tuomasi tiedostot.
+Täältä löydät offline-toistoa varten saatavilla olevat videot, jotka tulevat paikallisista tiedostoistasi. Tämä sisältää tiedostot sovelluksen **Asiakirjat**-hakemistossa — kaikki lataamasi, Wi-Fi-aseman kautta siirtämäsi tai Finder-tiedostonjaon kautta tuomasi tiedostot.
 
 ### Tiedostot tässä iPhone / iPad / Mac -laitteessa
 
@@ -65,9 +65,9 @@ Evervideo voi selata ja toistaa jokaisen iOS:n Kuvat-kirjastoon tallennetun vide
 
 Tämä tarkoittaa, että sinun ei tarvitse kopioida mitään Kuvista katsoaksesi sen Evervideon avulla tekstityksineen, Kuva kuvassa -toiminnolla, ekvalaisaattorilla tai Chromecastilla.
 
-### iOS:n Musiikki-kirjasto
+### iTunes-kirjasto
 
-Evervideo lukee myös videoita Musiikki-sovelluksen kirjastosta (kaikki, mitä olet ostanut iTunesista, kopioinut omilta DVD-levyiltäsi tai lisännyt Apple Musicin offline-latauksien kautta soveltuvin osin). Voit selata Albumien, Genrejen ja Soittolistojen mukaan — ilman kopiointia tai koodauksen muuntamista.
+Evervideo lukee myös videoita Musiikki-sovelluksen kirjastosta (kaikki, mitä olet ostanut iTunesista, kopioinut omilta DVD-levyiltäsi tai lisännyt Apple Musicin offline-latauksien kautta soveltuvin osin). Voit selata näkymiä Kaikki äänitiedostot, Kaikki videot, Lyhyet / Keskipitkät / Pitkät videot, Elokuvat, TV-ohjelmat, Videopodcastit, Musiikkivideot, Opetusvideot, Kotivideot, Albumit, Genret ja Soittolistat — ilman kopiointia tai koodauksen muuntamista.
 
 ## Kategoriat
 
@@ -85,11 +85,11 @@ Nämä kategoriat auttavat sinua järjestämään videosi metatietojen mukaan. K
 - **Viimeisimmät** — videot, joita olet äskettäin toistettu.
 - **Suosikit** — videot, jotka olet merkinnyt suosikeiksi.
 
-Jos et näe kaikkia nimikkeitäsi, varmista, että sovellus on skannannut jokaisen tiedoston. Voit tarkistaa skannauksen edistymisen kohdassa Asetukset → Mediakirjasto → Metatietojen lukeminen → Käsiteltyjen tiedostojen lukumäärä.
+Jos et näe kaikkia nimikkeitäsi, varmista, että sovellus on skannannut jokaisen tiedoston. Voit tarkistaa skannauksen edistymisen kohdassa Asetukset → Kirjasto → Metatietojen tarkistus → Kirjastossa käsitellyt tiedostot.
 
 ## Viimeisimmät
 
-Tässä osiossa näytetään kaikki äskettäin toistetut videot viimeisellä toistosijallaan, jotta voit jatkaa mitä tahansa niistä yhdellä napautuksella. Voit muuttaa, kuinka monta merkintää lista säilyttää kohdassa Asetukset → Mediakirjasto → Viimeisimmät → Muuta listan kokoa, ja viedä listan M3U / CSV / TXT -muodossa varmuuskopioidaksesi katseluhistoriasi.
+Tässä osiossa näytetään kaikki äskettäin toistetut videot viimeisellä toistosijallaan, jotta voit jatkaa mitä tahansa niistä yhdellä napautuksella. Voit muuttaa, kuinka monta merkintää lista säilyttää kohdassa Asetukset → Kirjasto → Viimeisimmät → Listan kohteiden määrä, ja viedä listan M3U / CSV / TXT -muodossa varmuuskopioidaksesi katseluhistoriasi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Viimeisimmät — Viimeksi katsotut videot" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -127,27 +127,26 @@ Jokaisella kirjastosi videolla on lisätoimintovalikko, johon pääsee napauttam
 
 - **Toista seuraavaksi** — lisää videon soittimen jonon alkuun.
 - **Toista myöhemmin** — lisää videon soittimen jonon loppuun.
-- **Lisää soittolistaan** — lisää videon soittolistaan.
+- **Lisää soittolistalle** — lisää videon soittolistaan.
 - **Lisää suosikkeihin** — merkitsee videon suosikiksi.
 - **Lataa** — tallentaa videon paikallisiin tiedostoihin offline-toistoa varten.
-- **Muokkaa tunnisteita** — avaa sisäänrakennetun tunnisteeditorin puuttuvien metatietojen korjaamiseksi.
 - **Näytä kansiossa** — näyttää kansion, johon videotiedosto on tallennettu.
 - **Näytä Finderissa** — Macistasi tuoduille tiedostoille tämä näyttää kansion macOS Finderissa.
 - **Avaa sovelluksessa** — vie videotiedoston toiseen sovellukseen.
-- **Poista pilvipalvelusta** — poistaa tiedoston sekä mediakirjastosta että pilvipalvelun tallennustilasta. **Tämä toiminto on peruuttamaton.**
-- **Poista mediakirjastosta** — poistaa videon kirjastostasi, mutta tiedosto jää tallennustilaan. Jos automaattinen synkronointi on käytössä ja tiedosto on olemassa etätallennustilassa, se ilmestyy uudelleen synkronoinnin jälkeen.
+- **Poista pilvitallennuksesta** — poistaa tiedoston sekä mediakirjastosta että pilvipalvelun tallennustilasta. **Tämä toiminto on peruuttamaton.**
+- **Poista kirjastosta** — poistaa videon kirjastostasi, mutta tiedosto jää tallennustilaan. Jos automaattinen synkronointi on käytössä ja tiedosto on olemassa etätallennustilassa, se ilmestyy uudelleen synkronoinnin jälkeen.
 
 ### Kokoelmille (Albumit, Genret, Soittolistat)
 
 - **Toista kaikki** — korvaa soittimen jonon valitun kokoelman videoilla.
 - **Toista seuraavaksi** — lisää videot soittimen jonon alkuun.
 - **Toista myöhemmin** — lisää ne jonon loppuun.
-- **Lisää soittolistaan** — lisää ne soittolistaan, mahdollisuudella luoda uusi.
+- **Lisää soittolistalle** — lisää ne soittolistaan, mahdollisuudella luoda uusi.
 - **Ota offline-tila käyttöön** — lataa kokoelman videot paikallisiin tiedostoihin. Palvelimelle lisätyt uudet kohteet ladataan automaattisesti.
 - **Muokkaa kuvaa** — muuttaa kokoelman kansikuvaa.
 - **Lisää arkistoon** — niputtaa koko kokoelman yhteen ZIP-tiedostoon (Premium).
-- **Vie kappalelista** — vie kokoelma M3U-, CSV- tai TXT-muodossa.
-- **Poista mediakirjastosta** — poistaa kokoelman kirjastosta, mutta ei poista lähdetiedostoja.
+- **Vie luettelo** — vie kokoelma M3U-, CSV- tai TXT-muodossa.
+- **Poista kirjastosta** — poistaa kokoelman kirjastosta, mutta ei poista lähdetiedostoja.
 
 ## Valintätila
 
@@ -157,6 +156,6 @@ Voit aktivoida valintätilan käyttämällä **Lisää toimintoja** -painiketta 
 
 Napauta Lisää toimintoja → Asetukset määrittääksesi mediakirjastosi asetukset — mukaan lukien metatietojen lukemisen nopeus, online- ja offline-synkronointikansiot, kirjaston esitystyyli, albumikansikuvien laatu ja haku, soittolistan kaksoiskappaleiden käyttäytyminen, viimeisimpien listan koko ja suosikkien samanaikainen muokkaus. Katso [Asetukset-opas](/docs/guide/evervideo/evervideo-guide-settings/) täydellisestä katsauksesta.
 
-## Poista mediakirjasto
+## Poista kirjasto
 
-Kohdassa Asetukset → Mediakirjasto → Poista kirjasto voit pyyhkiä mediakirjaston tietokannan. Tallennustilassasi olevat videotiedostot jäävät koskemattomiksi.
+Kohdassa Asetukset → Kirjasto → Poista kirjasto voit pyyhkiä mediakirjaston tietokannan. Tallennustilassasi olevat videotiedostot jäävät koskemattomiksi.

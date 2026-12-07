@@ -17,11 +17,11 @@ Izvoz vaših nedavnih, omiljenih, albuma i popisa za reprodukciju iz aplikacije 
 
 ## Odaberite format
 
-Za izvoz vaših nedavnih otvorite odjeljak 'Glazbena biblioteka' i odaberite stavku izbornika 'Nedavne'.
+Za izvoz vaših nedavnih otvorite odjeljak 'Biblioteka' i odaberite stavku izbornika 'Nedavno'.
 
 ![glazbena biblioteka](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-Na sljedećem ekranu dodirnite gumb 'Više' u gornjem desnom kutu i odaberite 'Izvezi popis pjesama'.
+Na sljedećem ekranu dodirnite gumb 'Više' u gornjem desnom kutu i odaberite 'Izvesti popis'.
 
 ![izvoz nedavnih](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ Na primjer:
 
 ## M3U format
 
-Sljedeće ćemo vas provesti kroz izvoz vašeg popisa za reprodukciju u M3U format, koji je de facto standard za datoteke popisa za reprodukciju. Glavni preduvjet za uspješan izvoz popisa za reprodukciju je da se sve datoteke u popisu moraju nalaziti na istom skladištu, bilo da se radi o usluzi u oblaku poput vašeg Google Drivea, lokalnim datotekama ili datotekama na vašem uređaju. Za početak procesa izvoza otvorite bilo koji popis za reprodukciju i dodirnite gumb 'Više' u gornjem desnom kutu, zatim odaberite stavku izbornika 'Izvezi popis pjesama'.
+Sljedeće ćemo vas provesti kroz izvoz vašeg popisa za reprodukciju u M3U format, koji je de facto standard za datoteke popisa za reprodukciju. Glavni preduvjet za uspješan izvoz popisa za reprodukciju je da se sve datoteke u popisu moraju nalaziti na istom skladištu, bilo da se radi o usluzi u oblaku poput vašeg Google Drivea, lokalnim datotekama ili datotekama na vašem uređaju. Za početak procesa izvoza otvorite bilo koji popis za reprodukciju i dodirnite gumb 'Više' u gornjem desnom kutu, zatim odaberite stavku izbornika 'Izvesti popis'.
 
 ![ekran popisa za reprodukciju](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-Na sljedećem ekranu odaberite format datoteke 'M3U', gdje ćete naići na dvije opcije za 'Vrstu lokacije medijske datoteke':
+Na sljedećem ekranu odaberite format datoteke 'M3U', gdje ćete naići na dvije opcije za 'Format putanje multimedijske datoteke':
 
 ![ekran odabira formata izvoza](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Izlazni URL medijske datoteke bit će nešto poput:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Nakon što odaberete 'Vrstu lokacije medijske datoteke', dodirnite 'Izvezi'. Aplikacija će vas zatražiti da odaberete odredišnu mapu za izvoz M3U datoteke. Dodirnite 'Završeno' za potvrdu odabira.
+Nakon što odaberete 'Format putanje multimedijske datoteke', dodirnite 'Izvezi'. Aplikacija će vas zatražiti da odaberete odredišnu mapu za izvoz M3U datoteke. Dodirnite 'Gotovo' za potvrdu odabira.
 
 ![odabir mape](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Dodirom na ovo prikazat će se izvezena datoteka u aplikaciji.
 
 ![izvezena m3u datoteka u popisu datoteka](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Ako ste odabrali 'Relativna putanja' kao 'Vrstu lokacije medijske datoteke' u prethodnom koraku, izlazna datoteka bit će u sljedećem formatu:
+Ako ste odabrali 'Relativna putanja' kao 'Format putanje multimedijske datoteke' u prethodnom koraku, izlazna datoteka bit će u sljedećem formatu:
 
 ```
 #EXTM3U

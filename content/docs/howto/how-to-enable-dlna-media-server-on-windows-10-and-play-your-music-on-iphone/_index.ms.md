@@ -86,7 +86,7 @@ DLNA (Digital Living Network Alliance) ialah alat berkuasa yang membolehkan anda
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_2f9ba14a07bb4b84b94b2613affeeafa~mv2.jpg" alt="Pemain Audio" caption="Mainkan fail audio dari DLNA dalam Evermusic" width="500" >}}
 
-7. Untuk meningkatkan pengalaman audio anda, ketik ikon 'Penyama' berhampiran penunjuk kelantangan di bahagian bawah skrin untuk mengaktifkan penyama gaya iPod dengan praamplifier.
+7. Untuk meningkatkan pengalaman audio anda, ketik ikon 'Penyama' berhampiran penunjuk kelantangan di bahagian bawah skrin untuk mengaktifkan penyama gaya iPod dengan prapenguat.
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_7184e2d07347462aa788052e25074ad2~mv2.jpg" alt="Penyama" caption="Gunakan penyama terbina dalam untuk main balik yang lebih baik" width="500" >}}
 

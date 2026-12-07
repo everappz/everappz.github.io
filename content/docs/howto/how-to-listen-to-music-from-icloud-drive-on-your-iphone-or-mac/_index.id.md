@@ -85,7 +85,7 @@ Sekarang setelah Anda menginstal aplikasi yang diperlukan, ikuti langkah-langkah
 **Untuk iOS:**
 
 1. Buka aplikasi dan navigasi ke tab «Koneksi».
-2. Ketuk «Hubungkan layanan cloud».
+2. Ketuk «Hubungkan penyimpanan cloud».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6120fb02234c4997a90734215cc4034a~mv2.webp" alt="Hubungkan layanan cloud" width="400" >}}
 
@@ -101,7 +101,7 @@ Sekarang setelah Anda menginstal aplikasi yang diperlukan, ikuti langkah-langkah
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_e10a080568aa407d8e8fedde37234f7b~mv2.webp" alt="Pilih file di folder iCloud Drive" width="400"  >}}
 
-6. Setelah Anda memilih folder, folder tersebut akan muncul di bagian «Layanan Cloud».
+6. Setelah Anda memilih folder, folder tersebut akan muncul di bagian «Penyimpanan cloud».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_805d747135ae492e890257e80f7dedd6~mv2.webp" alt="Folder iCloud Drive yang terhubung di layar koneksi" width="400"  >}}
 
@@ -116,7 +116,7 @@ Sekarang setelah Anda menginstal aplikasi yang diperlukan, ikuti langkah-langkah
 **Untuk MacOS:**
 
 1. Buka aplikasi dan klik «Semua Koneksi» di bilah sisi kiri.
-2. Pilih «Hubungkan layanan cloud» untuk mulai menambahkan layanan cloud.
+2. Pilih «Hubungkan penyimpanan cloud» untuk mulai menambahkan layanan cloud.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_6b0602b3bed2440986c0945585a5fbff~mv2.webp" alt="Item menu Semua Koneksi di layar Mac" width="600"  >}}
 
@@ -136,7 +136,7 @@ Sekarang setelah Anda menginstal aplikasi yang diperlukan, ikuti langkah-langkah
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_4beca011a0dc4e47b9e7f51dc26baf5a~mv2.webp" alt="Pilih file di folder iCloud Drive" width="600"  >}}
 
-7. Folder yang dipilih sekarang akan muncul di layar «Semua Koneksi» di bawah bagian «Layanan Cloud».
+7. Folder yang dipilih sekarang akan muncul di layar «Semua Koneksi» di bawah bagian «Penyimpanan cloud».
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_9e9a6e47129f4acd8c545bc5935dfe1c~mv2.webp" alt="Layar Semua Koneksi dengan folder iCloud Drive yang terhubung" width="600"  >}}
 
@@ -152,11 +152,11 @@ Dengan mengikuti langkah-langkah ini, Anda akan dapat menikmati musik langsung d
 
 ## Menambahkan Lagu dari iCloud Drive ke Perpustakaan Musik
 
-Anda juga dapat menambahkan lagu dari iCloud Drive ke «Perpustakaan Musik» dan semua lagu akan dikelompokkan berdasarkan Artis, Album, Genre, dan Komposer setelah aplikasi selesai membaca metadata lagu.
+Anda juga dapat menambahkan lagu dari iCloud Drive ke «Perpustakaan» dan semua lagu akan dikelompokkan berdasarkan Artis, Album, Genre, dan Komposer setelah aplikasi selesai membaca metadata lagu.
 
-1. Untuk menambahkan musik ke «Perpustakaan Musik», pilih item menu «Seluruh Perpustakaan Musik» di bilah sisi kiri.
-2. Ketuk tiga titik di sudut kanan atas layar «Perpustakaan Musik».
-3. Pilih item menu «+ Tambah musik» untuk membuka pemilih file.
+1. Untuk menambahkan musik ke «Perpustakaan», pilih item menu «Seluruh perpustakaan» di bilah sisi kiri.
+2. Ketuk tiga titik di sudut kanan atas layar «Perpustakaan».
+3. Pilih item menu «+ Tambahkan file» untuk membuka pemilih file.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_db6d9e219ee1493983d59ad60c91fb92~mv2.webp" alt="Tambah musik ke perpustakaan" caption="Tambah musik ke perpustakaan" width="600" >}}
 
@@ -174,7 +174,7 @@ Anda juga dapat menambahkan file iCloud ke daftar putar dan mengubah urutan lagu
 
 1. Untuk melakukannya, ketuk item menu «Semua Daftar Putar» di bilah sisi kiri.
 2. Di layar «Semua Daftar Putar», ketuk tombol tiga titik di sudut kanan atas, pilih item menu «+ Daftar putar baru» dan masukkan nama untuk daftar putar baru.
-3. Setelah itu, Anda akan melihat dialog «Tambah lagu».
+3. Setelah itu, Anda akan melihat dialog «Tambahkan lagu».
 4. Ketuk item menu «Koneksi» dan pilih folder iCloud Drive yang terhubung.
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_10c3cee5586c4f8e9bdc17de5779e7c4~mv2.webp" alt="Tambah lagu ke daftar putar" caption="Tambah lagu ke daftar putar" width="600" >}}
@@ -187,7 +187,7 @@ Anda juga dapat menambahkan file iCloud ke daftar putar dan mengubah urutan lagu
 
    {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_1506ad638e4347da8f93a0d411165f7a~mv2.webp" alt="Daftar putar dengan lagu iCloud Drive yang ditambahkan" caption="Daftar putar dengan lagu iCloud Drive yang ditambahkan" width="600" >}}
 
-Jika Anda telah mengaktifkan opsi «Simpan status pemutar audio» di Pengaturan aplikasi, posisi pemutaran akan disimpan untuk semua folder/album/daftar putar Anda di antara peluncuran aplikasi. Untuk memulihkan posisi pemutaran, buka daftar putar dan ketuk tombol «Lanjutkan pemutaran».
+Jika Anda telah mengaktifkan opsi «Simpan antrean pemutaran» di Pengaturan aplikasi, posisi pemutaran akan disimpan untuk semua folder/album/daftar putar Anda di antara peluncuran aplikasi. Untuk memulihkan posisi pemutaran, buka daftar putar dan ketuk tombol «Lanjutkan pemutaran».
 
 «Putar semua» – memulai antrean pemutar audio baru dan lagu akan diputar satu per satu dari lagu pertama (jika mode acak dinonaktifkan).
 
@@ -195,7 +195,7 @@ Jika Anda telah mengaktifkan opsi «Simpan status pemutar audio» di Pengaturan 
 
 ## Memperbaiki Masalah Streaming
 
-Terkadang, Anda mungkin mengalami masalah saat streaming musik dari folder iCloud Anda. Dalam hal ini, kami merekomendasikan untuk mengaktifkan cache pemutar audio. Fitur ini akan mengunduh lagu berikutnya terlebih dahulu sementara yang saat ini sedang diputar, memastikan transisi yang mulus tanpa gangguan. Untuk mengaktifkan cache pemutar audio, buka Pengaturan -> Pemutar Audio -> Cache Pemutar Audio -> Aktifkan. Anda juga dapat mengatur ukuran cache sehingga lagu lama dihapus, menjaga cache tetap dalam batas di perangkat Anda.
+Terkadang, Anda mungkin mengalami masalah saat streaming musik dari folder iCloud Anda. Dalam hal ini, kami merekomendasikan untuk mengaktifkan cache pemutar audio. Fitur ini akan mengunduh lagu berikutnya terlebih dahulu sementara yang saat ini sedang diputar, memastikan transisi yang mulus tanpa gangguan. Untuk mengaktifkan cache pemutar audio, buka Pengaturan -> Pemutar audio -> Cache pemutaran dan aktifkan Cache pemutaran. Anda juga dapat mengatur ukuran cache sehingga lagu lama dihapus, menjaga cache tetap dalam batas di perangkat Anda.
 
 {{< figure src="/docs/howto/how-to-listen-to-music-from-icloud-drive-on-your-iphone-or-mac/21260c_f82e4ae8f9a84825ba3a80df528a50fc~mv2.webp" alt="Mengaktifkan cache pemutar audio di pengaturan" caption="Mengaktifkan cache pemutar audio di pengaturan" width="600" >}}
 

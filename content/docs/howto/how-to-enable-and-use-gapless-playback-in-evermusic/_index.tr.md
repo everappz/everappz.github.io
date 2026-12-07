@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Özet:** **Ayarlar > Ses çalar > Boşluksuz çalma** bölümünü açın ve düğmeyi **AÇIK** konuma getirin. Bundan sonra şarkılar aralarında hiçbir duraklama, tıklama veya tık sesi olmadan çalar. Evermusic, mevcut parça hâlâ çalarken bir sonraki parçayı önceden arabelleğe alıp çözer, ardından sürekli bir arabellek üzerinde ses örnekleri arasında geçiş yapar; böylece geçiş tamamen kesintisiz olur. Bu, çapraz geçiş değil, gerçek, örnek düzeyinde hassas boşluksuz çalmadır.
+**Özet:** **Ayarlar > Ses oynatıcı > Boşluksuz çalma** bölümünü açın ve düğmeyi **AÇIK** konuma getirin. Bundan sonra şarkılar aralarında hiçbir duraklama, tıklama veya tık sesi olmadan çalar. Evermusic, mevcut parça hâlâ çalarken bir sonraki parçayı önceden arabelleğe alıp çözer, ardından sürekli bir arabellek üzerinde ses örnekleri arasında geçiş yapar; böylece geçiş tamamen kesintisiz olur. Bu, çapraz geçiş değil, gerçek, örnek düzeyinde hassas boşluksuz çalmadır.
 
 ## Boşluksuz Çalma Nedir?
 
@@ -30,7 +30,7 @@ Boşluksuz çalma **varsayılan olarak kapalıdır**, bu yüzden bir kez açars�
 
 1. **Evermusic**'i açın.
 2. **Ayarlar** sekmesine gidin.
-3. **Ses çalar**'a dokunun.
+3. **Ses oynatıcı**'a dokunun.
 4. **Boşluksuz çalma**'ya dokunun.
 5. **Boşluksuz çalma** düğmesini **AÇIK** konuma getirin.
 
@@ -74,7 +74,7 @@ Sonuç olarak bir canlı albüm, vuruşu uyumlanmış bir DJ set'i veya bir kons
 ## Sık Sorulan Sorular
 
 {{% ls-details title="Evermusic'te boşluksuz çalmayı nasıl açarım?" closed="true" %}}
-Evermusic'i açın, Ayarlar > Ses çalar > Boşluksuz çalma bölümüne gidin ve düğmeyi AÇIK konuma getirin. Varsayılan olarak kapalıdır. Etkinleştirildiğinde çaldığınız her şeye uygulanır ve siz kapatana kadar açık kalır.
+Evermusic'i açın, Ayarlar > Ses oynatıcı > Boşluksuz çalma bölümüne gidin ve düğmeyi AÇIK konuma getirin. Varsayılan olarak kapalıdır. Etkinleştirildiğinde çaldığınız her şeye uygulanır ve siz kapatana kadar açık kalır.
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic'in boşluksuz çalması gerçek gapless mi yoksa yalnızca çapraz geçiş mi?" closed="true" %}}
@@ -82,7 +82,7 @@ Gerçek, örnek düzeyinde hassas boşluksuz çalmadır. Evermusic, mevcut parç
 {{% /ls-details %}}
 
 {{% ls-details title="Neden hâlâ bazı parçalar arasında boşluk duyuyorum?" closed="true" %}}
-Boşluksuz çalmanın Ayarlar > Ses çalar > Boşluksuz çalma bölümünde açık olduğundan emin olun. Boşluk devam ediyorsa, kaydın kendisine gömülü olabilir (bazı dosyalar bir parçanın başında veya sonunda birkaç saniye gerçek sessizlik içerir). Boşluksuz çalma, oynatıcının normalde parçalar arasına ekleyeceği boşluğu kaldırır; ses dosyasının parçası olan sessizliği kaldıramaz.
+Boşluksuz çalmanın Ayarlar > Ses oynatıcı > Boşluksuz çalma bölümünde açık olduğundan emin olun. Boşluk devam ediyorsa, kaydın kendisine gömülü olabilir (bazı dosyalar bir parçanın başında veya sonunda birkaç saniye gerçek sessizlik içerir). Boşluksuz çalma, oynatıcının normalde parçalar arasına ekleyeceği boşluğu kaldırır; ses dosyasının parçası olan sessizliği kaldıramaz.
 {{% /ls-details %}}
 
 {{% ls-details title="Boşluksuz çalma FLAC ve diğer kayıpsız dosyalarla çalışır mı?" closed="true" %}}

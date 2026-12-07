@@ -22,12 +22,12 @@ Bu ekranda müziğinizin bulunduğu her kaynağı bağlayabilirsiniz. Dropbox, G
   {{< ls-card title="" subtitle="Flacbox Bağlantılar Ekranı" image="/docs/guide/flacbox/img/connections-main.webp" >}}
 {{< /cards >}}
 
-## Bulut Depolama Alanına Bağlan
+## Bulut Depolama Alanına Bağlanma
 
 - **Bağlantılar** sekmesini açın.
-- Menüden **Bulut depolama alanına bağlan** seçeneğini belirleyin.
+- Menüden **Bulut depolama hizmeti bağla** seçeneğini belirleyin.
 - Listeden bir bulut depolama hizmeti seçin.
-- Bulut sağlayıcısının sunduğu resmi yetkilendirme sayfasına kimlik bilgilerinizi girin, ardından **Tamamlandı** seçeneğine dokunun.
+- Bulut sağlayıcısının sunduğu resmi yetkilendirme sayfasına kimlik bilgilerinizi girin, ardından **Bitti** seçeneğine dokunun.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Bulut Depolama Hizmeti Ekleme" image="/docs/guide/flacbox/img/add-cloud-storage.webp" >}}
@@ -37,7 +37,7 @@ Herhangi bir sorunla karşılaşırsanız internet bağlantınızı ve giriş / 
 
 ## Desteklenen Bulut Depolama Hizmetleri, Medya Sunucuları ve Protokoller
 
-Flacbox, müziğiniz için son derece geniş bir kaynak yelpazesini destekler. Aşağıdakilerin tamamı tek bir **Bulut depolama alanına bağlan** ekranından çalışır.
+Flacbox, müziğiniz için son derece geniş bir kaynak yelpazesini destekler. Aşağıdakilerin tamamı tek bir **Bulut depolama hizmeti bağla** ekranından çalışır.
 
 **Kişisel bulut depolama:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -81,11 +81,11 @@ SMB, DLNA veya WebDAV protokollerini kullanarak bilgisayarınıza, kişisel NAS'
 
 ## SMB Kullanarak Bilgisayara Bağlanma
 
-- **Bulut depolama alanına bağlan → SMB** seçeneğine dokunun.
+- **Bulut depolama hizmeti bağla → SMB** seçeneğine dokunun.
 - URL alanına bilgisayarın IP adresini ve paylaşılan klasör adını `smb://bilgisayar-ip-adresi/paylaşılan-klasör-adı` biçiminde girin.
 - Protokol sürümünü seçin: **Auto**, **SMB1** veya **SMB2**.
 - Giriş adınızı ve şifrenizi girin (gerekiyorsa).
-- **Tamamlandı** seçeneğine dokunun.
+- **Bitti** seçeneğine dokunun.
 
 Bağlantı başarılıysa **Bulut Depolama** bölümünde bağlı depolama alanını göreceksiniz. SMB kullanarak Mac veya PC'nizi nasıl bağlayacağınıza ilişkin tam bir eğitim [burada](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/) mevcuttur.
 
@@ -101,27 +101,27 @@ Windows PC'nizde veya kişisel NAS'ınızda bulunan bir müzik kitaplığını D
 
 ## FTP, FTPS veya SFTP Kullanarak NAS'a veya Sunucuya Bağlanma
 
-Flacbox, klasik dosya aktarım protokollerini de destekler. FTP veya FTPS üzerinden sunucu bağlamak için **Bulut depolama alanına bağlan → FTP** seçeneğine dokunun, host URL'sini `ftp://sunucu-adı` biçiminde (şifreli bağlantı için `ftps://sunucu-adı`) girin, giriş adınızı ve şifrenizi sağlayın, ardından **Tamamlandı** seçeneğine dokunun. **SFTP** (SSH Dosya Aktarım Protokolü) için **SFTP** seçeneğini belirleyin ve parola ya da SSH anahtar çifti sağlayın. Her ikisi de NAS cihazları, Linux sunucuları ve FTP / FTPS / SSH arka plan programı çalıştıran her sunucuyla çalışır.
+Flacbox, klasik dosya aktarım protokollerini de destekler. FTP veya FTPS üzerinden sunucu bağlamak için **Bulut depolama hizmeti bağla → FTP** seçeneğine dokunun, host URL'sini `ftp://sunucu-adı` biçiminde (şifreli bağlantı için `ftps://sunucu-adı`) girin, giriş adınızı ve şifrenizi sağlayın, ardından **Bitti** seçeneğine dokunun. **SFTP** (SSH Dosya Aktarım Protokolü) için **SFTP** seçeneğini belirleyin ve parola ya da SSH anahtar çifti sağlayın. Her ikisi de NAS cihazları, Linux sunucuları ve FTP / FTPS / SSH arka plan programı çalıştıran her sunucuyla çalışır.
 
 ## NFS Paylaşımına Bağlanma
 
-Flacbox, **NFS** (Ağ Dosya Sistemi) desteği içerir — müzik kitaplıklarını SMB yerine NFS üzerinden sunan Linux sunucuları, BSD sunucuları ve NAS cihazları için oldukça kullanışlıdır. **Bulut depolama alanına bağlan** menüsünden **NFS** seçeneğini belirleyin, sunucu adresini ve dışa aktarılan yolu girin, ardından **Tamamlandı** seçeneğine dokunun.
+Flacbox, **NFS** (Ağ Dosya Sistemi) desteği içerir — müzik kitaplıklarını SMB yerine NFS üzerinden sunan Linux sunucuları, BSD sunucuları ve NAS cihazları için oldukça kullanışlıdır. **Bulut depolama hizmeti bağla** menüsünden **NFS** seçeneğini belirleyin, sunucu adresini ve dışa aktarılan yolu girin, ardından **Bitti** seçeneğine dokunun.
 
 ## Plex Medya Sunucusu Bağlama
 
-Flacbox, bir Plex Medya Sunucusuna doğrudan bağlanabilir ve müzik kitaplığınıza Sanatçılar, Albümler, Türler ve Çalma Listeleri üzerinden göz atabilirsiniz. **Bulut depolama alanına bağlan → Plex** seçeneğine dokunun, Plex hesabınızla giriş yapın, bir sunucu seçin; kitaplık bulut hizmetlerinizin yanında görünür. Aynı yerel ağdaki Plex sunucuları da **Mevcut Cihazlar** bölümünde otomatik olarak keşfedilir.
+Flacbox, bir Plex Medya Sunucusuna doğrudan bağlanabilir ve müzik kitaplığınıza Sanatçılar, Albümler, Türler ve Çalma Listeleri üzerinden göz atabilirsiniz. **Bulut depolama hizmeti bağla → Plex** seçeneğine dokunun, Plex hesabınızla giriş yapın, bir sunucu seçin; kitaplık bulut hizmetlerinizin yanında görünür. Aynı yerel ağdaki Plex sunucuları da **Mevcut Cihazlar** bölümünde otomatik olarak keşfedilir.
 
 ## Jellyfin veya Emby Sunucusu Bağlama
 
-Hem **Jellyfin** (açık kaynak) hem de **Emby** (ticari) medya sunucuları Flacbox'ta yerel olarak çalışır. **Bulut depolama alanına bağlan → Jellyfin** veya **Emby** seçeneğine dokunun, sunucu URL'nizi (örneğin `http://sunucu-ip:8096`) ve kimlik bilgilerinizi girin; müzik kitaplığınız akışa hazır hale gelir. Plex'te olduğu gibi, yerel ağdaki kitaplıklar **Mevcut Cihazlar** bölümünde otomatik olarak listelenir.
+Hem **Jellyfin** (açık kaynak) hem de **Emby** (ticari) medya sunucuları Flacbox'ta yerel olarak çalışır. **Bulut depolama hizmeti bağla → Jellyfin** veya **Emby** seçeneğine dokunun, sunucu URL'nizi (örneğin `http://sunucu-ip:8096`) ve kimlik bilgilerinizi girin; müzik kitaplığınız akışa hazır hale gelir. Plex'te olduğu gibi, yerel ağdaki kitaplıklar **Mevcut Cihazlar** bölümünde otomatik olarak listelenir.
 
 ## Subsonic veya Navidrome Sunucusu Bağlama
 
-Flacbox, Subsonic API konuşur; bu da **Subsonic**'in kendisi, **Navidrome** ve diğer tüm Subsonic uyumlu sunucularla — Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache dahil — çalıştığı anlamına gelir. **Bulut depolama alanına bağlan → Subsonic** seçeneğine dokunun, sunucu URL'sini ve kimlik bilgilerini girin; kitaplık Bağlantılar ekranında görünür. Bu, temel dosya paylaşımını açıklamadan Flacbox'a kendi barındırdığınız müzik koleksiyonuna erişim vermenin en kolay yoludur.
+Flacbox, Subsonic API konuşur; bu da **Subsonic**'in kendisi, **Navidrome** ve diğer tüm Subsonic uyumlu sunucularla — Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), Ampache dahil — çalıştığı anlamına gelir. **Bulut depolama hizmeti bağla → Subsonic** seçeneğine dokunun, sunucu URL'sini ve kimlik bilgilerini girin; kitaplık Bağlantılar ekranında görünür. Bu, temel dosya paylaşımını açıklamadan Flacbox'a kendi barındırdığınız müzik koleksiyonuna erişim vermenin en kolay yoludur.
 
 ## S3 Uyumlu Nesne Depolama Alanına Bağlanma
 
-Bulut nesne depolama kullanan kendi barındırmacılar ve audiofiller için Flacbox, S3 uyumlu bir bağlayıcı içerir. **Bulut depolama alanına bağlan → S3 depolama** seçeneğine dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve kova adını girin. Bu; AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve S3 API uç noktası sunan diğer tüm hizmetlerle çalışır.
+Bulut nesne depolama kullanan kendi barındırmacılar ve audiofiller için Flacbox, S3 uyumlu bir bağlayıcı içerir. **Bulut depolama hizmeti bağla → S3 depolama** seçeneğine dokunun, ardından uç nokta URL'sini, bölgeyi, erişim anahtarını, gizli anahtarı ve kova adını girin. Bu; AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ve S3 API uç noktası sunan diğer tüm hizmetlerle çalışır.
 
 ## Mevcut Cihazlar
 
@@ -144,7 +144,7 @@ Wi-Fi Drive, bilgisayarınızdan iOS cihazınıza herhangi bir masaüstü taray�
 ### Wi-Fi Drive'ı Etkinleştirme
 
 - Uygulamayı açın ve **Bağlantılar** sekmesine gidin.
-- Wi-Fi Drive ana ekranına erişmek için **Wi-Fi üzerinden bağlan** seçeneğini belirleyin.
+- Wi-Fi Drive ana ekranına erişmek için **Wi-Fi ile bağlan** seçeneğini belirleyin.
 - (İsteğe bağlı) Erişimi korumak amacıyla yerleşik web sunucusu için kullanıcı adı ve şifre belirleyin.
 - Wi-Fi Drive'ı etkinleştirmek için **Wi-Fi Drive'ı Başlat** seçeneğine dokunun.
 
@@ -213,7 +213,7 @@ Bulut depolama alanınızdaki birden fazla dosyayı yönetmeniz gerektiğinde, i
 
 - **Seçim Modunu Etkinleştir** — sağ üst köşedeki **"..."** düğmesine dokunun ve **Seç** seçeneğini belirleyin.
 - **Dosya Seçin** — her dosya ve klasörün yanında onay kutuları görünür. Bir veya birden fazla öğe seçmek için dokunun.
-- **İşlem Yapın** — dosyaları veya klasörleri seçtikten sonra Sonra Oynat, Daha Sonra Oynat, Müzik Kitaplığına Ekle, Çalma Listesine Ekle, Kopyala, Yükle, Taşı, Yeniden Adlandır ve Sil seçeneklerine erişebilirsiniz.
+- **İşlem Yapın** — dosyaları veya klasörleri seçtikten sonra Sıradaki olarak oynat, Sonra oynat, Kütüphaneye Ekle, Çalma Listesine Ekle, Kopyala, Yükle, Taşı, Yeniden Adlandır ve Sil seçeneklerine erişebilirsiniz.
 
 Bağlı bulut depolama alanını salt okunur olarak kullanmayı tercih ederseniz (yanlışlıkla silmeleri önlemek için), arayüzden tüm yıkıcı işlemleri gizlemek için Ayarlar → Dosya Yöneticisi → Çevrimiçi Dosyaları Düzenle → Kapalı seçeneğini etkinleştirin.
 
@@ -221,9 +221,9 @@ Bağlı bulut depolama alanını salt okunur olarak kullanmayı tercih ederseniz
 
 Bir dosyanın eylemler menüsünü açmak için dosya başlığının yanındaki **"..."** simgesine dokunun:
 
-- **Sonra Oynat** — dosyayı çalar kuyruğunun başına ekler; böylece geçerli parçanın hemen ardından oynatılır.
-- **Daha Sonra Oynat** — dosyayı çalar kuyruğunun sonuna ekler.
-- **Müzik Kitaplığına Ekle** — dosyayı sanatçı, albüm, tür veya besteciye göre düzenlenmiş müzik kitaplığınıza dahil eder.
+- **Sıradaki olarak oynat** — dosyayı çalar kuyruğunun başına ekler; böylece geçerli parçanın hemen ardından oynatılır.
+- **Sonra Oynat** — dosyayı çalar kuyruğunun sonuna ekler.
+- **Kütüphaneye Ekle** — dosyayı sanatçı, albüm, tür veya besteciye göre düzenlenmiş müzik kitaplığınıza dahil eder.
 - **Çalma Listesine Ekle** — dosyayı mevcut bir çalma listesine ekler veya yeni bir tane oluşturur.
 - **Ses Etiketlerini Düzenle** — meta verileri değiştirmek için yerleşik etiket düzenleyicisini açar. Çevrimiçi dosyalar için parça geçici olarak indirilir, düzenlenir ve ardından onayladıktan sonra yeniden yüklenir.
 - **Favorilere Ekle** — dosyayı hızlı erişim için favoriler listenize ekler.
@@ -244,16 +244,16 @@ Eylemler listesi mevcut ekran alanını aşarsa, ek seçeneklere ulaşmak için 
 Bulut depolama alanınızdaki her klasör için, klasör başlığının yanındaki **"..."** simgesine dokunarak geniş bir eylemler dizisine erişebilirsiniz. Tüm eylemleri göremiyorsanız, daha fazlasını ortaya çıkarmak için aşağı kaydırın.
 
 - **Tümünü Oynat** — geçerli çalar kuyruğunu seçilen klasördeki her öğeyle değiştirir.
-- **Sonra Oynat** — klasörün tamamını çalar kuyruğunun başına ekler.
-- **Daha Sonra Oynat** — klasör içeriğini çalar kuyruğunun sonuna ekler.
-- **Müzik Kitaplığına Ekle** — klasörün içeriğini müzik kitaplığına dahil eder.
+- **Sıradaki olarak oynat** — klasörün tamamını çalar kuyruğunun başına ekler.
+- **Sonra Oynat** — klasör içeriğini çalar kuyruğunun sonuna ekler.
+- **Kütüphaneye Ekle** — klasörün içeriğini müzik kitaplığına dahil eder.
 - **Çalma Listesine Ekle** — klasörün tamamını bir çalma listesine ekler. Ayrıca yeni bir çalma listesi oluşturma seçeneğiniz de vardır; adı klasör adından otomatik olarak doldurulur.
 - **Favorilere Ekle** — hızlı erişim için klasörü favorilerinize ekler.
 - **Çevrimdışı Modu Etkinleştir** — basit bir indirmenin ötesinde, yeni dosyalar için klasörü sürekli izler ve çevrimiçi göründükçe otomatik olarak indirir.
 - **İndir** — klasörün tüm içeriğini çevrimdışı erişim için cihazınıza indirir.
 - **Yeniden Adlandır** — klasörü doğrudan uzak depolama alanında yeniden adlandırır.
 - **Taşı** — klasörü bulut depolama alanınızdaki farklı bir konuma taşır.
-- **Arşivle (ZIP)** — klasör içeriğini tek bir ZIP dosyasında paketler (Premium özelliği).
+- **Arşive Ekle** — klasör içeriğini tek bir ZIP dosyasında paketler (Premium özelliği).
 - **Sil** — klasörü ve içeriğini bulut depolama alanınızdan kalıcı olarak kaldırır. **Bu işlem geri alınamaz.**
 
 ## Hızlı Erişim

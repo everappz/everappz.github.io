@@ -25,10 +25,10 @@ Tab File adalah manajer file all-in-one Evervideo. Tidak seperti kebanyakan apli
 Tab File dibagi menjadi bagian-bagian yang jelas yang muncul dalam urutan ini di layar Anda:
 
 - **Akses Cepat** — terbaru dan favorit untuk file dan folder yang paling baru Anda buka.
-- **File di Aplikasi Ini** — apa yang ada di folder Dokumen terisolasi Evervideo.
+- **File dalam aplikasi ini** — apa yang ada di folder Dokumen terisolasi Evervideo.
 - **File di iPhone / iPad / Mac Ini** — video di tempat lain di perangkat Anda, yang ditampilkan melalui pemilih file sistem.
 - **Penyimpanan Cloud** — setiap akun cloud, NAS, dan server media yang telah Anda hubungkan.
-- **Perangkat yang Tersedia** — server dan drive yang ditemukan secara otomatis oleh Bonjour / mDNS di jaringan lokal Anda.
+- **Jaringan lokal** — **Perangkat yang tersedia** mencantumkan server dan drive yang ditemukan secara otomatis oleh Bonjour / mDNS di jaringan lokal Anda.
 
 Di pojok kanan atas layar File terdapat tombol Transfer (ikon panah berputar). Ketuk untuk membuka Antrean Transfer tempat Anda memantau setiap unduhan dan unggahan dari semua sumber Anda.
 
@@ -46,7 +46,7 @@ Bagian Penyimpanan Cloud dari tab File adalah tempat setiap akun yang terhubung,
 
 - Buka tab **File**.
 - Gulir ke bagian **Penyimpanan Cloud**.
-- Ketuk **Hubungkan ke penyimpanan cloud** dari menu.
+- Ketuk **Hubungkan penyimpanan cloud** dari menu.
 - Pilih layanan penyimpanan cloud dari daftar.
 - Masukkan kredensial Anda di halaman otorisasi resmi yang disediakan oleh penyedia cloud, lalu ketuk **Selesai**.
 
@@ -58,7 +58,7 @@ Jika Anda mengalami masalah, periksa koneksi internet dan login / kata sandi And
 
 ## Layanan Penyimpanan Cloud, Server Media, dan Protokol yang Didukung
 
-Evervideo mendukung berbagai sumber video yang sangat luas. Semua di bawah ini berfungsi dari satu alur Hubungkan ke penyimpanan cloud.
+Evervideo mendukung berbagai sumber video yang sangat luas. Semua di bawah ini berfungsi dari satu alur Hubungkan penyimpanan cloud.
 
 **Penyimpanan cloud pribadi:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo mendukung berbagai sumber video yang sangat luas. Semua di bawah ini b
 
 **Penyimpanan objek kompatibel S3:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan endpoint S3-API lainnya.
 
-**Perpustakaan di perangkat:** perpustakaan Foto (semua video, rekaman layar, album foto) dan perpustakaan aplikasi Music (Album, Genre, Daftar Putar) — keduanya muncul di Perpustakaan Media sehingga Anda tidak perlu menyalin apa pun.
+**Perpustakaan di perangkat:** perpustakaan Foto (semua video, rekaman layar, album foto) dan Perpustakaan iTunes (Album, Genre, Daftar Putar) — keduanya muncul di dalam Perpustakaan sehingga Anda tidak perlu menyalin apa pun.
 
-**Penemuan jaringan lokal:** bagian Perangkat yang Tersedia secara otomatis mencantumkan setiap layanan Bonjour / mDNS di jaringan Wi-Fi Anda — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort dengan drive terpasang, Apple Time Capsule — sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
+**Penemuan jaringan lokal:** Perangkat yang tersedia di bagian Jaringan lokal secara otomatis mencantumkan setiap layanan Bonjour / mDNS di jaringan Wi-Fi Anda — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort dengan drive terpasang, Apple Time Capsule — sehingga Anda dapat mengetuk untuk terhubung tanpa mengetik alamat IP.
 
 Setiap koneksi menggunakan SDK resmi atau protokol terbuka dari layanan, dengan otorisasi berbasis OAuth di mana didukung. Anda dapat menghubungkan beberapa akun dari layanan yang sama (misalnya, dua akun Google Drive, atau baik server Plex maupun Jellyfin) dan menelusurinya berdampingan di bagian Penyimpanan Cloud.
 
@@ -106,9 +106,9 @@ Anda dapat menghubungkan komputer, NAS pribadi, atau perangkat jaringan lain men
 
 ### Hubungkan ke Komputer Menggunakan SMB
 
-- Ketuk **Hubungkan ke penyimpanan cloud → SMB**.
+- Ketuk **Hubungkan penyimpanan cloud → SMB**.
 - Masukkan alamat IP komputer dan nama folder bersama menggunakan format `smb://computer-ip-address/shared-folder-name`.
-- Pilih versi protokol: **Auto**, **SMB1**, atau **SMB2**.
+- Pilih versi protokol: **Otomatis**, **SMB1**, atau **SMB2**.
 - Masukkan login dan kata sandi Anda (jika diperlukan).
 - Ketuk **Selesai**.
 
@@ -126,23 +126,23 @@ Bagikan perpustakaan media yang ada di Windows PC atau NAS menggunakan protokol 
 
 ### Hubungkan Menggunakan FTP, FTPS, atau SFTP
 
-Evervideo juga mendukung protokol transfer file klasik. Untuk menghubungkan server melalui FTP atau FTPS, ketuk Hubungkan ke penyimpanan cloud → FTP, masukkan URL host dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk koneksi terenkripsi), berikan login dan kata sandi Anda, lalu ketuk Selesai. Untuk SFTP (SSH File Transfer Protocol), pilih SFTP dan berikan kata sandi atau pasangan kunci SSH.
+Evervideo juga mendukung protokol transfer file klasik. Untuk menghubungkan server melalui FTP atau FTPS, ketuk Hubungkan penyimpanan cloud → FTP, masukkan URL host dalam bentuk `ftp://server-name` (atau `ftps://server-name` untuk koneksi terenkripsi), berikan login dan kata sandi Anda, lalu ketuk Selesai. Untuk SFTP (SSH File Transfer Protocol), pilih SFTP dan berikan kata sandi atau pasangan kunci SSH.
 
 ### Hubungkan ke Berbagi NFS
 
-Evervideo menyertakan dukungan NFS (Network File System) — berguna untuk host Linux, server BSD, dan perangkat NAS yang lebih suka mengekspos perpustakaan video melalui NFS daripada SMB. Pilih NFS di menu Hubungkan ke penyimpanan cloud, masukkan alamat server dan jalur yang diekspor, dan ketuk Selesai.
+Evervideo menyertakan dukungan NFS (Network File System) — berguna untuk host Linux, server BSD, dan perangkat NAS yang lebih suka mengekspos perpustakaan video melalui NFS daripada SMB. Pilih NFS di menu Hubungkan penyimpanan cloud, masukkan alamat server dan jalur yang diekspor, dan ketuk Selesai.
 
 ## Hubungkan Plex Media Server
 
-Evervideo dapat terhubung langsung ke Plex Media Server dan menelusuri perpustakaan Film, Acara TV, dan Video Rumah Anda. Ketuk Hubungkan ke penyimpanan cloud → Plex, masuk dengan akun Plex Anda, pilih server, dan perpustakaan muncul bersama layanan cloud Anda. Server Plex di jaringan lokal yang sama juga ditemukan secara otomatis di bagian Perangkat yang Tersedia.
+Evervideo dapat terhubung langsung ke Plex Media Server dan menelusuri perpustakaan Film, Acara TV, dan Video Rumah Anda. Ketuk Hubungkan penyimpanan cloud → Plex, masuk dengan akun Plex Anda, pilih server, dan perpustakaan muncul bersama layanan cloud Anda. Server Plex di jaringan lokal yang sama juga ditemukan secara otomatis di Jaringan lokal → Perangkat yang tersedia.
 
 ## Hubungkan Jellyfin atau Emby Server
 
-Baik Jellyfin (open-source) maupun Emby (komersial) server media berfungsi secara native di Evervideo. Ketuk Hubungkan ke penyimpanan cloud → Jellyfin atau Emby, masukkan URL server Anda (biasanya seperti `http://server-ip:8096`) dan kredensial, dan perpustakaan Anda siap untuk di-streaming.
+Baik Jellyfin (open-source) maupun Emby (komersial) server media berfungsi secara native di Evervideo. Ketuk Hubungkan penyimpanan cloud → Jellyfin atau Emby, masukkan URL server Anda (biasanya seperti `http://server-ip:8096`) dan kredensial, dan perpustakaan Anda siap untuk di-streaming.
 
 ## Hubungkan Subsonic atau Navidrome Server
 
-Evervideo menggunakan Subsonic API, yang berarti bekerja dengan Subsonic sendiri, Navidrome, dan setiap server kompatibel Subsonic lainnya — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), dan Ampache. Ketuk Hubungkan ke penyimpanan cloud → Subsonic, masukkan URL server dan kredensial, dan perpustakaan muncul di bagian Penyimpanan Cloud.
+Evervideo menggunakan Subsonic API, yang berarti bekerja dengan Subsonic sendiri, Navidrome, dan setiap server kompatibel Subsonic lainnya — termasuk Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS), dan Ampache. Ketuk Hubungkan penyimpanan cloud → Subsonic, masukkan URL server dan kredensial, dan perpustakaan muncul di bagian Penyimpanan Cloud.
 
 ## Hubungkan Stream RTSP (Kamera IP, TV Langsung, IPTV)
 
@@ -150,18 +150,18 @@ Evervideo memiliki dukungan RTSP native, sehingga Anda dapat mengarahkannya ke s
 
 ## Hubungkan ke Penyimpanan Objek Kompatibel S3
 
-Untuk pengguna self-host dan pengguna canggih yang menggunakan penyimpanan objek cloud, Evervideo menyertakan konektor kompatibel S3. Ketuk Hubungkan ke penyimpanan cloud → Penyimpanan S3, lalu masukkan URL endpoint, wilayah, kunci akses, kunci rahasia, dan nama bucket. Ini bekerja dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan endpoint S3-API lainnya.
+Untuk pengguna self-host dan pengguna canggih yang menggunakan penyimpanan objek cloud, Evervideo menyertakan konektor kompatibel S3. Ketuk Hubungkan penyimpanan cloud → Penyimpanan S3, lalu masukkan URL endpoint, wilayah, kunci akses, kunci rahasia, dan nama bucket. Ini bekerja dengan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, dan endpoint S3-API lainnya.
 
-## Perangkat yang Tersedia
+## Perangkat yang tersedia
 
 Bagian ini menampilkan setiap perangkat di jaringan lokal Anda yang dapat Anda hubungkan dari Evervideo melalui penemuan Bonjour / mDNS — server Plex, Jellyfin, Emby, Synology, QNAP, router AirPort dengan drive terpasang, Apple Time Capsule, dan sebagainya. Untuk membuat koneksi:
 
-- Gulir ke bagian Perangkat yang Tersedia di tab File.
+- Gulir ke bagian Jaringan lokal di tab File dan ketuk Perangkat yang tersedia.
 - Ketuk perangkat yang ingin Anda hubungkan.
 - Jika diperlukan, masukkan detail login Anda untuk menyelesaikan koneksi.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Perangkat yang Tersedia Evervideo di Jaringan Lokal" image="/docs/guide/evervideo/img/evervideo-available-devices.webp" >}}
+  {{< ls-card title="" subtitle="Perangkat yang tersedia Evervideo di Jaringan Lokal" image="/docs/guide/evervideo/img/evervideo-available-devices.webp" >}}
 {{< /cards >}}
 
 ## Wi-Fi Drive
@@ -174,7 +174,7 @@ Wi-Fi Drive memungkinkan Anda mentransfer file secara nirkabel dari komputer ke 
 
 ### Aktifkan Wi-Fi Drive
 
-- Di tab File, gulir ke Penyimpanan Cloud → Hubungkan melalui Wi-Fi untuk membuka layar utama Wi-Fi Drive.
+- Di tab File, gulir ke Komputer → Hubungkan menggunakan Wi-Fi untuk membuka layar utama Wi-Fi Drive.
 - (Opsional) Atur nama pengguna dan kata sandi untuk server web yang tertanam.
 - Ketuk Mulai Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes File Sharing (sekarang Finder File Sharing di macOS Catalina dan yang leb
 
 ## Hubungkan Flash Drive USB atau Kartu SD
 
-Pasang drive USB atau kartu SD ke iPhone, iPad, atau Mac Anda melalui adaptor Lightning-ke-USB / USB-C atau pembaca kartu. Buka File → File di iPhone Ini → Buka Folder, navigasi ke drive, dan pilih file video atau folder. Evervideo memutar file langsung dari drive tanpa menyalinnya ke penyimpanan internal — berguna untuk perpustakaan 4K yang sangat besar.
+Pasang drive USB atau kartu SD ke iPhone, iPad, atau Mac Anda melalui adaptor Lightning-ke-USB / USB-C atau pembaca kartu. Buka File → File di iPhone Ini → Buka folder..., navigasi ke drive, dan pilih file video atau folder. Evervideo memutar file langsung dari drive tanpa menyalinnya ke penyimpanan internal — berguna untuk perpustakaan 4K yang sangat besar.
 
 ## Penjelajahan Folder di Penyimpanan yang Terhubung
 
@@ -232,8 +232,8 @@ Folder Dokumen adalah akar dari semua yang ada di File di Aplikasi Ini. Anda dap
 
 Bagian ini menampilkan video yang ada di perangkat Anda tetapi di aplikasi yang berbeda. Anda dapat mengimpornya ke Evervideo menggunakan pemilih file sistem:
 
-- Ketuk Buka File… untuk memilih file tertentu.
-- Ketuk Buka Folder… untuk memilih seluruh folder.
+- Ketuk Buka file... untuk memilih file tertentu.
+- Ketuk Buka folder... untuk memilih seluruh folder.
 
 Anda juga dapat menggunakan Hubungkan Folder untuk membuat tautan ke folder di perangkat Anda dengan akses baca / tulis — sempurna untuk bekerja dengan folder di iCloud Drive atau drive USB yang terpasang tanpa menyalin apa pun.
 
@@ -245,7 +245,7 @@ Anda juga dapat menggunakan Hubungkan Folder untuk membuat tautan ke folder di p
 
 Di dalam tab File Anda akan melihat beberapa folder khusus yang dibuat dan digunakan Evervideo secara otomatis:
 
-- **Unduhan** — setiap file yang diunduh dari cloud muncul di sini secara default. Sesuaikan di Pengaturan → Manajer File → Simpan File yang Diunduh Ke.
+- **Unduhan** — setiap file yang diunduh dari cloud muncul di sini secara default. Sesuaikan di Pengaturan → Pengelola file → Simpan File yang Diunduh Ke.
 - **Cache Pemutar** — cache pemutar media. Secara default pemutar mengunduh video berikutnya untuk pemutaran yang mulus. Anda dapat menonaktifkan cache di pengaturan aplikasi atau cukup hapus folder ini.
 - **iCloud** — file di folder ini disinkronkan di semua perangkat Anda yang terhubung ke akun iCloud yang sama.
 - **Folder Offline** — saat Anda menandai folder, daftar putar, album, atau genre sebagai tersedia offline, file-filenya diunduh ke folder ini.
@@ -273,13 +273,13 @@ Saat Anda membuka folder, ketuk tombol **"..."** di pojok kanan atas untuk tinda
 
 ## Mode Seleksi
 
-Ketuk **"..."** di pojok kanan atas dan pilih **Pilih** untuk masuk ke mode seleksi. Kotak centang muncul di sebelah setiap file dan folder. Ketuk untuk memilih satu atau beberapa item, lalu lakukan tindakan batch: Putar Berikutnya, Putar Nanti, Tambahkan ke Perpustakaan Media, Tambahkan ke Daftar Putar, Salin, Unggah, Pindahkan, Ganti Nama, atau Hapus.
+Ketuk **"..."** di pojok kanan atas dan pilih **Pilih** untuk masuk ke mode seleksi. Kotak centang muncul di sebelah setiap file dan folder. Ketuk untuk memilih satu atau beberapa item, lalu lakukan tindakan batch: Putar Berikutnya, Putar Nanti, Tambahkan ke perpustakaan, Tambahkan ke daftar putar, Salin, Unggah, Pindahkan, Ganti Nama, atau Hapus.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Mode Seleksi Evervideo di Manajer File" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Jika Anda lebih suka memperlakukan penyimpanan cloud yang terhubung sebagai hanya-baca (untuk mencegah penghapusan tidak sengaja), aktifkan Pengaturan → Manajer File → Edit File Online → Nonaktif untuk menyembunyikan semua operasi destruktif dari UI.
+Jika Anda lebih suka memperlakukan penyimpanan cloud yang terhubung sebagai hanya-baca (untuk mencegah penghapusan tidak sengaja), aktifkan Pengaturan → Pengelola file → Edit File Online → Nonaktif untuk menyembunyikan semua operasi destruktif dari UI.
 
 ## Tindakan File
 
@@ -287,9 +287,8 @@ Ketuk ikon **"..."** dekat judul file untuk memunculkan menu tindakannya:
 
 - **Putar Berikutnya** — masukkan file di bagian atas antrean pemutar.
 - **Putar Nanti** — tambahkan file ke bagian bawah antrean pemutar.
-- **Tambahkan ke Perpustakaan Media** — masukkan file ke perpustakaan media Anda, diatur berdasarkan Album dan Genre.
-- **Tambahkan ke Daftar Putar** — tambahkan file ke daftar putar yang ada atau buat yang baru.
-- **Edit Tag** — buka editor tag bawaan untuk memodifikasi metadata. Untuk file online, file diunduh sementara, diedit, lalu diunggah kembali setelah Anda konfirmasi.
+- **Tambahkan ke perpustakaan** — masukkan file ke perpustakaan media Anda, diatur berdasarkan Album dan Genre.
+- **Tambahkan ke daftar putar** — tambahkan file ke daftar putar yang ada atau buat yang baru.
 - **Tambahkan ke Favorit** — tambahkan file ke daftar favorit Anda untuk akses cepat.
 - **Unduh** — unduh file atau folder ke perangkat Anda untuk penggunaan offline.
 - **Ganti Nama** — ganti nama file langsung di penyimpanan jarak jauh.
@@ -304,8 +303,8 @@ Untuk setiap folder di penyimpanan cloud Anda, tersedia banyak tindakan dengan m
 
 - **Putar Semua** — ganti antrean pemutar saat ini dengan setiap video di folder.
 - **Putar Berikutnya / Putar Nanti** — tambahkan seluruh folder ke antrean.
-- **Tambahkan ke Perpustakaan Media** — masukkan konten folder ke perpustakaan media Anda.
-- **Tambahkan ke Daftar Putar** — tambahkan seluruh folder ke daftar putar.
+- **Tambahkan ke perpustakaan** — masukkan konten folder ke perpustakaan media Anda.
+- **Tambahkan ke daftar putar** — tambahkan seluruh folder ke daftar putar.
 - **Tambahkan ke Favorit** — tambahkan folder ke favorit Anda.
 - **Aktifkan Mode Offline** — selain unduhan sederhana, ini terus memantau folder untuk file baru dan mengunduhnya secara otomatis saat muncul online.
 - **Unduh** — unduh semua konten folder ke perangkat Anda untuk akses offline.
@@ -321,7 +320,7 @@ Di pojok kanan atas tab File terdapat tombol **Transfer** (ikon panah berputar).
   {{< ls-card title="" subtitle="Antrean Transfer File Evervideo" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Anda dapat menjeda, melanjutkan, mencoba ulang transfer yang gagal, menyusun ulang item untuk memprioritaskan unduhan tertentu, atau membatalkannya satu per satu. Anda juga dapat menyesuaikan kecepatan antrean transfer (jumlah tugas paralel maksimum), jenis jaringan (hanya Wi-Fi atau Wi-Fi + Seluler), dan transfer latar belakang di Pengaturan → Manajer File.
+Anda dapat menjeda, melanjutkan, mencoba ulang transfer yang gagal, menyusun ulang item untuk memprioritaskan unduhan tertentu, atau membatalkannya satu per satu. Anda juga dapat menyesuaikan kecepatan antrean transfer (jumlah tugas paralel maksimum), jenis jaringan (hanya Wi-Fi atau Wi-Fi & Data Seluler), dan transfer latar belakang di Pengaturan → Pengelola file.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Tindakan Evervideo pada Antrean Transfer File" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -333,12 +332,6 @@ Mode offline adalah fitur yang berguna yang memungkinkan Anda menonton video fav
 
 Saat Anda menambahkan file baru ke server jarak jauh, file tersebut juga diunduh secara otomatis — sehingga koleksi offline Anda tetap terkini tanpa Anda melakukan apa pun. Untuk menyinkronkan ulang secara manual, ketuk tiga titik di pojok kanan atas folder offline dan pilih Sinkronkan.
 
-Anda dapat menyesuaikan batas waktu sinkronisasi di Pengaturan → Manajer File → Folder Offline yang Disinkronkan → Interval Waktu.
+Anda dapat menyesuaikan batas waktu sinkronisasi di Pengaturan → Pengelola file → Interval sinkronisasi folder offline.
 
 Petunjuk terperinci tersedia [di sini](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalisasi
-
-Di Pengaturan → Personalisasi Anda dapat mengonfigurasi cara tab File disajikan:
-
-- **Gaya Layar File** — Menu Polos (menampilkan daftar folder langsung) atau Menu Dikelompokkan (mengelompokkan konten berdasarkan kategori — Akses Cepat, Folder Khusus, Penyimpanan Cloud, dll.).

@@ -9,7 +9,7 @@ readingTime: 8
 
 {{< ls-author-byline >}}
 
-**Zhrnutie:** Evermusic obsahuje šesť zvukových efektov v reálnom čase — **normalizáciu hlasitosti, kompresor, reverb, crossfeed, delay a skreslenie**. Otvorte ich z ponuky prehrávača **⋯ (Viac) > Zvukové efekty**, alebo cez **Nastavenia > Audio prehrávač > Zvukové efekty**. Ťuknite na efekt, prepnite jeho prepínač do polohy **ZAP** (vpravo hore), vyberte **predvoľbu** a voliteľne otvorte **Pokročilý režim** a dolaďte posuvníky. Každý efekt funguje nezávisle a uplatňuje sa v reálnom čase na všetko, čo prehrávate — lokálne súbory, cloudové streamy aj internetové rádio — bez akéhokoľvek prekódovania.
+**Zhrnutie:** Evermusic obsahuje šesť zvukových efektov v reálnom čase — **normalizáciu hlasitosti, Compressor, Reverb, Crossfeed, Delay a Distortion**. Otvorte ich z ponuky prehrávača **⋯ (Viac) > Zvukové efekty**, alebo cez **Nastavenia > Audio prehrávač > Zvukové efekty**. Ťuknite na efekt, prepnite jeho prepínač do polohy **Zapnuté** (vpravo hore), vyberte **predvoľbu** a voliteľne otvorte **Pokročilý režim** a dolaďte posuvníky. Každý efekt funguje nezávisle a uplatňuje sa v reálnom čase na všetko, čo prehrávate — lokálne súbory, cloudové streamy aj internetové rádio — bez akéhokoľvek prekódovania.
 
 ## Čo sú zvukové efekty Evermusic?
 
@@ -18,11 +18,11 @@ Zvukové efekty menia charakter vášho zvuku počas prehrávania. Evermusic ich
 Efektov je šesť a každý z nich je **nezávislý** — neexistuje jeden hlavný prepínač, takže môžete spustiť jeden, niekoľko alebo všetky naraz:
 
 1. **Normalizácia hlasitosti** — udržiava každú skladbu na konzistentnej hlasitosti.
-2. **Kompresor** — vyrovnáva hlasné a tiché časti v rámci skladby.
+2. **Compressor** — vyrovnáva hlasné a tiché časti v rámci skladby.
 3. **Reverb** — pridáva pocit priestoru, od malej miestnosti až po katedrálu.
 4. **Crossfeed** — spôsobí, že slúchadlá znejú viac ako skutočné reproduktory.
 5. **Delay** — pridáva echo, od tesného slapu po dlhý ambientný dozvuk.
-6. **Skreslenie** — pridáva zrnitosť a lo-fi charakter, pre zábavu.
+6. **Distortion** — pridáva zrnitosť a lo-fi charakter, pre zábavu.
 
 Normalizácia hlasitosti a kompresor sú o **konzistencii a čistote**. Reverb, delay a skreslenie sú **kreatívne efekty**. Crossfeed je nástroj na **pohodlie pri slúchadlách**. Spolu premieňajú Evermusic na malé štúdio vo vrecku.
 
@@ -42,16 +42,16 @@ Na obrazovku zvukových efektov sa dostanete dvoma spôsobmi.
 2. Ťuknite na **Audio prehrávač**.
 3. Ťuknite na **Zvukové efekty**.
 
-Tak či onak sa dostanete na zoznam **Zvukových efektov**, ktorý zobrazuje všetkých šesť efektov v tomto poradí: **Normalizácia hlasitosti, Kompresor, Reverb, Crossfeed, Delay, Skreslenie**. Ťuknutím na ktorýkoľvek z nich otvoríte jeho editor.
+Tak či onak sa dostanete na zoznam **Zvukových efektov**, ktorý zobrazuje všetkých šesť efektov v tomto poradí: **Normalizácia hlasitosti, Compressor, Reverb, Crossfeed, Delay, Distortion**. Ťuknutím na ktorýkoľvek z nich otvoríte jeho editor.
 
 ## Ako funguje editor každého efektu
 
 Každý editor efektu sleduje rovnaký jednoduchý vzor, takže keď sa naučíte jeden, poznáte ich všetky:
 
-- **Prepínač zapnutia (vpravo hore).** Zapne alebo vypne efekt. Každý efekt je predvolene vypnutý. Keď je vypnutý, ovládacie prvky sú stlmené.
+- **Prepínač zapnutia (vpravo hore).** Prepne efekt do stavu **Zapnuté** alebo **Vypnuté**. Každý efekt je predvolene vypnutý. Keď je vypnutý, ovládacie prvky sú stlmené.
 - **Prepínač Jednoduchý / Pokročilý (vpravo hore).** *Jednoduchý* režim zobrazuje len zoznam predvolieb s popismi v zrozumiteľnom jazyku — najjednoduchší spôsob, ako získať dobrý zvuk jedným ťuknutím. *Pokročilý* režim pridáva posuvníky na jemné doladenie.
 - **Výber predvoľby.** Rad predvoľbových „bublín“ na výšku alebo stĺpec predvolieb na šírku. Vyberte si východiskový bod a potom upravte podľa chuti.
-- **Posuvníky (Pokročilý režim).** Každý posuvník zobrazuje svoju aktuálnu hodnotu a má malé tlačidlo **reset** (kruhová šípka) na návrat k predvolenej hodnote. Úprava ktoréhokoľvek posuvníka prepne efekt do stavu **Manuálne**, takže vždy viete, kedy ste sa odklonili od predvoľby.
+- **Posuvníky (Pokročilý režim).** Každý posuvník zobrazuje svoju aktuálnu hodnotu a má malé tlačidlo **reset** (kruhová šípka) na návrat k predvolenej hodnote. Úprava ktoréhokoľvek posuvníka prepne efekt do stavu **Manuálny**, takže vždy viete, kedy ste sa odklonili od predvoľby.
 
 Zmeny sa ukladajú automaticky. Nižšie je uvedené, čo každý efekt robí a ako ho nastaviť.
 
@@ -63,12 +63,12 @@ Zmeny sa ukladajú automaticky. Nižšie je uvedené, čo každý efekt robí a 
 
 **Pokročilé ovládacie prvky:**
 
-- **Cieľová hlasitosť** — hlasitosť, ku ktorej je vyrovnaná každá skladba, zobrazená v LUFS. Vyššia (napríklad −14 LUFS) spôsobí, že všetko hrá celkovo hlasnejšie; nižšia (−23 LUFS) je tichšia a pokojnejšia.
+- **Target loudness** (cieľová hlasitosť) — hlasitosť, ku ktorej je vyrovnaná každá skladba, zobrazená v LUFS. Vyššia (napríklad −14 LUFS) spôsobí, že všetko hrá celkovo hlasnejšie; nižšia (−23 LUFS) je tichšia a pokojnejšia.
 - **Max boost** — obmedzuje, o koľko možno zosilniť tichú skladbu, v dB. Vyššie hodnoty priblížia jemné nahrávky k cieľu.
 
 **Ako to používať:** Zapnite ho a zvoľte **Standard** pre hlasitosť v štýle streamovania, alebo **Night** pre konzistentné, tiché počúvanie v neskorých večerných hodinách. Skvelé pre náhodne prehrávané playlisty, ktoré miešajú staré a nové nahrávky.
 
-## Kompresor
+## Compressor
 
 **Čo robí:** V rámci jednej skladby môžu byť tiché časti príliš jemné a hlasné časti príliš hlasné. Kompresor ich približuje k sebe, takže je celá skladba ľahko počuteľná — v aute, počas behu alebo kdekoľvek v hluku. Je to plnohodnotný dynamický procesor postavený na Apple `AUDynamicsProcessor`.
 
@@ -126,7 +126,7 @@ Zmeny sa ukladajú automaticky. Nižšie je uvedené, čo každý efekt robí a 
 
 **Ako to používať:** Zapnite ho a začnite s **Slapback** alebo **Tape Echo** pre jemnú hĺbku, alebo **Ambient** a **Dub** pre dlhé, priestranné dozvuky.
 
-## Skreslenie
+## Distortion
 
 **Čo robí:** Spôsobí, že hudba znie drsne a zrnito, ako pokazený reproduktor alebo lo-fi prenos. Je to kreatívny efekt pre zábavu, nie nástroj na vernosť, takže ho používajte striedmo. Postavený na Apple `AVAudioUnitDistortion`.
 
@@ -157,7 +157,7 @@ Fungujú aj popri **10-pásmovom grafickom ekvalizéri** Evermusic a jeho **preh
 - **Začnite v Jednoduchom režime.** Najprv vyberte predvoľbu; Pokročilý režim otvorte iba vtedy, keď chcete jemne doladiť.
 - **Menej je viac** pri reverbe, delayi a skreslení — ponechajte Mix striedmy pre muzikálne výsledky.
 - **Crossfeed je pre slúchadlá**, nie pre reproduktory.
-- **Normalizácia hlasitosti + kompresor** spolu dávajú najkonzistentnejší, ľahko počuteľný výsledok pre zmiešané playlisty a počúvanie v aute.
+- **Normalizácia hlasitosti + Compressor** spolu dávajú najkonzistentnejší, ľahko počuteľný výsledok pre zmiešané playlisty a počúvanie v aute.
 - Každý posuvník má tlačidlo **reset**, ak sa chcete vrátiť k jeho predvolenej hodnote.
 
 ## Často kladené otázky

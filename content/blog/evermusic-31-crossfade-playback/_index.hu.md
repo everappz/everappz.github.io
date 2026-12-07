@@ -28,42 +28,42 @@ A crossfade kiküszöböli a csendet a számok között az egyik dal végének a
 - DJ-stílusú lejátszási listákhoz
 - Folyamatos háttérhallgatáshoz
 
-A crossfade időtartamát **3-tól 15 másodpercig** állíthatod, vagy teljesen kikapcsolhatod.
+A crossfade időtartamát **3-tól 15 másodpercig** állíthatja, vagy teljesen kikapcsolhatja.
 
-`Settings → Audio Player → Crossfade Playback`
+`Beállítások → Hanglejátszó → Átúsztatott lejátszás`
 
 ### Újratervezett zenei könyvtár
 
 A zenei könyvtár felülete a sebesség és az áttekinthetőség érdekében lett újjáépítve:
 
-- Böngéssz dalok, előadók és albumok között tisztább elrendezésben
-- Koppints a **Szinkronizálás** gombra a frissítéshez, miután új számokat töltöttél fel a felhőtárolóba
+- Böngésszen dalok, előadók és albumok között tisztább elrendezésben
+- Koppintson a **Szinkronizálás** gombra a frissítéshez, miután új számokat töltött fel a felhőtárolóba
 - Rendezés név, méret, számszám, album vagy előadó szerint
-- Állítsd be a **metaadat-olvasási sebességet** a teljesítmény és az akkumulátor-élettartam egyensúlyához
+- Állítsa be a **metaadat-olvasási sebességet** a teljesítmény és az akkumulátor-élettartam egyensúlyához
 
-`Settings → Music Library → Metadata Reading`
+`Beállítások → Könyvtár → Metaadatok vizsgálata`
 
 ### Zenei könyvtár biztonsági mentése és visszaállítása
 
-Védd meg zenei adataidat egykoppintásos biztonsági mentéssel:
+Védje meg zenei adatait egykoppintásos biztonsági mentéssel:
 
 - Biztonsági mentést készít lejátszási listákról, dal-metaadatokról, borítóképekről és alkalmazásbeállításokról
-- Egyetlen archív fájlt ment a csatlakoztatott felhőtárolódba
-- Állíts vissza mindent egyetlen koppintással bármely eszközön
+- Egyetlen archív fájlt ment a csatlakoztatott felhőtárolójába
+- Állítson vissza mindent egyetlen koppintással bármely eszközön
 
-`Settings → Backup & Restore`
+`Beállítások → Biztonsági mentés és visszaállítás`
 
 ### Továbbfejlesztett hanglejátszó várólista
 
 Az új várólista-vezérlők nagyobb rugalmasságot biztosítanak:
 
-- **Lejátszás következőként** — szúrj be egy dalt közvetlenül az aktuális szám után
-- **Lejátszás később** — adj hozzá dalokat a várólista végéhez
+- **Következő lejátszása** — szúrjon be egy dalt közvetlenül az aktuális szám után
+- **Lejátszás később** — adjon hozzá dalokat a várólista végéhez
 - Számok átrendezése vagy eltávolítása egyszerű mozdulatokkal
 
 ### iPod könyvtár integráció
 
-Böngészd az iPod könyvtáradat közvetlenül az Evermusic kezdőképernyőjéről. iPod számokat adhatsz hozzá a lejátszási várólistádhoz, vagy átmásolhatod őket az alkalmazás Fájlok szekciójába.
+Böngéssze iPod könyvtárát közvetlenül az Evermusic kezdőképernyőjéről. iPod számokat adhat hozzá a lejátszási várólistájához, vagy átmásolhatja őket az alkalmazás Fájlok szekciójába.
 
 Elérhető kategóriák:
 
@@ -74,35 +74,36 @@ Elérhető kategóriák:
 
 ### Felhőfiók szerkesztése
 
-Szerkeszd a bejelentkezési adatokat bármely csatlakoztatott felhőszolgáltatáshoz a fiók eltávolítása és újbóli hozzáadása nélkül. Ez időt takarít meg, amikor jelszavak változnak vagy tokenek lejárnak.
+Szerkessze a bejelentkezési adatokat bármely csatlakoztatott felhőszolgáltatáshoz a fiók eltávolítása és újbóli hozzáadása nélkül. Ez időt takarít meg, amikor jelszavak változnak vagy tokenek lejárnak.
 
 ### Továbbfejlesztett címkeszerkesztő
 
-A **Hang címkeszerkesztő** most megbízhatóbban kezeli a metaadat-javítást:
+Az **Audiocímke-szerkesztő** most megbízhatóbban kezeli a metaadat-javítást:
 
-- Használd az **Azonosítás** műveletet a fájlnevek szkenneléséhez és az ID3 címkék automatikus frissítéséhez
-- Javíts hibás metaadatokat vagy adj hozzá hiányzó albuminformációkat tételesen
+- Használja az **Audiocímkék automatikus keresése** műveletet a fájlnevek szkenneléséhez és az ID3 címkék automatikus frissítéséhez
+- Javítson hibás metaadatokat vagy adjon hozzá hiányzó albuminformációkat tételesen
 
-[Töltsd le az Evermusic-ot az App Store-ból](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) és próbáld ki ezeket a funkciókat még ma.
+[Töltse le az Evermusic-ot az App Store-ból](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) és próbálja ki ezeket a funkciókat még ma.
 
 ---
 
 ## Gyakran ismételt kérdések
 
 {{% ls-details title="Mi a crossfade lejátszás az Evermusic-ban?" closed="true" %}}
-A crossfade lejátszás egy szám végét a következő elejébe keveri, zökkenőmentes átmeneteket hozva létre. Az időtartamot 3 és 15 másodperc között állíthatod be a Settings → Audio Player → Crossfade Playback menüben.
+A crossfade lejátszás egy szám végét a következő elejébe keveri, zökkenőmentes átmeneteket hozva létre. Az időtartamot 3 és 15 másodperc között állíthatja be a Beállítások → Hanglejátszó → Átúsztatott lejátszás menüben.
 {{% /ls-details %}}
 
 {{% ls-details title="Készíthetek biztonsági mentést az Evermusic lejátszási listáimról felhőtárolóba?" closed="true" %}}
-Igen. Az Evermusic 3.1 lehetővé teszi a teljes könyvtárad biztonsági mentését — beleértve a lejátszási listákat, metaadatokat, borítóképeket és beállításokat — bármely csatlakoztatott felhőszolgáltatásba egyetlen fájlként.
+Igen. Az Evermusic 3.1 lehetővé teszi a teljes könyvtára biztonsági mentését — beleértve a lejátszási listákat, metaadatokat, borítóképeket és beállításokat — bármely csatlakoztatott felhőszolgáltatásba egyetlen fájlként.
 {{% /ls-details %}}
 
 {{% ls-details title="Támogatja az Evermusic az iPod könyvtár böngészést?" closed="true" %}}
-Igen. Böngészheted az iPod könyvtáradat lejátszási listák, albumok, előadók és műfajok szerint közvetlenül az Evermusic kezdőképernyőjéről, és számokat adhatsz hozzá a várólistádhoz.
+Igen. Böngészheti iPod könyvtárát lejátszási listák, albumok, előadók és műfajok szerint közvetlenül az Evermusic kezdőképernyőjéről, és számokat adhat hozzá a várólistájához.
 {{% /ls-details %}}
 
 {{% ls-details title="Hogyan javíthatom ki a hibás dalcímkéket az Evermusic-ban?" closed="true" %}}
-Használd a beépített címkeszerkesztőt és koppints az Azonosítás műveletre. Az Evermusic átvizsgálja a fájlneveidet és automatikusan javított metaadatokkal frissíti az ID3 címkéket.
+Használja a beépített címkeszerkesztőt, és koppintson az Audiocímkék automatikus keresése műveletre. Az Evermusic átvizsgálja a fájlneveit
+ és automatikusan javított metaadatokkal frissíti az ID3 címkéket.
 {{% /ls-details %}}
 
 {{% ls-details title="Milyen felhőszolgáltatásokat támogat az Evermusic?" closed="true" %}}

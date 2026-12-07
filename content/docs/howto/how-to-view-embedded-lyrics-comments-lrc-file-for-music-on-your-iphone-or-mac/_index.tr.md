@@ -10,7 +10,7 @@ keywords: ["gömülü şarkı sözleri iPhone görüntüle", "Evermusic şarkı 
 {{< ls-author-byline >}}
 
 
-**TL;DR:** iPhone ve Mac için Evermusic, herhangi bir ses parçası için gömülü şarkı sözlerini, yorum etiketlerini ve harici .lrc dosyalarını görüntüler. Oynatıcıyı açın, **Daha fazla eylem** düğmesine dokunun, ardından şarkı sözlerini üç modda görüntülemek için **Yorumlar** öğesini seçin: Yorumlar, Gömülü Şarkı Sözleri ve LRC Dosyası.
+**TL;DR:** iPhone ve Mac için Evermusic, herhangi bir ses parçası için gömülü şarkı sözlerini, yorum etiketlerini ve harici .lrc dosyalarını görüntüler. Oynatıcıyı açın, **Daha fazla eylem** düğmesine dokunun, ardından şarkı sözlerini üç modda görüntülemek için **Şarkı Sözleri** öğesini seçin: Yorumlar, Gömülü Şarkı Sözleri ve LRC Dosyası.
 
 **Evermusic** uygulamasını kullanarak iPhone veya Mac'inizde müziğiniz için gömülü şarkı sözlerini nasıl kolayca görüntüleyeceğinizi keşfedin. İster metin, ister şarkı sözleri, yorumlar veya LRC dosyaları olsun, bu kılavuz şarkı sözlerinize nasıl erişeceğinizi ve bunların keyfini çıkaracağınızı adım adım gösterecektir.
 
@@ -25,10 +25,10 @@ keywords: ["gömülü şarkı sözleri iPhone görüntüle", "Evermusic şarkı 
 3. Sağ üst köşedeki **Daha fazla eylem** düğmesine dokunun.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. **Yorumlar** menü öğesini seçin.  
+4. **Şarkı Sözleri** menü öğesini seçin.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. **Parça Yorumları** ekranında, üç görüntüleme modu arasında geçiş yapmak için kaydırın:
+5. **Şarkı Sözleri** ekranında, üç görüntüleme modu arasında geçiş yapmak için kaydırın:
    - **Yorumlar**
    - **Gömülü Şarkı Sözleri**
    - **LRC Dosyası**
@@ -48,17 +48,17 @@ keywords: ["gömülü şarkı sözleri iPhone görüntüle", "Evermusic şarkı 
 
 ## Ses Oynatıcıdan Hızlı Yorum Erişimini Etkinleştirme
 
-Ses oynatıcı ekranındaki görünüm değiştiricisini kullanarak **Kapak Resmi**, **Sıra** ve **Yorumlar** görünümleri arasında geçiş yapabilirsiniz.
+Ses oynatıcı ekranındaki görünüm değiştiricisini kullanarak **Kapak Resmi**, **Sıra** ve **Şarkı Sözleri** görünümleri arasında geçiş yapabilirsiniz.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. **Ayarlar > Ses Oynatıcı > Kişiselleştirme** bölümüne gidin
-2. **Ana Ekrandaki Düğmeler** bölümüne kaydırın
-3. **Yorumlar** menü öğesini etkinleştirin
+2. **Ana ekrandaki işlemler** bölümüne kaydırın
+3. **Şarkı Sözleri** menü öğesini etkinleştirin
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Ana oynatıcıya dönün ve görünümler arasında geçiş yapıp **Yorumlar** ekranına ulaşmak için **ses sırası düğmesine** birkaç kez dokunun.
+Ana oynatıcıya dönün ve görünümler arasında geçiş yapıp **Şarkı Sözleri** ekranına ulaşmak için **ses sırası düğmesine** birkaç kez dokunun.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Ana oynatıcıya dönün ve görünümler arasında geçiş yapıp **Yorumlar** 
 ## SSS
 
 {{% ls-details title="iPhone'umda gömülü şarkı sözlerini nasıl görüntülerim?" closed="true" %}}
-Evermusic'i açın, bir şarkı çalın, tam ekran oynatıcıda Daha fazla eylem düğmesine dokunun ve Yorumlar'ı seçin. Ses dosyasının etiketlerinde saklanan şarkı sözlerini görmek için Gömülü Şarkı Sözleri sekmesine kaydırın.
+Evermusic'i açın, bir şarkı çalın, tam ekran oynatıcıda Daha fazla eylem düğmesine dokunun ve Şarkı Sözleri'ni seçin. Ses dosyasının etiketlerinde saklanan şarkı sözlerini görmek için Gömülü Şarkı Sözleri sekmesine kaydırın.
 {{% /ls-details %}}
 
 {{% ls-details title="LRC dosyası nedir ve nasıl çalışır?" closed="true" %}}

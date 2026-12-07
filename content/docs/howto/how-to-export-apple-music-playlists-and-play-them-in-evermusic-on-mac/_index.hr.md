@@ -76,7 +76,7 @@ Otvorite **karticu Popisi** u aplikaciji.
   {{< ls-card title="" subtitle="Otvorite Popise u Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/4-evermusic-playlists.webp" >}}
 {{< /cards >}}
 
-Dodirnite gumb **Dodaj** i odaberite **Uvezi popis**.
+Dodirnite gumb **Dodati** i odaberite **Uvesti popis za reprodukciju**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Uvezite popis u Evermusic" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/5-evermusic-import-playlist.webp" >}}
@@ -134,14 +134,14 @@ Evermusic i Flacbox nude napredne značajke upravljanja popisima.
 Jedna od njih je mogućnost arhiviranja popisa u **ZIP datoteku**, koja uključuje datoteku popisa i sve pjesme.  
 Ovo čini prijenos popisa na drugi uređaj brzim i pouzdanim.
 
-Jednostavno odaberite **Više radnji → Dodaj u arhivu** iz izbornika popisa.
+Jednostavno odaberite **Više radnji → Dodati u arhivu** iz izbornika popisa.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Otvorite više radnji za popis" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/14-more-actions-playlist.webp" >}}
 {{< /cards >}}
 
-Nakon odabira **Dodaj u arhivu**, pričekajte kratko dok aplikacija obrađuje popis.  
-Nakon završetka arhiviranja, vidjet ćete **obavijest o uspjehu**. Dodirnite **Prikaži datoteku** da aplikacija otkrije novostvorenu ZIP arhivu.
+Nakon odabira **Dodati u arhivu**, pričekajte kratko dok aplikacija obrađuje popis.  
+Nakon završetka arhiviranja, vidjet ćete **obavijest o uspjehu**. Dodirnite **Prikazati datoteku** da aplikacija otkrije novostvorenu ZIP arhivu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Arhiviranje završeno" image="/docs/howto/how-to-export-apple-music-playlists-and-play-them-in-evermusic-on-mac/15-archiving-completed.webp" >}}

@@ -80,9 +80,9 @@ Within the Local Files screen, you’ll encounter several special folders that F
 
 All files downloaded from a cloud storage service will appear here by default. You can customize this behavior in Settings → File Manager → Save Downloaded Files To.
 
-## Audio Player
+## Playback Cache
 
-This is the audio player cache folder. By default, the audio player downloads upcoming songs in the player queue to apply crossfade and optimize playback. You can disable the audio player cache in app settings or simply delete this folder from Local Files to free up space.
+This is the audio player cache folder. By default, the audio player downloads upcoming songs in the player queue to optimize playback. You can disable the audio player cache in app settings or simply delete this folder from Local Files to free up space.
 
 ## iCloud
 
@@ -102,13 +102,13 @@ Shows files and folders stored in the app’s Documents directory and iCloud Dri
 
 ### Files on This iPhone / iPad / Mac
 
-Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose **Open Files…** to select files or **Open Folders…** to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
+Shows files located on your device but in different applications. You can import them into this application using the system file picker. To activate the picker, choose **Open the Files…** to select files or **Open the Folders…** to select folders. Detailed instructions on how to import local music stored on your iPhone or Mac are available [here](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Connected Device Folders" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-You can also connect a folder located on your device and have quick access to its content. Use the **Connect a Folder** menu item and choose a folder located on your device. Tap **Done**, and the app creates a link to that folder with read / write access, allowing you to manage files directly from this app. To disconnect a folder located on your device, tap the **More Actions** button and choose **Disconnect**.
+You can also connect a folder located on your device and have quick access to its content. Use the **Connect a Folder** menu item and choose a folder located on your device. Tap **Done**, and the app creates a link to that folder with read / write access, allowing you to manage files directly from this app. To disconnect a folder located on your device, tap the **More Actions** button and choose **Disconnect Folder**.
 
 ## Import Files Located on Connected USB Flash Drives
 
@@ -131,8 +131,8 @@ If you need to edit several files, activate selection mode by tapping the **More
 
 - **Play Next** — add selected files or folders to the top of the player queue with the current sort order.
 - **Play Later** — add selected files or folders to the bottom of the player queue with the current sort order.
-- **Add to Music Library** — include selected files or folders in the music library.
-- **Add to a Playlist** — add selected files or folders to a playlist.
+- **Add to Library** — include selected files or folders in the music library.
+- **Add to Playlist** — add selected files or folders to a playlist.
 - **Copy** — create a copy of the selected file or folder.
 - **Upload** — upload the selected file or folder to remote storage.
 - **Move** — relocate the selected file or folder to a different location on the device.
@@ -150,8 +150,8 @@ For every file or folder in the app, several actions are available, accessible b
 - **Play All** — replace the player queue with items from the selected folder.
 - **Play Next** — add the file or folder to the top of the player queue.
 - **Play Later** — add the file or folder to the bottom of the player queue.
-- **Add to Music Library** — include selected files or folders in the music library.
-- **Add to a Playlist** — add the file or folder to a playlist. If you create a playlist from a folder, a playlist name will be automatically assigned.
+- **Add to Library** — include selected files or folders in the music library.
+- **Add to Playlist** — add the file or folder to a playlist. If you create a playlist from a folder, a playlist name will be automatically assigned.
 - **Add to Favorites** — mark selected files or folders as favorites.
 - **Edit Audio Tags** — open the built-in tag editor to change audio tags for the selected file.
 - **Rename** — modify the name of the selected file or folder.

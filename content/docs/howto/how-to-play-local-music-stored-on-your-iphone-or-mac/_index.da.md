@@ -28,7 +28,7 @@ For at begynde din rejse ind i verdenen af lokal musik på din iPhone og Mac, st
 
 ## Trin 2: Afspilning af lokale filer på din enhed
 
-Når du har installeret applikationen, åbn skærmen "Lokale filer" og rul ned til sektionen "Filer på denne iPhone". Derfra vælger du "Åbn filer..." hvis du skal vælge flere lydfiler eller "Åbn mappe..." hvis du vil vælge en musikmappe. Appen vil scanne mappens indhold, og alle fundne lydfiler vil blive valgt.
+Når du har installeret applikationen, åbn skærmen "Lokale filer" og rul ned til sektionen "Filer på denne iPhone". Derfra vælger du "Åbn filerne..." hvis du skal vælge flere lydfiler eller "Åbn en mappe..." hvis du vil vælge en musikmappe. Appen vil scanne mappens indhold, og alle fundne lydfiler vil blive valgt.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,11 +40,11 @@ Naviger til din musikmappe og tryk på "Åbn" for at bekræfte det aktuelle mapp
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternativt, hvis du valgte "Åbn filer..." i starten, vælg de filer du vil åbne og tryk på "Åbn" for at bekræfte dit valg.
+Alternativt, hvis du valgte "Åbn filerne..." i starten, vælg de filer du vil åbne og tryk på "Åbn" for at bekræfte dit valg.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Efter at have trykket på "Åbn" vises en fuldskærms lydafspiller, og filerne tilføjes til afspilningskøen. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken. Hvis du foretrækker at kopiere filer til applikationen hver gang du åbner dem, naviger til **Indstillinger** - "Filhåndtering" - "Kopier filer ved åbning" og vælg "Kopier altid filer ved åbning".
+Efter at have trykket på "Åbn" vises en fuldskærms lydafspiller, og filerne tilføjes til afspilningskøen. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken. Hvis du foretrækker at kopiere filer til applikationen hver gang du åbner dem, naviger til **Indstillinger** - "Filhåndtering" - "Ved åbning af eksterne filer i denne app" og vælg "Kopiér altid filer ved åbning".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -74,11 +74,11 @@ Din mappe vil blive tilføjet til "Favoritfiler", hvilket giver dig hurtig adgan
 
 Hvis du vil gøre mere end blot at afspille lydfiler på din iPhone eller iPad og foretrækker at organisere dem i dit musikbibliotek, følg disse trin:
 
-1. Åbn skærmen "Musikbibliotek".
+1. Åbn skærmen "Bibliotek".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Tryk på knappen med tre prikker i øverste højre hjørne og vælg "+ Tilføj musik".
+2. Tryk på knappen med tre prikker i øverste højre hjørne og vælg "+ Tilføj filer".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Hvis du vil gøre mere end blot at afspille lydfiler på din iPhone eller iPad o
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filer..."
+4. Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filerne..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -98,7 +98,7 @@ Hvis du vil gøre mere end blot at afspille lydfiler på din iPhone eller iPad o
 
 For at tilføje lokale filer på din enhed til en afspilningsliste, følg disse trin:
 
-1. Åbn skærmen **Afspilningslister**.
+1. Åbn skærmen **Playlister**.
 2. Tryk på mere-knappen i øverste højre hjørne.
 3. Vælg "+ Ny afspilningsliste" fra menuen.
 
@@ -112,7 +112,7 @@ For at tilføje lokale filer på din enhed til en afspilningsliste, følg disse 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filer..."
+6. Rul ned til sektionen "Filer på denne iPhone" og tryk på "Åbn filerne..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic afspiller MP3, WAV, AAC, M4A og andre standardformater. Flacbox tilfø
 {{% /ls-details %}}
 
 {{% ls-details title="Kopierer disse apps filer til appens lager?" closed="true" %}}
-Som standard afspilles filer fra deres oprindelige placering uden at blive kopieret. For at ændre denne adfærd, aktivér "Kopier altid filer ved åbning" i **Indstillinger** > Filhåndtering.
+Som standard afspilles filer fra deres oprindelige placering uden at blive kopieret. For at ændre denne adfærd, aktivér "Kopiér altid filer ved åbning" i **Indstillinger** > Filhåndtering.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg organisere lokal musik efter kunstner og album?" closed="true" %}}

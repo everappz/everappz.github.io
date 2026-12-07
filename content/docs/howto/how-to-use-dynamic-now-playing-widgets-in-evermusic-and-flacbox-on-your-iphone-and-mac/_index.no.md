@@ -26,10 +26,10 @@ For å legge til widgeten på Mac-en din:
 
    {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_aac9a1f8c7f14cf2bfff623db541f65d~mv2.png" width="400" >}}
 
-2. Bla ned for å finne Evermusic eller Flacbox og velg ønsket widgetstørrelse (Liten, Medium, Stor).
+2. Bla ned for å finne Evermusic eller Flacbox og velg ønsket widgetstørrelse (Liten, Middels, Stor).
 
    - **Liten**: Grunnleggende avspillingskontroll og legg til favoritter-handling  
-   - **Medium**: Inkluderer ekstra hoppeknapper  
+   - **Middels**: Inkluderer ekstra hoppeknapper  
    - **Stor**: Inkluderer ekstra hoppeknapper og lydbokmerkefunksjon
 
    {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_ef50a88f9b1b4d12b7dbbcadccaa312d~mv2.png" width="400" >}}
@@ -61,7 +61,7 @@ Hver gang du trykker på **Lydbokmerke**-knappen, opprettes et nytt bokmerke for
 
 For å aktivere sømløs avspillingsfortsettelse:
 
-1. I appen, gå til **Innstillinger > Audio Player > Generelt** og aktiver **Lagre Lydspillerstatus**.  
+1. I appen, gå til **Innstillinger > Lydavspiller > Generelt** og aktiver **Lagre avspillingskø**. For også å gjenoppta hver fil fra nøyaktig der du stoppet, aktiver **Lagre avspillingsposisjon**.  
 2. Med denne innstillingen aktivert, hvis appen er lukket eller fjernet, vil widgeten vise en aktiv avspillingsknapp. Ved å trykke på den åpnes appen i bakgrunnen og avspillingen gjenopptas fra siste lagrede posisjon.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -83,11 +83,11 @@ Ja. På iOS 17 og macOS 14 Sonoma er widgetknappene interaktive og kontrollerer 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvilken widgetstørrelse bør jeg velge?" closed="true" %}}
-Velg Liten for grunnleggende spill/pause og favoritter. Velg Medium hvis du vil ha hoppeknapper. Velg Stor hvis du også vil ha lydbokmerker.
+Velg Liten for grunnleggende spill/pause og favoritter. Velg Middels hvis du vil ha hoppeknapper. Velg Stor hvis du også vil ha lydbokmerker.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg bruke widgeten til å gjenoppta en lydbok?" closed="true" %}}
-Ja. Aktiver "Lagre Lydspillerstatus" i Innstillinger, og widgeten vil gjenoppta avspillingen fra din siste posisjon selv etter at appen har blitt lukket.
+Ja. Aktiver "Lagre avspillingskø" og "Lagre avspillingsposisjon" i Innstillinger > Lydavspiller > Generelt, og widgeten vil gjenoppta avspillingen fra din siste posisjon selv etter at appen har blitt lukket.
 {{% /ls-details %}}
 
 {{% ls-details title="Er widgetene tilgjengelige på iPad?" closed="true" %}}

@@ -1,7 +1,7 @@
 ---
 title: "Conexiones"
 date: 2020-02-01
-description: "Aprende a conectar almacenamiento en la nube, NAS y tu computadora a Evertag. Accede y edita archivos de audio directamente desde almacenamiento en la nube, NAS personal o Mac/PC."
+description: "Aprende a conectar almacenamiento en la nube, NAS y tu ordenador a Evertag. Accede y edita archivos de audio directamente desde almacenamiento en la nube, NAS personal o Mac/PC."
 keywords: [
   "configuración cloud Evertag", "conectar iCloud a Evertag", "acceso a archivos SMB iOS",
   "editor de etiquetas de audio WebDAV", "edición de metadatos NAS", "Wi-Fi Drive Evertag",
@@ -20,12 +20,12 @@ En esta pantalla, puedes conectar varias fuentes que contienen tus archivos de a
 
 ## Acceso rápido
 
-En la parte superior de la pantalla Conexiones encontrarás una lista de **Acceso rápido**. Cualquier carpeta en la nube que agregues a favoritos — incluso una enterrada varios niveles de profundidad — aparece aquí para que puedas acceder a ella sin navegar por las carpetas principales cada vez.
+En la parte superior de la pestaña Archivos encontrarás una lista de **Acceso rápido**. Cualquier carpeta en la nube que añadas a favoritos — incluso una enterrada varios niveles de profundidad — aparece aquí para que puedas acceder a ella sin navegar por las carpetas principales cada vez.
 
 ## Conectar a almacenamiento en la nube
 
-- Abre la pestaña «Conexiones»
-- Selecciona «Conectar a almacenamiento en la nube» del menú
+- Abre la pestaña «Archivos» (en iPad y Mac, usa la sección Conexiones de la barra lateral)
+- Selecciona «Conectar un almacenamiento en la nube» del menú
 - Elige un servicio de almacenamiento en la nube de la lista
 - Ingresa tus credenciales y toca «Hecho».
 
@@ -42,7 +42,7 @@ Usamos solo SDKs oficiales y conexiones seguras para interactuar con los servici
 
 Cuando introduces tu nombre de usuario y contraseña, la aplicación te muestra la página de autorización oficial proporcionada por el proveedor del servicio en la nube, y todo el proceso de autorización ocurre fuera de la aplicación. El proveedor del servicio en la nube envía un token de autenticación a la aplicación tras la autorización exitosa, y ese token se usa para hacer llamadas a la API.
 
-Un token de autenticación es una clave digital que permite que aplicaciones de terceros interactúen con el almacenamiento en la nube. El token de autenticación se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio de nube conectado al dispositivo, y esos archivos se colocarán en el directorio «Documents» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.
+Un token de autenticación es una clave digital que permite que aplicaciones de terceros interactúen con el almacenamiento en la nube. El token de autenticación se almacena en tu dispositivo en un almacenamiento seguro del sistema llamado Keychain. Puedes descargar tus archivos del servicio de nube conectado al dispositivo, y esos archivos se colocarán en el directorio «Documentos» de la app. Puedes eliminar esos archivos en cualquier momento usando el gestor de archivos integrado.
 
 La aplicación no comparte ninguna información de la cuenta de nube conectada. Puedes revocar el acceso a tu cuenta de nube en cualquier momento abriendo la página de configuración de la cuenta en tu navegador web.
 
@@ -60,15 +60,15 @@ También puedes desconectar las cuentas de nube conectadas en la aplicación, y 
   - **Ajustes**: Para modificar la configuración o los datos de autenticación del servicio en la nube, elige «Ajustes». A veces, puede que necesites reautorizar el servicio de nube conectado si el token de autorización ha expirado.
   - **Desconectar**: Si deseas cortar completamente la conexión entre la app y el servicio en la nube, selecciona «Desconectar». Ten en cuenta que elegir esta opción eliminará todas las canciones asociadas a este servicio de nube de la biblioteca musical de tu app, pero permanecerán en el servidor.
 
-## Conectar a Computadora o NAS
+## Conectar a Ordenador o NAS
 
-También puedes conectar tu computadora, NAS personal u otros dispositivos de red usando el protocolo SMB, DLNA o WebDAV.
+También puedes conectar tu ordenador, NAS personal u otros dispositivos de red usando el protocolo SMB, DLNA o WebDAV.
 
-## Conectar a computadora usando SMB
+## Conectar a ordenador usando SMB
 
-- Toca «Conectar a almacenamiento en la nube» → SMB.
-- Introduce la dirección IP de la computadora y el nombre de la carpeta compartida en el campo URL usando el formato smb://dirección-ip-computadora/nombre-carpeta-compartida
-- Elige la versión del protocolo: Auto, SMB1, SMB2
+- Toca «Conectar un almacenamiento en la nube» → SMB.
+- Introduce la dirección IP del ordenador y el nombre de la carpeta compartida en el campo URL usando el formato smb://dirección-ip-ordenador/nombre-carpeta-compartida
+- Elige la versión del protocolo: Versión automática, SMB1, SMB2
 - Introduce nombre de usuario y contraseña (si se requiere)
 - Toca «Hecho».
 
@@ -86,51 +86,51 @@ Un tutorial completo sobre cómo conectar NAS usando el protocolo WebDAV está d
 Esta sección muestra todos los dispositivos dentro de tu red local a los que puedes conectarte a través de la aplicación.
 Para establecer una conexión con un dispositivo, sigue estos pasos:
 
-- Abre la app y ve a la sección «Dispositivos disponibles».
+- Abre la app, ve a la pestaña «Archivos» y toca «Dispositivos disponibles» en la sección «Red local».
 - Toca el dispositivo al que quieres conectarte de la lista.
 - Si es necesario, introduce tus datos de inicio de sesión para completar la conexión.
 
 ## Wi-Fi Drive
 
-Wi-Fi Drive es una conveniente tecnología que permite transferencias inalámbricas de archivos desde tu computadora a tu dispositivo iOS a través de un navegador de escritorio.
-Para usar esta función de manera efectiva, asegúrate de que tu dispositivo y tu computadora estén conectados a la misma red Wi-Fi.
+Wi-Fi Drive es una conveniente tecnología que permite transferencias inalámbricas de archivos desde tu ordenador a tu dispositivo iOS a través de un navegador de escritorio.
+Para usar esta función de manera efectiva, asegúrate de que tu dispositivo y tu ordenador estén conectados a la misma red Wi-Fi.
 Aquí tienes una guía paso a paso sobre cómo usar Wi-Fi Drive.
 
 ## Activar Wi-Fi Drive
 
-- Abre la aplicación y ve a la pestaña «Conexiones».
-- Selecciona «Conectar via Wi-Fi» para acceder a la pantalla principal de Wi-Fi Drive.
+- Abre la aplicación y ve a la pestaña «Archivos».
+- Selecciona «Conectar usando Wi-Fi» en la sección «Ordenador» (o toca el botón de Wi-Fi en la esquina superior izquierda) para acceder a la pantalla principal de Wi-Fi Drive.
 - Toca «Iniciar Wi-Fi Drive» para activar Wi-Fi Drive.
 
-## Acceder a Wi-Fi Drive en Tu Computadora
+## Acceder a Wi-Fi Drive en Tu Ordenador
 
-- En tu computadora (de escritorio o portátil), abre un navegador web (como Chrome, Firefox o Safari).
+- En tu ordenador (de escritorio o portátil), abre un navegador web (como Chrome, Firefox o Safari).
 - En la barra de direcciones del navegador, introduce la URL proporcionada por la aplicación.
 
 ## Transferir Archivos de Forma Inalámbrica
 
-Una vez que la página web correspondiente a tu dispositivo iOS se abra en el navegador, puedes arrastrar y soltar archivos fácilmente desde tu computadora a la página web.
+Una vez que la página web correspondiente a tu dispositivo iOS se abra en el navegador, puedes arrastrar y soltar archivos fácilmente desde tu ordenador a la página web.
 Los archivos que arrastres y sueltes comenzarán a transferirse a tu dispositivo iOS y estarán accesibles dentro de la aplicación.
 
 Las instrucciones detalladas sobre cómo transferir archivos de forma inalámbrica usando Wi-Fi Drive están disponibles [aquí](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## iTunes File Sharing
 
-iTunes File Sharing es otra tecnología que te permite transferir archivos de una computadora a un dispositivo usando la app Finder en tu Mac y un cable Lightning.
-- Simplemente conecta el dispositivo a la computadora usando un cable y ejecuta la app Finder en tu Mac.
+iTunes File Sharing es otra tecnología que te permite transferir archivos de un ordenador a un dispositivo usando la app Finder en tu Mac y un cable Lightning.
+- Simplemente conecta el dispositivo al ordenador usando un cable y ejecuta la app Finder en tu Mac.
 - Abre «Ubicaciones» → «Tu Dispositivo Conectado» → «Archivos» → y busca la app actual.
 - Toca en el icono de la app para ver todas las carpetas compartidas.
-- Copia archivos de la computadora a la carpeta compartida en el dispositivo usando arrastrar y soltar.
+- Copia archivos del ordenador a la carpeta compartida en el dispositivo usando arrastrar y soltar.
 
 Las instrucciones detalladas sobre cómo usar iTunes File Sharing están disponibles [aquí](/docs/howto/how-to-play-local-itunes-files-on-my-iphone/).
 
 ## Conectar una tarjeta USB flash
 
-Si tienes una tarjeta SD o un pendrive USB, puedes conectarlo usando un lector de tarjetas Lightning o USB-C en iPhone/iPad, o conectarlo directamente a un Mac. La app actualmente admite lectores de tarjetas certificados por Apple. Tenemos instrucciones detalladas sobre cómo conectar una tarjeta USB flash a tu iPhone o iPad y gestionar los archivos ubicados en ella, disponibles [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Las unidades conectadas aparecen en la sección **Accesorios conectados** de la pantalla Conexiones.
+Si tienes una tarjeta SD o un pendrive USB, puedes conectarlo usando un lector de tarjetas Lightning o USB-C en iPhone/iPad, o conectarlo directamente a un Mac. La app actualmente admite lectores de tarjetas certificados por Apple. Tenemos instrucciones detalladas sobre cómo conectar una tarjeta USB flash a tu iPhone o iPad y gestionar los archivos ubicados en ella, disponibles [aquí](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Para abrir el contenido de la unidad, usa «Abrir los archivos...», «Abrir las carpetas...» o «Conectar una carpeta» en la sección **Archivos en este iPhone/iPad/Mac** de la pestaña Archivos.
 
 ## Gestor de archivos
 
-Una vez que hayas conectado un servicio de almacenamiento en la nube, toca su icono para ver todos los archivos y carpetas disponibles. Puedes usar el gestor de archivos integrado para trabajar con estos archivos — descargar, renombrar, mover y más. Cuando inicias una descarga, el archivo aparecerá en la cola de transferencia. Para ver la cola de transferencia, ve a la pestaña «Archivos Locales» y toca las flechas giratorias en la esquina superior izquierda. Todos los archivos y carpetas descargados están disponibles en la sección «Archivos Locales».
+Una vez que hayas conectado un servicio de almacenamiento en la nube, toca su icono para ver todos los archivos y carpetas disponibles. Puedes usar el gestor de archivos integrado para trabajar con estos archivos — descargar, renombrar, mover y más. Cuando inicias una descarga, el archivo aparecerá en la cola de transferencia. Para ver la cola de transferencia, ve a «Ajustes» → «Gestor de archivos» → «Tareas de transferencia de archivos», o toca el botón «Transferencias de archivos» que aparece en la barra de navegación mientras hay transferencias en curso. Todos los archivos y carpetas descargados están disponibles en la sección «Archivos en esta aplicación» de la pestaña «Archivos».
 
 ## Barra de herramientas superior
 

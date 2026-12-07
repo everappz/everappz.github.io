@@ -44,7 +44,7 @@ Jika buku audio Anda disimpan di layanan cloud seperti iCloud Drive, Google Driv
 
 Dengan Evermusic sudah berjalan dan siap, saatnya mulai mendengarkan buku audio Anda:
 
-1. Ketuk tab "Perpustakaan Musik" atau "File Lokal" di dalam Evermusic.
+1. Ketuk tab "Perpustakaan" atau "File Lokal" di dalam Evermusic.
 2. Navigasi ke folder atau lokasi tempat buku audio Anda disimpan.
 3. Telusuri file buku audio Anda dan pilih yang ingin Anda mulai dengarkan.
 
@@ -58,7 +58,7 @@ Evermusic menawarkan kontrol pemutaran yang intuitif untuk buku audio Anda:
 
 **Lompat Maju/Mundur:** Gunakan tombol lompat untuk bergerak maju atau mundur dalam buku audio.
 
-**Tombol lompat waktu:** Anda juga dapat mengaktifkan tombol Lompat Waktu dengan pergi ke Pengaturan > Pemutar Audio > Personalisasi > Tombol di Layar Utama > Lompat Waktu. Konfigurasikan interval lompat waktu di Pengaturan > Pemutar Audio > Personalisasi > Tombol Lompat Waktu > Interval Waktu. Untuk mengaktifkan tombol Lompat Waktu di layar kunci, pergi ke Pengaturan > Pemutar Audio > Personalisasi > Tombol di Layar Kunci > Lompat Waktu.
+**Tombol lompat waktu:** Anda juga dapat mengaktifkan tombol Lompat Waktu dengan pergi ke Pengaturan > Pemutar Audio > Personalisasi > Tindakan pada layar utama > Lewati waktu ke belakang / Lewati waktu ke depan. Konfigurasikan interval lompat waktu di Pengaturan > Pemutar Audio > Personalisasi > Lewati waktu ke belakang / Lewati waktu ke depan > Interval waktu. Untuk mengaktifkan tombol Lompat Waktu di layar kunci, pergi ke Pengaturan > Pemutar Audio > Personalisasi > Kontrol pemutaran di layar kunci > Lewati waktu ke belakang / Lewati waktu ke depan.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="layar kecepatan pemutaran" caption="Sesuaikan kecepatan pemutaran di Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic memungkinkan Anda mengontrol kecepatan pemutaran, sehingga Anda dapat 
 
 ## Langkah 6: Sesuaikan Kontrol Pemutaran
 
-Evermusic memungkinkan Anda menyesuaikan kontrol pemutaran di pengaturan aplikasi. Pengaturan > Pemutar Audio > Personalisasi > Tombol di Layar Utama dan Pengaturan > Pemutar Audio > Personalisasi > Tombol di Layar Kunci
+Evermusic memungkinkan Anda menyesuaikan kontrol pemutaran di pengaturan aplikasi. Pengaturan > Pemutar Audio > Personalisasi > Tindakan pada layar utama dan Pengaturan > Pemutar Audio > Personalisasi > Kontrol pemutaran di layar kunci
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="layar personalisasi pemutar audio" caption="Sesuaikan tombol kontrol pemutaran" width="400" >}}
 
@@ -79,9 +79,9 @@ Evermusic menawarkan fitur praktis yang memungkinkan Anda membuat penanda audio.
 Berikut cara membuat penanda audio di Evermusic:
 
 1. Buka layar pemutar audio di dalam Evermusic dengan memilih lagu yang ingin Anda buat penandanya.
-2. Ketuk tombol "Lebih banyak tindakan", yang biasanya diwakili oleh tiga titik, lalu pilih item menu "Tandai Halaman".
+2. Ketuk tombol "Tindakan lainnya", yang biasanya diwakili oleh tiga titik, lalu pilih item menu "Penanda".
 
-{{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_093fee004f344a08bcd96a8264312420~mv2.jpeg" alt="layar opsi pemutar audio" caption="Mengakses penanda dari Lebih banyak tindakan" width="400" >}}
+{{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_093fee004f344a08bcd96a8264312420~mv2.jpeg" alt="layar opsi pemutar audio" caption="Mengakses penanda dari Tindakan lainnya" width="400" >}}
 
 3. Di layar berikutnya, Anda akan melihat kontrol tersegmentasi di bilah navigasi. Kontrol ini memungkinkan Anda beralih antara penanda audio untuk lagu saat ini dan semua lagu di perpustakaan Anda. Untuk membuat penanda audio baru, ketuk "Tambah penanda".
 
@@ -102,11 +102,11 @@ Evermusic juga menawarkan fitur "Lanjutkan Pemutaran" yang praktis, yang menyimp
 Berikut caranya:
 
 1. Buka Evermusic dan navigasi ke pengaturan dengan pergi ke "Pemutar Audio" > "Umum".
-2. Cari opsi berlabel "Simpan Posisi Pemutaran" dan "Simpan Status Pemutar Audio".
+2. Cari opsi berlabel "Simpan Posisi Pemutaran" dan "Simpan antrean pemutaran".
 
 **Simpan Posisi Pemutaran:** Opsi ini menyimpan progres pemutaran untuk file individual dan menampilkan progres ini di layar utama.
 
-**Simpan Status Pemutar Audio:** Opsi ini menyimpan dan memulihkan status pemutar untuk folder, daftar putar, album, artis, genre, dan komposer.
+**Simpan antrean pemutaran:** Opsi ini menyimpan antrean pemutaran Anda sebelum Anda menutup aplikasi, sehingga Anda dapat memulihkan antrean terakhir yang disimpan nanti dengan mengetuk tombol putar.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="layar pengaturan pemutar audio" caption="Pengaturan untuk lanjutkan pemutaran" width="400" >}}
 
@@ -121,7 +121,7 @@ Untuk memulihkan progres pemutaran buku audio, cukup ketuk tombol "Lanjutkan Pem
 Untuk kenyamanan dan organisasi tambahan, pertimbangkan untuk membuat daftar putar di dalam Evermusic untuk buku audio Anda. Anda dapat mengelompokkan buku audio berdasarkan genre, penulis, atau seri. Berikut caranya:
 
 1. Ketuk tab "Daftar Putar" di dalam Evermusic.
-2. Pilih "Buat Daftar Putar" dan beri nama (misalnya, "Buku Audio Misteri").
+2. Ketuk tombol plus (+), pilih "Daftar putar baru" dan beri nama (misalnya, "Buku Audio Misteri").
 3. Tambahkan file buku audio yang diinginkan ke daftar putar.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="layar detail daftar putar" caption="Daftar putar buku audio untuk organisasi yang mudah" width="400" >}}
@@ -164,7 +164,7 @@ Ya. Evermusic menyimpan penanda audio di metadata file, sehingga ditransfer seca
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Evermusic mengingat di mana saya berhenti mendengarkan?" closed="true" %}}
-Ya. Aktifkan "Simpan Posisi Pemutaran" dan "Simpan Status Pemutar Audio" di Pengaturan > Pemutar Audio > Umum. Aplikasi menyimpan dan memulihkan posisi tepat Anda di antara sesi.
+Ya. Aktifkan "Simpan Posisi Pemutaran" dan "Simpan antrean pemutaran" di Pengaturan > Pemutar Audio > Umum. Aplikasi menyimpan dan memulihkan posisi tepat Anda di antara sesi.
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menyesuaikan kecepatan pemutaran buku audio?" closed="true" %}}

@@ -47,25 +47,25 @@ Oletko koskaan koonnut soittolistan, jossa yksi albumi jyrisee ja seuraava on ku
 
 Neljä esiasetusta kattaa yleisimmät tilanteet:
 
-- **Kevyt** — hellävarainen tasaus (tavoite −20 LUFS, jopa +6 dB nostoa).
-- **Vakio** — oletus, suoratoistotyylinen äänekkyys (tavoite −16 LUFS, jopa +12 dB nostoa hiljaisille kappaleille).
-- **Voimakas** — aggressiivinen sovitus hyvin sekalaisille kirjastoille (tavoite −14 LUFS, jopa +18 dB).
-- **Yö** — hiljaisempi ja johdonmukainen matalan äänenvoimakkuuden iltakuunteluun (tavoite −23 LUFS).
+- **Light** — hellävarainen tasaus (tavoite −20 LUFS, jopa +6 dB nostoa).
+- **Standard** — oletus, suoratoistotyylinen äänekkyys (tavoite −16 LUFS, jopa +12 dB nostoa hiljaisille kappaleille).
+- **Strong** — aggressiivinen sovitus hyvin sekalaisille kirjastoille (tavoite −14 LUFS, jopa +18 dB).
+- **Night** — hiljaisempi ja johdonmukainen matalan äänenvoimakkuuden iltakuunteluun (tavoite −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Uusi äänitehostepaketti
 
 Flacbox 7.6 lisää paketin **yhtätoista reaaliaikaista äänitehostetta**, joita voit pinota ja säätää musiikin soidessa. Jokainen efekti toimii reaaliajassa BASS™-moottorin sisällä, joten se vaikuttaa kaikkeen kuuntelemaasi ilman tiedostojesi uudelleenkoodausta. Jokaisella efektillä on **oma erillinen näyttönsä, kirjasto esiasetuksia ja välitön päälle/pois-kytkin**, joten voit kuunnella äänen yhdellä napautuksella ja sammuttaa sen yhtä nopeasti.
 
-- **Kaiku (reverb)** — lisää tilan tuntua, tiiviistä huoneesta suureen saliin.
-- **Viive (delay)** — klassinen kaiku säädettävällä ajalla ja takaisinkytkennällä.
-- **Monitoistokaiku (multi-tap echo)** — kerroksellisia, rytmisiä toistoja rikkaampaan kaikuun kuin yksittäinen viivelinja.
+- **Reverb** (kaiku) — lisää tilan tuntua, tiiviistä huoneesta suureen saliin.
+- **Delay** (viive) — klassinen kaiku säädettävällä ajalla ja takaisinkytkennällä.
+- **Multi-tap echo** (monitoistokaiku) — kerroksellisia, rytmisiä toistoja rikkaampaan kaikuun kuin yksittäinen viivelinja.
 - **Chorus** — paksuntaa ja levittää ääntä sekoittamalla hieman vireestä poikkeavia kopioita.
 - **Flanger** — pyyhkäisevä, suihkukoneen ”huiskahdus”, jonka luo moduloitu lyhyt viive.
 - **Phaser** — pehmeä, pyörteilevä liike taajuusspektrin poikki.
 - **Auto-wah** — verhokäyrän ohjaama suodatinpyyhkäisy, joka reagoi musiikin dynamiikkaan.
-- **Säröefekti (distortion)** — hienovaraisesta lämmöstä ja rosoisuudesta täyteen lo-fi-luonteeseen.
-- **Kompressori (compressor)** — tasoittaa kovat ja hiljaiset kohdat hallitumpaan, etualalla soivaan ääneen.
-- **Stereokierto (stereo rotation)** — liikuttaa ääntä stereokentässä avaraa, liikkuvaa kuvaa varten.
+- **Distortion** (särö) — hienovaraisesta lämmöstä ja rosoisuudesta täyteen lo-fi-luonteeseen.
+- **Compressor** (kompressori) — tasoittaa kovat ja hiljaiset kohdat hallitumpaan, etualalla soivaan ääneen.
+- **Stereo rotation** (stereokierto) — liikuttaa ääntä stereokentässä avaraa, liikkuvaa kuvaa varten.
 - **Crossfeed** — sekoittaa hieman kutakin kanavaa toiseen, jotta jyrkästi panoroidut äänitteet kuulostavat **luonnollisemmilta kuulokkeissa**, lähempänä sitä, miten kuulet oikeat kaiuttimet huoneessa.
 
 Säädä mitä tahansa hallintaa, ja Flacbox muistaa asetuksesi, joten äänesi palaa juuri sellaisena kuin sen jätit.
@@ -76,20 +76,20 @@ Kuuntelijoille, jotka haluavat mennä syvemmälle, Flacbox 7.6 esittelee **reaal
 
 14 reaaliaikaista DSP-suodatinta ovat:
 
-1. **Vahvistus (gain)** — ketjun tasonsäätö.
-2. **Alipäästösuodatin (low-pass)** — leikkaa valitun taajuuden yläpuolelta korkeat.
-3. **Ylipäästösuodatin (high-pass)** — leikkaa valitun taajuuden alapuolelta matalat.
-4. **Kaistanpäästösuodatin (band-pass)** — säilyttää kaistan ja poistaa loput.
-5. **Loveutussuodatin (notch)** — poistaa kirurgisesti kapean ongelmataajuuden.
-6. **Peaking-taajuuskorjain** — korosta tai leikkaa kellonmuotoista kaistaa.
-7. **Low-shelf-taajuuskorjain** — muokkaa kaikkea taajuuden alapuolella (basson hallinta).
-8. **High-shelf-taajuuskorjain** — muokkaa kaikkea taajuuden yläpuolella (diskantin hallinta).
-9. **Soft-clip-saturaatio** — hellävaraista, musikaalista lämpöä ja äänekkyyttä.
-10. **Bittimurskain (bit crusher)** — tarkoituksellista lo-fitä, retroa digitaalista luonnetta.
+1. **Gain** (vahvistus) — ketjun tasonsäätö.
+2. **Low-pass filter** (alipäästösuodatin) — leikkaa valitun taajuuden yläpuolelta korkeat.
+3. **High-pass filter** (ylipäästösuodatin) — leikkaa valitun taajuuden alapuolelta matalat.
+4. **Band-pass filter** (kaistanpäästösuodatin) — säilyttää kaistan ja poistaa loput.
+5. **Notch filter** (loveutussuodatin) — poistaa kirurgisesti kapean ongelmataajuuden.
+6. **Peaking EQ** — korosta tai leikkaa kellonmuotoista kaistaa.
+7. **Low-shelf EQ** — muokkaa kaikkea taajuuden alapuolella (basson hallinta).
+8. **High-shelf EQ** — muokkaa kaikkea taajuuden yläpuolella (diskantin hallinta).
+9. **Soft-clip saturation** — hellävaraista, musikaalista lämpöä ja äänekkyyttä.
+10. **Bit crusher** (bittimurskain) — tarkoituksellista lo-fitä, retroa digitaalista luonnetta.
 11. **Tremolo** — rytmistä äänenvoimakkuuden modulointia.
-12. **Viive (delay)** — DSP-tason kaiku, jonka voit sijoittaa mihin tahansa kohtaan ketjussa.
-13. **Rengasmodulaattori (ring modulator)** — metallisia, kellomaisia, kokeellisia tekstuureja.
-14. **Stereoleveys (stereo width)** — kavenna tai levennä stereokuvaa.
+12. **Delay** (viive) — DSP-tason kaiku, jonka voit sijoittaa mihin tahansa kohtaan ketjussa.
+13. **Ring modulator** (rengasmodulaattori) — metallisia, kellomaisia, kokeellisia tekstuureja.
+14. **Stereo width** (stereoleveys) — kavenna tai levennä stereokuvaa.
 
 Yhdessä [10-kaistaisen taajuuskorjaimen](#refreshed-design) ja [efektipaketin](#new-audio-effects-suite) kanssa DSP-prosessori muuttaa Flacboxin aidoksi **mobiiliäänityöasemaksi** häviöttömälle kirjastollesi.
 
@@ -152,7 +152,7 @@ Flacbox pysyy hi-res- ja häviöttömänä soittimena, joka käsittelee **FLAC-,
 {{% /ls-details %}}
 
 {{% ls-details title="Miten automaattinen äänenvoimakkuuden tasaus toimii Flacboxissa?" closed="true" %}}
-Flacbox 7.6 käyttää **EBU R128 -äänekkyysmittausta** (ITU-R BS.1770 -standardi) pitääkseen eri albumeilta peräisin olevat kappaleet johdonmukaisella koetulla äänenvoimakkuudella, jotta sinun ei tarvitse säätää äänenvoimakkuutta kappaleiden välillä. **Paikallisten tiedostojen osalta kirjastosi esiskannataan**, joten toisto käynnistyy jo valmiiksi tasattuna — ei viivettä sillä aikaa, kun sovellus mittaa äänekkyyttä kappaleen alettua. Käytettävissä on neljä esiasetusta — **Kevyt** (−20 LUFS), **Vakio** (−16 LUFS), **Voimakas** (−14 LUFS) ja **Yö** (−23 LUFS) — ja se toimii sekalaisten kirjastojen, kokoelmalevyjen ja satunnaistoiston istuntojen kanssa.
+Flacbox 7.6 käyttää **EBU R128 -äänekkyysmittausta** (ITU-R BS.1770 -standardi) pitääkseen eri albumeilta peräisin olevat kappaleet johdonmukaisella koetulla äänenvoimakkuudella, jotta sinun ei tarvitse säätää äänenvoimakkuutta kappaleiden välillä. **Paikallisten tiedostojen osalta kirjastosi esiskannataan**, joten toisto käynnistyy jo valmiiksi tasattuna — ei viivettä sillä aikaa, kun sovellus mittaa äänekkyyttä kappaleen alettua. Käytettävissä on neljä esiasetusta — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) ja **Night** (−23 LUFS) — ja se toimii sekalaisten kirjastojen, kokoelmalevyjen ja satunnaistoiston istuntojen kanssa.
 {{% /ls-details %}}
 
 {{% ls-details title="Mitä äänitehosteita Flacbox 7.6:ssa on?" closed="true" %}}

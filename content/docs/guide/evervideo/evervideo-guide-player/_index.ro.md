@@ -2,7 +2,7 @@
 title: "Player Media"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Aflați cum să utilizați playerul media Evervideo pe iPhone, iPad și Mac. Picture-in-Picture, decodare H.264 / HEVC accelerată hardware, egalizatoare audio și video, subtitrări primare și secundare, selecția pistelor audio și video, scalare și rotire video, viteză de redare, temporizator de repaus, AirPlay 2, Google Chromecast, fluxuri RTSP și playerul compact mereu pe ecran."
+description: "Aflați cum să utilizați playerul media Evervideo pe iPhone, iPad și Mac. Imagine în imagine, decodare H.264 / HEVC accelerată hardware, egalizatoare audio și video, subtitrări încorporate și externe, selecția pistelor audio și video, scalare și rotire video, viteză de redare, temporizator de repaus, AirPlay 2, Google Chromecast, fluxuri RTSP și playerul compact mereu pe ecran."
 keywords: [
   "ghid player Evervideo", "setări player video", "egalizator Evervideo",
   "picture-in-picture iPhone", "video PiP iPad", "video PiP Mac",
@@ -54,16 +54,16 @@ Aceasta acoperă practic orice fișier video pe care este probabil să-l întâl
 
 Atingeți butonul de repetare pentru a parcurge modurile de repetare:
 
-- **Repetare Toate** — repetă fiecare videoclip din coadă.
-- **Repetare Unul** — repetă doar videoclipul curent.
-- **Oprire la Final** — face pauză când videoclipul curent se termină.
-- **Fără Repetare** — redă coada o singură dată fără a repeta.
+- **Repetare: Toate** — repetă fiecare videoclip din coadă.
+- **Repetare: Unu** — repetă doar videoclipul curent.
+- **Repetare: Oprire** — redarea se oprește când coada se termină.
+- **Repetare: Dezactivat** — niciun videoclip din coadă nu se repetă.
 
 Folosiți butonul **Amestecare** pentru a randomiza ordinea videoclipurilor din coadă.
 
-## Picture-in-Picture (PiP)
+## Imagine în imagine (PiP)
 
-Pe iPhone și iPad, Evervideo suportă complet Picture-in-Picture (PiP). Atingeți pictograma PiP pe ecranul playerului sau pur și simplu trimiteți Evervideo în fundal — videoclipul continuă să se redea într-o fereastră flotantă deasupra tuturor celorlalte aplicații. Glisați fereastra flotantă în orice colț; ciupiți pentru a redimensiona; atingeți o dată pentru a afișa controalele de bază redare / pauză / omitere; atingeți butonul mic de extindere pentru a reveni la Evervideo complet.
+Pe iPhone și iPad, Evervideo suportă complet modul Imagine în imagine (PiP). Atingeți pictograma PiP pe ecranul playerului sau pur și simplu trimiteți Evervideo în fundal — videoclipul continuă să se redea într-o fereastră flotantă deasupra tuturor celorlalte aplicații. Glisați fereastra flotantă în orice colț; ciupiți pentru a redimensiona; atingeți o dată pentru a afișa controalele de bază redare / pauză / omitere; atingeți butonul mic de extindere pentru a reveni la Evervideo complet.
 
 PiP funcționează cu fiecare format video pe care îl redă Evervideo, inclusiv fișierele transmise în cloud și fluxurile RTSP. PiP continuă să funcționeze și când telefonul este blocat (în funcție de setarea Auto-Lock).
 
@@ -85,30 +85,30 @@ Pentru utilizatorii Google Cast, pictograma Cast apare pe player. Atingeți-o pe
 
 ## Fluxuri RTSP Live
 
-Evervideo poate reda surse RTSP direct — camere IP, camere sonerie, fluxuri IPTV, fluxuri de difuzare și orice URL `rtsp://`. Adăugați fluxul ca o conexiune RTSP în Fișiere → Linkuri Online → Adăugare link, apoi atingeți pentru a începe vizionarea. Fluxurile RTSP funcționează în Picture-in-Picture, playerul compact și se transmit prin AirPlay 2 și Chromecast la fel ca un videoclip normal.
+Evervideo poate reda surse RTSP direct — camere IP, camere sonerie, fluxuri IPTV, fluxuri de difuzare și orice URL `rtsp://`. Adăugați fluxul ca o conexiune RTSP în Fișiere → Linkuri Online → Adăugare link, apoi atingeți pentru a începe vizionarea. Fluxurile RTSP funcționează în modul Imagine în imagine, playerul compact și se transmit prin AirPlay 2 și Chromecast la fel ca un videoclip normal.
 
 ## Selectarea Pistei Audio
 
-Pentru videoclipuri cu mai multe piste audio (comentariu, dublaje în limbi alternative, piste ale regizorului), atingeți butonul Mai Multe Acțiuni pe player și alegeți Pistă Audio — apoi selectați pista dorită. Aceasta este esențială pentru filmele în limbi străine, fișierele BDMV / MKV cu mai multe dublaje și conținut instrucțional cu piste de comentarii.
+Pentru videoclipuri cu mai multe piste audio (comentariu, dublaje în limbi alternative, piste ale regizorului), atingeți butonul Setări audio și video pe player, deschideți fila Audio și alegeți Pistă audio — apoi selectați pista dorită. Aceasta este esențială pentru filmele în limbi străine, fișierele BDMV / MKV cu mai multe dublaje și conținut instrucțional cu piste de comentarii.
 
 ## Selectarea Pistei Video
 
-Unele fișiere video includ mai multe fluxuri video (Blu-ray-uri multi-unghi, variante alternative). Alegeți Pistă Video din meniul Mai Multe Acțiuni pentru a comuta între ele în timpul redării.
+Unele fișiere video includ mai multe fluxuri video (Blu-ray-uri multi-unghi, variante alternative). Alegeți Pistă video în Setări audio și video → Video pentru a comuta între ele în timpul redării.
 
 ## Subtitrări — Interne și Externe
 
 Evervideo vă oferă control precis asupra subtitrărilor:
 
 - **Pistă de subtitrări** — alegeți dintre pistele încorporate în fișier.
-- **Fișiere de subtitrări externe** — încărcați fișiere `.srt`, `.vtt`, `.ass` sau `.ssa` de pe dispozitiv, iCloud Drive sau orice serviciu cloud conectat.
+- **Fișier subtitrare** — încărcați fișiere `.srt`, `.vtt`, `.ass` sau `.ssa` de pe dispozitiv, iCloud Drive sau orice serviciu cloud conectat.
 - **Randare Libass** — stilizarea avansată ASS / SSA (fonturi, culori, poziții, efecte karaoke) este redată corect datorită bibliotecii libass incluse.
-- **Selectarea fontului** — alegeți un font personalizat pentru subtitrările primare și un font separat pentru subtitrările secundare. Fonturile incluse plus orice font instalat pe dispozitiv sunt disponibile.
+- **Dimensiune font subtitrări** — alegeți dimensiunea fontului folosit pentru afișarea subtitrărilor.
 
-Puteți configura toate acestea în Setări → Subtitrări înainte de redare, sau folosiți Mai Multe Acțiuni → Subtitrări din player pentru a schimba din mers.
+Puteți configura toate acestea în Setări → Player multimedia → Subtitrări înainte de redare, sau folosiți Setări audio și video → Subtitrări din player pentru a schimba din mers.
 
 ## Egalizator Audio
 
-Evervideo include un egalizator audio complet pentru a acorda benzile sonore video pentru căști, difuzoare sau sistem hi-fi. Atingeți pictograma egalizator pe controlul volumului (sau acțiunea Egalizator Audio în meniul Mai Multe Acțiuni al playerului), activați egalizatorul cu comutatorul din colțul din dreapta sus și fie alegeți un preset, fie trageți cursorii de bandă pentru a crea propriul preset. Preset-urile personalizate pot fi exportate și importate pentru a le partaja între dispozitive sau pentru backup.
+Evervideo include un egalizator audio complet pentru a acorda benzile sonore video pentru căști, difuzoare sau sistem hi-fi. Atingeți pictograma egalizator pe controlul volumului (sau Setări audio și video → Audio → Egalizator audio), activați egalizatorul cu comutatorul din colțul din dreapta sus și fie alegeți un preset, fie trageți cursorii de bandă pentru a crea propriul preset. Preset-urile personalizate pot fi exportate și importate pentru a le partaja între dispozitive sau pentru backup.
 
 ## Egalizator Video
 
@@ -122,22 +122,22 @@ Pentru reglarea imaginii, Evervideo oferă un egalizator video dedicat — regla
 
 Alegeți cum videoclipul umple ecranul:
 
-- **Ajustare** — păstrați proporțiile originale; bare negre acolo unde este necesar.
-- **Umplere** — umpleți tot ecranul, tăind videoclipul dacă este necesar.
-- **Întindere** — întindeți videoclipul pentru a umple ecranul, distorsionând dacă este necesar.
+- **Ajustare la ecran** — păstrați proporțiile originale; bare negre acolo unde este necesar.
+- **Umple ecranul** — umpleți tot ecranul, tăind videoclipul dacă este necesar.
+- **Întindere pentru umplere** — întindeți videoclipul pentru a umple ecranul, distorsionând dacă este necesar.
 - **Original** — păstrați rezoluția nativă la 1:1.
 
 ## Rotire Video
 
-Pentru videoclipuri înregistrate cu orientarea greșită, alegeți **Mai Multe Acțiuni → Rotire** și selectați **0°**, **90°**, **180°** sau **270°** pentru a roti imaginea fără a ieși din player.
+Pentru videoclipuri înregistrate cu orientarea greșită, alegeți **Setări audio și video → Video → Mod de rotație video** și selectați **0°**, **90°**, **180°** sau **270°** pentru a roti imaginea fără a ieși din player.
 
 ## Decodare Hardware (H.264 și HEVC)
 
-În Setări → Player → Video, puteți activa / dezactiva Decodare Hardware H.264 și Decodare Hardware H.265 (HEVC) independent. Decodarea hardware este mai rapidă, folosește mai puțină baterie și funcționează mai rece — dar în cazuri rare (fișiere corupte, profiluri exotice) poate fi necesar să dezactivați decodarea hardware și să reveniți la decodarea software FFmpeg. Evervideo vă permite să faceți asta fișier cu fișier din meniul Mai Multe Acțiuni al playerului.
+Evervideo decodează H.264 și HEVC hardware pe dispozitivele compatibile și folosește decodarea software FFmpeg pentru toate celelalte. Decodarea hardware este mai rapidă, folosește mai puțină baterie și funcționează mai rece. Nu există nicio setare pentru a o comuta — Evervideo alege decodorul automat în funcție de fișier și de dispozitiv.
 
 ## Viewport VR 360°
 
-Evervideo include un viewport VR / 360° pentru fișiere video sferice. Când redați un videoclip 360°, puteți trage pentru a privi în jur, ciupi pentru a mări, și Evervideo va deforma randarea în timp real.
+Pentru a viziona videoclipuri sferice 360°, deschideți **Setări audio și video → Video → Mod de afișare video** în player și alegeți **Mod VR** — rotirea dispozitivului schimbă unghiul de vizualizare. Alegeți **Modul VR Box** pentru a împărți ecranul pentru o cască VR sau **Mod standard** pentru a reveni la vizualizarea plată obișnuită. Aceeași opțiune este disponibilă în **Setări → Player multimedia → Video**.
 
 ## Viteză de Redare
 
@@ -157,7 +157,7 @@ Pentru a vedea coada playerului, atingeți butonul de coadă pe player. Fiecare 
 
 ## Temporizator de Repaus
 
-Deschideți Setări → Player → Temporizator de Repaus, activați-l și alegeți cât timp doriți să continue redarea înainte de oprire automată. Puteți adăuga și butonul Temporizator de Repaus direct pe ecranul principal al playerului prin Setări → Player → Personalizare → Acțiuni Ecran Principal.
+Deschideți Setări → Player multimedia → Temporizator de somn, activați-l și alegeți cât timp doriți să continue redarea înainte de oprire automată. Puteți adăuga și butonul Temporizator de Repaus direct pe ecranul principal al playerului prin Setări → Player multimedia → Personalizare → Acțiuni pe ecranul principal.
 
 ## Marcaje Player
 
@@ -167,22 +167,17 @@ Salvați-vă locul în videoclipuri lungi — prelegeri, audiobook-uri video, tu
 
 Atingeți butonul **Mai Multe Acțiuni "..."** pe player pentru a accesa funcții suplimentare.
 
-- **Continuare Redare** — reluați coada de la ultima poziție.
+- **Continuați redarea** — reluați coada de la ultima poziție.
 - **Căutare** — găsiți un videoclip specific în coadă.
 - **Marcaje** — vizualizați și săriți la marcaje.
 - **Viteză** — ajustați viteza de redare.
 - **Recente** — videoclipuri redare recent.
-- **Preferințe** — videoclipuri marcate ca favorite.
+- **Favorite** — videoclipuri marcate ca favorite.
 - **Egalizator Audio** — activați egalizatorul audio.
-- **Egalizator Video** — activați egalizatorul video.
-- **Pistă Audio** — alegeți fluxul audio.
-- **Pistă Video** — alegeți fluxul video.
-- **Subtitrări** — pistă primară / secundară, fișier extern, font.
-- **Rotire** — rotiți imaginea 0° / 90° / 180° / 270°.
-- **Mod Scalare** — Ajustare / Umplere / Întindere / Original.
-- **Picture-in-Picture** — intrați în modul PiP.
+- **Setări audio și video** — un buton pe ecranul principal al playerului în mod implicit (se mută în Mai Multe Acțiuni dacă îl eliminați de pe ecranul principal). Filele sale **Video**, **Audio**, **Subtitrări**, **Dispozitive** și **General** conțin egalizatorul video, selecția pistei audio / video / de subtitrări, fișierul de subtitrare și dimensiunea fontului, modul de rotație video și modul de scalare video.
+- **Activare Imagine în imagine** — intrați în modul PiP.
 - **AirPlay** / **Chromecast** — trimiteți la un dispozitiv.
-- **Temporizator de Repaus** — setați un temporizator pentru oprirea redării.
+- **Temporizator de somn** — setați un temporizator pentru oprirea redării.
 - **Salvare Coadă ca Listă de Redare** — salvați coada curentă ca o nouă listă de redare.
 - **Ștergere Coadă** — curățați coada și opriți redarea.
 - **Setări** — mergeți direct la setările playerului.
@@ -196,14 +191,14 @@ Atingeți butonul **Mai Multe Acțiuni "..."** pe player pentru a accesa funcți
 
 Arborele complet de setări al Playerului este documentat în [ghidul Setări](/docs/guide/evervideo/evervideo-guide-settings/). Secțiunile cel mai frecvent utilizate:
 
-- **General** — mod repetare, mod amestecare, Salvare Stare Player, Salvare Poziție Redare, intervale de omitere.
-- **Video** — decodare hardware H.264 / HEVC, egalizator video, mod scalare, rotire, mod afișare, FPS preferat, format pixeli preferat, viewport VR.
+- **General** — Repetare, Amestecare, Încărcare fișier, Salvați poziția de redare, Salvare coadă de redare.
+- **Video** — Pistă video, egalizator video, mod de scalare video, mod de rotație video, mod de afișare video, cadre pe secundă preferate.
 - **Audio** — egalizator audio, rată eșantionare, canale, durată buffer IO, mod mixt.
-- **Subtitrări** — pistă primară / secundară, selectare fișier extern, font, font secundar.
+- **Subtitrări** — Pistă de subtitrări, fișier subtitrare, dimensiune font subtitrări.
 - **Dispozitive** (iOS) — AirPlay / Chromecast.
-- **Personalizare** — stil layout player (Minimal / Jos / Antic / Clasic), acțiuni ecran principal, controale ecran de blocare.
-- **Cache Redare** — cache pe disc pentru streaming mai fluid.
-- **Temporizator de Repaus** — oprire automată.
+- **Personalizare** — Stil ecran player multimedia (Stil aliniat sus / aliniat la centru / aliniat la bază / minimal), acțiuni pe ecranul principal, controale de redare pe ecranul de blocare, salt înainte / înapoi în timp.
+- **Cache de redare** — cache pe disc pentru streaming mai fluid.
+- **Temporizator de somn** — oprire automată.
 
 ## Accesibilitate
 

@@ -25,10 +25,10 @@ Sovelluksen ilmaisversiossa on kertamaksullinen elinikäinen sovelluksen sisäin
 ## Ostojen jakaminen iOS:n ja Macin välillä
 Elinikäiset ostot ja tilaukset jaetaan iOS:n ja Macin välillä iCloudin avulla näiden tietojen synkronoimiseksi. Jos sinulla on premium-versio iOS-laitteessasi, varmista, että sinulla on uusin versio asennettuna ja iCloud on käytössä. Käynnistä sovellus iOS:ssä ja odota minuutti, kun ostotietosi ladataan iCloudiin.
 
-Voit myös yrittää painaa 'Palauta ostot' -painiketta sovelluksen asetuksissa. Sen jälkeen asenna uusin sovellusversio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macissasi, jota käytit iOS-laitteessasi. Odota minuutti, kun sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macissasi automaattisesti.
+Voit myös yrittää painaa 'Palauta ostokset' -painiketta sovelluksen asetuksissa. Sen jälkeen asenna uusin sovellusversio App Storesta Macillesi ja käynnistä sovellus. Varmista, että sinulla on internet-yhteys ja käytät samaa iCloud- ja App Store -tiliä Macissasi, jota käytit iOS-laitteessasi. Odota minuutti, kun sovellus lataa ostotiedot iCloudista. Premium-version pitäisi aktivoitua Macissasi automaattisesti.
 
 ## Palauttaminen uudelle iOS-laitteelle
-Palauttaaksesi ostoksesi uudella laitteella käytä vain 'Palauta ostot' -valikkoa. Näet luettelon ostoksistasi. Jos et näe kaikkia ostoksiasi, tarkista onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
+Palauttaaksesi ostoksesi uudella laitteella käytä vain 'Palauta ostokset' -valikkoa. Näet luettelon ostoksistasi. Jos et näe kaikkia ostoksiasi, tarkista onko laite yhdistetty samaan iTunes-tiliin, jota käytettiin ostoihin, ja varmista, että iCloud on käytössä.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Ostos palautettu -näyttö" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/purchase-restored.webp" >}}
@@ -38,14 +38,6 @@ Kun päivität sovelluksesi, näet Premium-tilanäytön nykyisten ostostesi yksi
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Käytät Premiumia -näyttö" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
-{{< /cards >}}
-
-## Kokeile Premiumia ilmaiseksi
-
-Lisäksi on rajoitetun ajan mahdollisuus '**Kokeilla Premiumia ilmaiseksi**'. Voit käyttää tätä ominaisuutta 'Kokeile Premiumia ilmaiseksi' -valikon kautta. Katsomalla mainoksen tai kertomalla sovelluksesta ystävillesi voit avata Premium-version ilmaiseksi tämän kampanja-ajan. Tämä antaa sinulle mahdollisuuden kokea premium-ominaisuuksia ilman taloudellista sitoutumista.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Kokeile Premiumia ilmaiseksi -näyttö" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
 {{< /cards >}}
 
 ## Evervideo Free

@@ -172,7 +172,7 @@ Yes. The **Files Editing** toggle in **Settings → Sharing → Access** control
 {{% /ls-details %}}
 
 {{% ls-details title="How do I block a device I don't recognize?" closed="true" %}}
-On the **Sharing** screen, find the device under **Who is Connected**, tap its more-actions button, and choose **Block this device**. Manage blocked devices in **Settings → Sharing → Access → Blocked Devices**, where you can unblock one or **Unblock All**.
+On the **Sharing** screen, find the device under **Who is Connected**, tap its more-actions button, and choose **Block this device**. Manage blocked devices in **Settings → Sharing → Access → Blocked Devices**, where you can unblock one or **Unblock All Devices**.
 {{% /ls-details %}}
 
 {{% ls-details title="If someone deletes a shared file, is it gone forever?" closed="true" %}}
@@ -259,7 +259,7 @@ If you want to make those marks permanent so they can't be edited later, open th
 {{% /ls-details %}}
 
 {{% ls-details title="Can I connect a folder that is somewhere else on my device?" closed="true" %}}
-Yes. In the **Documents** tab, open the ••• menu and choose **Connect Folder**, then pick any folder on your device. It appears at the top with a **Connected** label and can be shared over the network like any other folder. Use **Disconnect** from its Info to unlink it - the folder and files stay on your device.
+Yes. In the **Documents** tab, open the ••• menu and choose **Connect Folder**, then pick any folder on your device. It appears at the top with a **Connected** label and can be shared over the network like any other folder. Use **Disconnect Folder** from its more-actions (•••) menu to unlink it - the folder and files stay on your device.
 {{% /ls-details %}}
 
 {{% ls-details title="Can people upload files back to my device?" closed="true" %}}
@@ -290,7 +290,7 @@ The defaults are **HTTP 80**, **WebDAV 8080**, **SMB 4455** and **FTP 2121** (DL
 {{% ls-details title="Is Everdisk free, and what does Premium add?" closed="true" %}}
 Everdisk is a **free** download. You can run all five servers, protect access with a password, share your whole Photos and Music library, use the file manager, scan to PDF, and connect to other servers. The free version shares up to **5 folders** and saves up to **10 server connections**.<br><br>
 
-A one-time **Premium Lifetime** purchase (not a subscription) adds: **Unlimited Folders**, **Unlimited Connections**, **Photo & Video Conversion** (quality other than Original), **SMB Encryption** (SMB3/AES), **Custom Ports**, **Auto-Start Sharing**, and **Device Customization**.
+A one-time **Premium Lifetime** purchase (not a subscription) adds: **Unlimited Folders**, **Unlimited Connections**, **Photo & Video Conversion** (quality other than Original), **Advanced Server Configuration** (custom ports and SMB3/AES encryption), **Auto-Start Sharing**, and **Device Customization**.
 {{% /ls-details %}}
 
 {{% ls-details title="Is Premium a subscription? Does it work on my other devices?" closed="true" %}}

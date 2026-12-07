@@ -2,7 +2,7 @@
 title: "Media Player"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Learn how to use the Evervideo media player on iPhone, iPad, and Mac. Picture-in-Picture, hardware-accelerated H.264 / HEVC decoding, audio and video equalizers, primary and secondary subtitles, audio and video track selection, video scaling and rotation, playback speed, sleep timer, AirPlay 2, Google Chromecast, RTSP streams, and the compact always-on-screen player."
+description: "Learn how to use the Evervideo media player on iPhone, iPad, and Mac. Picture-in-Picture, hardware-accelerated H.264 / HEVC decoding, audio and video equalizers, embedded and external subtitles, audio and video track selection, video scaling and rotation, playback speed, sleep timer, AirPlay 2, Google Chromecast, RTSP streams, and the compact always-on-screen player."
 keywords: [
   "Evervideo player guide", "video player settings", "Evervideo equalizer",
   "Picture-in-Picture iPhone", "PiP video iPad", "PiP video Mac",
@@ -57,10 +57,10 @@ At the bottom of the player screen, you'll see buttons for Play, Pause, Next, an
 
 Tap the repeat button to cycle through repeat modes:
 
-- **Repeat All** — loops every video in your queue.
-- **Repeat One** — repeats just the current video.
-- **Repeat Stop** — pauses when the current video ends.
-- **Repeat None** — plays the queue once through without repeating.
+- **Repeat: All** — loops every video in your queue.
+- **Repeat: One** — repeats just the current video.
+- **Repeat: Stop** — playback stops when the queue finishes.
+- **Repeat: Deactivated** — no videos in the queue repeat.
 
 Use the **Shuffle** button to randomize the order of videos in the queue.
 
@@ -92,26 +92,26 @@ Evervideo can play RTSP sources directly — IP cameras, doorbell cameras, IPTV 
 
 ## Audio Track Selection
 
-For videos with multiple audio tracks (commentary, alternate language dubs, director's tracks), tap the More Actions button on the player and choose Audio Track — then pick the track you want. This is essential for foreign-language films, BDMV / MKV files with multiple dubs, and instructional content with commentary tracks.
+For videos with multiple audio tracks (commentary, alternate language dubs, director's tracks), tap the Audio and Video Settings button on the player, open the Audio tab, and choose Audio Track — then pick the track you want. This is essential for foreign-language films, BDMV / MKV files with multiple dubs, and instructional content with commentary tracks.
 
 ## Video Track Selection
 
-Some video files include multiple video streams (multi-angle Blu-rays, alternate cuts). Choose Video Track from the More Actions menu to switch between them mid-playback.
+Some video files include multiple video streams (multi-angle Blu-rays, alternate cuts). Choose Video Track in Audio and Video Settings → Video to switch between them mid-playback.
 
 ## Subtitles — Internal and External
 
 Evervideo gives you fine-grained control over subtitles:
 
 - **Subtitle track** — pick from the tracks embedded in the file.
-- **External subtitle files** — load `.srt`, `.vtt`, `.ass`, or `.ssa` files from your device, iCloud Drive, or any connected cloud service.
+- **Subtitle file** — load `.srt`, `.vtt`, `.ass`, or `.ssa` files from your device, iCloud Drive, or any connected cloud service.
 - **Libass rendering** — advanced ASS / SSA styling (fonts, colors, positions, karaoke effects) is rendered correctly thanks to bundled libass.
-- **Font selection** — choose a custom font for primary subtitles and a separate font for secondary subtitles. Bundled fonts plus any font installed on your device are available.
+- **Subtitle font size** — choose the font size used to display subtitles.
 
-You can configure all of this in Settings → Subtitles before playback, or use More Actions → Subtitles from the player to switch on the fly.
+You can configure all of this in Settings → Multimedia Player → Subtitles before playback, or use Audio and Video Settings → Subtitles from the player to switch on the fly.
 
 ## Audio Equalizer
 
-Evervideo includes a full audio equalizer to tune video soundtracks for your headphones, speakers, or hi-fi setup. Tap the equalizer icon on the volume view (or the Audio Equalizer action on the player More Actions menu), turn the equalizer on with the switch in the top-right corner, and either pick a preset or drag the band sliders to build your own preset. Custom presets can be exported and imported so you can share them across devices or back them up.
+Evervideo includes a full audio equalizer to tune video soundtracks for your headphones, speakers, or hi-fi setup. Tap the equalizer icon on the volume view (or Audio and Video Settings → Audio → Audio Equalizer), turn the equalizer on with the switch in the top-right corner, and either pick a preset or drag the band sliders to build your own preset. Custom presets can be exported and imported so you can share them across devices or back them up.
 
 ## Video Equalizer
 
@@ -125,22 +125,22 @@ For tuning the picture, Evervideo provides a dedicated video equalizer — adjus
 
 Choose how the video fills the screen:
 
-- **Fit** — preserve the original aspect ratio; black bars where needed.
-- **Fill** — fill the entire screen, cropping the video if necessary.
-- **Stretch** — stretch the video to fill the screen, distorting if necessary.
+- **Fit to Screen** — preserve the original aspect ratio; black bars where needed.
+- **Fill Screen** — fill the entire screen, cropping the video if necessary.
+- **Stretch to Fill** — stretch the video to fill the screen, distorting if necessary.
 - **Original** — keep the native resolution at 1:1.
 
 ## Video Rotation
 
-For videos recorded with the wrong orientation, choose **More Actions → Rotation** and pick **0°**, **90°**, **180°**, or **270°** to rotate the picture without leaving the player.
+For videos recorded with the wrong orientation, choose **Audio and Video Settings → Video → Video Rotation Mode** and pick **0°**, **90°**, **180°**, or **270°** to rotate the picture without leaving the player.
 
 ## Hardware Decoding (H.264 and HEVC)
 
-In Settings → Player → Video, you can enable / disable Hardware Decode H.264 and Hardware Decode H.265 (HEVC) independently. Hardware decoding is faster, uses less battery, and runs cooler — but in rare cases (corrupt files, exotic profiles) you may need to disable hardware decoding and fall back to software FFmpeg decoding. Evervideo lets you do that file-by-file from the player More Actions menu.
+Evervideo decodes H.264 and HEVC in hardware on supported devices and uses FFmpeg software decoding for everything else. Hardware decoding is faster, uses less battery, and runs cooler. There is no setting to switch it — Evervideo picks the decoder automatically based on the file and the device.
 
 ## VR 360° Viewport
 
-Evervideo includes a VR / 360° viewport for spherical video files. When playing a 360° video, you can drag to look around, pinch to zoom, and Evervideo will warp the rendering in real time.
+To watch 360° spherical videos, open **Audio and Video Settings → Video → Video Display Mode** on the player and choose **VR Mode** — rotating your device changes the viewing angle. Choose **VR Box Mode** to split the screen for a VR headset, or **Standard Mode** to return to the regular flat view. The same option is available in **Settings → Multimedia Player → Video**.
 
 ## Playback Speed
 
@@ -160,7 +160,7 @@ To see your player queue, tap the queue button on the player. Each video in the 
 
 ## Sleep Timer
 
-Open Settings → Player → Sleep Timer, turn it on, and choose how long you want playback to continue before automatically stopping. You can also add the Sleep Timer button directly to the main player screen via Settings → Player → Personalization → Main Screen Actions.
+Open Settings → Multimedia Player → Sleep Timer, turn it on, and choose how long you want playback to continue before automatically stopping. You can also add the Sleep Timer button directly to the main player screen via Settings → Multimedia Player → Personalization → Actions on the Main Screen.
 
 ## Player Bookmarks
 
@@ -177,13 +177,8 @@ Tap the **More Actions "..."** button on the player to access additional functio
 - **Recents** — recently played videos.
 - **Favorites** — favorited videos.
 - **Audio Equalizer** — activate the audio equalizer.
-- **Video Equalizer** — activate the video equalizer.
-- **Audio Track** — pick the audio stream.
-- **Video Track** — pick the video stream.
-- **Subtitles** — primary / secondary track, external file, font.
-- **Rotation** — rotate the picture 0° / 90° / 180° / 270°.
-- **Scaling Mode** — Fit / Fill / Stretch / Original.
-- **Picture-in-Picture** — enter PiP mode.
+- **Audio and Video Settings** — a button on the main player screen by default (it moves to More Actions if you remove it from the main screen). Its **Video**, **Audio**, **Subtitles**, **Devices**, and **General** tabs hold the video equalizer, audio / video / subtitle track selection, subtitle file and font size, video rotation mode, and video scaling mode.
+- **Activate Picture-in-Picture** — enter PiP mode.
 - **AirPlay** / **Chromecast** — send to a device.
 - **Sleep Timer** — set a timer to stop playback.
 - **Save Queue to Playlist** — save the current queue as a new playlist.
@@ -199,12 +194,12 @@ Tap the **More Actions "..."** button on the player to access additional functio
 
 The full Player settings tree is documented in the [Settings guide](/docs/guide/evervideo/evervideo-guide-settings/). The most-used sections:
 
-- **General** — Repeat mode, Shuffle mode, Save Player State, Save Playback Position, Skip-time intervals.
-- **Video** — Hardware decode H.264 / HEVC, video equalizer, scaling mode, rotation, display mode, preferred FPS, preferred pixel format, VR view-port.
+- **General** — Repeat, Shuffle, File loading, Save playback position, Save playback queue.
+- **Video** — Video track, video equalizer, video scaling mode, video rotation mode, video display mode, preferred frames per second.
 - **Audio** — Audio equalizer, sample rate, channels, IO buffer duration, mixed mode.
-- **Subtitles** — Primary / secondary track, external file selection, font, secondary font.
+- **Subtitles** — Subtitle track, subtitle file, subtitle font size.
 - **Devices** (iOS) — AirPlay / Chromecast.
-- **Personalization** — Player layout style (Minimal / Bottom / Antique / Classical), main-screen actions, lock-screen controls.
+- **Personalization** — Multimedia player screen style (Top-aligned / Center-aligned / Bottom-aligned / Minimal), actions on the main screen, playback controls on the lock screen, skip time forward / backward.
 - **Playback Cache** — disk cache for smoother streaming.
 - **Sleep Timer** — automatic stop.
 

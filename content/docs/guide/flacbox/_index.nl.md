@@ -39,7 +39,7 @@ Flacbox heeft slimme buffering voor vloeiend streamen en een ingebouwde download
 
 ### Automatisch Georganiseerde Muziekbibliotheek
 
-Wanneer je audiotracks importeert, scant Flacbox hun metadata en organiseert ze in een overzichtelijke muziekbibliotheek — gegroepeerd op Nummers, Niet-afgespeelde nummers, Albums, Albumartiesten, Artiesten, Genres en Componisten. Gebruik de ingebouwde zoekfunctie om alles in seconden te vinden, filter op bron (online cloud / offline / apparaat) en kies tussen de bibliotheekindelingen Eenvoudig / Gegroepeerd / Tabbladen. Voor bibliotheken met gemengde compilaties met 'verschillende artiesten' biedt Flacbox speciale weergaven Alle Albums / Exclusieve Albums / Solo Albums om de juiste resultaten te tonen zonder ruis.
+Wanneer je audiotracks importeert, scant Flacbox hun metadata en organiseert ze in een overzichtelijke muziekbibliotheek — gegroepeerd op Nummers, Niet-afgespeelde nummers, Albums, Albumartiesten, Artiesten, Genres en Componisten. Gebruik de ingebouwde zoekfunctie om alles in seconden te vinden, filter op bron (online cloud / offline / apparaat) en kies tussen de bibliotheekindelingen Eenvoudig / Tabbladen. Voor bibliotheken met gemengde compilaties met 'verschillende artiesten' biedt Flacbox speciale weergaven Alle Albums / Exclusieve Albums / Solo Albums om de juiste resultaten te tonen zonder ruis.
 
 ### Metadata Repareren en Muziek Taggen
 

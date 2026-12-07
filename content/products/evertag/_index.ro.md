@@ -182,7 +182,7 @@ Evertag este un editor de taguri muzicale pentru iPhone și Mac, dezvoltat de Ev
 {{% ls-details title="Ce este Evertag?" closed="true" %}}
 Evertag este un editor puternic de metadate muzicale și manager de ilustrații de album conceput pentru iOS și macOS. Vă oferă instrumentele necesare pentru a vă organiza colecția de muzică ca un profesionist, indiferent dacă fișierele sunt stocate local sau în cloud. Cu o interfață curată și funcții avansate de editare, Evertag facilitează repararea tagurilor lipsă, adăugarea de coperți de album de înaltă calitate și asigurarea că biblioteca dvs. muzicală arată excelent și rămâne consecventă.<br><br>
 
-Aplicația suportă o gamă largă de formate audio populare, inclusiv MP3, FLAC, WAV, M4A, WMA, OGG și multe altele. Permite editarea tagurilor comune precum titlu, artist, album, gen, an, număr pistă, precum și câmpuri extinse precum BPM, număr disc, versuri, ID-uri MusicBrainz și altele. Puteți lucra cu un fișier la un moment dat sau puteți trece la modul lot pentru a edita mai multe piste simultan — perfect pentru organizarea albumelor sau playlisturilor complete.<br><br>
+Aplicația suportă o gamă largă de formate audio populare, inclusiv MP3, FLAC, WAV, M4A, WMA, OGG și multe altele. Permite editarea tagurilor comune precum titlu, artist, album, gen, an, număr pistă, precum și câmpuri extinse precum BPM, număr disc, versuri, ID-uri MusicBrainz și altele. Puteți lucra cu un fișier la un moment dat sau puteți trece la modul de procesare în lot pentru a edita mai multe piste simultan — perfect pentru organizarea albumelor sau playlisturilor complete.<br><br>
 
 Una dintre caracteristicile remarcabile ale Evertag este capacitatea sa de a prelua coperți de album lipsă direct de pe internet sau de a vă permite să le adăugați manual. Puteți folosi și editorul de versuri pentru a adăuga versuri nesincronizate melodiilor dvs., îmbunătățind redarea în playerele compatibile. Aplicația suportă editarea pe loc, astfel încât puteți modifica tagurile audio fără a fi nevoie să copiați sau să mutați fișierele.<br><br>
 
@@ -204,7 +204,7 @@ Această versiune este excelentă pentru utilizatorii care doresc să încerce f
 **Evertag Premium (Lunar, Anual sau Pe Viață)**  <br>
 Actualizarea la Premium elimină reclamele și deblochează potențialul complet al Evertag. Obțineți acces nelimitat la toate funcțiile: editați peste 120+ taguri, editați în lot mai multe fișiere, reparați codificarea și gestionați favorite nelimitate. Puteți conecta servicii de stocare cloud nelimitate, efectua căutări automate nelimitate de taguri și căuta coperți de album nelimitate.<br><br>
 
-Utilizatorii Premium au acces și la setări complete de personalizare, inclusiv posibilitatea de a schimba pictograma și tema aplicației. Acest plan este ideal pentru colecționarii de muzică, DJ-i sau oricine gestionează biblioteci muzicale mari pe diferite dispozitive și platforme cloud.<br><br>
+Utilizatorii Premium au acces și la setări complete de personalizare, inclusiv posibilitatea de a schimba tema. Acest plan este ideal pentru colecționarii de muzică, DJ-i sau oricine gestionează biblioteci muzicale mari pe diferite dispozitive și platforme cloud.<br><br>
 
 **Opțiuni de Prețuri**  <br>
 • Premium Lunar — $1.99/lună  <br>
@@ -219,7 +219,7 @@ Fiecare opțiune premium include același set de funcții, astfel încât puteț
 Evertag folosește doar SDK oficial și conexiuni securizate pentru a interacționa cu serviciile cloud conectate. Datele dvs. de autentificare nu sunt accesibile aplicației. Toate cererile de la aplicație către serviciul cloud sunt criptate.<br>
 Când introduceți datele de autentificare, aplicația vă arată pagina oficială de autorizare furnizată de furnizorul serviciului cloud și întregul proces de autorizare se face în afara aplicației. Furnizorul serviciului cloud trimite un token de autentificare aplicației după autorizarea cu succes, iar acel token este utilizat pentru a efectua apeluri API.<br><br>
 
-Tokenul de autentificare este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Tokenul de autentificare este stocat pe dispozitivul dvs. într-o stocare securizată numită Keychain. Puteți descărca fișierele din serviciul cloud conectat pe dispozitiv și acele fișiere vor fi plasate în directorul „Documents" al aplicației. Puteți elimina acele fișiere oricând folosind managerul de fișiere integrat.<br>
+Tokenul de autentificare este o cheie digitală care permite aplicațiilor terțe să interacționeze cu stocarea cloud. Tokenul de autentificare este stocat pe dispozitivul dvs. într-o stocare securizată numită Keychain. Puteți descărca fișierele din serviciul cloud conectat pe dispozitiv și acele fișiere vor fi plasate în directorul „Documente" al aplicației. Puteți elimina acele fișiere oricând folosind managerul de fișiere integrat.<br>
 Aplicația nu partajează nicio informație din contul cloud conectat. Puteți revoca accesul la contul cloud oricând deschizând pagina de setări a contului în browserul web.<br><br>
 
 Pentru a respinge tokenul de autentificare, conectați-vă la contul dvs. în browserul web și navigați la pagina de setări. Acolo puteți găsi toate aplicațiile terțe conectate la contul dvs. cloud și le puteți elimina pe oricare dacă nu mai doriți să utilizați acea aplicație.<br><br>
@@ -229,7 +229,7 @@ Puteți de asemenea deconecta conturile cloud conectate în aplicație și token
 {{% /ls-details %}}
 
 {{% ls-details title="Cum editez metadatele fișierelor din muzica descărcată local pe iPhone?" closed="true" %}}
-După ce ați instalat aplicația, deschideți ecranul „Fișiere Locale" și derulați în jos la secțiunea „Fișiere pe acest iPhone".<br>
+După ce ați instalat aplicația, deschideți fila „Fișiere" și derulați în jos la secțiunea „Fișiere pe acest iPhone".<br>
 De acolo, alegeți „Deschide fișiere..." dacă trebuie să selectați mai multe fișiere audio sau „Deschide folder..." dacă doriți să alegeți un folder de muzică.<br>
 Aplicația va scana conținutul folderului și toate fișierele audio găsite vor fi selectate.<br>
 Navigați la folderul de muzică, atingeți „Deschide" pentru a confirma selecția și fișierele vor fi adăugate la editorul de taguri.<br>
@@ -247,13 +247,13 @@ Folderul dvs. va fi adăugat la secțiunea „Fișiere pe acest iPhone" oferind 
 {{% ls-details title="Cum adaug versuri pentru melodii în Evertag?" closed="true" %}}
 Puteți adăuga versuri încorporate pieselor dvs. în aplicația Evertag urmând acești pași:<br><br>
 * Începeți editarea unui fișier audio atingându-l.<br>
-* Atingeți „Afișare taguri extinse" pentru a comuta editorul de taguri în modul avansat.<br>
+* Atingeți „Afișare etichete extinse" pentru a comuta editorul de taguri în modul avansat.<br>
 * Derulați în jos la secțiunea „Versuri nesincronizate" și atingeți câmpul de text.<br>
 * Atingeți elementul de meniu „Adăugare pagină nouă".<br>
 * În secțiunea „Limbă", selectați limba versurilor sau lăsați gol pentru a utiliza engleza implicit.<br>
 * În secțiunea „Text", introduceți versurile în text simplu sau format LRC cu coduri de timp. Un exemplu este afișat pe ecran. Puteți găsi versuri în format LRC la [lyricsify.com](https://www.lyricsify.com/)<br>
 * Atingeți „Terminat" pentru a confirma modificările atât pe ecranul curent, cât și pe ecranul de Editare Versuri.<br>
-* Închideți ecranul de Editare Versuri și atingeți „Salvare" pentru a aplica modificările fișierului curent.<br><br>
+* Închideți ecranul de Editare Versuri și atingeți „Salvați" pentru a aplica modificările fișierului curent.<br><br>
 
 Tutorial mai detaliat disponibil aici:<br>
 [Cum să editați versuri pentru fișiere audio pe iPhone sau MAC](/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/)<br><br>
@@ -263,7 +263,7 @@ Tutorial mai detaliat disponibil aici:<br>
 {{% ls-details title="Cum transfer muzică în Evertag de pe computer?" closed="true" %}}
 Puteți conecta computerul sau NAS-ul personal folosind SMB, WebDAV. Alternativ, utilizați iTunes File Sharing pentru a transfera muzica.<br><br>
 
-Pentru a conecta un computer folosind protocolul **SMB**, atingeți „Conectare la stocare cloud" → SMB.<br>
+Pentru a conecta un computer folosind protocolul **SMB**, atingeți „Conectare la un serviciu de stocare în cloud" → SMB.<br>
 Introduceți adresa IP a computerului și numele folderului partajat în câmpul URL folosind formatul smb://adresa-ip-computer/nume-folder-partajat,<br>
 introduceți datele de autentificare și atingeți „Terminat".<br>
 Dacă conexiunea este reușită, veți vedea stocarea conectată în secțiunea „Stocare cloud".<br><br>
@@ -279,7 +279,7 @@ Tutorial complet disponibil aici:<br>
 
 **Wi-Fi Drive** este o tehnologie populară care vă permite să transferați fișiere de pe computer pe un dispozitiv iOS wireless folosind un browser desktop.<br>
 Pentru a utiliza această funcție, dispozitivul și computerul trebuie să fie conectate la aceeași rețea Wi-Fi.<br>
-Deschideți „Conexiuni" → „Computer" → „Conectare prin Wi-Fi" și activați serverul.<br>
+Deschideți „Fișiere" → „Calculator" → „Conectare prin Wi-Fi" și activați serverul.<br>
 După aceasta, deschideți un browser desktop și introduceți URL-ul din aplicație.<br>
 Puteți trage și plasa fișiere de pe computer pe pagina web deschisă și acestea vor apărea pe dispozitiv.<br><br>
 
@@ -313,7 +313,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="Cum descarc fișiere?" closed="true" %}}
 Înainte de a putea descărca fișiere audio și edita taguri audio, trebuie să conectați un serviciu de stocare cloud.<br>
-Deschideți ecranul „Conexiuni" și adăugați furnizorul de stocare cloud.<br>
+Deschideți fila „Fișiere" și adăugați furnizorul de stocare cloud.<br>
 Odată adăugat, puteți începe descărcarea fișierelor în aplicație.<br><br>
 
 Pentru a descărca fișiere din cloud:<br>
@@ -335,20 +335,20 @@ Puteți de asemenea edita fișiere audio stocate local pe dispozitiv folosind fu
 {{% /ls-details %}}
 
 {{% ls-details title="Cum actualizez automat metadatele fișierului pe un serviciu cloud?" closed="true" %}}
-După ce terminați editarea metadatelor, atingeți butonul „Salvare" din colțul din dreapta sus pentru a aplica modificările fișierelor selectate.<br><br>
+După ce terminați editarea metadatelor, atingeți butonul „Salvați" din colțul din dreapta sus pentru a aplica modificările fișierelor selectate.<br><br>
 
 Dacă editați un fișier stocat în cloud, aplicația vă oferă mai multe opțiuni pentru actualizarea metadatelor fișierului. Aceste comportamente pot fi personalizate în setări:<br><br>
 
-• **Afișare mesaj de confirmare** – Când este activat, aplicația vă va solicita un mesaj de confirmare înainte de actualizarea fișierului în cloud.<br>
+• **Afișați mesaj de confirmare** – Când este activat, aplicația vă va solicita un mesaj de confirmare înainte de actualizarea fișierului în cloud.<br>
 • **Actualizare automată a metadatelor fișierului** – Când este activat, aplicația va aplica modificările fișierului cloud imediat după salvare.<br>
-• **Nu actualiza metadatele fișierului** – Când este activat, aplicația va omite actualizarea metadatelor fișierului cloud după editare.<br><br>
+• **Nu actualizați metadatele fișierului** – Când este activat, aplicația va omite actualizarea metadatelor fișierului cloud după editare.<br><br>
 
 Puteți găsi și modifica aceste opțiuni în setările Evertag din secțiunea preferințe de actualizare a metadatelor.
 {{% /ls-details %}}
 
 
 {{% ls-details title="Cum adaug un cont nou?" closed="true" %}}
-Pentru a conecta un serviciu cloud, deschideți fila „Conexiuni" → selectați elementul de meniu „Conectare la stocare cloud" → alegeți un serviciu de stocare cloud din listă → introduceți datele de autentificare și atingeți „Terminat".<br><br>
+Pentru a conecta un serviciu cloud, deschideți fila „Fișiere" → selectați elementul de meniu „Conectare la un serviciu de stocare în cloud" → alegeți un serviciu de stocare cloud din listă → introduceți datele de autentificare și atingeți „Terminat".<br><br>
 
 Dacă întâmpinați probleme, asigurați-vă că conexiunea la internet este activă și verificați din nou datele de autentificare.<br><br>
 
@@ -363,7 +363,7 @@ Dacă trebuie să editați mai multe fișiere situate în stocarea cloud, activa
 Odată activat, casetele de selectare vor apărea lângă fiecare fișier. Puteți apoi efectua acțiuni asupra fișierelor individuale sau selecta mai multe fișiere pentru a aplica acțiuni în masă.<br><br>
 
 Acțiuni disponibile pentru fișierele selectate:<br>
-• <strong>Descărcare</strong> – Descărcați un fișier sau folder din stocarea cloud în secțiunea „Fișiere Locale".<br>
+• <strong>Descărcare</strong> – Descărcați un fișier sau folder din stocarea cloud în secțiunea „Fișiere din această aplicație".<br>
 • <strong>Mutare</strong> – Mutați un fișier sau folder într-un alt folder din stocarea cloud.<br>
 • <strong>Redenumire</strong> – Redenumiți un fișier sau folder pe stocarea la distanță.<br>
 • <strong>Ștergere</strong> – Ștergeți permanent un fișier sau folder din stocarea cloud.<br>
@@ -375,11 +375,11 @@ Dacă nu este suficient spațiu pentru a afișa toate opțiunile, va apărea un 
 
 
 {{% ls-details title="Cum editez mai multe fișiere ca un singur fișier?" closed="true" %}}
-Cu „modul lot", puteți edita mai multe fișiere simultan și aplica modificări de metadate partajate rapid și eficient.<br><br>
+Cu „modul de procesare în lot", puteți edita mai multe fișiere simultan și aplica modificări de metadate partajate rapid și eficient.<br><br>
 
-Pentru a activa modul lot:<br>
+Pentru a activa modul de procesare în lot:<br>
 • Derulați până la sfârșitul ecranului.<br>
-• Atingeți butonul „Editare mai multe fișiere simultan".<br><br>
+• Atingeți butonul „Editare fișiere simultan".<br><br>
 
 Acest mod este deosebit de util când trebuie să aplicați același nume de album, artist, gen sau alte câmpuri de metadate pe mai multe fișiere audio.
 {{% /ls-details %}}

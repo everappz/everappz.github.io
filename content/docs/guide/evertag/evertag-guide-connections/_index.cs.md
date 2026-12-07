@@ -20,12 +20,12 @@ Na této obrazovce můžete připojit různé zdroje obsahující vaše audio so
 
 ## Rychlý přístup
 
-V horní části obrazovky Připojení najdete seznam **Rychlý přístup**. Jakákoli cloudová složka, kterou přidáte do oblíbených — i ta zahrabaná několik úrovní hluboko — se zde zobrazí, takže k ní můžete přejít bez procházení nadřazených složek pokaždé.
+V horní části záložky Soubory najdete seznam **Rychlý přístup**. Jakákoli cloudová složka, kterou přidáte do oblíbených — i ta zahrabaná několik úrovní hluboko — se zde zobrazí, takže k ní můžete přejít bez procházení nadřazených složek pokaždé.
 
 ## Připojení ke cloudovému úložišti
 
-- Otevřete záložku 'Připojení'  
-- Vyberte 'Připojit ke cloudovému úložišti' z nabídky  
+- Otevřete záložku 'Soubory' (na iPadu a Macu použijte sekci Připojení v postranním panelu)  
+- Vyberte 'Připojit cloudové úložiště' z nabídky  
 - Zvolte službu cloudového úložiště ze seznamu  
 - Zadejte přihlašovací údaje a klepněte na 'Hotovo'.
 
@@ -66,9 +66,9 @@ Svůj počítač, osobní NAS nebo jiná síťová zařízení můžete také p�
 
 ## Připojení k počítači pomocí SMB
 
-- Klepněte na "Připojit ke cloudovému úložišti" → SMB.  
+- Klepněte na "Připojit cloudové úložiště" → SMB.  
 - Do pole URL zadejte IP adresu počítače a název sdílené složky ve formátu smb://computer-ip-address/shared-folder-name  
-- Zvolte verzi protokolu: Auto, SMB1, SMB2  
+- Zvolte verzi protokolu: Automatická verze, SMB1, SMB2  
 - Zadejte přihlašovací jméno a heslo (pokud je vyžadováno)  
 - Klepněte na "Hotovo".
 
@@ -86,7 +86,7 @@ URL by mělo být ve formátu http://server-name nebo https://server-name, pokud
 Tato sekce zobrazuje všechna zařízení ve vaší místní síti, ke kterým se můžete připojit prostřednictvím aplikace.  
 Pro navázání spojení se zařízením postupujte takto:
 
-- Otevřete aplikaci a přejděte do sekce "Dostupná zařízení".  
+- Otevřete aplikaci, přejděte na záložku "Soubory" a v sekci "Místní síť" klepněte na "Dostupná zařízení".  
 - Ze seznamu klepněte na zařízení, ke kterému se chcete připojit.  
 - V případě potřeby zadejte přihlašovací údaje pro dokončení připojení.
 
@@ -98,8 +98,8 @@ Zde je podrobný průvodce, jak používat Wi-Fi Drive.
 
 ## Aktivace Wi-Fi Drive
 
-- Otevřete aplikaci a přejděte na záložku "Připojení".  
-- Vyberte "Připojit přes Wi-Fi" pro přístup na hlavní obrazovku Wi-Fi Drive.  
+- Otevřete aplikaci a přejděte na záložku "Soubory".  
+- Vyberte "Připojit pomocí Wi-Fi" v sekci "Počítač" (nebo klepněte na tlačítko Wi-Fi v levém horním rohu) pro přístup na hlavní obrazovku Wi-Fi Drive.  
 - Klepněte na "Spustit Wi-Fi Drive" pro aktivaci Wi-Fi Drive.
 
 ## Přístup k Wi-Fi Drive z počítače
@@ -126,17 +126,17 @@ Podrobné pokyny o používání iTunes File Sharing jsou k dispozici [zde](/doc
 
 ## Připojení USB karty
 
-Pokud máte SD kartu nebo USB disk, můžete ji připojit pomocí čtečky Lightning nebo USB-C na iPhone/iPad nebo ji zapojit přímo do Macu. Aplikace aktuálně podporuje čtečky karet s certifikací Apple. Máme podrobné pokyny o připojení USB karty k iPhone nebo iPad a správě souborů na ní, k dispozici [zde](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Připojené disky se zobrazují v sekci **Připojené příslušenství** na obrazovce Připojení.
+Pokud máte SD kartu nebo USB disk, můžete ji připojit pomocí čtečky Lightning nebo USB-C na iPhone/iPad nebo ji zapojit přímo do Macu. Aplikace aktuálně podporuje čtečky karet s certifikací Apple. Máme podrobné pokyny o připojení USB karty k iPhone nebo iPad a správě souborů na ní, k dispozici [zde](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Chcete-li otevřít obsah disku, použijte "Otevřít soubory...", "Otevřít složky..." nebo "Připojit složku" v sekci **Soubory na tomto iPhone/iPad/Mac** na záložce Soubory.
 
 ## Správce souborů
 
-Jakmile připojíte cloudovou úložnou službu, klepnutím na její ikonu zobrazíte všechny dostupné soubory a složky. Pomocí vestavěného správce souborů můžete s těmito soubory pracovat — stahovat, přejmenovávat, přesouvat a další. Když zahájíte stahování, soubor se zobrazí ve frontě přenosu. Pro zobrazení fronty přenosu přejděte na záložku "Místní soubory" a klepněte na rotující šipky v levém horním rohu. Všechny stažené soubory a složky jsou dostupné v sekci "Místní soubory".
+Jakmile připojíte cloudovou úložnou službu, klepnutím na její ikonu zobrazíte všechny dostupné soubory a složky. Pomocí vestavěného správce souborů můžete s těmito soubory pracovat — stahovat, přejmenovávat, přesouvat a další. Když zahájíte stahování, soubor se zobrazí ve frontě přenosu. Pro zobrazení fronty přenosu přejděte do "Nastavení" → "Správce souborů" → "Úlohy přenosu souborů" nebo klepněte na tlačítko "Přenos souborů", které se během přenosů zobrazí v navigační liště. Všechny stažené soubory a složky jsou dostupné v sekci "Soubory v této aplikaci" na záložce "Soubory".
 
 ## Horní panel nástrojů
 
 Horní panel nástrojů, pohodlně umístěný pod navigační lištou, nabízí několik užitečných akcí pro snadný přístup. Tento panel nástrojů můžete zobrazit nebo skrýt jednoduchým gestem přejetí dolů. Zde jsou dostupné akce:
 
-- **Hledat**: tato možnost vám umožňuje provést rychlé vyhledávání v aktuálním adresáři, čímž usnadňuje vyhledání konkrétních souborů nebo složek.  
+- **Vyhledat**: tato možnost vám umožňuje provést rychlé vyhledávání v aktuálním adresáři, čímž usnadňuje vyhledání konkrétních souborů nebo složek.  
 
 ## Možnosti složky
 
@@ -146,7 +146,7 @@ Zde je přehled těchto akcí:
 - **Vybrat**: aktivuje režim výběru souborů. Tento režim umožňuje vybrat jeden nebo více souborů ve složce, čímž usnadňuje provádění akcí na vybraných položkách.  
 - **Nová složka**: vytvoří novou složku v aktuální složce. Tato funkce vám umožňuje organizovat soubory a udržovat dobře strukturovanou knihovnu.   
 - **Nahrát soubory**: nahrajte soubory ze zařízení do online složky. Tato akce vám umožňuje přenést soubory do cloudu nebo na server, čímž je zpřístupníte odkudkoli.  
-- **Hledat**: hledejte konkrétní soubory v aktuální složce. Zvláště užitečné pro rychlé vyhledání konkrétních položek ve velké sbírce.  
+- **Vyhledat**: hledejte konkrétní soubory v aktuální složce. Zvláště užitečné pro rychlé vyhledání konkrétních položek ve velké sbírce.  
 - **Seřadit**: seřaďte soubory ve složce podle kritérií jako název, velikost nebo datum úpravy. Výchozí režim řazení obvykle odráží pořadí řazení na serveru, ale můžete jej změnit podle svých preferencí.  
 - **Mřížka/Seznam**: přepínání mezi dvěma režimy zobrazení: tabulkovým zobrazením a zobrazením miniatur. Tabulkové zobrazení zobrazuje soubory v seznamu, zatímco zobrazení miniatur zobrazuje vizuální reprezentace souborů, čímž usnadňuje identifikaci obsahu na první pohled.
 
@@ -172,7 +172,7 @@ U názvu souboru si všimnete symbolu tři tečky "..." – slouží jako nabíd
 Klepnutím na něj zobrazíte seznam dostupných akcí:
 
 - **Upravit audio tagy**: výběrem této možnosti získáte přístup k vestavěnému editoru tagů, který vám umožňuje upravovat audio tagy vybraného souboru. Soubor bude dočasně stažen do dočasného adresáře a poté nahrán do úložiště po potvrzení změn.  
-- **Přidat do oblíbených**: tato akce přidá soubor do vašeho seznamu oblíbených souborů pro rychlý a pohodlný přístup.  
+- **Přidat k oblíbeným**: tato akce přidá soubor do vašeho seznamu oblíbených souborů pro rychlý a pohodlný přístup.  
 - **Stáhnout**: tuto akci zvolte pro stažení souboru nebo složky do zařízení, aby byl dostupný pro offline použití.  
 - **Přejmenovat**: tato možnost vám umožňuje přejmenovat soubor přímo na vzdáleném úložišti, což umožňuje vlastní pojmenování souborů.  
 - **Přesunout**: zvolte tuto akci pro přesunutí souboru do jiné složky v cloudovém úložišti, čímž pomáháte udržovat organizovanou strukturu souborů.  
@@ -189,7 +189,7 @@ Pokud seznam akcí přesáhne dostupný prostor na obrazovce, jednoduše se posu
 
 Pro každou složku v cloudovém úložišti jsou k dispozici různé akce. Pro přístup k těmto možnostem jednoduše klepněte na ikonu tří teček "..." umístěnou vedle názvu složky. Pokud nevidíte všechny akce, posuňte se dolů pro zobrazení dalších možností. Zde jsou dostupné akce:
 
-- **Přidat do oblíbených**: tuto akci použijte pro přidání složky do vašeho seznamu oblíbených souborů pro rychlý a pohodlný přístup.  
+- **Přidat k oblíbeným**: tuto akci použijte pro přidání složky do vašeho seznamu oblíbených souborů pro rychlý a pohodlný přístup.  
 - **Stáhnout**: stáhněte veškerý obsah složky do zařízení pro offline přístup.  
 - **Přejmenovat**: přejmenujte složku přímo na vzdáleném úložišti.  
 - **Přesunout**: přesuňte složku na jiné místo v cloudovém úložišti.  

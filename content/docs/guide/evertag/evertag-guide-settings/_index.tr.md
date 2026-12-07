@@ -14,11 +14,11 @@ readingTime: 14
 
 Bu ekranda uygulama ayarlarına erişebilir ve uygulamayı Premium sürüme yükseltebilirsiniz. Ayarların kökü aşağıdaki bölümlere gruplandırılmıştır:
 
-- **Satın almalar ve güncellemeler** — Premium'a yükselt, satın almaları geri yükle, yazılım güncellemesini görüntüle / "Yenilikler"
-- **Uygulama tercihleri** — parola, dosya yöneticisi, ses etiketi düzenleyicisi, Wi-Fi Drive, kişiselleştirme, pencere ayarları (iPad/Mac), dil
-- **Geri bildirim ve daha fazlası** — uygulamayı değerlendir, geri bildirim gönder, bir arkadaşa anlat, abone ol, daha fazla uygulama keşfet
+- **Satın almalar ve güncellemeler** — Premium'a yükselt, satın alımları geri yükle, yazılım güncellemesini görüntüle / "Yenilikler"
+- **Uygulama tercihleri** — ses etiketleri düzenleyici, dosya yöneticisi, Wi-Fi Drive, şifre, kişiselleştirme, pencere (iPad/Mac), dil
+- **Geri bildirim ve daha fazlası** — uygulamayı değerlendir, geri bildirim gönder, bu uygulamayı paylaş, haberler ve güncellemeler, daha fazla uygulama edinin
 - **Yardım** — Yardım Merkezi, Kullanıcı Kılavuzu, Nasıl Yapılır, FAQ
-- **Yasal ve gizlilik** — Koşullar, Gizlilik Politikası, Yasal Bildirimler, Analitik ve veri toplama
+- **Yasal bilgiler ve gizlilik** — Koşullar, Gizlilik Politikası, Yasal Bildirimler, Analitik ve veri toplama
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Ayarlar Ekranı" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -36,15 +36,11 @@ Satın almalar ve Premium sürüm hakkında daha fazla bilgi edinebilirsiniz: [E
 
 Ömür boyu satın almaların ve aboneliklerin bu bilgileri senkronize etmek için iCloud kullanılarak iOS ve Mac arasında paylaşıldığını unutmayın. iOS cihazınızda premium sürüm varsa, en son sürümün yüklü olduğundan ve iCloud'un etkinleştirildiğinden emin olun. iOS'ta uygulamayı başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Ayrıca uygulama ayarlarında "Satın Almaları Geri Yükle" düğmesine basmayı deneyebilirsiniz. Bundan sonra Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız aynı iCloud ve App Store hesabını Mac'inizde kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleştirilmelidir.
+Ayrıca uygulama ayarlarında "Satın Alımları Geri Yükle" düğmesine basmayı deneyebilirsiniz. Bundan sonra Mac'inizde App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınız olduğundan ve iOS cihazınızda kullandığınız aynı iCloud ve App Store hesabını Mac'inizde kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleştirilmelidir.
 
-## Yeni Cihazda Satın Almaları Geri Yükle
+## Yeni Cihazda Satın Alımları Geri Yükleyin
 
-Yeni cihazda satın alımınızı geri yüklemek için **Satın Almalar -> Satın Almaları Geri Yükle** menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı görmüyorsanız, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkinleştirildiğinden emin olun.
-
-## Premium'u Ücretsiz Deneyin
-
-Bu menüyü kullanarak Premium sürümüne ücretsiz yükseltebilirsiniz, ancak yalnızca sınırlı bir süre için. Premium sürümü ücretsiz almak için bir reklam izleyin veya bu uygulama hakkında arkadaşlarınıza söyleyin.
+Yeni cihazda satın alımınızı geri yüklemek için **Satın Almalar -> Satın Alımları Geri Yükle** menüsünü kullanın. Satın almalarınızın listesini göreceksiniz. Tüm satın almalarınızı görmüyorsanız, cihazın satın almaları yapmak için kullanılan iTunes hesabına bağlı olup olmadığını kontrol edin ve iCloud'un etkinleştirildiğinden emin olun.
 
 ## Satın Almalar
 
@@ -66,7 +62,7 @@ Dosya yöneticisi, bağlı bulut depolama hesaplarına erişimi destekler ve bir
   {{< ls-card title="" subtitle="Evertag Ayarlar Dosya Yöneticisi Ekranı" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Dosya transferleri
+### Dosya aktarımları için ağ türü
 
 Dosyaları cihazınıza indirirken ağ tercihinizi seçin — yalnızca Wi-Fi veya Wi-Fi ve Hücresel Veri.
 
@@ -86,17 +82,25 @@ Uygulama arka planda çalışırken bile indirmeleri etkinleştirebilirsiniz. Bu
 
 Varsayılan indirme dizininizi tanımlayın veya dosyaların nereye kaydedileceğini seçmek için her seferinde sorulacak şekilde ayarlayın.
 
-### Tam dosya adlarını göster
+### Tüm dosya adı uzantılarını göster
 
 Dosya yöneticisinde uzantılar dahil tam dosya adlarını görüntülemeniz gerekiyorsa bu seçeneği etkinleştirin.
 
-### Dosyalar için küçük resimler
+### Dosya küçük resimleri için ağ türü
 
-Bulut depolamadaki dosyalar için küçük resimlerin yüklenip yüklenmeyeceğini (ve hücresel veriye izin verilip verilmeyeceğini) seçin, önbellek klasörünü açın veya depolama alanı boşaltmak için önbelleğe alınmış küçük resimleri silin.
+Bulut depolamadaki dosyalar için küçük resimlerin yalnızca Wi-Fi üzerinden mi yoksa hücresel veri üzerinden de mi yükleneceğini seçin.
 
-### Geçici dosyaları sil
+### Küçük resim önbelleği
 
-Depolama alanını geri kazanmak için uygulamanın önbellek klasörünü temizleyin.
+Önbelleğe alınmış küçük resimlerin saklandığı klasörü açmak için **Klasörde göster**'e dokunun.
+
+### Küçük resim depolama
+
+Önbelleğe alınmış küçük resimleri silmek ve depolama alanı boşaltmak için **Tümünü sil**'e dokunun.
+
+### Geçici dosyalar
+
+Uygulamanın önbellek klasörünü temizlemek ve depolama alanını geri kazanmak için **Tümünü sil**'e dokunun.
 
 ## Ses etiketleri düzenleyicisi
 
@@ -123,13 +127,13 @@ Uygulamanın bağlı bir bulut hizmetinde depolanan ses dosyaları için meta ve
 
 Düzenlemeyi bitirdikten sonra bulut dosyasının yerel olarak indirilen kopyasının otomatik olarak silinip silinmeyeceğine veya çevrimdışı erişim için cihazınızda tutulup tutulmayacağına karar verin.
 
-### Ana ekran düğmeleri
+### Ana ekrandaki düğmeler
 
 Etiket düzenleyicisinin ana ekranında hangi eylemlerin görüneceğini özelleştirin (Ses etiketlerini otomatik ara, Ses etiketlerini manuel ara, Albüm kapağı ara, Albüm kapağı kaydet, Kodlamayı normalleştir, Ses etiketlerini sil). Ayrıca düzenleyicinin her zaman tercih ettiğiniz modda açılması için **Genişletilmiş etiketleri göster** ve **Dosyaları aynı anda düzenle** seçeneklerini de değiştirebilirsiniz.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-Bu bölümde, masaüstü web tarayıcısı kullanarak dosyaları bilgisayarınızdan bu cihaza aktarmanıza olanak tanıyan WiFi Drive özelliğini etkinleştirebilirsiniz. WiFi Drive'ın nasıl kullanılacağına dair ayrıntılı talimatlarımız [burada](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) mevcuttur.
+Bu bölümde, masaüstü web tarayıcısı kullanarak dosyaları bilgisayarınızdan bu cihaza aktarmanıza olanak tanıyan Wi-Fi Drive özelliğini etkinleştirebilirsiniz. Wi-Fi Drive'ın nasıl kullanılacağına dair ayrıntılı talimatlarımız [burada](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive) mevcuttur.
 
 ## Kişiselleştirme
 
@@ -139,10 +143,6 @@ Bu bölümde, kullanıcı arayüzü ayarlarını tercihlerinize göre özelleşt
   {{< ls-card title="" subtitle="Evertag Ayarlar Kişiselleştirme Ekranı" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### Uygulama simgesi
-
-Uygulama için alternatif bir Ana Ekran / Dock simgesi seçin veya varsayılanı koruyun. Bazı alternatif simgeler, Premium kişiselleştirme özelliklerinin bir parçasıdır.
-
 ### Renk şeması
 
 Kullanıcı arayüzü temasını özelleştirin ve burada karanlık modu etkinleştirin. Varsayılan seçenek seçildiğinde, uygulama renk şemasını cihazınızın görünüm ayarlarına göre uyarlar.
@@ -151,23 +151,11 @@ Kullanıcı arayüzü temasını özelleştirin ve burada karanlık modu etkinle
 
 Listedeki öğelerin nasıl görüntüleneceğini özelleştirin; bu özellikle daha küçük ekranlı cihazlar için kullanışlıdır. Uygulamanın yüksekliği içeriğe göre otomatik olarak ayarlayıp ayarlamaması gerektiğini veya metin için daha fazla alan sağlamak amacıyla liste hücrelerinde daha küçük simgeler gösterip göstermeyeceğini seçebilirsiniz.
 
-### İçerik yükleme sınırı
-
-Uygulamanın bir klasörde sayfa başına yüklediği maksimum öğe sayısını ayarlayın (100, 500, 1000, 5000 veya sınırsız). Sayfalandırma, klasör yüklemeyi hızlı tutar; her şeyi aynı anda yüklemeyi tercih ediyorsanız sınırı devre dışı bırakın.
-
-### Ana menü stili (iPad ve Mac)
-
-iPad ve Mac'te, kenar çubuğunda düz bir ana menü veya genişletilebilir, gruplandırılmış bir menü arasında seçim yapın.
-
-### Yerel dosyalar ekranı stili
-
-Yerel Dosyalar ekranı için düz veya gruplandırılmış düzen seçin.
-
 ### Bağlam menüsü stili
 
 'Daha Fazla Eylem' düğmesine dokunduğunuzda görünen bağlam menüsü için bir stil seçin — sistem menüsü veya uygulamanın özel alt sayfası.
 
-## Pencere ayarları (iPad ve Mac)
+## Pencere (iPad ve Mac)
 
 iPad ve Mac'te, uygulamayı kullanırken ekranın etkin kalıp kalmayacağına karar verin ve diğer pencere düzeyi seçeneklerini yapılandırın.
 
@@ -191,7 +179,7 @@ Geri bildiriminiz mi var veya yardıma mı ihtiyacınız var? Geri bildiriminizi
 
 Bu uygulamayı arkadaşlarınızla paylaşın ve yayın.
 
-## Daha Fazla Uygulama Keşfet
+## Daha Fazla Uygulama Edinin
 
 Diğer uygulamalarımızı keşfedin ve koleksiyonumuzdan daha fazlasını keşfedin.
 

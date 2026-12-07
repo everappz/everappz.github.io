@@ -37,11 +37,11 @@ Naše hudobné aplikácie ponúkajú dve hlavné metódy na sprístupnenie hudby
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_df16a0fb0bdf40e2b4f40bd78bdaaaee~mv2.png)
 
    - Priečinok sa stiahne do adresára Dokumenty aplikácie.
-   - Ak chcete skontrolovať priebeh sťahovania, prejdite na obrazovku **Prenosy súborov** klepnutím na ikonu rotujúcich šípok v ľavom hornom rohu obrazovky Lokálne súbory.
+   - Ak chcete skontrolovať priebeh sťahovania, prejdite na obrazovku **Prenos súborov** klepnutím na ikonu rotujúcich šípok v ľavom hornom rohu obrazovky Lokálne súbory.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Všetky stiahnuté súbory nájdete v priečinku Dokumenty - Stiahnuť alebo vo vašom vlastnom priečinku na sťahovanie, ak je nakonfigurovaný v nastaveniach aplikácie.
+   - Všetky stiahnuté súbory nájdete v priečinku Dokumenty - Stiahnuté alebo vo vašom vlastnom priečinku na sťahovanie, ak je nakonfigurovaný v nastaveniach aplikácie.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -92,23 +92,23 @@ Naše hudobné aplikácie ponúkajú dve hlavné metódy na sprístupnenie hudby
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrácia s hudobnou knižnicou:**
-   - Všetky stiahnuté súbory sa pridajú do hudobnej knižnice. Spravujte nastavenia hudobnej knižnice klepnutím na menu ďalších akcií v pravom hornom rohu sekcie Hudobná knižnica a výberom **Nastavenia**.
+   - Všetky stiahnuté súbory sa pridajú do hudobnej knižnice. Spravujte nastavenia hudobnej knižnice klepnutím na menu ďalších akcií v pravom hornom rohu sekcie Knižnica a výberom **Nastavenia**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Používanie vyrovnávacej pamäte audio prehrávača
 
-Poslednou možnosťou sťahovania cloudových súborov je použitie vyrovnávacej pamäte audio prehrávača. Takto to funguje: povoľte vyrovnávaciu pamäť audio prehrávača v nastaveniach aplikácie (Audio prehrávač > Vyrovnávacia pamäť audio prehrávača).
+Poslednou možnosťou sťahovania cloudových súborov je použitie vyrovnávacej pamäte audio prehrávača. Takto to funguje: povoľte vyrovnávaciu pamäť audio prehrávača v nastaveniach aplikácie (Audio prehrávač > Vyrovnávacia pamäť prehrávania).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Nastavte veľkosť vyrovnávacej pamäte tak, aby sa staré súbory automaticky odstraňovali a nové súbory sa sťahovali do priečinka Lokálne súbory > Audio prehrávač. Keď začnete prehrávať hudbu z cloudu, aplikácia automaticky vopred stiahne ďalšiu skladbu v poradí, čím zabezpečí plynulé prechody medzi skladbami.
+- Nastavte veľkosť vyrovnávacej pamäte tak, aby sa staré súbory automaticky odstraňovali a nové súbory sa sťahovali do priečinka Miestne súbory > Vyrovnávacia pamäť prehrávania. Keď začnete prehrávať hudbu z cloudu, aplikácia automaticky vopred stiahne ďalšiu skladbu v poradí, čím zabezpečí plynulé prechody medzi skladbami.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Povoľte vyrovnávaciu pamäť audio prehrávača:**
-   - Prejdite do Nastavenia - Audio prehrávač - Vyrovnávacia pamäť audio prehrávača a povoľte vyrovnávaciu pamäť.
-   - Nastavte veľkosť vyrovnávacej pamäte tak, aby sa staré súbory automaticky odstraňovali a nové súbory sa sťahovali do priečinka Lokálne súbory - Audio prehrávač.
+   - Prejdite do Nastavenia - Audio prehrávač - Vyrovnávacia pamäť prehrávania a povoľte vyrovnávaciu pamäť.
+   - Nastavte veľkosť vyrovnávacej pamäte tak, aby sa staré súbory automaticky odstraňovali a nové súbory sa sťahovali do priečinka Miestne súbory - Vyrovnávacia pamäť prehrávania.
    - Pri prehrávaní hudby z cloudu aplikácia vopred stiahne ďalšiu skladbu na zabezpečenie plynulých prechodov.
 
 2. **Skontrolujte umiestnenie vyrovnávacej pamäte:**

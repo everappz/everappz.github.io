@@ -134,7 +134,7 @@ Nhấp **Download Playlist** để lưu tệp `.m3u` vào thiết bị của b�
 
 ### 2. Nhập danh sách phát
 
-Nhấn **Add Playlist**, sau đó chọn **Import Playlist**.
+Nhấn nút **dấu cộng (+)**, sau đó chọn **Nhập danh sách phát**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Nhấn Import Playlist để thêm M3U đã tải xuống" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/9.evermusic-app-import-playlist.webp" >}}
@@ -174,7 +174,7 @@ Nhấn **Open** để xác nhận lựa chọn.
 
 Sau khi thư mục được kết nối, tìm và chọn tệp `.m3u` của bạn.
 
-Nhấn **Done** để xác nhận lựa chọn.
+Nhấn **Xong** để xác nhận lựa chọn.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Chọn tệp danh sách phát M3U từ thư mục" image="/docs/howto/how-to-create-m3u-playlist-for-internet-archive-or-live-music-archive/14.m3u-playlist-selected-from-connected-folder.webp" >}}

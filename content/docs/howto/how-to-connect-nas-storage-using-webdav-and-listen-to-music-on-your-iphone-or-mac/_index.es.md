@@ -54,11 +54,11 @@ En esta guía, te mostraremos cómo configurar una conexión WebDAV en uno de lo
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Pestaña Conexiones en Evermusic" width="600" >}}
 
-2. Para la conexión automática, encuentra tu Synology NAS en la sección **Dispositivos disponibles** y tócalo para conectar.
+2. Para la conexión automática, toca **Dispositivos disponibles** en la sección **Red local**, encuentra tu Synology NAS y tócalo para conectar.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Lista de dispositivos disponibles" width="600" >}}
 
-3. Para la conexión manual, elige **Conectar un servicio en la nube** y selecciona **WebDAV**. Ingresa la dirección del servidor en el formato: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (por ejemplo, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Para la conexión manual, elige **Conectar un almacenamiento en la nube** y selecciona **WebDAV**. Ingresa la dirección del servidor en el formato: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (por ejemplo, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Configuración manual de WebDAV" width="600" >}}
 
@@ -66,7 +66,7 @@ En esta guía, te mostraremos cómo configurar una conexión WebDAV en uno de lo
 
 ## Paso 6: Navegar y reproducir música
 
-1. Una vez conectado, el dispositivo aparecerá en la lista de **Accesorios conectados**.
+1. Una vez conectado, el servidor aparecerá en la sección **Almacenamiento en la nube**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Dispositivos conectados en Evermusic" width="600" >}}
 
@@ -74,12 +74,12 @@ En esta guía, te mostraremos cómo configurar una conexión WebDAV en uno de lo
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7a9da6bb9cef4585a7cc76839283d3a5~mv2.png" alt="Explorando la carpeta de música" width="600" >}}
 
-## Paso 7: Agregar la carpeta en la nube conectada a la biblioteca musical
+## Paso 7: Añadir la carpeta en la nube conectada a la biblioteca musical
 
-1. Abre la sección **Biblioteca musical** en la app.
-2. Elige **Agregar música** y selecciona **Conexiones**.
+1. Abre la sección **Biblioteca** en la app.
+2. Toca el botón **Más acciones**, elige **Añadir archivos** y selecciona **Conexiones**.
 3. Elige tu servidor NAS conectado y selecciona la carpeta **Música**. Toca **Hecho**.
-4. La app escaneará la carpeta de música y agregará los archivos de audio compatibles a la biblioteca musical. Se cargarán los metadatos y tus pistas se agruparán por álbum, artista y género.
+4. La app escaneará la carpeta de música y añadirá los archivos de audio compatibles a la biblioteca musical. Se cargarán los metadatos y tus pistas se agruparán por álbum, artista y género.
 
 ## Conclusión
 

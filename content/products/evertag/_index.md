@@ -206,7 +206,7 @@ This version is great for users who want to try out Evertag’s core features wi
 **Evertag Premium (Monthly, Yearly, or Lifetime)**  <br>
 Upgrading to Premium removes ads and unlocks the full potential of Evertag. You get unlimited access to all features: edit over 120+ tags, batch edit multiple files, fix encoding, and manage unlimited favorites. You can connect unlimited cloud storage services, perform unlimited automatic tag searches, and search for unlimited album covers.<br><br>
 
-Premium users also gain access to full personalization settings, including the ability to change the app icon and theme. This plan is ideal for music collectors, DJs, or anyone managing large music libraries across different devices and cloud platforms.<br><br>
+Premium users also gain access to full personalization settings, including the ability to change the theme. This plan is ideal for music collectors, DJs, or anyone managing large music libraries across different devices and cloud platforms.<br><br>
 
 **Pricing Options**  <br>
 • Premium Monthly — $1.99/month  <br>
@@ -231,7 +231,7 @@ You can also disconnect the connected cloud accounts in the application and auth
 {{% /ls-details %}}
 
 {{% ls-details title="How to edit metadata for files in locally downloaded music on iPhone?" closed="true" %}}
-Once you've installed the application, open the "Local Files" screen and scroll down to the "Files on this iPhone" section.<br>
+Once you've installed the application, open the "Files" tab and scroll down to the "Files on this iPhone" section.<br>
 From there, choose "Open files..." if you need to select several audio files or "Open folder..." if you want to pick a music folder.<br>
 The app will scan the folder's content, and all found audio files will be selected.<br>
 Navigate to your music folder, tap "Open" to confirm your selection, and the files will be added to the tags editor.<br>
@@ -265,7 +265,7 @@ More detailed tutorial available here:<br>
 {{% ls-details title="How do I transfer music to Evertag from my computer?" closed="true" %}}
 You can connect your computer or personal NAS using SMB, WebDAV. Alternatively, use iTunes File Sharing to transfer music.<br><br>
 
-To connect a computer using **SMB** protocol tap "Connect to cloud storage" → SMB.<br>
+To connect a computer using **SMB** protocol tap "Connect a cloud storage" → SMB.<br>
 Enter computer IP address and shared folder name in URL field using format smb://computer-ip-address/shared-folder-name,<br>
 enter login and password and tap "Done".<br>
 If your connection is successful you will see connected storage in the "Cloud storage" section.<br><br>
@@ -281,7 +281,7 @@ A full tutorial available here:<br>
 
 **Wi-Fi Drive** is a popular technology that allows you to transfer files from your computer to an iOS device wirelessly using a desktop browser.<br>
 To use this feature your device and computer should be connected to the same Wi-Fi network.<br>
-Open "Connections" → "Computer" → "Connect via Wi-Fi" and enable the server.<br>
+Open "Files" → "Computer" → "Connect using Wi-Fi" and enable the server.<br>
 After this open a desktop browser and enter the URL from the application.<br>
 You can drag-n-drop files from your computer to the opened web page and they will appear on the device.<br><br>
 
@@ -315,7 +315,7 @@ ASIN, AcoustID: Fingerprint, AcoustID: Identifier, Album, Album Artist, Album Ar
 
 {{% ls-details title="How to download files?" closed="true" %}}
 Before you can download audio files and edit audio tags, you need to connect a cloud storage service.<br>
-Open the "Connections" screen and add your cloud storage provider.<br>
+Open the "Files" tab and add your cloud storage provider.<br>
 Once added, you can begin downloading files to the app.<br><br>
 
 To download files from the cloud:<br>
@@ -350,7 +350,7 @@ You can find and modify these options in the Evertag settings under the metadata
 
 
 {{% ls-details title="How to add a new account?" closed="true" %}}
-To connect a cloud service, open the "Connections" tab → select the "Connect to cloud storage" menu item → choose a cloud storage service from the list → enter your credentials and tap "Done".<br><br>
+To connect a cloud service, open the "Files" tab → select the "Connect a cloud storage" menu item → choose a cloud storage service from the list → enter your credentials and tap "Done".<br><br>
 
 If you encounter issues, make sure your Internet connection is active and double-check your login and password.<br><br>
 
@@ -365,7 +365,7 @@ If you need to edit several files located on your cloud storage, activate select
 Once activated, checkboxes will appear next to each file. You can then perform actions on individual files or select multiple files to apply bulk actions.<br><br>
 
 Available actions for selected files:<br>
-• <strong>Download</strong> – Download a file or folder from cloud storage to the "Local Files" section.<br>
+• <strong>Download</strong> – Download a file or folder from cloud storage to the "Files in this application" section.<br>
 • <strong>Move</strong> – Move a file or folder to a different folder within the cloud storage.<br>
 • <strong>Rename</strong> – Rename a file or folder on the remote storage.<br>
 • <strong>Delete</strong> – Permanently delete a file or folder from the cloud storage.<br>
@@ -381,7 +381,7 @@ With "batch mode", you can edit multiple files at once and apply shared metadata
 
 To activate batch mode:<br>
 • Scroll to the bottom of the screen.<br>
-• Tap the "Edit several files simultaneously" button.<br><br>
+• Tap the "Edit files simultaneously" button.<br><br>
 
 This mode is especially useful when you need to apply the same album name, artist, genre, or other metadata fields across multiple audio files.
 {{% /ls-details %}}

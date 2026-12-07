@@ -2,10 +2,10 @@
 title: "Pemain Media"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Ketahui cara menggunakan pemain media Evervideo di iPhone, iPad, dan Mac. Picture-in-Picture, penyahkodan H.264 / HEVC dipercepat perkakasan, penyama audio dan video, sarikata utama dan sekunder, pemilihan trek audio dan video, penskalaan dan putaran video, kelajuan main balik, pemasa tidur, AirPlay 2, Google Chromecast, strim RTSP, dan pemain kompak yang sentiasa berada di skrin."
+description: "Ketahui cara menggunakan pemain media Evervideo di iPhone, iPad, dan Mac. Gambar dalam Gambar, penyahkodan H.264 / HEVC dipercepat perkakasan, penyama audio dan video, sarikata terbenam dan luaran, pemilihan trek audio dan video, penskalaan dan putaran video, kelajuan main balik, pemasa tidur, AirPlay 2, Google Chromecast, strim RTSP, dan pemain kompak yang sentiasa berada di skrin."
 keywords: [
   "panduan pemain Evervideo", "tetapan pemain video", "penyama Evervideo",
-  "Picture-in-Picture iPhone", "video PiP iPad", "video PiP Mac",
+  "Gambar dalam Gambar iPhone", "video PiP iPad", "video PiP Mac",
   "video AirPlay 2", "video Google Chromecast",
   "sarikata video iPhone", "sarikata SRT luaran",
   "pemain sarikata ASS SSA", "libass iOS",
@@ -54,16 +54,16 @@ Di bahagian bawah skrin pemain, anda akan melihat butang untuk Main, Jeda, Seter
 
 Ketik butang ulang untuk bergilir-gilir mod ulang:
 
-- **Ulang Semua** — gelung setiap video dalam baris gilir anda.
-- **Ulang Satu** — ulang hanya video semasa.
-- **Ulang Berhenti** — jeda apabila video semasa tamat.
-- **Tanpa Ulang** — mainkan baris gilir sekali tanpa mengulang.
+- **Ulang: Semua** — gelung setiap video dalam baris gilir anda.
+- **Ulang: Satu** — ulang hanya video semasa.
+- **Ulang: Henti** — main balik berhenti apabila baris gilir selesai.
+- **Ulang: Dinyahaktifkan** — tiada video dalam baris gilir diulang.
 
-Gunakan butang **Kocok** untuk mengacak tertib video dalam baris gilir.
+Gunakan butang **Rawak** untuk mengacak tertib video dalam baris gilir.
 
-## Picture-in-Picture (PiP)
+## Gambar dalam Gambar (PiP)
 
-Pada iPhone dan iPad, Evervideo menyokong sepenuhnya Picture-in-Picture (PiP). Ketik ikon PiP pada skrin pemain atau leret sahaja Evervideo ke latar belakang — video terus dimainkan dalam tetingkap terapung di atas setiap aplikasi lain. Seret tetingkap terapung ke mana-mana sudut; cubit untuk mengubah saiz; ketik sekali untuk memaparkan kawalan asas main balik / jeda / langkau; ketik butang kembang kecil untuk kembali ke Evervideo penuh.
+Pada iPhone dan iPad, Evervideo menyokong sepenuhnya Gambar dalam Gambar (PiP). Ketik ikon PiP pada skrin pemain atau leret sahaja Evervideo ke latar belakang — video terus dimainkan dalam tetingkap terapung di atas setiap aplikasi lain. Seret tetingkap terapung ke mana-mana sudut; cubit untuk mengubah saiz; ketik sekali untuk memaparkan kawalan asas main balik / jeda / langkau; ketik butang kembang kecil untuk kembali ke Evervideo penuh.
 
 PiP berfungsi dengan setiap format video yang dimainkan Evervideo, termasuk fail yang distrim dari awan dan strim RTSP. PiP juga terus berjalan semasa telefon anda dikunci (bergantung pada tetapan Kunci Auto anda).
 
@@ -85,30 +85,30 @@ Untuk pengguna Google Cast, ikon Cast muncul pada pemain. Ketiknya untuk memilih
 
 ## Strim Langsung RTSP
 
-Evervideo boleh memainkan sumber RTSP secara langsung — kamera IP, kamera loceng pintu, strim IPTV, suapan siaran, dan mana-mana URL `rtsp://` lain. Tambahkan strim sebagai sambungan RTSP dalam Fail → Pautan Dalam Talian → Tambah pautan, kemudian ketiknya untuk mula menonton. Strim RTSP berfungsi dalam Picture-in-Picture, pemain kompak, dan ia dikast melalui AirPlay 2 dan Chromecast sama seperti video biasa.
+Evervideo boleh memainkan sumber RTSP secara langsung — kamera IP, kamera loceng pintu, strim IPTV, suapan siaran, dan mana-mana URL `rtsp://` lain. Tambahkan strim sebagai sambungan RTSP dalam Fail → Pautan Dalam Talian → Tambah pautan, kemudian ketiknya untuk mula menonton. Strim RTSP berfungsi dalam Gambar dalam Gambar, pemain kompak, dan ia dikast melalui AirPlay 2 dan Chromecast sama seperti video biasa.
 
 ## Pemilihan Trek Audio
 
-Untuk video dengan berbilang trek audio (ulasan, dubbing bahasa alternatif, trek pengarah), ketik butang Lebih Banyak Tindakan pada pemain dan pilih Trek Audio — kemudian pilih trek yang anda mahukan. Ini penting untuk filem bahasa asing, fail BDMV / MKV dengan berbilang dubbing, dan kandungan pengajaran dengan trek ulasan.
+Untuk video dengan berbilang trek audio (ulasan, dubbing bahasa alternatif, trek pengarah), ketik butang Tetapan audio dan video pada pemain, buka tab Audio, dan pilih Trek Audio — kemudian pilih trek yang anda mahukan. Ini penting untuk filem bahasa asing, fail BDMV / MKV dengan berbilang dubbing, dan kandungan pengajaran dengan trek ulasan.
 
 ## Pemilihan Trek Video
 
-Sesetengah fail video termasuk berbilang aliran video (Blu-ray berbilang sudut, potongan alternatif). Pilih Trek Video dari menu Lebih Banyak Tindakan untuk bertukar antara mereka semasa main balik.
+Sesetengah fail video termasuk berbilang aliran video (Blu-ray berbilang sudut, potongan alternatif). Pilih Trek Video dalam Tetapan audio dan video → Video untuk bertukar antara mereka semasa main balik.
 
 ## Sarikata — Dalaman dan Luaran
 
 Evervideo memberi anda kawalan terperinci ke atas sarikata:
 
-- **Trek sarikata** — pilih dari trek yang terbenam dalam fail.
-- **Fail sarikata luaran** — muatkan fail `.srt`, `.vtt`, `.ass`, atau `.ssa` dari peranti anda, iCloud Drive, atau mana-mana perkhidmatan awan yang disambungkan.
+- **Trek sari kata** — pilih dari trek yang terbenam dalam fail.
+- **Fail sari kata** — muatkan fail `.srt`, `.vtt`, `.ass`, atau `.ssa` dari peranti anda, iCloud Drive, atau mana-mana perkhidmatan awan yang disambungkan.
 - **Rendering Libass** — gaya ASS / SSA lanjutan (fon, warna, kedudukan, kesan karaoke) dirender dengan betul berkat libass yang digabungkan.
-- **Pemilihan fon** — pilih fon tersuai untuk sarikata utama dan fon berasingan untuk sarikata sekunder. Fon yang digabungkan ditambah mana-mana fon yang dipasang pada peranti anda tersedia.
+- **Saiz fon sari kata** — pilih saiz fon yang digunakan untuk memaparkan sarikata.
 
-Anda boleh mengkonfigurasi semua ini dalam Tetapan → Sarikata sebelum main balik, atau gunakan Lebih Banyak Tindakan → Sarikata dari pemain untuk bertukar semasa dalam penerbangan.
+Anda boleh mengkonfigurasi semua ini dalam Tetapan → Pemain multimedia → Sari kata sebelum main balik, atau gunakan Tetapan audio dan video → Sari kata dari pemain untuk bertukar semasa dalam penerbangan.
 
 ## Penyama Audio
 
-Evervideo termasuk penyama audio penuh untuk menala saluran bunyi video untuk fon kepala, pembesar suara, atau persediaan hi-fi anda. Ketik ikon penyama pada paparan kelantangan (atau tindakan Penyama Audio pada menu Lebih Banyak Tindakan pemain), hidupkan penyama dengan suis di sudut kanan atas, dan sama ada pilih pratetap atau seret gelangsar jalur untuk membina pratetap anda sendiri. Pratetap tersuai boleh dieksport dan diimport supaya anda boleh berkongsi merentasi peranti atau menyandarkannya.
+Evervideo termasuk penyama audio penuh untuk menala saluran bunyi video untuk fon kepala, pembesar suara, atau persediaan hi-fi anda. Ketik ikon penyama pada paparan kelantangan (atau Tetapan audio dan video → Audio → Penyama audio), hidupkan penyama dengan suis di sudut kanan atas, dan sama ada pilih pratetap atau seret gelangsar jalur untuk membina pratetap anda sendiri. Pratetap tersuai boleh dieksport dan diimport supaya anda boleh berkongsi merentasi peranti atau menyandarkannya.
 
 ## Penyama Video
 
@@ -122,22 +122,22 @@ Untuk menala gambar, Evervideo menyediakan penyama video khusus — laraskan kec
 
 Pilih bagaimana video mengisi skrin:
 
-- **Muat** — kekalkan nisbah aspek asal; bar hitam di mana perlu.
-- **Isi** — isi keseluruhan skrin, memotong video jika perlu.
-- **Regang** — regangkan video untuk mengisi skrin, mendistorsi jika perlu.
+- **Sesuaikan dengan skrin** — kekalkan nisbah aspek asal; bar hitam di mana perlu.
+- **Isi skrin** — isi keseluruhan skrin, memotong video jika perlu.
+- **Regangkan untuk memenuhi** — regangkan video untuk mengisi skrin, mendistorsi jika perlu.
 - **Asal** — kekalkan resolusi asli pada 1:1.
 
 ## Putaran Video
 
-Untuk video yang direkod dengan orientasi yang salah, pilih **Lebih Banyak Tindakan → Putaran** dan pilih **0°**, **90°**, **180°**, atau **270°** untuk memutar gambar tanpa meninggalkan pemain.
+Untuk video yang direkod dengan orientasi yang salah, pilih **Tetapan audio dan video → Video → Mod putaran video** dan pilih **0°**, **90°**, **180°**, atau **270°** untuk memutar gambar tanpa meninggalkan pemain.
 
 ## Penyahkodan Perkakasan (H.264 dan HEVC)
 
-Dalam Tetapan → Pemain → Video, anda boleh mengaktifkan / menyahaktifkan Penyahkodan Perkakasan H.264 dan Penyahkodan Perkakasan H.265 (HEVC) secara bebas. Penyahkodan perkakasan lebih pantas, menggunakan bateri yang lebih sedikit, dan berjalan lebih sejuk — tetapi dalam kes yang jarang berlaku (fail rosak, profil eksotik) anda mungkin perlu menyahaktifkan penyahkodan perkakasan dan kembali kepada penyahkodan perisian FFmpeg. Evervideo membolehkan anda melakukannya fail demi fail dari menu Lebih Banyak Tindakan pemain.
+Evervideo menyahkod H.264 dan HEVC dalam perkakasan pada peranti yang disokong dan menggunakan penyahkodan perisian FFmpeg untuk semua yang lain. Penyahkodan perkakasan lebih pantas, menggunakan bateri yang lebih sedikit, dan berjalan lebih sejuk. Tiada tetapan untuk menukarnya — Evervideo memilih penyahkod secara automatik berdasarkan fail dan peranti.
 
 ## Viewport VR 360°
 
-Evervideo termasuk viewport VR / 360° untuk fail video sfera. Apabila memainkan video 360°, anda boleh seret untuk melihat sekeliling, cubit untuk zum, dan Evervideo akan melengkungkan rendering dalam masa nyata.
+Untuk menonton video sfera 360°, buka **Tetapan audio dan video → Video → Mod paparan video** pada pemain dan pilih **Mod VR** — memutar peranti anda menukar sudut pandangan. Pilih **Mod VR Box** untuk membahagikan skrin bagi set kepala VR, atau **Mod standard** untuk kembali ke paparan rata biasa. Pilihan yang sama tersedia dalam **Tetapan → Pemain multimedia → Video**.
 
 ## Kelajuan Main Balik
 
@@ -157,11 +157,11 @@ Untuk melihat baris gilir pemain anda, ketik butang baris gilir pada pemain. Set
 
 ## Pemasa Tidur
 
-Buka Tetapan → Pemain → Pemasa Tidur, hidupkannya, dan pilih berapa lama anda mahu main balik diteruskan sebelum berhenti secara automatik. Anda juga boleh menambah butang Pemasa Tidur terus ke skrin pemain utama melalui Tetapan → Pemain → Personalisasi → Tindakan Skrin Utama.
+Buka Tetapan → Pemain multimedia → Pemasa tidur, hidupkannya, dan pilih berapa lama anda mahu main balik diteruskan sebelum berhenti secara automatik. Anda juga boleh menambah butang Pemasa Tidur terus ke skrin pemain utama melalui Tetapan → Pemain multimedia → Personalisasi → Tindakan pada skrin utama.
 
 ## Penanda Buku Pemain
 
-Simpan tempat anda dalam video panjang — syarahan, buku audio dalam video, tutorial, muat turun YouTube berjam-jam — dengan mengetik Tambah Penanda Buku dari menu Lebih Banyak Tindakan. Penanda buku muncul dalam senarai Lebih Banyak Tindakan → Penanda Buku video dan kekal antara sesi.
+Simpan tempat anda dalam video panjang — syarahan, buku audio dalam video, tutorial, muat turun YouTube berjam-jam — dengan mengetik Tambah Penanda Buku dari menu Lebih Banyak Tindakan. Penanda buku muncul dalam senarai Lebih Banyak Tindakan → Penanda buku video dan kekal antara sesi.
 
 ## Menu Lebih Banyak Tindakan
 
@@ -169,18 +169,13 @@ Ketik butang **Lebih banyak tindakan "..."** pada pemain untuk mengakses fungsi 
 
 - **Teruskan Main Balik** — sambung semula baris gilir dari kedudukan terakhir.
 - **Cari** — cari video tertentu dalam baris gilir anda.
-- **Penanda Buku** — lihat dan lompat ke penanda buku.
+- **Penanda buku** — lihat dan lompat ke penanda buku.
 - **Kelajuan** — laraskan kelajuan main balik.
 - **Terkini** — video yang baru dimainkan.
 - **Kegemaran** — video yang digemari.
 - **Penyama Audio** — aktifkan penyama audio.
-- **Penyama Video** — aktifkan penyama video.
-- **Trek Audio** — pilih aliran audio.
-- **Trek Video** — pilih aliran video.
-- **Sarikata** — trek utama / sekunder, fail luaran, fon.
-- **Putaran** — putar gambar 0° / 90° / 180° / 270°.
-- **Mod Penskalaan** — Muat / Isi / Regang / Asal.
-- **Picture-in-Picture** — masuki mod PiP.
+- **Tetapan audio dan video** — butang pada skrin pemain utama secara lalai (ia berpindah ke Lebih Banyak Tindakan jika anda mengalihkannya dari skrin utama). Tab **Video**, **Audio**, **Sari kata**, **Peranti** dan **Umum** di dalamnya memuatkan penyama video, pemilihan trek audio / video / sari kata, fail sari kata dan saiz fon, mod putaran video, dan mod skala video.
+- **Aktifkan Gambar dalam Gambar** — masuki mod PiP.
 - **AirPlay** / **Chromecast** — hantar ke peranti.
 - **Pemasa Tidur** — tetapkan pemasa untuk menghentikan main balik.
 - **Simpan Baris Gilir ke Senarai Main** — simpan baris gilir semasa sebagai senarai main baru.
@@ -196,18 +191,18 @@ Ketik butang **Lebih banyak tindakan "..."** pada pemain untuk mengakses fungsi 
 
 Pokok tetapan Pemain penuh didokumentasikan dalam [panduan Tetapan](/docs/guide/evervideo/evervideo-guide-settings/). Bahagian yang paling banyak digunakan:
 
-- **Umum** — Mod ulang, Mod kocok, Simpan Keadaan Pemain, Simpan Kedudukan Main Balik, Selang masa langkau.
-- **Video** — Penyahkod perkakasan H.264 / HEVC, penyama video, mod penskalaan, putaran, mod paparan, FPS pilihan, format piksel pilihan, viewport VR.
+- **Umum** — Ulang, Rawak, Memuatkan fail, Simpan kedudukan main balik, Simpan baris gilir main balik.
+- **Video** — Trek video, penyama suara video, mod skala video, mod putaran video, mod paparan video, bingkai sesaat pilihan.
 - **Audio** — Penyama audio, kadar sampel, saluran, tempoh penimbal IO, mod campuran.
-- **Sarikata** — Trek utama / sekunder, pemilihan fail luaran, fon, fon sekunder.
+- **Sari kata** — Trek sari kata, fail sari kata, saiz fon sari kata.
 - **Peranti** (iOS) — AirPlay / Chromecast.
-- **Personalisasi** — Gaya susun atur pemain (Minimum / Bawah / Antik / Klasik), tindakan skrin utama, kawalan skrin kunci.
+- **Personalisasi** — Gaya skrin pemain multimedia (Gaya penjajaran atas / Gaya sejajar tengah / Gaya penjajaran bawah / Gaya minimalis), tindakan pada skrin utama, kawalan main balik pada skrin kunci, langkau masa ke hadapan / ke belakang.
 - **Cache Main Balik** — cache cakera untuk penstriman lebih lancar.
 - **Pemasa Tidur** — henti automatik.
 
 ## Kebolehcapaian
 
-Evervideo boleh diakses sepenuhnya dengan VoiceOver. Setiap komponen mempunyai label dan penerangan yang direka dengan baik. Apabila VoiceOver aktif, aplikasi beralih ke Mod Teks supaya hanya elemen bermakna yang ditampilkan — meningkatkan kelajuan navigasi dan kejelasan. Anda juga boleh mengaktifkan Mod Teks dalam Tetapan → Kebolehcapaian → Mod Teks.
+Evervideo boleh diakses sepenuhnya dengan VoiceOver. Setiap komponen mempunyai label dan penerangan yang direka dengan baik. Apabila VoiceOver aktif, aplikasi beralih ke Mod Teks supaya hanya elemen bermakna yang ditampilkan — meningkatkan kelajuan navigasi dan kejelasan. Anda juga boleh mengaktifkan Mod Teks dalam Tetapan → Aksesibiliti → Mod Teks.
 
 ### Melaraskan Gelangsar dengan VoiceOver
 

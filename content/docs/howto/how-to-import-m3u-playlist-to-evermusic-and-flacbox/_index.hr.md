@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Sažetak:** Evermusic i Flacbox podržavaju uvoz M3U, M3U8 i CUE datoteka popisa pjesama iz pohrane u oblaku, lokalnih datoteka aplikacije ili vašeg uređaja. Idite na Popisi pjesama > Više > Uvezi popis pjesama, odaberite izvor, odaberite datoteku i aplikacija automatski stvara vaš popis pjesama.
+**Sažetak:** Evermusic i Flacbox podržavaju uvoz M3U, M3U8 i CUE datoteka popisa pjesama iz pohrane u oblaku, lokalnih datoteka aplikacije ili vašeg uređaja. Idite na Popisi za reprodukciju > Više > Uvezi popis pjesama, odaberite izvor, odaberite datoteku i aplikacija automatski stvara vaš popis pjesama.
 
 M3U, što znači MP3 URL ili Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, je format računalne datoteke koji se koristi za multimedijske popise pjesama. Jedna od njegovih primarnih upotreba je stvaranje datoteka popisa pjesama s jednim unosom koje upućuju na streamove na internetu. Ove datoteke nude praktičan pristup streaming sadržaju i obično se koriste za preuzimanja, e-poštu i slušanje internetskog radija.
 
@@ -20,7 +20,7 @@ Dodatno, M3U datoteke mogu sadržavati komentare s prefiksom znaka "#". U proši
 
 U našim aplikacijama Evermusic i Flacbox implementirali smo funkcionalnost uvoza M3U datoteka, eliminirajući potrebu za ručnim stvaranjem popisa pjesama. Ovaj vodič će vas provesti kroz uvoz vaših popisa pjesama iz pohrane u oblaku, lokalnih datoteka ili datoteka na vašem uređaju izravno u aplikaciju.
 
-Prvo, navigirajte do odjeljka 'Popisi pjesama'. Zatim dodirnite gumb 'Više' koji se nalazi u gornjem desnom kutu. Iz izbornika koji se pojavi, odaberite opciju 'Uvezi popis pjesama'.
+Prvo, navigirajte do odjeljka 'Popisi za reprodukciju'. Zatim dodirnite gumb 'Više' koji se nalazi u gornjem desnom kutu. Iz izbornika koji se pojavi, odaberite opciju 'Uvezi popis pjesama'.
 
 ![radnja uvoza popisa pjesama](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -32,7 +32,7 @@ Na sljedećem zaslonu odaberite lokaciju datoteke. Podržane opcije uključuju:
 
 ![odabir lokacije datoteke](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_1a9066303ba74a0980957ced63536683~mv2.png)
 
-Odaberimo povezanu pohranu u oblaku i otvorimo mapu koja sadrži datoteku popisa pjesama. Podržane ekstenzije datoteka popisa pjesama uključuju M3U, M3U8 i CUE. Odaberite datoteku popisa pjesama i dodirnite 'Završeno' za potvrdu odabira.
+Odaberimo povezanu pohranu u oblaku i otvorimo mapu koja sadrži datoteku popisa pjesama. Podržane ekstenzije datoteka popisa pjesama uključuju M3U, M3U8 i CUE. Odaberite datoteku popisa pjesama i dodirnite 'Gotovo' za potvrdu odabira.
 
 ![odabir M3U datoteke](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_4024ea3ad6d24efdb40f62e599da198a~mv2.png)
 
@@ -80,7 +80,7 @@ Međutim, ako želite uvesti popis pjesama koji se nalazi na vašem uređaju kor
 
 Zbog sigurnosnih politika, aplikacija može pristupiti samo datoteci koju odaberete pomoću birača datoteka sustava. Međutim, datoteka popisa pjesama može sadržavati veze na druge medijske datoteke na vašem uređaju. Za uvoz popisa pjesama s vašeg uređaja morate odabrati mapu koja sadrži i datoteku popisa pjesama i sve medijske datoteke povezane s njom. U tom slučaju, aplikacija će skenirati odabranu mapu, pronaći datoteku popisa pjesama, izgraditi popis pjesama i uvesti ga u glazbenu knjižnicu.
 
-Dodatno, možete uvesti više popisa pjesama odjednom dodirom na gumb "Više radnji" i odabirom "Uvezi popise pjesama iz mape". Aplikacija će zatim skenirati sadržaj mape, pronaći podržane datoteke popisa pjesama i uvesti ih u knjižnicu.
+Dodatno, možete uvesti više popisa pjesama odjednom dodirom na gumb "Više radnji", odabirom "Uvesti popis za reprodukciju" i odabirom više datoteka popisa pjesama. Aplikacija će zatim uvesti sve odabrane popise pjesama u knjižnicu.
 
 ## Često postavljana pitanja
 
@@ -97,7 +97,7 @@ Datoteka popisa pjesama mora sadržavati ispravne putove do vaših medijskih dat
 {{% /ls-details %}}
 
 {{% ls-details title="Mogu li uvesti više popisa pjesama odjednom?" closed="true" %}}
-Da. Koristite gumb Više radnji i odaberite "Uvezi popise pjesama iz mape". Aplikacija skenira mapu za sve podržane datoteke popisa pjesama i uvozi ih u jednom koraku.
+Da. Koristite gumb Više radnji, odaberite "Uvesti popis za reprodukciju" i odaberite više datoteka popisa pjesama. Aplikacija ih sve uvozi u jednom koraku.
 {{% /ls-details %}}
 
 {{% ls-details title="Moram li ručno stvarati popise pjesama?" closed="true" %}}

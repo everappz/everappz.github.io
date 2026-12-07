@@ -19,13 +19,13 @@ tags: [
 
 ## 學習如何使用我們的應用程式
 
-正在尋找使用我們某款應用程式的答案或協助？您來對地方了。
+正在尋找使用我們某款應用程式的答案或協助？你來對地方了。
 
-我們的常見問題頁面將協助您連接雲端儲存、管理音樂和視訊檔案、設定離線播放、調整等化器設定、修復中繼資料等。
+我們的常見問題頁面將協助你連接雲端儲存、管理音樂和視訊檔案、設定離線播放、調整等化器設定、修復中繼資料等。
 
-在下方瀏覽您的應用程式常見問題以開始，或查閱我們從使用者郵件收到的常見問題和解答。
+在下方瀏覽你的應用程式常見問題以開始，或查閱我們從使用者郵件收到的常見問題和解答。
 
-## 選擇您的應用程式
+## 選擇你的應用程式
 
 {{< ls-product-doc-cards section="faq" >}}
 
@@ -38,17 +38,17 @@ tags: [
 {{% ls-details title="為什麼我無法在舊版 iOS（15.8.4）上登入 pCloud？" closed="true" %}}
 pCloud 的網頁登入頁面可能無法在 15.8.4 等舊版 iOS 上正常顯示，導致無法在雲端連線畫面中輸入電子郵件和密碼。<br><br>
 
-作為解決方法，您可以使用 **WebDAV** 通訊協定，該協定受 pCloud 支援，並在所有 iOS 版本上穩定運作。
+作為解決方法，你可以使用 **WebDAV** 通訊協定，該協定受 pCloud 支援，並在所有 iOS 版本上穩定運作。
 
 **WebDAV 設定：**<br>
 - **美國伺服器：** `https://webdav.pcloud.com`  
 - **歐洲伺服器：** `https://ewebdav.pcloud.com`  
-- **使用者名稱：** 您的 pCloud 電子郵件地址  
-- **密碼：** 您的 pCloud 帳戶密碼  
+- **使用者名稱：** 你的 pCloud 電子郵件地址  
+- **密碼：** 你的 pCloud 帳戶密碼  
 
-開啟應用程式 → 連線 → 連線到雲端儲存 → 選擇 **WebDAV** → 輸入您的憑證和伺服器 URL。
+開啟應用程式 → 連線 → 連接雲端儲存空間 → 選擇 **WebDAV** → 輸入你的憑證和伺服器 URL。
 
-此方法可讓您連線到 pCloud 儲存空間，並在舊裝置上無障礙存取您的檔案。
+此方法可讓你連線到 pCloud 儲存空間，並在舊裝置上無障礙存取你的檔案。
 {{% /ls-details %}}
 
 {{% ls-details title="如何在 Mac (macOS) 上透過 AirPlay 播放音樂？" closed="true" %}}
@@ -61,7 +61,7 @@ macOS 版應用程式不像 iOS 那樣內建 AirPlay、Chromecast 或藍牙連�
 3. 在下一個畫面中，點按 **AirPlay** 查看所有可用 AirPlay 裝置的清單。  
 4. 選擇所需裝置開始播放音樂。  
 
-這將把所有系統音訊（包括來自 Evermusic 或 Flacbox 的音訊）路由到您選擇的 AirPlay 裝置。
+這將把所有系統音訊（包括來自 Evermusic 或 Flacbox 的音訊）路由到你選擇的 AirPlay 裝置。
 {{% /ls-details %}}
 
 {{% ls-details title="為什麼我在 iPhone 上購買的 Premium 沒有在 Mac 上啟動？" closed="true" %}}
@@ -75,14 +75,14 @@ macOS 版應用程式不像 iOS 那樣內建 AirPlay、Chromecast 或藍牙連�
 - 啟動應用程式並等待幾秒鐘讓資訊同步<br>
 - 或者，在兩台裝置的應用程式設定中點按**恢復購買**<br><br>
 
-您的 Premium 功能將自動在 Mac 上啟動。
+你的 Premium 功能將自動在 Mac 上啟動。
 {{% /ls-details %}}
 
 {{% ls-details title="如何在裝置之間自動同步播放清單？" closed="true" %}}
 目前播放清單**沒有自動同步**功能。<br><br>
 
-您可以使用以下選項之一：<br>
-- 從應用程式設定中**備份和還原** [如何在 Evermusic 裝置之間傳輸音樂庫：逐步指南](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+你可以使用以下選項之一：<br>
+- 從應用程式設定中**備份與還原** [如何在 Evermusic 裝置之間傳輸音樂庫：逐步指南](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
 - **將播放清單匯出為 M3U**，然後在另一台裝置上匯入：<br>
   - [如何匯出播放清單](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [如何匯入播放清單](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
@@ -90,13 +90,13 @@ macOS 版應用程式不像 iOS 那樣內建 AirPlay、Chromecast 或藍牙連�
   - [播放清單封存指南](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/)
 {{% /ls-details %}}
 
-{{% ls-details title="您的應用程式安全嗎？我可以停用分析功能嗎？" closed="true" %}}
-是的，您的隱私是我們的首要任務。<br><br>
+{{% ls-details title="你的應用程式安全嗎？我可以停用分析功能嗎？" closed="true" %}}
+是的，你的隱私是我們的首要任務。<br><br>
 
-- 所有資料——音樂檔案、設定、雲端登入——都儲存在您的裝置上<br>
+- 所有資料——音樂檔案、設定、雲端登入——都儲存在你的裝置上<br>
 - 登入憑證安全儲存在 **iOS 鑰匙圈**中<br>
 - 我們只收集匿名崩潰和使用報告<br>
-- 您可以在**應用程式設定 → 分析**中選擇退出<br><br>
+- 你可以在**應用程式設定 → 分析與資料收集**中選擇退出<br><br>
 
 更多資訊：<br>
 - [隱私權政策](/legal/privacy-policy/)<br>
@@ -106,48 +106,48 @@ macOS 版應用程式不像 iOS 那樣內建 AirPlay、Chromecast 或藍牙連�
 Premium 使用者看不到廣告，廣告 SDK 已完全停用。
 {{% /ls-details %}}
 
-{{% ls-details title="您的應用程式支援家人共享嗎？" closed="true" %}}
+{{% ls-details title="你的應用程式支援家人共享嗎？" closed="true" %}}
 是的，支援家人共享。<br><br>
 
 要共享應用程式內購買：<br>
-- 確保購買已設定為與您的家庭群組共享<br>
-- 在家庭成員的裝置上，前往**設定 > 購買 > 恢復購買**<br>
+- 確保購買已設定為與你的家庭群組共享<br>
+- 在家庭成員的裝置上，前往**設定 > 購買紀錄 > 恢復購買**<br>
 - 這將從 Apple 伺服器請求購買資料並在其裝置上啟動
 {{% /ls-details %}}
 
 {{% ls-details title="如何加快中繼資料和雲端同步速度？" closed="true" %}}
 要提高同步速度，請啟用背景工作：<br><br>
 
-- **設定 → 音樂庫 → 中繼資料讀取 → 在背景讀取中繼資料**<br>
-- **設定 → 音樂庫 → 線上音樂同步 → 背景同步**<br><br>
+- **設定 → 資料庫 → 中繼資料掃描 → 背景掃描**<br>
+- **設定 → 資料庫 → 雲端儲存空間掃描 → 背景掃描**<br><br>
 
-此外，在 macOS 上，透過**設定 → 音樂庫**提高中繼資料讀取速度。<br>
+此外，在 macOS 上，透過**設定 → 資料庫 → 中繼資料掃描 → 中繼資料讀取速度**提高中繼資料讀取速度。<br>
 如果播放器處於活動狀態（正在播放音訊），iOS 不會暫停應用程式，從而實現持續同步。
 {{% /ls-details %}}
 
 {{% ls-details title="如何取消訂閱？" closed="true" %}}
-您可以按照 Apple 的官方說明取消訂閱：<br>
+你可以按照 Apple 的官方說明取消訂閱：<br>
 👉 [如何取消訂閱](https://support.apple.com/en-us/118428)
 {{% /ls-details %}}
 
 {{% ls-details title="如何連線並從 WD MyCloud EX2 Ultra 串流音訊？" closed="true" %}}
 
-當您透過應用程式中的**連線 > 連線到雲端儲存 > My Cloud Home** 新增連線時，該功能官方設計支援 **WD MyCloud Home** 裝置。<br>
+當你透過應用程式中的**連線 > 連接雲端儲存空間 > My Cloud Home** 新增連線時，該功能官方設計支援 **WD MyCloud Home** 裝置。<br>
 WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
 
-但是，如果您已成功連線到 **WD MyCloud EX2 Ultra**、**WD MyCloud Mirror** 或其他 **WD MyCloud** 儲存型號，您仍可透過以下解決方法使用它：<br><br>
+但是，如果你已成功連線到 **WD MyCloud EX2 Ultra**、**WD MyCloud Mirror** 或其他 **WD MyCloud** 儲存型號，你仍可透過以下解決方法使用它：<br><br>
 
-1. 開啟**連線 → 連線到雲端儲存 → My Cloud Home**<br>
+1. 開啟**連線 → 連接雲端儲存空間 → My Cloud Home**<br>
 2. 使用內建檔案管理器建立資料夾<br>
 3. 將音樂檔案上傳到此資料夾<br>
 4. 這些檔案將儲存在僅應用程式可存取的「沙箱」中<br>
-5. 您現在可以直接串流或下載它們<br><br>
+5. 你現在可以直接串流或下載它們<br><br>
 
 ⚠️ 只有透過應用程式建立的資料夾才能從 NAS 存取。
 {{% /ls-details %}}
 
 {{% ls-details title="如何連線到 Koofr.eu？" closed="true" %}}
-您可以使用 **WebDAV** 連線 Koofr。<br><br>
+你可以使用 **WebDAV** 連線 Koofr。<br><br>
 
 - Koofr WebDAV 設定指南：[koofr.eu 部落格](https://koofr.eu/blog/posts/3-ways-to-map-koofr-as-a-network-drive-explained)<br>
 - Evermusic/Flacbox WebDAV 指南：[如何使用 WebDAV 連線 NAS 儲存空間並在 iPhone 或 Mac 上聆聽音樂](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/)
@@ -176,28 +176,28 @@ WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
 
 {{% ls-details title="應用程式在背景時音樂停止播放——如何修復？" closed="true" %}}
 如果應用程式在背景崩潰或暫停：<br>
-- 前往**設定 > 音樂庫 > 線上音樂同步 > 背景同步 → 停用**<br>
-- **設定 > 音樂庫 > 中繼資料讀取 > 在背景讀取中繼資料 → 停用**<br>
+- 前往**設定 > 資料庫 > 雲端儲存空間掃描 > 背景掃描 → 停用**<br>
+- **設定 > 資料庫 > 中繼資料掃描 > 背景掃描 → 停用**<br>
 - **設定 > 檔案管理器 > 背景傳輸 → 停用**
 {{% /ls-details %}}
 
 {{% ls-details title="無縫播放無法運作——如何修復？" closed="true" %}}
 無縫播放取決於 iOS 版本和音訊引擎。<br>
 嘗試切換音訊引擎：<br>
-- 前往**設定 → 音訊播放器 → 一般 → 音訊處理器**<br>
-- 選擇 **Core Audio** 以獲得更好的無縫播放支援
+- 前往**設定 → 音訊播放器 → 一般 → 播放引擎**<br>
+- 選擇**音效**——無縫播放僅適用於此引擎
 {{% /ls-details %}}
 
 {{% ls-details title="為什麼應用程式在清單中只顯示 100 個項目？" closed="true" %}}
 應用程式使用分頁以提高效能。<br>
 要停用它：<br>
-- 前往**設定 → 個人化 → 內容載入限制 → 已停用**<br>
+- 前往**設定 → 個人化 → 每頁顯示項目數 → 所有項目**<br>
 現在所有項目將一次性載入。
 {{% /ls-details %}}
 
 {{% ls-details title="為什麼中繼資料中有奇怪的字元？" closed="true" %}}
 嘗試啟用中繼資料標準化：<br>
-- **設定 → 音樂庫 → 中繼資料讀取 → 標準化中繼資料編碼**
+- **設定 → 資料庫 → 中繼資料掃描 → 標準化中繼資料的編碼**
 {{% /ls-details %}}
 
 {{% ls-details title="為什麼應用程式無法讀取含有特殊字元的資料夾名稱？" closed="true" %}}
@@ -206,10 +206,10 @@ WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
 嘗試以下解決方案：<br>
 - 在伺服器和應用程式設定中啟用 **SMB1**<br>
 - 使用**系統檔案選取器**：<br>
-  - 前往**本機檔案 > 此裝置上的檔案 > 開啟檔案...**<br>
+  - 前往**本機檔案 > 此 iPhone/iPad/Mac 上的檔案 > 開啟檔案...**<br>
   - 使用 Apple 的原生選單選取資料夾/檔案<br><br>
 
-或者，如果您的 NAS 支援，可使用 **WebDAV** 或 **DLNA** 連線。
+或者，如果你的 NAS 支援，可使用 **WebDAV** 或 **DLNA** 連線。
 {{% /ls-details %}}
 
 {{% ls-details title="如何在 iCloud 中上傳和管理音樂？" closed="true" %}}
@@ -217,9 +217,9 @@ WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
 在瀏覽器中前往 [https://www.icloud.com](https://www.icloud.com)，建立資料夾，然後直接從 Mac 或 PC 上傳音樂檔案。<br>
 
 – **如何管理 iCloud 儲存空間？**  <br>
-您有兩個選項：  <br>
+你有兩個選項：  <br>
 1. 在瀏覽器中使用 [https://www.icloud.com](https://www.icloud.com) 整理、上傳或刪除檔案。<br>  
-2. 在應用程式中，透過**連線 → 連線到雲端儲存 → iCloud Drive** 連線到 iCloud 後，使用內建檔案管理器直接在 iCloud 儲存空間中上傳、下載、重新命名資料夾或刪除檔案——無需儲存到裝置。<br>
+2. 在應用程式中，透過**連線 → 連接雲端儲存空間 → iCloud Drive** 連線到 iCloud 後，使用內建檔案管理器直接在 iCloud 儲存空間中上傳、下載、重新命名資料夾或刪除檔案——無需儲存到裝置。<br>
 
 ⚠️ 刪除檔案時請小心。應用程式會永久刪除檔案（不會進入垃圾桶，無法還原）。<br>
 
@@ -229,7 +229,7 @@ WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
 
 {{% ls-details title="如何將 10GB 音樂庫從 Windows 11 傳輸到 iPhone 進行離線播放？" closed="true" %}}
 
-您有多種可靠的方式將音樂庫從 Windows 11 PC 移動到 iPhone，並在應用程式中離線使用。選擇最適合您的方法：
+你有多種可靠的方式將音樂庫從 Windows 11 PC 移動到 iPhone，並在應用程式中離線使用。選擇最適合你的方法：
 
 1. **使用傳輸線連線（推薦用於大型音樂庫）**  <br>
    在 Windows 11 上使用 **Apple Devices** 應用程式透過 USB 直接將檔案傳輸到 iPhone。  
@@ -237,7 +237,7 @@ WD MyCloud EX2 Ultra 對應用程式使用受限存取。<br><br>
    https://support.apple.com/en-ph/120402 <br>
 
 2. **透過 Wi-Fi Drive 無線傳輸**  <br>
-   在應用程式中啟用 **WiFi Drive** 功能，並透過電腦上的瀏覽器上傳音樂。  
+   在應用程式中啟用 **Wi-Fi Drive** 功能，並透過電腦上的瀏覽器上傳音樂。  
    逐步說明：  
    [如何不使用 iTunes 透過 WiFi-Drive 將音樂檔案從電腦傳輸到 iPhone](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

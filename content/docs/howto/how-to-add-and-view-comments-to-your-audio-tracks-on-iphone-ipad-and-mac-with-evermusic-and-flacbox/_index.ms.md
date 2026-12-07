@@ -60,7 +60,7 @@ Tingkatkan komen anda ke peringkat seterusnya dengan memasukkan penanda masa. Me
 Setelah anda menyusun komen dan menambah penanda masa, ketikan mudah pada «Simpan» menggunakan perubahan dengan lancar. Komen anda kini disepadukan ke dalam metadata trek, sedia untuk meningkatkan pengalaman mendengar anda.
 
 ## Cara Melihat Komen
-Evermusic dan Flacbox menjadikannya mudah untuk mengakses dan menikmati komen anda semasa mendengar muzik. Pada skrin pemain, ketik butang tiga titik di penjuru kanan atas (dalam gaya Modern) dan pilih «Komen» dari menu. Skrin «Komen» skrin penuh muncul, mempersembahkan komen anda dengan cara yang menarik secara visual dan teratur.
+Evermusic dan Flacbox menjadikannya mudah untuk mengakses dan menikmati komen anda semasa mendengar muzik. Pada skrin pemain, ketik butang tiga titik di penjuru kanan atas (dalam gaya Modern) dan pilih «Lirik» dari menu. Skrin «Komen» skrin penuh muncul, mempersembahkan komen anda dengan cara yang menarik secara visual dan teratur.
 
 ![Imej](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_19888ab21af94732a582c382bf50543d~mv2.png)
 
@@ -69,17 +69,17 @@ Jika anda telah menambah komen bermasa, saksikan aplikasi menyerlahkannya secara
 
 ![Imej](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_9473d7888db24ccf823add09a4764dd1~mv2.png)
 
-## Mengaktifkan Butang «Komen»
-Bagi mereka yang kerap menggunakan ciri ini, Evermusic dan Flacbox menawarkan cara yang lebih mudah untuk mengaktifkannya. Pada skrin pemain, ketik butang tiga titik di kanan atas dan pilih «Tetapan». Pada skrin «Tetapan pemain audio» pilih «Personalisasi».
+## Mengaktifkan Butang «Lirik»
+Bagi mereka yang kerap menggunakan ciri ini, Evermusic dan Flacbox menawarkan cara yang lebih mudah untuk mengaktifkannya. Pada skrin pemain, ketik butang tiga titik di kanan atas dan pilih «Tetapan». Pada skrin «Tetapan» pilih «Personalisasi».
 
 ![Imej](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_577448eb0940498e80bdd5437ae4251c~mv2.png)
 
-Tatal ke bawah ke bahagian «Butang pada skrin utama». Tandakan kotak semak di sebelah «Komen» untuk menyepadukan ciri ini ke skrin utama anda dengan lancar.
+Tatal ke bawah ke bahagian «Tindakan pada skrin utama». Tandakan kotak semak di sebelah «Lirik» untuk menyepadukan ciri ini ke skrin utama anda dengan lancar.
 
 ![Imej](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_a2e6b9b315bc415fb6a0d83f18b85f50~mv2.png)
 
 ## Bertukar Antara Mod
-Sekarang, pada skrin pemain, ketik butang «Mod paparan» di bahagian bawah skrin di sebelah ikon «Penyama» untuk bertukar antara mod «Baris gilir pemain audio», «Komen» dan «Karya Seni». Penyesuaian ini menambah lapisan personalisasi tambahan pada penerokaan muzik anda.
+Sekarang, pada skrin pemain, ketik butang «Mod paparan» di bahagian bawah skrin di sebelah ikon «Penyama» untuk bertukar antara mod «Baris gilir pemain audio», «Lirik» dan «Karya Seni». Penyesuaian ini menambah lapisan personalisasi tambahan pada penerokaan muzik anda.
 
 ![Imej](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox/21260c_4d06d160d9f949f3b5ee83bb111af8ee~mv2.png)
 

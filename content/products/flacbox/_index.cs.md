@@ -8,7 +8,7 @@ keywords: ["FLAC přehrávač iPhone", "bezeztrátový hudební přehrávač", "
 tags: ["FLAC přehrávač", "Hi-Res audio", "offline přehrávání", "cloudová hudba", "DSD audio", "Mac aplikace", "iPhone aplikace", "USB audio iOS", "správce hudebních souborů", "audio ekvalizér", "editor metadat", "MP3 přehrávač", "SMB přehrávač", "Chromecast hudba", "CarPlay hudební přehrávač", "podpora více formátů", "streamování hudby", "správce hudební knihovny"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res přehrávání FLAC/DSD/APE/ALAC, Cloudové streamování (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio ekvalizér s presety, Crossfade a plynulé přehrávání, Import/export playlistů M3U, Prohlížeč textů písní, Audio záložky, Apple CarPlay, AirPlay a Chromecast, Podpora SMB/WebDAV/DLNA, Přehrávání z USB flash disku, Last.fm scrobbling, Vestavěný editor tagů"
+features: "Hi-Res přehrávání FLAC/DSD/APE/ALAC, Cloudové streamování (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Audio ekvalizér s presety, Plynulé přehrávání, Import/export playlistů M3U, Prohlížeč textů písní, Audio záložky, Apple CarPlay, AirPlay a Chromecast, Podpora SMB/WebDAV/DLNA, Přehrávání z USB flash disku, Last.fm scrobbling, Vestavěný editor tagů"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,11 +116,11 @@ Kompletní funkce
   {{< ls-feature-card title="Bezeztrátové a Hi-Res audio" subtitle="Přehrávejte bezeztrátové a hi-res formáty jako FLAC, ALAC, WAV, AIFF, APE, WV a DSF (DSD), plus MP3, AAC, OGG a OPUS se vzorkovací frekvencí až 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker a MOD hudba" subtitle="Přehrávejte nativně klasickou tracker a modulovou hudbu, včetně formátů MOD, XM, IT a S3M z chiptune a demoscéne, které většina přehrávačů neumí otevřít." icon="table" >}}
 
-  {{< ls-feature-card title="Audio enginy" subtitle="Vyberte si ze tří přehrávacích enginů: standardní systémový engine, univerzální engine FFmpeg a profesionální engine BASS™, který odemyká efekty, DSP a vizualizace." icon="switch-horizontal" >}}
-  {{< ls-feature-card title="Audio efekty" subtitle="Tvarujte svůj zvuk v reálném čase pomocí reverbu, delay, echa, chorusu, flangeru, phaseru, auto-wah, zkreslení, kompresoru a přirozeného crossfeedu pro sluchátka." icon="lightning-bolt" >}}
+  {{< ls-feature-card title="Audio enginy" subtitle="Vyberte si ze tří přehrávacích enginů: standardní systémový engine, univerzální engine FFmpeg a profesionální engine BASS™, který odemyká zvukové efekty a DSP." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Zvukové efekty" subtitle="Tvarujte svůj zvuk v reálném čase pomocí reverbu, delay, echa, chorusu, flangeru, phaseru, auto-wah, zkreslení, kompresoru a přirozeného crossfeedu pro sluchátka." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP řetězec" subtitle="Sestavte si vlastní řetězec zpracování v reálném čase z profesionálních filtrů a pásem EQ, saturace a bit crusheru, plus kreativních procesorů jako tremolo a šířka sterea." icon="chip" >}}
 
-  {{< ls-feature-card title="Audio ekvalizér" subtitle="Dolaďte svůj zvuk vícepásmovým ekvalizérem, hotovými žánrovými presety, ručním ovládáním a předzesílením pro zesílení tichých skladeb bez ořezání." icon="adjustments" >}}
+  {{< ls-feature-card title="Zvukový ekvalizér" subtitle="Dolaďte svůj zvuk vícepásmovým ekvalizérem, hotovými žánrovými presety, ručním ovládáním a předzesílením pro zesílení tichých skladeb bez ořezání." icon="adjustments" >}}
   {{< ls-feature-card title="Hudební vizualizér" subtitle="Sledujte animované vizualizace na celou obrazovku, které reagují živě na vaši hudbu, s výběrem z velké knihovny presetů nebo jejich automatickým střídáním." icon="sparkles" >}}
   {{< ls-feature-card title="Ovládání přehrávání" subtitle="Upravte rychlost přehrávání beze změny výšky tónu, ukládejte a obnovujte frontu a pozici a používejte časovač spánku, náhodné přehrávání, opakování a přehrávání na pozadí." icon="play" >}}
 
@@ -175,7 +175,7 @@ Intuitivní design
 
   {{< ls-design-feature-card 
     image="/products/flacbox/screenshots/2048x2732/2.png"  
-    title="Audio ekvalizér" 
+    title="Zvukový ekvalizér" 
     method="Fill"
     options="515x200 q90 webp"
     subtitle="Vlastní ekvalizér s presety, zesílením basů a předzesílením pro lepší zvuk." 
@@ -317,20 +317,20 @@ Můžete upravit rychlost skenování pro rychlejší načítání, i když to m
 Čtečka metadat **nemodifikuje** vaše originální audio soubory v cloudu nebo lokálním úložišti. Pokud chcete upravit tagy, použijte vestavěný editor tagů z nabídky možností souboru.<br><br>
 
 Pokud je povolena synchronizace na pozadí, čtečka metadat bude pokračovat i když je aplikace na pozadí, ale mějte na paměti, že iOS ji může pozastavit, pokud spotřebovává příliš mnoho energie.<br>
-Pro velké knihovny se doporučuje synchronizovat metadata na desktopové verzi a použít funkci **zálohování a obnovení dat** pro přenos na mobilní zařízení.<br><br>
+Pro velké knihovny se doporučuje synchronizovat metadata na desktopové verzi a použít funkci **Zálohovat a obnovit** pro přenos na mobilní zařízení.<br><br>
 
 Použijte akci **'Znovu načíst metadata'** pro vynucení úplné aktualizace metadat v celé knihovně.<br><br>
 
-**Synchronizace online hudby**<br>
+**Skenování cloudového úložiště**<br>
 Online synchronizace vám umožňuje přidávat hudbu z cloudového úložiště do knihovny automaticky.<br>
-Přejděte na **Nastavení hudební knihovny → Složky synchronizace**, vyberte složky ke skenování a aplikace najde a přidá podporované audio soubory.<br><br>
+Přejděte na **Nastavení → Knihovna → Skenování cloudového úložiště → Cloudové složky**, vyberte složky ke skenování a aplikace najde a přidá podporované audio soubory.<br><br>
 
-Online synchronizace funguje **pouze když je aplikace aktivní**, takže je nejlepší nechat aplikaci otevřenou, připojenou k napájení, a povolit **"Vždy aktivní obrazovka"** v nastavení pro rychlejší synchronizaci.<br>
-Můžete to také udělat na desktopu a poté přenést knihovnu na mobil pomocí zálohování a obnovení.<br>
+Online synchronizace funguje **pouze když je aplikace aktivní**, takže je nejlepší nechat aplikaci otevřenou, připojenou k napájení, a povolit **"Zabránit uzamčení obrazovky"** v nastavení pro rychlejší synchronizaci.<br>
+Můžete to také udělat na desktopu a poté přenést knihovnu na mobil pomocí funkce Zálohovat a obnovit.<br>
 Frekvenci synchronizace lze konfigurovat (např. "okamžitě" spustí synchronizaci pokaždé, když se aplikace otevře).
 
-**Synchronizace offline hudby**<br>  
-Toto prohledá všechny složky uvnitř adresáře **Documents** aplikace a přidá podporované lokální soubory do hudební knihovny.<br>
+**Skenování místního úložiště**<br>  
+Toto prohledá všechny složky uvnitř adresáře **Dokumenty** aplikace a přidá podporované lokální soubory do hudební knihovny.<br>
 Soubory mimo sandbox aplikace (kvůli zabezpečení iOS/macOS) je třeba přidat ručně.<br>
 Spouštějte offline synchronizaci pravidelně, aby byla knihovna aktuální s vašimi lokálními soubory.<br><br>
 
@@ -358,14 +358,14 @@ Spusťte Flacbox klepnutím na jeho ikonu na domovské obrazovce vašeho zaříz
 
 **Připojte cloudovou službu**<br>
 • Otevřete záložku **Připojení**.<br>
-• Vyberte **Připojit cloudovou službu** z nabídky.<br>
+• Vyberte **Připojit cloudové úložiště** z nabídky.<br>
 • Zvolte požadovanou cloudovou službu ze seznamu.<br>
 • Zadejte své přihlašovací údaje a klepněte na **Hotovo**.<br><br>
 
 **Importujte soubory z vašeho zařízení**<br>
 Můžete importovat soubory ze svého zařízení, externího USB flash disku, osobního počítače nebo NAS.<br>
-• Otevřete záložku **Lokální soubory**.<br>
-• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory na tomto zařízení**.<br>
+• Otevřete záložku **Místní soubory**.<br>
+• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory v tomto zařízení**.<br>
 • Vyberte soubory nebo složky ze svého zařízení.<br>
 • Klepněte na **Otevřít** pro import souborů do aplikace.<br><br>
 
@@ -379,22 +379,22 @@ Máte dvě možnosti přidání hudby do Flacbox: ruční přidání nebo automa
 • Pro zpřístupnění stop offline použijte vestavěný správce stahování nebo povolte offline režim.<br><br>
 
 **Automatická synchronizace**<br>
-• Přejděte do **Nastavení hudební knihovny**.<br>
-• Vyberte **Složky synchronizace** pro povolení automatické synchronizace.<br>
+• Přejděte do nastavení **Knihovna**.<br>
+• Vyberte **Skenování cloudového úložiště** pro povolení automatické synchronizace.<br>
 • Aplikace prohledá vybrané složky, identifikuje audio soubory a integruje je do vaší knihovny.<br><br>
 
 **Prozkoumejte svou hudební knihovnu**<br>
 • Organizovaná podle typů zdrojů a hudebních tagů.<br>
-• Sekce: Online hudba, Offline hudba, Lokální soubory atd.<br>
+• Sekce: Online soubory, Offline hudba, Místní soubory atd.<br>
 • Kategorie: Skladby, Alba, Interpreti, Žánry, Skladatelé.<br>
-• Použijte **Vyhledávání** pro rychlé nalezení stop.<br><br>
+• Použijte **Vyhledat** pro rychlé nalezení stop.<br><br>
 
 **Přizpůsobte nastavení**<br>
 • Klepněte na tlačítko tří teček pro přístup k **Dalším akcím** a **Nastavení**.<br>
 • Upravte synchronizaci metadat, personalizaci, předvolby obalů alb, playlisty, nedávné a oblíbené.<br><br>
 
 **Užijte si hudbu**<br>
-Jakmile je vaše hudba organizovaná, použijte horní panel nástrojů pro rychlé akce jako **Vyhledávání**, **Přehrát vše**, **Náhodné přehrávání** a **Pokračovat v přehrávání**.<br><br>
+Jakmile je vaše hudba organizovaná, použijte horní panel nástrojů pro rychlé akce jako **Vyhledat**, **Přehrát vše**, **Vše náhodně** a **Pokračovat v přehrávání**.<br><br>
 
 **Zjistit více**<br>
 Prozkoumejte návody v aplikaci nebo navštivte tyto průvodce:<br><br>
@@ -415,7 +415,7 @@ Prozkoumejte návody v aplikaci nebo navštivte tyto průvodce:<br><br>
 Flacbox používá pouze oficiální SDK a zabezpečená připojení pro interakci s připojenými cloudovými službami. Vaše přihlašovací jméno a heslo nejsou pro aplikaci dostupné. Všechny požadavky z aplikace na cloudovou službu jsou šifrované.<br>
 Když zadáte přihlašovací jméno a heslo, aplikace vám zobrazí oficiální autorizační stránku poskytovanou poskytovatelem cloudové služby a celý autorizační proces probíhá mimo aplikaci. Poskytovatel cloudové služby odešle autorizační token aplikaci po úspěšné autorizaci a tento token se používá k provádění API volání.<br><br>
 
-Autorizační token je digitální klíč, který umožňuje aplikacím třetích stran interakci s cloudovým úložištěm. Autorizační token je uložen na vašem zařízení v zabezpečeném systémovém úložišti nazývaném Keychain. Můžete stáhnout soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři "Documents" aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
+Autorizační token je digitální klíč, který umožňuje aplikacím třetích stran interakci s cloudovým úložištěm. Autorizační token je uložen na vašem zařízení v zabezpečeném systémovém úložišti nazývaném Keychain. Můžete stáhnout soubory z připojené cloudové služby do zařízení a tyto soubory budou umístěny v adresáři "Dokumenty" aplikace. Tyto soubory můžete kdykoli odstranit pomocí vestavěného správce souborů.<br>
 Aplikace nesdílí žádné informace z připojeného cloudového účtu. Přístup ke svému cloudovému účtu můžete kdykoli odvolat otevřením stránky nastavení účtu ve webovém prohlížeči.<br><br>
 
 Pro odmítnutí autorizačního tokenu se přihlaste ke svému účtu ve webovém prohlížeči a přejděte na stránku nastavení. Tam najdete všechny aplikace třetích stran připojené k vašemu cloudovému účtu a můžete kteroukoli z nich odebrat, pokud ji již nechcete používat.<br><br>
@@ -428,7 +428,7 @@ Můžete také odpojit připojené cloudové účty v aplikaci a autorizační t
 {{% ls-details title="Jak vytvořím playlist ve Flacbox?" closed="true" %}}
 - Otevřete sekci Playlisty.<br>
 - Klepněte na tlačítko "+" nebo tlačítko "..." v pravém horním rohu a vyberte "Nový playlist".<br>
-- Zadejte název playlistu a klepněte na "Uložit". Zobrazí se dialog "Přidat skladby".<br>
+- Zadejte název playlistu a klepněte na "Uložit". Zobrazí se dialog "Přidat písně".<br>
 - Vyberte stopy, které chcete přidat do playlistu.<br><br>
 
 [Přečtěte si více](/docs/guide/flacbox/flacbox-guide-playlists)
@@ -453,7 +453,7 @@ Kompletní návod je k dispozici zde:<br>
 {{% ls-details title="Jak povolím offline režim ve Flacbox?" closed="true" %}}
 - Připojte cloudovou službu:<br>
  • Přejděte na záložku "Připojení".<br>
- • Vyberte "Připojit cloudovou službu" a postupujte podle pokynů pro připojení požadované služby.<br><br>
+ • Vyberte "Připojit cloudové úložiště" a postupujte podle pokynů pro připojení požadované služby.<br><br>
 
 - Přejděte do složky s hudbou:<br>
  • Otevřete připojenou cloudovou službu a najděte svou složku s hudbou.<br><br>
@@ -463,29 +463,29 @@ Kompletní návod je k dispozici zde:<br>
  • Zvolte "Povolit offline režim".<br><br>
 
 - Stáhněte obsah:<br>
- • Vybraná složka a veškerý její obsah budou staženy do "Lokální soubory" > "Offline složky".<br><br>
+ • Vybraná složka a veškerý její obsah budou staženy do "Místní soubory" > "Offline složky".<br><br>
 
 - Automatické aktualizace:<br>
  • Aplikace bude průběžně skenovat změny. Nové soubory přidané do online složky budou automaticky staženy.<br><br>
 
 - Nakonfigurujte interval skenování:<br>
- • Přejděte na "Nastavení" > "Správce souborů" > "Offline složky" > "Časový interval" pro nastavení frekvence skenování.<br><br>
+ • Přejděte na "Nastavení" > "Správce souborů" > "Interval synchronizace offline složek" pro nastavení frekvence skenování.<br><br>
 
 - Ruční synchronizace:<br>
  • Pro ruční synchronizaci přejděte na "Nastavení" > "Správce souborů" > "Offline složky" > "Synchronizované offline složky".<br>
- • Klepněte na "Další akce" a vyberte "Spustit synchronizaci".<br><br>
+ • Klepněte na "Další akce" a vyberte "Zahájit synchronizaci".<br><br>
 
 [Přečtěte si více](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Jak přehrávat lokálně staženou hudbu na iPhone?" closed="true" %}}
-Po instalaci aplikace otevřete obrazovku "Lokální soubory" a posuňte se dolů k sekci "Soubory na tomto iPhone". Odtud zvolte "Otevřít soubory...", pokud potřebujete vybrat několik audio souborů, nebo "Otevřít složku...", pokud chcete vybrat složku s hudbou. Aplikace prohledá obsah složky a všechny nalezené audio soubory budou vybrány. Přejděte do složky s hudbou, klepněte na "Otevřít" pro potvrzení výběru a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace.<br><br>
+Po instalaci aplikace otevřete obrazovku "Místní soubory" a posuňte se dolů k sekci "Soubory na tomto iPhone". Odtud zvolte "Otevřít soubory...", pokud potřebujete vybrat několik audio souborů, nebo "Otevřít složku...", pokud chcete vybrat složku s hudbou. Aplikace prohledá obsah složky a všechny nalezené audio soubory budou vybrány. Přejděte do složky s hudbou, klepněte na "Otevřít" pro potvrzení výběru a soubory budou přidány do fronty přehrávače. Tyto soubory budou přehrávány přímo z vybraného umístění bez kopírování do balíčku aplikace.<br><br>
 
 **Přidání složky do oblíbených pro rychlý přístup**<br>
-Zjednodušte proces přidáním složky na vašem zařízení do oblíbených. Tímto způsobem nebudete muset opakovat kroky pokaždé, když chcete přehrát hudbu. Otevřete obrazovku "Lokální soubory", posuňte se k sekci "Rychlý přístup" a klepněte na "Oblíbené" pro přístup k obrazovce "Oblíbené soubory". Klepněte na tlačítko dalších akcí (tři tečky) v pravém horním rohu a vyberte "Přidat složku". Přejděte do požadované složky a klepněte na "Otevřít" pro potvrzení. Vaše složka bude přidána do "Oblíbených souborů", poskytující rychlý přístup k vaší hudbě.<br><br>
+Zjednodušte proces přidáním složky na vašem zařízení do oblíbených. Tímto způsobem nebudete muset opakovat kroky pokaždé, když chcete přehrát hudbu. Otevřete obrazovku "Místní soubory", posuňte se k sekci "Rychlý přístup" a klepněte na "Oblíbené" pro přístup k obrazovce "Oblíbené soubory". Klepněte na tlačítko dalších akcí (tři tečky) v pravém horním rohu a vyberte "Přidat složku". Přejděte do požadované složky a klepněte na "Otevřít" pro potvrzení. Vaše složka bude přidána do "Oblíbených souborů", poskytující rychlý přístup k vaší hudbě.<br><br>
 
 **Import lokálních souborů do hudební knihovny**<br>
-Pokud dáváte přednost organizaci lokálních souborů v hudební knihovně, otevřete obrazovku "Hudební knihovna", klepněte na tlačítko tří teček v pravém horním rohu a vyberte "+ Přidat hudbu". Zvolte položku nabídky "Lokální soubory", posuňte se k sekci "Soubory na tomto iPhone" a klepněte na "Otevřít soubory...". Vyberte soubory, které chcete přidat, a klepněte na "Otevřít" pro potvrzení. Aplikace prohledá vybrané soubory a přidá je do vaší hudební knihovny, organizované podle metadat jako interpret, album a žánr.<br><br>
+Pokud dáváte přednost organizaci lokálních souborů v hudební knihovně, otevřete obrazovku "Knihovna", klepněte na tlačítko tří teček v pravém horním rohu a vyberte "+ Přidat hudbu". Zvolte položku nabídky "Lokální soubory", posuňte se k sekci "Soubory na tomto iPhone" a klepněte na "Otevřít soubory...". Vyberte soubory, které chcete přidat, a klepněte na "Otevřít" pro potvrzení. Aplikace prohledá vybrané soubory a přidá je do vaší hudební knihovny, organizované podle metadat jako interpret, album a žánr.<br><br>
 
 **Přidání lokálních souborů do playlistu**<br>
 Pro přidání lokálních souborů do playlistu otevřete obrazovku "Playlisty" a klepněte na tlačítko více v pravém horním rohu. Vyberte "+ Nový playlist", zadejte název nového playlistu a na další obrazovce vyberte možnost "Lokální soubory". Posuňte se k sekci "Soubory na tomto iPhone" a klepněte na "Otevřít soubory...". Vyberte audio soubory, které chcete přidat, a klepněte na "Otevřít" pro potvrzení. Soubory budou přidány do vašeho playlistu, kde můžete měnit pořadí skladeb a provádět další akce pomocí tlačítka více.<br><br>
@@ -496,7 +496,7 @@ Těmito jednoduchými kroky můžete odemknout plný potenciál vašeho iPhone a
 {{% /ls-details %}}
 
 {{% ls-details title="Jak mohu pokračovat v playlistu od místa, kde jsem skončil?" closed="true" %}}
-Nejprve se ujistěte, že je povoleno "Uložit stav audio přehrávače" v Nastavení > Audio přehrávač > Obecné. Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: "Vyhledávání", "Pokračovat v přehrávání", "Přehrát vše" a "Náhodně vše". Klepněte na "Pokračovat v přehrávání" pro obnovení playlistu z posledního uloženého stavu a pozice média.
+Nejprve se ujistěte, že jsou povoleny volby "Uložit frontu přehrávání" a "Uložit pozici přehrávání" v Nastavení > Audio přehrávač > Obecné. Když přepnete na jiný playlist a vrátíte se, uvidíte čtyři akce na horním panelu nástrojů pod obalem alba: "Vyhledat", "Pokračovat v přehrávání", "Přehrát vše" a "Vše náhodně". Klepněte na "Pokračovat v přehrávání" pro obnovení playlistu z posledního uloženého stavu a pozice média.
 {{% /ls-details %}}
 
 {{% ls-details title="Jak zobrazit texty písní ve Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Můžete zobrazit vložené texty pro stopy v aplikaci **následujícími kroky*
 1. Začněte přehrávat audio soubor klepnutím na něj.<br>
 2. Otevřete audio přehrávač na celou obrazovku.<br>
 3. Klepněte na tlačítko "Další akce" v pravém horním rohu pro zobrazení nabídky dalších akcí.<br>
-4. Vyberte položku nabídky "Zobrazit komentáře".<br>
+4. Vyberte položku nabídky "Texty písní".<br>
 5. Na obrazovce komentářů stopy máte tři režimy, které můžete měnit posunutím doprava: Komentáře, Vložené texty a Soubor LRC.<br><br>
 
 **Režimy**:<br>
@@ -518,14 +518,14 @@ Můžete zobrazit vložené texty pro stopy v aplikaci **následujícími kroky*
 {{% ls-details title="Jak přenesu hudbu do Flacbox z mého počítače?" closed="true" %}}
 Můžete připojit svůj počítač nebo osobní NAS pomocí protokolů SMB, WebDAV nebo DLNA. Alternativně použijte iTunes File Sharing k přenosu hudby.<br><br>
 
-Pro připojení počítače pomocí protokolu SMB klepněte na "Připojit cloudovou službu" → SMB. Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky, zadejte přihlašovací jméno a heslo a klepněte na "Hotovo". Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci "Cloudové služby".<br><br>
+Pro připojení počítače pomocí protokolu SMB klepněte na "Připojit cloudové úložiště" → SMB. Zadejte IP adresu počítače a název sdílené složky do pole URL ve formátu smb://ip-adresa-počítače/název-sdílené-složky, zadejte přihlašovací jméno a heslo a klepněte na "Hotovo". Pokud je připojení úspěšné, uvidíte připojené úložiště v sekci "Cloudové úložiště".<br><br>
 
 Kompletní návod je k dispozici zde:<br>
 [Přeneste své soubory z počítače na iPhone pomocí protokolu SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Pro protokol WebDAV jsou všechny kroky stejné kromě pole URL. URL by měla být ve formátu http://název-serveru nebo https://název-serveru, pokud server podporuje SSL.<br><br>
 
-Wi-Fi Drive je populární technologie, která umožňuje bezdrátový přenos souborů z počítače na iOS zařízení pomocí desktopového prohlížeče. Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti. Otevřete "Připojení" → "Počítač" → "Připojit přes Wi-Fi" a povolte server. Poté otevřete desktopový prohlížeč a zadejte URL z aplikace. Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a zobrazí se na zařízení.<br>
+Wi-Fi Drive je populární technologie, která umožňuje bezdrátový přenos souborů z počítače na iOS zařízení pomocí desktopového prohlížeče. Pro použití této funkce musí být vaše zařízení a počítač připojeny ke stejné Wi-Fi síti. Otevřete "Připojení" → "Počítač" → "Připojit pomocí Wi-Fi" a povolte server. Poté otevřete desktopový prohlížeč a zadejte URL z aplikace. Můžete přetáhnout soubory z počítače na otevřenou webovou stránku a zobrazí se na zařízení.<br>
 Podrobnější návod je k dispozici zde:<br>
 [Jak bezdrátově přenést soubory z počítače na iPhone pomocí WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -551,7 +551,7 @@ Po přidání síťového účtu můžete stahovat hudbu z cloudu.<br><br>
 
 **Povolení offline režimu pro Interpreta/Playlist/Album/Žánr**<br>
 – Otevřete obrazovku Interpreti/Alba/Playlisty/Žánry<br>
-– Klepněte na zaškrtávací políčko "Offline režim"<br>
+– Klepněte na zaškrtávací políčko "Režim offline"<br>
 – Offline Interpret/Album/Playlist/Žánr se zobrazí v sekci "Offline hudba" hudební knihovny<br><br>
 
 Podrobnější návod o offline režimu je k dispozici zde:<br>
@@ -576,9 +576,9 @@ Ano, Flacbox lze použít jako výkonný přehrávač audioknih.<br><br>
 • Pro **cloudové soubory** připojte služby jako iCloud Drive, Google Drive, Dropbox a další v aplikaci Flacbox pro vzdálený přístup k audioknihám.<br><br>
 
 **Funkce přehrávání**<br>
-• Přejděte k audioknihám přes **Hudební knihovna** nebo **Lokální soubory**.<br>
+• Přejděte k audioknihám přes **Knihovna** nebo **Místní soubory**.<br>
 • Flacbox podporuje **přehrávání, pauzu, přeskočení** a **nastavitelnou rychlost přehrávání**.<br>
-• Můžete povolit tlačítka **Čas přeskočení** v nastavení pro rychlou navigaci.<br>
+• Můžete povolit tlačítka **Přeskočit čas vpřed** a **Přeskočit čas zpět** v nastavení pro rychlou navigaci.<br>
 • Vytvořte **audio záložky** pro uložení vaší pozice.<br>
 • Použijte **Pokračovat v přehrávání** pro obnovení od místa, kde jste skončili.<br><br>
 
@@ -599,13 +599,13 @@ Flacbox poskytuje kompletní řešení pro milovníky audioknih na iPhone, iPad 
 Ano, Flacbox podporuje připojení k NAS pomocí protokolů **SMB**, **WebDAV** a **DLNA**.<br><br>
 
 **Připojení NAS pomocí protokolu SMB:**<br>
-• Klepněte na **"Připojit cloudovou službu" → SMB**.<br>
+• Klepněte na **"Připojit cloudové úložiště" → SMB**.<br>
 • Zadejte IP adresu NAS serveru a název sdílené složky v tomto formátu: `smb://vaše-ip/sdílená-složka`<br>
 • Zvolte verzi protokolu: **Auto**, **SMB1** nebo **SMB2**.<br>
 • Zadejte přihlašovací jméno a heslo (pokud je vyžadováno).<br>
 • Klepněte na **"Hotovo"**.<br><br>
 
-Pokud je připojení úspěšné, uvidíte svůj NAS v sekci **Cloudové služby**.<br>
+Pokud je připojení úspěšné, uvidíte svůj NAS v sekci **Cloudové úložiště**.<br>
 [Přečtěte si kompletní návod](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **Připojení přes protokol WebDAV:**<br>
@@ -632,14 +632,14 @@ Pokud je připojení úspěšné, uvidíte svůj NAS v sekci **Cloudové služby
 
 **Připojte cloudovou službu**<br>
 • Otevřete záložku **Připojení**.<br>
-• Vyberte **Připojit cloudovou službu** z nabídky.<br>
+• Vyberte **Připojit cloudové úložiště** z nabídky.<br>
 • Zvolte požadovanou cloudovou službu ze seznamu.<br>
 • Zadejte přihlašovací údaje a klepněte na **Hotovo**.<br><br>
 
 **Importujte soubory z vašeho zařízení**<br>
 Můžete importovat soubory ze svého zařízení, USB flash disku, počítače nebo NAS.<br>
-• Otevřete záložku **Lokální soubory**.<br>
-• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory na tomto zařízení**.<br>
+• Otevřete záložku **Místní soubory**.<br>
+• Klepněte na **Otevřít soubory...** nebo **Otevřít složky...** z nabídky **Soubory v tomto zařízení**.<br>
 • Vyberte soubory nebo složky ze svého zařízení.<br>
 • Klepněte na **Otevřít** pro import souborů do aplikace.<br><br>
 
@@ -650,11 +650,11 @@ Hudbu můžete přidat ručně nebo automaticky pomocí složek synchronizace.<b
 • Klepněte na položku nabídky **Přidat hudbu**.<br>
 • Vyberte složky nebo soubory z připojených cloudových služeb nebo z vašeho zařízení.<br>
 • Flacbox vytvoří odkazy na vaše stopy bez jejich kopírování.<br>
-• Pro zpřístupnění stop offline použijte správce stahování nebo povolte **Offline režim**.<br><br>
+• Pro zpřístupnění stop offline použijte správce stahování nebo povolte **Režim offline**.<br><br>
 
 **Automatická synchronizace**<br>
-• Otevřete **Nastavení hudební knihovny**.<br>
-• Vyberte **Složky synchronizace** pro zapnutí automatické synchronizace.<br>
+• Otevřete nastavení **Knihovna**.<br>
+• Vyberte **Skenování cloudového úložiště** pro zapnutí automatické synchronizace.<br>
 • Aplikace prohledá vybrané složky a přidá podporované audio soubory do vaší knihovny.<br><br>
 
 **Prozkoumejte svou hudební knihovnu**<br>
@@ -681,7 +681,7 @@ Prozkoumejte tyto návody pro další pomoc:<br><br>
 
 **Bezdrátový přenos pomocí desktopového prohlížeče**<br>
 1. Spusťte aplikaci: Otevřete Flacbox.<br>
-2. Připojte se přes Wi-Fi: Přejděte na "Připojení" → "Počítač" → "Připojit přes Wi-Fi".<br>
+2. Připojte se přes Wi-Fi: Přejděte na "Připojení" → "Počítač" → "Připojit pomocí Wi-Fi".<br>
 3. (Volitelné) Přidejte zabezpečení: Zadejte uživatelské jméno a heslo pokud je potřeba.<br>
 4. Spusťte Wi-Fi Drive: Klepněte na "Spustit Wi-Fi Drive" a zkopírujte poskytnutou URL.<br>
 5. Otevřete prohlížeč (Safari, Chrome, Opera, Firefox atd.) a zadejte URL.<br>

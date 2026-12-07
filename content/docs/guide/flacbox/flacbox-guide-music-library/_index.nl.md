@@ -30,23 +30,23 @@ Om tracks handmatig toe te voegen, tik op het pictogram **Muziek toevoegen** in 
   {{< ls-card title="" subtitle="Flacbox Nummers Toevoegen aan de Muziekbibliotheek" image="/docs/guide/flacbox/img/library-add-songs.webp" >}}
 {{< /cards >}}
 
-Je kunt ook bestanden naar de bibliotheek slepen en neerzetten in de Mac-versie, of **Bestanden openen…** / **Map openen…** gebruiken via de systeembestandselecteur op iPhone en iPad.
+Je kunt ook bestanden naar de bibliotheek slepen en neerzetten in de Mac-versie, of **Bestanden openen...** / **Een map openen...** gebruiken via de systeembestandselecteur op iPhone en iPad.
 
 ## Afspelen Hervatten
 
-Herstel de audiospelerwachtrij vanaf de laatst opgeslagen positie als deze functie is ingeschakeld in de applicatie-instellingen. Schakel zowel **Audiospelerstatus opslaan** als **Afspeelpositie opslaan** in via Instellingen → Audiospeler → Algemeen voor de beste ervaring. Eenmaal ingeschakeld verschijnt er bovenaan elk map-, album-, artiest-, genre- en afspeellijstscherm een knop **Afspelen hervatten**.
+Herstel de audiospelerwachtrij vanaf de laatst opgeslagen positie als deze functie is ingeschakeld in de applicatie-instellingen. Schakel zowel **Afspeelwachtrij opslaan** als **Afspeelpositie opslaan** in via Instellingen → Audiospeler → Algemeen voor de beste ervaring. Eenmaal ingeschakeld verschijnt er bovenaan elk map-, album-, artiest-, genre- en afspeellijstscherm een knop **Afspelen voortzetten**. Tik erop om direct terug te springen naar het exacte nummer en de positie waar je was gebleven.
 
 ## Locaties
 
 Alle tracks in je bibliotheek zijn zorgvuldig gegroepeerd per brontype en muziektagbepaling. Je kunt nummers filteren op locatie via de knop **Meer acties** rechtsboven en **Filteren** te selecteren.
 
-### Online Muziek
+### Online bestanden
 
 Deze sectie toont muziek van je verbonden cloudopslagservices. De tracks hier worden op aanvraag gestreamd; niets neemt lokale opslag in beslag tenzij je expliciet downloadt of de offline modus inschakelt.
 
 ### Bestanden in Deze Applicatie
 
-Hier vind je muziek die beschikbaar is voor offline afspelen, afkomstig van je lokale bestanden. Dit omvat bestanden in de Documents-map van de app.
+Hier vind je muziek die beschikbaar is voor offline afspelen, afkomstig van je lokale bestanden. Dit omvat bestanden in de Documents-map van de app: alles wat je hebt gedownload, via Wi-Fi Drive hebt overgezet of via Finder Bestandsdeling hebt geïmporteerd.
 
 ### Bestanden op Deze iPhone / iPad / Mac
 
@@ -58,11 +58,11 @@ Wanneer je tracks aan je muziekbibliotheek toevoegt, leest de app automatisch hu
 
 ## Tags Groeperen
 
-Deze categorieën helpen je tracks te organiseren op muziektagbepaling. Wanneer je tracks aan de muziekbibliotheek toevoegt, leest de app hun metadata en groepeert ze op deze categorieën. Als je niet al je albums ziet, controleer dan of de app elk track heeft gescand. Je kunt de voortgang van het scannen controleren in Instellingen → Muziekbibliotheek → Metadata lezen → Aantal verwerkte bestanden in de muziekbibliotheek. Nadat de metadatalezer alle bewerkingen heeft voltooid, zie je de volgende categorieën in je muziekbibliotheek:
+Deze categorieën helpen je tracks te organiseren op muziektagbepaling. Wanneer je tracks aan de muziekbibliotheek toevoegt, leest de app hun metadata en groepeert ze op deze categorieën. Als je niet al je albums ziet, controleer dan of de app elk track heeft gescand. Je kunt de voortgang van het scannen controleren in Instellingen → Bibliotheek → Metadatascan → Bestanden verwerkt in bibliotheek. Voor lokale bestanden kun je offline mappen ook opnieuw scannen via Instellingen → Bibliotheek → Lokale opslag scannen → Lokale mappen scannen → Scan starten. Nadat de metadatalezer alle bewerkingen heeft voltooid, zie je de volgende categorieën in je muziekbibliotheek:
 
 - **Nummers** — alle nummers gegroepeerd op de TRACK_TITLE-tag. Je kunt de sorteervolgorde controleren via het menu Meer acties rechtsboven.
 - **Niet-afgespeelde nummers** — alle nummers die nog nooit zijn afgespeeld.
-- **Albums** — nummers gegroepeerd op de ALBUM_NAME-tag, waarbij artiesten-, albumartiest- en componistentags worden genegeerd.
+- **Albums** — nummers gegroepeerd op de ALBUM_NAME-tag, waarbij artiesten-, albumartiest- en componistentags worden genegeerd. Als je meerdere albums met dezelfde naam maar van verschillende artiesten hebt, overweeg dan de sortering Exclusieve albums te gebruiken die hieronder wordt beschreven.
 - **Albumartiesten** — nummers gegroepeerd alleen op de ALBUM_ARTIST_TAG. Handig om compilaties en samenwerkingen netjes gescheiden te houden van solowerk.
 - **Artiesten** — nummers gegroepeerd alleen op de ARTIST_TAG.
 - **Genres** — nummers gegroepeerd op de GENRE-tag.
@@ -72,9 +72,9 @@ Deze categorieën helpen je tracks te organiseren op muziektagbepaling. Wanneer 
 
 Je kunt nummers als favoriet markeren op het audiospelerscherm of via het optiesmenu. Favorieten verschijnen in hun eigen sectie zodat je ze met één tik kunt vinden.
 
-## Recenties
+## Recent
 
-Deze sectie toont alle recent afgespeelde tracks. Je kunt aanpassen hoeveel items de recente lijst bijhoudt in Instellingen → Bibliotheek → Recenties → Lijstgrootte wijzigen, en de lijst exporteren naar M3U / CSV / TXT om je luistergeschiedenis te bewaren.
+Deze sectie toont alle recent afgespeelde tracks. Je kunt aanpassen hoeveel items de recente lijst bijhoudt in Instellingen → Bibliotheek → Recent → Aantal items in de lijst, en de lijst exporteren naar M3U / CSV / TXT om je luistergeschiedenis te bewaren.
 
 ## Bladwijzers
 
@@ -82,11 +82,11 @@ Je kunt audio-bladwijzers maken terwijl een nummer wordt afgespeeld en ze behere
 
 ## Bovenste Werkbalk
 
-Vlak onder de navigatiebalk biedt de bovenste werkbalk verschillende handige acties: Zoeken, Alles afspelen, Alles shufflen en Afspelen hervatten. Je kunt deze werkbalk tonen of verbergen met een eenvoudige swipe-down-beweging.
+Vlak onder de navigatiebalk biedt de bovenste werkbalk verschillende handige acties: Zoeken, Alles afspelen, Alles shufflen en Afspelen voortzetten. Je kunt deze werkbalk tonen of verbergen door eenvoudig omlaag te vegen.
 
 ## Zoeken
 
-De zoekfunctie stelt je in staat een specifiek nummer, artiest, album of genre te vinden in je muziekbibliotheek. Zoeken werkt lokaal op de muziekbibliotheekdatabase, dus het werkt volledig offline en geeft resultaten terwijl je typt.
+De zoekfunctie stelt je in staat een specifiek nummer, artiest, album of genre te vinden in je muziekbibliotheek. Op het zoekscherm heb je toegang tot de acties Sorteren, Filteren en Raster- / Lijstweergave. Zoeken werkt lokaal op de muziekbibliotheekdatabase, dus het werkt volledig offline en geeft resultaten terwijl je typt.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Muziekbibliotheek Zoeken" image="/docs/guide/flacbox/img/media-library-search.webp" >}}
@@ -94,7 +94,7 @@ De zoekfunctie stelt je in staat een specifiek nummer, artiest, album of genre t
 
 ## Optiesmenu
 
-Elk nummer in je muziekbibliotheek heeft een menu met meer acties, toegankelijk via de drie-puntjesknop bij de nummertitel.
+Elk nummer in je muziekbibliotheek heeft een menu met meer acties, toegankelijk via de drie-puntjesknop bij de nummertitel. Deze acties verschillen afhankelijk van of het om een enkel nummer gaat of om een deel van een collectie.
 
 ### Voor Individuele Nummers
 
@@ -102,13 +102,13 @@ Elk nummer in je muziekbibliotheek heeft een menu met meer acties, toegankelijk 
 - **Later afspelen** — voegt het nummer toe aan de onderkant van de spelerwachtrij.
 - **Toevoegen aan afspeellijst** — voegt het nummer toe aan een afspeellijst.
 - **Toevoegen aan favorieten** — markeert het nummer als favoriet voor snelle toegang.
-- **Downloaden** — slaat het nummer op in lokale bestanden. Het verschijnt in het tabblad **Lokale bestanden** en de sectie **Offline muziek**.
-- **Audio-tags bewerken** — opent de ingebouwde audio-tageditor om ontbrekende metadata te herstellen.
-- **Tonen in map** — toont de map waar het audiobestand is opgeslagen.
+- **Downloaden** — slaat het nummer op in lokale bestanden. Het verschijnt in het tabblad **Lokale bestanden** en de sectie **Bestanden in deze applicatie**.
+- **Audiotags bewerken** — opent de ingebouwde audio-tageditor om ontbrekende metadata te herstellen; let op dat dit het nummer in je opslag wijzigt.
+- **Weergeven in map** — toont de map waar het audiobestand is opgeslagen.
 - **Tonen in Finder** — voor bestanden geïmporteerd van je Mac, toont deze actie de map waar het audiobestand zich bevindt op je Mac.
 - **Openen in** — exporteert het audiobestand naar een andere app.
-- **Verwijderen van cloudservice** — verwijdert het bestand uit zowel de muziekbibliotheek als de cloudopslag. **Deze actie is onomkeerbaar.**
-- **Verwijderen uit muziekbibliotheek** — verwijdert het nummer uit je muziekbibliotheek, maar het bestand blijft in de opslag.
+- **Verwijderen uit cloudopslag** — verwijdert het bestand uit zowel de muziekbibliotheek als de cloudopslag. **Deze actie is onomkeerbaar.**
+- **Verwijderen uit bibliotheek** — verwijdert het nummer uit je muziekbibliotheek, maar het bestand blijft in de opslag. Als automatische synchronisatie is ingeschakeld en het bestand op externe opslag staat, verschijnt het na een synchronisatie opnieuw in je bibliotheek.
 
 ### Voor Nummerscollecties
 
@@ -118,24 +118,24 @@ Voor nummerscollecties zoals Albums, Artiesten, Genres of Componisten bevat het 
 - **Volgende afspelen** — voegt nummers van deze collectie toe aan de bovenkant van de spelerwachtrij.
 - **Later afspelen** — voegt nummers van deze collectie toe aan de onderkant van de spelerwachtrij.
 - **Toevoegen aan afspeellijst** — voegt nummers van deze collectie toe aan een afspeellijst, met de optie om een nieuwe te maken.
-- **Offline-modus inschakelen** — downloadt nummers van deze collectie naar lokale bestanden. Bestanden verschijnen in het tabblad **Lokale bestanden** en de sectie **Offline muziek**.
+- **Offline-modus inschakelen** — downloadt nummers van deze collectie naar lokale bestanden. Bestanden verschijnen in het tabblad **Lokale bestanden** en de sectie **Bestanden in deze applicatie**. Als er nieuwe items aan de collectie op de server worden toegevoegd, worden ze automatisch gedownload.
 - **Afbeelding bewerken** — verander de albumhoes voor de nummerscollectie.
 - **Toevoegen aan archief** — bundel de hele collectie in een enkel ZIP-bestand voor eenvoudige back-up of overdracht (Premium-functie).
-- **Nummerlijst exporteren** — exporteer de collectie naar M3U, CSV of TXT voor gebruik in andere spelers of voor archivering.
-- **Verwijderen uit muziekbibliotheek** — verwijdert de nummerscollectie uit je muziekbibliotheek. Deze actie verwijdert de eigenlijke bestanden niet uit de opslag.
+- **Lijst exporteren** — exporteer de collectie naar M3U, CSV of TXT voor gebruik in andere spelers of voor archivering.
+- **Verwijderen uit bibliotheek** — verwijdert de nummerscollectie uit je muziekbibliotheek. Deze actie verwijdert de eigenlijke bestanden niet uit de opslag. Als automatische synchronisatie is ingeschakeld en de bestanden op externe opslag staan, verschijnen ze na een synchronisatie opnieuw in je bibliotheek.
 
 ## Selectiemodus
 
-Je kunt selectiemodus activeren via de knop Meer acties rechtsboven. In deze modus kun je meerdere tracks tegelijk selecteren en batchacties uitvoeren.
+Je kunt selectiemodus activeren via de knop Meer acties rechtsboven. In deze modus kun je meerdere tracks tegelijk selecteren en batchacties uitvoeren: toevoegen aan een afspeellijst, als favoriet markeren, verwijderen uit de bibliotheek, downloaden en meer.
 
 ## Albumdetails
 
 Wanneer je de secties Artiest, Albumartiest of Componist opent, zie je een schakelaar voor Nummers / Alle albums / Exclusieve albums / Soloalbums.
 
 - **Nummers** — toont alle nummers waarbij deze Artiest / Albumartiest / Componist voorkomt in de audiotags.
-- **Alle albums** — toont compilatiealbums en alle albums waarbij de artiest aanwezig is.
+- **Alle albums** — toont compilatiealbums en alle albums waarbij de artiest überhaupt voorkomt.
 - **Exclusieve albums** — toont albums waarbij de opgegeven artiest de enige artiest is met die albumnaam.
-- **Soloalbums** — toont albums waarbij alleen de tracks van de opgegeven artiest verschijnen.
+- **Soloalbums** — toont albums waarbij alleen de tracks van de opgegeven artiest verschijnen, zelfs als andere artiesten albums met dezelfde naam hebben.
 
 Dit is bijzonder nuttig voor het opschonen van rommelige 'Verschillende artiesten'-compilaties in grote bibliotheken.
 
@@ -147,81 +147,104 @@ Dit is bijzonder nuttig voor het opschonen van rommelige 'Verschillende artieste
 
 Tik op Meer acties → Instellingen om je muziekbibliotheekvoorkeuren te configureren.
 
-### Metadata Lezen
+### Metadatascan
 
-Wanneer je tracks aan de bibliotheek toevoegt, gaat de **metadatalezer** aan de slag. Dit achtergrondproces leest alle metadata van je tracks en organiseert ze op Artiest, Album, Genre en Componist.
+Wanneer je tracks aan de bibliotheek toevoegt, gaat de metadatalezer aan de slag. Dit achtergrondproces leest alle metadata van je tracks en organiseert ze op Artiest, Album, Genre en Componist. Je kunt de leessnelheid van metadata aanpassen om gegevens sneller te laden. Houd er rekening mee dat sneller lezen meer energie verbruikt. Je kunt de metadatalezer ook helemaal uitschakelen en bestandsnamen weergeven in plaats van taginformatie.
 
-**Metadata lezen op de achtergrond** als ingeschakeld, blijft de lezer werken in de achtergrondmodus.
+Belangrijk: de metadatalezer werkt alleen de metadata in je muziekbibliotheek bij en wijzigt de bestanden in je cloudaccount of lokale opslag niet. Als je metadata van audiobestanden wilt bewerken, kun je dat doen met de ingebouwde tageditor, die je opent via de bijbehorende actie in het optiesmenu.
 
-**Metadatacodering normaliseren** wanneer ingeschakeld, normaliseert de app automatisch de metadatacodering voor alle nummers.
+### Beschikbare modi voor de metadatalezer
 
-**Metadata opnieuw laden** markeert elk bestand in je muziekbibliotheek als ontbrekende metadata, waardoor de metadatalezer elk record vernieuwt.
+- **Gedeactiveerd** — de metadatalezer staat uit en in plaats van audiotaggegevens worden bestandsnamen weergegeven.
+- **Huidig nummer** — de applicatie leest alleen metadata voor het nummer dat momenteel wordt afgespeeld. Gebruik deze optie als je een trage netwerkverbinding hebt, zodat de metadatalezer niet veel verzoeken naar de cloudserver stuurt, wat het afspelen kan onderbreken.
+- **Afspeelwachtrij** — de app leest metadata voor alle nummers in de wachtrij van de audiospeler.
+- **Bibliotheek** — de app leest metadata voor alle nummers in de muziekbibliotheek.
 
-**Metadata lezen starten** start de lezer handmatig.
+Wanneer de schakelaar **Achtergrondscan** aan staat, blijft de metadatalezer op de achtergrond werken. Let op: als de app tijdens het afspelen van audio veel energie verbruikt, kan het iOS-besturingssysteem de app onderbreken.
 
-### Online Synchronisatie
+Heb je dus een grote muziekcollectie, dan is het raadzaam de desktopversie van de applicatie te gebruiken voor het synchroniseren van metadata. Daarna kun je de functie Back-up en herstel in de app-instellingen gebruiken om de gesynchroniseerde bibliotheek van de desktop naar je mobiele apparaat over te zetten.
 
-Automatische online muzieksync voegt tracks van verbonden cloudservices automatisch toe aan de muziekbibliotheek. Om het in te schakelen, open de muziekbibliotheeksinstellingen en selecteer synchronisatiemappen.
+Wanneer de optie **Codering van metadata normaliseren** is ingeschakeld, normaliseert de app automatisch de metadatacodering voor alle nummers in de muziekbibliotheek. Dit lost problemen op waarbij de codering van audiotags beschadigd is (bijvoorbeeld na het bewerken van bestanden op een Windows-pc) en voorkomt dat er onjuiste tekens in de trackinformatie verschijnen.
 
-Online sync werkt alleen wanneer de app op de voorgrond is, dus het synchroniseren van een grote bibliotheek kan even duren. Om het te versnellen, houd Flacbox open, sluit je apparaat aan op stroom en schakel **Instellingen → Scherm → Altijd actief** in.
+De actie **Metadata opnieuw laden** markeert elk bestand in je muziekbibliotheek als bestand met ontbrekende metadata, waardoor de metadatalezer elk record vernieuwt.
+
+Tik op **Metadatascan starten** om de lezer handmatig te starten. De voortgang van de bewerking wordt hieronder weergegeven.
+
+### Cloudopslag scannen
+
+Met automatische online muzieksynchronisatie kun je tracks van verbonden cloudservices automatisch aan de muziekbibliotheek toevoegen. Om deze functie te activeren, ga je naar Instellingen → Bibliotheek → Cloudopslag scannen en selecteer je **Cloudmappen**.
+
+Als deze optie is ingeschakeld, scant de applicatie alle geselecteerde mappen, herkent ondersteunde audiobestanden en voegt ze naadloos toe aan je bibliotheek. Je kunt het scannen starten of stoppen door op **Scan starten** of **Scan stoppen** te tikken.
+
+Online muzieksynchronisatie werkt uitsluitend wanneer de app op de voorgrond is, wat betekent dat het synchroniseren van een grote bibliotheek enige tijd kan duren. Om het proces te versnellen, laat je de app open, sluit je het apparaat aan op een stroombron en schakel je Venster → Schermvergrendeling voorkomen in de applicatie-instellingen in.
+
+Je kunt online muzieksynchronisatie ook uitvoeren in de desktopversie van de app en de muziekbibliotheek daarna met de functie Back-up en herstel naar de iOS-versie overzetten.
+
+Met **Scaninterval** kun je ook instellen hoe vaak je cloudmappen gescand moeten worden. Als je het interval instelt op Onmiddellijk, start online synchronisatie telkens wanneer je de applicatie opent.
 
 ### Offline Synchronisatie
 
-Configureer offline muzieknynchronisatie.
+Gesynchroniseerde offline mappen configureer je in Instellingen → Bestandsbeheerder, en lokale mappen worden gescand in Instellingen → Bibliotheek → Lokale opslag scannen.
 
 #### Gesynchroniseerde Offline Mappen
 
-Wanneer je een online map op je cloudserver beschikbaar maakt voor offline gebruik (via het menu **Meer acties**), verschijnt deze hier. De mapinhoud wordt gedownload naar **Lokale bestanden → Offline mappen**.
+Wanneer je een cloudmap offline beschikbaar maakt (via het menu Meer acties), verschijnt deze in de sectie Lokale bestanden → Offline mappen. De app downloadt de inhoud naar je apparaat. Als je de map in de cloud wijzigt, bijvoorbeeld door bestanden toe te voegen, te verwijderen of bij te werken, detecteert de app die wijzigingen en werkt de lokale kopie automatisch bij.
 
-#### Tijdsinterval
+Op dit scherm kun je de synchronisatie van offline mappen handmatig starten, de offline map in de bovenliggende map weergeven en de offline-modus voor de map uitschakelen. Als je de offline-modus uitschakelt, worden alle lokale kopieën van bestanden van je apparaat verwijderd.
 
-Kies hoe vaak de app offline mappen controleert op wijzigingen.
+#### Synchronisatie-interval voor offline mappen
 
-#### Lokale Mappen Scannen Starten
+Je kunt instellen hoe vaak de app offline mappen moet controleren op wijzigingen.
 
-Scan alle lokale mappen in de applicatie **Documenten**-map op ondersteunde audiobestanden.
+#### Lokale mappen scannen
 
-**Belangrijk:** Het is raadzaam periodiek offline muzieknynchronisatie te starten om je muziekbibliotheek up-to-date te houden met je lokale bestanden.
+Tik op **Scan starten** om alle lokale mappen in de Documents-map van de applicatie te scannen op ondersteunde audiobestanden. Al deze lokale bestanden worden naadloos aan je muziekbibliotheek toegevoegd. Lokale bestanden die op je apparaat staan maar buiten deze applicatie, moet je handmatig aan de muziekbibliotheek toevoegen, omdat de app door de beveiligingsbeperkingen van iOS / macOS geen toegang heeft tot bestanden buiten de Documents-map van de applicatie.
+
+#### Belangrijk
+
+Het is raadzaam periodiek offline muzieksynchronisatie te starten om je muziekbibliotheek up-to-date te houden met je lokale bestanden.
 
 ### Personalisatie
 
-Configureer de stijl van het muziekbibliotheekscherm. Drie opties zijn beschikbaar: **Eenvoudig menu, Gegroepeerd menu, Tabbladdenmenu**.
+In deze sectie kun je de stijl van het muziekbibliotheekscherm naar wens instellen. Er zijn twee opties beschikbaar: Eenvoudig menu en Tabbladmenu. Je kunt ook het weergeven van albumhoezen op albumdetailschermen in- of uitschakelen.
 
 ### Albumhoezen
 
-Configureer hoe de applicatie albumhoezen laadt en opslaat.
+Hier kun je instellen hoe de applicatie albumhoezen laadt en opslaat.
 
-- **Netwerktype** — kies **Wi-Fi** of **Wi-Fi & Mobiele data** voor het downloaden van hoezen.
-- **Albumhoezen laden voor online bestanden** — wanneer ingeschakeld, worden ingebedde albumhoezen geladen voor bestanden in de cloudopslag.
-- **Zoeken in de map** — wanneer ingeschakeld, zoekt de app naar JPEG- of PNG-afbeeldingen in dezelfde map als de albumhoes als een track geen ingebedde hoes heeft.
-- **Kwaliteit van hoezen** — selecteer de kwaliteit van albumhoezen op je apparaat.
-- **Tonen in map** — open de map waar albumhoezen zijn gecached.
-- **Alles verwijderen** — verwijder gecachte albumhoezen om opslagruimte vrij te maken.
+- **Netwerktype** — kies Wi-Fi of Wi-Fi en mobiele data voor het downloaden van hoezen.
+- **Albumhoezen laden voor online bestanden** — wanneer ingeschakeld, worden ingebedde albumhoezen geladen voor bestanden in de cloudopslag. Dit kan extra netwerkdata verbruiken.
+- **Zoeken in de map** — wanneer ingeschakeld en een track geen ingebedde hoes heeft, zoekt de app naar JPEG- of PNG-afbeeldingen in dezelfde map en gebruikt die als albumhoes.
+- **Kwaliteit** — kies de kwaliteit van de albumhoezen die op je apparaat worden opgeslagen.
+- **Weergeven in map** — open de map waarin albumhoezen worden gecachet, zodat je ze kunt beheren of er een back-up van kunt maken.
+- **Alles verwijderen** — verwijder gecachte albumhoezen om opslagruimte vrij te maken en de app te dwingen ze opnieuw te laden wanneer nodig.
+
+Standaard controleert de app je tracks op ingebedde albumhoezen en geeft ze weer als ze beschikbaar zijn. Als er geen ingebedde albumhoezen zijn en de optie **Zoeken in de map** is ingeschakeld, zoekt de app in de bovenliggende map naar JPEG- of PNG-afbeeldingen en gebruikt die als albumhoes voor alle tracks in die map.
 
 ### Afspeellijsten
 
-Schakel de optie in om hetzelfde nummer twee keer aan een afspeellijst toe te voegen. Standaard is deze optie uitgeschakeld.
+Je kunt de optie inschakelen om hetzelfde nummer twee keer aan een afspeellijst toe te voegen. Standaard is deze optie uitgeschakeld.
 
-### Recenties
+### Recent
 
-Beheer je lijst met recent afgespeelde nummers.
+Je kunt je lijst met recent afgespeelde nummers beheren.
 
 - **Lijst verwijderen** — verwijder de volledige lijst met recent afgespeelde nummers.
-- **Lijstgrootte wijzigen** — stel het aantal items in dat in de lijst verschijnt.
-- **Nummerlijst exporteren** — exporteer je lijst met recent afgespeelde nummers als M3U, CSV of TXT. Gedetailleerde instructies zijn beschikbaar [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Aantal items in de lijst** — stel het aantal items in dat in de lijst verschijnt.
+- **Lijst exporteren** — exporteer je lijst met recent afgespeelde nummers als M3U, CSV of TXT. Gedetailleerde instructies zijn beschikbaar [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorieten
 
-Beheer de lijst met je favoriete nummers.
+Je kunt de lijst met je favoriete nummers beheren.
 
 - **Gelijktijdig bewerken** — wanneer ingeschakeld, voegt het toevoegen van een nummer aan favorieten het zowel in de muziekbibliotheek als de bestandensectie tegelijk toe.
 - **Lijst verwijderen** — verwijder de volledige lijst met favoriete nummers.
-- **Nummerlijst exporteren** — net als Recenties, exporteer favorieten als M3U, CSV of TXT.
+- **Lijst exporteren** — net als Recent, exporteer favorieten als M3U, CSV of TXT.
 
 ### Bibliotheek Verwijderen
 
-Wis de muziekbibliotheekdatabase. Je muziekbestanden in de opslag blijven onaangeroerd.
+Deze actie wist de database van de muziekbibliotheek, maar laat je muziekbestanden in de opslag ongemoeid.
 
-### Inhoudslaadlimiet
+### Items per pagina
 
-Standaard gebruikt de applicatie paginering om de laadtijd van inhoud te verkorten en grote bibliotheken responsief te houden. Je kunt paginering uitschakelen om alles in één keer te laden.
+Standaard gebruikt de applicatie paginering om de laadtijd van inhoud te verkorten en grote bibliotheken responsief te houden. Je kunt deze optie echter uitschakelen en de applicatie alle beschikbare gegevens in één keer laten laden. Open daarvoor de applicatie-instellingen, scrol omlaag naar Personalisatie → Items per pagina en kies Alle items.

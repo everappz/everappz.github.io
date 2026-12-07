@@ -9,7 +9,7 @@ readingTime: 9
 
 {{< ls-author-byline >}}
 
-**Câu trả lời ngắn gọn:** Cả [Evermusic](/products/evermusic) và [Flacbox](/products/flacbox) đều có một **trình trực quan hóa nhạc** toàn màn hình vẽ các hình ảnh chuyển động, đầy màu sắc theo nhịp nhạc của bạn. Mở nó từ trình phát **Now Playing** (**⋯ Thêm > Trực quan hóa**) hoặc từ **Cài đặt > Trực quan hóa**, rồi chọn một cài đặt sẵn hoặc **Auto** và chạm **Bắt đầu trực quan hóa**. Trên màn hình trình trực quan hóa, chạm một lần để hiện hoặc ẩn các điều khiển và dùng các mũi tên **Trước** và **Tiếp** để đổi giao diện. Nó dùng công cụ **Milkdrop (projectM)** nổi tiếng với **500 cài đặt sẵn**, kết xuất bằng **OpenGL**, và hoạt động trên **iPhone, iPad và Mac**. Các bước giống nhau trong cả hai ứng dụng. Các bước đầy đủ ở dưới đây.
+**Câu trả lời ngắn gọn:** Cả [Evermusic](/products/evermusic) và [Flacbox](/products/flacbox) đều có một **trình trực quan hóa nhạc** toàn màn hình vẽ các hình ảnh chuyển động, đầy màu sắc theo nhịp nhạc của bạn. Mở nó từ trình phát **Now Playing** (**⋯ Thêm > Trực quan hóa**) hoặc từ **Cài đặt > Trực quan hóa**, rồi chọn một cài đặt sẵn hoặc **Tự động** và chạm **Bắt đầu trực quan hóa**. Trên màn hình trình trực quan hóa, chạm một lần để hiện hoặc ẩn các điều khiển và dùng các mũi tên **Trước đó** và **Tiếp theo** để đổi giao diện. Nó dùng công cụ **Milkdrop (projectM)** nổi tiếng với **500 cài đặt sẵn**, kết xuất bằng **OpenGL**, và hoạt động trên **iPhone, iPad và Mac**. Các bước giống nhau trong cả hai ứng dụng. Các bước đầy đủ ở dưới đây.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Trình trực quan hóa nhạc: cài đặt sẵn Starfield Sectors" image="/docs/howto/how-to-turn-on-a-music-visualizer-while-playing-music-on-iphone-ipad-mac/music-visualizer-starfield-sectors-preset.webp" imageStyle="border-radius: clamp(14px, 2vw, 28px);" >}}
@@ -42,7 +42,7 @@ Dù cách nào, bạn cũng đến **bộ chọn cài đặt sẵn**.
 
 Bộ chọn cài đặt sẵn là một danh sách đơn giản nơi bạn chọn cách trình trực quan hóa bắt đầu:
 
-- **Auto** nằm ở đầu danh sách. Chọn nó để cho ứng dụng tự xáo trộn qua các cài đặt sẵn, đổi sang một cái mới mỗi **30 giây** với một **crossfade** mượt mà. Đây là cách dễ nhất để thưởng thức màn trình diễn mà không cần chạm vào gì.
+- **Tự động** nằm ở đầu danh sách. Chọn nó để cho ứng dụng tự xáo trộn qua các cài đặt sẵn, đổi sang một cái mới mỗi **30 giây** với một **crossfade** mượt mà. Đây là cách dễ nhất để thưởng thức màn trình diễn mà không cần chạm vào gì.
 - **Bất kỳ cài đặt sẵn có tên nào** (danh sách được sắp xếp theo tên) khởi động trình trực quan hóa ở đúng giao diện đó. Cài đặt sẵn bạn dùng lần cuối được ghi nhớ và làm nổi bật, nên dễ tìm lại.
 
 Khi bạn đã lựa chọn xong, chạm **Bắt đầu trực quan hóa** và màn trình diễn toàn màn hình bắt đầu. Như ứng dụng diễn đạt: *«Chọn một cài đặt sẵn để bắt đầu với nó, hoặc dùng chế độ Auto để xáo trộn qua các cài đặt sẵn, đổi mỗi 30 giây với một crossfade mượt mà.»*
@@ -54,7 +54,7 @@ Trình trực quan hóa chạy toàn màn hình nên không có gì cản trở 
 Khi các điều khiển đang hiển thị, bạn sẽ thấy:
 
 - **Tên cài đặt sẵn và bộ đếm (trên cùng, giữa).** Tên của cài đặt sẵn hiện tại, với một bộ đếm bên dưới, như **429 / 500**, để bạn luôn biết mình đang xem cái nào và có bao nhiêu cái. Trong ảnh chụp màn hình ở trên, cài đặt sẵn hiện tại là **Starfield Sectors**.
-- **Các mũi tên Trước và Tiếp (dưới cùng).** Chạm **Tiếp (>)** để nhảy sang giao diện tiếp theo, hoặc **Trước (<)** để quay lại. Điều này cho phép bạn lật qua các cài đặt sẵn bằng tay cho đến khi tìm được cái bạn thích.
+- **Các mũi tên Trước và Tiếp (dưới cùng).** Chạm **Tiếp theo (>)** để nhảy sang giao diện tiếp theo, hoặc **Trước đó (<)** để quay lại. Điều này cho phép bạn lật qua các cài đặt sẵn bằng tay cho đến khi tìm được cái bạn thích.
 - **Nút Đóng (góc trên).** Chạm nó để rời trình trực quan hóa và trở về ứng dụng.
 
 Màn hình cũng **luôn sáng** khi trình trực quan hóa đang bật, nên nó sẽ không mờ đi hoặc khóa giữa màn trình diễn.
@@ -63,8 +63,8 @@ Màn hình cũng **luôn sáng** khi trình trực quan hóa đang bật, nên n
 
 Bạn có hai cách dễ để đổi giao diện:
 
-1. **Bằng tay.** Chạm màn hình để hiện các điều khiển, rồi dùng các mũi tên **Trước** và **Tiếp** để di chuyển qua các cài đặt sẵn từng cái một. Tên và bộ đếm ở trên cùng cập nhật khi bạn đi, và ứng dụng ghi nhớ cài đặt sẵn cuối cùng bạn dừng lại cho lần sau.
-2. **Tự động.** Khởi động trình trực quan hóa ở chế độ **Auto** (từ bộ chọn cài đặt sẵn). Ứng dụng sau đó xáo trộn qua các cài đặt sẵn cho bạn, đổi mỗi **30 giây** với một crossfade nhẹ nhàng, nên màn trình diễn cứ tự thay đổi.
+1. **Bằng tay.** Chạm màn hình để hiện các điều khiển, rồi dùng các mũi tên **Trước đó** và **Tiếp theo** để di chuyển qua các cài đặt sẵn từng cái một. Tên và bộ đếm ở trên cùng cập nhật khi bạn đi, và ứng dụng ghi nhớ cài đặt sẵn cuối cùng bạn dừng lại cho lần sau.
+2. **Tự động.** Khởi động trình trực quan hóa ở chế độ **Tự động** (từ bộ chọn cài đặt sẵn). Ứng dụng sau đó xáo trộn qua các cài đặt sẵn cho bạn, đổi mỗi **30 giây** với một crossfade nhẹ nhàng, nên màn trình diễn cứ tự thay đổi.
 
 ## iPhone, iPad và Mac
 

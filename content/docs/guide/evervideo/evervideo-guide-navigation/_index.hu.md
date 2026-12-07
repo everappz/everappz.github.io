@@ -28,11 +28,11 @@ Akár iPhone-t, iPadet vagy Mac kompakt ablak módját használja, az összes al
 
 - **Legutóbbiak** — Az Evervideo alapértelmezés szerint itt nyílik meg. Minden nemrég megtekintett videó listája, bélyegképekkel és fájlonkénti lejátszási folyamattal, így bármelyiket egy érintéssel folytathatja.
 - **Kedvencek** — minden videó és mappa, amelyet kedvencként jelölt meg, gyors További műveletek lehetőséggel minden egyes elemnél.
-- **Médiakönyvtár** — a médiakönyvtár, albumok, műfajok, lejátszási listák, legutóbbiak és kedvencek szerint csoportosítva. A Fotók könyvtárból is böngészhet videókat (Minden videó, Rövid, Közepes, Hosszú, Képernyőfelvételek és Fotoalbumok), valamint a Music könyvtárból (Albumok, Műfajok, Lejátszási listák).
+- **Könyvtár** — a médiakönyvtár, albumok, műfajok, lejátszási listák, legutóbbiak és kedvencek szerint csoportosítva. A Fotók könyvtárból is böngészhet videókat (Minden videó, Rövid, Közepes, Hosszú, Képernyőfelvételek és Fotoalbumok), valamint a Music könyvtárból (Albumok, Műfajok, Lejátszási listák).
 - **Lejátszási listák** — minden videolejátszási lista egy helyen: létrehozás, átnevezés, borítókép szerkesztése, átrendezés, offline mód engedélyezése, M3U / M3U8 / CUE fájlok importálása és exportálás M3U / CSV / TXT formátumba.
 - **Fájlok** — az mindent-egyben fájlkezelő. A Fájlok lap egyesíti azt, amit a legtöbb alkalmazás 'Kapcsolatokra' és 'Helyi fájlokra' osztana: felhőtárhely (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk és sok más), NAS-megosztások SMB / WebDAV / FTP / SFTP / NFS / DLNA protokollokon, önhostolt médiaszerverek (Plex, Jellyfin, Emby, Subsonic, Navidrome), RTSP IP-kamera streamek, S3-kompatibilis objektumtároló, a Dokumentumok mappa, fájlok ezen az iPhone-on / iPaden / Macon, az átviteli sor és az Elérhető eszközök szakasz. A bal felső sarokban lévő forgó nyilú Átvitelek ikon azonnali hozzáférést biztosít az aktív letöltésekhez és feltöltésekhez.
-- **Beállítások** — alkalmazásbeállítások módosítása: médialejátszó (Kép-a-képben, hardveres dekóder, videóegyenlítő, videó méretezés, forgatás), hang (egyenlítő, mintavételezési frekvencia, csatornák, IO puffer), feliratok (elsődleges / másodlagos sáv, betűtípus, külső fájl), médiakönyvtár, fájlkezelő, Kezdőképernyő widgetek, személyre szabás, nyelv, jelszó és biztonsági mentés és visszaállítás.
-- **Gyors hozzáférés** — a Fájlok és Médiakönyvtár képernyők tetején található, az egyes kontextusokban a legutóbbi és kedvenc elemekhez való gyors hozzáféréshez.
+- **Beállítások** — alkalmazásbeállítások módosítása: multimédiás lejátszó (képbeállítások, videóskálázás, forgatás, megjelenítési mód), hang (egyenlítő, mintavételezési frekvencia, csatornák, IO puffer), feliratok (feliratsáv, feliratfájl, betűméret), médiakönyvtár, fájlkezelő, Kezdőképernyő widgetek, személyre szabás, nyelv, jelszó és biztonsági mentés és visszaállítás.
+- **Gyors hozzáférés** — a Fájlok és Könyvtár képernyők tetején található, az egyes kontextusokban a legutóbbi és kedvenc elemekhez való gyors hozzáféréshez.
 
 ## A Kompakt Médialejátszó
 
@@ -42,15 +42,15 @@ Ez azt jelenti, hogy tovább nézhet egy videót, miközben böngészi a könyvt
 
 macOS-en a kompakt lejátszó külön lebegő mini-lejátszó ablakként is leválasztható, így minden más alkalmazás felett marad — tökéletes oktatóanyagokhoz, előadásokhoz vagy ha egy film mellett dolgozik.
 
-## Kép-a-képben (PiP)
+## Kép a képben (PiP)
 
-iPhone-on és iPaden az Evervideo teljes mértékben támogatja a Kép-a-képben (PiP) funkciót, így amikor átvált egy másik alkalmazásra, a videó folytatódik egy mozgatható lebegő ablakban. Érintse meg a PiP ikont a teljes képernyős lejátszón a PiP mód manuális megnyitásához; húzza a lebegő ablakot bármelyik sarokba; csippentsen az átméretezéshez; érintse meg egyszer az alapvető lejátszás / szünet / ugrás vezérlők megjelenítéséhez; és érintse meg a kis kibontás gombot a teljes Evervideo visszatéréséhez.
+iPhone-on és iPaden az Evervideo teljes mértékben támogatja a Kép a képben (PiP) funkciót, így amikor átvált egy másik alkalmazásra, a videó folytatódik egy mozgatható lebegő ablakban. Érintse meg a PiP ikont a teljes képernyős lejátszón a PiP mód manuális megnyitásához; húzza a lebegő ablakot bármelyik sarokba; csippentsen az átméretezéshez; érintse meg egyszer az alapvető lejátszás / szünet / ugrás vezérlők megjelenítéséhez; és érintse meg a kis kibontás gombot a teljes Evervideo visszatéréséhez.
 
 A PiP az Evervideo által lejátszott összes videoformátummal működik, beleértve a felhőről streamelt fájlokat és az RTSP streameket, és a telefon zárolása közben is fut.
 
 ## További műveletek
 
-Szinte minden tartalomelem a képernyőn rendelkezik egy További műveletek gombbal (a „⋯" három pont ikon). Érintse meg egy kontextusérzékeny menü megnyitásához, amely az adott elemhez elérhető minden műveletet tartalmaz — következőnek lejátszás, később lejátszás, hozzáadás lejátszási listához, hozzáadás kedvencekhez, címkék szerkesztése, letöltés, megosztás, átnevezés, mozgatás stb. A hosszú listák függőlegesen görgethetők, hogy a kevésbé gyakori műveletekhez is hozzáférjen anélkül, hogy zsúfolná a fő felületet.
+Szinte minden tartalomelem a képernyőn rendelkezik egy További műveletek gombbal (a „⋯" három pont ikon). Érintse meg egy kontextusérzékeny menü megnyitásához, amely az adott elemhez elérhető minden műveletet tartalmaz — következőnek lejátszás, később lejátszás, hozzáadás lejátszási listához, hozzáadás kedvencekhez, letöltés, megosztás, átnevezés, mozgatás stb. A hosszú listák függőlegesen görgethetők, hogy a kevésbé gyakori műveletekhez is hozzáférjen anélkül, hogy zsúfolná a fő felületet.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Kedvencek További műveletek menü" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,7 +61,7 @@ Szinte minden tartalomelem a képernyőn rendelkezik egy További műveletek gom
 A felső eszköztár közvetlenül a navigációs sáv alatt található, és gyors hozzáférést biztosít a leggyakoribb képernyőnkénti műveletekhez. Egy egyszerű lefelé húzással mutathatja vagy elrejtheti.
 
 - **Keresés** — keresés indítása az aktuális képernyőn (mappa, lejátszási lista, album, műfaj, könyvtár vagy sor).
-- **Lejátszás folytatása** — Az Evervideo visszaállíthatja a lejátszó állapotát és az utolsó pozíciót az aktuális könyvtárhoz, albumhoz, műfajhoz vagy lejátszási listához. Ez a lehetőség akkor jelenik meg, ha a **Hang / Médialejátszó állapot mentése** engedélyezve van a beállításokban.
+- **Lejátszás folytatása** — Az Evervideo visszaállíthatja a lejátszó állapotát és az utolsó pozíciót az aktuális könyvtárhoz, albumhoz, műfajhoz vagy lejátszási listához. Ez a lehetőség akkor jelenik meg, ha a **Lejátszási sor mentése** engedélyezve van a beállításokban.
 - **Összes lejátszása** — hozzáadja az aktuális oldal összes videóját a lejátszási sorhoz, megőrizve az aktuális rendezési sorrendet.
 - **Összes keverése** — hozzáadja az aktuális oldal összes videóját a lejátszási sorhoz, keverve. Kiváló egy régen elfelejtett klipalbum újrafelfedezéséhez.
 
@@ -101,7 +101,7 @@ A widget minden platformon megjeleníti az aktuális videó címét, bélyegkép
 
 ## Akadálymentesítés
 
-Az Evervideo teljesen akadálymentes a **VoiceOver** segítségével: minden komponensnek van leíró felirata és értelmes akadálymentesítési tippje. Amikor a VoiceOver aktív, az alkalmazás automatikusan átkapcsol **Szöveges módra** — a képheavy dekoratív elemek el vannak rejtve, és csak az értelmes vezérlők jelennek meg, javítva a navigációs sebességet és az érthetőséget a képernyőolvasó felhasználók számára. A Szöveges módot manuálisan is engedélyezheti a Beállítások → Akadálymentesítés → Szöveges mód menüpontban.
+Az Evervideo teljesen akadálymentes a **VoiceOver** segítségével: minden komponensnek van leíró felirata és értelmes akadálymentesítési tippje. Amikor a VoiceOver aktív, az alkalmazás automatikusan átkapcsol **Szöveges módra** — a képheavy dekoratív elemek el vannak rejtve, és csak az értelmes vezérlők jelennek meg, javítva a navigációs sebességet és az érthetőséget a képernyőolvasó felhasználók számára. A Szöveges módot manuálisan is engedélyezheti a Beállítások → Kisegítő lehetőségek → Szöveges mód menüpontban.
 
 ### Csúszkák beállítása VoiceOver segítségével
 
@@ -111,7 +111,7 @@ Az Evervideo teljesen akadálymentes a **VoiceOver** segítségével: minden kom
 ### Sávelhelyezés módosítása egy lejátszási listában VoiceOver segítségével
 
 1. Nyisson meg egy lejátszási listát, és érintse meg a **Több** gombot.
-2. Válassza a **Dalok átrendezése** lehetőséget. A lista szerkesztési módra vált.
+2. Válassza **A fájlok sorrendjének megváltoztatása** lehetőséget. A lista szerkesztési módra vált.
 3. Érintse meg az újrarendezési jelzőikont a sávcím közelében a fókusz megadásához.
 4. **Kétszer érintse meg** az újrarendezési jelzőt. A második érintésnél ne engedje el az ujját — tartsa lenyomva, amíg egy hangot nem hall, jelezve, hogy a cella készen áll az áthelyezésre.
 5. Most áthelyezheti a cellát az új pozíciójába.

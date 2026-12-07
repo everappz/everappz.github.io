@@ -33,7 +33,7 @@ Prejdite do **Nastavenia**, potom **Zdieľanie**, potom **Pripojenia** a zapnite
 
 ### Krok 3: Spustite zdieľanie a poznačte si adresu
 
-Vráťte sa na kartu **Zdieľanie** a ťuknite na **Štart**. Sekcia **How to Connect** zobrazuje adresu FTP. Vyzerá takto:
+Vráťte sa na kartu **Zdieľanie** a ťuknite na **Spustiť**. Sekcia **Ako sa pripojiť** zobrazuje adresu FTP. Vyzerá takto:
 
 ```
 ftp://192.168.1.20:2121

@@ -64,7 +64,7 @@ Evermusic 支持 Google Drive、Dropbox、Box、OneDrive、MediaFire、MEGA、Ya
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_db1789de9eb2413ca71b809c5e76e00e~mv2.jpg)
 
-前往"连接"标签页，选择"连接云服务"。
+前往"连接"标签页，选择"连接云存储"。
 
 ![](/blog/evermusic-stream-your-music-from-the-cloud-and-free-up-space-on-your-iphone-or-ipad/21260c_c5999a87b4cf4d04bf2714e6ee48c954~mv2.jpg)
 

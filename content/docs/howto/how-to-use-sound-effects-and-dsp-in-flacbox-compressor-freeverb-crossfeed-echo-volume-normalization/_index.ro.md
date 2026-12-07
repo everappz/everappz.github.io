@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Răspuns scurt:** În Flacbox alegeți un singur **Motor de redare** în **Setări > Player audio**: **Standard** (motorul de sistem Apple), **Universal** (motorul FFmpeg) sau **Sound FX** (**motorul BASS™**). Motorul pe care îl alegeți decide ce formate de fișiere se redau, așa că alegerea contează. Motorul **Sound FX** redă formate suplimentare pe care majoritatea aplicațiilor iPhone le omit (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus și vechea **muzică MOD și tracker** precum MOD, XM, IT și S3M) și este singurul motor care pune în funcțiune instrumentele de sunet: un **egalizator cu 10 benzi**, **Normalizarea volumului**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** și un **lanț DSP** pe care îl construiți singur. Așadar, pentru a folosi efectele din acest ghid, setați mai întâi Motorul de redare pe **Sound FX**. Fiecare instrument are **presetări** gata făcute. Deschideți-le în **Setări > Player audio** (Efecte audio, Egalizator audio, Procesare semnal) sau atingeți butonul **⋯ (Mai multe)** din player și alegeți **Efecte audio**. Nimic din ce faceți aici nu vă modifică vreodată fișierele.
+**Răspuns scurt:** În Flacbox alegeți un singur **Motor de redare** în **Setări > Player audio > General**: **Standard** (motorul de sistem Apple), **Universal** (motorul FFmpeg) sau **Efecte sonore** (**motorul BASS™**). Motorul pe care îl alegeți decide ce formate de fișiere se redau, așa că alegerea contează. Motorul **Efecte sonore** redă formate suplimentare pe care majoritatea aplicațiilor iPhone le omit (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus și vechea **muzică MOD și tracker** precum MOD, XM, IT și S3M) și este singurul motor care pune în funcțiune efectele audio și lanțul DSP: **Normalizarea volumului**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed** și un **lanț DSP** pe care îl construiți singur. Așadar, pentru a folosi efectele din acest ghid, setați mai întâi Motorul de redare pe **Efecte sonore**. **Egalizatorul cu 10 benzi** funcționează cu orice motor. Fiecare instrument are **presetări** gata făcute. Deschideți-le în **Setări > Player audio** (Efecte audio, Egalizator audio, Procesare semnal) sau atingeți butonul **⋯ (Mai multe)** din player și alegeți **Efecte audio**. Nimic din ce faceți aici nu vă modifică vreodată fișierele.
 
 > Explicațiile pentru cursoare și presetări de mai jos sunt aceleași descrieri scurte pe care Flacbox vi le afișează în aplicație, îmbinate cu puțin context suplimentar, astfel încât să aveți imaginea completă înainte de a atinge.
 
@@ -25,21 +25,21 @@ Fiecare instrument funcționează la fel:
 
 Nimic nu se salvează în fișierele dumneavoastră. Acestea sunt efecte în timp real. Opriți un efect și sunetul original revine pe loc.
 
-## Alegeți-vă Motorul de redare (Sound FX are efectele)
+## Alegeți-vă Motorul de redare (Efecte sonore are efectele)
 
-Flacbox nu amestecă motoarele între ele. Alegeți **unul singur** în **Setări > Player audio > Motor de redare**, iar motorul pe care îl alegeți decide ce formate de fișiere puteți reda și dacă efectele sunt disponibile. Există trei opțiuni, afișate în aplicație sub aceste nume exacte:
+Flacbox nu amestecă motoarele între ele. Alegeți **unul singur** în **Setări > Player audio > General > Motor de redare**, iar motorul pe care îl alegeți decide ce formate de fișiere puteți reda și dacă efectele sunt disponibile. Există trei opțiuni, afișate în aplicație sub aceste nume exacte:
 
 1. **Standard.** Motorul de sistem încorporat de la Apple. Folosește decodarea hardware pentru un consum mai mic de baterie.
 2. **Universal.** Motorul FFmpeg, care deschide o gamă foarte largă de formate.
-3. **Sound FX.** **Motorul BASS™**. Redă fișiere lossless și de înaltă rezoluție cu acuratețe deplină, adaugă muzică de tip modul (tracker) și pune în funcțiune fiecare efect, egalizatorul cu 10 benzi și lanțul DSP din acest ghid.
+3. **Efecte sonore.** **Motorul BASS™**. Redă fișiere lossless și de înaltă rezoluție cu acuratețe deplină, adaugă muzică de tip modul (tracker) și pune în funcțiune fiecare efect și lanțul DSP din acest ghid.
 
-Deoarece fiecare motor acceptă propriul set de formate, fișierele pe care le puteți reda se schimbă odată cu motorul pe care îl selectați. Mai important, efectele, egalizatorul și lanțul DSP funcționează **doar** cu motorul **Sound FX**, așa că alegeți-l mai întâi dacă doriți să le folosiți.
+Deoarece fiecare motor acceptă propriul set de formate, fișierele pe care le puteți reda se schimbă odată cu motorul pe care îl selectați. Mai important, efectele și lanțul DSP funcționează **doar** cu motorul **Efecte sonore**, așa că alegeți-l mai întâi dacă doriți să le folosiți. Egalizatorul funcționează cu toate cele trei motoare.
 
-Sound FX este construit pe **BASS™**, o bibliotecă audio profesională de la Un4seen Developments. Puteți citi mai multe despre ea pe pagina sa principală la [un4seen.com](https://www.un4seen.com/).
+Efecte sonore este construit pe **BASS™**, o bibliotecă audio profesională de la Un4seen Developments. Puteți citi mai multe despre ea pe pagina sa principală la [un4seen.com](https://www.un4seen.com/).
 
-## Formate muzicale: ce adaugă motorul Sound FX (BASS™) (inclusiv muzica MOD și tracker)
+## Formate muzicale: ce adaugă motorul Efecte sonore (BASS™) (inclusiv muzica MOD și tracker)
 
-Cu motorul **Sound FX (BASS™)** selectat, Flacbox redă formatele specializate de mai jos, pe lângă cele obișnuite. Cea mai specială este **muzica de tip modul**, numită și **muzică tracker**. Un fișier modul nu este o înregistrare obișnuită. El conține mici sunete de instrumente plus o „partitură” care spune cum să le redai, iar Flacbox reconstruiește piesa în timp real din acea partitură, așa cum aceste fișiere erau menite să fie redate. Playerele obișnuite nu pot face acest lucru.
+Cu motorul **Efecte sonore (BASS™)** selectat, Flacbox redă formatele specializate de mai jos, pe lângă cele obișnuite. Cea mai specială este **muzica de tip modul**, numită și **muzică tracker**. Un fișier modul nu este o înregistrare obișnuită. El conține mici sunete de instrumente plus o „partitură” care spune cum să le redai, iar Flacbox reconstruiește piesa în timp real din acea partitură, așa cum aceste fișiere erau menite să fie redate. Playerele obișnuite nu pot face acest lucru.
 
 | Tip de muzică | Formate | Bine de știut |
 |---|---|---|
@@ -49,19 +49,19 @@ Cu motorul **Sound FX (BASS™)** selectat, Flacbox redă formatele specializate
 | **DSD de înaltă rezoluție** | DSF, DFF | Se redă pe hardware obișnuit folosind DSD peste PCM. |
 | **Lossy modern** | Opus, Ogg Vorbis, MP3 | Tipurile obișnuite de streaming și descărcare. |
 
-Motorul Sound FX redă și formatele Apple obișnuite (AAC, ALAC, M4A, WAV, AIFF) și fluxurile live, așa că efectele și egalizatorul funcționează și pe acelea.
+Motorul Efecte sonore redă și formatele Apple obișnuite (AAC, ALAC, M4A, WAV, AIFF) și fluxurile live, așa că efectele și egalizatorul funcționează și pe acelea.
 
 **De ce vă ajută acest lucru:** dacă aveți un amestec de albume FLAC, fișiere DSD de înaltă rezoluție și un dosar cu piese vechi MOD sau XM de tip tracker, Flacbox le redă pe toate, iar egalizatorul și efectele funcționează pe fiecare dintre ele.
 
 ## Cele trei meniuri pe care le veți folosi
 
-Flacbox își păstrează instrumentele de sunet în trei locuri, toate în setările playerului audio. Mai întâi asigurați-vă că **Motorul de redare** este setat pe **Sound FX** (Setări > Player audio > Motor de redare), deoarece efectele, egalizatorul și lanțul DSP sunt disponibile doar cu acel motor.
+Flacbox își păstrează instrumentele de sunet în trei locuri, toate în setările playerului audio. Mai întâi asigurați-vă că **Motorul de redare** este setat pe **Efecte sonore** (Setări > Player audio > General > Motor de redare), deoarece efectele și lanțul DSP sunt disponibile doar cu acel motor (egalizatorul funcționează cu orice motor).
 
 - **Efecte audio** (rack-ul de efecte): deschideți playerul, atingeți **⋯ (Mai multe)**, atingeți **Efecte audio**. Sau mergeți la **Setări > Player audio > Efecte audio**.
 - **Egalizator audio** (10 benzi și presetări): **Setări > Player audio > Egalizator audio**.
-- **Procesare semnal** (propriul lanț DSP): **Setări > Player audio > Procesare semnal**.
+- **Procesare a semnalelor** (propriul lanț DSP): **Setări > Player audio > Procesare a semnalelor**.
 
-Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **dimensiunea bufferului** în **Setări > Player audio**.
+Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **dimensiunea bufferului** în **Setări > Player audio > General**.
 
 ## Egalizatorul cu 10 benzi
 
@@ -98,18 +98,18 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 
 **Sfat pentru bas:** Începeți cu **Bass Booster**, apoi, dacă sună tulbure, coborâți Preamplificatorul cu 1 până la 2 dB, astfel încât nimic să nu distorsioneze.
 
-## Normalizarea volumului (intensitate uniformă)
+## Normalizare volum (intensitate uniformă)
 
 **Ce face:** Unele piese se redau mai tare decât altele, așa că schimbați mereu volumul. Aceasta face ca fiecare piesă să se redea la aproximativ același volum de la sine, ca să nu fie nevoie să o faceți dumneavoastră. Este perfectă pentru listele redate aleatoriu care amestecă înregistrări vechi și noi, albume diferite sau surse diferite, unde o piesă poate fi mult mai tare decât următoarea.
 
-**Cum funcționează:** Ascultă intensitatea reală a fiecărei piese folosind standardul **EBU R128** (măsurat în **LUFS**, aceeași idee pe care o folosesc serviciile de streaming), apoi ajustează fiecare piesă către ținta dumneavoastră. Nu are nevoie de etichete în fișiere și nu modifică niciodată sunetul. EBU R128 măsoară intensitatea pe care urechile dumneavoastră o simt de fapt de-a lungul întregii piese, nu doar vârful cel mai înalt, motiv pentru care se potrivește cu cât de tare par cu adevărat piesele. Flacbox calculează acest lucru în timp real, pe măsură ce muzica se redă (și verifică intensitatea din timp când poate), apoi aplică o singură modificare de volum, constantă, asupra piesei. Limita **Amplificare maximă** oprește înregistrările foarte silențioase de la a fi împinse atât de tare încât să distorsioneze. Deoarece citește sunetul în sine, funcționează pe orice sursă, inclusiv fișiere din cloud, fluxuri live și muzică modul, chiar și atunci când fișierele nu au deloc etichete de intensitate.
+**Cum funcționează:** Ascultă intensitatea reală a fiecărei piese folosind standardul **EBU R128** (măsurat în **LUFS**, aceeași idee pe care o folosesc serviciile de streaming), apoi ajustează fiecare piesă către ținta dumneavoastră. Nu are nevoie de etichete în fișiere și nu modifică niciodată sunetul. EBU R128 măsoară intensitatea pe care urechile dumneavoastră o simt de fapt de-a lungul întregii piese, nu doar vârful cel mai înalt, motiv pentru care se potrivește cu cât de tare par cu adevărat piesele. Flacbox calculează acest lucru în timp real, pe măsură ce muzica se redă (și verifică intensitatea din timp când poate), apoi aplică o singură modificare de volum, constantă, asupra piesei. Limita **Max boost** (amplificarea maximă) oprește înregistrările foarte silențioase de la a fi împinse atât de tare încât să distorsioneze. Deoarece citește sunetul în sine, funcționează pe orice sursă, inclusiv fișiere din cloud, fluxuri live și muzică modul, chiar și atunci când fișierele nu au deloc etichete de intensitate.
 
 **Cursoare:**
 
 | Control | Ce face | Interval (implicit) |
 |---|---|---|
-| **Intensitate țintă** | Setează intensitatea către care este nivelată fiecare piesă. Valorile mai mari fac totul să se redea mai tare în general. | -30 până la -6 LUFS (-16) |
-| **Amplificare maximă** | Limitează cât de mult pot fi amplificate piesele silențioase. Valorile mai mari aduc înregistrările blânde mai aproape de țintă. | 0 până la 24 dB (12) |
+| **Target loudness** | Setează intensitatea către care este nivelată fiecare piesă. Valorile mai mari fac totul să se redea mai tare în general. | -30 până la -6 LUFS (-16) |
+| **Max boost** | Limitează cât de mult pot fi amplificate piesele silențioase. Valorile mai mari aduc înregistrările blânde mai aproape de țintă. | 0 până la 24 dB (12) |
 
 **Presetări:**
 
@@ -192,8 +192,8 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 
 | Presetare | Ce face |
 |---|---|
-| **Classic** | Un baleiaj wah echilibrat, clasic. Un bun punct de plecare pentru funk și rock. |
-| **Slow** | Un baleiaj lent, larg, care plutește blând în sus și în jos. Excelent pentru pad-uri și note lungi. |
+| **Classic Wah** | Un baleiaj wah echilibrat, clasic. Un bun punct de plecare pentru funk și rock. |
+| **Slow Sweep** | Un baleiaj lent, larg, care plutește blând în sus și în jos. Excelent pentru pad-uri și note lungi. |
 | **Funky** | Un baleiaj rapid, impactant, cu multă mișcare. Adaugă mușcătură ritmică chitarelor și sintetizatoarelor. |
 | **Deep** | Un baleiaj profund, larg, pornind de la o frecvență joasă. Mare și dramatic. |
 | **Subtle** | O mișcare blândă, discretă. Adaugă caracter fără a domina sunetul. |
@@ -249,7 +249,7 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 
 ## Echo (repetări)
 
-**Ce face:** Repetă sunetul sub formă de ecouri care se estompează pentru un simț al spațiului și al profunzimii. Alegeți o presetare sau setați singur amestecul umed, feedback-ul și întârzierea. Este ca și cum ai striga într-un canion: sunetul revine o dată sau de mai multe ori după o pauză scurtă. O singură repetare scurtă adaugă corp și o senzație retro, în timp ce repetările mai lungi cu mai mult feedback creează cozi spațioase, care se prelungesc. Presetarea Ping Pong sare repetările între urechea stângă și dreaptă, ceea ce este distractiv pe căști. Păstrați amestecul umed moderat, astfel încât ecourile să susțină muzica, nu să o acopere.
+**Ce face:** Repetă sunetul sub formă de ecouri care se estompează pentru un simț al spațiului și al profunzimii. Alegeți o presetare sau setați singur amestecul umed, feedback-ul și întârzierea. Este ca și cum ați striga într-un canion: sunetul revine o dată sau de mai multe ori după o pauză scurtă. O singură repetare scurtă adaugă corp și o senzație retro, în timp ce repetările mai lungi cu mai mult feedback creează cozi spațioase, care se prelungesc. Presetarea Ping Pong sare repetările între urechea stângă și dreaptă, ceea ce este distractiv pe căști. Păstrați amestecul umed moderat, astfel încât ecourile să susțină muzica, nu să o acopere.
 
 **Cursoare:**
 
@@ -267,7 +267,7 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 | **Room** | Un ecou scurt, natural, ca o cameră mică. Adaugă spațiu fără a păta sunetul. |
 | **Tape** | Repetări calde, medii, care se estompează treptat, ca o veche întârziere pe bandă. |
 | **Dub** | Repetări lungi, grele, cu feedback puternic. Mare, dub și spațios. |
-| **Ping Pong** | Ecourile sar între difuzoarele stânga și dreapta pentru un efect stereo larg. |
+| **Ping-Pong** | Ecourile sar între difuzoarele stânga și dreapta pentru un efect stereo larg. |
 | **Long** | Repetări lente, larg distanțate, care se prelungesc departe în spatele sunetului. |
 
 ## Chorus (sunet mai gros, mai larg)
@@ -292,7 +292,7 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 | **Ensemble** | O strălucire plină, stratificată, care face ca un singur instrument să sune ca mai multe. |
 | **Vibrato** | Complet umed cu o rată rapidă, pentru un vibrato oscilant în loc de un chorus subtil. |
 | **Wide** | O strălucire lentă, largă, care deschide imaginea stereo. Spațios și visător. |
-| **Twelve-String** | O strălucire luminoasă, rezonantă, care amintește de o chitară cu douăsprezece corzi. |
+| **12-String** | O strălucire luminoasă, rezonantă, care amintește de o chitară cu douăsprezece corzi. |
 
 ## Distortion (asprime și margine)
 
@@ -318,7 +318,7 @@ Puteți seta și **frecvența de eșantionare a ieșirii**, **canalele** și **d
 | **Fuzz** | Un fuzz gros, saturat. Greu și plin de armonice. |
 | **Metal** | Un ton tăios, concentrat pe medii, cu gain ridicat, pentru sunete agresive, grele. |
 | **Screamer** | Un overdrive cu medii amplificate care răzbate, ca un tube screamer. |
-| **LoFi** | O distorsiune comprimată, cu bandă îngustă, pentru un caracter lo-fi aspru. |
+| **Lo-Fi** | O distorsiune comprimată, cu bandă îngustă, pentru un caracter lo-fi aspru. |
 
 ## Rotate (stereo rotativ)
 
@@ -373,7 +373,7 @@ Dincolo de efectele gata făcute, Flacbox vă permite să vă construiți propri
 
 **Ordinea contează**: un filtru înaintea unei distorsiuni sună diferit de același filtru după ea. Puteți îndrepta întregul lanț și către **Toate canalele**, **Canalul stâng** sau **Canalul drept**.
 
-Mai jos este fiecare bloc, cu propriul text al aplicației pentru fiecare cursor și fiecare presetare.
+Mai jos sunt blocurile cele mai folosite, cu propriul text al aplicației pentru fiecare cursor și fiecare presetare. Aplicația are câteva blocuri în plus față de cele prezentate în acest ghid.
 
 ### Gain (ajustarea nivelului)
 
@@ -447,14 +447,14 @@ Ridică sau coboară nivelul într-un punct din lanț.
 
 | Presetare | Ce face |
 |---|---|
-| **Mains Hum 60** | Elimină zumzetul electric de 60 Hz (rețeaua nord-americană). Un punct de plecare neutru. |
-| **Mains Hum 50** | Elimină zumzetul electric de 50 Hz (rețeaua europeană și altele). |
+| **Hum 60 Hz** | Elimină zumzetul electric de 60 Hz (rețeaua nord-americană). Un punct de plecare neutru. |
+| **Hum 50 Hz** | Elimină zumzetul electric de 50 Hz (rețeaua europeană și altele). |
 | **Rumble** | Taie un bubuit sau o rezonanță de frecvență joasă fără a subția întregul capăt de jos. |
 | **Mud** | Scobește tulbureala din josul-mediilor pentru un sunet mai curat, mai clar. |
 | **Boxy** | Elimină un caracter cutiat, nazal din registrul mediu. |
 | **Harsh** | Îmblânzește un vârf aspru, pătrunzător din susul-mediilor. |
 
-### Peaking (bandă de EQ parametric)
+### Parametric EQ (bandă Peaking)
 
 | Control | Ce face | Interval (implicit) |
 |---|---|---|
@@ -528,12 +528,12 @@ Ridică sau coboară nivelul într-un punct din lanț.
 | Control | Ce face | Interval (implicit) |
 |---|---|---|
 | **Bit depth** | Setează câți biți descriu fiecare eșantion. Mai puțini biți înseamnă pași mai grosolani și mai mult zgomot de cuantizare, pentru un sunet digital crocant, aspru. | 1 până la 16 biți (16) |
-| **Sample rate** | Reduce frecvența de eșantionare a audio-ului. La o sută la sută rata este neatinsă; coborâți-o pentru a ține fiecare eșantion mai mult, estompând înaltele și adăugând o margine aspră, cu aliasing. | 1% până la 100% (100%) |
+| **Rată de eșantionare** | Reduce frecvența de eșantionare a audio-ului. La o sută la sută rata este neatinsă; coborâți-o pentru a ține fiecare eșantion mai mult, estompând înaltele și adăugând o margine aspră, cu aliasing. | 1% până la 100% (100%) |
 
 | Presetare | Ce face |
 |---|---|
 | **Vintage** | O scădere subtilă a calității, ca un sampler digital timpuriu. |
-| **LoFi** | Clasicul lo-fi de 8 biți, la jumătate de rată. Granulos și retro. |
+| **Lo-Fi** | Clasicul lo-fi de 8 biți, la jumătate de rată. Granulos și retro. |
 | **Crunch** | Comprimare mai grea cu o margine crocantă audibilă. |
 | **Gritty** | Grosolan și aspru. Pașii dintre niveluri sunt evidenți. |
 | **Destroy** | Reducere extremă. Aspru, spart, abia recognoscibil. |
@@ -602,10 +602,10 @@ Ridică sau coboară nivelul într-un punct din lanț.
 
 ## Cum funcționează totul în culise (versiunea simplă)
 
-- **Motoare:** alegeți unul în Setări > Player audio > Motor de redare: **Standard** (sistem), **Universal** (FFmpeg) sau **Sound FX** (**motorul BASS™** de la [Un4seen Developments](https://www.un4seen.com/)). Motorul pe care îl alegeți decide ce formate se redau, iar efectele, egalizatorul și lanțul DSP rulează doar în motorul Sound FX.
+- **Motoare:** alegeți unul în Setări > Player audio > General > Motor de redare: **Standard** (sistem), **Universal** (FFmpeg) sau **Efecte sonore** (**motorul BASS™** de la [Un4seen Developments](https://www.un4seen.com/)). Motorul pe care îl alegeți decide ce formate se redau, iar efectele și lanțul DSP rulează doar în motorul Efecte sonore. Egalizatorul funcționează în orice motor.
 - **Formate:** motorul BASS™ adaugă FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus și muzică modul (tracker) pe lângă formatele de sistem și FFmpeg.
 - **Efecte:** egalizatorul, compressor-ul și majoritatea efectelor folosesc suplimentele de efecte BASS™. Freeverb este reverbul Freeverb. Chorus, Flanger și Distortion folosesc efecte clasice în stil DirectX cu propriile controale.
-- **Normalizarea volumului:** un nivelator de intensitate **EBU R128** în timp real (standardul de intensitate folosit în difuzare și streaming).
+- **Normalizare volum:** un nivelator de intensitate **EBU R128** în timp real (standardul de intensitate folosit în difuzare și streaming).
 - **Crossfeed:** crossfeed-ul **bs2b (Bauer)**, rulat în interiorul motorului BASS™.
 - **Lanț DSP:** blocurile dumneavoastră personalizate, aplicate în ordinea exactă pe care o setați, pe toate canalele sau doar pe o parte.
 - **Ieșire:** puteți seta frecvența de eșantionare, numărul de canale și dimensiunea bufferului pentru a se potrivi cu echipamentul dumneavoastră.
@@ -622,9 +622,9 @@ Deoarece toate acestea rulează în timp real în timp ce muzica se redă, efect
 **Ascultare de zi cu zi**
 
 - **Mai mult bas, curat:** Egalizator > Bass Booster, apoi coborâți Preamplificatorul cu 1 până la 2 dB. Sau adăugați un Low Shelf DSP pe Bass Boost.
-- **Volum uniform pe o listă mixtă:** Normalizarea volumului > Standard, plus Compressor > Soft.
-- **Lustruire generală blândă:** Compressor > Transparent, plus Normalizarea volumului > Light.
-- **Voci mai clare:** Egalizator > Vocal Booster, sau un bloc Peaking DSP pe Vocal Boost.
+- **Volum uniform pe o listă mixtă:** Normalizare volum > Standard, plus Compressor > Soft.
+- **Lustruire generală blândă:** Compressor > Transparent, plus Normalizare volum > Light.
+- **Voci mai clare:** Egalizator > Vocal Booster, sau un bloc Parametric EQ DSP pe Vocal Boost.
 - **Sunet mai plin pe difuzoarele mici ale telefonului:** Egalizator > Small Speakers.
 
 **Căști**
@@ -636,29 +636,29 @@ Deoarece toate acestea rulează în timp real în timp ce muzica se redă, efect
 
 **Momente liniștite și audio vorbit**
 
-- **Ascultare silențioasă de seară târziu:** Normalizarea volumului > Night, plus Compressor > Late Night.
+- **Ascultare silențioasă de seară târziu:** Normalizare volum > Night, plus Compressor > Late Night.
 - **Podcasturi și cărți audio:** Compressor > Voice / Podcast, plus Egalizator > Spoken Word.
-- **Sunetul cel mai tare și mai uniform într-o mașină zgomotoasă:** Normalizarea volumului > Strong, plus Compressor > Heavy.
+- **Sunetul cel mai tare și mai uniform într-o mașină zgomotoasă:** Normalizare volum > Strong, plus Compressor > Heavy.
 
 **Rezolvarea problemelor**
 
-- **Îmblânzirea unei înregistrări aspre, luminoase:** Egalizator > Treble Reducer, sau un bloc Peaking DSP pe Tame Harsh.
-- **Eliminarea zumzetului electric:** lanț DSP > Notch > Mains Hum 60 (sau Mains Hum 50 în Europa).
+- **Îmblânzirea unei înregistrări aspre, luminoase:** Egalizator > Treble Reducer, sau un bloc Parametric EQ DSP pe Tame Harsh.
+- **Eliminarea zumzetului electric:** lanț DSP > Notch > Hum 60 Hz (sau Hum 50 Hz în Europa).
 - **Bas mai strâns, mai curat:** DSP High Pass > Tighten, pentru a tăia capătul de jos bubuitor.
-- **Mai puțin bubuit într-un mix cu bas greu:** DSP Low Shelf > Trim Bass, sau Peaking > De-Boom.
+- **Mai puțin bubuit într-un mix cu bas greu:** DSP Low Shelf > Trim Bass, sau Parametric EQ > De-Boom.
 
 **Creativ și distractiv**
 
 - **Senzație caldă, spațioasă:** Freeverb > Hall, păstrat jos.
 - **Chitare visătoare, spațioase:** Chorus > Wide, plus Echo > Long.
-- **Lo-fi retro:** lanț DSP > Bit Crusher (LoFi) în Soft Clip (Warm).
+- **Lo-fi retro:** lanț DSP > Bit Crusher (Lo-Fi) în Soft Clip (Warm).
 - **Mișcare funky pe piesele electronice:** Auto Wah > Funky, sau Phaser > Fast.
 - **Clasicul baleiaj de avion cu reacție:** Flanger > Jet.
 
 ## Întrebări frecvente
 
 {{% ls-details title="Ce motor de sunet folosește Flacbox?" closed="true" %}}
-Alegeți un singur Motor de redare în Setări > Player audio: Standard (motorul de sistem Apple), Universal (motorul FFmpeg) sau Sound FX (motorul BASS™ de la Un4seen Developments, un4seen.com). Motorul pe care îl alegeți decide ce formate de fișiere se redau. Sound FX este cel care redă formate suplimentare precum FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus și muzică MOD sau tracker și este singurul motor care oferă efectele în timp real, egalizatorul cu 10 benzi și lanțul DSP. Pentru a folosi efectele, setați Motorul de redare pe Sound FX.
+Alegeți un singur Motor de redare în Setări > Player audio > General: Standard (motorul de sistem Apple), Universal (motorul FFmpeg) sau Efecte sonore (motorul BASS™ de la Un4seen Developments, un4seen.com). Motorul pe care îl alegeți decide ce formate de fișiere se redau. Efecte sonore este cel care redă formate suplimentare precum FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus și muzică MOD sau tracker și este singurul motor care oferă efectele în timp real și lanțul DSP. Egalizatorul cu 10 benzi funcționează cu orice motor. Pentru a folosi efectele, setați Motorul de redare pe Efecte sonore.
 {{% /ls-details %}}
 
 {{% ls-details title="Poate Flacbox reda MOD, XM, IT și altă muzică tracker sau modul?" closed="true" %}}
@@ -670,7 +670,7 @@ Da. Flacbox redă fișiere DSD (DSF și DFF) prin motorul BASS™ folosind DSD p
 {{% /ls-details %}}
 
 {{% ls-details title="Ce efecte de sunet are Flacbox?" closed="true" %}}
-Un egalizator cu 10 benzi, Normalizarea volumului, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate și Crossfeed, plus un lanț DSP pe care îl construiți singur, cu filtre, shelf-uri, gain, soft clip, bit crusher, ring modulator, tremolo, delay și stereo width. Fiecare este separat și poate fi combinat cu celelalte.
+Un egalizator cu 10 benzi, Normalizare volum, Compressor, Freeverb, Auto Wah, Phaser, Flanger, Echo, Chorus, Distortion, Rotate și Crossfeed, plus un lanț DSP pe care îl construiți singur, cu filtre, shelf-uri, gain, soft clip, bit crusher, ring modulator, tremolo, delay și stereo width. Fiecare este separat și poate fi combinat cu celelalte.
 {{% /ls-details %}}
 
 {{% ls-details title="Ce este o presetare?" closed="true" %}}
@@ -738,7 +738,7 @@ Da. Efectele rulează în interiorul motorului BASS™, așa că se aplică fiș
 {{% /ls-details %}}
 
 {{% ls-details title="Pot schimba calitatea ieșirii audio?" closed="true" %}}
-Da. În Setări > Player audio puteți seta frecvența de eșantionare a ieșirii, numărul de canale și dimensiunea bufferului pentru a se potrivi cu căștile, difuzoarele sau DAC-ul dumneavoastră.
+Da. În Setări > Player audio > General puteți seta frecvența de eșantionare a ieșirii, numărul de canale și dimensiunea bufferului pentru a se potrivi cu căștile, difuzoarele sau DAC-ul dumneavoastră.
 {{% /ls-details %}}
 
 {{% ls-details title="Care este o configurație bună de pornire pentru căști?" closed="true" %}}

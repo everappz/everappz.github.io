@@ -20,12 +20,12 @@ In questa schermata puoi connettere varie sorgenti contenenti i tuoi file audio.
 
 ## Accesso rapido
 
-In cima alla schermata Connessioni troverai un elenco **Accesso rapido**. Qualsiasi cartella cloud che aggiungi ai preferiti — anche una sepolta a diversi livelli di profondità — appare qui così puoi raggiungerla senza dover navigare tra le cartelle padre ogni volta.
+In cima alla scheda File troverai un elenco **Accesso rapido**. Qualsiasi cartella cloud che aggiungi ai preferiti — anche una sepolta a diversi livelli di profondità — appare qui così puoi raggiungerla senza dover navigare tra le cartelle padre ogni volta.
 
 ## Connetti a un'archiviazione cloud
 
-- Apri la scheda 'Connessioni'  
-- Seleziona 'Connetti a un'archiviazione cloud' dal menu  
+- Apri la scheda 'File' (su iPad e Mac, usa la sezione Connessioni della barra laterale)  
+- Seleziona 'Connettere un'archiviazione cloud' dal menu  
 - Scegli un servizio di archiviazione cloud dall'elenco  
 - Inserisci le credenziali e tocca 'Fatto.'
 
@@ -42,7 +42,7 @@ Utilizziamo solo SDK ufficiali e connessioni sicure per interagire con i servizi
 
 Quando inserisci il tuo login e la tua password, l'applicazione ti mostra la pagina di autorizzazione ufficiale fornita dal provider del servizio cloud, e l'intero processo di autorizzazione avviene al di fuori dell'applicazione. Il provider del servizio cloud invia un token di autenticazione all'applicazione dopo l'autorizzazione riuscita, e quel token viene utilizzato per effettuare chiamate API.
 
-Un token di autenticazione è una chiave digitale che consente alle applicazioni di terze parti di interagire con l'archiviazione cloud. Il token di autenticazione è archiviato sul tuo dispositivo in un'archiviazione di sistema sicura chiamata Keychain. Puoi scaricare i tuoi file dal servizio cloud connesso al dispositivo, e quei file saranno collocati nella directory "Documents" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il gestore file integrato.
+Un token di autenticazione è una chiave digitale che consente alle applicazioni di terze parti di interagire con l'archiviazione cloud. Il token di autenticazione è archiviato sul tuo dispositivo in un'archiviazione di sistema sicura chiamata Keychain. Puoi scaricare i tuoi file dal servizio cloud connesso al dispositivo, e quei file saranno collocati nella directory "Documenti" dell'app. Puoi rimuovere quei file in qualsiasi momento usando il gestore file integrato.
 
 L'applicazione non condivide alcuna informazione dall'account cloud connesso. Puoi revocare l'accesso al tuo account cloud in qualsiasi momento aprendo la pagina delle impostazioni dell'account nel tuo browser web.
 
@@ -66,9 +66,9 @@ Puoi anche connettere il tuo computer, NAS personale o altri dispositivi di rete
 
 ## Connetti al computer tramite SMB
 
-- Tocca "Connetti a un'archiviazione cloud" → SMB.  
+- Tocca "Connettere un'archiviazione cloud" → SMB.  
 - Inserisci l'indirizzo IP del computer e il nome della cartella condivisa nel campo URL usando il formato smb://computer-ip-address/shared-folder-name  
-- Scegli la versione del protocollo: Auto, SMB1, SMB2  
+- Scegli la versione del protocollo: Versione automatica, SMB1, SMB2  
 - Inserisci login e password (se richiesti)  
 - Tocca "Fatto."
 
@@ -86,7 +86,7 @@ Un tutorial completo su come connettere il NAS usando il protocollo WebDAV è di
 Questa sezione mostra tutti i dispositivi nella tua rete locale a cui puoi connetterti tramite l'applicazione.  
 Per stabilire una connessione con un dispositivo, segui questi passaggi:
 
-- Apri l'app e vai alla sezione "Dispositivi disponibili".  
+- Apri l'app, vai alla scheda "File" e tocca "Dispositivi disponibili" nella sezione "Rete locale".  
 - Tocca il dispositivo a cui vuoi connetterti dall'elenco.  
 - Se necessario, inserisci i tuoi dati di accesso per completare la connessione.
 
@@ -98,8 +98,8 @@ Ecco una guida passo dopo passo su come usare Wi-Fi Drive.
 
 ## Abilita Wi-Fi Drive
 
-- Apri l'applicazione e vai alla scheda "Connessioni".  
-- Seleziona "Connetti tramite Wi-Fi" per accedere alla schermata principale di Wi-Fi Drive.  
+- Apri l'applicazione e vai alla scheda "File".  
+- Seleziona "Connettere utilizzando Wi-Fi" nella sezione "Computer" (oppure tocca il pulsante Wi-Fi nell'angolo in alto a sinistra) per accedere alla schermata principale di Wi-Fi Drive.  
 - Tocca "Avvia Wi-Fi Drive" per abilitare Wi-Fi Drive.
 
 ## Accedi a Wi-Fi Drive dal computer
@@ -126,17 +126,17 @@ Istruzioni dettagliate su come usare iTunes File Sharing sono disponibili [qui](
 
 ## Connetti una chiavetta USB
 
-Se hai una scheda SD o una chiavetta USB, puoi connetterla usando un lettore di schede Lightning o USB-C su iPhone/iPad, o inserirla direttamente in un Mac. L'app supporta attualmente i lettori di schede certificati Apple. Abbiamo istruzioni dettagliate su come connettere una chiavetta USB all'iPhone o iPad e gestire i file su di essa, disponibili [qui](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). I drive connessi appaiono nella sezione **Accessori connessi** della schermata Connessioni.
+Se hai una scheda SD o una chiavetta USB, puoi connetterla usando un lettore di schede Lightning o USB-C su iPhone/iPad, o inserirla direttamente in un Mac. L'app supporta attualmente i lettori di schede certificati Apple. Abbiamo istruzioni dettagliate su come connettere una chiavetta USB all'iPhone o iPad e gestire i file su di essa, disponibili [qui](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it). Per aprire il contenuto del drive, usa "Aprire i file...", "Aprire le cartelle..." o "Connettere una cartella" nella sezione **File su questo iPhone/iPad/Mac** della scheda File.
 
 ## Gestore file
 
-Dopo aver connesso un servizio di archiviazione cloud, tocca la sua icona per visualizzare tutti i file e le cartelle disponibili. Puoi usare il gestore file integrato per lavorare con questi file — scaricare, rinominare, spostare e altro ancora. Quando avvii un download, il file apparirà nella coda di trasferimento. Per visualizzare la coda di trasferimento, vai alla scheda "File locali" e tocca le frecce rotanti nell'angolo in alto a sinistra. Tutti i file e le cartelle scaricati sono disponibili nella sezione "File locali".
+Dopo aver connesso un servizio di archiviazione cloud, tocca la sua icona per visualizzare tutti i file e le cartelle disponibili. Puoi usare il gestore file integrato per lavorare con questi file — scaricare, rinominare, spostare e altro ancora. Quando avvii un download, il file apparirà nella coda di trasferimento. Per visualizzare la coda di trasferimento, vai su "Impostazioni" → "Gestore file" → "Attività di trasferimento file", oppure tocca il pulsante "Trasferimenti di file" che appare nella barra di navigazione mentre i trasferimenti sono in corso. Tutti i file e le cartelle scaricati sono disponibili nella sezione "File in questa applicazione" della scheda "File".
 
 ## Barra degli strumenti superiore
 
 La barra degli strumenti superiore, comodamente posizionata sotto la barra di navigazione, offre diverse azioni utili per un facile accesso. Puoi mostrare o nascondere questa barra strumenti usando un semplice gesto di scorrimento verso il basso. Ecco le azioni disponibili:
 
-- **Cerca**: questa opzione ti permette di eseguire una ricerca rapida nella directory corrente, rendendo semplice trovare file o cartelle specifici.  
+- **Cercare**: questa opzione ti permette di eseguire una ricerca rapida nella directory corrente, rendendo semplice trovare file o cartelle specifici.  
 
 ## Opzioni cartella
 
@@ -146,8 +146,8 @@ Ecco le azioni disponibili:
 - **Selezionare**: attiva la modalità di selezione file. Questa modalità ti consente di scegliere uno o più file all'interno della cartella.  
 - **Nuova cartella**: crea una nuova cartella all'interno della cartella corrente. Questa funzione ti permette di organizzare i file e mantenere la libreria ben strutturata.  
 - **Carica file**: carica file dal dispositivo nella cartella online. Questa azione ti consente di trasferire file nel cloud o sul server.  
-- **Cerca**: cerca file specifici all'interno della cartella corrente.  
-- **Ordina**: ordina i file nella cartella per criteri come nome, dimensione o data di modifica.  
+- **Cercare**: cerca file specifici all'interno della cartella corrente.  
+- **Ordinare**: ordina i file nella cartella per criteri come nome, dimensione o data di modifica.  
 - **Vista griglia/elenco**: passa tra due modalità di visualizzazione: vista a tabella e vista a miniature.
 
 {{< cards cols="1">}}
@@ -172,11 +172,11 @@ Vicino al titolo del file, vedrai un simbolo di puntini di sospensione "..." (tr
 Toccalo per rivelare un elenco di azioni disponibili:
 
 - **Modificare i tag audio**: selezionando questa opzione puoi accedere all'editor di tag integrato, che ti consente di modificare i tag audio per il file scelto. Il file verrà temporaneamente scaricato in una directory temporanea e poi caricato sull'archiviazione dopo che avrai confermato le modifiche.  
-- **Aggiungi ai preferiti**: questa azione aggiunge il file al tuo elenco di file preferiti per un accesso rapido e comodo.  
+- **Aggiungere ai preferiti**: questa azione aggiunge il file al tuo elenco di file preferiti per un accesso rapido e comodo.  
 - **Scaricare**: scegli questa azione per scaricare il file o la cartella sul dispositivo, rendendolo accessibile offline.  
 - **Rinomina**: questa opzione ti permette di rinominare il file direttamente sull'archiviazione remota.  
 - **Sposta**: scegli questa azione per spostare il file in un'altra cartella all'interno della tua archiviazione cloud.  
-- **Apri in**: usa questa azione per esportare il file in un'altra app compatibile. Il file verrà scaricato sul dispositivo, e poi apparirà la finestra di dialogo di condivisione.  
+- **Aprire in**: usa questa azione per esportare il file in un'altra app compatibile. Il file verrà scaricato sul dispositivo, e poi apparirà la finestra di dialogo di condivisione.  
 - **Eliminare**: usa questa azione con cautela, poiché rimuove permanentemente il file dalla tua archiviazione cloud. **Questa eliminazione non può essere annullata**.
 
 {{< cards cols="1">}}
@@ -189,7 +189,7 @@ Se l'elenco delle azioni supera lo spazio disponibile sullo schermo, scorri semp
 
 Per ogni cartella nella tua archiviazione cloud, sono disponibili varie azioni. Per accedere a queste opzioni, tocca semplicemente l'icona dei puntini di sospensione "..." situata accanto al titolo della cartella. Se non vedi tutte le azioni, scorri verso il basso per rivelare più scelte. Ecco le azioni disponibili:
 
-- **Aggiungi ai preferiti**: usa questa azione per aggiungere la cartella al tuo elenco di file preferiti per un accesso rapido e comodo.  
+- **Aggiungere ai preferiti**: usa questa azione per aggiungere la cartella al tuo elenco di file preferiti per un accesso rapido e comodo.  
 - **Scaricare**: scarica tutto il contenuto della cartella sul dispositivo per l'accesso offline.  
 - **Rinomina**: rinomina la cartella direttamente sull'archiviazione remota.  
 - **Sposta**: sposta la cartella in un'altra posizione all'interno della tua archiviazione cloud.  

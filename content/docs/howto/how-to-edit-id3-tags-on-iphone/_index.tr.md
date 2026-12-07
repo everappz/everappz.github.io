@@ -60,7 +60,7 @@ Dosya önbelleğe indirilirken ve düzenleme ekranı görünürken bekleyin.
 
 ## Etiketleri Düzenleyin  
 
-'Etiket Düzenleyici' ekranında Başlık, Sanatçı, Albüm, Yıl, Yorum, Parça Numarası, Tür gibi meta veri alanlarını değiştirin.   
+'Ses Etiketleri Düzenleyici' ekranında Başlık, Sanatçı, Albüm, Yıl, Yorum, Parça Numarası, Tür gibi meta veri alanlarını değiştirin.   
 
 Düzenlemeyi bitirdikten sonra değişikliklerinizi kaydetmek için 'Kaydet' düğmesine dokunun.
 
@@ -86,7 +86,7 @@ Etiket düzenleyiciyi kapattığınızda, uygulama düzenlenen ses dosyasını o
 {{< ls-card title="" subtitle="Bu Cihazdaki Dosyalar" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- **"Klasör Bağla"** düğmesine dokunun.
+- **"Bir Klasör Bağla"** düğmesine dokunun.
 
 - Klasör seçicide, erişmek istediğiniz dizini seçin ve onaylamak için **"Aç"** düğmesine dokunun.
 
@@ -100,7 +100,7 @@ Etiket düzenleyiciyi kapattığınızda, uygulama düzenlenen ses dosyasını o
 {{< ls-card title="" subtitle="Harici Klasör İçeriği" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
 {{< /cards >}}
 
-- Bulut dosyalarında olduğu gibi, bir ses dosyasının yanındaki **"Daha Fazla İşlem"** düğmesine dokunun ve **"Ses Etiketlerini Düzenle"** seçin.
+- Bulut dosyalarında olduğu gibi, bir ses dosyasının yanındaki **"Daha Fazla Eylem"** düğmesine dokunun ve **"Ses Etiketlerini Düzenle"** seçin.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Daha Fazla İşlem - Yerel Dosya" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
@@ -112,7 +112,7 @@ Etiket düzenleyiciyi kapattığınızda, uygulama düzenlenen ses dosyasını o
 {{< ls-card title="" subtitle="Etiket Düzenleyici - Yerel Dosya" image="/docs/howto/how-to-edit-id3-tags-on-iphone/tag_editor_local_file.webp" >}}
 {{< /cards >}}
 
-## Albüm Kapağını Düzenle
+## Albüm Kapağını Düzenleyin
 
 Albüm kapağını değiştirmek için:
 
@@ -139,7 +139,7 @@ Uygulama, MusicBrainz veritabanını kullanır — en kapsamlı etiket veritaban
 
 ### Albüm Kapağı Ara
 
-Doğru albüm kapağını web'de aramak için meta verileri kullanın. Bulunduğunda, sistem bağlam menüsünü kullanarak görüntüyü **Fotoğraflar**'a kaydedin. Ardından etiket düzenleyiciye dönün, Kamera simgesine dokunun, **Fotoğraf Kitaplığı**'na gidin ve kaydedilen görüntüyü seçin. Uygulama bunu ses dosyanızın kapağı olarak ayarlayacaktır. Kapak görüntülerinin nasıl ölçeklendirileceğini uygulamanın ayarlarından düzenleyebilirsiniz.
+Doğru albüm kapağını web'de aramak için meta verileri kullanın. Bulunduğunda, sistem bağlam menüsünü kullanarak görüntüyü **Fotoğraflar**'a kaydedin. Ardından etiket düzenleyiciye dönün, Kamera simgesine dokunun, **Fotoğraflar Kütüphanesi**'ne gidin ve kaydedilen görüntüyü seçin. Uygulama bunu ses dosyanızın kapağı olarak ayarlayacaktır. Kapak görüntülerinin nasıl ölçeklendirileceğini uygulamanın ayarlarından düzenleyebilirsiniz.
 
 ### Kodlamayı Normalleştir
 
@@ -151,7 +151,7 @@ Bir dosyanın tüm meta veri alanlarını temizleyin. Sıfırdan başlarken kull
 
 ## Etiket Düzenleyici Ayarları
 
-Davranışı özelleştirmek için **Ayarlar → Etiket Düzenleyici**'ye gidin.
+Davranışı özelleştirmek için **Ayarlar → Ses Etiketleri Düzenleyici**'ye gidin.
 
 ### Albüm Kapağı Ölçeklendirme
 
@@ -161,24 +161,24 @@ Ses dosyalarına kaydederken albüm kapaklarının nasıl ölçeklendirileceğin
 
 Uygulamanın bulut hizmetlerinde depolanan ses dosyalarının meta verilerini nasıl güncelleyeceğini kontrol edebilirsiniz:
 
-- **Onay mesajı göster**  
-Bulut dosyalarına meta veri değişiklikleri uygulamadan önce sor.
+- **Onay mesajını göster**  
+Uygulama, bulut dosyalarına meta veri değişikliklerini uygulamadan önce onay ister.
 
-- **Dosyanın meta verilerini otomatik güncelle**  
-Düzenlemeden sonra meta veri değişikliklerini bulut dosyasına otomatik olarak kaydet.
+- **Dosya meta verilerini otomatik olarak güncelle**  
+Uygulama, düzenlemeden sonra meta veri değişikliklerini bulut dosyasına otomatik olarak kaydeder.
 
 - **Dosyanın meta verilerini güncelleme**  
-Bulut dosyalarını güncellemeyi atla — değişiklikler yalnızca yerel olarak uygulanacak.
+Bulut dosyaları güncellenmez — değişiklikler yalnızca yerel olarak uygulanır.
 
 ### Çevrimiçi Dosyaları Düzenle
 
 Düzenlemeden sonra bulut dosyalarının yerel olarak indirilen kopyalarına ne olacağını seçin:
 
 - **İndirilen dosyayı her zaman sil**  
-  Değişiklikleri kaydettikten sonra yerel kopyayı kaldır.
+  Değişiklikler kaydedildikten sonra yerel kopya kaldırılır.
 
 - **İndirilen dosyayı silme**  
-  Düzenlemeden sonra indirilen dosyayı cihazınızda tut.
+  Düzenlemeden sonra indirilen dosya cihazınızda tutulur.
 
 ### Ana Ekran Düğmeleri
 

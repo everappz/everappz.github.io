@@ -46,11 +46,11 @@ La compressione e l'estrazione mostrano una barra di avanzamento che puoi annull
 
 Puoi lavorare con cartelle che si trovano in altri punti del tuo dispositivo, non solo con la cartella Documenti dell'app.
 
-1. Nella cartella Documenti, apri il menu ••• e scegli **Collega cartella**.
+1. Nella cartella Documenti, apri il menu ••• e scegli **Connetti cartella**.
 2. Scegli una cartella in un punto qualsiasi del tuo dispositivo.
-3. Appare in cima alla scheda Documenti con un'etichetta **Collegata**.
+3. Appare in cima alla scheda Documenti con un'etichetta **Connesso**.
 
-Le cartelle collegate sono in lettura e scrittura e possono essere condivise in rete come qualsiasi altra cartella. Per rimuoverne una, apri le sue **Info** e scegli **Scollega**: questo la scollega soltanto; la cartella e i suoi file restano sul tuo dispositivo.
+Le cartelle collegate sono in lettura e scrittura e possono essere condivise in rete come qualsiasi altra cartella. Per rimuoverne una, apri il suo menu altre azioni (•••) e scegli **Disconnetti cartella**: questo la scollega soltanto; la cartella e i suoi file restano sul tuo dispositivo.
 
 ## Scansionare documenti in PDF
 
@@ -70,7 +70,7 @@ Everdisk include una suite integrata di **Strumenti PDF** per lavorare con i fil
 
 - **Comprimi**: riduci le dimensioni del PDF. Everdisk mostra la dimensione attuale e una dimensione risultante stimata per ogni opzione. **Standard** mantiene il testo selezionabile e ricomprime solo le immagini; **Alta**, **Media**, **Piccola** e **Minima** riproducono le pagine come immagini a una risoluzione inferiore (ideale per scansioni e foto, ma il testo non è più selezionabile).
 - **Riconoscimento testo (OCR)**: riconosci il testo nel PDF. Scegli **PDF ricercabile** per aggiungere un livello di testo nascosto, così il documento può essere cercato e il suo testo selezionato (le pagine appaiono identiche), oppure **File di testo (.txt)** per salvare solo il testo riconosciuto accanto al PDF.
-- **Appiattisci**: incorpora le annotazioni e i dati dei campi modulo nella pagina, così non possono più essere modificati. Questo finalizza anche firme, evidenziazioni e timbri.
+- **Unisci**: incorpora le annotazioni e i dati dei campi modulo nella pagina, così non possono più essere modificati. Questo finalizza anche firme, evidenziazioni e timbri.
 
 **Sicurezza**
 

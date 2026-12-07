@@ -86,7 +86,7 @@ Górny pasek narzędzi, umieszczony pod paskiem nawigacyjnym, oferuje kilka akcj
 - **Szukaj:** Wyszukaj w bieżącym folderze.
 - **Kontynuuj odtwarzanie:** Jeśli jest włączone w ustawieniach aplikacji, ta funkcja przywraca kolejkę odtwarzacza audio i ostatnią pozycję mediów dla bieżącego folderu, umożliwiając wznowienie od miejsca, w którym skończyłeś ostatnie odtwarzanie.
 - **Odtwórz wszystko:** Przeskanuj bieżący folder i jego podfoldery i dodaj pliki do kolejki odtwarzacza z bieżącą kolejnością sortowania.
-- **Odtwórz losowo:** Podobnie jak „Odtwórz wszystko", ale miesza pliki przed dodaniem ich do kolejki odtwarzacza audio.
+- **Odtwarzaj wszystko losowo:** Podobnie jak „Odtwórz wszystko", ale miesza pliki przed dodaniem ich do kolejki odtwarzacza audio.
 
 Możesz pokazywać lub ukrywać górny pasek narzędzi za pomocą gestu przesunięcia w dół.
 
@@ -125,7 +125,7 @@ Pokazuje pliki i foldery przechowywane w katalogu Dokumenty aplikacji i iCloud D
 
 ## Pliki na tym iPhone/iPad/Mac
 
-Pokazuje pliki znajdujące się na urządzeniu, ale w innych aplikacjach. Możesz je importować do tej aplikacji za pomocą systemowego selektora plików. Aby aktywować selektor, wybierz „Otwórz pliki...", aby wybrać pliki, lub „Otwórz foldery...", aby wybrać foldery. Szczegółowe instrukcje dotyczące importowania lokalnej muzyki przechowywanej na iPhone lub Mac są dostępne [tutaj](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Możesz również podłączyć folder znajdujący się na urządzeniu i mieć szybki dostęp do jego zawartości. Użyj elementu menu „Podłącz folder" i wybierz folder na urządzeniu. Dotknij „Zrobione", a aplikacja utworzy link do tego folderu z dostępem do odczytu i zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby odłączyć folder znajdujący się na urządzeniu, dotknij przycisku „Więcej akcji" i wybierz „Rozłączyć".
+Pokazuje pliki znajdujące się na urządzeniu, ale w innych aplikacjach. Możesz je importować do tej aplikacji za pomocą systemowego selektora plików. Aby aktywować selektor, wybierz „Otwórz pliki...", aby wybrać pliki, lub „Otwórz foldery...", aby wybrać foldery. Szczegółowe instrukcje dotyczące importowania lokalnej muzyki przechowywanej na iPhone lub Mac są dostępne [tutaj](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Możesz również podłączyć folder znajdujący się na urządzeniu i mieć szybki dostęp do jego zawartości. Użyj elementu menu „Połącz folder" i wybierz folder na urządzeniu. Dotknij „Gotowe", a aplikacja utworzy link do tego folderu z dostępem do odczytu i zapisu, umożliwiając zarządzanie plikami bezpośrednio z tej aplikacji. Aby odłączyć folder znajdujący się na urządzeniu, dotknij przycisku „Więcej akcji" i wybierz „Rozłącz".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Pliki na tym iPhone / iPad / Mac" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-on-this-device.webp" >}}
@@ -139,7 +139,7 @@ Szczegółowe instrukcje dotyczące podłączania karty USB do iPhone i słuchan
 
 Menu „więcej akcji" dla aktualnie otwartego folderu, znajdujące się w prawym górnym rogu, zapewnia dostęp do różnych akcji.
 
-- **Wybrać:** Przełącz w tryb wyboru plików i folderów.
+- **Wybierz:** Przełącz w tryb wyboru plików i folderów.
 - **Nowy folder:** Utwórz nowy folder w bieżącym folderze.
 - **Szukaj:** Aktywuj funkcję wyszukiwania, aby znaleźć określony plik lub folder.
 - **Sortuj:** Organizuj pliki według nazwy, rozmiaru, daty lub przy użyciu informacji z metadanych.
@@ -148,16 +148,16 @@ Menu „więcej akcji" dla aktualnie otwartego folderu, znajdujące się w prawy
 
 ## Tryb wyboru
 
-Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku „..." na pasku nawigacyjnym w prawym górnym rogu, a następnie wybierz element menu „Wybrać". Spowoduje to wyświetlenie pól wyboru obok każdego pliku. Wybierz żądane pliki, dotykając ich pól wyboru. Możesz wykonać następujące akcje na wybranych plikach.
+Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku „..." na pasku nawigacyjnym w prawym górnym rogu, a następnie wybierz element menu „Wybierz". Spowoduje to wyświetlenie pól wyboru obok każdego pliku. Wybierz żądane pliki, dotykając ich pól wyboru. Możesz wykonać następujące akcje na wybranych plikach.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Akcje trybu wyboru dla plików lokalnych" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Odtwórz następnie:** Dodaj wybrane pliki lub foldery na górę kolejki odtwarzacza z bieżącą kolejnością sortowania.
+- **Odtwórz jako następny:** Dodaj wybrane pliki lub foldery na górę kolejki odtwarzacza z bieżącą kolejnością sortowania.
 - **Odtwórz później:** Dodaj wybrane pliki lub foldery na dół kolejki odtwarzacza z bieżącą kolejnością sortowania.
-- **Dodaj do biblioteki muzyki:** Uwzględnij wybrane pliki lub foldery w bibliotece muzyki.
-- **Dodaj do listy odtwarzania:** Dodaj wybrane pliki lub foldery do listy odtwarzania.
+- **Dodaj do biblioteki:** Uwzględnij wybrane pliki lub foldery w bibliotece muzyki.
+- **Dodaj do playlisty:** Dodaj wybrane pliki lub foldery do listy odtwarzania.
 - **Kopiuj:** Utwórz kopię wybranego pliku lub folderu.
 - **Prześlij:** Prześlij wybrany plik lub folder na zdalne magazyny.
 - **Przenieś:** Przenieś wybrany plik lub folder do innej lokalizacji na urządzeniu.
@@ -169,10 +169,10 @@ Jeśli chcesz edytować kilka plików, aktywuj tryb wyboru, dotykając przycisku
 Dla każdego pliku lub folderu w aplikacji dostępnych jest kilka akcji, dostępnych przez dotknięcie przycisku „...". Jeśli nie widzisz wszystkich akcji, przewiń w dół, aby je zobaczyć:
 
 - **Odtwórz wszystko:** Zastąp kolejkę odtwarzacza elementami z wybranego folderu.
-- **Odtwórz następnie:** Dodaj plik lub folder na górę kolejki odtwarzacza.
+- **Odtwórz jako następny:** Dodaj plik lub folder na górę kolejki odtwarzacza.
 - **Odtwórz później:** Dodaj plik lub folder na dół kolejki odtwarzacza.
-- **Dodaj do biblioteki muzyki:** Uwzględnij wybrane pliki lub foldery w bibliotece muzyki.
-- **Dodaj do listy odtwarzania:** Dodaj plik lub folder do listy odtwarzania. Jeśli tworzysz listę odtwarzania z folderu, nazwa listy odtwarzania zostanie automatycznie przypisana.
+- **Dodaj do biblioteki:** Uwzględnij wybrane pliki lub foldery w bibliotece muzyki.
+- **Dodaj do playlisty:** Dodaj plik lub folder do listy odtwarzania. Jeśli tworzysz listę odtwarzania z folderu, nazwa listy odtwarzania zostanie automatycznie przypisana.
 - **Dodaj do ulubionych:** Oznacz wybrane pliki lub foldery jako ulubione.
 - **Edytuj tagi audio:** Otwórz wbudowany edytor tagów, aby zmienić tagi audio dla wybranego pliku.
 - **Zmień nazwę:** Zmień nazwę wybranego pliku lub folderu.
@@ -193,7 +193,7 @@ Tryb offline to przydatna funkcja, która pozwala uzyskiwać dostęp do ulubione
 
 Co jest jeszcze wygodniejsze, gdy dodajesz nowe pliki do serwera zdalnego w folderze, który oznaczyłeś do użytku offline, te nowe pliki również zostaną automatycznie pobrane na urządzenie. Zapewnia to dostęp do najnowszej muzyki do słuchania offline.
 
-Jeśli kiedykolwiek chcesz ręcznie zsynchronizować folder offline z usługą w chmurze, oto jak to zrobić: wystarczy dotknąć trzech kropek w prawym górnym rogu aplikacji i wybrać opcję „Synchronizować". Pozwala to na aktualizację kolekcji offline z najnowszymi ścieżkami z usługi w chmurze w dowolnym momencie.
+Jeśli kiedykolwiek chcesz ręcznie zsynchronizować folder offline z usługą w chmurze, oto jak to zrobić: wystarczy dotknąć trzech kropek w prawym górnym rogu aplikacji i wybrać opcję „Synchronizuj". Pozwala to na aktualizację kolekcji offline z najnowszymi ścieżkami z usługi w chmurze w dowolnym momencie.
 
 Dla tych, którzy chcą bardziej dostosować swoje doświadczenie, możesz dostosować ustawienia limitu czasu synchronizacji w ustawieniach aplikacji. W ten sposób masz pełną kontrolę nad tym, kiedy i jak aktualizowana jest kolekcja offline.
 
@@ -209,7 +209,7 @@ Prawie każde zachowanie ekranu Pliki lokalne — od przepustowości sieci do mi
 
 Ekran udostępnia wszystkie opcje pogrupowane w wyraźnie oznaczone sekcje:
 
-### Transfery plików (typ sieci)
+### Typ sieci do transferów plików
 
 Wybierz, jak pobierania i przesyłania mogą korzystać z sieci:
 
@@ -233,22 +233,23 @@ Gdy jest włączone, pobierania kontynuują się nawet po przejściu Evermusic w
 Zdefiniuj domyślne miejsce docelowe pobrań z chmury:
 
 - **Pobrania:** *(domyślne)* Wszystkie pobrane pliki trafiają do folderu **Pliki lokalne → Pobrania**.
-- **Zawsze pytaj:** Evermusic pyta o docelowy folder dla każdego pobierania. Przydatne, jeśli organizujesz bibliotekę według folderów artystów lub gatunków na urządzeniu.
+- **Pytaj za każdym razem:** Evermusic pyta o docelowy folder dla każdego pobierania. Przydatne, jeśli organizujesz bibliotekę według folderów artystów lub gatunków na urządzeniu.
 - **Niestandardowy folder:** Wybierz konkretny folder raz i wszystkie pobierania będą tam trafiać, dopóki nie zmienisz ustawień.
 
 ### Zsynchronizowane foldery offline
 
-Pokazuje wszystkie foldery, które oznaczyłeś jako „Dostępne offline" i pozwala nimi zarządzać. Dotknij folderu, aby ręcznie uruchomić synchronizację, pokazać jego lokalizację lub **Wyłączyć tryb offline**, aby przestać go monitorować i usunąć lokalną kopię. Przeczytaj więcej o trybach offline [tutaj](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Pokazuje wszystkie foldery, które oznaczyłeś opcją „Włącz tryb offline" i pozwala nimi zarządzać. Dotknij folderu, aby ręcznie uruchomić synchronizację, pokazać jego lokalizację lub użyć opcji **Wyłącz tryb offline**, aby przestać go monitorować i usunąć lokalną kopię. Przeczytaj więcej o trybach offline [tutaj](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Interwał czasowy (synchronizacja offline)
+### Interwał synchronizacji folderów offline
 
 Wybiera, jak często aplikacja sprawdza foldery offline pod kątem zmian:
 
 - **Natychmiast:** Foldery offline są synchronizowane za każdym razem, gdy otwierasz aplikację.
-- **15 / 30 / 60 minut:** Okresowe sprawdzanie, gdy aplikacja jest aktywna.
-- **Ręcznie:** Synchronizacja tylko wtedy, gdy dotkniesz akcji **Synchronizować** dla folderu.
+- **Od 15 minut do 1 roku:** Okresowe sprawdzanie, gdy aplikacja jest aktywna.
 
-### Pokaż pełne nazwy plików
+Aby zsynchronizować folder w dowolnym innym momencie, dotknij dla niego akcji **Synchronizuj**.
+
+### Pokazuj wszystkie rozszerzenia nazw plików
 
 Gdy jest włączone, menedżer plików wyświetla pełne nazwy plików wraz z rozszerzeniami (np. `Tytuł Utworu - Artysta.flac`). Wyłącz, aby ukryć rozszerzenia i wyświetlać krótsze, czystsze nazwy. Przydatne przy pracy z mieszanymi formatami audio lub plikami innymi niż audio.
 
@@ -256,24 +257,23 @@ Gdy jest włączone, menedżer plików wyświetla pełne nazwy plików wraz z ro
 
 Przełącza całą aplikację między trybem odczytu i zapisu a trybem tylko do odczytu dla podłączonych kont w chmurze. Gdy włączony jest **tryb tylko do odczytu**, każda destrukcyjna akcja (zmiana nazwy, przenoszenie, usuwanie, przesyłanie, edycja tagów audio) jest ukryta w interfejsie użytkownika dla plików online — świetne zabezpieczenie, jeśli obawiasz się przypadkowej utraty danych w bibliotece rodzinnej lub służbowej. Pliki lokalne pozostają w pełni edytowalne bez względu na to ustawienie.
 
-### Kopiuj pliki przy otwieraniu
+### Podczas otwierania plików zewnętrznych w tej aplikacji
 
 Kontroluje, co się dzieje, gdy otwierasz pliki audio z innej aplikacji (np. przez aplikację Pliki, załączniki poczty, AirDrop lub rozszerzenia udostępniania):
 
-- **Zawsze pytaj:** Evermusic pyta za każdym razem, czy skopiować plik do folderu Dokumenty aplikacji, czy otworzyć go w miejscu.
-- **Zawsze kopiuj:** Pliki są importowane do sekcji Pliki lokalne → Pobrania, stając się trwałymi lokalnymi kopiami.
-- **Otwórz w miejscu:** Pliki pozostają w oryginalnej lokalizacji, a Evermusic uzyskuje do nich dostęp przez odwołanie. Link znika, jeśli źródło zostanie usunięte.
+- **Zawsze kopiuj pliki przy otwieraniu:** Pliki są importowane do sekcji Pliki lokalne → Pobrania, stając się trwałymi lokalnymi kopiami.
+- **Nie kopiuj plików podczas otwierania:** Pliki pozostają w oryginalnej lokalizacji, a Evermusic uzyskuje do nich dostęp przez odwołanie. Link znika, jeśli źródło zostanie usunięte.
 
 ### Miniatury plików
 
 Zarządza buforowanymi miniaturami (okładki albumów, fale dźwiękowe, podglądy obrazów) wyświetlanymi obok plików:
 
 - **Załaduj miniatury dla plików online:** Przełącz, czy miniatury są pobierane dla plików w chmurze. Wyłącz, aby zmniejszyć zużycie danych przy wolnych połączeniach.
-- **Typ sieci (miniatury):** Ogranicz ładowanie miniatur do Wi-Fi lub zezwól na dane komórkowe.
+- **Typ sieci dla miniatur plików:** Ogranicz ładowanie miniatur do Wi-Fi lub zezwól na dane komórkowe.
 - **Pokaż w folderze:** Pokaż folder pamięci podręcznej miniatur, aby sprawdzić, co jest przechowywane.
-- **Usuń wszystkie:** Wyczyść wszystkie buforowane miniatury, aby odzyskać miejsce na dysku. Aplikacja będzie regenerować miniatury po ponownym otwarciu folderów.
+- **Usuń wszystko:** Wyczyść wszystkie buforowane miniatury, aby odzyskać miejsce na dysku. Aplikacja będzie regenerować miniatury po ponownym otwarciu folderów.
 
-### Usuń pliki tymczasowe
+### Pliki tymczasowe
 
 Opróżnia folder pamięci podręcznej aplikacji (bufory audio, częściowo ukończone pobierania, podglądy obrazów, zdekodowane okładki albumów). Przycisk pokazuje aktualny rozmiar pamięci podręcznej, dzięki czemu wiesz, ile odzyskasz. Bezpieczne do uruchomienia w dowolnym momencie — Evermusic regeneruje to, czego potrzebuje przy następnym odtwarzaniu.
 
@@ -282,5 +282,5 @@ Opróżnia folder pamięci podręcznej aplikacji (bufory audio, częściowo uko�
 Otwierając **Ustawienia** aplikacji i przechodząc do **Personalizacja**, możesz skonfigurować styl ekranu Pliki lokalne.  
 Dostępne opcje to:
 
-- **Zwykłe menu:** Wyświetla foldery znajdujące się w katalogu Dokumenty aplikacji.
-- **Pogrupowane menu:** Wyświetla zawartość ekranu pogrupowaną według kategorii.
+- **Proste menu:** Wyświetla foldery znajdujące się w katalogu Dokumenty aplikacji.
+- **Menu grupowane:** Wyświetla zawartość ekranu pogrupowaną według kategorii.

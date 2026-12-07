@@ -44,21 +44,21 @@ Nei. Everdisk trenger ingen konto og ingen internettforbindelse. Den fungerer he
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan begynner jeg å dele?" closed="true" %}}
-Åpne **Deling**-fanen, trykk **Hva som skal deles** og velg filene, bildene og/eller musikken din, og trykk så på den store **Start**-knappen. **Slik kobler du til**-delen viser deretter de nøyaktige adressene andre enheter bruker for å koble seg til. Trykk **Stopp** for å ta alt av nett igjen.
+Åpne **Deling**-fanen, trykk **Hva du skal dele** og velg filene, bildene og/eller musikken din, og trykk så på den store **Start**-knappen. **Slik kobler du til**-delen viser deretter de nøyaktige adressene andre enheter bruker for å koble seg til. Trykk **Stopp** for å ta alt av nett igjen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hva kan jeg dele?" closed="true" %}}
 Tre typer innhold, i hvilken som helst kombinasjon:<br><br>
 
 - **Filer og mapper** - appens Dokumenter-mappe (delt som standard), pluss alle mapper eller enkeltfiler du legger til med **Legg til mappe** og **Legg til fil**.<br>
-- **Bilder og videoer** - hele bildebiblioteket ditt med **Tillat tilgang til hele bildebiblioteket**, eller bare utvalgte elementer med **Legg til bilder**.<br>
-- **Musikk** - hele musikkbiblioteket ditt med **Tillat tilgang til hele musikkbiblioteket**, eller utvalgte sanger med **Legg til spor**.<br><br>
+- **Bilder og videoer** - hele bildebiblioteket ditt med **Gi tilgang til hele bildebiblioteket**, eller bare utvalgte elementer med **Legg til bilder**.<br>
+- **Musikk** - hele musikkbiblioteket ditt med **Gi tilgang til hele musikkbiblioteket**, eller utvalgte sanger med **Legg til spor**.<br><br>
 
 Du må velge minst én ting før delingen kan starte. Beskyttede (DRM) og kun-sky-spor kan ikke deles.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan deler jeg bilder med datamaskinen min?" closed="true" %}}
-1. På **Deling**-skjermen åpner du **Hva som skal deles → Bilder og videoer** og slår på **Tillat tilgang til hele bildebiblioteket** (eller legger til bestemte bilder).<br>
+1. På **Deling**-skjermen åpner du **Hva du skal dele → Bilder og videoer** og slår på **Gi tilgang til hele bildebiblioteket** (eller legger til bestemte bilder).<br>
 2. Trykk **Start**.<br>
 3. På datamaskinen kan du enten åpne **Nettleser**-adressen i hvilken som helst nettleser og laste ned, eller koble til **Datamaskin (WebDAV)**-adressen fra Finder (Mac) eller Filutforsker (Windows) og dra bildene over.<br><br>
 
@@ -66,7 +66,7 @@ Tips: hold bildenes **Format** på **Original** for den raskeste overføringen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser jeg videoene eller bildene mine på en TV?" closed="true" %}}
-1. I **Innstillinger → Deling → Tilkoblinger**, sørg for at **TV og Media Center (DLNA)** er på.<br>
+1. I **Innstillinger → Deling → Tilkoblinger**, sørg for at **TV og mediesenter (DLNA)** er på.<br>
 2. Trykk **Start**.<br>
 3. På TV-en åpner du den innebygde mediespilleren eller medieserver-appen og velger enheten din etter navn fra listen over medieservere.<br>
 4. Bla i og spill av. Forhåndsvisningsbilder dukker opp automatisk.<br><br>
@@ -75,11 +75,11 @@ Hvis en eldre TV ikke vil spille av en video, senk kvaliteten i **Innstillinger 
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan lytter jeg til musikken min?" closed="true" %}}
-Slå på **Tillat tilgang til hele musikkbiblioteket** (eller legg til spor) under **Hva som skal deles**, og trykk så **Start**. Da kan du spille musikken din fra en annen enhets nettleser (det finnes en innebygd spiller med kø, tilfeldig rekkefølge og gjentakelse), fra en DLNA-TV, eller i Everdisk selv med **Dokumenter → Musikk**-modusen. Musikk deles alltid i original kvalitet.
+Slå på **Gi tilgang til hele musikkbiblioteket** (eller legg til spor) under **Hva du skal dele**, og trykk så **Start**. Da kan du spille musikken din fra en annen enhets nettleser (det finnes en innebygd spiller med kø, tilfeldig rekkefølge og gjentakelse), fra en DLNA-TV, eller i Everdisk selv med **Dokumenter → Musikk**-modusen. Musikk deles alltid i original kvalitet.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser jeg filmer inne i Everdisk?" closed="true" %}}
-Trykk på en hvilken som helst video - i Dokumenter, en tilkoblet mappe, eller en server i Enheter-fanen - og den spilles av i **fullskjerm** med den innebygde systemspilleren, med standardkontroller inkludert **AirPlay**, **Picture in Picture** og **avspillingshastighet**. Lyd spilles av i en **minispiller** som blir værende nederst i appen med kø, tilfeldig rekkefølge og gjentakelse.
+Trykk på en hvilken som helst video - i Dokumenter, en tilkoblet mappe, eller en server i Enheter-fanen - og den spilles av i **fullskjerm** med den innebygde systemspilleren, med standardkontroller inkludert **AirPlay**, **Bilde-i-bilde** og **avspillingshastighet**. Lyd spilles av i en **minispiller** som blir værende nederst i appen med kø, tilfeldig rekkefølge og gjentakelse.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan åpner jeg filene mine i en nettleser?" closed="true" %}}
@@ -87,7 +87,7 @@ Trykk på en hvilken som helst video - i Dokumenter, en tilkoblet mappe, eller e
 2. Trykk **Start** og kopier **Nettleser**-adressen (eller vis QR-koden dens).<br>
 3. På den andre enheten åpner du hvilken som helst nettleser og taster inn den adressen.<br><br>
 
-Den andre personen kan bla i et rutenett eller en liste, se bilder i et fullskjermsgalleri, spille musikk, og laste ned filer - inkludert å laste ned en hel mappe som én **Archive.zip**. Hvis du har slått på **Redigering av filer**, kan de også laste opp filer tilbake til deg. Ingenting trenger å installeres på deres side.
+Den andre personen kan bla i et rutenett eller en liste, se bilder i et fullskjermsgalleri, spille musikk, og laste ned filer - inkludert å laste ned en hel mappe som én **Archive.zip**. Hvis du har slått på **Filredigering**, kan de også laste opp filer tilbake til deg. Ingenting trenger å installeres på deres side.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan bruker jeg enheten min som en nettverksdisk i Finder?" closed="true" %}}
@@ -96,7 +96,7 @@ Den andre personen kan bla i et rutenett eller en liste, se bilder i et fullskje
 3. Tast inn **Datamaskin (WebDAV)**-adressen som vises i Everdisk og klikk **Koble til**.<br>
 4. Tast inn brukernavn og passord hvis du har satt opp et; ellers kobler du til som gjest.<br><br>
 
-Enheten din monteres som hvilken som helst nettverksdisk. Med **Redigering av filer** på kan du dra filer begge veier; med den av er disken skrivebeskyttet.
+Enheten din monteres som hvilken som helst nettverksdisk. Med **Filredigering** på kan du dra filer begge veier; med den av er disken skrivebeskyttet.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kobler jeg til fra Windows eller Linux?" closed="true" %}}
@@ -117,7 +117,7 @@ Tast inn brukernavn og passord hvis du har satt opp et.
 &nbsp;&nbsp;- **Linux:** i filbehandleren velger du **Koble til tjener** og taster inn adressen.<br>
 4. Tast inn brukernavn og passord hvis du har satt opp et, ellers kobler du til som gjest.<br><br>
 
-Den delte mappen heter **Share**. Med **Redigering av filer** på kan du kopiere filer begge veier; med den av er disken skrivebeskyttet.
+Den delte mappen heter **Share**. Med **Filredigering** på kan du kopiere filer begge veier; med den av er disken skrivebeskyttet.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg kryptere SMB-tilkoblingen min?" closed="true" %}}
@@ -150,7 +150,7 @@ iPhone eller iPad er serveren, og iOS lar ikke apper holde en nettverksserver i 
 {{% ls-details title="Hva er forskjellen på de fem serverne (DLNA, HTTP, WebDAV, SMB, FTP)?" closed="true" %}}
 De deler alle det samme innholdet, men passer for ulike enheter:<br><br>
 
-- **TV og Media Center (DLNA)** - for smart-TV-er og mediespillere.<br>
+- **TV og mediesenter (DLNA)** - for smart-TV-er og mediespillere.<br>
 - **Nettleser (HTTP)** - for hvilken som helst nettleser, uten installasjon.<br>
 - **Datamaskin (WebDAV)** - gjør enheten din om til en nettverksdisk i Finder/Windows/Linux.<br>
 - **Datamaskin (avansert)** (SMB) - en nettverksdisk for Mac, Windows og Linux; på en Mac dukker den opp helt av seg selv i Finder-sidefeltet, eller du kobler til manuelt med en `smb://`-adresse. Det er den eneste tilkoblingen du kan kryptere (SMB3, AES).<br>
@@ -160,21 +160,21 @@ Du kan slå hvilken som helst av dem på eller av i **Innstillinger → Deling �
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan passordbeskytter jeg filene mine?" closed="true" %}}
-Gå til **Innstillinger → Deling → Tilgang** og sett opp et **Brukernavn** og et **Passord**. Nettleser-, Datamaskin-, Datamaskin (avansert)- og Andre apper-tilkoblingene vil da spørre etter de detaljene. La begge stå tomme for åpen tilgang.<br><br>
+Gå til **Innstillinger → Deling → Tilgang** og sett opp en **Innlogging** og et **Passord**. Nettleser-, Datamaskin-, Datamaskin (avansert)- og Andre apper-tilkoblingene vil da spørre etter de detaljene. La begge stå tomme for åpen tilgang.<br><br>
 
 Merk: **DLNA**-tilkoblingen (TV) kan ikke passordbeskyttes, så den er åpen for alle på samme Wi-Fi mens den er på. Slå den av hvis du bare vil ha beskyttede tilkoblinger.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg hindre folk i å endre filene mine?" closed="true" %}}
-Ja. **Redigering av filer**-bryteren i **Innstillinger → Deling → Tilgang** styrer dette. Med den **på** (standard) kan tilkoblede enheter laste opp, gi nytt navn og slette. Slå den **av** for å gjøre de delte filene dine **skrivebeskyttet** - andre kan se og laste ned, men ikke endre noe.
+Ja. **Filredigering**-bryteren i **Innstillinger → Deling → Tilgang** styrer dette. Med den **på** (standard) kan tilkoblede enheter laste opp, gi nytt navn og slette. Slå den **av** for å gjøre de delte filene dine **skrivebeskyttet** - andre kan se og laste ned, men ikke endre noe.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan blokkerer jeg en enhet jeg ikke kjenner igjen?" closed="true" %}}
-På **Deling**-skjermen finner du enheten under **Hvem er tilkoblet**, trykker på Flere handlinger-knappen dens, og velger **Blokker denne enheten**. Administrer blokkerte enheter i **Innstillinger → Deling → Tilgang → Blokkerte enheter**, der du kan oppheve blokkeringen av én eller **Opphev blokkering av alle**.
+På **Deling**-skjermen finner du enheten under **Hvem er tilkoblet**, trykker på Flere handlinger-knappen dens, og velger **Blokker denne enheten**. Administrer blokkerte enheter i **Innstillinger → Deling → Tilgang → Blokkerte enheter**, der du kan oppheve blokkeringen av én eller **Opphev blokkering for alle enheter**.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvis noen sletter en delt fil, er den borte for alltid?" closed="true" %}}
-Ikke som standard. Slettede filer havner i en gjenopprettbar papirkurv, så du kan få dem tilbake. Hvis du foretrekker umiddelbar sletting uten gjenoppretting, slå på **Slett filer permanent** i **Innstillinger → Filbehandler → Sletting av filer**.
+Ikke som standard. Slettede filer havner i en gjenopprettbar papirkurv, så du kan få dem tilbake. Hvis du foretrekker umiddelbar sletting uten gjenoppretting, slå på **Slett filer permanent** i **Innstillinger → Filbehandling → Sletter filer**.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Everdisk privat og trygt?" closed="true" %}}
@@ -235,7 +235,7 @@ PDF-verktøy er inkludert gratis. Hvis en PDF er passordbeskyttet, spør Everdis
 Åpne PDFens **•••**-meny → **PDF-verktøy** → **Komprimer**. Everdisk viser gjeldende filstørrelse og en estimert størrelse for hvert alternativ:<br><br>
 
 - **Standard** holder teksten valgbar og komprimerer bare bildene på nytt.<br>
-- **Høy**, **Medium**, **Liten** og **Minst** gjengir sidene på nytt som bilder i lavere oppløsning - best for skanninger og bilder, men teksten er ikke lenger valgbar.<br><br>
+- **Høy**, **Middels**, **Liten** og **Minst** gjengir sidene på nytt som bilder i lavere oppløsning - best for skanninger og bilder, men teksten er ikke lenger valgbar.<br><br>
 
 Trykk på alternativet du vil ha, så lagrer Everdisk den mindre PDF-en.
 {{% /ls-details %}}
@@ -257,11 +257,11 @@ Hvis du vil gjøre disse markeringene permanente så de ikke kan redigeres sener
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg koble til en mappe som er et annet sted på enheten min?" closed="true" %}}
-Ja. I **Dokumenter**-fanen åpner du •••-menyen og velger **Koble til mappe**, og velger så en hvilken som helst mappe på enheten din. Den dukker opp øverst med en **Tilkoblet**-merking og kan deles over nettverket som en hvilken som helst annen mappe. Bruk **Koble fra** i Info-skjermen dens for å frakoble den - mappen og filene blir værende på enheten din.
+Ja. I **Dokumenter**-fanen åpner du •••-menyen og velger **Koble til mappe**, og velger så en hvilken som helst mappe på enheten din. Den dukker opp øverst med en **Tilkoblet**-merking og kan deles over nettverket som en hvilken som helst annen mappe. Bruk **Koble fra mappe** i menyen for flere handlinger (•••) for å frakoble den - mappen og filene blir værende på enheten din.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan folk laste opp filer tilbake til enheten min?" closed="true" %}}
-Ja, når **Redigering av filer** er på. I en nettleser får de et **Last opp**-panel; på en WebDAV- eller FTP-tilkobling kan de kopiere filer over til enheten din. Slå **Redigering av filer** av (i Innstillinger → Deling → Tilgang) for å gjøre delingen skrivebeskyttet.
+Ja, når **Filredigering** er på. I en nettleser får de et **Last opp**-panel; på en WebDAV- eller FTP-tilkobling kan de kopiere filer over til enheten din. Slå **Filredigering** av (i Innstillinger → Deling → Tilgang) for å gjøre delingen skrivebeskyttet.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor overføres et bilde eller en video sakte?" closed="true" %}}
@@ -288,7 +288,7 @@ Standardverdiene er **HTTP 80**, **WebDAV 8080**, **SMB 4455** og **FTP 2121** (
 {{% ls-details title="Er Everdisk gratis, og hva gir Premium i tillegg?" closed="true" %}}
 Everdisk er gratis å laste ned. Du kan kjøre alle fem serverne, beskytte tilgangen med et passord, dele hele bilde- og musikkbiblioteket ditt, bruke filbehandleren, skanne til PDF, og koble til andre servere. Gratisversjonen deler opptil **5 mapper** og lagrer opptil **10 servertilkoblinger**.<br><br>
 
-Et engangskjøp av **Premium Livstid** (ikke et abonnement) gir i tillegg: **Ubegrenset antall mapper**, **Ubegrenset antall tilkoblinger**, **Konvertering av bilder og video** (annen kvalitet enn Original), **SMB-kryptering** (SMB3/AES), **Egendefinerte porter**, **Automatisk start av deling**, og **Tilpasning av enheten**.
+Et engangskjøp av **Premium Livstid** (ikke et abonnement) gir i tillegg: **Ubegrenset antall mapper**, **Ubegrensede tilkoblinger**, **Konvertering av bilder og video** (annen kvalitet enn Original), **Avansert serverkonfigurasjon** (egendefinerte porter og SMB3/AES-kryptering), **Start deling automatisk**, og **Tilpasning av enhet**.
 {{% /ls-details %}}
 
 {{% ls-details title="Er Premium et abonnement? Fungerer det på de andre enhetene mine?" closed="true" %}}

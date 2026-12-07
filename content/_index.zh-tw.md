@@ -40,7 +40,7 @@ headless: false
 
   {{< ls-glass-feature-card
     title="為你打造，因你改進。"
-    subtitle=`我們閱讀所有評論，並利用您的回饋來改進每次更新。`
+    subtitle=`我們閱讀所有評論，並利用你的回饋來改進每次更新。`
     icon="code"
     style="background: radial-gradient(circle at 50% 80%, rgba(99,102,241,0.15), transparent);"
   >}}
@@ -54,7 +54,7 @@ headless: false
 
   {{< ls-glass-feature-card
     title="隱私。無障礙。簡潔。"
-    subtitle=`易於使用，完全無障礙，並在設計中充分考慮您的隱私。`
+    subtitle=`易於使用，完全無障礙，並在設計中充分考慮你的隱私。`
     icon="shield-check"
     style="background: radial-gradient(circle at 50% 80%, rgba(16,185,129,0.15), transparent);"
   >}}
@@ -118,7 +118,7 @@ headless: false
 {{< ls-hero-paragraph >}}
 加入獲取 Everappz 團隊最新消息和獨家優惠的用戶行列。  
 別忘了在社群媒體上關注我們，獲取應用程式的最新消息和更新。  
-訂閱即表示您同意我們的[隱私權政策](/legal/privacy-policy)並接受[條款與條件](/legal/terms-and-conditions/)。
+訂閱即表示你同意我們的[隱私權政策](/legal/privacy-policy)並接受[條款與條件](/legal/terms-and-conditions/)。
 {{< /ls-hero-paragraph >}}
 
 </div>

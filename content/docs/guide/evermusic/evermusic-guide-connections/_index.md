@@ -26,7 +26,7 @@ The screen is divided into clearly labeled sections so it scales from a single i
 ## Connect to cloud storage
 
 - Open the Connections tab.
-- Select Connect to cloud storage from the menu.
+- Select Connect a cloud storage from the menu.
 - Choose a cloud storage service from the list.
 - Sign in on the provider's official authorization page (Evermusic never sees your password).
 - Tap Done.
@@ -82,7 +82,7 @@ You can also connect your computer, personal NAS, or other network devices using
 
 ## Connect to computer using SMB
 
-- Tap "Connect to cloud storage" → SMB.
+- Tap "Connect a cloud storage" → SMB.
 - Enter the computer IP address and shared folder name in the URL field using the format smb://computer-ip-address/shared-folder-name
 - Choose protocol version: Auto, SMB1, SMB2
 - Enter login and password (if required)
@@ -135,7 +135,7 @@ Here's a step-by-step guide on how to use Wi-Fi Drive.
 ## Enable Wi-Fi Drive
 
 - Open the application and go to the "Connections" tab.
-- Select "Connect via Wi-Fi" to access the Wi-Fi Drive main screen.
+- Select "Connect using Wi-Fi" to access the Wi-Fi Drive main screen.
 - Tap "Start Wi-Fi Drive" to enable Wi-Fi Drive.
 
 ## Access Wi-Fi Drive on Your Computer
@@ -170,7 +170,7 @@ Detailed instructions about how to use iTunes file sharing available [here](/doc
 
 ## Connect a USB flashcard
 
-If you have an SD card, you can connect it using a lightning card reader. The app currently supports Apple Certified card readers and iXpand Flash Drives. If you have iXpand Flash Drive - insert it into the lightning port and open the application. You'll see an 'External device connected' message and device information. Simply tap on the flash drive icon to access the music folder and tap on any audio file to start playing. We have detailed instructions about how to connect a USB flashcard to the iPhone and listen to music or manage files located on it which is available [here](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+If you have an SD card, you can connect it using a lightning card reader. The app currently supports Apple Certified card readers and iXpand Flash Drives. If you have iXpand Flash Drive - insert it into the lightning port and open the application. You'll see a 'Device connected' message and device information. Simply tap on the flash drive icon to access the music folder and tap on any audio file to start playing. We have detailed instructions about how to connect a USB flashcard to the iPhone and listen to music or manage files located on it which is available [here](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## File Manager
 
@@ -261,7 +261,7 @@ For each folder in your cloud storage, you have various actions available. To ac
 ## Quick Access
 
 The Quick Access section is located at the top of the screen. It gives you fast access to your favorite and recently opened files from connected cloud services.
-Whenever you open a file or folder from the cloud, it’s added to the "Recently Opened" list. To clear this list, open "Recents," tap the "More Actions" button, and choose "Delete List." You can also mark deeply nested folders as Favorites to access them quickly without digging through the directory structure.
+Whenever you open a file or folder from the cloud, it’s added to the "Recents" list. To clear this list, open "Recents," tap the "More Actions" button, and choose "Delete List." You can also mark deeply nested folders as Favorites to access them quickly without digging through the directory structure.
 
 ## Other Services
 

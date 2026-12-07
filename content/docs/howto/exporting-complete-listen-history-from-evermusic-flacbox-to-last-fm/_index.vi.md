@@ -20,11 +20,11 @@ Scrobbling là cách đơn giản để tự động lưu các thông tin cơ b�
 
 Bạn có thể tải lịch sử nghe nhạc lên [Last.fm](http://Last.fm) từ ứng dụng Evermusic và Flacbox bằng công cụ miễn phí, và chúng tôi sẽ hướng dẫn bạn cách thực hiện.
 
-Mở phần 'Thư viện nhạc' của ứng dụng và cuộn đến phần 'Truy cập nhanh'. Nhấn vào mục menu 'Gần đây'.
+Mở phần 'Thư viện' của ứng dụng và cuộn đến phần 'Truy cập nhanh'. Nhấn vào mục menu 'Gần đây'.
 
 ![màn hình thư viện nhạc](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Trên màn hình 'Gần đây', nhấn nút 'Thêm' ở góc trên bên phải để kích hoạt menu 'Thêm hành động'. Nhấn vào mục menu 'Xuất danh sách bài hát'.
+Trên màn hình 'Gần đây', nhấn nút 'Thêm' ở góc trên bên phải để kích hoạt menu 'Thêm hành động'. Nhấn vào mục menu 'Xuất danh sách'.
 
 ![màn hình gần đây](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

@@ -44,7 +44,7 @@ Jos äänikirjasi on tallennettu pilvipalveluun kuten iCloud Drive, Google Drive
 
 Kun Evermusic on käynnissä, on aika aloittaa äänikirjojen kuuntelu:
 
-1. Napauta "Musiikkikirjasto"- tai "Paikalliset tiedostot" -välilehteä Evermusicissa.
+1. Napauta "Kirjasto"- tai "Paikalliset tiedostot" -välilehteä Evermusicissa.
 2. Siirry kansioon tai sijaintiin, johon äänikirjasi on tallennettu.
 3. Selaa äänikirjatiedostojasi ja valitse se, jota haluat alkaa kuunnella.
 
@@ -58,7 +58,7 @@ Evermusic tarjoaa intuitiiviset toiston hallintapainikkeet äänikirjoillesi:
 
 **Hyppää eteenpäin/taaksepäin:** Käytä hyppäyspainikkeita siirtyäksesi eteenpäin tai taaksepäin äänikirjassa.
 
-**Ajanohituspainikkeet:** Voit myös aktivoida ajanohituspainikkeet menemällä kohtaan Asetukset > Äänisoitin > Personointi > Painikkeet päänäytöllä > Ajanohitus. Määritä ajanohitusväli kohdassa Asetukset > Äänisoitin > Personointi > Ajanohituspainikkeet > Aikaväli. Ottaaksesi ajanohituspainikkeen käyttöön lukitusnäytöllä, mene kohtaan Asetukset > Äänisoitin > Personointi > Painikkeet lukitusnäytöllä > Ajanohitus.
+**Ajanohituspainikkeet:** Voit myös aktivoida ajanohituspainikkeet menemällä kohtaan Asetukset > Äänisoitin > Personointi > Toiminnot päänäytössä > Siirry taaksepäin / Siirry eteenpäin. Määritä ajanohitusväli kohdassa Asetukset > Äänisoitin > Personointi > Siirry taaksepäin / Siirry eteenpäin > Aikaväli. Ottaaksesi ajanohituspainikkeen käyttöön lukitusnäytöllä, mene kohtaan Asetukset > Äänisoitin > Personointi > Toiston säätimet lukitusnäytöllä > Siirry taaksepäin / Siirry eteenpäin.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="toistonopeuden näkymä" caption="Säädä toistonopeutta Evermusicissa" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic antaa sinun hallita toistonopeutta, jotta voit kuunnella haluamallasi 
 
 ## Vaihe 6: Säädä toiston hallintaa
 
-Evermusic antaa sinun mukauttaa toiston hallintaa sovelluksen asetuksissa. Asetukset > Äänisoitin > Personointi > Painikkeet päänäytöllä ja Asetukset > Äänisoitin > Personointi > Painikkeet lukitusnäytöllä
+Evermusic antaa sinun mukauttaa toiston hallintaa sovelluksen asetuksissa. Asetukset > Äänisoitin > Personointi > Toiminnot päänäytössä ja Asetukset > Äänisoitin > Personointi > Toiston säätimet lukitusnäytöllä
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="äänisoittimen personointinäkymä" caption="Mukauta toiston hallintapainikkeita" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic tarjoaa myös kätevän "Jatka toistoa" -ominaisuuden, joka tallentaa 
 Näin teet sen:
 
 1. Avaa Evermusic ja siirry asetuksiin menemällä kohtaan "Äänisoitin" > "Yleinen".
-2. Etsi vaihtoehdot "Tallenna toiston sijainti" ja "Tallenna äänisoittimen tila".
+2. Etsi vaihtoehdot "Tallenna toistopaikka" ja "Tallenna toistojono".
 
-**Tallenna toiston sijainti:** Tämä vaihtoehto tallentaa yksittäisten tiedostojen toistoedistymisen ja näyttää sen päänäytöllä.
+**Tallenna toistopaikka:** Tämä vaihtoehto tallentaa yksittäisten tiedostojen toistoedistymisen ja näyttää sen päänäytöllä.
 
-**Tallenna äänisoittimen tila:** Tämä vaihtoehto tallentaa ja palauttaa soittimen tilan kansioille, soittolistoille, albumeille, artisteille, genreille ja säveltäjille.
+**Tallenna toistojono:** Tämä vaihtoehto tallentaa toistojonosi ennen sovelluksen sulkemista, jotta voit myöhemmin palauttaa viimeksi tallennetun jonon napauttamalla toistopainiketta.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="äänisoittimen asetusnäkymä" caption="Asetukset toiston jatkamiseen" width="400" >}}
 
@@ -121,7 +121,7 @@ Palauttaaksesi äänikirjan toistoedistymisen, napauta yksinkertaisesti "Jatka t
 Lisämukavuutta ja järjestystä varten harkitse soittolistojen luomista Evermusicissa äänikirjoillesi. Voit ryhmitellä äänikirjasi genren, kirjailijan tai sarjan mukaan. Näin teet sen:
 
 1. Napauta "Soittolistat"-välilehteä Evermusicissa.
-2. Valitse "Luo soittolista" ja anna sille nimi (esim. "Dekkarit-äänikirjat").
+2. Napauta plus (+) -painiketta, valitse "Uusi soittolista" ja anna sille nimi (esim. "Dekkarit-äänikirjat").
 3. Lisää haluamasi äänikirjatiedostot soittolistaan.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="soittolistan tietonäkymä" caption="Äänikirjasoittolistat helppoon järjestämiseen" width="400" >}}
@@ -164,7 +164,7 @@ Kyllä. Evermusic tallentaa äänikirjanmerkit tiedoston metatietoihin, joten ne
 {{% /ls-details %}}
 
 {{% ls-details title="Muistaako Evermusic, mihin lopetin kuuntelun?" closed="true" %}}
-Kyllä. Ota käyttöön "Tallenna toiston sijainti" ja "Tallenna äänisoittimen tila" kohdassa Asetukset > Äänisoitin > Yleinen. Sovellus tallentaa ja palauttaa tarkan sijaintisi istuntojen välillä.
+Kyllä. Ota käyttöön "Tallenna toistopaikka" ja "Tallenna toistojono" kohdassa Asetukset > Äänisoitin > Yleinen. Sovellus tallentaa ja palauttaa tarkan sijaintisi istuntojen välillä.
 {{% /ls-details %}}
 
 {{% ls-details title="Voinko säätää äänikirjan toistonopeutta?" closed="true" %}}

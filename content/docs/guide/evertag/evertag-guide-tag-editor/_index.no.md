@@ -12,7 +12,7 @@ readingTime: 5
 ---
 
 
-**Tag-editoren** er hovedskjermen i Evertag-appen der du kan se og redigere lydfilmetadata. Åpne dette skjermbildet ved å trykke på en fil fra **Lokale filer**-seksjonen eller fra en tilkoblet **skylagring**-konto.
+**Tag-editoren** er hovedskjermen i Evertag-appen der du kan se og redigere lydfilmetadata. På iPhone er det fanen **Redigerer**. Åpne dette skjermbildet ved å trykke på en fil fra **Filer**-fanen eller fra en tilkoblet **skylagring**-konto.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Tag-editor-skjerm" image="/docs/guide/evertag/img/tag-editor.webp" >}}
@@ -25,7 +25,7 @@ Evertag tilbyr to redigeringsmodi:
 - **Enkeltfilmodus**  
   - Naviger mellom filer ved å sveipe til venstre eller høyre på kunstverkkarusellen.  
 
-- **Batchmodus**  
+- **Batch-modus**  
   - Rediger flere filer på en gang og bruk felles metadata.  
   - For å aktivere, blar du ned og trykker **Rediger filer samtidig**.
 
@@ -47,7 +47,7 @@ Du kan starte batchredigering på to måter:
 
 1. **Fra filbehandleren**  
    - Trykk på **Flere handlinger** (•••) øverst til høyre.  
-   - Trykk på **Velge**, velg flere filer, og trykk deretter **Redigere lydtagger**.
+   - Trykk på **Velg**, velg flere filer, og trykk deretter **Rediger lydtagger**.
 
 2. **Fra tag-editoren**  
    - Åpne en fil, bla ned og trykk **Rediger filer samtidig** for å laste alle filer fra samme mappe.
@@ -145,7 +145,7 @@ Ekstra redigeringsalternativer er tilgjengelige via verktøylinjen under kunstve
 Denne handlingen aktiverer den smarte tagsøkmotoren, som finner og fyller inn fullstendige metadata for lydfilen din basert på den eksisterende informasjonen.  
 Appen bruker MusicBrainz-databasen — en av de mest omfattende tagdatabasene — med over **50 millioner** spor.
 
-### Søk albumomslag
+### Søk etter albumomslag
 
 Bruk metadata til å søke på nettet etter riktig albumkunstverk.  
 
@@ -159,19 +159,19 @@ Lagre bildet til **Bilder** ved hjelp av systemkontekstmenyen når du finner det
   {{< ls-card title="" subtitle="Legg til bilde i bilder" image="/docs/guide/evertag/img/add-image-to-photos.webp" >}}
 {{< /cards >}}
 
-Gå deretter tilbake til tag-editoren, trykk på kameraikonet, gå til **Fotobiblioteket** og velg det lagrede bildet. Appen setter det som omslag for lydfilen din.
+Gå deretter tilbake til tag-editoren, trykk på kameraikonet, gå til **Bilder-bibliotek** og velg det lagrede bildet. Appen setter det som omslag for lydfilen din.
 
 Du kan justere hvordan omslags bilder skaleres i app-innstillingene.
 
 ### Lagre albumkunstverk
 
-Denne handlingen lagrer det gjeldende albumkunstverket i **Dokumenter**-mappen, slik at du kan gjenbruke det senere.
+Denne handlingen lagrer det gjeldende albumkunstverket som en bildefil i en mappe du velger, slik at du kan gjenbruke det senere.
 
 ### Normaliser koding
 
 Denne handlingen normaliserer tekstkodingen til alle tagger i lydfilens metadata. Det er spesielt nyttig hvis du bytter fra en Windows-PC, der filer kan bruke forskjellige kodinger som vises som uleselige eller forvanskede tegn på en Mac.
 
-### Manuelt tag-søk
+### Manuelt søk etter lydtagger
 
 Søk etter albummetadata manuelt ved hjelp av MusicBrainz-databasen.  
 
@@ -201,7 +201,7 @@ Fjern alle metadatafelt for en fil. Nyttig når du starter fra bunnen av. Trykk 
 
 ## Tag-editor-innstillinger
 
-Naviger til **Innstillinger → Lyd-tag-editor** for å tilpasse oppførselen.
+Naviger til **Innstillinger → Lydtaggredigerer** for å tilpasse oppførselen.
 
 ### Skalering av albumomslag
 
@@ -210,9 +210,9 @@ Velg hvordan albumomslag skal skaleres når de lagres i lydfiler. Du kan deaktiv
 ### Alternativer for tagging
 
 - **ID3v2.4** — Når aktivert, lagrer appen tagger i ID3v2.4-format når mulig. Deaktiver for å falle tilbake til det mer bredt støttede ID3v2.3 hvis lyd-taggene dine ikke vises riktig på eldre spillere eller enheter.
-- **Duplikate tagger** — Når aktivert, dupliseres vanlige metadatafelt i begge tag-seksjonene i filen. Dette forbedrer kompatibiliteten med eldre lydspillere, men er i de fleste tilfeller ikke nødvendig.
+- **Dupliser tagger** — Når aktivert, dupliseres vanlige metadatafelt i begge tag-seksjonene i filen. Dette forbedrer kompatibiliteten med eldre lydspillere, men er i de fleste tilfeller ikke nødvendig.
 
-### Alternativer for oppdatering av skyfil-metadata
+### Oppdater nettbaserte filer
 
 Du kan kontrollere hvordan appen oppdaterer metadata for lydfiler lagret i skytjenester:
 

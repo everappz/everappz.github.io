@@ -13,9 +13,9 @@ readingTime: 6
 ---
 
 
-Odjeljak Lokalne datoteke služi kao središte za upravljanje datotekama smještenima u mapi "Documents" aplikacije, kao i datotekama povezanima s vašim uređajem koje su dostupne bez interneta.
+Odjeljak Lokalne datoteke služi kao središte za upravljanje datotekama smještenima u mapi "Dokumenti" aplikacije, kao i datotekama povezanima s vašim uređajem koje su dostupne bez interneta.
 
-Ovaj ugrađeni upravitelj datoteka vam omogućuje uređivanje datoteka i pruža razne načine uvoza audio datoteka u aplikaciju. Datoteke koje ste nedavno otvorili automatski se pojavljuju na kartici **Nedavne**, a stavke koje označite zvjezdicom pojavljuju se u **Omiljenima**, tako da možete izravno ići na datoteke s kojima najčešće radite bez povratka na ovaj zaslon.
+Ovaj ugrađeni upravitelj datoteka vam omogućuje uređivanje datoteka i pruža razne načine uvoza audio datoteka u aplikaciju. Datoteke koje ste nedavno otvorili automatski se pojavljuju na kartici **Nedavno**, a stavke koje označite zvjezdicom pojavljuju se u **Favoritima**, tako da možete izravno ići na datoteke s kojima najčešće radite bez povratka na ovaj zaslon.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Zaslon Preuzimanja u Evertagu" image="/docs/guide/evertag/img/downloads.webp" >}}
@@ -39,19 +39,19 @@ Bežično prenosite datoteke kako je opisano [ovdje](/docs/howto/how-to-transfer
 
 ## Red za prijenos
 
-U gornjem lijevom kutu navigacijske trake naći ćete gumb 'Prijenosi'. Tapnite ga za pristup redu za prijenos, gdje možete pratiti i upravljati svim preuzimanjima i prijenosima. Osim toga, imate fleksibilnost prilagodbe brzine reda za prijenos i vrste mreže u postavkama aplikacije.
+Dok su prijenosi u tijeku, na navigacijskoj traci naći ćete gumb 'Prijenosi datoteka' (možete otići i na **Postavke → Upravitelj datoteka → Zadaci prijenosa datoteka**). Tapnite ga za pristup redu za prijenos, gdje možete pratiti i upravljati svim preuzimanjima i prijenosima. Osim toga, imate fleksibilnost prilagodbe brzine reda za prijenos i vrste mreže u postavkama aplikacije.
 
 ## Gornja alatna traka
 
 Gornja alatna traka, smještena ispod navigacijske trake, pruža nekoliko akcija:
 
-- **Pretraži**: Pretražite unutar trenutne mape.
+- **Pretražiti**: Pretražite unutar trenutne mape.
 
 Možete prikazati ili sakriti gornju alatnu traku koristeći potez prema dolje.
 
 ## Posebne mape
 
-Na zaslonu "Lokalne datoteke" naći ćete nekoliko posebnih mapa.
+Na kartici "Datoteke" naći ćete nekoliko posebnih mapa.
 
 ## Preuzimanja
 
@@ -63,7 +63,7 @@ Smjestite datoteke u ovu mapu i one će se sinkronizirati na svim vašim uređaj
 
 ## Dva odvojena odjeljka
 
-Zaslon "Lokalne datoteke" organiziran je u dva odvojena odjeljka.
+Lokalne datoteke na kartici "Datoteke" organizirane su u dva odvojena odjeljka.
 
 ## Datoteke u ovoj aplikaciji
 
@@ -71,7 +71,7 @@ Prikazuje datoteke i mape pohranjene u direktoriju Documents aplikacije i iCloud
 
 ## Datoteke na ovom iPhoneu/iPadu/Macu
 
-Prikazuje datoteke smještene na uređaju, ali u različitim aplikacijama. Možete ih uvesti u ovu aplikaciju koristeći sistemski birač datoteka. Za aktiviranje birača, odaberite "Otvori datoteke..." za odabir datoteka ili "Otvori mapu..." za odabir mape. Detaljne upute za uvoz lokalne glazbe pohranjene na iPhoneu ili Macu dostupne su [ovdje](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Možete povezati mapu smještenu na uređaju i imati brz pristup sadržaju mape. Koristite stavku izbornika "Poveži mapu" i odaberite mapu smještenu na uređaju. Tapnite "Gotovo", i aplikacija će stvoriti vezu za tu mapu s pravima za čitanje/pisanje, omogućujući vam upravljanje datotekama izravno iz ove aplikacije. Za odspajanje mape smještene na uređaju, tapnite gumb "Više radnji" i odaberite "Odspoji."
+Prikazuje datoteke smještene na uređaju, ali u različitim aplikacijama. Možete ih uvesti u ovu aplikaciju koristeći sistemski birač datoteka. Za aktiviranje birača, odaberite "Otvoriti datoteke..." za odabir datoteka ili "Otvoriti mape..." za odabir mapa. Detaljne upute za uvoz lokalne glazbe pohranjene na iPhoneu ili Macu dostupne su [ovdje](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Možete povezati mapu smještenu na uređaju i imati brz pristup sadržaju mape. Koristite stavku izbornika "Poveži mapu" i odaberite mapu smještenu na uređaju. Tapnite "Gotovo", i aplikacija će stvoriti vezu za tu mapu s pravima za čitanje/pisanje, omogućujući vam upravljanje datotekama izravno iz ove aplikacije. Za odspajanje mape smještene na uređaju, tapnite gumb "Više radnji" i odaberite "Odspojiti mapu."
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Uvoz datoteka s mog uređaja u Evertag" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -89,34 +89,34 @@ Izbornik Više radnji za trenutno otvorenu mapu smješten je u gornjem desnom ku
   {{< ls-card title="" subtitle="Uvoz datoteka s mog uređaja u Evertag" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Odaberi**: Prebacite se u način odabira za datoteke i mape.
+- **Odabrati**: Prebacite se u način odabira za datoteke i mape.
 - **Nova mapa**: Stvorite novu mapu unutar trenutne mape.
-- **Pretraži**: Aktivirajte funkciju pretraživanja za pronalazak određene datoteke ili mape.
-- **Sortiraj**: Organizirajte datoteke koristeći naziv, veličinu, datum ili informacije o metapodacima.
+- **Pretražiti**: Aktivirajte funkciju pretraživanja za pronalazak određene datoteke ili mape.
+- **Sortirati**: Organizirajte datoteke koristeći naziv, veličinu, datum ili informacije o metapodacima.
 - **Listovni/Rešetkasti prikaz**: Promijenite prikaz sadržaja s tabličnog prikaza na rešetkasti.
 - **Pomoć**: Pristupite uputama za pomoć.
 
 ## Način odabira
 
-Ako trebate urediti više datoteka, aktivirajte način odabira tapkanjem gumba Više radnji "..." u gornjem desnom kutu navigacijske trake, a zatim odabirom stavke izbornika "Odaberi". To će prikazati potvrdne okvire pored svake datoteke. Odaberite željene datoteke tapkanjem njihovih potvrdnih okvira. Na odabranim datotekama možete izvršiti sljedeće akcije:
+Ako trebate urediti više datoteka, aktivirajte način odabira tapkanjem gumba Više radnji "..." u gornjem desnom kutu navigacijske trake, a zatim odabirom stavke izbornika "Odabrati". To će prikazati potvrdne okvire pored svake datoteke. Odaberite željene datoteke tapkanjem njihovih potvrdnih okvira. Na odabranim datotekama možete izvršiti sljedeće akcije:
 
-- **Uredi audio oznake**: Uredite audio oznake za sve odabrane datoteke odjednom (grupno uređivanje).
-- **Kopiraj**: Napravite kopiju odabrane datoteke ili mape.
-- **Prenesi**: Prenesite odabranu datoteku ili mapu na udaljenu pohranu.
-- **Premjesti**: Premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
-- **Preimenuj**: Preimenujte odabranu datoteku ili mapu.
-- **Izbriši**: Uklonite odabranu datoteku ili mapu s uređaja. Imajte na umu da je ova akcija nepovratna.
+- **Urediti audio oznake**: Uredite audio oznake za sve odabrane datoteke odjednom (grupno uređivanje).
+- **Kopirati**: Napravite kopiju odabrane datoteke ili mape.
+- **Prenijeti**: Prenesite odabranu datoteku ili mapu na udaljenu pohranu.
+- **Premjestiti**: Premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
+- **Preimenovati**: Preimenujte odabranu datoteku ili mapu.
+- **Izbrisati**: Uklonite odabranu datoteku ili mapu s uređaja. Imajte na umu da je ova akcija nepovratna.
 
 ## Izbornik opcija
 
 Za svaku datoteku ili mapu u aplikaciji, dostupno je nekoliko akcija dostupnih tapkanjem gumba Više "...". Ako ne vidite sve akcije, pomičite se prema dolje da ih vidite:
 
-- **Dodaj u omiljene**: Označite odabrane datoteke ili mape kao omiljene.
-- **Uredi audio oznake**: Otvorite ugrađeni uređivač oznaka za promjenu audio oznaka odabrane datoteke.
-- **Preimenuj**: Promijenite naziv odabrane datoteke ili mape.
-- **Premjesti**: Premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
-- **Kopiraj**: Napravite kopiju odabrane datoteke ili mape.
-- **Prenesi**: Prenesite odabranu datoteku ili mapu na udaljenu pohranu.
+- **Dodati u favorite**: Označite odabrane datoteke ili mape kao omiljene.
+- **Urediti audio oznake**: Otvorite ugrađeni uređivač oznaka za promjenu audio oznaka odabrane datoteke.
+- **Preimenovati**: Promijenite naziv odabrane datoteke ili mape.
+- **Premjestiti**: Premjestite odabranu datoteku ili mapu na drugu lokaciju na uređaju.
+- **Kopirati**: Napravite kopiju odabrane datoteke ili mape.
+- **Prenijeti**: Prenesite odabranu datoteku ili mapu na udaljenu pohranu.
 - **Prikaži u Finderu**: Za datoteke uvezene s Maca, ova akcija otkriva direktorij koji sadrži datoteku u Finderu.
-- **Otvori u**: Izvezite datoteku u drugu aplikaciju.
-- **Izbriši**: Uklonite datoteku ili mapu s uređaja. **Imajte na umu da je ova akcija nepovratna** i ne možete obnoviti izbrisane datoteke.
+- **Otvoriti u**: Izvezite datoteku u drugu aplikaciju.
+- **Izbrisati**: Uklonite datoteku ili mapu s uređaja. **Imajte na umu da je ova akcija nepovratna** i ne možete obnoviti izbrisane datoteke.

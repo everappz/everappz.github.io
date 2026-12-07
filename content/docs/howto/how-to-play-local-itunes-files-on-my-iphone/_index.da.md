@@ -123,7 +123,7 @@ For at fjerne lydfiler kopieret fra din computer til en iOS-app ved hjælp af fi
 1. Åbn sektionen "Lokale filer".
 2. Tryk på knappen "Flere handlinger" i øverste højre hjørne, og vælg menupunktet "Vælg".
 3. Vælg de filer, du vil slette.
-4. Tryk på handlingen "Slette". Hvis denne handling ikke er umiddelbart synlig, skal du trykke på menuen "Flere handlinger".
+4. Tryk på handlingen "Slet". Hvis denne handling ikke er umiddelbart synlig, skal du trykke på menuen "Flere handlinger".
 5. Bekræft sletningen i pop-up-meddelelsen.
 
 {{< figure src="/docs/howto/how-to-play-local-itunes-files-on-my-iphone/21260c_535a8879faf84b8bacf283cbde15e480~mv2.png" alt="Evermusic: Select Files" caption="Evermusic: Vælg filer" width="400" >}}

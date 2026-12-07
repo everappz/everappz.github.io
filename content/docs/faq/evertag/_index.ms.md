@@ -117,7 +117,7 @@ Ya. Buka **Tetapan → Editor tag audio → Pilihan penyimpanan tag** dan togol 
 • **ID3v2.4 hidup** (lalai) — standard moden dengan sokongan UTF-8 penuh, bingkai berbilang nilai, dan metadata yang lebih kaya. Sesuai untuk pemain desktop semasa, pengurus muzik, dan kebanyakan stereo kereta moden.<br>
 • **ID3v2.4 mati** — menyimpan tag dalam format **ID3v2.3** yang lebih meluas disokong. Gunakan ini jika peranti lama, unit kepala kereta, atau perisian DJ menunjukkan tag kosong selepas pengeditan.<br><br>
 
-Halaman tetapan yang sama mendedahkan pilihan **Tag pendua**, yang menulis metadata biasa ke kedua-dua bahagian ID3 fail untuk keserasian maksimum dengan pemain lama.<br><br>
+Halaman tetapan yang sama mendedahkan pilihan **Duplikasikan tag**, yang menulis metadata biasa ke kedua-dua bahagian ID3 fail untuk keserasian maksimum dengan pemain lama.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah Evertag membaiki aksara bercelaru atau rosak dalam tag audio (Cyrillic, Cina, Jepun, dll.)?" closed="true" %}}
@@ -140,9 +140,9 @@ Anda juga boleh menyambungkan mana-mana NAS peribadi, Apple Time Capsule, atau k
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menambah akaun awan baharu?" closed="true" %}}
-Buka tab **Sambungan** → ketik **Sambung ke storan awan** → pilih pembekal dari senarai (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, atau Baidu Pan) → log masuk di halaman rasmi pembekal → ketik **Selesai**.<br><br>
+Buka tab **Fail** → ketik **Sambungkan storan awan** → pilih pembekal dari senarai (iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD, HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru, atau Baidu Pan) → log masuk di halaman rasmi pembekal → ketik **Selesai**.<br><br>
 
-Jika sambungan gagal, semak semula sambungan internet dan kelayakan anda, dan pastikan pengesahan dua faktor ditetapkan dengan betul untuk perkhidmatan tersebut. Dalam versi **Premium** anda boleh menambah bilangan akaun tanpa had dan menyemat folder yang terletak dalam sarang dalam ke senarai **Akses Pantas** di bahagian atas skrin Sambungan untuk penyemakan imbas satu ketik.<br><br>
+Jika sambungan gagal, semak semula sambungan internet dan kelayakan anda, dan pastikan pengesahan dua faktor ditetapkan dengan betul untuk perkhidmatan tersebut. Dalam versi **Premium** anda boleh menambah bilangan akaun tanpa had dan menyemat folder yang terletak dalam sarang dalam ke senarai **Akses cepat** di bahagian atas skrin Sambungan untuk penyemakan imbas satu ketik.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya mengedit tag audio dalam Google Drive, Dropbox, atau iCloud Drive tanpa memuat turun keseluruhan pustaka?" closed="true" %}}
@@ -160,11 +160,11 @@ Anda boleh mengawal cara simpanan berkelakuan di bawah **Tetapan → Editor tag 
 {{% ls-details title="Bolehkah saya menggunakan Evertag dengan NAS seperti Synology, QNAP, Asustor, atau Apple Time Capsule?" closed="true" %}}
 Ya. Sambungkan mana-mana NAS menggunakan **SMB** atau **WebDAV** — dua protokol yang disokong oleh setiap vendor NAS utama (Synology, QNAP, Asustor, TerraMaster, Western Digital, Buffalo, Apple Time Capsule) secara lalai.<br><br>
 
-• **SMB** — ketik **Sambung ke storan awan → SMB**, masukkan `smb://nas-ip-address/shared-folder-name`, pilih versi protokol (Auto / SMB1 / SMB2), masukkan log masuk + kata laluan, ketik **Selesai**. Tutorial penuh: [Strim muzik dari Mac atau PC melalui SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
+• **SMB** — ketik **Sambungkan storan awan → SMB**, masukkan `smb://nas-ip-address/shared-folder-name`, pilih versi protokol (Versi automatik / SMB1 / SMB2), masukkan log masuk + kata laluan, ketik **Selesai**. Tutorial penuh: [Strim muzik dari Mac atau PC melalui SMB](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).<br>
 • **WebDAV** — aliran yang sama, tetapi masukkan `http://server-name` atau `https://server-name` untuk SSL. Tutorial penuh: [Sambungkan storan NAS melalui WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br>
 • **Synology Drive** — disokong sebagai integrasi kelas pertama (berasingan dari WebDAV generik). Tutorial penuh: [Sambungkan Synology NAS dan dengar muzik pada iPhone atau Mac anda](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/).<br><br>
 
-Peranti yang menyiarkan pada rangkaian tempatan juga muncul secara automatik dalam bahagian **Peranti yang tersedia** pada skrin Sambungan.<br><br>
+Peranti yang menyiarkan pada rangkaian tempatan juga muncul secara automatik di bawah **Peranti yang tersedia** dalam bahagian **Rangkaian tempatan** tab Fail.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengemas kini metadata fail secara automatik pada perkhidmatan awan selepas mengedit?" closed="true" %}}
@@ -182,7 +182,7 @@ Pertama, semak bahawa keutamaan **Kemas kini fail dalam talian** anda tidak dite
 
 Perkara lain untuk disahkan:<br>
 • Anda mempunyai **kebenaran tulis** untuk folder awan. Sesetengah mount WebDAV / SMB yang dikongsi / baca sahaja akan menerima muat naik dengan senyap tetapi membuangnya.<br>
-• Pembekal awan tidak log keluar anda secara senyap — buka akaun dan sahkan semula dari **Sambungan → … → Tetapan**.<br>
+• Pembekal awan tidak log keluar anda secara senyap — buka akaun dan sahkan semula dari **Fail → … → Tetapan**.<br>
 • Klien desktop atau web perkhidmatan awan mungkin masih menyegerakkan versi lama. Tunggu sebentar dan muat semula.<br>
 • Jika anda menggunakan **iCloud Drive**, fail mungkin masih dimuat naik dari peranti lain. Buka fail dalam aplikasi Fail iOS dan sahkan penunjuk segerak tidak lagi berputar.<br><br>
 
@@ -190,15 +190,15 @@ Masih tersekat? Gunakan **Tetapan → Hantar Maklum Balas** dengan format fail, 
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara memuat turun fail dari storan awan?" closed="true" %}}
-Anda memerlukan sekurang-kurangnya satu akaun awan yang disambungkan terlebih dahulu — buka skrin **Sambungan** dan tambah pembekal.<br><br>
+Anda memerlukan sekurang-kurangnya satu akaun awan yang disambungkan terlebih dahulu — buka tab **Fail** dan tambah pembekal.<br><br>
 
 Untuk memuat turun fail atau folder:<br>
 1. Buka perkhidmatan storan awan yang disambungkan.<br>
 2. Navigasi ke folder yang ingin anda muat turun.<br>
 3. Ketik butang **Lebih banyak tindakan** (`…`) di bahagian kanan atas dan pilih **Pilih**.<br>
-4. Semak fail atau folder yang anda perlukan, kemudian ketik **Muat Turun**.<br><br>
+4. Semak fail atau folder yang anda perlukan, kemudian ketik **Muat turun**.<br><br>
 
-Muat turun mendarat dalam folder **Fail Tempatan → Muat Turun** dan muncul dalam **baris gilir pemindahan** — buka dari ikon anak panah berputar di bahagian kiri atas skrin Fail Tempatan. Anda boleh menukar destinasi lalai dari **Tetapan → Pengurus fail → Simpan fail yang dimuat turun ke** dan togol pemindahan latar belakang dari skrin yang sama.<br><br>
+Muat turun mendarat dalam folder **Fail → Muat turun** dan muncul dalam **baris gilir pemindahan** — buka dari **Tetapan → Pengurus Fail → Tugas pemindahan fail**, atau dari butang **Pemindahan fail** yang muncul dalam bar navigasi semasa pemindahan sedang berjalan. Anda boleh menukar destinasi lalai dari **Tetapan → Pengurus fail → Simpan fail yang dimuat turun ke** dan togol pemindahan latar belakang dari skrin yang sama.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengurus fail dalam storan rangkaian?" closed="true" %}}
@@ -206,7 +206,7 @@ Buka folder awan, ketik butang **…** di bahagian kanan atas dan pilih **Pilih*
 
 Tindakan yang tersedia pada pemilihan:<br>
 • **Edit tag audio** — buka satu atau beberapa fail dalam [editor tag](/docs/guide/evertag/evertag-guide-tag-editor/) (mod kelompok untuk pemilihan berbilang).<br>
-• **Muat Turun** — salin fail atau folder ke bahagian **Fail Tempatan**.<br>
+• **Muat turun** — salin fail atau folder ke bahagian **Fail dalam aplikasi ini**.<br>
 • **Alih** — pindahkan item ke folder lain dalam akaun awan yang sama.<br>
 • **Namakan semula** — namakan semula fail atau folder pada pelayan jauh.<br>
 • **Padam** — keluarkan fail atau folder dari awan secara kekal (tidak boleh dipulihkan).<br>
@@ -217,14 +217,14 @@ Jika tidak ada ruang untuk setiap tindakan, bar alat menunjukkan butang limpahan
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mengedit metadata untuk fail muzik yang disimpan secara tempatan pada iPhone atau iPad?" closed="true" %}}
-Buka **Fail Tempatan** dan tatal ke bahagian **Fail pada iPhone ini** (atau iPad / Mac).<br><br>
+Buka tab **Fail** dan tatal ke bahagian **Fail pada iPhone ini** (atau iPad / Mac).<br><br>
 
 • Pilih **Buka fail…** untuk memilih satu atau lebih fail audio di mana-mana sahaja pada peranti, atau **Buka folder…** untuk memilih keseluruhan folder.<br>
 • Sahkan dengan **Buka** — fail ditambah ke editor dengan serta-merta, **diedit di tempat**, dan tidak pernah disalin ke Evertag.<br><br>
 
 **Akses pantas ke folder peranti.** Langkau pemilih setiap kali dengan menambah folder ke bahagian:<br>
-1. Buka **Fail Tempatan**.<br>
-2. Tatal ke **Fail pada peranti ini** dan ketik **Sambungkan folder**.<br>
+1. Buka tab **Fail**.<br>
+2. Tatal ke **Fail pada peranti ini** dan ketik **Sambung folder**.<br>
 3. Pilih folder muzik dan ketik **Buka**.<br><br>
 
 Folder muncul dalam senarai **Fail pada iPhone ini** dengan akses baca/tulis — sesuai untuk pustaka muzik yang disimpan di bawah aplikasi Fail sistem atau dalam folder yang didedahkan oleh aplikasi lain. Untuk memutuskan sambungan kemudian, ketik **…** di sebelah folder dan pilih **Putuskan Sambungan**. Tutorial terperinci: [Main muzik tempatan yang disimpan pada iPhone atau Mac anda](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac).<br><br>
@@ -233,11 +233,11 @@ Folder muncul dalam senarai **Fail pada iPhone ini** dengan akses baca/tulis —
 {{% ls-details title="Bagaimana cara memindahkan muzik ke Evertag dari komputer saya?" closed="true" %}}
 Anda boleh menyambungkan komputer atau NAS menggunakan **SMB**, **WebDAV**, **Wi-Fi Drive**, atau **Perkongsian Fail Finder** (Perkongsian Fail iTunes pada macOS lama).<br><br>
 
-**SMB** — ketik **Sambung ke storan awan → SMB**, masukkan `smb://computer-ip-address/shared-folder-name`, tetapkan kelayakan, ketik **Selesai**. Tutorial penuh: [Pindahkan fail dari komputer ke iPhone menggunakan SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
+**SMB** — ketik **Sambungkan storan awan → SMB**, masukkan `smb://computer-ip-address/shared-folder-name`, tetapkan kelayakan, ketik **Selesai**. Tutorial penuh: [Pindahkan fail dari komputer ke iPhone menggunakan SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/).<br><br>
 
 **WebDAV** — aliran yang sama dengan `http://server-name` (atau `https://` untuk SSL). Tutorial penuh: [Sambungkan storan NAS melalui WebDAV](/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac).<br><br>
 
-**Wi-Fi Drive** — sepenuhnya tanpa wayar. Buka **Sambungan → Komputer → Sambung melalui Wi-Fi** dan mulakan pelayan, kemudian buka URL yang ditunjukkan dalam pelayar komputer anda dan **seret dan lepas** fail ke halaman. Kedua-dua peranti perlu berkongsi rangkaian Wi-Fi yang sama. Tutorial penuh: [Pindahkan fail secara tanpa wayar menggunakan Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
+**Wi-Fi Drive** — sepenuhnya tanpa wayar. Buka **Fail → Komputer → Sambung menggunakan Wi-Fi** dan mulakan pelayan, kemudian buka URL yang ditunjukkan dalam pelayar komputer anda dan **seret dan lepas** fail ke halaman. Kedua-dua peranti perlu berkongsi rangkaian Wi-Fi yang sama. Tutorial penuh: [Pindahkan fail secara tanpa wayar menggunakan Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).<br><br>
 
 **Perkongsian Fail Finder** (atau Perkongsian Fail iTunes pada macOS / Windows lama) — pasangkan iPhone/iPad anda ke komputer dengan kabel, buka **Finder → peranti anda → Fail → Evertag**, dan seret fail ke folder yang dikongsi. Tutorial penuh: [Main fail iTunes tempatan pada iPhone saya](/docs/howto/how-to-play-local-itunes-files-on-my-iphone).<br><br>
 {{% /ls-details %}}
@@ -260,7 +260,7 @@ Gunakan **mod kelompok** untuk menerapkan perubahan metadata yang sama kepada ba
 **Dari editor tag**<br>
 1. Buka mana-mana fail dari folder.<br>
 2. Tatal ke bawah editor tag.<br>
-3. Ketik **Edit fail serentak** — semua fail audio dalam folder yang sama dimuatkan bersama-sama.<br><br>
+3. Ketik **Edit fail secara serentak** — semua fail audio dalam folder yang sama dimuatkan bersama-sama.<br><br>
 
 Buat perubahan anda sekali dan ketik **Simpan** — nilai baharu ditulis ke setiap fail yang dipilih. Sesuai untuk membaiki nama album, artis album, genre, tahun, atau jumlah trek merentasi keseluruhan album.<br><br>
 {{% /ls-details %}}
@@ -269,27 +269,27 @@ Buat perubahan anda sekali dan ketik **Simpan** — nilai baharu ditulis ke seti
 Aktifkan **mod kelompok** (lihat di atas), ketik **ikon kamera** pada karusel karya seni, dan pilih imej baharu — karya seni yang sama ditulis ke setiap fail yang dipilih dalam satu simpanan.<br><br>
 
 Anda boleh mendapatkan sampul baharu dari:<br>
-• **Pustaka Foto** — berguna untuk sampul yang sudah anda simpan atau imbas.<br>
-• **Fail Tempatan / Muat Turun** — mana-mana imej yang sudah ada pada peranti anda.<br>
+• **Perpustakaan Foto** — berguna untuk sampul yang sudah anda simpan atau imbas.<br>
+• **Fail Tempatan / Muat turun** — mana-mana imej yang sudah ada pada peranti anda.<br>
 • **Akaun awan yang disambungkan** — arahkan Evertag ke JPG/PNG dalam awan anda.<br><br>
 
-Kawal kualiti imej yang disimpan dari **Tetapan → Editor tag audio → Penskalaan sampul album** — Kecil / Sederhana / Besar / Sangat Besar, atau "Dinyahdayakan" (Premium) untuk mengekalkan saiz asal.<br><br>
+Kawal kualiti imej yang disimpan dari **Tetapan → Editor tag audio → Penskalaan sampul album** — Kecil / Sederhana / Besar / Sangat Besar, atau "Dinyahaktifkan" (Premium) untuk mengekalkan saiz asal.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara mencari karya album yang hilang secara automatik?" closed="true" %}}
-Ketik butang **Cari sampul album** di bawah karya seni dalam editor tag. Evertag menggunakan artis dan metadata album semasa trek untuk mencari seni sampul yang sepadan dalam talian.<br><br>
+Ketik butang **Cari kulit album** di bawah karya seni dalam editor tag. Evertag menggunakan artis dan metadata album semasa trek untuk mencari seni sampul yang sepadan dalam talian.<br><br>
 
 Apabila hasil carian muncul, tekan lama imej yang anda sukai dan pilih **Simpan ke Foto** dalam menu sistem. Kembali ke Evertag, ketik **ikon kamera** pada karya seni, pilih **Pustaka Foto**, dan pilih imej yang disimpan — sampul diterapkan ke fail. Butang Simpan karya album (di bawah menu yang sama) juga membolehkan anda menyandarkan karya seni semasa ke folder Dokumen untuk digunakan semula kemudian.<br><br>
 
-Jika butang Cari sampul album tidak kelihatan, aktifkannya di bawah **Tetapan → Editor tag audio → Butang pada skrin utama**.<br><br>
+Jika butang Cari kulit album tidak kelihatan, aktifkannya di bawah **Tetapan → Editor tag audio → Butang pada skrin utama**.<br><br>
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah Evertag menggunakan MusicBrainz?" closed="true" %}}
 Ya. Carian tag automatik dan manual Evertag dikuasakan oleh pangkalan data **MusicBrainz** — salah satu projek metadata muzik terbuka terbesar dengan lebih 50 juta trek.<br><br>
 
 Dua aliran tersedia dari bar alat bawah editor tag:<br>
-• **Carian auto tag audio** — carian padanan terbaik menggunakan metadata artis / album / tajuk yang sedia ada.<br>
-• **Carian manual tag audio** — pilih album, lagu, dan set medan tepat untuk diterapkan.<br><br>
+• **Cari tag audio secara automatik** — carian padanan terbaik menggunakan metadata artis / album / tajuk yang sedia ada.<br>
+• **Cari tag audio secara manual** — pilih album, lagu, dan set medan tepat untuk diterapkan.<br><br>
 
 Anda juga boleh menyimpan pengecam MusicBrainz secara terus: Album ID, Album Artist ID, Artist ID, Disc ID, Release Group ID, Release Track ID, Track ID, Work ID, dan lagi (lihat rujukan [Pemetaan Medan Tag](/docs/guide/evertag/evertag-tag-field-mappings/)). ID ini membolehkan aplikasi lain yang menggunakan MusicBrainz (Picard, MusicBrainz Browser, Roon, Plex) membuat rujukan silang trek anda dengan boleh dipercayai.<br><br>
 {{% /ls-details %}}
@@ -325,10 +325,10 @@ Untuk jawapan layan diri, semak [Panduan Pengguna](/docs/guide/evertag/), [artik
 Memadam aplikasi dari iOS, iPadOS, atau macOS mengeluarkan **semua** fail yang dibuat Evertag, termasuk lagu yang dimuat turun, lakaran kecil cache, sampul album, tetapan, kod laluan, dan token auth untuk akaun awan yang disambungkan.<br><br>
 
 Jika anda lebih suka mengekalkan aplikasi tetapi mengosongkan ruang tanpa menyahpasang:<br>
-• **Tetapan → Pengurus fail → Lakaran kecil untuk fail → Padam semua** — membuang lakaran kecil cache.<br>
-• **Tetapan → Pengurus fail → Padam fail sementara** — mengosongkan folder cache.<br>
-• Buka **Fail Tempatan → Muat Turun** dan padam fail atau folder individu yang tidak lagi anda perlukan.<br>
-• Putuskan sambungan akaun awan dari skrin **Sambungan** untuk mengeluarkan token auth mereka.<br><br>
+• **Tetapan → Pengurus Fail → Storan lakaran kecil → Padam semua** — membuang lakaran kecil cache.<br>
+• **Tetapan → Pengurus Fail → Fail sementara → Padam semua** — mengosongkan folder cache.<br>
+• Buka **Fail → Muat turun** dan padam fail atau folder individu yang tidak lagi anda perlukan.<br>
+• Putuskan sambungan akaun awan dari tab **Fail** untuk mengeluarkan token auth mereka.<br><br>
 
 Fail di pihak awan tidak pernah dikeluarkan dengan menyahpasang Evertag — ia kekal di pelayan pembekal awan dan boleh diakses semula dari mana-mana klien web.<br><br>
 {{% /ls-details %}}

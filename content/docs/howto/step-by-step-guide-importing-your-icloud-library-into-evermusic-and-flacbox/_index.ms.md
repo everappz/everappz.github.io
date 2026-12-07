@@ -32,7 +32,7 @@ Buka aplikasi dan navigasi ke bahagian **Sambungan**.
 
 ![Bahagian Sambungan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_ccfbcec8308d4974b630bd1a0868dfd4~mv2.png)
 
-Ketik **Sambung Perkhidmatan Awan** dan pilih **iCloud Drive** daripada senarai pelayan awan yang tersedia.
+Ketik **Sambungkan storan awan** dan pilih **iCloud Drive** daripada senarai pelayan awan yang tersedia.
 
 ![Sambung Perkhidmatan Awan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_e0db66985abf49d7833fda296772ddb6~mv2.png)
 
@@ -52,19 +52,19 @@ Untuk memainkan fail audio yang disimpan dalam awan, cukup ketik pada mana-mana 
 
 ![Pemain Audio](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_27d2d6ec37c648fdb7e84e82d52eb38b~mv2.png)
 
-Jika anda ingin menambah fail ke perpustakaan Muzik dan mengatur trek mengikut tag Artis, Album atau Genre, buka skrin **Perpustakaan Muzik**. Ketik butang **Lebih banyak tindakan** di sudut kanan atas dan pilih **Tetapan** untuk mengakses tetapan perpustakaan Muzik.
+Jika anda ingin menambah fail ke perpustakaan Muzik dan mengatur trek mengikut tag Artis, Album atau Genre, buka skrin **Perpustakaan**. Ketik butang **Lebih banyak tindakan** di sudut kanan atas dan pilih **Tetapan** untuk mengakses tetapan Perpustakaan.
 
 ![Tetapan Perpustakaan Muzik](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cb6d59b3af5e466f9875f67199c5df94~mv2.png)
 
-Pada skrin tetapan perpustakaan Muzik, beberapa pilihan tersedia. Buat masa ini, fokus pada **Penyegerakan Muzik Dalam Talian**.
+Pada skrin tetapan Perpustakaan, beberapa pilihan tersedia. Buat masa ini, fokus pada **Imbasan storan awan**.
 
 ![Penyegerakan Muzik Dalam Talian](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_cc7a80af9d394d57979549b0a5b9c91d~mv2.png)
 
-Ketik **Penyegerakan Muzik Dalam Talian** untuk meneruskan ke skrin seterusnya. Pertama, aktifkan ciri ini. Pada iPhone, anda juga mempunyai pilihan untuk memilih jenis rangkaian untuk penyegerakan: **Wi-Fi** sahaja atau **Wi-Fi dan data selular**.
+Ketik **Imbasan storan awan** untuk meneruskan ke skrin seterusnya. Pertama, aktifkan ciri ini dengan suis **Imbasan storan awan**. Pada iPhone, anda juga mempunyai pilihan untuk memilih jenis rangkaian untuk penyegerakan: **Wi-Fi** sahaja atau **Wi-Fi & Data Selular**.
 
 ![Jenis Rangkaian](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a5dbaba46cf94db39cea44d0ab0a32e8~mv2.png)
 
-Ketik **Folder dalam talian yang diselaraskan** untuk memulakan pemilihan folder. Apabila anda memilih folder, aplikasi akan mengimbas kandungan folder, dan semua fail audio yang ditemui akan muncul dalam **Perpustakaan Muzik**. Aplikasi hanya mencipta pautan ke fail media anda yang terletak di pelayan awan.
+Dalam bahagian **Folder awan**, ketik **Pilih...** untuk memulakan pemilihan folder. Apabila anda memilih folder, aplikasi akan mengimbas kandungan folder, dan semua fail audio yang ditemui akan muncul dalam **Perpustakaan**. Aplikasi hanya mencipta pautan ke fail media anda yang terletak di pelayan awan.
 
 ![Folder Dalam Talian yang Diselaraskan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_c5e098f807574914a650ac637bad3b45~mv2.png)
 
@@ -74,11 +74,11 @@ Buat masa ini, ketik pada pelayan iCloud yang disambungkan dan pilih folder muzi
 
 Aplikasi akan mula mengimbas folder yang anda pilih, dan semua fail yang ditemui akan muncul dalam perpustakaan muzik anda. Anda juga boleh menetapkan selang masa untuk mengawal kekerapan aplikasi mengimbas kemas kini pada pelayan awan anda.
 
-Dengan **Penyegerakan Latar Belakang diaktifkan**, aplikasi terus mengimbas walaupun berjalan di latar belakang. Kami mengesyorkan mengaktifkan ciri ini untuk mempercepatkan proses; walau bagaimanapun, ingat bahawa jika aplikasi menggunakan terlalu banyak tenaga di latar belakang, iOS mungkin menutupnya.
+Dengan **Imbasan latar belakang** diaktifkan, aplikasi terus mengimbas walaupun berjalan di latar belakang. Kami mengesyorkan mengaktifkan ciri ini untuk mempercepatkan proses; walau bagaimanapun, ingat bahawa jika aplikasi menggunakan terlalu banyak tenaga di latar belakang, iOS mungkin menutupnya.
 
-Untuk pengimbasan yang lebih cepat, aktifkan Penyegerakan Latar Belakang dan mulakan main balik audio, kerana memainkan audio di latar belakang menghalang sistem iOS/macOS daripada memunggah aplikasi. Sebagai alternatif, anda boleh membiarkan aplikasi terbuka semasa proses penyegerakan.
+Untuk pengimbasan yang lebih cepat, aktifkan Imbasan latar belakang dan mulakan main balik audio, kerana memainkan audio di latar belakang menghalang sistem iOS/macOS daripada memunggah aplikasi. Sebagai alternatif, anda boleh membiarkan aplikasi terbuka semasa proses penyegerakan.
 
-Ketik **Mula Penyegerakan** untuk memulakan dan lihat kemajuan penyegerakan di bahagian bawah skrin ini.
+Ketik **Mulakan imbasan** untuk memulakan dan lihat kemajuan penyegerakan di bahagian bawah skrin ini.
 
 Itu sahaja untuk penyegerakan dalam talian; mari teruskan.
 
@@ -86,22 +86,23 @@ Itu sahaja untuk penyegerakan dalam talian; mari teruskan.
 
 Satu lagi proses penting ialah penyegerakan metadata. Proses ini memuatkan metadata untuk trek yang ditambah ke perpustakaan muzik, membolehkan aplikasi mengumpulkannya mengikut artis, album dan genre menggunakan data daripada tag metadata.
 
-Untuk mengkonfigurasi ini, pergi ke skrin **Tetapan Perpustakaan Muzik** dan ketik **Pembacaan Metadata** untuk mengemas kini tetapan.
+Untuk mengkonfigurasi ini, pergi ke skrin tetapan **Perpustakaan** dan ketik **Imbasan metadata** untuk mengemas kini tetapan.
 
 ![Pembacaan Metadata](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_a74acfe948934fa48913bfcd8450b3ab~mv2.png)
 
-**Mod Tersedia untuk Pembaca Metadata:**
+**Mod membaca:** Dalam bahagian **Mod membaca**, hidupkan mana-mana gabungan tiga pilihan ini:
 
-- **Dinyahaktifkan**: Pembaca metadata akan dinyahaktifkan, dan nama fail akan ditunjukkan sebagai ganti data daripada tag audio.
-- **Lagu Semasa**: Aplikasi akan membaca metadata hanya untuk lagu yang sedang dimainkan. Gunakan pilihan ini jika anda mempunyai sambungan rangkaian yang perlahan untuk menghalang pembaca metadata daripada menghantar banyak permintaan ke pelayan awan, yang mungkin menyebabkan gangguan main balik.
-- **Barisan Pemain Audio**: Aplikasi akan membaca metadata untuk semua lagu dalam barisan pemain audio.
-- **Perpustakaan Muzik**: Aplikasi akan membaca metadata untuk semua lagu dalam perpustakaan muzik.
+- **Lagu semasa**: Aplikasi akan membaca metadata hanya untuk lagu yang sedang dimainkan. Gunakan pilihan ini jika anda mempunyai sambungan rangkaian yang perlahan untuk menghalang pembaca metadata daripada menghantar banyak permintaan ke pelayan awan, yang mungkin menyebabkan gangguan main balik.
+- **Baris gilir main balik**: Aplikasi akan membaca metadata untuk semua lagu dalam barisan pemain audio.
+- **Perpustakaan**: Aplikasi akan membaca metadata untuk semua lagu dalam perpustakaan muzik.
 
-**Kelajuan pembacaan metadata**: Anda boleh melaraskan kelajuan pembacaan metadata untuk memuatkan data dengan lebih cepat, tetapi ketahui bahawa ini mungkin menggunakan lebih banyak tenaga. Pilihan ini tersedia pada Mac sahaja. Jika anda ingin mengemas kini metadata perpustakaan muzik anda dengan lebih cepat, pertimbangkan untuk menggunakan versi Mac aplikasi, dan kemudian gunakan ciri sandaran/pemulihan data dalam tetapan aplikasi untuk memindahkan perpustakaan muzik dari versi desktop ke versi iOS.
+Jika ketiga-tiga pilihan dimatikan, pembaca metadata dinyahaktifkan, dan nama fail akan ditunjukkan sebagai ganti data daripada tag audio.
+
+**Kelajuan bacaan metadata**: Anda boleh melaraskan kelajuan pembacaan metadata untuk memuatkan data dengan lebih cepat, tetapi ketahui bahawa ini mungkin menggunakan lebih banyak tenaga. Pilihan ini tersedia pada Mac sahaja. Jika anda ingin mengemas kini metadata perpustakaan muzik anda dengan lebih cepat, pertimbangkan untuk menggunakan versi Mac aplikasi, dan kemudian gunakan ciri sandaran/pemulihan data dalam tetapan aplikasi untuk memindahkan perpustakaan muzik dari versi desktop ke versi iOS.
 
 **Penting**, pembaca metadata hanya mengemas kini metadata dalam perpustakaan muzik anda dan tidak mengubah fail yang disimpan dalam akaun awan atau storan tempatan anda. Jika anda ingin mengedit metadata untuk fail audio, anda boleh berbuat demikian menggunakan editor tag terbina dalam, yang boleh diaktifkan daripada tindakan yang sepadan dalam menu pilihan.
 
-Apabila suis **Pembacaan metadata di latar belakang** dihidupkan, pembaca metadata berfungsi dalam mod latar belakang. Walau bagaimanapun, jika aplikasi menggunakan banyak tenaga semasa main balik audio, sistem iOS mungkin menggantungnya. Untuk mempercepatkan pembacaan metadata, sambungkan peranti iOS anda ke pengecas, mulakan main balik audio untuk memastikan aplikasi kekal aktif di latar belakang, dan aktifkan pembacaan metadata di latar belakang. Atau, anda boleh membiarkan aplikasi terbuka dan tetapkan **Skrin Sentiasa Aktif** dalam Tetapan aplikasi - menu Skrin (iOS sahaja). Ini akan melumpuhkan pemasa kunci automatik, mengekalkan aplikasi aktif secara berterusan.
+Apabila suis **Imbasan latar belakang** dihidupkan, pembaca metadata berfungsi dalam mod latar belakang. Walau bagaimanapun, jika aplikasi menggunakan banyak tenaga semasa main balik audio, sistem iOS mungkin menggantungnya. Untuk mempercepatkan pembacaan metadata, sambungkan peranti iOS anda ke pengecas, mulakan main balik audio untuk memastikan aplikasi kekal aktif di latar belakang, dan aktifkan pembacaan metadata di latar belakang. Atau, anda boleh membiarkan aplikasi terbuka dan menghidupkan **Halang kunci skrin** dalam menu **Tetapan → Tetingkap** aplikasi. Ini akan melumpuhkan pemasa kunci automatik, mengekalkan aplikasi aktif secara berterusan.
 
 **Penting**, jika anda mempunyai koleksi muzik yang besar, adalah dinasihatkan untuk menggunakan versi desktop aplikasi untuk penyegerakan metadata. Anda kemudian boleh menggunakan ciri sandaran dan pemulihan data untuk memindahkan perpustakaan muzik yang disegerakkan dari desktop, tersedia dalam tetapan aplikasi.
 
@@ -109,28 +110,28 @@ Apabila **Normalkan pengekodan metadata** diaktifkan, aplikasi akan menormalisas
 
 Tindakan **Muat semula metadata** akan menandakan semua fail dalam perpustakaan muzik anda sebagai mempunyai metadata yang hilang, mencetuskan pembaca metadata untuk memuat semula metadata untuk setiap fail dalam perpustakaan anda.
 
-Ketik **Mula Pembacaan Metadata** untuk memulakan pembaca metadata. Kemajuan operasi akan dipaparkan di bawah.
+Ketik **Mulakan imbasan metadata** untuk memulakan pembaca metadata. Kemajuan operasi akan dipaparkan di bawah.
 
 ## Penyegerakan Muzik Luar Talian
 
 Jika anda memutuskan kemudian untuk menjadikan beberapa album tersedia secara luar talian dalam aplikasi, anda mempunyai dua pilihan:
 
-1. Gunakan tindakan **Muat Turun** untuk memuat turun keseluruhan kandungan folder ke peranti anda.
+1. Gunakan tindakan **Muat turun** untuk memuat turun keseluruhan kandungan folder ke peranti anda.
 2. Gunakan **Mod Luar Talian** yang lebih maju. Dengan Mod Luar Talian, aplikasi akan memeriksa folder awan secara berkala untuk sebarang perubahan, dan jika fail baharu ditemui, ia akan memuat turun yang hilang ke peranti anda secara automatik.
 
-Untuk mengaktifkan mod luar talian untuk folder, ketik butang **Lebih banyak tindakan** dan pilih item menu **Mengaktifkan mod luar talian**.
+Untuk mengaktifkan mod luar talian untuk folder, ketik butang **Lebih banyak tindakan** dan pilih item menu **Aktifkan mod luar talian**.
 
-![Mengaktifkan mod luar talian](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
+![Aktifkan mod luar talian](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_f77314386cab41349e0140311515f9f1~mv2.png)
 
-Aplikasi akan menambah folder yang dipilih ke barisan pemindahan. Anda boleh menyemak barisan dalam Tetapan - Pengurus Fail - Tugas Pemindahan.
+Aplikasi akan menambah folder yang dipilih ke barisan pemindahan. Anda boleh menyemak barisan dalam Tetapan - Pengurus Fail - Tugas pemindahan fail.
 
 ![Barisan Pemindahan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_12c26a5496ad480caccff79914de7289~mv2.png)
 
 Semua fail yang dimuat turun akan muncul dalam bahagian **Fail Tempatan - Folder luar talian**. Apabila anda membuat perubahan pada folder dalam talian di pelayan awan (seperti menambah, mengalih keluar atau mengemas kini fail), aplikasi akan menyemak kemas kini dan menyegerakkan salinan tempatan folder ini pada peranti anda.
 
-Sekarang, mari kembali ke **Tetapan Perpustakaan Muzik** dan buka skrin **Penyegerakan Muzik Luar Talian**.
+Sekarang, buka **Tetapan > Pengurus Fail** dan ketik **Folder luar talian yang diselaraskan** dalam bahagian **Folder luar talian**.
 
-Dalam bahagian **Folder luar talian yang diselaraskan**, anda boleh:
+Pada skrin **Folder luar talian yang diselaraskan**, anda boleh:
 
 - Memulakan penyegerakan folder luar talian secara manual
 - Menunjukkan folder luar talian dalam folder induknya
@@ -138,9 +139,9 @@ Dalam bahagian **Folder luar talian yang diselaraskan**, anda boleh:
 
 ![Folder Luar Talian yang Diselaraskan](/docs/howto/step-by-step-guide-importing-your-icloud-library-into-evermusic-and-flacbox/21260c_bb941f44ec994437a05fc3bcdd121c91~mv2.png)
 
-**Selang Masa:** Anda boleh menetapkan selang masa untuk kekerapan aplikasi menyemak folder luar talian untuk pengubahsuaian.
+**Selang penyegerakan:** Dalam skrin **Tetapan > Pengurus Fail** yang sama, anda boleh menetapkan selang masa untuk kekerapan aplikasi menyemak folder luar talian untuk pengubahsuaian.
 
-**Mula Pengimbasan Folder Tempatan:** Pilihan ini mengimbas semua folder tempatan yang terletak dalam direktori Documents aplikasi untuk mencari fail audio yang disokong. Semua fail tempatan ini ditambah dengan lancar ke perpustakaan muzik anda. Perhatikan bahawa fail tempatan yang disimpan di luar aplikasi ini mesti ditambah ke perpustakaan muzik secara manual, kerana sekatan keselamatan iOS/macOS menghalang aplikasi daripada mengakses fail di luar direktori Documents aplikasi.
+**Mulakan imbasan** (dalam **Tetapan > Perpustakaan > Imbasan storan setempat**): Pilihan ini mengimbas semua folder tempatan yang terletak dalam direktori Documents aplikasi untuk mencari fail audio yang disokong. Semua fail tempatan ini ditambah dengan lancar ke perpustakaan muzik anda. Perhatikan bahawa fail tempatan yang disimpan di luar aplikasi ini mesti ditambah ke perpustakaan muzik secara manual, kerana sekatan keselamatan iOS/macOS menghalang aplikasi daripada mengakses fail di luar direktori Documents aplikasi.
 
 **Penting:** Adalah dinasihatkan untuk memulakan penyegerakan muzik luar talian secara berkala untuk memastikan perpustakaan muzik anda dikemas kini dengan fail tempatan anda.
 
@@ -149,11 +150,11 @@ Itu sahaja untuk hari ini! Kami berharap panduan ini membantu anda mengkonfigura
 ## Soalan Lazim
 
 {{% ls-details title="Bolehkah saya menstrim muzik iCloud tanpa memuat turun fail ke iPhone saya?" closed="true" %}}
-Ya. Apabila anda menyambungkan iCloud Drive dalam Evermusic atau Flacbox dan menggunakan Penyegerakan Muzik Dalam Talian, aplikasi mencipta pautan ke fail awan anda dan menstrimnya atas permintaan. Fail tidak dimuat turun melainkan anda secara eksplisit mengaktifkan Mod Luar Talian.
+Ya. Apabila anda menyambungkan iCloud Drive dalam Evermusic atau Flacbox dan menggunakan Imbasan storan awan, aplikasi mencipta pautan ke fail awan anda dan menstrimnya atas permintaan. Fail tidak dimuat turun melainkan anda secara eksplisit mengaktifkan Mod Luar Talian.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa import muzik iCloud perlahan dalam Flacbox atau Evermusic?" closed="true" %}}
-Import perlahan biasanya disebabkan oleh pembacaan metadata pada perpustakaan besar melalui sambungan mudah alih. Aktifkan Penyegerakan Latar Belakang, mulakan main balik audio untuk memastikan aplikasi kekal aktif, dan pertimbangkan menggunakan versi Mac untuk penyegerakan awal koleksi besar.
+Import perlahan biasanya disebabkan oleh pembacaan metadata pada perpustakaan besar melalui sambungan mudah alih. Aktifkan Imbasan latar belakang, mulakan main balik audio untuk memastikan aplikasi kekal aktif, dan pertimbangkan menggunakan versi Mac untuk penyegerakan awal koleksi besar.
 {{% /ls-details %}}
 
 {{% ls-details title="Adakah panduan ini berfungsi dengan perkhidmatan awan selain iCloud?" closed="true" %}}
@@ -169,5 +170,5 @@ Tidak. Pembaca metadata hanya mengemas kini maklumat paparan dalam perpustakaan 
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara menjadikan album tersedia secara luar talian?" closed="true" %}}
-Gunakan ciri Mod Luar Talian. Ketik **Lebih banyak tindakan** pada mana-mana folder awan dan pilih **Mengaktifkan mod luar talian**. Aplikasi memuat turun semua fail dan memastikannya sentiasa disegerakkan dengan versi awan secara automatik.
+Gunakan ciri Mod Luar Talian. Ketik **Lebih banyak tindakan** pada mana-mana folder awan dan pilih **Aktifkan mod luar talian**. Aplikasi memuat turun semua fail dan memastikannya sentiasa disegerakkan dengan versi awan secara automatik.
 {{% /ls-details %}}

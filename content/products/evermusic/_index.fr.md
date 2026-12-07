@@ -391,7 +391,7 @@ Actuellement, l'application prend en charge les services cloud les plus populair
 
 {{% ls-details title="Comment utiliser l'égaliseur ?" closed="true" %}}
 - Ouvrez l'écran du Lecteur Audio.<br>
-- Appuyez sur l'icône "Égaliseur" en bas de l'écran.<br>
+- Appuyez sur l'icône "Égaliseur audio" en bas de l'écran.<br>
 - Activez l'interrupteur dans le coin supérieur droit de l'écran de l'égaliseur pour l'activer.<br>
 - Sélectionnez l'un des préréglages disponibles (rock, pop, dance, disco..) ou modifiez les curseurs de l'égaliseur pour créer votre propre préréglage.<br><br>
 
@@ -416,7 +416,7 @@ Tutoriel complet disponible ici :<br>
  • L'application analysera continuellement les changements. Les nouveaux fichiers ajoutés au dossier en ligne seront automatiquement téléchargés.<br><br>
 
 - Configurer le délai d'analyse :<br>
- • Allez dans "Réglages" > "Gestionnaire de fichiers" > "Dossiers hors ligne" > "Intervalle de temps" pour définir la fréquence d'analyse.<br><br>
+ • Allez dans "Paramètres" > "Gestionnaire de fichiers" > "Intervalle de synchronisation des dossiers hors ligne" pour définir la fréquence d'analyse.<br><br>
 
 - Synchronisation manuelle :<br>
  • Pour synchroniser manuellement, allez dans "Réglages" > "Gestionnaire de fichiers" > "Dossiers hors ligne" > "Dossiers hors ligne synchronisés".<br>
@@ -427,7 +427,7 @@ Tutoriel complet disponible ici :<br>
 
 {{% ls-details title="Comment écouter de la musique téléchargée localement sur iPhone ?" closed="true" %}}
 Une fois l'application installée, ouvrez l'écran "Fichiers Locaux" et faites défiler vers le bas jusqu'à la section "Fichiers sur cet iPhone".<br>
-De là, choisissez "Ouvrir des fichiers..." si vous devez sélectionner plusieurs fichiers audio ou "Ouvrir un dossier..." si vous voulez choisir un dossier musical.<br>
+De là, choisissez "Ouvrir les fichiers..." si vous devez sélectionner plusieurs fichiers audio ou "Ouvrir un dossier..." si vous voulez choisir un dossier musical.<br>
 L'application analysera le contenu du dossier et tous les fichiers audio trouvés seront sélectionnés.<br>
 Naviguez vers votre dossier musical, appuyez sur "Ouvrir" pour confirmer votre sélection et les fichiers seront ajoutés à la file d'attente du lecteur.<br>
 Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application.<br><br>
@@ -441,15 +441,15 @@ Naviguez vers le dossier souhaité et appuyez sur "Ouvrir" pour confirmer.<br>
 Votre dossier sera ajouté aux "Fichiers Favoris", offrant un accès rapide à votre musique.<br><br>
 
 **Importer des fichiers locaux dans la bibliothèque musicale**<br>
-Si vous préférez organiser vos fichiers locaux dans votre bibliothèque musicale, ouvrez l'écran "Bibliothèque Musicale", appuyez sur le bouton trois points dans le coin supérieur droit et sélectionnez "+" (Ajouter de la Musique).<br>
-Choisissez l'élément de menu "Fichiers Locaux", faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir des Fichiers...".<br>
+Si vous préférez organiser vos fichiers locaux dans votre bibliothèque musicale, ouvrez l'écran "Bibliothèque", appuyez sur le bouton trois points dans le coin supérieur droit et sélectionnez "+" (Ajouter de la Musique).<br>
+Choisissez l'élément de menu "Fichiers Locaux", faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir les fichiers...".<br>
 Sélectionnez les fichiers que vous souhaitez ajouter et appuyez sur "Ouvrir" pour confirmer.<br>
 L'application analysera les fichiers sélectionnés et les ajoutera à votre bibliothèque musicale, les organisant par métadonnées telles qu'artiste, album et genre.<br><br>
 
 **Ajouter des fichiers locaux à une playlist**<br>
 Pour ajouter des fichiers locaux à une playlist, ouvrez l'écran "Playlists" et appuyez sur le bouton plus dans le coin supérieur droit.<br>
 Sélectionnez "+" (Nouvelle Playlist), entrez un nom pour votre nouvelle playlist, et sur l'écran suivant, sélectionnez l'option "Fichiers Locaux".<br>
-Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir des Fichiers...".<br>
+Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir les fichiers...".<br>
 Sélectionnez les fichiers audio que vous souhaitez ajouter et appuyez sur "Ouvrir" pour confirmer.<br>
 Les fichiers seront ajoutés à votre playlist, où vous pouvez modifier l'ordre des chansons et effectuer d'autres actions en utilisant le bouton plus.<br><br>
 
@@ -459,9 +459,9 @@ Avec ces étapes simples, vous pouvez libérer tout le potentiel de votre iPhone
 {{% /ls-details %}}
 
 {{% ls-details title="Comment reprendre une playlist là où je l'ai laissée ?" closed="true" %}}
-Tout d'abord, assurez-vous que "Sauvegarder l'État du Lecteur Audio" est activé dans Réglages > Lecteur Audio > Général.<br>
-Lorsque vous passez à une autre playlist et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : "Rechercher", "Continuer la Lecture", "Tout Lire" et "Tout Mélanger".<br>
-Appuyez sur "Continuer la Lecture" pour reprendre la playlist depuis le dernier état sauvegardé et la position du média.<br>
+Tout d'abord, assurez-vous que "Enregistrer la file d’attente de lecture" et "Enregistrer la position de lecture" sont activés dans Réglages > Lecteur Audio > Général.<br>
+Lorsque vous passez à une autre playlist et revenez, vous verrez quatre actions dans la barre d'outils supérieure sous la pochette de l'album : "Rechercher", "Continuer la lecture", "Lire tout" et "Tout lire en aléatoire".<br>
+Appuyez sur "Continuer la lecture" pour reprendre la playlist depuis le dernier état sauvegardé et la position du média.<br>
 {{% /ls-details %}}
 
 {{% ls-details title="Comment voir les paroles des chansons dans Evermusic ?" closed="true" %}}
@@ -469,7 +469,7 @@ Vous pouvez voir les paroles intégrées des pistes dans l'application Evermusic
 1. Lancez la lecture d'un fichier audio en appuyant dessus.<br>
 2. Ouvrez le lecteur audio en plein écran.<br>
 3. Appuyez sur le bouton "Plus d'Actions" dans le coin supérieur droit pour voir le menu d'actions supplémentaires.<br>
-4. Sélectionnez l'élément de menu "Voir les Commentaires".<br>
+4. Sélectionnez l'élément de menu "Paroles".<br>
 5. Sur l'écran des commentaires de la piste, vous avez trois modes que vous pouvez changer en faisant glisser vers la droite : "Commentaires", "Paroles Intégrées" et "Fichier LRC".<br><br>
 
 **Modes** :<br>
@@ -483,10 +483,10 @@ Vous pouvez voir les paroles intégrées des pistes dans l'application Evermusic
 {{% ls-details title="Comment transférer de la musique vers Evermusic depuis mon ordinateur ?" closed="true" %}}
 Vous pouvez connecter votre ordinateur ou NAS personnel via les protocoles SMB, WebDAV ou DLNA. Alternativement, utilisez iTunes File Sharing pour transférer de la musique.<br><br>
 
-Pour connecter un ordinateur via le protocole **SMB**, appuyez sur "Connecter un service cloud" → SMB.<br>
+Pour connecter un ordinateur via le protocole **SMB**, appuyez sur "Connecter un stockage cloud" → SMB.<br>
 Entrez l'adresse IP de l'ordinateur et le nom du dossier partagé dans le champ URL au format smb://computer-ip-address/shared-folder-name,<br>
 entrez l'identifiant et le mot de passe et appuyez sur "Terminé".<br>
-Si la connexion réussit, vous verrez le stockage connecté dans la section "Services cloud".<br><br>
+Si la connexion réussit, vous verrez le stockage connecté dans la section "Stockage cloud".<br><br>
 
 Tutoriel complet disponible ici :<br>
 [Transférer vos fichiers de l'ordinateur vers l'iPhone via le protocole SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -499,7 +499,7 @@ Tutoriel complet disponible ici :<br>
 
 **Wi-Fi Drive** est une technologie populaire qui vous permet de transférer des fichiers de votre ordinateur vers un appareil iOS sans fil via un navigateur de bureau.<br>
 Pour utiliser cette fonctionnalité, votre appareil et votre ordinateur doivent être connectés au même réseau Wi-Fi.<br>
-Ouvrez "Connexions" → "Ordinateur" → "Connecter via Wi-Fi" et activez le serveur.<br>
+Ouvrez "Connexions" → "Ordinateur" → "Se connecter en utilisant le Wi-Fi" et activez le serveur.<br>
 Ensuite, ouvrez un navigateur de bureau et entrez l'URL de l'application.<br>
 Vous pouvez glisser-déposer des fichiers de votre ordinateur vers la page web ouverte et ils apparaîtront sur l'appareil.<br><br>
 
@@ -533,7 +533,7 @@ Une fois que vous avez ajouté un compte réseau, vous pouvez télécharger votr
 **Pour activer le mode hors ligne pour Artiste/Playlist/Album/Genre**<br>
 – Ouvrez l'écran Artistes/Albums/Playlists/Genres<br>
 – Appuyez sur la case "Mode hors ligne"<br>
-– L'Artiste/Album/Playlist/Genre hors ligne apparaîtra dans la section "Musique hors ligne" de la bibliothèque musicale<br><br>
+– L'Artiste/Album/Playlist/Genre hors ligne apparaîtra dans la section "Fichiers locaux" de la bibliothèque<br><br>
 
 Instructions plus détaillées sur le mode hors ligne disponibles ici :<br>
 [Écouter de la musique hors ligne dans Evermusic et Flacbox : Télécharger et synchroniser depuis le cloud vers les fichiers locaux](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>

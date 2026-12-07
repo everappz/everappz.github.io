@@ -65,12 +65,12 @@ Postupujte podle těchto kroků pro povolení bezproblémového přístupu mezi 
 
 *Pokud se váš počítač zobrazí v sekci "Dostupná zařízení":*
 
-Pokud je váš počítač viditelný v sekci "Dostupná zařízení" a v předchozím kroku jste vybrali "Všichni: Pouze čtení", jednoduše klepněte na svůj počítač a připojí se automaticky.
+Pokud je váš počítač viditelný po klepnutí na "Dostupná zařízení" v sekci "Místní síť" a v předchozím kroku jste vybrali "Všichni: Pouze čtení", jednoduše klepněte na svůj počítač a připojí se automaticky.
 
 *Pokud se váš počítač nezobrazí automaticky:*
 
-1. Klepněte na "Připojit cloudovou službu".
-2. Vyberte "SMB" na obrazovce "Připojit cloudovou službu".
+1. Klepněte na "Připojit cloudové úložiště".
+2. Vyberte "SMB" na obrazovce "Připojit cloudové úložiště".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Pokud je váš počítač viditelný v sekci "Dostupná zařízení" a v předch
   width="400"
 >}}
 
-6. Po připojení počítače pomocí protokolu SMB se zobrazí v sekci "Cloudové služby" na obrazovce "Připojení".
+6. Po připojení počítače pomocí protokolu SMB se zobrazí v sekci "Cloudové úložiště" na obrazovce "Připojení".
 7. Otevřete připojenou službu a přejděte do požadované složky.
 
   {{< figure
@@ -126,7 +126,7 @@ Někdy můžete narazit na problémy se složkami obsahujícími speciální zna
 
 2. **Použití systémového menu pro otevření souborů:**  
    • Přejděte na "Místní soubory".  
-   • Přejděte dolů do sekce "Soubory na tomto zařízení".  
+   • Přejděte dolů do sekce "Soubory v tomto zařízení".  
    • Klepněte na "Otevřít soubory..." nebo "Otevřít složky...".  
    • Najděte svůj server a vyberte soubory nebo složky, které potřebujete.  
    • Klepněte na "Otevřít" pro potvrzení výběru.

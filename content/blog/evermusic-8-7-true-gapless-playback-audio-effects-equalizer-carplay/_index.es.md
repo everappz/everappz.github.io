@@ -38,27 +38,27 @@ Evermusic 8.7 añade cinco efectos de audio en tiempo real que puedes apilar sob
 
 Cada efecto viene con una **biblioteca cuidada de preajustes** para conseguir un gran sonido con un toque, y Evermusic **recuerda tus ajustes exactos** entre sesiones. Ajusta cualquier control y el efecto cambia a un estado **Manual**, así siempre sabes cuándo te has alejado de un preajuste.
 
-### Reverberación
+### Reverb
 
-Añade una sensación de espacio, desde una sala ceñida hasta una catedral. Construida sobre el `AVAudioUnitReverb` de Apple, ofrece **13 preajustes de espacio** (Sala pequeña, Salón mediano, Placa, Catedral y más) más un control de **mezcla húmedo/seco** de 0 a 100 %, para que decidas cuánto espacio añadir.
+Añade una sensación de espacio, desde una sala ceñida hasta una catedral. Construida sobre el `AVAudioUnitReverb` de Apple, ofrece **13 preajustes de espacio** (Small Room, Medium Hall, Plate, Cathedral y más) más un control de **mezcla húmedo/seco** de 0 a 100 %, para que decidas cuánto espacio añadir.
 
 ### Delay (eco)
 
-Un eco clásico con **10 preajustes**: Slapback, Eco de cinta, Dub, Ambiental y otros. Puedes ajustar el **tiempo de delay** (hasta 2 segundos), la **realimentación** (cuántas repeticiones), un **corte de paso bajo** para calentar las repeticiones y la **mezcla húmedo/seco**.
+Un eco clásico con **10 preajustes**: Slapback, Tape Echo, Dub, Ambient y otros. Puedes ajustar el **tiempo de delay** (hasta 2 segundos), la **realimentación** (cuántas repeticiones), un **corte de paso bajo** para calentar las repeticiones y la **mezcla húmedo/seco**.
 
-### Distorsión
+### Distortion
 
 Desde una aspereza sutil hasta la destrucción lo-fi total, impulsada por `AVAudioUnitDistortion` con **22 preajustes de carácter** (Bit Brush, Cellphone Concert, Radio Tower y más), un control de impulso de **preganancia** y una mezcla húmedo/seco para que reintegres el efecto en la señal limpia.
 
-### Compresor
+### Compressor
 
-Un procesador de dinámica (el `AUDynamicsProcessor` de Apple) que iguala los pasajes fuertes y suaves. Expone el conjunto completo de controles profesionales (**umbral, relación/margen, ataque, liberación, expansión y ganancia de compensación**) con **10 preajustes** afinados para situaciones reales: Voz / Podcast, Madrugada, Diálogo de película, Igualación de streaming y Sonoridad máxima, entre ellos.
+Un procesador de dinámica (el `AUDynamicsProcessor` de Apple) que iguala los pasajes fuertes y suaves. Expone el conjunto completo de controles profesionales (**umbral, relación/margen, ataque, liberación, expansión y ganancia de compensación**) con **10 preajustes** afinados para situaciones reales: Voice / Podcast, Late Night, Movie Dialog, Streaming Match y Maximum Loudness, entre ellos.
 
 ### Crossfeed
 
 El crossfeed hace que la escucha con auriculares suene más natural mezclando un poco del canal izquierdo en el derecho y viceversa, tal como tus oídos oyen altavoces reales. Está construido sobre el conocido algoritmo **Bauer stereophonic-to-binaural (bs2b)**, con control sobre el **nivel de crossfeed** y la **frecuencia de corte**, y **6 preajustes** que incluyen las configuraciones favoritas de los audiófilos *Chu Moy* y *Jan Meier*. Es especialmente bueno en mezclas estéreo antiguas de los años 60 y 70 con panoramización extrema.
 
-## Normalización de volumen
+## Normalización del volumen
 
 ¿Alguna vez has creado una lista de reproducción donde una pista retumba y la siguiente es un susurro? La normalización de volumen lo soluciona. Evermusic 8.7 usa la **medición de sonoridad EBU R128** (el mismo estándar ITU-R BS.1770 que se emplea en la radiodifusión y en los servicios de streaming) para medir la sonoridad percibida real de cada pista y dirigirla suavemente hacia un objetivo constante.
 
@@ -66,10 +66,10 @@ A diferencia de ReplayGain, **no** requiere ninguna etiqueta en tus archivos y *
 
 Cuatro preajustes cubren los casos comunes:
 
-- **Ligero**: nivelación suave (objetivo −20 LUFS).
-- **Estándar**: el valor predeterminado, sonoridad al estilo del streaming (objetivo −16 LUFS, hasta +12 dB de aumento para pistas silenciosas).
-- **Fuerte**: igualación agresiva para bibliotecas muy heterogéneas (objetivo −14 LUFS).
-- **Noche**: más silencioso y constante para escucha nocturna a bajo volumen (objetivo −23 LUFS).
+- **Light**: nivelación suave (objetivo −20 LUFS).
+- **Standard**: el valor predeterminado, sonoridad al estilo del streaming (objetivo −16 LUFS, hasta +12 dB de aumento para pistas silenciosas).
+- **Strong**: igualación agresiva para bibliotecas muy heterogéneas (objetivo −14 LUFS).
+- **Night**: más silencioso y constante para escucha nocturna a bajo volumen (objetivo −23 LUFS).
 
 Ya no necesitas tocar el volumen entre canciones.
 
@@ -138,7 +138,7 @@ Sí. A partir de Evermusic 8.7, la reproducción es realmente sin cortes: no hay
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué efectos de audio incluye Evermusic 8.7?" closed="true" %}}
-Cinco efectos en tiempo real: **reverberación** (13 preajustes de espacio, mezcla húmedo/seco), **delay/eco** (10 preajustes con tiempo de delay, realimentación, paso bajo y mezcla), **distorsión** (22 preajustes de carácter con preganancia y mezcla), **compresor** (un procesador de dinámica completo con umbral, relación, ataque, liberación, expansión y ganancia de compensación, más 10 preajustes) y **crossfeed** (crossfeed para auriculares Bauer bs2b con controles de nivel y corte y 6 preajustes). Cada efecto viene con preajustes cuidados, y tus ajustes personalizados se recuerdan entre sesiones.
+Cinco efectos en tiempo real: **Reverb** (13 preajustes de espacio, mezcla húmedo/seco), **Delay/Echo** (10 preajustes con tiempo de delay, realimentación, paso bajo y mezcla), **Distortion** (22 preajustes de carácter con preganancia y mezcla), **Compressor** (un procesador de dinámica completo con umbral, relación, ataque, liberación, expansión y ganancia de compensación, más 10 preajustes) y **Crossfeed** (crossfeed para auriculares Bauer bs2b con controles de nivel y corte y 6 preajustes). Cada efecto viene con preajustes cuidados, y tus ajustes personalizados se recuerdan entre sesiones.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Qué es el crossfeed y por qué lo usaría?" closed="true" %}}
@@ -146,7 +146,7 @@ El crossfeed mezcla una pequeña cantidad filtrada de cada canal estéreo en el 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Cómo funciona la normalización de volumen en Evermusic?" closed="true" %}}
-Evermusic 8.7 mide la sonoridad percibida de cada pista usando el estándar EBU R128 (ITU-R BS.1770) en tiempo real y ajusta suavemente el nivel hacia un objetivo constante para que las pistas no den saltos de volumen. No requiere etiquetas de ReplayGain ni altera tus archivos. Hay cuatro preajustes disponibles (Ligero (−20 LUFS), Estándar (−16 LUFS), Fuerte (−14 LUFS) y Noche (−23 LUFS)) y la normalización se restablece de forma limpia cuando avanzas o cambias de pista.
+Evermusic 8.7 mide la sonoridad percibida de cada pista usando el estándar EBU R128 (ITU-R BS.1770) en tiempo real y ajusta suavemente el nivel hacia un objetivo constante para que las pistas no den saltos de volumen. No requiere etiquetas de ReplayGain ni altera tus archivos. Hay cuatro preajustes disponibles (Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) y Night (−23 LUFS)) y la normalización se restablece de forma limpia cuando avanzas o cambias de pista.
 {{% /ls-details %}}
 
 {{% ls-details title="¿La normalización de volumen de Evermusic es lo mismo que ReplayGain?" closed="true" %}}

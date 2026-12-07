@@ -41,7 +41,7 @@ Flacbox można pobrać za darmo i działa na iPhonie, iPadzie oraz Macu.
 Wybierz sposób, który jest dla Ciebie najwygodniejszy:
 
 - **Wi-Fi Drive** — otwórz Połączenia, następnie Komputer, następnie Połącz przez Wi-Fi i przeciągnij pliki z dowolnej przeglądarki na komputerze. Zobacz [poradnik Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
-- **Chmura** — połącz iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive i 20 innych, a następnie strumieniuj prosto z chmury.
+- **Pamięć w chmurze** — połącz iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive i 20 innych, a następnie strumieniuj prosto z chmury.
 - **NAS lub komputer** — połącz przez SMB, WebDAV, DLNA, FTP, SFTP lub NFS (Synology, QNAP, WD My Cloud, Time Capsule lub dowolny udział Samba). Pełna lista znajduje się w [poradniku Połączeń](/docs/guide/flacbox/flacbox-guide-connections).
 - **Pendrive USB** — podłącz SanDisk iXpand lub dowolny czytnik zewnętrzny i odtwarzaj [prosto z dysku](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), bez importowania.
 - **Udostępnianie plików iTunes lub Finder** — przez kabel Lightning lub USB-C.
@@ -71,11 +71,11 @@ To łącznie ponad 120 formatów, co obejmuje praktycznie wszystko w nowoczesnej
 
 ## Trzy silniki audio, w tym silnik BASS
 
-Silnik odtwarzania możesz wybrać w Ustawieniach, następnie Odtwarzacz audio, następnie Kodek audio:
+Silnik odtwarzania możesz wybrać w Ustawieniach, następnie Odtwarzacz audio, następnie Ogólne, następnie Silnik odtwarzania:
 
-- **System Codec + FFmpeg** — maksymalna kompatybilność i stabilność.
-- **FFmpeg** — wymusza ścieżkę FFmpeg, która odblokowuje korekcję wysokości dźwięku oraz niestandardową częstotliwość próbkowania wyjścia.
-- **Silnik BASS™** — profesjonalny rdzeń odtwarzania dodany w [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odblokowuje efekty audio w czasie rzeczywistym, procesor DSP, wizualizer muzyki, odtwarzanie tracker i MOD oraz przepróbkowywanie wysokiej jakości. Dodaje również niezależną kontrolę wysokości dźwięku (±60 semitonów) oraz kontrolę tempa (0.1× do 4×).
+- **Standardowy** — maksymalna kompatybilność i stabilność.
+- **Uniwersalny** — wymusza ścieżkę FFmpeg, która odblokowuje korekcję wysokości dźwięku oraz niestandardową częstotliwość próbkowania wyjścia.
+- **Efekty dźwiękowe** — profesjonalny rdzeń odtwarzania BASS™ dodany w [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odblokowuje efekty audio w czasie rzeczywistym, procesor DSP, wizualizer muzyki, odtwarzanie tracker i MOD oraz przepróbkowywanie wysokiej jakości. Dodaje również niezależną kontrolę wysokości dźwięku (±60 semitonów) oraz kontrolę tempa (0.1× do 4×).
 
 ## 10-pasmowy korektor, wzmocnienie basów i przedwzmacniacz
 
@@ -89,10 +89,10 @@ Flacbox zawiera 10-pasmowy korektor graficzny z presetami w stylu iPoda, takimi 
 
 Gdy silnik BASS jest włączony, otrzymujesz jedenaście efektów w czasie rzeczywistym, które możesz nakładać i regulować podczas odtwarzania muzyki. Nic nie jest ponownie kodowane, a wyłączenie efektu natychmiast przywraca oryginalny dźwięk:
 
-- **Pogłos** — od małego pokoju po katedrę.
-- **Opóźnienie i echo multi-tap** — od krótkiego slapback po długi, ambientowy ogon.
+- **Reverb** — od małego pokoju po katedrę.
+- **Delay i multi-tap echo** — od krótkiego slapback po długi, ambientowy ogon.
 - **Crossfeed** — miesza kanały stereo, dzięki czemu słuchawki brzmią bardziej jak prawdziwe głośniki przy mocno rozpanoramowanych miksach.
-- **Kompresor** — wyrównuje głośne i ciche fragmenty, co świetnie sprawdza się w samochodzie lub na siłowni.
+- **Compressor** — wyrównuje głośne i ciche fragmenty, co świetnie sprawdza się w samochodzie lub na siłowni.
 - **Chorus, Flanger, Phaser, Auto-Wah, Distortion i Stereo Rotation** — kreatywne efekty modulacji i charakteru.
 
 Flacbox ma również automatyczne wyrównywanie głośności oparte na profesjonalnym standardzie głośności EBU R128. Albumy i losowo odtwarzane listy grają na stałym poziomie, więc nie musisz ciągle sięgać po regulację głośności. Zawiera presety Light, Standard, Strong i Night.
@@ -119,7 +119,7 @@ Gdy chcesz mieć muzykę przy sobie, wbudowany menedżer pobierania zapisuje ca�
 
 - **Uporządkowana biblioteka** — pogrupowana według Utworów, Albumów, Wykonawców albumów, Wykonawców, Gatunków i Kompozytorów, z szybkim wyszukiwaniem działającym offline.
 - **Edytor tagów ID3** — napraw bałaganiące metadane i uszkodzone kodowania (cyrylica, japoński, chiński) i zapisz zmiany z powrotem do pliku.
-- **Listy odtwarzania** — twórz, zmieniaj kolejność, importuj i eksportuj M3U, M3U8 oraz CUE i udostępniaj je offline.
+- **Playlisty** — twórz, zmieniaj kolejność, importuj i eksportuj M3U, M3U8 oraz CUE i udostępniaj je offline.
 - **Apple CarPlay** — dedykowany ekran samochodowy dla biblioteki, chmury, muzyki lokalnej i offline, z korektorem na pokładzie.
 - **AirPlay 2 i Chromecast** — przesyłaj do HomePodów, Apple TV i głośników z obsługą Cast.
 - **Narzędzia do audiobooków** — wiele zakładek, regulowana prędkość, wyłącznik czasowy oraz wznawianie od miejsca, w którym przerwałeś.

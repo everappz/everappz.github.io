@@ -92,27 +92,27 @@ Aplicațiile noastre muzicale oferă două metode principale pentru a face muzic
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integrare cu biblioteca muzicală:**
-   - Toate fișierele descărcate sunt adăugate la biblioteca muzicală. Gestionați setările bibliotecii muzicale atingând meniul de mai multe acțiuni din colțul din dreapta sus al secțiunii Bibliotecă muzicală și selectând **Setări**.
+   - Toate fișierele descărcate sunt adăugate la biblioteca muzicală. Gestionați setările bibliotecii muzicale atingând meniul de mai multe acțiuni din colțul din dreapta sus al secțiunii Bibliotecă și selectând **Setări**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Utilizarea cache-ului playerului audio
 
-Ultima opțiune pentru descărcarea fișierelor din cloud este utilizarea cache-ului playerului audio. Iată cum funcționează: activați cache-ul playerului audio în setările aplicației (Player audio > Cache player audio).
+Ultima opțiune pentru descărcarea fișierelor din cloud este utilizarea cache-ului playerului audio. Iată cum funcționează: activați cache-ul playerului audio în setările aplicației (Player audio > Cache de redare).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Setați dimensiunea cache-ului astfel încât fișierele vechi să fie eliminate automat, iar fișierele noi să fie descărcate în folderul Fișiere locale > Player audio. Când începeți să redați muzică din cloud, aplicația va descărca automat în avans piesa următoare din coadă, asigurând tranziții line între piese.
+- Setați dimensiunea cache-ului astfel încât fișierele vechi să fie eliminate automat, iar fișierele noi să fie descărcate în folderul Fișiere locale > Cache de redare. Când începeți să redați muzică din cloud, aplicația va descărca automat în avans piesa următoare din coadă, asigurând tranziții line între piese.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Activați cache-ul playerului audio:**
-   - Accesați Setări - Player audio - Cache player audio pentru a activa cache-ul.
-   - Setați dimensiunea cache-ului astfel încât fișierele vechi să fie eliminate automat și fișierele noi să fie descărcate în folderul Fișiere locale - Player audio.
+   - Accesați Setări - Player audio - Cache de redare pentru a activa cache-ul.
+   - Setați dimensiunea cache-ului astfel încât fișierele vechi să fie eliminate automat și fișierele noi să fie descărcate în folderul Fișiere locale - Cache de redare.
    - Când redați muzică din cloud, aplicația va descărca în avans piesa următoare pentru a asigura tranziții line.
 
 2. **Verificați locația cache-ului:**
-   - Verificați locația cache-ului playerului audio selectând **Afișare în folder** pe ecranul de setări.
+   - Verificați locația cache-ului playerului audio selectând **Afișați în folder** pe ecranul de setări.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_c92f2b1d0a404415b6b168eb32a6cc93~mv2.png)
 
@@ -121,14 +121,14 @@ Ultima opțiune pentru descărcarea fișierelor din cloud este utilizarea cache-
 Aplicația oferă mai multe opțiuni pentru descărcarea fișierelor: Mod offline, Descărcare directă și Cache player audio. Pentru a evita duplicatele, folosiți o singură metodă. În plus, dacă o piesă se află în mai multe colecții (cum ar fi albume sau liste de redare) și activați Modul offline pentru ambele, piesa va fi descărcată de două ori, deoarece Modul offline funcționează independent pentru fiecare colecție.
 
 1. **Gestionarea copiilor multiple:**
-   - Evitați să aveți copii multiple ale aceluiași fișier folosind opțiunea **Afișare în folder** pentru a localiza fișierele și a gestiona duplicatele.
+   - Evitați să aveți copii multiple ale aceluiași fișier folosind opțiunea **Afișați în folder** pentru a localiza fișierele și a gestiona duplicatele.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eca9e05a545e4cbe99ba76c0a998b880~mv2.png)
 
 ## Depanare și sfaturi
 
 1. **Copii multiple ale fișierelor:**
-   - Fiți conștienți că activarea mai multor moduri de descărcare (de exemplu, cache player audio, descărcare folder, mod offline pentru foldere cloud, liste de redare, albume, artiști) poate duce la fișiere duplicate. Folosiți **Afișare în folder** pentru a localiza și gestiona aceste fișiere.
+   - Fiți conștienți că activarea mai multor moduri de descărcare (de exemplu, cache player audio, descărcare folder, mod offline pentru foldere cloud, liste de redare, albume, artiști) poate duce la fișiere duplicate. Folosiți **Afișați în folder** pentru a localiza și gestiona aceste fișiere.
 
 2. **Transferuri în fundal:**
    - Asigurați-vă că transferurile în fundal sunt activate în setări pentru a menține descărcările în execuție chiar și când aplicația nu este activă.

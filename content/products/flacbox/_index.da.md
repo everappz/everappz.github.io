@@ -8,7 +8,7 @@ keywords: ["FLAC-afspiller iPhone", "tabsfri musikafspiller", "hi-res lydafspill
 tags: ["FLAC-afspiller", "Hi-Res lyd", "offline afspilning", "cloud-musik", "DSD-lyd", "Mac-apps", "iPhone-apps", "USB-lyd iOS", "musikfilhåndtering", "lyd-equalizer", "metadata-editor", "MP3-afspiller", "SMB-afspiller", "Chromecast-musik", "CarPlay musikafspiller", "multi-format support", "musikstreaming", "lydbibliotek-håndtering"]
 appStoreUrl: "https://apps.apple.com/app/apple-store/id1097564256?pt=95781850&ct=everappzcom&mt=8"
 appStoreId: "1097564256"
-features: "Hi-Res FLAC/DSD/APE/ALAC-afspilning, Cloud-streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Lyd-equalizer med forudindstillinger, Crossfade og gapless afspilning, M3U-playliste import/eksport, Sangtekst-visning, Lyd-bogmærker, Apple CarPlay, AirPlay og Chromecast, SMB/WebDAV/DLNA-support, USB-flashdrev afspilning, Last.fm scrobbling, Indbygget tag-editor"
+features: "Hi-Res FLAC/DSD/APE/ALAC-afspilning, Cloud-streaming (iCloud, Google Drive, Dropbox, OneDrive, MEGA, Box), Lyd-equalizer med forudindstillinger, Gapless afspilning, M3U-playliste import/eksport, Sangtekst-visning, Lyd-bogmærker, Apple CarPlay, AirPlay og Chromecast, SMB/WebDAV/DLNA-support, USB-flashdrev afspilning, Last.fm scrobbling, Indbygget tag-editor"
 screenshots:
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/3.png"
   - "https://everappz.com/products/flacbox/screenshots/2048x2732/4.png"
@@ -116,7 +116,7 @@ Komplette funktioner
   {{< ls-feature-card title="Tabsfri og hi-res lyd" subtitle="Afspil tabsfrie og hi-res formater som FLAC, ALAC, WAV, AIFF, APE, WV og DSF (DSD), plus MP3, AAC, OGG og OPUS, ved samplerater op til 384 kHz." icon="music-note" >}}
   {{< ls-feature-card title="Tracker- og MOD-musik" subtitle="Afspil klassisk tracker- og modulmusik nativt, inklusive MOD, XM, IT og S3M fra chiptune- og demoscene-miljøet, som de fleste afspillere ikke kan åbne." icon="table" >}}
 
-  {{< ls-feature-card title="Lyd-engines" subtitle="Vælg mellem tre afspilnings-engines: den almindelige system-engine, en alsidig FFmpeg-engine og den professionelle BASS™-engine, der låser op for effekter, DSP og visuals." icon="switch-horizontal" >}}
+  {{< ls-feature-card title="Lyd-engines" subtitle="Vælg mellem tre afspilnings-engines: den almindelige system-engine, en alsidig FFmpeg-engine og den professionelle BASS™-engine, der låser op for lydeffekter og DSP." icon="switch-horizontal" >}}
   {{< ls-feature-card title="Lydeffekter" subtitle="Form din lyd i realtid med rumklang, delay, ekko, chorus, flanger, phaser, auto-wah, forvrængning, en kompressor og naturlig hovedtelefon-crossfeed." icon="lightning-bolt" >}}
   {{< ls-feature-card title="DSP-kæde" subtitle="Byg din egen signalkæde i realtid af professionelle filtre og EQ-bånd, saturation og en bit crusher, plus kreative processorer som tremolo og stereobredde." icon="chip" >}}
 
@@ -317,26 +317,26 @@ Du kan justere scanhastigheden for hurtigere indlæsning, selvom det kan øge en
 Metadatalæseren **ændrer ikke** dine originale lydfiler i skyen eller lokalt lager. Hvis du vil redigere tags, brug den indbyggede tag-editor fra filens indstillingsmenu.<br><br>
 
 Hvis baggrundssynkronisering er aktiveret, fortsætter metadatalæseren med at køre, selv når appen er i baggrunden, men husk at iOS kan suspendere den, hvis den bruger for meget energi.<br>
-For store biblioteker anbefales det at synkronisere metadata på desktop-versionen og bruge funktionen **datasikkerhedskopiering og gendannelse** til at overføre dem til din mobile enhed.<br><br>
+For store biblioteker anbefales det at synkronisere metadata på desktop-versionen og bruge funktionen **Sikkerhedskopiering og gendannelse** til at overføre dem til din mobile enhed.<br><br>
 
 Brug handlingen **'Genindlæs metadata'** for at tvinge en fuld metadata-opdatering på tværs af dit bibliotek.<br><br>
 
-**Online musiksynkronisering**<br>
+**Scanning af cloud-lagring**<br>
 Online synkronisering lader dig tilføje musik fra cloud-lagring til dit bibliotek automatisk.<br>
-Gå til **Musikbibliotek-indstillinger → Synkroniseringsmapper**, vælg mapperne der skal scannes, og appen finder og tilføjer understøttede lydfiler.<br><br>
+Gå til **Indstillinger → Bibliotek → Scanning af cloud-lagring → Cloud-mapper**, vælg mapperne der skal scannes, og appen finder og tilføjer understøttede lydfiler.<br><br>
 
-Online synkronisering virker **kun når appen er aktiv**, så det er bedst at lade appen være åben, tilsluttet strøm, og aktivere **"Altid aktiv skærm"** i indstillinger for hurtigere synkronisering.<br>
+Online synkronisering virker **kun når appen er aktiv**, så det er bedst at lade appen være åben, tilsluttet strøm, og aktivere **"Forhindr skærmlås"** i indstillinger for hurtigere synkronisering.<br>
 Du kan også gøre dette på desktop og derefter overføre biblioteket til mobil med sikkerhedskopiering og gendannelse.<br>
-Synkroniseringsfrekvens kan konfigureres (f.eks. "straks" starter synkronisering hver gang appen åbnes).
+Synkroniseringsfrekvens kan konfigureres (f.eks. "Øjeblikkeligt" starter synkronisering hver gang appen åbnes).
 
-**Offline musiksynkronisering**<br>  
+**Scanning af lokal lagring**<br>  
 Dette scanner alle mapper inde i appens **Documents**-mappe og tilføjer understøttede lokale filer til musikbiblioteket.<br>
 Filer uden for appens sandbox (på grund af iOS/macOS-sikkerhed) skal tilføjes manuelt.<br>
 Kør offline synkronisering periodisk for at holde biblioteket opdateret med dine lokale filer.<br><br>
 
-**Offline-mapper**<br>  
+**Offlinemapper**<br>  
 Aktivering af offline-tilstand for ethvert album, kunstner, genre, playliste eller fjernmappe downloader alle filer i den gruppe til offline-adgang.<br>
-De gemmes under sektionen **Offline-mapper**.<br><br>
+De gemmes under sektionen **Offlinemapper**.<br><br>
 
 Nye filer tilføjet til den samme fjernmappe vil automatisk blive downloadet.<br>
 For at **manuelt gensynkronisere**, tryk på tre-prik menuen og vælg **"Synkroniser"**.<br><br>
@@ -358,14 +358,14 @@ Start Flacbox ved at trykke på ikonet på din enheds startskærm.<br><br>
 
 **Tilslut din cloud-tjeneste**<br>
 • Åbn fanen **Forbindelser**.<br>
-• Vælg **Tilslut en cloud-tjeneste** fra menuen.<br>
+• Vælg **Opret forbindelse til en cloud-lagring** fra menuen.<br>
 • Vælg den ønskede cloud-tjeneste fra listen.<br>
 • Indtast dine legitimationsoplysninger og tryk **Færdig**.<br><br>
 
 **Importer filer fra din enhed**<br>
 Du kan importere filer fra din enhed, et eksternt USB-flashdrev, en computer eller en NAS.<br>
 • Åbn fanen **Lokale filer**.<br>
-• Tryk på **Åbn filer...** eller **Åbn mapper...** fra menuen **Filer på denne enhed**.<br>
+• Tryk på **Åbn filerne...** eller **Åbn mapperne...** fra menuen **Filer på denne enhed**.<br>
 • Vælg filer eller mapper fra din enhed.<br>
 • Tryk **Åbn** for at importere filer til appen.<br><br>
 
@@ -379,13 +379,13 @@ Du har to muligheder for at tilføje musik til Flacbox: manuel tilføjelse eller
 • For at gøre numre tilgængelige offline, brug den indbyggede download-manager eller aktiver offline-tilstand.<br><br>
 
 **Automatisk synkronisering**<br>
-• Gå til **Musikbibliotek-indstillinger**.<br>
-• Vælg **Synkroniseringsmapper** for at aktivere automatisk synkronisering.<br>
+• Gå til **Bibliotek**-indstillingerne.<br>
+• Vælg **Scanning af cloud-lagring** for at aktivere automatisk synkronisering.<br>
 • Appen scanner valgte mapper, identificerer lydfiler og integrerer dem i dit bibliotek.<br><br>
 
 **Udforsk dit musikbibliotek**<br>
 • Organiseret efter kildetyper og musik-tags.<br>
-• Sektioner: Online-musik, Offline-musik, Lokale filer osv.<br>
+• Sektioner: Onlinefiler, Offlinemusik, Lokale filer osv.<br>
 • Kategorier: Sange, Albums, Kunstnere, Genrer, Komponister.<br>
 • Brug **Søg** til at finde numre hurtigt.<br><br>
 
@@ -394,7 +394,7 @@ Du har to muligheder for at tilføje musik til Flacbox: manuel tilføjelse eller
 • Juster metadata-synkronisering, personalisering, albumcover-præferencer, playlister, seneste og favoritter.<br><br>
 
 **Nyd din musik**<br>
-Når din musik er organiseret, brug den øverste værktøjslinje til hurtige handlinger som **Søg**, **Afspil alle**, **Bland** og **Fortsæt afspilning**.<br><br>
+Når din musik er organiseret, brug den øverste værktøjslinje til hurtige handlinger som **Søg**, **Afspil alle**, **Bland alle** og **Fortsæt afspilning**.<br><br>
 
 **Lær mere**<br>
 Udforsk in-app tutorials eller besøg disse guider:<br><br>
@@ -453,42 +453,42 @@ Komplet vejledning tilgængelig her:<br>
 {{% ls-details title="Hvordan aktiverer jeg offline-tilstand i Flacbox?" closed="true" %}}
 - Tilslut en cloud-tjeneste:<br>
  • Gå til fanen "Forbindelser".<br>
- • Vælg "Tilslut en cloud-tjeneste" og følg anvisningerne for at tilslutte den ønskede tjeneste.<br><br>
+ • Vælg "Opret forbindelse til en cloud-lagring" og følg anvisningerne for at tilslutte den ønskede tjeneste.<br><br>
 
 - Naviger til musikmappen:<br>
  • Åbn den tilsluttede cloud-tjeneste og find din musikmappe.<br><br>
 
 - Aktiver offline-tilstand:<br>
  • Tryk på knappen "Flere handlinger" ved siden af mappenavnet.<br>
- • Vælg "Aktiver offline-tilstand".<br><br>
+ • Vælg "Aktivér offlinetilstand".<br><br>
 
 - Download indhold:<br>
- • Den valgte mappe og alt dens indhold downloades til "Lokale filer" > "Offline-mapper".<br><br>
+ • Den valgte mappe og alt dens indhold downloades til "Lokale filer" > "Offlinemapper".<br><br>
 
 - Automatiske opdateringer:<br>
  • Appen scanner løbende for ændringer. Nye filer tilføjet til online-mappen downloades automatisk.<br><br>
 
 - Konfigurer scannings-timeout:<br>
- • Gå til "Indstillinger" > "Filhåndtering" > "Offline-mapper" > "Tidsinterval" for at indstille scanningsfrekvensen.<br><br>
+ • Gå til "Indstillinger" > "Filhåndtering" > "Synkroniseringsinterval for offlinemapper" for at indstille scanningsfrekvensen.<br><br>
 
 - Manuel synkronisering:<br>
- • For at synkronisere manuelt, gå til "Indstillinger" > "Filhåndtering" > "Offline-mapper" > "Synkroniserede offline-mapper".<br>
+ • For at synkronisere manuelt, gå til "Indstillinger" > "Filhåndtering" > "Offlinemapper" > "Synkroniserede offlinemapper".<br>
  • Tryk på "Flere handlinger" og vælg "Start synkronisering".<br><br>
 
 [Læs mere](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan afspiller man lokalt downloadet musik på iPhone?" closed="true" %}}
-Når du har installeret applikationen, åbn skærmen "Lokale filer" og rul ned til sektionen "Filer på denne iPhone". Derfra vælg "Åbn filer..." hvis du skal vælge flere lydfiler eller "Åbn mappe..." hvis du vil vælge en musikmappe. Appen scanner mappens indhold, og alle fundne lydfiler vælges. Naviger til din musikmappe, tryk "Åbn" for at bekræfte dit valg, og filerne tilføjes til afspillerens kø. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken.<br><br>
+Når du har installeret applikationen, åbn skærmen "Lokale filer" og rul ned til sektionen "Filer på denne iPhone". Derfra vælg "Åbn filerne..." hvis du skal vælge flere lydfiler eller "Åbn en mappe..." hvis du vil vælge en musikmappe. Appen scanner mappens indhold, og alle fundne lydfiler vælges. Naviger til din musikmappe, tryk "Åbn" for at bekræfte dit valg, og filerne tilføjes til afspillerens kø. Disse filer afspilles direkte fra den valgte placering uden at blive kopieret til applikationspakken.<br><br>
 
 **Tilføj en mappe til favoritter for hurtig adgang**<br>
 Forenkl processen ved at tilføje en mappe på din enhed til dine favoritter. På denne måde behøver du ikke gentage trinene hver gang du vil afspille musik. Åbn skærmen "Lokale filer", rul til sektionen "Hurtig adgang" og tryk "Favoritter" for at få adgang til skærmen "Favoritfiler". Tryk på flere handlinger-knappen (tre prikker) i øverste højre hjørne og vælg "Tilføj mappe". Naviger til den ønskede mappe og tryk "Åbn" for at bekræfte. Din mappe tilføjes til "Favoritfiler" og giver hurtig adgang til din musik.<br><br>
 
 **Import af lokale filer til musikbiblioteket**<br>
-Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, åbn skærmen "Musikbibliotek", tryk på tre-prik knappen i øverste højre hjørne og vælg "+ Tilføj musik". Vælg menupunktet "Lokale filer", rul ned til sektionen "Filer på denne iPhone" og tryk "Åbn filer...". Vælg de filer du vil tilføje og tryk "Åbn" for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit musikbibliotek, organiseret efter metadata som kunstner, album og genre.<br><br>
+Hvis du foretrækker at organisere dine lokale filer i dit musikbibliotek, åbn skærmen "Bibliotek", tryk på tre-prik knappen i øverste højre hjørne og vælg "+ Tilføj musik". Vælg menupunktet "Lokale filer", rul ned til sektionen "Filer på denne iPhone" og tryk "Åbn filerne...". Vælg de filer du vil tilføje og tryk "Åbn" for at bekræfte. Appen scanner de valgte filer og tilføjer dem til dit musikbibliotek, organiseret efter metadata som kunstner, album og genre.<br><br>
 
 **Tilføj lokale filer til en playliste**<br>
-For at tilføje lokale filer til en playliste, åbn skærmen "Playlister" og tryk på mere-knappen i øverste højre hjørne. Vælg "+ Ny playliste", indtast et navn til din nye playliste, og på næste skærm vælg muligheden "Lokale filer". Rul ned til sektionen "Filer på denne iPhone" og tryk "Åbn filer...". Vælg de lydfiler du vil tilføje og tryk "Åbn" for at bekræfte. Filerne tilføjes til din playliste, hvor du kan ændre sangrækkefølgen og udføre andre handlinger med mere-knappen.<br><br>
+For at tilføje lokale filer til en playliste, åbn skærmen "Playlister" og tryk på mere-knappen i øverste højre hjørne. Vælg "+ Ny playliste", indtast et navn til din nye playliste, og på næste skærm vælg muligheden "Lokale filer". Rul ned til sektionen "Filer på denne iPhone" og tryk "Åbn filerne...". Vælg de lydfiler du vil tilføje og tryk "Åbn" for at bekræfte. Filerne tilføjes til din playliste, hvor du kan ændre sangrækkefølgen og udføre andre handlinger med mere-knappen.<br><br>
 
 Med disse enkle trin kan du frigøre det fulde potentiale af din iPhone og Mac som de ultimative platforme til at nyde din elskede lokale musiksamling.<br><br>
 
@@ -496,7 +496,7 @@ Med disse enkle trin kan du frigøre det fulde potentiale af din iPhone og Mac s
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan kan jeg genoptage en playliste fra hvor jeg slap?" closed="true" %}}
-Først skal du sikre, at "Gem lydafspiller-tilstand" er aktiveret i Indstillinger > Lydafspiller > Generelt. Når du skifter til en anden playliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumcoveret: "Søg", "Fortsæt afspilning", "Afspil alle" og "Bland alle". Tryk "Fortsæt afspilning" for at genoptage playlisten fra den sidst gemte tilstand og medieposition.
+Først skal du sikre, at "Gem afspilningskø" og "Gem afspilningsposition" er aktiveret i Indstillinger > Lydafspiller > Generelt. Når du skifter til en anden playliste og vender tilbage, vil du se fire handlinger på den øverste værktøjslinje under albumcoveret: "Søg", "Fortsæt afspilning", "Afspil alle" og "Bland alle". Tryk "Fortsæt afspilning" for at genoptage playlisten fra den sidst gemte tilstand og medieposition.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvordan ser man sangtekster i Flacbox?" closed="true" %}}
@@ -504,7 +504,7 @@ Du kan se indlejrede sangtekster for numre i appen ved at **følge disse trin**:
 1. Start afspilning af en lydfil ved at trykke på den.<br>
 2. Åbn fuldskærms-lydafspilleren.<br>
 3. Tryk på knappen "Flere handlinger" i øverste højre hjørne for at se menuen med flere handlinger.<br>
-4. Vælg menupunktet "Vis kommentarer".<br>
+4. Vælg menupunktet "Sangtekster".<br>
 5. På nummerets kommentarskærm har du tre tilstande, som du kan skifte mellem ved at rulle til højre: Kommentarer, Indlejrede sangtekster og LRC-fil.<br><br>
 
 **Tilstande**:<br>
@@ -518,14 +518,14 @@ Du kan se indlejrede sangtekster for numre i appen ved at **følge disse trin**:
 {{% ls-details title="Hvordan overfører jeg musik til Flacbox fra min computer?" closed="true" %}}
 Du kan tilslutte din computer eller personlige NAS via SMB-, WebDAV- eller DLNA-protokoller. Alternativt kan du bruge iTunes Fildeling til at overføre musik.<br><br>
 
-For at tilslutte en computer via SMB-protokol, tryk "Tilslut en cloud-tjeneste" → SMB. Indtast computerens IP-adresse og delt mappenavn i URL-feltet i formatet smb://computer-ip-adresse/delt-mappenavn, indtast brugernavn og password og tryk "Færdig". Hvis forbindelsen er vellykket, vil du se det tilsluttede lager i sektionen "Cloud-tjenester".<br><br>
+For at tilslutte en computer via SMB-protokol, tryk "Opret forbindelse til en cloud-lagring" → SMB. Indtast computerens IP-adresse og delt mappenavn i URL-feltet i formatet smb://computer-ip-adresse/delt-mappenavn, indtast brugernavn og password og tryk "Færdig". Hvis forbindelsen er vellykket, vil du se det tilsluttede lager i sektionen "Cloud-lagring".<br><br>
 
 Komplet vejledning tilgængelig her:<br>
 [Overfør dine filer fra computeren til iPhone via SMB-protokol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 For WebDAV-protokol er alle trin de samme bortset fra URL-feltet. URL skal være i formatet http://server-navn eller https://server-navn hvis serveren understøtter SSL.<br><br>
 
-Wi-Fi Drive er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst via en desktop-browser. For at bruge denne funktion skal din enhed og computer være tilsluttet det samme Wi-Fi-netværk. Åbn "Forbindelser" → "Computer" → "Tilslut via Wi-Fi" og aktiver serveren. Åbn derefter en desktop-browser og indtast URL'en fra applikationen. Du kan trække og slippe filer fra din computer til den åbne webside, og de vises på enheden.<br>
+Wi-Fi Drive er en populær teknologi, der lader dig overføre filer fra din computer til en iOS-enhed trådløst via en desktop-browser. For at bruge denne funktion skal din enhed og computer være tilsluttet det samme Wi-Fi-netværk. Åbn "Forbindelser" → "Computer" → "Opret forbindelse via Wi-Fi" og aktiver serveren. Åbn derefter en desktop-browser og indtast URL'en fra applikationen. Du kan trække og slippe filer fra din computer til den åbne webside, og de vises på enheden.<br>
 Mere detaljeret vejledning tilgængelig her:<br>
 [Sådan overfører du filer trådløst fra en computer til en iPhone med WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -551,8 +551,8 @@ Når du har tilføjet en netværkskonto, kan du downloade din musik fra skyen.<b
 
 **For at aktivere offline-tilstand for Kunstner/Playliste/Album/Genre**<br>
 – Åbn Kunstner/Album/Playliste/Genre-skærmen<br>
-– Tryk på afkrydsningsfeltet "Offline-tilstand"<br>
-– Offline Kunstner/Album/Playliste/Genre vises i sektionen "Offline-musik" i musikbiblioteket<br><br>
+– Tryk på afkrydsningsfeltet "Offlinetilstand"<br>
+– Offline Kunstner/Album/Playliste/Genre vises i sektionen "Offlinemusik" i musikbiblioteket<br><br>
 
 Mere detaljeret vejledning om offline-tilstand tilgængelig her:<br>
 [Afspil offline-musik i Evermusic og Flacbox: Download og synkroniser fra cloud til lokale filer](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)<br><br>
@@ -576,9 +576,9 @@ Ja, Flacbox kan bruges som en kraftfuld lydbog-afspiller.<br><br>
 • For **cloud-filer**, tilslut tjenester som iCloud Drive, Google Drive, Dropbox og andre i Flacbox-appen for at få adgang til dine lydbøger eksternt.<br><br>
 
 **Afspilningsfunktioner**<br>
-• Naviger til dine lydbøger via **Musikbibliotek** eller **Lokale filer**.<br>
+• Naviger til dine lydbøger via **Bibliotek** eller **Lokale filer**.<br>
 • Flacbox understøtter **afspil, pause, spring over** og **justerbar afspilningshastighed**.<br>
-• Du kan aktivere **Spring tid over**-knapper i indstillinger for hurtig navigation.<br>
+• Du kan aktivere knapperne **Spring tid frem** og **Spring tid tilbage** i indstillinger for hurtig navigation.<br>
 • Opret **lyd-bogmærker** for at gemme din position.<br>
 • Brug **Fortsæt afspilning** for at genoptage fra hvor du slap.<br><br>
 
@@ -599,13 +599,13 @@ Flacbox giver en komplet løsning for lydbog-elskere på iPhone, iPad og Mac.<br
 Ja, Flacbox understøtter NAS-forbindelser via **SMB**-, **WebDAV**- og **DLNA**-protokoller.<br><br>
 
 **For at tilslutte en NAS via SMB-protokol:**<br>
-• Tryk **"Tilslut en cloud-tjeneste" → SMB**.<br>
+• Tryk **"Opret forbindelse til en cloud-lagring" → SMB**.<br>
 • Indtast NAS-serverens IP-adresse og delt mappenavn i dette format: `smb://din-ip/delt-mappe`<br>
 • Vælg protokolversion: **Auto**, **SMB1** eller **SMB2**.<br>
 • Indtast dit brugernavn og password (hvis påkrævet).<br>
 • Tryk **"Færdig"**.<br><br>
 
-Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-tjenester**.<br>
+Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-lagring**.<br>
 [Læs den komplette vejledning](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/)<br><br>
 
 **For at tilslutte via WebDAV-protokol:**<br>
@@ -632,14 +632,14 @@ Hvis forbindelsen er vellykket, vil du se din NAS i sektionen **Cloud-tjenester*
 
 **Tilslut din cloud-tjeneste**<br>
 • Åbn fanen **Forbindelser**.<br>
-• Vælg **Tilslut en cloud-tjeneste** fra menuen.<br>
+• Vælg **Opret forbindelse til en cloud-lagring** fra menuen.<br>
 • Vælg den ønskede cloud-tjeneste fra listen.<br>
 • Indtast dine legitimationsoplysninger og tryk **Færdig**.<br><br>
 
 **Importer filer fra din enhed**<br>
 Du kan importere filer fra din enhed, et USB-flashdrev, en computer eller en NAS.<br>
 • Åbn fanen **Lokale filer**.<br>
-• Tryk på **Åbn filer...** eller **Åbn mapper...** fra menuen **Filer på denne enhed**.<br>
+• Tryk på **Åbn filerne...** eller **Åbn mapperne...** fra menuen **Filer på denne enhed**.<br>
 • Vælg filer eller mapper fra din enhed.<br>
 • Tryk **Åbn** for at importere filer til appen.<br><br>
 
@@ -650,11 +650,11 @@ Du kan tilføje musik manuelt eller automatisk via synkroniseringsmapper.<br><br
 • Tryk på menupunktet **Tilføj musik**.<br>
 • Vælg mapper eller filer fra tilsluttede cloud-tjenester eller din enhed.<br>
 • Flacbox opretter links til dine numre uden at kopiere dem.<br>
-• For at gøre numre tilgængelige offline, brug download-manageren eller aktiver **Offline-tilstand**.<br><br>
+• For at gøre numre tilgængelige offline, brug download-manageren eller aktiver **Offlinetilstand**.<br><br>
 
 **Automatisk synkronisering**<br>
-• Åbn **Musikbibliotek-indstillinger**.<br>
-• Vælg **Synkroniseringsmapper** for at slå automatisk synkronisering til.<br>
+• Åbn **Bibliotek**-indstillingerne.<br>
+• Vælg **Scanning af cloud-lagring** for at slå automatisk synkronisering til.<br>
 • Appen scanner valgte mapper og tilføjer understøttede lydfiler til dit bibliotek.<br><br>
 
 **Udforsk dit musikbibliotek**<br>
@@ -681,7 +681,7 @@ Udforsk disse vejledninger for mere hjælp:<br><br>
 
 **Trådløs overførsel via en desktop-browser**<br>
 1. Start appen: Åbn Flacbox.<br>
-2. Tilslut via Wi-Fi: Gå til "Forbindelser" → "Computer" → "Tilslut via Wi-Fi".<br>
+2. Tilslut via Wi-Fi: Gå til "Forbindelser" → "Computer" → "Opret forbindelse via Wi-Fi".<br>
 3. (Valgfrit) Tilføj sikkerhed: Indtast brugernavn og password hvis nødvendigt.<br>
 4. Start Wi-Fi Drive: Tryk "Start Wi-Fi Drive" og kopier den angivne URL.<br>
 5. Åbn en browser (Safari, Chrome, Opera, Firefox osv.) og indtast URL'en.<br>

@@ -73,7 +73,7 @@ Tam ekranda video izlemek zahmetsiz hissettirmelidir. Evervideo 1.7, ekran üzer
 
 ### Çift Dokunma — İleri veya Geri Atla
 
-Yapılandırılabilir saniye sayısı kadar **ileri atlamak** için ekranın **sağ tarafına** çift dokunun. **Geri atlamak** için **sol tarafa** çift dokunun. Aralığı **Ayarlar → Oynatma → Hareket Atlama Aralığı** bölümünde değiştirebilirsiniz (varsayılan: 10 saniye) — 5 saniyeden (ince arama için) 60 saniyeye (intro atlamak için) kadar herhangi bir değer seçin.
+Yapılandırılabilir saniye sayısı kadar **ileri atlamak** için ekranın **sağ tarafına** çift dokunun. **Geri atlamak** için **sol tarafa** çift dokunun. Aralıkları **Ayarlar → Multimedya Oynatıcı → Kişiselleştirme** bölümünde **İleri atla** ve **Geri atla** altında değiştirebilirsiniz (varsayılan: 10 saniye) — 5 saniyeden (ince arama için) 60 saniyeye (intro atlamak için) kadar herhangi bir değer seçin.
 
 Bu, YouTube ve Netflix kullanıcılarının anında tanıyacağı harekettir ve artık herhangi bir kaynaktan herhangi bir video için Evervideo'da yerel olarak desteklenmektedir.
 
@@ -184,7 +184,7 @@ Tam ekran video oynatmada, yapılandırılabilir bir aralıkta (varsayılan 10 s
 {{% /ls-details %}}
 
 {{% ls-details title="Çift dokunma atlama aralığını değiştirebilir miyim?" closed="true" %}}
-Evet. **Ayarlar → Oynatma → Hareket Atlama Aralığı** bölümüne gidin ve 5 ile 60 saniye arasında bir değer seçin. Çoğu kullanıcı bunu 10 veya 15 saniyede tutar.
+Evet. **Ayarlar → Multimedya Oynatıcı → Kişiselleştirme** bölümüne gidin, ardından **İleri atla** ve **Geri atla** için 5 ile 60 saniye arasında bir değer ayarlayın. Çoğu kullanıcı bunu 10 veya 15 saniyede tutar.
 {{% /ls-details %}}
 
 {{% ls-details title="Evervideo'daki Wi-Fi Drive nedir?" closed="true" %}}

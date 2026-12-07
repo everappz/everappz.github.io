@@ -18,9 +18,9 @@ Naše glazbene aplikacije nude dvije primarne metode za omogućavanje glazbe off
 
 ## Preuzimanje glazbe za offline reprodukciju
 
-1. **Otvorite karticu Povezivanja:**
+1. **Otvorite karticu Veze:**
    - Pokrenite Evermusic ili Flacbox.
-   - Idite na karticu "**Povezivanja**" da biste vidjeli sve povezane usluge u oblaku.
+   - Idite na karticu "**Veze**" da biste vidjeli sve povezane usluge u oblaku.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_58ca45ebd97542e7ba481981ebee453e~mv2.png)
 
@@ -66,7 +66,7 @@ Naše glazbene aplikacije nude dvije primarne metode za omogućavanje glazbe off
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - Aplikacija će skenirati sve pjesme u popisu i preuzeti ih u mapu Lokalne datoteke - Offline mape - Popisi pjesama - [Naziv popisa pjesama].
+   - Aplikacija će skenirati sve pjesme u popisu i preuzeti ih u mapu Lokalne datoteke - Izvanmrežne mape - Popisi za reprodukciju - [Naziv popisa pjesama].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -75,14 +75,14 @@ Naše glazbene aplikacije nude dvije primarne metode za omogućavanje glazbe off
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3bc96980d2bc4b788fb3f8175793916a~mv2.png)
 
-   - Upravljajte offline mapama putem **Postavke** - Upravitelj datoteka - **Sinkronizirani offline mape**.
+   - Upravljajte offline mapama putem **Postavke** - Upravitelj datoteka - **Sinkronizirane izvanmrežne mape**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_832a86aa14604bebb8dba67691ee2e5c~mv2.png)
 
 ## Upravljanje sinkroniziranim offline mapama
 
 1. **Upravljanje mapama:**
-   - U odjeljku **Sinkronizirani offline mape** možete pokrenuti i zaustaviti sinkronizaciju, prikazati mapu u njenom nadređenom direktoriju ili onemogućiti offline način rada (koji uklanja lokalne kopije datoteka s vašeg uređaja).
+   - U odjeljku **Sinkronizirane izvanmrežne mape** možete pokrenuti i zaustaviti sinkronizaciju, prikazati mapu u njenom nadređenom direktoriju ili onemogućiti offline način rada (koji uklanja lokalne kopije datoteka s vašeg uređaja).
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0d9a712bc5ae448aa7f307926e8efdf5~mv2.png)
 
@@ -92,27 +92,27 @@ Naše glazbene aplikacije nude dvije primarne metode za omogućavanje glazbe off
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integracija glazbene biblioteke:**
-   - Sve preuzete datoteke dodaju se u glazbenu biblioteku. Upravljajte postavkama glazbene biblioteke dodirom na izbornik dodatnih radnji u gornjem desnom kutu odjeljka glazbene biblioteke i odabirom **Postavke**.
+   - Sve preuzete datoteke dodaju se u glazbenu biblioteku. Upravljajte postavkama glazbene biblioteke dodirom na izbornik dodatnih radnji u gornjem desnom kutu odjeljka Biblioteka i odabirom **Postavke**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Korištenje predmemorije audio playera
 
-Posljednja opcija za preuzimanje datoteka iz oblaka je korištenje predmemorije audio playera. Evo kako funkcionira: omogućite predmemoriju audio playera u postavkama aplikacije (Audio player > Predmemorija audio playera).
+Posljednja opcija za preuzimanje datoteka iz oblaka je korištenje predmemorije audio playera. Evo kako funkcionira: omogućite predmemoriju audio playera u postavkama aplikacije (Audio reproduktor > Predmemorija reprodukcije).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Postavite veličinu predmemorije tako da se stare datoteke automatski uklanjaju, a nove datoteke preuzimaju u mapu Lokalne datoteke > Audio player. Kada počnete reproducirati glazbu iz oblaka, aplikacija će automatski unaprijed preuzeti sljedeću pjesmu u redu čekanja, osiguravajući glatke prijelaze između pjesama.
+- Postavite veličinu predmemorije tako da se stare datoteke automatski uklanjaju, a nove datoteke preuzimaju u mapu Lokalne datoteke > Predmemorija reprodukcije. Kada počnete reproducirati glazbu iz oblaka, aplikacija će automatski unaprijed preuzeti sljedeću pjesmu u redu čekanja, osiguravajući glatke prijelaze između pjesama.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Omogućite predmemoriju audio playera:**
-   - Idite na **Postavke** - Audio player - Predmemorija audio playera za omogućavanje predmemorije.
-   - Postavite veličinu predmemorije tako da se stare datoteke automatski uklanjaju, a nove datoteke preuzimaju u mapu Lokalne datoteke - Audio player.
+   - Idite na **Postavke** - Audio reproduktor - Predmemorija reprodukcije za omogućavanje predmemorije.
+   - Postavite veličinu predmemorije tako da se stare datoteke automatski uklanjaju, a nove datoteke preuzimaju u mapu Lokalne datoteke - Predmemorija reprodukcije.
    - Tijekom reprodukcije glazbe iz oblaka, aplikacija će unaprijed preuzeti sljedeću pjesmu za osiguravanje glatkih prijelaza.
 
 2. **Provjerite lokaciju predmemorije:**
-   - Provjerite lokaciju predmemorije audio playera odabirom **Prikaži u mapi** na zaslonu postavki.
+   - Provjerite lokaciju predmemorije audio playera odabirom **Prikazati u mapi** na zaslonu postavki.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_c92f2b1d0a404415b6b168eb32a6cc93~mv2.png)
 
@@ -121,14 +121,14 @@ Posljednja opcija za preuzimanje datoteka iz oblaka je korištenje predmemorije 
 Aplikacija nudi nekoliko opcija za preuzimanje datoteka: Offline način rada, Izravno preuzimanje i Predmemorija audio playera. Da biste izbjegli duplikate, koristite samo jednu metodu. Osim toga, ako je pjesma u više kolekcija (poput albuma ili popisa pjesama) i omogućite Offline način rada za obje, pjesma će se preuzeti dvaput, jer Offline način rada funkcionira neovisno za svaku kolekciju.
 
 1. **Upravljanje višestrukim kopijama:**
-   - Izbjegnite višestruke kopije iste datoteke korištenjem opcije **Prikaži u mapi** za lociranje datoteka i upravljanje duplikatima.
+   - Izbjegnite višestruke kopije iste datoteke korištenjem opcije **Prikazati u mapi** za lociranje datoteka i upravljanje duplikatima.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eca9e05a545e4cbe99ba76c0a998b880~mv2.png)
 
 ## Rješavanje problema i savjeti
 
 1. **Višestruke kopije datoteka:**
-   - Imajte na umu da omogućavanje više načina preuzimanja (npr. predmemorija audio playera, preuzimanje mapa, offline način rada za mape u oblaku, popise pjesama, albume, izvođače) može rezultirati dupliciranim datotekama. Koristite **Prikaži u mapi** za lociranje i upravljanje tim datotekama.
+   - Imajte na umu da omogućavanje više načina preuzimanja (npr. predmemorija audio playera, preuzimanje mapa, offline način rada za mape u oblaku, popise pjesama, albume, izvođače) može rezultirati dupliciranim datotekama. Koristite **Prikazati u mapi** za lociranje i upravljanje tim datotekama.
 
 2. **Prijenosi u pozadini:**
    - Osigurajte da su prijenosi u pozadini omogućeni u postavkama kako bi preuzimanja nastavila raditi čak i kada aplikacija nije aktivna.
@@ -161,5 +161,5 @@ Da. Preuzete datoteke pohranjuju se lokalno na vašem uređaju i reproduciraju s
 {{% /ls-details %}}
 
 {{% ls-details title="Kako osloboditi prostor koji zauzima offline glazba?" closed="true" %}}
-Onemogućite Offline način rada za specifične mape u **Postavke** > Upravitelj datoteka > **Sinkronizirani offline mape**. Time se uklanjaju lokalne kopije s vašeg uređaja. Također možete očistiti predmemoriju audio playera ili ručno izbrisati preuzete datoteke.
+Onemogućite Offline način rada za specifične mape u **Postavke** > Upravitelj datoteka > **Sinkronizirane izvanmrežne mape**. Time se uklanjaju lokalne kopije s vašeg uređaja. Također možete očistiti predmemoriju audio playera ili ručno izbrisati preuzete datoteke.
 {{% /ls-details %}}

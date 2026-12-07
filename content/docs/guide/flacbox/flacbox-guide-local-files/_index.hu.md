@@ -77,9 +77,9 @@ A Helyi fájlok képernyőn számos speciális mappával találkozhat, amelyeket
 
 A felhőtárhely-szolgáltatásból letöltött összes fájl alapértelmezés szerint itt jelenik meg. Ezt a viselkedést testreszabhatja a Beállítások → Fájlkezelő → Letöltött fájlok mentése ide menüpontban.
 
-## Audiojátszó
+## Lejátszási gyorsítótár
 
-Ez az audiojátszó gyorsítótár mappája. Alapértelmezés szerint az audiojátszó letölti a következő dalokat a lejátszósorban a crossfade alkalmazásához és a lejátszás optimalizálásához. Az audiojátszó gyorsítótárát letilthatja az alkalmazás beállításaiban, vagy egyszerűen törölheti ezt a mappát a Helyi fájlokból a hely felszabadításához.
+Ez az audiojátszó gyorsítótár mappája. Alapértelmezés szerint az audiojátszó letölti a következő dalokat a lejátszósorban a lejátszás optimalizálásához. Az audiojátszó gyorsítótárát letilthatja az alkalmazás beállításaiban, vagy egyszerűen törölheti ezt a mappát a Helyi fájlokból a hely felszabadításához.
 
 ## iCloud
 
@@ -105,7 +105,7 @@ Az eszközön, de más alkalmazásokban lévő fájlokat jeleníti meg. Importá
   {{< ls-card title="" subtitle="Flacbox Csatlakoztatott eszköz mappái" image="/docs/guide/flacbox/img/connected-device-folders.webp" >}}
 {{< /cards >}}
 
-Az eszközén lévő mappát is csatlakoztathatja és gyorsan hozzáférhet a tartalmához. Használja a **Mappa csatlakoztatása** menüelemet, és válasszon egy mappát az eszközéről. Koppintson a **Kész** gombra, és az alkalmazás létrehoz egy hivatkozást ahhoz a mappához olvasási / írási hozzáféréssel, lehetővé téve a fájlok közvetlen kezelését ebből az alkalmazásból. Az eszközén lévő mappa lecsatlakoztatásához koppintson a **További műveletek** gombra és válassza a **Kibővítés megszüntetése** lehetőséget.
+Az eszközén lévő mappát is csatlakoztathatja és gyorsan hozzáférhet a tartalmához. Használja a **Mappa csatlakoztatása** menüelemet, és válasszon egy mappát az eszközéről. Koppintson a **Kész** gombra, és az alkalmazás létrehoz egy hivatkozást ahhoz a mappához olvasási / írási hozzáféréssel, lehetővé téve a fájlok közvetlen kezelését ebből az alkalmazásból. Az eszközén lévő mappa lecsatlakoztatásához koppintson a **További műveletek** gombra és válassza a **Mappa leválasztása** lehetőséget.
 
 ## Csatlakoztatott USB flash meghajtókon lévő fájlok importálása
 
@@ -126,10 +126,10 @@ Az aktuálisan megnyitott mappa További műveletek menüje a jobb felső sarokb
 
 Ha több fájlt kell szerkesztenie, aktiválja a kiválasztási módot a navigációs sávon a jobb felső sarokban lévő **További műveletek** **"..."** gombra koppintva, majd a **Kiválasztás** menüelem kiválasztásával. Ez jelölőnégyzeteket jelenít meg minden fájl mellett. Jelölje ki a kívánt fájlokat a jelölőnégyzetükre koppintva. A kiválasztott fájlokon a következő műveleteket hajthatja végre:
 
-- **Következőként lejátszik** — a kiválasztott fájlokat vagy mappákat hozzáadja a lejátszósor tetejéhez az aktuális rendezési sorrendben.
-- **Később lejátszik** — a kiválasztott fájlokat vagy mappákat hozzáadja a lejátszósor aljához.
-- **Hozzáadás a zenetárhoz** — a kiválasztott fájlokat vagy mappákat belefoglalja a zenetárba.
-- **Hozzáadás lejátszási listához** — a kiválasztott fájlokat vagy mappákat hozzáadja egy lejátszási listához.
+- **Következő lejátszása** — a kiválasztott fájlokat vagy mappákat hozzáadja a lejátszósor tetejéhez az aktuális rendezési sorrendben.
+- **Lejátszás később** — a kiválasztott fájlokat vagy mappákat hozzáadja a lejátszósor aljához.
+- **Hozzáadás a könyvtárhoz** — a kiválasztott fájlokat vagy mappákat belefoglalja a zenetárba.
+- **Hozzáadás a lejátszási listához** — a kiválasztott fájlokat vagy mappákat hozzáadja egy lejátszási listához.
 - **Másolás** — másolatot hoz létre a kiválasztott fájlból vagy mappából.
 - **Feltöltés** — feltölti a kiválasztott fájlt vagy mappát a távoli tárhelyre.
 - **Áthelyezés** — a kiválasztott fájlt vagy mappát más helyre helyezi az eszközön.
@@ -145,19 +145,19 @@ Ha több fájlt kell szerkesztenie, aktiválja a kiválasztási módot a navigá
 Az alkalmazásban minden fájlhoz vagy mappához számos művelet érhető el a **Tovább** **"..."** gombra koppintva. Ha nem látja az összes műveletet, görgessen le a megtekintésükhöz:
 
 - **Összes lejátszása** — a lejátszósor cseréje a kiválasztott mappa elemeire.
-- **Következőként lejátszik** — a fájl vagy mappa hozzáadása a lejátszósor tetejéhez.
-- **Később lejátszik** — a fájl vagy mappa hozzáadása a lejátszósor aljához.
-- **Hozzáadás a zenetárhoz** — a kiválasztott fájlok vagy mappák belefoglalása a zenetárba.
-- **Hozzáadás lejátszási listához** — a fájl vagy mappa hozzáadása egy lejátszási listához.
+- **Következő lejátszása** — a fájl vagy mappa hozzáadása a lejátszósor tetejéhez.
+- **Lejátszás később** — a fájl vagy mappa hozzáadása a lejátszósor aljához.
+- **Hozzáadás a könyvtárhoz** — a kiválasztott fájlok vagy mappák belefoglalása a zenetárba.
+- **Hozzáadás a lejátszási listához** — a fájl vagy mappa hozzáadása egy lejátszási listához.
 - **Hozzáadás a kedvencekhez** — a kiválasztott fájlok vagy mappák megjelölése kedvencként.
-- **Audio címkék szerkesztése** — a beépített tagszerkesztő megnyitása a kiválasztott fájl hangtag-jainak módosításához.
+- **Audiocímkék szerkesztése** — a beépített tagszerkesztő megnyitása a kiválasztott fájl hangtag-jainak módosításához.
 - **Átnevezés** — a kiválasztott fájl vagy mappa nevének módosítása.
 - **Áthelyezés** — a kiválasztott fájl vagy mappa más helyre helyezése az eszközön.
 - **Másolás** — másolat létrehozása a kiválasztott fájlból vagy mappából.
 - **Feltöltés** — a kiválasztott fájl vagy mappa feltöltése a távoli tárhelyre.
-- **Hozzáadás archívumhoz** — a fájl vagy mappa egyetlen ZIP fájlba való csomagolása (Prémium funkció).
+- **Hozzáadás az archívumhoz** — a fájl vagy mappa egyetlen ZIP fájlba való csomagolása (Prémium funkció).
 - **Megjelenítés a Finderben** — Mac-ről importált fájlok esetén ez a művelet felfedi a fájlt tartalmazó könyvtárat a Finderben.
-- **Megnyitás más alkalmazásban** — a fájl exportálása egy másik alkalmazásba.
+- **Megnyitás itt:** — a fájl exportálása egy másik alkalmazásba.
 - **Törlés** — a fájl vagy mappa törlése az eszközről. **Ez a művelet visszafordíthatatlan** és a törölt fájlok nem állíthatók vissza.
 
 {{< cards cols="1">}}
@@ -170,7 +170,7 @@ Az offline mód egy praktikus funkció, amely lehetővé teszi, hogy kedvenc zen
 
 Még kényelmesebb, hogy amikor új fájlokat ad hozzá a remote szerveren az offline használatra jelölt mappában, ezek az új fájlok is automatikusan letöltődnek az eszközére. Ez biztosítja, hogy mindig rendelkezzen a legújabb zenékkel offline élvezethez — tökéletes utazáshoz, repülőjáratokhoz vagy Wi-Fi hálózatok közötti mozgáshoz.
 
-Ha manuálisan kell szinkronizálnia egy offline mappát a felhőszolgáltatásból, az alábbi módon teheti meg: egyszerűen koppintson az alkalmazás jobb felső sarkában lévő három pontra, és válassza a **Szinkronizálni** lehetőséget.
+Ha manuálisan kell szinkronizálnia egy offline mappát a felhőszolgáltatásból, az alábbi módon teheti meg: egyszerűen koppintson az alkalmazás jobb felső sarkában lévő három pontra, és válassza a **Szinkronizálás** lehetőséget.
 
 Részletes utasítások arról, hogyan hallgathat offline zenét a Flacboxban — beleértve a letöltést és a szinkronizálást a felhőből a helyi fájlokba — [itt](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) érhetők el.
 
@@ -179,5 +179,5 @@ Részletes utasítások arról, hogyan hallgathat offline zenét a Flacboxban �
 Az alkalmazás beállításainak megnyitásával és a Személyre szabás → Helyi fájlok képernyő stílusa menüponthoz navigálva konfigurálhatja a Helyi fájlok megjelenítését.
 Elérhető lehetőségek:
 
-- **Sima menü** — az alkalmazás Dokumentumok könyvtárában lévő mappákat közvetlenül jeleníti meg.
+- **Egyszerű menü** — az alkalmazás Dokumentumok könyvtárában lévő mappákat közvetlenül jeleníti meg.
 - **Csoportosított menü** — a képernyő tartalmát kategóriák szerint csoportosítva jeleníti meg (Gyors hozzáférés, Speciális mappák, Fájlok ebben az alkalmazásban, Fájlok ezen az eszközön stb.) az áttekinthetőbb megjelenítés érdekében.

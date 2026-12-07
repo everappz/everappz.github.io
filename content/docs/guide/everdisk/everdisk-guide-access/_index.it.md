@@ -8,7 +8,7 @@ readingTime: 8
 ---
 
 
-Everdisk mantiene i tuoi file sulla tua rete e ti offre controlli semplici su chi può raggiungerli e cosa può fare. Trovi questi controlli in **Impostazioni → Condivisione → Accesso**, più alcune impostazioni correlate nel Gestore file.
+Everdisk mantiene i tuoi file sulla tua rete e ti offre controlli semplici su chi può raggiungerli e cosa può fare. Trovi questi controlli in **Impostazioni → Condivisione → Accesso**, più alcune impostazioni correlate in Gestione file.
 
 ## Proteggere l'accesso con login e password
 
@@ -34,9 +34,9 @@ Per attivarla:
 
 Ogni trasferimento SMB è quindi protetto con la **cifratura SMB3 (AES)**. Il dispositivo che si collega deve supportare SMB3: il Finder su un Mac moderno, o **Windows 10 e versioni successive**. È una scelta ottima su un Wi-Fi di cui non ti fidi del tutto. La Cifratura SMB è una funzione Premium.
 
-## Consentire o bloccare le modifiche (Modifica file)
+## Consentire o bloccare le modifiche (Modifica dei file)
 
-L'interruttore **Modifica file** controlla se i dispositivi collegati possono solo guardare i tuoi file, oppure anche modificarli.
+L'interruttore **Modifica dei file** controlla se i dispositivi collegati possono solo guardare i tuoi file, oppure anche modificarli.
 
 - **Attivo** (impostazione predefinita): i dispositivi collegati possono **caricare, rinominare ed eliminare** i tuoi file condivisi, così il tuo dispositivo funziona come una vera unità di rete bidirezionale.
 - **Disattivo**: i tuoi file condivisi sono di **sola lettura**. Gli altri possono visualizzare e scaricare, ma non possono aggiungere o modificare nulla.
@@ -47,16 +47,16 @@ Attivandolo appare un breve avviso, perché consente ad altre persone di modific
 
 Se vedi un dispositivo che non riconosci:
 
-1. Nella schermata Condivisione, trovalo sotto **Chi è collegato**.
+1. Nella schermata Condivisione, trovalo sotto **Chi è connesso**.
 2. Tocca il suo pulsante altre azioni e scegli **Blocca questo dispositivo**.
 
-I dispositivi bloccati sono elencati in **Impostazioni → Condivisione → Accesso → Dispositivi bloccati**, dove puoi **sbloccarne** uno o **Sbloccare tutti**. Il blocco segue il dispositivo anche se il suo indirizzo di rete cambia (per le connessioni Browser, Computer e TV).
+I dispositivi bloccati sono elencati in **Impostazioni → Condivisione → Accesso → Dispositivi bloccati**, dove puoi **sbloccarne** uno o **Sblocca tutti i dispositivi**. Il blocco segue il dispositivo anche se il suo indirizzo di rete cambia (per le connessioni Browser, Computer e TV).
 
 ## Cestino contro eliminazione permanente
 
 Quando un file viene eliminato, da te nel gestore file o da un dispositivo collegato, normalmente va in un **cestino** recuperabile, così puoi riaverlo.
 
-Se preferisci che i file vengano rimossi immediatamente senza possibilità di recupero, attiva **Elimina i file permanentemente** in **Impostazioni → Gestore file → Eliminazione dei file**. È disattivato per impostazione predefinita. **Riguarda il gestore file sul dispositivo** e **le eliminazioni effettuate in rete**; non cambia il modo in cui la libreria Foto o la libreria Musica del sistema gestiscono l'eliminazione.
+Se preferisci che i file vengano rimossi immediatamente senza possibilità di recupero, attiva **Elimina i file definitivamente** in **Impostazioni → Gestione file → Eliminazione dei file**. È disattivato per impostazione predefinita. **Riguarda il gestore file sul dispositivo** e **le eliminazioni effettuate in rete**; non cambia il modo in cui la libreria Foto o la libreria Musica del sistema gestiscono l'eliminazione.
 
 ## Tutto rimane locale
 
@@ -69,4 +69,4 @@ Everdisk condivide solo sulla tua **rete locale**: niente viene caricato su inte
 ## Prossimi passi
 
 - [Condivisione](/docs/guide/everdisk/everdisk-guide-sharing): scegli cosa condividere e avvia la condivisione.
-- [Impostazioni](/docs/guide/everdisk/everdisk-guide-settings): tutte le impostazioni di Accesso e Gestore file in un unico posto.
+- [Impostazioni](/docs/guide/everdisk/everdisk-guide-settings): tutte le impostazioni di Accesso e Gestione file in un unico posto.

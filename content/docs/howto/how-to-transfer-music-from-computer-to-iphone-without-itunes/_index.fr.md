@@ -23,7 +23,7 @@ Voici deux façons simples de transférer vos fichiers audio sans fil.
 ## Transférer des fichiers audio via le navigateur web de bureau
 
 1. Lancez votre application préférée, comme Evermusic, Flacbox ou Evertag sur votre appareil iOS.
-2. Naviguez vers "Connexions" > "Ordinateur" > "Se connecter via Wi-Fi" dans l'application.
+2. Naviguez vers "Connexions" > "Ordinateur" > "Se connecter en utilisant le Wi-Fi" dans l'application.
 3. Pour plus de sécurité, vous pouvez entrer un nom d'utilisateur et un mot de passe (optionnel).
 4. Appuyez sur "Démarrer Wi-Fi Drive" pour initier la connexion.
 

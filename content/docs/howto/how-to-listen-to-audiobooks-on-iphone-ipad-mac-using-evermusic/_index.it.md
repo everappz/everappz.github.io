@@ -44,7 +44,7 @@ Se i tuoi audiolibri sono archiviati in un servizio cloud come iCloud Drive, Goo
 
 Con Evermusic avviato e pronto, è il momento di iniziare ad ascoltare i tuoi audiolibri:
 
-1. Tocca la scheda "Libreria musicale" o "File locali" all'interno di Evermusic.
+1. Tocca la scheda "Libreria" o "File locali" all'interno di Evermusic.
 2. Naviga alla cartella o alla posizione in cui sono archiviati i tuoi audiolibri.
 3. Sfoglia i tuoi file di audiolibri e seleziona quello che vuoi iniziare ad ascoltare.
 
@@ -58,7 +58,7 @@ Evermusic offre controlli di riproduzione intuitivi per i tuoi audiolibri:
 
 **Salta avanti/indietro:** Usa i pulsanti di salto per andare avanti o indietro nell'audiolibro.
 
-**Pulsanti tempo di salto:** Puoi anche attivare i pulsanti Tempo di salto andando su Impostazioni > Lettore audio > Personalizzazione > Pulsanti sullo schermo principale > Tempo di salto. Configura l'intervallo di salto in Impostazioni > Lettore audio > Personalizzazione > Pulsanti tempo di salto > Intervallo di tempo. Per abilitare il pulsante Tempo di salto sulla schermata di blocco, vai su Impostazioni > Lettore audio > Personalizzazione > Pulsanti sulla schermata di blocco > Tempo di salto.
+**Pulsanti tempo di salto:** Puoi anche attivare i pulsanti Tempo di salto andando su Impostazioni > Lettore audio > Personalizzazione > Azioni sulla schermata principale > Saltare indietro nel tempo / Saltare in avanti nel tempo. Configura l'intervallo di salto in Impostazioni > Lettore audio > Personalizzazione > Saltare indietro nel tempo / Saltare in avanti nel tempo > Intervallo di tempo. Per abilitare il pulsante Tempo di salto sulla schermata di blocco, vai su Impostazioni > Lettore audio > Personalizzazione > Controlli di riproduzione sulla schermata di blocco > Saltare indietro nel tempo / Saltare in avanti nel tempo.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_ea3c9048fe654b5197c74c95f35a8636~mv2.png" alt="schermata velocità di riproduzione" caption="Regola la velocità di riproduzione in Evermusic" width="400" >}}
 
@@ -68,7 +68,7 @@ Evermusic ti permette di controllare la velocità di riproduzione, permettendoti
 
 ## Passaggio 6: Regola i controlli di riproduzione
 
-Evermusic ti permette di personalizzare i controlli di riproduzione nelle impostazioni dell'applicazione. Impostazioni > Lettore audio > Personalizzazione > Pulsanti sullo schermo principale e Impostazioni > Lettore audio > Personalizzazione > Pulsanti sulla schermata di blocco
+Evermusic ti permette di personalizzare i controlli di riproduzione nelle impostazioni dell'applicazione. Impostazioni > Lettore audio > Personalizzazione > Azioni sulla schermata principale e Impostazioni > Lettore audio > Personalizzazione > Controlli di riproduzione sulla schermata di blocco
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_fcf09d871c07404ebc2dda63fe0c4836~mv2.png" alt="schermata personalizzazione lettore audio" caption="Personalizza i pulsanti di controllo della riproduzione" width="400" >}}
 
@@ -102,11 +102,11 @@ Evermusic offre anche una comoda funzione "Continua la riproduzione", che salva 
 Ecco come fare:
 
 1. Apri Evermusic e naviga alle impostazioni andando su "Lettore audio" > "Generale".
-2. Cerca le opzioni "Salva posizione di riproduzione" e "Salva stato del lettore audio".
+2. Cerca le opzioni "Salvare la posizione di riproduzione" e "Salvare la coda di riproduzione".
 
-**Salva posizione di riproduzione:** Questa opzione salva il progresso di riproduzione per i singoli file e visualizza questo progresso sulla schermata principale.
+**Salvare la posizione di riproduzione:** Questa opzione salva il progresso di riproduzione per i singoli file e visualizza questo progresso sulla schermata principale.
 
-**Salva stato del lettore audio:** Questa opzione salva e ripristina lo stato del lettore per cartelle, playlist, album, artisti, generi e compositori.
+**Salvare la coda di riproduzione:** Questa opzione salva la coda di riproduzione prima di chiudere l'applicazione, così potrai ripristinare in seguito l'ultima coda salvata toccando il pulsante di riproduzione.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_bc458d615c9a4194a7086ee725d25104~mv2.png" alt="schermata impostazioni lettore audio" caption="Impostazioni per continuare la riproduzione" width="400" >}}
 
@@ -121,7 +121,7 @@ Per ripristinare il progresso di riproduzione dell'audiolibro, tocca semplicemen
 Per maggiore comodità e organizzazione, considera la creazione di playlist all'interno di Evermusic per i tuoi audiolibri. Puoi raggruppare i tuoi audiolibri per genere, autore o serie. Ecco come:
 
 1. Tocca la scheda "Playlist" all'interno di Evermusic.
-2. Seleziona "Crea playlist" e assegnale un nome (ad esempio, "Audiolibri gialli").
+2. Tocca il pulsante più (+), seleziona "Nuova playlist" e assegnale un nome (ad esempio, "Audiolibri gialli").
 3. Aggiungi i file di audiolibri desiderati alla playlist.
 
 {{< figure src="/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic/21260c_b0eb088bf4954e579314dd30e9ad442e~mv2.jpeg" alt="schermata dettaglio playlist" caption="Playlist di audiolibri per un'organizzazione facile" width="400" >}}
@@ -164,7 +164,7 @@ Sì. Evermusic salva i segnalibri audio nei metadati del file, quindi vengono tr
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic ricorda dove ho smesso di ascoltare?" closed="true" %}}
-Sì. Abilita "Salva posizione di riproduzione" e "Salva stato del lettore audio" in Impostazioni > Lettore audio > Generale. L'app salva e ripristina la tua posizione esatta tra le sessioni.
+Sì. Abilita "Salvare la posizione di riproduzione" e "Salvare la coda di riproduzione" in Impostazioni > Lettore audio > Generale. L'app salva e ripristina la tua posizione esatta tra le sessioni.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso regolare la velocità di riproduzione degli audiolibri?" closed="true" %}}

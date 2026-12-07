@@ -54,7 +54,7 @@ Momenteel ondersteunt de app SanDisk Flash-drives met protocollen iXpand V1, iXp
 
 ![Instellingenscherm iXpand flash-drive](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-Zodra je de ondersteunde iXpand Flash Drive hebt gevonden, bijvoorbeeld: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), steek deze in de Lightning-poort en open de applicatie. Je ziet het bericht "Apparaat aangesloten" en apparaatinformatie.
+Zodra je de ondersteunde iXpand Flash Drive hebt gevonden, bijvoorbeeld: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), steek deze in de Lightning-poort en open de applicatie. Je ziet het bericht "Apparaat verbonden" en apparaatinformatie.
 
 Open gewoon het scherm "Verbindingen" en scroll naar het gedeelte "Verbonden accessoires".
 

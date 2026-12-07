@@ -10,9 +10,9 @@ keywords: ["查看嵌入式歌词 iPhone", "Evermusic 显示歌词", "LRC 文件
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic for iPhone 和 Mac 可显示任何音频曲目的嵌入式歌词、评论标签和外部 .lrc 文件。打开播放器，点击**更多操作**，然后选择**评论**，即可以三种模式查看歌词：评论、嵌入式歌词和 LRC 文件。
+**TL;DR:** Evermusic for iPhone 和 Mac 可显示任何音频曲目的嵌入式歌词、评论标签和外部 .lrc 文件。打开播放器，点击**更多操作**，然后选择**歌词**，即可以三种模式查看歌词：评论、嵌入式歌词和 LRC 文件。
 
-了解如何使用 **Evermusic** 应用在 iPhone 或 Mac 上轻松查看音乐的嵌入式歌词。无论是文本、歌词、评论还是 LRC 文件，本指南都将逐步向您展示如何访问和欣赏您的歌词。
+了解如何使用 **Evermusic** 应用在 iPhone 或 Mac 上轻松查看音乐的嵌入式歌词。无论是文本、歌词、评论还是 LRC 文件，本指南都将逐步向你展示如何访问和欣赏你的歌词。
 
 ## 在 Evermusic 中查看歌词和评论
 
@@ -25,10 +25,10 @@ keywords: ["查看嵌入式歌词 iPhone", "Evermusic 显示歌词", "LRC 文件
 3. 点击右上角的**更多操作**按钮。  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. 选择**评论**菜单项。  
+4. 选择**歌词**菜单项。  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. 在**曲目评论**屏幕上，滑动以在三种显示模式之间切换：
+5. 在**歌词**屏幕上，滑动以在三种显示模式之间切换：
    - **评论**
    - **嵌入式歌词**
    - **LRC 文件**
@@ -41,35 +41,35 @@ keywords: ["查看嵌入式歌词 iPhone", "Evermusic 显示歌词", "LRC 文件
   显示音频文件 `COMMENT` 字段的内容。
 
 - **歌词模式**：  
-  显示标签中的嵌入式歌词。此处支持 LRC 格式的定时文本。要编辑歌词，请使用 **Evertag** 等标签编辑器。您还可以在 *Lyricsify* 等网站上找到 LRC 内容，将其复制到标签字段中，然后在此屏幕上查看。
+  显示标签中的嵌入式歌词。此处支持 LRC 格式的定时文本。要编辑歌词，请使用 **Evertag** 等标签编辑器。你还可以在 *Lyricsify* 等网站上找到 LRC 内容，将其复制到标签字段中，然后在此屏幕上查看。
 
 - **LRC 文件模式**：  
   无需为音频文件添加标签，只需将与音频文件**同名**的 `.lrc` 文件放在同一文件夹中。应用将自动检测并在此屏幕上显示。
 
 ## 从音频播放器启用快速评论访问
 
-您可以使用音频播放器屏幕上的视图切换器在**封面**、**队列**和**评论**视图之间切换。
+你可以使用音频播放器屏幕上的视图切换器在**封面**、**队列**和**歌词**视图之间切换。
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. 前往**设置 > 音频播放器 > 个性化**
-2. 滚动到**主屏幕上的按钮**
-3. 启用**评论**菜单项
+2. 滚动到**主屏幕上的操作**
+3. 启用**歌词**菜单项
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-返回主播放器，多次点击**音频队列按钮**以循环切换视图并到达**评论**屏幕。
+返回主播放器，多次点击**音频队列按钮**以循环切换视图并到达**歌词**屏幕。
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
 ## 总结
 
-在 **Evermusic** 中查看嵌入式歌词、评论或同步的 `.lrc` 文件非常简单。无论您是编辑标签还是使用外部歌词文件，该应用都能让您方便地探索音乐的元数据和歌词。为了获得更好的控制，别忘了启用**快速评论视图**，以便在听音乐时更快地访问。
+在 **Evermusic** 中查看嵌入式歌词、评论或同步的 `.lrc` 文件非常简单。无论你是编辑标签还是使用外部歌词文件，该应用都能让你方便地探索音乐的元数据和歌词。为了获得更好的控制，别忘了启用**快速评论视图**，以便在听音乐时更快地访问。
 
 ## 常见问题
 
 {{% ls-details title="如何在 iPhone 上查看嵌入式歌词？" closed="true" %}}
-打开 Evermusic，播放一首歌曲，在全屏播放器中点击更多操作，然后选择评论。滑动到嵌入式歌词标签页，查看存储在音频文件标签中的歌词。
+打开 Evermusic，播放一首歌曲，在全屏播放器中点击更多操作，然后选择歌词。滑动到嵌入式歌词标签页，查看存储在音频文件标签中的歌词。
 {{% /ls-details %}}
 
 {{% ls-details title="什么是 LRC 文件，它是如何工作的？" closed="true" %}}
@@ -77,7 +77,7 @@ LRC 文件是包含定时歌词的文本文件。当与音频文件放在同一�
 {{% /ls-details %}}
 
 {{% ls-details title="我可以在 iPhone 上为音乐文件添加歌词吗？" closed="true" %}}
-可以。使用 Evertag 应用编辑 ID3 标签，直接在 iPhone 上添加或更新嵌入式歌词。您可以粘贴定时 LRC 格式的文本以获取同步歌词。
+可以。使用 Evertag 应用编辑 ID3 标签，直接在 iPhone 上添加或更新嵌入式歌词。你可以粘贴定时 LRC 格式的文本以获取同步歌词。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic 支持同步（定时）歌词吗？" closed="true" %}}

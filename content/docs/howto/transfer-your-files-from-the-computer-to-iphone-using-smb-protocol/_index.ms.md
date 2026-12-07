@@ -65,12 +65,12 @@ Ikuti langkah-langkah ini untuk mendayakan akses lancar antara komputer dan pera
 
 *Jika Komputer Anda Muncul dalam Bahagian "Peranti yang tersedia":*
 
-Jika komputer anda kelihatan dalam bahagian "Peranti yang tersedia" dan anda memilih "Semua Orang: Baca Sahaja" pada langkah sebelumnya, hanya ketik pada komputer anda dan ia akan menyambung secara automatik.
+Jika komputer anda kelihatan selepas mengetik "Peranti yang tersedia" dalam bahagian "Rangkaian tempatan" dan anda memilih "Semua Orang: Baca Sahaja" pada langkah sebelumnya, hanya ketik pada komputer anda dan ia akan menyambung secara automatik.
 
 *Jika Komputer Anda Tidak Muncul Secara Automatik:*
 
-1. Ketik "Sambung perkhidmatan awan".
-2. Pilih "SMB" dalam skrin "Sambung perkhidmatan awan".
+1. Ketik "Sambungkan storan awan".
+2. Pilih "SMB" dalam skrin "Sambungkan storan awan".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Jika komputer anda kelihatan dalam bahagian "Peranti yang tersedia" dan anda mem
   width="400"
 >}}
 
-6. Setelah anda menyambungkan komputer menggunakan protokol SMB, ia akan muncul dalam bahagian "Perkhidmatan awan" pada skrin "Sambungan".
+6. Setelah anda menyambungkan komputer menggunakan protokol SMB, ia akan muncul dalam bahagian "Storan awan" pada skrin "Sambungan".
 7. Buka perkhidmatan yang disambungkan dan navigasi ke folder yang dikehendaki.
 
   {{< figure

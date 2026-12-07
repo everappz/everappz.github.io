@@ -63,7 +63,7 @@ Du har full kontroll over filene dine, mulighet til å redigere tagger, endre av
 
 ## Hvordan spille musikk på iPhone fra WD MyCloud EX2 Ultra, WD MyCloud Mirror eller annen WD MyCloud-lagring
 
-Når du legger til en tilkobling i appen via **Tilkoblinger > Koble til skytjeneste > My Cloud Home**, er den designet for å offisielt støtte WD MyCloud Home-enheter.
+Når du legger til en tilkobling i appen via **Tilkoblinger > Koble til skylagring > My Cloud Home**, er den designet for å offisielt støtte WD MyCloud Home-enheter.
 
 Men hvis du har klart å koble til WD MyCloud EX2 Ultra, WD MyCloud Mirror eller annen WD MyCloud-lagring, er her en løsning som hjelper deg å bruke den.
 
@@ -73,7 +73,7 @@ Bruk Evermusics filbehandler til å laste opp sangene dine til denne mappen. Nå
 
 **Trinn:** 
 
-1. **Koble til WD MyCloud-lagring:** Gå til *Tilkoblinger > Koble til skytjeneste > My Cloud Home*.
+1. **Koble til WD MyCloud-lagring:** Gå til *Tilkoblinger > Koble til skylagring > My Cloud Home*.
 2. **Opprett en mappe:** På den tilkoblede skytjenesten (bare synlig i appen).
 3. **Last opp musikkfiler:** Last opp lokale lydfiler fra enheten til denne mappen.
 4. **Slett lokale filer:** Når de er lastet opp, slett originalene fra enheten om nødvendig.

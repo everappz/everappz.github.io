@@ -77,7 +77,7 @@ Esta es la parte que la mayoría de usuarios no leen — y la que decide si tus 
 Cuando guardas la carátula del álbum dentro de un archivo de audio, Evertag puede escalar la imagen antes de incrustarla. Las opciones son:
 
 - **Pequeño** — menor impacto en el tamaño del archivo, calidad de imagen más baja.
-- **Mediano** — opción equilibrada para la mayoría de usuarios.
+- **Medio** — opción equilibrada para la mayoría de usuarios.
 - **Grande** — alta calidad, ideal para reproductores con pantallas grandes y CarPlay.
 - **Extra grande** — calidad muy alta, aumento notable del tamaño del archivo.
 - **Original (Desactivado)** — incrusta la carátula a su resolución original. **Sin escalado.**
@@ -85,8 +85,8 @@ Cuando guardas la carátula del álbum dentro de un archivo de audio, Evertag pu
 **Por qué importa:**
 
 - **Más calidad = archivo más grande.** Una carátula de 3.000 × 3.000 píxeles puede añadir varios MB a cada pista. Multiplicado por todo un álbum, el coste en disco se acumula rápido.
-- **Algunos reproductores no manejan bien imágenes incrustadas muy grandes.** Dispositivos antiguos, ciertos sistemas de coche y algunos reproductores de escritorio heredados pueden atascarse con carátulas mayores de ~1.500 px o no mostrarlas.
-- **Para la mayoría de flujos en la nube y de streaming**, **Mediano** o **Grande** es el punto óptimo. Usa **Original** solo cuando necesites calidad de archivo o prepares archivos para un reproductor en el que confíes.
+- **Algunos reproductores no gestionan bien imágenes incrustadas muy grandes.** Dispositivos antiguos, ciertos sistemas de coche y algunos reproductores de escritorio heredados pueden atascarse con carátulas mayores de ~1.500 px o no mostrarlas.
+- **Para la mayoría de flujos en la nube y de streaming**, **Medio** o **Grande** es el punto óptimo. Usa **Original** solo cuando necesites calidad de archivo o prepares archivos para un reproductor en el que confíes.
 
 > La opción **Original** forma parte de la mejora de personalización premium de Evertag. Los tamaños estándar (Pequeño/Mediano/Grande/Extra grande) son gratuitos.
 
@@ -96,7 +96,7 @@ Es el ajuste más importante para la compatibilidad. ID3v2 es el formato de meta
 
 #### ID3v2.4
 
-- Más reciente, admite **codificación de texto UTF-8** — manejo correcto de escrituras no latinas (chino, ruso, japonés, árabe, hebreo, etc.).
+- Más reciente, admite **codificación de texto UTF-8** — gestión correcta de escrituras no latinas (chino, ruso, japonés, árabe, hebreo, etc.).
 - Más tipos de marco (volumen relativo, presets de ecualizador, etc.).
 - **Recomendado para reproductores modernos** que lo soportan.
 
@@ -109,7 +109,7 @@ Es el ajuste más importante para la compatibilidad. ID3v2 es el formato de meta
 #### Cuándo activar ID3v2.4 en Evertag
 
 - Usas **reproductores de audio modernos** como Evermusic, Plex, Jellyfin, Navidrome, foobar2000, VLC, Apple Music (versiones actuales) o reproductores Android modernos. ✅ **Activa ID3v2.4.**
-- Tu biblioteca contiene **caracteres no latinos** (chino, coreano, japonés, ruso, árabe, griego, hebreo). ✅ **Activa ID3v2.4** — UTF-8 los maneja con mucha más limpieza.
+- Tu biblioteca contiene **caracteres no latinos** (chino, coreano, japonés, ruso, árabe, griego, hebreo). ✅ **Activa ID3v2.4** — UTF-8 los gestiona con mucha más limpieza.
 
 #### Cuándo desactivar ID3v2.4 en Evertag (usar ID3v2.3)
 
@@ -132,22 +132,22 @@ Cuando editas etiquetas en un archivo guardado en una nube conectada (Google Dri
 
 - **Mostrar mensaje de confirmación** *(predeterminado, recomendado)* — Evertag pregunta antes de subir. Mejor para usuarios cautos y bibliotecas compartidas.
 - **Actualizar automáticamente los metadatos del archivo** — sube en silencio tras cada edición. Mejor para usuarios solos con conexiones rápidas y fiables que editan mucho.
-- **No actualizar los metadatos del archivo** — Evertag edita solo la copia local. Útil para previsualizar cambios sin enviarlos a la nube.
+- **No actualizar metadatos del archivo** — Evertag edita solo la copia local. Útil para previsualizar cambios sin enviarlos a la nube.
 
 ### Editar archivos en línea: limpieza del archivo local
 
 Para editar un archivo remoto, Evertag lo descarga primero al dispositivo. Después de editar, eliges qué pasa con esa copia local:
 
-- **Eliminar siempre el archivo descargado** — Evertag borra el archivo temporal tras editar. **Recomendado** si vas justo de almacenamiento o trabajas con archivos ajenos.
+- **Eliminar siempre archivo descargado** — Evertag borra el archivo temporal tras editar. **Recomendado** si vas justo de almacenamiento o trabajas con archivos ajenos.
 - **No eliminar el archivo descargado** — conserva el archivo editado en tu dispositivo. Útil si quieres una copia offline y otra en la nube.
 
 ### Botones de la pantalla principal
 
 La pantalla principal del editor de etiquetas de Evertag puede mostrar u ocultar botones para operaciones individuales. Activa solo los que realmente uses para mantener la interfaz enfocada:
 
-- **Buscar etiquetas automáticamente** — encuentra metadatos faltantes en línea a partir de la huella de audio del archivo.
-- **Buscar etiquetas manualmente** — busca por título/artista cuando la búsqueda automática falla.
-- **Buscar carátula** — encuentra e incrusta carátulas de alta calidad.
+- **Buscar automáticamente etiquetas de audio** — encuentra metadatos faltantes en línea a partir de la huella de audio del archivo.
+- **Buscar manualmente etiquetas de audio** — busca por título/artista cuando la búsqueda automática falla.
+- **Buscar portada de álbum** — encuentra e incrusta carátulas de alta calidad.
 - **Guardar carátula** — exporta la carátula incrustada a tu fototeca o archivos.
 - **Normalizar codificación** — corrige texto no latino mal codificado por encodings antiguos (muy útil para pistas en cirílico, chino y japonés ripeadas con software heredado).
 - **Eliminar etiquetas de audio** — borra todas las etiquetas del archivo. Útil antes de etiquetar de cero.
@@ -168,7 +168,7 @@ Respuesta corta: **los servicios de streaming no siempre respetan tus etiquetas 
 
 ### Preparar archivos para Apple Music (Cloud Music Library / iTunes Match)
 
-- **ID3v2.4: ON** — Apple Music maneja UTF-8 correctamente.
+- **ID3v2.4: ON** — Apple Music gestiona UTF-8 correctamente.
 - **Carátula: Grande** — las apps de Apple muestran bien las carátulas grandes; Original es excesivo.
 - **Etiquetas duplicadas: OFF** — no son necesarias.
 - Asegúrate de rellenar correctamente **Artista del álbum** — Apple Music lo usa para agrupar.
@@ -191,7 +191,7 @@ Si eres artista y subes tu propio trabajo a las plataformas de streaming, tu dis
 
 ### Preparar archivos para Plex, Jellyfin, Navidrome, Subsonic, Emby
 
-Estos servidores multimedia autoalojados son muy tolerantes. Leen tanto v2.3 como v2.4 sin problemas y manejan UTF-8 bien.
+Estos servidores multimedia autoalojados son muy tolerantes. Leen tanto v2.3 como v2.4 sin problemas y gestionan UTF-8 bien.
 
 - **ID3v2.4: ON** está bien.
 - **Carátula: Grande** o **Extra grande** — estos servidores envían la carátula a clientes móviles y pantallas CarPlay, así que la calidad importa.
@@ -254,7 +254,7 @@ Las etiquetas duplicadas escriben los metadatos básicos en las secciones ID3v1 
 {{% /ls-details %}}
 
 {{% ls-details title="¿Evertag edita las etiquetas directamente en archivos en la nube?" closed="true" %}}
-Sí. Conéctate a tu nube (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) o vía FTP/SFTP/NFS, abre un archivo y edita las etiquetas como si fuera local. Evertag descarga el archivo, aplica tus cambios y vuelve a subir la versión actualizada. Puedes elegir entre los modos «Preguntar siempre», «Subir automáticamente» o «No subir» en los ajustes.
+Sí. Conéctate a tu nube (Google Drive, Dropbox, OneDrive, iCloud Drive, Internxt, Proton Drive, QNAP, Nextcloud, Amazon S3, etc.) o vía FTP/SFTP/NFS, abre un archivo y edita las etiquetas como si fuera local. Evertag descarga el archivo, aplica tus cambios y vuelve a subir la versión actualizada. Puedes elegir entre «Mostrar mensaje de confirmación», «Actualizar automáticamente los metadatos del archivo» o «No actualizar metadatos del archivo» en los ajustes.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Puedo editar etiquetas FLAC en iPhone con Evertag?" closed="true" %}}

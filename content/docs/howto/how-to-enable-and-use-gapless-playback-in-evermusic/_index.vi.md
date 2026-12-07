@@ -9,7 +9,7 @@ readingTime: 4
 
 {{< ls-author-byline >}}
 
-**Tóm tắt nhanh:** Mở **Cài đặt > Trình phát âm thanh > Phát liền mạch** và gạt công tắc sang **BẬT**. Từ đó trở đi, các bài hát phát mà không có khoảng dừng, tiếng lách cách hay tiếng tích giữa chúng. Evermusic nạp bộ đệm trước và giải mã bài kế tiếp trong khi bài hiện tại vẫn đang phát, rồi chuyển giao giữa các mẫu âm thanh trên một bộ đệm liên tục, nên quá trình chuyển tiếp thực sự liền mạch. Đây là phát liền mạch thực sự, chính xác đến từng mẫu, không phải hiệu ứng chuyển tiếp mờ dần.
+**Tóm tắt nhanh:** Mở **Cài đặt > Trình phát âm thanh > Phát liên tục không ngắt quãng** và gạt công tắc sang **BẬT**. Từ đó trở đi, các bài hát phát mà không có khoảng dừng, tiếng lách cách hay tiếng tích giữa chúng. Evermusic nạp bộ đệm trước và giải mã bài kế tiếp trong khi bài hiện tại vẫn đang phát, rồi chuyển giao giữa các mẫu âm thanh trên một bộ đệm liên tục, nên quá trình chuyển tiếp thực sự liền mạch. Đây là phát liền mạch thực sự, chính xác đến từng mẫu, không phải hiệu ứng chuyển tiếp mờ dần.
 
 ## Phát liền mạch là gì?
 
@@ -31,8 +31,8 @@ Phát liền mạch **mặc định tắt**, nên bạn chỉ cần bật một 
 1. Mở **Evermusic**.
 2. Vào thẻ **Cài đặt**.
 3. Chạm **Trình phát âm thanh**.
-4. Chạm **Phát liền mạch**.
-5. Gạt công tắc **Phát liền mạch** sang **BẬT**.
+4. Chạm **Phát liên tục không ngắt quãng**.
+5. Gạt công tắc **Phát liên tục không ngắt quãng** sang **BẬT**.
 
 Vậy là xong. Thay đổi được lưu ngay lập tức và áp dụng cho mọi thứ bạn phát tiếp theo.
 
@@ -74,7 +74,7 @@ Kết quả là một album trực tiếp, một set DJ khớp nhịp hay một 
 ## Câu hỏi thường gặp
 
 {{% ls-details title="Làm thế nào để bật phát liền mạch trong Evermusic?" closed="true" %}}
-Mở Evermusic, vào Cài đặt > Trình phát âm thanh > Phát liền mạch và gạt công tắc sang BẬT. Tính năng mặc định tắt. Khi đã bật, nó áp dụng cho mọi thứ bạn phát và luôn bật cho đến khi bạn tắt.
+Mở Evermusic, vào Cài đặt > Trình phát âm thanh > Phát liên tục không ngắt quãng và gạt công tắc sang BẬT. Tính năng mặc định tắt. Khi đã bật, nó áp dụng cho mọi thứ bạn phát và luôn bật cho đến khi bạn tắt.
 {{% /ls-details %}}
 
 {{% ls-details title="Phát liền mạch của Evermusic là liền mạch thực sự hay chỉ là chuyển tiếp mờ dần?" closed="true" %}}
@@ -82,7 +82,7 @@ Mở Evermusic, vào Cài đặt > Trình phát âm thanh > Phát liền mạch 
 {{% /ls-details %}}
 
 {{% ls-details title="Vì sao tôi vẫn nghe thấy khoảng trống giữa một số bài?" closed="true" %}}
-Hãy chắc chắn rằng phát liền mạch đã BẬT trong Cài đặt > Trình phát âm thanh > Phát liền mạch. Nếu vẫn còn khoảng trống, có thể nó đã có sẵn trong bản ghi (một số tệp có vài giây im lặng thật ở đầu hoặc cuối bài). Phát liền mạch loại bỏ khoảng trống mà trình phát thường thêm vào giữa các bài; nó không thể loại bỏ khoảng lặng vốn là một phần của tệp âm thanh.
+Hãy chắc chắn rằng phát liền mạch đã BẬT trong Cài đặt > Trình phát âm thanh > Phát liên tục không ngắt quãng. Nếu vẫn còn khoảng trống, có thể nó đã có sẵn trong bản ghi (một số tệp có vài giây im lặng thật ở đầu hoặc cuối bài). Phát liền mạch loại bỏ khoảng trống mà trình phát thường thêm vào giữa các bài; nó không thể loại bỏ khoảng lặng vốn là một phần của tệp âm thanh.
 {{% /ls-details %}}
 
 {{% ls-details title="Phát liền mạch có hoạt động với FLAC và các tệp lossless khác không?" closed="true" %}}

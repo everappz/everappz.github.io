@@ -1,7 +1,7 @@
 ---
 title: "Quina és la diferència entre Evermusic i Flacbox"
 date: 2026-07-23
-description: "Evermusic vs Flacbox el 2026: una comparació detallada de dos reproductors de música per a iPhone, iPad i Mac d'Everappz. Evermusic és el reproductor quotidià d'ampli format amb reproducció sense pauses real, esvaïment encreuat i àudio espacial, impulsat per Apple AVPlayer i Core Audio. Flacbox és l'especialista audiòfil en alta resolució amb un motor professional BASS, descodificació FFmpeg, una cadena DSP de 14 filtres, onze efectes en temps real i reproducció de tracker/MOD. Compara formats, motors, efectes, sortida i connexions."
+description: "Evermusic vs Flacbox el 2026: una comparació detallada de dos reproductors de música per a iPhone, iPad i Mac d'Everappz. Evermusic és el reproductor quotidià d'ampli format amb reproducció sense pauses real, esvaïment encreuat i àudio espacial, impulsat per Apple AVPlayer i Core Audio. Flacbox és l'especialista audiòfil en alta resolució amb un motor professional BASS, descodificació FFmpeg, una cadena DSP de 14 filtres, onze efectes en temps real i reproducció de tracker/MOD. Compareu formats, motors, efectes, sortida i connexions."
 keywords: ["Evermusic vs Flacbox", "Evermusic vs Flacbox 2026", "diferència entre Evermusic i Flacbox", "comparació de reproductors d'àudio iPhone", "comparació de reproductors de música iOS", "reproductor FLAC iPhone", "reproductor DSD iOS", "reproductor APE iOS", "reproductor WavPack", "reproductor d'àudio d'alta resolució", "reproductor de música sense pèrdua", "motor d'àudio BASS", "reproductor de música FFmpeg iOS", "cadena DSP reproductor de música", "efectes d'àudio en temps real iOS", "reproducció sense pauses iPhone", "reproductor de música amb esvaïment encreuat", "reproductor de música amb àudio espacial", "reproductor de tracker MOD iOS", "normalització EBU R128", "reproductor Core Audio", "Evermusic", "Flacbox", "reproductor de música al núvol", "quin reproductor de música hauria d'escollir"]
 tags: ["evermusic", "flacbox", "àudio", "sense pèrdua", "alta resolució", "motor bass", "ffmpeg", "core audio", "dsp", "efectes d'àudio", "sense pauses", "esvaïment encreuat", "dsd", "ape", "wavpack", "tracker", "mod", "comparació", "diferència", "elecció"]
 readingTime: 6
@@ -9,7 +9,7 @@ readingTime: 6
 
 Evermusic i Flacbox són dos reproductors de música avançats d'Everappz per a iPhone, iPad i Mac. Estan construïts sobre la mateixa base, per la qual cosa es connecten als mateixos serveis al núvol, servidors multimèdia i unitats NAS, i comparteixen la mateixa interfície, biblioteca i controls de reproducció. La diferència rau en el motor d'àudio i les funcions construïdes al seu voltant. **Evermusic** és el reproductor quotidià d'ampli format, impulsat per l'AVPlayer i el Core Audio d'Apple i optimitzat per a una escolta contínua amb reproducció sense pauses real, esvaïment encreuat, àudio espacial i importació de la biblioteca d'Apple Music. **Flacbox** és el reproductor de música d'alta resolució, que hi afegeix un motor d'àudio professional BASS™ i descodificació FFmpeg directa sobre el reproductor del sistema, la qual cosa desbloqueja una cadena DSP personalitzada de 14 filtres, un bastidor d'efectes en temps real més ampli, reproducció de MOD i la compatibilitat amb formats d'alta resolució i sense pèrdua més àmplia, inclòs el DSD.
 
-**Resposta curta:** tria **Evermusic** si vols l'escolta general més fluida, transicions contínues sense pauses i amb esvaïment encreuat, i accés a la teva biblioteca d'Apple Music. Tria **Flacbox** si ets un audiòfil que vol un modelatge profund del so (un bastidor d'efectes i una cadena DSP), un motor d'àudio professional seleccionable, i la màxima cobertura de formats d'alta resolució i sense pèrdua, inclosos DSD, APE i WavPack.
+**Resposta curta:** trieu **Evermusic** si voleu l'escolta general més fluida, transicions contínues sense pauses i amb esvaïment encreuat, i accés a la vostra biblioteca d'Apple Music. Trieu **Flacbox** si sou un audiòfil que vol un modelatge profund del so (un bastidor d'efectes i una cadena DSP), un motor d'àudio professional seleccionable, i la màxima cobertura de formats d'alta resolució i sense pèrdua, inclosos DSD, APE i WavPack.
 
 {{< ls-app-details ids="885367198, 1097564256" notes="false" >}}
 
@@ -22,13 +22,13 @@ Evermusic i Flacbox són dos reproductors de música avançats d'Everappz per a 
 | **Formats compatibles** | MP3, AAC, M4A, M4B, ALAC, FLAC, Ogg Vorbis, WAV, AIFF, AC-3, CAF, MP4, AMR i més | Tot el que reprodueix Evermusic, a més de DSD (DSF/DFF), APE, WavPack (WV), TTA, OPUS, WMA, Musepack (MPC) i tots els formats descodificables amb FFmpeg (més de 50) |
 | **Música tracker / MOD** | No | Sí: MOD, XM, IT, S3M, MTM, UMX, MO3 |
 | **Reproducció sense pauses real** | Sí | No |
-| **Reproducció amb esvaïment encreuat** | Sí, ajustable d'1 a 30 segons | No |
+| **Reproducció amb fosa encadenada** | Sí, ajustable d'1 a 30 segons | No |
 | **Àudio espacial** | Sí | No |
 | **To i tempo** | Algorismes de to i temps (domini temporal, espectral, varispeed) | To i tempo independents mitjançant el motor BASS |
-| **Efectes d'àudio en temps real** | Reverberació, Retard, Distorsió, Compressor, Crossfeed, Normalització de volum | Reverberació (Freeverb), Eco multipunt, Chorus, Flanger, Phaser, Auto-Wah, Distorsió, Compressor, Rotació estèreo, Crossfeed, Normalització de volum |
-| **Cadena DSP** | Cap | 14 filtres reordenables: Guany, Passabaix, Passaalt, Passabanda, Rebuig de banda, Peaking, Prestatge baix, Prestatge alt, Saturació soft-clip, Bit crusher, Trèmolo, Retard, Modulador en anell, Amplada estèreo |
+| **Efectes d’àudio en temps real** | Reverb, Delay, Distortion, Compressor, Crossfeed, Normalització del volum | Reverb (Freeverb), Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed, Normalització del volum |
+| **Cadena DSP** | Cap | 14 filtres reordenables: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator, Stereo width |
 | **Visualitzador de música** | Sí | Sí |
-| **Normalització de volum (EBU R128)** | Sí | Sí |
+| **Normalització del volum (EBU R128)** | Sí | Sí |
 | **Equalitzador de 10 bandes + importació/exportació de predefinicions** | Sí | Sí |
 | **Freqüència de mostreig de sortida, canals, mode mixt** | Sí | Sí, més un ajust de durada de memòria intermèdia IO preferida |
 | **Control de velocitat de reproducció** | Sí | Sí |
@@ -41,9 +41,9 @@ Evermusic i Flacbox són dos reproductors de música avançats d'Everappz per a 
 
 ## Motors de reproducció
 
-**Evermusic** reprodueix la teva música completament a través de la pila d'àudio nativa d'Apple: AVPlayer per a la reproducció i Core Audio per al processament en temps real. El Core Audio és el que impulsa els seus efectes, l'equalitzador, el traspàs sense pauses i l'àudio espacial. No utilitza cap descodificador de tercers.
+**Evermusic** reprodueix la vostra música completament a través de la pila d'àudio nativa d'Apple: AVPlayer per a la reproducció i Core Audio per al processament en temps real. El Core Audio és el que impulsa els seus efectes, l'equalitzador, el traspàs sense pauses i l'àudio espacial. No utilitza cap descodificador de tercers.
 
-**Flacbox** manté el reproductor del sistema d'Apple i hi afegeix dos motors més per als audiòfils: FFmpeg per a la descodificació directa d'ampli format, i un motor d'àudio professional BASS™ seleccionable. Quan canvies al motor BASS desbloqueges el conjunt complet d'eines audiòfiles, inclòs el bastidor d'efectes en temps real, la cadena DSP de 14 filtres, el remostreig d'alta qualitat, el to i el tempo independents, i la reproducció de tracker/MOD. Disposar de tres motors per escollir és una capacitat exclusiva de Flacbox.
+**Flacbox** manté el reproductor del sistema d'Apple i hi afegeix dos motors més per als audiòfils: FFmpeg per a la descodificació directa d'ampli format, i un motor d'àudio professional BASS™ seleccionable. Quan canvieu al motor BASS desbloquegeu el conjunt complet d'eines audiòfiles, inclòs el bastidor d'efectes en temps real, la cadena DSP de 14 filtres, el remostreig d'alta qualitat, el to i el tempo independents, i la reproducció de tracker/MOD. Disposar de tres motors per escollir és una capacitat exclusiva de Flacbox.
 
 ## Formats de fitxer compatibles
 
@@ -55,7 +55,7 @@ Evermusic i Flacbox són dos reproductors de música avançats d'Everappz per a 
 
 **Evermusic** ofereix una reproducció sense pauses real: sense pausa, clic ni tic entre pistes. El motor manté dues pistes actives alhora, precarregant i descodificant la cançó següent mentre es reprodueix l'actual, i després fa el traspàs entre mostres d'àudio en una memòria intermèdia circular contínua. Això és ideal per a àlbums en directe, sessions de DJ i àlbums conceptuals.
 
-**Flacbox** no ofereix reproducció sense pauses. Si les transicions contínues entre pistes són el més important per a tu, Evermusic s'ajusta millor.
+**Flacbox** no ofereix reproducció sense pauses. Si les transicions contínues entre pistes són el més important per a vosaltres, Evermusic s'ajusta millor.
 
 ## Reproducció amb esvaïment encreuat
 
@@ -63,37 +63,37 @@ Evermusic i Flacbox són dos reproductors de música avançats d'Everappz per a 
 
 **Flacbox** no admet l'esvaïment encreuat.
 
-## Efectes d'àudio en temps real
+## Efectes d’àudio en temps real
 
-Totes dues aplicacions processen els efectes en temps real sobre qualsevol cosa que reprodueixis, incloses les emissions al núvol i la ràdio per internet, sense recodificar.
+Totes dues aplicacions processen els efectes en temps real sobre qualsevol cosa que reproduïu, incloses les emissions al núvol i la ràdio per internet, sense recodificar.
 
-**Evermusic** inclou 6 efectes, construïts sobre Core Audio: Reverberació, Retard, Distorsió, Compressor, Crossfeed i Normalització de volum.
+**Evermusic** inclou 6 efectes, construïts sobre Core Audio: Reverb, Delay, Distortion, Compressor, Crossfeed i Normalització del volum.
 
-**Flacbox** inclou 11 efectes, la majoria dels quals s'executen sobre el seu motor BASS™ amb un control profund de paràmetres per a cada efecte: Reverberació (Freeverb), un Eco multipunt, Chorus, Flanger, Phaser, Auto-Wah, Distorsió, Compressor, Rotació estèreo, Crossfeed i Normalització de volum. Si t'agrada esculpir el teu so, Flacbox té el bastidor d'efectes més gran i capaç.
+**Flacbox** inclou 11 efectes, la majoria dels quals s'executen sobre el seu motor BASS™ amb un control profund de paràmetres per a cada efecte: Reverb (Freeverb), un Multi-tap echo, Chorus, Flanger, Phaser, Auto-Wah, Distortion, Compressor, Stereo rotation, Crossfeed i Normalització del volum. Si us agrada esculpir el vostre so, Flacbox té el bastidor d'efectes més gran i capaç.
 
 ## Cadena DSP
 
-**Flacbox** inclou una cadena DSP personalitzable de 14 filtres en temps real que pots afegir, eliminar i reordenar: Guany, Passabaix, Passaalt, Passabanda, Rebuig de banda, Peaking, Prestatge baix, Prestatge alt, Saturació soft-clip, Bit crusher, Trèmolo, Retard, Modulador en anell i Amplada estèreo. Utilitza-la per corregir una sala, domar un enregistrament dur o dissenyar un to completament personalitzat.
+**Flacbox** inclou una cadena DSP personalitzable de 14 filtres en temps real que podeu afegir, eliminar i reordenar: Gain, Low-pass, High-pass, Band-pass, Notch, Peaking, Low-shelf, High-shelf, Soft-clip saturation, Bit crusher, Tremolo, Delay, Ring modulator i Stereo width. Utilitzeu-la per corregir una sala, domar un enregistrament dur o dissenyar un to completament personalitzat.
 
 **Evermusic** no inclou una cadena DSP. Aquesta és una funció exclusiva de Flacbox, enfocada als audiòfils.
 
 ## Visualitzador de música
 
-Totes dues aplicacions inclouen un visualitzador de música en temps real i a pantalla completa que reacciona en directe al teu àudio, amb una gran biblioteca de predefinicions que pots triar o deixar que es vagin alternant. Funciona a l'iPhone, l'iPad i el Mac.
+Totes dues aplicacions inclouen un visualitzador de música en temps real i a pantalla completa que reacciona en directe al vostre àudio, amb una gran biblioteca de predefinicions que podeu triar o deixar que es vagin alternant. Funciona a l'iPhone, l'iPad i el Mac.
 
-## Normalització de volum
+## Normalització del volum
 
-Tant **Evermusic** com **Flacbox** inclouen una normalització de volum basada en la sonoritat que fa servir l'estàndard EBU R128 (ITU-R BS.1770). A diferència de ReplayGain, no necessita etiquetes i no modifica els teus fitxers, de manera que manté les pistes a un volum constant fins i tot en emissions al núvol i ràdio per internet.
+Tant **Evermusic** com **Flacbox** inclouen una normalització del volum basada en la sonoritat que fa servir l'estàndard EBU R128 (ITU-R BS.1770). A diferència de ReplayGain, no necessita etiquetes i no modifica els vostres fitxers, de manera que manté les pistes a un volum constant fins i tot en emissions al núvol i ràdio per internet.
 
 ## To, tempo i àudio espacial
 
 **Evermusic** ofereix àudio espacial i algorismes avançats de to i temps (domini temporal, espectral i varispeed) per a un processament de tempo i to d'alta qualitat sobre Core Audio.
 
-**Flacbox** ofereix un control independent de to i tempo mitjançant el seu motor BASS™, que et permet canviar la velocitat sense canviar el to, o el to sense canviar la velocitat. No inclou àudio espacial. Totes dues aplicacions et permeten ajustar la velocitat de reproducció.
+**Flacbox** ofereix un control independent de to i tempo mitjançant el seu motor BASS™, que us permet canviar la velocitat sense canviar el to, o el to sense canviar la velocitat. No inclou àudio espacial. Totes dues aplicacions us permeten ajustar la velocitat de reproducció.
 
 ## Control de sortida
 
-Totes dues aplicacions et permeten escollir una freqüència de mostreig de sortida personalitzada, configurar els canals de sortida i triar els modes de sortida per defecte o mixtos. Flacbox hi afegeix un ajust de durada de memòria intermèdia IO preferida per a un control de baixa latència més fi, en consonància amb el seu enfocament audiòfil. Totes dues inclouen un equalitzador gràfic de 10 bandes amb predefinicions, guany de preamplificació i importació i exportació de predefinicions.
+Totes dues aplicacions us permeten escollir una freqüència de mostreig de sortida personalitzada, configurar els canals de sortida i triar els modes de sortida per defecte o mixtos. Flacbox hi afegeix un ajust de durada de memòria intermèdia IO preferida per a un control de baixa latència més fi, en consonància amb el seu enfocament audiòfil. Totes dues inclouen un equalitzador gràfic de 10 bandes amb predefinicions, guany de preamplificació i importació i exportació de predefinicions.
 
 ## Connexions (les mateixes en totes dues aplicacions)
 
@@ -106,26 +106,26 @@ Com que Evermusic i Flacbox comparteixen la mateixa capa de connexió, aquestes 
 - **Reproducció remota i cotxes:** Apple CarPlay, AirPlay i Google Chromecast.
 - **Biblioteca i eines:** ginys de la pantalla d'inici, lletres incrustades i sincronitzades, un editor d'etiquetes ID3 integrat, scrobbling de Last.fm, baixades fora de línia i un gestor de fitxers complet.
 
-L'única diferència de connexió: Evermusic pot importar i reproduir la teva biblioteca d'Apple Music / iTunes, mentre que Flacbox se centra únicament en els teus propis fitxers procedents del núvol, la xarxa i fonts locals.
+L'única diferència de connexió: Evermusic pot importar i reproduir la vostra biblioteca d'Apple Music / iTunes, mentre que Flacbox se centra únicament en els vostres propis fitxers procedents del núvol, la xarxa i fonts locals.
 
-## Què hauries d'escollir?
+## Què hauríeu d'escollir?
 
-**Tria Evermusic si:**
+**Trieu Evermusic si:**
 
-- Vols l'escolta quotidiana més fluida amb reproducció sense pauses real i esvaïment encreuat.
-- Utilitzes àudio espacial.
-- Vols incorporar la teva biblioteca d'Apple Music / iTunes juntament amb els fitxers al núvol.
-- Tens una col·lecció gran i mixta i vols un reproductor ràpid i sense complicacions.
+- Voleu l'escolta quotidiana més fluida amb reproducció sense pauses real i esvaïment encreuat.
+- Utilitzeu àudio espacial.
+- Voleu incorporar la vostra biblioteca d'Apple Music / iTunes juntament amb els fitxers al núvol.
+- Teniu una col·lecció gran i mixta i voleu un reproductor ràpid i sense complicacions.
 
-**Tria Flacbox si:**
+**Trieu Flacbox si:**
 
-- Ets un audiòfil amb una biblioteca d'alta resolució i sense pèrdua (FLAC, DSD, APE, ALAC, WavPack).
-- Vols un motor professional BASS™ o un motor FFmpeg seleccionables.
-- Vols un bastidor d'11 efectes i una cadena DSP de 14 filtres per a un modelatge profund del so.
-- Vols reproduir música tracker/MOD, o necessites un control de sortida de baixa latència més fi.
+- Sou un audiòfil amb una biblioteca d'alta resolució i sense pèrdua (FLAC, DSD, APE, ALAC, WavPack).
+- Voleu un motor professional BASS™ o un motor FFmpeg seleccionables.
+- Voleu un bastidor d'11 efectes i una cadena DSP de 14 filtres per a un modelatge profund del so.
+- Voleu reproduir música tracker/MOD, o necessiteu un control de sortida de baixa latència més fi.
 
 Molts oients utilitzen totes dues: Evermusic per a la reproducció diària i contínua i l'accés a la biblioteca d'Apple Music, i Flacbox per a l'escolta crítica i d'alta resolució amb control complet del so.
-Totes dues es poden baixar gratuïtament amb millores Premium opcionals, i totes dues es connecten als comptes al núvol que ja tens.
+Totes dues es poden baixar gratuïtament amb millores Premium opcionals, i totes dues es connecten als comptes al núvol que ja teniu.
 
 ## Preguntes freqüents
 
@@ -150,7 +150,7 @@ Flacbox. Totes dues aplicacions reprodueixen FLAC, però Flacbox és l'especiali
 {{% /ls-details %}}
 
 {{% ls-details title="Quina aplicació té més efectes d'àudio i una cadena DSP?" closed="true" %}}
-Flacbox. Evermusic té 6 efectes (Reverberació, Retard, Distorsió, Compressor, Crossfeed i Normalització de volum). Flacbox té 11 efectes (afegint Chorus, Flanger, Phaser, Auto-Wah, Rotació estèreo i un Eco multipunt) més una cadena DSP personalitzable de 14 filtres. La cadena DSP és exclusiva de Flacbox.
+Flacbox. Evermusic té 6 efectes (Reverb, Delay, Distortion, Compressor, Crossfeed i Normalització del volum). Flacbox té 11 efectes (afegint Chorus, Flanger, Phaser, Auto-Wah, Stereo rotation i un Multi-tap echo) més una cadena DSP personalitzable de 14 filtres. La cadena DSP és exclusiva de Flacbox.
 {{% /ls-details %}}
 
 {{% ls-details title="Totes dues aplicacions admeten els mateixos serveis al núvol, servidors multimèdia i CarPlay?" closed="true" %}}
@@ -158,9 +158,9 @@ Sí. Evermusic i Flacbox es connecten al mateix emmagatzematge al núvol (iCloud
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic pot reproduir la meva biblioteca d'Apple Music o iTunes?" closed="true" %}}
-Sí. Evermusic pot importar i reproduir música de la teva biblioteca d'Apple Music / iTunes a més de les fonts al núvol i de xarxa. Flacbox està dissenyat per als teus propis fitxers procedents del núvol, NAS i emmagatzematge local, i no importa la biblioteca d'Apple Music.
+Sí. Evermusic pot importar i reproduir música de la vostra biblioteca d'Apple Music / iTunes a més de les fonts al núvol i de xarxa. Flacbox està dissenyat per als vostres propis fitxers procedents del núvol, NAS i emmagatzematge local, i no importa la biblioteca d'Apple Music.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc utilitzar Evermusic i Flacbox alhora?" closed="true" %}}
-Sí, i molta gent ho fa. Una configuració habitual és Evermusic per a la reproducció diària i contínua i l'accés a la biblioteca d'Apple Music, i Flacbox per a l'escolta crítica i d'alta resolució amb el motor BASS, els efectes i la cadena DSP. Totes dues llegeixen de les mateixes fonts al núvol i NAS, de manera que la teva biblioteca està disponible en qualsevol de les dues aplicacions. Totes dues es poden baixar gratuïtament amb millores Premium opcionals dins de l'aplicació.
+Sí, i molta gent ho fa. Una configuració habitual és Evermusic per a la reproducció diària i contínua i l'accés a la biblioteca d'Apple Music, i Flacbox per a l'escolta crítica i d'alta resolució amb el motor BASS, els efectes i la cadena DSP. Totes dues llegeixen de les mateixes fonts al núvol i NAS, de manera que la vostra biblioteca està disponible en qualsevol de les dues aplicacions. Totes dues es poden baixar gratuïtament amb millores Premium opcionals dins de l'aplicació.
 {{% /ls-details %}}

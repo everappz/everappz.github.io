@@ -29,7 +29,7 @@ Flacbox एक ही ऐप में उल्लेखनीय रूप स
 - **सेल्फ-होस्टेड सर्वर:** Plex · Jellyfin · Emby · Subsonic (और हर Subsonic-संगत सर्वर — Airsonic, Funkwhale, Gonic, Logitech Media Server, Ampache) · Navidrome · Nextcloud (और साझा API के माध्यम से ownCloud) · Synology Drive · QNAP.
 - **NAS और फ़ाइल-शेयर प्रोटोकॉल:** SMB (SMB1, SMB2, Auto) · WebDAV (HTTP / HTTPS) · FTP / FTPS · SFTP (पासवर्ड या पब्लिक-की ऑथेंटिकेशन) · NFS · DLNA / UPnP (प्लेबैक और डाउनलोड)। Apple Time Capsule, Synology, QNAP, WD My Cloud, किसी भी Linux Samba / NFS / SSH होस्ट, या आपके Mac या Windows PC पर शेयर किए गए फ़ोल्डर के साथ काम करता है।
 - **S3-संगत ऑब्जेक्ट स्टोरेज:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces, और कोई भी अन्य S3-API एंडपॉइंट।
-- **लोकल-नेटवर्क डिस्कवरी:** उपलब्ध उपकरण सेक्शन आपके Wi-Fi पर हर Bonjour / mDNS सेवा को अपने आप सूचीबद्ध करता है — Plex, Jellyfin, Emby सर्वर, Synology, QNAP, संलग्न ड्राइव वाले AirPort राउटर, Time Capsule — ताकि आप IP एड्रेस टाइप किए बिना कनेक्ट कर सकें।
+- **लोकल-नेटवर्क डिस्कवरी:** उपलब्ध डिवाइस सेक्शन आपके Wi-Fi पर हर Bonjour / mDNS सेवा को अपने आप सूचीबद्ध करता है — Plex, Jellyfin, Emby सर्वर, Synology, QNAP, संलग्न ड्राइव वाले AirPort राउटर, Time Capsule — ताकि आप IP एड्रेस टाइप किए बिना कनेक्ट कर सकें।
 
 जहाँ अधिकांश म्यूज़िक ऐप Apple के बिल्ट-इन ऑडियो इंजन पर निर्भर रहते हैं, वहीं Flacbox सिस्टम कोडेक्स के साथ **FFmpeg** को बंडल करता है ताकि आप iOS द्वारा बॉक्स के बाहर समर्थित न होने वाले फ़ॉर्मेट चला सकें — WMA, OGG, OPUS, APE, DSD, DSF, DFF, TTA, MPC, WV, साथ ही सामान्य MP3 / AAC / M4A / WAV / AIFF / ALAC / FLAC परिवार। कॉन्फ़िगर करने योग्य ऑडियो आउटपुट सैंपल रेट (44.1 / 48 / 64 / 88.2 / 96 kHz), मल्टी-चैनल आउटपुट (Mono → 5.1 → SDDS → ITU BS.775-1), IO बफर ट्यूनिंग और पिच करेक्शन के साथ मिलकर, Flacbox ऑडियोफाइल को वह नियंत्रण देता है जो अधिकांश उपभोक्ता म्यूज़िक ऐप सीधे तौर पर नहीं देते।
 
@@ -73,17 +73,17 @@ Flacbox केवल प्रत्येक क्लाउड प्रदा
 
 {{< ls-card icon="map" link="/docs/guide/flacbox/flacbox-guide-navigation" title="नेविगेशन" subtitle="iPhone पर टैब बार, iPad और Mac पर बाईं मेनू, मिनी प्लेयर, विजेट्स, CarPlay." >}}
 
-{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="संपर्क" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
+{{< ls-card icon="cloud" link="/docs/guide/flacbox/flacbox-guide-connections" title="कनेक्शन" subtitle="iCloud, Google Drive, Dropbox, OneDrive, NAS, WebDAV, SMB, DLNA." >}}
 
 {{< ls-card icon="collection" link="/docs/guide/flacbox/flacbox-guide-music-library" title="म्यूज़िक लाइब्रेरी" subtitle="गाने, एल्बम, आर्टिस्ट, जॉनर, संगीतकार — सिंक, खोज, मेटाडेटा संपादन।" >}}
 
 {{< ls-card icon="music-note" link="/docs/guide/flacbox/flacbox-guide-playlists" title="प्लेलिस्ट्स" subtitle="बनाएं, M3U / M3U8 / CUE इम्पोर्ट करें, पुनः क्रमबद्ध करें और M3U / CSV / TXT को एक्सपोर्ट करें।" >}}
 
-{{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="स्थानीय फ़ाइलें" subtitle="ऑफलाइन म्यूज़िक, USB ड्राइव, Wi-Fi Drive, फ़ाइल मैनेजर, ऑफलाइन फ़ोल्डर।" >}}
+{{< ls-card icon="folder" link="/docs/guide/flacbox/flacbox-guide-local-files" title="स्थानीय फ़ाइलें" subtitle="ऑफलाइन म्यूज़िक, USB ड्राइव, Wi-Fi Drive, फ़ाइल मैनेजर, ऑफ़लाइन फ़ोल्डर।" >}}
 
 {{< ls-card icon="play" link="/docs/guide/flacbox/flacbox-guide-player" title="ऑडियो प्लेयर" subtitle="हाई-रेज़ आउटपुट, इक्वलाइज़र, पिच, बुकमार्क्स, AirPlay, Chromecast, स्पीड, स्लीप टाइमर।" >}}
 
-{{< ls-card icon="adjustments" link="/docs/guide/flacbox/flacbox-guide-settings" title="सेटिंग्स" subtitle="ऑडियो इंजन, लाइब्रेरी, फ़ाइल मैनेजर, CarPlay, विजेट्स, व्यक्तिगतकरण, भाषा, बैकअप।" >}}
+{{< ls-card icon="adjustments" link="/docs/guide/flacbox/flacbox-guide-settings" title="सेटिंग्स" subtitle="ऑडियो इंजन, लाइब्रेरी, फ़ाइल मैनेजर, CarPlay, विजेट्स, वैयक्तिकरण, भाषा, बैकअप।" >}}
 
 {{< ls-card icon="question-mark-circle" link="/docs/faq/flacbox" title="FAQ" subtitle="Flacbox के बारे में 50 सबसे सामान्य प्रश्नों के उत्तर खोजें।" >}}
 

@@ -35,7 +35,7 @@ Evermusic teraz funguje s Apple CarPlay. Pristupujte k svojim playlistom a album
 Evermusic 3.6 obsahuje kompletnú podporu VoiceOver pre používateľov so zrakovým postihnutím:
 
 - Všetky prvky rozhrania majú popisné štítky a tipy na prístupnosť
-- Režim **Jednoduché používateľské rozhranie** v **Settings > Accessibility** odstraňuje vizuálny neporiadok
+- **Textový režim** v **Nastavenia > Prístupnosť** odstraňuje vizuálny neporiadok
 - Plynulá navigácia v celej aplikácii
 
 Vďaka tomu je Evermusic jedným z mála hudobných prehrávačov tretích strán s dôkladnou podporou VoiceOver na iOS.
@@ -44,7 +44,7 @@ Vďaka tomu je Evermusic jedným z mála hudobných prehrávačov tretích strá
 
 Prehrávajte zvuk z Evermusic súčasne s inými aplikáciami.
 
-- Zapnite v **Settings > Audio Player > General > Audio Output Mode**
+- Zapnite v **Nastavenia > Audio prehrávač > Všeobecné > Režim audio výstupu**
 - Užitočné na mixovanie hudby so zvukom hier, navigáciou alebo DJ aplikáciami
 
 ## Automatické obnovenie prehrávania
@@ -54,7 +54,7 @@ Evermusic automaticky ukladá vašu pozíciu počúvania. Keď znovu otvoríte a
 - Vaša **fronta**, **aktuálna skladba** a **pozícia prehrávania** sú obnovené
 - Ideálne pre audioknihy a podcasty
 
-Zapnite v: **Settings > Audio Player > General > Save Audio Player State**
+Zapnite v: **Nastavenia > Audio prehrávač > Všeobecné > Uložiť front prehrávania** na obnovenie frontu a aktuálnej skladby a **Uložiť pozíciu prehrávania** na zapamätanie pozície prehrávania v každom súbore
 
 ## Úprava obalov a tagov
 
@@ -91,5 +91,5 @@ Importujte hudobné súbory priamo z iCloud Drive a iných aplikácií:
 {{% /ls-details %}}
 
 {{% ls-details title="Pamätá si Evermusic, kde som prestal počúvať?" closed="true" %}}
-Áno. Keď je zapnutá funkcia „Save Audio Player State", Evermusic obnoví vašu frontu, aktuálnu skladbu a presnú pozíciu prehrávania pri opätovnom otvorení aplikácie.
+Áno. Keď je zapnutá funkcia „Uložiť front prehrávania", Evermusic pri opätovnom otvorení aplikácie obnoví vašu frontu a aktuálnu skladbu. Zapnite aj „Uložiť pozíciu prehrávania", aby ste každý súbor obnovili presne na mieste, kde ste prestali.
 {{% /ls-details %}}

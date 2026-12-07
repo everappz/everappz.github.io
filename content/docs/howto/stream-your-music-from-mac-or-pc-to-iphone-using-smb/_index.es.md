@@ -10,11 +10,11 @@ keywords: ["transmitir música de Mac a iPhone", "streaming audio SMB iOS", "con
 {{< ls-author-byline >}}
 
 
-**Resumen:** Usa la aplicación Evermusic para iPhone o iPad para transmitir música desde tu Mac o Windows PC a través de tu red local usando SMB. Sin sincronización, sin copias -- solo activa el uso compartido de archivos en tu computadora, conéctate en la app y reproduce. La configuración toma menos de 5 minutos.
+**Resumen:** Usa la aplicación Evermusic para iPhone o iPad para transmitir música desde tu Mac o Windows PC a través de tu red local usando SMB. Sin sincronización, sin copias -- solo activa el uso compartido de archivos en tu ordenador, conéctate en la app y reproduce. La configuración toma menos de 5 minutos.
 
-¿Te estás ahogando en un mar de música en tu MAC o PC y quieres disfrutarla sin complicaciones en tu iPhone o iPad? No busques más que Evermusic. Con Evermusic, es increíblemente simple conectar tu computadora usando el protocolo SMB y transmitir tus melodías favoritas sin preocuparte por ocupar espacio adicional en el dispositivo o lidiar con problemas de sincronización. Aquí tienes una guía paso a paso para comenzar:
+¿Te estás ahogando en un mar de música en tu MAC o PC y quieres disfrutarla sin complicaciones en tu iPhone o iPad? No busques más que Evermusic. Con Evermusic, es increíblemente simple conectar tu ordenador usando el protocolo SMB y transmitir tus melodías favoritas sin preocuparte por ocupar espacio adicional en el dispositivo o lidiar con problemas de sincronización. Aquí tienes una guía paso a paso para comenzar:
 
-## Paso 1: Activa el protocolo SMB en tu computadora
+## Paso 1: Activa el protocolo SMB en tu ordenador
 
 ![Evermusic - Soporte SMB - Pantalla de compartir en Mac](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_4c8f67e6cad0498080909244213f84af~mv2.png)
 
@@ -22,9 +22,9 @@ keywords: ["transmitir música de Mac a iPhone", "streaming audio SMB iOS", "con
 
 - Abre Preferencias del Sistema -> Compartir.
 - Activa el servicio de Compartir Archivos.
-- En la sección "Carpetas compartidas", agrega tu carpeta de música, selecciona un usuario y establece los niveles de permisos (Lectura y Escritura o Solo Lectura).
+- En la sección "Carpetas compartidas", añade tu carpeta de música, selecciona un usuario y establece los niveles de permisos (Lectura y Escritura o Solo Lectura).
 - Para mayor comodidad, puedes seleccionar "Todos: Solo Lectura" para la carpeta de música, haciéndola fácilmente accesible en Evermusic.
-- No olvides recordar la URL de tu computadora (smb://192.168.xx.xx) para los siguientes pasos.
+- No olvides recordar la URL de tu ordenador (smb://192.168.xx.xx) para los siguientes pasos.
 
 ![Evermusic - Soporte SMB - Pantalla de compartir archivos](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_32c05fd0930a4ec28256afe40c0ba8a5~mv2.png)
 
@@ -47,17 +47,17 @@ keywords: ["transmitir música de Mac a iPhone", "streaming audio SMB iOS", "con
 
 ![Evermusic - Soporte SMB - Carpeta compartida en Windows](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_350e2dca694b41bcade8f455acc4e481~mv2.png)
 
-## Paso 2: Agrega tu computadora automáticamente
+## Paso 2: Añade tu ordenador automáticamente
 
 - Ahora, abre Evermusic y ve a la pestaña "Conexiones" ("Red" si usas una versión antigua de la app).
-- Si ves tu computadora en la sección "Dispositivos disponibles" ("Recursos compartidos disponibles" si usas una versión antigua de la app) y seleccionaste "Todos: Solo Lectura" en el paso anterior, simplemente toca tu computadora y se conectará automáticamente.
-- Si esto no sucede, puedes agregar tu computadora manualmente.
+- Si ves tu ordenador después de tocar "Dispositivos disponibles" en la sección "Red local" ("Recursos compartidos disponibles" si usas una versión antigua de la app) y seleccionaste "Todos: Solo Lectura" en el paso anterior, simplemente toca tu ordenador y se conectará automáticamente.
+- Si esto no sucede, puedes añadir tu ordenador manualmente.
 
 ![Evermusic - Soporte SMB - Pantalla de conexión de cuenta](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_b1a1b89d7756458c952957fc2dd05582~mv2.jpg)
 
-## Paso 3: Agrega tu computadora manualmente
+## Paso 3: Añade tu ordenador manualmente
 
-- Toca "Conectar un servicio en la nube" ("Agregar cuenta" si usas una versión antigua de la app)
+- Toca "Conectar un almacenamiento en la nube" ("Añadir cuenta" si usas una versión antigua de la app)
 - Selecciona "SMB" de la lista de servidores disponibles en la siguiente pantalla.
 - En la pantalla de configuración de "SMB":
   - Ingresa la URL del servidor con la ruta de la carpeta compartida. Puedes ingresar el nombre del servidor o la IP del servidor. Por ejemplo:
@@ -73,7 +73,7 @@ keywords: ["transmitir música de Mac a iPhone", "streaming audio SMB iOS", "con
 
 ![Evermusic - Soporte SMB - Pantalla de ingreso de credenciales](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_9e043c2fa28d4932a7e7fb7e01df6923~mv2.jpg)
 
-Una vez que hayas conectado tu cuenta SMB, aparecerá en la sección "Servicios en la nube" ("Cuentas"). Abre la cuenta conectada tocándola, navega a la carpeta de música y toca cualquier archivo de audio para iniciar el reproductor.
+Una vez que hayas conectado tu cuenta SMB, aparecerá en la sección "Almacenamiento en la nube" ("Cuentas"). Abre la cuenta conectada tocándola, navega a la carpeta de música y toca cualquier archivo de audio para iniciar el reproductor.
 
 ![Evermusic - Soporte SMB - Pantalla de abrir carpeta conectada](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/21260c_d517e0d9a8ae4d5d973f0b42e396dc71~mv2.jpg)
 
@@ -88,7 +88,7 @@ Si encuentras problemas al navegar carpetas o reproducir archivos que contienen 
 Como solución temporal, intenta habilitar SMB 1 en tu servidor y en la configuración de la app. Alternativamente, puedes conectarte a tu servidor SMB usando el menú de apertura de archivos del sistema. Así es cómo:
 
 1. Navega a "Archivos locales."
-2. Desplázate hacia abajo hasta la sección "Archivos en este dispositivo" y toca "Abrir archivos..." o "Abrir carpetas..."
+2. Desplázate hacia abajo hasta la sección "Archivos en este dispositivo" y toca "Abrir los archivos..." o "Abrir las carpetas..."
 3. Localiza tu servidor y selecciona los archivos o carpetas que necesitas.
 4. Toca "Abrir" para confirmar tu selección.
 
@@ -118,8 +118,8 @@ Evermusic soporta MP3, FLAC, AAC, WAV, AIFF, OGG, WMA, ALAC y otros formatos de 
 Sí. Si tu NAS soporta SMB (la mayoría lo hace, incluyendo Synology, QNAP y WD My Cloud), puedes conectarte a él usando los mismos pasos de esta guía.
 {{% /ls-details %}}
 
-{{% ls-details title="¿Necesito mantener mi computadora encendida mientras transmito?" closed="true" %}}
-Sí. Como Evermusic transmite archivos directamente desde tu computadora, debe estar encendida y conectada a la misma red que tu iPhone.
+{{% ls-details title="¿Necesito mantener mi ordenador encendido mientras transmito?" closed="true" %}}
+Sí. Como Evermusic transmite archivos directamente desde tu ordenador, debe estar encendido y conectado a la misma red que tu iPhone.
 {{% /ls-details %}}
 
 {{% ls-details title="¿Hay un límite de tamaño de archivo para el streaming SMB?" closed="true" %}}

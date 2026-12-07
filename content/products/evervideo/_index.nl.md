@@ -316,14 +316,14 @@ Start Evervideo door op het icoon te tikken op het startscherm van je apparaat.<
 
 **Verbind Je Cloudservice**<br>
 • Open het tabblad **Bestanden**.<br>
-• Selecteer **Verbinden met cloudopslag** in het menu.<br>
+• Selecteer **Cloudopslag verbinden** in het menu.<br>
 • Kies de gewenste cloudopslagservice uit de lijst.<br>
 • Voer je inloggegevens in en tik op **Gereed**.<br><br>
 
 **Importeer Bestanden Op Je Apparaat**<br>
 Je kunt bestanden importeren van je apparaat, een externe USB-flashdrive, een persoonlijke computer of een NAS.<br>
 • Open het tabblad **Bestanden**.<br>
-• Tik op **Open bestanden...** of **Open mappen...** in het menu **Bestanden op dit apparaat**.<br>
+• Tik op **Bestanden openen...** of **Mappen openen...** in het menu **Bestanden op dit apparaat**.<br>
 • Kies bestanden of mappen op je apparaat.<br>
 • Tik op **Open** om bestanden in de app te importeren.<br><br>
 
@@ -339,7 +339,7 @@ Je hebt twee opties om video toe te voegen aan Evervideo: handmatig toevoegen of
 
 **Automatische Synchronisatie**<br>
 • Ga naar **Instellingen** -> **Bibliotheek**.<br>
-• Selecteer **Online synchronisatie** -> **Wi-Fi** -> **Gesynchroniseerde online mappen** om automatische synchronisatie in te schakelen.<br>
+• Selecteer **Cloudopslag scannen** -> **Geselecteerde mappen** om automatische synchronisatie in te schakelen.<br>
 • De app scant geselecteerde mappen, identificeert mediabestanden en integreert ze in je bibliotheek.<br><br>
 
 **Verken Je Videobibliotheek**<br>
@@ -353,7 +353,7 @@ Je hebt twee opties om video toe te voegen aan Evervideo: handmatig toevoegen of
 • Pas metadatasynchronisatie, personalisatie, afspeellijsten, recent en favorieten aan.<br><br>
 
 **Geniet Van Je Video**<br>
-Zodra je video is georganiseerd, gebruik je de bovenste werkbalk voor snelle acties zoals **Zoeken**, **Alles afspelen**, **Shuffle** en **Afspelen hervatten**.<br><br>
+Zodra je video is georganiseerd, gebruik je de bovenste werkbalk voor snelle acties zoals **Zoeken**, **Alles afspelen**, **Alles shufflen** en **Afspelen voortzetten**.<br><br>
 
 {{% /ls-details %}}
 
@@ -373,7 +373,7 @@ Je kunt ook de verbonden cloudaccounts in de applicatie ontkoppelen en het auth-
 {{% ls-details title="Hoe maak ik een afspeellijst in Evervideo?" closed="true" %}}
 - Open het gedeelte Afspeellijsten.<br>
 - Tik op de "+"-knop of de "..."-knop rechtsboven en selecteer "Nieuwe afspeellijst."<br>
-- Voer een naam in voor de afspeellijst en tik op "Opslaan." Het dialoogvenster "Mediabestanden toevoegen" verschijnt.<br>
+- Voer een naam in voor de afspeellijst en tik op "Opslaan." Het dialoogvenster "Bestanden toevoegen" verschijnt.<br>
 - Selecteer de tracks die je aan de afspeellijst wilt toevoegen.<br><br>
 
 {{% /ls-details %}}
@@ -386,14 +386,14 @@ Momenteel ondersteunt de applicatie de meest populaire cloudservices: iCloud Dri
 {{% ls-details title="Hoe schakel ik de offlinemodus in bij Evervideo?" closed="true" %}}
 - Verbind met Cloudopslag:<br>
  • Ga naar het tabblad "Bestanden".<br>
- • Selecteer "Verbinden met cloudopslag" en volg de aanwijzingen om de gewenste service te verbinden.<br><br>
+ • Selecteer "Cloudopslag verbinden" en volg de aanwijzingen om de gewenste service te verbinden.<br><br>
 
 - Navigeer naar de Map met Mediabestanden:<br>
  • Open de verbonden cloudopslagservice en zoek je mediamap.<br><br>
 
 - Schakel de Offlinemodus In:<br>
  • Tik op de knop "Meer acties" naast de mapnaam.<br>
- • Kies "Offlinemodus inschakelen."<br><br>
+ • Kies "Offline-modus inschakelen."<br><br>
 
 - Download Inhoud:<br>
  • De geselecteerde map en alle inhoud worden gedownload naar "Bestanden" > "Offline mappen."<br><br>
@@ -402,7 +402,7 @@ Momenteel ondersteunt de applicatie de meest populaire cloudservices: iCloud Dri
  • De app scant continu op wijzigingen. Nieuwe bestanden die aan de online map worden toegevoegd, worden automatisch gedownload.<br><br>
 
 - Configureer Scaninterval:<br>
- • Ga naar "Instellingen" > "Bestandsbeheerder" > "Offline mappen" > "Tijdsinterval" om de scanfrequentie in te stellen.<br><br>
+ • Ga naar "Instellingen" > "Bestandsbeheerder" > "Synchronisatie-interval voor offline mappen" om de scanfrequentie in te stellen.<br><br>
 
 - Handmatige Synchronisatie:<br>
  • Om handmatig te synchroniseren, ga naar "Instellingen" > "Bestandsbeheerder" > "Offline mappen" > "Gesynchroniseerde offline mappen."<br>
@@ -411,27 +411,27 @@ Momenteel ondersteunt de applicatie de meest populaire cloudservices: iCloud Dri
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe speel ik lokaal gedownloade video's af op iPhone?" closed="true" %}}
-Zodra je de applicatie hebt geïnstalleerd, open je het scherm "Bestanden" en scroll je omlaag naar het gedeelte "Bestanden op deze iPhone". Kies "Open bestanden..." als je meerdere bestanden wilt selecteren of "Open map..." als je een mediamap wilt kiezen. De app scant de inhoud van de map en alle gevonden mediabestanden worden geselecteerd. Navigeer naar je mediamap, tik op "Open" om je selectie te bevestigen, en de bestanden worden toegevoegd aan de spelerwachtrij. Deze bestanden worden rechtstreeks vanaf de geselecteerde locatie afgespeeld zonder te worden gekopieerd naar de applicatiebundel.<br><br>
+Zodra je de applicatie hebt geïnstalleerd, open je het scherm "Bestanden" en scroll je omlaag naar het gedeelte "Bestanden op deze iPhone". Kies "Bestanden openen..." als je meerdere bestanden wilt selecteren of "Mappen openen..." als je een mediamap wilt kiezen. De app scant de inhoud van de map en alle gevonden mediabestanden worden geselecteerd. Navigeer naar je mediamap, tik op "Open" om je selectie te bevestigen, en de bestanden worden toegevoegd aan de spelerwachtrij. Deze bestanden worden rechtstreeks vanaf de geselecteerde locatie afgespeeld zonder te worden gekopieerd naar de applicatiebundel.<br><br>
 
 **Een Map Toevoegen aan Favorieten voor Snelle Toegang**<br>
 Vereenvoudig het proces door een map op je apparaat aan je favorieten toe te voegen. Zo hoef je de stappen niet te herhalen elke keer dat je muziek wilt afspelen. Open het scherm "Bestanden", scroll naar het gedeelte "Snelle Toegang" en tik op "Favorieten" om het scherm "Favoriete Bestanden" te openen. Tik op de meer-acties-knop (drie puntjes) rechtsboven en selecteer "Map toevoegen." Navigeer naar de gewenste map en tik op "Open" om te bevestigen. Je map wordt toegevoegd aan "Favoriete Bestanden", wat snelle toegang biedt tot je mediabestanden.<br><br>
 
 **Lokale Bestanden Importeren in de Bibliotheek**<br>
-Als je liever je lokale bestanden in je bibliotheek organiseert, open dan het scherm "Bibliotheek", tik op de drie-puntjes-knop rechtsboven en selecteer "+ Mediabestanden toevoegen". Kies het menu-item "Bestanden op dit apparaat" en tik op "Open bestanden...". Selecteer de bestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je bibliotheek, georganiseerd op metadata.<br><br>
+Als je liever je lokale bestanden in je bibliotheek organiseert, open dan het scherm "Bibliotheek", tik op de drie-puntjes-knop rechtsboven en selecteer "+ Multimediabestanden toevoegen". Kies het menu-item "Bestanden op dit apparaat" en tik op "Bestanden openen...". Selecteer de bestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De app scant de geselecteerde bestanden en voegt ze toe aan je bibliotheek, georganiseerd op metadata.<br><br>
 
 **Lokale Bestanden Toevoegen aan een Afspeellijst**<br>
-Om lokale bestanden aan een afspeellijst toe te voegen, open je het scherm "Afspeellijsten" en tik je op de meer-knop rechtsboven. Selecteer "+ Nieuwe afspeellijst," voer een naam in voor je nieuwe afspeellijst, en selecteer op het volgende scherm de optie "Bestanden op dit apparaat" en tik op "Open bestanden...". Selecteer de mediabestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De bestanden worden toegevoegd aan je afspeellijst, waar je de trackvolgorde kunt wijzigen en andere acties kunt uitvoeren met de meer-knop.<br><br>
+Om lokale bestanden aan een afspeellijst toe te voegen, open je het scherm "Afspeellijsten" en tik je op de meer-knop rechtsboven. Selecteer "+ Nieuwe afspeellijst," voer een naam in voor je nieuwe afspeellijst, en selecteer op het volgende scherm de optie "Bestanden op dit apparaat" en tik op "Bestanden openen...". Selecteer de mediabestanden die je wilt toevoegen en tik op "Open" om te bevestigen. De bestanden worden toegevoegd aan je afspeellijst, waar je de trackvolgorde kunt wijzigen en andere acties kunt uitvoeren met de meer-knop.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe kan ik een afspeellijst hervatten waar ik gebleven was?" closed="true" %}}
-Zorg er eerst voor dat "Mediaspelerstatus opslaan" is ingeschakeld in Instellingen > Mediaspeler > Algemeen. Wanneer je naar een andere afspeellijst overschakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder de albumhoes: "Zoeken," "Afspelen hervatten," "Alles afspelen" en "Alles shufflen." Tik op "Afspelen hervatten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.
+Zorg er eerst voor dat "Afspeelwachtrij opslaan" is ingeschakeld in Instellingen > Multimediaspeler > Algemeen. Wanneer je naar een andere afspeellijst overschakelt en terugkeert, zie je vier acties op de bovenste werkbalk onder de albumhoes: "Zoeken," "Afspelen voortzetten," "Alles afspelen" en "Alles shufflen." Tik op "Afspelen voortzetten" om de afspeellijst te hervatten vanaf de laatst opgeslagen status en mediapositie.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe zet ik video over naar Evervideo vanaf mijn computer?" closed="true" %}}
 Je kunt je computer of persoonlijke NAS verbinden met SMB-, WebDAV- of DLNA-protocollen. Als alternatief kun je iTunes Bestandsdeling gebruiken om mediabestanden over te zetten.<br><br>
 
-Om een computer te verbinden met het SMB-protocol, tik op "Bestanden" "Verbinden met cloudopslag" → SMB. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-map-naam, voer login en wachtwoord in en tik op "Gereed". Als de verbinding succesvol is, zie je de verbonden opslag in het gedeelte "Cloudopslag".<br><br>
+Om een computer te verbinden met het SMB-protocol, tik op "Bestanden" "Cloudopslag verbinden" → SMB. Voer het IP-adres van de computer en de naam van de gedeelde map in het URL-veld in met het formaat smb://computer-ip-adres/gedeelde-map-naam, voer login en wachtwoord in en tik op "Gereed". Als de verbinding succesvol is, zie je de verbonden opslag in het gedeelte "Cloudopslag".<br><br>
 
 Een volledige tutorial is hier beschikbaar:<br>
 [Zet je bestanden over van de computer naar iPhone met het SMB-protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
@@ -462,7 +462,7 @@ Zodra je het hebt toegevoegd, kun je video's downloaden vanuit de cloud.<br><br>
 
 **Om de offlinemodus in te schakelen voor Artiest/Afspeellijst/Album**<br>
 – Open het Artiesten/Albums/Afspeellijsten Scherm<br>
-– Tik op het selectievakje "Offlinemodus"<br>
+– Tik op het selectievakje "Offline-modus"<br>
 – Offline Artiest/Album/Afspeellijst verschijnt in het gedeelte "Bestanden" -> "Offline mappen".<br><br>
 
 {{% /ls-details %}}
@@ -477,7 +477,7 @@ Deze app ondersteunt standaard **systeem-audiocodecs** en aanvullende **ffmpeg-s
 Ja, Evervideo ondersteunt NAS-verbindingen met **SMB**-, **WebDAV**- en **DLNA**-protocollen.<br><br>
 
 **Om een NAS te verbinden met het SMB-protocol:**<br>
-• Tik op **Bestanden** -> **"Verbinden met cloudopslag" → SMB**.<br>
+• Tik op **Bestanden** -> **"Cloudopslag verbinden" → SMB**.<br>
 • Voer het IP-adres van de NAS-server en de naam van de gedeelde map in dit formaat in: `smb://your-ip/shared-folder`<br>
 • Kies de protocolversie: **Auto**, **SMB1** of **SMB2**.<br>
 • Voer je login en wachtwoord in (indien vereist).<br>
@@ -553,7 +553,7 @@ Opmerking: Zorg ervoor dat JavaScript is ingeschakeld en dat je de nieuwste brow
 
   {{< ls-feature-card icon="collection" title="Afspeellijsten" subtitle="Maak en orden afspeellijsten voor video's, muziek, series of cursussen en importeer M3U / M3U8 / CUE-bestanden." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Mediaspeler" subtitle="Bedien afspelen, wachtrij, Beeld-in-beeld, audio- en videosporen, primaire en secundaire ondertiteling en de audio- + video-equalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Mediaspeler" subtitle="Bedien afspelen, wachtrij, Beeld-in-beeld, audio- en videosporen, ingesloten en externe ondertiteling en de audio- + video-equalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Instellingen" subtitle="Pas het uiterlijk, de decoder, equalizers, ondertiteling, widgets, taal, toegangscode, back-up en prestatie-instellingen van Evervideo aan." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

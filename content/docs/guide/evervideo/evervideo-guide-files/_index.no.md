@@ -24,11 +24,11 @@ Filer-fanen er Evervideo sin alt-i-ett filbehandler. I motsetning til de fleste 
 
 Filer-fanen er delt inn i tydelige seksjoner som vises i denne rekkefølgen på skjermen din:
 
-- **Hurtigtilgang** — nylige og favoritter for filer og mapper du åpnet sist.
+- **Rask tilgang** — nylige og favoritter for filer og mapper du åpnet sist.
 - **Filer i denne applikasjonen** — det som befinner seg i Evervideo sin sandkasse-Dokumenter-mappe.
 - **Filer på denne iPhone / iPad / Mac** — videoer andre steder på enheten din, gjort tilgjengelig gjennom systemfilvelgeren.
 - **Skylagring** — alle skykontoer, NAS og medieservere du har koblet til.
-- **Tilgjengelige enheter** — servere og stasjoner auto-oppdaget via Bonjour / mDNS på det lokale nettverket ditt.
+- **Lokalt nettverk** — **Tilgjengelige enheter** viser servere og stasjoner auto-oppdaget via Bonjour / mDNS på det lokale nettverket ditt.
 
 I øvre høyre hjørne av Filer-skjermen er en Overføringer-knapp (et snurrende piler-ikon). Trykk på den for å åpne Overføringskøen der du overvåker alle nedlastinger og opplastinger på tvers av alle kildene dine.
 
@@ -70,9 +70,9 @@ Evervideo støtter et eksepsjonelt bredt utvalg av kilder for videoene dine. Alt
 
 **S3-kompatibel objektlagring:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces og alle andre S3-API-endepunkter.
 
-**Enhetsbiblioteker:** Bilder-biblioteket (alle videoer, skjermopptak, fotoalbum) og Musikk-appbiblioteket (Album, Sjangre, Spillelister) — begge vises inne i Mediebiblioteket slik at du ikke trenger å kopiere noe.
+**Enhetsbiblioteker:** Bilder-biblioteket (alle videoer, skjermopptak, fotoalbum) og iTunes-biblioteket (Album, Sjangre, Spillelister) — begge vises inne i Biblioteket slik at du ikke trenger å kopiere noe.
 
-**Lokalt nettverksoppdagelse:** seksjonen Tilgjengelige enheter lister automatisk opp alle Bonjour / mDNS-tjenester på Wi-Fi-nettverket ditt — Plex, Jellyfin, Emby, Synology, QNAP, AirPort-rutere med tilkoblede stasjoner, Apple Time Capsule — slik at du kan trykke for å koble til uten å skrive inn en IP-adresse.
+**Lokalt nettverksoppdagelse:** Tilgjengelige enheter i seksjonen Lokalt nettverk lister automatisk opp alle Bonjour / mDNS-tjenester på Wi-Fi-nettverket ditt — Plex, Jellyfin, Emby, Synology, QNAP, AirPort-rutere med tilkoblede stasjoner, Apple Time Capsule — slik at du kan trykke for å koble til uten å skrive inn en IP-adresse.
 
 Hver tilkobling bruker den offisielle SDK-en eller den åpne protokollen til tjenesten, med OAuth-basert autorisasjon der det støttes. Du kan koble til flere kontoer av samme tjeneste (for eksempel to Google Drive-kontoer, eller både en Plex- og en Jellyfin-server) og bla gjennom dem side om side i Skylagring-seksjonen.
 
@@ -134,7 +134,7 @@ Evervideo inkluderer NFS-støtte (Network File System) — nyttig for Linux-vert
 
 ## Koble til Plex Media Server
 
-Evervideo kan koble direkte til en Plex Media Server og bla gjennom Movies-, TV Shows- og Home Videos-bibliotekene dine. Trykk på Koble til skylagring → Plex, logg inn med Plex-kontoen din, velg en server, og biblioteket vises ved siden av skytjenestene dine. Plex-servere på det samme lokale nettverket oppdages også automatisk i seksjonen Tilgjengelige enheter.
+Evervideo kan koble direkte til en Plex Media Server og bla gjennom Movies-, TV Shows- og Home Videos-bibliotekene dine. Trykk på Koble til skylagring → Plex, logg inn med Plex-kontoen din, velg en server, og biblioteket vises ved siden av skytjenestene dine. Plex-servere på det samme lokale nettverket oppdages også automatisk under Lokalt nettverk → Tilgjengelige enheter.
 
 ## Koble til en Jellyfin- eller Emby-server
 
@@ -156,7 +156,7 @@ For selvhostere og avanserte brukere som bruker skyobjektlagring, inkluderer Eve
 
 Denne seksjonen viser alle enheter på det lokale nettverket ditt som du kan koble til fra Evervideo via Bonjour / mDNS-oppdagelse — Plex, Jellyfin, Emby, Synology, QNAP, AirPort-rutere med tilkoblede stasjoner, Apple Time Capsule og så videre. For å opprette en tilkobling:
 
-- Rull til seksjonen Tilgjengelige enheter i Filer-fanen.
+- Rull til seksjonen Lokalt nettverk i Filer-fanen og trykk på Tilgjengelige enheter.
 - Trykk på enheten du vil koble til.
 - Hvis nødvendig, skriv inn påloggingsdetaljene for å fullføre tilkoblingen.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive lar deg overføre filer trådløst fra datamaskinen til iOS-enheten 
 
 ### Aktiver Wi-Fi Drive
 
-- I Filer-fanen, rull til Skylagring → Koble til via Wi-Fi for å åpne Wi-Fi Drive-hovedskjermen.
+- I Filer-fanen, rull til Datamaskin → Koble til med Wi-Fi for å åpne Wi-Fi Drive-hovedskjermen.
 - (Valgfritt) Sett et brukernavn og passord for den innebygde webserveren.
 - Trykk på Start Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes-fildeling (nå Finder-fildeling på macOS Catalina og nyere) lar deg over
 
 ## Koble til en USB-flashstasjon eller SD-kort
 
-Koble en USB-stasjon eller SD-kort til iPhone, iPad eller Mac via Lightning-til-USB / USB-C-adapteren eller kortleseren. Åpne Filer → Filer på denne iPhone → Åpne mappe, naviger til stasjonen og velg en videofil eller mappe. Evervideo spiller av filer direkte fra stasjonen uten å kopiere dem til intern lagring — nyttig for svært store 4K-biblioteker.
+Koble en USB-stasjon eller SD-kort til iPhone, iPad eller Mac via Lightning-til-USB / USB-C-adapteren eller kortleseren. Åpne Filer → Filer på denne iPhone → Åpne mappene..., naviger til stasjonen og velg en videofil eller mappe. Evervideo spiller av filer direkte fra stasjonen uten å kopiere dem til intern lagring — nyttig for svært store 4K-biblioteker.
 
 ## Mappenavigasjon i tilkoblede lagringsenheter
 
@@ -204,9 +204,9 @@ Trykk på en tilkoblet skytjeneste for å åpne filleseren. Mapper viser videomi
   {{< ls-card title="" subtitle="Evervideo Blar gjennom mapper i tilkoblede lagringsenheter" image="/docs/guide/evervideo/img/evervideo-all-connected-device-folders.webp" >}}
 {{< /cards >}}
 
-## Hurtigtilgang
+## Rask tilgang
 
-Hurtigtilgang-seksjonen sitter øverst i Filer-fanen. Den gir deg rask tilgang til favorittfilene og -mappene dine og nylig åpnede filer og mapper — både fra skytjenester og fra enhetens lagring. Når du åpner en fil eller mappe fra skyen, legges den til i listen Nylig åpnet. Du kan merke dypt nestede mapper som Favoritter for å få tilgang til dem raskt uten å grave gjennom katalogstrukturen.
+«Rask tilgang»-seksjonen sitter øverst i Filer-fanen. Den gir deg rask tilgang til favorittfilene og -mappene dine og nylig åpnede filer og mapper — både fra skytjenester og fra enhetens lagring. Når du åpner en fil eller mappe fra skyen, legges den til i listen Nylig åpnet. Du kan merke dypt nestede mapper som Favoritter for å få tilgang til dem raskt uten å grave gjennom katalogstrukturen.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Nettlenker og hurtigtilgang" image="/docs/guide/evervideo/img/evervideo-connections-online-links.webp" >}}
@@ -232,8 +232,8 @@ Dokumenter-mappen er roten til alt inne i Filer i denne applikasjonen. Du kan op
 
 Denne seksjonen viser videoer som befinner seg på enheten din, men i andre applikasjoner. Du kan importere dem til Evervideo ved hjelp av systemfilvelgeren:
 
-- Trykk på Åpne filer… for å velge spesifikke filer.
-- Trykk på Åpne mappe… for å velge en hel mappe.
+- Trykk på Åpne filene... for å velge spesifikke filer.
+- Trykk på Åpne mappene... for å velge en hel mappe.
 
 Du kan også bruke Koble til en mappe for å opprette en kobling til en mappe på enheten din med lese- / skrivetilgang — perfekt for å arbeide med en mappe på iCloud Drive eller en tilkoblet USB-stasjon uten å kopiere noe.
 
@@ -255,17 +255,17 @@ I Filer-fanen vil du se flere spesielle mapper som Evervideo oppretter og bruker
 Verktøylinjen øverst, under navigasjonslinjen, tilbyr flere handlinger du kan vise eller skjule med et nedover-sveipgebaar:
 
 - **Søk** — utfør et søk innen den gjeldende mappen eller seksjonen.
-- **Fortsett avspilling** — hvis aktivert i innstillinger, gjenopprett avspillingskøen og siste videoposisjon for den gjeldende mappen.
-- **Spill alle** — skann den gjeldende mappen og dens undermapper og legg til filer i avspillingskøen.
+- **Fortsett avspillingen** — hvis aktivert i innstillinger, gjenopprett avspillingskøen og siste videoposisjon for den gjeldende mappen.
+- **Spill av alt** — skann den gjeldende mappen og dens undermapper og legg til filer i avspillingskøen.
 - **Bland alle** — som Spill alle, men bland først.
 
 ## Mappealternativer
 
 Når du åpner en mappe, trykk på **"..."**-knappen i øvre høyre hjørne for disse handlingene:
 
-- **Velge** — aktiver filtvelgingsmodus.
+- **Velg** — aktiver filtvelgingsmodus.
 - **Ny mappe** — opprett en ny mappe i den gjeldende mappen.
-- **Aktivere offline-modus** — slå på offline-synkronisering for den gjeldende mappen. Nye filer lagt til online lastes ned automatisk.
+- **Aktiver offline-modus** — slå på offline-synkronisering for den gjeldende mappen. Nye filer lagt til online lastes ned automatisk.
 - **Last opp filer** — last opp filer fra enheten til den online mappen.
 - **Søk** — søk innen mappen.
 - **Sorter** — sorter filer etter navn, størrelse, endringsdato eller metadata.
@@ -273,45 +273,44 @@ Når du åpner en mappe, trykk på **"..."**-knappen i øvre høyre hjørne for 
 
 ## Utvelgelsesmodus
 
-Trykk på **"..."** i øvre høyre hjørne og velg **Velge** for å gå inn i utvelgelsesmodus. Det vises avmerkingsbokser ved siden av alle filer og mapper. Trykk for å velge ett eller flere elementer, og utfør deretter batchhandlinger: Spill neste, Spill senere, Legg til i mediebibliotek, Legg til i spilleliste, Kopier, Last opp, Flytt, Gi nytt navn eller Slett.
+Trykk på **"..."** i øvre høyre hjørne og velg **Velg** for å gå inn i utvelgelsesmodus. Det vises avmerkingsbokser ved siden av alle filer og mapper. Trykk for å velge ett eller flere elementer, og utfør deretter batchhandlinger: Spill av neste, Spill av senere, Legg til i bibliotek, Legg til i spilleliste, Kopier, Last opp, Flytt, Gi nytt navn eller Slett.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Utvelgelsesmodus i filbehandleren" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Hvis du heller vil behandle tilkoblet skylagring som skrivebeskyttet (for å forhindre utilsiktet sletting), aktiver Innstillinger → Filbehandling → Rediger netttfiler → Av for å skjule alle destruktive operasjoner fra UI-en.
+Hvis du heller vil behandle tilkoblet skylagring som skrivebeskyttet (for å forhindre utilsiktet sletting), aktiver Innstillinger → Filbehandler → Rediger nettbaserte filer → Av for å skjule alle destruktive operasjoner fra UI-en.
 
 ## Filhandlinger
 
 Trykk på **"..."**-ikonet nær filens tittel for å vise handlingsmenyen:
 
-- **Spill neste** — sett inn filen øverst i avspillingskøen.
-- **Spill senere** — legg til filen nederst i avspillingskøen.
-- **Legg til i mediebibliotek** — inkluder filen i mediebiblioteket ditt, organisert etter Album og Sjanger.
+- **Spill av neste** — sett inn filen øverst i avspillingskøen.
+- **Spill av senere** — legg til filen nederst i avspillingskøen.
+- **Legg til i bibliotek** — inkluder filen i mediebiblioteket ditt, organisert etter Album og Sjanger.
 - **Legg til i spilleliste** — legg til filen i en eksisterende spilleliste eller opprett en ny.
-- **Rediger tagger** — åpne den innebygde taggeditoren for å endre metadata. For nettfiler lastes filen ned midlertidig, redigeres og lastes deretter opp på nytt etter at du bekrefter.
 - **Legg til i favoritter** — legg til filen i favorittlisten din for rask tilgang.
-- **Laste ned** — last ned filen eller mappen til enheten for offline bruk.
+- **Last ned** — last ned filen eller mappen til enheten for offline bruk.
 - **Gi nytt navn** — gi filen nytt navn direkte på fjernlagringen.
 - **Flytt** — flytt filen til en annen mappe i skylagringen din.
 - **Legg til i arkiv** — pakk filen inn i en enkelt ZIP-fil (Premium-funksjon).
 - **Åpne i** — eksporter filen til en annen kompatibel app via system-Delings-arket.
-- **Slette** — fjern filen permanent. **Denne handlingen kan ikke angres.**
+- **Slett** — fjern filen permanent. **Denne handlingen kan ikke angres.**
 
 ## Mappehandlinger
 
 For hver mappe i skylagringen din har du mange handlinger tilgjengelig ved å trykke på **"..."**-ikonet ved siden av mappenavnet.
 
-- **Spill alle** — erstatt gjeldende avspillingskø med alle videoer i mappen.
+- **Spill av alt** — erstatt gjeldende avspillingskø med alle videoer i mappen.
 - **Spill neste / Spill senere** — legg til hele mappen i køen.
-- **Legg til i mediebibliotek** — inkluder mappens innhold i mediebiblioteket ditt.
+- **Legg til i bibliotek** — inkluder mappens innhold i mediebiblioteket ditt.
 - **Legg til i spilleliste** — legg til hele mappen i en spilleliste.
 - **Legg til i favoritter** — legg til mappen i favorittene dine.
-- **Aktivere offline-modus** — utover en enkel nedlasting, overvåker dette kontinuerlig mappen for nye filer og laster dem automatisk ned ettersom de dukker opp online.
-- **Laste ned** — last ned alt innhold i mappen til enheten for offline tilgang.
+- **Aktiver offline-modus** — utover en enkel nedlasting, overvåker dette kontinuerlig mappen for nye filer og laster dem automatisk ned ettersom de dukker opp online.
+- **Last ned** — last ned alt innhold i mappen til enheten for offline tilgang.
 - **Gi nytt navn / Flytt** — gi mappen nytt navn eller flytt den på fjernlagring.
 - **Legg til i arkiv** — pakk mappeinnholdet inn i en ZIP-fil (Premium-funksjon).
-- **Slette** — fjern mappen og dens innhold permanent. **Denne handlingen kan ikke angres.**
+- **Slett** — fjern mappen og dens innhold permanent. **Denne handlingen kan ikke angres.**
 
 ## Overføringskø
 
@@ -321,7 +320,7 @@ I øvre høyre hjørne av Filer-fanen er en **Overføringer**-knapp (et snurrend
   {{< ls-card title="" subtitle="Evervideo Filoverføringskø" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Du kan sette på pause, gjenoppta, prøve mislykkede overføringer på nytt, omorganisere elementer for å prioritere spesifikke nedlastinger, eller avbryte dem individuelt. Du kan også justere overføringskøhastigheten (maksimale parallelle oppgaver), nettverkstype (kun Wi-Fi eller Wi-Fi + mobil) og bakgrunnsoverføringer i Innstillinger → Filbehandling.
+Du kan sette på pause, gjenoppta, prøve mislykkede overføringer på nytt, omorganisere elementer for å prioritere spesifikke nedlastinger, eller avbryte dem individuelt. Du kan også justere overføringskøhastigheten (maksimale parallelle oppgaver), nettverkstype (kun Wi-Fi eller Wi-Fi og mobildata) og bakgrunnsoverføringer i Innstillinger → Filbehandler.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Handlinger på filoverføringskøen" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -331,14 +330,8 @@ Du kan sette på pause, gjenoppta, prøve mislykkede overføringer på nytt, omo
 
 Offline modus er en praktisk funksjon som lar deg se favorittvideoene dine selv når du ikke er koblet til internett. Når du aktiverer offline modus for en mappe, spilleliste, album eller sjanger, lastes alle filer i den samlingen automatisk ned til enheten for offline avspilling. De vises i seksjonen Offline-mapper.
 
-Når du legger til nye filer på den eksterne serveren, lastes de også automatisk ned — slik at offline-samlingen din holder seg oppdatert uten at du trenger å gjøre noe. For å synkronisere manuelt, trykk på de tre prikkene i øvre høyre hjørne av en offline-mappe og velg Synkronisere.
+Når du legger til nye filer på den eksterne serveren, lastes de også automatisk ned — slik at offline-samlingen din holder seg oppdatert uten at du trenger å gjøre noe. For å synkronisere manuelt, trykk på de tre prikkene i øvre høyre hjørne av en offline-mappe og velg Synkroniser.
 
-Du kan justere synkroniseringstidsavbruddet i Innstillinger → Filbehandling → Synkroniserte offline-mapper → Tidsintervall.
+Du kan justere synkroniseringstidsavbruddet i Innstillinger → Filbehandler → Synkroniseringsintervall for offline-mapper.
 
 Detaljerte instruksjoner er tilgjengelige [her](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalisering
-
-I Innstillinger → Personalisering kan du konfigurere hvordan Filer-fanen presenteres:
-
-- **Filskjermstil** — Enkel meny (viser mappelisten direkte) eller Gruppert meny (grupperer innhold etter kategori — Hurtigtilgang, Spesielle mapper, Skylagring, osv.).

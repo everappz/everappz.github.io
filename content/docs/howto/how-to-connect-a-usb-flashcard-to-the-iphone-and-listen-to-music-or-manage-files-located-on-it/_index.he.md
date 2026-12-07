@@ -22,11 +22,11 @@ readingTime: 2
 
 ![קורא כרטיסים Apple Lightning 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-במקרה זה, פתחו את אפליקציית Evermusic, Flacbox או Evertag ונווטו ללשונית "קבצים מקומיים". גללו מטה לסעיף "קבצים באייפון זה" והקישו על "פתח קבצים..." כדי להפעיל את "בורר הקבצים החיצוני".
+במקרה זה, פתחו את אפליקציית Evermusic, Flacbox או Evertag ונווטו ללשונית "קבצים מקומיים". גללו מטה לסעיף "קבצים באייפון זה" והקישו על "לפתוח את הקבצים..." כדי להפעיל את "בורר הקבצים החיצוני".
 
 ![Evermusic: סעיף קבצים באייפון זה](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 
-במסך "בורר הקבצים החיצוני", עברו למסך הראשי וגללו מטה בסעיף "מיקום" כדי למצוא את התקן ה-USB המחובר.
+במסך "בורר הקבצים החיצוני", עברו למסך הראשי וגללו מטה בסעיף "מיקום" כדי למצוא את התקינו ה-USB המחובר.
 
 ![Evermusic: בחירת אביזר USB מחובר](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_e4cc6085cbe94e54b6d0ee5cbb654119~mv2.png)
 
@@ -34,7 +34,7 @@ readingTime: 2
 
 ![Evermusic: בחירת קבצים באביזר USB מחובר](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_f67ec02898ec4021aeff54a822defae1~mv2.png)
 
-הקבצים המיובאים נמצאים בהתקן ה-USB שלכם ואם ברצונכם להעתיק אותם לאפליקציה, ענו "העתק קבצים" בהודעת האישור.
+הקבצים המיובאים נמצאים בהתקן ה-USB שלכם ואם ברצונכם להעתיק אותם לאפליקציה, ענו "להעתיק קבצים" בהודעת האישור.
 
 ![Evermusic: הודעת אישור העתקת קבצים](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_3152e675eacf49b3bde5f4623b8ad666~mv2.png)
 
@@ -54,7 +54,7 @@ readingTime: 2
 
 ![מסך הגדרות כונן iXpand flash](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_97e7a70f78a54bada207e1f529b33b22~mv2.png)
 
-לאחר שמצאתם את כונן ה-iXpand Flash Drive הנתמך, לדוגמה: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), הכניסו אותו ליציאת Lightning ופתחו את האפליקציה. תראו את ההודעה "התקן מחובר" ומידע על ההתקן.
+לאחר שמצאתם את כונן ה-iXpand Flash Drive הנתמך, לדוגמה: [iXpand Mini Flash Drive](https://www.westerndigital.com/en-ap/products/usb-flash-drives/sandisk-ixpand-mini-usb-3-0?sku=SDIX40N-016G-GN6NN), הכניסו אותו ליציאת Lightning ופתחו את האפליקציה. תראו את ההודעה "התקינו מחובר" ומידע על ההתקן.
 
 פשוט פתחו את מסך "חיבורים" וגללו לסעיף "אביזרים מחוברים".
 

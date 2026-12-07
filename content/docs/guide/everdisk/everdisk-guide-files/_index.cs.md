@@ -50,7 +50,7 @@ Můžete pracovat i se složkami, které jsou jinde na vašem zařízení, nejen
 2. Vyberte složku kdekoli na svém zařízení.
 3. Objeví se v horní části karty Dokumenty se štítkem **Připojeno**.
 
-Připojené složky jsou pro čtení i zápis a lze je sdílet po síti jako jakoukoli jinou složku. Chcete-li některou odebrat, otevřete její **Info** a zvolte **Odpojit** - tím se pouze zruší propojení; složka i její soubory zůstanou na vašem zařízení.
+Připojené složky jsou pro čtení i zápis a lze je sdílet po síti jako jakoukoli jinou složku. Chcete-li některou odebrat, otevřete její nabídku dalších akcí (•••) a zvolte **Odpojit složku** - tím se pouze zruší propojení; složka i její soubory zůstanou na vašem zařízení.
 
 ## Skenování dokumentů do PDF
 
@@ -66,10 +66,10 @@ Skenování vyžaduje zařízení se skutečným fotoaparátem. PDF pak můžete
 
 Everdisk obsahuje vestavěnou sadu **Nástroje PDF** pro práci se soubory PDF. Otevřete nabídku dalších akcí (•••) libovolného PDF - nebo jeho obrazovku **Info** - na kartě Dokumenty a klepněte na **Nástroje PDF**. Obrazovka zobrazí miniaturu PDF a počet stránek a seskupí nástroje do tří oblastí. Pokud je PDF chráněné heslem, Everdisk se nejprve zeptá na jeho heslo. Nástroje PDF jsou zdarma.
 
-**Optimalizace**
+**Optimalizovat**
 
-- **Komprese** - zmenšete PDF. Everdisk zobrazí aktuální velikost a odhadovanou výslednou velikost pro každou možnost. **Standardní** zachová text vybíratelný a znovu zkomprimuje jen obrázky; **Vysoká**, **Střední**, **Malá** a **Nejmenší** vykreslí stránky znovu jako obrázky v nižším rozlišení (nejlepší pro skeny a fotky, ale text už nelze vybírat).
-- **Rozpoznávání textu (OCR)** - rozpoznejte text v PDF. Zvolte **PDF s možností vyhledávání** pro přidání skryté textové vrstvy, aby bylo možné v dokumentu vyhledávat a vybírat jeho text (stránky vypadají stejně), nebo **Textový soubor (.txt)** pro uložení jen rozpoznaného textu vedle PDF.
+- **Komprimovat** - zmenšete PDF. Everdisk zobrazí aktuální velikost a odhadovanou výslednou velikost pro každou možnost. **Standardní** zachová text vybíratelný a znovu zkomprimuje jen obrázky; **Vysoká**, **Střední**, **Malá** a **Nejmenší** vykreslí stránky znovu jako obrázky v nižším rozlišení (nejlepší pro skeny a fotky, ale text už nelze vybírat).
+- **Rozpoznávání textu (OCR)** - rozpoznejte text v PDF. Zvolte **Prohledávatelné PDF** pro přidání skryté textové vrstvy, aby bylo možné v dokumentu vyhledávat a vybírat jeho text (stránky vypadají stejně), nebo **Textový soubor (.txt)** pro uložení jen rozpoznaného textu vedle PDF.
 - **Sloučit** - vpalte anotace a záznamy z formulářových polí do stránky, aby už nešly upravovat. Tím se zároveň finalizují podpisy, zvýraznění a razítka.
 
 **Zabezpečení**
@@ -87,14 +87,14 @@ Chcete-li do PDF (nebo fotky) přidat poznámky, stačí na ně **klepnout** na 
 
 ## Výběr několika položek naráz
 
-Zapněte **režim výběru** (Vybrat), abyste mohli pracovat s mnoha položkami společně. Vedle každé položky se objeví zaškrtávací políčka a lišta dole nabídne **Přesunout**, **Kopírovat**, **Nahrát**, **Archivovat**, **Otevřít v** a **Smazat** pro všechno, co jste vybrali. Pomocí **Vybrat vše** nebo **Zrušit výběr** si práci urychlíte.
+Zapněte **režim výběru** (Vybrat), abyste mohli pracovat s mnoha položkami společně. Vedle každé položky se objeví zaškrtávací políčka a lišta dole nabídne **Přesunout**, **Kopírovat**, **Nahrát**, **Archivovat**, **Otevřít v** a **Smazat** pro všechno, co jste vybrali. Pomocí **Vybrat vše** nebo **Zrušit výběr všeho** si práci urychlíte.
 
 ## Informace o souboru
 
 Obrazovka **Info** pro jakýkoli soubor zobrazuje:
 
 - Náhled.
-- Úplné **umístění** (cestu) na vašem zařízení.
+- Úplná **poloha** (cesta) na vašem zařízení.
 - Velikost, data vytvoření a úpravy a podrobné atributy médií.
 - U fotek a videí s údaji o poloze **mapu se špendlíkem** a tlačítko **Otevřít v Mapách**.
 - Tlačítko **Sdílet**.

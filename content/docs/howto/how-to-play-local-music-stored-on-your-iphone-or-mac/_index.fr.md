@@ -28,7 +28,7 @@ Pour commencer votre voyage dans le monde de la musique locale sur votre iPhone 
 
 ## Étape 2 : Lecture des fichiers locaux situés sur votre appareil
 
-Une fois l'application installée, ouvrez l'écran "Fichiers locaux" et faites défiler jusqu'à la section "Fichiers sur cet iPhone". De là, choisissez "Ouvrir des fichiers..." si vous devez sélectionner plusieurs fichiers audio ou "Ouvrir un dossier..." si vous souhaitez choisir un dossier de musique. L'application analysera le contenu du dossier et tous les fichiers audio trouvés seront sélectionnés.
+Une fois l'application installée, ouvrez l'écran "Fichiers locaux" et faites défiler jusqu'à la section "Fichiers sur cet iPhone". De là, choisissez "Ouvrir les fichiers..." si vous devez sélectionner plusieurs fichiers audio ou "Ouvrir un dossier..." si vous souhaitez choisir un dossier de musique. L'application analysera le contenu du dossier et tous les fichiers audio trouvés seront sélectionnés.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,11 +40,11 @@ Naviguez jusqu'à votre dossier de musique et appuyez sur "Ouvrir" pour confirme
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-Alternativement, si vous avez choisi "Ouvrir des fichiers..." initialement, sélectionnez les fichiers que vous souhaitez ouvrir et appuyez sur "Ouvrir" pour confirmer votre sélection.
+Alternativement, si vous avez choisi "Ouvrir les fichiers..." initialement, sélectionnez les fichiers que vous souhaitez ouvrir et appuyez sur "Ouvrir" pour confirmer votre sélection.
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-Après avoir appuyé sur "Ouvrir", un lecteur audio en plein écran apparaîtra et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application. Si vous préférez copier les fichiers dans l'application chaque fois que vous les ouvrez, naviguez vers **Paramètres** - "Gestionnaire de fichiers" - "Copier les fichiers à l'ouverture" et sélectionnez "Toujours copier les fichiers à l'ouverture".
+Après avoir appuyé sur "Ouvrir", un lecteur audio en plein écran apparaîtra et les fichiers seront ajoutés à la file d'attente du lecteur. Ces fichiers seront lus directement depuis l'emplacement sélectionné sans être copiés dans le bundle de l'application. Si vous préférez copier les fichiers dans l'application chaque fois que vous les ouvrez, naviguez vers **Paramètres** - "Gestionnaire de fichiers" - "Lors de l’ouverture de fichiers externes dans cette application" et sélectionnez "Toujours copier les fichiers lors de l'ouverture".
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
@@ -74,11 +74,11 @@ Votre dossier sera ajouté aux "Fichiers favoris", vous offrant un accès rapide
 
 Si vous souhaitez faire plus que simplement lire des fichiers audio situés sur votre iPhone ou iPad et préférez les organiser dans votre bibliothèque musicale, suivez ces étapes :
 
-1. Ouvrez l'écran "Bibliothèque musicale".
+1. Ouvrez l'écran "Bibliothèque".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. Appuyez sur le bouton à trois points dans le coin supérieur droit et sélectionnez "+ Ajouter de la musique".
+2. Appuyez sur le bouton à trois points dans le coin supérieur droit et sélectionnez "+ Ajouter des fichiers".
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
@@ -86,7 +86,7 @@ Si vous souhaitez faire plus que simplement lire des fichiers audio situés sur 
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir des fichiers..."
+4. Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir les fichiers..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -98,9 +98,9 @@ Si vous souhaitez faire plus que simplement lire des fichiers audio situés sur 
 
 Pour ajouter des fichiers locaux situés sur votre appareil à une liste de lecture, suivez ces étapes :
 
-1. Ouvrez l'écran **Listes de lecture**.
+1. Ouvrez l'écran **Playlists**.
 2. Appuyez sur le bouton plus dans le coin supérieur droit.
-3. Sélectionnez "+ Nouvelle liste de lecture" dans le menu.
+3. Sélectionnez "+ Nouvelle playlist" dans le menu.
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_c7d893af6424434aa4f5ffff81170c07~mv2.png" alt="more actions for playlist" width="400" >}}
 
@@ -112,7 +112,7 @@ Pour ajouter des fichiers locaux situés sur votre appareil à une liste de lect
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir des fichiers..."
+6. Faites défiler jusqu'à la section "Fichiers sur cet iPhone" et appuyez sur "Ouvrir les fichiers..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic lit les formats MP3, WAV, AAC, M4A et autres formats standard. Flacbox
 {{% /ls-details %}}
 
 {{% ls-details title="Ces applications copient-elles les fichiers dans le stockage de l'application ?" closed="true" %}}
-Par défaut, les fichiers sont lus depuis leur emplacement d'origine sans être copiés. Pour modifier ce comportement, activez "Toujours copier les fichiers à l'ouverture" dans **Paramètres** > Gestionnaire de fichiers.
+Par défaut, les fichiers sont lus depuis leur emplacement d'origine sans être copiés. Pour modifier ce comportement, activez "Toujours copier les fichiers lors de l'ouverture" dans **Paramètres** > Gestionnaire de fichiers.
 {{% /ls-details %}}
 
 {{% ls-details title="Puis-je organiser la musique locale par artiste et album ?" closed="true" %}}

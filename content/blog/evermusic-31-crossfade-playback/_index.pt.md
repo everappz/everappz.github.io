@@ -1,9 +1,9 @@
 ---
-title: "Evermusic 3.1: Crossfade, sincronização de biblioteca e backup"
+title: "Evermusic 3.1: Crossfade, sincronização da biblioteca e cópia de segurança"
 date: 2018-06-19
-description: "O Evermusic 3.1 adiciona reprodução com crossfade, biblioteca musical redesenhada, backup e restauração na nuvem, integração com iPod e edição de tags aprimorada para iOS."
-keywords: ["Atualização Evermusic", "reprodução crossfade iOS", "app de música na nuvem", "app de backup de música", "fila do reprodutor de áudio", "editor de tags de música", "atualização de tags ID3", "integração biblioteca iPod", "reprodutor de música iPhone", "crossfade música iOS", "sincronização biblioteca musical nuvem", "backup playlists de música iOS"]
-tags: ["Evermusic", "crossfade", "biblioteca musical", "backup", "fila de áudio", "tags", "reprodutor na nuvem", "reprodutor offline", "editor", "biblioteca iPod"]
+description: "O Evermusic 3.1 adiciona reprodução com crossfade, biblioteca musical redesenhada, cópia de segurança e restauro na nuvem, integração com o iPod e edição de etiquetas melhorada para iOS."
+keywords: ["Atualização Evermusic", "reprodução crossfade iOS", "app de música na nuvem", "app de cópia de segurança de música", "fila do leitor de áudio", "editor de etiquetas de música", "atualização de etiquetas ID3", "integração biblioteca iPod", "leitor de música iPhone", "crossfade música iOS", "sincronização biblioteca musical nuvem", "cópia de segurança listas de reprodução iOS"]
+tags: ["Evermusic", "crossfade", "biblioteca musical", "cópia de segurança", "fila de áudio", "etiquetas", "leitor na nuvem", "leitor offline", "editor", "biblioteca iPod"]
 cascade:
   type: docs
 authors:
@@ -14,97 +14,97 @@ authors:
 
 {{< ls-author-byline >}}
 
-## Evermusic 3.1: o que mudou e por que é importante
+## Evermusic 3.1: o que mudou e porque é importante
 
-**Resumo:** O Evermusic 3.1 introduz reprodução com crossfade (3-15 segundos), uma biblioteca musical redesenhada com sincronização, backup/restauração completa para armazenamento em nuvem, navegação na biblioteca iPod, controles de fila aprimorados e edição de tags ID3 melhorada.
+**Resumo:** O Evermusic 3.1 introduz reprodução com crossfade (3-15 segundos), uma biblioteca musical redesenhada com sincronização, cópia de segurança/restauro completo para armazenamento na nuvem, navegação na biblioteca do iPod, controlos de fila melhorados e edição de etiquetas ID3 aperfeiçoada.
 
-Esta versão oferece melhorias significativas em reprodução, gerenciamento de biblioteca e segurança de dados. Aqui está tudo o que há de novo na versão 3.1.
+Esta versão traz melhorias significativas na reprodução, na gestão da biblioteca e na segurança dos dados. Eis tudo o que há de novo na versão 3.1.
 
 ### Reprodução com Crossfade
 
-O crossfade elimina o silêncio entre as faixas, mesclando o final de uma música com o início da próxima. Funciona bem para:
+O crossfade elimina o silêncio entre as faixas, misturando o final de uma música com o início da seguinte. Funciona bem para:
 
 - Música clássica e gravações ao vivo
-- Playlists estilo DJ
+- Listas de reprodução ao estilo DJ
 - Audição contínua de fundo
 
-Você pode definir a duração do crossfade de **3 a 15 segundos** ou desativá-lo completamente.
+Pode definir a duração do crossfade entre **3 e 15 segundos** ou desativá-lo completamente.
 
-`Settings → Audio Player → Crossfade Playback`
+`Definições → Leitor de áudio → Reprodução com transição suave`
 
 ### Biblioteca musical redesenhada
 
-A interface da biblioteca musical foi reconstruída para velocidade e clareza:
+A interface da biblioteca musical foi reconstruída para maior rapidez e clareza:
 
-- Navegue por músicas, artistas e álbuns em um layout mais limpo
-- Toque no botão **Synchronization** para atualizar após carregar novas faixas para o armazenamento em nuvem
+- Navegue por músicas, artistas e álbuns num layout mais limpo
+- Toque no botão **Sincronização** para atualizar depois de carregar novas faixas para o armazenamento na nuvem
 - Ordene por nome, tamanho, número da faixa, álbum ou artista
-- Ajuste a **velocidade de leitura de metadados** para equilibrar desempenho e vida útil da bateria
+- Ajuste a **velocidade de leitura de metadados** para equilibrar o desempenho e a autonomia da bateria
 
-`Settings → Music Library → Metadata Reading`
+`Definições → Biblioteca → Análise de metadados`
 
-### Backup e restauração da biblioteca musical
+### Cópia de segurança e restauro da biblioteca musical
 
-Proteja seus dados musicais com backup em um toque:
+Proteja os seus dados musicais com uma cópia de segurança num só toque:
 
-- Faça backup de playlists, metadados de músicas, capas e configurações do app
-- Salve um único arquivo de backup no armazenamento em nuvem conectado
+- Faça cópia de segurança de listas de reprodução, metadados das músicas, capas e definições da app
+- Guarde um único ficheiro de cópia de segurança no armazenamento na nuvem ligado
 - Restaure tudo com um toque em qualquer dispositivo
 
-`Settings → Backup & Restore`
+`Definições → Cópia de segurança e restauro`
 
-### Fila do reprodutor de áudio aprimorada
+### Fila do leitor de áudio melhorada
 
-Novos controles de fila oferecem mais flexibilidade:
+Os novos controlos da fila oferecem mais flexibilidade:
 
-- **Play Next** — insira uma música logo após a faixa atual
-- **Play Later** — adicione músicas ao final da fila
+- **Reproduzir a seguir** — insira uma música logo a seguir à faixa atual
+- **Reproduzir depois** — adicione músicas ao final da fila
 - Reordene ou remova faixas com gestos simples
 
-### Integração com a biblioteca iPod
+### Integração com a biblioteca do iPod
 
-Navegue pela sua biblioteca iPod diretamente na tela inicial do Evermusic. Você pode adicionar faixas do iPod à sua fila de reprodução ou copiá-las para a seção Files do app.
+Navegue pela sua biblioteca do iPod diretamente no ecrã inicial do Evermusic. Pode adicionar faixas do iPod à sua fila de reprodução ou copiá-las para a secção Ficheiros da app.
 
 Categorias disponíveis:
 
-- Playlists
+- Listas de reprodução
 - Álbuns
 - Artistas
-- Gêneros
+- Géneros
 
 ### Edição de conta na nuvem
 
-Edite credenciais de login de qualquer serviço de nuvem conectado sem remover e adicionar novamente a conta. Isso economiza tempo quando senhas mudam ou tokens expiram.
+Edite as credenciais de início de sessão de qualquer serviço de nuvem ligado sem remover e voltar a adicionar a conta. Isto poupa tempo quando as palavras-passe mudam ou os tokens expiram.
 
-### Editor de tags aprimorado
+### Editor de etiquetas melhorado
 
-O **Audio Tags Editor** agora lida com correção de metadados de forma mais confiável:
+O **Editor de etiquetas de áudio** trata agora da correção de metadados de forma mais fiável:
 
-- Use a ação **Identify** para escanear nomes de arquivos e atualizar tags ID3 automaticamente
-- Corrija metadados corrompidos ou adicione informações de álbum ausentes em massa
+- Utilize a ação **Pesquisar etiquetas de áudio automaticamente** para analisar os nomes dos ficheiros e atualizar automaticamente as etiquetas ID3
+- Corrija metadados corrompidos ou adicione em massa informações de álbum em falta
 
-[Baixe o Evermusic na App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) e experimente esses recursos hoje.
+[Transfira o Evermusic na App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) e experimente já estas funcionalidades.
 
 ---
 
 ## Perguntas frequentes
 
 {{% ls-details title="O que é reprodução com crossfade no Evermusic?" closed="true" %}}
-A reprodução com crossfade mescla o final de uma faixa com o início da próxima, criando transições suaves. Você pode definir a duração entre 3 e 15 segundos em Settings → Audio Player → Crossfade Playback.
+A reprodução com crossfade mistura o final de uma faixa com o início da seguinte, criando transições suaves. Pode definir a duração entre 3 e 15 segundos em Definições → Leitor de áudio → Reprodução com transição suave.
 {{% /ls-details %}}
 
-{{% ls-details title="Posso fazer backup das minhas playlists do Evermusic para o armazenamento em nuvem?" closed="true" %}}
-Sim. O Evermusic 3.1 permite fazer backup de toda a sua biblioteca — incluindo playlists, metadados, capas e configurações — para qualquer serviço de nuvem conectado como um único arquivo.
+{{% ls-details title="Posso fazer cópia de segurança das minhas listas de reprodução do Evermusic para o armazenamento na nuvem?" closed="true" %}}
+Sim. O Evermusic 3.1 permite fazer cópia de segurança de toda a sua biblioteca — incluindo listas de reprodução, metadados, capas e definições — para qualquer serviço de nuvem ligado, num único ficheiro.
 {{% /ls-details %}}
 
-{{% ls-details title="O Evermusic suporta navegação na biblioteca iPod?" closed="true" %}}
-Sim. Você pode navegar pela sua biblioteca iPod por playlists, álbuns, artistas e gêneros diretamente na tela inicial do Evermusic e adicionar faixas à sua fila.
+{{% ls-details title="O Evermusic suporta a navegação na biblioteca do iPod?" closed="true" %}}
+Sim. Pode navegar pela sua biblioteca do iPod por listas de reprodução, álbuns, artistas e géneros diretamente no ecrã inicial do Evermusic e adicionar faixas à sua fila.
 {{% /ls-details %}}
 
-{{% ls-details title="Como corrijo tags de músicas incorretas no Evermusic?" closed="true" %}}
-Use o editor de tags integrado e toque na ação Identify. O Evermusic escaneia seus nomes de arquivos e atualiza as tags ID3 com metadados corrigidos automaticamente.
+{{% ls-details title="Como corrijo etiquetas de músicas incorretas no Evermusic?" closed="true" %}}
+Utilize o editor de etiquetas integrado e toque na ação Pesquisar etiquetas de áudio automaticamente. O Evermusic analisa os nomes dos seus ficheiros e atualiza automaticamente as etiquetas ID3 com os metadados corrigidos.
 {{% /ls-details %}}
 
-{{% ls-details title="Quais serviços de nuvem o Evermusic suporta?" closed="true" %}}
+{{% ls-details title="Que serviços de nuvem o Evermusic suporta?" closed="true" %}}
 O Evermusic funciona com Dropbox, Google Drive, OneDrive, MEGA, Box, Yandex.Disk, WebDAV, SMB/CIFS e servidores FTP.
 {{% /ls-details %}}

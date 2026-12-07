@@ -58,7 +58,7 @@ Evertag와 Evertag Premium은 동일한 강력한 태그 편집 앱의 두 가�
 - 무제한 즐겨찾기
 - 무제한 태그 검색
 - 무제한 앨범 커버 조회
-- 아이콘 및 테마를 포함한 완전한 UI 개인화
+- 테마를 포함한 완전한 UI 개인화
 
 | 기능 설명                                                      | Evertag Free | Evertag Premium |
 |----------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Evertag와 Evertag Premium은 동일한 강력한 태그 편집 앱의 두 가�
 | 즐겨찾기로 표시할 수 있는 파일 수                               | 10           | 무제한          |
 | 일일 자동 오디오 태그 검색 횟수 (MusicBrainz)                   | 20           | 무제한          |
 | 일일 자동 앨범 커버 아트워크 검색 횟수                          | 20           | 무제한          |
-| 완전한 개인화 (커스텀 앱 아이콘, 테마, 레이아웃)                | 아니오       | 예              |
+| 완전한 개인화 (테마, 레이아웃)                | 아니오       | 예              |
 
-
-## 무료로 Premium 체험하기
-
-"무료로 Premium 체험" 메뉴를 사용하여 제한된 시간 동안 무료로 Premium 버전으로 업그레이드할 수 있습니다. 광고를 시청하거나 이 앱에 대해 친구들에게 알려 무료로 Premium 버전을 받으세요.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## 무엇을 선택할까요?
 

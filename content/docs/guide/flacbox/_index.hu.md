@@ -39,7 +39,7 @@ A Flacbox intelligens pufferelést kínál a gördülékeny streameléshez és b
 
 ### Automatikusan rendszerezett zenetár
 
-Amikor hangfájlokat importál, a Flacbox beolvassa a metaadataikat és rendezett Zenetárba rendezi őket — Dalok, Lejátszatlan dalok, Albumok, Album előadók, Előadók, Műfajok és Szerzők szerint csoportosítva. A beépített kereséssel másodpercek alatt megtalálhat bármit, szűrhet forrás szerint (online felhő / offline / eszköz), és választhat Sima / Csoportosított / Füles könyvtárelrendezések közül. A vegyes "különböző előadók" összeállításokat tartalmazó könyvtárak esetén a Flacbox dedikált Összes album / Exkluzív albumok / Szóló albumok nézeteket biztosít.
+Amikor hangfájlokat importál, a Flacbox beolvassa a metaadataikat és rendezett Zenetárba rendezi őket — Dalok, Lejátszatlan dalok, Albumok, Album előadók, Előadók, Műfajok és Szerzők szerint csoportosítva. A beépített kereséssel másodpercek alatt megtalálhat bármit, szűrhet forrás szerint (online felhő / offline / eszköz), és választhat Egyszerű / Füles könyvtárelrendezések közül. A vegyes "különböző előadók" összeállításokat tartalmazó könyvtárak esetén a Flacbox dedikált Összes album / Exkluzív albumok / Szóló albumok nézeteket biztosít.
 
 ### Javítsa a metaadatokat és tagelje a zenéjét
 
@@ -51,7 +51,7 @@ Vigyen át zenét a számítógépe és iPhone-ja vagy iPadje között az alább
 
 ### Személyre szabhatja a hangzást az equalizerrel
 
-A Flacbox tartalmaz egy 10 sávos equalizert iPod-stílusú előbeállításokkal (Akusztikus, Basszus erősítő, Klasszikus, Dance, Rock, Pop, Jazz és még sok más), egy preamplifikátorral és a saját előbeállítások mentési lehetőségével. Akár audiophile IEM-ekre, HomePod minire vagy autósztereóra hangol, pontosan olyan hangzást alakíthat ki, amilyet szeretne.
+A Flacbox tartalmaz egy 10 sávos equalizert iPod-stílusú előbeállításokkal (Acoustic, Bass Booster, Classical, Dance, Rock, Pop, Jazz és még sok más), egy preamplifikátorral és a saját előbeállítások mentési lehetőségével. Akár audiophile IEM-ekre, HomePod minire vagy autósztereóra hangol, pontosan olyan hangzást alakíthat ki, amilyet szeretne.
 
 ### Hangoskönyv-barát
 

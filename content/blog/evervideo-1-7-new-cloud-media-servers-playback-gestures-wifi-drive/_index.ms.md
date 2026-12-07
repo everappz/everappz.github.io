@@ -55,7 +55,7 @@ Inilah bahagian besar untuk peminat video dihos sendiri. Evervideo 1.7 menukar i
 - **Jellyfin** — pelayan media **sepenuhnya percuma dan sumber terbuka** (fork komuniti dari Emby). Mengendalikan filem, TV, muzik, buku dan video rumah. Tiada akaun, tiada telemetri, tiada langganan. Pilihan utama bagi pengguna yang mahukan penstriman dihos sendiri tanpa kekangan komersial.
 - **Emby** — pelayan media **freemium**. Pelayan teras adalah percuma; **Emby Premiere** ialah pembelian satu kali atau tahunan yang membuka aplikasi mudah alih, penyegerakan luar talian, Mod Pawagam dan banyak lagi. Evervideo menyambung ke pustaka percuma dan Premiere.
 
-Mana-mana pelayan yang anda jalankan, Evervideo menstrim pustaka penuh anda — filem, rancangan, video rumah dan trek sari kata terbenam — dengan penyamai video, sokongan 360 darjah, Picture-in-Picture, AirPlay dan Chromecast.
+Mana-mana pelayan yang anda jalankan, Evervideo menstrim pustaka penuh anda — filem, rancangan, video rumah dan trek sari kata terbenam — dengan penyamai video, sokongan 360 darjah, Gambar dalam Gambar, AirPlay dan Chromecast.
 
 ### Protokol rangkaian baharu: FTP, SFTP, NFS
 
@@ -73,7 +73,7 @@ Menonton video dalam skrin penuh sepatutnya terasa mudah. Evervideo 1.7 memperke
 
 ### Ketuk dua kali — meloncat ke hadapan atau ke belakang
 
-Ketuk dua kali pada **sisi kanan** skrin untuk **skip ke hadapan** dengan bilangan saat yang boleh dikonfigurasi. Ketuk dua kali pada **sisi kiri** untuk **meloncat ke belakang**. Anda boleh menukar selang (lalai: 10 saat) dalam **Tetapan → Main Semula → Selang Skip Gerak Isyarat** — pilih apa-apa daripada 5 saat (untuk mencari halus) ke 60 saat (untuk melangkau intro).
+Ketuk dua kali pada **sisi kanan** skrin untuk **skip ke hadapan** dengan bilangan saat yang boleh dikonfigurasi. Ketuk dua kali pada **sisi kiri** untuk **meloncat ke belakang**. Anda boleh menukar selang (lalai: 10 saat) dalam **Tetapan → Pemain multimedia → Personalisasi** di bawah **Langkau masa ke hadapan** dan **Langkau masa ke belakang** — pilih apa-apa daripada 5 saat (untuk mencari halus) ke 60 saat (untuk melangkau intro).
 
 Ini adalah gerak isyarat yang pengguna YouTube dan Netflix akan kenali serta-merta, dan kini ia natif dalam Evervideo untuk mana-mana video, pada mana-mana sumber.
 
@@ -184,7 +184,7 @@ Dalam main balik video skrin penuh, **ketuk dua kali sisi kanan** untuk meloncat
 {{% /ls-details %}}
 
 {{% ls-details title="Bolehkah saya menukar selang skip ketuk dua kali?" closed="true" %}}
-Ya. Pergi ke **Tetapan → Main Semula → Selang Skip Gerak Isyarat** dan pilih nilai antara 5 dan 60 saat. Kebanyakan pengguna mengekalkannya pada 10 atau 15 saat.
+Ya. Pergi ke **Tetapan → Pemain multimedia → Personalisasi**, kemudian tetapkan **Langkau masa ke hadapan** dan **Langkau masa ke belakang** kepada nilai antara 5 dan 60 saat. Kebanyakan pengguna mengekalkannya pada 10 atau 15 saat.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Wi-Fi Drive dalam Evervideo?" closed="true" %}}

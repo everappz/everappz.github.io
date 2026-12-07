@@ -24,7 +24,7 @@ Hay una variedad de servidores NAS personales disponibles en el mercado, cada un
 
 El objetivo principal de este dispositivo de almacenamiento es hacer que la configuración y el uso sean lo más sencillos posible para todos los clientes, eliminando la necesidad de configuraciones complicadas o perfiles de configuración. Configurar este dispositivo toma solo 3 minutos de tu tiempo. Puedes comprar WD My Cloud Home directamente desde su sitio web [aquí](https://www.westerndigital.com/products/cloud-storage/wd-my-cloud-home/).
 
-Una vez que lo recibas, simplemente conecta el dispositivo a una fuente de alimentación y conecta un cable de red. Visita la página de inicio [enlace](https://home.mycloud.com/) para crear tu cuenta. Tu dispositivo ahora está conectado a internet, dándote acceso a todos tus archivos desde cualquier lugar usando tu navegador web. El siguiente paso implica copiar tu música desde tu computadora, CDs o DVDs al dispositivo My Cloud Home, lo cual puede tomar algo de tiempo pero es un esfuerzo único.
+Una vez que lo recibas, simplemente conecta el dispositivo a una fuente de alimentación y conecta un cable de red. Visita la página de inicio [enlace](https://home.mycloud.com/) para crear tu cuenta. Tu dispositivo ahora está conectado a internet, dándote acceso a todos tus archivos desde cualquier lugar usando tu navegador web. El siguiente paso implica copiar tu música desde tu ordenador, CDs o DVDs al dispositivo My Cloud Home, lo cual puede tomar algo de tiempo pero es un esfuerzo único.
 
 {{< figure src="/docs/howto/how-to-play-music-on-iphone-from-wd-my-cloud-home/21260c_29344e6912a34a26ba17bcda89864a2c~mv2.jpg" alt="Evermusic + My Cloud Home: Add Cloud Storage" width="400" >}}
 
@@ -44,7 +44,7 @@ Sigue estos pasos para conectar tu WD My Cloud Home a Evermusic:
    Desliza por las páginas de introducción/tutorial hasta llegar a la pantalla de configuración final.
 
 4. **Conectar al almacenamiento en la nube**  
-   Abre **Conexiones**, toca **Conectar al almacenamiento en la nube**, toca **WD My Cloud Home** de la lista de servicios de almacenamiento en la nube disponibles.
+   Abre **Conexiones**, toca **Conectar un almacenamiento en la nube**, toca **WD My Cloud Home** de la lista de servicios de almacenamiento en la nube disponibles.
 
 5. **Ingresar tus credenciales**  
    Inicia sesión con las credenciales que creaste al registrar tu dispositivo WD My Cloud Home en [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Tendrás control total sobre tus archivos, la capacidad de editar etiquetas, cam
 
 ## Cómo reproducir música en iPhone desde WD MyCloud EX2 Ultra, WD MyCloud Mirror o cualquier otro almacenamiento WD MyCloud
 
-Cuando agregas una conexión en la app a través de **Conexiones > Conectar un servicio en la nube > My Cloud Home**, está diseñada para soportar oficialmente dispositivos WD MyCloud Home.
+Cuando añades una conexión en la app a través de **Conexiones > Conectar un almacenamiento en la nube > My Cloud Home**, está diseñada para soportar oficialmente dispositivos WD MyCloud Home.
 
 Sin embargo, si has podido conectar tu WD MyCloud EX2 Ultra, WD MyCloud Mirror o cualquier otro almacenamiento WD MyCloud, aquí hay una solución alternativa para ayudarte a usarlo.
 
@@ -73,7 +73,7 @@ Por favor usa el administrador de archivos de Evermusic para subir tus canciones
 
 **Pasos:**
 
-1. **Conectar al almacenamiento WD MyCloud:** Ve a *Conexiones > Conectar un servicio en la nube > My Cloud Home*.
+1. **Conectar al almacenamiento WD MyCloud:** Ve a *Conexiones > Conectar un almacenamiento en la nube > My Cloud Home*.
 2. **Crear una carpeta:** En el servicio en la nube conectado (visible solo en la app).
 3. **Subir archivos de música:** Sube tus archivos de audio locales desde tu dispositivo a esta carpeta.
 4. **Eliminar archivos locales:** Una vez subidos, elimina los originales de tu dispositivo si es necesario.

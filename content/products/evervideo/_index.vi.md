@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo là trình phát video HD miễn phí dành cho iPhone và Mac, được phát triển bởi Everappz, một công ty phần mềm Tây Ban Nha. Evervideo phát được hầu hết mọi định dạng video bao gồm MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS và 3GP mà không cần chuyển đổi định dạng. Ứng dụng có tính năng phát video 360 độ và VR, chế độ Picture-in-Picture, bộ cân bằng video và âm thanh với hơn 50 cài đặt sẵn, hỗ trợ phụ đề cho các định dạng SRT, SSA và ASS, cùng điều khiển tốc độ phát. Evervideo kết nối với các dịch vụ lưu trữ đám mây bao gồm iCloud Drive, Google Drive, Dropbox, OneDrive và MEGA, cho phép người dùng phát trực tuyến video trực tiếp từ đám mây hoặc tải xuống để xem ngoại tuyến. Ứng dụng cũng hỗ trợ phát trực tuyến qua mạng cục bộ thông qua các giao thức SMB, WebDAV và DLNA, phát từ ổ USB flash qua bộ chuyển đổi Lightning hoặc USB-C, và truyền tệp qua Wi-Fi từ máy tính. Các tính năng bổ sung bao gồm thư viện đa phương tiện với danh sách phát, truyền qua AirPlay và Chromecast, và trình quản lý tệp tích hợp. Evervideo có sẵn để tải miễn phí trên App Store với các giao dịch mua tùy chọn trong ứng dụng bao gồm đăng ký hàng tháng $2.99, đăng ký hàng năm $14.99, hoặc mua trọn đời một lần $29.99.
+Evervideo là trình phát video HD miễn phí dành cho iPhone và Mac, được phát triển bởi Everappz, một công ty phần mềm Tây Ban Nha. Evervideo phát được hầu hết mọi định dạng video bao gồm MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS và 3GP mà không cần chuyển đổi định dạng. Ứng dụng có tính năng phát video 360 độ và VR, chế độ Hình trong hình, bộ cân bằng video và âm thanh với hơn 50 cài đặt sẵn, hỗ trợ phụ đề cho các định dạng SRT, SSA và ASS, cùng điều khiển tốc độ phát. Evervideo kết nối với các dịch vụ lưu trữ đám mây bao gồm iCloud Drive, Google Drive, Dropbox, OneDrive và MEGA, cho phép người dùng phát trực tuyến video trực tiếp từ đám mây hoặc tải xuống để xem ngoại tuyến. Ứng dụng cũng hỗ trợ phát trực tuyến qua mạng cục bộ thông qua các giao thức SMB, WebDAV và DLNA, phát từ ổ USB flash qua bộ chuyển đổi Lightning hoặc USB-C, và truyền tệp qua Wi-Fi từ máy tính. Các tính năng bổ sung bao gồm thư viện đa phương tiện với danh sách phát, truyền qua AirPlay và Chromecast, và trình quản lý tệp tích hợp. Evervideo có sẵn để tải miễn phí trên App Store với các giao dịch mua tùy chọn trong ứng dụng bao gồm đăng ký hàng tháng $2.99, đăng ký hàng năm $14.99, hoặc mua trọn đời một lần $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -315,15 +315,15 @@ Tải và cài đặt ứng dụng Evervideo từ cửa hàng ứng dụng của
 Khởi chạy Evervideo bằng cách nhấn vào biểu tượng trên màn hình chính của thiết bị.<br><br>
 
 **Kết nối dịch vụ đám mây**<br>
-• Mở tab **Files**.<br>
-• Chọn **Connect to cloud storage** từ menu.<br>
+• Mở tab **Tệp**.<br>
+• Chọn **Kết nối một dịch vụ lưu trữ đám mây** từ menu.<br>
 • Chọn dịch vụ lưu trữ đám mây mong muốn từ danh sách.<br>
-• Nhập thông tin đăng nhập và nhấn **Done**.<br><br>
+• Nhập thông tin đăng nhập và nhấn **Xong**.<br><br>
 
 **Nhập tệp trên thiết bị**<br>
 Bạn có thể nhập tệp từ thiết bị, ổ USB ngoài, máy tính cá nhân hoặc NAS.<br>
-• Mở tab **Files**.<br>
-• Nhấn **Open the files...** hoặc **Open the folders...** từ menu **Files on this device**.<br>
+• Mở tab **Tệp**.<br>
+• Nhấn **Mở các tệp...** hoặc **Mở các thư mục...** từ menu **Tệp trên thiết bị này**.<br>
 • Chọn tệp hoặc thư mục trên thiết bị.<br>
 • Nhấn **Open** để nhập tệp vào ứng dụng.<br><br>
 
@@ -331,29 +331,29 @@ Bạn có thể nhập tệp từ thiết bị, ổ USB ngoài, máy tính cá n
 Bạn có hai tùy chọn để thêm video vào Evervideo: thêm thủ công hoặc đồng bộ tự động.<br><br>
 
 **Thêm thủ công**<br>
-• Mở phần **Library**.<br>
-• Nhấn vào **Add** hoặc mục menu tương tự.<br>
+• Mở phần **Thư viện**.<br>
+• Nhấn vào **Thêm** hoặc mục menu tương tự.<br>
 • Chọn thư mục/tệp từ dịch vụ lưu trữ đám mây đã kết nối hoặc tệp cục bộ.<br>
 • Evervideo tạo liên kết đến bản nhạc, giữ nguyên vị trí gốc của tệp.<br>
 • Để xem ngoại tuyến, sử dụng trình quản lý tải xuống tích hợp hoặc bật chế độ ngoại tuyến.<br><br>
 
 **Đồng bộ tự động**<br>
-• Vào **Settings** -> **Library**.<br>
-• Chọn **Online synchronization** -> **Wi-Fi** -> **Synchronized online folders** để bật đồng bộ tự động.<br>
+• Vào **Cài đặt** -> **Thư viện**.<br>
+• Chọn **Quét lưu trữ đám mây** -> **Các thư mục đã chọn** để bật đồng bộ tự động.<br>
 • Ứng dụng quét các thư mục đã chọn, nhận diện tệp phương tiện và tích hợp vào thư viện.<br><br>
 
 **Khám phá thư viện video**<br>
 • Sắp xếp theo loại nguồn và thẻ metadata.<br>
 • Bộ lọc: tệp trực tuyến, tệp ngoại tuyến, v.v.<br>
 • Danh mục: Tất cả video, Album, Nghệ sĩ, Thể loại, v.v.<br>
-• Sử dụng **Search** để tìm nhanh các bản nhạc phương tiện.<br><br>
+• Sử dụng **Tìm kiếm** để tìm nhanh các bản nhạc phương tiện.<br><br>
 
 **Tùy chỉnh cài đặt**<br>
-• Nhấn nút ba chấm để truy cập **More actions** và **Settings**.<br>
+• Nhấn nút ba chấm để truy cập **Thêm hành động** và **Cài đặt**.<br>
 • Điều chỉnh đồng bộ metadata, cá nhân hóa, danh sách phát, gần đây và yêu thích.<br><br>
 
 **Thưởng thức video**<br>
-Khi video đã được sắp xếp, sử dụng thanh công cụ trên cùng cho các thao tác nhanh như **Search**, **Play All**, **Shuffle** và **Continue Playback**.<br><br>
+Khi video đã được sắp xếp, sử dụng thanh công cụ trên cùng cho các thao tác nhanh như **Tìm kiếm**, **Phát tất cả**, **Xáo trộn tất cả** và **Tiếp tục phát lại**.<br><br>
 
 {{% /ls-details %}}
 
@@ -371,9 +371,9 @@ Bạn cũng có thể ngắt kết nối các tài khoản đám mây đã kết
 {{% /ls-details %}}
 
 {{% ls-details title="Cách tạo danh sách phát trên Evervideo?" closed="true" %}}
-- Mở phần Playlists.<br>
-- Nhấn nút "+" hoặc nút "..." ở góc trên bên phải và chọn "New Playlist."<br>
-- Nhập tên cho danh sách phát và nhấn "Save." Hộp thoại "Add Media Files" sẽ xuất hiện.<br>
+- Mở phần Danh sách phát.<br>
+- Nhấn nút "+" hoặc nút "..." ở góc trên bên phải và chọn "Danh sách phát mới".<br>
+- Nhập tên cho danh sách phát và nhấn "Lưu". Hộp thoại "Thêm tệp" sẽ xuất hiện.<br>
 - Chọn các bản nhạc bạn muốn thêm vào danh sách phát.<br><br>
 
 {{% /ls-details %}}
@@ -385,60 +385,60 @@ Hiện tại, ứng dụng hỗ trợ các dịch vụ đám mây phổ biến n
 
 {{% ls-details title="Cách bật chế độ ngoại tuyến trong Evervideo?" closed="true" %}}
 - Kết nối lưu trữ đám mây:<br>
- • Vào tab "Files".<br>
- • Chọn "Connect to cloud storage" và làm theo hướng dẫn để kết nối dịch vụ mong muốn.<br><br>
+ • Vào tab "Tệp".<br>
+ • Chọn "Kết nối một dịch vụ lưu trữ đám mây" và làm theo hướng dẫn để kết nối dịch vụ mong muốn.<br><br>
 
 - Điều hướng đến thư mục tệp phương tiện:<br>
  • Mở dịch vụ lưu trữ đám mây đã kết nối và tìm thư mục phương tiện.<br><br>
 
 - Bật chế độ ngoại tuyến:<br>
- • Nhấn nút "More actions" bên cạnh tên thư mục.<br>
- • Chọn "Enable offline mode."<br><br>
+ • Nhấn nút "Thêm hành động" bên cạnh tên thư mục.<br>
+ • Chọn "Bật chế độ ngoại tuyến".<br><br>
 
 - Tải nội dung:<br>
- • Thư mục đã chọn và tất cả nội dung sẽ được tải về "Files" > "Offline folders."<br><br>
+ • Thư mục đã chọn và tất cả nội dung sẽ được tải về "Tệp" > "Thư mục ngoại tuyến".<br><br>
 
 - Cập nhật tự động:<br>
  • Ứng dụng sẽ liên tục quét các thay đổi. Tệp mới được thêm vào thư mục trực tuyến sẽ tự động được tải về.<br><br>
 
 - Cấu hình thời gian quét:<br>
- • Vào "Settings" > "File manager" > "Offline folders" > "Time interval" để đặt tần suất quét.<br><br>
+ • Vào "Cài đặt" > "Trình quản lý tệp" > "Khoảng thời gian đồng bộ hóa thư mục ngoại tuyến" để đặt tần suất quét.<br><br>
 
 - Đồng bộ thủ công:<br>
- • Để đồng bộ thủ công, vào "Settings" > "File manager" > "Offline folders" > "Synchronized offline folders."<br>
- • Nhấn "More actions" và chọn "Start synchronization."<br><br>
+ • Để đồng bộ thủ công, vào "Cài đặt" > "Trình quản lý tệp" > "Thư mục ngoại tuyến" > "Thư mục ngoại tuyến đã đồng bộ hóa".<br>
+ • Nhấn "Thêm hành động" và chọn "Bắt đầu đồng bộ hóa".<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Cách phát video đã tải về trên iPhone?" closed="true" %}}
-Sau khi cài đặt ứng dụng, mở màn hình "Files" và cuộn xuống phần "Files on this iPhone". Từ đó, chọn "Open files..." nếu bạn cần chọn nhiều tệp hoặc "Open folder..." nếu bạn muốn chọn thư mục phương tiện. Ứng dụng sẽ quét nội dung thư mục và tất cả tệp phương tiện tìm thấy sẽ được chọn. Điều hướng đến thư mục phương tiện, nhấn "Open" để xác nhận lựa chọn và các tệp sẽ được thêm vào hàng đợi phát. Các tệp này sẽ được phát trực tiếp từ vị trí đã chọn mà không bị sao chép vào gói ứng dụng.<br><br>
+Sau khi cài đặt ứng dụng, mở màn hình "Tệp" và cuộn xuống phần "Tệp trên thiết bị này". Từ đó, chọn "Mở các tệp..." nếu bạn cần chọn nhiều tệp hoặc "Mở các thư mục..." nếu bạn muốn chọn thư mục phương tiện. Ứng dụng sẽ quét nội dung thư mục và tất cả tệp phương tiện tìm thấy sẽ được chọn. Điều hướng đến thư mục phương tiện, nhấn "Open" để xác nhận lựa chọn và các tệp sẽ được thêm vào hàng đợi phát. Các tệp này sẽ được phát trực tiếp từ vị trí đã chọn mà không bị sao chép vào gói ứng dụng.<br><br>
 
 **Thêm thư mục vào Yêu thích để truy cập nhanh**<br>
-Đơn giản hóa quy trình bằng cách thêm thư mục trên thiết bị vào yêu thích. Bằng cách này, bạn không cần lặp lại các bước mỗi khi muốn phát nhạc. Mở màn hình "Files", cuộn đến phần "Quick Access" và nhấn "Favorites" để truy cập màn hình "Favorite Files". Nhấn nút thêm thao tác (ba chấm) ở góc trên bên phải và chọn "Add Folder." Điều hướng đến thư mục mong muốn và nhấn "Open" để xác nhận. Thư mục sẽ được thêm vào "Favorite Files", cung cấp truy cập nhanh đến tệp phương tiện.<br><br>
+Đơn giản hóa quy trình bằng cách thêm thư mục trên thiết bị vào yêu thích. Bằng cách này, bạn không cần lặp lại các bước mỗi khi muốn phát nhạc. Mở màn hình "Tệp", cuộn đến phần "Truy cập nhanh" và nhấn "Yêu thích" để truy cập màn hình "Tệp yêu thích". Nhấn nút thêm thao tác (ba chấm) ở góc trên bên phải và chọn "Thêm thư mục". Điều hướng đến thư mục mong muốn và nhấn "Open" để xác nhận. Thư mục sẽ được thêm vào "Tệp yêu thích", cung cấp truy cập nhanh đến tệp phương tiện.<br><br>
 
 **Nhập tệp cục bộ vào thư viện**<br>
-Nếu bạn muốn sắp xếp tệp cục bộ trong thư viện, mở màn hình "Library", nhấn nút ba chấm ở góc trên bên phải và chọn "+ Add media files". Chọn mục menu "Files on this device" và nhấn "Open Files...". Chọn tệp bạn muốn thêm và nhấn "Open" để xác nhận. Ứng dụng sẽ quét các tệp đã chọn và thêm vào thư viện, sắp xếp theo metadata.<br><br>
+Nếu bạn muốn sắp xếp tệp cục bộ trong thư viện, mở màn hình "Thư viện", nhấn nút ba chấm ở góc trên bên phải và chọn "+ Thêm tệp đa phương tiện". Chọn mục menu "Tệp trên thiết bị này" và nhấn "Mở các tệp...". Chọn tệp bạn muốn thêm và nhấn "Open" để xác nhận. Ứng dụng sẽ quét các tệp đã chọn và thêm vào thư viện, sắp xếp theo metadata.<br><br>
 
 **Thêm tệp cục bộ vào danh sách phát**<br>
-Để thêm tệp cục bộ vào danh sách phát, mở màn hình "Playlists" và nhấn nút thêm ở góc trên bên phải. Chọn "+ New Playlist," nhập tên cho danh sách phát mới và trên màn hình tiếp theo, chọn tùy chọn "Files on this device" và nhấn "Open Files...". Chọn tệp phương tiện bạn muốn thêm và nhấn "Open" để xác nhận. Các tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bản nhạc và thực hiện các thao tác khác bằng nút thêm.<br><br>
+Để thêm tệp cục bộ vào danh sách phát, mở màn hình "Danh sách phát" và nhấn nút thêm ở góc trên bên phải. Chọn "+ Danh sách phát mới", nhập tên cho danh sách phát mới và trên màn hình tiếp theo, chọn tùy chọn "Tệp trên thiết bị này" và nhấn "Mở các tệp...". Chọn tệp phương tiện bạn muốn thêm và nhấn "Open" để xác nhận. Các tệp sẽ được thêm vào danh sách phát, nơi bạn có thể thay đổi thứ tự bản nhạc và thực hiện các thao tác khác bằng nút thêm.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Cách tiếp tục danh sách phát từ nơi đã dừng?" closed="true" %}}
-Trước tiên, đảm bảo "Save Media Player State" được bật trong Settings > Media Player > General. Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn thao tác trên thanh công cụ trên cùng dưới ảnh bìa album: "Search," "Continue Playback," "Play All," và "Shuffle All." Nhấn "Continue Playback" để tiếp tục danh sách phát từ trạng thái và vị trí phương tiện đã lưu cuối cùng.
+Trước tiên, đảm bảo "Lưu hàng đợi phát lại" được bật trong Cài đặt > Trình phát đa phương tiện > Chung. Khi bạn chuyển sang danh sách phát khác và quay lại, bạn sẽ thấy bốn thao tác trên thanh công cụ trên cùng dưới ảnh bìa album: "Tìm kiếm", "Tiếp tục phát lại", "Phát tất cả" và "Xáo trộn tất cả". Nhấn "Tiếp tục phát lại" để tiếp tục danh sách phát từ trạng thái và vị trí phương tiện đã lưu cuối cùng.
 {{% /ls-details %}}
 
 {{% ls-details title="Cách truyền video đến Evervideo từ máy tính?" closed="true" %}}
 Bạn có thể kết nối máy tính hoặc NAS cá nhân bằng giao thức SMB, WebDAV hoặc DLNA. Ngoài ra, sử dụng iTunes File Sharing để truyền tệp phương tiện.<br><br>
 
-Để kết nối máy tính bằng giao thức SMB, nhấn "Files" "Connect to cloud storage" → SMB. Nhập địa chỉ IP máy tính và tên thư mục chia sẻ trong trường URL theo định dạng smb://computer-ip-address/shared-folder-name, nhập tên đăng nhập và mật khẩu và nhấn "Done". Nếu kết nối thành công, bạn sẽ thấy kho lưu trữ đã kết nối trong phần "Cloud storage".<br><br>
+Để kết nối máy tính bằng giao thức SMB, nhấn "Tệp" "Kết nối một dịch vụ lưu trữ đám mây" → SMB. Nhập địa chỉ IP máy tính và tên thư mục chia sẻ trong trường URL theo định dạng smb://computer-ip-address/shared-folder-name, nhập tên đăng nhập và mật khẩu và nhấn "Xong". Nếu kết nối thành công, bạn sẽ thấy kho lưu trữ đã kết nối trong phần "Lưu trữ đám mây".<br><br>
 
 Hướng dẫn đầy đủ có tại đây:<br>
 [Truyền tệp từ máy tính sang iPhone bằng giao thức SMB](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 Đối với giao thức WebDAV, tất cả các bước đều giống nhau ngoại trừ trường URL. URL nên có định dạng http://server-name hoặc https://server-name nếu máy chủ hỗ trợ SSL.<br><br>
 
-Wi-Fi Drive là công nghệ phổ biến cho phép bạn truyền tệp từ máy tính sang thiết bị iOS không dây bằng trình duyệt desktop. Để sử dụng tính năng này, thiết bị và máy tính cần kết nối cùng mạng Wi-Fi. Mở "Files" → "Computer" → "Connect using Wi-Fi" và bật máy chủ. Sau đó mở trình duyệt desktop và nhập URL từ ứng dụng. Bạn có thể kéo-thả tệp từ máy tính vào trang web đã mở và chúng sẽ xuất hiện trên thiết bị.<br>
+Wi-Fi Drive là công nghệ phổ biến cho phép bạn truyền tệp từ máy tính sang thiết bị iOS không dây bằng trình duyệt desktop. Để sử dụng tính năng này, thiết bị và máy tính cần kết nối cùng mạng Wi-Fi. Mở "Tệp" → "Máy tính" → "Kết nối bằng Wi-Fi" và bật máy chủ. Sau đó mở trình duyệt desktop và nhập URL từ ứng dụng. Bạn có thể kéo-thả tệp từ máy tính vào trang web đã mở và chúng sẽ xuất hiện trên thiết bị.<br>
 Hướng dẫn chi tiết hơn có tại đây:<br>
 [Cách truyền tệp không dây từ máy tính sang iPhone bằng WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -451,19 +451,19 @@ Hướng dẫn chi tiết có tại đây:<br>
 
 {{% ls-details title="Cách tải video?" closed="true" %}}
 Trước khi bạn có thể tải video và xem ngoại tuyến, bạn cần kết nối lưu trữ đám mây.<br>
-Chỉ cần mở màn hình "Files" và kết nối lưu trữ đám mây.<br>
+Chỉ cần mở màn hình "Tệp" và kết nối lưu trữ đám mây.<br>
 Sau khi thêm, bạn có thể tải video từ đám mây.<br><br>
 
 **Để tải video từ đám mây**<br>
 – Mở lưu trữ đám mây đã kết nối.<br>
 – Điều hướng vào thư mục bạn muốn tải.<br>
-– Nhấn nút thêm thao tác "..." ở góc trên bên phải và chọn mục menu "Select".<br>
-– Chọn tệp bạn muốn tải và nhấn nút "Download".<br><br>
+– Nhấn nút thêm thao tác "..." ở góc trên bên phải và chọn mục menu "Chọn".<br>
+– Chọn tệp bạn muốn tải và nhấn nút "Tải xuống".<br><br>
 
 **Để bật chế độ ngoại tuyến cho Nghệ sĩ/Danh sách phát/Album**<br>
-– Mở màn hình Artists/Albums/Playlists<br>
-– Nhấn ô "Offline mode"<br>
-– Nghệ sĩ/Album/Danh sách phát ngoại tuyến sẽ xuất hiện trong phần "Files" -> "Offline folders".<br><br>
+– Mở màn hình Nghệ sĩ/Album/Danh sách phát<br>
+– Nhấn ô "Chế độ ngoại tuyến"<br>
+– Nghệ sĩ/Album/Danh sách phát ngoại tuyến sẽ xuất hiện trong phần "Tệp" -> "Thư mục ngoại tuyến".<br><br>
 
 {{% /ls-details %}}
 
@@ -477,13 +477,13 @@ Sau khi thêm, bạn có thể tải video từ đám mây.<br><br>
 Có, Evervideo hỗ trợ kết nối NAS bằng giao thức **SMB**, **WebDAV** và **DLNA**.<br><br>
 
 **Để kết nối NAS bằng giao thức SMB:**<br>
-• Nhấn **Files** -> **"Connect to cloud storage" → SMB**.<br>
+• Nhấn **Tệp** -> **"Kết nối một dịch vụ lưu trữ đám mây" → SMB**.<br>
 • Nhập địa chỉ IP máy chủ NAS và tên thư mục chia sẻ theo định dạng: `smb://your-ip/shared-folder`<br>
-• Chọn phiên bản giao thức: **Auto**, **SMB1** hoặc **SMB2**.<br>
+• Chọn phiên bản giao thức: **Tự động**, **SMB1** hoặc **SMB2**.<br>
 • Nhập tên đăng nhập và mật khẩu (nếu cần).<br>
-• Nhấn **"Done"**.<br><br>
+• Nhấn **"Xong"**.<br><br>
 
-Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Cloud storage**.<br><br>
+Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Lưu trữ đám mây**.<br><br>
 
 **Để kết nối qua giao thức WebDAV:**<br>
 • Các bước giống như SMB, nhưng sử dụng URL WebDAV như `http://your-server-name` hoặc `https://your-server-name` nếu sử dụng SSL.<br><br>
@@ -502,12 +502,12 @@ Nếu kết nối thành công, bạn sẽ thấy NAS trong phần **Cloud stora
 
 **Truyền không dây bằng trình duyệt desktop**<br>
 1. Khởi chạy ứng dụng: Mở Evervideo.<br>
-2. Kết nối qua Wi-Fi: Vào Files → "Computer" → "Connect via Wi-Fi".<br>
+2. Kết nối qua Wi-Fi: Vào Tệp → "Máy tính" → "Kết nối bằng Wi-Fi".<br>
 3. (Tùy chọn) Thêm bảo mật: Nhập tên người dùng và mật khẩu nếu cần.<br>
-4. Khởi động Wi-Fi Drive: Nhấn "Start Wi-Fi Drive" và sao chép URL được cung cấp.<br>
+4. Khởi động Wi-Fi Drive: Nhấn "Bắt đầu Wi-Fi Drive" và sao chép URL được cung cấp.<br>
 5. Mở trình duyệt (Safari, Chrome, Opera, Firefox, v.v.) và nhập URL.<br>
 6. Sử dụng trình quản lý tệp tích hợp để tải lên, tải xuống, đổi tên hoặc xóa tệp. Bạn có thể kéo-thả tệp trực tiếp đến iPhone.<br>
-7. Khi hoàn tất, nhấn "Stop Wi-Fi Drive" trên iPhone.<br><br>
+7. Khi hoàn tất, nhấn "Dừng Wi-Fi Drive" trên iPhone.<br><br>
 
 Lưu ý: Đảm bảo JavaScript được bật và bạn đang sử dụng phiên bản trình duyệt mới nhất để có hiệu suất tốt nhất.<br><br>
 
@@ -540,7 +540,7 @@ Lưu ý: Đảm bảo JavaScript được bật và bạn đang sử dụng phi�
 
 <div class="hx:w-full hx:mx-auto hx:flex hx:flex-col hx:items-center hx:text-center">
   {{< ls-info-paragraph border="false" >}}
-  Hướng dẫn này sẽ giúp bạn tận dụng tối đa Evervideo trên iPhone, iPad hoặc Mac. Tìm hiểu cách phát trực tuyến video từ bộ nhớ đám mây và NAS, sử dụng chế độ Hình trong Hình, quản lý phụ đề và tinh chỉnh bộ chỉnh âm thanh và video. Evervideo cho phép bạn kiểm soát hoàn toàn bộ sưu tập video của mình — từ mọi nguồn — trong một ứng dụng đơn giản.
+  Hướng dẫn này sẽ giúp bạn tận dụng tối đa Evervideo trên iPhone, iPad hoặc Mac. Tìm hiểu cách phát trực tuyến video từ bộ nhớ đám mây và NAS, sử dụng chế độ Hình trong hình, quản lý phụ đề và tinh chỉnh bộ chỉnh âm thanh và video. Evervideo cho phép bạn kiểm soát hoàn toàn bộ sưu tập video của mình — từ mọi nguồn — trong một ứng dụng đơn giản.
   {{< /ls-info-paragraph >}}
 </div>
 
@@ -553,7 +553,7 @@ Lưu ý: Đảm bảo JavaScript được bật và bạn đang sử dụng phi�
 
   {{< ls-feature-card icon="collection" title="Danh sách phát" subtitle="Tạo và sắp xếp danh sách phát cho video, nhạc, loạt phim hoặc khóa học và nhập tệp M3U / M3U8 / CUE." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Trình phát phương tiện" subtitle="Điều khiển phát, hàng đợi, Hình trong Hình, các bản âm thanh và video, phụ đề chính và phụ và bộ chỉnh âm thanh + video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Trình phát phương tiện" subtitle="Điều khiển phát, hàng đợi, Hình trong hình, các bản âm thanh và video, phụ đề nhúng và bên ngoài và bộ chỉnh âm thanh + video." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Cài đặt" subtitle="Tùy chỉnh giao diện, bộ giải mã, bộ chỉnh, phụ đề, tiện ích, ngôn ngữ, mật mã, sao lưu và cài đặt hiệu suất của Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

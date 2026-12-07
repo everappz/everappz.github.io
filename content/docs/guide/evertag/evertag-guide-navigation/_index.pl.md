@@ -21,21 +21,19 @@ Evertag oferuje intuicyjny interfejs użytkownika. To, co wyróżnia go spośró
 
 ## Sekcje
 
-Niezależnie od tego, czy korzystasz z iPhone, iPad lub trybu kompaktowego na Mac, wszystkie funkcje aplikacji są łatwo dostępne przez pasek zakładek na dole ekranu. Na iPad i Mac to samo menu można znaleźć po lewej stronie ekranu. Ta przemyślana organizacja kategoryzuje wszystkie funkcje aplikacji w łatwo dostępne sekcje, zapewniając przyjazne i efektywne korzystanie.
+Na iPhone (oraz w trybie kompaktowym na Mac) wszystkie funkcje aplikacji są łatwo dostępne przez pasek zakładek na dole ekranu: **Ostatnie**, **Ulubione**, **Edytor**, **Pliki** i **Ustawienia**. Na iPad i Mac te same funkcje znajdują się na pasku bocznym po lewej stronie ekranu, pogrupowane w **Szybki dostęp**, **Połączenia**, **Pliki w tej aplikacji** i **Pliki na tym iPad/Mac**, a Ustawienia otwierają się przyciskiem Ustawienia na pasku bocznym. Ta przemyślana organizacja kategoryzuje wszystkie funkcje aplikacji w łatwo dostępne sekcje, zapewniając przyjazne i efektywne korzystanie.
 
-**Ostatnie:** Domyślna zakładka otwierana przy starcie aplikacji. Wyświetla listę ostatnio otwartych plików audio, dzięki czemu możesz wznowić edycję tam, gdzie skończyłeś.
+**Ostatnie:** Wyświetla listę ostatnio otwartych plików audio, dzięki czemu możesz wznowić edycję tam, gdzie skończyłeś. Na iPad i Mac jest to ekran otwierany przy starcie aplikacji.
 
 **Ulubione:** Szybko przejdź do plików i folderów oznaczonych jako ulubione — w tym głęboko zagnieżdżonych folderów w chmurze.
 
-**Połączenia:** Z tego ekranu możesz bez trudu połączyć usługi chmurowe, takie jak iCloud Drive, Google Drive, MEGA, OneDrive i Dropbox, a także komputer i osobisty NAS. Na górze ekranu wyświetlana jest również lista **Szybkiego dostępu** z folderami w chmurze dodanymi do ulubionych dla dostępu jednym dotknięciem.
+**Pliki:** Jedna zakładka dla plików w chmurze i plików lokalnych. Z tego ekranu możesz bez trudu połączyć usługi chmurowe, takie jak iCloud Drive, Google Drive, MEGA, OneDrive i Dropbox, a także komputer i osobisty NAS (sekcje **Pamięć w chmurze** i **Sieć lokalna**). Na górze ekranu wyświetlana jest również lista **Szybki dostęp** z folderami dodanymi do ulubionych dla dostępu jednym dotknięciem. Tutaj możesz także znaleźć pobrane pliki, zarządzać nimi i edytować je za pomocą szeregu akcji menedżera plików. Aby uzyskać dostęp do kolejki transferów, przejdź do **Ustawienia → Menedżer plików → Zadania transferu plików**; podczas trwania transferów na pasku nawigacji pojawia się również przycisk **Transfer plików**.
 
-**Pliki lokalne:** Bez wysiłku znajdź i zarządzaj pobranymi plikami, wraz z kontrolą nad kolejką transferów. Możesz edytować te lokalne pliki za pomocą szeregu akcji menedżera plików. Aby uzyskać dostęp do kolejki transferów, naciśnij ikonę obracających się strzałek w lewym górnym rogu ekranu „Pliki lokalne."
+Pliki lokalne są podzielone na dwie kategorie: **Pliki w tej aplikacji**, wyświetlające lokalne pliki w katalogu Dokumenty aplikacji, oraz **Pliki na tym iPad/iPhone/Mac**, ukazujące lokalne pliki na urządzeniu poza katalogiem Dokumenty aplikacji.
 
-Sekcja Pliki lokalne jest podzielona na dwie kategorie: **Pliki w tej aplikacji**, wyświetlające lokalne pliki w katalogu Dokumenty aplikacji, oraz **Pliki na tym iPad/iPhone/Mac**, ukazujące lokalne pliki na urządzeniu poza katalogiem Dokumenty aplikacji.
+**Ustawienia:** Modyfikuj ustawienia aplikacji, w tym edytor tagów audio (skalowanie okładek albumów, ID3v2.4 / duplikaty tagów, przyciski na głównym ekranie), menedżer plików, Wi-Fi Drive, kod dostępu, personalizację (motyw, elementy paska kart, gęstość listy, styl menu kontekstowego), ustawienia okna (iPad/Mac) i język.
 
-**Ustawienia:** Modyfikuj ustawienia aplikacji, w tym menedżera plików, preferencje edytora tagów (skalowanie okładek albumów, ID3v2.4 / duplikaty tagów, przyciski ekranu głównego), Wi-Fi Drive, personalizację (ikona aplikacji, motyw, gęstość listy, styl menu kontekstowego), język, kod dostępu, dostępność i ustawienia okna (iPad/Mac).
-
-**Edytor tagów:** Edytor tagów otwiera się po naciśnięciu pliku lub wybraniu opcji „Edytuj tagi audio" z menu. Na iPad i Mac edytor tagów wyświetlany jest jako szczegółowa strona głównego widoku podzielonego, więc pozostaje po prawej stronie podczas nawigacji po plikach po lewej.
+**Edytor:** Zakładka edytora tagów. Na iPhone jest to zakładka otwierana przy starcie aplikacji, a edytor tagów otwiera się również po naciśnięciu pliku lub wybraniu opcji „Edytuj tagi audio" z menu. Na iPad i Mac edytor tagów wyświetlany jest jako szczegółowa strona głównego widoku podzielonego, więc pozostaje po prawej stronie podczas nawigacji po plikach po lewej.
 
 ## Więcej akcji
 
@@ -63,7 +61,7 @@ Istnieją dwa sposoby wywołania menu kontekstowego, oba dają ten sam zestaw ak
 - **Przycisk „..."** Każda komórka pokazuje przycisk „..." (Więcej akcji) obok tytułu. Naciśnij go, aby wyświetlić menu. Działa to tak samo na iPhone, iPad i Mac oraz jest dostępne dla użytkowników VoiceOver.
 - **Długie naciśnięcie / kliknięcie prawym przyciskiem.** Na iPhone i iPad **przytrzymaj** komórkę, aby otworzyć menu. Na Mac **kliknij prawym przyciskiem** (lub Control-klik) komórkę. Obok menu pojawi się podgląd elementu, dzięki czemu możesz potwierdzić, że działasz na właściwym pliku.
 
-Ten sam gest działa również na pasku tytułu folderu w prawym górnym rogu ekranu — to menu działa na **aktualnie otwartym folderze** i daje dostęp do Wybrać, Nowy folder, Wyszukaj, Sortuj, Siatka/Lista i akcji na poziomie folderu.
+Ten sam gest działa również na pasku tytułu folderu w prawym górnym rogu ekranu — to menu działa na **aktualnie otwartym folderze** i daje dostęp do Wybierz, Nowy folder, Wyszukaj, Sortuj, Siatka/Lista i akcji na poziomie folderu.
 
 ### Co zawiera
 

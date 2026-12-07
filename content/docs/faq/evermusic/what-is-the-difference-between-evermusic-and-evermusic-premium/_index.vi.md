@@ -32,11 +32,11 @@ Phiên bản miễn phí của ứng dụng cung cấp một giao dịch mua tro
 
  Các giao dịch mua trọn đời và đăng ký được chia sẻ giữa iOS và Mac, sử dụng iCloud để đồng bộ hóa thông tin này. Nếu bạn có phiên bản Premium trên thiết bị iOS của mình, vui lòng đảm bảo bạn đã cài đặt phiên bản mới nhất và iCloud đã được bật. Khởi động ứng dụng trên iOS và đợi một phút để thông tin giao dịch mua của bạn được tải lên iCloud.
 
-Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua" trong phần Cài đặt của ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên máy Mac của bạn và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên máy Mac mà bạn đã dùng trên thiết bị iOS của mình. Đợi một phút để ứng dụng tải xuống thông tin giao dịch mua từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên máy Mac của bạn.
+Bạn cũng có thể thử nhấn nút "Khôi phục giao dịch mua hàng" trong phần Cài đặt của ứng dụng. Sau đó, cài đặt phiên bản ứng dụng mới nhất từ App Store trên máy Mac của bạn và khởi động ứng dụng. Đảm bảo bạn có kết nối internet và đang sử dụng cùng một tài khoản iCloud và App Store trên máy Mac mà bạn đã dùng trên thiết bị iOS của mình. Đợi một phút để ứng dụng tải xuống thông tin giao dịch mua từ iCloud. Phiên bản Premium sẽ tự động kích hoạt trên máy Mac của bạn.
 
 ## Khôi phục giao dịch mua
 
-Để khôi phục giao dịch mua của bạn trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, vui lòng kiểm tra xem thiết bị có được kết nối với cùng một tài khoản iTunes đã được sử dụng để thực hiện giao dịch mua hay không, và đảm bảo iCloud đã được bật.
+Để khôi phục giao dịch mua của bạn trên thiết bị mới, chỉ cần sử dụng menu "Khôi phục giao dịch mua hàng". Bạn sẽ thấy danh sách các giao dịch mua của mình. Nếu bạn không thấy tất cả các giao dịch mua, vui lòng kiểm tra xem thiết bị có được kết nối với cùng một tài khoản iTunes đã được sử dụng để thực hiện giao dịch mua hay không, và đảm bảo iCloud đã được bật.
 
 {{< figure
   src="/docs/faq/evermusic/what-is-the-difference-between-evermusic-and-evermusic-premium/7.webp"

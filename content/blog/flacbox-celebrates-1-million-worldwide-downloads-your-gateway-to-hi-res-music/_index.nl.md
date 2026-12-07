@@ -18,13 +18,13 @@ authors:
 
 **Flacbox** heeft officieel **1 miljoen downloads** wereldwijd bereikt. Deze mijlpaal weerspiegelt een groeiende gemeenschap van luisteraars die waarde hechten aan high-resolution, lossless audio op iOS en Mac.
 
-Dank aan elke gebruiker die feedback heeft gedeeld, bugs heeft gemeld en functies heeft voorgesteld. Uw input bepaalt direct hoe Flacbox evolueert.
+Dank aan elke gebruiker die feedback heeft gedeeld, bugs heeft gemeld en functies heeft voorgesteld. Je input bepaalt direct hoe Flacbox evolueert.
 
 ## Wat Flacbox de Beste Hi-Res Speler Maakt
 
 ### Ondersteuning voor Lossless Audioformaten
 
-Flacbox speelt uw muziek precies zoals het is opgenomen. Ondersteunde formaten:
+Flacbox speelt je muziek precies zoals het is opgenomen. Ondersteunde formaten:
 
 - **FLAC** — het populairste lossless formaat
 - **ALAC** — Apple's lossless codec
@@ -36,11 +36,11 @@ Flacbox speelt uw muziek precies zoals het is opgenomen. Ondersteunde formaten:
 
 ### M3U- en CUE-afspeellijstondersteuning
 
-Organiseer uw bibliotheek met **M3U**- en **CUE**-afspeellijsten. CUE-ondersteuning is bijzonder nuttig voor het afspelen van volledige albumrips met correcte tracksplitsing.
+Organiseer je bibliotheek met **M3U**- en **CUE**-afspeellijsten. CUE-ondersteuning is bijzonder nuttig voor het afspelen van volledige albumrips met correcte tracksplitsing.
 
 ### Ingebouwde 10-bands Equalizer
 
-Verfijn uw luisterervaring:
+Verfijn je luisterervaring:
 
 - 10 aanpasbare frequentiebanden
 - Genrespecifieke presets (Rock, Jazz, Klassiek en meer)
@@ -48,11 +48,11 @@ Verfijn uw luisterervaring:
 
 ### Offline Afspelen
 
-Download tracks, albums of hele mappen voor offline luisteren. Uw muziek blijft beschikbaar tijdens vluchten, reizen en gebieden zonder connectiviteit.
+Download tracks, albums of hele mappen voor offline luisteren. Je muziek blijft beschikbaar tijdens vluchten, reizen en gebieden zonder connectiviteit.
 
 ### Synchronisatie Tussen Apparaten (iPhone, iPad, Mac)
 
-Uw bibliotheek, afspeellijsten en afspeelgeschiedenis blijven gesynchroniseerd op alle Apple-apparaten. Begin een nummer op uw iPhone en ga verder op uw Mac.
+Je bibliotheek, afspeellijsten en afspeelgeschiedenis blijven gesynchroniseerd op alle Apple-apparaten. Begin een nummer op je iPhone en ga verder op je Mac.
 
 ## Wat Gebruikers Hebben Helpen Bouwen
 
@@ -72,7 +72,7 @@ Aankomende ontwikkeling richt zich op:
 - Slimme bestandsorganisatie
 - Audiofiel-kwaliteit audio-uitvoeropties
 
-[Download Flacbox uit de App Store](https://apps.apple.com/us/app/flacbox-flac-player-equalizer/id1097564256) en ervaar hi-res audio op uw iPhone, iPad of Mac.
+[Download Flacbox uit de App Store](https://apps.apple.com/us/app/flacbox-flac-player-equalizer/id1097564256) en ervaar hi-res audio op je iPhone, iPad of Mac.
 
 ---
 

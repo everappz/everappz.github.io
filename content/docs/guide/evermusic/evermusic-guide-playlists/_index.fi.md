@@ -14,7 +14,7 @@ readingTime: 6
 
 ## Yleiskatsaus
 
-Soittolistat-osio tarjoaa sinulle työkalut kappaleiden järjestämiseen listoihin. Se sisältää sisältönäkymän, jossa näkyvät kaikki luomasi soittolistat, "..."-painikkeen navigointipalkissa, joka tarjoaa erilaisia soittolistaan liittyviä toimintoja, sekä navigointityökalupalkin, jossa on "Haku", "Toista kaikki" ja "Sekoita kaikki" -painikkeet. Lisäksi jokaisella yksittäisellä soittolistalla on "..."-painike soittolistan otsikon lähellä, joka tarjoaa valikoiman kyseiselle soittolistalle erityisiä toimintoja.
+Soittolistat-osio tarjoaa sinulle työkalut kappaleiden järjestämiseen listoihin. Se sisältää sisältönäkymän, jossa näkyvät kaikki luomasi soittolistat, "..."-painikkeen navigointipalkissa, joka tarjoaa erilaisia soittolistaan liittyviä toimintoja, sekä navigointityökalupalkin, jossa on "Etsi", "Toista kaikki" ja "Sekoita kaikki" -painikkeet. Lisäksi jokaisella yksittäisellä soittolistalla on "..."-painike soittolistan otsikon lähellä, joka tarjoaa valikoiman kyseiselle soittolistalle erityisiä toimintoja.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evermusicin soittolistasnäyttö" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-main.webp" >}}
@@ -22,7 +22,7 @@ Soittolistat-osio tarjoaa sinulle työkalut kappaleiden järjestämiseen listoih
 
 ## Soittolistan luominen
 
-Luodaksesi uuden soittolistan napauta joko "+"-painiketta tai "..."-painiketta navigointipalkin oikeassa yläkulmassa, valitse "Uusi soittolista" ja anna soittolistallesi nimi. Nimettyäsi sen napauta "Tallentaa".
+Luodaksesi uuden soittolistan napauta joko "+"-painiketta tai "..."-painiketta navigointipalkin oikeassa yläkulmassa, valitse "Uusi soittolista" ja anna soittolistallesi nimi. Nimettyäsi sen napauta "Tallenna".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Luo uusi soittolista" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-add-new.webp" >}}
@@ -31,11 +31,11 @@ Luodaksesi uuden soittolistan napauta joko "+"-painiketta tai "..."-painiketta n
 Tämä avaa "Lisää kappaleita" -dialogin, jossa voit valita, mitkä kappaleet lisätään uuteen soittolistaan. Kappaleet luokitellaan lähdetyypin mukaan, ja sinulla on useita vaihtoehtoja:
 
 - **Kirjasto**: Kappaleet musiikkikirjastostasi.
-- **Tiedostot tässä sovelluksessa**: Äänitiedostot tallennettu sovelluksen Asiakirjat-hakemistoon.
+- **Tämän sovelluksen tiedostot**: Äänitiedostot tallennettu sovelluksen Asiakirjat-hakemistoon.
 - **Tiedostot tällä iPhone/iPad/Mac-laitteella**: Äänitiedostot, jotka sijaitsevat muissa kansioissa laitteessasi sovelluksen ulkopuolella.
 - **Yhteydet**: Verkkotiedostot tallennettu yhdistetyissä pilvipalveluissa.
 
-Oletuksena voit lisätä kappaleen soittolistaan vain kerran. Salliaksesi kaksoiskappaleet soittolistassa ota tämä ominaisuus käyttöön sovelluksen asetuksissa - Musiikkikirjasto - Soittolistat - Kaksoiskappaleet soittolistassa - Ota käyttöön.
+Oletuksena voit lisätä kappaleen soittolistaan vain kerran. Salliaksesi kaksoiskappaleet soittolistassa ota tämä ominaisuus käyttöön sovelluksen asetuksissa - Kirjasto - Soittolistat - Päällekkäiset kohteet soittolistassa - Ota käyttöön.
 
 ## Soittolistan tuominen
 
@@ -59,14 +59,14 @@ Sovellus jäsentää soittolistatiedoston, luo kappalelistan ja paikallistaa nä
 
 ## Soittolistan yksityiskohtanäyttö
 
-Kun avaat soittolistan, näkyviin tulee "Soittolistan yksityiskohtanäyttö". Tällä näytöllä löydät "..."-painikkeen oikeassa yläkulmassa soittolistan valinnoilla, ja kolme painiketta artwork-kuvan alla: "Haku", "Jatka toistoa", "Toista kaikki" ja "Sekoita kaikki". Lisäksi on "Offline-tila"-valintaruutu.
+Kun avaat soittolistan, näkyviin tulee "Soittolistan yksityiskohtanäyttö". Tällä näytöllä löydät "..."-painikkeen oikeassa yläkulmassa soittolistan valinnoilla, ja kolme painiketta artwork-kuvan alla: "Etsi", "Jatka toistoa", "Toista kaikki" ja "Sekoita kaikki". Lisäksi on "Offline-tila"-valintaruutu.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Soittolistan yksityiskohtanäyttö" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-detail-screen.webp" >}}
 {{< /cards >}}
 
 - **Jatka toistoa**: Palauta toistosijainti tälle soittolistalle.
-- **Haku**: Suorita haku nykyisessä soittolistassa.
+- **Etsi**: Suorita haku nykyisessä soittolistassa.
 - **Toista kaikki**: Lisää kaikki kappaleet nykyisestä soittolistasta soittojonoon.
 - **Sekoita kaikki**: Samankaltainen kuin "Toista kaikki", mutta sekoittaa kappaleet ennen lisäämistä äänisoittimen jonoon.
 - **Offline-tila**: Lataa kaikki kappaleet tästä soittolistasta paikallisiin tiedostoihin. Kaikki uudet soittolistaan lisätyt kohteet ladataan automaattisesti.
@@ -80,7 +80,7 @@ Voit käyttää soittolistan toimintoja napauttamalla "..."-painiketta soittolis
 - **Toista myöhemmin:** Lisää soittolistan kappaleet olemassa olevan soittojonon loppuun.
 - **Muokkaa kuvaa:** Muokkaa soittolistan artwork-kuvaa.
 - **Ota offline-tila käyttöön:** Ottaa offline-tilan käyttöön soittolistalle. Tässä skenaariossa sekä olemassa olevat että uudet kappaleet ladataan automaattisesti. Lue lisää offline-tilasta [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Vie kappalelista:** Voit viedä tämän soittolistan eri muodoissa kuten on kuvattu [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Vie luettelo:** Voit viedä tämän soittolistan eri muodoissa kuten on kuvattu [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Lisää arkistoon:** Voit arkistoida tämän soittolistan sisältäen m3u-tiedoston, albumikansikuvan ja kaikki kappaleet kuten on kuvattu [täällä](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
 - **Lisää kappaleita:** Lisää lisää kappaleita nykyiseen soittolistaan.
 - **Nimeä uudelleen:** Nimeä soittolista uudelleen.
@@ -94,23 +94,23 @@ Voit käyttää soittolistan toimintoja napauttamalla "..."-painiketta soittolis
 
 Voit käyttää soittolistan toimintoja napauttamalla "..."-painiketta oikeassa yläkulmassa. Käytettävissä olevat toiminnot ovat:
 
-- **Valita:** Aktivoi kappaleiden valintatilanteen, hyödyllinen useamman kappaleen poistamiseen soittolistasta tai järjestyksen muuttamiseen.
+- **Valitse:** Aktivoi kappaleiden valintatilanteen, hyödyllinen useamman kappaleen poistamiseen soittolistasta tai järjestyksen muuttamiseen.
 - **Toista seuraavaksi:** Lisää soittolistan kappaleet olemassa olevan soittojonon alkuun.
 - **Toista myöhemmin:** Lisää soittolistan kappaleet olemassa olevan soittojonon loppuun.
 - **Lisää kappaleita:** Lisää uusia kappaleita soittolistaan.
-- **Järjestä kappaleet uudelleen:** Muuta kappaleiden järjestystä soittolistassa manuaalisesti vetämällä ja pudottamalla.
+- **Muuta kappaleiden järjestystä:** Muuta kappaleiden järjestystä soittolistassa manuaalisesti vetämällä ja pudottamalla.
 - **Nimeä uudelleen:** Nimeä nykyinen soittolista uudelleen.
 - **Muokkaa kuvaa:** Muokkaa albumin kansikuvaa nykyiselle soittolistalle.
-- **Vie kappalelista:** Vie tämä soittolista eri muodoissa. Voit lukea lisää [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Vie luettelo:** Vie tämä soittolista eri muodoissa. Voit lukea lisää [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Lisää arkistoon:** Pakkaa nykyinen soittolista sisältäen kaikki kappaleet ja m3u-tiedoston. Voit lukea lisää [täällä](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Lajittele:** Muuta kappaleiden järjestystä soittolistassa. Lajitteluvaihtoehdot sisältävät "Kappaleen nimi", "Kappaleen numero", "Albumi", "Artisti", "Albumiartisti", "Genre", "Säveltäjä", "Arviointi", "Vuosi", "Lyönnit minuutissa", "Kesto", "Tiedostonimi", "Tiedoston muokkauspäivämäärä", "Tiedoston luomispäivämäärä" ja "Manuaalinen". "Manuaalinen" lajitteluvaihtoehto mahdollistaa kappaleiden manuaalisen uudelleenjärjestämisen vetämällä ja pudottamalla.
-- **Haku:** Hae tiettyä kappaletta nykyisessä soittolistassa.
+- **Lajittele:** Muuta kappaleiden järjestystä soittolistassa. Lajitteluvaihtoehdot sisältävät "Kappaleen nimi", "Kappaleen numero", "Albumi", "Esittäjä", "Albumiartisti", "Genre", "Säveltäjä", "Arviointi", "Vuosi", "Lyönnit minuutissa", "Kesto", "Tiedostonimi", "Tiedoston muokkauspäivämäärä", "Tiedoston luomispäivämäärä" ja "Manuaalinen". "Manuaalinen" lajitteluvaihtoehto mahdollistaa kappaleiden manuaalisen uudelleenjärjestämisen vetämällä ja pudottamalla.
+- **Etsi:** Hae tiettyä kappaletta nykyisessä soittolistassa.
 - **Ruudukko/Lista:** Muuta näytön asettelun esitystä.
 - **Poista soittolista:** Poista soittolista musiikkikirjastosta. Tärkeää: tämä toiminto ei poista kappaleita tallennustilastasi, eikä sitä voi kumota.
 
 ## Kappaleiden järjestyksen muuttaminen soittolistassa
 
-Muuttaaksesi kappaleiden järjestystä soittolistassa napauta "..."-painiketta oikeassa yläkulmassa ja valitse "Valita" siirtyäksesi valintatilanteen. Käytä järjestyssäätöä ja vedä-ja-pudota-eleitä kunkin kappaleen lähellä siirtääksesi niitä ylös tai alas. Napauttamalla järjestyssäätöä kappale siirtyy listan ylhäälle. Poistuaksesi valintatilanteesta ja soveltaaksesi muutokset napauta "Valmis".
+Muuttaaksesi kappaleiden järjestystä soittolistassa napauta "..."-painiketta oikeassa yläkulmassa ja valitse "Valitse" siirtyäksesi valintatilanteen. Käytä järjestyssäätöä ja vedä-ja-pudota-eleitä kunkin kappaleen lähellä siirtääksesi niitä ylös tai alas. Napauttamalla järjestyssäätöä kappale siirtyy listan ylhäälle. Poistuaksesi valintatilanteesta ja soveltaaksesi muutokset napauta "Valmis".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Kappaleiden järjestyksen muuttaminen soittolistassa" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-change-songs-order.webp" >}}
@@ -126,7 +126,7 @@ Avaa soittolista ja napauta "..."-painiketta oikeassa yläkulmassa, valitse sitt
 
 ## Useiden kappaleiden poistaminen soittolistasta
 
-Avaa soittolista, napauta "..."-painiketta oikeassa yläkulmassa ja valitse "Valita" siirtyäksesi valintatilanteen. Valitse poistettavat kappaleet ja napauta "Poista soittolistasta" -painiketta näytön alareunassa. Vahvista muutokset napauttamalla "Valmis".
+Avaa soittolista, napauta "..."-painiketta oikeassa yläkulmassa ja valitse "Valitse" siirtyäksesi valintatilanteen. Valitse poistettavat kappaleet ja napauta "Poista soittolistalta" -painiketta näytön alareunassa. Vahvista muutokset napauttamalla "Valmis".
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Valittatilanne soittolistan sisällä" image="/docs/guide/evermusic/evermusic-guide-playlists/img/playlists-selection-mode-in-playlist-details-screen.webp" >}}
@@ -142,16 +142,16 @@ Jokaisella kappaleella soittolistassa on toimintolista, johon pääset napauttam
 
 - **Toista seuraavaksi:** Lisää kappaleen soittojonon alkuun.
 - **Toista myöhemmin:** Lisää kappaleen soittojonon loppuun.
-- **Lisää soittolistaan:** Lisää kappaleen soittolistaan.
+- **Lisää soittolistalle:** Lisää kappaleen soittolistaan.
 - **Lisää suosikkeihin:** Merkitsee kappaleen suosikiksi nopeaa käyttöä varten.
-- **Ladata:** Tekee kappaleesta saatavilla offline-tilassa. Se ilmestyy siirtojonoon ja "Paikalliset tiedostot" -välilehdelle musiikkikirjaston "Ladattu musiikki" -osiossa.
-- **Muokata äänitunnisteita:** Avaa sisäänrakennetun tunnistemuokkaimen kappaleen metatietojen muuttamiseen.
+- **Lataa:** Tekee kappaleesta saatavilla offline-tilassa. Se ilmestyy siirtojonoon, "Paikalliset tiedostot" -välilehdelle ja kirjaston "Paikalliset tiedostot" -osioon.
+- **Muokkaa äänitunnisteita:** Avaa sisäänrakennetun tunnistemuokkaimen kappaleen metatietojen muuttamiseen.
 - **Avaa sovelluksessa:** Vie kappaleen ja avaa sen toisessa sovelluksessa.
 - **Näytä kansiossa:** Paljastaa kansion, johon äänitiedosto sijaitsee.
 - **Näytä Finderissä:** Macilta tuoduille tiedostoille tämä toiminto paljastaa kansion, johon äänitiedosto sijaitsee Mac-tietokoneellasi.
-- **Poista soittolistasta:** Poistaa kappaleen soittolistasta.
-- **Poista pilvipalvelusta:** Poistaa kappaleen soittolistasta ja siihen liittyvästä pilvipalvelusta. Huomaa, että tätä toimintoa ei voi kumota.
-- **Poista musiikkikirjastosta:** Poistaa kappaleen musiikkikirjastosta jättäen tiedoston tallennustilaan koskemattomana.
+- **Poista soittolistalta:** Poistaa kappaleen soittolistasta.
+- **Poista pilvitallennuksesta:** Poistaa kappaleen soittolistasta ja siihen liittyvästä pilvipalvelusta. Huomaa, että tätä toimintoa ei voi kumota.
+- **Poista kirjastosta:** Poistaa kappaleen musiikkikirjastosta jättäen tiedoston tallennustilaan koskemattomana.
 
 ## Esteettömyys
 

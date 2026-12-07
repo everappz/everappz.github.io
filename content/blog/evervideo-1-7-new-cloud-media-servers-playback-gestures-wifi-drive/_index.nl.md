@@ -73,7 +73,7 @@ Video kijken in volledig scherm moet moeiteloos voelen. Evervideo 1.7 introducee
 
 ### Dubbeltik — vooruit of achteruit springen
 
-Dubbeltik op de **rechterkant** van het scherm om **vooruit te springen** met een instelbaar aantal seconden. Dubbeltik op de **linkerkant** om **terug te springen**. Je kunt het interval (standaard: 10 seconden) wijzigen in **Instellingen → Afspelen → Sprong-interval gebaar** — kies alles van 5 seconden (voor fijn zoeken) tot 60 seconden (voor het overslaan van intro's).
+Dubbeltik op de **rechterkant** van het scherm om **vooruit te springen** met een instelbaar aantal seconden. Dubbeltik op de **linkerkant** om **terug te springen**. Je kunt het interval (standaard: 10 seconden) wijzigen in **Instellingen → Multimediaspeler → Personalisatie** onder **Vooruit springen** en **Achteruit springen** — kies alles van 5 seconden (voor fijn zoeken) tot 60 seconden (voor het overslaan van intro's).
 
 Dit is het gebaar dat YouTube- en Netflix-gebruikers meteen herkennen, en het is nu native in Evervideo voor elke video, op elke bron.
 
@@ -184,7 +184,7 @@ In volledig-scherm-video-afspeling: **dubbeltik op de rechterkant** om vooruit t
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik het sprong-interval van de dubbeltik wijzigen?" closed="true" %}}
-Ja. Ga naar **Instellingen → Afspelen → Sprong-interval gebaar** en kies een waarde tussen 5 en 60 seconden. De meeste gebruikers houden het op 10 of 15 seconden.
+Ja. Ga naar **Instellingen → Multimediaspeler → Personalisatie** en stel **Vooruit springen** en **Achteruit springen** in op een waarde tussen 5 en 60 seconden. De meeste gebruikers houden het op 10 of 15 seconden.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is Wi-Fi Drive in Evervideo?" closed="true" %}}

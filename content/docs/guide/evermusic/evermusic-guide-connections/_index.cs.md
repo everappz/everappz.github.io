@@ -132,7 +132,7 @@ Zde je průvodce krok za krokem, jak používat Wi-Fi Drive.
 ## Aktivace Wi-Fi Drive
 
 - Otevřete aplikaci a přejděte na záložku "Připojení".
-- Vyberte "Připojit přes Wi-Fi" pro přístup na hlavní obrazovku Wi-Fi Drive.
+- Vyberte "Připojit pomocí Wi-Fi" pro přístup na hlavní obrazovku Wi-Fi Drive.
 - Klepněte na "Spustit Wi-Fi Drive" pro aktivaci Wi-Fi Drive.
 
 ## Přístup k Wi-Fi Drive na počítači
@@ -167,20 +167,20 @@ Podrobné instrukce o použití sdílení souborů iTunes jsou dostupné [zde](/
 
 ## Připojení USB flash disku
 
-Pokud máte SD kartu, můžete ji připojit pomocí čtečky karet lightning. Aplikace aktuálně podporuje čtečky karet Apple Certified a iXpand Flash Drives. Pokud máte iXpand Flash Drive — vložte jej do lightning portu a otevřete aplikaci. Uvidíte zprávu "Připojeno externí zařízení" a informace o zařízení. Jednoduše klepněte na ikonu flash disku pro přístup do hudební složky a klepněte na libovolný zvukový soubor pro zahájení přehrávání. Máme podrobné instrukce o připojení USB flash disku k iPhone a poslechu hudby nebo správě souborů na něm, které jsou dostupné [zde](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
+Pokud máte SD kartu, můžete ji připojit pomocí čtečky karet lightning. Aplikace aktuálně podporuje čtečky karet Apple Certified a iXpand Flash Drives. Pokud máte iXpand Flash Drive — vložte jej do lightning portu a otevřete aplikaci. Uvidíte zprávu "Zařízení připojeno" a informace o zařízení. Jednoduše klepněte na ikonu flash disku pro přístup do hudební složky a klepněte na libovolný zvukový soubor pro zahájení přehrávání. Máme podrobné instrukce o připojení USB flash disku k iPhone a poslechu hudby nebo správě souborů na něm, které jsou dostupné [zde](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 
 ## Správce souborů
 
-Po připojení cloudové úložné služby klepněte na její ikonu pro zobrazení všech dostupných souborů a složek. Vestavěný správce souborů můžete použít pro práci s těmito soubory — stahování, přejmenování, přesun a další. Při zahájení stahování se soubor zobrazí ve frontě přenosů. Pro zobrazení fronty přenosů přejděte na záložku "Lokální soubory" a klepněte na točící se šipky v levém horním rohu. Všechny stažené soubory a složky jsou dostupné v sekci "Lokální soubory".
+Po připojení cloudové úložné služby klepněte na její ikonu pro zobrazení všech dostupných souborů a složek. Vestavěný správce souborů můžete použít pro práci s těmito soubory — stahování, přejmenování, přesun a další. Při zahájení stahování se soubor zobrazí ve frontě přenosů. Pro zobrazení fronty přenosů přejděte na záložku "Místní soubory" a klepněte na točící se šipky v levém horním rohu. Všechny stažené soubory a složky jsou dostupné v sekci "Místní soubory".
 
 ## Horní panel nástrojů
 
 Horní panel nástrojů, pohodlně umístěný pod navigační lištou, nabízí několik užitečných akcí pro snadný přístup. Tento panel nástrojů můžete zobrazit nebo skrýt jednoduchým gestem přejetí dolů. Zde jsou dostupné akce:
 
-- **Hledat**: Tato možnost umožňuje rychlé hledání v aktuálním adresáři, čímž usnadňuje vyhledání konkrétních souborů nebo složek.
+- **Vyhledat**: Tato možnost umožňuje rychlé hledání v aktuálním adresáři, čímž usnadňuje vyhledání konkrétních souborů nebo složek.
 - **Pokračovat v přehrávání**: Pokud je povoleno v nastavení aplikace, tato funkce obnoví frontu přehrávače zvuku a poslední pozici média pro aktuální složku. Je to praktický způsob, jak pokračovat tam, kde jste skončili ve své hudební knihovně.
 - **Přehrát vše**: Výběrem této akce aplikace prohledá aktuální složku a její podsložky a přidá všechny nalezené zvukové soubory do nové fronty přehrávače. To je užitečné, když chcete přehrát veškerou hudbu v určitém adresáři.
-- **Zamíchat vše**: Podobně jako "Přehrát vše", tato akce prohledá aktuální složku a její podsložky, ale soubory zamíchá před přidáním do fronty přehrávače zvuku. Je to skvělý způsob, jak si vychutnat hudbu v náhodném pořadí pro trochu rozmanitosti.
+- **Vše náhodně**: Podobně jako "Přehrát vše", tato akce prohledá aktuální složku a její podsložky, ale soubory zamíchá před přidáním do fronty přehrávače zvuku. Je to skvělý způsob, jak si vychutnat hudbu v náhodném pořadí pro trochu rozmanitosti.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Horní panel nástrojů uvnitř cloudové složky" image="/docs/guide/evermusic/evermusic-guide-connections/img/connect-top-toolbar.webp" >}}
@@ -193,9 +193,9 @@ Zde je přehled těchto akcí:
 
 - **Vybrat**: Aktivujte režim výběru souborů. Tento režim vám umožňuje vybrat jeden nebo více souborů ve složce, což usnadňuje provádění akcí na vybraných položkách.
 - **Nová složka**: Vytvořte novou složku v aktuální složce. Tato funkce umožňuje organizovat soubory a udržovat knihovnu dobře strukturovanou.
-- **Aktivovat offline režim**: Zapněte offline režim pro aktuální složku. Offline režim přesahuje pouhé stahování; aktivně sleduje složku pro změny. Pokud přidáte nové soubory do složky online, aplikace je automaticky stáhne do vašeho zařízení. To zajistí, že vaše lokální knihovna zůstane aktuální se změnami na serveru.
+- **Povolit offline režim**: Zapněte offline režim pro aktuální složku. Offline režim přesahuje pouhé stahování; aktivně sleduje složku pro změny. Pokud přidáte nové soubory do složky online, aplikace je automaticky stáhne do vašeho zařízení. To zajistí, že vaše lokální knihovna zůstane aktuální se změnami na serveru.
 - **Nahrát soubory**: Nahrajte soubory ze zařízení do online složky. Tato akce umožňuje přenášet soubory do cloudu nebo na server, čímž jsou dostupné odkudkoli.
-- **Hledat**: Hledejte konkrétní soubory v aktuální složce. To je zvláště užitečné pro rychlé vyhledání konkrétních položek ve velké sbírce.
+- **Vyhledat**: Hledejte konkrétní soubory v aktuální složce. To je zvláště užitečné pro rychlé vyhledání konkrétních položek ve velké sbírce.
 - **Seřadit**: Seřaďte soubory ve složce podle kritérií, jako je název, velikost nebo datum úpravy. Výchozí režim řazení obvykle odpovídá pořadí řazení na serveru, ale můžete ho změnit podle svých preferencí.
 - **Mřížka/Seznam**: Přepínejte mezi dvěma režimy zobrazení: tabulkovým zobrazením a zobrazením náhledů. Tabulkové zobrazení zobrazuje soubory jako seznam, zatímco zobrazení náhledů ukazuje vizuální reprezentace souborů, což usnadňuje identifikaci obsahu na první pohled.
 
@@ -225,7 +225,7 @@ Klepnutím na ni zobrazíte seznam dostupných akcí:
 - **Přidat do hudební knihovny**: Tato akce umožňuje začlenit soubor do hudební knihovny, čímž je snadno dostupný a přehledně organizovaný podle interpreta, alba, žánru nebo skladatele.
 - **Přidat do playlistu**: Touto akcí přidejte soubor do existujícího playlistu nebo vytvořte nový.
 - **Upravit audio tagy**: Výběrem této možnosti získáte přístup k vestavěnému editoru tagů Evermusic, který umožňuje upravovat zvukové tagy pro vybraný soubor. Soubor bude dočasně stažen do dočasného adresáře a poté nahrán do úložiště po potvrzení změn.
-- **Přidat do oblíbených**: Tato akce přidá soubor do seznamu oblíbených souborů pro rychlý a pohodlný přístup.
+- **Přidat k oblíbeným**: Tato akce přidá soubor do seznamu oblíbených souborů pro rychlý a pohodlný přístup.
 - **Stáhnout**: Zvolte tuto akci pro stažení souboru nebo složky do zařízení, čímž je zpřístupníte pro offline použití.
 - **Přejmenovat**: Tato možnost umožňuje přejmenovat soubor přímo ve vzdáleném úložišti, což umožňuje přizpůsobené pojmenování souborů.
 - **Přesunout**: Zvolte tuto akci pro přesunutí souboru do jiné složky v cloudovém úložišti, čímž pomáháte udržovat organizovanou strukturu souborů.
@@ -247,8 +247,8 @@ Pro každou složku v cloudovém úložišti máte k dispozici různé akce. Pro
 - **Přehrát později**: Přidejte obsah složky na konec fronty přehrávače.
 - **Přidat do hudební knihovny**: Tato akce bezproblémově začlení obsah složky do hudební knihovny, čímž je snadno dostupný a přehledně organizovaný podle interpreta, alba, žánru nebo skladatele.
 - **Přidat do playlistu**: Celou složku můžete zahrnout do playlistu. Máte také možnost vytvořit nový playlist a název složky bude automaticky přiřazen.
-- **Přidat do oblíbených**: Touto akcí přidejte složku do seznamu oblíbených souborů pro rychlý a pohodlný přístup.
-- **Aktivovat offline režim**: Aktivací offline režimu pro vybranou složku aplikace přesahuje pouhé stahování. Průběžně skenuje pro změny a pokud jsou do online složky přidány nové soubory, budou automaticky staženy do aplikace.
+- **Přidat k oblíbeným**: Touto akcí přidejte složku do seznamu oblíbených souborů pro rychlý a pohodlný přístup.
+- **Povolit offline režim**: Aktivací offline režimu pro vybranou složku aplikace přesahuje pouhé stahování. Průběžně skenuje pro změny a pokud jsou do online složky přidány nové soubory, budou automaticky staženy do aplikace.
 - **Stáhnout**: Stáhněte veškerý obsah složky do zařízení pro offline přístup.
 - **Přejmenovat**: Přejmenujte složku přímo ve vzdáleném úložišti.
 - **Přesunout**: Přesuňte složku na jiné místo v cloudovém úložišti.
@@ -257,7 +257,7 @@ Pro každou složku v cloudovém úložišti máte k dispozici různé akce. Pro
 ## Rychlý přístup
 
 Sekce Rychlý přístup se nachází v horní části obrazovky. Poskytuje rychlý přístup k oblíbeným a nedávno otevřeným souborům z připojených cloudových služeb.
-Kdykoli otevřete soubor nebo složku z cloudu, přidá se do seznamu "Naposledy otevřené". Pro vymazání tohoto seznamu otevřete "Nedávné", klepněte na tlačítko "Další akce" a zvolte "Smazat seznam". Můžete také označit hluboko vnořené složky jako Oblíbené pro rychlý přístup bez procházení adresářové struktury.
+Kdykoli otevřete soubor nebo složku z cloudu, přidá se do seznamu "Nedávné". Pro vymazání tohoto seznamu otevřete "Nedávné", klepněte na tlačítko "Další akce" a zvolte "Smazat seznam". Můžete také označit hluboko vnořené složky jako Oblíbené pro rychlý přístup bez procházení adresářové struktury.
 
 ## Další služby
 

@@ -16,7 +16,7 @@ Evertag es el mejor editor de etiquetas de música para usuarios de iPhone, iPad
 
 ## Más de 30 Formatos de Audio
 
-Evertag maneja sin problemas una amplia gama de formatos de audio populares, incluidos MP3, OGG, OGA, FLAC, MPC, WV, SPX, OPUS, TTA, M4A, M4R, M4B, M4P, MP4, 3G2, M4V, WMA, ASF, AIF, AIFF, AFC, AIFC, WAV, APE, MOD, MODULE, NTS, WOW, S3M, IT, XM.
+Evertag gestiona sin problemas una amplia gama de formatos de audio populares, incluidos MP3, OGG, OGA, FLAC, MPC, WV, SPX, OPUS, TTA, M4A, M4R, M4B, M4P, MP4, 3G2, M4V, WMA, ASF, AIF, AIFF, AFC, AIFC, WAV, APE, MOD, MODULE, NTS, WOW, S3M, IT, XM.
 
 ## Más de 120 Etiquetas
 
@@ -36,7 +36,7 @@ Evertag identifica las etiquetas de audio faltantes y rectifica automáticamente
 
 ## Integración en la Nube
 
-Si tu biblioteca musical reside en la nube, conecta Evertag sin problemas con los servicios compatibles: iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD (TeraCLOUD), HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru y Baidu Pan (百度网盘). También puedes conectar NAS personal, Apple Time Capsule o computadoras mediante SMB y WebDAV.
+Si tu biblioteca musical reside en la nube, conecta Evertag sin problemas con los servicios compatibles: iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, Yandex.Disk, pCloud, Synology Drive, MediaFire, WD My Cloud Home, InfiniCLOUD (TeraCLOUD), HiDrive, OpenDrive, MyDrive, Put.io, Cloud Mail.ru y Baidu Pan (百度网盘). También puedes conectar NAS personal, Apple Time Capsule o ordenadores mediante SMB y WebDAV.
 
 ## Gestión de Archivos
 
@@ -44,7 +44,7 @@ Evertag incluye un gestor de archivos integrado que admite todas las operaciones
 
 ## Transferencia Wi-Fi
 
-Transfiere archivos de audio a tu dispositivo sin esfuerzo usando un navegador web en tu computadora con la función Wi-Fi Drive, o usa iTunes File Sharing con un cable en iPhone y iPad.
+Transfiere archivos de audio a tu dispositivo sin esfuerzo usando un navegador web en tu ordenador con la función Wi-Fi Drive, o usa iTunes File Sharing con un cable en iPhone y iPad.
 
 ## Seguridad de Datos
 

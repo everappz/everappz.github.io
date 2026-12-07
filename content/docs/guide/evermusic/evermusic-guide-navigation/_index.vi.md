@@ -1,7 +1,7 @@
 ---
 title: "Điều hướng"
 date: 2020-01-01
-description: "Khám phá cách điều hướng Evermusic trên iPhone, iPad và Mac. Tìm hiểu về thanh tab, thanh bên trái, mini player, menu ngữ cảnh, thanh công cụ trên cùng, khả năng tiếp cận với VoiceOver, tiện ích màn hình khóa và màn hình chính (Now Playing, Favorites, Lyrics, Recently Played), cách thêm tiện ích Evermusic vào bảng điều khiển CarPlay, và cách sử dụng giao diện CarPlay chuyên dụng khi lái xe."
+description: "Khám phá cách điều hướng Evermusic trên iPhone, iPad và Mac. Tìm hiểu về thanh tab, thanh bên trái, mini player, menu ngữ cảnh, thanh công cụ trên cùng, khả năng tiếp cận với VoiceOver, tiện ích màn hình khóa và màn hình chính (Đang phát, Yêu thích, Lời bài hát, Đã phát gần đây), cách thêm tiện ích Evermusic vào bảng điều khiển CarPlay, và cách sử dụng giao diện CarPlay chuyên dụng khi lái xe."
 keywords: [
   "Evermusic", "điều hướng", "VoiceOver", "mini player",
   "thanh tab", "thanh bên trái", "trình phát audio mac", "menu ngữ cảnh",
@@ -18,7 +18,7 @@ readingTime: 6
 
 Evermusic cung cấp giao diện người dùng trực quan gần giống với ứng dụng Music gốc. Điểm khác biệt so với nhiều ứng dụng nhạc phổ biến là trình quản lý tệp tích hợp, cho phép người dùng chỉnh sửa tệp âm thanh và truyền chúng đến và từ bộ lưu trữ đám mây một cách liền mạch.
 
-Chức năng của Evermusic được chia thành hai thành phần riêng biệt: Thư viện nhạc, có thể truy cập qua tab «Thư viện nhạc» và «Danh sách phát», và phần Tệp, nằm trong tab «Kết nối» và «Tệp cục bộ».
+Chức năng của Evermusic được chia thành hai thành phần riêng biệt: Thư viện nhạc, có thể truy cập qua tab «Thư viện» và «Danh sách phát», và phần Tệp, nằm trong tab «Kết nối» và «Tệp cục bộ».
 
 ## Các phần
 
@@ -40,7 +40,7 @@ Phần tệp cục bộ được chia thành hai danh mục: Tệp trong ứng d
 
 **Cài đặt:** Thay đổi cài đặt ứng dụng, bao gồm các tùy chọn phổ biến như crossfade, đồng bộ thư viện nhạc, bộ nhớ cache trình phát, bộ nhớ cache bìa album, giao diện người dùng và bản địa hóa.
 
-**Truy cập nhanh:** Điều hướng liền mạch đến các bài hát và tệp yêu thích và gần đây đã phát. Đối với người dùng Mac và iPad, có một phần chuyên dụng, trong khi người dùng iPhone có thể tìm thấy chúng thuận tiện trong các phần «Tệp cục bộ», «Kết nối» và «Thư viện nhạc» ở đầu màn hình.
+**Truy cập nhanh:** Điều hướng liền mạch đến các bài hát và tệp yêu thích và gần đây đã phát. Đối với người dùng Mac và iPad, có một phần chuyên dụng, trong khi người dùng iPhone có thể tìm thấy chúng thuận tiện trong các phần «Tệp cục bộ», «Kết nối» và «Thư viện» ở đầu màn hình.
 
 ## Mini Player trên iPhone
 
@@ -72,12 +72,12 @@ Thanh công cụ trên cùng, nằm thuận tiện ngay bên dưới thanh đi�
 Bạn có thể dễ dàng hiển thị hoặc ẩn thanh công cụ này bằng cử chỉ vuốt xuống đơn giản. Dưới đây là danh sách các hành động.
 
 - **Tìm kiếm:** bắt đầu tìm kiếm trong ngữ cảnh hiện tại.
-- **Tiếp tục phát:** Evermusic cung cấp tính năng «Tiếp tục phát» liền mạch, được thiết kế để khôi phục trạng thái trình phát âm thanh cho thư mục, album, nghệ sĩ hoặc danh sách phát hiện tại từ vị trí đã lưu cuối cùng. Chức năng này khả dụng nếu được bật trong cài đặt ứng dụng.
+- **Tiếp tục phát lại:** Evermusic cung cấp tính năng «Tiếp tục phát lại» liền mạch, được thiết kế để khôi phục trạng thái trình phát âm thanh cho thư mục, album, nghệ sĩ hoặc danh sách phát hiện tại từ vị trí đã lưu cuối cùng. Chức năng này khả dụng nếu được bật trong cài đặt ứng dụng.
 - **Phát tất cả:** dễ dàng thêm tất cả bài hát từ trang hiện tại vào hàng đợi trình phát âm thanh, duy trì thứ tự sắp xếp hiện tại.
-- **Phát ngẫu nhiên:** thêm tất cả bài hát từ trang hiện tại vào hàng đợi trình phát âm thanh, trộn chúng trước khi thêm.
+- **Xáo trộn tất cả:** thêm tất cả bài hát từ trang hiện tại vào hàng đợi trình phát âm thanh, trộn chúng trước khi thêm.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Thanh công cụ trên cùng với Tìm kiếm, Phát tất cả và Phát ngẫu nhiên" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
+  {{< ls-card title="" subtitle="Thanh công cụ trên cùng với Tìm kiếm, Phát tất cả và Xáo trộn tất cả" image="/docs/guide/evermusic/evermusic-guide-navigation/img/navigation-top-toolbar.webp" >}}
 {{< /cards >}}
 
 ## Menu ngữ cảnh
@@ -117,10 +117,10 @@ Các thành phần khác hoạt động như mong đợi, sử dụng các mẫu
 
 Evermusic đi kèm với bốn tiện ích màn hình chính / màn hình khóa hiển thị các phần chính của ứng dụng trên mọi nền tảng Apple — không cần mở Evermusic để xem hoặc kiểm soát phát nhạc:
 
-- **Now Playing** — ảnh bìa bài hát hiện tại, tiêu đề, nghệ sĩ và điều khiển phát nhạc trực tiếp (phát/tạm dừng, tiếp theo, trước đó). Cập nhật theo thời gian thực khi hàng đợi tiến lên.
-- **Favorites** — các bài hát đã đánh dấu sao của bạn trong nháy mắt. Nhấn vào mục để mở thẳng trong trình phát.
-- **Lyrics** — lời bài hát đang phát (được nhúng hoặc LRC), cuộn từng dòng ở kích thước lớn hơn.
-- **Recently Played** — truy cập nhanh vào các bài hát bạn đã phát gần đây nhất, với tiếp tục một chạm.
+- **Đang phát** — ảnh bìa bài hát hiện tại, tiêu đề, nghệ sĩ và điều khiển phát nhạc trực tiếp (phát/tạm dừng, tiếp theo, trước đó). Cập nhật theo thời gian thực khi hàng đợi tiến lên.
+- **Yêu thích** — các bài hát đã đánh dấu sao của bạn trong nháy mắt. Nhấn vào mục để mở thẳng trong trình phát.
+- **Lời bài hát** — lời bài hát đang phát (được nhúng hoặc LRC), cuộn từng dòng ở kích thước lớn hơn.
+- **Đã phát gần đây** — truy cập nhanh vào các bài hát bạn đã phát gần đây nhất, với tiếp tục một chạm.
 
 Cả bốn tiện ích đều có sẵn ở các kích thước Small, Medium và Large để bạn có thể chọn bố cục phù hợp với màn hình của mình.
 
@@ -133,7 +133,7 @@ Cả bốn tiện ích đều có sẵn ở các kích thước Small, Medium v�
 1. Nhấn và giữ bất kỳ khu vực trống nào trên Màn hình chính cho đến khi các biểu tượng bắt đầu rung.
 2. Nhấn nút **+** (Chỉnh sửa) ở góc trên bên trái, sau đó nhấn **Thêm tiện ích**.
 3. Tìm kiếm **Evermusic** (hoặc **Evermusic Pro**) và nhấn vào đó.
-4. Vuốt trái/phải để chọn giữa Now Playing, Favorites, Lyrics hoặc Recently Played, sau đó chọn kích thước (Small / Medium / Large).
+4. Vuốt trái/phải để chọn giữa Đang phát, Yêu thích, Lời bài hát hoặc Đã phát gần đây, sau đó chọn kích thước (Small / Medium / Large).
 5. Nhấn **Thêm tiện ích**, đặt nó ở vị trí bạn muốn và nhấn **Xong**.
 
 ### Thêm tiện ích trên iPhone (Màn hình khóa)
@@ -149,7 +149,7 @@ iPad hỗ trợ cả tiện ích Today View và tiện ích Màn hình chính:
 1. Nhấn và giữ Màn hình chính cho đến khi các biểu tượng rung.
 2. Nhấn **+** ở góc trên → tìm kiếm **Evermusic** → chọn tiện ích và kích thước → **Thêm tiện ích**.
 
-Trên iPadOS 15+ bạn cũng có thể xếp nhiều tiện ích Evermusic theo chiều dọc để vuốt giữa Now Playing, Favorites và Recently Played trong cùng một vị trí.
+Trên iPadOS 15+ bạn cũng có thể xếp nhiều tiện ích Evermusic theo chiều dọc để vuốt giữa Đang phát, Yêu thích và Đã phát gần đây trong cùng một vị trí.
 
 ### Thêm tiện ích trên Mac
 
@@ -165,7 +165,7 @@ Bắt đầu từ **iOS 17**, CarPlay hỗ trợ các tiện ích màn hình kh�
 2. Kết nối iPhone với xe qua USB hoặc CarPlay không dây.
 3. Trên màn hình CarPlay, nhấn vào biểu tượng **Bảng điều khiển** (lưới bốn ô) ở góc dưới bên trái.
 4. Nhấn và giữ bất kỳ ô bảng điều khiển nào để vào chế độ chỉnh sửa, sau đó nhấn **+** trên ô bạn muốn thay đổi.
-5. Chọn **Evermusic** từ danh sách các tiện ích CarPlay có sẵn và chọn Now Playing, Favorites, Lyrics hoặc Recently Played.
+5. Chọn **Evermusic** từ danh sách các tiện ích CarPlay có sẵn và chọn Đang phát, Yêu thích, Lời bài hát hoặc Đã phát gần đây.
 6. Nhấn **Xong** — tiện ích vẫn được ghim vào bảng điều khiển cho mọi phiên CarPlay trong tương lai.
 
 Tiện ích CarPlay cập nhật trực tiếp khi nhạc của bạn thay đổi và thân thiện với ngón tay lớn để bạn không phải nhìn xuống màn hình xe trong khi lái.
@@ -182,26 +182,26 @@ Evermusic bao gồm giao diện **Apple CarPlay** đầy đủ tính năng (ch�
 
 Giao diện CarPlay phản ánh các phần được sử dụng nhiều nhất trong thư viện của bạn theo bố cục Apple đã điều chỉnh cho xe. Từ menu chính bạn có thể duyệt:
 
-- **Thư viện** — Bài hát, Album, Nghệ sĩ album, Nghệ sĩ, Thể loại, Nhạc sĩ, Gần đây đã phát, Yêu thích.
+- **Thư viện** — Bài hát, Album, Nghệ sĩ album, Nghệ sĩ, Thể loại, Nhà soạn nhạc, Gần đây đã phát, Yêu thích.
 - **Danh sách phát** — mỗi danh sách phát bạn tạo hoặc nhập (bao gồm danh sách phát đã đồng bộ ngoại tuyến).
 - **Tệp cục bộ** — các thư mục trong thư mục Documents của ứng dụng và Thư mục ngoại tuyến của bạn.
 - **Kết nối** — các tài khoản đám mây đã kết nối của bạn để bạn có thể chọn bài hát trực tiếp từ Google Drive, Dropbox, iCloud Drive, MEGA, Synology hoặc bất kỳ nguồn nào khác khi đậu xe.
 
-Mỗi bài hát phát qua công cụ âm thanh đầy đủ của Evermusic — bao gồm **bộ chỉnh âm 10 dải**, **crossfade**, **gapless**, **âm thanh không gian** và **kiểm soát tốc độ phát** — vì vậy nhạc bạn nghe trên xe nghe giống với điện thoại, không cần thiết lập thêm.
+Mỗi bài hát phát qua công cụ âm thanh đầy đủ của Evermusic — bao gồm **bộ chỉnh âm 10 dải**, **crossfade**, **phát liên tục không ngắt quãng**, **âm thanh không gian** và **kiểm soát tốc độ phát** — vì vậy nhạc bạn nghe trên xe nghe giống với điện thoại, không cần thiết lập thêm.
 
 ### Mẫu Now Playing
 
-Mẫu **Now Playing** tiêu chuẩn của CarPlay cung cấp các điều khiển thân thiện với vô lăng mà mỗi người lái xe mong đợi: ảnh bìa lớn, Phát / Tạm dừng, Trước / Tiếp theo, thanh kéo và hàng đợi **Up Next**. Bạn cũng có thể bật Thêm dấu trang và Thêm vào yêu thích cho bộ hành động màn hình khóa / CarPlay trong **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Điều khiển phát nhạc trên Màn hình khóa** để bạn có thể đánh dấu sao bài hát mà không cần rời mắt khỏi đường.
+Mẫu **Now Playing** tiêu chuẩn của CarPlay cung cấp các điều khiển thân thiện với vô lăng mà mỗi người lái xe mong đợi: ảnh bìa lớn, Phát / Tạm dừng, Trước / Tiếp theo, thanh kéo và hàng đợi **Up Next**. Bạn cũng có thể bật Thêm dấu trang và Thêm vào yêu thích cho bộ hành động màn hình khóa / CarPlay trong **Cài đặt → Trình phát âm thanh → Cá nhân hóa → Điều khiển phát lại trên màn hình khóa** để bạn có thể đánh dấu sao bài hát mà không cần rời mắt khỏi đường.
 
 ### Mẹo lái xe an toàn
 
 CarPlay được thiết kế để giữ sự chú ý của bạn trên đường — và Evermusic theo đúng những nguyên tắc đó. Sử dụng những thói quen này để lái xe an toàn:
 
 - **Tạo danh sách phát ở nhà trước.** Duyệt hàng chục album khi đang lái xe gây mất tập trung. Tạo một vài danh sách phát «lái xe» trước và bật **Chế độ ngoại tuyến** cho từng danh sách để chúng phát ngay cả khi không có tín hiệu di động trong đường hầm và khu vực nông thôn.
-- **Bật «Tạm dừng phát khi kết nối»** trong **Cài đặt → CarPlay → Tạm dừng phát khi kết nối**. Điều này dừng Evermusic ngay khi CarPlay kết nối để bạn không bị đột ngột bùng âm lượng lớn từ mức tai nghe.
+- **Giữ «Tiếp tục khi thiết bị kết nối» ở trạng thái tắt** trong **Cài đặt → Trình phát âm thanh → Chung** (mặc định tùy chọn này tắt). Khi đó Evermusic sẽ không tự động tiếp tục phát ngay khi CarPlay kết nối, để bạn không bị đột ngột bùng âm lượng lớn từ mức tai nghe.
 - **Sử dụng điều khiển giọng nói.** Nhấn nút **lệnh thoại** trên vô lăng hoặc nói *«Này Siri, phát danh sách phát Drive của tôi trong Evermusic»* — hỗ trợ Siri Intents có nghĩa là bạn có thể bắt đầu phát nhạc, bỏ qua bài hát và điều chỉnh âm lượng mà không cần chạm vào màn hình.
-- **Ghim tiện ích Now Playing vào bảng điều khiển CarPlay** (xem phần trên) để bạn không phải mở ứng dụng đầy đủ để tạm dừng hoặc bỏ qua — hầu hết các hành động chỉ cần một chạm từ bảng điều khiển.
-- **Giảm tốc độ trình đọc siêu dữ liệu**. Nếu bạn đang dùng dữ liệu di động với thư viện lớn, đặt **Cài đặt → Thư viện nhạc → Đọc siêu dữ liệu** thành **Bài hát hiện tại** để ứng dụng không kéo hàng nghìn yêu cầu đám mây ở nền khi lái xe.
+- **Ghim tiện ích Đang phát vào bảng điều khiển CarPlay** (xem phần trên) để bạn không phải mở ứng dụng đầy đủ để tạm dừng hoặc bỏ qua — hầu hết các hành động chỉ cần một chạm từ bảng điều khiển.
+- **Giảm tốc độ trình đọc siêu dữ liệu**. Nếu bạn đang dùng dữ liệu di động với thư viện lớn, đặt **Cài đặt → Thư viện → Quét siêu dữ liệu → Chế độ đọc** thành **Bài hát hiện tại** để ứng dụng không kéo hàng nghìn yêu cầu đám mây ở nền khi lái xe.
 - **Tắt hình ảnh trong CarPlay** khi thư viện của bạn rất lớn. **Cài đặt → CarPlay → Hiển thị hình ảnh → Tắt** giữ danh sách nhanh nhẹn trên thiết bị đầu cuối chậm hơn và giảm sự lộn xộn thị giác.
 - **Đừng đọc tiện ích Lyrics khi lái xe.** Nó an toàn khi đèn đỏ hoặc khi có hành khách, nhưng nếu không, hãy tập trung vào đường và lắng nghe.
 

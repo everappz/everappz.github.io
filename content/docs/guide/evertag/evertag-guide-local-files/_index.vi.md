@@ -39,7 +39,7 @@ Truyền tệp không dây như được mô tả [tại đây](/docs/howto/how-
 
 ## Hàng đợi truyền
 
-Ở góc trên bên trái của thanh điều hướng, bạn sẽ thấy nút «Truyền». Nhấn vào để truy cập hàng đợi truyền, nơi bạn có thể theo dõi và quản lý tất cả các lượt tải xuống và tải lên. Ngoài ra, bạn có thể điều chỉnh tốc độ hàng đợi truyền và loại mạng trong cài đặt ứng dụng.
+Khi đang truyền tệp, bạn sẽ thấy nút «Chuyển tệp» trên thanh điều hướng (bạn cũng có thể vào **Cài đặt → Trình quản lý tệp → Tác vụ chuyển tệp**). Nhấn vào để truy cập hàng đợi truyền, nơi bạn có thể theo dõi và quản lý tất cả các lượt tải xuống và tải lên. Ngoài ra, bạn có thể điều chỉnh tốc độ hàng đợi truyền và loại mạng trong cài đặt ứng dụng.
 
 ## Thanh công cụ trên cùng
 
@@ -51,7 +51,7 @@ Bạn có thể hiển thị hoặc ẩn thanh công cụ trên cùng bằng cá
 
 ## Thư mục đặc biệt
 
-Trong màn hình «Tệp cục bộ», bạn sẽ tìm thấy một số thư mục đặc biệt.
+Trong tab «Tệp», bạn sẽ tìm thấy một số thư mục đặc biệt.
 
 ## Tải xuống
 
@@ -63,7 +63,7 @@ Tất cả các tệp được tải xuống từ dịch vụ lưu trữ đám m
 
 ## Hai phần riêng biệt
 
-Màn hình «Tệp cục bộ» được tổ chức thành hai phần riêng biệt.
+Các tệp cục bộ trong tab «Tệp» được tổ chức thành hai phần riêng biệt.
 
 ## Tệp trong ứng dụng này
 
@@ -71,7 +71,7 @@ Hiển thị các tệp và thư mục được lưu trữ trong thư mục Tài
 
 ## Tệp trên iPhone/iPad/Mac này
 
-Hiển thị các tệp nằm trên thiết bị của bạn nhưng trong các ứng dụng khác. Bạn có thể nhập chúng vào ứng dụng này bằng bộ chọn tệp hệ thống. Để kích hoạt bộ chọn, chọn «Mở tệp...» để chọn tệp hoặc «Mở thư mục...» để chọn thư mục. Hướng dẫn chi tiết về cách nhập nhạc cục bộ trên iPhone hoặc Mac có sẵn [tại đây](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Bạn cũng có thể kết nối một thư mục nằm trên thiết bị và có quyền truy cập nhanh vào nội dung thư mục. Sử dụng mục menu «Kết nối thư mục» và chọn một thư mục trên thiết bị. Nhấn «Hoàn tất», và ứng dụng sẽ tạo liên kết đến thư mục đó với quyền đọc/ghi, cho phép bạn quản lý tệp trực tiếp từ ứng dụng này. Để ngắt kết nối thư mục trên thiết bị, nhấn nút «Thêm hành động» và chọn «Ngắt kết nối».
+Hiển thị các tệp nằm trên thiết bị của bạn nhưng trong các ứng dụng khác. Bạn có thể nhập chúng vào ứng dụng này bằng bộ chọn tệp hệ thống. Để kích hoạt bộ chọn, chọn «Mở các tệp...» để chọn tệp hoặc «Mở các thư mục...» để chọn thư mục. Hướng dẫn chi tiết về cách nhập nhạc cục bộ trên iPhone hoặc Mac có sẵn [tại đây](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Bạn cũng có thể kết nối một thư mục nằm trên thiết bị và có quyền truy cập nhanh vào nội dung thư mục. Sử dụng mục menu «Kết nối một thư mục» và chọn một thư mục trên thiết bị. Nhấn «Xong», và ứng dụng sẽ tạo liên kết đến thư mục đó với quyền đọc/ghi, cho phép bạn quản lý tệp trực tiếp từ ứng dụng này. Để ngắt kết nối thư mục trên thiết bị, nhấn nút «Thêm hành động» và chọn «Ngắt kết nối thư mục».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Import Files From My Device" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -111,7 +111,7 @@ Nếu cần chỉnh sửa nhiều tệp, hãy kích hoạt chế độ chọn b�
 
 Đối với mỗi tệp hoặc thư mục trong ứng dụng, có thể truy cập một số hành động bằng cách nhấn nút Thêm «...». Nếu không thấy tất cả hành động, hãy cuộn xuống:
 
-- **Thêm vào yêu thích:** Đánh dấu các tệp hoặc thư mục đã chọn là yêu thích.  
+- **Thêm vào danh sách yêu thích:** Đánh dấu các tệp hoặc thư mục đã chọn là yêu thích.  
 - **Chỉnh sửa thẻ âm thanh:** Mở trình chỉnh sửa thẻ tích hợp để thay đổi thẻ âm thanh cho tệp đã chọn.  
 - **Đổi tên:** Sửa đổi tên của tệp hoặc thư mục đã chọn.  
 - **Di chuyển:** Di chuyển tệp hoặc thư mục đã chọn đến vị trí khác trên thiết bị.  

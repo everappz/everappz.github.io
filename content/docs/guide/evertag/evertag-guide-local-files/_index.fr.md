@@ -39,7 +39,7 @@ Transférez des fichiers sans fil comme décrit [ici](/docs/howto/how-to-transfe
 
 ## File de transfert
 
-Dans le coin supérieur gauche de la barre de navigation, vous trouverez un bouton «Transferts». Appuyez dessus pour accéder à la file de transfert, où vous pouvez surveiller et gérer tous vos téléchargements et téléversements. De plus, vous avez la flexibilité d'ajuster la vitesse de la file de transfert et le type de réseau dans les paramètres de l'application.
+Pendant les transferts, vous trouverez un bouton «Transferts de fichiers» dans la barre de navigation (vous pouvez aussi aller dans **Paramètres → Gestionnaire de fichiers → Tâches de transfert de fichiers**). Appuyez dessus pour accéder à la file de transfert, où vous pouvez surveiller et gérer tous vos téléchargements et téléversements. De plus, vous avez la flexibilité d'ajuster la vitesse de la file de transfert et le type de réseau dans les paramètres de l'application.
 
 ## Barre d'outils supérieure
 
@@ -51,7 +51,7 @@ Vous pouvez afficher ou masquer la barre d'outils supérieure à l'aide d'un ges
 
 ## Dossiers spéciaux
 
-Dans l'écran «Fichiers locaux», vous rencontrerez plusieurs dossiers spéciaux.
+Dans l'onglet «Fichiers», vous rencontrerez plusieurs dossiers spéciaux.
 
 ## Téléchargements
 
@@ -63,7 +63,7 @@ Placez des fichiers dans ce dossier et ils se synchroniseront sur tous vos appar
 
 ## Deux sections distinctes
 
-L'écran «Fichiers locaux» est organisé en deux sections distinctes.
+Les fichiers locaux de l'onglet «Fichiers» sont organisés en deux sections distinctes.
 
 ## Fichiers dans cette application
 
@@ -71,7 +71,7 @@ Affiche les fichiers et dossiers stockés dans le répertoire Documents de l'app
 
 ## Fichiers sur cet iPhone/iPad/Mac
 
-Affiche les fichiers situés sur votre appareil mais dans différentes applications. Vous pouvez les importer dans cette application à l'aide du sélecteur de fichiers système. Pour activer le sélecteur, choisissez «Ouvrir des fichiers...» pour sélectionner des fichiers ou «Ouvrir des dossiers...» pour sélectionner des dossiers. Des instructions détaillées sur la façon d'importer de la musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide au contenu du dossier. Utilisez l'élément de menu «Connecter un dossier» et choisissez un dossier situé sur votre appareil. Appuyez sur «Terminer» et l'application créera un lien vers ce dossier avec un accès en lecture/écriture, vous permettant de gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton «Plus d'actions» et choisissez «Déconnecter».
+Affiche les fichiers situés sur votre appareil mais dans différentes applications. Vous pouvez les importer dans cette application à l'aide du sélecteur de fichiers système. Pour activer le sélecteur, choisissez «Ouvrir les fichiers...» pour sélectionner des fichiers ou «Ouvrir les dossiers...» pour sélectionner des dossiers. Des instructions détaillées sur la façon d'importer de la musique locale stockée sur votre iPhone ou Mac sont disponibles [ici](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac). Vous pouvez également connecter un dossier situé sur votre appareil et avoir un accès rapide au contenu du dossier. Utilisez l'élément de menu «Connecter un dossier» et choisissez un dossier situé sur votre appareil. Appuyez sur «OK» et l'application créera un lien vers ce dossier avec un accès en lecture/écriture, vous permettant de gérer les fichiers directement depuis cette application. Pour déconnecter un dossier situé sur votre appareil, appuyez sur le bouton «Plus d'actions» et choisissez «Déconnecter le dossier».
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Importer des fichiers depuis mon appareil dans Evertag" image="/docs/guide/evertag/img/open-files.webp" >}}
@@ -102,7 +102,7 @@ Si vous devez modifier plusieurs fichiers, activez le mode de sélection en appu
 
 - **Modifier les balises audio :** Modifiez les tags audio pour tous les fichiers sélectionnés simultanément (édition par lot).
 - **Copier :** Créez une copie du fichier ou dossier sélectionné.
-- **Téléverser :** Téléversez le fichier ou dossier sélectionné vers un stockage distant.
+- **Envoyer :** Envoyez le fichier ou dossier sélectionné vers un stockage distant.
 - **Déplacer :** Déplacez le fichier ou dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Renommer :** Modifiez le nom du fichier ou dossier sélectionné.
 - **Supprimer :** Supprimez le fichier ou dossier sélectionné de l'appareil. Veuillez noter que cette action est irréversible.
@@ -116,7 +116,7 @@ Pour chaque fichier ou dossier dans l'application, plusieurs actions sont dispon
 - **Renommer :** Modifiez le nom du fichier ou dossier sélectionné.
 - **Déplacer :** Déplacez le fichier ou dossier sélectionné vers un autre emplacement sur l'appareil.
 - **Copier :** Créez une copie du fichier ou dossier sélectionné.
-- **Téléverser :** Téléversez le fichier ou dossier sélectionné vers un stockage distant.
+- **Envoyer :** Envoyez le fichier ou dossier sélectionné vers un stockage distant.
 - **Afficher dans le Finder :** Pour les fichiers importés depuis votre Mac, cette action révèle le répertoire dans le Finder contenant le fichier.
 - **Ouvrir dans :** Exportez le fichier vers une autre application.
 - **Supprimer :** Supprimez le fichier ou dossier de l'appareil. **Veuillez noter que cette action est irréversible** et vous ne pouvez pas restaurer les fichiers supprimés.

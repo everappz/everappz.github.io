@@ -71,15 +71,15 @@ Cela fait plus de 120 formats au total, ce qui couvre à peu près tout ce que c
 
 ## Trois moteurs audio, dont le moteur BASS
 
-Vous pouvez choisir le moteur de lecture dans Paramètres, puis Lecteur audio, puis Codec audio :
+Vous pouvez choisir le moteur de lecture dans Paramètres, puis Lecteur audio, puis Général, puis Moteur de lecture :
 
-- **System Codec + FFmpeg** — compatibilité et stabilité maximales.
-- **FFmpeg** — force le chemin FFmpeg, ce qui débloque la correction de la hauteur et une fréquence d'échantillonnage de sortie personnalisée.
-- **Moteur BASS™** — le cœur de lecture professionnel ajouté dans [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Il débloque les effets audio en temps réel, le processeur DSP, le visualiseur musical, la lecture tracker et MOD, et un rééchantillonnage de haute qualité. Il ajoute aussi un contrôle indépendant de la hauteur (±60 semitones) et un contrôle du tempo (0.1× à 4×).
+- **Standard** — compatibilité et stabilité maximales.
+- **Universel** — force le chemin FFmpeg, ce qui débloque la correction de la hauteur et une fréquence d'échantillonnage de sortie personnalisée.
+- **Effets sonores** — le cœur de lecture professionnel BASS™ ajouté dans [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Il débloque les effets audio en temps réel, le processeur DSP, le visualiseur musical, la lecture tracker et MOD, et un rééchantillonnage de haute qualité. Il ajoute aussi un contrôle indépendant de la hauteur (±60 semitones) et un contrôle du tempo (0.1× à 4×).
 
 ## Égaliseur 10 bandes, amplification des basses et préampli
 
-Flacbox comprend un égaliseur graphique 10 bandes avec des presets à la manière de l'iPod, comme Acoustique, Amplificateur de basses, Rock, Pop, Jazz, Classique et Dance. Il y a un préamplificateur pour rehausser les morceaux trop discrets sans saturation, et vous pouvez enregistrer vos propres presets. Réglez-le pour des écouteurs intra-auriculaires, un HomePod ou un autoradio. Pour une présentation complète, consultez le [guide de l'égaliseur](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Flacbox comprend un égaliseur graphique 10 bandes avec des presets à la manière de l'iPod, comme Acoustic, Bass Booster, Rock, Pop, Jazz, Classical et Dance. Il y a un préamplificateur pour rehausser les morceaux trop discrets sans saturation, et vous pouvez enregistrer vos propres presets. Réglez-le pour des écouteurs intra-auriculaires, un HomePod ou un autoradio. Pour une présentation complète, consultez le [guide de l'égaliseur](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Égaliseur du lecteur audio Flacbox" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
@@ -89,13 +89,13 @@ Flacbox comprend un égaliseur graphique 10 bandes avec des presets à la maniè
 
 Lorsque le moteur BASS est activé, vous obtenez onze effets en temps réel que vous pouvez cumuler et ajuster pendant la lecture. Rien n'est réencodé, et désactiver un effet ramène le son original immédiatement :
 
-- **Réverbération** — d'une petite pièce à une cathédrale.
+- **Reverb** (réverbération) — d'une petite pièce à une cathédrale.
 - **Delay et écho multi-tap** — d'un slapback serré à une longue traîne d'ambiance.
 - **Crossfeed** — mélange les canaux stéréo pour que le casque sonne davantage comme de vraies enceintes sur les mixages fortement pannés.
-- **Compresseur** — égalise les parties fortes et faibles, ce qui est idéal pour la voiture ou la salle de sport.
-- **Chorus, Flanger, Phaser, Auto-Wah, Distorsion et rotation stéréo** — des effets de modulation créatifs et de caractère.
+- **Compressor** (compresseur) — égalise les parties fortes et faibles, ce qui est idéal pour la voiture ou la salle de sport.
+- **Chorus, Flanger, Phaser, Auto-Wah, Distortion et Stereo Rotation** — des effets de modulation créatifs et de caractère.
 
-Flacbox propose aussi un nivellement automatique du volume basé sur la norme de sonie EBU R128 de qualité broadcast. Les albums et les playlists en lecture aléatoire sont diffusés à un niveau constant, pour que vous n'ayez pas toujours à toucher au volume. Il est livré avec les presets Léger, Standard, Fort et Nuit.
+Flacbox propose aussi un nivellement automatique du volume basé sur la norme de sonie EBU R128 de qualité broadcast. Les albums et les playlists en lecture aléatoire sont diffusés à un niveau constant, pour que vous n'ayez pas toujours à toucher au volume. Il est livré avec les presets Light, Standard, Strong et Night.
 
 ## Créez votre propre processeur DSP
 

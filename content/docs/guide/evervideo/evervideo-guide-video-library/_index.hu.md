@@ -16,7 +16,7 @@ readingTime: 8
 ---
 
 
-A **Médiakönyvtár** az Evervideo szíve. Minden elérhető videó- és zenefájlt összegyűjt — a csatlakoztatott felhőszolgáltatásokból, NAS-megosztásokból, letöltött fájlokból, a **Fotók könyvtárából** és a **Zene könyvtárából** — egyetlen, kereshető központba. Album, Műfaj, Lejátszási lista, Legutóbbiak, Kedvencek, Összes videó és Lejátszatlan videók szerint böngészhet, és az Evervideo automatikusan nyomon követi a **megtekintési előrehaladást**, így bármelyik filmet pontosan ott folytathatja, ahol abbahagyta.
+A **Könyvtár** az Evervideo szíve. Minden elérhető videó- és zenefájlt összegyűjt — a csatlakoztatott felhőszolgáltatásokból, NAS-megosztásokból, letöltött fájlokból, a **Fotókönyvtárból** és a **Zene könyvtárából** — egyetlen, kereshető központba. Album, Műfaj, Lejátszási lista, Legutóbbiak, Kedvencek, Összes videó és Lejátszatlan videók szerint böngészhet, és az Evervideo automatikusan nyomon követi a **megtekintési előrehaladást**, így bármelyik filmet pontosan ott folytathatja, ahol abbahagyta.
 
 Kétféleképpen adhat médiát a könyvtárhoz: **manuális hozzáadással** (pontosan kiválasztja, mi kerüljön bele) vagy **automatikus szinkronizálással** (az Evervideo megjelölt felhőmappákat keres, és automatikusan hozzáadja az új fájlokat, ahogy megjelennek).
 
@@ -26,13 +26,13 @@ Kétféleképpen adhat médiát a könyvtárhoz: **manuális hozzáadással** (p
 
 ## Manuális hozzáadás
 
-Videók és zene manuális hozzáadásához koppintson a bal felső sarokban lévő **Média hozzáadása** ikonra, és válasszon mappákat vagy fájlokat egy csatlakoztatott felhőtárhelyről, NAS-megosztásból, médiaszerverről, vagy az eszközén lévő fájlokból. Amikor fájlokat ad hozzá a könyvtárhoz, csak **hivatkozások** jönnek létre hozzájuk — a tényleges tartalom az eredeti helyen marad, hogy értékes lemezterületet takarítson meg. Ha médiát offline elérhetővé szeretne tenni, használja a **Letöltés** műveletet az opciók menüjéből, vagy engedélyezze az **Offline módot** a mappáknál, albumoknál, műfajoknál vagy lejátszási listáknál.
+Videók és zene manuális hozzáadásához koppintson a bal felső sarokban lévő **Multimédiás fájlok hozzáadása** ikonra, és válasszon mappákat vagy fájlokat egy csatlakoztatott felhőtárhelyről, NAS-megosztásból, médiaszerverről, vagy az eszközén lévő fájlokból. Amikor fájlokat ad hozzá a könyvtárhoz, csak **hivatkozások** jönnek létre hozzájuk — a tényleges tartalom az eredeti helyen marad, hogy értékes lemezterületet takarítson meg. Ha médiát offline elérhetővé szeretne tenni, használja a **Letöltés** műveletet az opciók menüjéből, vagy engedélyezze az **Offline módot** a mappáknál, albumoknál, műfajoknál vagy lejátszási listáknál.
 
 Mac-en fájlokat húzhat és ejthet a könyvtárablakba is.
 
 ## Lejátszás folytatása
 
-Állítsa vissza a lejátszó állapotát az utolsó mentett pozícióból, ha a **Lejátszó állapotának mentése** engedélyezve van a Beállítások → Lejátszó → Általános részben. Ha engedélyezve van, egy **Lejátszás folytatása** gomb jelenik meg minden mappa, album, műfaj és lejátszási lista képernyő tetején — koppintson rá, hogy pontosan ott ugorjon, ahol utoljára abbahagyta.
+Állítsa vissza a lejátszási sort az utolsó mentett pozícióból, ha a **Lejátszási sor mentése** engedélyezve van a Beállítások → Multimédiás lejátszó → Általános részben. Ha engedélyezve van, egy **Lejátszás folytatása** gomb jelenik meg minden mappa, album, műfaj és lejátszási lista képernyő tetején — koppintson rá, hogy pontosan ott ugorjon, ahol utoljára abbahagyta.
 
 Az Evervideo fájlonként is nyomon követi a lejátszás előrehaladását, így még ha nem is használta a Lejátszás folytatása funkciót, a lista minden videóján kis előrehaladás sáv jelzi, mennyit nézett már meg belőle. Ez különösen megkönnyíti a hosszú TV-sorozatok, előadássorozatok és tutoriálgyűjtemények kezelését.
 
@@ -40,7 +40,7 @@ Az Evervideo fájlonként is nyomon követi a lejátszás előrehaladását, íg
 
 A könyvtárban lévő összes videó átgondoltan forrástípus szerint van csoportosítva. A **Egyéb műveletek** gombra koppintva és a **Szűrő** kiválasztásával szűrheti a videókat hely szerint a jobb felső sarokban.
 
-### Online videók
+### Online fájlok
 
 Ez a szakasz a csatlakoztatott felhőtárhelyekről, NAS-megosztásokból és médiaszerverekről (Plex / Jellyfin / Emby / Subsonic / Navidrome) származó videókat mutatja. Az itt lévő videók igény szerint streamelnek; semmi nem foglalja a helyi tárhelyet, amíg kifejezetten le nem tölti azokat, vagy nem engedélyezi az offline módot a tartalmazó mappánál.
 
@@ -52,7 +52,7 @@ Itt megtalálja az offline lejátszáshoz elérhető videókat a helyi fájlokb�
 
 Ebbe a kategóriába tartoznak az alkalmazásba az eszközéről importált videók, amelyeket a **Fájlok megnyitása…** rendszerpárbeszéden keresztül adott hozzá. Az eredeti fájlok az eredeti helyükön maradnak; az Evervideo csak hivatkozást tart fenn rájuk.
 
-### Fotók könyvtár
+### Fotókönyvtár
 
 Az Evervideo böngészheti és lejátszhatja az iOS Fotók könyvtárban tárolt összes videót — minden kamerafelvételt, képernyőfelvételt, letöltött klipet és AirDrop-pal kapott videófájlt. A könyvtár kényelmes csoportokra van osztva:
 
@@ -65,9 +65,9 @@ Az Evervideo böngészheti és lejátszhatja az iOS Fotók könyvtárban tárolt
 
 Ez azt jelenti, hogy nem kell semmit kimásolni a Fotókból, hogy az Evervideoban feliratokkal, Kép a képben funkcióval, egyenlítővel vagy Chromecasttal nézze meg.
 
-### iOS Zene könyvtár
+### iTunes könyvtár
 
-Az Evervideo a Zene alkalmazás könyvtárából is olvas videókat (bármit, amit iTunes-ból vásárolt, saját DVD-kről rippelt, vagy az Apple Music offline letöltésein keresztül adott hozzá, ahol alkalmazható). Album, Műfaj és Lejátszási listák szerint böngészhet — másolás vagy transzkódolás nélkül.
+Az Evervideo a Zene alkalmazás könyvtárából is olvas videókat (bármit, amit iTunes-ból vásárolt, saját DVD-kről rippelt, vagy az Apple Music offline letöltésein keresztül adott hozzá, ahol alkalmazható). Böngészhet a Minden hangfájl, Összes videó, Rövid / Közepes / Hosszú videók, Filmek, TV-műsorok, Videópodcastok, Zenei videók, Oktató videók, Otthoni videók, Albumok, Műfajok és Lejátszási listák szerint — másolás vagy transzkódolás nélkül.
 
 ## Kategóriák
 
@@ -85,11 +85,11 @@ Ezek a kategóriák segítenek a videók metaadatok szerinti rendezésében. Ami
 - **Legutóbbiak** — nemrég lejátszott videók.
 - **Kedvencek** — kedvencként megjelölt videók.
 
-Ha nem látja az összes videót, győződjön meg arról, hogy az alkalmazás minden fájlt megvizsgált. A vizsgálat előrehaladását a Beállítások → Médiakönyvtár → Metaadatok olvasása → Feldolgozott fájlok száma részen ellenőrizheti.
+Ha nem látja az összes videót, győződjön meg arról, hogy az alkalmazás minden fájlt megvizsgált. A vizsgálat előrehaladását a Beállítások → Könyvtár → Metaadatok vizsgálata → A könyvtárban feldolgozott fájlok részen ellenőrizheti.
 
 ## Legutóbbiak
 
-Ez a szakasz az összes nemrég lejátszott videót megjeleníti az utolsó lejátszási pozíciójukkal, így egyetlen koppintással bármelyiket folytathatja. Megváltoztathatja, hogy hány bejegyzést tartson a lista a Beállítások → Médiakönyvtár → Legutóbbiak → Lista méretének módosítása részben, és exportálhatja a listát M3U / CSV / TXT formátumban a megtekintési előzmények biztonsági mentéséhez.
+Ez a szakasz az összes nemrég lejátszott videót megjeleníti az utolsó lejátszási pozíciójukkal, így egyetlen koppintással bármelyiket folytathatja. Megváltoztathatja, hogy hány bejegyzést tartson a lista a Beállítások → Könyvtár → Legutóbbiak → A lista elemeinek száma részben, és exportálhatja a listát M3U / CSV / TXT formátumban a megtekintési előzmények biztonsági mentéséhez.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo legutóbbiak — nemrég megtekintett videók" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -125,29 +125,28 @@ A könyvtárban lévő minden videónak van egy további műveletek menüje, ame
 
 ### Egyéni videókhoz
 
-- **Következőként lejátszik** — a videót a lejátszó sor elejéhez adja.
-- **Később lejátszik** — a videót a lejátszó sor végéhez adja.
-- **Lejátszási listához adás** — a videót egy lejátszási listához adja.
-- **Kedvencekhez adás** — a videót kedvencként jelöli.
+- **Következő lejátszása** — a videót a lejátszó sor elejéhez adja.
+- **Lejátszás később** — a videót a lejátszó sor végéhez adja.
+- **Hozzáadás a lejátszási listához** — a videót egy lejátszási listához adja.
+- **Hozzáadás a kedvencekhez** — a videót kedvencként jelöli.
 - **Letöltés** — a videót helyi fájlokba menti offline lejátszáshoz.
-- **Cédulák szerkesztése** — megnyitja a beépített cédulaszerkesztőt a hiányzó metaadatok javításához.
 - **Megjelenítés mappában** — megmutatja a mappát, ahol a videófájl tárolódik.
 - **Megjelenítés Finderben** — Mac-ről importált fájlok esetén megmutatja a mappát a macOS Finderben.
-- **Megnyitás alkalmazásban** — exportálja a videófájlt egy másik alkalmazásba.
-- **Törlés felhőszolgáltatásból** — eltávolítja a fájlt a médiakönyvtárból és a felhőtárhelyről. **Ez a művelet visszafordíthatatlan.**
-- **Törlés médiakönyvtárból** — törli a videót a könyvtárból, de a fájl a tárhelyen marad. Ha az automatikus szinkronizálás engedélyezve van, és a fájl megtalálható a távoli tárhelyen, szinkronizálás után újra megjelenik.
+- **Megnyitás itt:** — exportálja a videófájlt egy másik alkalmazásba.
+- **Törlés a felhőtárhelyről** — eltávolítja a fájlt a médiakönyvtárból és a felhőtárhelyről. **Ez a művelet visszafordíthatatlan.**
+- **Törlés a könyvtárból** — törli a videót a könyvtárból, de a fájl a tárhelyen marad. Ha az automatikus szinkronizálás engedélyezve van, és a fájl megtalálható a távoli tárhelyen, szinkronizálás után újra megjelenik.
 
 ### Gyűjteményekhez (albumok, műfajok, lejátszási listák)
 
 - **Összes lejátszása** — a lejátszó sort a kiválasztott gyűjtemény videóival váltja fel.
-- **Következőként lejátszik** — a videókat a lejátszó sor elejéhez adja.
-- **Később lejátszik** — a sor végéhez adja azokat.
-- **Lejátszási listához adás** — hozzáadja őket egy lejátszási listához, új létrehozásának lehetőségével.
+- **Következő lejátszása** — a videókat a lejátszó sor elejéhez adja.
+- **Lejátszás később** — a sor végéhez adja azokat.
+- **Hozzáadás a lejátszási listához** — hozzáadja őket egy lejátszási listához, új létrehozásának lehetőségével.
 - **Offline mód engedélyezése** — letölti a gyűjtemény videóit helyi fájlokba. A szerveren hozzáadott új elemek automatikusan letöltődnek.
 - **Kép szerkesztése** — módosítja a gyűjtemény borítóképét.
-- **Archívumhoz adás** — az egész gyűjteményt egyetlen ZIP-be csomagolja (Prémium).
-- **Dalok listájának exportálása** — exportálja a gyűjteményt M3U, CSV vagy TXT formátumba.
-- **Törlés médiakönyvtárból** — eltávolítja a gyűjteményt a könyvtárból, de nem törli a forrásfájlokat.
+- **Hozzáadás az archívumhoz** — az egész gyűjteményt egyetlen ZIP-be csomagolja (Prémium).
+- **Lista exportálása** — exportálja a gyűjteményt M3U, CSV vagy TXT formátumba.
+- **Törlés a könyvtárból** — eltávolítja a gyűjteményt a könyvtárból, de nem törli a forrásfájlokat.
 
 ## Kijelölési mód
 
@@ -157,6 +156,6 @@ A kijelölési módot a jobb felső sarokban lévő **Egyéb műveletek** gombba
 
 Koppintson az Egyéb műveletek → Beállítások elemre a médiakönyvtár preferenciáinak beállításához — beleértve a metaadat-olvasási sebességet, online és offline szinkronizációs mappákat, könyvtárnézet stílusát, albumborítók minőségét és keresését, lejátszási lista ismétlési viselkedését, legutóbbiak lista méretét és a kedvencek egyidejű szerkesztését. Lásd a [Beállítások útmutatót](/docs/guide/evervideo/evervideo-guide-settings/) a teljes leírásért.
 
-## Médiakönyvtár törlése
+## Könyvtár törlése
 
-A Beállítások → Médiakönyvtár → Könyvtár törlése részben törölheti a médiakönyvtár adatbázisát. A tárhelyen lévő videófájljai érintetlenek maradnak.
+A Beállítások → Könyvtár → Könyvtár törlése részben törölheti a médiakönyvtár adatbázisát. A tárhelyen lévő videófájljai érintetlenek maradnak.

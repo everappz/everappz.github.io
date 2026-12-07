@@ -60,7 +60,7 @@ Tunggu sementara fail dimuat turun ke cache, dan skrin edit muncul.
 
 ## Edit Tag  
 
-Pada skrin 'Editor Tag', ubah suai medan metadata seperti Tajuk, Artis, Album, Tahun, Komen, Nombor Trek, Genre.   
+Pada skrin 'Editor tag audio', ubah suai medan metadata seperti Tajuk, Artis, Album, Tahun, Komen, Nombor Trek, Genre.   
 
 Setelah selesai mengedit, ketik butang 'Simpan' untuk menyimpan perubahan anda.
 
@@ -100,7 +100,7 @@ Anda boleh mengedit tag audio untuk fail yang disimpan **terus pada peranti anda
 {{< ls-card title="" subtitle="Kandungan Folder Luaran" image="/docs/howto/how-to-edit-id3-tags-on-iphone/connected_external_folder.webp" >}}
 {{< /cards >}}
 
-- Sama seperti fail awan, ketik butang **"Tindakan Lagi"** di sebelah fail audio dan pilih **"Edit Tag Audio".**
+- Sama seperti fail awan, ketik butang **"Lebih banyak tindakan"** di sebelah fail audio dan pilih **"Edit Tag Audio".**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tindakan Lagi - Fail Tempatan" image="/docs/howto/how-to-edit-id3-tags-on-iphone/more_actions_local_file.webp" >}}
@@ -117,7 +117,7 @@ Anda boleh mengedit tag audio untuk fail yang disimpan **terus pada peranti anda
 Untuk menukar kulit album:
 
 1. Ketik **ikon Kamera** dalam karusel karya seni.  
-2. Pilih lokasi imej: Fail Tempatan, Awan, Muat Turun, atau Pustaka Foto.  
+2. Pilih lokasi imej: Fail Tempatan, Awan, Muat turun, atau Pustaka Foto.  
 3. Pilih imej untuk digunakan sebagai kulit.
 
 {{< cards cols="1">}}
@@ -139,7 +139,7 @@ Aplikasi menggunakan pangkalan data MusicBrainz — salah satu pangkalan data ta
 
 ### Cari Karya Seni Album
 
-Gunakan metadata untuk mencari karya seni album yang betul di web. Setelah dijumpai, simpan imej ke **Foto** anda menggunakan menu konteks sistem. Kemudian, kembali ke editor tag, ketik ikon Kamera, pergi ke **Pustaka Foto**, dan pilih imej yang disimpan. Aplikasi akan menetapkannya sebagai kulit untuk fail audio anda. Anda boleh melaraskan cara imej kulit diskalakan dalam tetapan aplikasi.
+Gunakan metadata untuk mencari karya seni album yang betul di web. Setelah dijumpai, simpan imej ke **Foto** anda menggunakan menu konteks sistem. Kemudian, kembali ke editor tag, ketik ikon Kamera, pergi ke **Perpustakaan Foto**, dan pilih imej yang disimpan. Aplikasi akan menetapkannya sebagai kulit untuk fail audio anda. Anda boleh melaraskan cara imej kulit diskalakan dalam tetapan aplikasi.
 
 ### Normalisasi Pengekodan
 
@@ -151,7 +151,7 @@ Kosongkan semua medan metadata untuk fail. Berguna apabila bermula dari awal. Ke
 
 ## Tetapan Editor Tag
 
-Navigasi ke **Tetapan → Editor Tag** untuk menyesuaikan tingkah laku.
+Navigasi ke **Tetapan → Editor tag audio** untuk menyesuaikan tingkah laku.
 
 ### Penskalaan Kulit Album
 

@@ -28,11 +28,11 @@ Dù bạn đang sử dụng iPhone, iPad hay chế độ cửa sổ nhỏ gọn 
 
 - **Gần đây** — Evervideo mở ở đây theo mặc định. Danh sách mọi video bạn đã xem gần đây, với hình thu nhỏ và tiến độ xem theo từng tệp, để bạn có thể tiếp tục bất kỳ video nào chỉ với một chạm.
 - **Yêu thích** — mọi video và thư mục bạn đã đánh dấu là yêu thích, với Thêm hành động nhanh cho mỗi mục.
-- **Thư viện phương tiện** — thư viện phương tiện của bạn, được nhóm theo Album, Thể loại, Danh sách phát, Gần đây và Yêu thích. Bạn cũng có thể duyệt video từ thư viện Photos (Tất cả video, Ngắn, Trung bình, Dài, Ghi màn hình và Ảnh Album của bạn) và thư viện Music (Album, Thể loại, Danh sách phát).
+- **Thư viện** — thư viện phương tiện của bạn, được nhóm theo Album, Thể loại, Danh sách phát, Gần đây và Yêu thích. Bạn cũng có thể duyệt video từ thư viện Photos (Tất cả video, Ngắn, Trung bình, Dài, Ghi màn hình và Ảnh Album của bạn) và thư viện Music (Album, Thể loại, Danh sách phát).
 - **Danh sách phát** — quản lý mọi danh sách phát video ở một nơi: tạo, đổi tên, chỉnh sửa ảnh bìa, sắp xếp lại, bật chế độ ngoại tuyến, nhập tệp M3U / M3U8 / CUE và xuất sang M3U / CSV / TXT.
 - **Tệp** — trình quản lý tệp tất cả trong một. Tab Tệp kết hợp những gì hầu hết ứng dụng chia thành «Kết nối» và «Tệp cục bộ»: lưu trữ đám mây (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk và nhiều hơn nữa), chia sẻ NAS qua SMB / WebDAV / FTP / SFTP / NFS / DLNA, máy chủ phương tiện tự lưu trữ (Plex, Jellyfin, Emby, Subsonic, Navidrome), luồng RTSP camera IP, lưu trữ đối tượng tương thích S3, thư mục Documents, tệp trên iPhone / iPad / Mac này, hàng đợi truyền và phần Thiết bị có sẵn. Biểu tượng Truyền tải với mũi tên quay ở góc trên bên trái cung cấp quyền truy cập tức thì vào các lượt tải xuống và tải lên đang hoạt động.
-- **Cài đặt** — thay đổi cài đặt ứng dụng: trình phát phương tiện (Picture-in-Picture, bộ giải mã phần cứng, bộ chỉnh video, tỷ lệ video, xoay), âm thanh (bộ chỉnh, tần số lấy mẫu, kênh, bộ đệm IO), phụ đề (track chính / phụ, phông chữ, tệp bên ngoài), thư viện phương tiện, trình quản lý tệp, widget màn hình chính, cá nhân hóa, ngôn ngữ, mã PIN và sao lưu & khôi phục.
-- **Truy cập nhanh** — nằm ở đầu màn hình Tệp và Thư viện phương tiện để truy cập nhanh vào mục gần đây và yêu thích trong từng ngữ cảnh.
+- **Cài đặt** — thay đổi cài đặt ứng dụng: trình phát đa phương tiện (bộ chỉnh video, tỷ lệ video, xoay, chế độ hiển thị), âm thanh (bộ chỉnh, tần số lấy mẫu, kênh, bộ đệm IO), phụ đề (rãnh phụ đề, tệp phụ đề, kích thước phông chữ), thư viện phương tiện, trình quản lý tệp, widget màn hình chính, cá nhân hóa, ngôn ngữ, mã PIN và sao lưu & khôi phục.
+- **Truy cập nhanh** — nằm ở đầu màn hình Tệp và Thư viện để truy cập nhanh vào mục gần đây và yêu thích trong từng ngữ cảnh.
 
 ## Trình phát phương tiện nhỏ gọn
 
@@ -42,15 +42,15 @@ Evervideo có một trình phát phương tiện nhỏ gọn độc đáo luôn 
 
 Trên macOS, trình phát nhỏ gọn cũng có thể được tách rời thành cửa sổ mini-player nổi riêng biệt, luôn hiển thị trên tất cả các ứng dụng khác bạn đang sử dụng — hoàn hảo cho hướng dẫn, bài giảng hoặc xem phim ở góc màn hình trong khi làm việc.
 
-## Picture-in-Picture (PiP)
+## Hình trong hình (PiP)
 
-Trên iPhone và iPad, Evervideo hỗ trợ đầy đủ Picture-in-Picture (PiP): khi bạn chuyển sang ứng dụng khác, video tiếp tục phát trong cửa sổ nổi có thể di chuyển. Nhấn biểu tượng PiP trên trình phát toàn màn hình để vào chế độ PiP thủ công; kéo cửa sổ nổi đến bất kỳ góc nào; chụm để thay đổi kích thước; nhấn một lần để hiển thị các điều khiển phát / dừng / bỏ qua cơ bản; nhấn nút mở rộng nhỏ để quay lại Evervideo đầy đủ.
+Trên iPhone và iPad, Evervideo hỗ trợ đầy đủ Hình trong hình (PiP): khi bạn chuyển sang ứng dụng khác, video tiếp tục phát trong cửa sổ nổi có thể di chuyển. Nhấn biểu tượng PiP trên trình phát toàn màn hình để vào chế độ PiP thủ công; kéo cửa sổ nổi đến bất kỳ góc nào; chụm để thay đổi kích thước; nhấn một lần để hiển thị các điều khiển phát / dừng / bỏ qua cơ bản; nhấn nút mở rộng nhỏ để quay lại Evervideo đầy đủ.
 
 PiP hoạt động với mọi định dạng video Evervideo phát, bao gồm các tệp phát trực tuyến từ đám mây và luồng RTSP, và tiếp tục chạy khi điện thoại bị khóa.
 
 ## Thêm hành động
 
-Hầu hết mọi mục nội dung trên màn hình đều có nút Thêm hành động (biểu tượng «⋯» ba chấm). Nhấn vào đó để mở menu nhạy cảm với ngữ cảnh với mọi hành động có sẵn cho mục đó — phát tiếp theo, phát sau, thêm vào danh sách phát, thêm vào yêu thích, chỉnh sửa thẻ, tải xuống, chia sẻ, đổi tên, di chuyển, v.v. Danh sách dài cuộn dọc để bạn có thể truy cập các hành động ít dùng mà không làm rối giao diện chính.
+Hầu hết mọi mục nội dung trên màn hình đều có nút Thêm hành động (biểu tượng «⋯» ba chấm). Nhấn vào đó để mở menu nhạy cảm với ngữ cảnh với mọi hành động có sẵn cho mục đó — phát tiếp theo, phát sau, thêm vào danh sách phát, thêm vào yêu thích, tải xuống, chia sẻ, đổi tên, di chuyển, v.v. Danh sách dài cuộn dọc để bạn có thể truy cập các hành động ít dùng mà không làm rối giao diện chính.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Thêm hành động trong Yêu thích Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -61,9 +61,9 @@ Hầu hết mọi mục nội dung trên màn hình đều có nút Thêm hành 
 Thanh công cụ trên cùng, nằm ngay bên dưới thanh điều hướng, cung cấp quyền truy cập nhanh vào các hành động phổ biến nhất theo từng màn hình. Bạn có thể hiển thị hoặc ẩn nó bằng cử chỉ vuốt xuống đơn giản.
 
 - **Tìm kiếm** — bắt đầu tìm kiếm trong màn hình hiện tại (thư mục, danh sách phát, album, thể loại, thư viện hoặc hàng đợi).
-- **Tiếp tục phát** — Evervideo có thể khôi phục trạng thái trình phát và vị trí cuối cùng cho thư mục, album, thể loại hoặc danh sách phát hiện tại. Tùy chọn này xuất hiện khi **Lưu trạng thái âm thanh / trình phát phương tiện** được bật trong cài đặt.
+- **Tiếp tục phát lại** — Evervideo có thể khôi phục trạng thái trình phát và vị trí cuối cùng cho thư mục, album, thể loại hoặc danh sách phát hiện tại. Tùy chọn này xuất hiện khi **Lưu hàng đợi phát lại** được bật trong cài đặt.
 - **Phát tất cả** — thêm mọi video từ trang hiện tại vào hàng đợi trình phát, giữ nguyên thứ tự sắp xếp hiện tại.
-- **Phát ngẫu nhiên** — thêm mọi video từ trang hiện tại vào hàng đợi trình phát theo thứ tự ngẫu nhiên. Tuyệt vời để khám phá lại một album video đã lâu không xem.
+- **Xáo trộn tất cả** — thêm mọi video từ trang hiện tại vào hàng đợi trình phát theo thứ tự ngẫu nhiên. Tuyệt vời để khám phá lại một album video đã lâu không xem.
 
 ## Menu ngữ cảnh
 
@@ -83,7 +83,7 @@ Evervideo hỗ trợ widget trên iPhone, iPad và Mac để bạn có thể xem
 
 Đầu tiên, bật widget trong ứng dụng:
 
-1. Mở **Cài đặt → Widget → Bật widget** (cập nhật widget sử dụng một lượng nhỏ năng lượng, vì vậy nút chuyển đổi bị tắt theo mặc định).
+1. Mở **Cài đặt → Tiện ích → Bật tiện ích** (cập nhật widget sử dụng một lượng nhỏ năng lượng, vì vậy nút chuyển đổi bị tắt theo mặc định).
 
 Sau đó thêm widget trên thiết bị của bạn:
 
@@ -101,7 +101,7 @@ Widget hiển thị tiêu đề video hiện tại, hình thu nhỏ và các đi
 
 ## Khả năng tiếp cận
 
-Evervideo hoàn toàn có thể tiếp cận với **VoiceOver**: mọi thành phần đều có nhãn mô tả và gợi ý khả năng tiếp cận hợp lý. Khi VoiceOver hoạt động, ứng dụng tự động chuyển sang **Chế độ văn bản** — các yếu tố trang trí nhiều hình ảnh bị ẩn và chỉ hiển thị các điều khiển có ý nghĩa, cải thiện tốc độ điều hướng và sự rõ ràng cho người dùng đọc màn hình. Bạn cũng có thể bật Chế độ văn bản thủ công trong **Cài đặt → Khả năng tiếp cận → Chế độ văn bản**.
+Evervideo hoàn toàn có thể tiếp cận với **VoiceOver**: mọi thành phần đều có nhãn mô tả và gợi ý khả năng tiếp cận hợp lý. Khi VoiceOver hoạt động, ứng dụng tự động chuyển sang **Chế độ văn bản** — các yếu tố trang trí nhiều hình ảnh bị ẩn và chỉ hiển thị các điều khiển có ý nghĩa, cải thiện tốc độ điều hướng và sự rõ ràng cho người dùng đọc màn hình. Bạn cũng có thể bật Chế độ văn bản thủ công trong **Cài đặt → Trợ năng → Chế độ văn bản**.
 
 ### Điều chỉnh thanh trượt với VoiceOver
 
@@ -111,7 +111,7 @@ Evervideo hoàn toàn có thể tiếp cận với **VoiceOver**: mọi thành p
 ### Điều chỉnh vị trí track trong danh sách phát với VoiceOver
 
 1. Mở danh sách phát và nhấn nút **Thêm**.
-2. Chọn **Sắp xếp lại bài hát**. Danh sách chuyển sang chế độ chỉnh sửa.
+2. Chọn **Thay đổi thứ tự của các tệp**. Danh sách chuyển sang chế độ chỉnh sửa.
 3. Nhấn biểu tượng chỉ báo sắp xếp lại gần tiêu đề track để đặt tiêu điểm cho nó.
 4. **Nhấp đúp** vào chỉ báo sắp xếp lại. Ở lần nhấp thứ hai, không nhả ngón tay — giữ cho đến khi bạn nghe thấy âm thanh báo hiệu ô sẵn sàng di chuyển.
 5. Bây giờ bạn có thể di chuyển ô đến vị trí mới.

@@ -166,7 +166,7 @@ The app parses the playlist file, locates each referenced track on your storage,
 {{% /ls-details %}}
 
 {{% ls-details title="How do I export a playlist to M3U, CSV, or TXT?" closed="true" %}}
-**Open the playlist, tap the "..." menu, and choose "Export Songs List" — you can save the result as M3U, M3U8, CSV, or TXT.**<br><br>
+**Open the playlist, tap the "..." menu, and choose "Export List" — you can save the result as M3U, M3U8, CSV, or TXT.**<br><br>
 
 The same action is also available for albums, artists, genres, the Recents list, and the Favorites list. Use M3U for re-importing into other players, CSV for spreadsheets, and TXT for a simple, human-readable copy.<br><br>
 
@@ -184,7 +184,7 @@ Each connection uses the **official SDK or open protocol** of the service, with 
 {{% /ls-details %}}
 
 {{% ls-details title="How do I connect a NAS to Evermusic over SMB?" closed="true" %}}
-**To connect a NAS over SMB, tap "Connect a cloud service" → SMB, enter `smb://<ip-address>/<shared-folder>`, your login and password, then tap Done.**<br><br>
+**To connect a NAS over SMB, tap "Connect a cloud storage" → SMB, enter `smb://<ip-address>/<shared-folder>`, your login and password, then tap Done.**<br><br>
 
 Both your iPhone / iPad / Mac and the NAS must be on the same local network. The same flow works for Synology, QNAP, WD My Cloud Home, Buffalo, Apple Time Capsule, and any other device that exposes an SMB share — including Windows and macOS file sharing.<br><br>
 
@@ -192,7 +192,7 @@ Both your iPhone / iPad / Mac and the NAS must be on the same local network. The
 {{% /ls-details %}}
 
 {{% ls-details title="How do I connect a WebDAV server to Evermusic?" closed="true" %}}
-**To connect a WebDAV server, tap "Connect a cloud service" → WebDAV, enter the URL in the form `http://server` or `https://server`, your login and password, then tap Done.**<br><br>
+**To connect a WebDAV server, tap "Connect a cloud storage" → WebDAV, enter the URL in the form `http://server` or `https://server`, your login and password, then tap Done.**<br><br>
 
 This works with Synology WebDAV Server, QNAP, Nextcloud, ownCloud, and most other WebDAV implementations. Use HTTPS when your server has a valid certificate to keep traffic encrypted.<br><br>
 
@@ -202,10 +202,10 @@ This works with Synology WebDAV Server, QNAP, Nextcloud, ownCloud, and most othe
 {{% ls-details title="Does Evermusic support Plex, Jellyfin, Emby, Subsonic, and Navidrome?" closed="true" %}}
 **Yes — Evermusic connects natively to Plex Media Server, Jellyfin, Emby, Subsonic, and Navidrome**, so you can stream your self-hosted music library directly from any of them without exposing the underlying file share.<br><br>
 
-- **Plex Media Server** — tap **Connect a cloud service → Plex**, sign in with your Plex account, and pick a server. Plex servers on the same local network are also auto-discovered in the **Available Devices** section.<br>
-- **Jellyfin** (open-source) — tap **Connect a cloud service → Jellyfin**, enter your server URL (something like `http://server-ip:8096`) and credentials.<br>
-- **Emby** (commercial) — tap **Connect a cloud service → Emby** and enter the server URL and login.<br>
-- **Subsonic and Subsonic-compatible servers** — tap **Connect a cloud service → Subsonic**, enter the server URL and credentials. The same API path works with **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)**, and **Ampache**.<br><br>
+- **Plex Media Server** — tap **Connect a cloud storage → Plex**, sign in with your Plex account, and pick a server. Plex servers on the same local network are also auto-discovered in the **Available Devices** section.<br>
+- **Jellyfin** (open-source) — tap **Connect a cloud storage → Jellyfin**, enter your server URL (something like `http://server-ip:8096`) and credentials.<br>
+- **Emby** (commercial) — tap **Connect a cloud storage → Emby** and enter the server URL and login.<br>
+- **Subsonic and Subsonic-compatible servers** — tap **Connect a cloud storage → Subsonic**, enter the server URL and credentials. The same API path works with **Navidrome**, **Airsonic**, **Funkwhale**, **Gonic**, **Logitech Media Server (LMS)**, and **Ampache**.<br><br>
 
 Once connected, each server appears alongside your cloud accounts in the Connections screen. You can browse by Artists, Albums, Genres, and Playlists; download tracks for offline playback; queue them in the audio player; and pull them into Evermusic's global Music Library so they show up in your Artists / Albums / Genres / Composers views — all without leaving the app.
 {{% /ls-details %}}
@@ -213,7 +213,7 @@ Once connected, each server appears alongside your cloud accounts in the Connect
 {{% ls-details title="How do I transfer music to Evermusic from my computer?" closed="true" %}}
 **You can transfer music to Evermusic over SMB, WebDAV, FTP / SFTP, DLNA, Wi-Fi Drive, or via iTunes / Finder File Sharing — any method that exposes the files to your device works.**<br><br>
 
-To connect a computer using **SMB** protocol, tap **Connect a cloud service → SMB**. Enter the computer’s IP address and the shared folder name in the URL field using the format `smb://computer-ip-address/shared-folder-name`, enter your login and password, then tap **Done**. If the connection is successful, the share will appear in the **Cloud Services** section of the Connections screen.<br><br>
+To connect a computer using **SMB** protocol, tap **Connect a cloud storage → SMB**. Enter the computer’s IP address and the shared folder name in the URL field using the format `smb://computer-ip-address/shared-folder-name`, enter your login and password, then tap **Done**. If the connection is successful, the share will appear in the **Cloud Storage** section of the Connections screen.<br><br>
 
 [Full tutorial: transfer your files from the computer to iPhone using SMB protocol](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
@@ -259,12 +259,12 @@ mpeg, aifc, 3gp, avi, aif, latm, 3gpp, m4a, loas, cdda, aac, m4p, m4b, ac3, pls,
 **Open the audio player screen, tap the equalizer icon, turn the equalizer on, and either pick a preset or move the sliders to build your own.**<br><br>
 
 - Open the **Audio Player** screen by tapping the now-playing bar.<br>
-- Tap the **Equalizer** icon on the bottom toolbar.<br>
+- Tap the **Audio Equalizer** icon on the bottom toolbar.<br>
 - Toggle the switch in the top right corner of the equalizer screen to activate it.<br>
 - Select one of the available presets — **Rock, Pop, Dance, Disco, Classical, Jazz, Hip-Hop**, and more — or drag the band sliders to build your own preset.<br>
 - Tap **Save** to store a custom preset under any name you like.<br><br>
 
-Evermusic supports a 10-band equalizer with adjustable gain per band and a master volume control. If you experience compatibility issues with the equalizer and crossfade together on iOS 17.0–17.6, switch the audio processor to **CoreAudio** in **Settings → Audio Player → General**. The equalizer is also available on **CarPlay** and during **AirPlay / Chromecast** playback (with the limitations of those output paths).<br><br>
+Evermusic supports a 10-band equalizer with adjustable gain per band and a master volume control. On iPhone and iPad with iOS 17.0–17.6, the equalizer and crossfade cannot be used at the same time because of a known iOS issue: turning one on turns the other off. The equalizer itself works with both playback engines (**Settings → Audio Player → General → Playback Engine**). The equalizer is also available on **CarPlay** and during **AirPlay / Chromecast** playback (with the limitations of those output paths).<br><br>
 
 [Full tutorial: how to use the audio equalizer on iPhone, iPad, Mac with Evermusic and Flacbox](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox)
 {{% /ls-details %}}
@@ -272,13 +272,13 @@ Evermusic supports a 10-band equalizer with adjustable gain per band and a maste
 {{% ls-details title="Does Evermusic support gapless playback?" closed="true" %}}
 **Yes — Evermusic supports true gapless playback**, ideal for classical music, live recordings, DJ mixes, and concept albums.<br><br>
 
-Enable it in **Settings → Audio Player → Gapless Playback**. If you run into issues, switch the audio processor to **CoreAudio** in **Settings → Audio Player → General**, since gapless behaves differently between AVFoundation and CoreAudio backends. Note that gapless cannot be used together with crossfade — pick whichever fits the album you are listening to.
+Enable it in **Settings → Audio Player → Gapless Playback**. Gapless playback works only with the **Sound FX** playback engine (**Settings → Audio Player → General**); when you turn gapless on, the app switches to Sound FX automatically. Note that gapless cannot be used together with crossfade — pick whichever fits the album you are listening to.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evermusic support crossfade playback?" closed="true" %}}
 **Yes — Evermusic supports crossfade playback** so the next track starts blending in before the current one ends.<br><br>
 
-Open **Settings → Audio Player → Crossfade Playback** and choose how many seconds of overlap you want. Crossfade is not available for AirPlay or Google Chromecast output. If crossfade and the equalizer do not work together on iOS 17.0–17.6, switch the audio processor to **CoreAudio**.
+Open **Settings → Audio Player → Crossfade Playback** and choose how many seconds of overlap you want. Crossfade is not available for AirPlay or Google Chromecast output. Crossfade works only with the **Standard** playback engine, so turning it on switches the engine to Standard. On iPhone and iPad with iOS 17.0–17.6, crossfade and the equalizer cannot be used at the same time.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I change playback speed in Evermusic?" closed="true" %}}
@@ -290,7 +290,7 @@ You can also change the default speed in **Settings → Audio Player → Playbac
 {{% ls-details title="How do I set a sleep timer in Evermusic?" closed="true" %}}
 **Open Settings → Audio Player → Sleep Timer, turn it on, and choose how long you want music to play before it stops.**<br><br>
 
-You can also enable the **Sleep Timer** button directly on the audio player screen by adding it via **Settings → Audio Player → Personalization → Main Screen Actions**. Tap the configuration icon in the top right corner of the Sleep Timer screen to enable precise minute-by-minute adjustments.
+You can also enable the **Sleep Timer** button directly on the audio player screen by adding it via **Settings → Audio Player → Personalization → Actions on the Main Screen**. Tap the configuration icon in the top right corner of the Sleep Timer screen to enable precise minute-by-minute adjustments.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I enable offline mode in Evermusic?" closed="true" %}}
@@ -300,7 +300,7 @@ You can also enable the **Sleep Timer** button directly on the audio player scre
 - **Navigate** to your music folder.<br>
 - Tap **"..."** next to the folder name and choose **Enable Offline Mode**.<br>
 - The folder appears in **Local Files → Offline Folders**.<br>
-- Configure the scanning frequency in **Settings → File Manager → Offline Folders → Time Interval**.<br>
+- Configure the scanning frequency in **Settings → File Manager → Offline Folders Synchronization Interval**.<br>
 - To sync manually, open **Settings → File Manager → Offline Folders → Synchronized Offline Folders**, tap **"..."**, and select **Start Synchronization**.<br><br>
 
 [Read more](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/)
@@ -338,21 +338,21 @@ Offline content lives under **Local Files** and continues to work in airplane mo
 {{% /ls-details %}}
 
 {{% ls-details title="How do I play music stored locally on my iPhone or Mac?" closed="true" %}}
-**Open Local Files, scroll to "Files on This iPhone" (or "Files on This Mac"), tap "Open Files…" or "Open Folder…", and pick the audio files or folder you want to play.**<br><br>
+**Open Local Files, scroll to "Files on This iPhone" (or "Files on This Mac"), tap "Open the Files…" or "Open a Folder…", and pick the audio files or folder you want to play.**<br><br>
 
 The app scans the selection, adds the files to the player queue, and plays them directly from their original location — no copying needed.<br><br>
 
 **Add a folder to favorites for quick access:** open **Local Files → Quick Access → Favorites**, tap **"..." → Add Folder**, then pick the folder. It appears in **Favorite Files** so you don’t have to repeat the selection every time.<br><br>
 
-**Import local files to your music library:** open **Music Library**, tap **"..." → +** (Add Music), choose **Local Files → Files on This iPhone → Open Files…**, and confirm. The metadata reader organizes them by artist, album, genre, and composer.<br><br>
+**Import local files to your music library:** open **Library**, tap **"..." → +** (Add Music), choose **Local Files → Files on This iPhone → Open the Files…**, and confirm. The metadata reader organizes them by artist, album, genre, and composer.<br><br>
 
-**Add local files to a playlist:** open **Playlists**, tap **"..." → +** (New Playlist), name it, then on the **Add Songs** screen pick **Local Files → Files on This iPhone → Open Files…**.<br><br>
+**Add local files to a playlist:** open **Playlists**, tap **"..." → +** (New Playlist), name it, then on the **Add Songs** screen pick **Local Files → Files on This iPhone → Open the Files…**.<br><br>
 
 [Read more](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac)
 {{% /ls-details %}}
 
 {{% ls-details title="How do I import music from iTunes or Apple Music to Evermusic?" closed="true" %}}
-**Open Music Library → iTunes Music to browse your local Apple Music / iTunes library.**<br><br>
+**Open Library → iTunes Music to browse your local Apple Music / iTunes library.**<br><br>
 
 DRM-protected Apple Music streaming tracks are not importable due to Apple restrictions; only files you own (purchased from the iTunes Store, ripped from CDs, or added from your own collection) can be copied. To export full collections to Local Files, Premium is required.<br><br>
 
@@ -360,20 +360,20 @@ DRM-protected Apple Music streaming tracks are not importable due to Apple restr
 {{% /ls-details %}}
 
 {{% ls-details title="How can I resume a playlist or album from where I left off?" closed="true" %}}
-**Enable Save Audio Player State in Settings → Audio Player → General, then tap Continue Playback at the top of any playlist or album to resume from the exact last position.**<br><br>
+**Enable Save Playback Queue in Settings → Audio Player → General, then tap Continue Playback at the top of any playlist or album to resume from the exact last position.**<br><br>
 
-First, make sure **Save Audio Player State** is enabled in **Settings → Audio Player → General**. You may also want to turn on **Save Playback Position** so that the position inside each individual track is remembered too. With both options enabled, when you switch to another playlist, album, artist, genre, or folder and then come back, you will see four actions on the top toolbar under the album artwork: **Search**, **Continue Playback**, **Play All**, and **Shuffle All**.<br><br>
+First, make sure **Save Playback Queue** is enabled in **Settings → Audio Player → General**. You may also want to turn on **Save Playback Position** so that the position inside each individual track is remembered too. With both options enabled, when you switch to another playlist, album, artist, genre, or folder and then come back, you will see four actions on the top toolbar under the album artwork: **Search**, **Continue Playback**, **Play All**, and **Shuffle All**.<br><br>
 
 Tap **Continue Playback** to resume the playlist from the last saved state and media position. If you want to restore playback for an individual file rather than a whole collection, tap that specific file — it will start at the exact second you stopped, including the right disc, track, and chapter position for multi-disc albums and audiobooks.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I view song lyrics in Evermusic?" closed="true" %}}
-**Open the full-screen audio player, tap "..." → View Comments, then swipe to switch between Comments, Embedded Lyrics, and LRC File modes.**<br><br>
+**Open the full-screen audio player, tap "..." → Lyrics, then swipe to switch between Comments, Embedded Lyrics, and LRC File modes.**<br><br>
 
 1. Start playing a track.<br>
 2. Open the full-screen audio player.<br>
 3. Tap **"..."** in the top right corner.<br>
-4. Choose **View Comments**.<br>
+4. Choose **Lyrics**.<br>
 5. Swipe right to switch between **Comments**, **Embedded Lyrics**, and **LRC File** modes.<br><br>
 
 **Modes:**<br>
@@ -391,7 +391,7 @@ The CarPlay interface includes dedicated tabs for **Library**, **Connections**, 
 
 To use CarPlay, make sure Siri is enabled on your iPhone, then connect the iPhone to your vehicle via **USB or wireless CarPlay**. Once the car shows the CarPlay home screen, tap the Evermusic icon to launch the app.<br><br>
 
-You can fine-tune the CarPlay experience in **Settings → CarPlay** — set sort options for all CarPlay lists, choose whether to use pagination on the CarPlay screen, change the menu icons gradient color, enable or disable images for faster loading on large libraries, and turn on **Pause Playback When Connected** to avoid sudden loud audio the moment your iPhone hooks up to the car.<br><br>
+You can fine-tune the CarPlay experience in **Settings → CarPlay** — set sort options for all CarPlay lists, choose whether to use pagination on the CarPlay screen, change the color scheme, enable or disable images for faster loading on large libraries. To avoid sudden loud audio the moment your iPhone hooks up to the car, keep **Settings → Audio Player → General → Resume When a Device Connects** off (the default), so playback does not resume automatically.<br><br>
 
 [Read the full guide](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/)
 {{% /ls-details %}}
@@ -399,7 +399,7 @@ You can fine-tune the CarPlay experience in **Settings → CarPlay** — set sor
 {{% ls-details title="How do I cast music from Evermusic to Google Chromecast or AirPlay?" closed="true" %}}
 **On iPhone or iPad, open the audio player, tap the AirPlay or Chromecast icon, and pick your speaker or TV from the list.**<br><br>
 
-Both AirPlay and Google Chromecast are supported on iOS. The buttons can be added to the main player screen via **Settings → Audio Player → Personalization → Main Screen Actions**. Crossfade is not available when streaming to AirPlay or Chromecast. AirPlay also works natively on macOS through the system controls.
+Both AirPlay and Google Chromecast are supported on iOS. The buttons can be added to the main player screen via **Settings → Audio Player → Personalization → Actions on the Main Screen**. Crossfade is not available when streaming to AirPlay or Chromecast. AirPlay also works natively on macOS through the system controls.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I enable Evermusic widgets on my iPhone Home Screen or Lock Screen?" closed="true" %}}
@@ -435,17 +435,17 @@ Enable **Simultaneous Editing** in **Settings → Library → Favorites** to mir
 {{% ls-details title="How do I view recently played songs?" closed="true" %}}
 **Open Music Library → Recents to see a list of every track you have recently played; you can clear the list or export it to M3U, CSV, or TXT.**<br><br>
 
-Change how many entries the list keeps via **Settings → Library → Recents → Change List Size**. Use **Delete List** to clear history if you want a fresh start, or **Export Songs List** to keep an archive of your listening history.
+Change how many entries the list keeps via **Settings → Library → Recents → Number of Items in the List**. Use **Delete List** to clear history if you want a fresh start, or **Export List** to keep an archive of your listening history.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I delete a song from Evermusic without deleting it from my cloud storage?" closed="true" %}}
-**On any track, tap "..." → Delete from Music Library — this removes the song from your library database but leaves the file untouched in cloud storage and Local Files.**<br><br>
+**On any track, tap "..." → Delete from Library — this removes the song from your library database but leaves the file untouched in cloud storage and Local Files.**<br><br>
 
 To also remove the file from the cloud or local device, choose **Delete from Cloud Service** or **Delete File** instead. These actions cannot be undone, so be careful when you have multiple files selected.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I back up and restore my Evermusic music library?" closed="true" %}}
-**Open Settings → Backup & Restore, select what to include (Database, Album Covers, Settings), tap "Backup Application Data," and save the backup file — open it on another device to restore.**<br><br>
+**Open Settings → Backup and Restore, select what to include (Database, Album Covers, Settings), tap "Backup Application Data," and save the backup file — open it on another device to restore.**<br><br>
 
 The backup contains your music library entries, playlists, ratings, favorites, settings, and album cover cache. It does not include offline-downloaded audio files, to keep the file size manageable. Move the backup file to the new device via iCloud Drive, AirDrop, or any connected cloud service, then open it in Evermusic to apply.<br><br>
 
@@ -465,7 +465,7 @@ Lifetime in-app purchases are not subscriptions and do not need to be cancelled.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I protect Evermusic with a passcode?" closed="true" %}}
-**Open Settings → Passcode, tap Enable, and pick a 4-digit code — you’ll be prompted to enter it every time the app launches.**<br><br>
+**Open Settings → Passcode, tap Turn Passcode On, and pick a 4-digit code — you’ll be prompted to enter it every time the app launches.**<br><br>
 
 Evermusic uses a fixed 4-digit numeric passcode. The passcode prevents anyone with access to your device from opening Evermusic and browsing your connected cloud accounts, downloaded files, and library. Combine it with iOS Face ID / Touch ID on the device for extra protection.
 {{% /ls-details %}}
@@ -477,15 +477,15 @@ You can also pick alternate app icons in **Settings → Personalization → Appl
 {{% /ls-details %}}
 
 {{% ls-details title="How do I free up storage used by Evermusic?" closed="true" %}}
-**Open Settings → File Manager → Delete Temporary Files and Settings → Library → Album Covers → Delete All to clear caches; use Local Files to delete downloaded music you no longer need.**<br><br>
+**Open Settings → File Manager → Temporary Files → Delete All and Settings → Library → Album Covers → Delete All to clear caches; use Local Files to delete downloaded music you no longer need.**<br><br>
 
 You can also remove individual offline folders in **Settings → File Manager → Synchronized Offline Folders → "..." → Disable Offline Mode**, which deletes the local copies. Streaming-only content does not use storage at all.
 {{% /ls-details %}}
 
 {{% ls-details title="Why is my cloud music not syncing in Evermusic?" closed="true" %}}
-**Most sync issues are caused by an expired auth token, app backgrounding, or no active internet connection — open Connections, re-authorize the service, then run sync manually from Settings → Library → Online Synchronization.**<br><br>
+**Most sync issues are caused by an expired auth token, app backgrounding, or no active internet connection — open Connections, re-authorize the service, then run sync manually from Settings → Library → Cloud Storage Scan.**<br><br>
 
-Online sync runs only when the app is in the foreground, so syncing a large library can take a while. To speed it up, keep Evermusic open, plug your device into power, and enable **Settings → Screen → Always Active**. For very large libraries, run sync on the desktop version of the app and transfer the result to iOS using **Backup & Restore**.
+Online sync runs only when the app is in the foreground, so syncing a large library can take a while. To speed it up, keep Evermusic open, plug your device into power, and enable **Settings → Window → Prevent Screen Lock**. For very large libraries, run sync on the desktop version of the app and transfer the result to iOS using **Backup and Restore**.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I contact Evermusic support?" closed="true" %}}
@@ -503,23 +503,23 @@ Search is local and works fully offline against your library database, so result
 {{% ls-details title="Can I play audiobooks or podcasts with Evermusic?" closed="true" %}}
 **Yes — Evermusic plays any audiobook or podcast file your storage holds in a supported format (MP3, M4A, M4B, AAC, WAV, AIFF, and others), with bookmarks, variable playback speed, and a sleep timer for bedtime listening.**<br><br>
 
-Use **Bookmarks** to mark interesting positions, enable **Save Playback Position** in **Settings → Audio Player → General** so the app remembers where you stopped, and add **Playback Speed** to the player’s main screen for quick 1.25× / 1.5× / 2× control. Long audiobook chapters and `.m4b` files with chapter markers are fully supported.
+Use **Bookmarks** to mark interesting positions, enable **Save Playback Position** in **Settings → Audio Player → General** so the app remembers where you stopped, and add **Speed** to the player’s main screen for quick 1.25× / 1.5× / 2× control. Long audiobook chapters and `.m4b` files with chapter markers are fully supported.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I bookmark a specific position in a track or audiobook?" closed="true" %}}
 **Open the audio player and tap the Add Bookmark button to save the current playback position — bookmarks appear in the track’s "..." menu under Bookmarks.**<br><br>
 
-Enable the **Add Bookmark** action in **Settings → Audio Player → Personalization → Main Screen Actions** to put the button right on the player. Bookmarks are stored per-track and persist between sessions, making them ideal for audiobooks, lectures, and long DJ mixes.
+Enable the **Add Bookmark** action in **Settings → Audio Player → Personalization → Actions on the Main Screen** to put the button right on the player. Bookmarks are stored per-track and persist between sessions, making them ideal for audiobooks, lectures, and long DJ mixes.
 {{% /ls-details %}}
 
 {{% ls-details title="Does Evermusic work with Bluetooth headphones, AirPods, and external DACs?" closed="true" %}}
 **Yes — Evermusic plays through any audio output your iPhone, iPad, or Mac can use: built-in speakers, wired headphones, Bluetooth devices (AirPods, Beats, Sony, Bose, etc.), and USB / Lightning DACs.**<br><br>
 
-For Hi-Res output to an external DAC, switch the audio processor to **CoreAudio** in **Settings → Audio Player → General** and pick the appropriate **Audio Output Sample Rate** and number of channels. AirPods’ on-stem controls (play/pause, next/previous) work as expected, and the lock-screen controls can be customized in **Settings → Audio Player → Personalization → Playback Controls on the Lock Screen**.
+For Hi-Res output to an external DAC, switch the playback engine to **Sound FX** in **Settings → Audio Player → General** and pick the appropriate **Audio Output Sample Rate** and number of channels. AirPods’ on-stem controls (play/pause, next/previous) work as expected, and the lock-screen controls can be customized in **Settings → Audio Player → Personalization → Playback Controls on the Lock Screen**.
 {{% /ls-details %}}
 
 {{% ls-details title="How do I use a USB flash drive or SD card with Evermusic on iPhone or iPad?" closed="true" %}}
-**Plug the drive into the iPhone or iPad via the Lightning-to-USB or USB-C adapter, then in Evermusic open Local Files → Files on This iPhone → Open Folder, navigate to the drive, and pick the music folder.**<br><br>
+**Plug the drive into the iPhone or iPad via the Lightning-to-USB or USB-C adapter, then in Evermusic open Local Files → Files on This iPhone → Open a Folder…, navigate to the drive, and pick the music folder.**<br><br>
 
 The app plays files directly from the drive without copying them to internal storage, which is useful for very large lossless libraries. You can also import tracks to the music library or add them to playlists in the same way. See the full step-by-step instructions in [How to connect a USB flash drive to iPhone and listen to music](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it).
 {{% /ls-details %}}

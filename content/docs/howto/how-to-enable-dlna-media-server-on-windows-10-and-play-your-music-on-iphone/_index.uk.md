@@ -86,7 +86,7 @@ DLNA (Digital Living Network Alliance) — це потужний інструм�
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_2f9ba14a07bb4b84b94b2613affeeafa~mv2.jpg" alt="Аудіоплеєр" caption="Відтворення аудіофайлу з DLNA в Evermusic" width="500" >}}
 
-7. Для покращення звучання натисніть значок «Еквалайзер» біля індикатора гучності внизу екрана, щоб увімкнути еквалайзер у стилі iPod з передпідсилювачем.
+7. Для покращення звучання натисніть значок «Еквалайзер» біля індикатора гучності внизу екрана, щоб увімкнути еквалайзер у стилі iPod з попереднім підсилювачем.
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_7184e2d07347462aa788052e25074ad2~mv2.jpg" alt="Еквалайзер" caption="Використовуйте вбудований еквалайзер для покращеного відтворення" width="500" >}}
 

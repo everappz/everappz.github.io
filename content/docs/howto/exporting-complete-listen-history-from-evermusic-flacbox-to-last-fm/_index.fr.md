@@ -20,11 +20,11 @@ Le scrobbling est un moyen simple d'enregistrer automatiquement des détails de 
 
 Vous pouvez télécharger votre historique d'écoute sur [Last.fm](http://Last.fm) depuis les applications Evermusic et Flacbox à l'aide d'un outil gratuit, et nous allons vous guider dans ce processus.
 
-Ouvrez la section 'Bibliothèque musicale' de l'application et faites défiler jusqu'à la section 'Accès rapide'. Appuyez sur l'élément de menu 'Récents'.
+Ouvrez la section 'Bibliothèque' de l'application et faites défiler jusqu'à la section 'Accès rapide'. Appuyez sur l'élément de menu 'Récents'.
 
 ![écran de la bibliothèque musicale](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_515ff6fa1fa447d29da56f0998302e4e~mv2.png)
 
-Sur l'écran 'Récents', appuyez sur le bouton 'Plus' dans le coin supérieur droit pour activer le menu 'Plus d'actions'. Appuyez sur l'élément de menu 'Exporter la liste des chansons'.
+Sur l'écran 'Récents', appuyez sur le bouton 'Plus' dans le coin supérieur droit pour activer le menu 'Plus d'actions'. Appuyez sur l'élément de menu 'Exporter la liste'.
 
 ![écran des récents](/docs/howto/exporting-complete-listen-history-from-evermusic-flacbox-to-last-fm/21260c_762ce17498ed43d2a4402ef0d1fd250b~mv2.png)
 

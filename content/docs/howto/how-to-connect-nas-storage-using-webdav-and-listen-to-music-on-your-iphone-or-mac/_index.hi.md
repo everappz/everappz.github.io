@@ -50,15 +50,15 @@ readingTime: 2
 
 ## चरण 5: Evermusic/Flacbox का उपयोग करके Synology NAS से कनेक्ट करें
 
-1. Evermusic या Flacbox ऐप खोलें और **संपर्क** टैब पर जाएं।
+1. Evermusic या Flacbox ऐप खोलें और **कनेक्शन** टैब पर जाएं।
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic में संपर्क टैब" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Evermusic में कनेक्शन टैब" width="600" >}}
 
-2. स्वचालित कनेक्शन के लिए, **उपलब्ध उपकरण** अनुभाग में अपना Synology NAS खोजें और कनेक्ट करने के लिए टैप करें।
+2. स्वचालित कनेक्शन के लिए, **स्थानीय नेटवर्क** अनुभाग में **उपलब्ध डिवाइस** टैप करें, अपना Synology NAS खोजें और कनेक्ट करने के लिए टैप करें।
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="उपलब्ध उपकरणों की सूची" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="उपलब्ध डिवाइस की सूची" width="600" >}}
 
-3. मैन्युअल कनेक्शन के लिए, **क्लाउड सेवा से कनेक्ट करें** चुनें और **WebDAV** चुनें। सर्वर पता इस प्रारूप में दर्ज करें: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (उदा., [https://192.168.18.137:5006](https://192.168.18.137:5006))।
+3. मैन्युअल कनेक्शन के लिए, **क्लाउड स्टोरेज से कनेक्ट करें** चुनें और **WebDAV** चुनें। सर्वर पता इस प्रारूप में दर्ज करें: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (उदा., [https://192.168.18.137:5006](https://192.168.18.137:5006))।
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="मैन्युअल WebDAV कॉन्फ़िगरेशन" width="600" >}}
 
@@ -66,7 +66,7 @@ readingTime: 2
 
 ## चरण 6: नेविगेट करें और संगीत चलाएं
 
-1. कनेक्ट होने के बाद, डिवाइस **जुड़े हुए उपकरण** सूची में दिखाई देगा।
+1. कनेक्ट होने के बाद, सर्वर **क्लाउड स्टोरेज** अनुभाग में दिखाई देगा।
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Evermusic में कनेक्टेड डिवाइस" width="600" >}}
 
@@ -76,9 +76,9 @@ readingTime: 2
 
 ## चरण 7: कनेक्टेड क्लाउड फ़ोल्डर को संगीत लाइब्रेरी में जोड़ें
 
-1. ऐप में **संगीत लाइब्रेरी** अनुभाग खोलें।
-2. **संगीत जोड़ें** चुनें और **संपर्क** चुनें।
-3. अपना कनेक्टेड NAS सर्वर चुनें और **संगीत** फ़ोल्डर चुनें। **पूर्ण करना** पर टैप करें।
+1. ऐप में **लाइब्रेरी** अनुभाग खोलें।
+2. **अधिक क्रियाएँ** बटन टैप करें, **फ़ाइलें जोड़ें** चुनें और **कनेक्शन** चुनें।
+3. अपना कनेक्टेड NAS सर्वर चुनें और **संगीत** फ़ोल्डर चुनें। **हो गया** पर टैप करें।
 4. ऐप संगीत फ़ोल्डर को स्कैन करेगा और समर्थित ऑडियो फ़ाइलों को संगीत लाइब्रेरी में जोड़ेगा। मेटाडेटा लोड होगा, और आपके ट्रैक एल्बम, कलाकार और शैली के अनुसार समूहित होंगे।
 
 ## निष्कर्ष
@@ -103,6 +103,6 @@ WebDAV HTTP/HTTPS पर काम करता है और इंटरने
 हाँ। Evermusic और Flacbox दोनों WebDAV के माध्यम से NAS स्टोरेज से स्ट्रीमिंग करते समय FLAC, ALAC, WAV, DSD और अन्य उच्च-रिज़ॉल्यूशन फ़ॉर्मेट का समर्थन करते हैं।
 {{% /ls-details %}}
 
-{{% ls-details title="ऐप उपलब्ध उपकरणों में मेरा NAS क्यों नहीं ढूंढ पा रहा है?" closed="true" %}}
+{{% ls-details title="ऐप उपलब्ध डिवाइस में मेरा NAS क्यों नहीं ढूंढ पा रहा है?" closed="true" %}}
 सुनिश्चित करें कि आपका iPhone/Mac और NAS एक ही Wi-Fi नेटवर्क पर हैं। अगर स्वचालित खोज काम नहीं करती है, तो मैन्युअल कनेक्शन विकल्प का उपयोग करें और NAS IP पता और WebDAV पोर्ट सीधे दर्ज करें।
 {{% /ls-details %}}

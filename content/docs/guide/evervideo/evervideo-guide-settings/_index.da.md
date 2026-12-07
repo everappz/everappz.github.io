@@ -2,12 +2,12 @@
 title: "Indstillinger"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Udforsk alle indstillinger i Evervideo — Medieafspiller (Picture-in-Picture, hardware H.264 / HEVC-dekodning, videoequalizer, skalering, rotation, VR-visning), Lyd (equalizer, samplingsfrekvens, kanaler, IO-buffer, blandet tilstand), Undertekster (primær / sekundær, skrifttype, ekstern fil, libass), Mediebibliotek, Filhåndtering, Wi-Fi Drive, Widgets, Personalisering, Sprog, Adgangskode, Sikkerhedskopi og gendannelse — til iPhone, iPad og Mac."
+description: "Udforsk alle indstillinger i Evervideo — Multimedieafspiller (videoequalizer, skalering, rotation, visningstilstand, billeder pr. sekund), Lyd (equalizer, samplingsfrekvens, kanaler, IO-buffer, blandet tilstand), Undertekster (undertekstspor, undertekstfil, skriftstørrelse, libass), Bibliotek, Filhåndtering, Wi-Fi Drive, Widgets, Personalisering, Sprog, Adgangskode, Sikkerhedskopi og gendannelse — til iPhone, iPad og Mac."
 keywords: [
   "Evervideo indstillinger", "videoafspiller konfiguration", "premium opgradering Evervideo",
   "Picture-in-Picture indstillinger", "videoequalizer indstillinger",
   "videoskaleringstilstand", "videorotation", "hardwaredekoder iPhone",
-  "undertekstindstillinger", "sekundær undertekst iOS", "libass indstillinger",
+  "undertekstindstillinger", "libass indstillinger",
   "ekstern undertekstfil", "undertekstskrifttype",
   "lydequalizer indstillinger", "lydoutput samplingsfrekvens",
   "lydoutput kanaler", "IO-buffertid", "blandet tilstand lyd",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-Indstillingsskærmen er Evervideos kontrolcenter. Herfra kan du opgradere til Premium, konfigurere video- og lydmotorerne (systemcodecs eller FFmpeg), administrere Picture-in-Picture, konfigurere undertekster (primær, sekundær, libass, eksterne filer, skrifttyper), organisere mediebiblioteket, konfigurere filhåndteringen, aktivere startskærmwidgets, sikkerhedskopiere dine data og få adgang til hjælp og juridiske oplysninger. Sektioner er grupperet under overskrifter: Køb og opdateringer, App-præferencer, Hjælp, Juridisk og privatliv.
+Indstillingsskærmen er Evervideos kontrolcenter. Herfra kan du opgradere til Premium, konfigurere video- og lydmotorerne (systemcodecs eller FFmpeg), konfigurere undertekster (undertekstspor, undertekstfil, skriftstørrelse, libass), organisere mediebiblioteket, konfigurere filhåndteringen, aktivere startskærmwidgets, sikkerhedskopiere dine data og få adgang til hjælp og juridiske oplysninger. Sektioner er grupperet under overskrifter: Køb og opdateringer, App-præferencer, Hjælp, Feedback og mere, Juridisk og privatliv.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideos indstillingshovedskaerm" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ For at gendanne dit køb på en ny enhed skal du bruge menuen **Køb → Gendan 
   {{< ls-card title="" subtitle="Evervideo købsmenu i indstillinger" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Prøv Premium gratis
-
-Du kan opgradere til Premium-versionen gratis i en begrænset periode via denne menu. Se blot en annonce, eller fortæl dine venner om appen.
-
 ## Softwareopdatering
 
 Tryk på **Softwareopdatering** for at kontrollere, om en nyere version af Evervideo er tilgængelig på App Store.
@@ -66,7 +62,7 @@ Tryk på **Softwareopdatering** for at kontrollere, om en nyere version af Everv
 
 Denne menu er tilgængelig, efter en ny version er udgivet. Den viser en oversigt over ændringerne og nye funktioner i den seneste opdatering.
 
-## Afspiller
+## Multimedieafspiller
 
 Alt relateret til afspilning befinder sig her — lyd, video, undertekster, enheder, personalisering, cache og den sovende timer.
 
@@ -74,29 +70,25 @@ Alt relateret til afspilning befinder sig her — lyd, video, undertekster, enhe
 
 Disse indstillinger dækker de grundlæggende aspekter af afspilleren.
 
-- **Gentagelsestilstand** — vælg, hvordan afspilleren opfører sig, når en video er færdig:
-  - **Gentag alle** — gentager alle videoer i din kø.
-  - **Gentag én** — gentager kun den aktuelle video.
-  - **Stop gentagelse** — sætter på pause, når den aktuelle video slutter.
-  - **Ingen gentagelse** — afspiller køen én gang igennem uden at gentage.
-- **Bland-tilstand** — randomiser rækkefølgen af videoer i din kø (**Til** eller **Fra**).
+- **Gentag** — vælg, hvordan afspilleren opfører sig, når en video er færdig:
+  - **Alle** — gentager alle videoer i din kø.
+  - **En** — gentager kun den aktuelle video.
+  - **Stop** — afspilningen stopper, når køen er færdig.
+  - **Deaktiveret** — ingen videoer i køen gentages.
+- **Bland** — randomiser rækkefølgen af videoer i din kø (**Aktiveret** eller **Deaktiveret**).
 - **Gem afspilningsposition** — gemmer og gendanner afspilningspositionen for videoer i dit bibliotek.
-- **Gem afspillertilstand** — bevarer afspillerens tilstand, inden du lukker appen, så du kan genoptage, hvor du slap.
+- **Gem afspilningskø** — gemmer afspilningskøen, inden du lukker appen; tryk på afspilningsknappen for at gendanne din senest gemte kø.
 
 ### Video
 
 Konfigurer, hvordan Evervideo dekoder og gengiver video.
 
-- **Hardware-dekod H.264** — slå hardware-accelereret AVC-dekodning til / fra. Brug, når batteri og termisk ydelse er vigtige; slå fra for kompatibilitet med eksotiske profiler.
-- **Hardware-dekod H.265 (HEVC)** — det samme for HEVC. Moderne iPhones, iPads og Macs dekoder HEVC effektivt.
-- **Foretrukket pixelformat** — vælg det pixelformat, afspilleren præsenterer for rendereren (standarder er justeret til enheden).
-- **Foretrukne FPS** — indstil en mål-afspilnings-FPS. Nyttigt til at matche en specifik skærmgenopfriskningshastighed.
-- **Videoskaleringstilstand** — Tilpas / Udfyld / Stræk / Original. Bestemmer, hvordan billedet fylder visningsområdet.
-- **Videovisningstilstand** (iOS / iPadOS) — hvordan videoen præsenteres i afspillervisningen.
-- **Videorotation** — roter manuelt billedet 0° / 90° / 180° / 270° (nyttigt for videoer optaget med forkert orientering).
+- **Videospor** — vælg videostreamen, når en fil har mere end én.
+- **Foretrukne billeder pr. sekund** — indstil en mål-afspilnings-FPS. Nyttigt til at matche en specifik skærmgenopfriskningshastighed.
+- **Videoskaleringsmetode** — Tilpas til skærm / Udfyld skærm / Stræk for at udfylde. Bestemmer, hvordan billedet fylder visningsområdet.
+- **Videovisningstilstand** (iOS / iPadOS) — **Standardtilstand**, **VR-tilstand** til 360°-videoer (når du drejer enheden, ændres synsvinklen) eller **VR Box-tilstand** til et VR-headset (delt skærm).
+- **Videorotationsindstilling** — roter manuelt billedet 0° / 90° / 180° / 270° eller spejlvend det (nyttigt for videoer optaget med forkert orientering).
 - **Videoequalizer** — juster lysstyrke, kontrast, mætning og farvetone med realtidsvisning. Brugerdefinerede forudindstillinger kan **eksporteres og importeres**.
-- **VR-visning** (iOS / iPadOS) — til 360° sfæriske videoer. Træk for at se dig omkring, knib for at zoome.
-- **Picture-in-Picture (PiP)** (iOS / iPadOS) — aktivér PiP-understøttelse; appen skifter til et flydende afspillervindue, når du sender appen til baggrunden eller trykker på PiP-knappen.
 
 ### Lyd
 
@@ -104,18 +96,18 @@ Konfigurer lydafspilning og -output.
 
 - **Lydspor** — vælg lydstreamen, når en video har flere (kommentar, synkronisering osv.).
 - **Lydequalizer** — 10-bånds EQ med forudindstillinger og en preamplifier. Brugerdefinerede forudindstillinger kan eksporteres / importeres.
-- **Lydoutput-samplingsfrekvens** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Nyttigt med eksterne DACs.
-- **Lydoutput antal kanaler** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS og mere.
+- **Samplingsfrekvens for lydudgang** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Nyttigt med eksterne DACs.
+- **Antal kanaler for lydudgang** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS og mere.
 - **Lydoutput foretrukket IO-buffertid** — typisk værdi for lav-latens hi-res afspilning er omkring 5 ms (0,005 s). Juster til din hardware.
-- **Lydoutput-tilstand** (kun iOS) — blandet tilstand lader Evervideos lyd blandes med andre apps.
+- **Lydudgangstilstand** (kun iOS) — blandet tilstand lader Evervideos lyd blandes med andre apps.
 
 ### Undertekster
 
 Evervideo inkluderer omfattende undertekststøtte.
 
 - **Undertekstspor** — vælg fra indlejrede undertekstspor i filen.
-- **Ekstern undertekstfil** — indlæs en ekstern `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-fil fra din enhed eller enhver tilsluttet cloudtjeneste.
-- **Skrifttype** — vælg en skrifttype til det primære undertekstspor.
+- **Undertekstfil** — indlæs en ekstern `.srt`-, `.vtt`-, `.ass`- eller `.ssa`-fil fra din enhed eller enhver tilsluttet cloudtjeneste.
+- **Skriftstørrelse for undertekster** — vælg den skriftstørrelse, der bruges til at vise undertekster.
 
 ### Enheder (kun iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Vælg en **AirPlay**- eller **Google Chromecast**-enhed til videooutput.
 
 ### Personalisering
 
-- **Afspillerlayout-stil** — Minimal (standard for Evervideo), Bund, Antik, Klassisk og mere.
+- **Skærmstil for multimedieafspiller** — Bundjusteret stil (standard for Evervideo), Topjusteret stil, Centreret stil og Minimalistisk stil.
 - **Handlinger på hovedskærmen** — vælg, hvilke knapper der vises på afspillerens hovedskærm.
-- **Låseskærmkontroller** — Spring tid, Tilføj bogmærke, Tilføj til favoritter.
-- **Spring-tidsintervaller** — vælg tidsintervallet for spring-knapper (5 s, 10 s, 15 s, 30 s osv.).
-- **Omslagsbillede-rulningsstil** — foretrukken rulningsstil til omslagskunst.
-- **Yderligere elementer** — Lydformatinfo, Lydstyrkestrider.
+- **Afspilningskontroller på låseskærmen** — Spring tid frem / tilbage, Tilføj bogmærke, Tilføj til favoritter og mere.
+- **Spring tid frem** / **Spring tid tilbage** — vælg **Tidsinterval** for spring-knapper (5 s, 10 s, 15 s, 30 s osv.).
 
 ### Filindlæsning
 
-Konfigurer, hvordan videodata streames fra netværket.
+Konfigurer, hvordan videodata streames fra netværket. Denne sektion findes under **Generelt**.
 
 - **Netværkstype** — kun Wi-Fi, eller Wi-Fi + Mobil.
-- **Forudindlæsningstid** — bufferlængde for jævnere afspilning på langsomme netværk.
+- **Forudlæsningstid** — bufferlængde for jævnere afspilning på langsomme netværk.
 - **Brug direkte URL** — når det understøttes, brug en direkte URL til hurtigere indlæsning.
 
 ### Afspilnings-cache
@@ -146,36 +136,36 @@ Videoer i afspillerkøen downloades automatisk for at sikre jævn afspilning. Du
 
 Aktiver en timer til automatisk at stoppe afspilning efter en specificeret periode. Tryk på konfigurationsikonet for **præcisionstilstand** med minut-for-minut granularitet.
 
-## Mediebibliotek
+## Bibliotek
 
 Administrer automatisk synkronisering, metadata, albumomslag, afspilningslister, seneste og favoritter.
 
-### Metadatalæsning
+### Scanning af metadata
 
-Når du tilføjer videoer til biblioteket, scanner metadatalæseren dem i baggrunden og organiserer dem efter Album og Genre. Du kan justere scanningshastighed, deaktivere læseren eller udløse en fuld genscanning med **Genindlæse metadata**. **Normaliser metadatakodning** retter automatisk ødelagte tegnsæt-kodninger (almindeligt med filer fra Windows PC'er).
+Når du tilføjer videoer til biblioteket, scanner metadatalæseren dem i baggrunden og organiserer dem efter Album og Genre. Du kan justere scanningshastighed, deaktivere læseren eller udløse en fuld genscanning med **Genindlæs metadata**. **Normaliser kodning af metadata** retter automatisk ødelagte tegnsæt-kodninger (almindeligt med filer fra Windows PC'er).
 
-### Online synkronisering
+### Scanning af cloud-lagring
 
 Tilføj automatisk videoer fra tilsluttede cloudtjenester og medieservere til dit bibliotek. Vælg, hvilke mapper der skal scannes, konfigurer, hvor ofte appen skal synkronisere, og start / stop synkronisering manuelt. Online synkronisering kører kun, mens appen er aktiv — til store biblioteker skal du bruge desktopversionen og derefter overføre det synkroniserede bibliotek med **Sikkerhedskopi og gendannelse**.
 
 ### Offline synkronisering
 
-Når du markerer en cloudmappe som tilgængelig offline, vises den i **Filer → Offline mapper** og downloades automatisk. Nye filer tilføjet online downloades også. Konfigurer tidsintervallet og udløs manuelle synkroniseringer fra denne skærm.
+Når du markerer en cloudmappe som tilgængelig offline, vises den i **Filer → Offlinemapper** og downloades automatisk. Nye filer tilføjet online downloades også. Konfigurer tidsintervallet og udløs manuelle synkroniseringer fra denne skærm.
 
 ### Personalisering
 
-- **Mediebibliotek-skærmstil** — Simpel menu, Grupperet menu, Fanebladsmenu.
-- Skift, om der skal vises store albumomslag på detaljeskærme.
+- **Biblioteksskærmstil** — Simpel menu eller Fanemenu.
+- **Vis albumcovers** — slå til eller fra, om der skal vises store albumcovers på detaljeskærme.
 
 ### Albumomslag
 
 - **Netværkstype** — Wi-Fi eller Wi-Fi + Mobil.
-- **Indlæs albumomslag til online filer** — hent indlejret kunstværk fra cloudfiler (bruger ekstra data).
+- **Indlæs albumcovers for onlinefiler** — hent indlejret kunstværk fra cloudfiler (bruger ekstra data).
 - **Søg i mappen** — brug JPEG / PNG-billeder i den samme mappe, når en video ikke har noget indlejret omslag.
-- **Omslagskvalitet** — juster den opløsning, som omslag caches i.
+- **Kvalitet** — juster den opløsning, som omslag caches i.
 - **Vis i mappe** / **Slet alle** — administrer kunstværks-cachen.
 
-### Afspilningslister
+### Playlister
 
 Aktiver tilføjelse af den samme video til en afspilningsliste to gange (fra som standard).
 
@@ -185,13 +175,13 @@ Administrer listen over senest afspillede videoer — ændr størrelsen, slet el
 
 ### Favoritter
 
-- **Samtidig redigering** — spejl favoritter mellem mediebiblioteket og filafsnittet.
+- **Samtidig redigering** — spejl favoritter mellem biblioteket og filafsnittet.
 - **Slet liste** — ryd favoritlisten.
-- **Eksporter sangliste** — eksporter favoritter som M3U / CSV / TXT.
+- **Eksportér liste** — eksporter favoritter som M3U / CSV / TXT.
 
-### Slet mediebibliotek
+### Slet bibliotek
 
-Slet mediebiblioteksdatabasen. Dine video- og lydfiler på lageret efterlades urørte.
+Slet biblioteksdatabasen. Dine video- og lydfiler på lageret efterlades urørte.
 
 ## Adgangskode
 
@@ -201,18 +191,18 @@ Beskyt Evervideo med en **4-cifret numerisk adgangskode**. Når den er aktiveret
 
 Styrer, hvordan filer overføres, gemmes og forhåndsvises.
 
-- **Filoverførsler** — netværkspræference (kun Wi-Fi eller Wi-Fi + Mobil).
-- **Maksimalt antal parallelle opgaver** — indstil antallet af parallelle download-tråde.
+- **Netværkstype til filoverførsler** — kun Wi-Fi eller Wi-Fi og mobildata.
+- **Grænse for parallelle filoverførsler** — indstil antallet af parallelle download-tråde.
 - **Filoverførselsopgaver** — se aktuelt aktive uploads og downloads.
 - **Baggrundsoverførsler** — tillad downloads, mens appen er i baggrunden.
 - **Gem downloadede filer til** — standard downloads-mappe.
-- **Synkroniserede offline mapper** — administrer offline-tilstandsmapper.
-- **Tidsinterval** — hvor ofte offline mapper kontrolleres for ændringer.
-- **Vis fulde filnavne** — vis udvidelser i filhåndteringen.
-- **Rediger online filer** — deaktiver for at skifte til skrivebeskyttet tilstand for tilsluttede cloudtjenester.
-- **Kopier filer ved åbning** — hvordan importerede filer fra andre apps håndteres.
-- **Miniaturebilleder til filer** — administrer genererede filminiaturebilleder.
-- **Slet midlertidige filer** — ryd applikationens cache-mappe.
+- **Synkroniserede offlinemapper** — administrer offline-tilstandsmapper.
+- **Synkroniseringsinterval for offlinemapper** — hvor ofte offline mapper kontrolleres for ændringer.
+- **Vis alle filtypenavne** — vis udvidelser i filhåndteringen.
+- **Rediger onlinefiler** — deaktiver for at skifte til skrivebeskyttet tilstand for tilsluttede cloudtjenester.
+- **Ved åbning af eksterne filer i denne app** — vælg **Kopiér altid filer ved åbning** eller **Kopiér ikke filer ved åbning**.
+- **Lagring af miniaturebilleder** — administrer genererede filminiaturebilleder.
+- **Midlertidige filer** — tryk på **Slet alle** for at rydde applikationens cache-mappe.
 
 ## Wi-Fi Drive
 
@@ -230,21 +220,18 @@ Tilpas brugerfladen til dine præferencer.
 
 - **Applikationsikon** — alternativt startskærmsikon (Premium).
 - **Farveskema** — Mørkt, Lyst eller Standard (følger dit systems udseende).
-- **Baggrundsstil** — Sløret albumomslag eller ensfarvet farve.
-- **Elementers udseende på listen** — auto-juster rækkehøjde; vis mindre miniaturebilleder.
-- **Indholdindlæsningsgrænse** — slå paginering til / fra.
-- **Filer-skærmstil** — Simpel menu eller Grupperet menu.
-- **Mediebibliotek-skærmstil** — Simpel / Grupperet / Fanebladsmenu.
-- **Afspillerskærmstil** — Minimal / Bund / Antik / Klassisk.
+- **Elementer pr. side** — slå paginering til / fra.
+- **Biblioteksskærmstil** — flyttet til **Bibliotek → Personalisering** (Simpel menu / Fanemenu).
+- **Skærmstil for multimedieafspiller** — flyttet til **Multimedieafspiller → Personalisering** (Bundjusteret / Topjusteret / Centreret / Minimalistisk stil).
 - **Kontekstmenu-stil** — systemmenu eller bundark-stil.
 
 ## Vindue
 
-Tilgængelig på Mac og Catalyst. Konfigurer vinduesrelaterede præferencer såsom standardstørrelse og opførsel ved start.
+Konfigurer vinduesrelaterede præferencer: åbn et **Nyt vindue** på enheder, der understøtter flere vinduer, og indstil (på iPhone og iPad) **Automatisk låsning**.
 
-## Skærm
+## Forhindr skærmlås
 
-Vælg, om skærmen skal forblive aktiv, mens du bruger applikationen.
+Slå **Forhindr skærmlås** til under **Vindue → Automatisk låsning** (iPhone og iPad) for at holde skærmen aktiv, mens du bruger applikationen.
 
 ## Tilgængelighed
 
@@ -259,7 +246,7 @@ Skift applikationssprog og tilsidesæt systemstandarden. Ændringen træder i kr
 Sikkerhedskopier alle dine applikationsdata, eller flyt dem til en anden enhed. Vælg, hvad der skal inkluderes:
 
 - **Database** — dine mediebiblioteksindtastninger, afspilningslister, vurderinger, favoritter, se-historik. Offline filer er ikke inkluderet for at holde filstørrelsen håndterbar.
-- **Albumomslag** — dit cachede kunstværk.
+- **Albumcovers** — dit cachede kunstværk.
 - **Indstillinger** — dine applikationsindstillinger.
 
 Tryk på **Sikkerhedskopier applikationsdata** for at starte sikkerhedskopieringen. For at gendanne på en ny enhed skal du flytte sikkerhedskopifilen via iCloud Drive, AirDrop eller en tilsluttet cloudtjeneste og åbne den på den nye enhed.
@@ -280,7 +267,7 @@ Send din feedback til vores supportteam direkte fra appen med diagnostisk inform
 
 Del Evervideo med dine venner for at sprede budskabet.
 
-## Opdag flere apps
+## Få flere apps
 
 Udforsk andre apps fra Everappz.
 
@@ -291,10 +278,6 @@ Læs vilkår og betingelser, inden du bruger applikationen.
 ## Fortrolighedspolitik
 
 Læs fortrolighedspolitikken for at forstå vores datahåndteringspraksis.
-
-## Analyse og dataindsamling
-
-Tjek, hvilke tjenester der er aktiveret til analyse og dataindsamling, og deaktiver dem, du ikke ønsker.
 
 ## Juridiske meddelelser
 

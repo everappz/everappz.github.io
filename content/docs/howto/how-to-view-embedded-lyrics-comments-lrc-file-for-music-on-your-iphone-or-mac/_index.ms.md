@@ -10,7 +10,7 @@ keywords: ["lihat lirik terbenam iPhone", "Evermusic tunjuk lirik", "fail LRC Ev
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic untuk iPhone dan Mac memaparkan lirik terbenam, tag komen dan fail .lrc luaran untuk mana-mana trek audio. Buka pemain, ketik **Lebih banyak tindakan**, kemudian pilih **Komen** untuk melihat lirik dalam tiga mod: Komen, Lirik Terbenam dan Fail LRC.
+**TL;DR:** Evermusic untuk iPhone dan Mac memaparkan lirik terbenam, tag komen dan fail .lrc luaran untuk mana-mana trek audio. Buka pemain, ketik **Lebih banyak tindakan**, kemudian pilih **Lirik** untuk melihat lirik dalam tiga mod: Komen, Lirik Terbenam dan Fail LRC.
 
 Ketahui cara mudah melihat lirik terbenam untuk muzik anda di iPhone atau Mac menggunakan aplikasi **Evermusic**. Sama ada teks, lirik, komen atau fail LRC, panduan ini akan menunjukkan langkah demi langkah cara mengakses dan menikmati lirik lagu anda dengan lancar.
 
@@ -25,10 +25,10 @@ Ketahui cara mudah melihat lirik terbenam untuk muzik anda di iPhone atau Mac me
 3. Ketik butang **Lebih banyak tindakan** di penjuru kanan atas.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Pilih item menu **Komen**.  
+4. Pilih item menu **Lirik**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Di skrin **Komen Trek**, leret untuk bertukar antara tiga mod paparan:
+5. Di skrin **Lirik**, leret untuk bertukar antara tiga mod paparan:
    - **Komen**
    - **Lirik Terbenam**
    - **Fail LRC**
@@ -48,17 +48,17 @@ Ketahui cara mudah melihat lirik terbenam untuk muzik anda di iPhone atau Mac me
 
 ## Aktifkan Akses Pantas Komen daripada Pemain Audio
 
-Anda boleh bertukar antara paparan **Karya Seni**, **Barisan** dan **Komen** menggunakan togol paparan pada skrin pemain audio.
+Anda boleh bertukar antara paparan **Karya Seni**, **Barisan** dan **Lirik** menggunakan togol paparan pada skrin pemain audio.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Pergi ke **Tetapan > Pemain Audio > Personalisasi**
-2. Tatal ke **Butang di Skrin Utama**
-3. Aktifkan item menu **Komen**
+2. Tatal ke **Tindakan pada skrin utama**
+3. Aktifkan item menu **Lirik**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Kembali ke pemain utama dan ketik **butang barisan audio** beberapa kali untuk menukar paparan dan mencapai skrin **Komen**.
+Kembali ke pemain utama dan ketik **butang barisan audio** beberapa kali untuk menukar paparan dan mencapai skrin **Lirik**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Melihat lirik terbenam, komen atau fail `.lrc` yang disegerakkan dalam **Evermus
 ## Soalan Lazim
 
 {{% ls-details title="Bagaimana saya melihat lirik terbenam di iPhone saya?" closed="true" %}}
-Buka Evermusic, mainkan lagu, ketik Lebih banyak tindakan di pemain skrin penuh, dan pilih Komen. Leret ke tab Lirik Terbenam untuk melihat lirik yang disimpan dalam tag fail audio.
+Buka Evermusic, mainkan lagu, ketik Lebih banyak tindakan di pemain skrin penuh, dan pilih Lirik. Leret ke tab Lirik Terbenam untuk melihat lirik yang disimpan dalam tag fail audio.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah fail LRC dan bagaimana ia berfungsi?" closed="true" %}}

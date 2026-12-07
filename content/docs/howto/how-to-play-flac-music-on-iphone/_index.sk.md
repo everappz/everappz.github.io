@@ -40,7 +40,7 @@ Flacbox je zadarmo na stiahnutie a beží na iPhone, iPade a Macu.
 
 Vyberte si spôsob, ktorý je pre vás najjednoduchší:
 
-- **Wi-Fi Drive** — otvorte Pripojenia, potom Počítač, potom Pripojiť cez Wi-Fi, a pretiahnite súbory z ľubovoľného desktopového prehliadača. Pozrite si [príručku Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+- **Wi-Fi Drive** — otvorte Pripojenia, potom Počítač, potom Pripojiť pomocou Wi-Fi, a pretiahnite súbory z ľubovoľného desktopového prehliadača. Pozrite si [príručku Wi-Fi Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 - **Cloudové úložisko** — pripojte iCloud Drive, Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, Proton Drive a ďalších 20, a potom streamujte priamo z cloudu.
 - **NAS alebo počítač** — pripojte cez SMB, WebDAV, DLNA, FTP, SFTP alebo NFS (Synology, QNAP, WD My Cloud, Time Capsule alebo akékoľvek zdieľanie Samba). Celý zoznam je v [príručke Pripojenia](/docs/guide/flacbox/flacbox-guide-connections).
 - **USB flash disk** — zapojte SanDisk iXpand alebo akúkoľvek externú čítačku a prehrávajte [priamo z disku](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it), bez importovania.
@@ -71,11 +71,11 @@ To je celkovo viac ako 120 formátov, čo pokrýva takmer čokoľvek v modernej 
 
 ## Tri zvukové motory, vrátane motora BASS
 
-Motor prehrávania si môžete vybrať v Nastavenia, potom Prehrávač zvuku, potom Zvukový kodek:
+Motor prehrávania si môžete vybrať v Nastavenia, potom Audio prehrávač, potom Všeobecné, potom Prehrávací modul:
 
-- **System Codec + FFmpeg** — maximálna kompatibilita a stabilita.
-- **FFmpeg** — vynúti cestu FFmpeg, ktorá odomkne korekciu výšky tónu a vlastnú výstupnú vzorkovaciu frekvenciu.
-- **Motor BASS™** — profesionálne jadro prehrávania pridané vo [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odomkne zvukové efekty v reálnom čase, DSP procesor, vizualizér hudby, prehrávanie tracker a MOD a vysokokvalitné prevzorkovanie. Pridáva tiež nezávislé ovládanie výšky tónu (±60 semitónov) a ovládanie tempa (0.1× do 4×).
+- **Štandardný** — maximálna kompatibilita a stabilita.
+- **Univerzálny** — vynúti cestu FFmpeg, ktorá odomkne korekciu výšky tónu a vlastnú výstupnú vzorkovaciu frekvenciu.
+- **Zvukové efekty** — profesionálne jadro prehrávania BASS™ pridané vo [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odomkne zvukové efekty v reálnom čase, DSP procesor, vizualizér hudby, prehrávanie tracker a MOD a vysokokvalitné prevzorkovanie. Pridáva tiež nezávislé ovládanie výšky tónu (±60 semitónov) a ovládanie tempa (0.1× do 4×).
 
 ## 10-pásmový ekvalizér, zosilnenie basov a predzosilňovač
 
@@ -119,7 +119,7 @@ Keď chcete mať svoju hudbu so sebou, zabudovaný správca sťahovania uloží 
 
 - **Organizovaná knižnica** — zoskupená podľa Skladieb, Albumov, Interpretov albumu, Interpretov, Žánrov a Skladateľov, s rýchlym vyhľadávaním, ktoré funguje offline.
 - **Editor ID3 tagov** — opravte neusporiadané metadáta a poškodené kódovania (cyrilika, japončina, čínština) a zapíšte zmeny späť do súboru.
-- **Playlisty** — vytvárajte, meňte poradie, importujte a exportujte M3U, M3U8 a CUE a sprístupnite ich offline.
+- **Zoznamy skladieb** — vytvárajte, meňte poradie, importujte a exportujte M3U, M3U8 a CUE a sprístupnite ich offline.
 - **Apple CarPlay** — vyhradená obrazovka do auta pre knižnicu, cloud, lokálnu a offline hudbu, s ekvalizérom na palube.
 - **AirPlay 2 a Chromecast** — vysielajte na HomePody, Apple TV a reproduktory s podporou Cast.
 - **Nástroje pre audioknihy** — viacero záložiek, nastaviteľná rýchlosť, časovač spánku a pokračovanie z miesta, kde ste prestali.

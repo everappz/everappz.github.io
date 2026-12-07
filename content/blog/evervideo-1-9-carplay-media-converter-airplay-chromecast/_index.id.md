@@ -60,7 +60,7 @@ Video CarPlay menggunakan **pengaturan transcoding AirPlay**, sehingga satu temp
 - **Transkode**: aktifkan untuk mengonversi video yang tidak dapat diputar mobil. Jika dinonaktifkan, hanya file MP4, MOV, dan M4V yang terbuka sebagai video, dan video lain diputar sebagai audio.
 - **Resolusi video**: layar mobil berukuran kecil, jadi 720p atau 480p sering kali sudah cukup dan membuat konversi lebih cepat serta lebih hemat baterai.
 - **Membatasi hingga 30 fps** dan **Akselerasi perangkat keras**: biarkan keduanya aktif untuk pemutaran yang paling lancar.
-- **Mengonversi HDR ke SDR**: aktifkan jika video HDR terlihat terlalu gelap atau pudar di layar mobil.
+- **Konversi HDR ke SDR**: aktifkan jika video HDR terlihat terlalu gelap atau pudar di layar mobil.
 - **Kualitas audio**: bitrate AAC untuk suara yang dikonversi, dari 96 hingga 320 kbps.
 - **Mentranskode semua file**: konversi setiap video, bahkan yang didukung, jika sebuah file berhenti atau gagal diputar.
 
@@ -84,7 +84,7 @@ Evervideo memiliki mesin transcoding bawaan berbasis **FFmpeg**, toolkit media s
 
 ### Beberapa Detail Lainnya
 
-- **HDR ke SDR.** Dengan *Mengonversi HDR ke SDR* aktif, warna HDR10 dan HLG dipetakan nadanya ke warna standar BT.709, sehingga video HDR terlihat benar di TV tanpa HDR.
+- **HDR ke SDR.** Dengan *Konversi HDR ke SDR* aktif, warna HDR10 dan HLG dipetakan nadanya ke warna standar BT.709, sehingga video HDR terlihat benar di TV tanpa HDR.
 - **Ekualiser tertanam.** Apple TV atau Chromecast mendekode stream sendiri, sehingga efek yang berjalan di ponsel Anda tidak akan pernah sampai ke sana. Selama ekualiser audio atau video aktif, Evervideo menambahkan pengaturan ekualiser Anda ke dalam stream yang dikonversi. Saat Anda menggeser penggeser, stream dimulai ulang dari posisi saat ini dengan pengaturan baru.
 - **Pilihan trek tertanam.** Stream yang dikonversi membawa satu trek audio dan satu trek video yang Anda pilih. Memilih trek lain akan memulai ulang konversi dari posisi saat ini.
 - **AirPlay menggunakan pemutar sistem.** Selama AirPlay aktif, Evervideo memutar melalui AVPlayer milik Apple, yang melakukan buffering di depan dan menjaga speaker AirPlay 2 tetap sinkron, serta mempertahankan satu pemutar selama seluruh sesi sehingga koneksi AirPlay tetap terjaga saat file berikutnya dimulai.
@@ -110,7 +110,7 @@ Setiap jenis casting memiliki pengaturan transcoding sendiri, sehingga Anda dapa
 - **Kualitas audio**: bitrate AAC untuk audio yang dikonversi, dari 96 hingga 320 kbps (192 kbps secara default). Nilai yang lebih tinggi terdengar lebih dekat dengan aslinya, tetapi membutuhkan koneksi yang lebih kuat.
 - **Membatasi hingga 30 fps**: video 60 fps paling sulit dikonversi secara real-time. Membatasinya ke 30 fps kira-kira mengurangi separuh beban kerja dan bandwidth.
 - **Akselerasi perangkat keras**: menggunakan perangkat keras video di perangkat Anda untuk mengonversi jauh lebih cepat. Nonaktifkan hanya jika sebuah video gagal diputar.
-- **Mengonversi HDR ke SDR**: video HDR dapat terlihat pudar atau terlalu gelap di beberapa TV. Aktifkan ini untuk memetakan warna HDR ke rentang standar.
+- **Konversi HDR ke SDR**: video HDR dapat terlihat pudar atau terlalu gelap di beberapa TV. Aktifkan ini untuk memetakan warna HDR ke rentang standar.
 - **Mentranskode semua file**: mengonversi setiap file, bahkan yang didukung. Berguna saat video berhenti atau gagal diputar, misalnya video 4K di Chromecast yang hanya mendukung HD.
 - **Cache transcoding**: bagian yang dikonversi disimpan saat casting, sehingga pemutaran ulang dan pengulangan menggunakannya kembali. Anda dapat menghapus cache kapan saja untuk mengosongkan ruang.
 
@@ -167,7 +167,7 @@ Lebih suka mengatur semuanya sendiri? Konfigurasi kustom memberi Anda kendali pe
 - **Laju bingkai**: asli, 24, 30, atau 60 fps.
 - **Kualitas**: Otomatis, Tinggi, Sedang, atau Rendah. *Otomatis* memilih bitrate yang wajar untuk resolusinya.
 - **Audio**: pertahankan trek audio asli tanpa kehilangan kualitas, enkode ulang, atau hapus sepenuhnya.
-- **Mengonversi HDR ke SDR**: memetakan warna HDR ke warna standar, sehingga video HDR dari iPhone terbaru tidak terlihat pudar atau terlalu gelap di layar biasa.
+- **Konversi HDR ke SDR**: memetakan warna HDR ke warna standar, sehingga video HDR dari iPhone terbaru tidak terlihat pudar atau terlalu gelap di layar biasa.
 - **Akselerasi perangkat keras**: aktif secara default; nonaktifkan hanya jika sebuah video gagal dikonversi.
 - **Sampul album**: ambil sampul persegi dari bingkai tengah video.
 
@@ -194,7 +194,7 @@ Preset audio yang sama juga berfungsi untuk file musik dan audio Anda. Konversi 
 
 ### Ekspor dari Foto dan iTunes
 
-Video di **pustaka Foto** dan **pustaka iTunes / Apple Music** Anda kini dapat dikonversi dan diekspor ke file Evervideo Anda. Simpan video dari Foto sebagai MP4 yang lebih kecil untuk dikirim, ubah klip gerak lambat atau HDR menjadi versi yang dapat diputar di mana saja, atau simpan salinan video musik sebagai file biasa yang dapat Anda unggah ke cloud atau pindahkan ke komputer.
+Video di **Perpustakaan Foto** dan **pustaka iTunes / Apple Music** Anda kini dapat dikonversi dan diekspor ke file Evervideo Anda. Simpan video dari Foto sebagai MP4 yang lebih kecil untuk dikirim, ubah klip gerak lambat atau HDR menjadi versi yang dapat diputar di mana saja, atau simpan salinan video musik sebagai file biasa yang dapat Anda unggah ke cloud atau pindahkan ke komputer.
 
 ## Wi-Fi Drive: Tonton dan Dengarkan di Browser Komputer Anda
 
@@ -245,9 +245,9 @@ Layar upgrade kini menampilkan batas gratis dengan jelas, sehingga Anda selalu t
 
 Video yang direkam di iPhone dalam posisi potret atau terbalik kini diputar dengan orientasi yang benar.
 
-### Perbaikan Gambar dalam Gambar dan Tampilan Video
+### Perbaikan Gambar-dalam-Gambar dan Tampilan Video
 
-Kami memperbaiki kasus ketika Gambar dalam Gambar tidak kembali ke pemutar dengan benar dan ketika tampilan video terkadang menghilang. Pemutaran juga lebih stabil saat jendela aplikasi kehilangan fokus.
+Kami memperbaiki kasus ketika Gambar-dalam-Gambar tidak kembali ke pemutar dengan benar dan ketika tampilan video terkadang menghilang. Pemutaran juga lebih stabil saat jendela aplikasi kehilangan fokus.
 
 ### Desain Pengaturan Baru
 

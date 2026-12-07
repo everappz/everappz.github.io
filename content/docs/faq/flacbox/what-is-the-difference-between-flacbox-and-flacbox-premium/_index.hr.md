@@ -32,10 +32,10 @@ Besplatna verzija aplikacije nudi jednokratnu doživotnu kupnju unutar aplikacij
 ## Dijeljenje kupnji između iOS i Mac
 Doživotne kupnje i pretplate dijele se između iOS i Mac, koristeći iCloud za sinkronizaciju ovih informacija. Ako imate premium verziju na iOS uređaju, osigurajte da imate instaliranu najnoviju verziju i da je iCloud omogućen. Pokrenite aplikaciju na iOS-u i pričekajte minutu da se informacije o kupnji učitaju na iCloud.
 
-Možete i pokušati pritisnuti gumb "Obnovi kupnje" u postavkama aplikacije. Nakon toga, instalirajte najnoviju verziju aplikacije iz App Storea na Mac i pokrenite aplikaciju. Osigurajte da imate internetsku vezu i da koristite isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
+Možete i pokušati pritisnuti gumb "Vratiti kupnje" u postavkama aplikacije. Nakon toga, instalirajte najnoviju verziju aplikacije iz App Storea na Mac i pokrenite aplikaciju. Osigurajte da imate internetsku vezu i da koristite isti iCloud i App Store račun na Macu koji ste koristili na iOS uređaju. Pričekajte minutu da aplikacija preuzme informacije o kupnji s iClouda. Premium verzija trebala bi se automatski aktivirati na Macu.
 
 ## Obnova na novom iOS uređaju
-Za obnovu kupnje na novom uređaju, koristite izbornik "Obnovi kupnje". Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnje i osigurajte da je iCloud omogućen.
+Za obnovu kupnje na novom uređaju, koristite izbornik "Vratiti kupnje". Vidjet ćete popis kupnji. Ako ne vidite sve kupnje, provjerite je li uređaj povezan s istim iTunes računom koji je korišten za kupnje i osigurajte da je iCloud omogućen.
 
 {{< figure
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-restore-purchases.webp"
@@ -50,17 +50,6 @@ Nakon nadogradnje aplikacije, vidjet ćete zaslon Premium statusa s detaljima tr
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-you-are-using-premium.webp"
   alt="Flacbox You Are Using Premium"
   caption="Flacbox You Are Using Premium"
-  width="600"
->}}
-
-## Isprobajte Premium besplatno
-
-Osim toga, postoji vremenski ograničena prilika za "**Isprobaj Premium besplatno**". Toj značajci možete pristupiti putem izbornika "Isprobaj Premium besplatno". Jednostavnim gledanjem oglasa ili širenjem riječi o aplikaciji prijateljima, možete otključati Premium verziju besplatno tijekom ovog promotivnog razdoblja. To vam pruža priliku da iskusite premium značajke bez ikakve financijske obveze.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
   width="600"
 >}}
 

@@ -20,7 +20,7 @@ readingTime: 8
 ---
 
 
-The **Media Library** is the heart of Evervideo. It brings every video and music file you can access — from connected cloud services, NAS shares, downloaded files, your **Photos library**, and the **Music library** — into a single, searchable hub. You can browse by Albums, Genres, Playlists, Recents, Favorites, All Videos, and Unplayed Videos, and Evervideo automatically tracks **watch progress** so you can resume any title exactly where you left off.
+The **Library** is the heart of Evervideo. It brings every video and music file you can access — from connected cloud services, NAS shares, downloaded files, your **Photos library**, and the **Music library** — into a single, searchable hub. You can browse by Albums, Genres, Playlists, Recents, Favorites, All Videos, and Unplayed Videos, and Evervideo automatically tracks **watch progress** so you can resume any title exactly where you left off.
 
 You have two ways to add media to your library: **manual addition** (you pick exactly what gets added) or **automatic synchronization** (Evervideo scans designated cloud folders and adds new files automatically as they appear).
 
@@ -30,13 +30,13 @@ You have two ways to add media to your library: **manual addition** (you pick ex
 
 ## Manual Addition
 
-To manually add videos and music, tap the **Add Media** icon in the top-left corner and pick folders or files from a connected cloud storage service, a NAS share, a media server, or files located on your device. When you add files to the library, only **links** to them are created — the actual content stays in its original location to save valuable disk space. If you want to make media available offline, use the **Download** action from the options menu or enable **Offline Mode** for folders, albums, genres, or playlists.
+To manually add videos and music, tap the **Add Multimedia Files** icon in the top-left corner and pick folders or files from a connected cloud storage service, a NAS share, a media server, or files located on your device. When you add files to the library, only **links** to them are created — the actual content stays in its original location to save valuable disk space. If you want to make media available offline, use the **Download** action from the options menu or enable **Offline Mode** for folders, albums, genres, or playlists.
 
 On Mac, you can also drag-and-drop files into the library window.
 
 ## Continue Playback
 
-Restore the player state from the last saved position if **Save Player State** is enabled in Settings → Player → General. Once enabled, a **Continue Playback** button appears at the top of every folder, album, genre, and playlist screen — tap it to jump straight back to the exact video and position you last left.
+Restore the playback queue from the last saved position if **Save Playback Queue** is enabled in Settings → Multimedia Player → General. Once enabled, a **Continue Playback** button appears at the top of every folder, album, genre, and playlist screen — tap it to jump straight back to the exact video and position you last left.
 
 Evervideo also tracks per-file playback progress so that even when you didn't use Continue Playback, every video in a list shows a small progress bar indicating how much you've already watched. This makes long TV shows, lecture series, and tutorial collections especially easy to manage.
 
@@ -44,7 +44,7 @@ Evervideo also tracks per-file playback progress so that even when you didn't us
 
 All the videos in your library are thoughtfully grouped by source type. You can filter videos by location using the **More Actions** button in the top-right corner and selecting **Filter**.
 
-### Online Videos
+### Online Files
 
 This section shows videos from your connected cloud storage services, NAS shares, and media servers (Plex / Jellyfin / Emby / Subsonic / Navidrome). The videos here are streamed on demand; nothing takes up local storage until you explicitly download them or enable offline mode for the containing folder.
 
@@ -69,9 +69,9 @@ Evervideo can browse and play every video stored in your iOS Photos library — 
 
 This means you don't have to copy anything out of Photos to watch it in Evervideo with subtitles, Picture-in-Picture, the equalizer, or Chromecast.
 
-### iOS Music Library
+### iTunes Library
 
-Evervideo also reads videos from the Music app library (anything you've purchased from iTunes, ripped from your own DVDs, or added through Apple Music's offline downloads where applicable). You can browse by Albums, Genres, and Playlists — without copying or transcoding.
+Evervideo also reads videos from the Music app library (anything you've purchased from iTunes, ripped from your own DVDs, or added through Apple Music's offline downloads where applicable). You can browse by All Audios, All Videos, Short / Medium / Long Videos, Movies, TV Shows, Video Podcasts, Music Videos, Educational Videos, Home Videos, Albums, Genres, and Playlists — without copying or transcoding.
 
 ## Categories
 
@@ -89,11 +89,11 @@ These categories help you organize your videos by metadata. When you add videos 
 - **Recents** — videos you've recently played.
 - **Favorites** — videos you've marked as favorites.
 
-If you don't see all your titles, ensure the app has scanned every file. You can check the scanning progress in Settings → Media Library → Metadata Reading → Number of Processed Files.
+If you don't see all your titles, ensure the app has scanned every file. You can check the scanning progress in Settings → Library → Metadata Scan → Files Processed in Library.
 
 ## Recents
 
-This section displays all recently played videos with their last playback position, so you can resume any of them with one tap. You can change how many entries the list keeps in Settings → Media Library → Recents → Change List Size, and export the list to M3U / CSV / TXT to back up your watch history.
+This section displays all recently played videos with their last playback position, so you can resume any of them with one tap. You can change how many entries the list keeps in Settings → Library → Recents → Number of Items in the List, and export the list to M3U / CSV / TXT to back up your watch history.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Recents — Recently Watched Videos" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -134,12 +134,11 @@ Each video in your library has a menu of more actions, accessed by tapping the t
 - **Add to Playlist** — adds the video to a playlist.
 - **Add to Favorites** — marks the video as a favorite.
 - **Download** — saves the video to local files for offline playback.
-- **Edit Tags** — opens the built-in tag editor to fix missing metadata.
 - **Show in Folder** — reveals the folder where the video file is stored.
 - **Show in Finder** — for files imported from your Mac, reveals the folder in macOS Finder.
 - **Open In** — exports the video file to another app.
-- **Delete from Cloud Service** — removes the file from both the media library and cloud storage. **This action is irreversible.**
-- **Delete from Media Library** — deletes the video from your library, but the file remains in storage. If automatic sync is enabled and the file exists on the remote storage, it will reappear after a sync.
+- **Delete from Cloud Storage** — removes the file from both the library and cloud storage. **This action is irreversible.**
+- **Delete from Library** — deletes the video from your library, but the file remains in storage. If automatic sync is enabled and the file exists on the remote storage, it will reappear after a sync.
 
 ### For Collections (Albums, Genres, Playlists)
 
@@ -150,8 +149,8 @@ Each video in your library has a menu of more actions, accessed by tapping the t
 - **Enable Offline Mode** — downloads videos from the collection to local files. New items added on the server are downloaded automatically.
 - **Edit Image** — change the cover image for the collection.
 - **Add to Archive** — bundle the entire collection into a single ZIP (Premium).
-- **Export Songs List** — export the collection to M3U, CSV, or TXT.
-- **Delete from Media Library** — removes the collection from the library but does not delete the source files.
+- **Export List** — export the collection to M3U, CSV, or TXT.
+- **Delete from Library** — removes the collection from the library but does not delete the source files.
 
 ## Selection Mode
 
@@ -161,6 +160,6 @@ You can activate selection mode using the **More Actions** button in the top-rig
 
 Tap More Actions → Settings to configure your media library preferences — including metadata reading speed, online and offline sync folders, library presentation style, album cover quality and search, playlist duplicate behavior, recents list size, and favorites simultaneous editing. See the [Settings guide](/docs/guide/evervideo/evervideo-guide-settings/) for the full breakdown.
 
-## Delete Media Library
+## Delete Library
 
-In Settings → Media Library → Delete Library, you can erase the media library database. Your video files on storage are left untouched.
+In Settings → Library → Delete Library, you can erase the library database. Your video files on storage are left untouched.

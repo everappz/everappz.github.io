@@ -28,7 +28,7 @@ keywords: ["วิธีเล่นเพลงในเครื่องบ�
 
 ## ขั้นตอนที่ 2: เล่นไฟล์ในเครื่องบนอุปกรณ์ของคุณ
 
-หลังจากติดตั้งแอปพลิเคชันแล้ว ให้เปิดหน้าจอ "Local Files" และเลื่อนลงไปที่ส่วน "Files on this iPhone" จากตรงนั้น เลือก "Open files..." หากคุณต้องการเลือกไฟล์เสียงหลายไฟล์ หรือ "Open folder..." หากคุณต้องการเลือกโฟลเดอร์เพลง แอปจะสแกนเนื้อหาของโฟลเดอร์ และไฟล์เสียงทั้งหมดที่พบจะถูกเลือก
+หลังจากติดตั้งแอปพลิเคชันแล้ว ให้เปิดหน้าจอ "ไฟล์ในเครื่อง" และเลื่อนลงไปที่ส่วน "ไฟล์บน iPhone" จากตรงนั้น เลือก "เปิดไฟล์..." หากคุณต้องการเลือกไฟล์เสียงหลายไฟล์ หรือ "เปิดโฟลเดอร์..." หากคุณต้องการเลือกโฟลเดอร์เพลง แอปจะสแกนเนื้อหาของโฟลเดอร์ และไฟล์เสียงทั้งหมดที่พบจะถูกเลือก
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ec30fd738d6b46eb9dba21f51c7f1f3e~mv2.png" alt="evermusic local files screen" width="400" >}}
 
@@ -40,25 +40,25 @@ keywords: ["วิธีเล่นเพลงในเครื่องบ�
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_40b43e5713954f10a2f8843abed491d7~mv2.png" alt="music folder content" width="400" >}}
 
-หรือหากคุณเลือก "Open files..." ตั้งแต่แรก ให้เลือกไฟล์ที่ต้องการเปิดแล้วแตะ "Open" เพื่อยืนยันการเลือกของคุณ
+หรือหากคุณเลือก "เปิดไฟล์..." ตั้งแต่แรก ให้เลือกไฟล์ที่ต้องการเปิดแล้วแตะ "Open" เพื่อยืนยันการเลือกของคุณ
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_af4a7b0543444fe6adac9f33403c1153~mv2.png" alt="selected audio files" width="400" >}}
 
-หลังจากแตะ "Open" เครื่องเล่นเสียงแบบเต็มหน้าจอจะปรากฏขึ้น และไฟล์จะถูกเพิ่มลงในคิวของเครื่องเล่น ไฟล์เหล่านี้จะเล่นโดยตรงจากตำแหน่งที่เลือกโดยไม่ถูกคัดลอกไปยังบันเดิลของแอปพลิเคชัน หากคุณต้องการคัดลอกไฟล์ไปยังแอปพลิเคชันทุกครั้งที่เปิด ให้ไปที่**การตั้งค่า** - "File manager" - "Copy files during opening" แล้วเลือก "Always copy files during opening"
+หลังจากแตะ "Open" เครื่องเล่นเสียงแบบเต็มหน้าจอจะปรากฏขึ้น และไฟล์จะถูกเพิ่มลงในคิวของเครื่องเล่น ไฟล์เหล่านี้จะเล่นโดยตรงจากตำแหน่งที่เลือกโดยไม่ถูกคัดลอกไปยังบันเดิลของแอปพลิเคชัน หากคุณต้องการคัดลอกไฟล์ไปยังแอปพลิเคชันทุกครั้งที่เปิด ให้ไปที่**การตั้งค่า** - "ตัวจัดการไฟล์" - "เมื่อเปิดไฟล์ภายนอกในแอปนี้" แล้วเลือก "คัดลอกไฟล์เสมอเมื่อเปิด"
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_38eec9a335904d1899f47e89a6e78287~mv2.png" alt="audio player" width="400" >}}
 
 ## ขั้นตอนที่ 3: เพิ่มโฟลเดอร์จากอุปกรณ์ของคุณไปยังรายการโปรดเพื่อเข้าถึงอย่างรวดเร็ว
 
-คุณสามารถทำให้กระบวนการง่ายขึ้นโดยการเพิ่มโฟลเดอร์จากอุปกรณ์ของคุณไปยัง**รายการโปรด** ด้วยวิธีนี้ คุณไม่จำเป็นต้องทำซ้ำขั้นตอนข้างต้นทุกครั้งที่ต้องการเล่นเพลง ให้เปิดหน้าจอ "Local Files" และเลื่อนไปที่ส่วน "Quick access" แตะ**รายการโปรด**เพื่อเข้าถึงหน้าจอ "Favorite files"
+คุณสามารถทำให้กระบวนการง่ายขึ้นโดยการเพิ่มโฟลเดอร์จากอุปกรณ์ของคุณไปยัง**รายการโปรด** ด้วยวิธีนี้ คุณไม่จำเป็นต้องทำซ้ำขั้นตอนข้างต้นทุกครั้งที่ต้องการเล่นเพลง ให้เปิดหน้าจอ "ไฟล์ในเครื่อง" และเลื่อนไปที่ส่วน "การเข้าถึงอย่างรวดเร็ว" แตะ**รายการโปรด**เพื่อเข้าถึงหน้าจอ "ไฟล์โปรด"
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_4ce5bbe2e4f5407f9f30fd520de2c7fa~mv2.png" alt="favorites, recents, quick access section" width="400" >}}
 
-แตะปุ่ม**ดำเนินการเพิ่มเติม** (แทนด้วยจุดสามจุด) ที่มุมขวาบนและเลือกรายการเมนู "Add folder"
+แตะปุ่ม**ดำเนินการเพิ่มเติม** (แทนด้วยจุดสามจุด) ที่มุมขวาบนและเลือกรายการเมนู "เพิ่มโฟลเดอร์"
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_f662e350a6ac4b568913e0a8d2ab92e9~mv2.png" alt="add favorite folder" width="400" >}}
 
-แตะ "Files on this iPhone" เพื่อเปิดตัวเลือกไฟล์ของระบบ
+แตะ "ไฟล์บน iPhone" เพื่อเปิดตัวเลือกไฟล์ของระบบ
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_5e2625989c6d4bf7ad45e747b42ef6ba~mv2.png" alt="select folder for favorites" width="400" >}}
 
@@ -66,7 +66,7 @@ keywords: ["วิธีเล่นเพลงในเครื่องบ�
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_10affade5c9b4bdd95ddea26088a38cf~mv2.png" alt="files picker" width="400" >}}
 
-โฟลเดอร์ของคุณจะถูกเพิ่มไปยัง "Favorite files" ทำให้คุณเข้าถึงเพลงของคุณได้อย่างรวดเร็ว
+โฟลเดอร์ของคุณจะถูกเพิ่มไปยัง "ไฟล์โปรด" ทำให้คุณเข้าถึงเพลงของคุณได้อย่างรวดเร็ว
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_e495cae3bfc7456fb13de1e3d13f0682~mv2.png" alt="folder added to favorites" width="400" >}}
 
@@ -74,19 +74,19 @@ keywords: ["วิธีเล่นเพลงในเครื่องบ�
 
 หากคุณต้องการทำมากกว่าแค่เล่นไฟล์เสียงบน iPhone หรือ iPad และต้องการจัดระเบียบภายในคลังเพลง ให้ทำตามขั้นตอนเหล่านี้:
 
-1. เปิดหน้าจอ "Music library"
+1. เปิดหน้าจอ "คลัง"
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_2f9f0ff8b353456399e0880c19345b60~mv2.png" alt="music library screen" width="400" >}}
 
-2. แตะปุ่มจุดสามจุดที่มุมขวาบนแล้วเลือก "+ Add music"
+2. แตะปุ่มจุดสามจุดที่มุมขวาบนแล้วเลือก "+ เพิ่มไฟล์"
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_517389cdad0743b398749db38927df99~mv2.png" alt="more actions menu for music library" width="400" >}}
 
-3. บนหน้าจอถัดไป เลือกรายการเมนู "Local files"
+3. บนหน้าจอถัดไป เลือกรายการเมนู "ไฟล์ในเครื่อง"
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_ac4887b4731142c2b860605523fa1355~mv2.png" alt="local files chooser" width="400" >}}
 
-4. เลื่อนลงไปที่ส่วน "Files on this iPhone" แล้วแตะ "Open files..."
+4. เลื่อนลงไปที่ส่วน "ไฟล์บน iPhone" แล้วแตะ "เปิดไฟล์..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_382f77bc69ef4ece98ec7dcb383f9eba~mv2.png" alt="open files section" width="400" >}}
 
@@ -108,11 +108,11 @@ keywords: ["วิธีเล่นเพลงในเครื่องบ�
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_282c085da817422f90638b4312849658~mv2.png" alt="create new playlist - enter a name" width="400" >}}
 
-5. บนหน้าจอถัดไป เลือกตัวเลือก "Local files"
+5. บนหน้าจอถัดไป เลือกตัวเลือก "ไฟล์ในเครื่อง"
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d96d75b3ba334eb48665ae170aebffeb~mv2.png" alt="add songs to playlist - select sources" width="400" >}}
 
-6. เลื่อนลงไปที่ส่วน "Files on this iPhone" แล้วแตะ "Open files..."
+6. เลื่อนลงไปที่ส่วน "ไฟล์บน iPhone" แล้วแตะ "เปิดไฟล์..."
 
    {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_d20cf14ed00f402b819060a3b99ed61e~mv2.png" alt="local files chooser screen" width="400" >}}
 
@@ -135,7 +135,7 @@ Evermusic เล่น MP3, WAV, AAC, M4A และรูปแบบมาต�
 {{% /ls-details %}}
 
 {{% ls-details title="แอปเหล่านี้คัดลอกไฟล์ไปยังที่จัดเก็บของแอปหรือไม่?" closed="true" %}}
-โดยค่าเริ่มต้น ไฟล์จะเล่นจากตำแหน่งเดิมโดยไม่ถูกคัดลอก หากต้องการเปลี่ยนพฤติกรรมนี้ ให้เปิดใช้งาน "Always copy files during opening" ใน**การตั้งค่า** > File manager
+โดยค่าเริ่มต้น ไฟล์จะเล่นจากตำแหน่งเดิมโดยไม่ถูกคัดลอก หากต้องการเปลี่ยนพฤติกรรมนี้ ให้เปิดใช้งาน "คัดลอกไฟล์เสมอเมื่อเปิด" ใน**การตั้งค่า** > ตัวจัดการไฟล์
 {{% /ls-details %}}
 
 {{% ls-details title="ฉันสามารถจัดระเบียบเพลงในเครื่องตามศิลปินและอัลบั้มได้หรือไม่?" closed="true" %}}

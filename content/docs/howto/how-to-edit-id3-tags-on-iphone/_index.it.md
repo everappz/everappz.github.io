@@ -60,7 +60,7 @@ Attendi che il file venga scaricato nella cache e appaia la schermata di modific
 
 ## Modifica i tag  
 
-Nella schermata 'Editor tag', modifica i campi dei metadati come Titolo, Artista, Album, Anno, Commento, Numero traccia, Genere.   
+Nella schermata 'Editor dei tag audio', modifica i campi dei metadati come Titolo, Artista, Album, Anno, Commento, Numero traccia, Genere.   
 
 Una volta terminata la modifica, tocca il pulsante 'Salva' per salvare le modifiche.
 
@@ -86,7 +86,7 @@ Puoi modificare i tag audio per i file archiviati **direttamente sul tuo disposi
 {{< ls-card title="" subtitle="File su questo dispositivo" image="/docs/howto/how-to-edit-id3-tags-on-iphone/local_files.webp" >}}
 {{< /cards >}}
 
-- Tocca **"Connetti una cartella"**.
+- Tocca **"Connettere una cartella"**.
 
 - Nel selettore cartelle, scegli la directory a cui vuoi accedere e tocca **"Apri"** per confermare.
 
@@ -151,7 +151,7 @@ Cancella tutti i campi dei metadati di un file. Utile quando si ricomincia da ze
 
 ## Impostazioni editor tag
 
-Naviga su **Impostazioni → Editor tag** per personalizzare il comportamento.
+Naviga su **Impostazioni → Editor dei tag audio** per personalizzare il comportamento.
 
 ### Ridimensionamento copertina album
 
@@ -161,10 +161,10 @@ Seleziona come le copertine degli album devono essere ridimensionate quando veng
 
 Puoi controllare come l'app aggiorna i metadati per i file audio archiviati nei servizi cloud:
 
-- **Mostra messaggio di conferma**  
+- **Mostrare messaggio di conferma**  
 Chiedi prima di applicare modifiche ai metadati dei file cloud.
 
-- **Aggiorna automaticamente i metadati del file**  
+- **Aggiornare automaticamente i metadati del file**  
 Salva le modifiche ai metadati nel file cloud automaticamente dopo la modifica.
 
 - **Non aggiornare i metadati del file**  
@@ -174,7 +174,7 @@ Salta l'aggiornamento dei file cloud — le modifiche verranno applicate solo lo
 
 Scegli cosa succede alle copie locali scaricate dei file cloud dopo la modifica:
 
-- **Elimina sempre il file scaricato**  
+- **Eliminare sempre il file scaricato**  
   Rimuovi la copia locale dopo aver salvato le modifiche.
 
 - **Non eliminare il file scaricato**  

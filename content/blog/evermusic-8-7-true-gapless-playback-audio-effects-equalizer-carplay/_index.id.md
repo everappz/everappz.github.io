@@ -1,7 +1,7 @@
 ---
 title: "Evermusic 8.7: Pemutaran Tanpa Jeda Sesungguhnya, Efek Audio, Normalisasi Volume, Equalizer yang Didesain Ulang"
 date: 2026-07-05
-description: "Evermusic 8.7 untuk iPhone, iPad, dan Mac menambahkan pemutaran tanpa jeda yang sesungguhnya, lima efek audio studio (Reverb, Delay, Distorsi, Kompresor, Crossfeed), normalisasi volume EBU R128, equalizer 10-band yang didesain ulang dengan impor/ekspor preset, mesin streaming AVAudioEngine yang dibangun ulang dengan dukungan FLAC dan Ogg Vorbis, serta CarPlay dan Sedang Diputar yang lebih cepat dan akurat."
+description: "Evermusic 8.7 untuk iPhone, iPad, dan Mac menambahkan pemutaran tanpa jeda yang sesungguhnya, lima efek audio studio (Reverb, Delay, Distortion, Compressor, Crossfeed), normalisasi volume EBU R128, equalizer 10-band yang didesain ulang dengan impor/ekspor preset, mesin streaming AVAudioEngine yang dibangun ulang dengan dukungan FLAC dan Ogg Vorbis, serta CarPlay dan Sedang Diputar yang lebih cepat dan akurat."
 keywords: ["Evermusic 8.7", "pembaruan Evermusic", "pemutaran tanpa jeda sesungguhnya iPhone", "pemutar musik tanpa jeda iOS", "pemutaran tanpa jeda CarPlay", "efek audio pemutar musik iPhone", "reverb delay distorsi kompresor crossfeed iOS", "crossfeed headphone iOS", "normalisasi volume iPhone", "normalisasi kekerasan pemutar musik", "normalisasi EBU R128 iOS", "alternatif replay gain iPhone", "equalizer 10-band iPhone", "equalizer grafis aplikasi iOS", "impor ekspor preset equalizer", "pemutar FLAC iPhone", "pemutar Ogg Vorbis iOS", "pemutar musik lossless iPhone 2026", "pemutar musik AVAudioEngine", "pemutar musik CarPlay iPhone", "akurasi Sedang Diputar layar kunci", "pemutar musik cloud iOS 2026"]
 tags: ["Evermusic", "Evermusic 8.7", "Pemutaran Tanpa Jeda", "Efek Audio", "Reverb", "Delay", "Distorsi", "Kompresor", "Crossfeed", "Normalisasi Volume", "EBU R128", "Equalizer", "FLAC", "Ogg Vorbis", "CarPlay", "Sedang Diputar", "Liquid Glass", "Yang Baru"]
 cascade:
@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**Ringkasan:** [Evermusic 8.7](/products/evermusic) adalah rilis yang berfokus pada kualitas suara untuk iPhone, iPad, dan Mac. Rilis ini menghadirkan **pemutaran tanpa jeda yang sesungguhnya** (tanpa jeda, klik, atau bunyi antar lagu), satu set lengkap **efek audio studio** — Reverb, Delay, Distorsi, Kompresor, dan Crossfeed — serta **normalisasi volume EBU R128** yang menjaga kekerasan tetap konsisten dari lagu ke lagu tanpa tag ReplayGain. **Equalizer 10-band** didesain ulang dengan slider baru, peralihan preset yang lebih cepat, preset kustom yang dapat Anda impor dan ekspor, serta tata letak lanskap dan iPad yang lebih baik. Di balik layar, **mesin streaming AVAudioEngine yang dibangun ulang** meningkatkan keandalan dan dukungan format, termasuk **FLAC** dan **Ogg Vorbis**. **CarPlay** dan **Sedang Diputar** lebih cepat dan lebih akurat di Layar Kunci, di mobil, dan dari remote headphone.
+**Ringkasan:** [Evermusic 8.7](/products/evermusic) adalah rilis yang berfokus pada kualitas suara untuk iPhone, iPad, dan Mac. Rilis ini menghadirkan **pemutaran tanpa jeda yang sesungguhnya** (tanpa jeda, klik, atau bunyi antar lagu), satu set lengkap **efek audio studio** — Reverb, Delay, Distortion, Compressor, dan Crossfeed — serta **normalisasi volume EBU R128** yang menjaga kekerasan tetap konsisten dari lagu ke lagu tanpa tag ReplayGain. **Equalizer 10-band** didesain ulang dengan slider baru, peralihan preset yang lebih cepat, preset kustom yang dapat Anda impor dan ekspor, serta tata letak lanskap dan iPad yang lebih baik. Di balik layar, **mesin streaming AVAudioEngine yang dibangun ulang** meningkatkan keandalan dan dukungan format, termasuk **FLAC** dan **Ogg Vorbis**. **CarPlay** dan **Sedang Diputar** lebih cepat dan lebih akurat di Layar Kunci, di mobil, dan dari remote headphone.
 
 ---
 
@@ -40,19 +40,19 @@ Setiap efek dilengkapi dengan **pustaka preset yang dikurasi** untuk memberi And
 
 ### Reverb
 
-Menambahkan kesan ruang, dari kamar yang rapat hingga katedral. Dibangun di atas `AVAudioUnitReverb` milik Apple, menawarkan **13 preset ruang** (Kamar Kecil, Aula Sedang, Plate, Katedral, dan lainnya) plus kontrol **mix wet/dry** dari 0 hingga 100% sehingga Anda memutuskan seberapa banyak ruang yang ditambahkan.
+Menambahkan kesan ruang, dari kamar yang rapat hingga katedral. Dibangun di atas `AVAudioUnitReverb` milik Apple, menawarkan **13 preset ruang** (Small Room, Medium Hall, Plate, Cathedral, dan lainnya) plus kontrol **mix wet/dry** dari 0 hingga 100% sehingga Anda memutuskan seberapa banyak ruang yang ditambahkan.
 
 ### Delay (Gema)
 
 Gema klasik dengan **10 preset** — Slapback, Tape Echo, Dub, Ambient, dan lainnya. Anda dapat mengatur **waktu delay** (hingga 2 detik), **feedback** (berapa banyak pengulangan), **cutoff low-pass** untuk menghangatkan pengulangan, dan **mix wet/dry**.
 
-### Distorsi
+### Distortion
 
 Dari tekstur halus hingga penghancuran lo-fi penuh, digerakkan oleh `AVAudioUnitDistortion` dengan **22 preset karakter** (Bit Brush, Cellphone Concert, Radio Tower, dan lainnya), kontrol drive **pre-gain**, dan mix wet/dry sehingga Anda dapat memadukan efek kembali ke sinyal bersih.
 
-### Kompresor
+### Compressor
 
-Prosesor dinamika (`AUDynamicsProcessor` milik Apple) yang meratakan bagian keras dan pelan. Ia menampilkan set kontrol profesional lengkap — **ambang, rasio/headroom, attack, release, ekspansi, dan makeup gain** — dengan **10 preset** yang disetel untuk situasi nyata: Suara / Podcast, Larut Malam, Dialog Film, Penyesuaian Streaming, dan Kekerasan Maksimum di antaranya.
+Prosesor dinamika (`AUDynamicsProcessor` milik Apple) yang meratakan bagian keras dan pelan. Ia menampilkan set kontrol profesional lengkap — **ambang, rasio/headroom, attack, release, ekspansi, dan makeup gain** — dengan **10 preset** yang disetel untuk situasi nyata: Voice / Podcast, Late Night, Movie Dialog, Streaming Match, dan Maximum Loudness di antaranya.
 
 ### Crossfeed
 
@@ -66,14 +66,14 @@ Tidak seperti ReplayGain, ia **tidak** memerlukan tag apa pun pada file Anda dan
 
 Empat preset mencakup kasus umum:
 
-- **Ringan** — perataan lembut (target −20 LUFS).
-- **Standar** — bawaan, kekerasan gaya streaming (target −16 LUFS, hingga +12 dB peningkatan untuk lagu yang pelan).
-- **Kuat** — pencocokan agresif untuk pustaka yang sangat beragam (target −14 LUFS).
-- **Malam** — lebih pelan dan konsisten untuk mendengarkan malam hari dengan volume rendah (target −23 LUFS).
+- **Light** — perataan lembut (target −20 LUFS).
+- **Standard** — bawaan, kekerasan gaya streaming (target −16 LUFS, hingga +12 dB peningkatan untuk lagu yang pelan).
+- **Strong** — pencocokan agresif untuk pustaka yang sangat beragam (target −14 LUFS).
+- **Night** — lebih pelan dan konsisten untuk mendengarkan malam hari dengan volume rendah (target −23 LUFS).
 
 Anda tidak perlu lagi mengatur volume di antara lagu.
 
-## Equalizer yang Didesain Ulang
+## Ekualiser yang Didesain Ulang
 
 **Equalizer grafis 10-band** Evermusic mendapatkan desain ulang penuh. Band mencakup **32 Hz hingga 16 kHz** (32, 64, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz), masing-masing dapat disesuaikan dari **−12 dB hingga +12 dB** dalam langkah halus 0,1 dB, dengan **preamp** dari −24 dB hingga +24 dB untuk mencegah clipping saat Anda meningkatkan.
 
@@ -118,7 +118,7 @@ Layar yang benar-benar Anda lihat saat mendengarkan — **Layar Kunci**, **CarPl
 Evermusic 8.7 dibangun di sekitar satu gagasan: **musik Anda harus terdengar sebaik mungkin, di sumber apa pun.**
 
 1. **Album utuh, sebagaimana dimaksudkan.** Pemutaran tanpa jeda yang sesungguhnya berarti set live, DJ mix, dan album konsep akhirnya diputar sebagaimana sang seniman me-master-nya.
-2. **Studio di saku Anda.** Reverb, Delay, Distorsi, Kompresor, Crossfeed, equalizer yang didesain ulang, dan normalisasi kekerasan memberi Anda kontrol nyata atas suara Anda, bukan sekadar sakelar hidup/mati.
+2. **Studio di saku Anda.** Reverb, Delay, Distortion, Compressor, Crossfeed, equalizer yang didesain ulang, dan normalisasi kekerasan memberi Anda kontrol nyata atas suara Anda, bukan sekadar sakelar hidup/mati.
 3. **Pengalaman yang sama di mana-mana.** File lokal, drive cloud, server media, dan radio internet semuanya berjalan melalui mesin yang sama yang dibangun ulang, dengan Sedang Diputar yang akurat dan CarPlay yang lebih cepat di atasnya.
 
 ## Dapatkan Evermusic 8.7
@@ -130,7 +130,7 @@ Jika Anda menikmati aplikasinya, mohon berikan peringkat di App Store — ini be
 ## Pertanyaan yang Sering Diajukan
 
 {{% ls-details title="Apa yang baru di Evermusic 8.7?" closed="true" %}}
-Evermusic 8.7 menambahkan pemutaran tanpa jeda yang sesungguhnya, lima efek audio studio (Reverb, Delay, Distorsi, Kompresor, dan Crossfeed), normalisasi volume EBU R128, equalizer 10-band yang didesain ulang dengan preset kustom dan impor/ekspor, mesin streaming AVAudioEngine yang dibangun ulang dengan dukungan format yang ditingkatkan (termasuk FLAC dan Ogg Vorbis), CarPlay dan Sedang Diputar yang lebih cepat dan akurat, pembaruan desain Liquid Glass, widget Layar Utama yang disegarkan, serta perbaikan bug dan lokalisasi.
+Evermusic 8.7 menambahkan pemutaran tanpa jeda yang sesungguhnya, lima efek audio studio (Reverb, Delay, Distortion, Compressor, dan Crossfeed), normalisasi volume EBU R128, equalizer 10-band yang didesain ulang dengan preset kustom dan impor/ekspor, mesin streaming AVAudioEngine yang dibangun ulang dengan dukungan format yang ditingkatkan (termasuk FLAC dan Ogg Vorbis), CarPlay dan Sedang Diputar yang lebih cepat dan akurat, pembaruan desain Liquid Glass, widget Layar Utama yang disegarkan, serta perbaikan bug dan lokalisasi.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah Evermusic memiliki pemutaran tanpa jeda yang sesungguhnya?" closed="true" %}}
@@ -138,7 +138,7 @@ Ya. Mulai dari Evermusic 8.7, pemutaran benar-benar tanpa jeda: tidak ada jeda, 
 {{% /ls-details %}}
 
 {{% ls-details title="Efek audio apa saja yang disertakan Evermusic 8.7?" closed="true" %}}
-Lima efek real-time: **Reverb** (13 preset ruang, mix wet/dry), **Delay/Gema** (10 preset dengan waktu delay, feedback, low-pass, dan mix), **Distorsi** (22 preset karakter dengan pre-gain dan mix), **Kompresor** (prosesor dinamika lengkap dengan ambang, rasio, attack, release, ekspansi, dan makeup gain, plus 10 preset), dan **Crossfeed** (crossfeed headphone Bauer bs2b dengan kontrol level dan cutoff serta 6 preset). Setiap efek dilengkapi dengan preset yang dikurasi, dan pengaturan kustom Anda diingat antar sesi.
+Lima efek real-time: **Reverb** (13 preset ruang, mix wet/dry), **Delay/Gema** (10 preset dengan waktu delay, feedback, low-pass, dan mix), **Distortion** (22 preset karakter dengan pre-gain dan mix), **Compressor** (prosesor dinamika lengkap dengan ambang, rasio, attack, release, ekspansi, dan makeup gain, plus 10 preset), dan **Crossfeed** (crossfeed headphone Bauer bs2b dengan kontrol level dan cutoff serta 6 preset). Setiap efek dilengkapi dengan preset yang dikurasi, dan pengaturan kustom Anda diingat antar sesi.
 {{% /ls-details %}}
 
 {{% ls-details title="Apa itu Crossfeed dan mengapa saya menggunakannya?" closed="true" %}}
@@ -146,7 +146,7 @@ Crossfeed memadukan sedikit jumlah yang difilter dari setiap kanal stereo ke kan
 {{% /ls-details %}}
 
 {{% ls-details title="Bagaimana cara kerja normalisasi volume di Evermusic?" closed="true" %}}
-Evermusic 8.7 mengukur kekerasan yang dirasakan dari setiap lagu menggunakan standar EBU R128 (ITU-R BS.1770) secara real-time dan dengan lembut menyesuaikan level menuju target yang konsisten sehingga lagu tidak melonjak dalam volume. Ia tidak memerlukan tag ReplayGain dan tidak mengubah file Anda. Tersedia empat preset — Ringan (−20 LUFS), Standar (−16 LUFS), Kuat (−14 LUFS), dan Malam (−23 LUFS) — dan normalisasi mereset dengan bersih saat Anda mencari atau mengganti lagu.
+Evermusic 8.7 mengukur kekerasan yang dirasakan dari setiap lagu menggunakan standar EBU R128 (ITU-R BS.1770) secara real-time dan dengan lembut menyesuaikan level menuju target yang konsisten sehingga lagu tidak melonjak dalam volume. Ia tidak memerlukan tag ReplayGain dan tidak mengubah file Anda. Tersedia empat preset — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS), dan Night (−23 LUFS) — dan normalisasi mereset dengan bersih saat Anda mencari atau mengganti lagu.
 {{% /ls-details %}}
 
 {{% ls-details title="Apakah normalisasi volume Evermusic sama dengan ReplayGain?" closed="true" %}}

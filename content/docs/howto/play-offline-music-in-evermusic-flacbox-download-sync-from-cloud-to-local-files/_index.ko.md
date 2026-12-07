@@ -18,9 +18,9 @@ keywords: ["아이폰 오프라인 음악", "클라우드 음악 동기화", "Ev
 
 ## 오프라인 재생을 위한 음악 다운로드
 
-1. **연결하기 탭 열기:**
+1. **연결 탭 열기:**
    - Evermusic 또는 Flacbox를 실행합니다.
-   - "연결하기" 탭으로 이동하여 연결된 모든 클라우드 서비스를 확인합니다.
+   - "연결" 탭으로 이동하여 연결된 모든 클라우드 서비스를 확인합니다.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_58ca45ebd97542e7ba481981ebee453e~mv2.png)
 
@@ -57,7 +57,7 @@ keywords: ["아이폰 오프라인 음악", "클라우드 음악 동기화", "Ev
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_5f7738dc14d94e27b7cbe840cfe23192~mv2.png)
 
 2. **수동 동기화:**
-   - 점 세 개 버튼을 통해 접근할 수 있는 추가 작업 메뉴에서 **동기화하다** 작업을 선택하여 오프라인 폴더를 수동으로 동기화합니다.
+   - 점 세 개 버튼을 통해 접근할 수 있는 추가 작업 메뉴에서 **동기화** 작업을 선택하여 오프라인 폴더를 수동으로 동기화합니다.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_86ad3d2da0184c45b9b669f2e1091d6e~mv2.png)
 
@@ -92,23 +92,23 @@ keywords: ["아이폰 오프라인 음악", "클라우드 음악 동기화", "Ev
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **음악 라이브러리 통합:**
-   - 다운로드된 모든 파일은 음악 라이브러리에 추가됩니다. 음악 라이브러리 섹션의 오른쪽 상단에 있는 추가 작업 메뉴를 탭하고 **설정**을 선택하여 음악 라이브러리 설정을 관리합니다.
+   - 다운로드된 모든 파일은 음악 라이브러리에 추가됩니다. 라이브러리 섹션의 오른쪽 상단에 있는 추가 작업 메뉴를 탭하고 **설정**을 선택하여 음악 라이브러리 설정을 관리합니다.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## 오디오 플레이어 캐시 사용
 
-클라우드 파일을 다운로드하는 마지막 옵션은 오디오 플레이어 캐시를 사용하는 것입니다. 작동 방식은 다음과 같습니다: 앱 설정에서 오디오 플레이어 캐시를 활성화합니다(오디오 플레이어 > 오디오 플레이어 캐시).
+클라우드 파일을 다운로드하는 마지막 옵션은 오디오 플레이어 캐시를 사용하는 것입니다. 작동 방식은 다음과 같습니다: 앱 설정에서 오디오 플레이어 캐시를 활성화합니다(오디오 플레이어 > 재생 캐시).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- 캐시 크기를 설정하면 이전 파일이 자동으로 제거되고 새 파일이 로컬 파일 > 오디오 플레이어 폴더에 다운로드됩니다. 클라우드에서 음악을 재생하기 시작하면 앱이 자동으로 대기열의 다음 트랙을 미리 다운로드하여 트랙 간의 원활한 전환을 보장합니다.
+- 캐시 크기를 설정하면 이전 파일이 자동으로 제거되고 새 파일이 로컬 파일 > 재생 캐시 폴더에 다운로드됩니다. 클라우드에서 음악을 재생하기 시작하면 앱이 자동으로 대기열의 다음 트랙을 미리 다운로드하여 트랙 간의 원활한 전환을 보장합니다.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **오디오 플레이어 캐시 활성화:**
-   - 설정 - 오디오 플레이어 - 오디오 플레이어 캐시로 이동하여 캐시를 활성화합니다.
-   - 캐시 크기를 설정하면 이전 파일이 자동으로 제거되고 새 파일이 로컬 파일 - 오디오 플레이어 폴더에 다운로드됩니다.
+   - 설정 - 오디오 플레이어 - 재생 캐시로 이동하여 캐시를 활성화합니다.
+   - 캐시 크기를 설정하면 이전 파일이 자동으로 제거되고 새 파일이 로컬 파일 - 재생 캐시 폴더에 다운로드됩니다.
    - 클라우드에서 음악을 재생할 때 앱이 원활한 전환을 위해 다음 트랙을 미리 다운로드합니다.
 
 2. **캐시 위치 확인:**

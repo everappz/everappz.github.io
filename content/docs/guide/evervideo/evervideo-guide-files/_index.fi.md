@@ -24,11 +24,11 @@ Tiedostot-välilehti on Evervideo-sovelluksen all-in-one-tiedostohallinta. Toisi
 
 Tiedostot-välilehti on jaettu selkeisiin osioihin, jotka näkyvät tässä järjestyksessä näytölläsi:
 
-- **Pikakäyttö** — äskettäin katsotut ja suosikit tiedostoille ja kansioille, jotka avasit viimeksi.
-- **Tiedostot tässä sovelluksessa** — mitä Evervideo-sovelluksen hiekkalaatikkotettuun Asiakirjat-kansioon on tallennettu.
+- **Nopea pääsy** — äskettäin katsotut ja suosikit tiedostoille ja kansioille, jotka avasit viimeksi.
+- **Tämän sovelluksen tiedostot** — mitä Evervideo-sovelluksen hiekkalaatikkotettuun Asiakirjat-kansioon on tallennettu.
 - **Tiedostot tällä iPhone / iPad / Mac** — videot muualla laitteellasi, jotka näkyvät järjestelmätiedostonvalitsimen kautta.
 - **Pilvitallennus** — jokainen yhdistetty pilvitili, NAS ja mediapalvelin.
-- **Saatavilla olevat laitteet** — Bonjour / mDNS-tunnistetut palvelimet ja asemat paikallisessa verkossasi.
+- **Paikallinen verkko** — **Saatavilla olevat laitteet** listaa Bonjour / mDNS-tunnistetut palvelimet ja asemat paikallisessa verkossasi.
 
 Tiedostot-näytön oikeassa yläkulmassa on Siirrot-painike (pyörivien nuolten kuvake). Napauta sitä avataksesi Siirtojono, jossa tarkkailet jokaista latausta ja lähetystä kaikista lähteistäsi.
 
@@ -46,7 +46,7 @@ Tiedostot-välilehden Pilvitallennus-osio on paikka, jossa jokainen yhdistetty t
 
 - Avaa **Tiedostot**-välilehti.
 - Vieritä **Pilvitallennus**-osioon.
-- Napauta **Yhdistä pilvitallennukseen** valikosta.
+- Napauta **Yhdistä pilvitallennus** valikosta.
 - Valitse pilvitallennuspalvelu listasta.
 - Syötä tunnistetietosi pilvipalveluntarjoajan virallisella valtuutussivulla ja napauta sitten **Valmis**.
 
@@ -58,7 +58,7 @@ Jos kohtaat ongelmia, tarkista internet-yhteytesi ja käyttäjänimesi / salasan
 
 ## Tuetut Pilvitallennuspalvelut, Mediapalvelimet ja Protokollat
 
-Evervideo tukee poikkeuksellisen laajaa valikoimaa videolähteitä. Kaikki alla toimii yhdestä Yhdistä pilvitallennukseen -virrasta.
+Evervideo tukee poikkeuksellisen laajaa valikoimaa videolähteitä. Kaikki alla toimii yhdestä Yhdistä pilvitallennus -virrasta.
 
 **Henkilökohtainen pilvitallennus:** iCloud Drive · Dropbox · OneDrive · Google Drive · MEGA · Box · pCloud · Yandex Disk · WD My Cloud Home · MediaFire · TeraCLOUD (InfiniCLOUD) · HiDrive · IceDrive · Koofr · OpenDrive · MyDrive · Put.io · Cloud Mail.ru · Internxt · Proton Drive · AliDrive (阿里云盘) · Baidu Pan (百度网盘).
 
@@ -70,9 +70,9 @@ Evervideo tukee poikkeuksellisen laajaa valikoimaa videolähteitä. Kaikki alla 
 
 **S3-yhteensopiva objektitallennus:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces ja mikä tahansa muu S3-API-päätepiste.
 
-**Laitteen sisäiset kirjastot:** Kuvat-kirjasto (kaikki videot, näytön tallenteet, kuva-albumit) ja Musiikki-sovelluksen kirjasto (Albumit, Lajit, Soittolistat) — molemmat näkyvät Mediakirjastossa, joten sinun ei tarvitse kopioida mitään.
+**Laitteen sisäiset kirjastot:** Kuvat-kirjasto (kaikki videot, näytön tallenteet, kuva-albumit) ja iTunes-kirjasto (Albumit, Lajit, Soittolistat) — molemmat näkyvät Kirjastossa, joten sinun ei tarvitse kopioida mitään.
 
-**Paikallisverkon tunnistaminen:** Saatavilla olevat laitteet -osio listaa automaattisesti kaikki Bonjour / mDNS-palvelut Wi-Fi-verkossasi — Plex, Jellyfin, Emby-palvelimet, Synology, QNAP, AirPort-reitittimet liitetyillä asemilla, Apple Time Capsule — joten voit napauttaa yhdistääksesi ilman IP-osoitteen kirjoittamista.
+**Paikallisverkon tunnistaminen:** Paikallinen verkko -osion Saatavilla olevat laitteet listaa automaattisesti kaikki Bonjour / mDNS-palvelut Wi-Fi-verkossasi — Plex, Jellyfin, Emby-palvelimet, Synology, QNAP, AirPort-reitittimet liitetyillä asemilla, Apple Time Capsule — joten voit napauttaa yhdistääksesi ilman IP-osoitteen kirjoittamista.
 
 Jokainen yhteys käyttää palvelun virallista SDK:ta tai avointa protokollaa, OAuth-pohjainen valtuutuksella missä tuettu. Voit yhdistää useita tilejä samasta palvelusta (esimerkiksi kaksi Google Drive -tiliä tai sekä Plex- että Jellyfin-palvelin) ja selata niitä rinnakkain Pilvitallennus-osiossa.
 
@@ -98,7 +98,7 @@ Voit myös irrottaa pilvipalvelutilin itse sovelluksen sisällä — kun teet ni
 - **Napauta "..."-painiketta** palvelun otsikon vieressä avataksesi lisävaihtoehdot:
   - **Nimeä uudelleen** — muuta pilvipalvelun nimeä, kuten se näkyy listassasi.
   - **Asetukset** — muokkaa kokoonpanoa tai todennustietoja. Joskus saatat joutua valtuuttamaan uudelleen yhdistetyn pilvipalvelun, jos valtuutustoken on vanhentunut.
-  - **Irrottaa** — katkaise yhteys kokonaan sovelluksen ja pilvipalvelun välillä. Tämä poistaa kaikki kyseiseen palveluun liittyvät videot mediakirjastostasi, mutta jättää ne palvelimelle koskemattomiksi.
+  - **Katkaise yhteys** — katkaise yhteys kokonaan sovelluksen ja pilvipalvelun välillä. Tämä poistaa kaikki kyseiseen palveluun liittyvät videot mediakirjastostasi, mutta jättää ne palvelimelle koskemattomiksi.
 
 ## Yhdistäminen Tietokoneeseen tai NASiin
 
@@ -106,9 +106,9 @@ Voit yhdistää tietokoneesi, henkilökohtaisen NASin tai muun verkkolaitteen SM
 
 ### Yhdistäminen Tietokoneeseen SMB:llä
 
-- Napauta **Yhdistä pilvitallennukseen → SMB**.
+- Napauta **Yhdistä pilvitallennus → SMB**.
 - Syötä tietokoneen IP-osoite ja jaetun kansion nimi muodossa `smb://computer-ip-address/shared-folder-name`.
-- Valitse protokollaversio: **Auto**, **SMB1** tai **SMB2**.
+- Valitse protokollaversio: **Automaattinen**, **SMB1** tai **SMB2**.
 - Syötä käyttäjänimesi ja salasanasi (jos tarvitaan).
 - Napauta **Valmis**.
 
@@ -126,23 +126,23 @@ Jaa mediakirjasto Windows-tietokoneellasi tai NASilla DLNA / UPnP-protokollaa k�
 
 ### Yhdistäminen FTP:llä, FTPS:llä tai SFTP:llä
 
-Evervideo tukee myös klassisia tiedostonsiirtoprotokollia. Yhdistääksesi palvelimen FTP:llä tai FTPS:llä, napauta Yhdistä pilvitallennukseen → FTP, syötä isäntäosoite muodossa `ftp://server-name` (tai `ftps://server-name` salatulle yhteydelle), anna käyttäjänimesi ja salasanasi, napauta sitten Valmis. SFTP:lle (SSH File Transfer Protocol) valitse SFTP ja anna joko salasana tai SSH-avainpari.
+Evervideo tukee myös klassisia tiedostonsiirtoprotokollia. Yhdistääksesi palvelimen FTP:llä tai FTPS:llä, napauta Yhdistä pilvitallennus → FTP, syötä isäntäosoite muodossa `ftp://server-name` (tai `ftps://server-name` salatulle yhteydelle), anna käyttäjänimesi ja salasanasi, napauta sitten Valmis. SFTP:lle (SSH File Transfer Protocol) valitse SFTP ja anna joko salasana tai SSH-avainpari.
 
 ### Yhdistäminen NFS-jakoon
 
-Evervideo sisältää NFS (Network File System) -tuen — kätevä Linux-isännille, BSD-palvelimille ja NAS-laitteille, jotka haluavat näyttää videokirjastot NFS:n kautta SMB:n sijaan. Valitse NFS Yhdistä pilvitallennukseen -valikosta, syötä palvelinosoite ja viedty polku, napauta Valmis.
+Evervideo sisältää NFS (Network File System) -tuen — kätevä Linux-isännille, BSD-palvelimille ja NAS-laitteille, jotka haluavat näyttää videokirjastot NFS:n kautta SMB:n sijaan. Valitse NFS Yhdistä pilvitallennus -valikosta, syötä palvelinosoite ja viedty polku, napauta Valmis.
 
 ## Plex Media Serverin Yhdistäminen
 
-Evervideo voi yhdistää suoraan Plex Media Serveriin ja selata elokuva-, TV-ohjelma- ja kotivideokirjastojasi. Napauta Yhdistä pilvitallennukseen → Plex, kirjaudu Plex-tililläsi, valitse palvelin, ja kirjasto näkyy pilvipalvelujesi rinnalla. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti Saatavilla olevat laitteet -osiossa.
+Evervideo voi yhdistää suoraan Plex Media Serveriin ja selata elokuva-, TV-ohjelma- ja kotivideokirjastojasi. Napauta Yhdistä pilvitallennus → Plex, kirjaudu Plex-tililläsi, valitse palvelin, ja kirjasto näkyy pilvipalvelujesi rinnalla. Samassa paikallisverkossa olevat Plex-palvelimet löydetään myös automaattisesti Saatavilla olevat laitteet -osiossa.
 
 ## Jellyfin- tai Emby-Palvelimen Yhdistäminen
 
-Sekä Jellyfin (avoimen lähdekoodin) että Emby (kaupallinen) mediapalvelimet toimivat natiivisti Evervideossa. Napauta Yhdistä pilvitallennukseen → Jellyfin tai Emby, syötä palvelimesi URL (tyypillisesti jotain `http://server-ip:8096`) ja tunnistetiedot, ja kirjastosi on valmis toistettavaksi.
+Sekä Jellyfin (avoimen lähdekoodin) että Emby (kaupallinen) mediapalvelimet toimivat natiivisti Evervideossa. Napauta Yhdistä pilvitallennus → Jellyfin tai Emby, syötä palvelimesi URL (tyypillisesti jotain `http://server-ip:8096`) ja tunnistetiedot, ja kirjastosi on valmis toistettavaksi.
 
 ## Subsonic- tai Navidrome-Palvelimen Yhdistäminen
 
-Evervideo puhuu Subsonic API:a, mikä tarkoittaa, että se toimii itse Subsonicin, Navidrömen ja kaikkien muiden Subsonic-yhteensopivien palvelimien kanssa — mukaan lukien Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) ja Ampache. Napauta Yhdistä pilvitallennukseen → Subsonic, syötä palvelimen URL ja tunnistetiedot, ja kirjasto näkyy Pilvitallennus-osiossa.
+Evervideo puhuu Subsonic API:a, mikä tarkoittaa, että se toimii itse Subsonicin, Navidrömen ja kaikkien muiden Subsonic-yhteensopivien palvelimien kanssa — mukaan lukien Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) ja Ampache. Napauta Yhdistä pilvitallennus → Subsonic, syötä palvelimen URL ja tunnistetiedot, ja kirjasto näkyy Pilvitallennus-osiossa.
 
 ## RTSP-Virran Yhdistäminen (IP-Kamerat, Live-TV, IPTV)
 
@@ -150,13 +150,13 @@ Evervideolla on natiivi RTSP-tuki, joten voit osoittaa sen mihin tahansa RTSP-l�
 
 ## Yhdistäminen S3-Yhteensopivaan Objektitallennukseen
 
-Itse isännöiville ja tehokäyttäjille, jotka käyttävät pilviolijektiallennusta, Evervideo sisältää S3-yhteensopivan liittimen. Napauta Yhdistä pilvitallennukseen → S3-tallennus, syötä sitten päätepisteosoite, alue, käyttöavain, salainen avain ja bucket-nimi. Tämä toimii AWS S3:lla, Backblaze B2:lla, Wasabilla, Cloudflare R2:lla, MinIO:lla, DigitalOcean Spacesilla ja millä tahansa muulla S3-API-päätepisteellä.
+Itse isännöiville ja tehokäyttäjille, jotka käyttävät pilviolijektiallennusta, Evervideo sisältää S3-yhteensopivan liittimen. Napauta Yhdistä pilvitallennus → S3-tallennus, syötä sitten päätepisteosoite, alue, käyttöavain, salainen avain ja bucket-nimi. Tämä toimii AWS S3:lla, Backblaze B2:lla, Wasabilla, Cloudflare R2:lla, MinIO:lla, DigitalOcean Spacesilla ja millä tahansa muulla S3-API-päätepisteellä.
 
 ## Saatavilla Olevat Laitteet
 
 Tässä osiossa näkyvät kaikki paikalliverkossasi olevat laitteet, joihin voit yhdistää Evervideosta Bonjour / mDNS-tunnistuksen kautta — Plex, Jellyfin, Emby-palvelimet, Synology, QNAP, AirPort-reitittimet liitetyillä asemilla, Apple Time Capsule jne. Yhteyden muodostamiseksi:
 
-- Vieritä Saatavilla olevat laitteet -osioon Tiedostot-välilehdessä.
+- Vieritä Tiedostot-välilehden Paikallinen verkko -osioon ja napauta Saatavilla olevat laitteet.
 - Napauta laitetta, johon haluat yhdistää.
 - Tarvittaessa syötä kirjautumistietosi viimeistelläksesi yhteyden.
 
@@ -174,7 +174,7 @@ Wi-Fi Drive mahdollistaa tiedostojen siirtämisen langattomasti tietokoneeltasi 
 
 ### Wi-Fi Driven Ottaminen Käyttöön
 
-- Tiedostot-välilehdessä vieritä Pilvitallennus → Yhdistä Wi-Fin kautta avataksesi Wi-Fi Driven päänäytön.
+- Tiedostot-välilehdessä vieritä kohtaan Tietokone → Yhdistä Wi-Fillä avataksesi Wi-Fi Driven päänäytön.
 - (Valinnainen) Aseta käyttäjänimi ja salasana sisäänrakennetulle web-palvelimelle.
 - Napauta Käynnistä Wi-Fi Drive.
 
@@ -194,7 +194,7 @@ iTunes-tiedostonjako (nyt Finder-tiedostonjako macOS Catalinassa ja uudemmissa) 
 
 ## USB Flash -Aseman tai SD-Kortin Yhdistäminen
 
-Liitä USB-asema tai SD-kortti iPhoneen, iPadiin tai Maciin Lightning-USB / USB-C -sovittimen tai kortinlukijan kautta. Avaa Tiedostot → Tiedostot tällä iPhonella → Avaa kansio, siirry asemaan ja valitse videotiedosto tai kansio. Evervideo toistaa tiedostot suoraan asemalta kopioimatta niitä sisäiseen tallennustilaan — kätevä erittäin suurille 4K-kirjastoille.
+Liitä USB-asema tai SD-kortti iPhoneen, iPadiin tai Maciin Lightning-USB / USB-C -sovittimen tai kortinlukijan kautta. Avaa Tiedostot → Tiedostot tällä iPhonella → Avaa kansiot…, siirry asemaan ja valitse videotiedosto tai kansio. Evervideo toistaa tiedostot suoraan asemalta kopioimatta niitä sisäiseen tallennustilaan — kätevä erittäin suurille 4K-kirjastoille.
 
 ## Kansioiden Selaaminen Yhdistetyissä Tallennuksissa
 
@@ -233,7 +233,7 @@ Asiakirjat-kansio on kaiken juuri Tiedostot tässä sovelluksessa -osiossa. Voit
 Tässä osiossa näkyvät laitteellasi olevat videot, mutta eri sovelluksissa. Voit tuoda ne Evervideoon järjestelmätiedostonvalitsimella:
 
 - Napauta Avaa tiedostot… valitaksesi tiettyjä tiedostoja.
-- Napauta Avaa kansio… valitaksesi kokonaisen kansion.
+- Napauta Avaa kansiot… valitaksesi kokonaisen kansion.
 
 Voit myös käyttää Yhdistä kansio -toimintoa luodaksesi linkin laitteellasi olevaan kansioon luku- / kirjoitusoikeuksilla — täydellinen iCloud Drive -kansion tai liitetyn USB-aseman käyttöön kopioimatta mitään.
 
@@ -245,7 +245,7 @@ Voit myös käyttää Yhdistä kansio -toimintoa luodaksesi linkin laitteellasi 
 
 Tiedostot-välilehdessä näet useita erikoiskansioita, joita Evervideo luo ja käyttää automaattisesti:
 
-- **Lataukset** — jokainen pilvestä ladattu tiedosto näkyy täällä oletuksena. Mukauta kohdassa Asetukset → Tiedostohallinta → Tallenna ladatut tiedostot.
+- **Lataukset** — jokainen pilvestä ladattu tiedosto näkyy täällä oletuksena. Mukauta kohdassa Asetukset → Tiedostonhallinta → Tallenna ladatut tiedostot.
 - **Soittimen välimuisti** — mediasoittimen välimuisti. Oletuksena soitin lataa tulevia videoita sujuvan toiston varmistamiseksi. Voit poistaa välimuistin käytöstä sovelluksen asetuksissa tai yksinkertaisesti poistaa tämän kansion.
 - **iCloud** — tässä kansiossa olevat tiedostot synkronoidaan kaikilla laitteillasi, jotka on yhdistetty samaan iCloud-tiliin.
 - **Offline-kansiot** — kun merkitset kansion, soittolistan, albumin tai lajin offline-käytettäväksi, tiedostot ladataan tähän kansioon.
@@ -263,7 +263,7 @@ Navigointipalkin alla oleva ylätyökalupalkki tarjoaa useita toimintoja, jotka 
 
 Kun avaat kansion, napauta **"..."**-painiketta oikeassa yläkulmassa näiden toimintojen saamiseksi:
 
-- **Valita** — aktivoi tiedoston valintamoodi.
+- **Valitse** — aktivoi tiedoston valintamoodi.
 - **Uusi kansio** — luo uusi kansio nykyisen kansion sisälle.
 - **Ota offline-tila käyttöön** — ota offline-synkronointi käyttöön nykyiselle kansiolle. Verkossa lisätyt uudet tiedostot ladataan automaattisesti.
 - **Lataa tiedostoja** — lataa tiedostoja laitteeltasi online-kansioon.
@@ -273,13 +273,13 @@ Kun avaat kansion, napauta **"..."**-painiketta oikeassa yläkulmassa näiden to
 
 ## Valintamoodi
 
-Napauta **"..."** oikeassa yläkulmassa ja valitse **Valita** aktivoidaksesi valintamoodin. Jokaisen tiedoston ja kansion vieressä näkyvät valintaruudut. Napauta valitaksesi yhden tai useamman kohteen, suorita sitten erätoimintoja: Toista seuraavaksi, Toista myöhemmin, Lisää mediakirjastoon, Lisää soittolistaan, Kopioi, Lataa, Siirrä, Nimeä uudelleen tai Poista.
+Napauta **"..."** oikeassa yläkulmassa ja valitse **Valitse** aktivoidaksesi valintamoodin. Jokaisen tiedoston ja kansion vieressä näkyvät valintaruudut. Napauta valitaksesi yhden tai useamman kohteen, suorita sitten erätoimintoja: Toista seuraavaksi, Toista myöhemmin, Lisää kirjastoon, Lisää soittolistalle, Kopioi, Lataa, Siirrä, Nimeä uudelleen tai Poista.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo valintamoodi tiedostohallinnassa" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Jos haluat mieluummin käsitellä yhdistettyä pilvitallennusta vain luku -tilassa (vahingollisten poistojen estämiseksi), ota käyttöön Asetukset → Tiedostohallinta → Muokkaa online-tiedostoja → Pois käytöstä piilottaaksesi kaikki tuhoavat toiminnot käyttöliittymästä.
+Jos haluat mieluummin käsitellä yhdistettyä pilvitallennusta vain luku -tilassa (vahingollisten poistojen estämiseksi), ota käyttöön Asetukset → Tiedostonhallinta → Muokkaa verkossa olevia tiedostoja → Pois käytöstä piilottaaksesi kaikki tuhoavat toiminnot käyttöliittymästä.
 
 ## Tiedostotoiminnot
 
@@ -287,16 +287,15 @@ Napauta **"..."**-kuvaketta tiedoston otsikon lähellä paljastaaksesi toimintov
 
 - **Toista seuraavaksi** — lisää tiedosto soittimen jonon alkuun.
 - **Toista myöhemmin** — lisää tiedosto soittimen jonon loppuun.
-- **Lisää mediakirjastoon** — sisällytä tiedosto mediakirjastoosi, järjestettynä albumin ja lajin mukaan.
-- **Lisää soittolistaan** — lisää tiedosto olemassa olevaan soittolistaan tai luo uusi.
-- **Muokata äänitunnisteita** — avaa sisäänrakennettu tunnisteiden muokkausohjelma metatietojen muuttamiseksi. Online-tiedostoille tiedosto ladataan tilapäisesti, muokataan ja ladataan uudelleen vahvistuksesi jälkeen.
+- **Lisää kirjastoon** — sisällytä tiedosto mediakirjastoosi, järjestettynä albumin ja lajin mukaan.
+- **Lisää soittolistalle** — lisää tiedosto olemassa olevaan soittolistaan tai luo uusi.
 - **Lisää suosikkeihin** — lisää tiedosto suosikillistasi pikakäyttöä varten.
-- **Ladata** — lataa tiedosto tai kansio laitteellesi offline-käyttöä varten.
+- **Lataa** — lataa tiedosto tai kansio laitteellesi offline-käyttöä varten.
 - **Nimeä uudelleen** — nimeä tiedosto uudelleen suoraan etätallennuksessa.
 - **Siirrä** — siirrä tiedosto eri kansioon pilvitallennuksessasi.
 - **Lisää arkistoon** — niputa tiedosto yksittäiseen ZIP-tiedostoon (Premium-ominaisuus).
 - **Avaa sovelluksessa** — vie tiedosto toiseen yhteensopivaan sovellukseen järjestelmän Jaa-arkin kautta.
-- **Poistaa** — poista tiedosto pysyvästi. **Tätä toimintoa ei voi kumota.**
+- **Poista** — poista tiedosto pysyvästi. **Tätä toimintoa ei voi kumota.**
 
 ## Kansiotoiminnot
 
@@ -304,14 +303,14 @@ Jokaiselle pilvitallennuksessasi olevalle kansiolle on monia toimintoja saatavil
 
 - **Toista kaikki** — korvaa nykyinen soittimen jono kaikilla kansion videoilla.
 - **Toista seuraavaksi / Toista myöhemmin** — lisää koko kansio jonoon.
-- **Lisää mediakirjastoon** — sisällytä kansion sisältö mediakirjastoosi.
-- **Lisää soittolistaan** — lisää koko kansio soittolistaan.
+- **Lisää kirjastoon** — sisällytä kansion sisältö mediakirjastoosi.
+- **Lisää soittolistalle** — lisää koko kansio soittolistaan.
 - **Lisää suosikkeihin** — lisää kansio suosikkeihisi.
 - **Ota offline-tila käyttöön** — pelkän latauksen lisäksi tämä seuraa jatkuvasti kansiota uusien tiedostojen varalta ja lataa ne automaattisesti niiden ilmestyessä verkossa.
-- **Ladata** — lataa kaikki kansion sisällöt laitteellesi offline-käyttöä varten.
+- **Lataa** — lataa kaikki kansion sisällöt laitteellesi offline-käyttöä varten.
 - **Nimeä uudelleen / Siirrä** — nimeä uudelleen tai siirrä kansio etätallennuksessa.
 - **Lisää arkistoon** — niputa kansion sisällöt ZIP-tiedostoon (Premium-ominaisuus).
-- **Poistaa** — poista kansio ja sen sisältö pysyvästi. **Tätä toimintoa ei voi kumota.**
+- **Poista** — poista kansio ja sen sisältö pysyvästi. **Tätä toimintoa ei voi kumota.**
 
 ## Siirtojono
 
@@ -321,7 +320,7 @@ Tiedostot-välilehden oikeassa yläkulmassa on **Siirrot**-painike (pyörivien n
   {{< ls-card title="" subtitle="Evervideo Tiedostojen siirtojono" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Voit keskeyttää, jatkaa, yrittää uudelleen epäonnistuneita siirtoja, järjestää kohteita uudelleen priorisoidaksesi tiettyjä latauksia tai peruuttaa niitä yksitellen. Voit myös säätää siirtojonon nopeutta (enimmäismäärä rinnakkaisia tehtäviä), verkkotyyppiä (vain Wi-Fi tai Wi-Fi + mobiilidata) ja taustasiirtoja kohdassa Asetukset → Tiedostohallinta.
+Voit keskeyttää, jatkaa, yrittää uudelleen epäonnistuneita siirtoja, järjestää kohteita uudelleen priorisoidaksesi tiettyjä latauksia tai peruuttaa niitä yksitellen. Voit myös säätää siirtojonon nopeutta (enimmäismäärä rinnakkaisia tehtäviä), verkkotyyppiä (vain Wi-Fi tai Wi-Fi ja mobiilidata) ja taustasiirtoja kohdassa Asetukset → Tiedostonhallinta.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Toiminnot tiedostojen siirtojonossa" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
@@ -331,14 +330,8 @@ Voit keskeyttää, jatkaa, yrittää uudelleen epäonnistuneita siirtoja, järje
 
 Offline-tila on kätevä ominaisuus, jonka avulla voit katsella suosikkivideoitasi, vaikka et olisi yhteydessä internetiin. Kun otat offline-tilan käyttöön mille tahansa kansiolle, soittolistalle, albumille tai lajille, kaikki kyseisen kokoelman tiedostot ladataan automaattisesti laitteellesi offline-toistoa varten. Ne näkyvät Offline-kansiot-osiossa.
 
-Kun lisäät uusia tiedostoja etäpalvelimelle, ne ladataan myös automaattisesti — joten offline-kokoelmasi pysyy ajan tasalla ilman, että sinun tarvitsee tehdä mitään. Synkronoidaksesi manuaalisesti uudelleen, napauta kolmea pistettä offline-kansion oikeassa yläkulmassa ja valitse Synkronoida.
+Kun lisäät uusia tiedostoja etäpalvelimelle, ne ladataan myös automaattisesti — joten offline-kokoelmasi pysyy ajan tasalla ilman, että sinun tarvitsee tehdä mitään. Synkronoidaksesi manuaalisesti uudelleen, napauta kolmea pistettä offline-kansion oikeassa yläkulmassa ja valitse Synkronoi.
 
-Voit säätää synkronointiaikakatkaisua kohdassa Asetukset → Tiedostohallinta → Synkronoidut offline-kansiot → Aikaväli.
+Voit säätää synkronointiaikakatkaisua kohdassa Asetukset → Tiedostonhallinta → Offline-kansioiden synkronointiväli.
 
 Yksityiskohtaiset ohjeet ovat saatavilla [täällä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personointi
-
-Kohdassa Asetukset → Personointi voit määrittää, miten Tiedostot-välilehti esitetään:
-
-- **Tiedostonäytön tyyli** — Yksinkertainen valikko (näyttää kansiolistan suoraan) tai Ryhmitelty valikko (ryhmittelee sisällön kategorian mukaan — Pikakäyttö, Erikoiskansiot, Pilvitallennus jne.).

@@ -25,7 +25,7 @@ Dokumenter-mappen deles som standard når du slår på deling, så alt du oppbev
 Åpne flere handlinger-menyen (•••) øverst i en mappe, eller menyen ved siden av en enkelt fil, for å jobbe med filene dine:
 
 - **Ny mappe** - opprett en mappe for å organisere filene dine.
-- **Gi nytt navn** - endre navnet på en fil eller mappe.
+- **Endre navn** - endre navnet på en fil eller mappe.
 - **Flytt** - flytt elementer til en annen mappe.
 - **Kopier** - dupliser elementer inn i en annen mappe.
 - **Last opp** - send elementer til en enhet du er koblet til på Enheter-fanen.
@@ -50,7 +50,7 @@ Du kan jobbe med mapper som ligger andre steder på enheten din, ikke bare appen
 2. Velg en mappe hvor som helst på enheten din.
 3. Den dukker opp øverst i Dokumenter-fanen med et **Tilkoblet**-merke.
 
-Tilkoblede mapper er lese- og skrivbare og kan deles over nettverket som en hvilken som helst annen mappe. For å fjerne en, åpner du **Info**-en dens og velger **Koble fra** - dette bare frakobler den; mappen og filene i den blir værende på enheten din.
+Tilkoblede mapper er lese- og skrivbare og kan deles over nettverket som en hvilken som helst annen mappe. For å fjerne en, åpner du menyen for flere handlinger (•••) og velger **Koble fra mappe** - dette bare frakobler den; mappen og filene i den blir værende på enheten din.
 
 ## Skann dokumenter til PDF
 
@@ -87,7 +87,7 @@ For å legge til merknader i en PDF (eller et bilde), trykker du bare **på den*
 
 ## Velg flere elementer om gangen
 
-Slå på **utvalgsmodus** (Velge) for å handle på mange elementer samtidig. Avmerkingsbokser dukker opp ved siden av hvert element, og en linje nederst tilbyr **Flytt**, **Kopier**, **Last opp**, **Arkiver**, **Åpne i** og **Slett** for alt du har valgt. Bruk **Velg alle** eller **Fjern alle valg** for å gjøre det raskere.
+Slå på **utvalgsmodus** (Velg) for å handle på mange elementer samtidig. Avmerkingsbokser dukker opp ved siden av hvert element, og en linje nederst tilbyr **Flytt**, **Kopier**, **Last opp**, **Arkiver**, **Åpne i** og **Slett** for alt du har valgt. Bruk **Velg alle** eller **Fjern merking av alle** for å gjøre det raskere.
 
 ## Filinformasjon
 

@@ -21,21 +21,19 @@ Evertag sezgisel bir kullanıcı arayüzü sunar. Onu pek çok popüler uygulama
 
 ## Bölümler
 
-iPhone, iPad veya Mac'te kompakt mod kullanıyor olun, tüm uygulama özellikleri ekranın altındaki sekme çubuğu aracılığıyla kolayca erişilebilir durumdadır. iPad ve Mac kullanıcıları için aynı menü ekranın sol tarafında bulunur. Bu düşünceli organizasyon, tüm uygulama özelliklerini kolayca erişilebilir bölümlere ayırarak kullanıcı dostu ve verimli bir deneyim sağlar.
+iPhone'da (ve Mac'te kompakt modda), tüm uygulama özellikleri ekranın altındaki sekme çubuğu aracılığıyla kolayca erişilebilir durumdadır: **Son Kullanılanlar**, **Favoriler**, **Düzenleyici**, **Dosyalar** ve **Ayarlar**. iPad ve Mac'te aynı özellikler ekranın sol tarafındaki kenar çubuğunda **Hızlı erişim**, **Bağlantılar**, **Bu uygulamadaki dosyalar** ve **Bu iPad/Mac'teki dosyalar** olarak gruplandırılmıştır; Ayarlar ise kenar çubuğundaki Ayarlar düğmesinden açılır. Bu düşünceli organizasyon, tüm uygulama özelliklerini kolayca erişilebilir bölümlere ayırarak kullanıcı dostu ve verimli bir deneyim sağlar.
 
-**Sonlar:** Uygulama başladığında açılan varsayılan sekme. Son açtığınız ses dosyalarını listeler, böylece kaldığınız yerden düzenlemeye devam edebilirsiniz.
+**Son Kullanılanlar:** Son açtığınız ses dosyalarını listeler, böylece kaldığınız yerden düzenlemeye devam edebilirsiniz. iPad ve Mac'te uygulama başladığında açılan ekran budur.
 
 **Favoriler:** Favori olarak işaretlediğiniz dosya ve klasörlere hızlıca atlayın — derin iç içe bulut klasörleri dahil.
 
-**Bağlantılar:** Bu ekrandan iCloud Drive, Google Drive, MEGA, OneDrive ve Dropbox gibi bulut depolama hizmetlerini, ayrıca bilgisayarınızı ve kişisel NAS'ınızı zahmetsizce bağlayabilirsiniz. Ekranın üst kısmı, tek dokunuşla erişim için favorilere eklediğiniz bulut klasörlerini içeren bir **Hızlı erişim** listesi de gösterir.
+**Dosyalar:** Bulut ve yerel dosyalarınız için tek bir sekme. Bu ekrandan iCloud Drive, Google Drive, MEGA, OneDrive ve Dropbox gibi bulut depolama hizmetlerini, ayrıca bilgisayarınızı ve kişisel NAS'ınızı zahmetsizce bağlayabilirsiniz (**Bulut depolama** ve **Yerel ağ** bölümleri). Ekranın üst kısmı, tek dokunuşla erişim için favorilere eklediğiniz klasörleri içeren bir **Hızlı erişim** listesi de gösterir. Burada ayrıca indirilen dosyalarınızı bulup yönetebilir ve çeşitli dosya yönetimi eylemleriyle düzenleyebilirsiniz. Aktarım kuyruğuna erişmek için **Ayarlar → Dosya yöneticisi → Dosya aktarım görevleri** bölümüne gidin; aktarımlar sürerken gezinme çubuğunda bir **Dosya aktarımları** düğmesi de görünür.
 
-**Yerel Dosyalar:** İndirilen dosyalarınızı zahmetsizce bulun ve yönetin, aktarım kuyruğu üzerinde kontrol sahibi olun. Bu yerel dosyaları çeşitli dosya yönetimi eylemleri kullanarak düzenleyebilirsiniz. Aktarım kuyruğuna erişmek için "Yerel Dosyalar" ekranının sol üst köşesinde bulunan dönen oklar simgesine dokunun.
+Yerel dosyalar iki kategoriye ayrılmıştır: Uygulamanın Belgeler dizinindeki yerel dosyaları görüntüleyen **Bu uygulamadaki dosyalar** ve uygulamanın Belgeler dizini dışında cihazda bulunan yerel dosyaları ortaya koyan **Bu iPad/iPhone/Mac'teki dosyalar**.
 
-Yerel Dosyalar bölümü iki kategoriye ayrılmıştır: Uygulamanın Belgeler dizinindeki yerel dosyaları görüntüleyen **Bu uygulamadaki dosyalar** ve uygulamanın Belgeler dizini dışında cihazda bulunan yerel dosyaları ortaya koyan **Bu iPad/iPhone/Mac'teki dosyalar**.
+**Ayarlar:** Ses etiketleri düzenleyici (albüm kapağı ölçeklendirme, ID3v2.4 / yinelenen etiketler, ana ekrandaki düğmeler), dosya yöneticisi, Wi-Fi Drive, parola, kişiselleştirme (tema, sekme çubuğu öğeleri, liste yoğunluğu, bağlam menüsü stili), pencere ayarları (iPad/Mac) ve dil dahil uygulama ayarlarını değiştirin.
 
-**Ayarlar:** Dosya yöneticisi, etiket düzenleyicisi tercihleri (albüm kapağı ölçeklendirme, ID3v2.4 / yinelenen etiketler, ana ekran düğmeleri), Wi-Fi Drive, kişiselleştirme (uygulama simgesi, tema, liste yoğunluğu, bağlam menüsü stili), dil, parola, erişilebilirlik ve pencere ayarları (iPad/Mac) dahil uygulama ayarlarını değiştirin.
-
-**Etiket Düzenleyicisi:** Etiket düzenleyicisi, bir dosyaya dokunduğunuzda veya menüden "Ses Etiketlerini Düzenle" seçeneğini seçtiğinizde açılır. iPad ve Mac'te etiket düzenleyicisi, ana bölünmüş görünümün ayrıntı tarafı olarak sunulur; bu nedenle solda dosyalarda gezinirken sağda kalır.
+**Düzenleyici:** Etiket düzenleyicisi sekmesi. iPhone'da uygulama başladığında açılan sekmedir; etiket düzenleyicisi ayrıca bir dosyaya dokunduğunuzda veya menüden "Ses Etiketlerini Düzenle" seçeneğini seçtiğinizde de açılır. iPad ve Mac'te etiket düzenleyicisi, ana bölünmüş görünümün ayrıntı tarafı olarak sunulur; bu nedenle solda dosyalarda gezinirken sağda kalır.
 
 ## Daha Fazla Eylem
 
@@ -63,7 +61,7 @@ Bağlam menüsünü açmanın iki yolu vardır ve her ikisi de aynı eylem küme
 - **"..." düğmesi.** Her hücre başlığının yakınında bir "..." (Daha Fazla Eylem) düğmesi gösterir. Menüyü açmak için dokunun. Bu iPhone, iPad ve Mac'te aynı şekilde çalışır ve VoiceOver kullanıcıları tarafından erişilebilir.
 - **Uzun basma / sağ tıklama.** iPhone ve iPad'de menüyü açmak için hücreye **uzun basın**. Mac'te bunun yerine hücreye **sağ tıklayın** (veya Control-tıklayın). Doğru dosya üzerinde işlem yaptığınızı onaylayabilmeniz için menünün yanında öğenin hedefli önizlemesi görünür.
 
-Aynı hareket, ekranın sağ üst köşesindeki klasörün kendi başlık çubuğunda da çalışır — bu menü **şu anda açık olan klasör** üzerinde çalışır ve Seçmek, Yeni Klasör, Ara, Sırala, Izgara/Liste ve klasör düzeyindeki eylemlerine erişim sağlar.
+Aynı hareket, ekranın sağ üst köşesindeki klasörün kendi başlık çubuğunda da çalışır — bu menü **şu anda açık olan klasör** üzerinde çalışır ve Seç, Yeni Klasör, Ara, Sırala, Izgara/Liste ve klasör düzeyindeki eylemlerine erişim sağlar.
 
 ### İçinde ne var
 
@@ -74,9 +72,9 @@ Tam liste öğeye bağlıdır, ancak genellikle şu gibi eylemler görürsünüz
 - **İndir** — çevrimdışı kullanım için bir bulut dosyası veya klasör getirin; indirmeler aktarım kuyruğunda görünür.
 - **Yükle** — yerel bir dosya veya klasörü bağlı bir bulut hizmetine gönderin.
 - **Yeniden Adlandır / Taşı / Kopyala** — dosyayı kaynak depolamasında yönetin.
-- **Farklı Aç** — dosyayı sistem paylaşım sayfası aracılığıyla başka bir uygulamaya aktarın.
+- **Şurada aç** — dosyayı sistem paylaşım sayfası aracılığıyla başka bir uygulamaya aktarın.
 - **Finder'da Göster** *(Mac ve "Bu Mac'teki Dosyalar")* — dosyayı Finder'da gösterin.
-- **Silmek** — dosyayı bulunduğu konumdan kaldırın. Bu eylem geri alınamaz.
+- **Sil** — dosyayı bulunduğu konumdan kaldırın. Bu eylem geri alınamaz.
 
 Eylemler listesi ekranı aşarsa, geri kalanını görüntülemek için menünün içinde kaydırın.
 

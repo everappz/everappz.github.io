@@ -40,11 +40,11 @@ Elk effect wordt geleverd met een **samengestelde bibliotheek van presets** om m
 
 ### Reverb
 
-Voegt een gevoel van ruimte toe, van een strakke kamer tot een kathedraal. Gebouwd op Apple's `AVAudioUnitReverb` biedt het **13 ruimte-presets** (Kleine kamer, Middelgrote zaal, Plate, Kathedraal en meer) plus een **wet/dry-mix**-regeling van 0 tot 100% zodat jij bepaalt hoeveel ruimte je toevoegt.
+Voegt een gevoel van ruimte toe, van een strakke kamer tot een kathedraal. Gebouwd op Apple's `AVAudioUnitReverb` biedt het **13 ruimte-presets** (Small Room, Medium Hall, Plate, Cathedral en meer) plus een **wet/dry-mix**-regeling van 0 tot 100% zodat jij bepaalt hoeveel ruimte je toevoegt.
 
 ### Delay (Echo)
 
-Een klassieke echo met **10 presets** — Slapback, Tape-echo, Dub, Ambient en andere. Je kunt de **delaytijd** (tot 2 seconden), **feedback** (aantal herhalingen), een **low-pass cutoff** om de herhalingen te verwarmen en de **wet/dry-mix** instellen.
+Een klassieke echo met **10 presets** — Slapback, Tape Echo, Dub, Ambient en andere. Je kunt de **delaytijd** (tot 2 seconden), **feedback** (aantal herhalingen), een **low-pass cutoff** om de herhalingen te verwarmen en de **wet/dry-mix** instellen.
 
 ### Distortion
 
@@ -52,7 +52,7 @@ Van subtiele grit tot volledige lo-fi-destructie, aangedreven door `AVAudioUnitD
 
 ### Compressor
 
-Een dynamiekprocessor (Apple's `AUDynamicsProcessor`) die luide en zachte passages vereffent. Het biedt de volledige professionele set bedieningen — **drempel, ratio/headroom, attack, release, expansie en makeup-gain** — met **10 presets** afgestemd op echte situaties: Spraak / Podcast, Late avond, Filmdialoog, Streaming-match en Maximale luidheid daaronder.
+Een dynamiekprocessor (Apple's `AUDynamicsProcessor`) die luide en zachte passages vereffent. Het biedt de volledige professionele set bedieningen — **drempel, ratio/headroom, attack, release, expansie en makeup-gain** — met **10 presets** afgestemd op echte situaties: Voice / Podcast, Late Night, Movie Dialog, Streaming Match en Maximum Loudness daaronder.
 
 ### Crossfeed
 
@@ -66,10 +66,10 @@ In tegenstelling tot ReplayGain vereist het **geen** tags in je bestanden en wij
 
 Vier presets dekken de gebruikelijke gevallen:
 
-- **Licht** — zachte nivellering (doel −20 LUFS).
-- **Standaard** — de standaard, streaming-achtige luidheid (doel −16 LUFS, tot +12 dB versterking voor zachte nummers).
-- **Sterk** — agressieve afstemming voor sterk gemengde bibliotheken (doel −14 LUFS).
-- **Nacht** — zachter en consistent voor luisteren op laag volume in de avond (doel −23 LUFS).
+- **Light** — zachte nivellering (doel −20 LUFS).
+- **Standard** — de standaard, streaming-achtige luidheid (doel −16 LUFS, tot +12 dB versterking voor zachte nummers).
+- **Strong** — agressieve afstemming voor sterk gemengde bibliotheken (doel −14 LUFS).
+- **Night** — zachter en consistent voor luisteren op laag volume in de avond (doel −23 LUFS).
 
 Je hoeft niet langer tussen nummers naar het volume te grijpen.
 
@@ -146,7 +146,7 @@ Crossfeed mengt een kleine, gefilterde hoeveelheid van elk stereokanaal in het a
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe werkt volumenormalisatie in Evermusic?" closed="true" %}}
-Evermusic 8.7 meet de waargenomen luidheid van elk nummer met de EBU R128-standaard (ITU-R BS.1770) in realtime en past het niveau voorzichtig aan naar een consistent doel zodat nummers niet in volume springen. Het vereist geen ReplayGain-tags en wijzigt je bestanden niet. Vier presets zijn beschikbaar — Licht (−20 LUFS), Standaard (−16 LUFS), Sterk (−14 LUFS) en Nacht (−23 LUFS) — en de normalisatie reset netjes wanneer je zoekt of van nummer wisselt.
+Evermusic 8.7 meet de waargenomen luidheid van elk nummer met de EBU R128-standaard (ITU-R BS.1770) in realtime en past het niveau voorzichtig aan naar een consistent doel zodat nummers niet in volume springen. Het vereist geen ReplayGain-tags en wijzigt je bestanden niet. Vier presets zijn beschikbaar — Light (−20 LUFS), Standard (−16 LUFS), Strong (−14 LUFS) en Night (−23 LUFS) — en de normalisatie reset netjes wanneer je zoekt of van nummer wisselt.
 {{% /ls-details %}}
 
 {{% ls-details title="Is de volumenormalisatie van Evermusic hetzelfde als ReplayGain?" closed="true" %}}

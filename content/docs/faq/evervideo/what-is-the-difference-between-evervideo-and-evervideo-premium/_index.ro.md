@@ -40,14 +40,6 @@ Odată ce faceți upgrade aplicației, veți vedea ecranul de stare Premium cu d
   {{< ls-card title="" subtitle="Ecranul 'Folosiți Premium'" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## Încercați Premium Gratuit
-
-În plus, există o oportunitate pe durată limitată de a "**Încerca Premium Gratuit**". Puteți accesa această funcție prin meniul "Încearcă Premium Gratuit". Simplu vizionând o reclamă sau răspândind vestea despre aplicație prietenilor dvs., puteți debloca versiunea Premium gratuit în această perioadă promoțională. Aceasta vă oferă șansa de a experimenta funcțiile premium fără niciun angajament financiar.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Ecranul de încercare Premium gratuit" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo Free
 
 - Afișează reclame care pot întrerupe experiența dvs. de vizionare.

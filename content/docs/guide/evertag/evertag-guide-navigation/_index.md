@@ -23,21 +23,19 @@ Evertag offers an intuitive user interface. What sets it apart from many popular
 
 ## Sections
 
-Whether you're using an iPhone, iPad, or compact mode on a Mac, all app features are easily accessible through the tab bar at the bottom of the screen. For iPad and Mac users, the same menu can be found on the left side of the screen. This thoughtful organization categorizes all app features into easily accessible sections, ensuring a user-friendly and efficient experience.
+On iPhone (and in compact mode on a Mac), all app features are easily accessible through the tab bar at the bottom of the screen: **Recents**, **Favorites**, **Editor**, **Files** and **Settings**. On iPad and Mac, the same features are in the sidebar on the left side of the screen, grouped into **Quick access**, **Connections**, **Files in this application** and **Files on this iPad/Mac**, and Settings opens from the Settings button in the sidebar. This thoughtful organization categorizes all app features into easily accessible sections, ensuring a user-friendly and efficient experience.
 
-**Recents:** Default tab that opens when the app starts. Lists your recently opened audio files so you can resume editing where you left off.
+**Recents:** Lists your recently opened audio files so you can resume editing where you left off. On iPad and Mac, this is the screen that opens when the app starts.
 
 **Favorites:** Quickly jump to files and folders you've marked as favorites — including deeply nested cloud folders.
 
-**Connections:** You can effortlessly connect cloud storage services such as iCloud Drive, Google Drive, MEGA, OneDrive, and Dropbox, as well as your computer and personal NAS from this screen. The top of the screen also shows a **Quick access** list with the cloud folders you've added to favorites for one-tap access.
+**Files:** One tab for your cloud and local files. You can effortlessly connect cloud storage services such as iCloud Drive, Google Drive, MEGA, OneDrive, and Dropbox, as well as your computer and personal NAS from this screen (**Cloud storage** and **Local network** sections). The top of the screen also shows a **Quick access** list with the folders you've added to favorites for one-tap access. Here you can also locate and oversee your downloaded files and edit them using a range of file management actions. To access the transfer queue, go to **Settings → File manager → File transfer tasks**; while transfers are running, a **File transfers** button also appears in the navigation bar.
 
-**Local Files:** Effortlessly locate and oversee your downloaded files, complete with control over the transfer queue. You can edit these local files using a range of file management actions. To access the transfer queue, tap the spinning arrows icon found at the top left corner of the "Local Files" screen.
+The local files are divided into two categories: **Files in this application**, displaying local files within the application's Documents directory, and **Files on this iPad/iPhone/Mac**, revealing local files located on the device but outside the application's Documents directory.
 
-The Local Files section is divided into two categories: **Files in this application**, displaying local files within the application's Documents directory, and **Files on this iPad/iPhone/Mac**, revealing local files located on the device but outside the application's Documents directory.
+**Settings:** Modify application settings, including the audio tags editor (album cover scaling, ID3v2.4 / duplicate tags, buttons on the main screen), file manager, Wi-Fi Drive, passcode, personalization (theme, tab bar items, list density, context menu style), window settings (iPad/Mac), and language.
 
-**Settings:** Modify application settings, including the file manager, tag editor preferences (album cover scaling, ID3v2.4 / duplicate tags, main-screen buttons), Wi-Fi Drive, personalization (app icon, theme, list density, context menu style), language, passcode, accessibility, and window settings (iPad/Mac).
-
-**Tag Editor:** The tag editor opens when you tap on a file or choose the "Edit Audio Tags" option from the menu. On iPad and Mac the tag editor is presented as the detail side of the main split view, so it stays on the right while you navigate files on the left.
+**Editor:** The tag editor tab. On iPhone it is the tab that opens when the app starts, and the tag editor also opens when you tap on a file or choose the "Edit Audio Tags" option from the menu. On iPad and Mac the tag editor is presented as the detail side of the main split view, so it stays on the right while you navigate files on the left.
 
 ## More Actions
 

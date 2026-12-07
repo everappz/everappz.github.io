@@ -14,7 +14,7 @@ Karta **Sdílení** je srdcem Everdisku. Právě tady proměníte svůj iPhone n
 
 Uprostřed obrazovky Sdílení je velké kulaté tlačítko.
 
-- Klepnutím na **Spustit** uvedete všechny povolené servery najednou do provozu. Tlačítko ukáže **Spouštění...** a jakmile sdílení běží, změní se na **Zastavit**.
+- Klepnutím na **Spustit** uvedete všechny povolené servery najednou do provozu. Tlačítko ukáže **Spouští se…** a jakmile sdílení běží, změní se na **Zastavit**.
 - Klepnutím na **Zastavit** vše zase vypnete. Připojená zařízení se odpojí.
 
 Dokud sdílení běží, jsou vámi vybrané soubory, fotky a hudba dostupné každému zařízení ve stejné síti, které se připojí jedním z pěti způsobů uvedených níže.
@@ -33,7 +33,7 @@ Než začnete, klepněte na záhlaví **Co sdílet** a otevřete tři skupiny. S
 
 **Fotky a videa**
 
-- Zapněte **Povolit přístup k celé knihovně Fotek** pro sdílení celé své knihovny fotek a videí, nebo
+- Zapněte **Povolit přístup k celé knihovně fotek** pro sdílení celé své knihovny fotek a videí, nebo
 - klepněte na **Přidat fotky** a ručně vyberte jen ty fotky a videa, které chcete sdílet.
 
 **Hudba**
@@ -61,13 +61,13 @@ Podrobné pokyny k připojení jednotlivých typů krok za krokem najdete v [Př
 Když klepnete na Spustit, sekce **Jak se připojit** zobrazí pro každý aktivní server kartu s přesnou **adresou**, kterou zadáte na druhém zařízení. Každou adresu snadno zkopírujete - klepnutím ji zkopírujete, tlačítkem **Sdílet** ji odešlete, nebo klepnutím na tlačítko **info (ⓘ)** zobrazíte podrobné pokyny pro každý protokol.
 
 - Karta DLNA zobrazuje adresu s popisem zařízení, která končí na `/device-desc.xml` pro přehrávače, jež ji vyžadují.
-- Když je vaše zařízení připojeno k Macu kabelem, objeví se další adresa s odznakem **Kabelové připojení**, která používá název vašeho zařízení `.local`.
+- Když je vaše zařízení připojeno k Macu kabelem, objeví se další adresa s odznakem **Připojení kabelem**, která používá název vašeho zařízení `.local`.
 
 Adresu můžete otevřít i jako **QR kód**, aby fotoaparát jiného zařízení mohl skočit rovnou na ni.
 
 ## Kdo je připojen
 
-Sekce **Kdo je připojen** zobrazuje v reálném čase zařízení, která jsou k vám právě připojena. Klepnutím na tlačítko dalších akcí u libovolného zařízení jej můžete pomocí **Blokovat toto zařízení** zablokovat, pokud jej nepoznáváte. Blokovaná zařízení se spravují v [Přístup a soukromí](/docs/guide/everdisk/everdisk-guide-access).
+Sekce **Kdo je připojen** zobrazuje v reálném čase zařízení, která jsou k vám právě připojena. Klepnutím na tlačítko dalších akcí u libovolného zařízení jej můžete pomocí **Zablokovat toto zařízení** zablokovat, pokud jej nepoznáváte. Blokovaná zařízení se spravují v [Přístup a soukromí](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Název a avatar vašeho zařízení
 
@@ -80,7 +80,7 @@ Sdílení může běžet ve dvou situacích:
 - **Přes Wi-Fi** - vaše zařízení a ostatní zařízení jsou ve stejné síti Wi-Fi.
 - **Přes kabel USB** - vaše zařízení je připojeno kabelem k **Macu**, a to i tehdy, když žádná Wi-Fi vůbec není. Je to rychlejší než Wi-Fi a funguje to i v letadle, v hotelu nebo v uzamčené síti.
 
-Pokud není k dispozici Wi-Fi ani kabel, je tlačítko **Spustit** zakázané a objeví se poznámka **Žádné připojení Wi-Fi**. Pokud se připojení během sdílení přeruší, Everdisk sdílení automaticky zastaví a dá vám vědět. Klepnutím na tlačítko info u kterékoli z těchto poznámek získáte úplné vysvětlení.
+Pokud není k dispozici Wi-Fi ani kabel, je tlačítko **Spustit** zakázané a objeví se poznámka **Žádné připojení k Wi-Fi**. Pokud se připojení během sdílení přeruší, Everdisk sdílení automaticky zastaví a dá vám vědět. Klepnutím na tlačítko info u kterékoli z těchto poznámek získáte úplné vysvětlení.
 
 ## Nechte aplikaci otevřenou
 

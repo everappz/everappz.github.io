@@ -192,7 +192,7 @@ Burada **Last.fm takibi**'ni de etkinleştirebilirsiniz. Çalma istatistikleri L
 
 Hem **Evermusic** hem de **Flacbox** kitaplığınıza müzik eklemenize ve sanatçılar, albümler, türler ve besteciler gibi **meta veri etiketleriyle** düzenlemenize olanak tanır.
 
-Başlamak için **Müzik Kitaplığı** bölümünü açın. **Araçlar ve tercihler**'e kaydırın ve **Müzik Ekle**'ye dokunun.
+Başlamak için **Kütüphane** bölümünü açın. Sağ üst köşedeki **Daha Fazla Eylem** düğmesine dokunun ve **Dosya Ekle**'yi seçin.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Evermusic müzik kitaplığı" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/26_evermusic_library_music.webp" >}}
@@ -210,7 +210,7 @@ Bağlantılarda **Kodi DLNA sunucusunu** bulun ve klasörleri ve dosyaları gör
 {{< ls-card title="" subtitle="Müzik içe aktarma için DLNA sunucusu seçin" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/28_evermusic_select_dlna_server.webp" >}}
 {{< /cards >}}
 
-Eklemek istediğiniz klasörleri veya dosyaları seçin ve **Tamamlandı**'ya dokunun.
+Eklemek istediğiniz klasörleri veya dosyaları seçin ve **Bitti**'ye dokunun.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Eklenecek müzik klasörünü seçin" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/29_evermusic_select_music_folder.webp" >}}
@@ -244,13 +244,13 @@ Kendi çalma listelerinizi de oluşturabilirsiniz.
 {{< ls-card title="" subtitle="Çalma listesi adını girin" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/33_evermusic_enter_playlist_name.webp" >}}
 {{< /cards >}}
 
-Ardından şarkı eklemek için bir kaynak seçin — burada **Kitaplık**'ı seçiyoruz.
+Ardından şarkı eklemek için bir kaynak seçin — burada **Kütüphane**'yi seçiyoruz.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Yeni çalma listesine şarkı ekleyin" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/34_evermusic_add_songs_to_playlist.webp" >}}
 {{< /cards >}}
 
-İstediğiniz şarkıları seçin ve eklemek için **Tamamlandı**'ya dokunun.
+İstediğiniz şarkıları seçin ve eklemek için **Bitti**'ye dokunun.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Kitaplıktan çalma listesine müzik ekleyin" image="/docs/howto/how_to_play_your_music_from_mac_pc_on_iphone_using_kodi_dlna_server/35_evermusic_add_songs_from_library_to_playlist.webp" >}}

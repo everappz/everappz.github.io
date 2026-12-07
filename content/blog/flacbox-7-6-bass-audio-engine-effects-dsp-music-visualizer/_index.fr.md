@@ -47,25 +47,25 @@ Pour vos **fichiers locaux, Flacbox pré-analyse votre bibliothèque** afin que 
 
 Quatre préréglages couvrent les cas courants :
 
-- **Léger** — nivellement doux (cible −20 LUFS, jusqu'à +6 dB de gain).
+- **Light** — nivellement doux (cible −20 LUFS, jusqu'à +6 dB de gain).
 - **Standard** — le réglage par défaut, sonie de style streaming (cible −16 LUFS, jusqu'à +12 dB de gain pour les pistes calmes).
-- **Fort** — égalisation agressive pour les bibliothèques très hétérogènes (cible −14 LUFS, jusqu'à +18 dB).
-- **Nuit** — plus calme et cohérent pour une écoute nocturne à faible volume (cible −23 LUFS).
+- **Strong** — égalisation agressive pour les bibliothèques très hétérogènes (cible −14 LUFS, jusqu'à +18 dB).
+- **Night** — plus calme et cohérent pour une écoute nocturne à faible volume (cible −23 LUFS).
 
 ## <a id="new-audio-effects-suite"></a>Nouvelle suite d'effets audio
 
 Flacbox 7.6 ajoute une suite de **onze effets audio en temps réel** que vous pouvez empiler et ajuster pendant que la musique joue. Chaque effet s'exécute en direct au sein du moteur BASS™, il s'applique donc à tout ce que vous écoutez sans réencoder vos fichiers. Chaque effet possède **son propre écran dédié, une bibliothèque de préréglages et un interrupteur d'activation/désactivation instantané**, ce qui vous permet d'auditionner un son en un seul geste et de le couper tout aussi vite.
 
-- **Réverbération** — ajoute une sensation d'espace, d'une pièce étroite à une grande salle.
+- **Reverb** — ajoute une sensation d'espace, d'une pièce étroite à une grande salle.
 - **Delay** — un écho classique avec temps et feedback réglables.
-- **Écho multi-tap** — des répétitions en couches et rythmiques pour un écho plus riche qu'une simple ligne de delay.
+- **Multi-tap echo** — des répétitions en couches et rythmiques pour un écho plus riche qu'une simple ligne de delay.
 - **Chorus** — épaissit et élargit un son en mélangeant des copies légèrement désaccordées.
 - **Flanger** — le balayage « whoosh » façon avion à réaction produit par un court delay modulé.
 - **Phaser** — un mouvement doux et tourbillonnant à travers le spectre de fréquences.
 - **Auto-wah** — un balayage de filtre piloté par l'enveloppe qui réagit à la dynamique de la musique.
-- **Distorsion** — d'une chaleur et d'un grain subtils jusqu'à un caractère lo-fi complet.
-- **Compresseur** — équilibre les passages forts et faibles pour un son plus maîtrisé et en avant.
-- **Rotation stéréo** — déplace le son dans le champ stéréo pour une image spacieuse et mouvante.
+- **Distortion** — d'une chaleur et d'un grain subtils jusqu'à un caractère lo-fi complet.
+- **Compressor** — équilibre les passages forts et faibles pour un son plus maîtrisé et en avant.
+- **Stereo rotation** — déplace le son dans le champ stéréo pour une image spacieuse et mouvante.
 - **Crossfeed** — mélange un peu de chaque canal dans l'autre pour que les enregistrements fortement panoramiqués sonnent **plus naturellement au casque**, plus proches de la façon dont vous entendez de vraies enceintes dans une pièce.
 
 Ajustez n'importe quel réglage et Flacbox mémorise vos paramètres, pour que votre son revienne exactement tel que vous l'avez laissé.
@@ -77,19 +77,19 @@ Pour les auditeurs qui veulent aller plus loin, Flacbox 7.6 introduit un **proce
 Les 14 filtres DSP en temps réel sont :
 
 1. **Gain** — ajustement du niveau pour la chaîne.
-2. **Filtre passe-bas** — coupe les aigus au-dessus d'une fréquence choisie.
-3. **Filtre passe-haut** — coupe les graves en dessous d'une fréquence choisie.
-4. **Filtre passe-bande** — conserve une bande et supprime le reste.
-5. **Filtre coupe-bande** — supprime chirurgicalement une fréquence problématique étroite.
-6. **EQ en cloche** — accentue ou atténue une bande en forme de cloche.
-7. **EQ low-shelf** — façonne tout ce qui se trouve en dessous d'une fréquence (contrôle des graves).
-8. **EQ high-shelf** — façonne tout ce qui se trouve au-dessus d'une fréquence (contrôle des aigus).
-9. **Saturation soft-clip** — une chaleur et une intensité douces et musicales.
+2. **Low-pass filter** — coupe les aigus au-dessus d'une fréquence choisie.
+3. **High-pass filter** — coupe les graves en dessous d'une fréquence choisie.
+4. **Band-pass filter** — conserve une bande et supprime le reste.
+5. **Notch filter** — supprime chirurgicalement une fréquence problématique étroite.
+6. **Peaking EQ** — accentue ou atténue une bande en forme de cloche.
+7. **Low-shelf EQ** — façonne tout ce qui se trouve en dessous d'une fréquence (contrôle des graves).
+8. **High-shelf EQ** — façonne tout ce qui se trouve au-dessus d'une fréquence (contrôle des aigus).
+9. **Soft-clip saturation** — une chaleur et une intensité douces et musicales.
 10. **Bit crusher** — un caractère numérique lo-fi et rétro assumé.
-11. **Trémolo** — modulation rythmique du volume.
+11. **Tremolo** — modulation rythmique du volume.
 12. **Delay** — un écho au niveau DSP que vous pouvez placer n'importe où dans la chaîne.
 13. **Ring modulator** — des textures métalliques, cristallines et expérimentales.
-14. **Largeur stéréo** — rétrécit ou élargit l'image stéréo.
+14. **Stereo width** — rétrécit ou élargit l'image stéréo.
 
 Associé à l'[égaliseur à 10 bandes](#refreshed-design) et à la [suite d'effets](#new-audio-effects-suite), le processeur DSP transforme Flacbox en une véritable **station de travail audio mobile** pour votre bibliothèque sans perte.
 
@@ -152,7 +152,7 @@ Flacbox reste un lecteur haute résolution et sans perte, prenant en charge **FL
 {{% /ls-details %}}
 
 {{% ls-details title="Comment fonctionne le nivellement automatique du volume dans Flacbox ?" closed="true" %}}
-Flacbox 7.6 utilise la **mesure de sonie EBU R128** (la norme ITU-R BS.1770) pour maintenir les pistes de différents albums à un volume perçu cohérent, afin que vous n'ayez pas à ajuster le volume entre les morceaux. Pour les **fichiers locaux, votre bibliothèque est pré-analysée** afin que la lecture démarre déjà nivelée — sans délai pendant que l'application mesure la sonie après le début d'une piste. Quatre préréglages sont disponibles — **Léger** (−20 LUFS), **Standard** (−16 LUFS), **Fort** (−14 LUFS) et **Nuit** (−23 LUFS) — et cela fonctionne sur des bibliothèques hétérogènes, des compilations et des sessions en lecture aléatoire.
+Flacbox 7.6 utilise la **mesure de sonie EBU R128** (la norme ITU-R BS.1770) pour maintenir les pistes de différents albums à un volume perçu cohérent, afin que vous n'ayez pas à ajuster le volume entre les morceaux. Pour les **fichiers locaux, votre bibliothèque est pré-analysée** afin que la lecture démarre déjà nivelée — sans délai pendant que l'application mesure la sonie après le début d'une piste. Quatre préréglages sont disponibles — **Light** (−20 LUFS), **Standard** (−16 LUFS), **Strong** (−14 LUFS) et **Night** (−23 LUFS) — et cela fonctionne sur des bibliothèques hétérogènes, des compilations et des sessions en lecture aléatoire.
 {{% /ls-details %}}
 
 {{% ls-details title="Quels effets audio contient Flacbox 7.6 ?" closed="true" %}}

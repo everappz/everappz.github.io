@@ -46,7 +46,7 @@ Som en lösning kan du använda **WebDAV**-protokollet, som stöds av pCloud och
 - **Användarnamn:** Din pCloud-e-postadress  
 - **Lösenord:** Lösenordet till ditt pCloud-konto  
 
-Öppna appen → Anslutningar → Anslut till molnlagring → Välj **WebDAV** → Ange dina uppgifter och server-URL.
+Öppna appen → Anslutningar → Anslut en molnlagring → Välj **WebDAV** → Ange dina uppgifter och server-URL.
 
 Med den här metoden kan du ansluta till ditt pCloud-lagringsutrymme och komma åt dina filer utan problem på äldre enheter.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Ja, din integritet är vår högsta prioritet.<br><br>
 - All data — musikfiler, inställningar, molninloggningar — stannar på din enhet<br>
 - Inloggningsuppgifter lagras säkert i **iOS Keychain**<br>
 - Vi samlar bara in anonyma krasch- och användningsrapporter<br>
-- Du kan avanmäla dig i **Appinställningar → Analys**<br><br>
+- Du kan avanmäla dig i **Appinställningar → Analys och datainsamling**<br><br>
 
 Mer info:<br>
 - [Integritetspolicy](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Dela köp i appen:<br>
 {{% ls-details title="Hur snabbar man upp metadata och molnsynkronisering?" closed="true" %}}
 Aktivera bakgrundsuppgifter för att förbättra synkroniseringshastigheten:<br><br>
 
-- **Inställningar → Musikbibliotek → Metadataavläsning → Metadataavläsning i bakgrunden**<br>
-- **Inställningar → Musikbibliotek → Onlinemusiksync → Bakgrundssynk**<br><br>
+- **Inställningar → Bibliotek → Skanna metadata → Bakgrundsskanning**<br>
+- **Inställningar → Bibliotek → Genomsökning av molnlagring → Bakgrundsskanning**<br><br>
 
-Öka också metadataavläsningshastigheten på macOS via **Inställningar → Musikbibliotek**.<br>
+Öka också metadataavläsningshastigheten på macOS via **Inställningar → Bibliotek → Skanna metadata → Läshastighet för metadata**.<br>
 Om spelaren är aktiv (ljud spelas upp) pausar iOS inte appen, vilket möjliggör kontinuerlig synkronisering.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Du kan avbryta din prenumeration med hjälp av Apples officiella instruktioner:<
 
 {{% ls-details title="Hur ansluter och streamar man ljud från WD MyCloud EX2 Ultra?" closed="true" %}}
 
-När du lägger till en anslutning i appen via **Anslutningar > Anslut till molnlagring > My Cloud Home** är den officiellt utformad för att stödja **WD MyCloud Home**-enheter.<br>
+När du lägger till en anslutning i appen via **Anslutningar > Anslut en molnlagring > My Cloud Home** är den officiellt utformad för att stödja **WD MyCloud Home**-enheter.<br>
 WD MyCloud EX2 Ultra använder begränsad åtkomst för appar.<br><br>
 
 Men om du har anslutit till en **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** eller en annan **WD MyCloud**-lagringsmodell kan du fortfarande använda den med följande lösning:<br><br>
 
-1. Öppna **Anslutningar → Anslut till molnlagring → My Cloud Home**<br>
+1. Öppna **Anslutningar → Anslut en molnlagring → My Cloud Home**<br>
 2. Skapa en mapp med hjälp av den inbyggda filhanteraren<br>
 3. Ladda upp musikfiler till den här mappen<br>
 4. Dessa lagras i en "sandlåda" som bara är tillgänglig för appen<br>
@@ -176,28 +176,28 @@ Här är de scheman som stöds:<br><br>
 
 {{% ls-details title="Musiken slutar spela när appen är i bakgrunden — hur åtgärdar man det?" closed="true" %}}
 Om appen kraschar eller pausar i bakgrunden:<br>
-- Gå till **Inställningar > Musikbibliotek > Onlinemusiksync > Bakgrundssynk → Inaktivera**<br>
-- **Inställningar > Musikbibliotek > Metadataavläsning > Metadataavläsning i bakgrunden → Inaktivera**<br>
+- Gå till **Inställningar > Bibliotek > Genomsökning av molnlagring > Bakgrundsskanning → Inaktivera**<br>
+- **Inställningar > Bibliotek > Skanna metadata > Bakgrundsskanning → Inaktivera**<br>
 - **Inställningar > Filhanterare > Bakgrundsöverföringar → Inaktivera**
 {{% /ls-details %}}
 
 {{% ls-details title="Gapless uppspelning fungerar inte — hur åtgärdar man det?" closed="true" %}}
 Gapless uppspelning beror på iOS-version och ljudmotor.<br>
 Försök att byta ljudmotor:<br>
-- Gå till **Inställningar → Ljud spelare → Allmänt → Ljudprocessor**<br>
-- Välj **Core Audio** för bättre gapless-stöd
+- Gå till **Inställningar → Ljudspelare → Allmänt → Uppspelningsmotor**<br>
+- Välj **Ljudeffekter** — sömlös uppspelning fungerar bara med den här motorn
 {{% /ls-details %}}
 
 {{% ls-details title="Varför visar appen bara 100 objekt i en lista?" closed="true" %}}
 Appen använder sidnumrering för prestanda.<br>
 Inaktivera det:<br>
-- Gå till **Inställningar → Anpassning → Gräns för inläsning av innehåll → Inaktiverat**<br>
+- Gå till **Inställningar → Personalisering → Objekt per sida → Alla objekt**<br>
 Nu laddas alla objekt på en gång.
 {{% /ls-details %}}
 
 {{% ls-details title="Varför finns det konstiga tecken i metadata?" closed="true" %}}
 Prova att aktivera metadatanormalisering:<br>
-- **Inställningar → Musikbibliotek → Metadataavläsning → Normalisera metadatakodning**
+- **Inställningar → Bibliotek → Skanna metadata → Normalisera kodning av metadata**
 {{% /ls-details %}}
 
 {{% ls-details title="Varför kan inte appen läsa mappnamn med specialtecken?" closed="true" %}}
@@ -206,7 +206,7 @@ Det här är ett känt problem med **SMB2-protokollet**.<br><br>
 Prova följande lösningar:<br>
 - Aktivera **SMB1** på din server och i appinställningarna<br>
 - Använd **systemfilväljaren**:<br>
-  - Gå till **Lokala filer > Filer på den här enheten > Öppna filer...**<br>
+  - Gå till **Lokala filer > Filer på denna iPhone/iPad/Mac > Öppna filerna...**<br>
   - Välj mappar/filer med Apples inbyggda meny<br><br>
 
 Alternativt kan du ansluta med **WebDAV** eller **DLNA** om din NAS stöder dem.
@@ -219,7 +219,7 @@ Gå till [https://www.icloud.com](https://www.icloud.com) i din webbläsare, ska
 – **Hur hanterar jag iCloud-lagring?**  <br>
 Du har två alternativ:  <br>
 1. Använd [https://www.icloud.com](https://www.icloud.com) i din webbläsare för att organisera, ladda upp eller ta bort filer.<br>  
-2. I appen, efter att ha anslutit till iCloud via **Anslutningar → Anslut till molnlagring → iCloud Drive**, använd den inbyggda filhanteraren för att ladda upp, ladda ned, byta namn på mappar eller ta bort filer direkt i ditt iCloud-lagringsutrymme — utan att spara dem på din enhet.<br>
+2. I appen, efter att ha anslutit till iCloud via **Anslutningar → Anslut en molnlagring → iCloud Drive**, använd den inbyggda filhanteraren för att ladda upp, ladda ned, byta namn på mappar eller ta bort filer direkt i ditt iCloud-lagringsutrymme — utan att spara dem på din enhet.<br>
 
 ⚠️ Var försiktig när du tar bort filer. Appen tar bort dem permanent (de hamnar inte i papperskorgen och kan inte återställas).<br>
 
@@ -237,7 +237,7 @@ Du har flera tillförlitliga alternativ för att flytta ditt musikbibliotek frå
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Trådlöst via Wi-Fi Drive**  <br>
-   Aktivera funktionen **WiFi Drive** i appen och ladda upp din musik via en webbläsare på din dator.  
+   Aktivera funktionen **Wi-Fi Drive** i appen och ladda upp din musik via en webbläsare på din dator.  
    Steg-för-steg-instruktioner här:  
    [Hur man överför musikfiler från en dator till iPhone utan iTunes med WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

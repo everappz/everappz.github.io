@@ -1,9 +1,9 @@
 ---
 title: "Ses Çalar"
 date: 2020-02-01
-description: "Flacbox ses çalarını iPhone, iPad ve Mac'te nasıl kullanacağınızı öğrenin. Oynatmayı kontrol edin, kuyrukları yönetin, FFmpeg / sistem ses motorunu yapılandırın, örnekleme hızını, ses tonu düzeltmeyi, IO tampon süresini, ekolayzerı, ses yer imlerini, AirPlay 2, Google Cast, CarPlay, widget'ları ve Mac klavye kısayollarını ayarlayın."
+description: "Flacbox ses çalarını iPhone, iPad ve Mac'te nasıl kullanacağınızı öğrenin. Oynatmayı kontrol edin, kuyrukları yönetin, FFmpeg / sistem ses motorunu yapılandırın, örnekleme hızını, ses tonu düzeltmeyi, IO tampon süresini, ekolayzırı, ses yer imlerini, AirPlay 2, Google Cast, CarPlay, widget'ları ve Mac klavye kısayollarını ayarlayın."
 keywords: [
-  "Flacbox çalar kılavuzu", "ses çalar ayarları", "Flacbox ekolayzer",
+  "Flacbox çalar kılavuzu", "ses çalar ayarları", "Flacbox ekolayzır",
   "AirPlay müzik akışı", "Google Cast müzik", "ses yer imleri",
   "Flacbox oynatma kuyruğu", "Flacbox tekrar karıştır", "Flacbox ses kontrolü",
   "macOS mini oynatıcı", "voiceover müzik uygulaması",
@@ -36,16 +36,16 @@ Bu liste, kişisel bir müzik koleksiyonunda bulunması muhtemel neredeyse her m
 
 ## Oynatma Kontrolleri
 
-Oynatıcı ekranının alt kısmında Oynat, Duraklat, Sonraki Parça ve Önceki Parça düğmelerini göreceksiniz. Ayrıca uygulama ayarlarından etkinleştirebileceğiniz İleri 30 sn ve Geri 30 sn gibi isteğe bağlı düğmeler de vardır (sesli kitaplar için kullanışlıdır). Sonraki / Önceki düğmelerine basılı tutarak hızlı ileri veya geri alabilirsiniz. Bir parçanın belirli bir bölümüne geçmek için oynatma kaydırıcısını sürükleyin.
+Oynatıcı ekranının alt kısmında Oynat, Duraklat, Sonraki Parça ve Önceki Parça düğmelerini göreceksiniz. Ayrıca uygulama ayarlarından etkinleştirebileceğiniz İleri atla ve Geri atla gibi isteğe bağlı düğmeler de vardır (sesli kitaplar için kullanışlıdır). Sonraki / Önceki düğmelerine basılı tutarak hızlı ileri veya geri alabilirsiniz. Bir parçanın belirli bir bölümüne geçmek için oynatma kaydırıcısını sürükleyin.
 
 ## Tekrar ve Karıştır
 
 Tekrar modları arasında geçiş yapmak için tekrar düğmesine dokunun:
 
-- **Tümünü Tekrarla** — kuyruğunuzdaki tüm parçaları döngüye alır.
-- **Birini Tekrarla** — yalnızca geçerli parçayı tekrarlar.
-- **Tekrarda Dur** — geçerli parça bittiğinde duraklatır.
-- **Tekrar Yok** — kuyruğu tekrarlamadan bir kez çalar.
+- **Tekrarla: Tümü** — kuyruğunuzdaki tüm parçaları döngüye alır.
+- **Tekrarla: Bir** — yalnızca geçerli parçayı tekrarlar.
+- **Tekrarla: Durdur** — geçerli parça bittiğinde duraklatır.
+- **Tekrarla: Devre Dışı Bırakıldı** — kuyruğu tekrarlamadan bir kez çalar.
 
 Kuyruktaki parçaların sırasını rastgele yapmak için **Karıştır** düğmesini kullanın.
 
@@ -61,12 +61,12 @@ Google Cast kullanıcıları için, oynatıcının alt kısmında **Cast** simge
 
 AirPlay için oynatıcının alt kısmındaki **AirPlay** düğmesini arayın. Akış için bir cihaz seçmek üzere bu düğmeye dokunun. Flacbox, **AirPlay 2**'yi destekler; dolayısıyla aynı anda birden fazla HomePod, Apple TV veya AirPlay 2 uyumlu hoparlöre oynatabilirsiniz.
 
-## Ses Ekolayzerı
+## Ses Ekolayzırı
 
-Flacbox, iPod tarzı ön ayarlara sahip **10 bantlı bir ekolayzer** içerir. Ses görünümünde Ekolayzer seçeneğine dokunun, ardından sağ üst köşeden açın. Acoustic ve Bass Booster gibi ön ayarları kullanabilir veya her frekans bandını kaydırıcılarla ayarlayabilirsiniz. Kendi ön ayarlarınızı oluşturun, herhangi bir ad altında kaydedin ve ön yükselteç ile genel sesi artırın. Ekolayzerı nasıl kullanacağınıza ilişkin daha ayrıntılı talimatlar [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) mevcuttur.
+Flacbox, iPod tarzı ön ayarlara sahip **10 bantlı bir ekolayzır** içerir. Ses görünümünde Ses ekolayzırı seçeneğine dokunun, ardından sağ üst köşeden açın. Acoustic ve Bass Booster gibi ön ayarları kullanabilir veya her frekans bandını kaydırıcılarla ayarlayabilirsiniz. Kendi ön ayarlarınızı oluşturun, herhangi bir ad altında kaydedin ve ön amplifikatör ile genel sesi artırın. Ekolayzırı nasıl kullanacağınıza ilişkin daha ayrıntılı talimatlar [burada](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) mevcuttur.
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Flacbox Ses Çalar Ekolayzerı" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="Flacbox Ses Çalar Ekolayzırı" image="/docs/guide/flacbox/img/audio-player-equalizer.webp" >}}
 {{< /cards >}}
 
 ## Oynatıcı Modu Araç Çubuğu
@@ -74,8 +74,8 @@ Flacbox, iPod tarzı ön ayarlara sahip **10 bantlı bir ekolayzer** içerir. Se
 Bazı oynatıcı stilleri için, tam ekran oynatıcının üst kısmında özel bir araç çubuğu bulunur. Bu araç çubuğunda üç kullanışlı düğme yer alır:
 
 - **Arama** — çalar kuyruğunuzdaki belirli bir parçayı hızlıca bulun.
-- **Oynatma Hızı Kontrolü** — oynatma hızını 0,02× ile 3,00× arasında ayarlayın. Sesli kitaplar, podcast'ler ve dersler için mükemmeldir. Varsayılan hıza geri dönmek için Normal'e dokunun.
-- **Ses Yer İmleri** — parça başına birden fazla yer imi oluşturun. Yer imlerini nasıl kullanacağınıza ilişkin tam talimatlar [burada](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic) mevcuttur.
+- **Hız** — oynatma hızını 0,02× ile 3,00× arasında ayarlayın. Sesli kitaplar, podcast'ler ve dersler için mükemmeldir. Varsayılan hıza geri dönmek için Normal'e dokunun.
+- **Yer İmleri** — parça başına birden fazla yer imi oluşturun. Yer imlerini nasıl kullanacağınıza ilişkin tam talimatlar [burada](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic) mevcuttur.
 
 ## Oynatıcı Kuyruğu
 
@@ -92,8 +92,8 @@ Parça yorumlarını ve gömülü şarkı sözlerini ve LRC dosyalarını görü
 1. **Ayarlar**'ı açın.
 2. **Ses Çalar**'a gidin.
 3. **Kişiselleştirme**'yi seçin.
-4. **Ana ekrandaki düğmeler**'e dokunun.
-5. **Yorumlar**'ı etkinleştirin.
+4. **Ana ekrandaki işlemler**'e dokunun.
+5. **Şarkı Sözleri**'ni etkinleştirin.
 
 Bundan sonra, kapak resmi / kuyruk görünümünden yorumlar görünümüne geçmek için ekranın alt kısmındaki oynatıcı kuyruğu düğmesine birkaç kez dokunun. Yorumlar ekranında **Yorumlar**, **Gömülü Şarkı Sözleri** ve **LRC Dosyası** arasında geçiş yapmak için sağa kaydırın. Tam talimatlar [burada](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox) mevcuttur.
 
@@ -105,18 +105,18 @@ Bundan sonra, kapak resmi / kuyruk görünümünden yorumlar görünümüne geç
 
 Ses çalar kuyruğundaki her şarkının, şarkı başlığının yakınındaki üç nokta düğmesine dokunularak erişilen daha fazla eylem içeren bir menüsü vardır.
 
-- **Sonra Oynat** — şarkıyı çalar kuyruğunun başına ekler.
+- **Sıradaki olarak oynat** — şarkıyı çalar kuyruğunun başına ekler.
 - **Çalma Listesine Ekle** — şarkıyı, yeni bir tane oluşturma seçeneğiyle birlikte bir çalma listesine dahil eder.
 - **Favorilere Ekle** — şarkıyı hızlı erişim için favori olarak işaretler.
-- **İndir** — şarkıyı yerel dosyalara kaydeder; **Yerel Dosyalar** sekmesinde ve **Çevrimdışı Müzik** bölümünde görünür.
+- **İndir** — şarkıyı yerel dosyalara kaydeder; **Yerel Dosyalar** sekmesinde ve **Bu Uygulamadaki Dosyalar** bölümünde görünür.
 - **Ses Etiketlerini Düzenle** — eksik meta verileri düzeltmek için yerleşik ses etiketleri düzenleyicisini açar; bu işlem depolama alanınızdaki şarkıyı değiştirir.
 - **Klasörde Göster** — ses dosyasının depolandığı klasörü ortaya çıkarır.
 - **Finder'da Göster** — Mac'inizden aktarılan dosyalar için bu eylem, ses dosyasının Mac'inizdeki konumunu açar.
 - **Şurada Aç** — ses dosyasını başka bir uygulamaya aktarır.
 - **Kuyruktan Sil** — seçili şarkıyı ses çalar kuyruğundan kaldırır.
-- **Bulut Hizmetinden Sil** — şarkıyı hem müzik kitaplığından hem de bulut depolama alanından siler. **Bu işlem geri alınamaz.**
+- **Bulut Depolamadan Sil** — şarkıyı hem müzik kitaplığından hem de bulut depolama alanından siler. **Bu işlem geri alınamaz.**
 - **Yerel Dosyalardan Sil** — şarkıyı hem müzik kitaplığından hem de yerel depolama alanından siler. **Bu işlem geri alınamaz.**
-- **Müzik Kitaplığından Sil** — şarkıyı müzik kitaplığınızdan siler; dosya depolama alanında kalır.
+- **Kütüphaneden Sil** — şarkıyı müzik kitaplığınızdan siler; dosya depolama alanında kalır.
 
 Aynı seçenekler, ses çalar kuyruğundaki şu an çalan öğe için de mevcuttur; parça başlığının yakınındaki **Daha Fazla Eylem** simgesine dokunarak erişebilirsiniz.
 
@@ -131,11 +131,11 @@ Ek eylemleri görmek için şu anda çalan şarkı başlığının sol tarafınd
 - **Oynatmaya Devam Et** — kuyruk ve medya konumu dahil olmak üzere kaldığınız yerden devam edin. Sesli kitaplar için özellikle kullanışlıdır. Uygulama ayarlarında etkinleştirilir.
 - **Arama** — ses çalar kuyruğunuzda belirli bir parçayı hızlıca bulun.
 - **Yer İmleri** — oluşturulan ses yer imlerinin listesini görüntüleyin.
-- **Yorumlar** — parça yorumlarını ve gömülü şarkı sözlerini ve LRC dosyalarını görüntüleyin. Tam talimatlar [burada](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
+- **Şarkı Sözleri** — parça yorumlarını ve gömülü şarkı sözlerini ve LRC dosyalarını görüntüleyin. Tam talimatlar [burada](/docs/howto/how-to-add-and-view-comments-to-your-audio-tracks-on-iphone-ipad-and-mac-with-evermusic-and-flacbox).
 - **Hız** — oynatma hızını tercihinize göre ayarlayın.
-- **Son Çalınanlar** — son çalınan şarkıların listesine erişin.
+- **Son Kullanılanlar** — son çalınan şarkıların listesine erişin.
 - **Favoriler** — favorilere eklenen şarkılar koleksiyonunuzu görüntüleyin.
-- **Ses Ekolayzerı** — ses ekolayzerını etkinleştirin.
+- **Ses Ekolayzırı** — ses ekolayzırını etkinleştirin.
 - **Uyku Zamanlayıcısı** — belirli bir süre sonra oynatmayı durdurmak için bir zamanlayıcı ayarlayın. Müzikle uyuyakalmak istediğiniz anlar için harikadır.
 - **Kuyruğu Çalma Listesi Olarak Kaydet** — geçerli ses çalar kuyruğunu yeni bir çalma listesi olarak kaydedin.
 - **Kuyruğu Sil** — çalar kuyruğunu temizleyin ve oynatmayı durdurun.
@@ -156,7 +156,7 @@ Yeni bir yer imi oluşturmak için:
 - Oynatıcı ekranını açın.
 - Oynatıcı modu araç çubuğundaki **Yer İmleri** düğmesine dokunun.
 - **Yer İmi Ekle**'yi seçin.
-- Yer imi zamanını seçin ve sağ üst köşedeki **Tamamlandı**'ya dokunun.
+- Yer imi zamanını seçin ve sağ üst köşedeki **Bitti**'ye dokunun.
 
 Geçerli parça için yer imlerini düzenlemek kolaydır: düzenleme moduna girmek için sağ üst köşedeki Düzenle seçeneğine dokunun. Bu modda yer imlerini yeniden düzenleyebilir, silebilir, yer imi zamanını ayarlayabilir ve yer imi başlıklarını değiştirebilirsiniz. Ses yer imleri hakkında daha ayrıntılı talimatlar [burada](/docs/howto/how-to-listen-to-audiobooks-on-iphone-ipad-mac-using-evermusic) mevcuttur.
 
@@ -170,7 +170,7 @@ Oynatıcı ekranında Son Çalınanlar ve Favoriler'e erişmek için üç noktay
 
 ## Apple CarPlay (iPhone)
 
-iPhone'unuzu USB veya kablosuz Apple CarPlay ile arabanıza bağlayın; Flacbox CarPlay ana ekranınızda görünür ve sürüş sırasında güvenli biçimde müzik çalmaya hazır olur. CarPlay arayüzü; Kitaplık, Bağlantılar, Yerel Dosyalar ve Ayarlar için özel sekmeler içerir; oynatma kontrolleri, karıştırma, tekrarlama, kuyruk yönetimi ve ses ekolayzerı telefonunuzu elinize almadan kullanılabilir. Ayarlar → CarPlay bölümünden CarPlay deneyimini daha da yapılandırın — sıralama seçenekleri, sayfalama, menü simgeleri gradyan rengi, görüntülerin yüklenip yüklenmeyeceği ve CarPlay bağlandığında oynatmayı otomatik duraklatma seçeneği.
+iPhone'unuzu USB veya kablosuz Apple CarPlay ile arabanıza bağlayın; Flacbox CarPlay ana ekranınızda görünür ve sürüş sırasında güvenli biçimde müzik çalmaya hazır olur. CarPlay arayüzü; Kitaplık, Bağlantılar, Yerel Dosyalar ve Ayarlar için özel sekmeler içerir; oynatma kontrolleri, karıştırma, tekrarlama, kuyruk yönetimi ve ses ekolayzırı telefonunuzu elinize almadan kullanılabilir. Ayarlar → CarPlay bölümünden CarPlay deneyimini daha da yapılandırın — sıralama seçenekleri, sayfalama, menü simgeleri gradyan rengi, görüntülerin yüklenip yüklenmeyeceği ve CarPlay bağlandığında oynatmayı otomatik duraklatma seçeneği.
 
 [CarPlay kılavuzunun tamamını okuyun](/docs/howto/how-to-play-your-own-music-on-iphone-using-carplay/).
 
@@ -184,7 +184,7 @@ Flacbox, oynatmayı bir bakışta görmek ve kontrol etmek için iOS Ana Ekran v
 
 ## Mini Oynatıcı Penceresi (Yalnızca Mac)
 
-Mac kullanıcıları, kompakt, her zaman üstte mini oynatıcı kullanabilir. İmlecinizi Flacbox penceresinin sağ alt köşesine getirin, en küçük boyutuna küçültün ve daralt düğmesine dokunun. Menü çubuğunda Pencere → Pencereyi Her Zaman Üstte Göster seçeneğini belirleyerek her zaman diğer pencerelerin üstünde tutun — başka bir uygulamada çalışırken müzik kontrollerini görünür tutmak için mükemmeldir.
+Mac kullanıcıları, kompakt, her zaman üstte mini oynatıcı kullanabilir. İmlecinizi Flacbox penceresinin sağ alt köşesine getirin, en küçük boyutuna küçültün ve daralt düğmesine dokunun. Menü çubuğunda Pencere → Pencereleri Her Zaman Üstte Göster seçeneğini belirleyerek her zaman diğer pencerelerin üstünde tutun — başka bir uygulamada çalışırken müzik kontrollerini görünür tutmak için mükemmeldir.
 
 ## Klavye Kısayolları (Yalnızca Mac)
 
@@ -198,45 +198,46 @@ Ayarlara erişmek için oynatıcı ekranındaki Daha Fazla düğmesine dokunun v
 
 Bu ayarlar, oynatma kuyruğu, ses çıkışı ve oynatıcının durumunu kaydetme dahil olmak üzere ses çaların temel yönlerini kapsar.
 
-- **Tekrar Modu** — bir parça bittiğinde ses çaların nasıl davranacağını seçin:
-  - **Tümünü Tekrarla** — kuyruğunuzdaki tüm parçaları yeniden çalar.
-  - **Birini Tekrarla** — yalnızca geçerli parçayı tekrarlar.
-  - **Tekrarda Dur** — geçerli parça bittiğinde oynatmayı duraklatır.
-  - **Tekrar Yok** — kuyruğunuzun tekrarlamadan çalınmasına izin verir.
-- **Karıştır Modu** — kuyruğunuzdaki parçaların sırasını rastgele yapın. **Karıştırmayı Kapat** veya **Karıştırmayı Aç** seçeneklerinden birini belirleyebilirsiniz.
-- **Ses Kodeki** — oynatma için kullanılan ses motorunu seçin:
-  - **Sistem Kodeki + FFmpeg** — uyumluluk ve kararlılığı artırmak için mümkün olan durumlarda sistem ses kodekini önceliklendirir. Bu modda ses tonu düzeltme ve ses çıkışı örnekleme hızı ayarlamaları sınırlı olabilir.
-  - **FFmpeg** — tüm ses dosyaları için FFmpeg kodekini zorlar; ses tonu düzeltme ve ses çıkışı örnekleme hızını ayarlamanıza olanak tanır.
-- **Ses Çıkışı Örnekleme Hızı** — özellikle harici DAC ile ses kalitesini optimize etmek için ses çıkışı örnekleme hızını ayarlayın. Mevcut değerler: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** ve **96 kHz**.
+- **Tekrarla** — bir parça bittiğinde ses çaların nasıl davranacağını seçin:
+  - **Tümü** — kuyruğunuzdaki tüm parçaları yeniden çalar.
+  - **Bir** — yalnızca geçerli parçayı tekrarlar.
+  - **Durdur** — geçerli parça bittiğinde oynatmayı duraklatır.
+  - **Devre Dışı Bırakıldı** — kuyruğunuzun tekrarlamadan çalınmasına izin verir.
+- **Karıştır** — kuyruğunuzdaki parçaların sırasını rastgele yapın. Anahtarı açın (**Etkinleştirildi**) veya kapatın (**Devre Dışı Bırakıldı**).
+- **Oynatma altyapısı** — oynatma için kullanılan ses motorunu seçin:
+  - **Standart** — donanım hızlandırma ve daha düşük pil kullanımıyla yerleşik sistem kod çözücüsünü (AVPlayer) kullanır. Bu altyapıda ses tonu düzeltme ve ses çıkışı örnekleme hızı ayarlamaları kullanılamaz.
+  - **Evrensel** — çok çeşitli medya formatlarını desteklemek için FFmpeg kullanır; ses tonu düzeltme ve ses çıkışı örnekleme hızını ayarlamanıza olanak tanır.
+  - **Ses Efektleri** — BASS™ motorunu kullanır; ses efektleri, dijital sinyal işleme, ses tonu düzeltme ve gelişmiş oynatma ayarları ekler.
+- **Ses Çıkışı Örnekleme Hızı** — özellikle harici DAC ile ses kalitesini optimize etmek için ses çıkışı örnekleme hızını ayarlayın. Mevcut değerler: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** ve **384 kHz**.
 - **Ses Çıkışı Kanal Sayısı** — harici DAC'lı çok kanallı ses sistemleri için kanal sayısını belirtin: **Mono, Stereo, Merkez / Sol / Sağ, Merkez / Sol / Sağ / Surround, ITU BS.775-1, 5.1 Surround** ve **SDDS**.
 - **Ses Çıkışı Tercih Edilen IO Tampon Süresi** — ses oynatma için giriş / çıkış tamponu süresini yapılandırın. Yüksek çözünürlüklü ses oynatırken gecikmeyi en aza indirmek için tipik bir değer yaklaşık **5 milisaniye (0,005 saniye)**'dir. Kabul edilebilir tampon boyutu donanım ve yazılım ortamınıza bağlıdır; dolayısıyla hedef cihazınızda farklı süreleri test edin ve düşük gecikme ile sorunsuz oynatmayı en iyi dengeleyen seçeneği belirleyin.
 - **Ses Çıkışı Modu (Yalnızca iOS)** — Flacbox'ın sesinin diğer uygulamalarla harmanlanmasını sağlamak için karışık ses çıkışı modunu yapılandırın. Ayrıntılı talimatlar [burada](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Oynatma Konumunu Kaydet** — uygulamanın müzik kitaplığınızdaki şarkıların oynatma konumunu kaydedip geri yüklemesini sağlar.
-- **Ses Çalar Durumunu Kaydet** — uygulamayı kapatmadan önce ses çalarınızın durumunu korur. Oynatmaya devam etmek için uygulamayı yeniden açtığınızda herhangi bir klasör, albüm, sanatçı veya tür ekranının üst kısmındaki **Oynatmaya Devam Et** seçeneğine dokunun. Belirli dosyalar için oynatmayı, o parçaya dokunarak da geri yükleyebilirsiniz.
+- **Oynatma Kuyruğunu Kaydet** — uygulamayı kapatmadan önce oynatma kuyruğunuzu kaydeder. Oynatmaya devam etmek için uygulamayı yeniden açtığınızda herhangi bir klasör, albüm, sanatçı veya tür ekranının üst kısmındaki **Oynatmaya Devam Et** seçeneğine dokunun. Belirli dosyalar için oynatmayı, o parçaya dokunarak da geri yükleyebilirsiniz.
 
-**Oynatma Konumunu Kaydet** ve **Ses Çalar Durumunu Kaydet** seçeneklerinin her ikisini de etkinleştirdikten sonra herhangi bir klasör, albüm, sanatçı veya türü açın; ekranın üst kısmında son kaydedilen parça ve konum ile birlikte bir **Oynatmaya Devam Et** düğmesi göreceksiniz. Kaldığınız yerden devam etmek için bu düğmeye dokunun.
+**Oynatma Konumunu Kaydet** ve **Oynatma Kuyruğunu Kaydet** seçeneklerinin her ikisini de etkinleştirdikten sonra herhangi bir klasör, albüm, sanatçı veya türü açın; ekranın üst kısmında son kaydedilen parça ve konum ile birlikte bir **Oynatmaya Devam Et** düğmesi göreceksiniz. Kaldığınız yerden devam etmek için bu düğmeye dokunun.
 
 ### Kişiselleştirme
 
 Kişiselleştirme, ses çalar ekranının görünümünü özelleştirmenize, ana ekranda, kilit ekranında ve durum çubuğunda kullanılabilen kontrolleri değiştirmenize ve zaman atlama kontrollerini yapılandırmanıza olanak tanır.
 
-- **Ses Çalar Ekranı Stili** — ses çalar ekranındaki öğelerin konumlandırmasını yapılandırın.
+- **Ses Oynatıcı Ekran Stili** — ses çalar ekranındaki öğelerin konumlandırmasını yapılandırın.
 - **Albüm Kapakları Kaydırma Stili** — albüm kapakları için tercih edilen kaydırma stilini yapılandırın.
 - **Ek Öğeler** — ses çalar ekranında ekstra öğeleri etkinleştirin. **Ses Formatı Bilgisi**, kapak resminin üzerinde şu an çalan parçanın ses bilgilerini gösterir; **Ses Seviyesi Kaydırıcısı**, oynatma kontrollerinin altında ses çıkış kaydırıcısını gösterir.
-- **Ana Ekran Eylemleri** — varsayılan olarak ana ses çalar ekranında hangi düğmelerin görünmesi gerektiğini yapılandırın: **Tekrar ve Karıştır Modu, Sonraki ve Önceki Şarkı, Zaman Atla, Uyku Zamanlayıcısı, Google Chromecast, AirPlay ve Bluetooth, Ses Ekolayzerı, Arama, Yer İmleri, Hız, Yer İmi Ekle, Favorilere Ekle, Yorumlar** ve daha fazlası.
-- **Kilit Ekranındaki Oynatma Kontrolleri** — kilit ekranında hangi kontrollerin görüneceğini seçin. Olası değerler: **Zaman Atla, Yer İmi Ekle, Favorilere Ekle**.
-- **Zaman Atlama Düğmeleri** — **Zaman Atla** düğmeleri için zaman aralığını seçin.
+- **Ana ekrandaki işlemler** — varsayılan olarak ana ses çalar ekranında hangi düğmelerin görünmesi gerektiğini yapılandırın: **Tekrar ve Karıştır Modu, Sonraki Parça, Önceki Parça, Geri atla, İleri atla, Uyku Zamanlayıcısı, Google Chromecast, AirPlay ve Bluetooth, Ses Ekolayzırı, Arama, Yer İmleri, Şarkı Sözleri, Hız, Yer İmi Ekle, Favorilere Ekle** ve daha fazlası.
+- **Kilit Ekranındaki Oynatma Kontrolleri** — kilit ekranında hangi kontrollerin görüneceğini seçin. Olası değerler: **Geri atla, İleri atla, Yer İmi Ekle, Favorilere Ekle**.
+- **İleri atla** / **Geri atla** — her bir atlama düğmesi için zaman aralığını seçin.
 
 ### Dosya Yükleme
 
-Dosya yükleme işlemi sırasında şarkıları yüklemek için kullanılan ağ türünü değiştirebilirsiniz. Mevcut seçenekler: **Wi-Fi**, **Wi-Fi & Hücresel Veri**.
+Dosya yükleme işlemi sırasında şarkıları yüklemek için kullanılan ağ türünü değiştirebilirsiniz. Mevcut seçenekler: **Wi-Fi**, **Wi-Fi ve Hücresel Veri**.
 
 - **Ön Yükleme Süresi** — tamponlama zaman aralığını ayarlayın. Zayıf ağ bağlantınız varsa bu değeri artırın.
 - **Doğrudan URL Kullan** — etkinleştirildiğinde, sunucu destekliyorsa şarkıyı yüklemek için doğrudan URL kullanılır. Bu, şarkı yüklemeyi hızlandırabilir ancak oynatma kararlılığını etkileyebilir.
 
-### Ses Ekolayzerı
+### Ses Ekolayzırı
 
-Ses ekolayzerı ayarlarını özelleştirin. Ses ekolayzerını yapılandırma hakkında daha fazla bilgi için [buraya](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) bakın.
+Ses ekolayzırı ayarlarını özelleştirin. Ses ekolayzırını yapılandırma hakkında daha fazla bilgi için [buraya](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox) bakın.
 
 ### Oynatma Hızı
 
@@ -248,7 +249,7 @@ Ses çaların oynatma hızını **0,02× ile 3,00×** arasında ayarlayın. Daha
 
 ### Ses Tonu Düzeltme
 
-Önceden tanımlanmış değerleri kullanarak ses tonu düzeltme ayarlarını değiştirin. Sağ üst köşedeki düğmeye dokunarak önceden tanımlanmış değerler ve hassas mod arasında geçiş yapabilirsiniz. Ses tonu düzeltme FFmpeg kodek yolunda mevcuttur; aralık **-1000 ile +1000** arasındadır.
+Önceden tanımlanmış değerleri kullanarak ses tonu düzeltme ayarlarını değiştirin. Sağ üst köşedeki düğmeye dokunarak önceden tanımlanmış değerler ve hassas mod arasında geçiş yapabilirsiniz. Ses tonu düzeltme **Evrensel** ve **Ses Efektleri** oynatma altyapılarıyla kullanılabilir; aralık **-1000 ile +1000** arasındadır.
 
 ### Oynatma Önbelleği
 

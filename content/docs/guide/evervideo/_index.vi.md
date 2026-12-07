@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: "Evervideo"
-description: "Tìm hiểu cách sử dụng Evervideo — trình phát video đám mây tất cả trong một cho iPhone, iPad và Mac. Phát trực tuyến và tải xuống video từ iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA và S3 — cùng với Plex, Jellyfin, Emby, Subsonic và Navidrome. Picture-in-Picture, phụ đề chính và phụ, bộ chỉnh âm thanh và video, luồng camera IP qua RTSP, Chromecast, AirPlay 2, giải mã phần cứng H.264 / HEVC, tích hợp thư viện Photos và Apple Music, và trình phát nhỏ gọn luôn hiển thị trên màn hình."
+description: "Tìm hiểu cách sử dụng Evervideo — trình phát video đám mây tất cả trong một cho iPhone, iPad và Mac. Phát trực tuyến và tải xuống video từ iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA và S3 — cùng với Plex, Jellyfin, Emby, Subsonic và Navidrome. Hình trong hình, phụ đề nhúng và bên ngoài, bộ chỉnh âm thanh và video, luồng camera IP qua RTSP, Chromecast, AirPlay 2, giải mã phần cứng H.264 / HEVC, tích hợp thư viện Photos và Apple Music, và trình phát nhỏ gọn luôn hiển thị trên màn hình."
 keywords: [
   "hướng dẫn Evervideo", "cách dùng Evervideo", "trình phát video đám mây iPhone", "trình phát video Mac",
   "trình phát MKV iOS", "trình phát video FFmpeg", "trình phát video HEVC iPhone",
   "video Picture-in-Picture iPhone", "trình phát video PiP iPad",
   "trình phát RTSP iPhone", "xem camera IP", "trình phát video DLNA",
   "Plex client iPhone", "Jellyfin client iOS", "Emby client iPad",
-  "trình phát phụ đề iOS", "phụ đề SRT VTT ASS", "phụ đề phụ iPhone",
+  "trình phát phụ đề iOS", "phụ đề SRT VTT ASS",
   "bộ chỉnh video iOS", "bộ chỉnh âm thanh trình phát video", "DAC ngoài video",
   "phát video từ Google Drive", "phát video từ Dropbox",
   "phát video từ OneDrive", "phát video từ iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "hướng dẫn", "trình phát video", "PiP", "phụ đề"
 
 Evervideo là trình phát phương tiện đám mây đầy đủ tính năng cho iPhone, iPad và Mac, biến mọi tài khoản lưu trữ đám mây, NAS hoặc máy chủ phương tiện thành thư viện phương tiện cá nhân của bạn — không cần tải lên lại và vẫn giữ toàn quyền kiểm soát tệp của bạn.
 
-Được xây dựng trên công cụ phát tùy chỉnh dựa trên FFmpeg với giải mã phần cứng H.264 và HEVC, Evervideo phát hầu hết mọi container và codec hiện đại — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS và nhiều định dạng FFmpeg khác — ở chất lượng đầy đủ với bộ đệm thông minh để phát trực tuyến mượt mà qua Wi-Fi hoặc mạng di động. Picture-in-Picture giữ video của bạn hiển thị trên tất cả các ứng dụng khác, trình phát nhỏ gọn luôn hiển thị trên màn hình cho phép bạn tiếp tục xem trong khi duyệt thư viện, và Chromecast cùng AirPlay 2 phát lên TV, HomePod hoặc loa chỉ với một chạm.
+Được xây dựng trên công cụ phát tùy chỉnh dựa trên FFmpeg với giải mã phần cứng H.264 và HEVC, Evervideo phát hầu hết mọi container và codec hiện đại — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS và nhiều định dạng FFmpeg khác — ở chất lượng đầy đủ với bộ đệm thông minh để phát trực tuyến mượt mà qua Wi-Fi hoặc mạng di động. Hình trong hình giữ video của bạn hiển thị trên tất cả các ứng dụng khác, trình phát nhỏ gọn luôn hiển thị trên màn hình cho phép bạn tiếp tục xem trong khi duyệt thư viện, và Chromecast cùng AirPlay 2 phát lên TV, HomePod hoặc loa chỉ với một chạm.
 
 Evervideo kết nối với danh sách nguồn rộng rãi, tất cả từ một ứng dụng:
 
@@ -49,7 +49,7 @@ Bạn có thể chọn track video (rip Blu-ray đa luồng), track âm thanh (t
 - **Chọn track phụ đề** — hoàn hảo để học ngôn ngữ.
 - **Tệp phụ đề bên ngoài** (`.srt`, `.vtt`, `.ass`, `.ssa`) được tải từ bất cứ đâu trên thiết bị hoặc từ đám mây.
 - **libass** để hiển thị ASS / SSA đầy đủ kiểu dáng.
-- **Chọn phông chữ theo track và toàn cục** cho phụ đề.
+- Lựa chọn **Kích thước phông chữ phụ đề**.
 - **Chọn track âm thanh** — chọn lồng tiếng, bình luận hoặc track của đạo diễn.
 - **Chọn track video** cho tệp đa góc hoặc đa phiên bản.
 
@@ -57,9 +57,9 @@ Bạn có thể chọn track video (rip Blu-ray đa luồng), track âm thanh (t
 
 Hai bộ chỉnh song song: bộ chỉnh âm thanh để điều chỉnh âm trầm và âm bổng (với nhập / xuất preset tùy chỉnh), và bộ chỉnh video để điều chỉnh độ sáng, độ tương phản, độ bão hòa và sắc độ (cũng với nhập / xuất). Cả hai công cụ còn cung cấp các điều khiển audiophile: tần số lấy mẫu đầu ra âm thanh, số kênh, thời lượng bộ đệm IO và chế độ hỗn hợp — dành cho người dùng có DAC ngoài và bộ thu nhà hát gia đình.
 
-### Truyền, AirPlay và Picture-in-Picture
+### Truyền, AirPlay và Hình trong hình
 
-- **Picture-in-Picture (PiP):** tiếp tục xem trong khi sử dụng các ứng dụng khác.
+- **Hình trong hình (PiP):** tiếp tục xem trong khi sử dụng các ứng dụng khác.
 - **AirPlay 2:** phát video lên Apple TV, HomePod hoặc bất kỳ loa / TV hỗ trợ AirPlay 2 nào.
 - **Google Chromecast:** truyền trực tiếp đến Chromecast hoặc TV hỗ trợ Cast.
 - **Trình phát nhỏ gọn:** mini player liên tục hiển thị trên mọi màn hình để bạn duyệt thư viện mà không mất video.
@@ -70,7 +70,7 @@ Evervideo sử dụng SDK chính thức và đăng nhập OAuth từ mọi nhà 
 
 ### Bắt đầu với Evervideo
 
-Hướng dẫn này sẽ dẫn bạn qua từng phần của Evervideo trên iPhone, iPad và Mac — từ kết nối dịch vụ đám mây, duyệt thư viện, tải xuống và truyền tệp, quản lý danh sách phát, đến tinh chỉnh trình phát phương tiện, bộ chỉnh, phụ đề và Picture-in-Picture. Sử dụng các thẻ bên dưới để chuyển thẳng đến phần bạn cần.<br><br>
+Hướng dẫn này sẽ dẫn bạn qua từng phần của Evervideo trên iPhone, iPad và Mac — từ kết nối dịch vụ đám mây, duyệt thư viện, tải xuống và truyền tệp, quản lý danh sách phát, đến tinh chỉnh trình phát phương tiện, bộ chỉnh, phụ đề và Hình trong hình. Sử dụng các thẻ bên dưới để chuyển thẳng đến phần bạn cần.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Hướng dẫn này sẽ dẫn bạn qua từng phần của Evervideo trên iPh
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Danh sách phát" subtitle="Tạo danh sách phát từ đám mây, cục bộ, Photos hoặc thư viện Music, nhập M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Trình phát phương tiện" subtitle="Picture-in-Picture, track âm thanh và video, phụ đề, bộ chỉnh âm thanh và video, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Trình phát phương tiện" subtitle="Hình trong hình, track âm thanh và video, phụ đề, bộ chỉnh âm thanh và video, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Cài đặt" subtitle="Công cụ âm thanh, bộ giải mã video, phụ đề, thư viện, trình quản lý tệp, widget, cá nhân hóa, ngôn ngữ, sao lưu." >}}
 

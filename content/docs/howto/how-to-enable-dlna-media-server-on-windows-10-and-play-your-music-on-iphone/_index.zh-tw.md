@@ -14,7 +14,7 @@ readingTime: 2
 
 {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_e902db0c9a4c45af9772ce000ef5891e~mv2.jpg" alt="Evermusic + Windows 10 DLNA：封面" caption="使用 Windows 10 和 Evermusic 將音樂透過 DLNA 串流到 iPhone" width="800" >}}
 
-DLNA（數位生活網路聯盟）是一個強大的工具，可讓您輕鬆地在網路上的 DLNA 支援裝置之間串流各種媒體內容，包括音樂。好消息是，Windows 10 及之前的版本都內建了 DLNA 功能，無需第三方媒體伺服器。以下是如何在 Windows 10 上啟用 DLNA 媒體伺服器並在 iPhone 上享受音樂串流。
+DLNA（數位生活網路聯盟）是一個強大的工具，可讓你輕鬆地在網路上的 DLNA 支援裝置之間串流各種媒體內容，包括音樂。好消息是，Windows 10 及之前的版本都內建了 DLNA 功能，無需第三方媒體伺服器。以下是如何在 Windows 10 上啟用 DLNA 媒體伺服器並在 iPhone 上享受音樂串流。
 
 ## 如何在 Windows 10 上啟用 DLNA 媒體伺服器
 
@@ -45,9 +45,9 @@ DLNA（數位生活網路聯盟）是一個強大的工具，可讓您輕鬆地�
 
 8. 為媒體庫命名並選擇允許存取的裝置。
 
-   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_a6ef0f439bec43f4a669dc5b9e4fe69d~mv2.jpg" alt="媒體庫名稱" caption="命名您的 DLNA 媒體庫" width="500" >}}
+   {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_a6ef0f439bec43f4a669dc5b9e4fe69d~mv2.jpg" alt="媒體庫名稱" caption="命名你的 DLNA 媒體庫" width="500" >}}
 
-9. 點擊「確定」確認操作。現在，您的個人資料夾（如音樂、圖片和影片）將對任何支援 UPnP 的串流裝置可見。
+9. 點擊「確定」確認操作。現在，你的個人資料夾（如音樂、圖片和影片）將對任何支援 UPnP 的串流裝置可見。
 
 ## 如何在 Windows 10 上停用 DLNA 媒體伺服器
 
@@ -74,7 +74,7 @@ DLNA（數位生活網路聯盟）是一個強大的工具，可讓您輕鬆地�
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_281a535137cb409a9721da4a07581546~mv2.jpg" alt="可用裝置" caption="Evermusic 中可用的 DLNA 伺服器" width="500" >}}
 
-4. 您將看到媒體伺服器上可用資料夾的清單。
+4. 你將看到媒體伺服器上可用資料夾的清單。
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_45b5b6b0435945d1b9914ee1acb71698~mv2.jpg" alt="Evermusic 資料夾" caption="瀏覽 DLNA 伺服器的共用資料夾" width="500" >}}
 
@@ -86,30 +86,30 @@ DLNA（數位生活網路聯盟）是一個強大的工具，可讓您輕鬆地�
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_2f9ba14a07bb4b84b94b2613affeeafa~mv2.jpg" alt="音訊播放器" caption="在 Evermusic 中播放 DLNA 的音訊檔案" width="500" >}}
 
-7. 要增強音訊體驗，點擊畫面底部音量指示器旁的「等化器」圖示，啟用帶前級放大器的 iPod 風格等化器。
+7. 要增強音訊體驗，點擊畫面底部音量指示器旁的「等化器」圖示，啟用帶前置放大器的 iPod 風格等化器。
 
    {{< figure src="/docs/howto/how-to-enable-dlna-media-server-on-windows-10-and-play-your-music-on-iphone/21260c_7184e2d07347462aa788052e25074ad2~mv2.jpg" alt="等化器" caption="使用內建等化器增強播放效果" width="500" >}}
 
 ## 結論
 
-透過 Windows 10 上的 DLNA 媒體伺服器和 iPhone 上的 Evermusic，您可以享受從電腦到行動裝置的無縫音樂串流。告別儲存限制，擁抱隨選音樂！
+透過 Windows 10 上的 DLNA 媒體伺服器和 iPhone 上的 Evermusic，你可以享受從電腦到行動裝置的無縫音樂串流。告別儲存限制，擁抱隨選音樂！
 
 ## 常見問題
 
 {{% ls-details title="我需要在 Windows 10 上安裝伺服器軟體嗎？" closed="true" %}}
-不需要。Windows 10 包含內建的 DLNA 媒體伺服器。您只需在網路和共用中心設定中啟用媒體串流即可。無需第三方軟體。
+不需要。Windows 10 包含內建的 DLNA 媒體伺服器。你只需在網路和共用中心設定中啟用媒體串流即可。無需第三方軟體。
 {{% /ls-details %}}
 
 {{% ls-details title="我的 iPhone 需要在同一個 Wi-Fi 網路上嗎？" closed="true" %}}
-是的。DLNA 串流透過本地網路工作。您的 Windows 10 電腦和 iPhone 都必須連接到同一個 Wi-Fi 網路，Evermusic 才能發現 DLNA 伺服器。
+是的。DLNA 串流透過本地網路工作。你的 Windows 10 電腦和 iPhone 都必須連接到同一個 Wi-Fi 網路，Evermusic 才能發現 DLNA 伺服器。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以透過 DLNA 串流哪些音訊格式？" closed="true" %}}
-Windows DLNA 伺服器會共用音樂資料夾中的檔案，不受格式限制。Evermusic 支援 MP3、FLAC、AAC、WAV、OGG、AIFF 等多種格式，因此您幾乎可以播放伺服器上的任何音訊檔案。
+Windows DLNA 伺服器會共用音樂資料夾中的檔案，不受格式限制。Evermusic 支援 MP3、FLAC、AAC、WAV、OGG、AIFF 等多種格式，因此你幾乎可以播放伺服器上的任何音訊檔案。
 {{% /ls-details %}}
 
 {{% ls-details title="我可以使用 Flacbox 代替 Evermusic 嗎？" closed="true" %}}
-可以。Flacbox 也支援 DLNA/UPnP 瀏覽和播放。您可以使用任一應用程式來發現和播放 Windows DLNA 伺服器上的音樂。
+可以。Flacbox 也支援 DLNA/UPnP 瀏覽和播放。你可以使用任一應用程式來發現和播放 Windows DLNA 伺服器上的音樂。
 {{% /ls-details %}}
 
 {{% ls-details title="DLNA 串流會使用行動數據嗎？" closed="true" %}}

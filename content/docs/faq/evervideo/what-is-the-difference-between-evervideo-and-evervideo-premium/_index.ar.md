@@ -40,14 +40,6 @@ readingTime: 3
   {{< ls-card title="" subtitle="شاشة أنت تستخدم Premium" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/you-are-using-premium.webp" >}}
 {{< /cards >}}
 
-## جرّب Premium مجاناً
-
-بالإضافة إلى ذلك، هناك فرصة محدودة لـ '**تجربة Premium مجاناً**'. يمكنك الوصول إلى هذه الميزة من خلال قائمة 'تجربة Premium مجاناً'. بمشاهدة إعلان أو نشر كلمة عن التطبيق بين أصدقائك، يمكنك فتح النسخة المدفوعة مجاناً خلال هذه الفترة الترويجية. يتيح لك ذلك تجربة ميزات Premium دون أي التزام مالي.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="شاشة تجربة Premium مجاناً" image="/docs/faq/evervideo/what-is-the-difference-between-evervideo-and-evervideo-premium/premium-for-free.webp" >}}
-{{< /cards >}}
-
 ## Evervideo المجاني
 
 - يعرض إعلانات قد تقاطع تجربة المشاهدة.

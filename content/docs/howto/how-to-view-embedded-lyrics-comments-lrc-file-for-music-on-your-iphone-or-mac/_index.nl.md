@@ -10,7 +10,7 @@ keywords: ["ingebedde songteksten iPhone bekijken", "Evermusic songteksten tonen
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic voor iPhone en Mac toont ingebedde songteksten, commentaartags en externe .lrc-bestanden voor elk audionummer. Open de speler, tik op **Meer acties** en selecteer vervolgens **Opmerkingen** om songteksten in drie modi te bekijken: Opmerkingen, Ingebedde songteksten en LRC-bestand.
+**TL;DR:** Evermusic voor iPhone en Mac toont ingebedde songteksten, commentaartags en externe .lrc-bestanden voor elk audionummer. Open de speler, tik op **Meer acties** en selecteer vervolgens **Songteksten** om songteksten in drie modi te bekijken: Opmerkingen, Ingebedde songteksten en LRC-bestand.
 
 Ontdek hoe je eenvoudig ingebedde songteksten voor je muziek kunt bekijken op je iPhone of Mac met de **Evermusic**-app. Of het nu tekst, songteksten, opmerkingen of LRC-bestanden zijn, deze gids toont je stap voor stap hoe je je songteksten naadloos kunt openen en ervan kunt genieten.
 
@@ -25,10 +25,10 @@ Ontdek hoe je eenvoudig ingebedde songteksten voor je muziek kunt bekijken op je
 3. Tik op de knop **Meer acties** in de rechterbovenhoek.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Selecteer het menu-item **Opmerkingen**.  
+4. Selecteer het menu-item **Songteksten**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Op het scherm **Nummeropkmerkingen** veeg je om te schakelen tussen drie weergavemodi:
+5. Op het scherm **Songteksten** veeg je om te schakelen tussen drie weergavemodi:
    - **Opmerkingen**
    - **Ingebedde songteksten**
    - **LRC-bestand**
@@ -48,17 +48,17 @@ Ontdek hoe je eenvoudig ingebedde songteksten voor je muziek kunt bekijken op je
 
 ## Snelle toegang tot opmerkingen vanuit de audiospeler inschakelen
 
-Je kunt schakelen tussen de weergaven **Artwork**, **Wachtrij** en **Opmerkingen** met de weergaveschakelaar op het audiospelerscherm.
+Je kunt schakelen tussen de weergaven **Artwork**, **Wachtrij** en **Songteksten** met de weergaveschakelaar op het audiospelerscherm.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Ga naar **Instellingen > Audiospeler > Personalisatie**
-2. Scroll naar **Knoppen op het hoofdscherm**
-3. Schakel het menu-item **Opmerkingen** in
+2. Scroll naar **Acties op het hoofdscherm**
+3. Schakel het menu-item **Songteksten** in
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Keer terug naar de hoofdspeler en tik meerdere keren op de **audiowachtrijknop** om door de weergaven te bladeren en het scherm **Opmerkingen** te bereiken.
+Keer terug naar de hoofdspeler en tik meerdere keren op de **audiowachtrijknop** om door de weergaven te bladeren en het scherm **Songteksten** te bereiken.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Het bekijken van ingebedde songteksten, opmerkingen of gesynchroniseerde `.lrc`-
 ## Veelgestelde vragen
 
 {{% ls-details title="Hoe bekijk ik ingebedde songteksten op mijn iPhone?" closed="true" %}}
-Open Evermusic, speel een nummer af, tik op Meer acties in de speler op volledig scherm en selecteer Opmerkingen. Veeg naar het tabblad Ingebedde songteksten om songteksten te zien die zijn opgeslagen in de tags van het audiobestand.
+Open Evermusic, speel een nummer af, tik op Meer acties in de speler op volledig scherm en selecteer Songteksten. Veeg naar het tabblad Ingebedde songteksten om songteksten te zien die zijn opgeslagen in de tags van het audiobestand.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is een LRC-bestand en hoe werkt het?" closed="true" %}}

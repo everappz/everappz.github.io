@@ -42,7 +42,7 @@ authors:
 
 **Evermusic**連接iCloud Drive、Google Drive、Dropbox、MEGA、OneDrive、Box、WebDAV、SMB等——超過12個雲端平台。這對於音樂分散在多個服務中的使用者來說非常理想。
 
-**VOX**專注於其專有的VOX Cloud。提供高品質音訊串流，但如果您使用第三方雲端儲存，靈活性會受到限制。
+**VOX**專注於其專有的VOX Cloud。提供高品質音訊串流，但如果你使用第三方雲端儲存，靈活性會受到限制。
 
 **勝者：** Evermusic
 
@@ -77,13 +77,13 @@ Evermusic提供簡單直覺、易於使用的佈局。VOX以其極簡、現代�
 
 ## NAS和DLNA串流
 
-兩款應用程式都支援從NAS和DLNA伺服器串流傳輸，讓您可以存取本地網路媒體庫。
+兩款應用程式都支援從NAS和DLNA伺服器串流傳輸，讓你可以存取本地網路媒體庫。
 
 **勝者：** 平手
 
 ## Wi-Fi Drive（無線檔案傳輸）
 
-Evermusic包含**Wi-Fi Drive**模式，讓您透過網頁瀏覽器在裝置之間上傳或下載音訊檔案。無需傳輸線。VOX不提供此功能。
+Evermusic包含**Wi-Fi Drive**模式，讓你透過網頁瀏覽器在裝置之間上傳或下載音訊檔案。無需傳輸線。VOX不提供此功能。
 
 **勝者：** Evermusic
 
@@ -101,9 +101,9 @@ Evermusic包含**Wi-Fi Drive**模式，讓您透過網頁瀏覽器在裝置之�
 - 需要在裝置上編輯ID3標籤
 - 需要從電腦無線傳輸檔案
 
-**VOX**如果您主要使用VOX Cloud並偏好極簡介面，是一個合理的選擇。
+**VOX**如果你主要使用VOX Cloud並偏好極簡介面，是一個合理的選擇。
 
-對於管理自己音樂收藏的大多數iOS使用者來說，Evermusic提供更多功能和更大的靈活性。[免費下載Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198)，用您現有的雲端儲存來試用。
+對於管理自己音樂收藏的大多數iOS使用者來說，Evermusic提供更多功能和更大的靈活性。[免費下載Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198)，用你現有的雲端儲存來試用。
 
 ## 常見問題
 
@@ -120,5 +120,5 @@ Evermusic在有聲書方面明顯更好。它包含播放速度控制、自動�
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用Evermusic在iPhone上編輯音樂標籤嗎？" closed="true" %}}
-可以。Evermusic包含內建的ID3標籤編輯器，讓您直接在iPhone或iPad上修復曲目標題、藝術家名稱、專輯資訊和其他中繼資料。
+可以。Evermusic包含內建的ID3標籤編輯器，讓你直接在iPhone或iPad上修復曲目標題、藝術家名稱、專輯資訊和其他中繼資料。
 {{% /ls-details %}}

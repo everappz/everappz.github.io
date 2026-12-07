@@ -28,18 +28,18 @@ Podporované sú najpopulárnejšie zvukové formáty: mpeg, aifc, 3gp, avi, aif
 
 ## Ovládacie Prvky Prehrávania
 
-V spodnej časti obrazovky prehrávača nájdete ovládacie prvky prehrávania. Patria sem tlačidlá ako "Prehrať", "Pozastaviť", "Ďalšia skladba" a "Predchádzajúca skladba". Existujú aj niektoré ovládacie prvky skryté štandardne ako "Ďalších 30 sek" a "Predchádzajúcich 30 sek", ktoré je možné povoliť v nastaveniach aplikácie. Na rýchle pretáčanie dopredu alebo dozadu použite gesto klepnutia a podržania s tlačidlami Ďalšia/Predchádzajúca skladba. Keď chcete preskočiť na konkrétnu časť skladby, použite posuvník prehrávania.
+V spodnej časti obrazovky prehrávača nájdete ovládacie prvky prehrávania. Patria sem tlačidlá ako "Prehrať", "Pozastaviť", "Ďalšia skladba" a "Predchádzajúca skladba". Existujú aj niektoré ovládacie prvky skryté štandardne ako "Preskočiť čas dopredu" a "Preskočiť čas späť", ktoré je možné povoliť v nastaveniach aplikácie. Na rýchle pretáčanie dopredu alebo dozadu použite gesto klepnutia a podržania s tlačidlami Ďalšia/Predchádzajúca skladba. Keď chcete preskočiť na konkrétnu časť skladby, použite posuvník prehrávania.
 
 ## Opakování a Miešanie
 
 Keď chcete zmeniť režim opakovania, jednoduché klepnutie na tlačidlo opakovania to vybaví. Máte niekoľko možností:
 
-- "Opakovať všetko" – na opakované prehrávanie všetkých skladieb vo fronte prehrávača.
-- "Opakovať jednu" – na opakovanie iba aktuálnej skladby.
-- "Zastaviť opakovanie" – na pozastavenie prehrávania keď skončí aktuálna skladba.
-- "Bez opakovania" – na prehrávanie fronty bez opakovania.
+- "Opakovať: Všetko" – na opakované prehrávanie všetkých skladieb vo fronte prehrávača.
+- "Opakovať: Jeden" – na opakovanie iba aktuálnej skladby.
+- "Opakovať: Zastaviť" – na pozastavenie prehrávania keď skončí aktuálna skladba.
+- "Opakovať: Deaktivované" – na prehrávanie fronty bez opakovania.
 
-Ak máte náladu na náhodnosť, možnosť "Zamiešať" je vaša voľba. Zamiešava poradie skladieb vo fronte a poskytuje vám zakaždým nový zážitok z počúvania. Môžete ľahko prepínať medzi "Vypnuté miešanie" a "Zapnuté miešanie".
+Ak máte náladu na náhodnosť, možnosť "Zamiešať" je vaša voľba. Zamiešava poradie skladieb vo fronte a poskytuje vám zakaždým nový zážitok z počúvania. Môžete ľahko prepínať medzi "Zamiešať: Deaktivované" a "Zamiešať: Aktivované".
 
 ## Ovládanie Hlasitosti
 
@@ -60,13 +60,13 @@ Pre tých, ktorí používajú Google Cast, uvidíte ikonu Google Cast v spodnej
 
 Na druhej strane, ak preferujete AirPlay, vyhľadajte tlačidlo AirPlay v spodnej časti obrazovky audio prehrávača alebo na obrazovke Zvukových nastavení, ku ktorej môžete pristúpiť klepnutím na tlačidlo hlasitosti v spodnej časti obrazovky. Rýchle klepnutie naň vám umožňuje vybrať dostupné zariadenie, na ktoré chcete streamovať zvukový obsah. Aplikácia dokonca podporuje technológiu AirPlay2, čo vám umožňuje súčasne zdieľať zvukový obsah na viacerých zariadeniach AirPlay.
 
-## Audio Ekvalizér
+## Zvukový ekvalizér
 
 {{< cards cols="1">}}
-  {{< ls-card title="" subtitle="10-pásmový Audio Ekvalizér" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
+  {{< ls-card title="" subtitle="10-pásmový zvukový ekvalizér" image="/docs/guide/evermusic/evermusic-guide-player/img/player-equalizer.webp" >}}
 {{< /cards >}}
 
-Evermusic je vybavený 10-pásmovým ekvalizérom, kompletný s predvoľbami v štýle iPod, predzosilňovačom a manuálnymi nastaveniami ekvalizéra. Na aktiváciu ekvalizéra jednoducho klepnite na tlačidlo "Ekvalizér" na spodnej lište nástrojov a prepnite ovládací prvok prepínača v pravom hornom rohu. Môžete si vybrať zo širokej škály predvolených predvolieb ekvalizéra ako "Akustický", "Posilňovač basov", "Klasický" a ďalšie. Ak ste zvukovým nadšencom, ocenite možnosť jemného ladenia každého frekvenčného pásma pomocou posuvníkov. Pokojne si vytvorte a uložte vlastné predvoľby audio ekvalizéra. Ak skladba nie je dostatočne hlasná, môžete tiež upraviť zosilnenie predzosilňovača. Máme podrobnejšie pokyny o tom, ako používať ekvalizér [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
+Evermusic je vybavený 10-pásmovým ekvalizérom, kompletný s predvoľbami v štýle iPod, predzosilňovačom a manuálnymi nastaveniami ekvalizéra. Na aktiváciu ekvalizéra jednoducho klepnite na tlačidlo "Zvukový ekvalizér" na spodnej lište nástrojov a prepnite ovládací prvok prepínača v pravom hornom rohu. Môžete si vybrať zo širokej škály predvolených predvolieb ekvalizéra ako "Acoustic", "Bass Booster", "Classical" a ďalšie. Ak ste zvukovým nadšencom, ocenite možnosť jemného ladenia každého frekvenčného pásma pomocou posuvníkov. Pokojne si vytvorte a uložte vlastné predvoľby audio ekvalizéra. Ak skladba nie je dostatočne hlasná, môžete tiež upraviť zosilnenie predzosilňovača. Máme podrobnejšie pokyny o tom, ako používať ekvalizér [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
 ## Lišta nástrojov Režimu Prehrávača
 
@@ -77,7 +77,7 @@ Evermusic je vybavený 10-pásmovým ekvalizérom, kompletný s predvoľbami v �
 Pre vybrané štýly obrazovky prehrávača nájdete lištu nástrojov režimu prehrávača v hornej časti obrazovky prehrávača, hneď pod navigačnou lištou. Táto praktická lišta nástrojov obsahuje tri tlačidlá.
 
 - "Hľadať" – Ideálne na rýchle vyhľadanie konkrétnej skladby vo fronte prehrávača.
-- "Ovládanie rýchlosti prehrávania" – Upravte rýchlosť prehrávania kdekoľvek od 0,02x do 3,00x. Ideálne pre tých, ktorí si radi počúvajú audioknihy a prednášky. Ak sa chcete vrátiť k predvoleným nastaveniam rýchlosti, jednoducho klepnite na "Normálna" rýchlosť.
+- "Ovládanie rýchlosti prehrávania" – Upravte rýchlosť prehrávania kdekoľvek od 0,02x do 3,00x. Ideálne pre tých, ktorí si radi počúvajú audioknihy a prednášky. Ak sa chcete vrátiť k predvoleným nastaveniam rýchlosti, jednoducho klepnite na "Normálna rýchlosť".
 
 ## Zvukové Záložky
 
@@ -106,8 +106,8 @@ Ak chcete zobraziť komentáre k skladbám a vložené texty, ako aj súbory LRC
 1. Otvorte Nastavenia.
 2. Prejdite na Audio prehrávač.
 3. Vyberte Personalizácia.
-4. Klepnite na Tlačidlá na hlavnej obrazovke.
-5. Povoľte Komentáre.
+4. Klepnite na Akcie na hlavnej obrazovke.
+5. Povoľte Text piesne.
 
 Máme úplný návod na zobrazenie textov [tu](/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac).
 
@@ -119,18 +119,18 @@ Máme úplný návod na zobrazenie textov [tu](/docs/howto/how-to-view-embedded-
 
 Každá skladba vo fronte audio prehrávača má ponuku s ďalšími akciami, ku ktorým môžete pristúpiť klepnutím na tlačidlo s tromi bodkami pri názve skladby. Dostupné akcie sú:
 
-- **Prehrať ďalej**: Pridá skladbu na vrchol fronty prehrávača.
-- **Pridať do prehrávača**: Pridá skladbu do prehrávača s možnosťou vytvorenia nového prehrávača.
-- **Pridať k obľúbeným**: Označí skladbu ako obľúbenú pre rýchly prístup.
-- **Stiahnuť**: Uloží skladbu do lokálnych súborov a zobrazí sa na karte 'Lokálne súbory' a v sekcii 'Offline hudba'.
-- **Upraviť zvukové tagy**: Otvorí vstavaný editor zvukových tagov na opravu chýbajúcich metadát a upraví skladbu vo vašom úložisku.
+- **Prehrať ako ďalšie**: Pridá skladbu na vrchol fronty prehrávača.
+- **Pridať do zoznamu skladieb**: Pridá skladbu do zoznamu skladieb s možnosťou vytvorenia nového zoznamu skladieb.
+- **Pridať medzi obľúbené**: Označí skladbu ako obľúbenú pre rýchly prístup.
+- **Stiahnuť**: Uloží skladbu do lokálnych súborov a zobrazí sa na karte 'Miestne súbory' a v sekcii 'Miestne súbory' knižnice.
+- **Upraviť audio značky**: Otvorí vstavaný editor zvukových tagov na opravu chýbajúcich metadát a upraví skladbu vo vašom úložisku.
 - **Zobraziť v priečinku**: Ukáže priečinok, kde je zvukový súbor uložený.
 - **Zobraziť vo Finderi**: Pre súbory importované z Macu táto akcia ukáže priečinok, kde sa zvukový súbor nachádza na Mace.
 - **Otvoriť v**: Exportuje zvukový súbor do inej aplikácie.
-- **Vymazať z fronty**: Odstráni vybranú skladbu z fronty audio prehrávača.
-- **Vymazať z cloudovej služby**: Vymaže skladbu z hudobnej knižnice aj cloudového úložiska (upozorňujeme, že táto akcia je nevratná).
-- **Vymazať z lokálnych súborov**: Vymaže skladbu z hudobnej knižnice aj lokálneho úložiska (upozorňujeme, že táto akcia je nevratná).
-- **Vymazať z hudobnej knižnice**: Vymaže skladbu z hudobnej knižnice pri zachovaní súboru v úložisku.
+- **Odstrániť z frontu**: Odstráni vybranú skladbu z fronty audio prehrávača.
+- **Odstrániť z cloudového úložiska**: Vymaže skladbu z hudobnej knižnice aj cloudového úložiska (upozorňujeme, že táto akcia je nevratná).
+- **Odstrániť z miestnych súborov**: Vymaže skladbu z hudobnej knižnice aj lokálneho úložiska (upozorňujeme, že táto akcia je nevratná).
+- **Odstrániť z knižnice**: Vymaže skladbu z hudobnej knižnice pri zachovaní súboru v úložisku.
 
 ## Ďalšie Akcie Prehrávača
 
@@ -139,14 +139,14 @@ Klepnite na tlačidlo ďalších akcií "..." na ľavej strane názvu aktuálne 
 - **Pokračovať v prehrávaní**: Pokračujte od miesta, kde ste skončili, vrátane fronty a pozície média. To je obzvlášť užitočné pre audioknihy a môže byť aktivované v nastaveniach aplikácie.
 - **Hľadať**: Rýchlo nájdite konkrétnu skladbu vo fronte audio prehrávača.
 - **Záložky**: Zobrazte zoznam vytvorených zvukových záložiek.
-- **Komentáre**: Zobrazte komentáre k skladbám a vložené texty, ako aj súbory LRC.
+- **Text piesne**: Zobrazte komentáre k skladbám a vložené texty, ako aj súbory LRC.
 - **Rýchlosť**: Nastavte rýchlosť prehrávania podľa vašich preferencií.
 - **Nedávne**: Pristúpte k zoznamu naposledy prehraných skladieb.
 - **Obľúbené**: Pozrite si svoju zbierku obľúbených skladieb.
-- **Audio ekvalizér**: Aktivujte audio ekvalizér.
-- **Časovač vypnutia**: Nastavte časovač na zastavenie prehrávania po určitom intervale. Skvelé pre chvíle, keď chcete zaspať pri hudbe.
+- **Zvukový ekvalizér**: Aktivujte audio ekvalizér.
+- **Časovač spánku**: Nastavte časovač na zastavenie prehrávania po určitom intervale. Skvelé pre chvíle, keď chcete zaspať pri hudbe.
 - **Uložiť frontu do prehrávača**: Umožňuje uložiť aktuálnu frontu audio prehrávača do prehrávača.
-- **Vymazať frontu**: Vyčistite frontu prehrávača a zastavte prehrávanie.
+- **Odstrániť frontu**: Vyčistite frontu prehrávača a zastavte prehrávanie.
 - **Nastavenia**: Prístup k nastaveniam audio prehrávača.
 - **Pomoc**: Nájdite pomoc a usmernenie.
 
@@ -189,28 +189,28 @@ Obsahuje všeobecné nastavenia audio prehrávača pre frontu prehrávania, zvuk
 **Dostupné možnosti:**
 
 - **Režim opakovania**: zmeňte režim opakovania pre určenie správania audio prehrávača keď skončí prehrávanie skladby. Máte niekoľko možností:  
-  - "Opakovať všetko" – na opakované prehrávanie všetkých skladieb vo fronte prehrávača.  
-  - "Opakovať jednu" – na opakovanie iba aktuálnej skladby.  
-  - "Zastaviť opakovanie" – na pozastavenie prehrávania keď skončí aktuálna skladba.  
-  - "Bez opakovania" – na prehrávanie fronty bez opakovania.
+  - "Opakovať: Všetko" – na opakované prehrávanie všetkých skladieb vo fronte prehrávača.  
+  - "Opakovať: Jeden" – na opakovanie iba aktuálnej skladby.  
+  - "Opakovať: Zastaviť" – na pozastavenie prehrávania keď skončí aktuálna skladba.  
+  - "Opakovať: Deaktivované" – na prehrávanie fronty bez opakovania.
 
-- **Režim miešania**: zmeňte poradie skladieb náhodne. Táto akcia zmení poradie skladieb vo fronte a skladby sa prehrávajú jedna po druhej v novom poradí. Dostupné hodnoty: "Vypnuté miešanie", "Zapnuté miešanie".
+- **Režim miešania**: zmeňte poradie skladieb náhodne. Táto akcia zmení poradie skladieb vo fronte a skladby sa prehrávajú jedna po druhej v novom poradí. Dostupné hodnoty: "Zamiešať: Deaktivované", "Zamiešať: Aktivované".
 
-- **Audio procesor**: Možné hodnoty: AVFoundation a CoreAudio. Štandardne sa používa audio procesor AVFoundation. Avšak kvôli známemu problému s audio procesorom AVFoundation v iOS verziách 17.0 až 17.6 nemôžu byť súčasne použité funkcia prehrávania s prelínaním a audio ekvalizér. Ak chcete využívať prehrávanie s prelínaním aj audio ekvalizér na iOS 17.0-17.6, prepnite na audio procesor CoreAudio.
+- **Prehrávací modul**: Možné hodnoty: Štandardný (AVFoundation) a Zvukové efekty (CoreAudio). Štandardne sa používa prehrávací modul Štandardný. Prehrávanie s prelínaním, priestorový zvuk a algoritmus výšky tónu fungujú iba s modulom Štandardný; prehrávanie bez medzier, zvukové efekty, oprava výšky tónu a vzorkovacia frekvencia a počet kanálov audio výstupu fungujú iba s modulom Zvukové efekty. Keď zapnete prelínanie alebo prehrávanie bez medzier, aplikácia prepne na modul, ktorý ho podporuje. Zvukový ekvalizér funguje s oboma modulmi, ale na iPhone a iPad so systémom iOS 17.0-17.6 ho nie je možné používať spolu s prelínaním kvôli známemu problému iOS.
 
-- **Vzorkovacia frekvencia zvukového výstupu**: Umožňuje nastaviť vzorkovaciu frekvenciu zvukového výstupu od 8KHz do 384KHz. Táto funkcia je dostupná ak je vybraný audio procesor CoreAudio.
+- **Vzorkovacia frekvencia zvukového výstupu**: Umožňuje nastaviť vzorkovaciu frekvenciu zvukového výstupu od 8KHz do 384KHz. Táto funkcia je dostupná ak je vybraný prehrávací modul Zvukové efekty.
 
-- **Počet kanálov zvukového výstupu**: Umožňuje nastaviť počet kanálov zvukového výstupu. Možné hodnoty sú MONO a STEREO. Táto funkcia je dostupná ak je vybraný audio procesor CoreAudio.
+- **Počet kanálov zvukového výstupu**: Umožňuje nastaviť počet kanálov zvukového výstupu. Možné hodnoty sú MONO a STEREO. Táto funkcia je dostupná ak je vybraný prehrávací modul Zvukové efekty.
 
-- **Algoritmus ladenia zvuku**: Umožňuje nastaviť algoritmus ladenia zvuku, ktorý bude použitý na korekciu výšky tónu. Dostupné hodnoty sú 'Časová doména', 'Spektrálna' a 'Varispeed'. Užitočné ak potrebujete zvýšiť rýchlosť prehrávania.
+- **Algoritmus výšky tónu**: Umožňuje nastaviť algoritmus výšky tónu, ktorý bude použitý na korekciu výšky tónu. Dostupné hodnoty sú 'Časová doména', 'Spektrálna' a 'Varispeed'. Užitočné ak potrebujete zvýšiť rýchlosť prehrávania.
 
-- **Priestorový zvuk**: Priestorový zvuk používa psychoakustické metódy na vytvorenie pohlcujúcejšieho zvukového zážitku. Možné hodnoty sú: Deaktivovaný, Mono a Stereo, Viackanálový, Mono Stereo Viackanálový.
+- **Priestorový zvuk**: Priestorový zvuk používa psychoakustické metódy na vytvorenie pohlcujúcejšieho zvukového zážitku. Možné hodnoty sú: Deaktivované, Mono a Stereo, Viackanálový, Mono, stereo a viackanálový.
 
-- **Režim zvukového výstupu**: (dostupné iba na iOS) umožňuje nastaviť zmiešaný režim zvukového výstupu, takže zvuk z tejto aplikácie sa bude miešať s ostatnými aplikáciami. [Pokyny sú dostupné tu].
+- **Režim audio výstupu**: (dostupné iba na iOS) umožňuje nastaviť zmiešaný režim zvukového výstupu, takže zvuk z tejto aplikácie sa bude miešať s ostatnými aplikáciami. [Pokyny sú dostupné tu].
 
 - **Uložiť pozíciu prehrávania**: zabezpečuje, že aplikácia ukladá a obnovuje pozíciu prehrávania pre skladby vo vašej hudobnej knižnici.
 
-- **Uložiť stav audio prehrávača**: uloží stav audio prehrávača pred zavretím aplikácie.
+- **Uložiť front prehrávania**: uloží front prehrávania pred zavretím aplikácie.
 
 Po povolení oboch týchto funkcií otvorte ľubovoľný priečinok, album, interpreta alebo žáner v Evermusic. Všimnete si tlačidlo 'Pokračovať v prehrávaní' v hornej časti obrazovky. Klepnite na obnovenie.
 
@@ -218,21 +218,21 @@ Po povolení oboch týchto funkcií otvorte ľubovoľný priečinok, album, inte
 
 Umožňuje vám prispôsobiť vzhľad obrazovky audio prehrávača a nakonfigurovať ovládacie prvky preskočenia.
 
-- **Štýl obrazovky Audio prehrávača**: Vyberte umiestnenie komponentov na hlavnej obrazovke audio prehrávača.
+- **Štýl obrazovky prehrávača zvuku**: Vyberte umiestnenie komponentov na hlavnej obrazovke audio prehrávača.
 - **Štýl posúvania grafiky albumov**: Vyberte preferovaný štýl posúvania grafiky albumov.
 - **Ďalšie prvky**: Povoľte 'Informácie o audio formáte' a 'Posuvník hlasitosti zvuku' na ich zobrazenie na obrazovke audio prehrávača.
-- **Akcie hlavnej obrazovky**: Vyberte viditeľné tlačidlá ako Opakovanie, Miešanie, Časovač vypnutia, Chromecast, AirPlay, Záložky, Rýchlosť, Texty atď.
-- **Ovládacie prvky prehrávania na zamknutej obrazovke**: Povoľte Preskočiť čas, Pridať záložku, Pridať k obľúbeným a iné ovládacie prvky na zamknutej obrazovke.
+- **Akcie na hlavnej obrazovke**: Vyberte viditeľné tlačidlá ako Opakovanie, Miešanie, Časovač vypnutia, Chromecast, AirPlay, Záložky, Rýchlosť, Texty atď.
+- **Ovládanie prehrávania na uzamknutej obrazovke**: Povoľte Preskočiť čas, Pridať záložku, Pridať medzi obľúbené a iné ovládacie prvky na zamknutej obrazovke.
 - **Tlačidlá Preskočiť čas**: Vyberte časový interval pre tlačidlá preskočenia.
 
 ### Načítanie súborov
 
 - **Typ siete**: Vyberte medzi Wi-Fi alebo Wi-Fi a mobilnými dátami.
-- **Čas prednahrania**: Nastavte interval vyrovnávacej pamäte.
+- **Čas prednačítania**: Nastavte interval vyrovnávacej pamäte.
 - **Použiť priamu URL**: Povoľte priame streamovanie ak je podporované.
-- **Optimalizovať načítavanie skladieb**: Zlepšite stabilitu pre audio procesor AVFoundation.
+- **Optimalizovať načítanie súborov**: Zlepšite stabilitu pre prehrávací modul Štandardný.
 
-### Audio Ekvalizér
+### Zvukový ekvalizér
 
 Zmeňte konfiguráciu a predvoľby pre audio ekvalizér. Viac si môžete prečítať [tu](/docs/howto/how-to-use-the-audio-equalizer-on-your-iphone-ipad-mac-with-evermusic-and-flacbox).
 
@@ -242,11 +242,11 @@ Umožňuje nastaviť rýchlosť prehrávania audio prehrávača. Ak potrebujete 
 
 ### Prehrávanie s prelínaním
 
-Prelínanie umožňuje plynulé prehrávanie skladieb v kontinuálnom mixe. Ďalšia skladba začne hrať niekoľko sekúnd pred koncom aktuálnej. Upozorňujeme, že prelínanie nie je dostupné pre AirPlay a Google Chromecast. Na tejto obrazovke môžete vybrať trvanie, počas ktorého aktuálna a nasledujúca skladba hrajú súčasne. Ak máte problémy s prelínaním a audio ekvalizérom súčasne, zvážte zmenu audio procesora ako je opísané vyššie.
+Prelínanie umožňuje plynulé prehrávanie skladieb v kontinuálnom mixe. Ďalšia skladba začne hrať niekoľko sekúnd pred koncom aktuálnej. Upozorňujeme, že prelínanie nie je dostupné pre AirPlay a Google Chromecast. Na tejto obrazovke môžete vybrať trvanie, počas ktorého aktuálna a nasledujúca skladba hrajú súčasne. Prelínanie funguje iba s prehrávacím modulom Štandardný a na iOS 17.0-17.6 ho nie je možné používať spolu so zvukovým ekvalizérom.
 
 ### Prehrávanie bez medzier
 
-Prehrávanie bez medzier zabezpečuje, že skladby sa prehrávajú bez prerušení alebo tíšiny medzi nimi. Je ideálne pre žánre ako klasická hudba, živé nahrávky a koncepčné albumy. Ak máte problémy s prehrávaním bez medzier, zvážte zmenu audio procesora ako je opísané vyššie.
+Prehrávanie bez medzier zabezpečuje, že skladby sa prehrávajú bez prerušení alebo tíšiny medzi nimi. Je ideálne pre žánre ako klasická hudba, živé nahrávky a koncepčné albumy. Prehrávanie bez medzier funguje iba s prehrávacím modulom Zvukové efekty; jeho zapnutím sa modul prepne na Zvukové efekty a prelínanie sa vypne.
 
 ### Vyrovnávacia pamäť prehrávania
 

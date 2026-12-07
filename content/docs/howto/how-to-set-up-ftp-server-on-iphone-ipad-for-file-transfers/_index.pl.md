@@ -33,7 +33,7 @@ Przejdź do **Ustawienia**, następnie **Udostępnianie**, następnie **Połącz
 
 ### Krok 3: Rozpocznij udostępnianie i zanotuj adres
 
-Wróć na kartę **Udostępnianie** i dotknij **Start**. Sekcja **Jak się połączyć** pokazuje adres FTP. Wygląda tak:
+Wróć na kartę **Udostępnianie** i dotknij **Uruchom**. Sekcja **Jak się połączyć** pokazuje adres FTP. Wygląda tak:
 
 ```
 ftp://192.168.1.20:2121

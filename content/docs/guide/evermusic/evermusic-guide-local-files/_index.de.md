@@ -63,7 +63,7 @@ In der oberen linken Ecke der Navigationsleiste findest du die Schaltfläche 'Ü
 
 Oben auf dem Bildschirm bietet ein Schnellzugriff-Bereich praktische Links zu deinen letzten und bevorzugten Dateien und Ordnern.
 
-## Aktuell
+## Zuletzt verwendet
 
 Dieser Bereich zeigt alle zuletzt geöffneten Dateien oder Ordner an.
 
@@ -85,8 +85,8 @@ Die obere Symbolleiste unter der Navigationsleiste bietet mehrere Aktionen:
 
 - **Suchen:** Suche im aktuellen Ordner.
 - **Wiedergabe fortsetzen:** Wenn in den App-Einstellungen aktiviert, stellt diese Funktion die Audio-Player-Warteschlange und die letzte Medienposition für den aktuellen Ordner wieder her und ermöglicht dir, dort fortzufahren, wo du aufgehört hast.
-- **Alle abspielen:** Scanne den aktuellen Ordner und seine Unterordner und füge Dateien mit der aktuellen Sortierreihenfolge zur Player-Warteschlange hinzu.
-- **Alle zufällig abspielen:** Ähnlich wie 'Alle abspielen', aber Dateien werden vor dem Hinzufügen zur Audio-Player-Warteschlange gemischt.
+- **Alle wiedergeben:** Scanne den aktuellen Ordner und seine Unterordner und füge Dateien mit der aktuellen Sortierreihenfolge zur Player-Warteschlange hinzu.
+- **Alle zufällig wiedergeben:** Ähnlich wie 'Alle wiedergeben', aber Dateien werden vor dem Hinzufügen zur Audio-Player-Warteschlange gemischt.
 
 Du kannst die obere Symbolleiste mit einer Wisch-nach-unten-Geste ein- oder ausblenden.
 
@@ -154,10 +154,10 @@ Wenn du mehrere Dateien bearbeiten möchtest, aktiviere den Auswahlmodus, indem 
   {{< ls-card title="" subtitle="Auswahlmodus-Aktionen für lokale Dateien" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-selection-mode.webp" >}}
 {{< /cards >}}
 
-- **Als nächstes abspielen:** Ausgewählte Dateien oder Ordner mit der aktuellen Sortierreihenfolge an die Spitze der Player-Warteschlange hinzufügen.
-- **Später abspielen:** Ausgewählte Dateien oder Ordner mit der aktuellen Sortierreihenfolge am Ende der Player-Warteschlange hinzufügen.
-- **Zur Musikbibliothek hinzufügen:** Ausgewählte Dateien oder Ordner in die Musikbibliothek aufnehmen.
-- **Zu einer Wiedergabeliste hinzufügen:** Ausgewählte Dateien oder Ordner zu einer Wiedergabeliste hinzufügen.
+- **Als Nächstes wiedergeben:** Ausgewählte Dateien oder Ordner mit der aktuellen Sortierreihenfolge an die Spitze der Player-Warteschlange hinzufügen.
+- **Später wiedergeben:** Ausgewählte Dateien oder Ordner mit der aktuellen Sortierreihenfolge am Ende der Player-Warteschlange hinzufügen.
+- **Zur Bibliothek hinzufügen:** Ausgewählte Dateien oder Ordner in die Musikbibliothek aufnehmen.
+- **Zur Wiedergabeliste hinzufügen:** Ausgewählte Dateien oder Ordner zu einer Wiedergabeliste hinzufügen.
 - **Kopieren:** Eine Kopie der ausgewählten Datei oder des Ordners erstellen.
 - **Hochladen:** Die ausgewählte Datei oder den Ordner in den Remote-Speicher hochladen.
 - **Verschieben:** Die ausgewählte Datei oder den Ordner an einen anderen Ort auf dem Gerät verlagern.
@@ -168,11 +168,11 @@ Wenn du mehrere Dateien bearbeiten möchtest, aktiviere den Auswahlmodus, indem 
 
 Für jede Datei oder jeden Ordner in der App stehen verschiedene Aktionen zur Verfügung, die durch Tippen auf die Weitere-Schaltfläche '...' zugänglich sind:
 
-- **Alle abspielen:** Die Player-Warteschlange durch Elemente aus dem ausgewählten Ordner ersetzen.
-- **Als nächstes abspielen:** Die Datei oder den Ordner an die Spitze der Player-Warteschlange hinzufügen.
-- **Später abspielen:** Die Datei oder den Ordner am Ende der Player-Warteschlange hinzufügen.
-- **Zur Musikbibliothek hinzufügen:** Ausgewählte Dateien oder Ordner in die Musikbibliothek aufnehmen.
-- **Zu einer Wiedergabeliste hinzufügen:** Die Datei oder den Ordner zu einer Wiedergabeliste hinzufügen.
+- **Alle wiedergeben:** Die Player-Warteschlange durch Elemente aus dem ausgewählten Ordner ersetzen.
+- **Als Nächstes wiedergeben:** Die Datei oder den Ordner an die Spitze der Player-Warteschlange hinzufügen.
+- **Später wiedergeben:** Die Datei oder den Ordner am Ende der Player-Warteschlange hinzufügen.
+- **Zur Bibliothek hinzufügen:** Ausgewählte Dateien oder Ordner in die Musikbibliothek aufnehmen.
+- **Zur Wiedergabeliste hinzufügen:** Die Datei oder den Ordner zu einer Wiedergabeliste hinzufügen.
 - **Zu Favoriten hinzufügen:** Ausgewählte Dateien oder Ordner als Favoriten markieren.
 - **Audio-Tags bearbeiten:** Den integrierten Tags-Editor öffnen, um Audio-Tags für die ausgewählte Datei zu ändern.
 - **Umbenennen:** Den Namen der ausgewählten Datei oder des Ordners ändern.
@@ -195,7 +195,7 @@ Noch praktischer ist, dass wenn du neue Dateien auf dem Remote-Server im für Of
 
 Wenn du einen Offline-Ordner aus deinem Cloud-Dienst manuell synchronisieren möchtest: Tippe einfach auf die drei Punkte in der oberen rechten Ecke der App und wähle die Option 'Synchronisieren'. So kannst du deine Offline-Sammlung nach Belieben mit den neuesten Tracks aktualisieren.
 
-Für diejenigen, die ihre Erfahrung weiter anpassen möchten, kannst du die Synchronisierungs-Timeout-Einstellungen in den App-Einstellungen anpassen. So hast du die volle Kontrolle darüber, wann und wie deine Offline-Sammlung aktualisiert wird.
+Wenn du dein Erlebnis noch weiter anpassen möchtest, kannst du die Einstellungen für das Synchronisierungs-Timeout in den App-Einstellungen nach deinen Wünschen ändern. So hast du die volle Kontrolle darüber, wann und wie deine Offline-Sammlung aktualisiert wird, und deine Lieblingsmusik ist immer verfügbar, auch ohne Internetverbindung.
 
 Detaillierte Anleitungen zur Offline-Musikwiedergabe in Evermusic & Flacbox sind [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/) verfügbar.
 
@@ -209,68 +209,73 @@ Fast jedes Verhalten des 'Lokale Dateien'-Bildschirms — von der Netzwerkbandbr
 
 Der Bildschirm zeigt alle Optionen, geordnet in klar beschrifteten Bereichen:
 
-### Dateiübertragungen (Netzwerktyp)
+### Netzwerktyp für Dateiübertragungen
 
 Wähle, wie Downloads und Uploads das Netzwerk nutzen dürfen:
 
-- **Wi-Fi:** Übertragungen laufen nur, wenn du mit einem Wi-Fi-Netzwerk verbunden bist.
-- **Wi-Fi & Mobilfunkdaten:** Übertragungen laufen über Wi-Fi und greifen bei Bedarf auf deine Mobilfunkverbindung zurück.
+- **Wi-Fi:** Übertragungen laufen nur, wenn du mit einem Wi-Fi-Netzwerk verbunden bist. Nutze diese Option, wenn du einen begrenzten Mobilfunktarif hast oder einen vorhersehbaren mobilen Datenverbrauch möchtest.
+- **Wi-Fi & Mobilfunkdaten:** Übertragungen laufen über Wi-Fi, wenn verfügbar, und greifen andernfalls auf deine Mobilfunkverbindung zurück. Dabei kann dein mobiles Datenvolumen verbraucht werden.
 
-### Limit paralleler Dateiübertragungen
+### Limit für parallele Dateiübertragungen
 
-Legt die maximale Anzahl von Dateien fest, die gleichzeitig übertragen werden können. Ein höherer Wert verbraucht mehr Bandbreite, CPU und Akku.
+Legt die maximale Anzahl von Dateien fest, die gleichzeitig übertragen werden können. Der Standardwert ist ausgewogen. Erhöhe ihn, um Downloads großer Ordner zu beschleunigen, oder senke ihn bei schwachen Netzwerken oder älteren Geräten, damit Übertragungen stabil bleiben. Ein höherer Wert verbraucht mehr Bandbreite, CPU und Akku.
 
 ### Dateiübertragungsaufgaben
 
-Öffnet die aktuelle Übertragungswarteschlange — jede laufende und abgeschlossene Upload-/Download-Aufgabe mit Fortschrittsbalken, Geschwindigkeiten und Status.
+Öffnet die aktuelle Übertragungswarteschlange: jede laufende und abgeschlossene Upload-/Download-Aufgabe mit Fortschrittsbalken, Geschwindigkeiten und Status. Hier kannst du einzelne Aufgaben pausieren, fortsetzen und abbrechen. Dieselbe Warteschlange erreichst du auch über das Symbol mit den drehenden Pfeilen in der oberen linken Ecke des Bildschirms Lokale Dateien.
 
 ### Hintergrundübertragungen
 
-Wenn aktiviert, laufen Downloads weiter, auch wenn du Evermusic in den Hintergrund schickst oder dein Gerät sperrst.
+Wenn aktiviert, laufen Downloads weiter, auch wenn du Evermusic in den Hintergrund schickst oder dein Gerät sperrst. Das ist praktisch für große Bibliotheken in langsamen Netzwerken. Hinweis: Wenn der Vorgang viel Energie verbraucht, kann iOS die App anhalten, um den Akku zu schonen.
 
 ### Heruntergeladene Dateien speichern in
 
-Definiere dein Standard-Ziel für Cloud-Downloads:
+Lege dein Standardziel für Cloud-Downloads fest:
 
 - **Downloads:** *(Standard)* Alle Downloads landen im Ordner **Lokale Dateien → Downloads**.
-- **Immer fragen:** Evermusic fragt bei jedem Download nach dem Zielordner.
-- **Benutzerdefinierter Ordner:** Wähle einmal einen bestimmten Ordner aus.
+- **Jedes Mal fragen:** Evermusic fragt dich bei jedem Download nach dem Zielordner. Praktisch, wenn du deine Bibliothek auf dem Gerät in Ordnern nach Künstler oder Genre organisierst.
+- **Benutzerdefinierter Ordner:** Wähle einmal einen bestimmten Ordner aus, und alle Downloads landen dort, bis du die Einstellung änderst.
 
 ### Synchronisierte Offline-Ordner
 
-Zeigt jeden als 'Offline verfügbar' markierten Ordner an und ermöglicht deren Verwaltung.
+Zeigt jeden Ordner an, den du mit „Offline-Modus aktivieren“ markiert hast, und lässt dich diese Ordner verwalten. Tippe auf einen Ordner, um eine Synchronisierung manuell zu starten, seinen Speicherort anzuzeigen oder mit **Offline-Modus deaktivieren** die Überwachung zu beenden und die lokale Kopie zu entfernen. Mehr über den Offline-Modus erfährst du [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Zeitintervall (Offline-Synchronisierung)
+### Synchronisierungsintervall für Offline-Ordner
 
 Wähle aus, wie oft die App Offline-Ordner auf Änderungen überprüft:
 
 - **Sofort:** Offline-Ordner werden jedes Mal synchronisiert, wenn du die App öffnest.
-- **15 / 30 / 60 Minuten:** Regelmäßige Überprüfungen, während die App aktiv ist.
-- **Manuell:** Synchronisierung nur, wenn du die Aktion 'Synchronisieren' auf einem Ordner tippst.
+- **15 Minuten bis 1 Jahr:** Regelmäßige Überprüfungen, während die App aktiv ist.
 
-### Vollständige Dateinamen anzeigen
+Um einen Ordner zu einem anderen Zeitpunkt zu synchronisieren, tippe bei diesem Ordner auf die Aktion **Synchronisieren**.
 
-Wenn aktiviert, zeigt der Dateimanager vollständige Dateinamen einschließlich Erweiterungen an.
+### Alle Dateinamenerweiterungen anzeigen
+
+Wenn aktiviert, zeigt der Dateimanager vollständige Dateinamen einschließlich Erweiterungen an (z. B. `Song Title - Artist.flac`). Deaktiviere die Option, um Erweiterungen auszublenden und kürzere, übersichtlichere Namen anzuzeigen. Praktisch, wenn du mit gemischten Audioformaten oder Nicht-Audiodateien arbeitest.
 
 ### Online-Dateien bearbeiten
 
-Schaltet die gesamte App zwischen Lese-Schreib- und Nur-Lese-Modus für verbundene Cloud-Konten um.
+Schaltet die gesamte App für verbundene Cloud-Konten zwischen Lese-Schreib- und Nur-Lese-Modus um. Wenn der **Nur-Lese-Modus** aktiviert ist, werden alle verändernden Aktionen (Umbenennen, Verschieben, Löschen, Hochladen, Audio-Tags bearbeiten) für Online-Dateien in der Benutzeroberfläche ausgeblendet. Das ist ein gutes Sicherheitsnetz, wenn du in einer gemeinsamen Familienbibliothek oder einem beruflichen Cloud-Laufwerk versehentlichen Datenverlust befürchtest. Lokale Dateien bleiben unabhängig von dieser Einstellung vollständig bearbeitbar.
 
-### Dateien beim Öffnen kopieren
+### Beim Öffnen externer Dateien in dieser App
 
-Steuert, was passiert, wenn du Audiodateien aus einer anderen App öffnest:
+Steuert, was passiert, wenn du Audiodateien aus einer anderen App öffnest (z. B. über die Dateien-App, Mail-Anhänge, AirDrop oder Teilen-Erweiterungen):
 
-- **Immer fragen:** Evermusic fragt jedes Mal.
-- **Immer kopieren:** Dateien werden in den Bereich Lokale Dateien → Downloads importiert.
-- **An Ort öffnen:** Dateien verbleiben an ihrem ursprünglichen Speicherort.
+- **Dateien beim Öffnen immer kopieren:** Dateien werden in den Bereich Lokale Dateien → Downloads importiert und werden zu dauerhaften lokalen Kopien.
+- **Dateien beim Öffnen nicht kopieren:** Dateien verbleiben an ihrem ursprünglichen Speicherort, und Evermusic greift per Verweis auf sie zu. Der Link verschwindet, wenn die Quelle entfernt wird.
 
 ### Thumbnails für Dateien
 
-Verwaltet gecachte Thumbnails (Albumgrafiken, Vorschauen) neben Dateien.
+Verwaltet die gecachten Miniaturansichten (Albumcover, Audio-Wellenformen, Bildvorschauen), die neben Dateien angezeigt werden:
 
-### Temporäre Dateien löschen
+- **Miniaturansichten für Online-Dateien laden:** Lege fest, ob Miniaturansichten für Dateien in der Cloud geladen werden. Deaktiviere die Option, um bei langsamen Verbindungen Daten zu sparen.
+- **Netzwerktyp für Dateiminiaturansichten:** Beschränke das Laden von Miniaturansichten auf Wi-Fi oder erlaube Mobilfunkdaten.
+- **Im Ordner anzeigen:** Zeigt den Cache-Ordner der Miniaturansichten an, damit du prüfen kannst, was gespeichert ist.
+- **Alle löschen:** Löscht alle gecachten Miniaturansichten, um Speicherplatz freizugeben. Die App erzeugt die Miniaturansichten neu, wenn du Ordner wieder öffnest.
 
-Leert den Cache-Ordner der App (Audio-Puffer, halbfertige Downloads, Bildvorschauen).
+### Temporäre Dateien
+
+Leert den Cache-Ordner der App (Audio-Puffer, halbfertige Downloads, Bildvorschauen, dekodierte Cover). Die Schaltfläche zeigt die aktuelle Cache-Größe, damit du weißt, wie viel Speicher du zurückgewinnst. Du kannst das jederzeit gefahrlos ausführen, denn Evermusic erzeugt bei der nächsten Wiedergabe alles neu, was es braucht.
 
 ## Personalisierung
 

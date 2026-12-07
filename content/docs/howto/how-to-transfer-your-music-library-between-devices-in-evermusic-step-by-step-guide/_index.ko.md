@@ -38,14 +38,14 @@ readingTime: 3
 
 ![Backup Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_cc751d3e710941479102d286d0504a80~mv2.png)
 
-**파일 표시**를 탭하여 **문서** 디렉토리에서 백업 파일을 확인합니다. 백업 파일은 일반적으로 **Backup** 폴더에 저장됩니다.
+**파일 보기**를 탭하여 **문서** 디렉토리에서 백업 파일을 확인합니다. 백업 파일은 일반적으로 **Backup** 폴더에 저장됩니다.
 
 ![Show Backup File](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_d857f23f0ad94ae8851f93baed15aeb1~mv2.png)
 
 ## 2단계: Wi-Fi Drive 서버 시작
 
-1. 앱에서 **연결하기** 섹션으로 이동합니다.
-2. **Wi-Fi를 사용하여 연결**로 스크롤하여 탭합니다.
+1. 앱에서 **연결** 섹션으로 이동합니다.
+2. **Wi-Fi로 연결**로 스크롤하여 탭합니다.
 
 ![Connect Using Wi-Fi](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_7241696cb6a54f8d95d15cb9592bbeed~mv2.png)
 
@@ -61,7 +61,7 @@ readingTime: 3
 
 1. 두 번째 기기에서 앱을 엽니다(라이브러리를 전송하려는 기기).
 2. 두 기기가 동일한 Wi-Fi 네트워크에 연결되어 있는지 확인합니다.
-3. 두 번째 기기에서 **연결하기** 탭을 열고 **사용 가능한 장치**를 선택합니다.
+3. 두 번째 기기에서 **연결** 탭을 열고 **사용 가능한 기기**를 선택합니다.
 
 ![Available Devices](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_4d9abdd7dd80409caabfeca89535754d~mv2.png)
 
@@ -77,7 +77,7 @@ readingTime: 3
 
 - 이렇게 하면 각 다운로드에 대한 대상 폴더를 선택할 수 있습니다.
 
-2. **연결하기** 탭으로 돌아가서 연결된 WebDAV 서버로 이동합니다.
+2. **연결** 탭으로 돌아가서 연결된 WebDAV 서버로 이동합니다.
 
 ![Prepare for File Transfers](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_fb325a9cc68d419389ee76cd19b821d5~mv2.png)
 
@@ -89,7 +89,7 @@ readingTime: 3
 
 2. 백업 파일 옆의 **추가 작업** 버튼(점 세 개)을 탭하고 **다운로드**를 선택합니다.
 
-3. 두 번째 기기에 다운로드한 파일을 저장할 **Backup** 폴더를 만듭니다. **완료됨**을 탭하여 선택을 확인합니다.
+3. 두 번째 기기에 다운로드한 파일을 저장할 **Backup** 폴더를 만듭니다. **완료**를 탭하여 선택을 확인합니다.
 
 ![Download Backup](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ffd617db2ab64bbcb580b70aa94fe3df~mv2.png)
 
@@ -98,7 +98,7 @@ readingTime: 3
 
 ![Transfer Music Files](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_6536aba207bc4ff98af139f7dc8a2f45~mv2.png)
 
-- **선택하다** 옵션을 사용하여 파일을 선택한 다음 **추가 작업 > 다운로드**를 탭합니다. 동일한 디렉토리 구조를 유지하기 위해 두 번째 기기의 해당 폴더에 저장합니다.
+- **선택** 옵션을 사용하여 파일을 선택한 다음 **추가 작업 > 다운로드**를 탭합니다. 동일한 디렉토리 구조를 유지하기 위해 두 번째 기기의 해당 폴더에 저장합니다.
 
 목표는 첫 번째 기기의 모든 파일을 현재 기기로 전송하여 폴더 구조가 동일하게 유지되도록 하는 것입니다. 이렇게 하면 음악 라이브러리와 재생 목록의 링크가 그대로 유지됩니다. 첫 번째 기기의 앱 문서 디렉토리 외부에 저장된 로컬 파일은 별도로 전송해야 합니다. Wi-Fi Drive 모드에서는 앱이 이러한 파일에 접근할 수 없으므로 시스템 파일 앱을 사용하여 전송해야 합니다.
 
@@ -108,7 +108,7 @@ readingTime: 3
 
 1. 두 번째 기기에서 **로컬 파일** 섹션(또는 iPad/Mac의 **다운로드** 탭)으로 이동합니다.
 
-2. 왼쪽 상단의 **전송 활동** 버튼을 탭하여 전송 대기열을 모니터링합니다.
+2. 왼쪽 상단의 **파일 전송** 버튼을 탭하여 전송 대기열을 모니터링합니다.
 
 ![Monitor Transfer](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_82c35eccb18245fe8e1135ab86532a52~mv2.png)
 
@@ -130,7 +130,7 @@ readingTime: 3
 
 ![Restoration Complete](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_c6ca2dc848b64a26a30b511e9e4b79cd~mv2.png)
 
-**재생 목록** 또는 **음악 라이브러리** 섹션을 확인하여 복원을 검증합니다.
+**재생 목록** 또는 **라이브러리** 섹션을 확인하여 복원을 검증합니다.
 
 ![Verify Restoration](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/21260c_ff3f96fe50f845b392ef24f2de03a794~mv2.png)
 
@@ -138,7 +138,7 @@ readingTime: 3
 
 1. 최상의 결과를 위해 모든 파일이 성공적으로 감지되었는지 확인하기 위해 라이브러리를 재인덱싱합니다.
 
-2. **설정 > 음악 라이브러리 > 오프라인 음악 동기화**로 이동하여 **로컬 폴더 스캔 시작**을 선택합니다.
+2. **설정 > 라이브러리 > 로컬 저장소 스캔**으로 이동하여 **스캔 시작**을 선택합니다.
 
 이 단계를 따르면 음악 라이브러리, 재생 목록 및 설정을 다른 기기로 성공적으로 전송할 수 있습니다. 문제가 발생하면 언제든지 지원팀에 문의하세요.
 

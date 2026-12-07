@@ -29,11 +29,11 @@ Uuden soittolistan luominen on yksinkertaista. Sinulla on kaksi vaihtoehtoa: nap
 Tämä avaa **Lisää tiedostoja** -valintaikkunan, jossa voit valita haluamasi videot käsin. Videot on kätevästi luokiteltu lähdetyypin mukaan:
 
 - **Kirjasto** — tiedostot, jotka ovat jo mediakirjastossasi.
-- **Tiedostot tässä sovelluksessa** — sovelluksen Dokumentit-kansiossa olevat videot.
-- **Tiedostot tällä laitteella** — muualla laitteellasi sijaitsevat videot, ei tässä sovelluksessa.
+- **Tämän sovelluksen tiedostot** — sovelluksen Dokumentit-kansiossa olevat videot.
+- **Tämän laitteen tiedostot** — muualla laitteellasi sijaitsevat videot, ei tässä sovelluksessa.
 - **Yhteydet** — verkkovideot yhdistettyjen pilvipalveluiden ja mediapalvelimien sisällä.
 
-Oletusarvoisesti voit lisätä yksittäisen videon soittolistaan vain kerran. Jos haluat sallia kaksoiskappaleet, ota se käyttöön kohdassa Asetukset → Kirjasto → Soittolistat → Kaksoiskappaleet soittolistassa → Ota käyttöön.
+Oletusarvoisesti voit lisätä yksittäisen videon soittolistaan vain kerran. Jos haluat sallia kaksoiskappaleet, ota se käyttöön kohdassa Asetukset → Kirjasto → Soittolistat → Päällekkäiset kohteet soittolistassa → Ota käyttöön.
 
 ## Soittolistan tuominen
 
@@ -51,12 +51,12 @@ Valitse sijainti, avaa soittolistatiedoston sisältävä kansio ja valitse .m3u-
 
 ## Soittolistan tietonäyttö
 
-Kun avaat soittolistan, näkyviin tulee soittolistan tietonäyttö. Löydät **"..."**-painikkeen oikeasta yläkulmasta soittolistavaihtoehtojen kanssa, ja kolme painiketta kansikuvan alla: **Haku**, **Jatka toistoa**, **Toista kaikki** ja **Toista satunnaisesti**. Siellä on myös **Offline-tila**-valintaruutu koko soittolistan offline-synkronoinnin vaihtamiseksi.
+Kun avaat soittolistan, näkyviin tulee soittolistan tietonäyttö. Löydät **"..."**-painikkeen oikeasta yläkulmasta soittolistavaihtoehtojen kanssa, ja kolme painiketta kansikuvan alla: **Haku**, **Jatka toistoa**, **Toista kaikki** ja **Sekoita kaikki**. Siellä on myös **Offline-tila**-valintaruutu koko soittolistan offline-synkronoinnin vaihtamiseksi.
 
 - **Jatka toistoa** — palauttaa tämän soittolistan viimeksi tallennetun toistokohdan.
 - **Haku** — suorita haku nykyisessä soittolistassa.
 - **Toista kaikki** — lisää kaikki nykyisen soittolistan videot soittimen jonoon.
-- **Toista satunnaisesti** — kuten **Toista kaikki**, mutta sekoittaa videot ennen niiden lisäämistä soittimen jonoon.
+- **Sekoita kaikki** — kuten **Toista kaikki**, mutta sekoittaa videot ennen niiden lisäämistä soittimen jonoon.
 - **Offline-tila** — lataa kaikki tämän soittolistan videot paikallisiin tiedostoihin. Myös soittolistaan lisätyt uudet kohteet ladataan automaattisesti.
 
 ## Lisätoiminnot soittolistalle Soittolistat-näytöllä
@@ -68,9 +68,9 @@ Voit käyttää soittolistan toimintoja napauttamalla **"..."**-painiketta soitt
 - **Toista myöhemmin** — lisää soittolistan videot olemassa olevan soittimen jonon loppuun.
 - **Muokkaa kuvaa** — muuta soittolistan kansikuvaa.
 - **Ota offline-tila käyttöön** — ota offline-tila käyttöön soittolistalle. Sekä olemassa olevat että uudet videot ladataan automaattisesti.
-- **Vie kappalelista** — vie tämä soittolista muotoon **M3U / M3U8 / CSV / TXT**.
+- **Vie luettelo** — vie tämä soittolista muotoon **M3U / M3U8 / CSV / TXT**.
 - **Lisää arkistoon** — arkistoi tämä soittolista (sisältäen m3u-tiedoston, kansikuvan ja kaikki videot) yhteen ZIP-tiedostoon (Premium).
-- **Lisää videoita** — lisää lisää videoita nykyiseen soittolistaan.
+- **Lisää tiedostoja** — lisää lisää videoita nykyiseen soittolistaan.
 - **Nimeä uudelleen** — nimeä soittolista uudelleen.
 - **Poista soittolista** — poista soittolista mediakirjastosta. **Tätä toimintoa ei voi kumota.**
 
@@ -80,11 +80,11 @@ Voit käyttää toimintoja napauttamalla **"..."**-painiketta soittolistan tieto
 
 - **Valitse** — aktivoi videoiden valintätila, hyödyllinen useiden videoiden poistamiseen tai järjestyksen muuttamiseen.
 - **Toista seuraavaksi / Toista myöhemmin** — lisää soittolistan videot jonoon.
-- **Lisää videoita** — lisää uusia videoita soittolistaan.
-- **Järjestä videot uudelleen** — muuta videoiden järjestystä manuaalisesti vetämällä ja pudottamalla.
+- **Lisää tiedostoja** — lisää uusia videoita soittolistaan.
+- **Muuta tiedostojen järjestystä** — muuta videoiden järjestystä manuaalisesti vetämällä ja pudottamalla.
 - **Nimeä uudelleen** — nimeä nykyinen soittolista uudelleen.
 - **Muokkaa kuvaa** — muuta kansikuvaa.
-- **Vie kappalelista** — vie soittolista M3U / CSV / TXT -muodossa.
+- **Vie luettelo** — vie soittolista M3U / CSV / TXT -muodossa.
 - **Lisää arkistoon** — pakkaa nykyinen soittolista sisältäen kaikki videot ja m3u-tiedosto ZIP-tiedostoon (Premium).
 - **Lajittele** — muuta videoiden järjestystä soittolistassa. Lajitteluvaihtoehdot sisältävät **Otsikko, Albumi, Genre, Arvio, Vuosi, Kesto, Tiedostonimi, Tiedoston muokkauspäivä, Tiedoston luontipäivä** ja **Manuaalinen**.
 - **Haku** — etsi tiettyä videota nykyisestä soittolistasta.
@@ -101,11 +101,11 @@ Vaihda soittolistan kansikuva napauttamalla **"..."**-painiketta oikeassa yläku
 
 ## Videoiden lisääminen soittolistaan
 
-Avaa soittolista ja napauta **"..."**-painiketta oikeassa yläkulmassa, valitse sitten **Lisää videoita** avataksesi valintaikkunan. Valitse lisättävät videot ja vahvista napauttamalla **Valmis**.
+Avaa soittolista ja napauta **"..."**-painiketta oikeassa yläkulmassa, valitse sitten **Lisää tiedostoja** avataksesi valintaikkunan. Valitse lisättävät videot ja vahvista napauttamalla **Valmis**.
 
 ## Useiden videoiden poistaminen soittolistasta
 
-Avaa soittolista, napauta **"..."**-painiketta oikeassa yläkulmassa ja valitse **Valitse** siirtyäksesi valintätilaan. Valitse poistettavat videot ja napauta **Poista soittolistasta** näytön alareunassa. Vahvista napauttamalla **Valmis**.
+Avaa soittolista, napauta **"..."**-painiketta oikeassa yläkulmassa ja valitse **Valitse** siirtyäksesi valintätilaan. Valitse poistettavat videot ja napauta **Poista soittolistalta** näytön alareunassa. Vahvista napauttamalla **Valmis**.
 
 ## Video-asetukset
 
@@ -113,25 +113,24 @@ Jokaisella soittolistan videolla on toimintolista, johon pääsee napauttamalla 
 
 - **Toista seuraavaksi** — lisää videon soittimen jonon alkuun.
 - **Toista myöhemmin** — lisää videon soittimen jonon loppuun.
-- **Lisää soittolistaan** — lisää videon toiseen soittolistaan.
+- **Lisää soittolistalle** — lisää videon toiseen soittolistaan.
 - **Lisää suosikkeihin** — merkitsee videon suosikiksi.
 - **Lataa** — tekee videosta saatavilla offline-tilassa.
-- **Muokkaa tunnisteita** — avaa sisäänrakennetun tunnisteeditorin metatietojen muuttamiseksi.
 - **Avaa sovelluksessa** — vie videon ja avaa sen toisessa sovelluksessa.
 - **Näytä kansiossa** — näyttää kansion, jossa tiedosto sijaitsee.
 - **Näytä Finderissa** — Macistasi tuoduille tiedostoille tämä näyttää kansion Macissasi.
-- **Poista soittolistasta** — poistaa videon soittolistasta.
-- **Poista pilvipalvelusta** — poistaa videon soittolistasta ja pilvipalvelusta. **Peruuttamaton.**
-- **Poista mediakirjastosta** — poistaa videon kirjastosta, jättäen tiedoston tallennustilaan koskemattomaksi.
+- **Poista soittolistalta** — poistaa videon soittolistasta.
+- **Poista pilvitallennuksesta** — poistaa videon soittolistasta ja pilvipalvelusta. **Peruuttamaton.**
+- **Poista kirjastosta** — poistaa videon kirjastosta, jättäen tiedoston tallennustilaan koskemattomaksi.
 
 ## Saavutettavuus
 
-Evervideo on täysin saavutettavissa **VoiceOver**-toiminnolla. Jokaisella komponentilla on hyvin suunniteltu selite ja kuvaus. Kun VoiceOver on aktiivinen, sovellus siirtyy **Tekstitilaan**, jolloin vain merkitykselliset elementit näytetään — parantaen navigointinopeutta ja selkeyttä. Voit myös aktivoida Tekstitilan kohdassa **Asetukset → Saavutettavuus → Tekstitila**.
+Evervideo on täysin saavutettavissa **VoiceOver**-toiminnolla. Jokaisella komponentilla on hyvin suunniteltu selite ja kuvaus. Kun VoiceOver on aktiivinen, sovellus siirtyy **Tekstimuoto**-tilaan, jolloin vain merkitykselliset elementit näytetään — parantaen navigointinopeutta ja selkeyttä. Voit myös aktivoida tekstimuodon kohdassa **Asetukset → Käyttöapu → Tekstimuoto**.
 
 ### Videon sijainnin säätäminen soittolistassa VoiceOverilla
 
 1. Avaa soittolista ja napauta **Lisää**-painiketta.
-2. Valitse **Järjestä videot uudelleen**. Näkymä siirtyy muokkaustilaan.
+2. Valitse **Muuta tiedostojen järjestystä**. Näkymä siirtyy muokkaustilaan.
 3. Napauta videon nimen lähellä olevaa järjestelymerkki-kuvaketta antaaksesi sille kohdistuksen.
 4. **Kaksoisnapauta** järjestelymerkki-kuvaketta nopeasti. Toisella napautuksella älä vapauta sormeasi — pidä se paikallaan kunnes kuulet äänen, joka ilmaisee että solu on valmis siirrettäväksi.
 5. Siirrä solu uuteen sijaintiinsa.

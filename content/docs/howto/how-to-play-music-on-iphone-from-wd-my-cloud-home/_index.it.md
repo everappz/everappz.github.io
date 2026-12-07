@@ -44,7 +44,7 @@ Segui questi passaggi per collegare il tuo WD My Cloud Home a Evermusic:
    Scorri le pagine di introduzione/tutorial fino a raggiungere la schermata finale di configurazione.
 
 4. **Connettiti all'archiviazione cloud**  
-   Apri **Connessioni**, tocca **Connetti all'archiviazione cloud**, tocca **WD My Cloud Home** dall'elenco dei servizi di archiviazione cloud disponibili.
+   Apri **Connessioni**, tocca **Connettere un'archiviazione cloud**, tocca **WD My Cloud Home** dall'elenco dei servizi di archiviazione cloud disponibili.
 
 5. **Inserisci le tue credenziali**  
    Accedi con le credenziali che hai creato durante la registrazione del tuo dispositivo WD My Cloud Home su [home.mycloud.com](https://home.mycloud.com/).
@@ -63,7 +63,7 @@ Avrai il pieno controllo sui tuoi file, la possibilità di modificare i tag, cam
 
 ## Come riprodurre musica su iPhone da WD MyCloud EX2 Ultra, WD MyCloud Mirror o qualsiasi altro archivio WD MyCloud
 
-Quando aggiungi una connessione nell'app tramite **Connessioni > Connetti un servizio cloud > My Cloud Home**, è progettata per supportare ufficialmente i dispositivi WD MyCloud Home.
+Quando aggiungi una connessione nell'app tramite **Connessioni > Connettere un'archiviazione cloud > My Cloud Home**, è progettata per supportare ufficialmente i dispositivi WD MyCloud Home.
 
 Tuttavia, se sei riuscito a collegare il tuo WD MyCloud EX2 Ultra, WD MyCloud Mirror o qualsiasi altro archivio WD MyCloud, ecco una soluzione alternativa per aiutarti a utilizzarlo.
 
@@ -73,7 +73,7 @@ Per favore usa il gestore file di Evermusic per caricare le tue canzoni in quest
 
 **Passaggi:**
 
-1. **Connettiti all'archivio WD MyCloud:** Vai su *Connessioni > Connetti un servizio cloud > My Cloud Home*.
+1. **Connettiti all'archivio WD MyCloud:** Vai su *Connessioni > Connettere un'archiviazione cloud > My Cloud Home*.
 2. **Crea una cartella:** Sul servizio cloud connesso (visibile solo nell'app).
 3. **Carica file musicali:** Carica i tuoi file audio locali dal tuo dispositivo in questa cartella.
 4. **Elimina file locali:** Una volta caricati, elimina gli originali dal tuo dispositivo se necessario.

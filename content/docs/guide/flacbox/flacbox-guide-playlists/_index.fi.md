@@ -30,11 +30,11 @@ Uuden soittolistan luominen on suoraviivaista. Sinulla on kaksi vaihtoehtoa: nap
 Tämä avaa Lisää Kappaleita -dialogin, jossa voit valita haluamasi kappaleet uuteen soittolistaasi. Kappaleet on kätevasti luokiteltu lähdetyypin mukaan:
 
 - **Kirjasto** — kappaleet, jotka ovat jo musiikkikirjastossasi.
-- **Tiedostot Tässä Sovelluksessa** — äänitiedostot sovelluksen Documents-kansiossa (ladattu pilvivarastosta, tuotu Wi-Fi Driven kautta tai lisätty Finder-tiedostonjaon kautta).
-- **Tiedostot Tällä Laitteella** — äänitiedostot muualla laitteellasi, ei tässä sovelluksessa.
+- **Tämän sovelluksen tiedostot** — äänitiedostot sovelluksen Documents-kansiossa (ladattu pilvivarastosta, tuotu Wi-Fi Driven kautta tai lisätty Finder-tiedostonjaon kautta).
+- **Tämän laitteen tiedostot** — äänitiedostot muualla laitteellasi, ei tässä sovelluksessa.
 - **Yhteydet** — online-tiedostot yhdistetyissä pilvisäilytyspalveluissa.
 
-Oletuksena voit lisätä kappaleen soittolistaan vain kerran. Jos haluat sallia kaksoiskappaleet, ota tämä ominaisuus käyttöön kohdassa Asetukset → Musiikkikirjasto → Soittolistat → Kaksoiskappaleet soittolistassa → Ota käyttöön.
+Oletuksena voit lisätä kappaleen soittolistaan vain kerran. Jos haluat sallia kaksoiskappaleet, ota tämä ominaisuus käyttöön kohdassa Asetukset → Kirjasto → Soittolistat → Päällekkäiset kohteet soittolistassa → Ota käyttöön.
 
 ## Soittolistan Tuominen
 
@@ -75,7 +75,7 @@ Voit käyttää soittolistan toimintoja napauttamalla soittolistan otsikon viere
 - **Toista Myöhemmin** — lisää soittolistan kappaleet olemassa olevan jonon loppuun.
 - **Muokkaa Kuvaa** — muuttaa soittolistan kansikuvan.
 - **Ota offline-tila käyttöön** — ottaa offline-tilan käyttöön soittolistalle. Sekä olemassa olevat että uudet kappaleet ladataan automaattisesti. Lue lisää offline-tilasta [täältä](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-- **Vie Kappalelista** — vie tämä soittolista **M3U / M3U8 / CSV / TXT** -muodossa kuten [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) kuvataan.
+- **Vie luettelo** — vie tämä soittolista **M3U / M3U8 / CSV / TXT** -muodossa kuten [täällä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/) kuvataan.
 - **Lisää Arkistoon** — arkistoi tämä soittolista (mukaan lukien m3u-tiedosto, albumin kansi ja kaikki kappaleet) yhdeksi ZIP:ksi kuten [täällä](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to) kuvataan. Premium-ominaisuus.
 - **Lisää Kappaleita** — lisää lisää kappaleita nykyiseen soittolistaan.
 - **Nimeä Uudelleen** — nimeää soittolistan uudelleen.
@@ -89,25 +89,25 @@ Voit käyttää soittolistan toimintoja napauttamalla soittolistan otsikon viere
 
 Voit käyttää soittolistan toimintoja napauttamalla **«...»**-painiketta oikeassa yläkulmassa. Saatavilla olevat toiminnot:
 
-- **Valita** — aktivoi kappaleiden valintamoodin, hyödyllinen useiden kappaleiden poistamiseen soittolistasta tai niiden järjestyksen muuttamiseen.
+- **Valitse** — aktivoi kappaleiden valintamoodin, hyödyllinen useiden kappaleiden poistamiseen soittolistasta tai niiden järjestyksen muuttamiseen.
 - **Toista Seuraavaksi** — lisää soittolistan kappaleet olemassa olevan jonon alkuun.
 - **Toista Myöhemmin** — lisää soittolistan kappaleet olemassa olevan jonon loppuun.
 - **Lisää Kappaleita** — lisää uusia kappaleita soittolistaan.
-- **Järjestä Kappaleet Uudelleen** — muuttaa manuaalisesti kappaleiden järjestystä soittolistassa drag-and-drop-elein.
+- **Muuta kappaleiden järjestystä** — muuttaa manuaalisesti kappaleiden järjestystä soittolistassa drag-and-drop-elein.
 - **Nimeä Uudelleen** — nimeää nykyisen soittolistan uudelleen.
 - **Muokkaa Kuvaa** — muuttaa nykyisen soittolistan albumin kannen.
-- **Vie Kappalelista** — vie tämä soittolista **M3U / M3U8 / CSV / TXT** -muodossa. Lue lisää [täältä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Vie luettelo** — vie tämä soittolista **M3U / M3U8 / CSV / TXT** -muodossa. Lue lisää [täältä](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 - **Lisää Arkistoon** — luo ZIP nykyisestä soittolistasta mukaan lukien kaikki kappaleet ja m3u-tiedosto. Lue lisää [täältä](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to).
-- **Lajittele** — muuttaa kappaleiden järjestystä soittolistassa. Lajitteluvaihtoehdot: **Kappaleen Nimi, Kappaleen Numero, Albumi, Artisti, Albumiartisti, Genre, Säveltäjä, Arvosana, Vuosi, Iskut per minuutti, Kesto, Tiedostonimi, Tiedoston Muokkauspäivämäärä, Tiedoston Luontipäivämäärä** ja **Manuaalinen**. **Manuaalinen** lajitteluvaihtoehto mahdollistaa kappaleiden manuaalisen uudelleenjärjestämisen drag-and-drop-elein.
+- **Lajittele** — muuttaa kappaleiden järjestystä soittolistassa. Lajitteluvaihtoehdot: **Kappaleen nimi, Kappaleen numero, Albumi, Artisti, Albumiartisti, Genre, Säveltäjä, Arvosana, Vuosi, Iskut per minuutti, Kesto, Tiedostonimi, Tiedoston Muokkauspäivämäärä, Tiedoston Luontipäivämäärä** ja **Manuaalinen**. **Manuaalinen** lajitteluvaihtoehto mahdollistaa kappaleiden manuaalisen uudelleenjärjestämisen drag-and-drop-elein.
 - **Hae** — hakee tiettyä kappaletta nykyisessä soittolistassa.
 - **Ruudukko / Lista** — muuttaa ruudun asettelun esitystapaa.
 - **Poista Soittolista** — poistaa soittolistan musiikkikirjastosta. Tämä toiminto ei poista kappaleita tallennustilasta, mutta **sitä ei voi kumota**.
 
 ## Kappaleiden Järjestyksen Muuttaminen Soittolistassa
 
-Muuttaaksesi kappaleiden järjestystä soittolistassa napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valita** siirtyäksesi valintatilaan. Käytä uudelleenjärjestyssäädintä ja drag-and-drop-eleitä kunkin kappaleen lähellä siirtääksesi niitä ylös tai alas. Uudelleenjärjestyssäätimen napauttaminen siirtää kappaleen listan alkuun. Poistuaksesi valintatilasta ja soveltaaksesi muutokset napauta **Valmis**.
+Muuttaaksesi kappaleiden järjestystä soittolistassa napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valitse** siirtyäksesi valintatilaan. Käytä uudelleenjärjestyssäädintä ja drag-and-drop-eleitä kunkin kappaleen lähellä siirtääksesi niitä ylös tai alas. Uudelleenjärjestyssäätimen napauttaminen siirtää kappaleen listan alkuun. Poistuaksesi valintatilasta ja soveltaaksesi muutokset napauta **Valmis**.
 
-Vielä yksinkertaisempaa työnkulkua varten pitkillä soittolistoilla valitse Lisätoiminnot → Järjestä Kappaleet Uudelleen siirtyäksesi omistettuun drag-and-drop-uudelleenjärjestysmoodiin.
+Vielä yksinkertaisempaa työnkulkua varten pitkillä soittolistoilla valitse Lisää toimintoja → Muuta kappaleiden järjestystä siirtyäksesi omistettuun drag-and-drop-uudelleenjärjestysmoodiin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Kappaleiden Uudelleenjärjestäminen Soittolistassa" image="/docs/guide/flacbox/img/playlist-details-rearange-songs.webp" >}}
@@ -123,7 +123,7 @@ Avaa soittolista ja napauta **«...»**-painiketta oikeassa yläkulmassa, sitten
 
 ## Useiden Kappaleiden Poistaminen Soittolistasta
 
-Avaa soittolista, napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valita** siirtyäksesi valintatilaan. Valitse poistettavat kappaleet ja napauta **Poista Soittolistasta** ruudun alareunassa. Vahvista napauttamalla **Valmis**.
+Avaa soittolista, napauta **«...»**-painiketta oikeassa yläkulmassa ja valitse **Valitse** siirtyäksesi valintatilaan. Valitse poistettavat kappaleet ja napauta **Poista soittolistalta** ruudun alareunassa. Vahvista napauttamalla **Valmis**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Valintatila Soittolistan Yksityiskohtaruudulla" image="/docs/guide/flacbox/img/selection-mode-playlist-details-screen.webp" >}}
@@ -135,20 +135,20 @@ Jokaisella soittolistan kappaleella on luettelo toiminnoista, joihin pääsee na
 
 - **Toista Seuraavaksi** — lisää kappaleen toistojono-jonon alkuun.
 - **Toista Myöhemmin** — lisää kappaleen toistojono-jonon loppuun.
-- **Lisää Soittolistaan** — lisää kappaleen toiseen soittolistaan.
+- **Lisää soittolistalle** — lisää kappaleen toiseen soittolistaan.
 - **Lisää Suosikkeihin** — merkitsee kappaleen suosikiksi nopeaa käyttöä varten.
-- **Ladata** — tekee kappaleen saatavaksi offline-tilassa. Se ilmestyy siirtojonoon ja **Paikalliset Tiedostot** -välilehdelle kirjaston **Ladattu Musiikki** -osioon.
-- **Muokata Äänitunnisteita** — avaa sisäänrakennetun tunnisteiden muokkaustyökalun kappaleen metatietojen muuttamiseksi.
+- **Lataa** — tekee kappaleen saatavaksi offline-tilassa. Se ilmestyy siirtojonoon ja **Paikalliset Tiedostot** -välilehdelle kirjaston **Tämän sovelluksen tiedostot** -osioon.
+- **Muokkaa äänitunnisteita** — avaa sisäänrakennetun tunnisteiden muokkaustyökalun kappaleen metatietojen muuttamiseksi.
 - **Avaa Sovelluksessa** — vie kappaleen ja avaa sen toisessa sovelluksessa.
 - **Näytä Kansiossa** — paljastaa kansion, johon äänitiedosto sijaitsee.
 - **Näytä Finderissa** — Macistasi tuoduille tiedostoille paljastaa kansion Macillasi.
-- **Poista Soittolistasta** — poistaa kappaleen soittolistasta.
-- **Poista Pilvipalvelusta** — poistaa kappaleen soittolistasta ja siihen liittyvästä pilvipalvelusta. **Tätä toimintoa ei voi kumota.**
-- **Poista Musiikkikirjastosta** — poistaa kappaleen kirjastosta, jättäen tiedoston tallennustilaan koskemattomaksi.
+- **Poista soittolistalta** — poistaa kappaleen soittolistasta.
+- **Poista pilvitallennuksesta** — poistaa kappaleen soittolistasta ja siihen liittyvästä pilvipalvelusta. **Tätä toimintoa ei voi kumota.**
+- **Poista kirjastosta** — poistaa kappaleen kirjastosta, jättäen tiedoston tallennustilaan koskemattomaksi.
 
 ## Saavutettavuus
 
-Flacbox on täysin saavutettavissa **VoiceOver**-teknologialla, varmistaen, että jokaisella komponentilla on hyvin suunniteltu tunniste ja kuvaus. Kun VoiceOver on aktiivinen, sovellus muuntaa käyttöliittymän **Tekstimoodi**-tilaan, näyttäen vain saavutettavia ja hyödyllisiä elementtejä navigointinopeuden ja mukavuuden parantamiseksi. Voit myös aktivoida Tekstimoodin kohdassa Asetukset → Saavutettavuus → Tekstimoodi.
+Flacbox on täysin saavutettavissa **VoiceOver**-teknologialla, varmistaen, että jokaisella komponentilla on hyvin suunniteltu tunniste ja kuvaus. Kun VoiceOver on aktiivinen, sovellus muuntaa käyttöliittymän **Tekstimuoto**-tilaan, näyttäen vain saavutettavia ja hyödyllisiä elementtejä navigointinopeuden ja mukavuuden parantamiseksi. Voit myös aktivoida tekstimuodon kohdassa Asetukset → Käyttöapu → Tekstimuoto.
 
 ### Kappaleen Sijainnin Säätäminen Soittolistassa VoiceOver-toiminnolla
 

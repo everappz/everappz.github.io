@@ -1,7 +1,7 @@
 ---
 title: "Hoe de interne opslag van Bluesound VAULT te verbinden vanuit Evermusic, Flacbox, Evertag"
 date: 2022-03-10
-description: "Leer hoe u toegang krijgt tot de interne harde schijf van Bluesound VAULT vanuit Evermusic, Flacbox en Evertag met het SMB-protocol om audiobestanden te beheren, bewerken en afspelen."
+description: "Leer hoe je toegang krijgt tot de interne harde schijf van Bluesound VAULT vanuit Evermusic, Flacbox en Evertag met het SMB-protocol om audiobestanden te beheren, bewerken en afspelen."
 keywords: ["bluesound vault", "smb-opslag verbinden", "evermusic smb", "flacbox vault", "evertag smb", "nas-opslag muziek", "vault intern station"]
 tags: ["evermusic", "verbinden", "bluesound vault"]
 readingTime: 1
@@ -10,11 +10,11 @@ readingTime: 1
 {{< ls-author-byline >}}
 
 
-**Samenvatting:** Maak verbinding met de interne opslag van uw Bluesound VAULT via SMB met Evermusic, Flacbox of Evertag. Zoek het IP-adres van de VAULT in de BluOS-app, voer het in als een SMB-verbinding met gasttoegang en begin met het afspelen of beheren van uw muziekbestanden.
+**Samenvatting:** Maak verbinding met de interne opslag van je Bluesound VAULT via SMB met Evermusic, Flacbox of Evertag. Zoek het IP-adres van de VAULT in de BluOS-app, voer het in als een SMB-verbinding met gasttoegang en begin met het afspelen of beheren van je muziekbestanden.
 
-De Bluesound VAULT heeft een interne harde schijf en fungeert als een Network Attached Storage (NAS). Toegang tot de interne harde schijf van de VAULT stelt u in staat bestanden toe te voegen/te verwijderen en metadata-tags te bewerken vanuit onze apps Evermusic, Flacbox, Evertag.
+De Bluesound VAULT heeft een interne harde schijf en fungeert als een Network Attached Storage (NAS). Toegang tot de interne harde schijf van de VAULT stelt je in staat bestanden toe te voegen/te verwijderen en metadata-tags te bewerken vanuit onze apps Evermusic, Flacbox, Evertag.
 
-**Hieronder volgen de stappen om toegang te krijgen tot de interne harde schijf van uw VAULT:**
+**Hieronder volgen de stappen om toegang te krijgen tot de interne harde schijf van je VAULT:**
 
 1. Selecteer in de BluOS-app **Help > Diagnostiek**.
 
@@ -24,7 +24,7 @@ De Bluesound VAULT heeft een interne harde schijf en fungeert als een Network At
 
    ![Everappz-applicaties](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_fba6c71e08a34c2ca755fd4e3b21ee6d~mv2.jpg)
 
-4. Open het scherm "Verbindingen" en selecteer het menu-item "Een cloudservice verbinden".
+4. Open het scherm "Verbindingen" en selecteer het menu-item "Cloudopslag verbinden".
 
    ![Evermusic Verbindingen-scherm](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_3828fec0f2794cfb84e43db5344bfe33~mv2.png)
 
@@ -50,11 +50,11 @@ De Bluesound VAULT heeft een interne harde schijf en fungeert als een Network At
 
    ![Evermusic Geopende SMB-server-scherm](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_7995f7c14e0d457e9a41b0bebe9838ce~mv2.png)
 
-9. U kunt ook bestanden bewerken met de ingebouwde bestandsbeheerder.
+9. Je kunt ook bestanden bewerken met de ingebouwde bestandsbeheerder.
 
    ![Evermusic Bestandsbeheerder-scherm](/docs/howto/how-to-connect-bluesound-vault-s-internal-storage-from-the-evermusic-flacbox-evertag/21260c_d925743af9384755a17b699b304d70af~mv2.png)
 
-Met deze eenvoudige stappen kunt u moeiteloos toegang krijgen tot de interne harde schijf van uw Bluesound VAULT en de controle over uw muziekbibliotheek overnemen met Evermusic, Flacbox of Evertag.
+Met deze eenvoudige stappen kun je moeiteloos toegang krijgen tot de interne harde schijf van je Bluesound VAULT en de controle over je muziekbibliotheek overnemen met Evermusic, Flacbox of Evertag.
 
 ## Veelgestelde vragen
 
@@ -63,7 +63,7 @@ Nee. Bluesound VAULT ondersteunt gasttoegang (anoniem) via SMB. Laat de velden I
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik muziektags op de Bluesound VAULT bewerken?" closed="true" %}}
-Ja. Met Evertag kunt u metadata-tags (titel, artiest, album, enz.) bewerken voor audiobestanden die rechtstreeks op de interne harde schijf van de VAULT zijn opgeslagen.
+Ja. Met Evertag kun je metadata-tags (titel, artiest, album, enz.) bewerken voor audiobestanden die rechtstreeks op de interne harde schijf van de VAULT zijn opgeslagen.
 {{% /ls-details %}}
 
 {{% ls-details title="Welke protocollen ondersteunt de Bluesound VAULT?" closed="true" %}}
@@ -71,5 +71,5 @@ De Bluesound VAULT stelt zijn interne opslag beschikbaar via SMB (Server Message
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik muziek streamen vanaf de VAULT zonder bestanden naar mijn iPhone te kopiëren?" closed="true" %}}
-Ja. Zodra u via SMB bent verbonden, kunt u audiobestanden rechtstreeks vanaf het interne station van de VAULT streamen zonder ze naar uw apparaat te kopiëren.
+Ja. Zodra je via SMB bent verbonden, kun je audiobestanden rechtstreeks vanaf het interne station van de VAULT streamen zonder ze naar je apparaat te kopiëren.
 {{% /ls-details %}}

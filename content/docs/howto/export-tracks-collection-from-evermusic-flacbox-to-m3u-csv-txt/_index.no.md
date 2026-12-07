@@ -17,11 +17,11 @@ tags: ["evermusic", "recents", "favorites", "export", "m3u", "playlist", "csv", 
 
 ## Velg format
 
-For å eksportere nylige, åpne seksjonen «Musikkbibliotek» og velg menyelementet «Nylige».
+For å eksportere nylige, åpne seksjonen «Bibliotek» og velg menyelementet «Nylige».
 
 ![musikkbibliotek](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_d7437e96448342ec9a0b2726b10ba1e6~mv2.png)
 
-På neste skjermbilde trykker du på «Mer»-knappen øverst til høyre og velger «Eksporter sangliste».
+På neste skjermbilde trykker du på «Mer»-knappen øverst til høyre og velger «Eksporter liste».
 
 ![eksporter nylige](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_ce62fff9eaf24f20ab1450a4ff62a091~mv2.png)
 
@@ -85,11 +85,11 @@ For eksempel:
 
 ## M3U-format
 
-Nå vil vi guide deg gjennom eksportering av spillelisten din til M3U-format, som er den faktiske standarden for spillelistefiler. Hovedforutsetningen for vellykket spillelisteeksport er at alle filene i spillelisten må være plassert på samme lagringsplass, enten det er en skytjeneste som Google Drive, lokale filer eller filer på enheten din. For å starte eksportprosessen, åpne en spilleliste og trykk på «Mer»-knappen øverst til høyre, og velg deretter menyelementet «Eksporter sangliste».
+Nå vil vi guide deg gjennom eksportering av spillelisten din til M3U-format, som er den faktiske standarden for spillelistefiler. Hovedforutsetningen for vellykket spillelisteeksport er at alle filene i spillelisten må være plassert på samme lagringsplass, enten det er en skytjeneste som Google Drive, lokale filer eller filer på enheten din. For å starte eksportprosessen, åpne en spilleliste og trykk på «Mer»-knappen øverst til høyre, og velg deretter menyelementet «Eksporter liste».
 
 ![spillelisteskjerm](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_1371229150d54151ba525addf7e59448~mv2.png)
 
-På neste skjermbilde velger du filformatet «M3U», der du vil møte to alternativer for «Type mediefillokasjon»:
+På neste skjermbilde velger du filformatet «M3U», der du vil møte to alternativer for «Filbaneformat for multimediafiler»:
 
 ![velg eksportfilformat-skjerm](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_57113a1744f94428b75c73ad05462f7f~mv2.png)
 
@@ -111,7 +111,7 @@ Den resulterende mediefil-URLen vil se omtrent slik ut:
 https://uc2a69c7b75b6056be42091d92dd.dl.dropboxusercontent.com/cd/0/get/CMVQoDWSpnuUYxuIw0XSjXCzwawE6XnFbao7HggcPFNpHgeiYgVMesITUODm0xY3cbraGWG-ESBiYKmB9alP8W0IyvRqJzQGcjFm8JbnUdxbA3usnJnG0l78HuqUldCw9JnIsBVW3YyyTEDaxnKh9Ee_/file
 ```
 
-Når du har valgt «Type mediefillokasjon», trykker du «Eksporter». Appen vil be deg velge en målmappe for eksport av M3U-filen. Trykk «Ferdig» for å bekrefte valget.
+Når du har valgt «Filbaneformat for multimediafiler», trykker du «Eksporter». Appen vil be deg velge en målmappe for eksport av M3U-filen. Trykk «Ferdig» for å bekrefte valget.
 
 ![velg en mappe](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_b3b006951b754f2f90cb030f7fa50274~mv2.png)
 
@@ -127,7 +127,7 @@ Ved å trykke på dette vises den eksporterte filen i appen.
 
 ![eksportert m3u-fil i fillisten](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/21260c_59aaa264cfcc494e88ca1683796590ba~mv2.png)
 
-Hvis du valgte «Relativ bane» som «Type mediefillokasjon» i forrige trinn, vil utdatafilen være i følgende format:
+Hvis du valgte «Relativ bane» som «Filbaneformat for multimediafiler» i forrige trinn, vil utdatafilen være i følgende format:
 
 ```
 #EXTM3U

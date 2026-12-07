@@ -82,7 +82,7 @@ Premium-funksjonene dine skal da aktiveres på Mac automatisk.
 Det er for øyeblikket **ingen automatisk synkronisering** for spillelister.<br><br>
 
 Du kan bruke ett av følgende alternativer:<br>
-- **Sikkerhetskopier og gjenopprett** fra appinnstillinger [Slik overfører du musikkbiblioteket ditt mellom enheter i Evermusic: Trinn-for-trinn-guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
+- **Sikkerhetskopiering og gjenoppretting** fra appinnstillinger [Slik overfører du musikkbiblioteket ditt mellom enheter i Evermusic: Trinn-for-trinn-guide](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide/)<br>
 - **Eksporter spilleliste til M3U**, importer deretter på en annen enhet:<br>
   - [Eksporter spillelister](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/)<br>
   - [Importer spillelister](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/)<br>
@@ -96,7 +96,7 @@ Ja, personvernet ditt er vår høyeste prioritet.<br><br>
 - All data — musikfiler, innstillinger, skyinnlogginger — forblir på enheten din<br>
 - Innloggingsopplysninger lagres sikkert i **iOS Keychain**<br>
 - Vi samler bare inn anonyme krasj- og bruksrapporter<br>
-- Du kan melde deg av i **Appinnstillinger → Analyse**<br><br>
+- Du kan melde deg av i **Appinnstillinger → Analyse og datainnsamling**<br><br>
 
 Mer info:<br>
 - [Personvernpolicy](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Slik deler du kjøp i app:<br>
 {{% ls-details title="Hvordan øke hastigheten på metadata og skysynkronisering?" closed="true" %}}
 Aktiver bakgrunnsoppgaver for å forbedre synkroniseringshastigheten:<br><br>
 
-- **Innstillinger → Musikkbibliotek → Metadataavlesning → Metadataavlesning i bakgrunnen**<br>
-- **Innstillinger → Musikkbibliotek → Nettmusikksynk → Bakgrunnssynk**<br><br>
+- **Innstillinger → Bibliotek → Skanning av metadata → Bakgrunnsskanning**<br>
+- **Innstillinger → Bibliotek → Skanning av skylagring → Bakgrunnsskanning**<br><br>
 
-Øk også metadataavlesningshastigheten på macOS via **Innstillinger → Musikkbibliotek**.<br>
+Øk også metadataavlesningshastigheten på macOS via **Innstillinger → Bibliotek → Skanning av metadata → Lesehastighet for metadata**.<br>
 Hvis spilleren er aktiv (lyd spilles av), vil iOS ikke suspendere appen, noe som muliggjør kontinuerlig synkronisering.
 {{% /ls-details %}}
 
@@ -176,28 +176,28 @@ Her er de støttede skjemaene:<br><br>
 
 {{% ls-details title="Musikk stopper å spille når appen er i bakgrunnen — hvordan fikse?" closed="true" %}}
 Hvis appen krasjer eller pauser i bakgrunnen:<br>
-- Gå til **Innstillinger > Musikkbibliotek > Nettmusikksynk > Bakgrunnssynk → Deaktiver**<br>
-- **Innstillinger > Musikkbibliotek > Metadataavlesning > Metadataavlesning i bakgrunnen → Deaktiver**<br>
+- Gå til **Innstillinger > Bibliotek > Skanning av skylagring > Bakgrunnsskanning → Deaktiver**<br>
+- **Innstillinger > Bibliotek > Skanning av metadata > Bakgrunnsskanning → Deaktiver**<br>
 - **Innstillinger > Filbehandler > Bakgrunnsoverføringer → Deaktiver**
 {{% /ls-details %}}
 
 {{% ls-details title="Gapless avspilling fungerer ikke — hvordan fikse?" closed="true" %}}
 Gapless avspilling avhenger av iOS-versjon og lyd-motor.<br>
 Prøv å bytte lyd-motor:<br>
-- Gå til **Innstillinger → Lydspleier → Generelt → Lydprosessor**<br>
-- Velg **Core Audio** for bedre gapless-støtte
+- Gå til **Innstillinger → Lydavspiller → Generelt → Avspillingsmotor**<br>
+- Velg **Lydeffekter** — gapless avspilling fungerer bare med denne motoren
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor viser appen bare 100 elementer i en liste?" closed="true" %}}
 Appen bruker sidenummerering for ytelse.<br>
 Slik deaktiverer du det:<br>
-- Gå til **Innstillinger → Personalisering → Innholdslastegrense → Deaktivert**<br>
+- Gå til **Innstillinger → Personalisering → Elementer per side → Alle elementer**<br>
 Nå lastes alle elementer inn på én gang.
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor er det rare tegn i metadata?" closed="true" %}}
 Prøv å aktivere metadatanormalisering:<br>
-- **Innstillinger → Musikkbibliotek → Metadataavlesning → Normaliser metadatakoding**
+- **Innstillinger → Bibliotek → Skanning av metadata → Normaliser koding av metadata**
 {{% /ls-details %}}
 
 {{% ls-details title="Hvorfor kan ikke appen lese mappenavn med spesialtegn?" closed="true" %}}
@@ -206,7 +206,7 @@ Dette er et kjent problem med **SMB2-protokollen**.<br><br>
 Prøv følgende løsninger:<br>
 - Aktiver **SMB1** på serveren din og i appinnstillinger<br>
 - Bruk **systemfilvelgeren**:<br>
-  - Gå til **Lokale filer > Filer på denne enheten > Åpne filer...**<br>
+  - Gå til **Lokale filer > Filer på denne iPhone/iPad/Mac > Åpne filene...**<br>
   - Velg mapper/filer ved hjelp av Apples opprinnelige meny<br><br>
 
 Alternativt kan du koble til ved hjelp av **WebDAV** eller **DLNA** hvis NAS-en støtter dem.
@@ -237,7 +237,7 @@ Du har flere pålitelige alternativer for å flytte musikkbiblioteket ditt fra W
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Trådløst via Wi-Fi Drive**  <br>
-   Aktiver **WiFi Drive**-funksjonen i appen og last opp musikken din via en nettleser på datamaskinen.  
+   Aktiver **Wi-Fi Drive**-funksjonen i appen og last opp musikken din via en nettleser på datamaskinen.  
    Trinn-for-trinn-instruksjoner her:  
    [Slik overfører du musikkfiler fra en datamaskin til iPhone uten iTunes ved hjelp av WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

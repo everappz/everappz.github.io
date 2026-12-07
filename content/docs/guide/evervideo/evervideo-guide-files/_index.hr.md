@@ -28,7 +28,7 @@ Kartica Datoteke podijeljena je na jasne odjeljke koji se prikazuju ovim redosli
 - **Datoteke u ovoj aplikaciji** — što se nalazi u sandboxiranoj mapi Documents Evervideo.
 - **Datoteke na ovom iPhone / iPad / Mac** — videozapisi drugdje na vašem uređaju, prikazani kroz sistemski birač datoteka.
 - **Pohrana u oblaku** — svaki cloud račun, NAS i medijski server koji ste povezali.
-- **Dostupni uređaji** — serveri i diskovi automatski otkriveni putem Bonjour / mDNS na vašoj lokalnoj mreži.
+- **Lokalna mreža** — **Dostupni uređaji** navodi servere i diskove automatski otkrivene putem Bonjour / mDNS na vašoj lokalnoj mreži.
 
 U gornjem desnom kutu zaslona Datoteke nalazi se gumb Prijenosi (ikona strelica u vrtnji). Dodirnite ga za otvaranje Reda prijenosa gdje pratite svako preuzimanje i prijenose na svim vašim izvorima.
 
@@ -46,9 +46,9 @@ Odjeljak Pohrana u oblaku kartice Datoteke je mjesto gdje živi svaki povezani r
 
 - Otvorite karticu **Datoteke**.
 - Pomaknite se do odjeljka **Pohrana u oblaku**.
-- Dodirnite **Povezati na cloud pohranu** iz izbornika.
+- Dodirnite **Povezati pohranu u oblaku** iz izbornika.
 - Odaberite uslugu pohrane u oblaku s popisa.
-- Unesite svoje vjerodajnice na službenoj stranici za autorizaciju koju je pružio cloud pružatelj, zatim dodirnite **Završeno**.
+- Unesite svoje vjerodajnice na službenoj stranici za autorizaciju koju je pružio cloud pružatelj, zatim dodirnite **Gotovo**.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo — Spajanje usluge pohrane u oblaku" image="/docs/guide/evervideo/img/evervideo-connect-cloud-storage.webp" >}}
@@ -70,9 +70,9 @@ Evervideo podržava iznimno širok raspon izvora za vaše videozapise. Sve u nas
 
 **S3-kompatibilna pohrana objekata:** AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i bilo koji drugi S3-API endpoint.
 
-**Biblioteke na uređaju:** biblioteka Photos (svi videozapisi, snimke zaslona, foto albumi) i biblioteka aplikacije Music (Albumi, Žanrovi, Popisi za reproduciju) — obje se prikazuju unutar Medijske biblioteke tako da ne morate ništa kopirati.
+**Biblioteke na uređaju:** biblioteka Photos (svi videozapisi, snimke zaslona, foto albumi) i iTunes biblioteka (Albumi, Žanrovi, Popisi za reproduciju) — obje se prikazuju unutar Biblioteke tako da ne morate ništa kopirati.
 
-**Otkrivanje lokalne mreže:** odjeljak Dostupni uređaji automatski navodi svaku Bonjour / mDNS uslugu na vašoj Wi-Fi mreži — serveri Plex, Jellyfin, Emby, Synology, QNAP, AirPort ruteri s priključenim diskovima, Apple Time Capsule — tako da možete dodirnuti za spajanje bez unošenja IP adrese.
+**Otkrivanje lokalne mreže:** Dostupni uređaji u odjeljku Lokalna mreža automatski navode svaku Bonjour / mDNS uslugu na vašoj Wi-Fi mreži — serveri Plex, Jellyfin, Emby, Synology, QNAP, AirPort ruteri s priključenim diskovima, Apple Time Capsule — tako da možete dodirnuti za spajanje bez unošenja IP adrese.
 
 ## Sigurnost i privatnost
 
@@ -104,11 +104,11 @@ Možete spojiti svoje računalo, osobni NAS ili drugi mrežni uređaj koristeći
 
 ### Spajanje na računalo pomoću SMB
 
-- Dodirnite **Povezati na cloud pohranu → SMB**.
+- Dodirnite **Povezati pohranu u oblaku → SMB**.
 - Unesite IP adresu računala i naziv dijeljene mape koristeći format `smb://ip-adresa-racunala/naziv-dijeljene-mape`.
 - Odaberite verziju protokola: **Auto**, **SMB1** ili **SMB2**.
 - Unesite korisničko ime i lozinku (ako se traži).
-- Dodirnite **Završeno**.
+- Dodirnite **Gotovo**.
 
 Ako je spajanje uspješno, dijeljeni disk pojavljuje se u odjeljku Pohrana u oblaku. Potpuni vodič o spajanju Mac-a ili PC-a pomoću SMB dostupan je [ovdje](/docs/howto/stream-your-music-from-mac-or-pc-to-iphone-using-smb/).
 
@@ -124,37 +124,37 @@ Dijelite medijsku biblioteku koja se nalazi na vašem Windows PC-u ili NAS-u pom
 
 ### Spajanje pomoću FTP, FTPS ili SFTP
 
-Evervideo podržava i klasične protokole za prijenos datoteka. Za spajanje servera putem FTP ili FTPS, dodirnite Povezati na cloud pohranu → FTP, unesite URL hosta u obliku `ftp://naziv-servera` (ili `ftps://naziv-servera` za šifriranu vezu), unesite korisničko ime i lozinku, zatim dodirnite Završeno. Za SFTP (SSH File Transfer Protocol), odaberite SFTP umjesto toga i navedite lozinku ili par SSH ključeva.
+Evervideo podržava i klasične protokole za prijenos datoteka. Za spajanje servera putem FTP ili FTPS, dodirnite Povezati pohranu u oblaku → FTP, unesite URL hosta u obliku `ftp://naziv-servera` (ili `ftps://naziv-servera` za šifriranu vezu), unesite korisničko ime i lozinku, zatim dodirnite Gotovo. Za SFTP (SSH File Transfer Protocol), odaberite SFTP umjesto toga i navedite lozinku ili par SSH ključeva.
 
 ### Spajanje na NFS dijeljeni disk
 
-Evervideo uključuje NFS (Network File System) podršku — korisno za Linux hostove, BSD servere i NAS uređaje koji preferiraju izlaganje video biblioteka putem NFS-a umjesto SMB-a. Odaberite NFS u izborniku Povezati na cloud pohranu, unesite adresu servera i izvezenu putanju i dodirnite Završeno.
+Evervideo uključuje NFS (Network File System) podršku — korisno za Linux hostove, BSD servere i NAS uređaje koji preferiraju izlaganje video biblioteka putem NFS-a umjesto SMB-a. Odaberite NFS u izborniku Povezati pohranu u oblaku, unesite adresu servera i izvezenu putanju i dodirnite Gotovo.
 
 ## Spajanje na Plex Media Server
 
-Evervideo se može izravno spojiti na Plex Media Server i pregledavati vaše biblioteke Movies, TV Shows i Home Videos. Dodirnite Povezati na cloud pohranu → Plex, prijavite se s Plex računom, odaberite server, i biblioteka se pojavljuje uz vaše cloud usluge. Plex serveri na istoj lokalnoj mreži automatski se otkrivaju i u odjeljku Dostupni uređaji.
+Evervideo se može izravno spojiti na Plex Media Server i pregledavati vaše biblioteke Movies, TV Shows i Home Videos. Dodirnite Povezati pohranu u oblaku → Plex, prijavite se s Plex računom, odaberite server, i biblioteka se pojavljuje uz vaše cloud usluge. Plex serveri na istoj lokalnoj mreži automatski se otkrivaju i pod Lokalna mreža → Dostupni uređaji.
 
 ## Spajanje na Jellyfin ili Emby Server
 
-I Jellyfin (open-source) i Emby (komercijalni) medijski serveri rade nativno u Evervideu. Dodirnite Povezati na cloud pohranu → Jellyfin ili Emby, unesite URL servera (obično nešto poput `http://ip-servera:8096`) i vjerodajnice, i vaša biblioteka je spremna za streaming.
+I Jellyfin (open-source) i Emby (komercijalni) medijski serveri rade nativno u Evervideu. Dodirnite Povezati pohranu u oblaku → Jellyfin ili Emby, unesite URL servera (obično nešto poput `http://ip-servera:8096`) i vjerodajnice, i vaša biblioteka je spremna za streaming.
 
 ## Spajanje na Subsonic ili Navidrome Server
 
-Evervideo govori Subsonic API, što znači da radi sa Subsonicm, Navidromeom i svakim drugim Subsonic-kompatibilnim serverom — uključujući Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) i Ampache. Dodirnite Povezati na cloud pohranu → Subsonic, unesite URL servera i vjerodajnice, i biblioteka se pojavljuje u odjeljku Pohrana u oblaku.
+Evervideo govori Subsonic API, što znači da radi sa Subsonicm, Navidromeom i svakim drugim Subsonic-kompatibilnim serverom — uključujući Airsonic, Funkwhale, Gonic, Logitech Media Server (LMS) i Ampache. Dodirnite Povezati pohranu u oblaku → Subsonic, unesite URL servera i vjerodajnice, i biblioteka se pojavljuje u odjeljku Pohrana u oblaku.
 
 ## Spajanje RTSP streama (IP kamere, Live TV, IPTV)
 
-Evervideo ima nativnu RTSP podršku, tako da ga možete usmjeriti na bilo koji RTSP izvor — sigurnosne kamere, kamere na zvoncu, IPTV pružatelje, monitore za bebe, emitiranja — i Evervideo će povući i dekodirati stream uživo. Dodirnite Online veze → Dodaj vezu, zalijepite puni URL (`rtsp://ip-kamere:port/put-streama`), navedite korisničko ime i lozinku ako se traži, i dodirnite Završeno.
+Evervideo ima nativnu RTSP podršku, tako da ga možete usmjeriti na bilo koji RTSP izvor — sigurnosne kamere, kamere na zvoncu, IPTV pružatelje, monitore za bebe, emitiranja — i Evervideo će povući i dekodirati stream uživo. Dodirnite Online veze → Dodaj vezu, zalijepite puni URL (`rtsp://ip-kamere:port/put-streama`), navedite korisničko ime i lozinku ako se traži, i dodirnite Gotovo.
 
 ## Spajanje na S3-kompatibilnu pohranu objekata
 
-Za samostalne hostere i napredne korisnike koji koriste cloud pohranu objekata, Evervideo uključuje S3-kompatibilni konektor. Dodirnite Povezati na cloud pohranu → S3 pohrana, zatim unesite URL endpointa, regiju, pristupni ključ, tajni ključ i naziv bucketa. Ovo radi s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i bilo kojim drugim S3-API endpointom.
+Za samostalne hostere i napredne korisnike koji koriste cloud pohranu objekata, Evervideo uključuje S3-kompatibilni konektor. Dodirnite Povezati pohranu u oblaku → S3 pohrana, zatim unesite URL endpointa, regiju, pristupni ključ, tajni ključ i naziv bucketa. Ovo radi s AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, DigitalOcean Spaces i bilo kojim drugim S3-API endpointom.
 
 ## Dostupni uređaji
 
 Ovaj odjeljak prikazuje svaki uređaj na vašoj lokalnoj mreži na koji se možete spojiti iz Evervideo putem Bonjour / mDNS otkrivanja — serveri Plex, Jellyfin, Emby, Synology, QNAP, AirPort ruteri s priključenim diskovima, Apple Time Capsule, i tako dalje. Za uspostavljanje veze:
 
-- Pomaknite se do odjeljka Dostupni uređaji u kartici Datoteke.
+- Pomaknite se do odjeljka Lokalna mreža u kartici Datoteke i dodirnite Dostupni uređaji.
 - Dodirnite uređaj na koji se želite spojiti.
 - Ako je potrebno, unesite podatke za prijavu za dovršetak veze.
 
@@ -172,7 +172,7 @@ Wi-Fi Drive omogućuje bežični prijenos datoteka s računala na vaš iOS uređ
 
 ### Omogućavanje Wi-Fi Drive
 
-- U kartici Datoteke, pomaknite se do Pohrana u oblaku → Spoji se putem Wi-Fi za otvaranje glavnog zaslona Wi-Fi Drive.
+- U kartici Datoteke, pomaknite se do Računalo → Povezati se putem Wi-Fi-a za otvaranje glavnog zaslona Wi-Fi Drive.
 - (Neobavezno) Postavite korisničko ime i lozinku za ugrađeni web server.
 - Dodirnite Pokreni Wi-Fi Drive.
 
@@ -192,7 +192,7 @@ iTunes File Sharing (sada Finder File Sharing na macOS Catalina i novijima) omog
 
 ## Spajanje USB flash diska ili SD kartice
 
-Umetnite USB disk ili SD karticu u iPhone, iPad ili Mac putem Lightning-to-USB / USB-C adaptera ili čitača kartica. Otvorite Datoteke → Datoteke na ovom iPhone → Otvori mapu, idite do diska i odaberite video datoteku ili mapu. Evervideo reproducira datoteke izravno s diska bez kopiranja u internu pohranu — korisno za vrlo velike 4K biblioteke.
+Umetnite USB disk ili SD karticu u iPhone, iPad ili Mac putem Lightning-to-USB / USB-C adaptera ili čitača kartica. Otvorite Datoteke → Datoteke na ovom iPhone → Otvoriti mape…, idite do diska i odaberite video datoteku ili mapu. Evervideo reproducira datoteke izravno s diska bez kopiranja u internu pohranu — korisno za vrlo velike 4K biblioteke.
 
 ## Pregledavanje mapa u povezanim pohranama
 
@@ -204,7 +204,7 @@ Dodirnite bilo koju povezanu cloud uslugu za otvaranje njezina preglednika datot
 
 ## Brzi pristup
 
-Odjeljak Brzi pristup nalazi se na vrhu kartice Datoteke. Daje vam brzi pristup omiljenim i nedavno otvorenim datotekama i mapama — i iz cloud usluga i iz pohrane na uređaju. Kad god otvorite datoteku ili mapu iz oblaka, dodaje se na popis Nedavno otvoreno. Možete označiti duboko ugniježđene mape kao Omiljene za brzi pristup bez kopanja kroz strukturu direktorija.
+Odjeljak Brzi pristup nalazi se na vrhu kartice Datoteke. Daje vam brzi pristup omiljenim i nedavno otvorenim datotekama i mapama — i iz cloud usluga i iz pohrane na uređaju. Kad god otvorite datoteku ili mapu iz oblaka, dodaje se na popis Nedavno otvoreno. Možete označiti duboko ugniježđene mape kao Favorite za brzi pristup bez kopanja kroz strukturu direktorija.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo online veze i brzi pristup" image="/docs/guide/evervideo/img/evervideo-connections-online-links.webp" >}}
@@ -230,8 +230,8 @@ Mapa Documents je korijen svega unutar Datoteka u ovoj aplikaciji. Možete stvar
 
 Ovaj odjeljak prikazuje videozapise smještene na vašem uređaju, ali u različitim aplikacijama. Možete ih uvesti u Evervideo pomoću sistemskog birača datoteka:
 
-- Dodirnite Otvori datoteke… za odabir određenih datoteka.
-- Dodirnite Otvori mapu… za odabir cijele mape.
+- Dodirnite Otvoriti datoteke… za odabir određenih datoteka.
+- Dodirnite Otvoriti mape… za odabir cijele mape.
 
 Možete koristiti i Spoji mapu za stvaranje veze na mapu na vašem uređaju s pristupom za čitanje / pisanje — savršeno za rad s mapom na iCloud Driveu ili priključenim USB diskom bez kopiranja bilo čega.
 
@@ -246,16 +246,16 @@ Unutar kartice Datoteke vidjet ćete nekoliko posebnih mapa koje Evervideo autom
 - **Preuzimanja** — svaka datoteka preuzeta iz oblaka pojavljuje se ovdje prema zadanim postavkama. Prilagodite u Postavke → Upravitelj datoteka → Spremi preuzete datoteke u.
 - **Predmemorija playera** — predmemorija medijskog playera. Prema zadanim postavkama player preuzima nadolazeće videozapise za glatku reprodukciju. Predmemoriju možete onemogućiti u postavkama aplikacije ili jednostavno obrisati ovu mapu.
 - **iCloud** — datoteke u ovoj mapi sinkroniziraju se na svim vašim uređajima spojenim na isti iCloud račun.
-- **Offline mape** — kada označite mapu, popis za reproduciju, album ili žanr kao dostupan offline, datoteke se preuzimaju u ovu mapu.
+- **Izvanmrežne mape** — kada označite mapu, popis za reproduciju, album ili žanr kao dostupan offline, datoteke se preuzimaju u ovu mapu.
 
 ## Gornja alatna traka
 
 Gornja alatna traka, smještena ispod navigacijske trake, nudi nekoliko radnji koje možete prikazati ili sakriti gestom povlačenja prema dolje:
 
-- **Pretraživanje** — izvršite pretraživanje unutar trenutne mape ili odjeljka.
-- **Nastavi reproduciranje** — ako je omogućeno u postavkama, obnovite red playera i zadnji položaj videa za trenutnu mapu.
-- **Reproduciraj sve** — skenirajte trenutnu mapu i njene podmape i dodajte datoteke u red playera.
-- **Nasumično sve** — kao Reproduciraj sve, ali miješa prije dodavanja.
+- **Pretražiti** — izvršite pretraživanje unutar trenutne mape ili odjeljka.
+- **Nastaviti reprodukciju** — ako je omogućeno u postavkama, obnovite red playera i zadnji položaj videa za trenutnu mapu.
+- **Reproducirati sve** — skenirajte trenutnu mapu i njene podmape i dodajte datoteke u red playera.
+- **Sve nasumično** — kao Reproduciraj sve, ali miješa prije dodavanja.
 
 ## Opcije mape
 
@@ -263,52 +263,51 @@ Kada otvorite mapu, dodirnite gumb **"..."** u gornjem desnom kutu za ove radnje
 
 - **Odabrati** — aktivirajte način odabira datoteka.
 - **Nova mapa** — stvorite novu mapu unutar trenutne mape.
-- **Omogućiti offline način rada** — uključite offline sinkronizaciju za trenutnu mapu. Nove datoteke dodane online automatski se preuzimaju.
+- **Omogućiti izvanmrežni način rada** — uključite offline sinkronizaciju za trenutnu mapu. Nove datoteke dodane online automatski se preuzimaju.
 - **Učitaj datoteke** — učitajte datoteke s uređaja u online mapu.
-- **Pretraživanje** — pretražujte unutar mape.
-- **Sortiraj** — sortirajte datoteke po nazivu, veličini, datumu izmjene ili metapodacima.
+- **Pretražiti** — pretražujte unutar mape.
+- **Sortirati** — sortirajte datoteke po nazivu, veličini, datumu izmjene ili metapodacima.
 - **Prikaz mreže / popisa** — prebacujte između prikaza tablice i prikaza minijatura. Prikaz minijatura prikazuje velike preglede video postera.
 
 ## Način odabira
 
-Dodirnite **"..."** u gornjem desnom kutu i odaberite **Odabrati** za ulazak u način odabira. Potvrdni okviri pojavljuju se pored svake datoteke i mape. Dodirnite za odabir jedne ili više stavki, zatim izvršite skupne radnje: Reproduciraj sljedeće, Reproduciraj kasnije, Dodaj u medijsku biblioteku, Dodaj u popis za reproduciju, Kopiraj, Prenesi, Premjesti, Preimenuj ili Izbriši.
+Dodirnite **"..."** u gornjem desnom kutu i odaberite **Odabrati** za ulazak u način odabira. Potvrdni okviri pojavljuju se pored svake datoteke i mape. Dodirnite za odabir jedne ili više stavki, zatim izvršite skupne radnje: Reproduciraj sljedeće, Reproduciraj kasnije, Dodati u biblioteku, Dodati na popis za reprodukciju, Kopiraj, Prenesi, Premjesti, Preimenuj ili Izbriši.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo — Način odabira u upravitelju datoteka" image="/docs/guide/evervideo/img/evervideo-selection-mode-in-files.webp" >}}
 {{< /cards >}}
 
-Ako radije tretirate povezanu cloud pohranu kao read-only (za sprječavanje slučajnih brisanja), omogućite Postavke → Upravitelj datoteka → Uredi online datoteke → Isključeno za skrivanje svih destruktivnih operacija iz korisničkog sučelja.
+Ako radije tretirate povezanu cloud pohranu kao read-only (za sprječavanje slučajnih brisanja), omogućite Postavke → Upravitelj datoteka → Urediti datoteke na mreži → Isključeno za skrivanje svih destruktivnih operacija iz korisničkog sučelja.
 
 ## Radnje na datotekama
 
 Dodirnite ikonu **"..."** pored naslova datoteke za prikaz izbornika radnji:
 
-- **Reproduciraj sljedeće** — umetnite datoteku na vrh reda playera.
-- **Reproduciraj kasnije** — dodajte datoteku na dno reda playera.
-- **Dodaj u medijsku biblioteku** — uključite datoteku u svoju medijsku biblioteku, organiziranu po Albumu i Žanru.
-- **Dodaj u popis za reproduciju** — dodajte datoteku u postojeći popis za reproduciju ili stvorite novi.
-- **Urediti audio oznake** — otvorite ugrađeni uređivač oznaka za izmjenu metapodataka. Za online datoteke, datoteka se privremeno preuzima, uređuje, a zatim ponovo učitava nakon što potvrdite.
-- **Dodaj u omiljene** — dodajte datoteku na popis omiljenih za brzi pristup.
+- **Reproducirati sljedeće** — umetnite datoteku na vrh reda playera.
+- **Reproducirati kasnije** — dodajte datoteku na dno reda playera.
+- **Dodati u biblioteku** — uključite datoteku u svoju medijsku biblioteku, organiziranu po Albumu i Žanru.
+- **Dodati na popis za reprodukciju** — dodajte datoteku u postojeći popis za reproduciju ili stvorite novi.
+- **Dodati u favorite** — dodajte datoteku na popis omiljenih za brzi pristup.
 - **Preuzeti** — preuzmite datoteku ili mapu na uređaj za offline korištenje.
 - **Preimenovati** — preimenujte datoteku izravno na udaljenoj pohrani.
-- **Premjesti** — premjestite datoteku u drugu mapu unutar cloud pohrane.
-- **Dodaj u arhivu** — spakujte datoteku u jednu ZIP datoteku (Premium značajka).
-- **Otvori u** — izvezite datoteku u drugu kompatibilnu aplikaciju putem sistemskog lista za dijeljenje.
+- **Premjestiti** — premjestite datoteku u drugu mapu unutar cloud pohrane.
+- **Dodati u arhivu** — spakujte datoteku u jednu ZIP datoteku (Premium značajka).
+- **Otvoriti u** — izvezite datoteku u drugu kompatibilnu aplikaciju putem sistemskog lista za dijeljenje.
 - **Izbrisati** — trajno uklonite datoteku. **Ova radnja se ne može poništiti.**
 
 ## Radnje na mapama
 
 Za svaku mapu u vašoj cloud pohrani dostupne su mnoge radnje dodirivanjem ikone **"..."** pored naslova mape.
 
-- **Reproduciraj sve** — zamijenite trenutni red playera svakim videozapisom u mapi.
+- **Reproducirati sve** — zamijenite trenutni red playera svakim videozapisom u mapi.
 - **Reproduciraj sljedeće / Reproduciraj kasnije** — dodajte cijelu mapu u red.
-- **Dodaj u medijsku biblioteku** — uključite sadržaj mape u svoju medijsku biblioteku.
-- **Dodaj u popis za reproduciju** — dodajte cijelu mapu u popis za reproduciju.
-- **Dodaj u omiljene** — dodajte mapu u omiljene.
-- **Omogućiti offline način rada** — osim jednostavnog preuzimanja, ovo kontinuirano prati mapu za nove datoteke i automatski ih preuzima kako se pojavljuju online.
+- **Dodati u biblioteku** — uključite sadržaj mape u svoju medijsku biblioteku.
+- **Dodati na popis za reprodukciju** — dodajte cijelu mapu u popis za reproduciju.
+- **Dodati u favorite** — dodajte mapu u omiljene.
+- **Omogućiti izvanmrežni način rada** — osim jednostavnog preuzimanja, ovo kontinuirano prati mapu za nove datoteke i automatski ih preuzima kako se pojavljuju online.
 - **Preuzeti** — preuzmite sve sadržaje mape na uređaj za offline pristup.
 - **Preimenovati / Premjesti** — preimenujte ili premjestite mapu na udaljenoj pohrani.
-- **Dodaj u arhivu** — spakujte sadržaj mape u ZIP datoteku (Premium značajka).
+- **Dodati u arhivu** — spakujte sadržaj mape u ZIP datoteku (Premium značajka).
 - **Izbrisati** — trajno uklonite mapu i njezin sadržaj. **Ova radnja se ne može poništiti.**
 
 ## Red prijenosa
@@ -319,24 +318,18 @@ U gornjem desnom kutu kartice Datoteke nalazi se gumb **Prijenosi** (ikona strel
   {{< ls-card title="" subtitle="Evervideo red prijenosa datoteka" image="/docs/guide/evervideo/img/evervideo-file-transfers.webp" >}}
 {{< /cards >}}
 
-Možete pauzirati, nastaviti, ponoviti neuspjele prijenose, preurediti stavke za prioritiziranje određenih preuzimanja ili ih pojednačno otkazati. Možete i podesiti brzinu reda prijenosa (maksimalan broj paralelnih zadataka), vrstu mreže (samo Wi-Fi ili Wi-Fi + Mobilna) i pozadinske prijenose u Postavke → Upravitelj datoteka.
+Možete pauzirati, nastaviti, ponoviti neuspjele prijenose, preurediti stavke za prioritiziranje određenih preuzimanja ili ih pojednačno otkazati. Možete i podesiti brzinu reda prijenosa (maksimalan broj paralelnih zadataka), vrstu mreže (samo Wi-Fi ili Wi-Fi i mobilni podaci) i pozadinske prijenose u Postavke → Upravitelj datoteka.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo radnje na redu prijenosa datoteka" image="/docs/guide/evervideo/img/evervideo-file-transfers-actions.webp" >}}
 {{< /cards >}}
 
-## Offline način rada i sinkronizirane offline mape
+## Offline način rada i sinkronizirane izvanmrežne mape
 
-Offline način rada je praktična značajka koja vam omogućuje gledanje omiljenih videozapisa čak i kada niste spojeni na internet. Kada omogućite offline način rada za bilo koju mapu, popis za reproduciju, album ili žanr, sve datoteke u toj kolekciji automatski se preuzimaju na uređaj za offline reprodukciju. Pojavljuju se u odjeljku Offline mape.
+Offline način rada je praktična značajka koja vam omogućuje gledanje omiljenih videozapisa čak i kada niste spojeni na internet. Kada omogućite offline način rada za bilo koju mapu, popis za reproduciju, album ili žanr, sve datoteke u toj kolekciji automatski se preuzimaju na uređaj za offline reprodukciju. Pojavljuju se u odjeljku Izvanmrežne mape.
 
 Kada dodajete nove datoteke na udaljeni server, automatski se preuzimaju — tako vaša offline kolekcija ostaje aktualna bez vašeg angažmana. Za ručnu ponovnu sinkronizaciju, dodirnite tri točkice u gornjem desnom kutu offline mape i odaberite Sinkronizirati.
 
-Možete podesiti vremenski interval sinkronizacije u Postavke → Upravitelj datoteka → Sinkronizirani offline mape → Vremenski interval.
+Možete podesiti vremenski interval sinkronizacije u Postavke → Upravitelj datoteka → Interval sinkronizacije izvanmrežnih mapa.
 
 Detaljne upute dostupne su [ovdje](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
-
-## Personalizacija
-
-U Postavke → Personalizacija možete konfigurirati kako se kartica Datoteke prikazuje:
-
-- **Stil zaslona datoteka** — Obični izbornik (prikazuje popis mapa izravno) ili Grupirani izbornik (grupira sadržaj po kategoriji — Brzi pristup, Posebne mape, Pohrana u oblaku, itd.).

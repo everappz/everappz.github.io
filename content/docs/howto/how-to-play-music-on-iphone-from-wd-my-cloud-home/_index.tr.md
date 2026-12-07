@@ -44,7 +44,7 @@ WD My Cloud Home'unuzu Evermusic'e bağlamak için şu adımları izleyin:
    Son kurulum ekranına ulaşana kadar giriş/öğretici sayfalarını kaydırın.
 
 4. **Bulut Depolamaya Bağlanın**  
-   **Bağlantılar** öğesini açın, **Bulut Depolamaya Bağlan** öğesine dokunun, mevcut bulut depolama hizmetleri listesinden **WD My Cloud Home** öğesine dokunun.
+   **Bağlantılar** öğesini açın, **Bulut Depolama Hizmeti Bağla** öğesine dokunun, mevcut bulut depolama hizmetleri listesinden **WD My Cloud Home** öğesine dokunun.
 
 5. **Kimlik Bilgilerinizi Girin**  
    [home.mycloud.com](https://home.mycloud.com/) adresinde WD My Cloud Home cihazınızı kaydederken oluşturduğunuz kimlik bilgileriyle giriş yapın.
@@ -63,7 +63,7 @@ Dosyalarınız üzerinde tam kontrol, etiketleri düzenleme, çalma hızını de
 
 ## WD MyCloud EX2 Ultra, WD MyCloud Mirror veya Diğer WD MyCloud Depolamadan iPhone'da Müzik Nasıl Çalınır
 
-Uygulamada **Bağlantılar > Bulut Hizmeti Bağla > My Cloud Home** üzerinden bir bağlantı eklediğinizde, resmi olarak WD MyCloud Home cihazlarını desteklemek üzere tasarlanmıştır.
+Uygulamada **Bağlantılar > Bulut Depolama Hizmeti Bağla > My Cloud Home** üzerinden bir bağlantı eklediğinizde, resmi olarak WD MyCloud Home cihazlarını desteklemek üzere tasarlanmıştır.
 
 Ancak, WD MyCloud EX2 Ultra, WD MyCloud Mirror veya başka bir WD MyCloud Depolama bağlayabildiyseniz, kullanmanıza yardımcı olacak bir geçici çözüm burada.
 
@@ -73,7 +73,7 @@ Bunun çalışması için, bağlandıktan sonra uygulamanın dosya yöneticisind
 
 **Adımlar:** 
 
-1. **WD MyCloud Depolamaya Bağlanın:** *Bağlantılar > Bulut Hizmeti Bağla > My Cloud Home* bölümüne gidin.
+1. **WD MyCloud Depolamaya Bağlanın:** *Bağlantılar > Bulut Depolama Hizmeti Bağla > My Cloud Home* bölümüne gidin.
 2. **Klasör Oluşturun:** Bağlı bulut hizmetinde (yalnızca uygulamada görünür).
 3. **Müzik Dosyalarını Yükleyin:** Cihazınızdaki yerel ses dosyalarını bu klasöre yükleyin.
 4. **Yerel Dosyaları Silin:** Yüklendikten sonra, gerekirse cihazınızdaki orijinalleri silin.

@@ -21,7 +21,7 @@ authors:
 新しい**フルスクリーンアルバムカバースタイル**は、クリーンで気が散らない再生画面を提供します。基本的なコントロールのみが表示され、アートワークが中心になります。
 
 > 以下で有効化：  
-> `Settings > Audio Player > Personalization > Audio Player Screen Style`
+> `設定 > オーディオプレーヤー > パーソナライズ > オーディオプレーヤー画面のスタイル`
 
 ## Aliyun Drive（阿里云盘）サポート
 
@@ -43,14 +43,14 @@ Evermusicが**Aliyun Drive**に接続できるようになりました。中国�
 - CoverFlow
 
 > 以下で調整：  
-> `Settings > Audio Player > Personalization > Album Covers Scrolling Style`
+> `設定 > オーディオプレーヤー > パーソナライズ > アルバムカバーのスクロールスタイル`
 
 ## 小画面向けコンパクトリストセル
 
 **コンパクトモード**、縮小されたスペーシング、**小さいアイコン**でリストセルのレイアウトを制御します。小さなデバイスで表示可能なコンテンツを最大化するのに役立ちます。
 
 > 以下でカスタマイズ：  
-> `Settings > Personalization > List Cells Style`
+> `設定 > パーソナライズ > リスト内のアイテムの外観`
 
 ## ドラッグ＆ドロップファイル管理
 
@@ -65,7 +65,7 @@ Evermusicが**Aliyun Drive**に接続できるようになりました。中国�
 - 埋め込みアートワーク付きのクラウド保存ファイル
 
 > クラウドファイルの埋め込みカバーサポートを有効化：  
-> `Settings > Music Library > Album Covers > Load Album Covers for Online Files`
+> `設定 > ライブラリ > アルバムカバー > オンラインファイルのアルバムカバーを読み込む`
 
 ## iTunesライブラリカバーの修正
 
@@ -86,7 +86,7 @@ Evermusic 6.8は3つの分野に焦点を当てています：より広いクラ
 {{% /ls-details %}}
 
 {{% ls-details title="アルバムカバーのスクロールスタイルをカスタマイズできますか？" closed="true" %}}
-はい。Settings > Audio Player > Personalization > Album Covers Scrolling Styleに移動し、6つのオプションから選択してください：MacDoc、Linear、Rotary、Inverted Rotary、Cylinder、CoverFlow。
+はい。設定 > オーディオプレーヤー > パーソナライズ > アルバムカバーのスクロールスタイルに移動し、Mac Dock、Linear、Rotary、Inverted Rotary、Cylinder、Cover Flowなどのスタイルを選択してください。
 {{% /ls-details %}}
 
 {{% ls-details title="ミニマルプレーヤー画面はすべてのデバイスで動作しますか？" closed="true" %}}

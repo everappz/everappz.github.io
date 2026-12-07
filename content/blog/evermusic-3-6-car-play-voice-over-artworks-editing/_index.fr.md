@@ -35,7 +35,7 @@ Evermusic fonctionne désormais avec Apple CarPlay. Accédez à vos playlists et
 Evermusic 3.6 inclut une prise en charge complète de VoiceOver pour les utilisateurs malvoyants :
 
 - Tous les éléments de l'interface disposent de libellés descriptifs et d'indications d'accessibilité
-- Le mode **Interface utilisateur simplifiée** dans **Réglages > Accessibilité** réduit l'encombrement visuel
+- Le **Mode texte** dans **Paramètres > Accessibilité** réduit l'encombrement visuel
 - Navigation fluide dans toute l'application
 
 Cela fait d'Evermusic l'un des rares lecteurs de musique tiers avec une prise en charge approfondie de VoiceOver sur iOS.
@@ -44,7 +44,7 @@ Cela fait d'Evermusic l'un des rares lecteurs de musique tiers avec une prise en
 
 Écoutez l'audio d'Evermusic simultanément avec d'autres applications.
 
-- Activez dans **Settings → Audio Player → General → Audio Output Mode**
+- Activez dans **Paramètres → Lecteur audio → Général → Mode de sortie audio**
 - Utile pour mixer la musique avec l'audio de jeux, la navigation ou des applications DJ
 
 ## Reprise automatique de la lecture
@@ -54,7 +54,7 @@ Evermusic sauvegarde automatiquement votre position d'écoute. Lorsque vous rouv
 - Votre **file d'attente**, **piste en cours** et **position de lecture** sont restaurées
 - Idéal pour les livres audio et les podcasts
 
-Activez dans : **Settings → Audio Player → General → Save Audio Player State**
+Activez dans : **Paramètres → Lecteur audio → Général → Enregistrer la file d’attente de lecture** pour restaurer votre file d'attente et la piste en cours, et **Enregistrer la position de lecture** pour mémoriser la position de lecture dans chaque fichier
 
 ## Édition des pochettes et des tags
 
@@ -91,5 +91,5 @@ Oui. Evermusic inclut un éditeur de tags intégré qui fonctionne avec les fich
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic se souvient-il de l'endroit où j'ai arrêté l'écoute ?" closed="true" %}}
-Oui. Lorsque « Save Audio Player State » est activé, Evermusic restaure votre file d'attente, la piste en cours et la position exacte de lecture lorsque vous rouvrez l'application.
+Oui. Lorsque « Enregistrer la file d’attente de lecture » est activé, Evermusic restaure votre file d'attente et la piste en cours lorsque vous rouvrez l'application. Activez également « Enregistrer la position de lecture » pour reprendre chaque fichier à la position exacte où vous vous êtes arrêté.
 {{% /ls-details %}}

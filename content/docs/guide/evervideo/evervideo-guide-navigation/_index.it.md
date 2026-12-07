@@ -28,11 +28,11 @@ Che tu stia usando un iPhone, un iPad o la modalità finestra compatta su un Mac
 
 - **Recenti** — Evervideo si apre qui per impostazione predefinita. Un elenco di ogni video guardato di recente, con miniatura e avanzamento di riproduzione per file, in modo da poter riprendere qualsiasi video con un tocco.
 - **Preferiti** — ogni video e cartella che hai contrassegnato come preferito, con Altre azioni rapide su ogni elemento.
-- **Libreria Media** — la tua libreria multimediale, raggruppata per Album, Generi, Playlist, Recenti e Preferiti. Puoi anche sfogliare video dalla libreria Foto (Tutti i video, Brevi, Medi, Lunghi, Registrazioni schermo e i tuoi Album fotografici) e dalla libreria Music (Album, Generi, Playlist).
+- **Libreria** — la tua libreria multimediale, raggruppata per Album, Generi, Playlist, Recenti e Preferiti. Puoi anche sfogliare video dalla libreria Foto (Tutti i video, Brevi, Medi, Lunghi, Registrazioni schermo e i tuoi Album fotografici) e dalla libreria Music (Album, Generi, Playlist).
 - **Playlist** — gestisci ogni playlist video in un posto: crea, rinomina, modifica l'artwork della copertina, riordina, attiva la modalità offline, importa file M3U / M3U8 / CUE ed esporta in M3U / CSV / TXT.
 - **File** — il gestore file all-in-one. La scheda File combina ciò che la maggior parte delle app dividerebbe in 'Connessioni' e 'File Locali': archiviazione cloud (Google Drive, Dropbox, OneDrive, iCloud Drive, MEGA, Box, pCloud, Yandex Disk e molti altri), condivisioni NAS tramite SMB / WebDAV / FTP / SFTP / NFS / DLNA, server multimediali self-hosted (Plex, Jellyfin, Emby, Subsonic, Navidrome), stream di telecamere IP RTSP, archiviazione oggetti compatibile S3, la cartella Documenti, i file su questo iPhone / iPad / Mac, la coda di trasferimento e la sezione Dispositivi disponibili. Un'icona Transfer con frecce rotanti nell'angolo in alto a sinistra fornisce accesso immediato ai download e agli upload attivi.
-- **Impostazioni** — modifica le impostazioni dell'applicazione: lettore multimediale (Picture-in-Picture, decoder hardware, equalizzatore video, ridimensionamento video, rotazione), audio (equalizzatore, frequenza di campionamento, canali, buffer IO), sottotitoli (traccia primaria / secondaria, font, file esterno), libreria media, gestore file, widget della Schermata Home, personalizzazione, lingua, codice di accesso e backup e ripristino.
-- **Accesso Rapido** — si trova in cima alle schermate File e Libreria Media per un accesso rapido ai recenti e ai preferiti in ogni contesto.
+- **Impostazioni** — modifica le impostazioni dell'applicazione: lettore multimediale (equalizzatore video, ridimensionamento video, rotazione, modalità di visualizzazione), audio (equalizzatore, frequenza di campionamento, canali, buffer IO), sottotitoli (traccia dei sottotitoli, file dei sottotitoli, dimensione del carattere), libreria media, gestore file, widget della Schermata Home, personalizzazione, lingua, codice di accesso e backup e ripristino.
+- **Accesso Rapido** — si trova in cima alle schermate File e Libreria per un accesso rapido ai recenti e ai preferiti in ogni contesto.
 
 ## Il Lettore Media Compatto
 
@@ -42,15 +42,15 @@ Ciò significa che puoi continuare a guardare un video mentre cerchi nella libre
 
 Su macOS, il lettore compatto può anche essere staccato come una finestra separata di mini-player fluttuante in modo che rimanga sopra ogni altra app che stai usando — perfetto per tutorial, lezioni o tenere un film di lato mentre lavori.
 
-## Picture-in-Picture (PiP)
+## Picture in Picture (PiP)
 
-Su iPhone e iPad, Evervideo supporta pienamente Picture-in-Picture (PiP), quindi quando passi a un'altra app, il video continua a essere riprodotto in una finestra fluttuante mobile. Tocca l'icona PiP sul lettore a schermo intero per accedere manualmente alla modalità PiP; trascina la finestra fluttuante in qualsiasi angolo; avvicina le dita per ridimensionare; tocca una volta per visualizzare i controlli di base riproduzione / pausa / salta; e tocca il piccolo pulsante di espansione per tornare all'Evervideo completo.
+Su iPhone e iPad, Evervideo supporta pienamente Picture in Picture (PiP), quindi quando passi a un'altra app, il video continua a essere riprodotto in una finestra fluttuante mobile. Tocca l'icona PiP sul lettore a schermo intero per accedere manualmente alla modalità PiP; trascina la finestra fluttuante in qualsiasi angolo; avvicina le dita per ridimensionare; tocca una volta per visualizzare i controlli di base riproduzione / pausa / salta; e tocca il piccolo pulsante di espansione per tornare all'Evervideo completo.
 
 PiP funziona con tutti i formati video riprodotti da Evervideo, inclusi i file in streaming cloud e gli stream RTSP, e continua a funzionare mentre il telefono è bloccato.
 
 ## Altre azioni
 
-Praticamente ogni elemento di contenuto sullo schermo ha un pulsante Altre azioni (l'icona a tre punti "⋯"). Toccalo per aprire un menu sensibile al contesto con ogni azione disponibile per quell'elemento — riproduci dopo, riproduci più tardi, aggiungi alla playlist, aggiungi ai preferiti, modifica tag, scarica, condividi, rinomina, sposta e così via. Le liste lunghe scorrono verticalmente così puoi raggiungere le azioni meno comuni senza affollare l'interfaccia principale.
+Praticamente ogni elemento di contenuto sullo schermo ha un pulsante Altre azioni (l'icona a tre punti "⋯"). Toccalo per aprire un menu sensibile al contesto con ogni azione disponibile per quell'elemento — riproduci dopo, riproduci più tardi, aggiungi alla playlist, aggiungi ai preferiti, scarica, condividi, rinomina, sposta e così via. Le liste lunghe scorrono verticalmente così puoi raggiungere le azioni meno comuni senza affollare l'interfaccia principale.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Menu Altre azioni Preferiti di Evervideo" image="/docs/guide/evervideo/img/evervideo-favorites-more-actions.webp" >}}
@@ -60,10 +60,10 @@ Praticamente ogni elemento di contenuto sullo schermo ha un pulsante Altre azion
 
 La barra degli strumenti superiore, situata appena sotto la barra di navigazione, fornisce accesso rapido alle azioni più comuni per schermata. Puoi mostrarla o nasconderla con un semplice gesto di scorrimento verso il basso.
 
-- **Cerca** — avvia una ricerca nella schermata corrente (cartella, playlist, album, genere, libreria o coda).
-- **Continua Riproduzione** — Evervideo può ripristinare lo stato del lettore e l'ultima posizione per la directory, l'album, il genere o la playlist corrente. Questa opzione appare quando **Salva Stato Audio / Lettore Media** è abilitato nelle impostazioni.
-- **Riproduci Tutto** — aggiunge ogni video dalla pagina corrente alla coda del lettore, preservando l'ordine di ordinamento corrente.
-- **Riproduzione Casuale** — aggiunge ogni video dalla pagina corrente alla coda del lettore, in modo casuale. Ottimo per riscoprire un album di clip dimenticato da tempo.
+- **Cercare** — avvia una ricerca nella schermata corrente (cartella, playlist, album, genere, libreria o coda).
+- **Continuare la riproduzione** — Evervideo può ripristinare lo stato del lettore e l'ultima posizione per la directory, l'album, il genere o la playlist corrente. Questa opzione appare quando **Salvare la coda di riproduzione** è abilitato nelle impostazioni.
+- **Riprodurre tutto** — aggiunge ogni video dalla pagina corrente alla coda del lettore, preservando l'ordine di ordinamento corrente.
+- **Riprodurre tutto in ordine casuale** — aggiunge ogni video dalla pagina corrente alla coda del lettore, in modo casuale. Ottimo per riscoprire un album di clip dimenticato da tempo.
 
 ## Menu Contestuale
 
@@ -83,7 +83,7 @@ Evervideo supporta i widget su iPhone, iPad e Mac così puoi vedere il video in 
 
 Per prima cosa, abilita i widget nell'app:
 
-1. Apri **Impostazioni → Widget → Abilita Widget** (gli aggiornamenti dei widget usano una piccola quantità di energia, quindi l'interruttore è disattivato per impostazione predefinita).
+1. Apri **Impostazioni → Widget → Abilitare i widget** (gli aggiornamenti dei widget usano una piccola quantità di energia, quindi l'interruttore è disattivato per impostazione predefinita).
 
 Quindi aggiungi il widget sul tuo dispositivo:
 
@@ -111,7 +111,7 @@ Evervideo è completamente accessibile con **VoiceOver**: ogni componente ha un'
 ### Regolazione della Posizione della Traccia in una Playlist con VoiceOver
 
 1. Apri una playlist e tocca il pulsante **Altro**.
-2. Seleziona **Riordina Brani**. La lista passa in modalità di modifica.
+2. Seleziona **Modificare l'ordine dei file**. La lista passa in modalità di modifica.
 3. Tocca l'icona dell'indicatore di riordino vicino al titolo della traccia per dargli il focus.
 4. **Tocca due volte** l'indicatore di riordino. Al secondo tocco, non rilasciare il dito — tienilo premuto finché non senti un suono che indica che la cella è pronta per essere spostata.
 5. Ora puoi spostare la cella nella sua nuova posizione.

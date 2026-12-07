@@ -18,7 +18,7 @@ Ovaj sveobuhvatni vodič provest će vas kroz proces arhiviranja (ZIP) popisa pj
 
 ### 1. Arhiviranje popisa pjesama
 
-**1. Otvorite odjeljak Popisi pjesama:** Pokrenite aplikaciju i navigirajte do odjeljka popisa pjesama.
+**1. Otvorite odjeljak Popisi za reprodukciju:** Pokrenite aplikaciju i navigirajte do odjeljka popisa pjesama.
 
 **2. Odaberite popis pjesama:** Odaberite popis pjesama koji želite arhivirati.
 
@@ -48,7 +48,7 @@ Ovaj sveobuhvatni vodič provest će vas kroz proces arhiviranja (ZIP) popisa pj
 - Nakon završetka arhiviranja, pojavit će se **Informativno upozorenje**.  
   Možete:
   - Odbaciti upozorenje.
-  - Odabrati **Prikaži datoteku** za lociranje arhive u aplikaciji.
+  - Odabrati **Prikazati datoteku** za lociranje arhive u aplikaciji.
 
 ![Slika](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2e21ca73f2034a388a0bb7896721c1c6~mv2.png)
 
@@ -78,8 +78,8 @@ Dodirom na generiranu M3U datoteku možete pregledati sve pjesme popisa zajedno 
 1. Premjestite ili prenesite arhivu na novi uređaj.
 2. Otvorite aplikaciju na novom uređaju i locirajte arhivu u lokalnom direktoriju.
 3. Dodirnite arhivu za raspakiranje sadržaja.
-4. Navigirajte do odjeljka **Popisi pjesama**:
-   - Dodirnite **Više radnji** i odaberite **Uvezi popis pjesama iz datoteke**.
+4. Navigirajte do odjeljka **Popisi za reprodukciju**:
+   - Dodirnite **Više radnji** i odaberite **Uvesti popis za reprodukciju**.
 
 ![Slika](/docs/howto/how-to-archive-zip-playlists-albums-artists-and-genres-in-evermusic-flacbox-and-transfer-to/21260c_2f25598602f94a76b06d10e78ec48f94~mv2.png)
 

@@ -41,7 +41,7 @@ Våra musikappar erbjuder två primära metoder för att göra musik tillgängli
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_7296a80d22884cecb27092637c683999~mv2.png)
 
-   - Du hittar alla nedladdade filer i mappen Dokument - Ladda ner eller din anpassade nedladdningsmapp om den är konfigurerad i appinställningarna.
+   - Du hittar alla nedladdade filer i mappen Dokument - Nedladdningar eller din anpassade nedladdningsmapp om den är konfigurerad i appinställningarna.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_38c1e7c5d6f44efa955f72c60c62b8b2~mv2.png)
 
@@ -66,7 +66,7 @@ Våra musikappar erbjuder två primära metoder för att göra musik tillgängli
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_820bbb34b486464e87c90147f7d480ae~mv2.png)
 
-   - Appen skannar alla spår i spellistan och laddar ner dem till mappen Lokala filer - Offline mappar - Spellistor - [Spellistans namn].
+   - Appen skannar alla spår i spellistan och laddar ner dem till mappen Lokala filer - Offline-mappar - Spellistor - [Spellistans namn].
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_3ab4d66930db49bb8dce0c0031d3bcf2~mv2.png)
 
@@ -92,23 +92,23 @@ Våra musikappar erbjuder två primära metoder för att göra musik tillgängli
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_a8249546a7d34fadabbda0b4252beb56~mv2.png)
 
 3. **Integration med musikbibliotek:**
-   - Alla nedladdade filer läggs till i musikbiblioteket. Hantera musikbiblioteksinställningarna genom att trycka på menyn med fler åtgärder i det övre högra hörnet av avsnittet Musikbibliotek och välja **Inställningar**.
+   - Alla nedladdade filer läggs till i musikbiblioteket. Hantera musikbiblioteksinställningarna genom att trycka på menyn med fler åtgärder i det övre högra hörnet av avsnittet Bibliotek och välja **Inställningar**.
 
    ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_8b0071adba8a4219bebb8b19967e584e~mv2.png)
 
 ## Använda ljudspelarens cache
 
-Det sista alternativet för att ladda ner molnfiler är att använda ljudspelarens cache. Så här fungerar det: aktivera ljudspelarens cache i appinställningarna (Ljudspelare > Ljudspelarens cache).
+Det sista alternativet för att ladda ner molnfiler är att använda ljudspelarens cache. Så här fungerar det: aktivera ljudspelarens cache i appinställningarna (Ljudspelare > Uppspelningscache).
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_0094e312fa294552b61571faea729b2d~mv2.png)
 
-- Ställ in cachestorleken så att gamla filer automatiskt tas bort och nya filer laddas ner till mappen Lokala filer > Ljudspelare. När du börjar spela musik från molnet laddar appen automatiskt ner nästa spår i kön i förväg, vilket säkerställer smidiga övergångar mellan spår.
+- Ställ in cachestorleken så att gamla filer automatiskt tas bort och nya filer laddas ner till mappen Lokala filer > Uppspelningscache. När du börjar spela musik från molnet laddar appen automatiskt ner nästa spår i kön i förväg, vilket säkerställer smidiga övergångar mellan spår.
 
 ![Image](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/21260c_eae8d1b29c64474db88078e38182b617~mv2.png)
 
 1. **Aktivera ljudspelarens cache:**
-   - Gå till Inställningar - Ljudspelare - Ljudspelarens cache för att aktivera cachen.
-   - Ställ in cachestorleken så att gamla filer automatiskt tas bort och nya filer laddas ner till mappen Lokala filer - Ljudspelare.
+   - Gå till Inställningar - Ljudspelare - Uppspelningscache för att aktivera cachen.
+   - Ställ in cachestorleken så att gamla filer automatiskt tas bort och nya filer laddas ner till mappen Lokala filer - Uppspelningscache.
    - När du spelar musik från molnet laddar appen ner nästa spår i förväg för att säkerställa smidiga övergångar.
 
 2. **Kontrollera cacheplats:**

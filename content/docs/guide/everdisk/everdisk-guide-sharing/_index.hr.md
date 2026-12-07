@@ -1,7 +1,7 @@
 ---
 title: "Dijeljenje"
 date: 2026-08-20
-description: "Naučite kako funkcionira dijeljenje u Everdisku: dodirnite Start da biste iPhone ili iPad pretvorili u bežični disk, odaberite što dijelite (datoteke, mape, fotografije i glazbu), pokrenite pet poslužitelja (DLNA, HTTP, WebDAV, SMB, FTP), šifrirajte SMB vezu pomoću SMB3 (AES), pročitajte adrese za povezivanje, provjerite tko je povezan i zadržite dijeljenje aktivnim putem Wi-Fi mreže ili USB kabela."
+description: "Naučite kako funkcionira dijeljenje u Everdisku: dodirnite Pokreni da biste iPhone ili iPad pretvorili u bežični disk, odaberite što dijelite (datoteke, mape, fotografije i glazbu), pokrenite pet poslužitelja (DLNA, HTTP, WebDAV, SMB, FTP), šifrirajte SMB vezu pomoću SMB3 (AES), pročitajte adrese za povezivanje, provjerite tko je povezan i zadržite dijeljenje aktivnim putem Wi-Fi mreže ili USB kabela."
 keywords: ["Everdisk dijeljenje", "bežični disk iPhone", "pokretanje dijeljenja", "dijeljenje datoteka iPhone", "dijeljenje fotografija preko mreže", "DLNA HTTP WebDAV FTP", "što dijeliti", "kako se povezati", "zadržati aplikaciju otvorenom", "dijeljenje preko Wi-Fi ili USB kabela"]
 tags: ["everdisk", "vodič", "dijeljenje"]
 readingTime: 9
@@ -14,12 +14,12 @@ Kartica **Dijeljenje** srce je Everdiska. Na njoj svoj iPhone ili iPad pretvarat
 
 U sredini zaslona Dijeljenje nalazi se veliki okrugli gumb.
 
-- Dodirnite **Start** da biste sve omogućene poslužitelje istovremeno prebacili u rad. Gumb prikazuje **Pokretanje...**, a zatim **Stop** kad dijeljenje postane aktivno.
-- Dodirnite **Stop** da biste sve ponovno isključili. Povezani uređaji se odspajaju.
+- Dodirnite **Pokreni** da biste sve omogućene poslužitelje istovremeno prebacili u rad. Gumb prikazuje **Pokretanje…**, a zatim **Zaustavi** kad dijeljenje postane aktivno.
+- Dodirnite **Zaustavi** da biste sve ponovno isključili. Povezani uređaji se odspajaju.
 
 Dok je dijeljenje aktivno, odabrane datoteke, fotografije i glazba dostupne su svakom uređaju na istoj mreži koji se poveže jednim od pet načina navedenih u nastavku.
 
-> Dijeljenje radi samo dok je aplikacija otvorena. Pogledajte **Zadržite aplikaciju otvorenom** pri kraju ove stranice da biste saznali zašto je tako i kako održati velike prijenose u tijeku.
+> Dijeljenje radi samo dok je aplikacija otvorena. Pogledajte **Ostavite aplikaciju otvorenu** pri kraju ove stranice da biste saznali zašto je tako i kako održati velike prijenose u tijeku.
 
 ## Odaberite što dijelite
 
@@ -46,7 +46,7 @@ Ako pokušate započeti bez ijedne odabrane stavke, Everdisk prikazuje napomenu 
 
 ## Pet poslužitelja
 
-Everdisk dijeli isti sadržaj na pet načina istovremeno. Svaki je osmišljen za drugu vrstu uređaja i svaki se može uključiti ili isključiti u **Postavke → Dijeljenje → Povezivanja**. Prema zadanim postavkama svih je pet uključeno.
+Everdisk dijeli isti sadržaj na pet načina istovremeno. Svaki je osmišljen za drugu vrstu uređaja i svaki se može uključiti ili isključiti u **Postavke → Dijeljenje → Veze**. Prema zadanim postavkama svih je pet uključeno.
 
 - **TV i medijski centar (DLNA)** - za pametne televizore i medijske uređaje. Oni sami otkrivaju vaš uređaj i prikazuju vaše fotografije, videozapise i glazbu, s pregledom u obliku sličica.
 - **Preglednik (HTTP)** - za bilo koji telefon, tablet ili računalo. Druga osoba otvori poveznicu u web pregledniku kako bi pregledala i preuzela vaše datoteke. Ništa se ne instalira.
@@ -58,7 +58,7 @@ Upute za povezivanje korak po korak za svaku vrstu potražite u [Povežite svoje
 
 ## Kako se povezati i adrese za povezivanje
 
-Nakon što dodirnete Start, odjeljak **Kako se povezati** prikazuje karticu za svaki aktivni poslužitelj s točnom **adresom** koju upisujete na drugom uređaju. Svaku adresu lako je kopirati - dodirnite je za kopiranje, upotrijebite gumb **Podijeli** za slanje ili dodirnite gumb **info (ⓘ)** za detaljne upute za svaki protokol.
+Nakon što dodirnete Pokreni, odjeljak **Kako se povezati** prikazuje karticu za svaki aktivni poslužitelj s točnom **adresom** koju upisujete na drugom uređaju. Svaku adresu lako je kopirati - dodirnite je za kopiranje, upotrijebite gumb **Podijeli** za slanje ili dodirnite gumb **info (ⓘ)** za detaljne upute za svaki protokol.
 
 - DLNA kartica prikazuje adresu opisa uređaja koja završava na `/device-desc.xml` za uređaje koji je traže.
 - Kad je vaš uređaj priključen na Mac kabelom, pojavljuje se dodatna adresa s oznakom **Kabelska veza** koja koristi `.local` naziv vašeg uređaja.
@@ -67,7 +67,7 @@ Adresu možete otvoriti i kao **QR kod** kako bi kamera drugog uređaja mogla iz
 
 ## Tko je povezan
 
-Odjeljak **Tko je povezan** u stvarnom vremenu navodi uređaje koji su trenutno povezani s vama. Dodirnite gumb za više radnji pokraj bilo kojeg uređaja da biste ga **blokirali** ako ga ne prepoznajete. Blokiranim uređajima upravlja se u [Pristup i privatnost](/docs/guide/everdisk/everdisk-guide-access).
+Odjeljak **Tko je povezan** u stvarnom vremenu navodi uređaje koji su trenutno povezani s vama. Dodirnite gumb za više radnji pokraj bilo kojeg uređaja i odaberite **Blokiraj ovaj uređaj** ako ga ne prepoznajete. Blokiranim uređajima upravlja se u [Pristup i privatnost](/docs/guide/everdisk/everdisk-guide-access).
 
 ## Naziv i avatar vašeg uređaja
 
@@ -80,9 +80,9 @@ Dijeljenje može raditi u dvije situacije:
 - **Preko Wi-Fi mreže** - vaš uređaj i drugi uređaji nalaze se na istoj Wi-Fi mreži.
 - **Preko USB kabela** - vaš je uređaj kabelom priključen na **Mac**, čak i kad Wi-Fi uopće nema. To je brže od Wi-Fi mreže i nastavlja raditi u avionu, u hotelu ili na zaključanoj mreži.
 
-Ako nema ni Wi-Fi mreže ni kabela, gumb **Start** je onemogućen i pojavljuje se napomena **Nema Wi-Fi veze**. Ako veza prekine tijekom dijeljenja, Everdisk automatski zaustavlja dijeljenje i obavještava vas. Dodirnite gumb info na bilo kojoj od tih napomena za potpuno objašnjenje.
+Ako nema ni Wi-Fi mreže ni kabela, gumb **Pokreni** je onemogućen i pojavljuje se napomena **Nema Wi-Fi veze**. Ako veza prekine tijekom dijeljenja, Everdisk automatski zaustavlja dijeljenje i obavještava vas. Dodirnite gumb info na bilo kojoj od tih napomena za potpuno objašnjenje.
 
-## Zadržite aplikaciju otvorenom
+## Ostavite aplikaciju otvorenu
 
 Budući da vaš iPhone ili iPad djeluje kao poslužitelj, **dijeljenje radi samo dok je Everdisk otvoren na zaslonu**. Ako zatvorite aplikaciju ili dulje vrijeme zaključate uređaj, sustav može pauzirati aplikaciju i dijeljenje se zaustavlja.
 
@@ -92,7 +92,7 @@ Za velike prijenose:
 - Priključite uređaj na napajanje.
 - U aplikaciji iOS Postavke postavite **Automatsko zaključavanje** na **Nikad** dok traje prijenos.
 
-Možete uključiti **Obavijesti prije odspajanja** (u Postavke → Dijeljenje) kako bi vas Everdisk podsjetio da ponovno otvorite aplikaciju prije nego što je sustav obustavi. Dodirnite gumb info na natpisu **Zadržite aplikaciju otvorenom** za više detalja.
+Možete uključiti **Obavijesti prije prekida veze** (u Postavke → Dijeljenje) kako bi vas Everdisk podsjetio da ponovno otvorite aplikaciju prije nego što je sustav obustavi. Dodirnite gumb info na natpisu **Ostavite aplikaciju otvorenu** za više detalja.
 
 ## Sljedeći koraci
 

@@ -65,12 +65,12 @@ Følg disse trinnene for å aktivere sømløs tilgang mellom datamaskinen og iOS
 
 *Hvis datamaskinen din vises i seksjonen "Tilgjengelige enheter":*
 
-Hvis datamaskinen din er synlig i seksjonen "Tilgjengelige enheter" og du valgte "Alle: Kun les" i forrige trinn, trykk ganske enkelt på datamaskinen din, og den vil koble til automatisk.
+Hvis datamaskinen din er synlig etter at du har trykket på "Tilgjengelige enheter" i seksjonen "Lokalt nettverk", og du valgte "Alle: Kun les" i forrige trinn, trykk ganske enkelt på datamaskinen din, og den vil koble til automatisk.
 
 *Hvis datamaskinen din ikke vises automatisk:*
 
-1. Trykk "Koble til en skytjeneste".
-2. Velg "SMB" på skjermen "Koble til en skytjeneste".
+1. Trykk "Koble til skylagring".
+2. Velg "SMB" på skjermen "Koble til skylagring".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Hvis datamaskinen din er synlig i seksjonen "Tilgjengelige enheter" og du valgte
   width="400"
 >}}
 
-6. Når du har koblet til datamaskinen via SMB-protokollen, vil den vises i seksjonen "Skytjenester" på skjermen "Tilkoblinger".
+6. Når du har koblet til datamaskinen via SMB-protokollen, vil den vises i seksjonen "Skylagring" på skjermen "Tilkoblinger".
 7. Åpne den tilkoblede tjenesten og naviger til ønsket mappe.
 
   {{< figure
@@ -127,7 +127,7 @@ Noen ganger kan du oppleve problemer med mapper som inneholder spesialtegn når 
 2. **Bruk systemets filåpningsmeny:**  
    • Naviger til "Lokale filer".  
    • Rull ned til seksjonen "Filer på denne enheten".  
-   • Trykk "Åpne filer..." eller "Åpne mapper...".  
+   • Trykk "Åpne filene..." eller "Åpne mappene...".  
    • Finn serveren din og velg filene eller mappene du trenger.  
    • Trykk "Åpne" for å bekrefte valget ditt.
 

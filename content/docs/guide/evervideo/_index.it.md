@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: "Scopri come usare Evervideo — il lettore video cloud all-in-one per iPhone, iPad e Mac. Streaming e download di video da iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA e S3 — oltre a Plex, Jellyfin, Emby, Subsonic e Navidrome. Picture-in-Picture, sottotitoli primari e secondari, equalizzatori audio e video, stream di telecamere IP RTSP, Chromecast, AirPlay 2, decodifica hardware H.264 / HEVC, integrazione con la libreria Foto e Apple Music, e un lettore compatto sempre visibile sullo schermo."
+description: "Scopri come usare Evervideo — il lettore video cloud all-in-one per iPhone, iPad e Mac. Streaming e download di video da iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA e S3 — oltre a Plex, Jellyfin, Emby, Subsonic e Navidrome. Picture in Picture, sottotitoli incorporati ed esterni, equalizzatori audio e video, stream di telecamere IP RTSP, Chromecast, AirPlay 2, decodifica hardware H.264 / HEVC, integrazione con la libreria Foto e Apple Music, e un lettore compatto sempre visibile sullo schermo."
 keywords: [
   "guida Evervideo", "come usare Evervideo", "lettore video cloud iPhone", "lettore video Mac",
   "lettore MKV iOS", "lettore video FFmpeg", "lettore video HEVC iPhone",
   "video Picture-in-Picture iPhone", "lettore video PiP iPad",
   "lettore RTSP iPhone", "visualizzatore telecamera IP", "lettore video DLNA",
   "client Plex iPhone", "client Jellyfin iOS", "client Emby iPad",
-  "lettore sottotitoli iOS", "sottotitoli SRT VTT ASS", "sottotitoli secondari iPhone",
+  "lettore sottotitoli iOS", "sottotitoli SRT VTT ASS",
   "equalizzatore video iOS", "equalizzatore audio lettore video", "DAC esterno video",
   "streaming video da Google Drive", "streaming video da Dropbox",
   "streaming video da OneDrive", "streaming video da iCloud Drive",
@@ -27,7 +27,7 @@ tags: ["evervideo", "guida", "lettore video", "PiP", "sottotitoli", "RTSP", "clo
 
 Evervideo è un lettore multimediale cloud completo per iPhone, iPad e Mac che trasforma qualsiasi account di archiviazione cloud, NAS o server multimediale nella tua libreria multimediale personale, senza dover ricaricare nulla e mantenendo il pieno controllo sui tuoi file.
 
-Costruito su un motore di riproduzione personalizzato basato su FFmpeg con decodifica H.264 e HEVC con accelerazione hardware, Evervideo riproduce praticamente qualsiasi contenitore e codec moderno — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS e la lunga lista di formati FFmpeg — alla massima qualità, con buffering intelligente per uno streaming fluido via Wi-Fi o rete cellulare. Picture-in-Picture mantiene il video sopra ogni altra app, il lettore compatto sempre visibile ti permette di continuare a guardare mentre sfoglie la libreria, e Chromecast e AirPlay 2 inviano la riproduzione al tuo TV, HomePod o altoparlanti con un solo tocco.
+Costruito su un motore di riproduzione personalizzato basato su FFmpeg con decodifica H.264 e HEVC con accelerazione hardware, Evervideo riproduce praticamente qualsiasi contenitore e codec moderno — MP4, MKV, AVI, MOV, FLV, WMV, WebM, TS, M2TS e la lunga lista di formati FFmpeg — alla massima qualità, con buffering intelligente per uno streaming fluido via Wi-Fi o rete cellulare. Picture in Picture mantiene il video sopra ogni altra app, il lettore compatto sempre visibile ti permette di continuare a guardare mentre sfoglie la libreria, e Chromecast e AirPlay 2 inviano la riproduzione al tuo TV, HomePod o altoparlanti con un solo tocco.
 
 Evervideo si connette a un elenco di sorgenti particolarmente ampio, tutto da un'unica app:
 
@@ -49,7 +49,7 @@ Puoi scegliere la traccia video (rip Blu-ray multi-stream), la traccia audio (tr
 - **Selezione della traccia dei sottotitoli** perfetta per l'apprendimento delle lingue.
 - **File di sottotitoli esterni** (`.srt`, `.vtt`, `.ass`, `.ssa`) caricati da qualsiasi posto sul dispositivo o dal cloud.
 - **libass** per il rendering ASS / SSA completamente stilizzato.
-- **Selezione del font per traccia e globale** per i sottotitoli.
+- Selezione della **Dimensione del carattere dei sottotitoli**.
 - **Selezione della traccia audio** — scegli il doppiaggio, il commento o la traccia del regista.
 - **Selezione della traccia video** per file multi-angolo o multi-versione.
 
@@ -57,9 +57,9 @@ Puoi scegliere la traccia video (rip Blu-ray multi-stream), la traccia audio (tr
 
 Due equalizzatori affiancati: un equalizzatore audio per regolare bassi e alti (con importazione / esportazione di preset personalizzati), e un equalizzatore video per regolare luminosità, contrasto, saturazione e tonalità (anch'esso con importazione / esportazione). Entrambi i motori espongono anche controlli audiofili: frequenza di campionamento dell'output audio, numero di canali, durata del buffer IO e modalità mista — per gli utenti con DAC esterni e ricevitori home theater.
 
-### Cast, AirPlay e Picture-in-Picture
+### Cast, AirPlay e Picture in Picture
 
-- **Picture-in-Picture (PiP):** continua a guardare mentre usi altre app.
+- **Picture in Picture (PiP):** continua a guardare mentre usi altre app.
 - **AirPlay 2:** invia il video ad Apple TV, HomePod o qualsiasi altoparlante / TV AirPlay 2.
 - **Google Chromecast:** trasmetti direttamente a un Chromecast o a un TV abilitato Cast.
 - **Lettore compatto:** un mini lettore persistente in cima a ogni schermata per sfogliare la libreria senza perdere il video.
@@ -70,7 +70,7 @@ Evervideo utilizza SDK ufficiali e accessi basati su OAuth da ogni provider clou
 
 ### Iniziare con Evervideo
 
-Questa guida ti accompagna attraverso ogni parte di Evervideo su iPhone, iPad e Mac — dal collegamento dei servizi cloud, alla navigazione nella libreria, al download e trasferimento di file, alla gestione delle playlist, fino alla messa a punto del lettore multimediale, degli equalizzatori, dei sottotitoli e di Picture-in-Picture. Usa le schede qui sotto per passare direttamente alla sezione di cui hai bisogno.<br><br>
+Questa guida ti accompagna attraverso ogni parte di Evervideo su iPhone, iPad e Mac — dal collegamento dei servizi cloud, alla navigazione nella libreria, al download e trasferimento di file, alla gestione delle playlist, fino alla messa a punto del lettore multimediale, degli equalizzatori, dei sottotitoli e di Picture in Picture. Usa le schede qui sotto per passare direttamente alla sezione di cui hai bisogno.<br><br>
 
 {{< cards cols="2">}}
 
@@ -82,7 +82,7 @@ Questa guida ti accompagna attraverso ogni parte di Evervideo su iPhone, iPad e 
 
 {{< ls-card icon="music-note" link="/docs/guide/evervideo/evervideo-guide-playlists" title="Playlist" subtitle="Crea playlist da cloud, locale, Foto o libreria Music, importa M3U / M3U8 / CUE." >}}
 
-{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Lettore Media" subtitle="Picture-in-Picture, tracce audio e video, sottotitoli, equalizzatori audio e video, AirPlay, Chromecast." >}}
+{{< ls-card icon="play" link="/docs/guide/evervideo/evervideo-guide-player" title="Lettore Media" subtitle="Picture in Picture, tracce audio e video, sottotitoli, equalizzatori audio e video, AirPlay, Chromecast." >}}
 
 {{< ls-card icon="adjustments" link="/docs/guide/evervideo/evervideo-guide-settings" title="Impostazioni" subtitle="Motore audio, decoder video, sottotitoli, libreria, gestore file, widget, personalizzazione, lingua, backup." >}}
 

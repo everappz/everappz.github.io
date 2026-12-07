@@ -10,7 +10,7 @@ readingTime: 3
 {{< ls-author-byline >}}
 
 
-**Resumé:** Evermusic og Flacbox understøtter import af M3U-, M3U8- og CUE-afspilningslistefiler fra skylagring, lokale app-filer eller din enhed. Gå til Afspilningslister > Mere > Importer afspilningsliste, vælg en kilde, vælg din fil, og appen bygger din afspilningsliste automatisk.
+**Resumé:** Evermusic og Flacbox understøtter import af M3U-, M3U8- og CUE-afspilningslistefiler fra skylagring, lokale app-filer eller din enhed. Gå til Playlister > Mere > Importér playliste, vælg en kilde, vælg din fil, og appen bygger din afspilningsliste automatisk.
 
 M3U, som står for MP3 URL eller Moving Picture Experts Group Audio Layer 3 Uniform Resource Locator, er et computerfilformat, der bruges til multimedieafspilningslister. En af dets primære anvendelser er at oprette afspilningslistefiler med én post, der peger på streams på internettet. Disse filer giver nem adgang til streamingindhold og bruges ofte til downloads, e-mail og lytning til internetradio.
 
@@ -20,7 +20,7 @@ Derudover kan M3U-filer indeholde kommentarer med præfikset "#". I udvidet M3U 
 
 I vores apps Evermusic og Flacbox har vi implementeret M3U-filimportfunktionalitet, hvilket eliminerer behovet for manuel oprettelse af afspilningslister. Denne guide vil lede dig gennem import af dine afspilningslister fra skylagring, lokale filer eller filer på din enhed direkte ind i appen.
 
-Først navigerer du til sektionen 'Afspilningslister'. Dernæst trykker du på knappen 'Mere' i øverste højre hjørne. Fra menuen der vises, vælger du muligheden 'Importer afspilningsliste'.
+Først navigerer du til sektionen 'Playlister'. Dernæst trykker du på knappen 'Mere' i øverste højre hjørne. Fra menuen der vises, vælger du muligheden 'Importér playliste'.
 
 ![importer afspilningsliste-handling](/docs/howto/how-to-import-m3u-playlist-to-evermusic-and-flacbox/21260c_fd95e0ec2f6a49bfb98fc33005b2f70a~mv2.png)
 
@@ -80,7 +80,7 @@ Hvis du dog vil importere en afspilningsliste, der er placeret på din enhed ved
 
 På grund af sikkerhedspolitikker kan applikationen kun få adgang til den fil, du vælger ved hjælp af systemets filvælger. Afspilningslistefilen kan dog indeholde links til andre mediefiler på din enhed. For at importere en afspilningsliste fra din enhed skal du vælge en mappe, der indeholder både afspilningslistefilen og alle mediefiler, der er linket til den. I dette tilfælde vil appen scanne den valgte mappe, finde afspilningslistefilen, opbygge numlisten og importere den til musikbiblioteket.
 
-Derudover kan du importere flere afspilningslister på én gang ved at trykke på knappen "Flere handlinger" og vælge "Importer afspilningslister fra en mappe". Appen vil derefter scanne mappens indhold, finde understøttede afspilningslistefiler og importere dem til biblioteket.
+Derudover kan du importere flere afspilningslister på én gang ved at trykke på knappen "Flere handlinger", vælge "Importér playliste" og vælge flere afspilningslistefiler. Appen vil derefter importere alle de valgte afspilningslister til biblioteket.
 
 ## Ofte stillede spørgsmål
 
@@ -97,7 +97,7 @@ Afspilningslistefilen skal indeholde korrekte stier til dine mediefiler, og diss
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jeg importere flere afspilningslister på én gang?" closed="true" %}}
-Ja. Brug knappen Flere handlinger og vælg "Importer afspilningslister fra en mappe". Appen scanner mappen for alle understøttede afspilningslistefiler og importerer dem i ét trin.
+Ja. Brug knappen Flere handlinger, vælg "Importér playliste" og vælg flere afspilningslistefiler. Appen importerer dem alle i ét trin.
 {{% /ls-details %}}
 
 {{% ls-details title="Skal jeg oprette afspilningslister manuelt?" closed="true" %}}

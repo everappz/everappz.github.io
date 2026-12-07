@@ -12,7 +12,7 @@ aliases:
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic for iPhone and Mac displays embedded lyrics, comment tags, and external .lrc files for any audio track. Open the player, tap More Actions, then select Comments to view lyrics in three modes: Comments, Embedded Lyrics, and LRC File.
+**TL;DR:** Evermusic for iPhone and Mac displays embedded lyrics, comment tags, and external .lrc files for any audio track. Open the player, tap More Actions, then select Lyrics to view lyrics in three modes: Comments, Embedded Lyrics, and LRC File.
 
 Discover how to easily view embedded lyrics for your music on your iPhone or Mac using the **Evermusic** app. Whether it's text, lyrics, comments, or LRC files, this guide will show you step-by-step how to access and enjoy your song lyrics seamlessly.
 
@@ -27,10 +27,10 @@ Discover how to easily view embedded lyrics for your music on your iPhone or Mac
 3. Tap the **More Actions** button in the top right corner.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Select the **Comments** menu item.  
+4. Select the **Lyrics** menu item.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. On the **Track Comments** screen, swipe to switch between three display modes:
+5. On the **Lyrics** screen, swipe to switch between three display modes:
    - **Comments**
    - **Embedded Lyrics**
    - **LRC File**
@@ -50,17 +50,17 @@ Discover how to easily view embedded lyrics for your music on your iPhone or Mac
 
 ## Enable Quick Comments Access from Audio Player
 
-You can switch between **Artwork**, **Queue**, and **Comments** views using the view toggle on the audio player screen.
+You can switch between **Artwork**, **Queue**, and **Lyrics** views using the view toggle on the audio player screen.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Go to **Settings > Audio Player > Personalization**
-2. Scroll to **Buttons on the Main Screen**
-3. Enable the **Comments** menu item
+2. Scroll to **Actions on the Main Screen**
+3. Enable the **Lyrics** menu item
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Return to the main player and tap the **audio queue button** several times to cycle views and reach the **Comments** screen.
+Return to the main player and tap the **audio queue button** several times to cycle views and reach the **Lyrics** screen.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -71,7 +71,7 @@ Viewing embedded lyrics, comments, or synced `.lrc` files in **Evermusic** is ef
 ## FAQ
 
 {{% ls-details title="How do I view embedded lyrics on my iPhone?" closed="true" %}}
-Open Evermusic, play a song, tap More Actions in the full-screen player, and select Comments. Swipe to the Embedded Lyrics tab to see lyrics stored in the audio file's tags.
+Open Evermusic, play a song, tap More Actions in the full-screen player, and select Lyrics. Swipe to the Embedded Lyrics tab to see lyrics stored in the audio file's tags.
 {{% /ls-details %}}
 
 {{% ls-details title="What is an LRC file and how does it work?" closed="true" %}}

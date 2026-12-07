@@ -46,7 +46,7 @@ Megkerülő megoldásként a **WebDAV** protokollt használhatja, amelyet a pClo
 - **Felhasználónév:** pCloud e-mail cím  
 - **Jelszó:** pCloud fiók jelszava  
 
-Nyissa meg az alkalmazást → Kapcsolatok → Csatlakozás felhőtárhelyhez → Válassza a **WebDAV** lehetőséget → Adja meg hitelesítő adatait és a szerver URL-jét.
+Nyissa meg az alkalmazást → Kapcsolatok → Felhőtárhely csatlakoztatása → Válassza a **WebDAV** lehetőséget → Adja meg hitelesítő adatait és a szerver URL-jét.
 
 Ez a módszer lehetővé teszi, hogy csatlakozzon a pCloud tárhelyéhez és hozzáférjen fájljaihoz gond nélkül régebbi eszközökön is.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Igen, az Ön adatvédelme a legfontosabb számunkra.<br><br>
 - Minden adat — zenefájlok, beállítások, felhő bejelentkezések — az eszközén marad<br>
 - A bejelentkezési adatok biztonságosan tárolódnak az **iOS Keychain**-ben<br>
 - Csak névtelen összeomlási és használati jelentéseket gyűjtünk<br>
-- Letilthatja ezt az **Alkalmazás beállításai → Analitika** menüpontban<br><br>
+- Letilthatja ezt az **Alkalmazás beállításai → Elemzés és adatgyűjtés** menüpontban<br><br>
 
 További információ:<br>
 - [Adatvédelmi irányelvek](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Az alkalmazáson belüli vásárlások megosztásához:<br>
 {{% ls-details title="Hogyan gyorsíthatom fel a metaadat- és felhőszinkronizálást?" closed="true" %}}
 A szinkronizálás sebességének javításához engedélyezze a háttérfeladatokat:<br><br>
 
-- **Beállítások → Zenei könyvtár → Metaadat olvasás → Metaadat olvasás háttérben**<br>
-- **Beállítások → Zenei könyvtár → Online zene szinkronizálása → Háttér szinkronizálás**<br><br>
+- **Beállítások → Könyvtár → Metaadatok vizsgálata → Háttérvizsgálat**<br>
+- **Beállítások → Könyvtár → Felhőtárhely vizsgálata → Háttérvizsgálat**<br><br>
 
-Ezenkívül macOS-en növelje a metaadat olvasási sebességet a **Beállítások → Zenei könyvtár** menüpontban.<br>
+Ezenkívül macOS-en növelje a metaadat olvasási sebességet a **Beállítások → Könyvtár → Metaadatok vizsgálata → Metaadatok olvasási sebessége** menüpontban.<br>
 Ha a lejátszó aktív (hang lejátszódik), az iOS nem felfüggeszti az alkalmazást, lehetővé téve a folyamatos szinkronizálást.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Az előfizetését az Apple hivatalos utasításai alapján mondhatja le:<br>
 
 {{% ls-details title="Hogyan csatlakozhatom és streamelhetem a hangot a WD MyCloud EX2 Ultra-ból?" closed="true" %}}
 
-Amikor az alkalmazásban kapcsolatot ad hozzá a **Kapcsolatok > Csatlakozás felhőtárhelyhez > My Cloud Home** menüponton keresztül, ez hivatalosan a **WD MyCloud Home** eszközök támogatására lett tervezve.<br>
+Amikor az alkalmazásban kapcsolatot ad hozzá a **Kapcsolatok > Felhőtárhely csatlakoztatása > My Cloud Home** menüponton keresztül, ez hivatalosan a **WD MyCloud Home** eszközök támogatására lett tervezve.<br>
 A WD MyCloud EX2 Ultra korlátozott hozzáférést alkalmaz az alkalmazások számára.<br><br>
 
 Ha azonban sikeresen csatlakozott egy **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror** vagy más **WD MyCloud** tárolómodellhez, akkor is használhatja a következő megkerülő megoldással:<br><br>
 
-1. Nyissa meg a **Kapcsolatok → Csatlakozás felhőtárhelyhez → My Cloud Home** menüpontot<br>
+1. Nyissa meg a **Kapcsolatok → Felhőtárhely csatlakoztatása → My Cloud Home** menüpontot<br>
 2. Hozzon létre egy mappát a beépített fájlkezelővel<br>
 3. Töltsön fel zenefájlokat ebbe a mappába<br>
 4. Ezek egy "homokozóban" tárolódnak, amelyhez csak az alkalmazás fér hozzá<br>
@@ -176,28 +176,28 @@ Az alábbi sémák támogatottak:<br><br>
 
 {{% ls-details title="A zene leáll, amikor az alkalmazás a háttérben van — hogyan javítható?" closed="true" %}}
 Ha az alkalmazás összeomlik vagy szünetel a háttérben:<br>
-- Lépjen a **Beállítások > Zenei könyvtár > Online zene szinkronizálása > Háttér szinkronizálás → Letiltás** menüpontba<br>
-- **Beállítások > Zenei könyvtár > Metaadat olvasás > Metaadat olvasás háttérben → Letiltás**<br>
+- Lépjen a **Beállítások > Könyvtár > Felhőtárhely vizsgálata > Háttérvizsgálat → Letiltás** menüpontba<br>
+- **Beállítások > Könyvtár > Metaadatok vizsgálata > Háttérvizsgálat → Letiltás**<br>
 - **Beállítások > Fájlkezelő > Háttér átvitelek → Letiltás**
 {{% /ls-details %}}
 
 {{% ls-details title="A zökkenőmentes lejátszás nem működik — hogyan javítható?" closed="true" %}}
 A zökkenőmentes lejátszás az iOS verziótól és a hangmotortól függ.<br>
 Próbálja meg átváltani a hangmotort:<br>
-- Lépjen a **Beállítások → Audiolejátszó → Általános → Audioprocesszor** menüpontba<br>
-- Válassza a **Core Audio** lehetőséget a jobb zökkenőmentes támogatáshoz
+- Lépjen a **Beállítások → Hanglejátszó → Általános → Lejátszómotor** menüpontba<br>
+- Válassza a **Hangeffektek** lehetőséget — a szünetmentes lejátszás csak ezzel a motorral működik
 {{% /ls-details %}}
 
 {{% ls-details title="Miért csak 100 elemet mutat az alkalmazás egy listában?" closed="true" %}}
 Az alkalmazás lapozást alkalmaz a teljesítmény érdekében.<br>
 A letiltáshoz:<br>
-- Lépjen a **Beállítások → Személyre szabás → Tartalombetöltési korlát → Inaktív** menüpontba<br>
+- Lépjen a **Beállítások → Személyre szabás → Elemek száma oldalanként → Összes elem** menüpontba<br>
 Most minden elem egyszerre töltődik be.
 {{% /ls-details %}}
 
 {{% ls-details title="Miért vannak furcsa karakterek a metaadatokban?" closed="true" %}}
 Próbálja engedélyezni a metaadat normalizálást:<br>
-- **Beállítások → Zenei könyvtár → Metaadat olvasás → Metaadat kódolás normalizálása**
+- **Beállítások → Könyvtár → Metaadatok vizsgálata → A metaadatok kódolásának normalizálása**
 {{% /ls-details %}}
 
 {{% ls-details title="Miért nem tudja az alkalmazás olvasni a különleges karaktereket tartalmazó mappaneveket?" closed="true" %}}
@@ -206,7 +206,7 @@ Ez egy ismert probléma az **SMB2 protokollal**.<br><br>
 Próbálja az alábbi megoldásokat:<br>
 - Engedélyezze az **SMB1**-et a szerveren és az alkalmazás beállításaiban<br>
 - Használja a **rendszer fájlválasztót**:<br>
-  - Lépjen a **Helyi fájlok > Fájlok ezen az eszközön > Fájlok megnyitása...** menüpontba<br>
+  - Lépjen a **Helyi fájlok > Fájlok ezen: iPhone/iPad/Mac > Fájlok megnyitása...** menüpontba<br>
   - Válasszon mappákat/fájlokat az Apple natív menüjét használva<br><br>
 
 Alternatívaként csatlakozzon **WebDAV** vagy **DLNA** segítségével, ha a NAS támogatja ezeket.
@@ -219,7 +219,7 @@ Lépjen a [https://www.icloud.com](https://www.icloud.com) oldalra böngészőj�
 – **Hogyan kezelhetem az iCloud tárhelyet?**  <br>
 Két lehetősége van:  <br>
 1. Használja a [https://www.icloud.com](https://www.icloud.com) oldalt böngészőjében a fájlok rendezéséhez, feltöltéséhez vagy törléséhez.<br>  
-2. Az alkalmazásban, miután csatlakozott az iCloudhoz a **Kapcsolatok → Csatlakozás felhőtárhelyhez → iCloud Drive** menüponton keresztül, használja a beépített fájlkezelőt fájlok feltöltéséhez, letöltéséhez, mappák átnevezéséhez vagy fájlok törléséhez közvetlenül az iCloud tárhelyén — az eszközre való mentés nélkül.<br>
+2. Az alkalmazásban, miután csatlakozott az iCloudhoz a **Kapcsolatok → Felhőtárhely csatlakoztatása → iCloud Drive** menüponton keresztül, használja a beépített fájlkezelőt fájlok feltöltéséhez, letöltéséhez, mappák átnevezéséhez vagy fájlok törléséhez közvetlenül az iCloud tárhelyén — az eszközre való mentés nélkül.<br>
 
 ⚠️ Legyen óvatos a fájlok törlésénél. Az alkalmazás véglegesen törli azokat (nem kerülnek a kukába és nem állíthatók vissza).<br>
 
@@ -237,7 +237,7 @@ Számos megbízható lehetőség áll rendelkezésére a zenei könyvtár átvit
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Vezeték nélkül Wi-Fi Drive segítségével**  <br>
-   Engedélyezze a **WiFi Drive** funkciót az alkalmazásban, és töltse fel zenéjét böngészőn keresztül a számítógépéről.  
+   Engedélyezze a **Wi-Fi Drive** funkciót az alkalmazásban, és töltse fel zenéjét böngészőn keresztül a számítógépéről.  
    Lépésről lépésre útmutató itt:  
    [Hogyan vigyünk át zenefájlokat számítógépről iPhone-ra iTunes nélkül WiFi-Drive segítségével](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 

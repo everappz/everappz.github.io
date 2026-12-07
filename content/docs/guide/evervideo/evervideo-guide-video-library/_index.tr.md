@@ -16,7 +16,7 @@ readingTime: 8
 ---
 
 
-**Medya Kitaplığı**, Evervideo'nun kalbidir. Erişebildiğiniz her video ve müzik dosyasını — bağlı bulut hizmetleri, NAS paylaşımları, indirilen dosyalar, **Photos kitaplığı** ve **Müzik kitaplığı** — tek, aranabilir bir merkezde bir araya getirir. Albüm, Tür, Çalma Listesi, Son Oynatılanlar, Favoriler, Tüm Videolar ve Oynatılmamış Videolar'a göre göz atabilirsiniz ve Evervideo, herhangi bir başlığa tam olarak kaldığınız yerden devam edebilmeniz için **izleme ilerlemesini** otomatik olarak takip eder.
+**Kütüphane**, Evervideo'nun kalbidir. Erişebildiğiniz her video ve müzik dosyasını — bağlı bulut hizmetleri, NAS paylaşımları, indirilen dosyalar, **Fotoğraflar kütüphanesi** ve **Müzik kitaplığı** — tek, aranabilir bir merkezde bir araya getirir. Albüm, Tür, Çalma Listesi, Son Oynatılanlar, Favoriler, Tüm Videolar ve Oynatılmamış Videolar'a göre göz atabilirsiniz ve Evervideo, herhangi bir başlığa tam olarak kaldığınız yerden devam edebilmeniz için **izleme ilerlemesini** otomatik olarak takip eder.
 
 Kitaplığa medya eklemenin iki yolu vardır: **manuel ekleme** (tam olarak nelerin ekleneceğini kendiniz seçersiniz) veya **otomatik senkronizasyon** (Evervideo belirlenmiş bulut klasörlerini tarar ve görünen yeni dosyaları otomatik olarak ekler).
 
@@ -26,13 +26,13 @@ Kitaplığa medya eklemenin iki yolu vardır: **manuel ekleme** (tam olarak nele
 
 ## Manuel Ekleme
 
-Video ve müzik eklemek için sol üst köşedeki **Medya Ekle** simgesine dokunun ve bağlı bir bulut depolama hizmetinden, NAS paylaşımından, medya sunucusundan veya cihazınızdaki dosyalardan klasörler veya dosyalar seçin. Kitaplığa dosya eklediğinizde, yalnızca onlara **bağlantılar** oluşturulur — gerçek içerik, değerli disk alanından tasarruf etmek için orijinal konumunda kalır. Medyayı çevrimdışı kullanılabilir hale getirmek için seçenekler menüsünden **İndir** eylemini kullanın veya klasörler, albümler, türler veya çalma listeleri için **Çevrimdışı Modu** etkinleştirin.
+Video ve müzik eklemek için sol üst köşedeki **Multimedya Dosyaları Ekle** simgesine dokunun ve bağlı bir bulut depolama hizmetinden, NAS paylaşımından, medya sunucusundan veya cihazınızdaki dosyalardan klasörler veya dosyalar seçin. Kitaplığa dosya eklediğinizde, yalnızca onlara **bağlantılar** oluşturulur — gerçek içerik, değerli disk alanından tasarruf etmek için orijinal konumunda kalır. Medyayı çevrimdışı kullanılabilir hale getirmek için seçenekler menüsünden **İndir** eylemini kullanın veya klasörler, albümler, türler veya çalma listeleri için **Çevrimdışı Modu** etkinleştirin.
 
 Mac'te dosyaları kitaplık penceresine sürükleyip bırakabilirsiniz.
 
 ## Oynatmaya Devam Et
 
-Ayarlar → Oynatıcı → Genel'de **Oynatıcı Durumunu Kaydet** etkinleştirilmişse oynatıcı durumunu son kaydedilen konumdan geri yükleyin. Etkinleştirildiğinde, her klasör, albüm, tür ve çalma listesi ekranının üstünde bir **Oynatmaya Devam Et** düğmesi görünür — tam olarak son bıraktığınız videoya ve konuma doğrudan dönmek için dokunun.
+Ayarlar → Multimedya Oynatıcı → Genel'de **Oynatma Kuyruğunu Kaydet** etkinleştirilmişse oynatma kuyruğunu son kaydedilen konumdan geri yükleyin. Etkinleştirildiğinde, her klasör, albüm, tür ve çalma listesi ekranının üstünde bir **Oynatmaya Devam Et** düğmesi görünür — tam olarak son bıraktığınız videoya ve konuma doğrudan dönmek için dokunun.
 
 Evervideo ayrıca dosya başına oynatma ilerlemesini takip eder, böylece Oynatmaya Devam Et'i kullanmadığınızda bile bir listedeki her video, ne kadar izlediğinizi gösteren küçük bir ilerleme çubuğu görüntüler. Bu, uzun TV programlarını, ders serilerini ve öğretici koleksiyonları yönetmeyi özellikle kolay kılar.
 
@@ -40,7 +40,7 @@ Evervideo ayrıca dosya başına oynatma ilerlemesini takip eder, böylece Oynat
 
 Kitaplığınızdaki tüm videolar düşünceli bir şekilde kaynak türüne göre gruplandırılmıştır. Sağ üst köşedeki **Daha Fazla Eylem** düğmesini kullanarak ve **Filtrele**'yi seçerek videoları konuma göre filtreleyebilirsiniz.
 
-### Çevrimiçi Videolar
+### Çevrimiçi Dosyalar
 
 Bu bölüm, bağlı bulut depolama hizmetlerinizden, NAS paylaşımlarınızdan ve medya sunucularınızdan (Plex / Jellyfin / Emby / Subsonic / Navidrome) videoları gösterir. Buradaki videolar talep üzerine yayınlanır; içeren klasör için çevrimdışı modunu açıkça indirip etkinleştirene kadar hiçbir şey yerel depolama kullanmaz.
 
@@ -52,22 +52,22 @@ Burada yerel dosyalarınızdan alınan çevrimdışı oynatma için kullanılabi
 
 Bu kategori, **Dosyaları Aç…** sistem iletişim kutusu aracılığıyla eklenen, uygulamaya cihazınızdan içe aktarılan videoları içerir. Orijinal dosyalar orijinal konumlarında kalır; Evervideo sadece onlara bir bağlantı tutar.
 
-### Photos Kitaplığı
+### Fotoğraflar Kütüphanesi
 
 Evervideo, iOS Photos kitaplığınızda depolanan her videoyu göz atabilir ve oynatabilir — tüm kamera kayıtları, ekran kayıtları, indirilen klipler ve AirDrop ile gönderilen video dosyaları. Kitaplık uygun gruplara ayrılmıştır:
 
 - **Tüm Videolar** — Photos'taki her video, uzunluğundan bağımsız olarak.
 - **Kısa Videolar** — 60 saniyenin altındaki klipler (memler ve hızlı yakalamalar için harika).
-- **Orta Videolar** — 1 dakika ile 5 dakika arasında.
+- **Orta Uzunlukta Videolar** — 1 dakika ile 5 dakika arasında.
 - **Uzun Videolar** — 5 dakika ve daha uzun.
 - **Ekran Kayıtları** — yalnızca iOS Ekran Kayıtları.
 - **Albümler** — Fotoğraf Albümlerinize göre gruplandırılmış videolar (iCloud ile paylaşılan ve Akıllı Albümler dahil).
 
-Bu, Photos'tan altyazılar, Resim içinde Resim, ekolayzer veya Chromecast ile Evervideo'da izlemek için hiçbir şeyi kopyalamanız gerekmediği anlamına gelir.
+Bu, Photos'tan altyazılar, Resim İçinde Resim, ekolayzer veya Chromecast ile Evervideo'da izlemek için hiçbir şeyi kopyalamanız gerekmediği anlamına gelir.
 
-### iOS Müzik Kitaplığı
+### iTunes Kütüphanesi
 
-Evervideo ayrıca Müzik uygulaması kitaplığındaki videoları da okur (iTunes'tan satın aldığınız, kendi DVD'lerinizden rip ettiğiniz veya uygulanabilir durumlarda Apple Music'in çevrimdışı indirmeleri aracılığıyla eklediğiniz her şey). Kopyalama veya dönüştürme yapmadan Albümler, Türler ve Çalma Listeleri'ne göre göz atabilirsiniz.
+Evervideo ayrıca Müzik uygulaması kitaplığındaki videoları da okur (iTunes'tan satın aldığınız, kendi DVD'lerinizden rip ettiğiniz veya uygulanabilir durumlarda Apple Music'in çevrimdışı indirmeleri aracılığıyla eklediğiniz her şey). Kopyalama veya dönüştürme yapmadan Tüm Sesler, Tüm Videolar, Kısa / Orta Uzunlukta / Uzun Videolar, Filmler, TV Şovları, Video Podcastlar, Müzik Videoları, Eğitici Videolar, Ev Videoları, Albümler, Türler ve Çalma Listeleri'ne göre göz atabilirsiniz.
 
 ## Kategoriler
 
@@ -82,14 +82,14 @@ Bu kategoriler videolarınızı meta verilere göre düzenlemenize yardımcı ol
 - **Albümler** — ALBUM_NAME etiketine göre gruplandırılmış videolar (diziler ve box set'ler için kullanışlı).
 - **Türler** — GENRE etiketine göre gruplandırılmış videolar.
 - **Çalma Listeleri** — oluşturduğunuz sırayla kendi çalma listeleriniz.
-- **Son Oynatılanlar** — yakın zamanda oynatttığınız videolar.
+- **Son Kullanılanlar** — yakın zamanda oynatttığınız videolar.
 - **Favoriler** — favori olarak işaretlediğiniz videolar.
 
-Tüm başlıklarınızı göremiyorsanız, uygulamanın her dosyayı taradığından emin olun. Tarama ilerlemesini Ayarlar → Medya Kitaplığı → Meta Veri Okuma → İşlenen Dosya Sayısı'nda kontrol edebilirsiniz.
+Tüm başlıklarınızı göremiyorsanız, uygulamanın her dosyayı taradığından emin olun. Tarama ilerlemesini Ayarlar → Kütüphane → Meta Veri Taraması → Kütüphanede işlenen dosyalar'da kontrol edebilirsiniz.
 
 ## Son Oynatılanlar
 
-Bu bölüm, son oynatma konumlarıyla birlikte yakın zamanda oynatılan tüm videoları görüntüler, böylece tek dokunuşla herhangi birini devam ettirebilirsiniz. Listenin tuttuğu girdi sayısını Ayarlar → Medya Kitaplığı → Son Oynatılanlar → Liste Boyutunu Değiştir'den değiştirebilir ve izleme geçmişinizi yedeklemek için listeyi M3U / CSV / TXT olarak dışa aktarabilirsiniz.
+Bu bölüm, son oynatma konumlarıyla birlikte yakın zamanda oynatılan tüm videoları görüntüler, böylece tek dokunuşla herhangi birini devam ettirebilirsiniz. Listenin tuttuğu girdi sayısını Ayarlar → Kütüphane → Son Kullanılanlar → Listede Bulunan Öğe Sayısı'ndan değiştirebilir ve izleme geçmişinizi yedeklemek için listeyi M3U / CSV / TXT olarak dışa aktarabilirsiniz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Son Oynatılanlar — Son İzlenen Videolar" image="/docs/guide/evervideo/img/evervideo-recents.webp" >}}
@@ -125,29 +125,28 @@ Kitaplığınızdaki her video, video başlığının yanındaki üç nokta dü�
 
 ### Bireysel Videolar için
 
-- **Sıradakini Oynat** — videoyu oynatıcı kuyruğunun başına ekler.
+- **Sıradaki olarak oynat** — videoyu oynatıcı kuyruğunun başına ekler.
 - **Sonra Oynat** — videoyu oynatıcı kuyruğunun sonuna ekler.
 - **Çalma Listesine Ekle** — videoyu bir çalma listesine ekler.
 - **Favorilere Ekle** — videoyu favori olarak işaretler.
 - **İndir** — videoyu çevrimdışı oynatma için yerel dosyalara kaydeder.
-- **Etiketleri Düzenle** — eksik meta verileri düzeltmek için yerleşik etiket düzenleyicisini açar.
 - **Klasörde Göster** — video dosyasının depolandığı klasörü ortaya çıkarır.
 - **Finder'da Göster** — Mac'inizden içe aktarılan dosyalar için macOS Finder'da klasörü ortaya çıkarır.
-- **Farklı Aç** — video dosyasını başka bir uygulamaya aktarır.
-- **Bulut Hizmetinden Sil** — dosyayı hem medya kitaplığından hem de bulut depolama alanından kaldırır. **Bu işlem geri döndürülemez.**
-- **Medya Kitaplığından Sil** — videoyu kitaplığınızdan siler, ancak dosya depolama alanında kalır. Otomatik senkronizasyon etkinse ve dosya uzak depolama alanında mevcutsa, bir senkronizasyondan sonra yeniden görünecektir.
+- **Şurada aç** — video dosyasını başka bir uygulamaya aktarır.
+- **Bulut Depolamadan Sil** — dosyayı hem medya kitaplığından hem de bulut depolama alanından kaldırır. **Bu işlem geri döndürülemez.**
+- **Kütüphaneden Sil** — videoyu kitaplığınızdan siler, ancak dosya depolama alanında kalır. Otomatik senkronizasyon etkinse ve dosya uzak depolama alanında mevcutsa, bir senkronizasyondan sonra yeniden görünecektir.
 
 ### Koleksiyonlar (Albümler, Türler, Çalma Listeleri) için
 
 - **Tümünü Oynat** — oynatıcı kuyruğunu seçilen koleksiyondan videolarla değiştirir.
-- **Sıradakini Oynat** — videoları oynatıcı kuyruğunun başına ekler.
+- **Sıradaki olarak oynat** — videoları oynatıcı kuyruğunun başına ekler.
 - **Sonra Oynat** — onları kuyruğun sonuna ekler.
 - **Çalma Listesine Ekle** — yeni bir tane oluşturma seçeneğiyle onları bir çalma listesine ekler.
 - **Çevrimdışı Modu Etkinleştir** — koleksiyondaki videoları yerel dosyalara indirir. Sunucuya eklenen yeni öğeler otomatik olarak indirilir.
-- **Görseli Düzenle** — koleksiyon için kapak resmini değiştirir.
+- **Görüntüyü Düzenle** — koleksiyon için kapak resmini değiştirir.
 - **Arşive Ekle** — tüm koleksiyonu tek bir ZIP'te paketler (Premium).
-- **Şarkı Listesini Dışa Aktar** — koleksiyonu M3U, CSV veya TXT olarak dışa aktarır.
-- **Medya Kitaplığından Sil** — koleksiyonu kitaplıktan kaldırır ancak kaynak dosyaları silmez.
+- **Listeyi Dışa Aktar** — koleksiyonu M3U, CSV veya TXT olarak dışa aktarır.
+- **Kütüphaneden Sil** — koleksiyonu kitaplıktan kaldırır ancak kaynak dosyaları silmez.
 
 ## Seçim Modu
 
@@ -157,6 +156,6 @@ Seçim modunu sağ üst köşedeki **Daha Fazla Eylem** düğmesini kullanarak e
 
 Medya kitaplığı tercihlerinizi yapılandırmak için Daha Fazla Eylem → Ayarlar'a dokunun — meta veri okuma hızı, çevrimiçi ve çevrimdışı senkronizasyon klasörleri, kitaplık sunum stili, albüm kapağı kalitesi ve araması, çalma listesi yineleme davranışı, son oynatılanlar listesi boyutu ve favorilerin eş zamanlı düzenlenmesi dahil. Tam döküm için [Ayarlar kılavuzuna](/docs/guide/evervideo/evervideo-guide-settings/) bakın.
 
-## Medya Kitaplığını Sil
+## Kütüphaneyi Sil
 
-Ayarlar → Medya Kitaplığı → Kitaplığı Sil'de medya kitaplığı veritabanını silebilirsiniz. Depolama alanınızdaki video dosyalarınız dokunulmadan kalır.
+Ayarlar → Kütüphane → Kütüphaneyi Sil'de medya kitaplığı veritabanını silebilirsiniz. Depolama alanınızdaki video dosyalarınız dokunulmadan kalır.

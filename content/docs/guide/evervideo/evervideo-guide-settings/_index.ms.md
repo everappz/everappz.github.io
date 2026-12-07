@@ -2,12 +2,12 @@
 title: "Tetapan"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Terokai setiap tetapan dalam Evervideo — Pemain Media (Picture-in-Picture, penyahkod perkakasan H.264 / HEVC, penyama video, penskalaan, putaran, port pandangan VR), Audio (penyama, kadar sampel, saluran, penimbal IO, mod campuran), Sarikata (utama / sekunder, fon, fail luaran, libass), Perpustakaan Media, Pengurus Fail, Wi-Fi Drive, Widget, Personalisasi, Bahasa, Kod Laluan, Sandaran & Pulih — untuk iPhone, iPad, dan Mac."
+description: "Terokai setiap tetapan dalam Evervideo — Pemain Multimedia (penyama video, penskalaan, putaran, mod paparan, bingkai sesaat), Audio (penyama, kadar sampel, saluran, penimbal IO, mod campuran), Sarikata (trek sari kata, fail sari kata, saiz fon, libass), Perpustakaan, Pengurus Fail, Wi-Fi Drive, Widget, Personalisasi, Bahasa, Kod Laluan, Sandaran & Pulih — untuk iPhone, iPad, dan Mac."
 keywords: [
   "tetapan Evervideo", "konfigurasi pemain video", "naik taraf premium Evervideo",
   "tetapan Picture-in-Picture", "tetapan penyama video",
   "mod penskalaan video", "putaran video", "penyahkod perkakasan iPhone",
-  "tetapan sarikata", "sarikata sekunder iOS", "tetapan libass",
+  "tetapan sarikata", "tetapan libass",
   "fail sarikata luaran", "fon sarikata",
   "tetapan penyama audio", "kadar sampel output audio",
   "saluran output audio", "tempoh penimbal IO", "audio mod campuran",
@@ -19,7 +19,7 @@ tags: ["guide", "evervideo", "tetapan"]
 readingTime: 16
 ---
 
-Skrin Tetapan adalah pusat kawalan Evervideo. Dari sini anda boleh menaik taraf ke Premium, mengkonfigurasi enjin video dan audio (kodek sistem atau FFmpeg), mengurus Picture-in-Picture, menyediakan sarikata (utama, sekunder, libass, fail luaran, fon), mengatur perpustakaan media, menyediakan pengurus fail, mendayakan widget Skrin Utama, menyandarkan data anda, dan mengakses bantuan serta maklumat undang-undang. Bahagian dikelompokkan di bawah pengepala: Pembelian & Kemaskini, Keutamaan Aplikasi, Bantuan, Undang-undang & Privasi.
+Skrin Tetapan adalah pusat kawalan Evervideo. Dari sini anda boleh menaik taraf ke Premium, mengkonfigurasi enjin video dan audio (kodek sistem atau FFmpeg), menyediakan sarikata (trek sari kata, fail sari kata, saiz fon, libass), mengatur perpustakaan media, menyediakan pengurus fail, mendayakan widget Skrin Utama, menyandarkan data anda, dan mengakses bantuan serta maklumat undang-undang. Bahagian dikelompokkan di bawah pengepala: Pembelian & kemas kini, Keutamaan aplikasi, Bantuan, Maklum balas & lain-lain, Undang-undang & privasi.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Skrin Utama Tetapan Evervideo" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -53,10 +53,6 @@ Untuk memulihkan pembelian anda pada peranti baharu, gunakan menu **Pembelian �
   {{< ls-card title="" subtitle="Menu Pembelian Evervideo dalam Tetapan" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Cuba Premium Secara Percuma
-
-Anda boleh menaik taraf ke versi Premium secara percuma, untuk tempoh terhad, menggunakan menu ini. Hanya tonton iklan atau beritahu rakan-rakan anda tentang apl ini.
-
 ## Kemaskini Perisian
 
 Ketuk **Kemaskini Perisian** untuk menyemak sama ada versi terbaru Evervideo tersedia di App Store.
@@ -65,7 +61,7 @@ Ketuk **Kemaskini Perisian** untuk menyemak sama ada versi terbaru Evervideo ter
 
 Menu ini tersedia selepas versi baharu dikeluarkan. Ia menunjukkan ringkasan perubahan dan ciri baharu dalam kemaskini terkini.
 
-## Pemain
+## Pemain multimedia
 
 Semua yang berkaitan dengan main balik berada di sini — audio, video, sarikata, peranti, personalisasi, cache, dan pemasa tidur.
 
@@ -73,36 +69,32 @@ Semua yang berkaitan dengan main balik berada di sini — audio, video, sarikata
 
 Tetapan ini meliputi aspek asas pemain.
 
-- **Mod Ulang** — pilih cara pemain berkelakuan apabila video selesai:
-  - **Ulang Semua** — mainkan semula setiap video dalam baris gilir anda.
-  - **Ulang Satu** — ulangi hanya video semasa.
-  - **Henti Ulang** — berhenti sejenak apabila video semasa tamat.
-  - **Tanpa Ulang** — mainkan baris gilir sekali tanpa pengulangan.
-- **Mod Kocok** — rawak susunan video dalam baris gilir anda (**Hidup** atau **Mati**).
+- **Ulang** — pilih cara pemain berkelakuan apabila video selesai:
+  - **Semua** — mainkan semula setiap video dalam baris gilir anda.
+  - **Satu** — ulangi hanya video semasa.
+  - **Henti** — main balik berhenti apabila baris gilir selesai.
+  - **Dinyahaktifkan** — tiada video dalam baris gilir diulang.
+- **Rawak** — rawak susunan video dalam baris gilir anda (**Diaktifkan** atau **Dinyahaktifkan**).
 - **Simpan Kedudukan Main Balik** — simpan dan pulihkan kedudukan main balik untuk video dalam perpustakaan anda.
-- **Simpan Keadaan Pemain** — simpan keadaan pemain sebelum anda menutup apl, supaya anda boleh meneruskan dari tempat anda berhenti.
+- **Simpan baris gilir main balik** — simpan baris gilir main balik sebelum anda menutup apl; ketuk butang main untuk memulihkan baris gilir terakhir yang disimpan.
 
 ### Video
 
 Konfigurasikan cara Evervideo menyahkod dan merender video.
 
-- **Nyahkod Perkakasan H.264** — hidupkan / matikan penyahkod AVC dipercepatkan perkakasan. Gunakan apabila prestasi bateri dan haba penting; matikan untuk keserasian dengan profil eksotik.
-- **Nyahkod Perkakasan H.265 (HEVC)** — sama untuk HEVC. iPhone, iPad, dan Mac moden menyahkod HEVC dengan cekap.
-- **Format Piksel Pilihan** — pilih format piksel yang pemain bentangkan kepada perenderan (lalai diselaraskan untuk peranti).
-- **FPS Pilihan** — tetapkan FPS main balik sasaran. Berguna untuk memadankan kadar segar semula monitor tertentu.
-- **Mod Penskalaan Video** — Muat / Isi / Rentang / Asal. Menentukan cara gambar mengisi kawasan paparan.
-- **Mod Paparan Video** (iOS / iPadOS) — cara video dibentangkan dalam pandangan pemain.
-- **Putaran Video** — putar gambar secara manual 0° / 90° / 180° / 270° (berguna untuk video yang dirakam dengan orientasi salah).
-- **Penyama Video** — laraskan kecerahan, kontras, ketepuan, dan rona dengan pratonton masa nyata. Praset tersuai boleh **dieksport dan diimport**.
-- **Port Pandangan VR** (iOS / iPadOS) — untuk video sfera 360°. Seret untuk melihat sekeliling, cubit untuk zum.
-- **Picture-in-Picture (PiP)** (iOS / iPadOS) — dayakan sokongan PiP; apl akan beralih ke tetingkap pemain terapung apabila anda menyembunyikan apl atau mengetuk butang PiP.
+- **Trek video** — pilih aliran video apabila fail mempunyai lebih daripada satu.
+- **Bingkai sesaat pilihan** — tetapkan FPS main balik sasaran. Berguna untuk memadankan kadar segar semula monitor tertentu.
+- **Mod skala video** — Sesuaikan dengan skrin / Isi skrin / Regangkan untuk memenuhi. Menentukan cara gambar mengisi kawasan paparan.
+- **Mod paparan video** (iOS / iPadOS) — **Mod standard**, **Mod VR** untuk video 360° (memutar peranti anda menukar sudut pandangan), atau **Mod VR Box** untuk set kepala VR (skrin terbahagi).
+- **Mod putaran video** — putar gambar secara manual 0° / 90° / 180° / 270° atau balikkannya (berguna untuk video yang dirakam dengan orientasi salah).
+- **Penyama suara video** — laraskan kecerahan, kontras, ketepuan, dan rona dengan pratonton masa nyata. Pratetap tersuai boleh **dieksport dan diimport**.
 
 ### Audio
 
 Konfigurasikan main balik dan output audio.
 
 - **Trek Audio** — pilih aliran audio apabila video mempunyai berbilang (ulasan, suara tempatan, dll.).
-- **Penyama Audio** — EQ 10-band dengan praset dan pramplifier. Praset tersuai boleh dieksport / diimport.
+- **Penyama Audio** — EQ 10-band dengan pratetap dan prapenguat. Pratetap tersuai boleh dieksport / diimport.
 - **Kadar Sampel Output Audio** — 44.1 kHz, 48 kHz, 64 kHz, 88.2 kHz, 96 kHz. Berguna dengan DAC luaran.
 - **Bilangan Saluran Output Audio** — Mono, Stereo, 5.1, ITU BS.775-1, SDDS, dan lain-lain.
 - **Tempoh Penimbal IO Output Audio Pilihan** — nilai tipikal untuk main balik resolusi tinggi latensi rendah adalah sekitar 5 ms (0.005 s). Laraskan untuk perkakasan anda.
@@ -112,9 +104,9 @@ Konfigurasikan main balik dan output audio.
 
 Evervideo termasuk sokongan sarikata yang komprehensif.
 
-- **Trek Sarikata** — pilih dari trek sarikata terbenam dalam fail.
-- **Fail Sarikata Luaran** — muat fail `.srt`, `.vtt`, `.ass`, atau `.ssa` luaran dari peranti anda atau mana-mana perkhidmatan awan yang disambungkan.
-- **Fon** — pilih fon untuk trek sarikata utama.
+- **Trek sari kata** — pilih dari trek sarikata terbenam dalam fail.
+- **Fail sari kata** — muat fail `.srt`, `.vtt`, `.ass`, atau `.ssa` luaran dari peranti anda atau mana-mana perkhidmatan awan yang disambungkan.
+- **Saiz fon sari kata** — pilih saiz fon yang digunakan untuk memaparkan sarikata.
 
 ### Peranti (iOS/iPadOS Sahaja)
 
@@ -122,19 +114,17 @@ Pilih peranti **AirPlay** atau **Google Chromecast** untuk output video.
 
 ### Personalisasi
 
-- **Gaya Susun Atur Pemain** — Minimal (lalai untuk Evervideo), Bawah, Antik, Klasik, dan lain-lain.
-- **Tindakan Skrin Utama** — pilih butang mana yang muncul pada skrin pemain utama.
-- **Kawalan Skrin Kunci** — Langkau Masa, Tambah Penanda Buku, Tambah ke Kegemaran.
-- **Selang Masa Langkau** — pilih selang masa untuk butang langkau (5 s, 10 s, 15 s, 30 s, dll.).
-- **Gaya Tatal Penutup Album** — gaya tatal pilihan untuk seni penutup.
-- **Elemen Tambahan** — Maklumat Format Audio, Gelangsar Kelantangan.
+- **Gaya skrin pemain multimedia** — Gaya penjajaran bawah (lalai untuk Evervideo), Gaya penjajaran atas, Gaya sejajar tengah dan Gaya minimalis.
+- **Tindakan pada skrin utama** — pilih butang mana yang muncul pada skrin pemain utama.
+- **Kawalan main balik pada skrin kunci** — Langkau masa ke hadapan / ke belakang, Tambah Penanda Buku, Tambah ke Kegemaran, dan lain-lain.
+- **Langkau masa ke hadapan** / **Langkau masa ke belakang** — pilih **Selang Masa** untuk butang langkau (5 s, 10 s, 15 s, 30 s, dll.).
 
 ### Pemuatan Fail
 
-Konfigurasikan cara data video distrim dari rangkaian.
+Konfigurasikan cara data video distrim dari rangkaian. Bahagian ini terletak di bawah **Umum**.
 
 - **Jenis Rangkaian** — Wi-Fi sahaja, atau Wi-Fi + Selular.
-- **Masa Pramuatan** — panjang penimbal untuk main balik lebih lancar pada rangkaian perlahan.
+- **Masa pemuatan awal** — panjang penimbal untuk main balik lebih lancar pada rangkaian perlahan.
 - **Gunakan URL Terus** — apabila disokong, gunakan URL terus untuk pemuatan lebih pantas.
 
 ### Cache Main Balik
@@ -145,15 +135,15 @@ Video dalam baris gilir pemain dimuat turun secara automatik untuk memastikan ma
 
 Aktifkan pemasa untuk menghentikan main balik secara automatik selepas tempoh yang ditentukan. Ketuk ikon konfigurasi untuk **mod tepat** dengan perincian minit demi minit.
 
-## Perpustakaan Media
+## Perpustakaan
 
 Urus penyegerakan automatik, metadata, penutup album, senarai main, terkini, dan kegemaran.
 
-### Pembacaan Metadata
+### Imbasan metadata
 
-Apabila anda menambah video ke perpustakaan, pembaca metadata mengimbas mereka di latar belakang dan mengatur mereka mengikut Album dan Genre. Anda boleh melaraskan kelajuan imbasan, melumpuhkan pembaca, atau mencetuskan pengimbasan semula penuh dengan **Muat Semula Metadata**. **Normalkan Pengekodan Metadata** secara automatik membaiki pengekodan aksara yang rosak (biasa dengan fail dari PC Windows).
+Apabila anda menambah video ke perpustakaan, pembaca metadata mengimbas mereka di latar belakang dan mengatur mereka mengikut Album dan Genre. Anda boleh melaraskan kelajuan imbasan, melumpuhkan pembaca, atau mencetuskan pengimbasan semula penuh dengan **Muat Semula Metadata**. **Normalkan pengekodan metadata** secara automatik membaiki pengekodan aksara yang rosak (biasa dengan fail dari PC Windows).
 
-### Penyegerakan Dalam Talian
+### Imbasan storan awan
 
 Tambahkan video secara automatik dari perkhidmatan awan yang disambungkan dan pelayan media ke perpustakaan anda. Pilih folder mana yang hendak diimbas, konfigurasikan seberapa kerap apl harus menyegerakkan, dan mulakan / hentikan penyegerakan secara manual. Penyegerakan dalam talian hanya berjalan semasa apl aktif — untuk perpustakaan besar, gunakan versi desktop dan kemudian pindahkan perpustakaan yang disegerakkan dengan **Sandaran & Pulih**.
 
@@ -163,16 +153,16 @@ Apabila anda menandakan folder awan sebagai tersedia luar talian, ia muncul dala
 
 ### Personalisasi
 
-- **Gaya Skrin Perpustakaan Media** — Menu Biasa, Menu Berkumpulan, Menu Bertab.
-- Togol sama ada hendak menunjukkan penutup album besar dalam skrin butiran.
+- **Gaya skrin perpustakaan** — Menu biasa atau Menu tab.
+- **Tunjukkan kulit album** — togol sama ada hendak menunjukkan penutup album besar dalam skrin butiran.
 
-### Penutup Album
+### Kulit album
 
 - **Jenis Rangkaian** — Wi-Fi atau Wi-Fi + Selular.
-- **Muat Penutup Album untuk Fail Dalam Talian** — tarik seni terbenam dari fail awan (menggunakan data tambahan).
+- **Muatkan kulit album untuk fail dalam talian** — tarik seni terbenam dari fail awan (menggunakan data tambahan).
 - **Cari dalam Folder** — gunakan imej JPEG / PNG dalam folder yang sama apabila video tidak mempunyai penutup terbenam.
-- **Kualiti Penutup** — laraskan resolusi di mana penutup dicache.
-- **Tunjukkan dalam Folder** / **Padam Semua** — urus cache seni.
+- **Kualiti** — laraskan resolusi di mana penutup dicache.
+- **Tunjuk dalam folder** / **Padam Semua** — urus cache seni.
 
 ### Senarai Main
 
@@ -184,13 +174,13 @@ Urus senarai video yang baru dimainkan — tukar saiz, padam, atau eksport sebag
 
 ### Kegemaran
 
-- **Pengeditan Serentak** — cerminkan kegemaran antara perpustakaan media dan bahagian fail.
+- **Penyuntingan serentak** — cerminkan kegemaran antara perpustakaan dan bahagian fail.
 - **Padam Senarai** — kosongkan senarai kegemaran.
-- **Eksport Senarai Lagu** — eksport kegemaran sebagai M3U / CSV / TXT.
+- **Eksport senarai** — eksport kegemaran sebagai M3U / CSV / TXT.
 
-### Padam Perpustakaan Media
+### Padam perpustakaan
 
-Hapuskan pangkalan data perpustakaan media. Fail video dan audio anda dalam storan tidak tersentuh.
+Hapuskan pangkalan data perpustakaan. Fail video dan audio anda dalam storan tidak tersentuh.
 
 ## Kod Laluan
 
@@ -200,18 +190,18 @@ Lindungi Evervideo dengan **kod laluan numerik 4 digit**. Apabila didayakan, and
 
 Mengawal cara fail dipindahkan, disimpan, dan dipratonton.
 
-- **Pemindahan Fail** — pilihan rangkaian (Wi-Fi sahaja atau Wi-Fi + Selular).
-- **Bilangan Maksimum Tugas Selari** — tetapkan bilangan benang muat turun selari.
+- **Jenis rangkaian untuk pemindahan fail** — Wi-Fi sahaja atau Wi-Fi & Data Selular.
+- **Had pemindahan fail selari** — tetapkan bilangan benang muat turun selari.
 - **Tugas Pemindahan Fail** — lihat muat naik dan muat turun yang sedang aktif.
 - **Pemindahan Latar Belakang** — benarkan muat turun semasa apl berada di latar belakang.
 - **Simpan Fail yang Dimuat Turun Ke** — direktori muat turun lalai.
-- **Folder luar talian yang Disegerakkan** — urus folder mod luar talian.
-- **Selang Masa** — seberapa kerap folder luar talian diperiksa untuk perubahan.
-- **Tunjukkan Nama Fail Penuh** — tunjukkan sambungan dalam pengurus fail.
+- **Folder luar talian yang diselaraskan** — urus folder mod luar talian.
+- **Selang penyegerakan folder luar talian** — seberapa kerap folder luar talian diperiksa untuk perubahan.
+- **Tunjukkan semua sambungan nama fail** — tunjukkan sambungan dalam pengurus fail.
 - **Edit Fail Dalam Talian** — lumpuhkan untuk beralih ke mod baca sahaja untuk perkhidmatan awan yang disambungkan.
-- **Salin Fail Semasa Membuka** — cara mengendalikan fail yang diimport dari apl lain.
-- **Lakaran Kecil untuk Fail** — urus lakaran kecil fail yang dijana.
-- **Padam Fail Sementara** — kosongkan folder cache aplikasi.
+- **Apabila membuka fail luaran dalam aplikasi ini** — pilih **Sentiasa salin fail semasa membuka** atau **Jangan salin fail semasa membuka**.
+- **Storan lakaran kecil** — urus lakaran kecil fail yang dijana.
+- **Fail sementara** — ketuk **Padam semua** untuk mengosongkan folder cache aplikasi.
 
 ## Wi-Fi Drive
 
@@ -229,21 +219,18 @@ Sesuaikan antara muka pengguna mengikut keutamaan anda.
 
 - **Ikon Aplikasi** — ikon Skrin Utama alternatif (Premium).
 - **Skema Warna** — Gelap, Terang, atau Lalai (mengikut penampilan sistem anda).
-- **Gaya Latar Belakang** — Penutup Album Kabur atau warna pepejal.
-- **Penampilan Item dalam Senarai** — laras ketinggian baris secara automatik; tunjukkan lakaran kecil yang lebih kecil.
-- **Had Pemuatan Kandungan** — hidupkan / matikan penomboran.
-- **Gaya Skrin Fail** — Menu Biasa atau Menu Berkumpulan.
-- **Gaya Skrin Perpustakaan Media** — Menu Biasa / Berkumpulan / Bertab.
-- **Gaya Skrin Pemain** — Minimal / Bawah / Antik / Klasik.
+- **Item setiap halaman** — hidupkan / matikan penomboran.
+- **Gaya skrin perpustakaan** — dipindahkan ke **Perpustakaan → Personalisasi** (Menu biasa / Menu tab).
+- **Gaya skrin pemain multimedia** — dipindahkan ke **Pemain multimedia → Personalisasi** (Gaya penjajaran bawah / Gaya penjajaran atas / Gaya sejajar tengah / Gaya minimalis).
 - **Gaya Menu Konteks** — menu sistem atau gaya helaian bawah.
 
 ## Tetingkap
 
-Tersedia pada Mac dan Catalyst. Konfigurasikan keutamaan berkaitan tetingkap seperti saiz lalai dan tingkah laku semasa pelancaran.
+Konfigurasikan keutamaan berkaitan tetingkap: buka **Tetingkap baharu** pada peranti yang menyokong berbilang tetingkap, dan (pada iPhone dan iPad) tetapkan tingkah laku **Kunci Automatik**.
 
-## Skrin
+## Halang kunci skrin
 
-Pilih sama ada skrin harus kekal aktif semasa anda menggunakan aplikasi.
+Dalam **Tetingkap → Kunci Automatik** (iPhone dan iPad), hidupkan **Halang kunci skrin** untuk memastikan skrin kekal aktif semasa anda menggunakan aplikasi.
 
 ## Kebolehaksesan
 
@@ -258,7 +245,7 @@ Tukar bahasa aplikasi dan gantikan lalai sistem. Perubahan berkuat kuasa selepas
 Sandarkan semua data aplikasi anda atau migrasikan ke peranti lain. Pilih apa yang hendak disertakan:
 
 - **Pangkalan Data** — entri perpustakaan media, senarai main, penilaian, kegemaran, sejarah tontonan anda. Fail luar talian tidak disertakan untuk mengekalkan saiz fail yang boleh diuruskan.
-- **Penutup Album** — seni yang dicache anda.
+- **Kulit album** — seni yang dicache anda.
 - **Tetapan** — tetapan aplikasi anda.
 
 Ketuk **Sandarkan Data Aplikasi** untuk memulakan sandaran. Untuk memulihkan pada peranti baharu, pindahkan fail sandaran melalui iCloud Drive, AirDrop, atau mana-mana perkhidmatan awan yang disambungkan dan buka pada peranti baharu.
@@ -279,7 +266,7 @@ Hantar maklum balas anda kepada pasukan sokongan kami terus dari apl, dengan mak
 
 Kongsi Evervideo dengan rakan-rakan anda untuk menyebarkan berita.
 
-## Terokai Lebih Banyak Apl
+## Dapatkan lebih banyak aplikasi
 
 Terokai apl lain dari Everappz.
 
@@ -290,10 +277,6 @@ Baca terma dan syarat sebelum menggunakan aplikasi.
 ## Dasar Privasi
 
 Baca dasar privasi untuk memahami amalan pengendalian data kami.
-
-## Analitik dan Pengumpulan Data
-
-Semak perkhidmatan mana yang didayakan untuk analitik dan pengumpulan data dan nyahaktifkan mana-mana yang anda tidak mahukan.
 
 ## Notis Undang-undang
 

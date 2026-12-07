@@ -2,14 +2,14 @@
 date: 2020-01-01
 lastmod: 2026-06-01
 title: 'Evervideo'
-description: 'Learn how to use Evervideo — the all-in-one cloud video player for iPhone, iPad, and Mac. Stream and download videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, and S3 — plus Plex, Jellyfin, Emby, Subsonic, and Navidrome. Picture-in-Picture, primary and secondary subtitles, audio and video equalizers, RTSP IP camera streams, Chromecast, AirPlay 2, hardware H.264 / HEVC decoding, Photos and Apple Music library integration, and a compact always-on-top player.'
+description: 'Learn how to use Evervideo — the all-in-one cloud video player for iPhone, iPad, and Mac. Stream and download videos from iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, Box, pCloud, Synology, QNAP, NAS, WebDAV, SMB, NFS, FTP / SFTP, DLNA, and S3 — plus Plex, Jellyfin, Emby, Subsonic, and Navidrome. Picture-in-Picture, embedded and external subtitles, audio and video equalizers, RTSP IP camera streams, Chromecast, AirPlay 2, hardware H.264 / HEVC decoding, Photos and Apple Music library integration, and a compact always-on-top player.'
 keywords: [
   "Evervideo guide", "Evervideo how to", "cloud video player iPhone", "video player Mac",
   "MKV player iOS", "FFmpeg video player", "HEVC video player iPhone",
   "Picture-in-Picture video iPhone", "PiP video player iPad",
   "RTSP player iPhone", "IP camera viewer", "DLNA video player",
   "Plex client iPhone", "Jellyfin client iOS", "Emby client iPad",
-  "subtitle player iOS", "SRT VTT ASS subtitles", "secondary subtitles iPhone",
+  "subtitle player iOS", "SRT VTT ASS subtitles",
   "video equalizer iOS", "audio equalizer video player", "external DAC video",
   "stream video from Google Drive", "stream video from Dropbox",
   "stream video from OneDrive", "stream video from iCloud Drive",
@@ -53,7 +53,7 @@ You can pick the video track (multi-stream Blu-ray rips), the audio track (comme
 - **Subtitle track selection** perfect for language learning.
 - **External subtitle files** (`.srt`, `.vtt`, `.ass`, `.ssa`) loaded from anywhere on your device or from the cloud.
 - **libass** for fully styled ASS / SSA rendering.
-- **Per-track and global font selection** for subtitles.
+- **Subtitle font size** selection.
 - **Audio track selection** pick the dub, commentary, or director's track.
 - **Video track selection** for multi-angle or multi-version files.
 

@@ -17,7 +17,7 @@ screenshots:
 ---
 
 {{% ls-sr-only %}}
-Evervideo är en gratis HD-videospelare för iPhone och Mac, utvecklad av Everappz, ett spanskt mjukvaruföretag. Evervideo spelar upp i princip alla videoformat inklusive MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS och 3GP utan att kräva formatkonvertering. Appen erbjuder 360-graders och VR-videouppspelning, Picture-in-Picture-läge, en video- och ljudequalizer med över 50 förinställningar, undertextstöd för SRT-, SSA- och ASS-format samt uppspelningshastighets­kontroll. Evervideo ansluter till molnlagringstjänster inklusive iCloud Drive, Google Drive, Dropbox, OneDrive och MEGA, vilket gör det möjligt för användare att strömma videor direkt från molnet eller ladda ner dem för offline-visning. Appen stöder också lokal nätverksströmning via SMB-, WebDAV- och DLNA-protokoll, uppspelning från USB-minne via Lightning- eller USB-C-adaptrar och Wi-Fi-filöverföring från en dator. Ytterligare funktioner inkluderar ett mediebibliotek med spellistor, AirPlay- och Chromecast-strömning samt en inbyggd filhanterare. Evervideo finns tillgänglig som gratis nedladdning på App Store med valfria köp i appen som inkluderar en månadsprenumeration för $2.99, en årsprenumeration för $14.99 eller ett engångsköp med livstidsåtkomst för $29.99.
+Evervideo är en gratis HD-videospelare för iPhone och Mac, utvecklad av Everappz, ett spanskt mjukvaruföretag. Evervideo spelar upp i princip alla videoformat inklusive MKV, AVI, MP4, MOV, FLV, WMV, WEBM, M4V, TS och 3GP utan att kräva formatkonvertering. Appen erbjuder 360-graders och VR-videouppspelning, bild-i-bild-läge, en video- och ljudequalizer med över 50 förinställningar, undertextstöd för SRT-, SSA- och ASS-format samt uppspelningshastighets­kontroll. Evervideo ansluter till molnlagringstjänster inklusive iCloud Drive, Google Drive, Dropbox, OneDrive och MEGA, vilket gör det möjligt för användare att strömma videor direkt från molnet eller ladda ner dem för offline-visning. Appen stöder också lokal nätverksströmning via SMB-, WebDAV- och DLNA-protokoll, uppspelning från USB-minne via Lightning- eller USB-C-adaptrar och Wi-Fi-filöverföring från en dator. Ytterligare funktioner inkluderar ett mediebibliotek med spellistor, AirPlay- och Chromecast-strömning samt en inbyggd filhanterare. Evervideo finns tillgänglig som gratis nedladdning på App Store med valfria köp i appen som inkluderar en månadsprenumeration för $2.99, en årsprenumeration för $14.99 eller ett engångsköp med livstidsåtkomst för $29.99.
 {{% /ls-sr-only %}}
 
 
@@ -316,14 +316,14 @@ Starta Evervideo genom att trycka på dess ikon på enhetens hemskärm.<br><br>
 
 **Anslut din molntjänst**<br>
 • Öppna fliken **Filer**.<br>
-• Välj **Anslut till molnlagring** från menyn.<br>
+• Välj **Anslut en molnlagring** från menyn.<br>
 • Välj önskad molnlagringstjänst från listan.<br>
 • Ange dina inloggningsuppgifter och tryck på **Klar**.<br><br>
 
 **Importera filer från din enhet**<br>
 Du kan importera filer från din enhet, ett externt USB-minne, en persondator eller NAS.<br>
 • Öppna fliken **Filer**.<br>
-• Tryck på **Öppna filer...** eller **Öppna mappar...** från menyn **Filer på denna enhet**.<br>
+• Tryck på **Öppna filerna...** eller **Öppna mapparna...** från menyn **Filer på den här enheten**.<br>
 • Välj filer eller mappar på din enhet.<br>
 • Tryck på **Öppna** för att importera filer till appen.<br><br>
 
@@ -339,7 +339,7 @@ Du har två alternativ för att lägga till video i Evervideo: manuellt tillägg
 
 **Automatisk synkronisering**<br>
 • Gå till **Inställningar** -> **Bibliotek**.<br>
-• Välj **Online-synkronisering** -> **Wi-Fi** -> **Synkroniserade online-mappar** för att aktivera automatisk synkronisering.<br>
+• Välj **Genomsökning av molnlagring** -> **Valda mappar** för att aktivera automatisk synkronisering.<br>
 • Appen skannar valda mappar, identifierar mediefiler och integrerar dem i ditt bibliotek.<br><br>
 
 **Utforska ditt videobibliotek**<br>
@@ -353,7 +353,7 @@ Du har två alternativ för att lägga till video i Evervideo: manuellt tillägg
 • Justera metadatasynkronisering, personalisering, spellistor, senaste och favoriter.<br><br>
 
 **Njut av dina videor**<br>
-När dina videor är organiserade, använd det övre verktygsfältet för snabba åtgärder som **Sök**, **Spela allt**, **Blanda** och **Fortsätt uppspelning**.<br><br>
+När dina videor är organiserade, använd det övre verktygsfältet för snabba åtgärder som **Sök**, **Spela allt**, **Blanda allt** och **Fortsätt uppspelningen**.<br><br>
 
 {{% /ls-details %}}
 
@@ -361,7 +361,7 @@ När dina videor är organiserade, använd det övre verktygsfältet för snabba
 Evervideo använder bara officiella SDK:er och säkra anslutningar för att interagera med anslutna molntjänster. Ditt användarnamn och lösenord är inte tillgängliga för appen. Alla förfrågningar från appen till molntjänsten är krypterade.<br>
 När du anger användarnamn och lösenord visar appen dig den officiella auktoriseringssidan som tillhandahålls av molntjänstleverantören och hela auktoriseringsprocessen sker utanför appen. Molntjänstleverantören skickar en auktoriseringstoken till appen efter lyckad auktorisering och den token används för att göra API-anrop.<br><br>
 
-Auktoriseringstoken är en digital nyckel som gör det möjligt för tredjepartsappar att interagera med molnlagring. Auktoriseringstoken lagras på din enhet i säker systemlagring kallad Keychain. Du kan ladda ner filer från den anslutna molntjänsten till enheten och dessa filer placeras i appens "Documents"-katalog. Du kan ta bort dessa filer när som helst med den inbyggda filhanteraren.<br>
+Auktoriseringstoken är en digital nyckel som gör det möjligt för tredjepartsappar att interagera med molnlagring. Auktoriseringstoken lagras på din enhet i säker systemlagring kallad Keychain. Du kan ladda ner filer från den anslutna molntjänsten till enheten och dessa filer placeras i appens "Dokument"-katalog. Du kan ta bort dessa filer när som helst med den inbyggda filhanteraren.<br>
 Appen delar ingen information från det anslutna molnkontot. Du kan återkalla åtkomsten till ditt molnkonto när som helst genom att öppna kontoinställningssidan i din webbläsare.<br><br>
 
 För att återkalla auktoriseringstoken, logga in på ditt konto i webbläsaren och navigera till inställningssidan. Där kan du hitta alla tredjepartsappar som är anslutna till ditt molnkonto och ta bort dem du inte längre vill använda.<br><br>
@@ -373,7 +373,7 @@ Du kan också koppla bort de anslutna molnkontona i appen och auktoriseringstoke
 {{% ls-details title="Hur skapar jag en spellista i Evervideo?" closed="true" %}}
 - Öppna sektionen Spellistor.<br>
 - Tryck på "+"-knappen eller "..."-knappen i övre högra hörnet och välj "Ny spellista."<br>
-- Ange ett namn för spellistan och tryck på "Spara." Dialogen "Lägg till mediefiler" visas.<br>
+- Ange ett namn för spellistan och tryck på "Spara." Dialogen "Lägg till filer" visas.<br>
 - Välj de spår du vill lägga till i spellistan.<br><br>
 
 {{% /ls-details %}}
@@ -384,9 +384,9 @@ För närvarande stöder appen de mest populära molntjänsterna: iCloud Drive, 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur aktiverar jag offline-läge i Evervideo?" closed="true" %}}
-- Anslut till molnlagring:<br>
+- Anslut en molnlagring:<br>
  • Gå till fliken "Filer".<br>
- • Välj "Anslut till molnlagring" och följ anvisningarna för att ansluta önskad tjänst.<br><br>
+ • Välj "Anslut en molnlagring" och följ anvisningarna för att ansluta önskad tjänst.<br><br>
 
 - Navigera till mediefil-mappen:<br>
  • Öppna den anslutna molnlagringstjänsten och hitta din mediemapp.<br><br>
@@ -402,7 +402,7 @@ För närvarande stöder appen de mest populära molntjänsterna: iCloud Drive, 
  • Appen skannar kontinuerligt efter ändringar. Nya filer som läggs till i online-mappen laddas ner automatiskt.<br><br>
 
 - Konfigurera skanningsintervall:<br>
- • Gå till "Inställningar" > "Filhanterare" > "Offline-mappar" > "Tidsintervall" för att ställa in skanningsfrekvensen.<br><br>
+ • Gå till "Inställningar" > "Filhanterare" > "Synkroniseringsintervall för offline-mappar" för att ställa in skanningsfrekvensen.<br><br>
 
 - Manuell synkronisering:<br>
  • För manuell synkronisering, gå till "Inställningar" > "Filhanterare" > "Offline-mappar" > "Synkroniserade offline-mappar."<br>
@@ -411,34 +411,34 @@ För närvarande stöder appen de mest populära molntjänsterna: iCloud Drive, 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur spelar man lokalt nedladdade videor på iPhone?" closed="true" %}}
-När du har installerat appen, öppna skärmen "Filer" och scrolla ner till sektionen "Filer på denna iPhone". Därifrån väljer du "Öppna filer..." om du behöver välja flera filer eller "Öppna mapp..." om du vill välja en mediemapp. Appen skannar mappens innehåll och alla hittade mediefiler väljs. Navigera till din mediemapp, tryck på "Öppna" för att bekräfta ditt val, och filerna läggs till i uppspelningskön. Dessa filer spelas direkt från den valda platsen utan att kopieras till appens paket.<br><br>
+När du har installerat appen, öppna skärmen "Filer" och scrolla ner till sektionen "Filer på denna iPhone". Därifrån väljer du "Öppna filerna..." om du behöver välja flera filer eller "Öppna mapparna..." om du vill välja en mediemapp. Appen skannar mappens innehåll och alla hittade mediefiler väljs. Navigera till din mediemapp, tryck på "Öppna" för att bekräfta ditt val, och filerna läggs till i uppspelningskön. Dessa filer spelas direkt från den valda platsen utan att kopieras till appens paket.<br><br>
 
 **Lägga till en mapp i favoriter för snabb åtkomst**<br>
 Förenkla processen genom att lägga till en mapp på din enhet i favoriter. På så sätt behöver du inte upprepa stegen varje gång du vill spela musik. Öppna skärmen "Filer", scrolla till sektionen "Snabbåtkomst" och tryck på "Favoriter" för att komma till skärmen "Favoritfiler". Tryck på knappen för fler åtgärder (tre punkter) i övre högra hörnet och välj "Lägg till mapp." Navigera till önskad mapp och tryck på "Öppna" för att bekräfta. Din mapp läggs till i "Favoritfiler" och ger snabb åtkomst till dina mediefiler.<br><br>
 
 **Importera lokala filer till biblioteket**<br>
-Om du föredrar att organisera dina lokala filer i biblioteket, öppna skärmen "Bibliotek", tryck på knappen med tre punkter i övre högra hörnet och välj "+ Lägg till mediefiler". Välj menyalternativet "Filer på denna enhet" och tryck på "Öppna filer...". Välj filerna du vill lägga till och tryck på "Öppna" för att bekräfta. Appen skannar de valda filerna och lägger till dem i ditt bibliotek, organiserade efter metadata.<br><br>
+Om du föredrar att organisera dina lokala filer i biblioteket, öppna skärmen "Bibliotek", tryck på knappen med tre punkter i övre högra hörnet och välj "+ Lägg till multimediafiler". Välj menyalternativet "Filer på den här enheten" och tryck på "Öppna filerna...". Välj filerna du vill lägga till och tryck på "Öppna" för att bekräfta. Appen skannar de valda filerna och lägger till dem i ditt bibliotek, organiserade efter metadata.<br><br>
 
 **Lägga till lokala filer i en spellista**<br>
-För att lägga till lokala filer i en spellista, öppna skärmen "Spellistor" och tryck på knappen för fler åtgärder i övre högra hörnet. Välj "+ Ny spellista," ange ett namn för din nya spellista, och på nästa skärm väljer du alternativet "Filer på denna enhet" och trycker på "Öppna filer...". Välj de mediefiler du vill lägga till och tryck på "Öppna" för att bekräfta. Filerna läggs till i din spellista, där du kan ändra spårordningen och utföra andra åtgärder med knappen för fler åtgärder.<br><br>
+För att lägga till lokala filer i en spellista, öppna skärmen "Spellistor" och tryck på knappen för fler åtgärder i övre högra hörnet. Välj "+ Ny spellista," ange ett namn för din nya spellista, och på nästa skärm väljer du alternativet "Filer på den här enheten" och trycker på "Öppna filerna...". Välj de mediefiler du vill lägga till och tryck på "Öppna" för att bekräfta. Filerna läggs till i din spellista, där du kan ändra spårordningen och utföra andra åtgärder med knappen för fler åtgärder.<br><br>
 
 {{% /ls-details %}}
 
 {{% ls-details title="Hur kan jag återuppta en spellista där jag slutade?" closed="true" %}}
-Se först till att "Spara mediaspelarens tillstånd" är aktiverat i Inställningar > Mediaspelare > Allmänt. När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumomslaget: "Sök," "Fortsätt uppspelning," "Spela allt" och "Blanda allt." Tryck på "Fortsätt uppspelning" för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.
+Se först till att "Spara uppspelningskö" är aktiverat i Inställningar > Multimediaspelare > Allmänt. När du byter till en annan spellista och återvänder ser du fyra åtgärder i det övre verktygsfältet under albumomslaget: "Sök," "Fortsätt uppspelningen," "Spela allt" och "Blanda allt." Tryck på "Fortsätt uppspelningen" för att återuppta spellistan från det senast sparade tillståndet och mediapositionen.
 {{% /ls-details %}}
 
 {{% ls-details title="Hur överför jag video till Evervideo från min dator?" closed="true" %}}
 Du kan ansluta din dator eller personliga NAS med SMB-, WebDAV- eller DLNA-protokoll. Alternativt kan du använda iTunes File Sharing för att överföra mediefiler.<br><br>
 
-För att ansluta en dator med SMB-protokollet, tryck på "Filer" "Anslut till molnlagring" → SMB. Ange datorns IP-adress och delat mappnamn i URL-fältet med formatet smb://dator-ip-adress/delat-mappnamn, ange användarnamn och lösenord och tryck på "Klar". Om anslutningen lyckas ser du den anslutna lagringen i sektionen "Molnlagring".<br><br>
+För att ansluta en dator med SMB-protokollet, tryck på "Filer" "Anslut en molnlagring" → SMB. Ange datorns IP-adress och delat mappnamn i URL-fältet med formatet smb://dator-ip-adress/delat-mappnamn, ange användarnamn och lösenord och tryck på "Klar". Om anslutningen lyckas ser du den anslutna lagringen i sektionen "Molnlagring".<br><br>
 
 En fullständig guide finns här:<br>
 [Överför filer från datorn till iPhone med SMB-protokollet](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/)<br><br>
 
 För WebDAV-protokollet är alla steg desamma förutom URL-fältet. URL:en ska vara i formatet http://servernamn eller https://servernamn om servern stöder SSL.<br><br>
 
-Wi-Fi Drive är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en skrivbordswebbläsare. För att använda denna funktion måste din enhet och dator vara anslutna till samma Wi-Fi-nätverk. Öppna "Filer" → "Dator" → "Anslut via Wi-Fi" och aktivera servern. Öppna sedan en skrivbordswebbläsare och ange URL:en från appen. Du kan dra och släppa filer från din dator till den öppnade webbsidan och de dyker upp på enheten.<br>
+Wi-Fi Drive är en populär teknik som låter dig överföra filer från din dator till en iOS-enhet trådlöst med en skrivbordswebbläsare. För att använda denna funktion måste din enhet och dator vara anslutna till samma Wi-Fi-nätverk. Öppna "Filer" → "Dator" → "Anslut med Wi-Fi" och aktivera servern. Öppna sedan en skrivbordswebbläsare och ange URL:en från appen. Du kan dra och släppa filer från din dator till den öppnade webbsidan och de dyker upp på enheten.<br>
 Mer detaljerad guide finns här:<br>
 [Hur man överför filer trådlöst från en dator till en iPhone med WiFi-Drive](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive)<br><br>
 
@@ -477,7 +477,7 @@ Denna app stöder standard **systemljudkodekar** och ytterligare **ffmpeg-mjukva
 Ja, Evervideo stöder NAS-anslutningar med **SMB**-, **WebDAV**- och **DLNA**-protokoll.<br><br>
 
 **Ansluta en NAS med SMB-protokollet:**<br>
-• Tryck på **Filer** -> **"Anslut till molnlagring" → SMB**.<br>
+• Tryck på **Filer** -> **"Anslut en molnlagring" → SMB**.<br>
 • Ange NAS-serverns IP-adress och delat mappnamn i detta format: `smb://din-ip/delad-mapp`<br>
 • Välj protokollversion: **Auto**, **SMB1** eller **SMB2**.<br>
 • Ange användarnamn och lösenord (om det krävs).<br>
@@ -553,7 +553,7 @@ Obs: Se till att JavaScript är aktiverat och att du använder den senaste webbl
 
   {{< ls-feature-card icon="collection" title="Spellistor" subtitle="Skapa och organisera spellistor för video, musik, serier eller kurser och importera M3U / M3U8 / CUE-filer." link="/docs/guide/evervideo/evervideo-guide-playlists" >}}
 
-  {{< ls-feature-card icon="play" title="Mediaspelare" subtitle="Styr uppspelning, kö, Bild-i-bild, ljud- och videospår, primära och sekundära undertexter samt ljud- och videoequalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
+  {{< ls-feature-card icon="play" title="Mediaspelare" subtitle="Styr uppspelning, kö, Bild-i-bild, ljud- och videospår, inbäddade och externa undertexter samt ljud- och videoequalizers." link="/docs/guide/evervideo/evervideo-guide-player" >}}
 
   {{< ls-feature-card icon="adjustments" title="Inställningar" subtitle="Anpassa utseende, avkodare, equalizers, undertexter, widgets, språk, kod, säkerhetskopia och prestandainställningar i Evervideo." link="/docs/guide/evervideo/evervideo-guide-settings" >}}
 

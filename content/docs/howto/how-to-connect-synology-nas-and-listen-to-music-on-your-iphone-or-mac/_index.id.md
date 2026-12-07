@@ -72,7 +72,7 @@ QuickConnect ID Synology adalah pengidentifikasi unik yang memungkinkan Anda men
 
 ![Koneksi](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png)
 
-2. Pilih **Hubungkan layanan cloud** dan pilih **Synology Drive**.
+2. Pilih **Hubungkan penyimpanan cloud** dan pilih **Synology Drive**.
 
 ![Synology Drive](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_eb5e8f1a02b64748a9fa23eee5df7e0d~mv2.jpg)
 
@@ -110,14 +110,14 @@ Dimulai dari DSM 4.2, Synology memperkenalkan **verifikasi 2 langkah** untuk men
 Harap diperhatikan, setelah sesi Anda berakhir, aplikasi perlu diotorisasi ulang secara manual. Untuk mengotorisasi ulang:
 
 1. Pergi ke tab **Koneksi** di aplikasi.
-2. Ketuk tombol **Lebih banyak tindakan** di sebelah nama server.
+2. Ketuk tombol **Tindakan lainnya** di sebelah nama server.
 3. Pilih **Pengaturan** dari menu untuk memasukkan kode autentikasi baru dan menyelesaikan proses otorisasi ulang.
 
 Ini memastikan bahwa meskipun Anda mengakses NAS dari jaringan yang tidak tepercaya, data Anda tetap aman.
 
 ## Langkah 6: Navigasi dan Putar Musik
 
-1. Setelah terhubung, perangkat akan muncul di daftar **Perangkat Terhubung**.
+1. Setelah terhubung, server akan muncul di bagian **Penyimpanan cloud**.
 
 ![Perangkat Terhubung](/docs/howto/how-to-connect-synology-nas-and-listen-to-music-on-your-iphone-or-mac/21260c_61446121c6b240f1a2c04ecd4c4badc0~mv2.jpg)
 
@@ -127,8 +127,8 @@ Ini memastikan bahwa meskipun Anda mengakses NAS dari jaringan yang tidak teperc
 
 ## Langkah 7: Tambahkan Folder Cloud yang Terhubung ke Perpustakaan Musik
 
-1. Buka bagian **Perpustakaan Musik** di aplikasi.
-2. Pilih **Tambah Musik** dan pilih **Koneksi**.
+1. Buka bagian **Perpustakaan** di aplikasi.
+2. Ketuk tombol **Tindakan lainnya**, pilih **Tambahkan file** lalu pilih **Koneksi**.
 3. Pilih server NAS yang terhubung dan pilih folder **Musik**. Ketuk **Selesai**.
 4. Aplikasi akan memindai folder musik dan menambahkan file audio yang didukung ke perpustakaan musik. Metadata akan dimuat, dan lagu Anda akan dikelompokkan berdasarkan album, artis, dan genre.
 

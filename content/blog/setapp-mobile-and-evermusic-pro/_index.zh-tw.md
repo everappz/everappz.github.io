@@ -16,7 +16,7 @@ authors:
 
 ![](/blog/setapp-mobile-and-evermusic-pro/21260c_766c4fbc81e6433cb8fc21b9c2862ce0~mv2.png)
 
-**摘要：** Evermusic Pro 透過 Setapp Mobile 提供，為您提供功能齊全的 iPhone 和 iPad 雲端音樂播放器，無需額外費用。從 Google Drive、Dropbox、OneDrive、NAS 等串流播放。下載以離線收聽。使用 10 段等化器微調音訊。全部包含在一個 Setapp 訂閱中。
+**摘要：** Evermusic Pro 透過 Setapp Mobile 提供，為你提供功能齊全的 iPhone 和 iPad 雲端音樂播放器，無需額外費用。從 Google Drive、Dropbox、OneDrive、NAS 等串流播放。下載以離線收聽。使用 10 段等化器微調音訊。全部包含在一個 Setapp 訂閱中。
 
 ## 什麼是 Setapp Mobile？
 
@@ -24,7 +24,7 @@ authors:
 
 ## Evermusic Pro 提供什麼
 
-Evermusic Pro 是 iOS 雲端連接音樂播放器和檔案管理員：
+Evermusic Pro 是 iOS 雲端連接音樂播放器和檔案管理器：
 
 - **雲端串流** 來自 Google Drive、Dropbox、OneDrive、iCloud、WebDAV 和 NAS
 - **離線下載** 無需網路即可收聽
@@ -45,7 +45,7 @@ Evermusic Pro 包含在 Setapp Mobile 訂閱中。無隱藏費用即可取得完
 下載專輯、藝術家或播放清單供離線使用。
 
 ### 發燒級播放
-內建 10 段等化器和低音增強器讓您調整音訊輸出。
+內建 10 段等化器和低音增強器讓你調整音訊輸出。
 
 ### NAS 和網路儲存存取
 連接 **NAS、SMB** 和 **WebDAV 伺服器** 遠端串流播放。
@@ -56,7 +56,7 @@ Evermusic Pro 包含在 Setapp Mobile 訂閱中。無隱藏費用即可取得完
 - **一站式音樂中心**：跨雲端服務和裝置串流、下載和組織音樂
 - **專業音訊功能**：完整格式支援、EQ 調諧、標籤編輯和網路儲存存取
 
-準備試用了嗎？透過 Setapp Mobile 取得 Evermusic Pro，立即開始串流您的雲端音樂庫。
+準備試用了嗎？透過 Setapp Mobile 取得 Evermusic Pro，立即開始串流你的雲端音樂庫。
 
 {{< cards cols="1" >}}
   {{< ls-card link="https://go.setapp.com/stp435?_target=https://www.setapp.com/setapp-mobile&stc=mobile" title="透過 Setapp Mobile 下載 Evermusic Pro" icon="download" >}}
@@ -73,7 +73,7 @@ Evermusic Pro 連接 Google Drive、Dropbox、OneDrive、iCloud、Box、MEGA、Y
 {{% /ls-details %}}
 
 {{% ls-details title="我可以用 Evermusic Pro 離線聽嗎？" closed="true" %}}
-可以。您可以下載單曲、專輯、藝術家或整個播放清單進行離線播放。
+可以。你可以下載單曲、專輯、藝術家或整個播放清單進行離線播放。
 {{% /ls-details %}}
 
 {{% ls-details title="Evermusic Pro 播放哪些音訊格式？" closed="true" %}}

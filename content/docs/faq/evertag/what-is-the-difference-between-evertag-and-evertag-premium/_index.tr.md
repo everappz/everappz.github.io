@@ -26,11 +26,11 @@ Uygulamanın ücretsiz sürümü, tüm kısıtlamaları kaldırmak ve Premium s�
 
 Ömür boyu satın almalar ve abonelikler, bu bilgileri senkronize etmek için iCloud kullanılarak iOS ve Mac arasında paylaşılır. iOS cihazınızda Premium sürüme sahipseniz, lütfen en son sürümün yüklü olduğundan ve iCloud'un etkin olduğundan emin olun. Uygulamayı iOS'ta başlatın ve satın alma bilgilerinizin iCloud'a yüklenmesi için bir dakika bekleyin.
 
-Ayrıca uygulama Ayarlarındaki 'Satın Almaları Geri Yükle' düğmesine basmayı da deneyebilirsiniz. Ardından Mac'inizdeki App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve Mac'inizde iOS cihazınızda kullandığınız iCloud ve App Store hesabını kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
+Ayrıca uygulama Ayarlarındaki 'Satın Alımları Geri Yükle' düğmesine basmayı da deneyebilirsiniz. Ardından Mac'inizdeki App Store'dan en son uygulama sürümünü yükleyin ve uygulamayı başlatın. İnternet bağlantınızın olduğundan ve Mac'inizde iOS cihazınızda kullandığınız iCloud ve App Store hesabını kullandığınızdan emin olun. Uygulamanın iCloud'dan satın alma bilgilerini indirmesi için bir dakika bekleyin. Premium sürüm Mac'inizde otomatik olarak etkinleşmelidir.
 
 ## Satın Almaları Geri Yükleme
 
-Yeni cihazınızdaki satın alma işleminizi geri yüklemek için 'Satın almaları geri yükle' menüsünü kullanın. Satın alma işlemlerinizin listesini göreceksiniz. Tüm satın alma işlemlerinizi göremiyorsanız, cihazın satın alma işlemlerini yapmak için kullanılan iTunes hesabıyla bağlantılı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
+Yeni cihazınızdaki satın alma işleminizi geri yüklemek için 'Satın alımları geri yükle' menüsünü kullanın. Satın alma işlemlerinizin listesini göreceksiniz. Tüm satın alma işlemlerinizi göremiyorsanız, cihazın satın alma işlemlerini yapmak için kullanılan iTunes hesabıyla bağlantılı olup olmadığını kontrol edin ve iCloud'un etkin olduğundan emin olun.
 
 Uygulamanızı yükselttikten sonra, mevcut satın alma işlemlerinizin ayrıntılarıyla birlikte Premium durum ekranını göreceksiniz.
 
@@ -58,7 +58,7 @@ Uygulamanızı yükselttikten sonra, mevcut satın alma işlemlerinizin ayrınt�
 - Sınırsız favoriler
 - Sınırsız etiket aramaları
 - Sınırsız albüm kapağı aramaları
-- Simge ve tema dahil tam UI kişiselleştirme
+- Temalar dahil tam UI kişiselleştirme
 
 | Özellik Açıklaması                                                     | Evertag Free | Evertag Premium |
 |------------------------------------------------------------------------|--------------|-----------------|
@@ -71,16 +71,8 @@ Uygulamanızı yükselttikten sonra, mevcut satın alma işlemlerinizin ayrınt�
 | Favori olarak işaretleyebileceğiniz dosyalar                           | 10           | Sınırsız        |
 | Günlük otomatik ses etiketi aramaları (MusicBrainz)                    | 20           | Sınırsız        |
 | Günlük otomatik albüm kapağı aramaları                                 | 20           | Sınırsız        |
-| Tam kişiselleştirme (özel uygulama simgesi, temalar, düzen)            | Hayır        | Evet            |
+| Tam kişiselleştirme (temalar, düzen)                                   | Hayır        | Evet            |
 
-
-## Premium'u Ücretsiz Deneyin
-
-'Ücretsiz premium deneyin' menüsünü kullanarak yalnızca sınırlı bir süre için Premium sürüme ücretsiz yükseltebilirsiniz. Premium sürümü ücretsiz almak için bir reklam izleyin veya arkadaşlarınıza bu uygulamadan bahsedin.
-
-{{< cards cols="1">}}
-  {{< ls-card title="" subtitle="Evertag Try Premium For Free Screen" image="/docs/faq/evertag/what-is-the-difference-between-evertag-and-evertag-premium/try-premium-for-free.webp" >}}
-{{< /cards >}}
 
 ## Ne Seçmeli?
 

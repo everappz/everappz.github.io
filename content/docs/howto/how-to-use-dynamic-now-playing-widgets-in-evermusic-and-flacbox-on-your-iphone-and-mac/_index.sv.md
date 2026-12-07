@@ -26,10 +26,10 @@ För att lägga till widgeten på din Mac:
 
    {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_aac9a1f8c7f14cf2bfff623db541f65d~mv2.png" width="400" >}}
 
-2. Scrolla ner för att hitta Evermusic eller Flacbox och välj önskad widgetstorlek (Liten, Medium, Stor).
+2. Scrolla ner för att hitta Evermusic eller Flacbox och välj önskad widgetstorlek (Liten, Medel, Stor).
 
    - **Liten**: Grundläggande uppspelningskontroll och lägg till i favoriter-åtgärd  
-   - **Medium**: Inkluderar extra hoppknappar  
+   - **Medel**: Inkluderar extra hoppknappar  
    - **Stor**: Inkluderar extra hoppknappar och ljudbokmärkesåtgärd
 
    {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_ef50a88f9b1b4d12b7dbbcadccaa312d~mv2.png" width="400" >}}
@@ -61,7 +61,7 @@ Varje gång du trycker på knappen **Ljudbokmärke** skapas ett nytt bokmärke f
 
 För att aktivera sömlös uppspelningsfortsättning:
 
-1. I appen, gå till **Inställningar > Audio Player > Allmänt** och aktivera **Spara Ljudspelarens Status**.  
+1. I appen, gå till **Inställningar > Ljudspelare > Allmänt** och aktivera **Spara uppspelningskö**. För att även återuppta varje fil från exakt den punkt där du slutade, aktivera **Spara uppspelningsposition**.  
 2. Med denna inställning aktiverad, om appen stängs eller laddas ur, visar widgeten en aktiv uppspelningsknapp. Genom att trycka på den öppnas appen i bakgrunden och uppspelningen återupptas från den senast sparade positionen.
 
 {{< figure src="/docs/howto/how-to-use-dynamic-now-playing-widgets-in-evermusic-and-flacbox-on-your-iphone-and-mac/21260c_a036bcfa1d894557bdccab78d340e52e~mv2.png" width="400" >}}
@@ -87,7 +87,7 @@ Välj Liten för grundläggande spela/pausa och favoriter. Välj Medium om du vi
 {{% /ls-details %}}
 
 {{% ls-details title="Kan jag använda widgeten för att återuppta en ljudbok?" closed="true" %}}
-Ja. Aktivera "Spara Ljudspelarens Status" i Inställningar, så återupptar widgeten uppspelningen från din senaste position även efter att appen har stängts.
+Ja. Aktivera "Spara uppspelningskö" och "Spara uppspelningsposition" i Inställningar > Ljudspelare > Allmänt, så återupptar widgeten uppspelningen från din senaste position även efter att appen har stängts.
 {{% /ls-details %}}
 
 {{% ls-details title="Finns widgetarna på iPad?" closed="true" %}}

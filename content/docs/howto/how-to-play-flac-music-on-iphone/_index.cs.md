@@ -71,11 +71,11 @@ To je celkem více než 120 formátů, což pokryje prakticky cokoli v moderní 
 
 ## Tři zvuková jádra, včetně jádra BASS
 
-Přehrávací jádro můžete vybrat v Nastavení, poté Audio Player, poté Audio Codec:
+Přehrávací jádro můžete vybrat v Nastavení, poté Audio přehrávač, poté Obecné, poté Přehrávací modul:
 
-- **System Codec + FFmpeg** — maximální kompatibilita a stabilita.
-- **FFmpeg** — vynutí cestu FFmpeg, která odemkne korekci výšky tónu a vlastní výstupní vzorkovací frekvenci.
-- **Jádro BASS™** — profesionální přehrávací jádro přidané ve [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odemkne zvukové efekty v reálném čase, procesor DSP, hudební vizualizér, přehrávání tracker a MOD a převzorkování ve vysoké kvalitě. Také přidává nezávislé ovládání výšky tónu (±60 semitones) a ovládání tempa (0.1× až 4×).
+- **Standardní** — maximální kompatibilita a stabilita.
+- **Univerzální** — vynutí cestu FFmpeg, která odemkne korekci výšky tónu a vlastní výstupní vzorkovací frekvenci.
+- **Zvukové efekty** — profesionální přehrávací jádro BASS™ přidané ve [Flacbox 7.6](/blog/flacbox-7-6-bass-audio-engine-effects-dsp-music-visualizer). Odemkne zvukové efekty v reálném čase, procesor DSP, hudební vizualizér, přehrávání tracker a MOD a převzorkování ve vysoké kvalitě. Také přidává nezávislé ovládání výšky tónu (±60 semitones) a ovládání tempa (0.1× až 4×).
 
 ## 10pásmový ekvalizér, zesílení basů a předzesilovač
 

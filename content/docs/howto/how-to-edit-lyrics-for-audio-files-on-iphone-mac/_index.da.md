@@ -32,7 +32,7 @@ For at tilslutte en cloud-lagringstjeneste:
 
 - Gå til **Forbindelser**
 
-- Tryk på **Tilslut til cloud-lagring**
+- Tryk på **Opret forbindelse til en cloud-lagring**
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tilslut til cloud-lagring" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/connect-to-cloud-storage.webp" >}}
@@ -60,7 +60,7 @@ Du kan redigere lyd-tags for filer gemt direkte på din enhed uden at importere 
 
 - **Gå til sektionen "Lokale filer"**, rul derefter ned til **"Filer på denne enhed"**
 
-- Tryk på **"Tilslut en mappe"**.
+- Tryk på **"Forbind en mappe"**.
 
 - I mappevælgeren vælg den mappe, du vil have adgang til, og tryk på **"Åbn"** for at bekræfte.
 
@@ -76,7 +76,7 @@ Du kan redigere lyd-tags for filer gemt direkte på din enhed uden at importere 
   
 - Tryk på menupunktet **Alle enhedsmapper**
   
-- Tryk på **Tilslut en mappe**
+- Tryk på **Forbind en mappe**
 
 - I mappevælgeren vælg den mappe, du vil have adgang til, og tryk på **"Åbn"** for at bekræfte.
 
@@ -100,7 +100,7 @@ Evertag tilbyder to redigeringstilstande:
 
 - **Batchtilstand**  
   - Rediger flere filer på én gang og anvend delt metadata.  
-  - For at aktivere, rul ned og tryk på **Rediger flere filer samtidigt**.
+  - For at aktivere, rul ned og tryk på **Rediger filer samtidigt**.
 
 ## Enkeltfiltilstand
 
@@ -118,7 +118,7 @@ Du kan gå ind i batchredigering på to måder:
 
 1. **Fra Filhåndtering**  
    - Tryk på **Flere handlinger** (•••) øverst til højre.  
-   - Tryk på **Vælg**, vælg flere filer, og tryk derefter på **Rediger lyd-tags**.
+   - Tryk på **Vælg**, vælg flere filer, og tryk derefter på **Rediger lydtags**.
 
 2. **Fra Tag-editoren**  
    - Åbn en fil, rul ned og tryk på **Rediger filer samtidigt** for at indlæse alle filer fra samme mappe.
@@ -129,20 +129,20 @@ Efter redigering, tryk på **Gem** for at anvende ændringerne.
 
 Sådan tilføjer eller opdaterer du **usynkroniserede sangtekster** indlejret i dine lydfiler ved hjælp af Evertag-appen.
 
-### Tryk på tekstfeltet "Usynkroniserede sangtekster"
+### Tryk på tekstfeltet "Sangtekster"
 
-I tilstanden **Udvidede tags**, rul ned og tryk på tekstfeltet **Usynkroniserede sangtekster**.
+I tilstanden **Udvidede tags**, rul ned og tryk på tekstfeltet **Sangtekster**.
 
 {{< cards cols="1">}}
-{{< ls-card title="" subtitle="Tekstfelt for usynkroniserede sangtekster" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
+{{< ls-card title="" subtitle="Tekstfelt for sangtekster" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/advisory-rating-2.webp" >}}
 {{< /cards >}}
 
 > Lydfiler der understøtter **ID3-tags** (som `.mp3` eller `.wav`) lader dig tilføje sangtekster på flere sprog. Hvis du redigerer en ID3-tagget fil, aktiverer Evertag fuld flersproget understøttelse.  
-> For andre formater (f.eks. FLAC, M4A) understøttes kun en enkelt sangtekstpost. Efter at have trykket på feltet **Usynkroniserede sangtekster** kan du tilføje eller redigere sangtekstindholdet.
+> For andre formater (f.eks. FLAC, M4A) understøttes kun en enkelt sangtekstpost. Efter at have trykket på feltet **Sangtekster** kan du tilføje eller redigere sangtekstindholdet.
 
 ### Tilføj en ny side (kun ID3-tags)
 
-Hvis du redigerer ID3-tags, viser næste skærm en knap **Tilføj ny side**. Tryk på den for at begynde at tilføje en ny sangtekstpost.
+Hvis du redigerer ID3-tags, viser næste skærm en knap **Tilføj en ny side**. Tryk på den for at begynde at tilføje en ny sangtekstpost.
 
 {{< cards cols="1">}}
 {{< ls-card title="" subtitle="Tilføj ny sangtekstside" image="/docs/howto/how-to-edit-lyrics-for-audio-files-on-iphone-mac/add-new-page.webp" >}}

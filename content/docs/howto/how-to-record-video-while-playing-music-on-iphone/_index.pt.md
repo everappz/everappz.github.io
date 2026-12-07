@@ -1,66 +1,66 @@
 ---
-title: "Como gravar vídeo enquanto toca música no iPhone"
-description: "Aprenda como tocar música em segundo plano enquanto grava vídeo no seu iPhone usando o Evermusic. Funciona com TikTok, Instagram e todos os aplicativos de câmera."
+title: "Como gravar vídeo enquanto reproduz música no iPhone"
+description: "Saiba como reproduzir música em segundo plano enquanto grava vídeo no seu iPhone com o Evermusic. Funciona com TikTok, Instagram e todas as aplicações de câmara."
 date: 2019-12-31
 tags: ["música", "áudio", "iphone", "reprodução", "modo", "misto", "segundo plano", "saída", "gravar", "vídeo"]
-keywords: ["gravar vídeo enquanto toca música no iPhone", "como tocar música enquanto filma iPhone", "Evermusic modo misto", "música de fundo vídeo iPhone", "reprodução de música iPhone gravação", "TikTok vídeo música", "tutorial Evermusic", "modo de saída de áudio iOS"]
+keywords: ["gravar vídeo enquanto reproduz música no iPhone", "como reproduzir música enquanto filma iPhone", "Evermusic modo misto", "música de fundo vídeo iPhone", "reprodução de música iPhone gravação", "TikTok vídeo música", "tutorial Evermusic", "modo de saída de áudio iOS"]
 readingTime: 1
 ---
 
 {{< ls-author-byline >}}
 
 
-**Resumo:** Defina a saída de áudio do Evermusic para "Modo misto," comece a reproduzir uma faixa, depois abra o aplicativo Câmera e grave. A música continua tocando em segundo plano. Funciona com TikTok, Instagram e qualquer aplicativo de câmera.
+**Resumo:** Defina a saída de áudio do Evermusic para "Modo misto", comece a reproduzir uma faixa e depois abra a aplicação Câmara e grave. A música continua a tocar em segundo plano. Funciona com TikTok, Instagram e qualquer aplicação de câmara.
 
-Acabamos de compartilhar um pequeno truque que permite tocar música em segundo plano enquanto grava vídeo no seu iPhone. Você pode achar isso útil na próxima vez que decidir criar um novo vídeo legal para o TikTok.
+Partilhamos aqui um pequeno truque que permite reproduzir música em segundo plano enquanto grava vídeo no seu iPhone. Poderá achá-lo útil da próxima vez que decidir criar um novo vídeo fantástico para o TikTok.
 
-## Baixe o aplicativo
+## Transfira a aplicação
 
-Abra a App Store e procure o aplicativo chamado [Evermusic](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198). Baixe-o gratuitamente.
+Abra a App Store e procure a aplicação chamada [Evermusic](https://apps.apple.com/app/evermusic-cloud-music-player/id885367198). Transfira-a gratuitamente.
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_9430a2a876cf4747b996044a6493696d~mv2.jpg" alt="Evermusic na App Store" width="400" >}}
 
 ## Importar música
-Adicione músicas usando o [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes), [compartilhamento de arquivos do iTunes](/docs/howto/how-to-play-local-itunes-files-on-my-iphone) ou importe músicas existentes no seu iPhone.
+Adicione músicas através do [WiFi Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes), da [partilha de ficheiros do iTunes](/docs/howto/how-to-play-local-itunes-files-on-my-iphone) ou importe músicas existentes no seu iPhone.
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_e1998cc648c24dbcb081c8ce76578715~mv2.jpg" alt="Adicionar música ao Evermusic" width="400" >}}
 
 ## Alterar o modo de saída de áudio
 
-Abra "Configurações" do aplicativo - "Reprodutor de áudio" - "Geral" - "Modo de saída de áudio" e altere para "Modo misto".
+Abra "Definições" da aplicação - "Leitor de áudio" - "Geral" - "Modo de saída de áudio" e altere para "Modo misto".
 
 {{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_59fdf74049e6464f8e9611fdcf9360af~mv2.jpg" alt="Modo de saída de áudio - Misto" width="400" >}}
 
-## Iniciar o reprodutor
-Inicie o reprodutor de áudio tocando em qualquer faixa no aplicativo.
+## Iniciar o leitor
+Toque em qualquer faixa na aplicação para iniciar o leitor de áudio.
 
-{{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_5b2c8042b10a4678a7e45b16406f8449~mv2.jpg" alt="Reprodutor de áudio Evermusic" width="400" >}}
+{{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_5b2c8042b10a4678a7e45b16406f8449~mv2.jpg" alt="Leitor de áudio Evermusic" width="400" >}}
 
-## Abrir o aplicativo Câmera
+## Abrir a aplicação Câmara
 
-Abra o aplicativo de câmera ou qualquer outro aplicativo e comece a gravar.   
-Esse truque funciona em todos os iPhones.
+Abra a aplicação de câmara ou qualquer outra aplicação e comece a gravar.   
+Este truque funciona em todos os iPhones.
 
-{{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_fff02309eeb74e7fa8d73d948ad6157f~mv2.jpg" alt="Câmera do iPhone enquanto toca música" width="400" >}}
+{{< figure src="/docs/howto/how-to-record-video-while-playing-music-on-iphone/21260c_fff02309eeb74e7fa8d73d948ad6157f~mv2.jpg" alt="Câmara do iPhone enquanto reproduz música" width="400" >}}
 
 ## Perguntas frequentes
 
 {{% ls-details title="A música de fundo é gravada no vídeo?" closed="true" %}}
-A música é reproduzida pelo alto-falante do iPhone, então o microfone a captará junto com outros sons ambiente. Para um áudio mais limpo, considere usar um alto-falante externo posicionado perto do microfone.
+A música é reproduzida pelo altifalante do iPhone, pelo que o microfone a captará juntamente com outros sons ambiente. Para um áudio mais limpo, considere utilizar um altifalante externo posicionado perto do microfone.
 {{% /ls-details %}}
 
 {{% ls-details title="Isso funciona com TikTok e Instagram?" closed="true" %}}
-Sim. Uma vez que o Evermusic esteja configurado no Modo misto e uma faixa esteja tocando, a música continua quando você abre o TikTok, Instagram ou qualquer outro aplicativo de câmera ou gravação.
+Sim. Assim que o Evermusic estiver configurado no Modo misto e uma faixa estiver a tocar, a música continua quando abre o TikTok, o Instagram ou qualquer outra aplicação de câmara ou gravação.
 {{% /ls-details %}}
 
 {{% ls-details title="O que é o Modo misto no Evermusic?" closed="true" %}}
-O Modo misto é uma configuração de saída de áudio que permite ao Evermusic compartilhar a sessão de áudio com outros aplicativos. Isso evita que a música pare quando outro aplicativo acessa o microfone ou a câmera.
+O Modo misto é uma definição de saída de áudio que permite ao Evermusic partilhar a sessão de áudio com outras aplicações. Isto evita que a música pare quando outra aplicação acede ao microfone ou à câmara.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso usar o Flacbox em vez do Evermusic para isso?" closed="true" %}}
-Sim. O Flacbox também suporta o modo de saída de áudio Misto. Os passos são os mesmos: ative o Modo misto nas Configurações, inicie a reprodução e abra o aplicativo de câmera.
+Sim. O Flacbox também suporta o modo de saída de áudio Misto. Os passos são os mesmos: ative o Modo misto nas Definições, inicie a reprodução e abra a aplicação de câmara.
 {{% /ls-details %}}
 
 {{% ls-details title="Posso jogar enquanto a música do Evermusic toca em segundo plano?" closed="true" %}}
-Sim. Com o Modo misto ativado, a música do Evermusic continua tocando quando você abre qualquer jogo ou aplicativo. Tanto o áudio do jogo quanto sua música serão reproduzidos ao mesmo tempo.
+Sim. Com o Modo misto ativado, a música do Evermusic continua a tocar quando abre qualquer jogo ou aplicação. Tanto o áudio do jogo como a sua música serão reproduzidos ao mesmo tempo.
 {{% /ls-details %}}

@@ -46,8 +46,8 @@ Följ dessa steg för att aktivera sömlös åtkomst mellan din dator och iOS-en
 
    ![Windows SMB-delningsskärm](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_c503c5d0d1f44daeb14d5a4cadfe9ac2~mv2.png)
 
-6. Klicka på "Färdig".
-7. Klicka på "Färdig" i fönstret "Fildelning" och kom ihåg mappsökvägen.
+6. Klicka på "Klar".
+7. Klicka på "Klar" i fönstret "Fildelning" och kom ihåg mappsökvägen.
 
    ![Windows SMB delad mapp](/docs/howto/transfer-your-files-from-the-computer-to-iphone-using-smb-protocol/21260c_350e2dca694b41bcade8f455acc4e481~mv2.png)
 
@@ -65,12 +65,12 @@ Följ dessa steg för att aktivera sömlös åtkomst mellan din dator och iOS-en
 
 *Om din dator visas i avsnittet "Tillgängliga enheter":*
 
-Om din dator är synlig i avsnittet "Tillgängliga enheter" och du valde "Alla: Skrivskyddad" i föregående steg, tryck helt enkelt på din dator så ansluts den automatiskt.
+Om din dator är synlig efter att du tryckt på "Tillgängliga enheter" i avsnittet "Lokalt nätverk" och du valde "Alla: Skrivskyddad" i föregående steg, tryck helt enkelt på din dator så ansluts den automatiskt.
 
 *Om din dator inte visas automatiskt:*
 
-1. Tryck på "Anslut en molntjänst".
-2. Välj "SMB" på skärmen "Anslut en molntjänst".
+1. Tryck på "Anslut en molnlagring".
+2. Välj "SMB" på skärmen "Anslut en molnlagring".
 
    
 {{< figure
@@ -98,7 +98,7 @@ Om din dator är synlig i avsnittet "Tillgängliga enheter" och du valde "Alla: 
   width="400"
 >}}
 
-6. När du har anslutit din dator med SMB-protokollet visas den i avsnittet "Molntjänster" på skärmen "Anslutningar".
+6. När du har anslutit din dator med SMB-protokollet visas den i avsnittet "Molnlagring" på skärmen "Anslutningar".
 7. Öppna den anslutna tjänsten och navigera till önskad mapp.
 
   {{< figure
@@ -126,8 +126,8 @@ Ibland kan du stöta på problem med mappar som innehåller specialtecken när d
 
 2. **Använd systemets filöppningsmeny:**  
    • Navigera till "Lokala filer".  
-   • Scrolla ner till avsnittet "Filer på denna enhet".  
-   • Tryck på "Öppna filer..." eller "Öppna mappar...".  
+   • Scrolla ner till avsnittet "Filer på den här enheten".  
+   • Tryck på "Öppna filerna..." eller "Öppna mapparna...".  
    • Hitta din server och välj de filer eller mappar du behöver.  
    • Tryck på "Öppna" för att bekräfta ditt val.
 

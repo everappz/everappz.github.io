@@ -147,5 +147,5 @@ Sì. `AVAssetResourceLoaderDelegate` funziona con qualsiasi tipo di media suppor
 {{% /ls-details %}}
 
 {{% ls-details title="Supporta la riproduzione audio in background?" closed="true" %}}
-Sì, a condizione che tu abilitino la modalità background "Audio, AirPlay e Picture in Picture" nelle capacità della tua app e configuri correttamente l'`AVAudioSession`.
+Sì, a condizione che tu abiliti la modalità background "Audio, AirPlay e Picture in Picture" nelle capacità della tua app e configuri correttamente l'`AVAudioSession`.
 {{% /ls-details %}}

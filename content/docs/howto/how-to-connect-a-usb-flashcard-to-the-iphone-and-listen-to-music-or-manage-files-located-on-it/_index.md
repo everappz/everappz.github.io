@@ -24,7 +24,7 @@ or connect your USB flashcard using [Apple Lightning to USB 3 Camera Adapter](ht
 
 ![Apple Lightning Card Reader 2](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_33bca1e41db84a0a9fedfcbe804830de~mv2.jpeg)
 
-In this case open the Evermusic, Flacbox, Evertag app and navigate to the "Local Files" tab. Scroll down to the "Files on this iPhone" section and tap "Open files..." to activate the "External Files Picker".
+In this case open the Evermusic, Flacbox, Evertag app and navigate to the "Local Files" tab. Scroll down to the "Files on this iPhone" section and tap "Open the files..." to activate the "External Files Picker".
 
 ![Evermusic: Files on this iPhone section](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it/21260c_60686b5f3e0d43a0a169dfae25462e46~mv2.png)
 

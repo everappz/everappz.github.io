@@ -151,7 +151,7 @@ Ubah iPhone atau iPad jadi drive nirkabel yang berbagi file dengan <strong>peran
   {{< ls-design-feature-card 
     icon="folder"
     image="/products/everdisk/screenshots/file_manager.png"  
-    title="Pengelola File" 
+    title="Pengelola Berkas" 
     method="Fill"
     options="1030x400 q82 webp Center"
     subtitle="Kelola semua yang ada di perangkat Anda: jelajahi dalam daftar atau grid, buat folder, ganti nama, pindahkan, salin, zip dan unzip, serta hapus." 
@@ -400,7 +400,7 @@ Audio diputar dari file lokal Anda, folder yang terhubung, koleksi Musik Anda, d
 {{% /ls-details %}}
 
 {{% ls-details title="Bisakah saya menonton video di aplikasi?" closed="true" %}}
-Ya. Ketuk video untuk memutarnya layar penuh. Everdisk memakai pemutar video sistem bawaan, jadi Anda mendapatkan kontrol yang familier, termasuk AirPlay, Picture in Picture, dan kecepatan pemutaran.<br><br>
+Ya. Ketuk video untuk memutarnya layar penuh. Everdisk memakai pemutar video sistem bawaan, jadi Anda mendapatkan kontrol yang familier, termasuk AirPlay, Gambar dalam Gambar, dan kecepatan pemutaran.<br><br>
 
 Video diputar dari file lokal Anda dan folder yang terhubung, atau di-streaming langsung dari perangkat yang Anda sambungkan di tab Perangkat, jadi Anda tidak perlu mengunduh seluruh file terlebih dahulu.
 {{% /ls-details %}}

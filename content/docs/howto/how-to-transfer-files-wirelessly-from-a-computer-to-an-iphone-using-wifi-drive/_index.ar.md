@@ -24,7 +24,7 @@ Wi-Fi Drive هو أسهل طريقة لنقل ملفاتك من الكمبيوت
 
 1. افتح أي من تطبيقاتنا مثل [Evermusic](/products/evermusic)، [Flacbox](/products/flacbox)، [Evertag](/products/evertag)، [Evervideo](/products/evervideo).
 
-2. شغّل التطبيق > انتقل إلى "الاتصالات" > "الكمبيوتر" > "الاتصال عبر Wi-Fi".
+2. شغّل التطبيق > انتقل إلى "الاتصالات" > "الكمبيوتر" > "الاتصال باستخدام Wi-Fi".
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="شاشة اتصال Wi-Fi Drive" width="400" >}}
 

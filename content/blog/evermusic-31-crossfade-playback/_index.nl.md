@@ -30,7 +30,7 @@ Crossfade elimineert stilte tussen nummers door het einde van het ene nummer te 
 
 Je kunt de crossfade-duur instellen van **3 tot 15 seconden** of helemaal uitschakelen.
 
-`Settings → Audio Player → Crossfade Playback`
+`Instellingen → Audiospeler → Afspelen met crossfade`
 
 ### Vernieuwde muziekbibliotheek
 
@@ -41,7 +41,7 @@ De muziekbibliotheekinterface is opnieuw opgebouwd voor snelheid en duidelijkhei
 - Sorteer op naam, grootte, tracknummer, album of artiest
 - Pas de **snelheid van metadata-scanning** aan om prestatie en batterijduur in balans te brengen
 
-`Settings → Music Library → Metadata Reading`
+`Instellingen → Bibliotheek → Metadatascan`
 
 ### Back-up en herstel van muziekbibliotheek
 
@@ -51,14 +51,14 @@ Bescherm je muziekgegevens met één-tik back-up:
 - Sla één archiefbestand op in je verbonden cloudopslag
 - Herstel alles met één tik op elk apparaat
 
-`Settings → Backup & Restore`
+`Instellingen → Back-up en herstel`
 
 ### Verbeterde audiospeler-wachtrij
 
 Nieuwe wachtrijbediening geeft je meer flexibiliteit:
 
-- **Play Next** — voeg een nummer in direct na het huidige nummer
-- **Play Later** — voeg nummers toe aan het einde van de wachtrij
+- **Volgende afspelen** — voeg een nummer in direct na het huidige nummer
+- **Later afspelen** — voeg nummers toe aan het einde van de wachtrij
 - Herorden of verwijder nummers met eenvoudige gebaren
 
 ### iPod-bibliotheekintegratie
@@ -78,9 +78,9 @@ Bewerk inloggegevens voor elke verbonden clouddienst zonder het account te verwi
 
 ### Verbeterde tag-editor
 
-De **Audio Tags Editor** verwerkt metadatacorrectie nu betrouwbaarder:
+De **Editor voor audiotags** verwerkt metadatacorrectie nu betrouwbaarder:
 
-- Gebruik de actie **Identify** om bestandsnamen te scannen en ID3-tags automatisch bij te werken
+- Gebruik de actie **Automatisch audiotags zoeken** om bestandsnamen te scannen en ID3-tags automatisch bij te werken
 - Repareer beschadigde metadata of voeg ontbrekende albuminformatie in bulk toe
 
 [Download Evermusic uit de App Store](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) en probeer deze functies vandaag nog.
@@ -90,7 +90,7 @@ De **Audio Tags Editor** verwerkt metadatacorrectie nu betrouwbaarder:
 ## Veelgestelde vragen
 
 {{% ls-details title="Wat is crossfade-weergave in Evermusic?" closed="true" %}}
-Crossfade-weergave laat het einde van het ene nummer overlopen in het begin van het volgende, waardoor naadloze overgangen ontstaan. Je kunt de duur instellen tussen 3 en 15 seconden in Settings → Audio Player → Crossfade Playback.
+Crossfade-weergave laat het einde van het ene nummer overlopen in het begin van het volgende, waardoor naadloze overgangen ontstaan. Je kunt de duur instellen tussen 3 en 15 seconden in Instellingen → Audiospeler → Afspelen met crossfade.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik mijn Evermusic-afspeellijsten back-uppen naar cloudopslag?" closed="true" %}}
@@ -102,7 +102,7 @@ Ja. Je kunt je iPod-bibliotheek doorzoeken op afspeellijsten, albums, artiesten 
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe repareer ik onjuiste liedtags in Evermusic?" closed="true" %}}
-Gebruik de ingebouwde tag-editor en tik op de actie Identify. Evermusic scant je bestandsnamen en werkt ID3-tags automatisch bij met gecorrigeerde metadata.
+Gebruik de ingebouwde tag-editor en tik op de actie Automatisch audiotags zoeken. Evermusic scant je bestandsnamen en werkt ID3-tags automatisch bij met gecorrigeerde metadata.
 {{% /ls-details %}}
 
 {{% ls-details title="Welke clouddiensten ondersteunt Evermusic?" closed="true" %}}

@@ -14,11 +14,11 @@ readingTime: 14
 
 Op dit scherm heb je toegang tot de applicatie-instellingen en kun je upgraden naar de Premium-versie. De instellingen zijn ingedeeld in de volgende secties:
 
-- **Aankopen & updates** — upgrade naar Premium, aankopen herstellen, software-update / "Wat is er nieuw" bekijken
-- **App-voorkeuren** — toegangscode, bestandsbeheerder, audio-taggeditor, Wi-Fi Drive, personalisatie, vensterinstellingen (iPad/Mac), taal
-- **Feedback & meer** — app beoordelen, feedback sturen, vrienden vertellen, abonneren, meer apps ontdekken
+- **Aankopen en updates** — upgrade naar Premium, aankopen herstellen, software-update / "Wat is er nieuw" bekijken
+- **App-voorkeuren** — editor voor audiotags, bestandsbeheerder, Wi-Fi Drive, toegangscode, personalisatie, venster (iPad/Mac), taal
+- **Feedback & meer** — app beoordelen, feedback sturen, deze app delen, nieuws & updates, ontdek meer apps
 - **Help** — Helpcentrum, Gebruikershandleiding, Instructies, Veelgestelde vragen
-- **Juridisch & privacy** — Voorwaarden, Privacybeleid, Juridische mededelingen, Analytics & gegevensverzameling
+- **Juridisch en privacy** — Voorwaarden, Privacybeleid, Juridische mededelingen, Analytics & gegevensverzameling
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Instellingen Scherm" image="/docs/guide/evertag/img/settings.webp" >}}
@@ -42,10 +42,6 @@ Je kunt ook proberen op de knop "Aankopen herstellen" in de app-instellingen te 
 
 Om je aankoop op het nieuwe apparaat te herstellen, gebruik je gewoon het menu **Aankopen -> Aankopen herstellen**. Je ziet een lijst van je aankopen. Als je niet alle aankopen ziet, controleer dan of het apparaat is verbonden met dezelfde iTunes-account die is gebruikt voor de aankopen en zorg ervoor dat iCloud is ingeschakeld.
 
-## Premium gratis proberen 
-
-Je kunt gratis upgraden naar de Premium-versie, maar slechts voor een beperkte tijd via dit menu. Kijk gewoon een advertentie of vertel je vrienden over deze app om de Premium-versie gratis te krijgen.
-
 ## Aankopen 
 
 Je kunt eerdere aankopen herstellen via dit menu. Als je activeringsfouten tegenkomt, probeer dan de optie "Aankopen herstellen bij app-start" in te schakelen.
@@ -66,7 +62,7 @@ De bestandsbeheerder ondersteunt toegang tot verbonden cloudopslagaccounts en bi
   {{< ls-card title="" subtitle="Evertag Instellingen Bestandsbeheerder Scherm" image="/docs/guide/evertag/img/settings-file-manager.webp" >}}
 {{< /cards >}}
 
-### Bestandsoverdrachten
+### Netwerktype voor bestandsoverdrachten
 
 Kies je netwerkvoorkeur bij het downloaden van bestanden naar je apparaat — alleen Wi-Fi of Wi-Fi & mobiele data.
 
@@ -86,17 +82,25 @@ Je kunt downloads inschakelen zelfs wanneer de app op de achtergrond werkt. Houd
 
 Definieer je standaard downloadmap of kies ervoor om elke keer te worden gevraagd waar je bestanden wilt opslaan.
 
-### Volledige bestandsnamen weergeven
+### Alle bestandsextensies weergeven
 
 Activeer deze optie als je volledige bestandsnamen, inclusief extensies, wilt zien in de bestandsbeheerder.
 
-### Miniaturen voor bestanden
+### Netwerktype voor bestandsminiaturen
 
-Kies of miniaturen voor bestanden in cloudopslag worden geladen (en of mobiele data is toegestaan), open de cachemap of verwijder gecachede miniaturen om opslagruimte vrij te maken.
+Kies of miniaturen voor bestanden in cloudopslag alleen via Wi-Fi of ook via mobiele data worden geladen.
 
-### Tijdelijke bestanden verwijderen
+### Cache voor miniaturen
 
-Wis de cachemap van de applicatie om opslagruimte terug te winnen.
+Tik op **Weergeven in map** om de map te openen waarin gecachede miniaturen worden opgeslagen.
+
+### Opslag van miniaturen
+
+Tik op **Alles verwijderen** om gecachede miniaturen te verwijderen en opslagruimte vrij te maken.
+
+### Tijdelijke bestanden
+
+Tik op **Alles verwijderen** om de cachemap van de applicatie te wissen en opslagruimte terug te winnen.
 
 ## Audio-taggeditor
 
@@ -113,7 +117,7 @@ Kies de schaalmethode (Klein / Gemiddeld / Groot / Extra groot) voor de albumhoe
 ### Opties voor het opslaan van tags
 
 - **ID3v2.4** — Sla tags op in het ID3v2.4-formaat indien mogelijk. Schakel uit als oudere spelers de tags niet correct lezen en de app valt terug op ID3v2.3.
-- **Dubbele tags** — Dupliceer veelgebruikte metadatavelden in beide tagsecties van het bestand voor compatibiliteit met oudere spelers.
+- **Tags dupliceren** — Dupliceer veelgebruikte metadatavelden in beide tagsecties van het bestand voor compatibiliteit met oudere spelers.
 
 ### Online bestanden bijwerken
 
@@ -125,11 +129,11 @@ Bepaal of de lokaal gedownloade kopie van een cloudbestand automatisch wordt ver
 
 ### Knoppen op het hoofdscherm
 
-Pas aan welke acties verschijnen op het hoofdscherm van de taggeditor (Automatisch audiotags zoeken, Handmatig audiotags zoeken, Albumafbeelding zoeken, Albumafbeelding opslaan, Codering normaliseren, Audiotags verwijderen). Je kunt ook **Uitgebreide tags weergeven** en **Bestanden tegelijkertijd bewerken** instellen zodat de editor altijd opent in je gewenste modus.
+Pas aan welke acties verschijnen op het hoofdscherm van de taggeditor (Automatisch audiotags zoeken, Handmatig audiotags zoeken, Albumafbeelding zoeken, Albumafbeelding opslaan, Codering normaliseren, Audiotags verwijderen). Je kunt ook **Uitgebreide tags tonen** en **Bestanden gelijktijdig bewerken** instellen zodat de editor altijd opent in je gewenste modus.
 
-## WiFi-Drive
+## Wi-Fi Drive
 
-In dit gedeelte kun je de WiFi Drive-functie activeren, waarmee je bestanden kunt overdragen van je computer naar dit apparaat via een desktopwebbrowser. We hebben gedetailleerde instructies voor het gebruik van WiFi Drive [hier](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
+In dit gedeelte kun je de Wi-Fi Drive-functie activeren, waarmee je bestanden kunt overdragen van je computer naar dit apparaat via een desktopwebbrowser. We hebben gedetailleerde instructies voor het gebruik van Wi-Fi Drive [hier](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive).
 
 ## Personalisatie
 
@@ -139,10 +143,6 @@ In dit gedeelte kun je de instellingen voor de gebruikersinterface aanpassen aan
   {{< ls-card title="" subtitle="Evertag Instellingen Personalisatie Scherm" image="/docs/guide/evertag/img/settings-personalization.webp" >}}
 {{< /cards >}}
 
-### App-pictogram
-
-Kies een alternatief pictogram voor het startscherm/dock voor de app, of behoud de standaard. Sommige alternatieve pictogrammen maken deel uit van de Premium-personalisatiefuncties.
-
 ### Kleurenschema
 
 Pas het gebruikersinterface-thema aan en schakel de donkere modus hier in. Wanneer de standaardoptie is geselecteerd, past de applicatie het kleurenschema aan op basis van de weergave-instellingen van je apparaat.
@@ -151,23 +151,11 @@ Pas het gebruikersinterface-thema aan en schakel de donkere modus hier in. Wanne
 
 Pas aan hoe items in de lijst worden weergegeven, wat vooral handig is voor apparaten met kleinere schermen. Je kunt kiezen of de app de hoogte automatisch aanpast op basis van de inhoud of kleinere pictogrammen in lijstcellen toont om meer ruimte voor tekst te bieden.
 
-### Limiet voor het laden van inhoud
-
-Stel het maximale aantal items in dat de app per pagina laadt in een map (100, 500, 1000, 5000 of geen limiet). Paginering houdt het laden van mappen snel; schakel de limiet uit als je alles in één keer wilt laden.
-
-### Stijl van het hoofdmenu (iPad en Mac)
-
-Kies op iPad en Mac tussen een gewoon hoofdmenu of een uitbreidbaar, gegroepeerd menu in de zijbalk.
-
-### Stijl van het scherm voor lokale bestanden
-
-Kies een gewone of gegroepeerde indeling voor het scherm Lokale bestanden.
-
 ### Contextmenustijl
 
 Selecteer een stijl voor het contextmenu dat verschijnt wanneer je op de knop 'Meer acties' tikt — systeemmenu of het aangepaste onderste sheet van de app.
 
-## Vensterinstellingen (iPad en Mac)
+## Venster (iPad en Mac)
 
 Bepaal op iPad en Mac of het scherm actief moet blijven terwijl je de applicatie gebruikt, en configureer andere opties op vensterniveau.
 
@@ -191,7 +179,7 @@ Heb je feedback of heb je hulp nodig? Stuur je feedback naar ons ondersteuningst
 
 Deel deze applicatie met je vrienden en verspreid het woord.
 
-## Meer apps ontdekken
+## Ontdek meer apps
 
 Verken onze andere apps en ontdek meer uit onze collectie.
 

@@ -14,7 +14,7 @@ authors:
 
 {{< ls-author-byline >}}
 
-**In breve:** [Everdisk](/products/everdisk) è la nostra nuova app che trasforma il tuo **iPhone o iPad in un'unità wireless** e in un hub che si connette anche agli altri tuoi dispositivi. Tocca **Start** ed Everdisk avvia **quattro server contemporaneamente**: **DLNA** per smart TV e lettori multimediali, **HTTP** per qualsiasi browser web, **WebDAV** per Finder, Windows e Linux, e **FTP** per le app di gestione file. Ogni dispositivo si connette come preferisce. Condividi i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, trasmetti in streaming su una TV senza cavi, monta il tuo dispositivo come unità di rete o sposta i file tramite un **cavo USB** quando non c'è Wi-Fi. Everdisk si connette anche verso l'esterno a server **DLNA, WebDAV, FTP e SFTP**, ha un **gestore file** integrato con compressione ed estrazione, e può **scansionare documenti in PDF**, **annotare e firmare PDF** e offrire un **kit completo di strumenti PDF**. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Tutto resta sulla tua rete locale. Download gratuito, con un acquisto Premium Lifetime opzionale una tantum.
+**In breve:** [Everdisk](/products/everdisk) è la nostra nuova app che trasforma il tuo **iPhone o iPad in un'unità wireless** e in un hub che si connette anche agli altri tuoi dispositivi. Tocca **START** ed Everdisk avvia **quattro server contemporaneamente**: **DLNA** per smart TV e lettori multimediali, **HTTP** per qualsiasi browser web, **WebDAV** per Finder, Windows e Linux, e **FTP** per le app di gestione file. Ogni dispositivo si connette come preferisce. Condividi i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, trasmetti in streaming su una TV senza cavi, monta il tuo dispositivo come unità di rete o sposta i file tramite un **cavo USB** quando non c'è Wi-Fi. Everdisk si connette anche verso l'esterno a server **DLNA, WebDAV, FTP e SFTP**, ha un **gestore file** integrato con compressione ed estrazione, e può **scansionare documenti in PDF**, **annotare e firmare PDF** e offrire un **kit completo di strumenti PDF**. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Tutto resta sulla tua rete locale. Download gratuito, con un acquisto Premium Lifetime opzionale una tantum.
 
 ---
 
@@ -22,7 +22,7 @@ authors:
 
 Siamo felici di lanciare una nuova app: **[Everdisk](/products/everdisk)**.
 
-Everdisk trasforma il tuo **iPhone o iPad in un'unità wireless** e in un hub che si connette anche agli altri tuoi dispositivi. Condividi i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, sfoglia e trasmetti in streaming da altri server e gestisci tutto direttamente sul tuo dispositivo. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Basta toccare Start e sei pronto.
+Everdisk trasforma il tuo **iPhone o iPad in un'unità wireless** e in un hub che si connette anche agli altri tuoi dispositivi. Condividi i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, sfoglia e trasmetti in streaming da altri server e gestisci tutto direttamente sul tuo dispositivo. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Basta toccare START e sei pronto.
 
 L'idea è semplice. Il telefono che hai in tasca contiene già le tue foto, i tuoi video, la tua musica e i tuoi documenti. Allora perché spostarli su una TV, un laptop o un altro telefono dovrebbe richiedere un account cloud, una sincronizzazione iTunes o un cavo che non trovi mai? Everdisk elimina tutto questo. Condivide ciò che è già sul tuo dispositivo, sulla rete che stai già usando.
 
@@ -37,13 +37,13 @@ Il cuore di Everdisk è che avvia **quattro server allo stesso tempo**, così og
 - **WebDAV** fa apparire il tuo dispositivo come una normale unità di rete in Mac Finder, Windows o Linux, così puoi trascinare i file in entrambe le direzioni.
 - **FTP** funziona con le app di gestione file e con gli utenti esperti che preferiscono un client classico.
 
-Tocca **Start** una volta e tutti e quattro sono attivi. Una smart TV, un MacBook, il telefono Android di un amico in un browser e un'app di gestione file possono connettersi tutti allo stesso dispositivo nello stesso momento.
+Tocca **START** una volta e tutti e quattro sono attivi. Una smart TV, un MacBook, il telefono Android di un amico in un browser e un'app di gestione file possono connettersi tutti allo stesso dispositivo nello stesso momento.
 
 ## Guarda sulla tua TV
 
 Trasmetti in streaming foto, video e musica direttamente a **smart TV e lettori multimediali tramite DLNA**. La tua libreria appare sulla TV da sola, con **miniature di anteprima**, così puoi goderti tutto sul grande schermo senza cavi e senza app aggiuntive.
 
-Metti il tuo dispositivo e la tua TV sulla stessa rete Wi-Fi, tocca Start e il tuo telefono appare nell'elenco dei server multimediali della TV. Aprilo e le tue foto e i tuoi video sono lì, sul grande schermo. Un modo senza cavi per mostrare un album delle vacanze o riprodurre un film in salotto.
+Metti il tuo dispositivo e la tua TV sulla stessa rete Wi-Fi, tocca START e il tuo telefono appare nell'elenco dei server multimediali della TV. Aprilo e le tue foto e i tuoi video sono lì, sul grande schermo. Un modo senza cavi per mostrare un album delle vacanze o riprodurre un film in salotto.
 
 ## Apri in qualsiasi browser web
 
@@ -88,7 +88,7 @@ Inoltre, Everdisk dispone di un set completo di **Strumenti PDF**:
 - **Password** imposta, cambia o rimuove la password necessaria per aprire un PDF.
 - **Autorizzazioni** mostra cosa consente il PDF (stampa, copia e altro).
 - **Modifica metadati** cambia o cancella titolo, autore, parole chiave e altre informazioni del documento.
-- **Appiattisci** integra annotazioni e voci dei moduli nella pagina così non possono essere modificate.
+- **Unisci** integra annotazioni e voci dei moduli nella pagina così non possono essere modificate.
 
 ## Riproduci nell'app
 
@@ -134,7 +134,7 @@ Se ti piace l'app, lascia una valutazione sull'App Store. Aiuta davvero. Hai un 
 ## Domande frequenti
 
 {{% ls-details title="Cos'è Everdisk?" closed="true" %}}
-Everdisk è una nuova app che trasforma il tuo iPhone o iPad in un'unità wireless e in un hub che si connette anche agli altri tuoi dispositivi. Puoi condividere i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, sfogliare e trasmettere in streaming da altri server e gestire tutto direttamente sul tuo dispositivo. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Basta toccare Start e sei pronto. L'app avvia quattro server allo stesso tempo: DLNA per smart TV e lettori multimediali, HTTP per qualsiasi browser web, WebDAV per Finder, Windows e Linux, e FTP per le app di gestione file e gli utenti esperti.
+Everdisk è una nuova app che trasforma il tuo iPhone o iPad in un'unità wireless e in un hub che si connette anche agli altri tuoi dispositivi. Puoi condividere i tuoi file, foto, video e musica con qualsiasi cosa sulla tua rete, sfogliare e trasmettere in streaming da altri server e gestire tutto direttamente sul tuo dispositivo. Nessun account, nessun cloud e nessuna app aggiuntiva da installare sull'altro lato. Basta toccare START e sei pronto. L'app avvia quattro server allo stesso tempo: DLNA per smart TV e lettori multimediali, HTTP per qualsiasi browser web, WebDAV per Finder, Windows e Linux, e FTP per le app di gestione file e gli utenti esperti.
 {{% /ls-details %}}
 
 {{% ls-details title="Quanto costa Everdisk?" closed="true" %}}
@@ -146,7 +146,7 @@ No. È proprio questo il punto. L'altro dispositivo si connette usando gli strum
 {{% /ls-details %}}
 
 {{% ls-details title="Come trasmetto foto e video in streaming sulla mia TV?" closed="true" %}}
-Metti la tua TV o il tuo lettore multimediale e il tuo dispositivo sulla stessa rete Wi-Fi, poi tocca Start in Everdisk con le tue foto, i tuoi video o la tua musica condivisi. Il tuo dispositivo appare da solo nell'elenco dei server multimediali della TV, con miniature di anteprima. Aprilo sulla TV e goditi la tua libreria sul grande schermo. Niente cavi e nessuna app aggiuntiva.
+Metti la tua TV o il tuo lettore multimediale e il tuo dispositivo sulla stessa rete Wi-Fi, poi tocca START in Everdisk con le tue foto, i tuoi video o la tua musica condivisi. Il tuo dispositivo appare da solo nell'elenco dei server multimediali della TV, con miniature di anteprima. Aprilo sulla TV e goditi la tua libreria sul grande schermo. Niente cavi e nessuna app aggiuntiva.
 {{% /ls-details %}}
 
 {{% ls-details title="Come connetto Everdisk dal mio Mac o PC?" closed="true" %}}

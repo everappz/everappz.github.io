@@ -15,7 +15,7 @@ readingTime: 6
 
 Yerel Dosyalar bölümü, uygulamanın "Belgeler" klasöründe bulunan dosyaları ve cihazınızdan eklenen, çevrimdışı erişilebilen dosyaları yönetmek için bir merkez görevi görür.
 
-Bu yerleşik dosya yöneticisi dosyaları düzenlemenize olanak tanır ve uygulamaya ses dosyaları içe aktarmak için çeşitli yöntemler sunar. Son açtığınız dosyalar otomatik olarak **Sonlar** sekmesinde görünür ve yıldız işareti koyduğunuz öğeler **Favoriler** altında görünür; böylece bu ekrana geri dönmek zorunda kalmadan en çok çalıştığınız dosyalara doğrudan atlayabilirsiniz.
+Bu yerleşik dosya yöneticisi dosyaları düzenlemenize olanak tanır ve uygulamaya ses dosyaları içe aktarmak için çeşitli yöntemler sunar. Son açtığınız dosyalar otomatik olarak **Son Kullanılanlar** sekmesinde görünür ve yıldız işareti koyduğunuz öğeler **Favoriler** altında görünür; böylece bu ekrana geri dönmek zorunda kalmadan en çok çalıştığınız dosyalara doğrudan atlayabilirsiniz.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag İndirilenler Ekranı" image="/docs/guide/evertag/img/downloads.webp" >}}
@@ -39,7 +39,7 @@ Bu yerleşik dosya yöneticisi dosyaları düzenlemenize olanak tanır ve uygula
 
 ## Aktarım Kuyruğu
 
-Gezinme çubuğunun sol üst köşesinde 'Aktarımlar' düğmesini bulacaksınız. Tüm indirmelerinizi ve yüklemelerinizi izleyip yönetebileceğiniz aktarım kuyruğuna erişmek için dokunun. Ayrıca uygulama ayarlarında aktarım kuyruğu hızını ve ağ türünü ayarlama esnekliğine sahipsiniz.
+Aktarımlar sürerken gezinme çubuğunda bir 'Dosya aktarımları' düğmesi bulacaksınız (ayrıca **Ayarlar → Dosya yöneticisi → Dosya aktarım görevleri** bölümüne de gidebilirsiniz). Tüm indirmelerinizi ve yüklemelerinizi izleyip yönetebileceğiniz aktarım kuyruğuna erişmek için dokunun. Ayrıca uygulama ayarlarında aktarım kuyruğu hızını ve ağ türünü ayarlama esnekliğine sahipsiniz.
 
 ## Üst Araç Çubuğu
 
@@ -51,7 +51,7 @@ Gezinme çubuğunun altında bulunan üst araç çubuğu çeşitli eylemler suna
 
 ## Özel Klasörler
 
-"Yerel Dosyalar" ekranında birkaç özel klasörle karşılaşacaksınız.
+"Dosyalar" sekmesinde birkaç özel klasörle karşılaşacaksınız.
 
 ## İndirilenler
 
@@ -63,7 +63,7 @@ Bu klasöre dosya yerleştirdiğinizde, aynı iCloud hesabına bağlı tüm ciha
 
 ## İki Ayrı Bölüm
 
-"Yerel Dosyalar" ekranı iki ayrı bölüme ayrılmıştır.
+"Dosyalar" sekmesindeki yerel dosyalar iki ayrı bölüme ayrılmıştır.
 
 ## Bu Uygulamadaki Dosyalar
 
@@ -71,13 +71,13 @@ Uygulamanın Belgeler dizininde ve iCloud Drive'da depolanan dosya ve klasörler
 
 ## Bu iPhone/iPad/Mac'teki Dosyalar
 
-Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Bunları sistem dosya seçicisini kullanarak bu uygulamaya içe aktarabilirsiniz. Seçiciyi etkinleştirmek için dosya seçmek üzere "Dosyaları Aç..." veya klasör seçmek üzere "Klasörleri Aç..." seçeneğini seçin. iPhone veya Mac'inizde depolanan yerel müziğin nasıl içe aktarılacağına dair ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur. Cihazınızda bulunan bir klasörü bağlayabilir ve klasörün içeriğine hızlı erişim sağlayabilirsiniz. "Klasör Bağla" menü öğesini kullanın ve cihazınızdaki bir klasör seçin. "Tamamlandı"ya dokunun; uygulama o klasöre okuma/yazma erişimiyle bir bağlantı oluşturarak dosyaları doğrudan bu uygulamadan yönetmenize olanak tanır. Cihazınızdaki bir klasörün bağlantısını kesmek için "Daha Fazla Eylem" düğmesine dokunun ve "Bağlantıyı Kes"i seçin.
+Cihazınızda ancak farklı uygulamalarda bulunan dosyaları gösterir. Bunları sistem dosya seçicisini kullanarak bu uygulamaya içe aktarabilirsiniz. Seçiciyi etkinleştirmek için dosya seçmek üzere "Dosyaları aç..." veya klasör seçmek üzere "Klasörleri aç..." seçeneğini seçin. iPhone veya Mac'inizde depolanan yerel müziğin nasıl içe aktarılacağına dair ayrıntılı talimatlar [burada](/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac) mevcuttur. Cihazınızda bulunan bir klasörü bağlayabilir ve klasörün içeriğine hızlı erişim sağlayabilirsiniz. "Bir klasör bağla" menü öğesini kullanın ve cihazınızdaki bir klasör seçin. "Bitti"ye dokunun; uygulama o klasöre okuma/yazma erişimiyle bir bağlantı oluşturarak dosyaları doğrudan bu uygulamadan yönetmenize olanak tanır. Cihazınızdaki bir klasörün bağlantısını kesmek için "Daha Fazla Eylem" düğmesine dokunun ve "Klasörün bağlantısını kes"i seçin.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evertag Cihazımdan Dosya İçe Aktar" image="/docs/guide/evertag/img/open-files.webp" >}}
 {{< /cards >}}
 
-## Bağlı USB Flash Kartlardaki Dosyaları İçe Aktar
+## Bağlı USB Flash Kartlardaki Dosyaları İçe Aktarma
 
 iPhone'a USB flash kart bağlama ve üzerindeki dosyaları yönetme hakkında ayrıntılı talimatlar [burada](/docs/howto/how-to-connect-a-usb-flashcard-to-the-iphone-and-listen-to-music-or-manage-files-located-on-it) mevcuttur.
 
@@ -89,7 +89,7 @@ iPhone'a USB flash kart bağlama ve üzerindeki dosyaları yönetme hakkında ay
   {{< ls-card title="" subtitle="Evertag Cihazımdan Dosya İçe Aktar" image="/docs/guide/evertag/img/downloads-current-folder-actions.webp" >}}
 {{< /cards >}}
 
-- **Seçmek:** Dosyalar ve klasörler için seçim moduna geçin.
+- **Seç:** Dosyalar ve klasörler için seçim moduna geçin.
 - **Yeni Klasör:** Geçerli klasörde yeni bir klasör oluşturun.
 - **Ara:** Belirli bir dosya veya klasör bulmak için arama işlevini etkinleştirin.
 - **Sırala:** Dosyaları ada, boyuta, tarihe veya meta veri bilgilerini kullanarak düzenleyin.
@@ -98,14 +98,14 @@ iPhone'a USB flash kart bağlama ve üzerindeki dosyaları yönetme hakkında ay
 
 ## Seçim Modu
 
-Birkaç dosyayı düzenlemeniz gerekiyorsa, sağ üst köşedeki gezinme çubuğundaki Daha Fazla Eylem "..." düğmesine dokunarak ve ardından "Seçmek" menü öğesini seçerek seçim modunu etkinleştirin. Bu, her dosyanın yakınında onay kutuları gösterir. İstenen dosyaları onay kutularına dokunarak seçin. Seçilen dosyalar üzerinde aşağıdaki eylemleri gerçekleştirebilirsiniz:
+Birkaç dosyayı düzenlemeniz gerekiyorsa, sağ üst köşedeki gezinme çubuğundaki Daha Fazla Eylem "..." düğmesine dokunarak ve ardından "Seç" menü öğesini seçerek seçim modunu etkinleştirin. Bu, her dosyanın yakınında onay kutuları gösterir. İstenen dosyaları onay kutularına dokunarak seçin. Seçilen dosyalar üzerinde aşağıdaki eylemleri gerçekleştirebilirsiniz:
 
-- **Ses etiketlerini düzenlemek:** Seçilen tüm dosyalar için ses etiketlerini aynı anda düzenleyin (toplu düzenleme).
+- **Ses etiketlerini düzenle:** Seçilen tüm dosyalar için ses etiketlerini aynı anda düzenleyin (toplu düzenleme).
 - **Kopyala:** Seçilen dosya veya klasörün bir kopyasını oluşturun.
 - **Yükle:** Seçilen dosya veya klasörü uzak depolamaya yükleyin.
 - **Taşı:** Seçilen dosya veya klasörü cihazdaki farklı bir konuma taşıyın.
 - **Yeniden Adlandır:** Seçilen dosya veya klasörün adını değiştirin.
-- **Silmek:** Seçilen dosya veya klasörü cihazdan kaldırın. Bu eylemin geri döndürülemez olduğunu lütfen unutmayın.
+- **Sil:** Seçilen dosya veya klasörü cihazdan kaldırın. Bu eylemin geri döndürülemez olduğunu lütfen unutmayın.
 
 ## Seçenekler Menüsü
 
@@ -118,5 +118,5 @@ Uygulamadaki her dosya veya klasör için "..." Daha Fazla düğmesine dokunular
 - **Kopyala:** Seçilen dosya veya klasörün bir kopyasını oluşturun.
 - **Yükle:** Seçilen dosya veya klasörü uzak depolamaya yükleyin.
 - **Finder'da Göster:** Mac'inizden içe aktarılan dosyalar için, bu eylem Finder'da dosyayı içeren dizini gösterir.
-- **Farklı Aç:** Dosyayı başka bir uygulamaya aktarın.
-- **Silmek:** Dosyayı veya klasörü cihazdan silin. **Bu eylemin geri döndürülemez olduğunu lütfen unutmayın** ve silinen dosyaları geri yükleyemezsiniz.
+- **Şurada aç:** Dosyayı başka bir uygulamaya aktarın.
+- **Sil:** Dosyayı veya klasörü cihazdan silin. **Bu eylemin geri döndürülemez olduğunu lütfen unutmayın** ve silinen dosyaları geri yükleyemezsiniz.

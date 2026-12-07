@@ -54,11 +54,11 @@ Dalam panduan ini, kami akan menunjukkan cara menyiapkan koneksi WebDAV di salah
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_d2dedf2cc0614bbe818f89e9d165411c~mv2.png" alt="Tab Koneksi di Evermusic" width="600" >}}
 
-2. Untuk koneksi otomatis, temukan Synology NAS Anda di bagian **Perangkat yang Tersedia** dan ketuk untuk terhubung.
+2. Untuk koneksi otomatis, ketuk **Perangkat yang tersedia** di bagian **Jaringan lokal**, temukan Synology NAS Anda dan ketuk untuk terhubung.
 
-{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Daftar Perangkat yang Tersedia" width="600" >}}
+{{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_7536b0b169674a9199784da275b1cf6b~mv2.png" alt="Daftar Perangkat yang tersedia" width="600" >}}
 
-3. Untuk koneksi manual, pilih **Hubungkan layanan cloud** dan pilih **WebDAV**. Masukkan alamat server dalam format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (misalnya, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
+3. Untuk koneksi manual, pilih **Hubungkan penyimpanan cloud** dan pilih **WebDAV**. Masukkan alamat server dalam format: PROTOCOL_NAME://IP_ADDRESS:PORT_NUMBER (misalnya, [https://192.168.18.137:5006](https://192.168.18.137:5006)).
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_45ecc52850874ca18d7be50d086365fc~mv2.png" alt="Konfigurasi WebDAV Manual" width="600" >}}
 
@@ -66,7 +66,7 @@ Dalam panduan ini, kami akan menunjukkan cara menyiapkan koneksi WebDAV di salah
 
 ## Langkah 6: Navigasi dan Putar Musik
 
-1. Setelah terhubung, perangkat akan muncul di daftar **Aksesori terhubung**.
+1. Setelah terhubung, server akan muncul di bagian **Penyimpanan cloud**.
 
 {{< figure src="/docs/howto/how-to-connect-nas-storage-using-webdav-and-listen-to-music-on-your-iphone-or-mac/21260c_2cadbe057eed4e0eba098b767014de29~mv2.png" alt="Perangkat Terhubung di Evermusic" width="600" >}}
 
@@ -76,8 +76,8 @@ Dalam panduan ini, kami akan menunjukkan cara menyiapkan koneksi WebDAV di salah
 
 ## Langkah 7: Tambahkan Folder Cloud yang Terhubung ke Perpustakaan Musik
 
-1. Buka bagian **Perpustakaan Musik** di aplikasi.
-2. Pilih **Tambah Musik** dan pilih **Koneksi**.
+1. Buka bagian **Perpustakaan** di aplikasi.
+2. Ketuk tombol **Tindakan lainnya**, pilih **Tambahkan file** dan pilih **Koneksi**.
 3. Pilih server NAS yang terhubung dan pilih folder **Musik**. Ketuk **Selesai**.
 4. Aplikasi akan memindai folder musik dan menambahkan file audio yang didukung ke perpustakaan musik. Metadata akan dimuat, dan trek Anda akan dikelompokkan berdasarkan album, artis, dan genre.
 
@@ -103,6 +103,6 @@ Tidak, jika Anda mengaktifkan akses WebDAV anonim dan mengonfigurasi izin tamu d
 Ya. Baik Evermusic maupun Flacbox mendukung FLAC, ALAC, WAV, DSD, dan format resolusi tinggi lainnya saat streaming dari penyimpanan NAS melalui WebDAV.
 {{% /ls-details %}}
 
-{{% ls-details title="Mengapa aplikasi tidak dapat menemukan NAS saya di Perangkat yang Tersedia?" closed="true" %}}
+{{% ls-details title="Mengapa aplikasi tidak dapat menemukan NAS saya di Perangkat yang tersedia?" closed="true" %}}
 Pastikan iPhone/Mac dan NAS Anda berada di jaringan Wi-Fi yang sama. Jika penemuan otomatis tidak berfungsi, gunakan opsi koneksi manual dan masukkan alamat IP NAS dan port WebDAV secara langsung.
 {{% /ls-details %}}

@@ -18,7 +18,7 @@ readingTime: 16
 ---
 
 
-Het scherm Instellingen is het controlecentrum van Flacbox. Van hier kun je upgraden naar Premium, de audio-engine configureren (systeemcodecs of FFmpeg), je muziekbibliotheek beheren, de bestandsbeheerder instellen, de audiotags-editor aanpassen, beginschermwidgets en Apple CarPlay inschakelen, je gegevens back-uppen en hulp en juridische informatie openen. Secties zijn gegroepeerd onder headers: Aankopen & Updates, App-voorkeuren, Hulp, en Juridisch & Privacy.
+Het scherm Instellingen is het controlecentrum van Flacbox. Van hier kun je upgraden naar Premium, de afspeelengine kiezen (Standaard, Universeel of Geluidseffecten), je muziekbibliotheek beheren, de bestandsbeheerder instellen, de audiotags-editor aanpassen, beginschermwidgets en Apple CarPlay inschakelen, je gegevens back-uppen en hulp en juridische informatie openen. Secties zijn gegroepeerd onder headers: Aankopen en updates, App-voorkeuren, Help, Feedback & meer en Juridisch en privacy.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Flacbox Instellingen Hoofdscherm" image="/docs/guide/flacbox/img/settings-main.webp" >}}
@@ -50,10 +50,6 @@ Je kunt ook proberen op de knop Aankopen herstellen in de app-instellingen te ti
 
 Om je aankoop op een nieuw apparaat te herstellen, gebruik het menu Aankopen → Aankopen herstellen. Je ziet de lijst van je aankopen. Als je ze niet allemaal ziet, bevestig dan dat het apparaat is verbonden met dezelfde Apple ID die werd gebruikt om de aankopen te doen, en zorg ervoor dat iCloud is ingeschakeld.
 
-## Probeer Premium Gratis
-
-Je kunt de Premium-versie gratis upgraden, voor een beperkte tijd, via dit menu. Kijk gewoon een advertentie of vertel je vrienden over de app om Premium gratis te krijgen.
-
 ## Aankopen
 
 Je kunt vorige aankopen herstellen via dit menu. Als je activeringsfouten tegenkomt, probeer dan de optie Aankopen herstellen bij App-start in te schakelen.
@@ -68,46 +64,47 @@ Dit menu is beschikbaar na het uitbrengen van een nieuwe versie. Het toont een s
 
 ## Audiospeler
 
-Deze sectie configureert de audiospeler en de onderliggende audio-engine, inclusief de FFmpeg / systeemcodec-keuze en Hi-Res audio-uitvoer opties.
+Deze sectie configureert de audiospeler en de onderliggende audio-engine, inclusief de keuze van de afspeelengine en Hi-Res audio-uitvoer opties.
 
 ### Algemeen
 
-Deze instellingen omvatten de fundamentele aspecten van de audiospeler — afspeelwachtrij, audio-uitvoer en het opslaan van de spelerstatus.
+Deze instellingen omvatten de fundamentele aspecten van de audiospeler — afspeelwachtrij, audio-uitvoer en het opslaan van de afspeelwachtrij en de afspeelpositie.
 
-- **Herhaalmodus** — kies hoe de audiospeler zich gedraagt wanneer een track eindigt:
-  - **Alles herhalen** — herhaalt alle tracks in je wachtrij.
-  - **Één herhalen** — herhaalt alleen de huidige track.
-  - **Herhalen stoppen** — pauzeert het afspelen wanneer de huidige track eindigt.
-  - **Niet herhalen** — laat je wachtrij doorspelen zonder te herhalen.
-- **Shufflemodus** — maak de volgorde van tracks in je wachtrij willekeurig. Je kunt het **Shuffle uit** of **Shuffle aan** zetten.
-- **Audiocodec** — kies de audio-engine voor afspelen:
-  - **Systeemcodec + FFmpeg** — geeft prioriteit aan de systeemcodec waar mogelijk, waardoor compatibiliteit en stabiliteit worden verbeterd. Toonhoogtecorrectie en de audio-uitvoer samplerate kunnen beperkt zijn.
-  - **FFmpeg** — dwingt de FFmpeg-codec voor alle audiobestanden, waardoor toonhoogtecorrectie en de audio-uitvoer samplerate worden ontgrendeld.
-- **Audio-uitvoer samplerate** — pas de audio-uitvoer samplerate aan om de geluidskwaliteit te optimaliseren, vooral nuttig met een externe DAC. Beschikbare waarden: **44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz** en **96 kHz**.
-- **Aantal kanalen audio-uitvoer** — voor multichannel-audiosystemen met een externe DAC, specificeer het aantal kanalen: Mono, Stereo, Midden / Links / Rechts, Midden / Links / Rechts / Surround, ITU BS.775-1, 5.1 Surround en SDDS.
+- **Herhalen** — kies hoe de audiospeler zich gedraagt wanneer een track eindigt:
+  - **Alle** — herhaalt alle tracks in je wachtrij.
+  - **Eén** — herhaalt alleen de huidige track.
+  - **Stoppen** — pauzeert het afspelen wanneer de huidige track eindigt.
+  - **Gedeactiveerd** — laat je wachtrij doorspelen zonder te herhalen.
+- **Shuffle** — maak de volgorde van tracks in je wachtrij willekeurig. Je kunt het instellen op **Gedeactiveerd** of **Geactiveerd**.
+- **Afspeelengine** — kies de audio-engine voor afspelen:
+  - **Standaard** — gebruikt de ingebouwde systeemdecoder (AVPlayer) met hardwareversnelling en een lager batterijverbruik. Toonhoogtecorrectie en de samplefrequentie van audio-uitvoer zijn niet beschikbaar.
+  - **Universeel** — gebruikt FFmpeg voor alle audiobestanden, met ondersteuning voor een breed scala aan formaten, toonhoogtecorrectie en de samplefrequentie van audio-uitvoer.
+  - **Geluidseffecten** — gebruikt de BASS™-engine en voegt audio-effecten en digitale signaalverwerking toe bovenop toonhoogtecorrectie en de samplefrequentie van audio-uitvoer.
+- **Samplefrequentie van audio-uitvoer** — pas de samplefrequentie van audio-uitvoer aan om de geluidskwaliteit te optimaliseren, vooral nuttig met een externe DAC. Beschikbare waarden: **8 kHz, 11,025 kHz, 16 kHz, 22,05 kHz, 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz, 176,4 kHz, 192 kHz, 312 kHz, 352,8 kHz** en **384 kHz**.
+- **Aantal audio-uitgangskanalen** — voor multichannel-audiosystemen met een externe DAC, specificeer het aantal kanalen: Mono, Stereo, Midden / Links / Rechts, Midden / Links / Rechts / Surround, ITU BS.775-1, 5.1 Surround en SDDS.
 - **Voorkeurs IO-bufferduur audio-uitvoer** — configureer de invoer / uitvoer bufferduur. Een typische waarde voor het minimaliseren van latentie bij het afspelen van hoge-resolutie audio is ongeveer **5 milliseconden (0,005 seconden)**. Test verschillende duurlengtes op je doelapparaat om het beste evenwicht te vinden tussen lage latentie en storingsvrij afspelen.
 - **Audio-uitvoermodus (alleen iOS)** — configureer gemengde audio-uitvoer zodat audio van Flacbox mengt met andere applicaties. Gedetailleerde instructies zijn [hier](/docs/howto/how-to-record-video-while-playing-music-on-iphone).
 - **Afspeelpositie opslaan** — slaat de afspeelpositie voor nummers in je muziekbibliotheek op en herstelt deze.
-- **Audiospelerstatus opslaan** — bewaart de status van de audiospeler voordat je de app sluit, waardoor het eenvoudig is om te hervatten waar je gebleven was.
+- **Afspeelwachtrij opslaan** — slaat de afspeelwachtrij op voordat je de app sluit. Tik op de afspeelknop om je laatst opgeslagen afspeelwachtrij te herstellen en te hervatten waar je gebleven was.
 
-Zodra je zowel **Afspeelpositie opslaan** als **Audiospelerstatus opslaan** hebt ingeschakeld, open je een willekeurige map, album, artiest of genre en zie je een knop **Afspelen hervatten** bovenaan het scherm.
+Zodra je zowel **Afspeelpositie opslaan** als **Afspeelwachtrij opslaan** hebt ingeschakeld, open je een willekeurige map, album, artiest of genre en zie je een knop **Afspelen voortzetten** bovenaan het scherm.
 
 ### Personalisatie
 
 Personalisatie stelt je in staat de look van het audiospelerscherm aan te passen, de beschikbare bedieningen op het hoofdscherm, vergrendelscherm en statusbalk te wijzigen, en overslaatijdbedieningen te configureren.
 
-- **Audiospelerschermstijl** — configureer de positionering van elementen op het audiospelerscherm.
+- **Stijl van audiospelerscherm** — configureer de positionering van elementen op het audiospelerscherm.
 - **Scrollstijl albumhoezen** — configureer de gewenste scrollstijl voor albumhoezen.
 - **Aanvullende elementen** — schakel extra elementen in op het audiospelerscherm. Audio-indelingsinformatie toont de audio-informatie van de huidige track boven het artwork; Audio-volumeschuifregelaar toont de audio-uitvoerschuifregelaar onder de afspeelbediening.
-- **Acties op het hoofdscherm** — configureer welke knoppen standaard zichtbaar zijn op het hoofdscherm van de audiospeler: Herhaal- en Shufflemodus, Volgend en Vorig nummer, Overslaatijd, Slaaptimer, Google Chromecast, AirPlay en Bluetooth, Audio-equalizer, Zoeken, Bladwijzers, Snelheid, Bladwijzer toevoegen, Toevoegen aan favorieten, Opmerkingen en meer.
-- **Afspeelbedieningen op het vergrendelscherm** — kies welke bedieningen op het vergrendelscherm verschijnen. Mogelijke waarden: Overslaatijd, Bladwijzer toevoegen, Toevoegen aan favorieten.
-- **Overslaatijdknoppen** — kies het tijdsinterval voor de Overslaatijd-knoppen.
+- **Acties op het hoofdscherm** — configureer welke knoppen standaard zichtbaar zijn op het hoofdscherm van de audiospeler: Herhaal- en Shufflemodus, Volgend nummer, Vorig nummer, Achteruit springen, Vooruit springen, Slaaptimer, Google Chromecast, AirPlay en Bluetooth, Audio-equalizer, Zoeken, Bladwijzers, Songteksten, Snelheid, Bladwijzer toevoegen, Toevoegen aan favorieten en meer.
+- **Afspeelbediening op het vergrendelscherm** — kies welke bedieningen op het vergrendelscherm verschijnen. Mogelijke waarden: Achteruit springen, Vooruit springen, Bladwijzer toevoegen, Toevoegen aan favorieten.
+- **Vooruit springen** en **Achteruit springen** — kies het tijdsinterval voor elke springknop.
 
 ### Bestanden Laden
 
-Tijdens het laden van bestanden kun je het netwerktype wijzigen dat wordt gebruikt om nummers te laden. Beschikbare opties: **Wi-Fi**, **Wi-Fi & Mobiele data**.
+Tijdens het laden van bestanden kun je het netwerktype wijzigen dat wordt gebruikt om nummers te laden. Beschikbare opties: **Wi-Fi**, **Wi-Fi en mobiele data**.
 
-- **Voorlaadtijd** — stel het bufferingstijdsinterval in. Verhoog dit als je een slechte netwerkverbinding hebt.
+- **Tijd voor vooraf laden** — stel het bufferingstijdsinterval in. Verhoog dit als je een slechte netwerkverbinding hebt.
 - **Directe URL gebruiken** — wanneer ingeschakeld, wordt een directe URL gebruikt om het nummer te laden als de server dit ondersteunt. Dit kan het laden van nummers versnellen maar kan de afspeelstabiliteit beïnvloeden.
 
 ### Audio-equalizer
@@ -120,7 +117,7 @@ Pas de afspeelsnelheid van de audiospeler aan van **0,02× tot 3,00×**. Tik op 
 
 ### Toonhoogtecorrectie
 
-Wijzig toonhoogtecorrectie-instellingen met behulp van de vooraf gedefinieerde waarden, of schakel over naar **precieze modus** door op de knop in de rechterbovenhoek te tikken. Toonhoogtecorrectie is beschikbaar in het FFmpeg-codecpad, met een bereik van **-1000 tot +1000**.
+Wijzig toonhoogtecorrectie-instellingen met behulp van de vooraf gedefinieerde waarden, of schakel over naar **precieze modus** door op de knop in de rechterbovenhoek te tikken. Toonhoogtecorrectie is beschikbaar met de afspeelengines Universeel en Geluidseffecten, met een bereik van **-1000 tot +1000**.
 
 ### Afspeelcache
 
@@ -134,80 +131,80 @@ Activeer een timer om het afspelen automatisch te stoppen na een opgegeven perio
 
 Je muziekbibliotheekinstellingen — automatische synchronisatie, metadataverwerking, albumhoezen laden, afspeellijsten, recenties en favorieten — vind je hier.
 
-### Metadataverwerking
+### Metadatascan
 
 Wanneer je tracks aan de bibliotheek toevoegt, gaat de **metadatalezer** aan het werk. Dit achtergrondproces leest alle metadata van je tracks en organiseert ze op Artiest, Album, Genre en Componist. Je kunt de snelheid van metadataverwerking aanpassen om gegevens sneller te laden (ten koste van meer batterij). Je kunt de metadatalezer ook uitschakelen en bestandsnamen weergeven in plaats van taginformatie.
 
 De metadatalezer **werkt alleen metadata bij in je muziekbibliotheek** en wijzigt de bestanden die zijn opgeslagen in je cloudaccount of lokale opslag niet. Om metadata in de audiobestanden zelf te bewerken, gebruik de ingebouwde **tageditor** via de overeenkomstige actie in het optiesmenu.
 
-Wanneer **Metadata lezen op de achtergrond** is ingeschakeld, blijft de lezer werken in de achtergrondmodus. Als de app te veel energie verbruikt tijdens het afspelen van audio, kan iOS de app opschorten.
+Wanneer **Achtergrondscan** is ingeschakeld, blijft de lezer werken in de achtergrondmodus. Als de app te veel energie verbruikt tijdens het afspelen van audio, kan iOS de app opschorten.
 
 Als je een grote muziekcollectie hebt, voer metadatasynchronisatie uit op de desktopversie van de applicatie en breng de gesynchroniseerde muziekbibliotheek over naar iOS met **Back-up & Herstel**.
 
-Wanneer **Metadata-codering normaliseren** is ingeschakeld, normaliseert de app automatisch de codering van metadata voor alle nummers. Dit verhelpt kapotte tagcoderingen (bijv. na het bewerken van bestanden op een Windows-pc) en voorkomt dat onjuiste tekens verschijnen in trackinformatie.
+Wanneer **Codering van metadata normaliseren** is ingeschakeld, normaliseert de app automatisch de codering van metadata voor alle nummers. Dit verhelpt kapotte tagcoderingen (bijv. na het bewerken van bestanden op een Windows-pc) en voorkomt dat onjuiste tekens verschijnen in trackinformatie.
 
-**Metadata herladen** markeert elk bestand in je muziekbibliotheek als ontbrekende metadata, waardoor de metadatalezer elk record vernieuwt.
+**Metadata opnieuw laden** markeert elk bestand in je muziekbibliotheek als ontbrekende metadata, waardoor de metadatalezer elk record vernieuwt.
 
-**Metadataverwerking starten** activeert de metadatalezer handmatig. De voortgang wordt onder de actie weergegeven.
+**Metadatascan starten** activeert de metadatalezer handmatig. De voortgang wordt onder de actie weergegeven.
 
-### Online Synchronisatie
+### Cloudopslag scannen
 
-Automatische online muziekssynchronisatie voegt tracks van verbonden cloudservices automatisch toe aan de muziekbibliotheek. Om dit in te schakelen, open de muziekbibliotheekinstellingen en selecteer synchronisatiemappen.
+Automatische online muziekssynchronisatie voegt tracks van verbonden cloudservices automatisch toe aan de muziekbibliotheek. Om dit in te schakelen, open **Instellingen → Bibliotheek → Cloudopslag scannen** en selecteer **Cloudmappen**.
 
-Met deze optie ingeschakeld scant de applicatie de geselecteerde mappen, identificeert ondersteunde audiobestanden en voegt ze toe aan je bibliotheek. Start of stop synchronisatie met de overeenkomstige menuactie.
+Met deze optie ingeschakeld scant de applicatie de geselecteerde mappen, identificeert ondersteunde audiobestanden en voegt ze toe aan je bibliotheek. Start of stop de scan met de actie **Scan starten** / **Scan stoppen**.
 
-Online synchronisatie wordt alleen uitgevoerd wanneer de app op de voorgrond is, dus het synchroniseren van een grote bibliotheek kan even duren. Om het te versnellen, houd Flacbox open, sluit je apparaat aan op stroom en schakel **Instellingen → Scherm → Altijd actief** in.
+Online synchronisatie wordt alleen uitgevoerd wanneer de app op de voorgrond is, dus het synchroniseren van een grote bibliotheek kan even duren. Om het te versnellen, houd Flacbox open, sluit je apparaat aan op stroom en schakel **Instellingen → Venster → Schermvergrendeling voorkomen** in.
 
 Als alternatief, voer online synchronisatie uit op de desktopversie van de app en breng het resultaat over naar iOS met **Back-up & Herstel**.
 
-Je kunt ook kiezen hoe vaak online synchronisatie wordt uitgevoerd. Het instellen van het interval op **Onmiddellijk** activeert een synchronisatie elke keer dat je de applicatie opent.
+Je kunt met **Scaninterval** ook kiezen hoe vaak de scan wordt uitgevoerd. Het instellen van het interval op **Onmiddellijk** activeert een synchronisatie elke keer dat je de applicatie opent.
 
-### Offline Synchronisatie
+### Lokale opslag scannen
 
-Configureer offline muzieknchronisatie.
+Configureer het scannen van lokale opslag en offline muzieksynchronisatie.
 
 #### Gesynchroniseerde Offline Mappen
 
-Wanneer je een online map op je cloudserver als offline beschikbaar markeert (via het menu **Meer acties**), verschijnt het hier. De mapinhoud wordt gedownload naar **Lokale bestanden → Offline mappen**. Wanneer de online map verandert (bestanden toegevoegd, verwijderd of bijgewerkt), controleert de app op wijzigingen en werkt de lokale kopie op je apparaat bij.
+Wanneer je een online map op je cloudserver als offline beschikbaar markeert (via **Offline-modus inschakelen** in het menu **Meer acties**), verschijnt het hier. De mapinhoud wordt gedownload naar **Lokale bestanden → Offline mappen**. Wanneer de online map verandert (bestanden toegevoegd, verwijderd of bijgewerkt), controleert de app op wijzigingen en werkt de lokale kopie op je apparaat bij. De lijst met offline mappen bevindt zich in **Instellingen → Bestandsbeheerder → Gesynchroniseerde offline mappen**.
 
 Op dit scherm kun je offline mapsynchronisatie handmatig starten, de offline map in de bijbehorende map onthullen en de offline modus voor de map uitschakelen. Het uitschakelen van de offline modus verwijdert alle lokale kopieën van bestanden van je apparaat.
 
 #### Tijdsinterval
 
-Kies hoe vaak de app offline mappen controleert op wijzigingen.
+Kies hoe vaak de app offline mappen controleert op wijzigingen. Deze optie bevindt zich in **Instellingen → Bestandsbeheerder → Synchronisatie-interval voor offline mappen**.
 
-#### Lokale Mappen Scannen Starten
+#### Lokale mappen scannen
 
-Scan alle lokale mappen in de **Documents**-map van de applicatie op ondersteunde audiobestanden. Gevonden bestanden worden automatisch toegevoegd aan de muziekbibliotheek. Bestanden die zich op je apparaat bevinden maar buiten de Documents-map van de applicatie, moeten handmatig aan de muziekbibliotheek worden toegevoegd, omdat de app er vanwege iOS / macOS-beveiligingsbeperkingen geen toegang tot heeft.
+Tik op **Scan starten** om alle lokale mappen in de **Documenten**-map van de applicatie te scannen op ondersteunde audiobestanden. Gevonden bestanden worden automatisch toegevoegd aan de muziekbibliotheek. Bestanden die zich op je apparaat bevinden maar buiten de Documents-map van de applicatie, moeten handmatig aan de muziekbibliotheek worden toegevoegd, omdat de app er vanwege iOS / macOS-beveiligingsbeperkingen geen toegang tot heeft.
 
 **Belangrijk:** Het is raadzaam om periodiek offline muzieknchronisatie te starten om je muziekbibliotheek up-to-date te houden met je lokale bestanden.
 
 ### Personalisatie
 
-Configureer de stijl van het muziekbibliotheekkscherm. Drie opties zijn beschikbaar: **Eenvoudig menu, Gegroepeerd menu, Tabbladen menu**. Je kunt ook albumhoezen in het albumdetailscherm in- of uitschakelen.
+Configureer de stijl van het muziekbibliotheekkscherm. Twee opties zijn beschikbaar: **Eenvoudig menu** en **Tabbladmenu**. Je kunt ook albumhoezen in het albumdetailscherm in- of uitschakelen.
 
 ### Albumhoezen
 
 Configureer hoe de applicatie albumartwork laadt en opslaat.
 
-- **Netwerktype** — kies **Wi-Fi** of **Wi-Fi & Mobiele data** voor het downloaden van hoezen.
+- **Netwerktype** — kies **Wi-Fi** of **Wi-Fi en mobiele data** voor het downloaden van hoezen.
 - **Albumhoezen laden voor online bestanden** — wanneer ingeschakeld, worden ingesloten albumhoezen geladen voor bestanden die zijn opgeslagen in cloudopslag. Dit kan extra netwerkgegevens gebruiken.
 - **Zoeken in de map** — wanneer ingeschakeld, als een track geen ingesloten hoes heeft, zoekt de app naar JPEG- of PNG-afbeeldingen in dezelfde map en gebruikt ze als albumartwork.
-- **Hoeskwaliteit** — selecteer de kwaliteit van albumhoezen die op je apparaat zijn opgeslagen.
-- **Tonen in map** — open de map waar albumhoezen zijn gecached.
+- **Kwaliteit** — selecteer de kwaliteit van albumhoezen die op je apparaat zijn opgeslagen.
+- **Weergeven in map** — open de map waar albumhoezen zijn gecached.
 - **Alles verwijderen** — verwijder gecachede albumhoezen om opslag vrij te maken en de app te dwingen ze op aanvraag opnieuw te laden.
 
 ### Afspeellijsten
 
 Schakel de optie in om hetzelfde nummer twee keer aan een afspeellijst toe te voegen. Standaard is deze optie uitgeschakeld.
 
-### Recenties
+### Recent
 
 Beheer je lijst met recentelijk afgespeelde nummers.
 
 - **Lijst verwijderen** — verwijder de volledige lijst met recentelijk afgespeelde nummers.
-- **Lijstgrootte wijzigen** — stel het aantal items in dat in de lijst verschijnt.
-- **Nummerlijst exporteren** — exporteer je recentelijk afgespeelde nummerlijst als M3U, CSV of TXT. Gedetailleerde instructies zijn beschikbaar [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
+- **Aantal items in de lijst** — stel het aantal items in dat in de lijst verschijnt.
+- **Lijst exporteren** — exporteer je recentelijk afgespeelde nummerlijst als M3U, CSV of TXT. Gedetailleerde instructies zijn beschikbaar [hier](/docs/howto/export-tracks-collection-from-evermusic-flacbox-to-m3u-csv-txt/).
 
 ### Favorieten
 
@@ -215,25 +212,25 @@ Beheer de lijst met je favoriete nummers.
 
 - **Gelijktijdig bewerken** — wanneer ingeschakeld, voegt het toevoegen van een nummer aan favorieten het zowel in de muziekbibliotheek als de bestandssectie tegelijkertijd toe.
 - **Lijst verwijderen** — verwijder de volledige lijst met favoriete nummers.
-- **Nummerlijst exporteren** — zoals Recenties, exporteer favorieten als M3U, CSV of TXT.
+- **Lijst exporteren** — zoals Recent, exporteer favorieten als M3U, CSV of TXT.
 
-### Muziekbibliotheek Verwijderen
+### Bibliotheek verwijderen
 
 Wis de muziekbibliotheekdatabase. Je muziekbestanden in de opslag blijven onaangetast.
 
 ## Toegangscode
 
-Activeer het toegangscode-scherm om je applicatiegegevens te beschermen met een 4-cijferige numerieke toegangscode. Wanneer ingeschakeld, wordt je gevraagd de toegangscode in te voeren elke keer dat de app wordt gestart. Combineer het met iOS Face ID / Touch ID op het apparaat voor extra bescherming.
+Activeer het toegangscode-scherm om je applicatiegegevens te beschermen met een 4-cijferige numerieke toegangscode. Wanneer ingeschakeld, word je gevraagd de toegangscode in te voeren elke keer dat de app wordt gestart. Combineer het met iOS Face ID / Touch ID op het apparaat voor extra bescherming.
 
 ## Bestandsbeheerder
 
 De sectie Bestandsbeheerder bepaalt hoe bestanden worden overgedragen, opgeslagen en bekeken.
 
-### Bestandsoverdrachten
+### Netwerktype voor bestandsoverdrachten
 
 Kies je netwerkvoorkeur voor het downloaden van bestanden naar je apparaat.
 
-### Maximum Aantal Parallelle Taken
+### Limiet voor parallelle bestandsoverdrachten
 
 Stel het aantal parallelle downloadthreads in. Een hoger getal versnelt downloads maar verbruikt meer batterij.
 
@@ -251,13 +248,13 @@ Kies de standaard downloadmap, of laat de app je elke keer vragen.
 
 ### Gesynchroniseerde Offline Mappen
 
-Beheer offline synchronisatie voor geselecteerde mappen. Om offline synchronisatie in te schakelen, tik op de drie-puntjes-knop naast een map en selecteer **Offline modus beschikbaar**. Nieuwe bestanden die aan de cloudmap worden toegevoegd, worden automatisch naar je apparaat gedownload. Lees meer over offline modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
+Beheer offline synchronisatie voor geselecteerde mappen. Om offline synchronisatie in te schakelen, tik op de drie-puntjes-knop naast een map en selecteer **Offline-modus inschakelen**. Nieuwe bestanden die aan de cloudmap worden toegevoegd, worden automatisch naar je apparaat gedownload. Lees meer over offline modi [hier](/docs/howto/play-offline-music-in-evermusic-flacbox-download-sync-from-cloud-to-local-files/).
 
-### Tijdsinterval
+### Synchronisatie-interval voor offline mappen
 
 Kies hoe vaak offline mappen worden gesynchroniseerd. **Onmiddellijk** activeert een synchronisatie elke keer dat je de app opent.
 
-### Volledige Bestandsnamen Tonen
+### Alle bestandsextensies weergeven
 
 Toon volledige bestandsnamen, inclusief extensies, in de bestandsbeheerder.
 
@@ -265,15 +262,15 @@ Toon volledige bestandsnamen, inclusief extensies, in de bestandsbeheerder.
 
 Schakel het online bestanden bewerken uit om over te schakelen naar de alleen-lezen modus voor verbonden cloudservices en onbedoelde verwijderingen te voorkomen. Deze actie verwijdert bestandsbewerkingsbewerkingen uit de gebruikersinterface.
 
-### Bestanden Kopiëren bij Openen
+### Bij het openen van externe bestanden in deze app
 
 Geef aan hoe de app omgaat met geïmporteerde bestanden van andere applicaties.
 
-### Miniaturen voor Bestanden
+### Opslag van miniaturen
 
 Beheer en verwijder gegenereerde bestandsminiaturen om opslagruimte vrij te maken.
 
-### Tijdelijke Bestanden Verwijderen
+### Tijdelijke bestanden
 
 Wis de cachemap van de applicatie om opslagruimte terug te winnen.
 
@@ -289,11 +286,11 @@ Kies de schaalingsmethode die wordt gebruikt wanneer een albumhoes in audiotags 
 
 Wanneer ingeschakeld, werkt de applicatie automatisch de metadata van een bestand op de cloudserver bij nadat je klaar bent met bewerken.
 
-### Bestand Verwijderen na Online Bewerken
+### Online bestanden bewerken
 
-Kies of de applicatie de gedownloade kopie moet verwijderen na het voltooien van het bewerken van een online bestand op een cloudserver.
+Kies of de applicatie de gedownloade kopie moet verwijderen na het voltooien van het bewerken van een online bestand op een cloudserver: **Altijd gedownloade bestanden verwijderen** of **Gedownload bestand niet verwijderen**.
 
-### Hoofdschermknoppen
+### Knoppen op het hoofdscherm
 
 Kies welke knoppen zichtbaar zijn op het hoofdscherm van de audiotags-editor.
 
@@ -313,21 +310,17 @@ Wijzig hier CarPlay-instellingen. Dit menu is ook beschikbaar in de CarPlay-inte
 
 Configureer sorteeropties voor alle CarPlay-schermen.
 
-### Inhoudslaadlimiet
+### Items per pagina
 
 Kies of de app paginering gebruikt op het CarPlay-scherm. Paginering houdt menu's responsief op grote bibliotheken.
 
-### Kleurverloop Menu-iconen
+### Kleurenschema
 
 Selecteer het kleurenschema voor het CarPlay-beginscherm.
 
 ### Afbeeldingen Tonen
 
 Schakel afbeeldingen op het CarPlay-scherm uit om de laadsnelheid te optimaliseren en het geheugengebruik op grote bibliotheken te verminderen.
-
-### Afspelen Pauzeren bij Verbinding
-
-Schakel dit in om plotseling hard geluid te voorkomen wanneer je apparaat verbinding maakt met CarPlay.
 
 ## Wi-Fi Drive
 
@@ -337,13 +330,9 @@ Activeer **Wi-Fi Drive** om bestanden van een computer naar je apparaat over te 
 
 Pas de gebruikersinterface aan je voorkeuren aan.
 
-### Applicatie-icoon
-
-Kies een alternatief applicatie-icoon voor je Beginscherm (Premium).
-
 ### Kleurenschema
 
-Kies het thema van de gebruikersinterface en schakel de donkere modus in. Wanneer **Standaard** is geselecteerd, volgt de applicatie de apparaatbrede weergave-instellingen.
+Kies het thema van de gebruikersinterface en schakel de donkere modus in. Wanneer **Automatisch** is geselecteerd, volgt de applicatie de apparaatbrede weergave-instellingen.
 
 ### Achtergrondstijl
 
@@ -353,7 +342,7 @@ Wijzig de achtergrondstijl van de applicatie. Momenteel is de enige optie **Wazi
 
 Pas aan hoe items worden weergegeven in lijsten. Nuttig op kleine schermen — je kunt de app de rijhoogte automatisch laten aanpassen op basis van inhoud, of kleinere pictogrammen in lijstcellen tonen om meer ruimte aan tekst te geven.
 
-### Inhoudslaadlimiet
+### Items per pagina
 
 Standaard gebruikt de applicatie paginering om het laden van inhoud te versnellen. Je kunt paginering uitschakelen om alles tegelijk te laden.
 
@@ -361,13 +350,13 @@ Standaard gebruikt de applicatie paginering om het laden van inhoud te versnelle
 
 Wijzig de presentatiestijl van de sectie **Lokale bestanden**.
 
-### Stijl Muziekbibliotheek Scherm
+### Stijl van bibliotheekscherm
 
-Pas de look van het scherm **Muziekbibliotheek** aan.
+Pas de look van het scherm **Bibliotheek** aan. Deze optie bevindt zich in **Instellingen → Bibliotheek → Personalisatie**.
 
 ### Stijl Audiospeler Scherm
 
-Configureer de look van het scherm **Audiospeler**.
+Configureer de look van het scherm **Audiospeler**. Deze optie bevindt zich in **Instellingen → Audiospeler → Personalisatie**.
 
 ### Contextmenustijl
 
@@ -375,9 +364,13 @@ Kies de stijl van het contextmenu dat wordt weergegeven wanneer je op de knop **
 
 ## Venster
 
-Beschikbaar op Mac en Catalyst. Configureer venstergerelateerde voorkeuren zoals standaardgrootte en gedrag bij het opstarten.
+Configureer venstergerelateerde voorkeuren.
 
-## Scherm
+### Nieuw venster
+
+Open een extra applicatievenster om in meerdere weergaven naast elkaar te werken (beschikbaar op apparaten die meerdere vensters ondersteunen).
+
+### Schermvergrendeling voorkomen
 
 Kies of het scherm actief moet blijven terwijl je de applicatie gebruikt. Nuttig bij het scannen van grote bibliotheken of langdurig tagbewerkingswerk.
 
@@ -389,7 +382,7 @@ Activeer **Tekstmodus** om alle afbeeldingen in de gebruikersinterface te verber
 
 Wijzig de applicatietaal en overschrijf de systeemstandaard. De wijziging wordt van kracht nadat je Flacbox volledig afsluit en opnieuw opent. Momenteel ondersteunde lokalisaties zijn: Afrikaans, Akan, Albanees, Amhaars, Arabisch, Armeens, Assamees, Aymara, Azerbeidzjaans, Bambara, Bengaals, Baskisch, Belarussisch, Bosnisch, Bulgaars, Birmees, Catalaans, Cebuano, Chinees (Vereenvoudigd), Chinees (Traditioneel), Corsicaans, Kroatisch, Tsjechisch, Deens, Dhivehi, Dogri, Nederlands, Engels, Esperanto, Ests, Ewe, Filipijns, Fins, Frans, Galicisch, Ganda, Georgisch, Duits, Grieks, Guarani, Gujarati, Haïtiaans Creools, Hausa, Hawaiiaans, Hebreeuws, Hindi, Hmong, Hongaars, IJslands, Igbo, Iloko, Indonesisch, Iers, Italiaans, Japans, Javaans, Kannada, Kazachs, Khmer, Kinyarwanda, Koreaans, Krio, Koerdisch, Koerdisch Sorani, Kirgizisch, Laotiaans, Latijn, Lets, Lingala, Litouws, Luxemburgs, Macedonisch, Maithili, Malagassisch, Maleis, Malayalam, Maltees, Maori, Marathi, Mizo, Mongools, Nepalees, Noord-Sotho, Noors Bokmål, Nyanja, Odia, Oromo, Pasjtoe, Perzisch, Pools, Portugees, Punjabi, Roemeens, Russisch, Samoaans, Sanskriet, Schots Gaelisch, Servisch, Shona, Sindhi, Singalees, Slowaaks, Sloveens, Somalisch, Zuid-Sotho, Spaans, Sundanees, Swahili, Zweeds, Tadzjieks, Tamil, Tataars, Telugu, Thais, Tsonga, Turks, Turkmeens, Oekraïens, Urdu, Oeigoers, Oezbeeks, Vietnamees, Welsh, Xhosa, Jiddisch, Yoruba, Zulu.
 
-## Back-up & Herstel
+## Back-up en herstel
 
 Gebruik deze functie om al je applicatiegegevens te back-uppen of deze naar een ander apparaat te migreren. Je kunt kiezen wat je wilt opnemen:
 
@@ -403,7 +396,7 @@ Om applicatiegegevens op een nieuw apparaat te herstellen, verplaats het back-up
 
 Gedetailleerde stapsgewijze instructies: [Hoe je je Muziekbibliotheek Overzet tussen Apparaten: Stapsgewijze Gids](/docs/howto/how-to-transfer-your-music-library-between-devices-in-evermusic-step-by-step-guide).
 
-## Hulp
+## Gebruikershandleiding
 
 Open de applicatiegids voor hulp en begeleiding bij het effectief gebruiken van de app.
 
@@ -419,7 +412,7 @@ Heb je feedback of heb je hulp nodig? Stuur je feedback rechtstreeks vanuit de a
 
 Deel de applicatie met je vrienden om het woord te verspreiden.
 
-## Ontdek Meer Apps
+## Ontdek meer apps
 
 Verken andere apps van Everappz.
 

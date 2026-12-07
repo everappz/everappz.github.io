@@ -24,7 +24,7 @@ Wi-Fi Drive เป็นวิธีที่ง่ายที่สุดใ�
 
 1. เปิดแอปใดก็ได้ของเรา เช่น [Evermusic](/products/evermusic), [Flacbox](/products/flacbox), [Evertag](/products/evertag), [Evervideo](/products/evervideo)
 
-2. เปิดแอป > ไปที่ "การเชื่อมต่อ" > "คอมพิวเตอร์" > "เชื่อมต่อโดยใช้ Wi-Fi"
+2. เปิดแอป > ไปที่ "การเชื่อมต่อ" > "คอมพิวเตอร์" > "เชื่อมต่อด้วย Wi-Fi"
    
 {{< figure src="/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/21260c_467016d0322c45e1bda9c3b5cfd90019~mv2.jpeg" alt="Wi-Fi Drive Connect Screen" width="400" >}}
 

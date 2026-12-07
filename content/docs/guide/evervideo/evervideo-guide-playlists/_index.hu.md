@@ -30,10 +30,10 @@ Ez elindítja a **Fájlok hozzáadása** párbeszédet, ahol kézzel kiválaszth
 
 - **Könyvtár** — a médiakönyvtárban már szereplő fájlok.
 - **Fájlok ebben az alkalmazásban** — az alkalmazás Dokumentumok mappájában lévő videók.
-- **Fájlok ezen az eszközön** — az eszközön máshol lévő videók, nem ebben az alkalmazásban.
+- **Az eszközön található fájlok** — az eszközön máshol lévő videók, nem ebben az alkalmazásban.
 - **Kapcsolatok** — online videók a csatlakoztatott felhőtároló-szolgáltatásokon és médiaszervereken.
 
-Alapértelmezés szerint egy videót csak egyszer adhat hozzá egy lejátszási listához. Ha duplikátokat szeretne engedélyezni, engedélyezze ezt a Beállítások → Könyvtár → Lejátszási listák → Duplikátumok egy lejátszási listában → Engedélyezés menüpontban.
+Alapértelmezés szerint egy videót csak egyszer adhat hozzá egy lejátszási listához. Ha duplikátokat szeretne engedélyezni, engedélyezze ezt a Beállítások → Könyvtár → Lejátszási listák → Duplikátumok a lejátszási listában → Engedélyezés menüpontban.
 
 ## Lejátszási lista importálása
 
@@ -64,13 +64,13 @@ Egy lejátszási lista megnyitásakor megjelenik a Lejátszási lista részletei
 A lejátszási lista műveleteihez érintse meg a lejátszási lista cím melletti **„..."** gombot. Elérhető műveletek:
 
 - **Összes lejátszása** — hozzáadja a lejátszási lista videóit egy friss lejátszósorhoz.
-- **Következőnek lejátszás** — hozzáadja a lejátszási lista videóit a meglévő lejátszósor tetejéhez.
-- **Később lejátszás** — hozzáadja a lejátszási lista videóit a meglévő lejátszósor aljához.
+- **Következő lejátszása** — hozzáadja a lejátszási lista videóit a meglévő lejátszósor tetejéhez.
+- **Lejátszás később** — hozzáadja a lejátszási lista videóit a meglévő lejátszósor aljához.
 - **Kép szerkesztése** — megváltoztatja a lejátszási lista borítójának képét.
 - **Offline mód engedélyezése** — bekapcsolja az offline módot a lejátszási listához. Mind a meglévő, mind az új videók automatikusan letöltődnek.
-- **Dalok listájának exportálása** — exportálja ezt a lejátszási listát **M3U / M3U8 / CSV / TXT** formátumba.
-- **Hozzáadás archívumhoz** — archiválja ezt a lejátszási listát (beleértve az m3u fájlt, a borítóképet és az összes videót) egyetlen ZIP-be (Premium).
-- **Videók hozzáadása** — további videók hozzáadása az aktuális lejátszási listához.
+- **Lista exportálása** — exportálja ezt a lejátszási listát **M3U / M3U8 / CSV / TXT** formátumba.
+- **Hozzáadás az archívumhoz** — archiválja ezt a lejátszási listát (beleértve az m3u fájlt, a borítóképet és az összes videót) egyetlen ZIP-be (Premium).
+- **Fájlok hozzáadása** — további videók hozzáadása az aktuális lejátszási listához.
 - **Átnevezés** — átnevezi a lejátszási listát.
 - **Lejátszási lista törlése** — törli a lejátszási listát a médiakönyvtárból. **Ez a művelet nem vonható vissza.**
 
@@ -80,13 +80,13 @@ A Lejátszási lista részletei képernyő jobb felső sarkában lévő **„...
 
 - **Kiválasztás** — videókiválasztási mód aktiválása, hasznos több videó törléséhez vagy sorrendjük megváltoztatásához.
 - **Következőnek lejátszás / Később lejátszás** — lejátszási lista videóinak hozzáadása a sorhoz.
-- **Videók hozzáadása** — új videók hozzáadása a lejátszási listához.
-- **Videók átrendezése** — a videók sorrendjének manuális megváltoztatása húzással és ejtéssel.
+- **Fájlok hozzáadása** — új videók hozzáadása a lejátszási listához.
+- **A fájlok sorrendjének megváltoztatása** — a videók sorrendjének manuális megváltoztatása húzással és ejtéssel.
 - **Átnevezés** — az aktuális lejátszási lista átnevezése.
 - **Kép szerkesztése** — a borítókép megváltoztatása.
-- **Dalok listájának exportálása** — a lejátszási lista exportálása M3U / CSV / TXT formátumba.
-- **Hozzáadás archívumhoz** — az aktuális lejátszási lista ZIPelése, beleértve az összes videót és az m3u fájlt (Premium).
-- **Rendezés** — a videók sorrendjének megváltoztatása a lejátszási listában. Rendezési lehetőségek: **Cím, Album, Műfaj, Értékelés, Év, Időtartam, Fájlnév, Fájl módosítási dátuma, Fájl létrehozási dátuma** és **Manuális**.
+- **Lista exportálása** — a lejátszási lista exportálása M3U / CSV / TXT formátumba.
+- **Hozzáadás az archívumhoz** — az aktuális lejátszási lista ZIPelése, beleértve az összes videót és az m3u fájlt (Premium).
+- **Rendezés** — a videók sorrendjének megváltoztatása a lejátszási listában. Rendezési lehetőségek: **Cím, Album, Műfaj, Értékelés, Év, Időtartam, Fájlnév, Fájl módosítási dátuma, Fájl létrehozási dátuma** és **Kézi**.
 - **Keresés** — adott videó keresése az aktuális lejátszási listán belül.
 - **Rács / Lista** — a képernyő-elrendezés megjelenítésének megváltoztatása.
 - **Lejátszási lista törlése** — törli a lejátszási listát a médiakönyvtárból. Ez a művelet nem törli a videókat a tárhelyéről, de **nem vonható vissza**.
@@ -101,7 +101,7 @@ A lejátszási lista borítóképének módosításához érintse meg a **„...
 
 ## Videók hozzáadása egy lejátszási listához
 
-Nyissa meg a lejátszási listát, és érintse meg a **„..."** gombot a jobb felső sarokban, majd válassza a **Videók hozzáadása** lehetőséget a párbeszéd megnyitásához. Válassza ki a hozzáadni kívánt videókat, és erősítse meg a **Kész** gomb megérintésével.
+Nyissa meg a lejátszási listát, és érintse meg a **„..."** gombot a jobb felső sarokban, majd válassza a **Fájlok hozzáadása** lehetőséget a párbeszéd megnyitásához. Válassza ki a hozzáadni kívánt videókat, és erősítse meg a **Kész** gomb megérintésével.
 
 ## Több videó törlése egy lejátszási listából
 
@@ -111,27 +111,26 @@ Nyissa meg a lejátszási listát, érintse meg a **„..."** gombot a jobb fels
 
 Egy lejátszási listában lévő minden videóhoz tartozik egy műveletek lista, amelyet a **„..."** gomb megérintésével érhet el. Ha nem látja az összes műveletet, görgessen le azok megtekintéséhez. Törölheti a videót a lejátszási listából, letöltheti, szerkesztheti a metaadatokat stb.
 
-- **Következőnek lejátszás** — hozzáadja a videót a lejátszósor tetejéhez.
-- **Később lejátszás** — hozzáfűzi a videót a lejátszósor aljához.
-- **Hozzáadás egy lejátszási listához** — hozzáadja a videót egy másik lejátszási listához.
-- **Hozzáadás kedvencekhez** — megjelöli a videót kedvencként.
+- **Következő lejátszása** — hozzáadja a videót a lejátszósor tetejéhez.
+- **Lejátszás később** — hozzáfűzi a videót a lejátszósor aljához.
+- **Hozzáadás a lejátszási listához** — hozzáadja a videót egy másik lejátszási listához.
+- **Hozzáadás a kedvencekhez** — megjelöli a videót kedvencként.
 - **Letöltés** — elérhetővé teszi a videót offline lejátszáshoz.
-- **Címkék szerkesztése** — megnyitja a beépített címkeszerkesztőt a metaadatok módosításához.
-- **Megnyitás…-ban** — exportálja a videót, és megnyitja egy másik alkalmazásban.
+- **Megnyitás itt:** — exportálja a videót, és megnyitja egy másik alkalmazásban.
 - **Megjelenítés mappában** — felfedi a fájl helyét tartalmazó mappát.
 - **Megjelenítés a Finderben** — a Macről importált fájlokhoz ez felfedi a mappát a Macon.
 - **Törlés a lejátszási listából** — eltávolítja a videót a lejátszási listából.
-- **Törlés a felhőszolgáltatásból** — törli a videót a lejátszási listából és a felhőszolgáltatásból. **Visszafordíthatatlan.**
-- **Törlés a médiakönyvtárból** — törli a videót a könyvtárból, de a fájlt a tárhelyen érintetlenül hagyja.
+- **Törlés a felhőtárhelyről** — törli a videót a lejátszási listából és a felhőszolgáltatásból. **Visszafordíthatatlan.**
+- **Törlés a könyvtárból** — törli a videót a könyvtárból, de a fájlt a tárhelyen érintetlenül hagyja.
 
 ## Akadálymentesítés
 
-Az Evervideo teljesen akadálymentes a **VoiceOver** segítségével. Minden komponensnek jól megtervezett felirata és leírása van. A VoiceOver aktiválásakor az alkalmazás **Szöveges módra** vált, így csak az értelmes elemek jelennek meg — javítva a navigációs sebességet és érthetőséget. A Szöveges módot a **Beállítások → Akadálymentesítés → Szöveges mód** menüpontban is aktiválhatja.
+Az Evervideo teljesen akadálymentes a **VoiceOver** segítségével. Minden komponensnek jól megtervezett felirata és leírása van. A VoiceOver aktiválásakor az alkalmazás **Szöveges módra** vált, így csak az értelmes elemek jelennek meg — javítva a navigációs sebességet és érthetőséget. A Szöveges módot a **Beállítások → Kisegítő lehetőségek → Szöveges mód** menüpontban is aktiválhatja.
 
 ### Videó pozíciójának beállítása egy lejátszási listában VoiceOver segítségével
 
 1. Nyisson meg egy lejátszási listát, és érintse meg a **Több** gombot.
-2. Válassza a **Videók átrendezése** lehetőséget. A nézet szerkesztési módra vált.
+2. Válassza **A fájlok sorrendjének megváltoztatása** lehetőséget. A nézet szerkesztési módra vált.
 3. Érintse meg az átrendezési jelzőikont a videócím közelében a fókusz megadásához.
 4. **Kétszer érintse meg** gyorsan az átrendezési jelzőikont. A második érintésnél ne engedje el az ujját — tartsa lenyomva, amíg egy hangot nem hall, jelezve, hogy a cella készen áll az áthelyezésre.
 5. Helyezze a cellát az új pozíciójára.

@@ -10,7 +10,7 @@ keywords: ["zobraziť vložené texty iPhone", "Evermusic zobraziť texty", "sú
 {{< ls-author-byline >}}
 
 
-**TL;DR:** Evermusic pre iPhone a Mac zobrazuje vložené texty piesní, tagy komentárov a externé súbory .lrc pre akúkoľvek zvukovú stopu. Otvorte prehrávač, ťuknite na **Viac akcií** a vyberte **Komentáre** na zobrazenie textov v troch režimoch: Komentáre, Vložené texty a Súbor LRC.
+**TL;DR:** Evermusic pre iPhone a Mac zobrazuje vložené texty piesní, tagy komentárov a externé súbory .lrc pre akúkoľvek zvukovú stopu. Otvorte prehrávač, ťuknite na **Viac akcií** a vyberte **Text piesne** na zobrazenie textov v troch režimoch: Komentáre, Vložené texty a Súbor LRC.
 
 Zistite, ako jednoducho zobraziť vložené texty piesní pre vašu hudbu na iPhone alebo Mac pomocou aplikácie **Evermusic**. Či už ide o text, texty piesní, komentáre alebo súbory LRC, tento sprievodca vám krok za krokom ukáže, ako pristupovať k textom piesní a užívať si ich bezproblémovo.
 
@@ -25,10 +25,10 @@ Zistite, ako jednoducho zobraziť vložené texty piesní pre vašu hudbu na iPh
 3. Ťuknite na tlačidlo **Viac akcií** v pravom hornom rohu.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_a5e7b21c26844b21ab966f40313fcfe6~mv2.png" width="400" >}}
 
-4. Vyberte položku ponuky **Komentáre**.  
+4. Vyberte položku ponuky **Text piesne**.  
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_1031bd68b3d74f35aef6559ffc44aed4~mv2.png" width="400" >}}
 
-5. Na obrazovke **Komentáre k stope** potiahnite prstom na prepínanie medzi troma režimami zobrazenia:
+5. Na obrazovke **Text piesne** potiahnite prstom na prepínanie medzi troma režimami zobrazenia:
    - **Komentáre**
    - **Vložené texty**
    - **Súbor LRC**
@@ -48,17 +48,17 @@ Zistite, ako jednoducho zobraziť vložené texty piesní pre vašu hudbu na iPh
 
 ## Povolenie rýchleho prístupu ku komentárom z prehrávača zvuku
 
-Môžete prepínať medzi zobrazeniami **Obal**, **Fronta** a **Komentáre** pomocou prepínača zobrazenia na obrazovke prehrávača zvuku.
+Môžete prepínať medzi zobrazeniami **Obal**, **Fronta** a **Text piesne** pomocou prepínača zobrazenia na obrazovke prehrávača zvuku.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_ec5cdb0786f246fe85198cc14564d0ee~mv2.png" width="400" >}}
 
 1. Prejdite na **Nastavenia > Prehrávač zvuku > Personalizácia**
-2. Prejdite na **Tlačidlá na hlavnej obrazovke**
-3. Povoľte položku ponuky **Komentáre**
+2. Prejdite na **Akcie na hlavnej obrazovke**
+3. Povoľte položku ponuky **Text piesne**
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_752ed0cb70114be2be2993819b94f2df~mv2.png" width="400" >}}
 
-Vráťte sa do hlavného prehrávača a ťuknite na **tlačidlo fronty zvuku** niekoľkokrát na prepínanie zobrazení a dosiahnutie obrazovky **Komentáre**.
+Vráťte sa do hlavného prehrávača a ťuknite na **tlačidlo fronty zvuku** niekoľkokrát na prepínanie zobrazení a dosiahnutie obrazovky **Text piesne**.
 
 {{< figure src="/docs/howto/how-to-view-embedded-lyrics-comments-lrc-file-for-music-on-your-iphone-or-mac/21260c_d17d8626b2164614a31d75b96c650ec8~mv2.png" width="400" >}}
 
@@ -69,7 +69,7 @@ Zobrazenie vložených textov piesní, komentárov alebo synchronizovaných súb
 ## Často kladené otázky
 
 {{% ls-details title="Ako zobrazím vložené texty piesní na mojom iPhone?" closed="true" %}}
-Otvorte Evermusic, prehrajte pieseň, ťuknite na Viac akcií v celoobrazovkovom prehrávači a vyberte Komentáre. Potiahnite na kartu Vložené texty na zobrazenie textov uložených v tagoch zvukového súboru.
+Otvorte Evermusic, prehrajte pieseň, ťuknite na Viac akcií v celoobrazovkovom prehrávači a vyberte Text piesne. Potiahnite na kartu Vložené texty na zobrazenie textov uložených v tagoch zvukového súboru.
 {{% /ls-details %}}
 
 {{% ls-details title="Čo je súbor LRC a ako funguje?" closed="true" %}}

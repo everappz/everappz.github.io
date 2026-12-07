@@ -34,21 +34,21 @@ readingTime: 2
 
 ## Comment activer Last.fm dans Evermusic ou Flacbox
 
-1. **Lancez** Evermusic ou Flacbox, ouvrez la section **Connexions** (sur iPhone / iPad) ou la section **Toutes les connexions** sur Mac.
-2. **Faites défiler** jusqu'à la section **Autres services** et appuyez sur **Last.fm**.
+1. **Lancez** Evermusic ou Flacbox et ouvrez **Paramètres**.
+2. **Faites défiler** jusqu'à la section **Préférences de l'application** et appuyez sur **Last.fm**.
 3. **Entrez** votre nom d'utilisateur et mot de passe **Last.fm**, puis appuyez sur **Se connecter**. Soyez rassuré, l'application ne stocke pas votre nom d'utilisateur ni votre mot de passe ; elle enregistre de manière sécurisée un jeton d'accès dans le trousseau de l'appareil. Ce jeton est utilisé pour mettre à jour votre historique d'écoute via l'API officielle de Last.fm sur une connexion sécurisée.
 
 ![Comment activer Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 
 ## Ce qui se passe après la connexion
 
-- Une fois connecté, l'application affichera les **10 dernières pistes scrobblées** depuis votre profil Last.fm.
+- Une fois connecté, l'écran Last.fm affiche **Connecté en tant que** avec votre nom d'utilisateur Last.fm et explique quand une piste est scrobblée : après la fin de sa lecture, si elle dure au moins 30 secondes, comporte un titre et contient des informations sur l'artiste ou l'album. Il affiche également le bouton **Déconnecter**.
 - Commencez à lire n'importe quelle chanson, et l'application **mettra automatiquement à jour votre historique d'écoute** sur Last.fm.
 - **Scrobbling hors ligne** : Si vous êtes hors ligne, l'application stocke votre historique de lecture localement et le téléverse sur Last.fm lorsque vous êtes de nouveau en ligne.
 
 ## Comment déconnecter Last.fm
 
-Vous pouvez déconnecter votre compte Last.fm à tout moment. Cela empêchera l'application de mettre à jour votre historique d'écoute et supprimera le jeton d'accès de votre appareil. Appuyez simplement sur le bouton **Se déconnecter**.
+Vous pouvez déconnecter votre compte Last.fm à tout moment. Cela empêchera l'application de mettre à jour votre historique d'écoute et supprimera le jeton d'accès de votre appareil. Appuyez simplement sur le bouton **Déconnecter**.
 
 ![Comment déconnecter Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_5fde429d5afb4cafacbf7cfcc16de370~mv2.png)
 
@@ -83,5 +83,5 @@ Oui. Evermusic et Flacbox prennent en charge le scrobbling Last.fm sur iPhone, i
 {{% /ls-details %}}
 
 {{% ls-details title="Comment arrêter le scrobbling sans supprimer mon compte Last.fm ?" closed="true" %}}
-Ouvrez la section Connexions dans Evermusic ou Flacbox et appuyez sur Se déconnecter à côté de Last.fm. Cela supprime le jeton d'accès et arrête le scrobbling tout en conservant votre compte Last.fm et votre historique intacts.
+Ouvrez la section Connexions dans Evermusic ou Flacbox et appuyez sur Déconnecter à côté de Last.fm. Cela supprime le jeton d'accès et arrête le scrobbling tout en conservant votre compte Last.fm et votre historique intacts.
 {{% /ls-details %}}

@@ -11,7 +11,7 @@ readingTime: 30
 
 {{< ls-full-width-tables >}}
 
-**Kort antwoord:** In Flacbox kies je één **Afspeelengine** in **Instellingen > Audiospeler**: **Standard** (de systeemengine van Apple), **Universal** (de FFmpeg-engine), of **Sound FX** (de **BASS™-engine**). De engine die je kiest bepaalt welke bestandsformaten worden afgespeeld, dus de keuze doet ertoe. De **Sound FX**-engine speelt extra formaten af die de meeste iPhone-apps overslaan (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, en oude **MOD- en trackermuziek** zoals MOD, XM, IT en S3M), en het is de enige engine die de geluidstools aandrijft: een **10-bands equalizer**, **Volumenormalisatie**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, en een zelf te bouwen **DSP-keten**. Om de effecten uit deze gids te gebruiken, zet je je Afspeelengine dus eerst op **Sound FX**. Elke tool heeft kant-en-klare **presets**. Open ze in **Instellingen > Audiospeler** (Audio-effecten, Audio-equalizer, Signaalverwerking), of tik op de **⋯ (Meer)**-knop in de speler en kies **Audio-effecten**. Niets wat je hier doet verandert ooit je bestanden.
+**Kort antwoord:** In Flacbox kies je één **Afspeelengine** in **Instellingen > Audiospeler > Algemeen**: **Standaard** (de systeemengine van Apple), **Universeel** (de FFmpeg-engine), of **Geluidseffecten** (de **BASS™-engine**). De engine die je kiest bepaalt welke bestandsformaten worden afgespeeld, dus de keuze doet ertoe. De **Geluidseffecten**-engine speelt extra formaten af die de meeste iPhone-apps overslaan (FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus, en oude **MOD- en trackermuziek** zoals MOD, XM, IT en S3M), en het is de enige engine die de audio-effecten en de DSP-keten aandrijft: **Volumenormalisatie**, **Compressor**, **Freeverb**, **Auto Wah**, **Phaser**, **Flanger**, **Echo**, **Chorus**, **Distortion**, **Rotate**, **Crossfeed**, en een zelf te bouwen **DSP-keten**. Om de effecten uit deze gids te gebruiken, zet je je Afspeelengine dus eerst op **Geluidseffecten**. De **10-bands equalizer** werkt met elke engine. Elke tool heeft kant-en-klare **presets**. Open ze in **Instellingen > Audiospeler** (Audio-effecten, Audio-equalizer, Signaalverwerking), of tik op de **⋯ (Meer)**-knop in de speler en kies **Audio-effecten**. Niets wat je hier doet verandert ooit je bestanden.
 
 > De uitleg over de schuifregelaars en presets hieronder bevat dezelfde korte beschrijvingen die Flacbox je in de app toont, aangevuld met wat extra achtergrond zodat je het volledige beeld hebt voordat je tikt.
 
@@ -21,25 +21,25 @@ Elke tool werkt op dezelfde manier:
 
 1. **Zet hem aan.** Elk effect heeft zijn eigen aan/uit-schakelaar. Ze staan in het begin allemaal uit. Je kunt er zoveel tegelijk aanzetten als je wilt.
 2. **Kies een preset.** Een preset is een kant-en-klare instelling. Tik erop en het geluid verandert meteen. Deze gids beschrijft wat **elke** preset doet.
-3. **Fijnafstemmen (optioneel).** Open de schuifregelaars om met de hand bij te stellen. Zodra je een schuifregelaar verplaatst, toont het effect **Manual**, zodat je weet dat je de preset hebt verlaten. Elke schuifregelaar heeft een resetknop.
+3. **Fijnafstemmen (optioneel).** Open de schuifregelaars om met de hand bij te stellen. Zodra je een schuifregelaar verplaatst, toont het effect **Handmatig**, zodat je weet dat je de preset hebt verlaten. Elke schuifregelaar heeft een resetknop.
 
 Er wordt niets in je bestanden opgeslagen. Dit zijn live effecten. Zet een effect uit en je oorspronkelijke geluid komt meteen terug.
 
-## Kies je Afspeelengine (Sound FX heeft de effecten)
+## Kies je Afspeelengine (Geluidseffecten heeft de effecten)
 
-Flacbox mengt engines niet met elkaar. Je kiest er **één** in **Instellingen > Audiospeler > Afspeelengine**, en de engine die je kiest bepaalt welke bestandsformaten je kunt afspelen en of de effecten beschikbaar zijn. Er zijn drie keuzes, weergegeven in de app onder deze exacte namen:
+Flacbox mengt engines niet met elkaar. Je kiest er **één** in **Instellingen > Audiospeler > Algemeen > Afspeelengine**, en de engine die je kiest bepaalt welke bestandsformaten je kunt afspelen en of de effecten beschikbaar zijn. Er zijn drie keuzes, weergegeven in de app onder deze exacte namen:
 
-1. **Standard.** De ingebouwde systeemengine van Apple. Gebruikt hardwaredecodering voor een lager batterijverbruik.
-2. **Universal.** De FFmpeg-engine, die een zeer breed scala aan formaten opent.
-3. **Sound FX.** De **BASS™-engine**. Hij speelt lossless en high-resolution bestanden met volledige nauwkeurigheid af, voegt module- (tracker-)muziek toe, en drijft elk effect, de 10-bands equalizer en de DSP-keten in deze gids aan.
+1. **Standaard.** De ingebouwde systeemengine van Apple. Gebruikt hardwaredecodering voor een lager batterijverbruik.
+2. **Universeel.** De FFmpeg-engine, die een zeer breed scala aan formaten opent.
+3. **Geluidseffecten.** De **BASS™-engine**. Hij speelt lossless en high-resolution bestanden met volledige nauwkeurigheid af, voegt module- (tracker-)muziek toe, en drijft elk effect en de DSP-keten in deze gids aan.
 
-Omdat elke engine zijn eigen set formaten ondersteunt, veranderen de bestanden die je kunt afspelen met de engine die je selecteert. Nog belangrijker: de effecten, equalizer en DSP-keten werken **alleen** met de **Sound FX**-engine, dus kies die eerst als je ze wilt gebruiken.
+Omdat elke engine zijn eigen set formaten ondersteunt, veranderen de bestanden die je kunt afspelen met de engine die je selecteert. Nog belangrijker: de effecten en de DSP-keten werken **alleen** met de **Geluidseffecten**-engine, dus kies die eerst als je ze wilt gebruiken. De equalizer werkt met alle drie de engines.
 
-Sound FX is gebouwd op **BASS™**, een professionele audiobibliotheek van Un4seen Developments. Je kunt er meer over lezen op de homepage op [un4seen.com](https://www.un4seen.com/).
+Geluidseffecten is gebouwd op **BASS™**, een professionele audiobibliotheek van Un4seen Developments. Je kunt er meer over lezen op de homepage op [un4seen.com](https://www.un4seen.com/).
 
-## Muziekformaten: wat de Sound FX (BASS™)-engine toevoegt (waaronder MOD- en trackermuziek)
+## Muziekformaten: wat de Geluidseffecten (BASS™)-engine toevoegt (waaronder MOD- en trackermuziek)
 
-Met de **Sound FX (BASS™)**-engine geselecteerd speelt Flacbox de gespecialiseerde formaten hieronder af, bovenop de alledaagse. Het meest bijzondere is **modulemuziek**, ook wel **trackermuziek** genoemd. Een modulebestand is geen normale opname. Het bevat kleine instrumentgeluiden plus een 'partituur' die aangeeft hoe ze gespeeld moeten worden, en Flacbox bouwt het nummer live opnieuw op vanuit die partituur, zoals deze bestanden bedoeld waren om afgespeeld te worden. Normale spelers kunnen dit niet.
+Met de **Geluidseffecten (BASS™)**-engine geselecteerd speelt Flacbox de gespecialiseerde formaten hieronder af, bovenop de alledaagse. Het meest bijzondere is **modulemuziek**, ook wel **trackermuziek** genoemd. Een modulebestand is geen normale opname. Het bevat kleine instrumentgeluiden plus een 'partituur' die aangeeft hoe ze gespeeld moeten worden, en Flacbox bouwt het nummer live opnieuw op vanuit die partituur, zoals deze bestanden bedoeld waren om afgespeeld te worden. Normale spelers kunnen dit niet.
 
 | Soort muziek | Formaten | Goed om te weten |
 |---|---|---|
@@ -49,19 +49,19 @@ Met de **Sound FX (BASS™)**-engine geselecteerd speelt Flacbox de gespecialise
 | **High-resolution DSD** | DSF, DFF | Speelt af op normale hardware met DSD over PCM. |
 | **Modern lossy** | Opus, Ogg Vorbis, MP3 | De gebruikelijke streaming- en downloadtypen. |
 
-De Sound FX-engine speelt ook de gangbare Apple-formaten af (AAC, ALAC, M4A, WAV, AIFF) en live streams, dus de effecten en equalizer werken ook daarop.
+De Geluidseffecten-engine speelt ook de gangbare Apple-formaten af (AAC, ALAC, M4A, WAV, AIFF) en live streams, dus de effecten en equalizer werken ook daarop.
 
 **Waarom dit je helpt:** als je een mix hebt van FLAC-albums, DSD high-resolution bestanden en een map met oude MOD- of XM-trackernummers, speelt Flacbox ze allemaal af, en werken de equalizer en effecten op elk daarvan.
 
 ## De drie menu's die je gaat gebruiken
 
-Flacbox houdt zijn geluidstools op drie plekken, allemaal in de instellingen van de audiospeler. Zorg er eerst voor dat je **Afspeelengine** op **Sound FX** staat (Instellingen > Audiospeler > Afspeelengine), want de effecten, equalizer en DSP-keten zijn alleen met die engine beschikbaar.
+Flacbox houdt zijn geluidstools op drie plekken, allemaal in de instellingen van de audiospeler. Zorg er eerst voor dat je **Afspeelengine** op **Geluidseffecten** staat (Instellingen > Audiospeler > Algemeen > Afspeelengine), want de effecten en de DSP-keten zijn alleen met die engine beschikbaar (de equalizer werkt met elke engine).
 
 - **Audio-effecten** (de effectenrack): open de speler, tik op **⋯ (Meer)**, tik op **Audio-effecten**. Of ga naar **Instellingen > Audiospeler > Audio-effecten**.
 - **Audio-equalizer** (10 banden en presets): **Instellingen > Audiospeler > Audio-equalizer**.
 - **Signaalverwerking** (je eigen DSP-keten): **Instellingen > Audiospeler > Signaalverwerking**.
 
-Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instellen onder **Instellingen > Audiospeler**.
+Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instellen onder **Instellingen > Audiospeler > Algemeen**.
 
 ## De 10-bands equalizer
 
@@ -192,8 +192,8 @@ Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instelle
 
 | Preset | Wat het doet |
 |---|---|
-| **Classic** | Een gebalanceerde, klassieke wah-sweep. Een goed vertrekpunt voor funk en rock. |
-| **Slow** | Een trage, brede sweep die zachtjes op en neer drijft. Geweldig voor pads en lange noten. |
+| **Classic Wah** | Een gebalanceerde, klassieke wah-sweep. Een goed vertrekpunt voor funk en rock. |
+| **Slow Sweep** | Een trage, brede sweep die zachtjes op en neer drijft. Geweldig voor pads en lange noten. |
 | **Funky** | Een snelle, punchy sweep met veel beweging. Voegt ritmische bite toe aan gitaren en synths. |
 | **Deep** | Een diepe, brede sweep die vanaf een lage frequentie begint. Groot en dramatisch. |
 | **Subtle** | Een zachte, ingetogen beweging. Voegt karakter toe zonder het geluid te overheersen. |
@@ -267,7 +267,7 @@ Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instelle
 | **Room** | Een korte, natuurlijke echo, als een kleine kamer. Voegt ruimte toe zonder het geluid uit te smeren. |
 | **Tape** | Warme, middellange herhalingen die geleidelijk wegvallen, als een oude tape-delay. |
 | **Dub** | Lange, zware herhalingen met sterke feedback. Groot, dubby en ruimtelijk. |
-| **Ping Pong** | Echo's stuiteren tussen de linker- en rechterluidspreker voor een breed stereo-effect. |
+| **Ping-Pong** | Echo's stuiteren tussen de linker- en rechterluidspreker voor een breed stereo-effect. |
 | **Long** | Trage, ver uit elkaar geplaatste herhalingen die ver achter het geluid wegstervend uitlopen. |
 
 ## Chorus (dikker, breder geluid)
@@ -292,7 +292,7 @@ Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instelle
 | **Ensemble** | Een volle, gelaagde glinstering die één instrument als meerdere laat klinken. |
 | **Vibrato** | Volledig wet met een snelle rate, voor een schommelende vibrato in plaats van een subtiele chorus. |
 | **Wide** | Een trage, brede glinstering die het stereobeeld opent. Ruimtelijk en dromerig. |
-| **Twelve-String** | Een heldere, resonante glinstering die doet denken aan een twaalfsnarige gitaar. |
+| **12-String** | Een heldere, resonante glinstering die doet denken aan een twaalfsnarige gitaar. |
 
 ## Distortion (grit en scherpte)
 
@@ -318,7 +318,7 @@ Je kunt ook de **uitvoer-samplerate**, **kanalen** en **buffergrootte** instelle
 | **Fuzz** | Een dikke, verzadigde fuzz. Zwaar en vol harmonischen. |
 | **Metal** | Een strakke, mid-gerichte high-gain toon voor agressieve, zware geluiden. |
 | **Screamer** | Een mid-verhoogde overdrive die doorsnijdt, als een tube screamer. |
-| **LoFi** | Een geplette, smalbandige vervorming voor een gruizig lo-fi karakter. |
+| **Lo-Fi** | Een geplette, smalbandige vervorming voor een gruizig lo-fi karakter. |
 
 ## Rotate (draaiende stereo)
 
@@ -373,7 +373,7 @@ Naast de kant-en-klare effecten laat Flacbox je je eigen keten bouwen in **Inste
 
 De **volgorde doet ertoe**: een filter vóór een vervorming klinkt anders dan hetzelfde filter erna. Je kunt de hele keten ook richten op **Alle kanalen**, **Linkerkanaal** of **Rechterkanaal**.
 
-Hieronder staat elk blok, met de eigen tekst van de app voor elke schuifregelaar en elke preset.
+Hieronder staan de meest gebruikte blokken, met de eigen tekst van de app voor elke schuifregelaar en elke preset. De app heeft nog een paar blokken meer dan deze gids behandelt.
 
 ### Gain (niveautrim)
 
@@ -447,14 +447,14 @@ Verhoogt of verlaagt het niveau op één punt in de keten.
 
 | Preset | Wat het doet |
 |---|---|
-| **Mains Hum 60** | Verwijdert 60 Hz elektrische brom (Noord-Amerikaanse netstroom). Een neutraal vertrekpunt. |
-| **Mains Hum 50** | Verwijdert 50 Hz elektrische brom (Europese en andere netstroom). |
+| **Hum 60 Hz** | Verwijdert 60 Hz elektrische brom (Noord-Amerikaanse netstroom). Een neutraal vertrekpunt. |
+| **Hum 50 Hz** | Verwijdert 50 Hz elektrische brom (Europese en andere netstroom). |
 | **Rumble** | Snijdt een laagfrequent gerommel of resonantie weg zonder het hele laag uit te dunnen. |
 | **Mud** | Schept laag-mid-modder uit voor een schoner, helderder geluid. |
 | **Boxy** | Verwijdert een boxy middentoon-honk. |
 | **Harsh** | Temt een schelle, doordringende piek in de boven-middentonen. |
 
-### Peaking (parametrische EQ-band)
+### Parametric EQ (peaking-band)
 
 | Regelaar | Wat het doet | Bereik (standaard) |
 |---|---|---|
@@ -528,12 +528,12 @@ Verhoogt of verlaagt het niveau op één punt in de keten.
 | Regelaar | Wat het doet | Bereik (standaard) |
 |---|---|---|
 | **Bit depth** | Stelt in hoeveel bits elk sample beschrijven. Minder bits betekenen grovere stappen en meer kwantiseringsruis, voor een crunchy, gruizig digitaal geluid. | 1 tot 16 bits (16) |
-| **Sample rate** | Downsamplet de audio. Bij honderd procent blijft de rate onaangeroerd; verlaag het om elk sample langer vast te houden, wat het hoog dof maakt en een schelle, aliased rand toevoegt. | 1% tot 100% (100%) |
+| **Samplefrequentie** | Downsamplet de audio. Bij honderd procent blijft de rate onaangeroerd; verlaag het om elk sample langer vast te houden, wat het hoog dof maakt en een schelle, aliased rand toevoegt. | 1% tot 100% (100%) |
 
 | Preset | Wat het doet |
 |---|---|
 | **Vintage** | Een subtiele daling in kwaliteit, als een vroege digitale sampler. |
-| **LoFi** | Klassiek 8-bit, half-rate lo-fi. Korrelig en retro. |
+| **Lo-Fi** | Klassiek 8-bit, half-rate lo-fi. Korrelig en retro. |
 | **Crunch** | Zwaarder crushen met een hoorbare crunchy rand. |
 | **Gritty** | Grof en gruizig. De stappen tussen niveaus zijn duidelijk. |
 | **Destroy** | Extreme reductie. Schel, gebroken, nauwelijks herkenbaar. |
@@ -572,7 +572,7 @@ Verhoogt of verlaagt het niveau op één punt in de keten.
 
 | Regelaar | Wat het doet | Bereik (standaard) |
 |---|---|---|
-| **Time** | Stelt de pauze in vóór elke echo. Korte tijden geven een strakke slapback; langere tijden plaatsen de herhalingen verder uit elkaar. | 0,01 tot 2 s (0.25) |
+| **Tijd** | Stelt de pauze in vóór elke echo. Korte tijden geven een strakke slapback; langere tijden plaatsen de herhalingen verder uit elkaar. | 0,01 tot 2 s (0.25) |
 | **Feedback** | Stelt in hoeveel van elke echo wordt teruggevoerd. Lage waarden geven een enkele herhaling; hogere waarden bouwen een lange, nagalmende reeks echo's op. | 0 tot 0.95 (0.4) |
 | **Mix** | Mengt de echo's met het origineel. Bij nul procent hoor je alleen het droge signaal; bij honderd procent alleen de echo's. | 0% tot 100% (0%) |
 
@@ -602,7 +602,7 @@ Verhoogt of verlaagt het niveau op één punt in de keten.
 
 ## Hoe het allemaal onder de motorkap werkt (eenvoudige versie)
 
-- **Engines:** je kiest er één in Instellingen > Audiospeler > Afspeelengine: **Standard** (systeem), **Universal** (FFmpeg), of **Sound FX** (de **BASS™-engine** van [Un4seen Developments](https://www.un4seen.com/)). De engine die je kiest bepaalt welke formaten afspelen, en de effecten, equalizer en DSP-keten draaien alleen in de Sound FX-engine.
+- **Engines:** je kiest er één in Instellingen > Audiospeler > Algemeen > Afspeelengine: **Standaard** (systeem), **Universeel** (FFmpeg), of **Geluidseffecten** (de **BASS™-engine** van [Un4seen Developments](https://www.un4seen.com/)). De engine die je kiest bepaalt welke formaten afspelen, en de effecten en DSP-keten draaien alleen in de Geluidseffecten-engine. De equalizer werkt in elke engine.
 - **Formaten:** de BASS™-engine voegt FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus en module- (tracker-)muziek toe bovenop de systeem- en FFmpeg-formaten.
 - **Effecten:** de equalizer, compressor en de meeste effecten gebruiken de BASS™-effecten-add-ons. Freeverb is de Freeverb-reverb. Chorus, Flanger en Distortion gebruiken klassieke DirectX-achtige effecten met hun eigen regelaars.
 - **Volumenormalisatie:** een live **EBU R128**-loudness-egalisator (de loudness-standaard die in broadcast en streaming wordt gebruikt).
@@ -624,7 +624,7 @@ Omdat dit alles live draait terwijl de muziek speelt, doen de effecten het volge
 - **Meer bas, schoon:** Equalizer > Bass Booster, verlaag daarna de Voorversterker 1 tot 2 dB. Of voeg een DSP Low Shelf op Bass Boost toe.
 - **Egaal volume over een gemengde afspeellijst:** Volumenormalisatie > Standard, plus Compressor > Soft.
 - **Zachte algehele afwerking:** Compressor > Transparent, plus Volumenormalisatie > Light.
-- **Helderdere zang:** Equalizer > Vocal Booster, of een DSP Peaking-blok op Vocal Boost.
+- **Helderdere zang:** Equalizer > Vocal Booster, of een DSP Parametric EQ-blok op Vocal Boost.
 - **Voller geluid op kleine telefoonluidsprekers:** Equalizer > Small Speakers.
 
 **Koptelefoon**
@@ -642,23 +642,23 @@ Omdat dit alles live draait terwijl de muziek speelt, doen de effecten het volge
 
 **Problemen oplossen**
 
-- **Tem een schelle, heldere opname:** Equalizer > Treble Reducer, of een DSP Peaking-blok op Tame Harsh.
-- **Verwijder elektrische brom:** DSP-keten > Notch > Mains Hum 60 (of Mains Hum 50 in Europa).
+- **Tem een schelle, heldere opname:** Equalizer > Treble Reducer, of een DSP Parametric EQ-blok op Tame Harsh.
+- **Verwijder elektrische brom:** DSP-keten > Notch > Hum 60 Hz (of Hum 50 Hz in Europa).
 - **Strakkere, schonere bas:** DSP High Pass > Tighten, om het galmende laag weg te snijden.
-- **Minder gedreun in een bas-zware mix:** DSP Low Shelf > Trim Bass, of Peaking > De-Boom.
+- **Minder gedreun in een bas-zware mix:** DSP Low Shelf > Trim Bass, of Parametric EQ > De-Boom.
 
 **Creatief en leuk**
 
 - **Warm, ruimtelijk gevoel:** Freeverb > Hall, laag gehouden.
 - **Dromerige, ruimtelijke gitaren:** Chorus > Wide, plus Echo > Long.
-- **Retro lo-fi:** DSP-keten > Bit Crusher (LoFi) in Soft Clip (Warm).
+- **Retro lo-fi:** DSP-keten > Bit Crusher (Lo-Fi) in Soft Clip (Warm).
 - **Funky beweging op elektronische nummers:** Auto Wah > Funky, of Phaser > Fast.
 - **Klassieke straaljager-sweep:** Flanger > Jet.
 
 ## FAQ
 
 {{% ls-details title="Welke geluidsengine gebruikt Flacbox?" closed="true" %}}
-Je kiest één Afspeelengine in Instellingen > Audiospeler: Standard (de systeemengine van Apple), Universal (de FFmpeg-engine), of Sound FX (de BASS™-engine van Un4seen Developments, un4seen.com). De engine die je kiest bepaalt welke bestandsformaten afspelen. Sound FX is degene die extra formaten afspeelt zoals FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus en MOD- of trackermuziek, en het is de enige engine die de live effecten, de 10-bands equalizer en de DSP-keten biedt. Om de effecten te gebruiken, zet je de Afspeelengine op Sound FX.
+Je kiest één Afspeelengine in Instellingen > Audiospeler > Algemeen: Standaard (de systeemengine van Apple), Universeel (de FFmpeg-engine), of Geluidseffecten (de BASS™-engine van Un4seen Developments, un4seen.com). De engine die je kiest bepaalt welke bestandsformaten afspelen. Geluidseffecten is degene die extra formaten afspeelt zoals FLAC, DSD, WavPack, APE, Musepack, TrueAudio, Opus en MOD- of trackermuziek, en het is de enige engine die de live effecten en de DSP-keten biedt. Om de effecten te gebruiken, zet je de Afspeelengine op Geluidseffecten.
 {{% /ls-details %}}
 
 {{% ls-details title="Kan Flacbox MOD, XM, IT en andere tracker- of modulemuziek afspelen?" closed="true" %}}
@@ -674,7 +674,7 @@ Een 10-bands equalizer, Volumenormalisatie, Compressor, Freeverb, Auto Wah, Phas
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is een preset?" closed="true" %}}
-Een preset is een kant-en-klare instelling voor een effect. In plaats van zelf schuifregelaars te verplaatsen, tik je op een preset en verandert het geluid dienovereenkomstig. Elk effect in Flacbox heeft meerdere presets, en deze gids beschrijft wat elk ervan doet. Als je een schuifregelaar verplaatst nadat je een preset hebt gekozen, toont het effect 'Manual' om je te vertellen dat het nu je eigen waarden gebruikt.
+Een preset is een kant-en-klare instelling voor een effect. In plaats van zelf schuifregelaars te verplaatsen, tik je op een preset en verandert het geluid dienovereenkomstig. Elk effect in Flacbox heeft meerdere presets, en deze gids beschrijft wat elk ervan doet. Als je een schuifregelaar verplaatst nadat je een preset hebt gekozen, toont het effect 'Handmatig' om je te vertellen dat het nu je eigen waarden gebruikt.
 {{% /ls-details %}}
 
 {{% ls-details title="Hoe open ik de audio-effecten in Flacbox?" closed="true" %}}
@@ -725,7 +725,7 @@ Ja. Elk effect heeft zijn eigen schakelaar en er is geen hoofdschakelaar, dus el
 Het effect staat uit. Zet zijn schakelaar bovenaan de editor aan om de regelaars te gebruiken. Elk effect staat standaard uit.
 {{% /ls-details %}}
 
-{{% ls-details title="Wat betekent het label Manual?" closed="true" %}}
+{{% ls-details title="Wat betekent het label Handmatig?" closed="true" %}}
 Het betekent dat je een schuifregelaar van een preset af hebt bewogen, dus het effect gebruikt nu je eigen aangepaste waarden in plaats van een benoemde preset. Elke schuifregelaar heeft een resetknop, en het opnieuw kiezen van een preset vervangt je handmatige waarden.
 {{% /ls-details %}}
 
@@ -738,7 +738,7 @@ Ja. De effecten draaien binnen de BASS™-engine, dus ze zijn van toepassing op 
 {{% /ls-details %}}
 
 {{% ls-details title="Kan ik de audio-uitvoerkwaliteit wijzigen?" closed="true" %}}
-Ja. In Instellingen > Audiospeler kun je de uitvoer-samplerate, het aantal kanalen en de buffergrootte instellen om bij je koptelefoon, luidsprekers of DAC te passen.
+Ja. In Instellingen > Audiospeler > Algemeen kun je de uitvoer-samplerate, het aantal kanalen en de buffergrootte instellen om bij je koptelefoon, luidsprekers of DAC te passen.
 {{% /ls-details %}}
 
 {{% ls-details title="Wat is een goede startopstelling voor een koptelefoon?" closed="true" %}}

@@ -53,17 +53,6 @@ Az alkalmazás frissítése után megjelenik a Premium állapot képernyő az ak
   width="600"
 >}}
 
-## Próbálja ingyen a Premiumot
-
-Ezenkívül korlátozott ideig elérhető a „**Próbálja ingyen a Premiumot**" lehetőség. Ezt a funkciót a „Próbálja ingyen a Premiumot" menün keresztül érheti el. Egy hirdetés megtekintésével vagy az alkalmazásról való szólással a barátainak ingyenesen feloldhatja a Premium verziót ezen promóciós időszak alatt. Ez lehetőséget ad arra, hogy anyagi elkötelezettség nélkül tapasztalja meg a prémium funkciókat.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
-  width="600"
->}}
-
 ## Flacbox Free
 
 - Hirdetéseket tartalmaz, amelyek alkalmanként megszakítják a zenehallgatást.

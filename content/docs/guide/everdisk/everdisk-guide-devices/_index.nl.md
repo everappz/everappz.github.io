@@ -27,7 +27,7 @@ Tik op **Nieuwe verbinding** en kies het type server dat je wilt bereiken:
 - **WebDAV** - maak verbinding met bestandsservers, netwerkopslagschijven en cloudschijven die WebDAV ondersteunen. Lezen en schrijven wanneer de server dat toestaat.
 - **FTP** - gebruikelijk op routers, netwerkopslagschijven en webhosting. De standaardpoort is 21 (990 voor beveiligde FTPS); je kunt een aangepaste poort in het adres zetten, bijvoorbeeld `ftp://host:2121`. Laat de login en het wachtwoord leeg voor anonieme toegang.
 - **SFTP** - maak veilig verbinding via SSH. De standaardpoort is 22; gebruik indien nodig een aangepaste poort in het adres, bijvoorbeeld `sftp://host:2222`.
-- **SMB** - verbind met Macs, Windows-pc's, Linux-servers en netwerkopslag (NAS) die mappen delen via **SMB / CIFS**. Voer een adres in zoals `smb://server-address/share-name/` (voorbeelden: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB voegt twee optionele velden toe: een naam voor de **Werkgroep** en een **Protocolversie** die je op **Automatisch** kunt laten staan of kunt forceren naar **SMB1** of **SMB2**. Als bestanden of mappen met speciale tekens niet openen, probeer dan de versie op **SMB1** te zetten.
+- **SMB** - verbind met Macs, Windows-pc's, Linux-servers en netwerkopslag (NAS) die mappen delen via **SMB / CIFS**. Voer een adres in zoals `smb://server-address/share-name/` (voorbeelden: `smb://local-server-name/share-name/folder-path`, `smb://192.168.1.105/share-name/folder-path`, `smb://remote-server.com`). SMB voegt twee optionele velden toe: een naam voor de **Werkgroep** en een **Protocolversie** die je op **Automatische versie** kunt laten staan of kunt forceren naar **SMB1** of **SMB2**. Als bestanden of mappen met speciale tekens niet openen, probeer dan de versie op **SMB1** te zetten.
 
 > Everdisk maakt alleen verbinding met deze protocollen op het lokale netwerk en met direct geadresseerde protocollen. Het logt niet in op cloudaccounts zoals Google Drive of Dropbox. Een cloudschijf is alleen bereikbaar als die dienst een **WebDAV**-adres biedt dat je kunt intikken.
 
@@ -37,7 +37,7 @@ Vul in de verbindingseditor in:
 
 - **Titel** - een herkenbare naam voor de verbinding.
 - **URL / adres** - het serveradres (per type worden voorbeelden getoond).
-- **Login** en **Wachtwoord** - laat beide leeg als de server anonieme toegang toestaat.
+- **Inlognaam** en **Wachtwoord** - laat beide leeg als de server anonieme toegang toestaat.
 
 Bij WebDAV kun je ongeldige certificaten toestaan als je server een zelfondertekend certificaat gebruikt. Kan de identiteit van een beveiligde server niet worden geverifieerd, dan vraagt Everdisk je om dat te bevestigen voordat het de server vertrouwt.
 
@@ -49,7 +49,7 @@ Zodra je verbonden bent, tik je op de server om die te openen:
 
 - **Doorblader** de mappen in lijst of raster, sorteer ze en bekijk miniaturen. DLNA-servers tonen ook muziekgegevens en hoezen.
 - **Stream** audio en video. Audio gaat naar de wachtrij van de miniplayer; video speelt op volledig scherm. Vooruit- en achteruitspoelen werkt terwijl een bestand streamt.
-- **Download** bestanden naar je apparaat. Selecteer er meerdere tegelijk voor een batchdownload. Downloads verschijnen in **Bestandsoverdrachten** en komen terecht in je map **Documenten**.
+- **Downloaden** van bestanden naar je apparaat. Selecteer er meerdere tegelijk voor een batchdownload. Downloads verschijnen in **Bestandsoverdrachten** en komen terecht in je map **Documenten**.
 - **Info** op een item toont het type, de grootte, de datum, het pad en mediagegevens.
 
 ## Bestanden op een server wijzigen
@@ -58,7 +58,7 @@ Op servers die schrijven toestaan - **WebDAV, FTP, SFTP en SMB** - kun je ook be
 
 - **Nieuwe map**
 - **Bestanden uploaden** vanaf je apparaat
-- **Hernoemen**, **Verplaatsen** en **Verwijderen** (één item of meerdere tegelijk)
+- **Naam wijzigen**, **Verplaatsen** en **Verwijderen** (één item of meerdere tegelijk)
 
 **DLNA**-servers zijn alleen-lezen, dus deze acties zijn daar niet beschikbaar.
 

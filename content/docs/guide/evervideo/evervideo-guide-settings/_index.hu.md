@@ -2,12 +2,12 @@
 title: "Beállítások"
 date: 2020-02-01
 lastmod: 2026-06-01
-description: "Fedezze fel az Evervideo összes beállítását — Médialejátszó (Kép a képben, hardveres H.264 / HEVC dekódolás, videó-egyenlítő, méretezés, forgatás, VR nézőpont), Hang (egyenlítő, mintavételezési frekvencia, csatornák, IO-puffer, vegyes mód), Feliratok (elsődleges / másodlagos, betűtípus, külső fájl, libass), Médiakönyvtár, Fájlkezelő, Wi-Fi meghajtó, Widgetek, Személyre szabás, Nyelv, Jelszókód, Biztonsági mentés és visszaállítás — iPhone-hoz, iPad-hez és Mac-hez."
+description: "Fedezze fel az Evervideo összes beállítását — Multimédiás lejátszó (képbeállítások, skálázás, forgatás, megjelenítési mód, képkockák száma másodpercenként), Hang (egyenlítő, mintavételezési frekvencia, csatornák, IO-puffer, vegyes mód), Feliratok (feliratsáv, feliratfájl, betűméret, libass), Könyvtár, Fájlkezelő, Wi-Fi meghajtó, Widgetek, Személyre szabás, Nyelv, Jelszókód, Biztonsági mentés és visszaállítás — iPhone-hoz, iPad-hez és Mac-hez."
 keywords: [
   "Evervideo beállítások", "videólejátszó konfiguráció", "prémium frissítés Evervideo",
   "Kép a képben beállítások", "videó-egyenlítő beállítások",
   "videó méretezési mód", "videó forgatás", "hardveres dekóder iPhone",
-  "felirat beállítások", "másodlagos felirat iOS", "libass beállítások",
+  "felirat beállítások", "libass beállítások",
   "külső feliratfájl", "felirat betűtípus",
   "hang-egyenlítő beállítások", "hangkimeneti mintavételezési frekvencia",
   "hangkimeneti csatornák", "IO-puffer időtartama", "vegyes mód hang",
@@ -20,7 +20,7 @@ readingTime: 16
 ---
 
 
-A Beállítások képernyő az Evervideo vezérlőközpontja. Innen frissíthet Prémiumra, konfigurálhatja a videó- és hangmotorokat (rendszerkodekek vagy FFmpeg), kezelheti a Kép a képben funkciót, beállíthatja a feliratokat (elsődleges, másodlagos, libass, külső fájlok, betűtípusok), rendezheti a médiakönyvtárat, beállíthatja a fájlkezelőt, engedélyezheti a Kezdőképernyő widgeteit, biztonsági mentést készíthet az adatokról, és hozzáférhet a súgóhoz és jogi információkhoz. A szakaszok fejlécek alá vannak csoportosítva: Vásárlások és frissítések, Alkalmazásbeállítások, Súgó, Jogi és adatvédelem.
+A Beállítások képernyő az Evervideo vezérlőközpontja. Innen frissíthet Prémiumra, konfigurálhatja a videó- és hangmotorokat (rendszerkodekek vagy FFmpeg), beállíthatja a feliratokat (feliratsáv, feliratfájl, betűméret, libass), rendezheti a médiakönyvtárat, beállíthatja a fájlkezelőt, engedélyezheti a Kezdőképernyő widgeteit, biztonsági mentést készíthet az adatokról, és hozzáférhet a súgóhoz és jogi információkhoz. A szakaszok fejlécek alá vannak csoportosítva: Vásárlások és frissítések, Alkalmazásbeállítások, Súgó, Visszajelzés és továbbiak, Jogi információk és adatvédelem.
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Evervideo Beállítások főképernyő" image="/docs/guide/evervideo/img/evervideo-settings.webp" >}}
@@ -54,10 +54,6 @@ A vásárlás új eszközön való visszaállításához használja a **Vásárl
   {{< ls-card title="" subtitle="Evervideo Vásárlások menü a Beállításokban" image="/docs/guide/evervideo/img/evervideo-purhases-menu-in-settings.webp" >}}
 {{< /cards >}}
 
-## Próbálja ki a Prémiumot ingyen
-
-Ezzel a menüvel korlátozott ideig ingyenesen frissíthet a Prémium verzióra. Csak nézzen meg egy hirdetést, vagy meséljen barátainak az alkalmazásról.
-
 ## Szoftverfrissítés
 
 Koppintson a **Szoftverfrissítés** elemre, hogy ellenőrizze, elérhető-e az Evervideo újabb verziója az App Store-ban.
@@ -66,7 +62,7 @@ Koppintson a **Szoftverfrissítés** elemre, hogy ellenőrizze, elérhető-e az 
 
 Ez a menü egy új verzió kiadása után érhető el. Összefoglalást mutat a legutóbbi frissítés változásairól és új funkcióiról.
 
-## Lejátszó
+## Multimédiás lejátszó
 
 Minden lejátszással kapcsolatos dolog itt található — hang, videó, feliratok, eszközök, személyre szabás, gyorsítótár és alvásidőzítő.
 
@@ -74,37 +70,33 @@ Minden lejátszással kapcsolatos dolog itt található — hang, videó, felira
 
 Ezek a beállítások a lejátszó alapvető szempontjait fedik le.
 
-- **Ismétlési mód** — válassza ki, hogyan viselkedjen a lejátszó, amikor egy videó véget ér:
-  - **Összes ismétlése** — a sorban lévő minden videót újrajátszik.
-  - **Egy ismétlése** — csak az aktuális videót ismétli.
-  - **Ismétlés leállítása** — szünetel, amikor az aktuális videó véget ér.
-  - **Nincs ismétlés** — egyszer lejátssza a sort ismétlés nélkül.
-- **Véletlenszerű lejátszás** — véletlenszerűsíti a videók sorrendjét a sorban (**Be** vagy **Ki**).
+- **Ismétlés** — válassza ki, hogyan viselkedjen a lejátszó, amikor egy videó véget ér:
+  - **Összes** — a sorban lévő minden videót újrajátszik.
+  - **Egy** — csak az aktuális videót ismétli.
+  - **Leállítás** — a lejátszás leáll, amikor a sor véget ér.
+  - **Deaktiválva** — a sorban lévő videók nem ismétlődnek.
+- **Keverés** — véletlenszerűsíti a videók sorrendjét a sorban (**Aktiválva** vagy **Deaktiválva**).
 - **Lejátszási pozíció mentése** — elmenti és visszaállítja a lejátszási pozíciót a könyvtárban lévő videókhoz.
-- **Lejátszó állapotának mentése** — megőrzi a lejátszó állapotát, mielőtt bezárja az alkalmazást, így onnan folytathatja, ahol abbahagyta.
+- **Lejátszási sor mentése** — elmenti a lejátszási sort, mielőtt bezárja az alkalmazást; koppintson a lejátszás gombra az utoljára mentett sor visszaállításához.
 
 ### Videó
 
 Konfigurálja, hogyan dekódolja és rendereli az Evervideo a videót.
 
-- **Hardveres H.264 dekódolás** — kapcsolja be / ki a hardveresen gyorsított AVC dekódolást. Akkor használja, ha az akkumulátor és a hőteljesítmény számít; kapcsolja ki egzotikus profilokkal való kompatibilitás érdekében.
-- **Hardveres H.265 (HEVC) dekódolás** — ugyanez a HEVC esetén. A modern iPhone-ok, iPad-ek és Mac-ek hatékonyan dekódolják a HEVC-t.
-- **Preferált képpontformátum** — válassza ki azt a képpontformátumot, amelyet a lejátszó a renderelésnél használ (az alapértelmezések az eszközhöz vannak hangolva).
-- **Preferált FPS** — állítson be egy cél lejátszási FPS-t. Hasznos egy adott monitor frissítési frekvenciájához való illesztéshez.
-- **Videó méretezési mód** — Illesztés / Kitöltés / Nyújtás / Eredeti. Meghatározza, hogyan tölti ki a kép a megjelenítési területet.
-- **Videó megjelenítési mód** (iOS / iPadOS) — hogyan jelenik meg a videó a lejátszó nézetben.
-- **Videó forgatás** — manuálisan forgatja a képet 0° / 90° / 180° / 270° fokban (hasznos rossz tájolással rögzített videókhoz).
-- **Videó-egyenlítő** — állítsa be a fényerőt, kontrasztot, telítettséget és árnyalatot valós idejű előnézettel. Az egyéni előbeállítások **exportálhatók és importálhatók**.
-- **VR nézőpont** (iOS / iPadOS) — 360°-os szférikus videókhoz. Húzza a körülnézéshez, csippentse a nagyításhoz.
-- **Kép a képben (PiP)** (iOS / iPadOS) — engedélyezi a PiP-támogatást; az alkalmazás lebegő lejátszóablakra vált, amikor háttérbe helyezi az alkalmazást, vagy megnyomja a PiP gombot.
+- **Videósáv** — válassza ki a videófolyamot, ha egy fájlban több is van.
+- **Preferált képkockák száma másodpercenként** — állítson be egy cél lejátszási FPS-t. Hasznos egy adott monitor frissítési frekvenciájához való illesztéshez.
+- **Videóskálázási mód** — Illesztés a képernyőhöz / Képernyő kitöltése / Kitöltés nyújtással. Meghatározza, hogyan tölti ki a kép a megjelenítési területet.
+- **Videó megjelenítési mód** (iOS / iPadOS) — **Standard mód**, **VR mód** 360°-os videókhoz (az eszköz forgatása megváltoztatja a nézőszöget), vagy **VR Box mód** VR-headsethez (osztott képernyő).
+- **Videó forgatási mód** — manuálisan forgatja a képet 0° / 90° / 180° / 270° fokban vagy tükrözi (hasznos rossz tájolással rögzített videókhoz).
+- **Képbeállítások** — állítsa be a fényerőt, kontrasztot, telítettséget és árnyalatot valós idejű előnézettel. Az egyéni előbeállítások **exportálhatók és importálhatók**.
 
 ### Hang
 
 Konfigurálja a hanglejátszást és a kimenetet.
 
 - **Hangsáv** — válassza ki a hangfolyamot, ha egy videónak több is van (kommentár, szinkron stb.).
-- **Hang-egyenlítő** — 10 sávos EQ előbeállításokkal és előerősítővel. Az egyéni előbeállítások exportálhatók / importálhatók.
-- **Hangkimeneti mintavételezési frekvencia** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Hasznos külső DAC-okkal.
+- **Hangszínszabályzó** — 10 sávos EQ előbeállításokkal és előerősítővel. Az egyéni előbeállítások exportálhatók / importálhatók.
+- **Hangkimenet mintavételi frekvenciája** — 44,1 kHz, 48 kHz, 64 kHz, 88,2 kHz, 96 kHz. Hasznos külső DAC-okkal.
 - **Hangkimeneti csatornák száma** — Mono, Sztereó, 5.1, ITU BS.775-1, SDDS és más.
 - **Hangkimenet preferált IO-puffer időtartama** — az alacsony késleltetésű, nagy felbontású lejátszás tipikus értéke kb. 5 ms (0,005 s). Hangoljon a hardverének megfelelően.
 - **Hangkimeneti mód** (csak iOS) — a vegyes mód lehetővé teszi, hogy az Evervideo hangja más alkalmazásokéval keveredjen.
@@ -113,9 +105,9 @@ Konfigurálja a hanglejátszást és a kimenetet.
 
 Az Evervideo átfogó feliratot támogat.
 
-- **Felirat sáv** — válasszon a fájlba ágyazott felirat sávok közül.
-- **Külső feliratfájl** — töltsön be egy külső `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlt az eszközéről vagy bármely csatlakoztatott felhőszolgáltatásból.
-- **Betűtípus** — válasszon betűtípust az elsődleges felirat sávhoz.
+- **Feliratsáv** — válasszon a fájlba ágyazott feliratsávok közül.
+- **Feliratfájl** — töltsön be egy külső `.srt`, `.vtt`, `.ass` vagy `.ssa` fájlt az eszközéről vagy bármely csatlakoztatott felhőszolgáltatásból.
+- **Feliratok betűmérete** — válassza ki a feliratok megjelenítéséhez használt betűméretet.
 
 ### Eszközök (csak iOS/iPadOS)
 
@@ -123,19 +115,17 @@ Válasszon egy **AirPlay** vagy **Google Chromecast** eszközt a videókimenethe
 
 ### Személyre szabás
 
-- **Lejátszó elrendezési stílusa** — Minimális (alapértelmezett az Evervideo esetén), Alul, Antik, Klasszikus és más.
-- **Főképernyő-műveletek** — válassza ki, mely gombok jelenjenek meg a lejátszó főképernyőjén.
-- **Zárolási képernyő vezérlői** — Ugrási idő, Könyvjelző hozzáadása, Kedvencekhez adás.
-- **Ugrási időközök** — válassza ki az ugrás gombok időközét (5 mp, 10 mp, 15 mp, 30 mp stb.).
-- **Albumborítók görgetési stílusa** — preferált görgetési stílus a borítóhoz.
-- **További elemek** — Hangformátum-információ, Hangerőcsúszka.
+- **Multimédiás lejátszó képernyőjének stílusa** — Alul igazított stílus (alapértelmezett az Evervideo esetén), Felső igazítású stílus, Középre igazított stílus és Minimalista stílus.
+- **Műveletek a főképernyőn** — válassza ki, mely gombok jelenjenek meg a lejátszó főképernyőjén.
+- **Lejátszási vezérlők a lezárási képernyőn** — Ugrás előre / vissza, Könyvjelző hozzáadása, Hozzáadás a kedvencekhez és más.
+- **Ugrás előre** / **Ugrás vissza** — válassza ki az ugrás gombok **Időintervallum** értékét (5 mp, 10 mp, 15 mp, 30 mp stb.).
 
 ### Fájl betöltése
 
-Konfigurálja, hogyan streameli a hálózatról a videóadatokat.
+Konfigurálja, hogyan streameli a hálózatról a videóadatokat. Ez a szakasz az **Általános** alatt található.
 
-- **Hálózati típus** — csak Wi-Fi, vagy Wi-Fi + Mobilhálózat.
-- **Előtöltési idő** — pufferhossz a lassú hálózatokon való zökkenőmentesebb lejátszáshoz.
+- **Hálózattípus** — csak Wi-Fi, vagy Wi-Fi + Mobilhálózat.
+- **Előzetes betöltési idő** — pufferhossz a lassú hálózatokon való zökkenőmentesebb lejátszáshoz.
 - **Közvetlen URL használata** — ha támogatott, közvetlen URL-t használ a gyorsabb betöltéshez.
 
 ### Lejátszási gyorsítótár
@@ -146,15 +136,15 @@ A lejátszó sorban lévő videók automatikusan letöltődnek a zökkenőmentes
 
 Aktiváljon egy időzítőt a lejátszás automatikus leállításához egy meghatározott idő elteltével. Koppintson a konfiguráció ikonra a **pontos módhoz** percenkénti részletességgel.
 
-## Médiakönyvtár
+## Könyvtár
 
 Kezelje az automatikus szinkronizálást, metaadatokat, albumborítókat, lejátszási listákat, legutóbbiakat és kedvenceket.
 
-### Metaadatok olvasása
+### Metaadatok vizsgálata
 
-Amikor videókat ad hozzá a könyvtárhoz, a metaadat-olvasó a háttérben szkenneli őket, és Album és Műfaj szerint rendezi. Beállíthatja a szkennelési sebességet, letilthatja az olvasót, vagy elindíthat egy teljes újraszkennelést a **Metaadatok újratöltése** funkcióval. A **Metaadat-kódolás normalizálása** automatikusan javítja a törött karakterkódolásokat (általános a Windows PC-kről származó fájloknál).
+Amikor videókat ad hozzá a könyvtárhoz, a metaadat-olvasó a háttérben szkenneli őket, és Album és Műfaj szerint rendezi. Beállíthatja a szkennelési sebességet, letilthatja az olvasót, vagy elindíthat egy teljes újraszkennelést a **Metaadatok újratöltése** funkcióval. **A metaadatok kódolásának normalizálása** automatikusan javítja a törött karakterkódolásokat (általános a Windows PC-kről származó fájloknál).
 
-### Online szinkronizálás
+### Felhőtárhely vizsgálata
 
 Automatikusan adja hozzá a videókat a csatlakoztatott felhőszolgáltatásokból és médiaszerverekről a könyvtárhoz. Válassza ki, melyik mappákat szkennelje, állítsa be, milyen gyakran szinkronizáljon az alkalmazás, és manuálisan indítson / állítson le szinkronizálást. Az online szinkronizálás csak akkor fut, amikor az alkalmazás aktív — nagy könyvtárak esetén használja az asztali verziót, majd a **Biztonsági mentés és visszaállítás** segítségével vigye át a szinkronizált könyvtárat.
 
@@ -164,15 +154,15 @@ Amikor egy felhőmappát offline elérhetőként jelöl meg, az megjelenik a **F
 
 ### Személyre szabás
 
-- **Médiakönyvtár képernyő stílusa** — Egyszerű menü, Csoportos menü, Füles menü.
-- Kapcsolja be / ki a nagy albumborítók megjelenítését a részletképernyőkön.
+- **Könyvtár képernyőstílusa** — Egyszerű menü vagy Füles menü.
+- **Albumborítók megjelenítése** — kapcsolja be / ki a nagy albumborítók megjelenítését a részletképernyőkön.
 
 ### Albumborítók
 
-- **Hálózati típus** — Wi-Fi vagy Wi-Fi + Mobilhálózat.
+- **Hálózattípus** — Wi-Fi vagy Wi-Fi + Mobilhálózat.
 - **Albumborítók betöltése online fájlokhoz** — beágyazott képeket tölt le a felhőfájlokból (extra adatforgalmat használ).
 - **Keresés a mappában** — JPEG / PNG képeket használ ugyanabból a mappából, ha egy videónak nincs beágyazott borítója.
-- **Borító minősége** — állítsa be a felbontást, amelyen a borítók gyorsítótárba kerülnek.
+- **Minőség** — állítsa be a felbontást, amelyen a borítók gyorsítótárba kerülnek.
 - **Megjelenítés mappában** / **Összes törlése** — kezelje a képgyorsítótárat.
 
 ### Lejátszási listák
@@ -185,13 +175,13 @@ Kezelje a legutóbb lejátszott videók listáját — változtassa meg a méret
 
 ### Kedvencek
 
-- **Egyidejű szerkesztés** — tükrözze a kedvenceket a médiakönyvtár és a fájlok szakasz között.
+- **Párhuzamos szerkesztés** — tükrözze a kedvenceket a könyvtár és a fájlok szakasz között.
 - **Lista törlése** — törölje a kedvencek listáját.
-- **Dalok listájának exportálása** — exportálja a kedvenceket M3U / CSV / TXT formátumban.
+- **Lista exportálása** — exportálja a kedvenceket M3U / CSV / TXT formátumban.
 
-### Médiakönyvtár törlése
+### Könyvtár törlése
 
-Törölje a médiakönyvtár-adatbázist. A tárhelyen lévő videó- és hangfájljai érintetlenek maradnak.
+Törölje a könyvtár-adatbázist. A tárhelyen lévő videó- és hangfájljai érintetlenek maradnak.
 
 ## Jelszókód
 
@@ -201,18 +191,18 @@ Védje az Evervidéót egy **4 jegyű numerikus jelszókóddal**. Ha engedélyez
 
 Szabályozza, hogyan kerülnek átvitelre, tárolásra és előnézetbe a fájlok.
 
-- **Fájlátvitel** — hálózati preferencia (csak Wi-Fi vagy Wi-Fi + Mobilhálózat).
-- **Párhuzamos feladatok maximális száma** — állítsa be a párhuzamos letöltési szálak számát.
+- **Hálózattípus a fájlátvitelekhez** — csak Wi-Fi vagy Wi-Fi és mobil adat.
+- **Párhuzamos fájlátviteli korlát** — állítsa be a párhuzamos letöltési szálak számát.
 - **Fájlátviteli feladatok** — tekintse meg az aktív feltöltéseket és letöltéseket.
 - **Háttérátvitel** — engedélyezi a letöltéseket, miközben az alkalmazás a háttérben fut.
 - **Letöltött fájlok mentési helye** — alapértelmezett letöltési könyvtár.
 - **Szinkronizált offline mappák** — offline módú mappák kezelése.
-- **Időköz** — milyen gyakran ellenőrzik az offline mappákat a változások után.
-- **Teljes fájlnevek megjelenítése** — kiterjesztések megjelenítése a fájlkezelőben.
+- **Offline mappák szinkronizálási időköze** — milyen gyakran ellenőrzik az offline mappákat a változások után.
+- **Az összes fájlnévkiterjesztés megjelenítése** — kiterjesztések megjelenítése a fájlkezelőben.
 - **Online fájlok szerkesztése** — tiltsa le a csatlakoztatott felhőszolgáltatások csak olvasható módjára való váltáshoz.
-- **Fájlok másolása megnyitáskor** — hogyan kezelje az más alkalmazásokból importált fájlokat.
-- **Fájlok bélyegképei** — generált fájlbélyegképek kezelése.
-- **Ideiglenes fájlok törlése** — törölje az alkalmazás gyorsítótár mappáját.
+- **Külső fájlok megnyitásakor ebben az alkalmazásban** — válassza a **Fájlok másolása mindig megnyitáskor** vagy a **Ne másolja a fájlokat megnyitáskor** lehetőséget.
+- **Bélyegképek tárolása** — generált fájlbélyegképek kezelése.
+- **Ideiglenes fájlok** — koppintson az **Összes törlése** gombra az alkalmazás gyorsítótár mappájának törléséhez.
 
 ## Wi-Fi meghajtó
 
@@ -230,25 +220,22 @@ Szabja testre a felhasználói felületet saját preferenciáinak megfelelően.
 
 - **Alkalmazásikon** — alternatív Kezdőképernyő-ikon (Prémium).
 - **Színséma** — Sötét, Világos vagy Alapértelmezett (követi a rendszer megjelenését).
-- **Háttér stílusa** — Elmosódott albumborító vagy egyszínű.
-- **Elemek megjelenése a listában** — sor magasságának automatikus beállítása; kisebb bélyegképek megjelenítése.
-- **Tartalom betöltési korlát** — lapozás be- / kikapcsolása.
-- **Fájlok képernyő stílusa** — Egyszerű menü vagy Csoportos menü.
-- **Médiakönyvtár képernyő stílusa** — Egyszerű / Csoportos / Füles menü.
-- **Lejátszó képernyő stílusa** — Minimális / Alul / Antik / Klasszikus.
+- **Elemek száma oldalanként** — lapozás be- / kikapcsolása.
+- **Könyvtár képernyőstílusa** — átkerült a **Könyvtár → Személyre szabás** menübe (Egyszerű / Füles menü).
+- **Multimédiás lejátszó képernyőjének stílusa** — átkerült a **Multimédiás lejátszó → Személyre szabás** menübe (Alul igazított / Felső igazítású / Középre igazított / Minimalista stílus).
 - **Helyi menü stílusa** — rendszermenü vagy alsó panel stílus.
 
 ## Ablak
 
-Mac és Catalyst rendszeren érhető el. Konfigurálja az ablakhoz kapcsolódó preferenciákat, például az alapértelmezett méretet és az indításkori viselkedést.
+Konfigurálja az ablakhoz kapcsolódó preferenciákat: az **Új ablak** opcióval nyisson meg egy további ablakot a több ablakot támogató eszközökön, és (iPhone-on és iPaden) állítsa be az **Automatikus zárolás** viselkedését.
 
-## Képernyő
+## Képernyőzár megakadályozása
 
-Válassza ki, hogy a képernyő aktív maradjon-e az alkalmazás használata közben.
+Az **Ablak → Automatikus zárolás** menüben (iPhone-on és iPaden) kapcsolja be a **Képernyőzár megakadályozása** opciót, hogy a képernyő aktív maradjon az alkalmazás használata közben.
 
 ## Kisegítő lehetőségek
 
-Aktiválja a **Szöveg módot** a képek elrejtéséhez a felhasználói felületen. A Szöveg mód automatikusan engedélyezve van, ha a VoiceOver aktív.
+Aktiválja a **Szöveges mód** opciót a képek elrejtéséhez a felhasználói felületen. A Szöveges mód automatikusan engedélyezve van, ha a VoiceOver aktív.
 
 ## Nyelv
 
@@ -280,7 +267,7 @@ Küldje visszajelzését a támogatási csapatunknak közvetlenül az alkalmazá
 
 Ossza meg az Evervidéót barátaival, hogy terjessze a hírt.
 
-## További alkalmazások felfedezése
+## További alkalmazások beszerzése
 
 Fedezze fel az Everappz más alkalmazásait.
 
@@ -291,10 +278,6 @@ Olvassa el az általános szerződési feltételeket az alkalmazás használata 
 ## Adatvédelmi irányelvek
 
 Olvassa el az adatvédelmi irányelveket, hogy megértse az adatkezelési gyakorlatunkat.
-
-## Elemzés és adatgyűjtés
-
-Ellenőrizze, hogy mely szolgáltatások vannak engedélyezve az elemzéshez és adatgyűjtéshez, és tiltsa le azokat, amelyeket nem kíván használni.
 
 ## Jogi megjegyzések
 

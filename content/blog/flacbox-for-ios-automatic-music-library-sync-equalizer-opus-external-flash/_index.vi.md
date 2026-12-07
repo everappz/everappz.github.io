@@ -24,10 +24,10 @@ authors:
 
 Không cần làm mới thư viện thủ công nữa. Công cụ đồng bộ mới tự động quét các thư mục đám mây đã chọn và cập nhật thư viện nhạc của bạn theo thời gian thực.
 
-- Bật qua: **Settings → Music Library → Automatic Sync**
-- Chọn thư mục qua **Sync Folder → Change Settings**
-- Chọn chế độ đồng bộ: Chỉ Wi-Fi hoặc Wi-Fi + Di động
-- Bật **Background Sync** để tự động cập nhật khi trình phát đang hoạt động (tăng mức sử dụng pin)
+- Bật qua: **Cài đặt → Thư viện → Quét lưu trữ đám mây**
+- Chọn thư mục qua **Thư mục đám mây → Chọn...**
+- Chọn loại mạng: Wi-Fi hoặc Wi-Fi & Dữ liệu Di động
+- Bật **Quét nền** để tự động cập nhật khi trình phát đang hoạt động (tăng mức sử dụng pin)
 
 Bộ sưu tập nhạc đám mây của bạn luôn cập nhật mà không cần can thiệp thủ công.
 
@@ -52,7 +52,7 @@ Phát nhạc trực tiếp từ thẻ SD hoặc microSD kết nối với iPhone
 - Sử dụng **Lightning to SD Card Camera Reader Adapter**
 - Lắp thẻ và kết nối với thiết bị
 - Mở Flacbox -- nhận diện thẻ tự động
-- Duyệt và phát tệp qua mục **Services → PowerDrive**
+- Duyệt và phát tệp qua mục **Dịch vụ → PowerDrive**
 
 Lý tưởng để mở rộng thư viện nhạc mà không sử dụng bộ nhớ thiết bị.
 
@@ -77,7 +77,7 @@ Có. Kết nối thẻ SD hoặc microSD bằng Lightning to SD Card Camera Read
 {{% /ls-details %}}
 
 {{% ls-details title="Flacbox có đồng bộ với lưu trữ đám mây tự động không?" closed="true" %}}
-Có. Từ phiên bản 1.6, Flacbox có thể tự động đồng bộ thư viện nhạc từ thư mục đám mây. Bật Đồng bộ tự động trong Cài đặt và chọn thư mục bạn muốn giám sát.
+Có. Từ phiên bản 1.6, Flacbox có thể tự động đồng bộ thư viện nhạc từ thư mục đám mây. Bật Quét lưu trữ đám mây trong Cài đặt → Thư viện và chọn thư mục bạn muốn giám sát.
 {{% /ls-details %}}
 
 {{% ls-details title="Bộ cân bằng Flacbox có tùy chỉnh được không?" closed="true" %}}

@@ -32,10 +32,10 @@ La versione gratuita dell'applicazione offre un acquisto in-app una tantum a vit
 ## Condivisione degli Acquisti tra iOS e Mac
 Gli acquisti a vita e gli abbonamenti sono condivisi tra iOS e Mac, usando iCloud per sincronizzare queste informazioni. Se hai la versione premium sul tuo dispositivo iOS, assicurati di avere l'ultima versione installata e che iCloud sia abilitato. Avvia l'app su iOS e aspetta un minuto affinché le informazioni di acquisto vengano caricate su iCloud.
 
-Puoi anche provare a premere il pulsante "Ripristina Acquisti" nelle impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di usare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Aspetta un minuto affinché l'app scarichi le informazioni di acquisto da iCloud. La versione premium dovrebbe attivarsi sul tuo Mac automaticamente.
+Puoi anche provare a premere il pulsante "Ripristinare acquisti" nelle impostazioni dell'app. Successivamente, installa l'ultima versione dell'app dall'App Store sul tuo Mac e avvia l'app. Assicurati di avere una connessione internet e di usare lo stesso account iCloud e App Store sul tuo Mac che hai usato sul tuo dispositivo iOS. Aspetta un minuto affinché l'app scarichi le informazioni di acquisto da iCloud. La versione premium dovrebbe attivarsi sul tuo Mac automaticamente.
 
 ## Ripristino su un Nuovo Dispositivo iOS
-Per ripristinare il tuo acquisto sul nuovo dispositivo, usa il menu "Ripristina acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, controlla se il dispositivo è connesso allo stesso account iTunes che è stato usato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
+Per ripristinare il tuo acquisto sul nuovo dispositivo, usa il menu "Ripristinare acquisti". Vedrai l'elenco dei tuoi acquisti. Se non vedi tutti i tuoi acquisti, controlla se il dispositivo è connesso allo stesso account iTunes che è stato usato per effettuare gli acquisti e assicurati che iCloud sia abilitato.
 
 {{< figure
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-restore-purchases.webp"
@@ -50,17 +50,6 @@ Una volta aggiornata l'app, vedrai la schermata dello stato Premium con i dettag
   src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-you-are-using-premium.webp"
   alt="Flacbox You Are Using Premium"
   caption="Flacbox You Are Using Premium"
-  width="600"
->}}
-
-## Prova Premium Gratuitamente
-
-Inoltre, c'è un'opportunità a tempo limitato di "**Prova Premium Gratuitamente**". Puoi accedere a questa funzione tramite il menu "Prova Premium Gratuitamente". Semplicemente guardando una pubblicità o diffondendo la parola sull'app ai tuoi amici, puoi sbloccare la versione Premium gratuitamente durante questo periodo promozionale. Questo ti offre la possibilità di sperimentare le funzionalità premium senza alcun impegno finanziario.
-
-{{< figure
-  src="/docs/faq/flacbox/what-is-the-difference-between-flacbox-and-flacbox-premium/flacbox-premium-for-free.webp"
-  alt="Flacbox Premium For Free"
-  caption="Flacbox Premium For Free"
   width="600"
 >}}
 

@@ -46,7 +46,7 @@ Sebagai solusi alternatif, Anda dapat menggunakan protokol **WebDAV**, yang didu
 - **Nama pengguna:** Alamat email pCloud Anda  
 - **Kata sandi:** Kata sandi akun pCloud Anda  
 
-Buka Aplikasi → Koneksi → Hubungkan ke Penyimpanan Cloud → Pilih **WebDAV** → Masukkan kredensial dan URL server Anda.
+Buka Aplikasi → Koneksi → Hubungkan penyimpanan cloud → Pilih **WebDAV** → Masukkan kredensial dan URL server Anda.
 
 Metode ini memungkinkan Anda terhubung ke penyimpanan pCloud dan mengakses file Anda tanpa masalah di perangkat lama.
 {{% /ls-details %}}
@@ -96,7 +96,7 @@ Ya, privasi Anda adalah prioritas utama kami.<br><br>
 - Semua data — file musik, pengaturan, login cloud — tetap di perangkat Anda<br>
 - Kredensial login tersimpan dengan aman di **iOS Keychain**<br>
 - Kami hanya mengumpulkan laporan crash dan penggunaan anonim<br>
-- Anda dapat menonaktifkannya di **Pengaturan Aplikasi → Analitik**<br><br>
+- Anda dapat menonaktifkannya di **Pengaturan Aplikasi → Analitik dan pengumpulan data**<br><br>
 
 Info lebih lanjut:<br>
 - [Kebijakan Privasi](/legal/privacy-policy/)<br>
@@ -118,10 +118,10 @@ Untuk berbagi pembelian dalam aplikasi:<br>
 {{% ls-details title="Cara mempercepat sinkronisasi metadata dan cloud?" closed="true" %}}
 Untuk meningkatkan kecepatan sinkronisasi, aktifkan tugas latar belakang:<br><br>
 
-- **Pengaturan → Perpustakaan Musik → Pembacaan Metadata → Pembacaan Metadata di Latar Belakang**<br>
-- **Pengaturan → Perpustakaan Musik → Sinkronisasi Musik Online → Sinkronisasi Latar Belakang**<br><br>
+- **Pengaturan → Perpustakaan → Pemindaian metadata → Pemindaian latar belakang**<br>
+- **Pengaturan → Perpustakaan → Pemindaian penyimpanan cloud → Pemindaian latar belakang**<br><br>
 
-Juga, di macOS, tingkatkan kecepatan baca metadata melalui **Pengaturan → Perpustakaan Musik**.<br>
+Juga, di macOS, tingkatkan kecepatan baca metadata melalui **Pengaturan → Perpustakaan → Pemindaian metadata → Kecepatan pembacaan metadata**.<br>
 Jika pemutar aktif (audio sedang diputar), iOS tidak akan menangguhkan aplikasi, memungkinkan sinkronisasi berkelanjutan.
 {{% /ls-details %}}
 
@@ -132,12 +132,12 @@ Anda dapat membatalkan langganan mengikuti instruksi resmi Apple:<br>
 
 {{% ls-details title="Bagaimana cara terhubung dan streaming audio dari WD MyCloud EX2 Ultra?" closed="true" %}}
 
-Saat Anda menambahkan koneksi di aplikasi melalui **Koneksi > Hubungkan ke Penyimpanan Cloud > My Cloud Home**, ini secara resmi dirancang untuk mendukung perangkat **WD MyCloud Home**.<br>
+Saat Anda menambahkan koneksi di aplikasi melalui **Koneksi > Hubungkan penyimpanan cloud > My Cloud Home**, ini secara resmi dirancang untuk mendukung perangkat **WD MyCloud Home**.<br>
 WD MyCloud EX2 Ultra menggunakan akses terbatas untuk aplikasi.<br><br>
 
 Namun, jika Anda berhasil terhubung ke **WD MyCloud EX2 Ultra**, **WD MyCloud Mirror**, atau model penyimpanan **WD MyCloud** lainnya, Anda masih dapat menggunakannya dengan solusi berikut:<br><br>
 
-1. Buka **Koneksi → Hubungkan ke Penyimpanan Cloud → My Cloud Home**<br>
+1. Buka **Koneksi → Hubungkan penyimpanan cloud → My Cloud Home**<br>
 2. Buat folder menggunakan pengelola file bawaan<br>
 3. Unggah file musik ke folder ini<br>
 4. File akan tersimpan di "sandbox" yang hanya dapat diakses oleh aplikasi<br>
@@ -176,28 +176,28 @@ Berikut skema yang didukung:<br><br>
 
 {{% ls-details title="Musik berhenti saat aplikasi berada di latar belakang — cara memperbaikinya?" closed="true" %}}
 Jika aplikasi crash atau berhenti di latar belakang:<br>
-- Buka **Pengaturan > Perpustakaan Musik > Sinkronisasi Musik Online > Sinkronisasi Latar Belakang → Nonaktifkan**<br>
-- **Pengaturan > Perpustakaan Musik > Pembacaan Metadata > Pembacaan Metadata di Latar Belakang → Nonaktifkan**<br>
+- Buka **Pengaturan > Perpustakaan > Pemindaian penyimpanan cloud > Pemindaian latar belakang → Nonaktifkan**<br>
+- **Pengaturan > Perpustakaan > Pemindaian metadata > Pemindaian latar belakang → Nonaktifkan**<br>
 - **Pengaturan > Pengelola File > Transfer Latar Belakang → Nonaktifkan**
 {{% /ls-details %}}
 
 {{% ls-details title="Pemutaran gapless tidak berfungsi — cara memperbaikinya?" closed="true" %}}
 Pemutaran gapless bergantung pada versi iOS dan mesin audio.<br>
 Coba beralih mesin audio:<br>
-- Buka **Pengaturan → Pemutar Audio → Umum → Prosesor Audio**<br>
-- Pilih **Core Audio** untuk dukungan gapless yang lebih baik
+- Buka **Pengaturan → Pemutar audio → Umum → Mesin pemutaran**<br>
+- Pilih **Efek Suara** — pemutaran tanpa jeda hanya berfungsi dengan mesin ini
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa aplikasi hanya menampilkan 100 item dalam daftar?" closed="true" %}}
 Aplikasi menggunakan paginasi untuk performa.<br>
 Untuk menonaktifkannya:<br>
-- Buka **Pengaturan → Personalisasi → Batas Pemuatan Konten → Dinonaktifkan**<br>
+- Buka **Pengaturan → Personalisasi → Item per halaman → Semua item**<br>
 Sekarang semua item akan dimuat sekaligus.
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa ada karakter aneh dalam metadata?" closed="true" %}}
 Coba aktifkan normalisasi metadata:<br>
-- **Pengaturan → Perpustakaan Musik → Pembacaan Metadata → Normalisasi Encoding Metadata**
+- **Pengaturan → Perpustakaan → Pemindaian metadata → Normalisasi pengodean metadata**
 {{% /ls-details %}}
 
 {{% ls-details title="Mengapa aplikasi tidak bisa membaca nama folder dengan karakter khusus?" closed="true" %}}
@@ -206,7 +206,7 @@ Ini adalah masalah yang diketahui dengan **protokol SMB2**.<br><br>
 Coba solusi berikut:<br>
 - Aktifkan **SMB1** di server dan di pengaturan aplikasi<br>
 - Gunakan **pemilih file sistem**:<br>
-  - Buka **File Lokal > File di Perangkat Ini > Buka File...**<br>
+  - Buka **File lokal > File di iPhone/iPad/Mac ini > Buka file...**<br>
   - Pilih folder/file menggunakan menu native Apple<br><br>
 
 Atau, hubungkan menggunakan **WebDAV** atau **DLNA** jika NAS Anda mendukungnya.
@@ -219,7 +219,7 @@ Buka [https://www.icloud.com](https://www.icloud.com) di browser Anda, buat fold
 – **Bagaimana cara mengelola penyimpanan iCloud?**  <br>
 Anda memiliki dua pilihan:  <br>
 1. Gunakan [https://www.icloud.com](https://www.icloud.com) di browser Anda untuk mengatur, mengunggah, atau menghapus file.<br>  
-2. Di aplikasi, setelah terhubung ke iCloud melalui **Koneksi → Hubungkan ke Penyimpanan Cloud → iCloud Drive**, gunakan pengelola file bawaan untuk mengunggah, mengunduh, mengganti nama folder, atau menghapus file langsung di penyimpanan iCloud Anda — tanpa menyimpannya ke perangkat.<br>
+2. Di aplikasi, setelah terhubung ke iCloud melalui **Koneksi → Hubungkan penyimpanan cloud → iCloud Drive**, gunakan pengelola file bawaan untuk mengunggah, mengunduh, mengganti nama folder, atau menghapus file langsung di penyimpanan iCloud Anda — tanpa menyimpannya ke perangkat.<br>
 
 ⚠️ Berhati-hatilah saat menghapus file. Aplikasi menghapusnya secara permanen (tidak akan masuk ke tempat sampah dan tidak dapat dipulihkan).<br>
 
@@ -237,7 +237,7 @@ Anda memiliki beberapa opsi andal untuk memindahkan perpustakaan musik dari PC W
    https://support.apple.com/en-ph/120402 <br>
 
 2. **Secara nirkabel melalui Wi-Fi Drive**  <br>
-   Aktifkan fitur **WiFi Drive** di dalam aplikasi dan unggah musik Anda melalui browser di komputer Anda.  
+   Aktifkan fitur **Wi-Fi Drive** di dalam aplikasi dan unggah musik Anda melalui browser di komputer Anda.  
    Petunjuk langkah demi langkah di sini:  
    [Cara Mentransfer File Musik dari Komputer ke iPhone Tanpa iTunes Menggunakan WiFi-Drive](/docs/howto/how-to-transfer-music-from-computer-to-iphone-without-itunes/) <br>
 
